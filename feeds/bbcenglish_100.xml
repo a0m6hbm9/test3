@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-28T14:00:17+00:00</updated>
+  <updated>2026-12-28T15:41:22+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,22 +13,22 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo</id>
     <title>What we know so far about US attack on Cuba</title>
-    <updated>2026-12-28T14:00:17+00:00</updated>
+    <updated>2026-12-28T14:23:43+00:00</updated>
     <content type="html"><![CDATA[<p>Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"/>
     <summary>Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.</summary>
-    <published>2026-12-28T14:00:17+00:00</published>
+    <published>2026-12-28T14:23:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1wweylqrpvo</id>
     <title>UK 'concerned' after US military strike on Cuba</title>
-    <updated>2026-12-28T13:51:14+00:00</updated>
+    <updated>2026-12-28T15:34:05+00:00</updated>
     <content type="html"><![CDATA[<p>US President Donald Trump says Monday's strike on Havana was to destroy Cuba's "offensive drone and missile program".
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm1wweylqrpvo"/>
     <summary>US President Donald Trump says Monday's strike on Havana was to destroy Cuba's "offensive drone and missile program".</summary>
-    <published>2026-12-28T13:51:14+00:00</published>
+    <published>2026-12-28T15:34:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm755z9y31plo</id>
@@ -53,12 +53,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6702ldj0r45o</id>
     <title>Why the pressure on Burnham to deliver will ratchet up in 2027</title>
-    <updated>2026-12-28T03:49:15+00:00</updated>
+    <updated>2026-12-28T14:56:00+00:00</updated>
     <content type="html"><![CDATA[<p>The prime minister has announced his plans for the next 10 years - but what about the next 12 months?
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6702ldj0r45o"/>
     <summary>The prime minister has announced his plans for the next 10 years - but what about the next 12 months?</summary>
-    <published>2026-12-28T03:49:15+00:00</published>
+    <published>2026-12-28T14:56:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9n77mk86jr7o</id>
@@ -81,14 +81,14 @@
     <published>2026-12-28T03:37:58+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/weather/articles/cm788w68y0vdo</id>
-    <title>Colder air to return to UK this week with chances for snow</title>
-    <updated>2026-12-28T03:12:53+00:00</updated>
-    <content type="html"><![CDATA[<p>After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.
+    <id>https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo</id>
+    <title>'Fireball' meteor shower to end the year and start 2027</title>
+    <updated>2026-12-28T14:16:14+00:00</updated>
+    <content type="html"><![CDATA[<p>The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cm788w68y0vdo"/>
-    <summary>After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.</summary>
-    <published>2026-12-28T03:12:53+00:00</published>
+    <link href="https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo"/>
+    <summary>The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.</summary>
+    <published>2026-12-28T14:16:14+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo</id>
@@ -151,24 +151,14 @@
     <published>2026-12-28T06:18:58+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo</id>
-    <title>Trump says he will not sign bill that puts tight limits on AI chip exports</title>
-    <updated>2026-12-28T08:29:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.
+    <id>https://www.bbc.co.uk/weather/articles/cm788w68y0vdo</id>
+    <title>Colder air to return to UK this week with chances for snow</title>
+    <updated>2026-12-28T03:12:53+00:00</updated>
+    <content type="html"><![CDATA[<p>After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"/>
-    <summary>Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.</summary>
-    <published>2026-12-28T08:29:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c94gg365ge5eo</id>
-    <title>Man accused of teen's murder appears in court</title>
-    <updated>2026-12-28T12:02:11+00:00</updated>
-    <content type="html"><![CDATA[<p>Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c94gg365ge5eo"/>
-    <summary>Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.</summary>
-    <published>2026-12-28T12:02:11+00:00</published>
+    <link href="https://www.bbc.co.uk/weather/articles/cm788w68y0vdo"/>
+    <summary>After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.</summary>
+    <published>2026-12-28T03:12:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqrmm2492pgeo</id>
@@ -181,14 +171,34 @@
     <published>2026-12-28T07:33:01+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cx2447z85m8do</id>
-    <title>Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles</title>
-    <updated>2026-12-27T23:05:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.
+    <id>https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo</id>
+    <title>Man in court accused of Christmas Day murder</title>
+    <updated>2026-12-28T13:59:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Philip Quinn appears in court charged with the murder of a 41-year-old woman in Hartlepool.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cx2447z85m8do"/>
-    <summary>Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.</summary>
-    <published>2026-12-27T23:05:52+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo"/>
+    <summary>Philip Quinn appears in court charged with the murder of a 41-year-old woman in Hartlepool.</summary>
+    <published>2026-12-28T13:59:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o</id>
+    <title>Couple in Iran sign open letter appealing for help</title>
+    <updated>2026-12-28T14:25:12+00:00</updated>
+    <content type="html"><![CDATA[<p>The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o"/>
+    <summary>The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.</summary>
+    <published>2026-12-28T14:25:12+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c94gg365ge5eo</id>
+    <title>Man accused of teen's murder appears in court</title>
+    <updated>2026-12-28T12:02:11+00:00</updated>
+    <content type="html"><![CDATA[<p>Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c94gg365ge5eo"/>
+    <summary>Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.</summary>
+    <published>2026-12-28T12:02:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cqj9914kk88ko</id>
@@ -199,16 +209,6 @@
     <link href="https://www.bbc.co.uk/news/videos/cqj9914kk88ko"/>
     <summary>Snowfall in Indian-administered Kashmir has exceeded the total recorded in any winter over the past decade, the weather department says.</summary>
     <published>2026-12-28T10:32:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw2447qzr0vro</id>
-    <title>Serbia's student-led movement declares victory in presidential election</title>
-    <updated>2026-12-28T03:10:33+00:00</updated>
-    <content type="html"><![CDATA[<p>Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw2447qzr0vro"/>
-    <summary>Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.</summary>
-    <published>2026-12-28T03:10:33+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cv5yyewknr3go</id>
@@ -271,33 +271,23 @@
     <published>2026-12-28T12:02:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo</id>
-    <title>'Player farming' and loyalty bonuses - inside football's loan market</title>
-    <updated>2026-12-28T08:46:22+00:00</updated>
-    <content type="html"><![CDATA[<p>Loans have become big business for clubs in the Premier League.
+    <id>https://www.bbc.co.uk/sport/football/articles/c3j448758708o</id>
+    <title>Sunderland great Kerr dies aged 79</title>
+    <updated>2026-12-28T15:41:22+00:00</updated>
+    <content type="html"><![CDATA[<p>Former Sunderland captain Bobby Kerr dies at the age of 79.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo"/>
-    <summary>Loans have become big business for clubs in the Premier League.</summary>
-    <published>2026-12-28T08:46:22+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c3j448758708o"/>
+    <summary>Former Sunderland captain Bobby Kerr dies at the age of 79.</summary>
+    <published>2026-12-28T15:41:22+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o</id>
-    <title>England call up spinner Leach for third Test</title>
-    <updated>2026-12-28T09:00:58+00:00</updated>
-    <content type="html"><![CDATA[<p>England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.
+    <id>https://www.bbc.co.uk/sport/horse-racing/articles/cwvggevn3k6eo</id>
+    <title>Fishery Lane claims shock Welsh Grand National win</title>
+    <updated>2026-12-28T15:31:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Outsider Fishery Lane wins the 2027 Welsh Grand National over the fences at Chepstow.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o"/>
-    <summary>England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.</summary>
-    <published>2026-12-28T09:00:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo</id>
-    <title>Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16</title>
-    <updated>2026-12-28T07:15:18+00:00</updated>
-    <content type="html"><![CDATA[<p>The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo"/>
-    <summary>The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.</summary>
-    <published>2026-12-28T07:15:18+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/horse-racing/articles/cwvggevn3k6eo"/>
+    <summary>Outsider Fishery Lane wins the 2027 Welsh Grand National over the fences at Chepstow.</summary>
+    <published>2026-12-28T15:31:23+00:00</published>
   </entry>
 </feed>

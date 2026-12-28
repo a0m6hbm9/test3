@@ -1,3 +1,23 @@
+### Four Hills Tournament: Women jump for the first time
+
+*2026-12-28 15:25*
+
+​​​​​​​The 75th edition of the Four Hills Tournament is the first to feature women competing parallel to the men. However, the prize money they are being offered is a fraction of what the men stand to earn.
+
+標籤：Sports
+
+
+---
+### Can Africa build its own humanoid robots?
+
+*2026-12-28 14:09*
+
+From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own?
+
+標籤：Technology
+
+
+---
 ### Why South Korea's students have lost faith in another leader
 
 *2026-12-28 13:34*
@@ -48,7 +68,7 @@ From companionship and sensory satisfaction to sexual arousal, DW looks at the s
 
 
 ---
-### Germany: 1 dead, several missing after apartment building collapses
+### Germany: 2 dead, several missing after apartment building collapses
 
 *2026-12-28 08:53*
 
@@ -58,11 +78,11 @@ Rescue workers are still searching for survivors after the building collapse in 
 
 
 ---
-### US strikes Cuba drone facility, Havana denies posing a threat
+### Trump threatens Cuba with 'crippling' attack if it retaliates
 
 *2026-12-28 08:42*
 
-Donald Trump said he had ordered a "precision strike" to destroy Cuba's offensive weapons. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.
+Donald Trump said that further US military action against Cuba was unlikely, but warned Havana not to retaliate. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.
 
 標籤：News
 
@@ -173,26 +193,6 @@ After a street attack this week, Berlin police are investigating a second homoph
 *2026-12-27 13:33*
 
 Victims were recorded in two separate incidents related to the extreme weather in Srinagar. This comes at a time when tourists flock to the region for New Year's celebrations.
-
-標籤：News
-
-
----
-### Israel hits east Lebanon after strike kills Hezbollah leader
-
-*2026-12-27 10:53*
-
-Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.
-
-標籤：News
-
-
----
-### Four killed in helicopter crash in Nepal
-
-*2026-12-27 09:12*
-
-A helicopter carrying equipment for a hydropower project crashed in Nepal's northern Dolakha district, killing all four people on board.
 
 標籤：News
 

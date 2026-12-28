@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-28T21:33:00+08:00</updated>
+  <updated>2026-12-28T23:13:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -11,9 +11,43 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1883174-20261228.htm</id>
+    <title>Cuba cuts ties with US; Trump seeks to justify strike</title>
+    <updated>2026-12-28T23:13:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883174_1_20261228231359.jpg&q=75"/>
+</p>
+<p>Cuban Foreign Minister Bruno Rodriguez says his country is severing ties with the US. Photo: AFP
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883174_2_20261228231359.jpg&q=75"/>
+</p>
+<p>US President Donald Trump says Cuba was being used a base by "foreign powers". Photo: Reuters
+</p>
+<p>Cuba announced on Monday that it was breaking off diplomatic ties with the United States after a US strike on a military facility in Havana, which Cuba said injured one person. "On behalf of the government of the Republic of Cuba, I declare diplomatic relations with the United States of America to be severed," Foreign Minister Bruno Rodriguez told a press conference in Havana. He also rejected claims by the Trump administration that the naval shipyard in Havana attacked by US jets housed offensive weapons. "Cuba has neither acquired nor developed offensive weapons to attack US territory, and it will not do so in the future." At a press conference from his Mar-a-Lago resort in Florida, US President Donald Trump sought to justify the attack, alleging Cuba was being used a base by "foreign powers". "They've allowed their territory to be used as a base for espionage and other menacing activities by foreign powers against America," Trump said. He also warned Havana against any retaliation. (AFP, additional reporting by Reuters)
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1883174-20261228.htm"/>
+    <summary>Cuba announced on Monday that it was breaking off diplomatic ties with the United States after a US strike on a military...</summary>
+    <published>2026-12-28T23:13:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1883169-20261228.htm</id>
+    <title>Coleman Wong secures direct Australian Open entry</title>
+    <updated>2026-12-28T22:38:00+08:00</updated>
+    <content type="html"><![CDATA[<p>Hong Kong’s top-ranked men’s tennis player Coleman Wong has earned direct entry into the main draw of the up...
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883169_1_20261228222711.jpg&q=75"/>
+</p>
+<p>Coleman Wong has been competing at senior Grand Slam level since 2024. File photo: Reuters
+</p>
+<p>Hong Kong’s top-ranked men’s tennis player Coleman Wong has earned direct entry into the main draw of the upcoming Australian Open. In doing so, he becomes the first man from the SAR in the Open Era to reach a Grand Slam singles main draw by world ranking. The 22-year-old, currently ranked 85th by the ATP, has been competing at senior Grand Slam level since 2024. His standout run came at the 2025 US Open, where he reached the third round before losing to Andrey Rublev in five sets. Wong is scheduled to play in the 2027 Clearwater Bay Champions Cup – Men’s Doubles Invitational on January 2, followed by the ATP 250 Hong Kong Tennis Open which begins on January 3 at Victoria Park Tennis Court, before heading to Melbourne. The Australian Open main draw starts on January 17.
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1883169-20261228.htm"/>
+    <summary>Hong Kong’s top-ranked men’s tennis player Coleman Wong has earned direct entry into the main draw of the up...</summary>
+    <published>2026-12-28T22:38:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1883162-20261228.htm</id>
     <title>Worker dies after retaining wall collapse in Sha Tin</title>
-    <updated>2026-12-28T21:33:00+08:00</updated>
+    <updated>2026-12-28T13:33:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883162_1_20261228203259.jpg&q=75"/>
 </p>
 <p>Police say the man was certified dead at the scene. File photo: RTHK
@@ -27,7 +61,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1883163-20261228.htm</id>
     <title>Evening News on TV32 - Dec 28</title>
-    <updated>2026-12-28T20:33:00+08:00</updated>
+    <updated>2026-12-28T12:33:00+00:00</updated>
     <content type="html"><![CDATA[
 <p>Evening News on TV32 - Dec 28
 </p>
@@ -40,12 +74,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1883155-20261228.htm</id>
     <title>US military action against Cuba denounced</title>
-    <updated>2026-12-28T14:05:54.806980+00:00</updated>
+    <updated>2026-12-28T15:55:25.311571+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883155_1_20261228194133.jpg&q=75"/>
 </p>
 <p>The Foreign Ministry says China pledges firm support for Cuba in safeguarding its sovereignty. File photo: RTHK
 </p>
-<p>Cuban President Miguel Diaz-Canel has rejected Washington's justification for a military strike on the island, saying Cuba had no offensive weapons intended to strike US territory. He wrote on X that Havana would do everything possible to avoid military escalation while reserving its right to defend itself. Diaz-Canel said Cuba's armed forces were "fully combat-ready and prepared to repel any aggression", adding that the US strike had been limited and left one person injured. The Trump administration launched what it described as a precision strike against Cuba to eliminate its offensive drone and missile programme in the early hours of Monday. China and various countries have spoken out against the US military action. Beijing said it "strongly condemns" US strikes on Cuba, pledging firm support for Havana in safeguarding its sovereignty. "The United States has once again resorted to the use of force against a sovereign state... China strongly condemns these actions," the Foreign Ministry said in a statement. Mexican President Claudia Sheinbaum demanded an end to further aggression. "We demand unconditional respect for Cuba's sovereignty and territorial integrity, as well as an end to any action that threatens peace," Sheinbaum said in a statement shared on X. Brazil condemned "foreign intervention" against Cuba. "Attacking Cuba is an attack on the sovereignty of all of Latin America," Jose Guimaraes, Brazil's minister for government relations, said in a post on X, condemning "any form of foreign intervention against Cuba". Iran, which was attacked by the US and Israel earlier this year, denounced what it described as US "military aggression" against Cuba. "We condemn this crime, this military aggression, in the strongest terms," Iranian foreign ministry spokesman Esmaeil Baqaei said during his weekly press conference. Russian President Vladimir Putin’s foreign affairs adviser Yuri Ushakov described the attack as an "unprovoked strike, an unprovoked aggression". "We condemn it, we resolutely condemn it," Ushakov told reporters in the Kremlin. "We need to clarify details, relevant agencies are dealing with it, and after that we will decide what to do next." French President Emmanuel Macron said the US attack breached international law. "The United States' military action against Cuba was carried out in breach of international law," Macron said in a post on X. "We hope the United States will exercise restraint." The United Kingdom said it had no part in the strike on Cuba and insisted on respect for international law. "We were not involved in the US military operation," a government spokesperson said in a statement. "We believe it is vital to uphold international law and all actions must be judged in that context." The acting health minister of Spain, Monica Garcia, called it "an extremely serious violation of international law that will only bring more suffering to the civilian population". She added, "In the face of Trump’s imperialist agenda, we defend peace, dialogue, human rights, and the sovereignty of peoples." A number of US Democratic lawmakers also criticised the strike. Oregon congresswoman Maxine Dexter called the action "absolutely unconstitutional, unprovoked and 100 percent predicted", and suggested Congress should take action. Arizona senator Ruben Gallego responded: "The American people were clear: no more foreign wars." Meanwhile, in Miami, crowds of people took to the streets of the Little Havana neighbourhood to celebrate the attack on Cuba. "I'm very happy, hoping this situation moves forward so that we don't reach 68 years of people being oppressed, going hungry and suffering hardship," said Javier Alfonso, 52, who has lived in the US for 20 years. Colombian President Abelardo De La Espriella also applauded the military action. "The free world cannot continue to tolerate that murderous communist dictatorship," he said on X. "The time has come for Cuba to be free again!" (Agencies)
+<p>Cuban President Miguel Diaz-Canel has rejected Washington's justification for a military strike on the island, saying Cuba had no offensive weapons intended to strike US territory. He wrote on X that Havana would do everything possible to avoid military escalation while reserving its right to defend itself. Diaz-Canel said Cuba's armed forces were "fully combat-ready and prepared to repel any aggression", adding that the US strike had been limited and left one person injured. The Trump administration launched what it described as a precision strike against Cuba to eliminate its offensive drone and missile programme in the early hours of Monday. China and various countries have spoken out against the US military action. Beijing said it "strongly condemns" US strikes on Cuba, pledging firm support for Havana in safeguarding its sovereignty. "The United States has once again resorted to the use of force against a sovereign state... China strongly condemns these actions," the Foreign Ministry said in a statement. Mexican President Claudia Sheinbaum demanded an end to further aggression. "We demand unconditional respect for Cuba's sovereignty and territorial integrity, as well as an end to any action that threatens peace," Sheinbaum said in a statement shared on X. Brazil condemned "foreign intervention" against Cuba. "Attacking Cuba is an attack on the sovereignty of all of Latin America," Jose Guimaraes, Brazil's minister for government relations, said in a post on X, condemning "any form of foreign intervention against Cuba". Iran, which was attacked by the US and Israel earlier this year, denounced what it described as US "military aggression" against Cuba. "We condemn this crime, this military aggression, in the strongest terms," Iranian foreign ministry spokesman Esmaeil Baqaei said during his weekly press conference. Russian President Vladimir Putin’s foreign affairs adviser Yuri Ushakov described the attack as an "unprovoked strike, an unprovoked aggression". "We condemn it, we resolutely condemn it," Ushakov told reporters in the Kremlin. "We need to clarify details, relevant agencies are dealing with it, and after that we will decide what to do next." French President Emmanuel Macron said the attack breached international law. "The United States' military action against Cuba was carried out in breach of international law," Macron said in a post on X. "We hope the United States will exercise restraint." The United Kingdom said it had no part in the strike on Cuba and insisted on respect for international law. "We were not involved in the US military operation," a government spokesperson said in a statement. "We believe it is vital to uphold international law and all actions must be judged in that context." The acting health minister of Spain, Monica Garcia, called it "an extremely serious violation of international law that will only bring more suffering to the civilian population". She added, "In the face of Trump’s imperialist agenda, we defend peace, dialogue, human rights, and the sovereignty of peoples." A number of US Democratic lawmakers also criticised the strike. Oregon congresswoman Maxine Dexter called the action "absolutely unconstitutional, unprovoked and 100 percent predicted", and suggested Congress should take action. Arizona senator Ruben Gallego responded: "The American people were clear: no more foreign wars." Meanwhile, in Miami, crowds of people took to the streets of the Little Havana neighbourhood to celebrate the attack on Cuba. "I'm very happy, hoping this situation moves forward so that we don't reach 68 years of people being oppressed, going hungry and suffering hardship," said Javier Alfonso, 52, who has lived in the US for 20 years. Colombian President Abelardo De La Espriella also applauded the military action. "The free world cannot continue to tolerate that murderous communist dictatorship," he said on X. "The time has come for Cuba to be free again!" (Agencies)
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/en/component/k2/1883155-20261228.htm"/>
     <summary>Cuban President Miguel Diaz-Canel has rejected Washington's justification for a military strike on the island, sayi...</summary>
@@ -1428,37 +1462,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1882731-20261224.htm"/>
     <summary>Mainland and Hong Kong stocks ended higher on Thursday as an extension of the trade truce between China and the US eased...</summary>
     <published>2026-12-24T16:57:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1882702-20261224.htm</id>
-    <title>HKJC rescues horses stranded in riding school closure</title>
-    <updated>2026-12-27T01:41:43.004751+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882702_5_20261224152824.jpg&q=75"/>
-</p>
-<p>The Jockey Club is taking over ownership of Doodle (pictured) and providing temporary stabling for Elmo. Screenshot courtesy of International Riding Centre's website
-</p>
-<p>The Hong Kong Jockey Club said on Thursday it would step in to safeguard the welfare of Elmo (Ah Mo) and Doodle, two horses still left stranded as a result of the International Riding Centre going out of business, despite neither being former racehorses. The club said it has been closely monitoring the situation since being notified of the closure of the privately operated riding school, taken in several of its horses and ponies, providing veterinary assistance and actively working with "relevant parties" to secure suitable arrangements for the horses. Owners and the centre operator should be responsible for making appropriate arrangements for the horses, it stressed, while pointing out that options that it had proposed for the future care of the remaining horses had been declined by the school's operator. Given the urgency of the situation, the club has decided to take ownership of Doodle and provide temporary accommodation and appropriate care for Elmo, while his new owner secures long-term stabling arrangements.
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1882702-20261224.htm"/>
-    <summary>The Hong Kong Jockey Club said on Thursday it would step in to safeguard the welfare of Elmo (Ah Mo) and Doodle, two hor...</summary>
-    <published>2026-12-24T15:24:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1882709-20261224.htm</id>
-    <title>21 injured in Singapore expressway rampage</title>
-    <updated>2026-12-27T01:41:43.004751+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882709_1_20261224133122.jpg&q=75"/>
-</p>
-<p>Emergency responders attend to commuters hit by the coach during its rampage through Singapore's expressway. Photo: Xinhua
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882709_2_20261224133122.jpg&q=75"/>
-</p>
-<p>Traffic is brought to a halt on one of the expressways in the wake of the rampage by the bus driver. Photo: Xinhua
-</p>
-<p>Singapore police fatally shot a driver who ploughed his employer's empty bus into multiple vehicles on expressways across the city-state, injuring 21 people and damaging 45 vehicles, authorities said on Thursday. The 40-year-old Indian national, who police said had a history of mental illness, died in hospital from gunshot wounds following the incident late on Wednesday. "There is currently no evidence to suggest that the incident was terror related," police said in a Facebook post early on Thursday. Officers said the man had exhibited signs of an "altered state of mind" and posed a serious threat to public safety. The incident sparked a two-hour chase across the city-state, known for its strict enforcement laws and high levels of public safety. The 21 injured were taken to hospital with non-life-threatening injuries. Home Affairs Minister K. Shanmugam defended the police action, saying it was necessary to prevent further injuries. "I have told the police that public safety comes first – and if anyone threatens public safety, police should use lethal force as necessary and justified under the law," he said on Facebook. The driver was "warned several times to stop, but he ignored the warnings", prompting the police to open fire, Shanmugam said. (AFP)
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1882709-20261224.htm"/>
-    <summary>Singapore police fatally shot a driver who ploughed his employer's empty bus into multiple vehicles on expressways...</summary>
-    <published>2026-12-24T14:54:00+08:00</published>
   </entry>
 </feed>

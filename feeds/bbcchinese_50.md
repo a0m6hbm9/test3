@@ -1,6 +1,6 @@
-### 特朗普稱美軍「精準攻擊」哈瓦那設施 古巴、中國斥「違反國際法」
+### 特朗普稱美軍「精準攻擊」哈瓦那設施 古巴宣佈斷交
 
-*2026-12-28 07:24｜更新：2026-12-28 12:52*
+*2026-12-28 07:24｜更新：2026-12-28 14:43*
 
 特朗普（川普）稱，美軍部隊在其指示下對古巴發動「精確打擊」，摧毀對方「數量相當龐大」的武器。
 
@@ -14,7 +14,7 @@
 
 特朗普於美東時間星期一（12月28日）凌晨在「真相社交」（TRUTH Social）發文稱：「美國軍方及美國南方司令部已對古巴發動精確打擊，旨在摧毀其規模龐大的攻擊性無人機及導彈計劃。」特朗普聲稱行動「徹底成功」，而如今哈瓦那已準備好與華府對話。
 
-古共中央委員會第一書記，古巴總統米格爾·迪亞斯—卡內爾（Miguel Díaz-Canel）稱有一人受傷，批評美國「誹謗」古巴；古巴通訊部批評美方行動「違反國際法」，要求美方「尊重古巴主權」。
+古共中央委員會第一書記，古巴總統米格爾·迪亞斯—卡內爾（Miguel Díaz-Canel）稱有一人受傷，批評美國「誹謗」古巴；古共中央政治局委員，古巴外交部長布魯諾·羅德里格斯·帕里利亞（Bruno Rodríguez Parrilla）宣佈與美國斷交。
 
 中國外交部和議哈瓦那說法，俄羅斯和伊朗也對美方策動攻擊表達譴責。英國對古巴事態表達關切，並指出英方並未參與美方軍事行動。
 
@@ -30,7 +30,7 @@
 
 赫格塞斯其後發放了一輯三張照片，似乎顯示著一處儲物室和一些無人機，但他並未提供照片拍攝地點的任何資料，也沒有詳細說明照片中的內容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3e20%2Flive%2Fb39b2f20-feba-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>這張分割畫面左側展示著層架與陳列架，上面擺滿了色彩繽紛、裝在盒裡的軟膠紓壓玩具（squishy toys）；架子上方掛著一個寫有「NEE DOH」字樣的粉黃色霓虹燈招牌。架上的商品包括 NeeDoh Fuzz Balls、Jelly Blox 以及其他感官玩具。畫面右側則是在室內場景中，一名女性與一名幼童手牽著手，兩人身上穿著紅白色聖誕圖案的親子睡衣。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe6b3%2Flive%2Fa6d1e250-ff52-11f1-a507-d7db742bae3e.jpg.webp&q=75"></div><p align="center"><em>2026年11月10日，位於新加坡海洋金融中心的數據中心公司超速國際（Megaspeed）辦公室內，其標誌出現在照片中</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F87e0%2Flive%2F865db780-0298-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>赫格塞斯發佈的疑似無人機照片（28/12/2026發佈）</em></p>
 
@@ -63,6 +63,8 @@
 古巴總統迪亞斯—卡內爾透過社交媒體回應美國空襲時稱：他表示：「美國軍機於今晨對『革命武裝部隊』商業體系旗下的一處設施發動了卑劣的攻擊，並造成其基礎設施受損。」
 
 他指出，古巴革命武裝部隊已「全面進入戰備狀態，隨時準備擊退任何侵略」，並警告稱，古巴「將依據國際法行使自衛權，對任何侵略做出強而有力的回應」。
+
+古巴通訊部批評美方行動「違反國際法」，要求美方「尊重古巴主權」。
 
 迪亞斯—卡內爾稱此次攻擊「完全毫無正當理由」，並表示特朗普當局所引用的攻擊理由「純屬誹謗，完全不實」。
 
@@ -108,6 +110,22 @@ BBC駐古巴記者威爾·格蘭特（Will Grant）
 
 當他們開始得知這個消息時，他們的恐懼將會進一步升級。
 
+BBC西班牙語世界網記者克里斯蒂娜·J·奧爾加茲（Cristina J. Orgaz）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4b21%2Flive%2F303c6030-02c6-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>從遠處眺望，古巴哈瓦那一處軍方船塢內，一座樓房被美方空襲破壞，內部一片凌亂（28/12/2026）</em></p>
+
+圖像加註文字， 星期一清晨，在哈瓦那的一處軍事船塢，可以看到遭襲後的受損痕跡。
+
+一位哈瓦那居民向BBC表示，在經歷了數個星期緊張局勢不斷升級後，城中居民一直預料到可能會發生某種來自美國的襲擊。
+
+這位居住在拉塞瓦（La Ceiba）社區的居民——為保護其身份，我們暫稱其為「胡安」——告訴BBC西班牙語世界網（BBC News Mundo），遭襲地點「曾是一處海軍維修基地」，但目前「狀況非常糟糕」，早已停止運作。
+
+他說：「從軍事角度來看，這個被轟炸的地點毫無意義。」
+
+他表示，由於互聯網網速「非常有限」，當地居民也是逐漸才瞭解到發生了甚麼；他還補充說，許多人此前就已預料到會有軍事行動。
+
+他補充道：「我們一直說，肯定會發生點甚麼。（美國）既然把事態推到了這一步，絕不可能甚麼都不做。」
+
 BBC國際媒體觀察部（BBC Monitoring）拉丁美洲專家帕斯卡・弗萊徹（Pascal Fletcher）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffa84%2Flive%2Fd046d150-02a8-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年12月28日清晨，古巴哈瓦那，在傳出美方發動攻擊後，車輛行駛在哈瓦那港的一條道路上</em></p>
@@ -123,6 +141,10 @@ BBC國際媒體觀察部（BBC Monitoring）拉丁美洲專家帕斯卡・弗萊
 古巴的反應預料將充滿憤怒與激憤，並將試圖爭取國際社會對美國此舉的譴責。
 
 古巴官媒目前已廣泛引用伊朗、俄羅斯及中國政府的批評，同時也納入了美國國內部分政治人物早先發出的抨擊聲浪。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0619%2Flive%2Fb2055fe0-02cb-11f2-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>古巴地圖</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5b38%2Flive%2Fbc89f0c0-02cb-11f2-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>哈瓦那港地圖</em></p>
 
 美國官員向BBC的美國媒體合作夥伴哥倫比亞廣播公司（CBS）表示，針對古巴的軍事行動於星期一美國東部時間02:00（格林尼治標準時間07:00）展開，擊中了四個倉庫單位。
 
@@ -184,7 +206,7 @@ BBC透過衛星數據公司 Kpler 確認，當時有一艘符合該軍艦描述�
 
 古巴總統迪亞斯—卡內爾警告，古巴將強烈抵抗任何攻擊，不會投降，並稱入侵者將面臨「人間煉獄」。
 
-在美國發動攻擊的數小時前，古共中央政治局委員，古巴外交部長布魯諾·羅德里格斯·帕里利亞（Bruno Rodríguez Parrilla）指責美國「居心叵測且危險地」將古巴描繪成軍事威脅。
+在美國發動攻擊的數小時前，古巴外長布魯諾·羅德里格斯·帕里利亞指責美國「居心叵測且危險地」將古巴描繪成軍事威脅。
 
 他在社群平台 X 上寫道：「羅織藉口是美國政府骯髒政治手段的一部分。」
 
@@ -226,7 +248,7 @@ BBC透過衛星數據公司 Kpler 確認，當時有一艘符合該軍艦描述�
 
 中國又表示，將「堅決採取措施予以反制」，維護自身利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3e20%2Flive%2Fb39b2f20-feba-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>這張分割畫面左側展示著層架與陳列架，上面擺滿了色彩繽紛、裝在盒裡的軟膠紓壓玩具（squishy toys）；架子上方掛著一個寫有「NEE DOH」字樣的粉黃色霓虹燈招牌。架上的商品包括 NeeDoh Fuzz Balls、Jelly Blox 以及其他感官玩具。畫面右側則是在室內場景中，一名女性與一名幼童手牽著手，兩人身上穿著紅白色聖誕圖案的親子睡衣。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe6b3%2Flive%2Fa6d1e250-ff52-11f1-a507-d7db742bae3e.jpg.webp&q=75"></div><p align="center"><em>2026年11月10日，位於新加坡海洋金融中心的數據中心公司超速國際（Megaspeed）辦公室內，其標誌出現在照片中</em></p>
 
 特朗普星期日在其「真相社交」（TRUTH Social）帖文中，形容這項法案對中國「充滿敵意和侮辱性」。
 
@@ -268,6 +290,8 @@ BBC透過衛星數據公司 Kpler 確認，當時有一艘符合該軍艦描述�
 
 這家公司因涉嫌走私晶片，以及一名前高層與黃仁勳的婚外情而受到審查。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe6b3%2Flive%2Fa6d1e250-ff52-11f1-a507-d7db742bae3e.jpg.webp&q=75"></div><p align="center"><em>2026年11月10日，位於新加坡海洋金融中心的數據中心公司超速國際（Megaspeed）辦公室內，其標誌出現在照片中</em></p>
+
 圖像加註文字， 超速國際（Megaspeed）在新加坡本是家寂寂無名的公司。
 
 圖像來源， AFP via Getty Images
@@ -287,8 +311,6 @@ Megaspeed 原本是一家總部設於新加坡、鮮為人知的公司，直到�
 根據法庭文件，Megaspeed 涉嫌於2024年與一家名為 Aperia International 的公司串謀轉移透過犯罪行為取得的電腦伺服器。
 
 Aperia 是一家總部設於新加坡的科技公司，被美國政府指控將晶片轉運至中國。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3e20%2Flive%2Fb39b2f20-feba-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>這張分割畫面左側展示著層架與陳列架，上面擺滿了色彩繽紛、裝在盒裡的軟膠紓壓玩具（squishy toys）；架子上方掛著一個寫有「NEE DOH」字樣的粉黃色霓虹燈招牌。架上的商品包括 NeeDoh Fuzz Balls、Jelly Blox 以及其他感官玩具。畫面右側則是在室內場景中，一名女性與一名幼童手牽著手，兩人身上穿著紅白色聖誕圖案的親子睡衣。</em></p>
 
 新加坡警察星期一發表聲明表示，這宗涉嫌串謀案件涉及非法轉移576台裝有 Nvidia 晶片、總值約1.62億美元（10.83億元人民幣；53.56億元新台幣）的伺服器，並將其轉交另一家在新加坡註冊、名為 Superphi 的公司。Superphi 已於11月被起訴。
 
@@ -432,8 +454,6 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 「捏捏樂」軟膠玩具成為今年最熱門的玩具潮流之一，熱潮最初由兒童帶起，如今連成年人也紛紛加入。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3e20%2Flive%2Fb39b2f20-feba-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>這張分割畫面左側展示著層架與陳列架，上面擺滿了色彩繽紛、裝在盒裡的軟膠紓壓玩具（squishy toys）；架子上方掛著一個寫有「NEE DOH」字樣的粉黃色霓虹燈招牌。架上的商品包括 NeeDoh Fuzz Balls、Jelly Blox 以及其他感官玩具。畫面右側則是在室內場景中，一名女性與一名幼童手牽著手，兩人身上穿著紅白色聖誕圖案的親子睡衣。</em></p>
-
 圖像加註文字， 麗貝卡·柯林斯（右）花了約 600 英鎊，致力於「搜羅」一些最稀有、獨特的軟軟玩具（squishies）。
 
 圖像來源， Jukupop/Rebecca Collins
@@ -453,6 +473,8 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 在英國，最搶手的軟膠玩具需求殷切，導致供應短缺。部分玩具在網上被大幅抬價出售，市場上亦出現冒牌貨。
 
 英國邊境部隊（Border Force）今年已檢獲超過25,000件冒牌軟膠玩具，並警告這些產品可能帶來安全風險。與此同時，英國特許貿易標準協會（Chartered Trading Standards Institute，CTSI）表示，已阻止超過130萬件不安全或「不符合規定」的軟膠玩具進入英國。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe6b3%2Flive%2Fa6d1e250-ff52-11f1-a507-d7db742bae3e.jpg.webp&q=75"></div><p align="center"><em>2026年11月10日，位於新加坡海洋金融中心的數據中心公司超速國際（Megaspeed）辦公室內，其標誌出現在照片中</em></p>
 
 但這些技術簡單的玩具，究竟有甚麼魅力，令孩子、家長以至成年愛好者都如此渴望入手？
 
@@ -898,7 +920,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 記者會由東德電視台現場直播，消息迅速傳遍東西德。當有人問他，民眾何時可以開始申請前往西德時，他翻查手上的文件，隨即脫口而出：「Unverzüglich」——「立即」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3e20%2Flive%2Fb39b2f20-feba-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>這張分割畫面左側展示著層架與陳列架，上面擺滿了色彩繽紛、裝在盒裡的軟膠紓壓玩具（squishy toys）；架子上方掛著一個寫有「NEE DOH」字樣的粉黃色霓虹燈招牌。架上的商品包括 NeeDoh Fuzz Balls、Jelly Blox 以及其他感官玩具。畫面右側則是在室內場景中，一名女性與一名幼童手牽著手，兩人身上穿著紅白色聖誕圖案的親子睡衣。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe6b3%2Flive%2Fa6d1e250-ff52-11f1-a507-d7db742bae3e.jpg.webp&q=75"></div><p align="center"><em>2026年11月10日，位於新加坡海洋金融中心的數據中心公司超速國際（Megaspeed）辦公室內，其標誌出現在照片中</em></p>
 
 不久後，數以千計東德居民開始湧向邊境檢查站。
 
@@ -2311,6 +2333,8 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 例如，在山東濱州市，市場監管部門曾安排10名青年業務骨幹，以外賣騎手身份參與配送。他們分別在美團、京東秒送及淘寶閃購等平台擔任外賣騎手，為期兩週。
 
 河南洛陽，有15名機關幹部「臥底」送餐，排查食品安全隱患，同時聽取外賣員的訴求。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe6b3%2Flive%2Fa6d1e250-ff52-11f1-a507-d7db742bae3e.jpg.webp&q=75"></div><p align="center"><em>2026年11月10日，位於新加坡海洋金融中心的數據中心公司超速國際（Megaspeed）辦公室內，其標誌出現在照片中</em></p>
 
 浙江杭州一名區級街道幹部為了摸清騎手對休息驛站的實際需求，利用業餘時間當了60天外賣騎手。
 

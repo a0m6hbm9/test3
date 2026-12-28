@@ -36,6 +36,8 @@ Serban Toader (谢芦宾) , 30.05.2023, 17:29
 
 罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
 
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/img-6529.jpg"></div><p align="center"><em>春节快乐！</em></p>
+
 
 ---
 ### 罗马尼亚国际广播电台中文部采访王冏女士

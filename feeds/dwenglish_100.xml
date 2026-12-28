@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-28T13:34:00+00:00</updated>
+  <updated>2026-12-28T15:25:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/four-hills-tournament-women-jump-for-the-first-time/a-80308229?maca=en-rss-en-all-1573-rdf</id>
+    <title>Four Hills Tournament: Women jump for the first time</title>
+    <updated>2026-12-28T15:25:00+00:00</updated>
+    <content type="html"><![CDATA[<p>​​​​​​​The 75th edition of the Four Hills Tournament is the first to feature women competing parallel to the men. However, the prize money they are being offered is a fraction of what the men stand to earn.
+</p>]]></content>
+    <link href="https://www.dw.com/en/four-hills-tournament-women-jump-for-the-first-time/a-80308229?maca=en-rss-en-all-1573-rdf"/>
+    <summary>​​​​​​​The 75th edition of the Four Hills Tournament is the first to feature women competing parallel to the men. However, the prize money they are being offered is a fraction of what the men stand to earn.</summary>
+    <category term="Sports"/>
+    <published>2026-12-28T15:25:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161?maca=en-rss-en-all-1573-rdf</id>
+    <title>Can Africa build its own humanoid robots?</title>
+    <updated>2026-12-28T14:09:00+00:00</updated>
+    <content type="html"><![CDATA[<p>From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own?
+</p>]]></content>
+    <link href="https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161?maca=en-rss-en-all-1573-rdf"/>
+    <summary>From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own?</summary>
+    <category term="Technology"/>
+    <published>2026-12-28T14:09:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-all-1573-rdf</id>
     <title>Why South Korea's students have lost faith in another leader</title>
@@ -66,24 +88,24 @@
     <published>2026-12-28T09:24:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/germany-1-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-rdf</id>
-    <title>Germany: 1 dead, several missing after apartment building collapses</title>
+    <id>https://www.dw.com/en/germany-2-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-rdf</id>
+    <title>Germany: 2 dead, several missing after apartment building collapses</title>
     <updated>2026-12-28T08:53:00+00:00</updated>
     <content type="html"><![CDATA[<p>Rescue workers are still searching for survivors after the building collapse in the western German city of Leverkusen that has left at least one person dead.
 </p>]]></content>
-    <link href="https://www.dw.com/en/germany-1-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-rdf"/>
+    <link href="https://www.dw.com/en/germany-2-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-rdf"/>
     <summary>Rescue workers are still searching for survivors after the building collapse in the western German city of Leverkusen that has left at least one person dead.</summary>
     <category term="News"/>
     <published>2026-12-28T08:53:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/us-strikes-cuba-drone-facility-havana-denies-posing-a-threat/live-80303551?maca=en-rss-en-all-1573-rdf</id>
-    <title>US strikes Cuba drone facility, Havana denies posing a threat</title>
+    <id>https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551?maca=en-rss-en-all-1573-rdf</id>
+    <title>Trump threatens Cuba with 'crippling' attack if it retaliates</title>
     <updated>2026-12-28T08:42:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Donald Trump said he had ordered a "precision strike" to destroy Cuba's offensive weapons. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.
+    <content type="html"><![CDATA[<p>Donald Trump said that further US military action against Cuba was unlikely, but warned Havana not to retaliate. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.
 </p>]]></content>
-    <link href="https://www.dw.com/en/us-strikes-cuba-drone-facility-havana-denies-posing-a-threat/live-80303551?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Donald Trump said he had ordered a "precision strike" to destroy Cuba's offensive weapons. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.</summary>
+    <link href="https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Donald Trump said that further US military action against Cuba was unlikely, but warned Havana not to retaliate. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.</summary>
     <category term="News"/>
     <published>2026-12-28T08:42:00+00:00</published>
   </entry>
@@ -207,28 +229,6 @@
     <summary>Victims were recorded in two separate incidents related to the extreme weather in Srinagar. This comes at a time when tourists flock to the region for New Year's celebrations.</summary>
     <category term="News"/>
     <published>2026-12-27T13:33:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf</id>
-    <title>Israel hits east Lebanon after strike kills Hezbollah leader</title>
-    <updated>2026-12-27T10:53:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.
-</p>]]></content>
-    <link href="https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.</summary>
-    <category term="News"/>
-    <published>2026-12-27T10:53:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-rdf</id>
-    <title>Four killed in helicopter crash in Nepal</title>
-    <updated>2026-12-27T09:12:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A helicopter carrying equipment for a hydropower project crashed in Nepal's northern Dolakha district, killing all four people on board.
-</p>]]></content>
-    <link href="https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A helicopter carrying equipment for a hydropower project crashed in Nepal's northern Dolakha district, killing all four people on board.</summary>
-    <category term="News"/>
-    <published>2026-12-27T09:12:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf</id>

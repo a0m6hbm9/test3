@@ -1,3 +1,13 @@
+### Trump says Cuba faces 'overwhelming attack' if it retaliates against strike
+
+*2026-12-28 15:30｜Brad Ryan*
+
+Donald Trump says the US will carry out a "crippling, devastating and overwhelming attack" on Cuba if it attempts to retaliate against Monday's strike on its capital, Havana.
+
+標籤：War、World Politics
+
+
+---
 ### Man missing after boat capsizes in Murray River, New South Wales
 
 *2026-12-28 13:01*
@@ -66,11 +76,11 @@ A local business and animal refuge in the tiny town of Silverton is facing closu
 
 
 ---
-### Live: US launches 'precision strike' against Cuba
+### US launches 'precision strike' against Cuba - as it happened
 
 *2026-12-28 07:22｜Georgie Hewson and Tessa Flemming*
 
-President Donald Trump says US forces have launched a "precision strike" against Cuba, destroying a military facility and shipyard in Havana. Follow live.
+President Donald Trump says US forces have launched a "precision strike" against Cuba, destroying a military facility and shipyard in Havana. Look back on our coverage.
 
 標籤：Unrest, Conflict and War、World Politics
 
@@ -233,13 +243,3 @@ Beau Greaves makes history at Alexandra Palace, becoming the first woman to reac
 It could be some time before the true number of customers affected by a series of high-profile cyber attacks is known, a cybersecurity expert says.
 
 標籤：Cyber Security
-
-
----
-### The card or cash dilemma in the cyber attack world
-
-*2026-12-28 02:16｜Nassim Khadem*
-
-While governments around the world are advising people to stock up on cash and food supplies, Australia's government was urging people not to panic in the lead-up to Christmas.
-
-標籤：Financial Markets、Consumer Protection、Consumer Confidence、Business and Industry Regulation、Small Businesses、Businesses、Company News、Federal Government、Cyber Security、Cyber Crime

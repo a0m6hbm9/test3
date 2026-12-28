@@ -136,114 +136,6 @@
 
 
 ---
-### 警追缉失车酿4车连撞 2男落网警疑走火伤腿
-
-*2026-12-27 14:58｜Jeeridyne*
-
-（古晋27日讯）警方追缉一辆失窃轿车时，因车内嫌犯拒绝停车，双方展开追逐，最终在火车路发生涉及4辆汽车的交通事故。
-
-两名男嫌犯当场落网，一名警员则在执行逮捕行动时，疑因佩枪意外走火，导致右大腿受伤。
-
-古晋副警区主任美斌警监今日证实，警方已逮捕两名分别27岁及30岁本地男子，他们涉嫌偷窃车辆及妨碍公务员执行职务。
-
-他说，事发于今日上午11时30分，警方在执行防范罪案巡逻任务时，在海唇街发现一辆行迹可疑的宝腾威拉轿车。经初步查询，证实该轿车早前在巴达旺警区管辖的十哩地区报失。
-
-警方随即指示嫌犯将轿车停靠路旁，惟嫌犯拒绝停车，双方随后展开追逐，并在火车路发生交通事故，涉及警车、嫌犯所驾驶的轿车及另外两辆民用车辆。
-
-美斌指出，警方在执行逮捕行动期间，一名警员疑因随身佩枪意外走火，导致右大腿中弹受伤。伤者随后被送往砂中央医院接受治疗，目前情况稳定。
-
-警方在行动中也起获一辆宝腾威拉轿车，以及数件疑用于偷窃车辆的工具。
-
-经查，两名嫌犯均拥有多项刑事及毒品相关前科，初步尿液检测结果也显示，两人均对安非他命（Amphetamine）及甲基安非他命（Methamphetamine）呈阳性反应。
-
-警方援引《刑事法典》第186条文（妨碍公务员执行职务）展开调查，一旦罪成，可被判处最高2年监禁或最高1万令吉罚款，或两者兼施。
-
-警方也援引《1987年陆路交通法令》第42（1）条文（鲁莽及危险驾驶）调查此案。初犯者一旦罪成，可被判处最高5年监禁及5000令吉至1万5000令吉罚款，同时至少5年内丧失持有或申请驾驶执照资格。
-
-至于偷窃车辆案件，警方则援引《刑事法典》第379A条文展开调查，一旦罪成，可被判处1年至7年监禁，并可另加罚款。
-
-目前，两名嫌犯被扣押在古晋中央警局扣留所。警方将于明日（28日）援引《刑事法典》第117条文，向推事庭申请延扣两人，以协助进一步调查，并查明他们是否涉及其他刑事案件。
-
-美斌呼吁，任何掌握此案相关线索的公众，可联络查案官洛格斯瓦拉警长（Insp Logeswara），电话号码为018-2914239，或致电古晋警区行动室，电话号码为082-244444。
-
-警方同时劝请公众勿作出任何可能影响案件调查的揣测，并欢迎民众积极提供罪案情报，与警方携手打击犯罪，共同维护社会安全及公共秩序。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fbd4eb46d-f376-4d08-a16f-2de91712ac57.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F8ec54687-8d49-47bd-b875-8d6b40a0726c.jpeg&q=75"></div>
-
-
----
-### Lima anggota kru syarikat penerbangan positif dadah di Lapangan Terbang Soekarno-Hatta
-
-*2026-12-27 14:15｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2FWATERMARK-TVS-DO-NOT-DELETE-2026-09-07T112149.282.jpg&q=75"></div>
-
-TANGERANG (Banten), 27 Dis: Lima anggota kru syarikat penerbangan didapati positif dadah menerusi ujian air kencing yang dijalankan di Lapangan Terbang Antarabangsa Soekarno-Hatta di Tangerang, Banten, pada Sabtu, dalam operasi polis yang melibatkan saringan terhadap 153 individu, lapor agensi berita ANTARA.
-
-Operasi itu menyasarkan juruterbang dan kru kabin bagi membantu memastikan keselamatan penerbangan, kata Ketua Polis Lapangan Terbang Soekarno-Hatta Pesuruhjaya Kanan Handrio Wicaksono.
-
-“Operasi ini bertujuan memastikan anggota kru bebas daripada pengaruh dadah agar penumpang dapat melakukan perjalanan dengan selamat dan selesa,” katanya.
-
-Daripada 153 anggota kru yang menjalani saringan, 148 didapati negatif manakala lima lagi positif, katanya sambil menegaskan yang pihak berkuasa turut menjalankan pemeriksaan terhadap lima individu berkenaan serta pemeriksaan lanjut.
-
-Polis juga menyelaras tindakan dengan syarikat penerbangan berhubung kemungkinan tindakan disiplin, memohon penilaian daripada Badan Narkotik Nasional (BNN) serta menyiasat sumber bahan yang disyaki sebagai dadah itu.
-
-Operasi bersepadu berkenaan diketuai Brig. Jen. Polis Sunario daripada Direktorat Jenayah Narkotik Jabatan Siasatan Jenayah Polis Nasional dan membabitkan lebih 100 anggota daripada beberapa agensi, kata Handrio.
-
-Penugasan itu melibatkan 31 anggota polis lapangan terbang, 62 anggota narkotik Polis Metro Jaya dan lapan anggota unit perubatan serta kesihatannya.
-
-Operasi itu turut disertai 10 anggota Badan Narkotik Nasional Kota Tangerang, 12 pegawai keselamatan lapangan terbang, 12 pegawai pihak berkuasa lapangan terbang serta 13 pegawai Direktorat Kelayakan Udara dan Operasi Pesawat Udara.
-
-Handrio menggesa orang ramai agar melaporkan sebarang kegiatan penyalahgunaan atau pengedaran dadah yang disyaki kepada anggota penguat kuasa berhampiran atau menerusi talian kecemasan percuma Polis Nasional di 110 yang beroperasi 24 jam.
-
-“Ayuh kita bekerjasama memerangi pengedaran dadah haram dan melindungi generasi akan datang daripada kesan buruk dadah,” katanya. -TVS
-
-
----
-### Jaringan lewat Okwuosa hadiah tiga mata buat Kuching City
-
-*2026-12-27 14:28｜Luqman Muhammad*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-26-2.png&q=75"></div>
-
-KUCHING, 27 Dis: Kuching City FC mencatat kemenangan dramatik 3-2 ke atas Star City FC dalam aksi Liga Super selepas jaringan lewat James Okwuosa memastikan tiga mata menjadi milik pasukan tuan rumah di Stadium Taha Ariffin, sebentar tadi.
-
-Dalam perlawanan yang menyaksikan kedua-dua pasukan saling berbalas jaringan, Star City FC terlebih dahulu membuka tirai jaringan menerusi Endrick Dos Santos pada minit ke-13.
-
-Star City FC kembali menambah dereta tuan rumah apabila Pedro Henrique Oliveira menyempurnakan sepakan penalti pada minit ke-30.
-
-Kuching City FC bagaimanapun bangkit mencari gol pembukaan menerusi sepakan penalti Ajdin Mujagic pada minit ke-33 sebelum Joao Pedro menyamakan kedudukan , tujuh minit kemudian.
-
-Ketika perlawanan seakan berakhir dengan keputusan seri, James Okwuosa muncul wira Kuching City FC apabila meledak gol kemenangan pada minit ke-90.
-
-Kemenangan itu menyaksikan Kuching City FC menamatkan perlawanan dengan keputusan 3-2 di hadapan 3,532 penonton yang hadir menyaksikan aksi berkenaan. -TVS
-
-
----
-### Kerajaan pastikan sebanyak mungkin hasil negara dikembalikan kepada rakyat - PM Anwar
-
-*2026-12-27 13:51｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-16.jpg&q=75"></div>
-
-KUALA LUMPUR, 27 Dis: Kerajaan MADANI akan sentiasa mengambil pendekatan yang memastikan sebanyak mungkin hasil negara dikembalikan kepada rakyat, kata Perdana Menteri Datuk Seri Anwar Ibrahim.
-
-Anwar berkata sejak menggalas amanah mentadbir negara pada penghujung 2022 sehingga kini, beliau dan pasukan telah berusaha keras membetulkan kepincangan sistem pentadbiran, membanteras rasuah yang telah berakar serta memulihkan ribuan infrastruktur awam yang sekian lama terbiar, rosak dan daif.
-
-Beliau berkata dalam tempoh empat tahun itu, sekolah yang terbengkalai sekian lama berjaya disiapkan, klinik daif dinaik taraf, elaun yang bertahun-tahun tidak disemak juga dinaikkan, selain bangunan warisan turut dipulihkan sebagai lambang jati diri dan kebanggaan negara.
-
-“Saya tidak mahu mewariskan masalah yang sama kepada generasi mendatang. Selagi diberi amanah, selagi itulah kita akan bekerja, terus membetulkan yang pincang dan menyelesaikan yang tertangguh demi Malaysia yang lebih baik.
-
-“Kita berbangga dengan bangunan pencakar langit, megah dengan projek berbilion ringgit dan gah melaungkan hidup Melayu, tetapi tandas untuk anak-anak kita di sekolah pun sanggup dibiarkan rosak bertahun-tahun lamanya,” kata beliau menerusi hantaran di Facebook, hari ini.
-
-Perdana Menteri dalam hantaran sama turut menempelak pemimpin yang diberi amanah tetapi sanggup menjarah khazanah negara demi kekayaan sendiri.
-
-“Sehinggakan selipar yang dipakai pun berharga ribuan ringgit, namun sanggup membiarkan institusi rakyat seperti FELDA dan Tabung Haji dirosakkan, rumah rakyat dan sekolah terbengkalai, manakala klinik, hospital dan pasar kekal daif dan usang,” kata beliau. -TVS
-
-
----
 ### Polis kesan suspek kes tembakan dua premis di Pakan
 
 *2026-12-28 04:17｜TVS*
@@ -271,6 +163,134 @@ Beliau berkata, siasatan masih diteruskan bagi mengenal pasti individu yang terl
 Bagaimanapun, kedua-dua insiden disiasat secara berasingan dan polis belum membuat sebarang kesimpulan mengenai kemungkinan wujud kaitan antara kedua-duanya.
 
 “Saya menggesa orang ramai yang mempunyai maklumat supaya menghubungi IPD Julau atau balai polis berhampiran serta tidak menyebarkan spekulasi yang boleh menjejaskan siasatan,” ujarnya.-TVS
+
+
+---
+### 紫辉阁新春布施送暖 吻龙雅沙再也60户受惠
+
+*2026-12-28 04:35｜Jeeridyne*
+
+（古晋28日讯）新春未至，温情先行！晋汉省德教会紫辉阁昨日分别前往吻龙及雅沙再也，派发2027丁未年新春布施礼盒及红包，让当地约60户贫困及弱势家庭受惠，提前感受农历新年的喜悦与温暖。
+
+吻龙及雅沙再也是紫辉阁今年在晋汉省六个乡镇展开新春布施活动的首两站。
+
+紫辉阁新春布施大会筹委会主席谢玶豪在雅沙再也中公体育馆举行布施仪式上致词时指出，布施不仅是物资上的给予，更是心灵上的关怀；行善不在于付出多少，而在于是否拥有一颗愿意奉献的心。
+
+他说，紫辉阁深入乡区展开布施活动，希望将关怀送到社区每个角落，不让任何有需要家庭因距离而被忽略。
+
+“农历新年是充满喜悦、团圆与希望的佳节，但在欢庆新年的同时，社会上仍有不少家庭需要关怀与援助。”
+
+因此，紫辉阁多年来坚持举办新春布施活动，希望在佳节来临之际，将温暖、祝福及实质援助送到有需要家庭手中，让他们感受到社会关爱。
+
+谢玶豪也感谢善心人士、热心商家、社会贤达及各界人士慷慨支持，让紫辉阁得以凝聚社会力量，将善心化为实际行动，惠及更多弱势家庭。
+
+他同时感谢参与筹备及执行工作的德长、同德及义工们，不辞劳苦地协助筹募、整理物资及安排各布施站的工作，充分体现德教会慈悲济世、行善积德精神。
+
+“一人行善，力量有限；众人行善，温暖无限。”
+
+他希望大家继续秉持德教会宗旨，以德化人、以善为本，让爱心延续，让慈悲传递。
+
+另一方面，雅沙再也社区领袖代表甲必丹蔡锦强致词时，感谢紫辉阁每年在农历新年来临之际举办布施活动，关怀当地各族贫困及弱势家庭，让他们也能欢度佳节。
+
+他表示，这项善举值得肯定与学习，并鼓励当地社区组织及JKKK以紫辉阁为榜样，积极推动社区关怀工作，共同营造充满温情的社会。
+
+雅沙再也本曼查杨慈德也率领当地各区甲必丹及市议员出席活动，共同主持布施礼盒及红包派发仪式。
+
+较早前，紫辉阁一众领导在谢玶豪及总务彭国良等人带领下，前往吻龙福德天圣宫亲善大会堂，向当地受惠家庭派发近30份新春布施礼盒及红包。
+
+吻龙福德天圣宫理事会主席汪木传、文书杨六亿及甲必丹杨立现也受邀主持派发仪式，共同将新春祝福与关怀送到受惠家庭手中。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-7.15.27-PM.jpeg&q=75"></div><p align="center"><em>紫辉阁新春佈施筹委会在雅沙再也佈施大会上合影。</em></p>
+
+
+---
+### Gerawat hargai kepercayaan Premier Sarawak, amanah turut bawa makna buat Orang Ulu
+
+*2026-12-28 01:08｜更新：2026-12-28 01:11｜Muqri Aziz*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F10%2FWATERMARK-TVS-DO-NOT-DELETE-1.png&q=75"></div>
+
+MIRI, 28 Dis: Menteri di Jabatan Premier Sarawak (Imigresen, Buruh dan Keselamatan), Datuk Gerawat Gala menyifatkan pelantikannya sebagai Menteri penuh dalam Kabinet Sarawak sebagai satu penghormatan besar yang turut membawa makna kepada seluruh masyarakat Orang Ulu.
+
+Beliau berkata kepercayaan yang diberikan Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg bukan sahaja satu pengiktirafan peribadi, malah penghargaan kepada masyarakat Orang Ulu yang selama ini bersama-sama mendukung perjuangan beliau.
+
+“Saya amat bersyukur dan berbesar hati atas kepercayaan yang diberikan oleh YAB Premier Sarawak. Penghargaan ini juga milik seluruh masyarakat yang telah bersama-sama mendukung perjuangan kita selama ini.
+
+“Semoga saya terus diberikan hikmat, kekuatan dan kerendahan hati untuk menggalas amanah ini demi kesejahteraan seluruh rakyat Sarawak,” menurutnya menerusi hantaran di Facebook semalam.
+
+Pelantikan Gerawat sebagai Menteri penuh turut mencatat sejarah apabila masyarakat Orang Ulu kembali mempunyai perwakilan pada peringkat itu dalam Kabinet Sarawak selepas penantian selama 40 tahun.
+
+Kali terakhir masyarakat Orang Ulu mempunyai wakil sebagai Menteri penuh ialah menerusi mendiang Datuk Seri Joseph Balan Seling yang memegang portfolio Kerajaan Tempatan Sarawak dari 1978 hingga 1986.
+
+Premier Sarawak dilaporkan menyifatkan pelantikan itu sebagai pengiktirafan kepada masyarakat Orang Ulu serta satu perkembangan penting dalam peranan komuniti berkenaan dalam pentadbiran negeri.
+
+Gerawat akan dibantu seorang timbalan menterinya iaitu Dato Rolland Duat Jubin yang memegang portfolio Buruh dan Keselamatan. – TVS
+
+
+---
+### Ibrahim Baki dahului senarai Istiadat Angkat Sumpah Kabinet Sarawak
+
+*2026-12-28 05:13｜Luqman Muhammad*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-28-at-1.07.02-PM-2.jpeg&q=75"></div>
+
+KUCHING, 28 Dis: Ahli Dewan Undangan Negeri (ADUN) Satok, Datuk Ibrahim Baki mendahului istiadat pengurniaan surat pelantikan dan angkat sumpah Ahli Majlis Mesyuarat Kerajaan Negeri dan Timbalan Menteri Sarawak apabila mengangkat sumpah sebagai Menteri II Tenaga dan Ekonomi Baharu.
+
+Istiadat yang berlangsung di Dewan Istiadat, Astana Negeri, hari ini disempurnakan di hadapan Yang di-Pertua Negeri Sarawak, Tun Pehin Sri Dr Wan Junaidi Tuanku Jaafar.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg turut menyaksikan istiadat berkenaan.
+
+Istiadat kemudian diteruskan dengan ADUN Kemena, Dato Sri Dr Stephen Rundi Utom yang mengangkat sumpah sebagai Menteri Industri Makanan, Komoditi dan Pembangunan Pertanian.
+
+Turut mengangkat sumpah ialah ADUN Sebuyau, Dato Sri Julaihi Narawi sebagai Menteri Utiliti dan Telekomunikasi, diikuti ADUN Asajaya, Dato Sri Abdul Karim Rahman Hamzah sebagai Menteri Perdagangan, Perindustrian, Industri Kreatif dan Pembangunan Usahawan.
+
+Sementara itu, ADUN Tarat, Dato Sri Roland Sagah Wee Inn dilantik sebagai Menteri Pendidikan, Inovasi dan Pembangunan Bakat, manakala ADUN Kuala Rajang, Datuk Len Talif Salleh menggalas portfolio Menteri Digital dan Komunikasi.
+
+ADUN Marudi, Datuk Dr Penguang Manggil pula dilantik sebagai Menteri Pelancongan, Seni dan Budaya, sementara ADUN Piasau, Datuk Sebastian Ting Chiew Yew mengangkat sumpah sebagai Menteri Belia dan Sukan.
+
+Turut mengangkat sumpah ialah ADUN Samariang, Datuk Sharifah Hasidah Sayeed Aman Ghazali sebagai Menteri Undang-Undang dan Pembangunan Sosial.
+
+ADUN Kakus, Dato Sri John Sikie Tayai pula dilantik sebagai Menteri di Jabatan Premier Sarawak (Undang-Undang dan Hak Adat Bumiputera), manakala ADUN Mulu, Datuk Gerawat Gala menggalas portfolio Menteri di Jabatan Premier Sarawak (Imigresen, Buruh dan Keselamatan).
+
+Istiadat seterusnya menyaksikan seramai 33 Timbalan Menteri mengangkat sumpah jawatan di hadapan Yang di-Pertua Negeri sebelum menandatangani surat cara pelantikan masing-masing.
+
+Istiadat berkenaan menandakan penyempurnaan proses pelantikan barisan baharu Kabinet Sarawak bagi penggal pentadbiran akan datang.
+
+Turut hadir isteri Tun Wan Junaidi, Toh Puan Datuk Patinggi Fauziah Mohd Sanusi, anakanda kepada Premier Sarawak, Dayang Norjihan serta dif-dif kenamaan yang lain.
+
+
+---
+### Limbang sasar hampir dua juta pengunjung tahun ini
+
+*2026-12-28 02:42｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG20261226221945_01.jpg.jpeg&q=75"></div>
+
+LIMBANG, 28 Dis: Limbang dijangka merekodkan kehadiran hampir dua juta pengunjung tahun ini menerusi dua pintu masuk utama iaitu Pandaruan dan Tedungan serta laluan udara, sekali gus menjadikan daerah itu antara penyumbang penting kepada kemasukan pelancong ke Sarawak.
+
+Ahli Dewan Undangan Negeri (ADUN) Bukit Kota, Datuk Dr Abdul Rahman Ismail berkata, kedudukan strategik Limbang yang terletak di laluan antara Malaysia, Brunei Darussalam dan Sabah memberikan kelebihan kepada daerah itu untuk berkembang sebagai destinasi pelancongan serantau.
+
+Menurutnya, Limbang mempunyai pelbagai produk pelancongan menarik yang berpotensi diketengahkan bagi menarik lebih ramai pelancong domestik dan antarabangsa.
+
+“Ini merupakan satu perkembangan yang sangat baik kerana pertubuhan bukan kerajaan (NGO) turut memainkan peranan dalam membantu mempergiat sektor pelancongan di Limbang.
+
+“Kita berharap lebih banyak pihak tampil mempromosikan Limbang sebagai destinasi pelancongan kerana daerah ini mempunyai banyak produk menarik untuk diketengahkan,” katanya.
+
+Beliau berkata demikian ketika ditemui media pada Malam Kebudayaan Trip Border Borneo yang diadakan bagi meraikan kehadiran 20 pelancong dari Melaka dan Negeri Sembilan, malam tadi.
+
+Turut hadir ialah Pengurus Stesen RTM Limbang, Idzham Hadi Sidik serta Pengerusi Kelab Zumba Padang Limbang, Julia Ali.
+
+Antara produk pelancongan yang menjadi tarikan di Limbang termasuk Esplanade Limbang, Lumpur Bebuak, Jeti Santaba dan Taman Tasik Bukit Mas, selain kraftangan, tenunan tradisional serta pelbagai makanan tempatan.
+
+Dr Abdul Rahman berkata, penglibatan NGO dalam menganjurkan aktiviti dan pakej pelancongan seumpama itu merupakan satu perkembangan positif yang mampu membantu memperluas promosi serta merancakkan industri pelancongan tempatan.
+
+Dalam masa sama, beliau menggalakkan masyarakat setempat agar sentiasa bersedia menerima kehadiran pelancong dengan mengamalkan budaya sopan santun serta menawarkan perkhidmatan dan produk tempatan yang berkualiti.
+
+Katanya, perkembangan sektor pelancongan bukan sahaja meningkatkan daya tarikan Limbang, malah berpotensi memberikan limpahan ekonomi kepada penduduk setempat, khususnya pengusaha kraftangan, makanan dan perkhidmatan pelancongan.
+
+Beliau optimis sektor pelancongan Limbang akan terus berkembang menjelang 2027 menerusi usaha promosi berterusan serta kerjasama erat semua pihak.
+
+Sementara itu, rombongan seramai 20 pelancong dari Melaka dan Negeri Sembilan, termasuk seorang pelancong warga Thailand, berpeluang mengunjungi beberapa destinasi menarik di Limbang, Brunei Darussalam dan Labuan sepanjang program lawatan selama lima hari itu.-TVS
 
 
 ---
@@ -457,30 +477,6 @@ Bagaimanapun, kedua-dua insiden disiasat secara berasingan dan polis belum membu
 针对她与受委为顾问的前砂妇女、儿童及社区和谐发展部长拿督斯里花蒂玛阿都拉的合作，莎丽花表示，她将会借重花蒂玛丰富的经验，向对方寻求意见与指导。
 
 莎丽花在部门内将获得三名副部长协助，分别是负责法律事务的拿督程明智、负责福利事务的拿督亨利吉纳，以及负责社区福祉事务的拿督陈冠勋。
-
-
----
-### Gerawat hargai kepercayaan Premier Sarawak, amanah turut bawa makna buat Orang Ulu
-
-*2026-12-28 01:08｜更新：2026-12-28 01:11｜Muqri Aziz*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F10%2FWATERMARK-TVS-DO-NOT-DELETE-1.png&q=75"></div>
-
-MIRI, 28 Dis: Menteri di Jabatan Premier Sarawak (Imigresen, Buruh dan Keselamatan), Datuk Gerawat Gala menyifatkan pelantikannya sebagai Menteri penuh dalam Kabinet Sarawak sebagai satu penghormatan besar yang turut membawa makna kepada seluruh masyarakat Orang Ulu.
-
-Beliau berkata kepercayaan yang diberikan Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg bukan sahaja satu pengiktirafan peribadi, malah penghargaan kepada masyarakat Orang Ulu yang selama ini bersama-sama mendukung perjuangan beliau.
-
-“Saya amat bersyukur dan berbesar hati atas kepercayaan yang diberikan oleh YAB Premier Sarawak. Penghargaan ini juga milik seluruh masyarakat yang telah bersama-sama mendukung perjuangan kita selama ini.
-
-“Semoga saya terus diberikan hikmat, kekuatan dan kerendahan hati untuk menggalas amanah ini demi kesejahteraan seluruh rakyat Sarawak,” menurutnya menerusi hantaran di Facebook semalam.
-
-Pelantikan Gerawat sebagai Menteri penuh turut mencatat sejarah apabila masyarakat Orang Ulu kembali mempunyai perwakilan pada peringkat itu dalam Kabinet Sarawak selepas penantian selama 40 tahun.
-
-Kali terakhir masyarakat Orang Ulu mempunyai wakil sebagai Menteri penuh ialah menerusi mendiang Datuk Seri Joseph Balan Seling yang memegang portfolio Kerajaan Tempatan Sarawak dari 1978 hingga 1986.
-
-Premier Sarawak dilaporkan menyifatkan pelantikan itu sebagai pengiktirafan kepada masyarakat Orang Ulu serta satu perkembangan penting dalam peranan komuniti berkenaan dalam pentadbiran negeri.
-
-Gerawat akan dibantu seorang timbalan menterinya iaitu Dato Rolland Duat Jubin yang memegang portfolio Buruh dan Keselamatan. – TVS
 
 
 ---

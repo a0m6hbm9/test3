@@ -1,3 +1,317 @@
+### 新加坡渣打银行数码银行服务中断至少七小时后恢复
+
+*2026-12-28 23:28｜8world*
+
+摘要：新加坡渣打银行的数码银行服务在中断至少七小时后恢复运作。
+
+银行表示，截至目前的调查显示，事故与网络攻击无关。
+
+部分用户在银行宣布服务恢复后仍无法登录，记者晚上11点23分测试转账成功。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F3628722-20170327-sg-stanchart-1.jpg%3Fitok%3D0L3UT7bL&q=75"></div><p align="center"><em>渣打银行。（图：路透社）</em></p>
+
+新加坡渣打银行的数码银行服务在中断至少七小时后，今晚恢复运作。银行表示，截至目前为止的调查显示，事故与网络安全无关。新加坡渣打银行今天（28日）晚上9点23分在Facebook发文表示，所有渠道的数码银行服务已恢复运作。银行强调，保护客户及维持银行服务的韧性仍是首要任务。银行也就事故给客户造成不便致歉，并感谢客户的耐心等候和体谅。不过，仍有几名用户在晚上9点30分反映无法照常登录手机应用程序，应用程序界面显示系统正在升级。记者在晚上11点23分尝试登录手机应用程序，并成功转账。，新加坡渣打银行的网上和手机银行服务也曾在这个月5日中断，6日起陆续恢复，直到7日才全面恢复。
+
+標籤：渣打银行、standard chartered bank、服务中断、数码银行
+
+
+---
+### 穿短裤上课遭提醒 疑似外籍交换生反呛马国讲师
+
+*2026-12-28 23:29｜8world*
+
+摘要：马来西亚拉曼大学双溪龙校区一名疑似中国交换生因穿短裤上课，被讲师提醒后发生言语冲突。
+
+网传视频显示，学生质问“谁规定要穿长裤”，讲师则称自己没有提高声量。
+
+校方衣着指南规定，学生不得穿短裤和拖鞋进入课室等学术场所；事件引发对大学衣着规范和外籍学生适应问题的讨论。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F2812utar.jpg%3Fitok%3DL1j3Aanf&q=75"></div>
+
+网上流传视频画面显示，讲师询问一名男生为何穿短裤进课室。（图：网络）
+
+马来西亚雪兰莪州一所大学近日发生课堂争执，一名据信来自中国的交换生因穿短裤上课遭讲师提醒，反呛“谁规定要穿长裤？”，双方发生言语冲突。事发视频在网上流传，引发热议。 马国《东方日报》报道，事件发生在拉曼大学（Universiti Tunku Abdul Rahman，简称UTAR）双溪龙校区。 网上流传的视频显示，讲师以英语询问男生为何穿短裤上课，男生随即用华语反问：“是谁规定在校内要穿长裤？我又不知道，我第一次来啊！” 讲师似乎听不懂华语，随后向其他学生询问男生说了什么，以及他是否在生气。 男生接着质问讲师为何态度如此凶狠，还指责对方瞪着自己。讲师则向全班学生强调，自己并没有提高声量。
+
+拍摄视频的学生事后将片段放上网，并指出根据校方规定，学生不得穿短裤进入课室上课。 据了解，拉曼大学的学生衣着指南规定，学生在校园内须穿着整齐得体，不得穿短裤及拖鞋进入课室等学术场所。 事件也引发网民对大学衣着规范，以及外籍学生是否了解当地校园规定的讨论。
+
+標籤：短裤、拉曼大学、争执、穿着
+
+
+---
+### 32岁男子失踪 最后现身宏茂桥3道一带
+
+*2026-12-28 23:28｜8world*
+
+摘要：一名32岁男子Mui Wai Choon失踪，警方呼吁公众提供线索，协助寻找他的下落。
+
+男子最后一次被人看见是在今天（28日）下午1点半左右，地点是宏茂桥3道第133座组屋附近。他当时身穿黄色T恤和黑色裤子。
+
+知情人士可拨打警方热线1800-255-0000或上网提供线索，所有资料将严格保密。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fmissing_man_20261228.png%3Fitok%3D7wqWVJHT&q=75"></div>
+
+一名32岁男子Mui Wai Choon失踪，警方呼吁公众提供线索，协助寻找他的下落。（图：新加坡警察部队）
+
+一名32岁男子Mui Wai Choon失踪，警方呼吁公众提供线索，协助寻找他的下落。
+
+警方今晚（28日）发文告说，男子最后一次被人看见是在今天下午1点半左右，地点是宏茂桥3道第133座组屋附近。他当时身穿黄色T恤和黑色裤子。
+
+知情人士可拨打警方热线1800-255-0000，或通过警方网站提供线索。所有资料将严格保密。
+
+標籤：失踪人口、寻人启事、宏茂桥、missing person、Ang Mo Kio、singapore police force
+
+
+---
+### 德光岛附近海域发现浮尸 死者为马国男子 三天前已离境
+
+*2026-12-28 23:04｜8world*
+
+摘要：德光岛附近海域发现一具浮尸，死者是一名21岁的马来西亚籍男子。
+
+警方上星期六（26日）下午3点左右接获通报，指德光岛附近海域发现一具浮尸。警员到场后从水中捞起遗体，男子在现场被证实已死亡。
+
+出入境记录显示，男子已在上星期三（23日）离开新加坡，过后便没有入境记录。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_231047.png%3Fitok%3D8sscAJpk&q=75"></div><p align="center"><em>德光岛附近海域。（图：谷歌地图）</em></p>
+
+德光岛附近海域发现一具浮尸，死者是一名21岁的马来西亚籍男子。出入境记录显示，男子在遗体被发现的三天前就已离开新加坡，过后便没有入境记录。
+
+警方答复《8视界新闻网》询问时表示，在上星期六（26日）下午3点左右接获通报，指德光岛附近海域发现一具浮尸。
+
+警员到场后从水中捞起遗体，男子在现场被证实已死亡。
+
+出入境记录显示，男子已在上星期三（23日）离开我国，过后便没有入境记录。
+
+標籤：德光岛、Pulau tekong、浮尸、floating body
+
+
+---
+### 曾被关在路边笼里 柴犬获救后首露“笑容”
+
+*2026-12-28 22:50｜8world*
+
+摘要：一只早前被关在友诺士路边笼里的柴犬，在获救后逐渐放下戒心，首次露出“笑容”。
+
+义工发现柴犬的饮用水肮脏，狗笼还遭午后阳光直射。在爱狗协会和国家公园局介入后，狗主同意将柴犬交给协会照顾。
+
+动物救援人士将于明年1月接手照顾柴犬，并为它寻找新家。协会希望新主人能让它自由活动，不再把它关进笼里，并耐心等待它主动亲近人。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F01_noelle_smiling_hero_image.png%3Fitok%3D4atlApg0&q=75"></div>
+
+柴犬Noelle获救后主动靠近义工，让他抚摸，还露出“笑容”。（图：Facebook/Chained Dog Awareness in Singapore）
+
+一只早前被关在友诺士路边笼里的柴犬，获本地爱狗协会收留后，头三天只要身边有人在身边，就显得十分退缩。昨天（27日）早上，它在义工Jared的耐心陪伴下，主动凑到他身旁，让他抚摸，还露出获救以来的第一个“笑容”。
+
+爱狗协会Chained Dog Awareness in Singapore（CDAS）昨天在Facebook发文说，这只母柴犬约两岁半，协会采纳网民的建议，为它取名Noelle。目前，协会正为它寻找新家。
+
+谈到Noelle的变化，协会说：“让我们印象深刻的是，它主动靠了过来，也在他的抚摸下感到安心。”
+
+协会也表示，The Good Dog Project为获救的狗儿提供安全的栖身之所，让它们能够按照自己的节奏康复和适应。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F2_noelle_beside_volunteer.png%3Fitok%3DUeZPq9W-&q=75"></div>
+
+Noelle仰着头，让义工抚摸颈部。（图：Facebook/Chained Dog Awareness in Singapore）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F6_roadside_cage.png%3Fitok%3DNPVTa_qW&q=75"></div>
+
+Noelle早前被关在友诺士路边的铁笼里。（图：Facebook/Chained Dog Awareness in Singapore）
+
+爱狗协会上星期二（22日）发文说，从前一天起，陆续有网民在有关这只柴犬的贴文中标记协会。
+
+义工当天早上10点30份到场查看时，获悉柴犬早在19日或20日就被人发现关在那里。当时狗主身在国外，柴犬由狗主的一名朋友代为照顾。
+
+义工发现，柴犬的饮用水肮脏，狗粮散落在地上，午后的阳光还会直射狗笼。现场一名工人告诉义工，柴犬没有被带出去散步。
+
+义工提出暂时照顾柴犬，直到狗主回国，也建议把狗笼移到有遮蔽的地方，或请附近设有冷气的宠物美容店暂时收留柴犬数小时。义工希望直接与狗主或工人的老板沟通，但起初未能达成共识。
+
+协会随后向国家公园局（NParks）属下的动物与兽医事务组（AVS）通报此事。
+
+一名动物与兽医事务组官员在上午11点半过后抵达现场，和义工一起劝说工人转移柴犬。工人征得老板同意后，将柴犬带到店内的一间冷气房。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F07_noelle_cage_kibble.png%3Fitok%3DQg4UPbYL&q=75"></div>
+
+狗粮散落在笼子里。爱狗协会说，柴犬的饮用水也很脏。（图：Facebook/Chained Dog Awareness in Singapore）
+
+协会隔天（23日）透露，国家公园局代为联系狗主，询问能否由协会收留柴犬，并为它寻找新家。狗主随后同意将柴犬交给协会。
+
+协会忆述，Noelle准备下车时仍十分紧张，眼神中流露出恐惧。负责接送它的Uncle John轻轻安抚它后，将它抱下车。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fjohn%2520noelle1.png%3Fitok%3DPaGs9cIb&q=75"></div>
+
+负责接送柴犬的John抱着获救后的Noelle。（图：Facebook/Chained Dog Awareness in Singapore）
+
+鉴于Noelle过去曾被关在笼里，协会希望新主人能让它在家中自由活动，不再把它关进笼里。
+
+协会也希望新主人能耐心对待Noelle，多给它一些时间，让它在准备好后主动亲近人。
+
+动物救援人士Peh Sue Ann将于明年1月接手照顾Noelle，并为它寻找新家。有意领养的公众可直接与她联系。
+
+標籤：柴犬、领养宠物、动物救援、新加坡爱狗协会、国家公园局、Shiba Inu、dog adoption
+
+
+---
+### 特朗普称古巴军事行动成功 指其武器构成威胁
+
+*2026-12-28 22:29｜8world*
+
+摘要：特朗普称美军对古巴发动精准军事打击，摧毁当地攻击型无人机，行动“圆满成功”。
+
+他指古巴武器系统对美国构成直接且迫在眉睫的威胁，但未透露太多武器细节。
+
+特朗普还指古巴为俄罗斯、中国和伊朗等提供间谍活动基地，并称历任美国总统早该采取军事行动。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--S8xLPI_L--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F28%2Fw_1.jpg%3Fitok%3D1vifVTGy&q=75"></div>
+
+特朗普在佛罗里达州海湖庄园召开记者会。（图：路透社）
+
+美国总统特朗普表示，美军对古巴发动的军事打击取得圆满成功，并指古巴的武器系统对美国构成直接且迫在眉睫的威胁。
+
+特朗普在佛罗里达州海湖庄园召开记者会，战争部长赫格塞斯、国务卿卢比奥和参谋长联席会议主席凯恩也在场。
+
+特朗普声称，古巴是美国在西半球面临的最严重威胁。随着现代战争技术的发展，美方不能任由来自古巴的新致命威胁持续下去。
+
+他说，古巴秘密研发和测试的武器包括无人机、导弹和无人水下攻击系统，其中包括极为先进的鱼雷。美方将查明这些武器的来源。
+
+特朗普指出，乌克兰战争已凸显无人机作战的危险性和杀伤力，美国绝不能容忍敌对政权在能够打击美国本土的范围内研发这类武器，也不会允许古巴获得鱼雷或其他试图获取的武器。
+
+特朗普说，美军对古巴实施精准打击，哈瓦那港口的进攻性武器已被彻底摧毁。他也在记者会上展示据称是相关武器的照片，并赞扬美军的表现。
+
+他警告，古巴如果采取报复行动，将是最愚蠢的做法，并将遭到“前所未见的猛烈反击”。
+
+特朗普也指责古巴长期为美国的对手提供活动据点，让俄罗斯、中国和伊朗等国利用古巴作为从事间谍活动的基地，同时庇护美国的敌人，助长反美运动。
+
+他也指古巴政府让人民数十年来饱受苦难，并将国家变成一座监狱。
+
+特朗普声称，这种情况如今已经结束，并指美国历任总统早就应该对古巴采取军事行动。
+
+他说，卢比奥早前同古巴领导人通话，阐述如何为古巴人民实现“崭新而自由的未来”。
+
+特朗普强调，美国的耐心是有限的，美方希望古巴成为一个开放、自由的国家，并愿意在短期内继续同古巴领导人对话，但之后将采取行动。
+
+標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、古巴、Cuba
+
+
+---
+### 忠邦巴刹垃圾堆积引关注 义顺市镇会加强清理措施
+
+*2026-12-28 21:57｜8world*
+
+摘要：忠邦巴刹垃圾转运站垃圾堆积的画面在网上流传，引发公众对环境卫生的关注，义顺市镇理事会解释，事发当天的垃圾收集工作有所延误。
+
+市镇会指出，巴刹每天清晨产生大量垃圾，加上垃圾转运站空间有限，垃圾处理工作面临挑战。
+
+市镇会已更换损坏的垃圾桶、增加垃圾桶数量、改善垃圾收集安排，并加强清洁和巡查工作，同时呼吁摊贩和商家妥善丢弃垃圾。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fchong_pang_market_transit_bin_centre.jpg%3Fitok%3Dmtmfgn3x&q=75"></div>
+
+忠邦巴刹垃圾转运站垃圾堆积的画面在网上流传，引发公众对环境卫生的关注。（图：Facebook/义顺市镇理事会）
+
+忠邦巴刹垃圾转运站垃圾堆积的画面在网上流传，引发公众对环境卫生的关注。义顺市镇理事会表示，事发当天垃圾收集工作有所延误，目前已采取多项措施，包括增加垃圾桶数量、改善垃圾收集安排，以及加强清洁工作。
+
+义顺市镇理事会今天（28日）在Facebook发文表示，网传视频是在11月29日早上8点09分，在义顺环路第104和105座的忠邦巴刹垃圾转运站拍摄。
+
+当天早上的垃圾收集工作有所延误，垃圾在早上8点半前就已清理完毕，工作人员随后清洗垃圾转运站和周围区域。当时也有一些损坏的大型垃圾桶有待更换。
+
+市镇会指出，忠邦巴刹每天产生大量垃圾，尤其是凌晨3点到清晨6点之间。不过由于空间有限，要处理大量垃圾仍是一项挑战，有时会出现垃圾堆积、需要较长时间才能清理完毕的情况。
+
+市镇会也公布四张这个月24日拍摄的照片，展示垃圾转运站从清晨垃圾堆积高峰期到清理完毕的情况。
+
+照片显示，清晨6点08分，多个大型垃圾桶堆满泡沫塑料箱和纸箱等垃圾，部分垃圾也散落在地上。
+
+约十分钟后，工作人员已用帆布盖住垃圾桶，以防鸟类翻找食物，导致垃圾四处散落。
+
+到了早上7点47分，垃圾已清理完毕，多个绿色垃圾桶整齐排列，周围地面也恢复整洁。垃圾转运站内也已摆放替换后的垃圾桶。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fchong_pang_market_transit_bin_centre_0.png%3Fitok%3D9EPTrdpp&q=75"></div>
+
+市镇会公布四张12月24日拍摄的照片，展示垃圾转运站从清晨垃圾堆积高峰期到清理完毕的情况。（图：Facebook/义顺市镇理事会）
+
+市镇会说，每天清晨6点左右都会安排工作人员清理巴刹摊贩在准备营业期间产生的垃圾，并清洗大型垃圾桶。
+
+工作人员每天下午也会在垃圾转运站外摆放十个空垃圾桶，供熟食摊贩和商家使用。
+
+这些垃圾桶一般到了晚上11点左右就会装满，工作人员会将垃圾桶移入转运站，再摆放另外17个空垃圾桶，其中十个放在站外，七个放在站内靠近入口处，供凌晨3点起陆续丢弃垃圾的巴刹摊贩使用。
+
+为了改善垃圾处理情况和环境卫生，市镇会已更换损坏的大型垃圾桶，并增加垃圾桶数量，以应付大量垃圾。
+
+市镇会也调整垃圾收集安排，每天早上和下午各收集一次垃圾。市镇会也定期清洗垃圾桶、每天进行两次巡查，并加强垃圾转运站和周围区域的清洁工作。
+
+市镇会也同巴刹摊贩、熟食摊贩和商家沟通，鼓励他们妥善丢弃垃圾。
+
+市镇会表示，将继续同垃圾收集承包商、摊贩和商家紧密合作，检讨和改善垃圾处理安排，尤其是清晨的繁忙时段。
+
+市镇会也呼吁公众尽一份力，将垃圾妥善丢入垃圾桶，共同维持忠邦巴刹的环境卫生。
+
+標籤：忠邦巴刹、Chong Pang、义顺市镇理事会、Nee Soon Town Council、垃圾、rubbish、环境卫生
+
+
+---
+### 古巴宣布和美国断交
+
+*2026-12-28 22:12｜8world*
+
+摘要：美国对古巴发动军事打击后，古巴宣布同美国断绝外交关系。
+
+古巴外交部长说，古巴将要求美国外交人员限期撤离，并指美国违反国际法。
+
+古巴称武装部队已准备击退侵略，但会尽力避免军事局势升级。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2FW.jpg%3Fitok%3DyF4KKicn&q=75"></div>
+
+古巴外交部长罗德里格斯向媒体正式宣布和美国断绝外交关系。（图：路透社）
+
+美国对古巴发动军事打击后，古巴宣布和美国断绝外交关系，并表示古巴武装部队已做好准备，击退任何形式的侵略。
+
+英国广播公司BBC报道，古巴外交部长罗德里格斯（Bruno Rodríguez）在记者会上表示，袭击导致古巴和美国的外交关系破裂。古巴将设定期限，要求美国外交人员撤离古巴领土。
+
+罗德里格斯说，美国必须为违反国际法的行为作出交代，并承担责任。
+
+他指出，美国发动的军事打击规模有限，但毫无正当理由，所使用的借口更是虚假和带有诽谤性质的。
+
+他强调，古巴从未为了攻击美国而购买或研发任何进攻性武器，也不会放弃自卫的主权权利。
+
+罗德里格斯也指责美国政府试图将美国民众卷入另一场战争，造成人员伤亡。不过，古巴将尽一切可能避免军事局势升级。
+
+他指出，美方袭击的是首都哈瓦那一个人口稠密的地区，当地约有6000名居民，其中超过1000人是儿童和青少年。美方的军事行动危及这些居民的安全。
+
+罗德里格斯也提醒美国政府，国际法规定平民享有受保护的基本权利。
+
+標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、古巴、Cuba
+
+
+---
 ### 泰国25议员涉串谋操纵选举 最高法院下令停职
 
 *2026-12-28 21:14｜8world*
@@ -27,32 +341,6 @@
 如果罪名成立，25名涉案参议员将失去议席，并被禁止竞选公职十年。他们每项罪行也可被判监最长十年、罚款20万泰铢，约相等于7600新元，或两者兼施。
 
 標籤：泰国、参议院选举、串谋、操纵、参议员、停职、Thailand
-
-
----
-### 全岛泼漆留讨债字条 男子涉多起大耳窿骚扰案明面控
-
-*2026-12-28 21:00｜8world*
-
-摘要：25岁男子涉嫌在全岛各地犯下多起大耳窿骚扰案，遭警方逮捕，明天（29日）将被控上法庭。
-
-警方今天（28日）发布文告，指初步调查显示男子涉及至少七起大耳窿骚扰案。他涉嫌在好几个住宅单位泼漆，还留下追债字条。
-
-男子明天将在《放贷人法令》（Moneylenders Act 2008）下被控上法庭。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fdesign_untitled_34.png%3Fitok%3DpiQeAxH_&q=75"></div>
-
-被捕男子相信涉及至少七起泼漆、留字条的讨债行为。（图：新加坡警察部队）
-
-25岁男子涉嫌在全岛各地犯下多起大耳窿骚扰案，遭警方逮捕，明天（29日）将被控上法庭。 警方今天（28日）发布文告，指初步调查显示男子涉及至少七起大耳窿骚扰案。他涉嫌在好几个住宅单位泼漆，还留下追债字条。 警方星期天（27日）接获多起报案，金文泰警署的警员通过现场调查和警方电眼画面锁定嫌犯身份，同一天将他逮捕归案。 男子明天将在《放贷人法令》（Moneylenders Act 2008）下被控上法庭。 担任大耳窿跑腿进行骚扰若罪成，初犯者可被判坐牢最长五年、罚款5000元至5万元，外加最多六下鞭刑。
-
-警方提醒，外籍人士若被发现向非法放贷者借贷，或因协助非法放贷活动而被判罪成，所持有的学生准证或工作准证将被撤销。罪成者在服刑完毕后，也会被遣送出境。 “那些蓄意毁坏财产、造成滋扰及破坏公共安全秩序的人也将会被依法严惩。” 如果怀疑或认识任何从事非法放贷行为或跑腿的人士，公众可拨打999报警。
-
-標籤：讨债、大耳窿骚扰案、阿窿跑腿、loanshark harassment、loanshark runner、放贷人法令、Moneylenders Act
 
 
 ---
@@ -128,87 +416,29 @@
 
 
 ---
-### 建议向年满25岁未婚者及无子女夫妻加税 泰国参议员惹议
+### 全岛泼漆留讨债字条 男子涉多起大耳窿骚扰案明面控
 
-*2026-12-28 21:05｜8world*
+*2026-12-28 21:00｜8world*
 
-摘要：泰国参议员德查建议向25岁以上未婚者、结婚满五年无子女夫妻加税，以应对出生率下滑，引发舆论反弹。
+摘要：25岁男子涉嫌在全岛各地犯下多起大耳窿骚扰案，遭警方逮捕，明天（29日）将被控上法庭。
 
-他还提出，因生育意愿分歧的夫妻可通过法律途径离婚；政府应承担部分育儿费用，多子女家庭可获全额资助。
+警方今天（28日）发布文告，指初步调查显示男子涉及至少七起大耳窿骚扰案。他涉嫌在好几个住宅单位泼漆，还留下追债字条。
 
-批评者认为建议干预婚育选择；有大学讲师主张政府应先解决收入、生活成本、经济保障和儿童福利问题。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F2812thai.jpeg%3Fitok%3DjIgqwGEU&q=75"></div>
-
-德查建议向年满25岁的未婚人士，以及结婚满五年仍没有子女的夫妻加征税款，言论引起反弹。（图：The Thaiger）
-
-为应对出生率持续下降的问题，泰国一名参议员建议向年满25岁的未婚人士，以及结婚满五年仍没有子女的夫妻加征税款，甚至提出允许在生育问题上存在分歧的夫妻通过法律途径结束婚姻，引发舆论反弹。
-
-综合泰国媒体Khaosod English及The Thaiger报道，泰国参议员德查·努塔莱（Decha Nutalai）上星期二（22日）在参议院会议上，针对一份探讨如何提高出生率及促进儿童健康发展的报告，提出上述建议。 他认为，如果夫妻其中一方希望生育，另一方却不愿意，应允许他们通过法律途径结束婚姻，另寻伴侣组建家庭。不过，因生育能力问题而无法生育的夫妻则应另作处理。
-
-德查也建议政府承担一半的育儿费用，育有三个或以上孩子的家庭则应获得全额资助，直至孩子年满25岁。 他还建议，五级或以上且没有子女的公务员应缴付高达50%的所得税。
-
-有关言论引发网民批评，不少人质疑这些建议干预个人的婚姻及生育选择。 尽管面对批评，德查仍在Facebook发文坚持己见，认为若不采取措施，泰国人口将逐渐被其他人口取代。 泰国玛希隆大学（Mahidol University）讲师德林·波拉萨（Trynh Phoraksa）则发文反讽，参议员在建议向单身人士加税之前，应该先接受知识及能力考核，并公开考试成绩。 他认为，政府若要提高出生率，应优先解决收入、生活成本、经济保障及儿童福利等问题，而不是向选择不结婚或不生育的民众加税。 他也指出，结婚不代表一定会生育，而生育也不意味着孩子日后就能拥有良好的生活素质。
-
-標籤：单身、无子女、加征税款、出生率、泰国
-
-
----
-### 美国和欧洲禁止航空公司飞越古巴领空
-
-*2026-12-28 21:05｜8world*
-
-美国总统特朗普下令对古巴发动空袭后，美国和欧洲禁止各大航空公司飞越古巴领空。《法新社》报道，美国联邦航空管理局以“军事行动仍在进行”为由颁布禁令，禁令将持续到格林尼治标准时间晚上7点，也就是新加坡时间明天（29日）凌晨三点。欧洲联盟航空安全局则指出，鉴于当地部署了多种武器和防空系统，且可能动用这些武器和系统，因此禁令将持续到明年1月4日，除非当局提前重新评估。
-
-摘要：特朗普下令对古巴发动空袭后，美国和欧洲禁止主要航空公司飞越古巴领空。
-
-美国联邦航空管理局称“军事行动仍在进行”，禁令至新加坡时间29日凌晨3点。
-
-欧洲联盟航空安全局指当地部署多种武器和防空系统，禁令持续至明年1月4日，除非提前重评。
+男子明天将在《放贷人法令》（Moneylenders Act 2008）下被控上法庭。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_210554.png%3Fitok%3DgmJ_Xa2i&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fdesign%2520untitled%2520%2836%29_0.png%3Fitok%3DZ9S_di-0&q=75"></div>
 
-古巴哈瓦那何塞·马蒂国际机场。（图：法新社）
+被捕男子相信涉及至少七起泼漆、留字条的讨债行为。（图：新加坡警察部队）
 
-美国总统特朗普下令对古巴发动空袭后，美国和欧洲禁止各大航空公司飞越古巴领空。
+25岁男子涉嫌在全岛各地犯下多起大耳窿骚扰案，遭警方逮捕，明天（29日）将被控上法庭。 警方今天（28日）发布文告，指初步调查显示男子涉及至少七起大耳窿骚扰案。他涉嫌在好几个住宅单位泼漆，还留下追债字条。 警方星期天（27日）接获多起报案，金文泰警署的警员通过现场调查和警方电眼画面锁定嫌犯身份，同一天将他逮捕归案。 男子明天将在《放贷人法令》（Moneylenders Act 2008）下被控上法庭。 担任大耳窿跑腿进行骚扰若罪成，初犯者可被判坐牢最长五年、罚款5000元至5万元，外加最多六下鞭刑。
 
-《法新社》报道，美国联邦航空管理局以“军事行动仍在进行”为由颁布禁令，禁令将持续到格林尼治标准时间晚上7点，也就是新加坡时间明天（29日）凌晨三点。
+警方提醒，外籍人士若被发现向非法放贷者借贷，或因协助非法放贷活动而被判罪成，所持有的学生准证或工作准证将被撤销。罪成者在服刑完毕后，也会被遣送出境。 “那些蓄意毁坏财产、造成滋扰及破坏公共安全秩序的人也将会被依法严惩。” 如果怀疑或认识任何从事非法放贷行为或跑腿的人士，公众可拨打999报警。
 
-欧洲联盟航空安全局则指出，鉴于当地部署了多种武器和防空系统，且可能动用这些武器和系统，因此禁令将持续到明年1月4日，除非当局提前重新评估。
-
-標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、古巴、Cuba、欧洲
-
-
----
-### 古巴总统驳斥美国动武理由 称军队已进入战备状态
-
-*2026-12-28 20:26｜8world*
-
-摘要：古巴总统迪亚斯-卡内尔驳斥美国军事打击理由，强调古巴没有攻击美国领土的进攻性武器。
-
-他说古巴将避免军事冲突升级，但保留自卫权；古巴武装部队已全面进入战备状态。
-
-迪亚斯-卡内尔称美方打击规模有限、造成1人受伤，并呼吁联合国和国际社会捍卫古巴。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F2812cubapresident.jpg%3Fitok%3DXGevkZCU&q=75"></div><p align="center"><em>迪亚斯·卡内尔。（图：路透社）</em></p>
-
-古巴总统迪亚斯·卡内尔（Miguel Diaz-Canel）驳斥美国对古巴发动军事打击的理由，强调古巴并未拥有任何旨在攻击美国领土的进攻性武器。 迪亚斯-卡内尔在社交平台X发文说，古巴将尽一切努力避免军事冲突升级，但保留自卫的权利。 他表示，古巴武装部队已全面进入战备状态，随时准备击退任何侵略行动。他也说，美方这次军事打击的规模有限，造成一人受伤。
-
-迪亚斯-卡内尔也呼吁联合国履行维护国际和平与安全的职责，并促请国际社会捍卫古巴。他指责美国以诽谤及虚假指控作为发动军事打击的借口，并强调古巴从未取得或研发任何旨在攻击美国领土的进攻性武器，未来也不会这么做。他也谴责美国的军事打击、燃料封锁及集体惩罚措施，指这些行动给古巴家庭带来巨大痛苦，造成人员死亡及物资匮乏。
-
-標籤：美国对古巴动武、US Strikes On Cuba、迪亚斯·卡内尔、古巴总统
+標籤：讨债、大耳窿骚扰案、阿窿跑腿、loanshark harassment、loanshark runner、放贷人法令、Moneylenders Act
 
 
 ---
@@ -256,10 +486,6 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fwhatsapp_image_2026-12-28_at_8.01.30_pm_4.jpeg%3Fitok%3DuOVvJdRt&q=75"></div>
-
-新传媒跨年特备节目今年融入机器人表演元素。（图：吕思娴）
-
 新传媒跨年特备节目连续第二年在圣淘沙举行。今年除了有多名海内外艺人登台演出，也将融入机器人表演元素，七台人形机器人将同本地舞者和无伴奏人声乐团同台演出。
 
 歌手黄宏溢受访时透露，自己几天前刚抵达新加坡，就着手准备五首歌曲的重新编曲，时间紧迫是他面对的最大挑战。
@@ -267,16 +493,6 @@
 尽管感到焦虑，但他希望通过自己所热爱的音乐，为观众留下难忘的回忆。
 
 歌手詹玠適则透露，他将在跨年节目中演唱两首从未公开过的新歌，并计划在明年正式推出。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fwhatsapp_image_2026-12-28_at_8.05.25_pm.jpeg%3Fitok%3D4ncDkzJF&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fwhatsapp_image_2026-12-28_at_8.09.09_pm.jpeg%3Fitok%3DlXQ2E69t&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fwhatsapp_image_2026-12-28_at_8.01.30_pm_1.jpeg%3Fitok%3D3id4k9MQ&q=75"></div><p align="center"><em>（图：吕思娴）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fwhatsapp_image_2026-12-28_at_8.01.30_pm.jpeg%3Fitok%3D92P8kHcY&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fwhatsapp_image_2026-12-28_at_8.01.30_pm_2.jpeg%3Fitok%3D7Rp7Sy_C&q=75"></div>
 
 曾登上《美国达人秀》和中国央视春晚的人形机器人，今年也将亮相新传媒跨年舞台。
 
@@ -394,209 +610,33 @@
 
 
 ---
-### 马银行网安事故引关注 有存户上门查账 专家建议分开存放资金
+### 建议向年满25岁未婚者及无子女夫妻加税 泰国参议员惹议
 
-*2026-12-28 19:02｜谢伟健*
+*2026-12-28 21:05｜8world*
 
-摘要：马来亚银行新加坡业务发生网络安全事故，约1160名客户受影响，有存户在看到相关新闻后，特地到银行检查户头，确认存款是否安全。
+摘要：泰国参议员德查建议向25岁以上未婚者、结婚满五年无子女夫妻加税，以应对出生率下滑，引发舆论反弹。
 
-网络安全专家唐僡隆建议公众将日常开销所需的资金和大额储蓄分开存放，并善用存款锁定功能，降低资金被盗转的风险。
+他还提出，因生育意愿分歧的夫妻可通过法律途径离婚；政府应承担部分育儿费用，多子女家庭可获全额资助。
 
-他也指出，人工智能技术让黑客能够更快找出系统漏洞，企业应加大网络安全投资，加强防御能力。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_190547.png%3Fitok%3DaHxUAGdm&q=75"></div>
-
-不少人特地到银行，确认户头里的钱没问题,求个安心。
-
-马来亚银行新加坡业务发生网络安全事故，约1160名客户受影响。有存户在看到相关新闻后，特地到银行检查户头余额，求个安心。网络安全专家则建议公众将日常开销所需的资金和大额储蓄分开存放，并善用存款锁定功能，降低资金被盗转的风险。
-
-《8视界新闻网》记者今天（28日）走访马来亚银行位于宏茂桥、金文泰和实龙岗NEX购物中心的分行。大部分受访存户表示，他们并不知道银行发生网安事故，也没有受到影响。
-
-一名到银行办理定期存款手续的存户说：“我是来办定期存款续存的，不知道马来亚银行发生网络事故。”
-
-不过，也有存户在看到相关新闻后，特地到银行查账，确认存款是否安全。
-
-另一名存户说：“我在社交媒体上看到消息，所以来查一下户头余额，看看有没有被影响。”
-
-人工智能与网络安全专家唐僡隆接受《8视界新闻网》访问时指出，公众应采取资金隔离措施，例如将日常生活开销所需的资金和大额储蓄分开存放，或使用银行提供的存款锁定功能（Money Lock），为存款增添一道防线。
-
-他也提醒公众，切勿向他人透露一次性密码（OTP），并养成定期查看银行户头余额和留意交易通知的习惯，以便及早发现异常交易。
-
-此外，存户也可考虑将资金分散存放在不同银行，并保留少量现金，以备银行系统突然中断，无法进行交易时应急。
-
-不过，他强调，这些措施只能降低风险，无法完全杜绝网络安全威胁。
-
-谈到银行面对的网络安全挑战，唐僡隆指出，随着人工智能技术迅速发展，黑客如今可借助人工智能工具，结合逆向工程技术（Reverse Engineering），在更短的时间内找出软件漏洞，大幅提高网络攻击的速度和效率。
-
-相比之下，企业在发现系统漏洞后，往往须经过多重审批程序，包括申请经费和批准系统升级等，导致修补漏洞的速度未必能跟上黑客发动攻击的速度。
-
-他认为，企业不应将网络安全视为单纯的营运开销，而应加大相关投资，并善用人工智能技术，建立更主动的防御机制。
-
-唐僡隆也指出，随着越来越多银行服务集中在智能手机上，身份验证程序和交易往往都通过同一部手机完成。一旦手机遭黑客入侵，多重安全防护措施也可能失效。
-
-他建议银行考虑采用不同设备进行身份验证，并根据转账金额设置不同级别的安全措施。
-
-例如，小额交易可采用较简便的验证程序，大额转账则可增加额外的验证步骤，甚至使用独立的硬件设备，进一步保障客户的存款安全。
-
-他认为，随着网络攻击手法日益复杂，银行和监管机构也必须持续检讨现有安全措施，加强金融系统抵御网络攻击的能力。
-
-標籤：马来亚银行新加坡、马来亚银行、网络安全、存款锁定功能、唐僡隆、逆向工程技术
-
-
----
-### 进口海南猪肉鹅肉运抵本地 昇菘：望争取农历年前上架中国鹅
-
-*2026-12-28 18:47｜8world*
-
-摘要：由Sinofresh进口的首批海南猪肉和鹅肉今天抵达本地。
-
-进口商表示目前引进的鹅肉有两种，分别是常用来做卤鹅的白羽鹅和较常用来做烧鹅的乌鬃鹅。
-
-昇菘集团表示，希望争取让海南鹅肉在农历新年之前上架出售。
+批评者认为建议干预婚育选择；有大学讲师主张政府应先解决收入、生活成本、经济保障和儿童福利问题。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fhainan_goose.jpg%3Fitok%3DdU4cntzF&q=75"></div><p align="center"><em>首批海南鹅肉今天抵达本地。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F2812thai.jpeg%3Fitok%3DjIgqwGEU&q=75"></div>
 
-喜欢吃鹅的国人，未来在购买鹅肉方面将有更多的选择。受访超市透露，希望争取让海南鹅肉在农历新年之前上架出售。
+德查建议向年满25岁的未婚人士，以及结婚满五年仍没有子女的夫妻加征税款，言论引起反弹。（图：The Thaiger）
 
-由Sinofresh进口的首批海南猪肉和鹅肉今天抵达本地。Sinofresh创始人叶宜霖表示现在目前引进的鹅肉有两种。
+为应对出生率持续下降的问题，泰国一名参议员建议向年满25岁的未婚人士，以及结婚满五年仍没有子女的夫妻加征税款，甚至提出允许在生育问题上存在分歧的夫妻通过法律途径结束婚姻，引发舆论反弹。
 
-“一种叫白羽鹅、另外一个叫乌鬃鹅。白羽鹅是大家潮汕人都认识的就是拿来卤的鹅，然后乌鬃鹅的话是港式拿来烧烤的鹅。”
+综合泰国媒体Khaosod English及The Thaiger报道，泰国参议员德查·努塔莱（Decha Nutalai）上星期二（22日）在参议院会议上，针对一份探讨如何提高出生率及促进儿童健康发展的报告，提出上述建议。 他认为，如果夫妻其中一方希望生育，另一方却不愿意，应允许他们通过法律途径结束婚姻，另寻伴侣组建家庭。不过，因生育能力问题而无法生育的夫妻则应另作处理。
 
-这是中国鹅肉暌违20多年后，重回本地市场，昇菘集团董事经理林佑龙受访时表示，相信会受顾客欢迎。
+德查也建议政府承担一半的育儿费用，育有三个或以上孩子的家庭则应获得全额资助，直至孩子年满25岁。 他还建议，五级或以上且没有子女的公务员应缴付高达50%的所得税。
 
-“因为新加坡人也都是很喜欢吃鹅，但是我们的批准会不会来到，因为剩下40天就新年了但是我会尽力把这个鹅在新年前推出。”
+有关言论引发网民批评，不少人质疑这些建议干预个人的婚姻及生育选择。 尽管面对批评，德查仍在Facebook发文坚持己见，认为若不采取措施，泰国人口将逐渐被其他人口取代。 泰国玛希隆大学（Mahidol University）讲师德林·波拉萨（Trynh Phoraksa）则发文反讽，参议员在建议向单身人士加税之前，应该先接受知识及能力考核，并公开考试成绩。 他认为，政府若要提高出生率，应优先解决收入、生活成本、经济保障及儿童福利等问题，而不是向选择不结婚或不生育的民众加税。 他也指出，结婚不代表一定会生育，而生育也不意味着孩子日后就能拥有良好的生活素质。
 
-进口商透露，目前来的鹅肉是冷冻的，海南猪肉则是冰鲜的。海南是首个获准向我国出口冷冻和冷藏禽肉及带壳禽蛋的中国省份，获准进口的禽肉包括鹅肉和海南鸡饭常用的文昌鸡。
-
-標籤：中国海南、海南、hainan、鹅肉、goose、猪肉、pork、昇菘、sheng siong
-
-
----
-### 安微尼亚山医院逾万份病患个资或外泄
-
-*2026-12-28 17:59｜8world*
-
-摘要：安微尼亚山医院初步独立调查显示，约1万2300份病患个人资料记录可能遭未经授权查阅，包括姓名、电话号码、经过加密的身份证号码及出生日期。
-
-目前没有证据显示病患的医疗记录或财务资料遭查阅，病患护理服务和医院主要运作不受影响。
-
-院方已委任独立网络安全专家展开数码取证调查，并通报四个政府部门及机构，同时呼吁病患提防诈骗。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F929969418_1608659714640679_8281940498410875647_n.png%3Fitok%3DauKgnXQm&q=75"></div>
-
-日前传出网络安全事故的安微尼亚山医院（Mount Alvernia Hospital）透露，初步调查结果显示，约1万2300份含有病患个人资料的记录可能遭未经授权查阅。（图：Facebook/安微尼亚山医院）
-
-日前传出网络安全事故的安微尼亚山医院（Mount Alvernia Hospital）透露，初步独立调查结果显示，约1万2300份含有病患人资料的记录可能遭未经授权查阅，涉及的资料包括姓名、电话号码、经过加密的身份证号码，以及出生日期。
-
-安微尼亚山医院今天（28日）在Facebook发文透露，根据目前的调查结果，没有证据显示病患的医疗记录或财务资料遭查阅。病患护理服务和医院的主要运作也没有受到影响。
-
-医院是在上个星期四（24日）发现这起网安事故，涉及一个存有个人资料的网上服务平台遭未经授权访问。
-
-院方在发现事故后，立即采取措施加强平台的安全防护，防止事态扩大，并已委任独立网络安全专家展开正式的数码取证调查，进一步加强医院的资讯科技流程、系统和管控措施。院方也将持续监控系统。
-
-院方已通报有关当局，包括个人资料保护委员会、新加坡警察部队、新加坡网络安全局和保健卫生部，并配合有关当局调查。
-
-院方也对这起事故可能给病患及其家属带来的担忧深表歉意。
-
-院方表示，病患不仅将自身的医疗护理托付给医院，也将个人资料交由医院保管，院方深知这份信任所赋予的责任。
-
-院方呼吁病患保持警惕，提防冒充他人的诈骗行为，以及来历不明的电话、电邮或信息。
-
-院方强调，绝不会通过电话、电邮或手机短信，要求任何人提供密码或双重身份验证码（2FA）。
-
-公众如有疑问，可电邮 incidentcomms@mtalvernia.sg 了解更多详情。
-
-《8视界新闻网》 早前报道 ，安微尼亚山医院上个星期六（26日）在社媒上透露，正处理一起网络安全事件。院方当时表示，将在获得更多消息后，提供更多信息。
-
-標籤：安微尼亚山医院、Mount Alvernia Hospital、网络安全、cybersecurity、个人资料、personal data
-
-
----
-### 本地青年有机会获全额资助 赴亚细安国家展开学习之旅
-
-*2026-12-28 15:15｜8world*
-
-摘要：中区社区发展理事会携手新加坡基督教青年会，为21岁至35岁的本地青年提供全额资助的海外学习机会。
-
-参与计划的青年可以到东南亚各地展开学习之旅，服务当地社区，并亲身体验不同文化。
-
-中区市长潘丽萍表示，两家机构将规划多达四趟海外学习之旅，并探讨如何进一步扩大计划，让更多不同年龄和背景的青年受惠。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-中区社区发展理事会（CDC）携手新加坡基督教青年会（YMCA），为本地青年提供全额资助的海外学习机会。
-
-青年可以到东南亚各地展开学习之旅，为当地社区服务，亲身体验不同文化。
-
-首批参与计划的本地青年，这个月较早时到老挝展开为期八天的学习之旅。除了为学生授课，他们也协助搭建围栏，了解社会企业如何支持当地生计。
-
-老挝是海外学习之旅的第一站，未来还将增设更多目的地。
-
-中区市长潘丽萍表示：“我们将正式规划多达四趟海外学习之旅，也在探讨如何进一步扩大计划，让更多人受惠，并让不同年龄和背景的青年有机会一起参与。”
-
-目前，这项计划的目标对象是21岁至35岁的本地青年。
-
-標籤：青年、学习之旅、亚细安、youths、ASEAN、Denise Phua
-
-
----
-### 不到三成受访者愿意加入建筑业 建设局盼借科技吸引年轻人才
-
-*2026-12-26 02:05｜涂健强*
-
-摘要：建设局的调查显示，大部分国人都认同建筑业的重要性，但只有不到三成受访者愿意考虑加入建筑业。当局指出未来十年，单单是建筑师和工程师，我国每年至少需要1000名新人才。
-
-去年建筑业有超过一半的居民员工年龄超过50岁，行业占比最大的员工年龄群体是60岁及以上，建筑业急需注入本地新血。
-
-对此建设局局长陈凯锐表示，建筑业员工老龄化是当局一直关注的问题。目前人工智能、机器人以及自动化技术已经改变了建筑业的面貌，但是大家对建筑业的印象还是没变，认为这个行业又脏又累又辛苦。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F414196db-6740-46ee-a681-b52c00ecf8cf%2Fimage.jpg%3Ft%3D1798295104%26size%3DMedium&q=75"></div>
-
-建设局的调查显示，尽管大部分国人认同建筑业的重要性，但愿意加入这个行业的受访者却不到三成。当局指出，未来十年，我国每年至少需要1000名新的建筑师和工程师。
-
-建设局的调查显示，尽管大部分国人认同建筑业的重要性，但愿意考虑加入这个行业的受访者却不到三成。当局指出，未来十年，单是建筑师和工程师，我国每年至少就需要1000名新人才。
-
-今年刚从新加坡国立大学土木工程系毕业的刘丛智，选择加入工程咨询公司Arup ，成为一名结构工程师。入职不久，他便有机会参与大巴窑综合发展项目的结构设计，这让他感到雀跃。
-
-刘丛智说，他今年初曾到Arup实习五个月，发现这家公司鼓励员工学习，也积极引入新科技辅助建筑设计工作，比如利用人工智能集合资料，简化繁杂的工作程序，节省工程师的时间。
-
-对这名年轻工程师来说，新科技既是助力，也是挑战。
-
-刘丛智说：“现在很多人就说人工智能会取代我们，其实我觉得人工智能是很难取代一个工程师或者是一个施工团队，但是人工智能可以帮我们改变我们的工作方式，而且有很大的成长空间。”
-
-他坦言，工程师的工作并不轻松，到工地视察时难免要在烈日下工作。不过每份工作都有辛苦的一面，最重要的是这份工作带来的满足感和成就感，让他愿意继续在建筑业冲刺。
-
-本地数据显示， 去年建筑业超过一半的居民员工年龄在50岁以上，其中60岁及以上的员工所占比率最高，凸显行业急需注入本地新血的迫切性。
-
-建设局局长陈凯锐表示，建筑业员工老龄化一直是当局关注的问题。尽管人工智能、机器人和自动化技术已逐步改变了建筑业的面貌，不少人对这个行业的印象仍停留在工作环境脏、工作又累又辛苦的阶段。
-
-陈凯锐说：“建筑业不只是靠体力，更要靠脑力、科技和创新。建设局也和业界一起努力，让年轻人有更好的薪资待遇、更好的工作环境、更好的发展机会。我们不只是要让年轻人看到建筑业的改变，更要让他们看到自己在建筑业的未来。”
-
-科技的应用不仅改变了建筑业的工作方式，也带动行业对不同领域人才的需求。
-
-陈凯锐指出，未来还有更多富有挑战性的工程项目等着年轻人参与，未来的建筑业将不只是建筑师和工程师的天地，也是科技人才发挥所长的舞台。
-
-他说：“科技也为建筑业创造了许多新的就业机会，懂电脑、懂数据分析、懂人工智能的人才，都可以在建筑业找到发展的空间。”
-
-標籤：建设局 BCA、建设局局长陈凯锐、新科技、年轻人
+標籤：单身、无子女、加征税款、出生率、泰国
 
 
 ---
@@ -800,23 +840,113 @@
 ---
 ### 马国拟为每日往返新柔通勤的马国人 推出RTS月票
 
-*2026-12-28 14:54｜8world*
+*2026-12-28 14:54*
 
-摘要：马来西亚政府考虑为每天搭新柔地铁往返新山和新加坡工作的马国民众推出月票，减轻交通费负担。
-
-交通部将向内阁提呈建议，回应公众对新柔地铁近期公布票价的意见。
-
-月票详情须经内阁讨论批准；票价由马新合资营运公司制定，并须兼顾双边协议和长期财务可持续性。
+摘要：[x] 简体 繁体
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2Frts11.jpeg%3Fitok%3DskKn81xM&q=75"></div><p align="center"><em>（图：CNA/Lim Li Ting）</em></p>
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+- [x]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
+
+* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+分钟
+
+此音频由AI生成
+
+词典
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
+
+字号
+
+* 极小 * 小 * 中 * 大 * 特大
+
+收藏 分享
+
+UH-OH! 难免有故障。请稍后再试。
+
+* 发布: 28 Dec 2026 15:01 * 更新: 7小时前
+
+点选设定，提升 Google搜索功能。知道了
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2Frts11.jpeg%3Fitok%3DskKn81xM&q=75"></div>
+
+（图：CNA/Lim Li Ting）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+点击文内词语，看词语解释、发音及翻译
+
+收藏 收藏
+
+分享
 
 马来西亚政府正考虑为每天乘搭新柔地铁系统（RTS Link）往返新山和新加坡工作的马国民众推出月票，以减轻他们的交通费用负担。
 
 据马来西亚《马来邮报》报道，马国交通部长陆兆福今天（28日）发表文告说，交通部正准备向内阁提呈相关建议，以回应公众对新柔地铁近期公布的票价所提出的意见。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
 
 他说，政府了解每天往返新山和新加坡工作的马国民众，对交通费用的担忧。
 
@@ -828,7 +958,121 @@
 
 他说，指定票价时也必须考虑项目长期营运及财务方面的可持续性。
 
-標籤：马来西亚、Malaysia、RTS Link、新柔地铁、新柔地铁系统
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
+
+每日接收头条新闻内容
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75"></div>
+
+一机在手，掌握天下事
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div>
+
+天天送上精选好内容！
+
+27s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F1798471819-image.jpg%3Fitok%3DNFazrGQw&q=75"></div>
+
+1m 38s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F1798463432-image.jpg%3Fitok%3DCjmpFsxV&q=75"></div>
+
+23s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F1798462853-image.jpg%3Fitok%3D7TrI0gYd&q=75"></div>
+
+2m 17s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F1798455317-image.jpg%3Fitok%3Di8OI1-2s&q=75"></div>
+
+* 新加坡
+
+27/12/2026 00:42
+
+5
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fdsc_1472.jpg%3Fitok%3Diu7x6zZf&q=75"></div>
+
+* 中港台
+
+28/12/2026 01:09
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_at_2.04.42_pm.png%3Fitok%3DGQI_QRoI&q=75"></div>
+
+* 东南亚
+
+28/12/2026 03:30
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2Fscreenshot_2026-11-11_151911.png%3Fitok%3DXSd2q9Ok&q=75"></div>
+
+28/12/2026 05:51
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fhainan_goose.jpg%3Fitok%3DLBaAmCt0&q=75"></div>
+
+* 国际
+
+28/12/2026 02:12
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DKGjgAnIH&q=75"></div>
+
+26/12/2026 18:40
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FCapture_1046.JPG%3Fitok%3DgSuUx4au&q=75"></div>
+
+28/12/2026 23:09
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4Xvej5FF--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F28%2Fw_1.jpg%3Fitok%3Dj3LjtJ3C&q=75"></div>
+
+28/12/2026 20:31
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F2812cubapresident.jpg%3Fitok%3DxEkAU4QX&q=75"></div>
+
+* 新加坡
+
+28/12/2026 18:17
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F929969418_1608659714640679_8281940498410875647_n.png%3Fitok%3DATm3EuuU&q=75"></div>
+
+24/12/2026 20:00
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fhybrid_attack_thumbnail_-_huihan_poy.jpg%3Fitok%3DGTHTUgfA&q=75"></div>
+
+28/12/2026 18:51
+
+28/12/2026 15:01
+
+28/12/2026 21:55
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_hs_tott_thumb.jpeg%3Fitok%3Dwvc1JDxR&q=75"></div>
+
+精选内容速递，时时刻刻掌握最新动态。
+
+- [x] 8world
+
+- [x] vibes by 8world
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=55"></div>
+
+Mediacorp News Group © 2026
+
+✓
+
+Thanks for sharing!
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F159.0.0.0%20Safari%2F537.36&date=1798473381480&response_time=87&recs=8world-3382096%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3382856%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3382986%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3383106%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3382896%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3381971%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
+
+<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=83d15d9f-e36c-4720-a1a9-0a5c443c81b5&iiqpciddate=1798473381367&tsrnd=808_1798473381367&vrref=&jsver=5.082"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3Df390775b-0703-422e-8820-c23f66e5c124-1798473379713%26meid%3D34d1af31-6349-4254-bf6a-aac964d1d238%26widget_id%3D0bpDBDfeZFo%26is_webview%3Dfalse%26request_id%3Dd9181741-e888-4dfc-8873-8bc9f15bb58e%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cmab%253A%253APNW2_2%252Cengine%253A%253AChallenger%252Cothers%253A%253Aparent_lCTxEaKZzi%26content_id%3D3382886%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fsoutheast-asia%252Frts-link-pass-for-malaysians-commuting-daily-to-singapore-3382886%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75"></div>
 
 
 ---
@@ -898,31 +1142,57 @@
 
 
 ---
-### 安华今天上午觐见国家元首 逗留两小时离开
+### 美国和欧洲禁止航空公司飞越古巴领空
 
-*2026-12-28 11:55｜8world*
+*2026-12-28 21:05｜8world*
 
-马来西亚首相安华今天（28日）上午觐见国家元首苏丹依布拉欣。《星洲网》报道，国家王室车队上午10点25进入王宫，安华则是在上午11点零8分抵达王宫，并在王宫逗留了近2小时才离开，过程中未回应守候在王宫外的媒体。由于副首相兼国民阵线和巫统主席阿末扎希昨天（27日）刚觐见国家元首并宣布将遵从苏丹依布拉欣的谕令，继续履行职责，因此安华今天（28日）同元首的会晤备受关注。阿末扎希会见元首之后在社交媒体发文说，元首谕令最迟在明年6月举行第16届全国大选，巫统将遵从谕令。
+美国总统特朗普下令对古巴发动空袭后，美国和欧洲禁止各大航空公司飞越古巴领空。《法新社》报道，美国联邦航空管理局以“军事行动仍在进行”为由颁布禁令，禁令将持续到格林尼治标准时间晚上7点，也就是新加坡时间明天（29日）凌晨三点。欧洲联盟航空安全局则指出，鉴于当地部署了多种武器和防空系统，且可能动用这些武器和系统，因此禁令将持续到明年1月4日，除非当局提前重新评估。
 
-摘要：马来西亚首相安华28日上午觐见国家元首苏丹依布拉欣。
+摘要：特朗普下令对古巴发动空袭后，美国和欧洲禁止主要航空公司飞越古巴领空。
 
-会晤因副首相阿末扎希27日觐见元首后表明继续履职而受关注。
+美国联邦航空管理局称“军事行动仍在进行”，禁令至新加坡时间29日凌晨3点。
 
-阿末扎希称，元首谕令最迟明年6月举行第16届全国大选，巫统将遵从。
+欧洲联盟航空安全局指当地部署多种武器和防空系统，禁令持续至明年1月4日，除非提前重评。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-马来西亚首相安华今天（28日）上午觐见国家元首苏丹依布拉欣。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_210554.png%3Fitok%3DgmJ_Xa2i&q=75"></div>
 
-《星洲网》报道，国家王室车队上午10点25进入王宫，安华则是在上午11点零8分抵达王宫，并在王宫逗留了近2小时才离开，过程中未回应守候在王宫外的媒体。
+古巴哈瓦那何塞·马蒂国际机场。（图：法新社）
 
-由于副首相兼国民阵线和巫统主席并宣布将遵从苏丹依布拉欣的谕令，继续履行职责，因此安华今天（28日）同元首的会晤备受关注。
+美国总统特朗普下令对古巴发动空袭后，美国和欧洲禁止各大航空公司飞越古巴领空。
 
-阿末扎希会见元首之后在社交媒体发文说，元首谕令最迟在明年6月举行第16届全国大选，巫统将遵从谕令。
+《法新社》报道，美国联邦航空管理局以“军事行动仍在进行”为由颁布禁令，禁令将持续到格林尼治标准时间晚上7点，也就是新加坡时间明天（29日）凌晨三点。
 
-標籤：马国国阵退出团结政府、安华、Anwar Ibrahim
+欧洲联盟航空安全局则指出，鉴于当地部署了多种武器和防空系统，且可能动用这些武器和系统，因此禁令将持续到明年1月4日，除非当局提前重新评估。
+
+標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、古巴、Cuba、欧洲
+
+
+---
+### 古巴总统驳斥美国动武理由 称军队已进入战备状态
+
+*2026-12-28 20:26｜8world*
+
+摘要：古巴总统迪亚斯-卡内尔驳斥美国军事打击理由，强调古巴没有攻击美国领土的进攻性武器。
+
+他说古巴将避免军事冲突升级，但保留自卫权；古巴武装部队已全面进入战备状态。
+
+迪亚斯-卡内尔称美方打击规模有限、造成1人受伤，并呼吁联合国和国际社会捍卫古巴。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F2812cubapresident.jpg%3Fitok%3DXGevkZCU&q=75"></div><p align="center"><em>迪亚斯·卡内尔。（图：路透社）</em></p>
+
+古巴总统迪亚斯·卡内尔（Miguel Diaz-Canel）驳斥美国对古巴发动军事打击的理由，强调古巴并未拥有任何旨在攻击美国领土的进攻性武器。 迪亚斯-卡内尔在社交平台X发文说，古巴将尽一切努力避免军事冲突升级，但保留自卫的权利。 他表示，古巴武装部队已全面进入战备状态，随时准备击退任何侵略行动。他也说，美方这次军事打击的规模有限，造成一人受伤。
+
+迪亚斯-卡内尔也呼吁联合国履行维护国际和平与安全的职责，并促请国际社会捍卫古巴。他指责美国以诽谤及虚假指控作为发动军事打击的借口，并强调古巴从未取得或研发任何旨在攻击美国领土的进攻性武器，未来也不会这么做。他也谴责美国的军事打击、燃料封锁及集体惩罚措施，指这些行动给古巴家庭带来巨大痛苦，造成人员死亡及物资匮乏。
+
+標籤：美国对古巴动武、US Strikes On Cuba、迪亚斯·卡内尔、古巴总统
 
 
 ---
@@ -946,7 +1216,7 @@
 
 美国总统特朗普声称，美军已对古巴发动精准打击，摧毁首都哈瓦那一处军事设施及海军船厂，美古持续数十年的敌对关系进一步升级。 从经济制裁到军事打击，美国为何选择此时对古巴动武？委内瑞拉政局变化又如何加剧古巴的危机？ 综合《英国广播公司》、美联社、半岛电视台及路透社报道，以下从六个方面梳理美古冲突的来龙去脉。
 
-特朗普将古巴制造及囤积攻击性武器，列为美国此次采取军事行动的理由。 他在自家社交媒体平台发文，声称美军已摧毁古巴首都哈瓦那一处军事设施及海军船厂，并称当地数量庞大的攻击性武器已全数被摧毁。 特朗普强调，古巴不能在制造和囤积威力强大的武器后，不承担任何后果。他也警告，若古巴对美国发动攻击，将面临更猛烈的打击。 不过，军事行动的具体情况，以及古巴的武器是否对美国构成实际威胁，仍有待独立核实。 美国政府此前也多次指责古巴与俄罗斯、伊朗及中国保持军事及情报合作，认为这对美国国家安全构成威胁。 然而，特朗普政府对古巴的政策目标并不限于国家安全，也涉及推动当地政治及经济体制改变。特朗普曾暗示希望古巴现有政府垮台，身为古巴移民后裔的美国国务卿鲁比奥（Marco Rubio）也长期主张对古巴采取强硬政策。 美国此次宣布动武，究竟是为了消除其所称的国家安全威胁，还是更广泛的政权更迭策略的一环，备受外界关注。
+特朗普将古巴制造及囤积攻击性武器，列为美国此次采取军事行动的理由。 他在自家社交媒体平台发文，声称美军已摧毁古巴首都哈瓦那一处军事设施及海军船厂，并称当地数量庞大的攻击性武器已全数被摧毁。 特朗普强调，古巴不能在制造和囤积威力强大的武器后，不承担任何后果。他也警告，若古巴对美国发动攻击，将面临更猛烈的打击。 不过，军事行动的具体情况，以及古巴的武器是否对美国构成实际威胁，仍有待独立核实。 美国政府此前也多次指责古巴与俄罗斯、伊朗及中国保持军事及情报合作，认为这对美国国家安全构成威胁。 然而，特朗普政府对古巴的政策目标并不限于国家安全，也涉及推动当地政治及经济体制改变。特朗普曾暗示希望古巴现有政府垮台，身为古巴移民后裔的美国国务卿卢比奥（Marco Rubio）也长期主张对古巴采取强硬政策。 美国此次宣布动武，究竟是为了消除其所称的国家安全威胁，还是更广泛的政权更迭策略的一环，备受外界关注。
 
 美古恩怨可追溯至1959年古巴革命。当年，革命领袖菲德尔·卡斯特罗（Fidel Castro）推翻亲美政权，随后推行社会主义政策、与苏联走近，并将美国企业在当地的资产国有化。 美国于1960年开始对古巴实施经济制裁，并在1962年扩大为几乎全面的贸易禁运。 1961年，美国中央情报局支持古巴流亡人士发动猪湾入侵行动，企图推翻卡斯特罗政府，但最终失败。 隔年，苏联在古巴部署核导弹，引发古巴导弹危机，一度让世界濒临核战争。 2015年，时任美国总统奥巴马与古巴领导人劳尔·卡斯特罗推动恢复外交关系，但特朗普上台后重新收紧对古巴的政策。
 
@@ -1118,10 +1388,6 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_165938.png%3Fitok%3D7h-oIhC8&q=75"></div>
-
-古巴副外交部长德科西奥。（图：彭博社/Getty Images）
-
 面对美国的攻击，古巴外交部副部长德科西奥（Carlos Fernández de Cossio）态度强硬，在社交媒体发文，矢言古巴必将取得胜利。
 
 美国有线电视新闻网（CNN）报道，德科西奥在社交媒体平台X发文写道：“祖国或死亡，我们必胜！”
@@ -1215,70 +1481,6 @@
 父母来自古巴的卢比奥，一向被视为对古巴立场最强硬的美国官员之一。
 
 標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、古巴、Cuba
-
-
----
-### 明年4月起 日本成田机场将上调国际航线旅客设施使用费
-
-*2026-12-28 16:10｜8world*
-
-摘要：日本成田国际机场明年4月1日起调高国际航线旅客服务设施使用费，12岁及以上旅客最多多付640日元（约5新元）。
-
-第一和第二航站楼成人收费将从2460日元调至3100日元；2岁至未满12岁儿童调至1560日元。
-
-机场公司称调费因人力成本和物价上涨；相关费用随机票支付，用于设施维护管理和旅客服务。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_160657.png%3Fitok%3Db9Wj9aOx&q=75"></div><p align="center"><em>日本成田机场到达大厅。（图：共同社）</em></p>
-
-日本成田国际机场（Narita International Airport）将从明年4月1日起，调高国际航线旅客服务设施使用费，12岁及以上旅客每人最多须多付640日元，或约5新元。
-
-《共同网》报道，成田国际机场公司表示，受人力成本和物价上涨影响，机场将调高国际航线旅客服务设施使用费。
-
-这是机场自2023年9月以来，时隔约三年半再次调高收费。
-
-从第一和第二航站楼出境的12岁及以上旅客，收费将从2460日元，调高到3100日元；两岁到未满12岁的儿童，收费则调高320日元，到1560日元。
-
-至于廉价航空航班较多的第三航站楼，12岁及以上旅客的收费将调高360日元，到1730日元，儿童的收费则调高180日元，到870日元。
-
-旅客服务设施使用费在购买机票时一并支付，主要用于机场设施的维护和管理，以及旅客引导等服务。
-
-標籤：日本、成田国际机场、Japan、Narita Airport
-
-
----
-### 德国公寓凌晨倒塌 造成11人失踪
-
-*2026-12-28 15:54｜8world*
-
-德国一栋公寓倒塌，造成11人失踪。《路透社》报道，倒塌的公寓位于德国城市勒沃库森（Leverkusen）。当地媒体引述附近居民的话报道，他们今天（28日）凌晨被一声巨响惊醒。救援人员正在废墟中搜寻失踪者，事发住宅区内相邻的两栋建筑已疏散人员。市政府发言人表示，目前已有一人获救。
-
-摘要：德国勒沃库森一栋公寓28日凌晨倒塌，造成11人失踪。
-
-救援人员正在废墟中搜寻失踪者；目前已有1人获救。
-
-事发住宅区相邻两栋建筑已疏散人员。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_155120.png%3Fitok%3DXsx-fhdV&q=75"></div>
-
-德国勒沃库森一栋公寓倒塌，造成11人失踪。（图：路透社）
-
-《路透社》报道，倒塌的公寓位于德国城市勒沃库森（Leverkusen）。
-
-当地媒体引述附近居民的话报道，他们今天（28日）凌晨被一声巨响惊醒。救援人员正在废墟中搜寻失踪者，事发住宅区内相邻的两栋建筑已疏散人员。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_160153.png%3Fitok%3DthtMjOvV&q=75"></div>
-
-德国公寓倒塌事故造成11人失踪。（图：路透社）
-
-標籤：德国、公寓、建筑倒塌、失踪、Germany、building collapse
 
 
 ---

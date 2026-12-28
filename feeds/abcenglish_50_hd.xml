@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-28T13:01:26+00:00</updated>
+  <updated>2026-12-28T15:30:34+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,21 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/donald-trump-warns-more-cuba-strikes-could-come/107541960</id>
+    <title>Trump says Cuba faces 'overwhelming attack' if it retaliates against strike</title>
+    <updated>2026-12-28T15:30:34+00:00</updated>
+    <author>
+      <name>Brad Ryan</name>
+    </author>
+    <content type="html"><![CDATA[<p>Donald Trump says the US will carry out a "crippling, devastating and overwhelming attack" on Cuba if it attempts to retaliate against Monday's strike on its capital, Havana.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/donald-trump-warns-more-cuba-strikes-could-come/107541960"/>
+    <summary>Donald Trump says the US will carry out a "crippling, devastating and overwhelming attack" on Cuba if it attempts to retaliate against Monday's strike on its capital, Havana.</summary>
+    <category term="War"/>
+    <category term="World Politics"/>
+    <published>2026-12-28T15:30:34+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/man-missing-in-murray-river/107541674</id>
     <title>Man missing after boat capsizes in Murray River, New South Wales</title>
@@ -109,15 +124,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404</id>
-    <title>Live: US launches 'precision strike' against Cuba</title>
+    <title>US launches 'precision strike' against Cuba - as it happened</title>
     <updated>2026-12-28T07:22:31+00:00</updated>
     <author>
       <name>Georgie Hewson and Tessa Flemming</name>
     </author>
-    <content type="html"><![CDATA[<p>President Donald Trump says US forces have launched a "precision strike" against Cuba, destroying a military facility and shipyard in Havana. Follow live.
+    <content type="html"><![CDATA[<p>President Donald Trump says US forces have launched a "precision strike" against Cuba, destroying a military facility and shipyard in Havana. Look back on our coverage.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"/>
-    <summary>President Donald Trump says US forces have launched a "precision strike" against Cuba, destroying a military facility and shipyard in Havana. Follow live.</summary>
+    <summary>President Donald Trump says US forces have launched a "precision strike" against Cuba, destroying a military facility and shipyard in Havana. Look back on our coverage.</summary>
     <category term="Unrest, Conflict and War"/>
     <category term="World Politics"/>
     <published>2026-12-28T07:22:31+00:00</published>
@@ -352,28 +367,5 @@
     <summary>It could be some time before the true number of customers affected by a series of high-profile cyber attacks is known, a cybersecurity expert says.</summary>
     <category term="Cyber Security"/>
     <published>2026-12-28T03:24:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/cash-resurgence-following-more-cyber-attacks-and-online-outages/107513368</id>
-    <title>The card or cash dilemma in the cyber attack world</title>
-    <updated>2026-12-28T02:16:35+00:00</updated>
-    <author>
-      <name>Nassim Khadem</name>
-    </author>
-    <content type="html"><![CDATA[<p>While governments around the world are advising people to stock up on cash and food supplies, Australia's government was urging people not to panic in the lead-up to Christmas.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/cash-resurgence-following-more-cyber-attacks-and-online-outages/107513368"/>
-    <summary>While governments around the world are advising people to stock up on cash and food supplies, Australia's government was urging people not to panic in the lead-up to Christmas.</summary>
-    <category term="Financial Markets"/>
-    <category term="Consumer Protection"/>
-    <category term="Consumer Confidence"/>
-    <category term="Business and Industry Regulation"/>
-    <category term="Small Businesses"/>
-    <category term="Businesses"/>
-    <category term="Company News"/>
-    <category term="Federal Government"/>
-    <category term="Cyber Security"/>
-    <category term="Cyber Crime"/>
-    <published>2026-12-28T02:16:35+00:00</published>
   </entry>
 </feed>

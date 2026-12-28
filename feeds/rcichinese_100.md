@@ -1,8 +1,108 @@
+### Boxing Day 減價促銷仍是中小企的王牌
+
+*2026-12-28 15:53*
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/josee-primeau-viviane-leblanc-employees-spin-it.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>蒙克頓的 Spin-It Records & Video 唱片店。</em></p>
+
+蒙克頓的 Spin-It Records & Video 唱片店，在圣誕后的周末仍來"涌進店"的客人。 照片：Radio-Canada / Emilie David
+
+蒙克頓的 Spin-It Records & Video 唱片店，在圣誕后的周末仍來"涌進店"的客人。
+
+照片：Radio-Canada / Emilie David
+
+在新不倫瑞克省蒙克頓（Moncton）的 Spin-It Records & Video 唱片店，12月26日和27日是一年中最繁忙的日子。店甫開門，就涌進很多客人。
+
+店員普里莫（Josée Primeau）說： 昨天我們一開門，一下子涌進了很多人，非常多。
+
+店員勒布朗（Viviane LeBlanc）說： 我們剛進來安頓好，一大群人就直接奔著收銀臺來了。
+
+店子周末的生意，甚至比圣誕節前幾天還要好。
+
+在北美，12月26日圣誕后的節禮日/拆禮物日（Boxing Day），一度是令商店外大排長龍的黃金零售機會。但自從網上購物及不同的促銷活動、如網絡星期一 （Cyber Monday）及黑色星期五（Black Friday）出現后，爭相購物的人群已大減。
+
+不過，不少中小企仍然愿意努力經營節禮日。
+
+新不倫瑞克省的消費者于12月27日紛紛涌向商場，迎接圣誕節后的大促銷。盡管該省規定連鎖商店在12月26日不得開門營業，但部分中小企業已在圣誕節次日，率先營業促銷。
+
+加拿大獨立企業聯合會（Fédération canadienne de l’entreprise indépendante, FCEI）大西洋區副總裁戈捷（Louis-Philippe Gauthier）說，12月對許多企業而言至關重要，圣誕假期是營收的好機會，而且可以緩解年初的銷售淡季壓力。
+
+對部分消費者而言，在小型商店購物，價格和所提供的商品均有優勢。
+
+蒙克頓的 Spin-It Records & Video 唱片店的顧客拉巴里（Andry Rabary）解釋說： 我本來就想好了要在這里買東西，后來發現商場里的價格貴得多，所以決定來這里。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/andry-rabary-client-spin-it-moncton.jpg?w=800&ssl=1&quality=75"></div>
+
+唱片店的顧客拉巴里（Andry Rabary）。 照片：Radio-Canada / Emilie David
+
+唱片店的顧客拉巴里（Andry Rabary）。
+
+對許多老顧客來說，節禮日去哪里購物早就心中有數。
+
+另一名常客麥格勞（Nico McGraw）表示： 我們一年到晚都來這里，他們特意舉辦節禮日促銷，這讓我們對這家店更加感激。
+
+蒙克頓市中心的奶酪店 Maison des Saveurs同樣視圣誕節為一年中最重要的時期。店主勒珀蒂（Stéphane Lepetit）表示，節后促銷讓奶酪店能夠吸引多樣化的客群。
+
+勒珀蒂解釋道： 我們有常客……也有通過社交媒體和口碑發現我們的新客人。因此，我們不僅更新了客戶群，也結識了更多新朋友。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/stephane-lepetit-maison-saveurs.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>蒙克頓市奶酪店 Maison des Saveurs店主勒珀蒂（Stéphane Lepetit）。</em></p>
+
+蒙克頓市奶酪店 Maison des Saveurs店主勒珀蒂（Stéphane Lepetit）說，圣誕節是一年中最重要的時期。 照片：Radio-Canada / Emilie David
+
+蒙克頓市奶酪店 Maison des Saveurs店主勒珀蒂（Stéphane Lepetit）說，圣誕節是一年中最重要的時期。
+
+在部分商店，圣誕節后的促銷活動還會持續幾天，這對許多商家來說，是延續假日購物熱潮的絕佳機會。
+
+為了刺激市道，今年魁北克的零售商首次可以在節禮日選擇最早在清晨6時開門營業，而非過往的下午1時。這個試點項目允許商店在工作日和周末更早開門、更晚關門，日后會再檢討成效決定是否繼續。
+
+
+---
+### 美國芯片管制法案：特朗普不簽署亦不否決
+
+*2026-12-28 15:10*
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/capitol-washington-60901.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國國會。</em></p>
+
+美國國會兩黨早前一致通過芯片管制法案，逼使總統特朗普難以否決。 照片：Getty Images / AFP / Daniel Slim
+
+美國國會兩黨早前一致通過芯片管制法案，逼使總統特朗普難以否決。
+
+照片：Getty Images / AFP / Daniel Slim
+
+美國包括管制先進芯片出口在內的一系列法案，將于1月1日正式成為法律。美國總統特朗普周日表示，不會如常簽署相關法案，但會允許其“自動推進”成為法例。
+
+這項 令美國總統特朗普陷入兩難的法案 ，是為防止中國在內的外國對手獲取美國尖端技術。法案此前在國會獲得兩黨一致通過，因為議員對 英偉達（亦稱輝達，Nvidia）丑聞 、以及特朗普政府處理芯片流入中國的方式均感到憤怒。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/donald-trump-xi-jinping-67969.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>中國國家主席習近平與美國總統特朗普。</em></p>
+
+美國總統特朗普一直致力與中國國家主席習近平保持良好關系。 照片：Reuters / Jonathan Ernst
+
+美國總統特朗普一直致力與中國國家主席習近平保持良好關系。
+
+照片：Reuters / Jonathan Ernst
+
+法案迅速 引發北京不滿 ，中方曾警告將采取報復措施；周旋在國會及中國之間，特朗普選擇既不簽署也不否決。
+
+國會在芯片問題上的大部分怒火，都 集中在商務部長盧特尼克（Howard Lutnick）身上 。12月17日，他在一場激烈的聽證會遭參議員嚴厲批評，被指在芯片監管過于寬松，令其流入中國。
+
+盧特尼克堅稱阻止新加坡公司Megaspeed購買英偉達芯片，并非他的職責。特朗普也一再為曾在紐約商界有數十年密切盟友關系的盧特尼克辯護。
+
+特朗普一直致力與中國國家主席習近平保持良好關系。在本月的二十國集團（G20）峰會上，他表示美中可以主導有關在人工智能使用方面建立潛在國際護欄的討論。
+
+中國在先進芯片制造領域繼續落后于美國，阻礙了該國在人工智能方面的進展。
+
+特朗普早前在接受美國全國廣播公司新聞（NBC News）采訪時表示自己會簽署該法案，但他也說： 我認為這是一項可能引發很多問題的法案。
+
+最新立法要求出口芯片須包含位置驗證技術等方式，以確保它們不會被不當轉運。立法亦同時加強了罰則，又要求政府與美國盟友更密切合作，以確保有關技術不會出口到特定國家。
+
+立法明言禁止向中國出售英偉達更先進的 Blackwell 芯片，若政府欲向中國出售其他特定芯片時，則須通知國會。
+
+
+---
 ### 美國向古巴發動"精準打擊"
 
 *2026-12-28 13:43*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcuba-frappe-etats-unis-militaires-trump-havane.jpg&q=75"></div><p align="center"><em>軍人檢查破壞。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/cuba-frappe-etats-unis-militaires-trump-havane.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>軍人檢查破壞。</em></p>
 
 軍人檢查美軍空襲給古巴哈瓦那（亦稱夏灣拿，Havana）造船廠造成的破壞。 照片：Associated Press / Ramon Espinosa
 
@@ -12,7 +112,7 @@
 
 周一清晨，美國總統特朗普在社交媒體發帖稱，此次 精準打擊 旨在 摧毀 古巴可能威脅美國的無人機和導彈項目。然而古巴是否確實擁有上述項目至今無法證實；在特朗普執政期間，美國軍方亦從未公開表示古巴對美國構成任何軍事威脅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdonald-trump-frappes-cuba.jpg&q=75"></div><p align="center"><em>美國總統特朗普。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/donald-trump-frappes-cuba.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國總統特朗普。</em></p>
 
 美國總統特朗普在社交媒體寫道："如果古巴對美國采取任何進攻性舉動，他們將遭受更強大、更嚴厲的打擊。我們已經子彈上膛，隨時準備行動！" 照片：Getty Images / Joe Raedle
 
@@ -24,7 +124,7 @@
 
 美國國防部長黑格塞斯（Pete Hegseth）稱，打擊由F-35戰斗機執行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcuba-frappe-etats-unis-militaires-trump-havane-70765.jpg&q=75"></div><p align="center"><em>一面墻壁布滿了彈痕。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/cuba-frappe-etats-unis-militaires-trump-havane-70765.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一面墻壁布滿了彈痕。</em></p>
 
 古巴哈瓦那（亦稱夏灣拿，Havana）造船廠被美軍空襲，一面墻壁布滿了彈痕。 照片：Associated Press / Ramon Espinosa
 
@@ -92,7 +192,7 @@
 
 2026來到尾聲，加廣中文整理了這一年值得被記住名字的加拿大人，與讀者一同重溫。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fanne-carson-prix-nobel-litterature-suede-roi.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/anne-carson-prix-nobel-litterature-suede-roi.jpg?w=800&ssl=1&quality=75"></div>
 
 詩人卡森（Anne Carson）獲諾貝爾文學獎。 照片：Associated Press / Christine Olsson
 
@@ -104,7 +204,7 @@
 
 樂隊 Angine de Poitrine
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-tele%2F16x9%2Fadisq-2026-angine-poitrine-rayonnement-international.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-tele/16x9/adisq-2026-angine-poitrine-rayonnement-international.jpg?w=800&ssl=1&quality=75"></div>
 
 樂隊 Angine de Poitrine。 照片：Radio-Canada
 
@@ -114,7 +214,7 @@
 
 滑雪運動員 金斯伯里（Mikaël Kingsbury）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Fsports%2F16x9%2Fmikael-kingsbury-retraite-saint-sauveur.JPG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/sports/16x9/mikael-kingsbury-retraite-saint-sauveur.JPG?w=800&ssl=1&quality=75"></div>
 
 滑雪運動員金斯伯里（Mikaël Kingsbury）。 照片：The Canadian Press / Sean Kilpatrick
 
@@ -126,7 +226,7 @@
 
 宇航員 漢森（Jeremy Hansen）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fessentiels-info%2F16x9%2Fjeremy-hansen-astronaute-agence-spatiale-canadienne-artemis-ii.jpg&q=75"></div><p align="center"><em>宇航員 漢森（Jeremy Hansen）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/essentiels-info/16x9/jeremy-hansen-astronaute-agence-spatiale-canadienne-artemis-ii.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>宇航員 漢森（Jeremy Hansen）。</em></p>
 
 宇航員漢森（Jeremy Hansen）。 照片：afp via getty images / MIGUEL J. RODRIGUEZ CARRILLO
 
@@ -138,7 +238,7 @@
 
 安省 Marineland 的30頭白鯨與4頭海豚
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcyprus-seaworld-sandiego.jpg&q=75"></div><p align="center"><em>白鯨Cyprus。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/cyprus-seaworld-sandiego.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>白鯨Cyprus。</em></p>
 
 其中一頭運送到去美國后去世的白鯨Cyprus。 照片：SeaWorld San Diego
 
@@ -152,7 +252,7 @@
 
 加拿大第31任總督 阿爾伯（Louise Arbour）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Farbour-presse-parlementaire-carney.JPG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/arbour-presse-parlementaire-carney.JPG?w=800&ssl=1&quality=75"></div>
 
 加拿大第31任總督阿爾伯（Louise Arbour）。 照片：La Presse canadienne / Keito Newman
 
@@ -164,7 +264,7 @@
 
 保守黨黨領 博勵治（Pierre Poilievre）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpierre-poilievre-discours-toronto-economie.JPG&q=75"></div><p align="center"><em>保守黨黨領 博勵治（Pierre Poilievre）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/pierre-poilievre-discours-toronto-economie.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>保守黨黨領 博勵治（Pierre Poilievre）。</em></p>
 
 保守黨黨領博勵治（Pierre Poilievre）。 照片：La Presse canadienne / Chris Young
 
@@ -176,7 +276,7 @@
 
 艾伯塔省省長 戴思敏（Danielle Smith）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falberta-premier-danielle-smith.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alberta-premier-danielle-smith.png?w=800&ssl=1&quality=75"></div>
 
 艾伯塔省省長戴思敏（Danielle Smith）。 照片：(Jeff McIntosh/The Canadian Press)
 
@@ -190,7 +290,7 @@
 
 加拿大總理 卡尼（Mark Carney）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fentrevue-de-daniel-thibault-avec-le-premier-ministre-du-canada-mark-carney-pour-le-telejournal-18h00-sur-la-photo-mark-carney-en-entrevue-avec-daniel-thibault-photo-prise-dans-ses-bureaux-a-otta-85707.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/transit/16x9/entrevue-de-daniel-thibault-avec-le-premier-ministre-du-canada-mark-carney-pour-le-telejournal-18h00-sur-la-photo-mark-carney-en-entrevue-avec-daniel-thibault-photo-prise-dans-ses-bureaux-a-otta-85707.jpg?w=800&ssl=1&quality=75"></div>
 
 加拿大總理卡尼（Mark Carney）。 照片：Radio-Canada / Ivanoh Demers
 
@@ -204,7 +304,7 @@
 
 曼尼托巴省省長 基紐（Wab Kinew）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fab-kinew-congres-npd-2026.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/ab-kinew-congres-npd-2026.png?w=800&ssl=1&quality=75"></div>
 
 曼尼托巴省省長基紐（Wab Kinew）。 照片：La Presse canadienne / Darren Calabrese
 
@@ -218,7 +318,7 @@
 
 卑詩省前省長 尹大衛（David Eby）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdavid-eby-demission-depute-npd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/david-eby-demission-depute-npd.jpg?w=800&ssl=1&quality=75"></div>
 
 卑詩省前省長尹大衛（David Eby）。 照片：Radio-Canada / Mike McArthur/CBC
 
@@ -232,7 +332,7 @@
 
 魁北克省前省長 弗雷謝特（Christine Fréchette）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fchristine-frechette-caq-coalition-avenir-quebec-29310.JPG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/christine-frechette-caq-coalition-avenir-quebec-29310.JPG?w=800&ssl=1&quality=75"></div>
 
 魁北克省前省長弗雷謝特（Christine Fréchette）。 照片：La Presse canadienne / Jacques Boissinot
 
@@ -246,7 +346,7 @@
 
 魁北克新任省長 圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fassemblee-nationale-assermentations-conseil-des-ministres-pq-sur-la-photo-paul-st-pierre-plamondon-le-21-octobre-2026_21102026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat0129.jpg&q=75"></div><p align="center"><em>魁北克新任省長圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/transit/16x9/assemblee-nationale-assermentations-conseil-des-ministres-pq-sur-la-photo-paul-st-pierre-plamondon-le-21-octobre-2026_21102026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat0129.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>魁北克新任省長圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon）。</em></p>
 
 魁北克新任省長圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon）。 Sur la photo: Paul St-Pierre Plamondon Le 21 octobre 2026_21102026 Photo Sylvain Roy Roussel CBC Radio-Canada assnat0129 照片：Radio-Canada / Sylvain Roy Roussel
 
@@ -256,13 +356,15 @@
 
 有人歡喜有人愁，在送走CAQ后，魁人黨（（Parti Québécois, PQ）的圣皮埃爾·普拉蒙東在2026年成為魁北克政壇的最大贏家。在生活成本、醫療、法語文化保護及魁北克主權等議題上，他 率領魁人黨異軍突起 ，在省選中贏得多數席位，成為自1998年以來，主權派政黨首次在魁北克國民議會掌握多數席位。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/capitol-washington-60901.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國國會。</em></p>
+
 
 ---
 ### 芬蘭領空被懷疑俄羅斯巡航導彈闖入，卡尼與北約譴責
 
 *2026-12-25 22:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Frussia-ukraine-war-32231.png&q=75"></div><p align="center"><em>戰斗機攔截一個疑似巡航導彈的物體。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/russia-ukraine-war-32231.png?w=800&ssl=1&quality=75"></div><p align="center"><em>戰斗機攔截一個疑似巡航導彈的物體。</em></p>
 
 由戰斗機飛行員拍攝的照片顯示，12月23日，芬蘭空軍在芬蘭中部哈武卡邁基（Havukkamäki）地區攔截一個疑似巡航導彈的物體。 照片： (llmavoimat/The Associated Press)
 
@@ -282,7 +384,7 @@
 
 斯圖布表示，事件仍在調查中， 至少到目前為止，沒有理由相信 事件是 針對芬蘭的蓄意直接行為 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falexander-stubb-mark-carney.jpg&q=75"></div><p align="center"><em>芬蘭總統斯圖布（Alexander Stubb）與總理卡尼會面。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alexander-stubb-mark-carney.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>芬蘭總統斯圖布（Alexander Stubb）與總理卡尼會面。</em></p>
 
 今年四月，芬蘭總統斯圖布（Alexander Stubb）到訪渥太華，與總理卡尼會面。 照片：La Presse canadienne / Sean Kilpatrick
 
@@ -314,7 +416,9 @@
 
 *2026-12-25 15:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmark-carney-noel-canada-voeux.jpg&q=75"></div><p align="center"><em>總理卡尼。</em></p>
+卡尼沒有提及一年來加拿大應對的國際局面，只強調加拿大人在有需要時會互助的韌性。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mark-carney-noel-canada-voeux.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>總理卡尼。</em></p>
 
 總理卡尼圣誕致辭。 照片：Radio-Canada
 
@@ -344,7 +448,7 @@
 
 *2026-12-24 21:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fdrapeaux-chine-canada.jpg&q=55"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
 
 2026年是加中關系經歷多年冰封與摩擦后迎來重大轉折與解凍的一年。 照片：getty images/istockphoto / ronniechua
 
@@ -352,11 +456,13 @@
 
 照片：getty images/istockphoto / ronniechua
 
+在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且“循序漸進”的接觸策略，推動雙邊關系重回正軌，構建起“新型戰略伙伴關系”。
+
 2026年加中關系，有以下重點值得重溫：
 
 2026年1月14至17日，總理卡尼應邀對中國進行正式訪問，是上任以來首次訪華。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcanada-mark-carney-visite-chine-pekin.JPG&q=75"></div><p align="center"><em>總理卡尼應邀到中國。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/canada-mark-carney-visite-chine-pekin.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>總理卡尼應邀到中國。</em></p>
 
 2026年1月，總理卡尼應邀對中國進行正式訪問，是自2017年以來加拿大總理再次官式訪華。 照片：Reuters / Carlos Osorio
 
@@ -370,7 +476,7 @@
 
 雙方又簽署涵蓋經貿、能源、公共安全等領域的合作協議。高層互動迅速打破了過去數年的外交僵局，為全年雙邊各層級的務實合作奠定了政治基礎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcarney-xi-chine-relations.JPG&q=75"></div><p align="center"><em>加拿大總理卡尼會見中國國家主席習近平。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/carney-xi-chine-relations.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大總理卡尼會見中國國家主席習近平。</em></p>
 
 卡尼11月再赴深圳出席第33屆亞太經合組織（APEC）領導人非正式會議，在一年內兩度踏上中國土地。 照片：La Presse canadienne / Adrian Wyld
 
@@ -384,7 +490,7 @@
 
 中國自2026年3月起， 暫停對原產于加拿大的菜籽粕、豌豆、龍蝦和螃蟹等16個稅號商品加征此前實施的報復性關稅，并恢復進口加拿大牛肉 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Ftransit%2F16x9%2Frecolte-du-ble-et-du-canola-dans-la-region-de-riviere-la-paix-en-alberta-dji0323photoemilioa.jpg&q=75"></div><p align="center"><em>油菜籽田。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/transit/16x9/recolte-du-ble-et-du-canola-dans-la-region-de-riviere-la-paix-en-alberta-dji0323photoemilioa.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>油菜籽田。</em></p>
 
 中國自今年3月起，暫停對原產于加拿大的菜籽粕等商品加征報復性關稅。 照片：Radio-Canada / Emilio Avalos
 
@@ -394,7 +500,7 @@
 
 11月，雙方經貿關系再傳來好消息。中國商務部部長王文濤與加拿大國際貿易部長西杜（Maninder Sidhu）在北京宣布將原定于年底到期的互免關稅措施延長至2028年底。而加拿大的 豬肉及部分海產亦獲得中國關稅減免，以換取更多中國鋼鐵和鋁產品獲準進入加拿大市場 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fvoiture-electrique-chine-vus-usine.jpg&q=75"></div><p align="center"><em>中國制電動車。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/voiture-electrique-chine-vus-usine.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國制電動車。</em></p>
 
 加拿大消費者對中國電動車普遍表示歡迎。 照片：Associated Press / Chinatopix
 
@@ -410,7 +516,7 @@
 
 三月，卡尼在訪問澳洲時再重申， 會與中國設定安全“護欄” ，在人工智能、關鍵礦產、國防等領域方面，不會與中國有深入合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fus-president-donald-trump-and-prime-minister-mark-carney.png&q=75"></div><p align="center"><em>美國總統特朗普與總理卡尼。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/us-president-donald-trump-and-prime-minister-mark-carney.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美國總統特朗普與總理卡尼。</em></p>
 
 美國總統特朗普與總理卡尼7月8日在土耳其安卡拉（Ankara）出席北約（NATO）領導人峰會期間合影。 照片：(Yves Herman/Reuters)
 
@@ -422,7 +528,7 @@
 
 而在人權議題與國家安全方面，渥太華仍保留其既定立場。2026年底，香港國安法下的囚犯、蘋果日報創辦人黎智英送院，及香港民主活動人士黃之鋒再被重判10年后， 加拿大全球事務部亦有連同其他國家發聲 ，呼吁釋放兩人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftaiwan-canada.jpg&q=75"></div><p align="center"><em>加拿大和臺灣旗幟。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/taiwan-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大和臺灣旗幟。</em></p>
 
 一項渥太華遲遲未肯簽署的加拿大臺灣貿易安排協議，被指是和中方施壓有關。 照片：Getty Images / Oleksii Liskonih
 
@@ -442,161 +548,7 @@
 
 Radio Canada International.
 
-
----
-### 惡劣圣誕天氣襲擊加拿大局部地區
-
-*2026-12-24 22:16*
-
-航班追蹤網站FlightAware顯示，周四美國有超過3000架次航班延誤和近500架次取消，尤其是紐約和波士頓的機場。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fhiver-vent-pere-noel-decorations-vents-tempete-meteo.JPG&q=75"></div><p align="center"><em>一處住宅前，一個充氣圣誕老人被強風吹倒在地。</em></p>
-
-加拿大各地正迎來混亂的圣誕天氣。不同地區將面臨大雨、強風和危險雪暴。 照片：Reuters / Carlos Osorio
-
-加拿大各地正迎來混亂的圣誕天氣。不同地區將面臨大雨、強風和危險雪暴。
-
-照片：Reuters / Carlos Osorio
-
-加拿大各地正迎來混亂的圣誕天氣。不同地區將面臨大雨、強風和危險雪暴；同時惡劣天氣已導致美國逾千架次航班受阻。
-
-在遠高于平均水平的氣溫導致融雪，加上雷暴及高降雨量，引發渥太華地區的洪水威脅。
-
-加拿大環境部氣象學家鄭捷華（譯自 Gerald Cheng）表示，預計氣溫達到15℃，比正常高出20度，原因與厄爾尼諾現象（El Niño）以及日常大氣條件有關。
-
-加拿大環境部周四表示，渥太華地區周四晚可能出現 氣溫驟降和結冰情況 。
-
-在安大略省其他地區，多倫多今天有大風和凍雨；尼亞加拉地區（Niagara Region）東南部已發布可造成重大破壞的雪暴惡劣天氣警報。
-
-滑鐵盧（Waterloo）地區預計將迎來高達30毫米的降雨和時速80公里的陣風，晚間氣溫預計降至冰點以下，令路面結冰風險增加。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnoel-decorations-pluie-meteo-boules-arbre.jpg&q=75"></div><p align="center"><em>雨天里，一處住宅前，色彩繽紛的圣誕球掛在光禿禿的樹枝上。</em></p>
-
-加拿大不少地區今年的圣誕節非但無雪，還連場大雨。 照片：getty images/room rf / Darren_Sutherland
-
-加拿大不少地區今年的圣誕節非但無雪，還連場大雨。
-
-照片：getty images/room rf / Darren_Sutherland
-
-在東海岸，環境部警告稱由于預計圣誕節當天將有強風，愛德華王子島可能出現停電，而新不倫瑞克省和新斯科舍省預計將有大雨及大風。
-
-在西面，由于全省范圍發布大風和降雪警報，周三部分卑詩渡輪（B.C. Ferries）航班已被取消。北海岸和海達瓜依（Haida Gwaii）部分地區預計陣風時速可達120公里，公用事業面臨中斷威脅。
-
-環境部又警告溫哥華島將有強降雨；同時，在平安夜、圣誕節前后直至下周初，南海岸沿海社區可能因天文大潮疊加造風浪的強風而面臨洪水風險。
-
-連接霍普（Hope）和梅里特（Merritt）的科基哈拉公路（Coquihalla Highway）已發布橙色降雪警報，預計高達40厘米的降雪將影響假期出行，周四上午還伴有凍雨。
-
-卑詩省 海天公路 （Sea-to-Sky）地區警方在周三發生多起碰撞事故后，已要求公眾遠離該公路。斯闊米什（Squamish）和惠斯勒（Whistler）之間的走廊周四清晨已發布黃色降雪警報，降雪量可能高達40厘米。
-
-落基山脈在圣誕假期期間也發布了公共雪崩警報。該警報于周三生效，并持續至12月28日，涵蓋卡納納斯基斯地區（Kananaskis Country）、班夫（Banff）、庫特尼（Kootenay）、優鶴（Yoho）和賈斯珀（Jasper）等山地國家公園以及卑詩省內陸地區。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Favalanche-risques-pancarte-danger.jpg&q=75"></div>
-
-加拿大布萊克科姆（Blackcomb）的雪崩警示牌。 照片：Cascadian
-
-加拿大布萊克科姆（Blackcomb）的雪崩警示牌。
-
-周四，美國各地旅客面臨航班延誤以及道路被積雪覆蓋或被水淹沒的困境。在最繁忙的出行日周三，全美超過一萬架次航班延誤，400架次取消。
-
-周四干擾仍在繼續，航班追蹤網站FlightAware顯示，有超過3000架次航班延誤和近500架次取消，尤其是紐約和波士頓的機場。
-
-美國聯邦航空管理局稱，周四上午，強風還導致新澤西州紐瓦克（Newark）機場的飛機停飛。
-
-周三艾奧瓦州（Iowa）中部和明尼蘇達州（Minnesota）南部的暴風雪天氣導致司機被困，并引發了數十起撞車事故。
-
-五大湖（Great Lakes）地區的吹雪預計也將限制能見度。強風和強雷暴預計將從五大湖下游地區一直延伸至卡羅來納州和佛羅里達州，而周四夜間開始的大雨，預計將在紐約至緬因州一線引發洪水。
-
-紐約市應急管理局（New York City Emergency Management）報告稱，周四上午高潮期間低洼地區出現沿海洪水，警告居民前往地勢較高處。該機構稱部分地區可能迎來高達10厘米的降雨和時速高達80公里的陣風。
-
-
----
-### 【分析】加拿大安全專家建議：如何應對可能的網絡攻擊？
-
-*2026-12-23 19:52*
-
-“我們要保持警覺，建立社會韌性。請不要恐慌，更不能躺平，繼續保持良好的網絡衛生習慣，這真的能幫到你”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-面對可能的網絡攻擊，我們應該怎么做？ 照片：getty images/istockphoto / Urupong
-
-照片：getty images/istockphoto / Urupong
-
-上周二，加拿大聯邦政府發布了 “為數碼顛覆做好準備”警告 ，當中，定義了什么是數碼/網絡攻擊和顛覆，以及列出個人為突發事件做好準備的清單。
-
-本周，加拿大存款保險公司（CDIC）一則帖文引起網民恐慌。最終需要該公司總裁出面澄清，如果金融機構成為網絡攻擊目標，CDIC將保護市民的存款。
-
-同時，全球不同的機構，包括電訊、網絡科技公司、銀行、甚至聯邦政府、超市、大學等傳出 被駭客入侵，造成信息泄露的新聞 。
-
-渥太華卡爾頓大學外交關系與國家安全專家、副教授史蒂芬妮.卡爾文（Stephanie Carvin）接受加廣采訪時分析說，其實，十月份以來，我們就看到了大量的網絡攻擊，甚至因此出現了一個詞叫 黑色十月 （Black October）。這是因為出現了一批新的人工智能（AI）工具，它們能夠利用許多已知的攻擊手段，但執行起來速度極快，而且極難阻止。所以，我們現在看到的很多網絡攻擊在技術上未必有多么創新，但它們能夠利用系統漏洞，以前所未有的 速度與激情 向網站發起猛攻，令人們開始擔心，掌控著我們大量關鍵基礎設施的運營技術可能會變得比過去更加脆弱。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fstephanie-carvin.JPG&q=75"></div><p align="center"><em>woman</em></p>
-
-2025年2月，渥太華卡爾頓大學外交關系與國家安全專家、副教授史蒂芬妮.卡爾文（Stephanie Carvin）接受CBC新聞專訪。 照片：Radio-Canada / CBC News
-
-2025年2月，渥太華卡爾頓大學外交關系與國家安全專家、副教授史蒂芬妮.卡爾文（Stephanie Carvin）接受CBC新聞專訪。
-
-照片：Radio-Canada / CBC News
-
-她表示，基本措施包括高強度密碼和開啟雙重身份驗證、謹慎點擊鏈接、只訪問受信任的網站等。此外，在遇到銀行賬號異動，需要立即主動與銀行取得直接聯系。
-
-前加拿大安全情報局（CSIS）亞太地區主任米歇爾·朱諾-勝谷（Michel Juneau-Katsuya） 同樣認為，保持良好的網絡安全意識和常識操作，確實能保護個人信息不被泄露。
-
-他對加廣中文表示，人們需要意識到，平日對于網絡，電腦，社交媒體的依賴程度過高，日常生活電子化，這也能讓我們變得極其脆弱。
-
-他認為，政府在這個時刻發出警告，是已經意識到了如今各種威脅行為正很大程度上通過人工智能進行，試圖擾亂我們的正常生活。
-
-他的最基本建議，不要完全依賴電腦和手機，把重要銀行信息，密碼，電話號碼記在一個小本子上。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fmichel-juneau-katsuya-44866.jpg&q=75"></div><p align="center"><em>Michel Juneau-Katsuya</em></p>
-
-加拿大安全情報局（CSIS）前亞太地區主任米歇爾·朱諾-勝谷接受加拿大廣播公司（Radio-Canada）的采訪。 照片：Radio-Canada / Radio-Canada / Olivier Lalande
-
-加拿大安全情報局（CSIS）前亞太地區主任米歇爾·朱諾-勝谷接受加拿大廣播公司（Radio-Canada）的采訪。
-
-照片：Radio-Canada / Radio-Canada / Olivier Lalande
-
-日常生活用品應急準備 聯邦政府對普通民眾提及要儲備日常應急物資，比如，足夠大約三天（72小時）的食物、水，拿出一部分現金、一份處方藥清單，還有手電筒、收音機等。
-
-卡爾文提醒大家，其實，政府提出的這份清單和物資是已經存在十幾年的常規建議。
-
-聯邦政府的GetPrepared.ca 這個網站一直都在，只是這些常規建議被放到AI攻擊警告的背景下，聽起來就顯得比以往更加嚴峻、更加可怕了。
-
-她介紹說，現在在渥太華，經常聽到一個概念，叫做 社會韌性 （societal resilience）。也就是說，我們需要向瑞典和芬蘭這樣的國家學習，因為他們長期以來都感受到來自俄羅斯的壓力，所以他們培養出了一些能力，比如關鍵的應對技能，再比如應對虛假信息（disinformation）的能力—— 現在網上有很多恐慌情緒，平息這種恐慌很重要。
-
-卡爾文特別強調，社會韌性的反應之一就是，不要讓自己的日常情緒陷入焦慮擔憂，正值假日，大家該怎么享受假期，就怎么享受，和家人團聚、旅行和美食等。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ffederal-agency-cybersecurity-sensors-canada-north.png&q=75"></div><p align="center"><em>A building is shown behind its reflection in the water.</em></p>
-
-圖為位于渥太華的加拿大通信安全局（CSEC）辦公大樓。 照片：La Presse canadienne / Sean Kilpatrick
-
-圖為位于渥太華的加拿大通信安全局（CSEC）辦公大樓。
-
-照片：La Presse canadienne / Sean Kilpatrick
-
-保護關鍵基礎設施 除了加拿大，還有多個國家近期發布了針對網絡攻擊的預警或公眾應急準備建議。
-
-卡爾文認為，從制度層面看，社會也和我們平時過日子相似，我們不會天天想著明天就要發生大災難。而且，很少有機構會專門為此做預案，因為這既花錢、又困難、還耗時。
-
-我們的公共機構需要建立在更堅實的應急準備和韌性基礎之上，AI確實制造了新的威脅，但它在反擊新威脅方面也同樣至關重要。這有點像一場 貓鼠游戲 ，還是要看我們如何利用。
-
-她表示，完全理解大家的擔憂，但需要強調的是，AI其實并沒有發明出什么全新的攻擊手段，它只是加快了攻擊的速度。
-
-朱諾-勝谷表示，加拿大政府目前意識到了保護基礎設施的重要性，之前，從國家層面上對網絡安全的重視程度不夠，政府也忽視了對普通民眾的普及教育，我們有很多需要迎頭趕上。
-
-他介紹說，政府關注的關鍵基礎設施包含 7 到 11 個垂直領域的重要系統，這些系統的運轉維系著這個國家的正常運作。比如食品系統、金融系統、通信系統、能源系統等。想象一下，如果在二月份——甚至就在今天，電力系統遭到網絡攻擊而癱瘓，導致人們無法給房屋供暖，后果就是災難性的。
-
-他說，現在，從國家到黑客集團都意識到了AI的力量。俄國總統普京就曾經表示， 誰能主導人工智能，誰就能統治世界。 所以，那些所謂的傳統侵略者或傳統反派都明白，人工智能現在是一個改變游戲規則的關鍵角色。
-
-他還稱，從軍事角度來看，關鍵基礎設施絕對是極其重要的。而且，在某種程度上，你甚至不一定需要處于戰爭狀態—— 你可以在一個國家內部制造足夠大的混亂，基本上牽制住他們所有的精力，讓他們忙著保護關鍵基礎設施；而當他們忙于應付這些時，就沒法和你競爭了，這就給了你戰略優勢。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fgary-anandasangaree-nathalie-provost.JPG&q=75"></div><p align="center"><em>Gary Anandasangaree s'exprime derrière un lutrin devant des micros tandis que Nathalie Provost se tient à ses côtés.</em></p>
-
-公共安全部長阿南達桑加里（Gary Anandasangaree） 照片：La Presse canadienne / Adrian Wyld
-
-公共安全部長阿南達桑加里（Gary Anandasangaree）
-
-照片：La Presse canadienne / Adrian Wyld
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/capitol-washington-60901.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國國會。</em></p>
 
 
 ---
@@ -2888,13 +2840,103 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 
 ---
+### 【分析】加拿大安全專家建議：如何應對可能的網絡攻擊？
+
+*2026-12-23 19:52*
+
+“我們要保持警覺，建立社會韌性。請不要恐慌，更不能躺平，繼續保持良好的網絡衛生習慣，這真的能幫到你”
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+面對可能的網絡攻擊，我們應該怎么做？ 照片：getty images/istockphoto / Urupong
+
+照片：getty images/istockphoto / Urupong
+
+上周二，加拿大聯邦政府發布了 “為數碼顛覆做好準備”警告 ，當中，定義了什么是數碼/網絡攻擊和顛覆，以及列出個人為突發事件做好準備的清單。
+
+本周，加拿大存款保險公司（CDIC）一則帖文引起網民恐慌。最終需要該公司總裁出面澄清，如果金融機構成為網絡攻擊目標，CDIC將保護市民的存款。
+
+同時，全球不同的機構，包括電訊、網絡科技公司、銀行、甚至聯邦政府、超市、大學等傳出 被駭客入侵，造成信息泄露的新聞 。
+
+渥太華卡爾頓大學外交關系與國家安全專家、副教授史蒂芬妮.卡爾文（Stephanie Carvin）接受加廣采訪時分析說，其實，十月份以來，我們就看到了大量的網絡攻擊，甚至因此出現了一個詞叫 黑色十月 （Black October）。這是因為出現了一批新的人工智能（AI）工具，它們能夠利用許多已知的攻擊手段，但執行起來速度極快，而且極難阻止。所以，我們現在看到的很多網絡攻擊在技術上未必有多么創新，但它們能夠利用系統漏洞，以前所未有的 速度與激情 向網站發起猛攻，令人們開始擔心，掌控著我們大量關鍵基礎設施的運營技術可能會變得比過去更加脆弱。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/stephanie-carvin.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>woman</em></p>
+
+2025年2月，渥太華卡爾頓大學外交關系與國家安全專家、副教授史蒂芬妮.卡爾文（Stephanie Carvin）接受CBC新聞專訪。 照片：Radio-Canada / CBC News
+
+2025年2月，渥太華卡爾頓大學外交關系與國家安全專家、副教授史蒂芬妮.卡爾文（Stephanie Carvin）接受CBC新聞專訪。
+
+照片：Radio-Canada / CBC News
+
+她表示，基本措施包括高強度密碼和開啟雙重身份驗證、謹慎點擊鏈接、只訪問受信任的網站等。此外，在遇到銀行賬號異動，需要立即主動與銀行取得直接聯系。
+
+前加拿大安全情報局（CSIS）亞太地區主任米歇爾·朱諾-勝谷（Michel Juneau-Katsuya） 同樣認為，保持良好的網絡安全意識和常識操作，確實能保護個人信息不被泄露。
+
+他對加廣中文表示，人們需要意識到，平日對于網絡，電腦，社交媒體的依賴程度過高，日常生活電子化，這也能讓我們變得極其脆弱。
+
+他認為，政府在這個時刻發出警告，是已經意識到了如今各種威脅行為正很大程度上通過人工智能進行，試圖擾亂我們的正常生活。
+
+他的最基本建議，不要完全依賴電腦和手機，把重要銀行信息，密碼，電話號碼記在一個小本子上。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/michel-juneau-katsuya-44866.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Michel Juneau-Katsuya</em></p>
+
+加拿大安全情報局（CSIS）前亞太地區主任米歇爾·朱諾-勝谷接受加拿大廣播公司（Radio-Canada）的采訪。 照片：Radio-Canada / Radio-Canada / Olivier Lalande
+
+加拿大安全情報局（CSIS）前亞太地區主任米歇爾·朱諾-勝谷接受加拿大廣播公司（Radio-Canada）的采訪。
+
+照片：Radio-Canada / Radio-Canada / Olivier Lalande
+
+日常生活用品應急準備 聯邦政府對普通民眾提及要儲備日常應急物資，比如，足夠大約三天（72小時）的食物、水，拿出一部分現金、一份處方藥清單，還有手電筒、收音機等。
+
+卡爾文提醒大家，其實，政府提出的這份清單和物資是已經存在十幾年的常規建議。
+
+聯邦政府的GetPrepared.ca 這個網站一直都在，只是這些常規建議被放到AI攻擊警告的背景下，聽起來就顯得比以往更加嚴峻、更加可怕了。
+
+她介紹說，現在在渥太華，經常聽到一個概念，叫做 社會韌性 （societal resilience）。也就是說，我們需要向瑞典和芬蘭這樣的國家學習，因為他們長期以來都感受到來自俄羅斯的壓力，所以他們培養出了一些能力，比如關鍵的應對技能，再比如應對虛假信息（disinformation）的能力—— 現在網上有很多恐慌情緒，平息這種恐慌很重要。
+
+卡爾文特別強調，社會韌性的反應之一就是，不要讓自己的日常情緒陷入焦慮擔憂，正值假日，大家該怎么享受假期，就怎么享受，和家人團聚、旅行和美食等。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/federal-agency-cybersecurity-sensors-canada-north.png?w=800&ssl=1&quality=75"></div><p align="center"><em>A building is shown behind its reflection in the water.</em></p>
+
+圖為位于渥太華的加拿大通信安全局（CSEC）辦公大樓。 照片：La Presse canadienne / Sean Kilpatrick
+
+圖為位于渥太華的加拿大通信安全局（CSEC）辦公大樓。
+
+照片：La Presse canadienne / Sean Kilpatrick
+
+保護關鍵基礎設施 除了加拿大，還有多個國家近期發布了針對網絡攻擊的預警或公眾應急準備建議。
+
+卡爾文認為，從制度層面看，社會也和我們平時過日子相似，我們不會天天想著明天就要發生大災難。而且，很少有機構會專門為此做預案，因為這既花錢、又困難、還耗時。
+
+我們的公共機構需要建立在更堅實的應急準備和韌性基礎之上，AI確實制造了新的威脅，但它在反擊新威脅方面也同樣至關重要。這有點像一場 貓鼠游戲 ，還是要看我們如何利用。
+
+她表示，完全理解大家的擔憂，但需要強調的是，AI其實并沒有發明出什么全新的攻擊手段，它只是加快了攻擊的速度。
+
+朱諾-勝谷表示，加拿大政府目前意識到了保護基礎設施的重要性，之前，從國家層面上對網絡安全的重視程度不夠，政府也忽視了對普通民眾的普及教育，我們有很多需要迎頭趕上。
+
+他介紹說，政府關注的關鍵基礎設施包含 7 到 11 個垂直領域的重要系統，這些系統的運轉維系著這個國家的正常運作。比如食品系統、金融系統、通信系統、能源系統等。想象一下，如果在二月份——甚至就在今天，電力系統遭到網絡攻擊而癱瘓，導致人們無法給房屋供暖，后果就是災難性的。
+
+他說，現在，從國家到黑客集團都意識到了AI的力量。俄國總統普京就曾經表示， 誰能主導人工智能，誰就能統治世界。 所以，那些所謂的傳統侵略者或傳統反派都明白，人工智能現在是一個改變游戲規則的關鍵角色。
+
+他還稱，從軍事角度來看，關鍵基礎設施絕對是極其重要的。而且，在某種程度上，你甚至不一定需要處于戰爭狀態—— 你可以在一個國家內部制造足夠大的混亂，基本上牽制住他們所有的精力，讓他們忙著保護關鍵基礎設施；而當他們忙于應付這些時，就沒法和你競爭了，這就給了你戰略優勢。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/gary-anandasangaree-nathalie-provost.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Gary Anandasangaree s'exprime derrière un lutrin devant des micros tandis que Nathalie Provost se tient à ses côtés.</em></p>
+
+公共安全部長阿南達桑加里（Gary Anandasangaree） 照片：La Presse canadienne / Adrian Wyld
+
+公共安全部長阿南達桑加里（Gary Anandasangaree）
+
+照片：La Presse canadienne / Adrian Wyld
+
+
+---
 ### 【報道】四位麥吉爾大學生的獲獎發明：讓失聲病人重新發聲
 
 *2026-12-18 03:18*
 
 在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-team-22161.jpg&q=75"></div><p align="center"><em>a group</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>a group</em></p>
 
 在獲得Cartesia AI挑戰最佳應用獎之后，無聲之聲團隊合影，郭大年（Frank Guo)）(左二)，Thai Tran（左三），王樂瑄（Austin Wang）（右三）、Evan Liu（右二）合影。 照片：Radio-Canada / Thai Tran 提供/ Silent Voice
 
@@ -2930,7 +2972,7 @@ Tran介紹說，計劃在1月份開始訪談真正面臨這一困境的患者，
 
 他還介紹說，在此之后，這款產品更廣泛的愿景是服務于任何需要在不發出聲音的情況下說話的人。比如在圖書館里，你可以無聲地接打電話，諸如此類的應用場景還有很多，用途非常多。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-6.jpg&q=75"></div><p align="center"><em>space</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>space</em></p>
 
 Cal Hacks今年的比賽現場。 照片：Radio-Canada / Thai Tran / Silent Voice Team
 
@@ -2960,7 +3002,7 @@ Cal Hacks是由加州大學伯克利分校（UC Berkeley）主辦的全球大型
 
 接下來的十幾個小時里，他們需要不斷解決唇讀的準確率問題，實時傳達的速度，如何加入情緒識別等細節。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-team-5.jpg&q=75"></div><p align="center"><em>two men</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-team-5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>two men</em></p>
 
 現場忙碌中的王樂瑄，左，和郭大年。 照片：Radio-Canada / Thai Tran / Silent Voice Team
 
@@ -2978,7 +3020,7 @@ Cal Hacks是由加州大學伯克利分校（UC Berkeley）主辦的全球大型
 
 他們都認為，過程確實非常瘋狂，但即便這么累，它依然是人生中最棒的體驗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-2.jpg?w=800&ssl=1&quality=75"></div>
 
 Thai Tran在給王樂瑄連接感應器。 照片：Radio-Canada / Thai Tran 提供/ Silent Voice
 
@@ -2996,7 +3038,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 采訪結束之際，三位很有禮貌地感謝記者的采訪，并且告訴記者，每次采訪報道之后，都會有更多的機會和愿意幫助我們的人找到我們。這非常關鍵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-team.jpg&q=75"></div><p align="center"><em>Silent voice</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-team.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Silent voice</em></p>
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。 照片：Radio-Canada / Thai Tran / Silent Voice Team
 
@@ -3010,7 +3052,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 ”我相信，亞裔與非裔社區有共同的目標，在反對暴力、維護治安、及反對族群撕裂上達成了共識，但如何達到這個目標，方式各有不同“
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75"></div><p align="center"><em>sign</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/a-girl-w-sign.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>sign</em></p>
 
 蒙特利爾聲援梁杰財游行中，一名女生手持“為梁杰財討回公道的牌子”。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -3050,7 +3092,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 避免 族裔中心 思維 夏明教授表示，聲援梁杰財的抗議游行中，人們打出旗幟鮮明的口號，要爭取安全的公共空間，維護地鐵安全 —— 這是每個紐約人都關注的，這就是普世價值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fxia-ming.JPG&q=75"></div><p align="center"><em>xia ming</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/xia-ming.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>xia ming</em></p>
 
 紐約城市大學政治學教授夏明在臺灣觀選。 照片：Radio-Canada / submitted by Xia Ming
 
@@ -3102,6 +3144,8 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/capitol-washington-60901.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國國會。</em></p>
+
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
@@ -3112,7 +3156,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 發起人稱，約4000人參加了游行。人們高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”等口號，從白求恩塑像一直到達唐人街。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jacky-liang-5.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>a group of ppl</em></p>
 
 蒙特利爾聲援紐約梁杰財活動現場。 照片：Radio-Canada / Steven Shi
 
@@ -3124,7 +3168,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 發起人Camille Lee告訴記者，有大約四千人參加了下午的游行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftwo-organizers.JPG&q=75"></div><p align="center"><em>two girls</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/two-organizers.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>two girls</em></p>
 
 蒙特利爾紀念活動的兩位00后發起人：Camille Lee（右）以及Xiyue在現場發言。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -3152,7 +3196,7 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 她還擔心，殺死梁杰財的人可能僅得到很輕的懲罰，她希望全世界都能聽到我們的聲音。自己要求的公正就是應該以成年人來審判三名肇事者，因為他們犯下的罪行已經和年齡無關。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75"></div><p align="center"><em>sign</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/a-girl-w-sign.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>sign</em></p>
 
 一名女生手持“為梁杰財討回公道的牌子”。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -3162,7 +3206,7 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 她感慨說，自己也曾在餐館打過工，同樣遇到不公正，她的感覺是，其他族裔的人會堅定站出來說，這是不對的 —— 但如果是華裔群體的話，有些人就只會保持沉默。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-protest.jpeg&q=75"></div><p align="center"><em>protest</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jacky-liang-protest.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>protest</em></p>
 
 蒙特利爾聲援梁杰財游行標語“人人都有安全回家的權力”。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -3178,7 +3222,7 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 該組織的發言人表示，華裔女性遭遇非常不公正對待，刻板印象的歧視，以致成為暴力受害者，她們站出來，希望女性跨越族裔展現團結。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-mtl.jpeg&q=75"></div><p align="center"><em>a group of women</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jacky-liang-mtl.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>a group of women</em></p>
 
 爭取亞裔女性平等（Femmes Asiatiques pour L'égalité）組織拉起橫幅，呼吁人們關注紐約唐人街的兩位女性死難者。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -3196,7 +3240,7 @@ Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjacky-liang.jpg&q=75"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jacky-liang.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 本周一，紐約布魯克林法庭外，抗議者展示梁杰財以及其他暴力事件華裔受害者照片。 照片：ap photo/ted shaffrey / Ted Shaffrey
 
@@ -3222,7 +3266,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 她說，我們的口號Stop Asian Hate，這個是沒有主語的，我也不認為應該把這個主語加上去，它是對所有人說的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fv1%2Fici-info%2Fperso%2Fjacky-liang-3.JPG&q=75"></div><p align="center"><em>poster 2</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/v1/ici-info/perso/jacky-liang-3.JPG?w=800&ssl=1&quality=70"></div><p align="center"><em>poster 2</em></p>
 
 蒙特利爾悼念梁杰財海報：他本應該平安回家。 照片：Radio-Canada / WeChat
 
@@ -3246,7 +3290,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 根據加拿大平權會等機構的統計，自新冠疫情以來，亞裔遭到仇恨歧視的事件大幅上升，當時亞裔民眾也走上街頭進行抗議。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fv1%2Fici-info%2Fperso%2Fshaoling-huang.JPG&q=75"></div><p align="center"><em>Shaoliang Huang</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/v1/ici-info/perso/shaoling-huang.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Shaoliang Huang</em></p>
 
 在GoFundMe上，為黃紹玲設立的捐款網站。 照片：Radio-Canada / GoFundMe
 
@@ -3268,89 +3312,13 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 她希望人們記住，梁杰財的遭遇并非孤例。它令人痛苦地提醒我們，許多亞裔和移民群體每天都背負著一種恐懼：可能遭遇的騷擾、暴力和仇恨。盡管現在人們的意識已有所提高，但僅有意識是不夠的，霸凌、騷擾和暴力依然存在。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fv1%2Fici-info%2Fperso%2Fjacky-liang-1.JPG&q=75"></div><p align="center"><em>poster</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/v1/ici-info/perso/jacky-liang-1.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>poster</em></p>
 
 社交媒體上發布的加拿大城市悼念信息，請以組織者宣布為準。 照片：Radio-Canada / WeChat
 
 社交媒體上發布的加拿大城市悼念信息，請以組織者宣布為準。
 
 照片：Radio-Canada / WeChat
-
-
----
-### 【報道】經濟下行，加拿大藝術家如何面對沖擊？
-
-*2026-12-08 22:08*
-
-這兩年經濟不確定下，很多獨立藝術家深受包括藝術材料在內的物價上漲、生活成本上升困擾，他們期待2026年聯邦新預算中增加藝術家免稅額度能夠有所幫助，但認為政府做的可以更多。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Flam-wong-zheng-shengtian-and-steven-dragon.JPG&q=75"></div><p align="center"><em>3 men</em></p>
-
-2023年，龍燧洋的畫廊推出《云城內外之景觀》。圖為在開幕式上，從左至右，策展人王藝林，著名藝術家、策展人鄭勝天，以及沙甸咸水鋪總監龍邃洋。 照片：Radio-Canada / Roy Hoh
-
-2023年，龍燧洋的畫廊推出《云城內外之景觀》。圖為在開幕式上，從左至右，策展人王藝林，著名藝術家、策展人鄭勝天，以及沙甸咸水鋪總監龍邃洋。
-
-照片：Radio-Canada / Roy Hoh
-
-在西部溫哥華， 藝術家龍燧洋（Steven Dragon） 把在唐人街的藝術空間沙甸咸水埠（Canton-sardine）關閉，尋找下一個駐地。
-
-不久前，在他的YouTube頻道上，他剛發布了與中國藝術評論家、中山大學藝術學院教授楊小彥的對談，標題就是 《經濟下行藝術家怎么辦？》 （新窗口）
-
-兩人坦言，看到中國國內的民營畫廊大量停止運作，意識到經濟下行期，藝術界狀況是全球性的 —— 這令藝術品市場大受沖擊，收藏家減少購買藝術品，藝術家收入銳減。
-
-在東部的蒙特利爾，剛剛過去的周末， 作家、出版人琳達.里斯 帶領著幾位作家在 魁北克閱讀節 上舉辦了作品朗讀活動。
-
-她告訴加廣中文，自己對加拿大藝術家目前的處境感到擔憂。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Flinda-leith-and-felicia.jpg&q=75"></div><p align="center"><em>2 women</em></p>
-
-琳達.里斯（左）十五年前創辦了以自己名字命名的出版社。今年，她決定把出版社交給Felicia Mihali(右）來經營。 照片：Radio-Canada / LLP MTL
-
-琳達.里斯（左）十五年前創辦了以自己名字命名的出版社。今年，她決定把出版社交給Felicia Mihali(右）來經營。
-
-照片：Radio-Canada / LLP MTL
-
-新一年聯邦預算中，卡尼政府表示，包括了 加拿大歷史上對文化的最大投資 ，五年內承諾為文化藝術投入近40億加元，當中最受矚目的是設立了加拿大創意稅收抵免（Canada Creative Credit）計劃。這項政策實施后，藝術家每年最高 45,000 加元的凈收入將享受免稅待遇。
-
-目前，這項稅收減免具體如何執行，依然在咨詢中。
-
-琳達.里斯對此表示，這意味著政府意識到，加拿大藝術家面臨普遍困境，但政府或許應該了解，相當多的藝術家年收入是無法達到43500加幣的。
-
-根據加拿大藝術家代表協會（CARFAC）引用的2026年聯邦預算案數據，加拿大整體勞動者的收入中位數約為43,500 加元，但藝術家的收入中位數僅為 24,300 加元。目前，工作室租金、材料費、運輸費用、和生活開支卻在持續上漲。
-
-不過，龍燧洋表示，對新預算案提高藝術家免稅門檻表示期待，認為 這雖不是直接撥款，但能實質性減輕經濟與精神壓力 。
-
-他解釋說，現行制度下，申請到加拿大藝術委員會（Canada Council）的資助后，報稅與支出抵扣極為繁瑣 —— 他曾被加拿大稅務局連續查賬兩年，而且，大多數普通會計師不熟悉藝術行業稅務條例，導致藝術家在行政瑣事上耗費大量寶貴精力。
-
-經濟下行期藝術界的困境 加拿大這兩年面臨與美國的關稅戰，經濟上有許多不確定性。
-
-有數字顯示，加拿大的畫廊還沒有完全從新冠疫情的打擊中恢復過來。而且，與疫情前相比，美術館和博物館的參觀人數總體下降了近三成。
-
-龍燧洋分析說，藝術領域的經濟下行不是現在開始的，大約兩年前就開始了。今年，就連溫哥華美術館，因為政府資助大幅下降而進行了裁員。
-
-溫哥華美術館創立于1931年，是卑詩省最大的美術館。今年的資金困境是由于政府的疫情期臨時補貼到期，對新館的建設撥款暫停，導致總體上，政府的實際資助大減，不得不在夏天裁員30%，同時縮減了展覽規模。
-
-琳達.里斯表示，加拿大的獨立出版社資金主要依賴三大來源——聯邦政府旗下的加拿大圖書基金（Canada Book Fund）、加拿大藝術委員會，以及魁北克省級的文化企業發展局（SODEC）。不過，加拿大圖書基金在過去 25 年里只有很小幅度的增長，屬于杯水車薪。
-
-她苦笑說，過去十五年，她和丈夫大衛（David ）苦心經營這間叫做琳達里斯出版社的獨立機構，盡管在出版界頗受好評，但多年入不敷出，收益甚至連平日的開銷都無法支付。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fxiaoyan-and-steven-dragon.JPG&q=75"></div><p align="center"><em>2 men</em></p>
-
-楊小彥與龍燧洋的對談“藝起說”（截圖） 照片：Radio-Canada / Canton-Sardine
-
-照片：Radio-Canada / Canton-Sardine
-
-如何應對？ 琳達.里斯認為，當下，加拿大的文化身份受到了威脅，政府更應該意識到，對藝術的支持顯然更加重要了。
-
-她對政府的建議是，增加“公共借閱權， Public Lending Right”撥款。這讓每一間圖書館收藏作家作品，需要向作者支付一定費用， 這是最直接、公平地向所有作品進入圖書館的作家發放補貼的方式。
-
-其次，是修改《版權法》， 取消當中 教育用途免費豁免條款 ，要求大學、中小學及各省教育部為使用教材和復印資料向創作者付費。這樣無需聯邦政府額外財政支出，也可有效改善創作者收入。
-
-最后，采取措施，增加對本土圖書的保護。比如，在加拿大英語區，市場被美國出版商嚴重擠壓，本土英語書籍的市場份額僅占 5%。
-
-而龍燧洋淡然地說，作為藝術家個人，其實沒有什么其他辦法，很多藝術家也兼做其他職業謀生，包括他自己。
-
-他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
 
 ---
@@ -3546,6 +3514,8 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 根據2021年人口普查，基督教是加拿大最普遍的宗教信仰，占總人口的53.3%，但基督教徒報告因宗教受歧視的比例較低（2.3%）。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/capitol-washington-60901.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國國會。</em></p>
+
 
 ---
 ### 梁杰財今天舉殯
@@ -3623,6 +3593,8 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 康涅狄格州總檢察長湯偉麟（William Tong）亦到場發表講話。作為一名父母在唐人街餐館打工的華裔移民之子，童年就在中國餐館長大的他指，自己的父親如同梁杰財，而他就如同梁杰財的兒子。
 
 我們失去了一位無所畏懼的人。他不遠萬里來到地球的另一端，來到這里追尋機會——這是我們每個人每天都在爭取的機會，去實現一個我們中有許多人有幸活在其中的夢想。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/capitol-washington-60901.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國國會。</em></p>
 
 
 ---
@@ -4400,47 +4372,69 @@ AI公司和政府官員一直在警告，目前技術快要破解現代加密系
 
 
 ---
-### 百年首次：加拿大宣布一種本土鳥類滅絕
+### 惡劣圣誕天氣襲擊加拿大局部地區
 
-*2026-12-14 17:02*
+*2026-12-24 22:16*
 
-愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
+航班追蹤網站FlightAware顯示，周四美國有超過3000架次航班延誤和近500架次取消，尤其是紐約和波士頓的機場。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Feskimo-curlew.png&q=75"></div><p align="center"><em>愛斯基摩杓鷸（eskimo curlew）的藝術復原圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fhiver-vent-pere-noel-decorations-vents-tempete-meteo.JPG&q=75"></div><p align="center"><em>一處住宅前，一個充氣圣誕老人被強風吹倒在地。</em></p>
 
-在全球滅絕的愛斯基摩杓鷸（Eskimo curlew）的藝術復原圖。 照片：Christina Nelson/U.S. Fish and Wildlife Service
+加拿大各地正迎來混亂的圣誕天氣。不同地區將面臨大雨、強風和危險雪暴。 照片：Reuters / Carlos Osorio
 
-在全球滅絕的愛斯基摩杓鷸（Eskimo curlew）的藝術復原圖。
+加拿大各地正迎來混亂的圣誕天氣。不同地區將面臨大雨、強風和危險雪暴。
 
-照片：Christina Nelson/U.S. Fish and Wildlife Service
+照片：Reuters / Carlos Osorio
 
-加拿大瀕危野生動物狀況委員會近日宣布，一種名為愛斯基摩杓鷸（Eskimo curlew）的加拿大鳥類已在全球滅絕，是本國一個多世紀以來首次發生的情況。
+加拿大各地正迎來混亂的圣誕天氣。不同地區將面臨大雨、強風和危險雪暴；同時惡劣天氣已導致美國逾千架次航班受阻。
 
-該委員會于上周發布有關消息。聲明稱： 已知的最后一只個體于1963年在巴巴多斯（Barbados）被誤射身亡。此后，研究人員在其繁殖地、遷徙路線及越冬地——從西北地區到阿根廷——展開了大規模搜尋，但均未能再發現任何個體。
+在遠高于平均水平的氣溫導致融雪，加上雷暴及高降雨量，引發渥太華地區的洪水威脅。
 
-愛斯基摩杓鷸是一種褐色涉禽，長有細長彎曲的喙，學名為 Numenius borealis。其體長約30厘米，體型與大型松鴉相仿。
+加拿大環境部氣象學家鄭捷華（譯自 Gerald Cheng）表示，預計氣溫達到15℃，比正常高出20度，原因與厄爾尼諾現象（El Niño）以及日常大氣條件有關。
 
-愛斯基摩杓鷸的種群數量，一度曾高達數十萬只。它僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會往返阿根廷東部潘帕斯草原（Pampas）的遷徙途中，加拿大幾乎每個省份都曾出現過它的身影。
+加拿大環境部周四表示，渥太華地區周四晚可能出現 氣溫驟降和結冰情況 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Feskimo--curlew-don-bleitz.png&q=75"></div><p align="center"><em>愛斯基摩杓鷸（Eskimo curlew）照片。</em></p>
+在安大略省其他地區，多倫多今天有大風和凍雨；尼亞加拉地區（Niagara Region）東南部已發布可造成重大破壞的雪暴惡劣天氣警報。
 
-由布萊茨（Don Bleitz）于1962年在得克薩斯州拍攝的愛斯基摩杓鷸（Eskimo curlew）照片。這照片是該物種僅存的少數影像資料之一。 照片：(Don Bleitz/Birds Canada/Facebook)
+滑鐵盧（Waterloo）地區預計將迎來高達30毫米的降雨和時速80公里的陣風，晚間氣溫預計降至冰點以下，令路面結冰風險增加。
 
-由布萊茨（Don Bleitz）于1962年在得克薩斯州拍攝的愛斯基摩杓鷸（Eskimo curlew）照片。這照片是該物種僅存的少數影像資料之一。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnoel-decorations-pluie-meteo-boules-arbre.jpg&q=75"></div><p align="center"><em>雨天里，一處住宅前，色彩繽紛的圣誕球掛在光禿禿的樹枝上。</em></p>
 
-照片：(Don Bleitz/Birds Canada/Facebook)
+加拿大不少地區今年的圣誕節非但無雪，還連場大雨。 照片：getty images/room rf / Darren_Sutherland
 
-據加拿大鳥類協會（Birds Canada）稱，愛斯基摩杓鷸的滅絕源于 高度商業獵殺 。此外，它在遷徙期間所依賴的大草原草地棲息地被開墾為農田，也使其生存遭受重創。
+加拿大不少地區今年的圣誕節非但無雪，還連場大雨。
 
-加拿大環境部2007年一份報告指出，該鳥類在19世紀70年代至90年代期間數量急劇下降，且自1866年以來便再無關於牠們繁殖的記錄。
+照片：getty images/room rf / Darren_Sutherland
 
-宣布該鳥類滅絕的加拿大瀕危野生動物狀況委員會（Committee on the Status of Endangered Wildlife in Canada）報告合著者布萊特（Louise Blight）寫道： 正式宣布一個物種滅絕所帶來的深切悲痛提醒著我們，為何必須關注自然并采取行動加以保護。
+在東海岸，環境部警告稱由于預計圣誕節當天將有強風，愛德華王子島可能出現停電，而新不倫瑞克省和新斯科舍省預計將有大雨及大風。
 
-加拿大鳥類協會指出，這是自1914年旅鴿（passenger pigeon）滅絕以來，加拿大100多年來首次宣布一種鳥類滅絕。
+在西面，由于全省范圍發布大風和降雪警報，周三部分卑詩渡輪（B.C. Ferries）航班已被取消。北海岸和海達瓜依（Haida Gwaii）部分地區預計陣風時速可達120公里，公用事業面臨中斷威脅。
 
-最新的加拿大瀕危野生動物狀況委員會報告，還建議將另外九個物種列為瀕危物種，包括卑詩省的灰卵石螺（又稱灰河螺，ashy pebblesnail）、百慕大的國鳥百慕大海燕（Bermuda petrel），以及芬迪灣（Bay of Fundy）和圣約翰河（Saint John River）流域的條紋鱸種群（striped bass，又稱銀花鱸 ）。
+環境部又警告溫哥華島將有強降雨；同時，在平安夜、圣誕節前后直至下周初，南海岸沿海社區可能因天文大潮疊加造風浪的強風而面臨洪水風險。
 
-此外，報告建議將四個物種列為受威脅物種，包括棕煌蜂鳥（rufous hummingbird）、北部鮑魚（northern abalone）和大西洋鯖魚（Atlantic mackerel）；并建議將三個物種列為特別關注物種，其中包括兩個弓頭鯨種群（bowhead whale）。
+連接霍普（Hope）和梅里特（Merritt）的科基哈拉公路（Coquihalla Highway）已發布橙色降雪警報，預計高達40厘米的降雪將影響假期出行，周四上午還伴有凍雨。
+
+卑詩省 海天公路 （Sea-to-Sky）地區警方在周三發生多起碰撞事故后，已要求公眾遠離該公路。斯闊米什（Squamish）和惠斯勒（Whistler）之間的走廊周四清晨已發布黃色降雪警報，降雪量可能高達40厘米。
+
+落基山脈在圣誕假期期間也發布了公共雪崩警報。該警報于周三生效，并持續至12月28日，涵蓋卡納納斯基斯地區（Kananaskis Country）、班夫（Banff）、庫特尼（Kootenay）、優鶴（Yoho）和賈斯珀（Jasper）等山地國家公園以及卑詩省內陸地區。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Favalanche-risques-pancarte-danger.jpg&q=75"></div>
+
+加拿大布萊克科姆（Blackcomb）的雪崩警示牌。 照片：Cascadian
+
+加拿大布萊克科姆（Blackcomb）的雪崩警示牌。
+
+周四，美國各地旅客面臨航班延誤以及道路被積雪覆蓋或被水淹沒的困境。在最繁忙的出行日周三，全美超過一萬架次航班延誤，400架次取消。
+
+周四干擾仍在繼續，航班追蹤網站FlightAware顯示，有超過3000架次航班延誤和近500架次取消，尤其是紐約和波士頓的機場。
+
+美國聯邦航空管理局稱，周四上午，強風還導致新澤西州紐瓦克（Newark）機場的飛機停飛。
+
+周三艾奧瓦州（Iowa）中部和明尼蘇達州（Minnesota）南部的暴風雪天氣導致司機被困，并引發了數十起撞車事故。
+
+五大湖（Great Lakes）地區的吹雪預計也將限制能見度。強風和強雷暴預計將從五大湖下游地區一直延伸至卡羅來納州和佛羅里達州，而周四夜間開始的大雨，預計將在紐約至緬因州一線引發洪水。
+
+紐約市應急管理局（New York City Emergency Management）報告稱，周四上午高潮期間低洼地區出現沿海洪水，警告居民前往地勢較高處。該機構稱部分地區可能迎來高達10厘米的降雨和時速高達80公里的陣風。
 
 
 ---
@@ -4788,41 +4782,79 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 
 ---
-### 四大機場工人抗議加拿大機場私有化
+### 【報道】經濟下行，加拿大藝術家如何面對沖擊？
 
-*2026-12-21 20:41*
+*2026-12-08 22:08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-tele%2F16x9%2Fprivatisation-aeroports-gouvernement-manifestations.png&q=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
+這兩年經濟不確定下，很多獨立藝術家深受包括藝術材料在內的物價上漲、生活成本上升困擾，他們期待2026年聯邦新預算中增加藝術家免稅額度能夠有所幫助，但認為政府做的可以更多。
 
-聚集在機場前的示威者揮舞著加拿大聯合工會（Unifor）的旗幟和紅色標語牌，抗議加拿大機場私有化。 照片：Radio-Canada
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/lam-wong-zheng-shengtian-and-steven-dragon.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>3 men</em></p>
 
-聚集在機場前的示威者揮舞著加拿大聯合工會（Unifor）的旗幟和紅色標語牌，抗議加拿大機場私有化。
+2023年，龍燧洋的畫廊推出《云城內外之景觀》。圖為在開幕式上，從左至右，策展人王藝林，著名藝術家、策展人鄭勝天，以及沙甸咸水鋪總監龍邃洋。 照片：Radio-Canada / Roy Hoh
 
-蒙特利爾、多倫多、卡爾加里和溫哥華機場周一舉行抗議，反對可能由私人投資者接管機場運營的聯邦計劃。
+2023年，龍燧洋的畫廊推出《云城內外之景觀》。圖為在開幕式上，從左至右，策展人王藝林，著名藝術家、策展人鄭勝天，以及沙甸咸水鋪總監龍邃洋。
 
-加拿大最大私營公司工會加拿大聯合工會（Unifor）表示，機場工人及社區組織將在多倫多皮爾遜國際機場（Pearson International Airport）、蒙特利爾特魯多國際機場（Montreal-Trudeau International Airport）、卡爾加里國際機場（Calgary International Airport）和溫哥華國際機場（Vancouver International Airport）舉行示威。
+照片：Radio-Canada / Roy Hoh
 
-工會主席佩恩（Lana Payne）表示，此次行動日是要傳達一個信息：加拿大的機場是非賣品，機場應優先服務公眾和工人，而非為投資者謀利。
+在西部溫哥華， 藝術家龍燧洋（Steven Dragon） 把在唐人街的藝術空間沙甸咸水埠（Canton-sardine）關閉，尋找下一個駐地。
 
-總理卡尼早前表示， 希望將機場日常管理權以40至50年租期租予私人投資者 ，聯邦政府只保留監管權和所有權。
+不久前，在他的YouTube頻道上，他剛發布了與中國藝術評論家、中山大學藝術學院教授楊小彥的對談，標題就是 《經濟下行藝術家怎么辦？》 （新窗口）
 
-工會認為，此舉將推高加拿大人的出行成本，加大工人工作壓力，并導致小型支線機場之間的航班被削減。
+兩人坦言，看到中國國內的民營畫廊大量停止運作，意識到經濟下行期，藝術界狀況是全球性的 —— 這令藝術品市場大受沖擊，收藏家減少購買藝術品，藝術家收入銳減。
 
-工會表示，示威雖適逢繁忙的假日出行季節，但行動 非蓄意干擾旅客出行 。
+在東部的蒙特利爾，剛剛過去的周末， 作家、出版人琳達.里斯 帶領著幾位作家在 魁北克閱讀節 上舉辦了作品朗讀活動。
 
-加拿大的商業機場 一向由政府擁有，并由負責租賃和監管運營的非營利機構管理。據加拿大機場委員會（Canadian Airports Council）的數據，去年這些管理機構向渥太華支付了5.56億元的租金。
+她告訴加廣中文，自己對加拿大藝術家目前的處境感到擔憂。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Faeroport-pearson-accident-mardi.jpeg&q=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/linda-leith-and-felicia.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2 women</em></p>
 
-蒙特利爾、多倫多、卡爾加里和溫哥華機場周一舉行抗議，反對可能由私人投資者接管機場運營的聯邦計劃。 照片：Radio-Canada / Sarah Tomlinson
+琳達.里斯（左）十五年前創辦了以自己名字命名的出版社。今年，她決定把出版社交給Felicia Mihali(右）來經營。 照片：Radio-Canada / LLP MTL
 
-照片：Radio-Canada / Sarah Tomlinson
+琳達.里斯（左）十五年前創辦了以自己名字命名的出版社。今年，她決定把出版社交給Felicia Mihali(右）來經營。
 
-不過，卡尼在九月稱引入私人投資，可 釋放機場的真正價值 ，渥太華可從獲授予特許經營的私人機構取得數百億元收入，以用于投資支線機場和基礎設施項目。
+照片：Radio-Canada / LLP MTL
 
-加拿大勞工大會（Canadian Labour Congress）的報告估計，機場需要增加15%至20%的收入，才能為私人投資者提供足夠回報。
+新一年聯邦預算中，卡尼政府表示，包括了 加拿大歷史上對文化的最大投資 ，五年內承諾為文化藝術投入近40億加元，當中最受矚目的是設立了加拿大創意稅收抵免（Canada Creative Credit）計劃。這項政策實施后，藝術家每年最高 45,000 加元的凈收入將享受免稅待遇。
 
-根據一個研究澳大利亞機場私有化影響的委員會的報告，雖然旅客面臨成本上升，但大多數主要機場在旅客滿意度調查中，仍保持 良好 評級。
+目前，這項稅收減免具體如何執行，依然在咨詢中。
+
+琳達.里斯對此表示，這意味著政府意識到，加拿大藝術家面臨普遍困境，但政府或許應該了解，相當多的藝術家年收入是無法達到43500加幣的。
+
+根據加拿大藝術家代表協會（CARFAC）引用的2026年聯邦預算案數據，加拿大整體勞動者的收入中位數約為43,500 加元，但藝術家的收入中位數僅為 24,300 加元。目前，工作室租金、材料費、運輸費用、和生活開支卻在持續上漲。
+
+不過，龍燧洋表示，對新預算案提高藝術家免稅門檻表示期待，認為 這雖不是直接撥款，但能實質性減輕經濟與精神壓力 。
+
+他解釋說，現行制度下，申請到加拿大藝術委員會（Canada Council）的資助后，報稅與支出抵扣極為繁瑣 —— 他曾被加拿大稅務局連續查賬兩年，而且，大多數普通會計師不熟悉藝術行業稅務條例，導致藝術家在行政瑣事上耗費大量寶貴精力。
+
+經濟下行期藝術界的困境 加拿大這兩年面臨與美國的關稅戰，經濟上有許多不確定性。
+
+有數字顯示，加拿大的畫廊還沒有完全從新冠疫情的打擊中恢復過來。而且，與疫情前相比，美術館和博物館的參觀人數總體下降了近三成。
+
+龍燧洋分析說，藝術領域的經濟下行不是現在開始的，大約兩年前就開始了。今年，就連溫哥華美術館，因為政府資助大幅下降而進行了裁員。
+
+溫哥華美術館創立于1931年，是卑詩省最大的美術館。今年的資金困境是由于政府的疫情期臨時補貼到期，對新館的建設撥款暫停，導致總體上，政府的實際資助大減，不得不在夏天裁員30%，同時縮減了展覽規模。
+
+琳達.里斯表示，加拿大的獨立出版社資金主要依賴三大來源——聯邦政府旗下的加拿大圖書基金（Canada Book Fund）、加拿大藝術委員會，以及魁北克省級的文化企業發展局（SODEC）。不過，加拿大圖書基金在過去 25 年里只有很小幅度的增長，屬于杯水車薪。
+
+她苦笑說，過去十五年，她和丈夫大衛（David ）苦心經營這間叫做琳達里斯出版社的獨立機構，盡管在出版界頗受好評，但多年入不敷出，收益甚至連平日的開銷都無法支付。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/xiaoyan-and-steven-dragon.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>2 men</em></p>
+
+楊小彥與龍燧洋的對談“藝起說”（截圖） 照片：Radio-Canada / Canton-Sardine
+
+照片：Radio-Canada / Canton-Sardine
+
+如何應對？ 琳達.里斯認為，當下，加拿大的文化身份受到了威脅，政府更應該意識到，對藝術的支持顯然更加重要了。
+
+她對政府的建議是，增加“公共借閱權， Public Lending Right”撥款。這讓每一間圖書館收藏作家作品，需要向作者支付一定費用， 這是最直接、公平地向所有作品進入圖書館的作家發放補貼的方式。
+
+其次，是修改《版權法》， 取消當中 教育用途免費豁免條款 ，要求大學、中小學及各省教育部為使用教材和復印資料向創作者付費。這樣無需聯邦政府額外財政支出，也可有效改善創作者收入。
+
+最后，采取措施，增加對本土圖書的保護。比如，在加拿大英語區，市場被美國出版商嚴重擠壓，本土英語書籍的市場份額僅占 5%。
+
+而龍燧洋淡然地說，作為藝術家個人，其實沒有什么其他辦法，很多藝術家也兼做其他職業謀生，包括他自己。
+
+他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
 
 ---
@@ -5603,6 +5635,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 加拿大第三季度對華出口，2026年（紅色）與2025年（灰色）對比，從上至下：菜籽粕、油菜籽、干豌豆、牛肉、以及龍蝦。
 
 照片：Radio-Canada / Statistics Canada/CBC
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/capitol-washington-60901.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國國會。</em></p>
 
 
 ---

@@ -1,6 +1,6 @@
 ### What we know so far about US attack on Cuba
 
-*2026-12-28 14:00*
+*2026-12-28 14:23*
 
 Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
 
@@ -8,7 +8,7 @@ Trump says the US struck a naval facility in Havana after days of speculation th
 ---
 ### UK 'concerned' after US military strike on Cuba
 
-*2026-12-28 13:51*
+*2026-12-28 15:34*
 
 US President Donald Trump says Monday's strike on Havana was to destroy Cuba's "offensive drone and missile program".
 
@@ -32,7 +32,7 @@ Treatment for the age group is up by more than a third since before the pandemic
 ---
 ### Why the pressure on Burnham to deliver will ratchet up in 2027
 
-*2026-12-28 03:49*
+*2026-12-28 14:56*
 
 The prime minister has announced his plans for the next 10 years - but what about the next 12 months?
 
@@ -54,11 +54,11 @@ The firm is under scrutiny over alleged chip smuggling and an ex-executive's aff
 
 
 ---
-### Colder air to return to UK this week with chances for snow
+### 'Fireball' meteor shower to end the year and start 2027
 
-*2026-12-28 03:12*
+*2026-12-28 14:16*
 
-After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.
+The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.
 
 
 ---
@@ -110,19 +110,11 @@ Gaia Rose Cawley says it took a conversation with university staff to realise sh
 
 
 ---
-### Trump says he will not sign bill that puts tight limits on AI chip exports
+### Colder air to return to UK this week with chances for snow
 
-*2026-12-28 08:29*
+*2026-12-28 03:12*
 
-Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.
-
-
----
-### Man accused of teen's murder appears in court
-
-*2026-12-28 12:02*
-
-Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.
+After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.
 
 
 ---
@@ -134,11 +126,27 @@ Children are missing out on movement skills that could affect their long-term he
 
 
 ---
-### Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles
+### Man in court accused of Christmas Day murder
 
-*2026-12-27 23:05*
+*2026-12-28 13:59*
 
-Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.
+Philip Quinn appears in court charged with the murder of a 41-year-old woman in Hartlepool.
+
+
+---
+### Couple in Iran sign open letter appealing for help
+
+*2026-12-28 14:25*
+
+The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.
+
+
+---
+### Man accused of teen's murder appears in court
+
+*2026-12-28 12:02*
+
+Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.
 
 
 ---
@@ -147,14 +155,6 @@ Ukraine's leader says the country has achieved its goal of putting its home-made
 *2026-12-28 10:32*
 
 Snowfall in Indian-administered Kashmir has exceeded the total recorded in any winter over the past decade, the weather department says.
-
-
----
-### Serbia's student-led movement declares victory in presidential election
-
-*2026-12-28 03:10*
-
-Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
 
 
 ---
@@ -206,24 +206,16 @@ BBC Sport chief football writer Phil McNulty gives his verdict on every Premier 
 
 
 ---
-### 'Player farming' and loyalty bonuses - inside football's loan market
+### Sunderland great Kerr dies aged 79
 
-*2026-12-28 08:46*
+*2026-12-28 15:41*
 
-Loans have become big business for clubs in the Premier League.
-
-
----
-### England call up spinner Leach for third Test
-
-*2026-12-28 09:00*
-
-England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.
+Former Sunderland captain Bobby Kerr dies at the age of 79.
 
 
 ---
-### Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16
+### Fishery Lane claims shock Welsh Grand National win
 
-*2026-12-28 07:15*
+*2026-12-28 15:31*
 
-The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.
+Outsider Fishery Lane wins the 2027 Welsh Grand National over the fences at Chepstow.

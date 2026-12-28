@@ -1,3 +1,39 @@
+### 川普下令攻击哈瓦那军事设施　古巴宣布与美断交
+
+*2026-12-28 14:50｜更新：2026-12-28 15:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606609.jpg%3Fver%3D272e1382&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社哈瓦那28日电） 在美国攻击古巴首都哈瓦那一处军事设施后，古巴今天宣布与美国断交。
+
+古巴外交部长罗德里格斯（Bruno Rodriguez）在哈瓦那举行的记者会上表示：「我谨代表古巴共和国政府，宣布与美国断绝外交关系。」
+
+
+---
+### 美国攻击古巴　哥伦比亚总统力挺：不能坐视共产独裁政权
+
+*2026-12-28 14:20｜更新：2026-12-28 14:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606412.jpg%3Fver%3Db8e68bd3&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社波哥大28日电） 哥伦比亚右派总统艾思普雷雅（Abelardo de la Espriella）今天表示，哥伦比亚政府「坚定支持」美国攻击古巴军事设施的决定。
+
+法新社报导，艾思普雷雅是美国总统川普的亲密盟友。他在社群平台X发文写道：「我赞扬美国对古巴政权采取的军事行动。自由世界不能再容忍这个杀人如麻的共产主义独裁政权。」
+
+
+---
+### 美参院民主党领袖：打击古巴未徵询国会意见
+
+*2026-12-28 14:05｜更新：2026-12-28 14:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606427.jpg%3Fver%3D0d228680&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿28日电） 美国联邦参议院民主党领袖舒默今天谴责川普政府对古巴发动军事打击。他表示，政府事前并未徵询他本人或美国国会的意见，并批评当局缺乏足以正当化这场攻击行动的证据。
+
+舒默（Chuck Schumer）在社群平台X发文指出：「川普（Donald Trump）鲁莽的军事冒险主义，如今竟让我们在未事先提出任何证据、证明攻击行动有其正当性的情况下，就对邻国动武。政府事前并未徵询我本人或国会的意见。」
+
+
+---
 ### 从猪猡湾事件到飞弹危机　古巴革命后5大关键时刻
 
 *2026-12-28 13:35｜更新：2026-12-28 14:05｜SWI swissinfo.ch*
@@ -1033,17 +1069,3 @@
 自10月青年运动（Houthi）袭击利雅德国际机场，造成14人丧生以来，这是沙乌地首都再度发生致命攻击事件。
 
 埃及外交部谴责这起针对利雅德的攻击，并表示全力声援沙乌地阿拉伯。
-
-
----
-### 日本遭大雪侵袭航空交通大乱 超过200航班取消
-
-*2026-12-26 14:20｜更新：2026-12-26 14:36｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92599156.jpg%3Fver%3Dcf341655&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社东京26日电） 日本受入冬以来最强冷空气南下影响，今天从北海道至中国地方的日本海侧降下大雪，全日本国内线有204架次航班取消。
-
-当地电视台画面显示，北海道许多地方一片雪白，几乎看不见交通号志。
-
-截至今天晚间8时，国内线共有204架次航班取消，其中日本航空取消109架次、全日空取消95架次。

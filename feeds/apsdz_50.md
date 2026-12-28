@@ -40,26 +40,6 @@
 
 
 ---
-### 共和国总统下令消除所有可能阻碍联合项目实施的困难
-
-*2026-12-21*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F69001336389044420e098b1fdba24f44.webp&q=75"></div>
-
-阿尔及尔——据部长会议公报，共和国总统阿卜杜勒马吉德·特本先生在周日主持召开的部长会议上，下令立即处理并消除所有可能阻碍阿尔及利亚与尼日尔和乍得所签署项目实施的困难。
-
-
----
-### 共和国总统下令自周一开始开通抗癌药物进口绿色通道
-
-*2026-12-21*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F52dd245a26b54ebd1d09483aeff18ece.webp&q=75"></div>
-
-阿尔及尔 ——共和国总统阿卜杜勒马吉德·特本先生在周日主持召开的部长会议上，下令自明天（周一）起开通抗癌药物进口绿色通道，以保障癌症患者所需药物的进口。
-
-
----
 ### 共和国总统主持召开部长会议.
 
 *2026-12-20*
