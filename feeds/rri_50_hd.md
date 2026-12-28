@@ -332,7 +332,7 @@ Nora Zainea（小玉） , 28.12.2026, 12:20
 
 XXX 全球人工智能领域的投资明年可能达到1.8万亿美元。与此同时，专家们越来越频繁地警告，人工智能的发展可能 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Maica-Domnului-foto-Mariana-Chirita.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>foto: Mariana Chiriţă/RRI</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FMaica-Domnului-foto-Mariana-Chirita.png&q=75"></div><p align="center"><em>foto: Mariana Chiriţă/RRI</em></p>
 
 Nora Zainea（小玉） , 27.12.2026, 12:16
 
@@ -350,7 +350,7 @@ Nora Zainea（小玉） , 27.12.2026, 12:16
 
 布加勒斯特 罗马尼亚经济有望于2027年复苏，民众生活水平或将随之改善。如果不出现新的重大冲击，例如石油价格突 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Dan-Neculaescu-CAE-dec2026-mae-ro.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Dan Neculăescu / Foto: mae.ro</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FDan-Neculaescu-CAE-dec2026-mae-ro.jpg&q=75"></div><p align="center"><em>Dan Neculăescu / Foto: mae.ro</em></p>
 
 Nora Zainea（小玉） , 26.12.2026, 11:48
 
@@ -368,7 +368,7 @@ Nora Zainea（小玉） , 26.12.2026, 11:48
 
 罗马尼亚总理卢卡·尼库列斯库在圣诞节致辞中表示：“罗马尼亚领导层有责任重新唤起罗马尼亚人民的信心，让他们相信自己能够在祖国建设美好的未来。”
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Luca-Niculescu-copii-PV-gov-ro.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Premierul Niculescu, alături de un un grup de copii, la Plataul Victoria / Foto: gov.ro</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FLuca-Niculescu-copii-PV-gov-ro.jpg&q=75"></div><p align="center"><em>Premierul Niculescu, alături de un un grup de copii, la Plataul Victoria / Foto: gov.ro</em></p>
 
 Nora Zainea（小玉） , 25.12.2026, 10:14
 
@@ -386,7 +386,7 @@ Nora Zainea（小玉） , 25.12.2026, 10:14
 
 XXX 据法新社报道，圭亚那外交官凯瑟琳·波拉德已被正式任命为联合国代理秘书长，任期自1月1日至2月28日，并 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Craciun-la-Darmanesti-foto-facebook-parohia-darmanesti.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日: 新闻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FCraciun-la-Darmanesti-foto-facebook-parohia-darmanesti.jpg&q=75"></div><p align="center"><em>2026年12月24日: 新闻</em></p>
 
 Xuebin Burican (学斌) , 24.12.2026, 12:49
 
@@ -678,7 +678,7 @@ Roxana Ribu (洛河) , 08.12.2026, 16:23
 
 布加勒斯特 每年的12月6日基督徒们庆祝圣尼古拉斯节，他是最受欢迎的圣人之一，与他相关的还有给孩子们送礼物的传 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Sf-Iearh-Nicolae-foto-M-Chirita-RRI.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月6日：新闻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FSf-Iearh-Nicolae-foto-M-Chirita-RRI.jpg&q=75"></div><p align="center"><em>2026年12月6日：新闻</em></p>
 
 Xuebin Burican (学斌) , 06.12.2026, 19:48
 
@@ -696,7 +696,7 @@ Xuebin Burican (学斌) , 06.12.2026, 19:48
 
 布加勒斯特 据罗马尼亚国家统计局公布的数据显示，罗马尼亚零售业已连续15个月下滑。下滑始于去年8月，当时政府为 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Gaudeamus-Bucuresti-foto-gaudeamus-facebook.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FGaudeamus-Bucuresti-foto-gaudeamus-facebook.jpg&q=75"></div>
 
 Xuebin Burican (学斌) , 05.12.2026, 14:52
 
@@ -760,7 +760,7 @@ Irina Ivașcu （逸雪） , 02.12.2026, 10:21
 
 为庆祝12月1日罗马尼亚国庆日，传统的阅兵式在布加勒斯特举行。据罗国防部报道，超过2000名罗马尼亚士兵展示了130件装备，其中包括45架飞机。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/avioane-parada-1-dec-agerpres-01dec2026.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Foto: Agerpres</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Favioane-parada-1-dec-agerpres-01dec2026.jpg&q=75"></div><p align="center"><em>Foto: Agerpres</em></p>
 
 Roxana Ribu (洛河) , 01.12.2026, 14:07
 
@@ -892,7 +892,7 @@ Roxana Ribu (洛河) , 24.11.2026, 13:50
 
 XXX 第31届联合国气候变化大会（COP31）以失败告终，最终协议草案因未提及化石燃料而被否决。此次大会共有 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/11/Mihail-Popsoi-Luca-Niculescu-PV-nov-2026-gov-ro.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Mihail Popșoi și Luca Niculescu / Foto: gov.ro</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F11%2FMihail-Popsoi-Luca-Niculescu-PV-nov-2026-gov-ro.jpg&q=75"></div><p align="center"><em>Mihail Popșoi și Luca Niculescu / Foto: gov.ro</em></p>
 
 Xuebin Burican (学斌) , 23.11.2026, 18:18
 
@@ -926,7 +926,7 @@ Nora Zainea（小玉） , 28.12.2026, 12:24
 
 面对时间紧迫的局面，布加勒斯特政府在议会重新召开的全体会议上承担了2027年全部预算的责任。由社会民主党（左翼）主导的布加勒斯特政府在议会重新召开的全体会议上承担了2027年全部预算的责任，其中包括国家预算法、国家社会保险预算法和财政预算上限法。总理卢卡·尼库列斯库在议会发表讲话时宣布，国家预算有三大优先事项：重振经济、保障购买力和稳定。总理还谈到了重建信任。罗马尼亚总理卢卡·尼库列斯库指出：“我们希望通过这份预算重建信任。重建罗马尼亚人民对国家保障其生活水平能力的信任，重建企业家、投资者和国际伙伴的信任。”从宏观经济角度来看，政府公布的数据表明，财政调整将循序渐进，旨在不阻碍投资，并刺激经济复苏。明年的预算基于1.9%的稳健经济增长预期。2027年预算赤字目标设定为GDP的5.3%，并有望在2028年降至4.4%。公共债务上限设定为GDP的63%，这一阈值受到金融市场和欧盟委员会的密切监控。超过110亿列伊（约合20亿欧元）的资金将用于刺激国内生产、创新和创造就业机会。与此同时，政府并未将通过征收新税费获得的额外资金纳入预算。卢卡·尼库列斯库再次表示：“我们对公民和商业环境最重要的承诺之一就是不征收新税费。此外，我们将彻底取消最低营业额税和医疗领域的团结税。”另一方面，总理解释说，行政部门已启动责任承担程序，绕过议会辩论，以便预算方案能够迅速生效，甚至从2027年1月1日起即可生效。在承担责任之前，以自由党和拯救罗马尼亚联盟党为代表的中右翼反对派提交了多项预算草案修正案，特别是增加教育、卫生和国防的拨款。政府已将这些修正案纳入预算，总额超过6亿列伊（约合9300万欧元）。与此同时，民粹主义民族主义政党罗马尼亚统一联盟试图收集签名，发起对尼库列斯库政府的不信任动议，但未获成功。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/buget-2027-foto-AGERPRES-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>фото: Agerpres</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Fbuget-2027-foto-AGERPRES-1.jpg&q=75"></div><p align="center"><em>фото: Agerpres</em></p>
 
 Xuebin Burican (学斌) , 24.12.2026, 12:51
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-28T11:04:00+00:00</updated>
+  <updated>2026-12-28T13:34:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-all-1573-rdf</id>
+    <title>Why South Korea's students have lost faith in another leader</title>
+    <updated>2026-12-28T13:34:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?
+</p>]]></content>
+    <link href="https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?</summary>
+    <category term="World"/>
+    <published>2026-12-28T13:34:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/beau-greaves-history-making-darts-player-aiming-for-world-title/a-80304458?maca=en-rss-en-all-1573-rdf</id>
     <title>Beau Greaves: History-making darts player aiming for world title</title>
@@ -69,10 +80,10 @@
     <id>https://www.dw.com/en/us-strikes-cuba-drone-facility-havana-denies-posing-a-threat/live-80303551?maca=en-rss-en-all-1573-rdf</id>
     <title>US strikes Cuba drone facility, Havana denies posing a threat</title>
     <updated>2026-12-28T08:42:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Donald Trump said he had ordered a "precision strike" to destroy Cuba's offensive weapons. Cuba insists it 'poses no threat whatsoever to the United States or to any other country'. DW has more.
+    <content type="html"><![CDATA[<p>Donald Trump said he had ordered a "precision strike" to destroy Cuba's offensive weapons. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.
 </p>]]></content>
     <link href="https://www.dw.com/en/us-strikes-cuba-drone-facility-havana-denies-posing-a-threat/live-80303551?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Donald Trump said he had ordered a "precision strike" to destroy Cuba's offensive weapons. Cuba insists it 'poses no threat whatsoever to the United States or to any other country'. DW has more.</summary>
+    <summary>Donald Trump said he had ordered a "precision strike" to destroy Cuba's offensive weapons. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.</summary>
     <category term="News"/>
     <published>2026-12-28T08:42:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary>A helicopter carrying equipment for a hydropower project crashed in Nepal's northern Dolakha district, killing all four people on board.</summary>
     <category term="News"/>
     <published>2026-12-27T09:12:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf</id>
-    <title>Israel: Pro-Netanyahu protesters clash with police in Tel Aviv</title>
-    <updated>2026-12-27T08:44:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.
-</p>]]></content>
-    <link href="https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.</summary>
-    <category term="World"/>
-    <published>2026-12-27T08:44:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf</id>

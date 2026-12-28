@@ -1,3 +1,81 @@
+### 美國向古巴發動"精準打擊"
+
+*2026-12-28 13:43*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcuba-frappe-etats-unis-militaires-trump-havane.jpg&q=75"></div><p align="center"><em>軍人檢查破壞。</em></p>
+
+軍人檢查美軍空襲給古巴哈瓦那（亦稱夏灣拿，Havana）造船廠造成的破壞。 照片：Associated Press / Ramon Espinosa
+
+軍人檢查美軍空襲給古巴哈瓦那（亦稱夏灣拿，Havana）造船廠造成的破壞。
+
+照片：Associated Press / Ramon Espinosa
+
+周一清晨，美國總統特朗普在社交媒體發帖稱，此次 精準打擊 旨在 摧毀 古巴可能威脅美國的無人機和導彈項目。然而古巴是否確實擁有上述項目至今無法證實；在特朗普執政期間，美國軍方亦從未公開表示古巴對美國構成任何軍事威脅。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdonald-trump-frappes-cuba.jpg&q=75"></div><p align="center"><em>美國總統特朗普。</em></p>
+
+美國總統特朗普在社交媒體寫道："如果古巴對美國采取任何進攻性舉動，他們將遭受更強大、更嚴厲的打擊。我們已經子彈上膛，隨時準備行動！" 照片：Getty Images / Joe Raedle
+
+美國總統特朗普在社交媒體寫道："如果古巴對美國采取任何進攻性舉動，他們將遭受更強大、更嚴厲的打擊。我們已經子彈上膛，隨時準備行動！"
+
+照片：Getty Images / Joe Raedle
+
+特朗普稱，位于哈瓦那（亦稱夏灣拿，Havana）港的一處古巴軍事設施和海軍造船廠已被摧毀。
+
+美國國防部長黑格塞斯（Pete Hegseth）稱，打擊由F-35戰斗機執行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcuba-frappe-etats-unis-militaires-trump-havane-70765.jpg&q=75"></div><p align="center"><em>一面墻壁布滿了彈痕。</em></p>
+
+古巴哈瓦那（亦稱夏灣拿，Havana）造船廠被美軍空襲，一面墻壁布滿了彈痕。 照片：Associated Press / Ramon Espinosa
+
+古巴哈瓦那（亦稱夏灣拿，Havana）造船廠被美軍空襲，一面墻壁布滿了彈痕。
+
+黎明前，古巴首都哈瓦那依然保持平靜，未見明顯的軍事部署。在似乎遭到襲擊的軍事基地外，居民紛紛走上街頭，但美聯社記者未看到任何烽煙。
+
+古巴總統迪亞斯-卡內爾（Miguel Díaz-Canel）在社交平臺 X 上寫道，襲擊造成一人受傷及基礎設施受損，并形容此次行動 有限但完全毫無正當理由 。
+
+他表示，古巴采取克制態度是為避免給軍事升級提供借口但同時警告美國，古巴將根據國際法行使自衛權， 對任何侵略行為作出有力回應 。
+
+古巴外交部譴責美國公然違反國際法和《聯合國憲章》，表示： 古巴不對美國或任何其他國家構成任何威脅。對一個和平的主權國家發動侵略毫無正當理由。
+
+加拿大政府尚未對襲擊作出回應。不過渥太華已更新對古巴的旅行指南，建議身在當地的加拿大人 就地避險直至另行通知，并密切關注事態發展 。指南稱： 目前古巴局勢緊張，可能迅速升級。
+
+此前，美國兩大政黨的議員都曾警告特朗普政府不要攻擊古巴，稱未經國會授權的軍事行動屬于非法。
+
+但近幾天，特朗普及其政府高級官員對古巴言論 不斷升級 ，聲稱其對美國構成威脅。
+
+特朗普周一宣布的襲擊是美國今年采取的第三次重大軍事行動。今年一月，美軍抓獲了委內瑞拉總統馬杜羅（Nicolás Maduro），并在數周后對伊朗發動了戰爭。
+
+這是自六十多年前豬灣入侵失敗以來，美古之間最直接的對抗，也是特朗普政府再一次在西半球展示美國實力。
+
+美國國務卿魯比奧（Marco Rubio）在 X 上寫道： 今晚，總統下令對古巴政權研發的危險無人機項目實施了一次有針對性的成功打擊，該項目威脅到美國的國家安全。
+
+他又稱： 古巴人民應該享有自由、繁榮與和平，而不是68年來給他們帶來壓迫和貧困的失敗制度。
+
+襲擊正值美古緊張局勢加劇之際。此前，特朗普政府切斷了古巴的燃料供應，使這加勒比海島國陷入災難性的經濟危機。華盛頓一再指責古巴政府無能、腐敗和專制，呼吁將其推翻。然而，古巴雖水電短缺，卻未能動搖其領導層。
+
+特朗普周一在社交媒體 Truth Social 帖文中寫道： 如果古巴對美國采取任何進攻性舉動，他們將遭受更強大、更嚴厲的打擊。我們已經子彈上膛，隨時準備行動！
+
+在邁阿密住有大量呼吁美國采取軍事行動的古巴裔移民的小哈瓦那（Little Havana）社區，人們涌上街頭慶祝特朗普政府的舉動。
+
+世界電視臺（Telemundo）的畫面顯示，襲擊發生后，他們揮舞著古巴國旗，高呼 Cuba libre （自由古巴）。
+
+但在古巴首都，居民反應卻有所不同。住在古巴軍事基地旁、半夜被飛機的轟鳴聲和一連串爆炸聲驚醒的古巴人蘇埃羅（Alejandro Suero）說： 我非常反對，我們需要對話。我們本不該走到這一步。
+
+附近51歲的教師德拉克魯茲（Niurbis Maura de la Cruz）說，爆炸聲讓她的房子都在震動。她語帶恐懼和憤怒地顫抖問道： 我們有什么罪？人民有什么罪？
+
+襲擊已引發民主黨人的強烈反對——上個月他們贏得了美國中期選舉，部分原因正是公眾對海外沖突成本的不滿——同時一些共和黨人也提出質疑。
+
+共和黨參議員李（Mike Lee）在 X 上寫道： 期待盡快聽取簡報，了解為什么空襲事出有因，預計會持續多久，以及為什么沒有向國會尋求（授權）或宣戰。
+
+其他國家也譴責了這次襲擊。中國表示，此舉 威脅拉丁美洲和加勒比地區乃至全球的和平與安全 。
+
+法國總統馬克龍表示，此次打擊違反了國際法，法國希望美國 保持克制 。
+
+巴西呼吁 立即停止敵對行動 ，并表示 完全聲援古巴人民 。
+
+
+---
 ### 2026年值得記住的加拿大名字
 
 *2026-12-26 13:00*
@@ -177,8 +255,6 @@
 照片：Radio-Canada / Sylvain Roy Roussel
 
 有人歡喜有人愁，在送走CAQ后，魁人黨（（Parti Québécois, PQ）的圣皮埃爾·普拉蒙東在2026年成為魁北克政壇的最大贏家。在生活成本、醫療、法語文化保護及魁北克主權等議題上，他 率領魁人黨異軍突起 ，在省選中贏得多數席位，成為自1998年以來，主權派政黨首次在魁北克國民議會掌握多數席位。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Frussia-ukraine-war-32231.png&q=75"></div><p align="center"><em>戰斗機攔截一個疑似巡航導彈的物體。</em></p>
 
 
 ---
@@ -372,6 +448,8 @@ Radio Canada International.
 
 *2026-12-24 22:16*
 
+航班追蹤網站FlightAware顯示，周四美國有超過3000架次航班延誤和近500架次取消，尤其是紐約和波士頓的機場。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fhiver-vent-pere-noel-decorations-vents-tempete-meteo.JPG&q=75"></div><p align="center"><em>一處住宅前，一個充氣圣誕老人被強風吹倒在地。</em></p>
 
 加拿大各地正迎來混亂的圣誕天氣。不同地區將面臨大雨、強風和危險雪暴。 照片：Reuters / Carlos Osorio
@@ -519,66 +597,6 @@ Radio Canada International.
 公共安全部長阿南達桑加里（Gary Anandasangaree）
 
 照片：La Presse canadienne / Adrian Wyld
-
-
----
-### 有加拿大銀行出現短暫現金短缺，專家稱勿杞人憂天
-
-*2026-12-24 16:44*
-
-加拿大央行（Bank of Canada）表示："央行手頭有充足的現金，以應對需求增加，或在緊急情況及大規模中斷時提供保障。"
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcanadian-banks-cash.png&q=75"></div><p align="center"><em>一名市民在使用自動取款機。</em></p>
-
-周三，一名市民在多倫多伊頓中心（Eaton Centre）使用自動取款機。 照片：(Alex Lupul/CBC)
-
-周三，一名市民在多倫多伊頓中心（Eaton Centre）使用自動取款機。
-
-在聯邦政府建議民眾儲備足夠維持72小時基本生活所需的現金后，本周有銀行出現提取現金困難。有市民指銀行限制提款額，甚至有個別銀行取款機出現暫時無現金可取的情況。
-
-加鼎集團（Desjardins Group）證實現金需求有所增加，魁北克部分自動取款機于周日和周一晚間無法取款。
-
-周一晚，魁北克市一家加鼎集團分行在門口張貼告示指暫不提供現金提取服務，但情況已于周二上午恢復正常。
-
-有市民稱在其他地區的銀行和自動取款機也遇到了類似問題。
-
-儲備三天生活所需現金一直是聯邦政府的長期建議，但渥太華上周在一份 應對網絡攻擊的應急清單中，再次作出提醒 。
-
-專家表示，對近期網絡攻擊的關注，加上假日購物季的需求，或因此令部分銀行的現金供應受壓。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcommerce-noel-fetes.jpg&q=75"></div><p align="center"><em>女子在購物。</em></p>
-
-專家表示，假日購物季的需求，也是令部分銀行現金供應受壓的原因。 照片：Getty Images / Olga Rolenko
-
-專家表示，假日購物季的需求，也是令部分銀行現金供應受壓的原因。
-
-照片：Getty Images / Olga Rolenko
-
-安大略省滑鐵盧大學（University of Waterloo）金融學副教授、計算與金融管理項目聯合主任湯普森（James Thompson）估計，隨著政府建議民眾持有現金，可能有人反應過度而提取了大量現金。
-
-他說，銀行通常只保留有限現金。即使平日沒有需求激增，客戶若計劃提取大額現金，也應提前致電預約，尤其是小型銀行。
-
-湯普森說，銀行平日根據取款量來補鈔。當政府官員呼吁加拿大民眾持有現金，確可能令眾人前往取錢，令機器被取空。
-
-他解釋，補鈔通常需時不長，在人口較多的地區，一般24小時內即可完成。事實上，銀行也會盡快補鈔，以免招致負面報道。
-
-加拿大央行（Bank of Canada）追蹤流通中的紙幣數量，發現本月紙幣流通量略有增加，不過發言人指出， 圣誕節前夕購物季繁忙 ，屬正常現象。
-
-發言人以電郵回應表示： 加拿大人可以放心，我們的紙幣分發系統旨在確保金融機構能夠獲得所需的現金。央行手頭有充足的現金，以應對需求增加，或在緊急情況及大規模中斷時提供保障。
-
-湯普森表示，另一因素是隨著加拿大向數字經濟轉型，銀行手頭保留的現金比過去少得多。
-
-他說： 如果警告發生在15年前，情況就會完全不同。
-
-加拿大銀行家協會（Canadian Bankers Association）表示，銀行會定期預測客戶的現金需求，并努力確保分行和自動取款機的現金儲備充足且得到定期補充。
-
-多倫多賀維學會（C.D. Howe Institute）經濟學家兼駐會研究員德拉蒙德（Don Drummond）表示，他對加拿大金融機構及其過往表現充滿信心。
-
-金融專家普遍認為，加拿大銀行比美國銀行更不容易倒閉，原因包括市場集中度更高、資本緩沖要求更嚴格，以及由單一的聯邦銀行監管機構——金融機構監管辦公室進行監管。
-
-在《全球金融》（Global Finance）2026年北美最安全銀行排行榜中，加拿大銀行包攬了前七名中的五個席位。
-
-德拉蒙德說： 加拿大銀行的歷史表明，它們資本充足，經營非常穩健。
 
 
 ---
@@ -3378,41 +3396,63 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 
 ---
-### 四大機場工人抗議加拿大機場私有化
+### 有加拿大銀行出現短暫現金短缺，專家稱勿杞人憂天
 
-*2026-12-21 20:41*
+*2026-12-24 16:44*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-tele%2F16x9%2Fprivatisation-aeroports-gouvernement-manifestations.png&q=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
+加拿大央行（Bank of Canada）表示："央行手頭有充足的現金，以應對需求增加，或在緊急情況及大規模中斷時提供保障。"
 
-聚集在機場前的示威者揮舞著加拿大聯合工會（Unifor）的旗幟和紅色標語牌，抗議加拿大機場私有化。 照片：Radio-Canada
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcanadian-banks-cash.png&q=75"></div><p align="center"><em>一名市民在使用自動取款機。</em></p>
 
-聚集在機場前的示威者揮舞著加拿大聯合工會（Unifor）的旗幟和紅色標語牌，抗議加拿大機場私有化。
+周三，一名市民在多倫多伊頓中心（Eaton Centre）使用自動取款機。 照片：(Alex Lupul/CBC)
 
-蒙特利爾、多倫多、卡爾加里和溫哥華機場周一舉行抗議，反對可能由私人投資者接管機場運營的聯邦計劃。
+周三，一名市民在多倫多伊頓中心（Eaton Centre）使用自動取款機。
 
-加拿大最大私營公司工會加拿大聯合工會（Unifor）表示，機場工人及社區組織將在多倫多皮爾遜國際機場（Pearson International Airport）、蒙特利爾特魯多國際機場（Montreal-Trudeau International Airport）、卡爾加里國際機場（Calgary International Airport）和溫哥華國際機場（Vancouver International Airport）舉行示威。
+在聯邦政府建議民眾儲備足夠維持72小時基本生活所需的現金后，本周有銀行出現提取現金困難。有市民指銀行限制提款額，甚至有個別銀行取款機出現暫時無現金可取的情況。
 
-工會主席佩恩（Lana Payne）表示，此次行動日是要傳達一個信息：加拿大的機場是非賣品，機場應優先服務公眾和工人，而非為投資者謀利。
+加鼎集團（Desjardins Group）證實現金需求有所增加，魁北克部分自動取款機于周日和周一晚間無法取款。
 
-總理卡尼早前表示， 希望將機場日常管理權以40至50年租期租予私人投資者 ，聯邦政府只保留監管權和所有權。
+周一晚，魁北克市一家加鼎集團分行在門口張貼告示指暫不提供現金提取服務，但情況已于周二上午恢復正常。
 
-工會認為，此舉將推高加拿大人的出行成本，加大工人工作壓力，并導致小型支線機場之間的航班被削減。
+有市民稱在其他地區的銀行和自動取款機也遇到了類似問題。
 
-工會表示，示威雖適逢繁忙的假日出行季節，但行動 非蓄意干擾旅客出行 。
+儲備三天生活所需現金一直是聯邦政府的長期建議，但渥太華上周在一份 應對網絡攻擊的應急清單中，再次作出提醒 。
 
-加拿大的商業機場 一向由政府擁有，并由負責租賃和監管運營的非營利機構管理。據加拿大機場委員會（Canadian Airports Council）的數據，去年這些管理機構向渥太華支付了5.56億元的租金。
+專家表示，對近期網絡攻擊的關注，加上假日購物季的需求，或因此令部分銀行的現金供應受壓。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Faeroport-pearson-accident-mardi.jpeg&q=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcommerce-noel-fetes.jpg&q=75"></div><p align="center"><em>女子在購物。</em></p>
 
-蒙特利爾、多倫多、卡爾加里和溫哥華機場周一舉行抗議，反對可能由私人投資者接管機場運營的聯邦計劃。 照片：Radio-Canada / Sarah Tomlinson
+專家表示，假日購物季的需求，也是令部分銀行現金供應受壓的原因。 照片：Getty Images / Olga Rolenko
 
-照片：Radio-Canada / Sarah Tomlinson
+專家表示，假日購物季的需求，也是令部分銀行現金供應受壓的原因。
 
-不過，卡尼在九月稱引入私人投資，可 釋放機場的真正價值 ，渥太華可從獲授予特許經營的私人機構取得數百億元收入，以用于投資支線機場和基礎設施項目。
+照片：Getty Images / Olga Rolenko
 
-加拿大勞工大會（Canadian Labour Congress）的報告估計，機場需要增加15%至20%的收入，才能為私人投資者提供足夠回報。
+安大略省滑鐵盧大學（University of Waterloo）金融學副教授、計算與金融管理項目聯合主任湯普森（James Thompson）估計，隨著政府建議民眾持有現金，可能有人反應過度而提取了大量現金。
 
-根據一個研究澳大利亞機場私有化影響的委員會的報告，雖然旅客面臨成本上升，但大多數主要機場在旅客滿意度調查中，仍保持 良好 評級。
+他說，銀行通常只保留有限現金。即使平日沒有需求激增，客戶若計劃提取大額現金，也應提前致電預約，尤其是小型銀行。
+
+湯普森說，銀行平日根據取款量來補鈔。當政府官員呼吁加拿大民眾持有現金，確可能令眾人前往取錢，令機器被取空。
+
+他解釋，補鈔通常需時不長，在人口較多的地區，一般24小時內即可完成。事實上，銀行也會盡快補鈔，以免招致負面報道。
+
+加拿大央行（Bank of Canada）追蹤流通中的紙幣數量，發現本月紙幣流通量略有增加，不過發言人指出， 圣誕節前夕購物季繁忙 ，屬正常現象。
+
+發言人以電郵回應表示： 加拿大人可以放心，我們的紙幣分發系統旨在確保金融機構能夠獲得所需的現金。央行手頭有充足的現金，以應對需求增加，或在緊急情況及大規模中斷時提供保障。
+
+湯普森表示，另一因素是隨著加拿大向數字經濟轉型，銀行手頭保留的現金比過去少得多。
+
+他說： 如果警告發生在15年前，情況就會完全不同。
+
+加拿大銀行家協會（Canadian Bankers Association）表示，銀行會定期預測客戶的現金需求，并努力確保分行和自動取款機的現金儲備充足且得到定期補充。
+
+多倫多賀維學會（C.D. Howe Institute）經濟學家兼駐會研究員德拉蒙德（Don Drummond）表示，他對加拿大金融機構及其過往表現充滿信心。
+
+金融專家普遍認為，加拿大銀行比美國銀行更不容易倒閉，原因包括市場集中度更高、資本緩沖要求更嚴格，以及由單一的聯邦銀行監管機構——金融機構監管辦公室進行監管。
+
+在《全球金融》（Global Finance）2026年北美最安全銀行排行榜中，加拿大銀行包攬了前七名中的五個席位。
+
+德拉蒙德說： 加拿大銀行的歷史表明，它們資本充足，經營非常穩健。
 
 
 ---
@@ -3780,7 +3820,7 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 多倫多唐人街休倫街（Huron Street）81號，乍看與周邊建筑并無二致。然而，它正為整個社區樹立里程碑，下個月它將成為多倫多唐人街社區土地信托（Toronto Chinatown Land Trust）收購的首處物業。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/fiducie-fonciere-quartier-chinois-toronto-86959.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>休倫街（Huron Street）81號這棟兩層建筑。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ffiducie-fonciere-quartier-chinois-toronto-86959.jpg&q=75"></div><p align="center"><em>休倫街（Huron Street）81號這棟兩層建筑。</em></p>
 
 休倫街（Huron Street）81號這棟兩層建筑，目前設有兩間商鋪和兩套短租住宅。 照片：Radio-Canada / Joe Fiorino
 
@@ -3860,7 +3900,7 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 拉塞爾表示，盡管挑戰重重，世界各地的社區土地信托仍在不斷涌現，證明社區完全有能力掌握自身命運，但前提是需要政府的大力支持。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/fiducies-foncieres-toronto-professeur.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Ffiducies-foncieres-toronto-professeur.jpg&q=75"></div>
 
 多倫多都會大學（Toronto Metropolitan University）城市與區域規劃學院（School of Urban and Regional Planning）助理教授劉易斯（Nemoy Lewis）。 照片：Radio-Canada / Prasanjeet Choudury
 
@@ -4156,7 +4196,7 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 基紐又指： 我非常尊重加贊議員，但我認為我們不能將其列為刑事罪行。 他認為必須繼續教育公眾，并試圖打擊虛假信息的工作。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/leah-gazan-62764.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>聯邦國會議員加贊（Leah Gazan）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fleah-gazan-62764.JPG&q=75"></div><p align="center"><em>聯邦國會議員加贊（Leah Gazan）。</em></p>
 
 聯邦國會議員加贊（Leah Gazan）提出的私人法案，要求刑事化否認寄宿學校的言論。 照片：La Presse canadienne / Patrick Doyle
 
@@ -4748,57 +4788,41 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 
 ---
-### 美國限制先進芯片出口中國，中國誓言堅決回應
+### 四大機場工人抗議加拿大機場私有化
 
-*2026-12-21 17:36*
+*2026-12-21 20:41*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fessentiels-info%2F16x9%2Fnvidia-bureaux-siege-socialmaison-mere.jpg&q=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-tele%2F16x9%2Fprivatisation-aeroports-gouvernement-manifestations.png&q=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
 
-在美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應。 照片：Getty Images / Benjamin Fanjoy
+聚集在機場前的示威者揮舞著加拿大聯合工會（Unifor）的旗幟和紅色標語牌，抗議加拿大機場私有化。 照片：Radio-Canada
 
-在美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應。
+聚集在機場前的示威者揮舞著加拿大聯合工會（Unifor）的旗幟和紅色標語牌，抗議加拿大機場私有化。
 
-照片：Getty Images / Benjamin Fanjoy
+蒙特利爾、多倫多、卡爾加里和溫哥華機場周一舉行抗議，反對可能由私人投資者接管機場運營的聯邦計劃。
 
-在英偉達（亦稱輝達，Nvidia）丑聞引發美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應；同時，新加坡亦擴大了對事件的調查。
+加拿大最大私營公司工會加拿大聯合工會（Unifor）表示，機場工人及社區組織將在多倫多皮爾遜國際機場（Pearson International Airport）、蒙特利爾特魯多國際機場（Montreal-Trudeau International Airport）、卡爾加里國際機場（Calgary International Airport）和溫哥華國際機場（Vancouver International Airport）舉行示威。
 
-美國參議院最近通過三項收緊芯片出口管制的法案，中國對此回應表示保證堅決反擊。
+工會主席佩恩（Lana Payne）表示，此次行動日是要傳達一個信息：加拿大的機場是非賣品，機場應優先服務公眾和工人，而非為投資者謀利。
 
-中國外交部發言人郭嘉昆表示，中方將采取堅決措施，堅定維護自身主權安全發展利益，保護中國企業正當權益。
+總理卡尼早前表示， 希望將機場日常管理權以40至50年租期租予私人投資者 ，聯邦政府只保留監管權和所有權。
 
-他敦促華盛頓 停止將經貿問題政治化、武器化，為中美經貿合作創造良好環境 。
+工會認為，此舉將推高加拿大人的出行成本，加大工人工作壓力，并導致小型支線機場之間的航班被削減。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fxi-jinping-trump-chine-g20.jpg&q=75"></div><p align="center"><em>中國國家主席習近平和美國總統特朗普握手。</em></p>
+工會表示，示威雖適逢繁忙的假日出行季節，但行動 非蓄意干擾旅客出行 。
 
-美國參議院堅持推動通過法案，無視總統特朗普的反對，或重點世界前兩大經濟體之間的貿易沖突。 照片：Getty Images / Anna Moneymaker
+加拿大的商業機場 一向由政府擁有，并由負責租賃和監管運營的非營利機構管理。據加拿大機場委員會（Canadian Airports Council）的數據，去年這些管理機構向渥太華支付了5.56億元的租金。
 
-美國參議院堅持推動通過法案，無視總統特朗普的反對，或重點世界前兩大經濟體之間的貿易沖突。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Faeroport-pearson-accident-mardi.jpeg&q=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
 
-照片：Getty Images / Anna Moneymaker
+蒙特利爾、多倫多、卡爾加里和溫哥華機場周一舉行抗議，反對可能由私人投資者接管機場運營的聯邦計劃。 照片：Radio-Canada / Sarah Tomlinson
 
-法案也令部分華盛頓盟友擔憂，可能同樣受到限制措施所影響。
+照片：Radio-Canada / Sarah Tomlinson
 
-例如，歐盟、尤其是荷蘭強烈反對其中一項法案，因為荷蘭巨頭阿斯麥（ASML）是該行業的重要參與者。
+不過，卡尼在九月稱引入私人投資，可 釋放機場的真正價值 ，渥太華可從獲授予特許經營的私人機構取得數百億元收入，以用于投資支線機場和基礎設施項目。
 
-民主黨參議員沃倫（Elizabeth Warren）對法案獲通過表示歡迎，認為這是確保美國尖端技術不落入中國或其他受關注國家手中的決定性一步。
+加拿大勞工大會（Canadian Labour Congress）的報告估計，機場需要增加15%至20%的收入，才能為私人投資者提供足夠回報。
 
-法案的時間緊迫，因為本屆國會會期將在圣誕節前結束。假如三項法案未能在之前獲眾議院通過，隨著新議員一月就職，參議院將不得不將法案推倒重來。
-
-提出法案的共和黨參議員科頓（Tom Cotton）周日在社交平臺X上表示： 中共企圖購買、走私、竊取和復制我們尖端技術的行為，對美國的國家安全和長期技術優勢構成了直接威脅。
-
-另一方面，新加坡政府宣布已任命一名監督，負責調查Megaspeed以及另外三家公司：Monster Investment、Aurica和Luxuriate Your Life，并擴大對涉將人工智能芯片轉移至中國的調查。
-
-處于指控中心的Megaspeed International，被指違反華盛頓實施的出口限制，將英偉達制造的先進人工智能芯片轉運至中國。
-
-由于黃仁勛與Megaspeed前高管黃樂被爆有婚外情，而美國情報機構懷疑黃樂是中國間諜，丑聞將黃仁勛推上了風口浪尖。
-
-新加坡國家安全統籌部長尚穆根（K. Shanmugam）表示，監督將擁有廣泛權力，遠超刑事調查的權限范圍。
-
-該國財政部表示，Megaspeed本月已向新加坡會計與企業管制局（ACRA）提交賬目，當中顯示該公司在2025財年的營收和資產大幅增長，引發外界的疑問。
-
-法新社獲得的文件顯示，Megaspeed在2025財年申報的資產為88億元，而2024年為31.4億元，2023年為3289萬元。
-
-根據這些文件，該公司2025年的營收達到8.4912億元，而2024年為1.0645億元，2023年則為零。
+根據一個研究澳大利亞機場私有化影響的委員會的報告，雖然旅客面臨成本上升，但大多數主要機場在旅客滿意度調查中，仍保持 良好 評級。
 
 
 ---
@@ -4818,7 +4842,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 每周日，蒙特利爾唐人街附近，都有一群人在輪候索取這個塑料袋。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/sac-plastique-ensemblre-pour-sans-abris-alimentation-banque-food-distribution-china-town-quartier-chinois.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>塑料袋。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsac-plastique-ensemblre-pour-sans-abris-alimentation-banque-food-distribution-china-town-quartier-chinois.JPG&q=75"></div><p align="center"><em>塑料袋。</em></p>
 
 老婆婆對領取食物規則熟悉不過，看到塑料袋沒有號碼，即隨手丟掉。 照片：Radio-Canada / Donna Chan
 
@@ -5320,7 +5344,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 紐約城市大學政治學教授夏明對加廣中文表示，黃仁勛辭職又很快復職事件最具爭議的是，他明顯涉及到了美國國家安全問題，比如，他是否違反了美國的禁令、出口管制，在和黃樂存在親密關系期間，是否涉及泄密，這些都是未知。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alice-huang-jensen-megaspeed-nvidia.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falice-huang-jensen-megaspeed-nvidia.png&q=75"></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
 
 2025年5月，黃仁勛與其出軌對象，被疑為中國間諜的黃樂（Alice Huang)在臺北一家餐廳。 照片：Reuters / CTI
 
@@ -5694,7 +5718,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2005年12月29日，馬丁就人頭稅問題態度開始轉變。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/060106-mingpao.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>060106</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1000%2Fv1%2Fici-info%2F1x1%2F060106-mingpao.JPG&q=75"></div><p align="center"><em>060106</em></p>
 
 2006年1月6日，明報報道，馬丁在接受中文傳媒訪問時，對人頭稅表示遺憾。而保守黨也改口。
 
@@ -5702,11 +5726,11 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2006年6月22日，星島日報報道總理哈珀正式就人頭稅向華裔社區道歉。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/060623-world-news.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>0623 world news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1000%2Fv1%2Fici-info%2F1x1%2F060623-world-news.JPG&q=75"></div><p align="center"><em>0623 world news</em></p>
 
 2006年6月23日，《世界日報》報道溫哥華800華裔人士聚集，觀看總理哈珀正式道歉直播，“淚中帶笑”。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/0623-china-time.JPG?w=800&ssl=1&quality=65"></div><p align="center"><em>0623</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1000%2Fv1%2Fici-info%2F1x1%2F0623-china-time.JPG&q=70"></div><p align="center"><em>0623</em></p>
 
 2006年6月23日，《環球華報》報道政府就人頭稅正式向華裔社區道歉。
 

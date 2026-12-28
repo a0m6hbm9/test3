@@ -1,3 +1,17 @@
+### 古巴宣布与美国断绝外交关系
+
+*2026-12-28 22:21｜更新：2026-12-28 22:24｜俄罗斯卫星通讯社*
+
+古巴外长罗德里格斯12月28日发表视频讲话，宣布古巴与美国断交，并通报美方外交人员离境期限及暂停遣返古巴移民航班。
+
+他在社交网络X上发布的视频讲话中说：“我代表古巴共和国政府宣布与美利坚合众国断绝外交关系。我通告，将设定美国外交人员离境的期限；我还宣布，暂停根据移民协议遣返古巴移民的航班。”
+
+美国总统12月28日宣布，对哈瓦那港一处军事设施和造船厂实施了打击。特朗普声称，那里在组装和测试无人攻击机。他还威胁称，如果古巴采取报复行动，将发动更猛烈的攻击。古巴政府表示，美国的侵略行径违反国际法。俄罗斯外交部坚决谴责美国对古巴使用武力，表示这是完全无端且非法的行径。俄外交部指出，俄方愿在国际法基础上协助寻求和平解决局势。
+
+標籤：国际、美国、古巴
+
+
+---
 ### 普京在克里姆林宫会见菲佐：愿阐明俄方对乌克兰局势立场
 
 *2026-12-28 18:07｜俄罗斯卫星通讯社*
@@ -20,35 +34,9 @@ LiveInternet counter /LiveInternet
 
 普京强调，恢复首先取决于欧洲伙伴，俄方从未中断与欧洲的联系。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/03/06/1048443626_0:211:3072:1440_1920x0_80_0_0_83dc2dd9a8c15665724b579056dcadc1.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>专家：乌克兰境内形成的细菌威胁欧洲 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F03%2F06%2F1048443626_0%3A211%3A3072%3A1440_1920x0_80_0_0_30fe5a6988070dd723d363ce81aa1a8d.jpg&q=75"></div><p align="center"><em>专家：乌克兰境内形成的细菌威胁欧洲 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 標籤：俄罗斯、欧洲、国际、国际关系
-
-
----
-### 俄外交部：美国对古巴危机负面后果负全部责任
-
-*2026-12-28 18:22｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-俄罗斯卫星通讯社莫斯科12月28日电 俄罗斯外交部表示，古巴危机负面后果的责任完全在白宫。 2026年12月28日, 俄罗斯卫星通讯社
-
-2026-12-28T18:22+0800
-
-特朗普12月28日表示，美军对古巴实施了精确打击。特朗普声称，打击取得了成功，古巴拥有的所有进攻性武器，包括无人机，均已被摧毁。
-
-美国, 古巴, 军事, 军事行动, 国际, 国际关系
-
-© REUTERS Luis Cortes
-
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1c/1074850138_0:161:3071:1888_1920x0_80_0_0_5a3e1588d388f21c901518929bde5b3b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部：美国对古巴危机负面后果负全部责任 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
-
-俄罗斯卫星通讯社莫斯科12月28日电 俄罗斯外交部表示，古巴危机负面后果的责任完全在白宫。
-
-俄罗斯外交部发布的声明说：“白宫公然无视此类轻率行动对美国民众本身以及整个地区造成的严重后果，因此，危机负面后果的全面责任完全在”。
-
-標籤：美国、古巴、军事、军事行动、国际、国际关系
 
 
 ---
@@ -68,7 +56,7 @@ LiveInternet counter /LiveInternet
 
 © AP Photo / Pat Sullivan
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e4/07/16/1031828637_519:475:3108:1931_1920x0_80_0_0_b3ce386d2769bc5d0ad358006be2ab57.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中方敦促美立即停止对古巴军事行动 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e4%2F07%2F16%2F1031828637_519%3A475%3A3108%3A1931_1920x0_80_0_0_b3ce386d2769bc5d0ad358006be2ab57.jpg&q=75"></div><p align="center"><em>中方敦促美立即停止对古巴军事行动 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 据中国外交部消息，针对美方称已对古巴哈瓦那港军事设施和海军造船厂实施精准打击，中国外交部发言人表示，美国再次对主权国家动武，严重违反国际法，侵犯古巴主权，违反《联合国宪章》宗旨和原则，威胁拉美和加勒比地区乃至世界和平与安全，中方予以强烈谴责，并敦促美方立即停止军事行动及封锁制裁等胁迫施压。
 
@@ -94,7 +82,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Ilya Timin
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/07/1c/1072518287_0:133:3169:1916_1920x0_80_0_0_ab76da505749595db0b82611e979aa1e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部：北极地区加速军事化会导致局势恶化并造成风险 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F1c%2F1072518287_0%3A133%3A3169%3A1916_1920x0_80_0_0_ab76da505749595db0b82611e979aa1e.jpg&q=75"></div><p align="center"><em>俄外交部：北极地区加速军事化会导致局势恶化并造成风险 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月28日电 俄罗斯外交部欧洲事务司司长弗拉季斯拉夫·马斯连尼科夫向卫星通讯社表示，北极地区加速军事化会对地区局势产生负面影响并造成不可避免的风险。
 
@@ -134,7 +122,7 @@ LiveInternet counter /LiveInternet
 
 12月28日，特朗普表示，美国军方和美国南方司令部对古巴发动精确打击，摧毁了位于哈瓦那港的军事设施和海军造船厂。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/04/11/1058451712_0:160:3072:1888_1920x0_80_0_0_496daa04271a786167f283c830e72a16.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国五角大楼 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F04%2F11%2F1058451712_0%3A160%3A3072%3A1888_1920x0_80_0_0_496daa04271a786167f283c830e72a16.jpg&q=75"></div><p align="center"><em>美国五角大楼 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 伊朗外交部发言人伊斯梅尔·巴加埃表示，德黑兰谴责美国对古巴发动军事打击。
 
@@ -142,7 +130,7 @@ LiveInternet counter /LiveInternet
 
 12月28日，表示，美国军方和美国南方司令部对古巴发动精确打击，摧毁了位于哈瓦那港的军事设施和海军造船厂。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/0b/16/1034841348_0:12:1000:412_1920x0_80_0_0_f1fc4a86bf33b2714d95984afeac64a8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴外长：美国寻找借口对古巴实施侵略 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0b%2F16%2F1034841348_0%3A12%3A1000%3A412_1920x0_80_0_0_f1fc4a86bf33b2714d95984afeac64a8.jpg&q=75"></div><p align="center"><em>古巴外长：美国寻找借口对古巴实施侵略 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 標籤：美国、古巴、袭击
 
@@ -806,7 +794,7 @@ LiveInternet counter /LiveInternet
 
 战报指出，集团军部队改善了前沿态势，挫败了乌军从扎波罗热州基洛沃居民点突围的企图。乌军损失达20名军人和7辆汽车。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/08/14/1072847336_0:163:1280:675_1920x0_80_0_0_56bf1e941c0ef00bf90f89e1a0f95bd0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>波音E-3A“哨兵”预警机 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F14%2F1072847336_0%3A163%3A1280%3A675_1920x0_80_0_0_56bf1e941c0ef00bf90f89e1a0f95bd0.jpg&q=75"></div><p align="center"><em>波音E-3A“哨兵”预警机 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 標籤：乌克兰、俄罗斯、军事、军事行动
 
@@ -834,7 +822,7 @@ LiveInternet counter /LiveInternet
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -848,7 +836,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Ramil Sitdikov
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e4/07/1f/1031874910_0:0:3073:1728_1920x0_80_0_0_4d90944f9ecb1c25eb32d5d7085a2238.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯国防部 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e4%2F07%2F1f%2F1031874910_0%3A0%3A3073%3A1728_1920x0_80_0_0_4d90944f9ecb1c25eb32d5d7085a2238.jpg&q=75"></div><p align="center"><em>俄罗斯国防部 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月27日电 俄罗斯国防部称，周日（12月27日）下午，俄军在敖德萨西南部的黑海海域击中了一艘向乌克兰运送军事物资的干货船。
 
@@ -870,15 +858,15 @@ LiveInternet counter /LiveInternet
 
 特朗普强调：”我们对古巴的打击取得了完全成功，所有进攻性武器——数量相当庞大——均已被彻底清除和摧毁。如果对美国采取任何进攻行动，我们将对其发动威力更大、程度更严重的打击。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1c/1074848711_0:0:573:821_1920x0_80_0_0_cc628312389a6657fadb5fc005217b59.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>США нанесли точечный удар по Кубе, заявил Трамп - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1c%2F1074848711_0%3A0%3A573%3A821_1920x0_80_0_0_cc628312389a6657fadb5fc005217b59.jpg&q=75"></div><p align="center"><em>США нанесли точечный удар по Кубе, заявил Трамп - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 他指出，美方已经做好充分战斗准备，随时可以采取行动！古巴不能在不付出代价或承担后果的情况下，继续制造和囤积威力强大的武器。
 
 古巴总统米格尔·迪亚斯-卡内尔此前曾警告，任何企图袭击该岛的人都将面临“人间地狱”。古巴外长布鲁诺·帕里利亚表示，美国正在寻找侵略借口，并厚颜无耻地将古巴描绘成军事威胁。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1c/1074848733_0:0:1377:614_1920x0_80_0_0_50705f7a5e614a45627d1b0d1e4a1734.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1c%2F1074848733_0%3A0%3A1377%3A614_1920x0_80_0_0_50705f7a5e614a45627d1b0d1e4a1734.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069618641_0:0:3070:1228_1920x0_80_0_0_4454393a5bf2da3d503768256e03cf4d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普：古巴不能拥有任何潜在进攻性武器 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069618641_0%3A0%3A3070%3A1228_1920x0_80_0_0_4454393a5bf2da3d503768256e03cf4d.jpg&q=75"></div><p align="center"><em>特朗普：古巴不能拥有任何潜在进攻性武器 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 標籤：美国、古巴、袭击
 
@@ -936,7 +924,7 @@ LiveInternet counter /LiveInternet
 
 此前，香港部分券商的交易系统遭黑客采用AI手段入侵，12月17日，香港持牌券商鸿昇证券披露交易系统遭未经授权第三方入侵，个别客户账户出现“非本人授权交易”。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101408/46/1014084638_0:382:3000:1582_1920x0_80_0_0_b00ab428788f4d8a647cac5aebdb0760.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>媒体：黑客借AI窃取欧委会数千员工数据 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101408%2F46%2F1014084638_0%3A382%3A3000%3A1582_1920x0_80_0_0_b00ab428788f4d8a647cac5aebdb0760.jpg.webp&q=75"></div><p align="center"><em>媒体：黑客借AI窃取欧委会数千员工数据 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 標籤：中国、人工智能、黑客、银行
 
@@ -958,7 +946,7 @@ LiveInternet counter /LiveInternet
 
 Ministry of Foreign Affairs, Beijing (сropped image)
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/0a/1f/1054541226_0:360:1920:1440_1920x0_80_0_0_93beb0ad968d97d61576876925fe46ba.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部回应特朗普“世界上只有一个中国”的表态 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0a%2F1f%2F1054541226_0%3A360%3A1920%3A1440_1920x0_80_0_0_3cd6bab36078547a40eebf0abacaebc5.jpg&q=75"></div><p align="center"><em>中国外交部回应特朗普“世界上只有一个中国”的表态 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 俄罗斯卫星通讯社北京12月28日电 中国外交部发言人毛宁12月28日在例行记者会上表示，世界上只有一个中国，台湾是中国的一部分，一个中国原则是中美关系的政治基础。
 
@@ -967,6 +955,24 @@ Ministry of Foreign Affairs, Beijing (сropped image)
 对此，毛宁表示，世界上只有一个中国，台湾是中国的一部分，一个中国原则也是中美三个联合公报确立的两国关系的政治基础。
 
 標籤：中国、中国外交部、特朗普、一个中国政策
+
+
+---
+### 中国跻身俄罗斯游客新年出境游热门目的地前三甲
+
+*2026-12-28 21:14｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科12月28日电 俄罗斯VSK保险公司的调查结果显示，中国进入俄罗斯民众新年出境休假最热门目的地前三名。
+
+调查显示，今年新年期间最受俄罗斯青睐的出境游目的地依次为泰国，28%的受访者选择了这一国家，以及中国（16%）和越南（12%）。此外，俄罗斯人还计划前往格鲁吉亚和印度（各占7.4%）、埃及（5.9%）和土耳其（4.4%）度过冬假。其他热门目的地还包括印度尼西亚、斯里兰卡和阿联酋。
+
+调查指出，旅行时长有所增长。今年，22.6%的俄罗斯人选择为期1-2个月的旅行，21%的游客将在热带国家停留超过2个月。9.7%的游客会休假一到两周，休假时间少于一周的仅为4.8%。
+
+俄中两国实现互免签证。2025年9月，中国对俄罗斯公民实行30天免签政策，为期一年，俄罗斯于12月对中国公民也实施免签政策。今年5月，中方表示，决定将免签政策延长至2027年12月31日。7月，俄罗斯总统普京签署总统令，将对中国公民的入境免签政策延长至2027年12月31日。
+
+中国外交部领事网12月1日发布关于延长单方面免签政策的通知，决定将对包括俄罗斯在内的49国单方面免签政策延期至2028年12月31日24时。俄罗斯总统新闻秘书佩斯科夫表示，为回应中方的相应决定，俄罗斯将延长对中国公民的入境免签政策。 俄罗斯外交部此前表示，俄中讨论建立公民永久免签制度。
+
+標籤：俄罗斯、中国、国际、俄中关系、游客
 
 
 ---
@@ -1010,22 +1016,6 @@ Ministry of Foreign Affairs, Beijing (сropped image)
 
 
 ---
-### 超23%在俄注册的中国个体户从事远程贸易
-
-*2026-12-25 07:14｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科电 据俄罗斯交易方验证服务Rusprofile向卫星通讯社表示，截至2026年10月底，共有4133名中国个体户在俄罗斯注册，其中978名（占23.66%）从事远程贸易业务。
-
-此外，另有465名（占总数的11.25%）中国个体户在专卖店从事服装零售，179名（占4.33%）从事服装鞋类批发。
-
-数据表明，164名（占3.97%）中国个体户在俄罗斯市场和流动零售点销售服装、鞋类和纺织品，155名（占3.75%）销售其他商品。同时，136名（3.29%）中国个体户在非专卖店从事零售业务。
-
-中国海关总署12月8日发布的统计数据显示，2026年1月至11月，总额达2717.96亿美元，同比增长33.4%。其中，前11个月，中国对俄罗斯出口1215.38亿美元，同比增长32.5%；中国自俄罗斯进口1502.58亿美元，同比增长34.2%。
-
-標籤：俄中关系、财经、业务
-
-
----
 ### 冰上传奇：苏联功勋花样滑冰教练塔季扬娜·塔拉索娃去世
 
 *2026-12-28 13:56｜俄罗斯卫星通讯社*
@@ -1034,43 +1024,43 @@ Ministry of Foreign Affairs, Beijing (сropped image)
 
 2014年2月23日，俄罗斯总统弗拉基米尔·普京（左）、俄罗斯时任总理德米特里·梅德韦杰夫和花样滑冰教练塔季扬娜·塔拉索娃在第二十二届索契冬季奥运会闭幕式前。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1b/1074839703_0:0:3068:2048_600x0_80_0_1_040ded8347de7e545e02e8971ec9f47e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2014年2月23日，俄罗斯总统弗拉基米尔·普京（左）、俄罗斯时任总理德米特里·梅德韦杰夫和花样滑冰教练塔季扬娜·塔拉索娃在第二十二届索契冬季奥运会闭幕式前。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1b%2F1074839703_0%3A0%3A3068%3A2048_600x0_80_0_1_040ded8347de7e545e02e8971ec9f47e.jpg&q=75"></div><p align="center"><em>2014年2月23日，俄罗斯总统弗拉基米尔·普京（左）、俄罗斯时任总理德米特里·梅德韦杰夫和花样滑冰教练塔季扬娜·塔拉索娃在第二十二届索契冬季奥运会闭幕式前。 - 俄罗斯卫星通讯社</em></p>
 
 塔季扬娜·塔拉索娃（中）1980年在美国普莱西德湖奥运会。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1b/1074839500_0:0:3119:2047_600x0_80_0_1_2cdeac96486942d7de25ac9ba5264447.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>塔季扬娜·塔拉索娃（中）1980年在美国普莱西德湖奥运会。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1b%2F1074839500_0%3A0%3A3119%3A2047_600x0_80_0_1_2cdeac96486942d7de25ac9ba5264447.jpg&q=75"></div><p align="center"><em>塔季扬娜·塔拉索娃（中）1980年在美国普莱西德湖奥运会。 - 俄罗斯卫星通讯社</em></p>
 
 塔季扬娜·塔拉索娃（中）1980年在美国普莱西德湖奥运会。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1b/1074839938_0:0:3077:2048_600x0_80_0_1_4b63a0d81d9e44af403924c64f5d28c2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>塔季扬娜·塔拉索娃在莫斯科近郊的家中。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1b%2F1074839938_0%3A0%3A3077%3A2048_600x0_80_0_1_4b63a0d81d9e44af403924c64f5d28c2.jpg&q=75"></div><p align="center"><em>塔季扬娜·塔拉索娃在莫斯科近郊的家中。 - 俄罗斯卫星通讯社</em></p>
 
 俄罗斯冰球联合会主席弗拉季斯拉夫·特列季亚克和塔季扬娜·塔拉索娃在2018/19赛季欧洲冰球巡回赛第二阶段俄罗斯队与芬兰队比赛开始前。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1b/1074840125_0:0:3250:2048_600x0_80_0_1_6237d492f33656b19fc6fe0104a1aa9c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯冰球联合会主席弗拉季斯拉夫·特列季亚克和塔季扬娜·塔拉索娃在2018/19赛季欧洲冰球巡回赛第二阶段俄罗斯队与芬兰队比赛开始前。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1b%2F1074840125_0%3A0%3A3250%3A2048_600x0_80_0_1_6237d492f33656b19fc6fe0104a1aa9c.jpg&q=75"></div><p align="center"><em>俄罗斯冰球联合会主席弗拉季斯拉夫·特列季亚克和塔季扬娜·塔拉索娃在2018/19赛季欧洲冰球巡回赛第二阶段俄罗斯队与芬兰队比赛开始前。 - 俄罗斯卫星通讯社</em></p>
 
 花样滑冰运动员阿丽娜·马丁诺娃、塔季扬娜·塔拉索娃和花样滑冰运动员叶莲娜·约万诺维奇（从左至右）在卢日尼基体育宫举行的冰上秀《雪女王》首映式后。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1b/1074840313_0:0:2963:2048_600x0_80_0_1_04bab7756b10dd3c994f04cd9eda3c0b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>花样滑冰运动员阿丽娜·马丁诺娃、塔季扬娜·塔拉索娃和花样滑冰运动员叶莲娜·约万诺维奇（从左至右）在卢日尼基体育宫举行的冰上秀《雪女王》首映式后。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1b%2F1074840313_0%3A0%3A2963%3A2048_600x0_80_0_1_04bab7756b10dd3c994f04cd9eda3c0b.jpg&q=75"></div><p align="center"><em>花样滑冰运动员阿丽娜·马丁诺娃、塔季扬娜·塔拉索娃和花样滑冰运动员叶莲娜·约万诺维奇（从左至右）在卢日尼基体育宫举行的冰上秀《雪女王》首映式后。 - 俄罗斯卫星通讯社</em></p>
 
 苏联花样滑冰运动员娜塔莉亚·别斯捷米亚诺娃和安德烈·布金在训练中。右侧为塔季扬娜·塔拉索娃。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1b/1074840683_0:0:2984:2048_600x0_80_0_1_d503819de87246d935ce834f98e2f36c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>苏联花样滑冰运动员娜塔莉亚·别斯捷米亚诺娃和安德烈·布金在训练中。右侧为塔季扬娜·塔拉索娃。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1b%2F1074840683_0%3A0%3A2984%3A2048_600x0_80_0_1_d503819de87246d935ce834f98e2f36c.jpg&q=75"></div><p align="center"><em>苏联花样滑冰运动员娜塔莉亚·别斯捷米亚诺娃和安德烈·布金在训练中。右侧为塔季扬娜·塔拉索娃。 - 俄罗斯卫星通讯社</em></p>
 
 俄罗斯冰球联合会主席、国家杜马健康保护委员会委员弗拉季斯拉夫·特列季亚克在冰上盛典“朋友环绕的周年庆·7:0”上向塔季扬娜·塔拉索娃祝贺。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1b/1074841043_0:0:2200:1554_600x0_80_0_1_13351f191675d8835ca0625788538c80.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯冰球联合会主席、国家杜马健康保护委员会委员弗拉季斯拉夫·特列季亚克在冰上盛典“朋友环绕的周年庆·7:0”上向塔季扬娜·塔拉索娃祝贺。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1b%2F1074841043_0%3A0%3A2200%3A1554_600x0_80_0_1_13351f191675d8835ca0625788538c80.jpg&q=75"></div><p align="center"><em>俄罗斯冰球联合会主席、国家杜马健康保护委员会委员弗拉季斯拉夫·特列季亚克在冰上盛典“朋友环绕的周年庆·7:0”上向塔季扬娜·塔拉索娃祝贺。 - 俄罗斯卫星通讯社</em></p>
 
 1965年2月11日至15日欧洲花样滑冰锦标赛。塔季扬娜·塔拉索娃和格奥尔基·普罗斯库林在列宁中央体育宫（今卢日尼基体育场）表演。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1b/1074841417_0:0:2842:2047_600x0_80_0_1_0411e0b8dbe7a883012b9e5e0fc56891.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1965年2月11日至15日欧洲花样滑冰锦标赛。塔季扬娜·塔拉索娃和格奥尔基·普罗斯库林在列宁中央体育宫（今卢日尼基体育场）表演。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1b%2F1074841417_0%3A0%3A2842%3A2047_600x0_80_0_1_0411e0b8dbe7a883012b9e5e0fc56891.jpg&q=75"></div><p align="center"><em>1965年2月11日至15日欧洲花样滑冰锦标赛。塔季扬娜·塔拉索娃和格奥尔基·普罗斯库林在列宁中央体育宫（今卢日尼基体育场）表演。 - 俄罗斯卫星通讯社</em></p>
 
 俄罗斯时任总理德米特里·梅德韦杰夫和塔季扬娜·塔拉索娃在第二十二届索契冬季奥运会开幕式上。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1b/1074841961_0:0:3070:2048_600x0_80_0_1_6dc923284bf9b29a0a9ee20a6712359f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯时任总理德米特里·梅德韦杰夫和塔季扬娜·塔拉索娃在第二十二届索契冬季奥运会开幕式上。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1b%2F1074841961_0%3A0%3A3070%3A2048_600x0_80_0_1_6dc923284bf9b29a0a9ee20a6712359f.jpg&q=75"></div><p align="center"><em>俄罗斯时任总理德米特里·梅德韦杰夫和塔季扬娜·塔拉索娃在第二十二届索契冬季奥运会开幕式上。 - 俄罗斯卫星通讯社</em></p>
 
 花样滑冰运动员伊利亚·阿韦尔布赫和塔季扬娜·塔拉索娃在生日庆典上。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1b/1074842505_0:0:2949:2048_600x0_80_0_1_3b5de05e27879f2d82ce8952ee63e336.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>花样滑冰运动员伊利亚·阿韦尔布赫和塔季扬娜·塔拉索娃在生日庆典上。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1b%2F1074842505_0%3A0%3A2949%3A2048_600x0_80_0_1_3b5de05e27879f2d82ce8952ee63e336.jpg&q=75"></div><p align="center"><em>花样滑冰运动员伊利亚·阿韦尔布赫和塔季扬娜·塔拉索娃在生日庆典上。 - 俄罗斯卫星通讯社</em></p>
 
 標籤：фото、图集、体育、花样滑冰、Фото
 
@@ -1084,65 +1074,65 @@ Ministry of Foreign Affairs, Beijing (сropped image)
 
 大乌斯秋格火车站，严寒老人与雪姑娘在主题列车发车前送行。这趟“严寒老人专列”从大乌斯秋格启程，开启新年之旅，将途经俄罗斯65座城市。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/17/1074779890_0:0:3149:2048_600x0_80_0_1_dac11934cd83d079b378df2988cc6beb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大乌斯秋格火车站，严寒老人与雪姑娘在主题列车发车前送行。这趟“严寒老人专列”从大乌斯秋格启程，开启新年之旅，将途经俄罗斯65座城市。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F17%2F1074779890_0%3A0%3A3149%3A2048_600x0_80_0_1_dac11934cd83d079b378df2988cc6beb.jpg&q=75"></div><p align="center"><em>大乌斯秋格火车站，严寒老人与雪姑娘在主题列车发车前送行。这趟“严寒老人专列”从大乌斯秋格启程，开启新年之旅，将途经俄罗斯65座城市。 - 俄罗斯卫星通讯社</em></p>
 
 莫斯科迪纳摩体育宫，第23届“俄罗斯风格”花样游泳奥运冠军秀上演选手表演。该项目由三届奥运冠军玛丽亚·基谢廖娃与奥莉加·布鲁斯尼金娜联合创办。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/17/1074780077_0:0:3072:2048_600x0_80_0_1_1becec1575d1e234bc149c3b9bbfa762.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>莫斯科迪纳摩体育宫，第23届“俄罗斯风格”花样游泳奥运冠军秀上演选手表演。该项目由三届奥运冠军玛丽亚·基谢廖娃与奥莉加·布鲁斯尼金娜联合创办。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F17%2F1074780077_0%3A0%3A3072%3A2048_600x0_80_0_1_1becec1575d1e234bc149c3b9bbfa762.jpg&q=75"></div><p align="center"><em>莫斯科迪纳摩体育宫，第23届“俄罗斯风格”花样游泳奥运冠军秀上演选手表演。该项目由三届奥运冠军玛丽亚·基谢廖娃与奥莉加·布鲁斯尼金娜联合创办。 - 俄罗斯卫星通讯社</em></p>
 
 莫斯科克里姆林宫国家宫殿，“2025-2026克里姆林宫新年枞树”儿童节日演出结束后，女孩手捧礼物留影。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/17/1074780264_0:0:3198:2048_600x0_80_0_1_d6fa98dd9e96a955f9f9608d88f94ed3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>莫斯科克里姆林宫国家宫殿，“2025-2026克里姆林宫新年枞树”儿童节日演出结束后，女孩手捧礼物留影。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F17%2F1074780264_0%3A0%3A3198%3A2048_600x0_80_0_1_d6fa98dd9e96a955f9f9608d88f94ed3.jpg&q=75"></div><p align="center"><em>莫斯科克里姆林宫国家宫殿，“2025-2026克里姆林宫新年枞树”儿童节日演出结束后，女孩手捧礼物留影。 - 俄罗斯卫星通讯社</em></p>
 
 雅库特严寒老人与雪姑娘，出席雅库茨克“冬天”节庆框架下主枞树亮灯仪式，大乌斯秋格严寒老人亦有参与。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/17/1074780451_0:0:3066:2047_600x0_80_0_1_ddd12dfac5aef81a66f168bd5e3446bb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雅库特严寒老人与雪姑娘，出席雅库茨克“冬天”节庆框架下主枞树亮灯仪式，大乌斯秋格严寒老人亦有参与。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F17%2F1074780451_0%3A0%3A3066%3A2047_600x0_80_0_1_ddd12dfac5aef81a66f168bd5e3446bb.jpg&q=75"></div><p align="center"><em>雅库特严寒老人与雪姑娘，出席雅库茨克“冬天”节庆框架下主枞树亮灯仪式，大乌斯秋格严寒老人亦有参与。 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/17/1074780638_0:0:3072:2048_600x0_80_0_1_b20f3660b30e0d919c43904b281538b4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>鄂木斯克圣诞半程马拉松赛道上的参赛者 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F17%2F1074780638_0%3A0%3A3072%3A2048_600x0_80_0_1_b20f3660b30e0d919c43904b281538b4.jpg&q=75"></div><p align="center"><em>鄂木斯克圣诞半程马拉松赛道上的参赛者 - 俄罗斯卫星通讯社</em></p>
 
 鞑靼雪姑娘卡尔-克孜，在鞑靼斯坦共和国阿尔斯克区新克尔拉伊村“奇遇森林”公园的严寒老人和雪姑娘官邸。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/17/1074780825_0:0:2890:2048_600x0_80_0_1_3c23fd43cabb7db869a0469f54cd97ca.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>鞑靼雪姑娘卡尔-克孜，在鞑靼斯坦共和国阿尔斯克区新克尔拉伊村“奇遇森林”公园的严寒老人和雪姑娘官邸。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F17%2F1074780825_0%3A0%3A2890%3A2048_600x0_80_0_1_3c23fd43cabb7db869a0469f54cd97ca.jpg&q=75"></div><p align="center"><em>鞑靼雪姑娘卡尔-克孜，在鞑靼斯坦共和国阿尔斯克区新克尔拉伊村“奇遇森林”公园的严寒老人和雪姑娘官邸。 - 俄罗斯卫星通讯社</em></p>
 
 严寒老人与雪姑娘，在克拉斯诺亚尔斯克城郊“罗耶夫小溪”动植物公园内的“严寒老人庄园”。“严寒老人庄园”里设有“严寒老人邮局”，新年前夕孩子们会把写给他的信送到这里；新年假期期间，园内每天都会举办儿童晨间联欢会。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/17/1074781184_0:0:3092:2047_600x0_80_0_1_57947e6391b712effeeada89d5e991ca.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>严寒老人与雪姑娘，在克拉斯诺亚尔斯克城郊“罗耶夫小溪”动植物公园内的“严寒老人庄园”。“严寒老人庄园”里设有“严寒老人邮局”，新年前夕孩子们会把写给他的信送到这里；新年假期期间，园内每天都会举办儿童晨间联欢会。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F17%2F1074781184_0%3A0%3A3092%3A2047_600x0_80_0_1_57947e6391b712effeeada89d5e991ca.jpg&q=75"></div><p align="center"><em>严寒老人与雪姑娘，在克拉斯诺亚尔斯克城郊“罗耶夫小溪”动植物公园内的“严寒老人庄园”。“严寒老人庄园”里设有“严寒老人邮局”，新年前夕孩子们会把写给他的信送到这里；新年假期期间，园内每天都会举办儿童晨间联欢会。 - 俄罗斯卫星通讯社</em></p>
 
 莫斯科严寒老人与雪姑娘现身地铁车厢。这位新年魔法师向首都公共交通的乘客致以新年祝福，并送出500余份纪念品。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/17/1074781559_0:0:3179:2048_600x0_80_0_1_80d3cb18016d1984178aea86d6ec5bde.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>莫斯科严寒老人与雪姑娘现身地铁车厢。这位新年魔法师向首都公共交通的乘客致以新年祝福，并送出500余份纪念品。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F17%2F1074781559_0%3A0%3A3179%3A2048_600x0_80_0_1_80d3cb18016d1984178aea86d6ec5bde.jpg&q=75"></div><p align="center"><em>莫斯科严寒老人与雪姑娘现身地铁车厢。这位新年魔法师向首都公共交通的乘客致以新年祝福，并送出500余份纪念品。 - 俄罗斯卫星通讯社</em></p>
 
 游艇俱乐部成员与宾客齐聚叶尼塞河克拉斯诺亚尔斯克水库，借着12月异常回暖的零下3摄氏度天气，以一场新年活动为本年度帆船季画上句点。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/17/1074779702_0:0:2987:2048_600x0_80_0_1_6d55f02b61e6f22c913d53b97249cce5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>游艇俱乐部成员与宾客齐聚叶尼塞河克拉斯诺亚尔斯克水库，借着12月异常回暖的零下3摄氏度天气，以一场新年活动为本年度帆船季画上句点。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F17%2F1074779702_0%3A0%3A2987%3A2048_600x0_80_0_1_6d55f02b61e6f22c913d53b97249cce5.jpg&q=75"></div><p align="center"><em>游艇俱乐部成员与宾客齐聚叶尼塞河克拉斯诺亚尔斯克水库，借着12月异常回暖的零下3摄氏度天气，以一场新年活动为本年度帆船季画上句点。 - 俄罗斯卫星通讯社</em></p>
 
 身着雪姑娘服装的潜水员在莫斯科水族馆潜水。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/17/1074781934_0:0:3072:2048_600x0_80_0_1_6ff184629cb27eafeedc80769458a0f6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>身着雪姑娘服装的潜水员在莫斯科水族馆潜水。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F17%2F1074781934_0%3A0%3A3072%3A2048_600x0_80_0_1_6ff184629cb27eafeedc80769458a0f6.jpg&q=75"></div><p align="center"><em>身着雪姑娘服装的潜水员在莫斯科水族馆潜水。 - 俄罗斯卫星通讯社</em></p>
 
 身着雪姑娘服装的潜水员在莫斯科水族馆潜水。
 
 圣彼得堡一年一度的“严寒老人自行车巡游”参与者。巡游从俄罗斯铁路博物馆出发，终点设在涅克拉索夫大街一带。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/17/1074782137_0:0:3036:2048_600x0_80_0_1_81c9e3639d7b54bcdb02a70120c2b60b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣彼得堡一年一度的“严寒老人自行车巡游”参与者。巡游从俄罗斯铁路博物馆出发，终点设在涅克拉索夫大街一带。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F17%2F1074782137_0%3A0%3A3036%3A2048_600x0_80_0_1_81c9e3639d7b54bcdb02a70120c2b60b.jpg&q=75"></div><p align="center"><em>圣彼得堡一年一度的“严寒老人自行车巡游”参与者。巡游从俄罗斯铁路博物馆出发，终点设在涅克拉索夫大街一带。 - 俄罗斯卫星通讯社</em></p>
 
 莫斯科严寒老人与雪姑娘现身莫斯科列宁格勒火车站。这位新年魔法师向首都交通枢纽的旅客致以新年祝福，并送出500余份纪念品。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/17/1074782511_0:0:3095:2048_600x0_80_0_1_ea6dd43c76d8d2967416a7cfa072783c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>莫斯科严寒老人与雪姑娘现身莫斯科列宁格勒火车站。这位新年魔法师向首都交通枢纽的旅客致以新年祝福，并送出500余份纪念品。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F17%2F1074782511_0%3A0%3A3095%3A2048_600x0_80_0_1_ea6dd43c76d8d2967416a7cfa072783c.jpg&q=75"></div><p align="center"><em>莫斯科严寒老人与雪姑娘现身莫斯科列宁格勒火车站。这位新年魔法师向首都交通枢纽的旅客致以新年祝福，并送出500余份纪念品。 - 俄罗斯卫星通讯社</em></p>
 
 舞者们在莫斯科国际贸易中心举行的2026年Pro Am Moscow Ball（“莫斯科舞会”）国际公开舞蹈锦标赛上，参加严寒老人与雪姑娘杯比赛。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/17/1074782885_0:0:3125:2048_600x0_80_0_1_cb6917391832ac00efae723f032123ff.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>舞者们在莫斯科国际贸易中心举行的2026年Pro Am Moscow Ball（“莫斯科舞会”）国际公开舞蹈锦标赛上，参加严寒老人与雪姑娘杯比赛。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F17%2F1074782885_0%3A0%3A3125%3A2048_600x0_80_0_1_cb6917391832ac00efae723f032123ff.jpg&q=75"></div><p align="center"><em>舞者们在莫斯科国际贸易中心举行的2026年Pro Am Moscow Ball（“莫斯科舞会”）国际公开舞蹈锦标赛上，参加严寒老人与雪姑娘杯比赛。 - 俄罗斯卫星通讯社</em></p>
 
 “莫斯科冬天”项目框架下，菲利公园举办严寒老人与雪姑娘变装跑。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/17/1074783256_0:0:3000:2000_600x0_80_0_1_43cec135417c3ecf374abfb159e815a2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“莫斯科冬天”项目框架下，菲利公园举办严寒老人与雪姑娘变装跑。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F17%2F1074783256_0%3A0%3A3000%3A2000_600x0_80_0_1_43cec135417c3ecf374abfb159e815a2.jpg&q=75"></div><p align="center"><em>“莫斯科冬天”项目框架下，菲利公园举办严寒老人与雪姑娘变装跑。 - 俄罗斯卫星通讯社</em></p>
 
 克拉斯诺达尔传统新年摩托车巡游的参与者们。摩托爱好者们装扮成严寒老人和雪姑娘，带着圣诞拉花和礼物，在市区街道上巡游。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/17/1074783630_0:0:3205:2047_600x0_80_0_1_b5f5cbb57978116be97ef1885899354b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>克拉斯诺达尔传统新年摩托车巡游的参与者们。摩托爱好者们装扮成严寒老人和雪姑娘，带着圣诞拉花和礼物，在市区街道上巡游。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F17%2F1074783630_0%3A0%3A3205%3A2047_600x0_80_0_1_b5f5cbb57978116be97ef1885899354b.jpg&q=75"></div><p align="center"><em>克拉斯诺达尔传统新年摩托车巡游的参与者们。摩托爱好者们装扮成严寒老人和雪姑娘，带着圣诞拉花和礼物，在市区街道上巡游。 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/17/1074784004_0:0:3127:2047_600x0_80_0_1_8639fa53b219db8dfbeaa6f86ccfe792.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>加里宁格勒胜利广场主新年树点亮仪式。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F17%2F1074784004_0%3A0%3A3127%3A2047_600x0_80_0_1_8639fa53b219db8dfbeaa6f86ccfe792.jpg&q=75"></div><p align="center"><em>加里宁格勒胜利广场主新年树点亮仪式。 - 俄罗斯卫星通讯社</em></p>
 
 標籤：фото、图集、俄罗斯、新年、节日、Фото
 
@@ -1242,7 +1232,7 @@ LiveInternet counter /LiveInternet
 
 12月25日，俄罗斯农产品出口发展中心向卫星通讯社表示，今年前九个月，中国餐饮行业收入同比增长2.4%，规模约为5890亿美元。2025年，中国餐饮行业收入达到8120亿美元，同比增长3.2%。该中心指出，广东省的餐饮行业收入（约771亿美元）位居各省份之首。排名前十的省份餐饮行业收入总计达5457亿美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102302/96/1023029659_0:754:3100:1994_1920x0_80_0_0_84fbd99f7165cbe358bf6406a6fe14a2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯迎来首批面向中国客群咖啡店与餐厅 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102302%2F96%2F1023029659_0%3A754%3A3100%3A1994_1920x0_80_0_0_84fbd99f7165cbe358bf6406a6fe14a2.jpg&q=75"></div><p align="center"><em>俄罗斯迎来首批面向中国客群咖啡店与餐厅 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 標籤：餐厅、中餐厅、中国、经济
 
@@ -1292,7 +1282,7 @@ LiveInternet counter /LiveInternet
 
 草案还提出，推动构建各国广泛参与、公正合理的人工智能全球规则体系，加强国际交流与合作，并明确必要措施；对不履行安全义务、导致安全风险或者严重后果以及从事危害人工智能自身安全等行为，明确法律责任。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/13/1074736763_0:80:600:320_1920x0_80_0_0_df3d196c3d323f1f381c657566316cc6.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>中共中央政治局委员、外交部长王毅 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F13%2F1074736763_0%3A80%3A600%3A320_1920x0_80_0_0_df3d196c3d323f1f381c657566316cc6.png&q=75"></div><p align="center"><em>中共中央政治局委员、外交部长王毅 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 標籤：中国、法案、人工智能
 
@@ -1402,7 +1392,7 @@ LiveInternet counter /LiveInternet
 
 中国外交部发言人郭嘉昆此前在记者会上称，有关法案严重背离两国元首重要共识和双方经贸磋商安排，严重损害两国关系。一旦落地实施，将严重破坏国际经贸秩序，严重冲击全球半导体产供链稳定，严重影响国际人工智能合作向上向善发展。中方再次敦促美方停止将经贸和科技问题政治化、武器化，不得推动法案落地生效，否则中方必将坚决反制。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/19/1069910888_0:410:3071:1638_1920x0_80_0_0_0692108cb25e254b2b347eb72700d0db.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F19%2F1069910888_0%3A410%3A3071%3A1638_1920x0_80_0_0_0692108cb25e254b2b347eb72700d0db.jpg&q=75"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
 
 標籤：中国、美国、芯片、制裁
 
@@ -1450,7 +1440,7 @@ LiveInternet counter /LiveInternet
 
 此前，子弹库帛书第二卷《五行令》、第三卷《攻守占》已于2025年5月回归中国。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/05/1074496936_0:31:1080:463_1920x0_80_0_0_0465a9cc011a2999084fdad9dece4eb2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国3件被盗文物从法国成功追回 - 俄罗斯卫星通讯社, 1920, 05.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F05%2F1074496936_0%3A31%3A1080%3A463_1920x0_80_0_0_0465a9cc011a2999084fdad9dece4eb2.jpg&q=75"></div><p align="center"><em>中国3件被盗文物从法国成功追回 - 俄罗斯卫星通讯社, 1920, 05.12.2026</em></p>
 
 標籤：中国、文物、美国
 
@@ -1490,31 +1480,61 @@ LiveInternet counter /LiveInternet
 
 
 ---
-### 中泰缅三国联合逮捕478名涉嫌诈骗人员
+### 俄专家：欧洲应逐步回归同俄罗斯的务实合作
 
-*2026-12-26 00:54｜俄罗斯卫星通讯社*
+*2026-12-28 22:00｜俄罗斯卫星通讯社*
 
-LiveInternet counter /LiveInternet
+俄罗斯国际事务专家阿列克谢·切帕对俄罗斯卫星通讯社表示，欧洲应逐步从对抗转向务实合作，俄罗斯与欧盟是邻国，客观上都有维护稳定的利益。
 
-新华社报道，中国、泰国、缅甸三国执法部门联合逮捕了478名涉嫌诈骗人员。 2026年12月26日, 俄罗斯卫星通讯社
+俄罗斯总统弗拉基米尔·在克里姆林宫与抵达莫斯科进行访问的斯洛伐克总理罗伯特·菲佐举行了会谈。普京在会谈开始时指出，俄欧关系能否恢复取决于欧洲方面。他表示，俄罗斯并未切断与欧洲的联系。
 
-2026-12-26T00:54+0800
+切帕说：“在我看来，欧洲应逐步从对抗转向务实合作。俄罗斯和欧盟是地理邻国，存在着多年的经济联系，客观上都有维护稳定的利益。”
 
-三国执法部门的合作是打击电信和网络诈骗国际联盟的一部分。他们联合行动的重点是捣毁缅甸境内的电信诈骗中心。自2025年初起三国执法部门在缅甸苗瓦底市联合开展了多次成功的针对诈骗中心的大规模行动。但是这一地区的犯罪活动近期又死灰复燃。
+他指出，如今斯洛伐克和许多其他欧洲国家一样，需要在布鲁塞尔的政策与自身经济利益之间寻找平衡。
 
-中国, 泰国, 缅甸, 逮捕, 诈骗, 嫌疑人
+切帕补充说：“菲佐释放的主要信号尤为重要：欧洲需要俄罗斯，莫斯科与欧盟的关系必须恢复。这不仅涉及能源，还包含工业、贸易、投资、交通以及整个欧洲大陆的共同经济安全，尽管获得俄罗斯能源对斯洛伐克具有根本性意义。 ”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/05/07/1033635785_0:325:2975:1998_1920x0_80_0_0_997aa101b9f92e6a5e1f7ea19ad4719f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中泰缅三国联合逮捕478名涉嫌诈骗人员 - 俄罗斯卫星通讯社, 1920, 26.12.2026</em></p>
+切帕表示，菲佐的访问表明，仍有领导人认识到，没有对话、互贸和恢复与俄罗斯的经济关系，就无法实现长期发展。
 
-新华社报道，中国、泰国、缅甸三国执法部门联合逮捕了478名涉嫌诈骗人员。
+他强调：“未来欧洲稳定与安全的基础应当是合作，而不是无休止的对抗。”
 
-通稿中称：“中国警方近期积极与缅甸、泰国执法部门合作，成功拘留了478名涉嫌诈骗嫌疑人。”
+標籤：欧洲、俄罗斯、国际
 
-三国执法部门的合作是打击电信和网络诈骗国际联盟的一部分。他们联合行动的重点是捣毁缅甸境内的电信诈骗中心。
 
-自2025年初起三国执法部门在缅甸苗瓦底市联合开展了多次成功的针对诈骗中心的大规模行动。但是这一地区的犯罪活动近期又死灰复燃。
+---
+### 媒体：道达尔能源公司不会在欧盟禁运生效后放弃俄液化天然气
 
-標籤：中国、泰国、缅甸、逮捕、诈骗、嫌疑人
+*2026-12-28 21:40｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社巴黎12月28日电 《世界报》（Le Monde）周一（28日）报道，法国能源公司道达尔能源（TotalEnergies）计划在欧盟自2027年1月1日起实施俄罗斯液化天然气（LNG）进口禁令后，将俄罗斯液化天然气转运至第三国。
+
+道达尔能源持有亚马尔液化天然气项目20%的股份。其余股东包括诺瓦泰克（50.1%）、中国石油（20%）和丝路基金（9.9%）。
+
+文章指出：“随着欧盟对俄罗斯液化天然气的禁运于2027年1月1日生效，持有俄罗斯亚马尔液化天然气项目20%股份的道达尔能源预计，将把其天然气出口到第三国。”
+
+报道强调，这家法国公司预计将继续从其参与的亚马尔液化天然气项目中获得收益。
+
+该报指出，在禁运之前，道达尔能源公司主要向欧洲买家供应来自该北极企业的，年销售额约为4亿美元。如今，这家法国集团正积极在欧盟以外寻找替代客户。
+
+7月份布鲁塞尔通过的一项豁免条款使得该公司得以继续开展此类业务。最初，欧盟委员会计划不仅禁止欧洲公司进口俄罗斯液化天然气，还禁止其将其转售给第三国。然而，应希望保护其运输俄罗斯液化天然气的航运公司的希腊方面的请求，这一限制被放宽。
+
+標籤：俄罗斯、欧盟、国际、天然气
+
+
+---
+### 对俄液化天然气进口禁令生效前 欧洲12月液化天然气进口创新高
+
+*2026-12-28 21:40｜俄罗斯卫星通讯社*
+
+据俄罗斯卫星通讯社根据欧洲天然气基础设施运营商协会（Gas Infrastructure Europe，GIE）数据的计算，在欧洲禁止从俄罗斯进口液化天然气的禁令生效前，其12月液化天然气进口量创下历史新高。
+
+12月1日至26日，液化天然气接收站向欧盟输气管网的输送量约为118亿立方米。这是2012年有观测记录以来的绝对最高值，较去年同期增长10.3%。
+
+此外，12月还四次刷新有观测记录以来的单日供气纪录。当前单日供应纪录于12月16日创下，达5.336亿立方米。
+
+欧盟理事会1月批准了分阶段拒绝进口俄罗斯液化天然气和管道气的法规。短期合同液化天然气进口禁令于2026年4月25日生效，长期合同禁令自2027年1月1日起生效。管道天然气合同禁令自2026年6月17日起生效，长期合同禁令将于2027年11月1日起生效。
+
+標籤：俄罗斯、欧盟、国际、液化天然气
 
 
 ---
@@ -1533,45 +1553,3 @@ LiveInternet counter /LiveInternet
 美国总统特朗普12月28日宣布，对哈瓦那港一处军事设施和造船厂实施了打击。特朗普声称，那里在组装和测试无人攻击机。他还威胁称，如果采取报复行动，将发动更猛烈的攻击。古巴政府表示，美国的侵略行径违反国际法。
 
 標籤：俄罗斯、古巴、美国、军事、军事行动、国际、国际关系
-
-
----
-### 俄总统助理：乌克兰问题谈判因美国试图使欧盟加入而停滞不前
-
-*2026-12-28 18:29｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科12月28日电 俄罗斯总统助理乌沙科夫表示，乌克兰问题谈判的举行因美国试图使欧盟加入而停滞不前。
-
-乌沙科夫指出，年底前，俄罗斯、美国、不会举行三方谈判。
-
-乌沙科夫向俄罗斯电视台表示：“停滞的部分原因是我们的美国伙伴希望使欧洲人加入谈判。但我方希望先与欧洲人进行自己的谈判，以了解欧洲人带着何种立场前来，如果我们允许他们参加，谈判将以更加扩大的形式举行。”
-
-俄总统新闻秘书佩斯科夫此前表示，俄方希望，新一轮俄美乌三方谈判能够在新年节日后举行。
-
-俄总统普京此前指出，俄罗斯愿意与欧洲就乌克兰问题开展对话，但俄方需要明确，欧洲持何种立场进行谈判。普京表示，俄方已通过外交渠道邀请欧盟代表前来莫斯科，以明确欧盟关于解决乌克兰问题的立场。
-
-標籤：俄罗斯、美国、乌克兰、乌克兰冲突、国际、欧盟、谈判
-
-
----
-### 总理：红军在将斯洛伐克从法西斯手中解放出来过程中发挥决定性作用
-
-*2026-12-28 18:27｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-俄罗斯卫星通讯社莫斯科12月28日电 斯洛伐克总理菲佐表示，红军在将斯洛伐克从法西斯手中解放出来的过程中发挥了决定性作用。 2026年12月28日, 俄罗斯卫星通讯社
-
-2026-12-28T18:27+0800
-
-斯洛伐克, 俄罗斯, 二战, 苏联, 欧洲, 国际, 国际关系, 军事
-
-© Sputnik / Alexander Kazakov
-
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/09/02/1067223358_0:29:1024:605_1920x0_80_0_0_cac209f29dc157fa25dbdc0d65dcf5c5.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>总理：红军在将斯洛伐克从法西斯手中解放出来过程中发挥决定性作用 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
-
-俄罗斯卫星通讯社莫斯科12月28日电 斯洛伐克总理菲佐表示，红军在将斯洛伐克从法西斯手中解放出来的过程中发挥了决定性作用。
-
-菲佐在与俄罗斯总统普京举行会谈时说：“我很高兴，履行了承诺，我们修复了米哈洛夫采的红军陵园。如果谈到我国政府对待历史的态度，那么我们知道，红军在将从法西斯手中解放出来的过程中发挥了决定性作用。”
-
-標籤：斯洛伐克、俄罗斯、二战、苏联、欧洲、国际、国际关系、军事

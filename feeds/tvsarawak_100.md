@@ -2,7 +2,7 @@
 
 *2026-12-28 11:43｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T171851.400.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T171851.400.png&q=75"></div>
 
 （古晋28日讯）民进党主席拿督斯里张庆信对拿督亨利吉纳辞去该党署理主席职务深表遗憾，并希望对方能冷静下来，重新考虑辞职决定，同时给予党一些空间，以研究接下来的应对方案。
 
@@ -40,7 +40,7 @@
 
 *2026-12-28 11:32｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574519_KD18_25122026_PMX-mpr.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574519_KD18_25122026_PMX-mpr.jpg&q=75"></div>
 
 （和丰28日讯）首相拿督斯里安华提醒各方，尤其是政治领袖，不应随意解读国家王宫发表的声明，而应根据联邦宪法理解政府地位及国家行政事务。
 
@@ -62,7 +62,7 @@
 
 *2026-12-28 11:29｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T171421.708.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T171421.708.png&q=75"></div>
 
 （吉隆坡28日讯）首相拿督斯里安华宣布，在获得国家元首苏丹依布拉欣陛下御准后，他将在明日于怡保宣布内阁小改组。
 
@@ -90,7 +90,7 @@
 
 *2026-12-28 11:22｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-3.06.39-PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-28-at-3.06.39-PM.jpeg&q=75"></div>
 
 （镇江市28日讯）古晋南市市长拿督黄鸿圣在中国江苏省镇江市展开官式访问期间，走访镇江第一外国语学校，深入了解人工智能（AI）技术在教育领域的应用，并进一步深化两地友好关系，促进教育及文化交流。
 
@@ -133,42 +133,6 @@
 较早前，巫统主席拿督斯里阿末扎希于周日声称，他在觐见国家元首后获悉，陛下谕令第16届全国大选最迟须于2027年6月举行。
 
 对此，安华强调，无论是内阁部长的委任，还是国会解散事宜，均须遵循联邦宪法所规定的程序，并依据首相建议及国家元首获宪法赋予的权限处理。
-
-
----
-### Safiee sedia pikul tanggungjawab baharu
-
-*2026-12-27 12:34｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-27T203402.545.png&q=75"></div>
-
-SIBU, 27 Dis: Ahli Dewan Undangan Negeri (ADUN) Daro, Dr Safiee Ahmad menyifatkan pelantikannya sebagai Timbalan Menteri di Jabatan Premier Sarawak (Integriti dan Ombudsman) sebagai satu penghormatan serta amanah besar yang akan dilaksanakan dengan penuh komitmen dan tanggungjawab.
-
-Beliau merakamkan penghargaan kepada Kerajaan Sarawak khususnya Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg atas kepercayaan yang diberikan kepadanya untuk menganggotai barisan Kabinet Sarawak baharu.
-
-Menurutnya, pelantikan itu bukan sahaja satu pengiktirafan terhadap dirinya, malah turut membawa harapan masyarakat di kawasan Daro untuk terus menyumbang kepada pembangunan negeri.
-
-“Alhamdulillah, saya mewakili masyarakat di kawasan N.43 Daro ingin mengucapkan terima kasih atas penghormatan dan pengiktirafan yang diberikan oleh Kerajaan Sarawak di bawah kepimpinan Premier Sarawak dengan melantik saya sebagai salah seorang timbalan menteri dalam barisan kabinet baharu.
-
-“Ini merupakan satu amanah yang cukup besar dan saya akan berusaha melaksanakannya sebaik mungkin,” katanya ketika diminta mengulas mengenai pelantikannya dalam barisan Kabinet Sarawak baharu yang diumumkan hari ini.
-
-Mengulas mengenai portfolio yang dipertanggungjawabkan kepadanya, Safiee berkata, aspek integriti dan ombudsman memainkan peranan penting dalam merealisasikan aspirasi Sarawak untuk muncul sebagai negeri maju menjelang 2030.
-
-Katanya, kedua-dua aspek berkenaan perlu terus diberi perhatian dan diperkasakan bagi memastikan sistem penyampaian perkhidmatan kerajaan sentiasa berada pada tahap terbaik.
-
-Beliau turut menyatakan keyakinan terhadap pengalaman serta kepakaran barisan kepimpinan Kerajaan Sarawak khususnya Premier Sarawak yang diyakini dapat memberikan panduan dalam melaksanakan tanggungjawab baharu itu.
-
-“Kita beruntung kerana mempunyai perkhidmatan awam yang komited serta barisan kepimpinan yang berpengalaman.
-
-“Saya yakin Premier Sarawak akan terus memberikan bimbingan, nasihat, garis panduan dan tunjuk ajar dalam melaksanakan amanah ini.
-
-“Kita perlu memastikan aspek integriti dan ombudsman bukan sahaja terus dipelihara, malah diperkasakan selaras dengan usaha mencapai status negeri maju menjelang 2030,” ujarnya.
-
-Dalam pada itu, Safiee menegaskan bahawa keutamaan beliau adalah memastikan rakyat terus mendapat perkhidmatan terbaik daripada kerajaan.
-
-Jelasnya, agenda pembangunan negeri perlu dilaksanakan seiring dengan usaha menjaga kebajikan dan kesejahteraan rakyat secara menyeluruh.
-
-“Apa yang utama adalah untuk kita berbakti kepada rakyat, bukan sahaja memastikan segala pembangunan dapat dilaksanakan dengan baik, tetapi juga memastikan kesejahteraan rakyat secara keseluruhannya terbela dan terpelihara,” jelasnya.-TVS
 
 
 ---
@@ -280,11 +244,41 @@ Perdana Menteri dalam hantaran sama turut menempelak pemimpin yang diberi amanah
 
 
 ---
+### Polis kesan suspek kes tembakan dua premis di Pakan
+
+*2026-12-28 04:17｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-28T120926.652.png&q=75"></div>
+
+PAKAN, 28 Dis: Polis sedang mengesan individu yang dipercayai melepaskan tembakan ke arah dua premis perniagaan berasingan di daerah ini dalam dua kejadian pada malam 26 Disember dan awal pagi 27 Disember lalu.
+
+Kedua-dua insiden melibatkan satu tembakan yang dilepaskan ke udara di hadapan sebuah premis, manakala satu lagi menyebabkan cermin pintu premis perniagaan lain pecah akibat terkena tembakan.
+
+Ketua Polis Daerah Julau, Deputi Superintendan Rowley Micheal Jalak berkata, pihaknya menerima dua laporan berhubung kejadian itu kira-kira 2.27 pagi pada 27 Disember lalu.
+
+“Kejadian pertama dipercayai berlaku kira-kira 11.50 malam pada 26 Disember apabila suspek melepaskan satu das tembakan ke udara di hadapan premis perniagaan terbabit.
+
+“Insiden kedua pula berlaku kira-kira 12.05 tengah malam, 27 Disember, apabila suspek dipercayai melepaskan satu das tembakan ke arah bahagian pintu dan cermin sebuah lagi premis sehingga mengakibatkan cerminnya pecah,” katanya dalam kenyataan hari ini.
+
+Hasil pemeriksaan mendapati kedua-dua kejadian tidak melibatkan kehilangan nyawa atau kecederaan kepada orang awam.
+
+Rowley berkata, polis telah menjalankan pemeriksaan di lokasi kejadian, mengambil keterangan saksi serta mendapatkan bantuan pasukan forensik dan Unit K9 dari Ibu Pejabat Polis Kontinjen Sarawak bagi membantu siasatan.
+
+Kes pertama disiasat mengikut Seksyen 39 Akta Senjata 1960 dan Seksyen 506 Kanun Keseksaan, manakala kes kedua disiasat mengikut Seksyen 39 akta sama serta Seksyen 427 Kanun Keseksaan.
+
+Beliau berkata, siasatan masih diteruskan bagi mengenal pasti individu yang terlibat serta motif kejadian.
+
+Bagaimanapun, kedua-dua insiden disiasat secara berasingan dan polis belum membuat sebarang kesimpulan mengenai kemungkinan wujud kaitan antara kedua-duanya.
+
+“Saya menggesa orang ramai yang mempunyai maklumat supaya menghubungi IPD Julau atau balai polis berhampiran serta tidak menyebarkan spekulasi yang boleh menjejaskan siasatan,” ujarnya.-TVS
+
+
+---
 ### 豪雨涨潮巨鳄闯甘榜 捕鳄团队耗5小时擒获
 
 *2026-12-28 10:47｜Dawson*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/crocodile.jpg?w=800&ssl=1&quality=50"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fcrocodile.jpg&q=55"></div>
 
 （古晋28日讯）豪雨涨潮，巨鳄现踪！古晋石角甘榜登雅双溪（Kampung Tengah Sungai）昨晚迎来一名“不速之客”，一条长达15尺4寸的雄性鳄鱼，疑在豪雨导致水位上涨后，随潮水进入甘榜，更一度横卧在村内道路上。
 
@@ -304,7 +298,7 @@ Perdana Menteri dalam hantaran sama turut menempelak pemimpin yang diberi amanah
 
 *2026-12-28 10:42｜更新：2026-12-28 11:34｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T185155.790.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T185155.790.png&q=75"></div>
 
 （古晋28日讯）昨日辞去民进党署理主席职的拿督亨利吉纳澄清，他辞去有关职位，主要是为了维护党形象、声誉及内部团结，同时为获擢升为砂内阁正部长的民进党高级副主席拿督朋光曼吉让路，让后者拥有更稳固的党内领导平台，与党主席携手推动党发展。
 
@@ -358,7 +352,7 @@ Perdana Menteri dalam hantaran sama turut menempelak pemimpin yang diberi amanah
 
 *2026-12-28 10:23｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-28-182136.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-28-182136.png&q=75"></div>
 
 （古晋28日讯）砂人联党在新一届砂内阁及砂议会人事布局中，有超过半数砂议员获得委任，不仅扩大该党在行政及议会体系中的参与面，也为培养新一代领导人才创造更多机会。
 
@@ -416,7 +410,7 @@ Perdana Menteri dalam hantaran sama turut menempelak pemimpin yang diberi amanah
 
 *2026-12-28 10:08｜更新：2026-12-28 10:15｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-28-181507.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-28-181507.png&q=75"></div>
 
 （古晋28日讯）砂新内阁大幅重组，不仅涉及人事调整及部门职权重新分配，更释放出砂未来经济发展与治理模式转型的重要信号。
 
@@ -466,33 +460,27 @@ Perdana Menteri dalam hantaran sama turut menempelak pemimpin yang diberi amanah
 
 
 ---
-### Polis kesan suspek kes tembakan dua premis di Pakan
+### Gerawat hargai kepercayaan Premier Sarawak, amanah turut bawa makna buat Orang Ulu
 
-*2026-12-28 04:17｜TVS*
+*2026-12-28 01:08｜更新：2026-12-28 01:11｜Muqri Aziz*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-28T120926.652.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F10%2FWATERMARK-TVS-DO-NOT-DELETE-1.png&q=75"></div>
 
-PAKAN, 28 Dis: Polis sedang mengesan individu yang dipercayai melepaskan tembakan ke arah dua premis perniagaan berasingan di daerah ini dalam dua kejadian pada malam 26 Disember dan awal pagi 27 Disember lalu.
+MIRI, 28 Dis: Menteri di Jabatan Premier Sarawak (Imigresen, Buruh dan Keselamatan), Datuk Gerawat Gala menyifatkan pelantikannya sebagai Menteri penuh dalam Kabinet Sarawak sebagai satu penghormatan besar yang turut membawa makna kepada seluruh masyarakat Orang Ulu.
 
-Kedua-dua insiden melibatkan satu tembakan yang dilepaskan ke udara di hadapan sebuah premis, manakala satu lagi menyebabkan cermin pintu premis perniagaan lain pecah akibat terkena tembakan.
+Beliau berkata kepercayaan yang diberikan Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg bukan sahaja satu pengiktirafan peribadi, malah penghargaan kepada masyarakat Orang Ulu yang selama ini bersama-sama mendukung perjuangan beliau.
 
-Ketua Polis Daerah Julau, Deputi Superintendan Rowley Micheal Jalak berkata, pihaknya menerima dua laporan berhubung kejadian itu kira-kira 2.27 pagi pada 27 Disember lalu.
+“Saya amat bersyukur dan berbesar hati atas kepercayaan yang diberikan oleh YAB Premier Sarawak. Penghargaan ini juga milik seluruh masyarakat yang telah bersama-sama mendukung perjuangan kita selama ini.
 
-“Kejadian pertama dipercayai berlaku kira-kira 11.50 malam pada 26 Disember apabila suspek melepaskan satu das tembakan ke udara di hadapan premis perniagaan terbabit.
+“Semoga saya terus diberikan hikmat, kekuatan dan kerendahan hati untuk menggalas amanah ini demi kesejahteraan seluruh rakyat Sarawak,” menurutnya menerusi hantaran di Facebook semalam.
 
-“Insiden kedua pula berlaku kira-kira 12.05 tengah malam, 27 Disember, apabila suspek dipercayai melepaskan satu das tembakan ke arah bahagian pintu dan cermin sebuah lagi premis sehingga mengakibatkan cerminnya pecah,” katanya dalam kenyataan hari ini.
+Pelantikan Gerawat sebagai Menteri penuh turut mencatat sejarah apabila masyarakat Orang Ulu kembali mempunyai perwakilan pada peringkat itu dalam Kabinet Sarawak selepas penantian selama 40 tahun.
 
-Hasil pemeriksaan mendapati kedua-dua kejadian tidak melibatkan kehilangan nyawa atau kecederaan kepada orang awam.
+Kali terakhir masyarakat Orang Ulu mempunyai wakil sebagai Menteri penuh ialah menerusi mendiang Datuk Seri Joseph Balan Seling yang memegang portfolio Kerajaan Tempatan Sarawak dari 1978 hingga 1986.
 
-Rowley berkata, polis telah menjalankan pemeriksaan di lokasi kejadian, mengambil keterangan saksi serta mendapatkan bantuan pasukan forensik dan Unit K9 dari Ibu Pejabat Polis Kontinjen Sarawak bagi membantu siasatan.
+Premier Sarawak dilaporkan menyifatkan pelantikan itu sebagai pengiktirafan kepada masyarakat Orang Ulu serta satu perkembangan penting dalam peranan komuniti berkenaan dalam pentadbiran negeri.
 
-Kes pertama disiasat mengikut Seksyen 39 Akta Senjata 1960 dan Seksyen 506 Kanun Keseksaan, manakala kes kedua disiasat mengikut Seksyen 39 akta sama serta Seksyen 427 Kanun Keseksaan.
-
-Beliau berkata, siasatan masih diteruskan bagi mengenal pasti individu yang terlibat serta motif kejadian.
-
-Bagaimanapun, kedua-dua insiden disiasat secara berasingan dan polis belum membuat sebarang kesimpulan mengenai kemungkinan wujud kaitan antara kedua-duanya.
-
-“Saya menggesa orang ramai yang mempunyai maklumat supaya menghubungi IPD Julau atau balai polis berhampiran serta tidak menyebarkan spekulasi yang boleh menjejaskan siasatan,” ujarnya.-TVS
+Gerawat akan dibantu seorang timbalan menterinya iaitu Dato Rolland Duat Jubin yang memegang portfolio Buruh dan Keselamatan. – TVS
 
 
 ---
@@ -520,7 +508,7 @@ Bagaimanapun, kedua-dua insiden disiasat secara berasingan dan polis belum membu
 
 *2026-12-28 09:35｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Datuk-Dr-Lee-.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FDatuk-Dr-Lee-.jpg&q=75"></div>
 
 （古晋28日讯）砂新内阁通过部门重组，进一步明确发展方向，也让更多年轻领袖参与行政管理。不过，新内阁能否兼顾经济转型与城乡发展，仍是外界关注焦点。
 
@@ -552,7 +540,7 @@ Bagaimanapun, kedua-dua insiden disiasat secara berasingan dan polis belum membu
 
 *2026-12-28 09:28｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-2.48.41-PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-28-at-2.48.41-PM.jpeg&q=75"></div>
 
 （古晋28日讯）砂人联党古晋支部代秘书兼青年团团长黄笃荣认为，砂新内阁的成立不仅是行政阵容调整，更重要的是通过明确部门分工及绩效评估机制，提升政府施政效率，确保各项发展政策落到实处，真正惠及人民。
 
@@ -586,7 +574,7 @@ Bagaimanapun, kedua-dua insiden disiasat secara berasingan dan polis belum membu
 
 大马气象局发布持续降雨警报，预计多个地区将持续降雨，直到12月29日（星期二）。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/28122026-met-msia.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F28122026-met-msia.jpg&q=75"></div>
 
 （古晋28日讯）大马气象局发布持续降雨警报，彭亨、柔佛和砂拉越预计多个地区将持续降雨，直到12月29日（星期二）。
 
@@ -602,7 +590,7 @@ Bagaimanapun, kedua-dua insiden disiasat secara berasingan dan polis belum membu
 
 *2026-12-28 09:07｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/35ecbc9af53069984a6d2b4906e38793.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F35ecbc9af53069984a6d2b4906e38793.jpeg&q=75"></div>
 
 （瓜拉登嘉楼28日讯）登嘉楼5个县的沿海地区，在12月21日至26日期间，接连发现多包神秘包裹。警方随后展开搜查行动，成功起获重达111.74公斤、估计市值高达890万令吉大麻花。
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-28T12:28:29+00:00</updated>
+  <updated>2026-12-28T14:00:17+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -12,23 +12,23 @@
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo</id>
-    <title>Why has the US struck Cuba and what do we know so far?</title>
-    <updated>2026-12-28T12:28:29+00:00</updated>
+    <title>What we know so far about US attack on Cuba</title>
+    <updated>2026-12-28T14:00:17+00:00</updated>
     <content type="html"><![CDATA[<p>Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"/>
     <summary>Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.</summary>
-    <published>2026-12-28T12:28:29+00:00</published>
+    <published>2026-12-28T14:00:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1wweylqrpvo</id>
-    <title>UK should condemn US strike on Cuba as illegal, says senior Labour MP</title>
-    <updated>2026-12-28T11:43:47+00:00</updated>
+    <title>UK 'concerned' after US military strike on Cuba</title>
+    <updated>2026-12-28T13:51:14+00:00</updated>
     <content type="html"><![CDATA[<p>US President Donald Trump says Monday's strike on Havana was to destroy Cuba's "offensive drone and missile program".
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm1wweylqrpvo"/>
     <summary>US President Donald Trump says Monday's strike on Havana was to destroy Cuba's "offensive drone and missile program".</summary>
-    <published>2026-12-28T11:43:47+00:00</published>
+    <published>2026-12-28T13:51:14+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm755z9y31plo</id>
@@ -101,6 +101,16 @@
     <published>2026-12-28T01:01:56+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o</id>
+    <title>The athlete who made history 11 seconds too late</title>
+    <updated>2026-12-28T11:14:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o"/>
+    <summary>Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.</summary>
+    <published>2026-12-28T11:14:28+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro</id>
     <title>Surprise sisters to epic journeys - five remarkable stories we heard this year</title>
     <updated>2026-12-28T10:02:37+00:00</updated>
@@ -129,16 +139,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro"/>
     <summary>Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.</summary>
     <published>2026-12-28T09:25:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm1dv22z4q6po</id>
-    <title>Dog attack victim meets doctor who saved her sight</title>
-    <updated>2026-12-28T07:06:58+00:00</updated>
-    <content type="html"><![CDATA[<p>Jenni Cross reunites with the doctor who performed emergency surgery to save her sight.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm1dv22z4q6po"/>
-    <summary>Jenni Cross reunites with the doctor who performed emergency surgery to save her sight.</summary>
-    <published>2026-12-28T07:06:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqd01k5xle15o</id>
@@ -271,6 +271,16 @@
     <published>2026-12-28T12:02:20+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo</id>
+    <title>'Player farming' and loyalty bonuses - inside football's loan market</title>
+    <updated>2026-12-28T08:46:22+00:00</updated>
+    <content type="html"><![CDATA[<p>Loans have become big business for clubs in the Premier League.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo"/>
+    <summary>Loans have become big business for clubs in the Premier League.</summary>
+    <published>2026-12-28T08:46:22+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o</id>
     <title>England call up spinner Leach for third Test</title>
     <updated>2026-12-28T09:00:58+00:00</updated>
@@ -281,16 +291,6 @@
     <published>2026-12-28T09:00:58+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o</id>
-    <title>The athlete who made history 11 seconds too late</title>
-    <updated>2026-12-28T11:14:28+00:00</updated>
-    <content type="html"><![CDATA[<p>Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o"/>
-    <summary>Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.</summary>
-    <published>2026-12-28T11:14:28+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo</id>
     <title>Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16</title>
     <updated>2026-12-28T07:15:18+00:00</updated>
@@ -299,15 +299,5 @@
     <link href="https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo"/>
     <summary>The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.</summary>
     <published>2026-12-28T07:15:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo</id>
-    <title>From the sublime to the ridiculous - the A to Z of Scottish football in 2026</title>
-    <updated>2026-12-28T10:48:42+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo"/>
-    <summary>BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football.</summary>
-    <published>2026-12-28T10:48:42+00:00</published>
   </entry>
 </feed>

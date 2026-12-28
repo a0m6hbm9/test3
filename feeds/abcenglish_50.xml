@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-28T12:03:56+00:00</updated>
+  <updated>2026-12-28T13:01:26+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/man-missing-in-murray-river/107541674</id>
+    <title>Man missing after boat capsizes in Murray River, New South Wales</title>
+    <updated>2026-12-28T13:01:26+00:00</updated>
+    <content type="html"><![CDATA[<p>A man is missing and three others have been rescued after their boat capsized in the Murray River this evening.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/man-missing-in-murray-river/107541674"/>
+    <summary>A man is missing and three others have been rescued after their boat capsized in the Murray River this evening.</summary>
+    <category term="Missing Person"/>
+    <published>2026-12-28T13:01:26+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/us-launches-precision-strikes-on-cuba-in-32-bomb-operation/107541536</id>
     <title>US launches 'precision strikes' on Cuba in 32-bomb operation</title>
@@ -364,19 +375,5 @@
     <category term="Cyber Security"/>
     <category term="Cyber Crime"/>
     <published>2026-12-28T02:16:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/quick-and-easy-meals-to-clear-out-the-fridge/107484658</id>
-    <title>Four flexible meals that will help clear out your fridge</title>
-    <updated>2026-12-28T02:00:00+00:00</updated>
-    <author>
-      <name>Anna Chisholm</name>
-    </author>
-    <content type="html"><![CDATA[<p>If you are desperate for fridge space, have leftovers to finish before travelling or looking for a meal you can scrape together without shopping, these options will help.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/quick-and-easy-meals-to-clear-out-the-fridge/107484658"/>
-    <summary>If you are desperate for fridge space, have leftovers to finish before travelling or looking for a meal you can scrape together without shopping, these options will help.</summary>
-    <category term="Recipes"/>
-    <published>2026-12-28T02:00:00+00:00</published>
   </entry>
 </feed>

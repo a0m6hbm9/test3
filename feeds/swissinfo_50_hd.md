@@ -1,8 +1,70 @@
+### 从猪猡湾事件到飞弹危机　古巴革命后5大关键时刻
+
+*2026-12-28 13:35｜更新：2026-12-28 14:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606111.jpg%3Fver%3D14c745a6&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿28日电） 美国总统川普表示，美军今天打击古巴首都哈瓦那的军事设施，并摧毁他所称的攻击性武器。美军今年1月突袭委内瑞拉首都卡拉卡斯、逮捕委国总统马杜洛（Nicolas Maduro）后，川普曾威胁将对古巴采取军事行动。
+
+以下是古巴自卡斯楚（Fidel Castro）领导革命掌权以来，5大关键时刻。
+
+1961年4月17日，也就是在卡斯楚率领的游击队推翻美国支持的巴蒂斯塔（Fulgencio Batista）独裁政权2年多后，约1400名受过美国中央情报局（CIA）训练及资助的古巴流亡人士，试图在古巴南部猪猡湾（Bay of Pigs）登陆，企图推翻卡斯楚。
+
+这支流亡远征军未能获得预期的美军空中支援，卡斯楚的部队不到3天便将其击退。这场战斗造成双方各约100人丧生，另有1000多名流亡人士在海滩上或逃往沼泽途中被俘。
+
+1962年10月，美军U-2侦察机拍摄的空照图揭露，苏联在古巴设置飞弹发射场，飞弹射程可及美国海岸。
+
+当时的美国总统甘乃迪（John F. Kennedy）认为可能发生「针对西半球的核打击」，因此对古巴实施海上封锁，并将战略部队提升至最高戒备状态，警戒程度仅次于核战爆发。
+
+苏联与美国当时透过幕后谈判寻求协议。当一架U-2侦察机在古巴上空遭击落后，甘乃迪派遣胞弟、时任司法部长的罗勃．甘乃迪（Robert Kennedy）与苏联大使谈判。
+
+莫斯科最终同意撤除飞弹，华府则承诺不入侵古巴，并秘密同意撤除部署在土耳其的飞弹。这场危机持续13天。
+
+古巴自1962年起便遭美国禁运制裁，1991年苏联解体，对古巴经济造成毁灭性打击，处境雪上加霜。
+
+古巴经济产出严重萎缩，物资短缺成为常态，停电时间每天长达16小时。
+
+卡斯楚1990年宣布「和平时期特殊阶段」（Special Period），实施战时经济措施。卡斯楚转而寻求外资、开放观光业。这个特殊阶段至今未曾正式宣告结束。
+
+卡斯楚胞弟劳尔．卡斯楚（Raul Castro）接掌领导权，加上欧巴马（Barack Obama）入主白宫，预示美古关系破冰。双方于2015年正式恢复外交关系，同时重开大使馆，进一步放宽商务及旅游限制。
+
+2016年，欧巴马成为1959年革命以来首位访问古巴的在任美国总统。
+
+然而，川普当选总统后便在第一任期内加强对古巴的禁运措施，并将古巴重新列入美国「支持恐怖主义国家」名单。
+
+健康问题迫使卡斯楚在2006年将权力移交给弟弟劳尔，劳尔于2008年正式当选总统。
+
+卡斯楚2016年辞世，劳尔2018年将总统职务交由狄亚士-卡奈（Miguel Diaz-Canel），象徵新世代接班。
+
+狄亚士-卡奈自2021年起也担任古巴最具权势的职位：古巴共产党第一书记。
+
+卡斯楚家族虽仍具高度影响力，但自2021年起已不再担任正式决策职务。
+
+
+---
+### 川普动武　美国与欧盟禁止航班飞越古巴
+
+*2026-12-28 12:50｜更新：2026-12-28 13:06｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92605574.jpg%3Fver%3Db6c68068&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿28日电） 美国总统川普下令对古巴发动空袭后，美国与欧盟今天禁止辖下航空公司飞越古巴上空。
+
+美国联邦航空总署（FAA）以「持续进行的军事活动」为由发布禁令，效期至格林威治标准时间19时（台湾时间29日凌晨3时），相当于古巴首都哈瓦那（Havana）时间下午3时。
+
+欧盟航空安全总署（EASA）也宣布，鉴于当地存在多种武器及防空系统，且这些军备可能被动用，除非提前检讨禁令，否则禁令将持续至明年1月4日。
+
+川普（Donald Trump）今天稍早宣布，已执行打击古巴行动，称目标锁定古巴的无人机与飞弹计画，摧毁哈瓦那一处军事设施与一座海军造船厂。
+
+川普也威胁，如果古巴采取报复行动，美方将展开「威力更强大」攻击。不过他稍后告诉「华尔街日报」（The Wall Street Journal），他预期不会立即对古巴发动进一步打击。
+
+
+---
 ### 美国攻击哈瓦那　古巴政府：违反国际法
 
 *2026-12-28 10:05｜更新：2026-12-28 10:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92604657.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92604657.jpg%3Fver%3D6ae8ccf4&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那28日电） 针对美国攻击古巴首都哈瓦那的军事设施，古巴政府今天表示，美国违反国际法。
 
@@ -14,7 +76,7 @@
 
 *2026-12-28 10:05｜更新：2026-12-28 10:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92604643.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92604643.jpg%3Fver%3D921127ec&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那28日电） 根据福斯新闻频道（Fox News）首席外派记者，美国总统川普告诉该媒体，美军战机在攻击古巴首都哈瓦那的行动中，投下32枚精准导引炸弹。
 
@@ -26,7 +88,7 @@
 
 *2026-12-28 10:05｜更新：2026-12-28 10:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92604671.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92604671.jpg%3Fver%3Db6be16dc&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那28日电） 美国今天打击古巴首都哈瓦那后，古巴外交部副部长德柯西奥（Carlos Fernandez de Cossio）在社群媒体平台发文表示：「我们必将克服！」
 
@@ -38,7 +100,7 @@
 
 *2026-12-28 09:35｜更新：2026-12-28 10:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92604387.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92604387.jpg%3Fver%3Dce71e9f4&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那28日电） 美国总统川普今天表示，美国攻击古巴哈瓦那的无人机及飞弹设施后，预计不会再对古巴发动其他攻击。
 
@@ -52,7 +114,7 @@
 
 *2026-12-28 09:20｜更新：2026-12-28 09:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92604191.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92604191.jpg%3Fver%3D94bc81e2&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那28日电） 一名目击者今天向法新社形容，美国发动攻击后，古巴首都哈瓦那传出「炸弹爆裂声」及「爆炸声响」，令人感到恐慌。
 
@@ -66,7 +128,7 @@
 
 *2026-12-28 09:20｜更新：2026-12-28 09:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92604205.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92604205.jpg%3Fver%3D8e3bf010&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社比特拉波28日电） 流亡印度的孟加拉前总理哈希纳今天抵达两国边境，她表示自己试图从印度返国时，遭孟加拉当局拒绝入境。
 
@@ -88,7 +150,7 @@
 
 2026年瑞士对华贸易逆差预计创下新高，中国工业产能过剩如今令瑞士多项工业承受压力，唯有制药业仍暂时保持优势。但专家警告，随着中国加大新药研发投资，瑞士药企未来也将面临更激烈的竞争。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/7e7a20ec4fea26a06397470568f02eb3ebdb46c9-92589485.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“中国冲击2.0”波及瑞士，贸易逆差创历史新高。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F7e7a20ec4fea26a06397470568f02eb3ebdb46c9-92589485.jpg%3Fver%3D258ed93d&q=75"></div><p align="center"><em>“中国冲击2.0”波及瑞士，贸易逆差创历史新高。</em></p>
 
 “中国冲击2.0”波及瑞士，贸易逆差创历史新高。 Keystone-SDA
 
@@ -98,7 +160,7 @@
 
 “中国冲击2.0已经抵达瑞士，”莱格在接受这家苏黎世报纸采访时指出。所谓“中国冲击2.0”，是国际机构和媒体用来形容中国电动汽车、电池、高科技产品及先进制造业产品出口大幅增长的说法。“无论从整体经济还是各个行业来看，今年的贸易数据都已经相当清楚地反映出这一趋势。”
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/09/051_XxjpbeE000495_20260703_PEPFN0A001.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国正日益成为大型制药企业获取候选药物的重要来源。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F09%2F051_XxjpbeE000495_20260703_PEPFN0A001.jpg%3Fver%3D5421ef52&q=75"></div><p align="center"><em>中国正日益成为大型制药企业获取候选药物的重要来源。</em></p>
 
 此内容发布于 2026年09月14日 中国一直因向大型制药企业供应药物原料而闻名。如今中国已经发展出自己的尖端制药产业，这既为瑞士大型制药企业带来机遇，也带来竞争。
 
@@ -112,7 +174,7 @@
 
 不过这位专家警告，不应低估该行业未来面临的竞争。中国政府将制药业视为战略重点，正在大力投资新药研发。“如果五年后中国还不能生产出全球市场需要的尖端药物，我反而会感到惊讶，”这位经济学家总结道。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div>
 
 
 ---
@@ -120,7 +182,7 @@
 
 *2026-12-28 07:20｜更新：2026-12-28 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92603605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92603605.jpg%3Fver%3D0ec3148c&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约28日电） 继电影「沙丘：第三部」（Dune: Part Three）相关风波后，音乐剧「汉密尔顿」（Hamilton）成为最新一部在中国演出受阻的美国文化作品。制作人表示，原定明年演出的核准申请未获批准。
 
@@ -138,7 +200,7 @@
 
 *2026-12-28 07:20｜更新：2026-12-28 07:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92603563.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92603563.jpg%3Fver%3D4376c9b6&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社特拉维夫27日电） 以色列特拉维夫昨天一场反政府示威爆发暴动，新任总理艾森科特（Gadi Eisenkot）今天下令成立跨部会专案小组，以因应暴力问题。
 
@@ -166,7 +228,7 @@
 
 *2026-12-28 07:05｜更新：2026-12-28 07:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92603577.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92603577.jpg%3Fver%3D137ef6e4&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约27日电） 美国总统川普今天在社群平台发文，直呼联邦准备理事会（Fed）是美国最危险的敌人，而非中国、俄罗斯或其他国家，并再度敦促这家美国中央银行调降利率。
 
@@ -192,7 +254,7 @@
 
 *2026-12-28 07:05｜更新：2026-12-28 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92603591.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92603591.jpg%3Fver%3Da1191dfa&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社印度比特拉波28日电） 流亡印度的孟加拉前总理哈希纳（Sheikh Hasina）今天抵达印度与孟加拉边境的印度侧，表示希望返国「恢复民主」。她先前宣布将结束在印度的流亡生活，返回家园。
 
@@ -214,7 +276,7 @@
 
 *2026-12-28 06:50｜更新：2026-12-28 07:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92603485.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92603485.jpg%3Fver%3Dcce23f6c&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社太子港27日电） 海地临时选举委员会今天宣布，前总统马德立、前临时总统普利卫，以及遇刺身亡的前总统摩依士遗孀玛婷，禁止参加明年7月举行的总统大选。未获资格的申请者可在1月18日最终候选人名单公布前，针对临时选举委员会的决定提出异议。
 
@@ -242,7 +304,7 @@
 
 *2026-12-28 06:50｜更新：2026-12-28 07:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92603471.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92603471.jpg%3Fver%3D0e8c32c7&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社联合国总部28日电） 执掌联合国10年后，秘书长古特瑞斯（Antonio Guterres）将于本周卸任，留下冲突未解、机构腐败以及以规则为基础的世界秩序陷入维生状态的污点遗产。
 
@@ -290,7 +352,7 @@
 
 *2026-12-28 06:20｜更新：2026-12-28 06:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92603384.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92603384.jpg%3Fver%3Dc36e4b03&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雅恩德27日电） 喀麦隆首都一场造成21人踩踏致死的演唱会主办单位，政府发言人27日晚间表示已遭逮捕。
 
@@ -328,7 +390,7 @@
 
 *2026-12-28 05:50｜更新：2026-12-28 06:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92603256.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92603256.jpg%3Fver%3D1a7a602a&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社洛杉矶27日电） 美国加州当局表示，圣约金郡（San Joaquin County）一座锡克教寺庙今天发生枪击案，6人送医。
 
@@ -346,7 +408,7 @@
 
 *2026-12-28 04:50｜更新：2026-12-28 05:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92603155.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92603155.jpg%3Fver%3D45de7624&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社东京28日电） 日本媒体报导，日本今天对2名死囚执行绞刑，其中一人2016年在一所照护机构持刀疯狂行凶，造成19名身心障碍者丧生。
 
@@ -985,117 +1047,3 @@
 当地电视台画面显示，北海道许多地方一片雪白，几乎看不见交通号志。
 
 截至今天晚间8时，国内线共有204架次航班取消，其中日本航空取消109架次、全日空取消95架次。
-
-
----
-### 俄乌耶诞停火结束　俄罗斯发射飞弹袭基辅酿1死
-
-*2026-12-26 13:50｜更新：2026-12-26 14:06｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92599054.jpg%3Fver%3D273ceae1&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社基辅26日电） 乌克兰今天表示，俄乌耶诞停火结束后不久，俄罗斯便以弹道飞弹攻击基辅，造成至少1人死亡。乌克兰总统泽伦斯基表示，俄方至少发射11枚弹道飞弹，其中包括北韩制飞弹。
-
-乌克兰总统泽伦斯基（Volodymyr Zelenskyy）今天表示，停火结束不到1小时，俄方就发动攻击，造成首都基辅约3000名居民寒冬中没有暖气供应。
-
-泽伦斯基表示，俄方发射11枚弹道飞弹，其中包括北韩生产的弹道飞弹，以及出动数十架无人机，锁定乌克兰的能源设施。
-
-基辅当局及多个欧洲国家之前呼吁俄罗斯延长48小时的停火协议，但克里姆林宫拒绝提议。
-
-法新社记者报导，停火结束约1小时后，约基辅25日午夜（台湾时间26日6时）前后，传出至少2起爆炸声。
-
-俄乌停火协议于格林威治标准时间25日21时1分（台湾时间26日5时1分）到期。停火期间双方均未通报重大攻击，但互相指控对方多次违反协议。
-
-基辅市长克里契科（Vitali Klitschko）表示，1名在攻击中受伤的民众送医后不治；另有14人受伤，其中4人伤势严重。他并且说，还有11名医护人员送医治疗。
-
-基辅市政府表示，一处基础设施遇袭，导致首都大范围停水；由于先前基础设施受损，当地已有数千居民处于无暖气供应的状态。
-
-
----
-### 南苏丹军用直升机坠毁国内北部 造成15人丧命
-
-*2026-12-26 13:50｜更新：2026-12-26 14:06｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92599026.jpg%3Fver%3D408462e2&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社朱巴26日电） 南苏丹相关当局官员告诉法新社，昨天有一架军用直升机在国内北部地区坠毁，导致15人死亡。
-
-南苏丹官员表示，这起昨天发生在瓦拉普州（Warrap）的直升机坠毁事件是一场意外。
-
-事故发生地点的地方官员比斯（Machuei Bith）说道：「这架直升机在尝试起飞后坠毁，造成机上15人全数罹难。」
-
-比斯还提到，飞官在昨天稍早曾通报技术问题，但仍计画飞回首都朱巴（Juba）。
-
-
----
-### 印度克什米尔地区大雪酿灾　雪崩、落石至少7死多人受伤
-
-*2026-12-26 13:35｜更新：2026-12-26 14:06｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92599040.jpg%3Fver%3Dde1e1fd2&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社印度斯利那加26日电） 印度官员今天表示，印度控制的克什米尔地区发生雪崩和落石灾情，造成至少7人死亡，多人受伤。恶劣天候也严重影响这个喜马拉雅山区热门旅游胜地的交通。
-
-法新社报导，地方当局指出，克什米尔（Kashmir）北部图莱尔（Tulail）地区发生雪崩，造成3人死亡，其中包括一名4岁幼童。另外，在巴尼哈尔镇（Banihal）附近，落石击中一辆汽车，车上4人丧生。
-
-查摩与克什米尔行政首长阿布杜拉（Omar Abdullah）办公室发布声明表示，阿布杜拉对这2起事件「深感悲痛」。这2起事件也造成多人受伤。
-
-声明指出：「图莱尔地区的搜救行动仍在进行，以寻找一名下落不明的年轻女孩；巴尼哈尔事件中的伤者已送医治疗。」
-
-大雪加上持续降雨导致克什米尔地区多处交通及基本服务中断。在当地，冬季恶劣天气经常造成偏远山区聚落与外界的联络道路中断。
-
-每年12月和翌年1月，通常是克什米尔最寒冷的月份，高海拔喜玛拉雅山区此时往往被厚厚的积雪覆盖着。
-
-
----
-### 泽伦斯基：俄军耶诞停火结束不到1小时发动攻击
-
-*2026-12-26 13:20｜更新：2026-12-26 13:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92598897.jpg%3Fver%3D19c2ab5c&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社基辅26日电） 乌克兰总统泽伦斯基（Volodymyr Zelenskyy）今天表示，俄罗斯在耶诞停火结束后不到1小时便发动攻击，导致首都基辅逾3000栋住宅大楼在低温中暖气供应中断。
-
-法新社报导，泽伦斯基在社群媒体发文写道：「发电厂、输电系统，以及一座供应基辅用水的抽水站遭到攻击。这次攻击加上前一次攻击，导致基辅至少3000栋公寓大楼没有暖气供应。」
-
-他指出，俄罗斯从昨晚到今天期间发射11枚弹道飞弹，其中包括「北韩制造」的飞弹，并出动数十架无人机，锁定能源设施。
-
-
----
-### 秘鲁东南部豪雨引发土石流灾情　死者增至73人
-
-*2026-12-26 13:20｜更新：2026-12-26 13:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92598911.jpg%3Fver%3Ddb1a6163&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社利马25日电） 秘鲁东南部近日发生与圣婴现象（El Nino）相关的土石流灾害，当地一位官员今天表示，死亡总数已经增加到73人，而且还有数十人下落不明。
-
-法新社报导，这场土石流发生于21日晚间，地点在秘鲁普诺大区（Puno）圣加万（San Gaban）附近一条公路上，灾害导致多台车辆被压毁、翻覆或遭掩埋。
-
-圣加万当地官员艾士可瓦（Antonio Escobar）透过电话告诉法新社，已有73人丧命；民防当局昨天公布的死亡数为61人。
-
-根据官方通报资料，目前仍有大约60人失踪。
-
-普诺大区紧急应变当局指出，土石流波及长达2公里的公路，并摧毁19栋民宅。
-
-依据世界气象组织（World Meteorological Organization）说法，当地豪大雨跟目前的有记录以来最强圣婴现象相关。
-
-
----
-### 孟加拉前总理哈希纳返国前　支持者大举集结声援
-
-*2026-12-26 13:05｜更新：2026-12-26 13:36｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92598925.jpg%3Fver%3Dddb9f2e1&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社孟加拉耶绍26日电） 在孟加拉前总理哈希纳（Sheikh Hasina）即将结束流亡返国之际，当地警方表示，哈希纳的上万名支持者今天上街声援她，部分人士投掷汽油弹。
-
-法新社报导，孟加拉学生2024年带头起义，于当年8月推翻哈希纳的政府，她自此流亡印度。哈希纳因在当年起义期间血腥镇压示威者，法院在她缺席的情况下，以违反人道罪判处她死刑。联合国估计，这场镇压造成约1400人丧生。
-
-哈希纳今天指出，自己将返国，与人民站在一起。她在发言人提供给法新社的声明中表示：「我将回去与你们并肩奋斗，终结我们人民所承受的苦难。」
-
-她所属的「人民联盟党」（Awami League）表示，她将试图于28日经由与印度接壤的贝纳波尔（Benapole）边境口岸入境孟加拉，促请支持者大举集结声援。
-
-当地警方表示，约1万5000名「人民联盟党」支持者聚集在哈希纳的重要势力据点之一、孟加拉法瑞普县（Faridpur District），部分人士手持砍刀，并投掷汽油弹。
-
-高阶警官贾夫尔（Mohammed Raihan Gafur）告诉法新社：「他们引爆汽油弹、焚烧轮胎、破坏收费站及其他设施，并纵火焚烧这些地方。」

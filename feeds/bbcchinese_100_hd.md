@@ -1,6 +1,6 @@
 ### 特朗普稱美軍「精準攻擊」哈瓦那設施 古巴、中國斥「違反國際法」
 
-*2026-12-28 07:24｜更新：2026-12-28 11:42*
+*2026-12-28 07:24｜更新：2026-12-28 12:52*
 
 特朗普（川普）稱，美軍部隊在其指示下對古巴發動「精確打擊」，摧毀對方「數量相當龐大」的武器。
 
@@ -16,11 +16,11 @@
 
 古共中央委員會第一書記，古巴總統米格爾·迪亞斯—卡內爾（Miguel Díaz-Canel）稱有一人受傷，批評美國「誹謗」古巴；古巴通訊部批評美方行動「違反國際法」，要求美方「尊重古巴主權」。
 
-中國外交部和議哈瓦那說法，俄羅斯和伊朗也對美方策動攻擊表達譴責。
+中國外交部和議哈瓦那說法，俄羅斯和伊朗也對美方策動攻擊表達譴責。英國對古巴事態表達關切，並指出英方並未參與美方軍事行動。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4d6e%2Flive%2Fd67dca10-0294-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，美國總統特朗普在美國佛羅里達州棕櫚灘的海湖莊園參與北美防空司令部（NORAD）平安夜追蹤聖誕老人活動的電話通話期間，注視着前方。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa7b1%2Flive%2F5a4df680-02bd-11f2-8f7a-674c63c71558.jpg.webp&q=75"></div><p align="center"><em>古巴哈瓦那一處軍方船塢外民眾聚集查看美方空襲在建築物牆上留下的彈孔（28/12/2026）</em></p>
 
-圖像加註文字， 特朗普據報從佛羅里達州海湖莊園私宅內下令攻擊古巴。
+圖像加註文字， 哈瓦那港一座軍方船塢建築外牆上佈滿彈孔。
 
 特朗普向福克斯新聞（Fox News；霍士新聞）表示，美軍戰機向古巴境內目標投下32枚炸彈，古巴軍方未曾還火。
 
@@ -30,7 +30,7 @@
 
 赫格塞斯其後發放了一輯三張照片，似乎顯示著一處儲物室和一些無人機，但他並未提供照片拍攝地點的任何資料，也沒有詳細說明照片中的內容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3e20%2Flive%2Fb39b2f20-feba-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>這張分割畫面左側展示著層架與陳列架，上面擺滿了色彩繽紛、裝在盒裡的軟膠紓壓玩具（squishy toys）；架子上方掛著一個寫有「NEE DOH」字樣的粉黃色霓虹燈招牌。架上的商品包括 NeeDoh Fuzz Balls、Jelly Blox 以及其他感官玩具。畫面右側則是在室內場景中，一名女性與一名幼童手牽著手，兩人身上穿著紅白色聖誕圖案的親子睡衣。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F87e0%2Flive%2F865db780-0298-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>赫格塞斯發佈的疑似無人機照片（28/12/2026發佈）</em></p>
 
@@ -52,6 +52,10 @@
 
 「如果這是精確打擊⋯⋯那麼打擊的精確程度確實極高。」
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4d6e%2Flive%2Fd67dca10-0294-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，美國總統特朗普在美國佛羅里達州棕櫚灘的海湖莊園參與北美防空司令部（NORAD）平安夜追蹤聖誕老人活動的電話通話期間，注視着前方。</em></p>
+
+圖像加註文字， 特朗普據報從佛羅里達州海湖莊園私宅內下令攻擊古巴。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa1b0%2Flive%2F96884060-02b3-11f2-8f7a-674c63c71558.jpg.webp&q=75"></div><p align="center"><em>2019年5月1日，古巴總統迪亞斯—卡內爾在古巴哈瓦那觀看五一勞動節集會</em></p>
 
 圖像加註文字， 迪亞斯—卡內爾稱古巴軍方已「全面進入戰備狀態」，但哈瓦那「將竭盡所能避免軍事局勢升級」。
@@ -71,6 +75,12 @@
 中國外交部一名發言人星期一傍晚發表書面評論說，美國攻擊古巴「違反《聯合國憲章》宗旨和原則，威脅拉美和加勒比地區乃至世界和平與安全」。
 
 發言人稱：「中方敦促美方立即停止對古巴的軍事行動、封鎖制裁等任何形式的脅迫施壓。中方將同國際社會一道，堅定支持古巴維護國家主權和安全。」
+
+英國外交部稱，英方並未參與美方是次軍事行動。
+
+聲明說：「我們認為維護國際法至關重要，所有行動都必須在此脈絡下進行檢視。我們正密切關注事態發展，並與美國及區域夥伴保持聯繫。」
+
+「英國一貫反對美國長期以來對古巴實施的禁運，在聯合國亦然。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwdlwt.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 在美國佛羅里達州邁亞密的「小哈瓦那」社區，流亡古巴僑民聞悉特朗普策動空襲後上街慶祝。</em></p>
 
@@ -216,7 +226,7 @@ BBC透過衛星數據公司 Kpler 確認，當時有一艘符合該軍艦描述�
 
 中國又表示，將「堅決採取措施予以反制」，維護自身利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3e20%2Flive%2Fb39b2f20-feba-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>這張分割畫面左側展示著層架與陳列架，上面擺滿了色彩繽紛、裝在盒裡的軟膠紓壓玩具（squishy toys）；架子上方掛著一個寫有「NEE DOH」字樣的粉黃色霓虹燈招牌。架上的商品包括 NeeDoh Fuzz Balls、Jelly Blox 以及其他感官玩具。畫面右側則是在室內場景中，一名女性與一名幼童手牽著手，兩人身上穿著紅白色聖誕圖案的親子睡衣。</em></p>
 
 特朗普星期日在其「真相社交」（TRUTH Social）帖文中，形容這項法案對中國「充滿敵意和侮辱性」。
 
@@ -278,7 +288,7 @@ Megaspeed 原本是一家總部設於新加坡、鮮為人知的公司，直到�
 
 Aperia 是一家總部設於新加坡的科技公司，被美國政府指控將晶片轉運至中國。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3e20%2Flive%2Fb39b2f20-feba-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>這張分割畫面左側展示著層架與陳列架，上面擺滿了色彩繽紛、裝在盒裡的軟膠紓壓玩具（squishy toys）；架子上方掛著一個寫有「NEE DOH」字樣的粉黃色霓虹燈招牌。架上的商品包括 NeeDoh Fuzz Balls、Jelly Blox 以及其他感官玩具。畫面右側則是在室內場景中，一名女性與一名幼童手牽著手，兩人身上穿著紅白色聖誕圖案的親子睡衣。</em></p>
 
 新加坡警察星期一發表聲明表示，這宗涉嫌串謀案件涉及非法轉移576台裝有 Nvidia 晶片、總值約1.62億美元（10.83億元人民幣；53.56億元新台幣）的伺服器，並將其轉交另一家在新加坡註冊、名為 Superphi 的公司。Superphi 已於11月被起訴。
 
@@ -888,7 +898,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 記者會由東德電視台現場直播，消息迅速傳遍東西德。當有人問他，民眾何時可以開始申請前往西德時，他翻查手上的文件，隨即脫口而出：「Unverzüglich」——「立即」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3e20%2Flive%2Fb39b2f20-feba-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>這張分割畫面左側展示著層架與陳列架，上面擺滿了色彩繽紛、裝在盒裡的軟膠紓壓玩具（squishy toys）；架子上方掛著一個寫有「NEE DOH」字樣的粉黃色霓虹燈招牌。架上的商品包括 NeeDoh Fuzz Balls、Jelly Blox 以及其他感官玩具。畫面右側則是在室內場景中，一名女性與一名幼童手牽著手，兩人身上穿著紅白色聖誕圖案的親子睡衣。</em></p>
 
 不久後，數以千計東德居民開始湧向邊境檢查站。
 

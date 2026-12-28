@@ -1,162 +1,36 @@
-### 南韓財閥名譽會長病逝　疑遭「親屬醫師」毒殺 - 國際
+### 以色列新政府首轟黎巴嫩　擊斃真主黨參謀長 - 國際
 
-*2026-12-28 19:55｜華視新聞網*
+*2026-12-28 21:15｜華視新聞網*
 
-南韓財閥名譽會長病逝 疑遭「親屬醫師」毒殺
+以色列新政府首轟黎巴嫩 擊斃真主黨參謀長
 
-南韓財閥「曉星集團」，業務範圍涵蓋紡織貿易、重工業建設、化工、資訊通訊等多個領域。集團第2任會長兼名譽會長「趙錫來」，2024年健康狀況惡化，最終病逝享壽89歲。但「趙錫來」死因似乎不單純，警方近日突襲搜索首爾大學醫院，調查多名醫務人員，其中一名教授，被控在「趙錫來」病情惡化時，注射致命劑量毒品導致死亡，而且，這名教授與「趙錫來」有親屬關係。
+以色列總理「艾森科特」面臨內憂外患的考驗！前總理「納坦雅胡」下台後還不認輸，他所號召的右翼反政府示威行動，自「艾森科特」月中上任至今，已經持續了三個星期，演變成警民暴力衝突。專家說，製造社會對立是納坦雅胡慣用的伎倆，要藉此推翻新政府，心態擺明了就是「要嘛選我，要不就內戰」。而以色列也再度狂轟黎巴嫩首都貝魯特南郊真主黨的大本營，成功擊殺參謀長，這是「艾森科特」就職後，首度發動的空襲，真主黨揚言，參謀長的鮮血不會白流，而就在週一(28)日貝魯特南郊地區，又發生連環爆炸，摧毀多棟建築，一度被懷疑是以色列所為，使得中東情勢再次陷入緊張。
 
-韓劇篡位片段：「強中午的強五集團已經不存在，現在開始，已經是強仁夏的強五集團了。」2024年播出的韓劇篡位，圍繞南韓財閥家族權力鬥爭，劇中上演心臟病發的會長，住院時差點被拔掉呼吸器，而這驚悚的劇情，竟有可能發生在現實中。
+建築物全陷火海，伊朗支持的，黎巴嫩武裝組織真主黨，在首都貝魯特南郊的，大本營達希耶，接連三次爆炸，一度被懷疑是以色列空襲所為，因為兩天前，以色列空襲行動，才擊斃上任約一年的，軍事參謀長穆罕默德，阿里沙爾夫，是以色列新政府上台後，首度對真主黨高層發動攻擊，也是6月與黎巴嫩，達成停火協議後，距離首都最近的一次空襲。
 
-韓聯TV記者說：「已故曉星集團名譽會長趙錫來，於前年(2024)3月辭世享壽89歲，當時死因被認為是宿疾，但警方對趙名譽會長的死亡經過，展開強制調查的事實，直到現在才被確認。」
+以色列總理艾森科特說：「這個週末我們在南方和北方，都完成重大殲滅敵人行動，我讚揚以色列安全部門，國防軍國安局，及所有促成這些成功行動的人，消除以色列面臨的迫切威脅，且是非常重大的威脅。」真主黨執行委員會，主席達穆什表示，以色列擊斃阿里沙爾夫，為中東區域帶來危險後果，誓言他的鮮血不會白流。
 
-綜合韓媒報導，南韓財閥曉星集團第2任會長，兼名譽會長趙錫來，2024年因健康狀況惡化，住進首爾大學醫院接受治療，同年3月29日去世，死因是住院治療中死亡。
+SKYNEWS記者說：「我們將密切關注這場軍事行動，被認為規模有限，可觀察艾森科特新政府，如何利用這次機會，試圖平息以色列部分不滿情緒，不過也讓支持他，期盼和平的選民不滿，擔心他的軍事背景，在未來幾天到幾週，為了證明自己，對黎巴嫩和敘利亞，採更強硬更攻擊性立場。」
 
-韓聯TV記者說：「京畿南部警察廳，反腐敗經濟犯罪調查隊，9月對首爾鍾路區，首爾大學醫院進行搜查，據悉當時的搜查令中，明確列出A教授等醫務人員，涉嫌殺人及違反，麻醉藥品管理法的嫌疑，警方懷疑A教授等人，向趙名譽會長，注射致死劑量以上的藥物，導致其死亡，據悉A教授與趙名譽會長，是親戚關係。」
+艾森科特正面臨右翼的壓力，上任不到三週，大批右翼支持者抗議不斷，26日在特拉維夫街頭的，新一輪抗議，與警方爆衝突遭強力水柱驅離，示威者在道路縱火又放煙火，導致高速公路交通癱瘓，約有100人被逮捕。
 
-韓聯社報導，警方基於情報展開調查，但負責檢察官以證據不足為由，並未申請搜查令，不過考量警方多次申請搜查令，檢方大幅縮小搜查範圍後，才向法院申請搜查令。
+FRANCE 24特派記者塔諾波斯基說：「演變成暴動抗議，背後有組織操盤，該組織部分行動，就是把年輕人送至抗議前線，這是組織的戰術之一，因未成年總能立即獲釋。」
 
-韓聯TV記者說：「首爾大學醫院方面反駁稱，治療過程中沒有問題，他們主張，被提及的醫護人員指控毫無根據，患者已接受適當的治療。」
+這些在前總理納坦雅胡的號召下，抗議都演變成暴力衝突，揚言抗爭持續直到新政府垮台，納坦雅胡甚至多次指控，艾森科特籌組的少數政府，受恐怖主義支持者操控，然而艾森科特和態度強硬，捍衛民族路線的納坦雅胡相較，在伊朗問題，艾森科特反對將伊朗政權更迭，設定為戰爭目標，對重啟伊朗攻擊態度保留，在加薩問題，支持川普政府提出的20點和平計畫，包括哈瑪斯解除武裝，以軍撤離和加薩重建，艾森科特原則上也同意，與敘利亞展開新對話，與黎巴嫩則採以戰逼和策略。
 
-曉星集團表示，對新聞報導感到驚訝，希望進行調查查明事實，趙錫來的次子，曉星集團前社長趙顯文指出，自己看新聞才知道醫院被搜索調查，為了已故的父親，希望真相水落石出。
+FRANCE24特派記者塔諾波斯說：「他(納坦雅胡)計畫似乎要讓，以色列街頭陷入無政府狀態，製造一種局面也就是製造，猶太人與阿拉伯人間，他的支持者與任何他們視為，敵人的人之間的暴力衝突，他似乎認為製造混亂，可讓艾森科特陣營，國會部分議員動搖而倒戈。」
 
-曉星集團是南韓代表性，工業綜合企業與財閥之一，核心版圖涵蓋紡織纖維，先進材料重工業電力設備，化學貿易，建築與金融自動化等領域。
+分析說，加劇分裂是納坦雅胡慣用的伎倆，而新政府也有可能倒台，目前最直接的威脅是，得在2027年3月底前通過預算案，否則國會將自動解散並提前大選，或納坦雅胡策畫建設性不信任投票，或國會投票決議自行解散。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+但這些都得至少61名議員支持，納坦雅胡想獲得支持有難度，倫敦智庫皇家國際事務研究所，專家麥寇伯格表示，納坦雅胡只能從煽動抗議活動下手，煽動暴力所作所為毫無底線，實際上就是要嘛選我，要嘛就爆發內戰，不過有分析認為，納坦雅胡過去3年多領導下，以色列的安全神話接連受挫，想再重返總理職位不可能。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116815.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116813.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116811.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/3f/c9/10/7f/3fc9107fe8330cbe9626c7514e63cbcc.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116792.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116783.jpg"></div>
-
-標籤：病逝、南韓、親屬、毒殺、趙錫來
-
-
----
-### 嘉義綠營聯合請命徵召翁章梁補選　翁：尊重中央 - 政治
-
-*2026-12-28 19:55｜華視新聞網*
-
-嘉義綠營聯合請命徵召翁章梁補選 翁：尊重中央
-
-嘉義縣長蔡易餘原立委空缺，明年補選，昨(27)日蔡易餘與綠營立委、議員聯合聲明，希望徵召前縣長翁章梁，對此，翁章梁表示尊重黨的布局。另外，被視為立委熱門人選的無黨籍吳品叡，參選嘉義縣長拿下11多萬票，是否投入補選，本人說還在考慮中。台南方面，藍營競選市議員失利的陳冠諭，今(28)日率先表態，希望能獲得徵召，至於綠營傳出將由不分區立委王義川出戰，王義川說黨中央週三會公布名單。
-
-嘉義縣長蔡易餘上任之後，海區立委空缺，預計明年補選，蔡易餘昨日晚間也和綠營立委、市議員以及地方團隊共同簽署聲明，希望黨中央徵召前縣長翁章梁。
-
-嘉義縣長蔡易餘說：「地方還是普遍期待如果可以由翁章梁縣長，因為他剛卸任，嘉義所需要的資源所需要中央，來挹注的一些計畫，他是非常熟悉。」
-
-蔡易餘強調，翁章梁任內啟動嘉義縣轉型為農工科技大縣，施政成果深獲縣民支持，嘉義團隊展現團結一致的態度，盼黨中央提名協調小組審慎考量地方期待讓翁章梁繼續為嘉義打拚。
-
-前嘉義縣長翁章梁說：「非常謝謝大家對我的期待跟好意，一切還是要尊重，黨中央對於整個立委選舉的布局。」不過同樣是海區立委熱門人選的無黨籍吳品叡，參選嘉義縣長時拿下11多萬票，氣勢備受關注，這次是否也投入補選。
-
-前嘉義縣朴子市市長吳品叡說：「大家的聲音是有聽到然後也有一些鼓勵的，還在考慮。」另外台南市長陳亭妃留下的立委遺缺，藍營今日也有人率先表態。
-
-國民黨黨員陳冠諭說：「投入這場立委的補選，不是為了蹭熱度或者為了，個人的政治利益來參與這場選舉。」陳冠諭落選台南第九選區市議員，如今投入第三選區立委補選再戰，希望獲得黨中央徵召，另一邊，民進黨傳出可能由不分區立委王義川應戰。
-
-立委(民)王義川說：「現在中央就是禮拜三黨才會公布名單啊，後續的想法，這個都是黨在決定的。」立委補選戰鼓未響，地方已經先行布局，最後由誰出線，就等黨中央最後拍板。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612083109655.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612283116630.jpg"></div>
-
-標籤：嘉義、補選、徵召、蔡易餘、翁章梁
-
-
----
-### 何第4波人事！謝子涵掌客委會　林資芮升社會局長 - 政治
-
-*2026-12-28 19:55｜華視新聞網*
-
-何第4波人事！謝子涵掌客委會 林資芮升社會局長
-
-台中市長何欣純今(28)日下午公布第4波市府內閣人事，客委會主委由東勢出身的謝子涵出任，她過去曾經在台中市第三選區參選立委，敗給楊瓊瓔之後，擔任過行政院副發言人以及行政院客委會諮詢委員。另外，社會局長則是由原本副局長林資芮升任，不過交通局長和財政局長仍沒到位，也引發國民黨市議員質疑，要如何推動普發現金政策。何欣純表示，財政局長由原來的副局長代理，相關業務都無縫接軌。
-
-台中市長何欣純VS.台中市政府同仁說：「大家好，新年快樂。」台中市長何欣純，正式上班第一天，到豐原市政大樓，向各局處同仁問好。台中市長何欣純說：「20幾歲的第一份全職工作，就是在這裡上班，所以今天也是回來，跟我們的市府員工加油打氣。」
-
-何欣純已經上工，但她的小內閣人事，包括第三位副市長，以及交通局、社會局、財政局長，客委會主委都還沒到位，國民黨議員開記者會質疑，要如何推動普發現金。
-
-台中市議員(國)楊大鋐說：「選前，你說要普發現金，現在她連財政局局長都找不到，那我必須要問何欣純市長，您的心到底有沒有在民眾身上。」
-
-何欣純當選後一再強調，會馬上盤點財政，下午1點半公布第4波人事名單，客委會主委由東勢出身的謝子涵出任，過去曾參選台中第三選舉區立委，後來敗給楊瓊瓔，又擔任行政院副發言人，以及客委會諮詢委員，另一位是社會局長，由原本社會局副局長林資芮升任，不過最關鍵的財政局長仍沒下落。
-
-台中市議員(國)楊大鋐說：「財政局的局長，他對於整個台中市的財政規劃，以及我們普發現金的時程，這個角色是非常重要的。」台中市長何欣純說：「謝謝他們的指教，我現在用的財政局代理局長，我現在用的財政局代理局長，就是原來的副局長來代理，所有相關業務，一切都無縫接軌，正在進行中。」
-
-除了普發現金，何欣純也把交通改革，列為上任後的首要市政急事之一，但交通、財政兩大局長懸缺，能否順利落實選前政見，將會是何欣純上任後的新挑戰。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116588.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253115887.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114539.jpg"></div>
-
-標籤：台中、內閣、何欣純、財政局長、普發現金
-
-
----
-### 防俄羅斯威脅進逼　北約砸重金強化反無人機戰力 - 國際
-
-*2026-12-28 19:50｜華視新聞網*
-
-防俄羅斯威脅進逼 北約砸重金強化反無人機戰力
-
-北約與日本的軍事合作有望更進一步！根據日經新聞26日報導，北約已主動向日本政府提議，締結雙方首份防衛產業條約，未來不僅有望降低軍備採購成本，也能替日本國產武器拓展海外市場。而在歐洲，北約東翼局勢持續升溫，芬蘭和波蘭接連傳出領空遭到侵擾。面對日益升高的空中威脅，北約更計畫在未來5年投入超過400億美元，強化反無人機能力。
-
-從空中偵察到精準打擊，甚至連重裝甲戰車，都可能栽在小小的無人機手中，烏俄戰爭徹底改寫現代戰場生態，北約各國也爭相取經，美國陸軍情報官Ethan Joshua Moore說：「無人機就是新型火砲，也是空中的新眼睛，天空中無時無刻都有無人機。」
-
-為了因應全新的作戰型態，北約計畫在未來5年，投入超過400億美元，強化反無人機能力，無人機操作人員規模明年年底前，更要擴大至原本的5倍。
-
-北約秘書長呂特(2026.07.07)說：「我們正打造完善的反無人機防禦體系，以偵測識別及排除無人機威脅。」近期北約東翼局勢持續升溫，芬蘭空軍23日才擊落一枚不明飛行物，短短3天後波蘭軍方26日也證實，再有俄羅斯無人機越界，最終墜落在波蘭境內。
-
-面對接連發生的領空侵擾事件，波蘭當然不敢掉以輕心，持續加緊完善邊境防禦設施，以防戰火蔓延至自家國土，波蘭陸軍第16機械化師少校Karol Frankowski說：「這並不是為了阻止攻擊，而是要拖慢敵軍的腳步，替我方部隊爭取反擊的時間。」
-
-波蘭自2024年開始，就在俄羅斯和白俄羅斯邊境，陸續打造名為東部之盾的防線，除了挖設壕溝興建反戰車障礙物，還將部署防空及反無人機系統。
-
-烏克蘭總統澤倫斯基日前才示警，緊鄰波蘭的俄羅斯飛地，加里寧格勒已經開始增兵，俄方更計畫在當地組建，一支超過4萬人的部隊。波蘭陸軍第16機械化師少校Karol Frankowski說：「威脅就擺在眼前，烏克蘭的戰事也仍在持續，所以就像我剛才說的，與其措手不及，不如事先做好準備。」
-
-時任北約秘書長史托騰柏格(2023.01.31)說：「今天在歐洲發生的事，明天就可能在東亞上演，因此我們必須保持團結。」鏡頭轉向地球另一端，北約與日本的安全合作，如今也有了新的進展。
-
-根據日經新聞26日報導，北約已主動向日本政府提議，締結雙方首份防衛產業條約，一旦順利談成不僅能透過，共同採購壓低軍備成本，也有望替日本國產防衛裝備，打開更廣大的歐美市場。
-
-隨著俄中軍事合作日益緊密，歐洲與印太地區，相隔萬里的兩大地區，如今早就已經密不可分。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116781.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116780.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116778.jpg"></div>
-
-標籤：俄羅斯、威脅、無人機、打開世界之門
+標籤：黎巴嫩、以色列、打開世界之門
 
 
 ---
@@ -178,19 +52,11 @@
 
 陳素月強調，每一任縣長，都有象徵自己施政主軸的LOGO，而民眾對城市形象的要求愈來愈高，也代表大家水準普遍提升，更是鞭策縣府前進的動力。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116205.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611283106317.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116205.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611283106317.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/72/fb/6a/6f/72fb6a6f068d8dd4153cbdf3eb94f586.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F72%2Ffb%2F6a%2F6f%2F72fb6a6f068d8dd4153cbdf3eb94f586.webp&q=75"></div>
 
 標籤：彰化、LOGO、花瓣、陳素月、主視覺
 
@@ -212,19 +78,11 @@
 
 還有業者在油炸酥脆的腐皮，包進臭豆腐和Q彈皮蛋，輕輕切開，外皮酥脆內餡軟嫩，每一口都能有不同味覺體驗，臭豆腐顛覆傳統，跨界玩出新滋味，讓原本熟悉的味道，多了更多想像空間，也讓饕客多了更多新選擇。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611073098394.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098394.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116754.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116753.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116753.jpg&q=1"></div>
 
 標籤：臭豆腐、松露、芝麻醬、餛飩
 
@@ -248,19 +106,11 @@
 
 非當事燒肉餐廳業者程小姐說：「人工的話其實就更，更麻煩一些，因為現在很多餐飲，包含我們，有時候也都是長期都會缺人，那這個的話，就要自己去手刷然後泡東西，這個時間上面，其實是很浪費時間的。」餐飲業人力荒未解，原物料成本節節攀升，業者想方設法在保持營運，與兼顧實惠中取得平衡。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116753.jpg&q=1"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116747.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116753.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116747.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116746.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116746.jpg&q=75"></div>
 
 標籤：收費、燒肉、烤網
 
@@ -286,19 +136,11 @@
 
 民眾說：「它的湯是一些內臟下去熬，湯喝起來會比較濃郁，而且他們把那些處理得很乾淨。」而這家店主要是販售米粉和炒麵，湯品只是搭配餐點，如果只單買湯，對店家來說也會增加負擔，民眾有自身消費需求，店家也有經營上的考量，一碗湯能不能單獨販售，意外成為網友討論焦點。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116747.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116746.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116747.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116746.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116745.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116745.jpg&q=75"></div>
 
 標籤：小吃店、高雄、湯品
 
@@ -326,19 +168,11 @@
 
 雖然目前看來比較像是一場網路玩笑，但也反映出房價高漲，讓買房這件事有了更多天馬行空的想像，甚至連旅館都能成為，網友揪團合資的目標。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116745.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116746.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116745.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116746.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116732.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116732.jpg&q=1"></div>
 
 標籤：汽車旅館、集資、出售
 
@@ -364,17 +198,9 @@
 
 考量住戶隱私與門禁安全，鑰匙多由社區或管理單位保管，台電則透過平時巡檢建立聯繫窗口，確保在事故發生時，縮短通報與搶修時間，讓用電安全多一層保障。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116745.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116745.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116732.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116732.jpg&q=1"></div>
 
 標籤：大樓、配電室、地下室、供電
 
@@ -402,19 +228,11 @@
 
 部分民眾好奇，原來部分地下有可能有配電室，台電對此也表示，都會區的關鍵配電室，大多設在大樓或社區地下室，基於安全都會上鎖，若緊急需要會聯繫屋主或里長出面協助開門，解決問題。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611253104954.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116732.jpg&q=1"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611253104954.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116732.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116730.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116730.jpg&q=75"></div>
 
 標籤：停電、台北、暫停營業、中山區
 
@@ -438,15 +256,7 @@
 
 立委(國)鄭正鈐說：「就是希望司法能夠公平公正，不要成為政治的工具。」外界推測案情可能與《貪污治罪條例》，《政府採購法》等罪嫌有關，不排除跟收受國防廠商200萬元為同一案，但鄭正鈐說目前還不清楚，表示會配合調查，將待確認資訊後再對外說明。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116545.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116545.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F79%2F13%2F36%2F45%2F79133645d6042c357884d2a318778b9b.webp&q=75"></div>
 
@@ -470,19 +280,11 @@
 
 根據了解男屋主目前無業獨居，第一次是在後院點火燒雜物，第二次則是在客廳燒紙，到了隔天凌晨，又第三度在屋內點燃雜物，這回火勢迅速擴大，整間平房陷入火海，一晚三度縱火，讓附近住戶提心吊膽人心惶惶，屋主嚴重危及公共安全，也被警方依公共危險罪嫌送辦。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112672.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612083109611.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112672.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612083109611.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611133100646.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611133100646.jpg&q=75"></div>
 
 標籤：苗栗、民宅、縱火
 
@@ -510,19 +312,11 @@
 
 麥當勞把監視器證據交給警方，警方也將循車牌通知白衣男到案，再怎麼氣也不能動手潑飲料，白衣男護女心切但做了錯誤示範。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F96%2F96%2F13%2Fea%2F969613eaf285de2ef36639b4e4e428f5.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/65/ee/f1/1a/65eef11a62af089147c0d989303a99dd.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F65%2Fee%2Ff1%2F1a%2F65eef11a62af089147c0d989303a99dd.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116729.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116729.jpg&q=75"></div>
 
 標籤：麥當勞、提告、潑灑、大聲
 
@@ -548,47 +342,7 @@ CNN駐古巴記者說：「有居民告訴我們說，大約當地時間3點多�
 
 川普貼文也提到，如果古巴對美國採取任何攻擊行動，美國就會採取更強大的反擊，現在古巴副外交部長也最新回應，貼文寫道「祖國萬歲ˇ將不惜一切代價」，「古巴必勝」。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：突襲、古巴、川普、無人機
-
-
----
-### 屏東鹽琉線「連假無預警停航」　遊客錯愕不知所措 - 社會
-
-*2026-12-26 12:50｜華視新聞網*
-
-屏東鹽琉線「連假無預警停航」 遊客錯愕不知所措
-
-屏東鹽埔漁港往返小琉球的船班，昨(25)日連假期間無預警停航，讓不少遊客不知所措，船公司的三艘船全都停在港邊停止航運，服務櫃台更是人去樓空，根據了解，是船公司新舊股東之間私權糾紛，新股東提前向法院聲請假扣押，因此停航，目前交旅處以及小琉球區公所正在準備相關因應做法，以維持離島居民通行權利。
-
-屏東鹽埔漁港3艘客運船，全都停在港邊，暫停航運，碼頭櫃台物品全被搬空，牆上更貼公告，售票口辦公室，在11月底終止租賃契約。25日連假期間，無預警斷航，不少遊客不知所措，有人分享下午打電話問有沒有尾班船，突然說沒開了整個大傻眼，還有人說因為不想去東港碼頭人擠人，所以都是去鹽埔搭，可惜了！
-
-屏東往返小琉球，過去有兩條航線，東琉線是從東港碼頭出發，但只要遇到連假，船班時常客滿，另一條鹽琉線從鹽埔漁港出發，因為當地商家比較少，人流沒有東港來的多，來搭船乘客幾乎都是想避開人潮。
-
-屏東交旅處副處長張瑞裕說：「就目前大福公司停航系屬於公司內部考量，縣府日前以針對航線部分以先準備相關因應做法，後續將持續協助航線正常營運，以維持離島居民的通行權利。」
-
-縣府日前以針對航線部分以先準備相關因應做法，後續將持續協助航線正常營運，以維持離島居民之通行權利。根據了解，疑似新舊股東之間私權問題，原本預計12月31日停航，但新股東提早向法院申請假扣押因此提早停航，目前小琉球鄉公所也在跟聯營洽談鹽琉線的航班幫忙後續載運乘客及學生上下課的問題，預計28號將重新啟航。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116531.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116530.jpg&q=75"></div>
-
-標籤：停航、小琉球、船班、鹽琉線
 
 
 ---
@@ -608,35 +362,37 @@ CNN駐古巴記者說：「有居民告訴我們說，大約當地時間3點多�
 
 初步了解，賴姓里長沒有酒駕也沒毒駕，但因年紀大了身體較虛弱，加上正在接受化療，是否是身體因素造成車禍，警方後續還要調查釐清，賴姓里長生前熱心服務關懷里民，才剛展開第三任期卻車禍身亡，地方人士接獲噩耗都很不捨，苗栗縣選舉委員會也表示，依公職人員選舉罷免法規定，將擇期辦理里長補選。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116354.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116354.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610313095999.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611233104418.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611233104418.jpg&q=75"></div>
 
 標籤：苗栗、里長、補選、身亡、自撞
 
 
 ---
-### 台南「耶誕老人屋」掀打卡潮　屋主不堪亂象無奈拆 - 生活
+### 116年度租金補貼元旦開放受理　「2新規」一次看 - 生活
 
-*2026-12-27 09:05｜華視新聞網*
+*2026-12-28 11:24｜華視新聞網*
 
-台南「耶誕老人屋」掀打卡潮 屋主不堪亂象無奈拆
+116年度租金補貼元旦開放受理 「2新規」一次看
 
-台南有一處「耶誕老人屋」，氛圍十足變身民眾打卡熱點，不過也衍伸交通亂象。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa5%2F1f%2F52%2F25%2Fa51f5225757d55d70633138f4623eeda.webp&q=75"></div><p align="center"><em>示意圖 / 資料照</em></p>
 
-台南安平一處民宅外牆爬滿了「充氣耶誕老人」，原來這是屋主為了滿足女兒的耶誕願望布置的，不過意外變成了民眾的打卡好去處，卻也產生停車亂象，民眾大聲聊天也造成住戶困擾，對此，屋主曾經多次喊話勸導但成效不彰，原先規劃展示到農曆年前，只好提前在26日熄燈全數裝飾拆除。
+為減輕租屋族居住負擔，內政部國土管理署持續推動擴大租金補貼專案計畫，並針對單身青年、新婚家庭、育有未成年子女家庭及經濟或社會弱勢族群提供加碼支持。116 年度租金補貼將自明（116）年 1 月 1 日上午 9 時起至 12 月 31 日下午 5 時止開放受理，符合舊戶帶入條件的既有核定戶，由系統直接帶入申請，無須重新提出申請，相關申請資格規定、應備文件及受理進度，可至300億元中央擴大租金補貼專區查詢( https://has.nlma.gov.tw/house300e/ )，讓租屋家庭的補貼支持不中斷。
 
-標籤：台南、亂象、房屋、耶誕老人、打卡
+國土署指出，為提升國人租住空間大小及品質， 新增每戶租屋面積至少應達 2 坪的申請規定 ， 原本已領取補貼者，不受最小居住面積限制；租約期滿、重新簽訂租約或搬到其他地方等時，就必須要符合居住面積規範。
+
+國土署提醒，115 年已領取補貼但租約至今年底屆滿的民眾，若無搬遷且完成續約者，應主動上傳 116 年有效租賃契約文件，系統資料才能自動帶入生效。新申請戶可在 116 年 1 月 1 日上午 9 時起，直接線上申請或下載紙本申請書，以掛號郵寄或於政府行政機關辦公日臨櫃方式，向租賃住宅所在地的地方政府提出。
+
+國土署最後表示，為持續強化租屋族居住安全， 明年起一般民眾無論新、舊戶均需承租合法房屋 ， 建物必須完成建物保存登記或有相關合法證明文件，且具房屋稅籍，才能申請租金補貼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611193102938.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F79%2F13%2F36%2F45%2F79133645d6042c357884d2a318778b9b.webp&q=75"></div>
+
+標籤：租屋、租屋補貼、租金補貼、租屋補助、國土署
 
 
 ---
@@ -658,21 +414,57 @@ CNN駐古巴記者說：「有居民告訴我們說，大約當地時間3點多�
 
 許宇甄強調，希望執政黨能夠針對這個部分好好反省、檢討，也希望司法能夠毋枉毋縱、公正辦案。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/2a/c7/2e/ff/2ac72effa088c11216582f924c224122.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2a%2Fc7%2F2e%2Fff%2F2ac72effa088c11216582f924c224122.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F96%2F96%2F13%2Fea%2F969613eaf285de2ef36639b4e4e428f5.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612283116508.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116508.jpg&q=75"></div>
 
 標籤：立委、國民黨、搜索、鄭正鈐
+
+
+---
+### 台南「耶誕老人屋」掀打卡潮　屋主不堪亂象無奈拆 - 生活
+
+*2026-12-27 09:05｜華視新聞網*
+
+台南「耶誕老人屋」掀打卡潮 屋主不堪亂象無奈拆
+
+台南有一處「耶誕老人屋」，氛圍十足變身民眾打卡熱點，不過也衍伸交通亂象。
+
+台南安平一處民宅外牆爬滿了「充氣耶誕老人」，原來這是屋主為了滿足女兒的耶誕願望布置的，不過意外變成了民眾的打卡好去處，卻也產生停車亂象，民眾大聲聊天也造成住戶困擾，對此，屋主曾經多次喊話勸導但成效不彰，原先規劃展示到農曆年前，只好提前在26日熄燈全數裝飾拆除。
+
+標籤：台南、亂象、房屋、耶誕老人、打卡
+
+
+---
+### 嘉義綠營聯合請命徵召翁章梁補選　翁：尊重中央 - 政治
+
+*2026-12-28 19:55｜華視新聞網*
+
+嘉義綠營聯合請命徵召翁章梁補選 翁：尊重中央
+
+嘉義縣長蔡易餘原立委空缺，明年補選，昨(27)日蔡易餘與綠營立委、議員聯合聲明，希望徵召前縣長翁章梁，對此，翁章梁表示尊重黨的布局。另外，被視為立委熱門人選的無黨籍吳品叡，參選嘉義縣長拿下11多萬票，是否投入補選，本人說還在考慮中。台南方面，藍營競選市議員失利的陳冠諭，今(28)日率先表態，希望能獲得徵召，至於綠營傳出將由不分區立委王義川出戰，王義川說黨中央週三會公布名單。
+
+嘉義縣長蔡易餘上任之後，海區立委空缺，預計明年補選，蔡易餘昨日晚間也和綠營立委、市議員以及地方團隊共同簽署聲明，希望黨中央徵召前縣長翁章梁。
+
+嘉義縣長蔡易餘說：「地方還是普遍期待如果可以由翁章梁縣長，因為他剛卸任，嘉義所需要的資源所需要中央，來挹注的一些計畫，他是非常熟悉。」
+
+蔡易餘強調，翁章梁任內啟動嘉義縣轉型為農工科技大縣，施政成果深獲縣民支持，嘉義團隊展現團結一致的態度，盼黨中央提名協調小組審慎考量地方期待讓翁章梁繼續為嘉義打拚。
+
+前嘉義縣長翁章梁說：「非常謝謝大家對我的期待跟好意，一切還是要尊重，黨中央對於整個立委選舉的布局。」不過同樣是海區立委熱門人選的無黨籍吳品叡，參選嘉義縣長時拿下11多萬票，氣勢備受關注，這次是否也投入補選。
+
+前嘉義縣朴子市市長吳品叡說：「大家的聲音是有聽到然後也有一些鼓勵的，還在考慮。」另外台南市長陳亭妃留下的立委遺缺，藍營今日也有人率先表態。
+
+國民黨黨員陳冠諭說：「投入這場立委的補選，不是為了蹭熱度或者為了，個人的政治利益來參與這場選舉。」陳冠諭落選台南第九選區市議員，如今投入第三選區立委補選再戰，希望獲得黨中央徵召，另一邊，民進黨傳出可能由不分區立委王義川應戰。
+
+立委(民)王義川說：「現在中央就是禮拜三黨才會公布名單啊，後續的想法，這個都是黨在決定的。」立委補選戰鼓未響，地方已經先行布局，最後由誰出線，就等黨中央最後拍板。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612083109655.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612283116630.jpg"></div>
+
+標籤：嘉義、補選、徵召、蔡易餘、翁章梁
 
 
 ---
@@ -696,65 +488,9 @@ CNN駐古巴記者說：「有居民告訴我們說，大約當地時間3點多�
 
 針對光線問題，館方也強調，因為園區屬於生態園區，考量生態棲息需求，沒有設置照明設備，也希望透過展覽說明，民眾能更理解計畫初衷，用開放心態欣賞。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/df/8e/3b/e4/df8e3be47f24f9b78eb6f73647b93ff3.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdf%2F8e%2F3b%2Fe4%2Fdf8e3be47f24f9b78eb6f73647b93ff3.webp&q=75"></div>
 
 標籤：藝術家、日本、高雄、白衣、梅原真
-
-
----
-### 華視除夕節目《WE ARE》完整卡司曝光！徐若瑄、葛仲珊、玖壹壹等群星齊聚　限量門票開抽 - 娛樂
-
-*2026-12-28 17:48｜華視新聞網*
-
-華視除夕節目《WE ARE》完整卡司曝光！徐若瑄、葛仲珊、玖壹壹等群星齊聚 限量門票開抽
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/1a/9c/bf/7f/1a9cbf7fb048ae7d1b029db7a9d9b2bc.webp"></div><p align="center"><em>Vivian徐若瑄</em></p>
-
-文化總會製作、華視與三立電視首播的春節特別節目《2027 WE ARE 我們的除夕夜》（下稱《WE ARE》）好評回歸！今（28）日公布第二波卡司，陣容包括首次登上《WE ARE》舞台的國民女神Vivian徐若瑄，及全球巨星陳孟賢、金曲嘻哈皇后Miss Ko 葛仲珊，還有二度參與《WE ARE》的滅火器 Fire EX.、玖壹壹、TRASH及熊仔等多組精彩卡司，將在除夕夜帶來跨世代共鳴的精彩演出！今日更加碼公告抽票資訊，即日起至12月30日，至臉書華視show以及文化總會社群平台完成指定步驟，就有機會獲得《WE ARE》錄影門票。
-
-《2027 WE ARE 我們的除夕夜》第二波卡司總表1
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/a4/4e/82/87/a44e8287c39bcb2dba60bfb433ef67f6.webp"></div>
-
-2027年《WE ARE》，將延續每年都大受好評的「回憶殺」經典橋段，邀請國民女神Vivian徐若瑄，與榮獲第36屆金曲最佳樂團的TRASH同台共演，演唱多首經典華語流行歌曲，與觀眾一起回到大街小巷都在傳唱、華語歌壇的經典時刻。二度登上《WE ARE》舞台的滅火器 Fire EX.及玖壹壹，此次將打破共演形式，直接組成《WE ARE》限定團，改編過往兩團多首熱門曲目，並加入莊敬高職演出，譜成全新且絕無僅有的《WE ARE》壓軸橋段。
-
-《2027 WE ARE 我們的除夕夜》第二波卡司總表2
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/98/a0/04/64/98a00464cd1865067119657ea9714082.webp"></div>
-
-辦桌是台灣最具人情味的飲食文化，《WE ARE》將有著許多台灣人團圓記憶的辦桌場景搬上舞台，並由主持人吳姍儒 Sandy為此橋段開場，雙金歌王沈文程、全球巨星陳孟賢、資深女演員「鳥來嬤」吳敏、雙金歌手Suming 舒米恩，及甫拿下第37屆金曲獎「最佳客語專輯獎」的黃宇寒 Han輪番演唱多首跨世代共鳴的經典歌曲，並邀請在《請世界吃桌》大受歡迎的大頭師（蔡瑞成）擔任主廚，為大家帶來一道道美味保證的佳餚，及由The Pass Down 專業舞蹈團隊、醒吾科技大學表演藝術系與黎明技術學院表演藝術系接連帶來精彩演出。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/d5/0f/93/74/d50f9374a90fd02cc76d5aa6b5bddcdc.webp"></div><p align="center"><em>沈文程</em></p>
-
-打破以往《WE ARE》嘻哈節目編制，這次不僅邀請金曲嘻哈皇后Miss Ko 葛仲珊，及金曲饒舌鬼才熊仔、新生代饒舌歌手Gummy B共演，隨著台灣指標性嘻哈饒舌選秀節目《大嘻哈時代》第三季開播，特別請來節目選手俞丞Yu Cheng、ØNE J、寶寶熊 BabyBear及tiana登台，並以DJ 賴皮 MR.SKIN串聯此橋段曲目，及搭配Bboy Nana（李納）、林泳岳 / 小呱 aka Bboy Saturn、KC Q，以及建中樂旗隊、醒吾科技大學表演藝術系的表演，在除夕夜帶來熱鬧且煥然一新的氣象。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/13/cc/20/0f/13cc200fd47e1ed492a0f789f8e35058.webp"></div><p align="center"><em>熊仔</em></p>
-
-春節特別節目《2027 WE ARE 我們的除夕夜》將於2027年2月5日（五）晚間8時至凌晨12時於華視首播，並於2月6日（六）凌晨0時至4時及下午1時至5時安排重播，邀請觀眾鎖定華視頻道，一同歡度除夕佳節！
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/91/f4/d3/4a/91f4d34a34f44b2b0211e94d954c2f6e.webp"></div><p align="center"><em>TRASH</em></p>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/e4/9e/ba/60/e49eba60805cac9440ca8e8cafc16dbf.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116713.jpg"></div>
-
-標籤：徐若瑄、葛仲珊、TRASH、玖壹壹、WE ARE
 
 
 ---
@@ -764,13 +500,13 @@ CNN駐古巴記者說：「有居民告訴我們說，大約當地時間3點多�
 
 臺灣紅龍果首度登上日本校園午餐餐桌 590名師生體驗臺灣鮮果滋味
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/96/85/a4/d0/9685a4d00ba564aafe99c46380604fb8.webp"></div><p align="center"><em>學生午餐取用臺灣紅肉種紅龍果情形</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F96%2F85%2Fa4%2Fd0%2F9685a4d00ba564aafe99c46380604fb8.webp&q=75"></div><p align="center"><em>學生午餐取用臺灣紅肉種紅龍果情形</em></p>
 
 臺灣紅肉種紅龍果首次登上日本小學營養午餐餐桌！農業部延續與日本地方政府合作推廣臺灣鳳梨、芒果及香蕉，12月10日與茨城縣笠間臺灣辦事處合作，在笠間市立友部第二小學辦理紅龍果試辦供餐活動，並結合食農教育介紹臺灣水果的生產特色，拓展臺灣紅龍果在日本市場的消費客群。
 
 我國駐日本代表處農業組蔡淳瑩組長出席供餐活動，並向學生說明臺灣產紅龍果的營養價值。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/d0/85/70/9d/d085709d3ae734a6e940f52e67fe1949.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd0%2F85%2F70%2F9d%2Fd085709d3ae734a6e940f52e67fe1949.webp&q=75"></div>
 
 農業部表示，本次供餐活動由友部第二小學久保木香澄校長主持，笠間市山口伸樹市長、小沼公道教育長等貴賓出席，我方由駐日本代表處農業組代表參與，與全校590名師生共同品嚐臺灣紅龍果。透過與長期保持友好交流的笠間市合作，讓學童從校園午餐認識臺灣水果，深化臺日農產與教育交流。
 
@@ -778,7 +514,7 @@ CNN駐古巴記者說：「有居民告訴我們說，大約當地時間3點多�
 
 學童對紅肉種紅龍果感到十分新奇，並喜愛其清爽甜脆的口感。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/c5/66/24/4f/c566244f3a4c5bbf716ee47ee69b4201.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc5%2F66%2F24%2F4f%2Fc566244f3a4c5bbf716ee47ee69b4201.webp&q=1"></div>
 
 為結合供餐與食農教育，校方營養規劃教師運用農業部提供的教材，向學童介紹臺灣紅龍果的生產特色與營養成分。紅龍果含有水分及膳食纖維，紅肉種果肉並具有天然甜菜色素；透過教材解說與實際品嚐，讓日本學童從認識產地、觀察果肉色澤到體驗風味，增加對不同水果的認識，豐富校園飲食教育內容。
 
@@ -788,21 +524,13 @@ CNN駐古巴記者說：「有居民告訴我們說，大約當地時間3點多�
 
 駐日本代表處農業組蔡淳瑩組長、茨城縣笠間市友部第二小學久保木香澄校長與學童一起享用營養午餐。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9c/40/68/22/9c4068227c710787b6ebc8ced4473e02.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2F40%2F68%2F22%2F9c4068227c710787b6ebc8ced4473e02.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4f%2Fd2%2Fa0%2F8a%2F4fd2a08a7564d6a58d9504e7f4d1bcc6.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610143089572.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/4f/d2/a0/8a/4fd2a08a7564d6a58d9504e7f4d1bcc6.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610143089572.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116570.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116570.jpg&q=75"></div>
 
 標籤：紅龍果
 
@@ -815,44 +543,6 @@ CNN駐古巴記者說：「有居民告訴我們說，大約當地時間3點多�
 明(29)日水氣增多，各地降雨機率增加；中部以北、東半部及恆春半島轉為局部短暫雨的天氣，南部地區亦有零星降雨機率，白天降雨較明顯、持續，到晚上雨勢稍減緩、變得更為零星，不過各地降雨機率仍高，外出請記得攜帶雨具備用；整體氣溫回升，不過清晨仍偏涼，各地低溫普遍為15至17度，白天高溫在中部以北及宜花為20至23度，南部及臺東為24至26度，感受較舒適，而晚上低溫來到17至19度；另外，晚起中南部地區易有低雲或霧影響能見度，行車交通請注意安全。
 
 標籤：天氣、氣象、華視生活氣象
-
-
----
-### 76歲人間國寶陳惠美　巧手翻轉「春仔花」工藝 - 地方
-
-*2026-12-28 17:55｜華視新聞網*
-
-76歲人間國寶陳惠美 巧手翻轉「春仔花」工藝
-
-一圈又一圈，將絲線仔細纏繞，原本平凡的嫘縈，在巧手下化作一朵朵精緻花飾，這是台灣傳統工藝「春仔花」，過去是婚嫁習俗中不可或缺的吉祥飾品，卻隨著時代變遷逐漸式微，險些失傳。今年76歲的陳惠美，出生於宜蘭羅東，20多年前，她在因緣際會之下接觸到纏花工藝，從此深深被吸引，進而拜師國寶藝師愛玉阿嬤，學習這項技藝，之後全心投入纏花工藝傳承，更獲得文化部認可為「人間國寶」，不只讓古老技藝重現風華，也培育無數學員，讓傳統文化繼續延續下去。
-
-春仔花工藝保存者陳惠美說：「快沒有用，纏不好你還是要拆掉。」手中緊握著嫘縈絲線，一圈接著一圈仔細纏繞，展現細膩與講究的精神，她是纏花工藝的重要保存者陳惠美。
-
-春仔花工藝保存者陳惠美說：「第一個就是把它做成畫框的作品，蝶戀花。」纏花又稱為春仔花，是結合剪紙纏繞與刺繡等技術而成的古老工藝，也是台灣早期婚嫁節慶時，不可或缺的吉祥飾品，雖然曾經盛行一時，卻隨著時代變遷逐漸式微。
-
-春仔花工藝保存者陳惠美說：「這個傳統的東西怎麼那麼漂亮，為什麼都沒有人發現到，一頭栽下去了，一路走來其實就是對(愛玉)阿嬤的一個承諾啦。」今年76歲的陳惠美，出生於宜蘭羅東，早年在古董店工作的她，偶然看見同事製作春仔花，因此產生興趣，進而拜師國寶藝師謝陳愛玉，也就是大家熟知的愛玉阿嬤，從此投入纏花工藝的保存與推廣。
-
-春仔花工藝保存者陳惠美說：「不只是做花，你想要做動植物都可以做。」不只延續傳統技法，陳惠美也嘗試創新，她以12生肖為主題，花了十二年，讓傳統纏花有了不同樣貌，也從過去婚嫁節慶的吉祥飾品，延伸成兼具藝術與生活美學的創作。
-
-春仔花工藝學員陳秀敏說：「可以把那個祝福包裹進去一樣這樣，所以做起來就覺得這個花真的特別有意義，而且很漂亮。」春仔花工藝保存者陳惠美說：「文化的東西它是百年千年不變，那個根，根的地方，我現在一直在推廣的時候，我很強調根啦，可是你要跟大環境一定要結合，你不結合就會被淘汰。」
-
-2019年陳惠美獲文化部認定為，國家重要傳統工藝「纏花」保存者，獲得人間國寶的尊稱，二十幾年來，她始終堅持守護指尖上的傳統技藝，如今更培育不少徒子徒孫接力傳承，不僅沒有辜負恩師愛玉阿嬤當年的教導，也實現了對師傅的承諾，讓這份承載祝福的纏花工藝，得以一代接著一代延續下去。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/ea/7d/22/f7/ea7d22f76ba0149828402c7a479c4287.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116694.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/de/93/93/5b/de93935bb76e08d0a3a77e4232cd5e39.webp"></div>
-
-標籤：宜蘭、傳統工藝、陳惠美、春仔花、嫘縈
 
 
 ---
@@ -872,19 +562,11 @@ CNN駐古巴記者說：「有居民告訴我們說，大約當地時間3點多�
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/de/93/93/5b/de93935bb76e08d0a3a77e4232cd5e39.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116694.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612283116689.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116689.jpg&q=1"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -894,7 +576,7 @@ CNN駐古巴記者說：「有居民告訴我們說，大約當地時間3點多�
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
@@ -908,19 +590,11 @@ CNN駐古巴記者說：「有居民告訴我們說，大約當地時間3點多�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/0d/16/50/15/0d165015a7b5f8be0e8ed7069fc02556.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0d%2F16%2F50%2F15%2F0d165015a7b5f8be0e8ed7069fc02556.webp&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -994,19 +668,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116445.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116445.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116440.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116440.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -1054,18 +720,10 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116613.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116613.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612283116621.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116621.jpg&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

@@ -100,13 +100,13 @@
 
 香港的建築工程，在 2026 年施工醜聞不斷。由公營房屋到逾億豪宅、由組裝合成到鐵路基建、由石屎到鋼筋、由升降機組件都醫院𨋢槽都頻頻出事。最轟動要數赤柱 One Stanley 獨立屋，鋼筋數量少75%、最「浪費」是安達臣首置盤，因鋼筋偏離圖，三幢樓要拆卸重建、最「土炮」有港鐵東涌西站，支柱「未到頂」，工人以發泡膠充石屎「補柱」。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228003922im_/https:/thecollectivehk.com/wp-content/uploads/2025/11/20251014-YIK_4970-e1762780572600.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261228003922im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F11%2F20251014-YIK_4970-e1762780572600.jpeg&q=75"></div>
 
 去年小欖樂安排、屯門欣寶路、柴灣常安街三個簡約公屋地盤，爆出工人組裝時強行剪螺絲等結構裝置問題，政府今年一月進行「懲處」，承建商 「安保工程有限公司」 、結構工程師「黃志明建築工程師有限公司」被罰「停賽」一年，暫失投標資格、項目顧問「王董建築師事務有限公司」被罰「停賽」半年。
 
 去年宏福苑大火後，政府推動 地盤《禁煙修例》 ，七月中生效，違例工人可罰款三千；承建商及分判商可罰 40 萬元。至十月底，勞工處已發出 84 張「定額罰款通知書」，及對承建商沒採取合理步驟落實禁煙，發五張告票。現時部分地盤外圍，都設有一個個的大煙灰缸，讓工人「吞雲吐霧」。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228003922im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/DVS08956.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261228003922im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2FDVS08956.jpeg&q=75"></div>
 
 一輪「整風」運動，未令業界痛定思痛，今年第三、四季，施工醜聞連環引爆。剛才提及的「 安保工程 」，負責興建的瑪麗醫院新臨床大樓，在八月被揭 𨋢槽傾斜 ，發展局長甯漢豪起初以要索償等理由，對事件 諱莫如深 ，期間以「 揸𨋢員 」代搭客撳𨋢，及後在 11 月發表的 調查報告 終披露，大樓 28 部升降機，𨋢槽垂直度全部有偏差，最嚴重差 0.07˚度，令原本「長方形」的𨋢槽，變得斜如「平行四邊形」。發展局在報告指安保「責無旁貸 」，也批升降機承辦商安力，擅自打鑿井道混凝土，遷就升降機安裝，並指建築署人員巡查時已揭發問題，但監管「不到位」，沒向署長報告，要求建築署長考慮對涉事人員執行紀律處分。
 
@@ -180,7 +180,7 @@
 
 全港首個多元性向文化節目《自己人》，原定五月底在新城知訊台復播，但在管理層更換後，重啟計劃突然取消，未有交代原因。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228002804im_/https:/thecollectivehk.com/wp-content/uploads/2026/06/OSS_0012.jpeg?w=800&quality=75"></div><p align="center"><em>香港同志嘉年華「一點粉紅」（Pink Dot HK）連續第二年被拒租場，大會另覓場地繼續舉行嘉年華中的傳統「Pink Talk」論壇。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261228002804im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F06%2FOSS_0012.jpeg&q=75"></div><p align="center"><em>香港同志嘉年華「一點粉紅」（Pink Dot HK）連續第二年被拒租場，大會另覓場地繼續舉行嘉年華中的傳統「Pink Talk」論壇。</em></p>
 
 中日關係緊張下，不少日本歌手取消香港演唱會，但未交代詳情。日本搖滾天團 ONE OK ROCK，因「發生藝人與主辦方均無法預見且不可抗力之因素」，取消原定在中環海濱空間舉行的演唱會；倖田未來因「突發不可抗力因素」取消在亞博舉行的 25 周年演唱會；原表示將有香港場次的藤井風，官網亦宣布取消香港場，但未有交代原因。
 
@@ -188,7 +188,7 @@
 
 此外，康文署原於去年 12 月至今年一月舉辦飲食題材電影放映，但活動前三日 突宣布取消 放映《甜味人間》、《海鷗食堂》、《蒲公英（4K修復版）》三部日本電影，署方未回應是否與中日關係有關，僅稱因「節目調整」取消。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228002804im_/https:/thecollectivehk.com/wp-content/uploads/2024/10/SN04-20240714yik-014_1a.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261228002804im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F10%2FSN04-20240714yik-014_1a.jpeg&q=75"></div>
 
 黃衍仁演出突取消 兩電影未獲電檢結果須撤映
 

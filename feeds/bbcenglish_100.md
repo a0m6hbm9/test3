@@ -1,14 +1,14 @@
-### Why has the US struck Cuba and what do we know so far?
+### What we know so far about US attack on Cuba
 
-*2026-12-28 12:28*
+*2026-12-28 14:00*
 
 Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
 
 
 ---
-### UK should condemn US strike on Cuba as illegal, says senior Labour MP
+### UK 'concerned' after US military strike on Cuba
 
-*2026-12-28 11:43*
+*2026-12-28 13:51*
 
 US President Donald Trump says Monday's strike on Havana was to destroy Cuba's "offensive drone and missile program".
 
@@ -70,6 +70,14 @@ How much attention did you pay to what happened in the world over the last three
 
 
 ---
+### The athlete who made history 11 seconds too late
+
+*2026-12-28 11:14*
+
+Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.
+
+
+---
 ### Surprise sisters to epic journeys - five remarkable stories we heard this year
 
 *2026-12-28 10:02*
@@ -91,14 +99,6 @@ Meg Draper was 18 when she died from meningitis while at university in October 2
 *2026-12-28 09:25*
 
 Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.
-
-
----
-### Dog attack victim meets doctor who saved her sight
-
-*2026-12-28 07:06*
-
-Jenni Cross reunites with the doctor who performed emergency surgery to save her sight.
 
 
 ---
@@ -206,6 +206,14 @@ BBC Sport chief football writer Phil McNulty gives his verdict on every Premier 
 
 
 ---
+### 'Player farming' and loyalty bonuses - inside football's loan market
+
+*2026-12-28 08:46*
+
+Loans have become big business for clubs in the Premier League.
+
+
+---
 ### England call up spinner Leach for third Test
 
 *2026-12-28 09:00*
@@ -214,24 +222,8 @@ England add Jack Leach to their squad for the third Test against South Africa, l
 
 
 ---
-### The athlete who made history 11 seconds too late
-
-*2026-12-28 11:14*
-
-Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.
-
-
----
 ### Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16
 
 *2026-12-28 07:15*
 
 The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.
-
-
----
-### From the sublime to the ridiculous - the A to Z of Scottish football in 2026
-
-*2026-12-28 10:48*
-
-BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football.

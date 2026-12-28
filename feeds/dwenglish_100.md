@@ -1,3 +1,13 @@
+### Why South Korea's students have lost faith in another leader
+
+*2026-12-28 13:34*
+
+Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?
+
+標籤：World
+
+
+---
 ### Beau Greaves: History-making darts player aiming for world title
 
 *2026-12-28 11:04*
@@ -52,7 +62,7 @@ Rescue workers are still searching for survivors after the building collapse in 
 
 *2026-12-28 08:42*
 
-Donald Trump said he had ordered a "precision strike" to destroy Cuba's offensive weapons. Cuba insists it 'poses no threat whatsoever to the United States or to any other country'. DW has more.
+Donald Trump said he had ordered a "precision strike" to destroy Cuba's offensive weapons. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.
 
 標籤：News
 
@@ -185,16 +195,6 @@ Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after tellin
 A helicopter carrying equipment for a hydropower project crashed in Nepal's northern Dolakha district, killing all four people on board.
 
 標籤：News
-
-
----
-### Israel: Pro-Netanyahu protesters clash with police in Tel Aviv
-
-*2026-12-27 08:44*
-
-Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.
-
-標籤：World
 
 
 ---

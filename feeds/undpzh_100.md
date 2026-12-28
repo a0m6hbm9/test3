@@ -2,7 +2,7 @@
 
 *2025-11-17*
 
-<div align="center"><img src="https://i0.wp.com/www.undp.org/sites/g/files/zskgke326/files/2025-11/dsc01129.2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.undp.org%2Fsites%2Fg%2Ffiles%2Fzskgke326%2Ffiles%2F2025-11%2Fdsc01129.2.jpg%3Fitok%3DkAT8Ncjn&q=75"></div>
 
 11月17日，北京 ——联合国副秘书长、联合国开发计划署代理署长徐浩良今日结束对华正式访问。此次访问重申了联合国开发计划署与中国长期以来的伙伴关系，并通过深化合作，加速推进可持续发展目标与全球气候议程的落实。
 

@@ -1,3 +1,13 @@
+### Man missing after boat capsizes in Murray River, New South Wales
+
+*2026-12-28 13:01*
+
+A man is missing and three others have been rescued after their boat capsized in the Murray River this evening.
+
+標籤：Missing Person
+
+
+---
 ### US launches 'precision strikes' on Cuba in 32-bomb operation
 
 *2026-12-28 12:03｜Luke Cooper*
@@ -233,13 +243,3 @@ It could be some time before the true number of customers affected by a series o
 While governments around the world are advising people to stock up on cash and food supplies, Australia's government was urging people not to panic in the lead-up to Christmas.
 
 標籤：Financial Markets、Consumer Protection、Consumer Confidence、Business and Industry Regulation、Small Businesses、Businesses、Company News、Federal Government、Cyber Security、Cyber Crime
-
-
----
-### Four flexible meals that will help clear out your fridge
-
-*2026-12-28 02:00｜Anna Chisholm*
-
-If you are desperate for fridge space, have leftovers to finish before travelling or looking for a meal you can scrape together without shopping, these options will help.
-
-標籤：Recipes
