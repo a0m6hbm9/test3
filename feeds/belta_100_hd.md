@@ -766,458 +766,6 @@ noindex /noindex /noindex
 
 
 ---
-### 白俄罗斯速滑杯在“明斯克竞技场”开赛
-
-*2026-12-27 16:46｜更新：2026-12-27 17:21*
-
-Sunday, 27 December 2026
-
-肉冻、橘子、奥利维耶沙拉：童年味道的新年餐桌要花多少钱
-
-花样滑冰选手安德烈耶娃和布利诺夫夺得白俄罗斯锦标赛冰舞冠军
-
-古列耶娃和涅斯捷罗夫夺得白俄罗斯现代五项冠军
-
-卢卡申科就功勋教练塔季扬娜·塔拉索娃逝世致哀
-
-过去一天警方收到约100条电话诈骗来电报告
-
-滑雪运动员菲利莫诺夫在克拉斯诺戈尔斯克俄罗斯杯分站赛短距离赛中获第三名
-
-百年人生路：戈梅利如何祝贺伟大卫国战争老兵瑙姆·卡普兰
-
-总统工作周报：圣彼得堡峰会、青年舞会与周六汇报
-
-布列斯特州介绍如何吸引青年参与文化遗产保护
-
-白俄罗斯推出新年休闲指南：农庄、疗养院与旅游综合体任选
-
-完美节日的秘诀：不在于沙拉数量和装饰无可挑剔
-
-普罗塔斯兄弟在“华盛顿”获胜比赛中各得一分
-
-花样滑冰运动员斯塔霍维奇夺得白俄罗斯锦标赛金牌
-
-白俄罗斯女子手球队员启程赴中国参加热身赛
-
-专家：赢得认知对抗，须从网络资源到动画制作全方位布局
-
-简单而有意义：戈罗多克手工艺人谈全家可以制作的新年装饰
-
-一家人来都有意思的地方：“我的白俄罗斯” 展为什么让人印象深刻
-
-白俄罗斯和塞尔维亚选举委员会讨论总统选举进程
-
-白俄罗斯代表开始对塞尔维亚总统选举进行国际观察x
-
-穆拉韦伊科讲述私营企业如何参与上德文斯克区和罗索内区发展
-
-赫列宁：武装力量突击战备检查是强有力的推动
-
-重点押在奶牛场和肉牛养殖：穆拉韦伊科谈维捷布斯克州农业的增长点
-
-库布拉科夫：内务部为节日期间采取了补充安全措施，包括边境地区
-
-节日期间的治安形势：卢卡申科听取库布拉科夫汇报
-
-工业、投资：穆拉韦伊科谈维捷布斯克州发展的战略方向
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798381293_50613_big.jpg&q=75"></div>
-
-白通社明斯克12月27日电 白通社记者报道，白俄罗斯速滑杯首日决出六套奖牌。
-
-在最短的500米距离中，女子方面安娜·多莫拉茨卡娅以39.11秒取得最好成绩，这位国家队短距离领军人物比索菲娅·塔图列维奇（40.04秒）快近一秒。多米尼卡·库哈尔奇克（41.28秒）获得铜牌。
-
-安娜·多莫拉茨卡娅说：“目前我们正在备战1月在荷兰举行的欧洲锦标赛和在美国举行的世界杯分站赛。由于签证不明确，我们暂时不知道谁去哪里。希望全队都能参加本赛季主要赛事。”
-
-同一项目男子方面，安德烈·伊利尤季克以36.49秒夺冠，仅领先尼基塔·马尔琴科0.05秒。基里尔·彼得罗夫（37.42秒）获得第三。长距离项目冠军分别为伊万·瑙莫夫（5000米）和安娜·科瓦廖娃（3000米）。
-
-男子团体短距离由明斯克三人组尼基塔·希卡洛夫、奥斯卡·格里戈里耶夫和费奥多尔·丹尼洛夫夺得，女子方面莫吉廖夫人索菲娅·米哈卢什金娜、卡罗琳娜·塔季耶夫斯卡娅和阿丽娜·斯韦特洛娃夺冠。全国杯将于12月29日结束。
-
-noindex /noindex /noindex
-
-卢卡申科祝贺边防老战士瑙姆・卡普兰百岁寿辰
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-萨巴伦卡战胜世界第一，打进仁川表演赛决赛
-
-叶尔菲莫夫：白俄罗斯2026年地缘政治分量上升
-
-白俄罗斯内务部开始执行与白俄罗斯妇女年相关的赦免法
-
-花样滑冰运动员普扎诺夫夺得白俄罗斯男子单人滑冠军
-
-斯塔涅夫斯基都主教呼吁向新生的基督敞开自己的心门，并给出三条日常建议
-
-都主教维尼阿明：愿造物主在圣诞之夜彰显的牺牲之爱在每个心中得到回应
-
-
----
-### 总统工作周报：圣彼得堡峰会、青年舞会与周六汇报
-
-*2026-12-27 15:27｜更新：2026-12-27 18:08*
-
-Sunday, 27 December 2026
-
-佩尔佐夫谈白俄罗斯从与西方信息对抗中得出哪些结论
-
-“我们想平静生活”：国防部长谈白俄罗斯在外交层面的立场
-
-赫列宁谈在不稳定的世界形势下白俄罗斯这一年是怎样的一年
-
-国防部解释白俄罗斯为何对“远弧”国家感兴趣
-
-肉冻、橘子、奥利维耶沙拉：童年味道的新年餐桌要花多少钱
-
-花样滑冰选手安德烈耶娃和布利诺夫夺得白俄罗斯锦标赛冰舞冠军
-
-古列耶娃和涅斯捷罗夫夺得白俄罗斯现代五项冠军
-
-卢卡申科就功勋教练塔季扬娜·塔拉索娃逝世致哀
-
-滑雪运动员菲利莫诺夫在克拉斯诺戈尔斯克俄罗斯杯分站赛短距离赛中获第三名
-
-总统工作周报：圣彼得堡峰会、青年舞会与周六汇报
-
-百年人生路：戈梅利如何祝贺伟大卫国战争老兵瑙姆·卡普兰
-
-布列斯特州介绍如何吸引青年参与文化遗产保护
-
-过去一天警方收到约100条电话诈骗来电报告
-
-白俄罗斯推出新年休闲指南：农庄、疗养院与旅游综合体任选
-
-完美节日的秘诀：不在于沙拉数量和装饰无可挑剔
-
-普罗塔斯兄弟在“华盛顿”获胜比赛中各得一分
-
-花样滑冰运动员斯塔霍维奇夺得白俄罗斯锦标赛金牌
-
-白俄罗斯女子手球队员启程赴中国参加热身赛
-
-专家：赢得认知对抗，须从网络资源到动画制作全方位布局
-
-简单而有意义：戈罗多克手工艺人谈全家可以制作的新年装饰
-
-一家人来都有意思的地方：“我的白俄罗斯” 展为什么让人印象深刻
-
-白俄罗斯和塞尔维亚选举委员会讨论总统选举进程
-
-白俄罗斯代表开始对塞尔维亚总统选举进行国际观察x
-
-穆拉韦伊科讲述私营企业如何参与上德文斯克区和罗索内区发展
-
-赫列宁：武装力量突击战备检查是强有力的推动
-
-重点押在奶牛场和肉牛养殖：穆拉韦伊科谈维捷布斯克州农业的增长点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798374587_50608_big.jpg&q=75"></div>
-
-白俄罗斯总统的工作日程向来紧凑。亚历山大·卢卡申科就国家发展最紧迫问题召开会议和工作会晤，定期赴各地视察，进行国外访问并亲自接待外国客人，与记者交流，签署命令和法律。即便没有公开活动，也绝不意味着国家元首不在工作。况且即便在休息时，无论是冰球训练还是劈柴，亚历山大·卢卡申科也时不时会找到理由作出新的指示。正如他喜欢说的，一切都要从实际出发。
-
-《总统周》项目面向那些希望与国家元首同步、及时了解白俄罗斯领导人最新表态和决定的人。
-
-本周初在圣彼得堡，亚历山大·卢卡申科参加了独联体国家元首非正式会晤以及最高欧亚经济理事会会议。
-
-在欧亚经济联盟峰会期间与记者交流时，总统就一系列问题表态，包括愿继续协助俄罗斯与乌克兰交换战俘；和平解决的条件以及为何必须尽快实现；在讨论俄罗斯与欧洲新安全公式时必须考虑白俄罗斯利益。
-
-亚历山大·卢卡申科确信，各方头脑中的战争实际上已经结束，因此必须朝这个方向前进：既然说了“A”，就应说“B”，一步步走向实现和平。
-
-总统祝贺12月25日庆祝基督诞辰的基督徒节日快乐。国家元首指出，这个节日让人思考每个人为让世界更善良、更完美作了什么贡献。
-
-12月26日星期六，国家元首听取了维捷布斯克州执行委员会主席、国防部长和内务部长的汇报。
-
-亚历山大·卢卡申科签署了与白俄罗斯妇女年相关的赦免法。赦免的基础是支持妇女和尊重母亲情感。
-
-为落实第七届全白俄罗斯人民大会第三次会议关于宪法法院和最高法院组成的人事决定，亚历山大·卢卡申科签署了相关命令。
-
-颁发了“精神复兴”奖、文化艺术工作者特别奖以及“白俄罗斯体育奥林匹斯”奖。
-
-批准了2027年立法草案编制计划，文件规定编制20项法案。
-
-签署了批准162人加入白俄罗斯国籍的命令。他们来自世界17个国家，许多人已组建家庭并成为多子女父母。
-
-内务部学院新任院长为警察上校罗曼·罗曼丘克。
-
-总统签署了设立“白俄罗斯警察110周年”纪念章的命令。
-
-亚历山大·卢卡申科祝贺武装力量总参谋部全体人员和老兵总参谋部成立25周年。
-
-亚历山大·卢卡申科祝贺能源行业工作者和老兵能源工作者日快乐。
-
-白俄罗斯国家元首祝贺阿塞拜疆同行伊利哈姆·阿利耶夫65岁寿辰。
-
-亚历山大·卢卡申科还祝贺退役海军少校瑙姆·卡普兰百岁寿辰，他毕生致力于保卫祖国的崇高事业，从边防哨所副所长成长为苏联克格勃边防部队舰艇政治副艇长。
-
-新年前核对时间：圣彼得堡独联体和欧亚经济联盟峰会亮点
-
-独联体和欧亚经济联盟国家领导人每年新年前在圣彼得堡或其郊区的会晤，已成为欧亚外交的重要工具。这一传统使国家元首们能够在非正式氛围中总结年度共同工作，讨论合作战略前景。这种信任形式有助于加强各国领导人之间的个人接触，帮助就复杂问题找到妥协，总体上为伙伴关系定下建设性基调。
-
-亚历山大·卢卡申科12月21日参加了独联体国家元首非正式会晤。活动正式部分在叶利钦总统图书馆大楼举行，之后国家元首们转入非正式部分。会晤形式不要求所有参与者作礼节性发言。开始时只有俄罗斯总统弗拉基米尔·普京作为峰会东道主发言。他就合作发展各方向表态，强调独联体国家选择保持紧密政治、经济和人文联系的历史选择完全正确。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F5534-5_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FST1_6672_result-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FST1_6953_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FST1_66401_result.jpg&q=75"></div>
-
-有趣的是，俄罗斯总统邀请库尔恰托夫研究所所长米哈伊尔·科瓦尔丘克参加与独联体国家领导人的会晤，他介绍了现代研发和加强科技领域协作的可能性。建议创建科学城联盟和科学促进协会，恢复苏联时期曾存在的所谓核学会，该学会汇集了所有从事核研究的科学界。库尔恰托夫研究所科学家愿提供实际帮助，包括按俄罗斯方法在独联体国家学校开设深化自然科学教学的专门班级。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F6305_result.jpg&q=75"></div>
-
-另一个合作前沿领域是太空，独联体国家历来是开拓者。建议宣布即将到来的2027年为独联体开放太空时代70周年年。
-
-圣彼得堡国际工作第二天即12月22日以欧亚一体化为主题。议程不简单，因为欧亚经济联盟既有许多成就，也有多年未解决的积弊，期限要么被推迟，要么具体工作的缺失被外交辞令掩盖。亚历山大·卢卡申科在峰会上非常公开坦诚地谈了这一切。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2F0642-2_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_1791_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_0329_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_0261_result.jpg&q=75"></div>
-
-亚美尼亚局势增加了不确定性，该国此前通过了启动加入欧盟进程的法律。显然，既留在欧亚经济联盟又成为欧盟成员，从技术、经济和政治角度都不可能。因此欧亚经济联盟伙伴推动埃里温最终确定走哪条路。通过了“四国”联合声明，表示期待亚美尼亚在2027年12月1日前通过公投解决这一问题。
-
-亚美尼亚人民面临的选择确实是地缘政治性的。最好冷静头脑，以国家利益和明确的经济前景视野为指导，而不是某种一时偏好或委屈。这是作出此类决定的基础。因此亚美尼亚总理尼科尔·帕希尼扬在欧亚经济联盟峰会上对白俄罗斯总统的指责尤为出人意料。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_4939_result-1.jpg&q=75"></div>
-
-众所周知，亚历山大·卢卡申科此前曾表示，亚美尼亚在西方其实并不特别需要任何人。亚美尼亚方面在帕希尼扬身上看到了对亚美尼亚及其人民“最大可能性范围”的“划定”。他将其与出现的欧洲一体化诉求联系起来：“亚美尼亚部分社会决定情绪化地反驳这些论点，另一部分决定用实际行动证明相反。”最终这一两难将由亚美尼亚人民解决。至于政治修辞，看来从一开始就不应基于“赌气给妈妈冻耳朵”的原则。毕竟事关国家命运。
-
-顺便说一句，亚历山大·卢卡申科对指责的回应非常外交化，甚至向亚美尼亚朋友和兄弟道歉，如果那里确实认为某些表述不当。白俄罗斯领导人强调：“同时他们应当明白，尤其是亚美尼亚当局应当明白，对我们白俄罗斯人来说，亚美尼亚人民不是外人。是的，我们需要一个强大且最重要的是可预测的亚美尼亚。尤其是在我们的联盟中。这个国家和亚美尼亚人民对我们并非无关紧要。我们与这个国家同处欧亚联盟。白俄罗斯只有这样的立场，没有别的。我们爱并尊重我们的亚美尼亚人民和亚美尼亚。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_1540-kopija-1_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_2508_result.jpg&q=75"></div>
-
-至于欧亚经济联盟发展的积极方面，白俄罗斯总统在发言中指出许多方向积极态势：前9个月综合GDP增长1.3%，与第三国商品贸易增长超过14%，相互贸易增长11.5%。通胀和失业率处于控制之下。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FST1_1674_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F4405_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FST1_1764_result-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FST1_1693_result.jpg&q=75"></div>
-
-欧亚经济联盟继续是国际经济关系的积极主体，对其兴趣在增长。具体而言，过去一年与蒙古的临时贸易协定和与阿联酋的经济伙伴关系协定生效。与印度尼西亚的自由贸易协定批准工作即将完成。在圣彼得堡启动了与巴基斯坦的谈判。津巴布韦、约旦、突尼斯即将跟进。与印度的进程活跃起来。
-
-欧亚经济联盟观察员制度在加强联盟国际威望方面发挥重要作用。本次峰会成果是，缅甸和尼加拉瓜加入这类国家行列。
-
-同时，如上所述，亚历山大·卢卡申科发言很大部分用于一体化议程中的积弊。不完全符合新年前气氛，但这是实话。如果成员国表现出更强的有效协商和解决内部问题的能力，外部伙伴对联盟的兴趣会更高。
-
-白俄罗斯领导人呼吁：“让我们重新审视联盟框架内的关系，达成彼此可接受的规则。我们需要这些规则，以免出现像亚美尼亚那样的拖沓。那些注视着我们并希望与我们同行的人也需要这些规则。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_3998-kopija_result.jpg&q=75"></div>
-
-他确信，早就到了就欧亚联盟问题进行原则性对话的时候。以下是白俄罗斯总统最关心的问题。
-
-第一是能源载体统一市场形成问题。亚历山大·卢卡申科指出，所有与此相关的事情仍然“被踩刹车”。
-
-例如，取代天然气共同市场的是2030年前只有四点的计划，关于“交流发展科技和人才潜力经验”、“在国际平台定位天然气”和“审议可能扩大天然气使用的问题”。国家元首提出反问：“如果我们采取这些‘突破性’步骤，统一天然气市场就会运转吗？我首先想把这个意见提给我们的委员会，它一直要求提高工资。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F4505_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_3895_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_3686_result-1.jpg&q=75"></div>
-
-总统补充说：“但这比石油和石油产品还好些。那里没有任何计划，只是提议将期限推迟一年。尽管去年我们请专家提出新的、非标准解决方案。”
-
-白俄罗斯领导人指出：“单方面海关价值监管、虚假过境、税收缴纳监管系统、标记、可追溯性、内部非关税限制、政府采购中的国家例外等等。要列举此类障碍的种类，很快手指都不够用了。而联盟宣称商品自由流动。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2F262963-17_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FST1_1783_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FST1_16831_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FST1_1776_result.jpg&q=75"></div>
-
-同时，欧亚经济委员会正式认定的壁垒只有两个，而今年向欧亚经济委员会投诉对方行为具有壁垒迹象的超过100次。因此需要统一系统性决定，并配有实施和监督机制。
-
-国家元首指出：“宣布了，规范基础形成了，定期收到报告，但效果说得客气点非常可疑。进口替代了什么，在哪里整合了国家能力，创造了什么创新产品？这些问题没有积极答案。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FST1_3491_result.jpg&q=75"></div>
-
-亚历山大·卢卡申科回顾说，在国家间层面认真提出了人工智能主题，并将数字议程列为优先方向之一。总统指出：“但在五国格式引入电子数字签名问题上，我们似乎仍然害怕推进。而实际上，这样做就切断了潜在竞争者参与招标的机会，迫使公司在它们想进入市场的国家建立法人。”
-
-最民主的舞会：白俄罗斯如何复兴舞会传统及其特点
-
-独立宫12月24日再次沉浸于舞会氛围，这一白俄罗斯主权历史中的新传统已近十年。青年新年舞会牢固地进入国家元首的新年前日程。
-
-曾几何时，此类活动完全是贵族的特权，参加是血统的特权。在现代白俄罗斯，新年舞会也并非人人可参加，但绝对每个人都可以通过在某领域努力、在学习、体育、创作中取得高度而成为参与者……精英性并未消失，只是游戏规则变了：现在地位和舞会邀请不是由社会出身决定，而是由自己的胜利决定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FGOR_1152-kopija_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FPIV_5685_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fhockey%2FGOR_8006_result.jpg&q=75"></div>
-
-今年舞会参与者中也没有偶然的人。这是300多名有天赋有才华的年轻人，包括大学生、学员、中学生、总统奖学金获得者、国际和共和国创作竞赛获胜者和获奖者、国际科学实践会议获奖者。荣誉嘉宾包括高级官员以及共和国和地方权力机关负责人。
-
-许多人承认白俄罗斯的舞会是最好的。亚历山大·卢卡申科指出：“不是因为这儿的领导都在、我也在这个舞会上。而是因为你们如此美丽。因为你们都像准备人生主要事件一样准备了它。因为你们来这里不仅跳舞，还拍照、拥抱、亲吻……等等等等。因此这确实是世界上最民主、最美丽的舞会。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_3078-kopija_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FGOR_1929_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fhockey%2FGOR_8016_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_2216_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2F2204-3_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FST3_0233_result.jpg&q=75"></div>
-
-国家元首在舞会开始时向大家致寄语。总统说：“我可以自豪地说：白俄罗斯是机会平等的国家。首先是学习机会。今天一切机会都向你们敞开。你们越热爱我们的国家，今后为你们出现的机会就越多。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FGOR_1381_1-kopija_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FMGUK0529_result-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FPIV_7879_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FPIV_5724_result.jpg&q=75"></div>
-
-亚历山大·卢卡申科就此指出，以前在他青年时代，考入高校并不容易。现在，对于那些非常想获得某种职业但在知识上略有不足的人，有机会通过高校定向培养入学。总统说：“我们都不同……遗憾的是，学校目前水平略有差异，农村可能得不到明斯克那样的知识。但如果你非常渴望获得某种职业，你一定能考入高校。这是一件伟大的事，使那些在学校有点‘淘气’的人有机会获得高等教育并在我们社会中占据应有位置。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FPIV_5498_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FPIV_7892_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2F4441_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FPIV_5577_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_5594_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FST3_2786_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FMGUK0272_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fhockey%2FPIV_7679_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2F2719_result.jpg&q=75"></div>
-
-亚历山大·卢卡申科建议一生中一切都要及时做：“这不仅是我个人的经验，也是你们父母的经验。在大学里荒废了，以后就再也找不回本应获得的知识。对我们的青年来说非常重要，他们必须明白：一切都要及时做。及时获取知识、找到体面工作、及时恋爱、及时生育、养育子女。因为走过这条路后，你就回不去了。”
-
-国家元首指出，所有舞会参与者的共同点是他们惊人的美丽。但重要的是他们今后如何对待它，能否不仅保持外在美，而且首先用自己一生的事业充实内在美。白俄罗斯领导人说：“这就是你们对保持现在在我和来宾面前的美所作的贡献。贡献可能是正面的，也可能是负面的。生活就是这样。虽然是节日，但必须说实话。因此我首先祝你们永远美丽。我祝愿你们为自己的美所作的贡献是当之无愧的、属于你们自己的贡献。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FPIV_1564_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FPIV_5626_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2F0501_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_1837_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FGOR_2276_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FMGUK1786_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FPIV_2996_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FMGUK0861_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2F4343_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FPIV_2940_result-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fhockey%2FPIV_1925_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FMGUK3909_result.jpg&q=75"></div>
-
-今年舞会构想的基础是“复活画作”主题。构思建立在展示五幅以舞会为统一主题的造型艺术作品上。不仅有古典画作，还有白俄罗斯当代艺术家的作品。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FGOR_0456-kopija_result-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FPIV_7102_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FPIV_7990_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FPIV_7007_result.jpg&q=75"></div>
-
-波洛涅兹、华尔兹、兰西耶、波尔卡、对舞、科蒂利昂……古典舞会“菜单”随后被现代舞自由部分取代。严格的隆重氛围变得更自由，男女青年有机会与国家元首温暖交流并合影。这无疑成为他们当晚又一个难忘的时刻。总统在舞会上也跳了几支舞。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2F1118_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_9196-kopija-1_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FPIV_2182_result.jpg&q=75"></div>
-
-周六汇报：强力部门部长和维捷布斯克州执行委员会主席向总统汇报了什么
-
-亚历山大·卢卡申科12月26日星期六听取了三个汇报。国防部长维克托·赫列宁和内务部长伊万·库布拉科夫向国家元首汇报了国防和执法领域状况，包括新年期间的工作。与维捷布斯克州执行委员会主席帕维尔·穆拉韦伊科的谈话讨论了地区社会经济发展规划主要指标执行进展。
-
-汇报重点之一是农业状况。今年呈现积极态势，维捷布斯克州收获创纪录粮食产量，超过120万吨。同时，考虑到雄厚饲料基础，奶牛肉牛养殖仍有发展潜力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT5541_result-1.jpg&q=75"></div>
-
-另一个主题是上德文斯克区和罗斯索内区发展。据该地区负责人说，目前正在制定相应战略，重点放在旅游和林业等领域。私人企业积极参与这些区的发展工作。
-
-安全问题也未忽视：汇报涉及领土防御和人民民兵。
-
-明年2月将向国家元首提交维捷布斯克州详细报告。亚历山大·卢卡申科将详细听取该地区2026年工作成果和本五年计划末发展前景汇报。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT5362_result-1-1.jpg&q=75"></div>
-
-国防部长汇报涉及我国周边军事形势、武装力量新年期间执行任务情况。
-
-国家元首获悉，军人各在其位按计划执行既定任务，包括防空战斗值班、与边防部门协作掩护南部国家边境地段。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_4796_result-1-1.jpg&q=75"></div>
-
-据维克托·赫列宁说，目前白俄罗斯边境附近没有军事活动，举行的活动数量符合季节特点。
-
-总统强调，局势应完全在控制之下，任何情况下都必须保持警惕。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_4814_result-1.jpg&q=75"></div>
-
-亚历山大·卢卡申科还获悉，12月1日武装力量开始新学年。军人训练综合措施充分考虑了根据国家元首决定今年在武装力量进行的突击战备检查经验。
-
-内务部长汇报了白俄罗斯行动局势以及周末和节日期间采取的额外措施。总统提出任务，完全保障全国人民的特别是大城市和偏远居民点的安全。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F000022_1798293521_817343_big.jpg&q=75"></div>
-
-目前行动局势可控平静。内务部人员转入加强执勤模式。共和国公共安全监测系统用于远程监控。组织了有各应急部门人员参加的作战态势指挥部。边境地区包括与乌克兰边境采取了额外安全措施。注意到抵达白俄罗斯的外国游客数量增加。
-
-总统获悉，内务部机关和分队准备好对行动局势任何变化作出反应，充分保障公共秩序和国家安全。
-
-节日期间的治安形势：卢卡申科听取库布拉科夫汇报
-
-卢卡申科听取国防部长关于周边军事形势的汇报
-
-北部发展、农工综合体与安全问题：卢卡申科听取维捷布斯克州负责人汇报
-
-卢卡申科祝贺边防老战士瑙姆・卡普兰百岁寿辰
-
-卢卡申科：圣诞节带来对美好未来的希望，让心灵向同情与仁慈敞开
-
-noindex /noindex /noindex
-
-库布拉科夫：内务部为节日期间采取了补充安全措施，包括边境地区
-
-工业、投资：穆拉韦伊科谈维捷布斯克州发展的战略方向
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-萨巴伦卡战胜世界第一，打进仁川表演赛决赛
-
-叶尔菲莫夫：白俄罗斯2026年地缘政治分量上升
-
-白俄罗斯内务部开始执行与白俄罗斯妇女年相关的赦免法
-
-花样滑冰运动员普扎诺夫夺得白俄罗斯男子单人滑冠军
-
-斯塔涅夫斯基都主教呼吁向新生的基督敞开自己的心门，并给出三条日常建议
-
-
----
 ### 百年人生路：戈梅利如何祝贺伟大卫国战争老兵瑙姆·卡普兰
 
 *2026-12-27 14:32｜更新：2026-12-27 23:45*
@@ -1441,6 +989,228 @@ noindex /noindex /noindex
 斯塔涅夫斯基都主教呼吁向新生的基督敞开自己的心门，并给出三条日常建议
 
 都主教维尼阿明：愿造物主在圣诞之夜彰显的牺牲之爱在每个心中得到回应
+
+
+---
+### 过去一天警方收到约100条电话诈骗来电报告
+
+*2026-12-27 13:30｜更新：2026-12-27 23:44*
+
+Sunday, 27 December 2026
+
+佩尔佐夫谈白俄罗斯从与西方信息对抗中得出哪些结论
+
+“我们想平静生活”：国防部长谈白俄罗斯在外交层面的立场
+
+赫列宁谈在不稳定的世界形势下白俄罗斯这一年是怎样的一年
+
+国防部解释白俄罗斯为何对“远弧”国家感兴趣
+
+肉冻、橘子、奥利维耶沙拉：童年味道的新年餐桌要花多少钱
+
+花样滑冰选手安德烈耶娃和布利诺夫夺得白俄罗斯锦标赛冰舞冠军
+
+古列耶娃和涅斯捷罗夫夺得白俄罗斯现代五项冠军
+
+卢卡申科就功勋教练塔季扬娜·塔拉索娃逝世致哀
+
+滑雪运动员菲利莫诺夫在克拉斯诺戈尔斯克俄罗斯杯分站赛短距离赛中获第三名
+
+百年人生路：戈梅利如何祝贺伟大卫国战争老兵瑙姆·卡普兰
+
+总统工作周报：圣彼得堡峰会、青年舞会与周六汇报
+
+布列斯特州介绍如何吸引青年参与文化遗产保护
+
+过去一天警方收到约100条电话诈骗来电报告
+
+白俄罗斯推出新年休闲指南：农庄、疗养院与旅游综合体任选
+
+完美节日的秘诀：不在于沙拉数量和装饰无可挑剔
+
+普罗塔斯兄弟在“华盛顿”获胜比赛中各得一分
+
+花样滑冰运动员斯塔霍维奇夺得白俄罗斯锦标赛金牌
+
+白俄罗斯女子手球队员启程赴中国参加热身赛
+
+专家：赢得认知对抗，须从网络资源到动画制作全方位布局
+
+简单而有意义：戈罗多克手工艺人谈全家可以制作的新年装饰
+
+一家人来都有意思的地方：“我的白俄罗斯” 展为什么让人印象深刻
+
+白俄罗斯和塞尔维亚选举委员会讨论总统选举进程
+
+白俄罗斯代表开始对塞尔维亚总统选举进行国际观察x
+
+穆拉韦伊科讲述私营企业如何参与上德文斯克区和罗索内区发展
+
+赫列宁：武装力量突击战备检查是强有力的推动
+
+重点押在奶牛场和肉牛养殖：穆拉韦伊科谈维捷布斯克州农业的增长点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798375190_50609_big.jpg&q=75"></div>
+
+白通社明斯克12月27日电 白通社从内务部获悉，过去一天警方收到约100条关于电话诈骗来电的报告。得益于内务机关工作人员的迅速行动和公民的警惕，绝大多数犯罪被阻止。
+
+过去一天登记了8起利用信息通信技术实施的犯罪。
+
+内务部诈骗交易处理组织处通报，已封锁犯罪分子使用的15个境外账户的支付可能性，并暂停11个账户的支出业务。此外，执法人员拘留了两名为骗子工作的取款人。
+
+按违法手段划分，网购商品和通过社交网络盗窃居首，其次是冒充官员的语音钓鱼、以金融交易所交易为幌子的诈骗和租房诈骗。
+
+识别和制止此类犯罪的工作仍在继续。警方提醒，网上快速赚钱或大幅降价购买商品的提议总是与损失资金的风险相关。接到可疑电话时，执法人员建议立即挂断并拨打102报告。
+
+noindex /noindex /noindex
+
+库布拉科夫：内务部为节日期间采取了补充安全措施，包括边境地区
+
+工业、投资：穆拉韦伊科谈维捷布斯克州发展的战略方向
+
+卢卡申科祝贺边防老战士瑙姆・卡普兰百岁寿辰
+
+卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
+
+萨巴伦卡战胜世界第一，打进仁川表演赛决赛
+
+叶尔菲莫夫：白俄罗斯2026年地缘政治分量上升
+
+白俄罗斯内务部开始执行与白俄罗斯妇女年相关的赦免法
+
+花样滑冰运动员普扎诺夫夺得白俄罗斯男子单人滑冠军
+
+斯塔涅夫斯基都主教呼吁向新生的基督敞开自己的心门，并给出三条日常建议
+
+
+---
+### 白俄罗斯推出新年休闲指南：农庄、疗养院与旅游综合体任选
+
+*2026-12-27 13:01｜更新：2026-12-27 20:03*
+
+Sunday, 27 December 2026
+
+佩尔佐夫谈白俄罗斯从与西方信息对抗中得出哪些结论
+
+“我们想平静生活”：国防部长谈白俄罗斯在外交层面的立场
+
+赫列宁谈在不稳定的世界形势下白俄罗斯这一年是怎样的一年
+
+国防部解释白俄罗斯为何对“远弧”国家感兴趣
+
+肉冻、橘子、奥利维耶沙拉：童年味道的新年餐桌要花多少钱
+
+花样滑冰选手安德烈耶娃和布利诺夫夺得白俄罗斯锦标赛冰舞冠军
+
+古列耶娃和涅斯捷罗夫夺得白俄罗斯现代五项冠军
+
+卢卡申科就功勋教练塔季扬娜·塔拉索娃逝世致哀
+
+过去一天警方收到约100条电话诈骗来电报告
+
+滑雪运动员菲利莫诺夫在克拉斯诺戈尔斯克俄罗斯杯分站赛短距离赛中获第三名
+
+百年人生路：戈梅利如何祝贺伟大卫国战争老兵瑙姆·卡普兰
+
+总统工作周报：圣彼得堡峰会、青年舞会与周六汇报
+
+布列斯特州介绍如何吸引青年参与文化遗产保护
+
+白俄罗斯推出新年休闲指南：农庄、疗养院与旅游综合体任选
+
+完美节日的秘诀：不在于沙拉数量和装饰无可挑剔
+
+普罗塔斯兄弟在“华盛顿”获胜比赛中各得一分
+
+花样滑冰运动员斯塔霍维奇夺得白俄罗斯锦标赛金牌
+
+白俄罗斯女子手球队员启程赴中国参加热身赛
+
+专家：赢得认知对抗，须从网络资源到动画制作全方位布局
+
+简单而有意义：戈罗多克手工艺人谈全家可以制作的新年装饰
+
+一家人来都有意思的地方：“我的白俄罗斯” 展为什么让人印象深刻
+
+白俄罗斯和塞尔维亚选举委员会讨论总统选举进程
+
+白俄罗斯代表开始对塞尔维亚总统选举进行国际观察x
+
+穆拉韦伊科讲述私营企业如何参与上德文斯克区和罗索内区发展
+
+赫列宁：武装力量突击战备检查是强有力的推动
+
+重点押在奶牛场和肉牛养殖：穆拉韦伊科谈维捷布斯克州农业的增长点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798381653_50605_big.png&q=75"></div>
+
+新年和圣诞节日期间，白俄罗斯郊外休闲需求达到高峰。逃离城市喧嚣、调养身体、蒸桑拿或沉浸于民间游园氛围，全国各地旅游基础设施提供适合各种口味和预算的选择。白通社记者了解了各地疗养院、农业庄园和旅游综合体如何吸引客人以及价格多少。
+
+白俄罗斯有95家疗养院，2.7万个床位。疗养机构早已摆脱单纯治疗模式。在12月底至1月初，它们提供完整旅游产品，将康复疗程与文化娱乐节目结合。许多机构侧重“全家全包”形式。大厅装饰华丽，设有新年装饰拍照区。
+
+例如，纳罗奇度假村的疗养院不仅有游泳池和水疗区，还有儿童活动、现场音乐晚会、演员表演秀、游览，1月1日还有传统户外游园活动，配新鲜空气下的鱼汤。价格取决于疗养院等级。例如在“纳罗奇”，节日期间按疗养券每人每天需付145至315卢布，新年宴会300卢布。在高端的“普里奥焦尔内”和“索斯内”，价格明显更高，标准间每个床位309卢布起，木屋住宿近900卢布。
+
+首都周边综合体也很受欢迎。例如“青年”提供12种新年住宿方案，从健康疗养券到综合诊断。住宿一天最低446卢布，豪华休闲需付1000卢布以上。更经济的“克里尼察”销售住宿价格从190卢布（标准间床位）到530卢布（公寓和豪华间）的疗养券。参加新年节目需430卢布。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR9515_result.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR9040_result.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR6824_result.jpg&q=75"></div>
+
+布列斯特州和格罗德诺州侧重保护区森林的宁静和矿泉。在“鲁扎内”疗养院，节日节目830卢布，包括主厨晚宴、任务游戏、儿童表演、互动秀、动画、烟花；按疗养券住宿一天254至400卢布以上。在“阳光”疗养院休闲200至370卢布，参加新年宴会400卢布；在“湖滨”分别为208至468卢布和450卢布。
+
+北部地区为客人提供明星演出节目和湖岸冬季娱乐。例如在“普利萨”，庆祝新年夜850卢布。东南部侧重经济型休闲，有音乐会、大师班和游览。
+
+据共和国居民康复和疗养治疗中心指出，疗养院年平均入住率超过80%。双人间平均每天152卢布。在白俄罗斯治疗和康复可使用“国产商品”计划贷款。
+
+对于喜欢独处或与自己的圈子休闲的人，主要选择仍是农业生态庄园。冬季庄园主成为真正的节日导演，侧重白俄罗斯特色。客人受到家常菜招待，举行戏剧化仪式。还有一日游形式的主题节目。
+
+许多庄园提供“重启”形式：柴火烧桑拿、露天草药桶浴，白天有稻草编织、烤面包或姜饼彩绘大师班。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F870nu.jpg&q=75"></div>
+
+平均一次住宿休闲价格1700至3500卢布。最常见是租两晚，从12月31日至1月2日。明斯克附近的大房子、木屋或含宴会和演出节目的套餐价格可达5000卢布以上。“裸墙”（只有房子和场地）比含新年餐桌、主持人、DJ和动画的旅游产品便宜。距首都15至40公里或热门湖泊（布拉斯拉夫湖、纳罗奇湖）附近的方案通常比偏远地区贵。
+
+国家公园、休闲基地和旅游综合体面向活跃游客。在“布拉斯拉夫湖”国家公园的“德里维亚特”、“列奥什基”和“佐洛沃”休闲基地准备了特别圣诞和新年旅游产品，含宴会、钓鱼。价格从圣诞两日游508卢布起，新年庆祝两位成人1590卢布起。
+
+白俄罗斯严寒老人官邸和别列津纳生物圈保护区的线路同样受欢迎。在“别洛韦日原始森林”国家公园按旅游套餐（12月31日至1月3日）庆祝2027年新年，每位客人约1200卢布起。在严寒老人庄园，儿童和成人可沉浸于新年神秘剧“寻找野牛星球”。客人将享受美食、童话森林漫步、与保护区角色见面、各种任务游戏和表演。价格40卢布起。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F000023_1797342579_815664_big.jpg&q=75"></div>
+
+在“普里皮亚季”国家公园提供含住宿和宴会的多日游，以及前往波列西耶“久久”的一日游。该地区主要冬季节日魔法师的庄园在利亚斯科维奇农业城镇的新年“野生动物园”开门。新年节目价格30卢布起。至于旅游产品，价格单独计算，包括新年宴会和演出节目、参观“野生动物园”、地区游览、大师班、仪式节日、沿“松树王”生态步道漫步。
+
+在别列津纳生物圈保护区迎新年也可选择一日节目（门票45至55卢布）或多日住宿。新年旅游中仅餐饮、宴会部分、游览不含住宿，成人699卢布起。
+
+在“西利奇”滑雪中心，2027年新年套餐双人住宿730卢布起，木屋住宿则贵得多。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F000022_1770995912_764402_bmain2.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FANSK1354_result.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FANSK0428_result.jpg&q=75"></div>
+
+旅游热门博物馆综合体和动物园也准备了新年节目。那里可以完成任务游戏、在手工艺者集市买纪念品、参加品鉴和互动表演。例如，在巴拉诺维奇附近的“动物公园”沉浸童话需45卢布。
+
+noindex /noindex /noindex
+
+库布拉科夫：内务部为节日期间采取了补充安全措施，包括边境地区
+
+工业、投资：穆拉韦伊科谈维捷布斯克州发展的战略方向
+
+卢卡申科祝贺边防老战士瑙姆・卡普兰百岁寿辰
+
+卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
+
+萨巴伦卡战胜世界第一，打进仁川表演赛决赛
+
+叶尔菲莫夫：白俄罗斯2026年地缘政治分量上升
+
+白俄罗斯内务部开始执行与白俄罗斯妇女年相关的赦免法
+
+花样滑冰运动员普扎诺夫夺得白俄罗斯男子单人滑冠军
+
+斯塔涅夫斯基都主教呼吁向新生的基督敞开自己的心门，并给出三条日常建议
 
 
 ---

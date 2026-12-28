@@ -12,7 +12,7 @@ Next to a former leper colony on an island that was once home to a punitive gove
 
 *2026-12-27 23:35｜Tyrone Dalton*
 
-Parks Victoria is asking all visitors and campers to leave park areas in the Wimmera and Mallee, including the Grampians (Gariwerd) National Park, ahead of catastrophic fire danger forecast on Tuesday.
+Parks Victoria is asking campers in parks in the state's north and west to leave today because it will close all parks in the Wimmera and Mallee fire weather districts tomorrow.
 
 標籤：Fires、Emergency Services、Disaster and Emergency Response
 
@@ -48,11 +48,11 @@ Tony Popovic will leave his role as Socceroos coach as he looks to "pursue a new
 
 
 ---
-### Live: Australia strikes with second ball on day three after horror NZ mix-up
+### Live: Murphy strikes as Black Caps battle for fluency on day three
 
 *2026-12-27 22:44｜Chris De Silva and Henry Hanson*
 
-Australia is gifted a wicket in the opening over of day three as Rachin Ravindra and nightwatchman Michael Rae have a mix-up while running. Follow live.
+Todd Murphy dismisses Rachin Ravindra after nightwatchman Michael Rae is run-out in the opening over of day three at the MCG. Follow live.
 
 標籤：Cricket、Sport
 

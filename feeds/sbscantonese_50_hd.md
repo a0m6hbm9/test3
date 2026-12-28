@@ -1,3 +1,19 @@
+### SBS廣東話新聞（2026 年 12 月 28 日）
+
+*2026-12-28 11:32*
+
+2026 年 12 月 28 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【單月升溫2.05度】全球氣溫偏差創新高 2027可能更熱？
+
+*2026-12-28 11:01*
+
+全球單月氣溫升幅在哥白尼氣候紀錄中首次突破攝氏 2 度，全球暖化遇上厄爾尼諾現象， 2027 年可能更熱？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【潮玩科技】回看2026年：科技改變世界 也改變了我們？
 
 *2026-12-28 09:45*
@@ -379,19 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-21 09:45*
 
 近期全球多間大型企業接連遭受黑客攻擊，引起社會對網絡安全的關注。為何企業即使投放大量資源加強網絡保安，仍然難以抵禦黑客入侵？今集《潮玩科技》，為大家拆解現今的網絡攻擊趨勢，以及背後的科技與安全挑戰。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 12 月 21 日)
-
-*2026-12-21 09:35*
-
-2026 年 12 月 21 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 南澳明年迎世界電單車錦標賽 周邊工程影響商戶聖誕生意
-
-*2026-12-21 08:30*
-
-南澳市中心東面近日因籌備明年舉行的 MotoGP 世界電單車錦標賽，展開大型工程，並實施大規模封路措施。 #sbsaudiopodcast #sbscantonese #cantonese

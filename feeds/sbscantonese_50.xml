@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-28T09:45:00+11:00</updated>
+  <updated>2026-12-28T11:32:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,26 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-new-bulletin-20261228/ik1lt4je2</id>
+    <title>SBS廣東話新聞（2026 年 12 月 28 日）</title>
+    <updated>2026-12-28T11:32:00+11:00</updated>
+    <content type="html"><![CDATA[<p>2026 年 12 月 28 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-new-bulletin-20261228/ik1lt4je2"/>
+    <summary><![CDATA[2026 年 12 月 28 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-28T11:32:00+11:00</published>
+  </entry>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/numbers-that-matter-global-temperature-anomaly-hits-2-degrees-2027-could-be-hotter/oepwlfxn1</id>
+    <title>【單月升溫2.05度】全球氣溫偏差創新高 2027可能更熱？</title>
+    <updated>2026-12-28T11:01:00+11:00</updated>
+    <content type="html"><![CDATA[<p>全球單月氣溫升幅在哥白尼氣候紀錄中首次突破攝氏 2 度，全球暖化遇上厄爾尼諾現象， 2027 年可能更熱？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/numbers-that-matter-global-temperature-anomaly-hits-2-degrees-2027-could-be-hotter/oepwlfxn1"/>
+    <summary><![CDATA[全球單月氣溫升幅在哥白尼氣候紀錄中首次突破攝氏 2 度，全球暖化遇上厄爾尼諾現象， 2027 年可能更熱？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-28T11:01:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261228-tech-world-willie-review-2026/xt51cp4yo</id>
     <title>【潮玩科技】回看2026年：科技改變世界 也改變了我們？</title>
@@ -489,25 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261221-tech-world-willie-hacker/rnfanlzqt"/>
     <summary><![CDATA[近期全球多間大型企業接連遭受黑客攻擊，引起社會對網絡安全的關注。為何企業即使投放大量資源加強網絡保安，仍然難以抵禦黑客入侵？今集《潮玩科技》，為大家拆解現今的網絡攻擊趨勢，以及背後的科技與安全挑戰。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-21T09:45:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-21122026/p20577fif</id>
-    <title>SBS九點半新聞 (2026 年 12 月 21 日)</title>
-    <updated>2026-12-21T09:35:00+11:00</updated>
-    <content type="html"><![CDATA[<p>2026 年 12 月 21 日 SBS 廣東話節目九點半新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-21122026/p20577fif"/>
-    <summary><![CDATA[2026 年 12 月 21 日 SBS 廣東話節目九點半新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-21T09:35:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/construction-work-in-adelaide-for-the-motogp-world-championship-is-impacting-businesses-during-the-festive-season/ci6ckuip0</id>
-    <title>南澳明年迎世界電單車錦標賽 周邊工程影響商戶聖誕生意</title>
-    <updated>2026-12-21T08:30:00+11:00</updated>
-    <content type="html"><![CDATA[<p>南澳市中心東面近日因籌備明年舉行的 MotoGP 世界電單車錦標賽，展開大型工程，並實施大規模封路措施。<br /><br /><a href="https://www.youtube.com/hashtag/sbsaudiopodcast">#sbsaudiopodcast</a> <a href="https://www.youtube.com/hashtag/sbscantonese">#sbscantonese</a> <a href="https://www.youtube.com/hashtag/cantonese">#cantonese</a>
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/construction-work-in-adelaide-for-the-motogp-world-championship-is-impacting-businesses-during-the-festive-season/ci6ckuip0"/>
-    <summary><![CDATA[南澳市中心東面近日因籌備明年舉行的 MotoGP 世界電單車錦標賽，展開大型工程，並實施大規模封路措施。<br /><br /><a href="https://www.youtube.com/hashtag/sbsaudiopodcast">#sbsaudiopodcast</a> <a href="https://www.youtube.com/hashtag/sbscantonese">#sbscantonese</a> <a href="https://www.youtube.com/hashtag/cantonese">#cantonese</a>]]></summary>
-    <published>2026-12-21T08:30:00+11:00</published>
   </entry>
 </feed>

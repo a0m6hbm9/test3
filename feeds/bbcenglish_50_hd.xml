@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-27T23:45:03+00:00</updated>
+  <updated>2026-12-27T23:56:04+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -321,13 +321,13 @@
     <published>2026-12-27T22:11:59+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo</id>
-    <title>'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?</title>
-    <updated>2026-12-27T21:32:06+00:00</updated>
-    <content type="html"><![CDATA[<p>Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?
+    <id>https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko</id>
+    <title>Who has made Troy's Premier League team of the week?</title>
+    <updated>2026-12-27T23:56:04+00:00</updated>
+    <content type="html"><![CDATA[<p>After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo"/>
-    <summary>Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?</summary>
-    <published>2026-12-27T21:32:06+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko"/>
+    <summary>After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?</summary>
+    <published>2026-12-27T23:56:04+00:00</published>
   </entry>
 </feed>

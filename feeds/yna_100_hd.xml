@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cn.yna.co.kr/news</id>
   <title>韓聯社中文網 Yonhap News（韓國國家通訊社）</title>
-  <updated>2026-12-28T08:47:40+09:00</updated>
+  <updated>2026-12-28T09:01:29+09:00</updated>
   <author>
     <name>韓聯社中文網 Yonhap News（韓國國家通訊社）</name>
   </author>
@@ -11,9 +11,76 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcn.yna.co.kr.ico</icon>
   <subtitle>韓聯社中文網 Yonhap News（韓國國家通訊社） 自動轉載 ─ 授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有</subtitle>
   <entry>
+    <id>https://cn.yna.co.kr/view/ACK20261228000500881</id>
+    <title>股市开盘：KOSPI▼73.23</title>
+    <updated>2026-12-28T09:01:29+09:00</updated>
+    <author>
+      <name>中文新闻组</name>
+    </author>
+    <content type="html"><![CDATA[<p>KOSPI开盘报5173.20点，较前一交易日下跌73.23点。
+</p>]]></content>
+    <link href="https://cn.yna.co.kr/view/ACK20261228000500881"/>
+    <summary>KOSPI开盘报5173.20点，较前一交易日下跌73.23点。</summary>
+    <published>2026-12-28T09:01:29+09:00</published>
+  </entry>
+  <entry>
+    <id>https://cn.yna.co.kr/view/ACK20261228000400881</id>
+    <title>股市开盘：KOSDAQ▼6.82</title>
+    <updated>2026-12-28T09:01:17+09:00</updated>
+    <author>
+      <name>中文新闻组</name>
+    </author>
+    <content type="html"><![CDATA[<p>KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
+</p>]]></content>
+    <link href="https://cn.yna.co.kr/view/ACK20261228000400881"/>
+    <summary>KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。</summary>
+    <published>2026-12-28T09:01:17+09:00</published>
+  </entry>
+  <entry>
+    <id>https://cn.yna.co.kr/view/ACK20261228000100881</id>
+    <title>2026年12月28日韩国主要报纸头条新闻</title>
+    <updated>2026-12-28T08:51:33+09:00</updated>
+    <author>
+      <name>刘羽安</name>
+    </author>
+    <content type="html"><![CDATA[<p>《朝鲜日报》执政党坚持弹劾最高院院长被批“时代错位”《中央日报》创新城建成十年：企业仍难入驻 大片用地闲置《东亚日报》从受助到助人 接力行善不断传递爱心《韩民族日报》最高院长弹劾议...
+</p>
+<p>《朝鲜日报》执政党坚持弹劾最高院院长被批“时代错位”
+</p>
+<p>《中央日报》创新城建成十年：企业仍难入驻 大片用地闲置
+</p>
+<p>《东亚日报》从受助到助人 接力行善不断传递爱心
+</p>
+<p>《韩民族日报》最高院长弹劾议题青年座谈：应摒弃阵营对抗践行民主
+</p>
+<p>《京乡新闻》在野党欲借青年谴责弹劾最高院长之势叫板执政党
+</p>
+<p>《每日经济》日本股市走高秘诀：价值提升与税惠政策
+</p>
+<p>2026年12月24日韩国主要报纸头条新闻
+</p>
+<p>2026年12月23日韩国主要报纸头条新闻
+</p>
+<p>2026年12月22日韩国主要报纸头条新闻
+</p>
+<p>2026年12月21日韩国主要报纸头条新闻
+</p>
+<p>2026年12月18日韩国主要报纸头条新闻
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F27%2FMYH20261227011200038_P1.jpg&q=75"/>
+</p>
+<p>韩国青少年集会游行谴责国会弹劾最高院院长
+</p>
+<p>2026年12月28日韩国主要报纸头条新闻
+</p>]]></content>
+    <link href="https://cn.yna.co.kr/view/ACK20261228000100881"/>
+    <summary>《朝鲜日报》执政党坚持弹劾最高院院长被批“时代错位”《中央日报》创新城建成十年：企业仍难入驻 大片用地闲置《东亚日报》从受助到助人 接力行善不断传递爱心《韩民族日报》最高院长弹劾议...</summary>
+    <published>2026-12-28T08:51:33+09:00</published>
+  </entry>
+  <entry>
     <id>https://cn.yna.co.kr/view/ACK20261228000200881</id>
     <title>金正恩连续两年出席朝鲜宪法节纪念活动</title>
-    <updated>2026-12-28T08:47:40+09:00</updated>
+    <updated>2026-12-27T23:47:40+00:00</updated>
     <author>
       <name>尹洪京</name>
     </author>
@@ -496,9 +563,9 @@
     <published>2026-12-25T14:57:56+09:00</published>
   </entry>
   <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261225001100881</id>
+    <id>https://cn.yna.co.kr/view/ACK20261225001100881?section=politics/index</id>
     <title>韩日外长通电话 商定推动下月穿梭外交顺利开展</title>
-    <updated>2026-12-27T02:21:20.547317+00:00</updated>
+    <updated>2026-12-27T10:37:10+09:00</updated>
     <author>
       <name>李政芸</name>
     </author>
@@ -512,14 +579,14 @@
 </p>
 <p>外交部表示，任雄淳正争取于明年1月初借互致新年问候之机，同中共中央政治局委员、中国外交部长王毅举行就任以来的首次通话。任雄淳已于本月18日收到王毅发来的祝其就任的贺电，目前双方正协调通话时间。（完）
 </p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261225001100881"/>
+    <link href="https://cn.yna.co.kr/view/ACK20261225001100881?section=politics/index"/>
     <summary>韩联社首尔12月25日电 韩国外交部25日表示，外长任雄淳当天同日本外务大臣茂木敏充举行就任以来的首次通话，就韩日关系及地区和国际局势交换意见。继前一天与美国国务卿鲁比奥通话后，任...</summary>
     <published>2026-12-25T14:34:54+09:00</published>
   </entry>
   <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261225001000881</id>
+    <id>https://cn.yna.co.kr/view/ACK20261225001000881?section=politics/index</id>
     <title>美国国务院：韩美外长通话讨论同盟现代化等</title>
-    <updated>2026-12-27T07:37:18.981922+00:00</updated>
+    <updated>2026-12-25T13:33:13+09:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -535,31 +602,14 @@
 </p>
 <p>当地时间12月24日，美国国务院发布新闻稿称，韩美外长日前通电话。 美国国务院资料截图（图片严禁转载复制）
 </p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261225001000881"/>
+    <link href="https://cn.yna.co.kr/view/ACK20261225001000881?section=politics/index"/>
     <summary>韩联社华盛顿12月24日电 据美国国务院24日消息，美国国务卿马尔科·鲁比奥和韩国外交部长官任雄淳日前通电话，就韩美同盟现代化、朝鲜无核化、韩美日合作深化进行讨论。国务院当天就两国...</summary>
     <published>2026-12-25T13:33:13+09:00</published>
   </entry>
   <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261225000900881</id>
-    <title>TWICE小分队MISAMO明年将在日本举办8场巡演</title>
-    <updated>2026-12-25T02:53:16+00:00</updated>
-    <author>
-      <name>李政芸</name>
-    </author>
-    <content type="html"><![CDATA[<p>韩联社首尔12月25日电 经纪公司JYP娱乐25日表示，由旗下女团TWICE成员MINA（名井南）、SANA（凑崎纱夏）和MOMO（平井桃）组成的小分队MISAMO将于明年在日本4座城市举办8场巡回演唱会。
-</p>
-<p>MISAMO将于明年5月25日和26日在福冈开启巡演，随后于同月29日和30日在爱知、6月19日和20日在大阪京瓷巨蛋各连唱两场，并于6月30日和7月1日在东京巨蛋收官。
-</p>
-<p>MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年11月至2025年1月，组合举行首次巨蛋巡演“HAUTE COUTURE”，6场演出共动员观众25万人次。（完）
-</p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261225000900881"/>
-    <summary>韩联社首尔12月25日电 经纪公司JYP娱乐25日表示，由旗下女团TWICE成员MINA（名井南）、SANA（凑崎纱夏）和MOMO（平井桃）组成的小分队MISAMO将于明年在日本4...</summary>
-    <published>2026-12-25T11:53:16+09:00</published>
-  </entry>
-  <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224003600881?section=politics/index</id>
     <title>李在明召开对美事宜会议 或商讨李特会后续措施</title>
-    <updated>2026-12-27T19:35:06.657946+00:00</updated>
+    <updated>2026-12-28T00:47:52.198206+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -574,6 +624,10 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122411010001300_P4.jpg&q=75"/>
 </p>
 <p>资料图片：12月24日，在青瓦台，李在明举行首席秘书和辅佐官会议。 韩联社
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122707730088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>天然雪场</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261224003600881?section=politics/index"/>
     <summary>韩联社首尔12月24日电 韩国总统李在明24日在总统府青瓦台主持召开对美事宜检查会议。据推测，李在明很可能同有关部门就韩美元首会谈结果和后续措施等进行讨论。国家安保室室长魏圣洛、青...</summary>
@@ -678,7 +732,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223000800881?section=politics/index</id>
     <title>韩美或在战权移交完成后更新作战计划</title>
-    <updated>2026-12-27T00:48:36.853488+00:00</updated>
+    <updated>2026-12-28T00:47:52.198206+00:00</updated>
     <content type="html"><![CDATA[<p>韩联社首尔12月23日电 韩美将在战时作战指挥权（战权）移交完成之后更新联合作战计划。
 </p>
 <p>韩国国防部长官姜信哲23日向韩联社记者表示，韩美一致认为，战权移交完成后，作战计划也应该随之更新。他说，作战计划本身需要不断更新，因此要由韩美双方协商作出决定，并非只由美方提出要求而予以修改。被问及明年初举行的第58次韩美安保会议（SCM）是否会讨论相关问题时，姜信哲回答，该会议不是讨论作战计划的场合。
@@ -690,6 +744,10 @@
 <p>这是姜信哲就任以来第一次公开提及战权移交后更新作战计划的必要性。“联合作战计划”是假设韩半岛生战情况制定的绝密军事行动计划。通常先由两国防长批准“战略规划指导”（SPG），在此基础上由两国总参谋长敲定“战略规划指令”（SPD），之后双方对作战计划进行调整。
 </p>
 <p>据预测，韩美将在战权移交完成之后研讨调整联合指挥结构，届时一并开展作战计划更新工作。据悉，韩美已就需制定符合未来战争作战体系的作战计划形成共识。（完）
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216990001300_P4.jpg&q=75"/>
+</p>
+<p align="center"><em>资料图片：韩国防长姜信哲 韩联社</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261223000800881?section=politics/index"/>
     <summary>韩联社首尔12月23日电 韩美将在战时作战指挥权（战权）移交完成之后更新联合作战计划。韩国国防部长官姜信哲23日向韩联社记者表示，韩美一致认为，战权移交完成后，作战计划也应该随之更...</summary>
@@ -721,7 +779,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261222003300881?section=politics/index</id>
     <title>韩总统府：韩美元首会谈推动双边关系获进展</title>
-    <updated>2026-12-27T00:48:36.853488+00:00</updated>
+    <updated>2026-12-28T00:47:52.198206+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -732,6 +790,10 @@
 <p>青瓦台一名高官当天也向媒体记者们表示，从大局来看，双方通过此次会谈取得了新进展，希望媒体能从全局出发看待韩美关系取得的新进展。该官员说，应将特朗普总统提及美对韩贸易逆差问题，以及撤军可能性一事视为一个“小插曲”。
 </p>
 <p>就特朗普涉及撤军可能性的发言，该官员称，特朗普总统的意思并不是真正要撤离驻韩美军，而是出于商业逻辑作出相关发言，即在对韩出现巨额逆差的情况下不必进一步为韩方花费。这也是特朗普的固有话风。（完）
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2025%2F12%2F24%2F48%2FPCM20251224000048990_P4.jpg&q=75"/>
+</p>
+<p align="center"><em>资料图片：青瓦台 韩联社</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261222003300881?section=politics/index"/>
     <summary>韩联社首尔12月22日电 韩国总统府青瓦台22日表示，美国总统特朗普在日前举行的韩美领导人会谈上提及从韩半岛撤离驻韩美军可能性只不过是一个“小插曲”，从大局来看，此次会谈推动双边关...</summary>
@@ -878,7 +940,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261221001600881?section=politics/index</id>
     <title>韩国防部：韩美国防部门从未讨论驻韩美军撤离或裁员</title>
-    <updated>2026-12-27T01:12:29.680116+00:00</updated>
+    <updated>2026-12-28T00:47:52.198206+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -893,6 +955,10 @@
 <p>韩国总统李在明和美国总统特朗普于18日（以下均为当地时间）在美国佛罗里达州棕榈滩的海湖庄园举行会谈。特朗普在会上以韩国对美贸易实现顺差为由，公开提及驻韩美军撤离的可能性。分析认为，国防部上述表态被解读为两国国防部门未研究过相关事宜。
 </p>
 <p>被问及韩美能否在定于明年初的第58次韩美安保会议（SCM）上发表韩国从美国收回战时作战指挥权的具体年份时，郑缤娜表示，韩美正在就此进行紧密的协调沟通，将在韩美安保会议之前持续展开协商，争取取得积极成果。据悉，韩美防长于15日在美国举行会谈，对2027年初在美举行的第58次韩美安保会议推动包括公布战时作战指挥权移交目标年份在内的韩美同盟现代化议题取得进展表示期待。（完）
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F10%2FPYH2026081006000001300_P4.jpg&q=75"/>
+</p>
+<p align="center"><em>资料图片：郑缤娜 韩联社</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261221001600881?section=politics/index"/>
     <summary>韩联社首尔12月21日电 韩国国防部发言人郑缤娜（音）21日在例行记者会上表示，韩美国防部门从未讨论过驻韩美军撤离或裁员等事宜。郑缤娜表示，不管是上周举行的韩美防长会谈，还是其间举...</summary>
@@ -984,7 +1050,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223003700881?section=economy/index</id>
     <title>惠誉维持韩国主权信用评级AA-不变</title>
-    <updated>2026-12-27T00:48:36.853488+00:00</updated>
+    <updated>2026-12-28T00:47:52.198206+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -993,6 +1059,10 @@
 <p>惠誉预测，韩国国内生产总值（GDP）增速今明两年将分别为3.8%和3.7%。受半导体需求放缓影响，2028年将降至2.5%。惠誉还认为，韩国银行（央行）明年上半年将分两次上调基准利率至3.75%，并到2028年冻结基准利率。
 </p>
 <p>惠誉积极评价人工智能（AI）主导韩国经济保持稳健增长，出口表现良好，以及坚实的对外健全性。（完）
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2021%2F07%2F27%2F22%2FPCM20210727000022990_P4.jpg&q=75"/>
+</p>
+<p align="center"><em>资料图片 韩联社</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261223003700881?section=economy/index"/>
     <summary>韩联社首尔12月23日电 国际信用评级机构惠誉23日宣布，维持韩国主权信用评级为“AA-”不变，评级展望也维持“稳定”（Stable）。惠誉预测，韩国国内生产总值（GDP）增速今明...</summary>
@@ -1001,7 +1071,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224003700881?section=economy/index</id>
     <title>LG Display前员工向中企泄露核心技术二审获刑8年</title>
-    <updated>2026-12-24T11:36:42+00:00</updated>
+    <updated>2026-12-28T00:47:52.198206+00:00</updated>
     <author>
       <name>李政芸</name>
     </author>
@@ -1012,6 +1082,10 @@
 <p>法院指出，被告人向韩国最大竞争对手中国泄露核心技术，实质上属于间谍行为。企业机密外泄造成的损失可能殃及国家经济根基，若从轻处罚，此类犯罪恐将屡禁不止。
 </p>
 <p>据调查，2020年10月，尹某和韩某趁中秋假期其他员工休假之际，用手机偷拍并外泄LG Display广州工厂设计图纸等涉及国家核心技术的资料。两人于次年跳槽至中国企业。此后，尹某还通过韩某和朴某获取了LG Display的面板良率数据。（完）
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121612140001300_P4.jpg&q=75"/>
+</p>
+<p align="center"><em>韩国法院 韩联社</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261224003700881?section=economy/index"/>
     <summary>韩联社首尔12月24日电 韩国首尔高等法院24日就本土面板巨头LG Display（乐金显示）前员工向中国竞争对手泄露大尺寸有机发光二极管（OLED）面板量产技术一案作出二审判决，...</summary>
@@ -1059,7 +1133,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224000600881?section=economy/index</id>
     <title>SK海力士将向AI及半导体基金出资100亿美元</title>
-    <updated>2026-12-27T01:12:29.680116+00:00</updated>
+    <updated>2026-12-28T00:47:52.198206+00:00</updated>
     <author>
       <name>尹洪京</name>
     </author>
@@ -1070,6 +1144,10 @@
 <p>据悉，SK海力士还将按计划推进设备投资，以扩大中长期生产能力，同时维持既有股东回报政策，即将自由现金流（FCF）的五成以上用于回报股东。
 </p>
 <p>SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中心等现有AI基础设施外，机器人、自动驾驶等各种产业也不断出现新的投资机会，公司据此作出上述决定。SK海力士相关人士表示，公司将持续推进投资、落实既有的股东回报政策，推动投资成果转化为中长期企业价值提升。（完）
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102808720006100_P4.jpg&q=75"/>
+</p>
+<p align="center"><em>资料图片：SK海力士总部大楼 韩联社</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261224000600881?section=economy/index"/>
     <summary>韩联社首尔12月24日电 韩国存储巨头SK海力士24日发布公示称，公司决定明年为人工智能（AI）及半导体基金出资100亿美元，以确保AI产业中长期发展带来的投资机遇，提升投资回报。...</summary>
@@ -1228,43 +1306,9 @@
     <published>2026-12-22T21:13:07+09:00</published>
   </entry>
   <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261222002100881?section=economy/index</id>
-    <title>韩青年年均收入近16万元 约为中老年人群体七成</title>
-    <updated>2026-12-27T01:44:59.716023+00:00</updated>
-    <author>
-      <name>朴慧润</name>
-    </author>
-    <content type="html"><![CDATA[<p>韩联社世宗12月22日电 韩国国家数据处22日发布的一组数据显示，去年获得劳动收入或营业收入的青年群体（15～39岁）平均收入仅为中老年人群体（40～64岁）的69%。
-</p>
-<p>去年获得劳动收入或营业收入者中，青年群体平均收入3184万韩元（约合人民币15.9万元），仅为中老年人群体（4614万韩元）的69%。老年群体平均收入为2019万韩元。获得收入的青年中有31.8%去年全年收入不及1000万韩元。
-</p>
-<p>贷款方面，青年群体贷款余额中位数同比减少2%，为3591万韩元。中老年人群体贷款余额中位数同比增加2.7%，为6472万韩元，为青年群体的两倍。此外，老年群体贷款余额中位数与一年前持平，为3500万韩元。（完）
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121612750001300_P4.jpg&q=75"/>
-</p>
-<p>资料图片：一名求职者观看招聘信息公告栏。 韩联社
-</p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261222002100881?section=economy/index"/>
-    <summary>韩联社世宗12月22日电 韩国国家数据处22日发布的一组数据显示，去年获得劳动收入或营业收入的青年群体（15～39岁）平均收入仅为中老年人群体（40～64岁）的69%。去年获得劳动...</summary>
-    <published>2026-12-22T16:19:16+09:00</published>
-  </entry>
-  <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261222002000881?section=economy/index</id>
-    <title>股市收盘:KOSDAQ▼14.92</title>
-    <updated>2026-12-27T08:13:08.331738+00:00</updated>
-    <author>
-      <name>中文新闻组</name>
-    </author>
-    <content type="html"><![CDATA[<p>KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
-</p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261222002000881?section=economy/index"/>
-    <summary>KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。</summary>
-    <published>2026-12-22T15:33:13+09:00</published>
-  </entry>
-  <entry>
     <id>https://cn.yna.co.kr/view/ACK20261225000300881?section=society/index</id>
     <title>韩国西南部海域两船相撞致重油泄漏</title>
-    <updated>2026-12-25T11:18:41+09:00</updated>
+    <updated>2026-12-25T02:18:41+00:00</updated>
     <author>
       <name>李政芸</name>
     </author>
@@ -1351,7 +1395,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224003400881?section=society/index</id>
     <title>韩统一教总裁与尹锡悦政权勾结二审获刑两年四个月</title>
-    <updated>2026-12-24T09:22:34+00:00</updated>
+    <updated>2026-12-28T00:47:52.198206+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -1362,6 +1406,14 @@
 <p>法院谴责称，韩鹤子等凭借统一教的雄厚财力，企图借总统选举的机会扩大教团势力以及对政界的影响力，严重毁损民主主义和政教分离等宪法价值。
 </p>
 <p>韩鹤子被指控与统一教前高层尹某合谋于2022年1月向前国民力量党议员权性东提供1亿韩元（约合人民币49.9万元）资金，请求尹锡悦政府成立后关照统一教事务；2022年7月，韩鹤子方面通过号称“乾津法师”的全成培（音）向尹锡悦夫人金建希转交高价项链和名牌包请托办事；2022年3月，韩鹤子、尹某等人从统一教公款中划拨1.44亿韩元赞助国民力量所属议员。（完）
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F13%2FPYH2026101312040001300_P4.jpg&q=75"/>
+</p>
+<p align="center"><em>资料图片：韩鹤子 韩联社</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122707730088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>天然雪场</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261224003400881?section=society/index"/>
     <summary>韩联社首尔12月24日电 韩国首尔高等法院24日就统一教总裁韩鹤子涉嫌与前总统尹锡悦政权勾结案作出二审判决，判处韩鹤子有期徒刑2年零4个月，较一审加刑4个月。独立检察组在二审中也请...</summary>
@@ -1438,7 +1490,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224000900881?section=society/index</id>
     <title>韩今年前11月接待外国游客2115万 同比增21.4%</title>
-    <updated>2026-12-27T00:48:36.853488+00:00</updated>
+    <updated>2026-12-28T00:47:52.198206+00:00</updated>
     <author>
       <name>边龙珠</name>
     </author>
@@ -1449,45 +1501,31 @@
 <p>按来源地看，中国大陆游客以657万人次居首，其后依次是日本游客（389万人次）、台湾游客（224万人次）、美国游客（155万人次）。中国大陆及港澳台地区游客合计952万人次，同比增加28.6%，占整体游客的45%。同期，来自美洲（208万人次）和欧洲（150万人次）的游客同比分增14.1%和20.9%。
 </p>
 <p>另外，今年前11个月，外国人在韩旅游相关刷卡消费额为19.9056万亿韩元（约合人民币999亿元），同比大增44.7%，创下历史新高。（完）
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F22%2FPYH2026112204630001300_P4.jpg&q=75"/>
+</p>
+<p align="center"><em>资料图片：首尔明洞 韩联社</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261224000900881?section=society/index"/>
     <summary>韩联社首尔12月24日电 韩国文化体育观光部24日发布的一份资料显示，韩国11月接待外国游客188万人次，同比增加17.9%。今年前11月累计访韩外国游客超过2100万人次。今年前...</summary>
     <published>2026-12-24T11:09:17+09:00</published>
   </entry>
   <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261224000100881?section=society/index</id>
-    <title>2026年12月24日韩国主要报纸头条新闻</title>
-    <updated>2026-12-27T08:13:08.331738+00:00</updated>
+    <id>https://cn.yna.co.kr/view/ACK20261225000900881?section=culture-sports/index</id>
+    <title>TWICE小分队MISAMO明年将在日本举办8场巡演</title>
+    <updated>2026-12-25T11:53:16+09:00</updated>
     <author>
-      <name>尹洪京</name>
+      <name>李政芸</name>
     </author>
-    <content type="html"><![CDATA[<p>《朝鲜日报》韩公布公共机构地方迁移计划 涉及央行等174家机构《中央日报》韩公共机构迁址计划：央行迁至世宗 产业银行留首尔《东亚日报》韩8500余名学生和市民游行抗议国会弹劾最高院...
+    <content type="html"><![CDATA[<p>韩联社首尔12月25日电 经纪公司JYP娱乐25日表示，由旗下女团TWICE成员MINA（名井南）、SANA（凑崎纱夏）和MOMO（平井桃）组成的小分队MISAMO将于明年在日本4座城市举办8场巡回演唱会。
 </p>
-<p>《朝鲜日报》韩公布公共机构地方迁移计划 涉及央行等174家机构
+<p>MISAMO将于明年5月25日和26日在福冈开启巡演，随后于同月29日和30日在爱知、6月19日和20日在大阪京瓷巨蛋各连唱两场，并于6月30日和7月1日在东京巨蛋收官。
 </p>
-<p>《中央日报》韩公共机构迁址计划：央行迁至世宗 产业银行留首尔
-</p>
-<p>《东亚日报》韩8500余名学生和市民游行抗议国会弹劾最高院院长
-</p>
-<p>《韩民族日报》韩多所高校学生上街联合发声吁捍卫民主宪政秩序
-</p>
-<p>《京乡新闻》韩大学生联合声明吁国会停止司法施压捍卫民主
-</p>
-<p>《每日经济》韩拟将174家公共机构迁离首都圈 迁移标准引争议
-</p>
-<p>2026年12月23日韩国主要报纸头条新闻
-</p>
-<p>2026年12月22日韩国主要报纸头条新闻
-</p>
-<p>2026年12月21日韩国主要报纸头条新闻
-</p>
-<p>2026年12月18日韩国主要报纸头条新闻
-</p>
-<p>2026年12月24日韩国主要报纸头条新闻
+<p>MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年11月至2025年1月，组合举行首次巨蛋巡演“HAUTE COUTURE”，6场演出共动员观众25万人次。（完）
 </p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261224000100881?section=society/index"/>
-    <summary>《朝鲜日报》韩公布公共机构地方迁移计划 涉及央行等174家机构《中央日报》韩公共机构迁址计划：央行迁至世宗 产业银行留首尔《东亚日报》韩8500余名学生和市民游行抗议国会弹劾最高院...</summary>
-    <published>2026-12-24T08:50:13+09:00</published>
+    <link href="https://cn.yna.co.kr/view/ACK20261225000900881?section=culture-sports/index"/>
+    <summary>韩联社首尔12月25日电 经纪公司JYP娱乐25日表示，由旗下女团TWICE成员MINA（名井南）、SANA（凑崎纱夏）和MOMO（平井桃）组成的小分队MISAMO将于明年在日本4...</summary>
+    <published>2026-12-25T11:53:16+09:00</published>
   </entry>
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224002400881?section=culture-sports/index</id>
@@ -1626,7 +1664,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261218001200881?section=culture-sports/index</id>
     <title>一周韩娱：《可能的爱》横扫北美影评 SKZ携新辑回归</title>
-    <updated>2026-12-27T07:37:18.981922+00:00</updated>
+    <updated>2026-12-28T00:47:52.198206+00:00</updated>
     <author>
       <name>尹洪京</name>
     </author>
@@ -1669,6 +1707,10 @@
 <p>韩国演员朴宝剑连续两年被评选为“2026年度最闪耀艺人”。
 </p>
 <p>韩国盖洛普自11月12日至12月2日，面向除济州外的全国1753名13周岁以上民众进行了关于“今年表现最活跃艺人”的问卷调查，并于16日公布调查结果。结果显示，选择朴宝剑的受访者最多，占11.6%。朴宝剑去年凭借奈飞（Netflix）剧集《苦尽柑来遇见你》获评第一，今年虽未推出新的影视作品，但仍成功守住榜首位置，连续两年成为最闪耀艺人。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_02_i_P4.jpg&q=75"/>
+</p>
+<p align="center"><em>资料图片：朴宝剑 韩联社</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261218001200881?section=culture-sports/index"/>
     <summary>韩联社首尔12月19日电 【要闻回顾】韩片《可能的爱》狂揽北美两大影评人协会奖项；Stray Kids发布新数字专辑；BIGBANG世巡东京站演出圆满落幕；演员朴宝剑连续两年被评选...</summary>

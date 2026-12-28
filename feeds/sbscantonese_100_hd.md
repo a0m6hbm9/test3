@@ -1,3 +1,19 @@
+### SBS廣東話新聞（2026 年 12 月 28 日）
+
+*2026-12-28 11:32*
+
+2026 年 12 月 28 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【單月升溫2.05度】全球氣溫偏差創新高 2027可能更熱？
+
+*2026-12-28 11:01*
+
+全球單月氣溫升幅在哥白尼氣候紀錄中首次突破攝氏 2 度，全球暖化遇上厄爾尼諾現象， 2027 年可能更熱？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【潮玩科技】回看2026年：科技改變世界 也改變了我們？
 
 *2026-12-28 09:45*
@@ -779,19 +795,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-15 11:20*
 
 聯邦外交部最新公布領事服務報告顯示，國民在海外尋求澳洲領事協助的個案有所增加，其中泰國錄得最多求助個案，意大利有最多澳洲人報失或報稱護照被盜。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞（2026 年 12 月 15 日）
-
-*2026-12-15 11:03*
-
-2026 年 12 月 15 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【110歲陳婆婆】細說來澳往事、分享養生之道 兒子：從未見過她發怒
-
-*2026-12-15 09:34*
-
-陳婆婆 60 多歲時來澳照顧兒孫，如今已有 6 名孫輩、3 名曾孫。上星期 110 歲生日，在墨爾本護老院接受 SBS 廣東話訪問，談起昔日在香港大埔的魚欄、妹妹寄來的練拳錄影帶、在澳生活點滴，也說起自己的生日願望。 #sbsaudiopodcast #sbscantonese #cantonese

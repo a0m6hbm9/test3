@@ -1,3 +1,237 @@
+### 新柔地铁通车或提振令吉 分析：跨境消费对汇率影响有限
+
+*2026-12-27 20:53｜朱静盈*
+
+摘要：分析员预计，2027年上半年新元兑令吉将在3.15至3.23区间波动。
+
+农历新年跨境消费和新柔地铁明年通车料为令吉带来温和支撑，但影响有限。
+
+令吉主要走势仍取决于宏观经济、外来投资、美元与人民币走势，以及马美货币政策。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fistock-680961888.jpg%3Fitok%3DmdQoH5uq&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+新柔地铁明年通车及农历新年跨境消费将对令吉带来温和的正面影响，主要驱动因素仍是宏观经济、外来投资与货币政策。受访的汇率分析员预计，2027年上半年新元兑令吉将在3.15至3.23区间波动。
+
+农历新年将至，跨境购物及汇款活动预计增加，但分析师认为，相关季节性需求对令吉汇率的支撑有限。
+
+马来亚银行外汇研究与策略主管安迪（Saktiandi Supaat）接受《8视界新闻网》访问时指出，这段期间可能增加令吉需求，为汇率提供短暂支撑，但这并不意味着令吉每年都会在佳节前升值。
+
+华侨银行外汇策略师沈茂雄（Sim Moh Siong）认为，相比农历新年前的跨境消费和汇款，美国联邦储备局的货币政策，以及美元和人民币走势，对令吉汇率的影响更大。
+
+此外，备受关注的新柔地铁系统（RTS Link）预计明年通车，将促进新马跨境往来和消费，增加市场对令吉的需求。
+
+花旗银行亚洲新兴市场利率及外汇策略主管罗希特·加格（Rohit Garg）表示，新柔地铁通车有望刺激消费，并对令吉带来正面影响。
+
+安迪也指出，新柔地铁配合柔新经济特区的发展，有望加强两国经济联系，吸引更多企业投资、创造就业机会，并增加服务业收入，为令吉提供更持久的支撑。
+
+沈茂雄则认为，跨境消费增加将为令吉带来温和的正面影响，但资金流动的规模可能不足以成为影响汇率的因素。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fistock-179671898.jpg%3Fitok%3DQKA0DA9M&q=75"></div>
+
+马来亚银行外汇研究与策略主管安迪表示，近期令吉兑新元走弱，部分原因是新元表现异常强劲，但这不一定意味着马国经济基本面恶化。
+
+根据马来亚银行预测，马国经济明年将增长4.8%，国内需求会逐渐成为主要的增长动力，加上该行预计，马国国家银行将在2027年加息25个基点，把政策利率（policy rate）提高至3%，也有助提升令吉资产的吸引力。
+
+他也指出，马国将继续受惠于人工智能相关投资、半导体需求、数据中心发展，以及柔佛-新加坡经济特区（JS-SEZ）带来的投资机会。随着各项投资承诺逐步转化为实际投资、生产能力及出口收入，将为令吉提供更持久的支撑。
+
+安迪预计，2027年上半年新元兑令吉汇率将大致维持在3.23左右，期间可能出现短暂波动。
+
+华侨银行外汇策略师沈茂雄（Sim Moh Siong）受访时表示，令吉短期内或会走弱，但之后有望逐步回升。该行预期，到了2027年年中，1新元可兑换约3.17令吉。
+
+他指出，美国联邦储备局维持鹰派货币政策立场，以及美国收紧晶片出口管制，将是短期影响令吉走势的不利因素。
+
+不过，马国国家银行可能加息、当地经济保持稳健增长，以及人民币逐步升值，预计为令吉提供支撑。
+
+渣打银行东南亚经济学家兼外汇分析师许添威（Jonathan Koh）预计，明年上半年1新元可兑换约3.15令吉。
+
+他指出，马国持续吸引外国投资，有助支撑令吉，但两国利率差距可能限制令吉短期升值。
+
+此外，渣打银行预计，未来几个月美元将走强，新元可能承受贬值压力。不过，新加坡经济基础稳健，预计可减缓新元的跌幅。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fsd-ringgit.png%3Fitok%3DMkkCGLe3&q=75"></div>
+
+花旗银行亚洲新兴市场利率及外汇策略主管罗希特·加格（Rohit Garg）指出，新元兑一篮子货币的汇率预计保持稳定，而令吉整体走势也相对平稳。
+
+该行预计，1新元可兑换约3.20至3.23令吉。
+
+不过，随着美元在2027年下半年预计普遍走弱，新元兑令吉汇率有望进一步下降，意味着令吉兑新元走强。
+
+综合四家银行观点，2027年上半年新元兑令吉预计将在3.15至3.23区间波动。新柔地铁通车和农历新年跨境消费虽为令吉带来一定支撑，但主要影响仍来自宏观经济、外来投资与货币政策等中长期因素。
+
+標籤：新元、令吉、RTS、新柔地铁、跨境
+
+
+---
+### 回顾2026年：从生活变化到社会议题 一览本地十大新闻
+
+*2026-12-21 17:21｜8world*
+
+摘要：《8视界新闻网》回顾2026年十大新闻，涵盖政治风波、民生压力、公共安全、环境和网安事件。
+
+重大国内事件包括毕丹星被撤反对党领袖职、生育率降至0.87新低、部长薪金调整，以及费绍尔辞去政务官和议员职务。
+
+民生与安全议题则包括饮料瓶罐退费制全面实施、中东冲突推高成本、烟霾恶化、网安事故频发，以及CTE巴士连撞多车案。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/download_5.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>2026年十大新闻回顾。</em></p>
+
+2026年已来到尾声，过去一年里，有些新措施改变了我们的生活，有些突发事件牵动人心，还有一些看似寻常的小事，竟演变成全民热议的话题。
+
+这一年，哪些事件让你震惊、感慨或深有共鸣？就让《8视界新闻网》顺着日历带您回顾2026年，看看十大新闻中，哪一则让您最有感。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%286%29.png%3Fitok%3DjczFY8bM&q=75"></div><p align="center"><em>图：CNA/Raydza Rahman</em></p>
+
+工人党秘书长毕丹星因向国会特权委员会撒谎被判罪名成立，上诉也遭驳回。国会1月14日经过三个多小时的辩论后通过动议，认为毕丹星已不适合继续担任反对党领，黄循财总理隔天宣布撤除他的职务。
+
+总理邀请工人党另行提名符合条件的议员接任，但工人党认为，反对党领袖通常应由最大反对党的领导人担任，或由该党自行决定，因此拒绝另提人选。政府接受工人党的决定，反对党领袖一职继续悬空。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fparl_dissent_recorded.png%3Fitok%3Dk3EzygLa&q=75"></div><p align="center"><em>国会通过动议 表决毕丹星不适合继续当反对党领袖</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fscreenshot_2026-01-14_143803.png%3Fitok%3DOLyQhvnI&q=75"></div><p align="center"><em>总理即刻撤除毕丹星反对党领袖一职 工人党可提名另一名议员接任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F16%2F516984113_24885603501029565_7589238957955962692_n.jpg%3Fitok%3DexyB03Lc&q=75"></div><p align="center"><em>回拒黄总理邀请 工人党：不提名议员接任国会反对党领袖</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F05%2Fscreenshot_2025-09-05_at_10.00.12_pm.png%3Fitok%3DlRVY390N&q=75"></div><p align="center"><em>接受工人党不提名决定 政府：国会反对党领袖一职将悬空</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%283%29.png%3Fitok%3DJPZbAky8&q=75"></div><p align="center"><em>图：iStock</em></p>
+
+我国少子化问题进一步加剧。政府2月公布的数据显示，2025年整体生育率从前一年的0.97降至0.87，创下有记录以来的新低，公民新生儿人数也只有约2万7500人。
+
+面对生育率持续下降和人口老龄化的双重挑战，政府成立跨部门工作组，从政策、职场文化、社会观念及社区支持等层面探讨改善婚育环境，并广泛征询国人意见，包括探讨如何让年轻人更有信心组织家庭、养儿育女。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F26%2Fistock-669538080.jpg%3Fitok%3D0bO7-qGc&q=75"></div><p align="center"><em>我国2025年整体生育率跌至0.87 再创历史新低</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F15%2Fistock-1323431279.jpg%3Fitok%3Dls-VM-kN&q=75"></div><p align="center"><em>婚育观需要重塑 政府成立跨机构工作组探讨婚育课题</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F29%2Fjem_0261.jpg%3Fitok%3DCuNXIx7Q&q=75"></div><p align="center"><em>政府成立跨部门工作组重塑婚育观念 从政策和社会层面协助国人</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F23%2Findranee_at_redas_mid-autumn_luncheon.jpg%3Fitok%3DF5jq_g2s&q=75"></div><p align="center"><em>英兰妮：发展商在项目中纳入更多亲家庭空间</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%288%29.png%3Fitok%3DJ8KIfKyk&q=75"></div><p align="center"><em>图：CNA/Wallace Woon</em></p>
+
+喝完饮料后，别急着把空瓶罐丢掉！我国4月开始启动饮料瓶罐退费制的过渡期，并在10月开始全面实施。消费者购买符合条件的饮料时须支付0.10元押金，再通过指定回收点取回押金。
+
+从商家误收押金、消费者辨认标签，到回收机故障及周边卫生问题，新制度推行过程中面对不少挑战。当局也根据反馈陆续改善退款和回收安排。截至10月底，全岛已回收超过1亿个饮料瓶罐，环保逐渐成为更多民众的日常习惯，但有关舆论声浪依然未有停歇。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F19%2Fscreenshot_2026-03-19_171924.png%3Fitok%3DJsnSgYbB&q=75"></div><p align="center"><em>饮料瓶罐退费制今起全面实施 推数码退款平台改善体验</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F27%2Fjb_bcrs.jpg%3Fitok%3DXHq6ZITJ&q=75"></div><p align="center"><em>新山饮料瓶本地竟能退费? BCRS：国际条码已注册</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2Fcan.jpeg%3Fitok%3Dxv_9CFOj&q=75"></div><p align="center"><em>男子疑重复扫描同个瓶罐换押金 BCRS：已调整回收机设置</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F08%2Fdesign_untitled_26.png%3Fitok%3DVJlALP9x&q=75"></div><p align="center"><em>民众投诉饮料瓶罐回收机肮脏有异味 BCRS：会加强清洁工作</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%281%29.png%3Fitok%3DZ5bJEeYT&q=75"></div>
+
+远在中东的战事，也让新加坡人感受到冲击。国际能源价格显著波动，推高商品运输和生产成本，家庭日常开销及企业营运成本也面对上涨压力。
+
+政府4月宣布在原有财政预算案措施之外，额外投入近10亿元提供援助，并提前半年发放500元邻里购物券，同时提高生活费特别补助金额。随着国际能源市场之后持续动荡，政府再推出第二轮援助措施，为家庭提供更多购物券及水电费回扣。两轮援助总额接近20亿元，以缓解外部冲突给本地民生和企业带来的压力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F21%2Fwhatsapp_image_2023-09-21_at_4.59.26_pm.jpeg%3Fitok%3Dhd-yiFbt&q=75"></div><p align="center"><em>政府额外投入近10亿元援助 确保国人无需独自承受重担</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F02%2F2026-01-02_17h23_13.png%3Fitok%3DOS1jXOaG&q=75"></div><p align="center"><em>政府将提前半年 在6月发放500元邻里购物券</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F02%2Fistock-535482426.jpg%3Fitok%3DwP4UMkJO&q=75"></div><p align="center"><em>中东局势推高小贩运营成本 冀政府提供更多支持</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F29%2Fgrab_20260729_170505_1.jpg%3Fitok%3Dg9wEg1vk&q=75"></div><p align="center"><em>政府再推9亿元援助配套 明年1月发300元邻里购物券</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%285%29.png%3Fitok%3DBjpXA5xG&q=75"></div><p align="center"><em>图：CNA/Syamil Sapari</em></p>
+
+拥有20年公共服务经验的费绍尔副教授，7月因与一名女公众互动失当，宣布退出政坛，辞去主管回教事务代部长兼内政部高级政务部长、国会议员等职务，并退出人民行动党，消息一出瞬间引起了极大关注。
+
+事件源于总理公署接获一名女公众的电邮。双方曾互相指控对方骚扰，不过警方调查并征询总检察署意见后，认定两人均未构成刑事犯罪。费绍尔承认自己判断失当，未能及早划清界限。黄循财总理接受他的辞呈，并感谢他愿意承担责任。事件也引起各界对政治职务者个人操守及行为标准的关注。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F20%2Fscreenshot_2026-07-20_123715.jpg%3Fitok%3DqHtGbgls&q=75"></div><p align="center"><em>费绍尔因同女公众互动失当提出辞呈</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F20%2F673431695_1495907708571682_3380137402408129656_n.jpg%3Fitok%3DsUl6ymUc&q=75"></div><p align="center"><em>费绍尔副教授：判断失当 将把时间和精力投入家庭</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F20%2F668232251_1486226999539753_4485285008623313132_n.jpg%3Fitok%3D9bmtOTJf&q=75"></div><p align="center"><em>费绍尔行为失当辞去所有政治职务 黄总理：难过但感谢他勇于负责</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F24%2Fcapture_0_5.png%3Fitok%3Dgntym0BK&q=75"></div><p align="center"><em>费绍尔正与国大商讨 重返学术界相关安排</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%282%29.png%3Fitok%3D1LX-t_eP&q=75"></div>
+
+中国广西9月传出52名新加坡公民因涉嫌参与传销活动及相关违法行为被捕的消息，相信是我国公民在海外单次执法行动中被捕人数最多的一次。我国外交部提供领事援助，警方也与中国当局联系，了解案件情况。
+
+事件让存在近20年的广西传销骗局再次受到关注。涉案投资计划相信与所谓的“1040阳光工程”有关，这类骗局往往以高额回报及政府秘密项目为诱饵，吸引投资者投入资金和招募新人。有关当局及投资者协会也提醒国人，切勿轻信来历不明的海外投资机会。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F04%2Fchatgpt_image_sep_4_2026_12_52_54_pm.png%3Fitok%3DcE5I8bLB&q=75"></div><p align="center"><em>52新加坡人广西被捕 相信为海外单次被捕人数最多的一次</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2Fscam_0.jpg%3Fitok%3DbdM9XgjL&q=75"></div><p align="center"><em>【一文看懂】广西传销为何近20年屡禁不止？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F05%2Fistock-915806412.jpg%3Fitok%3DvAa6BB7m&q=75"></div><p align="center"><em>52名新加坡人广西被捕 证券投资者协会：切勿参与金字塔式投资安排</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F04%2Fchatgpt_image_sep_4_2026_06_50_48_pm.png%3Fitok%3D4RMbhPBg&q=75"></div><p align="center"><em>“他们不会比我笨”一度怀疑自己判断 国人亲述赴中国广西险坠骗局经历</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Flawrence_wong_cna_izzah_imran.png%3Fitok%3DqB1Osce1&q=75"></div><p align="center"><em>图：CNA/Izzah Imran</em></p>
+
+沿用15年的政治薪金参照基准迎来调整。独立检讨委员会9月公布报告，建议将初级部长的参照年薪从110万元提高至180万元，国会议员津贴也相应调高。政府接受有关建议，但决定分阶段落实政务官薪金调整。
+
+现任政务官从10月15日起获得一次性最高9%的加薪，往后再根据个人表现和所承担的职责逐年调整。总理黄循财也宣布，未来五年将把个人加薪所得捐作慈善用途。如何在吸引政治人才、维持公共服务素质及合理使用公共资金之间取得平衡，成为这次薪金检讨的讨论重点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-620709300.jpg%3Fitok%3D2kl5qNJi&q=75"></div><p align="center"><em>独立委员会政治薪金检讨报告出炉 政府接受六大建议</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F08%2Fgrab_20260908_123048_1831.jpg%3Fitok%3DNHjrR4lw&q=75"></div><p align="center"><em>总理：部长薪金逐年调整 现任政务官加薪最高9%</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F08%2Fgrab_20260908_131738_1791.jpg%3Fitok%3DzukwU3N1&q=75"></div><p align="center"><em>陈振声：若所有政务官获最高9%薪金调整 政府每年将多支付500万元</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2Fgrab_20260910_190200_1831.jpg%3Fitok%3D7E4aFpLr&q=75"></div><p align="center"><em>政府能以三个方式回应调薪建议 最终选择接受建议但逐步落实</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%284%29.png%3Fitok%3D-_6c3T7C&q=75"></div>
+
+烟霾卷土重来！我国遭遇2015年以来最严重的烟霾情况。10月中，西部地区的PM2.5更一度飙至非常不健康水平。空气质量持续处于不健康状态，民众的户外活动、健康及日常生活均受影响。政府相隔11年再次启动烟霾津贴计划，协助符合条件的国人减轻求医负担。
+
+国家环境局也援引《跨境烟霾污染法令》，向多家印尼企业及在我国注册的企业发出通知，要求采取防火措施或提供相关资料。政府随后提出修法，加重对违规企业的处罚，并扩大执法权限。跨境烟霾这个困扰区域多年的环境问题，再次受到关注。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F14%2Fwhatsapp_image_2026-10-14_at_2.05.22_pm.jpeg%3Fitok%3DfJModjIm&q=75"></div><p align="center"><em>2015年以来最严重！西部PM2.5飙到非常高水平</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F08%2Fhaze_8oct_orchard_road.jpg%3Fitok%3DjkG0HikS&q=75"></div><p align="center"><em>【一文看懂】烟霾来袭：谁有看诊津贴？何时派N95口罩？学校何时停课？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F20%2F8world-air-quality-20-10-2026-1920x1080_2.png%3Fitok%3DybcqxBQu&q=75"></div><p align="center"><em>烟霾情况略有恶化 全岛四个地区PSI进入不健康水平</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F1792131341-image.jpg%3Fitok%3DBnz84Rew&q=75"></div><p align="center"><em>总理：探讨与他国联合行动 从源头解决跨境烟霾问题</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%287%29.png%3Fitok%3DZGZEZNvo&q=75"></div>
+
+从金融、电信到零售和航空业，本地今年接连发生网络安全事故。网络安全局指出，9月以来每月平均接获的网安事故通报数量，是今年首八个月平均数量的三倍。樟宜机场集团12月也发生网安事故，导致约170万名乘客的护照资料外泄。
+
+随着不法分子利用人工智能加快寻找系统漏洞和发动攻击，个人资料外泄也可能让诈骗手法更加逼真。政府呼吁各机构加强网络安全防护，个人资料保护委员会也表明，将对未能妥善保护个人资料的机构采取更严厉的执法行动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F09%2Fcsa.jpeg%3Fitok%3DASDq9mFO&q=75"></div><p align="center"><em>网安局：近期数据外泄事件 料不是针对我国的协同攻击</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F03%2Fistock-2275428989.jpg%3Fitok%3DXroNhRnz&q=70"></div><p align="center"><em>樟宜机场发生网安事故 约170万乘客护照资料外泄</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F17%2Fistock-2035601113.jpg%3Fitok%3DkXE52X0R&q=75"></div><p align="center"><em>个资委：未妥善保护个资机构 将面对更严厉执法行动</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F31%2Fistock-2240286508.jpg%3Fitok%3DDhZqjdqs&q=75"></div><p align="center"><em>【一文看懂】个人资料外泄恐让骗术更逼真 如何识破骗局及保护自己？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimg_8711_still.jpg%3Fitok%3DMKrtfyLi&q=75"></div><p align="center"><em>（图：CNA/Alyssa Tan）</em></p>
+
+一辆私人巴士12月23日在中央快速公路（CTE）横冲直撞，造成45辆车受损，21人受伤送院，所幸伤者均无生命危险。警方为保障警员及公众安全，向涉事的40岁印度籍司机开枪，司机中枪送院后不治。
+
+警方初步调查发现，司机有精神疾病病史，目前没有证据显示事件涉及恐怖主义。涉事巴士公司向受影响人士致歉，并表示将全力配合调查。这起本地罕见的事件，除了引发伤者及车主的保险索赔问题，也掀起各界对公路安全、警方使用武力及紧急警报机制的讨论。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fayt_3713.jpg%3Fitok%3DVKi9cy48&q=75"></div><p align="center"><em>CTE巴士撞多车 警现场开多枪 40岁司机身亡</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimg_8711_still.jpg%3Fitok%3DIipRk0sA&q=75"></div><p align="center"><em>【一文看懂】巴士连撞多车事件时间线 来了解这两小时18分钟发生什么事</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fhero_image_-_2026-12-24t120500.302.jpg%3Fitok%3D1vK7ikgg&q=75"></div><p align="center"><em>巴士司机CTE连撞多车事件 所属公司致歉且配合调查</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fbus-rampage-1.jpg%3Fitok%3DzAifcLwx&q=75"></div><p align="center"><em>巴士撞多车事故受害车主 若没投保综合险 索赔有难度</em></p>
+
+更多内容，请浏览 《2026年度十大新闻》专页 。
+
+標籤：2026年十大新闻、2026 Top Ten News、毕丹星、生育率、饮料瓶罐退费制、援助措施、费绍尔、中国广西、政务官薪金调整、网络攻击
+
+
+---
 ### 谷歌加强Gemini安全防护 防用户利用AI破解加密技术
 
 *2026-12-28 07:38｜8world*
@@ -313,38 +547,6 @@ Axis银行称已采取防范和补救措施，业务运作没有受到影响。
 另外，泰国国会已通过清洁空气管理法案，素林预计，法案将在明年初生效。到时，当局将有权禁止排放过量黑烟的车辆上路，并勒令造成空气污染的工厂暂时关闭。排放量超标的工厂业者可被罚款高达2500万泰铢。
 
 標籤：烟霾、haze、跨境烟霾、空气污染、drought、干旱
-
-
----
-### 以色列加强在黎巴嫩军事行动 对真主党据点发动多轮空袭
-
-*2026-12-28 06:28｜8world*
-
-摘要：以色列击毙真主党参谋长阿布·伊萨后，加强在黎巴嫩军事行动，27日空袭东部贝卡谷地。
-
-以军称目标包括武器储存设施和曾用于生产导弹的真主党军事设施。
-
-黎巴嫩军方驳斥建筑用于军事用途，并指责以色列侵犯主权、违反国际法和停火协议。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_062814.png%3Fitok%3DqbSSqgrZ&q=75"></div>
-
-以色列对真主党据点发动多轮空袭。（图：法新社）
-
-以色列击毙真主党参谋长阿布·伊萨之后，加强在黎巴嫩的军事行动，对真主党据点发动多轮空袭。
-
-《路透社》报道，以色列军方昨天（27日）公布的画面显示，以军空袭了黎巴嫩东部的贝卡谷地。这个地区经常成为以军空袭的目标。
-
-以色列国防部长利伯曼在空袭行动后表示，以色列将在各条战线采取行动，防止敌人恢复元气、重建军力，再次对以色列构成威胁。
-
-黎巴嫩安全官员说，遭空袭的是纳比希特村的一栋建筑。以军表示，空袭目标包括一座武器储存设施，以及真主党一处曾用于生产导弹的军事设施。
-
-不过，黎巴嫩军方驳斥以方的说法，指这些建筑并没有用于军事用途。黎巴嫩军方也指责以色列继续侵犯黎巴嫩的主权，违反国际法和现有停火协议。
-
-標籤：军事行动、真主党、空袭、airstrike
 
 
 ---
@@ -727,70 +929,6 @@ Strongkeep网络安全公司首席执行长Gaurav Keerthi说：“即使我开�
 警方表示，没有接获有人受伤的通报，一名27岁男货车司机正协助调查。
 
 標籤：后港、交通事故、Hougang、traffic accident、lorry
-
-
----
-### 乐龄版体能赛吸引约2000人 65岁失明叔也来挑战
-
-*2026-12-27 16:58｜吕思娴*
-
-摘要：首届VITALIS乐龄版体能赛今天（27日）在新达城会展中心举行，吸引约2000名年龄介于50岁至84岁的人士参与。
-
-当中，因病失明多年的65岁参赛者陈秋松也来挑战。他笑言，得益于平日的锻炼，应付这些挑战并不太吃力。
-
-主办方计划，下来每年都举办这场体能赛，并根据乐龄人士的反馈和喜好，不断优化赛事项目，吸引更多年长者参与。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-谁说年纪大了就不能挑战体能？首届VITALIS乐龄版体能赛今天（27日）在新达城会展中心举行，吸引约2000名年龄介于50岁至84岁的人士参与。其中一人是失明多年的六旬阿叔。
-
-65岁的陈秋松于1994年8月因头疼高烧，视力逐渐衰退，最终失明。
-
-原本把运动视为一种习惯的陈秋松，失去视力后并没有停止锻炼身体，反而更加积极地运动。从最初每天跳绳、举哑铃，到如今每周至少运动四天，他除了经常到户外走走，也是健身房的常客。
-
-陈秋松接受《8视界新闻网》访问时表示，年纪越大，越需要运动，以维持肌肉力量、身体柔韧性及平衡能力。
-
-“要是你不动，全身就会觉得很僵硬，硬邦邦的。”
-
-他这次参加体能赛，主要是想测试自己的耐力，看看能否完成各项挑战。体验过后，他笑言，得益于平日的锻炼，应付这些挑战并不太吃力。
-
-陈秋松笑说，由于经常运动，不少人都夸他看起来不像65岁。他也借此鼓励乐龄人士及残障人士多走出家门，养成运动习惯，让自己保持活力，不要整天待在家里。
-
-人力部兼能源、贸易及工业部政务部长符策翔今早为体能赛揭开序幕，并与陈秋松组队，一同完成体能挑战。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_5.06.59_pm_3.jpeg%3Fitok%3DyZMtH8dC&q=75"></div><p align="center"><em>（图：吕思娴）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_5.06.59_pm_4.jpeg%3Fitok%3Dxk_MvLBf&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_5.06.59_pm_2.jpeg%3Fitok%3DUh95Wy3g&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_5.06.59_pm_1.jpeg%3Fitok%3D3D6xdzds&q=75"></div>
-
-财政部兼人力部高级政务次长黄伟中下午也到访活动现场。
-
-活动主办方之一的本地艺人曹国辉受访时透露，这项赛事的灵感来自室内体能耐力赛HYROX。
-
-即将步入60岁的他，也曾想挑战HYROX，却担心自己的体能未必能应付，于是与另一名本地艺人沈志豪共同策划适合乐龄人士参与的体能赛，让年长者也能自我挑战。
-
-名为“VITALIS为生命而赛”的活动中，参赛者除了须完成波比跳、平板支撑、单腿平衡、负重行走及靠墙静蹲等七项体能挑战，也须接受记忆力及数学运算等益智挑战。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_5.06.59_pm_6.jpeg%3Fitok%3DdhrS9DgD&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_5.06.59_pm.jpeg%3Fitok%3D0SPPVZFE&q=75"></div>
-
-77岁的参赛者周丽仙过去并没有运动的习惯。今年7月结识曹国辉，在对方的鼓励下，她开始锻炼，没想到短短几个月，身体状况有所改善。
-
-“一路来，我很难蹲下去的，就算蹲了也很难起来。但我运动了七次后，我觉得我就可以蹲下，也可以起来。”
-
-除了身体出现变化，周丽仙也发现，开始运动后，自己变得更快乐，压力也减轻了。
-
-如今她不仅希望自己能保持身体健康，也希望有能力照顾他人。
-
-主办方计划，下来每年都举办VITALIS体能赛，并根据乐龄人士的反馈和喜好，不断优化赛事项目，吸引更多年长者参与。
-
-標籤：乐龄、体能赛、senior、Vitalis
 
 
 ---
@@ -1177,6 +1315,38 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 根据社交媒体群组网民分享， 新山关卡自动通关系统在下午1点多恢复 ，通关变得迅速。不少网民在下午2点之后也分享，目前进入新山关卡无需排队，巴士服务也没有出现人龙。
 
 標籤：马来西亚、新山关卡、自动通关系统、Malaysia、jb customs、e-gate
+
+
+---
+### 以色列加强在黎巴嫩军事行动 对真主党据点发动多轮空袭
+
+*2026-12-28 06:28｜8world*
+
+摘要：以色列击毙真主党参谋长阿布·伊萨后，加强在黎巴嫩军事行动，27日空袭东部贝卡谷地。
+
+以军称目标包括武器储存设施和曾用于生产导弹的真主党军事设施。
+
+黎巴嫩军方驳斥建筑用于军事用途，并指责以色列侵犯主权、违反国际法和停火协议。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_062814.png%3Fitok%3DqbSSqgrZ&q=75"></div>
+
+以色列对真主党据点发动多轮空袭。（图：法新社）
+
+以色列击毙真主党参谋长阿布·伊萨之后，加强在黎巴嫩的军事行动，对真主党据点发动多轮空袭。
+
+《路透社》报道，以色列军方昨天（27日）公布的画面显示，以军空袭了黎巴嫩东部的贝卡谷地。这个地区经常成为以军空袭的目标。
+
+以色列国防部长利伯曼在空袭行动后表示，以色列将在各条战线采取行动，防止敌人恢复元气、重建军力，再次对以色列构成威胁。
+
+黎巴嫩安全官员说，遭空袭的是纳比希特村的一栋建筑。以军表示，空袭目标包括一座武器储存设施，以及真主党一处曾用于生产导弹的军事设施。
+
+不过，黎巴嫩军方驳斥以方的说法，指这些建筑并没有用于军事用途。黎巴嫩军方也指责以色列继续侵犯黎巴嫩的主权，违反国际法和现有停火协议。
+
+標籤：军事行动、真主党、空袭、airstrike
 
 
 ---
@@ -1998,32 +2168,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 
 ---
-### 人工智能及科技股走强 美国纳斯达克指数大涨逾4%
-
-*2026-12-18 07:29｜8world*
-
-股市动态：人工智能相关股和科技股连续两个交易日上涨，带动美国纳斯达克指数猛涨超过4%，闭市报2万4420点，全天涨幅将近972点。其中，英伟达的股价飙涨11.7%，这是上个月23日公司首席执行官黄仁勋复职以来的最大涨幅。道琼斯工商指数涨1057点，报将近4万8974点；标准与普尔500指数升高223点，报将近7197点。
-
-摘要：人工智能相关股和科技股连续两个交易日上涨，带动美国纳斯达克指数猛涨逾4%，收报2万4420点。
-
-英伟达股价飙涨11.7%，为黄仁勋上月23日复职以来最大涨幅。
-
-道琼斯工商指数涨1057点，报近4万8974点；标普500指数涨223点，报近7197点。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-人工智能相关股和科技股连续两个交易日上涨，带动美国纳斯达克指数猛涨超过4%，闭市报2万4420点，全天涨幅将近972点。
-
-其中，英伟达的股价飙涨11.7%，这是上个月23日公司首席执行官黄仁勋复职以来的最大涨幅。
-
-道琼斯工商指数涨1057点，报将近4万8974点；标准与普尔500指数升高223点，报将近7197点。
-
-標籤：华尔街股市、Wall Street stock、stock market、美国
-
-
----
 ### 英超：曼城客胜纽卡斯尔 利物浦遭赫尔市逼平
 
 *2026-12-27 06:43｜8world*
@@ -2236,6 +2380,72 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 
 ---
+### 丧母后首过圣诞！佘诗曼隔空喊话妈妈：我想念你
+
+*2026-12-27 23:35｜vibes by 8world*
+
+摘要：佘诗曼迎来母亲Lily离世后的首个圣诞节，在IG转发写有“祝你在天堂圣诞快乐”的卡片，并配上Sarah McLachlan的“Answer”，表达对亡母的思念。
+
+佘诗曼早前透露陪母亲抗病5年，形容妈妈如今终于“毕业”；她也表示会化悲痛为动力，学习妈妈豁达面对人生。
+
+佘诗曼今年凭《正义女神》入围《万千星辉颁奖典礼2026》最佳女主角，2027年1月10日澳门颁奖礼是否现身，成为外界关注焦点。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+（综合讯）佳节倍思亲！香港视后 佘诗曼 的76岁母亲Lily早前因病离世，今年圣诞节也是她失去妈妈后迎来的首个佳节。佘诗曼在社媒隔空向亡母送上圣诞祝福，短短几句话，道尽对妈妈的思念，令人鼻酸。
+
+前天（25日）圣诞节，佘诗曼在IG限时动态转发一张来自心灵疗愈专页的粉红色爱心卡片，上面以英文写道：“直到我们再次相见，祝你在天堂圣诞快乐。我想念你。”她还选用加拿大女歌手Sarah McLachlan的歌曲“Answer”作为背景音乐，思母之情尽在不言中。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261228_ent_charmaine-sheh2.png%3Fitok%3DYbueHpXP&q=75"></div>
+
+佘诗曼早前于12月20日 发长文公布母亲离世的消息 ，形容陪伴妈妈抗病5年，如今终于“毕业”。她也承诺会化悲痛为工作动力，学习妈妈豁达的人生态度，好好“活在当下”，更与妈妈约定要做“亿生亿世”的母女。
+
+尽管佘诗曼承诺会继续努力工作，但刚经历丧母之痛的她，接下来的工作动向也备受关注。
+
+佘诗曼今年凭剧集《正义女神》入围《万千星辉颁奖典礼2026》最佳女主角，更被视为夺奖大热，有望第5度登上TVB视后宝座。 颁奖礼将于2027年1月10日在澳门举行，届时佘诗曼会否现身争奖，也成为不少网民和剧迷关注的焦点。
+
+随着佘妈妈Lily离世，佘诗曼的家庭背景也再度受到关注。据悉，Lily年轻时曾担任香港电台DJ，与曾志伟、陈百祥、陈欣健等圈中人相熟，哥哥更是已故TVB资深绿叶演员陈狄克。
+
+佘诗曼的祖父佘公正曾任香港保良局总理，父亲佘帝宏却在她5岁时因车祸离世。Lily自此一肩扛起家庭重担，接手贸易生意，独力抚养3名子女长大。
+
+佘诗曼自小与妈妈感情深厚，母女俩曾同床共眠超过10年。近年为了留在香港陪伴病母，她不惜减少外地工作，据报道还曾斥资200万港元（约33万新元）租下半山住宅，让妈妈安心休养。如今挚爱的妈妈离去，更让人心疼。
+
+標籤：佘诗曼、Charmaine Sheh
+
+
+---
+### 5566“攻蛋”秒杀！王仁甫晒爱妻感动落泪照
+
+*2026-12-28 08:04｜vibes by 8world*
+
+摘要：5566将于2027年迎来出道25周年，并于2027年2月20日第3度登上台北小巨蛋举办“NEVER DIE 永不落幕”巡演，万张门票开卖3分钟售罄。
+
+王仁甫发文感谢粉丝支持，孙协志、王仁甫、许孟哲近期又凭《饥饿游戏》拿下第61届金钟奖实境节目主持人奖，加上小刀回归，进一步炒热演唱会声势。
+
+不少粉丝抢票失利后敲碗加场，也希望采用实名制售票；对于是否加场，主办方回应目前仍在讨论，暂时未定。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+（综合讯） 5566 魅力不减当年！台湾男团5566将于2027年迎来出道25周年，并第3度登上台北小巨蛋开唱，万张门票开卖仅3分钟就被抢购一空！王仁甫感动地在社媒发文感谢粉丝支持，还晒出老婆季芹感动落泪的照片，直呼：“芹儿都感动到哭了。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_zax-wang.jpeg%3Fitok%3Dmnsgt10s&q=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
+
+5566的“NEVER DIE 永不落幕”巡演从中国大陆起跑，2027年2月20日将唱回台北小巨蛋。王仁甫、孙协志、许孟哲日前才与峮峮、蔡黄汝凭《饥饿游戏》夺下第61届金钟奖实境节目主持人奖，如今挟着得奖气势，加上小刀惊喜回归5566，果然掀起一波抢票热潮。
+
+眼见门票火速售罄，孙协志的老婆夏宇童透露，收到不少粉丝私讯求助，却也爱莫能助。她不忘发挥幽默本色，笑称：“我会努力化身夏三藏，每天在孙先生耳边照三餐碎念，虔诚地诵念‘加场经’。”
+
+抢票失败的粉丝纷纷敲碗，希望加场并采用实名制售票。还有人发现台北小巨蛋的场地已被租用至2月22日，让外界对加场多了一分期待。
+
+对此，主办方回应：“目前还在讨论，还不知道。”
+
+標籤：5566、王仁甫、季芹、Zax Wang
+
+
+---
 ### 华晨宇摔断肋骨 带伤上台曝伤势
 
 *2026-12-27 13:58｜vibes by 8world*
@@ -2252,9 +2462,9 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
+丧母后首过圣诞！佘诗曼隔空喊话妈妈：我想念你
 
-13岁Prince George身高逼近180cm？Prince William这样笑回
+5566“攻蛋”秒杀！王仁甫晒爱妻感动落泪照
 
 （综合讯）中国歌手华晨宇近日不慎摔断一根肋骨，医生建议休养约3个月。尽管受伤，他昨晚（26日）仍登上赣州音乐节舞台，亲曝身体状况。
 
@@ -2270,65 +2480,53 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 
 ---
-### 圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
+### Onitsuka Tiger变身“软萌小绵羊”！2027羊年限定MEXICO 66换上毛绒虎爪纹
 
-*2026-12-27 09:25｜vibes by 8world*
+*2026-12-27 22:56｜陈诗雨*
 
-摘要：Mariah Carey的圣诞歌曲“All I Want For Christmas Is You”赢下版权官司，美国加州法院驳回两名创作者提出的2000万美元索赔。
+摘要：Onitsuka Tiger为MEXICO 66推出2027羊年限定款，以白色鞋身搭配红色虎爪纹，并融入羊毛感毛绒面料与仿山羊皮革纹理，呈现复古与软萌反差。
 
-法院同时裁定，原告须支付Mariah Carey及其他共同被告近60万美元律师费。
+鞋垫加入象征富足繁荣的羊角图案，另附蓬松质感备用鞋带，让鞋款在细节和造型变化上更贴合新年主题。
 
-这首圣诞歌曲每年平均进账约340万美元，累计收益已突破1亿美元，今年12月再登Billboard单曲榜冠军。
-
-除了歌曲长红，Mariah Carey也持续接获广告与周边合作，并预计于2027年重返Super Bowl舞台献唱。
+这款红白配色球鞋适合日常穿搭，农历新年后也能继续穿；Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-（综合讯）每逢圣诞节，Mariah Carey的经典歌曲“All I Want For Christmas Is You”几乎无处不在。这首发行超过30年的圣诞神曲，不仅让她稳坐“圣诞女王”宝座，近日更传来胜诉消息。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
-此前，两名创作者指控歌曲涉嫌抄袭，并索赔2000万美元（约2597万新元）。美国加州法院最终驳回案件，还裁定原告须支付Mariah Care及其他共同被告近60万美元（约78万新元）的律师费。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261228_ls_onitsuka-tiger-cover.jpg%3Fitok%3DsH-EArYG&q=75"></div><p align="center"><em>（图：Onitsuka Tiger）</em></p>
 
-这首歌曲的吸金能力同样惊人，平均每年带来约340万美元（约441.5万新元）收入，累计收益已突破1亿美元（约1亿3000万新元）。今年12月，它再次登上美国Billboard单曲榜冠军，累计夺冠达23周，持续刷新纪录。
+谁说老虎不能走可爱路线？迎接2027农历羊年，日本时尚品牌Onitsuka Tiger为人气鞋款MEXICO 66换上新装，将绵羊毛茸茸的可爱元素融入经典复古鞋型，再配上喜气洋洋的红白配色，让新年穿搭多几分俏皮感！
 
-除了版权官司告捷，Mariah Carey的商业人气也不减，广告代言和节庆周边商品邀约不断。展望2027年，她预计将时隔25年重返Super Bowl舞台献唱美国国歌，并计划于2月14日情人节登台演出。
+没有大张旗鼓地将生肖图案印在鞋身上，而是从材质、配色到隐藏细节悄悄“玩梗”，这双羊年限定球鞋有哪些值得留意的设计亮点？
 
-標籤：Mariah Carey、All I Want For Christmas Is You
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261228_ls_onitsuka-tiger4.jpg%3Fitok%3Dnj8VqYuI&q=75"></div>
 
+向来走利落复古路线的MEXICO 66，这回玩起软萌风！
 
----
-### 13岁Prince George身高逼近180cm？Prince William这样笑回
+鞋身以白色为主调，搭配红色虎爪纹，最吸睛的莫过于鞋身外侧换上了灵感源自羊毛的毛绒面料，就连后跟饰片也变得毛茸茸，光看就让人忍不住想伸手摸一摸。
 
-*2026-12-27 09:49｜vibes by 8world*
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261228_ls_onitsuka-tiger2.jpg%3Fitok%3DtxDaBps8&q=75"></div>
 
-摘要：英国王室12月25日照例前往Sandringham Estate的St Mary Magdalene Church参加圣诞礼拜，King Charles III领军出席，Prince William与Kate Middleton也带着3名子女亮相。
+有趣的是，鞋身内侧的虎爪纹却采用仿山羊皮革的粒面纹理。一面蓬松可爱，一面简约利落，两种截然不同的质感碰撞，让经典薄底球鞋多了几分反差萌。
 
-13岁的Prince George成为焦点，不仅身高已接近约191cm的Prince William，声音也明显更成熟；他今年9月已入读Eton College。
+生肖彩蛋还藏在鞋子里！鞋垫特别融入象征富足与繁荣的羊角图案，将新年好寓意藏于脚下，颇有“步步走好运”的意味。
 
-Princess Charlotte与Prince Louis沿途亲切和民众互动，Kate Middleton也热情握手、合照和自拍，因聊得投入而比家人晚近10分钟离开。
+鞋款也附上带有蓬松质感的备用鞋带，想走复古运动风，还是增添一点软萌气息，换个鞋带就能转换风格。
 
-Queen Camilla因季节性流感缺席今年活动，Prince Harry与Meghan Markle则留在美国加州，与家人共度圣诞。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261228_ls_onitsuka-tiger3.jpg%3Fitok%3DktR3WfY7&q=75"></div>
 
-本摘要由AI辅助生成，仅供参考
+在新加坡过年，穿不了毛绒大衣，不如把毛茸茸的时尚元素转移到脚上！
 
----
+红白配色既应景，又不会过于隆重，无论是搭配牛仔裤、百褶短裙，还是一身简约的白色洋装，都能让脚下那一抹红成为造型亮点。
 
-（综合讯）英国王室于圣诞节（12月25日）举行传统圣诞活动，由国王Charles III率领王室成员前往Sandringham Estate的St Mary Magdalene Church参加礼拜。Prince William与Kate Middleton夫妇也带着3名子女一同亮相，其中13岁的Prince George明显长高，身高已接近爸爸。
+即使过了农历新年，也不必急着将这双生肖限定球鞋收进鞋柜，毕竟复古球鞋加上毛绒元素，本身就是充满趣味的时尚组合。
 
-Prince William身高约191cm。当资深王室粉丝John Loughrey问Prince George是否已有180cm时，Prince William笑着回答：“是啊，他快追上我了！”父子俩并肩而行，身高差距越来越小，成为当天的焦点。
+Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品牌门店及官方网站入手。
 
-除了身高变化，Prince George的声音也让不少网友惊讶。现场视频显示，他沿途与民众握手、交谈，嗓音已经褪去稚气，变得低沉成熟，让网友感叹他真的长大了。
-
-今年9月，Prince George跟随父亲的脚步，进入英国知名寄宿学校Eton College就读。完成期末考试后，他终于与父母及弟妹一同参加圣诞活动。
-
-当天，11岁的Princess Charlotte亲切收下民众送来的鲜花，还与小女孩互动；8岁的Prince Louis则依旧活泼调皮，收到巨型棒棒糖和巧克力后，还大方与表弟Lucas Tindall分享。
-
-Kate Middleton也亲切地与现场民众握手、拥抱和合照，甚至亲自拿起游客手机自拍。由于与民众聊天太投入，她比Prince William和孩子们晚了近10分钟离开，最后还加快脚步追赶家人。
-
-今年圣诞活动中，Queen Camilla因季节性流感缺席；Prince Harry与Meghan Markle则留在美国加州，与丈母娘的一家共度佳节。
-
-標籤：英国王室、Prince George、Prince William、圣诞节
+標籤：Onitsuka Tiger、MEXICO 66、2027新春攻略
 
 
 ---
@@ -2398,46 +2596,6 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 
 ---
-### 泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家
-
-*2026-12-26 11:41｜陈祎婷*
-
-行李还没到，泰迪熊先来了！泰国曼谷素万那普机场（Suvarnabhumi Airport）配合圣诞佳节，于12月24日及25日向抵境的国际旅客免费派送2000只白色泰迪熊，为旅客送上暖心的节日惊喜。机场别出心裁地将一只只可爱的白色泰迪熊放在行李输送带上，让原本等待领取行李的旅客收获意外惊喜，现场洋溢着欢乐的节日气氛。素万那普机场也在社交媒体分享这一温馨画面，并俏皮写道：“当行李输送带变成快乐输送带。”这项圣诞送礼活动在机场客运大楼二楼的国际抵境大厅举行，收到礼物的旅客包括搭乘北欧航空（Scandinavian Airlines）SK973航班从丹麦哥本哈根抵境，以及搭乘英国航空（British Airways）BA2231航班从英国伦敦抵境的旅客。机场希望通过这份小礼物，让旅客在圣诞期间的旅程中增添一段美好的回忆，为泰国之旅留下难忘的印象。
-
-摘要：泰国曼谷素万那普机场配合圣诞节，于12月24日及25日向国际抵境旅客免费送出2000只白色泰迪熊。
-
-机场把泰迪熊放上行李输送带，让等候领行李的旅客收获意外惊喜，现场洋溢欢乐节日气氛。
-
-活动在国际抵境大厅举行，北欧航空SK973及英国航空BA2231部分旅客获赠礼物，机场盼为旅程增添美好回忆。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
-
-13岁Prince George身高逼近180cm？Prince William这样笑回
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3DGIdspCXs&q=75"></div>
-
-（图：Suvarnabhumi Airport FB）
-
-泰国曼谷素万那普机场（Suvarnabhumi Airport）配合圣诞佳节，于12月24日及25日向抵境的国际旅客免费派送2000只白色泰迪熊，为旅客送上暖心的节日惊喜。
-
-机场别出心裁地将一只只可爱的白色泰迪熊放在行李输送带上，让原本等待领取行李的旅客收获意外惊喜，现场洋溢着欢乐的节日气氛。
-
-素万那普机场也在社交媒体分享这一温馨画面，并俏皮写道：“当行李输送带变成快乐输送带。”
-
-这项圣诞送礼活动在机场客运大楼二楼的国际抵境大厅举行，收到礼物的旅客包括搭乘北欧航空（Scandinavian Airlines）SK973航班从丹麦哥本哈根抵境，以及搭乘英国航空（British Airways）BA2231航班从英国伦敦抵境的旅客。
-
-机场希望通过这份小礼物，让旅客在圣诞期间的旅程中增添一段美好的回忆，为泰国之旅留下难忘的印象。
-
-標籤：Suvarnabhumi airport、素万那普机场、Thailand、泰国
-
-
----
 ### Penang Place将提前结业，夫妻感恩顾客支持供6名子女念完大学
 
 *2026-12-26 16:28｜陈祎婷*
@@ -2482,91 +2640,135 @@ Paul也邀请顾客在餐厅结业前，携同亲友前来品尝喜爱的槟城�
 
 
 ---
-### Onitsuka Tiger变身“软萌小绵羊”！2027羊年限定MEXICO 66换上毛绒虎爪纹
+### 孙怡爆恋上小10岁桌球冠军，新欢撞脸前夫还陷劈腿疑云！
 
-*2026-12-27 22:56｜陈诗雨*
+*2026-12-28 08:35｜vibes by 8world*
 
-摘要：Onitsuka Tiger为MEXICO 66推出2027羊年限定款，以白色鞋身搭配红色虎爪纹，并融入羊毛感毛绒面料与仿山羊皮革纹理，呈现复古与软萌反差。
+摘要：孙怡近日被传与小10岁的桌球世界冠军吴宜泽发展姐弟恋，网上流出疑似聊天记录与同框画面，两人互动因此引发关注。
 
-鞋垫加入象征富足繁荣的羊角图案，另附蓬松质感备用鞋带，让鞋款在细节和造型变化上更贴合新年主题。
+恋情传闻未获证实前，吴宜泽又被爆疑似同时与多名女子来往，相关截图及画面在网上传播，但内容真实性仍未获确认。
 
-这款红白配色球鞋适合日常穿搭，农历新年后也能继续穿；Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261228_ls_onitsuka-tiger-cover.jpg%3Fitok%3DsH-EArYG&q=75"></div><p align="center"><em>（图：Onitsuka Tiger）</em></p>
-
-谁说老虎不能走可爱路线？迎接2027农历羊年，日本时尚品牌Onitsuka Tiger为人气鞋款MEXICO 66换上新装，将绵羊毛茸茸的可爱元素融入经典复古鞋型，再配上喜气洋洋的红白配色，让新年穿搭多几分俏皮感！
-
-没有大张旗鼓地将生肖图案印在鞋身上，而是从材质、配色到隐藏细节悄悄“玩梗”，这双羊年限定球鞋有哪些值得留意的设计亮点？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261228_ls_onitsuka-tiger4.jpg%3Fitok%3Dnj8VqYuI&q=75"></div>
-
-向来走利落复古路线的MEXICO 66，这回玩起软萌风！
-
-鞋身以白色为主调，搭配红色虎爪纹，最吸睛的莫过于鞋身外侧换上了灵感源自羊毛的毛绒面料，就连后跟饰片也变得毛茸茸，光看就让人忍不住想伸手摸一摸。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261228_ls_onitsuka-tiger2.jpg%3Fitok%3DtxDaBps8&q=75"></div>
-
-有趣的是，鞋身内侧的虎爪纹却采用仿山羊皮革的粒面纹理。一面蓬松可爱，一面简约利落，两种截然不同的质感碰撞，让经典薄底球鞋多了几分反差萌。
-
-生肖彩蛋还藏在鞋子里！鞋垫特别融入象征富足与繁荣的羊角图案，将新年好寓意藏于脚下，颇有“步步走好运”的意味。
-
-鞋款也附上带有蓬松质感的备用鞋带，想走复古运动风，还是增添一点软萌气息，换个鞋带就能转换风格。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261228_ls_onitsuka-tiger3.jpg%3Fitok%3DktR3WfY7&q=75"></div>
-
-在新加坡过年，穿不了毛绒大衣，不如把毛茸茸的时尚元素转移到脚上！
-
-红白配色既应景，又不会过于隆重，无论是搭配牛仔裤、百褶短裙，还是一身简约的白色洋装，都能让脚下那一抹红成为造型亮点。
-
-即使过了农历新年，也不必急着将这双生肖限定球鞋收进鞋柜，毕竟复古球鞋加上毛绒元素，本身就是充满趣味的时尚组合。
-
-Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品牌门店及官方网站入手。
-
-標籤：Onitsuka Tiger、MEXICO 66、2027新春攻略
-
-
----
-### 丧母后首过圣诞！佘诗曼隔空喊话妈妈：我想念你
-
-*2026-12-27 23:35｜vibes by 8world*
-
-摘要：佘诗曼迎来母亲Lily离世后的首个圣诞节，在IG转发写有“祝你在天堂圣诞快乐”的卡片，并配上Sarah McLachlan的“Answer”，表达对亡母的思念。
-
-佘诗曼早前透露陪母亲抗病5年，形容妈妈如今终于“毕业”；她也表示会化悲痛为动力，学习妈妈豁达面对人生。
-
-佘诗曼今年凭《正义女神》入围《万千星辉颁奖典礼2026》最佳女主角，2027年1月10日澳门颁奖礼是否现身，成为外界关注焦点。
+截至目前，孙怡与吴宜泽都未回应。孙怡曾与董子健结婚并于2022年8月8日离婚，这次新绯闻也再度带动外界讨论其感情动向。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261228_ent_charmaine-sheh-cover_0.jpg%3Fitok%3D6A0q48zW&q=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_sun-yi.jpg%3Fitok%3Df_xixFBN&q=75"></div>
 
-（综合讯）佳节倍思亲！香港视后 佘诗曼 的76岁母亲Lily早前因病离世，今年圣诞节也是她失去妈妈后迎来的首个佳节。佘诗曼在社媒隔空向亡母送上圣诞祝福，短短几句话，道尽对妈妈的思念，令人鼻酸。
+（综合讯）新恋情还没认，就先陷入桃色风波！33岁中国女星孙怡近日被爆与小她10岁的桌球世界冠军吴宜泽谱出姐弟恋，两人的疑似暧昧聊天记录及见面画面相继曝光。没想到，男方随后竟被爆疑似同时与多名女子交往，让这段尚未获当事人证实的恋情再添话题。
 
-前天（25日）圣诞节，佘诗曼在IG限时动态转发一张来自心灵疗愈专页的粉红色爱心卡片，上面以英文写道：“直到我们再次相见，祝你在天堂圣诞快乐。我想念你。”她还选用加拿大女歌手Sarah McLachlan的歌曲“Answer”作为背景音乐，思母之情尽在不言中。
+孙怡与吴宜泽的疑似聊天记录昨天（27日）在网上疯传。从曝光的截图可见，两人不仅讨论见面时间、相约打游戏，男方还提到“手表落在你房间了”，引发外界对两人关系的诸多揣测。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261228_ent_charmaine-sheh2.png%3Fitok%3DYbueHpXP&q=75"></div>
+有网民也翻出两人过去一同出席公开活动的画面，只见双方有说有笑，互动自然，让这段横跨娱乐圈与体育界的姐弟恋传闻越传越烈。
 
-佘诗曼早前于12月20日 发长文公布母亲离世的消息 ，形容陪伴妈妈抗病5年，如今终于“毕业”。她也承诺会化悲痛为工作动力，学习妈妈豁达的人生态度，好好“活在当下”，更与妈妈约定要做“亿生亿世”的母女。
+正当网民还在热议这对跨界CP时，有爆料者指吴宜泽的感情生活复杂，声称他前脚才向孙怡发送“手表落在你房间了”的讯息，后脚便亲昵地称呼另一名女子为“宝贝”。流出的疑似聊天记录甚至涉及服用避孕药等私密话题，爆料者还公开疑似吴宜泽带女生回家的闭路电视画面，引发轩然大波。
 
-尽管佘诗曼承诺会继续努力工作，但刚经历丧母之痛的她，接下来的工作动向也备受关注。
+截至目前，孙怡与吴宜泽双方均未针对恋情传闻及相关指控作出回应，网上流传的爆料内容也尚未获得证实。
 
-佘诗曼今年凭剧集《正义女神》入围《万千星辉颁奖典礼2026》最佳女主角，更被视为夺奖大热，有望第5度登上TVB视后宝座。 颁奖礼将于2027年1月10日在澳门举行，届时佘诗曼会否现身争奖，也成为不少网民和剧迷关注的焦点。
+孙怡的感情生活向来备受关注。她与演员董子健于2017年结婚，婚后育有一名女儿，两人于2022年8月8日宣布离婚，结束5年婚姻。
 
-随着佘妈妈Lily离世，佘诗曼的家庭背景也再度受到关注。据悉，Lily年轻时曾担任香港电台DJ，与曾志伟、陈百祥、陈欣健等圈中人相熟，哥哥更是已故TVB资深绿叶演员陈狄克。
+恢复单身后，孙怡曾与恋爱综艺节目嘉宾滕光正传出绯闻，却一度卷入“小三”争议，这段恋情传闻最终不了了之。
 
-佘诗曼的祖父佘公正曾任香港保良局总理，父亲佘帝宏却在她5岁时因车祸离世。Lily自此一肩扛起家庭重担，接手贸易生意，独力抚养3名子女长大。
+如今再传出姐弟恋，有眼尖网民发现，绯闻新欢吴宜泽竟与孙怡的前夫董子健有几分神似！两人的五官及神韵被拿来比较，意外掀起另一波讨论。
 
-佘诗曼自小与妈妈感情深厚，母女俩曾同床共眠超过10年。近年为了留在香港陪伴病母，她不惜减少外地工作，据报道还曾斥资200万港元（约33万新元）租下半山住宅，让妈妈安心休养。如今挚爱的妈妈离去，更让人心疼。
+標籤：孙怡、Sun Yi
 
-標籤：佘诗曼、Charmaine Sheh
+
+---
+### 父母漂洋过海谋生、当小贩早出晚归 陈建彬、许美珍、陈锦宏传承刻苦耐劳精神
+
+*2026-12-28 08:16｜陈祎婷*
+
+摘要：Viu与金刚媒体推出30集华语短剧《遗产》（The Inheritance），结合家族恩怨、悬疑与超自然元素，讲述“智恩”因继承遗产而一步步揭开家族秘密。
+
+陈建彬饰演已故家族掌权人“林震天”，以灵魂身份影响孙女“智恩”；许美珍饰演掌握林家内幕的继母“淑玲”，陈锦宏则出演卷入命案的律师“泰宇”。
+
+受访时，许美珍称自己戏里戏外都能守住秘密，也获陈锦宏认同；3人同时提到，自己深受父母勤俭持家、刻苦耐劳精神影响。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_chasetan_cynthiakoh_marcuschin.jpg%3Fitok%3Dh_R4ytrj&q=75"></div><p align="center"><em>（摄影：李俊磊）</em></p>
+
+Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（ The Inheritance ），剧情融合家族恩怨、悬疑与超自然元素，讲述女主角 “ 智恩 ” 因意外获得一笔遗产，逐步揭开家族深埋多年的秘密。
+
+陈建彬是剧中的 “ 灵魂人物 ” ，饰演林氏商业帝国的创办人 “ 林震天 ” 。他死后以灵魂的形式重返人间，不时出现在被他指定为继承人的孙女 “ 智恩 ” 面前，试图左右她的决定，希望她能挽救家族声誉。
+
+陈建彬笑称，自己在剧中说了不少 “ 鬼话 ” 。谈及与荧幕孙女 Rurusama 的戏外互动，他透露对方一口 “Ang Moh” 式的华语让他印象深刻，笑言她 “ 讲华语好像讲英语 ” ，让他忍俊不禁。
+
+许美珍饰演 郑斌辉 的妻子 “ 淑玲 ” ，也是女主角的继母。多年来，她在林家委曲求全、息事宁人，却是掌握最多家族秘密的人，尤其对陈建彬和郑斌辉这对父子俩干过的伤天害理之事了如指掌。
+
+现实生活中，许美珍也自认是个守得住秘密的人。她透露，身边的朋友有心事都会向她倾诉： “ 我也不喜欢闲言闲语，可能他们觉得我在这方面很可靠，很放心跟我说秘密吧。 ”
+
+一同受访的陈锦宏也深表认同： “ 我有事情也是问她、找她。 ”
+
+陈锦宏在剧中饰演林家精英律师 “ 泰宇 ” ，和其他人一样都卷入家族谋杀案。 他表示，现实中对于理财没有信心，若要从《遗产》卡士中选出一位值得托付财产的人，许美珍绝对是他的首选。
+
+那么，许美珍和陈建彬又最信任谁来打理自己的财产？观看访问视频。
+
+《遗产》剧情围绕遗产继承展开，问及从父母身上继承或遗传了哪些特质？陈建彬、许美珍和陈锦宏不约而同地提到父母勤俭节约、刻苦耐劳的美德。
+
+陈建彬透露，父母从中国来到新加坡，是第一代南洋华侨。 “ 他们非常节俭，小时候爸爸月薪才百多块，要养活一家五口，让我学到了父母节俭的美德。 ”
+
+许美珍和陈锦宏的成长背景相似，父母都是靠餐饮业维生。
+
+陈锦宏的父母是卖肉脞面的小贩： “ 我从小看他们从早做到晚，看他们这么辛苦，也学到了这份刻苦耐劳的精神。 ”
+
+许美珍则分享，小时候家境并不富裕，但父母总能想方设法赚钱养家。 “ 没有钱的时候，父母很有创意，一下做餐饮外烩，一下卖沙爹，很多花样，总会想办法找东西做，这方面我也学到了一点。 ”
+
+不过，她认为自己从父母身上学到最宝贵的，还是刻苦耐劳的精神。 “ 爸妈觉得，有手有脚，就不怕饿死。 ”
+
+身为公众人物，许美珍希望以身作则，将坚持不懈的精神传承下去。回顾自己 18 岁踏入演艺圈至今，事业经历过高低起伏，她庆幸自己一路坚持到了今天。
+
+陈建彬则希望大家记得他待人处事圆融的一面。他认为，无论与什么人相处，不必过于卑微，而是要在一定的原则和框架下，与人和谐相处，圆融地处理人际关系。
+
+陈锦宏则想起王嘉尔近日对一路跟随他的粉丝所说的一番话，表示艺人也是普通人，只是从事不同的工作，希望大家能够一视同仁。
+
+他对此深表认同，也希望大家无论面对的是大明星还是普通人，都能以礼相待。
+
+那么， 3 人在各自的家庭中，又扮演着什么样的角色？是经济支柱、和事佬、捣蛋鬼，还是决策者？观看访问视频揭晓！
+
+《遗产》（ The Inheritance ）已经在 viu 及金刚媒体平台上线。
+
+標籤：许美珍、Cynthia Koh、Marcus Chin、陈建彬、Chase Tan、陈锦宏
+
+
+---
+### 黄宣晒一家三口合照宣布当爸！A-Lin留言抢认孙
+
+*2026-12-28 00:00｜vibes by 8world*
+
+（综合讯）台湾歌手黄宣以台语“哇洗拎老北”（我是你老爸）幽默报喜，宣布当爸了！黄宣与经纪人Elsie登记结婚后，今年10月晒出老婆的孕肚照，幽默以“出人命了”宣布即将当爸的喜讯。他昨天（27日）在IG发文宣布老婆已平安生产，并晒出一家三口的首张全家福。平时搞怪逗趣的他，抱着宝宝时却流露出难得一见的温柔神情，满满父爱藏不住。黄宣在IG发文，以台语幽默写下“哇洗拎老北”（我是你老爸），分享初为人父的喜悦。照片中，只见他头戴蓝色帽子、戴着口罩，瞪大双眼对着镜头自拍，还不忘搞怪比手势。一旁的老婆Elsie则满脸笑容，怀里抱着裹在粉色包巾里的宝宝，一家三口同框，画面温馨又幸福。
+
+摘要：黄宣在IG以台语“哇洗拎老北”报喜，宣布老婆Elsie已平安生产，正式升格当爸爸。
+
+黄宣晒出一家三口首张全家福，也分享自己抱着宝宝的照片，记录初为人父的喜悦与温柔一面。
+
+黄宣10月曾公开Elsie孕肚照宣布将当爸，如今喜讯成真；柯佳嬿、A-Lin、ØZI等艺人也留言送上祝福。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_yellow.jpg%3Fitok%3DvcC0BA-0&q=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
+
+（综合讯）台湾歌手 黄宣 以台语“哇洗拎老北”（我是你老爸）幽默报喜，宣布当爸了！
+
+黄宣与经纪人Elsie登记结婚后，今年10月晒出老婆的孕肚照， 幽默以“出人命了”宣布即将当爸的喜讯 。他昨天（27日）在IG发文宣布老婆已平安生产，并晒出一家三口的首张全家福。平时搞怪逗趣的他，抱着宝宝时却流露出难得一见的温柔神情，满满父爱藏不住。
+
+黄宣在IG发文，以台语幽默写下“哇洗拎老北”（我是你老爸），分享初为人父的喜悦。照片中，只见他头戴蓝色帽子、戴着口罩，瞪大双眼对着镜头自拍，还不忘搞怪比手势。一旁的老婆Elsie则满脸笑容，怀里抱着裹在粉色包巾里的宝宝，一家三口同框，画面温馨又幸福。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_yellow2.jpg%3Fitok%3Dpm-rHwpJ&q=75"></div>
+
+另一张照片中，黄宣穿着医院黄色隔离衣，小心翼翼地将宝宝抱在怀里，低头温柔凝视宝宝，一改平日古灵精怪的形象，慈爱的眼神瞬间融化网民的心。
+
+喜讯曝光后，演艺圈好友纷纷送上祝福。柯佳嬿留言“摩羯座”，A-Lin则兴奋喊道“我的孙仔”。戴爱玲、叶芷妤、ØZI、林柏宏等艺人也纷纷献上祝贺。
+
+標籤：黄宣、Yellow Huang
 
 
 ---
@@ -2618,9 +2820,9 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 
 ---
 
-圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
+丧母后首过圣诞！佘诗曼隔空喊话妈妈：我想念你
 
-13岁Prince George身高逼近180cm？Prince William这样笑回
+5566“攻蛋”秒杀！王仁甫晒爱妻感动落泪照
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_e-news_zhao-liying-award-news-turns-out-to-be-a-mix-up.png%3Fitok%3Duj_aJmle&q=75"></div>
 
@@ -2652,9 +2854,9 @@ RITSU原定2027年2月5日的生日活动将取消庆生形式，改为举办告
 
 ---
 
-圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
+丧母后首过圣诞！佘诗曼隔空喊话妈妈：我想念你
 
-13岁Prince George身高逼近180cm？Prince William这样笑回
+5566“攻蛋”秒杀！王仁甫晒爱妻感动落泪照
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_jk-zone_ritsu-dies.jpeg%3Fitok%3DlgKpWuTN&q=75"></div>
 
@@ -2669,140 +2871,6 @@ RITSU原定2027年2月5日的生日活动将取消庆生形式，改为举办告
 此外，她原定于2027年2月5日举行的生日活动，也将取消庆生形式，改为举办告别会，具体安排仍在规划中。官方表示，她永远是团体重要的一员。
 
 標籤：ワタシは雨、Watashi wa Ame、RITSU、月神酒りつ
-
-
----
-### 食谱：黄金虾仁炒饭
-
-*2026-12-27 16:49｜vibes by 8world*
-
-材料：鸡蛋/2个隔夜白饭/1碗（约300g）食用油/适量蒜末/1茶匙虾仁、午餐肉（切块）/各50g盐/半茶匙白胡椒粉/少许生抽/半茶匙葱花/少许做法：1. 将1个鸡蛋打散，倒入隔夜白饭中，充分拌匀，让每粒米饭均匀裹上一层薄薄的蛋液。2. 将锅烧热，加入少许油，将另一个鸡蛋炒至蓬松、约七成熟，盛出备用。3. 锅中加入适量食用油，放入蒜末爆香，再加入虾仁和午餐肉块，炒至熟透并散发香气。4. 倒入黄金蛋液米饭，转中大火，不断用锅铲推、压、翻炒，将米饭炒散。炒至饭粒松散、蛋香浓郁，颜色呈现漂亮的金黄色。5. 加入盐、白胡椒粉及少许生抽，翻炒均匀，再放入之前炒好的鸡蛋。6. 撒上葱花，快速翻炒几下，即可出锅。
-
-圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
-
-13岁Prince George身高逼近180cm？Prince William这样笑回
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ls_food_golden-egg-with-shrimp-fried-rice-recipe.jpeg%3Fitok%3DCyU1-OI8&q=75"></div>
-
-（食谱、图：Mr. Peter Cooking Show FB）
-
-鸡蛋/2个隔夜白饭/1碗（约300g）食用油/适量蒜末/1茶匙虾仁、午餐肉（切块）/各50g盐/半茶匙白胡椒粉/少许生抽/半茶匙葱花/少许
-
-1. 将1个鸡蛋打散，倒入隔夜白饭中，充分拌匀，让每粒米饭均匀裹上一层薄薄的蛋液。2. 将锅烧热，加入少许油，将另一个鸡蛋炒至蓬松、约七成熟，盛出备用。3. 锅中加入适量食用油，放入蒜末爆香，再加入虾仁和午餐肉块，炒至熟透并散发香气。4. 倒入黄金蛋液米饭，转中大火，不断用锅铲推、压、翻炒，将米饭炒散。炒至饭粒松散、蛋香浓郁，颜色呈现漂亮的金黄色。5. 加入盐、白胡椒粉及少许生抽，翻炒均匀，再放入之前炒好的鸡蛋。6. 撒上葱花，快速翻炒几下，即可出锅。
-
-標籤：食谱大全、食谱、炒饭
-
-
----
-### 林妈妈是刘德华粉丝 林俊杰自曝与刘德华的“亲戚关系”
-
-*2026-12-27 16:42｜vibes by 8world*
-
-摘要：刘德华“About Life”巡回演唱会昨晚（26日）在香港体育馆举行第8场，邀请林俊杰担任嘉宾，两人在台上惊喜透露彼此有远房亲戚关系。
-
-刘德华分享，林俊杰曾在马来西亚开唱时，特地通过电话为自己唱生日歌并拍片送祝福，让他印象深刻。
-
-当晚两人合唱《冰雨》，林俊杰也献唱《修炼爱情》；刘德华还邀林俊杰为“22岁”的自己唱“Happy Birthday”，炒热全场气氛。
-
-林俊杰妈妈也现身支持偶像刘德华，双方围绕“从小看我长大”展开幽默互动，为演出增添轻松笑点。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_jk-zone_andy-lau-and-jj-lin-are-relatives.jpeg%3Fitok%3DeEQxltX-&q=75"></div>
-
-（综合讯）刘德华“About Life”巡回演唱会第8场于昨晚（26日）在香港体育馆登场，并邀请林俊杰担任嘉宾。林俊杰在台上透露，两人其实是远房亲戚，笑言“你太太的妹夫是我姨丈的堂哥”。
-
-听完这段特别的亲戚关系，刘德华也笑说：“这个特别的缘分，你不说我也不知道。这样算来，说不定你是我弟弟呀！如果我跟你真的有这段关系，我相信我日后唱歌一定会跟你一样，越来越好听。“
-
-回忆起与林俊杰的缘分，刘德华透露，林俊杰当年在马来西亚举办演唱会时，恰好是自己的生日。林俊杰当时还特地通过电话为他唱了一首生日歌，并拍摄影片分享到网上，让他留下深刻印象。
-
-昨晚，刘德华假装自己只有22岁，特别邀请林俊杰为他演唱多次“{Happy Birthday”。林俊杰也爽快答应献唱，现场歌迷纷纷鼓掌响应，气氛十分热烈。
-
-林俊杰先与刘德华合唱经典歌曲《冰雨》，随后演唱自己的代表作《修炼爱情》。刘德华笑称，林俊杰的Key太高，还是让他自己独唱比较好，自己就在旁边欣赏。
-
-此外，林俊杰的妈妈昨晚也亲自到场支持。林妈妈一直以来都是刘德华的粉丝，让刘德华忍不住笑问林俊杰：“你妈妈是不是从小看我长大？”
-
-林俊杰则幽默回应：“不是，是一起成长的。我才是从小听你的歌长大。”
-
-標籤：刘德华、Andy Lau、JJ Lin、林俊杰
-
-
----
-### 家事放一边！狄莺积极进军中国歌仔戏圈
-
-*2026-12-27 14:55｜vibes by 8world*
-
-摘要：狄莺近日再赴厦门演出，搭档当地知名歌仔戏小生杨跃宗，持续拓展中国大陆歌仔戏市场。
-
-狄莺曾与杨跃宗合唱《身骑白马》；她指出杨跃宗在厦门颇具人气，两人台上合作默契。
-
-杨跃宗有“小杨怀民”之称，杨怀民表示两人并非师徒；杨跃宗自小受母亲影响接触戏曲，因而爱上歌仔戏。
-
-据报道，狄莺近半年积极在厦门经营人脉与商演，未来也有意成立个人戏团，进军野台及外台戏市场。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
-
-13岁Prince George身高逼近180cm？Prince William这样笑回
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_e-news_di-ying-wenture-into-china_01.png%3Fitok%3DiCB5KyJc&q=75"></div><p align="center"><em>（图：艺人TikTok视频截图）</em></p>
-
-（综合讯）狄莺积极拓展中国大陆歌仔戏市场，近日再度前往厦门演出，合作对象是当地知名歌仔戏小生杨跃宗。
-
-狄莺早前曾介绍杨跃宗是自己的合作伙伴，两人还合唱《薛平贵与王宝钏》的经典唱段《身骑白马》。她透露，杨跃宗在厦门相当有名气，甚至让她忍不住“吃醋”，两人台上默契十足。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_e-news_di-ying-wenture-into-china_02.png%3Fitok%3DRVAoeg_r&q=75"></div>
-
-杨怀民（左）澄清与杨跃宗并无师徒关系。（图：互联网）
-
-杨跃宗在当地有“小杨怀民”之称，原因可能与他的外形神韵及歌仔戏小生身份有关。对此，台湾歌仔戏小生杨怀民表示，杨跃宗是当地知名团长，演出经验丰富，几乎天天登台，两人并无师徒关系。
-
-杨跃宗的歌仔戏缘分也颇有故事。他曾透露，自己来自单亲家庭，小时候母亲常带他接触戏曲，加上欣赏杨怀民的演出，逐渐爱上歌仔戏。
-
-据报道，狄莺近半年积极在厦门拓展人脉、接洽商演，未来还有意成立个人戏团，进军野台及外台戏市场。
-
-標籤：狄莺、Di Ying、杨怀民、Yang Huai Min、杨跃宗
-
-
----
-### 王晶批经纪人纵容艺人 看死荣梓杉：私生活太混乱，很难红
-
-*2026-12-27 14:24｜vibes by 8world*
-
-（综合讯）20岁的中国男星荣梓杉近日卷入性侵疑云，香港导演王晶近日接受采访时谈及此事，直言年轻艺人如果缺乏管教，容易在成名后迷失自我。王晶认为，部分中国大陆的经纪人过于迁就流量明星，把艺人当成“摇钱树”，担心严格管理会影响续约，因此对他们言听计从。相比之下，过去香港经纪公司对艺人的私生活和行为管理较为严格，若出现负面绯闻，往往会被召回公司训话。王晶谈到香港演艺圈曾发生女歌手与已婚男艺人在车内亲热的绯闻。由于女方当时也有公开交往的男友，事件曝光后事业受到影响。他以此说明，艺人的私生活也可能影响公众形象与演艺发展。谈到曾合作的童星，王晶表示，谢苗和释小龙都让他比较放心，认为两人家庭教育良好，懂得自我约束。他也提到，刘德华、周润发、梁朝伟及郑伊健等香港艺人，在感情生活方面较少出现重大争议，并总结：“个人生活太混乱的，不会红到哪里去。”
-
-摘要：荣梓杉卷入性侵疑云后，王晶受访指年轻艺人若缺乏管教，成名后容易迷失，自律与家庭教育都很关键。
-
-王晶批评部分中国大陆经纪人把艺人当“摇钱树”，因担心影响续约而过度迁就；他称香港经纪公司过去对艺人行为与私生活管理更严格。
-
-王晶以香港演艺圈旧绯闻为例，指私生活风波会拖累公众形象与演艺发展；他也提到谢苗、释小龙，以及刘德华等人较少出现重大争议。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
-
-13岁Prince George身高逼近180cm？Prince William这样笑回
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_e-news_wong-jing-says-messy-private-lives-hurt-stars-careers.png%3Fitok%3DBW3vuKJu&q=75"></div>
-
-（综合讯）20岁的中国男星近日卷入性侵疑云，香港导演王晶近日接受采访时谈及此事，直言年轻艺人如果缺乏管教，容易在成名后迷失自我。
-
-王晶认为，部分中国大陆的经纪人过于迁就流量明星，把艺人当成“摇钱树”，担心严格管理会影响续约，因此对他们言听计从。相比之下，过去香港经纪公司对艺人的私生活和行为管理较为严格，若出现负面绯闻，往往会被召回公司训话。
-
-王晶谈到香港演艺圈曾发生女歌手与已婚男艺人在车内亲热的绯闻。由于女方当时也有公开交往的男友，事件曝光后事业受到影响。他以此说明，艺人的私生活也可能影响公众形象与演艺发展。
-
-谈到曾合作的童星，王晶表示，谢苗和释小龙都让他比较放心，认为两人家庭教育良好，懂得自我约束。
-
-他也提到，刘德华、周润发、梁朝伟及郑伊健等香港艺人，在感情生活方面较少出现重大争议，并总结：“个人生活太混乱的，不会红到哪里去。”
-
-標籤：王晶、Wong Jing、Rong Zishan、荣梓杉
 
 
 ---
@@ -2980,51 +3048,33 @@ Nikki爱他爱到无法挡，把Bear当作世界的中心，你就是我的唯�
 
 
 ---
-### “Jumanji: Open World” 游戏入侵现实世界，黄金班底默契依旧！
+### 圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
 
-*2026-12-24 13:06｜林家豪*
+*2026-12-27 09:25｜vibes by 8world*
 
-摘要：《Jumanji: Open World》是新版三部曲最终章，把“玩家进入游戏”反转成“游戏入侵现实世界”，为横跨30年的系列开启新局。
+摘要：Mariah Carey的圣诞歌曲“All I Want For Christmas Is You”赢下版权官司，美国加州法院驳回两名创作者提出的2000万美元索赔。
 
-Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gillan全员回归，玩家与游戏化身首次在现实碰面，笑点与混乱升级。
+法院同时裁定，原告须支付Mariah Carey及其他共同被告近60万美元律师费。
 
-电影延续动作冒险与群戏喜剧特色，4位主演默契依旧，尤其Dwayne Johnson和Kevin Hart凭反差演出撑起不少笑料。
+这首圣诞歌曲每年平均进账约340万美元，累计收益已突破1亿美元，今年12月再登Billboard单曲榜冠军。
 
-新概念虽有新鲜感，但剧情仍沿用系列熟套路，角色互换的惊喜减弱；整体仍是一部轻松热闹的合家欢作品。
+除了歌曲长红，Mariah Carey也持续接获广告与周边合作，并预计于2027年重返Super Bowl舞台献唱。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_music_mariah-carey-christmas_song-wins-copyright-lawsuit.jpeg%3Fitok%3DwafvEhQU&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld.jpeg%3Fitok%3D6VqdXse5&q=75"></div><p align="center"><em>20261224 ent jumanjiopenworld</em></p>
+（综合讯）每逢圣诞节，Mariah Carey的经典歌曲“All I Want For Christmas Is You”几乎无处不在。这首发行超过30年的圣诞神曲，不仅让她稳坐“圣诞女王”宝座，近日更传来胜诉消息。
 
-（图：Sony Pictures ）
+此前，两名创作者指控歌曲涉嫌抄袭，并索赔2000万美元（约2597万新元）。美国加州法院最终驳回案件，还裁定原告须支付Mariah Care及其他共同被告近60万美元（约78万新元）的律师费。
 
-从1995年的神秘棋盘游戏，到2017年进化成危机四伏的电玩世界，“Jumanji”系列不断改写游戏规则，带领观众展开充满惊喜与欢笑的冒险。暌违7年推出的“Jumanji: Open World”迎来新版三部曲最终章，这一次不再只是玩家闯入游戏，而是游戏入侵现实世界，为这场横跨多年的银幕冒险掀开全新篇章。
+这首歌曲的吸金能力同样惊人，平均每年带来约340万美元（约441.5万新元）收入，累计收益已突破1亿美元（约1亿3000万新元）。今年12月，它再次登上美国Billboard单曲榜冠军，累计夺冠达23周，持续刷新纪录。
 
-导演Jake Kasdan再次掌舵，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gillan 4位黄金班底悉数回归，当游戏中的正反派角色及凶猛野兽被意外释放到现实世界，熟悉的城市顿时沦为危机四伏的游戏场，而玩家与游戏化身更首次在现实世界碰面，为故事增添不少趣味。
+除了版权官司告捷，Mariah Carey的商业人气也不减，广告代言和节庆周边商品邀约不断。展望2027年，她预计将时隔25年重返Super Bowl舞台献唱美国国歌，并计划于2月14日情人节登台演出。
 
-系列最吸引人的地方，始终不是惊险刺激的闯关过程，而是4位主角之间无可取代的喜剧默契。
-
-经过近10年的合作，演员们早已驾轻就熟，无论是斗嘴、互相拆台，还是面对突如其来的危机时手忙脚乱的反应，都能轻易制造笑果。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld_01.jpeg%3Fitok%3DLG0z8km3&q=75"></div><p align="center"><em>（图：Sony Pictures）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld_02.jpeg%3Fitok%3DP3PYpRYa&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld_03.png%3Fitok%3DPnOWXSOS&q=75"></div>
-
-其中，Dwayne Johnson与Kevin Hart的表现尤其亮眼。前者顶着一身壮硕肌肉，却要诠释胆小的中年母亲；后者则化身动不动就闹脾气的小男孩，两人充分发挥外形与内在性格之间的强烈反差，成为全片的欢乐担当。Jack Black与Karen Gillan同样展现出色的喜剧节奏，让看似荒诞的情节充满娱乐性。
-
-电影延续系列招牌的动作冒险元素，将野兽追逐、惊险危机与无厘头笑料融为一体。难得的是，电影并未刻意追求沉重或深奥的主题，而是保留老派冒险电影的纯粹乐趣，让不同年龄层的观众都能轻松投入其中。
-
-只是，电影虽然打出游戏入侵现实世界的全新概念，却未能充分发挥这个设定的潜力，故事发展依然离不开前作熟悉的套路。曾经令人耳目一新的角色互换桥段，经过多次重复使用后，惊喜感也难免打折。
-
-“Jumanji: Open World”或许不是系列中最精彩、最具创意的一部，却依然是一部有笑声、有动作、有温度的合家欢电影。看着4位老战友最后一次并肩作战，尽情释放彼此的喜剧魅力，也让这场陪伴观众近10年的冒险，多了一份告别的不舍。
-
-標籤：Jumanji: Open World、Dwayne Johnson、Jack Black、Kevin Hart、Karen Gillan
+標籤：Mariah Carey、All I Want For Christmas Is You
 
 
 ---
@@ -3102,41 +3152,25 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 
 ---
-### 窦靖童翻唱五月天《拥抱》，大安森林公园拍MV，收工乐吃炒饭！
+### 食谱：黄金虾仁炒饭
 
-*2026-12-23 12:19｜vibes by 8world*
+*2026-12-27 16:49｜vibes by 8world*
 
-摘要：王菲时隔23年推出新EP《是名王菲》，窦靖童也带来音乐新作，母女先后发声，成为岁末华语乐坛一大亮点。
+材料：鸡蛋/2个隔夜白饭/1碗（约300g）食用油/适量蒜末/1茶匙虾仁、午餐肉（切块）/各50g盐/半茶匙白胡椒粉/少许生抽/半茶匙葱花/少许做法：1. 将1个鸡蛋打散，倒入隔夜白饭中，充分拌匀，让每粒米饭均匀裹上一层薄薄的蛋液。2. 将锅烧热，加入少许油，将另一个鸡蛋炒至蓬松、约七成熟，盛出备用。3. 锅中加入适量食用油，放入蒜末爆香，再加入虾仁和午餐肉块，炒至熟透并散发香气。4. 倒入黄金蛋液米饭，转中大火，不断用锅铲推、压、翻炒，将米饭炒散。炒至饭粒松散、蛋香浓郁，颜色呈现漂亮的金黄色。5. 加入盐、白胡椒粉及少许生抽，翻炒均匀，再放入之前炒好的鸡蛋。6. 撒上葱花，快速翻炒几下，即可出锅。
 
-窦靖童参与《女也 Herstory 2 with Mayday》，翻唱五月天经典《拥抱》，以个人唱腔诠释，并保留One Take录音的小细节。
+丧母后首过圣诞！佘诗曼隔空喊话妈妈：我想念你
 
-《拥抱》MV由余静萍执导，在五月天首次登台的台北大安森林公园拍摄，以一镜到底呈现户外即兴感。
+5566“攻蛋”秒杀！王仁甫晒爱妻感动落泪照
 
-窦靖童透露，自己最早熟悉的五月天歌曲其实是《温柔》；拍摄结束后，她还与团队到热炒店吃炒饭庆功。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ls_food_golden-egg-with-shrimp-fried-rice-recipe.jpeg%3Fitok%3DCyU1-OI8&q=75"></div>
 
-本摘要由AI辅助生成，仅供参考
+（食谱、图：Mr. Peter Cooking Show FB）
 
----
+鸡蛋/2个隔夜白饭/1碗（约300g）食用油/适量蒜末/1茶匙虾仁、午餐肉（切块）/各50g盐/半茶匙白胡椒粉/少许生抽/半茶匙葱花/少许
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_leah-dou.png%3Fitok%3DbcDJZ442&q=75"></div>
+1. 将1个鸡蛋打散，倒入隔夜白饭中，充分拌匀，让每粒米饭均匀裹上一层薄薄的蛋液。2. 将锅烧热，加入少许油，将另一个鸡蛋炒至蓬松、约七成熟，盛出备用。3. 锅中加入适量食用油，放入蒜末爆香，再加入虾仁和午餐肉块，炒至熟透并散发香气。4. 倒入黄金蛋液米饭，转中大火，不断用锅铲推、压、翻炒，将米饭炒散。炒至饭粒松散、蛋香浓郁，颜色呈现漂亮的金黄色。5. 加入盐、白胡椒粉及少许生抽，翻炒均匀，再放入之前炒好的鸡蛋。6. 撒上葱花，快速翻炒几下，即可出锅。
 
-（综合讯）天后 王菲 时隔23年再发唱片， 近期推出全新EP《是名王菲》 ，为华语乐坛送上岁末惊喜。巧的是，爱女 窦靖童 也有音乐新作，母女俩先后献声，让歌迷大饱耳福！
-
-窦靖童这次挑战翻唱 五月天 经典歌曲《拥抱》，更特地到五月天首次登台演出的“七号公园”（现为台北大安森林公园）拍摄MV，别具意义。
-
-音乐企划 《女也 Herstory 2 with Mayday》 集结12组音乐人重新诠释五月天经典歌曲。窦靖童以独具个人特色的唱腔演绎《拥抱》，刻意保留一次录音（One Take）时不完美的小细节，为歌曲增添自然、随性的韵味。
-
-MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁地将录音室搬进公园。现场的虫鸣鸟叫、偶然入镜的路人，都成为MV的一部分，宛如一场浑然天成的户外即兴演出。
-
-谈及拍摄过程，窦靖童分享：“我们的MV在大安森林公园拍摄，这里也是五月天首次演出的地方，具有非常特别的意义。拍摄当天天气很好，周围有正在散步的人，MV里能看到零星的路人穿过画面的后景，有的人坐在长椅上休息。有私密的录音室，也有蓝天下的公园。”
-
-收工后一行人还到热炒店大啖美味炒饭，让她满足直呼 “It was a good day! "
-
-虽然这次演唱的是《拥抱》，但窦靖童透露，自己最初接触五月天的歌曲其实是《温柔》。
-
-学生时期，她曾与几位好友趁暑假到台中游玩，当时大家反复播放的正是这首歌，也成为她对五月天最早的音乐记忆。
-
-標籤：窦靖童、Leah Dou、拥抱、五月天、女也 Herstory 2 with Mayday
+標籤：食谱大全、食谱、炒饭
 
 
 ---
@@ -3355,3 +3389,173 @@ Roanne受访时也不忘为幕后同事发声，反映她在个人走红之余�
 如果想寄信给圣诞老人，可以寄到这个地址： Santa Claus，Tähtikuja 1，96930 Arctic Circle ， Finland。
 
 標籤：圣诞2026、圣诞节、Christmas
+
+
+---
+### 快闪新山Sutera巡店 杨明2026年收获满满
+
+*2026-12-24 11:05｜李宛纹*
+
+摘要：杨明近年积极经营餐饮事业，参与创办的丰六道烧腊铺从八打灵再也SS2起步，现已拓展至Sunway Pyramid、沙巴亚庇和新山，并以联营模式进驻Sutera潮六鲜鸡煲牛肉火锅。
+
+杨明因喜爱香港烧腊，加上长期往返马来西亚，决定把港式风味带入当地；品牌主打现烤脆皮、黑胡椒烧味，也重视辣椒酱、姜蓉和药材汤等细节。
+
+杨明坦言叉烧是最爱，也承载入行初期拍戏吃盒饭的回忆。回顾2026年，他完成《爱回家开心速递》《超时空男臣2》工作，并与庄思明结婚，事业爱情双丰收。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming1a.jpg%3Fitok%3Dt9M7ZWFM&q=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming2.jpg%3Fitok%3DdN-v8j02&q=75"></div><p align="center"><em>杨明目前在演艺工作与餐饮事业之间两边奔波。（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming3.jpg%3Fitok%3D3FP_c7fw&q=75"></div><p align="center"><em>杨明12月22日快闪新山Sutera巡店！（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming4.jpg%3Fitok%3D7rTI5cgX&q=75"></div><p align="center"><em>杨明在店里跟粉丝顾客合照、聊天。（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming5.jpg%3Fitok%3D7wuLgSDA&q=75"></div><p align="center"><em>杨明最喜欢吃叉烧，还说是叉烧养大他的！（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming6.jpg%3Fitok%3DJ43emN_k&q=75"></div><p align="center"><em>黑胡椒烧鸭（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming7.jpg%3Fitok%3DUE1wlJQ6&q=75"></div><p align="center"><em>双拼（烧鸡/白斩鸡）（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming8.jpg%3Fitok%3DT4JbA9Qn&q=75"></div><p align="center"><em>黯然销魂叉烧（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming9.jpg%3Fitok%3DjOkD2CL7&q=70"></div><p align="center"><em>丰六道进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。（图：李宛纹）</em></p>
+
+香港艺人杨明除了活跃于演艺圈，近年来也积极发展餐饮事业。由他参与创办的丰六道烧腊铺从吉隆坡起步后逐步拓展版图，如今更将香港风味烧腊带到新山，进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。
+
+杨明于12月22日特别快闪新山巡店，与粉丝见面。谈起为什么会投资烧腊店，杨明告诉记者，早在20年前第一次来马来西亚就很喜欢这里，几乎每年都会来。后来认识了马来西亚籍太太庄思明，更经常陪伴太太回马来西亚探亲。本身就是烧腊爱好者的他，尤其钟情叉烧、烧鹅和烧鸭，也因此萌生了一个想法：为什么马来西亚没有一间像香港这样的烧腊店？在香港，几乎每条街都能找到烧腊店，于是他便与吉隆坡的朋友聊起开店的可能性。不过，杨明强调，既然要做，味道一定要达到香港的水准，尤其必须先找到好的烧腊师傅。
+
+丰六道于2026年8月从八打灵再也SS2起步，以现烤脆皮及黑胡椒风味烧味作为特色。开业后获得街坊邻居支持，甚至有人不惜开车数小时专程前来品尝，让他更有信心继续拓展。目前品牌已陆续进驻Sunway Pyramid、沙巴亚庇，并进一步来到新山，杨明希望未来在不同地方都能看到丰六道的身影。
+
+问杨明最喜欢哪一种烧腊，他毫不犹豫选择叉烧。他说：“我从小到大最喜欢吃叉烧，总之看到叉烧，不管多饱都要吃！”
+
+其实，这份对叉烧的喜爱还与他的演艺生涯有关。杨明透露，自己28年前从训练班入行，刚开始拍戏并不是每天都有工开，而在外景拍摄时，剧组通常会准备盒饭，其中最常见的就是叉烧拼鸡或拼烧肉。每次拿盒饭，他都会特别挑选有叉烧的那一份。他笑说：“可以说是烧腊饭养大我的！”
+
+对当时刚入行的他而言，能够拿到盒饭就代表当天有工作、有演出机会，因此烧腊饭也成为那段日子里一种特别的精神支柱。
+
+对于丰六道的出品，杨明表示目前还没有找到自己觉得“不好吃”的食物，因为团队一直在根据顾客反馈调整和改良。除了烧味本身，他也特别重视搭配的酱料与汤品。例如太太庄思明特别喜欢吃烧鸡，而店里有一款自行调配的辣椒酱，就是专门搭配烧鸡享用。另外，姜蓉也是坚持由香港师傅带过来的配方，因为他发现不少地方的姜蓉只有姜，却少了葱花的香气。至于店里看起来颜色有点像酱油的汤，杨明笑指，那其实不是酱油，而是以多种药材熬煮的汤品，灵感来自婆婆家里的传统煲汤方式，每天需要花上约4小时慢慢熬制。这些看似不起眼的细节，正是他希望保留的香港烧腊风味。
+
+除了经营烧腊店，丰六道也与我来也合作推出联名肉干及盆菜，其中比较特别的是大胆尝试推出黑胡椒烧鸭肉干，希望在传统年货中加入不一样的风味。至于盆菜，则象征着丰足与圆满，也承载着新年一家人团聚的美好寓意。
+
+回顾2026年，杨明形容这是相当开心、收获丰富的一年。演艺事业方面，他参与了长达3年的《爱回家开心速递》，并迎来圆满大结局，《超时空男臣2》则刚在两周前杀青。感情生活同样迎来重要里程碑，他与庄思明自2016年相恋，携手走过10年，于2026年8月在吉隆坡举行婚礼，并在12月初于香港正式完成法律登记注册。除了结婚，他还跨足餐饮业，香港的拍摄结束后，他便赶回来看店，目前在演艺工作与餐饮事业之间两边奔波。
+
+谈到2027年的愿望，杨明希望新一年能够过得更加丰富，最重要的是少一些不开心的事情。他笑说，自己其实不喜欢不开心，即使遇到不愉快的事情，也会很快忘记，可能是因为记性比较差。他也希望大家面对生活中的不开心时，都能够尽快调整心情，开开心心走下去。
+
+“我们要继续往前看，一定会有开心的事情等着我们。”
+
+📍 丰六道烧腊铺/潮六鲜鸡煲牛肉火锅 66, Jalan Sutera Tanjung 8/4, Taman Sutera Utama, 81300 Johor Bahru, Johor.
+
+標籤：丰六道、杨明
+
+
+---
+### 【JB吃喝玩乐】新山圣诞跨年新去处 Sunway Puteri Hills悠闲趴趴走
+
+*2026-12-24 10:42｜李宛纹*
+
+摘要：Sunway City Iskandar Puteri推出“HAPIDANBUI圣诞音乐节”，活动至12月27日；Sunway Big Box设有Sanrio圣诞打卡屋、小市集和亮灯仪式，消费满RM350（约S$109）可换限定徽章。
+
+HAPIDANBUI是Sanrio于2020年推出的6人男子偶像企划组合，成员包括Pochacco、Tuxedosam、Kerokerokeroppi、Bad Badtz-Maru、Hangyodon和Ahiru no Pekkle。
+
+Sunway Puteri Hills主打户外体验，可看海边灯饰、扭蛋屋，集齐3个印章可免费兑换Gelato冰淇淋；这里也是今年8月开放的新山休闲新地标。
+
+12月31日5pm至12am，Sunway Puteri Hills将办跨年活动，包含Live Band、市集、拍照赠礼、10家餐厅深夜营业，以及Circuit Dynamic Area烟花秀。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox03.jpg%3Fitok%3DNeGeNRwS&q=35"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox06.jpg%3Fitok%3DxBO0RDUH&q=75"></div><p align="center"><em>Sunway Big Box消费满RM350可兑换限定徽章。（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox01.jpg%3Fitok%3Dcrp_1-cS&q=65"></div><p align="center"><em>这里是HAPIDANBUI圣诞音乐节的必来打卡点（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox02.jpg%3Fitok%3Di27hJ2Iz&q=75"></div><p align="center"><em>小小圣诞市集，主要售卖面包、小饼干、冰淇淋和宠物零食（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox04.jpg%3Fitok%3D9B1lISmm&q=75"></div><p align="center"><em>HAPIDANBUI带来不一样的圣诞气氛（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox05.jpg%3Fitok%3DWr2fJHs4&q=75"></div><p align="center"><em>HAPIDANBUI是三丽鸥（Sanrio）于2020年 推出的六人男子偶像企划组合，主打用轻松治愈的氛围给粉丝打气（图：李宛纹）</em></p>
+
+这个圣诞节，Sunway City Iskandar Puteri把HAPIDANBUI Sanrio 6大角色带来新山了！这次的主题是HAPIDANBUI圣诞音乐节，是那种很不一样的圣诞气氛，活动到12月27日。
+
+这里有个特别打造的Sanrio圣诞打卡屋，全部设计到很精致，还有小小圣诞市集，圣诞亮灯仪式还邀请了网络人气歌手Bell玲惠来演唱。在这里消费满RM350（约S$109）可兑换限定徽章。
+
+HAPIDANBUI是Sanrio于2020年推出的6人男子偶像企划组合，主打用轻松治愈的氛围给粉丝打气。成员包括：帕恰狗（Pochacco）、山姆企鹅（Tuxedosam）、大眼蛙（Kerokerokeroppi）、酷企鹅（Bad Badtz-Maru）、人鱼汉顿（Hangyodon）、贝克鸭（Ahiru no Pekkle）。
+
+来这里看HAPIDANBUI海边灯饰和可爱的扭蛋屋，白天和晚上景观大不同。集齐3个印章，可以免费换取Gelato冰淇淋，也有限量周边可以兑换。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills03.jpg%3Fitok%3DzZMZdwcq&q=75"></div><p align="center"><em>这里的餐厅都是独栋山坡式设计（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills04.jpg%3Fitok%3DlrwDSCWx&q=75"></div><p align="center"><em>大家熟悉的连锁南洋餐厅福气安康“升级”为Makan Makan by Hock Kee（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills05.jpg%3Fitok%3Dl1QH9BoM&q=70"></div><p align="center"><em>来这里有一种远离城市繁忙节奏的感觉（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills06.jpg%3Fitok%3DYKygQ83q&q=75"></div><p align="center"><em>小小跨年市集，摊位不多但是有特色（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills08.jpg%3Fitok%3DsuslO6xy&q=70"></div><p align="center"><em>随便逛会出其不意看到圣诞惊喜摆设（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills07.jpg%3Fitok%3DtK4kq89h&q=75"></div><p align="center"><em>领取免费固本可以到Photobooth拍即时照片（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills09.jpg%3Fitok%3DcYdDOmim&q=75"></div><p align="center"><em>不喜欢太热闹，可以考虑来这里跨年倒数和看烟花（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills10.jpg%3Fitok%3D0qkaL5uV&q=75"></div><p align="center"><em>HAPIDANBUI圣诞音乐节活动到12月27日（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills11.jpg%3Fitok%3DG3THhGOU&q=75"></div><p align="center"><em>可爱的扭蛋屋（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills12.jpg%3Fitok%3Dgx70Me46&q=75"></div><p align="center"><em>来这里看HAPIDANBUI海边灯饰（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills13.jpg%3Fitok%3DFQ4DqaYW&q=75"></div><p align="center"><em>集齐3个印章，可以免费换取Gelato冰淇淋（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills01.jpg%3Fitok%3D9C0Uli4E&q=75"></div><p align="center"><em>Sunway Puteri Hills今年8月才正式开放（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills02.jpg%3Fitok%3DTzD34EMf&q=75"></div><p align="center"><em>这家泰国餐厅的最大特色就是在店外停放了一辆可爱古董车（图：李宛纹）</em></p>
+
+今年8月才正式开放的 Sunway Puteri Hills，最近成为新山值得探索的休闲新地标。这里与一般购物商场很不一样，占地超过10英亩，采用独栋山坡式设计，集合餐厅、咖啡馆及休闲空间。这里最大的特色，就是一边可以眺望柔佛海峡及对岸新加坡方向的海景，另一边则能俯瞰 Jeffrey Cheah Circuit 赛车场景观。无论是吃饭、喝咖啡，还是沿着山坡散步，都有一种远离城市繁忙节奏的感觉。
+
+12月31日，Sunway Puteri Hills 将举办跨年活动，从下午5pm一直持续至凌晨12am，让大家可以在比较轻松的环境中享受美食、音乐与烟花。
+
+在The Viewpoint（Reef Seafood后方），可以欣赏海边现场乐队、萨克斯风演奏，也能点歌+留下自己的故事。现场设有市集摊位，可以寻找饮料、特色小吃及本地特色商品，边逛边吃，为跨年增添热闹气氛。
+
+这里有不少值得拍照的角落，结合山坡建筑、海景、夕阳及赛车场景观，喜欢拍照的朋友可以慢慢探索。活动期间还准备了免费小礼物，包括即时照片及活动限定钥匙扣。
+
+Cheval Café Bar & Bistro、Made on Monday、a’rest Cafe、Kaetsu、Makan Makan by Hock Kee、Reef Seafood、Khunya Thai Signature、Padi Malaya、Padi House 及 Classico Gelato。无论想吃海鲜、泰餐、日料还是甜品，都有不同选择。
+
+重头戏当然是午夜倒数！大家可以在 Circuit Dynamic Area 欣赏独特赛车场景下的烟花秀，一起倒数迎接2027年。相比人挤人的大型跨年场地，Sunway Puteri Hills 多了一份山海景观与休闲氛围。想找一个可以吃美食、听音乐、逛市集，又能看烟花的跨年地点，这里或许是不错的选择。
+
+標籤：Sunway Puteri Hills、Sunway City Iskandar Puteri、HAPIDANBUI、Sanrio、圣诞2026
+
+
+---
+### 新柔RTS Link票价出炉！新加坡到新山$9 、反方向RM9 ，车程约5分钟
+
+*2026-12-22 17:54｜吴淑慧*
+
+摘要：RTS Operations公布新柔地铁（RTS Link）票价：从兀兰北站到武吉查卡站，单程新币$9；反方向则为RM9（约新币$2.79）。
+
+车费按出发国家的货币收取，标准单程票价依据乘客量研究、财务模型和预估需求制定。
+
+RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可经闸门直接付费，也能用应用程式、网站或售票机购票。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+丧母后首过圣诞！佘诗曼隔空喊话妈妈：我想念你
+
+5566“攻蛋”秒杀！王仁甫晒爱妻感动落泪照
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_rts-link-1.jpg%3Fitok%3DOfYbd12f&q=75"></div>
+
+新柔地铁（RTS Link）票价正式公布！从新加坡兀兰北站（Woodlands North）到新山武吉查卡站（Bukit Chagar），单程票价为新币$9；从新山到新加坡则为RM9（约新币$2.79）。
+
+RTS Operations今天（22日）发文告说，票价按出发国家的货币收费，标准单程票价是根据乘客量研究和财务模型，并考虑预计乘客需求后定下。公司也表示会致力于提供安全、可靠和可持续的跨境铁路服务。
+
+RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5分钟，不需要提前订票或划位。你可以选择在自动闸门直接付费，或通过RTS Link应用程式和网站购票，也可以在车站的售票机买票。
+
+標籤：新柔地铁、RTS Link

@@ -246,8 +246,8 @@ Tiger Woods targets a return to golf's major championships next year as he refle
 
 
 ---
-### 'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?
+### Who has made Troy's Premier League team of the week?
 
-*2026-12-27 21:32*
+*2026-12-27 23:56*
 
-Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?
+After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?
