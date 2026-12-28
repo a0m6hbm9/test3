@@ -178,7 +178,7 @@
 
 有人歡喜有人愁，在送走CAQ后，魁人黨（（Parti Québécois, PQ）的圣皮埃爾·普拉蒙東在2026年成為魁北克政壇的最大贏家。在生活成本、醫療、法語文化保護及魁北克主權等議題上，他 率領魁人黨異軍突起 ，在省選中贏得多數席位，成為自1998年以來，主權派政黨首次在魁北克國民議會掌握多數席位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Frussia-ukraine-war-32231.png&q=75"></div><p align="center"><em>戰斗機攔截一個疑似巡航導彈的物體。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russia-ukraine-war-32231.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>戰斗機攔截一個疑似巡航導彈的物體。</em></p>
 
 
 ---
@@ -3536,7 +3536,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 喪禮由銅管樂隊伴奏送行，梁的遺體正移送至紐約史塔登島區（StatenIsland）安葬。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ffuneral-jiecai-liang-jacky-new-york.JPG&q=75"></div><p align="center"><em>殯儀館工作人員搬運梁杰財的遺像。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/funeral-jiecai-liang-jacky-new-york.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>殯儀館工作人員搬運梁杰財的遺像。</em></p>
 
 殯儀館工作人員搬運梁杰財的遺像。 照片：Reuters / Eduardo Munoz
 
@@ -3798,7 +3798,7 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 譚奇一說： 最常見的單筆捐款金額是100元。正是這些普通的多倫多市民齊心協力，湊齊了這筆錢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Ffiducie-fonciere-quartier-chinois-toronto-68715.JPG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/fiducie-fonciere-quartier-chinois-toronto-68715.JPG?w=1200&ssl=1&quality=75"></div>
 
 多倫多唐人街社區土地信托（Toronto Chinatown Land Trust）聯合創始人兼常務董事譚奇一。 照片：Radio-Canada / Joe Fiorino
 
@@ -3914,7 +3914,7 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 2025年，聯邦政府提出S-2法案，旨在糾正歷史上《印第安人法》的不公現象，例如強制脫離原住民身份或已婚女性被迫變更部族隸屬關系的后果。然而，參議院大幅擴大了法案的適用范圍，引發激烈辯論。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcertificat-statut-indien-canada-certificat-statut-autochtone-cpac-64307.jpg&q=75"></div><p align="center"><em>一張印第安人身份證明書。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/certificat-statut-indien-canada-certificat-statut-autochtone-cpac-64307.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一張印第安人身份證明書。</em></p>
 
 一張印第安人身份證明書。 照片：Radio-Canada
 
@@ -3992,7 +3992,7 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 她們創造了歷史：黛布·哈蘭（Deb Haaland）當選新墨西哥州州長，佩吉·弗拉納根（Peggy Flanagan）當選明尼蘇達聯邦參議員。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjoe-biden-excuses-pensionnats-autochtones-deb-haaland.jpg&q=75"></div><p align="center"><em>Deb Haaland prononce un discours avant les excuses officielles de Joe Biden, le 25 octobre 2024.</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/joe-biden-excuses-pensionnats-autochtones-deb-haaland.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Deb Haaland prononce un discours avant les excuses officielles de Joe Biden, le 25 octobre 2024.</em></p>
 
 2024年10月，在前總統拜登政府擔任內閣部長時期的哈蘭。 照片：AFP / ANDREW CABALLERO-REYNOLDS
 
@@ -4172,7 +4172,7 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 國家家庭和幸存者圈（National Centre for Truth and Reconciliation）主席安德森-皮爾斯（Hilda Anderson-Pyrz）周一說，省長的言論使原住民寄宿學校幸存者以及所有受這歷史影響的人的情況 進一步惡化 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fhilda-anderson-pyrz-71429.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/hilda-anderson-pyrz-71429.png?w=1200&ssl=1&quality=75"></div>
 
 國家家庭和幸存者圈（National Centre for Truth and Reconciliation）主席安德森-皮爾斯（Hilda Anderson-Pyrz）。 照片：Radio-Canada / Jaison Empson
 
@@ -5296,7 +5296,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 專家：我們需要留意，隨著黃仁勛的回歸，他支持的對華芯片銷售是否會繼續；特朗普或許只是借用黃仁勛復職，股市上升，來掩蓋他的政府忽視國家安全的丑聞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-trump-55021.jpg&q=75"></div><p align="center"><em>President Donald Trump, right, presents the National Medal of Science to Nvidia CEO Jensen Huang during an event at the U.S. Institute of Peace, Thursday, Oct. 8, 2026, in Washington. (AP Photo/Julia Demaree Nikhinson)</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jensen-huang-trump-55021.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>President Donald Trump, right, presents the National Medal of Science to Nvidia CEO Jensen Huang during an event at the U.S. Institute of Peace, Thursday, Oct. 8, 2026, in Washington. (AP Photo/Julia Demaree Nikhinson)</em></p>
 
 2026年10月8日，美國總統特朗普向黃仁勛等頒發“國家科學獎章”。 照片：ap photo/julia demaree nikhinson / Julia Demaree Nikhinson
 
@@ -5320,7 +5320,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 紐約城市大學政治學教授夏明對加廣中文表示，黃仁勛辭職又很快復職事件最具爭議的是，他明顯涉及到了美國國家安全問題，比如，他是否違反了美國的禁令、出口管制，在和黃樂存在親密關系期間，是否涉及泄密，這些都是未知。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falice-huang-jensen-megaspeed-nvidia.png&q=75"></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alice-huang-jensen-megaspeed-nvidia.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
 
 2025年5月，黃仁勛與其出軌對象，被疑為中國間諜的黃樂（Alice Huang)在臺北一家餐廳。 照片：Reuters / CTI
 

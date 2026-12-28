@@ -1,6 +1,6 @@
-### 特朗普稱美軍「精準攻擊」哈瓦那設施 古巴斥「違反國際法」
+### 特朗普稱美軍「精準攻擊」哈瓦那設施 古巴、中國斥「違反國際法」
 
-*2026-12-28 07:24｜更新：2026-12-28 10:24*
+*2026-12-28 07:24｜更新：2026-12-28 11:42*
 
 特朗普（川普）稱，美軍部隊在其指示下對古巴發動「精確打擊」，摧毀對方「數量相當龐大」的武器。
 
@@ -12,9 +12,11 @@
 
 美國總統特朗普（Donald Trump；川普）稱，美軍已按照其指示，對古巴策動攻擊。
 
-特朗普於美東時間星期一（12月28日）凌晨在「真相社交」（TRUTH Social）發文稱：「美國軍方及美國南方司令部已對古巴發動精確打擊，旨在摧毀其規模龐大的攻擊性無人機及導彈計劃。」
+特朗普於美東時間星期一（12月28日）凌晨在「真相社交」（TRUTH Social）發文稱：「美國軍方及美國南方司令部已對古巴發動精確打擊，旨在摧毀其規模龐大的攻擊性無人機及導彈計劃。」特朗普聲稱行動「徹底成功」，而如今哈瓦那已準備好與華府對話。
 
-特朗普聲稱，攻擊行動「徹底成功」，美方已清除古方「數量相當龐大」的武器，而如今哈瓦那已準備好與華府對話。古巴通訊部批評美方行動「違反國際法」，要求美方「尊重古巴主權」。
+古共中央委員會第一書記，古巴總統米格爾·迪亞斯—卡內爾（Miguel Díaz-Canel）稱有一人受傷，批評美國「誹謗」古巴；古巴通訊部批評美方行動「違反國際法」，要求美方「尊重古巴主權」。
+
+中國外交部和議哈瓦那說法，俄羅斯和伊朗也對美方策動攻擊表達譴責。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4d6e%2Flive%2Fd67dca10-0294-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，美國總統特朗普在美國佛羅里達州棕櫚灘的海湖莊園參與北美防空司令部（NORAD）平安夜追蹤聖誕老人活動的電話通話期間，注視着前方。</em></p>
 
@@ -50,9 +52,27 @@
 
 「如果這是精確打擊⋯⋯那麼打擊的精確程度確實極高。」
 
-古巴副外長卡洛斯·費爾南德斯·德科西奧（Carlos Fernández de Cossío）於社群平台 X 上發文回應攻擊事件。他引用了古巴的國家格言，並以全大寫字母寫道：「祖國或死亡，我們必將勝利！」（HOMELAND OR DEATH, WE SHALL OVERCOME!）
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a1b0/live/96884060-02b3-11f2-8f7a-674c63c71558.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2019年5月1日，古巴總統迪亞斯—卡內爾在古巴哈瓦那觀看五一勞動節集會</em></p>
 
-古巴通訊部也在 X 上發文，要求「尊重古巴主權」，並指稱美國的攻擊行動「違反了國際法」。
+圖像加註文字， 迪亞斯—卡內爾稱古巴軍方已「全面進入戰備狀態」，但哈瓦那「將竭盡所能避免軍事局勢升級」。
+
+古巴總統迪亞斯—卡內爾透過社交媒體回應美國空襲時稱：他表示：「美國軍機於今晨對『革命武裝部隊』商業體系旗下的一處設施發動了卑劣的攻擊，並造成其基礎設施受損。」
+
+他指出，古巴革命武裝部隊已「全面進入戰備狀態，隨時準備擊退任何侵略」，並警告稱，古巴「將依據國際法行使自衛權，對任何侵略做出強而有力的回應」。
+
+迪亞斯—卡內爾稱此次攻擊「完全毫無正當理由」，並表示特朗普當局所引用的攻擊理由「純屬誹謗，完全不實」。
+
+他說：「古巴既未取得、也未研發任何用於攻擊美國領土的進攻性武器，未來也絕不會這麼做。」
+
+但迪亞斯—卡內爾還說，古巴「將竭盡所能避免軍事局勢升級」，呼籲聯合國「履行其維護國際和平與安全的職責」，並請求國際社會「聲援古巴」。
+
+他指出，這起「卑劣的攻擊」與燃料封鎖及集體懲罰行徑如出一轍，這些手段已導致古巴家庭承受巨大苦難、造成人員死亡並使其陷入匱乏；他強調，這「絕不會動搖我們不惜一切代價捍衛祖國、革命與社會主義的決心」。
+
+中國外交部一名發言人星期一傍晚發表書面評論說，美國攻擊古巴「違反《聯合國憲章》宗旨和原則，威脅拉美和加勒比地區乃至世界和平與安全」。
+
+發言人稱：「中方敦促美方立即停止對古巴的軍事行動、封鎖制裁等任何形式的脅迫施壓。中方將同國際社會一道，堅定支持古巴維護國家主權和安全。」
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwdlwt.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 在美國佛羅里達州邁亞密的「小哈瓦那」社區，流亡古巴僑民聞悉特朗普策動空襲後上街慶祝。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc88b%2Flive%2Fb7871ee0-a42f-11f1-b109-879e35c24276.png.webp&q=75"></div><p align="center"><em>水平分隔線</em></p>
 
@@ -152,7 +172,7 @@ BBC透過衛星數據公司 Kpler 確認，當時有一艘符合該軍艦描述�
 
 古巴政府與官媒先前曾指控華府針對可能發動軍事行動的相關報導，是在進行一場「心理戰」。
 
-古共中央委員會第一書記，古巴總統米格爾·迪亞斯—卡內爾（Miguel Díaz-Canel）警告，古巴將強烈抵抗任何攻擊，不會投降，並稱入侵者將面臨「人間煉獄」。
+古巴總統迪亞斯—卡內爾警告，古巴將強烈抵抗任何攻擊，不會投降，並稱入侵者將面臨「人間煉獄」。
 
 在美國發動攻擊的數小時前，古共中央政治局委員，古巴外交部長布魯諾·羅德里格斯·帕里利亞（Bruno Rodríguez Parrilla）指責美國「居心叵測且危險地」將古巴描繪成軍事威脅。
 
@@ -167,8 +187,6 @@ BBC透過衛星數據公司 Kpler 確認，當時有一艘符合該軍艦描述�
 在12月13日發布的一篇分析中，被認為與古巴安全部門關係密切的網站「古巴的理由」（Razones de Cuba）承認，美國對古巴擁有「無可爭辯」的軍事優勢。
 
 但該文指出，這並不一定意味著「勝利」，並警告稱發動攻擊可能會付出巨大的「軍事、政治及全球性代價」。
-
-此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
 
 本文部分內容原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
@@ -197,6 +215,8 @@ BBC透過衛星數據公司 Kpler 確認，當時有一艘符合該軍艦描述�
 中國批評這項法案「性質惡劣」 ，北京警告，法案將導致「國際產供鏈的巨大震蕩和混亂」。
 
 中國又表示，將「堅決採取措施予以反制」，維護自身利益。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
 
@@ -259,6 +279,8 @@ Megaspeed 原本是一家總部設於新加坡、鮮為人知的公司，直到�
 根據法庭文件，Megaspeed 涉嫌於2024年與一家名為 Aperia International 的公司串謀轉移透過犯罪行為取得的電腦伺服器。
 
 Aperia 是一家總部設於新加坡的科技公司，被美國政府指控將晶片轉運至中國。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
 
@@ -327,6 +349,8 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 當中，涉及黑客入侵的通報有171宗，按年增加一倍，亦佔整體近一半。
 
 數十個機構都受到波及，包括政府部門、公營機構、金融保險、大專院校、醫院、航空公司、網購平台、生活百貨等一一失守，涵蓋各個範疇。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
 
 香港創新科技及工業局局長孫東上月在記者會上表示，「全球網絡安全形勢急劇惡化，」而香港與全球一樣，正遭受到前所未有的瘋狂網絡攻擊，並形容這波網絡攻擊「來勢洶洶」。
 
@@ -425,6 +449,8 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 在英國，最搶手的軟膠玩具需求殷切，導致供應短缺。部分玩具在網上被大幅抬價出售，市場上亦出現冒牌貨。
 
 英國邊境部隊（Border Force）今年已檢獲超過25,000件冒牌軟膠玩具，並警告這些產品可能帶來安全風險。與此同時，英國特許貿易標準協會（Chartered Trading Standards Institute，CTSI）表示，已阻止超過130萬件不安全或「不符合規定」的軟膠玩具進入英國。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
 
 但這些技術簡單的玩具，究竟有甚麼魅力，令孩子、家長以至成年愛好者都如此渴望入手？
 
@@ -548,6 +574,8 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 中共十八大以來，全國紀檢監察機關累計立案810.5萬件，處分792.2萬人，包括963名中管幹部。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
+
 隨着2027年下半年中共二十一大臨近，反腐被放在下一輪最高層人事布局的背景下理解。習近平屆時預計將尋求第四個五年任期，如何在維持個人權力主導地位的同時安排下一代官員，將成為觀察中國政治走向的重要切入點。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc745%2Flive%2Ff9bf6f00-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>中國海關附近集裝箱碼頭</em></p>
@@ -646,6 +674,8 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 彈道導彈以火箭推進，在下降過程中速度極快；巡航導彈則由噴射引擎推動，通常以較低高度飛行。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
+
 俄羅斯布良斯克州州長葉戈爾·科瓦爾丘克（Egor Kovalchuk）表示，導彈擊中卡拉齊夫，造成三人受傷，並損毀建築物及民用基礎設施。他沒有提及該工廠。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pvq5bj.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：關於烏克蘭新型彈道導彈，我們已知道什麼？（英語影片）</em></p>
@@ -703,6 +733,8 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 查謨和克什米爾（Jammu and Kashmir）首席部長奧馬爾·阿卜杜拉（Omar Abdullah）週六向記者表示：「在索納馬爾格（Sonamarg）(積雪接近9英尺），我們很可能從未見過12月有如此大的降雪量。」
 
 拉達克（Ladakh）及喜馬偕爾邦（Himachal Pradesh）部分高海拔地區亦錄得大雪。區內已通報十多宗雪崩及山體滑坡，當局因此發出警報。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
 
 喜馬拉雅山脈西部所有12宗與山體滑坡及雪崩有關的死亡個案，均在過去48小時內通報。
 
@@ -767,6 +799,8 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 解牌師認為，它可用來以另一種方式獲得新鮮視角，或只是一點樂趣。
 
 「我在 Instagram 看到一個迷因說，塔羅比心理治療便宜，我覺得這幾乎總結了一切，」倫敦大學金匠學院（Goldsmiths, University of London）媒體與傳播講師、塔羅與 AI 研究共同作者瓦娜·戈布洛特博士（Dr Vana Goblot）分析。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
 
 她向BBC解釋，新冠疫情帶來的不穩定，可能是態度轉向這些較非傳統實踐的部分原因。「我們活在非常不確定的時代——真相價值正在侵蝕的時代」。
 
@@ -869,6 +903,8 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 有人把新規定的文件交給沙波斯基，但在記者會開始前，他根本沒有時間仔細閱讀。
 
 記者會由東德電視台現場直播，消息迅速傳遍東西德。當有人問他，民眾何時可以開始申請前往西德時，他翻查手上的文件，隨即脫口而出：「Unverzüglich」——「立即」。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
 
@@ -1002,6 +1038,8 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 法院公開文件顯示，俄羅斯聯邦安全局（FSB）濱海邊疆區邊防部門在網絡監察期間發現影片，隨後將材料移交檢察機關。法院委託符拉迪沃斯托克國立大學的專家分析，認為影片傳播對俄羅斯人的負面刻板印象，並試圖透過歷史領土問題激發中國人的民族情緒。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
+
 男子在庭上承認違規並表示悔意，但強調自己只是引用歷史資料，並尊重俄羅斯法律。法院將其認錯及悔意列為從輕處罰因素。
 
 值得注意的是，影片並非發布於俄羅斯社交平台，而是在中國廣泛使用的微信。微信既是私人通訊及熟人社交工具，也設有公開發布內容的功能。法院文件指出，涉案影片可供不特定人數觀看，因此認定其屬於公開傳播，而非私人通訊。
@@ -1077,6 +1115,8 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 這些困境在韓國已愈來愈普遍。自2018年以來，供應傳統韓國料理的餐廳佔比逐年下降。儘管韓式餐廳仍佔全國食肆的大多數，但日式餐廳和漢堡店正日益興盛。去年，至少有7,000家韓式餐廳結業。
 
 酸辣的泡菜、色彩繽紛的韓式拌飯，以及鮮嫩多汁的韓式烤肉，憑藉韓劇和Netflix《黑白大廚》等節目風靡全球，但在韓國本土，情況卻截然不同。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
 
 數十年的經濟增長重塑了韓國的餐飲業，也令那些塑造韓國飲食特色的獨特烹飪傳統愈來愈難以延續。
 
@@ -1191,6 +1231,8 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 中國為何在此時加強追查富豪的海外財富？這場監管收緊能否增加稅收、減少資本外流，還是反而促使更多資金、企業及人才離開中國？
 
 BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到回覆。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F13ea%2Flive%2Feaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp&q=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
 
@@ -1416,6 +1458,8 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 此外，美國以外的所有國家如今都受到限制，不得向中國企業出租提供運算能力的高階設備。這項措施預定於2月中旬生效，而超大規模雲端服務供應商（hyperscalers）仍不確定該如何處理與中國企業簽訂的合約。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
+
 馬來西亞政府已承諾與美國合作執行出口管制，極力避免得罪美國總統唐納德·特朗普（Donald Trump；川普）。馬來西亞和新加坡均表示，不希望危及與這個全球最大經濟體的關係。
 
 但專家警告，要執行美國的規定，並確保東南亞不會成為繞過這些規定、向中國走私芯片的途徑，幾乎是不可能的。
@@ -1483,6 +1527,8 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
 
 美國總統特朗普尚未表明會否簽署這項法案。BBC新聞網已就特朗普的簽署計劃聯絡白宮。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
 
 《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
 
@@ -1556,6 +1602,8 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
+
 密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
 
 共和黨參議員莫雷諾（Bernie Moreno）也認同稱，美國不能冒險讓其公司成為「掠奪性、並由中國國有企業大規模補貼、一心要摧毀我們經濟的對手」。
@@ -1595,6 +1643,8 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 在外界特別關切的台灣問題上，中方通報稱，習近平闡述了中方立場，而特朗普表示美國對台政策不變，「不支持台灣地區領導人的想法和舉動」。截至發稿，美方未有明確交代有關台灣問題的闡述。
 
 香港大學學者黃裕舜（Brian Wong）向BBC中文表示，特朗普在這次會晤中很可能重申了一些他相信能夠安撫習近平的說法，包括在台灣問題上的表態，以及強調自己與習近平的私人友誼。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
 
 不過，他認為這次會晤並未對美中關係帶來實質轉變。「兩國之間存在結構性競爭，而這種競爭在短期內不太可能得到妥善管控，也不太可能消失。」
 
@@ -1677,6 +1727,8 @@ Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製�
 Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片對訓練大型語言模型至關重要，而這些模型使 Gemini、Claude 或 ChatGPT 等生成式人工智能得以運作。
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
 
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 
@@ -1797,6 +1849,8 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 事實上，上海市自2016年起已明確規定，提供網約車服務的車輛及司機均須領取「車牌」和「人牌」。當時，上海要求車輛及司機亦須為「滬人滬車」——這一規定曾是中國各省市針對網約車中最嚴格的規定。
 
 不過，相關規定多年來未有嚴格執行。2018年有內地媒體 報導 ，當時記者假裝無證司機向網約車平台客服查詢登記流程，獲告知沒有證件也可以在平台接單，甚至有客服提醒司機避開機場、車站等有交通人員執法的地方。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
 
 近年隨着就業市場變化，網約車行業及司機數量持續增加，市場供需失衡的問題亦逐漸浮現。大眾交通董事長楊國平2025年提交的人大建議中提到，上海網約車車輛運輸證達8.9萬張，但每日均實際營運車輛約11.3萬輛，相差約2.4萬輛。
 
@@ -1922,6 +1976,8 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
+
 雖然中國軍隊的傷亡遠高於美軍，但聯合國軍最終在中國軍隊的攻勢下撤向朝鮮東北部，並於1950年12月24日從興南港撤離，史稱「興南大撤退」。
 
 西方歷史學界通常將長津湖戰役的時間定為1950年11月27日至12月13日，但近年來，中國官媒逐漸將12月24日塑造為替代「平安夜」的敘事符號。
@@ -2038,6 +2094,8 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 美國太空總署具有歷史意義的「阿提米絲二號」（Artemis II）任務，將四名太空人送往人類歷來距離地球最遠的地方。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
+
 今年4月，四人乘坐一艘大小相當於小型巴士的太空艙，在為期九天的旅程中飛越月球背面，再返回地球。
 
 當他們踏上歸途時，太空人科赫（Christina Koch）向地面任務控制中心傳來這段話：
@@ -2138,6 +2196,8 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 
 新西蘭梅西大學（Massey University）傳染病專家戴維·海曼教授（Prof David Hayman）表示，這種病毒通常在駱駝之間傳播，而駱駝在當地十分普遍，但中國這幾宗病例的感染源頭仍然是個謎。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
+
 他說：「尤其令人擔憂的是，這三宗病例似乎沒有關聯，而且據報所有感染者都沒有接觸過駱駝或駱駝產品。」
 
 「這意味着病毒可能一直在動物或人群中傳播而未被發現，因此有必要調查病毒是否正在當地傳播。」
@@ -2212,6 +2272,8 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 不過，這並不意味著師生可以自由訪問國際互聯網。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
+
 江蘇海洋大學在11月發佈的通知中稱，該平台採用‌「站點白名單與訪問日誌留存相結合的管控方式」，為校內用戶提供「安全、合規、穩定、可追溯‌」的訪問通道。
 
 這意味著師生瀏覽了什麼網站，都可能被記錄。校方同時警告使用者不得傳輸、存儲涉密或敏感信息，不得訪問與科研教學無關的「違法有害網站」。
@@ -2283,6 +2345,8 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 例如，在山東濱州市，市場監管部門曾安排10名青年業務骨幹，以外賣騎手身份參與配送。他們分別在美團、京東秒送及淘寶閃購等平台擔任外賣騎手，為期兩週。
 
 河南洛陽，有15名機關幹部「臥底」送餐，排查食品安全隱患，同時聽取外賣員的訴求。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
 
 浙江杭州一名區級街道幹部為了摸清騎手對休息驛站的實際需求，利用業餘時間當了60天外賣騎手。
 
@@ -2367,6 +2431,8 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 8月中旬，他到寧夏夜市拜票，有支持者自製以「洋流」為名的應援海報，這後來被轉化成競選主軸，支持者則以「小水滴」自稱。
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
@@ -2532,6 +2598,8 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
+
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
 作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。
@@ -2624,6 +2692,8 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 中國政府一直支持微短劇產業的發展，視之為一個具有發展潛力的新興文化產業。但隨著這個產業迅速擴張，影響力日益增大，當局也越來越感到不安。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
+
 就在新規公布前幾個小時，中國官方媒體刊登了中國國家主席習近平有關互聯網治理的文章。
 
 習近平在文中重申了他多年來的警告：「過不了互聯網這一關，就過不了長期執政這一關。」
@@ -2709,6 +2779,8 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 根據聯合國世界糧食計劃署的數據，超過40%的人口——近1100萬人——仍處於營養不良狀態。
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
 
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
@@ -2842,6 +2914,8 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 不過，要確認蒂格里諾確實屬於一個科學界此前未知的物種，諾加萊斯－阿斯庫蘭茲必須將牠的 DNA 與其他現存的「虎貓」，以及博物館收藏的骨骼標本進行比較。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
+
 她說：「這些證據足以證明，牠們是不同的物種，擁有另一條獨立的演化分支。」
 
 2026年，諾加萊斯－阿斯庫蘭茲及其團隊發表研究報告，指出蒂爾卡約虎貓早在140萬年前，已經演化成一個獨立物種。
@@ -2970,6 +3044,8 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 數百年來，鐵輪沸騰的泥漿池和灼熱的蒸氣噴口一直令人畏懼，被稱為「地獄」。根據當地傳說，一名佛教僧侶約在1276年降服了這些狂野的地熱水域，將鐵輪變成一處讓人享受溫泉療養的避世之地。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46e0%2Flive%2F8c699da0-008c-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>日本大分縣別府市的海地獄溫泉（Umi Jigoku），藍天下可見木製釣竿和鳥居</em></p>
 
 圖像加註文字， 儘管泉水很誘人，鐵輪的海地獄的溫度卻高達98 攝氏度。
@@ -3086,6 +3162,8 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 不過，關鍵始終在於取得平衡。即使聖誕節期間的活動安排得密密麻麻，肖爾仍建議大家選擇適當的日子享受美食。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
+
 她說：「我通常會建議大家在沒有節日活動的日子，盡量維持一個實際可行、相對健康的生活日常。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fea4d%2Flive%2F9e0ffee0-f895-11f1-bf9a-b5a2f62eb40e.jpg.webp&q=75"></div><p align="center"><em>一名年輕女子正拿著一個大三明治在吃，旁邊的桌上放著一杯啤酒。畫面中有一個角落。</em></p>
@@ -3183,6 +3261,8 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 圖像來源， Song Kyung-Seok/AFP via Getty Images
 
 對利用AI輔助作弊的憂慮，遠非韓國獨有。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
 
 今年夏天，印度德里警方指稱，一個犯罪網絡在一場政府招聘考試中，向考生提供由ChatGPT生成的答案。
 
@@ -3315,6 +3395,8 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 圖像來源， iStock / Getty Images Plus
 
 他說：「在不同階段，不同的第三方可以向旅客訂位紀錄添加資料，其中許多資料旅客看不到，也不會列在行程表上，而旅客往往同樣不知道這些第三方的存在。」
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b717/live/dd9dfea0-02b2-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲後，夜幕下哈瓦那港一角（28/12/2026）</em></p>
 
 哈斯布魯克曾協助旅客解讀自己的紀錄副本，當中可能包含各種資訊，從航空公司員工留下的備註，到根本沒有同行的家庭成員資料，都可能記錄在內。相關的酒店預訂資料甚至可能透露，兩名同行旅客要求的是一張床還是兩張床。
 

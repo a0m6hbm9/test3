@@ -1,3 +1,13 @@
+### US launches 'precision strikes' on Cuba in 32-bomb operation
+
+*2026-12-28 12:03｜Luke Cooper*
+
+Under the cover of night, US military jets launch "precision strikes" on a Havana shipyard Donald Trump says had housed the island's "offensive drone and missile program".
+
+標籤：Unrest, Conflict and War
+
+
+---
 ### Two dead, two injured after jet ski hits swimmers at Melbourne beach
 
 *2026-12-28 08:15*
@@ -68,7 +78,7 @@ Tasmanians concerned about the use of antibiotics on salmon farms have shared th
 ---
 ### Ousted Bangladesh PM says she was turned back from border crossing
 
-*2026-12-28 06:32｜Libby Hogan*
+*2026-12-28 06:32｜Libby Hogan and Marian Faa*
 
 Ousted former prime minister Sheikh Hasina says she has been turned back while attempting to enter Bangladesh from India, where she has been living in exile for more than two years.
 
@@ -233,13 +243,3 @@ While governments around the world are advising people to stock up on cash and f
 If you are desperate for fridge space, have leftovers to finish before travelling or looking for a meal you can scrape together without shopping, these options will help.
 
 標籤：Recipes
-
-
----
-### 'Not the bee's knees': Diamonds embrace underdogs tag
-
-*2026-12-28 01:49*
-
-Kiera Austin says disappointment from failing to make the final at the Commonwealth Games has turned into determination as the Diamonds chase another World Cup.
-
-標籤：Netball、Sport

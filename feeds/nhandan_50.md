@@ -528,7 +528,7 @@ IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物�
 
 湄澜合作第五次领导人会议于12月27日至29日在桂林市举行，由中国国务院总理李强与泰国总理阿努廷·参威拉军（Anutin Charnvirakul）共同主持。越南政府总理黎明兴、柬埔寨首相洪玛奈（Hun Manet）、老挝总理沙伦赛·贡玛西（Saleumxay Kommasith）以及缅甸总统敏昂莱（Min Aung Hlaing）应邀出席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWtZjS8q60sMH4FiQ6KSDtiZx9bnC5k--xdq6EbY38V2V223sy6XOy0MW6RrBN4gRJ99Wfzha-Z7pOhg2k_gkQyr4_d7EPtyQGddDh-tNseo1_sr9fGzO3SO3vw6ijIgcjx-pKWjk1HRSmtTPCiqC5qYZHMlCHoCnoT8diKMyWl1R5Dt4tNnmqA5wfvVcmOHW4%2Fvnanet-potal-thu-tuong-le-minh-hung-bat-dau-chuyen-tham-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-lan-thu-5-tai-trung-quoc.jpg.avif&q=75"></div><p align="center"><em>中方为黎明兴总理一行举行欢迎仪式。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWtZjS8q60sMH4FiQ6KSDtiZx9bnC5k--xdq6EbY38V2V223sy6XOy0MW6RrBN4gRJ99Wfzha-Z7pOhg2k_gkQyr4_d7EPtyQGddDh-tNseo1_sr9fGzO3SO3vw6ijIgcjx-pKWjk1HRSmtTPCiqC5qYZHMlCHoCnoT8diKMyWl1R5Dt4tNnmqA5wfvVcmOHW4/vnanet-potal-thu-tuong-le-minh-hung-bat-dau-chuyen-tham-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-lan-thu-5-tai-trung-quoc.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>中方为黎明兴总理一行举行欢迎仪式。（图片来源：越通社）</em></p>
 
 湄澜合作第五次领导人会议具有重要意义，标志着该合作机制走过十年形成与发展历程，也是各成员国回顾过去十年合作成果、评估《湄澜合作五年行动计划（2023—2027）》落实情况，并就下一阶段战略方向与合作重点达成共识的重要契机。
 

@@ -38,7 +38,7 @@ From companionship and sensory satisfaction to sexual arousal, DW looks at the s
 
 
 ---
-### Germany: One dead, several missing after apartment building collapses
+### Germany: 1 dead, several missing after apartment building collapses
 
 *2026-12-28 08:53*
 
@@ -48,11 +48,11 @@ Rescue workers are still searching for survivors after the building collapse in 
 
 
 ---
-### US strikes Cuba drone facility, Trump says
+### US strikes Cuba drone facility, Havana denies posing a threat
 
 *2026-12-28 08:42*
 
-The US president said he had ordered a "precision strike" against Cuba to destroy its offensive weapons. The Trump administration has repeatedly called for the removal of Cuba’s communist government.
+Donald Trump said he had ordered a "precision strike" to destroy Cuba's offensive weapons. Cuba insists it 'poses no threat whatsoever to the United States or to any other country'. DW has more.
 
 標籤：News
 

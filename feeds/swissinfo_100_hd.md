@@ -1,3 +1,39 @@
+### 美国攻击哈瓦那　古巴政府：违反国际法
+
+*2026-12-28 10:05｜更新：2026-12-28 10:41｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92604657.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社哈瓦那28日电） 针对美国攻击古巴首都哈瓦那的军事设施，古巴政府今天表示，美国违反国际法。
+
+法新社报导，在美国发动攻击数小时后，古巴通讯部在X平台发文指出：「我们要求（美方）尊重古巴主权。这项侵略行为违反国际法。」
+
+
+---
+### 川普：美军攻击古巴首都哈瓦那　投下32枚精准导引炸弹
+
+*2026-12-28 10:05｜更新：2026-12-28 10:40｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92604643.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社哈瓦那28日电） 根据福斯新闻频道（Fox News）首席外派记者，美国总统川普告诉该媒体，美军战机在攻击古巴首都哈瓦那的行动中，投下32枚精准导引炸弹。
+
+川普指出，美军战机飞越古巴上空时，古巴军方并未开火。他还说，古巴原本拥有威力强大的武器，包括大量鱼雷，但这些武器如今都已遭到摧毁。所有炸弹均命中目标。
+
+
+---
+### 美袭哈瓦那　古巴外交部副部长称必将克服
+
+*2026-12-28 10:05｜更新：2026-12-28 10:41｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92604671.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社哈瓦那28日电） 美国今天打击古巴首都哈瓦那后，古巴外交部副部长德柯西奥（Carlos Fernandez de Cossio）在社群媒体平台发文表示：「我们必将克服！」
+
+他在X发文写道：「誓死捍卫祖国，我们必将克服！」
+
+
+---
 ### 川普：美国预计不再攻击古巴
 
 *2026-12-28 09:35｜更新：2026-12-28 10:05｜SWI swissinfo.ch*
@@ -330,7 +366,7 @@
 
 *2026-12-28 04:05｜更新：2026-12-28 04:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92603112.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92603112.jpg%3Fver%3De9f38af3&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝鲁特28日电） 黎巴嫩真主党（Hezbollah）表示，贝鲁特（Beirut）一家鞋厂今天因化学反应引发多起爆炸，爆炸发生后，居民纷纷逃离现场，并传出以色列发动空袭的消息。
 
@@ -352,7 +388,7 @@
 
 *2026-12-28 03:20｜更新：2026-12-28 03:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92603024.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92603024.jpg%3Fver%3D6522f3ff&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社渥太华27日电） 有报导指出，美国正准备对共产党执政的岛国古巴发动攻击，加拿大外交部长安南德今天呼吁美国与古巴遵守国际法、尊重国家主权。
 
@@ -366,7 +402,7 @@
 
 *2026-12-28 02:05｜更新：2026-12-28 02:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92602896.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92602896.jpg%3Fver%3D0ff50cac&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿27日电） 美国总统川普今天表示，基于对美中关系构成风险，他不会签署一项加强晶片出口规定的法案，但仍会让这项法案成为法律。
 
@@ -386,7 +422,7 @@
 
 *2026-12-28 02:05｜更新：2026-12-28 02:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92602910.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92602910.jpg%3Fver%3D573864de&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝尔格勒27日电） 温文儒雅的化学教授赛契奇（Radomir Saicic）代表塞尔维亚声势日益壮大、由学生主导的运动参选，今天当选塞尔维亚总统，他承诺要「改变国家的价值观」。
 
@@ -436,7 +472,7 @@
 
 *2026-12-27 21:35｜更新：2026-12-27 22:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92602623.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92602623.jpg%3Fver%3D9f466da4&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿27日电） 美军在古巴周边地区集结兵力，引发外界担心可能对古巴发动攻击，愈来愈多美国国会议员今天警告川普政府，不应对古巴采取军事行动。
 
@@ -468,7 +504,7 @@
 
 *2026-12-27 21:20｜更新：2026-12-27 21:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92602604.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92602604.jpg%3Fver%3Ddf1ba3c2&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝尔格勒27日电） 塞尔维亚学生运动今天表示，他们推派的候选人已赢得总统大选。
 
@@ -482,7 +518,7 @@
 
 *2026-12-27 19:35｜更新：2026-12-27 20:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92602463.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92602463.jpg%3Fver%3D66b2638d&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿27日电） 美国总统川普今天表示，将寻求禁止从美国汇款至索马利亚。这是他针对索马利亚移民社群的最新举措。
 
@@ -1063,19 +1099,3 @@
 当地警方表示，约1万5000名「人民联盟党」支持者聚集在哈希纳的重要势力据点之一、孟加拉法瑞普县（Faridpur District），部分人士手持砍刀，并投掷汽油弹。
 
 高阶警官贾夫尔（Mohammed Raihan Gafur）告诉法新社：「他们引爆汽油弹、焚烧轮胎、破坏收费站及其他设施，并纵火焚烧这些地方。」
-
-
----
-### 纽西兰野火烧毁19栋民宅　耶诞节数百人撤离
-
-*2026-12-26 11:20｜更新：2026-12-26 11:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92598567.jpg%3Fver%3D03c5f942&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社基督城26日电） 纽西兰紧急救援单位今天表示，纽西兰南岛（South Island）发生野火，至少焚毁19栋民宅，数百人被迫在耶诞节当天撤离。
-
-法新社报导，纽西兰消防和紧急救援局（Fire and Emergency New Zealand）指出，纽西兰第二大城基督城（Christchurch）以西约12公里处的西梅尔顿（West Melton）附近，已有逾2900公顷土地遭野火焚烧。
-
-野火在强风及大片干燥土地助长下持续延烧，现场冒出大量浓烟，基督城市长毛格（Phil Mauger）今天上午宣布当地进入紧急状态。
-
-耶诞节当天，逾600人被迫撤离，放弃原定的假期计画，近百名消防人员及数支直升机机组则投入控制火势工作。

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-28T19:03:00+00:00</updated>
+  <updated>2026-12-28T19:43:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -65,26 +65,20 @@
     <published>2026-12-28T13:47:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277277</id>
-    <title>經屋置換制度今起諮詢 擬優先處理T1家團增鼓勵生育評分</title>
-    <updated>2026-12-28T11:21:45.975412+00:00</updated>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277568</id>
+    <title>特區政府感謝中央支持內地人才往來澳門</title>
+    <updated>2026-12-28T19:01:00+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1a7360d6b2fffcf76de3944f1fd88a4e.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faaad9041308206c4ea1435f1dc6fe3d1.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4524e2f097f25ebcfc38ff6bbd0a9a37.jpg&q=50"/>
-</p>
-<p>(澳門電台消息) 特區政府就修改《經濟房屋法》引入經屋置換制度今日 (28日)起至明年 (2027年) 2月 10日公開諮詢，為期 45 日。諮詢重點圍繞申請對象、申請條件、評分方式、定價機制及轉讓限制等，亦提出經屋申請得分表引入鼓勵生育評分因素，文本亦建議優先解決居住空間最緊迫的 T1家團需求，合資格申請人只能置換 1次。
-</p>
-<p>公開諮詢介紹會在房屋局總部舉行，由運輸工務司司長譚偉文及房屋局局長任利凌等主持。譚偉文致辭時表示，政府經第三方專題研究，提出首階段讓《經濟房屋法》生效後取得 T1 單位的住戶置換更大戶型，改善家團結構改變後的住屋需求。同時提出在經屋申請得分表，引入鼓勵生育評分因素，從公共房屋政策層面支援育兒家庭。
-</p>
-<p>首場公眾諮詢會下月 (2027年1月) 9日舉行，即日起可於專題網頁報名。 (陳嘉信  梁舒婷)<br/>
+    <content type="html"><![CDATA[<p>
+  <p>國家出入境管理局發出公告，即日起將往來港澳人才簽注政策實施範圍擴大至全國。行政長官岑浩輝代表澳門特區政府，感謝中央進一步支持內地人才往來澳門。
+  </p>
+  <p>行政長官岑浩輝表示，中央此舉是支持特區“人才建澳”、“人才興澳”策略的重要體現，充分彰顯國家對澳門推進經濟適度多元發展和提升綜合競爭力的高度重視。有關措施將有利於澳門持續推進教育、科技、人才一體化發展佈局，為助力澳門打造為國際高端人才集聚高地提供有力支撐。又提到明年將首次全面檢視《人才引進法律制度》，構思創設更靈活的逗留制度，吸引具潛力的國際及灣區人才來澳發展商業活動和尋找機遇，促進高質量人才流動與集聚。特區政府將帶領各行各業積極發揮中央惠澳的人才往來政策優勢，構建靈活多樣的人才聚集形態。
+  </p>
 </p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277277"/>
-    <published>2026-12-28T09:44:00+00:00</published>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277568"/>
+    <published>2026-12-28T19:01:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277367</id>
@@ -101,6 +95,28 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277367"/>
     <published>2026-12-28T12:33:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277277</id>
+    <title>經屋置換制度今起諮詢 擬優先處理T1家團增鼓勵生育評分</title>
+    <updated>2026-12-28T12:40:32.889921+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1a7360d6b2fffcf76de3944f1fd88a4e.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faaad9041308206c4ea1435f1dc6fe3d1.jpg&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4524e2f097f25ebcfc38ff6bbd0a9a37.jpg&q=50"/>
+</p>
+<p>(澳門電台消息) 特區政府就修改《經濟房屋法》引入經屋置換制度今日 (28日)起至明年 (2027年) 2月 10日公開諮詢，為期 45 日。諮詢重點圍繞申請對象、申請條件、評分方式、定價機制及轉讓限制等，亦提出經屋申請得分表引入鼓勵生育評分因素，文本亦建議優先解決居住空間最緊迫的 T1家團需求，合資格申請人只能置換 1次。
+</p>
+<p>公開諮詢介紹會在房屋局總部舉行，由運輸工務司司長譚偉文及房屋局局長任利凌等主持。譚偉文致辭時表示，政府經第三方專題研究，提出首階段讓《經濟房屋法》生效後取得 T1 單位的住戶置換更大戶型，改善家團結構改變後的住屋需求。同時提出在經屋申請得分表，引入鼓勵生育評分因素，從公共房屋政策層面支援育兒家庭。
+</p>
+<p>首場公眾諮詢會下月 (2027年1月) 9日舉行，即日起可於專題網頁報名。 (陳嘉信  梁舒婷)<br/>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277277"/>
+    <published>2026-12-28T09:44:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277478</id>
@@ -121,30 +137,75 @@
     <published>2026-12-28T19:02:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277463</id>
-    <title>特朗普:對古巴軍事設施發動精確打擊</title>
-    <updated>2026-12-28T17:10:00+00:00</updated>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277547</id>
+    <title>【再增禁煙點】所有醫院及衛生中心出入口元旦日起禁煙</title>
+    <updated>2026-12-28T19:02:00+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
     <content type="html"><![CDATA[<p>
-  <p>美國總統特朗普指，美軍已對古巴發動精準打擊，破壞首都哈瓦那的軍事設施。美方官員指，這次打擊範圍有限，強調美軍並未進入古巴領空。古巴副外長指，為了國家將不惜犧牲。
+  <p>明年1月1日起，全澳所有醫院、衛生中心及衛生站出入口，將設為禁煙地點。
   </p>
-  <p>美國總統特朗普當地周一在社交平台發表聲明，指在他的命令下，美軍已對古巴發動精準打擊，消除大量進攻性無人機和導彈項目，指打擊取得徹底成功。
+  <p>衛生局表示，公共建設局已於鏡湖醫院、澳門銀葵醫院、各衛生中心及衛生站出入口外兩側地面，劃定禁煙地點的白色界線和禁止吸煙圖示；而仁伯爵綜合醫院、離島醫療綜合體北京協和醫院澳門醫學中心、湖畔嘉模衛生中心及新城A區衛生站出入口，早前已設為禁煙地點，科大醫院出入口亦為禁煙地點。違者可被科處1,500澳門元罰款。
   </p>
-  <p>他又公布多張疑似哈瓦那港的衛星照片，指美軍已摧毀港內的軍事設施和海軍造船廠，又聲稱古巴一直在當地建造、組裝和測試各類進攻性無人機。他警告若古巴對美國採取任何進攻性行動，將會遭到更強大、更嚴厲的打擊。
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277547"/>
+    <published>2026-12-28T19:02:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277463</id>
+    <title>美國對古巴發動軍事打擊稱獲得完全成功</title>
+    <updated>2026-12-28T19:02:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>美國總統特朗普宣布，美軍精準打擊古巴，成功摧毀當地軍事設施和武器，以回應古巴大量囤積武器。有美方官員指，今次行動規模有限，暫時無計劃再採取進一步行動。
   </p>
-  <p>有美國媒體報道，美軍是在美東時間周一凌晨2時進行這次行動，特朗普在佛羅里達州海湖莊園指揮，在場亦有國務卿魯比奧、國防部長海格塞斯以及參謀長聯席會議主席凱恩。
+  <p>而古巴譴責美國發動侵略，違反國際法，要求尊重古巴主權，又指古巴對美國或其他任何國家不構成任何威脅。
   </p>
-  <p>報道又引述美國官員表示，行動擊中了首都哈瓦那四個倉庫，這次打擊範圍有限，強調美軍並未進入古巴領空，又指美方官員正與古巴官員對話。
+  <p>美國總統特朗普當地周一在社交平台發表聲明及發布多張相片，包括疑似古巴哈瓦那港海軍造船廠的航空俯瞰圖，圖片上標示了“軍用卡車”和“無人艇”等字眼，他亦公布多張無人機等軍事裝備的照片。
   </p>
-  <p>而海格塞斯指，對古巴的打擊由美軍南方司令部主導，美國F-35戰鬥機執行。
+  <p>特朗普在聲明中表示，在他的命令下，美軍已對古巴發動精準打擊，摧毀哈瓦那港的軍事設施與海軍造船廠，並指古巴政權一直在該設施建造、組裝和測試各種攻擊型無人機，包括兩棲無人機和空中無人機，可能直接對美國構成威脅。特朗普指打擊取得完全成功，所有進攻性武器已被徹底清除和摧毀，並強調如果古巴對美國採取任何進攻性行動，將遭到更強大和更嚴厲的打擊。
   </p>
-  <p>【此稿於17:00更新內容】
+  <p>在打擊行動結束後，特朗普向美國傳媒透露，此次行動是回應古巴大量囤積武器，並不涉及地面部隊，而美軍戰機直接飛越古巴，並投下32枚導彈，期間古巴軍方沒有試圖向美軍戰機開火，又指古巴非常希望進行談判，而國務卿魯比奧正與古巴官員對話。
+  </p>
+  <p>美國防長海格塞斯表示，打擊由美軍南方司令部主導，並由F-35戰機執行。
+  </p>
+  <p>另有美國傳媒報道，特朗普在佛羅里達州海湖莊園指揮今次軍事打擊，參與的高層包括魯比奧、海格塞斯及參謀長聯席會議主席凱恩。報道亦指，美軍是在美國東部時間周一凌晨兩時出手，擊中哈瓦那四個倉庫，並引述美方官員指，今次行動規模有限，暫時無計劃再採取進一步行動。
+  </p>
+  <p>美軍實施打擊後，古巴通訊部譴責美國發動侵略，有關行徑違反國際法，要求美國尊重古巴主權。古巴官方《格拉瑪報》證實，美軍襲擊了哈瓦那港口的部分區域。古巴國家主席卡內爾早前表態，古巴不希望，但也不懼怕發生戰爭，將不惜一切代價捍衛自身主權。
+  </p>
+  <p>有駐古巴的央視記者表示，哈瓦那市面大致平靜。
+  </p>
+  <p>央視記者表示:“我在哈瓦那街頭，沒有聽到任何的爆炸聲，也沒有看到任何軍事行動跡象，也沒有聽到古方的防空警報，城市目前看起來是平靜的。”
+  </p>
+  <p>美國長期對古巴實施經濟金融封鎖和貿易禁運。美國今年初先後對委內瑞拉、伊朗動武後，特朗普多次揚言古巴將會是下一個目標。
+  </p>
+  <p>在本月二十四日，一名遊輪乘客拍攝到美國海軍“赫謝爾·伍迪·威廉姆斯”遠征移動基地艦出現在古巴附近海域。美方對古巴採取軍事行動引起國際社會關注，伊朗強烈譴責美國軍事打擊古巴，並指此舉再次暴露美國侵略性和違法行徑；加拿大則呼籲有關各方尊重國際法，推動就古巴局勢達成外交解決方案。
+  </p>
+  <p>【此稿於20:00更新】
   </p>
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277463"/>
-    <published>2026-12-28T17:10:00+00:00</published>
+    <published>2026-12-28T19:02:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277544</id>
+    <title>分析:美打擊古巴衝擊西半球</title>
+    <updated>2026-12-28T19:02:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>有分析指，美國這次軍事打擊古巴，暴露了經濟圍困等極限施壓政策未達到預期，這次軍事行動是一種折衷方案。
+  </p>
+  <p>央視特約評論員蘇曉暉:“當前中東危機未解、美伊僵局未解的情況之下，美國嘗試對古巴進行軍事行動，是要設計一次所謂一次性的行動，以點到為止的方式，防止所謂無限延長，但是這一次的行動，仍然對西半球構成嚴重的衝擊，後續還可能產生一系列的連鎖反應。首先我們再次看到的是美國進行國家安全戰略調整，特朗普重返白宮之後，在戰略方面的設計，要突出對西半球的控制，美國要建立所謂的主導權，但是主導權現在以<br />
+軍事行動體現，再一次對地區產生影響。而另外美國的進攻性政策以軍事行動體現，對地區和全球來說，對穩定性的預期會受到影響。”<br />
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277544"/>
+    <published>2026-12-28T19:02:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277271</id>
@@ -163,37 +224,13 @@
     <published>2026-12-28T09:33:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277406</id>
-    <title>特朗普拒簽晶片出口法案 1月自動生效</title>
-    <updated>2026-12-28T13:41:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>美國國會早前通過針對中國的晶片出口管制法案，美國總統特朗普表示，法案嚴重損害美中關係，表明不會簽署，但允許法案在沒有總統簽署下自動生效，中方早前警告一旦法案落實將堅決反制。
-  </p>
-  <p>數天前表示會簽署《2026年出口管制現代化法案》的美國總統特朗普，當地周日在社交平台發文，一改立場稱自己不會簽署法案，認為法案毫無必要，並會嚴重損害美國與中國的關係，不過仍會允許法案繼續推進，特朗普又指，在一星期前美中關係正處於歷史上最好的時期，但現在因為這項充滿敵意的法案，一切都化為烏有，原本中方計劃大幅增購美國農產品，法案導致美國農民要被迫付出代價，並將令中國加快自主研製晶片進程。
-  </p>
-  <p>外電報道指，特朗普只宣布拒簽，但未行使否決權，預計法案仍可在未經總統簽署的情況下，2027年1月初自動成為法例。
-  </p>
-  <p>美國新聞網站Axios報道指，白宮近日代特朗普向國會共和黨議員發信息，警告有關法案可能導致北京對台動武變得無可避免，甚至變成第三次世界大戰，又指切斷對中國供應晶片意義不大，因為台灣幾乎生產全球所有晶片，而台灣是中國的一部分。
-  </p>
-  <p>美國國會參眾兩院上星期先後通過《2026年出口管制現代化法案》，擴大對先進AI晶片、半導體及相關設備技術的出口限制，被認為針對中國。
-  </p>
-  <p>中方曾批評法案性質惡劣，並多次指有關法案嚴重背離兩國元首重要共識和雙方經貿磋商安排，嚴重損害兩國關係，警告一旦法案落地實施，必將堅決反制。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277406"/>
-    <published>2026-12-28T13:41:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277487</id>
     <title>黑客企圖破解網銀密碼 司警籲提高警惕</title>
     <updated>2026-12-28T17:14:00+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd8ae832998a1fd27a113ddbca3dc463f.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d8ae832998a1fd27a113ddbca3dc463f.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 司警今日 (28日)接獲本澳個別銀行通報，偵測到黑客企圖破解個人客戶的網上銀行登入密碼，未造成實際損失。當局已促請本澳銀行業界加強客戶帳戶安全監察。
 </p>
@@ -205,17 +242,17 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277355</id>
     <title>陳子勁:以高水平安全護航高質量發展</title>
-    <updated>2026-12-28T12:15:00+00:00</updated>
+    <updated>2026-12-28T12:40:32.889921+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feca2249834a1350db31c9f74ed2b50dc.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/eca2249834a1350db31c9f74ed2b50dc.jpg?w=800&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F45cb29b7b52a4f60a5adcf8962f6178e.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/45cb29b7b52a4f60a5adcf8962f6178e.jpg?w=800&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F90fde76c6c03bb29bb94ba7bf6143baa.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/90fde76c6c03bb29bb94ba7bf6143baa.jpg?w=800&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4d6d5bdf7855cf71af9e0cb56f604959.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4d6d5bdf7855cf71af9e0cb56f604959.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 保安司司長陳子勁在《新安全》雜誌澳門專刊發表題為“護國守澳 忠廉實幹 以高水平安全護航高質量發展”的署名文章，指出安全是發展的基石、平安是民生的福祉，今年 ( 2026年)是國家“十五五”規劃與澳門“三五”規劃開局之年，保安範疇在行政長官領導下全面貫徹總體國家安全觀，立足防範化解各類重大風險，推動實現高水平安全與高質量發展的良性互動，切實履行“護國守澳”使命。
 </p>
@@ -231,7 +268,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa873428e7feae8bb73e73180e74f83c4.png&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a873428e7feae8bb73e73180e74f83c4.png?w=800&ssl=1&quality=75"/>
 </p>
 <p>【貪一時之“便”】灑三盞燈一地  為難了攤販？
 </p>
@@ -241,6 +278,24 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277448"/>
     <published>2026-12-28T15:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277571</id>
+    <title>中方將同國際社會支持古巴維護國家主權安全</title>
+    <updated>2026-12-28T19:43:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1647ebf51ae47968db849e0a9fdd547b.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>(澳門電台消息) 美國對古巴發動打擊。在北京，外交部發言人回答相關提問表示，美國再次對主權國家動武，嚴重違反國際法，侵犯古巴主權，違反《聯合國憲章》宗旨和原則，威脅拉美和加勒比地區乃至世界和平與安全，中方強烈譴責，並敦促美方立即停止對古巴的軍事行動、封鎖制裁等任何形式的脅迫施壓。中方將同國際社會一道，堅定支持古巴維護國家主權和安全。
+</p>
+<p>發言人說，目前，在相關打擊中，尚無中國公民傷亡報告。
+</p>
+<p>另外，外交部和中國駐古巴使館提醒中國公民近期暫勿前往古巴，已在當地人員和機構密切關注安全形勢，加強安全防範，避免接近敏感設施，做好各項應急準備。(黃彩嬋 林智文)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277571"/>
+    <published>2026-12-28T19:43:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277460</id>
@@ -266,6 +321,50 @@
     <published>2026-12-28T19:01:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277541</id>
+    <title>陳小鋒任橫琴深合區執委會副主任</title>
+    <updated>2026-12-28T19:01:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>廣東省橫琴辦主任陳小鋒已任橫琴粵澳深度合作區執委會副主任及管委會秘書長。
+  </p>
+  <p>橫琴粵澳深度合作區執委會官網顯示，廣東省橫琴辦主任陳小鋒已任合作區執委會副主任，同時兼任合作區管委會秘書長。<br />
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277541"/>
+    <published>2026-12-28T19:01:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277553</id>
+    <title>北海道大雪 遊日澳人憂元旦回程受影響</title>
+    <updated>2026-12-28T19:01:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>日本近日大雪，多地陸空交通一度受阻，有身處北海道的澳門居民指，當地天氣轉趨穩定，但擔心元旦回程受影響。有旅行社指現時約有20名澳門團友在當地旅行，行程及航班暫時未有因天氣取消。
+  </p>
+  <p>日本多地近日下大雪陸空交通一度受阻，有正在北海道旅行的澳門居民表示，一家三口於周日隨團出發提前有留意當地天氣，與家人商量後決定按原計劃啟程，並指抵達北海道後札幌及郊區一帶天氣穩定。
+  </p>
+  <p>遊日澳門居民孫先生：“當時都有一點擔心的，都和家人商量了，去到（香港機場）現場看看什麼情況，昨天（周日）和今天（周一），我們都是在札幌和札幌郊區附近的，天氣都可以的，都沒有下雪的，也不會太大風，天氣穩定的，也有出太陽。”
+  </p>
+  <p>日本預料元旦再有強冷空氣來襲，而孫先生一家將於1月1日回澳，他擔心回程時遇上大風雪，會隨時與導遊溝通，留意天氣情況。
+  </p>
+  <p>遊日澳門居民孫先生：“隨時都有留意天氣情況的，到時如果真的遇到滯留或起飛不到，要延期回來，我相信旅行社，會有妥善的安排。”
+  </p>
+  <p>有旅行社表示，暫時沒有由澳門直接出發前往北海道的旅行團，現時有約20名澳門居民參加香港公司的旅行團身處北海道，分別將於周一至元旦期間陸續回澳，旅行社指團友目前安全，亦未有人取消出發，周一有約7名澳門居民照常隨團啟程前往北海道。
+  </p>
+  <p>旅行社總經理翁月容：“暫時來說是大致安全，他們的行程是照舊的，因為主要是大風雪，車程是會慢一點，不會開得很快，所以只是一些行程的延誤。現在暫時沒有（涉團）航班取消，只是延誤的，（北海道）他們的機器清雪都會很快的，當雪停了，他們就會很快把雪清理好，那些航班就可以起飛和降落，一般來講是延誤1個小時至2個小時，或者3個小時，其他就沒有問題的。”
+  </p>
+  <p>旅遊局回覆本台查詢時表示，就日本暴風雪情況，目前暫沒收到相關的澳門居民查詢或求助。<br />
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277553"/>
+    <published>2026-12-28T19:01:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277307</id>
     <title>下月再多5公共停車場實施半小時收費</title>
     <updated>2026-12-28T19:01:00+00:00</updated>
@@ -284,19 +383,194 @@
     <published>2026-12-28T19:01:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277406</id>
+    <title>特朗普拒簽晶片出口法案 1月自動生效</title>
+    <updated>2026-12-28T19:01:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>美國國會早前通過針對中國的晶片出口管制法案，美國總統特朗普表示，法案嚴重損害美中關係，表明不會簽署，但允許法案在沒有總統簽署下自動生效；中方重申有關法案嚴重背離兩國元首重要共識，嚴重損害兩國關係。
+  </p>
+  <p>數天前表示會簽署《2026年出口管制現代化法案》的美國總統特朗普，當地周日在社交平台發文，一改立場稱自己不會簽署法案，認為法案毫無必要，並會嚴重損害美國與中國的關係，不過仍會允許法案繼續推進，特朗普又指，在一星期前美中關係正處於歷史上最好的時期，但現在因為這項充滿敵意的法案，一切都化為烏有，原本中方計劃大幅增購美國農產品，法案導致美國農民要被迫付出代價，並將令中國加快自主研製晶片進程。
+  </p>
+  <p>外電報道指，特朗普只宣布拒簽，但未行使否決權，預計法案仍可在未經總統簽署的情況下，2027年1月初自動成為法例。
+  </p>
+  <p>美國新聞網站Axios報道指，白宮近日代特朗普向國會共和黨議員發信息，警告有關法案可能導致北京對台動武變得無可避免，甚至變成第三次世界大戰，又指切斷對中國供應晶片意義不大，因為台灣幾乎生產全球所有晶片，而台灣是中國的一部分。
+  </p>
+  <p>中方曾多次指有關法案嚴重背離兩國元首重要共識和雙方經貿磋商安排，嚴重損害兩國關係，警告一旦法案落地實施，必將堅決反制。
+  </p>
+  <p>外交部發言人毛寧:“中方已經多次就有關法案闡明了立場，我們也注意到各方都對這一法案表達了反對和關切。關於台灣，台灣問題是中國內政，如何解決台灣問題是中國人自己的事，美方應當恪守一個中國原則和中美三個聯合公報，慎重處理台灣問題。”
+  </p>
+  <p>美國國會參眾兩院上星期先後通過《2026年出口管制現代化法案》，擴大對先進AI晶片、半導體及相關設備技術的出口限制，被認為針對中國。
+  </p>
+  <p>【此稿於20:00更新】<br />
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277406"/>
+    <published>2026-12-28T19:01:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277514</id>
+    <title>2026冬奧會：國家隊5金4銀6銅創境外參賽最佳成績</title>
+    <updated>2026-12-28T19:00:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>2026年舉辦多項大型綜合性運動會，中國代表團屢獲佳績，其中在米蘭科爾蒂納冬奧會奪得5金4銀6銅，創下境外參賽歷來最好成績。
+  </p>
+  <p>中國代表團今年大豐收，其中在年初上演的米蘭科爾蒂納冬奧會，派出126名運動員參加，蘇翊鳴在單板滑雪男子坡面障礙技巧，為代表團奪得今屆首金。寧忠岩則在速度滑冰男子1500米決賽，以破奧運紀錄的成績奪冠。至於谷愛凌則取得一金兩銀。總結國家隊共取得5金4銀6銅，刷新了冬奧會境外參賽的歷來最佳成績。15面的獎牌，亦追平中國代表團單屆冬奧會獎牌總數紀錄。
+  </p>
+  <p>而在愛知名古屋亞運會，中國軍團同樣創下境外參賽最佳成績，斬獲169金、89銀、83銅，合共341面獎牌，連續十二屆亞運會位列獎牌榜第一。在賽事期間打破8項世界紀錄，13項亞洲紀錄以及26項亞運會紀錄。其中張展碩在多項自由泳及接力賽勝出，個人勇奪7面金牌，追平朝鮮射擊選手徐吉山創下單屆亞運奪金紀錄。另一位游泳名將徐嘉余則在這一屆取得4面金牌，生涯在亞運會累計贏得15金，成為中國亞運史上奪金最多的運動員。
+  </p>
+  <p>中國代表團人才輩出，在青年奧林匹克運動會共獲18金8銀7銅，以獎牌榜第一名完美收官。
+  </p>
+  <p>除了大型綜合性運動會外，國家隊今年多個運動項目在世界大賽亦取得驕人成績，包括乒乓球團體世錦賽，實現男團12連冠、女團7連冠，史上第20次包攬世乒賽團體雙冠。
+  </p>
+  <p>羽毛球世錦賽方面，國家隊的梁偉鏗與王昶在男雙決賽擊敗馬來西亞組合，首次在世錦賽奪金。
+  </p>
+  <p>國家隊在體操世錦賽亦取得3金2銀2銅佳績，包括事隔二十年重奪女團冠軍。
+  </p>
+  <p>至於桌球世錦賽，中國好手吳宜澤以22歲202天之齡成為史上第二年輕的世界冠軍，僅次於亨特利；同時亦是歷來第二位在世錦賽封王的中國球手。<br />
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277514"/>
+    <published>2026-12-28T19:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277517</id>
+    <title>NBA：快艇 117-119 七十六人</title>
+    <updated>2026-12-28T19:00:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸次席。
+  </p>
+  <p>紅衫的七十六人有勒邦占士休戰，作客快艇早段較為慢熱，一度落後11分，憑著麥斯爆發，全場射入7個三分球，打出19比0攻勢扭轉局面，快艇多位主力缺陣之下，打出團隊籃球，上陣十人全部有分數進帳，六人得分上雙，新秀域格拿射入遠距離三分球，貢獻19分，半場落後58比61<br />
+麥斯手感火熱，攻入今季新高39分，七十六人陣中有五人得分達雙位數，積倫布朗急停射入，取得12分和8個籃板球，尾段兩隊皆只是個位數分差，關鍵時刻七十六人有足夠火力，助攻的恩比特和射入三分的艾治甘比，一樣有16分進帳，帶領客隊險勝119比117，取得兩連勝，繼續排在東岸次席。
+  </p>
+  <p>至於白衫的馬刺，同樣有球星雲班耶馬因傷缺陣，但主場鬥鷹隊輕鬆得多，上半場防守強硬，限制對手投射命中率不足三成，半場已經大比數，領先65比41，換邊後更一度建立38分優勢，陣中有三人得分達至“二字頭”，包括迪蘭夏巴，交出26分和8次助攻，帶領馬刺大勝132比96，豪取五連勝，位列西岸榜首。
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277517"/>
+    <published>2026-12-28T19:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277523</id>
+    <title>內地鐵路首開京滬高鐵一站直達列車</title>
+    <updated>2026-12-28T19:00:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>內地鐵路今日起實行新的列車運行圖，增加旅客及貨物列車數量及優化既有列車運行方案。其中，全國最繁忙的線路之一，京滬高鐵新增一站直達列車，車程只需大約四小時。
+  </p>
+  <p>全國鐵路2027年第一季度運行圖今日零時起正式實行，除了增加94列貨物列車，還新增固定旅客列車219列至超過12400列，同時優化既有列車運行方案。
+  </p>
+  <p>其中，內地客流量最大的高鐵線路之一，京滬高鐵全線逾620列列車，改用“G”字頭的復興號動車組，並按時速350公里運行，平均速度提升百分之三點六。同時新開設四列雙向始發於北京南站及上海虹橋站的一站直達列車，全程不設途經點，僅需四小時零八分鐘就可直達對方車站，較以往快十六分鐘，促進京津冀與長三角兩大城市群間的經濟交流與合作。列車票價為692人民幣，折合逾830澳門元。
+  </p>
+  <p>另外，廣深港高鐵香港段今日起亦新增二十一個直達內地城市站點，包括新開通往返山東省青島站至香港西九龍高鐵站的線路，串連廣東、江西等五個城市，全程需時約13小時。
+  </p>
+  <p>這次新的列車運行圖另一重大改變，是啟用新的列車車次編碼體系，包括將最高運行時速300公里、原定為G、C字頭的動車組，改為意味著特快的“T”字頭；時速200至250公里、原定為D、C字頭的動車組，就改為代表快速的“K”字頭，讓旅客直觀判斷列車的運行速度。
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277523"/>
+    <published>2026-12-28T19:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277526</id>
+    <title>杭州有汽車撞人群多人傷 男司機被捕</title>
+    <updated>2026-12-28T19:00:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>浙江杭州市中心有汽車衝向正橫過斑馬線的人群，造成多人受傷，其中兩人重傷，涉事25歲男司機被捕，事故原因調查中。
+  </p>
+  <p>事發今日下午約1時半，從網上片段可見，有幾十人在斑馬線過馬路時，突然有一輛私家車高速衝向人群，多人被撞飛和倒地，物品散落一地。
+  </p>
+  <p>警方接報後到場，將傷者送院，而涉事私家車車頭嚴重損毀。
+  </p>
+  <p>市公安交警發出公告，指已經控制25歲男司機，排除酒駕嫌疑。有報道引述男司機家人指，他患有精神疾病。
+  </p>
+  <p>消息指，發生事故的延安路是杭州繁華街道之一，人流量較高。
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277526"/>
+    <published>2026-12-28T19:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277529</id>
+    <title>路環酒店火警疑房務員留下火種引致</title>
+    <updated>2026-12-28T19:00:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>日前路環一間酒店發生火警，司警經調查拘捕任職酒店房務員的內地男外僱，懷疑他留下火種引致火警，酒店報稱損失150萬元。
+  </p>
+  <p>司警發言人張遠鴻：“本案的嫌犯在起火前曾經進入倉庫內取貨，之後離開，而倉庫入面存有大量紙箱，以及用膠帶包紮的酒店物資，當中包括一些拖鞋、梳及紙巾等，相隔約九分鐘後倉庫內的警報器響起，現場冒煙。消防接報到場將火救熄，經過調查及客觀證據，我們鎖定作案人的身份，並在今年12月25日早上將作案人即本案的嫌犯帶回本局調查，綜合調查結果，尤其是案發時段，只有嫌犯進出起火倉庫及管有鎖匙，而嫌犯為了方便曾經使用打火機燒斷紙皮箱包紮的膠帶，所以有強烈跡象顯示嫌犯留下火種而引起是次火警。”
+  </p>
+  <p>另外司法警察局周一接獲本澳個別銀行通報，偵測到黑客企圖破解個人客戶的網上銀行登入密碼，但未造成實際損失已促請本澳銀行業界加強客戶帳戶安全監察，同時強烈呼籲本澳機構及市民提高警惕。<br />
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277529"/>
+    <published>2026-12-28T19:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277535</id>
+    <title>大灣區養老服務消費需求調查報告公布</title>
+    <updated>2026-12-28T19:00:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>2026年粵港澳大灣區養老服務消費需求調查報告顯示，約三分一受訪長者在養老服務過程中曾發生消費糾紛。
+  </p>
+  <p>調查報告由粵港澳三地聯合發布，於今年7至8月期間展開，對象涵蓋大灣區內60周歲及以上的常住老年人及家屬，收回有效問卷共4,936份，澳門佔379份。報告顯示，約三分一受訪長者在服務過程中曾發生消費糾紛，其中澳門受訪者佔約4%，主要反映“貨不對辦”，包括服務質素及數量未達約定標準。受訪的澳門長者最希望使用的適老化設備，依次為緊急呼叫器、健康監測手環及跌倒監測設備。澳門經科局稱，繼續透過粵港澳消費者權益保障合作機制，加強與大灣區相關部門及消費者組織的交流協作。
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277535"/>
+    <published>2026-12-28T19:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277538</id>
+    <title>2025年人均本地居民總收入逾60萬元</title>
+    <updated>2026-12-28T19:00:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>統計暨普查局公布2025年全年人均本地居民總收入逾60萬元。
+  </p>
+  <p>統計暨普查局資料顯示2025年本地居民總收入，包括個人及機構，按年實質上升5.7%至4,134.7億元，全年人均本地居民總收入為600,618元，同年的人均本地生產總值為602,362元。
+  </p>
+  <p>隨著本地居民持續優化境外資產配置，2025年有價證券投資收益370億元，按年上升4.1%，而本地企業及投資者在境外的其他投資收益558.1億元，則隨外圍市場變化按年下跌13.2%。
+  </p>
+  <p>另一方面，非本地居民在境內賺取的收益，按年減少15.7%至995.1億元，由於總流出減幅高於總流入，對外要素收益淨流出規模顯著收窄至12億元。
+  </p>
+  <p>2025年本地居民在橫琴粵澳深度合作區就業取得的僱員報酬錄得1.3億元淨流入，受個別投資項目仍處於前期投入及業務調整影響，直接投資收益錄得5.2億元淨流出。<br />
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277538"/>
+    <published>2026-12-28T19:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277418</id>
     <title>北海道暴雪交通受阻 旅遊局:暫沒澳人求助</title>
     <updated>2026-12-28T19:00:00+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2c3f2213b519900a9db73e725325cdcf.jpg&q=55"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2c3f2213b519900a9db73e725325cdcf.jpg?w=800&ssl=1&quality=60"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdb24b34ae3d0977b7c9c787085bee3ad.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/db24b34ae3d0977b7c9c787085bee3ad.jpg?w=800&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F84cdb807d76d48c5d63a0aa69d72f51b.jpg&q=60"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/84cdb807d76d48c5d63a0aa69d72f51b.jpg?w=800&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F70abb3db97a70b407d7fcd5ee7661c17.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/70abb3db97a70b407d7fcd5ee7661c17.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 日本多地出現嚴寒及大雪天氣，陸空交通嚴重受阻，其中北海道一度有大批旅客在機場滯留。旅遊局回覆本台查詢時表示，旅遊熱線目前暫沒收到相關的澳門居民查詢或求助。
 </p>
@@ -308,13 +582,31 @@
     <published>2026-12-28T19:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277556</id>
+    <title>古巴大使和俄總統助理譴責美襲擊古巴</title>
+    <updated>2026-12-28T18:45:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a6e9d96eaa387ebdd6c10f48e391cc53.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>(澳門電台消息) 古巴駐西班牙大使梅迪納在接受採訪時，譴責美國總統特朗普宣佈對古巴發動軍事襲擊的行為，違反國際法。
+</p>
+<p>梅迪納表示，古巴奉行防禦性政策，是自由、主權和獨立的國家，有權自衛。他同時表示，尚未收到古巴國內關於襲擊的正式確認消息。古巴通訊部亦在社交媒體上發文，譴責美國發動侵略，要求尊重古巴主權，指這種侵略行徑違反國際法。
+</p>
+<p>另外，俄羅斯總統助理烏沙科夫表示，美國對古巴軍事設施的打擊是蓄意挑起的侵略，俄方強烈譴責，並將進一步瞭解情況。烏沙科夫還說，俄方尚未計劃與古巴領導層接觸。(黃彩嬋 林智文)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277556"/>
+    <published>2026-12-28T18:45:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277559</id>
     <title>特區政府感謝中央進一步支持內地人才往來澳門</title>
     <updated>2026-12-28T18:43:00+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7329d95e109f65506d5928652e21ed1d.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7329d95e109f65506d5928652e21ed1d.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 新聞局表示，為便利內地與港澳間人員往來，支持港澳經濟社會發展、更好融入和服務國家發展大局，助力港澳打造國際高端人才集聚高地，國家移民管理局（中華人民共和國出入境管理局）今（28）日發出公告，即日起將往來港澳人才簽注政策實施範圍擴大至全國。行政長官岑浩輝代表澳門特區政府，對中央進一步支持內地人才便利來澳政策致以衷心感謝。
 </p>
@@ -336,7 +628,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8a060a86280440112f6f0b4b0ed6028f.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8a060a86280440112f6f0b4b0ed6028f.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 議員李良汪提出書面質詢，促請政府盡快檢視社保調整機制，調升養老金及殘疾金，減輕居民生活負擔。
 </p>
@@ -368,17 +660,17 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F25f0131c45bd6ab047353664a40abe71.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/25f0131c45bd6ab047353664a40abe71.jpg?w=800&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feaa6446317f084fe858231b89f44f507.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/eaa6446317f084fe858231b89f44f507.jpg?w=800&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F02e4dfd2d4bab27533577ef1a8f1f47b.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/02e4dfd2d4bab27533577ef1a8f1f47b.jpg?w=800&ssl=1&quality=70"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcaf8ebabc736ef876a8a45a5482e6814.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/caf8ebabc736ef876a8a45a5482e6814.jpg?w=800&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5d04acffb3989213ece3bca830e03083.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5d04acffb3989213ece3bca830e03083.jpg?w=800&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F04d6da7bc8e68d3b37f1bb129db8a397.jpg&q=65"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/04d6da7bc8e68d3b37f1bb129db8a397.jpg?w=800&ssl=1&quality=70"/>
 </p>
 <p>(澳門電台消息) 本澳所有醫院、衛生中心及衛生站出入口，於明年元旦 (2027年 1月1日)起設為禁煙地點。衛生局稱，相關設施出入口兩側地面已劃定白色界線和禁止吸煙圖示，門外當眼處亦已張貼法定禁煙標誌，違者可被罰款 1,500元。
 </p>
@@ -394,7 +686,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F73f0c5eeee366bcbd525c73a58baccf4.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/73f0c5eeee366bcbd525c73a58baccf4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 外交部發言人毛寧在例行記者會上，就美國出口管制法案提問表示，中方已多次闡明立場，也注意到各方都對有關法案表達反對和關切。有關法案嚴重背離兩國元首達成的重要共識和中美的經貿磋商安排，嚴重損害兩國關係。法案一旦落地實施，將對國際經貿秩序、全球半導體產供鏈的穩定和國際人工智能合作帶來嚴重的衝擊和影響，損人害己、不得人心。
 </p>
@@ -410,9 +702,9 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F46b9416b309187c6ab8639c6710dd743.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/46b9416b309187c6ab8639c6710dd743.jpg?w=800&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe999872fd2a7e7293803ce71441d7e8a.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e999872fd2a7e7293803ce71441d7e8a.jpg?w=800&ssl=1&quality=70"/>
 </p>
 <p>(澳門電台消息) 除夕夜(12月31日)各區舉辦晚會及倒數活動，兩巴、輕軌公司及休企穿梭巴延長當晚的服務時間及加密班次。其中 22條日間巴士延至元旦( 1月1日)凌晨 1時至 3時開出尾班車；25B特班車(25BS)於除夕晚上 9時至 11時 30分增開特別班次。輕軌各線延至元旦凌晨 3時開尾班車。
 </p>
@@ -428,9 +720,9 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1c1548ba5a5f731f47d5c64573382700.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1c1548ba5a5f731f47d5c64573382700.jpg?w=800&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F45fc4faa488939afa23722ceef60120f.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/45fc4faa488939afa23722ceef60120f.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 衛生局接獲內地通報 1宗曾訪澳的登革熱確診病例，近日將聯同相關場所管理實體，於關閘口岸及澳門機場附近一帶風險區域採取滅蚊措施，風險區域 100米半徑範圍列為滅蚊工作區域。當局提醒居民注意有關安排和共同採取預防措施，加強防範蚊媒傳染病。 (陳嘉信　李芬艷)
 </p>]]></content>
@@ -444,7 +736,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F036fc40d1af5f602fdb3e464553d0c2e.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/036fc40d1af5f602fdb3e464553d0c2e.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 美國總統特朗普下令對古巴發動“有限打擊”，協同人員包括國務卿魯比奧、國防部長赫格塞思以及參謀長聯席會議主席凱恩。
 </p>
@@ -464,7 +756,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F51ba6e80896a2da6d47c1a45c6696884.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/51ba6e80896a2da6d47c1a45c6696884.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 伊朗外交部發言人巴加埃在新聞發布會上表示，伊朗譴責美國針對古巴的軍事侵略。
 </p>
@@ -480,7 +772,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F383d7cde6dd82588cb9782d6ed4b9ef3.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/383d7cde6dd82588cb9782d6ed4b9ef3.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 統計暨普查局公布， 2025年本地居民總收入 4,134.7億元，按年實質上升 5.7%，較同年以當年價格計算的本地生產總值少 12億元，對外要素收益淨流出較 2024年進一步收窄。全年人均本地居民總收入 600,618元，人均本地生產總值 602,362元。
 </p>
@@ -498,7 +790,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fddb245eba977e814eb59969f20489794.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ddb245eba977e814eb59969f20489794.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 司警調查路環 1間酒店的懷疑縱火案，拘捕 1名任職酒店房務員的內地男僱員，懷疑他貪圖方便，取貨時用打火機燒斷紙皮箱上的膠帶，引致火警，酒店報稱損失 150萬元。
 </p>
@@ -514,7 +806,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6805aaacc712c33bc014453362578110.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6805aaacc712c33bc014453362578110.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 警察總局金融情報辦公室協調跨部門反清洗黑錢及反恐怖融資工作小組，以“中國澳門”會員名義組團赴馬來西亞吉隆坡參與“亞太反洗錢組織”案件特徵工作坊，了解其他司法管轄區的實際執法及監管經驗，掌握打擊清洗黑錢、恐怖融資及擴散融資的國際標準與最新趨勢，完善風險評估及執法監管。
 </p>
@@ -530,7 +822,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8d350b41eebf0a32c4c96f0712bc8687.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8d350b41eebf0a32c4c96f0712bc8687.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 37歲娛樂場帳房男職員涉嫌在工作期間盜竊 1枚 10萬港元籌碼，被司警拘捕，案件移送檢察院偵辦。
 </p>
@@ -548,7 +840,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6f56f9e81dd63b30f3c76b482a00cfc0.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6f56f9e81dd63b30f3c76b482a00cfc0.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 浙江杭州延安路有私家車衝撞正橫過斑馬線的行人，造成多人受傷。
 </p>
@@ -566,7 +858,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F45a73c34ee3d0e44e1c681697651af40.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/45a73c34ee3d0e44e1c681697651af40.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 財政局表示，就廉政公署今日( 28日)公佈財政局一名負責稅務稽查的工作人員涉嫌不法查閱居民的稅務及個人聯絡資料的個案，財政局高度重視並依法嚴肅跟進，全力配合司法機關的後續工作。
 </p>
@@ -586,7 +878,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F98182944d5ec10a77c6521bcd3dc3b0c.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/98182944d5ec10a77c6521bcd3dc3b0c.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 美國總統特朗普稱對古巴無人機和導彈項目發動打擊。
 </p>
@@ -620,11 +912,11 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F546b7d8a7058824f69ec96aa1df170c7.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/546b7d8a7058824f69ec96aa1df170c7.jpg?w=800&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa9ab2c9049007b0de5d73c01aa85dc37.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a9ab2c9049007b0de5d73c01aa85dc37.jpg?w=800&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1f1138902734e943c3dea4504b92c995.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1f1138902734e943c3dea4504b92c995.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 衛生局將在“一戶通”的“我的健康”平台推出全新“就診易”功能，明日 (29日)上午 9時啟用，整合全澳主要醫療服務資訊，讓居民一站式掌握個人醫療服務預約、實時急診及門診輪候狀況，以及附近私營醫療機構資訊，合理分配及縮短候診時間。
 </p>
@@ -640,7 +932,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F799f44979b48590274b4203ee04a9f69.jpeg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/799f44979b48590274b4203ee04a9f69.jpeg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 經濟財政司司長辦公室表示，就廉政公署揭發財政局一名工作人員涉嫌利用職務權限不法查閱居民個人資料的個案，經濟財政司司長吳惠嫻高度重視並要求財政局依法嚴肅跟進，並全力配合司法機關的後續工作。
 </p>
@@ -705,325 +997,11 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7b616f3b046ea080e5003c2e71efb098.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7b616f3b046ea080e5003c2e71efb098.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 橫琴粵澳深合區執委會官網顯示，廣東省橫琴辦主任陳小鋒已任深合區執委會副主任，同時兼任深合區管委會秘書長。(譚偉浩  黃翠婷)<br/>
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277421"/>
     <published>2026-12-28T14:48:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277415</id>
-    <title>英超曼聯2球淨勝森林 暫時脫離降班區</title>
-    <updated>2026-12-28T14:27:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7ece62924d53d098e8ae8a9073d5cf0e.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3049d58be064e9f5c8364a62e7443546.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F717723837acd83839a6a5647bf2bcb57.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1f7887f5b586336228d3876334433eb6.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcb569fdf060cd6ac00f2d4c69398461e.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 英格蘭超級足球聯賽，曼聯主場 2:0擊敗諾定咸森林，拿到今季第 3場勝利後，暫時脫離降班區。榜首阿仙奴作客水晶宮遭逼和 1:1。車路士作客 3:1撃敗高雲地利，祖基拉上演帽子戲法。
-</p>
-<p>NBA常規賽，聖安東尼奧馬刺在主將雲班亞馬缺陣下，主場 132:96大勝阿特蘭大鷹隊，取得 5連勝。克里夫蘭騎士亦在主場 123:104大勝華盛頓巫師，當路雲米曹和夏登聯手交出 63分。(鄭家賜  鄭婉英)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277415"/>
-    <published>2026-12-28T14:27:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277364</id>
-    <title>陳子勁：以高水平安全護航高質量發展</title>
-    <updated>2026-12-28T13:45:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>保安司司長陳子勁在《新安全》澳門專刊發表署名文章，指保安範疇始終把維護國家主權、安全、發展利益置於首位，堅決擁護行政主導，把維護行政主導的政治責任轉化為具體行動，落實“中央主導、特區主責”的憲制要求，堅定履行維護“一國兩制”的憲制責任。
-  </p>
-  <p>保安司司長陳子勁在文章表示，保安範疇作為踐行總體國家安全觀法治實踐的最前線，始終積極完善執法體系，透過組建專責調查部門、強化刑事偵查手段、落實預防性措施等多維度支撐國安法的實施和法治防線。今年11月，特區依法完成首宗涉及違反《維護國家安全法》案件的審理與宣判，彰顯了特區捍衛國家安全的堅定決心與法治權威。面對錯綜複雜的國際形勢，保安範疇高度警惕並堅決防範外部勢力以任何藉口干涉特區事務，切實防範和懲治危害國家安全和特區穩定的活動。
-  </p>
-  <p>在深植國安意識方面，已將國家安全教育發展為內涵豐富、覆蓋廣泛的全民國家安全教育系列活動，未來持續推陳出新，使愛國愛澳的核心價值在薪火相傳中不斷昇華。
-  </p>
-  <p>陳子勁又稱，保安範疇通過不斷完善風險分析及防控體系，逐漸建立起前瞻研判、精準打擊與動態防控相結合的治安治理體系，亦持續深化科技賦能，不斷升級“全澳城市電子監察系統”、“海域智慧監控系統”等，並強化刑事技術研發，持續提升執法能力。
-  </p>
-  <p>隨著極端天氣事件日益頻發，保安範疇已編制涵蓋颱風、風暴潮、重大火警等方面的專項應急預案，通過優化更新“應急指揮應用平台”，推動民防智能化和現代化，大幅提升對極端天氣及重大災害的風險監測與早期預警能力。同時，深化粵港澳大灣區應急管理對接，構建反應迅速的跨區域應急處置體系。
-  </p>
-  <p>而在護航綜合旅遊休閒業及會展商貿方面，自《打擊不法賭博犯罪法》生效後，通過抓捕行為人及扣押涉案資金，維護博彩業依法健康營運；同時，把大型活動安保中形成的風險評估、動態警力調度機制延伸至會展商貿領域，保障各類大型活動及藝文盛事安全有序。
-  </p>
-  <p>另外，保安範疇通過內外監管機制，以及貫穿於入職和在職培訓的廉潔和法律制度教育，加強人員紀律規範，樹牢“持廉守正”意識，亦正致力推動轄下各部門內部管理標準的統一性。
-  </p>
-  <p>面向未來，保安範疇以“護國守澳，忠廉實幹”的責任感，全力實現堅決維護國家安全與建設高水平安全城市的雙重目標，為推進具有澳門特色“一國兩制”成功實踐行穩致遠，貢獻堅不可摧的安全力量。
-  </p>
-  <p>【此稿於13:20新增內容】
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277364"/>
-    <published>2026-12-28T13:45:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277409</id>
-    <title>往來港澳人才簽注政策即日起擴大至全國</title>
-    <updated>2026-12-28T13:43:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>國家出入境管理局發公告，即日起往來港澳人才簽注政策實施範圍擴大至全國。
-  </p>
-  <p>國家出入境管理局發公告指，為便利內地與港澳間人員往來，支持港澳經濟社會發展、更好融入和服務國家發展大局，助力港澳打造國際高端人才集聚高地，自十二月二十八日起，在前期試點基礎上，將往來港澳人才簽注政策實施範圍擴大至全國，即不再局限於粵港澳大灣區、京津冀、長三角等試點地區。
-  </p>
-  <p>根據公告，政策原有的適用人才類別、簽注有效期與次數，及每次停留期限均維持不變。
-  </p>
-  <p>內地居民中的傑出、科研、文教、衛健、法律和其他六類人才，如要往來港澳開展交流活動，可憑有關部門認定材料或符合要求的證明材料，向工作地縣級以上公安機關出入境管理機構，申請有效期為五年、三年或一年的多次往來港澳人才簽注。
-  </p>
-  <p>簽注有效期內不限往來次數，每次在港澳停留不超過三十天。申請人亦可按實際需要，單獨或同時申辦香港及澳門的人才簽注。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277409"/>
-    <published>2026-12-28T13:43:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277310</id>
-    <title>電力系統故障 輕軌部分列車服務一度暫停</title>
-    <updated>2026-12-28T13:38:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>輕軌氹仔線媽閣往來蓮花站的列車，早上一度因電力系統故障暫停服務，直至早上近11時逐步恢復正常。
-  </p>
-  <p>輕軌氹仔線受影響的站點服務暫停期間，在出入口放有暫停服務的通知，工作人員向前來的市民提供其他的出行建議。
-  </p>
-  <p>市民：“應該要提前通知，因為不是來到才（知道），我們差不多要上班的時間。（有甚麼打算？）坐的士。”
-  </p>
-  <p>市民：“停運了就感覺每個人都有一點（影響），因為我打算坐輕軌，坐輕軌去口岸方便。”
-  </p>
-  <p>市民：“不怕，下面有車坐，下面有車坐到路環那邊，沒有問題，這個坐不了，就坐下面的車。”
-  </p>
-  <p>氹仔線來往媽閣站至蓮花站的列車服務暫停期間，蓮花站至氹仔碼頭站的列車服務維持，約15分鐘一班，石排灣線及橫琴線列車服務維持正常。
-  </p>
-  <p>【此稿於13:25新增內容】
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277310"/>
-    <published>2026-12-28T13:38:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277259</id>
-    <title>烏總統稱首用國產導彈擊中俄境內目標/普京冀烏克蘭盡快實現和平</title>
-    <updated>2026-12-28T13:31:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>烏克蘭多地繼續受俄軍空襲，據報造成至少七死、逾三十人受傷。烏克蘭總統澤連斯基表示，首次使用國產導彈成功打擊俄方境內軍工目標。俄羅斯總統普京則表示，希望烏克蘭盡快實現和平。
-  </p>
-  <p>俄軍持續襲擊烏克蘭，在首都基輔一棟五層高的住宅當地周日被空襲後受損，警方到場移走無人機殘骸，這次空襲釀成數名平民死傷。同日南部尼古拉耶夫市也有民居遭無人機襲擊，有公寓內發現無人機殘骸。
-  </p>
-  <p>俄羅斯國防部表示，過去一晚打擊烏克蘭多個州內的軍工、能源設施及烏軍船隻，又指在包括俄羅斯西部緊鄰烏克蘭的別爾哥羅德州及布良斯克州等地攔截並摧毀一百多架烏克蘭無人機。
-  </p>
-  <p>烏克蘭總統澤連斯基則稱，當地周日首次使用烏方自主研發的FP-5“火烈鳥”遠程巡航導彈等導彈，成功打擊俄羅斯境內目標，包括布良斯克州一間為俄方生產涵蓋短程及中程打擊能力的“伊斯坎德爾”導彈及“匕首”高超音速導彈關鍵部件的工廠。公開資訊顯示，FP-5“火烈鳥”導彈可携帶逾一千公斤彈頭，最大射程約三千公里，據報打擊範圍涵蓋莫斯科及俄羅斯約九成重要軍事設施。
-  </p>
-  <p>布良斯克州州長證實州內有城鎮遭到導彈襲擊，房屋及學校等建築受損，多人受傷，但未提及是否有軍工廠遇襲。
-  </p>
-  <p>俄羅斯傳媒周日引述俄羅斯總統普京受訪時提到，希望烏克蘭實現和平，越快越好，同時指俄方願恢復與歐洲的全面關係，恢復程度和時機取決於歐方意願；對於與參與斡旋俄烏局勢的美國關係方面，普京認為與美國總統特朗普之間有默契，他信任對方，希望對方亦信任自己，俄方將繼續與特朗普合作，並準備好與美國政府各部門合作。
-  </p>
-  <p>【此稿於14:00更新】
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277259"/>
-    <published>2026-12-28T13:31:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277388</id>
-    <title>年假新規定元旦起生效</title>
-    <updated>2026-12-28T13:07:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F909fde92fcb9c7443b0242935b7f9e0e.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0ca9f280fb579d959bdd2418cd2ff5c1.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F58a13cb36b0a132b760a00907e4a7c66.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe4a1283069786791e4c9b86e4ea34f31.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 新修改的《勞動關係法》明年元旦 (2027年1月1日)起生效，僱員的年假日數將按年資遞增，在工作滿 1年後，年假日數由固定每年 6個工作日，改為每滿 2年年資增加 1個工作日，最多可增至 12個工作日，即年資達12年以上。
-</p>
-<p>勞工事務局表示，有關規定適用於本地及外地僱員，均以入職日起連續計算。外僱若獲續期聘用且前後合同中斷不超過 3 個月，年資可自首份合同生效日起計算，但合同中斷期間不計入年資。僱員工作滿 1年後可享有相應日數的年假，經雙方協議後，最多可累積 2年年假。首年入職滿 3個月的僱員，經協議可提前享受年假，每滿 1個月可享半日年假。
-</p>
-<p>勞工局強調，法律僅屬基本保障標準，原協議更優厚者不受影響，僱主若擬變更原有工作條件必須獲僱員同意。(陳依琳  李芬艷)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277388"/>
-    <published>2026-12-28T13:07:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277280</id>
-    <title>塞爾維亞總統選舉 薩伊契奇勝出</title>
-    <updated>2026-12-28T13:06:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>塞爾維亞總統選舉投票結束，點票工作大致完成。初步結果顯示，早前贏得國會選舉的公民團體“學生名單”推舉的候選人、65歲大學教授薩伊契奇取得逾八成選票勝出。
-  </p>
-  <p>塞爾維亞執政公民團體“學生名單”當地周日晚宣布，其推舉的候選人薩伊契奇在總統選舉中，以遠超過半數選票勝出。薩伊契奇與支持者一同慶祝。
-  </p>
-  <p>他發表講話時指，塞爾維亞準備好與鄰國討論棘手問題，並願意與世界主要國家開展坦誠對話與合作，強調會根據本國民眾利益獨立自主作出決定，期待各方遵守達成的協議。
-  </p>
-  <p>塞爾維亞選舉委員會指，在已點算的超過九成選票中，薩伊契奇的得票率逾八成，大幅領先其餘兩名對手。其中，排第二、得票率百分之八的社會黨主席達契奇已承認落敗。根據當地法律，獲過半票數的候選人直接當選總統，而選舉委員會須在收到各地的點票匯總報告後四天內公布最終結果。
-  </p>
-  <p>現年六十五歲的薩伊契奇是塞爾維亞著名有機化學家，現任貝爾格萊德大學教授，2026年之前從未擔任過公職。今年11月，他獲“學生名單”推舉參選總統。此次選舉因應前總統武契奇今年九月辭職提前舉行，而武契奇所屬的前進黨早前宣布杯葛今次選舉。另因塞爾維亞首都本月中發生炸藥工廠爆炸事故，令選情低迷，今次選舉投票率僅約三成，創新低。
-  </p>
-  <p>【此稿於14:00更新】
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277280"/>
-    <published>2026-12-28T13:06:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277382</id>
-    <title>政府引導基金訂定重大投資標準</title>
-    <updated>2026-12-28T13:00:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>特區公報刊登經濟財政司司長批示，訂定政府引導基金的重大投資項目標準。
-  </p>
-  <p>政府引導基金的重大投資項目標準，分別是對單一企業或項目累計投資逾1億元，以及對單一基金累計投資逾3億元。政府引導基金管理制度規定，涉及重大投資項目的基金管理實體，須完成盡職調查，以及經投資委員會評審通過後，將投資決議呈交經濟財政司司長核准，並附載包括具體投資方案、綜合分析及風險評估的投資報告書。批示自公佈翌日起生效。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277382"/>
-    <published>2026-12-28T13:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277376</id>
-    <title>大灣區養老服務消費需求調查報告公布</title>
-    <updated>2026-12-28T12:48:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5b300a8ce6c9b56278e92b8a0abc4f1c.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7d6b2a91ac97c68e3fb7868bf377ffa2.png&q=75"/>
-</p>
-<p>(澳門電台消息) 粵港澳三地消費者委員會聯合發布“2026年粵港澳大灣區養老服務消費需求調查報告”。<br/>
- <br/>
-調查於今年 (2026年) 7至 8月期間展開，對象涵蓋大灣區內 60周歲及以上的常住老年人及家屬，收回有效問卷共 4,936份，澳門佔 379份。報告顯示，約 3分 1受訪長者在服務過程中曾發生消費糾紛，其中澳門受訪者佔約 4%，反映的主要問題為“貨不對辦”，包括服務質素及數量未達約定標準；受訪長者對適老化改造與智慧養老均有一定興趣，澳門長者最希望使用的適老化設備依次為緊急呼叫器、健康監測手環及跌倒監測設備。
-</p>
-<p>澳門經濟及科技發展局稱，特區政府將繼續透過粵港澳消費者權益保障合作機制，加強與大灣區相關部門及消費者組織的交流協作，共同推動養老服務消費環境持續優化。(譚偉浩  李芬艷)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277376"/>
-    <published>2026-12-28T12:48:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277379</id>
-    <title>意見認同經屋置換修法方向</title>
-    <updated>2026-12-28T12:41:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F45e3ac6c17db0f5df5c9bae29b6bafeb.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 政府舉行修改《經濟房屋法》引入經屋置換制度公開諮詢介紹會，逾 100人出席，包括立法議員、政府部門代表以及公屋事務委員會委員。
-</p>
-<p>與會的議員呂綺穎認同修法方向，有助切實解決居民居住空間不足的問題。她稱，部分家庭購置經屋單位後，可能經歷結婚、生育等，家庭成員隨之增加；亦有 2人或以上申請家團只能購買 1房單位，置換制度能為有關家庭改善居住空間。呂綺穎認為，制度能否落實，關鍵在於是否有足夠的 T2、T3 單位供應，政府應廣泛聽取意見，掌握申請人對 T2、T3 單位的實際需求，並根據充分數據作出規劃。
-</p>
-<p>公屋事務委員會委員徐幸潔認為，修法是以居民的實際居住需要為出發點，預料對私人樓宇市場的影響不大。她稱，目前諮詢方案暫時只容許置換 1次，或可鼓勵市民按實際需要審慎考慮，而非抱着“有得換就先換＂的心態。她又稱，不少市民關注經屋置換價格，諮詢文本較清晰地說明舊經屋法與新經屋法的置換價格，並提供例子，讓市民了解置換計算方式。(黃偉昌  黃翠婷)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277379"/>
-    <published>2026-12-28T12:41:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277373</id>
-    <title>高級組籃球：昊駿大勝黑熊鎖定前二晉四強</title>
-    <updated>2026-12-28T12:36:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>全澳籃球聯賽高級組，昊駿118比58大勝黑熊，八戰全勝並鎖定初賽前兩名，直接晉身四強的資格。
-  </p>
-  <p>藍衫的昊駿與主要爭標對手澳彩一樣，今季未嘗一敗，初賽倒數第二輪對黑熊，首節已火力全開，單是沙高福特一位球員，單節獨取12分，比黑熊全隊多。昊駿周二有東亞超級聯賽賽事，主場迎戰韓國的釜山宙斯盾，球隊在本地聯賽依然以強陣出擊，派出全部四位外援，其中沙高福特有19分進帳，崇貴這次急停起手射三分球，貢獻15分。昊駿有六人得分上雙，未完半場差距越拉越大，區尚然外線起手命中，攻入全場最高24分，協助球隊兩節過後大幅領先64比26。
-  </p>
-  <p>黑熊今季以本地球員為班底，要為護級努力，今場只得六位球員應戰，巢醒釗攻入17分，是全隊最多。比賽大局已定，昊駿下半場陸續進行輪換，最終大勝118比58，取得八連勝，比澳彩多打一場暫時排榜首，兩隊會在最後一輪交鋒。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277373"/>
-    <published>2026-12-28T12:36:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277370</id>
-    <title>亞冠精英：艾納斯 1-2 艾華斯爾</title>
-    <updated>2026-12-28T12:35:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>亞洲冠軍精英聯賽，沙特阿拉伯的艾納斯尾段踢少一人，主場1比2不敵阿聯酋的艾華斯爾，跌至西區第五。
-  </p>
-  <p>艾納斯最近在沙特超級盃封王，來到亞冠主場對黑衫的艾華斯爾，多位球星不在比賽名單當中，包括隊長C朗拿度、祖奧菲歷斯及文尼。正選陣容只有京士利高文一位外援，艾納斯前線威脅大減，更在開賽18分鐘先失守，沙真奴禁區外起腳，角度不算刁鑽，門將艾拿治送大禮，讓皮球從胯下漏入網，艾華斯爾領先1比0。艾納斯稍後再受打擊，近期才傷癒復出的京士利高文疑似觸發舊患，半場未夠要退下火線。
-  </p>
-  <p>從數據上看，兩隊同樣錄得11次攻門，不過賽場上，艾華斯爾更具威脅，射手泰利美兩次機會只是被門框壞了好事，這位伊朗國腳換邊後21分鐘終於找到入球方式，把握角球頂入，艾華斯爾擴大到2比0。艾納斯臨近完場前有艾拿積蓄意推跌對手，取第二面黃牌被逐出場。踢少一人下，補時階段靠後備入替的馬蘭頭鎚追回一球，艾納斯仍然輸1比2，被對手取代，下跌一位排第五，艾華斯爾則升上第四位。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277370"/>
-    <published>2026-12-28T12:35:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277361</id>
-    <title>經屋申請倡引鼓勵生育評分 提高育兒家庭置業機會</title>
-    <updated>2026-12-28T12:20:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0eff06c3ea92037327f52c062eefcced.jpg&q=55"/>
-</p>
-<p>(澳門電台消息) 修改《經屋法》諮詢文本提出，在經屋申請得分表引入鼓勵生育評分因素，對育有新生嬰兒或有懷孕成員的家團額外加分，以提高育兒家庭的置業機會，減輕育兒負擔。
-</p>
-<p>文本提出 2個建議方案，方案一是對在申請截止日家團內每名 6歲或以下嬰幼兒給予額外加分；方案二是在方案一的基礎上，參考鄰近地區鼓勵生育政策，考慮加入對在申請截止日家團內成員懷孕滿 16週的情況給予額外加分。政府期望藉此配合特區政府完善支持生育政策，積極應對少子化問題的施政方針，發揮房屋政策對鼓勵生育的支援作用。
-</p>
-<p>至於經屋置換後的出售限制，諮詢文本初步建議，經屋置換申請人只可置換 1次，置換後若有意出售置換單位，須按《經屋法》規定，由單位簽訂買賣公證書日起計未滿 6年，有合理理由且經行政長官批准才可出售；若已滿 6年，可直接將單位售予房屋局。售價為購入置換單位時支付的價金，但須扣減恢復單位居住條件的工程費用，以及尚未繳交的管理費和水電費等。(譚偉浩  黃翠婷)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277361"/>
-    <published>2026-12-28T12:20:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277337</id>
-    <title>廣告物安裝指引發布  一站式平台元旦啟用</title>
-    <updated>2026-12-28T12:01:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F27f164d828b84fed87ef751ac77c20a3.jpg&q=60"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa83135048b97155cfd031f93390502ca.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbedd3277b033203943aa9a925723d15a.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3e80bc2ec1a2156a6ac2d48f022bdd5e.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fab20cd7cd9dc48e3fd4fb7cc05c765f2.jpg&q=70"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F51fe82a739ac68640aec95495a167efc.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F54ee74703a624a310426843ba0c4d063.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2d888e87632f4c9ec8da3b8ccfb44f45.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 修改《廣告法》及《廣告法施行細則》將於元旦 (2027年1月1日)正式生效，廣告物安裝准照制度將改為許可及登記制度，由經濟及科技發展局負責處理安裝許可申請及登記。當局已發布《廣告物安裝指引》，訂定具體規範，包括廣告物安裝須訂定安裝規則，並要求特定情況的廣告物安裝，實體須定期提交安全檢查報告及民事責任保險購買記錄。
-</p>
-<p>廣告物安裝及廣告活動一站式申請平台亦同步於元旦上線，由逾 14個公共部門及 13間公司參與提供服務，公眾可透過商社通申請廣告物安裝的許可、登記、工程准照、工程預先通知、文遺意見；以及提交藥品、醫療器械、保健產品、奶粉、武器等廣告的許可申請或報備。當局稱，透過跨部門協作提供廣告申請單一窗口服務，實現“數據多走路，民眾少跑腿”目標，進一步簡化行政程序，提升服務效率。 (梁舒婷  李芬艷)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277337"/>
-    <published>2026-12-28T12:01:00+00:00</published>
   </entry>
 </feed>

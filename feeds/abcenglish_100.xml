@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-28T08:15:03+00:00</updated>
+  <updated>2026-12-28T12:03:56+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/us-launches-precision-strikes-on-cuba-in-32-bomb-operation/107541536</id>
+    <title>US launches 'precision strikes' on Cuba in 32-bomb operation</title>
+    <updated>2026-12-28T12:03:56+00:00</updated>
+    <author>
+      <name>Luke Cooper</name>
+    </author>
+    <content type="html"><![CDATA[<p>Under the cover of night, US military jets launch "precision strikes" on a Havana shipyard Donald Trump says had housed the island's "offensive drone and missile program".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/us-launches-precision-strikes-on-cuba-in-32-bomb-operation/107541536"/>
+    <summary>Under the cover of night, US military jets launch "precision strikes" on a Havana shipyard Donald Trump says had housed the island's "offensive drone and missile program".</summary>
+    <category term="Unrest, Conflict and War"/>
+    <published>2026-12-28T12:03:56+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/two-people-dead-after-jetski-incident-altona-beach-melbourne/107541472</id>
     <title>Two dead, two injured after jet ski hits swimmers at Melbourne beach</title>
@@ -117,7 +131,7 @@
     <title>Ousted Bangladesh PM says she was turned back from border crossing</title>
     <updated>2026-12-28T06:32:59+00:00</updated>
     <author>
-      <name>Libby Hogan</name>
+      <name>Libby Hogan and Marian Faa</name>
     </author>
     <content type="html"><![CDATA[<p>Ousted former prime minister Sheikh Hasina says she has been turned back while attempting to enter Bangladesh from India, where she has been living in exile for more than two years.
 </p>]]></content>
@@ -364,17 +378,5 @@
     <summary>If you are desperate for fridge space, have leftovers to finish before travelling or looking for a meal you can scrape together without shopping, these options will help.</summary>
     <category term="Recipes"/>
     <published>2026-12-28T02:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/not-the-bee-s-knees-diamonds-embrace-underdogs-tag/107540222</id>
-    <title>'Not the bee's knees': Diamonds embrace underdogs tag</title>
-    <updated>2026-12-28T01:49:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Kiera Austin says disappointment from failing to make the final at the Commonwealth Games has turned into determination as the Diamonds chase another World Cup.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/not-the-bee-s-knees-diamonds-embrace-underdogs-tag/107540222"/>
-    <summary>Kiera Austin says disappointment from failing to make the final at the Commonwealth Games has turned into determination as the Diamonds chase another World Cup.</summary>
-    <category term="Netball"/>
-    <category term="Sport"/>
-    <published>2026-12-28T01:49:23+00:00</published>
   </entry>
 </feed>

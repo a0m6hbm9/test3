@@ -50,6 +50,14 @@
 
 
 ---
+### 塔什干—毛里求斯直航开通
+
+*2026-12-28 16:35｜Sherzod Isayev*
+
+自今年12月26日起，塔什干与毛里求斯之间首次开通直航。航班由“Uzbekistan Airways”航空公司现代波音787梦想客机执飞。
+
+
+---
 ### 国际象棋：战胜哈萨克斯坦队的我国青年将在半决赛与白俄罗斯同龄人较量
 
 *2026-12-28 16:15｜Sherzod Isayev*
@@ -182,16 +190,6 @@
 
 
 ---
-### 在韩国250名同胞聚集在节日餐桌旁
-
-*2026-12-25 17:05｜Sherzod Isayev*
-
-移民局驻大韩民国代表处为在大韩民国天安市临时从事劳动活动的250名同胞组织了新年节日活动和流动接待。
-
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/13/09/04/EwKeIbn7smZthgWQXL3nj1jVoqXb2fy9_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>我国元首与在韩国的同胞会见了</em></p>
-
-
----
 ### G20峰会上的倡议是迈向经济发展的又一重要步骤
 
 *2026-12-17 09:48｜Sherzod Isayev*
@@ -286,31 +284,29 @@
 
 
 ---
+### 直播：国家元首向最高会议和乌兹别克斯坦人民发表咨文
+
+*2026-12-25 11:42｜Sherzod Isayev*
+
+我国总统沙夫卡特·米尔济约耶夫正在向最高会议和乌兹别克斯坦人民发表咨文。可通过本链接观看国家元首讲话的直播。
+
+
+---
 ### 克里斯蒂亚诺·罗纳尔多又向历史里程碑迈进一步
 
 *2026-12-24 10:01｜Sherzod Isayev*
 
 沙特阿拉伯超级杯决赛中，“利雅得胜利”队以3:1战胜“吉达国民”队，成为赛事冠军。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/12/28/17/42/MqpbRxxkOqLFC4htJltOi7lVpYWISJ4c_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>克里斯蒂亚诺·罗纳尔多又创下一项纪录</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F12%2F28%2F17%2F42%2FMqpbRxxkOqLFC4htJltOi7lVpYWISJ4c_low.jpg&q=75"></div><p align="center"><em>克里斯蒂亚诺·罗纳尔多又创下一项纪录</em></p>
 
 
 ---
-### 俄罗斯空军基地遭到大规模袭击
+### 安卡拉峰会：突厥国家合作的新方向与乌兹别克斯坦的倡议
 
-*2025-06-02 08:30｜Sherzod Isayev*
+*2026-11-02 20:45｜Sherzod Isayev*
 
-6月1日夜间，俄罗斯战略航空兵的“奥列尼亚”（摩尔曼斯克州）、“别拉亚”（伊尔库茨克州）、“伊万诺沃”和“佳吉列沃”（梁赞）机场遭到大规模无人机袭击。据英国广播公司（BBC）乌克兰新闻社消息人士称，这是乌克兰安全部队（SFU）代号“Pautina”的特别行动，据初步统计，此次行动给俄罗斯造成了约20亿美元的损失。
-
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/21/12/36/U1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
-
-
----
-### 直播：国家元首向最高会议和乌兹别克斯坦人民发表咨文
-
-*2026-12-25 11:42｜Sherzod Isayev*
-
-我国总统沙夫卡特·米尔济约耶夫正在向最高会议和乌兹别克斯坦人民发表咨文。可通过本链接观看国家元首讲话的直播。
+乌兹别克斯坦在国际舞台上的倡议、区域合作前景与地缘经济利益分析。
 
 
 ---

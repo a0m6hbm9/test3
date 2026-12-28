@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-28T11:09:35+00:00</updated>
+  <updated>2026-12-28T12:28:29+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,32 +13,32 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo</id>
     <title>Why has the US struck Cuba and what do we know so far?</title>
-    <updated>2026-12-28T10:28:26+00:00</updated>
+    <updated>2026-12-28T12:28:29+00:00</updated>
     <content type="html"><![CDATA[<p>Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"/>
     <summary>Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.</summary>
-    <published>2026-12-28T10:28:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo</id>
-    <title>Frank Gardner: Cuba strike 'hasn't come out of nowhere'</title>
-    <updated>2026-12-28T09:35:35+00:00</updated>
-    <content type="html"><![CDATA[<p>In the hours before the attack, Cuba had accused the US of "dangerously" presenting the country as a security threat.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo"/>
-    <summary>In the hours before the attack, Cuba had accused the US of "dangerously" presenting the country as a security threat.</summary>
-    <published>2026-12-28T09:35:35+00:00</published>
+    <published>2026-12-28T12:28:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1wweylqrpvo</id>
     <title>UK should condemn US strike on Cuba as illegal, says senior Labour MP</title>
-    <updated>2026-12-28T11:09:35+00:00</updated>
-    <content type="html"><![CDATA[<p>Trump said on Monday that the US carried out a "precision strike" on Cuba.
+    <updated>2026-12-28T11:43:47+00:00</updated>
+    <content type="html"><![CDATA[<p>US President Donald Trump says Monday's strike on Havana was to destroy Cuba's "offensive drone and missile program".
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm1wweylqrpvo"/>
-    <summary>Trump said on Monday that the US carried out a "precision strike" on Cuba.</summary>
-    <published>2026-12-28T11:09:35+00:00</published>
+    <summary>US President Donald Trump says Monday's strike on Havana was to destroy Cuba's "offensive drone and missile program".</summary>
+    <published>2026-12-28T11:43:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm755z9y31plo</id>
+    <title>Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh</title>
+    <updated>2026-12-28T10:58:53+00:00</updated>
+    <content type="html"><![CDATA[<p>Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm755z9y31plo"/>
+    <summary>Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.</summary>
+    <published>2026-12-28T10:58:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o</id>
@@ -71,16 +71,6 @@
     <published>2026-12-28T04:29:56+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo</id>
-    <title>Trump says he will not sign bill that puts tight limits on AI chip exports</title>
-    <updated>2026-12-28T08:29:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"/>
-    <summary>Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.</summary>
-    <published>2026-12-28T08:29:23+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6wyy9080x2mo</id>
     <title>Singapore becomes first country to charge Megaspeed in Nvidia chip scandal</title>
     <updated>2026-12-28T03:37:58+00:00</updated>
@@ -89,46 +79,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6wyy9080x2mo"/>
     <summary>The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.</summary>
     <published>2026-12-28T03:37:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo</id>
-    <title>Beau Greaves makes history as first woman to reach last 16 of World Darts Championship</title>
-    <updated>2026-12-27T23:45:03+00:00</updated>
-    <content type="html"><![CDATA[<p>Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo"/>
-    <summary>Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.</summary>
-    <published>2026-12-27T23:45:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cx2447z85m8do</id>
-    <title>Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles</title>
-    <updated>2026-12-27T23:05:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cx2447z85m8do"/>
-    <summary>Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.</summary>
-    <published>2026-12-27T23:05:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/cm700qxlwqylo</id>
-    <title>Astronauts complete six-hour spacewalk to fix faulty pump on ISS</title>
-    <updated>2026-12-27T19:07:14+00:00</updated>
-    <content type="html"><![CDATA[<p>Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cm700qxlwqylo"/>
-    <summary>Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.</summary>
-    <published>2026-12-27T19:07:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw2447qzr0vro</id>
-    <title>Serbia's student-led movement declares victory in presidential election</title>
-    <updated>2026-12-28T03:10:33+00:00</updated>
-    <content type="html"><![CDATA[<p>Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw2447qzr0vro"/>
-    <summary>Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.</summary>
-    <published>2026-12-28T03:10:33+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cm788w68y0vdo</id>
@@ -142,12 +92,12 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo</id>
-    <title>Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary?</title>
+    <title>Quiz of the Year 2026, Part 4: How much did Diana's revenge dress sell for?</title>
     <updated>2026-12-28T01:01:56+00:00</updated>
-    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world over the last three months of 2026.
+    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world over the last three months of 2026?
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo"/>
-    <summary>How much attention did you pay to what happened in the world over the last three months of 2026.</summary>
+    <summary>How much attention did you pay to what happened in the world over the last three months of 2026?</summary>
     <published>2026-12-28T01:01:56+00:00</published>
   </entry>
   <entry>
@@ -201,6 +151,46 @@
     <published>2026-12-28T06:18:58+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo</id>
+    <title>Trump says he will not sign bill that puts tight limits on AI chip exports</title>
+    <updated>2026-12-28T08:29:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"/>
+    <summary>Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.</summary>
+    <published>2026-12-28T08:29:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c94gg365ge5eo</id>
+    <title>Man accused of teen's murder appears in court</title>
+    <updated>2026-12-28T12:02:11+00:00</updated>
+    <content type="html"><![CDATA[<p>Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c94gg365ge5eo"/>
+    <summary>Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.</summary>
+    <published>2026-12-28T12:02:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqrmm2492pgeo</id>
+    <title>Parents urged to swap screens for balls and bats or risk skills crisis</title>
+    <updated>2026-12-28T07:33:01+00:00</updated>
+    <content type="html"><![CDATA[<p>Children are missing out on movement skills that could affect their long-term health, experts say.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqrmm2492pgeo"/>
+    <summary>Children are missing out on movement skills that could affect their long-term health, experts say.</summary>
+    <published>2026-12-28T07:33:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cx2447z85m8do</id>
+    <title>Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles</title>
+    <updated>2026-12-27T23:05:52+00:00</updated>
+    <content type="html"><![CDATA[<p>Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cx2447z85m8do"/>
+    <summary>Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.</summary>
+    <published>2026-12-27T23:05:52+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/videos/cqj9914kk88ko</id>
     <title>Indian-administered Kashmir sees heaviest snowfall in a decade</title>
     <updated>2026-12-28T10:32:44+00:00</updated>
@@ -211,34 +201,24 @@
     <published>2026-12-28T10:32:44+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw5yy4l24873o</id>
-    <title>Funeral held for Hezbollah commander killed in Israeli strike</title>
-    <updated>2026-12-27T17:51:10+00:00</updated>
-    <content type="html"><![CDATA[<p>It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
+    <id>https://www.bbc.co.uk/news/articles/cw2447qzr0vro</id>
+    <title>Serbia's student-led movement declares victory in presidential election</title>
+    <updated>2026-12-28T03:10:33+00:00</updated>
+    <content type="html"><![CDATA[<p>Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o"/>
-    <summary>It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.</summary>
-    <published>2026-12-27T17:51:10+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cw2447qzr0vro"/>
+    <summary>Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.</summary>
+    <published>2026-12-28T03:10:33+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o</id>
-    <title>'No basis' for border poll, reiterate UK officials, as Irish plans continue</title>
-    <updated>2026-12-27T18:22:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Simon Harris says the Irish government will step up its planning for unification in the new year.
+    <id>https://www.bbc.co.uk/news/articles/cv5yyewknr3go</id>
+    <title>Japan executes man who stabbed 19 people in a care home</title>
+    <updated>2026-12-28T07:15:27+00:00</updated>
+    <content type="html"><![CDATA[<p>Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o"/>
-    <summary>Simon Harris says the Irish government will step up its planning for unification in the new year.</summary>
-    <published>2026-12-27T18:22:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3n0019vj08do</id>
-    <title>Organisers detained after 21 die at Tiakola concert crush in Cameroon</title>
-    <updated>2026-12-28T01:13:42+00:00</updated>
-    <content type="html"><![CDATA[<p>Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3n0019vj08do"/>
-    <summary>Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.</summary>
-    <published>2026-12-28T01:13:42+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cv5yyewknr3go"/>
+    <summary>Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.</summary>
+    <published>2026-12-28T07:15:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmd773pyq2pyo</id>
@@ -281,14 +261,14 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/scorecard/e-237191</id>
-    <title>Blundell hits century as New Zealand punish Australia - third Test scorecard</title>
-    <updated>2026-12-25T00:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.
+    <id>https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo</id>
+    <title>McNulty's Premier League half-term report: How have teams fared so far?</title>
+    <updated>2026-12-28T12:02:20+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/scorecard/e-237191"/>
-    <summary>Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.</summary>
-    <published>2026-12-25T00:00:00+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo"/>
+    <summary>BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.</summary>
+    <published>2026-12-28T12:02:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o</id>
@@ -301,6 +281,16 @@
     <published>2026-12-28T09:00:58+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o</id>
+    <title>The athlete who made history 11 seconds too late</title>
+    <updated>2026-12-28T11:14:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o"/>
+    <summary>Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.</summary>
+    <published>2026-12-28T11:14:28+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo</id>
     <title>Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16</title>
     <updated>2026-12-28T07:15:18+00:00</updated>
@@ -309,16 +299,6 @@
     <link href="https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo"/>
     <summary>The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.</summary>
     <published>2026-12-28T07:15:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo</id>
-    <title>'Player farming' and loyalty bonuses - inside football's loan market</title>
-    <updated>2026-12-28T08:46:22+00:00</updated>
-    <content type="html"><![CDATA[<p>Loans have become big business for clubs in the Premier League.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo"/>
-    <summary>Loans have become big business for clubs in the Premier League.</summary>
-    <published>2026-12-28T08:46:22+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo</id>

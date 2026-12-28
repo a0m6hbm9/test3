@@ -1,3 +1,209 @@
+### 古巴总统驳斥美国动武理由 称军队已进入战备状态
+
+*2026-12-28 20:26｜8world*
+
+摘要：古巴总统迪亚斯-卡内尔驳斥美国军事打击理由，强调古巴没有攻击美国领土的进攻性武器。
+
+他说古巴将避免军事冲突升级，但保留自卫权；古巴武装部队已全面进入战备状态。
+
+迪亚斯-卡内尔称美方打击规模有限、造成1人受伤，并呼吁联合国和国际社会捍卫古巴。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F2812cubapresident.jpg%3Fitok%3DXGevkZCU&q=75"></div><p align="center"><em>迪亚斯·卡内尔。（图：路透社）</em></p>
+
+古巴总统迪亚斯·卡内尔（Miguel Diaz-Canel）驳斥美国对古巴发动军事打击的理由，强调古巴并未拥有任何旨在攻击美国领土的进攻性武器。 迪亚斯-卡内尔在社交平台X发文说，古巴将尽一切努力避免军事冲突升级，但保留自卫的权利。 他表示，古巴武装部队已全面进入战备状态，随时准备击退任何侵略行动。他也说，美方这次军事打击的规模有限，造成一人受伤。
+
+迪亚斯-卡内尔也呼吁联合国履行维护国际和平与安全的职责，并促请国际社会捍卫古巴。他指责美国以诽谤及虚假指控作为发动军事打击的借口，并强调古巴从未取得或研发任何旨在攻击美国领土的进攻性武器，未来也不会这么做。他也谴责美国的军事打击、燃料封锁及集体惩罚措施，指这些行动给古巴家庭带来巨大痛苦，造成人员死亡及物资匮乏。
+
+標籤：美国对古巴动武、US Strikes On Cuba、迪亚斯·卡内尔、古巴总统
+
+
+---
+### 老火汤创办人与义女夫妇闹翻 父女胜诉讨回10万元
+
+*2026-12-28 18:57｜8world*
+
+摘要：老火汤创办人沈希与女儿将八家补汤档口以64万元转让给义女夫妇，双方后来因经营理念不同而闹翻。
+
+沈希父女俩追讨10万元转让协议欠款胜诉，但女儿追讨4万元个人贷款的诉求被驳回。
+
+义女夫妇提出两项总额约68万元的反索偿，均被法庭驳回。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_185625.png%3Fitok%3DqqC0GY0s&q=75"></div>
+
+资料画面：品牌位于某食阁的摊位。（图：谷歌地图/ 補 (沈希）Bu by Shen Xi）
+
+本地连锁餐饮品牌“老火汤”的创办人沈希与女儿，将另一个药膳补汤品牌的八家档口转让给义女夫妇后，最终对簿公堂。创办人父女俩胜诉，法庭裁定义女夫妇须偿还10万元的欠款。 新传媒亚洲新闻台CNA报道，根据今天（28日）公布的高庭判决书，老火汤创办人沈希（Sham Hong Hei）早前将老火汤出售给一组投资者，并修读中医，之后创立药膳补汤品牌“补沈希”（Bu by Shen Xi）。 随着年事已高，沈希与女儿Sham Hiu Ting提议，将新品牌的八家档口转让给相识多年的义女Li Wangyu及丈夫Tan Kim Huat经营。 这对夫妇拥有多个餐饮品牌，包括Cafe Lodge、Tang Wang、品汤居和小蛮牛麻辣香锅。 双方于2023年1月签订价值64万元的转让协议。
+
+不过，双方后来因药膳补汤生意的发展方向，以及是否要开设中央厨房而产生分歧，关系逐渐恶化。 沈希认为，补汤生意之所以成功，在于汤品都是现煮现卖，因此强烈反对设立中央厨房。 沈希供称，当他发现义女夫妇开始经营一家生煎肉包工厂，并在未经他同意的情况下增设补汤档口时，深感遭到背叛，之后拒绝继续合作。 夫妇俩则声称，双方早已同意共同设立、出资和经营中央厨房。 经营补汤品牌档口的公司后来陷入财务困境，于2024年8月被法庭下令清盘。
+
+沈希与女儿随后起诉夫妇俩，追讨转让协议中尚未支付的10万元款项。沈希的女儿也向义女索偿一笔声称借给对方的4万元个人贷款。 夫妇则提出反索偿，指沈希父女违反共同出资和经营中央厨房的协议，导致他们蒙受约39万7800元的损失。 他们也指父女俩作出失实陈述，诱使他们接手生意，导致他们蒙受约28万4000元的损失。 夫妇俩声称，父女俩原本打算以80万元将补汤档口出售给另一家公司，之后才以较低的64万元转让给他们。 法官指出，夫妇俩呈堂的一张沈希亲笔写下的纸条内容含糊，不足以证明父女俩曾承诺为中央厨房出资。 此外，80万元的拟议交易最终没有达成，并不意味着有关报价从未存在，夫妇俩也未能证明当时没有其他潜在买家。 法官裁定父女俩追讨10万元欠款的诉求成立，但驳回沈希女儿追讨4万元个人贷款的诉求，以及夫妇俩提出的两项反索偿。 法官指出，双方对补汤生意有着截然不同的发展理念。他也对双方因意见分歧而关系恶化感到惋惜，毕竟义女曾视沈希为师父和义父。
+
+標籤：老火汤、沈希、lao huo tang、Sham Hong Hei、民事诉讼、中央厨房
+
+
+---
+### 新传媒跨年特备节目加紧彩排 七台人形机器人将登台献艺
+
+*2026-12-28 20:01｜吕思娴*
+
+摘要：新传媒跨年特备节目连续第二年在圣淘沙举行。
+
+今年除了有多名海内外艺人登台演出，也将融入机器人表演元素，七台人形机器人将同本地舞者和无伴奏人声乐团同台演出。
+
+距离跨年夜只剩三天，演出人员正加紧彩排，为当晚的演出做准备。
+
+新传媒跨年特备节目将在跨年夜晚上10点通过mewatch、新传媒的YouTube和TikTok平台直播。观众也可从当晚11点起通过5频道收看。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fwhatsapp_image_2026-12-28_at_8.01.30_pm_4.jpeg%3Fitok%3DuOVvJdRt&q=75"></div>
+
+新传媒跨年特备节目今年融入机器人表演元素。（图：吕思娴）
+
+新传媒跨年特备节目连续第二年在圣淘沙举行。今年除了有多名海内外艺人登台演出，也将融入机器人表演元素，七台人形机器人将同本地舞者和无伴奏人声乐团同台演出。
+
+歌手黄宏溢受访时透露，自己几天前刚抵达新加坡，就着手准备五首歌曲的重新编曲，时间紧迫是他面对的最大挑战。
+
+尽管感到焦虑，但他希望通过自己所热爱的音乐，为观众留下难忘的回忆。
+
+歌手詹玠適则透露，他将在跨年节目中演唱两首从未公开过的新歌，并计划在明年正式推出。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fwhatsapp_image_2026-12-28_at_8.05.25_pm.jpeg%3Fitok%3D4ncDkzJF&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fwhatsapp_image_2026-12-28_at_8.09.09_pm.jpeg%3Fitok%3DlXQ2E69t&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fwhatsapp_image_2026-12-28_at_8.01.30_pm_1.jpeg%3Fitok%3D3id4k9MQ&q=75"></div><p align="center"><em>（图：吕思娴）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fwhatsapp_image_2026-12-28_at_8.01.30_pm.jpeg%3Fitok%3D92P8kHcY&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fwhatsapp_image_2026-12-28_at_8.01.30_pm_2.jpeg%3Fitok%3D7Rp7Sy_C&q=75"></div>
+
+曾登上《美国达人秀》和中国央视春晚的人形机器人，今年也将亮相新传媒跨年舞台。
+
+七台机器人将同本地舞者和无伴奏人声乐团MICappella同台演出，为当晚的重头节目揭开序幕。
+
+中国机器人科技公司宇树科技海外市场经理夏耕受访时说，希望通过机器人表演，让跨年活动的氛围更轻松，也更具未来感。
+
+不过，要让机器人的舞蹈动作像真人一样流畅并不容易，对机器人的硬件和软件都是一大考验。
+
+標籤：跨年倒数活动、countdown、Sentosa
+
+
+---
+### 开巴士连撞多车 男司机遗体预计明早运抵印度家乡
+
+*2026-12-28 19:16｜8world*
+
+摘要：巴士司机纳兰基利的遗体将空运至印度蒂鲁吉拉帕利机场，预计明天当地时间清晨6点左右运抵家乡。
+
+殡葬业者表示，遗体运返手续已全部办妥，预计在接下来的12到14个小时内将遗体送回家属身边。
+
+死者亲属昨天认领遗体，亲友也到殡仪馆作最后道别。遗体将按家属意愿运回家乡火化。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fb84d7c3a-e426-4601-bef5-89eb5ccb9507.jpg%3Fitok%3DY2IXjS6_&q=75"></div>
+
+在中央快速公路驾驶巴士连撞多辆车的40岁印度籍司机纳兰基利（Nalangilli Nagarajan），遗体预计明天（29日）早上运抵印度南部的家乡，并按照家属的意愿在当地火化。
+
+据了解，纳兰基利的遗体将空运至印度泰米尔纳德邦的蒂鲁吉拉帕利（Tiruchirappalli）机场，随后运往纳兰基利的家乡东蓬纳普尔村（Ponnapur East），预计当地时间清晨6点左右抵达。
+
+一名负责处理死者身后事的殡葬公司员工今天（28日）受访时说，正以最快、最有效率的方式处理遗体运返事宜。
+
+“所有手续都已办妥，他即将被送返。目前一切都已安排妥当，他正被送往机场，准备启程回国。”
+
+《8视界新闻网》 早前报道 ，纳兰基利的一名亲属昨天（27日）到卫生科学局停尸间认领遗体。死者的亲友当天下午也陆续到芽笼峇鲁的殡仪馆，向他作最后道别。
+
+纳兰基利上星期三（23日）晚上驾驶私人巴士 在中央快速公路连撞多辆车 ，随后被警方开枪击中，送院后不治。根据警方初步调查，事件造成45辆车受损、21人受伤送院
+
+標籤：CTE巴士撞多车、中央快速公路、巴士司机、遗体
+
+
+---
+### 称男子两次假转账还戴假发掩饰身份 后港西餐摊主报警抓怪客
+
+*2026-12-28 19:05｜8world*
+
+摘要：后港一名西餐摊主称，一名男子两度下单后出示虚假转账截图，又未取走食物。
+
+男子第二次在圣诞节晚上光顾时还戴假发掩饰身份。
+
+摊主称两次损失共近60元，六份食物被丢弃；警方证实已接获报案。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Funtitled_design_15.png%3Fitok%3DFXaMPzpF&q=75"></div>
+
+摊主在社媒上揭露怪客行径。（图：受访者提供）
+
+后港一名西餐摊主声称，一名男子之前两度光顾摊位，并在下单后出示虚假的转账截图，又没有领走食物。摊主说，对方第二次“光顾”时，还戴假发掩饰身份。摊主透露，两次共蒙受近60元的损失，在识破恶作剧后决定报警。
+
+在后港8道第684座组屋楼下咖啡店经营 “兴兴西餐”的郭爱英女士接受《8视界新闻网》采访时表示，一名年龄约40到50岁的中年男子是在上个月9日傍晚约7点来到摊位，打包两份火腿起司煎蛋及一份炸鱼薯条。
+
+“正当我的员工要结账时，他又提出了一些要求，像是要加鸡蛋等，导致员工需要重新结算账单。随后他就在混乱当中展示了转账截图。不过，摊位收款的提示音却迟迟没有响起。”
+
+男子在下单后还玩“失踪”，迟迟不回来取餐。郭女士表示，她起初以为男子只是忘记，没想到圣诞节当天晚上8时，男子竟再次光顾。
+
+“这一次，他戴上了假发，员工一时也没认出来。他点了两份火腿起司煎蛋和一份鸡排，还要求加蛋和香肠。随后他故技重施，再次出示虚假的转账截图。”
+
+由于男子的发型夸张，再加上又再次没领取食物，郭女士因此决定查看电眼，结果发现是同一人。
+
+电眼画面显示，男子第一次来到摊位时，身穿灰色上衣，戴着褐色帽子和口罩，他神态自若地用手机扫描贴在摊位外的QR码，随后向员工展示转账截图便离开。
+
+第二次是圣诞节晚上，男子戴着假发，身穿黑衣、戴上口罩，同样作势用手机转账，再将截图给员工看。
+
+郭女士表示，男子第一次的订单是27.9元，第二次则是31.5元。
+
+“我们西餐的成本比较高，六份食物最后只能全部扔掉，非常浪费。我已经接连两次报警了，希望他不要再这么做。”
+
+標籤：恶作剧、后港、假发、假转账
+
+
+---
+### 警方和网络安全局派员到马来亚银行 展开数码取证
+
+*2026-12-28 19:11｜8world*
+
+摘要：针对马来亚银行新加坡发生的网络安全事故，警方和网络安全局今天（28日）联合答复《8视界新闻网》询问时表示，警方仍在调查这起事件。
+
+警方和和网络安全局已派员前往银行，联手处理这起事故，并展开数码取证工作。
+
+马来亚银行新加坡昨天（27日）发声明说，这起网络安全事故导致约1160名客户受影响，其中138名客户的账户出现未经授权的转账，涉及的总金额达22万7000元。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fmar_6498.jpg%3Fitok%3D90s7oaYA&q=75"></div>
+
+马来亚银行新加坡。（图：CNA/Marcus Mark Ramos）
+
+针对马来亚银行新加坡发生的网络安全事故，新加坡警察部队和网络安全局已派员前往银行，联手处理这起事故，并展开数码取证工作。
+
+警方和网络安全局今天（28日）联合答复《8视界新闻网》询问时表示，警方仍在调查这起事件。
+
+银行是在星期四（24日）发现部分个人客户的账户出现异常活动和交易，随后采取预防措施，暂时停止Maybank2u SG网上银行服务。
+
+《8视界新闻网》记者今天、金文泰和实龙岗的马来亚银行分行，大部分受访存户表示没有受到影响。不过记者观察到还是有不少人特地到银行确认户头里的钱没问题，求个安心。
+
+標籤：网络安全局、CSA、马来亚银行、马来亚银行新加坡、Maybank、cybersecurity
+
+
+---
 ### 马银行网安事故引关注 有存户上门查账 专家建议分开存放资金
 
 *2026-12-28 19:02｜谢伟健*
@@ -208,10 +414,6 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fdenise_phua_ymca_cscdc_youth_partnership.jpeg%3Fitok%3Dvd9aH4z5&q=75"></div>
-
-中区社区发展理事会和新加坡基督教青年会合作，为本地青年提供全额资助的海外学习机会。
-
 中区社区发展理事会（CDC）携手新加坡基督教青年会（YMCA），为本地青年提供全额资助的海外学习机会。
 
 青年可以到东南亚各地展开学习之旅，为当地社区服务，亲身体验不同文化。
@@ -228,44 +430,6 @@
 
 
 ---
-### 富士山逾300年未喷发 火山“医生” 全天候密切监测
-
-*2026-12-28 17:59｜8world*
-
-摘要：富士山已319年未喷发，日本专家和气象厅全天候监测火山活动，以便及早发现喷发迹象。
-
-监测涵盖火山地震、地面震动、地表倾斜和隆起；一旦异常，当局可通过政府部门和媒体发布警报。
-
-专家提醒，休眠越久再喷发规模可能越大；富士山邻近东京、横滨，居民和游客须提高防灾意识。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Ftou7xatcyjmytmepkfzhidzrva.jpg%3Fitok%3DkFHfbtty&q=75"></div><p align="center"><em>富士山。（图：路透社）</em></p>
-
-日本富士山已超过300年未喷发。为了及时掌握火山活动的细微变化，一群被称为火山“医生”的专家全天候为富士山“把脉”，密切监测它的“生命体征”，以便及早发现喷发迹象。
-
-据路透社报道，富士山研究所研究主任吉本充宏（Mitsuhiro Yoshimoto）形容，监测富士山就像照顾一名“随时可能生病的病人”，一旦错过预警信号，后果可能十分严重。
-
-目前，日本气象厅利用摄像头、卫星和传感器，全天候监测富士山的活动情况。
-
-监测范围包括火山地震、地面震动，以及地表倾斜和隆起等变化。一旦发现异常情况，当局就能迅速通过政府部门和媒体发布警报。
-
-日本共有111座活火山，约占全球活火山总数的7%，其中包括富士山在内的51座火山受到全天候监测。自日本2007年引入五级火山警戒制度以来，富士山的警戒级别一直维持在最低的一级。
-
-不过，专家提醒，火山沉寂的时间越长，一旦再度喷发，规模可能越大。
-
-根据日本国土交通省的资料，富士山上一次喷发是在1707年，距今已有319年，是有记录以来第二长的休眠期。
-
-此外，日本政府指出，位于富士山以南的南海海槽未来30年内发生大地震的可能性较高。鉴于历史上大型地震与富士山喷发曾存在关联，富士山的潜在喷发风险也备受关注。
-
-由于富士山邻近东京和横滨等人口稠密地区，一旦喷发，影响范围可能相当广泛。当地居民和到访游客都有必要提高防灾意识，留意当局发布的火山活动信息。
-
-標籤：日本、富士山、火山、Japan、volcano、Mount Fuji
-
-
----
 ### 不到三成受访者愿意加入建筑业 建设局盼借科技吸引年轻人才
 
 *2026-12-26 02:05｜涂健强*
@@ -279,10 +443,6 @@
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fbca_young_talent_pic.jpeg%3Fitok%3DHffelUZz&q=75"></div>
-
-结构工程师刘丛智（右）与同事探讨公司负责的项目。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F414196db-6740-46ee-a681-b52c00ecf8cf%2Fimage.jpg%3Ft%3D1798295104%26size%3DMedium&q=75"></div>
 
@@ -313,40 +473,6 @@
 他说：“科技也为建筑业创造了许多新的就业机会，懂电脑、懂数据分析、懂人工智能的人才，都可以在建筑业找到发展的空间。”
 
 標籤：建设局 BCA、建设局局长陈凯锐、新科技、年轻人
-
-
----
-### 美国多名国会议员谴责美军对古巴发动空袭
-
-*2026-12-28 17:49｜8world*
-
-美国多名国会议员谴责美军对古巴发动空袭。美国有线电视新闻网CNN报道，犹他州共和党籍参议员迈克·李（Mike Lee）在社交媒体平台X发表声明说，期待尽快听取简报，了解这些空袭为何有必要、可能持续多久，以及为何没有寻求国会授权采取军事行动或正式宣战。民主党众议员德克斯特（Maxine Dexter）也在X平台发文指出，这次袭击毫无缘由，完全违反宪法，但并不令人意外。她呼吁国会重新召开会议，采取行动，并强调美国不应同古巴开战。一向公开反对美国对古巴采取军事行动的亚利桑那州民主党籍参议员加列戈（Ruben Gallego）也发文，批评总统特朗普和其家人无需亲赴战场，为战争卖命的却是来自工薪阶层贫困家庭的年轻人，就如伊拉克战争和对伊朗的战争一样。他强调，美国人民已经明确表态，不愿再卷入海外战争。另一方面，美国航空公司在网站宣布，已经取消今天（28日）所有六趟往返迈阿密和古巴首都哈瓦那的直飞航班。
-
-摘要：美国多名国会议员谴责美军对古巴发动空袭，质疑行动合法性和必要性。
-
-共和党参议员迈克·李要求说明空袭理由、持续时间，以及为何未寻求国会授权或正式宣战。
-
-民主党议员呼吁国会采取行动，强调美国不应同古巴开战；美国航空28日取消迈阿密往返哈瓦那6趟直飞航班。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2FW%2520%282%29.jpg%3Fitok%3DKzLg0O8e&q=75"></div>
-
-犹他州共和党籍参议员迈克·李（左）；亚利桑那州民主党籍参议员加列戈（右）。（图：美联社、路透社）
-
-美国多名国会议员谴责美军对古巴发动空袭。
-
-美国有线电视新闻网CNN报道，犹他州共和党籍参议员迈克·李（Mike Lee）在社交媒体平台X发表声明说，期待尽快听取简报，了解这些空袭为何有必要、可能持续多久，以及为何没有寻求国会授权采取军事行动或正式宣战。
-
-民主党众议员德克斯特（Maxine Dexter）也在X平台发文指出，这次袭击毫无缘由，完全违反宪法，但并不令人意外。她呼吁国会重新召开会议，采取行动，并强调美国不应同古巴开战。
-
-一向公开反对美国对古巴采取军事行动的亚利桑那州民主党籍参议员加列戈（Ruben Gallego）也发文，批评总统特朗普和其家人无需亲赴战场，为战争卖命的却是来自工薪阶层贫困家庭的年轻人，就如伊拉克战争和对伊朗的战争一样。他强调，美国人民已经明确表态，不愿再卷入海外战争。
-
-另一方面，美国航空公司在网站宣布，已经取消今天（28日）所有六趟往返迈阿密和古巴首都哈瓦那的直飞航班。
-
-標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、古巴、Cuba
 
 
 ---
@@ -417,198 +543,6 @@ SMRT巴士副董事经理倪政权答复《8视界新闻网》询问时证实，
 《8视界新闻网》 早前报道 ，新加坡渣打银行的网上和手机银行服务也曾在这个月5日中断，6日起陆续恢复，直到7日才全面恢复。银行当时表示，为实施额外的安全措施，暂时中止部分市场的数码银行服务。
 
 標籤：渣打银行、Standard Chartered bank、网上银行、手机银行、服务中断、service disruption
-
-
----
-### 特朗普称预计不会立即对古巴发动进一步打击
-
-*2026-12-28 17:29｜8world*
-
-摘要：特朗普表示，美国预计不会立即对古巴发动进一步打击。
-
-他称，美国在袭击前曾同古巴当局沟通，告知将摧毁其囤积武器。
-
-特朗普指古巴囤积大量武器，并称美方击中了所有锁定目标建筑物。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_172905.png%3Fitok%3DsDB2qHAS&q=75"></div>
-
-美国总统特朗普表示，美国预计不会立即对古巴发动进一步打击。（图：法新社）
-
-美国对古巴发动攻击行动后，总统特朗普表示，美国预计不会立即对古巴发动进一步打击。
-
-特朗普星期一接受《华尔街日报》的电话访问时，被问及是否即将发动新一轮打击，他表示，没有这个打算。
-
-他也透露，美国政府在发动袭击前曾同古巴当局沟通。
-
-特朗普说，美方告诉古巴，美国将摧毁他们囤积的所有武器。他指古巴囤积了大量武器，并称美方击中了所有锁定为打击目标的建筑物。
-
-標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、古巴、Cuba、特朗普
-
-
----
-### 余澎杉面对七控状 料明年3月认罪
-
-*2026-12-28 16:40｜8world*
-
-摘要：本地博客、前童星余澎杉（Amos Yee Pang Sang）案件再次展延，预计明年3月18日认罪。
-
-现年28岁的余澎杉早前因逃避国民服役义务、发表可能损害种族和宗教和谐以及涉及儿童性行为的不当言论，一共被控七项罪状。
-
-余澎杉原定今年9月认罪，但在8月再被加控四项罪名。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fayt_8008.jpg%3Fitok%3DdpRKPwrC&q=75"></div>
-
-余澎杉今年8月26日出庭面对新增的四项控状。（图：亚洲新闻台CNA/陈彦彤）
-
-本地博客、前童星余澎杉的案件再次展延，预计将在明年3月18日认罪。 现年28岁的余澎杉（Amos Yee Pang Sang）共面对七项控状，涉及逃避国民服役义务、鼓吹种族及宗教群体之间的不和，以及发表涉及儿童的不雅言论。 新传媒亚洲新闻台CNA报道，被告原定在本月18日出席审前会议，后来展延至明年1月8日。有关展延申请随后获批，案件改在明年3月18日进行认罪聆讯。 根据法庭公开聆讯名单，代表律师仍是Divanan Narkunan。
-
-余澎杉2016年在本地两度坐牢之后前往美国，2020年因持有猥亵儿童的色情内容及性诱拐（grooming）一名14岁少女，在芝加哥被捕。他于2021年12月认罪，被判坐牢六年，并于今年3月被遣返回新加坡。 《8视界新闻网》早前报道 ，余澎杉回国后因涉嫌违反《国民服役征召法令》而面对三项控状，包括没有按规定报到接受入伍前体检，以及在未持有效出境准证的情况下逗留海外。 法庭今年7月底原定安排他在9月认罪，但他在8月再被加控四项罪名，涉及： 1. 今年4月发布两篇部落格文章，蓄意企图挑起我国种族及宗教群体之间的不和； 2. 今年5月上传一段影片，蓄意企图挑起我国种族及宗教群体之间的不和； 3. 今年6月发表一篇涉及儿童性行为，可能引起他人惊恐的不雅文章，涉嫌违反《防止骚扰法令》（POHA）； 4. 2021年在新加坡境外制作三段涉及恋童癖及儿童色情的影片，内容可能引起他人惊恐，涉嫌违反《防止骚扰法令》。 根据《国民服役征召法令》，没有履行国民服役义务者，每项罪名一旦罪成，可被判坐牢最长三年、罚款最高1万元，或两者兼施。 挑起种族不和者一旦罪成，可被判坐牢最长三年、罚款，或两者兼施。 根据《防止骚扰法令》，发表可能引起他人惊恐的不雅言论，一旦罪成，可被判罚款最高5000元。
-
-標籤：余澎杉、逃兵役、性犯罪者、猥亵女童、amos yee、恋童癖、防止骚扰法令、POHA
-
-
----
-### 明年首季六轮拥车证投标延后 为拥车证制度调整做准备
-
-*2026-12-28 16:36｜8world*
-
-摘要：为配合明年上半年的拥车证制度调整，陆交局将明年首季的六轮拥车证投标活动推迟至少一个星期。
-
-明年首轮拥车证投标改在1月11日至13日举行，也就是新加坡车展结束后。
-
-受公共假期影响，2月和3月的首轮投标都将改在星期四截止。明年4月至12月的投标安排维持不变。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F03%2Fwhatsapp_image_2025-06-03_at_4.04.14_pm.jpeg%3Fitok%3DKalCFfgG&q=25"></div>
-
-明年首季的六轮拥车证公开投标活动都将推迟至少一个星期。（图：任佳星）
-
-明年第一季的六轮 拥车证 公开投标活动都将推迟至少一个星期。首轮投标原定1月4日至6日举行，现改在1月11日至13日举行。
-
-陆路交通管理局发布通告表示，当局须更新相关系统，为明年上半年调整拥车证制度做准备，因此更改投标日期。有关制度调整的详情将在日后公布。
-
-新加坡车展将于明年1月7日至10日在新达城会展中心举行。明年首轮拥车证投标原本在车展开幕前一天截止，如今改在车展结束隔天展开。
-
-1月份的第二轮拥车证投标将改在25日至27日举行。
-
-由于2月8日是农历新年补假，2月份首轮投标将推迟八天，改在9日至11日举行，第二轮投标则改在22日至24日举行。
-
-3月份首轮投标将改在8日展开，由于10日是开斋节公共假期，投标将在11日截止。第二轮投标则改在22日至24日举行。
-
-各轮投标均在首日中午12点开始，最后一天下午4点截止。明年4月至12月的投标安排维持不变。
-
-陆路交通管理局也曾在2013年和2017年调整拥车证投标日期，以配合车辆税制变动。
-
-標籤：拥车证、拥车证投标、陆交局、COE、Land Transport Authority (LTA)
-
-
----
-### 里维拉地铁站工地隔音屏障增高 缓解施工噪音扰民问题
-
-*2026-12-28 14:51｜8world*
-
-摘要：为缓解施工噪音对榜鹅居民造成的困扰，未来的里维拉地铁站工地周围的隔音屏障已增高至12米。
-
-陆交局指出，由于施工初期空间不足，加上地下公用设施管线的限制，当时无法安装更高的隔音屏障。
-
-随着地下连续墙工程完工，施工团队如今能在周围建造12米高隔音屏障的地基。这也是承包商在我国建造过的最高隔音屏障之一。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_145953.png%3Fitok%3Djd_OB7nu&q=75"></div>
-
-榜鹅集选区议员杨涴淩发视频向居民介绍当局为减轻地铁站施工噪音所采取的改善措施。（图：Facebook/杨涴淩）
-
-为缓解施工噪音对榜鹅居民造成的困扰，未来的里维拉地铁站（Riviera MRT Station）工地周围的隔音屏障已增高至12米。
-
-榜鹅集选区议员杨涴淩昨天（27日）在Facebook发布视频说，随着地铁站工程持续进行，当局接获的施工噪音投诉有所增加。
-
-杨涴淩日前同陆路交通管理局和承包商代表走访相关工地，介绍了当局采取的降噪措施。
-
-陆交局代表指出，由于施工初期空间不足，加上原定安装隔音屏障的位置下方有地下公用设施管线，因此当时无法安装12米高的隔音屏障。
-
-不过据承包商代表解释，随着地下连续墙工程完工，施工团队如今能在地下连续墙周围建造隔音屏障的地基，将屏障增高至12米，为附近住户提供更好的隔音效果。
-
-12米高的屏障相当于三到四层楼高。据承包商介绍，这也是他们在新加坡建造过的最高隔音屏障之一。
-
-杨涴淩也在视频中提到，施工团队结合了我国、日本和中国在降噪及施工安全方面的良好作业方式。
-
-她说，将通过三部曲系列视频，带领居民了解当局为减轻地铁站施工噪音所采取的改善措施。
-
-这支视频是系列的第一集，主要介绍当局为何直至现在才将隔音屏障增高至12米。接下来的第二集将进一步介绍隔音屏障如何减低施工噪音。
-
-標籤：榜鹅、地铁站、工地、噪音、隔音屏障
-
-
----
-### 樟宜机场T3部分新航登机柜台 下月13日起迁至第二排
-
-*2026-12-28 15:48｜8world*
-
-摘要：为配合樟宜机场第三搭客大厦的提升工程，新航部分登机柜台将从明年1月13日凌晨4点起，从第七排迁至第二排。
-
-优选经济舱乘客、KrisFlyer精英金卡和银卡会员，以及星空联盟金卡会员，须到第二排柜台办理登机手续。
-
-头等舱、商务舱和经济舱乘客，以及优待乘客服务（PPS）俱乐部会员的登机柜台位置维持不变。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fchangi_airport_t3_check_in_area_26jul221.jpeg%3Fitok%3D1ExIaYqe&q=75"></div>
-
-为配合樟宜机场第三搭客大厦的提升工程，新加坡航空公司将从明年1月13日凌晨4点起，把部分登机柜台从第七排（Row 7）迁至第二排（Row 2）。
-
-新航今天（28日）在Facebook发文说，届时，乘搭新航班机从第三搭客大厦出发的优选经济舱乘客、KrisFlyer精英金卡和银卡会员，以及星空联盟金卡会员，须到第二排柜台办理登机手续。
-
-头等舱、商务舱和经济舱乘客，以及优待乘客服务（PPS）俱乐部会员的登机柜台位置则维持不变。
-
-新航也就造成的不便，向受影响的乘客致歉。
-
-標籤：新加坡航空公司、新航、樟宜机场、值机柜台、Singapore Airlines、Changi Airport、krisflyer
-
-
----
-### 前庭疾病患者可在综合诊疗所接受物理治疗 等候时间减半 开销最多省八成
-
-*2026-12-28 15:55｜曾琬瑜*
-
-摘要：符合条件的前庭疾病患者可直接在综合诊疗所接受物理治疗，无需先到医院看专科医生。
-
-平均等候时间从37天缩短至19天，治疗和交通开销最多可减少八成。
-
-目前新保集团旗下七家综合诊疗所提供这项服务，未来将逐步扩大至全部十家。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fimage_-_2026-12-28t155321.338.jpeg%3Fitok%3DpBI5d8s9&q=75"></div>
-
-前庭疾病患者如今可更快在住家附近接受物理治疗。（图：曾琬瑜）
-
-出现眩晕或平衡障碍等症状的前庭疾病患者，如今可更快在住家附近接受物理治疗，治疗和交通开销最多可减少八成。 新加坡中央医院和新保集团综合诊疗所合作，让病情较简单、符合条件的患者直接在综合诊疗所接受物理治疗，平均等候时间缩短近一半。 这项合作计划从去年年中开始推行。过去，前庭疾病患者一般须先转介到医院看耳鼻喉专科医生，再接受物理治疗。如今，综合诊疗所医生可直接将符合条件的患者转介给诊所的物理治疗师。 今年8月至10月，共有189名患者在新保集团综合诊疗所接受前庭物理治疗，平均等候时间为19天，比中央医院的37天短近一半。大部分患者接受一次治疗后，症状就完全消失，只有少数患者需要进一步接受专科评估。
-
-新保集团综合诊疗所物理治疗部主任吴锦熊受访时表示，目前每名物理治疗师每天平均接诊15名患者，现有人力足以应付合作计划带来的额外需求。 他说：“计划开始之后，我们平均每个月看80到90个前庭病患者。这意味着我们每个物理治疗师每个月只需要多看一到两个病患。” 集团没有为这项计划额外增聘人手，但会定期检讨人力配置和接诊量，并在有需要时增聘物理治疗师。 吴锦熊也分享了一名年长患者的案例。这名患者每次躺下时都感到天旋地转，以致连续四天无法入睡。患者接受第一次物理治疗后，当晚就能安然入睡，两次治疗后完全康复。
-
-综合诊疗所的物理治疗师在大学时期已学习如何治疗前庭疾病，但由于诊所过去没有提供这项服务，因此较少有机会累积相关临床经验。 为了让他们能够独立为这类病患提供安全有效的治疗，院方安排他们到中央医院接受了为期两个星期的培训。 中央医院高级物理治疗师周宜静受访时表示，医院每年都会举办相关培训课程，综合诊疗所的物理治疗师也能参与，并到医院观摩实际治疗过程。 双方每个月也会举行跨专业团队会议，让物理治疗师与听力师、耳鼻喉及神经内科医生讨论较复杂的病例，确保患者获得适当的治疗。 如果耳石症患者在综合诊疗所接受两到三次治疗后，症状仍未完全缓解，也可转介到医院接受进一步评估。
-
-合作计划也惠及无需动手术的肌肉骨骼疾病患者，符合条件的患者经医生转介后，可到综合诊疗所接受物理治疗，一般比在医院接受治疗早一到两个星期。 中央医院骨科门诊每月转介到综合诊疗所的相关病例，从去年的约80到90起增至目前的约200起，占新保集团综合诊疗所物理治疗患者总数的约一成。 中央医院物理治疗部门主任吴峻毅指出，随着我国人口老龄化，前庭疾病和肌肉骨骼疾病的病例预计将增加，进一步推高物理治疗服务的需求。 将病情较简单的患者分流到综合诊疗所，不仅能让他们更早就近接受治疗，也能让医院的专科医生和物理治疗师腾出更多时间和资源，照顾病情较复杂的患者。 目前，新保集团旗下七家综合诊疗所提供前庭物理治疗服务，分别位于红山、勿洛、友诺士、巴西立、榜鹅、淡滨尼和淡滨尼北。随着其余三家诊疗所重建，这项服务将逐步扩大至旗下全部十家综合诊疗所。
-
-標籤：物理治疗、Physiotherapy、新加坡中央医院、新保集团综合诊疗所
 
 
 ---
@@ -1056,6 +990,108 @@ SMRT巴士副董事经理倪政权答复《8视界新闻网》询问时证实，
 
 
 ---
+### 富士山逾300年未喷发 火山“医生” 全天候密切监测
+
+*2026-12-28 17:59｜8world*
+
+摘要：富士山已319年未喷发，日本专家和气象厅全天候监测火山活动，以便及早发现喷发迹象。
+
+监测涵盖火山地震、地面震动、地表倾斜和隆起；一旦异常，当局可通过政府部门和媒体发布警报。
+
+专家提醒，休眠越久再喷发规模可能越大；富士山邻近东京、横滨，居民和游客须提高防灾意识。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Ftou7xatcyjmytmepkfzhidzrva.jpg%3Fitok%3DkFHfbtty&q=75"></div><p align="center"><em>富士山。（图：路透社）</em></p>
+
+日本富士山已超过300年未喷发。为了及时掌握火山活动的细微变化，一群被称为火山“医生”的专家全天候为富士山“把脉”，密切监测它的“生命体征”，以便及早发现喷发迹象。
+
+据路透社报道，富士山研究所研究主任吉本充宏（Mitsuhiro Yoshimoto）形容，监测富士山就像照顾一名“随时可能生病的病人”，一旦错过预警信号，后果可能十分严重。
+
+目前，日本气象厅利用摄像头、卫星和传感器，全天候监测富士山的活动情况。
+
+监测范围包括火山地震、地面震动，以及地表倾斜和隆起等变化。一旦发现异常情况，当局就能迅速通过政府部门和媒体发布警报。
+
+日本共有111座活火山，约占全球活火山总数的7%，其中包括富士山在内的51座火山受到全天候监测。自日本2007年引入五级火山警戒制度以来，富士山的警戒级别一直维持在最低的一级。
+
+不过，专家提醒，火山沉寂的时间越长，一旦再度喷发，规模可能越大。
+
+根据日本国土交通省的资料，富士山上一次喷发是在1707年，距今已有319年，是有记录以来第二长的休眠期。
+
+此外，日本政府指出，位于富士山以南的南海海槽未来30年内发生大地震的可能性较高。鉴于历史上大型地震与富士山喷发曾存在关联，富士山的潜在喷发风险也备受关注。
+
+由于富士山邻近东京和横滨等人口稠密地区，一旦喷发，影响范围可能相当广泛。当地居民和到访游客都有必要提高防灾意识，留意当局发布的火山活动信息。
+
+標籤：日本、富士山、火山、Japan、volcano、Mount Fuji
+
+
+---
+### 美国多名国会议员谴责美军对古巴发动空袭
+
+*2026-12-28 17:49｜8world*
+
+美国多名国会议员谴责美军对古巴发动空袭。美国有线电视新闻网CNN报道，犹他州共和党籍参议员迈克·李（Mike Lee）在社交媒体平台X发表声明说，期待尽快听取简报，了解这些空袭为何有必要、可能持续多久，以及为何没有寻求国会授权采取军事行动或正式宣战。民主党众议员德克斯特（Maxine Dexter）也在X平台发文指出，这次袭击毫无缘由，完全违反宪法，但并不令人意外。她呼吁国会重新召开会议，采取行动，并强调美国不应同古巴开战。一向公开反对美国对古巴采取军事行动的亚利桑那州民主党籍参议员加列戈（Ruben Gallego）也发文，批评总统特朗普和其家人无需亲赴战场，为战争卖命的却是来自工薪阶层贫困家庭的年轻人，就如伊拉克战争和对伊朗的战争一样。他强调，美国人民已经明确表态，不愿再卷入海外战争。另一方面，美国航空公司在网站宣布，已经取消今天（28日）所有六趟往返迈阿密和古巴首都哈瓦那的直飞航班。
+
+摘要：美国多名国会议员谴责美军对古巴发动空袭，质疑行动合法性和必要性。
+
+共和党参议员迈克·李要求说明空袭理由、持续时间，以及为何未寻求国会授权或正式宣战。
+
+民主党议员呼吁国会采取行动，强调美国不应同古巴开战；美国航空28日取消迈阿密往返哈瓦那6趟直飞航班。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2FW%2520%282%29.jpg%3Fitok%3DKzLg0O8e&q=75"></div>
+
+犹他州共和党籍参议员迈克·李（左）；亚利桑那州民主党籍参议员加列戈（右）。（图：美联社、路透社）
+
+美国多名国会议员谴责美军对古巴发动空袭。
+
+美国有线电视新闻网CNN报道，犹他州共和党籍参议员迈克·李（Mike Lee）在社交媒体平台X发表声明说，期待尽快听取简报，了解这些空袭为何有必要、可能持续多久，以及为何没有寻求国会授权采取军事行动或正式宣战。
+
+民主党众议员德克斯特（Maxine Dexter）也在X平台发文指出，这次袭击毫无缘由，完全违反宪法，但并不令人意外。她呼吁国会重新召开会议，采取行动，并强调美国不应同古巴开战。
+
+一向公开反对美国对古巴采取军事行动的亚利桑那州民主党籍参议员加列戈（Ruben Gallego）也发文，批评总统特朗普和其家人无需亲赴战场，为战争卖命的却是来自工薪阶层贫困家庭的年轻人，就如伊拉克战争和对伊朗的战争一样。他强调，美国人民已经明确表态，不愿再卷入海外战争。
+
+另一方面，美国航空公司在网站宣布，已经取消今天（28日）所有六趟往返迈阿密和古巴首都哈瓦那的直飞航班。
+
+標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、古巴、Cuba
+
+
+---
+### 特朗普称预计不会立即对古巴发动进一步打击
+
+*2026-12-28 17:29｜8world*
+
+摘要：特朗普表示，美国预计不会立即对古巴发动进一步打击。
+
+他称，美国在袭击前曾同古巴当局沟通，告知将摧毁其囤积武器。
+
+特朗普指古巴囤积大量武器，并称美方击中了所有锁定目标建筑物。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_172905.png%3Fitok%3DsDB2qHAS&q=75"></div>
+
+美国总统特朗普表示，美国预计不会立即对古巴发动进一步打击。（图：法新社）
+
+美国对古巴发动攻击行动后，总统特朗普表示，美国预计不会立即对古巴发动进一步打击。
+
+特朗普星期一接受《华尔街日报》的电话访问时，被问及是否即将发动新一轮打击，他表示，没有这个打算。
+
+他也透露，美国政府在发动袭击前曾同古巴当局沟通。
+
+特朗普说，美方告诉古巴，美国将摧毁他们囤积的所有武器。他指古巴囤积了大量武器，并称美方击中了所有锁定为打击目标的建筑物。
+
+標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、古巴、Cuba、特朗普
+
+
+---
 ### 特朗普宣布军事打击 古巴副外长：我们必胜
 
 *2026-12-28 17:03｜8world*
@@ -1259,40 +1295,6 @@ SMRT巴士副董事经理倪政权答复《8视界新闻网》询问时证实，
 特朗普也警告，如果古巴对美国采取任何攻击性行动，将遭到更为猛烈、更为严厉的打击。
 
 標籤：特朗普、Donald Trump、古巴、精准攻击、美国对古巴动武、US Strikes On Cuba、美国、United States、Cuba
-
-
----
-### 特朗普称台湾是中国一部分 台湾斥有关说法是“虚假论述”
-
-*2026-12-28 15:09｜8world*
-
-摘要：特朗普28日发文称“几乎所有晶片都在中国（台湾！）制造”，把台湾列为中国一部分。
-
-台湾外交部批评这是“虚假论述”，称无助台美保障超智能民主供应链领导地位。
-
-据报道，特朗普近期警告共和党议员，限制中国取得AI晶片可能使大陆入侵台湾“无可避免”。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DJsIuYuYw&q=75"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
-
-美国总统特朗普昨天（28日）在一则社交媒体帖文中，指台湾是中国的一部分，台湾形容这是“虚假论述”。
-
-特朗普在自家社交媒体贴文，批评限制对华出口先进晶片的法案时称，“几乎所有晶片都是在中国（台湾！）制造的”。他在“中国”旁边的括弧标注了“台湾”，把台湾列为中国的一部分。
-
-《路透社》指出，自1979年中美建交以来，美国政府一直奉行“一个中国”的政策，但在台湾的主权问题上，没有官方的立场。
-
-另外，据新闻网站Axios和《华尔街日报》报道，特朗普也在近期向一些共和党国会议员发出警告，指美国不让中国取得所需的人工智能晶片，将使中国大陆入侵台湾“无可避免”。
-
-Axios的报道称，特朗普质疑“为什么美国要挑起同中国的战争？”，而且表示，同中国开战“可能造成第三次世界大战”。
-
-针对特朗普的“中国台湾论”，台湾外交部回应时说，“相关的虚假论述对于台、美联手保障在超智能民主供应链的全球领导地位毫无帮助”。
-
-台湾外交部说，台、美已经建立了“共生合作关系”，台湾的投资也在协助美国重振制造业和创造“高质量的工作机会”。台湾外交部也呼吁供应链的伙伴”致力于加强“这项合作关系。
-
-標籤：特朗普、Donald Trump
 
 
 ---
@@ -2660,6 +2662,82 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 
 
 ---
+### Super Junior始源晒照疑似放闪！用中文亲揭“女友”身份笑翻网民
+
+*2026-12-28 19:49｜vibes by 8world*
+
+摘要：Super Junior成员崔始源28日在个人社媒分享冬日散步照，其中一张与短发女子并肩而行的画面，因穿着相近、女方仅露背影，引发恋爱猜测。
+
+有台湾粉丝在Threads留言追问，崔始源随后亲自用中文回复“这位是我的妈妈”，迅速澄清绯闻。
+
+崔始源罕见以中文现身留言区，相关回复吸引超过2万名网民围观，也让不少粉丝称赞他反应快、互动逗趣。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261228_ent_choi-siwon.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
+
+（综合讯）始源终于脱单了？韩国男团Super Junior成员 崔始源 今天（28日）在个人社媒账号分享冬日生活照，原本只是想记录悠闲的散步时光，没想到一张与短发女子并肩而行的照片，竟意外掀起恋爱联想！面对粉丝好奇追问，始源火速现身留言区，还亲自用中文揭晓神秘女子的身份，笑翻一众网民。
+
+从始源晒出的照片可见，他趁着天气晴朗，到传统韩屋建筑一带散步，享受冬日暖阳，相当惬意。不过，其中一张照片却格外引人注目，只见他与一名短发女子穿着色系相近的驼色上衣，宛如情侣装，两人并肩而行，加上女方仅露出背影，更添几分神秘感，让粉丝忍不住猜测偶像是不是悄悄谈恋爱了。
+
+有台湾粉丝按捺不住好奇心，在Threads留言问道：“难道oppa终于有女朋友了？好像第一次看到这样的照片，好少只拍背面。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_choi-siwon2.png%3Fitok%3D8jLxHcjh&q=1"></div><p align="center"><em>（图：Threads）</em></p>
+
+没想到，始源竟亲自现身解答，还直接用中文回复“这位是我的妈妈”，短短一句话，瞬间破解恋爱传闻，这则留言也吸引超过2万名网民围观。
+
+始源亲用中文辟谣的逗趣反应，也让网民笑翻，纷纷留言：“始源中文能力已经可以直接在Threads上辟谣”、“你的留言急到Siwon，他回复你了”、“妈妈的背影跟少女一样”、“快跟妈妈说，妈妈背影很年轻”。
+
+標籤：崔始源、Choi Siwon、Super Junior
+
+
+---
+### SE7EN当爸了！李多海晒圣诞合照，老公竟多了“双胞胎妹妹”？
+
+*2026-12-28 19:26｜vibes by 8world*
+
+摘要：李多海与SE7EN于11月30日迎来爱女Heaven，圣诞期间晒出一家三口首个节日合照，记录温馨育儿日常。
+
+女儿外貌神似SE7EN，李多海笑称父女像“双胞胎兄妹”；SE7EN也频频分享抱女赏雪、牵手照片，尽显新手爸爸爱意。
+
+Heaven沿用胎名为本名，“海”取自李多海，“븐”取自SE7EN，名字承载夫妻心意；两人爱情长跑8年，于2023年5月结婚。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_se7ev-lee-dahae.jpg%3Fitok%3DaMjZ4eEW&q=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
+
+（综合讯）SE7EN的基因太强大！42岁韩国女星李多海与同龄歌手老公SE7EN（崔东昱）于11月底迎来爱女Heaven，正式升格为一家三口。适逢圣诞佳节，夫妻俩开心晒出一家三口的温馨合照，没想到女儿简直是爸爸的迷你版，让李多海忍不住形容两人为“双胞胎兄妹”，更笑亏：“原来这10个月，我只是把肚子借给她而已啊！”
+
+李多海25日在IG一口气分享13张照片，记录一家三口迎来的首个圣诞节。她还特地为出生仅25天的女儿戴上红色帽子、穿上红色袜子，将宝宝打扮成迷你圣诞老人，萌度爆表。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_se7en2.png%3Fitok%3Db5E6xc5o&q=75"></div>
+
+最逗趣的莫过于新手爸爸SE7EN模仿女儿打哈欠的照片，父女俩的神情如出一辙，仿佛复制粘贴，让李多海也忍不住打趣：“双胞胎兄妹……不对，是父女。原来这10个月，我只是把肚子借给她而已啊！”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_lee-dahae-se7en.jpg%3Fitok%3D2DVkScf0&q=75"></div>
+
+李多海早前也曾晒出老公将自己裹在被子里，与女儿并排躺着的搞怪画面，幽默写道：“一个出生12天，一个出生42年。”一家三口的欢乐育儿日常，让人看了会心一笑。
+
+初为人父的SE7EN也藏不住满满父爱！他今天（28日）在IG晒出抱着女儿站在窗前欣赏飘雪的照片，并写下：“与海的第一场雪。”父女俩相依的背影，画面格外温馨。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_se7en.jpg%3Fitok%3D-qwRsdER&q=75"></div>
+
+他日前还分享女儿用小手紧紧握住自己手指的特写照，深情喊话：“别放开爸爸的手。”短短一句话，尽显新手爸爸对女儿的无限宠爱。
+
+李多海与SE7EN的女儿于11月30日平安诞生，夫妻俩决定将宝宝的胎名“海븐”（Heaven）直接沿用为本名。
+
+这个名字其实藏着爸妈爱的密码！“海”取自妈妈李多海的名字，“븐”（ven）则取自爸爸的艺名SE7EN。李多海透露，原本还在烦恼是否要另外取名，但在老公的坚持下，最终决定保留这个别具意义的名字，作为送给女儿的珍贵礼物。
+
+李多海与SE7EN于2015年开始交往，隔年公开认爱，爱情长跑8年后于2023年5月步入婚姻殿堂。 今年5月，李多海宣布怀孕喜讯 ，夫妻俩之后还与亲友举办迎婴派对，并计划将大家写给宝宝的信制成“时光胶囊”，等女儿10岁生日时再交到她手中。
+
+標籤：SE7EN、李多海
+
+
+---
 ### 维基百科突现死亡日期，台湾学霸女星林玉书证实骤逝！享年33岁
 
 *2026-12-28 18:30｜vibes by 8world*
@@ -2676,7 +2754,7 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_yuto-lin2.jpg%3Fitok%3DxHq5G22q&q=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261228_ent_yuto-lin2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
 
 （综合讯）台湾演艺圈传来噩耗！曾凭实境节目《全明星运动会》第4季打开知名度的台湾女星林玉书（芋头），惊传于昨天（27日）在台北一处民宅离世，享年33岁，消息令外界震惊不已。
 
@@ -2694,7 +2772,7 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 
 她之后跨足戏剧圈，陆续参演《实习医师斗格》、《大时代》、《镜子森林》、《无神之地不下雨》、《茶金》、《第9节课》等作品，2024年初也参演长寿剧《追分成功》。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_yuto-lin.jpg%3Fitok%3DI_IOZFk1&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261228_ent_yuto-lin.jpg?w=800&ssl=1&quality=75"></div>
 
 2022年，林玉书凭实境节目《全明星运动会》第4季人气急升，却在节目播出期间因脚伤宣布退赛。
 
@@ -2726,11 +2804,11 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_pancy-chan.jpg%3Fitok%3D2Wlwn_92&q=70"></div><p align="center"><em>（图：艺人社媒）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261228_ent_pancy-chan.jpg?w=800&ssl=1&quality=55"></div><p align="center"><em>（图：艺人社媒）</em></p>
 
 （综合讯）前TVB艺人Pancy陈佩思今天（28日）在IG限时动态透露住家失火，并晒出灾后惨况。眼见大批衣物及家当被烧毁，她心痛得彻夜难眠，所幸家人都平安无恙。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_pancy-chan_0.png%3Fitok%3D-LuAh_bu&q=60"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261228_ent_pancy-chan_0.png?w=800&ssl=1&quality=70"></div>
 
 从陈佩思公开的照片可见，屋内一片狼藉，原本贴有米奇老鼠图案的墙纸被烧得焦黑脱落，墙角的水管及电线外露，木架也被烧毁变形。地上散落着大批牛仔裤、外套及杂物，部分衣物更被烧成焦炭，可见火势相当猛烈。
 
@@ -2746,7 +2824,7 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 
 除了演戏，陈佩思也颇有生意头脑，曾经营服装店及零食店，后来因拍广告结识马来西亚出口商，更创立品牌“榴梿皇后”，进军榴梿零售及批发生意。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_pancy-chan3.jpg%3Fitok%3D1uEoYYdb&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261228_ent_pancy-chan3.jpg?w=800&ssl=1&quality=75"></div>
 
 热爱烹饪的她，近年还远赴泰国蓝带厨艺学校进修，完成为期9个月的法国料理文凭课程后，与朋友合资开餐馆。开业初期，她更亲力亲为准备食材，曾一天站足13小时，相当拼搏。
 
@@ -2802,7 +2880,7 @@ T.O.P与Nana因合作MV擦出爱火，今年6月正式交往，并于10月大方
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_charmaine-hui.jpg%3Fitok%3Dx3nrZnNQ&q=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261228_ent_charmaine-hui.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
 
 （综合讯）已故香港资深演员 许绍雄 （Benz哥）的爱女 许惠菁 近年进军演艺圈，担任艺人及主持人，自今年初传出婚变后，一直专注于工作。近日，她与50岁香港歌手刘浩龙在圣诞派对上头贴头亲密合照，引发外界对两人关系的揣测。
 
@@ -2826,7 +2904,7 @@ T.O.P与Nana因合作MV擦出爱火，今年6月正式交往，并于10月大方
 
 许惠菁于2023年底嫁给在银行业任职的新加坡籍老公Shane，当时许绍雄还为爱女大摆婚宴，风光嫁女。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_charmaine-hui2.png%3Fitok%3D5oLi_8fc&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261228_ent_charmaine-hui2.png?w=800&ssl=1&quality=75"></div>
 
 许绍雄于2025年10月底离世后不久， 许惠菁 便于今年初频频传出婚变消息。当时她仅低调回应“现阶段工作为重”，之后也曾与多次参加恋爱综艺节目的林泽谦传出绯闻。
 
@@ -2852,11 +2930,11 @@ T.O.P与Nana因合作MV擦出爱火，今年6月正式交往，并于10月大方
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_wilber-pan.jpg%3Fitok%3DIYTTK49P&q=45"></div><p align="center"><em>（图：艺人社媒）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261228_ent_wilber-pan.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>（图：艺人社媒）</em></p>
 
 （综合讯） 潘玮柏 要当二宝爸了？潘玮柏与空姐老婆宣云（Luna）结婚6年，夫妻俩向来低调保护私生活，一举一动却依旧备受关注。近日，宣云晒出圣诞聚餐照，身穿宽松针织上衣的她，小腹看似微微隆起，再度掀起怀二胎的传闻！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_luna.png%3Fitok%3Do82uSUT3&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261228_ent_luna.png?w=800&ssl=1&quality=50"></div>
 
 宣云前天（26日）在社媒分享圣诞聚餐的照片，只见她身穿白色针织上衣，打扮温柔又不失时尚感。不过，有眼尖网民发现，她近期的穿搭似乎偏向宽松风格，腹部曲线也略显隆起，忍不住猜测她是否再度有喜，更有人留言：“难道不是怀孕了吗？感觉都5、6个月了。”
 
@@ -2867,74 +2945,6 @@ T.O.P与Nana因合作MV擦出爱火，今年6月正式交往，并于10月大方
 如今一张圣诞聚餐照又让二胎话题升温，不过，面对接二连三的怀孕传闻，潘玮柏与宣云始终保持低调，至今未正式回应。夫妻俩是否真的即将迎来新家庭成员，仍有待当事人证实。
 
 標籤：潘玮柏、Wilber Pan
-
-
----
-### 2026全球百大美女出炉！Rosé卫冕失败跌至第8名，谁是新任冠军？
-
-*2026-12-28 15:45｜vibes by 8world*
-
-摘要：TC Candler公布2026年“全球百大最美脸孔”，Deva Cassel第2次入榜就登顶；aespa队长Karina升上第2，Whitney Peak排名第3。
-
-去年冠军Rosé今年退至第8，但BLACKPINK 4名成员全数打进40强：Lisa第26、Jisoo第32、Jennie第38。
-
-榜单也有多位亚洲面孔表现亮眼，BABYMONSTER的Pharita冲上第5，周子瑜第12并连续12年入榜，Nana排第14。
-
-中国网红“肖要自在”首度上榜即拿下第4，邓恩熙第19、田曦薇第42；邝玲玲第23，宁宁、包上恩、宋雨琦也榜上有名。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_rose.jpg%3Fitok%3D3lhRvpy9&q=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
-
-（综合讯）年度颜值大战再度洗牌！美国知名网站 TC Candler 公布2026年“全球百大最美脸孔”（The 100 Most Beautiful Faces）排行榜， 去年夺冠的韩国女团BLACKPINK成员Rosé 今年卫冕失败，退居第8名。新任冠军则由意法混血模特儿兼演员Deva Cassel拿下，仅第2度入榜便登顶，成绩亮眼！
-
-韩国女团aespa成员Karina荣登亚军宝座，拥有乌干达及加拿大背景的女星Whitney Peak则拿下季军。今年的3大美女各有魅力，究竟是什么来头？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_deva-cassel2.jpg%3Fitok%3Db3IF-lqe&q=75"></div>
-
-今年22岁的 Deva Cassel 来头可不小！妈妈是有“意大利性感女神”之称的Monica Bellucci，爸爸则是法国影星Vincent Cassel，拥有一双深邃迷人的眼睛及立体五官的她，完美遗传了父母的高颜值。
-
-身高179cm的Deva Cassel从14岁起便踏足模特儿界，曾为Dolce & Gabbana走秀，也是Dior及Cartier的品牌大使。
-
-除了在时尚圈闯出一片天，她也继承父母的演艺衣钵，2023年凭电影“The Beautiful Summer”踏入影坛，2025年参演Netflix年代剧“The Leopard”，逐渐摆脱星二代标签，展现自己的演艺实力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_karina.jpg%3Fitok%3D9uTq_wPM&q=75"></div>
-
-K-pop女神中，谁的颜值最能打？今年就属 aespa队长Karina （柳智敏）！
-
-26岁的Karina于2020年随aespa凭歌曲“Black Mamba”出道，精致小脸、立体五官加上充满未来感的冷艳气质，让她获封“AI神颜”，仿佛从虚拟世界走出来的美女。
-
-除了颜值出众，她的唱跳实力及舞台魅力也为她圈粉无数。
-
-Karina于2024年首度入榜时排名第24，去年冲上第8名，今年再跃升6个名次，拿下亚军，也是今年排名最高的K-pop女星。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_whitney-peak.jpg%3Fitok%3DjoEabifR&q=75"></div>
-
-23岁的Whitney Peak出生于乌干达，童年随家人移居加拿大，拥有一身健康肤色、深邃五官及极具辨识度的迷人笑容。
-
-她凭2021年新版美剧“Gossip Girl”打开知名度，之后参演Disney+电影“Hocus Pocus 2”，今年更凭“The Hunger Games: Sunrise on the Reaping”拓展演艺版图。
-
-戏外的她也是时尚圈宠儿，2023年接棒英国女星Keira Knightley，成为Chanel Coco Mademoiselle香水的代言人，演艺及时尚事业双线开花。
-
-虽然Rosé今年未能蝉联冠军，但 BLACKPINK 的颜值实力依然不容小觑！4名成员全数入榜，除了排名第8的 Rosé ，Lisa、Jisoo及Jennie分别拿下第26、第32及第38名，全员稳守40强。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_rose_0.png%3Fitok%3DqTuJIPWA&q=75"></div><p align="center"><em>（图：YouTube截图）</em></p>
-
-后起之秀的表现同样抢眼，韩国女团BABYMONSTER泰籍成员Pharita强势冲上第5名，IVE成员张员瑛排名第22。
-
-曾于2019年夺冠的TWICE成员周子瑜，今年位居第12名，不仅连续12年入榜，也是今年唯一上榜的台湾艺人。曾于2014年及2015年连续两年夺冠的After School出身女星Nana（林珍娜），则排名第14。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_xzmserena.png%3Fitok%3DI7fxihj3&q=75"></div>
-
-今年榜单还杀出一匹黑马！平时在社媒分享时尚穿搭的中国网红“肖要自在”，首度入榜便冲上第4名，成绩令人惊喜。
-
-其他中国人气女星方面，邓恩熙排名第19、田曦薇第42、aespa成员宁宁第65、包上恩第69，i-dle成员宋雨琦则位居第83名。
-
-近年来凭泰国GL剧集圈粉无数的港泰混血女星邝玲玲（Lingling Kwong），也拿下第23名。
-
-標籤：TC Candler、Blackpink rose、Deva Cassel、Karina、aespa Karina、Whitney Peak
 
 
 ---
@@ -3046,7 +3056,7 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_myboyfriendisablackcat.jpg%3Fitok%3DbtsSAzzD&q=75"></div><p align="center"><em>（图：堂堂映画）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261228_ent_myboyfriendisablackcat.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：堂堂映画）</em></p>
 
 新加坡原创故事以韩语走向国际！本地制作公司堂堂映画推出首部AI短剧《我的男友是黑猫》（My Boyfriend Is a Black Cat），全剧共40集，将于2027年1月在短剧平台NetShort全球首播。
 
@@ -3080,7 +3090,7 @@ TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全�
 
 谈女性经济独立被指暗酸新加坡前夫，徐若瑄发声澄清！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_theangrybirdsmovie3_01.jpg%3Fitok%3DmriH6MKH&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261228_ent_theangrybirdsmovie3_01.jpg?w=800&ssl=1&quality=75"></div>
 
 改编自人气游戏“Angry Birds”的动画电影最新作“The Angry Birds Movie 3”由John Rice执导，配音演员阵容包括Jason Sudeikis、Lily James及Keke Palmer等。
 
@@ -3106,7 +3116,7 @@ TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全�
 
 谈女性经济独立被指暗酸新加坡前夫，徐若瑄发声澄清！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261229_ent_maydayland_01.jpg%3Fitok%3DlpRFaxFc&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261229_ent_maydayland_01.jpg?w=800&ssl=1&quality=75"></div>
 
 音乐是时光机，回忆是任意门。 从第1天到第9125+天，五月天走过25年，与歌迷一起写下无数青春与回忆。
 
@@ -3138,7 +3148,7 @@ TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_music_mariah-carey-christmas_song-wins-copyright-lawsuit.jpeg%3Fitok%3DwafvEhQU&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_music_mariah-carey-christmas_song-wins-copyright-lawsuit.jpeg?w=800&ssl=1&quality=75"></div>
 
 （综合讯）每逢圣诞节，Mariah Carey的经典歌曲“All I Want For Christmas Is You”几乎无处不在。这首发行超过30年的圣诞神曲，不仅让她稳坐“圣诞女王”宝座，近日更传来胜诉消息。
 
@@ -3170,7 +3180,7 @@ TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_music_lawrence-hiew-happy-mascots_01.png%3Fitok%3DT6x62Ubm&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_music_lawrence-hiew-happy-mascots_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成本太高、制作太难而只能停留在脑海里的点子，终于有机会实现。
 
@@ -3178,7 +3188,7 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 来自柔佛，目前已是新加坡永久居民的丘俊鑫，在狮城生活打拼了整整10年。对他来说，涉猎儿童内容不只是事业上的新尝试，更像是用自己擅长的创意和手上的科技资源，实实在在为下一代做点有趣又有意义的事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_music_lawrence-hiew-happy-mascots_02.png%3Fitok%3D9881A8bg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_music_lawrence-hiew-happy-mascots_02.png?w=800&ssl=1&quality=75"></div>
 
 “欢”主打8岁以下的小朋友，核心成员是10个代表不同职业的动物卡通角色，例如警察、医生、飞行员、消防员等。以后不仅有好听又洗脑的原创儿歌，还会搭配轻松好玩的AI 3D动画短片。与其干巴巴地说教，不如让孩子们跟着这些可爱的小伙伴们边唱边看，在潜移默化中认识各行各业，并把勇气、爱心、责任感和团队精神这些好品格种进心里。
 
@@ -3208,7 +3218,7 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_music_lo-ta-yu-concert-2026_01.png%3Fitok%3D58nYaPRo&q=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_music_lo-ta-yu-concert-2026_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
 
 “音乐教父”罗大佑下周（12月29日及30日）将来 新加坡开唱 。从《童年》到《恋曲1990》，他的作品陪伴了几代人成长；但比起舞台上的锋芒，他私下的情感蜕变同样充满戏剧性——年轻时为音乐放弃两段刻骨感情、一度坚持丁克，却在58岁那年老来得女，活出了截然不同的人生下半场。
 
@@ -3218,7 +3228,7 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 自此，他减少了巡演，在家中自设录音室兼顾创作与陪伴，亲自做早餐、哄睡、唱儿歌，把过去只给音乐的温柔全倾注在女儿身上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fv20261224_ent_music_lo-ta-yu-concert-2026_02.png%3Fitok%3D1aeZgv_L&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/v20261224_ent_music_lo-ta-yu-concert-2026_02.png?w=800&ssl=1&quality=75"></div>
 
 如今年过七旬的罗大佑依然保持旺盛的精力与创作力。今年岁末，他将携春龙交响乐团来到新加坡，在滨海艺术中心剧院呈献两场“‘所以明天会更好’罗大佑春龙交响宴”。他早前特意录制视频留下悬念：“为什么叫《所以》？而《所以》，为什么又和《明天会更好》放在一起？”届时，答案自有分晓。
 
@@ -3719,83 +3729,3 @@ Roanne受访时也不忘为幕后同事发声，反映她在个人走红之余�
 📍 丰六道烧腊铺/潮六鲜鸡煲牛肉火锅 66, Jalan Sutera Tanjung 8/4, Taman Sutera Utama, 81300 Johor Bahru, Johor.
 
 標籤：丰六道、杨明
-
-
----
-### 【JB吃喝玩乐】新山圣诞跨年新去处 Sunway Puteri Hills悠闲趴趴走
-
-*2026-12-24 10:42｜李宛纹*
-
-摘要：Sunway City Iskandar Puteri推出“HAPIDANBUI圣诞音乐节”，活动至12月27日；Sunway Big Box设有Sanrio圣诞打卡屋、小市集和亮灯仪式，消费满RM350（约S$109）可换限定徽章。
-
-HAPIDANBUI是Sanrio于2020年推出的6人男子偶像企划组合，成员包括Pochacco、Tuxedosam、Kerokerokeroppi、Bad Badtz-Maru、Hangyodon和Ahiru no Pekkle。
-
-Sunway Puteri Hills主打户外体验，可看海边灯饰、扭蛋屋，集齐3个印章可免费兑换Gelato冰淇淋；这里也是今年8月开放的新山休闲新地标。
-
-12月31日5pm至12am，Sunway Puteri Hills将办跨年活动，包含Live Band、市集、拍照赠礼、10家餐厅深夜营业，以及Circuit Dynamic Area烟花秀。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox03.jpg%3Fitok%3DNeGeNRwS&q=35"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox06.jpg%3Fitok%3DxBO0RDUH&q=75"></div><p align="center"><em>Sunway Big Box消费满RM350可兑换限定徽章。（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox01.jpg%3Fitok%3Dcrp_1-cS&q=65"></div><p align="center"><em>这里是HAPIDANBUI圣诞音乐节的必来打卡点（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox02.jpg%3Fitok%3Di27hJ2Iz&q=75"></div><p align="center"><em>小小圣诞市集，主要售卖面包、小饼干、冰淇淋和宠物零食（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox04.jpg%3Fitok%3D9B1lISmm&q=75"></div><p align="center"><em>HAPIDANBUI带来不一样的圣诞气氛（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox05.jpg%3Fitok%3DWr2fJHs4&q=75"></div><p align="center"><em>HAPIDANBUI是三丽鸥（Sanrio）于2020年 推出的六人男子偶像企划组合，主打用轻松治愈的氛围给粉丝打气（图：李宛纹）</em></p>
-
-这个圣诞节，Sunway City Iskandar Puteri把HAPIDANBUI Sanrio 6大角色带来新山了！这次的主题是HAPIDANBUI圣诞音乐节，是那种很不一样的圣诞气氛，活动到12月27日。
-
-这里有个特别打造的Sanrio圣诞打卡屋，全部设计到很精致，还有小小圣诞市集，圣诞亮灯仪式还邀请了网络人气歌手Bell玲惠来演唱。在这里消费满RM350（约S$109）可兑换限定徽章。
-
-HAPIDANBUI是Sanrio于2020年推出的6人男子偶像企划组合，主打用轻松治愈的氛围给粉丝打气。成员包括：帕恰狗（Pochacco）、山姆企鹅（Tuxedosam）、大眼蛙（Kerokerokeroppi）、酷企鹅（Bad Badtz-Maru）、人鱼汉顿（Hangyodon）、贝克鸭（Ahiru no Pekkle）。
-
-来这里看HAPIDANBUI海边灯饰和可爱的扭蛋屋，白天和晚上景观大不同。集齐3个印章，可以免费换取Gelato冰淇淋，也有限量周边可以兑换。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills03.jpg%3Fitok%3DzZMZdwcq&q=75"></div><p align="center"><em>这里的餐厅都是独栋山坡式设计（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills04.jpg%3Fitok%3DlrwDSCWx&q=75"></div><p align="center"><em>大家熟悉的连锁南洋餐厅福气安康“升级”为Makan Makan by Hock Kee（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills05.jpg%3Fitok%3Dl1QH9BoM&q=70"></div><p align="center"><em>来这里有一种远离城市繁忙节奏的感觉（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills06.jpg%3Fitok%3DYKygQ83q&q=75"></div><p align="center"><em>小小跨年市集，摊位不多但是有特色（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills08.jpg%3Fitok%3DsuslO6xy&q=70"></div><p align="center"><em>随便逛会出其不意看到圣诞惊喜摆设（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills07.jpg%3Fitok%3DtK4kq89h&q=75"></div><p align="center"><em>领取免费固本可以到Photobooth拍即时照片（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills09.jpg%3Fitok%3DcYdDOmim&q=75"></div><p align="center"><em>不喜欢太热闹，可以考虑来这里跨年倒数和看烟花（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills10.jpg%3Fitok%3D0qkaL5uV&q=75"></div><p align="center"><em>HAPIDANBUI圣诞音乐节活动到12月27日（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills11.jpg%3Fitok%3DG3THhGOU&q=75"></div><p align="center"><em>可爱的扭蛋屋（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills12.jpg%3Fitok%3Dgx70Me46&q=75"></div><p align="center"><em>来这里看HAPIDANBUI海边灯饰（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills13.jpg%3Fitok%3DFQ4DqaYW&q=75"></div><p align="center"><em>集齐3个印章，可以免费换取Gelato冰淇淋（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills01.jpg%3Fitok%3D9C0Uli4E&q=75"></div><p align="center"><em>Sunway Puteri Hills今年8月才正式开放（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills02.jpg%3Fitok%3DTzD34EMf&q=75"></div><p align="center"><em>这家泰国餐厅的最大特色就是在店外停放了一辆可爱古董车（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261224_ls_puterihills14.png%3Fitok%3DN5TDvled&q=75"></div><p align="center"><em>Sunway Puteri Hills能看到Jeffrey Cheah Circuit 赛车场景观。（图：李宛纹）</em></p>
-
-今年8月才正式开放的 Sunway Puteri Hills，最近成为新山值得探索的休闲新地标。这里与一般购物商场很不一样，占地超过10英亩，采用独栋山坡式设计，集合餐厅、咖啡馆及休闲空间。这里最大的特色，就是一边可以眺望柔佛海峡及对岸新加坡方向的海景，另一边则能俯瞰 Jeffrey Cheah Circuit 赛车场景观。无论是吃饭、喝咖啡，还是沿着山坡散步，都有一种远离城市繁忙节奏的感觉。
-
-12月31日，Sunway Puteri Hills 将举办跨年活动，从下午5pm一直持续至凌晨12am，让大家可以在比较轻松的环境中享受美食、音乐与烟花。
-
-在The Viewpoint（Reef Seafood后方），可以欣赏海边现场乐队、萨克斯风演奏，也能点歌+留下自己的故事。现场设有市集摊位，可以寻找饮料、特色小吃及本地特色商品，边逛边吃，为跨年增添热闹气氛。
-
-这里有不少值得拍照的角落，结合山坡建筑、海景、夕阳及赛车场景观，喜欢拍照的朋友可以慢慢探索。活动期间还准备了免费小礼物，包括即时照片及活动限定钥匙扣。
-
-Cheval Café Bar & Bistro、Made on Monday、a’rest Cafe、Kaetsu、Makan Makan by Hock Kee、Reef Seafood、Khunya Thai Signature、Padi Malaya、Padi House 及 Classico Gelato。无论想吃海鲜、泰餐、日料还是甜品，都有不同选择。
-
-重头戏当然是午夜倒数！大家可以在 Circuit Dynamic Area 欣赏独特赛车场景下的烟花秀，一起倒数迎接2027年。相比人挤人的大型跨年场地，Sunway Puteri Hills 多了一份山海景观与休闲氛围。想找一个可以吃美食、听音乐、逛市集，又能看烟花的跨年地点，这里或许是不错的选择。
-
-標籤：Sunway Puteri Hills、Sunway City Iskandar Puteri、HAPIDANBUI、Sanrio、圣诞2026
