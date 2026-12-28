@@ -1,3 +1,13 @@
+### Putin 'apologizes' to Finland for Russian missile incursion
+
+*2026-12-28 19:26*
+
+After apologizing for a Russian missile incursion into Finnish air space, Russian President Vladimir Putin hosted Slovak counterpart Robert Fico in Moscow. Fico criticized EU sanctions on Russia and called for talks.
+
+標籤：News
+
+
+---
 ### Why South Korea's students have lost faith in another leader
 
 *2026-12-28 17:38*
@@ -183,16 +193,6 @@ Ukrainian President Volodymyr Zelenskyy said Sunday's attack was the first time 
 *2026-12-27 17:10*
 
 Over 20 people lost their lives in a crowd crush at a military stadium in the Cameroon's capital of Yaounde, where thousands had gathered to attend a concert by the French-Congolese rap artist Tiakola.
-
-標籤：News
-
-
----
-### Germany news: Police probe homophobic attack at Berlin bar
-
-*2026-12-27 13:53*
-
-After a street attack this week, Berlin police are investigating a second homophobic hate crime. Meanwhile, police probing a blast at a property in North Rhine-Westphalia have found homemade explosives.
 
 標籤：News
 

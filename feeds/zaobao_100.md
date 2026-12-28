@@ -714,7 +714,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 从猪湾事件到美军空袭 回顾美古逾60年恩怨
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2&q=75"></div>
 
 古巴与美国1961年断交，直至2015年美国前总统奥巴马执政期间才恢复外交关系，结束长达54年的外交僵局。
 
@@ -740,7 +740,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc83ff673d292bfdd4970ab4760e7cbd25c8d21dd09ff03b14b8628f3acbaf18?w=800&ssl=1&quality=75"></div><p align="center"><em>美对古巴动武惹众怒 欧洲盟友与中俄齐斥违国际法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2?w=800&ssl=1&quality=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2&q=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
 
 他强调，任何国家都不能将自己的意志强加于其他国家，拉美应是一个和平与合作的地区。
 
@@ -820,7 +820,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 不过，美国国会资历最深的古巴裔议员、共和党籍众议员迪亚斯—巴拉特对空袭表示欢迎，认为这是推翻执政近70年的古巴共产党政府的重要一步。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/817bafa4767798ce700c7eca856dd33699b98510819680c647f645e4c3068e62?w=800&ssl=1&quality=70"></div><p align="center"><em>美监控古巴军备数月 前情报官员质疑无人机威胁</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/817bafa4767798ce700c7eca856dd33699b98510819680c647f645e4c3068e62?w=800&ssl=1&quality=75"></div><p align="center"><em>美监控古巴军备数月 前情报官员质疑无人机威胁</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2?w=800&ssl=1&quality=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
 
@@ -912,7 +912,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f6f6f5393831ca5dbeb9da8dd6e5dda98b315c9be0cefd64c4ce9898e7f12b76?w=800&ssl=1&quality=75"></div><p align="center"><em>空袭古巴引发共和党内部分歧 民主党议员促切断军费</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/817bafa4767798ce700c7eca856dd33699b98510819680c647f645e4c3068e62?w=800&ssl=1&quality=70"></div><p align="center"><em>美监控古巴军备数月 前情报官员质疑无人机威胁</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/817bafa4767798ce700c7eca856dd33699b98510819680c647f645e4c3068e62?w=800&ssl=1&quality=75"></div><p align="center"><em>美监控古巴军备数月 前情报官员质疑无人机威胁</em></p>
 
 “古巴从未采购或研发用于攻击美国领土的进攻性武器，今后也不会这么做。”
 
@@ -3190,7 +3190,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 *2026-12-28 18:21｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4181d8bca0a0bbb197f346f88125325f8bd31578d9d8a3554f14bcbebfc4bbfa%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄罗斯总统助理乌沙科夫批评美国对古巴的空袭是公然的侵略，称这可能影响到美俄关系。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4181d8bca0a0bbb197f346f88125325f8bd31578d9d8a3554f14bcbebfc4bbfa?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统助理乌沙科夫批评美国对古巴的空袭是公然的侵略，称这可能影响到美俄关系。 （法新社）</em></p>
 
 俄罗斯 强烈谴责美国空袭盟友 古巴 ，指美方公然发动侵略，并警告此举可能影响美俄关系。莫斯科正评估局势，再决定如何回应。
 
@@ -3392,7 +3392,7 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 
 “这是她为争取回国所做的最重要一次尝试，显然他们已竭尽全力阻止她。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aeda312ae655b9f6995de6b0019678a5146daf0deeb5a3b6901aff35f9d51356?w=800&ssl=1&quality=70"></div><p align="center"><em>孟加拉流亡前总理哈西娜重申将回国 政府斥政治作秀</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aeda312ae655b9f6995de6b0019678a5146daf0deeb5a3b6901aff35f9d51356?w=800&ssl=1&quality=75"></div><p align="center"><em>孟加拉流亡前总理哈西娜重申将回国 政府斥政治作秀</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/519e6b5d12555ff3b5371271b74371b86b92f932e69997fb8aa85460ecbb7029?w=800&ssl=1&quality=75"></div><p align="center"><em>孟加拉前总理哈西娜试图经印度边境回国受阻</em></p>
 

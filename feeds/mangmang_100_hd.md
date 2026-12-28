@@ -2818,9 +2818,9 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 ---
 ### 逆向行驶或混声合唱：台湾排跨争议中的两场性别运动游行
 
-*2025-11-08 10:02*
+*2025-11-08 10:02｜更新：2025-11-08 10:06｜MANG MANG Editorial*
 
-作者 / 毕卤
+“当社会预设‘应该怎么爱人、谁应该成为什么样的人’，这股保守力量影响着所有人的生活。”
 
 提示：本文字数约4300，阅读约需13分钟
 
@@ -2828,15 +2828,13 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 “霸权的特征就是他总是急于和你争论什么是本质”、“多元社会价值 不遗落每个人”、“诸法无我 性别亦然 众生平等 挺跨必然”、“ABCDEFG LGB要有T”诸如此类标语，搭配粉蓝白相间的跨性别旗帜，像温柔的锋芒，不时闪现在游行队伍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21bz0Y%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7666d464-edc9-4e6c-928e-b13a1ceafb72_3213x5712.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21bz0Y%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7666d464-edc9-4e6c-928e-b13a1ceafb72_3213x5712.jpeg&q=75"></div><p align="center"><em>台湾同志游行现场的标语 / 作者提供</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21p8Pg%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9db655a7-8326-453a-96b2-1166b516e8e4_3213x5712.jpeg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21BD-s%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fda964126-5291-4ee8-8f5d-f7e148efc38e_2268x4032.jpeg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TfeC%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faed8517e-3afa-4923-9013-6904afc33a19_2268x4032.jpeg&q=75"></div>
-
-台湾同志游行现场的标语 / 作者提供
 
 游行开始前，更有人在舞台上的主办单位发言时大喊：“支持跨性别，反跨真丢脸。”再对照今年游行的宣传语“超·连结——跨越标签，理解差异”，不免显得讽刺。
 

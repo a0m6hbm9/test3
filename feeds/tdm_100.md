@@ -290,7 +290,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1ad9040572841308d957cc59fc51d3ed.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5cd6bce31b73c9e4bc1835ff56c01d21.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5cd6bce31b73c9e4bc1835ff56c01d21.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 司警偵破跨境販毒案，在澳門國際機場截獲 38歲內地男子，在他的行李箱內檢獲 11包共重 8.99公斤的大麻，黑市價約 899萬元。
 

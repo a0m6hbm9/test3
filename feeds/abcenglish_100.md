@@ -1,3 +1,63 @@
+### Buying a second-hand electric vehicle? Here's what to look for
+
+*2026-12-28 19:18｜James Purtill*
+
+Used electric vehicle (EV) sales are accelerating after years in the slow lane. Here's what to consider to avoid buying a lemon.
+
+標籤：Electric Vehicles、Science and Technology、Automotive Industry
+
+
+---
+### The invisible threat targeting Britain's critical infrastructure
+
+*2026-12-28 19:15｜Bridget Rollason*
+
+Britain is racing to prepare for a growing threat of cyber attacks on its critical infrastructure. Experts warn Australia risks falling behind.
+
+標籤：Cyber Security、National Security
+
+
+---
+### Man charged after body found in freezer
+
+*2026-12-28 19:14｜Lauren Pezet*
+
+Police charge a man with domestic violence-related murder after a body was found in a chest freezer at a home in the New South Wales Snowy Mountains.
+
+標籤：Police
+
+
+---
+### The US and Cuba's fraught diplomacy stretches back more than a century
+
+*2026-12-28 19:05｜Elissa Fitzgerald*
+
+From Cuba's War for Independence to Donald Trump's actions, here are some of the defining events in more than a century of relations between Cuba and the US.
+
+標籤：World Politics、History、Unrest, Conflict and War
+
+
+---
+### The 'fabulous group of women' behind Hobart's Sexual Assault Support Service
+
+*2026-12-28 18:58｜Loretta Lohberger and Bec Pridham*
+
+Five women spent 10 years lobbying for funding to set up a rape crisis centre in Hobart. It opened in 1986 and has continued to evolve to support victim-survivors and advocate for change.
+
+標籤：Support Services、Sexual Offences、Community Organisations
+
+
+---
+### Aged care residents relocated just before Christmas despite $8m grant
+
+*2026-12-28 18:56｜Becc Bird and Sam Bradbrook*
+
+The families of residents at a regional SA aged care facility say it is deteriorating and no work to replace it has begun despite the government providing an $8 million grant two years ago.
+
+標籤：Aged Care、Older People、Healthcare Facilities
+
+
+---
 ### Power cut warning as South Australia braces for catastrophic fire day
 
 *2026-12-28 18:38｜Thomas Kelsall, Shannon Pearce, and Cassandra Hough*
@@ -183,63 +243,3 @@ President Donald Trump says US forces have launched a "precision strike" against
 Tasmanians concerned about the use of antibiotics on salmon farms have shared their concerns at a protest on Hobart's waterfront.
 
 標籤：Fishing and Aquaculture Industry、Environmental Management
-
-
----
-### Ousted Bangladesh PM says she was turned back from border crossing
-
-*2026-12-28 06:32｜Libby Hogan and Marian Faa*
-
-Ousted former prime minister Sheikh Hasina says she has been turned back while attempting to enter Bangladesh from India, where she has been living in exile for more than two years.
-
-標籤：World Politics、Law, Crime and Justice、Human Rights、Courts
-
-
----
-### Residents rebuild sand dune washed away by Christmas storms
-
-*2026-12-28 06:27｜Jacinta Counihan*
-
-After a Christmas Day storm, residents of Surfside Beach on the NSW Far South Coast are chipping in to rebuild the sand dune that protects their homes from the ocean.
-
-標籤：Storms
-
-
----
-### Death in custody CCTV footage not yet seen by SA Police chief
-
-*2026-12-28 06:15*
-
-South Australia's acting police commissioner says she is yet to review police body camera footage and CCTV footage from the scene of the death in custody of an Aboriginal man on the weekend.
-
-標籤：Black Deaths In Custody、Indigenous Australians、Indigenous Policy、Police
-
-
----
-### Man arrested after police discover 92yo's body in Cooma
-
-*2026-12-28 06:11｜Isla Evans*
-
-Police arrested a 52-year-old man at a hospital soon after receiving reports about welfare concerns at the Cooma house.
-
-標籤：Police
-
-
----
-### Victorian mother killed by tree falling on home
-
-*2026-12-28 05:36｜Elisha Walker*
-
-Police say the woman had been staying at the property with her husband and two children, who escaped unharmed.
-
-標籤：Accidents and Emergency Incidents
-
-
----
-### David Jones shoppers snap up bargains as several stores open for last time
-
-*2026-12-28 05:20*
-
-Affected communities say David Jones stores will be missed, limiting in-store retail experiences and impacting local jobs.
-
-標籤：Retail Industry

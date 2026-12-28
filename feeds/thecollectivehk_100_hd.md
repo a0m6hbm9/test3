@@ -150,37 +150,47 @@
 ---
 ### 2026回顧．工程醜聞｜豪宅「抽筋」　車站「短柱」　醫院斜𨋢槽　首置盤拆樓
 
-*2026-12-28 07:08｜集誌社記者*
+*2026-12-28 07:08｜更新：2026-12-28 16:11｜集誌社記者*
 
-香港的建築工程，在 2026 年施工醜聞不斷。由公營房屋到逾億豪宅、由組裝合成到鐵路基建、由石屎到鋼筋、由升降機組件都醫院𨋢槽都頻頻出事。最轟動要數赤柱 One Stanley 獨立屋，鋼筋數量少75%、最「浪費」是安達臣首置盤，因鋼筋偏離圖，三幢樓要拆卸重建、最「土炮」有港鐵東涌西站，支柱「未到頂」，工人以發泡膠充石屎「補柱」。
+香港的建築工程，在 2026 年施工醜聞不斷。由公營房屋到逾億豪宅、由組裝合成到鐵路基建、由石屎到鋼筋、由升降機組件都醫院𨋢槽都頻頻出事。最轟動要數赤柱 One Stanley 獨立屋，鋼筋數量少75%、最「浪費」是安達臣首置盤，因鋼筋偏離圖，三幢樓要拆卸重建、最「土炮」有港鐵東涌西站，支柱「未到頂」，工人以發泡膠充石屎「補柱」。 （ 點擊回到回顧 2026 新聞時間線 ）
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228003922im_/https:/thecollectivehk.com/wp-content/uploads/2025/11/20251014-YIK_4970-e1762780572600.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="http://web.archive.org/web/20261228192423im_/https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-00.39.53-4-1-819x1024.jpeg"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228192423im_/https:/thecollectivehk.com/wp-content/uploads/2025/11/20251014-YIK_4970-e1762780572600.jpeg?w=1200&quality=75"></div>
 
 去年小欖樂安排、屯門欣寶路、柴灣常安街三個簡約公屋地盤，爆出工人組裝時強行剪螺絲等結構裝置問題，政府今年一月進行「懲處」，承建商 「安保工程有限公司」 、結構工程師「黃志明建築工程師有限公司」被罰「停賽」一年，暫失投標資格、項目顧問「王董建築師事務有限公司」被罰「停賽」半年。
 
+<div align="center"><img src="http://web.archive.org/web/20261228192423im_/https://thecollectivehk.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-13.32.52-1-1024x798.jpeg"></div>
+
 去年宏福苑大火後，政府推動 地盤《禁煙修例》 ，七月中生效，違例工人可罰款三千；承建商及分判商可罰 40 萬元。至十月底，勞工處已發出 84 張「定額罰款通知書」，及對承建商沒採取合理步驟落實禁煙，發五張告票。現時部分地盤外圍，都設有一個個的大煙灰缸，讓工人「吞雲吐霧」。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228003922im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/DVS08956.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228192423im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/DVS08956.jpeg?w=1200&quality=75"></div>
 
 一輪「整風」運動，未令業界痛定思痛，今年第三、四季，施工醜聞連環引爆。剛才提及的「 安保工程 」，負責興建的瑪麗醫院新臨床大樓，在八月被揭 𨋢槽傾斜 ，發展局長甯漢豪起初以要索償等理由，對事件 諱莫如深 ，期間以「 揸𨋢員 」代搭客撳𨋢，及後在 11 月發表的 調查報告 終披露，大樓 28 部升降機，𨋢槽垂直度全部有偏差，最嚴重差 0.07˚度，令原本「長方形」的𨋢槽，變得斜如「平行四邊形」。發展局在報告指安保「責無旁貸 」，也批升降機承辦商安力，擅自打鑿井道混凝土，遷就升降機安裝，並指建築署人員巡查時已揭發問題，但監管「不到位」，沒向署長報告，要求建築署長考慮對涉事人員執行紀律處分。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228003922im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/20260914-YIK_2383.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228192423im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/20260914-YIK_2383.jpeg?w=1200&quality=75"></div>
 
 九月中，又是 「安保工程」 再現，其負責的 東涌 42 區公營房屋項目 ，有石屎樣本的硬度被驗出不達標。時任房屋局長何永賢以 「開奶粉唔勻循」 形容事件，指已落了在樓宇的石屎，強度達標。「奶粉論」備受工程界質疑。約一個月後，她因宏福苑大火事件 下台 。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228003922im_/https://thecollectivehk.com/wp-content/uploads/2026/10/20261009-dji_fly_20261009_121422_0103_1791519712146_aeb-1024x764.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228192423im_/https://thecollectivehk.com/wp-content/uploads/2026/10/20261009-dji_fly_20261009_121422_0103_1791519712146_aeb-1024x764.jpeg?w=1200&quality=75"></div>
 
 已落成的公營房屋項目，手工也出問題，在安達臣道的組裝合 MiC居屋安柏苑、安樺苑，入伙約一年，外牆已甩漆起泡，工人要不停髹油執修。不過，這對比起在同區街尾的長實 「港人首置上車盤」 項目，已是「小菜一碟」。
 
 該項目前年起被揭六幢大樓均有鋼筋配置嚴重偏離批准圖則，修補方案一直未能落實，長實決定將其中三座拆卸重建，表示這方案最節省時間。屋宇署曾回應指已批准拆卸圖則，但未有收到拆卸工程的申請。記者日前再到地盤視察，未見開始拆樓的動靜。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228003922im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/DJI_20261004122022_0013_D.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228192423im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/DJI_20261004122022_0013_D.jpeg?w=1200&quality=75"></div>
 
 億元豪宅也出現施工醜聞。今年十月，網媒《胡‧說樓市》揭發，赤柱 One Stanley 一幢逾億元獨立屋，部分位置鋼筋數量，較批准圖則少約 41%至 75%。屋宇署檢驗後發現，獨立屋地面低層一條橫樑保護層沒按圖則配置鋼絲網，部分樓板鋼筋配置與圖則不符。 屋宇署其後再要求對 八幢獨立屋 ，及其中一座的公眾地方進行調查。One Stanley的發展商為建灝地產。
 
+<div align="center"><img src="http://web.archive.org/web/20261228192423im_/https://thecollectivehk.com/wp-content/uploads/2026/10/20261016-YIK_9250-1024x683.jpeg"></div>
+
 起樓裝𨋢槽「出事」，舊樓升降機維修也有造假。今年十月， 臺日電梯 （香港）被揭在沙田博康邨及觀塘翠屏（北）邨，「假裝」升降機耐火門門框組件，卻提交報告暪騙機電署。機電署巡查後發現，原來自己 一直被呃 ，臺日 未安裝門框升降機有 720 部 ，佔臺日安裝的升降機總數九成。《集誌社》以 公開資料守則 向署方索出涉事大廈的名單，機電署以「案件進入刑事調查及搜證階段」為由 拒提供 。
 
+<div align="center"><img src="http://web.archive.org/web/20261228192423im_/https://thecollectivehk.com/wp-content/uploads/2026/11/DVS05393-1024x683.jpeg"></div>
+
 今年 11 月， 港鐵東涌西站大堂 樓層，被揭有石屎支柱懷疑灌石屎時「未到頂」。廉政公署調查後發現，站內有 24 條「未到頂」，最多有逾 20 厘米罅隙。有人涉在 19 條支柱 以發泡膠、砂石修補 ，再用英泥、砂漿塗抹表面，並在文件聲稱符合設計要求。事件中有 14 人被捕。
+
+（ 點擊回到回顧 2026 新聞時間線 ）
 
 標籤：2026回顧、工程問題
 

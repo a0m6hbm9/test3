@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-28T18:24:06+00:00</updated>
+  <updated>2026-12-28T19:25:37+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -271,6 +271,16 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo</id>
+    <title>Stokesian Sonny shows he can handle the heat</title>
+    <updated>2026-12-28T19:06:37+00:00</updated>
+    <content type="html"><![CDATA[<p>As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo"/>
+    <summary>As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.</summary>
+    <published>2026-12-28T19:06:37+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o</id>
     <title>Anderson through but Self's dream run ends</title>
     <updated>2026-12-28T16:22:33+00:00</updated>
@@ -291,33 +301,23 @@
     <published>2026-12-28T16:21:26+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c3j448758708o</id>
-    <title>Sunderland great Kerr dies aged 79</title>
-    <updated>2026-12-28T15:41:22+00:00</updated>
-    <content type="html"><![CDATA[<p>Former Sunderland captain Bobby Kerr dies at the age of 79.
+    <id>https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo</id>
+    <title>McParland hat-trick helps Northampton past Quins</title>
+    <updated>2026-12-28T19:09:33+00:00</updated>
+    <content type="html"><![CDATA[<p>Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c3j448758708o"/>
-    <summary>Former Sunderland captain Bobby Kerr dies at the age of 79.</summary>
-    <published>2026-12-28T15:41:22+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo"/>
+    <summary>Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.</summary>
+    <published>2026-12-28T19:09:33+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o</id>
-    <title>Paul considering retirement after defeat by Doumbe</title>
-    <updated>2026-12-28T16:05:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.
+    <id>https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o</id>
+    <title>Everton owners at heart of crisis - but Moyes must also take blame</title>
+    <updated>2026-12-28T19:25:37+00:00</updated>
+    <content type="html"><![CDATA[<p>Everton's absentee owners are at the heart of latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o"/>
-    <summary>Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.</summary>
-    <published>2026-12-28T16:05:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do</id>
-    <title>Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo</title>
-    <updated>2026-12-28T17:40:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do"/>
-    <summary>Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.</summary>
-    <published>2026-12-28T17:40:29+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o"/>
+    <summary>Everton's absentee owners are at the heart of latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.</summary>
+    <published>2026-12-28T19:25:37+00:00</published>
   </entry>
 </feed>

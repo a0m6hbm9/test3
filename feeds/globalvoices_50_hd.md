@@ -2328,7 +2328,7 @@ I have the impression a lot is required from African literature, which, by the w
 
 而事實上，就像〔長途〕巴士需要停下來加油，途經 Mugling 的 旅客 也多半會在當地來點達八，先填飽肚子、再重新上路。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2FDV2.jpg&q=75"></div><p align="center"><em>Photo by Jana Ašenbrennerová via Nepali Times. Used with permission.</em></p>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2023/04/DV2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Photo by Jana Ašenbrennerová via Nepali Times. Used with permission.</em></p>
 
 攝影：Jana Ašenbrennerová／ 尼泊爾時報 ／經許可使用
 

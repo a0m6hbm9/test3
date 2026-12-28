@@ -288,21 +288,11 @@
 
 
 ---
-### 俄罗斯空军基地遭到大规模袭击
-
-*2025-06-02 08:30｜Sherzod Isayev*
-
-6月1日夜间，俄罗斯战略航空兵的“奥列尼亚”（摩尔曼斯克州）、“别拉亚”（伊尔库茨克州）、“伊万诺沃”和“佳吉列沃”（梁赞）机场遭到大规模无人机袭击。据英国广播公司（BBC）乌克兰新闻社消息人士称，这是乌克兰安全部队（SFU）代号“Pautina”的特别行动，据初步统计，此次行动给俄罗斯造成了约20亿美元的损失。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F21%2F12%2F36%2FU1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg&q=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
-
-
----
 ### 视频
 
 *2026-09-06*
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/25/b53180aec22b9c3541b8cd29c77273be_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F25%2Fb53180aec22b9c3541b8cd29c77273be_low.jpg&q=75"></div>
 
 
 ---
@@ -312,7 +302,7 @@
 
 沙夫卡特·米尔济约耶夫向首任总统塑像敬献了花圈。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/02/03/08/55/2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>每周摘要</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F02%2F03%2F08%2F55%2F2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg&q=75"></div><p align="center"><em>每周摘要</em></p>
 
 
 ---
@@ -322,7 +312,7 @@
 
 独立为乌兹别克斯坦科学家融入世界科学、与外国科研中心建立联系、参与国际科研项目开辟了广阔的机遇。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/25/15/53/oZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F25%2F15%2F53%2FoZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg&q=75"></div>
 
 在日内瓦联合国总部，中亚的科学和精神遗产得到了展示。
 
@@ -334,7 +324,7 @@
 
 《国际新闻》节目详细介绍了世界信息领域的最新新闻。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/18/13/41/3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F18%2F13%2F41%2F3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png&q=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
 
 
 ---
@@ -400,7 +390,7 @@
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫于12月24日接见了由伊朗伊斯兰共和国外交部长赛义德·阿巴斯·阿拉格齐率领的代表团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F03%2F08%2F13%2F20%2FusVUxOnTBbmMgpqNSSmIy2N7G0GpoUeA_low.jpg&q=75"></div><p align="center"><em>乌兹别克斯坦副总理会见伊朗外交部长</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2021/03/08/13/20/usVUxOnTBbmMgpqNSSmIy2N7G0GpoUeA_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦副总理会见伊朗外交部长</em></p>
 
 
 ---
@@ -410,7 +400,7 @@
 
 12月24日，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫与土库曼人民民族领袖、土库曼斯坦人民委员会主席古尔班古雷·别尔德穆哈梅多夫进行了电话交谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F12%2F18%2F36%2Ffsaxl29lFcexVLDp2Jfjdi2iklCEsWcR_low.jpg&q=75"></div><p align="center"><em>乌兹别克斯坦和土库曼斯坦领导人通了电话</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/12/18/36/fsaxl29lFcexVLDp2Jfjdi2iklCEsWcR_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦和土库曼斯坦领导人通了电话</em></p>
 
 
 ---
@@ -427,3 +417,11 @@
 *2026-12-23 23:58｜Sherzod Isayev*
 
 12月23日，沙夫卡特·米尔济约耶夫总统与最高会议各院及各政党领导人举行了会晤。
+
+
+---
+### 乌兹别克斯坦—塔吉克斯坦：合作在战略伙伴与同盟精神下持续发展
+
+*2026-12-16 17:55｜Sherzod Isayev*
+
+最高会议参议院主席坦齐拉·纳尔巴耶娃会见了塔吉克斯坦最高会议代表院副主席马夫苏玛·穆伊尼，后者访问我国是为了参加区域会议以及中亚国家和阿塞拜疆女性领导人对话会议。

@@ -874,7 +874,7 @@ Tiktok 上的埃及用戶 @100._._6 也經常發布影片，一邊讚揚埃及�
 
 為了深入了解身為紀錄片工作者在尼泊爾所要面臨到的挑戰與喜悅，全球之聲對加德滿都電影工作者 Rajan Kathet 進行了採訪
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FScreenshot-2024-09-02-at-6.18.20-AM.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FScreenshot-2024-09-02-at-6.18.20-AM.png&q=1"></div>
 
 來自 TIDF YouTube 頻道 的 Rajan Kathet 紀錄片《巡冬沒有假期》截圖
 
@@ -2480,7 +2480,7 @@ This guided tours remind us that we must be patient and should not become indiff
 
 台灣的賽德克族也曾有過一段為了自身權益、挺身對抗日本殖民政權的歷史。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FSeediq-House.png&q=65"></div><p align="center"><em>A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.</em></p>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2019/07/Seediq-House.png?w=800&ssl=1&quality=70"></div><p align="center"><em>A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.</em></p>
 
 賽德克族的傳統建築（照片：Kaisanan Ahuan／經許可使用）
 

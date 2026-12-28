@@ -876,7 +876,7 @@
 
 *2026-12-27 04:35｜更新：2026-12-27 05:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600449.jpg?w=800&ssl=1&quality=50"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600449.jpg?w=800&ssl=1&quality=55"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝鲁特27日电） 黎巴嫩贝鲁特机场当局今天宣布，上午将暂停航班起降，原因是真主党（Hezbollah）支持者封锁通往机场的道路，使持续数周的反政府抗议进一步升级。
 

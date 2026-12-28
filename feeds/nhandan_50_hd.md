@@ -30,6 +30,10 @@
 
 *2026-12-28 22:33｜Nhan Dan Online*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4F5Sgk7fs7iikIealgYM84OnkxZ_19Con53bKXJHRoE_FxvHwkplSoISjD_SzM7s0%2Fchung-khoan28-12-26.jpg.webp&q=75"></div>
+
+2026年12月28日星期一 22:33
+
 根据越南证券交易所12月22日的第122/QĐ-SGDCKVN号决定，自2026年12月28日起，在河内证券交易所上交易的所有股票转移至胡志明市证券交易所。12月28日，胡志明市证券交易所的越南指数（VN-Index）收报1556.94点。
 
 標籤：越南证券市场、越南指数、'越南证券市场、越南指数'
@@ -91,10 +95,6 @@
 ### 越南政府总理黎明兴会见若干广西企业领导人【组图】
 
 *2026-12-28 21:30｜更新：2026-12-28 22:34｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUL-XpiaGZAOYjxDrSYQlRjJz9jAdmNauuIwT_H6lrVbKsWp5D4fTK-VWhNOaNPmLb7Whj8sB1IF79gbj-lV0yE3GWnl--EIN3RRnSiT2X5GdA%2Fvna-potal-thu-tuong-le-minh-hung-tiep-doanh-nghiep-quang-tay-421.jpg.webp&q=75"></div>
-
-2026年12月28日星期一 21:30
 
 在中国广西壮族自治区桂林市出席湄公河—澜沧江合作第五次领导人会议期间，越南政府总理黎明兴12月28日下午会见了正在越南投资的若干中国企业领导人。
 

@@ -206,6 +206,14 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
+### Stokesian Sonny shows he can handle the heat
+
+*2026-12-28 19:06*
+
+As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.
+
+
+---
 ### Anderson through but Self's dream run ends
 
 *2026-12-28 16:22*
@@ -222,24 +230,16 @@ BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plu
 
 
 ---
-### Sunderland great Kerr dies aged 79
+### McParland hat-trick helps Northampton past Quins
 
-*2026-12-28 15:41*
+*2026-12-28 19:09*
 
-Former Sunderland captain Bobby Kerr dies at the age of 79.
-
-
----
-### Paul considering retirement after defeat by Doumbe
-
-*2026-12-28 16:05*
-
-Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.
+Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.
 
 
 ---
-### Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo
+### Everton owners at heart of crisis - but Moyes must also take blame
 
-*2026-12-28 17:40*
+*2026-12-28 19:25*
 
-Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.
+Everton's absentee owners are at the heart of latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.

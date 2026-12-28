@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-28T18:38:07+00:00</updated>
+  <updated>2026-12-28T19:18:49+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,99 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/science/2026-12-29/what-to-look-for-when-buying-a-second-hand-ev/107447430</id>
+    <title>Buying a second-hand electric vehicle? Here's what to look for</title>
+    <updated>2026-12-28T19:18:49+00:00</updated>
+    <author>
+      <name>James Purtill</name>
+    </author>
+    <content type="html"><![CDATA[<p>Used electric vehicle (EV) sales are accelerating after years in the slow lane. Here's what to consider to avoid buying a lemon.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/science/2026-12-29/what-to-look-for-when-buying-a-second-hand-ev/107447430"/>
+    <summary>Used electric vehicle (EV) sales are accelerating after years in the slow lane. Here's what to consider to avoid buying a lemon.</summary>
+    <category term="Electric Vehicles"/>
+    <category term="Science and Technology"/>
+    <category term="Automotive Industry"/>
+    <published>2026-12-28T19:18:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/uk-races-to-defend-from-increasing-cyber-attack-threat/107532358</id>
+    <title>The invisible threat targeting Britain's critical infrastructure</title>
+    <updated>2026-12-28T19:15:13+00:00</updated>
+    <author>
+      <name>Bridget Rollason</name>
+    </author>
+    <content type="html"><![CDATA[<p>Britain is racing to prepare for a growing threat of cyber attacks on its critical infrastructure. Experts warn Australia risks falling behind.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/uk-races-to-defend-from-increasing-cyber-attack-threat/107532358"/>
+    <summary>Britain is racing to prepare for a growing threat of cyber attacks on its critical infrastructure. Experts warn Australia risks falling behind.</summary>
+    <category term="Cyber Security"/>
+    <category term="National Security"/>
+    <published>2026-12-28T19:15:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/man-charged-after-body-found-in-freezer-cooma/107542032</id>
+    <title>Man charged after body found in freezer</title>
+    <updated>2026-12-28T19:14:28+00:00</updated>
+    <author>
+      <name>Lauren Pezet</name>
+    </author>
+    <content type="html"><![CDATA[<p>Police charge a man with domestic violence-related murder after a body was found in a chest freezer at a home in the New South Wales Snowy Mountains.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/man-charged-after-body-found-in-freezer-cooma/107542032"/>
+    <summary>Police charge a man with domestic violence-related murder after a body was found in a chest freezer at a home in the New South Wales Snowy Mountains.</summary>
+    <category term="Police"/>
+    <published>2026-12-28T19:14:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/cuba-us-tense-relations-go-back-a-century/107530540</id>
+    <title>The US and Cuba's fraught diplomacy stretches back more than a century</title>
+    <updated>2026-12-28T19:05:31+00:00</updated>
+    <author>
+      <name>Elissa Fitzgerald</name>
+    </author>
+    <content type="html"><![CDATA[<p>From Cuba's War for Independence to Donald Trump's actions, here are some of the defining events in more than a century of relations between Cuba and the US.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/cuba-us-tense-relations-go-back-a-century/107530540"/>
+    <summary>From Cuba's War for Independence to Donald Trump's actions, here are some of the defining events in more than a century of relations between Cuba and the US.</summary>
+    <category term="World Politics"/>
+    <category term="History"/>
+    <category term="Unrest, Conflict and War"/>
+    <published>2026-12-28T19:05:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/sexual-assault-support-service-sass-marks-40-years/107527804</id>
+    <title>The 'fabulous group of women' behind Hobart's Sexual Assault Support Service</title>
+    <updated>2026-12-28T18:58:54+00:00</updated>
+    <author>
+      <name>Loretta Lohberger and Bec Pridham</name>
+    </author>
+    <content type="html"><![CDATA[<p>Five women spent 10 years lobbying for funding to set up a rape crisis centre in Hobart. It opened in 1986 and has continued to evolve to support victim-survivors and advocate for change.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/sexual-assault-support-service-sass-marks-40-years/107527804"/>
+    <summary>Five women spent 10 years lobbying for funding to set up a rape crisis centre in Hobart. It opened in 1986 and has continued to evolve to support victim-survivors and advocate for change.</summary>
+    <category term="Support Services"/>
+    <category term="Sexual Offences"/>
+    <category term="Community Organisations"/>
+    <published>2026-12-28T18:58:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/charla-lodge-aged-care-residents-moved-before-christmas-sa/107527122</id>
+    <title>Aged care residents relocated just before Christmas despite $8m grant</title>
+    <updated>2026-12-28T18:56:51+00:00</updated>
+    <author>
+      <name>Becc Bird and Sam Bradbrook</name>
+    </author>
+    <content type="html"><![CDATA[<p>The families of residents at a regional SA aged care facility say it is deteriorating and no work to replace it has begun despite the government providing an $8 million grant two years ago.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/charla-lodge-aged-care-residents-moved-before-christmas-sa/107527122"/>
+    <summary>The families of residents at a regional SA aged care facility say it is deteriorating and no work to replace it has begun despite the government providing an $8 million grant two years ago.</summary>
+    <category term="Aged Care"/>
+    <category term="Older People"/>
+    <category term="Healthcare Facilities"/>
+    <published>2026-12-28T18:56:51+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/south-australia-warned-of-possible-power-cuts-due-to-bushfires/107541242</id>
     <title>Power cut warning as South Australia braces for catastrophic fire day</title>
@@ -290,89 +383,5 @@
     <category term="Fishing and Aquaculture Industry"/>
     <category term="Environmental Management"/>
     <published>2026-12-28T06:51:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/ousted-pm-hasina-plans-to-return-to-bangladesh/107540330</id>
-    <title>Ousted Bangladesh PM says she was turned back from border crossing</title>
-    <updated>2026-12-28T06:32:59+00:00</updated>
-    <author>
-      <name>Libby Hogan and Marian Faa</name>
-    </author>
-    <content type="html"><![CDATA[<p>Ousted former prime minister Sheikh Hasina says she has been turned back while attempting to enter Bangladesh from India, where she has been living in exile for more than two years.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/ousted-pm-hasina-plans-to-return-to-bangladesh/107540330"/>
-    <summary>Ousted former prime minister Sheikh Hasina says she has been turned back while attempting to enter Bangladesh from India, where she has been living in exile for more than two years.</summary>
-    <category term="World Politics"/>
-    <category term="Law, Crime and Justice"/>
-    <category term="Human Rights"/>
-    <category term="Courts"/>
-    <published>2026-12-28T06:32:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/surfside-residents-rebuild-dune-after-christmas-storm/107540416</id>
-    <title>Residents rebuild sand dune washed away by Christmas storms</title>
-    <updated>2026-12-28T06:27:53+00:00</updated>
-    <author>
-      <name>Jacinta Counihan</name>
-    </author>
-    <content type="html"><![CDATA[<p>After a Christmas Day storm, residents of Surfside Beach on the NSW Far South Coast are chipping in to rebuild the sand dune that protects their homes from the ocean.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/surfside-residents-rebuild-dune-after-christmas-storm/107540416"/>
-    <summary>After a Christmas Day storm, residents of Surfside Beach on the NSW Far South Coast are chipping in to rebuild the sand dune that protects their homes from the ocean.</summary>
-    <category term="Storms"/>
-    <published>2026-12-28T06:27:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/death-in-custody-cctv-not-yet-seen-by-police-chief/107540310</id>
-    <title>Death in custody CCTV footage not yet seen by SA Police chief</title>
-    <updated>2026-12-28T06:15:36+00:00</updated>
-    <content type="html"><![CDATA[<p>South Australia's acting police commissioner says she is yet to review police body camera footage and CCTV footage from the scene of the death in custody of an Aboriginal man on the weekend.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/death-in-custody-cctv-not-yet-seen-by-police-chief/107540310"/>
-    <summary>South Australia's acting police commissioner says she is yet to review police body camera footage and CCTV footage from the scene of the death in custody of an Aboriginal man on the weekend.</summary>
-    <category term="Black Deaths In Custody"/>
-    <category term="Indigenous Australians"/>
-    <category term="Indigenous Policy"/>
-    <category term="Police"/>
-    <published>2026-12-28T06:15:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/man-arrested-police-body-elderly-man-death-cooma/107541156</id>
-    <title>Man arrested after police discover 92yo's body in Cooma</title>
-    <updated>2026-12-28T06:11:59+00:00</updated>
-    <author>
-      <name>Isla Evans</name>
-    </author>
-    <content type="html"><![CDATA[<p>Police arrested a 52-year-old man at a hospital soon after receiving reports about welfare concerns at the Cooma house.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/man-arrested-police-body-elderly-man-death-cooma/107541156"/>
-    <summary>Police arrested a 52-year-old man at a hospital soon after receiving reports about welfare concerns at the Cooma house.</summary>
-    <category term="Police"/>
-    <published>2026-12-28T06:11:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/victoria-sailors-falls-tree-death/107541010</id>
-    <title>Victorian mother killed by tree falling on home</title>
-    <updated>2026-12-28T05:36:38+00:00</updated>
-    <author>
-      <name>Elisha Walker</name>
-    </author>
-    <content type="html"><![CDATA[<p>Police say the woman had been staying at the property with her husband and two children, who escaped unharmed.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/victoria-sailors-falls-tree-death/107541010"/>
-    <summary>Police say the woman had been staying at the property with her husband and two children, who escaped unharmed.</summary>
-    <category term="Accidents and Emergency Incidents"/>
-    <published>2026-12-28T05:36:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/david-jones-closes-stores-for-the-last-time/107540098</id>
-    <title>David Jones shoppers snap up bargains as several stores open for last time</title>
-    <updated>2026-12-28T05:20:38+00:00</updated>
-    <content type="html"><![CDATA[<p>Affected communities say David Jones stores will be missed, limiting in-store retail experiences and impacting local jobs.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/david-jones-closes-stores-for-the-last-time/107540098"/>
-    <summary>Affected communities say David Jones stores will be missed, limiting in-store retail experiences and impacting local jobs.</summary>
-    <category term="Retail Industry"/>
-    <published>2026-12-28T05:20:38+00:00</published>
   </entry>
 </feed>

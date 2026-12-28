@@ -2112,7 +2112,7 @@ Respond to Current Global Challenges (AI, Climate Change Biodiversity…)
 ---
 ### 案例征集 | 世界遗产贡献可持续发展目标：2026年主题“知识与技能”
 
-*2026-01-30 03:51*
+*2026-01-29 05:11*
 
 从2023年开始，联合国教科文组织亚太地区世界遗产培训与研究中心上海分中心，（以下简称WHITR-AP Shanghai）以“亚太遗产实践者联盟”(HeritAP)作为平台，开展为期六年的 “世界遗产贡献可持续发展目标”项目(HeritAP Initiative on World Heritage Contribution to Sustainable Development Goals) ，现向遗产实践者征集遗产保护与管理贡献可持续发展的优秀案例。
 

@@ -10,7 +10,7 @@
 
 Published 28 December 2026 6:00 pm
 
-Updated 7 hrs ago, 10:18 pm
+Updated 8 hrs ago, 10:18 pm
 
 澳洲廣播公司 (ABC) 報道，中國企業嵐橋集團 (Landbridge) 已向設於美國華盛頓的國際投資爭端解決中心 (ICSID) 提出仲裁申請，指控澳洲政府違反國際規則。
 
@@ -98,7 +98,7 @@ Cherrie 航空公司行政總裁梅伊 (David May) 今年 10 月表示，公司�
 
 Published 28 December 2026 11:36 am
 
-Updated 18 hrs ago, 11:39 am
+Updated 19 hrs ago, 11:39 am
 
 聯邦政府加強打擊國家殘障保險計劃詐騙。政府公布數據顯示，2026 年 10 宗 NDIS 欺詐定罪案件中，有 9 宗判處監禁，刑期合共超過 36 年，另有七名被告已認罪，預計 2027 年判刑。
 
@@ -132,7 +132,7 @@ Updated 18 hrs ago, 11:39 am
 
 Published 27 December 2026 1:10 pm
 
-Updated 20 hrs ago, 9:59 am
+Updated 21 hrs ago, 9:59 am
 
 澳洲今個風季首個熱帶氣旋即將形成，預料將登陸沿岸地區，當局呼籲居民做好防範措施。
 
@@ -172,7 +172,7 @@ Updated 20 hrs ago, 9:59 am
 
 Published 27 December 2026 12:31 pm
 
-Updated 19 hrs ago, 10:13 am
+Updated 20 hrs ago, 10:13 am
 
 澳洲一名博士研究生可能發現至今最有力的暗星系 (Dark Galaxy) 候選天體之一。暗星系是一種神秘星系，據推測幾乎不含任何恆星。
 
