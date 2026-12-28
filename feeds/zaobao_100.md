@@ -2,7 +2,7 @@
 
 *2026-12-29｜邝瑜慧*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a1cd3020b2bbfe6cc4b77034cb65c6ae86f8be349abd67c2c4ab8498418875b?w=800&ssl=1&quality=60"></div><p align="center"><em>黄骏炜（右一）与好友一年前创办非盈利组织ByeO Barelands，免费带公众走访大自然，并利用他们开发的动植物生态卡片游戏，帮助访客更好地认识本地自然界生态和动植物。图中是他于12月20日早上带团走访双溪布洛湿地保护区。 （关俊威摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a1cd3020b2bbfe6cc4b77034cb65c6ae86f8be349abd67c2c4ab8498418875b%3Fo%3Dzbimg%26oloc%3Dse&q=40"></div><p align="center"><em>黄骏炜（右一）与好友一年前创办非盈利组织ByeO Barelands，免费带公众走访大自然，并利用他们开发的动植物生态卡片游戏，帮助访客更好地认识本地自然界生态和动植物。图中是他于12月20日早上带团走访双溪布洛湿地保护区。 （关俊威摄）</em></p>
 
 出于对野生动物的热爱和环保议题的关注，两名青年创办非盈利组织，靠公众和企业捐款及赞助来运营，以边走边看的方式，为普罗大众、学生等社群提供免费的自然生态导览。
 
@@ -10,17 +10,17 @@
 
 他们自费3万元、花了三年时间设计并完成了这套120张的动植物生态卡片游戏和项目。卡片列明动植物的纲目、食物、栖息地和简短属性等说明，方便公众走访大自然时以卡识物，或以游戏的方式了解新加坡自然界生态。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf32db9b0abb33b4b6b710d3334bef29be1baca6dcb5a53b51bf94548a4586a4?w=800&ssl=1&quality=75"></div><p align="center"><em>动植物生态游戏的卡片图案，都是由黄骏炜根据张伟伦拍摄的本地可见动植物照片，而亲手绘制。随着与更多组织和个人合作，目前动物卡片总数已增至260张。特别的是图中的动物们眼中都挂着泪，两人希望更多人关注到环境和野生动物保护方面的工作后，动物受到足够的重视，不再被忽视。（关俊威摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf32db9b0abb33b4b6b710d3334bef29be1baca6dcb5a53b51bf94548a4586a4&q=75"></div><p align="center"><em>动植物生态游戏的卡片图案，都是由黄骏炜根据张伟伦拍摄的本地可见动植物照片，而亲手绘制。随着与更多组织和个人合作，目前动物卡片总数已增至260张。特别的是图中的动物们眼中都挂着泪，两人希望更多人关注到环境和野生动物保护方面的工作后，动物受到足够的重视，不再被忽视。（关俊威摄）</em></p>
 
 随后两人一年前创办ByeO Barelands。在40名最小13岁、最长40多岁的志愿者支援下，至今组织已举办逾100场不同主题的导览、宣导和工作坊等，参与者多达1万人。
 
 除了希望透过活动让更多人走出户外拥抱大自然，提高野生动物保育意识，他们不时也会在讲解中带入海岸防护、食物来源多样性、抗高温韧性、城市绿化和绿色基础建设等课题，借此传达环境保护的理念。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e110c70bcc58f2d69b8a72f0e98676b6eb4b2d70fa50410ec798e8366b88a3f?w=800&ssl=1&quality=75"></div><p align="center"><em>气候适应年 各界巧思抗热防洪筑韧性家园</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3e110c70bcc58f2d69b8a72f0e98676b6eb4b2d70fa50410ec798e8366b88a3f&q=75"></div><p align="center"><em>气候适应年 各界巧思抗热防洪筑韧性家园</em></p>
 
 近日《联合早报》跟随黄骏炜，带领公众走访双溪布洛湿地保护区。他认为气候变化带来的后果不可小觑，以近期印度尼西亚林火造成的严重烟霾为例，婆罗洲一些物种受烟霾影响而数量减少。若情况持续恶化，势必会导致食物链中的其他物种找不到食物而逐渐消失，进而影响整个生态。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e570a431df6742c2210b50818883d79e1183dd0ada4f27ab75a02b5fc93b985b?w=800&ssl=1&quality=75"></div><p align="center"><em>黄骏炜（前）在免费带团到大自然寻找野生动植物的踪迹时，也会在讲解中加入海岸防护、食物来源多样性、抗高温韧性、城市绿化等课题，借此传达环境保护的理念。参与者都佩戴上他准备好的无线耳机聆听讲解，避免讲解声量太大惊扰动物或其他观鸟者。（关俊威摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe570a431df6742c2210b50818883d79e1183dd0ada4f27ab75a02b5fc93b985b&q=75"></div><p align="center"><em>黄骏炜（前）在免费带团到大自然寻找野生动植物的踪迹时，也会在讲解中加入海岸防护、食物来源多样性、抗高温韧性、城市绿化等课题，借此传达环境保护的理念。参与者都佩戴上他准备好的无线耳机聆听讲解，避免讲解声量太大惊扰动物或其他观鸟者。（关俊威摄）</em></p>
 
 不同背景的志愿者以各自的专长和兴趣，投入这项义务宣导工作，令他觉得即使身为年轻人也能发挥作用。
 
@@ -34,7 +34,7 @@
 
 *2026-12-29｜邝瑜慧*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/16b48c12293e3aa20e23c8697ceb8b32dd3adc3baab93147cf0657763717e546?w=800&ssl=1&quality=75"></div><p align="center"><em>广惠肇留医院疗养院的住院部病房大部分没设冷气，主要靠天花板的风扇和窗户保持通风。天气炎热期间院方才会加设冷风机，维持空气流通和宜人的温湿度，确保院友住得舒适健康。 （周国威摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16b48c12293e3aa20e23c8697ceb8b32dd3adc3baab93147cf0657763717e546%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>广惠肇留医院疗养院的住院部病房大部分没设冷气，主要靠天花板的风扇和窗户保持通风。天气炎热期间院方才会加设冷风机，维持空气流通和宜人的温湿度，确保院友住得舒适健康。 （周国威摄）</em></p>
 
 成立于1910年的广惠肇留医院，积极帮助年长者和院友适应日益炎热的天气，并计划明年起陆续为实龙岗总院和波东巴西分院外墙漆上可反射太阳热量的隔热涂料，以降低建筑周围温度。
 
@@ -46,9 +46,9 @@
 
 天气越来越炎热，确保人们在户外运动时不会出现热应激状况也重要。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/08399464e91035ac1d03e851f290309d4768ef371f806e0fc35be2e4f3fb1a3c?w=800&ssl=1&quality=65"></div><p align="center"><em>青年免费带公众走进生态世界 用游戏宣导自然守护</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08399464e91035ac1d03e851f290309d4768ef371f806e0fc35be2e4f3fb1a3c&q=40"></div><p align="center"><em>青年免费带公众走进生态世界 用游戏宣导自然守护</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2bd4d7f1e08bd5cfd6bb63b8e3640805238aaa383a16ec3c2dd8cebffb30a27e?w=800&ssl=1&quality=75"></div><p align="center"><em>气候适应展首站榜鹅开幕 为首个全国气候适应计划铺路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2bd4d7f1e08bd5cfd6bb63b8e3640805238aaa383a16ec3c2dd8cebffb30a27e&q=75"></div><p align="center"><em>气候适应展首站榜鹅开幕 为首个全国气候适应计划铺路</em></p>
 
 新加坡体育理事会（SportSG）发言人告诉《联合早报》，为确保民众在不同天气条件下，仍能持续积极参与体育活动，已在各体育设施中融入气候适应设施。这包括采用经特殊处理、减少热量渗入的玻璃窗；安装节能的通风系统；增加有遮蔽的运动场，如11月正式启用的ActiveSG榜鹅体育中心的有盖网球场和五人制足球场等。
 
@@ -58,7 +58,7 @@
 
 陈应星说：“我们希望公开碳减排数据，因为人们没有直观了解问题的严重程度，充分理解浪费食物对环境造成的影响有多大，就很难采取实际行动。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/03be7c13bc5bdf3ed3c477b24f910aa25be6243dca1baab373c99a3aebfafb8d?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡理工大学在2019年至2024年进行建设工程时，事先部署了不少兼具景观设计的防洪设施。观景水池可收集过量雨水，并导至储水库；大楼外墙的垂直绿化，则有助降低环境温度，还可减缓雨水流向排水沟。建筑前的下陷广场也有阶梯将雨水引向一旁的绿化带，经碎石等过滤的雨水，会通过地下的排水导管输送至储水库，用作校园的灌溉用途。（白艳琳摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F03be7c13bc5bdf3ed3c477b24f910aa25be6243dca1baab373c99a3aebfafb8d&q=75"></div><p align="center"><em>新加坡理工大学在2019年至2024年进行建设工程时，事先部署了不少兼具景观设计的防洪设施。观景水池可收集过量雨水，并导至储水库；大楼外墙的垂直绿化，则有助降低环境温度，还可减缓雨水流向排水沟。建筑前的下陷广场也有阶梯将雨水引向一旁的绿化带，经碎石等过滤的雨水，会通过地下的排水导管输送至储水库，用作校园的灌溉用途。（白艳琳摄）</em></p>
 
 位于 榜鹅数码园区 的 新加坡理工大学 ，则设有不少兼具景观设计的防洪设施，在晴天供师生和社区休闲观赏，下雨时则发挥防洪作用。
 
@@ -70,7 +70,7 @@
 
 不久前开幕的榜鹅数码园区，是我国规模最大的绿色建筑标志白金级综合用途园区。开发兼运营方裕廊集团致力将园区能效提升至比一般标准商业建筑高出三成至四成。通过采用先进机电系统等，园区预计每年可减少35%的运营碳排放，相当于4000辆汽车上路的碳排量。为鼓励低碳的通勤方式，园区备有约1500个脚踏车位，以及96个电动车充电桩。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0987d858189b99f11af06d94992a85a6765ea7885157b488df70f3f0026521f?w=800&ssl=1&quality=75"></div><p align="center"><em>大华银行在榜鹅数码园区租用的新办公大楼，采用更节能的分区式管理系统。每个区域天花板都设有综合感应器及智能风机盘管系统，可根据空间实时人流量、温度和室内空气质量，自动调节冷气、风扇转速及照明。图中的员工休息区，即使冷气设在25摄氏度至26摄氏度，依靠风扇也相当凉爽。每个休息区都设有电视大屏，屏幕一角上显示大楼太阳能板的发电量，室内空气质量等节能数据，以提高员工对节能环保的意识。（关俊威摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0987d858189b99f11af06d94992a85a6765ea7885157b488df70f3f0026521f&q=75"></div><p align="center"><em>大华银行在榜鹅数码园区租用的新办公大楼，采用更节能的分区式管理系统。每个区域天花板都设有综合感应器及智能风机盘管系统，可根据空间实时人流量、温度和室内空气质量，自动调节冷气、风扇转速及照明。图中的员工休息区，即使冷气设在25摄氏度至26摄氏度，依靠风扇也相当凉爽。每个休息区都设有电视大屏，屏幕一角上显示大楼太阳能板的发电量，室内空气质量等节能数据，以提高员工对节能环保的意识。（关俊威摄）</em></p>
 
 两家进驻园区的本地银行，则在建筑物最耗能的冷气系统上采用创新设计，在维持舒适办公环境的同时减少能源消耗。
 
@@ -84,7 +84,7 @@
 
 集团企业房地产管理部主管赖靖炜说，新大楼结合可持续设计与智能科技，兼顾能源效率和环境韧性，也注重员工身心福祉。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37acf02ea52655000221a0206307ea2e017aad92ecaaf60cdeaa01d1d29242c7?w=800&ssl=1&quality=75"></div><p align="center"><em>华侨银行在榜鹅数码园区租用的办公楼层采用地板送风系统。冷空气从地板出风口向上输送并均匀送风，热空气及杂质则上升至天花板，再由回风系统抽回冷气处理机组，利用园区提供的制冷水降温后再送回室内。冷空气就通过办公楼层的地板下高达300毫米的空间输送。（唐家鸿摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F37acf02ea52655000221a0206307ea2e017aad92ecaaf60cdeaa01d1d29242c7&q=75"></div><p align="center"><em>华侨银行在榜鹅数码园区租用的办公楼层采用地板送风系统。冷空气从地板出风口向上输送并均匀送风，热空气及杂质则上升至天花板，再由回风系统抽回冷气处理机组，利用园区提供的制冷水降温后再送回室内。冷空气就通过办公楼层的地板下高达300毫米的空间输送。（唐家鸿摄）</em></p>
 
 华侨银行则在新办公楼采用地板送风系统（Underfloor Air Distribution），让冷空气从地板出风口向上输送并均匀送风，直接为员工提供凉爽的工作环境。热空气及杂质则上升至天花板，再由回风系统抽回冷气处理机组，利用园区提供的制冷水降温后再送回室内。
 
@@ -104,7 +104,7 @@
 
 *2026-12-28 23:08｜林伟杰*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8c48b6c47a4ed61ef898567a4719166fa4280b54f2c85da131e229cb18f60d5c?w=800&ssl=1&quality=75"></div><p align="center"><em>陆路交通管理局星期一傍晚6时18分，通过MyTransport.sg应用发布通知，指凯秀站（Cashew）和山景站（Hillview）之间，朝双溪勿洛（Sungei Bedok）方向行驶的列车服务受影响。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8c48b6c47a4ed61ef898567a4719166fa4280b54f2c85da131e229cb18f60d5c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>陆路交通管理局星期一傍晚6时18分，通过MyTransport.sg应用发布通知，指凯秀站（Cashew）和山景站（Hillview）之间，朝双溪勿洛（Sungei Bedok）方向行驶的列车服务受影响。 （档案照片）</em></p>
 
 地铁 滨海市区线 星期一（12月28日）傍晚因列车故障，一度出现小范围延误。当局安排免费巴士服务，接载受影响的乘客。故障列车撤离轨道后，列车服务恢复正常。
 
@@ -116,9 +116,9 @@
 
 市区线由 新捷运 经营。发言人陈贵珍答复《联合早报》询问时证实，一列列车发生故障，导致凯秀和山景站之间朝双溪勿洛方向的列车服务出现小规模延误（minor delay）。故障列车撤离轨道后，服务不久便恢复正常。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc250b502dc1d7a3c1c8c63c25d7e0042169615b125ac9138393bb840c7438ff?w=800&ssl=1&quality=75"></div><p align="center"><em>东西线星期三早晨列车故障 服务一度轻微延误</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc250b502dc1d7a3c1c8c63c25d7e0042169615b125ac9138393bb840c7438ff&q=75"></div><p align="center"><em>东西线星期三早晨列车故障 服务一度轻微延误</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/38bce7f54924f55ebd4277ec3397f640407c1d1ee585d206cd6f9a9283f0746c?w=800&ssl=1&quality=75"></div><p align="center"><em>新捷运斥资逾800万元提升维修能力 地铁零件数天可修复</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F38bce7f54924f55ebd4277ec3397f640407c1d1ee585d206cd6f9a9283f0746c&q=75"></div><p align="center"><em>新捷运斥资逾800万元提升维修能力 地铁零件数天可修复</em></p>
 
 她说，受影响的乘客可在相关地铁站附近的指定巴士站，免费搭乘公共巴士继续行程。其间，市区线其他所有地铁站仍有列车服务。新捷运对事件给乘客造成的不便表示歉意，并正在调查列车故障的原因。
 
@@ -138,7 +138,7 @@
 
 *2026-12-28 22:04｜安诗一*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/33db3379e94fecc7c14ac119cc8ea6be7b109e2bb8827421f41c6f3fe7757f6d?w=800&ssl=1&quality=75"></div><p align="center"><em>参加老挝学习之旅的青年代表在合作推介仪式上，与中区市长潘丽萍（左三）、新加坡基督教青年会总干事兼首席执行官胡美玲（左一）等人分享此行的体验与收获。 （李冠卫摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33db3379e94fecc7c14ac119cc8ea6be7b109e2bb8827421f41c6f3fe7757f6d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>参加老挝学习之旅的青年代表在合作推介仪式上，与中区市长潘丽萍（左三）、新加坡基督教青年会总干事兼首席执行官胡美玲（左一）等人分享此行的体验与收获。 （李冠卫摄）</em></p>
 
 24名本地 青年 日前获全额资助，到 老挝 展开为期八天的学习之旅，为当地约600名中小学生授课、协助搭建学校围栏，并通过文艺表演和制作甜点介绍新加坡文化。
 
@@ -150,9 +150,9 @@
 
 中区市长 潘丽萍 致辞时说，这样的经历能丰富青年的阅历，帮助他们培养兴趣、掌握技能、拓宽视野，发掘新的可能。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8087e97686143b7461fafa3161e8badd9fb936cf608eadbbdd302abdab57f96?w=800&ssl=1&quality=75"></div><p align="center"><em>从科技发展到国际局势 本地组织推免费丛书助年轻人认识世界</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8087e97686143b7461fafa3161e8badd9fb936cf608eadbbdd302abdab57f96&q=75"></div><p align="center"><em>从科技发展到国际局势 本地组织推免费丛书助年轻人认识世界</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c54877a7e4e7c40fa9ed48c4ab39c921009800debf3c9a451109da2974f58c6?w=800&ssl=1&quality=75"></div><p align="center"><em>国大生善用空间 牛车水大厦天台成社区交流场所</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c54877a7e4e7c40fa9ed48c4ab39c921009800debf3c9a451109da2974f58c6&q=75"></div><p align="center"><em>国大生善用空间 牛车水大厦天台成社区交流场所</em></p>
 
 “我们希望他们能更深入地认识自己、了解彼此，也认识我们的亚细安邻居，并找到自己的方式来回馈社区。”
 
@@ -174,7 +174,7 @@
 
 *2026-12-28 21:54｜张俊*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9834af8c2a7449fbf806059888cd9894dc3557f27fc98943034940faf0ed4a54?w=800&ssl=1&quality=75"></div><p align="center"><em>火针疗法所用的针具有不同的长短、粗细和形状。图为谭国才医师展示的三种常用火针针具，后方是他多年来收藏的四五十种针灸针具。 （梁麒麟摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9834af8c2a7449fbf806059888cd9894dc3557f27fc98943034940faf0ed4a54%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>火针疗法所用的针具有不同的长短、粗细和形状。图为谭国才医师展示的三种常用火针针具，后方是他多年来收藏的四五十种针灸针具。 （梁麒麟摄）</em></p>
 
 一根长针在酒精灯的火苗上烧得通红，75岁的谭国才医师随即持针，快速掠过病患的手臂。皮肤上没有留下明显痕迹，病患也说没有感到明显疼痛。
 
@@ -184,13 +184,13 @@
 
 对于火针疗法的安全性，他说：“保护病患安全有两个层面，不仅要确保治疗手法安全，也要为病患提供最有效的治疗。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/520245873f17d979567ceb0c1184e1df242f4127666d9d3a02a839601f6e75e7?w=800&ssl=1&quality=75"></div><p align="center"><em>陈慧贞主动配合中医师，向记者演示火针疗法的施针过程。（梁麒麟摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F520245873f17d979567ceb0c1184e1df242f4127666d9d3a02a839601f6e75e7&q=75"></div><p align="center"><em>陈慧贞主动配合中医师，向记者演示火针疗法的施针过程。（梁麒麟摄）</em></p>
 
 谭国才指出，火针疗法已有2000多年历史，所用的针具和施针手法不尽相同，须视病患的病情而定。除了不刺破皮肤的“飞针”，另一种常用手法是使用较短、较细的针，快速刺入穴位后拔出。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5553b6cb436c1da23d165ff5dff51f1a35009dac3b478faa5699f8501159d0c7?w=800&ssl=1&quality=75"></div><p align="center"><em>“不得使用”火针引争议 中医管委会行文改为“必须避免”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5553b6cb436c1da23d165ff5dff51f1a35009dac3b478faa5699f8501159d0c7&q=75"></div><p align="center"><em>“不得使用”火针引争议 中医管委会行文改为“必须避免”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c634b7909bb9db9583fdc5940b83b039a92b27a7d5734c08c6712a7a8b1601fc?w=800&ssl=1&quality=75"></div><p align="center"><em>本地明年起禁用火针等高风险中医疗法 业者看法不一</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc634b7909bb9db9583fdc5940b83b039a92b27a7d5734c08c6712a7a8b1601fc&q=75"></div><p align="center"><em>本地明年起禁用火针等高风险中医疗法 业者看法不一</em></p>
 
 据他解释，火针借助高温刺激穴位、温通经络，对某些病症的疗效比普通针灸更显著，常用于治疗中风后遗症、湿疹、带状疱疹和静脉曲张等病症。
 
@@ -204,9 +204,9 @@
 
 陈慧贞的丈夫沈来发（71岁）也曾接受火针治疗。他说，自己的后脑勺2017年长出一个肿块，后来逐渐增大至鹌鹑蛋般大小。两年前，他接受火针治疗后，肿块消退。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4b6ab7f4fbc1909fb6768200a44d4510a61d418b2fc75a18acf2a37236c8337c?w=800&ssl=1&quality=75"></div><p align="center"><em>2017年，沈来发的后脑勺长出一个肿块，后来逐渐增大至鹌鹑蛋般大小。两年前，他接受火针治疗后，肿块消退。（梁麒麟摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b6ab7f4fbc1909fb6768200a44d4510a61d418b2fc75a18acf2a37236c8337c&q=75"></div><p align="center"><em>2017年，沈来发的后脑勺长出一个肿块，后来逐渐增大至鹌鹑蛋般大小。两年前，他接受火针治疗后，肿块消退。（梁麒麟摄）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1382833613d6db2bb4b3d3afdc9cc2c53bcf53a7af6e3532cef3adb1d7195af6?w=800&ssl=1&quality=75"></div><p align="center"><em>陈慧贞的丈夫沈来发借助道具，向记者比划两年前长在后脑勺的肿块有多大。（梁麒麟摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1382833613d6db2bb4b3d3afdc9cc2c53bcf53a7af6e3532cef3adb1d7195af6&q=75"></div><p align="center"><em>陈慧贞的丈夫沈来发借助道具，向记者比划两年前长在后脑勺的肿块有多大。（梁麒麟摄）</em></p>
 
 他说：“火针是几千年历史的宝，如果禁用，是新加坡人没福气。”
 
@@ -218,7 +218,7 @@
 
 *2026-12-28 21:10｜张俊*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a60041ae43d0b8382e627ae8b35e28542bdf68b2045aff1c922a9a03530a292c?w=800&ssl=1&quality=75"></div><p align="center"><em>64岁的陈慧贞六年前患中风，在接受火针治疗后病情好转。12月24日，她自告奋勇配合中医师向《联合早报》记者现身说法，亲自演示火针疗法其实很安全。 （梁麒麟摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa60041ae43d0b8382e627ae8b35e28542bdf68b2045aff1c922a9a03530a292c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>64岁的陈慧贞六年前患中风，在接受火针治疗后病情好转。12月24日，她自告奋勇配合中医师向《联合早报》记者现身说法，亲自演示火针疗法其实很安全。 （梁麒麟摄）</em></p>
 
 面对 中医 业界就禁用火针引发的争议，隶属 保健卫生部 的中医管理委员会《针灸治疗方法咨询》指导原则，将其中“不得使用”火针等风险较高疗法的字眼，改为“必须避免”；管委会同时表明有意与多家机构联手开办“火针”疗法培训课程，“不为推广”，而是为确保这项中医传统医术“得以安全执行”。
 
@@ -230,7 +230,7 @@
 
 他提醒，中医师在使用火针治疗时，要向病患充分介绍疗前和疗后的安全须知，包括获得病患的知情同意书，方便当局在发生医疗纠纷时进行专业公正的调查，保护病患和中医师的合法权利。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d18d1b856723b9b39cbfef6ca130519e38e60a88325cbd0eb973a0aa97ab3a7?w=800&ssl=1&quality=75"></div><p align="center"><em>火针疗法如何操作？中医师演示两种施针手法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d18d1b856723b9b39cbfef6ca130519e38e60a88325cbd0eb973a0aa97ab3a7&q=75"></div><p align="center"><em>火针疗法如何操作？中医师演示两种施针手法</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc634b7909bb9db9583fdc5940b83b039a92b27a7d5734c08c6712a7a8b1601fc&q=75"></div><p align="center"><em>本地明年起禁用火针等高风险中医疗法 业者看法不一</em></p>
 
@@ -250,7 +250,7 @@
 
 一些患者得知火针被令“不得使用”也感到惋惜。76岁的退休者叶耀荣受访时说，他今年6月 中风 后去 黄廷方综合医院 急诊部然后转到社区医院。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d653b0811767e8c9da7535abad87ba6911db59ef126bb0ef6d02fdb69718b00f?w=800&ssl=1&quality=75"></div><p align="center"><em>12月24日，75岁的谭国才医师借用新加坡中华医学会附属诊所，向《联合早报》记者演示火针疗法。（梁麒麟摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd653b0811767e8c9da7535abad87ba6911db59ef126bb0ef6d02fdb69718b00f&q=75"></div><p align="center"><em>12月24日，75岁的谭国才医师借用新加坡中华医学会附属诊所，向《联合早报》记者演示火针疗法。（梁麒麟摄）</em></p>
 
 但两周下来病情不见好转，他于是转而向75岁的谭国才中医师求助。叶耀荣说：“看到医师把一根长针在酒精灯上烧红后，准备扎在我的皮肤上，当时的确很害怕……但为解决我中风后手脚麻痹的问题，决定尝试一下。
 
@@ -264,7 +264,7 @@
 
 *2026-12-28 20:41｜何家炜*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/da9097ac58afb4cb357ba83aadc114abc1d7551d89e053f7e17f67d835950aaa?w=800&ssl=1&quality=75"></div><p align="center"><em>警员到场后，从水中捞起男子的遗体，男子随后在现场被宣告死亡。 （星洲日报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fda9097ac58afb4cb357ba83aadc114abc1d7551d89e053f7e17f67d835950aaa%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>警员到场后，从水中捞起男子的遗体，男子随后在现场被宣告死亡。 （星洲日报）</em></p>
 
 一名21岁马来西亚籍男子被发现浮尸 德光岛 外海，新加坡警方已联系马国警方，进一步查明事件详情。
 
@@ -276,9 +276,9 @@
 
 据马国媒体《中国报》报道，柔佛河大桥于上星期五圣诞节（25日）凌晨发生一名男子疑跳河事故。柔佛州消拯局行动中心在凌晨约1时20分接获投报，巴西古当消拯局队伍随后赶赴现场。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/81a0e99ab7469d5249dacde1261bd041d6e34b19b24d3f37107f00f2949ec3db?w=800&ssl=1&quality=75"></div><p align="center"><em>义顺水坝惊现男子遗体 初步调查排除他杀</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F81a0e99ab7469d5249dacde1261bd041d6e34b19b24d3f37107f00f2949ec3db&q=75"></div><p align="center"><em>义顺水坝惊现男子遗体 初步调查排除他杀</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/bdcacdbeaae4348aa457cabf81ba085a7d94bb171a10270a2cbd6a1eb66ea33b?w=800&ssl=1&quality=75"></div><p align="center"><em>东海岸拍夕阳 两少女惊见男尸冲上岸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fbdcacdbeaae4348aa457cabf81ba085a7d94bb171a10270a2cbd6a1eb66ea33b&q=75"></div><p align="center"><em>东海岸拍夕阳 两少女惊见男尸冲上岸</em></p>
 
 大桥运营商向到场人员透露，闭路电视画面显示，一名相信是男子的公众被拍到从桥上跳进河中。
 
@@ -296,7 +296,7 @@
 
 *2026-12-28 19:57｜林伟杰*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c291c9f0e730355e571f4355df98f5dbe89de7cbd526322f454243e87fba689a?w=800&ssl=1&quality=75"></div><p align="center"><em>MyRepublic星期一答复《联合早报》询问时证实，公司后来接获第三方服务供应商的通知，才得知这起网安事件也波及宽带服务用户。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc291c9f0e730355e571f4355df98f5dbe89de7cbd526322f454243e87fba689a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>MyRepublic星期一答复《联合早报》询问时证实，公司后来接获第三方服务供应商的通知，才得知这起网安事件也波及宽带服务用户。 （档案照片）</em></p>
 
 本地电信公司 MyRepublic 日前发生的 网络安全 事件，不只影响手机服务用户，也波及1万8000多名宽带服务用户，其中四人的身份证号码外泄。
 
@@ -308,9 +308,9 @@
 
 MyRepublic星期一答复《联合早报》询问时证实，公司后来接获第三方服务供应商的通知，才得知这起网安事件也波及宽带服务用户。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/15e8c462e4df3a9a9afb9a582ea256dcd16647f8389ee179bd0fd7ac0bd78cb1?w=800&ssl=1&quality=75"></div><p align="center"><em>安微尼亚山医院网安事件 约1万2300笔病人资料遭未授权访问</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15e8c462e4df3a9a9afb9a582ea256dcd16647f8389ee179bd0fd7ac0bd78cb1&q=75"></div><p align="center"><em>安微尼亚山医院网安事件 约1万2300笔病人资料遭未授权访问</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/39e0cec85e859d43035b28e30fe4372ea6204ac08c727332c0cde42ac3751b35?w=800&ssl=1&quality=75"></div><p align="center"><em>电信公司MyRepublic遭未经授权访问 部分用户信息受影响</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F39e0cec85e859d43035b28e30fe4372ea6204ac08c727332c0cde42ac3751b35&q=75"></div><p align="center"><em>电信公司MyRepublic遭未经授权访问 部分用户信息受影响</em></p>
 
 公司发言人解释，MyRepublic原先并不知道第三方服务供应商的数据库仍存有仅使用宽带服务的用户的旧资料。供应商在针对这起网安事件展开取证调查时，才发现这些用户也受影响。
 
@@ -326,7 +326,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 19:47｜陆佳丽*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/11c818f0ccf6ce2f3973b50fbeab360fdd6b3976957cc3f4d391428dea4ff16f?w=800&ssl=1&quality=75"></div><p align="center"><em>大通旅游12月27日下午在脸书发布安全通告，提醒顾客若收到来自公司或员工WhatsApp号码、以“旅行社最新优惠”为题的短信，切勿回复、打开附件或点击链接。 （取自大通旅游脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F11c818f0ccf6ce2f3973b50fbeab360fdd6b3976957cc3f4d391428dea4ff16f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>大通旅游12月27日下午在脸书发布安全通告，提醒顾客若收到来自公司或员工WhatsApp号码、以“旅行社最新优惠”为题的短信，切勿回复、打开附件或点击链接。 （取自大通旅游脸书）</em></p>
 
 本地旅行社 大通旅游 的WhatsApp账户疑似遭盗用，有顾客收到以旅游优惠为幌子的可疑短信。旅行社已报警，并提醒公众切勿打开相关附件或点击链接。目前没有迹象显示客户资料外泄，公司也未接获任何财务损失的报告。
 
@@ -338,7 +338,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 据《联合早报》了解，这起事件是由收到可疑短信的公司员工揭发的，管理层随后立即采取防范和资料保护措施。可疑短信附带的是ISO格式文件。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/50a4f43b3839e20e5bfee1b577b8eabc1b3b8cc5ac8fcd7ebc12b839a3bc7481?w=800&ssl=1&quality=75"></div><p align="center"><em>用脸书“暗广告”精准推送 骗子冒旅行社之名引诱年长者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F50a4f43b3839e20e5bfee1b577b8eabc1b3b8cc5ac8fcd7ebc12b839a3bc7481&q=75"></div><p align="center"><em>用脸书“暗广告”精准推送 骗子冒旅行社之名引诱年长者</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd24bb45682d806f106e1d816b7d0abbc2c7b8dc13d9854e6c20a8f32ad2a47f8&q=75"></div><p align="center"><em>误信脸书乐龄活动广告 63岁妇女被骗4000元</em></p>
 
@@ -360,7 +360,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 19:36｜许耀泉*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/68203f746019497ad6d13427f6f70cb2e104346b4df7ef645a60813a67ee108b?w=800&ssl=1&quality=75"></div><p align="center"><em>今年11月初，欧洲好些超市遭遇网络袭击，导致冷柜温度飙升。图为一家遭遇网袭的超市清空的冷柜。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68203f746019497ad6d13427f6f70cb2e104346b4df7ef645a60813a67ee108b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>今年11月初，欧洲好些超市遭遇网络袭击，导致冷柜温度飙升。图为一家遭遇网袭的超市清空的冷柜。 （路透社）</em></p>
 
 人工智能 （AI）发展迅速，使 网络袭击 变得愈加频繁和复杂。
 
@@ -372,13 +372,13 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 1990年4月18日，《联合早报》报道，联合民防队当时已经印制8万本民防手册，准备分发给参与民防课程的中学生和志愿人士。手册涵盖求生、保护和急救三大课题，其中求生指南涵盖食物、食水和燃油配给，也教导民众家庭应该储备哪些物品和粮食，以备不时之需。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3d9cb17276fedb85c69f29983038b38ee081adf2b57d6d45876e5d8ad264de3c?w=800&ssl=1&quality=75"></div><p align="center"><em>【红蚂蚁】享受数码生活便利 不应以个资外泄为代价</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d9cb17276fedb85c69f29983038b38ee081adf2b57d6d45876e5d8ad264de3c&q=75"></div><p align="center"><em>【红蚂蚁】享受数码生活便利 不应以个资外泄为代价</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e86fa23a1286cf5aa5c710cbab03f7bbabae8d5be7eda9ebf9e1da428ba0447?w=800&ssl=1&quality=75"></div><p align="center"><em>【红蚂蚁】AI“不用休息” 网安事故成“家常便饭”？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e86fa23a1286cf5aa5c710cbab03f7bbabae8d5be7eda9ebf9e1da428ba0447&q=75"></div><p align="center"><em>【红蚂蚁】AI“不用休息” 网安事故成“家常便饭”？</em></p>
 
 当年的手册，还介绍公众警报系统和如何躲进防空壕等知识。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/779a1dcabdf1d7799c25125ab5c4976df5f7ef3047a3e876ab43484495ce7c94?w=800&ssl=1&quality=75"></div><p align="center"><em>（NewspaperSG截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F779a1dcabdf1d7799c25125ab5c4976df5f7ef3047a3e876ab43484495ce7c94&q=75"></div><p align="center"><em>（NewspaperSG截图）</em></p>
 
 30多年过去，民防手册已经更新至第十版，其内容也随着时代变化而调整，但储备基本生活物资的观念依然保留。
 
@@ -390,7 +390,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 问题是，我们习惯依赖让资源唾手可得的系统，却未必想过，系统一旦失灵，日常生活会受到多大的影响。比方说，银行服务一旦中断，户头里的钱再多也未必有用；供应链受阻，超市便不能如常补货。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ae3206551047102ad8dfcf27422f1012c85988996e726310735969a70bfd43f?w=800&ssl=1&quality=75"></div><p align="center"><em>手机应用一旦服务中断，用户是否懂得如何应对？（王彦燕摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ae3206551047102ad8dfcf27422f1012c85988996e726310735969a70bfd43f&q=75"></div><p align="center"><em>手机应用一旦服务中断，用户是否懂得如何应对？（王彦燕摄）</em></p>
 
 这不是说科技发展让社会变得不安全，也不是要人们因为担心网络袭击而囤积物资。相反地，现代社会需要的是在追求效率之余，同时保留应付突发事故的能力。
 
@@ -401,6 +401,24 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 科技可以让生活更便利，却不能保证系统永远正常运作。真正有韧性的社会，不只是平时运作顺畅，也应该在意外发生时，仍有能力维持基本生活。民防手册里那些看似老派的提醒，或许正是我们不该遗忘的生活常识。
 
 標籤：民生民声、红蚂蚁、网络袭击、粮食、人工智能、网络安全、资料外泄
+
+
+---
+### 缪宗翰：当特朗普说出“台湾是中国的一部分”
+
+*2026-12-29 05:00｜缪宗翰*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F85d26773afb79165bb0b1abb595695685010e2fafc1731a35460d77da3748bf8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+美国总统特朗普在圣诞假期发给国会议员的简讯中直言，台湾“就是中国”，并警告国会通过的晶片出口管制法案将使北京攻台变得“不可避免”。图为特朗普12月24日在佛罗里达州海湖庄园与美军官兵视讯通话。 （路透社档案照片）
+
+“不管你喜不喜欢，所有人都认为台湾是中国的一部分。”
+
+这句话若出自中国大陆外交部发言人之口，绝不会令人意外。但这次说出这句话的，却是美国总统特朗普。
+
+据《华尔街日报》和美国新闻网站Axios披露，特朗普在圣诞假期托助理发简讯给部分国会议员和内阁官员，抨击国会通过的晶片出口管制法案。
+
+標籤：特朗普、中美关系、一个中国、台湾问题、中国早点
 
 
 ---
@@ -422,7 +440,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F34defca788bfcef43732dce05769baf760f2563d216338e8af6390c7f775217b&q=75"></div><p align="center"><em>庄慧良：台湾近半世纪最热经济增长为何多数人无感？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bcdae1a07a9ee01a584735571736af672060240502b8eae60a375954128e32d8?w=800&ssl=1&quality=75"></div><p align="center"><em>签或不签？对华AI晶片出口管制法案令特朗普陷两难</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbcdae1a07a9ee01a584735571736af672060240502b8eae60a375954128e32d8&q=75"></div><p align="center"><em>签或不签？对华AI晶片出口管制法案令特朗普陷两难</em></p>
 
 台湾经济部12月下旬评估称，台湾厂商主要客户为美国，美国的新措施对明年出口及经济成长冲击有限。
 
@@ -662,39 +680,13 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 
 ---
-### 台民调：逾四成希望2028政党轮替 绿营认同度仍高于蓝白
-
-*2026-12-28 16:12｜联合早报*
-
-星期一（12月28日）公布的台湾蓝营民调显示，超过四成的民众希望在2028年看到政党轮替，但执政的民进党认同百分比仍高于蓝白两党总和。
-
-综合台湾TVBS新闻网和三立新闻网报道，国民党立法院党团星期一公布委托艾普罗行销市场研究公司执行的民调结果。
-
-民调显示，被问及“距离2028年总统大选还有一年多，请问您比较希望‘民进党继续执政’，还是‘换党做做看（政党轮替）’”时，42.6%的民众希望换党做做看，35%希望民进党继续执政。
-
-在政党认同度方面，国民党为17.4％，民众党13.9％，两党总和百分比（31.3%）还是不如民进党的34.4%。
-
-国民党立委罗智强同日在脸书发文称，他成立的“新国会智库”公布了这份民调，并坦言国民党目前处于非常低迷的状态。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f6ecd82681bc8443d597abd8512109bfb1169146b0e52bfcfd2bc04447286ec&q=75"></div><p align="center"><em>国民党选后陷内忧 郑丽文卢秀燕密会强调“绝不会被外界见缝插针”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c310b5e0b1bde47c2fb48302b9c1e4850084b95c8d6e79e0cb87ee631d7eb25&q=75"></div><p align="center"><em>韩咏红：中国国民党的“倒郑”浪潮</em></p>
-
-罗智强写道：“这份民调告诉我们，民心思变，多数民众、甚至年轻人都对民进党的执政感到不满意，希望能换党做做看。但这并不代表，在野党就能接住希望政党轮替的民意。”
-
-罗智强认为，目前国民党内纷纷扰扰，蓝白间也有意见不一致；要接住民意，国民党还需要更努力。他也强调，国民党与民众党没有分裂的空间，必须要合作。
-
-標籤：民调、国民党、民进党、台湾民进党、民众党、台湾民众党、中国国民党、罗智强
-
-
----
 ### 古巴宣布与美国断交 将限令美外交人员离境
 
 *2026-12-29 00:01｜联合早报*
 
 美国空袭古巴首都哈瓦那后，古巴宣布与美国断绝外交关系，并将要求美国外交人员限期离境。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3db546fd1e592805b82a0dc4e259eed49e2564fb63915e7dd325daa12f26c0f4?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3db546fd1e592805b82a0dc4e259eed49e2564fb63915e7dd325daa12f26c0f4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 2026年12月28日，美国总统特朗普称美国袭击了古巴后，军人在被称为“哈瓦那造船厂”的军工综合体（EMI）内查看瓦砾。特朗普总统12月28日表示，美国对古巴发动了“精准”打击，旨在摧毁古巴的进攻性武器。特朗普政府正施压要求古巴共产党政府下台。 （法新社）
 
@@ -726,7 +718,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 22:52｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f48d6488a0ac48f5a87f147f7db63729d7f2ae366ce4b443ec7d17465ff85599?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日，美军空袭古巴哈瓦那后，人们如往常一样骑车出行。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff48d6488a0ac48f5a87f147f7db63729d7f2ae366ce4b443ec7d17465ff85599%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，美军空袭古巴哈瓦那后，人们如往常一样骑车出行。 （路透社）</em></p>
 
 美国 空袭 古巴 引发拉美国家立场分歧。 拉美两大经济体巴西和墨西哥强烈谴责美方动武 ，阿根廷和哥伦比亚总统则公开表示支持。
 
@@ -738,7 +730,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 负责政府政治协调的巴西机构关系部长吉马良斯也说：“攻击古巴就是攻击整个拉丁美洲的主权。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc83ff673d292bfdd4970ab4760e7cbd25c8d21dd09ff03b14b8628f3acbaf18?w=800&ssl=1&quality=75"></div><p align="center"><em>美对古巴动武惹众怒 欧洲盟友与中俄齐斥违国际法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc83ff673d292bfdd4970ab4760e7cbd25c8d21dd09ff03b14b8628f3acbaf18&q=75"></div><p align="center"><em>美对古巴动武惹众怒 欧洲盟友与中俄齐斥违国际法</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2&q=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
 
@@ -768,13 +760,13 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 22:39｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c821772d2f5ae2895840aef38a6de0c69e821726a3cd41a191de61c94a633c53?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴首都哈瓦那的海军造船厂在遭遇美军袭击后，建筑物墙壁上布满了孔洞。 （美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc821772d2f5ae2895840aef38a6de0c69e821726a3cd41a191de61c94a633c53%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>古巴首都哈瓦那的海军造船厂在遭遇美军袭击后，建筑物墙壁上布满了孔洞。 （美联社）</em></p>
 
 （巴黎／莫斯科／北京／法兰克福综合电）美国对 古巴 发动军事袭击，引发国际社会强烈反弹。中国、俄罗斯、法国等国纷纷谴责美国违反国际法，呼吁通过政治和外交途径化解危机，避免冲突进一步升级；英国、德国和意大利也对美方的军事行动表达关切。
 
 法国总统马克龙星期一（12月28日）在社媒平台X发文直言：“美国对古巴采取的军事行动违反了国际法。”他也敦促美国保持克制，同时呼吁古巴政府倾听民众对自由与繁荣的诉求。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c4c2c41e1a75fb5f8ea67d2dca77b6c8b6e71bfe4f899c233910a1b0e1a858a3?w=800&ssl=1&quality=75"></div><p align="center"><em>法国总统马克龙12月28日在社媒平台X发文，谴责美国对古巴采取军事行动违反国际法，强调真正的变革只能由人民推动，并敦促美国保持克制、古巴政府正视民众对自由与繁荣的诉求。（取自马克龙X账号）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc4c2c41e1a75fb5f8ea67d2dca77b6c8b6e71bfe4f899c233910a1b0e1a858a3&q=75"></div><p align="center"><em>法国总统马克龙12月28日在社媒平台X发文，谴责美国对古巴采取军事行动违反国际法，强调真正的变革只能由人民推动，并敦促美国保持克制、古巴政府正视民众对自由与繁荣的诉求。（取自马克龙X账号）</em></p>
 
 英国政府强调英国并未参与袭击，撇清与美国军事行动的关系。政府发言人说，维护国际法至关重要，所有行动都必须以国际法为评判依据。
 
@@ -808,7 +800,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 22:34｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ea70be5c98acc9d6f5353117017430b36e2ce4e30c92d22cc9c24e37cccca7bc?w=800&ssl=1&quality=75"></div><p align="center"><em>美国民主党议员贾亚帕尔呼吁民主党通过她提出的法案，切断美国进一步袭击古巴的资金，并通过战争权力决议，重申国会对军事行动的决定权。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fea70be5c98acc9d6f5353117017430b36e2ce4e30c92d22cc9c24e37cccca7bc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国民主党议员贾亚帕尔呼吁民主党通过她提出的法案，切断美国进一步袭击古巴的资金，并通过战争权力决议，重申国会对军事行动的决定权。 （路透社）</em></p>
 
 美国总统特朗普下令空袭 古巴 ，在 共和党内部引发分歧 。一些共和党议员质疑动武的必要性和合法性，另一些则期待美方乘势推翻古巴政府。民主党议员则呼吁国会切断进一步对古巴动武的资金。
 
@@ -820,9 +812,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 不过，美国国会资历最深的古巴裔议员、共和党籍众议员迪亚斯—巴拉特对空袭表示欢迎，认为这是推翻执政近70年的古巴共产党政府的重要一步。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/817bafa4767798ce700c7eca856dd33699b98510819680c647f645e4c3068e62?w=800&ssl=1&quality=75"></div><p align="center"><em>美监控古巴军备数月 前情报官员质疑无人机威胁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F817bafa4767798ce700c7eca856dd33699b98510819680c647f645e4c3068e62&q=75"></div><p align="center"><em>美监控古巴军备数月 前情报官员质疑无人机威胁</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2?w=800&ssl=1&quality=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2&q=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
 
 他接受Politico电话采访时说：“我认为，如果古巴没有出现真正的改变，接下来可能还会有更多行动。”
 
@@ -848,7 +840,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 22:25｜李秈霓*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe914c61bdd6cdf3db106943e866cc81ace3edaa756dfe224e47c1ce8c0f5846?w=800&ssl=1&quality=75"></div><p align="center"><em>美国对古巴发动袭击后，古巴军方人员在被称为“哈瓦那造船厂”的军工综合体内检查废墟情况。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe914c61bdd6cdf3db106943e866cc81ace3edaa756dfe224e47c1ce8c0f5846%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国对古巴发动袭击后，古巴军方人员在被称为“哈瓦那造船厂”的军工综合体内检查废墟情况。 （法新社）</em></p>
 
 （华盛顿综合电）美国总统特朗普宣布， 美国已对古巴发动精确打击 ，旨在摧毁古巴的进攻性无人机和导弹项目。这标志着美国和古巴的争端出现危险升级，并延续了特朗普在第二个任期内接连对委内瑞拉、伊朗、也门等动武的激进外交方针。古巴随即宣布与美国断交，并表明保留自卫权利，但同时将尽一切努力防止军事升级。
 
@@ -864,7 +856,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9c7c8dbb336e14fbc4da5b84b8a0dd772621bed02dbf16209626edb853200c44&q=75"></div><p align="center"><em>美军集结引发动武揣测 古巴誓言绝不投降</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/482cbb8699fbe1e13de3d2bcaa159bb187bb1c723bcd0dc7690f12b8a09311ab?w=800&ssl=1&quality=75"></div><p align="center"><em>总统特朗普（左二）由国务卿鲁比奥（左起）、防长赫格塞斯、参谋长联席会议主席凯恩、中央情报局局长拉特克利夫及国家情报总监克莱顿陪同，在海湖庄园召开记者会。特朗普称对古行动“完全成功”，但未出示证据证明古巴将对美国发动攻击。（法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F482cbb8699fbe1e13de3d2bcaa159bb187bb1c723bcd0dc7690f12b8a09311ab&q=75"></div><p align="center"><em>总统特朗普（左二）由国务卿鲁比奥（左起）、防长赫格塞斯、参谋长联席会议主席凯恩、中央情报局局长拉特克利夫及国家情报总监克莱顿陪同，在海湖庄园召开记者会。特朗普称对古行动“完全成功”，但未出示证据证明古巴将对美国发动攻击。（法新社）</em></p>
 
 特朗普星期一上午在海湖庄园举行的记者会上就动武的决定辩称，古巴对美国构成直接威胁。他说，古巴一直在秘密推进一项武器计划，包括空中无人机、威胁性导弹和无人水下攻击系统，其中一些系统极其先进。他指出，古巴的武装无人机可在短短几分钟内飞抵美国。
 
@@ -898,7 +890,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 22:19｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/11477e3e30357fc055d66ea715ac6d007572e228c2f988dbb82a619aa9e39c0c?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日，美军对古巴发动袭击，哈瓦那造船厂严重受损。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F11477e3e30357fc055d66ea715ac6d007572e228c2f988dbb82a619aa9e39c0c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，美军对古巴发动袭击，哈瓦那造船厂严重受损。 （法新社）</em></p>
 
 古巴 国家主席迪亚斯—卡内尔证实， 美军空袭首都哈瓦那造成一人受伤 。古巴将竭尽所能避免军事冲突升级，但军队已全面进入战备状态，随时准备击退任何侵略。
 
@@ -910,9 +902,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 迪亚斯—卡内尔驳斥特朗普的说法，指“美国政府所用的借口完全是污蔑，毫无事实根据”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f6f6f5393831ca5dbeb9da8dd6e5dda98b315c9be0cefd64c4ce9898e7f12b76?w=800&ssl=1&quality=75"></div><p align="center"><em>空袭古巴引发共和党内部分歧 民主党议员促切断军费</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff6f6f5393831ca5dbeb9da8dd6e5dda98b315c9be0cefd64c4ce9898e7f12b76&q=75"></div><p align="center"><em>空袭古巴引发共和党内部分歧 民主党议员促切断军费</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/817bafa4767798ce700c7eca856dd33699b98510819680c647f645e4c3068e62?w=800&ssl=1&quality=75"></div><p align="center"><em>美监控古巴军备数月 前情报官员质疑无人机威胁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F817bafa4767798ce700c7eca856dd33699b98510819680c647f645e4c3068e62&q=75"></div><p align="center"><em>美监控古巴军备数月 前情报官员质疑无人机威胁</em></p>
 
 “古巴从未采购或研发用于攻击美国领土的进攻性武器，今后也不会这么做。”
 
@@ -936,7 +928,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 22:15｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3600d6bfba7552e549975ac1b27aa4f528b7a85ecff9fa11cc0b9fd8aac14edd?w=800&ssl=1&quality=70"></div><p align="center"><em>12月28日，美军对古巴发动袭击，军工综合体“哈瓦那造船厂”严重受损。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3600d6bfba7552e549975ac1b27aa4f528b7a85ecff9fa11cc0b9fd8aac14edd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，美军对古巴发动袭击，军工综合体“哈瓦那造船厂”严重受损。 （法新社）</em></p>
 
 美国 一名白宫高级官员透露，美国情报部门已监控 古巴 扩充军备的情况长达数月，古巴武器的规模和先进程度最终达到总统特朗普无法容忍的地步。
 
@@ -950,7 +942,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2&q=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49f84c0f90f19a8b1dab73b297fd28539198e3f2efb7419a8ad25865a64621b8?w=800&ssl=1&quality=75"></div><p align="center"><em>美国冷战以来多次军事干预拉丁美洲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49f84c0f90f19a8b1dab73b297fd28539198e3f2efb7419a8ad25865a64621b8&q=75"></div><p align="center"><em>美国冷战以来多次军事干预拉丁美洲</em></p>
 
 一名白宫高级官员告诉《华尔街日报》，古巴不大可能直接从其他国家大批采购无人机和导弹成品，更可能是分别采购制造这些武器所需的零部件。
 
@@ -976,7 +968,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 22:08｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/66cb474688fa11b8b5b85f4f974a1671917dbd257f39a31abf59b6693d7b44ec?w=800&ssl=1&quality=75"></div><p align="center"><em>5月22日，古巴共和国主席迪亚斯—卡内尔在哈瓦那出席抗议美国的集会。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F66cb474688fa11b8b5b85f4f974a1671917dbd257f39a31abf59b6693d7b44ec%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>5月22日，古巴共和国主席迪亚斯—卡内尔在哈瓦那出席抗议美国的集会。 （路透社）</em></p>
 
 美国总统 特朗普 星期一（12月28日）宣布， 美军对古巴首都哈瓦那的军事设施发动袭击 。这是美古两国自1959年古巴共产主义革命以来，长期紧张关系中的最新一起冲突。
 
@@ -1162,7 +1154,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 21:55｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef9f7097fd800a449f8d13b4921738ac87be33989e4f94ee9e6622b881a7dcaa?w=800&ssl=1&quality=75"></div><p align="center"><em>目前，SCEX尚未公布何时启动交易，也未披露届时将提供哪些加密资产的交易服务。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef9f7097fd800a449f8d13b4921738ac87be33989e4f94ee9e6622b881a7dcaa%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>目前，SCEX尚未公布何时启动交易，也未披露届时将提供哪些加密资产的交易服务。 （档案照片）</em></p>
 
 总部位于胡志明市的Sacom加密资产交易所（Sacom Crypto Asset Exchange，简称SCEX）已获得越南首个 加密货币 交易所运营执照。
 
@@ -1174,9 +1166,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 越南这次发放执照，还开启了为期六个月的过渡期，越南的加密货币投资者需在这期间将交易活动转移至持牌平台。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e55584548a22a6d3614f812e9687150c27c233ce66690aae5fa2d75cde764d3f?w=800&ssl=1&quality=75"></div><p align="center"><em>比特币腰斩市场持续低迷 加密货币ETF面临需求滑坡危机</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe55584548a22a6d3614f812e9687150c27c233ce66690aae5fa2d75cde764d3f&q=75"></div><p align="center"><em>比特币腰斩市场持续低迷 加密货币ETF面临需求滑坡危机</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6841d5bd0957f13afcf105ab9d3ad50e999c9767603824de8de3a4ce49d480b?w=800&ssl=1&quality=75"></div><p align="center"><em>腹背受敌比特币再迎考验 约90亿美元期权圣诞节到期</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6841d5bd0957f13afcf105ab9d3ad50e999c9767603824de8de3a4ce49d480b&q=75"></div><p align="center"><em>腹背受敌比特币再迎考验 约90亿美元期权圣诞节到期</em></p>
 
 SCEX成立于2025年9月，前身为“Loc Phat加密资产交易所”，股东包括越南券商LPS证券（LPS Securities，原名为LPBank证券）。
 
@@ -1192,7 +1184,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 *2026-12-28 21:19｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fea616ec04cb901e2a21a5320cd9e71a61a8a1a94bb577732c164fb6575d95f1?w=800&ssl=1&quality=75"></div><p align="center"><em>诺瓦克（图）透露，目前尚不清楚欧盟将如何替代从俄罗斯进口的液化天然气。他称欧洲停止采购的决定是“能源自杀”。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffea616ec04cb901e2a21a5320cd9e71a61a8a1a94bb577732c164fb6575d95f1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>诺瓦克（图）透露，目前尚不清楚欧盟将如何替代从俄罗斯进口的液化天然气。他称欧洲停止采购的决定是“能源自杀”。 （路透社）</em></p>
 
 俄罗斯副总理诺瓦克（Alexander Novak）星期一（12月28日）指出，随着欧盟从明年1月1日起实施针对俄罗斯天然气进口的禁运措施，俄罗斯将把 液化天然气 （LNG）的出口转向其他市场，不再供应欧洲。
 
@@ -1204,9 +1196,9 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 诺瓦克透露，目前尚不清楚欧盟将如何替代从俄罗斯进口的液化天然气。他称欧洲停止采购的决定是“能源自杀”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f17527865f0af8a0e7e85d3aeb5bf09337b89532d6645f43436618ac14306134?w=800&ssl=1&quality=75"></div><p align="center"><em>俄媒：俄罗斯下月启用远东输气线路 扩大对华供气</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff17527865f0af8a0e7e85d3aeb5bf09337b89532d6645f43436618ac14306134&q=75"></div><p align="center"><em>俄媒：俄罗斯下月启用远东输气线路 扩大对华供气</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ad74bebc05d93d796f5acb151588a7ff860428e6c729d8759342fa773392121d?w=800&ssl=1&quality=75"></div><p align="center"><em>未来13年对欧供气 美拟替代俄气填补缺口</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fad74bebc05d93d796f5acb151588a7ff860428e6c729d8759342fa773392121d&q=75"></div><p align="center"><em>未来13年对欧供气 美拟替代俄气填补缺口</em></p>
 
 诺瓦克在接受俄罗斯国有电视台“俄罗斯-24”（Rossiya-24）采访时表明：“我们不会因此受损。从2027年起，原本供应给欧洲的液化天然气将转向其他国家。相关安排已经就绪。”
 
@@ -1228,7 +1220,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 *2026-12-28 19:36｜李可爱*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e436e1a35277aba7bf926a9437addc113a8dc29c34c36f2d4f33d9459643b989?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe436e1a35277aba7bf926a9437addc113a8dc29c34c36f2d4f33d9459643b989%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 美国对古巴境内的军事设施发动了空袭，引发了全球股市的谨慎情绪，美市的交易气氛也转弱，导致美国华尔街股市主要股指期货在星期一（12月28日）走低。2026年的最后一个交易周，市场交投依然显得淡静。
 
@@ -1256,13 +1248,13 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 盘前活跃股按序：英伟达、闪迪、IREN Ltd、Strategy Inc和英特尔（Intel）。截稿时，这五只活跃股的股价全部退低。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/87b3a2df6f1d777c6d1d46bb7ea6173977fd53f620a566385b2d94f5ba31a5d7?w=800&ssl=1&quality=75"></div><p align="center"><em>对于关注小鹏汽车的投资者而言，短期内，投资者可以先看到的是之前预测的年底交货的数字是否能够兑现。至于图灵晶片能否成为小鹏汽车的另一项收入来源，要等它拿出量产和付费订单才能够确定。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F87b3a2df6f1d777c6d1d46bb7ea6173977fd53f620a566385b2d94f5ba31a5d7&q=75"></div><p align="center"><em>对于关注小鹏汽车的投资者而言，短期内，投资者可以先看到的是之前预测的年底交货的数字是否能够兑现。至于图灵晶片能否成为小鹏汽车的另一项收入来源，要等它拿出量产和付费订单才能够确定。（路透社）</em></p>
 
 新加坡消费者认识小鹏汽车，多半是从它的G6或X9电动车开始。不过，这家中资车商在今天宣布的新合作项目，显示该集团现在也开始瞄准跑物流的重型电动车辆，甚至是工业设备。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3cb39b2579ddd9b2e827f67f1a4acae8da9da4fcc5f3ec9adf35e0af25a1ef21?w=800&ssl=1&quality=75"></div><p align="center"><em>欧元近10年表现最差一年 兑新元低于1.39</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3cb39b2579ddd9b2e827f67f1a4acae8da9da4fcc5f3ec9adf35e0af25a1ef21&q=75"></div><p align="center"><em>欧元近10年表现最差一年 兑新元低于1.39</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c?w=800&ssl=1&quality=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
 
 根据小鹏汽车的宣布，它旗下负责自家晶片商业化的极睿智芯（Xenith Technology），已与斯年智驾（Senior Intelligent Driving）和均胜电子（Joyson Electronics）旗下的均联智行（Joynext），签署战略合作框架协议，利用小鹏自研的图灵AI晶片（Turing chip）开发重载运输的智能计算平台。
 
@@ -1286,7 +1278,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 *2026-12-28 18:53｜王阳发*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e726c9fd15f554d8679aae1d90a708ebce4ce50cde10fa309d4be61095d2c54?w=800&ssl=1&quality=75"></div><p align="center"><em>渣打银行下午约5时在脸书页面透露，银行的网上与手机银行服务暂时无法使用。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e726c9fd15f554d8679aae1d90a708ebce4ce50cde10fa309d4be61095d2c54%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>渣打银行下午约5时在脸书页面透露，银行的网上与手机银行服务暂时无法使用。 （档案照片）</em></p>
 
 渣打银行 （Standard Chartered Bank）的手机与网上银行服务星期一（12月28日）下午出状况，目前暂时无法使用。
 
@@ -1298,9 +1290,9 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 渣打银行暂停它在新加坡的网上和手机银行服务，是要在多个市场实施额外的网络安全管控措施。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/21f3cebc954e97f70acd6bb10e85c5c4f70eabb0d30aaf7ee234edaea3511293?w=800&ssl=1&quality=75"></div><p align="center"><em>金融领域接连出网安事故 分析：资产当下没受损仍须提防诈骗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F21f3cebc954e97f70acd6bb10e85c5c4f70eabb0d30aaf7ee234edaea3511293&q=75"></div><p align="center"><em>金融领域接连出网安事故 分析：资产当下没受损仍须提防诈骗</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c46b2131d04f85262fd49978f23858f9591f5abce026bc4d3ecbf394af89d6ef?w=800&ssl=1&quality=75"></div><p align="center"><em>渣打银行因“异常活动”中断数码银行服务 分析：中断持续情况极不寻常</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc46b2131d04f85262fd49978f23858f9591f5abce026bc4d3ecbf394af89d6ef&q=75"></div><p align="center"><em>渣打银行因“异常活动”中断数码银行服务 分析：中断持续情况极不寻常</em></p>
 
 《联合早报》已联系渣打银行，寻求进一步置评。
 
@@ -1320,7 +1312,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 *2026-12-28 18:53｜李涛*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4dc43e6580247e194294d920611e9250c681329a80986848edfbbc72c02fac2?w=800&ssl=1&quality=75"></div><p align="center"><em>数据显示，今年首三季我国商品与服务出口增长14.1%，私人消费却仅增长3.2%，远低于整体经济增速。有经济师指出，AI热潮属于资本密集型增长，没有直接转化为更多就业机会，或更高薪资。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa4dc43e6580247e194294d920611e9250c681329a80986848edfbbc72c02fac2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>数据显示，今年首三季我国商品与服务出口增长14.1%，私人消费却仅增长3.2%，远低于整体经济增速。有经济师指出，AI热潮属于资本密集型增长，没有直接转化为更多就业机会，或更高薪资。 （档案照片）</em></p>
 
 全球人工智能（AI）热潮推动我国经济取得多年来最快增长，但本地企业从AI投资中取得的回报仍不尽如人意。尽管超过八成员工经常使用AI，企业创造的实际业务成效却落后于区域同行；同时，采用AI后减少招聘和裁减人手的企业比率也明显上升。
 
@@ -1332,9 +1324,9 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 报告说：“AI热潮属于资本密集型增长。这并没有直接转化为更多就业机会，或更高薪资。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a?w=800&ssl=1&quality=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a&q=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c?w=800&ssl=1&quality=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
 
 波士顿咨询集团（BCG）旗下BCG X董事经理兼合伙人施特格曼（Hanno Stegmann）接受《联合早报》访问时说：“新加坡已赢得AI普及率竞赛，但还没有赢得价值竞赛。”
 
@@ -1384,7 +1376,7 @@ AI带来的经济红利在劳动力市场也呈现分化趋势。一方面，企
 
 *2026-12-28 18:43｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e3960c6f870909182a6b24270f673ef8c2411dd6a064143637677e26138a929?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e3960c6f870909182a6b24270f673ef8c2411dd6a064143637677e26138a929%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 伟合控股旗下两座客工宿舍接近满租，大士村客工宿舍（Tuas View Dormitory）和Pioneer Lodge入住率分别高达93%和96%。2026年上半年，客工宿舍营收同比增长50.8%至6330万元。
 
@@ -1396,9 +1388,9 @@ AI带来的经济红利在劳动力市场也呈现分化趋势。一方面，企
 
 下行风险包括2026年土地招标预计新增4万个客工宿舍供应、建筑成本上涨，以及高利率环境，或制约未来盈利增长。（FSM Global）
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f5cc79917544e64026dc315b490328c801fa0b8f2407a5ab4b53f05bd198abb?w=800&ssl=1&quality=75"></div><p align="center"><em>评股论经：星展对富旺朝维持买入评级 但下调目标价近27%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f5cc79917544e64026dc315b490328c801fa0b8f2407a5ab4b53f05bd198abb&q=75"></div><p align="center"><em>评股论经：星展对富旺朝维持买入评级 但下调目标价近27%</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/35f244b9248149ff67e3aeea97039eb1dfa177f460402225326621a5cb50058e?w=800&ssl=1&quality=75"></div><p align="center"><em>评股论经：建筑业需求稳健 分析师看好长运集团发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35f244b9248149ff67e3aeea97039eb1dfa177f460402225326621a5cb50058e&q=75"></div><p align="center"><em>评股论经：建筑业需求稳健 分析师看好长运集团发展</em></p>
 
 標籤：评股论经
 
@@ -1408,7 +1400,7 @@ AI带来的经济红利在劳动力市场也呈现分化趋势。一方面，企
 
 *2026-12-28 17:56｜张仕婷*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e73d215bcb415655cbca6f1a07ddb1a30ada03774824b610a8c5e91d01ddc098?w=800&ssl=1&quality=75"></div><p align="center"><em>星期一（12月28日）闭市时，新加坡海峡时报指数报4827.81点，微涨0.04%或2.11点。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe73d215bcb415655cbca6f1a07ddb1a30ada03774824b610a8c5e91d01ddc098%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>星期一（12月28日）闭市时，新加坡海峡时报指数报4827.81点，微涨0.04%或2.11点。 （档案照片）</em></p>
 
 年末交易清淡期间，市场情绪依然承压，美国国会上星期通过的全面限制晶片对华出口法案，导致半导体股下挫，亚太股市在2026年最后一个交易周首日普遍走低。
 
@@ -1420,9 +1412,9 @@ AI带来的经济红利在劳动力市场也呈现分化趋势。一方面，企
 
 至于海指能否将涨势延续至明年，则更多取决于基本面，尤其是本地银行能否在融资成本上升的情况下维持盈利韧性。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a?w=800&ssl=1&quality=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a&q=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd7c7768aca6082bb3bfddbc1a3a768d7997ff6dd8fbb142c036af6743895374?w=800&ssl=1&quality=75"></div><p align="center"><em>圣诞节后首个交易日 新加坡股市开盘下跌 三大银行股齐跌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd7c7768aca6082bb3bfddbc1a3a768d7997ff6dd8fbb142c036af6743895374&q=75"></div><p align="center"><em>圣诞节后首个交易日 新加坡股市开盘下跌 三大银行股齐跌</em></p>
 
 市场密切关注北京会如何采取反制措施。香港恒生指数下跌1.38%，创一个月来最大单日跌幅；沪深300指数和深证成指分别微跌0.07%和0.34%，科技股权重大的韩国股市和台湾股市分别下挫2.05%和0.45%。悉尼因假期休市。
 
@@ -1470,7 +1462,7 @@ Nagomi Capital投资管理主管村松一之说，中方任何反制措施，包
 
 *2026-12-28 17:33｜甘田*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/52f01fce275d13c80b11525ac6ef2380198239d08b7fd376f8085a7cc6388bcc?w=800&ssl=1&quality=75"></div><p align="center"><em>分析师受访时说，网络安全问题可能增加银行的经营成本，但市场已在一定程度上考虑这些风险。接下来，投资者更关注三大银行的盈利能否达到市场预期，以及财富管理业务和派息表现。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F52f01fce275d13c80b11525ac6ef2380198239d08b7fd376f8085a7cc6388bcc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>分析师受访时说，网络安全问题可能增加银行的经营成本，但市场已在一定程度上考虑这些风险。接下来，投资者更关注三大银行的盈利能否达到市场预期，以及财富管理业务和派息表现。 （档案照片）</em></p>
 
 新加坡 海峡时报指数 2026年先扬后抑，上半年一路高歌猛进， 9月首次站上5800点 ，随后大幅回调，年底在4800点水平徘徊。展望2027年，多家金融机构仍看好本地股市回升，最乐观的预测达6200点。
 
@@ -1482,9 +1474,9 @@ Nagomi Capital投资管理主管村松一之说，中方任何反制措施，包
 
 团队认为，本地股市经过一轮明显回调后，估值更具吸引力。新加坡经济保持韧性，加上证券市场发展计划（EQDP）带来的资金流入，有望支持股市回升。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/620ce4eeb8b312ad57181f3b7ec4aa9bb06427fcc4ff7d93a954d548457e6e87?w=800&ssl=1&quality=75"></div><p align="center"><em>摩根大通：亚细安股市明年上半年震荡 新加坡股市有望冲上6000点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F620ce4eeb8b312ad57181f3b7ec4aa9bb06427fcc4ff7d93a954d548457e6e87&q=75"></div><p align="center"><em>摩根大通：亚细安股市明年上半年震荡 新加坡股市有望冲上6000点</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d9cde7661962f6bef5008f5d331f29e1ac078454947bac2ed30a5fa1b5296bc3?w=800&ssl=1&quality=75"></div><p align="center"><em>摩根大通：新加坡海指2027年可达6000点 近期已折价</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd9cde7661962f6bef5008f5d331f29e1ac078454947bac2ed30a5fa1b5296bc3&q=75"></div><p align="center"><em>摩根大通：新加坡海指2027年可达6000点 近期已折价</em></p>
 
 星展集团研究团队则预测，海指2027年底可达5550点，并预计团队所追踪的本地上市公司2027财年盈利增长10.6%。
 
@@ -1524,7 +1516,7 @@ Nagomi Capital投资管理主管村松一之说，中方任何反制措施，包
 
 *2026-12-28 17:11｜黄丽芳*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b79a42435e9f54c9ac310b967bab46720fba8c5542bac5704d8fc069274a1df0?w=800&ssl=1&quality=75"></div><p align="center"><em>今年最后一季全球接连爆发科技中断与网安警报，凸显人工智能也带来前所未有的危机。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb79a42435e9f54c9ac310b967bab46720fba8c5542bac5704d8fc069274a1df0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>今年最后一季全球接连爆发科技中断与网安警报，凸显人工智能也带来前所未有的危机。 （路透社）</em></p>
 
 今年最后一季全球接连爆发科技中断与 网络安全 警报，凸显人工智能正带来前所未有的危机。
 
@@ -1536,9 +1528,9 @@ Nagomi Capital投资管理主管村松一之说，中方任何反制措施，包
 
 全球各地多个领域也正接连遭到网安袭击。《联合早报》带你一文看看近三个月主要的全球网安事件。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5a29469dc842dd72c1ceaeda24319c30c84f65006f43fbc0f12973aa383b9ad?w=800&ssl=1&quality=75"></div><p align="center"><em>本地机构接连遭AI工具攻击 警方已掌握海外涉案者身份</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5a29469dc842dd72c1ceaeda24319c30c84f65006f43fbc0f12973aa383b9ad&q=75"></div><p align="center"><em>本地机构接连遭AI工具攻击 警方已掌握海外涉案者身份</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c46b2131d04f85262fd49978f23858f9591f5abce026bc4d3ecbf394af89d6ef?w=800&ssl=1&quality=75"></div><p align="center"><em>渣打银行因“异常活动”中断数码银行服务 分析：中断持续情况极不寻常</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc46b2131d04f85262fd49978f23858f9591f5abce026bc4d3ecbf394af89d6ef&q=75"></div><p align="center"><em>渣打银行因“异常活动”中断数码银行服务 分析：中断持续情况极不寻常</em></p>
 
 印度银行12月24日向交易所报备侦测到数据外泄企图，怀疑少数客户凭证受损，随即暂停转账与新增收款人。此前印度国家银行疑遭网攻，导致数千名客户资料外泄。
 
@@ -2384,7 +2376,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 安微尼亚山医院上星期六（26日）首次在脸书发文披露这起网安事件，当时并未透露事件详情。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/15e8c462e4df3a9a9afb9a582ea256dcd16647f8389ee179bd0fd7ac0bd78cb1?w=800&ssl=1&quality=75"></div><p align="center"><em>安微尼亚山医院系统出现网安问题 院方正调查</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15e8c462e4df3a9a9afb9a582ea256dcd16647f8389ee179bd0fd7ac0bd78cb1&q=75"></div><p align="center"><em>安微尼亚山医院系统出现网安问题 院方正调查</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F656cb15438373d8f3cd41a9f7d4804481784d4d25cf44c5ae9d31158a806acd1&q=75"></div><p align="center"><em>两个月逾30家公司机构遭网袭 我国提高警戒 个资保护委会加强执法</em></p>
 
@@ -2422,7 +2414,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd9e7536a0e3231964ba2e38e8efa077452a564abea741bfd1051564251d70921&q=75"></div><p align="center"><em>10年职场风向转变 白领饭碗哪儿去了?</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/730bb72c368bb657219a4d73b8d2a2f2f75cec9c63a20be8c1b6e2d15e376507?w=800&ssl=1&quality=75"></div><p align="center"><em>重返职场率回温 初级白领被裁找工压力仍大</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F730bb72c368bb657219a4d73b8d2a2f2f75cec9c63a20be8c1b6e2d15e376507&q=75"></div><p align="center"><em>重返职场率回温 初级白领被裁找工压力仍大</em></p>
 
 人力部最新数据显示， 我国总裁员人数连续五季攀升，今年第三季达4890人 。其中，PMET占4260人或87.1%，正趋近2020年第三季、冠病疫情期间4550人的高点。
 
@@ -2612,7 +2604,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb69126c93bb7cb694e45543cf0f5ce68fdd7de8d725c433801f9ed289abf5c88&q=75"></div><p align="center"><em>马来亚银行新加坡分行发生网安事件 138名客户损失22万7000元</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5a29469dc842dd72c1ceaeda24319c30c84f65006f43fbc0f12973aa383b9ad?w=800&ssl=1&quality=75"></div><p align="center"><em>本地机构接连遭AI工具攻击 警方已掌握海外涉案者身份</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5a29469dc842dd72c1ceaeda24319c30c84f65006f43fbc0f12973aa383b9ad&q=75"></div><p align="center"><em>本地机构接连遭AI工具攻击 警方已掌握海外涉案者身份</em></p>
 
 客户郑德顺（70岁，退休者）说，他将全部存款都存在马来亚银行。虽然没有接获银行通知，但看到新闻后，还是立即到银行的自动提款机查询余额，所幸存款没有减少。他说，自己在马来西亚还有家人，经常需要汇款，使用马来亚银行比较方便；因此，虽然担心日后再发生类似事件，他仍不打算换银行。
 
@@ -2636,7 +2628,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 *2026-12-28 15:08｜姚可嘉*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/508eb79c47ed4fb67c5aa05fba83654d50dce9905fe0b0cc10c92794999e938c?w=800&ssl=1&quality=75"></div><p align="center"><em>本地博客余澎杉的案子定在明年3月18日进行认罪聆讯。 （海峡时报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F508eb79c47ed4fb67c5aa05fba83654d50dce9905fe0b0cc10c92794999e938c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>本地博客余澎杉的案子定在明年3月18日进行认罪聆讯。 （海峡时报）</em></p>
 
 早前因涉嫌在网上发表挑起种族对立及涉及儿童性行为的不当言论而被控，本地博客余澎杉的案件定于2027年3月进行认罪聆讯。
 
@@ -2646,9 +2638,9 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 余澎杉早前在美国被驱逐出境，今年3月20日在樟宜机场被中央人力局逮捕，同日在国家法院被控三项抵触《国民服役征召法令》的罪名。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2f6f6797a015e125563c80bda97e9bc51417597da524c94052fe840c341a6341?w=800&ssl=1&quality=75"></div><p align="center"><em>涉发表挑起种族对立及鼓吹儿童性行为言论 余澎杉被加控四罪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f6f6797a015e125563c80bda97e9bc51417597da524c94052fe840c341a6341&q=75"></div><p align="center"><em>涉发表挑起种族对立及鼓吹儿童性行为言论 余澎杉被加控四罪</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0c5873274c9c00f01d9194af6f36b9313fa706e426d84a55acc86b0951f3b3d8?w=800&ssl=1&quality=75"></div><p align="center"><em>涉发表挑起种族对立及涉儿童不当言论 余澎杉将被控</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c5873274c9c00f01d9194af6f36b9313fa706e426d84a55acc86b0951f3b3d8&q=75"></div><p align="center"><em>涉发表挑起种族对立及涉儿童不当言论 余澎杉将被控</em></p>
 
 控状指余澎杉没在服役前报到进行身体检查，长达9年10个月又26天；以及在没持有出境准证的情况下出国，合计约9年7个月又11天。
 
@@ -2670,7 +2662,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 *2026-12-28 15:03｜姚进顺*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a37e9f443e6e49c4642e7e334f8599a5b0c45c077deee0f18fdc15763feb1272?w=800&ssl=1&quality=75"></div><p align="center"><em>今年1月3日，执法人员在巴西班让扫描站检查一个20英尺长的入境集装箱时，起获902包大麻，重约509公斤。 （中央肃毒局提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa37e9f443e6e49c4642e7e334f8599a5b0c45c077deee0f18fdc15763feb1272%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>今年1月3日，执法人员在巴西班让扫描站检查一个20英尺长的入境集装箱时，起获902包大麻，重约509公斤。 （中央肃毒局提供）</em></p>
 
 新加坡 中央肃毒局 主导一项跨国执法行动，联手英国和泰国执法机构重创一个 贩毒 网络，三国共起获约1.27公吨 大麻 ，七人在英国落网。
 
@@ -2680,19 +2672,19 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 参与行动的海外执法机构包括英国的内政部国际业务部门、边境部队和西米德兰兹区域有组织犯罪小组，以及泰国肃毒委员会办公室。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6bf331fa280baff5d4e708ba575fb1b9c4df0bd5d7be61a0d17775697840a57?w=800&ssl=1&quality=75"></div><p align="center"><em>当局在一个入境新加坡的20英尺集装箱中起获大麻。（中央肃毒局提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6bf331fa280baff5d4e708ba575fb1b9c4df0bd5d7be61a0d17775697840a57&q=75"></div><p align="center"><em>当局在一个入境新加坡的20英尺集装箱中起获大麻。（中央肃毒局提供）</em></p>
 
 今年1月3日， 移民与关卡局 和肃毒局人员在巴西班让扫描站检查一个20英尺长的入境集装箱时， 起获902包大麻，重约509公斤 。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd96e8763a8534867313103009d276e715c7a83c07883c58a839ba29d93e2750?w=800&ssl=1&quality=75"></div><p align="center"><em>试图走私1407克海洛英入境 24岁马国男子大士关卡被捕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd96e8763a8534867313103009d276e715c7a83c07883c58a839ba29d93e2750&q=75"></div><p align="center"><em>试图走私1407克海洛英入境 24岁马国男子大士关卡被捕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e17f00736f764d244290df01d9867ae05ed228318b8635cb11bcd95e8cc0c6db?w=800&ssl=1&quality=75"></div><p align="center"><em>巴西班让扫描站截获近400公斤大麻 藏乳胶手套箱拟经新加坡转运</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe17f00736f764d244290df01d9867ae05ed228318b8635cb11bcd95e8cc0c6db&q=75"></div><p align="center"><em>巴西班让扫描站截获近400公斤大麻 藏乳胶手套箱拟经新加坡转运</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4a61d7d385f6dceafb6969ad09c5d06a25a1d17eee6964433c82d143834d456f?w=800&ssl=1&quality=75"></div><p align="center"><em>肃毒局人员从集装箱内起获装有大麻的箱子。（中央肃毒局提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4a61d7d385f6dceafb6969ad09c5d06a25a1d17eee6964433c82d143834d456f&q=75"></div><p align="center"><em>肃毒局人员从集装箱内起获装有大麻的箱子。（中央肃毒局提供）</em></p>
 
 肃毒局调查后证实，这批大麻并非供应本地市场，而是经由新加坡转运往英国。肃毒局随即与英国执法机构展开跨境合作， 英国当局于2月25日截获另一个装有约412公斤大麻的集装箱 。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/327dfb837d3b374ed6109552ca9576e41d4dd17dff4492b3c795f436e9c45ed6?w=800&ssl=1&quality=75"></div><p align="center"><em>英国当局今年2月25日截获一个运往英国的集装箱，从中起获约412公斤大麻。（中央肃毒局提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F327dfb837d3b374ed6109552ca9576e41d4dd17dff4492b3c795f436e9c45ed6&q=75"></div><p align="center"><em>英国当局今年2月25日截获一个运往英国的集装箱，从中起获约412公斤大麻。（中央肃毒局提供）</em></p>
 
 英国执法人员随后展开行动，再起获一批大麻，并逮捕七人。英国当局目前也正采取行动，追讨犯罪所得。
 
@@ -2720,7 +2712,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 *2026-12-28 14:57｜黄慧君*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/6fdef2a865a3a67dd90c0787753f95d1c57361a7c17b2578d242327ffcc932c5?w=800&ssl=1&quality=55"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F6fdef2a865a3a67dd90c0787753f95d1c57361a7c17b2578d242327ffcc932c5%3Fo%3Dzbimg%26oloc%3Dse&q=40"></div>
 
 一辆黑色电单车倒在路旁草坪，周围散落着电单车碎片，前轮也已脱落。 （取自脸书）
 
@@ -2730,7 +2722,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 根据哥打丁宜警区在脸书上载的现场照片可见，一辆黑色电单车倒在路旁草坪，周围散落着电单车碎片，前轮也已脱落。此外，路面上摆放了多个交通锥，当局人员在路旁展开调查。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/bf332e94b6cf7d008580982458e91e2ea232b05d5f43491a42f9aa1fa4dad7a5?w=800&ssl=1&quality=75"></div><p align="center"><em>路面上摆放了多个交通锥，当局人员在路旁展开调查。（取自脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fbf332e94b6cf7d008580982458e91e2ea232b05d5f43491a42f9aa1fa4dad7a5&q=75"></div><p align="center"><em>路面上摆放了多个交通锥，当局人员在路旁展开调查。（取自脸书）</em></p>
 
 哥打丁宜警区主任尤索夫奥斯曼警监告诉记者，事故涉及两辆电单车，其中一辆是24岁狮城女大学生的本田CB400型电单车，后座载着一名30岁马国女子；另一辆则属于一名身份未明的马国男子。事故发生后，24岁狮城女大学生和马国男子身体多处受伤，当场宣告不治。至于后座的30岁马国女乘客则身受重伤，目前仍在柔佛新山苏丹后阿米娜医院治疗。
 
@@ -2744,7 +2736,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 *2026-12-28 14:41｜黄于殷*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/830f67684f73d48f5d71ee6e97bb52036ff9f59b027c88f09652cb9c3886fd30?w=800&ssl=1&quality=75"></div><p align="center"><em>郭女士将男子的照片打印出来，张贴在摊位外及咖啡店周围。 （徐颖荃摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F830f67684f73d48f5d71ee6e97bb52036ff9f59b027c88f09652cb9c3886fd30%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>郭女士将男子的照片打印出来，张贴在摊位外及咖啡店周围。 （徐颖荃摄）</em></p>
 
 男子两次“光顾”西餐摊，下单后出示假的转账截图，却不领走食物。其中一次，男子还戴上假发“变装”隐藏身份，导致摊主损失近60元，气得报警追究。
 
@@ -2756,9 +2748,9 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 郭女士说，起初以为男子只是忘记取餐，没想到圣诞节当天晚上8时，男子竟再次光顾。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/947eb2eeac3a9172d468f4a08a6b090787d61f257a83e2ed0afe73c13e59edc7?w=800&ssl=1&quality=75"></div><p align="center"><em>恶搞同行广告 割花组屋电梯墙壁 装修商监四天</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F947eb2eeac3a9172d468f4a08a6b090787d61f257a83e2ed0afe73c13e59edc7&q=75"></div><p align="center"><em>恶搞同行广告 割花组屋电梯墙壁 装修商监四天</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/305a21f6486b4fd6edafcb47f3ae888882e949d4722e037024c1eec052f0fccd?w=800&ssl=1&quality=75"></div><p align="center"><em>涉夜闯313@Somerset餐馆砸桌椅 两男子助警调查</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F305a21f6486b4fd6edafcb47f3ae888882e949d4722e037024c1eec052f0fccd&q=75"></div><p align="center"><em>涉夜闯313@Somerset餐馆砸桌椅 两男子助警调查</em></p>
 
 “这一次，他戴上了假发，员工一时没认出来。他同样点了两份火腿起司煎蛋和一份鸡排，还要求加香肠，总共应支付31.5元。”
 
@@ -2777,6 +2769,32 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 完整报道，请翻阅2026年12月28日的《新明日报》。
 
 標籤：恶作剧、民生民声、西餐、咖啡店
+
+
+---
+### 台民调：逾四成希望2028政党轮替 绿营认同度仍高于蓝白
+
+*2026-12-28 16:12｜联合早报*
+
+星期一（12月28日）公布的台湾蓝营民调显示，超过四成的民众希望在2028年看到政党轮替，但执政的民进党认同百分比仍高于蓝白两党总和。
+
+综合台湾TVBS新闻网和三立新闻网报道，国民党立法院党团星期一公布委托艾普罗行销市场研究公司执行的民调结果。
+
+民调显示，被问及“距离2028年总统大选还有一年多，请问您比较希望‘民进党继续执政’，还是‘换党做做看（政党轮替）’”时，42.6%的民众希望换党做做看，35%希望民进党继续执政。
+
+在政党认同度方面，国民党为17.4％，民众党13.9％，两党总和百分比（31.3%）还是不如民进党的34.4%。
+
+国民党立委罗智强同日在脸书发文称，他成立的“新国会智库”公布了这份民调，并坦言国民党目前处于非常低迷的状态。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f6ecd82681bc8443d597abd8512109bfb1169146b0e52bfcfd2bc04447286ec&q=75"></div><p align="center"><em>国民党选后陷内忧 郑丽文卢秀燕密会强调“绝不会被外界见缝插针”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c310b5e0b1bde47c2fb48302b9c1e4850084b95c8d6e79e0cb87ee631d7eb25&q=75"></div><p align="center"><em>韩咏红：中国国民党的“倒郑”浪潮</em></p>
+
+罗智强写道：“这份民调告诉我们，民心思变，多数民众、甚至年轻人都对民进党的执政感到不满意，希望能换党做做看。但这并不代表，在野党就能接住希望政党轮替的民意。”
+
+罗智强认为，目前国民党内纷纷扰扰，蓝白间也有意见不一致；要接住民意，国民党还需要更努力。他也强调，国民党与民众党没有分裂的空间，必须要合作。
+
+標籤：民调、国民党、民进党、台湾民进党、民众党、台湾民众党、中国国民党、罗智强
 
 
 ---
@@ -2850,7 +2868,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 卢秀燕提到，国民党在今年地方选举中提出反废死公投被中选会否决，台南杀警案凶手由死刑改判无期徒刑，让死刑议题再引发社会讨论，因此建议国民党在2028年总统选举时再提出反废死公投，并呼吁中央不要施压中选会，剥夺人民公投的权利。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc85421a7da4aa369f8467c2fd03d431a85f5dfcc55818f33b97c6b9fd866c6d?w=800&ssl=1&quality=75"></div><p align="center"><em>卢秀燕提议蓝白若赢得2028年大选可考虑联合执政</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc85421a7da4aa369f8467c2fd03d431a85f5dfcc55818f33b97c6b9fd866c6d&q=75"></div><p align="center"><em>卢秀燕提议蓝白若赢得2028年大选可考虑联合执政</em></p>
 
 卢秀燕上星期五（12月25日）卸任八年台中市长职务，启用新的中部办公室，随即宣布展开“听台湾之旅”，首站选择故乡基隆，并在上星期六（12月26日）与国民党籍基隆市长谢国樑等人会面交流。
 
@@ -3130,37 +3148,11 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 
 ---
-### 台外交部称特朗普涉台错误言论无助台美超级智慧供应链
-
-*2026-12-28 11:35｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4411b8cecd2fa9daff024c6f45263181913993e7cdc679ede99944c6f6833e8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾外交部称，美国总统特朗普的涉台错误言论，无助台美超级智慧（Super Intelligence，简称SI）供应链。图为台北市天际线，包括地标建筑台北101，以及松山机场，摄于今年2月。 （路透社档案照）</em></p>
-
-美国总统特朗普星期天（12月27日）警告限制晶片出口的立法可能让中国大陆进攻台湾变得“不可避免”，并提到全球几乎所有先进人工智能（AI）晶片都在台湾制造，但台湾“仍被视为中国的一部分”。对此，台湾外交部回应称，特朗普的错误言论无助台美超级智慧（Super Intelligence，简称SI）供应链。
-
-据台湾外交部星期一（12月28日）在官网发布的消息，台湾与美国等民主供应链国家密切协作，近年更透过关税谈判与投资备忘录，扩大对美投资，双方形成共生伙伴关系。这一密切合作关系在台湾积极拓展全球布局的同时，更促进美国的再工业化，为美国社会带来高品质就业机会，确立台美在尖端科技上的互补优势。
-
-台外交部指出，正如外交部长林佳龙近期在美国外交事务期刊专文论述“美国的AI壮志需要台湾协力促成”，台湾有能力有意愿维护彼此的共生关系，也呼吁供应链伙伴共同投注心力、强化合作。上述错误言论无助于台美共同确保SI民主供应链的全球领先地位。
-
-外交部再次强调，“中华民国台湾”与中华人民共和国不仅互不隶属，“中华人民共和国也从未统治过台湾”；全世界最先进的半导体，主要来自热爱自由、勤奋努力并且充满创意活力的民主台湾，“台湾就是台湾”、“Made in Taiwan就是在台湾制造”。
-
-美国总统特朗普星期天改口称不会签署针对中国的晶片出口管制法案，距其此前表态将签署仅隔数日。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f42f304603e8fe0c28e7b4eb3514272a9ec78d51c4f6b1852a27a3741ee7ef3&q=75"></div><p align="center"><em>特朗普改口拒签晶片管制法案 警告恐掀第三次世界大战</em></p>
-
-据美国新闻网站Axios披露，白宫在假期期间以特朗普名义向国会共和党议员发出讯息，警告限制晶片出口的立法可能引发第三次世界大战，甚至称中国大陆进攻台湾已变得“不可避免”。
-
-在晶片与台湾议题上，特朗普在社媒上辩称切断对中国的晶片供应缺乏意义，因为全球几乎所有先进AI晶片都在台湾制造。他并称，台湾“无论你喜不喜欢，都被所有人视为中国的一部分”。
-
-標籤：中美科技战、中美关系、台湾、晶片
-
-
----
 ### 德国西部公寓楼爆炸倒塌 至少一死四伤
 
 *2026-12-28 18:35｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/128b989e31f74b9725baeb7a7658b4013ca8d2c6fcb000102bfd7c2077fd8884?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日，德国西部城市勒沃库森的一栋建筑在夜间倒塌，救援人员携搜救犬在废墟中搜寻幸存者。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F128b989e31f74b9725baeb7a7658b4013ca8d2c6fcb000102bfd7c2077fd8884%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，德国西部城市勒沃库森的一栋建筑在夜间倒塌，救援人员携搜救犬在废墟中搜寻幸存者。 （法新社）</em></p>
 
 德国西部一栋公寓楼星期一凌晨 发生爆炸后倒塌 ，造成至少一人死亡、四人受伤，另有多人失踪。救援人员仍在废墟中搜寻生还者。
 
@@ -3172,9 +3164,9 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 约300名应急人员在现场参与救援，包括提供紧急心理辅导的人员。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a7097483e5c26801527c7bc351b7281abd6e0d5dc48624c892fc9550671e423b?w=800&ssl=1&quality=65"></div><p align="center"><em>纽约布鲁克林三层公寓倒塌 致至少1死10伤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa7097483e5c26801527c7bc351b7281abd6e0d5dc48624c892fc9550671e423b&q=55"></div><p align="center"><em>纽约布鲁克林三层公寓倒塌 致至少1死10伤</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4fcb677bf8053533919af6c677687b288877022103a44359090a939bc6187ad4?w=800&ssl=1&quality=75"></div><p align="center"><em>加沙公寓楼深夜倒塌 至少20人死亡近100人受困废墟下</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4fcb677bf8053533919af6c677687b288877022103a44359090a939bc6187ad4&q=75"></div><p align="center"><em>加沙公寓楼深夜倒塌 至少20人死亡近100人受困废墟下</em></p>
 
 救援人员出动搜救犬，并用手和镐头挖掘废墟，搜寻生还者。当局也调来起重机，移走沉重的混凝土碎块。事发现场星期一上午仍不断冒烟，附近建筑内的居民已疏散。
 
@@ -3202,7 +3194,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 谈及俄方接下来将采取什么行动时，他说：“目前须先弄清楚事情的细节，我们的相关部门正在处理。之后，我们才会决定如何回应。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ee91cc9942af3a7862f0627457d43a2e61dcd4fe66548a700bc5d97f7837a288?w=800&ssl=1&quality=75"></div><p align="center"><em>美军出动F-35空袭古巴 暂无进一步打击计划</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fee91cc9942af3a7862f0627457d43a2e61dcd4fe66548a700bc5d97f7837a288&q=75"></div><p align="center"><em>美军出动F-35空袭古巴 暂无进一步打击计划</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1&q=75"></div><p align="center"><em>特朗普：古巴独裁政权不应继续存在</em></p>
 
@@ -3230,7 +3222,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 *2026-12-28 18:14｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9d42617d63d314c1dcea75a43024ce74133c99de5c446be5e1658a40ec9c2003?w=800&ssl=1&quality=75"></div><p align="center"><em>1月5日，委内瑞拉总统马杜罗遭美军抓捕后，被押送至美国纽约。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d42617d63d314c1dcea75a43024ce74133c99de5c446be5e1658a40ec9c2003%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>1月5日，委内瑞拉总统马杜罗遭美军抓捕后，被押送至美国纽约。 （彭博社）</em></p>
 
 美国总统特朗普星期一（12月28日）宣布 对古巴发动军事打击 。事实上，美国军事干预拉丁美洲由来已久。
 
@@ -3244,7 +3236,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1&q=75"></div><p align="center"><em>特朗普：古巴独裁政权不应继续存在</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4c467451d35674e078d1ddae79605780ed99d2207e013fb0b85f4142bc8f78e?w=800&ssl=1&quality=75"></div><p align="center"><em>美国会对古巴动武吗？五点看懂美古紧张局势</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa4c467451d35674e078d1ddae79605780ed99d2207e013fb0b85f4142bc8f78e&q=75"></div><p align="center"><em>美国会对古巴动武吗？五点看懂美古紧张局势</em></p>
 
 1961年4月15日至19日，1400名由美国中央情报局出资和训练的反卡斯特罗武装分子，试图在距离古巴首都哈瓦那250公里的猪湾登陆，但未能推翻卡斯特罗领导的共产主义政府。
 
@@ -3290,7 +3282,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 *2026-12-28 18:10｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dac54ac1d2db5829abf1e47d52cbba875d4557c9ddb3c8a610ee58561f16ab40?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日，美军空袭古巴后，首都哈瓦那一片平静，笼罩在夜色中。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdac54ac1d2db5829abf1e47d52cbba875d4557c9ddb3c8a610ee58561f16ab40%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，美军空袭古巴后，首都哈瓦那一片平静，笼罩在夜色中。 （路透社）</em></p>
 
 古巴 政府 谴责美国发动空袭 ，指美方的侵略行径违反国际法。古巴驻西班牙大使则强调，面对美国的侵略，古巴将行使正当防卫权。
 
@@ -3334,7 +3326,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 *2026-12-28 17:56｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ef184314cb6e64553aa317b78219672f64a493bb2bacae5346e8d288d3b3549?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗此前多次表明，除非美方满足七项条件，否则伊朗不会解除对霍尔木兹海峡的通行限制，也不会恢复与美国的谈判。这些条件包括各条战线全面停火、美国解除对伊朗港口的海上封锁和石油出口制裁，以及解冻伊朗的海外资产。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ef184314cb6e64553aa317b78219672f64a493bb2bacae5346e8d288d3b3549%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>伊朗此前多次表明，除非美方满足七项条件，否则伊朗不会解除对霍尔木兹海峡的通行限制，也不会恢复与美国的谈判。这些条件包括各条战线全面停火、美国解除对伊朗港口的海上封锁和石油出口制裁，以及解冻伊朗的海外资产。 （路透社）</em></p>
 
 伊朗 否认迟迟未回应 美国 提出的直接会谈邀请，并指美方要求在首阶段谈判中排除解除制裁和经济封锁的议题，等同于为谈判设下极为苛刻的先决条件。
 
@@ -3348,7 +3340,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a647920191c2b0c35fef4141278ade27275d8601b5f88bf01bbf5b9e8eff9bd&q=75"></div><p align="center"><em>战事挤压财政 伊朗明年预算优先强军</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5028214ff44091d9e0b6db92d86f31d1494782906f3763ea39fd31eed9c9e666?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗高官称万斯提议美伊直接会谈 打破外交僵局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5028214ff44091d9e0b6db92d86f31d1494782906f3763ea39fd31eed9c9e666&q=75"></div><p align="center"><em>伊朗高官称万斯提议美伊直接会谈 打破外交僵局</em></p>
 
 “这意味着什么？这意味着设下了一个极为苛刻的先决条件。”
 
@@ -3380,7 +3372,7 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 
 *2026-12-28 17:23｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/604ac5e28130c7684962c183608a577f20e9951ccbc9d99b85a9e8ac6dfb16d9?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日，孟加拉国前总理哈西娜在印度的一个边境口岸遭孟加拉当局拒绝入境。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F604ac5e28130c7684962c183608a577f20e9951ccbc9d99b85a9e8ac6dfb16d9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，孟加拉国前总理哈西娜在印度的一个边境口岸遭孟加拉当局拒绝入境。 （路透社）</em></p>
 
 流亡印度的孟加拉国前总理哈西娜回国受阻后，表示下月将再次尝试回国。不过，她的儿子透露，在孟加拉政府更迭前，母亲不太可能再尝试回国。
 
@@ -3392,9 +3384,9 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 
 “这是她为争取回国所做的最重要一次尝试，显然他们已竭尽全力阻止她。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aeda312ae655b9f6995de6b0019678a5146daf0deeb5a3b6901aff35f9d51356?w=800&ssl=1&quality=75"></div><p align="center"><em>孟加拉流亡前总理哈西娜重申将回国 政府斥政治作秀</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faeda312ae655b9f6995de6b0019678a5146daf0deeb5a3b6901aff35f9d51356&q=75"></div><p align="center"><em>孟加拉流亡前总理哈西娜重申将回国 政府斥政治作秀</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/519e6b5d12555ff3b5371271b74371b86b92f932e69997fb8aa85460ecbb7029?w=800&ssl=1&quality=75"></div><p align="center"><em>孟加拉前总理哈西娜试图经印度边境回国受阻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F519e6b5d12555ff3b5371271b74371b86b92f932e69997fb8aa85460ecbb7029&q=75"></div><p align="center"><em>孟加拉前总理哈西娜试图经印度边境回国受阻</em></p>
 
 受询及哈西娜近期是否会再次尝试回国，瓦吉德说：“不会，反正这么做也毫无意义。”
 
@@ -3426,7 +3418,7 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 
 *2026-12-28 17:15｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/620626ee89ebcd94eadfbfc7a2d51c3a46ddbe44f1041c8da71cc2e55c839f55?w=800&ssl=1&quality=75"></div><p align="center"><em>二维码收款无需安装昂贵的刷卡设备，让街边摊等小商户也能以较低成本接受数码付款。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F620626ee89ebcd94eadfbfc7a2d51c3a46ddbe44f1041c8da71cc2e55c839f55%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>二维码收款无需安装昂贵的刷卡设备，让街边摊等小商户也能以较低成本接受数码付款。 （档案照片）</em></p>
 
 （纽约美联电）从亚洲街头的小餐馆到拉丁美洲的酒吧，越来越多小商户正通过二维码和电子钱包收款。随着冠病疫情后旅游复苏与智能手机普及，无现金支付正协助新兴经济体的商家争取更多本地顾客和游客。
 
@@ -3438,9 +3430,9 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 
 此外，政府也推动全国二维码支付系统，并通过电子钱包发放补贴，也加快了无现金支付的普及。印尼虽仍有大批人口没有银行户头，但已有约5000万商户使用全国二维码支付系统，连农村小摊贩也接受扫码付款。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3224f14e94d00dbe2308331907bca8f318f22f759a28f9eb1d69d9843db8a9c2?w=800&ssl=1&quality=75"></div><p align="center"><em>张锦强：网络攻击已堪比天灾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3224f14e94d00dbe2308331907bca8f318f22f759a28f9eb1d69d9843db8a9c2&q=75"></div><p align="center"><em>张锦强：网络攻击已堪比天灾</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/99e1dc51a4e2aff8b97ee22a17988f2d64e2297e79633038a9b0fd8e084a22d8?w=800&ssl=1&quality=75"></div><p align="center"><em>钞票摸不到 花钱轻飘飘 阿尔法一代财商怎样教？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F99e1dc51a4e2aff8b97ee22a17988f2d64e2297e79633038a9b0fd8e084a22d8&q=75"></div><p align="center"><em>钞票摸不到 花钱轻飘飘 阿尔法一代财商怎样教？</em></p>
 
 跨境支付互通则进一步扩大了使用范围。随着不同国家的电子钱包、手机银行和二维码支付逐步对接，游客也能使用熟悉的支付工具消费，省去兑换和携带现金的不便。
 
@@ -3458,7 +3450,7 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 
 *2026-12-28 17:01｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bd8848c5db81d5372a8373eb297ebb939eaa1213c779457879836038c35bd894?w=800&ssl=1&quality=75"></div><p align="center"><em>这张图片的左图为美国总统特朗普，右图为古巴总统迪亚斯—卡内尔。特朗普说，美军无意再对古巴发动袭击。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbd8848c5db81d5372a8373eb297ebb939eaa1213c779457879836038c35bd894%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>这张图片的左图为美国总统特朗普，右图为古巴总统迪亚斯—卡内尔。特朗普说，美军无意再对古巴发动袭击。 （法新社）</em></p>
 
 美国总统特朗普透露， 美军空袭古巴首都哈瓦那 前数小时，美方已与古巴领导层联系，告知对方美国将采取军事行动。
 
@@ -3542,7 +3534,7 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F64c7f2b194e48c3ee886e394dc5a3d878bdef8b4f161a90988eadf2591f22fb4&q=75"></div><p align="center"><em>特朗普称美军精准打击古巴 摧毁军事设施</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ee91cc9942af3a7862f0627457d43a2e61dcd4fe66548a700bc5d97f7837a288?w=800&ssl=1&quality=75"></div><p align="center"><em>美军出动F-35空袭古巴 暂无进一步打击计划</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fee91cc9942af3a7862f0627457d43a2e61dcd4fe66548a700bc5d97f7837a288&q=75"></div><p align="center"><em>美军出动F-35空袭古巴 暂无进一步打击计划</em></p>
 
 特朗普也抨击古巴政府，与其花钱购置武器，不如专注于帮助古巴人民。
 
@@ -3584,7 +3576,7 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 
 美国会对古巴动武吗？五点看懂美古紧张局势
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4c467451d35674e078d1ddae79605780ed99d2207e013fb0b85f4142bc8f78e?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa4c467451d35674e078d1ddae79605780ed99d2207e013fb0b85f4142bc8f78e&q=75"></div>
 
 古巴一再否认对美国构成威胁，暂未就美军发动空袭作出回应。
 

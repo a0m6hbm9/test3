@@ -458,7 +458,7 @@
 
 *2026-12-28 09:22*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/530558.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F530558.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月27日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦总统萨德尔·扎帕罗夫就代孕问题表态，指出必须检查法律遵守情况、查明许可证发放情况并弄清有多少儿童被非法运往国外。他在社交媒体上向同胞发表的讲话中作出上述表示。总统还通报，总检察长因对法律执行监督不力受到训诫。
 
@@ -524,47 +524,85 @@
 
 
 ---
-### 别克舍夫呼吁卫生部明确对保健品广告的立场
+### 最高议会三读通过水烟馆活动监管法案
 
-*2026-12-24 16:13*
+*2026-12-24 16:18*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__Cw8tW1n.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__OhFmsIf.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
-（比什凯克，12月24日，卡巴尔通讯社） 据吉尔吉斯斯坦最高议会消息，议员达斯坦·别克舍夫在12月24日的议会会议上呼吁卫生部就生物活性添加剂（保健品）及可能对其广告实施的限制形成明确立场。
+据吉尔吉斯斯坦最高议会新闻处消息，最高议会议员12月24日在议会会议上三读通过了旨在完善水烟馆活动法律监管的法案。
 
-讨论中，议员询问卫生部副部长努尔别克·布库耶夫是否存在证实保健品益处或危害的科学研究。
+（比什凯克，12月24日，卡巴尔通讯社）
 
-据副部长介绍，吉尔吉斯斯坦不开展此类研究，因为该国不生产保健品。同时他指出，生产商提交其产品研究结果，这些结果可在公开来源中找到。
+该文件由内阁总理提出。财政、预算、企业和竞争发展委员会主席阿尔滕别克·库代别尔季耶夫介绍了法案信息。
 
-别克舍夫质疑此类研究的客观性，指出它们可能带有广告性质。他还关注到，禁止广告不会使添加剂本身消失，其推广可能转入医疗环境。
+文件规定对违法行为法典以及许可审批制度法和保护公民健康免受烟草和尼古丁消费后果影响法进行修改。
 
-议员指出，一些医生现在就在向患者推荐保健品，尽管它们不是药品。据他介绍，存在一种风险：实施限制后，公司可能开始通过医务人员推广产品，邀请他们参加会议、研讨会并提供其他服务。
+该法案旨在将水烟馆从经济影子部门中引出、加强国家监管、降低腐败风险并增加共和国预算收入。同时其目标之一是保护公民健康。
 
-别克舍夫表示：“激进的广告会结束，但会更糟，只是转移到另一部分。医生自己将从事广告。他们本来就在做这个。”
+此外，最高议会一读通过了关于修改《具有特殊法律制度和地位的“塔姆奇”特别金融投资区法》的法案。
 
-努尔别克·布库耶夫同意此类情况确实存在，并表示法律通过后将研究对参与保健品激进广告的医务人员采取措施。
+文件规定将“塔姆奇”特别金融投资区机构列入特别金融投资区主体清单。该法案同样由内阁总理提出。
 
-最后，议员强调，卫生部必须就这一问题形成明确立场，不仅基于情绪评价，还应基于科学数据。
+吉议会委员会三读通过《电视与广播法》修正案
 
 
 ---
-### 萨德尔·扎帕罗夫呼吁在欧亚经济联盟平台上建立统一贸易规则
+### 吉总理卡瑟马利耶夫：国际象棋发展增强国家智力潜力
 
-*2026-12-23 17:15*
+*2026-12-24 08:29*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__sduX2IT.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Z6whhgJ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
-据卡巴尔通讯社报道，吉尔吉斯斯坦总统萨德尔·扎帕罗夫12月22日在圣彼得堡最高欧亚经济理事会会议上表示，必须确保国内外卖家平等进入市场和平台上统一的贸易活动规则。
+（比什凯克，12月23日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁新闻处消息，内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫参加了吉尔吉斯共和国总统杯国际象棋青少年男女组决赛开幕式。
 
-（比什凯克，12月23日，卡巴尔通讯社）
+卡瑟马利耶夫在活动上指出，国际象棋不仅是智力运动，也是培养年轻一代战略思维、分析能力、耐心和责任感的有效工具。
 
-据他介绍，欧亚经济联盟电子商务每年增长约20%，但与此同时大型平台影响力增强，导致经济发展不均衡。
+他强调，国内国际象棋发展是国家政策战略方向之一，旨在增强吉尔吉斯斯坦智力潜力。
 
-国家元首指出，联盟国家卖家在贸易平台上的工作条件有时比享有优惠条件的外国市场参与者更为苛刻。
+为此，根据国家元首倡议，通过了《2026—2030年吉尔吉斯共和国国际象棋发展和普及紧急措施》命令。文件规定形成国际象棋发展的系统性基础设施、扩大其可及性并提高儿童和青年对国际象棋的兴趣。在落实命令框架内，成立了国家国际象棋学院和国际象棋发展基金。
 
-扎帕罗夫强调：“我们的任务是使平台和人工智能首先服务于联盟内部贸易，减少时间和成本，并使市场对小型企业也可及。”
+卡瑟马利耶夫指出，得益于所采取措施，正在形成统一的国际象棋发展体系，从学校发现少年人才到其专业培训和参加国际比赛。
 
-卡瑟马利耶夫呼吁在欧亚经济联盟框架内加强对小经济体支持
+谈到国家发展战略方向时，内阁总理还涉及国家边界问题解决、经济增长、教育改革、旅游业发展、大型基础设施项目建设 and 能源安全加强。
+
+他强调，如同国际象棋，国家发展需要战略思维、连贯性以及预测每项决策后果的能力。
+
+最后，卡瑟马利耶夫祝愿少年棋手取得好成绩、新成就和胜利，并感谢教练、裁判、家长、体育组织、国家机关和赞助商对国内国际象棋发展的贡献。
+
+他指出：“也许今天出席总统杯决赛的少年棋手中就有未来的世界冠军。为此需要不懈努力并相信自己的力量。”
+
+吉尔吉斯共和国总统杯决赛有来自全国各地区的约500名儿童参加。
+
+
+---
+### 吉总理卡瑟马利耶夫：卫星技术将有助于防止土地分配纠纷
+
+*2026-12-18 15:27*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__nQIEu4K.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+
+（比什凯克，12月18日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦内阁总理阿德尔别克·卡瑟马利耶夫在第五届人民库鲁尔台大会上表示，卫星技术将能够跟踪农业用地和牧场状况、评估干旱风险并监控地块变化。此外，引入地籍规划将有助于排除同一地块被分配给不同人的情况。
+
+据他介绍，航天技术对监测、自然资源合理利用和农业发展具有重要意义。
+
+卡瑟马利耶夫指出，卫星数据能够获取关于受干旱风险影响区域、土壤水分保持水平和牧场状况的准确信息。
+
+此外，卫星图像能够比较地块过去和现在的状况并确定发生的变化。
+
+内阁总理指出：“地籍规划已投入使用，现在不可能对同一地块作出两项不同决议。”
+
+他还强调卫星技术在保障生态安全和工程规划方面的意义。
+
+卡瑟马利耶夫提醒，自2026年10月1日起开始实施2027至2031年航天行业发展国家计划。他称其为该国技术发展的重要步骤，并建议代表们了解基于卫星数据编制的视频材料。
+
+发言最后，内阁总理强调，吉尔吉斯斯坦的未来取决于人民的知识潜力。
+
+据他介绍，政府将继续落实至2030年国家发展计划规定的任务以及总统萨德尔·扎帕罗夫提出的方向。
+
+阿德尔别克·卡瑟马利耶夫指出，经济增长应伴随社会精神和道德发展。他呼吁公民将国家财产和国家利益视为共同责任。
+
+他说：“对祖国的爱始于我们的小小举动。这是最重要的价值。”
 
 
 ---
@@ -572,7 +610,7 @@
 
 *2026-12-02 15:17*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__qMMTZuU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__qMMTZuU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯斯坦最高议会议员塔兰特·马梅托夫在项目一期开业仪式上向卡巴尔通讯社表示，山地滑雪场“阿拉套度假区”将成为吸引外国游客、推广吉尔吉斯斯坦旅游潜力和发展国家经济的重要动力。
 
@@ -762,7 +800,7 @@
 
 *2026-12-15 13:47*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__s7AiQwe.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__s7AiQwe.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月15日，卡巴尔通讯社） 吉尔吉斯斯坦的通胀水平仍是经济和社会政策的现实问题。这是因为日用品和服务价格上涨对居民收入来源、购买力、家庭预算和企业支出产生负面影响。尽管收入增长，但其中相当一部分被通胀“吞噬”，这在当前引发积极讨论。因此，当局正采取相应措施抑制价格并保护居民免受通胀后果影响。具体采取了哪些措施？
 
@@ -810,7 +848,7 @@
 
 卡巴尔通讯社新闻中心将于2026年10月1日举行新闻发布会。 10:00——“教育系统腐败预防” 参会人员： 杜伊申·阿卜德马纳波维奇·阿基姆扎诺夫，吉尔吉斯斯坦基础教育部法律保障处处长； 阿尔滕别克·埃尔基姆别科维奇·埃尔基姆别科夫，吉尔吉斯斯坦基础教育部教育及补充教育处处长； 古丽扎·努尔别科夫娜·科乔尔巴耶娃，数字化转型处首席专家。
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__R1rDY9g.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__R1rDY9g.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 卡巴尔通讯社新闻中心将于2026年10月1日举行新闻发布会。
 
@@ -828,7 +866,7 @@
 
 2026年1月15日，卡巴尔通讯社将举行新闻发布会。 时间：11:00，主题：“第六届世界游牧民族运动会的筹备工作及体育赛事安排” 出席嘉宾： 卡兹别克·伊利亚斯卡罗维奇·莫尔达日耶夫，吉尔吉斯共和国国家体育与体育文化署署长； 努尔苏尔坦·努尔兰诺维奇·阿德诺夫，世界游牧民族运动会国际秘书处负责人。
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__URRfsuy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__URRfsuy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 2026年1月15日，卡巴尔通讯社将举行新闻发布会。
 
@@ -846,7 +884,7 @@
 
 预告：卡巴尔通讯社新闻发布会 2025年11月21日 14:00 – "中吉'护心2025'项目（ «Защита сердца 2025» ）" 参会人员： 中方外科医生： Shao Rong, Liu Wei, Wang Lu, Miao Peng, Zou Yifang, Shu Ruo 艾布拉克·朱马克， "护心"慈善基金会主任。
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/424_wO.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F424_wO.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 2025年11月21日 14:00 – "中吉'护心2025'项目（ ）"
 
@@ -862,7 +900,7 @@
 
 *2026-12-22 17:27*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__MsrUCQU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__MsrUCQU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月22日，卡巴尔通讯社） 据卡巴尔通讯社报道，2027年索姆汇率将取决于外汇市场形势、对外经济因素以及供求关系。国家货币大幅波动的可能性有多大，汇率变化如何影响价格、工资和房地产成本，吉尔吉斯斯坦民众应以何种方式储蓄——卡巴尔通讯社就这些问题及其他问题采访了吉尔吉斯斯坦国家银行代表。
 
@@ -898,7 +936,7 @@
 
 *2026-12-04 15:34*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__TTTuoVX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__TTTuoVX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月4日，卡巴尔通讯社） 吉尔吉斯斯坦中央选举委员会主席滕奇克·沙伊纳扎罗夫回答了有关总统选举组织、竞选宣传规则和候选人登记的问题。以下为发布在委员会网站上的专访全文。
 
@@ -942,7 +980,7 @@
 
 *2026-11-18 13:19*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__rLWWz7D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__rLWWz7D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，11月17日，卡巴尔通讯社） 许多吉尔吉斯斯坦年轻人正在国外学习、积累新经验。努尔苏丹和别克苏丹这对双胞胎兄弟就是其中之一。目前他们在位于中国克拉玛依市的中国石油大学学习。在接受卡巴尔通讯社采访时，这对双胞胎讲述了海外求学的特点、学生生活以及未来规划。
 
@@ -1018,7 +1056,7 @@
 
 *2026-12-18 15:40*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__mb5vfEj.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__mb5vfEj.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=70"></div>
 
 据吉尔吉斯斯坦自然资源、生态和技术监督部消息，Snow Leopard Foundation in Kyrgyzstan基金会专家在伊塞克湖州监测野生动物期间拍摄到雪豹和狼。
 
@@ -1034,7 +1072,7 @@
 
 *2026-12-17 15:27*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__oloJDUu.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__oloJDUu.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦自然资源、生态和技术监督部消息，贾拉拉巴德州一处自然公园拍摄到一群野猪。
 
@@ -1048,7 +1086,7 @@
 
 *2026-11-30 19:59*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/27815.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F27815.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，11月30日，卡巴尔通讯社）中国知名博主陶陶爱马（Taotaoaima）近日抵达吉尔吉斯斯坦，准备参加伊塞克湖旅游综合体“阿拉套度假区”的开业活动。她在社交媒体上的账号拥有约300万粉丝。吉尔吉斯斯坦总统办公厅信息政策局局长戴尔别克·奥伦别科夫在社交媒体上发布了这一消息。 他表示，届时还将有多位知名外国嘉宾和博主前来参加开业活动，他们发布的内容在国际上具有较高关注度。 奥伦别科夫指出，陶陶爱马以拍摄骑马表演视频而闻名。此前，这位博主曾通过Instagram与他取得联系，并表示自己一直梦想着到吉尔吉斯斯坦旅行，在这里拍摄有趣的视频。 陶陶爱马本人表示，这是她第一次来到吉尔吉斯斯坦，她早就希望能够到访这个国家。她说，自己通过互联网了解了许多有关吉尔吉斯斯坦的信息，这里的自然风光和山脉一直令她十分向往。 她表示：“我在中国有很多吉尔吉斯斯坦朋友，我们相处得很好。这次我想拍摄吉尔吉斯斯坦的马匹、金雕和美丽的自然风光，然后将视频分享到社交媒体上，让更多人了解这个国家，并来到这里旅游。” 奥伦别科夫表示，预计将有数十名外国博主参加“阿拉套度假区”开业活动，并向各自的国际受众介绍这一旅游综合体。
 
@@ -1058,7 +1096,7 @@
 
 *2026-09-08 12:52*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__B8wSbAz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__B8wSbAz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦国家投资署发布的消息，俄罗斯投资者讨论了参与“阿斯曼”生态城项目实施的可能性。
 
@@ -1076,7 +1114,7 @@
 
 *2026-09-08 12:25*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__OgYfuQQ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__OgYfuQQ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，9月8日，卡巴尔通讯社） 第六届世界游牧民族运动会在吉尔吉斯斯坦举办，预计经济效益将超过1亿美元。如果说往届运动会更多被视为形象工程，那么本届盛会则标志着吉尔吉斯斯坦经济的成熟，并为新的创收渠道开辟了道路。经济学家指出，本届运动会符合吉尔吉斯斯坦的战略目标，是旨在将国家打造为中亚主要旅游中心的长远举措。可以说，吉尔吉斯斯坦展示了将文化转化为旅游服务和出口商品的能力。
 
@@ -1114,7 +1152,7 @@
 
 *2026-12-24 08:36*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__cJuM7uV.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__cJuM7uV.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据卡巴尔通讯社报道，“阿拉套度假区”山地集群企业财务总监巴克特别克·纳尔别科夫在“第一广播”直播节目中表示，自开业以来，该度假区已接待约1万名游客。
 
@@ -1130,7 +1168,7 @@
 
 *2026-12-22 08:13*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__zMCPlwN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__zMCPlwN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月21日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦拥有可使其成为中亚主要山地滑雪旅游目的地之一的自然条件。漫长的冬季、高山景观和雪坡为行业发展奠定了基础，而新度假区建设、数亿美元投资和交通基础设施现代化正逐步将这一潜力转化为实际项目。
 
@@ -1213,27 +1251,3 @@
 因此，吉尔吉斯斯坦拥有一系列加强其在区域山地旅游市场地位的前提条件。自然条件、冬季长度、大型投资项目实施和交通基础设施发展形成了行业进一步增长的基础。
 
 与中亚国家合作也可能成为重要方向。联合旅游路线和在国际市场推广该地区将扩大游客选择并补充邻国旅游产品。
-
-
----
-### 英国刊物发表关于吉尔吉斯斯坦旅游潜力的文章
-
-*2026-12-21 17:08*
-
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__z5kIK3D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
-
-（比什凯克，12月21日，卡巴尔通讯社） 据卡巴尔通讯社报道，英国刊物《独立报》发表了记者劳拉·米勒的文章，介绍吉尔吉斯斯坦的旅游潜力、游牧遗产和第六届世界游牧民族运动会。该材料基于作者对这个国家为期10天的旅行撰写。
-
-文章题为《赛马、摔跤和马奶——了解吉尔吉斯斯坦最富冒险精神的方式》，讲述了吉尔吉斯斯坦人民的传统文化、民族体育、自然景观和当地居民的待客之道。
-
-作者访问了9月在伊塞克湖沿岸举行的第六届世界游牧民族运动会。来自100多个国家的3000多名运动员参加了比赛，观众和游客人数约20万人。
-
-文章详细描述了运动会上展示的传统体育项目，包括叼羊、马上摔跤、射箭和“姑娘追”游戏。记者还指出，这些比赛让人了解游牧民族的历史和生活方式。
-
-文章特别关注吉尔吉斯人的传统住所——毡房。劳拉·米勒访问了伊塞克湖岸边的克孜勒-图村，结识了第四代传承家族手艺的毡房制作师努尔别克。据他介绍，以前制作一顶毡房约需三个月，使用现代设备后这一过程缩短至四周。
-
-作者还介绍了该国的自然景观，包括“童话”峡谷、热季-奥古兹峡谷和琼克明谷。她指出山景之美以及所到之处游客不多。
-
-文章强调，1991年独立后，吉尔吉斯斯坦正逐步从主要面向经验丰富的登山者和自助旅行者的目的地，转变为冒险和生态旅游的热门去处，包括舒适休闲的可能性。
-
-记者还分享了对吉尔吉斯斯坦待客之道、民族美食和传统的感受。她提到了抓饭、包尔萨克、库尔达克和拉格曼等菜肴，并介绍了马奶——一种用马奶制成的传统饮品。

@@ -24,7 +24,7 @@ LiveInternet counter /LiveInternet
 
 普京同时保证，俄方将对该导弹事件展开调查，并尽一切可能防止类似情况再次发生。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074656935_0:108:3054:1330_1920x0_80_0_0_5cab0963ce18d03cd4d259246373bcff.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074656935_0%3A108%3A3054%3A1330_1920x0_80_0_0_5cab0963ce18d03cd4d259246373bcff.jpg&q=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 標籤：芬兰、俄罗斯、国际、国际关系、欧洲
 
@@ -90,7 +90,7 @@ LiveInternet counter /LiveInternet
 
 © AP Photo / Pat Sullivan
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e4/07/16/1031828637_519:475:3108:1931_1920x0_80_0_0_b3ce386d2769bc5d0ad358006be2ab57.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中方敦促美立即停止对古巴军事行动 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e4%2F07%2F16%2F1031828637_519%3A475%3A3108%3A1931_1920x0_80_0_0_b3ce386d2769bc5d0ad358006be2ab57.jpg&q=75"></div><p align="center"><em>中方敦促美立即停止对古巴军事行动 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 据中国外交部消息，针对美方称已对古巴哈瓦那港军事设施和海军造船厂实施精准打击，中国外交部发言人表示，美国再次对主权国家动武，严重违反国际法，侵犯古巴主权，违反《联合国宪章》宗旨和原则，威胁拉美和加勒比地区乃至世界和平与安全，中方予以强烈谴责，并敦促美方立即停止军事行动及封锁制裁等胁迫施压。
 
@@ -774,7 +774,7 @@ LiveInternet counter /LiveInternet
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -816,7 +816,7 @@ LiveInternet counter /LiveInternet
 
 战报指出，集团军部队改善了前沿态势，挫败了乌军从扎波罗热州基洛沃居民点突围的企图。乌军损失达20名军人和7辆汽车。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/08/14/1072847336_0:163:1280:675_1920x0_80_0_0_56bf1e941c0ef00bf90f89e1a0f95bd0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>波音E-3A“哨兵”预警机 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F14%2F1072847336_0%3A163%3A1280%3A675_1920x0_80_0_0_56bf1e941c0ef00bf90f89e1a0f95bd0.jpg&q=75"></div><p align="center"><em>波音E-3A“哨兵”预警机 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 標籤：乌克兰、俄罗斯、军事、军事行动
 
@@ -918,7 +918,7 @@ LiveInternet counter /LiveInternet
 
 Ministry of Foreign Affairs, Beijing (сropped image)
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/0a/1f/1054541226_0:360:1920:1440_1920x0_80_0_0_3cd6bab36078547a40eebf0abacaebc5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国外交部回应特朗普“世界上只有一个中国”的表态 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0a%2F1f%2F1054541226_0%3A360%3A1920%3A1440_1920x0_80_0_0_3cd6bab36078547a40eebf0abacaebc5.jpg&q=75"></div><p align="center"><em>中国外交部回应特朗普“世界上只有一个中国”的表态 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 俄罗斯卫星通讯社北京12月28日电 中国外交部发言人毛宁12月28日在例行记者会上表示，世界上只有一个中国，台湾是中国的一部分，一个中国原则是中美关系的政治基础。
 
@@ -1242,7 +1242,7 @@ LiveInternet counter /LiveInternet
 
 12月25日，俄罗斯农产品出口发展中心向卫星通讯社表示，今年前九个月，中国餐饮行业收入同比增长2.4%，规模约为5890亿美元。2025年，中国餐饮行业收入达到8120亿美元，同比增长3.2%。该中心指出，广东省的餐饮行业收入（约771亿美元）位居各省份之首。排名前十的省份餐饮行业收入总计达5457亿美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102302/96/1023029659_0:754:3100:1994_1920x0_80_0_0_84fbd99f7165cbe358bf6406a6fe14a2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯迎来首批面向中国客群咖啡店与餐厅 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102302%2F96%2F1023029659_0%3A754%3A3100%3A1994_1920x0_80_0_0_84fbd99f7165cbe358bf6406a6fe14a2.jpg&q=75"></div><p align="center"><em>俄罗斯迎来首批面向中国客群咖啡店与餐厅 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 標籤：餐厅、中餐厅、中国、经济
 
@@ -1292,7 +1292,7 @@ LiveInternet counter /LiveInternet
 
 草案还提出，推动构建各国广泛参与、公正合理的人工智能全球规则体系，加强国际交流与合作，并明确必要措施；对不履行安全义务、导致安全风险或者严重后果以及从事危害人工智能自身安全等行为，明确法律责任。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/13/1074736763_0:80:600:320_1920x0_80_0_0_df3d196c3d323f1f381c657566316cc6.png?w=800&ssl=1&quality=75"></div><p align="center"><em>中共中央政治局委员、外交部长王毅 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F13%2F1074736763_0%3A80%3A600%3A320_1920x0_80_0_0_df3d196c3d323f1f381c657566316cc6.png&q=75"></div><p align="center"><em>中共中央政治局委员、外交部长王毅 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 標籤：中国、法案、人工智能
 
@@ -1328,7 +1328,7 @@ LiveInternet counter /LiveInternet
 
 目前两案调查已如期完成，商务部已依法得出最终调查结论。发言人补充道，商务部已依法得出最终调查结论，将适时公布。“301调查”是美国《1974年贸易法》的一项条款，也是美国政府惯用的一种贸易保护单边主义法律工具。2020年9月，世贸组织专家组裁定，美国对华采取的“301调查”关税措施违反了世贸组织相关规则。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103032/36/1030323678_0:121:3072:1849_1920x0_80_0_0_accb13549aa5e74f492eb08565f15e37.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国商务部 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103032%2F36%2F1030323678_0%3A121%3A3072%3A1849_1920x0_80_0_0_accb13549aa5e74f492eb08565f15e37.jpg&q=75"></div><p align="center"><em>中国商务部 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 中国商务部新闻发言人12月27日就相关调查答记者问表示，针对美方相关对华两起301调查，中方于3月27日对等发起“破坏全球产供链”和“阻碍绿色产品贸易”两起贸易壁垒调查，并于9月27日延期3个月至12月27日。
 
@@ -1380,7 +1380,7 @@ LiveInternet counter /LiveInternet
 
 值得一提的是，此前与中国一同跻身前三大供应国的还有越南和白俄罗斯。但这两个国家尚未公布新年和圣诞商品供应的最新数据。2021年前10个月，白俄罗斯对俄出口此类商品470万美元；2023年，越南对俄出口510万美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/03/02/1064316669_0:410:3072:1639_1920x0_80_0_0_26cc30974f94e1cdd410a7cf5347476f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯的中国卡车进口增加一倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F02%2F1064316669_0%3A410%3A3072%3A1639_1920x0_80_0_0_26cc30974f94e1cdd410a7cf5347476f.jpg&q=75"></div><p align="center"><em>11月俄罗斯的中国卡车进口增加一倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 標籤：俄罗斯、中国、进出口、新年
 
@@ -1402,7 +1402,7 @@ LiveInternet counter /LiveInternet
 
 中国外交部发言人郭嘉昆此前在记者会上称，有关法案严重背离两国元首重要共识和双方经贸磋商安排，严重损害两国关系。一旦落地实施，将严重破坏国际经贸秩序，严重冲击全球半导体产供链稳定，严重影响国际人工智能合作向上向善发展。中方再次敦促美方停止将经贸和科技问题政治化、武器化，不得推动法案落地生效，否则中方必将坚决反制。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/19/1069910888_0:410:3071:1638_1920x0_80_0_0_0692108cb25e254b2b347eb72700d0db.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F19%2F1069910888_0%3A410%3A3071%3A1638_1920x0_80_0_0_0692108cb25e254b2b347eb72700d0db.jpg&q=75"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
 
 標籤：中国、美国、芯片、制裁
 
@@ -1456,6 +1456,40 @@ LiveInternet counter /LiveInternet
 
 
 ---
+### 俄罗斯国防部：防空部队一日内击落29架乌克兰无人机
+
+*2026-12-29 05:23｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科电 12月28日，俄罗斯国防部向记者通报，防空部队一日内摧毁了29架乌克兰无人机。
+
+通报称：“莫斯科时间上午8点至晚上8点，执勤防空部队在克拉斯诺达尔边疆区、克里米亚共和国和黑海上空击落了29架乌克兰固定翼。”
+
+此前，俄罗斯国防部12月28日发布消息称，防空部队摧毁了一枚改装用于打击地面目标的S-200防空导弹，以及335架乌军无人机。
+
+该消息称：“防空兵器击落了一枚改装用于打击地面目标的S-200防空导弹，以及335架乌军固定翼无人机。”
+
+標籤：军事、俄罗斯、乌克兰、无人机
+
+
+---
+### 普京：俄无人机不可能飞入波兰境内 它已击中位于罗夫诺州的目标
+
+*2026-12-29 04:57｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科电 俄罗斯总统普京表示，俄罗斯武装力量12月26日发射的“天竺葵-5”无人机不可能飞入波兰境内，因为它击中了预定目标，该目标位于罗夫诺州。
+
+俄罗斯总统向记者表示，有关俄罗斯无人机侵犯波兰领空的报道与事实不符。
+
+普京说：“确实，在当天，也就是12月26日，俄罗斯军队对罗夫诺州的一个目标实施了打击，但时间并非莫斯科时间21时24分，而是20时30分。目标已被击中。因此，这架无人机，即‘天竺葵-5’无人机，不可能飞入境内，因为它击中了预先指定的目标。”
+
+普京强调，罗夫诺州目标与所谓俄罗斯无人机坠落地点之间的距离为135公里，因此该无人机不可能出现在那里。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F14%2F1072847336_0%3A163%3A1280%3A675_1920x0_80_0_0_56bf1e941c0ef00bf90f89e1a0f95bd0.jpg&q=75"></div><p align="center"><em>波音E-3A“哨兵”预警机 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+
+標籤：国际、波兰、俄罗斯、普京、无人机
+
+
+---
 ### 普京总统：俄方将就导弹落入芬兰境内一事展开调查
 
 *2026-12-29 01:32｜俄罗斯卫星通讯社*
@@ -1470,7 +1504,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Kirill Zykov
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074586001_0:4:1024:580_1920x0_80_0_0_d846ac0f8598299699042e6c895fc226.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京总统：俄方将就导弹落入芬兰境内一事展开调查 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074586001_0%3A4%3A1024%3A580_1920x0_80_0_0_d846ac0f8598299699042e6c895fc226.jpg&q=75"></div><p align="center"><em>普京总统：俄方将就导弹落入芬兰境内一事展开调查 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月28日电 俄罗斯总统普京表示，俄方将就导弹落入芬兰境内一事展开调查。
 
@@ -1494,7 +1528,7 @@ LiveInternet counter /LiveInternet
 
 © AP Photo / David Goldman
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102619/07/1026190711_0:0:5500:3095_1920x0_80_0_0_dd172b032261acb55a395e606798b4b8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京总统：俄罗斯导弹落入芬兰境内 这纯属意外 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102619%2F07%2F1026190711_0%3A0%3A5500%3A3095_1920x0_80_0_0_dd172b032261acb55a395e606798b4b8.jpg&q=75"></div><p align="center"><em>普京总统：俄罗斯导弹落入芬兰境内 这纯属意外 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月28日电 卫星通讯社莫斯科12月28日电 俄罗斯总统普京表示，俄罗斯导弹落入芬兰境内，这一事件纯属意外，这枚导弹因技术故障偏离了预定航线。
 
@@ -1630,7 +1664,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Ilya Timin
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/07/1c/1072518287_0:133:3169:1916_1920x0_80_0_0_ab76da505749595db0b82611e979aa1e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄外交部：北极地区加速军事化会导致局势恶化并造成风险 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F1c%2F1072518287_0%3A133%3A3169%3A1916_1920x0_80_0_0_ab76da505749595db0b82611e979aa1e.jpg&q=75"></div><p align="center"><em>俄外交部：北极地区加速军事化会导致局势恶化并造成风险 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月28日电 俄罗斯外交部欧洲事务司司长弗拉季斯拉夫·马斯连尼科夫向卫星通讯社表示，北极地区加速军事化会对地区局势产生负面影响并造成不可避免的风险。
 
@@ -1672,7 +1706,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Alexander Kazakov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F02%2F1067223358_0%3A29%3A1024%3A605_1920x0_80_0_0_859038eb63be7aa48fb065d629c0e230.jpg&q=75"></div><p align="center"><em>总理：红军在将斯洛伐克从法西斯手中解放出来过程中发挥决定性作用 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F02%2F1067223358_0%3A29%3A1024%3A605_1920x0_80_0_0_cac209f29dc157fa25dbdc0d65dcf5c5.jpg.webp&q=75"></div><p align="center"><em>总理：红军在将斯洛伐克从法西斯手中解放出来过程中发挥决定性作用 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月28日电 斯洛伐克总理菲佐表示，红军在将斯洛伐克从法西斯手中解放出来的过程中发挥了决定性作用。
 
@@ -1718,7 +1752,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Natalia Seliverstova
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069613820_0%3A35%3A1024%3A611_1920x0_80_0_0_a20c72e46cd1edef08f59676b39d99d2.jpg&q=75"></div><p align="center"><em>俄外交部：俄罗斯坚决谴责美国对古巴非法使用武力 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069613820_0%3A35%3A1024%3A611_1920x0_80_0_0_3499725fc91b5563351018c4850018d3.jpg.webp&q=75"></div><p align="center"><em>俄外交部：俄罗斯坚决谴责美国对古巴非法使用武力 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月28日电 俄罗斯外交部表示，俄罗斯坚决谴责美国对古巴事先策划且完全无端的非法使用武力。
 
@@ -1727,58 +1761,6 @@ LiveInternet counter /LiveInternet
 特朗普12月28日表示，美军对实施了精确打击。特朗普声称，打击取得了成功，哈瓦那拥有的所有进攻性武器，包括无人机，均已被摧毁。
 
 標籤：古巴、美国、国际、国际关系、俄罗斯、军事、军事行动
-
-
----
-### 普京：斯洛伐克总理访俄或将为恢复俄欧关系创造条件
-
-*2026-12-28 18:15｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-俄罗斯卫星通讯社莫斯科12月28日电 俄罗斯总统普京在与斯洛伐克总理菲佐开始会谈时表示，菲佐访问俄罗斯是他的个人决定，但可能会为俄罗斯与欧洲恢复关系创造条件。 2026年12月28日, 俄罗斯卫星通讯社
-
-2026-12-28T18:15+0800
-
-俄罗斯, 欧洲, 斯洛伐克, 国际, 国际关系
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074657816_0%3A0%3A3074%3A1730_1920x0_80_0_0_6fcaed89e8efba21465cafaa2db80cdd.jpg&q=75"></div><p align="center"><em>普京：斯洛伐克总理访俄或将为恢复俄欧关系创造条件 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
-
-俄罗斯卫星通讯社莫斯科12月28日电 俄罗斯总统普京在与斯洛伐克总理菲佐开始会谈时表示，菲佐访问俄罗斯是他的个人决定，但可能会为俄罗斯与欧洲恢复关系创造条件。
-
-普京说：“当然，我理解，您的访问是您维持双边关系的个人决定。我们认为，这可能会为我们总体上与国家恢复关系也创造良好前提。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1c%2F1074853002_0%3A156%3A1920%3A924_1920x0_80_0_0_56e1e730d0d0d4466f0a29b1ab819fe9.jpg&q=75"></div><p align="center"><em>普京在克里姆林宫会见斯洛伐克总理菲佐 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
-
-標籤：俄罗斯、欧洲、斯洛伐克、国际、国际关系
-
-
----
-### 普京在克里姆林宫会见菲佐：愿阐明俄方对乌克兰局势立场
-
-*2026-12-28 18:07｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-俄罗斯总统普京12月28日在克里姆林宫与斯洛伐克总理菲佐会谈时表示，愿就乌克兰局势阐明俄方立场。 2026年12月28日, 俄罗斯卫星通讯社
-
-2026-12-28T18:07+0800
-
-他指出，菲佐此次访问是维护双边关系的个人决定，也可为恢复俄罗斯与欧洲国家整体关系创造良好前提。普京强调，恢复俄欧关系首先取决于欧洲伙伴，俄方从未中断与欧洲的联系。
-
-若要查看此视频，请启用JavaScript，并考虑升级到支持HTML5视频的网络浏览器。
-
-俄罗斯总统普京12月28日在克里姆林宫与斯洛伐克总理菲佐会谈时表示，愿就乌克兰局势阐明俄方立场。
-
-他指出，菲佐此次访问是维护双边关系的个人决定，也可为恢复俄罗斯与欧洲国家整体关系创造良好前提。
-
-普京在会谈中说：“我准备阐述我们的立场，以及我们对当前所发生事件的评估。”
-
-普京强调，恢复首先取决于欧洲伙伴，俄方从未中断与欧洲的联系。
-
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/03/06/1048443626_0:211:3072:1440_1920x0_80_0_0_30fe5a6988070dd723d363ce81aa1a8d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>专家：乌克兰境内形成的细菌威胁欧洲 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
-
-標籤：俄罗斯、欧洲、国际、国际关系
 
 
 ---
@@ -1934,7 +1916,7 @@ LiveInternet counter /LiveInternet
 
 《雷雨》是曹禺的代表作，也是中国现代话剧走向成熟的里程碑作品，问世九十余年来长演不衰，深深扎根在中国戏剧舞台。这部经典作品很早就进入俄罗斯公众视野，1958年，《雷雨》首次在苏联舞台公演，反响热烈；1960年收录《雷雨》的俄文版《曹禺戏剧集》正式出版，此后该剧多次在俄罗斯展演，持续获得当地观众认可，成为中俄戏剧交流的重要符号。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0c/0a/1068812366_0:410:3072:1639_1920x0_80_0_0_b1d588c2cf93a493b02edec2a37e5005.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国文字著作权协会：俄罗斯图书市场对中国文学有强劲的需求 - 俄罗斯卫星通讯社, 1920, 19.02.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0c%2F0a%2F1068812366_0%3A410%3A3072%3A1639_1920x0_80_0_0_b1d588c2cf93a493b02edec2a37e5005.jpg&q=75"></div><p align="center"><em>中国文字著作权协会：俄罗斯图书市场对中国文学有强劲的需求 - 俄罗斯卫星通讯社, 1920, 19.02.2026</em></p>
 
 中国文字著作权协会：俄罗斯图书市场对中国文学有强劲的需求
 
@@ -2054,7 +2036,7 @@ LiveInternet counter /LiveInternet
 
 中国考察队成员感谢俄罗斯考察人员及时给予帮助。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/08/09/1072697172_0:185:2275:1095_1920x0_80_0_0_4ca82ce4a61aa8d50f6b77660477808e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪龙2 - 俄罗斯卫星通讯社, 1920, 07.11.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F09%2F1072697172_0%3A185%3A2275%3A1095_1920x0_80_0_0_4ca82ce4a61aa8d50f6b77660477808e.jpg&q=75"></div><p align="center"><em>雪龙2 - 俄罗斯卫星通讯社, 1920, 07.11.2026</em></p>
 
 標籤：俄罗斯、中国、俄中关系、国际关系、南极
 
@@ -2204,7 +2186,7 @@ LiveInternet counter /LiveInternet
 
 俄罗斯外交部坚决谴责美国对古巴使用武力，表示这是完全无端且非法的行径。俄外交部指出，俄方愿在国际法基础上协助寻求和平解决局势。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102126/81/1021268147_0:71:1000:471_1920x0_80_0_0_291b91d2a23f21c7a5215e0e5c67f7fd.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴宣布与美国断绝外交关系 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102126%2F81%2F1021268147_0%3A71%3A1000%3A471_1920x0_80_0_0_291b91d2a23f21c7a5215e0e5c67f7fd.jpg.webp&q=75"></div><p align="center"><em>古巴宣布与美国断绝外交关系 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 標籤：国际、古巴、美国
 
@@ -2336,22 +2318,6 @@ LiveInternet counter /LiveInternet
 
 俄罗斯外交部强烈谴责对古巴使用武力，表示此次行动完全没有受到挑衅，且属非法行为。俄外交部指出，俄方愿协助在国际法基础上寻求和平解决当前局势的途径。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102126/81/1021268147_0:71:1000:471_1920x0_80_0_0_8e6e3a580dc2d4582be1f6088ceb7337.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴外长：古巴断绝与美国的外交关系 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102126%2F81%2F1021268147_0%3A71%3A1000%3A471_1920x0_80_0_0_8e6e3a580dc2d4582be1f6088ceb7337.jpg&q=75"></div><p align="center"><em>古巴外长：古巴断绝与美国的外交关系 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 標籤：古巴、美国、军事、军事行动、国际、国际关系、墨西哥
-
-
----
-### 特朗普：若古巴对美采取报复行动 其将遭到前所未有的打击
-
-*2026-12-29｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社华盛顿12月28日电 美国总统特朗普表示，古巴若是对美国的袭击进行报复，则将招致华盛顿前所未有的反应。
-
-特朗普在新闻发布会上说：“我想向古巴政权非常明确地传达一点：他们所能做到的最愚蠢的事，就是尝试反击。因为一旦他们这样做了，他们将面对从未见过的力量。”
-
-美国总统特朗普12月28日宣布，对哈瓦那港一处军事设施和造船厂实施了打击。特朗普声称，那里在组装和测试无人攻击机。古巴国家主席米格尔·迪亚斯-卡内尔表示有一人受伤，他指出，此次袭击毫无道理，并警告说，古巴将对任何侵略予以武力回击。
-
-俄罗斯外交部坚决谴责对古巴使用武力，表示这是完全无端且非法的行径。俄外交部指出，俄方愿在国际法基础上协助寻求和平解决局势。
-
-標籤：特朗普、美国、古巴、军事、军事行动、国际、国际关系

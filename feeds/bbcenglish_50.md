@@ -1,8 +1,8 @@
-### Trump chose a limited strike on Cuba - but what comes next is unclear
+### Trump said Cuba's drones and weapons were a threat - what do analysts believe?
 
-*2026-12-28 20:12*
+*2026-12-28 21:06*
 
-The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.
+Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
 
 
 ---
@@ -11,6 +11,14 @@ The US president's rationale for the attack will be tested in the weeks ahead, w
 *2026-12-28 20:14*
 
 The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.
+
+
+---
+### Trump chose a limited strike on Cuba - but what comes next is unclear
+
+*2026-12-28 20:12*
+
+The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.
 
 
 ---
@@ -24,7 +32,7 @@ Trump says the US struck a naval facility in Havana after days of speculation th
 ---
 ### Macron and UN say US strikes on Cuba violated international law
 
-*2026-12-28 19:39*
+*2026-12-28 21:01*
 
 Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.
 
@@ -198,11 +206,11 @@ As England toiled on day three of the second Test against South Africa, Sonny Ba
 
 
 ---
-### Anderson through but Self's dream run ends
+### Everton owners at heart of crisis - but Moyes must also take blame
 
-*2026-12-28 20:43*
+*2026-12-28 19:25*
 
-Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.
+Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.
 
 
 ---
@@ -214,16 +222,16 @@ BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plu
 
 
 ---
+### Anderson through but Self's dream run ends
+
+*2026-12-28 20:43*
+
+Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.
+
+
+---
 ### McParland hat-trick helps Northampton past Quins
 
 *2026-12-28 19:47*
 
 Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.
-
-
----
-### Everton owners at heart of crisis - but Moyes must also take blame
-
-*2026-12-28 19:25*
-
-Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.

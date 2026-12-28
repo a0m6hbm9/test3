@@ -1,10 +1,30 @@
+### Scientists rush to protect endangered frogs isolated on mountains
+
+*2026-12-28 21:06｜Rosanne Maloney*
+
+Scattered across the tips of Far North Queensland's tallest mountains live rare frog species which scientists are hoping to protect.
+
+標籤：Conservation、Amphibians、Endangered and Protected Species、Scientific Research、Environmental Management、Environmental Impacts、Climate Change、Mountains
+
+
+---
+### Heatwave warning for Queensland as more rain on way for far north
+
+*2026-12-28 20:52｜Hannah Walsh and Dan McCray*
+
+More rain is on the way for Far North Queensland as a tropical low tracks inland, while the bureau issues a severe heatwave poses a potential health risk for the rest of the state.
+
+標籤：Weather
+
+
+---
 ### Remote school withdraws only teacher before end of term, forcing early closure
 
 *2026-12-28 20:40｜Jane Bardon*
 
 Catholic Education says it removed the teacher from Woodycupaldiya over flooding concerns, as community members warn the move could negatively impact children's education.
 
-標籤：Teachers、Rural and Remote Communities、Indigenous Australians
+標籤：Teachers、Rural and Remote Communities、Indigenous Australians、Educational Institutions
 
 
 ---
@@ -78,7 +98,7 @@ Used electric vehicle (EV) sales are accelerating after years in the slow lane. 
 
 
 ---
-### The invisible threat targeting Britain's critical infrastructure
+### Britain is facing a cyber attack on critical systems. Is Australia prepared?
 
 *2026-12-28 19:15｜Bridget Rollason*
 
@@ -225,23 +245,3 @@ Cuba's president says Havana has "neither acquired nor developed offensive weapo
 The US president accuses Cuba of posing a direct threat to the US and claims "something would have happened" if he had not authorised a strike on its capital, Havana.
 
 標籤：War、World Politics
-
-
----
-### Man missing after boat capsizes in Murray River, New South Wales
-
-*2026-12-28 13:01*
-
-A man is missing and three others have been rescued after their boat capsized in the Murray River this evening.
-
-標籤：Missing Person
-
-
----
-### US launches 'precision strikes' on Cuba in 32-bomb operation
-
-*2026-12-28 12:03｜Luke Cooper*
-
-Under the cover of night, US military jets launch "precision strikes" on a Havana shipyard Donald Trump says had housed the island's "offensive drone and missile program".
-
-標籤：Unrest, Conflict and War

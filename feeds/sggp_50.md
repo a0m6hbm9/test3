@@ -212,7 +212,7 @@
 
 12月28日，古巴外交部长布鲁诺·罗德里格斯·帕里利亚（Bruno Rodríguez Parrilla）宣布，古巴决定与美国断交。此前，古巴首都哈瓦那雷格拉区卡萨布兰卡地区一处隶属于古巴军事企业体系的设施遭到袭击。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2F1000045417-8820.png&q=1"></div><p align="center"><em>古巴外交部长布鲁诺·罗德里格斯·帕里利亚。（图片：越雄／越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2F1000045417-8820.png&q=75"></div><p align="center"><em>古巴外交部长布鲁诺·罗德里格斯·帕里利亚。（图片：越雄／越通社）</em></p>
 
 据越通社驻哈瓦那记者报道，罗德里格斯在接受媒体采访时表示，古巴将规定美国外交人员离境的期限，同时根据双方达成的移民协议，暂停遣返古巴移民的航班。
 
@@ -398,7 +398,7 @@
 
 届时，亚太地区数据中心容量有望翻至2.7倍，从目前的15135兆瓦（MW）增至在建及规划中的26455兆瓦。在众多市场中，越南潜力突出但供给明显偏紧——平均每140万人仅分摊到1兆瓦在运容量，供需缺口居区域前列。数字服务需求与现有基础设施之间的巨大落差，恰恰为新项目留出了广阔空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F2-starmason-7904.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F2-starmason-7904.jpg&q=75"></div>
 
 越南力争2030年建成东盟数据中心，到2045年在数据治理、连接、开发和保护领域跻身区域前列。图： Vietnam+
 
@@ -412,7 +412,7 @@
 
 本土企业已率先在各环节展开布局。2026年12月8日，越南军队电信集团（Viettel）在河内和胡志明市双城启用两座AI专用数据中心，新增容量60兆瓦，旗下数据中心增至17座，总电力容量攀升至141.5兆瓦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F3-starmason-1693.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F3-starmason-1693.jpg&q=75"></div>
 
 STARMASON股份公司在胡志明市高科技园区举行最大容量达90兆瓦的超大规模数据中心综合体动工仪式。图： Vietnam+
 

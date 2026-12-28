@@ -50,7 +50,7 @@
 
 2026-12-28 22:41(12-28 22:42更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/4df80997-7756-4f3b-806f-537f4086f8a5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F4df80997-7756-4f3b-806f-537f4086f8a5.jpg&q=75"></div>
 
 古巴外交部長羅德里格斯(Bruno Rodriguez)(圖)宣布與美國斷交。資料照片。
 
@@ -68,7 +68,7 @@
 
 [Rti央廣新聞] 曾任法官的前立委謝啟大今天(28日)在立法院修法公聽會主張公開承審法官姓名及評議內容，並稱知悉法官收...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b2026ecc-3b4f-470e-8428-e636f8786227.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>曾任法官的前立委謝啟大今天(28日)在立法院修法公聽會主張公開承審法官姓名及評議內容，並稱知悉法官收錢。中華民國法官協會表示，若有具體事證應依法告發，勿影射收賄中傷司法。(示意圖/Freepik圖庫)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb2026ecc-3b4f-470e-8428-e636f8786227.jpg&q=75"></div><p align="center"><em>曾任法官的前立委謝啟大今天(28日)在立法院修法公聽會主張公開承審法官姓名及評議內容，並稱知悉法官收錢。中華民國法官協會表示，若有具體事證應依法告發，勿影射收賄中傷司法。(示意圖/Freepik圖庫)</em></p>
 
 曾任法官的前立委謝啟大今天(28日)在立法院修法公聽會主張公開承審法官姓名及評議內容，並稱知悉法官收錢。中華民國法官協會表示，若有具體事證應依法告發，勿影射收賄中傷司法。 謝啟大今天出席立法院少年事件處理法修法公聽會，主張公開承審法官姓名及合議庭評議內容，並稱「很清楚哪個法官拿了錢」。法官協會發布聲明 指出，法院裁判書向以公開為原則，承審法官姓名均載明於裁判書，民眾可透過司法院裁判書查詢系統查閱。各法院也常針對社會矚目案件發布新聞稿，載明承審法官姓名，謝啟大的主張顯然忽略現行司法資訊公開的實際運作。 法官協會表示，依據法院組織法第103條、第106條規定，合議庭評議內容於裁判確定前不公開，裁判確定後，當事人等得依法聲請閱覽評議意見。此制度目的在於保障審判獨立，使法官充分、自由陳述意見，不受外界壓力干擾，不應與司法不透明混為一談。 法官協會指出，謝啟大曾任法官，理應熟知司法運作及相關法律規定，卻公開宣稱知悉法官收受金錢而違法裁判，屬極為嚴重的犯罪指控。若有具體事證，應向檢察機關告發，協會支持依法徹查、絕不寬貸；若無明確依據，不應以影射方式籠統指控法官，徒使社會對司法產生無端猜疑。 法官協會強調，尊重各界對司法裁判的批評與監督，絕不袒護違法失職的法官，但司法改革應建立在事實、理性與法治基礎上，司法廉潔、裁判透明及審判獨立，有賴各界共同維護。
 
@@ -82,7 +82,7 @@
 
 [Rti央廣新聞] 行政院副院長鄭麗君今天(28日)主持原推會時表示，農業部、原民會及文化部的3項報告呼應產業、人才及文...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261228000122.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>行政院副院長鄭麗君（圖）28日主持行政院原住民族基本法推動會，聽取農業部、原民會及文化部報告。(行政院提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261228000122.jpg&q=75"></div><p align="center"><em>行政院副院長鄭麗君（圖）28日主持行政院原住民族基本法推動會，聽取農業部、原民會及文化部報告。(行政院提供）</em></p>
 
 行政院副院長鄭麗君今天(28日)主持原推會時表示，農業部、原民會及文化部的3項報告呼應產業、人才及文化等3大重要面向；行政院將依循原住民族基本法持續推動相關政策，並透過各部會共同打造多元共融台灣。 行政院發布新聞稿指出，鄭麗君今天主持「行政院原住民族基本法推動會」，聽取農業部、原民會及文化部報告時表示，這3項報告案分別呼應產業、人才及文化3大重要面向，讓部落守護山林的傳統智慧接軌國家淨零轉型工作，同時創造在地經濟價值。 鄭麗君說，行政院將依循原住民族基本法，以原住民族為主體，持續推動相關政策，並透過各部會攜手合作，共同打造多元共融的台灣。 鄭麗君聽取農業部「部落參與竹林經營及自然碳匯推動成果」報告後表示，農業部自2023年起推動原住民保留地竹林更新獎勵，累計完成約102公頃竹林更新，也透過媒合平台引進企業資源，其中由泰雅族人參與的桃園市復興區桂竹林經營專案，已於今年10月成為全台首例完成註冊的竹林經營碳匯自願減量專案。 鄭麗君指出，請農業部林業及自然保育署持續與原民會、地方政府協作，精進竹林生產更新獎勵，並對生產運輸過程給予更多支持，也請農業部、原民會就此案及禁伐補償銜接、認定標準及申請制度再研議，以擴大原住民保留地參與媒合。 針對「原住民族運動人才育成方案」，鄭麗君表示，原民會透過「潛優培育」及「菁英拔尖」雙軌機制，共同強化不同階段原住民族運動人才培育銜接；行政院將持續支持明年度相關預算編列，後續仍請原民會持續精進運動人才發掘，與運動部、教育部及相關訓練單位合作，並做好各階段銜接機制，建構長期穩定且具延續性的育成體系。 有關文化部「原住民族文化資產保護機制推動情形」報告，鄭麗君請文化部持續強化原住民族文化、文物的普查跟價值詮釋，並提升原住民族古物文資數量，深化考古遺址的保存及展示，同時加速人間國寶的技藝傳習與再生，也要積極推動國際交流推廣。 鄭麗君指示，有關人間國寶的智慧創作權及著作權的保護，請文化部與原民會會商如何透過相關法規及執行面予以強化保障；對於原住民族工藝品的認證與傳承，也請文資局、國立台灣工藝研究發展中心與原民會充分合作。 鄭麗君提醒，對於原住民族文化資產進入法定程序的指定跟保護前，即可透過「原住民族文化資產先期調查研究評估計畫」進行先期的研究跟保存。文化資產保存法的保護是底線，政府還可以做得更多，請原民會跟文化部持續努力，並落實部落參與的原則。 鄭麗君最後指出，請原民會持續研議「原住民族傳統生物多樣性知識保護條例」的專法，期盼順利制定專法草案並送出行政院。
 
@@ -96,7 +96,7 @@
 
 [Rti央廣新聞] 被控觸犯「港區國安法」遭重判20年的壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療，引發...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/4fde6a75-d481-4d33-9fa4-3145d9bab040.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>正在服刑的香港壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療。(檔案照)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F4fde6a75-d481-4d33-9fa4-3145d9bab040.jpg&q=75"></div><p align="center"><em>正在服刑的香港壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療。(檔案照)</em></p>
 
 被控觸犯「港區國安法」遭重判20年的壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療，引發關切。美媒報導，在黎智英健康狀況亮起紅燈下，各界呼籲香港當局和中國領導人習近平發揮政治智慧，讓黎智英保外就醫乃至提前獲釋。
 
@@ -128,7 +128,7 @@
 
 [Rti央廣新聞] 台北上海雙城論壇16日在台北舉行，台北市長蔣萬安致詞時表示，兩岸飛機、船艦呼嘯與對峙愈少，和平對話...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261217000153.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>陸委會發言人梁文傑17日在例行記者會上回應媒體提問。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261217000153.jpg&q=75"></div><p align="center"><em>陸委會發言人梁文傑17日在例行記者會上回應媒體提問。</em></p>
 
 台北上海雙城論壇 16 日在台北舉行，台北市長蔣萬安致詞時表示，兩岸飛機、船艦呼嘯與對峙愈少，和平對話的共好就會愈多。陸委會副主委梁文傑今天（ 17 日）表示，蔣市長使用「對峙」一詞意味著雙方都有責任，這對保家衛國的台灣軍中弟兄來說很不公平，希望他未來能更直接表明台灣人民的訴求。
 
@@ -152,7 +152,7 @@
 
 [Rti央廣新聞] 科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消，就連央視電影頻...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e32f4543-aade-4101-9c32-e78e6de88e00.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，導致在中國接連遭禁。圖為沙丘第三部海報。(攝自影片官網)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe32f4543-aade-4101-9c32-e78e6de88e00.jpg&q=75"></div><p align="center"><em>「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，導致在中國接連遭禁。圖為沙丘第三部海報。(攝自影片官網)</em></p>
 
 科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消，就連央視電影頻道本將在26、27日重播「沙丘」和「沙丘：第二部」，在媒體報導後也遭撤換。
 
@@ -174,7 +174,7 @@
 
 [Rti央廣新聞] 港媒日前披露，美中俄三方會談前，美國建議涉及二戰歷史敘事應稱「中華民國」，但遭北京拒絕。中國大陸...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/49073336-82e4-4e80-944f-aadaf2581c91.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國大陸國台辦今天(23日)聲稱中華人民共和國政府自成立起就「取代中華民國政府」，陸委會則強調，中華民國與中華人民共和國互不隸屬，不存在取代或繼承關係。(黃凡甄 攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F49073336-82e4-4e80-944f-aadaf2581c91.jpg&q=75"></div><p align="center"><em>中國大陸國台辦今天(23日)聲稱中華人民共和國政府自成立起就「取代中華民國政府」，陸委會則強調，中華民國與中華人民共和國互不隸屬，不存在取代或繼承關係。(黃凡甄 攝)</em></p>
 
 港媒日前披露，美中俄三方會談前，美國建議涉及二戰歷史敘事應稱「中華民國」，但遭北京拒絕。中國大陸國台辦今天(23日)聲稱中華人民共和國政府自成立起就「取代中華民國政府」，陸委會則強調，中華民國與中華人民共和國互不隸屬，不存在取代或繼承關係。 香港南華早報17日引述知情人士報導，11月19日在深圳舉行的美中俄三方會談前協商過程中，華府提議在涉及第二次世界大戰的表述中，應使用各國當時的國名，即「中華民國」與「蘇聯」，但遭北京拒絕。 最後和平宣言中沒有出現關於二戰歷史相關表述。 中國大陸國台辦發言人張晗今天聲稱，「中華人民共和國中央人民政府，自1949年10月1日成立起，已取代中華民國政府成為代表全中國的唯一合法政府，完全享有和行使中國的主權」，重彈北京一貫的舊調。 對此，陸委會今天下午以書面回應，中華人民共和國在二次大戰結束後4年才成立，二戰的勝利與其無關，且國際文件或條約也從未提及將台灣歸還中華人民共和國。 陸委會強調，中華民國成立迄今屹立不搖，與中華人民共和國互不隸屬，不存在取代或繼承的關係，歷史事實就是歷史事實，不會因為北京當局扭曲的片面敘事而改變。
 
@@ -188,7 +188,7 @@
 
 [Rti央廣新聞] 海基會秘書長羅文嘉日前表示，台商協會多次邀海基會人員參加活動，對岸都未同意。中國國台辦發言人陳斌...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261216000063.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國國台辦發言人陳斌華16日在例行記者會上，回應台灣海基會人員赴陸遭拒的問題，重彈「九二共識」舊調。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261216000063.jpg&q=75"></div><p align="center"><em>中國國台辦發言人陳斌華16日在例行記者會上，回應台灣海基會人員赴陸遭拒的問題，重彈「九二共識」舊調。</em></p>
 
 海基會秘書長羅文嘉日前表示，台商協會多次邀海基會人員參加活動，對岸都未同意。中國國台辦發言人陳斌華今天(16日)則重提陸方立場，聲稱承認「體現一個中國原則的九二共識」，兩岸兩會才能重啟對話。
 
@@ -214,7 +214,7 @@
 
 [Rti央廣新聞] 陸委會港澳蒙藏處副處長魏淑娟今天(28日)表示，全台大專校院港澳生逾6200人，114學年度港澳畢業生透...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/147dabed-f765-4ef1-9ffe-a355e1d755aa.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>陸委會港澳蒙藏處副處長魏淑娟。資料照。(陸委會提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F147dabed-f765-4ef1-9ffe-a355e1d755aa.jpg&q=75"></div><p align="center"><em>陸委會港澳蒙藏處副處長魏淑娟。資料照。(陸委會提供)</em></p>
 
 陸委會港澳蒙藏處副處長魏淑娟今天(28日)表示，全台大專校院港澳生逾6200人，114學年度港澳畢業生透過「評點制」留台的核准率達93.68%，創近5年新高，留台比率穩定維持6成以上。 根據台港經濟文化合作策進會臉書消息，魏淑娟今天與策進會官員出席台大「祭祖大典暨境外生歲末團聚」，與超過700名來自各地的僑外生、港澳生及陸生齊聚一堂，提前感受新春氣氛。 魏淑娟代表陸委會及策進會向學生表達關懷，現場氣氛熱絡。 魏淑娟表示，台灣社會自由、民主、多元、開放，歡迎世界各地的朋友來台求學、工作與生活，境外生的多元背景，不僅為台灣校園帶來豐富活力，更是連結國際的重要橋梁。 魏淑娟說明，目前全台大專校院港澳生逾6200人，114學年度港澳畢業生透過「評點制」留台的核准率達93.68%，創近5年新高，留台比率穩定維持6成以上。另據僑委會調查，逾9成企業肯定僑生及港澳生表現，超過9成3願意繼續僱用，顯示台灣職場對僑生及港澳人才的高度青睞。 面對畢業後的發展，她建議學子善用僑委會「僑生i就業」、國發會Talent Taiwan及經濟部Contact Taiwan等政府平台資源，提前做好職涯規劃與準備。 「評點制」是政府為協助港澳學生畢業後留台工作所設計的制度，透過學歷、語言能力、工作經驗、專業技能等項目評分，符合一定分數門檻者，即可申請留台工作。
 
@@ -990,7 +990,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 數位發展部資通安全署今年(2026年)持續辦理網路攻防演練，累計發掘近400個潛在資安弱點，並歸納5大常見...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/d6012c5a-1536-4c69-9313-bd99b469fad9.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>數位發展部資通安全署今年(2026年)持續辦理網路攻防演練，累計發掘近400個潛在資安弱點，並歸納5大常見資安風險。資料照。 (Rti)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fd6012c5a-1536-4c69-9313-bd99b469fad9.jpg&q=75"></div><p align="center"><em>數位發展部資通安全署今年(2026年)持續辦理網路攻防演練，累計發掘近400個潛在資安弱點，並歸納5大常見資安風險。資料照。 (Rti)</em></p>
 
 數位發展部資通安全署今年(2026年)持續辦理網路攻防演練，累計發掘近400個潛在資安弱點，並歸納5大常見資安風險，其中以「無效的存取控管」類型占比最高、達23%。資安署呼籲各機關應將常見資安風險納入資通系統開發、維運及委外管理的重點檢視項目。 數位發展部資通安全署持續辦理網路攻防演練，今年演練對象涵蓋中央及地方政府共72個機關，並擴及關鍵基礎設施提供者，演練除了針對機關對外資訊系統進行檢測，也將物聯網設備(IoT)納入重點範疇。 資安署參考OWASP TOP 10風險清單，分析今年度資通系統實兵演練結果，歸納出機關常見5大資安風險，其中以「無效的存取控管」類型占比最高，達23%，其次為「驗證機制失效」，占21%，其餘依序為「不安全的組態設定」(20%)、「注入攻擊」(17%)及「軟體供應鏈失效」(13%)。上述風險可能造成個人資料外洩、帳號遭冒用、系統遭入侵或服務中斷等情形。 資安署針對上述5大風險列舉弱點態樣及建議改善措施說明。資料存取權限控管不當(無效的存取控管)方面，部分機關網站雖然只顯示一般資訊，系統卻可能同時傳送不應公開的個人資料；也有系統未確實確認使用者是否有權限查閱資料或操作功能，使未登入或權限不足者仍可能取得機敏資訊。 資安署提醒，各機關應確保系統在提供資料或執行功能前，確實確認使用者身分及權限，只提供其業務所需的資料與功能，並定期檢查帳號及權限設定。 登入安全防護不足(驗證機制失效)方面，部分系統使用出廠預設或容易猜測的密碼，或未確實確認登入者身分，使攻擊者可能冒用帳號登入，甚至控制網站伺服器 。資安署指出，各機關應避免使用預設或容易猜測的密碼，依系統風險導入多因素驗證(MFA)，並在發現異常登入時及時告警與處理。 系統及設備安全設定疏漏 (不安全的組態設定)部分，網站或連網設備若未妥善設定安全防護措施，例如將原本僅供管理人員使用的功能開放至網際網路，或未妥善保護管理資訊，可能讓外部人士取得不應公開的資訊，甚至操控設備。 資安署提醒各機關應依資通系統防護基準定期檢查安全設定，限制管理功能的使用範圍，關閉不必要的服務，並避免帳號密碼及系統內部資訊對外暴露。 至於系統未妥善防範惡意指令(注入攻擊)，資安署說明，網站的搜尋欄或其他輸入功能若未妥善處理使用者提供的內容，可能將惡意內容誤當成系統指令執行，造成資料外洩、遭竄改，甚至影響服務運作。 各機關應在系統開發時即納入安全設計，確保外部輸入的內容不會被當成指令執行，並依系統特性辦理程式碼及弱點檢測 。 而外部軟體元件漏洞未及時修補(軟體供應鏈失效)部分，資訊系統通常會使用其他廠商提供的軟體或公開的程式套件，資安署表示，若這些軟體存在已知漏洞卻未及時修補，或使用來源不明的軟體，可能讓整個系統受到影響；各機關應建立所使用的軟體及套件清單，掌握來源、版本及安全更新資訊，確認軟體來源可信，並及時修補已知漏洞。 資安署強調，資安防護不應僅依賴系統上線後的檢測及修補，而應從系統規劃、開發、上線至後續維運等各階段落實安全管理。 展望未來，資安署表示，將持續精進網路攻防演練機制，結合資安檢測、弱點修補追蹤及資安事件應變等作業，協助各機關及早發現並改善問題。此外，面對人工智慧等新興科技資安威脅，將持續導入運用新興科技輔助攻防演練，提升資安弱點發掘效率及擴大安全檢視範圍，強化各機關主動防禦及應變能力。
 
@@ -1102,7 +1102,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 美國總統川普24日表示，很快將簽署晶片出口管制法案。分析師指出，對台積電等以美系客戶為主的業者直接...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5f19ffba-460d-4b54-a030-3fc85712f17e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>川普將簽晶片管制法，分析師指出，對台積電等以美系客戶為主的業者直接影響有限。示意圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5f19ffba-460d-4b54-a030-3fc85712f17e.jpg&q=75"></div><p align="center"><em>川普將簽晶片管制法，分析師指出，對台積電等以美系客戶為主的業者直接影響有限。示意圖。</em></p>
 
 美國總統川普24日表示，很快將簽署晶片出口管制法案。分析師指出，對台積電等以美系客戶為主的業者直接影響有限，應關注中國與東南亞客戶及高階產品占比較高的台廠，且合規成本主要影響營業利益率而非毛利率。 外媒報導，美國這項針對人工智慧(AI)晶片與晶片製造設備的新出口限制一旦簽署生效，預料將加劇華府與北京之間的緊張關係。中國政府正在考慮，若這項法案成為法律，將對稀土出口實施廣泛的新限制，包括可能全面禁止出口。
 
@@ -1122,7 +1122,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 公平交易委員會明年2月恐面臨僅剩2名委員的運作危機。公平會代理主委陳志民今天(28日)於立法院經濟委員...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261228000095.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>公平交易委員會3名現任委員任期即將屆滿，若立法院未能及時通過，116年2月起，公平會將僅剩2名委員。公平會代理主委陳志民（圖）28日在立法院坦言，委員人數不足將對業務推展造成重大影響。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261228000095.jpg&q=75"></div><p align="center"><em>公平交易委員會3名現任委員任期即將屆滿，若立法院未能及時通過，116年2月起，公平會將僅剩2名委員。公平會代理主委陳志民（圖）28日在立法院坦言，委員人數不足將對業務推展造成重大影響。</em></p>
 
 公平交易委員會明年2月恐面臨僅剩2名委員的運作危機。公平會代理主委陳志民今天(28日)於立法院經濟委員會備詢時坦言，若人事案未能及時過關，屆時不僅案件會大塞車，具時效性的「企業結合案」更可能因僅有的2名委員意見分歧、無法決議，導致逾期自動過關。由於行政院稍早已提出包含東吳大學特聘教授蔡文禎在內的5名新任委員名單，陳志民也期盼立法院儘早完成審查，確保公平會業務順利銜接。
 
@@ -1142,7 +1142,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 台南地檢署偵辦台南市「小二甲光電」弊案，2024年起訴經濟部能源署太陽光電組前組長林文信等人，台南地...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ae2107ae-ba55-46c8-826f-3f89c630f138.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台南地檢署偵辦台南市「小二甲光電」弊案，2024年起訴經濟部能源署太陽光電組前組長林文信等人，台南地方法院28日一審判決林文信無罪。示意圖。(Freepik圖庫)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fae2107ae-ba55-46c8-826f-3f89c630f138.jpg&q=75"></div><p align="center"><em>台南地檢署偵辦台南市「小二甲光電」弊案，2024年起訴經濟部能源署太陽光電組前組長林文信等人，台南地方法院28日一審判決林文信無罪。示意圖。(Freepik圖庫)</em></p>
 
 台南地檢署偵辦台南市「小二甲光電」弊案，2024年起訴經濟部能源署太陽光電組前組長林文信等人，台南地方法院今天(28日)一審判決林文信無罪。經濟部晚間回應，尊重且相信司法；有關涉案光電案場的後續處理，能源署將於取得法院判決書後，會同台南市政府清查，並依據判決內容、相關法令及機關權責依法辦理。
 
@@ -1168,7 +1168,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 2026-12-28 17:34(12-28 17:35更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/1e8a4c4a-5883-48e8-a82e-f1fcaf864a2b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F1e8a4c4a-5883-48e8-a82e-f1fcaf864a2b.jpg&q=75"></div>
 
 針對美國對古巴採取軍事行動，國發會經濟發展處處長陳美菊表示，相關軍事行動可能短暫波及金融市場，但對國際油價的實質影響應相對有限。資料照。（楊文君攝）
 
@@ -1188,7 +1188,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 美國總統川普今天(28日)於個人社群平台上宣布，下令美軍及南方司令部對古巴發動「精準打擊」，台指期貨...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3f8c3655-0c97-4419-b2a7-33d97b120b11.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國總統川普表示，已對古巴發動精準打擊。圖為他在社群媒體真實社群(Truth Social)公開的照片。(Truth Social@realDonaldTrump)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3f8c3655-0c97-4419-b2a7-33d97b120b11.jpg&q=75"></div><p align="center"><em>美國總統川普表示，已對古巴發動精準打擊。圖為他在社群媒體真實社群(Truth Social)公開的照片。(Truth Social@realDonaldTrump)</em></p>
 
 美國總統川普今天(28日)於個人社群平台上宣布，下令美軍及南方司令部對古巴發動「精準打擊」，台指期貨夜盤迅速翻黑，但之後逐漸回平盤。學者分析，川普選擇此時對古巴出手，主要著眼於中東與俄烏戰事逐漸降溫，急需透過一場複製過往處理委內瑞拉模式，重振期中選舉後的政治聲望。由於採「速戰速決」，對美國經濟和通膨影響有限。
 
@@ -1210,7 +1210,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 美國總統川普(Donald Trump)最新發言改口稱不會簽署國會通過的晶片管制法案，但會讓此立法繼續推進，引...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3c2ed62c-011e-4ff2-a434-6fd9564971d1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國總統川普(Donald Trump)1稱不會簽署國會通過的晶片管制法案。資料照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3c2ed62c-011e-4ff2-a434-6fd9564971d1.jpg&q=75"></div><p align="center"><em>美國總統川普(Donald Trump)1稱不會簽署國會通過的晶片管制法案。資料照。</em></p>
 
 美國總統川普(Donald Trump)最新發言改口稱不會簽署國會通過的晶片管制法案，但會讓此立法繼續推進，引發討論。分析師今天(28日)表示，法案最終仍會依法生效，川普此舉具有撇清責任的意味，如此對中國以及美國國內都有交代。分析師並提到，這項法案終將影響AI、半導體產業發展、營收認列週期等，帶來政治折價的效應。
 
@@ -1234,7 +1234,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 2026-12-28 16:49(12-28 16:50更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a09c4af7-4c5e-4b04-a42e-70808fdc2209.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fa09c4af7-4c5e-4b04-a42e-70808fdc2209.jpg&q=75"></div>
 
 前民進黨秘書長、台糖前董事長吳乃仁(圖)因台糖土地賤賣案，須賠償台糖1.7億多元。資料照。(民進黨記者聯誼會提供)
 
@@ -1254,7 +1254,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 國發會今天(28日)公布11月景氣對策信號綜合判斷分數為39分，較上月減少1分，連續12個月亮出代表景氣熱...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261228000069.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>國發會28日公布11月景氣燈號續亮代表景氣「熱絡」的紅燈，已經連續12個月亮出紅燈，續寫史上最長紅燈紀錄。圖為台北市信義商圈逛街民眾。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261228000069.jpg&q=75"></div><p align="center"><em>國發會28日公布11月景氣燈號續亮代表景氣「熱絡」的紅燈，已經連續12個月亮出紅燈，續寫史上最長紅燈紀錄。圖為台北市信義商圈逛街民眾。</em></p>
 
 國發會今天(28日)公布11月景氣對策信號綜合判斷分數為39分，較上月減少1分，連續12個月亮出代表景氣熱絡的紅燈，再創最長紅燈紀錄。不過，景氣領先指標經回溯修正後已連續2個月下滑。國發會指出，目前金融市場波動尚未影響實質出口及訂單表現，但考量高基期、美國科技管制等不確定因素，預期明年經濟將由今年的強勁成長轉向穩健、溫和成長。
 
@@ -1280,7 +1280,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 台新銀行與新光銀行、永豐銀行與京城銀行將於2027年1月1日正式合併，4家銀行因應系統整併作業，將自20...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/402c6cc9-9f9e-4c95-8555-b0a9ec8ff728.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台新銀行與新光銀行、永豐銀行與京城銀行將於2027年1月1日正式合併，因應系統整併作業，將自2026年12月28日凌晨零時起，陸續暫停ATM、網路銀行、金融卡等服務。示意圖。(Freepik圖庫)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F402c6cc9-9f9e-4c95-8555-b0a9ec8ff728.jpg&q=75"></div><p align="center"><em>台新銀行與新光銀行、永豐銀行與京城銀行將於2027年1月1日正式合併，因應系統整併作業，將自2026年12月28日凌晨零時起，陸續暫停ATM、網路銀行、金融卡等服務。示意圖。(Freepik圖庫)</em></p>
 
 台新銀行與新光銀行、永豐銀行與京城銀行將於2027年1月1日正式合併，4家銀行因應系統整併作業，將自2026年12月28日凌晨零時起，陸續暫停ATM、網路銀行、金融卡等服務，民眾跨年期間若有提款、轉帳、繳費需求，最好提前備妥現金。 台新銀與新光銀合併基準日為2027年1月1日，因應系統整併，原新光銀各項金融服務將分階段停止或暫停。 根據公告，實體ATM方面，新光銀實體ATM將於2026年12月31日下午3時20分起暫停全功能服務，直至2027年1月3日晚間10時全面恢復服務；台新銀實體ATM則將於2027年1月1日凌晨4時起至1月2日下午2時止，暫停全功能服務。 新光金融卡將於2026年12月31日下午3時20分起，暫停提款、轉帳、繳費、存款等全功能服務；新光簽帳金融卡也將在2026年12月31日晚間8時30分起暫停簽帳功能，兩者都將於2027年1月2日下午2時起恢復服務。 台新銀行說明，新光金融卡自2027年1月2日下午2時起，可至台新銀實體ATM進行提款、存款等服務，且不收取跨行交易作業手續費。 網路銀行方面，新光銀的官網、網路銀行、行動銀行App將自2026年12月31日晚間6時起，停止全功能服務；台新網路銀行、行動銀行App、網路ATM、Richart App、Richart Life App、官網繳費中心及線上櫃台、電子化授權業務、LINE官方帳號個人化服務及帳務推播等，將於2027年1月1日凌晨4時至1月2日下午2時之間，暫停全功能服務。 信用卡方面，台新銀行說明，將自2027年1月1日中午12時起，進行信用卡系統資料轉換與整併業務，部分信用卡交易可能受影響，影響時間至1月2日下午2時止，建議預先規劃並備妥其他支付方式，以免影響重要交易。 永豐銀行與京城銀行也將於2027年1月1日正式合併，旗下各項數位化服務自2026年12月28日凌晨零時起，依公告排程陸續暫停或終止服務。 實體ATM方面，永豐銀說明，自2027年1月1日凌晨5時起暫停服務，全台逾80家指定分行將加開新台幣臨櫃提款服務，客戶持本人身分證及金融卡即可辦理，每日上限新台幣12萬元。 根據公告，原京城銀客戶可自2026年12月31日下午3時30分起使用臨櫃提款服務，永豐銀客戶可自2027年1月1日上午9時起使用臨櫃提款服務，若系統尚未恢復對外服務，均可使用至1月2日晚間6時。 網銀及App方面，京城銀部分，「京匯通App」及「京匯通WEB」將於2026年12月30日中午12時起終止服務；「友善網銀」、「企業網銀」、「行動銀行App」及「個人網路銀行」將於2026年12月31日下午3時起終止服務。 永豐銀方面，「MMA金融交易網」、「行動銀行」、「DAWHO App」及「MMAb2c華商個人金融網」等服務將於2027年1月1日凌晨5時起暫停，預計於1月2日晚間6時全面恢復服務。 永豐銀提醒，原京城銀客戶於2026年底前可至京城銀各分行，或合併後於永豐MMA金融交易網、永豐行動銀行App「京城專區」及各分行查詢重新配發的14碼存款帳號。
 
@@ -1294,7 +1294,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 將角逐下屆全國商業總會理事長的商總監事劉錦村今天(28日)到台北地檢署按鈴告發，指控現任理事長許舒博...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/91b40414-aea8-4162-b4bc-a0be74e85fc7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>商總監事告發理事長許舒博(圖)動員商總職員參與許舒博配偶賴淑娞的斗六市長競選活動。資料照。(謝佳興 攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F91b40414-aea8-4162-b4bc-a0be74e85fc7.jpg&q=75"></div><p align="center"><em>商總監事告發理事長許舒博(圖)動員商總職員參與許舒博配偶賴淑娞的斗六市長競選活動。資料照。(謝佳興 攝)</em></p>
 
 將角逐下屆全國商業總會理事長的商總監事劉錦村今天(28日)到台北地檢署按鈴告發，指控現任理事長許舒博、秘書長劉守仁利用職務影響力及組織行政資源，動員商總職員參與許舒博配偶賴淑娞的斗六市長競選活動，涉及職權濫用及不當使用組織資源，要求北檢全面徹查，並呼籲許舒博主動辭去理事長職務。商總則回應，將於明天(29日)商總與行政院長卓榮泰舉行座談時統一對外回覆。
 
@@ -1318,7 +1318,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 台北股市今天(28日)走勢震盪，盤中最低下跌逾800點，終場下跌169.68點，跌破38000點關卡，收在37870.3...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3907a39a-ead2-471a-895e-70c3df1ea7c0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台股28日終場下跌169.68點，跌破38000點關卡，收在37870.34點。資料照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3907a39a-ead2-471a-895e-70c3df1ea7c0.jpg&q=75"></div><p align="center"><em>台股28日終場下跌169.68點，跌破38000點關卡，收在37870.34點。資料照。</em></p>
 
 台北股市今天(28日)走勢震盪，盤中最低下跌逾800點，終場下跌169.68點，跌破38000點關卡，收在37870.34點，成交值萎縮至新台幣5283.6億元，為今年次低量。
 
@@ -1334,7 +1334,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 美國晶片出口管制升級，經濟部初步評估對台灣明年出口及經濟成長的衝擊有限，不過，中央大學經濟系教授...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9f88f6de-3d24-467e-9ebf-a32c42815721.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中央大學經濟系教授姚睿(右1)28日指出，美國晶片出口管制升級，恐使台灣AI供應鏈面臨伺服器出貨成長放緩、法遵成本增加及訂單確認週期拉長等3大挑戰，相關衝擊不容低估。(楊文君攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9f88f6de-3d24-467e-9ebf-a32c42815721.jpg&q=75"></div><p align="center"><em>中央大學經濟系教授姚睿(右1)28日指出，美國晶片出口管制升級，恐使台灣AI供應鏈面臨伺服器出貨成長放緩、法遵成本增加及訂單確認週期拉長等3大挑戰，相關衝擊不容低估。(楊文君攝)</em></p>
 
 美國晶片出口管制升級，經濟部初步評估對台灣明年出口及經濟成長的衝擊有限，不過，中央大學經濟系教授姚睿今天 (28 日 ) 指出，台灣近年對東南亞出口快速成長，若美國加強防堵晶片透過第三國流入中國，台灣 AI 供應鏈恐面臨伺服器出貨成長放緩、法遵成本增加，以及訂單確認週期拉長等 3 大挑戰。
 
@@ -1358,7 +1358,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 立法院經濟委員會今天(28日)舉行「多層次傳銷管理法」修法公聽會。針對多層次傳銷由現行的「報備制」改...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/1f497a04-65c7-479d-851c-829e2b6e0bb8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>立法院經濟委員會28日舉行「多層次傳銷管理法」修法公聽會。圖為公平會主祕毛浩吉。(翻攝國會頻道)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F1f497a04-65c7-479d-851c-829e2b6e0bb8.jpg&q=75"></div><p align="center"><em>立法院經濟委員會28日舉行「多層次傳銷管理法」修法公聽會。圖為公平會主祕毛浩吉。(翻攝國會頻道)</em></p>
 
 立法院經濟委員會今天(28日)舉行「多層次傳銷管理法」修法公聽會。針對多層次傳銷由現行的「報備制」改為「許可制」，傳銷業者幾乎一面倒反對，公平會在報告中也指出，改採「許可制」，將限制業者自由發展，不利整體傳銷產業。不過，包括學界和商總則在會中呼籲，透過改為「許可制」，讓合法業者得以獲得社會信任，達到「良幣驅逐劣幣」並與國際接軌。
 
@@ -1436,7 +1436,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 2026-12-28 09:51(12-28 09:52更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3907a39a-ead2-471a-895e-70c3df1ea7c0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3907a39a-ead2-471a-895e-70c3df1ea7c0.jpg&q=75"></div>
 
 台股28日早盤走勢震盪，最低滑落至37255點，約跌780點。
 
@@ -1504,7 +1504,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 預售屋解約潮持續升溫，永慶房產集團統計，今年前10月相較於2024年，解約件數大增175%，以台中、台南最...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261208000105.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>永慶房產集團根據實價登錄資料統計，今年前10月相較於2024年，預售屋解約件數增加175%，解約物件總金額也增加159%。資料照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261208000105.jpg&q=75"></div><p align="center"><em>永慶房產集團根據實價登錄資料統計，今年前10月相較於2024年，預售屋解約件數增加175%，解約物件總金額也增加159%。資料照。</em></p>
 
 預售屋解約潮持續升溫，永慶房產集團統計，今年前 10 月相較於 2024 年，解約件數大增 175% ，以台中、台南最為明顯。房仲業者指出，目前以投資客認賠退場較為明顯，但近期銀行房貸資金再度吃緊，房貸排撥恐成下一波解約潮的變數。
 
@@ -1546,7 +1546,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 美國總統川普(Donald Trump)表態願意簽署美國國會通過的晶片管制法案，但也暗示可能放寬執行力道。分析...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/cdfebe2c-2065-4394-9a55-b782c74c1946.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>分析師指出，友盟國家及企業的配合意願，以及美國能投入多少資源落實管制，都將影響美國晶片管制法案的實際成效。(示意圖/AI生成)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fcdfebe2c-2065-4394-9a55-b782c74c1946.jpg&q=75"></div><p align="center"><em>分析師指出，友盟國家及企業的配合意願，以及美國能投入多少資源落實管制，都將影響美國晶片管制法案的實際成效。(示意圖/AI生成)</em></p>
 
 美國總統川普(Donald Trump)表態願意簽署美國國會通過的晶片管制法案，但也暗示可能放寬執行力道。分析師今天(26日)指出，法案中的晶片追蹤機制、要求友盟配合管制措施，雖是有效阻止先進晶片、AI技術流入中國的手段，但也可能促使非友盟國家轉向與中國擴大合作，且友盟國家及企業的配合意願，以及美國能投入多少資源落實管制，都將影響這項法案的實際成效。
 
@@ -1568,7 +1568,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 因應全球地緣政治變動、國際供應鏈重組，台灣智庫日前發布「台灣主權財富基金政策白皮書」，倡議以新台...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/957f23c8-fc12-4685-9f69-a809d271d6e5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台灣智庫日前發布「台灣主權財富基金政策白皮書」，倡議以新台幣300億元國家自有資本起步，透過海外投資取得關鍵資源、技術與通路，強化經濟安全。 圖為台北101，示意圖。(圖:freepik)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F957f23c8-fc12-4685-9f69-a809d271d6e5.jpg&q=75"></div><p align="center"><em>台灣智庫日前發布「台灣主權財富基金政策白皮書」，倡議以新台幣300億元國家自有資本起步，透過海外投資取得關鍵資源、技術與通路，強化經濟安全。 圖為台北101，示意圖。(圖:freepik)</em></p>
 
 因應全球地緣政治變動、國際供應鏈重組，台灣智庫日前發布「台灣主權財富基金政策白皮書」，倡議以新台幣300億元國家自有資本起步，透過海外投資取得關鍵資源、技術與通路，強化經濟安全，為下一世代累積產業發展所需的資源與機會。
 
@@ -1606,7 +1606,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 英國「金融時報」訪查華爾街分析圈後研判，在經歷13年來最大年度跌幅後，黃金價格料將於2027年反彈，...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/cfa0b1d9-aaf6-4211-8fd7-f3335b4bf96a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>華爾街預估，金價今年重挫後，明年可望回升。示意圖(Jingming Pan/Unsplash圖庫)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fcfa0b1d9-aaf6-4211-8fd7-f3335b4bf96a.jpg&q=75"></div><p align="center"><em>華爾街預估，金價今年重挫後，明年可望回升。示意圖(Jingming Pan/Unsplash圖庫)</em></p>
 
 英國「金融時報」訪查華爾街分析圈後研判，在經歷13年來最大年度跌幅後，黃金價格料將於2027年反彈，2027年底金價預測中位數約每盎司4500美元，較2026年底反彈逾兩成。
 
@@ -1644,7 +1644,7 @@ WGC指出，以黃金為擔保的指數股票型基金(ETF)需求持續增加，
 
 [Rti央廣新聞] 為強化金融資安，傳統簡訊一次性密碼(OTP)驗證方式即將退場，各公股行庫已著手盤點相關配套，除在行...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6882b09c-5cb3-4c9d-8c6d-9b38d0088414.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>傳統簡訊一次性密碼(OTP)驗證方式即將退場，各公股行庫著手準備配套，包括FIDO生物辨識機制，甚至手機搖動、圖形辨識等作法都在研議中。示意圖(Unsplash)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6882b09c-5cb3-4c9d-8c6d-9b38d0088414.jpg&q=75"></div><p align="center"><em>傳統簡訊一次性密碼(OTP)驗證方式即將退場，各公股行庫著手準備配套，包括FIDO生物辨識機制，甚至手機搖動、圖形辨識等作法都在研議中。示意圖(Unsplash)</em></p>
 
 為強化金融資安，傳統簡訊一次性密碼(OTP)驗證方式即將退場，各公股行庫已著手盤點相關配套，除在行動銀行APP導入FIDO生物辨識機制外，也將陸續導入手機搖動、圖形辨識等作法，確保交易為本人實體手持裝置操作。
 
@@ -1680,7 +1680,7 @@ WGC指出，以黃金為擔保的指數股票型基金(ETF)需求持續增加，
 
 [Rti央廣新聞] 人工智慧(AI)商機持續擴大，帶動半導體產業加速擴產，外界憂心水電供應恐成為台灣半導體產業發展的瓶頸...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3aff1f6f-1d2d-49fc-8c6c-fe3379ccf581.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>經濟部長龔明鑫接受網路節目訪問，談到半導體產業發展等議題。資料照片。(楊文君攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3aff1f6f-1d2d-49fc-8c6c-fe3379ccf581.jpg&q=75"></div><p align="center"><em>經濟部長龔明鑫接受網路節目訪問，談到半導體產業發展等議題。資料照片。(楊文君攝)</em></p>
 
 人工智慧 (AI) 商機持續擴大，帶動半導體產業加速擴產，外界憂心水電供應恐成為台灣半導體產業發展的瓶頸。經濟部長龔明鑫今天 (25 日 ) 接受網路節目《 Emmy 追劇時間》專訪時表示，已有半導體業者提出 2030 年後的用地需求，台灣不能因為水電問題就自我設限，而是應該做好準備，滿足產業發展所需的資源。
 
@@ -1702,7 +1702,7 @@ WGC指出，以黃金為擔保的指數股票型基金(ETF)需求持續增加，
 
 [Rti央廣新聞] 美國持續強化對中國的晶片出口管制，經濟部長龔明鑫今天(25日)接受網路節目專訪時表示，台美政府之間已...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/d3ccd3bc-1db1-49f1-ab83-7398a227afa0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台灣擬強化高階晶片出口管制。示意圖。(圖 : unsplash)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fd3ccd3bc-1db1-49f1-ab83-7398a227afa0.jpg&q=75"></div><p align="center"><em>台灣擬強化高階晶片出口管制。示意圖。(圖 : unsplash)</em></p>
 
 美國持續強化對中國的晶片出口管制，經濟部長龔明鑫今天 (25 日 ) 接受網路節目專訪時表示，台美政府之間已有一定默契，雙方定期召開會議、交換資訊，隨著台美簽署對等貿易協定 (ART) ，相關出口管制措施也將進一步法制化，主要會從貿易法著手。龔明鑫也認為，未來美中科技競爭將是一場技術及資本密集度的戰爭，美國有龐大的資本市場支撐，長期而言應該仍具有優勢。
 
@@ -1732,7 +1732,7 @@ WGC指出，以黃金為擔保的指數股票型基金(ETF)需求持續增加，
 
 [Rti央廣新聞] 外界憂心人工智慧(AI)泡沫化，經濟部長龔明鑫今天(25日)接受網路節目專訪時表示，AI就像是再一次的工業...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3be3d268-9b66-438b-8053-8727e8d6b9d2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>經濟部長龔明鑫表示，AI是再一次的工業革命，實體產業發展趨勢不可逆。資料照片。(謝佳興 攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3be3d268-9b66-438b-8053-8727e8d6b9d2.jpg&q=75"></div><p align="center"><em>經濟部長龔明鑫表示，AI是再一次的工業革命，實體產業發展趨勢不可逆。資料照片。(謝佳興 攝)</em></p>
 
 外界憂心人工智慧 (AI) 泡沫化，經濟部長龔明鑫今天 (25 日 ) 接受網路節目專訪時表示， AI 就像是再一次的工業革命，實體產業發展趨勢不可逆，目前部分高科技產業的訂單已看到 2029 年，甚至有半導體業者已提出 2030 年後的用地需求。他比較擔心的是，企業現金流能否支應龐大的資本支出，短期資本市場可能會有波動。
 
@@ -1758,7 +1758,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 在 2026 年四次川習會後，美國與中國在科技管制與貿易政策的衝突是否會逐漸降低，是今年全球所關注的焦...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f28829fa-e4d1-47bf-ae19-ee28c58ee3c6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>《出口管制現代化法案》對半導體廠商的影響大(AI圖∕程寬厚)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff28829fa-e4d1-47bf-ae19-ee28c58ee3c6.jpg&q=75"></div><p align="center"><em>《出口管制現代化法案》對半導體廠商的影響大(AI圖∕程寬厚)</em></p>
 
 在 2026 年四次川習會後，美國與中國在科技管制與貿易政策的衝突是否會逐漸降低，是今年全球所關注的焦點。然而，今年以來，包含美國的美超微（Supermicro）公司涉及的晶片偷運中國問題，以及美國輝達（Nvidia）公司與新加坡商 Megaspeed 交易可能涉及轉運先進晶片至中國的事件被揭露後，美國國會對於美國行政部門的晶片管制落實程度已高度重視。為此，美國參議院與眾議院已陸續通過《出口管制現代化法案》（Export Controls Modernization Act），強化對中國的科技出口管制政策。
 
@@ -1772,7 +1772,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 《出口管制現代化法案》除了禁止企業向中國出售最先進晶片外，對於部分核准出口的成熟製程晶片也進一步管制銷售總量，新法案規定未來准許銷售至中國與澳門等地的晶片不能超過供應美國市場數量的 50%，且必須滿足美國市場的需求後才可以對中國市場供貨。換句話說，未來晶片製造或使用晶片的品牌廠商必須確保滿足美國市場的需求後，才可以向中國市場出貨。因此，在美國新法實施後，對中國而言，除了無法取得先進晶片影響外，若中國企業與美國市場均有使用的成熟製程晶片也會受到管制。因此，中國 AI 產業的發展將會受到進一步的限制。若進一步考慮美國對半導體設備維修的管制，則中國既有的半導體生產也可能會受到影響。
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/637868a9-e58d-4690-94a9-f3e65bb5ad35.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F637868a9-e58d-4690-94a9-f3e65bb5ad35.jpg&q=75"></div>
 
 【《出口管制現代化法案》對我國半導體產業的可能影響範圍】
 
@@ -1782,7 +1782,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 最後，在中國市場同款晶片銷售不能大於美國市場銷售量的一半的規定下，中國市場的銷售將面對更嚴格的限制。中國晶片銷售市場占比大的台灣廠商受《出口管制現代化法案》的影響會愈大。儘管新法案對中國市場占比銷售愈大的廠商影響愈多，美國政府更須要嚴格打擊晶片藉由其他國家轉運的行為，否則，當法律規範愈嚴格時，晶片轉運的套利空間愈大，轉運動機就不會消失。對政府而言，除了取締外，讓廠商了解違反美國法律被處罰的金額與列入實體清單所需支付的代價，將遠高於協助轉運的獲利，才可以有效杜絕違規轉運的行為。
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/8296f97f-148e-48f7-8f62-1257b32c4b2b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F8296f97f-148e-48f7-8f62-1257b32c4b2b.jpg&q=75"></div>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -1854,7 +1854,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 2026-12-23 11:41(12-23 11:54更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/7fddec5d-55d7-43f2-b181-1c111cfdb532.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F7fddec5d-55d7-43f2-b181-1c111cfdb532.jpg&q=75"></div>
 
 美國老牌影星與導演克林伊斯威特(Clint Eastwood)辭世，享耆壽96歲。
 
@@ -1874,7 +1874,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 日經亞洲（Nikkei Asia）報導，台灣雖然國際處境受限，但與他國外交互動仍日益頻繁。隨著國際社會對...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/aaed1abb-dfc0-415f-b971-276902927704.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日經亞洲報導，台灣雖然國際處境受限，但與他國外交互動仍日益頻繁，隨著各國對中國疑慮升高，美國以外的國家也開始公開表達立場，共同因應安全挑戰。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Faaed1abb-dfc0-415f-b971-276902927704.jpg&q=75"></div><p align="center"><em>日經亞洲報導，台灣雖然國際處境受限，但與他國外交互動仍日益頻繁，隨著各國對中國疑慮升高，美國以外的國家也開始公開表達立場，共同因應安全挑戰。</em></p>
 
 日經亞洲（Nikkei Asia）報導，台灣雖然國際處境受限，但與他國外交互動仍日益頻繁。隨著國際社會對中國疑慮升高，美國以外的國家也開始公開表達立場，並與台灣合作因應共同的安全挑戰。
 
@@ -1918,7 +1918,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 輝達(Nvidia)執行長黃仁勳的女兒黃敏珊(Madison Huang)月初在華府舉行的GTC大會上率領一行人巡視展場，...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/4978156e-0b12-4c62-ab2d-489c9c5449f3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黃仁勳的女兒黃敏珊6年前加入輝達，如今已是公司內部舉足輕重的人物，影響力遠超過其活動策劃和行銷的正式職務。資料照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F4978156e-0b12-4c62-ab2d-489c9c5449f3.jpg&q=75"></div><p align="center"><em>黃仁勳的女兒黃敏珊6年前加入輝達，如今已是公司內部舉足輕重的人物，影響力遠超過其活動策劃和行銷的正式職務。資料照。</em></p>
 
 輝達(Nvidia)執行長黃仁勳的女兒黃敏珊(Madison Huang)月初在華府舉行的GTC大會上率領一行人巡視展場，並與合作夥伴及與會者合影互動，傳達黃家重新回到檯面的訊息。
 
@@ -1986,7 +1986,7 @@ NDAA除其他條款外，也授權採購從軍機到艦艇等各類軍事裝備�
 
 [Rti央廣新聞] 公部門勞工聯合會與資安監測網站表示，瑞士西南部瓦萊邦（Wallis）遭遇網路攻擊，導致警察、法官及其他...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/7e80c59f-b370-499c-8ace-b64c3c2e5435.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>瑞士西南部瓦萊邦（Wallis）遭遇網路攻擊，導致警察、法官及其他公務員的個資遭竊。示意圖。（AI生成）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F7e80c59f-b370-499c-8ace-b64c3c2e5435.jpg&q=75"></div><p align="center"><em>瑞士西南部瓦萊邦（Wallis）遭遇網路攻擊，導致警察、法官及其他公務員的個資遭竊。示意圖。（AI生成）</em></p>
 
 公部門勞工聯合會與資安監測網站表示，瑞士西南部瓦萊邦（Wallis）遭遇網路攻擊，導致警察、法官及其他公務員的個資遭竊。
 
@@ -2016,7 +2016,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 2026-12-28 22:17(12-28 22:22更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a57b4ca8-4b4f-4d59-ac4b-aa69abd57a66.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fa57b4ca8-4b4f-4d59-ac4b-aa69abd57a66.jpg&q=75"></div>
 
 美國聯邦參議院民主黨領袖舒默（Chuck Schumer）(圖)譴責川普政府襲擊古巴的行動，表示事先並未徵詢國會的意見。資料照片。
 
@@ -2036,7 +2036,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 [Rti央廣新聞] 美國總統川普(Donald Trump)今天(28日)下令襲擊古巴首都哈瓦那，國際社會從對手到盟友，均紛紛呼籲美國...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/c6369d7d-efc8-4d24-a8cf-01eed0ef4287.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>哥倫比亞總統艾思普雷雅(Abelardo de la Espriella) 。資料照。(FB@Abelardo de la Espriella)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fc6369d7d-efc8-4d24-a8cf-01eed0ef4287.jpg&q=75"></div><p align="center"><em>哥倫比亞總統艾思普雷雅(Abelardo de la Espriella) 。資料照。(FB@Abelardo de la Espriella)</em></p>
 
 美國總統川普(Donald Trump)今天(28日)下令襲擊古巴首都哈瓦那，國際社會從對手到盟友，均紛紛呼籲美國遵守國際法。不過哥倫比亞總統與西班牙極右派政黨「民聲黨」(Vox)黨魁阿巴斯卡爾(Santiago Abascal)卻逆風表態，支持川普對古巴的軍事行動。
 
@@ -2064,7 +2064,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 [Rti央廣新聞] 美軍今天(28日)對古巴展開「精準打擊」，總統川普、國防部長赫格塞斯（Pete Hegseth）與國務卿盧比歐（...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e5d73d20-45f0-439a-893f-a445fc7f0ea8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美軍襲擊古巴，美國副總統范斯(JD Vance)(圖)保持沉默引發外界關注。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe5d73d20-45f0-439a-893f-a445fc7f0ea8.jpg&q=75"></div><p align="center"><em>美軍襲擊古巴，美國副總統范斯(JD Vance)(圖)保持沉默引發外界關注。資料照片。</em></p>
 
 美軍今天(28日)對古巴展開「精準打擊」，總統川普、國防部長赫格塞斯（Pete Hegseth）與國務卿盧比歐（Marco Rubio)紛紛發文宣揚此事，並強調古巴對美國國安構成威脅，副總統范斯（JD Vance)則保持沉默，引起外界關注。
 
@@ -2092,7 +2092,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 2026-12-28 21:43(12-28 21:44更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/218b78de-f6eb-4e5d-a0af-4f88f627ae26.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F218b78de-f6eb-4e5d-a0af-4f88f627ae26.jpg&q=75"></div>
 
 美軍襲擊古巴，大批古巴裔民眾聚集在邁阿密小哈瓦那社區街頭慶祝。
 
@@ -2118,7 +2118,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 2026-12-28 21:29(12-28 21:39更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/7340a612-7c20-4765-8df0-20c8c747870c.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F7340a612-7c20-4765-8df0-20c8c747870c.jpg&q=75"></div>
 
 在美國對古巴發動攻擊後，古巴軍方人員視察哈瓦那造船廠受損情形。
 
@@ -2146,7 +2146,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 [Rti央廣新聞] 在美國對哈瓦那(Havana)發動攻擊後，包括「漢莎航空」(Lufthansa)和「美國航空」(American Airlines)等...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/19e4b3d7-890b-47fe-b249-99eb13fe2330.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在美國對哈瓦那(Havana)發動攻擊後，包括「漢莎航空」(Lufthansa)和「美國航空」(American Airlines)等多家航空公司，今天(28日)取消了飛往古巴的航班。圖為德國漢莎航空(Lufthansa)公司。示意圖。(AFP)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F19e4b3d7-890b-47fe-b249-99eb13fe2330.jpg&q=75"></div><p align="center"><em>在美國對哈瓦那(Havana)發動攻擊後，包括「漢莎航空」(Lufthansa)和「美國航空」(American Airlines)等多家航空公司，今天(28日)取消了飛往古巴的航班。圖為德國漢莎航空(Lufthansa)公司。示意圖。(AFP)</em></p>
 
 在美國對哈瓦那(Havana)發動攻擊後，包括「漢莎航空」(Lufthansa)和「美國航空」(American Airlines)等多家航空公司，今天(28日)取消了飛往古巴的航班，或表示將避開古巴領空。這進一步干擾了前往該島的航空交通，而古巴原本就面臨嚴重的航空燃油短缺問題。
 
@@ -2186,7 +2186,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 2026-12-28 20:43(12-28 20:45更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/99bb34c6-2369-43bc-b3c5-b53dc5726cc4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F99bb34c6-2369-43bc-b3c5-b53dc5726cc4.jpg&q=75"></div>
 
 古巴總統狄亞士-卡奈(Miguel Diaz-Canel)(圖)反駁美國動武正當性，強調願避免軍事情勢升級。資料照。(AFP)
 
@@ -2212,7 +2212,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 [Rti央廣新聞] 香港政府表示，緬甸總統敏昂萊（Min Aung Hlaing）將於29日及30日訪問香港。敏昂萊此前在中國桂林與中...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3d471aba-e251-480a-a3fa-ae0bbd9d8e33.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>緬甸總統敏昂萊(Min Aung Hlaing)(圖)將訪問香港。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3d471aba-e251-480a-a3fa-ae0bbd9d8e33.jpg&q=75"></div><p align="center"><em>緬甸總統敏昂萊(Min Aung Hlaing)(圖)將訪問香港。資料照片。</em></p>
 
 香港政府表示，緬甸總統敏昂萊（Min Aung Hlaing）將於29日及30日訪問香港。 敏昂萊此前在中國桂林與中國官員及其他東南亞領袖會晤。
 
@@ -2244,7 +2244,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 2026-12-28 20:14(12-28 20:15更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a375682f-aedc-4759-9038-e38462f4c0b4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fa375682f-aedc-4759-9038-e38462f4c0b4.jpg&q=75"></div>
 
 美國28日對古巴發動軍事攻擊，古巴首都哈瓦那的造船廠冒出濃煙。
 
@@ -2264,7 +2264,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 [Rti央廣新聞] 日本北海道連日大雪，十勝地區陸別町27日測得攝氏零下32.1度，不僅創下北海道今年入冬以來最低溫，也刷...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/213b9ad7-5eae-474c-8ae7-bf18fa277a0b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日本北海道連日大雪，十勝地區陸別町27日測得攝氏零下32.1度，不僅創下北海道今年入冬以來最低溫，也刷新當地12月最低氣溫紀錄。(AFP)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F213b9ad7-5eae-474c-8ae7-bf18fa277a0b.jpg&q=75"></div><p align="center"><em>日本北海道連日大雪，十勝地區陸別町27日測得攝氏零下32.1度，不僅創下北海道今年入冬以來最低溫，也刷新當地12月最低氣溫紀錄。(AFP)</em></p>
 
 日本北海道連日大雪，十勝地區陸別町27日測得攝氏零下32.1度，不僅創下北海道今年入冬以來最低溫，也刷新當地12月最低氣溫紀錄，有民眾直呼「冷到耳朵刺痛」。氣象廳預測，元旦起將再有一波強烈寒流來襲，北海道部分地區恐出現警報級大雪，影響新年假期交通。
 
@@ -2296,7 +2296,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 [Rti央廣新聞] 泰國媒體報導，泰國最高法院今天(28日)暫停了25名參議員的職務。這些參議員被控串謀操控上屆參議院選舉...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/181b36bd-1760-48fc-b953-ad15ba17aec1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>由於涉及2024年選舉舞弊， 泰國25名參議員遭最高法院停職。圖為泰國國會。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F181b36bd-1760-48fc-b953-ad15ba17aec1.jpg&q=75"></div><p align="center"><em>由於涉及2024年選舉舞弊， 泰國25名參議員遭最高法院停職。圖為泰國國會。資料照片。</em></p>
 
 泰國媒體報導，泰國最高法院今天(28日)暫停了25名參議員的職務。這些參議員被控串謀操控上屆參議院選舉，該案涉及買票醜聞，若罪名成立，他們恐將面臨牢獄之災。
 
@@ -2330,7 +2330,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 [Rti央廣新聞] 古巴官方報紙「格蘭瑪報」（Granma）今天(28日)報導，古巴首都哈瓦那港口設施清晨遭美國攻擊。這是古巴...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/fff7ade5-d687-4613-9fe2-082c842d2fc8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴哈瓦那造船廠遭到美軍攻擊冒出黑煙，民眾聚集觀望。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ffff7ade5-d687-4613-9fe2-082c842d2fc8.jpg&q=75"></div><p align="center"><em>古巴哈瓦那造船廠遭到美軍攻擊冒出黑煙，民眾聚集觀望。</em></p>
 
 古巴官方報紙「格蘭瑪報」（Granma）今天(28日)報導，古巴首都哈瓦那港口設施清晨遭美國攻擊。這是古巴官媒首度承認美國總統川普先前宣布的軍事攻擊。
 
@@ -2362,7 +2362,7 @@ BBC：美國打古巴 策動容易終結難 美國攻擊古巴首都哈瓦那 �
 
 [Rti央廣新聞] 俄羅斯總統普丁（Vladimir Putin）今天（28日）在克里姆林宮接待斯洛伐克總理費佐（Robert Fico），...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/7934e343-420e-4cf1-8698-bd4d128223ad.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄羅斯總統普丁（Vladimir Putin）(右)今天（28日）在克里姆林宮接待斯洛伐克總理費佐（Robert Fico）(左)。(AFP)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F7934e343-420e-4cf1-8698-bd4d128223ad.jpg&q=75"></div><p align="center"><em>俄羅斯總統普丁（Vladimir Putin）(右)今天（28日）在克里姆林宮接待斯洛伐克總理費佐（Robert Fico）(左)。(AFP)</em></p>
 
 俄羅斯總統普丁（Vladimir Putin） 今天（28日）在克里姆林宮接待斯洛伐克總理費佐（Robert Fico），這是俄烏戰爭開打近5年來，歐盟（EU）國家領袖罕見拜訪莫斯科。
 
@@ -2390,7 +2390,7 @@ BBC：美國打古巴 策動容易終結難 美國攻擊古巴首都哈瓦那 �
 
 [Rti央廣新聞] 泰國總理阿努廷（Anutin Charnvirakul）昨天（27日）在中國廣西舉行的「瀾滄江—湄公河合作」領導人...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/cc325dbf-ff70-48f9-959d-339c9db9b2b7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>緬甸總統敏昂萊(右)27日與泰國總理阿努廷(左)會談，討論兩國合作事宜。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fcc325dbf-ff70-48f9-959d-339c9db9b2b7.jpg&q=75"></div><p align="center"><em>緬甸總統敏昂萊(右)27日與泰國總理阿努廷(左)會談，討論兩國合作事宜。資料照片。</em></p>
 
 泰國總理阿努廷（Anutin Charnvirakul）昨天（27日）在中國廣西舉行的「瀾滄江—湄公河合作」領導人會議期間，與緬甸總統敏昂萊（Min Aung Hlaing）進行雙邊會談，聚焦跨境河川污染、網路詐騙、毒品走私及邊境安全等議題，並同意將加強合作。 泰國公共電視台（Thai PBS）今天（28日）報導，河川污染是此次雙邊會談的重點之一。阿努廷感謝緬甸協助泰國官員赴大其力（Tachileik）進行工作會議，並支持雙方在邊境兩側採集水樣，以利透明檢測。 泰國副總理兼高等教育、科學、研究與創新部長尤德查南（Yodchanan Wongsawat）也向敏昂萊提交泰國研究報告，說明採礦活動對賽河（Sai River）及郭河（Kok River）水質的影響。 敏昂萊同意將研究結果交由兩國聯合工作小組進一步檢視，並支持雙方共同採集及分析水樣。 泰國北部河川污染問題持續受到關注，其污染源疑似與上游的緬甸東北部撣邦境內礦場有關，泰國民代和民團曾多次要求中國政府對中資在緬甸投資的礦場造成的跨境污染負責。 曼谷郵報（Bangkok Post）今天指出，尤德查南27日表示，泰國已向中國提交郭河及賽河流域33座礦場名單，要求中方查明相關礦場是否有中國投資或礦產買家涉入，並提議檢查礦場及建立聯合水質監測機制。 除了河川污染問題，泰緬領導人也同意加強打擊跨境犯罪，阿努廷要求緬甸妥善照顧因涉嫌非法跨越邊境、涉及詐騙活動而遭拘留的泰國公民，並表示，應依個案事實及犯罪性質進行審查，再安排遣返。 敏昂萊承諾會妥善照顧遭拘留的泰國人，並要求泰國加強邊境管制，防止涉及網路犯罪的人員非法越境。 至於邊境安全，阿努廷要求緬甸確保境內武裝衝突不影響泰國邊境居民。敏昂萊表示，願意與泰國分享邊境局勢資訊，並已指示緬甸軍方優先處理相關問題。
 
@@ -2406,7 +2406,7 @@ BBC：美國打古巴 策動容易終結難 美國攻擊古巴首都哈瓦那 �
 
 2026-12-28 18:29(12-28 18:36更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9bf12f7b-303f-4627-ae27-ccf0d61cb7e8.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9bf12f7b-303f-4627-ae27-ccf0d61cb7e8.jpg&q=75"></div>
 
 克里姆林宮外交政策顧問鄂夏柯夫(Yury Ushakov)(圖)批評，美國軍事攻擊古巴是公然的侵略。資料照片。 (圖:克宮)
 
@@ -2436,7 +2436,7 @@ BBC：美國打古巴 策動容易終結難 美國攻擊古巴首都哈瓦那 �
 
 [Rti央廣新聞] 美國總統川普今天(28日)接受「紐約時報」記者專訪時指出，打擊古巴是為了應對該國「大量囤積」武器，「...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/178150c2-7028-478e-b909-006deb627c34.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國對古巴採取軍事行動，古巴首都哈瓦那一座海軍基地內的倉庫冒出濃煙。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F178150c2-7028-478e-b909-006deb627c34.jpg&q=75"></div><p align="center"><em>美國對古巴採取軍事行動，古巴首都哈瓦那一座海軍基地內的倉庫冒出濃煙。</em></p>
 
 美國總統川普今天(28日)接受「紐約時報」記者專訪時指出，打擊古巴是為了應對該國「大量囤積」武器，「我們不得不將其摧毀」，但這不涉及地面部隊行動。
 
@@ -2472,7 +2472,7 @@ BBC記者認為，這應該是一次「速戰速決」的行動，旨在摧毀�
 
 [Rti央廣新聞] 捷克重要歷史建築「布拉格工業宮」自2008年大火重創後關閉，2022年1月啟動整修，歷經約18年後重新開...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261228000087.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>捷克歷史建築「布拉格工業宮」在大火重創約18年後重新開放，重現1891年落成時的經典風貌，並導入地下化物流與現代防災設施。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261228000087.jpg&q=75"></div><p align="center"><em>捷克歷史建築「布拉格工業宮」在大火重創約18年後重新開放，重現1891年落成時的經典風貌，並導入地下化物流與現代防災設施。</em></p>
 
 捷克重要歷史建築「布拉格工業宮」自2008年大火重創後關閉，2022年1月啟動整修，歷經約18年後重新開放。這項耗資30億克朗（約新台幣43億元）的工程不僅在視覺上重現1891年落成時的經典風貌，更導入地下化物流與現代防災技術，以嶄新姿態迎接各項國際展演。
 
@@ -2480,7 +2480,7 @@ BBC記者認為，這應該是一次「速戰速決」的行動，旨在摧毀�
 
 布拉格工業宮建築外觀牆面飾有文化活動的磁磚。（圖：中央社）
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/20261228000089.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F20261228000089.jpg&q=75"></div>
 
 導覽人員介紹，工業宮（Industrial Palace）坐落於布拉格展覽中心，是當地為了慶祝1791年布拉格舉辦歐洲大陸最早工業展覽百週年，於1891年舉辦「百週年大地博覽會」所建，當年吸引近250萬人次造訪。當時由捷克建築師明斯伯格（Bedřich Münzberger）與橋梁專家合作，僅耗時5個月便完成重達數百噸的主體鋼結構。
 
@@ -2488,11 +2488,11 @@ BBC記者認為，這應該是一次「速戰速決」的行動，旨在摧毀�
 
 布拉格工業宮於1891年建造，當時僅耗時5個月便完成重達800噸的主體鋼結構。（圖：中央社）
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/20261228000088.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F20261228000088.jpg&q=75"></div>
 
 布拉格工業宮2008年遭大火重創，整修過程動員約2000名建築工人、木匠、藝術鐵匠與玻璃工藝師參與。（圖：中央社）
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/20261228000086.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F20261228000086.jpg&q=75"></div>
 
 導覽人員指出，重建工程遵循「外觀復舊、結構更新」原則。左翼立面與內部視覺忠實還原1891年的歷史原貌，牆面飾有象徵工藝與活動的徽章浮雕，並保留外觀具裝飾效果的鉚釘，但核心結構已全面改為承載力更強的焊接鋼架與3層安全玻璃。
 
@@ -2502,7 +2502,7 @@ BBC記者認為，這應該是一次「速戰速決」的行動，旨在摧毀�
 
 修復團隊拆解並處理高達10萬7700片玻璃，包括捷克著名畫家阿萊斯設計、象徵工業與科學寓言的彩繪玻璃窗。（圖：中央社）
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/20261228000083.jpg?w=800&ssl=1&quality=55"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F20261228000083.jpg&q=60"></div>
 
 過程中，工匠們需要先繪製模板、製作鋼骨結構，並使用鉛條將每塊著色玻璃壓緊密封、填縫防水與固定，再用稀釋劑清潔，才完成這些龐大玻璃結構的修復與重組。
 
@@ -2518,7 +2518,7 @@ BBC記者認為，這應該是一次「速戰速決」的行動，旨在摧毀�
 
 [Rti央廣新聞] 在媒體報導美方高層曾致函尋求直接談判後，伊朗今天（28日）表示已接獲來自美國的「訊息」。 美國...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/1da2f949-7d51-4709-92ff-e483d0b8633b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國與以色列於2月28日聯手攻擊伊朗，距今已過去10個月，而目前衝突陷入僵局。美伊關係示意圖。 (AI生成圖)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F1da2f949-7d51-4709-92ff-e483d0b8633b.jpg&q=75"></div><p align="center"><em>美國與以色列於2月28日聯手攻擊伊朗，距今已過去10個月，而目前衝突陷入僵局。美伊關係示意圖。 (AI生成圖)</em></p>
 
 在媒體報導美方高層曾致函尋求直接談判後，伊朗今天（28日）表示已接獲來自美國的「訊息」。
 
@@ -2548,7 +2548,7 @@ BBC記者認為，這應該是一次「速戰速決」的行動，旨在摧毀�
 
 [Rti央廣新聞] 美國總統川普28日表示，美國攻擊古巴哈瓦那的無人機及飛彈設施後，預計不會再對古巴發動其他攻擊。 ...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3f8c3655-0c97-4419-b2a7-33d97b120b11.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國總統川普表示，已對古巴發動精準打擊。圖為他在社群媒體真實社群(Truth Social)公開的照片。(Truth Social@realDonaldTrump)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3f8c3655-0c97-4419-b2a7-33d97b120b11.jpg&q=75"></div><p align="center"><em>美國總統川普表示，已對古巴發動精準打擊。圖為他在社群媒體真實社群(Truth Social)公開的照片。(Truth Social@realDonaldTrump)</em></p>
 
 美國總統川普28日表示，美國攻擊古巴哈瓦那的無人機及飛彈設施後，預計不會再對古巴發動其他攻擊。
 
@@ -2576,7 +2576,7 @@ BBC記者認為，這應該是一次「速戰速決」的行動，旨在摧毀�
 
 [Rti央廣新聞] 美國國防部長赫格塞斯(Pete Hegseth)今天(28日)表示，美軍的F-35隱形戰鬥機已對古巴境內的目標發動攻擊...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a375682f-aedc-4759-9038-e38462f4c0b4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國28日對古巴發動軍事攻擊，古巴首都哈瓦那的造船廠冒出濃煙。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fa375682f-aedc-4759-9038-e38462f4c0b4.jpg&q=75"></div><p align="center"><em>美國28日對古巴發動軍事攻擊，古巴首都哈瓦那的造船廠冒出濃煙。</em></p>
 
 美國國防部長赫格塞斯(Pete Hegseth)今天(28日)表示，美軍的F-35隱形戰鬥機已對古巴境內的目標發動攻擊，他並補充表示，若哈瓦那當局採取任何報復行動，華府將以「壓倒性武力」予以回擊。
 
@@ -2608,7 +2608,7 @@ BBC記者認為，這應該是一次「速戰速決」的行動，旨在摧毀�
 
 [Rti央廣新聞] 美國總統川普(Donald Trump)美東時間28日凌晨2時08分(台灣時間28日下午3時08分)在真實社群(Truth Soc...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/178150c2-7028-478e-b909-006deb627c34.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國對古巴採取軍事行動，古巴首都哈瓦那一座海軍基地內的倉庫冒出濃煙。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F178150c2-7028-478e-b909-006deb627c34.jpg&q=75"></div><p align="center"><em>美國對古巴採取軍事行動，古巴首都哈瓦那一座海軍基地內的倉庫冒出濃煙。</em></p>
 
 美國總統川普(Donald Trump)美東時間28日凌晨2時08分(台灣時間28日下午3時08分)在真實社群(Truth Social)發文表示，美國已對古巴發動「精準打擊」，旨在消除其攻擊型無人機和飛彈計畫。
 

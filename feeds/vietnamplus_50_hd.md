@@ -2,7 +2,7 @@
 
 *2026-12-28 21:13｜更新：2026-12-28 21:28*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8i4IJ2gvDkINmacIzHEeBn8A73edSrRrpwSNNZ7EeUTj0XmS3Py19Q_H6xMVkbylMPbKs-M98uD6ilYDbKICU4m1X3ZnSeB0APlrcRGfsTxJvK4uVY9GkmAuquJh-mPSM8GAWRd4iB_FSaZlDjNW5OKuUtoNvP_E27ggZQcv1268Q/vnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-chu-tri-cuoc-hop-ve-hoan-thien-khung-kien-truc-so-cua-quoc-hoi-9250407.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8i4IJ2gvDkINmacIzHEeBn8A73edSrRrpwSNNZ7EeUTj0XmS3Py19Q_H6xMVkbylMPbKs-M98uD6ilYDbKICU4m1X3ZnSeB0APlrcRGfsTxJvK4uVY9GkmAuquJh-mPSM8GAWRd4iB_FSaZlDjNW5OKuUtoNvP_E27ggZQcv1268Q%2Fvnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-chu-tri-cuoc-hop-ve-hoan-thien-khung-kien-truc-so-cua-quoc-hoi-9250407.jpg.webp&q=75"></div>
 
 越通社河内——12月28日下午，越南国会主席陈青敏在国会大厦主持会议，就以下文件草案提出意见：关于修改、补充关于批准《2025—2030年国会数字化转型方案》的第1637/NQ-UBTVQH15号决议部分条款的决议草案，关于批准国会数字架构框架（2.0版）的决议草案以及建设和发展服务于国会工作的人工智能（AI）应用研究中心的计划。 越南国会秘书长、国会办公厅主任黎光孟在会上汇报时表示，第1637/NQ-UBTVQH15号决议实施19个月以来，国会数字化转型有力支撑了立法工作，逐步将数据引入监督及国家重大问题决策中，同时显著改变了服务代表及组织会议的方式。 关于数字架构框架2.0版，该版本在继承现有成果基础上构建，确保与国家数字总体架构框架相衔接，以国会业务为中心，采用4层统一架构，明确数据为核心资源，并从架构设计与业务流程阶段即融入人工智能。在此基础上，国会办公厅提议建设国会集中式人工智能应用平台（Q-AI）。 国会主席陈青敏在对所取得成果给予认可的同时，也指出了一些存在和不足。具体为，在属于架构框架内需升级至2.0版的34个系统中，截至2026年10月底仅10个投入运行，仍有13个尚未启动实施。 国会主席强调，评估数字化转型成效不能仅以软件数量为依据，更重要的是立法质量是否得到提升、监督活动是否落实到位以及答复选民是否更加及时。他要求梳理、合并或重新设计业务流程，并明确尚未实现共享的数据；确定2027年各项任务的优先顺序，确保投入经费与具体成效和成果挂钩；同时明确交由人工智能处理的工作内容、核查责任主体以及国会自主掌握技术的程度。 国会主席陈青敏提议研究设立国会人工智能中心，按照用户、人工智能与法律专家团队以及基础设施运营单位三方协同的“三方联动”模式，建设专属人工智能系统。他还建议将人工智能融入立法、监督、决定国家重大问题、对外工作、代表工作和民愿工作等6大重点领域；其中注重实现起草机构与审查机构之间的联动，分析政策执行趋势，对需优先监督的领域发出早期预警，并为对外工作提供翻译和材料筹备支持。 此外，国会主席要求构建国内外人工智能培训与研究合作生态系统，加强与全球数字议会以及国内科技企业界的对接。培训工作必须符合各组业务、工作岗位实际需求，确保干部有能力将人工智能应用于实践中。（完）
 
@@ -16,7 +16,7 @@
 
 越通社河内 ——12月28日，越共中央总书记、国家主席苏林在河内主持与中央政策与战略部及有关机构的工作会议，讨论制定“国家自主战略”方案。 苏林总书记、国家主席在会议总结讲话中，对中央政策与战略部及有关机构在短时间内积极主动制定提纲并完成综合报告草案给予充分肯定和表彰。 关于需贯彻的重大观点和方向，苏林总书记、国家主席强调，要正确确定战略层级，以国家—民族利益为选择依据。方案必须达到中央关于到2035年、展望至2045年国家自主战略决议的层级，与面向2130年目标相结合，并与关于革新越南发展模式的决议同步。必须把国家—民族利益置于最高、最前，服务维护独立、主权、统一、领土完整、社会主义制度、维护和平环境和提高人民生活水平的目标。 在马克思列宁主义、胡志明思想和党的路线基础上，需明确当今条件下将民族力量与时代力量相结合这一经验教训的价值。战略必须实现现有各项决议、规划、计划之间的联通。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1X9am-OU3c4fz3MbAnCsG7f_ZfJoBPCXD6VzYBWsxxionxfbze7KQuv0aDh5aCBQVZ8KhonyMXpqWrFljLmFtpA_o_PVCoNJOkWjEeTELxdjVaRXgW5SHLEJS3oTXbKGx4S2uEU8I7MjZGessuuGpC-/vnanet_potal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-2.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1X9am-OU3c4fz3MbAnCsG7f_ZfJoBPCXD6VzYBWsxxionxfbze7KQuv0aDh5aCBQVZ8KhonyMXpqWrFljLmFtpA_o_PVCoNJOkWjEeTELxdjVaRXgW5SHLEJS3oTXbKGx4S2uEU8I7MjZGessuuGpC-%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-2.jpg.avif&q=75"></div>
 
 会议现场。图自越通社
 
@@ -40,7 +40,7 @@
 
 *2026-12-28 22:32｜更新：2026-12-28 23:41*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8i4IJ2gvDkINmacIzHEeBn8Vy_Q25XU9H1h1Jd2keQdV5zZ6cOxUnf9gRhJs9kYVTUJHFvp_QCR9U3J3I6fN2I4rFvg50fqVqsQM9aTgJViTBOes2dwF6sSvWJZVeLo5EplELMWG7Pp_O86LdB3sDSmQeJ2AXtlXJmG29AFarFa8A/vnanet_potal-thuong-truc-ban-bi-thu-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-noi-chinh-dang-9250639.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8i4IJ2gvDkINmacIzHEeBn8Vy_Q25XU9H1h1Jd2keQdV5zZ6cOxUnf9gRhJs9kYVTUJHFvp_QCR9U3J3I6fN2I4rFvg50fqVqsQM9aTgJViTBOes2dwF6sSvWJZVeLo5EplELMWG7Pp_O86LdB3sDSmQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-thuong-truc-ban-bi-thu-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-noi-chinh-dang-9250639.jpg.webp&q=75"></div>
 
 越通社河内——12月28日下午，党内政部门2026年工作总结暨2027年任务部署会议在河内举行，会议以视频形势召开，在34个省委、市委总部设分会场。越共中央书记处常务书记陈锦秀主持会议。 据汇报，2026年是贯彻落实越共十四大决议的第一年，党内政部门在战略参谋方面取得了诸多突出成效，包括总结越共十届三中全会决议实施20年情况，在此基础上向中央建言颁布关于在新阶段进一步加强党对反腐败、反浪费、反消极工作领导的第04-NQ/TW号决议；协调参与建言制定国会三项专项决议，涉及处理土地违法行为、国有经济与民营经济、科学技术应用、创新及数字化转型，以及试点未经有罪判决追缴和处置涉及犯罪财产。 2026年，越共中央内政部投入运行了党内政部门智能运行中心，并集中完成了国家反腐败、反浪费、反消极现象数据库建设方案，为将参谋方式转向以数字数据为依托、主动识别、预测和预警违法违规行为奠定了基础。 陈锦秀同志在会上发表讲话时充分肯定了2026年反腐败、反浪费工作取得的明显进展，认为这为疏通发展资源、改善人民生活作出了积极贡献。截至2026年11月底，在5000多个长期积压、停滞项目中，已有3783个项目完成处置并扫清障碍；近3.1万处闲置房产和土地被投入开发利用。
 
@@ -56,7 +56,7 @@
 
 *2026-12-23 14:38｜更新：2026-12-23 14:43*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYHOrKCrcPKePXwAqEuVLDtB/base64.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYHOrKCrcPKePXwAqEuVLDtB%2Fbase64.png.webp&q=75"></div>
 
 越通社河内——12月23日，越共中央政治局委员、政府副总理、国防部长潘文江大将在河内会见了柬埔寨内政部国务秘书森里·迪（Somrith Di）。 会见中，潘文江大将和森里·迪大将对越柬双边关系全面发展，特别是在政治、外交、国防安全、经济、贸易、投资、文化、教育培训和民间交流等领域取得的积极进展表示高兴。其中，国防与安全合作继续成为双边关系的重要支柱之一。 潘文江大将强调，近期越柬国防合作继续务实、有效发展，突出结果体现在代表团互访、高层交往及各级别接触，对话、磋商和交流活动，干部培训，边境管理与保护，国防工业，军医学，越柬友谊纪念碑的保护与维护，搜寻归集并将越南志愿军和专家在历次战争期间牺牲于柬埔寨的烈士遗骸运送回国，以及在多边论坛上相互支持等领域。 森里·迪大将向潘文江大将通报了此前与越南政府机要办会谈的成果，以及近期越柬两国机要机构合作取得的成果；并感谢潘文江大将对双方合作给予的支持。 潘文江大将高度评价越柬两国机要机构合作成果，支持双方会谈成果以及商定的合作方向和内容。政府副总理、国防部长潘文江建议，今后双方加强代表团互访、专业经验分享以及人力资源培训等方面的合作。 潘文江大将强调，越南国防部领导始终支持并为两国机要机构加强合作创造一切有利条件，为进一步深化越柬睦邻友好、传统友谊、全面合作和长期稳定关系作出贡献。（完）
 
@@ -68,7 +68,7 @@
 
 *2026-11-04 21:39｜更新：2026-11-04 21:48*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8PSckjVWd3AG0nLfwJDQyRozHApLJAobt9ZXfvmQCOqRZ-Ho4UdIpuMYkmpRqLldJCbySjKqZ1gQOcNpJGwZ2LKQMoBJExqwwIWlSPZfPmWp535BKqR0dy920HxT2-R2BPZg7hj2wn8QXwaaOW7EG9RWvfNiBEByRXRFCfcYkMVeSbCvBoaqL15Bau4QoWlfA/vnanet_potal-truong-ban-noi-chinh-trung-uong-tiep-pho-chu-tich-uy-ban-chong-tham-nhung-va-quyen-cong-dan-han-quoc-9130960.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8PSckjVWd3AG0nLfwJDQyRozHApLJAobt9ZXfvmQCOqRZ-Ho4UdIpuMYkmpRqLldJCbySjKqZ1gQOcNpJGwZ2LKQMoBJExqwwIWlSPZfPmWp535BKqR0dy920HxT2-R2BPZg7hj2wn8QXwaaOW7EG9RWvfNiBEByRXRFCfcYkMVeSbCvBoaqL15Bau4QoWlfA%2Fvnanet_potal-truong-ban-noi-chinh-trung-uong-tiep-pho-chu-tich-uy-ban-chong-tham-nhung-va-quyen-cong-dan-han-quoc-9130960.jpg.webp&q=75"></div>
 
 越通社河内——11月4日上午，越共中央政治局委员、中央书记处书记、中央内政部部长黎明智在河内会见了正对越南进行工作访问的韩国反腐败和民权委员会(ACRC)副主席李明善（Lee Myong Sun）一行。 会见时，黎明智表示，近35年来，特别是近年来，越韩全面战略伙伴关系的内涵不断充实。短时间内，两国高层互访频繁，充分彰显了全面战略合作关系的深度与实质性。 黎明智高度评价韩国反腐败工作成效并指出，越南力争于2026年及今后几年实现两位数增长。在此背景下，反腐败工作不仅停留在监督和处理违规行为层面，还须为促进发展作出贡献。因此，反腐工作的范围进一步扩大至反浪费和打击其他消极行为；特别注重深化源头预防，致力建设廉洁社会、廉洁体制和廉洁干部队伍。 黎明智希望双方进一步加强经验交流，研究制定符合越南需求和韩国优势的培训项目。他强调，两国共同决心打好反腐败斗争攻坚战，越共中央内政部与韩国反腐败和民权委员会签署并实施了反腐败合作谅解备忘录。备忘录中多项承诺已取得了许多重大成果。 李明善对黎明智提出的意见表示赞同，并强调，延长双方合作期限是双方未来进一步拓展合作范围的起点；承诺将继续推动双方合作关系向前发展。 李明善强调，越韩自1992年建交30多年来，两国在政治、经济合作及民间交流等领域上的合作关系保持良好发展势头。2027年是两国建交35周年。李明善相信，越韩合作关系将不断迈上新台阶。 * 会见结束后，越共中央内政部与韩国反腐败与韩国反腐败和民权委员会举行了会谈。 值此机会，双方互换了《2026-2028年阶段反腐败合作谅解备忘录延期函》。（完）
 
@@ -80,7 +80,7 @@
 
 *2026-12-28 20:23｜更新：2026-12-28 20:32*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt94fP1iD7TtyAd6ONWStYZwmgty_PEIH8RQzuKgvu97TWLWIMRBaKfG6Hon1WAr7Hw/anh-phat-ngay-2812.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt94fP1iD7TtyAd6ONWStYZwmgty_PEIH8RQzuKgvu97TWLWIMRBaKfG6Hon1WAr7Hw%2Fanh-phat-ngay-2812.jpg.webp&q=75"></div>
 
 针对美国对古巴哈瓦那港军事设施和海军造船厂发动袭击，12月28日，越南外交部发言人范秋姮明确表示： 越南的一贯立场是反对一切侵犯各国独立、主权和领土完整的武力行为。越南坚定支持古巴共和国的独立、主权和领土完整。我们呼吁立即停止针对古巴的军事活动，避免紧张和冲突升级，在国际法和《联合国宪章》基础上以和平方式解决分歧。 据越南驻古巴大使馆信息，目前尚未记录到越南公民受到影响。大使馆将密切跟踪形势，与当地越南人社群保持联系。（完）
 
@@ -106,7 +106,7 @@ Rambo Circus第二代所有者苏吉特·迪利普
 
 越南艺术家黄德胜分享说：“这是我们第一次到印度演出并参加国际马戏节。真的非常意外，因为规模和观众数量如此之多。感谢印度人民给予越南艺术家很多感情。”
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1X3RRLQEb0F0BlkxoVGyXHmhgLrLBvY7zKfWpvQzW8MK-agrXh2xYrgttauLHi_MRpi3jwudjVWLrqnCY6qQgua-rraqsy22MMJvFw_uknigQ/vnanet_potal-xiec-viet-nam-tao-dau-an-lich-su-chinh-phuc-khan-gia-an-do-9251124-2.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1X3RRLQEb0F0BlkxoVGyXHmhgLrLBvY7zKfWpvQzW8MK-agrXh2xYrgttauLHi_MRpi3jwudjVWLrqnCY6qQgua-rraqsy22MMJvFw_uknigQ%2Fvnanet_potal-xiec-viet-nam-tao-dau-an-lich-su-chinh-phuc-khan-gia-an-do-9251124-2.jpg.avif&q=75"></div>
 
 越南杂技艺术家顶罐平衡节目获得印度观众青睐。图自越通社
 
@@ -122,7 +122,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-28 23:08｜更新：2026-12-28 23:28*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt94fP1iD7TtyAd6ONWStYZwy93j2fh8P48-CD6DembJ_wSWAbRTfgkZqvBNjeR3euw/giao-dich-ma-hoa.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt94fP1iD7TtyAd6ONWStYZwy93j2fh8P48-CD6DembJ_wSWAbRTfgkZqvBNjeR3euw%2Fgiao-dich-ma-hoa.png.webp&q=75"></div>
 
 越通社河内 ——越南财政部已向Sacom加密资产交易平台股份公司（SCEX）颁发加密资产交易市场组织服务许可证，标志着越南加密资产市场试点工作迈出实质性一步。SCEX注册资本为10万亿越盾，获准开展涉及加密资产交易、自营、托管及发行的四大类业务。 2026年12月24日，受财政部长委托，越南国家证券委员会主席武氏真芳根据第05/2025/NQ-CP号决议确立的试点框架，向SCEX签发第01/GP-BTC号加密资产交易市场组织服务许可证。 根据许可证，SCEX总部设在胡志明市，获准开展四项业务，包括组织加密资产交易市场、加密资产自营交易、加密资产托管以及提供加密资产发行平台。该许可证自2026年12月24日起生效。 在财务实力方面，该企业拥有10万亿越盾注册资本，符合第05/2025/NQ-CP号决议的相关要求。值得注意的是，2026年10月22日，SCEX提交的四级信息安全等级保护申报方案已获越南公安部网络安全局批准。大部分投资者资产预计将存放于冷钱包中，交易系统与托管系统实行独立分设，并采用多重身份验证及全天候（24/7）监控机制。 在获得许可证前，SCEX已在胡志明市越南国际金融中心（VIFC-HCM）举办的活动框架下推出了模拟交易应用SCEX Simulator。上线三个多月来，该平台吸引超过6万名投资者参与体验。 据SCEX援引区块链分析公司Chainalysis发布的2025年报告，越南位列全球数字资产普及率最高的五大国家之列，约有1700万人关注或持有数字资产。 获许可证后，SCEX将面向国内外投资者开发产品，重点布局全球市值排名前列的代币（token）；同时在面向外国投资者的产品组合中，重点关注与现实世界资产挂钩的代币化资产（RWA）。 面向机构和企业，SCEX计划为有资产代币化需求的现实世界资产持有者、希望将在海外上市代币迁回国内交易的越南企业，以及有意将客户接入加密资产服务的银行、证券公司和金融平台提供解决方案。 正式上线提供服务的日期及拟纳入交易的加密资产清单，将由SCEX按规定另行公布。（完）
 
@@ -134,7 +134,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-28 22:08｜更新：2026-12-28 22:38*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_xiWAD_Ayoog_fKdr144Dv2l_2Ln_FiNDtIJz7pkFjp/logo.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_xiWAD_Ayoog_fKdr144Dv2l_2Ln_FiNDtIJz7pkFjp%2Flogo.jpg.webp&q=75"></div>
 
 越通社曼谷——受美国加征关税风险、竞争加剧以及对进口依赖度较高等因素影响，泰国2027年贸易前景预计趋于严峻，出口增速可能放缓至6%~8%。 据泰国商业部数据，2026年前11个月，泰国出口额同比增长21.3%，达3773.4亿美元，主要得益于电子设备、计算机、网络基础设施及人工智能投资需求。然而，同期进口额激增41.5%，表明该国仍高度依赖外部原材料、能源和机械设备。泰国国家托运人理事会认为，2026年的高基数也将导致明年出口增速放缓。 除运输成本、汇率波动、能源价格及环保标准外，美国关税问题仍未降温。双方目前正对《对等贸易协定》草案进行审查，随后将进入国内审批程序。与此同时，曼谷还须准备法律论据，以应对美方依据美国《1974年贸易法》第301条开展的相关评估。 面对这一压力，泰国商业部正推进“5D”框架，以降低对单一市场的依赖并保持出口渠道畅通；充分利用预计于2027年1月1日生效的与欧洲自由贸易联盟签署的协定，以及与欧盟和阿联酋开展的谈判；同时大力推进数字化转型、人工智能应用和绿色转型。 尽管如此，相关举措在落地过程中仍面临诸多瓶颈。泰国拥有超过328万家中小企业（占企业总数的99.5%、约占GDP的35%），但不少企业在资金和技术方面仍较薄弱，难以满足原产地规则以及劳工和环境标准。（完）
 
@@ -146,7 +146,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-28 21:55｜更新：2026-12-28 22:13*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8i4IJ2gvDkINmacIzHEeBn8_DlKVL_Dm_6H7_-IbzAYg-IYQuDDN95SCf1_sBuOMlnR8Zl5T3qRs897wNXZ0UIawrD5-QLoLvYmEDgjUOLPHFtAiwDWhBPYroZDHxFr9ElCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-pho-thu-tuong-ho-quoc-dung-vieng-truong-lao-hoa-thuong-thich-thanh-dung-9250977.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8i4IJ2gvDkINmacIzHEeBn8_DlKVL_Dm_6H7_-IbzAYg-IYQuDDN95SCf1_sBuOMlnR8Zl5T3qRs897wNXZ0UIawrD5-QLoLvYmEDgjUOLPHFtAiwDWhBPYroZDHxFr9ElCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-pho-thu-tuong-ho-quoc-dung-vieng-truong-lao-hoa-thuong-thich-thanh-dung-9250977.jpg.webp&q=75"></div>
 
 越通社北宁——12月28日下午，由越南政府副总理胡国勇率领的党和国家代表团前往北宁市含龙祖庭，吊唁越南佛教教会证明理事会副法主释清勇长老和尚。 越南政府总理黎明兴和越南祖国阵线中央委员会主席裴氏明怀送来花圈致哀。 在吊唁仪式上，代表团虔诚上香、献花并默哀，深切缅怀为越南佛教教会作出诸多贡献的释清勇长老和尚。 胡国勇副总理在吊唁簿上题词表示，越南政府对为道法与民族作出诸多奉献的高僧释清勇长老和尚圆寂深感悲痛。老和尚一生的修行是潜心护持道法、关切世务和热爱祖国的典范，凝聚和动员广大僧尼与佛教信徒积极参与公益活动，为践行“道法—民族—社会主义”方针作出贡献。释清勇长老和尚的圆寂是越南佛教教会、海内外僧尼及佛教信徒乃至越南社会和国家的重大损失。 释清勇长老和尚俗名阮文勇，1932年生于北宁，1945年出家修行，自1976年起担任含龙祖庭住持。他曾历任教会多项重任，包括原北江省越南佛教教会治事委员会主任、证明理事会秘书长、北宁市越南佛教教会治事委员会最高证明长老以及越南佛教教会证明理事会副法主。 历经80余载修行与弘法，释清勇长老和尚在越南佛教发展历程中留下了深刻印记，为弘扬慈悲、团结精神以及道法与民族的优良价值作出了积极贡献。（完）
 
@@ -276,7 +276,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-28 21:57｜更新：2026-12-28 22:04*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt94fP1iD7TtyAd6ONWStYZwYa6lu-3V_P1x4TuqS2zDO/bang-tuyet.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt94fP1iD7TtyAd6ONWStYZwYa6lu-3V_P1x4TuqS2zDO%2Fbang-tuyet.png.webp&q=75"></div>
 
 越通社乂安 ——12月28日，乂安省那外（Na Ngoi）乡人民委员会主席夏伯泰确认，当天凌晨，布赛莱楞（Pu Xai Lai Leng）山和布木（Buộc Mú）口岸附近地区出现霜冻。 夏伯泰表示，近日那外乡气温大幅下降，普遍约5—6摄氏度，夜间和凌晨更低。低温使树枝、草尖、屋顶和植被上形成薄冰，一些山林区域覆白。霜冻最多出现在布赛莱楞山顶420号界碑区域。 面对严寒天气，那外乡政府加强宣传，指导民众主动防寒，限制在山林放牧，遮盖畜栏，为家畜家禽储备饲料。民众也被指导覆盖、保护蔬菜和作物防寒。 布赛莱楞山属于北长山山脉，海拔2700多米，位于越南（乂安省）与老挝（川圹省）边界线上。由于高山地形、气候严酷，该地区冬季气温经常较低，在冷空气增强期间可能会出现霜冻。 目前，地方政府与边防密切配合，跟踪天气变化，及时通报、预警，以便民众主动采取防寒措施。（完）
 
@@ -290,7 +290,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 12月28日下午，在中国广西壮族自治区桂林市出席湄公河—澜沧江合作第五次领导人会议期间，越南政府总理黎明兴会见了中国从事交通运输、物流和发动机制造领域两家大型企业的领导人。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/OucXNl10pfs/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FOucXNl10pfs%2Fhqdefault.jpg&q=75"></div>
 
 会见玉柴集团党委书记、董事长李汉阳时，黎明兴总理高度评价玉柴在越南的经营和合作成果，建议该集团研究在越南投资生产新一代发动机、传动系统、零部件和配件，服务包括东盟在内的市场；开展绿色技术、节能和减排合作；提高本土化率，支持越南企业更深入地参与供应链，提升制造能力、质量标准、管理能力和生产水平。
 
@@ -306,7 +306,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-28 16:05｜更新：2026-12-28 20:13*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt65GcrgYhEM0MwvFNjk13RG0gWn6aWzBnB9fwSVyJFAWlijxs7CljERC83hTqNYeuw/vnanet-san-bay-da-nang.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt65GcrgYhEM0MwvFNjk13RG0gWn6aWzBnB9fwSVyJFAWlijxs7CljERC83hTqNYeuw%2Fvnanet-san-bay-da-nang.jpg.webp&q=75"></div>
 
 越通社岘港——12月28日，升龙项目管理委员会正式启动岘港国际机场跑道及滑行道改造项目，工程总投资1.427万亿越盾，计划于2027年1月至9月施工。 项目由越南建设部批准实施，主要对机场跑道和滑行道进行改造升级，以满足波音747、787、空客A350等E类大型飞机的运行需求，提高机场保障能力，更好地满足航空运输需求。 越南建设部副部长黎英俊表示，预计2026年岘港国际机场起降架次将达10.4万架次，旅客吞吐量约1760万人次，货物吞吐量约3.95万吨，旅客量和货运量分别增长15.8%和12%。随着航空运输需求持续增长，机场跑道及滑行道升级改造已刻不容缓。 目前，机场35L/17R跑道虽经过维修、升级和延长，但跑道及滑行道系统尚未进行全面、系统的改造，难以满足机场长期稳定运行的需要。为此，建设部已责成越南航空局编制投资政策建议报告，并指定升龙项目管理委员会负责项目实施。 项目完成后，将进一步提升35L/17R跑道的安全性和运行可靠性，增强机场保障E类大型飞机的能力，为岘港及中部沿海地区航空运输和经济社会发展提供有力支撑。 岘港市人民委员会主席阮孟雄在项目启动仪式上表示，岘港国际机场是中部—西原地区重要的航空门户。服务业占岘港地区生产总值（GRDP）近55%，旅游业是当地支柱产业，约80%的游客乘飞机抵达，航空运输与城市经济发展息息相关。 此次改造工程既是保障飞行安全、提高宽体客机运行保障能力的现实需要，也是岘港实现2027—2030年GRDP年均增长11%以上目标的重要基础设施保障。
 
@@ -326,7 +326,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 人工智能的发展不仅靠算法和模型，更离不开强大的算力、存储、传输及运维设施。从模型训练、大数据处理到应用落地，AI系统都离不开高性能服务器、存储设备、传输网络和稳定电力的支撑；云计算、电商与数字金融的扩张也进一步推高了需求。可以说，数据中心已成为企业开拓新业务、提升生产力的核心底座。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp5oe5Cy2cPTq6YLaSrg-syNwcQHS9RdZIvyrJ53mew2p/sonr0321-2866jpg.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp5oe5Cy2cPTq6YLaSrg-syNwcQHS9RdZIvyrJ53mew2p%2Fsonr0321-2866jpg.jpg.avif&q=75"></div>
 
 1. 越南一座数据中心内部。图： Vietnam+
 
@@ -334,7 +334,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 届时，亚太地区数据中心容量有望翻至2.7倍，从目前的15135兆瓦（MW）增至在建及规划中的26455兆瓦。在众多市场中，越南潜力突出但供给明显偏紧——平均每140万人仅分摊到1兆瓦在运容量，供需缺口居区域前列。数字服务需求与现有基础设施之间的巨大落差，恰恰为新项目留出了广阔空间。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwpxb2A6i91t4NaafNiDwppPM/z63.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwpxb2A6i91t4NaafNiDwppPM%2Fz63.jpg.avif&q=75"></div>
 
 1. 越南力争2030年建成东盟数据中心，到2045年在数据治理、连接、开发和保护领域跻身区域前列。图： Vietnam+
 
@@ -348,7 +348,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 本土企业已率先在各环节展开布局。2026年12月8日，越南军队电信集团（Viettel）在河内和胡志明市双城启用两座AI专用数据中心，新增容量60兆瓦，旗下数据中心增至17座，总电力容量攀升至141.5兆瓦。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwpwnWO_XlwTwQp9YIYq3ChAr88wW1T5SnceVdCkS9SNji/starmason.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwpwnWO_XlwTwQp9YIYq3ChAr88wW1T5SnceVdCkS9SNji%2Fstarmason.jpg.avif&q=75"></div>
 
 1. STARMASON股份公司在胡志明市高科技园区举行最大容量达90兆瓦的超大规模数据中心综合体动工仪式。图： Vietnam+
 
@@ -358,7 +358,7 @@ CMC集团正在胡志明市高科技园区推进超大规模项目；VNG旗下�
 
 无论是交易处理、数据存储，还是提供数字服务和部署AI应用，都离不开这一坚实底座。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwpwnWO_XlwTwQp9YIYq3ChAoLi6MY_YP1HCUJKs8EjPi2/starmason-1070.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwpwnWO_XlwTwQp9YIYq3ChAoLi6MY_YP1HCUJKs8EjPi2%2Fstarmason-1070.jpg.avif&q=75"></div>
 
 1. 胡志明市人民委员会主席黎国峰强调，该市将科技、创新和数字经济确立为核心动力，把数据视为关键生产资料，而超大规模数据中心正是AI和云计算发展的核心支撑。图： Vietnam+
 
@@ -372,7 +372,7 @@ STARMASON项目代表指出，这里汇聚了电力、电信、科技生态和�
 
 一批新项目的落地，折射出资本流向正从传统电信基建转向面向AI的大规模算力基建。本土企业懂客户、熟法规，国际投资者则带来长期资本、开发经验、前沿技术和区域客户资源。如果能把各方串联成协同生态，还将进一步拉动设备制造、制冷散热、网络安全、软件及运维服务等上下游产业的共同增长。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwpwnWO_XlwTwQp9YIYq3ChAqQjMB-9Z3Irrb2RV9jwbl_/starmason-473.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwpwnWO_XlwTwQp9YIYq3ChAqQjMB-9Z3Irrb2RV9jwbl_%2Fstarmason-473.jpg.avif&q=75"></div>
 
 1. 位于胡志明市高科技园区的STARMASON超大规模数据中心综合体模型。图： Vietnam+
 
@@ -394,7 +394,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 越共中央组织部12月28日上午在河内召开2026年全国党建组织工作总结暨2027年任务部署会议。越共中央总书记、国家主席苏林出席会议并发表指导讲话。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/CuanIDPx5gM/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FCuanIDPx5gM%2Fhqdefault.jpg&q=75"></div>
 
 代表政治局和书记处作指导讲话时，越共中央总书记、国家主席苏林强调，必须坦诚正视实践中的转变仍不够均衡，同中央在思维和方针上的革新尚不相匹配。
 
@@ -418,7 +418,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-28 17:46｜更新：2026-12-28 18:09*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8i4IJ2gvDkINmacIzHEeBn8YTQaSKXAsr4jk_T7mmcnNej35BAjKCoyYGZx-tR4A0F0Mf1o1KueMGrgi_0pZu_wdbpxdIQiHQqrwRiG-qB55FR6fi1VCqCB3cM1uJOi2rchrhhdhpG2TZhvtNGXvm4_HkSY-1STRIePMSHZLsXVjw/vnanet_potal-tp-ho-chi-minh-dat-muc-tieu-suat-dau-tu-binh-quan-den-10-trieu-usdha-vao-khu-cong-nghiep-nam-2027-9250280.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8i4IJ2gvDkINmacIzHEeBn8YTQaSKXAsr4jk_T7mmcnNej35BAjKCoyYGZx-tR4A0F0Mf1o1KueMGrgi_0pZu_wdbpxdIQiHQqrwRiG-qB55FR6fi1VCqCB3cM1uJOi2rchrhhdhpG2TZhvtNGXvm4_HkSY-1STRIePMSHZLsXVjw%2Fvnanet_potal-tp-ho-chi-minh-dat-muc-tieu-suat-dau-tu-binh-quan-den-10-trieu-usdha-vao-khu-cong-nghiep-nam-2027-9250280.jpg.webp&q=75"></div>
 
 越通社胡志明市——12月28日，胡志明市各出口加工区与工业园区管理委员会（HEPZA）表示，该市设定了2027年各出口加工区和工业园区吸引投资约45亿美元、平均投资强度达每公顷800万至1000万美元的目标。胡志明市将优先吸引高科技项目，推动工业产业向绿色、智能和可持续方向重组升级。 胡志明市各出口加工区与工业园区管理委员会主任裴明智表示，2027年，该市将集中审定、批准21个工业园区，总面积约1.8万公顷；向市人民委员会提交结合重要产业重组的各出口加工区与工业园区转型方案。该市力争至少将一个工业园区转型为生态工业园区。 优先招商引资领域涵盖电子—半导体、人工智能、机器学习、大数据、区块链、生物技术、新材料、环保产业、数字基础设施、清洁能源、机械制造及配套产业。对于新设立的工业园区，预计将预留平均每个园区20公顷或占总面积5%的用地，用于吸引高科技项目、中小企业及创新型企业入驻，并大力发展高层厂房。 胡志明市正加快推进土地储备、征地拆迁补偿及分区规划编制工作。HEPZA将推进已获批投资主张但尚未投入运营的多个工业园区项目，包括机械专业工业园区、盖长（Cây Trường）、隆山油气和万商工业园区；同时开展与设立挂钩盖梅下港区自由贸易区相关的各项工作。 在环境保护方面，HEPZA提出，全部出口加工区和工业园区都要建成达标的集中式污水处理系统。该机构将大力推进行政审批制度改革、流程数字化及数据互联互通；加强政企对话、排忧解难，并推动本土企业融入外商投资企业的供应链体系。 通过系列配套措施，胡志明市不断努力提升招商引资质量、高效利用工业用地，着力构建现代工业生态系统，全面契合绿色、可持续增长的发展要求。（完）
 
@@ -430,7 +430,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-28 16:17｜更新：2026-12-28 17:09*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0jgwC3AwXGW5teLFdQNw4359LgbCc_orb6NxN_BfM4pE_Q3PyVDANDypfat8sQDzRHswnKVOj2rhRz9XDt1LX-i7wDU3_PmCop8HQi_hB0tLr8DudpOj6g0wwj6Lo-49vm1xzSCzqOIMls4FjNcaOMMAQwMple8CGN2Tc6MKRfQ0J2noTfQma-QYJD08hmWcE/vnanet_potal-hoi-nghi-truc-tuyen-toan-quoc-tong-ket-cong-tac-phong-chong-buon-lau-gian-lan-thuong-mai-va-hang-gia-9250057-1.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0jgwC3AwXGW5teLFdQNw4359LgbCc_orb6NxN_BfM4pE_Q3PyVDANDypfat8sQDzRHswnKVOj2rhRz9XDt1LX-i7wDU3_PmCop8HQi_hB0tLr8DudpOj6g0wwj6Lo-49vm1xzSCzqOIMls4FjNcaOMMAQwMple8CGN2Tc6MKRfQ0J2noTfQma-QYJD08hmWcE%2Fvnanet_potal-hoi-nghi-truc-tuyen-toan-quoc-tong-ket-cong-tac-phong-chong-buon-lau-gian-lan-thuong-mai-va-hang-gia-9250057-1.jpg.webp&q=75"></div>
 
 越通社河内——各职能部门必须持续开展打击走私、商业欺诈、制售假冒伪劣商品及侵犯知识产权行为的专项行动，做到不留禁区、不搞例外。越南常务副总理范家足于12月28日在国家打击走私、商业欺诈和假冒伪劣商品指导委员会2026年工作总结暨2027年任务部署全国视频会议上提出上述要求。 据指导委员会统计，2026年，各职能部门共查处走私、商业欺诈和假冒伪劣商品问题152019起，同比增长23.08%；上缴国库金额超过24.87万亿越盾，同比增长61.60%；立案调查2631起，涉案人员4603名。 范家足在肯定各部委、地方及有关执法力量所作努力的同时指出，2026年取得的成效尚不稳固，违法行为形势依然复杂。假冒伪劣产品涉及药品、保健食品、化妆品等多个直接关系民众健康的领域。电子商务平台和社交媒体上的违法活动手段日趋隐蔽、复杂，给查明卖家身份、货源、仓库位置及资金流向带来重重困难。 范家足强调，必须将保护民众健康及合法权益置于首位，要求各部委、各行业主管部门和地方政府主要负责人对任务落实情况负直接责任，严禁推诿扯皮。各执法力量需严格管控边境、口岸、海港、航空港以及集结中转地；坚决捣毁违法犯罪团伙、窝点和据点，严厉惩处幕后策划者、组织者、领导者以及提供协助、包庇纵容违法行为的人员。在电子商务和数字平台领域，必须明确卖家、电商平台运营方、支付中介、物流运输企业及仓储单位的责任，迅速查明经营主体，追溯货源和资金流向，防止不法分子利用非本人实名账户和匿名交易逃避责任。 聚焦打击犯罪团伙与黑灰产“生态系统” 越南边防部队副司令阮文善少将表示，2026年边境及海域走私、运输违禁品形势依然复杂，突出涉及毒品、烟花爆竹、香烟、一氧化二氮（笑气）、黄金、外币及来源不明商品。 越南海警力量配合公安部毒品犯罪调查警察局（C04）及边防部队，在毗邻印度尼西亚和越南的国际海域成功侦破一起跨国可卡因运输团伙，在涉案船只上缴获毒品1145公斤。 公安部代表、经济、贪腐及走私犯罪调查局（C03）副局长陶鸿山少将通报，2026年，公安机关共立案起诉制售假冒伪劣商品、侵犯知识产权案件1538起，涉及被告人2352名；立案起诉走私及非法跨境运输货物、货币案件175起，涉及被告人467名。 据公安部门分析，当前犯罪活动日益形成相互交织的犯罪链条，涉及走私、商业欺诈、逃税、利用政策谋取不当利益以及洗钱等行为。 河内市人民委员会副主席阮春留表示，该市有关部门共开展检查2.6万次，刑事立案221起，涉及被告人4466名，上缴国库61260亿越盾。然而，网络违法查处仍面临较大困难，主要原因在于不法分子频繁更换账号、链接并删除广告，且相关服务器、支付机构或合作伙伴多设在境外。 河内市代表建议加大对制售假冒伪劣商品行为的处罚力度，特别是对威胁民众健康安全的违法行为从严惩处；同时建立发票、海关、营业执照及各类许可证等电子数据共享机制，以便及时识别并遏制违法违规行为。（完）
 
@@ -444,7 +444,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 岁序更替，2026年即将落下帷幕，2027年的新篇章即将开启。值此辞旧迎新之际，越通社盘点并推出2026年国际十大新闻。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/imfWGC81pnA/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FimfWGC81pnA%2Fhqdefault.jpg&q=75"></div>
 
 一、中东和拉美地缘政治紧张局势加剧全球经济动荡
 
@@ -754,7 +754,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 越通社河内——2026年，越南旅游业以显著增长业绩和历史性体制机制突破圆满收官，迎来强力突破的重大机遇，在新一轮发展周期中实现可持续发展并提升竞争力。 亮眼的数据 纵观2026年经济社会发展图景，旅游业继续保持两位数增长势头，成为突出亮点。截至11月底，旅游业接待国际游客量创下新里程碑，达2160万人次，已超过2025年全年总量，同比增长12.6%。 据联合国旅游组织（UN Tourism）于2026年12月发布的最新报告显示，2026年前9个月，越南接待国际游客量增长15%，位列全球国际游客增速最快的目的地之一，而同期全球平均增幅仅为1.3%。 国内旅游市场蓬勃复苏，前11个月接待国内游客达1.42亿人次，同比增长8.8%。旅游总收入预计达1028万亿多越盾，同比增长11%，逼近全年既定目标（1125万亿多越盾），充分彰显了越南旅游业日益增强的吸引力及其作为重要经济引擎的地位。 在规模持续扩大的同时，越南旅游业在国际旅游版图上的吸引力与竞争力也实现了长足进步。根据世界经济论坛（WEF）最新发布的2026年《旅游业发展指数》（TTDI）报告，越南得分4.15分，在110个经济体中排名第52位，较2024年评估期跃升7位，远超政府提出的目标。值得关注的是，在12月12日于坦桑尼亚塞伦盖蒂举行的2026年世界旅游大奖（World Travel Awards - WTA）总决赛上，越南旅游业一举斩获15项世界级大奖，全面覆盖目的地、旅游产品、航空、旅行社及度假村等多个领域。 这是越南第7次、也是连续第5年荣膺“世界领先遗产目的地”称号，充分展现出越南旅游业深厚的历史文化底蕴与独特魅力。这些国际荣誉具有重要意义，有助于巩固传播优势，提升国家品牌信誉，为吸引高质量客源注入强劲动力。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tBqixE9UMMpHw3Yk1JOFIZ7F6gA201a0By-Gaea1aZV1KsUh97KTFpmNVuBaD2nGpjk7IgS1Dk7-e88Hlr3f4h5xJh0DmcSQHf6QDtNjAUyA_NYdH-kKKhn3ICWa1QN3KfA3CiiCkKBCIBLsAydEMIW0h7YF_-jDEcWDzKuSzEva0hQKiMPRS-oMAj1yHpAg5JEx0_MJNAhgtUR7HHNSK_ufXBPUc5G3T5R-GZy427qp/vnanet_du-khach-tham-quan-khong-gian-trung-bay-va-trai-nghiem-van-hoa-truyen-thong-cac-dan-toc-mien-trung-tay-nguyen-sang-2212-tinh-lam-dong-anh-ttxvn.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tBqixE9UMMpHw3Yk1JOFIZ7F6gA201a0By-Gaea1aZV1KsUh97KTFpmNVuBaD2nGpjk7IgS1Dk7-e88Hlr3f4h5xJh0DmcSQHf6QDtNjAUyA_NYdH-kKKhn3ICWa1QN3KfA3CiiCkKBCIBLsAydEMIW0h7YF_-jDEcWDzKuSzEva0hQKiMPRS-oMAj1yHpAg5JEx0_MJNAhgtUR7HHNSK_ufXBPUc5G3T5R-GZy427qp%2Fvnanet_du-khach-tham-quan-khong-gian-trung-bay-va-trai-nghiem-van-hoa-truyen-thong-cac-dan-toc-mien-trung-tay-nguyen-sang-2212-tinh-lam-dong-anh-ttxvn.jpg.avif&q=75"></div>
 
 游客参观中部和西原少数民族文化产品展位。图自越通社
 
@@ -772,7 +772,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-26 10:00*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8ih2aJfyLQmSEHWUIGObmxapQcEWTevYNEfO3lOVExjWw/at9-1-ok20261207001136.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8ih2aJfyLQmSEHWUIGObmxapQcEWTevYNEfO3lOVExjWw%2Fat9-1-ok20261207001136.jpg.webp&q=75"></div>
 
 越通社河内——从美国纽约、澳大利亚墨尔本到德国柏林，胡志明市的形象亮相全球各大城市的LED大屏。“活力胡志明市”（Vibrant Ho Chi Minh City）宣传活动旨在推广旅游，传播一座现代、富有特色且融入国际的大都市形象。
 
@@ -806,7 +806,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 安江省已支持建设117个采用高密度聚乙烯（HDPE）材料的养殖网箱，鼓励按照VietGAP标准养殖高经济价值水产品，并为382家网箱养殖场颁发识别代码。值得关注的是，安江省已原则同意5家企业投资建设高科技海水养殖项目，总面积2908公顷，注册投资资金1.116万亿越盾。其中，澳大利亚越南水产有限责任公司在坚海特区实施的项目占地420公顷，设计年产鱼量达3万吨，总投资额为4千亿越盾。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/thxHeyXF0d0SHGLmA0ewc-o2uBtfaUhmwiw_pR2Byh3450_lhecCWqWZFk3ZOW_QTNveJQ9cJv_73nsHETF2uCUWZf7Ims5Y8xVQkxlr6mdbeTgzmZ6dD0AE_hts3dwe/vnanet-potal-du-lich-an-giang-but-pha-ngoan-muc-8849576.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FthxHeyXF0d0SHGLmA0ewc-o2uBtfaUhmwiw_pR2Byh3450_lhecCWqWZFk3ZOW_QTNveJQ9cJv_73nsHETF2uCUWZf7Ims5Y8xVQkxlr6mdbeTgzmZ6dD0AE_hts3dwe%2Fvnanet-potal-du-lich-an-giang-but-pha-ngoan-muc-8849576.jpg.avif&q=75"></div>
 
 安江省富国岛以南著名旅游地标——吻桥吸引许多游客观光游览。图片： 越通社
 
@@ -932,7 +932,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-27 10:00｜更新：2026-12-27 10:35*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JmHAe0PZ1xoBwiegdOwxo24RASYq5ZyeokFWQ4y41ScArkWDBOnAAPGZ_2Xx8V5q6JFS61ShM7bjlKxpQFCqtTXENHCTh9d5LSlO_EnkzqHt6MfWBAyfXryd_5NkRmvaFE/vnanet_potal-khoi-cong-nha-may-dien-gio-dau-tien-cua-mien-bac-tai-quang-ninh-8720391.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JmHAe0PZ1xoBwiegdOwxo24RASYq5ZyeokFWQ4y41ScArkWDBOnAAPGZ_2Xx8V5q6JFS61ShM7bjlKxpQFCqtTXENHCTh9d5LSlO_EnkzqHt6MfWBAyfXryd_5NkRmvaFE%2Fvnanet_potal-khoi-cong-nha-may-dien-gio-dau-tien-cua-mien-bac-tai-quang-ninh-8720391.jpg.webp&q=75"></div>
 
 越通社河内——随着《电力法》（修正案）将于2027年6月1日起正式生效，越南海上风电发展的法律框架已逐步完善，有助于破解初期发展瓶颈。
 

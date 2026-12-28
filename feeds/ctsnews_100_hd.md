@@ -48,7 +48,7 @@
 
 除了普發現金，何欣純也把交通改革，列為上任後的首要市政急事之一，但交通、財政兩大局長懸缺，能否順利落實選前政見，將會是何欣純上任後的新挑戰。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116588.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116588.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115887.jpg&q=75"></div>
 
@@ -64,7 +64,7 @@
 
 116年度租金補貼元旦開放受理 「2新規」一次看
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/a5/1f/52/25/a51f5225757d55d70633138f4623eeda.webp"></div><p align="center"><em>示意圖 / 資料照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa5%2F1f%2F52%2F25%2Fa51f5225757d55d70633138f4623eeda.webp&q=75"></div><p align="center"><em>示意圖 / 資料照</em></p>
 
 為減輕租屋族居住負擔，內政部國土管理署持續推動擴大租金補貼專案計畫，並針對單身青年、新婚家庭、育有未成年子女家庭及經濟或社會弱勢族群提供加碼支持。116 年度租金補貼將自明（116）年 1 月 1 日上午 9 時起至 12 月 31 日下午 5 時止開放受理，符合舊戶帶入條件的既有核定戶，由系統直接帶入申請，無須重新提出申請，相關申請資格規定、應備文件及受理進度，可至300億元中央擴大租金補貼專區查詢( https://has.nlma.gov.tw/house300e/ )，讓租屋家庭的補貼支持不中斷。
 
@@ -74,7 +74,7 @@
 
 國土署最後表示，為持續強化租屋族居住安全， 明年起一般民眾無論新、舊戶均需承租合法房屋 ， 建物必須完成建物保存登記或有相關合法證明文件，且具房屋稅籍，才能申請租金補貼。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611193102938.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611193102938.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F79%2F13%2F36%2F45%2F79133645d6042c357884d2a318778b9b.webp&q=75"></div>
 
@@ -88,11 +88,11 @@
 
 2027新北跨河煙火交通管制出爐 捷運淡水站步行3分鐘直達會場
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/de/40/fc/02/de40fc0252544cdb1d8a4bf8d010e4c1.webp"></div><p align="center"><em>(圖/新北市政府 提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F40%2Ffc%2F02%2Fde40fc0252544cdb1d8a4bf8d010e4c1.webp&q=75"></div><p align="center"><em>(圖/新北市政府 提供)</em></p>
 
 迎接2027年，新北歲末盛事「閃耀新北1314跨河煙火」將於12月31日晚間8點27分施放長達13分14秒、展演範圍逾2公里的超廣角煙火。今年因應活動場域移至淡水金色水岸，新北市政府公布周邊交通管制及疏運措施，並建議民眾搭乘大眾運輸前往會場，捷運淡水信義線至「淡水站」，出站後步行約3分鐘即可抵達活動會場。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/96/c2/8a/69/96c28a694d80d63473d66cc21024e9c7.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F96%2Fc2%2F8a%2F69%2F96c28a694d80d63473d66cc21024e9c7.webp&q=75"></div>
 
 新北市政府表示，為維護活動期間行人安全及交通順暢，12月31日下午4點至晚間11點，淡水中正路（淡水老街）、公明街及環河道路將實施交通管制，規劃為行人徒步區，除救護等緊急車輛外，汽、機車禁止進入；自行車於中正路開放牽行，其餘管制路段禁止進入，周邊道路亦可能受到影響，請用路人配合現場交通指揮及改道標示，並預留交通管制及散場疏運時間。
 
@@ -108,9 +108,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F79%2F13%2F36%2F45%2F79133645d6042c357884d2a318778b9b.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa5%2F1f%2F52%2F25%2Fa51f5225757d55d70633138f4623eeda.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa5%2F1f%2F52%2F25%2Fa51f5225757d55d70633138f4623eeda.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/2a/c7/2e/ff/2ac72effa088c11216582f924c224122.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2a%2Fc7%2F2e%2Fff%2F2ac72effa088c11216582f924c224122.webp&q=75"></div>
 
 標籤：淡水、煙火、跨年、交通管制
 
@@ -132,7 +132,7 @@
 
 南崁五福宮說明，目前宮內有 41 名顧問，包含 35 名里長顧問與 6 名廟務顧問，名單中並無「林吟謚」此人。全體幹部皆不認識林吟謚，外界傳聞其擔任本宮顧問一職實屬誤會。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612023107585.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612023107585.jpg&q=75"></div>
 
 標籤：統戰、宮廟、統促黨、南崁五福宮
 
@@ -156,9 +156,9 @@
 
 事實上這座空橋，今年3到5月才剛施工完畢，沒想到才用不到7個月，12月開始陸續有局部修繕，到了26日更是直接封閉不能走，民眾痛批部分班次高鐵轉乘時間已相當緊迫，如今又遇上通道施工，要每日往返的通勤旅客該如何順利銜接，目前台鐵官方表示，還在跟廠商協調中。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612093110002.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110002.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202609/202609283083895.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609283083895.jpg&q=75"></div>
 
 標籤：新竹、台鐵、高鐵、封閉、空橋
 
@@ -260,9 +260,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116694.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116694.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116689.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116689.jpg&q=75"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -366,7 +366,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612283116833.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116833.jpg&q=1"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612283116828.jpg"></div>
 

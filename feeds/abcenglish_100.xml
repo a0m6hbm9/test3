@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-28T20:40:49+00:00</updated>
+  <updated>2026-12-28T21:06:10+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,41 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/scientists-protect-tiny-rare-mountain-top-nursery-frogs/107474574</id>
+    <title>Scientists rush to protect endangered frogs isolated on mountains</title>
+    <updated>2026-12-28T21:06:10+00:00</updated>
+    <author>
+      <name>Rosanne Maloney</name>
+    </author>
+    <content type="html"><![CDATA[<p>Scattered across the tips of Far North Queensland's tallest mountains live rare frog species which scientists are hoping to protect.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/scientists-protect-tiny-rare-mountain-top-nursery-frogs/107474574"/>
+    <summary>Scattered across the tips of Far North Queensland's tallest mountains live rare frog species which scientists are hoping to protect.</summary>
+    <category term="Conservation"/>
+    <category term="Amphibians"/>
+    <category term="Endangered and Protected Species"/>
+    <category term="Scientific Research"/>
+    <category term="Environmental Management"/>
+    <category term="Environmental Impacts"/>
+    <category term="Climate Change"/>
+    <category term="Mountains"/>
+    <published>2026-12-28T21:06:10+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/tropical-low-drenches-north-qld-heatwave-grips-rest-of-state/107540550</id>
+    <title>Heatwave warning for Queensland as more rain on way for far north</title>
+    <updated>2026-12-28T20:52:04+00:00</updated>
+    <author>
+      <name>Hannah Walsh and Dan McCray</name>
+    </author>
+    <content type="html"><![CDATA[<p>More rain is on the way for Far North Queensland as a tropical low tracks inland, while the bureau issues a severe heatwave poses a potential health risk for the rest of the state.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/tropical-low-drenches-north-qld-heatwave-grips-rest-of-state/107540550"/>
+    <summary>More rain is on the way for Far North Queensland as a tropical low tracks inland, while the bureau issues a severe heatwave poses a potential health risk for the rest of the state.</summary>
+    <category term="Weather"/>
+    <published>2026-12-28T20:52:04+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/remote-nt-school-closes-early-after-teacher-leaves-community/107494188</id>
     <title>Remote school withdraws only teacher before end of term, forcing early closure</title>
@@ -24,6 +59,7 @@
     <category term="Teachers"/>
     <category term="Rural and Remote Communities"/>
     <category term="Indigenous Australians"/>
+    <category term="Educational Institutions"/>
     <published>2026-12-28T20:40:49+00:00</published>
   </entry>
   <entry>
@@ -134,7 +170,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/uk-races-to-defend-from-increasing-cyber-attack-threat/107532358</id>
-    <title>The invisible threat targeting Britain's critical infrastructure</title>
+    <title>Britain is facing a cyber attack on critical systems. Is Australia prepared?</title>
     <updated>2026-12-28T19:15:13+00:00</updated>
     <author>
       <name>Bridget Rollason</name>
@@ -362,30 +398,5 @@
     <category term="War"/>
     <category term="World Politics"/>
     <published>2026-12-28T15:30:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/man-missing-in-murray-river/107541674</id>
-    <title>Man missing after boat capsizes in Murray River, New South Wales</title>
-    <updated>2026-12-28T13:01:26+00:00</updated>
-    <content type="html"><![CDATA[<p>A man is missing and three others have been rescued after their boat capsized in the Murray River this evening.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/man-missing-in-murray-river/107541674"/>
-    <summary>A man is missing and three others have been rescued after their boat capsized in the Murray River this evening.</summary>
-    <category term="Missing Person"/>
-    <published>2026-12-28T13:01:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/us-launches-precision-strikes-on-cuba-in-32-bomb-operation/107541536</id>
-    <title>US launches 'precision strikes' on Cuba in 32-bomb operation</title>
-    <updated>2026-12-28T12:03:56+00:00</updated>
-    <author>
-      <name>Luke Cooper</name>
-    </author>
-    <content type="html"><![CDATA[<p>Under the cover of night, US military jets launch "precision strikes" on a Havana shipyard Donald Trump says had housed the island's "offensive drone and missile program".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/us-launches-precision-strikes-on-cuba-in-32-bomb-operation/107541536"/>
-    <summary>Under the cover of night, US military jets launch "precision strikes" on a Havana shipyard Donald Trump says had housed the island's "offensive drone and missile program".</summary>
-    <category term="Unrest, Conflict and War"/>
-    <published>2026-12-28T12:03:56+00:00</published>
   </entry>
 </feed>

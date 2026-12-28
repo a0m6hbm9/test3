@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-28T20:43:26+00:00</updated>
+  <updated>2026-12-28T21:06:34+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,14 +11,14 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3lyyerrvewqo</id>
-    <title>Trump chose a limited strike on Cuba - but what comes next is unclear</title>
-    <updated>2026-12-28T20:12:48+00:00</updated>
-    <content type="html"><![CDATA[<p>The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.
+    <id>https://www.bbc.co.uk/news/articles/c6d99q3lgje4o</id>
+    <title>Trump said Cuba's drones and weapons were a threat - what do analysts believe?</title>
+    <updated>2026-12-28T21:06:34+00:00</updated>
+    <content type="html"><![CDATA[<p>Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3lyyerrvewqo"/>
-    <summary>The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.</summary>
-    <published>2026-12-28T20:12:48+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6d99q3lgje4o"/>
+    <summary>Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.</summary>
+    <published>2026-12-28T21:06:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o</id>
@@ -29,6 +29,16 @@
     <link href="https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o"/>
     <summary>The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.</summary>
     <published>2026-12-28T20:14:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c3lyyerrvewqo</id>
+    <title>Trump chose a limited strike on Cuba - but what comes next is unclear</title>
+    <updated>2026-12-28T20:12:48+00:00</updated>
+    <content type="html"><![CDATA[<p>The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c3lyyerrvewqo"/>
+    <summary>The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.</summary>
+    <published>2026-12-28T20:12:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo</id>
@@ -43,12 +53,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o</id>
     <title>Macron and UN say US strikes on Cuba violated international law</title>
-    <updated>2026-12-28T19:39:18+00:00</updated>
+    <updated>2026-12-28T21:01:46+00:00</updated>
     <content type="html"><![CDATA[<p>Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o"/>
     <summary>Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.</summary>
-    <published>2026-12-28T19:39:18+00:00</published>
+    <published>2026-12-28T21:01:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9m223jg817po</id>
@@ -261,14 +271,14 @@
     <published>2026-12-28T19:06:37+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o</id>
-    <title>Anderson through but Self's dream run ends</title>
-    <updated>2026-12-28T20:43:26+00:00</updated>
-    <content type="html"><![CDATA[<p>Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.
+    <id>https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o</id>
+    <title>Everton owners at heart of crisis - but Moyes must also take blame</title>
+    <updated>2026-12-28T19:25:37+00:00</updated>
+    <content type="html"><![CDATA[<p>Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o"/>
-    <summary>Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.</summary>
-    <published>2026-12-28T20:43:26+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o"/>
+    <summary>Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.</summary>
+    <published>2026-12-28T19:25:37+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c6700jl72718o</id>
@@ -281,6 +291,16 @@
     <published>2026-12-28T16:21:26+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o</id>
+    <title>Anderson through but Self's dream run ends</title>
+    <updated>2026-12-28T20:43:26+00:00</updated>
+    <content type="html"><![CDATA[<p>Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o"/>
+    <summary>Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.</summary>
+    <published>2026-12-28T20:43:26+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo</id>
     <title>McParland hat-trick helps Northampton past Quins</title>
     <updated>2026-12-28T19:47:10+00:00</updated>
@@ -289,15 +309,5 @@
     <link href="https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo"/>
     <summary>Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.</summary>
     <published>2026-12-28T19:47:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o</id>
-    <title>Everton owners at heart of crisis - but Moyes must also take blame</title>
-    <updated>2026-12-28T19:25:37+00:00</updated>
-    <content type="html"><![CDATA[<p>Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o"/>
-    <summary>Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.</summary>
-    <published>2026-12-28T19:25:37+00:00</published>
   </entry>
 </feed>

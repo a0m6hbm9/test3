@@ -136,41 +136,11 @@
 
 
 ---
-### Polis kesan suspek kes tembakan dua premis di Pakan
-
-*2026-12-28 04:17｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-28T120926.652.png&q=75"></div>
-
-PAKAN, 28 Dis: Polis sedang mengesan individu yang dipercayai melepaskan tembakan ke arah dua premis perniagaan berasingan di daerah ini dalam dua kejadian pada malam 26 Disember dan awal pagi 27 Disember lalu.
-
-Kedua-dua insiden melibatkan satu tembakan yang dilepaskan ke udara di hadapan sebuah premis, manakala satu lagi menyebabkan cermin pintu premis perniagaan lain pecah akibat terkena tembakan.
-
-Ketua Polis Daerah Julau, Deputi Superintendan Rowley Micheal Jalak berkata, pihaknya menerima dua laporan berhubung kejadian itu kira-kira 2.27 pagi pada 27 Disember lalu.
-
-“Kejadian pertama dipercayai berlaku kira-kira 11.50 malam pada 26 Disember apabila suspek melepaskan satu das tembakan ke udara di hadapan premis perniagaan terbabit.
-
-“Insiden kedua pula berlaku kira-kira 12.05 tengah malam, 27 Disember, apabila suspek dipercayai melepaskan satu das tembakan ke arah bahagian pintu dan cermin sebuah lagi premis sehingga mengakibatkan cerminnya pecah,” katanya dalam kenyataan hari ini.
-
-Hasil pemeriksaan mendapati kedua-dua kejadian tidak melibatkan kehilangan nyawa atau kecederaan kepada orang awam.
-
-Rowley berkata, polis telah menjalankan pemeriksaan di lokasi kejadian, mengambil keterangan saksi serta mendapatkan bantuan pasukan forensik dan Unit K9 dari Ibu Pejabat Polis Kontinjen Sarawak bagi membantu siasatan.
-
-Kes pertama disiasat mengikut Seksyen 39 Akta Senjata 1960 dan Seksyen 506 Kanun Keseksaan, manakala kes kedua disiasat mengikut Seksyen 39 akta sama serta Seksyen 427 Kanun Keseksaan.
-
-Beliau berkata, siasatan masih diteruskan bagi mengenal pasti individu yang terlibat serta motif kejadian.
-
-Bagaimanapun, kedua-dua insiden disiasat secara berasingan dan polis belum membuat sebarang kesimpulan mengenai kemungkinan wujud kaitan antara kedua-duanya.
-
-“Saya menggesa orang ramai yang mempunyai maklumat supaya menghubungi IPD Julau atau balai polis berhampiran serta tidak menyebarkan spekulasi yang boleh menjejaskan siasatan,” ujarnya.-TVS
-
-
----
 ### Tiong harap Henry bertenang, pertimbang semula peletakan jawatan
 
 *2026-12-28 09:27｜Madeline Dugat*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T171851.400.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T171851.400.png&q=75"></div>
 
 KUCHING, 28 Dis: Presiden Parti Demokratik Progresif (PDP), Datuk Seri Tiong King Sing berharap Datuk Henry Harry Jinep bertenang dan mempertimbangkan semula keputusannya meletakkan jawatan sebagai timbalan presiden parti itu.
 
@@ -201,6 +171,36 @@ Mengulas kemungkinan berlaku pergolakan dalaman susulan peletakan jawatan Henry,
 Beliau turut mengingatkan bahawa Henry masih memegang jawatan timbalan menteri dan boleh meneruskan tanggungjawab dalam pentadbiran kerajaan negeri.
 
 Terdahulu, Henry mengumumkan peletakan jawatannya sebagai Timbalan Presiden PDP susulan pengumuman barisan Kabinet Sarawak bagi penggal 2026–2030.-TVS
+
+
+---
+### Polis kesan suspek kes tembakan dua premis di Pakan
+
+*2026-12-28 04:17｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-28T120926.652.png&q=75"></div>
+
+PAKAN, 28 Dis: Polis sedang mengesan individu yang dipercayai melepaskan tembakan ke arah dua premis perniagaan berasingan di daerah ini dalam dua kejadian pada malam 26 Disember dan awal pagi 27 Disember lalu.
+
+Kedua-dua insiden melibatkan satu tembakan yang dilepaskan ke udara di hadapan sebuah premis, manakala satu lagi menyebabkan cermin pintu premis perniagaan lain pecah akibat terkena tembakan.
+
+Ketua Polis Daerah Julau, Deputi Superintendan Rowley Micheal Jalak berkata, pihaknya menerima dua laporan berhubung kejadian itu kira-kira 2.27 pagi pada 27 Disember lalu.
+
+“Kejadian pertama dipercayai berlaku kira-kira 11.50 malam pada 26 Disember apabila suspek melepaskan satu das tembakan ke udara di hadapan premis perniagaan terbabit.
+
+“Insiden kedua pula berlaku kira-kira 12.05 tengah malam, 27 Disember, apabila suspek dipercayai melepaskan satu das tembakan ke arah bahagian pintu dan cermin sebuah lagi premis sehingga mengakibatkan cerminnya pecah,” katanya dalam kenyataan hari ini.
+
+Hasil pemeriksaan mendapati kedua-dua kejadian tidak melibatkan kehilangan nyawa atau kecederaan kepada orang awam.
+
+Rowley berkata, polis telah menjalankan pemeriksaan di lokasi kejadian, mengambil keterangan saksi serta mendapatkan bantuan pasukan forensik dan Unit K9 dari Ibu Pejabat Polis Kontinjen Sarawak bagi membantu siasatan.
+
+Kes pertama disiasat mengikut Seksyen 39 Akta Senjata 1960 dan Seksyen 506 Kanun Keseksaan, manakala kes kedua disiasat mengikut Seksyen 39 akta sama serta Seksyen 427 Kanun Keseksaan.
+
+Beliau berkata, siasatan masih diteruskan bagi mengenal pasti individu yang terlibat serta motif kejadian.
+
+Bagaimanapun, kedua-dua insiden disiasat secara berasingan dan polis belum membuat sebarang kesimpulan mengenai kemungkinan wujud kaitan antara kedua-duanya.
+
+“Saya menggesa orang ramai yang mempunyai maklumat supaya menghubungi IPD Julau atau balai polis berhampiran serta tidak menyebarkan spekulasi yang boleh menjejaskan siasatan,” ujarnya.-TVS
 
 
 ---
@@ -238,7 +238,7 @@ Terdahulu, Henry mengumumkan peletakan jawatannya sebagai Timbalan Presiden PDP 
 
 吻龙福德天圣宫理事会主席汪木传、文书杨六亿及甲必丹杨立现也受邀主持派发仪式，共同将新春祝福与关怀送到受惠家庭手中。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-7.15.27-PM.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>紫辉阁新春佈施筹委会在雅沙再也佈施大会上合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-7.15.27-PM.jpeg&q=75"></div><p align="center"><em>紫辉阁新春佈施筹委会在雅沙再也佈施大会上合影。</em></p>
 
 
 ---
@@ -246,7 +246,7 @@ Terdahulu, Henry mengumumkan peletakan jawatannya sebagai Timbalan Presiden PDP 
 
 *2026-12-28 01:08｜更新：2026-12-28 01:11｜Muqri Aziz*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/10/WATERMARK-TVS-DO-NOT-DELETE-1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F10%2FWATERMARK-TVS-DO-NOT-DELETE-1.png&q=75"></div>
 
 MIRI, 28 Dis: Menteri di Jabatan Premier Sarawak (Imigresen, Buruh dan Keselamatan), Datuk Gerawat Gala menyifatkan pelantikannya sebagai Menteri penuh dalam Kabinet Sarawak sebagai satu penghormatan besar yang turut membawa makna kepada seluruh masyarakat Orang Ulu.
 
@@ -266,35 +266,35 @@ Gerawat akan dibantu seorang timbalan menterinya iaitu Dato Rolland Duat Jubin y
 
 
 ---
-### Ibrahim Baki dahului senarai Istiadat Angkat Sumpah Kabinet Sarawak
+### Lepas jawatan demi menjaga imej dan reputasi parti
 
-*2026-12-28 05:13｜Luqman Muhammad*
+*2026-12-28 11:55｜Izzah Kamilah Yunus*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-1.07.02-PM-2.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T185155.790.png&q=75"></div>
 
-KUCHING, 28 Dis: Ahli Dewan Undangan Negeri (ADUN) Satok, Datuk Ibrahim Baki mendahului istiadat pengurniaan surat pelantikan dan angkat sumpah Ahli Majlis Mesyuarat Kerajaan Negeri dan Timbalan Menteri Sarawak apabila mengangkat sumpah sebagai Menteri II Tenaga dan Ekonomi Baharu.
+KUCHING, 28 Dis: Keputusan Datuk Henry Harry Jinep melepaskan jawatan sebagai Timbalan Presiden Parti Demokratik Progresif (PDP) dibuat bagi menjaga imej dan reputasi parti susulan pelantikan Datuk Dr Penguang Manggil sebagai menteri penuh dalam Kabinet Sarawak baharu.
 
-Istiadat yang berlangsung di Dewan Istiadat, Astana Negeri, hari ini disempurnakan di hadapan Yang di-Pertua Negeri Sarawak, Tun Pehin Sri Dr Wan Junaidi Tuanku Jaafar.
+Henry berkata, keputusan itu juga bertujuan memberi ruang kepada Penguang mengambil alih kedudukan kepimpinan parti agar dapat bekerjasama dengan Presiden PDP, Datuk Seri Tiong King Sing dalam memperkukuh organisasi berkenaan.
 
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg turut menyaksikan istiadat berkenaan.
+“Untuk menjaga imej dan reputasi parti, saya mengundur diri bagi memberi peluang kepada menteri penuh, Datuk Dr Penguang Manggil (Menteri Pelancongan, Seni dan Budaya) untuk mengambil alih pucuk pimpinan supaya beliau mempunyai platform yang kukuh sebagai menteri penuh, sekali gus boleh bekerjasama dengan presiden.
 
-Istiadat kemudian diteruskan dengan ADUN Kemena, Dato Sri Dr Stephen Rundi Utom yang mengangkat sumpah sebagai Menteri Industri Makanan, Komoditi dan Pembangunan Pertanian.
+“Ia akan nampak lebih pelik seolah-olah timbalan presiden akan mengangkat sumpah sebagai timbalan menteri, manakala naib presiden kanan akan mengangkat sumpah sebagai menteri penuh. Jadi, ia akan mengundang kekeliruan dan persepsi yang tidak baik terhadap parti,” katanya.
 
-Turut mengangkat sumpah ialah ADUN Sebuyau, Dato Sri Julaihi Narawi sebagai Menteri Utiliti dan Telekomunikasi, diikuti ADUN Asajaya, Dato Sri Abdul Karim Rahman Hamzah sebagai Menteri Perdagangan, Perindustrian, Industri Kreatif dan Pembangunan Usahawan.
+Beliau berkata demikian ketika ditemui pemberita pada sidang media di sini, hari ini.
 
-Sementara itu, ADUN Tarat, Dato Sri Roland Sagah Wee Inn dilantik sebagai Menteri Pendidikan, Inovasi dan Pembangunan Bakat, manakala ADUN Kuala Rajang, Datuk Len Talif Salleh menggalas portfolio Menteri Digital dan Komunikasi.
+Mengulas dakwaan bahawa peletakan jawatan itu berpunca daripada rasa kecewa kerana tidak dilantik sebagai menteri penuh, Henry menafikan perkara berkenaan.
 
-ADUN Marudi, Datuk Dr Penguang Manggil pula dilantik sebagai Menteri Pelancongan, Seni dan Budaya, sementara ADUN Piasau, Datuk Sebastian Ting Chiew Yew mengangkat sumpah sebagai Menteri Belia dan Sukan.
+Sebaliknya, beliau menegaskan keputusan itu dibuat atas pertimbangan kepentingan parti dan telah disampaikan kepada Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg pada 26 Disember lalu.
 
-Turut mengangkat sumpah ialah ADUN Samariang, Datuk Sharifah Hasidah Sayeed Aman Ghazali sebagai Menteri Undang-Undang dan Pembangunan Sosial.
+“Jadi, kita perlu memberi ruang dan menyesuaikan diri dengan keadaan semasa. Politik memerlukan fleksibiliti dan bukannya ketegaran.
 
-ADUN Kakus, Dato Sri John Sikie Tayai pula dilantik sebagai Menteri di Jabatan Premier Sarawak (Undang-Undang dan Hak Adat Bumiputera), manakala ADUN Mulu, Datuk Gerawat Gala menggalas portfolio Menteri di Jabatan Premier Sarawak (Imigresen, Buruh dan Keselamatan).
+“Politik perlu bersifat dinamik dan kita tidak boleh terlalu kaku serta tidak fleksibel kerana keadaan sentiasa berubah. Kita harus menyesuaikan diri dengan situasi. Jika terlalu kaku dan tidak fleksibel, ia boleh menyebabkan perpecahan dalam perpaduan parti,” ujarnya.
 
-Istiadat seterusnya menyaksikan seramai 33 Timbalan Menteri mengangkat sumpah jawatan di hadapan Yang di-Pertua Negeri sebelum menandatangani surat cara pelantikan masing-masing.
+Henry turut memaklumkan bahawa beliau telah menyampaikan sendiri hasratnya kepada Penguang dan menyarankan supaya beliau meneruskan peranan kepimpinan bersama Presiden PDP bagi memperkukuh parti serta jentera menjelang pilihan raya akan datang.
 
-Istiadat berkenaan menandakan penyempurnaan proses pelantikan barisan baharu Kabinet Sarawak bagi penggal pentadbiran akan datang.
+Semalam, Henry mengumumkan peletakan jawatannya sebagai Timbalan Presiden PDP berkuat kuasa serta-merta.
 
-Turut hadir isteri Tun Wan Junaidi, Toh Puan Datuk Patinggi Fauziah Mohd Sanusi, anakanda kepada Premier Sarawak, Dayang Norjihan serta dif-dif kenamaan yang lain.
+Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepada Presiden PDP, Datuk Seri Tiong King Sing.-TVS
 
 
 ---
@@ -481,6 +481,38 @@ Turut hadir isteri Tun Wan Junaidi, Toh Puan Datuk Patinggi Fauziah Mohd Sanusi,
 针对她与受委为顾问的前砂妇女、儿童及社区和谐发展部长拿督斯里花蒂玛阿都拉的合作，莎丽花表示，她将会借重花蒂玛丰富的经验，向对方寻求意见与指导。
 
 莎丽花在部门内将获得三名副部长协助，分别是负责法律事务的拿督程明智、负责福利事务的拿督亨利吉纳，以及负责社区福祉事务的拿督陈冠勋。
+
+
+---
+### Ibrahim Baki dahului senarai Istiadat Angkat Sumpah Kabinet Sarawak
+
+*2026-12-28 05:13｜Luqman Muhammad*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-28-at-1.07.02-PM-2.jpeg&q=75"></div>
+
+KUCHING, 28 Dis: Ahli Dewan Undangan Negeri (ADUN) Satok, Datuk Ibrahim Baki mendahului istiadat pengurniaan surat pelantikan dan angkat sumpah Ahli Majlis Mesyuarat Kerajaan Negeri dan Timbalan Menteri Sarawak apabila mengangkat sumpah sebagai Menteri II Tenaga dan Ekonomi Baharu.
+
+Istiadat yang berlangsung di Dewan Istiadat, Astana Negeri, hari ini disempurnakan di hadapan Yang di-Pertua Negeri Sarawak, Tun Pehin Sri Dr Wan Junaidi Tuanku Jaafar.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg turut menyaksikan istiadat berkenaan.
+
+Istiadat kemudian diteruskan dengan ADUN Kemena, Dato Sri Dr Stephen Rundi Utom yang mengangkat sumpah sebagai Menteri Industri Makanan, Komoditi dan Pembangunan Pertanian.
+
+Turut mengangkat sumpah ialah ADUN Sebuyau, Dato Sri Julaihi Narawi sebagai Menteri Utiliti dan Telekomunikasi, diikuti ADUN Asajaya, Dato Sri Abdul Karim Rahman Hamzah sebagai Menteri Perdagangan, Perindustrian, Industri Kreatif dan Pembangunan Usahawan.
+
+Sementara itu, ADUN Tarat, Dato Sri Roland Sagah Wee Inn dilantik sebagai Menteri Pendidikan, Inovasi dan Pembangunan Bakat, manakala ADUN Kuala Rajang, Datuk Len Talif Salleh menggalas portfolio Menteri Digital dan Komunikasi.
+
+ADUN Marudi, Datuk Dr Penguang Manggil pula dilantik sebagai Menteri Pelancongan, Seni dan Budaya, sementara ADUN Piasau, Datuk Sebastian Ting Chiew Yew mengangkat sumpah sebagai Menteri Belia dan Sukan.
+
+Turut mengangkat sumpah ialah ADUN Samariang, Datuk Sharifah Hasidah Sayeed Aman Ghazali sebagai Menteri Undang-Undang dan Pembangunan Sosial.
+
+ADUN Kakus, Dato Sri John Sikie Tayai pula dilantik sebagai Menteri di Jabatan Premier Sarawak (Undang-Undang dan Hak Adat Bumiputera), manakala ADUN Mulu, Datuk Gerawat Gala menggalas portfolio Menteri di Jabatan Premier Sarawak (Imigresen, Buruh dan Keselamatan).
+
+Istiadat seterusnya menyaksikan seramai 33 Timbalan Menteri mengangkat sumpah jawatan di hadapan Yang di-Pertua Negeri sebelum menandatangani surat cara pelantikan masing-masing.
+
+Istiadat berkenaan menandakan penyempurnaan proses pelantikan barisan baharu Kabinet Sarawak bagi penggal pentadbiran akan datang.
+
+Turut hadir isteri Tun Wan Junaidi, Toh Puan Datuk Patinggi Fauziah Mohd Sanusi, anakanda kepada Premier Sarawak, Dayang Norjihan serta dif-dif kenamaan yang lain.
 
 
 ---

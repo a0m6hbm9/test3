@@ -868,7 +868,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其、埃及、科威特、巴基斯坦、卡塔尔和沙特阿拉伯表示，对苏丹东部边境地区的最新事态发展，特别是与快速支援部队（HDK）有关的武装人员从埃塞俄比亚境内越境进入苏丹，深感担忧。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/24/6b2ce27ae59bf2a18a14a830/original/b9193ed2-e27a-46aa-8136-de915aeac7bd-1798103674173.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F24%2F6b2ce27ae59bf2a18a14a830%2Foriginal%2Fb9193ed2-e27a-46aa-8136-de915aeac7bd-1798103674173.webp&q=75"></div>
 
 土耳其、埃及、科威特、巴基斯坦、卡塔尔和沙特阿拉伯就苏丹东部边境的最新局势发表联合声明。
 
@@ -888,7 +888,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其大国民议会（TBMM）议长努曼·库尔图尔穆什因《独立进行曲》作者穆罕默德·阿基夫·埃尔索伊逝世90周年发表了纪念文告。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/05/15/6a0786dbb639b2e3941bf3b7/original/2cced168-8fb3-40b6-9520-c052cd20e71a-1778878171069.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F15%2F6a0786dbb639b2e3941bf3b7%2Foriginal%2F2cced168-8fb3-40b6-9520-c052cd20e71a-1778878171069.jpg&q=75"></div>
 
 库尔图尔穆什在社交媒体账号发布的消息中写道：
 
@@ -936,7 +936,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 埃尔多安总统说："年仅18个月大、还被抱在母亲怀中时就成为子弹目标的我们的小宝贝图尔坎·费祖拉赫，既成为了日夫科夫政权下所遭受压迫的象征，也成为了我们同胞争取权利与自由的斗争的象征。"
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/21/6b29238afb3b205161c09f7f/original/7b317367-022d-470f-9e0e-c3aba17abf11-1797858186746.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F21%2F6b29238afb3b205161c09f7f%2Foriginal%2F7b317367-022d-470f-9e0e-c3aba17abf11-1797858186746.jpg&q=75"></div>
 
 土耳其总统埃尔多安在其NSosyal账号上发文称，今天（12月26日）是图尔坎宝宝遇害42周年，这一事件在保加利亚突厥人的记忆中留下了深深的伤痕。
 
@@ -956,7 +956,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其表示，对巴拉圭发生的洪灾造成的人员伤亡和财产损失深表痛心。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/24/6b2ce27ae59bf2a18a14a830/original/b9193ed2-e27a-46aa-8136-de915aeac7bd-1798103674173.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F24%2F6b2ce27ae59bf2a18a14a830%2Foriginal%2Fb9193ed2-e27a-46aa-8136-de915aeac7bd-1798103674173.webp&q=75"></div>
 
 土耳其共和国外交部就巴拉圭发生的洪灾发表书面声明。
 
@@ -976,7 +976,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 多米尼加当局表示，在美国与古巴局势紧张之际，他们在一艘开往古巴的船只上查获了7万加仑柴油。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/04/07/69d46520d830c9294693fc38/original/6a7b5a4b-6ab3-4dce-9762-79e49f4aefa5-1775527200263.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F04%2F07%2F69d46520d830c9294693fc38%2Foriginal%2F6a7b5a4b-6ab3-4dce-9762-79e49f4aefa5-1775527200263.jpg&q=75"></div>
 
 多米尼加共和国当局从一艘驶往古巴的船只上扣押了7万加仑柴油。与此同时，美国正加大对古巴政府的施压力度，引发外界对美国可能进行军事干预的猜测。
 
@@ -1008,7 +1008,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 埃尔多安同时批评那些试图诋毁土耳其国防工业的人。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/26/6b2fadabfe2c14b55e3106fe/original/dfa4048a-3bfb-495a-956e-0addcf8b2331-1798286763390.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F26%2F6b2fadabfe2c14b55e3106fe%2Foriginal%2Fdfa4048a-3bfb-495a-956e-0addcf8b2331-1798286763390.jpg&q=75"></div>
 
 土耳其总统雷杰普·塔伊普·埃尔多安表示，土耳其将继续耐心、坚定地努力，直至国防工业实现完全自主。
 
@@ -1310,7 +1310,7 @@ Anthropic将限制Claude在大语言模型预训练研究中的使用
 
 自2023年以来，以色列占领者为推进使约旦河西岸占领长期化的举措，已更改了59个非法定居点及定居项目的名称。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/01/6abe20e20a8a4fe78a481ffb/original/6140557a-b118-4e91-87af-d24e938cfe72-1790845154405.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F01%2F6abe20e20a8a4fe78a481ffb%2Foriginal%2F6140557a-b118-4e91-87af-d24e938cfe72-1790845154405.jpg&q=75"></div>
 
 巴勒斯坦反隔离墙与定居点委员会发布报告，指出以色列当局利用宗教和政治符号，使其对约旦河西岸的占领永久化。
 
