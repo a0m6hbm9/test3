@@ -1,8 +1,28 @@
+### 安华明日在怡保宣布内阁小改组
+
+*2026-12-28 17:02｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/39ee5495a5cbfc7e4abf36b1be9ec0246b32259659e2a?w=800&ssl=1&quality=75"></div>
+
+（和丰28日马新社讯）首相拿督斯里安华明日将在怡保针对内阁小改组作出重要宣布。
+
+他说，他今早在新山巴西柏兰宜王宫觐见国家元首苏丹依布拉欣时已提呈有关内阁小改组的建议，并获得陛下御准。
+
+他说，此举旨在让政府能全力专注于国家发展项目，同时厘清有关内阁成员职务安排所引起的混淆。
+
+“陛下今天的声明也提到，首相将进行内阁小改组。明天我将在怡保发表声明作出解释，我是打扪国会议员，也代表霹雳州人民。我希望表达敬意，选择在怡保发布这项重要声明。”
+
+他今日在“与和丰社群人民宴会”上致词时，这么说。
+
+標籤：安华明日在怡保宣布内阁小改组、news malaysia
+
+
+---
 ### 交通部拟推出柔新捷运月票·陆兆福：便利新马往返国人
 
 *2026-12-28 15:31｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03?w=800&ssl=1&quality=55"></div>
+<div align="center"><img src="https://web14.bernama.com/storage/photos/b8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03"></div>
 
 （布城28日马新社讯）交通部长陆兆福指出，该部正准备一份内阁文件，建议为每日往返新山与新加坡且使用柔新捷运系统（RTS）通勤的马来西亚人推出月票。
 
@@ -18,7 +38,7 @@
 
 新柔捷运预计于2027年2月投入客运服务。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d11b43d8da4833308426694e6914e0496b31ef31e8493-medium?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f4d47abc9af3f880c2a2eb87d4b9746c6b32029a5d410-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：交通部拟推出柔新捷运月票·陆兆福：便利新马往返国人、news malaysia
 
@@ -50,8 +70,6 @@
 
 他今天发文告说，陛下作出维持现状的谕令也明确指出，联邦政府将保持不变，直至首相拿督斯里安华向陛下提出有关国会在任期届满前解散事宜的劝告。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d11b43d8da4833308426694e6914e0496b31ef31e8493-medium?w=800&ssl=1&quality=75"></div>
-
 標籤：国家元首：联邦政府维持现状·今后面圣仅限国家行政事务、news malaysia
 
 
@@ -77,36 +95,6 @@
 他昨日强调，新内阁的表现和施政成效将在2027年首季接受检讨，重点评估各项既定优先事项、目标和预期成果的落实进度。
 
 標籤：砂拉越新内阁今正式组成·11部长33副部长宣誓就职、news malaysia
-
-
----
-### 安华明日入宫觐见元首 · 今晤哈芝芝谈加强合作
-
-*2026-12-27 18:21｜BERNAMA*
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5574fb99f23ae1234d504f8679ca912b6b30d1bc0a054?w=800&ssl=1&quality=75"></div>
-
-（吉隆坡27日马新社讯）首相拿督斯里安华透露，他将于明天就部长任命或国会解散相关事宜入宫觐见国家元首苏丹依布拉欣陛下。
-
-他今天在面子书专页发文指出，联邦宪法规定，无论是部长的委任或国会的解散，皆仅限于首相的劝告和国家元首的权限范围。
-
-“如真主所愿，我明天将觐见国家元首苏丹依布拉欣陛下，向陛下提供劝告并接受陛下的谕令。
-
-“根据联邦宪法规定，部长的委任或国会的解散事宜，仅涉及首相的劝谏权和国家元首的权限。”
-
-较早前，国阵兼巫统主席拿督斯里阿末扎希博士觐见入柔佛新山巴西柏兰宜王宫面圣后表明，遵从陛下谕令国阵继续在联邦政府履行副首相、部长和副部长的委托。
-
-本月24日，国家元首陛下谕令所有部长和副部长继续留任，以避免政局出现不确定性，并确保现任政府能够继续执政至任期届满。
-
-阿末扎希于本月21日宣布撤回对团结政府的支持，随后国阵部长和副部长相继辞职以示共进退。
-
-另一方面，安华今天接待礼貌拜会的沙巴首席部长拿督斯里哈芝芝，双方探讨加强联邦与州政府的合作。
-
-他说，双方会晤期间除了谈及当前局势，也探讨巩固昌明政府的举措。
-
-安华在面子书专页发文说：“双方也聚焦探讨如何为了人民福祉，以及实现沙巴的愿景而加强联邦与州政府之间的合作。”
-
-標籤：安华明日入宫觐见元首 · 今晤哈芝芝谈加强合作、news malaysia
 
 
 ---
@@ -140,7 +128,7 @@
 
 较早前，共有44名州议员，即11名部长和33名副部长，在砂拉越州元首府礼堂举行的仪式上接获委任状，并宣誓就职。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d11b43d8da4833308426694e6914e0496b31ef31e8493-medium?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f4d47abc9af3f880c2a2eb87d4b9746c6b32029a5d410-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：为免引发混淆负面观感维护党形象·亨利否认闹情绪辞民进党署理主席、news malaysia
 

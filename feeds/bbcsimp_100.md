@@ -1,6 +1,6 @@
-### 特朗普：美國對古巴發動攻擊
+### 特朗普：美國對古巴發動攻擊 摧毀哈瓦那無人機設施
 
-*2026-12-28 07:24｜更新：2026-12-28 08:38*
+*2026-12-28 07:24｜更新：2026-12-28 09:10*
 
 特朗普（川普）稱，美軍部隊在其指示下對古巴發動「精確打擊」，摧毀對方「數量相當龐大」的武器。
 
@@ -40,15 +40,13 @@
 
 《衛報》（The Guardian）駐古巴記者羅里·尼科爾（Ruaridh Nicoll）對BBC廣播電台第四台晨間新聞節目《今日》（Today, BBC Radio 4）表示，美國發動打擊後，哈瓦那港附近「沒有警報聲」，「似乎沒有任何動靜」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
 
 尼科爾報導說：「所有燈都亮着，沒有警報聲，實在沒有任何跡象讓我覺得情況發生了變化。」
 
 他說：「這實在令人難以置信⋯⋯我現在就在哈瓦那的港口附近，從我目前站的位置，可以看到海灣的入口。」
 
 「如果這是精確打擊⋯⋯那麼打擊的精確程度確實極高。」
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwd84l.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， BBC安全事務記者法蘭克·加德納（Frank Gardner）：美國攻擊古巴並非空穴來風。（英語影片）</em></p>
 
 美國官員向BBC的美國媒體合作夥伴哥倫比亞廣播公司（CBS）表示，針對古巴的軍事行動於星期一美國東部時間02:00（格林尼治標準時間07:00）展開，擊中了四個倉庫單位。
 
@@ -66,6 +64,24 @@
 
 盧比奧的父母來自古巴，他被廣泛視為主張對古巴採取強硬立場的最積極倡導者之一。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c88b/live/b7871ee0-a42f-11f1-b109-879e35c24276.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>水平分隔線</em></p>
+
+BBC安全事務記者法蘭克·加德納（Frank Gardner）
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwd84l.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， BBC安全事務記者法蘭克·加德納（Frank Gardner）：美國攻擊古巴並非空穴來風。（英語影片）</em></p>
+
+這次攻擊並非毫無預兆——特朗普政府在過去幾週裏，其實已對此釋出過相關風聲。
+
+顯然，對於是否該採取此類行動，特朗普政府內部曾存在分歧。就在上個月， 共和黨才剛在期中選舉中慘敗 ，這被視為選民對特朗普總統針對伊朗發動災難性戰爭的懲罰；因此，再發動一場軍事行動，顯然並不受歡迎。
+
+我認為，這應該是一次「速戰速決」的行動，旨在摧毀美方宣稱對其構成威脅的武器。
+
+然而，發動軍事行動往往容易，想要結束卻困難得多。
+
+這並非美方極力渴望看到的「政權更迭」，情況也與2月份針對伊朗的事件不同。
+
+儘管如此，繼伊朗與委內瑞拉之後，這又是一次軍事行動，恐怕將在特朗普的許多支持者之間，引發不滿的漣漪。
+
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a017/live/e0957d70-0296-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美國海軍遠征海上基地艦赫舍爾·伍迪·威廉斯號（USS Hershel "Woody" Williams）出現在古巴附近海域（24/12/2026）</em></p>
 
 圖像加註文字， 赫舍爾·伍迪·威廉斯號軍艦在平安夜被發現在古巴附近海域。
@@ -81,6 +97,24 @@
 BBC透過衛星數據公司 Kpler 確認，當時有一艘符合該軍艦描述的船隻位於上述位置。Kpler 表示，該船隻最後一次被發現是在上星期五（25日）23:00過後，當時位於關塔那摩灣東南方。
 
 特朗普本月較早時表示，他認為古巴很快就會「獲得自由」。星期六（26日），美國駐聯合國大使邁克·沃爾茨（Mike Waltz）表示，古巴政權正「搖搖欲墜」，「逐漸失去立足之地」。
+
+古巴政府與官媒先前曾指控華府針對可能發動軍事行動的相關報導，是在進行一場「心理戰」。
+
+古共中央委員會第一書記，總統迪亞斯—卡內爾警告，古巴將強烈抵抗任何攻擊，並稱入侵者將面臨「人間煉獄」。
+
+在美國發動攻擊的數小時前，古共中央政治局委員，古巴外交部長布魯諾·羅德里格斯·帕里利亞（Bruno Rodríguez Parrilla）指責美國「居心叵測且危險地」將古巴描繪成軍事威脅。
+
+他在社群平台 X 上寫道：「羅織藉口是美國政府骯髒政治手段的一部分。」
+
+他補充說：「正是他們不斷威脅要攻擊我們、暗殺我們的領導人，並對古巴人民造成更大的傷害。」
+
+他稱古巴是一個「和平的國家」與「美國人民的朋友」，但也強調古巴擁有「保衛其人民、主權及獨立的正當權利」。
+
+古巴官員也強調了該國的軍事準備工作，其中包括若美國發動入侵，將採取遊擊戰進行抵抗的計畫。
+
+在12月13日發布的一篇分析中，被認為與古巴安全部門關係密切的網站「古巴的理由」（Razones de Cuba）承認，美國對古巴擁有「無可爭辯」的軍事優勢。
+
+但該文指出，這並不一定意味著「勝利」，並警告稱發動攻擊可能會付出巨大的「軍事、政治及全球性代價」。
 
 此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
 
@@ -112,7 +146,7 @@ BBC透過衛星數據公司 Kpler 確認，當時有一艘符合該軍艦描述�
 
 中國又表示，將「堅決採取措施予以反制」，維護自身利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
 
 特朗普星期日在其「真相社交」（TRUTH Social）帖文中，形容這項法案對中國「充滿敵意和侮辱性」。
 
@@ -444,8 +478,6 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 2026年，中國政壇掀起高層反腐風暴，中美關係在緩和與科技競爭之間拉鋸，經濟轉型面臨考驗。回顧中國這一年的重大事件，梳理政治、經濟與社會的關鍵變化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
-
 2026年，中國在內政與外交上經歷多重變化。
 
 國內，國家主席習近平持續推進反腐運動，整肅深入軍隊及地方高層；經濟方面，中國出口和高技術產業保持韌性，房地產和內需疲弱、青年就業壓力仍然突出。
@@ -463,6 +495,8 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 1月24日，中國國防部宣布，中央軍委副主席 張又俠及軍委聯合參謀部參謀長劉振立因涉嫌嚴重違紀違法受查 。11月下旬，原中共中央政治局委員、上海市委書記 陳吉寧亦落馬 。
 
 中共十八大以來，全國紀檢監察機關累計立案810.5萬件，處分792.2萬人，包括963名中管幹部。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
 
 隨着2027年下半年中共二十一大臨近，反腐被放在下一輪最高層人事布局的背景下理解。習近平屆時預計將尋求第四個五年任期，如何在維持個人權力主導地位的同時安排下一代官員，將成為觀察中國政治走向的重要切入點。
 
@@ -788,7 +822,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 記者會由東德電視台現場直播，消息迅速傳遍東西德。當有人問他，民眾何時可以開始申請前往西德時，他翻查手上的文件，隨即脫口而出：「Unverzüglich」——「立即」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
 
 不久後，數以千計東德居民開始湧向邊境檢查站。
 

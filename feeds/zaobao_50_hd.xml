@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.zaobao.com.sg/</id>
   <title>聯合早報（新報業媒體信託 SPH Media）</title>
-  <updated>2026-12-28T16:49:20+08:00</updated>
+  <updated>2026-12-28T17:15:55+08:00</updated>
   <author>
     <name>聯合早報（新報業媒體信託 SPH Media）</name>
   </author>
@@ -13,7 +13,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261228-10214449</id>
     <title>三车连环撞德士翻覆 两人送院司机助查</title>
-    <updated>2026-12-28T16:00:30+08:00</updated>
+    <updated>2026-12-28T08:00:30+00:00</updated>
     <author>
       <name>黄于殷</name>
     </author>
@@ -55,7 +55,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261228-10214388</id>
     <title>司机佳节期间载醉客 吐到全身弄脏车</title>
-    <updated>2026-12-28T15:52:20+08:00</updated>
+    <updated>2026-12-28T07:52:20+00:00</updated>
     <author>
       <name>黄佑解</name>
     </author>
@@ -82,7 +82,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261228-10214332</id>
     <title>食客称吃到死蟑螂 餐厅：未接投诉</title>
-    <updated>2026-12-28T15:50:28+08:00</updated>
+    <updated>2026-12-28T07:50:28+00:00</updated>
     <author>
       <name>黄于殷</name>
     </author>
@@ -418,9 +418,82 @@
     <published>2026-12-28T14:32:40+08:00</published>
   </entry>
   <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20261228-10214956</id>
+    <title>大陆学历不受台官方承认 金门卫生局长如期上任</title>
+    <updated>2026-12-28T17:08:42+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"/>
+</p>
+<p>虽然台湾政府的大陆委员会表明，依照两岸关系人民条例规定，不承认金门37岁卫生局长张阳扬在中国大陆获得的学历，但张阳扬依旧在星期一（12月28日）走马上任。
+</p>
+<p>综合台湾《自由时报》《中国时报》、中天新闻网和民视新闻网等报道，获新任新门县长陈玉珍延揽的张阳扬是土生土长金门人，金门高中毕业后赴陆深造，先后取得厦门大学医学院中医学士与硕士、广州中医药大学针灸推拿博士班结业，今年更取得中医副主任医师资格。他过去曾担任厦门长庚医院中医科主诊医师、住院总医师及教学秘书。
+</p>
+<p>台湾陆委会星期天（12月27日）明确表示，依据《台湾地区与大陆地区人民关系条例》第22条第一项规定，凡属《医疗法》所称的“医事人员”（涵盖西医、中医、牙医、护理、药学等）相关中国大陆高等学校学历，依法均不予采认。
+</p>
+<p>面对法规质疑，张阳扬维持既定步调，表示星期一的交接典礼如期举行。
+</p>
+<p>陈玉珍在交接典礼后受访时说，陆委会不采认张阳扬学历，与他能否担任政务官是两回事，并举前数位发展部长唐凤为例，称用人应看是否用心、愿不愿意认真付出，以及能否带来改变。
+</p>
+<p>对于外界风波，张阳扬表示，自己是土生土长的金门人，出外学习与就业只是成长过程中的医疗历练。他提出上任后的三大核心目标——“安心就医、安心生育、安心养老”，预计将从提升金门急重症医疗量能、完善基层医疗服务、强化医疗人才培育与留任着手，并健全妇幼及高龄照护体系、推动智慧医疗创新。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20261228-10214956"/>
+    <summary>虽然台湾政府的大陆委员会表明，依照两岸关系人民条例规定，不承认金门37岁卫生局长张阳扬在中国大陆获得的学历，但张阳扬依旧在星期一（12月28日）走马上任。</summary>
+    <category term="台湾陆委会"/>
+    <category term="金门"/>
+    <published>2026-12-28T17:08:42+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20261228-10197960</id>
+    <title>习特“一年四会”：2026年中美元首外交盘点</title>
+    <updated>2026-12-28T17:00:00+08:00</updated>
+    <author>
+      <name>李气虹</name>
+    </author>
+    <content type="html"><![CDATA[<p>美国总统特朗普在他的第一个总统任期内，和中国国家主席习近平一共会晤了五次；在第二个任期内，迄今已会晤了五次，其中四次就在2026年里进行。这样频密的元首会晤，在中美外交史上极为罕见。
+</p>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ba9d7efa703807ba299533e24380f3c70b535b31fc6b2827901cd295c66dc123?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>2026年5月15日，中国国家主席习近平（前排左）向美国总统特朗普（前排右），介绍北京中南海领导人办公区。（路透社）</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/98b6d19c7ef4c1b7fe16e297663a371156b44c9945fec7fdf28073f3c4e6b208?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>2026年9月24日，特朗普（左）与习近平在美国华盛顿特区的白宫并肩同行。（路透社）</em>
+</p>
+<p>美中作为世界第一和第二大经济体，近年来大打贸易战、关税战、科技战，世界各国关注中美经济会否全面脱钩，担心被迫选边站。所以，特朗普和习近平每次的会晤和互动，都牵动全球关注。
+</p>
+<p>00:00 G20后唯一一场双边晚宴 01:10 从“战略竞争”到“高频互动” 02:08 特朗普更期盼举行“特习会” 03:10 “元首外交”在中国外交的特殊作用 05:35 王毅：元首外交是“定盘星” 06:34 2027：中美关系的下一程走向
+</p>
+<p>由于今年深陷美伊战争和全球石油危机的政治泥沼，特朗普需要全球瞩目的美中元首会晤，来维持自己的政治威望，以及拉抬共和党在美国中期选举的选情。因此，他对“特习会”表现得尤其主动热情。
+</p>
+<p>北京也注意到特朗普的政治焦虑。所以当共和党中期选举惨败、失去对美国国会参众两院的掌控，中方充分把握在深圳举办亚太经济合作组织（APEC）峰会的机会，习近平罕有地亲自到机场停机坪，给予声望受挫的特朗普热烈欢迎。
+</p>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/44eee145c9151f4f16179554553dc86a4af710a91b15e8a8c7f4b78597d3094d?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>视频截图显示，11月19日在深圳举行的亚太经合组织（APEC）领导人峰会上，特朗普（披蓝色围巾者）和习近平（披红色围巾者）在乘坐自动扶梯时，相互向对方伸出援手。（路透社）</em>
+</p>
+<p>这样的温暖，特朗普点滴在心头。12月轮到迈阿密主办二十国集团（G20）峰会时，他不只投桃报李，给予习近平独有的尊荣接待，美方更宣布将中美贸易休战期再延长半年，至2027年7月10日。
+</p>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a3f6c747c7fc698ed8f8cbd80e6eddf3ffd64f15e48125b6a2a997737443b201?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>2026年12月14日，特朗普（右）在迈阿密郊区的多拉尔度假村举行的二十国集团（G20）领导人峰会首次全体会议期间，与坐在旁边的习近平握手。（法新社）</em>
+</p>
+<p>元首外交固然为中美经贸摩擦提供一层润滑作用，但双方在战略竞争中的结构性矛盾依然存在；何况，特朗普即将面对民主党掌控国会、共和党内异议增多的“跛脚鸭”执政困境。2027年的中美关系，距离北京所期盼的“建设性战略稳定”，恐怕还有不小的现实差距。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20261228-10197960"/>
+    <summary>美国总统特朗普在他的第一个总统任期内，和中国国家主席习近平一共会晤了五次；在第二个任期内，迄今已会晤了五次，其中四次就在2026年里进行。这样频密的元首会晤，在中美外交史上极为罕见。</summary>
+    <category term="习特会"/>
+    <category term="特朗普"/>
+    <category term="习近平"/>
+    <category term="中美关系"/>
+    <category term="美中关系"/>
+    <published>2026-12-28T17:00:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261228-10214625</id>
     <title>中国外交部促美国停止将经贸和科技问题政治化</title>
-    <updated>2026-12-28T16:24:38+08:00</updated>
+    <updated>2026-12-28T08:24:38+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -445,7 +518,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261228-10214608</id>
     <title>新央企中国特种化工集团上月注册成立</title>
-    <updated>2026-12-28T16:20:23+08:00</updated>
+    <updated>2026-12-28T08:20:23+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -472,7 +545,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261228-10214365</id>
     <title>台民调：逾四成希望2028政党轮替 绿营认同度仍高于蓝白</title>
-    <updated>2026-12-28T16:12:00+08:00</updated>
+    <updated>2026-12-28T08:12:00+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -513,7 +586,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261228-10214415</id>
     <title>北京促美国恪守一中原则 审慎处理台湾问题</title>
-    <updated>2026-12-28T15:52:14+08:00</updated>
+    <updated>2026-12-28T09:18:25.996753+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -527,7 +600,7 @@
 </p>
 <p>美国总统特朗普星期天（12月27日）改口称不会签署针对中国的晶片出口管制法案，距其此前表态将签署仅隔数日。
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4f42f304603e8fe0c28e7b4eb3514272a9ec78d51c4f6b1852a27a3741ee7ef3?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f42f304603e8fe0c28e7b4eb3514272a9ec78d51c4f6b1852a27a3741ee7ef3&q=75"/>
 </p>
 <p align="center"><em>特朗普改口称不签署晶片出口管制法案 警告或引爆第三次世界大战</em>
 </p>
@@ -686,86 +759,202 @@
     <published>2026-12-28T14:21:14+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261228-10213717</id>
-    <title>李强：中国愿与各方建立澜湄数字经济合作对话机制</title>
-    <updated>2026-12-28T08:52:42.697675+00:00</updated>
+    <id>https://www.zaobao.com.sg/news/world/story20261228-10164013</id>
+    <title>无现金支付热潮遍及新兴经济体 为商家带来新商机</title>
+    <updated>2026-12-28T17:15:55+08:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4bd5cc8691d2dae6e67cec3dcc8e30b2343ba1a09c287efcc1e071237345840?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/620626ee89ebcd94eadfbfc7a2d51c3a46ddbe44f1041c8da71cc2e55c839f55?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>中国国务院总理李强星期一（12月28日）在广西桂林出席澜沧江－湄公河合作第五次领导人会议，并与泰国首相阿努廷共同主持会议。 （中新社）</em>
+<p align="center"><em>二维码收款无需安装昂贵的刷卡设备，让街边摊等小商户也能以较低成本接受数码付款。 （档案照片）</em>
 </p>
-<p>中国总理李强在主持澜沧江－湄公河合作领导人会议时说，中国愿与各方建立澜湄数字经济合作对话机制，推动人工智能等技术创新和产业应用，深化新能源汽车、航空航天、海洋科技等领域合作，维护产供链稳定安全。
+<p>（纽约美联电）从亚洲街头的小餐馆到拉丁美洲的酒吧，越来越多小商户正通过二维码和电子钱包收款。随着冠病疫情后旅游复苏与智能手机普及，无现金支付正协助新兴经济体的商家争取更多本地顾客和游客。
 </p>
-<p>据新华社报道，李强星期一（12月28日）在广西桂林出席澜沧江－湄公河合作第五次领导人会议。李强和泰国首相阿努廷共同主持会议，柬埔寨首相洪马内、老挝总理沙伦赛、缅甸总统敏昂莱、越南总理黎明兴出席。
+<p>法国咨询公司凯捷（Capgemini）的数据显示，过去10年，全球无现金交易笔数增至近五倍，达到约2万亿笔，预计到2030年将再翻一番，其中以亚洲和拉丁美洲的增幅最快。
 </p>
-<p>李强说，今年是澜湄合作启动10周年，中方愿同各方一道，启动制定澜湄合作第三个五年行动计划，加快打造“澜湄合作2.0”，共同推动建设更加开放的区域大市场，打造稳定包容、高效便捷的营商环境，推动澜湄水陆空互联互通，助力地区国家发展。
+<p>欧美的无现金支付体系较为成熟，以信用卡为主；不少发展中经济体则更常通过扫码付款。在中国，微信支付和支付宝已融入叫车、订餐及缴付水电费等日常生活。世界银行数据显示，截至2024年，约八成中国成年人曾使用数码支付。
 </p>
-<p>他也提到，中方愿与各方推进“绿色澜湄计划”，打造知识共享平台，实施更多清洁能源项目，提升区域防灾减灾救灾能力和流域水资源综合治理水平；用好澜湄旅游城市合作联盟，加强文化、体育、旅游、教育、执法安全等领域合作，加大打击网赌电诈，推动司法合作机制化，共同营造良好安全环境。
+<p>低成本是二维码支付普及的关键原因，信用卡收款涉及终端设备与手续费，令不少泰国零售商却步；相比之下，二维码收款通常只需一部智能手机和一张印有二维码的纸，接入成本几乎为零。
 </p>
-<p>与会领导人赞同中方提出的合作倡议，愿更好挖掘机制潜力，深化互联互通、新兴技术、水资源、气候变化、执法安全等领域合作，携手构建澜湄合作新的“金色十年”，更好造福地区人民。
+<p>此外，政府也推动全国二维码支付系统，并通过电子钱包发放补贴，也加快了无现金支付的普及。印尼虽仍有大批人口没有银行户头，但已有约5000万商户使用全国二维码支付系统，连农村小摊贩也接受扫码付款。
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8fa143f598f18566362da346ae08e158c784663a8b0772ee94eda1d9cea7b7e5?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3224f14e94d00dbe2308331907bca8f318f22f759a28f9eb1d69d9843db8a9c2?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>缅甸领导人敏昂莱明起访华 到桂林参加区域峰会</em>
+<p align="center"><em>张锦强：网络攻击已堪比天灾</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F516a31ae59679f6bde5a5cbb0eda2961e118a3810ab26937311829a90a4ebf37&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/99e1dc51a4e2aff8b97ee22a17988f2d64e2297e79633038a9b0fd8e084a22d8?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>阿努廷：中泰柬下周商讨如何实现泰柬边境持久和平</em>
+<p align="center"><em>钞票摸不到 花钱轻飘飘 阿尔法一代财商怎样教？</em>
 </p>
-<p>会议通过《桂林宣言》、《澜湄合作2.0概念文件》以及深化水资源与水环境治理、清洁空气、打击跨境犯罪、产供链、海外公民安保、人工智能赋能数字化转型、绿色低碳转型九份成果文件。越南接任下届澜湄合作共同主席国。
+<p>跨境支付互通则进一步扩大了使用范围。随着不同国家的电子钱包、手机银行和二维码支付逐步对接，游客也能使用熟悉的支付工具消费，省去兑换和携带现金的不便。
+</p>
+<p>不过，世界银行指出，农村地区和低收入国家的成年人较难获得智能手机或网络服务，许多年长者也不习惯使用数码支付；即使身处大城市，一些人仍担心错误操作造成损失，或坠入 网络骗局 。
+</p>
+<p>凯捷全球支付服务主管赫尔舍（Jeroen Hölscher）认为，推动数码支付应在现有方式上增加选择，同时保留现金选项，以照顾尚未适应数码工具的人群。
+</p>
+<p>在尼泊尔首都加德满都经营中餐馆的比什沃卡尔马（Ramesh Bishwokarma）如今已很少收现金，也认同商家必须跟上数码化步伐。不过，他仍怀念忙碌一天后坐下来数钞票、看着当天收入一点点累积的时刻，称“那种感觉很美好”。
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261228-10213717"/>
-    <summary>中国总理李强在主持澜沧江－湄公河合作领导人会议时说，中国愿与各方建立澜湄数字经济合作对话机制，推动人工智能等技术创新和产业应用，深化新能源汽车、航空航天、海洋科技等领域合作，维护产供链稳定安全。</summary>
-    <category term="李强"/>
-    <category term="中国"/>
-    <category term="总理"/>
-    <category term="泰国"/>
-    <published>2026-12-28T14:17:08+08:00</published>
+    <link href="https://www.zaobao.com.sg/news/world/story20261228-10164013"/>
+    <summary>（纽约美联电）从亚洲街头的小餐馆到拉丁美洲的酒吧，越来越多小商户正通过二维码和电子钱包收款。随着冠病疫情后旅游复苏与智能手机普及，无现金支付正协助新兴经济体的商家争取更多本地顾客和游客。</summary>
+    <category term="经济"/>
+    <category term="消费"/>
+    <category term="消费者"/>
+    <category term="数码经济"/>
+    <category term="电子支付"/>
+    <category term="无现金交易"/>
+    <category term="无现金支付"/>
+    <category term="QR码付款"/>
+    <category term="网络诈骗"/>
+    <published>2026-12-28T17:15:55+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261228-10213610</id>
-    <title>石谋军赴大庆调研：加快资源型城市转型</title>
-    <updated>2026-12-28T05:56:21+00:00</updated>
+    <id>https://www.zaobao.com.sg/news/world/story20261228-10214869</id>
+    <title>特朗普：美国无意再次打击古巴</title>
+    <updated>2026-12-28T17:01:33+08:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p>新任中共黑龙江省委副书记、省政府党组书记石谋军赴大庆市调研时强调，要坚决扛起维护国家“五大安全”政治责任，加快资源型城市转型升级，扎实推动高质量振兴发展。
+    <content type="html"><![CDATA[<p>美国总统特朗普说，美军空袭古巴首都哈瓦那后，美方无意再发动袭击，但如果古巴采取报复行动，情况可能改变。
 </p>
-<p>据《黑龙江日报》报道，石谋军星期天（12月27日）到大庆市调研，先后走访铁人王进喜纪念馆、大庆油田勘探开发研究院、大庆石化公司，以及大庆沃尔沃汽车制造有限公司。
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bd8848c5db81d5372a8373eb297ebb939eaa1213c779457879836038c35bd894?w=1200&ssl=1&quality=75"/>
 </p>
-<p>石谋军说，要坚决扛起维护国家“五大安全”政治责任，大力弘扬大庆精神（铁人精神），当好标杆旗帜、建设百年油田，加快资源型城市转型升级，扎实推动高质量振兴发展。
+<p>这张图片的左图为美国总统特朗普，右图为古巴总统迪亚斯—卡内尔。特朗普说，美军无意再对古巴发动袭击。 （法新社）
 </p>
-<p>他在大庆油田勘探开发研究院调研时说，要坚持以科技创新为引领，加强基础研究和关键核心技术攻关，推动页岩油开发规模化、效益化。
+<p>美国总统特朗普说，后，美方无意再发动袭击，但如果古巴采取报复行动，情况可能改变。
 </p>
-<p>石谋军也称，当前大庆沃尔沃正处于生产线引进升级的关键时期，要全力帮助企业解决实际困难和问题，支持企业加快技术改造和产品创新、开拓国内外市场、扩大品牌覆盖范围，不断提升企业核心竞争力和市场占有率。
+<p>特朗普星期一（12月28日）凌晨在佛罗里达州海湖庄园接受《华尔街日报》采访，受询及美军是否即将发动新一轮袭击时说：“我们没有这个打算。”
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e1325625f0de956e1ac32106f6e232e7c11241c3894d81f3506089ae29fc46c?w=1200&ssl=1&quality=75"/>
+<p>不过，他随后补充说，这取决于古巴是否作出反击。
 </p>
-<p align="center"><em>石谋军跨省调任中共黑龙江省委副书记</em>
+<p>“如果他们反击的话——尽管他们不应该这么做。”
 </p>
-<p>石谋军还要求做好岁末年初重点工作，全力完成今年经济社会发展目标任务，为明年开好局、起好步奠定坚实基础。
+<p>“我们已做好充分的应对准备。我们拥有强大的火力。”
 </p>
-<p>据《黑龙江日报》上星期五（25日）报道，中共中央日前批准，石谋军任黑龙江省委委员、常委、副书记。黑龙江省委决定，石谋军任黑龙江省政府党组书记。
+<p>伊朗战事未了 美两党议员已警告勿对古巴开战
 </p>
-<p>公开资料显示，现年58岁的石谋军是苗族，湖南沅陵人，拥有农业推广硕士学位。他早年长期在湖南任职，曾任常德市副市长、市委常委兼组织部部长，湖南省政府研究室主任、省政府副秘书长兼办公厅主任等职。
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d2c6ea44879cacc815f7d43aa3adc3cb61b77d33a26b4ac36b550a6bdb9e05ba?w=1200&ssl=1&quality=75"/>
 </p>
-<p>石谋军2017年2月首次跨省任职，升任西藏自治区政府副主席，跻身副省部级，成为当时西藏自治区政府最年轻的副主席。
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1?w=1200&ssl=1&quality=75"/>
 </p>
-<p>2020年7月，石谋军再度跨省调任甘肃省委常委、秘书长，成为当时甘肃省委最年轻的常委。他隔年7月出任甘肃省副省长，随后任常务副省长。
+<p align="center"><em>特朗普：古巴独裁政权不应继续存在</em>
 </p>
-<p>石谋军2022年1月出任甘肃省委组织部部长，2023年12月升任甘肃省委副书记，直至此次履新黑龙江。
+<p>特朗普当天早些时候宣布，美军已摧毁哈瓦那港的军事设施和海军造船厂，并警告古巴一旦反击，将遭到更猛烈的袭击。
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261228-10213610"/>
-    <summary>新任中共黑龙江省委副书记、省政府党组书记石谋军赴大庆市调研时强调，要坚决扛起维护国家“五大安全”政治责任，加快资源型城市转型升级，扎实推动高质量振兴发展。</summary>
-    <category term="黑龙江"/>
-    <published>2026-12-28T13:56:21+08:00</published>
+    <link href="https://www.zaobao.com.sg/news/world/story20261228-10214869"/>
+    <summary>美国总统特朗普说，美军空袭古巴首都哈瓦那后，美方无意再发动袭击，但如果古巴采取报复行动，情况可能改变。</summary>
+    <category term="特朗普"/>
+    <category term="古巴"/>
+    <category term="美国"/>
+    <published>2026-12-28T17:01:33+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/world/story20261228-10214831</id>
+    <title>伊朗战事未了 美两党议员已警告勿对古巴开战</title>
+    <updated>2026-12-28T17:01:15+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7a72f70cfd75061ccb4c7d3c11b26c9353522111bcf149c0a8aeb52d834260fe?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>12月27日，墨西哥首都墨西哥城的示威者举行游行，以声援古巴并反对美国的封锁。 （路透社）</em>
+</p>
+<p>美国对伊朗发动的战争尚未结束， 总统特朗普又下令空袭古巴 。在美军动武前夕，美国民主党和部分共和党议员已纷纷发声，警告美国可能再次陷入代价高昂的战争。
+</p>
+<p>路透社报道，随着美古紧张局势升温，多名美国国会议员上周末指出，未经国会批准就对 古巴 发动袭击属于违法行为。
+</p>
+<p>美国众议院民主党领袖杰弗里斯星期六（12月26日）在社媒平台X发文强调：“美国绝不能对古巴发动军事行动。”
+</p>
+<p>他形容，任何针对古巴的军事打击都是侵略战争。民主党明年1月3日重掌国会后，杰弗里斯将出任众议院议长。
+</p>
+<p>另有十多名 民主党议员上周末公开反对动武 。许多人提及美国和以色列今年2月对伊朗发动的战争，指特朗普违背了结束“无止境战争”的承诺。
+</p>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d2c6ea44879cacc815f7d43aa3adc3cb61b77d33a26b4ac36b550a6bdb9e05ba?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>伊朗战事未了 美两党议员已警告勿对古巴开战</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>特朗普：古巴独裁政权不应继续存在</em>
+</p>
+<p>曾在伊拉克和阿富汗服役的民主党籍众议员克罗说：“美国人已经明确表态，他们受够了。”
+</p>
+<p>就连特朗普所属的共和党内部也出现反对声音。
+</p>
+<p>共和党籍参议员卡西迪圣诞节当天在X发文，强调任何军事行动都须获得国会批准。
+</p>
+<p>“至今根本没有人尝试说明，古巴究竟如何对美国国家安全构成重大威胁。”
+</p>
+<p>一向反对美国对外动武的共和党籍参议员保罗也提及 伊朗战争 ，语带讽刺地说：“拜托，能不能别再打一场新战争？我们有些人还在想办法结束上一场战争。”
+</p>
+<p>尽管部分共和党人主张推翻古巴现政权，但并未明确支持军事干预。
+</p>
+<p>美军此次空袭古巴，距离美国特种部队突袭委内瑞拉、抓捕时任总统马杜罗将近一年。
+</p>
+<p>对古巴动武除了可能引起民主党议员反弹，也可能招致部分厌倦美国海外军事行动的共和党选民不满。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/world/story20261228-10214831"/>
+    <summary>美国对伊朗发动的战争尚未结束，总统特朗普又下令空袭古巴。在美军动武前夕，美国民主党和部分共和党议员已纷纷发声，警告美国可能再次陷入代价高昂的战争。</summary>
+    <category term="古巴"/>
+    <category term="美国"/>
+    <category term="特朗普"/>
+    <category term="军事行动"/>
+    <category term="战争"/>
+    <category term="美伊冲突"/>
+    <category term="委内瑞拉"/>
+    <category term="共和党"/>
+    <published>2026-12-28T17:01:15+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/world/story20261228-10214780</id>
+    <title>特朗普：古巴独裁政权不应继续存在</title>
+    <updated>2026-12-28T16:53:02+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/85d26773afb79165bb0b1abb595695685010e2fafc1731a35460d77da3748bf8?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>美国总统特朗普说，古巴是一个不应继续存在的残暴政权。美国已做好准备，有意愿也有能力帮助古巴实现自由、幸福和繁荣。 （路透社）</em>
+</p>
+<p>美国总统 特朗普 宣布对 古巴发动军事打击后 ，直言古巴的独裁政权不应继续存在，美国已做好准备协助古巴重获自由。
+</p>
+<p>特朗普星期一（12月28日）在社媒平台Truth Social发表声明说：“我们对古巴的打击取得圆满成功，古巴为数众多的进攻性武器已悉数摧毁。”
+</p>
+<p>特朗普警告，若古巴对美国采取任何进攻性行动，美国将发动威力更大、更猛烈的袭击。
+</p>
+<p>“古巴不能以为制造和囤积强大武器，可以不受惩罚、不必承担后果。”
+</p>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/64c7f2b194e48c3ee886e394dc5a3d878bdef8b4f161a90988eadf2591f22fb4?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>特朗普称美军精准打击古巴 摧毁军事设施</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ee91cc9942af3a7862f0627457d43a2e61dcd4fe66548a700bc5d97f7837a288?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>美军出动F-35空袭古巴 暂无进一步打击计划</em>
+</p>
+<p>特朗普也抨击古巴政府，与其花钱购置武器，不如专注于帮助古巴人民。
+</p>
+<p>“这个政权过去是、现在依然是一个残暴的独裁政权，不应允许它继续存在。美国已做好准备，有意愿也有能力帮助古巴实现自由、幸福和繁荣。”
+</p>
+<p>在特朗普宣布空袭的几个小时前，古巴外长罗德里格斯在社媒平台X上发文，强调古巴拥有自卫的正当权利。
+</p>
+<p>他说：“古巴是一个爱好和平的国家，是美国人民的朋友。古巴永远不会攻击或威胁其他国家，但绝对有正当权利捍卫自己的人民、主权和独立。”
+</p>
+<p>“美国无疑是全球头号军事、经济和核大国，却把我们描绘成对他们构成军事威胁的国家，这种做法既虚伪又危险。”
+</p>
+<p>“一直扬言要袭击我们、暗杀我国领导人，给古巴人民造成更大伤害的，恰恰是他们。”
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/world/story20261228-10214780"/>
+    <summary>美国总统特朗普宣布对古巴发动军事打击后，直言古巴的独裁政权不应继续存在，美国已做好准备协助古巴重获自由。</summary>
+    <category term="美国"/>
+    <category term="古巴"/>
+    <category term="特朗普"/>
+    <published>2026-12-28T16:53:02+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261228-10214729</id>
     <title>美军出动F-35空袭古巴 暂无进一步打击计划</title>
-    <updated>2026-12-28T16:49:20+08:00</updated>
+    <updated>2026-12-28T08:49:20+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -960,170 +1149,99 @@
     <published>2026-12-28T14:10:18+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20261228-10213674</id>
-    <title>哈西娜现身印孟边境 吁国际组织助她回国</title>
-    <updated>2026-12-28T06:10:03+00:00</updated>
+    <id>https://www.zaobao.com.sg/finance/world/story20261228-10214227</id>
+    <title>AI时代网安风暴席卷全球金融与关键基建</title>
+    <updated>2026-12-28T17:11:03+08:00</updated>
     <author>
-      <name>联合早报</name>
+      <name>黄丽芳</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c6c45b369b015aab5e44333d4fefb323d59f94728a4d9b780dd024ca4d688e65?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b79a42435e9f54c9ac310b967bab46720fba8c5542bac5704d8fc069274a1df0?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>12月28日，孟加拉前总理哈西娜在印度西孟加拉邦戒备森严的佩特拉波尔陆路口岸向媒体发表谈话。 （路透社）</em>
+<p align="center"><em>今年最后一季全球接连爆发科技中断与网安警报，凸显人工智能也带来前所未有的危机。 （路透社）</em>
 </p>
-<p>孟加拉前总理哈西娜已抵达印度与孟加拉边境，并呼吁国际组织协助她回国。这是她近两年半来首次公开露面。与此同时，孟加拉国内爆发暴力冲突，造成至少一人死亡、逾20人受伤。
+<p>今年最后一季全球接连爆发科技中断与 网络安全 警报，凸显人工智能正带来前所未有的危机。
 </p>
-<p>路透社报道，79岁的哈西娜星期一（12月28日）抵达印孟边境的印度一侧。她身穿标志性的绿色手织纱丽，外搭白色针织开衫，将纱丽的一端披在头上，下车时面带微笑，向记者挥手致意。
+<p>在新加坡的最新事件是， 马来亚银行 （新加坡）星期天（12月27日） 发布文告证实 ，网银平台Maybank2u SG遭遇网安事件，受影响客户约1160人，其中138名客户出现未经授权的转账，损失总额达22万7000元。
 </p>
-<p>哈西娜在印度安全官员和党内领袖的陪同下，用孟加拉语告诉记者：“我会尽最大努力回国，我想回家。我希望所有国际组织都能帮助我回到自己的国家。”
+<p>早前， 国立健保集团 （NHG Health）的客户关系管理系统遭三度入侵，约110万人的个人资料受影响，但医疗记录、信用卡与银行资料存放在独立系统，未受波及。
 </p>
-<p>数百名人民联盟支持者在佩特拉波尔－贝纳波尔口岸与哈西娜会合，高呼她的名字。他们当中许多人自2024年以来一直流亡海外。
+<p>樟宜机场集团则 通报网安事件调查 ，约170万名乘客的个人资料遭窃，当局正厘清影响范围。
 </p>
-<p>路透社记者目击，反对哈西娜回国的孟加拉政府支持者当天凌晨在边境孟加拉一侧引爆三枚土制炸弹。
+<p>全球各地多个领域也正接连遭到网安袭击。《联合早报》带你一文看看近三个月主要的全球网安事件。
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d88347a822dde54faf5ea713d2b649bddf9b51905f2b7d11bfd13d8ec583ec4?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5a29469dc842dd72c1ceaeda24319c30c84f65006f43fbc0f12973aa383b9ad?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>孟加拉流亡前总理动身前往印孟边境 数百支持者集结</em>
+<p align="center"><em>本地机构接连遭AI工具攻击 警方已掌握海外涉案者身份</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aeda312ae655b9f6995de6b0019678a5146daf0deeb5a3b6901aff35f9d51356?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c46b2131d04f85262fd49978f23858f9591f5abce026bc4d3ecbf394af89d6ef?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>孟加拉流亡前总理哈西娜重申将回国 政府斥政治作秀</em>
+<p align="center"><em>渣打银行因“异常活动”中断数码银行服务 分析：中断持续情况极不寻常</em>
 </p>
-<p>孟加拉边防卫队官员说，当局已在贝纳波尔部署包括女警在内的逾1500名安保人员，以及一辆囚车。军方也在边境部署部队，现场可见坦克。
+<p>印度银行12月24日向交易所报备侦测到数据外泄企图，怀疑少数客户凭证受损，随即暂停转账与新增收款人。此前印度国家银行疑遭网攻，导致数千名客户资料外泄。
 </p>
-<p>哈西娜的政治大本营戈帕尔甘杰（Gopalganj）附近另有冲突，造成至少一人死亡、逾20人受伤。
+<p>中国结算账户方面，财新上星期六（26日）报道称， 逾50家第三方支付机构关联账户受创 ，其中一家机构损失数百万元人民币。
 </p>
-<p>戈帕尔甘杰医学院医院院长拉赫曼说：“约20至25名枪伤患者已入院，其中几人在手术室内情况危急，一人送抵医院时已死亡。”
+<p>美国信安金融集团（Principal Financial Group）上周关闭部分系统，导致美国运通与麦考密克等企业员工无法登入退休计划。
 </p>
-<p>孟加拉总理拉赫曼办公室说，总理已召集其他政党在首都达卡举行紧急会议。
+<p>渣打银行 在多起网攻企图后， 本月初一度暂停亚洲与非洲零售客户线上银行服务 ，包括新加坡。
 </p>
-<p>孟加拉政府要求印度正式引渡哈西娜。一名孟加拉官员星期天（27日）说，哈西娜一旦入境将立即被捕，当局也将采取措施执行对她的死刑判决。
+<p>摩根大通、威士（Visa）与万事达卡的第三方供应商 遭网攻导致部分营销数据外泄 ，发卡机构称客户资料暴露有限。
 </p>
-<p>哈西娜曾担任孟加拉总理约20年。她于2024年8月在学生主导的大规模示威中被推翻，随后逃往印度。联合国人权事务高级专员办事处估计，示威期间及随后一段时间有多达1400人死亡。
+<p>台湾金融业监管机构指出，自10月以来发生61起事件，波及至少4440万新台币（175万新元）资金，其中台湾人寿保险公司遭植入后门，至少54万5329笔个资受影响，金管会表明2027年将把网安列为实地审查重点。
 </p>
-<p>孟加拉国际罪行法庭去年11月裁定哈西娜下令以致命武力镇压示威者，犯下危害人类罪，在她缺席的情况下判处死刑。哈西娜否认下令镇压，并指判决出于政治动机。
+<p>慕尼黑再保险（Munich Re）在侦测到多家业务实体遭网攻后，预防性关闭全球面向互联网的系统。
+</p>
+<p>法国互助信贷银行（Crédit Mutuel）阿尔凯亚电脑系统遭入侵并被盗走资金，金额未对外披露。
+</p>
+<p>日本与韩国金融业10月接连传出利用AI工具渗透的网攻，日本大和证券集团、东日本旅客铁道与软银等受波及；韩国新韩银行、KB国民银行、BNK釜山银行及现代资本等机构亦传出个资外泄。
+</p>
+<p>11月币安工程师手提电脑疑遭入侵 ，酿成63亿美元（约82亿新元）加密资产被盗，业者称其为“复杂攻击”。
+</p>
+<p>预测市场Polymarket因第三方软件供应商遭入侵而暂停国际交易所交易，并承诺赔偿受影响用户。
+</p>
+<p>美国联邦调查局人力资源系统9月遭入侵， 逾10万人资料外泄 ，涵盖执法人员、法官、国会幕僚与白宫人员。
+</p>
+<p>美国各州失业救济系统方面，至少17个州的系统遭网攻波及。
+</p>
+<p>美国联邦调查局与海岸警卫队在得州外海油轮逼近时， 发现推进系统遭存取迹象 。
+</p>
+<p>日本数码厅政府入口网站遭入侵 ，约30万人身份证号码、银行账户等资料恐外泄。
+</p>
+<p>法国内政部手机管理系统遭网攻导致电邮被存取 ，警方运作未受影响。
+</p>
+<p>法国公共血库制冷供应商遭网攻一度推高冷库温度 ，院方及时转移样本控制损失。
+</p>
+<p>英国原子能管理局遭遇网安事件 ，外界预计中断将延续至下周。
+</p>
+<p>波兰能源巨头Orlen于12月17日服务器遭重大网攻，炼油厂与发电组获保护，电网营运商PSE网站亦遭网攻。
+</p>
+<p>澳大利亚能源公司Origin旗下家庭账单管理与比价业务1Bill遭网攻并下线调查。
+</p>
+<p>澳洲邮政通知 约500万名客户及33万5000名现任与前任员工资料遭未授权存取 ，运作未受影响。
+</p>
+<p>俄乌防空警报应用双双通报遭网攻，基辅居民曾接获虚假核化与街头交火警报。
+</p>
+<p>国泰航空与多家航司因Amadeus订票资料遭未授权存取受影响，国泰约5万3000笔预订受波及，日本航空约9万2000笔记录外泄，全日空、大韩航空与神鹰航空亦受影响。
+</p>
+<p>欧洲多国超市冷柜于10月与11月遭网攻 ，先后波及比利时、爱尔兰、 瑞典 、芬兰及爱沙尼亚等地冷藏设备，美军设施亦曾通报冷柜同步故障。
+</p>
+<p>意大利时装品牌Brunello Cucinelli投资者网站服务器12月15日遭网攻，营运未受影响，遭勒索组织索款。
+</p>
+<p>英国超市森宝利（Sainsbury’s）预订网站传出个资疑遭存取，密码与付款卡资料未受影响。
+</p>
+<p>澳洲零售巨擘伍尔沃斯接连遭网攻与暂停网购 ，市值一度蒸发约36亿澳元（30亿新元）。
+</p>
+<p>韩国LG新能源侦测到网攻 后暂停部分营运以防损害扩大。
+</p>
+<p>日本WHI控股子公司数据外泄，拖累原定1050亿日元（8.4亿新元）的年度最大首次公开募股延期。
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20261228-10213674"/>
-    <summary>孟加拉前总理哈西娜已抵达印度与孟加拉边境，并呼吁国际组织协助她回国。这是她近两年半来首次公开露面。与此同时，孟加拉国内爆发暴力冲突，造成至少一人死亡、逾20人受伤。</summary>
-    <category term="印度"/>
-    <category term="政治"/>
-    <category term="暴力"/>
-    <category term="冲突"/>
-    <category term="孟加拉"/>
-    <published>2026-12-28T14:10:03+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20261228-10213426</id>
-    <title>特拉维夫骚乱百人被捕 艾森科特设专案组治暴</title>
-    <updated>2026-12-28T05:16:50+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/80c860fcd557a998e21e2046818717ea8ff90aa71f8d54762b03f6e2a25a7241?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>12月26日，特拉维夫反政府示威演变为警民冲突，极右翼分子与警方交锋，部分示威者还对警方及阿拉伯人施暴。 （彭博社）</em>
-</p>
-<p>特拉维夫一场反政府示威演变为骚乱并导致百人被捕后，以色列总理艾森科特下令成立跨部门专案组，打击暴力与煽动行为，由副总理科恩牵头。
-</p>
-<p>星期六（12月26日）晚，数千名示威者响应前总理内坦亚胡号召在特拉维夫集会反对新政府，随后酿成警民冲突。这是艾森科特内阁12月10日宣誓就职以来，内坦亚胡发起的连续第三个周末抗议。
-</p>
-<p>警方说，抗议中有31名警员受伤，100人被捕，另有一辆警车遭纵火。这是特拉维夫一周内第二起同类事件。当局出动近2000名警力，动用水炮和震爆弹驱散人群。
-</p>
-<p>据法新社报道，贯穿特拉维夫市中心的阿亚隆高速公路受阻七小时，动荡也蔓延至邻近住宅区，公寓楼附近出现火情及燃放烟花的情况。
-</p>
-<p>艾森科特星期天（27日）在内阁会议上说，示威一面展现民主精神，另一面却伴随骚乱、针对阿拉伯民众的袭击、警民对抗及多人受伤。他强调须对诉诸暴力、伤人与危险煽动者采取坚决行动，并呼吁各派政治领袖负责任行事。
-</p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/068ea5528289d92081d05bf78a1afdb48175f3e898feae3735e3b15c750f0a8d?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>以色列反政府示威演变成骚乱 100人被捕31警受伤</em>
-</p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0df0aae4dd2b5fa9b81cc253b3e07e680c51047b0857e2a3d6b25857b59c6baf?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>分析：军事优势难化为政治成果 2027或成“未竟战争之年”</em>
-</p>
-<p>这番表态似乎意在指向前总理内坦亚胡。这名前总理号召了此次抗议，近几周也一直以新政府依赖阿拉伯裔政党为由，抨击其不合法。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20261228-10213426"/>
-    <summary>特拉维夫一场反政府示威演变为骚乱并导致百人被捕后，以色列总理艾森科特下令成立跨部门专案组，打击暴力与煽动行为，由副总理科恩牵头。</summary>
-    <category term="以色列"/>
-    <category term="骚乱"/>
-    <published>2026-12-28T13:16:50+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20261228-10213331</id>
-    <title>古巴将在关塔那摩美军基地附近限飞</title>
-    <updated>2026-12-28T05:01:16+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2d9082fb3b6a96fd7837957a981849468d2be5b41ea06985b23b1f7f95698d6f?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>12月24日，一艘美国军舰在古巴北部近海航行。船舶追踪数据显示，当天有两艘美国军舰在这一海域活动，其中一艘是远征移动基地舰赫舍尔·伍迪·威廉姆斯号。 （法新社）</em>
-</p>
-<p>美古紧张局势持续升级之际，古巴宣布将对东部关塔那摩湾美国海军基地附近的部分空域实施临时飞行限制。
-</p>
-<p>西班牙语新闻网站CiberCuba报道，古巴航空部门星期天（12月27日）发布航行通告，宣布星期一（28日）分两个时段实施飞行限制，分别为当地时间上午7时至11时（新加坡时间晚上7时至11时），以及下午1时至5时（新加坡时间29日凌晨1时至5时）。
-</p>
-<p>通告显示，受限制空域距离关塔那摩湾美军基地机场跑道约22公里，垂直范围从地面至1万英尺（约3048米）。通告没有说明实施限制的具体原因。
-</p>
-<p>美国广播公司新闻（ABC News）报道，古巴国家主席迪亚斯-卡内尔星期天在社交媒体X平台发文说：“我们不想打仗，但也不惧怕战争。我们将捍卫国家主权到底。”
-</p>
-<p>他说，美国对古巴发动军事袭击将毫无正当理由，也不具正当性和合法性。
-</p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4c467451d35674e078d1ddae79605780ed99d2207e013fb0b85f4142bc8f78e?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>美国会对古巴动武吗？五点看懂美古紧张局势</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9c7c8dbb336e14fbc4da5b84b8a0dd772621bed02dbf16209626edb853200c44&q=75"/>
-</p>
-<p align="center"><em>美军集结引发动武揣测 古巴誓言绝不投降</em>
-</p>
-<p>“古巴对美国不构成威胁，也永远不会构成威胁，正如古巴从未对世界上任何其他国家构成威胁一样。”
-</p>
-<p>迪亚斯-卡内尔重申，古巴60多年来一直致力于在互利、相互尊重和互不干涉内政的基础上，与美国建立关系。
-</p>
-<p>两名美国官员向ABC News证实，五角大楼高层官员上周召开会议，审查和更新可能针对古巴展开军事行动的相关计划。
-</p>
-<p>美国南方司令部官员说，美军正在加勒比海展开一系列海上和两栖演习，地点包括关塔那摩湾美国海军基地附近。
-</p>
-<p>路透社核实的一段社交媒体视频显示，美国海军远征移动基地舰 赫舍尔·伍迪·威廉姆斯号 星期四（24日）出现在距离古巴海岸约12公里的海域。
-</p>
-<p>美国总统特朗普当天说，他将在未来几周内决定是否对古巴采取军事行动，并强调古巴不得拥有任何可能威胁美国安全的进攻性武器。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20261228-10213331"/>
-    <summary>美古紧张局势持续升级之际，古巴宣布将对东部关塔那摩湾美国海军基地附近的部分空域实施临时飞行限制。</summary>
-    <category term="古巴"/>
-    <category term="美军"/>
-    <category term="美国"/>
-    <category term="海军"/>
-    <category term="特朗普"/>
-    <published>2026-12-28T13:01:16+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20261228-10213232</id>
-    <title>俄罗斯拒永久停火 称乌克兰将借机整军</title>
-    <updated>2026-12-28T04:58:57+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc14c3d183843067469c09c4ce52b224b7c98224e02c33e7c6389300677bcb05?w=1200&ssl=1&quality=75"/>
-</p>
-<p>12月27日，乌克兰首都基辅遭俄军空袭后，消防员到场扑灭起火车辆。 （法新社）
-</p>
-<p>俄罗斯外长拉夫罗夫告诉国营通讯社塔斯社，莫斯科不会同意与乌克兰达成永久停火，指称基辅将借机重整兵力。
-</p>
-<p>拉夫罗夫在星期一（12月28日）发布的谈话中说，乌方寻求永久停火是为了“重整与恢复”军队，“我们不会同意这一点”。
-</p>
-<p>此时俄乌正准备迎接第二轮冬季假期停火。俄方已同意在西方圣诞节、东正教圣诞节及新年期间实施三轮短期停火。不过，首轮停火结束两天后的星期天（27日），俄军袭击仍造成七人死亡。
-</p>
-<p>首轮停火期间，双方通报前线交火与无人机袭扰，但未见针对纵深城市的远程打击。
-</p>
-<p>乌克兰总统泽连斯基上周建议，把首轮48小时停火延长至1月8日止的两周，并称战事不再重启“会更好”。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20261228-10213232"/>
-    <summary>俄罗斯外长拉夫罗夫告诉国营通讯社塔斯社，莫斯科不会同意与乌克兰达成永久停火，指称基辅将借机重整兵力。</summary>
-    <category term="俄乌战争"/>
-    <category term="停火"/>
-    <published>2026-12-28T12:58:57+08:00</published>
+    <link href="https://www.zaobao.com.sg/finance/world/story20261228-10214227"/>
+    <summary>今年最后一季全球接连爆发科技中断与网络安全警报，凸显人工智能正带来前所未有的危机。</summary>
+    <category term="网络安全"/>
+    <category term="人工智能"/>
+    <category term="财经补笔"/>
+    <category term="网络攻击"/>
+    <published>2026-12-28T17:11:03+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261228-10213417</id>
@@ -1273,7 +1391,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/world/story20261228-10212662</id>
     <title>欧元近10年表现最差一年 兑新元低于1.39</title>
-    <updated>2026-12-28T07:45:59.656330+00:00</updated>
+    <updated>2026-12-28T09:18:25.996753+00:00</updated>
     <author>
       <name>林娉莹</name>
     </author>
@@ -1281,15 +1399,15 @@
 </p>
 <p align="center"><em>欧元兑美元今年以来已累计下跌8.9%，主要因为市场预期美联储将继续加息，但欧洲央行的紧缩周期仍处于暂停状态。 （王彦燕摄）</em>
 </p>
-<p>在法国财政前景的不确定压力下，加之欧洲央行与美国联邦储备局货币政策前景存在落差， 欧元 兑 美元 汇率不断走低，虽然星期一（12月28日）有小幅上涨，2026年仍有可能成为2015年以来表现最糟糕的一年。
+<p>在法国财政前景的不确定压力下，加之欧洲央行与美国联邦储备局货币政策前景存在落差， 欧元 兑 美元 汇率不断走低，2026年可能成为2015年以来表现最糟糕的一年。
 </p>
-<p>数据显示，截至星期一上午11时12分左右，欧元兑 新元 报1.38935元，涨0.02%；但2026年迄今，欧元兑新元汇率已下跌7.95%，处于近四年来的低点。
+<p>数据显示，截至星期一下午5时左右，欧元兑 新元 报1.3896；2026年迄今，欧元兑新元汇率已下跌7.9%，处于近四年来的低点。
 </p>
-<p>路透社报道，欧元兑美元今年以来已累计下跌8.9%，主要因为市场预期美联储将继续加息，但欧洲央行的紧缩周期仍处于暂停状态。
+<p>欧元兑美元今年以来已累计下跌8.9%，主要因为市场预期美联储将继续加息，但欧洲央行的紧缩周期仍处于暂停状态。
 </p>
 <p>欧洲央行管委、希腊央行行长斯图纳拉斯（Yannis Stournaras）称，欧洲央行可能会在2027年2月份的会议中维持利率不变。对于通胀压力，他说：“我们已排除采取强力措施的可能性，除非情况发生重大变化。”
 </p>
-<p>另一方面，美元指数不断走强，也给欧元带来更多压力。衡量美元兑一篮子货币的美元指数，2026年已涨近8%，有望创下2022年以来的最佳表现。
+<p>瑞士宝盛（Julius Baer）的经济师阿尔特马特指出，从12月份采购经理指数（PMI）初值来看，随着经济增长放缓，欧元区价格压力已有所缓解。加上11月通胀数据低于预期，预计欧洲央行的紧缩周期将很快结束。
 </p>
 <p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/20c81e5acfc395a0d79f29db928739649216a94932d0221ab990c1477369abb6?w=1200&ssl=1&quality=75"/>
 </p>
@@ -1298,9 +1416,19 @@
 <p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d9971d711c1688a5546e0501b00105c5b8319250ae469ad032062d2a2c79e8f7?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>执政联盟分裂令吉下跌 1新元兑3.2197令吉</em>
+</p>
+<p>阿尔特马特进一步说，除了通胀降温，德国经济已出现疲软迹象，制造业订单七个月来首度萎缩，法国政治不确定性也在持续，经济加速滑落：“潜在价格压力依然可控，无须进一步收紧货币政策。”
+</p>
+<p>另一方面，美元指数不断走强，也给欧元带来更多压力。衡量美元兑一篮子货币的美元指数，2026年已涨近8%，有望创下2022年以来的最佳表现。
+</p>
+<p>德意志资产管理公司（Deutsche Asset Management，前称DWS）首席投资官维达（Vincenzo Vedda）和全球股票主管加特纳（Benjardin Gärtner）认为，美元正受益于美国的高实际收益率、央行紧缩政策以及资本持续流入美元资产，不断走高。
+</p>
+<p>相比之下，欧元可能还会因法国政治的不确定性而进一步承压，预计未来几个月内持续疲软。
+</p>
+<p>星展银行高级货币策略师黄鲳诚还指出，欧元区政治格局的走向，还须关注当地民族主义和右翼势力的日益壮大，以及这对法国明年总统选举的影响。
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/finance/world/story20261228-10212662"/>
-    <summary>在法国财政前景的不确定压力下，加之欧洲央行与美国联邦储备局货币政策前景存在落差，欧元兑美元汇率不断走低，虽然星期一（12月28日）有小幅上涨，2026年仍有可能成为2015年以来表现最糟糕的一年。</summary>
+    <summary>在法国财政前景的不确定压力下，加之欧洲央行与美国联邦储备局货币政策前景存在落差，欧元兑美元汇率不断走低，2026年可能成为2015年以来表现最糟糕的一年。</summary>
     <category term="汇率"/>
     <category term="欧元"/>
     <category term="新元"/>
@@ -1332,7 +1460,7 @@
 </p>
 <p align="center"><em>日元疲弱加剧通胀压力 日本央行料进一步加息</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb929a78bf19658b0f434701bff57029048b9335258d1f1a30c889030136c5e15&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b929a78bf19658b0f434701bff57029048b9335258d1f1a30c889030136c5e15?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>日央行加息后日元维持涨势 年内加息次数创1989年来新高</em>
 </p>
@@ -1379,7 +1507,7 @@
 </p>
 <p align="center"><em>受加息影响 东京公寓价格跌幅创近20多年新高</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb929a78bf19658b0f434701bff57029048b9335258d1f1a30c889030136c5e15&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b929a78bf19658b0f434701bff57029048b9335258d1f1a30c889030136c5e15?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>日央行加息后日元维持涨势 年内加息次数创1989年来新高</em>
 </p>
@@ -1442,11 +1570,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/world/story20261228-10212239</id>
     <title>晶片出口限制引发担忧 亚洲股市与纳指期货下跌</title>
-    <updated>2026-12-28T08:52:42.697675+00:00</updated>
+    <updated>2026-12-28T09:18:25.996753+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb5b3cd260b98dc504f9c44314ec45e95143ca3c1653fd5b869fc273daa05e513%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b5b3cd260b98dc504f9c44314ec45e95143ca3c1653fd5b869fc273daa05e513?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>美国总统朗普星期天（12月27日）说，将允许这项限制中国获取人工智能晶片的法案继续推进，但形容法案对中国带有敌意和侮辱意味。 （路透社）</em>
 </p>
@@ -1464,7 +1592,7 @@
 </p>
 <p align="center"><em>美股2026年震荡收官 2027年AI盈利能否接棒？</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4f42f304603e8fe0c28e7b4eb3514272a9ec78d51c4f6b1852a27a3741ee7ef3?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f42f304603e8fe0c28e7b4eb3514272a9ec78d51c4f6b1852a27a3741ee7ef3&q=75"/>
 </p>
 <p align="center"><em>特朗普改口称不签署晶片出口管制法案 警告或引爆第三次世界大战</em>
 </p>
@@ -1530,47 +1658,9 @@
     <published>2026-12-28T10:16:55+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/finance/singapore/story20261228-10208249</id>
-    <title>圣诞节后首个交易日 新加坡股市开盘下跌 三大银行股齐跌</title>
-    <updated>2026-12-28T07:45:59.656330+00:00</updated>
-    <author>
-      <name>甘田</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/93822819ee6116ff75004832fd72bb4a091708bbd5a5f63116df474900a1c6b8?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>截至写稿时，星展集团跌0.10%至61.07元，大华银行跌0.26%至34.05元，华侨银行跌0.20%至24.81元。 （档案照片）</em>
-</p>
-<p>新加坡股市在圣诞节假期后的首个交易日低开。截至星期一（12月28日）早上9时零5分，海峡时报指数跌9.62点或0.20%，报4816.08点。东京和首尔股市开盘也下跌。
-</p>
-<p>马来亚银行新加坡分行（Maybank Singapore） 网络安全事件 披露后，本地三大银行股的表现受到关注。星展集团（DBS）和华侨银行（OCBC）平开后曾短暂上扬，随后转跌；大华银行（UOB）则低开。
-</p>
-<p>截至写稿时，星展集团跌0.10%至61.07元，大华银行跌0.26%至34.05元，华侨银行跌0.20%至24.81元。
-</p>
-<p>马来亚银行新加坡分行星期天（27日）披露，网安事件影响约1160名客户，其中138名客户的账户被未经授权转走共22万7000元。
-</p>
-<p>全场交易量约3051万股，交易额约3816万元；上升股65只，下跌股94只。
-</p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/74490f9bd2cb1610878d2d4b9835dcc4ed7053228200f5ba12dc37d632b1c96a?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>星期一可关注股票</em>
-</p>
-<p>海指30只成份股中，四只上涨，九只持平，17只下跌。涨幅最大的是云顶新加坡（Genting Singapore），涨0.93%至0.545元；跌幅最大的是海庭（Seatrium），跌2.10%至1.40元。
-</p>
-<p>更多新加坡股市信息，请 点击这里 前往。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/finance/singapore/story20261228-10208249"/>
-    <summary>新加坡股市在圣诞节假期后的首个交易日低开。截至星期一（12月28日）早上9时零5分，海峡时报指数跌9.62点或0.20%，报4816.08点。东京和首尔股市开盘也下跌。</summary>
-    <category term="开盘"/>
-    <category term="海峡时报指数"/>
-    <category term="网络安全"/>
-    <category term="银行股"/>
-    <category term="马来亚银行"/>
-    <published>2026-12-28T09:17:18+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.zaobao.com.sg/news/sea/story20261228-10214746</id>
     <title>安华周二公布内阁改组名单 暗指阿末扎希自行诠释谕令</title>
-    <updated>2026-12-28T16:49:08+08:00</updated>
+    <updated>2026-12-28T08:49:08+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1974,7 +2064,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/sports/story20261228-10214300</id>
     <title>不受文班亚马缺阵影响 马刺NBA36分大胜鹰队</title>
-    <updated>2026-12-28T16:47:36+08:00</updated>
+    <updated>2026-12-28T08:47:36+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>

@@ -4,8 +4,6 @@
 
 据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/eveniment-promovare-ciie-iuliu-stocklosa.jpg"></div><p align="center"><em>罗首都工商会推介中国提供的商机</em></p>
-
 Serban Toader (谢芦宾) , 30.05.2023, 17:29
 
 布加勒斯特的活动是由中国国际进口博览局、中国驻罗马尼亚大使馆、上海的国家会展中心、罗马尼亚出口理事会、中国-罗马尼亚国际贸易经济促进会（AFPICE）以及布加勒斯特工商会联合举办的，并且获得了中国银行（布加勒斯特 – 中东欧分行）的支持。
@@ -37,8 +35,6 @@ Serban Toader (谢芦宾) , 30.05.2023, 17:29
 *2020-01-23 10:33｜România Internațional*
 
 罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
-
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/img-6529.jpg"></div><p align="center"><em>春节快乐！</em></p>
 
 
 ---
@@ -96,11 +92,7 @@ Su Yan (苏燕) , 20.12.2019, 13:44
 
 中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展 为庆祝新中国成立七十周年罗 […]
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div>
-
 Su Yan (苏燕) , 28.11.2019, 10:59
-
-中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展
 
 为庆祝新中国成立七十周年罗中建交七十周年，中国人民大学出版社11月20-25日在罗马尼亚布加勒斯特参加第26届高迪亚姆斯国际书展。
 

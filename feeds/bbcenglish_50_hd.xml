@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-28T08:29:23+00:00</updated>
+  <updated>2026-12-28T09:09:15+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,14 +11,24 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo</id>
+    <title>Why has the US struck Cuba and what do we know so far?</title>
+    <updated>2026-12-28T08:56:46+00:00</updated>
+    <content type="html"><![CDATA[<p>Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"/>
+    <summary>Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.</summary>
+    <published>2026-12-28T08:56:46+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o</id>
     <title>Alcohol-related liver disease surges in over-60s in England, requiring more hospital care</title>
-    <updated>2026-12-28T05:25:21+00:00</updated>
+    <updated>2026-12-28T09:09:15+00:00</updated>
     <content type="html"><![CDATA[<p>Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o"/>
     <summary>Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.</summary>
-    <published>2026-12-28T05:25:21+00:00</published>
+    <published>2026-12-28T09:09:15+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo</id>
@@ -101,16 +111,6 @@
     <published>2026-12-28T03:10:33+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro</id>
-    <title>Surprise sisters and epic adventures - five remarkable stories we heard this year</title>
-    <updated>2026-12-28T02:36:18+00:00</updated>
-    <content type="html"><![CDATA[<p>We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro"/>
-    <summary>We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.</summary>
-    <published>2026-12-28T02:36:18+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/weather/articles/cm788w68y0vdo</id>
     <title>Colder air to return to UK this week with chances for snow</title>
     <updated>2026-12-28T03:12:53+00:00</updated>
@@ -119,6 +119,16 @@
     <link href="https://www.bbc.co.uk/weather/articles/cm788w68y0vdo"/>
     <summary>After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.</summary>
     <published>2026-12-28T03:12:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro</id>
+    <title>Surprise sisters and epic adventures - five remarkable stories we heard this year</title>
+    <updated>2026-12-28T02:36:18+00:00</updated>
+    <content type="html"><![CDATA[<p>We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro"/>
+    <summary>We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.</summary>
+    <published>2026-12-28T02:36:18+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo</id>
@@ -159,6 +169,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro"/>
     <summary>Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.</summary>
     <published>2026-12-28T00:45:30+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqd01k5xle15o</id>
+    <title>I was love-bombed and stalked on Snapchat</title>
+    <updated>2026-12-28T06:18:58+00:00</updated>
+    <content type="html"><![CDATA[<p>Gaia Rose Cawley says it took a conversation with university staff to realise she was experiencing abuse.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqd01k5xle15o"/>
+    <summary>Gaia Rose Cawley says it took a conversation with university staff to realise she was experiencing abuse.</summary>
+    <published>2026-12-28T06:18:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw5yy4l24873o</id>
@@ -291,13 +311,23 @@
     <published>2026-12-27T23:56:04+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/ck86634eg437o</id>
-    <title>Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope</title>
-    <updated>2026-12-27T23:21:56+00:00</updated>
-    <content type="html"><![CDATA[<p>Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.
+    <id>https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o</id>
+    <title>England call up spinner Leach for third Test</title>
+    <updated>2026-12-28T09:00:58+00:00</updated>
+    <content type="html"><![CDATA[<p>England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/ck86634eg437o"/>
-    <summary>Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.</summary>
-    <published>2026-12-27T23:21:56+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o"/>
+    <summary>England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.</summary>
+    <published>2026-12-28T09:00:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo</id>
+    <title>'Player farming' and loyalty bonuses - inside football's loan market</title>
+    <updated>2026-12-28T08:46:22+00:00</updated>
+    <content type="html"><![CDATA[<p>Loans have become big business for clubs in the Premier League.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo"/>
+    <summary>Loans have become big business for clubs in the Premier League.</summary>
+    <published>2026-12-28T08:46:22+00:00</published>
   </entry>
 </feed>

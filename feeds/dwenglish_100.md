@@ -1,3 +1,13 @@
+### Germany: One dead, 11 missing after apartment building collapses
+
+*2026-12-28 08:53*
+
+Neighbors reported being woken by a loud bang before dawn in the western German city of Leverkusen. Emergency crews pulled one person alive from the rubble and evacuated two neighboring buildings.
+
+標籤：News
+
+
+---
 ### US strikes Cuba drone facility, Trump says
 
 *2026-12-28 08:42*
@@ -183,16 +193,6 @@ Tensions between Cuba and the United States have been building up for months as 
 *2026-12-26 23:28*
 
 The Iran-backed Shiite militant group has been holding demonstrations for weeks to reverse Lebanese government decisions banning its ​military activities.
-
-標籤：News
-
-
----
-### Germany deports Syrian mother, child stuck at Munich Airport for weeks
-
-*2026-12-26 20:30*
-
-A woman and her four-year-old daughter had been detained at Munich Airport since November. The case has attracted national attention and even an intervention from a UN committee.
 
 標籤：News
 

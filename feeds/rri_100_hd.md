@@ -36,8 +36,6 @@ Serban Toader (谢芦宾) , 30.05.2023, 17:29
 
 罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/img-6529.jpg"></div><p align="center"><em>春节快乐！</em></p>
-
 
 ---
 ### 罗马尼亚国际广播电台中文部采访王冏女士
@@ -307,8 +305,6 @@ Serban Toader (谢芦宾) , 16.09.2019, 11:40
 *2019-09-07 14:00｜Serban Toader (谢芦宾)*
 
 《欧洲时报》驻罗马尼亚办事处9月7日（周六）于罗首都布加勒斯特成立。中华人民共和国驻我国大使姜瑜女士出席了揭牌仪式活动及座谈会。
-
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div><p align="center"><em>最新新闻：</em></p>
 
 参加揭牌仪式人士还包括《欧洲时报》文化媒体集团张晓贝总裁、《欧洲时报》中东欧分社王敢总经理、《欧洲时报》驻罗马尼亚办事处代表曾旭东先生以及旅罗华侨华人社团负责人、中资华企、布大孔院中方院长李立教授、罗马尼亚华文媒体等。（谢芦宾报道）
 
@@ -1218,7 +1214,7 @@ Nora Zainea（小玉） , 25.12.2026, 10:23
 
 罗马尼亚国家统计局公布的数据显示，我国上个月年通货膨胀率降至6.7%，低于10月份的6.9%。然而，过去一年租金上涨了近38%，柴油价格上涨超过35%，汽油价格上涨22%，机票价格上涨近19%，电力价格上涨超过7%。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Bogdan Matei 和 Roxana Ribu (洛河) , 19.12.2026, 23:01
 
@@ -1432,7 +1428,7 @@ Roxana Ribu (洛河) , 19.09.2026, 12:44
 
 本周，罗马尼亚年度外交会议在布加勒斯特举行，与会者包括驻外使团和领事机构负责人、外国驻罗大使及国家高级官员。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Sorin Iordan 和 Irina Ivașcu （逸雪） , 05.09.2026, 12:00
 

@@ -1,6 +1,14 @@
+### Why has the US struck Cuba and what do we know so far?
+
+*2026-12-28 08:56*
+
+Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
+
+
+---
 ### Alcohol-related liver disease surges in over-60s in England, requiring more hospital care
 
-*2026-12-28 05:25*
+*2026-12-28 09:09*
 
 Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.
 
@@ -70,19 +78,19 @@ Student List candidate Radomir Saičić secured 83.7% of the vote, according to 
 
 
 ---
-### Surprise sisters and epic adventures - five remarkable stories we heard this year
-
-*2026-12-28 02:36*
-
-We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.
-
-
----
 ### Colder air to return to UK this week with chances for snow
 
 *2026-12-28 03:12*
 
 After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.
+
+
+---
+### Surprise sisters and epic adventures - five remarkable stories we heard this year
+
+*2026-12-28 02:36*
+
+We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.
 
 
 ---
@@ -115,6 +123,14 @@ A first look at what is dominating Monday's front page headlines.
 *2026-12-28 00:45*
 
 Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.
+
+
+---
+### I was love-bombed and stalked on Snapchat
+
+*2026-12-28 06:18*
+
+Gaia Rose Cawley says it took a conversation with university staff to realise she was experiencing abuse.
 
 
 ---
@@ -222,8 +238,16 @@ After every round of Premier League matches this season, Troy Deeney gives us hi
 
 
 ---
-### Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope
+### England call up spinner Leach for third Test
 
-*2026-12-27 23:21*
+*2026-12-28 09:00*
 
-Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.
+England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.
+
+
+---
+### 'Player farming' and loyalty bonuses - inside football's loan market
+
+*2026-12-28 08:46*
+
+Loans have become big business for clubs in the Premier League.

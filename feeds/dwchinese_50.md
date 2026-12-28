@@ -156,13 +156,51 @@ Axios、《華爾街日報》等美媒27日另有報導稱，川普的助理哈�
 
 
 ---
+### 宣佈襲擊古巴 川普稱美軍隨時準備再出擊
+
+*2026-12-28 09:00｜方子齊*
+
+美國總統川普28日稱美軍發動精準打擊，摧毀哈瓦那港「直接威脅美國」的軍備。古巴總統早前表示，不會向侵略行動投降，美方則稱任何報復行動都會招致反擊。
+
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80303308_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖右為美國總統川普，圖左為古巴總統亞士-卡奈。</em></p>
+
+美國總統川普近來暗示考慮對古巴發動軍事干預，古巴總統亞士-卡奈26日回應，古巴不會向侵略行動投降。 圖片來源： Adalberto Roque, D.A. Varela/AFP
+
+（德國之聲中文網）「我們對古巴的打擊行動極為成功，」美國總統川普週一（12月28日）表示，美軍已經對 古巴 發動精準打擊，摧毀該國無人機及巨大飛彈設施。
+
+川普稱，美軍摧毀哈瓦那港的軍事設施及海軍造船廠，並稱古巴政權在該處建造、組裝並測試各類海陸兩用及空中的攻擊型無人機。川普同時發佈打擊的目標照片，聲稱這類設施「直接威脅美國」，可能被用以攻擊美方國土、船艦、航道及飛行器等。
+
+美國國防部長赫格塞斯（Pete Hegseth）稱美方得知古巴持續採購、組裝、儲存攻擊型無人機，「美國絕不容許這類武器出現在足以威脅我國海岸與本土的範圍內」。
+
+赫格塞斯表示，美軍南方司令部出動多架F-35戰機完成行動，且古巴軍方明白任何報復行動都會面臨美方優勢戰力。
+
+美方近來暗示考慮對古巴發動軍事干預，古巴總統亞士-卡奈（Miguel Diaz-Canel）26日 回應 ，古巴不會向侵略行動投降。 「我們完全瞭解所面臨的挑戰，以及國家遭受侵略的潛在危險。我們一直在為這種情況做準備，因為我們絕不會投降，也不會讓自己措手不及。」
+
+川普則在聲明中表示：「若古巴膽敢對美國採取任何攻擊行動，必將招致更猛烈、更嚴厲的反擊。我們已全副武裝、蓄勢待發！」
+
+此前在26日，法新社曾報導，美國調派了22架空中加油機，前往與古巴一海之隔的佛羅裡達州。
+
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80299391_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美軍艦艇「赫舍爾．伍迪．威廉斯號」（Hershel "Woody" Williams）24日被民眾目擊出現在古巴科瓦魯比亞斯海灘（Playa Covarrubias）約12公里處。</em></p>
+
+耶誕節期間，美國海軍「赫舍爾‧伍迪‧威廉斯」號軍艦被發現出現在古巴附近海域。 圖片來源： Scott Sanfilippo/ScottsCruises.com/AFP
+
+上週耶誕假期期間，在古巴科瓦魯比亞斯海灘（Playa Covarrubias）約12公里處，有民眾 目擊 美國軍軍艦「赫舍爾．伍迪．威廉斯號」（Hershel "Woody" Williams）。路透社證實影音為真，且畫面顯示軍艦至少載運4架直升機。
+
+畫面曝光後，美軍南方司令部並未證實或否認此事 ，但先前曾表示軍方在加勒比海演練，地點包含關達那摩灣的美軍基地附近。
+
+川普政府今年初指控古巴協助伊朗、俄羅斯等敵對政權，並與中國共享情報。12月以來，川普政府暗示正考慮軍事干預古巴政權，並於24日告訴美國NBC將在「未來幾週內」 決定 是否有必要對哈瓦那政權採取軍事行動。
+
+美國自1960年代起對古巴實施禁運長達一甲子，期間經歷古巴飛彈危機等事件，直至歐巴馬政府任內始放寬。
+
+
+---
 ### 中國工業利潤增速驟降 電子熱汽車冷
 
 *2026-12-27 10:17｜德才*
 
 中國11月工業企業利潤增速降至4.9%，遠低於10月的20.1%。人工智慧熱潮推動電子製造業利潤翻倍，汽車、家具等行業利潤卻大幅下滑，凸顯中國經濟復甦的不平衡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80196983_605.jpg&q=75"></div><p align="center"><em>中國深圳，2026年 | 一名工人在一家機器人公司檢查機器人</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80196983_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國深圳，2026年 | 一名工人在一家機器人公司檢查機器人</em></p>
 
 中國的人工智慧產業的快速發展給電子製造商帶來豐厚收益，與此同時，國內需求疲軟繼續拖累汽車、家具等行業。 圖片來源： Wang Zhao/AFP
 
@@ -200,7 +238,7 @@ AI和新能源產業的發展也帶動了銅、鋁等基礎金屬的需求。今
 
 中國財新網報導稱，駭客借助人工智慧工具入侵與50多家第三方支付機構相關的結算賬戶，至少一家企業損失數百萬元人民幣。中國金融監管部門已發出風險提示。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70976660_605.jpg&q=75"></div><p align="center"><em>網路安全示意圖</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/70976660_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>網路安全示意圖</em></p>
 
 駭客利用企業內部管理系統的安全漏洞，篡改系統代碼，並向銀行發出未經授權的轉賬指令。 圖片來源： Piero Nigro/aal.photo/IMAGO
 
@@ -552,7 +590,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 台灣近日有網紅前往中國旅遊、穿藏服擺拍，引發「文化挪用」等爭議。DW 採訪多名海外藏人以及台灣學者，試圖理解怎樣才算「文化挪用」？藏人怎麼看待自己的文化困境？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F72113583_605.jpg&q=75"></div><p align="center"><em>圖為遊客參加中國官方組織的旅行團走訪西藏自治區，攝於2025年。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/72113583_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為遊客參加中國官方組織的旅行團走訪西藏自治區，攝於2025年。</em></p>
 
 中國西藏自治區及周邊「藏區」興起「藏服旅拍」行程，數小時包辦服裝、道具、妝髮，卻引發「文化挪用」爭議。圖為遊客參加中國官方組織的旅行團走訪西藏自治區，攝於2025年。 圖片來源： Go Nakamura/REUTERS
 
@@ -570,7 +608,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 然而輿論仍在激辯，文化挪用該如何定義？又從哪裡劃下界線？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F56082508_605.jpg&q=75"></div><p align="center"><em>圖為西藏自治區阿裡地區普蘭縣，一群女子身當地傳統服飾。攝於2020年。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/56082508_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為西藏自治區阿裡地區普蘭縣，一群女子身當地傳統服飾。攝於2020年。</em></p>
 
 台灣網紅12月發佈藏服體驗照，卻被質疑將藏族傳統文化元素當成擺拍打卡素材，涉及「文化挪用」（cultural appropriation）。然而輿論仍在激辯，文化挪用該如何定義？又從哪裡劃下界線？ 圖為西藏自治區阿裡地區普蘭縣，一群女子身當地傳統服飾。攝於2020年。 圖片來源： Zhan Yan/Xinhua News Agency/picture alliance
 
@@ -588,7 +626,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 台灣國立陽明交通大學人文社會學系教授潘美玲則向DW表示，核心爭議在於前往西藏旅遊、穿著藏服的遊客，是否意識到藏人在中國所處的不對等權力關係。「如果我們沒有意識，很可能就會做出被視為文化挪用的行為。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F72113736_605.jpg&q=75"></div><p align="center"><em>圖為坐在拉薩一間寺廟周邊的藏人，攝於2025年。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/72113736_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為坐在拉薩一間寺廟周邊的藏人，攝於2025年。</em></p>
 
 學者認為，藏服體驗是否涉及文化挪用，需檢視產業是否存在剝削情況，爭議也關乎遊客是否意識到藏人在中國所處的不對等權力關係。圖為坐在拉薩一間寺廟周邊的藏人，攝於2025年。 圖片來源： Go Nakamura/REUTERS
 
@@ -638,7 +676,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 《華爾街日報》報導稱，美國總統川普认為限制晶片對華出口的法案可能引發貿易戰，他提出僅限制高端晶片出口。路透社引述消息人士稱，中國正在考慮對稀土元素實施更廣泛的新貿易限制，甚至可能全面禁止出口。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80229011_605.jpg&q=75"></div><p align="center"><em>川普和習近平在邁阿密G20峰會上</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80229011_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>川普和習近平在邁阿密G20峰會上</em></p>
 
 川普：」我們要保持強硬，但同時也應尊重中國。「 圖片來源： Julia Demaree Nikhinson/AP Photo/dpa/picture alliance
 
@@ -1312,7 +1350,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 芬蘭擊落一枚疑似俄羅斯巡航導彈僅兩天後，又通報一架俄軍機涉嫌侵犯領空。芬蘭總統說，導彈極有可能攜帶炸藥，但沒有理由認為是蓄意針對芬蘭。芬蘭已召見俄羅斯大使，要求作出解釋；北約和歐盟譴責俄方，承諾支持芬蘭。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80296045_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月23日，芬蘭空軍在中芬蘭區皮赫蒂普達斯（Pihtipudas）東北約20公里的哈武卡邁基（Havukkamaki）一帶攔截了一架疑似"無人駕駛飛行器"。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80296045_605.jpg&q=75"></div><p align="center"><em>2026年12月23日，芬蘭空軍在中芬蘭區皮赫蒂普達斯（Pihtipudas）東北約20公里的哈武卡邁基（Havukkamaki）一帶攔截了一架疑似"無人駕駛飛行器"。</em></p>
 
 2026年12月23日，芬蘭空軍擊落了一個來自俄羅斯的飛行物，芬蘭當局認定它極有可能是一枚俄羅斯巡航導彈。 圖片來源： Ilmavoimat/REUTERS
 
@@ -1320,7 +1358,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 最新事件發生在南部城市波爾沃（Porvoo）附近海域。國防部長哈卡寧（Antti Hakkanen）說，芬蘭「嚴肅對待這起涉嫌侵犯領土的事件」，已立即展開調查。據芬蘭廣播公司（Yle）報導，邊防部門稱這架飛機短暫進入芬蘭領空，空軍出動了「大黃蜂」戰機。飛機的型號和目的不明，也不清楚是否與導彈事件有關。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80296076_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月25日，芬蘭總統斯圖布（Alexander Stubb）與芬蘭總理在赫爾辛基總統官邸曼蒂涅米（Mantyniemi）舉行新聞發布會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80296076_605.jpg&q=75"></div><p align="center"><em>2026年12月25日，芬蘭總統斯圖布（Alexander Stubb）與芬蘭總理在赫爾辛基總統官邸曼蒂涅米（Mantyniemi）舉行新聞發布會。</em></p>
 
 芬蘭總統斯圖布（Alexander Stubb）周五說，空軍周三（12月23日）擊落的物體，極有可能是一枚空射型Kh-101巡航導彈，並攜帶炸藥。圖為斯圖布周五與芬蘭總理在赫爾辛基總統官邸曼蒂涅米（Mantyniemi）舉行新聞發布會。 圖片來源： Heikki Saukkomaa/Lehtikuva/AFP
 
@@ -1456,7 +1494,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 20日至21日，美國參眾兩院先後無異議通過了更嚴格的出口管制新法案，內容關切了晶片遠端存取和非法轉運至中國等問題，並尋求美國盟友也配合設備出口的管制。中國商務部22日批評美方「長臂管轄」，敦促其「立即停止錯誤做法」，否則中國將會反制。歐盟則希望能對其網開一面。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74722890_605.jpg&q=75"></div><p align="center"><em>圖為輝達公司在加州聖塔克拉拉的總部外觀。（資料照）</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74722890_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為輝達公司在加州聖塔克拉拉的總部外觀。（資料照）</em></p>
 
 輝達（NVIDIA，又稱英偉達）執行長黃仁勳跟被美國情報機構認定為中國間諜的女子黃樂爆發婚外情，在美國掀起一系列國安爭議。 圖片來源： Justin Sullivan/Getty Images/AFP
 
@@ -1470,7 +1508,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 美國商務部長盧特尼克（Howard Lutnick）是否對企業「放水」，也面臨質疑。盧特尼克上週出席參院銀行委員聽證會，會議上兩黨議員都批評他太晚把涉嫌走私、非法轉運輝達晶片的新加坡公司Megaspeed納入實體清單。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80260281_605.jpg&q=75"></div><p align="center"><em>圖為12月17日，美國商務部長盧特尼克出席參院銀行委員會聽證會。（資料照）</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80260281_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為12月17日，美國商務部長盧特尼克出席參院銀行委員會聽證會。（資料照）</em></p>
 
 美國參議員班克斯（Jim Banks）認為，美國商務部長盧特尼克（圖中站立者）本可阻止美國高階晶片流入中國，但他卻太晚把Megaspeed公司列入實體清單。 圖片來源： Win McNamee/AP Photo/Getty Images/dpa/picture alliance
 
@@ -1494,7 +1532,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 在輝達與Megaspeed的爭議之中，最受質疑的問題之一就是海外資料中心。過去幾年，美國政府主要管控半導體設備和高階AI晶片出口，為的是防止中國將之用於解放軍發展，不利於美國國安。儘管如此，還是時有媒體消息稱中企透過各種管道取得發展AI所需的資源，例如在東南亞租用資料中心，藉此獲取美國先進AI算力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80136336_605.jpg&q=75"></div><p align="center"><em>圖為12月3日，輝達執行長黃仁勳出席參院聽證會。（資料照）</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80136336_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為12月3日，輝達執行長黃仁勳出席參院聽證會。（資料照）</em></p>
 
 12月以來，黃仁勳多次赴華府參加國會聽證會，但許多議員認為他對敏感提問都表現出不知情、不瞭解的態度，因此對他是否足夠坦白，打上問號。 圖片來源： Michael Brochstein/Sipa USA/picture alliance
 
@@ -1542,7 +1580,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 率先報導此事的《 好萊塢 報導》援引匿名消息人士的話稱，北京方面表示，韋斯特的言論觸及了「紅線」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71359310_605.jpg&q=75"></div><p align="center"><em>一名男子在說話</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71359310_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一名男子在說話</em></p>
 
 中國外交部發言人郭嘉昆：達賴喇嘛長期披著宗教外衣，從事反華分裂活動 圖片來源： Johannes Neudecker/dpa/picture alliance
 
@@ -1552,7 +1590,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 不過法新社的報導也指出，現在網上仍可購買12月31日在中國正式上映之後場次的《沙丘3》電影票。目前尚不清楚，影片能否如期在中國公映。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80266318_605.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>一名男子和一名修女</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266318_605.jpeg&q=75"></div><p align="center"><em>一名男子和一名修女</em></p>
 
 《沙丘3》劇照：主人公厄崔迪同一名修女 圖片來源： Niko Tavernise/Warner Bros/Everett Collection/picture alliance
 
@@ -1570,7 +1608,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 專家認為，亞裔美國人群體對梁傑財之死的強烈反應，折射出他們在疫情期間所經歷的集體種族創傷，以及他們在美國社會中長期感受到的邊緣化處境。除非改變助長這種敵意的社會和政治條件，否則針對亞裔的暴力不太可能消失。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210614_605.jpg&q=75"></div><p align="center"><em>三藩市舉行呼籲正義的示威，抗議者手舉標語</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80210614_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>三藩市舉行呼籲正義的示威，抗議者手舉標語</em></p>
 
 我們都是梁傑財——華裔廚師遇害案讓美國亞裔團結起來 圖片來源： Karl Mondon/AFP
 
@@ -1610,7 +1648,7 @@ Pei-Te Lien 則認為，「仇恨犯罪」是一個法律術語，但針對亞�
 
 「這表明，無論我們多麼努力工作，無論我們在各自的領域取得了多大的成功，在美國社會和政治中，我們依然被視為 『永遠的外國人』 和不可信的 『局外人』。」 Lien 說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210574_605.jpg&q=75"></div><p align="center"><em>紐約示威者手舉標語</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80210574_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>紐約示威者手舉標語</em></p>
 
 「我們只是想安全回家」 圖片來源： Adam Gray/Getty Images/AFP
 
@@ -1628,7 +1666,7 @@ Kyeyoung 教授認為，要理解亞裔美國人當下的處境，需要審視�
 
 這種認知真空往往被種族主義刻板印象所填補，這些刻板印象多與西方帝國主義、不平等條約以及戰爭相關，將亞洲人（無論是作為敵人還是盟友）描繪成「非人」的存在。這種「非人化」觀念伴隨著亞洲移民進入美國；幾十年來，他們在美國一直被視為廉價且可隨意拋棄的勞動力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210535_605.jpg&q=75"></div><p align="center"><em>紐約示威者舉著「停止對亞裔的仇恨」標語</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80210535_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>紐約示威者舉著「停止對亞裔的仇恨」標語</em></p>
 
 「停止對亞裔的仇恨」 圖片來源： Adam Gray/Getty Images/AFP
 
@@ -1654,7 +1692,7 @@ Kyeyoung 教授認為，這場動員也體現了亞裔日益增強的政治意�
 
 「 在某些方面，當前的這場運動讓我想起了1982年因陳果仁被殺而興起的亞裔美國人民權運動。陳果仁的死以及隨後的司法處理，激勵了不同種族和國籍的亞裔美國人，成為泛亞裔美國人政治意識和民權運動發展史上的一個里程碑。」Kyeyoung 教授說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210587_605.jpg&q=75"></div><p align="center"><em>聲援梁傑財的紐約示威</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80210587_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>聲援梁傑財的紐約示威</em></p>
 
 不少韓裔美國人，包括知名人士都在這次運動中發揮重要作用 圖片來源： Adam Gray/Getty Images/AFP
 
@@ -1668,7 +1706,7 @@ Pei-Te Lien 也提到了陳果仁案。「亞裔對正義的需求依然迫切�
 
 Pei-Te Lien 分析稱，令人印象深刻的是，主導該運動的組織（美國華人聯合會，United Chinese Americans）刻意呼籲團結，並避免在抗議標語中使用任何具有種族挑釁意味的言辭。社區領袖們努力避免重蹈2016年抗議運動的覆轍——當時，紐約市警察局（NYPD）的新晉警員梁彼得（Peter Liang）在黑暗的樓梯間意外致死黑人居民阿凱‧格利（Akai Gurley）並因此被定罪判刑，那場抗議曾引發亞裔與黑人社區之間的衝突。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F18113100_605.jpg&q=75"></div><p align="center"><em>聲援阿凱‧格利的黑人社區抗議集會</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/18113100_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>聲援阿凱‧格利的黑人社區抗議集會</em></p>
 
 黑人居民阿凱‧格利致死案曾引發亞裔和非裔社群之間的衝突 圖片來源： picture-alliance/AP Photo/C. Ruttle
 
@@ -1820,7 +1858,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 以為在拍電影，沒想到是親身上戰場！煙火連天、紅旗漫卷，法新社記者在貴州婁山關體驗一次「沉浸式」長征戰役，到底有多震撼？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78255431_605.jpg&q=75"></div><p align="center"><em>中國西南部貴州省的婁山關革命游，遊客可以親身感受昔日戰場氛圍，畫面上可以看到大人小孩手裡揮舞革命紅旗。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78255431_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國西南部貴州省的婁山關革命游，遊客可以親身感受昔日戰場氛圍，畫面上可以看到大人小孩手裡揮舞革命紅旗。</em></p>
 
 中國西南部貴州省的婁山關「紅色旅遊景點」再現昔日戰場 圖片來源： Jade Gao/AFP
 
@@ -1844,7 +1882,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 美國總統川普一度猶豫，如今表示將簽署國會一致通過的晶片出口管製法案，進一步限制中國獲取先進AI晶片。中國外交部敦促美方不得推動法案落地，否則必將堅決反制。中美兩國剛剛同意把貿易休戰延長六個月。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80293767_605.jpg&q=75"></div><p align="center"><em>川普 2026 | 位於佛羅里達州棕櫚灘的海湖莊園</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80293767_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>川普 2026 | 位於佛羅里達州棕櫚灘的海湖莊園</em></p>
 
 美國總統川普周四（12月24日）表示，他將簽署國會一致通過的一項法案，收緊對中國獲取美國先進人工智慧（AI）晶片的限制。此前，他對是否簽署一度顯得猶豫 圖片來源： Jacquelyn Martin/AP Photo/picture alliance
 
@@ -1904,7 +1942,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 日本政府計畫在下一財年創下支出新高，同時限新增發債規模。日本首相高市早苗本周向記者表示，自2027年4月起的新財年預算總額預計將達到151.7兆日元（約合8800億歐元），較本財年的122.3兆日元預算有顯著增長。這一增長主要源於債務償還成本和國防開支的增加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74448045_605.jpg&q=75"></div><p align="center"><em>日本首相</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74448045_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日本首相</em></p>
 
 高市早苗表示，通過對收支進行全面審視，政府得以將新增發債規模控制在合理範圍內，並維持市場信心。 圖片來源： Eugene Hoshiko/REUTERS
 
@@ -1962,7 +2000,7 @@ Table.Media引述立陶宛前外長蘭茨貝爾吉斯（Gabrielius Landsbergis�
 
 知情人士向路透社透露，中國科技巨頭華為計畫在2027年將其AI晶片出貨量翻倍，達到200萬顆以上。但是，該目標可能難以實現，原因在於中國製造先進晶片的產能十分有限，並且面臨高頻寬記憶體（HBM）短缺問題。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79300550_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>華為標識</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79300550_605.jpg&q=75"></div><p align="center"><em>華為標識</em></p>
 
 美國對晶片的出口管制給中國科技巨頭華為提供了搶佔市場新的機遇 圖片來源： Wang Zhao/AFP
 
@@ -2000,7 +2038,7 @@ Table.Media引述立陶宛前外長蘭茨貝爾吉斯（Gabrielius Landsbergis�
 
 中國投入巨資發展人工智慧，但回報不足，同時需要防範可能來自美國的衝擊。北京方面推行的「低成本」人工智慧戰略，能否經受住這兩重考驗？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79568114_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>展會上的阿里巴巴展台</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79568114_605.jpg&q=75"></div><p align="center"><em>展會上的阿里巴巴展台</em></p>
 
 儘管股市遭遇重挫，中國仍持續大量注資人工智慧領域 圖片來源： Long Wei/Utuku/Feature China/Avalon/Photoshot/picture alliance
 
@@ -2020,7 +2058,7 @@ Table.Media引述立陶宛前外長蘭茨貝爾吉斯（Gabrielius Landsbergis�
 
 9月，中國工業和訊息化部設定了目標，計畫到2030年將AI算力提升至現有水準的四倍以上。與此同時，騰訊和阿里巴巴等中國科技巨頭也在繼續投入數十億美元，用於建設新的數據中心。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77473765_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>廣州一座在建的數據中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77473765_605.jpg&q=75"></div><p align="center"><em>廣州一座在建的數據中心</em></p>
 
 據 SemiAnalysis 統計，中國擁有超過一千座數據中心 圖片來源： CFOTO/picture alliance
 
@@ -2046,7 +2084,7 @@ Table.Media引述立陶宛前外長蘭茨貝爾吉斯（Gabrielius Landsbergis�
 
 與美國同行一樣，中國的AI企業也面臨著盈利難題。它們中的大多數以「開放權重」（open weights）的形式發布模型，允許任何人免費下載並運行。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79709489_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>騰訊雲開發者工程師們在杭州為市民免費安裝了開源人工智慧智慧型助手OpenClaw</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79709489_605.jpg&q=75"></div><p align="center"><em>騰訊雲開發者工程師們在杭州為市民免費安裝了開源人工智慧智慧型助手OpenClaw</em></p>
 
 根據中國網路络訊息中心的數據，中國約有7億人——相當於美國人口的兩倍——使用人工智慧 圖片來源： CFOTO/picture alliance
 
@@ -2078,7 +2116,7 @@ Table.Media引述立陶宛前外長蘭茨貝爾吉斯（Gabrielius Landsbergis�
 
 印度擁有豐富的稀土礦產資源，但缺乏像中國那樣的加工能力。新德里正在行動起來，開發本國資源的同時，也尋求與國外建立合作夥伴關係。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73142834_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黑土礦產和器械</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73142834_605.jpg&q=75"></div><p align="center"><em>黑土礦產和器械</em></p>
 
 中國的一處稀土礦。目前中國主導稀土產業 圖片來源： Xinhua/imago images
 
@@ -2142,7 +2180,7 @@ Table.Media引述立陶宛前外長蘭茨貝爾吉斯（Gabrielius Landsbergis�
 
 路透社引述據兩位知情人士的消息稱，大眾汽車高層在是否將中國開發的低成本軟體引入歐洲的問題上存在分歧。這凸顯了該公司在竭力削減成本之際，其技術戰略在內部所出現的裂痕。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65368230_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大眾上海</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65368230_605.jpg&q=75"></div><p align="center"><em>大眾上海</em></p>
 
 大眾汽車董事會內部引發了一場「權力鬥爭」。 圖片來源： Aly Song/REUTERS
 
@@ -2156,7 +2194,7 @@ Table.Media引述立陶宛前外長蘭茨貝爾吉斯（Gabrielius Landsbergis�
 
 這場爭論發生之際，這家全球第二大汽車製造商正競相追趕以技術見長的中國競爭對手，同時還在歐洲推進大規模裁員及其他削減成本的措施。軟體是大眾汽車降低下一代電動汽車成本的關鍵所在。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79775093_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>施泰因邁爾訪華</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79775093_605.jpg&q=75"></div><p align="center"><em>施泰因邁爾訪華</em></p>
 
 2026年10月，德國聯邦總統施泰因邁爾（右二）訪問了大眾汽車集團中國的一處設施，並在那裡參觀了中國電子架構實驗室中的各項技術。 圖片來源： Katharina Kausche/dpa/picture alliance
 
@@ -2184,7 +2222,7 @@ Table.Media引述立陶宛前外長蘭茨貝爾吉斯（Gabrielius Landsbergis�
 
 對在華德企而言，在中國的意義早已遠超那裡的市場份額。德企希望從中國的科技創新中受益，以便保持國際競爭力。德國在華商會發布了一份最新商業氛圍調查。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/70936866_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為德國在華商會的標誌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70936866_605.jpg&q=75"></div><p align="center"><em>圖為德國在華商會的標誌</em></p>
 
 德國在華商會調查：64%的受訪企業稱價格壓力為最大的問題，53%的德企則稱需求疲弱是最大的問題 圖片來源： Johannes Neudecker/dpa/picture alliance
 
@@ -2212,7 +2250,7 @@ Table.Media引述立陶宛前外長蘭茨貝爾吉斯（Gabrielius Landsbergis�
 
 Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告並致歉，但中國網民並不買賬。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65717377_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Swatch商店</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65717377_605.jpg&q=75"></div><p align="center"><em>Swatch商店</em></p>
 
 中國是 Swatch 集團的主要市場之一 圖片來源： ingimage/IMAGO
 
@@ -2232,7 +2270,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 即將卸任的德國總統施泰因邁爾在任內最後一次聖誕致辭中警告，仇恨和憤怒正在毒化社會氣氛。不過，他對德國民主依然充滿信心。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80287758_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>德國柏林，2026年 | 德國聯邦總統施泰因邁爾在錄製聖誕致辭後</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80287758_605.jpg&q=75"></div><p align="center"><em>德國柏林，2026年 | 德國聯邦總統施泰因邁爾在錄製聖誕致辭後</em></p>
 
 國家元首施泰因邁爾：「多樣性並非負擔，而是我們的力量。」 圖片來源： John Macdougall/AFP/dpa/picture alliance
 
@@ -2256,7 +2294,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 「真正心懷感恩的人，也會感到自己有責任做些什麼。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80287733_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>德國柏林，2026年 | 德國總統弗蘭克-瓦爾特‧施泰因邁爾在聖誕樹上點燃蠟燭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80287733_605.jpg&q=75"></div><p align="center"><em>德國柏林，2026年 | 德國總統弗蘭克-瓦爾特‧施泰因邁爾在聖誕樹上點燃蠟燭</em></p>
 
 聯邦總統施泰因邁爾身處裝飾一新的官邸中：「難得的休憩」 圖片來源： John Macdougall/AFP/dpa/picture alliance
 
@@ -2292,7 +2330,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 服裝設計師賈桂林‧韋斯特（Jacqueline West）在12月11日刊出的《W》雜誌專訪中說：「它的靈感來自我看到 達賴喇嘛穿過的一款服裝 的設計，但它是在義大利手工織造的。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80266318_605.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，左起：安雅‧泰勒-喬伊（Anya Taylor-Joy）、蒂莫西‧查拉梅（Timothee Chalamet）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266318_605.jpeg&q=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，左起：安雅‧泰勒-喬伊（Anya Taylor-Joy）、蒂莫西‧查拉梅（Timothee Chalamet）。</em></p>
 
 2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）。 圖片來源： Niko Tavernise/Warner Bros/Everett Collection/picture alliance
 
@@ -2459,97 +2497,3 @@ Glen認為，基於上述意圖，這些變革將使應屆畢業生及處於職�
 Stephen表示，跨國公司或許能夠安排員工在海外工作，但規模較小的公司則不具備這種靈活性，因此，這對初創企業造成了嚴重打擊。目前，許多公司都在縮減對H-1B簽證的贊助。
 
 「對於應屆畢業生和職場新人而言，求職前景最為嚴峻。如果公司已經為某位資深專業人士啟動了綠卡申請流程，該員工很可能會選擇留在原公司；但這一過程往往需要數年時間，在此期間，他們很難輕易更換工作。」他說。
-
-
----
-### 給記憶打包歸檔：「白紙運動」紀錄片導演周子傑的創傷日記
-
-*2026-12-11 09:53｜周昱君*
-
-90後的中國導演周子傑最近發表紀錄片《對不起我錄音了》，公開自己因拍攝「白紙運動」而遭國保警察威脅的過程。因為這部片，他的父母也被警方請去「喝茶」。身在美國的他接受DW專訪，談這些心路歷程。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80198003_605.jpg&q=75"></div><p align="center"><em>圖為周子傑《對不起我錄音了》紀錄片中的畫面。</em></p>
-
-2022年11月27日「白紙運動」期間，當時在美國加州讀書的中國紀錄片工作者周子傑，在校門口拍下了海外華人的抗議。（畫面提供：周子傑） 圖片來源： Zhou Zijie
-
-（德國之聲中文網）2025年8月21日，中國青年導演周子傑在四川成都的租屋處，響起了敲門聲。惡夢從此開始——十多個「國保」一個接一個闖入；手機、電腦、硬碟等各種設備被拿走，護照被扣，人也被帶去盤問，做了三天筆錄。此後三不五時，國保就會來電威脅或查問，周子傑開始偷偷錄下這些通話。
-
-「你『白紙』那個影片在幾個硬盤裡放了？」資深的國保「李哥」在一通電話裡問道。他罵周子傑「漢奸」，並且語帶威嚇：「你做的這種事情……只要是旁觀者看，就是反動的事情，懂了吧？」
-
-周子傑做的事情，是在自己學校門口拍下了海外華人的「 白紙運動 」現場。2022年他在美國加州學電影，聽聞抗議消息，單純想著要去紀錄。那之後的兩年，他持續拍攝曾參與「白紙」的留學生王涵，但並沒有打算以這場運動本身為主題。畢業回國後，他低調剪片，一年多無事發生，直到他跟少數同行分享，卻遭舉報。
-
-結果，周子傑拍攝王涵的故事還沒有完成，反而先在今年「白紙運動」滿四週年之際，發表紀錄片 《對不起我錄音了》 ，揭露自己與國保如何打交道。
-
-所謂的「國保」，是負責「維穩」，或者說負責中國國內「政治安全保衛」的警察。周子傑在紀錄片中，把他們稱作「國王的秘密使者」。
-
-「這是一部政治驚悚片。」周子傑告訴DW。
-
-面對國保，他故作鎮定、假作輕鬆。他感覺自己在公權力面前「手無縛雞之力」，但有一次他單獨約了最年輕的那位國保到咖啡廳，聊起彼此的成長過程，表面上竟是相談甚歡。
-
-「我有一種幻覺，好像就在那兩個小時以內，咖啡廳的我們倆好像就真的變成了朋友。但是離開那個咖啡廳，過幾天他又開始檢查我在哪兒、在做什麼，他又變回了一個體制內的警官人員。」
-
-從周子傑被國保上門搜查到案件結案，歷時大約3個月。他的影片被官方鑑定為「具有嚴重政治不良傾向、具意識形態反動的紀錄片」，不過由於當時沒有公開發表，他「與監獄擦肩而過」，雖然面臨被罰款等行政處分，但沒被判刑。儘管如此，將近一年的時間內，他仍處於被監控狀態，每隔半個月都要跟國保交代行蹤。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80198324_605.jpg&q=75"></div><p align="center"><em>圖為周子傑（左）與國保的飯局在監視器上顯示的模樣。他的紀錄片口白這麼描述：「這個畫面看起來就像朋友在聚餐，但卻是你們的回訪工作。」</em></p>
-
-2025年，周子傑遭紀錄片同行舉報曾拍攝「白紙」等敏感政治議題。大約一年的時間，他的行蹤處於國保監控，國保叫他一起吃飯，也不能不去。（畫面提供：周子傑） 圖片來源： Zhou Zijie
-
-案件之初、在周子傑還不知道自己會不會進監獄的時候，他感覺自己有很嚴重的斯德哥爾摩症候群，希望成為國保的「朋友」。
-
-「我期待他給我的量刑要少一點……因為其實這種口袋罪，尋釁滋事罪，有多麼嚴重就是他們一句話的事情。」
-
-跟年輕國保單獨喝咖啡，卻是在結案之後。周子傑表示，他的目的是儘可能瞭解對方的成長軌跡：「為什麼我們年紀差不多，就算你加入了體制內，你還是覺得你做的這個工作是無比正確的？」
-
-在咖啡廳裡，這位年輕國保向周子傑傾吐職場辛酸，例如中國官場的應酬文化，讓「一喝就要吐」的他再怎麼不喜歡喝酒，還是得喝；但同時，他言談卻也表露出與中國政府一致的世界觀：「（白紙）就跟你看那『 八九六四 』一樣，好多人其實就是被搧風點火煽起去的。」
-
-儘管兩人的觀念迥異，周子傑卻說，「我超級能理解他」。國保可以說是一份「很難說不」的工作：首先考取並不容易，而一旦進去了，就會獲得身邊的人欣羨的眼光，擁有不同於中國一般人的高收入和保障。
-
-除此之外，接受官方灌輸的價值體系，「其實是輕鬆的吧，可以幫助他去抵抗那麼高壓的工作，所有的答案，比如香港、新疆都視為什麼『暴徒』，那幾乎你就不用再去思考背後的原因了」。在周子傑看來，這位國保已經失去了「作為公民的生活想像力」。
-
-公開發表《對不起我錄音了》不久，已離開中國的周子傑寫了一封信給這位年輕國保，發在社群平台，隔著一片大洋問對方，「 當國保真的快樂嗎？ 」
-
-「我會不會同情他？我覺得不會。」周子傑說。
-
-「你有什麼樣的意識形態，對你來說肯定是對你自己最有利的意識形態……你選擇的，肯定對你來說是正確的。但對我來說，我選擇不願意生活在那種情況下，不願意埋藏這個創傷。」
-
-結案那天的場景還歷歷在目。從那時起，周子傑就確定自己不想再留在中國。
-
-「他們（國保）要灌我喝醉，然後我狂吐，吐完了以後，我也沒辦法回我自己住的家。我住的家已經退回給房東了，因為我在那邊，我睡不著覺，天天做惡夢。然後我就坐在已經進不去的公寓一樓外面大門的地上，剛吐完，頭暈目眩。我覺得，就真的不想生活在這個地方了。」
-
-2026年6月，已經取回護照的周子傑發現自己並沒有受到邊控（邊境控制），於是設法抵達美國，開始移民的新生活。離開中國之前，他把從小到大跟家人朋友的照片和自己的日記，全部掃瞄成電子檔，「儘可能把多一點的記憶給帶走，因為也不知道下次回去是什麼時候了」。
-
-《對不起我錄音了》這部片對周子傑而言，既是療癒自己的創傷，也是「給大家的記憶提供一個版本」，希望起到「材料歸檔」的作用。他想讓以後的人在搜尋「白紙運動」時，看到的不只有「共產黨下台」這樣口號式的訴求，還能看到學生曾有過的切身感受，以及一個影像工作者是如何因紀錄「白紙」，而被國保威脅。
-
-因拍攝「白紙」而入獄者，早有前例。網名Plato的中國紀錄片導演 陳品霖 在「白紙」一週年的時候發表 《烏魯木齊中路》 ，幾天後就被抓走，最後在2025年被 以「尋釁滋事罪」判刑3年半 。
-
-有陳品霖的前車之鑑，周子傑卻沒有停下來、還是繼續剪輯，「是有些僥倖心理」。周子傑「潤」美後決定公開發表《對不起我錄音了》，如今看待陳品霖，也會有「倖存者的愧疚感，我現在還能夠正常的呼吸，有陽光、相對自由的生活」。
-
-雖然身在海外，周子傑要發影片前還是不忘謹慎，避免自己因官方施壓，而被迫刪除下架影片。他事先洽談了許多自媒體與海外異議人士，跟他們聯合發佈，包含「李老師不是你老師」。曾參與「白紙」的夏巢川等人，也轉發此片。
-
-這部片也在紐約的中國獨立電影節（IndieChina Film Festival）播映。去年首次舉辦時，這個影展 遭中國政府打壓 ，被迫取消；今年雖然仍受到外部干擾，但後來頂住了壓力成功閉幕。
-
-該電影節策展人、紀錄片工作者朱日坤向DW表示，周子傑的片子讓他很受感動：「我們總會擔心，中國沒有人繼續做紀錄當下激烈的社會運動的電影作品，事實上應該是，這樣的作品還是會不斷出現的。」
-
-有的「白紙」親歷者則想起了過去的自己。周子傑片中放入了網友拍攝的成都抗議現場，其中一段畫面的原始拍攝者Jackey（化名），因為看到這部片，而主動與周子傑聯繫。
-
-Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時我感覺自己站在一個歷史的節點、一個漩渦，然後我被捲進去了，但之後我的生活可能又趨於平淡了。」
-
-「我覺得我可以反覆去咀嚼那個時候的自己……那個時候，我的信念很單一，就一個執念，就是我一定要去參加，我一定要去發聲。」後來，Jackey到海外求學，「白紙」當下曾有的熱血沸騰已經消退，中國的前景也不容他樂觀看待，但他說，還是希望華人社群，能夠記得「白紙」。
-
-《對不起我錄音了》帶來的迴響規模，是周子傑沒有預料到的。很久沒聯繫的同學和以前的同事紛紛來問他情況；重慶老家的警方也注意到這部片，找上了他的父母。
-
-「感恩節那天吧，晚上的時候突然就接到我爸的電話，讓我馬上接電話，三、四個電話我都沒看到，看他非常非常著急。打過去，我感覺我爸說話的語氣不太正常……感覺他旁邊應該是站了很多人。」
-
-為了讓爸媽能從警局脫身，周子傑答應把紀錄片從自己的X平台帳號撤下，並退出了一些映後講座活動。「被喝茶」這件事，帶給他父母很大的壓力；因為他的讓步，家人暫時沒有受到進一步的施壓，「但是我不知道那個最終的處罰，可能他們（警方）討論出結果了以後，是否還有第二輪、第三輪，我就不知道了」。
-
-周子傑自認不是政治運動者，但政治卻又「如此粗暴、如此簡單」地影響他的生活，「好像染上了鼻炎……鼻炎就會一直陪伴著你，只是空氣好的時候你鼻炎就減輕一點」。
-
-回想起「白紙」，周子傑把它形容為「幻覺一般的希望之火，這個火本身就是一個幻象，幻象被吹滅了以後，情況越變越糟」。
-
-「我也不希望呼籲更多的人走上街頭，因為在中國目前，走上街頭的代價非常非常大……但是如果你做好了這個代價的準備，或者做好了安全的措施，我當然希望大家能夠勇敢說出自己真正的聲音。如果沒有做好這個準備，它背後的代價，我這裡也算是一個案例。」
-
-周子傑原先用來發佈紀錄片的社群帳號，已宣佈不會再常態經營。他還說，他並不願意「心情一直停留在白紙」，不願意成為民運界的政治明星，更不願人生從此只圍繞著「反共」這件事。
-
-「現在就是給記憶打一個包，然後move on（往前走）。」
-
-如今的周子傑，正朝著成為廚師而努力，紀錄片退居為愛好。儘管因「白紙」而起的 「政治抑鬱」 或許永遠不會治好，但他還是希望每天好好生活，好好跟身邊的人相處。「我反而希望我的廚藝好一點，能給身邊的朋友帶來更多切切實實的愛吧，」他說。

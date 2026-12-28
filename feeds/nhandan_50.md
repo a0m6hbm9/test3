@@ -152,7 +152,7 @@
 
 大叻自古以来便是一座花园城市，花园与街巷交融相映。蜿蜒起伏的道路、环绕城区的片片花园，簇拥着一幢幢宁静安详的民居。加之清新宜人的气候，大叻农民的形象为这座高原山城增添了独特的色彩。同样是常年与草木田园为伴的农耕生活，但他们身上始终透着一份自在与从容，仿佛从未经历过辛劳。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2VnwqcPFn_BjXMwCowAGzrc/17.jpg.avif?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2VnwqcPFn_BjXMwCowAGzrc/17.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 春香湖畔的艺术花卉空间。（宝文 摄）
 
@@ -270,7 +270,7 @@
 
 2026年，越南开展了多项重要外交活动，为提升越南在国际舞台上的地位和威望作出了贡献。对于海外越南人社群而言，国家取得的外交成就不仅激发了民族自豪感，也进一步增强了他们的信心，拓展了融入国际社会的机遇，并更好地发挥连接越南与所在国的桥梁作用。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0g424eLnWsi0N4rih39os4HkO3i02eaoDnB-9VyY4dbg/01-3996.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0g424eLnWsi0N4rih39os4HkO3i02eaoDnB-9VyY4dbg/01-3996.jpg.webp"></div>
 
 接受越通社驻首尔记者采访时，韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄表示，2026年，越南充满活力、保持稳定、展现自信的国家形象日益鲜明，成为全球价值链中负责任、值得信赖的合作伙伴，并在地区和国际事务中拥有越来越大的发言权。他对过去一年越南发生的三大变化印象尤为深刻，包括高科技合作和绿色经济实现突破、坚定推进体制改革，以及海外越南人群体的地位日益提升。
 
@@ -374,7 +374,7 @@
 
 黎明兴总理及越南高级代表团参观了由5个主展厅组成的展区，展厅陈列约2000幅图片、史料和实物。展厅不仅留存教育记忆，也印证了困难时期中国人民对越南的帮助，体现了两国传统友谊在新时代的延续。自建成并对外开放以来，多位越南高层领导人曾参访纪念馆，彰显了这一红色地标的特殊意义。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByeqClTvRFCyOxHdngkWn9qDkaT9Ypx1iLs965__mKhJerxBjLumAC6pUgluua3ZiGUqkucuwMG6roV5xVO1GuJKcWjV75c9MfE-2gW1S7FOQD_v_uJnDNrLDy1cQcdcVf5nkvhgyxHmVW3byWv0MUNI/vna-potal-thu-tuong-le-minh-hung-tham-nha-ky-niem-cac-truong-hoc-viet-nam-tai-que-lam-1415.jpg.avif?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByeqClTvRFCyOxHdngkWn9qDkaT9Ypx1iLs965__mKhJerxBjLumAC6pUgluua3ZiGUqkucuwMG6roV5xVO1GuJKcWjV75c9MfE-2gW1S7FOQD_v_uJnDNrLDy1cQcdcVf5nkvhgyxHmVW3byWv0MUNI/vna-potal-thu-tuong-le-minh-hung-tham-nha-ky-niem-cac-truong-hoc-viet-nam-tai-que-lam-1415.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 黎明兴总理与各位代表合影。（图片来源：越通社）
 
@@ -1218,7 +1218,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 在祖国边陲，海浪日夜轻拍着洁白的沙滩，沿海居民的生活与这片土地的历史沧桑紧密相连。每逢春天来临，人们总会不约而同地走向一处已有数百年历史的神圣之地。那就是广宁市芒街二坊的万宁古亭，一座承载着祖国边陲世代居民记忆、信仰与文化特色的古老建筑。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByVjN2hAHEYl2o7n9j93sP36vqbVrnjKQq6BOmn8lyT7V/720.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByVjN2hAHEYl2o7n9j93sP36vqbVrnjKQq6BOmn8lyT7V/720.jpg.avif"></div>
 
 每年初春，当节庆彩旗将整个村庄装点得一片火红时，万宁村民便齐聚村亭，共同参加万宁亭传统庙会。这是一项具有浓郁东北沿海文化特色的传统节庆活动。
 

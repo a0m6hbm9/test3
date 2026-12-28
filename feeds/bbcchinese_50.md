@@ -1,8 +1,10 @@
-### 特朗普：美國對古巴發動攻擊
+### 特朗普：美國對古巴發動攻擊 摧毀哈瓦那無人機設施
 
-*2026-12-28 07:24｜更新：2026-12-28 08:38*
+*2026-12-28 07:24｜更新：2026-12-28 09:10*
 
 特朗普（川普）稱，美軍部隊在其指示下對古巴發動「精確打擊」，摧毀對方「數量相當龐大」的武器。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4e43%2Flive%2Fd76fb1e0-0299-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>2026年12月28日，美國國防部長皮特·赫格塞斯表示，美軍F-35隱形戰機對古巴發動打擊後，位於哈瓦那的一座古巴海軍基地內，一個倉庫冒出滾滾濃煙。</em></p>
 
 圖像加註文字， 美國證實對古巴採取軍事行動後，首都哈瓦那一座古巴海軍基地內的倉庫冒出滾滾濃煙。
 
@@ -40,15 +42,13 @@
 
 《衛報》（The Guardian）駐古巴記者羅里·尼科爾（Ruaridh Nicoll）對BBC廣播電台第四台晨間新聞節目《今日》（Today, BBC Radio 4）表示，美國發動打擊後，哈瓦那港附近「沒有警報聲」，「似乎沒有任何動靜」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
 
 尼科爾報導說：「所有燈都亮着，沒有警報聲，實在沒有任何跡象讓我覺得情況發生了變化。」
 
 他說：「這實在令人難以置信⋯⋯我現在就在哈瓦那的港口附近，從我目前站的位置，可以看到海灣的入口。」
 
 「如果這是精確打擊⋯⋯那麼打擊的精確程度確實極高。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwd84l.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， BBC安全事務記者法蘭克·加德納（Frank Gardner）：美國攻擊古巴並非空穴來風。（英語影片）</em></p>
 
 美國官員向BBC的美國媒體合作夥伴哥倫比亞廣播公司（CBS）表示，針對古巴的軍事行動於星期一美國東部時間02:00（格林尼治標準時間07:00）展開，擊中了四個倉庫單位。
 
@@ -66,6 +66,24 @@
 
 盧比奧的父母來自古巴，他被廣泛視為主張對古巴採取強硬立場的最積極倡導者之一。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c88b/live/b7871ee0-a42f-11f1-b109-879e35c24276.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>水平分隔線</em></p>
+
+BBC安全事務記者法蘭克·加德納（Frank Gardner）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwd84l.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， BBC安全事務記者法蘭克·加德納（Frank Gardner）：美國攻擊古巴並非空穴來風。（英語影片）</em></p>
+
+這次攻擊並非毫無預兆——特朗普政府在過去幾週裏，其實已對此釋出過相關風聲。
+
+顯然，對於是否該採取此類行動，特朗普政府內部曾存在分歧。就在上個月， 共和黨才剛在期中選舉中慘敗 ，這被視為選民對特朗普總統針對伊朗發動災難性戰爭的懲罰；因此，再發動一場軍事行動，顯然並不受歡迎。
+
+我認為，這應該是一次「速戰速決」的行動，旨在摧毀美方宣稱對其構成威脅的武器。
+
+然而，發動軍事行動往往容易，想要結束卻困難得多。
+
+這並非美方極力渴望看到的「政權更迭」，情況也與2月份針對伊朗的事件不同。
+
+儘管如此，繼伊朗與委內瑞拉之後，這又是一次軍事行動，恐怕將在特朗普的許多支持者之間，引發不滿的漣漪。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa017%2Flive%2Fe0957d70-0296-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>美國海軍遠征海上基地艦赫舍爾·伍迪·威廉斯號（USS Hershel "Woody" Williams）出現在古巴附近海域（24/12/2026）</em></p>
 
 圖像加註文字， 赫舍爾·伍迪·威廉斯號軍艦在平安夜被發現在古巴附近海域。
@@ -81,6 +99,24 @@
 BBC透過衛星數據公司 Kpler 確認，當時有一艘符合該軍艦描述的船隻位於上述位置。Kpler 表示，該船隻最後一次被發現是在上星期五（25日）23:00過後，當時位於關塔那摩灣東南方。
 
 特朗普本月較早時表示，他認為古巴很快就會「獲得自由」。星期六（26日），美國駐聯合國大使邁克·沃爾茨（Mike Waltz）表示，古巴政權正「搖搖欲墜」，「逐漸失去立足之地」。
+
+古巴政府與官媒先前曾指控華府針對可能發動軍事行動的相關報導，是在進行一場「心理戰」。
+
+古共中央委員會第一書記，總統迪亞斯—卡內爾警告，古巴將強烈抵抗任何攻擊，並稱入侵者將面臨「人間煉獄」。
+
+在美國發動攻擊的數小時前，古共中央政治局委員，古巴外交部長布魯諾·羅德里格斯·帕里利亞（Bruno Rodríguez Parrilla）指責美國「居心叵測且危險地」將古巴描繪成軍事威脅。
+
+他在社群平台 X 上寫道：「羅織藉口是美國政府骯髒政治手段的一部分。」
+
+他補充說：「正是他們不斷威脅要攻擊我們、暗殺我們的領導人，並對古巴人民造成更大的傷害。」
+
+他稱古巴是一個「和平的國家」與「美國人民的朋友」，但也強調古巴擁有「保衛其人民、主權及獨立的正當權利」。
+
+古巴官員也強調了該國的軍事準備工作，其中包括若美國發動入侵，將採取遊擊戰進行抵抗的計畫。
+
+在12月13日發布的一篇分析中，被認為與古巴安全部門關係密切的網站「古巴的理由」（Razones de Cuba）承認，美國對古巴擁有「無可爭辯」的軍事優勢。
+
+但該文指出，這並不一定意味著「勝利」，並警告稱發動攻擊可能會付出巨大的「軍事、政治及全球性代價」。
 
 此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
 
@@ -112,9 +148,9 @@ BBC透過衛星數據公司 Kpler 確認，當時有一艘符合該軍艦描述�
 
 中國又表示，將「堅決採取措施予以反制」，維護自身利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2bc6%2Flive%2Fddbbdb20-0297-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>2026年12月27日，一名男孩在古巴哈瓦那騎單車</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4e43%2Flive%2Fd76fb1e0-0299-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>2026年12月28日，美國國防部長皮特·赫格塞斯表示，美軍F-35隱形戰機對古巴發動打擊後，位於哈瓦那的一座古巴海軍基地內，一個倉庫冒出滾滾濃煙。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
 
 特朗普星期日在其「真相社交」（TRUTH Social）帖文中，形容這項法案對中國「充滿敵意和侮辱性」。
 
@@ -178,7 +214,7 @@ Megaspeed 原本是一家總部設於新加坡、鮮為人知的公司，直到�
 
 Aperia 是一家總部設於新加坡的科技公司，被美國政府指控將晶片轉運至中國。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2bc6%2Flive%2Fddbbdb20-0297-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>2026年12月27日，一名男孩在古巴哈瓦那騎單車</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4e43%2Flive%2Fd76fb1e0-0299-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>2026年12月28日，美國國防部長皮特·赫格塞斯表示，美軍F-35隱形戰機對古巴發動打擊後，位於哈瓦那的一座古巴海軍基地內，一個倉庫冒出滾滾濃煙。</em></p>
 
 新加坡警察星期一發表聲明表示，這宗涉嫌串謀案件涉及非法轉移576台裝有 Nvidia 晶片、總值約1.62億美元（10.83億元人民幣；53.56億元新台幣）的伺服器，並將其轉交另一家在新加坡註冊、名為 Superphi 的公司。Superphi 已於11月被起訴。
 
@@ -245,6 +281,8 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 當中，涉及黑客入侵的通報有171宗，按年增加一倍，亦佔整體近一半。
 
 數十個機構都受到波及，包括政府部門、公營機構、金融保險、大專院校、醫院、航空公司、網購平台、生活百貨等一一失守，涵蓋各個範疇。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4e43%2Flive%2Fd76fb1e0-0299-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>2026年12月28日，美國國防部長皮特·赫格塞斯表示，美軍F-35隱形戰機對古巴發動打擊後，位於哈瓦那的一座古巴海軍基地內，一個倉庫冒出滾滾濃煙。</em></p>
 
 香港創新科技及工業局局長孫東上月在記者會上表示，「全球網絡安全形勢急劇惡化，」而香港與全球一樣，正遭受到前所未有的瘋狂網絡攻擊，並形容這波網絡攻擊「來勢洶洶」。
 
@@ -344,7 +382,7 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 英國邊境部隊（Border Force）今年已檢獲超過25,000件冒牌軟膠玩具，並警告這些產品可能帶來安全風險。與此同時，英國特許貿易標準協會（Chartered Trading Standards Institute，CTSI）表示，已阻止超過130萬件不安全或「不符合規定」的軟膠玩具進入英國。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2bc6%2Flive%2Fddbbdb20-0297-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>2026年12月27日，一名男孩在古巴哈瓦那騎單車</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4e43%2Flive%2Fd76fb1e0-0299-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>2026年12月28日，美國國防部長皮特·赫格塞斯表示，美軍F-35隱形戰機對古巴發動打擊後，位於哈瓦那的一座古巴海軍基地內，一個倉庫冒出滾滾濃煙。</em></p>
 
 但這些技術簡單的玩具，究竟有甚麼魅力，令孩子、家長以至成年愛好者都如此渴望入手？
 
@@ -448,8 +486,6 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 2026年，中國政壇掀起高層反腐風暴，中美關係在緩和與科技競爭之間拉鋸，經濟轉型面臨考驗。回顧中國這一年的重大事件，梳理政治、經濟與社會的關鍵變化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
-
 2026年，中國在內政與外交上經歷多重變化。
 
 國內，國家主席習近平持續推進反腐運動，整肅深入軍隊及地方高層；經濟方面，中國出口和高技術產業保持韌性，房地產和內需疲弱、青年就業壓力仍然突出。
@@ -467,6 +503,10 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 1月24日，中國國防部宣布，中央軍委副主席 張又俠及軍委聯合參謀部參謀長劉振立因涉嫌嚴重違紀違法受查 。11月下旬，原中共中央政治局委員、上海市委書記 陳吉寧亦落馬 。
 
 中共十八大以來，全國紀檢監察機關累計立案810.5萬件，處分792.2萬人，包括963名中管幹部。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4e43%2Flive%2Fd76fb1e0-0299-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>2026年12月28日，美國國防部長皮特·赫格塞斯表示，美軍F-35隱形戰機對古巴發動打擊後，位於哈瓦那的一座古巴海軍基地內，一個倉庫冒出滾滾濃煙。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
 
 隨着2027年下半年中共二十一大臨近，反腐被放在下一輪最高層人事布局的背景下理解。習近平屆時預計將尋求第四個五年任期，如何在維持個人權力主導地位的同時安排下一代官員，將成為觀察中國政治走向的重要切入點。
 
@@ -568,6 +608,8 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2bc6%2Flive%2Fddbbdb20-0297-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>2026年12月27日，一名男孩在古巴哈瓦那騎單車</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
+
 俄羅斯布良斯克州州長葉戈爾·科瓦爾丘克（Egor Kovalchuk）表示，導彈擊中卡拉齊夫，造成三人受傷，並損毀建築物及民用基礎設施。他沒有提及該工廠。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pvq5bj.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：關於烏克蘭新型彈道導彈，我們已知道什麼？（英語影片）</em></p>
@@ -625,6 +667,10 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 查謨和克什米爾（Jammu and Kashmir）首席部長奧馬爾·阿卜杜拉（Omar Abdullah）週六向記者表示：「在索納馬爾格（Sonamarg）(積雪接近9英尺），我們很可能從未見過12月有如此大的降雪量。」
 
 拉達克（Ladakh）及喜馬偕爾邦（Himachal Pradesh）部分高海拔地區亦錄得大雪。區內已通報十多宗雪崩及山體滑坡，當局因此發出警報。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4d6e%2Flive%2Fd67dca10-0294-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，美國總統特朗普在美國佛羅里達州棕櫚灘的海湖莊園參與北美防空司令部（NORAD）平安夜追蹤聖誕老人活動的電話通話期間，注視着前方。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
 
 喜馬拉雅山脈西部所有12宗與山體滑坡及雪崩有關的死亡個案，均在過去48小時內通報。
 
@@ -690,7 +736,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 「我在 Instagram 看到一個迷因說，塔羅比心理治療便宜，我覺得這幾乎總結了一切，」倫敦大學金匠學院（Goldsmiths, University of London）媒體與傳播講師、塔羅與 AI 研究共同作者瓦娜·戈布洛特博士（Dr Vana Goblot）分析。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2bc6%2Flive%2Fddbbdb20-0297-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>2026年12月27日，一名男孩在古巴哈瓦那騎單車</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4e43%2Flive%2Fd76fb1e0-0299-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>2026年12月28日，美國國防部長皮特·赫格塞斯表示，美軍F-35隱形戰機對古巴發動打擊後，位於哈瓦那的一座古巴海軍基地內，一個倉庫冒出滾滾濃煙。</em></p>
 
 她向BBC解釋，新冠疫情帶來的不穩定，可能是態度轉向這些較非傳統實踐的部分原因。「我們活在非常不確定的時代——真相價值正在侵蝕的時代」。
 
@@ -794,7 +840,9 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 記者會由東德電視台現場直播，消息迅速傳遍東西德。當有人問他，民眾何時可以開始申請前往西德時，他翻查手上的文件，隨即脫口而出：「Unverzüglich」——「立即」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4e43%2Flive%2Fd76fb1e0-0299-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>2026年12月28日，美國國防部長皮特·赫格塞斯表示，美軍F-35隱形戰機對古巴發動打擊後，位於哈瓦那的一座古巴海軍基地內，一個倉庫冒出滾滾濃煙。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
 
 不久後，數以千計東德居民開始湧向邊境檢查站。
 
@@ -926,8 +974,6 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 法院公開文件顯示，俄羅斯聯邦安全局（FSB）濱海邊疆區邊防部門在網絡監察期間發現影片，隨後將材料移交檢察機關。法院委託符拉迪沃斯托克國立大學的專家分析，認為影片傳播對俄羅斯人的負面刻板印象，並試圖透過歷史領土問題激發中國人的民族情緒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2bc6%2Flive%2Fddbbdb20-0297-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>2026年12月27日，一名男孩在古巴哈瓦那騎單車</em></p>
-
 男子在庭上承認違規並表示悔意，但強調自己只是引用歷史資料，並尊重俄羅斯法律。法院將其認錯及悔意列為從輕處罰因素。
 
 值得注意的是，影片並非發布於俄羅斯社交平台，而是在中國廣泛使用的微信。微信既是私人通訊及熟人社交工具，也設有公開發布內容的功能。法院文件指出，涉案影片可供不特定人數觀看，因此認定其屬於公開傳播，而非私人通訊。
@@ -1004,7 +1050,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 酸辣的泡菜、色彩繽紛的韓式拌飯，以及鮮嫩多汁的韓式烤肉，憑藉韓劇和Netflix《黑白大廚》等節目風靡全球，但在韓國本土，情況卻截然不同。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2bc6%2Flive%2Fddbbdb20-0297-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>2026年12月27日，一名男孩在古巴哈瓦那騎單車</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4e43%2Flive%2Fd76fb1e0-0299-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>2026年12月28日，美國國防部長皮特·赫格塞斯表示，美軍F-35隱形戰機對古巴發動打擊後，位於哈瓦那的一座古巴海軍基地內，一個倉庫冒出滾滾濃煙。</em></p>
 
 數十年的經濟增長重塑了韓國的餐飲業，也令那些塑造韓國飲食特色的獨特烹飪傳統愈來愈難以延續。
 
@@ -1120,7 +1166,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到回覆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2bc6%2Flive%2Fddbbdb20-0297-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>2026年12月27日，一名男孩在古巴哈瓦那騎單車</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4e43%2Flive%2Fd76fb1e0-0299-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>2026年12月28日，美國國防部長皮特·赫格塞斯表示，美軍F-35隱形戰機對古巴發動打擊後，位於哈瓦那的一座古巴海軍基地內，一個倉庫冒出滾滾濃煙。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F13ea%2Flive%2Feaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp&q=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
 
@@ -1413,8 +1459,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
 
 美國總統特朗普尚未表明會否簽署這項法案。BBC新聞網已就特朗普的簽署計劃聯絡白宮。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4d6e%2Flive%2Fd67dca10-0294-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，美國總統特朗普在美國佛羅里達州棕櫚灘的海湖莊園參與北美防空司令部（NORAD）平安夜追蹤聖誕老人活動的電話通話期間，注視着前方。</em></p>
 
 《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
 
@@ -1730,8 +1774,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 不過，相關規定多年來未有嚴格執行。2018年有內地媒體 報導 ，當時記者假裝無證司機向網約車平台客服查詢登記流程，獲告知沒有證件也可以在平台接單，甚至有客服提醒司機避開機場、車站等有交通人員執法的地方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2bc6%2Flive%2Fddbbdb20-0297-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>2026年12月27日，一名男孩在古巴哈瓦那騎單車</em></p>
-
 近年隨着就業市場變化，網約車行業及司機數量持續增加，市場供需失衡的問題亦逐漸浮現。大眾交通董事長楊國平2025年提交的人大建議中提到，上海網約車車輛運輸證達8.9萬張，但每日均實際營運車輛約11.3萬輛，相差約2.4萬輛。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21db%2Flive%2F990e7180-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2026年10月11日，在中國上海的一處地鐵站內，乘客經過「滴滴豪華車」（DiDi Premier）的宣傳廣告。</em></p>
@@ -1855,8 +1897,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1821%2Flive%2Fc1b49350-002a-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>新華社微博截圖（24/12/2026）</em></p>
 
 1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2bc6%2Flive%2Fddbbdb20-0297-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>2026年12月27日，一名男孩在古巴哈瓦那騎單車</em></p>
 
 雖然中國軍隊的傷亡遠高於美軍，但聯合國軍最終在中國軍隊的攻勢下撤向朝鮮東北部，並於1950年12月24日從興南港撤離，史稱「興南大撤退」。
 
@@ -2780,6 +2820,8 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4d6e%2Flive%2Fd67dca10-0294-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，美國總統特朗普在美國佛羅里達州棕櫚灘的海湖莊園參與北美防空司令部（NORAD）平安夜追蹤聖誕老人活動的電話通話期間，注視着前方。</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
+
 她說：「這些證據足以證明，牠們是不同的物種，擁有另一條獨立的演化分支。」
 
 2026年，諾加萊斯－阿斯庫蘭茲及其團隊發表研究報告，指出蒂爾卡約虎貓早在140萬年前，已經演化成一個獨立物種。
@@ -2907,8 +2949,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 如今，日本正爭取讓其溫泉文化獲聯合國教科文組織（UNESCO）列入非物質文化遺產名錄。與此同時，鐵輪的旅館經營者和養生業者正嘗試以新方式調整「湯治」，讓這項傳統適應現代生活。
 
 數百年來，鐵輪沸騰的泥漿池和灼熱的蒸氣噴口一直令人畏懼，被稱為「地獄」。根據當地傳說，一名佛教僧侶約在1276年降服了這些狂野的地熱水域，將鐵輪變成一處讓人享受溫泉療養的避世之地。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4d6e%2Flive%2Fd67dca10-0294-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，美國總統特朗普在美國佛羅里達州棕櫚灘的海湖莊園參與北美防空司令部（NORAD）平安夜追蹤聖誕老人活動的電話通話期間，注視着前方。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46e0%2Flive%2F8c699da0-008c-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>日本大分縣別府市的海地獄溫泉（Umi Jigoku），藍天下可見木製釣竿和鳥居</em></p>
 

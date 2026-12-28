@@ -1,3 +1,37 @@
+### 美军对古巴的空袭由F-35战机执行
+
+*2026-12-28 09:11｜古莉*
+
+美国总统唐纳德·特朗普周一表示，美国对古巴的一处军事设施发动了“精准”打击。五角大楼表示F-35战机执行了这次打击任务。在首都哈瓦那，一名法新社记者于周一清晨听到了六声爆炸声。此刻华盛顿方面正向古巴政府施压，要求其下台。
+
+发表时间： 28/12/2026 - 10:11
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0e02ded4-b345-11f1-b302-2b7cd267a8ec/w:1024/p:16x9/000-B9AD7JJ.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：美国F-35隐形战斗机。</em></p>
+
+资料图片：美国F-35隐形战斗机。 AFP - MANDEL NGAN
+
+唐纳德·特朗普在“真相社交”（Truth Social）上发布的一条消息中写道：“根据我的指示，美国武装部队和美国南方司令部对古巴发动了一次精准打击，以摧毁其重要的进攻性无人机和导弹计划”。
+
+唐纳德·特朗普在一篇帖文中宣布：“我们摧毁了哈瓦那港的军事设施和船厂，古巴政权之前在此制造、组装和测试各种攻击型无人机”。
+
+美国国务卿马可·鲁比奥则在其X账号上表示，古巴的无人机计划对美国的“国家安全构成威胁”。
+
+据五角大楼负责人皮特·赫格塞斯称，此次空袭是由F-35战斗机实施的。他在X平台上表示：“古巴军队知道，任何反击都将遭遇压倒性的力量打击”。
+
+特朗普表示：“我们对古巴的打击取得了全面成功，所有数量众多的进攻性武器均已被清除并摧毁”。
+
+数周以来，美国媒体一直在讨论美国总统可能下令发动一场旨在推翻古巴共产党政府的行动。
+
+法新社周六对飞行数据进行的分析显示，近日至少有22架加油机被调遣至紧邻古巴的佛罗里达州。
+
+在特朗普宣布这一消息的几小时前，古巴外交部长布鲁诺·罗德里格斯曾表示，古巴拥有抵御美国侵略的“合法权利”。
+
+他在在X平台上表示，古巴“是一个爱好和平的国家”，但它“有权捍卫其人民、主权和独立”。
+
+標籤：美国、古巴、国际
+
+
+---
 ### 泰国总理到香港车公庙拜神祈福
 
 *2026-12-28 08:21｜香港特约记者 麦燕庭*
@@ -196,42 +230,6 @@ Presidential election, in Belgrade REUTERS - Marko Djurica
 
 
 ---
-### 芬兰警方确认日前击落的飞行物为俄罗斯Kh-101巡航导弹
-
-*2026-12-27 21:29｜安娜*
-
-芬兰警方周日（12月27日）宣布，技术调查结果证实，芬兰23日在本国领空击落的不明飞行物确为俄罗斯Kh-101型巡航导弹。
-
-发表时间： 27/12/2026 - 22:29
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/921c46a6-023c-11f2-8823-c96e65c7c051/w:1024/p:16x9/2026-12-26T113322Z-2073512150-RC2NFPAHT0MB-RTRMADP-3-UKRAINE-CRISIS-FINLAND.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Conscripts from the Kainuu Brigade guard a roadblock in the Havukkamaki area in Pyhajarvi</em></p>
-
-Conscripts from the Kainuu Brigade guard a roadblock in the Havukkamaki area in Pyhajarvi via REUTERS - Timo Heikkala
-
-12月23日，这枚携带炸药的导弹从俄罗斯进入芬兰领空。芬兰空军出动F/A-18“大黄蜂”战斗机，对其追踪35分钟后，在芬兰中部皮海耶尔维地区将其拦截击落。
-
-初步调查结果显示，这枚导弹当时正朝位于哈帕耶尔维市的一座弹药库方向飞行。这座弹药库距离导弹在森林深处被击落的地点约40公里。
-
-芬兰空军司令赫拉宁表示，在导弹进入芬兰领空之前，芬兰当局已收到俄罗斯圣彼得堡地区空中交通管制部门发出的通报。
-
-目前，芬兰警方与边防部门正联合展开初步调查。
-
-芬兰警方在一份声明中表示：“根据有关部门在导弹坠落现场联合开展的技术鉴定，目前可以确认，2026年12月23日进入芬兰领空的导弹为俄罗斯Kh-101型巡航导弹。”
-
-调查人员还在设法查明导弹所携带炸药的种类和数量，以及导弹原定飞往的目的地。
-
-芬兰警官萨尔米宁表示：“在导弹坠落现场找到的电子元件对调查至关重要。我们目前正在分析现场收集的物证，以确定能够从这些电子元件中提取哪些信息。”他强调，这项调查工作将需要较长时间。
-
-芬兰边防部门目前与俄罗斯边防部门保持定期联系。
-
-在这起事件发生两天后，芬兰当局怀疑俄罗斯再次侵犯其领空，此次涉嫌侵犯芬兰领空的是一架俄罗斯军用飞机，事发地点位于波罗的海波尔沃附近海域。
-
-芬兰一直坚定支持乌克兰，与俄罗斯拥有长达1340公里的共同边界。在俄罗斯入侵乌克兰后，芬兰于2023年加入北约。今
-
-標籤：芬兰、俄罗斯、军事、欧洲
-
-
----
 ### 以色列反政府示威酿暴动 总理成立专案小组因应
 
 *2026-12-28 07:32｜RFI - 法国国际广播电台*
@@ -386,6 +384,42 @@ Conscripts from the Kainuu Brigade guard a roadblock in the Havukkamaki area in 
 
 
 ---
+### 芬兰警方确认日前击落的飞行物为俄罗斯Kh-101巡航导弹
+
+*2026-12-27 21:29｜安娜*
+
+芬兰警方周日（12月27日）宣布，技术调查结果证实，芬兰23日在本国领空击落的不明飞行物确为俄罗斯Kh-101型巡航导弹。
+
+发表时间： 27/12/2026 - 22:29
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/921c46a6-023c-11f2-8823-c96e65c7c051/w:1024/p:16x9/2026-12-26T113322Z-2073512150-RC2NFPAHT0MB-RTRMADP-3-UKRAINE-CRISIS-FINLAND.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Conscripts from the Kainuu Brigade guard a roadblock in the Havukkamaki area in Pyhajarvi</em></p>
+
+Conscripts from the Kainuu Brigade guard a roadblock in the Havukkamaki area in Pyhajarvi via REUTERS - Timo Heikkala
+
+12月23日，这枚携带炸药的导弹从俄罗斯进入芬兰领空。芬兰空军出动F/A-18“大黄蜂”战斗机，对其追踪35分钟后，在芬兰中部皮海耶尔维地区将其拦截击落。
+
+初步调查结果显示，这枚导弹当时正朝位于哈帕耶尔维市的一座弹药库方向飞行。这座弹药库距离导弹在森林深处被击落的地点约40公里。
+
+芬兰空军司令赫拉宁表示，在导弹进入芬兰领空之前，芬兰当局已收到俄罗斯圣彼得堡地区空中交通管制部门发出的通报。
+
+目前，芬兰警方与边防部门正联合展开初步调查。
+
+芬兰警方在一份声明中表示：“根据有关部门在导弹坠落现场联合开展的技术鉴定，目前可以确认，2026年12月23日进入芬兰领空的导弹为俄罗斯Kh-101型巡航导弹。”
+
+调查人员还在设法查明导弹所携带炸药的种类和数量，以及导弹原定飞往的目的地。
+
+芬兰警官萨尔米宁表示：“在导弹坠落现场找到的电子元件对调查至关重要。我们目前正在分析现场收集的物证，以确定能够从这些电子元件中提取哪些信息。”他强调，这项调查工作将需要较长时间。
+
+芬兰边防部门目前与俄罗斯边防部门保持定期联系。
+
+在这起事件发生两天后，芬兰当局怀疑俄罗斯再次侵犯其领空，此次涉嫌侵犯芬兰领空的是一架俄罗斯军用飞机，事发地点位于波罗的海波尔沃附近海域。
+
+芬兰一直坚定支持乌克兰，与俄罗斯拥有长达1340公里的共同边界。在俄罗斯入侵乌克兰后，芬兰于2023年加入北约。今
+
+標籤：芬兰、俄罗斯、军事、欧洲
+
+
+---
 ### 要闻分析 - 哈利·波特新剧圣诞节在全球100个国家同步推出，中国观众却还要再等一等
 
 *2026-12-27 21:36*
@@ -460,7 +494,7 @@ DeepSeek也已公开针对华为昇腾芯片进行优化的部分软件源代码
 
 发表时间： 27/12/2026 - 22:23 更改时间： 27/12/2026 - 22:24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc91efac8-023b-11f2-923e-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-02T192021Z-660597006-RC2VZOA8VCDC-RTRMADP-3-FRANCE-NETHERLANDS.jpg&q=75"></div><p align="center"><em>France's President Emmanuel Macron welcomes Dutch Prime Minister Rob Jetten at The Elysee Presidential Palace in Paris</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c91efac8-023b-11f2-923e-c96e65c7c051/w:1024/p:16x9/2026-12-02T192021Z-660597006-RC2VZOA8VCDC-RTRMADP-3-FRANCE-NETHERLANDS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>France's President Emmanuel Macron welcomes Dutch Prime Minister Rob Jetten at The Elysee Presidential Palace in Paris</em></p>
 
 France's President Emmanuel Macron welcomes Dutch Prime Minister Rob Jetten at The Elysee Presidential Palace in Paris via REUTERS - LUDOVIC MARIN
 
@@ -522,7 +556,7 @@ US President Donald Trump and first lady Melania Trump talk to members of the US
 
 发表时间： 27/12/2026 - 22:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F212f9488-023d-11f2-be68-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T160818Z-1008792115-RC2GAPA9EK58-RTRMADP-3-GM-CHINA-SUPPLY-CHAIN.jpg&q=75"></div><p align="center"><em>Engines assembled are pictured as they make their way through the assembly line at the General Motors (GM) manufacturing plant in Spring Hill</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/212f9488-023d-11f2-be68-93f4f5b28d02/w:1024/p:16x9/2026-12-18T160818Z-1008792115-RC2GAPA9EK58-RTRMADP-3-GM-CHINA-SUPPLY-CHAIN.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Engines assembled are pictured as they make their way through the assembly line at the General Motors (GM) manufacturing plant in Spring Hill</em></p>
 
 Engines assembled are pictured as they make their way through the assembly line at the General Motors (GM) manufacturing plant in Spring Hill REUTERS - Harrison McClary
 
@@ -636,7 +670,7 @@ BHV总裁卡尔-斯特凡纳·科唐丹（Karl-Stéphane Cottendin）称：“BH
 
 发表时间： 27/12/2026 - 16:58
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ef1a2a32-020d-11f2-ac7d-b345180e84f4/w:1024/p:16x9/AP26361513523062.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月27日星期日，在黎巴嫩贝鲁特南郊达希耶（Dahiyeh），蒙面真主党人围在高级指挥官哈吉·阿布·伊萨（Hajj Abu Issa 真名穆罕默德·阿里·沙拉夫）的灵柩旁。伊萨在前一天的以色列袭击中丧生。（美联社照片/Hussein Malla）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fef1a2a32-020d-11f2-ac7d-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26361513523062.jpg&q=75"></div><p align="center"><em>2026年12月27日星期日，在黎巴嫩贝鲁特南郊达希耶（Dahiyeh），蒙面真主党人围在高级指挥官哈吉·阿布·伊萨（Hajj Abu Issa 真名穆罕默德·阿里·沙拉夫）的灵柩旁。伊萨在前一天的以色列袭击中丧生。（美联社照片/Hussein Malla）</em></p>
 
 2026年12月27日星期日，在黎巴嫩贝鲁特南郊达希耶（Dahiyeh），蒙面真主党人围在高级指挥官哈吉·阿布·伊萨（Hajj Abu Issa 真名穆罕默德·阿里·沙拉夫）的灵柩旁。伊萨在前一天的以色列袭击中丧生。（美联社照片/Hussein Malla） AP Photo/Hussein Malla - Hussein Malla
 
@@ -668,7 +702,7 @@ BHV总裁卡尔-斯特凡纳·科唐丹（Karl-Stéphane Cottendin）称：“BH
 
 发表时间： 27/12/2026 - 16:32
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5c27fe32-020a-11f2-ace3-216aed18483f/w:1024/p:16x9/AP26360673785973.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月26日星期六夜，在以色列特拉维夫，右翼示威者挥舞着以色列国旗，抗议阿拉伯各党支持的加迪·艾森科特（Gadi Eisenkot）政府。（美联社照片/Ariel Schalit）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5c27fe32-020a-11f2-ace3-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26360673785973.jpg&q=75"></div><p align="center"><em>2026年12月26日星期六夜，在以色列特拉维夫，右翼示威者挥舞着以色列国旗，抗议阿拉伯各党支持的加迪·艾森科特（Gadi Eisenkot）政府。（美联社照片/Ariel Schalit）</em></p>
 
 2026年12月26日星期六夜，在以色列特拉维夫，右翼示威者挥舞着以色列国旗，抗议阿拉伯各党支持的加迪·艾森科特（Gadi Eisenkot）政府。（美联社照片/Ariel Schalit） AP Photo/Ariel Schalit - Ariel Schalit
 
@@ -718,7 +752,7 @@ BHV总裁卡尔-斯特凡纳·科唐丹（Karl-Stéphane Cottendin）称：“BH
 
 发表时间： 27/12/2026 - 15:14
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6edf2edc-f225-11f1-8045-7347ce762d59/w:1024/p:16x9/AP26341080024056.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在这张截取自菲律宾海岸警卫队提供的视频画面中，2026年12月5日（周六），在存在争议的南海海域，一艘中国海警船正向菲律宾海岸警卫队的“特蕾莎·马格巴努阿”号（BRP Teresa Magbanua）发射高压水炮。（图片来源：菲律宾海岸警卫队，经由美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6edf2edc-f225-11f1-8045-7347ce762d59%2Fw%3A1024%2Fp%3A16x9%2FAP26341080024056.jpg&q=75"></div><p align="center"><em>在这张截取自菲律宾海岸警卫队提供的视频画面中，2026年12月5日（周六），在存在争议的南海海域，一艘中国海警船正向菲律宾海岸警卫队的“特蕾莎·马格巴努阿”号（BRP Teresa Magbanua）发射高压水炮。（图片来源：菲律宾海岸警卫队，经由美联社）</em></p>
 
 在这张截取自菲律宾海岸警卫队提供的视频画面中，2026年12月5日（周六），在存在争议的南海海域，一艘中国海警船正向菲律宾海岸警卫队的“特蕾莎·马格巴努阿”号（BRP Teresa Magbanua）发射高压水炮。（图片来源：菲律宾海岸警卫队，经由美联社） Philippine Coast Guard via AP
 
@@ -743,36 +777,6 @@ Stratbase执行长曼希特（Dindo Manhit）表示，调查结果反映出民�
 另一方面，菲律宾军方也表示，12月1日至7日期间，在南海菲律宾声索的4座地物周边海域，包括仁爱暗沙、民主礁（中方称黄岩岛）、仙宾暗沙及中业岛，监测到26艘中国海军及海警的船舰。
 
 標籤：菲律宾、美国、南中国海、国际
-
-
----
-### 卢秀燕展开「听台湾之旅」启动2028总统大选布局 强调唯有在野蓝白整合才有机会
-
-*2026-12-27 14:23｜更新：2026-12-27 14:26｜台北特约记者 陈筱涵*
-
-台湾前台中市长卢秀燕被视为蓝营挑战2028热门人选，她在26日展开全台「听台湾之旅」，首站来到基隆接着隔天到苗栗。此举被视为是卢秀燕总统大选布局的起手式。不过，知情人士表示国民党内弥漫焦虑气氛，卢秀燕至今也未在党内取得定于一尊的地位。
-
-发表时间： 27/12/2026 - 15:23 更改时间： 27/12/2026 - 15:26
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f095e0c0-0200-11f2-ae55-c96e65c7c051/w:1024/p:16x9/1200x900-wmky-0-C20261225000183.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>前台中市长卢秀燕（中）12月26日展开全台「听台湾之旅」，首站来到基隆。此举被视为是卢秀燕总统大选布局的起手式。</em></p>
-
-前台中市长卢秀燕（中）12月26日展开全台「听台湾之旅」，首站来到基隆。此举被视为是卢秀燕总统大选布局的起手式。 © 台湾中央社
-
-刚卸任的台中市长卢秀燕被视为蓝营挑战2028热门人选，她在26日展开全台「听台湾之旅」。此举被视为是卢秀燕总统大选布局的起手式，虽然目前她仍未松口。
-
-卢秀燕表示，距离2028总统和立委选举仅剩一年多，时间非常急迫。她强调，国民党如果要重返执政，有几件事情很重要，第一就是要了解台湾所有民意的发展，掌握民意，才有重返执政的机会。其次就是要团结，包括党内的团结，也包括在野党的团结。第三就是勇敢，在民进党主政之下，包含滥用司法或者很多行政上的干预等，所以大家都要勇敢。
-
-她也重申，个人是长期主张蓝白合的，这几年不管在选举或是在执行的政务上。她认为蓝白合、在野整合绝对是一条正确的道路。不过在野整合并不容易，外界很容易见缝插针，所以需要有非常坚定的决定，才能够走得下去。
-
-然而，对此资深媒体人黄光芹分析，目前国民党内弥漫焦虑气氛，就连卢秀燕本人也不例外。她观察侯友宜近期的发言，侯友宜虽然说现阶段想先休息，却始终未把话说死，加上向政坛人士求证的消息，她认为侯友宜应该会出来参选2028总统大选。
-
-另外，卢秀燕至今尚未在国民党内取得定于一尊的地位。黄光芹表示，卢秀燕卸任后立即展开全台倾听及拜会行程，甚至提前公布访美计画。按照过往政治人物布局总统大选的惯例，访美通常是压轴行程，卢秀燕却迫不及待对外释出相关消息。卢秀燕的焦虑可能来自尚未获得党内一致支持。
-
-《美丽岛电子报》日前公布12月国政民调，谈及2028年总统大选时，点名台北市长蒋万安、立法院长韩国瑜、国民党主席郑丽文与卢秀燕和侯友宜等人，对决总统赖清德的胜算。对此，文化大学教授钮则勋在社群平台上分析，侯友宜跟卢秀燕将最有可能代表蓝营出战。
-
-卢秀燕的「听台湾之旅」在26日启航，第一站就是她的家乡基隆，卢秀燕与市长谢国梁和立委林沛祥及几位议员会面相谈。 27日第二站则抵达苗栗，拜会苗栗县长钟东锦与议长李文斌，并参与当地活动及苗栗耶诞城开幕式。卢秀燕计画走访全台各县市，且拜会对象不限于蓝白阵营，也会尽可能与绿营县市首长及各界交流。
-
-標籤：台湾、政治、选举、港台
 
 
 ---
@@ -944,6 +948,36 @@ The USS Hershel "Woody" Williams at sea near the coast of Cuba, December 24, 202
 
 
 ---
+### 卢秀燕展开「听台湾之旅」启动2028总统大选布局 强调唯有在野蓝白整合才有机会
+
+*2026-12-27 14:23｜更新：2026-12-27 14:26｜台北特约记者 陈筱涵*
+
+台湾前台中市长卢秀燕被视为蓝营挑战2028热门人选，她在26日展开全台「听台湾之旅」，首站来到基隆接着隔天到苗栗。此举被视为是卢秀燕总统大选布局的起手式。不过，知情人士表示国民党内弥漫焦虑气氛，卢秀燕至今也未在党内取得定于一尊的地位。
+
+发表时间： 27/12/2026 - 15:23 更改时间： 27/12/2026 - 15:26
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff095e0c0-0200-11f2-ae55-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F1200x900-wmky-0-C20261225000183.jpg&q=75"></div><p align="center"><em>前台中市长卢秀燕（中）12月26日展开全台「听台湾之旅」，首站来到基隆。此举被视为是卢秀燕总统大选布局的起手式。</em></p>
+
+前台中市长卢秀燕（中）12月26日展开全台「听台湾之旅」，首站来到基隆。此举被视为是卢秀燕总统大选布局的起手式。 © 台湾中央社
+
+刚卸任的台中市长卢秀燕被视为蓝营挑战2028热门人选，她在26日展开全台「听台湾之旅」。此举被视为是卢秀燕总统大选布局的起手式，虽然目前她仍未松口。
+
+卢秀燕表示，距离2028总统和立委选举仅剩一年多，时间非常急迫。她强调，国民党如果要重返执政，有几件事情很重要，第一就是要了解台湾所有民意的发展，掌握民意，才有重返执政的机会。其次就是要团结，包括党内的团结，也包括在野党的团结。第三就是勇敢，在民进党主政之下，包含滥用司法或者很多行政上的干预等，所以大家都要勇敢。
+
+她也重申，个人是长期主张蓝白合的，这几年不管在选举或是在执行的政务上。她认为蓝白合、在野整合绝对是一条正确的道路。不过在野整合并不容易，外界很容易见缝插针，所以需要有非常坚定的决定，才能够走得下去。
+
+然而，对此资深媒体人黄光芹分析，目前国民党内弥漫焦虑气氛，就连卢秀燕本人也不例外。她观察侯友宜近期的发言，侯友宜虽然说现阶段想先休息，却始终未把话说死，加上向政坛人士求证的消息，她认为侯友宜应该会出来参选2028总统大选。
+
+另外，卢秀燕至今尚未在国民党内取得定于一尊的地位。黄光芹表示，卢秀燕卸任后立即展开全台倾听及拜会行程，甚至提前公布访美计画。按照过往政治人物布局总统大选的惯例，访美通常是压轴行程，卢秀燕却迫不及待对外释出相关消息。卢秀燕的焦虑可能来自尚未获得党内一致支持。
+
+《美丽岛电子报》日前公布12月国政民调，谈及2028年总统大选时，点名台北市长蒋万安、立法院长韩国瑜、国民党主席郑丽文与卢秀燕和侯友宜等人，对决总统赖清德的胜算。对此，文化大学教授钮则勋在社群平台上分析，侯友宜跟卢秀燕将最有可能代表蓝营出战。
+
+卢秀燕的「听台湾之旅」在26日启航，第一站就是她的家乡基隆，卢秀燕与市长谢国梁和立委林沛祥及几位议员会面相谈。 27日第二站则抵达苗栗，拜会苗栗县长钟东锦与议长李文斌，并参与当地活动及苗栗耶诞城开幕式。卢秀燕计画走访全台各县市，且拜会对象不限于蓝白阵营，也会尽可能与绿营县市首长及各界交流。
+
+標籤：台湾、政治、选举、港台
+
+
+---
 ### 巴黎标志性百货商店BHV在营业170年后永久关门
 
 *2026-12-27 12:55｜古莉*
@@ -1033,32 +1067,6 @@ Des panneaux d'affichage de campagne électorale du candidat à la présidence R
 今井的辩护律师于12月14日向莫斯科市法院提出申诉，对莫斯科列福尔托沃区法院将今井记者的羁押期限延长至明年3月13日的决定表示不服。该称，相关审理预计将在新年之后进行。
 
 標籤：日本、俄罗斯、国际
-
-
----
-### 中国50多家第三方支付机构遭黑客AI入侵，有企业损失数百万元
-
-*2026-12-27 09:08｜更新：2026-12-27 09:18｜林兰*
-
-路透社报道，中国财经媒体《财新》周六（12月26日）援引业内消息称，黑客利用人工智能技术，入侵中国50多家第三方支付机构的结算账户，个别企业账户资金被盗划数百万元人民币。
-
-发表时间： 27/12/2026 - 10:08 更改时间： 27/12/2026 - 10:18
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2eea108a-01d4-11f2-9ff2-216aed18483f/w:1024/p:16x9/2026-12-11T074304Z-1370663693-RC2K8OACWEQM-RTRMADP-3-CYBERSECURITY-BORDER.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>路透社黑客网络攻击图片</em></p>
-
-路透社黑客网络攻击图片 REUTERS - Dado Ruvic
-
-业内消息人士表示，此轮攻击发生在周四晚间。攻击者利用企业内部管理系统中的安全漏洞，修改系统代码，向银行发送转账指令。
-
-报道说，这是自9月底全球金融系统遭遇AI辅助网络攻击浪潮以来，中国大陆发生的首起同类事件。
-
-《财新》指出，企业支付机构与网上银行系统之间的连接，大多依赖金蝶国际、用友网络等企业管理软件。 路透未能联系到上述公司对此置评。
-
-一名支付行业人士表示，其内部团队预计周末可能再次发生其他类似攻击。
-
-报道引述另一业内人士称，金融监管部门已于周五发出警示，要求各机构加强安全防护，以应对日益增长的网络安全威胁。
-
-標籤：中国、网络袭击、人工智能
 
 
 ---
@@ -1374,6 +1382,32 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 
 ---
+### 中国50多家第三方支付机构遭黑客AI入侵，有企业损失数百万元
+
+*2026-12-27 09:08｜更新：2026-12-27 09:18｜林兰*
+
+路透社报道，中国财经媒体《财新》周六（12月26日）援引业内消息称，黑客利用人工智能技术，入侵中国50多家第三方支付机构的结算账户，个别企业账户资金被盗划数百万元人民币。
+
+发表时间： 27/12/2026 - 10:08 更改时间： 27/12/2026 - 10:18
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2eea108a-01d4-11f2-9ff2-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-11T074304Z-1370663693-RC2K8OACWEQM-RTRMADP-3-CYBERSECURITY-BORDER.jpg&q=75"></div><p align="center"><em>路透社黑客网络攻击图片</em></p>
+
+路透社黑客网络攻击图片 REUTERS - Dado Ruvic
+
+业内消息人士表示，此轮攻击发生在周四晚间。攻击者利用企业内部管理系统中的安全漏洞，修改系统代码，向银行发送转账指令。
+
+报道说，这是自9月底全球金融系统遭遇AI辅助网络攻击浪潮以来，中国大陆发生的首起同类事件。
+
+《财新》指出，企业支付机构与网上银行系统之间的连接，大多依赖金蝶国际、用友网络等企业管理软件。 路透未能联系到上述公司对此置评。
+
+一名支付行业人士表示，其内部团队预计周末可能再次发生其他类似攻击。
+
+报道引述另一业内人士称，金融监管部门已于周五发出警示，要求各机构加强安全防护，以应对日益增长的网络安全威胁。
+
+標籤：中国、网络袭击、人工智能
+
+
+---
 ### 特朗普考虑对古巴动武 美军近20架空中加油机向佛罗里达州集结
 
 *2026-12-26 21:17｜安娜*
@@ -1382,7 +1416,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 26/12/2026 - 22:17
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bbdaaf26-0171-11f2-b906-216aed18483f/w:1024/p:16x9/2026-12-25T025415Z-1611013935-RC2MEPAX6JI4-RTRMADP-3-USA-TRUMP.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>US President Donald Trump and first lady Melania Trump talk to members of the US Military via a virtual call on Christmas Eve at Mar-a-Lago in Palm Beach</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbbdaaf26-0171-11f2-b906-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-25T025415Z-1611013935-RC2MEPAX6JI4-RTRMADP-3-USA-TRUMP.jpg&q=75"></div><p align="center"><em>US President Donald Trump and first lady Melania Trump talk to members of the US Military via a virtual call on Christmas Eve at Mar-a-Lago in Palm Beach</em></p>
 
 US President Donald Trump and first lady Melania Trump talk to members of the US Military via a virtual call on Christmas Eve at Mar-a-Lago in Palm Beach REUTERS - Nathan Howard
 
@@ -1428,7 +1462,7 @@ US President Donald Trump and first lady Melania Trump talk to members of the US
 
 发表时间： 26/12/2026 - 22:21
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/256e28a6-fdf7-11f1-96f7-b345180e84f4/w:1024/p:16x9/2026-12-21T091813Z-1069635771-RC2AAPAUOQIR-RTRMADP-3-UKRAINE-CRISIS-POLAND-RUSSIA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Anti-tank barriers on Poland's border with Russia</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F256e28a6-fdf7-11f1-96f7-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T091813Z-1069635771-RC2AAPAUOQIR-RTRMADP-3-UKRAINE-CRISIS-POLAND-RUSSIA.jpg&q=75"></div><p align="center"><em>Anti-tank barriers on Poland's border with Russia</em></p>
 
 Anti-tank barriers on Poland's border with Russia REUTERS - Kuba Stezycki
 
@@ -1606,7 +1640,7 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 发表时间： 26/12/2026 - 19:58
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/75f195ca-ebdb-11f1-acc1-1991d4929b54/w:1024/p:16x9/AP26285558238982.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年10月12日，民众参观巴黎车展上的比亚迪展位。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F75f195ca-ebdb-11f1-acc1-1991d4929b54%2Fw%3A1024%2Fp%3A16x9%2FAP26285558238982.jpg&q=75"></div><p align="center"><em>2026年10月12日，民众参观巴黎车展上的比亚迪展位。</em></p>
 
 2026年10月12日，民众参观巴黎车展上的比亚迪展位。 AP Photo/Thibault Camus - Thibault Camus
 
@@ -1641,30 +1675,6 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 特朗普此前曾表示，愿意考虑让中国汽车制造商在美国设厂生产汽车。美联社指出，这项表态与国会如今推动限制中国汽车的方向形成对比，也反映美中两国在科技及经济竞争下，汽车产业已成为双方角力的重要领域。
 
 標籤：美国、中美贸易战、政治
-
-
----
-### 德国数字化部长警告在人工智能领域依赖美国和中国
-
-*2026-12-26 18:56｜柏林特约记者 丹兰*
-
-据德国电视一台报道：在人工智能（AI）发展方面，美国和中国正以很快的速度向前推进。德国数字化部长卡斯滕·维尔德贝格（Karsten Wildberger）警告称，如果欧洲实施过多监管，就可能拖慢自身的发展步伐，进而失去竞争优势，并危及就业岗位。
-
-发表时间： 26/12/2026 - 19:56
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2286102c-f997-11f1-bbdb-c96e65c7c051/w:1024/p:16x9/2026-12-16T130012Z-476455841-RC2B6OAQ9T30-RTRMADP-3-AI-HEALTH-ANXIETY.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片</em></p>
-
-资料图片 REUTERS - Dado Ruvic
-
-维尔德贝格在接受《科隆城市报》（Kölner Stadt-Anzeiger）采访时表示：“我非常认真地看待人工智能所带来的风险。”但他同时指出，另一个风险是，欧洲在人工智能领域过度依赖美国或中国，从而危及欧洲的就业岗位。
-
-维尔德贝格指出，美国和中国在人工智能技术发展方面速度很快。为了不让欧洲与两国之间的差距进一步扩大，德国必须加快步伐，积极参与人工智能领域的价值创造。他警告说，德国不要因为过度监管而阻碍欧洲人工智能（AI）技术的发展。他表示：“我们因为过度监管，扼杀了许多创新。”德国必须亲自参与人工智能技术的研发。只有这样，“我们才能从中分享经济价值”。
-
-与此同时，维尔德贝格也呼吁制定具有国际约束力的规则。他认为，国际社会需要加强协调，并针对人工智能失去控制、自主行动，或者导致系统故障等情况制定相应规则。他表示：“世界不能变成一个巨大的试验场。”
-
-面对技术迅速发展的趋势，维尔德贝格建议年轻人选择手工业、护理行业或创意类职业。他认为，从长远来看，这些职业将保持相对稳定。人工智能虽然能够推动经济增长，但也会改变劳动力市场。对于一部分人来说，未来将更难适应这种变化。为了让学生更好地为未来做好准备，维尔德贝格呼吁加快人工智能在学校中的应用。他表示：“一位个性化的学习助手，可能比教师更能够根据每个学生的具体情况进行调整。”
-
-標籤：德国、政治
 
 
 ---

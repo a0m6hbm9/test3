@@ -1,3 +1,41 @@
+### AI demand drives Hong Kong's export growth
+
+*2026-12-28 17:14*
+
+Hong Kong’s external merchandise trade posted another month of strong year-on-year growth in November, with both e...
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883131_1_20261228165505.jpg?w=1200&ssl=1&quality=75"></div>
+
+A government spokesman attributes the strength of trade to sustained demand for AI-related electronic products. File photo: RTHK
+
+Hong Kong’s external merchandise trade posted another month of strong year-on-year growth in November, with both exports and imports climbing, government data showed on Monday. According to the Census and Statistics Department, exports rose 43.3 percent from a year earlier to HK$672.1 billion, slowing from October’s 65.6 percent increase. Imports increased 36.9 percent to HK$708.5 billion, after a 56.2 percent gain in October. The gap left a visible trade deficit of HK$36.4 billion, equivalent to 5.1 percent of the value of imports. For the first 11 months of the year as a whole, exports were up 47 percent from the same period in 2025, while imports rose 45.3 percent. The cumulative visible trade deficit stood at HK$475 billion, or 6.4 percent of imports. On a seasonally adjusted basis, exports rose seven percent in the three months ending November from the preceding three months, while imports increased 4.3 percent. Growth was broad-based, with November exports to Asia rising 44.1 percent. Exports to Mexico and the United States also surged, by 230.5 percent and 83.5 percent, respectively. Key export drivers included electrical machinery and parts, up 41.3 percent; office and automatic data processing machines, up 108.5 percent; and telecommunications equipment, up 56.8 percent. A government spokesman attributed the strength to sustained demand for AI-related electronic products and said robust global AI demand should continue to support trade. However, growth may ease due to high-base effects, and external uncertainties warrant close monitoring.
+
+
+---
+### Four hurt, one dead as blast collapses German building
+
+*2026-12-28 17:07*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883130_1_20261228165452.jpg?w=1200&ssl=1&quality=75"></div>
+
+Emergency responders sift through the remains of a building for survivors in Leverkusen. Photo: Reuters
+
+One person was killed and four injured after an explosion caused an apartment building to collapse in the western German city of Leverkusen early on Monday, public broadcaster WDR said, citing the country's state interior minister Herbert Reul. Around 300 emergency workers were searching the rubble for survivors, with several residents already pulled out alive and others still missing. The four-storey building in the city's Alkenrath district collapsed overnight after neighbours reported hearing a loud explosion, Bild newspaper reported. "It seems that the explosion happened from above, not below," Reul said at the scene, according to WDR. He cautioned against speculation about the reason for the collapse and the chances of finding survivors. Residents told WDR that the house had no gas connection and was connected to the district heating system. Rescue workers used sniffer dogs and picks to search through the wreckage by hand, while a crane was brought in to remove heavy concrete debris. Smoke continued to rise from the site of the collapse as neighbouring buildings were evacuated. Authorities said 15 people were registered at the building, but it remained unclear how many were inside when it collapsed. (Reuters)
+
+
+---
+### HK, Kospi bear brunt of losses from US chip concerns
+
+*2026-12-28 17:05*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883124_2_20261228170520.jpg?w=1200&ssl=1&quality=75"></div>
+
+The Hang Seng Index ended trading for Monday down 313 points, or 1.4 percent, at 22,383 in Hong Kong. File photo: RTHK
+
+Hong Kong shares fell the most in a month on Monday while mainland stocks edged lower as chip-curb worries and slowing industrial profit growth data weighed on risk appetite. The Hang Seng Index ended trading for the day down 313 points, or 1.4 percent, at 22,383 on turnover of HK$157.69 billion as the benchmark logged its worst day in a month. The tech index dropped 126 points, or 3.5 percent, to 3,495 while the China Enterprises Index fell 139 points, or 1.8 percent, to 7,609. On the mainland, the benchmark Shanghai Composite Index inched four points, or 0.11 percent, down to end at 3,553. The Shenzhen Component Index was 35 points, or 0.34 percent, lower at 10,274 while the ChiNext was up five points, or 0.23 percent, at 2,194. Turnover for the main Shanghai and Shenzhen markets amounted to about 1.13 trillion yuan, down from 1.23 trillion yuan on Friday. Fibre optic, wind power equipment and battery stocks led gains while precious metals, film and cinema, as well as real estate stocks were among the biggest losers. Market sentiment remains under pressure, with investors closely monitoring the fallout from sweeping US chip export controls and potential countermeasures from China. The losses came after US President Donald Trump said on Sunday he would allow a bill meant to curb China's access to advanced AI chips to become law without his signature, and warned that it would harm relations with Beijing. Hong Kong-listed chip and large language model shares led the decline. Z.AI tumbled 19 percent in its worst showing in five months while chipmaker SMIC dropped 5.2 percent to its lowest closing level in 18 months. Analysts said external headwinds, including the chip curbs and growing expectations for another US rate hike in January, dampened sentiment. "Reduced availability of overseas AI chips is, on one hand, slowing the pace of domestic computing infrastructure expansion, while on the other, it is altering market assumptions for supply chain orders and capital expenditure guidance," Nanhua Futures said in a note. In mainland A-shares, optical networking and telecommunication shares outperformed as data showed profits at makers of computers, communication equipment and other electronics jumped 103.1 percent in January-November, making electronics the strongest-performing sector. Cybersecurity shares including Topsec Technologies and Tongding Interconnection Information jumped by their daily upper limit of 10 percent after domestic media outlet Caixin reported that hackers using AI breached settlement accounts at more than 50 third-party payment firms in China. The startup board ChiNext Composite index rose 0.2 percent and Shanghai's tech-focused Star50 index was down 1.8 percent. In Tokyo, the Nikkei fell 297 points, or 0.49 percent, to close at 59,947, with losses of 1.07 percent for chip-testing equipment maker Advantest and 3.24 percent for memory chipmaker Kioxia. The broader Topix reversed course to end five points, or 0.14 percent, higher at 3,916. In Seoul, the Kospi ended down 107 points, or 2.05 percent, at 5,139, with falls of 2.72 percent for index heavyweights Samsung Electronics and 3.74 percent for SK Hynix. (Agencies)
+
+
+---
 ### HK ready for New Year's Eve border surge: CS
 
 *2026-12-28 16:38*
@@ -50,7 +88,7 @@ US President Donald Trump said on Monday that his country had struck military fa
 
 *2026-12-28 15:25*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883101_1_20261228141640.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883101_1_20261228141640.jpg?w=1200&ssl=1&quality=75"></div>
 
 The 80 birds were found in cages in the luggage of the mainland traveller. Photo courtesy of Information Services Department
 
@@ -62,7 +100,7 @@ Customs have seized 80 suspected illegally imported live birds at Lo Wu that hav
 
 *2026-12-28 15:07｜Robert Yeap*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883107_2_20261228150732.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883107_2_20261228150732.jpg?w=1200&ssl=1&quality=75"></div>
 
 The law draft wants AI development to be people-centred, serve the common good and bring benefits to humanity. File photo: AFP
 
@@ -74,7 +112,7 @@ A draft law on artificial intelligence was submitted to the nation's top legisla
 
 *2026-12-28 14:58*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883097_1_20261228133118.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883097_1_20261228133118.jpg?w=1200&ssl=1&quality=75"></div>
 
 Mainland residents working in the tech, health, legal, culture and education sectors may apply for multiple-entry visas as part of exchange activities. File photo: RTHK
 
@@ -98,7 +136,7 @@ A draft amendment to the Price Law was submitted on Monday to the 26th session o
 
 *2026-12-28 13:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883089_1_20261228124358.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883089_1_20261228124358.jpg?w=1200&ssl=1&quality=75"></div>
 
 A family of five heading to Hokkaido have prepared down jackets and snow boots for their trip. Photo: RTHK
 
@@ -136,7 +174,7 @@ Bangladesh's ousted prime minister Sheikh Hasina landed in India's Kolkata on Mo
 
 *2026-12-28 11:58*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883069_1_20261228105707.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883069_1_20261228105707.jpg?w=1200&ssl=1&quality=75"></div>
 
 Authorities say Po Pin Chau operations were smooth with the new arrangement. Photo courtesy of the Agriculture, Fisheries and Conservation Department
 
@@ -160,7 +198,7 @@ Three universities will be added to the aggregate list of eligible institutions 
 
 *2026-12-28 11:10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883064_2_20261228111053.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883064_2_20261228111053.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Hang Seng Index started 43 points, or 0.19 percent, lower at 22,653 in Hong Kong on Monday. File photo: RTHK
 
@@ -172,7 +210,7 @@ Asian stocks made a tentative start to the final week of the year on Monday as i
 
 *2026-12-28 10:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883063_1_20261228103550.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883063_1_20261228103550.jpg?w=1200&ssl=1&quality=75"></div>
 
 Tony Popovic was appointed head coach of the Socceroos in September 2024, replacing Graham Arnold. File photo: Reuters
 
@@ -186,7 +224,7 @@ Socceroos coach Tony Popovic quit on Monday to pursue an "opportunity in club fo
 
 India's West Bengal state promised to protect ousted former Bangladeshi prime minister Sheikh Hasina ahead of her p...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883040_1_20261228075010.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883040_1_20261228075010.jpg?w=1200&ssl=1&quality=75"></div>
 
 Protesters in Dhaka hold up torches as they shout slogans during a demonstration against plans by ousted Bangladeshi prime minister Sheikh Hasina to return home on Monday. Photo: Reuters
 
@@ -200,7 +238,7 @@ India's West Bengal state promised to protect ousted former Bangladeshi prime mi
 
 Yemen's Houthis said Saudi strikes killed 18 people at a market in Taiz province on Sunday, while government forces...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883039_1_20261228073908.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883039_1_20261228073908.jpg?w=1200&ssl=1&quality=75"></div>
 
 People ride in a car packed with luggage as they flee their neighbourhood amid advances by Houthi forces in Taiz, Yemen. Photo: Reuters
 
@@ -224,7 +262,7 @@ US Vice President JD Vance proposed direct talks with Iran earlier this month to
 
 *2026-12-28 07:26*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883037_1_20261228072636.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883037_1_20261228072636.jpg?w=1200&ssl=1&quality=75"></div>
 
 Recent US media reports said Washington was stepping up preparations for possible military action against Cuba, and a US Navy warship was filmed off the Cuban coast on Thursday. Photo: Scott Sanfilippo/ScottsCruises.com via Reuters
 
@@ -238,7 +276,7 @@ Cuban President Miguel Diaz-Canel on Sunday said Cuba does not want war but does
 
 The organisers of a concert in Cameroon's capital where 21 people were crushed to death have been arrested, the gov...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883036_1_20261228071159.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883036_1_20261228071159.jpg?w=1200&ssl=1&quality=75"></div>
 
 At least 21 people were killed in a stampede ahead of French rapper Tiakola's concert in Cameroon. Photo: Reuters
 
@@ -252,7 +290,7 @@ The organisers of a concert in Cameroon's capital where 21 people were crushed t
 
 Serbia's Radomir Saicic won a presidential race boycotted by the main opposition party and overshadowed by a deadly...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883035_1_20261228070519.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883035_1_20261228070519.jpg?w=1200&ssl=1&quality=75"></div>
 
 The student movement in Serbia has declared a sweeping victory for its candidate Radomir Saicic in the country's presidential election. Photo: Reuters
 
@@ -571,39 +609,3 @@ Heavy snow in Japan forced airlines to cancel more than 200 flights on Saturday,
 The observatory has warned that it will be very cold in the New Territories on Saturday night and Sunday morning. Photo: RTHK
 
 The observatory has issued a frost warning amid a cold snap that grips Hong Kong. The forecasters warned that ground frost is likely on Sunday morning on high ground or inland in the New Territories. Temperatures dropped to 10 to 12 degrees Celsius in the early hours of Saturday, with Tai Mo Shan recording a low of 1.1 degrees, according to the observatory. The cold weather warning, the third this winter, was issued on Friday. The strong monsoon signal has also been issued, with strong northerly winds expected. The minimum temperature on Saturday evening and Sunday morning will be about 9 degrees in the urban areas, and it'll be very cold in the New Territories, the observatory said. And it will remain cold on Monday morning before the mercury rebounds.
-
-
----
-### Public transport to get up to speed for Sunday influx
-
-*2026-12-26 16:45*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882908_1_20261226155000.jpg&q=75"></div>
-
-The Transport Department has advised the public to plan their journeys as early as possible. File photo: RTHK
-
-Public transport operators have been instructed to scale up their services and clear the queues more quickly ahead of Sunday’s expected peak in people returning to Hong Kong with the Christmas break drawing to a close. In line with the call by the Transport Department, the MTR will strengthen services on the East Rail line between Admiralty and Lo Wu and Lok Ma Chau stations, while the High Speed Rail will add short-haul trips. The Hong Kong-Zhuhai-Macao Bridge shuttle bus, commonly known as the Golden Bus, as well as cross-boundary buses will also run more frequently. Drivers using the mega bridge to travel to and from Zhuhai are reminded that traffic around the Zhuhai port will be very busy. Those driving to and from Shenzhen should note that special traffic arrangements may be implemented at Shenzhen Bay and Huanggang ports depending on circumstances to allow public transport vehicles to enter smoothly. Waiting times for cross-boundary vehicles may therefore be longer. The department also advised people to plan their journeys as early as possible, allow ample travel time, avoid travelling during peak hours where possible, choose suitable boundary control points as needed and pay attention to the latest traffic information. Meanwhile, there had been 700,000 arrivals and departures by 4pm on the second day of the long weekend, according to government figures.
-
-
----
-### China, Myanmar, Thailand join hands in fraud crackdown
-
-*2026-12-26 16:38｜Edmond Fong*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882914_1_20261226163804.jpg&q=75"></div>
-
-The suspects were linked to telecom fraud in Myanmar's Myawaddy region. Screengrab from China News Service
-
-Police from China, Myanmar and Thailand have arrested 478 suspects linked to telecom fraud in Myanmar's Myawaddy region through recent joint law enforcement operations, the Ministry of Public Security in Beijing said on Friday. The operations were conducted under the framework of the International Alliance Combating Telecom and Cyber Fraud, as the three countries stepped up efforts to crack down on scam compounds in the region, the ministry said. Since the beginning of 2025, police from the three countries have carried out multiple rounds of coordinated operations in Myawaddy, apprehending numerous suspects and demolishing hundreds of buildings in major fraud compounds. However, driven by illicit profits, telecom fraud activities in the region have shown signs of resurgence in recent months, according to the ministry. Law enforcement authorities from the three countries have responded with intensified joint crackdowns, apprehending more suspects and rescuing people who had gone missing. Earlier this month, the ministry organised public security authorities from Jiangxi and Guangxi to escort relevant suspects back to China. China is willing to work with other countries to strengthen intelligence sharing and practical cooperation, dismantle fraud dens, apprehend suspects involved in fraud and recover money lost to fraud, to jointly address cross-border telecom and cyber fraud as a global public security challenge, a ministry official said. Initiated by China, the International Alliance Combating Telecom and Cyber Fraud was established in September with 46 founding members, as an intergovernmental organisation designed to promote cooperation among law enforcement agencies in tackling transnational telecom and cyber fraud and related crimes. (Xinhua)
-
-
----
-### Lawmakers set out stances on data-breach defence fix
-
-*2026-12-26 16:04*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882903_1_20261226140330.jpg&q=75"></div>
-
-Lawmakers Duncan Chiu (second left), Peter Shiu (centre) and Lee Kwong-yu (second right) lay out their views on the Personal Data (Privacy) Ordinance amendments. Photo: RTHK
-
-Amid a spate of cyber attacks and data breaches, lawmakers said tougher penalties could push companies to strengthen defences and deter attacks. The government has proposed amendments to the Personal Data (Privacy) Ordinance, which include requirements for firms to report breaches within 48 hours or face fines of up to HK$8 million or 10 percent of local annual turnover for organisations whose revenue was more than HK$80 million. Speaking on an RTHK programme on Saturday, Duncan Chiu, who represents the technology and innovation functional constituency in the Legislative Council, called the 48-hour requirement "a middle ground" that warrants further discussion in the legislature. "Ideally, reporting should be immediate, while balancing operational pressures," Chiu said. "The 48-hour suggestion is a middle ground though we need to give weight to proportionality and fairness when a company has already done its due diligence." Chiu also urged government-backed training and certification, so IT and cyber security staff can keep pace with evolving attacks. "I suggest that in addition to the current IT scanning and AI scanning, the government provides some free courses or subsidise courses for cybersecurity staff or IT professionals to upskill," he said. "Because even people who have been doing this work may be using the previous generation of defences against today's generation of attack capabilities, so even they can fall behind." Also speaking on the programme, fellow lawmaker Lee Kwong-yu, who represents the labour sector, noted that currently security spending still lags in parts of the market. "Many e-commerce firms spend far less than a tenth of [the proposed 10-percent turnover penalty they could incur for notification failures over privacy breaches] on security, so a steep headline penalty acts as a warning," Li said. As AI attacks increase, companies that haven't invested much in security need to rethink their approach, he stressed. Also joining in the discussion, wholesale and retail representative Peter Shiu cautioned against over-penalising firms that have been targeted. "I support amending the Privacy Ordinance to make breach reporting mandatory with penalties, though we should carefully consider whether a flat 10 percent of revenue penalty makes sense for every organisation, and 48 hours to notify both the commissioner and all customers can be challenging when investigating third-party vendors," he said. Chiu also pointed out gaps around companies using third-party vendors and the need for clearer rulings. "Under the Personal Data (Privacy) Ordinance, accountability and penalties for third-party processors for such matters as billing, invoicing, payments and e-learning vendors aren't clear enough yet, future rules should set standards and verification for them," he said.

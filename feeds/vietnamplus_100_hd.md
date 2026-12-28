@@ -112,6 +112,40 @@
 
 
 ---
+### 越南绘本在国际市场崭露头角
+
+*2026-12-28 15:56｜更新：2026-12-28 16:10*
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn2x54pPQczGli1MJtzGDY59GqCfJTfal7hsZebsGmS0HGJAHPkFak3EuPdRtricIujHChp6VVgoW3VriFo_Lz4mob0izAv8_ZJI-TPfp7qKwqFwXBnJYLgzc2pvtOMH7yc/gian-hang-truyen-tranh-viet-nam-tai-hoi-sach-frankfurt-2026-anh-sggporgvn.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+越通社河内——从2026年接连获得国际奖项提名和大奖，到在意大利博洛尼亚、中国上海等大型国际书展上的身影日益活跃，越南绘本正步入一个备受瞩目的转型发展新阶段。 每年10月举办的德国法兰克福书展（Frankfurter Buchmesse）汇聚了全球众多大型出版机构。2026年，越南出版业在“亚洲舞台”（Asian Stage）参与了多场重要专业研讨会。 其中尤以“亚洲漫画-图像小说”研讨会备受关注，该活动为来自日本、菲律宾、新加坡和越南的多家漫画机构搭建了交流平台。 应主办方邀请，专注于出版越南本土作者漫画的游笔图书公司（Du Bút Books）联合创始人申仲清琼出席了2026年法兰克福书展，分享了越南国内漫画及图像小说的创作与发展现状。 这是越南漫画首次以独立展位形式亮相法兰克福书展，现场展出了20部作品，并附有介绍精选自国内多家出版机构的50余种越南漫画书目的图录。 在该展位上，游笔图书公司进行了30多场国际版权洽谈，致力于将富有越南特色的原创新作进一步推向全球出版合作伙伴。 通过游笔图书公司的牵线搭桥，专注于漫画、日漫、网漫及亚洲流行文化版权管理与活动策划的法国国际代理机构PLeaSe Comics Rights & Events已同意担任3部越南代表性漫画作品的国际版权代理，分别是：画家谢辉龙创作的《耶尔森——鲸鱼之歌》（金童出版社）、由阮庆阳、成风、美英创作团队打造的《龙神将》（Comicola）以及灵石创作的《万人记——暖》（游笔图书公司）。 清琼表示：“我们的漫画在世界出版版图上几乎寂寂无名，因此能有一家国际机构愿意担任版权代理，可谓迈出了成功的第一步。截至目前，从法兰克福回国近两个月后，通过PLeaSe Comics Rights & Events的推动，《万人记——暖》已成功向土耳其售出版权，预计将于2027年6月出版”。 越南绘本界迎来的另一则喜讯是，多个创作团队在国际权威奖项中获得表彰或提名。国际儿童读物联盟越南分会（VBBY）推选作家阮友琼香和画家谢辉龙作为2028年国际安徒生奖的越南候选人。 这是该国际儿童文学大奖设立70多年来，越南首次有候选人入选。此外，作家阮友琼香还获得了2027年阿斯特丽德·林格伦纪念奖提名。 与此同时，在去年11月举行的中国上海国际童书展上，越南插画家黄江凭借为金童出版社作品《爸爸的宝藏》创作的出色插画，荣获2026年金风车国际青年插画家大赛国际组大奖（Grand Award - International）。黄江也成为首位斩获该奖项的越南插画家。 专注于越南本土原创绘本的Slowbooks创始人阮友琼香认为，在深耕国内市场20年后，近5年来越南各大出版机构才更清晰地意识到，发展本土图书不仅是为了服务国内读者，更应树立达到国际标准的雄心。正是这两大因素的叠加，为近期的一系列可喜成果注入了强劲动力。 2026年迎来了一座重要里程碑——由Slowbooks联合越南出版协会、胡志明市综合科学图书馆、胡志明市书街及越南Room to Read组织共同主办的首届越南绘本节（VCPF）顺利举行。该绘本节在越南打造了一个专门面向绘本的文化教育空间。此外，活动还吸引了来自韩国、泰国、印度尼西亚、新加坡、斯里兰卡等多个国家的众多绘本领域专家参与。（完）
+
+標籤：越南绘本、国际市场、崭露头角、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
+
+
+---
+### 兴安花卉与盆景节：唤醒花卉盆景产业的价值
+
+*2026-12-25 15:48｜更新：2026-12-28 16:00*
+
+越通社兴安——2026年首届花卉与盆景节有望进一步提升并传播兴安花卉盆景品牌影响力，为推动农业经济与可持续旅游融合发展注入新动能。 主题为“遗产之地的芬芳与色彩”的2026年首届花卉与盆景节12月24日至28日在兴安省凤公乡举办，旨在弘扬花卉盆景技艺、促进商贸对接、推动体验式旅游、推广地方品牌，并切实提高当地居民的可持续收入。 发扬花卉盆景业的价值 凤公乡是兴安省重点花卉盆景种植区，在滩涂地上形成了规模化专业种植区，为增加就业、提高收入及塑造地方特色发挥了积极作用。 连日来，当地农户正抓紧开展管护、修剪、上盆与物资转运，全力保障花卉节及春节市场供应。从事该行业逾30年的74岁农户阮文绥表示，当地已培育出山茶花、松柏类及短周期盆栽等高附加值品种；各花圃还同步建设防虫网室与遮阳棚，以便主动调控光照、温湿度并精准调节花期。
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5hqixE9UMMpHw3Yk1JOFIZ6ep39kDZZHrPM05366_UimdnoBVQP2pxI6yS2bP1ticl7grCJF7AiI9MDwaF-VHwiZGJcWxetatRZXODiaUhaEioXSvEHZCDPbV0AyQ1yvWAXsEqq3E8jfh70I1C2hIHHJ9LAyRLXwqJOMRtjwSxel/vnanet_potal-hon-400-tac-pham-cay-canh-dac-sac-hoi-tu-tai-festival-hoa-va-sinh-vat-canh-hung-yen-9247958-3.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+主题为“遗产之地的芬芳与色彩”的2026年首届花卉与盆景节12月24日至28日在兴安省凤公乡举行。图自越通社
+
+当地种植户阮氏秋好强调，关键环节在于掌握各品种特性并精准调控花期，因为仅相差数日便会显著影响品质与商品价值。 许多农户也在推进种植多元化并应用新技术。在武世永的花园中，将长周期山茶花与短周期盆栽（如五色梅、一品红等）相结合，有助于加快资金周转、降低风险并实现全年供应。当地民众对省里在乡内举办大型花卉节感到振奋，期待借此推广品牌并拓宽销路。 实现商贸联动，助推旅游发展 在为期5天的活动期间，组委会统筹开展多项文化、商贸及专业活动：12月24日晚以“花脉绽放”为主题的开幕式、“芬芳与色彩之流”花车及观赏动植物巡游、花卉苗木产业可持续发展学术研讨会、珍稀兰花繁育交流、观赏动植物及艺术陶瓷竞赛与拍卖以及群众文艺演出。亮点在于接待旅游考察团（Famtrip）并推出“重访陶与花遗产之地”体验线路，带领游客参观花园与生产基地，推动农业与体验旅游、服务业深度融合。
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5hqixE9UMMpHw3Yk1JOFIZ6ep39kDZZHrPM05366_UimdnoBVQP2pxI6yS2bP1ticl7grCJF7AiI9MDwaF-VHwiZGJcWxetatRZXODiaUhaEioXSvEHZCDPbV0AyQ1yvWAXsEqq3E8jfh70I1C2hIHFkFRusvZXhtjsSHuYPkSHJ/vnanet_potal-hon-400-tac-pham-cay-canh-dac-sac-hoi-tu-tai-festival-hoa-va-sinh-vat-canh-hung-yen-9247958-2.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+2026年首届花卉与盆景节吸引众多民众驻足观看。图自越通社
+
+据凤公乡人民委员会副主席黎贵惇介绍，尽管城镇化进程加快，花卉苗木种植业仍发挥主导作用，约占当地经济结构的22%；全乡已完成350公顷滩涂农用地调整，2026年产值预计超过8.5亿越盾/公顷/年。未来，该乡将与科学技术厅协同引进优质新品种投入生产，加快数字化转型与电子商务发展，完善产区基础设施并促进环境整治美化。 兴安省农业与环境厅厅长阮德建表示，此次花卉盆景节旨在彰显地域与人文品牌，巩固春关、凤公等典型种植区的地位，与手工艺人、花园、科研人员与企业协调联动，构建稳定的产销供应链。以此为依托，兴安省正推动产业专业化，将“遗产之地的芬芳与色彩”打造成为为融合生态旅游的可持续品牌。（完）
+
+標籤：兴安花卉盆景节、凤公乡产区、农旅融合发展、生态旅游品牌、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
+
+
+---
 ### 加大春节商品储备 保障市场价格稳定
 
 *2026-12-28 11:00｜更新：2026-12-28 15:50*
@@ -155,30 +189,6 @@
 阿努廷呼吁“黄金新十年”应带来更强韧性、更深层次互联互通，并以民众福祉为中心。泰国致力于构建坚韧、灵活应变、重在行动且始终包容的湄澜合作愿景，愿同中国及各成员国一道重申承诺、明确优先事项，为子孙后代创造更广阔的机遇。（完）
 
 標籤：黎明兴、湄公河—澜沧江合作、泰国总理
-
-
----
-### 广治省加快山区风电开发 完善电力输送网络
-
-*2026-12-28 14:09｜更新：2026-12-28 14:20*
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D_5QXGdJrN-UHxbPT13fvf3r2b__EelE_8yezxzhkc71I8YNcb6E0Aw7bZal0nLRPe_uR7uNNSkop9pFumvqj2R8daXCFhi7eE7Hy4juJRm4g/vnanet_potal-tuyen-duong-ven-bien-tinh-quang-tri-tang-toc-ve-dich-9242039.jpg.webp?w=1200&ssl=1&quality=75"></div>
-
-越通社广治省——广治省正加大能源项目招商引资力度，重点推动风电项目及配套输电基础设施向西南部山区布局，发挥当地风能资源优势。 截至2026年底，全省已有24个风电项目投入商业运行，总装机容量超过1100兆瓦。另有12个项目获批投资主张，总装机容量979兆瓦；14个项目正在办理投资主张审批手续，总装机容量1203兆瓦。仅2026年12月，西南部山区向逢乡就有3个风电项目开工建设，总装机容量122兆瓦，投资总额逾4.66万亿越盾。 广治省力争到2030年实现风电规划装机容量4614兆瓦。根据调整后的第八个电力发展规划，该省已有30个风电项目、总装机容量2609兆瓦纳入规划，全省规划风电项目增至77个。 在加快风电项目建设的同时，广治省正着力破解电力输送瓶颈，加快推进由越南电力集团（EVN）投资的老保—广治2号500千伏输变电工程群。该工程包括老保500千伏变电站及220千伏接入线路、老保至广治2号500千伏开关站输电线路，以及广治2号500千伏开关站及其接入线路。其中，老保变电站规模为2×900兆伏安，老保至广治2号开关站的500千伏输电线路全长约36公里。 广治省人民委员会表示，该工程群属于国家重点工程和能源行业重点项目，对完善电力输送网络、提高全省电源项目的电力外送能力具有重要意义，计划于2027年第四季度建成投运。 广治省人民委员会副主席黎德进要求各厅局、地方政府、投资方及有关单位加快项目实施，主动协调解决投资手续、土地、补偿安置和征地拆迁等问题，及时排除困难，确保工程按期推进。 此前，向新220千伏变电站及其接入老保变电站的输电线路已于2021年9月投入运行，为丰辽、丰辉和丰源等风电项目输送电力提供了重要支撑。根据调整后的第八个电力发展规划，另有9个风电项目规划接入向新220千伏变电站。（完）
-
-標籤：广治省、越南风电、风电项目、长山山脉、向逢乡、老保500千伏输变电工程、第八个电力发展规划、An ninh năng lượng、NQ 70
-
-
----
-### 2026年越南外交：彰显在多边合作机制中的主动作用
-
-*2026-12-28 10:50｜更新：2026-12-28 12:36*
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYFz26WpU3RAM93UjNnNnMIS8fd6PtUpxwztuTtUML4Nwq-EA_BqaVPzPsURuV-RTw56oavoXLJxtPIMbT-jTx74R8p4z9aZUk2IAmgrP7fSVlB2nX5uSkap1eJhJ4CHr42hcFwZyWC4M3Nqb7TjB-8n/potal-hoc-gia-argentina-viet-nam-ngay-cang-khang-dinh-vai-tro-va-vi-the-tren-truong-quoc-te.jpg.webp?w=1200&ssl=1&quality=75"></div>
-
-越通社布宜诺斯艾利斯——越南日益主动参与多边合作机制，并在其中发挥积极作用，同时不断拓展与世界各国伙伴的关系。这是阿根廷国际关系理事会（CARI）青年小组成员埃斯特法尼亚·卢西拉·鲁科（Estefania Lucila Rouco）在接受越通社驻布宜诺斯艾利斯记者采访时作出的评价。 鲁科认为，2026年1月举行的越南共产党第十四次全国代表大会为新的发展阶段确定了战略方向，并提出了2026—2030年任期内的雄心勃勃的目标。其中，外交工作占据重要地位，不仅有助于营造有利的国际环境，并为实现国家经济转型和生产结构调整目标提供支持。 在评价越南2026年外交成果及其对区域合作的贡献时，这位阿根廷研究人员认为，越南外交政策的一大亮点是坚持独立自主的外交路线，同时积极参与主要多边机制，并在其中发挥作用。 谈及越南对东盟作出的贡献时，鲁科认为，自1995年加入该组织以来，越南一直积极参与其各项活动，并于1998年、2010年和2020年三次担任东盟轮值主席国。 谈及越南近期作出的贡献，鲁科指出，越南在推动落实《东盟共同体愿景2045》方面发挥了积极作用。该文件明确了东盟未来20年的发展目标。她表示，越南是首批制定2026—2030年国家行动计划、推动这一愿景具体化的成员国之一。 此外，这位阿根廷研究人员高度评价越南在区域论坛上提出的一些新倡议。其中，2026年9月，越南提议建立一个太空领域发展与韧性建设区域网络，由东盟及国际伙伴共同参与。 鲁科还强调了越南在2026年11月东盟峰会上的作用。当时，越南推动东盟在落实“2027—2036年国际文化促进可持续发展十年”倡议中发挥先锋作用。她认为，这一做法有助于丰富东盟合作议程，将可持续发展目标与弘扬文化价值结合起来。（完）
-
-標籤：越南、多边合作、2026年越南外交、DLVN
 
 
 ---
@@ -300,6 +310,30 @@
 
 
 ---
+### 广治省加快山区风电开发 完善电力输送网络
+
+*2026-12-28 14:09｜更新：2026-12-28 14:20*
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D_5QXGdJrN-UHxbPT13fvf3r2b__EelE_8yezxzhkc71I8YNcb6E0Aw7bZal0nLRPe_uR7uNNSkop9pFumvqj2R8daXCFhi7eE7Hy4juJRm4g/vnanet_potal-tuyen-duong-ven-bien-tinh-quang-tri-tang-toc-ve-dich-9242039.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+越通社广治省——广治省正加大能源项目招商引资力度，重点推动风电项目及配套输电基础设施向西南部山区布局，发挥当地风能资源优势。 截至2026年底，全省已有24个风电项目投入商业运行，总装机容量超过1100兆瓦。另有12个项目获批投资主张，总装机容量979兆瓦；14个项目正在办理投资主张审批手续，总装机容量1203兆瓦。仅2026年12月，西南部山区向逢乡就有3个风电项目开工建设，总装机容量122兆瓦，投资总额逾4.66万亿越盾。 广治省力争到2030年实现风电规划装机容量4614兆瓦。根据调整后的第八个电力发展规划，该省已有30个风电项目、总装机容量2609兆瓦纳入规划，全省规划风电项目增至77个。 在加快风电项目建设的同时，广治省正着力破解电力输送瓶颈，加快推进由越南电力集团（EVN）投资的老保—广治2号500千伏输变电工程群。该工程包括老保500千伏变电站及220千伏接入线路、老保至广治2号500千伏开关站输电线路，以及广治2号500千伏开关站及其接入线路。其中，老保变电站规模为2×900兆伏安，老保至广治2号开关站的500千伏输电线路全长约36公里。 广治省人民委员会表示，该工程群属于国家重点工程和能源行业重点项目，对完善电力输送网络、提高全省电源项目的电力外送能力具有重要意义，计划于2027年第四季度建成投运。 广治省人民委员会副主席黎德进要求各厅局、地方政府、投资方及有关单位加快项目实施，主动协调解决投资手续、土地、补偿安置和征地拆迁等问题，及时排除困难，确保工程按期推进。 此前，向新220千伏变电站及其接入老保变电站的输电线路已于2021年9月投入运行，为丰辽、丰辉和丰源等风电项目输送电力提供了重要支撑。根据调整后的第八个电力发展规划，另有9个风电项目规划接入向新220千伏变电站。（完）
+
+標籤：广治省、越南风电、风电项目、长山山脉、向逢乡、老保500千伏输变电工程、第八个电力发展规划、An ninh năng lượng、NQ 70
+
+
+---
+### 2026年越南外交：彰显在多边合作机制中的主动作用
+
+*2026-12-28 10:50｜更新：2026-12-28 12:36*
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYFz26WpU3RAM93UjNnNnMIS8fd6PtUpxwztuTtUML4Nwq-EA_BqaVPzPsURuV-RTw56oavoXLJxtPIMbT-jTx74R8p4z9aZUk2IAmgrP7fSVlB2nX5uSkap1eJhJ4CHr42hcFwZyWC4M3Nqb7TjB-8n/potal-hoc-gia-argentina-viet-nam-ngay-cang-khang-dinh-vai-tro-va-vi-the-tren-truong-quoc-te.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+越通社布宜诺斯艾利斯——越南日益主动参与多边合作机制，并在其中发挥积极作用，同时不断拓展与世界各国伙伴的关系。这是阿根廷国际关系理事会（CARI）青年小组成员埃斯特法尼亚·卢西拉·鲁科（Estefania Lucila Rouco）在接受越通社驻布宜诺斯艾利斯记者采访时作出的评价。 鲁科认为，2026年1月举行的越南共产党第十四次全国代表大会为新的发展阶段确定了战略方向，并提出了2026—2030年任期内的雄心勃勃的目标。其中，外交工作占据重要地位，不仅有助于营造有利的国际环境，并为实现国家经济转型和生产结构调整目标提供支持。 在评价越南2026年外交成果及其对区域合作的贡献时，这位阿根廷研究人员认为，越南外交政策的一大亮点是坚持独立自主的外交路线，同时积极参与主要多边机制，并在其中发挥作用。 谈及越南对东盟作出的贡献时，鲁科认为，自1995年加入该组织以来，越南一直积极参与其各项活动，并于1998年、2010年和2020年三次担任东盟轮值主席国。 谈及越南近期作出的贡献，鲁科指出，越南在推动落实《东盟共同体愿景2045》方面发挥了积极作用。该文件明确了东盟未来20年的发展目标。她表示，越南是首批制定2026—2030年国家行动计划、推动这一愿景具体化的成员国之一。 此外，这位阿根廷研究人员高度评价越南在区域论坛上提出的一些新倡议。其中，2026年9月，越南提议建立一个太空领域发展与韧性建设区域网络，由东盟及国际伙伴共同参与。 鲁科还强调了越南在2026年11月东盟峰会上的作用。当时，越南推动东盟在落实“2027—2036年国际文化促进可持续发展十年”倡议中发挥先锋作用。她认为，这一做法有助于丰富东盟合作议程，将可持续发展目标与弘扬文化价值结合起来。（完）
+
+標籤：越南、多边合作、2026年越南外交、DLVN
+
+
+---
 ### 2026年越南外交：战略自主的鲜明印记
 
 *2026-12-28 10:12｜更新：2026-12-28 11:36*
@@ -316,7 +350,7 @@
 
 *2026-12-28 09:36｜更新：2026-12-28 09:53*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYGnD7fkiY2TOP6Lq08uHBnSSg0y_h7fdOCkadyJ5W8AMqFwXBnJYLgzc2pvtOMH7yc/nguoi-viet-nam-tai-han-quoc.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYGnD7fkiY2TOP6Lq08uHBnSSg0y_h7fdOCkadyJ5W8AMqFwXBnJYLgzc2pvtOMH7yc%2Fnguoi-viet-nam-tai-han-quoc.jpg.webp&q=75"></div>
 
 越通社首尔——2026年，越南开展了多项重要外交活动，为提升越南在国际舞台上的地位和威望作出了贡献。对于海外越南人社群而言，国家取得的外交成就不仅激发了民族自豪感，也进一步增强了他们的信心，拓展了融入国际社会的机遇，并更好地发挥连接越南与所在国的桥梁作用。 接受越通社驻首尔记者采访时，韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄表示，2026年，越南充满活力、保持稳定、展现自信的国家形象日益鲜明，成为全球价值链中负责任、值得信赖的合作伙伴，并在地区和国际事务中拥有越来越大的发言权。他对过去一年越南发生的三大变化印象尤为深刻，包括高科技合作和绿色经济实现突破、坚定推进体制改革，以及海外越南人群体的地位日益提升。 在经济领域，越南日益被国际合作伙伴视为半导体、人工智能（AI）、数字技术和清洁能源等未来产业的战略投资目的地。这一转变创造了新的合作机遇，同时也为海外越南知识分子、专家和企业家参与国家发展创造了条件。 此外，陶俊雄高度评价越南推进体制改革、精简机构、改革行政手续和推动国家数字化转型的决心。这些举措进一步提振了国际企业界和海外越南企业家的信心，也为他们带来了新的发展动力。 2026年给旅居韩国侨胞留下深刻印象的一项重要外交活动，是越南国会主席陈青敏偕夫人率领越南高级代表团于9月对韩国进行正式访问。陶俊雄认为，此次访问为推动越韩全面战略伙伴关系发展作出了贡献，也为议会外交和民间交流注入了新的动力。 在双边关系层面之外，陶俊雄还高度评价越南在东盟（ASEAN）、东盟议会联盟（AIPA）和亚太经合组织（APEC）等多边机制中发挥的作用日益凸显。他认为，越南参与这些机制不仅是为了共享合作成果，还积极主动地提出倡议，参与构建共同合作框架，并推动解决地区实际问题。 在2026年11月16日至21日于菲律宾马尼拉举行的第47届东盟议会联盟大会（AIPA-47）上，越南提出的4项决议全部获得通过，内容主要涉及治理相互交织的安全风险、推动包容性增长、增进民众相互了解和联系，以及发挥妇女在负责任的人工智能治理中的作用。 对于海外越南人社群而言，国家对外交往取得的成就对于其与所在国合作伙伴建立关系也具有特殊意义。国家声誉的提升为越南企业家扩大贸易往来、知识分子加强专业交流，以及各类社团组织发挥民间交流作用提供了进一步的基础。 陶俊雄强调：“国家在多边外交领域取得的每一项成功成果，都是宝贵的精神支撑和声誉依托，使我们在推动贸易往来、对接投资以及向国际友人宣传家乡形象时更加自信。”（完）
 
@@ -330,7 +364,7 @@
 
 越通社早安咖啡为您梳理昨晚今晨主要资讯，几分钟了解天下事！
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVK4ERg0_G0ni2Hfk0xJoOP52pbMDPEeIhQP6exQUlEj4TWWn043EZ7MoUK73bQLhQJlhn0Or8DF9XcnHlJaakLWxIx1wN6p0IepE-ANZ86gOQaSAZTXQmhLpWuVGMGSC_4RrARu13zffOAMWBLIyTGXl3aJb8Dab782lykS7OfxL/vnanet_potal-thu-tuong-le-minh-hung-tham-nha-ky-niem-cac-truong-hoc-viet-nam-tai-que-lam-9248855-2.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVK4ERg0_G0ni2Hfk0xJoOP52pbMDPEeIhQP6exQUlEj4TWWn043EZ7MoUK73bQLhQJlhn0Or8DF9XcnHlJaakLWxIx1wN6p0IepE-ANZ86gOQaSAZTXQmhLpWuVGMGSC_4RrARu13zffOAMWBLIyTGXl3aJb8Dab782lykS7OfxL%2Fvnanet_potal-thu-tuong-le-minh-hung-tham-nha-ky-niem-cac-truong-hoc-viet-nam-tai-que-lam-9248855-2.jpg.avif&q=75"></div>
 
 黎明兴总理及越南高级代表团参观展厅内的图片、史料和实物。图自越通社
 
@@ -338,7 +372,7 @@
 
 ·越南政府总理黎明兴签发了2026年12月26日第43/CT-TTg号指示，其中要求组织欢乐、健康、安全、节俭的2027丁未年春节庆祝活动。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVK4ERg0_G0ni2Hfk0xJoOP5pxOnZ9IqLMiS5cOVpXEOlnXXsz-_mF4EGeIh6td6LLZmThCU8bq6ZkcF0Kj_RWu3tgXUapWmMJZIKP8TfV2WdmfAUdW9K3GCBqzI41A2W5YVpmKuEXLH_bNer24LGkm4/vnanet_potal-pho-thu-tuong-pham-gia-tuc-du-le-khoi-cong-du-an-kho-cang-lng-vung-ang-9248935.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVK4ERg0_G0ni2Hfk0xJoOP5pxOnZ9IqLMiS5cOVpXEOlnXXsz-_mF4EGeIh6td6LLZmThCU8bq6ZkcF0Kj_RWu3tgXUapWmMJZIKP8TfV2WdmfAUdW9K3GCBqzI41A2W5YVpmKuEXLH_bNer24LGkm4%2Fvnanet_potal-pho-thu-tuong-pham-gia-tuc-du-le-khoi-cong-du-an-kho-cang-lng-vung-ang-9248935.jpg.avif&q=75"></div>
 
 越南政府常务副总理范家足出席永昂LNG接收站项目开工仪式。图自越通社
 
@@ -352,7 +386,7 @@
 
 ·据河内市文化体育旅游局消息，为迎接2027新年，从2026年12月31日至2027年1月3日，河内市将在多处举办一系列文化、艺术和旅游活动，为市民和游客营造欢乐的氛围，同时也有助于提升富有文化特色、充满活力和创造力的首都形象。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVK4ERg0_G0ni2Hfk0xJoOP5-_0vmNHUBClDIDcD1GqiGFBrNYwGqrQOlJjV4H3rz0KDw0fUJXTSOdOoh47PAthhREOMg63jV4UyQ1KrKdso_BMiXATF-DNQ18DWN2zImc1h6CLB79c5Xuj__JjsLEJKhcFwZyWC4M3Nqb7TjB-8n/vnanet_potal-hai-phong-cuu-nan-thanh-cong-10-thuyen-vien-gap-nan-o-khu-vuc-bien-bach-long-vi-9248768.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVK4ERg0_G0ni2Hfk0xJoOP5-_0vmNHUBClDIDcD1GqiGFBrNYwGqrQOlJjV4H3rz0KDw0fUJXTSOdOoh47PAthhREOMg63jV4UyQ1KrKdso_BMiXATF-DNQ18DWN2zImc1h6CLB79c5Xuj__JjsLEJKhcFwZyWC4M3Nqb7TjB-8n%2Fvnanet_potal-hai-phong-cuu-nan-thanh-cong-10-thuyen-vien-gap-nan-o-khu-vuc-bien-bach-long-vi-9248768.jpg.avif&q=75"></div>
 
 白龙尾边防哨所派出人员和船只接应，将渔船及10名船员安全拖带进岛。图自越通社
 
@@ -427,34 +461,6 @@
 广西壮族自治区党委书记陈刚重申，广西将继续同越南各部委及地方密切配合、发挥合作与交流机制效能，推动落实高层重要共识。陈刚希望推动双方经贸合作可持续发展，尤其是农产品贸易；重申广西愿为扩大进口越南优质农产品创造便利条件。他还建议双方加强基础设施同步、高效互通，特别是广西与越南之间的多式联运交通基础设施，加快推进智慧口岸和跨境经济合作区等新对接项目；拓展高科技领域合作，尤其是人工智能在农业、教育、医疗中的应用；深化文化、旅游、教育、民间交往及两国青年交流合作。（完）
 
 標籤：黎明兴、中国广西壮族自治区、中国
-
-
----
-### 在白龙尾岛海域遇险的十名船员成功获救
-
-*2026-12-27 18:42｜更新：2026-12-27 18:58*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8h4DRIX-wUmb5iZWEo_tMDrs4kKGIdSjAGboc1I1BmNw0KDxexGca8ShaKnxFAaq0kBUcEAWcWy6ArxI9YRUzfuP4y6d8ixScuqNkcRALFPoh0_AQY0XLsnoRqJZiLsHvInzKyzkphpJYlPjTcdXWs2%2Fvnanet_potal-hai-phong-cuu-nan-thanh-cong-10-thuyen-vien-gap-nan-o-khu-vuc-bien-bach-long-vi-9248768.jpg.webp&q=75"></div>
-
-越通社海防——据海防市边防部队指挥部消息，白龙尾边防哨所近日同有关职能部门配合，在白龙尾岛海域及时营救了一艘遇险渔船上的10名船员。 初步消息显示，12月26日7时30分许，由黎飞担任船长的ĐNa 90525-TS号渔船在白龙尾岛以西南方向约7海里的j海域作业时遇险。当时海上风浪达7至8级，船体船板破裂进水，面临沉没风险。船长随即发出求救信息，请求职能部门支援搜救。 接到信息后，海防市边防部队迅速调集力量，通知附近海域作业渔船赶赴现场开展营救，同时与越南海军第一区、海警第一区及渔政部门协同开展救援工作。 海军第一区司令部下令951号舰迅速前往事发海域组织搜救。与此同时，附近一艘岘港渔船也赶抵现场协助遇险渔船。 受恶劣天气影响，接近遇险渔船难度较大。951号舰随即实施带缆拖带方案，将遇险渔船拖往安全区域。截至12月27日5时，951号舰成功将ĐNa 90525-TS号渔船拖至距白龙尾岛约3海里的港池口水域。 随后，白龙尾边防哨所派出人员和船只接应，将渔船及10名船员安全拖带进岛。抵达后，有关职能部门协助开展抽水排涝、安全锚泊、核查受损情况以制定修复方案，并对船员提供协助。（完）
-
-標籤：白龙尾岛海域、遇险船员、获救、海警、An toàn giao thông、ATGT
-
-
----
-### 越南政府常务副总理范家足出席永昂LNG接收站项目开工仪式
-
-*2026-12-27 18:36｜更新：2026-12-27 18:58*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8h4DRIX-wUmb5iZWEo_tMDrKqHVBD-tSdNr3rKmSuCMJhGCwIVM7-j56-EGU0_8f-64249g9h3C_AJDjPe9mrKqEKJN8jkU8h-aby9UegNpuG9wAFVKZ2IuXlN-djFOKW-fXBPUc5G3T5R-GZy427qp%2Fvnanet_potal-pho-thu-tuong-pham-gia-tuc-du-le-khoi-cong-du-an-kho-cang-lng-vung-ang-9248935.jpg.webp&q=75"></div>
-
-越通社河静——12月27日，越南天然气总公司与河静省在河静省横山坊永昂经济区联合举行永昂液化天然气（LNG）接收站项目（北中部LNG枢纽）开工仪式。越共中央政治局委员、政府常务副总理范家足出席开工仪式。 永昂LNG接收站项目总投资额约30.228万亿越盾（约合11.39亿美元），设计年接收能力300万吨LNG，预计于2030年第一季度投运。项目占地47.26公顷陆域及约426公顷水域，建设内容包括2座总容积40万立方米的LNG储罐、可接卸12.3万吨级LNG运输船的泊位，以及海水再气化、蒸发气处理、控制和消防等配套系统。 永昂LNG接收站被确定为中部以北LNG枢纽的核心节点，近期将保障永昂三号、广泽二号和广泽三号三座电厂的用气需求，并逐步向电力中心、经济区及工业园区拓展供气，未来拟通过沿海输气干线与北部LNG枢纽实现互联互通，助力保障国家能源安全。 越南工贸部副部长阮越山在开工仪式上表示，根据调整后的《第八个电力规划》，LNG燃气发电发挥着灵活基荷电源作用，能够快速响应电力负荷变化，并支持将占比不断提高的可再生能源接入国家电网。
-
-采用大型中心化LNG接收站开发模式，不仅能增强中部以北地区的LNG接卸、储备与灵活调配能力，还能集约利用水域、土地及港口基础设施，降低“气—电”全产业链的投资与运营成本，压减发电成本，为顺利落实调整后的《第八个电力规划》作出贡献。
-
-河静省人民委员会主席潘天定指出，河静省正与越南国家石油公司（Petrovietnam）协作推进在永昂经济区建设生态工业—能源中心的方案。结合装机容量1500兆瓦的永昂三号LNG热电厂及输配气基础设施，该项目将为研究发展工业气体、利用LNG冷能、建设数据中心、新能源及绿色产业奠定基础，从而逐步在中部以北地区构建现代化工业—能源生态系统。（完）
-
-標籤：越南政府常务副总理范家足、永昂LNG接收站、开工仪式、可再生能源、An ninh năng lượng、NQ 70
 
 
 ---
@@ -1508,29 +1514,13 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 
 
 ---
-### 格鲁吉亚“越南文化日”活动留下深刻印象
-
-*2026-12-18 11:17｜更新：2026-12-18 11:27*
-
-越通社河内——越南驻哈萨克斯坦兼驻格鲁吉亚大使馆日前在格鲁吉亚首都第比利斯举办了主题为“第比利斯的越南色彩与风味”的“越南文化日”活动，吸引了约120名代表出席。 越通社驻东欧记者报道，越南驻格鲁吉亚大使阮成黎在开幕致辞中邀请每位代表挑选一张最能激发他们前往越南旅游的照片，并设想一旁应配展哪张格鲁吉亚照片。他提议，若这些配对照片能在明年共同亮相河内的某个展厅，将成为纪念越格建交35周年（1992年6月30日—2027年6月30日）的别样方式。 格鲁吉亚外交部副部长亚历山大·赫夫蒂西亚什维利（Khvtisiashvili）发表讲话时表示，尽管两国地理相距遥远，但两国民族在珍视历史、传统、文化特色以及热情好客方面拥有诸多相似之处。格鲁吉亚重视同越南的友好及互利合作关系，双方在经济、贸易、投资、旅游、教育和民间交流等领域仍有广阔合作空间。格鲁吉亚尽早在河内开设大使馆将成为重要里程碑，有助于加强两国机构间的对接，为企业提供便利并开辟新的合作机遇。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D25DaZrvSeGIcTUs19XlIU2Tc_hOGIJjV0k7DKmevEHhlnlZ0gFYsrKxY0kumFCWt7_5X-ch5NoRByPVXPue7tgU4oh82cntr5mPq0I8RR_UCsQFg5m2YKRgU0k5lUjSBpUJ2noTfQma-QYJD08hmWcE%2Fvnanet_potal-ngoai-giao-van-hoa-mo-nhip-cau-hop-tac-kinh-te-viet-nam-bulgaria-9228018.jpg.avif&q=75"></div>
-
-与会代表合影留念。图自越通社
-
-活动现场，与会代表通过影片、图片以及两国友好关系中的重要节点，深入了解了越南的自然风光、风土人情。现场展出的木偶、披肩和精致刺绣手工艺品，生动展现了越南人民的文化生活与创造力。农产品展示区集中呈现了茶叶、咖啡、陆岸荔枝干、兴安桂圆干以及山丹南参花蕾等特色产品，帮助格鲁吉亚商界人士了解越南的生产优势、出口潜力以及同越南企业的合作机遇。 美食也是连接两国文化的一大亮点。品着越南清茶，阮成黎邀请代表品尝花生糖，令人联想到格鲁吉亚人在新年期间常吃的核桃蜂蜜传统糖果Gozinaki。关于春节习俗的故事以及越南家庭围坐守岁、煮制粽子的温馨画面，进一步加深了代表对越南文化的理解。 第比利斯“越南文化日”活动留下了关于一个富有文化特色、充满活力且热情好客的越南的深刻印象，同时有助于培育传统友谊、促进民间交流，并为面向2027年越格建交35周年开辟新的合作前景。（完）
-
-標籤：格鲁吉亚、越南文化日、合作空间、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
-
-
----
 ### 越南河粉荟萃 南北风味开启香飘世界新征程
 
 *2026-12-12 22:00｜更新：2026-12-13 06:15*
 
 越通社河内—— 从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。 南北风味齐聚 一碗河粉尝遍越南 以“风味相连——扬帆远航”为主题的2026年越南河粉日于12月12日至13日在胡志明市新定坊黎文八公园举行，汇集约60个展位。其中，42个展位集中展示30个国内外河粉品牌、餐厅和酒店。 活动每天7时至21时向公众开放，预计将供应2万多碗河粉，接待食客约12万人次。来自不同地区的河粉汇聚一堂，让食客不必远行，便能一站式品尝越南各地风味。各展位不仅展示特色河粉，还将呈现不同地区的饮食文化、食材选择、河粉制作工艺以及熬制高汤的独门技艺。 与单纯品尝成品不同，部分品牌还将在现场展示河粉制作、食材处理和高汤熬制全过程。食客不仅能品尝地道风味，还能近距离了解一碗看似简单的河粉背后所蕴含的精湛技艺、丰富经验和独家秘方。 美食体验之外，活动还设有农产品、食品、OCOP“一乡一品”产品、“绿色认证”产品、旅游服务及数字支付解决方案展示区，进一步推动美食文化与生产、消费及旅游服务相融合。 数字化寻味 打造全球河粉地图
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp4-YzKDLFPuuTbfEAmx6JH3HJv3_629ud0CsZGPT62H5%2Fngay-cua-pho-2026.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp4-YzKDLFPuuTbfEAmx6JH3HJv3_629ud0CsZGPT62H5/ngay-cua-pho-2026.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 2026年越南河粉节不仅是一场美食盛会，也是越南借助数字技术推广传统美食的一次创新实践 图自越通社
 
@@ -1552,7 +1542,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 
 越通社河内 ——值此越南全国抗战日80周年（1946年12月19日—2026年12月19日）、越南人民军建军82周年（1944年12月22日—2026年12月22日）暨全民国防日37周年（1989年12月22日—2026年12月22日）之际，12月5日晚，《山河誓言》特别文艺晚会在河内美亭国家体育场举行，观众规模达5万人，越南国家电视台第一频道（VTV1）对晚会进行现场直播。越共中央总书记、国家主席、中央军委书记苏林出席活动。 越共中央军委副书记、政府副总理、国防部部长潘文江大将；公安部部长梁三光大将；越共中央书记处书记、中央军委常委、越南人民军总政治局主任阮重义大将；河内市委书记陈德胜等各位越共中央政治局委员以及党和国家原领导人、中央各部委和河内市领导等代表一同出席晚会。 《山河誓言》是一部歌颂越南民族坚强不屈精神的艺术史诗，灵感源自全民抗战初期首都军民“决死为祖国决生”的历史誓言。历经越南人民军82年建设、战斗与成长，这一对山河的誓言通过一代代军人对党、对祖国、对人民的忠诚得以薪火相传。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaWIu0g-4Xukm044xQcze6JJZuUQk91xC7jfxELogA4BA_310N0jGYzLngZIcsJQDxde9XWljHPo97ZBwDvuDxzNOlm7oxBsis7qXgrHP58_MiJ4d28b8sr49kjau4HVZ1mNhLXDxU0LRCGIIO8mACvdMKAMN3hWGIRwxqMglmPPP0PwwFjNr4Pg-0Sv4sXE9jg%2Fvnanet_potal-chuong-trinh-nghe-thuat-chinh-luan-dac-biet-loi-the-non-song-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9201498.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaWIu0g-4Xukm044xQcze6JJZuUQk91xC7jfxELogA4BA_310N0jGYzLngZIcsJQDxde9XWljHPo97ZBwDvuDxzNOlm7oxBsis7qXgrHP58_MiJ4d28b8sr49kjau4HVZ1mNhLXDxU0LRCGIIO8mACvdMKAMN3hWGIRwxqMglmPPP0PwwFjNr4Pg-0Sv4sXE9jg/vnanet_potal-chuong-trinh-nghe-thuat-chinh-luan-dac-biet-loi-the-non-song-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9201498.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 《山河誓言》特别文艺晚会5日晚在河内美亭国家体育场举行。图自越通社
 
@@ -1568,7 +1558,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 
 越通社首尔——越南山雪茶清雅的莲香、醇和的乌龙茶味及甘甜的回韵，在首尔举行的2026茗园世界茶博览会上吸引了韩国民众的关注。越南驻韩国大使馆、商务处与越南茶叶生产企业通过向来宾奉茶，展示越南人的品茶文化之美，并拓展与当地合作伙伴的联系。 据越通社驻韩国记者报道，2026茗园世界茶博览会于12月3日至6日在首尔COEX Magok会议展览中心举行。越南大使馆公使衔参赞阮氏太平，以及越南驻韩国商务处代表、阿木松（A Mú Sung）合作社和太原Vgreen公司代表参加活动。 茗园世界茶博览会自2014年起举办，是介绍韩国茶文化和世界各茶文化之间交流的平台。 在世界茶村，参观者受邀品尝越南莲花茶、乌龙茶、山雪茶和果汁。韩国人对这些茶品的喜爱，也引发了他们对越南茶叶种植产区、冲泡方式以及越南人日常生活中待客敬茶习俗的兴趣和交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D26pbZULACIRJY8Jmqk1IBcEXeZjqgKF7Z_BQ_o1c2YKVWGEus0jOWJy6KmD0X3Rjpc9L7QJ9ce-9M1P7DbaXsC0lWCwAzGBKn_pTRB2kuFBtnOhcTtLTNp0lzuMXmRhu70HidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-huong-sen-vi-tra-viet-tai-le-hoi-tra-the-gioi-myungwon-2026-9197203-2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D26pbZULACIRJY8Jmqk1IBcEXeZjqgKF7Z_BQ_o1c2YKVWGEus0jOWJy6KmD0X3Rjpc9L7QJ9ce-9M1P7DbaXsC0lWCwAzGBKn_pTRB2kuFBtnOhcTtLTNp0lzuMXmRhu70HidgF7ZVyZhtvQBWqxWvA/vnanet_potal-huong-sen-vi-tra-viet-tai-le-hoi-tra-the-gioi-myungwon-2026-9197203-2.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 在世界茶村，参观者受邀品尝越南莲花茶、乌龙茶、山雪茶和果汁。图自越通社
 
@@ -1582,7 +1572,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 
 *2026-12-04 11:05｜更新：2026-12-04 11:31*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIavN42K5DHJ6X2VzEmqSRU6G6qX2ZAJarSfKr61v8dbdA%2Fvnanet-nghe-thuat-tlqp.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIavN42K5DHJ6X2VzEmqSRU6G6qX2ZAJarSfKr61v8dbdA/vnanet-nghe-thuat-tlqp.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——2026年第三届越南国际防务展的一大亮点是开幕式上的欢迎文艺演出，整场演出被编排成一曲歌颂民族历史、力量与渴望的交响乐章。节目以荣圣形象为核心，激发出建国卫国的豪迈气概，同时生动刻画了当今国家与越南人民军在建设和保卫祖国征程中的崭新面貌。 越南人民军总政治局宣训局副局长、展会宣传与传媒分委会主任阮春水少将表示，各参演力量正积极开展武术与文艺排练，全力服务开幕式演出。本次演出共汇聚约3000名演职人员，包括专业艺术家以及来自全军多个单位和院校的干部、战士与学员，如特工部队、军队仪仗团、政治军官学校、军事技术学院、军医学院等；其中女性参演人员占总人数的近三分之一。 据宣训局文化文艺处处长邓美幸大校介绍，节目编排注重各参演力量的有机融合，充分发挥各自的专业优势，共同打造出一个高度统一、充满生机与活力的艺术整体。 为确保在机场进行合练时实现高度同步与精准无误，组委会对排练组织及时间分配进行了科学统筹，并保持严明的纪律作风。各支力量的广泛参与不仅彰显了开幕式文艺演出的宏大规模，还赞赏新时代军人的过硬本领、集体主义精神与全面风采。 除了以“腾飞吧，越南”为主题的开幕式文艺演出外，一系列精彩纷呈的文化艺术表演与交流活动也将在越南国际防务展举办期间全程上演，旨在服务广大民众与参观嘉宾。 具体而言，在户外展区，军犬部队和特工部队将在每日上午和下午带来专业技能及硬核武术表演。而在“越南文化空间”展区，公众可以欣赏并亲身体验文艺演出、水上木偶戏、光影雕塑、司令棋对弈以及群众歌舞等多姿多彩的文化艺术形式。 越南人民军总政治局宣训局文化文艺处处长邓美幸大校表示，在不同空间科学布局各类演艺活动，有助于参观者全方位了解越南人民军丰富多彩的文化与精神生活。借此，公众不仅能直观感受到人民军队的强大实力、严明纪律与随时备战能力，更能深切体会到新时代军人的美好心灵、创造活力以及报效祖国的崇高渴望。（完）
 
@@ -1603,6 +1593,34 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 標籤：一周要闻、美国、贸易协定谈判
+
+
+---
+### 在白龙尾岛海域遇险的十名船员成功获救
+
+*2026-12-27 18:42｜更新：2026-12-27 18:58*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8h4DRIX-wUmb5iZWEo_tMDrs4kKGIdSjAGboc1I1BmNw0KDxexGca8ShaKnxFAaq0kBUcEAWcWy6ArxI9YRUzfuP4y6d8ixScuqNkcRALFPoh0_AQY0XLsnoRqJZiLsHvInzKyzkphpJYlPjTcdXWs2%2Fvnanet_potal-hai-phong-cuu-nan-thanh-cong-10-thuyen-vien-gap-nan-o-khu-vuc-bien-bach-long-vi-9248768.jpg.webp&q=75"></div>
+
+越通社海防——据海防市边防部队指挥部消息，白龙尾边防哨所近日同有关职能部门配合，在白龙尾岛海域及时营救了一艘遇险渔船上的10名船员。 初步消息显示，12月26日7时30分许，由黎飞担任船长的ĐNa 90525-TS号渔船在白龙尾岛以西南方向约7海里的j海域作业时遇险。当时海上风浪达7至8级，船体船板破裂进水，面临沉没风险。船长随即发出求救信息，请求职能部门支援搜救。 接到信息后，海防市边防部队迅速调集力量，通知附近海域作业渔船赶赴现场开展营救，同时与越南海军第一区、海警第一区及渔政部门协同开展救援工作。 海军第一区司令部下令951号舰迅速前往事发海域组织搜救。与此同时，附近一艘岘港渔船也赶抵现场协助遇险渔船。 受恶劣天气影响，接近遇险渔船难度较大。951号舰随即实施带缆拖带方案，将遇险渔船拖往安全区域。截至12月27日5时，951号舰成功将ĐNa 90525-TS号渔船拖至距白龙尾岛约3海里的港池口水域。 随后，白龙尾边防哨所派出人员和船只接应，将渔船及10名船员安全拖带进岛。抵达后，有关职能部门协助开展抽水排涝、安全锚泊、核查受损情况以制定修复方案，并对船员提供协助。（完）
+
+標籤：白龙尾岛海域、遇险船员、获救、海警、An toàn giao thông、ATGT
+
+
+---
+### 越南政府常务副总理范家足出席永昂LNG接收站项目开工仪式
+
+*2026-12-27 18:36｜更新：2026-12-27 18:58*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8h4DRIX-wUmb5iZWEo_tMDrKqHVBD-tSdNr3rKmSuCMJhGCwIVM7-j56-EGU0_8f-64249g9h3C_AJDjPe9mrKqEKJN8jkU8h-aby9UegNpuG9wAFVKZ2IuXlN-djFOKW-fXBPUc5G3T5R-GZy427qp%2Fvnanet_potal-pho-thu-tuong-pham-gia-tuc-du-le-khoi-cong-du-an-kho-cang-lng-vung-ang-9248935.jpg.webp&q=75"></div>
+
+越通社河静——12月27日，越南天然气总公司与河静省在河静省横山坊永昂经济区联合举行永昂液化天然气（LNG）接收站项目（北中部LNG枢纽）开工仪式。越共中央政治局委员、政府常务副总理范家足出席开工仪式。 永昂LNG接收站项目总投资额约30.228万亿越盾（约合11.39亿美元），设计年接收能力300万吨LNG，预计于2030年第一季度投运。项目占地47.26公顷陆域及约426公顷水域，建设内容包括2座总容积40万立方米的LNG储罐、可接卸12.3万吨级LNG运输船的泊位，以及海水再气化、蒸发气处理、控制和消防等配套系统。 永昂LNG接收站被确定为中部以北LNG枢纽的核心节点，近期将保障永昂三号、广泽二号和广泽三号三座电厂的用气需求，并逐步向电力中心、经济区及工业园区拓展供气，未来拟通过沿海输气干线与北部LNG枢纽实现互联互通，助力保障国家能源安全。 越南工贸部副部长阮越山在开工仪式上表示，根据调整后的《第八个电力规划》，LNG燃气发电发挥着灵活基荷电源作用，能够快速响应电力负荷变化，并支持将占比不断提高的可再生能源接入国家电网。
+
+采用大型中心化LNG接收站开发模式，不仅能增强中部以北地区的LNG接卸、储备与灵活调配能力，还能集约利用水域、土地及港口基础设施，降低“气—电”全产业链的投资与运营成本，压减发电成本，为顺利落实调整后的《第八个电力规划》作出贡献。
+
+河静省人民委员会主席潘天定指出，河静省正与越南国家石油公司（Petrovietnam）协作推进在永昂经济区建设生态工业—能源中心的方案。结合装机容量1500兆瓦的永昂三号LNG热电厂及输配气基础设施，该项目将为研究发展工业气体、利用LNG冷能、建设数据中心、新能源及绿色产业奠定基础，从而逐步在中部以北地区构建现代化工业—能源生态系统。（完）
+
+標籤：越南政府常务副总理范家足、永昂LNG接收站、开工仪式、可再生能源、An ninh năng lượng、NQ 70
 
 
 ---
@@ -1656,7 +1674,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 
 *2026-12-27 16:45｜更新：2026-12-27 16:56*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIZnrCgWbVFOKC9alGktr3o4MohLn9kTgmqj3sWIMTMQWMuN21mkaHoOvtKB6kuE1wP0FArlutojoZyTROB-LvH0Lx7zsCppjYDGtIBXAgEcdQ%2Fvnanet_potal-giao-luu-nghe-thuat-quang-ninh-quang-tay-nam-2026-9232038.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIZnrCgWbVFOKC9alGktr3o4MohLn9kTgmqj3sWIMTMQWMuN21mkaHoOvtKB6kuE1wP0FArlutojoZyTROB-LvH0Lx7zsCppjYDGtIBXAgEcdQ/vnanet_potal-giao-luu-nghe-thuat-quang-ninh-quang-tay-nam-2026-9232038.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社北京——应中华人民共和国国务院总理李强的邀请，越南社会主义共和国政府总理黎明兴于2026年12月27日至28日率领越南高级代表团赴中国广西桂林出席湄公河—澜沧江合作第五次领导人会议。 接受越通社驻华记者的采访时，广西专家学者表示，在澜湄合作不断深化的背景下，广西与越南有巨大潜力进一步加强互联互通，推动区域经贸合作提质升级。 广西社会科学院越南研究所所长陈红升研究员表示，桂越经贸合作基础扎实。2025年，双方进出口额首次突破3000亿人民币，同比增长5.4%，越南已连续27年保持广西第一大贸易伙伴地位，桂越贸易约占中越贸易总额的七分之一；2026年前两个月，双方进出口额达456亿元，同比增长12.1%，保持良好势头。 陈红升认为，随着中国—东盟自贸区3.0版升级议定书生效实施，下一阶段，应由扩大贸易规模进一步转向提升通道效率、产业协同和贸易附加值。其中，双方应集中于完善跨境综合交通网络、提升智慧口岸和通关便利化水平、推动通道经济向产业经济升级、完善企业服务和规则保障等。 谈及广西与越南在深化创新合作领域，为澜湄区域发展注入新动能时，陈红升指出，今年4月，越共中央总书记、国家主席苏林成功对中国进行国事访问，两国发表联合声明，确立按照“六个更”总体目标构建更高水平具有战略意义的中越命运共同体，签署32份双边合作文件；苏林总书记在广西南宁参访时特别强调，希望双方共同努力“把科技创新培育成为合作的核心驱动力”。 为落实两党两国领导人共识，陈红升表示，桂越创新合作可从以下领域着力：一是发展智慧口岸与跨境物流，二是赋能农业与制造业升级，三是拓展数字经济和科技创新新增量，四是共建创新人才与产业生态。 关于双方还可以开展哪些务实合作，以促进民心相通，陈红升表示，民心相通重在常来常往，更重在机制化、基层化和青年化。2025年，中国游客赴越南超过530万人次；东兴口岸出入境人员近1000万人次，是中国出入境人数最多的陆路口岸之一；广西与越南广宁等五省市党委书记新春会晤机制已连续举办11年。双方可在现有基础上开展以下务实合作：一是深化地方与青年交流。二是加强教育与科研合作。三是打造跨境文旅品牌。四是传承和阐释传统友谊。五是扩大公共健康与公益合作。六是丰富边境民间交流品牌。 陈红升强调，通过政府引导、社会参与、市场协同和民众受益相结合，桂越人文交流能够更好发挥增进理解、厚植友谊、夯实澜湄区域合作社会基础的作用。（完）
 
@@ -1683,18 +1701,6 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 陈红升研究员强调，十年来，六国秉持“发展为先、平等协商、务实高效、开放包容”的澜湄精神，创造了“天天有进展、月月有成果、年年上台阶”的澜湄速度。（完）
 
 標籤：湄澜合作十周年、陈红升、水文共享、综合执法中心、榴莲出口、湄澜合作2.0版、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-
----
-### 越南外交部要求加紧普及税收新政，助力侨胞安心回国
-
-*2026-12-27 15:52｜更新：2026-12-27 17:03*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8h4DRIX-wUmb5iZWEo_tMDrnIb5rdhBH5A5Ete2toSdH7CB2tr-y5cSrOIUCrlxgWkgZBIM6APxaybGpsfAjg1cq1cbDV8sRghNZ8i3KxydN4swL4Q5gL5Qg50zuwFZRa-O41s7PbQPWmtlU2r4S5nA%2Fvnanet_potal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-9247432-2.jpg.webp&q=75"></div>
-
-越通社河内——据越南外交部消息，2026年12月25日，越南政府颁布了关于在执行税收管理法过程中实施特殊政策的第51/2026/NQ-CP号决议，旨在解决包括海外定居越南人在内的纳税人在未履行纳税义务导致的暂缓出境及税号办理手续方面面临的困难和障碍。 根据政府总理黎明兴的指示，外交部已下发公函，要求越南各驻外代表机构加紧向当地越南人群体广泛普及该决议内容，帮助侨胞深入了解政策，安心回国探亲，特别是在即将到来的春节期间。 外交部同时要求驻外代表机构在政策落实过程中主动掌握情况及侨胞反馈，及时向国内做出反映以便协调解决。 政府及时颁布第51号决议，体现了越南党和国家在关心和保障包括海外越南人群体在内的民众权益方面的一贯主张和政策，坚持在政策制定和落实过程中将人民置于中心位置。 越南外交部海外越南人国家委员会将继续与财政部税务局及相关部门密切配合，及时更新信息，协助侨胞解决新出现的困难和障碍。（完）
-
-標籤：越南外交部、税收新政、侨胞、安心回国、Nghị quyết 66、pháp luật、đột phá thể chế、NQ 66
 
 
 ---

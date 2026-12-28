@@ -1,3 +1,41 @@
+### AI demand drives Hong Kong's export growth
+
+*2026-12-28 17:14*
+
+Hong Kong’s external merchandise trade posted another month of strong year-on-year growth in November, with both e...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883131_1_20261228165505.jpg&q=75"></div>
+
+A government spokesman attributes the strength of trade to sustained demand for AI-related electronic products. File photo: RTHK
+
+Hong Kong’s external merchandise trade posted another month of strong year-on-year growth in November, with both exports and imports climbing, government data showed on Monday. According to the Census and Statistics Department, exports rose 43.3 percent from a year earlier to HK$672.1 billion, slowing from October’s 65.6 percent increase. Imports increased 36.9 percent to HK$708.5 billion, after a 56.2 percent gain in October. The gap left a visible trade deficit of HK$36.4 billion, equivalent to 5.1 percent of the value of imports. For the first 11 months of the year as a whole, exports were up 47 percent from the same period in 2025, while imports rose 45.3 percent. The cumulative visible trade deficit stood at HK$475 billion, or 6.4 percent of imports. On a seasonally adjusted basis, exports rose seven percent in the three months ending November from the preceding three months, while imports increased 4.3 percent. Growth was broad-based, with November exports to Asia rising 44.1 percent. Exports to Mexico and the United States also surged, by 230.5 percent and 83.5 percent, respectively. Key export drivers included electrical machinery and parts, up 41.3 percent; office and automatic data processing machines, up 108.5 percent; and telecommunications equipment, up 56.8 percent. A government spokesman attributed the strength to sustained demand for AI-related electronic products and said robust global AI demand should continue to support trade. However, growth may ease due to high-base effects, and external uncertainties warrant close monitoring.
+
+
+---
+### Four hurt, one dead as blast collapses German building
+
+*2026-12-28 17:07*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883130_1_20261228165452.jpg&q=75"></div>
+
+Emergency responders sift through the remains of a building for survivors in Leverkusen. Photo: Reuters
+
+One person was killed and four injured after an explosion caused an apartment building to collapse in the western German city of Leverkusen early on Monday, public broadcaster WDR said, citing the country's state interior minister Herbert Reul. Around 300 emergency workers were searching the rubble for survivors, with several residents already pulled out alive and others still missing. The four-storey building in the city's Alkenrath district collapsed overnight after neighbours reported hearing a loud explosion, Bild newspaper reported. "It seems that the explosion happened from above, not below," Reul said at the scene, according to WDR. He cautioned against speculation about the reason for the collapse and the chances of finding survivors. Residents told WDR that the house had no gas connection and was connected to the district heating system. Rescue workers used sniffer dogs and picks to search through the wreckage by hand, while a crane was brought in to remove heavy concrete debris. Smoke continued to rise from the site of the collapse as neighbouring buildings were evacuated. Authorities said 15 people were registered at the building, but it remained unclear how many were inside when it collapsed. (Reuters)
+
+
+---
+### HK, Kospi bear brunt of losses from US chip concerns
+
+*2026-12-28 17:05*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883124_2_20261228170520.jpg&q=75"></div>
+
+The Hang Seng Index ended trading for Monday down 313 points, or 1.4 percent, at 22,383 in Hong Kong. File photo: RTHK
+
+Hong Kong shares fell the most in a month on Monday while mainland stocks edged lower as chip-curb worries and slowing industrial profit growth data weighed on risk appetite. The Hang Seng Index ended trading for the day down 313 points, or 1.4 percent, at 22,383 on turnover of HK$157.69 billion as the benchmark logged its worst day in a month. The tech index dropped 126 points, or 3.5 percent, to 3,495 while the China Enterprises Index fell 139 points, or 1.8 percent, to 7,609. On the mainland, the benchmark Shanghai Composite Index inched four points, or 0.11 percent, down to end at 3,553. The Shenzhen Component Index was 35 points, or 0.34 percent, lower at 10,274 while the ChiNext was up five points, or 0.23 percent, at 2,194. Turnover for the main Shanghai and Shenzhen markets amounted to about 1.13 trillion yuan, down from 1.23 trillion yuan on Friday. Fibre optic, wind power equipment and battery stocks led gains while precious metals, film and cinema, as well as real estate stocks were among the biggest losers. Market sentiment remains under pressure, with investors closely monitoring the fallout from sweeping US chip export controls and potential countermeasures from China. The losses came after US President Donald Trump said on Sunday he would allow a bill meant to curb China's access to advanced AI chips to become law without his signature, and warned that it would harm relations with Beijing. Hong Kong-listed chip and large language model shares led the decline. Z.AI tumbled 19 percent in its worst showing in five months while chipmaker SMIC dropped 5.2 percent to its lowest closing level in 18 months. Analysts said external headwinds, including the chip curbs and growing expectations for another US rate hike in January, dampened sentiment. "Reduced availability of overseas AI chips is, on one hand, slowing the pace of domestic computing infrastructure expansion, while on the other, it is altering market assumptions for supply chain orders and capital expenditure guidance," Nanhua Futures said in a note. In mainland A-shares, optical networking and telecommunication shares outperformed as data showed profits at makers of computers, communication equipment and other electronics jumped 103.1 percent in January-November, making electronics the strongest-performing sector. Cybersecurity shares including Topsec Technologies and Tongding Interconnection Information jumped by their daily upper limit of 10 percent after domestic media outlet Caixin reported that hackers using AI breached settlement accounts at more than 50 third-party payment firms in China. The startup board ChiNext Composite index rose 0.2 percent and Shanghai's tech-focused Star50 index was down 1.8 percent. In Tokyo, the Nikkei fell 297 points, or 0.49 percent, to close at 59,947, with losses of 1.07 percent for chip-testing equipment maker Advantest and 3.24 percent for memory chipmaker Kioxia. The broader Topix reversed course to end five points, or 0.14 percent, higher at 3,916. In Seoul, the Kospi ended down 107 points, or 2.05 percent, at 5,139, with falls of 2.72 percent for index heavyweights Samsung Electronics and 3.74 percent for SK Hynix. (Agencies)
+
+
+---
 ### HK ready for New Year's Eve border surge: CS
 
 *2026-12-28 16:38*
@@ -98,7 +136,7 @@ A draft amendment to the Price Law was submitted on Monday to the 26th session o
 
 *2026-12-28 13:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883089_1_20261228124358.jpg&q=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883089_1_20261228124358.jpg&q=1"></div>
 
 A family of five heading to Hokkaido have prepared down jackets and snow boots for their trip. Photo: RTHK
 
@@ -136,7 +174,7 @@ Bangladesh's ousted prime minister Sheikh Hasina landed in India's Kolkata on Mo
 
 *2026-12-28 11:58*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883069_1_20261228105707.jpg&q=60"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883069_1_20261228105707.jpg?w=800&ssl=1&quality=65"></div>
 
 Authorities say Po Pin Chau operations were smooth with the new arrangement. Photo courtesy of the Agriculture, Fisheries and Conservation Department
 
@@ -172,7 +210,7 @@ Asian stocks made a tentative start to the final week of the year on Monday as i
 
 *2026-12-28 10:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883063_1_20261228103550.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883063_1_20261228103550.jpg?w=800&ssl=1&quality=75"></div>
 
 Tony Popovic was appointed head coach of the Socceroos in September 2024, replacing Graham Arnold. File photo: Reuters
 
@@ -200,7 +238,7 @@ India's West Bengal state promised to protect ousted former Bangladeshi prime mi
 
 Yemen's Houthis said Saudi strikes killed 18 people at a market in Taiz province on Sunday, while government forces...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883039_1_20261228073908.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883039_1_20261228073908.jpg?w=800&ssl=1&quality=75"></div>
 
 People ride in a car packed with luggage as they flee their neighbourhood amid advances by Houthi forces in Taiz, Yemen. Photo: Reuters
 
@@ -224,7 +262,7 @@ US Vice President JD Vance proposed direct talks with Iran earlier this month to
 
 *2026-12-28 07:26*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883037_1_20261228072636.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883037_1_20261228072636.jpg?w=800&ssl=1&quality=75"></div>
 
 Recent US media reports said Washington was stepping up preparations for possible military action against Cuba, and a US Navy warship was filmed off the Cuban coast on Thursday. Photo: Scott Sanfilippo/ScottsCruises.com via Reuters
 
@@ -238,7 +276,7 @@ Cuban President Miguel Diaz-Canel on Sunday said Cuba does not want war but does
 
 The organisers of a concert in Cameroon's capital where 21 people were crushed to death have been arrested, the gov...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883036_1_20261228071159.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883036_1_20261228071159.jpg?w=800&ssl=1&quality=75"></div>
 
 At least 21 people were killed in a stampede ahead of French rapper Tiakola's concert in Cameroon. Photo: Reuters
 
@@ -252,7 +290,7 @@ The organisers of a concert in Cameroon's capital where 21 people were crushed t
 
 Serbia's Radomir Saicic won a presidential race boycotted by the main opposition party and overshadowed by a deadly...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883035_1_20261228070519.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883035_1_20261228070519.jpg?w=800&ssl=1&quality=75"></div>
 
 The student movement in Serbia has declared a sweeping victory for its candidate Radomir Saicic in the country's presidential election. Photo: Reuters
 
@@ -1179,43 +1217,3 @@ China has granted childcare subsidies to more than 29 million people across the 
 Long queues were seen at the West Kowloon High-Speed Rail Station as people headed out of Hong Kong for the Christmas break. Photo: RTHK
 
 Visitors from the mainland are heading to Hong Kong on Christmas Eve to soak up the festive atmosphere. At West Kowloon High-Speed Rail Station, one visitor, Sun, from Shenzhen said that, with Christmas not being a public holiday across the border, he had planned a day trip to the SAR. “Hong Kong has great Christmas vibes, better than on the mainland. I’m planning a city walk through Mong Kok, Tsim Sha Tsui and Central,” he said. “I’m not planning to go shopping. I might grab a bite at some local eateries and visit sightseeing spots to take in the harbour view. I expect to spend around HK$500 for the day.” Another visitor, a woman surnamed Li, is travelling with two friends from Guangzhou and plans to spend about HK$3,000 on cosmetics. “We travel to Hong Kong very often because it feels so familiar. It’s mainly Cantonese-speaking, so we feel right at home here,” she said. “I feel warmly welcomed, and the festive atmosphere feels different from other places. There are lots of Christmas trees, such as at China Hong Kong City and on Hong Kong Island – they look great, and I plan to take photos there.” Meanwhile, a couple from Shanghai said they expected to spend around 40,000 to 50,000 yuan during their three-day stay, with plans to buy new phones, toys and souvenirs. Further afield, a couple from Singapore turned to artificial intelligence to help plan their itinerary in Hong Kong. “We used AI to do a search and put together a guide,” the husband said. “It recommended WinterFest at the Peak, walking around Tsim Sha Tsui to see the parks and Christmas lights.” Long queues were also seen at the station on Thursday morning as people headed out of Hong Kong for the Christmas break. A traveller, who gave her name as Wong, is heading to Jiangxi for its wintry climate and arrived early to beat the crowds. “The tour leader said we need an hour and a half to get through immigration and clearance,” she said. “I hope to see snow, and mostly just take in the beautiful natural scenery.” Wong said she and her friends chose to spend Christmas on the mainland because taking the high-speed rail was more convenient than a long-haul flight, and she had never visited Jiangxi before. The Travel Industry Council said around 1,900 tour groups are expected to depart Hong Kong between December 20 and 29, similar to last year's figure. The council's executive director, Fanny Yeung, said short-haul tours account for the bulk of the bookings. "Because this year's Christmas holiday, counting weekends, only has three days, short-haul tour groups account for more. The most popular destinations are in the Greater Bay Area, within Guangdong. Some themed tours are the most popular, such as those including concert tickets or celebrity galas," she said. Yeung added that more than 65 percent of tour groups are taking the high-speed rail instead of flights due to high fuel surcharges.
-
-
----
-### 'No mechanical faults found in Ocean Park Tower'
-
-*2026-12-24 12:24*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882704_1_20261224122422.jpg&q=75"></div>
-
-Following a review of the incident, Ocean Park has said it has decided to adopt more prudent criteria for suspending rides. File photo: RTHK
-
-Ocean Park Tower will resume operations on Thursday after a technical investigation confirmed the ride's operational suspension in November involved no mechanical faults or operational issues, the park said. Dozens of visitors had been stranded mid-air on November 9 with park staff escorting 40 passengers down an emergency stairwell while firemen assisted another passenger with reduced mobility. No injuries were reported. The park said it has completed the probe and submitted a detailed report to the authorities. Following thorough checks and repeated testing, it said the attraction has been verified to meet all safety requirements. The investigation revealed that a sharp gust of wind that afternoon triggered the tower's automatic safety system, bringing the cabin to a controlled halt as designed – meaning the suspension showed the safety system had activated as intended during high winds. "Under the ride's default manufacturer safety design, once the safety mechanism is activated the cabin must remain stationary until all passengers have disembarked before lowering to ground level," the park said in a statement. Following a review of the incident, the park said it has decided to adopt more prudent criteria for suspending rides, with a view to minimising uncertainties caused by sudden gusts to ride operations in the park. It said the wind-speed suspension alert for park tower has been lowered from 64 km/h to 41 km/h, referencing the lower threshold of the Strong Wind Signal No 3. In addition, suspension arrangements for five wind-sensitive rides – the Ocean Park Tower, Ferris Wheel, Flying Swing, Whirly Bird and Hair Raiser – will now be linked with its cable car system. Alongside individual limits based on local wind readings, it said, a precautionary closure of all five rides will follow any wind-related suspension of the cable car across its wider footprint, even if local gusts have not reached their respective thresholds. The park said that once winds subside and safety checks are complete, service will resume promptly.
-
-
----
-### SK boss loses top court appeal against divorce payment
-
-*2026-12-24 11:52*
-
-South Korea's supreme court on Thursday upheld an appeals court ruling ordering SK Group chairman Chey Tae-won to p...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882694_1_20261224113233.jpg&q=75"></div>
-
-Chey Tae-won has said, through his lawyer, that he will pay his ex-wife US$706 million ordered by the courts. File photo: Reuters
-
-South Korea's supreme court on Thursday upheld an appeals court ruling ordering SK Group chairman Chey Tae-won to pay 944 billion won, or US$706 million, to his former wife, Roh Soh-yeong, bringing a years-long legal battle to a close. The ruling, which is final, dismissed Chey's appeal against a July decision by the Seoul high court, which ordered him to pay the sum in cash and allowed him to keep his shares in SK Inc, the holding company of South Korea's second-largest conglomerate. The divorce proceedings began in 2017 and have engrossed the South Korean public due to the stature of both parties. Roh, the daughter of a former South Korean president, married Chey in 1988. In 2015, Chey publicly disclosed an extramarital affair and said he had fathered a child outside his marriage. The case had also drawn investor attention because of Chey's 17.9 percent stake in SK Inc, the main source of his wealth. SK Inc holds a stake of about 32 percent in the top shareholder of chipmaker SK Hynix, which is a key supplier of high-bandwidth memory chips for AI processors for Nvidia and whose shares have soared due to the AI boom. Analysts have said Chey may need to sell shares or use them as collateral to fund a payout, but that this is unlikely to affect management control of the group. "Chairman Chey Tae-won respects the supreme court's judgment and will faithfully fulfill his obligation to divide the assets as determined by the final ruling," Chey's legal counsel said in front of the court building. Roh's legal counsel said they respect the Supreme Court's decision. (Reuters)
-
-
----
-### Malaysian king orders Anwar turncoat ministers to stay
-
-*2026-12-24 11:26*
-
-Malaysia's King Sultan Ibrahim said on Thursday that he has ordered ministers and deputy ministers who reportedly r...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882691_1_20261224111201.jpg&q=75"></div>
-
-Umno leaders announce their decision to leave the ruling coalition at a press conference in Kuala Lumpur. File photo: Reuters
-
-Malaysia's King Sultan Ibrahim said on Thursday that he has ordered ministers and deputy ministers who reportedly resigned recently from cabinet to remain in their posts, citing the need to maintain government stability. The order came after the Barisan Nasional coalition, which includes the once-dominant United Malays National Organisation (UMNO), said this week that it had lost confidence in Prime Minister Anwar Ibrahim and that all its ministers would step down. Anwar said on Tuesday he had secured enough parliamentary support to continue governing without Barisan Nasional, but would defer appointing new cabinet members until he had received resignation letters from the bloc's ministers. The national palace said on Thursday that King Sultan Ibrahim had received from Anwar a list of ministers and deputy ministers who had expressed their intention to resign. The monarch, however, asked for them to remain in their posts to allow the government to serve out its full term, it said in a statement. "Every member of the administration must discharge the duties and responsibilities entrusted to them with the utmost commitment and integrity, while prioritising the welfare of the people for the well-being of the nation,” Sultan Ibrahim said, according to the palace. (Reuters)

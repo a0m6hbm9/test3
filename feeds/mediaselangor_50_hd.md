@@ -1,3 +1,57 @@
+### SMUE申请需求殷切 王诗棋促增额至10万
+
+*2026-12-28 09:27｜刘淑美*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/8667c93a1571f18ff6ecfef840940932.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SMUE申请需求殷切 王诗棋促增额至10万</em></p>
+
+（沙登28日讯）史里肯邦安区州议员王诗棋促请雪州政府明年重新开放 雪州乐龄亲善基金（SMUE） 及残障人士亲善计划（SMIS）的申请，并建议将申请名额增加至至少10万个，让更多符合资格的乐龄人士及残障人士受惠。
+
+王诗棋今日出席派发保健品及鸡精予200名沙登年长村民的活动后指出，雪州乐龄亲善基金及残障人士亲善计划于今年9月17日重新开放申请，但原定的5万个名额在短短 两三周内便已额满 ，反映申请需求殷切。
+
+“在刚结束的雪州议会中，许多州议员都反映现有的5万个名额不足以应付需求，因此希望州政府能够再次开放申请，甚至有议员建议不设名额限制。”
+
+她说，若州政府仍决定限制申请人数，希望至少能将名额增加至10万个，以让更多符合资格者获得相关福利。
+
+“我们也希望明年第一季度举行的雪州议会，能够为这项计划带来好消息。”
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/09/5e1b4d6249ece906ee3527b67aeee8c1.jpg?w=1200&ssl=1&quality=75"></div>
+
+她指出，雪州目前已逐步迈入银发社会，因此州政府有必要进一步完善乐龄人士福利，同时推动更多乐龄友善政策，以照顾人口老龄化所带来的需求。
+
+雪州政府体恤长者对国家与社会做出的贡献，凡年满60岁及以上的雪州人民，皆可登记成为雪州乐龄亲善基金（SMUE）会员；持有残疾卡（OKU）的特殊人士则可登记雪州特殊人士亲善基金（SMIS）。
+
+据早前报道，雪州政府为乐龄人士与残疾人士推出的2026年亲善计划（Skim Mesra）而重新开放5万个名额，申请者必须确保符合资格，一旦申请获批，将从2027年享有150令吉的生日购物券福利。
+
+王诗棋指出，史里肯邦安区州选区的雪州乐龄亲善基金（SMUE）领取率高居全雪州首位。
+
+她说，为确保符合资格的乐龄人士都能领取相关福利，一旦发现有人尚未领取，村委会及村长便会主动逐一联系，甚至亲自上门派送购物券。
+
+“只要掌握他们的联络电话及住址，我们都会亲力亲为，确保他们领取福利，因此选区每个季度的领取率都位居雪州前列。”
+
+標籤：SMUE、王诗棋、名额
+
+
+---
+### 安华明日在怡保宣布内阁小改组
+
+*2026-12-28 09:11｜马新社*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/29c9450404a26d2367b4bbe73d4b3308.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华明日在怡保宣布内阁小改组</em></p>
+
+（和丰28日讯）首相拿督斯里安华明日将在怡保针对内阁小改组作出重要宣布。
+
+他说，他今早在新山巴西柏兰宜王宫觐见国家元首苏丹依布拉欣时已提呈有关内阁小改组的建议，并获得陛下御准。
+
+他说，此举旨在让政府能全力专注于国家发展项目，同时厘清有关内阁成员职务安排所引起的混淆。
+
+“陛下今天的声明也提到，首相将进行内阁小改组。明天我将在怡保发表声明作出解释，我是打扪国会议员，也代表霹雳州人民。我希望表达敬意，选择在怡保发布这项重要声明。”
+
+他今日在“与和丰社群人民宴会”上致词时，这么说。
+
+標籤：安华、内阁、改组
+
+
+---
 ### 雪州水供公司推7大安全守则 加强战略资产防护
 
 *2026-12-28 09:04｜雪兰莪媒体团队*
@@ -64,11 +118,11 @@
 
 
 ---
-### 为免引发混淆负面观感维护党形象 亨利否认闹情绪辞民进党署理主席
+### 一心想维护民进党形象 亨利否认闹情绪辞署理职
 
 *2026-12-28 08:35｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/868d638a09e707eee03a2c97909e21cf.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>为免引发混淆负面观感维护党形象 亨利否认闹情绪辞民进党署理主席</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/868d638a09e707eee03a2c97909e21cf.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一心想维护民进党形象 亨利否认闹情绪辞署理职</em></p>
 
 （古晋28日讯）石隆门州议员拿督亨利吉聂强调，他昨日宣布辞去砂拉越民进党（PDP）署理主席职并非由于未受委州部长而闹情绪，而是在砂拉越2026至2030年新届内阁阵容公布后，为维护党的形象而作出该决定。
 
@@ -128,7 +182,7 @@
 
 *2026-12-28 08:15｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ede05171f7f43f889c7365e0c11b1d2c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【甘榜布迪曼土崩】已移除坠落巨石 料今午重开路段</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=75"></div><p align="center"><em>【甘榜布迪曼土崩】已移除坠落巨石 料今午重开路段</em></p>
 
 （莎阿南28日讯）雪兰莪州巴生县中路甘榜布迪曼（Kampung Budiman）于本月25日发生 土崩事故 后，当局已完成现场的巨石移除工作。
 
@@ -544,58 +598,6 @@ BCA则于12月24日宣布，将普通用户通过数码银行平台myBCA进行�
 
 
 ---
-### SIDEC强化人工智能生态圈 遴选10初创企业参与孵化计划
-
-*2026-12-28 05:04｜Rafiqah Rauf*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d2aa5c5be3f62cd07240cb6fab1959b8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SIDEC强化人工智能生态圈 遴选10初创企业参与孵化计划</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fc36245c124137950258d99741519f99.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/af3a38f772032527285ee75244a4733b.png?w=1200&ssl=1&quality=75"></div>
-
-（莎阿南28日讯）雪兰莪资讯科技及数码经济机构（Sidec）将通过2027年启动的“AI Factory”计划，遴选10家人工智能（AI）初创企业，参与为期一年的孵化计划，以推动本地科技产品商业化。
-
-雪州资讯科技及数码经济机构初创企业与数码化组主任阿末沙曼指出，这项隶属于雪州初创企业园区（Selangor Startup Campus）的计划，目标是在一年内协助本地科技产品实现商业化。
-
-他说，获选企业将进驻马来西亚半导体集成电路设计园区第一园区（Malaysia Semiconductor IC Design Park 1），接受相关培训，并获得设备补贴及人工智能基础设施的使用权限。
-
-“我们将在园区提供培训或设备补贴，例如让企业使用图形处理器（GPU）训练人工智能模型。同时，我们也将与亚马逊云端运算服务（AWS）及MaiStorage合作，提供 人工智能服务器 。”
-
-“我们将设立为期一年的孵化中心，并期望有关产品能在这段期间内实现商业化。”
-
-他接受《雪兰莪媒体》时事访谈（Bicara Semasa）节目采访时，如是指出。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4d61c6f65feb85a7f57435810bee6c2b.png?w=1200&ssl=1&quality=75"></div>
-
-阿末沙曼表示，发展人工智能生态圈，也是推动马来西亚从传统贸易型国家转型为科技型国家的努力之一。
-
-专注于晶片研发（R&D）的马来西亚半导体集成电路设计园区，其设立也有助于实现上述愿景。
-
-另一方面，阿末沙曼提醒中小型企业，应积极提升人工智能应用技能，以免错失商机。
-
-他说，人工智能技术的发展，尤其对数码营销及平面设计等服务领域带来影响，因为部分工作如今已可通过人工智能完成。
-
-他将当前人工智能的发展，比喻为约10年前电子商务兴起的情况。当时部分商家不以为意，但电子商务后来逐渐成为重要的商业平台。
-
-“即使不使用这些平台，我们仍然可以做生意，并非完全无法经营，但利润可能会减少。人工智能也是一样。”
-
-“雪州市场竞争非常激烈，我们必须学习人工智能技术。因此，我们也推出了‘雪州AI勇士’（Wira AI Selangor）计划。”
-
-他说，该计划主要面向微型、中小型企业、公共服务人员，以及州政府子公司员工，旨在提升他们对人工智能的认识及应用能力。
-
-阿末沙曼指出，有关计划不仅涵盖生成式人工智能（Generative AI），也包括代理式人工智能（Agentic AI），让企业能够将相关技术应用于日常工作流程，包括付款管理及人力资源管理等领域。
-
-上述努力也与雪州政府的规划相呼应。州政府预计于2027年6月提呈雪州人工智能白皮书，以进一步加强人工智能技术在州行政管理及民众日常生活中的应用。
-
-雪州大臣拿督斯里阿米鲁丁早前表示，人工智能将成为州政府未来的重点发展领域之一，包括与政府机构及教育领域合作，推动人工智能技术的应用计划。
-
-有关白皮书将分3个阶段制定，分别涵盖研究与基准评估、文件编制，以及制定数码政府行动指南（Digital Government Playbook）。
-
-標籤：SIDEC、AI Factory、初创企业、人工智能
-
-
----
 ### APM加强备灾应对东北季风 必要时调动各县州人力资产
 
 *2026-12-28 04:51｜马新社*
@@ -726,29 +728,63 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 “我昨天也与首相会面。他还问我什么时候打卡上班？有关委任已经宣布好几天了。”
 
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ed29a5548d0b6ac7397a5beb07459e44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>赛夫丁走马上任掌管乡村部 延续部门政策与计划以惠民</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/06/3386c62297ac991640771403a05b6daf.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>赛夫丁促巫统退出雪州政府 辞去所有政治委任官职</em></p>
+
 標籤：赛夫丁、乡村及区域发展部
 
 
 ---
-### 赛夫丁走马上任掌管乡村部 延续部门政策与计划以惠民
+### SIDEC强化人工智能生态圈 遴选10初创企业参与孵化计划
 
-*2026-12-28 03:59｜马新社*
+*2026-12-28 05:04｜Rafiqah Rauf*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ed29a5548d0b6ac7397a5beb07459e44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>赛夫丁走马上任掌管乡村部 延续部门政策与计划以惠民</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d2aa5c5be3f62cd07240cb6fab1959b8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SIDEC强化人工智能生态圈 遴选10初创企业参与孵化计划</em></p>
 
-（布城28日讯）乡村及区域发展部长拿督斯里赛夫丁纳苏申指出，他将致力延续部门的政策与计划，并与2026至2030年乡村及区域发展部策略计划，保持一致。
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fc36245c124137950258d99741519f99.png?w=1200&ssl=1&quality=75"></div>
 
-这名前内政部长在履新后，首次召开记者会时说，在本届政府剩下的任期里，首要任务是确保目前正在推行且证明有效的政策与计划得以延续，同时改善或重新检讨成效不彰的措施。
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/af3a38f772032527285ee75244a4733b.png?w=1200&ssl=1&quality=75"></div>
 
-“首先是确保乡村部核心职能的延续，因为这些职能已在部门策略计划下详尽规划。
+（莎阿南28日讯）雪兰莪资讯科技及数码经济机构（Sidec）将通过2027年启动的“AI Factory”计划，遴选10家人工智能（AI）初创企业，参与为期一年的孵化计划，以推动本地科技产品商业化。
 
-“任何已经规划的政策与计划，以及部分已在实施中的，只要进展顺利，我们将继续推进，以确保最终惠及人民。”
+雪州资讯科技及数码经济机构初创企业与数码化组主任阿末沙曼指出，这项隶属于雪州初创企业园区（Selangor Startup Campus）的计划，目标是在一年内协助本地科技产品实现商业化。
 
-他今早约9时在部门打卡后，接着聆听部门高层作出的简短汇报。
+他说，获选企业将进驻马来西亚半导体集成电路设计园区第一园区（Malaysia Semiconductor IC Design Park 1），接受相关培训，并获得设备补贴及人工智能基础设施的使用权限。
 
-赛夫丁是在政府于12月21日宣布后，从内政部长转任乡村及区域发展部长。
+“我们将在园区提供培训或设备补贴，例如让企业使用图形处理器（GPU）训练人工智能模型。同时，我们也将与亚马逊云端运算服务（AWS）及MaiStorage合作，提供 人工智能服务器 。”
 
-標籤：赛夫丁、乡村及区域发展部、内政部
+“我们将设立为期一年的孵化中心，并期望有关产品能在这段期间内实现商业化。”
+
+他接受《雪兰莪媒体》时事访谈（Bicara Semasa）节目采访时，如是指出。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4d61c6f65feb85a7f57435810bee6c2b.png?w=1200&ssl=1&quality=75"></div>
+
+阿末沙曼表示，发展人工智能生态圈，也是推动马来西亚从传统贸易型国家转型为科技型国家的努力之一。
+
+专注于晶片研发（R&D）的马来西亚半导体集成电路设计园区，其设立也有助于实现上述愿景。
+
+另一方面，阿末沙曼提醒中小型企业，应积极提升人工智能应用技能，以免错失商机。
+
+他说，人工智能技术的发展，尤其对数码营销及平面设计等服务领域带来影响，因为部分工作如今已可通过人工智能完成。
+
+他将当前人工智能的发展，比喻为约10年前电子商务兴起的情况。当时部分商家不以为意，但电子商务后来逐渐成为重要的商业平台。
+
+“即使不使用这些平台，我们仍然可以做生意，并非完全无法经营，但利润可能会减少。人工智能也是一样。”
+
+“雪州市场竞争非常激烈，我们必须学习人工智能技术。因此，我们也推出了‘雪州AI勇士’（Wira AI Selangor）计划。”
+
+他说，该计划主要面向微型、中小型企业、公共服务人员，以及州政府子公司员工，旨在提升他们对人工智能的认识及应用能力。
+
+阿末沙曼指出，有关计划不仅涵盖生成式人工智能（Generative AI），也包括代理式人工智能（Agentic AI），让企业能够将相关技术应用于日常工作流程，包括付款管理及人力资源管理等领域。
+
+上述努力也与雪州政府的规划相呼应。州政府预计于2027年6月提呈雪州人工智能白皮书，以进一步加强人工智能技术在州行政管理及民众日常生活中的应用。
+
+雪州大臣拿督斯里阿米鲁丁早前表示，人工智能将成为州政府未来的重点发展领域之一，包括与政府机构及教育领域合作，推动人工智能技术的应用计划。
+
+有关白皮书将分3个阶段制定，分别涵盖研究与基准评估、文件编制，以及制定数码政府行动指南（Digital Government Playbook）。
+
+標籤：SIDEC、AI Factory、初创企业、人工智能
 
 
 ---
@@ -756,11 +792,11 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 *2026-12-28 03:30｜Norrasyidah Arshad*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fa1a4977bc13dcdeb1ae55ef8bfb5f947.jpg&q=75"></div><p align="center"><em>雪州公务员获两个月特别援金 减轻开学及生活负担</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/a1a4977bc13dcdeb1ae55ef8bfb5f947.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州公务员获两个月特别援金 减轻开学及生活负担</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F8dba8c8952934c78c754d1ab6bdbc044.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/8dba8c8952934c78c754d1ab6bdbc044.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fcfbfa8144c853eacafd9b280679dae22.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/cfbfa8144c853eacafd9b280679dae22.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南28日讯）雪兰莪州公务员获得相等于两个月薪资的 “2026年我们雪州特别援助金” （BKK Kita Selangor 2026），有助减轻人民的生活成本负担，包括应付子女新学年的开学开销。
 
@@ -770,7 +806,7 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 他接受《雪兰莪媒体》访问时表示，他将会充分利用该笔援金以支付孩子的开学费用，并为即将出生的孩子准备所需用品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F249f9472619006c527ec30b158840c0b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/249f9472619006c527ec30b158840c0b.jpg?w=1200&ssl=1&quality=75"></div>
 
 雪州政府大厦（SUK）行政助理阿迪阿兹说，除了为孩子添购开学用品外，他也会利用这笔援金带家人出游及休闲放松。
 
@@ -778,7 +814,7 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 “有了这笔援助金，公务员肯定会更有动力，为雪州提供最优质的服务。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc2aa4115e9e5aac5c040dd004f031e3f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c2aa4115e9e5aac5c040dd004f031e3f.jpg?w=1200&ssl=1&quality=75"></div>
 
 另一方面，雪州伊斯兰宗教局（JAIS）公关努莎米拉则说，她计划利用这笔援助金增加朝圣基金局（Tabung Haji）的储蓄，同时购买家中所需的电器用品。
 
@@ -792,7 +828,7 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 “部分援金也会用来带家人度假，希望在新的一年到来前，让孩子和妻子开心，非常感谢州政府，养育孩子需要相当高的开销，因此我会把部分援金储蓄起来。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F42e190d4f182517079c335b5db9f1ecd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/42e190d4f182517079c335b5db9f1ecd.jpg?w=1200&ssl=1&quality=75"></div>
 
 他认为，这笔援助金将进一步激励公务员履行职责，并祝愿雪州继续取得卓越成就。
 
@@ -802,13 +838,13 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 “感谢真主，BKK确实帮了大忙，除了孩子的开学费用，也能应付佳节的需求与开销。感谢州政府。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb5bda3c993391a38d2db93982b9278d1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b5bda3c993391a38d2db93982b9278d1.jpg?w=1200&ssl=1&quality=75"></div>
 
 与此同时，雪州政府大厦助理行政官诺艾妮说，随着新学年将于明年1月4日开课，因此家长必须承担一笔不小的开学开销。
 
 “我会利用特别援助金缴付孩子的学费和采买开学用品，这笔援助金非常有帮助，开学确实需要一笔费用，包括购买校服、文具及缴付学费等。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F96890bb0b5a074ae79b756e5c0799c44.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/96890bb0b5a074ae79b756e5c0799c44.jpg?w=1200&ssl=1&quality=75"></div>
 
 雪州所有公务员已于本月21日获得相等于两个月薪资或津贴的特别援助金， 涉及总额达1亿零31万令吉， 最低发放额为1000令吉，以表彰公务员致力为人民提供服务及援助的贡献。
 
@@ -824,13 +860,13 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 *2026-12-28 02:00｜Nurdini Rosliza*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ea36db0df0ab5e19e7213362d78208bb.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>专家：轨道交通效益不限交通领域 提升人民整体福祉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fea36db0df0ab5e19e7213362d78208bb.webp&q=75"></div><p align="center"><em>专家：轨道交通效益不限交通领域 提升人民整体福祉</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7f1a0ff35558e5857e811bd5343ed115.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7f1a0ff35558e5857e811bd5343ed115.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/3fc7d372367fa534919d14fce19cf677.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F3fc7d372367fa534919d14fce19cf677.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/d6dea63cda248d12d9aa948c48495661.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fd6dea63cda248d12d9aa948c48495661.jpg&q=75"></div>
 
 （莎阿南28日讯）发展轨道交通基础设施不仅能提升公共交通的便利性，也有望通过提高劳动力生产力、增强民众购买力，以及带动车站周边商业活动，进一步推动雪兰莪州经济增长。
 
@@ -848,7 +884,7 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 他说，这将间接提高民众的购买力及生活素质。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/754137cd3048d9a025cbef63a3d6bd4b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Pakar cadang perkenal sistem tram di bandar</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F754137cd3048d9a025cbef63a3d6bd4b.jpg&q=75"></div><p align="center"><em>Pakar cadang perkenal sistem tram di bandar</em></p>
 
 另一方面，阿末拉兹曼表示，轨道交通建设也可通过公交导向型发展（TOD）模式，创造新的经济增长机会，使车站周边地区成为商业及经济活动中心。
 
@@ -878,7 +914,7 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 *2026-12-28 01:15｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F139b93a484d8b0d8baa87e5ac39d3d34.jpg&q=75"></div><p align="center"><em>“重返校园”市集今2地点举办 所有开学用品折扣30%</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/139b93a484d8b0d8baa87e5ac39d3d34.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“重返校园”市集今2地点举办 所有开学用品折扣30%</em></p>
 
 （莎阿南28日讯）由受惠群体经济发展公司（TERAS）主办的“昌明慈悯促销：重返校园”活动，将于今日举办，让家长有机会以更实惠的价格，购买各类开学用品。
 
@@ -958,11 +994,11 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 *2026-12-27 09:01｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/367c01e0387aca9ddbc4d71e111ceaad.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金銮今年拨24万令吉 助非穆斯林宗教团体</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2F367c01e0387aca9ddbc4d71e111ceaad.jpg&q=75"></div><p align="center"><em>金銮今年拨24万令吉 助非穆斯林宗教团体</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/4892844fcc569cb59f67e98b239ff5b3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2F4892844fcc569cb59f67e98b239ff5b3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/340bdcb73aaba2366f18cac6ad45207e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F340bdcb73aaba2366f18cac6ad45207e.jpg&q=75"></div>
 
 （莎阿南27日讯）金銮州选区今年共拨出24万令吉予非穆斯林社群的，作为支持宗教场所、宗教组织及社区活动的经费。
 
@@ -990,9 +1026,9 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 *2026-12-27 08:44｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/93518995d8850789df98ece37ea155a6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>外劳顾柜台兼售卖酒类违例 梳邦再也市厅扣押执照及物品</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F93518995d8850789df98ece37ea155a6.jpg&q=75"></div><p align="center"><em>外劳顾柜台兼售卖酒类违例 梳邦再也市厅扣押执照及物品</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/100fc36cfa5a967acf2334ee9ba30119.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F100fc36cfa5a967acf2334ee9ba30119.jpg&q=75"></div>
 
 （莎阿南27日讯）梳邦再也市政厅（MBSJ）日前在沙登岭展开执法行动，发现一家商店违反营业执照条例，包括由外籍员工负责柜台工作及售卖酒类饮品，因此扣押店内物品及营业执照。
 
@@ -1012,13 +1048,13 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 *2026-12-27 07:55｜Yasmin Ramlan*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/d13fd3eb6936c9e8bd21fbcd37f473b7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>发展微型交通不容忽略安全 MIROS促地方政府做好评估</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fd13fd3eb6936c9e8bd21fbcd37f473b7.jpg&q=75"></div><p align="center"><em>发展微型交通不容忽略安全 MIROS促地方政府做好评估</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/af97a93ffbedd67df7cd781c19f369dc.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Faf97a93ffbedd67df7cd781c19f369dc.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2023/03/Skuter-Elektrik-960x640-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2023%2F03%2FSkuter-Elektrik-960x640-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/c22019db71c32ceb828c2cd9e172b8fe.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fc22019db71c32ceb828c2cd9e172b8fe.webp&q=75"></div>
 
 （莎阿南27日讯）地方政府在规划 微型交通 设施时，必须兼顾道路安全及不同道路使用者的通行权益，确保行人和脚车骑士不会因相关设施的设置而被边缘化。
 
@@ -1030,7 +1066,7 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 “我们必须考量电动滑板车是否适合与脚车或摩托车共用道路空间，以及是否适合设置在高速车流旁，因为这可能危及使用者的安全。”
 
-<div align="center"><img src="https://i0.wp.com/selangorjournal.my/wp-content/uploads/2023/10/iStock-1396070764_e-bike.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorjournal.my%2Fwp-content%2Fuploads%2F2023%2F10%2FiStock-1396070764_e-bike.jpg&q=75"></div>
 
 另一方面，布城机构于2024年推出电动滑板车服务，作为当地绿色交通体系的一部分。
 
@@ -1044,7 +1080,7 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 “地方政府必须明确制定相关使用条件及责任分工，厘清地方政府、服务营运商、产业业主及维修服务提供者各自应承担的责任。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3551bc2c97891aeb08f3966c579a4e65.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Teliti tahap keselamatan kemudahan mikromobiliti</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3551bc2c97891aeb08f3966c579a4e65.jpg&q=75"></div><p align="center"><em>Teliti tahap keselamatan kemudahan mikromobiliti</em></p>
 
 “地方政府在批准微型交通工具投入使用前，也应先评估道路安全，包括检视路线设计、能见度、交叉路口，以及有关设施对其他道路使用者可能带来的风险。”
 
@@ -1058,13 +1094,13 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 *2026-12-27 05:28｜Sarah Zulkifli*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/4370b638865d8175b5a0c94d717209e6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LRT3开通刺激消费人潮 雪州商场景点推出乘客优惠</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F4370b638865d8175b5a0c94d717209e6.jpg&q=75"></div><p align="center"><em>LRT3开通刺激消费人潮 雪州商场景点推出乘客优惠</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/10/3f1ee480d7a74dbc05d0f6afc52a5fc1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F10%2F3f1ee480d7a74dbc05d0f6afc52a5fc1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/c2c1ff0748c7ab0d90358989e8944613.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fc2c1ff0748c7ab0d90358989e8944613.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/c14d52c264a313c83615e0a46ce5ca4f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fc14d52c264a313c83615e0a46ce5ca4f.jpg&q=75"></div>
 
 （莎阿南27日讯）莎阿南轻快铁第三路线（LRT3）开通后，带动雪兰莪州主要购物及休闲景点的人潮，包括i-City及1 Utama购物中心，反映公共交通网络改善有助于促进本地商业活动。
 
@@ -1080,7 +1116,7 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 “反应相当正面。这些措施成功吸引不少新会员加入ONECARD，也让我们迎来更多首次搭乘公共交通前来的访客。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9b49f1659c4789a93eee0885f482339d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9b49f1659c4789a93eee0885f482339d.jpg&q=75"></div>
 
 杰里米指出，商场也为室内高空绳索障碍设施TreeTop Adventures等景点提供折扣，未来将继续探索新的促销活动，鼓励更多民众使用公共交通。
 
@@ -1096,7 +1132,7 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 “此外，访客通过i-City SuperApp充值50令吉，也可享有免费停车优惠，不过这项促销并非LRT3乘客专属。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/12/d9a185b63bc61ee4f3ddc5a845649e72.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F12%2Fd9a185b63bc61ee4f3ddc5a845649e72.jpg&q=75"></div>
 
 他指出，配合与Rapid KL的合作，i-City也从9月1日至11月30日，为持有Rapid Kembara Pass的乘客提供WaterWorld水上乐园入场优惠，每人30令吉。
 
@@ -1108,11 +1144,11 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 *2026-12-27 04:20｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ea0ece0bcdc23a11a621c136caf9d3a1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>PUJ 7山坡排水沟断裂水流直下 黄思汉：抢修工程料需一个月</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fea0ece0bcdc23a11a621c136caf9d3a1.jpg&q=75"></div><p align="center"><em>PUJ 7山坡排水沟断裂水流直下 黄思汉：抢修工程料需一个月</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b1df5456384b664e30d2f994c58707be.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb1df5456384b664e30d2f994c58707be.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a6bfbaf2260a6ccd42ce10b16901b571.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa6bfbaf2260a6ccd42ce10b16901b571.jpg&q=75"></div>
 
 （莎阿南27日讯）武吉加里尔高峰花园（Taman Puncak Jalil）PUJ 7区山坡上方的排水沟出现断裂，导致沟内积水无法正常排出，水流顺着山坡往下流。
 
@@ -1142,7 +1178,7 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 *2026-12-27 03:05｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b084b50838254459654ce66aabc6b9ae.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>瓜雪市会明年推MyHarta系统 产业转名减税申请可线上办理</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb084b50838254459654ce66aabc6b9ae.jpg&q=75"></div><p align="center"><em>瓜雪市会明年推MyHarta系统 产业转名减税申请可线上办理</em></p>
 
 （莎阿南27日讯）瓜拉雪兰莪市议会（MPKS）将从明年1月4日起，推出MyHarta MPKS线上系统，让民众无需亲临市议会柜台，即可上网办理多项产业相关事务。
 
@@ -1166,13 +1202,13 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 *2026-12-27 02:05｜Suhaila Shahrul Annuar*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/a44bbb1995517ff7bb795ffdf2d69d72.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女性搭公交安全不应只限车厢 包括出门到返家过程保障</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fa44bbb1995517ff7bb795ffdf2d69d72.jpg&q=75"></div><p align="center"><em>女性搭公交安全不应只限车厢 包括出门到返家过程保障</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/a7b8048d36745edb5c237ca7514154ca.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2Fa7b8048d36745edb5c237ca7514154ca.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/03/b9002cf07d0e831dad59117b71ecb85f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F03%2Fb9002cf07d0e831dad59117b71ecb85f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/857ad82e0d36f26646f41c412dfdb993.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F857ad82e0d36f26646f41c412dfdb993.jpg&q=75"></div>
 
 （莎阿南27日讯）女性使用公共交通工具的安全保障，不应仅局限于列车车厢或车站范围，而应涵盖从住家出发、前往目的地，直到安全返家的整个出行过程。
 
@@ -1184,7 +1220,7 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 “我们必须确保女性从踏出家门、前往车站、候车、乘搭公共交通工具，直到抵达目的地及安全返家，整个过程都受到保障。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/dc18d8da29bb134bbfe5c8b112acad6b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fdc18d8da29bb134bbfe5c8b112acad6b.jpg&q=75"></div>
 
 西蒂法丽达强调， 公共交通 安全设施的改善，应涵盖乘客前往巴士站或车站沿途的照明，而非仅限于月台及候车区。
 
@@ -1200,7 +1236,7 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 此外，紧急求助设施也必须确保运作正常，并设置在容易使用的位置，让乘客在发生突发事故时，能够迅速获得援助。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/86aaf288fc7860d9931e23268051cf6e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F86aaf288fc7860d9931e23268051cf6e.jpg&q=75"></div>
 
 另一方面，西蒂法丽达透露，雪州妇女增值中心计划从明年起，针对州内女性使用公共交通工具的情况展开专项研究，以了解她们的实际需求及面对的安全挑战。
 
@@ -1222,11 +1258,11 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 雪邦市议会正着手研发“数码孪生城市”（Digital Twin Cities）系统，通过虚拟技术模拟赛城的道路、排水系统及天气状况，以预测城市可能面对的问题，尤其是水灾风险。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f47bb2d46c97dcaafc68419ba3ebdc47.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>赛城打造数码孪生城市系统 模拟排水天气预测水灾风险</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff47bb2d46c97dcaafc68419ba3ebdc47.jpg&q=75"></div><p align="center"><em>赛城打造数码孪生城市系统 模拟排水天气预测水灾风险</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e113ff22cd59175a1ccaf4d943b56bce.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe113ff22cd59175a1ccaf4d943b56bce.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/5ecbb7c74b1236b7f0b1babe2942c3f6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5ecbb7c74b1236b7f0b1babe2942c3f6.jpg&q=75"></div>
 
 （莎阿南27日讯）雪邦市议会 (MPSepang) 正着手研发“数码孪生城市”（Digital Twin Cities）系统，通过虚拟技术模拟赛城的道路、排水系统及天气状况，以预测城市可能面对的问题，尤其是水灾风险。
 
@@ -1249,42 +1285,6 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 她相信，随着系统逐步完善，数码孪生城市技术有望成为地方政府未来城市规划及防灾管理的重要工具。
 
 標籤：雪邦市议会、数码孪生城市、水灾风险
-
-
----
-### 巴生良木园免费理发迎开学 200学生受惠减轻家长负担
-
-*2026-12-26 11:55｜Norrasyidah Arshad*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e4954e9301c95be3ccaca4fec3a5041f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴生良木园免费理发迎开学 200学生受惠减轻家长负担</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7d01aaf47ffc6d56939ce274484b4177.jpg?w=1200&ssl=1&quality=75"></div>
-
-（巴生26日讯）新学年即将于明年1月4日开课，巴生良木园（Klang Jaya）约200名学生参与免费理发活动，以崭新形象迎接新学年，同时减轻低收入家庭的开学负担。
-
-马来西亚西马马来教师职工会（KGMMB）主席莫哈末沙比里尤索夫博士指出，这是该会首次举办免费理发活动，主要协助低收入群体（B40）家庭的学生，减轻家长为孩子准备开学用品的经济负担。
-
-他说，这项活动由该会联合非政府组织99 Kebajikan Insan（KESAN）及巴巴生良木园乌布迪亚祈祷室共同举办，旨在履行社会责任，同时营造更有利于学生成长的教育环境。
-
-“这是我们回馈社会的企业社会责任（CSR）活动，希望协助B40家庭的孩子做好准备，迎接新学年的到来。”
-
-他说，虽然部分人士可能认为免费理发只是微不足道的援助，但对于家中有多名孩子上学的家庭而言，却具有重要意义。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/687c82d5bb22c0fbad3af66dc98b5a6e.jpg?w=1200&ssl=1&quality=75"></div>
-
-莫哈末沙比里指出，鉴于活动获得当地社区热烈响应，该会计划将这项惠民措施扩大至全国18个分会，重点帮助B40家庭聚居的地区。
-
-“今天我们安排了7名理发师提供服务。若一切顺利，未来将把这项活动推广至全国各地的分会，协助更多家庭减轻经济负担。”
-
-另一方面，巴生良木园乌布迪亚祈祷室代表莫哈末阿里扎卡里亚表示，该祈祷室将学生列为主要受惠群体，希望通过举办社区活动，拉近年轻一代与宗教场所之间的距离。
-
-他说，该祈祷室过去也曾举办多项企业社会责任活动，包括在炎热天气期间派发饮用水，以及配合国庆日举办涉及学生参与的活动。
-
-“这一带也有不少B40家庭，希望通过这些活动减轻居民负担，同时让孩子们感到开心。”
-
-他透露，该祈祷室计划于明年继续举办多项公益活动，包括配合开斋节为摩托车骑士提供免费汽油，以及在斋戒月期间烹煮和派发杂锦粥，让更多居民受惠。
-
-標籤：开课、巴生良木园、理发
 
 
 ---
