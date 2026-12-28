@@ -34,8 +34,6 @@ KQ娱乐警告称，公司正通过自主监测和粉丝举报，收集散布虚
 
 12月26日晚，在首尔中区的东国大学校园，学生们举行学生大会，就反对弹劾曹喜大的决议进行表决。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/28/MYH20261228007300038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>李在明发文驳斥在野党所谓"独裁宣言"指责</em></p>
-
 
 ---
 ### 韩国外长任雄淳会见美国驻韩大使斯蒂尔
@@ -59,8 +57,6 @@ KQ娱乐警告称，公司正通过自主监测和粉丝举报，收集散布虚
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228003000881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 12月28日，任雄淳（右）发文介绍与美国驻韩大使米歇尔·斯蒂尔会见情况。 任雄淳社交平台X账号截图（图片严禁转载复制）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/28/MYH20261228007300038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>李在明发文驳斥在野党所谓"独裁宣言"指责</em></p>
 
 
 ---
@@ -128,8 +124,6 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 资料图片：当地时间12月19日，在美国佛罗里达州瓦科达哈契湿地公园，韩国总统李在明与随行记者团座谈。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/28/MYH20261228007300038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>李在明发文驳斥在野党所谓"独裁宣言"指责</em></p>
-
 
 ---
 ### 在韩外籍劳动者明年2月底前须完成个税汇算清缴
@@ -170,8 +164,6 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 12月28日，在青瓦台，韩国总统李在明（左）向国情院院长康锦实颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/28/MYH20261228007300038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>李在明发文驳斥在野党所谓"独裁宣言"指责</em></p>
-
 
 ---
 ### SM新男团XTNS明年1月11日正式出道
@@ -201,8 +193,6 @@ XTNS由9人组成，其中8名成员曾作为练习生团队SMTR25，在去年�
 全国范围内，40多所高校及校区当天计划召开学生大会，讨论对国会弹劾大法院院长一事的立场，具体包括世宗大学、三育大学、汉城大学、光云大学、祥明大学、庆北大学、全北大学、韩国科学技术院（KAIST）等。
 
 本月23日，多所高校学生会组成的“维护民主宪政秩序全国高校学生会共同行动”在首尔新村举行大规模集会，并游行前往国会，谴责国会弹劾大法院院长。27日，来自各地的中学生也在国会前举行集会，之后经由最大在野党国民力量党部大楼游行至执政党共同民主党党部大楼，敦促驳回弹劾。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/28/MYH20261228007300038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>李在明发文驳斥在野党所谓"独裁宣言"指责</em></p>
 
 
 ---
@@ -235,10 +225,6 @@ XTNS由9人组成，其中8名成员曾作为练习生团队SMTR25，在去年�
 李在明就前一日的言论解释称，职权是赋予公职人员的基本权力。当公共利益与私人利益发生冲突时，若缺乏站在国民立场上进行协调和落实的力量，即没有相应职权，任何矛盾和社会问题都将无法得到解决。他还表示，应先通过讨论和协商缩小分歧，若未能弥合分歧，主管部门公职人员就应行使职权、承担责任，这是公职人员的职责所在。
 
 对于公共机构迁往地方的问题，李在明表示，充分理解相关机构员工反对迁址，但配合落实国家均衡发展政策，也是公职人员应尽的责任。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228000600881_03_i_P4.jpg&q=75"></div><p align="center"><em>李在明贴文 李在明X账号截图</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/28/MYH20261228007300038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>李在明发文驳斥在野党所谓"独裁宣言"指责</em></p>
 
 
 ---
@@ -286,9 +272,7 @@ KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
 
 2026年12月18日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/28/MYH20261228007300038_P1.jpg?w=800&ssl=1&quality=75"></div>
-
-李在明发文驳斥在野党所谓"独裁宣言"指责
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/28/MYH20261228011700038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>李在明向外长等新任部长颁发任命书</em></p>
 
 2026年12月28日韩国主要报纸头条新闻
 
@@ -309,8 +293,6 @@ KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122800280004200_P4.jpg&q=75"></div>
 
 据朝中社12月28日报道，纪念朝鲜民主主义人民共和国宪法节升国旗仪式暨中央宣誓大会前一日在平壤议事堂举行，国务委员会委员长金正恩出席。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/28/MYH20261228007300038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>李在明发文驳斥在野党所谓"独裁宣言"指责</em></p>
 
 
 ---
@@ -351,8 +333,6 @@ KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
 2015年 韩国外交部长官尹炳世和日本外相岸田文雄举行会谈，就慰安妇问题解决方案达成一致。双方商定，韩方发起成立慰安妇受害者援助基金，日方通过财政预算向该基金出资10亿日元。
 
 2023年 韩国与海湾阿拉伯国家合作委员会签署自由贸易协定（FTA）。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/28/MYH20261228007300038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>李在明发文驳斥在野党所谓"独裁宣言"指责</em></p>
 
 
 ---

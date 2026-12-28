@@ -1,4 +1,24 @@
-### Germany: One dead, 11 missing after apartment building collapses
+### Mada Masr case puts press freedom on trial in Egypt
+
+*2026-12-28 10:07*
+
+A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.
+
+標籤：World
+
+
+---
+### Mukbang: The psychology of watching strangers eat
+
+*2026-12-28 09:24*
+
+From companionship and sensory satisfaction to sexual arousal, DW looks at the science behind one of the internet's most popular food phenomena.
+
+標籤：Science
+
+
+---
+### Germany: One dead, several missing after apartment building collapses
 
 *2026-12-28 08:53*
 
@@ -22,7 +42,7 @@ The US president said he had ordered a "precision strike" against Cuba to destro
 
 *2026-12-28 07:41*
 
-Germany's employment agency predicted another difficult year for job seekers in 2027. Meanwhile, young Germans are drinking less, but festive peer pressure persists. Follow DW for the latest.
+Germany's employment agency predicted another difficult year for job seekers in 2027. Meanwhile, an apartment collapse in Leverkusen has turned deadly. Follow DW for the latest.
 
 標籤：News
 
@@ -173,26 +193,6 @@ In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbo
 *2026-12-27 05:54*
 
 The American couple allegedly lured children to their Jaipur home and filmed sexually explicit videos that were circulated on Telegram. DW has the latest.
-
-標籤：News
-
-
----
-### Cuba's president vows 'no surrender' as US tensions rise
-
-*2026-12-27 03:43*
-
-Tensions between Cuba and the United States have been building up for months as the Trump administration amps up economic pressure and threatens military action against the island nation.
-
-標籤：News
-
-
----
-### Hezbollah blocks roads to Beirut airport, flights canceled
-
-*2026-12-26 23:28*
-
-The Iran-backed Shiite militant group has been holding demonstrations for weeks to reverse Lebanese government decisions banning its ​military activities.
 
 標籤：News
 

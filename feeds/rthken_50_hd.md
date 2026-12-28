@@ -4,7 +4,7 @@
 
 Hong Kong’s external merchandise trade posted another month of strong year-on-year growth in November, with both e...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883131_1_20261228165505.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883131_1_20261228165505.jpg&q=75"></div>
 
 A government spokesman attributes the strength of trade to sustained demand for AI-related electronic products. File photo: RTHK
 
@@ -12,15 +12,15 @@ Hong Kong’s external merchandise trade posted another month of strong year-on-
 
 
 ---
-### Four hurt, one dead as blast collapses German building
+### One dead, four hurt as blast collapses German building
 
 *2026-12-28 17:07*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883130_1_20261228165452.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883130_1_20261228165452.jpg&q=75"></div>
 
 Emergency responders sift through the remains of a building for survivors in Leverkusen. Photo: Reuters
 
-One person was killed and four injured after an explosion caused an apartment building to collapse in the western German city of Leverkusen early on Monday, public broadcaster WDR said, citing the country's state interior minister Herbert Reul. Around 300 emergency workers were searching the rubble for survivors, with several residents already pulled out alive and others still missing. The four-storey building in the city's Alkenrath district collapsed overnight after neighbours reported hearing a loud explosion, Bild newspaper reported. "It seems that the explosion happened from above, not below," Reul said at the scene, according to WDR. He cautioned against speculation about the reason for the collapse and the chances of finding survivors. Residents told WDR that the house had no gas connection and was connected to the district heating system. Rescue workers used sniffer dogs and picks to search through the wreckage by hand, while a crane was brought in to remove heavy concrete debris. Smoke continued to rise from the site of the collapse as neighbouring buildings were evacuated. Authorities said 15 people were registered at the building, but it remained unclear how many were inside when it collapsed. (Reuters)
+One person was killed and four were injured after an explosion caused an apartment building to collapse in the western German city of Leverkusen early on Monday, public broadcaster WDR said, citing the country's state interior minister Herbert Reul. Around 300 emergency workers were searching the rubble for survivors, with several residents already pulled out alive and others still missing. The four-storey building in the city's Alkenrath district collapsed overnight after neighbours reported hearing a loud explosion, Bild newspaper reported. "It seems that the explosion happened from above, not below," Reul said at the scene, according to WDR. He cautioned against speculation about the reason for the collapse and the chances of finding survivors. Residents told WDR that the house had no gas connection and was connected to the district heating system. Rescue workers used sniffer dogs and picks to search through the wreckage by hand, while a crane was brought in to remove heavy concrete debris. Smoke continued to rise from the site of the collapse as neighbouring buildings were evacuated. Authorities said 15 people were registered at the building, but it remained unclear how many were inside when it collapsed. (Reuters)
 
 
 ---
@@ -28,7 +28,7 @@ One person was killed and four injured after an explosion caused an apartment bu
 
 *2026-12-28 17:05*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883124_2_20261228170520.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883124_2_20261228181312.jpg&q=75"></div>
 
 The Hang Seng Index ended trading for Monday down 313 points, or 1.4 percent, at 22,383 in Hong Kong. File photo: RTHK
 
@@ -42,9 +42,9 @@ Hong Kong shares fell the most in a month on Monday while mainland stocks edged 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883125_1_20261228160701.jpg&q=75"></div>
 
-About 540,000 visitors arrived in Hong Kong during the three-day Christmas holiday, up 20 percent from the same period last year. Photo: RTHK
+Total visitor arrivals top 540,000 during the three-day Christmas holiday, up 20 percent from the same period last year. Photo: RTHK
 
-Hong Kong will beef up cross-border arrangements to handle an expected travel surge for New Year's Eve, Chief Secretary Eric Chan said on Monday, after smooth Christmas holiday immigration operations. In a social media post, Chan noted there were reports of heavy return traffic to Hong Kong through the Hong Kong-Zhuhai-Macao Bridge (HZMB) Zhuhai Port from noon on Sunday, which marked the end of the city's three-day Christmas holiday break. In response, authorities had opened all inspection counters, channels and vehicle lanes on the Hong Kong side in advance. He said the measures kept waiting times manageable, with private cars waiting less than 20 minutes during the evening peak period, and under 10 minutes during other times. About 540,000 visitors arrived in Hong Kong during the three-day Christmas holiday, up 20 percent from the same period last year, Chan said. Around 385,000 came from the mainland and 156,000 from other countries and regions. He highlighted that non-mainland arrivals on Boxing Day reached a single-day high for the year. Tourism-related sectors also performed strongly, he said, citing citywide hotel occupancy had averaged 90 percent during the holiday, with some hotels in key tourist districts exceeding that level. Chan also said the catering sector reported brisk business, with December revenue estimated to rise by about 10 percent year on year. Looking ahead, the chief secretary said the Immigration Department expects a large influx of visitors on New Year’s Eve. With countdown events also taking place, border control points are likely to be extremely busy from the evening through the early morning. To manage the surge, the HZMB Hong Kong Port and Huanggang Port will maintain 24-hour operations. Shenzhen Bay Port will operate overnight, while Lo Wu Port will extend its hours until 3.00am on New Year’s Day.
+Hong Kong will beef up cross-border arrangements to handle an expected travel surge for New Year's Eve, Chief Secretary Eric Chan said on Monday, after smooth Christmas holiday immigration operations. In a social media post, Chan noted there were reports of heavy return traffic to Hong Kong through the Hong Kong-Zhuhai-Macao Bridge (HZMB) Zhuhai port from noon on Sunday, which marked the end of the city's three-day Christmas holiday break. In response, authorities had opened all inspection counters, channels and vehicle lanes on the Hong Kong side in advance. He said the measures kept waiting times manageable, with private cars waiting less than 20 minutes during the evening peak period, and under 10 minutes during other times. Total visitor arrivals topped 540,000 during the three-day Christmas holiday, up 20 percent from the same period last year, Chan said. Around 385,000 were from the mainland and 156,000 from other countries and regions. He highlighted that non-mainland arrivals on Boxing Day reached a single-day high for the year. Tourism-related sectors also performed strongly, he said, citing citywide hotel occupancy had averaged 90 percent during the holiday, with some hotels in key tourist districts exceeding that level. Chan also said the catering sector reported brisk business, with December revenue estimated to rise by about 10 percent year on year. Looking ahead, the chief secretary said the Immigration Department expects a large influx of visitors on New Year’s Eve. With countdown events also taking place, border control points are likely to be extremely busy from the evening through the early morning. To manage the surge, the HZMB Hong Kong port and Huanggang port will maintain 24-hour operations. Shenzhen Bay port will operate overnight, while Lo Wu port will extend its hours until 3am on New Year’s Day.
 
 
 ---
@@ -76,11 +76,11 @@ The Immigration Department will launch a pilot automated immigration clearance s
 
 *2026-12-28 15:43*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883118_1_20261228154319.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883118_2_20261228173306.jpg&q=75"></div>
 
-Donald Trump's administration has repeatedly claimed that the Cuban government is inept and corrupt, and called for its ouster. File photo: Reuters
+A view of Havana after the US launched strikes against Cuba. Photo: Reuters
 
-US President Donald Trump said on Monday that his country had struck military facilities in Cuba's capital Havana. "Our strike on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and destroyed," Trump added in his Truth Social post, saying a military facility and naval shipyard were hit. The prospect of conflict in Cuba, on top of the war with Iran, has alarmed politicians across the spectrum in the US as well as around Latin America. "At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program," Trump said in his post. "If Cuba makes any offensive moves against the US, a much more powerful and severe attack will be thrust upon them," he said, calling Cuba's government a "brutal dictatorship". Trump's administration has repeatedly claimed that the Cuban government is inept and corrupt, and called for its ouster, occasionally threatening military intervention. Cuba, which has been under economic sanctions from Washington for decades, denies it is a threat to the US. (Reuters)
+US President Donald Trump said on Monday that his country had struck military facilities in Cuba's capital Havana. "Our strike on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and destroyed," Trump added in his Truth Social post, saying a military facility and naval shipyard were hit. The prospect of conflict in Cuba, on top of the war with Iran, has alarmed politicians across the spectrum in the US as well as around Latin America. "At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile programme," Trump said in his post. "If Cuba makes any offensive moves against the US, a much more powerful and severe attack will be thrust upon them," he said, calling Cuba's government a "brutal dictatorship". Trump's administration has repeatedly claimed that the Cuban government is inept and corrupt, and called for its ouster, occasionally threatening military intervention. Cuba, which has been under economic sanctions from Washington for decades, denies it is a threat to the US. US Secretary of State Marco Rubio said Washington struck Cuba's "dangerous" drone programme because it posed a "threat to the national security of the United States". "The Cuban people deserve freedom, prosperity and peace not the failed system that has brought them oppression and poverty for 68 years," Rubio said in a post on his personal account on X. US defence secretary Pete Hegseth said US F-35 stealth fighters carried out strikes on targets in Cuba. He also claimed that Cuba had been "covertly procuring, assembling, storing, and testing" attack drones. In a social media post, Cuba's Deputy Foreign Minister Carlos Fernandez de Cossio quoted the government's long-time revolutionary motto: "Homeland or death, we will prevail." There was no further immediate official reaction from Havana. The strikes began at 3am Cuban time, and hit four warehouse units in Havana, with no further attacks planned, said a reporter from US broadcaster CBS on X, citing sources. Yoani Sanchez, a prominent journalist and blogger in Havana, said on X that most of the city had electricity, and some people in the Luyano neighbourhood and near the bay had reported hearing explosions. (Reuters/AFP)
 
 
 ---
@@ -88,7 +88,7 @@ US President Donald Trump said on Monday that his country had struck military fa
 
 *2026-12-28 15:25*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883101_1_20261228141640.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883101_1_20261228141640.jpg&q=75"></div>
 
 The 80 birds were found in cages in the luggage of the mainland traveller. Photo courtesy of Information Services Department
 
@@ -100,7 +100,7 @@ Customs have seized 80 suspected illegally imported live birds at Lo Wu that hav
 
 *2026-12-28 15:07｜Robert Yeap*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883107_2_20261228150732.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883107_2_20261228150732.jpg&q=75"></div>
 
 The law draft wants AI development to be people-centred, serve the common good and bring benefits to humanity. File photo: AFP
 
@@ -112,7 +112,7 @@ A draft law on artificial intelligence was submitted to the nation's top legisla
 
 *2026-12-28 14:58*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883097_1_20261228133118.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883097_1_20261228133118.jpg&q=75"></div>
 
 Mainland residents working in the tech, health, legal, culture and education sectors may apply for multiple-entry visas as part of exchange activities. File photo: RTHK
 
@@ -136,7 +136,7 @@ A draft amendment to the Price Law was submitted on Monday to the 26th session o
 
 *2026-12-28 13:12*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883089_1_20261228124358.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883089_1_20261228124358.jpg&q=75"></div>
 
 A family of five heading to Hokkaido have prepared down jackets and snow boots for their trip. Photo: RTHK
 
@@ -174,7 +174,7 @@ Bangladesh's ousted prime minister Sheikh Hasina landed in India's Kolkata on Mo
 
 *2026-12-28 11:58*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883069_1_20261228105707.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883069_1_20261228105707.jpg&q=75"></div>
 
 Authorities say Po Pin Chau operations were smooth with the new arrangement. Photo courtesy of the Agriculture, Fisheries and Conservation Department
 
@@ -198,7 +198,7 @@ Three universities will be added to the aggregate list of eligible institutions 
 
 *2026-12-28 11:10*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883064_2_20261228111053.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883064_2_20261228111053.jpg&q=75"></div>
 
 The Hang Seng Index started 43 points, or 0.19 percent, lower at 22,653 in Hong Kong on Monday. File photo: RTHK
 
@@ -210,7 +210,7 @@ Asian stocks made a tentative start to the final week of the year on Monday as i
 
 *2026-12-28 10:40*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883063_1_20261228103550.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883063_1_20261228103550.jpg&q=75"></div>
 
 Tony Popovic was appointed head coach of the Socceroos in September 2024, replacing Graham Arnold. File photo: Reuters
 
@@ -224,7 +224,7 @@ Socceroos coach Tony Popovic quit on Monday to pursue an "opportunity in club fo
 
 India's West Bengal state promised to protect ousted former Bangladeshi prime minister Sheikh Hasina ahead of her p...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883040_1_20261228075010.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883040_1_20261228075010.jpg&q=75"></div>
 
 Protesters in Dhaka hold up torches as they shout slogans during a demonstration against plans by ousted Bangladeshi prime minister Sheikh Hasina to return home on Monday. Photo: Reuters
 
@@ -238,7 +238,7 @@ India's West Bengal state promised to protect ousted former Bangladeshi prime mi
 
 Yemen's Houthis said Saudi strikes killed 18 people at a market in Taiz province on Sunday, while government forces...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883039_1_20261228073908.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883039_1_20261228073908.jpg&q=75"></div>
 
 People ride in a car packed with luggage as they flee their neighbourhood amid advances by Houthi forces in Taiz, Yemen. Photo: Reuters
 
@@ -262,7 +262,7 @@ US Vice President JD Vance proposed direct talks with Iran earlier this month to
 
 *2026-12-28 07:26*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883037_1_20261228072636.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883037_1_20261228072636.jpg&q=75"></div>
 
 Recent US media reports said Washington was stepping up preparations for possible military action against Cuba, and a US Navy warship was filmed off the Cuban coast on Thursday. Photo: Scott Sanfilippo/ScottsCruises.com via Reuters
 
@@ -276,7 +276,7 @@ Cuban President Miguel Diaz-Canel on Sunday said Cuba does not want war but does
 
 The organisers of a concert in Cameroon's capital where 21 people were crushed to death have been arrested, the gov...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883036_1_20261228071159.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883036_1_20261228071159.jpg&q=75"></div>
 
 At least 21 people were killed in a stampede ahead of French rapper Tiakola's concert in Cameroon. Photo: Reuters
 
@@ -290,7 +290,7 @@ The organisers of a concert in Cameroon's capital where 21 people were crushed t
 
 Serbia's Radomir Saicic won a presidential race boycotted by the main opposition party and overshadowed by a deadly...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883035_1_20261228070519.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883035_1_20261228070519.jpg&q=75"></div>
 
 The student movement in Serbia has declared a sweeping victory for its candidate Radomir Saicic in the country's presidential election. Photo: Reuters
 

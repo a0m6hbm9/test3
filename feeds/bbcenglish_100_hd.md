@@ -1,8 +1,16 @@
 ### Why has the US struck Cuba and what do we know so far?
 
-*2026-12-28 08:56*
+*2026-12-28 10:11*
 
 Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
+
+
+---
+### Frank Gardner: Cuba strike 'hasn't come out of nowhere'
+
+*2026-12-28 09:35*
+
+In the hours before the attack, Cuba had accused the US of "dangerously" presenting the country as a security threat.
 
 
 ---
@@ -14,22 +22,6 @@ Treatment for the age group is up by more than a third since before the pandemic
 
 
 ---
-### Trump says he will not sign bill that puts tight limits on AI chip exports
-
-*2026-12-28 08:29*
-
-Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.
-
-
----
-### Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles
-
-*2026-12-27 23:05*
-
-Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.
-
-
----
 ### Why the pressure on Burnham to deliver will ratchet up in 2027
 
 *2026-12-28 03:49*
@@ -38,11 +30,19 @@ The prime minister has announced his plans for the next 10 years - but what abou
 
 
 ---
-### Beau Greaves makes history as first woman to reach last 16 of World Darts Championship
+### Public sector workers can't afford pay cuts, TUC leader warns
 
-*2026-12-27 23:45*
+*2026-12-28 04:29*
 
-Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.
+Paul Nowak told the BBC that the PM would fail to give employees promised "breathing space", unless he "put more money on the pockets of working people".
+
+
+---
+### Trump says he will not sign bill that puts tight limits on AI chip exports
+
+*2026-12-28 08:29*
+
+Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.
 
 
 ---
@@ -54,19 +54,27 @@ The firm is under scrutiny over alleged chip smuggling and an ex-executive's aff
 
 
 ---
+### Beau Greaves makes history as first woman to reach last 16 of World Darts Championship
+
+*2026-12-27 23:45*
+
+Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.
+
+
+---
+### Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles
+
+*2026-12-27 23:05*
+
+Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.
+
+
+---
 ### Astronauts complete six-hour spacewalk to fix faulty pump on ISS
 
 *2026-12-27 19:07*
 
 Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.
-
-
----
-### Public sector workers can't afford pay cuts, TUC leader warns
-
-*2026-12-28 04:29*
-
-Paul Nowak told the BBC that the PM would fail to give employees promised "breathing space", unless he "put more money on the pockets of working people".
 
 
 ---
@@ -86,19 +94,19 @@ After very mild weather in December so far, temperatures will drop this week wit
 
 
 ---
-### Surprise sisters and epic adventures - five remarkable stories we heard this year
-
-*2026-12-28 02:36*
-
-We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.
-
-
----
 ### Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary?
 
 *2026-12-28 01:01*
 
 How much attention did you pay to what happened in the world over the last three months of 2026.
+
+
+---
+### Surprise sisters to epic journeys - five remarkable stories we heard this year
+
+*2026-12-28 10:02*
+
+We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.
 
 
 ---
@@ -118,9 +126,9 @@ A first look at what is dominating Monday's front page headlines.
 
 
 ---
-### You don't need a receipt - your rights to return Christmas presents
+### 'I'm not a size 10!' - Your rights to return Christmas presents
 
-*2026-12-28 00:45*
+*2026-12-28 09:25*
 
 Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.
 
@@ -142,7 +150,7 @@ It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot be
 
 
 ---
-### 'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues
+### 'No basis' for border poll, reiterate UK officials, as Irish plans continue
 
 *2026-12-27 18:22*
 
@@ -214,11 +222,19 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### Australia v New Zealand - third Test scorecard
+### Blundell hits century as New Zealand punish Australia - third Test scorecard
 
 *2026-12-25*
 
 Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.
+
+
+---
+### England call up spinner Leach for third Test
+
+*2026-12-28 09:00*
+
+England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.
 
 
 ---
@@ -235,14 +251,6 @@ The Kansas City Chiefs give the rest of the NFL a timely reminder as a record ru
 *2026-12-27 23:56*
 
 After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?
-
-
----
-### England call up spinner Leach for third Test
-
-*2026-12-28 09:00*
-
-England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.
 
 
 ---

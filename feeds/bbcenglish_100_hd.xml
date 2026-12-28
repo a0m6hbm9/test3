@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-28T09:09:15+00:00</updated>
+  <updated>2026-12-28T10:11:54+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,22 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo</id>
     <title>Why has the US struck Cuba and what do we know so far?</title>
-    <updated>2026-12-28T08:56:46+00:00</updated>
+    <updated>2026-12-28T10:11:54+00:00</updated>
     <content type="html"><![CDATA[<p>Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"/>
     <summary>Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.</summary>
-    <published>2026-12-28T08:56:46+00:00</published>
+    <published>2026-12-28T10:11:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo</id>
+    <title>Frank Gardner: Cuba strike 'hasn't come out of nowhere'</title>
+    <updated>2026-12-28T09:35:35+00:00</updated>
+    <content type="html"><![CDATA[<p>In the hours before the attack, Cuba had accused the US of "dangerously" presenting the country as a security threat.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo"/>
+    <summary>In the hours before the attack, Cuba had accused the US of "dangerously" presenting the country as a security threat.</summary>
+    <published>2026-12-28T09:35:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o</id>
@@ -31,26 +41,6 @@
     <published>2026-12-28T09:09:15+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo</id>
-    <title>Trump says he will not sign bill that puts tight limits on AI chip exports</title>
-    <updated>2026-12-28T08:29:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"/>
-    <summary>Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.</summary>
-    <published>2026-12-28T08:29:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cx2447z85m8do</id>
-    <title>Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles</title>
-    <updated>2026-12-27T23:05:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cx2447z85m8do"/>
-    <summary>Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.</summary>
-    <published>2026-12-27T23:05:52+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6702ldj0r45o</id>
     <title>Why the pressure on Burnham to deliver will ratchet up in 2027</title>
     <updated>2026-12-28T03:49:15+00:00</updated>
@@ -61,14 +51,24 @@
     <published>2026-12-28T03:49:15+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo</id>
-    <title>Beau Greaves makes history as first woman to reach last 16 of World Darts Championship</title>
-    <updated>2026-12-27T23:45:03+00:00</updated>
-    <content type="html"><![CDATA[<p>Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.
+    <id>https://www.bbc.co.uk/news/articles/c9n77mk86jr7o</id>
+    <title>Public sector workers can't afford pay cuts, TUC leader warns</title>
+    <updated>2026-12-28T04:29:56+00:00</updated>
+    <content type="html"><![CDATA[<p>Paul Nowak told the BBC that the PM would fail to give employees promised "breathing space", unless he "put more money on the pockets of working people".
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo"/>
-    <summary>Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.</summary>
-    <published>2026-12-27T23:45:03+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c9n77mk86jr7o"/>
+    <summary>Paul Nowak told the BBC that the PM would fail to give employees promised "breathing space", unless he "put more money on the pockets of working people".</summary>
+    <published>2026-12-28T04:29:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo</id>
+    <title>Trump says he will not sign bill that puts tight limits on AI chip exports</title>
+    <updated>2026-12-28T08:29:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"/>
+    <summary>Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.</summary>
+    <published>2026-12-28T08:29:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6wyy9080x2mo</id>
@@ -81,6 +81,26 @@
     <published>2026-12-28T03:37:58+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo</id>
+    <title>Beau Greaves makes history as first woman to reach last 16 of World Darts Championship</title>
+    <updated>2026-12-27T23:45:03+00:00</updated>
+    <content type="html"><![CDATA[<p>Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo"/>
+    <summary>Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.</summary>
+    <published>2026-12-27T23:45:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cx2447z85m8do</id>
+    <title>Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles</title>
+    <updated>2026-12-27T23:05:52+00:00</updated>
+    <content type="html"><![CDATA[<p>Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cx2447z85m8do"/>
+    <summary>Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.</summary>
+    <published>2026-12-27T23:05:52+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/videos/cm700qxlwqylo</id>
     <title>Astronauts complete six-hour spacewalk to fix faulty pump on ISS</title>
     <updated>2026-12-27T19:07:14+00:00</updated>
@@ -89,16 +109,6 @@
     <link href="https://www.bbc.co.uk/news/videos/cm700qxlwqylo"/>
     <summary>Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.</summary>
     <published>2026-12-27T19:07:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9n77mk86jr7o</id>
-    <title>Public sector workers can't afford pay cuts, TUC leader warns</title>
-    <updated>2026-12-28T04:29:56+00:00</updated>
-    <content type="html"><![CDATA[<p>Paul Nowak told the BBC that the PM would fail to give employees promised "breathing space", unless he "put more money on the pockets of working people".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9n77mk86jr7o"/>
-    <summary>Paul Nowak told the BBC that the PM would fail to give employees promised "breathing space", unless he "put more money on the pockets of working people".</summary>
-    <published>2026-12-28T04:29:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw2447qzr0vro</id>
@@ -121,16 +131,6 @@
     <published>2026-12-28T03:12:53+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro</id>
-    <title>Surprise sisters and epic adventures - five remarkable stories we heard this year</title>
-    <updated>2026-12-28T02:36:18+00:00</updated>
-    <content type="html"><![CDATA[<p>We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro"/>
-    <summary>We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.</summary>
-    <published>2026-12-28T02:36:18+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo</id>
     <title>Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary?</title>
     <updated>2026-12-28T01:01:56+00:00</updated>
@@ -139,6 +139,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo"/>
     <summary>How much attention did you pay to what happened in the world over the last three months of 2026.</summary>
     <published>2026-12-28T01:01:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro</id>
+    <title>Surprise sisters to epic journeys - five remarkable stories we heard this year</title>
+    <updated>2026-12-28T10:02:37+00:00</updated>
+    <content type="html"><![CDATA[<p>We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro"/>
+    <summary>We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.</summary>
+    <published>2026-12-28T10:02:37+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckzd9dpdq9y6o</id>
@@ -162,13 +172,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro</id>
-    <title>You don't need a receipt - your rights to return Christmas presents</title>
-    <updated>2026-12-28T00:45:30+00:00</updated>
+    <title>'I'm not a size 10!' - Your rights to return Christmas presents</title>
+    <updated>2026-12-28T09:25:52+00:00</updated>
     <content type="html"><![CDATA[<p>Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro"/>
     <summary>Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.</summary>
-    <published>2026-12-28T00:45:30+00:00</published>
+    <published>2026-12-28T09:25:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqd01k5xle15o</id>
@@ -192,7 +202,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o</id>
-    <title>'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues</title>
+    <title>'No basis' for border poll, reiterate UK officials, as Irish plans continue</title>
     <updated>2026-12-27T18:22:24+00:00</updated>
     <content type="html"><![CDATA[<p>Simon Harris says the Irish government will step up its planning for unification in the new year.
 </p>]]></content>
@@ -282,13 +292,23 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/scorecard/e-237191</id>
-    <title>Australia v New Zealand - third Test scorecard</title>
+    <title>Blundell hits century as New Zealand punish Australia - third Test scorecard</title>
     <updated>2026-12-25T00:00:00+00:00</updated>
     <content type="html"><![CDATA[<p>Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/cricket/scorecard/e-237191"/>
     <summary>Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.</summary>
     <published>2026-12-25T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o</id>
+    <title>England call up spinner Leach for third Test</title>
+    <updated>2026-12-28T09:00:58+00:00</updated>
+    <content type="html"><![CDATA[<p>England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o"/>
+    <summary>England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.</summary>
+    <published>2026-12-28T09:00:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo</id>
@@ -309,16 +329,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko"/>
     <summary>After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?</summary>
     <published>2026-12-27T23:56:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o</id>
-    <title>England call up spinner Leach for third Test</title>
-    <updated>2026-12-28T09:00:58+00:00</updated>
-    <content type="html"><![CDATA[<p>England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o"/>
-    <summary>England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.</summary>
-    <published>2026-12-28T09:00:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo</id>

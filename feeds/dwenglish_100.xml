@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-28T08:53:00+00:00</updated>
+  <updated>2026-12-28T10:07:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -11,12 +11,34 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
   <entry>
-    <id>https://www.dw.com/en/germany-one-dead-11-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-rdf</id>
-    <title>Germany: One dead, 11 missing after apartment building collapses</title>
+    <id>https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-rdf</id>
+    <title>Mada Masr case puts press freedom on trial in Egypt</title>
+    <updated>2026-12-28T10:07:00+00:00</updated>
+    <content type="html"><![CDATA[<p>A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.
+</p>]]></content>
+    <link href="https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-rdf"/>
+    <summary>A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.</summary>
+    <category term="World"/>
+    <published>2026-12-28T10:07:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/mukbang-the-psychology-of-watching-strangers-eat/a-80256141?maca=en-rss-en-all-1573-rdf</id>
+    <title>Mukbang: The psychology of watching strangers eat</title>
+    <updated>2026-12-28T09:24:00+00:00</updated>
+    <content type="html"><![CDATA[<p>From companionship and sensory satisfaction to sexual arousal, DW looks at the science behind one of the internet's most popular food phenomena.
+</p>]]></content>
+    <link href="https://www.dw.com/en/mukbang-the-psychology-of-watching-strangers-eat/a-80256141?maca=en-rss-en-all-1573-rdf"/>
+    <summary>From companionship and sensory satisfaction to sexual arousal, DW looks at the science behind one of the internet's most popular food phenomena.</summary>
+    <category term="Science"/>
+    <published>2026-12-28T09:24:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/germany-one-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-rdf</id>
+    <title>Germany: One dead, several missing after apartment building collapses</title>
     <updated>2026-12-28T08:53:00+00:00</updated>
     <content type="html"><![CDATA[<p>Neighbors reported being woken by a loud bang before dawn in the western German city of Leverkusen. Emergency crews pulled one person alive from the rubble and evacuated two neighboring buildings.
 </p>]]></content>
-    <link href="https://www.dw.com/en/germany-one-dead-11-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-rdf"/>
+    <link href="https://www.dw.com/en/germany-one-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-rdf"/>
     <summary>Neighbors reported being woken by a loud bang before dawn in the western German city of Leverkusen. Emergency crews pulled one person alive from the rubble and evacuated two neighboring buildings.</summary>
     <category term="News"/>
     <published>2026-12-28T08:53:00+00:00</published>
@@ -36,10 +58,10 @@
     <id>https://www.dw.com/en/germany-news-job-market-faces-lackluster-2027/live-80302889?maca=en-rss-en-all-1573-rdf</id>
     <title>Germany news: Job market faces 'lackluster' 2027</title>
     <updated>2026-12-28T07:41:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Germany's employment agency predicted another difficult year for job seekers in 2027. Meanwhile, young Germans are drinking less, but festive peer pressure persists. Follow DW for the latest.
+    <content type="html"><![CDATA[<p>Germany's employment agency predicted another difficult year for job seekers in 2027. Meanwhile, an apartment collapse in Leverkusen has turned deadly. Follow DW for the latest.
 </p>]]></content>
     <link href="https://www.dw.com/en/germany-news-job-market-faces-lackluster-2027/live-80302889?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Germany's employment agency predicted another difficult year for job seekers in 2027. Meanwhile, young Germans are drinking less, but festive peer pressure persists. Follow DW for the latest.</summary>
+    <summary>Germany's employment agency predicted another difficult year for job seekers in 2027. Meanwhile, an apartment collapse in Leverkusen has turned deadly. Follow DW for the latest.</summary>
     <category term="News"/>
     <published>2026-12-28T07:41:00+00:00</published>
   </entry>
@@ -207,28 +229,6 @@
     <summary>The American couple allegedly lured children to their Jaipur home and filmed sexually explicit videos that were circulated on Telegram. DW has the latest.</summary>
     <category term="News"/>
     <published>2026-12-27T05:54:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf</id>
-    <title>Cuba's president vows 'no surrender' as US tensions rise</title>
-    <updated>2026-12-27T03:43:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Tensions between Cuba and the United States have been building up for months as the Trump administration amps up economic pressure and threatens military action against the island nation.
-</p>]]></content>
-    <link href="https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Tensions between Cuba and the United States have been building up for months as the Trump administration amps up economic pressure and threatens military action against the island nation.</summary>
-    <category term="News"/>
-    <published>2026-12-27T03:43:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf</id>
-    <title>Hezbollah blocks roads to Beirut airport, flights canceled</title>
-    <updated>2026-12-26T23:28:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The Iran-backed Shiite militant group has been holding demonstrations for weeks to reverse Lebanese government decisions banning its ​military activities.
-</p>]]></content>
-    <link href="https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The Iran-backed Shiite militant group has been holding demonstrations for weeks to reverse Lebanese government decisions banning its ​military activities.</summary>
-    <category term="News"/>
-    <published>2026-12-26T23:28:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf</id>

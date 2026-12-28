@@ -1,8 +1,10 @@
-### 特朗普：美國對古巴發動攻擊 摧毀哈瓦那無人機設施
+### 特朗普稱美軍「精準攻擊」哈瓦那設施 古巴斥「違反國際法」
 
-*2026-12-28 07:24｜更新：2026-12-28 09:10*
+*2026-12-28 07:24｜更新：2026-12-28 10:11*
 
 特朗普（川普）稱，美軍部隊在其指示下對古巴發動「精確打擊」，摧毀對方「數量相當龐大」的武器。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4e43/live/d76fb1e0-0299-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月28日，美國國防部長皮特·赫格塞斯表示，美軍F-35隱形戰機對古巴發動打擊後，位於哈瓦那的一座古巴海軍基地內，一個倉庫冒出滾滾濃煙。</em></p>
 
 圖像加註文字， 美國證實對古巴採取軍事行動後，首都哈瓦那一座古巴海軍基地內的倉庫冒出滾滾濃煙。
 
@@ -12,19 +14,23 @@
 
 特朗普於美東時間星期一（12月28日）凌晨在「真相社交」（TRUTH Social）發文稱：「美國軍方及美國南方司令部已對古巴發動精確打擊，旨在摧毀其規模龐大的攻擊性無人機及導彈計劃。」
 
-特朗普聲稱，攻擊行動「徹底成功」，美方已清除古方「數量相當龐大」的武器。
-
-目前未知攻擊對古巴造成的破壞情況，但古巴總統米格爾·迪亞斯—卡內爾（Miguel Díaz-Canel）稍早前表示，面對「潛在的侵略危險」，古巴不會投降。
+特朗普聲稱，攻擊行動「徹底成功」，美方已清除古方「數量相當龐大」的武器，而如今哈瓦那已準備好與華府對話。古巴通訊部批評美方行動「違反國際法」，要求美方「尊重古巴主權」。
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4d6e/live/d67dca10-0294-11f2-8bae-f330ea4b322a.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，美國總統特朗普在美國佛羅里達州棕櫚灘的海湖莊園參與北美防空司令部（NORAD）平安夜追蹤聖誕老人活動的電話通話期間，注視着前方。</em></p>
 
 圖像加註文字， 特朗普據報從佛羅里達州海湖莊園私宅內下令攻擊古巴。
+
+特朗普向福克斯新聞（Fox News；霍士新聞）表示，美軍戰機向古巴境內目標投下32枚炸彈，古巴軍方未曾還火。
 
 美國國防部長皮特·赫格塞斯（Pete Hegseth）在社交媒體上透露，攻擊由F-35戰鬥機執行。
 
 赫格塞斯寫道：「古巴軍方清楚知道，任何報復行動都將遭到壓倒性的武力反擊。」
 
 赫格塞斯其後發放了一輯三張照片，似乎顯示著一處儲物室和一些無人機，但他並未提供照片拍攝地點的任何資料，也沒有詳細說明照片中的內容。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e6b3/live/a6d1e250-ff52-11f1-a507-d7db742bae3e.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月10日，位於新加坡海洋金融中心的數據中心公司超速國際（Megaspeed）辦公室內，其標誌出現在照片中</em></p>
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/87e0/live/865db780-0298-11f2-8bae-f330ea4b322a.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>赫格塞斯發佈的疑似無人機照片（28/12/2026發佈）</em></p>
 
@@ -40,13 +46,39 @@
 
 《衛報》（The Guardian）駐古巴記者羅里·尼科爾（Ruaridh Nicoll）對BBC廣播電台第四台晨間新聞節目《今日》（Today, BBC Radio 4）表示，美國發動打擊後，哈瓦那港附近「沒有警報聲」，「似乎沒有任何動靜」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
-
 尼科爾報導說：「所有燈都亮着，沒有警報聲，實在沒有任何跡象讓我覺得情況發生了變化。」
 
 他說：「這實在令人難以置信⋯⋯我現在就在哈瓦那的港口附近，從我目前站的位置，可以看到海灣的入口。」
 
 「如果這是精確打擊⋯⋯那麼打擊的精確程度確實極高。」
+
+古巴副外長卡洛斯·費爾南德斯·德科西奧（Carlos Fernández de Cossío）於社群平台 X 上發文回應攻擊事件。他引用了古巴的國家格言，並以全大寫字母寫道：「祖國或死亡，我們必將勝利！」（HOMELAND OR DEATH, WE SHALL OVERCOME!）
+
+古巴通訊部也在 X 上發文，要求「尊重古巴主權」，並指稱美國的攻擊行動「違反了國際法」。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c88b/live/b7871ee0-a42f-11f1-b109-879e35c24276.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>水平分隔線</em></p>
+
+BBC駐古巴記者威爾·格蘭特（Will Grant）
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1bd6/live/c14540a0-02a4-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴哈瓦那卡薩布蘭卡社區居民在美軍空襲後走上街頭（28/12/2026）</em></p>
+
+圖像加註文字， 美軍空襲古巴軍事設施後，哈瓦那一些社區居民走上街頭逗留。
+
+圖像來源， AFP via Getty Images
+
+古巴革命黨上台至今已近 68 年。儘管與華盛頓發生了無數次敵對和緊張的時刻，但這一刻正迅速成為過去70年來最複雜和最危險的時刻之一。
+
+社群媒體影片顯然顯示了對哈瓦那的襲擊，顯示這座城市完全黑暗，美軍襲擊時偶爾被照明彈和小片火光照亮。
+
+居民表示，城市周圍一片平靜。有電的地方仍然有電力供應，互聯網也是如此。
+
+但古巴人逐漸意識到所發生的事情，並詢問這對距離佛羅里達州海岸僅90英里（145公里）的這個國家意味著什麼。
+
+雖然古巴革命上台已有數十年，但距離奧巴馬（Barack Obama）總統宣佈對古巴重新開放並建立新關係， 並於2016年對古巴進行總統訪問 ，僅12年。
+
+這一刻——以及當前的衝突——與解凍相去甚遠，對於大多數古巴人來說，今天的解凍似乎已經是上輩子的事了。
+
+當他們開始得知這個消息時，他們的恐懼將會進一步升級。
 
 美國官員向BBC的美國媒體合作夥伴哥倫比亞廣播公司（CBS）表示，針對古巴的軍事行動於星期一美國東部時間02:00（格林尼治標準時間07:00）展開，擊中了四個倉庫單位。
 
@@ -64,7 +96,13 @@
 
 盧比奧的父母來自古巴，他被廣泛視為主張對古巴採取強硬立場的最積極倡導者之一。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c88b/live/b7871ee0-a42f-11f1-b109-879e35c24276.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>水平分隔線</em></p>
+特朗普其後對 Politico 說，經過空襲後，古共政權「已準備好對話」。
+
+Politico 記者達莎·伯恩斯（Dasha Burns）表示，總統在電話通話中告訴她，美國「必須清除那些武器儲存設施」。
+
+她報導說，當被問及是否希望看到古巴政權更迭時，總統回答：「我們現在不談這個。」
+
+據報導，特朗普還補充說，這次攻擊進行得「非常完美」，擊中了「大量武器囤積點」，其中包括「威力強大」的飛彈。
 
 BBC安全事務記者法蘭克·加德納（Frank Gardner）
 
@@ -100,7 +138,7 @@ BBC透過衛星數據公司 Kpler 確認，當時有一艘符合該軍艦描述�
 
 古巴政府與官媒先前曾指控華府針對可能發動軍事行動的相關報導，是在進行一場「心理戰」。
 
-古共中央委員會第一書記，總統迪亞斯—卡內爾警告，古巴將強烈抵抗任何攻擊，並稱入侵者將面臨「人間煉獄」。
+古共中央委員會第一書記，古巴總統米格爾·迪亞斯—卡內爾（Miguel Díaz-Canel）警告，古巴將強烈抵抗任何攻擊，不會投降，並稱入侵者將面臨「人間煉獄」。
 
 在美國發動攻擊的數小時前，古共中央政治局委員，古巴外交部長布魯諾·羅德里格斯·帕里利亞（Bruno Rodríguez Parrilla）指責美國「居心叵測且危險地」將古巴描繪成軍事威脅。
 
@@ -146,7 +184,7 @@ BBC透過衛星數據公司 Kpler 確認，當時有一艘符合該軍艦描述�
 
 中國又表示，將「堅決採取措施予以反制」，維護自身利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e6b3/live/a6d1e250-ff52-11f1-a507-d7db742bae3e.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月10日，位於新加坡海洋金融中心的數據中心公司超速國際（Megaspeed）辦公室內，其標誌出現在照片中</em></p>
 
 特朗普星期日在其「真相社交」（TRUTH Social）帖文中，形容這項法案對中國「充滿敵意和侮辱性」。
 
@@ -378,7 +416,7 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 但這些技術簡單的玩具，究竟有甚麼魅力，令孩子、家長以至成年愛好者都如此渴望入手？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/12ab/live/5d27e5a0-dd1a-11f1-b441-2b33b063138f.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>圖表顯示各類玩具銷售額的成長情形：軟膠玩具（Squishy toys）及貼紙增長 45%；積木套裝（Building sets）年初至今增長 32%；可動人偶及其配件增長 17%；傳統遊戲增長 17%；毛絨玩具增長 11%；戶外與運動玩具增長 9%；青少年電子產品增長 9%；車輛玩具增長 7%；遊戲及拼圖則下滑 1%。資料來源：Circana、Getty 與樂高（Lego）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4a36/live/c5aa0910-029e-11f2-b462-6bbda1ac84cb.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>圖表顯示各類玩具銷售額的增長情況：軟膠玩具（Squishy toys）及貼紙增長 45%；積木套裝（Building sets）年初至今增長 32%；可動人偶及其配件增長 17%；傳統遊戲增長 17%；毛絨玩具增長 11%；戶外與運動玩具增長 9%；青少年電子產品增長 9%；車輛玩具增長 7%；遊戲及拼圖則下滑 1%。資料來源：Circana、Getty 與樂高（Lego）</em></p>
 
 來自唐卡斯特（Doncaster）、24歲的柯林斯表示，女兒喜歡軟膠玩具帶來的「感官體驗」，也喜歡它們「非常難獲得」這一點。
 
@@ -496,7 +534,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 中共十八大以來，全國紀檢監察機關累計立案810.5萬件，處分792.2萬人，包括963名中管幹部。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e6b3/live/a6d1e250-ff52-11f1-a507-d7db742bae3e.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月10日，位於新加坡海洋金融中心的數據中心公司超速國際（Megaspeed）辦公室內，其標誌出現在照片中</em></p>
 
 隨着2027年下半年中共二十一大臨近，反腐被放在下一輪最高層人事布局的背景下理解。習近平屆時預計將尋求第四個五年任期，如何在維持個人權力主導地位的同時安排下一代官員，將成為觀察中國政治走向的重要切入點。
 
@@ -822,7 +860,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 記者會由東德電視台現場直播，消息迅速傳遍東西德。當有人問他，民眾何時可以開始申請前往西德時，他翻查手上的文件，隨即脫口而出：「Unverzüglich」——「立即」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e6b3/live/a6d1e250-ff52-11f1-a507-d7db742bae3e.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月10日，位於新加坡海洋金融中心的數據中心公司超速國際（Megaspeed）辦公室內，其標誌出現在照片中</em></p>
 
 不久後，數以千計東德居民開始湧向邊境檢查站。
 
@@ -1631,6 +1669,8 @@ Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製�
 Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片對訓練大型語言模型至關重要，而這些模型使 Gemini、Claude 或 ChatGPT 等生成式人工智能得以運作。
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4e43/live/d76fb1e0-0299-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月28日，美國國防部長皮特·赫格塞斯表示，美軍F-35隱形戰機對古巴發動打擊後，位於哈瓦那的一座古巴海軍基地內，一個倉庫冒出滾滾濃煙。</em></p>
 
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 

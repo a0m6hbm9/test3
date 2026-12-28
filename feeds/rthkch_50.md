@@ -1,3 +1,99 @@
+### 飛鵝山道芙蓉泌村疑有護土牆倒塌　一名男子被壓倒死亡
+
+*2026-12-28 18:02*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883141_1_20261228180952.jpg&q=75"></div>
+
+沙田飛鵝山道芙蓉泌村有護土牆倒塌，一名男子被壓倒死亡。
+
+沙田飛鵝山道芙蓉泌村有護土牆倒塌，一名男子被壓倒死亡。 警方在下午5時接報，5名工人正進行護土牆工程，其後護土牆倒塌，一名40多歲工人一度被困，他被救出後昏迷，現場證實死亡。
+
+
+---
+### 女子攜600支私煙入境　被判囚兩個月及罰款1200元
+
+*2026-12-28 18:00*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883140_1_20261228180639.jpg&q=75"></div>
+
+圖為海關檢獲的未完稅香煙和用作收藏未完稅香煙的衣物。（政府新聞處）
+
+一名入境女旅客因管有未完稅香煙和未有向海關人員作出申報，違反《應課稅品條例》，在粉嶺裁判法院被判處監禁兩個月及罰款1200元。 海關人員上周一在落馬洲支線管制站截查一名61歲抵港本地女旅客時，在其身上檢獲600支未完稅香煙，估計市值約3000元，應課稅值約1900元。她隨即被捕。 海關歡迎有關判刑，說監禁刑罰具相當阻嚇作用，並反映罪行的嚴重性，市民切勿以身試法。
+
+
+---
+### 增5宗社區感染退伍軍人病　衞防中心稱屬散發個案
+
+*2026-12-28 17:49*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883139_1_20261228180336.jpg&q=75"></div>
+
+中心表示，初步調查顯示相關個案屬散發個案，並無資料顯示與本港早前錄得的其他確診個案有流行病學關連。（港台圖片）
+
+衞生防護中心在上星期錄得5宗社區感染退伍軍人病個案，涉及4男1女，他們介乎54至92歲，全部有長期病患。患者分別居住在葵青、觀塘、深水埗及東區。 中心表示，初步調查顯示相關個案屬散發個案，並無資料顯示與本港早前錄得的其他確診個案有流行病學關連。 截至前日，今年錄得204宗退伍軍人病個案，高於去年的167宗及前年的135宗。 中心提醒市民應使用和保養妥善設計的人造供水系統，易受感染人士需時刻採取相關預防措施。
+
+
+---
+### 消防接21宗困升降機及4宗火警鐘鳴響報告涉葵涌、荃灣、青衣等
+
+*2026-12-28 17:28*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883138_1_L_20261228180711.jpg&q=75"></div>
+
+消防處表示，荃灣、葵涌、青衣及梨木樹一帶發生電壓驟降，共接獲21宗有人被困升降機報告。（港台圖片）
+
+本港下午發生多宗被困升降機事故。 消防處表示，荃灣、葵涌、青衣及梨木樹一帶發生電壓驟降，共接獲21宗有人被困升降機及4宗火警鐘鳴響報告，救援及跟進行動已全部完成。
+
+
+---
+### 古巴譴責美國發動侵略　特朗普稱古巴冀談判　美卿正與古巴對話
+
+*2026-12-28 17:25*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883136_1_20261228173309.jpg&q=75"></div>
+
+特朗普表示，美軍已摧毀哈瓦那港的軍事設施和海軍造船廠。（路透社）
+
+美國總統特朗普表示，美軍已對古巴發動精確打擊，行動完全成功，所有進攻性武器均已被摧毀，警告古巴如果對美國採取任何進攻行動，將遭遇更嚴厲打擊。他說，古巴希望展開談判，美方亦已準備好與古巴談判，國務卿魯比奧正與古巴官員對話。 古巴首都哈瓦那當地星期一凌晨傳出爆炸聲。美國傳媒報道，美國在東部時間星期一凌晨2時對古巴軍事基礎設施發動打擊，擊中哈瓦那4個倉庫。美國官員表示，這些倉庫用於存放古巴軍方的水下無人機和空中無人機。 特朗普據報是在佛羅里達州海湖莊園指揮對古巴的軍事打擊，協同人員包括魯比奧、國防部長赫格塞思及參謀長聯席會議主席凱恩。赫格塞思說，今次行動由美軍南方司令部主導，由美國F-35戰鬥機執行。特朗普接受傳媒訪問時表示，美國戰鬥機向古巴投下32枚精確制導炸彈，古巴軍方沒有試圖向美國戰機開火，美方無意再次攻擊古巴。 古巴通訊部在社交平台譴責美國發動侵略，批評有關侵略行徑違反國際法，要求尊重古巴主權。副外長表示，為了祖國，不惜犧牲，古巴終將勝利。
+
+
+---
+### 政府就專利代理服務規管制度展開3個月公眾諮詢
+
+*2026-12-28 17:21*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883134_1_20261228175123.jpg&q=75"></div>
+
+當局表示，專利代理服務透過專利保護，協助創新者及企業將發明轉化為有價值的資產，對促進香港經濟發展擔當重要角色。（港台圖片）
+
+政府就專利代理服務規管制度展開為期3個月的公眾諮詢。 商務及經濟發展局發言人表示，政府一直推動為本地專利代理服務引入規管安排的籌備工作，以期提升服務質素及培育可持續的人才庫，有關工作包括成立諮詢小組，就主要規管議題與業界交流，以及進行全行業調查，收集從業員現況的最新資料。 當局表示，專利代理服務透過專利保護，協助創新者及企業將發明轉化為有價值的資產，對促進香港經濟發展擔當重要角色，專利從業員作為主要服務提供者，在相關方面發揮關鍵作用，而市場對其專業知識的需求亦持續上升。 諮詢文件探討在業界交流過程中識別及討論的主要規管議題，包括註冊的資歷要求、註冊專利從業員專用的受保護名銜、保密責任及與客戶通訊的保密權、擬議規管架構的體制安排，以及現有專利從業員申請註冊是否需要過渡豁免安排。政府亦會舉辦簡介會，收集對諮詢的意見。
+
+
+---
+### 粵港澳消委會調查指受訪者首選居家安老　次選資助或大眾化安老院
+
+*2026-12-28 17:19*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883133_1_20261228175041.jpg&q=75"></div>
+
+粵港澳三地消委會的調查發現，三地受訪者均以居家安老為首選，並視政府資助或大眾化的安老院為次選。（港台圖片）
+
+粵港澳三地消委會的調查發現，三地受訪者均以居家安老為首選，並視政府資助或大眾化的安老院為次選。有4%香港受訪者首選在大灣區內地城市養老，但有36%表示會考慮該選項，他們主要關注跨境醫療健康保障，例如醫療服務水平、覆診安排及跨境藥品配送等。而大部分香港受訪者表示跨境養老存在不便之處，包括語言溝通障礙、生活習慣不適應等。 香港消委會聯同廣東省及澳門的消委會聯合發表有關粵港澳大灣區養老服務消費需求的調查報告。三地消委會在今年7至8月進行該專項調查，對象為常住香港、澳門或大灣區9市，年滿60歲的長者或其家屬，調查共收回超過4900份問卷，當中香港佔近530份。 調查亦發現，香港有逾86%受訪者首選居家及社區安老。在居家及社區安老方面，最多香港長者關注服務人員是否專業、具備耐心及責任心，與內地及澳門受訪者最重視日常生活照料有所不同。選擇安老院方面，香港受訪者最重視院舍居住環境的舒適度及安全性，與內地及澳門一樣。 報告提出5項適用於香港的建議，包括建議優化安老服務供應結構，重點為體弱長者增加政府資助宿位供應，緩解輪候壓力，亦建議三地深化醫療健康跨境銜接等。
+
+
+---
+### 人行明日開展2000億元人民幣7天期逆回購操作
+
+*2026-12-28 17:17*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883132_1_20261228170950.jpg&q=75"></div>
+
+人行預告明日開展2000億元人民幣7天期逆回購操作，以保持銀行體系流動性充裕。（港台圖片）
+
+人民銀行預告，為保持銀行體系流動性充裕，明日開展2000億元人民幣7天期逆回購操作，將以固定數量、利率招標、多重價位中標方式開展。
+
+
+---
 ### 在岸人民幣微跌收市
 
 *2026-12-28 17:04*
@@ -14,7 +110,7 @@
 
 *2026-12-28 16:48*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883128_1_20261228165146.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883128_1_20261228165146.jpg&q=75"></div>
 
 政府統計處公布，本港11月出口按年升43.3%，連續22個月錄得雙位數增長。（港台圖片）
 
@@ -26,7 +122,7 @@
 
 *2026-12-28 16:33*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883127_1_20261228162351.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883127_1_20261228162351.jpg&q=75"></div>
 
 港股結束5個交易日升勢。恒生指數收市報22383點，跌313點，跌幅1.38%。（港台圖片）
 
@@ -72,7 +168,7 @@
 
 *2026-12-28 15:48*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883120_1_20261228160707.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883120_1_20261228160707.jpg&q=75"></div>
 
 適逢明年香港特區成立三十周年，第二屆全港美好家庭選舉以「同行三十載 家愛永傳承」為主題，推動和諧共融的家庭價值。
 
@@ -104,7 +200,7 @@
 
 *2026-12-28 15:34*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883116_1_20261228160729.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883116_1_20261228160729.jpg&q=75"></div>
 
 陳國基表示，入境處預計除夕夜會有大量旅客來港。（港台圖片）
 
@@ -116,9 +212,9 @@
 
 *2026-12-28 15:25*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883115_1_20261228165243.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883115_2_20261228173453.jpg&q=75"></div>
 
-特朗普在社交平台表示，美軍已摧毀哈瓦那港的軍事設施和海軍造船廠。（路透社）
+特朗普表示，美軍已摧毀哈瓦那港的軍事設施和海軍造船廠。（路透社）
 
 美國總統特朗普表示，美軍已對古巴發動精確打擊，摧毀古巴的進攻性無人機和導彈項目。 特朗普在社交平台表示，美軍已摧毀哈瓦那港的軍事設施和海軍造船廠。古巴一直在哈瓦那港建造、組裝和測試各類攻擊型無人機，有關無人機可能直接威脅美國，強調古巴不能建造和儲存強大武器。 特朗普說，美軍對古巴的打擊行動取得完全成功，所有進攻性武器均已被摧毀。如果古巴對美國採取任何進攻行動，將遭遇更強大及嚴厲的打擊，形容美軍已準備就緒。
 
@@ -140,11 +236,11 @@
 
 *2026-12-28 15:05*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883112_1_20261228151635.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883112_1_20261228151635.jpg&q=75"></div>
 
 入境處於港珠澳大橋香港口岸推出「智通行」先導計劃。（林漢山攝）
 
-入境處於港珠澳大橋香港口岸推出「智通行」先導計劃，已登記的跨境私家車明年1月4日起，司機和乘客過關時毋須下車，亦不需出示證件，透過人面識別系統大約20秒就能完成通關手續。 入境處助理處長柯重鈺表示，首階段會在大橋香港口岸的入境私家車查驗通道，設立一條「智通車」專用車道，透過車輛感應器和多支高清鏡頭，實時捕捉面部影像影像，利用容貌識別技術，配合AI人工智能影像分析，車輛只需短暫停車，並降下車窗，司機和所有乘客面向鏡頭，系統就能夠自動進行身份驗證。 先導計劃階段適用於年滿11歲或以上的香港永久居民，合資格的跨境私家車必須為個人名義登記，使用人士須預先透過「香港e-道」流動應用程式登記，每輛跨境私家車的司機連同乘客最多可登記20名人士，名單可隨時更新，系統今日已開放登記。 柯重鈺表示，現階段新措施只適用於五人或以下私家車，當局會持續檢視，期望明年第一季擴展至八人或以下私家車，並於明年內增加至14條專用車道。
+入境處於港珠澳大橋香港口岸推出「智通行」先導計劃，已登記的跨境私家車明年1月4日起，司機和乘客過關時毋須下車，亦不需出示證件，透過人面識別系統大約20秒就能完成通關手續。 入境處助理處長柯重鈺表示，首階段會在大橋香港口岸的入境私家車查驗通道，設立一條「智通行」專用車道，透過車輛感應器和多支高清鏡頭，實時捕捉面部影像，利用容貌識別技術，配合AI人工智能影像分析，車輛只需短暫停車，並降下車窗，司機和所有乘客面向鏡頭，系統就能夠自動進行身份驗證。 先導計劃階段適用於年滿11歲或以上的香港永久居民，合資格的跨境私家車必須為個人名義登記，使用人士須預先透過「香港e-道」流動應用程式登記，每輛跨境私家車的司機連同乘客最多可登記20名人士，名單可隨時更新，系統今日已開放登記。 柯重鈺表示，現階段新措施只適用於五人或以下私家車，當局會持續檢視，期望明年第一季擴展至八人或以下私家車，並於明年內增加至14條專用車道。
 
 
 ---
@@ -152,7 +248,7 @@
 
 *2026-12-28 15:01*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883111_1_20261228151702.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883111_1_20261228151702.jpg&q=75"></div>
 
 電單車司機頭及手受傷，送往屯門醫院治理。（港台圖片）
 
@@ -164,7 +260,7 @@
 
 *2026-12-28 14:51*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883110_1_20261228150038.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883110_1_20261228150038.jpg&q=75"></div>
 
 水務署表示，受事故影響，龍蟠街的一段行人路須暫時封閉，以配合緊急維修工程。（港台圖片）
 
@@ -188,7 +284,7 @@
 
 *2026-12-28 14:43*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883108_1_20261228143718.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883108_1_20261228143718.jpg&q=75"></div>
 
 日經指數收市報59947點，跌297點，跌幅0.49%。（交易所圖片）
 
@@ -200,7 +296,7 @@
 
 *2026-12-28 14:41*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883106_2_20261228150549.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883106_2_20261228150549.jpg&q=75"></div>
 
 精實測控宣布經考慮現行市況等因素，決定延遲進行全球發售及在聯交所主板上市計劃。（披露易截圖）
 
@@ -212,9 +308,9 @@
 
 *2026-12-28 14:34*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883100_1_20261228143427.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883100_1_20261228143427.jpg&q=75"></div>
 
-恒指公司指出，截至上周四，恒指今年累計下跌11.4%。金融業為恒指帶來597點升幅，是貢獻最大的行業。（港台圖片）
+恒指公司稱截至上周四金融業為恒指帶來597點升幅，是貢獻最大行業。（港台圖片）
 
 恒生指數公司指出，截至上周四，恒指今年累計下跌11.4%，相當於2933點，結束過去兩年升勢。各行業當中，金融業為恒指帶來597點升幅，是貢獻最大的行業，其次是醫療保健業，帶來363點的升幅；表現最差是非必需消費，拖累恒指下跌2079點。 恒指公司表示，今年恒生指數成份股增至95隻，較去年底淨增加6隻，進一步邁向100隻成份股的目標。截至上周四，金融業繼續佔據最大比重，維持34%，其次是非必需消費，比重下跌3個百分點，降至21%。至於權重升幅最大是醫療保健，由4%升至7%。 恒指公司提到，今年首11個月，恒指期貨成交量佔香港期貨總成交量約31%，同時，每周恒指期權平均每日合約成交量，較去年全年平均增長12.6%，在上月5日更創下單日合約成交44321張新高。至於交易所買賣產品（ETP），截至上月底追蹤恒指的ETP資產管理總值達200億美元。
 
@@ -224,7 +320,7 @@
 
 *2026-12-28 14:31*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883105_1_20261228145649.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883105_1_20261228145649.jpg&q=75"></div>
 
 港燈表示，與本月相比，平均淨電費下調 2.2%。（港台圖片）
 
@@ -236,7 +332,7 @@
 
 *2026-12-28 14:26*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883104_1_20261228145622.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883104_1_20261228145622.jpg&q=75"></div>
 
 協調辦公室會與相關部門研究在確保安全和合法合規的前提下，簡化審批程序，加快短期租約停車場自動泊車系統的規劃，便利市民泊車。（運輸署網站截圖）
 
@@ -248,7 +344,7 @@
 
 *2026-12-28 14:25*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883103_1_20261228143928.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883103_1_20261228143928.jpg&q=75"></div>
 
 特朗普宣稱古巴擁有並正生產導彈和無人機，再次強調古巴對美國構成威脅，美國可能會「解放古巴」。（路透社資料圖片）
 
@@ -260,7 +356,7 @@
 
 *2026-12-28 14:17*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883102_1_20261228144814.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883102_1_20261228144814.jpg&q=75"></div>
 
 李耀培說，除了要放慢車速、專注路面狀況及保持相當的行車距離外，亦要在車輛裝備方面做好準備，減低意外機會。（法新社）
 
@@ -272,7 +368,7 @@
 
 *2026-12-28 14:15*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883099_1_20261228134232.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883099_1_20261228134232.jpg&q=75"></div>
 
 台灣加權指數收市報37870點，跌169點，跌幅0.45%。（港台圖片）
 
@@ -284,7 +380,7 @@
 
 *2026-12-28 13:35*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883098_1_20261228133552.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883098_1_20261228133552.jpg&q=75"></div>
 
 啟德零售館今年租戶零售銷售額按年增長約45%，反映盛事經濟與社區消費雙引擎的增長潛力。（啟德零售館圖片）
 
@@ -296,7 +392,7 @@
 
 *2026-12-28 13:24*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883093_1_20261228130600.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883093_1_20261228130600.jpg&q=75"></div>
 
 恒生指數較早時報22466點，跌230點，跌幅1.02%。（港台圖片）
 
@@ -308,7 +404,7 @@
 
 *2026-12-28 13:21*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883096_1_20261228132158.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883096_1_20261228132158.jpg&q=75"></div>
 
 許正宇表示，明年是讓今年播下的種子扎根成長的一年。（財庫論網誌截圖）
 
@@ -320,7 +416,7 @@
 
 *2026-12-28 13:20*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883095_1_20261228132214.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883095_1_20261228132214.jpg&q=75"></div>
 
 日本文部科學大臣關芳弘捲入政治籌款活動風波，他今天向首相高市早苗請辭。（路透社）
 
@@ -332,7 +428,7 @@
 
 *2026-12-28 13:18*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883094_1_20261228131819.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883094_1_20261228131819.jpg&q=75"></div>
 
 岑頌謙預計，明年一手成交有望挑戰2萬宗水平。（港台圖片）
 
@@ -344,9 +440,7 @@
 
 *2026-12-28 13:03*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883091_1_20261228140939.jpg?w=800&ssl=1&quality=75"></div>
-
-有內地中介公司聲稱可提供「內推」名額，「保證」入讀本港的大學課程。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883091_1_20261228140939.jpg&q=75"></div>
 
 本台發現，有內地中介公司聲稱付費38萬至40萬人民幣，可提供「內推」名額，「保證」入讀本港的大學課程。 本港多間大學表明未授權任何第三方代招生，部分大學更表明，一經發現由中介代辦，申請資格將被取消。 消委會2023年起至上月，共接獲73宗有關升學顧問或教育中介的投訴，累計涉款超過709萬元。最高金額涉款90萬元。 嶺大傳訊及公共事務處處長劉智鵬表示，曾接獲申請人求助，才發現有中介從未為學生報名，卻發出偽造的大學錄取通知書。
 
@@ -356,7 +450,7 @@
 
 *2026-12-28 12:56*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883090_1_20261228141038.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883090_1_20261228141038.jpg&q=75"></div>
 
 海事處表示，當日將實施海上交通管制，包括將於燃放煙花的躉船停泊範圍分兩階段設立禁區，禁止任何船隻進入。（郭志強攝）
 
@@ -368,7 +462,7 @@
 
 *2026-12-28 12:33*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883087_1_20261228123712.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883087_1_20261228123712.jpg&q=75"></div>
 
 新世界發展稱K11 MUSEA及K11 Art Mall今年人流及銷售雙雙創開業以來新高。（港台圖片）
 
@@ -380,7 +474,7 @@
 
 *2026-12-28 12:25*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883084_1_20261228125643.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883084_1_20261228125643.jpg&q=75"></div>
 
 房委會資助房屋小組委員會早前通過由「白居二2025」起，2000個配額會撥予40歲以下選擇參加「青年計劃（白居二）」的申請者。（房委會網站截圖）
 
@@ -392,7 +486,7 @@
 
 *2026-12-28 12:24*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883083_1_20261228125717.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883083_1_20261228125717.jpg&q=75"></div>
 
 計劃是透過非政府組織成立的牙科外展隊，為全港18區居於安老院舍或使用日間護理中心及同類設施服務的長者，實地提供免費的口腔檢查服務。（政府新聞處資料圖片）
 
@@ -404,7 +498,7 @@
 
 *2026-12-28 12:23*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883082_1_20261228124515.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883082_1_20261228124515.jpg&q=75"></div>
 
 海關檢獲的懷疑非法進口活雀鳥。（政府新聞處）
 
@@ -428,7 +522,7 @@
 
 *2026-12-28 12:08*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883080_1_20261228124457.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883080_1_20261228124457.jpg&q=75"></div>
 
 緬甸聯邦共和國總統敏昂萊將於明日抵港，進行兩日正式訪問。（法新社資料圖片）
 
@@ -440,7 +534,7 @@
 
 *2026-12-28 12:07*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883079_1_20261228124436.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883079_1_20261228124436.jpg&q=75"></div>
 
 吳守基表示，高興向這4項高水平國際體育賽事頒授「M」品牌認可。
 
@@ -452,7 +546,7 @@
 
 *2026-12-28 12:06*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883078_1_20261228123245.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883078_1_20261228123245.jpg&q=75"></div>
 
 當局預計，當晚過關人多車多，提醒出發前到「口岸通」網站查看各口岸實時情況。（保安局社交網站圖片）
 
@@ -486,100 +580,8 @@
 
 *2026-12-28 11:42*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883074_1_20261228124334.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883074_1_20261228124334.jpg&q=75"></div>
 
 警方表示，參考去年有逾40萬人次在港九觀賞煙花匯演，相信今年規模相若，或有約數十萬人次。（郭志強攝）
 
 除夕夜維港兩岸將有跨年倒數煙花匯演。警方表示，參考去年有逾40萬人次在港九觀賞煙花匯演，相信今年規模相若，或有約數十萬人次。 運輸署特別提醒，除夕夜亦有兩個大型跨年演唱會分別於紅館及啟德體育園舉行，觀眾在演唱會完結後，如須隨即返回內地，可經羅湖口岸返回深圳，並留意開往羅湖的尾班車時間。 署方又表示，紅館及啟德體育園當晚設有特別散場巴士服務，包括城巴 SP12由啟德體育園開往皇崗口岸；九巴 270R將由紅館開往粉嶺，途中經新田，旅客可於新田轉乘九巴NB73往皇崗口岸。兩個演唱會如常設有散場跨境巴士服務，接載旅客經皇崗口岸或深圳灣口岸返回內地。 為疏導除夕跨年倒數後的跨境人流及車流，署方表示，其中因應羅湖口岸開放時間延長，往羅湖站尾班車將延至元旦日凌晨1時56分由金鐘站開出，相信可吸引部分乘坐跨境客車過關旅客改乘鐵路，紓緩陸路口岸壓力。另外，深圳灣口岸實施24小時通關，可為凌晨過關跨境客車提供選擇，避免車輛過分集中於皇崗口岸導致擠塞。 針對跨境白牌車問題，警方強調一直持續執法，並提醒有關人士非法載客取酬絕非輕微違法行為，違例者很大機會面臨監禁等。警方預期，跨年期間各口岸人多車多，再次呼籲善用公共交通服務。
-
-
----
-### 除夕夜尖沙咀傍晚6時起分階段封路　蘭桂坊等地點按需要額外封路
-
-*2026-12-28 11:28*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883073_1_20261228115608.jpg&q=75"></div>
-
-除夕夜傍晚6時起，將於尖沙咀分階段封路，涵蓋彌敦道、廣東道、天星碼頭巴士總站及西九文化區等。（郭志強攝）
-
-除夕夜跨年倒數煙花匯演將於維港兩岸上演，歷時約15分鐘。警方在跨部門記者會表示，預料除夕夜，將有大批市民外出觀賞煙花，當日傍晚6時起，將於尖沙咀分階段封路，涵蓋彌敦道、廣東道、天星碼頭巴士總站及西九文化區等。 警方說，當晚會於多區分階段封路，包括灣仔金紫荊廣場、中環碼頭對出的民光街場等。警方會視乎蘭桂坊及皇后像廣場一帶人流情況，按需要分階段實施額外封路措施。 除夕夜日岸通關服務時間亦會延長，深圳灣口岸旅客及客車清關服務改為通宵、即24小時運作。羅湖口岸關閉時間延至翌日凌晨3時。
-
-
----
-### livi App轉數快服務恢復正常　未發現未經授權資金轉帳
-
-*2026-12-28 11:09*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883071_1_20261228114606.jpg&q=60"></div>
-
-理慧銀行（livi bank）公布，個人客戶流動程式的「轉數快」服務已恢復正常。（公司圖片）
-
-數字銀行理慧銀行（livi bank）公布，個人客戶流動程式的「轉數快」服務已恢復正常。根據調查結果，並未發現任何未經授權資金轉帳。 銀行表示，已完成全面網絡安全檢查，並已實施額外保安措施，以進一步加強系統安全。 理慧銀行上周五發現流動程式出現有限度異常活動，無證據顯示有任何未經授權交易，基於網絡安全考慮，暫停個人客戶流動程式的轉數快功能，以實施額外保護措施保障客戶利益，其他銀行服務不受影響。
-
-
----
-### 人工智能法草案提請審議　從發展、治理和國際合作等作出規定
-
-*2026-12-28 11:01*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883070_1_20261228112909.jpg&q=75"></div>
-
-十四屆全國人大常委會第二十六次會議今日起一連四日在北京舉行。（港台圖片）
-
-十四屆全國人大常委會第二十六次會議今日起一連四日在北京舉行，多條草案及修訂草案提請全國人大常委會會議審議，其中人工智能法草案首次提請審議。 新華社報道，草案共6章、81條，從人工智能發展、治理和國際合作等方面作出規定，同時為人工智能在各行業應用發展預留制度空間。 主要內容涉及五方面，包括明確總體要求，強調人工智能發展和治理工作堅持統籌發展和安全，明確國家將建立人工智能協調機制，構建覆蓋全生命周期的安全風險防治體系；另外要促進人工智能發展，加強全鏈條創新能力建設和全要素生態培育，科學評估並積極應對人工智能對社會的影響。 草案亦提出加強人工智能治理，建立分級分類治理機制及動態適應的監管體系，提出倫理準則，並對關鍵人工智能的治理作出特別規定。在國際合作及法律責任方面，草案提出構建各國廣泛參與、公正合理的人工智能全球規則體系，並對不履行安全義務、導致安全風險或嚴重後果，以及從事危害人工智能自身安全等行為，明確法律責任。
-
-
----
-### 九龍灣麗晶花園有單位電暖爐起火　3人吸入濃煙不適送院
-
-*2026-12-28 10:54*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883068_1_20261228112931.jpg&q=75"></div>
-
-初步調查顯示，戶主凌晨發現電暖爐的插頭冒煙起火，火警沒有可疑。（港台圖片）
-
-九龍灣麗晶花園凌晨有單位的電暖爐起火，屋內3人吸入濃煙不適，送院治理，大約50人自行疏散。 警方凌晨3時許接報，消防到場將火救熄。初步調查顯示，戶主凌晨發現電暖爐的插頭冒煙起火，火警沒有可疑。
-
-
----
-### 破邊洲段第二階段預約　漁護署稱爽約率由五六成減至三四成
-
-*2026-12-28 10:53*
-
-西貢東壩破邊洲段於本月25日起實施第二階段預約制。漁護署表示，過去3日假期，平均每日有大約1400人到訪，最多人的日子是昨日，有約1570人到訪，整體運作暢順有序。元旦日1月1日和2日的預約名額已滿。 第二階段預約制引入「爽約」懲罰機制，漁護署高級郊野公園護理主任陳倩慧在本台節目《千禧年代》表示，「爽約率」明顯減少，由第一階段的五至六成，減少至第二階段的三至四成，估計部份「爽約」原因可能與近日天氣不理想有關。 對於有旅客表示擔心被界定為「爽約」而禁止預約半年，因此風勢很大亦繼續成行。陳倩慧說，十分重視訪客安全，一直有提醒要留意天氣和身體情況，署方亦會人性化和合理處理這類個案，如果訪客到達東壩登記處後決定不繼續前行，不會被視為爽約。如果旅客臨時決定不到現場，亦有機制可以豁免被當作爽約，7日內可電郵署方列明合理原因，例如天氣狀況、身體不適。 漁護署在東壩末段的「副壩」加設鐵欄和水馬，以防遊客走入危險路段。陳倩慧說，留意到早前有人以為是截徑而爬越水馬，署方已派人勸籲，過去3日已沒有遊客爬越。 新界東南立法會議員方國珊表示，留意到第二階段預約制實施以來，運作暢順。她認為下一步可考慮實施收費制，金額訂為100元，以進一步減少爽約比率。
-
-
----
-### 高才通計劃合資格大學更新涵蓋197間　元旦日起生效
-
-*2026-12-28 10:50*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883066_1_20261228105004.jpg&q=75"></div>
-
-高才通計劃，經年度更新的合資格大學綜合名單將於明年1月1日生效。（港台圖片）
-
-政府公布，高端人才通行證計劃、即高才通計劃，經年度更新的合資格大學綜合名單將於明年1月1日生效。 今次綜合名單的年度更新反映四個世界大學排行榜於2026年的變動，美國的普拉特學院以及愛爾蘭的都柏林大學，獲納入名單中。 另外，行政長官在今年《施政報告》宣布，已與香港建立高層次合作平台的內地省市頂尖大學將適度納入綜合名單。根據新準則，廈門大學獲納入名單內。 現時綜合名單涵蓋200間合資格大學/院校。因應有關大學排行榜的變動及上述新準則，由明年1月1日起生效的綜合名單涵蓋的合資格大學/院校總數為197間。 經更新的名單將於明年1月1日上載至香港人才服務辦公室線上平台和入境事務處高才通計劃網頁。
-
-
----
-### 日股半日跌約0.4%
-
-*2026-12-28 10:42*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883062_1_20261228103533.jpg&q=75"></div>
-
-日經平均指數半日收市報60009點，跌235點，跌幅0.39%。（法新社資料圖片）
-
-日本股市在6萬點水平上落，日經平均指數半日收市報60009點，跌235點，跌幅0.39%。
-
-
----
-### 有出發往北海道旅遊港人稱帶齊禦寒衣物　有港人稱不打算更改行程
-
-*2026-12-28 10:42*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883065_2_20261228104246.jpg&q=70"></div>
-
-在香港機場，早上有不少市民出發前往日本旅遊。（鄧穎琳攝）
-
-受強冷空氣影響，日本海沿岸的日本北部及西部地區，日前遭遇今個冬季最強一波寒流，多處大雪。有早上出發前往當地的市民說，已計劃一家人到北海道跨年旅遊，出發前做足準備，又會隨天氣調動行程。 施先生一家五口連同外傭，齊齊穿上防滑雪靴，在機場預備出發前往北海道。施先生說，當地天氣轉凍及落大雪，但留意到天氣開始好轉，加上早已計劃旅行，不想小朋友失望，已做好準備，除了禦寒衣物，亦買了旅遊保險，計劃隨天氣狀況調動行程，先以室內行程為主，逛商場及品嚐美食，滑雪及雪上活動則調動至較後時間。 獨自去北海道滑雪的黎小姐，穿著長羽絨及雪靴出發。她說從新聞中得知天氣開始好轉，航班可以直飛札幌，計劃抵達當地後坐JR到酒店，暫不打算更改行程，主要會在除夕及元旦日滑雪，已預約教練。她又說已經習慣獨自旅行，會適時致電丈夫報平安。 前往大阪的何先生說，今次是家族旅行，一行13人一起跨年，最新天氣預報大阪落雪情況不算太嚴重，只是天氣凍，與札幌情況不一，已計劃全程留在大阪，並做足準備，帶了羽絨、暖包等，預訂好酒店及餐廳。

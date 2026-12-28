@@ -1,102 +1,324 @@
-### 「鄉村曼巴」Reaves砍40分　湖人第3節翻盤退灰熊 - 運動
+### 一晚3度縱火還喊「趕快跑」　男遭公共危險罪送辦 - 綜合
 
-*2026-12-28 17:15｜華視新聞網*
+*2026-12-28 18:15｜華視新聞網*
 
-「鄉村曼巴」Reaves砍40分 湖人第3節翻盤退灰熊
+一晚3度縱火還喊「趕快跑」 男遭公共危險罪送辦
 
-關心美國職籃NBA戰況。洛杉磯湖人一哥東契奇(Luka Doncic)連續第2場缺陣。今(28)日對上曼菲斯灰熊，湖人靠「鄉村曼巴」里維斯(Austin Reaves)下半場挺身而出，全場轟下40分、送出9次助攻，帶隊以110比98逆轉，終止2連敗。這也是他在湖人第6次單場攻下40分，追平隊史名將魔術強森(Magic Johnson)。
+苗栗頭份40歲賴姓男屋主，昨(27)日晚間到隔天凌晨，短短一個晚上，三度在自家民宅放火燒雜物紙張，最後一次更導致整間平房陷入火海，放火完後還戴著安全帽，大喊要大家逃命，附近住戶嚇得整晚不敢入睡。所幸火勢沒有延燒，也沒有人員傷亡，警方到場後立刻將男子上銬逮捕，依公共危險罪嫌送辦。
 
-湖人一哥Luka Doncic因為大腿傷勢連續2場缺陣，這天對上灰熊，帶著白色頭帶的「鄉村曼巴」Austin Reaves，也是帶著因為流感剛剛退燒的身體硬拚，上半場湖人一度落後10分，到了第3節，Reaves用跳投幫球隊反超。湖人才剛逆風翻盤，外線又有人補上。
+當事屋主說：「失火了趕快跑。」一樓平房全面燃燒，橘紅色火舌伴隨大量濃煙不斷竄出，一名戴著安全帽的男子，大喊要大家趕快逃命。當事屋主說：「後面的。」不過警方到場後，立刻將他上銬逮捕，因為這場火就是他自己放的。
 
-賽事主播說：「在外圍三分出手，進，還有機會完成四分打。」最終加罰也進，湖人領先來到5分。才剛生病發燒的Reaves，手感也發燙，借隊友掩護，從左側外線拔起就投，還不講武德，越投越遠！
+目擊民眾說：「這樣子看得到燒火很重欸。」事情就發生在苗栗頭份市一處民宅，今(28)日凌晨1點多，屋內火勢一發不可收拾，大批警消獲報到場，全副武裝拉起水線搶時間灌救，警方調查發現確認就是，40歲賴姓男屋主自行縱火。
 
-賽事主播說：「Grimes傳給Reaves Logo旁出手，灰熊喊暫停。」湖人單節投進8記三分，Reaves下半場獨拿25分，全場飆出40分、9次助攻，這也是他在湖人第6度單場攻下至少40分，超越張伯倫(Wilt Chamberlain)，和魔術強森(Magic Johnson)並列隊史第11。
+附近住戶無奈地說，光是昨日晚間到隔天凌晨，短短一個晚上同一地點就發生3次火警，所幸火勢沒有延燒，也沒有造成人員傷亡，但屋主接連縱火，也讓他們嚇得不敢入睡。
 
-賽事主播說：「殺到禁區，Reaves。」湖人帶著12分領先進入第4節。沒再給過灰熊機會，以110比98贏球。終結本季首次的2連敗，目前24勝8敗，排在西區第2。
+根據了解男屋主目前無業獨居，第一次是在後院點火燒雜物，第二次則是在客廳燒紙，到了隔天凌晨，又第三度在屋內點燃雜物，這回火勢迅速擴大，整間平房陷入火海，一晚三度縱火，讓附近住戶提心吊膽人心惶惶，屋主嚴重危及公共安全，也被警方依公共危險罪嫌送辦。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-標籤：NBA、美國職籃、湖人
-
-
----
-### 大齡新秀Lendeborg挺身而出　勇士105：104險勝 - 運動
-
-*2026-12-28 17:15｜華視新聞網*
-
-大齡新秀Lendeborg挺身而出 勇士105：104險勝
-
-金州勇士隊今(28)日在主場迎戰明尼蘇達灰狼以105比104險勝，除了大齡新秀倫德伯格(Yaxel Lendeborg)在關鍵時刻扛起進攻的重任，「咖哩大神」柯瑞(Stephen Curry)也有23分進帳。不過柯瑞在第4節爭搶籃板時、膝蓋受傷還一度離場治療，讓勇士球迷非常擔心，接下來球團將安排他接受「核磁共振」檢查。
-
-勇士、灰狼最近又是傷又是輸，傷兵名單都很長，都快忘了贏球的模樣。台灣時間28號，兩隊面臨五成勝率的保衛戰，「灣區大軍」開賽手感不賴，上半場多點開花，分數大多集中在「咖哩大神」的身上。
-
-賽事主播說：「找到Curry，弧頂的3分外線出手。」Stephen Curry半場攻下15分，勇士一度領先20分，卻不小心花光。灰狼Rudy Gobert強攻禁區、Jaden McDaniels表現也很穩定，就這樣雙方陷入激戰，3節結束只差4分，誰也不讓誰！沒想到到了第4節最後2分多鐘，發生勇士球迷最不想看到的畫面。
-
-賽事主播說：「Curry搶到籃板，但他看起來受傷了，噢不，Steph受傷了，他在後場一拐一拐地走著。」大哥Curry太想贏，爭搶籃板後疑似傷到膝蓋，走路一跛一跛的、迫使球團喊出暫停，他也隨即退場接受治療。看到這個畫面，「灣區」球迷都好擔心。即使「咖哩大神」還是強忍著痛、回到場上，隊友們也實在不想看到，老大哥拖著傷勢還要一肩扛，大齡新秀Yaxel Lendeborg，決定在關鍵時刻分擔一下。
-
-賽事主播說：「Yaxel三分線出手，進了，Lendeborg投進這記外線，他已經拿到26分了，比賽又回到1分差距，Curry有機會快攻，Lendeborg切入禁區挑戰Gobert，出手沒進，但要到犯規。」
-
-Lendeborg在最後讀秒階段關鍵攻防，先是飆進續命3分，又賞出火鍋、再製造犯規。全場狂轟28分、11籃板，幫助勇士拿下重要的一勝。最終比數105比104逆轉灰狼，終止3連敗。華視新聞林淳霈報導，
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112672.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612083109611.jpg"></div>
 
-標籤：NBA、勇士、受傷、灰狼、美國職籃、Curry
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611133100646.jpg"></div>
 
-
----
-### 川普：對古巴發動「精準打擊」　摧毀數量可觀武器 - 國際
-
-*2026-12-28 17:10｜華視新聞網*
-
-川普：對古巴發動「精準打擊」 摧毀數量可觀武器
-
-美國總統川普在台灣時間28日，下午3點左右發布聲明，宣布美軍與南方司令部已經依照他的指示，精準打擊古巴的哈瓦那港。
-
-這次打擊主要針對軍事設施以及海軍造船廠，川普指控古巴政權在這裡製造、組裝各種攻擊無人機，會直接威脅到美國。並揚言如果古巴對美國發動攻擊，將招致更猛烈的反擊。同時川普還宣稱古巴人民從1959年起就一直受苦受難，要古巴官員停止把錢花在軍備，而是人民上。
-
-標籤：美國、打擊、古巴、川普
+標籤：苗栗、民宅、縱火
 
 
 ---
-### 統促黨滲透全台宮廟！南崁五福宮被點名　廟方澄清：絕無此事 - 生活
+### 客不滿店員太吵怒潑飲料！　麥當勞提告：全力支持員工 - 綜合
 
-*2026-12-28 17:05｜華視新聞網*
+*2026-12-28 18:15｜華視新聞網*
 
-統促黨滲透全台宮廟！南崁五福宮被點名 廟方澄清：絕無此事
+客不滿店員太吵怒潑飲料！ 麥當勞提告：全力支持員工
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/de/93/93/5b/de93935bb76e08d0a3a77e4232cd5e39.webp"></div><p align="center"><em>(圖/翻攝自 南崁五福宮開臺玄壇元帥 臉書)</em></p>
+新北市一名爸爸，帶著女兒到土城區一間麥當勞速食店用餐，當時他們坐在垃圾回收區旁邊的位子，疑似因為不滿店員整理垃圾太大聲，一氣之下竟然對店員潑灑飲料，還不斷咆哮斥責說小孩被嚇到。店經理第一時間頻頻道歉還賠償飲料，之後公司發布聲明表示有關心同仁狀況，眼看事件愈滾愈大，麥當勞公司隔天再發出聲明強調嚴厲譴責，並由律師前往轄區派出所提告，說會全力支持員工。
 
-國安調查報告揭露，統促黨長期透過安排黨員和幹部擔任宮廟職務等方式，利用宗教進行統戰，相關名單涵蓋新北、桃園、新竹、苗栗、彰化、雲林、嘉義、台南及花蓮等9縣市、一共25個宗教據點。其中被點名的桃園南崁五福宮今(28)日發出聲明澄清，「絕無此事」。
+店經理VS.當事顧客說：「(真的很對不起)，兩個垃圾桶都給我在這邊弄，(真的很抱歉)。」冷眼看著經理收拾，白衣男邊抱怨邊比手劃腳，地板上的飲料，是他剛大發脾氣對店員潑的。
 
-週刊報導指出，統促黨組織觸角延伸至地方宗教界，相關宗教據點遍及全台9個縣市，共計25處，包括香火鼎盛的雲林北港朝天宮、嘉義新港奉天宮都被點名。其中，位於桃園市蘆竹區五福路的南崁五福宮，被指有統促黨謝玄黨部主委林吟謚擔任顧問。
+當事顧客VS.店經理說：「垃圾桶就在這邊，他就這樣給我直接壓下去，(真的很對不起，真的很抱歉)，他不是故意的嗎，(不會啦)，妳去看監視器，看他是什麼工作態度，妳知道他剛剛關多大力嗎，我小孩都被他嚇到。」經理邊擦桌椅，邊低頭彎腰不斷道歉，仍壓不住白衣男怒火。
 
-對此，南崁五福宮今發出嚴正澄清聲明，針對媒體報導指出，統促黨將組織觸角深入宗教據點，並點名桃園市南崁五福宮由謝玄黨部主委林吟謚擔任顧問一事，「本宮在此嚴正澄清：絕無此事！」
+目擊民眾說：「店員的衣服跟地上，就是都已經被飲料潑到了，在罵那個店員，大概就是說，他們在吃飯，店員一直換垃圾，換兩次，他女兒就是全程在旁邊看，那我覺得教養應該是不大好。」
 
-南崁五福宮說明，目前宮內有 41 名顧問，包含 35 名里長顧問與 6 名廟務顧問，名單中並無「林吟謚」此人。全體幹部皆不認識林吟謚，外界傳聞其擔任本宮顧問一職實屬誤會。
+事發在昨(27)日下午四點多，新北市土城區一家麥當勞，白衣男和女兒，坐在垃圾回收區旁座位，男店員正好在整理垃圾，疑似動作太大聲，白衣男認為影響女兒用餐，竟對店員潑飲料還大聲咆哮，店經理道歉還並賠一杯飲料。
+
+店經理說：「真的很對不起，因為小朋友沒有喝到啦，對不起小朋友。」一個道歉一個換衣服繼續上班，有人質疑麥當勞不出來挺自己員工嗎？第一時間怎麼不是報警，甚至標註官方帳號認為反應慢半拍，因為第一時間由經理出面處理，當天晚上的聲明，只說有關心同仁，提供心理支持和法律諮詢，眼看民眾排山倒海的負評，麥當勞再發聲明這回終於硬起來，嚴厲譴責並追究法律責任，下午律師火速到警局提出告訴。
+
+麥當勞委任律師李崇安說：「目前已委由律師來協助家屬，來進行提告。」麥當勞委任律師李崇安說：「那我們都會持續追蹤，並全力的給予這位員工支持。」
+
+麥當勞把監視器證據交給警方，警方也將循車牌通知白衣男到案，再怎麼氣也不能動手潑飲料，白衣男護女心切但做了錯誤示範。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F96%2F96%2F13%2Fea%2F969613eaf285de2ef36639b4e4e428f5.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/65/ee/f1/1a/65eef11a62af089147c0d989303a99dd.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612023107585.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116729.jpg"></div>
 
-標籤：統戰、宮廟、統促黨、南崁五福宮
+標籤：麥當勞、提告、潑灑、大聲
+
+
+---
+### 美軍突襲古巴！　川普發文稱「摧毀哈瓦那軍事設施」 - 國際
+
+*2026-12-28 18:15｜華視新聞網*
+
+美軍突襲古巴！ 川普發文稱「摧毀哈瓦那軍事設施」
+
+台灣時間28日，美國總統川普在社交平台上宣布，美軍與南方司令部已經依照他的指示，精準打擊古巴的哈瓦那港。這次打擊主要針對軍事設施以及海軍造船廠，川普指控古巴政權在這裡製造、組裝各種攻擊無人機，直接威脅美國。並揚言如果古巴對美國發動攻擊，將招致更猛烈的反擊。美國ABC報導，在美軍發動打擊當下，川普，與身為古巴裔的國務卿盧比歐，還有國防部長赫格塞斯都在佛州坐鎮。CNN則報導，除非古巴採取報復行動，美方現階段並無進一步攻擊的計畫。
+
+美國總統川普真的不是說說而已，就在美國時間28日凌晨剛過兩點，川普在社群上宣布，美軍對古巴發動精準打擊，目的就是要摧毀古巴境內，規模龐大的攻擊無人機和飛彈計畫。
+
+CNN駐古巴記者說：「有居民告訴我們說，大約當地時間3點多或4點時，他們形容說聽到一連串，巨大碰碰聲，大到吵醒他們，居民跑出門來看，就看到冒出很多煙。」
+
+川普貼文下方還附上一張，沒說明型號的飛彈，以及一連串無人機，發射台等軍武照片，另外兩張衛星照，上面則標註地點是位於古巴首都，哈瓦那某處的海軍造船廠，廠裡有無人水下載具無人艇，和軍用卡車。
+
+國防部長赫格塞斯貼文也寫到，美軍還出動F-35戰機助陣，軍事專家表示，現階段川普政府開第一槍，是逼古巴政府上談判桌的策略之一，尤其先破壞古巴的水下武器，好保護美軍軍艦。
+
+軍事專家說：「我認為川普政府最終就是想看到，不用多說，就是政權更換，他們想看到現政權，基本上就是下台，就像我先前說的，有個提案是，土耳其有說過，願意接收現政權高層。」
+
+川普貼文也提到，如果古巴對美國採取任何攻擊行動，美國就會採取更強大的反擊，現在古巴副外交部長也最新回應，貼文寫道「祖國萬歲ˇ將不惜一切代價」，「古巴必勝」。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+標籤：突襲、古巴、川普、無人機
+
+
+---
+### 獨居男3度縱火鬧事！　整晚累計耗費警消39人次救災 - 綜合
+
+*2026-12-28 18:05｜華視新聞網*
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116728.jpg"></div><p align="center"><em>獨居男3度縱火鬧事！ 整晚累計耗費警消39人次救災</em></p>
+
+獨居屋主一個晚上三度在自家縱火，根據了解由於前兩次缺乏明確縱火事證，警方無法當場逮人，只能一次次接獲通報趕到現場，直到第三次引發大火，確認事證才能逮捕移送，而警消除了要滅火、疏散周邊住戶，還得兼顧屋主安危。短短一個晚上，累計動員39人次警消，不只耗費大量救災人力，也讓附近住戶人心惶惶。
+
+警方說：「失火了趕快出來。」前方民宅不斷冒出濃煙，警方立刻開著警車鑽進巷弄，開啟警笛緊急廣播，叫醒熟睡中的民眾，疏散周邊住戶。
+
+苗栗頭份這起民宅縱火案，發生在凌晨1點多，突如其來的火警嚇壞附近居民，就連里長也趕到現場了解狀況。頭份市斗煥里長謝喜松說：「他(屋主)就衝著要進入火場裡面，衝三次才被警察壓制下來。」
+
+根據了解屋主放火後情緒不穩，消防人員忙著灌救火勢，警方除了要疏散周邊住戶，還得兼顧屋主自身安危，讓警消疲於奔命。
+
+回顧屋主一晚三度涉嫌縱火的過程，昨日晚間7點屋主第一次點火燒雜物，2名員警和2名消防人員，到場未發現火煙告誡後離開，相隔2個半小時警消再度獲報，到場發現只剩灰燼開單處理，沒想到隔天凌晨1點第三度獲報，這回火勢一發不可收拾，2名員警和29名警義消出動，短短一個晚上光是這名屋主，就讓警消累計動員39人次。
+
+由於前兩次缺乏明確縱火事證，警方無法當場逮人，只能一次次接獲通報趕到現場，頻繁出入同一地點，甚至讓不少住戶誤以為，警消整晚都在現場待命。
+
+頭份市斗煥里長謝喜松說：「拍到他(屋主)電力公司的表，他以為說拍他的狗，拿著一支疑似鐮刀的追著他出來。」里長透露這名屋主並非當地人，搬來才一年多，平時很少與人打交道，過去就曾傳出有脫序行為，這回又鬧出縱火風波，不只耗費大量警消人力，對附近住戶來說，生活也因此變得緊繃，時時刻刻都得擔心自身安危。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115598.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116727.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116717.jpg"></div>
+
+標籤：救災、縱火、鬧事
+
+
+---
+### 運鈔車國道恍神撞故障貨車　幸大筆現金沒噴飛 - 綜合
+
+*2026-12-28 18:00｜華視新聞網*
+
+運鈔車國道恍神撞故障貨車 幸大筆現金沒噴飛
+
+國道3號苗栗通霄路段，今(28)日上午11點發生一起車禍。一輛執行運鈔勤務的廂型車，疑似沒有注意前方路況，直接追撞因為故障而停在中線車道的小貨車，造成3人受到輕傷。由於事故涉及運鈔勤務，警方不敢大意，還好運鈔車內現金沒有散落。
+
+拖吊車到場，將事故車載運上車，受到大力撞擊的廂型車，車頭嚴重毀損，引擎蓋整個掀了起來，內部結構全裸露在外，廂型車小貨車，直接占據2個車道。
+
+後方行經的車輛，紛紛向左右兩邊閃避，事發在國道3號南下149公里處，苗栗縣通霄路段，今日中午11點多，嘉姓男子駕駛的小貨車，突然故障停在中線，而正在執行運鈔車勤務的張姓男子，沒有注意到前方這輛故障的小貨車，直接撞了上去，導致3人受到輕傷，好在車內現金沒有撞散落。
+
+苗栗縣消防局通霄分隊隊員曾柏荃說：「指揮中心派遣救護車2輛，及器材車1輛，前往現場。」救護車十萬火急，趕往現場處置，而由於事故涉及運鈔勤務，現場狀況格外受到關注，經警方初步調查，小貨車故障後，有依規定擺放警示標誌，沒想到仍發生意外。
+
+國道公路警察局後龍分隊長楊宗哲說：「本案11時40分排除，小自客貨車乘客及小自貨車駕駛2人輕傷，各車駕駛人酒測值為0。」這場車禍造成3人受傷，所幸大把鈔票還在車內，否則恐怕難以收拾這場殘局。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116717.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116715.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116713.jpg"></div>
+
+標籤：車禍、追撞、運鈔車、恍神
+
+
+---
+### 金正恩驗收白頭山新滑雪設施　金主愛再秀技術 - 國際
+
+*2026-12-28 18:00｜華視新聞網*
+
+金正恩驗收白頭山新滑雪設施 金主愛再秀技術
+
+北韓國家領袖金正恩，24日前往位於中朝邊境的白頭山，參加三池淵市滑雪旅遊區竣工儀式。北韓民眾視白頭山為聖山，也是金氏家族神化的中心地點。金正恩剪綵後，與參加者一起參觀度假區設施。金正恩的女兒金主愛，再次在北韓官媒鏡頭前，展現高超熟練的滑雪技巧。
+
+朝鮮中央電視台主播李春姬說：「三池淵市北胞胎山地區，滑雪文化旅遊區，12月24日舉行盛大的竣工儀式，敬愛的金正恩同志，出席竣工儀式。」北韓國家領袖金正恩，帶著妻子李雪主和女兒金主愛，以及大批執政黨與政府官員，一同前往北部城市三池淵，新開幕的滑雪文化旅遊區。
+
+朝鮮中央電視台主播李春姬說：「演講者表示，落實朝鮮勞動黨，第九次代表大會決議的首年奮鬥中，已取得令人振奮的成果，北部風景名勝北胞胎山，蛻變為一座優美的，體育文化度假勝地。」
+
+這座滑雪文化旅遊區，坐落於中國與北韓邊境的白頭山上，白頭山被北韓人視為聖山，也是國家領袖金氏家族，被神化的核心地點。
+
+朝鮮中央電視台主播李春姬說：「金正恩同志與竣工儀式參加者，一同參觀旅遊區內的設施。」北韓官媒公布的影片中，可以看到北韓黨政高官，紛紛換上滑雪裝備，準備體驗滑雪設施，而金主愛一人獨享整個滑雪道，再次在鏡頭前，展現熟練高超的滑雪技術，她的爸爸金正恩和媽媽李雪主，以及黨政高官全都站在底下，一邊熱情鼓掌，一邊用欣慰的眼神看著她。
+
+南韓專家認為，北韓在中朝邊境開設滑雪場，目的很有可能是要吸引中國遊客，官媒報導突出金主愛獨自滑雪的畫面，則可能是為了強調旅遊區安全性，以吸引滑雪遊客。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116117.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611173102236.jpg"></div>
+
+標籤：觀光、滑雪、金正恩、金主愛
+
+
+---
+### 合歡山奇景！　耶誕樹全年翠綠　真面目曝「行動基地台」 - 綜合
+
+*2026-12-28 17:55｜華視新聞網*
+
+合歡山奇景！ 耶誕樹全年翠綠 真面目曝「行動基地台」
+
+耶誕節3天連假合歡山湧現追雪人潮，不過除了雪景，台14甲線合歡山公路旁，有一棵翠綠耶誕樹引發關注，臉書粉專「中橫路況交通資訊站」，還特別發文說明，這顆樹一年四季都能保持翠綠，因為它根本不是真的樹，而是一座偽裝成樹木外觀的行動電話基地台。
+
+連假期間民眾上山追雪，行經台14甲線合歡山公路旁，發現有一棵樹木，遠看像耶誕樹顏色特別翠綠，在一片樹叢中格外引人注目，臉書粉專「中橫路況交通資訊站」，還特別發文分享。
+
+文中寫說，這棵耶誕樹不知道怎麼回事，有點怪怪的，但也沒什麼好大驚小怪，就是一年四季都很翠綠，貼文最後公布真相，原來它不是真的樹，而是一座行動電話基地台。
+
+民眾說：「很像裝置藝術還不錯，，(會被它騙嗎)，會啊，我剛完全沒發現，偽裝的很好。」民眾：「原本以為就是一顆聖誕樹。」貼文一出引來熱烈討論，原來這座假樹基地台，是由兩家電信公司，共同出資興建，2022年初啟用，主要是改善大禹嶺至合歡山管理站，一帶的訊號與救災通訊。
+
+太管處副處長林忠杉說：「因為當初希望在做這個基地台的時候，能夠跟環境稍微結合不要太突兀，廠商就把它弄成類似聖誕樹樣子，所以它終年是常綠，不會有什麼枯葉。」
+
+原本設置在山區的通訊設施，因為特殊的樹木造型，在耶誕連假期間，意外成為話題。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611023096271.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610233093282.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116036.jpg"></div>
+
+標籤：南投、合歡山、基地台、耶誕樹
+
+
+---
+### 女客連續踢貓窩！　15歲店貓受驚　店家怒報案 - 綜合
+
+*2026-12-28 17:55｜華視新聞網*
+
+女客連續踢貓窩！ 15歲店貓受驚 店家怒報案
+
+基隆一間寵物店控訴，一名女顧客不斷用腳踢店內的貓窩，嚇到原本正在睡覺的店貓，女子越踢越用力，甚至幾度踹到貓咪，店員見狀趕緊上前制止，網友看到影片也都相當氣憤，老闆事後已經報警處理。動保處也將派員了解貓咪是否受傷，若涉及違反動保法，將依法開罰。
+
+女子站在貨架前，突然伸出腳踢了一下綠色貓窩，貓咪嚇得探出頭查看，結果她不但沒消停，反而繼續連踢了好幾下，對著鏡頭露出無辜大眼，這隻名叫橘子的可愛貓咪，已經15歲了，是基隆一間寵物店很寶貝的店貓，卻無端被顧客欺負，店家發現後實在氣壞了。
+
+寵物店店員說：「我就看到有一個女子，就一直在踢我們橘橘的那個睡窩，啊我就不知道她是(要幹嘛)，我以為她一開始只是想要跟牠互動，但我發現不對勁，她就越踢越用力，越踢越用力，我就趕快去制止她。」
+
+寵物店老闆說：「當然是憤怒啊，愛動物不應該是這樣子，就是看到所有的動物是被欺負的(都會生氣)，然後更何況就是我們的店貓在乖乖的睡覺，又沒有主動的去攻擊或是騷擾這個客人。」
+
+不只店家網友也群情激憤，有人說這樣的行為一定不是第一次，也有人說15歲老貓都算高齡長輩了，在人家店裡居然還敢動腳，支持直接走法律途徑，也有飼主感同身受表示，如果有人這樣對待自己的貓貸款都會告他，後續店家已經報案，動保處也會介入處理。
+
+基隆市動保所所長陳柏廷說：「(動保所)會派員到現場，到這個寵物店去關心這個動物的，看看牠有沒有受傷，那並且會調閱相關的監視器去找這個行為人。」
+
+動保處表示，如果造成貓隻傷害的話，依據動保法第30條規定，故意傷害或使動物遭受傷害，可處1萬5000到7萬5000元的罰鍰，同時也提醒民眾要愛護動物，不論如何，都不應該去騷擾、虐待，甚至傷害牠們。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116713.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/1a/9c/bf/7f/1a9cbf7fb048ae7d1b029db7a9d9b2bc.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/ea/7d/22/f7/ea7d22f76ba0149828402c7a479c4287.webp"></div>
+
+標籤：基隆、控訴、貓窩
+
+
+---
+### 76歲人間國寶陳惠美　巧手翻轉「春仔花」工藝 - 地方
+
+*2026-12-28 17:55｜華視新聞網*
+
+76歲人間國寶陳惠美 巧手翻轉「春仔花」工藝
+
+一圈又一圈，將絲線仔細纏繞，原本平凡的嫘縈，在巧手下化作一朵朵精緻花飾，這是台灣傳統工藝「春仔花」，過去是婚嫁習俗中不可或缺的吉祥飾品，卻隨著時代變遷逐漸式微，險些失傳。今年76歲的陳惠美，出生於宜蘭羅東，20多年前，她在因緣際會之下接觸到纏花工藝，從此深深被吸引，進而拜師國寶藝師愛玉阿嬤，學習這項技藝，之後全心投入纏花工藝傳承，更獲得文化部認可為「人間國寶」，不只讓古老技藝重現風華，也培育無數學員，讓傳統文化繼續延續下去。
+
+春仔花工藝保存者陳惠美說：「快沒有用，纏不好你還是要拆掉。」手中緊握著嫘縈絲線，一圈接著一圈仔細纏繞，展現細膩與講究的精神，她是纏花工藝的重要保存者陳惠美。
+
+春仔花工藝保存者陳惠美說：「第一個就是把它做成畫框的作品，蝶戀花。」纏花又稱為春仔花，是結合剪紙纏繞與刺繡等技術而成的古老工藝，也是台灣早期婚嫁節慶時，不可或缺的吉祥飾品，雖然曾經盛行一時，卻隨著時代變遷逐漸式微。
+
+春仔花工藝保存者陳惠美說：「這個傳統的東西怎麼那麼漂亮，為什麼都沒有人發現到，一頭栽下去了，一路走來其實就是對(愛玉)阿嬤的一個承諾啦。」今年76歲的陳惠美，出生於宜蘭羅東，早年在古董店工作的她，偶然看見同事製作春仔花，因此產生興趣，進而拜師國寶藝師謝陳愛玉，也就是大家熟知的愛玉阿嬤，從此投入纏花工藝的保存與推廣。
+
+春仔花工藝保存者陳惠美說：「不只是做花，你想要做動植物都可以做。」不只延續傳統技法，陳惠美也嘗試創新，她以12生肖為主題，花了十二年，讓傳統纏花有了不同樣貌，也從過去婚嫁節慶的吉祥飾品，延伸成兼具藝術與生活美學的創作。
+
+春仔花工藝學員陳秀敏說：「可以把那個祝福包裹進去一樣這樣，所以做起來就覺得這個花真的特別有意義，而且很漂亮。」春仔花工藝保存者陳惠美說：「文化的東西它是百年千年不變，那個根，根的地方，我現在一直在推廣的時候，我很強調根啦，可是你要跟大環境一定要結合，你不結合就會被淘汰。」
+
+2019年陳惠美獲文化部認定為，國家重要傳統工藝「纏花」保存者，獲得人間國寶的尊稱，二十幾年來，她始終堅持守護指尖上的傳統技藝，如今更培育不少徒子徒孫接力傳承，不僅沒有辜負恩師愛玉阿嬤當年的教導，也實現了對師傅的承諾，讓這份承載祝福的纏花工藝，得以一代接著一代延續下去。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/ea/7d/22/f7/ea7d22f76ba0149828402c7a479c4287.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116694.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/de/93/93/5b/de93935bb76e08d0a3a77e4232cd5e39.webp"></div>
+
+標籤：宜蘭、傳統工藝、陳惠美、春仔花、嫘縈
 
 
 ---
@@ -118,13 +340,13 @@ Lendeborg在最後讀秒階段關鍵攻防，先是飆進續命3分，又賞出�
 
 之前羊年錢母還沒曝光，網路上就有不肖業者搶先販售，廟方也特別提醒信眾，錢母「只送不賣」，現場就可排隊領取，不要上網隨意購買，以免受騙上當。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115397.jpg"></div>
 
@@ -166,19 +388,19 @@ Lendeborg在最後讀秒階段關鍵攻防，先是飆進續命3分，又賞出�
 
 白營先搶發球權，眼看補選登記倒數計時，國民黨主席鄭麗文，原定出席苗栗茶會也緊急喊卡，坐鎮台北徵詢補選人選，似乎就盼穩住陣腳奪回選戰主導權。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116331.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/f4/60/36/9b/f460369b826fe2ab4a5c2edd9cfbd00c.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110046.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110046.jpg&q=75"></div>
 
 標籤：立委、國民黨、補選、民眾黨
 
@@ -202,13 +424,13 @@ Lendeborg在最後讀秒階段關鍵攻防，先是飆進續命3分，又賞出�
 
 事實上這座空橋，今年3到5月才剛施工完畢，沒想到才用不到7個月，12月開始陸續有局部修繕，到了26日更是直接封閉不能走，民眾痛批部分班次高鐵轉乘時間已相當緊迫，如今又遇上通道施工，要每日往返的通勤旅客該如何順利銜接，目前台鐵官方表示，還在跟廠商協調中。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612093110002.jpg"></div>
 
@@ -238,13 +460,13 @@ Lendeborg在最後讀秒階段關鍵攻防，先是飆進續命3分，又賞出�
 
 基隆市公車處營運室主任張競文說：「電巴的部分因為車子也比較新，很容易造成駕駛開車的時候，心理稍微有點負擔，這的確是。」電動公車第一撞，賠償責任還要釐清，但接下來會有更多新車上路，司機恐怕也需要時間磨合。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611143101016.jpg"></div>
 
@@ -272,13 +494,13 @@ Lendeborg在最後讀秒階段關鍵攻防，先是飆進續命3分，又賞出�
 
 教育局也將研擬，外聘人員入校拍攝管理規範，並另聘專業調查委員展開調查，預計2027年1月完成。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/69/d4/b9/40/69d4b94041fefde845cebc1e2c72af4f.webp"></div>
 
@@ -310,17 +532,17 @@ CNN記者Kevin Liptak說：「不過法案依然會正式成為法律，總統�
 
 不過主導晶片製造設備，管制條款的共和黨籍，聯邦眾議員鮑加納，則是發文反駁，認為中國揚言祭出貿易報復，恰恰證明這項措施有多重要。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116465.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F10%2F7a%2F26%2Ff1%2F107a26f11f1bf4199c806bdbdbd544d0.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/10/7a/26/f1/107a26f11f1bf4199c806bdbdbd544d0.webp"></div>
 
 標籤：美國、中國、法案、晶片、川普
 
@@ -346,13 +568,13 @@ PO文轉讓訂位遭米其林餐廳取消訂位 業者：未收費
 
 當事品牌業者則表示，賓客訂位時，採信用卡預授權機制，沒有實際收取訂金，這次餐廳在取消訂位的同時，已經同步解除信用卡預授權，沒有和賓客收取任何費用，也進一步解釋，如果賓客有調整用餐日期人數等需求，建議直接和餐廳聯繫由專人協助處理。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F96%2F96%2F13%2Fea%2F969613eaf285de2ef36639b4e4e428f5.webp&q=75"></div>
 
@@ -382,13 +604,13 @@ PO文轉讓訂位遭米其林餐廳取消訂位 業者：未收費
 
 韓星孔劉說：「我帶了一些小點心要跟你們分享。」畢竟風靡日韓的牛軋餅，連韓星孔劉都愛不釋手，台灣業者當然希望，超人氣伴手禮，要讓真正想買的人買得到，別讓黃牛奪得先機。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116547.jpg"></div>
 
@@ -418,13 +640,13 @@ PO文轉讓訂位遭米其林餐廳取消訂位 業者：未收費
 
 一邊是沈伯洋選前活動封路遭到羅智強批評，另一邊是蔣萬安市府跨年交管獲得辯護，兩場活動的管制範圍時間及活動性質是否能直接類比，恐怕檢視標準是否一致，也成為話題。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/0f/6b/60/2a/0f6b602aafcca1632fa1299627b71db8.webp"></div>
 
@@ -456,15 +678,15 @@ PO文轉讓訂位遭米其林餐廳取消訂位 業者：未收費
 
 打造人本交通立意良善，但地面鋪面顏色不一，配套宣導又不到位，恐怕反倒讓民眾看得眼花撩亂。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/9a/dc/0f/f5/9adc0ff53eea4b0cd891bbfabb908f8e.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9a%2Fdc%2F0f%2Ff5%2F9adc0ff53eea4b0cd891bbfabb908f8e.webp&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116545.jpg"></div>
 
@@ -492,15 +714,15 @@ PO文轉讓訂位遭米其林餐廳取消訂位 業者：未收費
 
 消息傳回鄭正鈐位於新竹的服務處，大家都很驚訝，因為地方上完全沒聽說，有涉及弊案的傳聞，目前對於案情，也一無所知，不管是服務處，還是立法院辦公室，目前都還沒看到，鄭正鈐的身影，詳細案情還有待檢調。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F79%2F13%2F36%2F45%2F79133645d6042c357884d2a318778b9b.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/79/13/36/45/79133645d6042c357884d2a318778b9b.webp"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/98/e8/12/3a/98e8123a3840fbf36839ce9a6058189a.webp"></div>
 
@@ -524,17 +746,17 @@ PO文轉讓訂位遭米其林餐廳取消訂位 業者：未收費
 
 縣府日前以針對航線部分以先準備相關因應做法，後續將持續協助航線正常營運，以維持離島居民之通行權利。根據了解，疑似新舊股東之間私權問題，原本預計12月31日停航，但新股東提早向法院申請假扣押因此提早停航，目前小琉球鄉公所也在跟聯營洽談鹽琉線的航班幫忙後續載運乘客及學生上下課的問題，預計28號將重新啟航。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116531.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116530.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116530.jpg"></div>
 
 標籤：停航、小琉球、船班、鹽琉線
 
@@ -556,19 +778,19 @@ PO文轉讓訂位遭米其林餐廳取消訂位 業者：未收費
 
 初步了解，賴姓里長沒有酒駕也沒毒駕，但因年紀大了身體較虛弱，加上正在接受化療，是否是身體因素造成車禍，警方後續還要調查釐清，賴姓里長生前熱心服務關懷里民，才剛展開第三任期卻車禍身亡，地方人士接獲噩耗都很不捨，苗栗縣選舉委員會也表示，依公職人員選舉罷免法規定，將擇期辦理里長補選。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116354.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610313095999.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116354.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610313095999.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611233104418.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611233104418.jpg&q=75"></div>
 
 標籤：苗栗、里長、補選、身亡、自撞
 
@@ -602,13 +824,13 @@ PO文轉讓訂位遭米其林餐廳取消訂位 業者：未收費
 
 台北市議會議長陳炳甫說：「議會跟市政府不會是對抗的單位，我們都是共同在為台北市打拚，都在為台北市民在服務，只是議會多了監督的責任。」陳炳甫和市長蔣萬安舉杯對飲，未來四年也如此時此刻，多多對話常常溝通，讓台北市的美好和進步永遠安可。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115578.jpg"></div>
 
@@ -632,15 +854,69 @@ PO文轉讓訂位遭米其林餐廳取消訂位 業者：未收費
 
 
 ---
-### 2027年第一道曙光！　花蓮馬西山06：28全台最早 - 綜合
+### 中國杭州湖濱商圈車禍　轎車衝撞過馬路行人 - 社會
 
-*2026-12-28 16:00｜華視新聞網*
+*2026-12-28 17:14｜華視新聞網*
 
-2027年第一道曙光！ 花蓮馬西山06：28全台最早
+中國杭州湖濱商圈車禍 轎車衝撞過馬路行人
 
-即將又是新的一年的開始，有不少人認為「追曙光」是迎接新年新氣象的儀式，2027年元旦想必有不少觀眾都做好迎接新年第一道曙光的準備了，那麼全台灣最早的曙光地點在哪裡呢？以及還有哪些熱門追曙光景點？推播時間馬上交給趙若評來告訴我們。
+<div align="center"><img src="https://www.cts.com.tw/data/images/ea/7d/22/f7/ea7d22f76ba0149828402c7a479c4287.webp"></div><p align="center"><em>圖片翻攝自 微博</em></p>
 
-標籤：花蓮、元旦、曙光、馬西山
+中國杭州市延安路今（28）日下午1點左右發生一起交通事故，造成多人受傷、其中兩人傷勢較重，肇事駕駛已遭中國警方控制，初步排除酒駕嫌疑。
+
+綜合中國媒體報導，杭州市公安局交通管理支隊 28 日發布警情通報稱，杭州當天中午發生一起交通事故，造成多人受傷，其中兩人傷勢較重。
+
+根據警情通報，28 日 13 時 17 分許，杭州市延安路發生一起交通事故，造成多人受傷。目前，傷員正在全力救治中，其中兩人傷勢較重。肇事車輛司機高某某（男，25 歲）已被警方控制，排除酒駕嫌疑。事故原因正在進一步調查中。
+
+標籤：中國、車禍
+
+
+---
+### 華視除夕節目《WE ARE》完整卡司曝光！徐若瑄、葛仲珊、玖壹壹等群星齊聚　限量門票開抽 - 娛樂
+
+*2026-12-28 17:48｜華視新聞網*
+
+華視除夕節目《WE ARE》完整卡司曝光！徐若瑄、葛仲珊、玖壹壹等群星齊聚 限量門票開抽
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/1a/9c/bf/7f/1a9cbf7fb048ae7d1b029db7a9d9b2bc.webp"></div><p align="center"><em>Vivian徐若瑄</em></p>
+
+文化總會製作、華視與三立電視首播的春節特別節目《2027 WE ARE 我們的除夕夜》（下稱《WE ARE》）好評回歸！今（28）日公布第二波卡司，陣容包括首次登上《WE ARE》舞台的國民女神Vivian徐若瑄，及全球巨星陳孟賢、金曲嘻哈皇后Miss Ko 葛仲珊，還有二度參與《WE ARE》的滅火器 Fire EX.、玖壹壹、TRASH及熊仔等多組精彩卡司，將在除夕夜帶來跨世代共鳴的精彩演出！今日更加碼公告抽票資訊，即日起至12月30日，至臉書華視show以及文化總會社群平台完成指定步驟，就有機會獲得《WE ARE》錄影門票。
+
+《2027 WE ARE 我們的除夕夜》第二波卡司總表1
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/a4/4e/82/87/a44e8287c39bcb2dba60bfb433ef67f6.webp"></div>
+
+2027年《WE ARE》，將延續每年都大受好評的「回憶殺」經典橋段，邀請國民女神Vivian徐若瑄，與榮獲第36屆金曲最佳樂團的TRASH同台共演，演唱多首經典華語流行歌曲，與觀眾一起回到大街小巷都在傳唱、華語歌壇的經典時刻。二度登上《WE ARE》舞台的滅火器 Fire EX.及玖壹壹，此次將打破共演形式，直接組成《WE ARE》限定團，改編過往兩團多首熱門曲目，並加入莊敬高職演出，譜成全新且絕無僅有的《WE ARE》壓軸橋段。
+
+《2027 WE ARE 我們的除夕夜》第二波卡司總表2
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/98/a0/04/64/98a00464cd1865067119657ea9714082.webp"></div>
+
+辦桌是台灣最具人情味的飲食文化，《WE ARE》將有著許多台灣人團圓記憶的辦桌場景搬上舞台，並由主持人吳姍儒 Sandy為此橋段開場，雙金歌王沈文程、全球巨星陳孟賢、資深女演員「鳥來嬤」吳敏、雙金歌手Suming 舒米恩，及甫拿下第37屆金曲獎「最佳客語專輯獎」的黃宇寒 Han輪番演唱多首跨世代共鳴的經典歌曲，並邀請在《請世界吃桌》大受歡迎的大頭師（蔡瑞成）擔任主廚，為大家帶來一道道美味保證的佳餚，及由The Pass Down 專業舞蹈團隊、醒吾科技大學表演藝術系與黎明技術學院表演藝術系接連帶來精彩演出。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/d5/0f/93/74/d50f9374a90fd02cc76d5aa6b5bddcdc.webp"></div><p align="center"><em>沈文程</em></p>
+
+打破以往《WE ARE》嘻哈節目編制，這次不僅邀請金曲嘻哈皇后Miss Ko 葛仲珊，及金曲饒舌鬼才熊仔、新生代饒舌歌手Gummy B共演，隨著台灣指標性嘻哈饒舌選秀節目《大嘻哈時代》第三季開播，特別請來節目選手俞丞Yu Cheng、ØNE J、寶寶熊 BabyBear及tiana登台，並以DJ 賴皮 MR.SKIN串聯此橋段曲目，及搭配Bboy Nana（李納）、林泳岳 / 小呱 aka Bboy Saturn、KC Q，以及建中樂旗隊、醒吾科技大學表演藝術系的表演，在除夕夜帶來熱鬧且煥然一新的氣象。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/13/cc/20/0f/13cc200fd47e1ed492a0f789f8e35058.webp"></div><p align="center"><em>熊仔</em></p>
+
+春節特別節目《2027 WE ARE 我們的除夕夜》將於2027年2月5日（五）晚間8時至凌晨12時於華視首播，並於2月6日（六）凌晨0時至4時及下午1時至5時安排重播，邀請觀眾鎖定華視頻道，一同歡度除夕佳節！
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/91/f4/d3/4a/91f4d34a34f44b2b0211e94d954c2f6e.webp"></div><p align="center"><em>TRASH</em></p>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/e4/9e/ba/60/e49eba60805cac9440ca8e8cafc16dbf.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116713.jpg"></div>
+
+標籤：徐若瑄、葛仲珊、TRASH、玖壹壹、WE ARE
 
 
 ---
@@ -676,13 +952,13 @@ PO文轉讓訂位遭米其林餐廳取消訂位 業者：未收費
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/9c/40/68/22/9c4068227c710787b6ebc8ced4473e02.webp"></div>
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/4f/d2/a0/8a/4fd2a08a7564d6a58d9504e7f4d1bcc6.webp"></div>
 
@@ -708,13 +984,13 @@ PO文轉讓訂位遭米其林餐廳取消訂位 業者：未收費
 
 賽事主播說：「比賽結束，Musetti獲勝，7比5，6比3。」另一邊，世界球王Alexander Zverev對上也是遞補的Casper Ruud。首盤搶七打到5比5，他連續兩分主動上網，先搶下一盤。次盤第8局再破發，把比賽帶進自己的發球。以7比6、6比3搶下勝利。4強戰將對上Djokovic，爭取網球史上單一賽事最高個人獎金。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116613.jpg"></div>
 
@@ -738,19 +1014,19 @@ PO文轉讓訂位遭米其林餐廳取消訂位 業者：未收費
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/de/93/93/5b/de93935bb76e08d0a3a77e4232cd5e39.webp"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116694.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114510.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116376.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116373.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612283116689.jpg"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -760,7 +1036,7 @@ PO文轉讓訂位遭米其林餐廳取消訂位 業者：未收費
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
@@ -774,13 +1050,13 @@ PO文轉讓訂位遭米其林餐廳取消訂位 業者：未收費
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
@@ -860,19 +1136,19 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116445.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116445.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116440.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116440.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -920,15 +1196,15 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iWlyQhVyMj8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fYOdlTsGtnU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x4CgQwoOsfQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116613.jpg"></div>
 

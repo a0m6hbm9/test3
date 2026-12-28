@@ -1,4 +1,4 @@
-### Breaking: Two dead, one critical after jetski hits swimmers at Melbourne beach
+### Breaking: Two dead, one critical after jet ski hits swimmers at Melbourne beach
 
 *2026-12-28 08:15*
 
@@ -126,7 +126,7 @@ Affected communities say David Jones stores will be missed, limiting in-store re
 
 
 ---
-### Live: Tribeca Loyal takes out Line Honours in Sydney Hobart race
+### Tribeca Loyal takes out Sydney Hobart win, as it happened
 
 *2026-12-28 05:02｜Daniel Miller*
 
