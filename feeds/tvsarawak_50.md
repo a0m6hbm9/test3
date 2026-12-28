@@ -2,7 +2,7 @@
 
 *2026-12-28 11:43｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T171851.400.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T171851.400.png&q=75"></div>
 
 （古晋28日讯）民进党主席拿督斯里张庆信对拿督亨利吉纳辞去该党署理主席职务深表遗憾，并希望对方能冷静下来，重新考虑辞职决定，同时给予党一些空间，以研究接下来的应对方案。
 

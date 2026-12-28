@@ -190,7 +190,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5553b6cb436c1da23d165ff5dff51f1a35009dac3b478faa5699f8501159d0c7?w=800&ssl=1&quality=75"></div><p align="center"><em>“不得使用”火针引争议 中医管委会行文改为“必须避免”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc634b7909bb9db9583fdc5940b83b039a92b27a7d5734c08c6712a7a8b1601fc&q=75"></div><p align="center"><em>本地明年起禁用火针等高风险中医疗法 业者看法不一</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c634b7909bb9db9583fdc5940b83b039a92b27a7d5734c08c6712a7a8b1601fc?w=800&ssl=1&quality=75"></div><p align="center"><em>本地明年起禁用火针等高风险中医疗法 业者看法不一</em></p>
 
 据他解释，火针借助高温刺激穴位、温通经络，对某些病症的疗效比普通针灸更显著，常用于治疗中风后遗症、湿疹、带状疱疹和静脉曲张等病症。
 
@@ -714,7 +714,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 从猪湾事件到美军空袭 回顾美古逾60年恩怨
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2&q=75"></div>
 
 古巴与美国1961年断交，直至2015年美国前总统奥巴马执政期间才恢复外交关系，结束长达54年的外交僵局。
 
@@ -740,7 +740,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc83ff673d292bfdd4970ab4760e7cbd25c8d21dd09ff03b14b8628f3acbaf18?w=800&ssl=1&quality=75"></div><p align="center"><em>美对古巴动武惹众怒 欧洲盟友与中俄齐斥违国际法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2?w=800&ssl=1&quality=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2&q=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
 
 他强调，任何国家都不能将自己的意志强加于其他国家，拉美应是一个和平与合作的地区。
 
@@ -782,7 +782,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 意大利副总理兼外交部长塔亚尼呼吁美国停止对古巴采取进一步军事行动，改用外交解决方案。他也透露，古巴在与美国的谈判中，愿意就开放经济和释放政治犯作出让步，但在政权更迭这一根本问题上拒绝妥协。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2?w=800&ssl=1&quality=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2&q=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
 
 中国外交部发表声明，强烈谴责美国再次对主权国家动用武力，指美方行径违反国际法、侵犯古巴主权，威胁拉丁美洲和加勒比地区乃至全球的和平与安全。
 
@@ -948,7 +948,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 特朗普当天早些时候在社媒平台Truth Social 宣布美军空袭古巴 ，并发布多张无人机和导弹的照片，称这些是古巴扩充军备过程中积累的部分强大武器。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2?w=800&ssl=1&quality=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2&q=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49f84c0f90f19a8b1dab73b297fd28539198e3f2efb7419a8ad25865a64621b8?w=800&ssl=1&quality=75"></div><p align="center"><em>美国冷战以来多次军事干预拉丁美洲</em></p>
 
@@ -1262,7 +1262,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3cb39b2579ddd9b2e827f67f1a4acae8da9da4fcc5f3ec9adf35e0af25a1ef21?w=800&ssl=1&quality=75"></div><p align="center"><em>欧元近10年表现最差一年 兑新元低于1.39</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c?w=800&ssl=1&quality=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
 
 根据小鹏汽车的宣布，它旗下负责自家晶片商业化的极睿智芯（Xenith Technology），已与斯年智驾（Senior Intelligent Driving）和均胜电子（Joyson Electronics）旗下的均联智行（Joynext），签署战略合作框架协议，利用小鹏自研的图灵AI晶片（Turing chip）开发重载运输的智能计算平台。
 
@@ -1334,7 +1334,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a?w=800&ssl=1&quality=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c?w=800&ssl=1&quality=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
 
 波士顿咨询集团（BCG）旗下BCG X董事经理兼合伙人施特格曼（Hanno Stegmann）接受《联合早报》访问时说：“新加坡已赢得AI普及率竞赛，但还没有赢得价值竞赛。”
 
@@ -3190,7 +3190,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 *2026-12-28 18:21｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4181d8bca0a0bbb197f346f88125325f8bd31578d9d8a3554f14bcbebfc4bbfa?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统助理乌沙科夫批评美国对古巴的空袭是公然的侵略，称这可能影响到美俄关系。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4181d8bca0a0bbb197f346f88125325f8bd31578d9d8a3554f14bcbebfc4bbfa%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄罗斯总统助理乌沙科夫批评美国对古巴的空袭是公然的侵略，称这可能影响到美俄关系。 （法新社）</em></p>
 
 俄罗斯 强烈谴责美国空袭盟友 古巴 ，指美方公然发动侵略，并警告此举可能影响美俄关系。莫斯科正评估局势，再决定如何回应。
 

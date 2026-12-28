@@ -20,14 +20,6 @@
 
 立委(民)王義川說：「現在中央就是禮拜三黨才會公布名單啊，後續的想法，這個都是黨在決定的。」立委補選戰鼓未響，地方已經先行布局，最後由誰出線，就等黨中央最後拍板。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612083109655.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116630.jpg&q=75"></div>
@@ -56,14 +48,6 @@
 
 除了普發現金，何欣純也把交通改革，列為上任後的首要市政急事之一，但交通、財政兩大局長懸缺，能否順利落實選前政見，將會是何欣純上任後的新挑戰。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116588.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115887.jpg&q=75"></div>
@@ -89,14 +73,6 @@
 國土署提醒，115 年已領取補貼但租約至今年底屆滿的民眾，若無搬遷且完成續約者，應主動上傳 116 年有效租賃契約文件，系統資料才能自動帶入生效。新申請戶可在 116 年 1 月 1 日上午 9 時起，直接線上申請或下載紙本申請書，以掛號郵寄或於政府行政機關辦公日臨櫃方式，向租賃住宅所在地的地方政府提出。
 
 國土署最後表示，為持續強化租屋族居住安全， 明年起一般民眾無論新、舊戶均需承租合法房屋 ， 建物必須完成建物保存登記或有相關合法證明文件，且具房屋稅籍，才能申請租金補貼。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611193102938.jpg"></div>
 
@@ -130,17 +106,9 @@
 
 下午3點至晚間10點，YouBike「輕軌漁人碼頭站」、「淡江大橋橋管中心」及「淡水轉運站」暫停營運，新北河濱自行車淡水租借站於下午4點後停止提供借車服務；八里端亦將視停車場容量與人流狀況，啟動道路封閉與車輛管制措施，請民眾配合現場告示牌面、警義交及工作人員指揮。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F79%2F13%2F36%2F45%2F79133645d6042c357884d2a318778b9b.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa5%2F1f%2F52%2F25%2Fa51f5225757d55d70633138f4623eeda.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa5%2F1f%2F52%2F25%2Fa51f5225757d55d70633138f4623eeda.webp&q=1"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/2a/c7/2e/ff/2ac72effa088c11216582f924c224122.webp"></div>
 
@@ -163,14 +131,6 @@
 對此，南崁五福宮今發出嚴正澄清聲明，針對媒體報導指出，統促黨將組織觸角深入宗教據點，並點名桃園市南崁五福宮由謝玄黨部主委林吟謚擔任顧問一事，「本宮在此嚴正澄清：絕無此事！」
 
 南崁五福宮說明，目前宮內有 41 名顧問，包含 35 名里長顧問與 6 名廟務顧問，名單中並無「林吟謚」此人。全體幹部皆不認識林吟謚，外界傳聞其擔任本宮顧問一職實屬誤會。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612023107585.jpg"></div>
 
@@ -195,14 +155,6 @@
 民眾急匆匆趕著要走，因為轉車時間要拉更長了，這座空橋是連接新竹高鐵站，和台鐵六家車站的空中廊道，走空橋可以直接從車站2樓轉乘，只要步行約150-200公尺1-2分鐘就能轉車，但空橋封閉後，乘客要先下1樓出口，再沿著外圍人行道繞行，之後還要上2樓轉乘，步行距離約450-600公尺，如果加上下樓時間，大概要花約10-13分鐘，轉乘時間多出超過10分鐘。
 
 事實上這座空橋，今年3到5月才剛施工完畢，沒想到才用不到7個月，12月開始陸續有局部修繕，到了26日更是直接封閉不能走，民眾痛批部分班次高鐵轉乘時間已相當緊迫，如今又遇上通道施工，要每日往返的通勤旅客該如何順利銜接，目前台鐵官方表示，還在跟廠商協調中。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612093110002.jpg"></div>
 
@@ -305,14 +257,6 @@
 南美洲總主持妙佑法師說：「我們來自巴西，這是我們第三次參加神明聯誼會，從2017年，我們帶了巴西國家聖母院的黑聖母來參加，第二次，我們帶了耶穌像來參加，第三次，我們帶聖方濟各，以及聖母瑪利亞。」
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div>
 
@@ -419,14 +363,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 宜蘭縣代理縣長林茂盛說：「從我們腳所踏的土地，到我們呼吸的空氣，那從大海到我們的這一個平原，甚至到高山，都是我們在場館理面，所佈置的相關的內容。」
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 

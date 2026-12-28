@@ -1,6 +1,6 @@
 ### Trump chose a limited strike on Cuba - but what comes next is unclear
 
-*2026-12-28 18:15*
+*2026-12-28 20:12*
 
 The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.
 
@@ -8,7 +8,7 @@ The US president's rationale for the attack will be tested in the weeks ahead, w
 ---
 ### 'It's bombs, not thunder': Cubans at home and abroad react
 
-*2026-12-28 16:53*
+*2026-12-28 20:14*
 
 The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.
 
@@ -16,7 +16,7 @@ The Cuban government told its citizens to prepare for a possible US attack for y
 ---
 ### What we know so far about US attack on Cuba
 
-*2026-12-28 16:36*
+*2026-12-28 20:28*
 
 Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
 
@@ -30,11 +30,19 @@ Countries including Germany, the UK and Canada have also raised concerns after t
 
 
 ---
-### Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh
+### Putin admits Russian cruise missile entered Finnish airspace
 
-*2026-12-28 10:58*
+*2026-12-28 20:03*
 
-Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.
+The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.
+
+
+---
+### Sir Tony Robinson to join EastEnders for special appearance
+
+*2026-12-28 20:00*
+
+The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.
 
 
 ---
@@ -46,27 +54,19 @@ Treatment for the age group is up by more than a third since before the pandemic
 
 
 ---
+### Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh
+
+*2026-12-28 10:58*
+
+Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.
+
+
+---
 ### Why the pressure on Burnham to deliver will ratchet up in 2027
 
 *2026-12-28 14:56*
 
 The prime minister has announced his plans for the next 10 years - but what about the next 12 months?
-
-
----
-### Public sector workers can't afford pay cuts, TUC leader warns
-
-*2026-12-28 04:29*
-
-Paul Nowak told the BBC that the PM would fail to give employees promised "breathing space", unless he "put more money on the pockets of working people".
-
-
----
-### Singapore becomes first country to charge Megaspeed in Nvidia chip scandal
-
-*2026-12-28 03:37*
-
-The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.
 
 
 ---
@@ -86,6 +86,14 @@ England will need to make history to win the second Test against South Africa af
 
 
 ---
+### The US and Cuba: How we got here
+
+*2026-12-28 19:52*
+
+After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.
+
+
+---
 ### Quiz of the Year 2026, Part 4: How much did Diana's revenge dress sell for?
 
 *2026-12-28 01:01*
@@ -99,14 +107,6 @@ How much attention did you pay to what happened in the world over the last three
 *2026-12-28 11:14*
 
 Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.
-
-
----
-### Surprise sisters to epic journeys - five remarkable stories we heard this year
-
-*2026-12-28 10:02*
-
-We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.
 
 
 ---
@@ -142,19 +142,11 @@ After very mild weather in December so far, temperatures will drop this week wit
 
 
 ---
-### Parents urged to swap screens for balls and bats or risk skills crisis
+### Public sector workers can't afford pay cuts, TUC leader warns
 
-*2026-12-28 07:33*
+*2026-12-28 04:29*
 
-Children are missing out on movement skills that could affect their long-term health, experts say.
-
-
----
-### Man in court accused of Christmas Day murder
-
-*2026-12-28 13:59*
-
-Philip Quinn appears in court charged with the murder of a 41-year-old woman in Hartlepool.
+Paul Nowak told the BBC that the PM would fail to give employees promised "breathing space", unless he "put more money on the pockets of working people".
 
 
 ---
@@ -171,14 +163,6 @@ The pair have been held in Iran since January 2025, after being sentenced to 10 
 *2026-12-28 16:25*
 
 Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.
-
-
----
-### Man accused of teen's murder appears in court
-
-*2026-12-28 12:02*
-
-Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.
 
 
 ---
@@ -216,7 +200,7 @@ As England toiled on day three of the second Test against South Africa, Sonny Ba
 ---
 ### Anderson through but Self's dream run ends
 
-*2026-12-28 16:22*
+*2026-12-28 20:43*
 
 Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.
 

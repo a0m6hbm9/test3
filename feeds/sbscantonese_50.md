@@ -1,3 +1,11 @@
+### Summer English: Everyday moments | Verbs about eating - 夏日英語《生活日常篇》 | 進食動詞識多啲
+
+*2026-12-29 07:00*
+
+Let's practise using verbs related to eating. Learn the meaning of slurp, crunch, munch, chew, lick, nibble, swallow, burp, gulp and more. - 今集會帶你認識不同進食方式的英語動詞！ Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE . #sbsaudiopodcast #sbslearnenglish - 練習今集學到的實用英語，透過我們的 測驗 ，測試你的學習成果。 #sbsaudiopodcast #sbslearnenglish
+
+
+---
 ### SBS晚間新聞 (2026 年 12 月 28 日)
 
 *2026-12-28 18:30*
@@ -387,11 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-21 11:38*
 
 澳洲極端濕熱日數，由歷史平均每年 3.6 日，增至 2023-24 年度的 16.6 日。為何濕熱對人體構成更大威脅？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 維州公開物業底價新例實施兩個月 未見影響成交率
-
-*2026-12-21 10:58*
-
-維州政府立法要求房地產經紀在物業拍賣或按指定日期出售前，必須公開真實底價，新法例實施至今兩個月。 #sbsaudiopodcast #sbscantonese #cantonese

@@ -98,7 +98,7 @@ Cherrie 航空公司行政總裁梅伊 (David May) 今年 10 月表示，公司�
 
 Published 28 December 2026 11:36 am
 
-Updated 19 hrs ago, 11:39 am
+Updated 20 hrs ago, 11:39 am
 
 聯邦政府加強打擊國家殘障保險計劃詐騙。政府公布數據顯示，2026 年 10 宗 NDIS 欺詐定罪案件中，有 9 宗判處監禁，刑期合共超過 36 年，另有七名被告已認罪，預計 2027 年判刑。
 
@@ -132,7 +132,7 @@ Updated 19 hrs ago, 11:39 am
 
 Published 27 December 2026 1:10 pm
 
-Updated 21 hrs ago, 9:59 am
+Updated 22 hrs ago, 9:59 am
 
 澳洲今個風季首個熱帶氣旋即將形成，預料將登陸沿岸地區，當局呼籲居民做好防範措施。
 
@@ -172,7 +172,7 @@ Updated 21 hrs ago, 9:59 am
 
 Published 27 December 2026 12:31 pm
 
-Updated 21 hrs ago, 10:13 am
+Updated 22 hrs ago, 10:13 am
 
 澳洲一名博士研究生可能發現至今最有力的暗星系 (Dark Galaxy) 候選天體之一。暗星系是一種神秘星系，據推測幾乎不含任何恆星。
 
@@ -300,7 +300,7 @@ Supré 於 1984 年在雪梨創立，澳洲全國各地設有數十間門市。�
 
 Published 27 December 2026 11:27 am
 
-Updated 21 hrs ago, 10:08 am
+Updated 22 hrs ago, 10:08 am
 
 芬蘭周五表示，兩日前在該國領空擊落的飛行物，「極有可能」是俄羅斯巡航導彈。這是俄烏戰事爆發以來，北歐及波羅的海地區首宗有報告同類攔截事件。
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-28T18:30:00+11:00</updated>
+  <updated>2026-12-29T07:00:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/summer-english-everyday-moments-verbs-about-eating/v6b77hfie</id>
+    <title>Summer English: Everyday moments | Verbs about eating - 夏日英語《生活日常篇》 | 進食動詞識多啲</title>
+    <updated>2026-12-29T07:00:00+11:00</updated>
+    <content type="html"><![CDATA[<p>Let's practise using verbs related to eating. Learn the meaning of slurp, crunch, munch, chew, lick, nibble, swallow, burp, gulp and more. - 今集會帶你認識不同進食方式的英語動詞！<br /><br />Keep practising the phrases from this episode and test what you’ve learned with our quiz <a href="https://bit.ly/4jG3nKr">HERE</a>. #sbsaudiopodcast #sbslearnenglish - 練習今集學到的實用英語，透過我們的<a href="https://bit.ly/4jG3nKr">測驗</a>，測試你的學習成果。<br>#sbsaudiopodcast #sbslearnenglish
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/summer-english-everyday-moments-verbs-about-eating/v6b77hfie"/>
+    <summary><![CDATA[Let's practise using verbs related to eating. Learn the meaning of slurp, crunch, munch, chew, lick, nibble, swallow, burp, gulp and more. - 今集會帶你認識不同進食方式的英語動詞！<br /><br />Keep practising the phrases from this episode and test what you’ve learned with our quiz <a href="https://bit.ly/4jG3nKr">HERE</a>. #sbsaudiopodcast #sbslearnenglish - 練習今集學到的實用英語，透過我們的<a href="https://bit.ly/4jG3nKr">測驗</a>，測試你的學習成果。<br>#sbsaudiopodcast #sbslearnenglish]]></summary>
+    <published>2026-12-29T07:00:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261228-sbscantonese-nightly-news/tev79dkfb</id>
     <title>SBS晚間新聞 (2026 年 12 月 28 日)</title>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/numbers-that-matter-australia-extreme-humid-heat-days-rise-to-16-days/onu3trtm3"/>
     <summary><![CDATA[澳洲極端濕熱日數，由歷史平均每年 3.6 日，增至 2023-24 年度的 16.6 日。為何濕熱對人體構成更大威脅？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-21T11:38:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/these-home-sellers-were-forced-to-reveal-their-reserve-prices-heres-what-buyers-actually-paid/gmavwvozi</id>
-    <title>維州公開物業底價新例實施兩個月 未見影響成交率</title>
-    <updated>2026-12-21T10:58:00+11:00</updated>
-    <content type="html"><![CDATA[<p>維州政府立法要求房地產經紀在物業拍賣或按指定日期出售前，必須公開真實底價，新法例實施至今兩個月。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/these-home-sellers-were-forced-to-reveal-their-reserve-prices-heres-what-buyers-actually-paid/gmavwvozi"/>
-    <summary><![CDATA[維州政府立法要求房地產經紀在物業拍賣或按指定日期出售前，必須公開真實底價，新法例實施至今兩個月。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-21T10:58:00+11:00</published>
   </entry>
 </feed>

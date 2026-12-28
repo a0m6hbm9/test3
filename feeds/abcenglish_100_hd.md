@@ -1,3 +1,53 @@
+### Remote school withdraws only teacher before end of term, forcing early closure
+
+*2026-12-28 20:40｜Jane Bardon*
+
+Catholic Education says it removed the teacher from Woodycupaldiya over flooding concerns, as community members warn the move could negatively impact children's education.
+
+標籤：Teachers、Rural and Remote Communities、Indigenous Australians
+
+
+---
+### Heat beat Strikers in last-ball BBL thriller at Gabba
+
+*2026-12-28 20:38*
+
+The Brisbane Heat record a three-run victory over the Adelaide Strikers, with the match coming down to the final delivery.
+
+標籤：Twenty20、Cricket、Sport
+
+
+---
+### Police probe man's death at north Queensland home
+
+*2026-12-28 20:36｜Vanessa Jarrett*
+
+A crime scene has been declared at the property and investigators are asking anyone with information to contact them.
+
+標籤：Police、Crime
+
+
+---
+### Feral animals, climate change spark perfect ecological storm in Arnhem Land
+
+*2026-12-28 20:33｜Tilda Colling*
+
+Arnhem Land rangers say feral animals are "wrecking our country" and climate change is making it worse — so they've teamed up with Macquarie University to tackle the problem.
+
+標籤：Environmental Management、Indigenous Australians、Land Management、Pests、Climate Change
+
+
+---
+### Socceroos door may still be open for Muscat following Popovic exit
+
+*2026-12-28 20:00*
+
+Football Australia may appoint a short-term Socceroos coach to replace Tony Popovic, allowing Kevin Muscat to potentially take up the role when available.
+
+標籤：Soccer、Socceroos、Australia Soccer、Sport
+
+
+---
 ### The South American bug keeping Queensland waterways weed-free
 
 *2026-12-28 19:44｜Joshua McIntosh*
@@ -195,51 +245,3 @@ A man is missing and three others have been rescued after their boat capsized in
 Under the cover of night, US military jets launch "precision strikes" on a Havana shipyard Donald Trump says had housed the island's "offensive drone and missile program".
 
 標籤：Unrest, Conflict and War
-
-
----
-### Two dead, two injured after jet ski hits swimmers at Melbourne beach
-
-*2026-12-28 08:15*
-
-Four people were pulled from the water at Altona Beach but a man and girl died at the scene.
-
-
----
-### Quick hits: Blundell raises a dirty rag and a trans-Tasman injustice remembered
-
-*2026-12-28 08:08｜Henry Hanson*
-
-The Beige Brigade down their drinks in the name of a wronged countryman and Tom Blundell makes history with an unwashed towel. Here are the quick hits from day three of the Boxing Day Test.
-
-標籤：Cricket、Sport
-
-
----
-### Australia's fast bowlers go searching for trademark magic, but come up empty
-
-*2026-12-28 07:50｜Dean Bilton*
-
-With the MCG Test in the balance Australia's fast bowlers went searching for their trademark magic. This time, it was nowhere to be found.
-
-標籤：Cricket、Sport
-
-
----
-### Airnorth cancels multiple flights as engineers take protected action
-
-*2026-12-28 07:46｜Joseph Hathaway-Wilson*
-
-Multiple Airnorth flights coming in and out of the Northern Territory have been cancelled today, amid protected industrial action by the company's engineers.
-
-標籤：Air Transport Industry、Rural and Remote Communities
-
-
----
-### Camel farm and animal refuge at risk of closure amid tourism slump
-
-*2026-12-28 07:35｜Em Jensen*
-
-A local business and animal refuge in the tiny town of Silverton is facing closure due to falling tourist numbers in the region.
-
-標籤：Rural and Remote Communities、Travel and Tourism、Tourism and Leisure Industry、Small Businesses

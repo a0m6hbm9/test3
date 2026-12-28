@@ -1,3 +1,11 @@
+### Summer English: Everyday moments | Verbs about eating - 夏日英語《生活日常篇》 | 進食動詞識多啲
+
+*2026-12-29 07:00*
+
+Let's practise using verbs related to eating. Learn the meaning of slurp, crunch, munch, chew, lick, nibble, swallow, burp, gulp and more. - 今集會帶你認識不同進食方式的英語動詞！ Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE . #sbsaudiopodcast #sbslearnenglish - 練習今集學到的實用英語，透過我們的 測驗 ，測試你的學習成果。 #sbsaudiopodcast #sbslearnenglish
+
+
+---
 ### SBS晚間新聞 (2026 年 12 月 28 日)
 
 *2026-12-28 18:30*
@@ -787,11 +795,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-15 16:30*
 
 四年多前與家人移居至達爾文，港媽於今年成功領取牌照創自家烘焙，將日式戚風蛋糕帶到不同家庭。 #sbsaudiopodcast #cantonese #sbscantonese
-
-
----
-### 全澳氣溫持續飆升 專家警告首府城市遲早現50度高溫
-
-*2026-12-15 14:15*
-
-最新大型氣候報告警告，澳洲未來二、三十年，部份首府城市可能出現攝氏 50 度的極端高溫天氣。 #sbsaudiopodcast #sbscantonese #cantonese
