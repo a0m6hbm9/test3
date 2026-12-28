@@ -204,49 +204,11 @@ Bagaimanapun, kedua-dua insiden disiasat secara berasingan dan polis belum membu
 
 
 ---
-### 紫辉阁新春布施送暖 吻龙雅沙再也60户受惠
-
-*2026-12-28 04:35｜Jeeridyne*
-
-（古晋28日讯）新春未至，温情先行！晋汉省德教会紫辉阁昨日分别前往吻龙及雅沙再也，派发2027丁未年新春布施礼盒及红包，让当地约60户贫困及弱势家庭受惠，提前感受农历新年的喜悦与温暖。
-
-吻龙及雅沙再也是紫辉阁今年在晋汉省六个乡镇展开新春布施活动的首两站。
-
-紫辉阁新春布施大会筹委会主席谢玶豪在雅沙再也中公体育馆举行布施仪式上致词时指出，布施不仅是物资上的给予，更是心灵上的关怀；行善不在于付出多少，而在于是否拥有一颗愿意奉献的心。
-
-他说，紫辉阁深入乡区展开布施活动，希望将关怀送到社区每个角落，不让任何有需要家庭因距离而被忽略。
-
-“农历新年是充满喜悦、团圆与希望的佳节，但在欢庆新年的同时，社会上仍有不少家庭需要关怀与援助。”
-
-因此，紫辉阁多年来坚持举办新春布施活动，希望在佳节来临之际，将温暖、祝福及实质援助送到有需要家庭手中，让他们感受到社会关爱。
-
-谢玶豪也感谢善心人士、热心商家、社会贤达及各界人士慷慨支持，让紫辉阁得以凝聚社会力量，将善心化为实际行动，惠及更多弱势家庭。
-
-他同时感谢参与筹备及执行工作的德长、同德及义工们，不辞劳苦地协助筹募、整理物资及安排各布施站的工作，充分体现德教会慈悲济世、行善积德精神。
-
-“一人行善，力量有限；众人行善，温暖无限。”
-
-他希望大家继续秉持德教会宗旨，以德化人、以善为本，让爱心延续，让慈悲传递。
-
-另一方面，雅沙再也社区领袖代表甲必丹蔡锦强致词时，感谢紫辉阁每年在农历新年来临之际举办布施活动，关怀当地各族贫困及弱势家庭，让他们也能欢度佳节。
-
-他表示，这项善举值得肯定与学习，并鼓励当地社区组织及JKKK以紫辉阁为榜样，积极推动社区关怀工作，共同营造充满温情的社会。
-
-雅沙再也本曼查杨慈德也率领当地各区甲必丹及市议员出席活动，共同主持布施礼盒及红包派发仪式。
-
-较早前，紫辉阁一众领导在谢玶豪及总务彭国良等人带领下，前往吻龙福德天圣宫亲善大会堂，向当地受惠家庭派发近30份新春布施礼盒及红包。
-
-吻龙福德天圣宫理事会主席汪木传、文书杨六亿及甲必丹杨立现也受邀主持派发仪式，共同将新春祝福与关怀送到受惠家庭手中。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-7.15.27-PM.jpeg&q=75"></div><p align="center"><em>紫辉阁新春佈施筹委会在雅沙再也佈施大会上合影。</em></p>
-
-
----
 ### Lepas jawatan demi menjaga imej dan reputasi parti
 
 *2026-12-28 11:55｜Izzah Kamilah Yunus*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T185155.790.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T185155.790.png&q=75"></div>
 
 KUCHING, 28 Dis: Keputusan Datuk Henry Harry Jinep melepaskan jawatan sebagai Timbalan Presiden Parti Demokratik Progresif (PDP) dibuat bagi menjaga imej dan reputasi parti susulan pelantikan Datuk Dr Penguang Manggil sebagai menteri penuh dalam Kabinet Sarawak baharu.
 
@@ -274,6 +236,32 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 
 
 ---
+### Abang Johari mahu keperluan pembangunan Muara Tuang dikenal pasti
+
+*2026-12-28 14:45｜Ahmad Burhanuddin*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222926.559.png&q=75"></div>
+
+KOTA SAMARAHAN, 28 Dis: Ahli Dewan Undangan Negeri (ADUN) Muara Tuang, Dr Dayang Nurfizawati Abang Abdul Karim diminta mengemukakan senarai keperluan pembangunan di kawasan itu untuk diteliti dan diberi perhatian oleh Kerajaan Sarawak.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, Kerajaan Sarawak bersedia meneliti setiap keperluan yang dikenal pasti bagi memastikan kemudahan asas dan infrastruktur diperlukan penduduk dapat disediakan secara berperingkat.
+
+“Bagi Muara Tuang, perkara itu terpulang kepada wakil rakyat baharu. Beliau mengetahui perkara yang masih kurang di kawasannya. Senaraikan sahaja dan kita akan mengaturnya,” katanya.
+
+Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
+
+Menurut Abang Johari, antara keutamaan pembangunan yang boleh diberi perhatian termasuk menaik taraf jalan raya, membina dewan dan menyediakan kemudahan infrastruktur lain yang diperlukan penduduk.
+
+Katanya, Kerajaan Sarawak mempunyai peruntukan bagi melaksanakan projek pembangunan dan akan terus meningkatkan jumlah peruntukan berkenaan dari tahun ke tahun mengikut keperluan.
+
+“Kerajaan kita sememangnya mempunyai peruntukan dan kita akan meningkatkannya dari tahun ke tahun secara berperingkat,” ujarnya.
+
+Dalam pada itu, Abang Johari turut menyentuh latar belakang profesional Dr Dayang Nurfizawati atau lebih dikenali sebagai Dr Fifi yang mempunyai pengalaman dalam industri minyak dan gas antarabangsa.
+
+Beliau berharap pengalaman dan kepakaran yang dimiliki wakil rakyat berkenaan dapat dimanfaatkan untuk membawa pembangunan dan meningkatkan kesejahteraan masyarakat di kawasan Muara Tuang.-TVS
+
+
+---
 ### 豪雨涨潮巨鳄闯甘榜 捕鳄团队耗5小时擒获
 
 *2026-12-28 10:47｜Dawson*
@@ -298,7 +286,7 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 
 *2026-12-28 10:42｜更新：2026-12-28 11:34｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T185155.790.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T185155.790.png&q=75"></div>
 
 （古晋28日讯）昨日辞去民进党署理主席职的拿督亨利吉纳澄清，他辞去有关职位，主要是为了维护党形象、声誉及内部团结，同时为获擢升为砂内阁正部长的民进党高级副主席拿督朋光曼吉让路，让后者拥有更稳固的党内领导平台，与党主席携手推动党发展。
 
@@ -444,7 +432,7 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 
 *2026-12-28 09:46｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T144514.217.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T144514.217.png&q=75"></div>
 
 （古晋28日讯）砂法律及社会发展部长拿督莎丽花哈茜达表示，其部门将全面检讨并评估更新及现代化砂法律需求，以确保相关法令能与时并进，贴合砂未来发展方向。
 
@@ -484,7 +472,7 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 
 *2026-12-28 09:35｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Datuk-Dr-Lee-.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FDatuk-Dr-Lee-.jpg&q=75"></div>
 
 （古晋28日讯）砂新内阁通过部门重组，进一步明确发展方向，也让更多年轻领袖参与行政管理。不过，新内阁能否兼顾经济转型与城乡发展，仍是外界关注焦点。
 
@@ -516,7 +504,7 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 
 *2026-12-28 09:28｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-2.48.41-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-28-at-2.48.41-PM.jpeg&q=75"></div>
 
 （古晋28日讯）砂人联党古晋支部代秘书兼青年团团长黄笃荣认为，砂新内阁的成立不仅是行政阵容调整，更重要的是通过明确部门分工及绩效评估机制，提升政府施政效率，确保各项发展政策落到实处，真正惠及人民。
 
@@ -550,7 +538,7 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 
 大马气象局发布持续降雨警报，预计多个地区将持续降雨，直到12月29日（星期二）。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/28122026-met-msia.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F28122026-met-msia.jpg&q=75"></div>
 
 （古晋28日讯）大马气象局发布持续降雨警报，彭亨、柔佛和砂拉越预计多个地区将持续降雨，直到12月29日（星期二）。
 
@@ -566,7 +554,7 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 
 *2026-12-28 09:07｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/35ecbc9af53069984a6d2b4906e38793.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F35ecbc9af53069984a6d2b4906e38793.jpeg&q=75"></div>
 
 （瓜拉登嘉楼28日讯）登嘉楼5个县的沿海地区，在12月21日至26日期间，接连发现多包神秘包裹。警方随后展开搜查行动，成功起获重达111.74公斤、估计市值高达890万令吉大麻花。
 

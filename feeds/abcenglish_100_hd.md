@@ -1,4 +1,4 @@
-### Breaking: Jarman Impey named as AFL player involved in Murray River boating accident
+### Breaking: Jarman Impey named as AFL player missing in Murray River boating accident
 
 *2026-12-28 23:00*
 
@@ -38,17 +38,17 @@ Several yachts finished overnight and early this morning, with the majority of t
 
 
 ---
-### Live: Black Caps looking to ram home advantage as day four begins
+### Live: Smith takes another one-hander as Green's double-strike halts NZ
 
 *2026-12-28 22:45｜Chris De Silva and Henry Hanson*
 
-Australia is desperate for early wickets on day four of the Boxing Day Test, with New Zealand looking to extend its lead after a dominant third day. Follow live.
+Steve Smith adds another spectacular catch to his lengthy catalogue as Cam Green gets some just rewards for hard work with the ball. Follow live.
 
 標籤：Cricket、Sport
 
 
 ---
-### Man dies from chest gunshot wound in north Queensland hospital
+### Man dies after being shot in chest in north Queensland
 
 *2026-12-28 21:29｜Vanessa Jarrett*
 
@@ -64,7 +64,7 @@ The injured man was rushed to hospital by two women, but he later died.
 
 The Mallee, Wimmera and South West districts are all facing the most dangerous fire risk today as heat, gusty winds, humidity and fuel loads create volatile conditions for fires.
 
-標籤：Fires、Bushfires、Public Emergencies
+標籤：Bushfires、Fires、Public Emergencies
 
 
 ---

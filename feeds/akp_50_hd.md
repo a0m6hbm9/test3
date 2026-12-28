@@ -22,8 +22,6 @@
 
 此外，省政府还呼吁省内所有相关部门、机构、市县行政机构以及各级地方政府密切配合，共同落实活动计划，并广泛宣传活动相关信息。
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/0flEDRe7FMNDsMQQfKm3Hn97Hnx4LpfcoXsOxsAt.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -126,10 +124,6 @@
 
 中国通过参与人才培训、经验交流，以及推动研究成果与当地学校和社区建立联系，正在帮助柬埔寨加强考古专业人才队伍建设，并鼓励年轻一代关注和参与国家文化遗产保护工作。
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/0flEDRe7FMNDsMQQfKm3Hn97Hnx4LpfcoXsOxsAt.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/OAJCFekCnDljokHYIAiKCEjP2yBy7csL99I7sz0b.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -215,8 +209,6 @@
 柬埔寨国家银行指出，部分金融机构已率先采取预防措施，包括加强安全防护、临时暂停部分数字银行服务、增加额外身份验证程序、调整业务运营限额以及降低交易额度等。
 
 央行同时强调，此次临时限制措施属于预防性措施，是针对当前本地、区域及全球金融体系面临的网络安全风险上升而采取的应对行动，并不意味着柬埔寨银行及金融机构目前正遭受直接网络攻击或发生网络安全入侵事件。
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/0flEDRe7FMNDsMQQfKm3Hn97Hnx4LpfcoXsOxsAt.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 

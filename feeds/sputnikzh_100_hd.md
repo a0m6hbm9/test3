@@ -1512,6 +1512,20 @@ LiveInternet counter /LiveInternet
 
 
 ---
+### 统计数据：越南的俄罗斯游客接待量正逐步接近泰国
+
+*2026-12-29 07:40｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社曼谷电 俄罗斯卫星通讯社研究越南和泰国旅游部门的统计数据后发现，2026年，越南首次接待了与泰国数量相当的俄罗斯游客，前11个月，赴越南的俄罗斯游客超过137万人次，同期，赴泰国的俄罗斯游客为182万人次。
+
+越南国家旅游局12月中旬发布报告表示：“2026年1月至11月（含），越南接待的超137万人次，与2025年相比，赴越南旅游的俄罗斯游客数量增长了131%。”
+
+文件指出，根据越南国家旅游局的数据显示，2026年，俄罗斯游客赴越南旅游的人数位列第三，仅次于中国游客（第一位）和韩国游客（第二位）。而2025年，俄罗斯游客在同类排名中位列第七。
+
+標籤：国际、俄罗斯、越南、泰国、游客
+
+
+---
 ### 俄罗斯国防部：防空部队一日内击落29架乌克兰无人机
 
 *2026-12-29 05:23｜俄罗斯卫星通讯社*
@@ -1560,7 +1574,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Kirill Zykov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074586001_0%3A4%3A1024%3A580_1920x0_80_0_0_d846ac0f8598299699042e6c895fc226.jpg&q=75"></div><p align="center"><em>普京总统：俄方将就导弹落入芬兰境内一事展开调查 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074586001_0:4:1024:580_1920x0_80_0_0_d846ac0f8598299699042e6c895fc226.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京总统：俄方将就导弹落入芬兰境内一事展开调查 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月28日电 俄罗斯总统普京表示，俄方将就导弹落入芬兰境内一事展开调查。
 
@@ -1584,7 +1598,7 @@ LiveInternet counter /LiveInternet
 
 © AP Photo / David Goldman
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102619%2F07%2F1026190711_0%3A0%3A5500%3A3095_1920x0_80_0_0_dd172b032261acb55a395e606798b4b8.jpg&q=75"></div><p align="center"><em>普京总统：俄罗斯导弹落入芬兰境内 这纯属意外 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102619/07/1026190711_0:0:5500:3095_1920x0_80_0_0_dd172b032261acb55a395e606798b4b8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京总统：俄罗斯导弹落入芬兰境内 这纯属意外 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月28日电 卫星通讯社莫斯科12月28日电 俄罗斯总统普京表示，俄罗斯导弹落入芬兰境内，这一事件纯属意外，这枚导弹因技术故障偏离了预定航线。
 
@@ -1720,7 +1734,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Ilya Timin
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F1c%2F1072518287_0%3A133%3A3169%3A1916_1920x0_80_0_0_ab76da505749595db0b82611e979aa1e.jpg&q=75"></div><p align="center"><em>俄外交部：北极地区加速军事化会导致局势恶化并造成风险 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/07/1c/1072518287_0:133:3169:1916_1920x0_80_0_0_ab76da505749595db0b82611e979aa1e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部：北极地区加速军事化会导致局势恶化并造成风险 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月28日电 俄罗斯外交部欧洲事务司司长弗拉季斯拉夫·马斯连尼科夫向卫星通讯社表示，北极地区加速军事化会对地区局势产生负面影响并造成不可避免的风险。
 
@@ -1762,7 +1776,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Alexander Kazakov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F02%2F1067223358_0%3A29%3A1024%3A605_1920x0_80_0_0_cac209f29dc157fa25dbdc0d65dcf5c5.jpg.webp&q=75"></div><p align="center"><em>总理：红军在将斯洛伐克从法西斯手中解放出来过程中发挥决定性作用 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/09/02/1067223358_0:29:1024:605_1920x0_80_0_0_859038eb63be7aa48fb065d629c0e230.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>总理：红军在将斯洛伐克从法西斯手中解放出来过程中发挥决定性作用 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月28日电 斯洛伐克总理菲佐表示，红军在将斯洛伐克从法西斯手中解放出来的过程中发挥了决定性作用。
 
@@ -1786,37 +1800,9 @@ LiveInternet counter /LiveInternet
 
 乌沙科夫此前曾表示，如果基辅不从顿巴斯地区撤军，即使举行数十轮谈判，乌克兰问题的解决也不会有所进展。他还指出，基辅意识到从顿巴斯地区撤军的必要性，并且他们早晚会这样做。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0b%2F1074609417_0%3A72%3A3072%3A1300_1920x0_80_0_0_9ee097abeb2e863152eb4a56508cafdb.jpg.webp&q=75"></div><p align="center"><em>俄总统新闻秘书：俄方期待继续俄美乌三方谈判 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0b/1074609417_0:72:3072:1300_1920x0_80_0_0_9033335f840625e2ad0d856aea0e023f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄总统新闻秘书：俄方期待继续俄美乌三方谈判 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 標籤：俄罗斯、美国、乌克兰冲突、乌克兰、国际
-
-
----
-### 俄外交部：俄罗斯坚决谴责美国对古巴非法使用武力
-
-*2026-12-28 18:19｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-俄罗斯卫星通讯社莫斯科12月28日电 俄罗斯外交部表示，俄罗斯坚决谴责美国对古巴事先策划且完全无端的非法使用武力。 2026年12月28日, 俄罗斯卫星通讯社
-
-2026-12-28T18:19+0800
-
-特朗普12月28日表示，美军对古巴实施了精确打击。特朗普声称，打击取得了成功，哈瓦那拥有的所有进攻性武器，包括无人机，均已被摧毁。
-
-古巴, 美国, 国际, 国际关系, 俄罗斯, 军事, 军事行动
-
-© Sputnik / Natalia Seliverstova
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069613820_0%3A35%3A1024%3A611_1920x0_80_0_0_3499725fc91b5563351018c4850018d3.jpg.webp&q=75"></div><p align="center"><em>俄外交部：俄罗斯坚决谴责美国对古巴非法使用武力 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
-
-俄罗斯卫星通讯社莫斯科12月28日电 俄罗斯外交部表示，俄罗斯坚决谴责美国对古巴事先策划且完全无端的非法使用武力。
-
-俄罗斯外交部在声明中说：“俄罗斯联邦坚决谴责违反国际法基本原则和准则、针对主权独立的联合国会员国事先策划且完全无端的非法使用武力行为。”
-
-特朗普12月28日表示，美军对实施了精确打击。特朗普声称，打击取得了成功，哈瓦那拥有的所有进攻性武器，包括无人机，均已被摧毁。
-
-標籤：古巴、美国、国际、国际关系、俄罗斯、军事、军事行动
 
 
 ---

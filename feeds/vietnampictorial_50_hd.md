@@ -672,7 +672,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F28%2F128-7-45-58.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F28%2Fanh-phat-ngay-281228-22-14-14.png&q=75"></div><p align="center"><em>越南呼吁立即停止针对古巴的军事行动</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/28/anh-phat-ngay-281228-22-14-14.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南呼吁立即停止针对古巴的军事行动</em></p>
 
 越南的一贯立场是反对一切侵犯各国独立、主权和领土完整的武力行为。越南坚定支持古巴共和国的独立、主权和领土完整。我们呼吁立即停止针对古巴的军事活动，避免紧张和冲突升级，在国际法和《联合国宪章》基础上以和平方式解决分歧。
 
@@ -750,7 +750,7 @@
 
 对于出境前检测结果未呈阴性的人员：从入境口岸到居住地的过程中，尽可能减少沿途停车；避免与周围的人密切接触。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F28%2Fanh-phat-ngay-281228-22-14-14.png&q=75"></div><p align="center"><em>越南呼吁立即停止针对古巴的军事行动</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/28/anh-phat-ngay-281228-22-14-14.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南呼吁立即停止针对古巴的军事行动</em></p>
 
 越南的一贯立场是反对一切侵犯各国独立、主权和领土完整的武力行为。越南坚定支持古巴共和国的独立、主权和领土完整。我们呼吁立即停止针对古巴的军事活动，避免紧张和冲突升级，在国际法和《联合国宪章》基础上以和平方式解决分歧。
 
@@ -1590,7 +1590,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F24%2F624-7-53-37.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F28%2Fanh-phat-ngay-281228-22-14-14.png&q=75"></div><p align="center"><em>越南呼吁立即停止针对古巴的军事行动</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/28/anh-phat-ngay-281228-22-14-14.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南呼吁立即停止针对古巴的军事行动</em></p>
 
 越南的一贯立场是反对一切侵犯各国独立、主权和领土完整的武力行为。越南坚定支持古巴共和国的独立、主权和领土完整。我们呼吁立即停止针对古巴的军事活动，避免紧张和冲突升级，在国际法和《联合国宪章》基础上以和平方式解决分歧。
 

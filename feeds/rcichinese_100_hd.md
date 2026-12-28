@@ -2906,8 +2906,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/westjet-air-canada.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
 
-美國對古巴發動軍事打擊。這是此前數月美國不斷威脅古巴政府并收緊經濟封鎖、導致古巴民眾生活急劇惡化后，局勢的急劇升級。
-
 
 ---
 ### 【報道】四位麥吉爾大學生的獲獎發明：讓失聲病人重新發聲
@@ -3025,8 +3023,6 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/westjet-air-canada.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
-
-美國對古巴發動軍事打擊。這是此前數月美國不斷威脅古巴政府并收緊經濟封鎖、導致古巴民眾生活急劇惡化后，局勢的急劇升級。
 
 
 ---
@@ -3217,8 +3213,6 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/westjet-air-canada.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
-
-美國對古巴發動軍事打擊。這是此前數月美國不斷威脅古巴政府并收緊經濟封鎖、導致古巴民眾生活急劇惡化后，局勢的急劇升級。
 
 
 ---
@@ -3572,8 +3566,6 @@ Radio Canada International.
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/westjet-air-canada.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
 
-美國對古巴發動軍事打擊。這是此前數月美國不斷威脅古巴政府并收緊經濟封鎖、導致古巴民眾生活急劇惡化后，局勢的急劇升級。
-
 
 ---
 ### 梁杰財今天舉殯
@@ -3653,8 +3645,6 @@ Radio Canada International.
 我們失去了一位無所畏懼的人。他不遠萬里來到地球的另一端，來到這里追尋機會——這是我們每個人每天都在爭取的機會，去實現一個我們中有許多人有幸活在其中的夢想。
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/westjet-air-canada.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
-
-美國對古巴發動軍事打擊。這是此前數月美國不斷威脅古巴政府并收緊經濟封鎖、導致古巴民眾生活急劇惡化后，局勢的急劇升級。
 
 
 ---
@@ -4897,18 +4887,6 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 生活成本上漲令加拿大人緊張。各地的社區組織再努力，也只是 十個沙煲九個蓋 ⸺無法兼顧。
 
 恩典食物銀行顧問、北約恩典福音堂英文堂主任牧師譚紹南就以撿海星的故事，為各種社區支援的努力作出最佳比喻。
-
-溫哥華 ： 中僑互助會 S.U.C.C.E.S.S. （新窗口）
-
-多倫多： 家和專業輔導中心 Community Family Services of Ontario （新窗口）
-
-渥太華： 渥太華華人社區服務中心 Ottawa Chinese Community Service Centre （新窗口）
-
-卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/westjet-air-canada.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
-
-美國對古巴發動軍事打擊。這是此前數月美國不斷威脅古巴政府并收緊經濟封鎖、導致古巴民眾生活急劇惡化后，局勢的急劇升級。
 
 
 ---

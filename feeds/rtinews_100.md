@@ -1,3 +1,31 @@
+### 加薩戰爭死亡人數達7.5萬 不包括饑寒疾病等死因
+
+*2026-12-29 07:18｜吳寧康*
+
+[Rti央廣新聞] 加薩衛生部28日宣布，自從哈瑪斯(Hamas)2023年10月7日發動襲擊、引爆以色列與哈瑪斯的戰爭以來，在這處...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/73f2d96f-5020-42da-a0b3-ec1fe3d57738.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加薩衛生部28日宣布，自從2023年引爆以哈戰爭以來，巴勒斯坦已有7萬5千人喪生。 (示意圖)</em></p>
+
+加薩衛生部28日宣布，自從哈瑪斯(Hamas)2023年10月7日發動襲擊、引爆以色列與哈瑪斯的戰爭以來，在這處巴勒斯坦領土已有7萬5千人喪生。
+
+受哈瑪斯當局管轄的加薩衛生部，負責加薩走廊(Gaza Strip)的死亡人數統計，而聯合國認為其數據可信。
+
+加薩衛生部發表聲明說，隨著醫護人員利亞拉(Anwar Abu Riyala)身亡，這場戰爭的死亡總數如今達到7萬5千人。
+
+加薩衛生部發言人瓦希迪(Zaher al-Wahidi)表示，「這些死亡人數和以色列在這場戰爭中執行的軍事行動有直接關係」，而且這個數字並不包括死於「寒冷、營養不良、疾病、惡劣天候或建築物倒塌的人」。
+
+由於戰爭破壞的程度、以及許多地區難以抵達，因此很難統計出完整的死亡總數，加上媒體採訪受到限制，法新社無法獨立核實這些數據。
+
+在擁有大約210萬人口的加薩，仍有人數不詳的遺體被埋在瓦礫堆下。
+
+根據民防機構表示，「有成千上萬人仍然下落不明」，他們的團隊「既沒有工具也缺乏必要的重型機具」來清除瓦礫並找到這些失蹤者。
+
+根據法新社所彙整的官方數據統計，由哈瑪斯主導、在2023年10月7日發動的襲擊，造成以色列方面1221人喪生，其中大多數是平民。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 天氣預報／降雨機率增 晚起中南部留意低雲霧
 
 *2026-12-29 06:59｜王育偉*
@@ -59,30 +87,6 @@
 艾班尼斯還說，「當然，作為一個主權國家，我們保留向友邦表達異議的權利，而這次我們就是這麼做」。
 
 美國總統川普(Donald Trump)28日下令對古巴發動攻擊，摧毀哈瓦那的一處軍事設施，並警告如果古巴報復將會採取行動。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 挺美國對古巴行動 諾貝爾獎得主馬查多：捍衛和平需要勇氣
-
-*2026-12-29 06:09｜吳寧康*
-
-[Rti央廣新聞] 委內瑞拉反對派領袖、同時也是諾貝爾和平獎得主馬查多(Maria Corina Machado)，28日發文支持美國攻擊哈...
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/84079639-b092-48c4-8d96-c965fe483486.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>委內瑞拉反對派領袖馬查多28日發文支持美國攻擊哈瓦那的軍事設施。</em></p>
-
-委內瑞拉反對派領袖、同時也是諾貝爾和平獎得主馬查多(Maria Corina Machado)，28日發文支持美國攻擊哈瓦那的軍事設施，表示古巴政治體制是一項區域威脅。
-
-美軍28日凌晨發動空襲，大幅加劇了對古巴共產統治者的施壓。
-
-馬查多在X平台發文說，自從1959年起，古巴政權就一直是西半球和平、安全與民主的最大威脅之一。「我們支持川普總統(Donald Trump)的行動、以及國務卿盧比歐(Marco Rubio)面對這項威脅、並在古巴人民承受68年來的苦難後，為恢復自由所做的努力」。
-
-川普襲擊哈瓦那已使美國捲入了另一場衝突。美國在今年初突襲卡拉卡斯(Caracas)、逮捕威權領袖馬杜洛(Nicolas Maduro)並將他送往美國面對毒品指控，而華盛頓也扶持了馬杜洛的副手擔任臨時領導人。
-
-馬查多堅定反對馬杜洛，她把自己因為推動委內瑞拉人民民主權利而榮獲的2025年諾貝爾和平獎獻給川普。馬查多已在10月結束流亡返國，並要求在2027年舉行自由選舉。
-
-她在28日的發文中表示，在面對威權政府時，美國捍衛和平「需要勇氣」。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -164,13 +168,35 @@
 
 
 ---
+### 沙丘3中國宣傳接連喊卡　央視原定週末重播前作也遭撤換
+
+*2026-12-23 22:51｜陳文蔚*
+
+[Rti央廣新聞] 科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消，就連央視電影頻...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe32f4543-aade-4101-9c32-e78e6de88e00.jpg&q=75"></div><p align="center"><em>「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，導致在中國接連遭禁。圖為沙丘第三部海報。(攝自影片官網)</em></p>
+
+科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消，就連央視電影頻道本將在26、27日重播「沙丘」和「沙丘：第二部」，在媒體報導後也遭撤換。
+
+新加坡聯合早報今天(23日)下午報導，央視電影頻道節目表顯示，將於26日晚間播出「沙丘上」和「沙丘下」(即「沙丘」和「沙丘：第二部」)，並於27日下午重播。
+
+不過晚間查看央視電影頻道節目表，26日與27日本該是沙丘上下集播出的時段，已被法國電影「尼基塔」(台灣稱霹靂煞)上下集取代。
+
+「沙丘：第三部」(中國大陸稱「沙丘3」)預定於31日在中國上映，日前卻因服裝設計師透露片中男主角「甜茶」提摩西夏勒梅(Timothée Chalamet)服裝靈感來自於達賴喇嘛的穿著，而在中國引起爭議，原定於19、20日的多場試映場，以及21、22日的中國首映禮及相關觀影活動都遭臨時取消。
+
+目前「沙丘3」的上映日期仍是「2026年12月31日」，在中國售票平台「貓眼」上仍能購買31日以後的電影票。不過前幾日還有販售26日後場次，現在也已不可見。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 蔣萬安盼兩岸減少機艦「對峙」 梁文傑：對軍中弟兄不公平
 
 *2026-12-17 19:14｜黃凡甄*
 
 [Rti央廣新聞] 台北上海雙城論壇16日在台北舉行，台北市長蔣萬安致詞時表示，兩岸飛機、船艦呼嘯與對峙愈少，和平對話...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261217000153.jpg&q=75"></div><p align="center"><em>陸委會發言人梁文傑17日在例行記者會上回應媒體提問。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261217000153.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>陸委會發言人梁文傑17日在例行記者會上回應媒體提問。</em></p>
 
 台北上海雙城論壇 16 日在台北舉行，台北市長蔣萬安致詞時表示，兩岸飛機、船艦呼嘯與對峙愈少，和平對話的共好就會愈多。陸委會副主委梁文傑今天（ 17 日）表示，蔣市長使用「對峙」一詞意味著雙方都有責任，這對保家衛國的台灣軍中弟兄來說很不公平，希望他未來能更直接表明台灣人民的訴求。
 
@@ -183,28 +209,6 @@
 梁文傑指出，蔣萬安的說法對辛勞的海巡及海、空軍弟兄來說並不公平；另外，從國台辦發言人陳斌華不願對蔣萬安的話發表評論，以及把蔣市長改稱為「蔣先生」，可以看出即便刻意使用了「減少對峙」這類看似中立的措辭，對方還是不買單，「 講話再小心也是沒有用」 。
 
 因此，梁文傑建議蔣萬安市長面對中國當局時，可以講話直接一點，把台灣人民的訴求說出來，這樣會比較符合大多數人的看法。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 沙丘3中國宣傳接連喊卡　央視原定週末重播前作也遭撤換
-
-*2026-12-23 22:51｜陳文蔚*
-
-[Rti央廣新聞] 科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消，就連央視電影頻...
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e32f4543-aade-4101-9c32-e78e6de88e00.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，導致在中國接連遭禁。圖為沙丘第三部海報。(攝自影片官網)</em></p>
-
-科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消，就連央視電影頻道本將在26、27日重播「沙丘」和「沙丘：第二部」，在媒體報導後也遭撤換。
-
-新加坡聯合早報今天(23日)下午報導，央視電影頻道節目表顯示，將於26日晚間播出「沙丘上」和「沙丘下」(即「沙丘」和「沙丘：第二部」)，並於27日下午重播。
-
-不過晚間查看央視電影頻道節目表，26日與27日本該是沙丘上下集播出的時段，已被法國電影「尼基塔」(台灣稱霹靂煞)上下集取代。
-
-「沙丘：第三部」(中國大陸稱「沙丘3」)預定於31日在中國上映，日前卻因服裝設計師透露片中男主角「甜茶」提摩西夏勒梅(Timothée Chalamet)服裝靈感來自於達賴喇嘛的穿著，而在中國引起爭議，原定於19、20日的多場試映場，以及21、22日的中國首映禮及相關觀影活動都遭臨時取消。
-
-目前「沙丘3」的上映日期仍是「2026年12月31日」，在中國售票平台「貓眼」上仍能購買31日以後的電影票。不過前幾日還有販售26日後場次，現在也已不可見。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -2050,11 +2054,37 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 
 ---
+### 挺美國對古巴行動 諾貝爾獎得主馬查多：捍衛和平需要勇氣
+
+*2026-12-29 06:09｜吳寧康*
+
+[Rti央廣新聞] 委內瑞拉反對派領袖、同時也是諾貝爾和平獎得主馬查多(Maria Corina Machado)，28日發文支持美國攻擊哈...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/84079639-b092-48c4-8d96-c965fe483486.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>委內瑞拉反對派領袖馬查多28日發文支持美國攻擊哈瓦那的軍事設施。</em></p>
+
+委內瑞拉反對派領袖、同時也是諾貝爾和平獎得主馬查多(Maria Corina Machado)，28日發文支持美國攻擊哈瓦那的軍事設施，表示古巴政治體制是一項區域威脅。
+
+美軍28日凌晨發動空襲，大幅加劇了對古巴共產統治者的施壓。
+
+馬查多在X平台發文說，自從1959年起，古巴政權就一直是西半球和平、安全與民主的最大威脅之一。「我們支持川普總統(Donald Trump)的行動、以及國務卿盧比歐(Marco Rubio)面對這項威脅、並在古巴人民承受68年來的苦難後，為恢復自由所做的努力」。
+
+川普襲擊哈瓦那已使美國捲入了另一場衝突。美國在今年初突襲卡拉卡斯(Caracas)、逮捕威權領袖馬杜洛(Nicolas Maduro)並將他送往美國面對毒品指控，而華盛頓也扶持了馬杜洛的副手擔任臨時領導人。
+
+馬查多堅定反對馬杜洛，她把自己因為推動委內瑞拉人民民主權利而榮獲的2025年諾貝爾和平獎獻給川普。馬查多已在10月結束流亡返國，並要求在2027年舉行自由選舉。
+
+她在28日的發文中表示，在面對威權政府時，美國捍衛和平「需要勇氣」。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 美元走強壓過地緣政治風險　國際油價下滑
 
 *2026-12-29 05:53｜吳寧康*
 
 [Rti央廣新聞] 儘管美國空襲古巴軍事設施和中東地區持續發生油輪遇襲事件，美元走強仍削弱了地緣政治風險對於油價的支...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6a4f9eff-ac0a-4d83-a668-78f110666669.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>國際油價28日在交投清淡情況之下走低。</em></p>
 
 儘管美國空襲古巴軍事設施和中東地區持續發生油輪遇襲事件，美元走強仍削弱了地緣政治風險對於油價的支撐，這使得國際油價28日在交投清淡情況之下走低。紐約商品交易所西德州中級原油明年2月交割價下挫1.04美元或1.29%，來到每桶79.89美元。倫敦北海布倫特原油明年2月交割價下跌65美分或0.72%，來到每桶90.15美元。
 
@@ -2067,6 +2097,8 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 *2026-12-29 05:51｜吳寧康*
 
 [Rti央廣新聞] 在華府加強限制中國取得先進科技之際，美國國防部決定把中國動態隨機存取記憶體（DRAM）晶片製造商長鑫...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/52aa6d97-c7c0-4fb4-b91c-de1cab1e4809.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國國防部決定把中國DRAM製造商長鑫存儲，從五角大廈認定協助中國軍方的企業清單中移除。</em></p>
 
 在華府加強限制中國取得先進科技之際，美國國防部決定把中國動態隨機存取記憶體（DRAM）晶片製造商長鑫存儲（CXMT），從五角大廈認定協助中國軍方的企業清單中移除。 路透社報導，美國國防部28日在「聯邦公報」（Federal Register）公布此事，並援引美國聯邦上訴法院8月18日的一項裁決。
 
@@ -2081,6 +2113,10 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 *2026-12-29 05:49｜吳寧康*
 
 [Rti央廣新聞] 紐約外匯市場日圓匯率於日本時間28日晚間10時30分過後，一度來到1美元兌162.60到162.70日圓區間，是日...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261224000177.jpg?w=800&ssl=1&quality=75"></div>
+
+紐約外匯市場日圓匯率於日本時間28日晚間10時30分過後，一度來到1美元兌162.60到162.70日圓區間。
 
 紐約外匯市場日圓匯率於日本時間28日晚間10時30分過後，一度來到1美元兌162.60到162.70日圓區間，是日本與美國政府今年7月聯合出手干預匯市以來的最低水準。日本TBS電視台研判，由於美國總統川普稍早宣布已攻擊古巴的軍事設施，市場出現「買美元避險」的現象，美元兌包括日圓在內的多種貨幣走強。
 
@@ -2174,7 +2210,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 2026-12-28 22:41(12-28 22:42更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/4df80997-7756-4f3b-806f-537f4086f8a5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F4df80997-7756-4f3b-806f-537f4086f8a5.jpg&q=75"></div>
 
 古巴外交部長羅德里格斯(Bruno Rodriguez)(圖)宣布與美國斷交。資料照片。
 
@@ -2194,7 +2230,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 2026-12-28 22:17(12-28 22:22更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fa57b4ca8-4b4f-4d59-ac4b-aa69abd57a66.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a57b4ca8-4b4f-4d59-ac4b-aa69abd57a66.jpg?w=800&ssl=1&quality=75"></div>
 
 美國聯邦參議院民主黨領袖舒默（Chuck Schumer）(圖)譴責川普政府襲擊古巴的行動，表示事先並未徵詢國會的意見。資料照片。
 
@@ -2214,7 +2250,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 [Rti央廣新聞] 美國總統川普(Donald Trump)今天(28日)下令襲擊古巴首都哈瓦那，國際社會從對手到盟友，均紛紛呼籲美國...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fc6369d7d-efc8-4d24-a8cf-01eed0ef4287.jpg&q=75"></div><p align="center"><em>哥倫比亞總統艾思普雷雅(Abelardo de la Espriella) 。資料照。(FB@Abelardo de la Espriella)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/c6369d7d-efc8-4d24-a8cf-01eed0ef4287.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>哥倫比亞總統艾思普雷雅(Abelardo de la Espriella) 。資料照。(FB@Abelardo de la Espriella)</em></p>
 
 美國總統川普(Donald Trump)今天(28日)下令襲擊古巴首都哈瓦那，國際社會從對手到盟友，均紛紛呼籲美國遵守國際法。不過哥倫比亞總統與西班牙極右派政黨「民聲黨」(Vox)黨魁阿巴斯卡爾(Santiago Abascal)卻逆風表態，支持川普對古巴的軍事行動。
 
@@ -2242,7 +2278,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 [Rti央廣新聞] 美軍今天(28日)對古巴展開「精準打擊」，總統川普、國防部長赫格塞斯（Pete Hegseth）與國務卿盧比歐（...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe5d73d20-45f0-439a-893f-a445fc7f0ea8.jpg&q=75"></div><p align="center"><em>美軍襲擊古巴，美國副總統范斯(JD Vance)(圖)保持沉默引發外界關注。資料照片。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e5d73d20-45f0-439a-893f-a445fc7f0ea8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美軍襲擊古巴，美國副總統范斯(JD Vance)(圖)保持沉默引發外界關注。資料照片。</em></p>
 
 美軍今天(28日)對古巴展開「精準打擊」，總統川普、國防部長赫格塞斯（Pete Hegseth）與國務卿盧比歐（Marco Rubio)紛紛發文宣揚此事，並強調古巴對美國國安構成威脅，副總統范斯（JD Vance)則保持沉默，引起外界關注。
 
@@ -2270,7 +2306,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 2026-12-28 21:43(12-28 21:44更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F218b78de-f6eb-4e5d-a0af-4f88f627ae26.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/218b78de-f6eb-4e5d-a0af-4f88f627ae26.jpg?w=800&ssl=1&quality=75"></div>
 
 美軍襲擊古巴，大批古巴裔民眾聚集在邁阿密小哈瓦那社區街頭慶祝。
 
@@ -2296,7 +2332,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 2026-12-28 21:29(12-28 21:39更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F7340a612-7c20-4765-8df0-20c8c747870c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/7340a612-7c20-4765-8df0-20c8c747870c.jpg?w=800&ssl=1&quality=70"></div>
 
 在美國對古巴發動攻擊後，古巴軍方人員視察哈瓦那造船廠受損情形。
 
@@ -2324,7 +2360,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 [Rti央廣新聞] 在美國對哈瓦那(Havana)發動攻擊後，包括「漢莎航空」(Lufthansa)和「美國航空」(American Airlines)等...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F19e4b3d7-890b-47fe-b249-99eb13fe2330.jpg&q=75"></div><p align="center"><em>在美國對哈瓦那(Havana)發動攻擊後，包括「漢莎航空」(Lufthansa)和「美國航空」(American Airlines)等多家航空公司，今天(28日)取消了飛往古巴的航班。圖為德國漢莎航空(Lufthansa)公司。示意圖。(AFP)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/19e4b3d7-890b-47fe-b249-99eb13fe2330.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在美國對哈瓦那(Havana)發動攻擊後，包括「漢莎航空」(Lufthansa)和「美國航空」(American Airlines)等多家航空公司，今天(28日)取消了飛往古巴的航班。圖為德國漢莎航空(Lufthansa)公司。示意圖。(AFP)</em></p>
 
 在美國對哈瓦那(Havana)發動攻擊後，包括「漢莎航空」(Lufthansa)和「美國航空」(American Airlines)等多家航空公司，今天(28日)取消了飛往古巴的航班，或表示將避開古巴領空。這進一步干擾了前往該島的航空交通，而古巴原本就面臨嚴重的航空燃油短缺問題。
 
@@ -2364,7 +2400,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 2026-12-28 20:43(12-28 20:45更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F99bb34c6-2369-43bc-b3c5-b53dc5726cc4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/99bb34c6-2369-43bc-b3c5-b53dc5726cc4.jpg?w=800&ssl=1&quality=75"></div>
 
 古巴總統狄亞士-卡奈(Miguel Diaz-Canel)(圖)反駁美國動武正當性，強調願避免軍事情勢升級。資料照。(AFP)
 
@@ -2390,7 +2426,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 [Rti央廣新聞] 香港政府表示，緬甸總統敏昂萊（Min Aung Hlaing）將於29日及30日訪問香港。敏昂萊此前在中國桂林與中...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3d471aba-e251-480a-a3fa-ae0bbd9d8e33.jpg&q=75"></div><p align="center"><em>緬甸總統敏昂萊(Min Aung Hlaing)(圖)將訪問香港。資料照片。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3d471aba-e251-480a-a3fa-ae0bbd9d8e33.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>緬甸總統敏昂萊(Min Aung Hlaing)(圖)將訪問香港。資料照片。</em></p>
 
 香港政府表示，緬甸總統敏昂萊（Min Aung Hlaing）將於29日及30日訪問香港。 敏昂萊此前在中國桂林與中國官員及其他東南亞領袖會晤。
 
@@ -2422,7 +2458,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 2026-12-28 20:14(12-28 20:15更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fa375682f-aedc-4759-9038-e38462f4c0b4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a375682f-aedc-4759-9038-e38462f4c0b4.jpg?w=800&ssl=1&quality=75"></div>
 
 美國28日對古巴發動軍事攻擊，古巴首都哈瓦那的造船廠冒出濃煙。
 
@@ -2442,7 +2478,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 [Rti央廣新聞] 日本北海道連日大雪，十勝地區陸別町27日測得攝氏零下32.1度，不僅創下北海道今年入冬以來最低溫，也刷...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F213b9ad7-5eae-474c-8ae7-bf18fa277a0b.jpg&q=75"></div><p align="center"><em>日本北海道連日大雪，十勝地區陸別町27日測得攝氏零下32.1度，不僅創下北海道今年入冬以來最低溫，也刷新當地12月最低氣溫紀錄。(AFP)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/213b9ad7-5eae-474c-8ae7-bf18fa277a0b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日本北海道連日大雪，十勝地區陸別町27日測得攝氏零下32.1度，不僅創下北海道今年入冬以來最低溫，也刷新當地12月最低氣溫紀錄。(AFP)</em></p>
 
 日本北海道連日大雪，十勝地區陸別町27日測得攝氏零下32.1度，不僅創下北海道今年入冬以來最低溫，也刷新當地12月最低氣溫紀錄，有民眾直呼「冷到耳朵刺痛」。氣象廳預測，元旦起將再有一波強烈寒流來襲，北海道部分地區恐出現警報級大雪，影響新年假期交通。
 
@@ -2463,39 +2499,5 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 國土交通省今天也示警，新年開始後約一週內，日本海沿岸地區恐持續出現大雪，適逢返鄉民眾收假返回工作地的交通高峰，除了大眾運輸工具可能延誤或停駛，高速公路及國道也可能因降雪而同時封閉。
 
 國土交通省呼籲，預計出現大雪的地區應盡量避免非必要外出，有出門需求的民眾應預留充裕的交通時間，並隨時掌握最新氣象及交通資訊。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 涉2024年選舉舞弊 泰25參議員遭最高法院停職
-
-*2026-12-28 19:29｜余思瑩*
-
-[Rti央廣新聞] 泰國媒體報導，泰國最高法院今天(28日)暫停了25名參議員的職務。這些參議員被控串謀操控上屆參議院選舉...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F181b36bd-1760-48fc-b953-ad15ba17aec1.jpg&q=75"></div><p align="center"><em>由於涉及2024年選舉舞弊， 泰國25名參議員遭最高法院停職。圖為泰國國會。資料照片。</em></p>
-
-泰國媒體報導，泰國最高法院今天(28日)暫停了25名參議員的職務。這些參議員被控串謀操控上屆參議院選舉，該案涉及買票醜聞，若罪名成立，他們恐將面臨牢獄之災。
-
-「泰國公共電視台」(Thai PBS)報導，最高法院已受理這起選舉舞弊案件。據稱，涉案者包括與總理阿努廷(Anutin Charnvirakul)所屬政黨結盟的參議員。法院下令，在判決出爐前，這些參議員暫停履行職務。
-
-泰國參議院負責審查眾議院通過的法案，並任命關鍵政府機構的首長，其中包括負責提起本案的選舉委員會(Election Commission)首長。
-
-泰國選舉委員會今年9月指控這25名現任參議員，共謀操控2024年的選舉，這是自2014年軍事政變以來，泰國首度舉行的參議院選舉。2024年選舉前的參議員由軍方指派。
-
-另有1名遭到指控的參議員已在今年1月失去席位。最高法院當時在另一起案件中，判決他禁止參選10年。
-
-泰國參議員並非由泰國選民直接投票產生。2024年的選舉是由參議院候選人互相投票選出，代表司法、教育、公共衛生、工業、藝術及體育等20個不同的領域。
-
-分析人士指出，透過這3輪選舉選出的200名參議員，包含許多前公職人員、軍官和警官，且許多人支持阿努廷的保守派泰自豪黨(Bhumjaithai Party)。
-
-若遭定罪，這25名被控的參議員將失去席位，並面臨10年不得參選的禁令。此外，每項罪名最高可處10年有期徒刑、20萬泰銖(6,000美元)的罰款，或兩者併罰。
-
-根據法院的聲明，已排定自明年1月21日起進行證據審理庭。
-
-此案已延燒數月。根據報導，在一項針對選舉舞弊的政府調查中，有超過200人涉案，其中包括參議員、泰自豪黨高層成員和其他政治人物。
-
-今年9月，數百名泰國人在首都曼谷遊行，呼籲起訴那些遭到指控的人。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台

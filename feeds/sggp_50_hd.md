@@ -212,7 +212,7 @@
 
 据越通社报道，2026年，越南开展了多项重要外交活动，为提升越南在国际舞台上的地位和威望作出了贡献。对于海外越南人社群而言，国家取得的外交成就不仅激发了民族自豪感，也进一步增强了他们的信心，拓展了融入国际社会的机遇，并更好地发挥连接越南与所在国的桥梁作用。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075302-525.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月26日，韩国越南人总会主席陶俊雄在旅居蔚山越南人协会执行委员会成立仪式上发表讲话。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075302-525.jpg&q=75"></div><p align="center"><em>2026年12月26日，韩国越南人总会主席陶俊雄在旅居蔚山越南人协会执行委员会成立仪式上发表讲话。图：越通社</em></p>
 
 接受越通社驻首尔记者采访时，韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄表示，2026年，越南充满活力、保持稳定、展现自信的国家形象日益鲜明，成为全球价值链中负责任、值得信赖的合作伙伴，并在地区和国际事务中拥有越来越大的发言权。他对过去一年越南发生的三大变化印象尤为深刻，包括高科技合作和绿色经济实现突破、坚定推进体制改革，以及海外越南人群体的地位日益提升。
 
@@ -240,13 +240,13 @@
 
 12月28日，古巴外交部长布鲁诺·罗德里格斯·帕里利亚（Bruno Rodríguez Parrilla）宣布，古巴决定与美国断交。此前，古巴首都哈瓦那雷格拉区卡萨布兰卡地区一处隶属于古巴军事企业体系的设施遭到袭击。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_28/1000045417-8820.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴外交部长布鲁诺·罗德里格斯·帕里利亚。（图片：越雄／越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2F1000045417-8820.png&q=75"></div><p align="center"><em>古巴外交部长布鲁诺·罗德里格斯·帕里利亚。（图片：越雄／越通社）</em></p>
 
 据越通社驻哈瓦那记者报道，罗德里格斯在接受媒体采访时表示，古巴将规定美国外交人员离境的期限，同时根据双方达成的移民协议，暂停遣返古巴移民的航班。
 
 同样在12月28日，多个国家纷纷发声，反对针对古巴的军事行动，同时呼吁有关各方保持克制，避免局势进一步紧张，并在尊重国际法和国家主权的基础上，通过对话解决分歧。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_28/1000045415-9512.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2F1000045415-9512.png&q=75"></div>
 
 2026年12月28日，古巴哈瓦那港附近一栋受损建筑。图片：新华社/越通社。
 
@@ -276,7 +276,7 @@
 
 *2026-12-28 22:00*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/potal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-1-2703.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>苏林总书记、国家主席：坚守目标、不断适应，建设国家自主战略 。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fpotal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-1-2703.jpg&q=75"></div><p align="center"><em>苏林总书记、国家主席：坚守目标、不断适应，建设国家自主战略 。图自越通社</em></p>
 
 据越通社报道，12月28日，越南党中央总书记、国家主席苏林在河内主持与中央政策与战略部及有关机构的工作会议，讨论制定“国家自主战略”方案。
 
@@ -286,7 +286,7 @@
 
 在马克思列宁主义、胡志明思想和党的路线基础上，须明确当今条件下将民族力量与时代力量相结合这一经验教训的价值。战略必须实现现有各项决议、规划、计划之间的联通。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/potal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-2-5131.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fpotal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-2-5131.jpg&q=75"></div>
 
 会议现场。图自越通社
 
@@ -304,7 +304,7 @@
 
 *2026-12-28 21:03*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/anh-phat-ngay-2812-5890.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南外交部发言人范秋姮。图自外交部</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fanh-phat-ngay-2812-5890.jpg&q=75"></div><p align="center"><em>越南外交部发言人范秋姮。图自外交部</em></p>
 
 针对美国对古巴哈瓦那港军事设施和海军造船厂发动袭击，12月28日，越南外交部发言人范秋姮明确表示：
 
@@ -322,7 +322,7 @@
 
 12月28日，古巴国家主席米格尔·迪亚斯-卡内尔（Miguel Díaz-Canel）表示，古巴武装力量正处于最高战备状态，随时准备击退任何侵略行为。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_28/1000045413-7182.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴国家主席米格尔·迪亚斯-卡内尔在美国纽约举行的联合国安理会会议上发表讲话。图片：新华社/越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2F1000045413-7182.png&q=75"></div><p align="center"><em>古巴国家主席米格尔·迪亚斯-卡内尔在美国纽约举行的联合国安理会会议上发表讲话。图片：新华社/越通社</em></p>
 
 在社交媒体平台上，迪亚斯-卡内尔强调，古巴从未拥有或研发过针对其他国家领土的进攻性武器，未来也无意这样做。
 
@@ -550,7 +550,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 据越通社报道，值出席湄公河—澜沧江合作第五次领导人会议之际，12月28日下午，越南政府总理黎明兴在中国广西壮族自治区桂林市，与中国国务院总理李强举行会谈。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-1-2778.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴与中国国务院总理李强。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-1-2778.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴与中国国务院总理李强。图自越通社</em></p>
 
 会谈中，政府总理黎明兴表示，很高兴以政府总理身份首次访问中国，并与中国总理李强举行首次直接会谈。黎明兴总理祝贺中国成功举办湄澜合作第五次领导人会议，高度评价中国在落实第十五个五年社经发展规划开局之年取得的全面成就，肯定中国继续对全球发展、安全、文明和治理问题作出日益重要的贡献。
 
@@ -558,7 +558,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 在友好、真诚和开放气氛中，双方一致高度评价两国关系2026年取得的积极而全面的进展。其中最突出的是政治互信增强，高层战略交流密切；务实合作更加深入，亮点众多，越南首次成为中国的第三大贸易伙伴。两国民意基础得到巩固，2026—2027年越中旅游合作年深入广泛开展，多边协调日益紧密。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-2-6280.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-2-6280.jpg&q=75"></div>
 
 越南政府总理黎明兴与中国国务院总理李强举行会谈。图自越通社
 
@@ -576,7 +576,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 会谈中，双方还就共同关心的地区和国际问题交换了意见；一致同意密切配合，确保2027 APEC“越南年”成功举办；推动湄公河—澜沧江框架内合作。双方一致同意共同更好管控和处理分歧，为维护地区和平稳定、为各自国家发展创造有利环境作出贡献。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-3-2999.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-3-2999.jpg&q=75"></div>
 
 同日傍晚，黎明兴总理和越南高级代表团离开两江机场启程回国，圆满结束赴中国出席湄公河—澜沧江合作第五次领导人会议之行。图自越通社
 
@@ -832,7 +832,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 据越通社报道，从2026年接连获得国际奖项提名和大奖，到在意大利博洛尼亚、中国上海等大型国际书展上的身影日益活跃，越南绘本正步入一个备受瞩目的转型发展新阶段。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/gian-hang-truyen-tranh-viet-nam-tai-hoi-sach-frankfurt-2026-anh-sggporgvn-9800.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年法兰克福书展上的越南漫画展台。图自《西贡解放报》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fgian-hang-truyen-tranh-viet-nam-tai-hoi-sach-frankfurt-2026-anh-sggporgvn-9800.jpg&q=75"></div><p align="center"><em>2026年法兰克福书展上的越南漫画展台。图自《西贡解放报》</em></p>
 
 每年10月举办的德国法兰克福书展（Frankfurter Buchmesse）汇聚了全球众多大型出版机构。2026年，越南出版业在“亚洲舞台”（Asian Stage）参与了多场重要专业研讨会。
 
@@ -866,7 +866,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-28 18:56*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-toan-quoc-tong-ket-cong-tac-to-chuc-xay-dung-dang-nam-2026-9249995-1-5166.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林出席会议并发表指导讲话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-toan-quoc-tong-ket-cong-tac-to-chuc-xay-dung-dang-nam-2026-9249995-1-5166.jpg&q=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林出席会议并发表指导讲话。图自越通社</em></p>
 
 据越通社报道，越南党中央组织部12月28日上午在河内召开2026年全国党建组织工作总结暨2027年任务部署会议。
 
@@ -880,7 +880,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 苏林总书记、国家主席强调，必须坦诚正视实践中的转变仍不够均衡，同中央在思维和方针上的革新尚不相匹配。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-toan-quoc-tong-ket-cong-tac-to-chuc-xay-dung-dang-nam-2026-9249995-2-3633.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-toan-quoc-tong-ket-cong-tac-to-chuc-xay-dung-dang-nam-2026-9249995-2-3633.jpg&q=75"></div>
 
 会议现场。图自越通社
 
@@ -908,7 +908,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 12月28日下午，受国际市场下行趋势影响，越南国内黄金价格随之走低。其中，SJC金条的跌幅明显大于9999金戒指。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/vang-sjc-9049jpg-442.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日下午国内金价大幅下跌。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fvang-sjc-9049jpg-442.jpg&q=75"></div><p align="center"><em>12月28日下午国内金价大幅下跌。</em></p>
 
 具体是，截至同日下午5时，富润金银珠宝公司（PNJ）和DOJI金银珠宝集团挂牌的每两SJC金条买入价与卖出价较前一交易日收盘均同步下跌110万元，买入价为1亿3040万元、卖出价1亿3440万元。
 
@@ -932,7 +932,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 据越通社报道，各职能部门必须持续开展打击走私、商业欺诈、制售假冒伪劣商品及侵犯知识产权行为的专项行动，做到不留禁区、不搞例外。政府常务副总理范家足于12月28日在国家打击走私、商业欺诈和假冒伪劣商品指委会2026年工作总结暨2027年任务部署全国视频会议上提出上述要求。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/potal-hoi-nghi-truc-tuyen-toan-quoc-tong-ket-cong-tac-phong-chong-buon-lau-gian-lan-thuong-mai-va-hang-gia-9250057-1-1884.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>政府常务副总理范家足在会上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-hoi-nghi-truc-tuyen-toan-quoc-tong-ket-cong-tac-phong-chong-buon-lau-gian-lan-thuong-mai-va-hang-gia-9250057-1-1884.jpg&q=75"></div><p align="center"><em>政府常务副总理范家足在会上发表讲话。图自越通社</em></p>
 
 据指委会统计，2026年，各职能部门共查处走私、商业欺诈和假冒伪劣商品问题15万2019起，同比增长23.08%；上缴国库金额超过24.87万亿元，同比增长61.60%；立案调查2631起，涉案人员4603名。
 
@@ -1018,7 +1018,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 据越通社报导，12月28日，越南巴刹—中国坝洒红河界河公路大桥合龙仪式在越南老街省巴刹乡隆重举行。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_28/potal-lao-cai-hop-long-cay-cau-thu-tu-noi-viet-nam-trung-quoc-9250246-2425.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南巴刹—中国坝洒红河界河公路大桥合龙仪式。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2Fpotal-lao-cai-hop-long-cay-cau-thu-tu-noi-viet-nam-trung-quoc-9250246-2425.png&q=75"></div><p align="center"><em>越南巴刹—中国坝洒红河界河公路大桥合龙仪式。图自越通社</em></p>
 
 该大桥项目由越南和中国政府于2023年12月12日签署相关协定和议定书，上述协定和议定书自2024年4月29日起生效。两国于2025年3月31日正式启动该工程建设。
 

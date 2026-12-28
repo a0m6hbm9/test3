@@ -2548,21 +2548,21 @@ Elvin 一家会陪他庆祝屠妖节，也会到柔佛探访他的家人；他�
 
 在他们看来，将国家级非物质文化遗产元素融入日常消费场景，是一次大胆而有诚意的创新尝试，让年轻群体在生活中接触传统文化，本身就值得肯定。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/93829aed7c751ad4608f8d855a05367864dbac20c3204291ba577d240a80ba2d?w=800&ssl=1&quality=75"></div><p align="center"><em>金拱门特别邀请4位非遗灯彩传承人参与创作，把北京宫灯、佛山彩灯、秦淮荷花灯、安徽鱼灯等传统灯彩元素融入包装设计。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F93829aed7c751ad4608f8d855a05367864dbac20c3204291ba577d240a80ba2d&q=75"></div><p align="center"><em>金拱门特别邀请4位非遗灯彩传承人参与创作，把北京宫灯、佛山彩灯、秦淮荷花灯、安徽鱼灯等传统灯彩元素融入包装设计。</em></p>
 
 金拱门特别邀请4位非遗灯彩传承人参与创作，把北京宫灯、佛山彩灯、秦淮荷花灯、安徽鱼灯等传统灯彩元素融入包装设计。（小红书截图）
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/dbe027bab8efc1ea357fcc2d9f2d2cb8edab31e9d4958579249ec2dbf96974e2?w=800&ssl=1&quality=75"></div><p align="center"><em>收据也升级为“一灯一愿”版本，主打边吃边许愿的节日仪式感。但也有一些网友觉得看起来像“符咒”。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fdbe027bab8efc1ea357fcc2d9f2d2cb8edab31e9d4958579249ec2dbf96974e2&q=75"></div><p align="center"><em>收据也升级为“一灯一愿”版本，主打边吃边许愿的节日仪式感。但也有一些网友觉得看起来像“符咒”。</em></p>
 
 收据也升级为“一灯一愿”版本，主打边吃边许愿的节日仪式感。但也有一些网友觉得看起来像“符咒”。（互联网）
 
 至于CelcomDigi的红包封，据了解一共有四款，这款“爆红”的版本出自一名马来设计师之手。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/07a456f4b66a96360a55481a15925c3e7a603086b14262ba210e130175443b7d?w=800&ssl=1&quality=60"></div><p align="center"><em>其他三款的设计，红蚂蚁觉得都挺可爱的。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F07a456f4b66a96360a55481a15925c3e7a603086b14262ba210e130175443b7d&q=75"></div><p align="center"><em>其他三款的设计，红蚂蚁觉得都挺可爱的。</em></p>
 
 其他三款的设计，红蚂蚁觉得都挺可爱的。（小红书截图）
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/f07b4ca377a1e09515e230370731272b483a39b64446d5e70b62dadcd1a03d94?w=800&ssl=1&quality=75"></div><p align="center"><em>设计师表示，红包中的两位孩童拿着新衣，代表了新希望的开始。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Ff07b4ca377a1e09515e230370731272b483a39b64446d5e70b62dadcd1a03d94&q=75"></div><p align="center"><em>设计师表示，红包中的两位孩童拿着新衣，代表了新希望的开始。</em></p>
 
 设计师表示，红包中的两位孩童拿着新衣，代表了新希望的开始。（小红书截图）
 
@@ -2572,11 +2572,11 @@ Elvin 一家会陪他庆祝屠妖节，也会到柔佛探访他的家人；他�
 
 当然，也有少数华人网友认为完全没有问题，设计新颖、有突破，不必过度解读。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/8df79c8e72786d96830f27dfaf4175903bed4d5e2fdaa8fa9ec0ff238a016a03?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8df79c8e72786d96830f27dfaf4175903bed4d5e2fdaa8fa9ec0ff238a016a03&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/b1aeb018467a3febf6fcedafb6074c89537b645592bf2f8ecb436a13bd58522e?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fb1aeb018467a3febf6fcedafb6074c89537b645592bf2f8ecb436a13bd58522e&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/09e5a2a94ee0690eab3562cde18d855273c7144bac1bffba10b317ba40e53bf6?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F09e5a2a94ee0690eab3562cde18d855273c7144bac1bffba10b317ba40e53bf6&q=75"></div>
 
 红蚂蚁觉得，如果希望日后避免引发争议，品牌在推出相关设计前，应该进行更充分的市场调研，深入了解不同种族的文化禁忌。
 
@@ -2778,9 +2778,9 @@ AI潜能无限，却须驾驭得当。（商业时报）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F0ed8118c5453cb9083c40eebe568d1cf27cdce16f1f3229eeebc5553a9085a96&q=75"></div><p align="center"><em>法伊兹最终设计。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/5f1b041772fb82bdc69972312db368e8d3b9a126fa808bfd7033692b6e1a58c1?w=800&ssl=1&quality=75"></div><p align="center"><em>之后，他又制作了一个加入规划线路的版本。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5f1b041772fb82bdc69972312db368e8d3b9a126fa808bfd7033692b6e1a58c1&q=75"></div><p align="center"><em>之后，他又制作了一个加入规划线路的版本。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/1541af0188955e323e5a3142a46269454fe137160b523109d1fd2c014d843480?w=800&ssl=1&quality=75"></div><p align="center"><em>2030年的未来线路版本。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1541af0188955e323e5a3142a46269454fe137160b523109d1fd2c014d843480&q=75"></div><p align="center"><em>2030年的未来线路版本。</em></p>
 
 在新设计的地图中，可以看到圆润流畅的线条、同心圆的结构、清晰统一的字体，以及经过调整的地理比例。这不仅是视觉上的美感提升，更是对系统结构与秩序的重新理解。
 
@@ -2788,7 +2788,7 @@ AI潜能无限，却须驾驭得当。（商业时报）
 
 这份原本出于兴趣的“业余作品”，也引起陆路交通管理局的注意。法伊兹随后获邀实习，参与导向系统（wayfinding）项目。2020年推出的新地铁路线图，也采用了圆形结构与改良设计理念。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/4d081c26c02240b23c1b0b452a81c0ccc68898e1d1403e1f45fc780252cb3e07?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡地铁线路图。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F4d081c26c02240b23c1b0b452a81c0ccc68898e1d1403e1f45fc780252cb3e07&q=75"></div><p align="center"><em>新加坡地铁线路图。</em></p>
 
 新加坡地铁线路图。（新陆路交通管理局官网）
 
@@ -2828,7 +2828,7 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 抽到“大奖”的孩子立刻成了全场焦点，走路都像带着风；抽到“谢谢惠顾”的，只能默默安慰自己：下次一定会更好运。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/cd7445cf1e4b7896fb1a94b8521778941a5aab50664930a21e7ce5e900a3ed83?w=800&ssl=1&quality=40"></div><p align="center"><em>这些tikam tikam比红蚂蚁还要老～</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fcd7445cf1e4b7896fb1a94b8521778941a5aab50664930a21e7ce5e900a3ed83&q=60"></div><p align="center"><em>这些tikam tikam比红蚂蚁还要老～</em></p>
 
 这些tikam tikam比红蚂蚁还要老～（取自Heritage SG Memories 脸书群组）
 
@@ -2882,7 +2882,7 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 除了引爆抢购的太空婚嫁主题吉蒂与丹尼尔猫娃娃，还有变形汉堡包、薯条、麦香鸡玩具；怀旧风麦当劳叔叔与朋友公仔；以及2021年疫情期间，随外卖附赠的Jenga叠叠木益智游戏，让居家防疫的日子多了些乐趣。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/6dee9c5ac50da400d627535f7a08a72998c0efc43c6ba23efbb8d3737cebf536?w=800&ssl=1&quality=75"></div><p align="center"><em>麦当劳变形玩具系列是多少人吃开心餐的回忆？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F6dee9c5ac50da400d627535f7a08a72998c0efc43c6ba23efbb8d3737cebf536&q=75"></div><p align="center"><em>麦当劳变形玩具系列是多少人吃开心餐的回忆？</em></p>
 
 麦当劳变形玩具系列是多少人吃开心餐的回忆？（林方伟摄）
 
@@ -3342,7 +3342,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 早在 2023 年 9 月 16 日，“What’s Your Jam” 就因两位女生 Phoebe Lim 和 Samantha Nubla Montano，用街舞形式“跳”过上述马路路段，而在网上红极一时。该视频被疯传，掀起了一股街头舞蹈挑战的热潮。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/db9255a26cebe1b5e691559d7cf91f21fdf8f8afd9ac7d2a9fafb3dc37ad5178?w=800&ssl=1&quality=75"></div><p align="center"><em>2023年9月16日，Phoebe和Samantha两人跳舞过马路的视频在网上瞬间被疯传。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fdb9255a26cebe1b5e691559d7cf91f21fdf8f8afd9ac7d2a9fafb3dc37ad5178&q=75"></div><p align="center"><em>2023年9月16日，Phoebe和Samantha两人跳舞过马路的视频在网上瞬间被疯传。</em></p>
 
 2023年9月16日，Phoebe和Samantha两人跳舞过马路的视频在网上瞬间被疯传。（视频截图）
 
@@ -3508,7 +3508,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 新加坡艺人李铭顺在2007年因鲁莽驾驶被判坐牢四个月，刑期更重。但他还是乖乖服刑了，也没有因此被演艺圈“判死刑”，后来照样拍戏、拿奖，甚至当上视帝，夺下金钟奖。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/d4c898fbaa3681e3ed322a93849d7639352ca74f273a04af580a0315a8637993?w=800&ssl=1&quality=75"></div><p align="center"><em>2024年，李铭顺获得第59届金钟奖迷你剧集 / 电视电影男主角奖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fd4c898fbaa3681e3ed322a93849d7639352ca74f273a04af580a0315a8637993&q=75"></div><p align="center"><em>2024年，李铭顺获得第59届金钟奖迷你剧集 / 电视电影男主角奖。</em></p>
 
 2024年，李铭顺获得第59届金钟奖迷你剧集 / 电视电影男主角奖。（取自金钟奖IG）
 
@@ -3524,7 +3524,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 *2026-02-02 11:33｜陈慧婷*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/1797efd964796adaae156168de555013fd369c8dd6d7258747cc16755dc3f901?w=800&ssl=1&quality=75"></div><p align="center"><em>柔佛再也年货城向来是新山人潮最旺的地点。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1797efd964796adaae156168de555013fd369c8dd6d7258747cc16755dc3f901&q=75"></div><p align="center"><em>柔佛再也年货城向来是新山人潮最旺的地点。</em></p>
 
 柔佛再也年货城向来是新山人潮最旺的地点。（视频截图）
 
@@ -3534,7 +3534,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 据本地媒体报道，新山东园食品厂（Tong Garden）一开门营业，一小时内便迎来约20辆旅游巴士，载的几乎都是新加坡人，但具体买多少就不得而知。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/38a5b983d59b33fbc2755923d785dfd99a2ed4f346203d67aae63c6c23693648?w=800&ssl=1&quality=75"></div><p align="center"><em>有旅行社组团带新加坡人去新山办年货。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F38a5b983d59b33fbc2755923d785dfd99a2ed4f346203d67aae63c6c23693648&q=75"></div><p align="center"><em>有旅行社组团带新加坡人去新山办年货。</em></p>
 
 有旅行社组团带新加坡人去新山办年货。（8视界新闻网）
 
@@ -3552,15 +3552,15 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 “你从新加坡来这里要日晒雨淋、等通关，如果只是买一点点，我觉得不值得走一趟。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/580a3fadbc3ede1428294c8f4c1c7d19b035720af93fde828c37dabfd08bc74c?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F580a3fadbc3ede1428294c8f4c1c7d19b035720af93fde828c37dabfd08bc74c&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/1b7100b4a8c3f833272b325818de3d72785aaf197d368f454ad54d553d0b83b1?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1b7100b4a8c3f833272b325818de3d72785aaf197d368f454ad54d553d0b83b1&q=75"></div>
 
 （温馨提醒： 在马国购买肉干，目前严禁带回新加坡 ）
 
 红蚂蚁上周末也逛了一下新加坡人常去的新山城中坊（City Square）。现场的年货摊位不少，人流不算冷清，但不少人只是“看看就走”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/5a04bb6cd4b197b9f34839953967f14f45de4de494de4fc39ea4d6c92487786f?w=800&ssl=1&quality=75"></div><p align="center"><em>新山城中坊现场的年货摊位不少，人流不算冷清。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5a04bb6cd4b197b9f34839953967f14f45de4de494de4fc39ea4d6c92487786f&q=75"></div><p align="center"><em>新山城中坊现场的年货摊位不少，人流不算冷清。</em></p>
 
 新山城中坊现场的年货摊位不少，人流不算冷清。（红蚂蚁摄）
 
@@ -3572,7 +3572,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 对那些年货买得不多的人来说，直接就能在组屋楼下搞定，去逛年货市场纯粹就只是感受过年氛围。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/dd0c3a627441442cf8da81e030220328d78331337aedfbd3bc0e1b37c891e7cb?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fdd0c3a627441442cf8da81e030220328d78331337aedfbd3bc0e1b37c891e7cb&q=75"></div>
 
 又或许，现代过年的方式不同了，年轻人已不再像老一辈那般大肆张罗，一些人甚至已经很久没有“大阵仗”办年货了，所以整体来说买气不高？
 
@@ -3730,7 +3730,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 *2026-01-28 10:36｜陈慧婷*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/3b61c064a93fb065f896fe813413722bb2327aac8b7f578ded871690ceaf593b?w=800&ssl=1&quality=75"></div><p align="center"><em>数据显示，90%毕业生去年毕业后或完成全职国民服役后半年内找到工作，比2024年的90.4%略减。2023年的比率为95.8%。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3b61c064a93fb065f896fe813413722bb2327aac8b7f578ded871690ceaf593b&q=75"></div><p align="center"><em>数据显示，90%毕业生去年毕业后或完成全职国民服役后半年内找到工作，比2024年的90.4%略减。2023年的比率为95.8%。</em></p>
 
 数据显示，90%毕业生去年毕业后或完成全职国民服役后半年内找到工作，比2024年的90.4%略减。2023年的比率为95.8%。 （联合早报）
 
@@ -3740,7 +3740,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 去年起薪第二高的是卫生科学系，月薪中位数为3011元；其次为信息与数码科技系、建筑系，以及工程系，皆为3000元。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/cfbc08df467d4584ec622f9bdfced72b75e6c79a8bd6e6c7bb74dbe22d4ab128?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年理工学院毕业生就业调查显示，多数科系毕业生起薪都有所增加。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fcfbc08df467d4584ec622f9bdfced72b75e6c79a8bd6e6c7bb74dbe22d4ab128&q=75"></div><p align="center"><em>2025年理工学院毕业生就业调查显示，多数科系毕业生起薪都有所增加。</em></p>
 
 2025年理工学院毕业生就业调查显示，多数科系毕业生起薪都有所增加。 （联合早报）
 
@@ -3762,7 +3762,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 人工智能云端服务供应商CoreWeave的首席执行官因特拉托同样提到，在AI热潮下，实体建设的属性将提高对水管工、电工和木工的需求。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/ab09fc7c2e74e08d00353b0b08b154026c784fc502270c07078944de24472f3a?w=800&ssl=1&quality=75"></div><p align="center"><em>黄仁勋等AI相关企业家认为，掌握熟练技能的水电工将是未来颇有“钱途”的工作。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fab09fc7c2e74e08d00353b0b08b154026c784fc502270c07078944de24472f3a&q=75"></div><p align="center"><em>黄仁勋等AI相关企业家认为，掌握熟练技能的水电工将是未来颇有“钱途”的工作。</em></p>
 
 黄仁勋等AI相关企业家认为，掌握熟练技能的水电工将是未来颇有“钱途”的工作。（联合早报）
 
@@ -3802,7 +3802,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 必须为人口老龄化未雨绸缪 点击阅读全文。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/d5ccf6fd391141b21cc707f11f3ba346d2edabd67205e470d555873b24b8f934?w=800&ssl=1&quality=75"></div><p align="center"><em>随着我国人口持续老龄化，医疗需求预计将不断提高。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fd5ccf6fd391141b21cc707f11f3ba346d2edabd67205e470d555873b24b8f934&q=75"></div><p align="center"><em>随着我国人口持续老龄化，医疗需求预计将不断提高。</em></p>
 
 随着我国人口持续老龄化，医疗需求预计将不断提高。（联合早报）
 
@@ -3824,7 +3824,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 英国埃克塞特大学健康与生命科学学院（University of Exeter, Faculty of Health and Life Science）
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/7affa6edd9aef072b0752a1ffaecec73142fdd7b7994e5be5ca8df8be96aba6f?w=800&ssl=1&quality=75"></div><p align="center"><em>马国理科大学是当地第三所受新加坡医理会承认的海外医学院。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F7affa6edd9aef072b0752a1ffaecec73142fdd7b7994e5be5ca8df8be96aba6f&q=75"></div><p align="center"><em>马国理科大学是当地第三所受新加坡医理会承认的海外医学院。</em></p>
 
 马国理科大学是当地第三所受新加坡医理会承认的海外医学院。（互联网）
 
@@ -3834,7 +3834,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 这一医生人口比例在亚洲位于前列，与同样面临老龄化情况的日本、韩国、台湾不相上下。 但和经济合作与发展组织（OECD）平均每1000人中有3.9名医生（2023年数据）相比，则相差一截，尤其显著低于德国（4.7）、澳洲（4.0）等西方发达经济体。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/865396fd3d459ef7841740183b6a21a51cb05886528d9a149f3da3a1db01fcde?w=800&ssl=1&quality=75"></div><p align="center"><em>人口老龄化势必推高本地的医疗需求。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F865396fd3d459ef7841740183b6a21a51cb05886528d9a149f3da3a1db01fcde&q=75"></div><p align="center"><em>人口老龄化势必推高本地的医疗需求。</em></p>
 
 人口老龄化势必推高本地的医疗需求。（联合早报）
 
@@ -3858,7 +3858,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 王乙康当时接受马国媒体专访时，还特别澄清指该起争议应是某家人力中介表现得过于积极所致。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/3b8ffb4734532f1a691cfc51fa06a538713c5d9758a83dcfdedf4b3abadc3db0?w=800&ssl=1&quality=75"></div><p align="center"><em>更多和老龄化趋势相关的医疗领域如老年医学、康复医学等尤其缺人。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3b8ffb4734532f1a691cfc51fa06a538713c5d9758a83dcfdedf4b3abadc3db0&q=75"></div><p align="center"><em>更多和老龄化趋势相关的医疗领域如老年医学、康复医学等尤其缺人。</em></p>
 
 更多和老龄化趋势相关的医疗领域如老年医学、康复医学等尤其缺人。（联合早报）
 

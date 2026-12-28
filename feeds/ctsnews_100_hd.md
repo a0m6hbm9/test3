@@ -20,14 +20,6 @@
 
 立委(民)王義川說：「現在中央就是禮拜三黨才會公布名單啊，後續的想法，這個都是黨在決定的。」立委補選戰鼓未響，地方已經先行布局，最後由誰出線，就等黨中央最後拍板。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612083109655.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116630.jpg&q=75"></div>
@@ -55,14 +47,6 @@
 台中市議員(國)楊大鋐說：「財政局的局長，他對於整個台中市的財政規劃，以及我們普發現金的時程，這個角色是非常重要的。」台中市長何欣純說：「謝謝他們的指教，我現在用的財政局代理局長，我現在用的財政局代理局長，就是原來的副局長來代理，所有相關業務，一切都無縫接軌，正在進行中。」
 
 除了普發現金，何欣純也把交通改革，列為上任後的首要市政急事之一，但交通、財政兩大局長懸缺，能否順利落實選前政見，將會是何欣純上任後的新挑戰。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116588.jpg&q=75"></div>
 
@@ -92,19 +76,11 @@
 
 考量活動周邊停車空間有限，建議民眾搭乘大眾運輸前往會場，捷運淡水信義線至「淡水站」，出站後步行約3分鐘即可抵達活動會場，因應煙火結束後的大量散場人潮，捷運淡水站將自晚間8點20分起至活動結束實施出口分流管制，1號出口開放進、出站，2號出口僅供出站，3號出口僅供進站，散場民眾請依現場指標及工作人員引導。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/1c/79/3c/1d/1c793c1d5ee8ea9c281e889ea89db46e.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F79%2F3c%2F1d%2F1c793c1d5ee8ea9c281e889ea89db46e.webp&q=1"></div>
 
 公車部分，配合當日交通管制，593路公車於下午4點至晚間11點將取消單邊停靠「電力公司（滬尾漁港）」、「郵局（滬尾偕醫館）」、「馬偕花園（客船碼頭）」、「福佑宮（渡船頭）」、「金色水岸口」及「淡水區農會」等6處站位，實際管制時間將視現場狀況調整，請搭乘民眾留意公車改道及站位異動資訊。
 
 下午3點至晚間10點，YouBike「輕軌漁人碼頭站」、「淡江大橋橋管中心」及「淡水轉運站」暫停營運，新北河濱自行車淡水租借站於下午4點後停止提供借車服務；八里端亦將視停車場容量與人流狀況，啟動道路封閉與車輛管制措施，請民眾配合現場告示牌面、警義交及工作人員指揮。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F79%2F13%2F36%2F45%2F79133645d6042c357884d2a318778b9b.webp&q=75"></div>
 
@@ -132,15 +108,7 @@
 
 南崁五福宮說明，目前宮內有 41 名顧問，包含 35 名里長顧問與 6 名廟務顧問，名單中並無「林吟謚」此人。全體幹部皆不認識林吟謚，外界傳聞其擔任本宮顧問一職實屬誤會。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612023107585.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612023107585.jpg&q=75"></div>
 
 標籤：統戰、宮廟、統促黨、南崁五福宮
 
@@ -166,19 +134,11 @@
 
 頭份市斗煥里長謝喜松說：「拍到他(屋主)電力公司的表，他以為說拍他的狗，拿著一支疑似鐮刀的追著他出來。」里長透露這名屋主並非當地人，搬來才一年多，平時很少與人打交道，過去就曾傳出有脫序行為，這回又鬧出縱火風波，不只耗費大量警消人力，對附近住戶來說，生活也因此變得緊繃，時時刻刻都得擔心自身安危。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115598.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116731.jpg&q=1"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115598.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116731.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116730.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116730.jpg&q=75"></div>
 
 標籤：救災、縱火、鬧事
 
@@ -201,8 +161,6 @@
 民眾急匆匆趕著要走，因為轉車時間要拉更長了，這座空橋是連接新竹高鐵站，和台鐵六家車站的空中廊道，走空橋可以直接從車站2樓轉乘，只要步行約150-200公尺1-2分鐘就能轉車，但空橋封閉後，乘客要先下1樓出口，再沿著外圍人行道繞行，之後還要上2樓轉乘，步行距離約450-600公尺，如果加上下樓時間，大概要花約10-13分鐘，轉乘時間多出超過10分鐘。
 
 事實上這座空橋，今年3到5月才剛施工完畢，沒想到才用不到7個月，12月開始陸續有局部修繕，到了26日更是直接封閉不能走，民眾痛批部分班次高鐵轉乘時間已相當緊迫，如今又遇上通道施工，要每日往返的通勤旅客該如何順利銜接，目前台鐵官方表示，還在跟廠商協調中。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110002.jpg&q=75"></div>
 
@@ -305,14 +263,6 @@
 南美洲總主持妙佑法師說：「我們來自巴西，這是我們第三次參加神明聯誼會，從2017年，我們帶了巴西國家聖母院的黑聖母來參加，第二次，我們帶了耶穌像來參加，第三次，我們帶聖方濟各，以及聖母瑪利亞。」
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div>
 
@@ -420,19 +370,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116833.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612283116828.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116828.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 

@@ -76,7 +76,7 @@
 
 考量活動周邊停車空間有限，建議民眾搭乘大眾運輸前往會場，捷運淡水信義線至「淡水站」，出站後步行約3分鐘即可抵達活動會場，因應煙火結束後的大量散場人潮，捷運淡水站將自晚間8點20分起至活動結束實施出口分流管制，1號出口開放進、出站，2號出口僅供出站，3號出口僅供進站，散場民眾請依現場指標及工作人員引導。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/1c/79/3c/1d/1c793c1d5ee8ea9c281e889ea89db46e.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F79%2F3c%2F1d%2F1c793c1d5ee8ea9c281e889ea89db46e.webp&q=1"></div>
 
 公車部分，配合當日交通管制，593路公車於下午4點至晚間11點將取消單邊停靠「電力公司（滬尾漁港）」、「郵局（滬尾偕醫館）」、「馬偕花園（客船碼頭）」、「福佑宮（渡船頭）」、「金色水岸口」及「淡水區農會」等6處站位，實際管制時間將視現場狀況調整，請搭乘民眾留意公車改道及站位異動資訊。
 
@@ -84,7 +84,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F79%2F13%2F36%2F45%2F79133645d6042c357884d2a318778b9b.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa5%2F1f%2F52%2F25%2Fa51f5225757d55d70633138f4623eeda.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa5%2F1f%2F52%2F25%2Fa51f5225757d55d70633138f4623eeda.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2a%2Fc7%2F2e%2Fff%2F2ac72effa088c11216582f924c224122.webp&q=75"></div>
 
@@ -98,7 +98,7 @@
 
 統促黨滲透全台宮廟！南崁五福宮被點名 廟方澄清：絕無此事
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/de/93/93/5b/de93935bb76e08d0a3a77e4232cd5e39.webp"></div><p align="center"><em>(圖/翻攝自 南崁五福宮開臺玄壇元帥 臉書)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div><p align="center"><em>(圖/翻攝自 南崁五福宮開臺玄壇元帥 臉書)</em></p>
 
 國安調查報告揭露，統促黨長期透過安排黨員和幹部擔任宮廟職務等方式，利用宗教進行統戰，相關名單涵蓋新北、桃園、新竹、苗栗、彰化、雲林、嘉義、台南及花蓮等9縣市、一共25個宗教據點。其中被點名的桃園南崁五福宮今(28)日發出聲明澄清，「絕無此事」。
 
@@ -108,7 +108,7 @@
 
 南崁五福宮說明，目前宮內有 41 名顧問，包含 35 名里長顧問與 6 名廟務顧問，名單中並無「林吟謚」此人。全體幹部皆不認識林吟謚，外界傳聞其擔任本宮顧問一職實屬誤會。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612023107585.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612023107585.jpg&q=1"></div>
 
 標籤：統戰、宮廟、統促黨、南崁五福宮
 
@@ -136,9 +136,9 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115598.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116731.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116731.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116730.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116730.jpg&q=1"></div>
 
 標籤：救災、縱火、鬧事
 
@@ -162,7 +162,7 @@
 
 事實上這座空橋，今年3到5月才剛施工完畢，沒想到才用不到7個月，12月開始陸續有局部修繕，到了26日更是直接封閉不能走，民眾痛批部分班次高鐵轉乘時間已相當緊迫，如今又遇上通道施工，要每日往返的通勤旅客該如何順利銜接，目前台鐵官方表示，還在跟廠商協調中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110002.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110002.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609283083895.jpg&q=1"></div>
 
@@ -208,7 +208,7 @@
 
 我國駐日本代表處農業組蔡淳瑩組長出席供餐活動，並向學生說明臺灣產紅龍果的營養價值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd0%2F85%2F70%2F9d%2Fd085709d3ae734a6e940f52e67fe1949.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd0%2F85%2F70%2F9d%2Fd085709d3ae734a6e940f52e67fe1949.webp&q=75"></div>
 
 農業部表示，本次供餐活動由友部第二小學久保木香澄校長主持，笠間市山口伸樹市長、小沼公道教育長等貴賓出席，我方由駐日本代表處農業組代表參與，與全校590名師生共同品嚐臺灣紅龍果。透過與長期保持友好交流的笠間市合作，讓學童從校園午餐認識臺灣水果，深化臺日農產與教育交流。
 
@@ -216,7 +216,7 @@
 
 學童對紅肉種紅龍果感到十分新奇，並喜愛其清爽甜脆的口感。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc5%2F66%2F24%2F4f%2Fc566244f3a4c5bbf716ee47ee69b4201.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc5%2F66%2F24%2F4f%2Fc566244f3a4c5bbf716ee47ee69b4201.webp&q=75"></div>
 
 為結合供餐與食農教育，校方營養規劃教師運用農業部提供的教材，向學童介紹臺灣紅龍果的生產特色與營養成分。紅龍果含有水分及膳食纖維，紅肉種果肉並具有天然甜菜色素；透過教材解說與實際品嚐，讓日本學童從認識產地、觀察果肉色澤到體驗風味，增加對不同水果的認識，豐富校園飲食教育內容。
 
