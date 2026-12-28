@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-28T11:54:00+11:00</updated>
+  <updated>2026-12-28T12:54:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/new-years-eve-new-years-day-weather-forecast-2026/vh049n6ty</id>
+    <title>冷鋒周中橫掃東岸 除夕外出倒數要帶遮</title>
+    <updated>2026-12-28T12:54:00+11:00</updated>
+    <content type="html"><![CDATA[<p>澳洲各地除夕及元旦天氣預測各異，東岸多個首府城市預料有驟雨及雷暴，可能影響戶外跨年活動；珀斯則預料天晴炎熱，元旦最高氣溫接近40度。<br /><br />#sbsaudiopodcast
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/new-years-eve-new-years-day-weather-forecast-2026/vh049n6ty"/>
+    <summary><![CDATA[澳洲各地除夕及元旦天氣預測各異，東岸多個首府城市預料有驟雨及雷暴，可能影響戶外跨年活動；珀斯則預料天晴炎熱，元旦最高氣溫接近40度。<br /><br />#sbsaudiopodcast]]></summary>
+    <published>2026-12-28T12:54:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/holiday-cyber-attack-safety/2ziz156ub</id>
     <title>【假期出遊自保】提防黑客AI詐騙 假網站及公共Wi-Fi</title>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-new-bulletin-20261221/zoxz660q0"/>
     <summary><![CDATA[2026 年 12 月 21 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-21T10:45:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/alzheimers-wife-living-with-comfort-and-dignity/ky8xr178e</id>
-    <title>【職‧夢‧人】當照顧成為餘生職業 Harry伴阿茲海默症太太活好每一天</title>
-    <updated>2026-12-21T10:00:00+11:00</updated>
-    <content type="html"><![CDATA[<p>照顧患有阿茲海默症的伴侶，是一段漫長而艱辛的旅程，也是對愛和耐性的考驗。當太太記憶逐漸褪去，丈夫如何陪伴她走過人生路？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/alzheimers-wife-living-with-comfort-and-dignity/ky8xr178e"/>
-    <summary><![CDATA[照顧患有阿茲海默症的伴侶，是一段漫長而艱辛的旅程，也是對愛和耐性的考驗。當太太記憶逐漸褪去，丈夫如何陪伴她走過人生路？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-21T10:00:00+11:00</published>
   </entry>
 </feed>

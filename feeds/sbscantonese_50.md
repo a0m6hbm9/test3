@@ -1,3 +1,11 @@
+### 冷鋒周中橫掃東岸 除夕外出倒數要帶遮
+
+*2026-12-28 12:54*
+
+澳洲各地除夕及元旦天氣預測各異，東岸多個首府城市預料有驟雨及雷暴，可能影響戶外跨年活動；珀斯則預料天晴炎熱，元旦最高氣溫接近40度。 #sbsaudiopodcast
+
+
+---
 ### 【假期出遊自保】提防黑客AI詐騙 假網站及公共Wi-Fi
 
 *2026-12-28 11:54*
@@ -387,11 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-21 10:45*
 
 2026 年 12 月 21 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【職‧夢‧人】當照顧成為餘生職業 Harry伴阿茲海默症太太活好每一天
-
-*2026-12-21 10:00*
-
-照顧患有阿茲海默症的伴侶，是一段漫長而艱辛的旅程，也是對愛和耐性的考驗。當太太記憶逐漸褪去，丈夫如何陪伴她走過人生路？ #sbsaudiopodcast #sbscantonese #cantonese

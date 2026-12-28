@@ -1,3 +1,23 @@
+### Four flexible meals that will help clear out your fridge
+
+*2026-12-28 02:00｜Anna Chisholm*
+
+If you are desperate for fridge space, have leftovers to finish before travelling or looking for a meal you can scrape together without shopping, these options will help.
+
+標籤：Recipes
+
+
+---
+### 'Not the bee's knees': Diamonds embrace underdogs tag
+
+*2026-12-28 01:49*
+
+Kiera Austin says disappointment from failing to make the final at the Commonwealth Games has turned into determination as the Diamonds chase another World Cup.
+
+標籤：Netball、Sport
+
+
+---
 ### Man charged over 1970 killing of teenage girl in Colorado
 
 *2026-12-28 01:21*
@@ -28,13 +48,13 @@ Next to a former leper colony on an island that was once home to a punitive gove
 
 
 ---
-### Parks closed, trains and buses cancelled as Victoria prepares for catastrophic fire danger
+### Parks closed, trains cancelled as Vic prepares for catastrophic fire danger
 
 *2026-12-27 23:35｜Tyrone Dalton*
 
-Parks Victoria is asking campers in parks in the state's north and west to leave today, while some regional train and bus services will be cancelled on Tuesday due to catastrophic fire danger forecast in the Wimmera and Mallee.
+Parks Victoria is asking campers in parks in the state's north and west to leave today, while some regional train and bus services will be cancelled due to catastrophic fire danger forecast in the Wimmera and Mallee tomorrow.
 
-標籤：Fires、Emergency Services、Disaster and Emergency Response
+標籤：Fires、Emergency Services
 
 
 ---
@@ -42,7 +62,7 @@ Parks Victoria is asking campers in parks in the state's north and west to leave
 
 *2026-12-27 23:25｜Scout Wallen*
 
-From catastrophic fire danger to a tropical low system, wild weather is expected across the country today and tomorrow.
+From catastrophic fire danger to a tropical low, wild weather is expected across the country today and tomorrow.
 
 標籤：Fires、Storms
 
@@ -225,23 +245,3 @@ As the US disrupts the global order, Türkiye is positioning itself as a major m
 As she slipped out of knots tethering her to life's more mundane bollards, this ship of many disguises created news headlines around the world.
 
 標籤：Popular Culture、History、Drug Offences、Human Interest、Television
-
-
----
-### Five rate hikes, AI and a fuel supply crisis: the economic year that was
-
-*2026-12-27 19:00｜Daniel Ziffer*
-
-From rogue AI hacks to the global impact of a narrow shipping route in the Middle East, few could have predicted the events of 2026.
-
-標籤：Business, Economics and Finance、Economic Trends and Indicators、Monetary Policy
-
-
----
-### Unravelling the demerit points scam promoted by a non-existent British lawyer
-
-*2026-12-27 18:52｜Tom Hartley and Xanthe Kleinig*
-
-A used car dealer in Cairns and a fraudulent demerit point scheme shared the same phone number. Calling it exposed a scam hidden within a tangled web of AI deepfakes.
-
-標籤：Scams and Fraud、AI、Traffic Offences、Social Media

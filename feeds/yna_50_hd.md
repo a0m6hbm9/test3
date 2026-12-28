@@ -1,3 +1,21 @@
+### 韩国26所高校学生通过决议谴责弹劾最高院院长
+
+*2026-12-28 10:53｜尹洪京*
+
+韩联社首尔12月28日电 截至28日，韩国已有26所高校通过学生大会表决通过谴责国会弹劾大法院（最高法院）院长曹喜大的决议。
+
+据消息，继高丽大学世宗校区、东亚大学、韩东大学和韩国圣书大学27日通过决议后，国立韩国交通大学也于当天零时45分许通过决议。至此，通过相关决议的高校增至26所。另一方面，随着各高校学期结束和假期的到来，部分高校因未能达到学生大会应到人数而导致会议流产。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122700250001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+12月26日晚，在首尔中区的东国大学校园，学生们举行学生大会，就反对弹劾曹喜大的决议进行表决。 韩联社
+
+全国范围内，40多所高校及校区当天计划召开学生大会，讨论对国会弹劾大法院院长一事的立场，具体包括世宗大学、三育大学、汉城大学、光云大学、祥明大学、庆北大学、全北大学、韩国科学技术院（KAIST）等。
+
+本月23日，多所高校学生会组成的“维护民主宪政秩序全国高校学生会共同行动”在首尔新村举行大规模集会，并游行前往国会，谴责国会弹劾大法院院长。27日，来自各地的中学生也在国会前举行集会，之后经由最大在野党国民力量党部大楼游行至执政党共同民主党党部大楼，敦促驳回弹劾。（完）
+
+
+---
 ### 韩国古宫及王陵票务网站即将上线
 
 *2026-12-28 10:18｜全寅庆*
@@ -94,7 +112,7 @@ KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
 
 另外，金正恩当天还在平壤议事堂会见建设、体育、科研等部门的有功人员，并对他们今年取得的成就进行表扬。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122800280004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122800280004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 据朝中社12月28日报道，纪念朝鲜民主主义人民共和国宪法节升国旗仪式暨中央宣誓大会前一日在平壤议事堂举行，国务委员会委员长金正恩出席。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -232,7 +250,7 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 韩联社首尔12月27日电 朝鲜媒体按照“韩朝敌对的两个国家”路线，删除已故最高领导人金正日纪录片中涉及“祖国统一”的表述，以及韩国、韩半岛相关镜头。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000200881_04_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000200881_04_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 图为2012年制作的金正日纪录片原版中出现的韩半岛地图（红圈）。 朝鲜央视画面截图（图片仅限韩国国内使用，严禁转载复制）
 
@@ -240,7 +258,7 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 包含韩国及韩半岛地图的镜头也未出现。原版纪录片中曾出现叠加导弹、雷达、舰艇等图像的韩国地图、金正日身后大型地球仪以红色标示的韩半岛，以及未标注军事分界线的韩半岛地图等画面，而最新版中这些镜头均被删除。片中还出现朝鲜劳动党机关报《劳动新闻》1993年3月刊登的人民军最高司令命令的版面，其中的“南朝鲜”（韩国）、“韩朝”之类的词汇均被打上马赛克。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000200881_05_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000200881_05_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 图为朝媒近期播放的金正日纪录片中出现的《劳动新闻》版面对“南朝鲜““韩朝”等表述进行马赛克处理。 朝鲜央视画面截图（图片仅限韩国国内使用，严禁转载复制）
 
@@ -322,7 +340,7 @@ SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（�
 
 韩联社首尔12月26日电 【要闻回顾】韩片《可能的爱》斩获新墨西哥影评人协会奖四冠王；LE SSERAFIM第二轮世巡圆满落幕；SKZ成员Lee Know下月推首张个人专辑；BTS智旻《Like Crazy》Spotify播放量破15亿。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F24%2FACK20261224000300881_05_i_P4.jpg&q=75"></div><p align="center"><em>资料图片 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/24/ACK20261224000300881_05_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片 韩联社</em></p>
 
 ▲韩片《可能的爱》斩获新墨西哥影评人协会奖四冠王
 
@@ -330,7 +348,7 @@ SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（�
 
 在此之前，《可能的爱》荣膺纽约影评人协会奖双冠王和洛杉矶影评人协会奖三冠王，并夺得美国多项影评人协会奖。若该片获得明年1月揭晓的美国国家影评人协会奖（NSFC），便将包揽美国三大影评人协会奖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F24%2FACK20261224000300881_02_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/24/ACK20261224000300881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 《可能的爱》剧照 奈飞供图（图片严禁转载复制）
 
@@ -340,7 +358,7 @@ SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（�
 
 LE SSERAFIM于7月以仁川为起点开启世巡，相继在北美、欧洲、亚洲等全球24座城市举办共35场演出，共吸引约32万人次捧场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F24%2FACK20261224000300881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/24/ACK20261224000300881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：LE SSERAFIM SOURCE MUSIC供图（图片严禁转载复制）
 
@@ -350,7 +368,7 @@ LE SSERAFIM于7月以仁川为起点开启世巡，相继在北美、欧洲、�
 
 Lee Know将通过新辑展现出个人风格，以及自身的音乐世界。他计划于明年第一季度入伍服役，具体入伍日期和服役形式尚未公开。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F24%2FACK20261224000300881_03_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/24/ACK20261224000300881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 Lee Know JYP娱乐供图（图片严禁转载复制）
 
@@ -416,7 +434,7 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 行政安全部旗下中央灾难安全对策本部应急响应按照严重程度共分三级，三级响应是最高级别。各种灾害危机预警共分四级，从低到高分别是“关注”“注意”“警惕”“严重”。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122101740001301_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122101740001301_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月21日，在首尔钟路区的世宗大陆十字路口，市民穿着厚衣出行。 韩联社
 
@@ -427,22 +445,6 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 *2026-12-25 15:52｜中文新闻组*
 
 韩元对美元汇率报1334.1，与前一交易日持平。
-
-
----
-### 韩国海关申报网站遭入侵 约86万人信息疑遭泄露
-
-*2026-12-25 15:50｜李政芸*
-
-韩联社世宗12月25日电 韩国关税厅（海关）25日表示，旅客携带物品海关申报网站遭黑客攻击，约86万名用户的个人信息可能遭到泄露。
-
-关税厅表示，本月22日发现该网站出现异常访问，疑似黑客利用人工智能（AI）技术发动攻击，已第一时间采取紧急封锁等安全措施。
-
-疑似泄露的信息包括姓名、出生日期、护照号码前三位、部分海关申报记录、随行家属人数以及是否为机组或船舶乘务人员等。关税厅正在调查具体泄露规模及事发经过。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F25%2FPYH2026112506720001300_P4.jpg&q=75"></div>
-
-12月25日，在仁川机场本部海关作业场，海外直购包裹等货物堆积如山。 韩联社
 
 
 ---

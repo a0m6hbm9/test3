@@ -480,6 +480,42 @@ FIDReC提醒，拒付申请须按信用卡组织的规则处理，每起申请�
 
 
 ---
+### 央视曝光酒厂废水外排污染环境 中国多地开展排查整改
+
+*2026-12-28 09:58｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d7f03ef5b938b159d9369c2200515cef637e449335b89cd347c510a592be4ebb?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国官媒央视星期天（12月27日）曝光酒厂废水外排污染环境问题的节目播出后，多地官方表明设调查组开展排查整改工作。 （中国央视财经新闻视频截屏）</em></p>
+
+中国官媒央视曝光酒厂废水外排污染环境问题的节目星期天（12月27日）晚间播出后，多地官方表明设调查组开展排查整改工作。
+
+央视《财经调查》栏目陆续接到四川、重庆、湖南等地群众反映，个别白酒生产企业仍在直排污水，污染环境、影响居民生产生活后，随即开展调查。
+
+记者跟进线索到重庆市酉阳土家族苗族自治县清香村，发现金益酒厂和兴泉酒厂将生产间排出的废水，直接排到周边的沟里，水体发黑，也有呈现黄色的，异味明显。
+
+《中国生态环境法典》规定，排放工业废水的企业应当收集和处理产生的全部废水，防止污染环境。
+
+记者再到四川省达州市开江县腾宇酒业有限公司调查，企业正门区域环境整洁，酒厂的废水悄悄排进了酒厂后面的农田。当地村民称，农田受到酒厂排污影响，农作物生长受损，产量下降。
+
+报道指，2025年10月已有群众实名举报腾宇酒业偷排废水、污染农田环境。开江县八庙镇政府当时核实污染基本属实，责令企业一周内完成整改，并承诺持续巡查监管。时隔一年，整改仍未落实到位，生产废水持续直排农田。
+
+报道也揭露，四川省泸州市在游湾村的国牌酿酒有限公司，紧挨下水道的那排窖池经常发生黄水渗漏问题。公司生产负责人严经理知道必须采取有效措施，防治水污染等环境污染，但铺一层不锈钢的底会增加成本，因此没做，并称生态环境部门根本“查不到”。
+
+当地生态环境监管排查时已发现上述企业窖池渗漏、废水外排的问题，但企业一直没有整改。
+
+报道称，位于湖南省岳阳市平江县童坪村的蒂茅酒业有限公司，也被发现存在将酿酒车间废水外排问题。
+
+当地规模相对较大的白酒生产企业湖南龙凤酒业有限公司生产负责人刘经理直言不讳地说，他们酒厂并没有排污许可证，污水直接排入城镇的下水道。刘经理称不需要办排污许可证，有生产许可证就可以，例行检查只是走个形式。
+
+岳阳市生态环境局平江分局工作人员受询时称，平江县的白酒企业几乎都没有排污许可证。虽然违反规定，但执法人员表示小酒厂多、管不过来。
+
+工作人员续称，办理排污许可证后，企业不但要交污水监测等费用，还要进入抽查检查名单，每年缴费、搞监测。为节约成本、逃避监管，不办理排污许可证就成了当地酒厂和监管部门心照不宣的行业潜规则。
+
+上述报道播出后，重庆市酉阳县、湖南岳阳市平江县、四川开江县和四川泸州江阳区等地通报，设立联合调查组赴现场排查，开展整改整治工作，并将依据调查结果依法依纪严肃处置。
+
+標籤：央视、污染、中国
+
+
+---
 ### 中国官媒批Anthropic是科技为恶的典型
 
 *2026-12-28 09:25｜联合早报*
@@ -656,7 +692,7 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 本期杂志至少还有五篇与“蝇贪蚁腐”直接相关的文章。其中一篇提到，整治“蝇贪蚁腐”重点聚焦农村集体“三资”（资金、资产和资源）、医保基金、养老服务等领域，严查贪污侵占、截留挪用、虚报冒领、优亲厚友等侵害群众利益问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792&q=75"></div><p align="center"><em>下午察：中共打虎再破纪录 “还有很多人等着处理”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792?w=1200&ssl=1&quality=75"></div><p align="center"><em>下午察：中共打虎再破纪录 “还有很多人等着处理”</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b45c35b51ccb9718fa9d59362f111be405f8f2b4892512cf7eeb96e289dcdee3?w=1200&ssl=1&quality=75"></div><p align="center"><em>中共政治局开民主生活会 港媒：二十一大前高层集中“政治体检”</em></p>
 
@@ -696,9 +732,9 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 他说，卢秀燕提出的构想，正是民众党过去这段时间一直在做的事，“但国民党真的是这样想吗？”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc85421a7da4aa369f8467c2fd03d431a85f5dfcc55818f33b97c6b9fd866c6d?w=1200&ssl=1&quality=75"></div><p align="center"><em>卢秀燕提议蓝白若赢得2028年大选可考虑联合执政</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc85421a7da4aa369f8467c2fd03d431a85f5dfcc55818f33b97c6b9fd866c6d&q=75"></div><p align="center"><em>卢秀燕提议蓝白若赢得2028年大选可考虑联合执政</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a932447c303bfd22c41309c048e8f32b6201eefbb6f04de441914acf78aef479?w=1200&ssl=1&quality=75"></div><p align="center"><em>卢秀燕卸任台中市长 称愿继续守护台湾蓝天</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa932447c303bfd22c41309c048e8f32b6201eefbb6f04de441914acf78aef479&q=75"></div><p align="center"><em>卢秀燕卸任台中市长 称愿继续守护台湾蓝天</em></p>
 
 台湾各县市议会星期五（12月25日）举行正副议长选举，宜兰县和彰化县均出现“蓝绿配”，由国民党籍议员出任议长，民进党籍议员出任副议长。
 
@@ -726,7 +762,7 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 *2026-12-27 21:04｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/213f0bb32c0f5e4652063fbb23e6790521146246aaff956fcef56cc6f0aa2203?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国广东证监局近日接连查处两名无证券投资咨询从业资格却提供收费荐股服务的财经网红。图为11月17日拍摄的深圳证券交易所大楼外的公牛雕像。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F213f0bb32c0f5e4652063fbb23e6790521146246aaff956fcef56cc6f0aa2203%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国广东证监局近日接连查处两名无证券投资咨询从业资格却提供收费荐股服务的财经网红。图为11月17日拍摄的深圳证券交易所大楼外的公牛雕像。 （路透社）</em></p>
 
 中国广东证监局近日接连查处两名财经网红，指两人在不具备证券投资咨询从业资格的情况下，通过社交媒体吸引投资者，再提供收费荐股服务，并向两人发出警示函。
 
@@ -738,9 +774,9 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 广东证监局认定，两人的行为违反《证券、期货投资咨询管理暂行办法》，决定依据《证券法》向两人发出警示函，责令他们立即停止违法违规行为，规范网络账号的使用，并清理相关违规内容。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bda937ad73240e0d7ae2f31922d38974d93c08243c4e3c9d74d3795310840363?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国证监会：严打利用AI非法荐股和传播虚假信息</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbda937ad73240e0d7ae2f31922d38974d93c08243c4e3c9d74d3795310840363&q=75"></div><p align="center"><em>中国证监会：严打利用AI非法荐股和传播虚假信息</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/11a850baa21c0fbdcb5dc40152d30de7a410708bc17704e426f8ec79606af7fd?w=1200&ssl=1&quality=75"></div><p align="center"><em>小红书禁恶意唱衰、非法荐股 半年处置违规笔记百万篇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F11a850baa21c0fbdcb5dc40152d30de7a410708bc17704e426f8ec79606af7fd&q=75"></div><p align="center"><em>小红书禁恶意唱衰、非法荐股 半年处置违规笔记百万篇</em></p>
 
 中国近年来持续收紧对网络金融营销活动的监管，多家社交媒体平台也加强对财经类账号的资质审核。
 
@@ -754,35 +790,63 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 
 ---
-### 辞去江西副省长职务一个多月后 任珠峰被查
+### 法国Mistral AI遭网袭 部分访问凭证被盗
 
-*2026-12-27 20:15｜联合早报*
+*2026-12-28 10:04｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f9a6ed1195531b53853b5658e9e2bbcfa2b91979c7005dbb9b156c6c23fc87cf?w=1200&ssl=1&quality=75"></div><p align="center"><em>辞去中国江西省副省长职务一个多月后，中共江西省委原常委任珠峰涉嫌严重违纪违法被查。 （互联网）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fca858fad0fa8c5104030cf0b8ac53032052f4fb2eeb559375a8cb83a172a2f8?w=1200&ssl=1&quality=75"></div><p align="center"><em>Mistral AI今年9月宣布完成新一轮30亿欧元融资，估值达210亿欧元。 （路透社）</em></p>
 
-辞去中国江西省副省长职务一个多月后，中共江西省委原常委任珠峰涉嫌严重违纪违法被查。他曾因造成39人死亡的江西新余特别重大火灾事故受到党内警告处分。
+法国人工智能（AI）初创公司Mistral AI透露，公司上月遭网络攻击，部分用于测试新模型的“沙盒”受影响，事件在数小时内得到控制。
 
-据央视新闻报道，中共中央纪委国家监委网站星期天（12月27日）晚通报，任珠峰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。
+综合路透社和彭博社报道，Mistral星期天（12月27日）发表声明说，这起“安全事件”波及的沙盒数量有限。沙盒（sandbox）是研究人员对新模型进行压力测试的受控环境。
 
-江西省人大常委会今年11月11日召开会议，决定接受任珠峰辞去江西省副省长职务的请求。
+公司已撤销被盗的访问凭证，停用所有受影响的沙盒，并直接通知受影响的客户。
 
-公开资料显示，现年56岁的任珠峰是四川渠县人，拥有中央财经大学经济学博士学位和伦敦商学院工商管理硕士学位。
+Mistral在电邮声明中说：“我们已与有关当局展开独立调查，并采取必要措施，加强平台的安全防护。”
 
-任珠峰长期在中国央企五矿集团任职，曾任五矿资本股份有限公司董事长、五矿资本控股有限公司董事长等职，2019年升任中国五矿集团副总经理、党组成员。
+在地缘政治风险加剧、AI导致网络威胁增加之际，法国正寻求加强抵御网络入侵的能力。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/13b75c0cf5838744d6794b028398a45835ee70900f91e215df561476e09cf671?w=1200&ssl=1&quality=75"></div><p align="center"><em>赣州市委书记黄喜忠任江西副省长</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/448294ce5af77e1972d62e246286059dd6dcedf616fa04e501fc233fad88a630?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲银行假期期间 高度警惕网络攻击</em></p>
 
-2021年，任珠峰从央企转战地方政坛，同年3月出任江西省副省长，八个月后跻身中共江西省委常委。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a410602e5f536d83e0d1e913eab9634b6adeb42f12ee21104255dfc4361c2fd?w=1200&ssl=1&quality=75"></div><p align="center"><em>美媒揭朝鲜黑客借助AI行窃 逾1400人受害</em></p>
 
-任珠峰2023年初出任江西省常务副省长、省政府党组副书记，之后还曾兼任赣江新区党工委书记、江西省委金融办主任、省委金融工委书记等职。
+法国内政部12月24日说，手机管理系统遭网络攻击。 法国税务部门今年早些时候也遭网袭 ，导致数十万名纳税人的个人资料外泄，包括应税收入。
 
-任珠峰此前曾因江西新余特别重大火灾事故被问责。
+法国投资管理公司Ardian本月早些时候也通报一起网络安全事件，一个黑客组织声称窃取了超过500GB的数据。
 
-2024年1月24日，江西省新余市渝水区佳乐苑临街店铺发生特别重大火灾，造成39人死亡、九人受伤。同年9月，任珠峰等三名中管干部和55名公职人员被问责。
+近几个月来，全球针对企业和政府机构的网络攻击日益频繁。韩国关税厅星期五（25日）说，怀疑黑客利用AI入侵网上报关系统。英国电信巨头沃达丰（Vodafone）星期天也透露，公司在圣诞节前遭网袭。
 
-中纪委当时通报，任珠峰作为负责安全生产工作、分管人防部门和联系消防部门的省委常委、副省长，未严格落实地方党政领导干部安全生产责任制规定，对人防部门排查整顿违法地下室不力、消防部门安全整治重部署轻落实等问题失管失察，对事故发生负有重要领导责任，被给予党内警告处分。
+许多机构在佳节期间加强网络安全防范措施。澳大利亚多家银行和养老金机构取消了网络安全人员的假期，香港监管机构则要求银行提高警惕，确保假期期间人手充足。
 
-標籤：中共反腐、江西、中国政坛人事、中国政治
+获得法国总统马克龙大力支持的Mistral，由谷歌和Meta的前科研人员于三年前创立，旨在开发欧洲自己的AI模型。公司今年9月宣布完成新一轮30亿欧元（约41亿7000万新元）融资，估值达210亿欧元。企业客户包括飞机制造商空中客车和汽车制造商宝马。
+
+標籤：法国、人工智能、AI、网络攻击
+
+
+---
+### 日本教育部长关芳弘辞职 高市内阁再受挫
+
+*2026-12-28 09:55｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c7b9ea0b28c29c0a597e84222aff4174e4caa2a228aace839673154163d5f2c8?w=1200&ssl=1&quality=75"></div><p align="center"><em>深陷丑闻的日本教育部长关芳弘（图）已在星期一向首相高市早苗递交辞呈。 （路透社档案照片）</em></p>
+
+日本深陷丑闻的教育部长关芳弘向首相高市早苗递交辞呈并获受理，成为高市执政一年来第二名去职的内阁部长。
+
+关芳弘星期一（12月28日）在首相官邸与高市会面后向记者透露辞职消息，并称返回部门后再作进一步说明。此前，尽管他在执政联盟未掌握多数席位的参议院上月勉强闯过不信任动议，反对党仍持续施压要求他下台。
+
+这名众议员自今年10月风波浮出水面以来，在国会屡遭在野党质询，虽曾致歉但一直抗拒辞职。据报道，他承认2024年至2026年间曾邀请政府官员出席其政治募款派对，并向付费出席的企业代表说明政策，引发外界对各部门政治中立性受损的质疑。不信任动议被否决后，关芳弘又披露了更多类似案例，使批评声浪再起。
+
+关芳弘虽称由官员向企业作简报的募款活动本身并不违法，但也承认其事务所未必向各部门充分说明，相关聚会属于政治募款活动。据悉，其事务所每张门票收费9万日元（约724新元），并将约90%的收入纳为己有。关芳弘辩称，定价是根据聚会的“实际情况”而定，属合理水平。
+
+去年10月，高市内阁的农业部长梁和夫已因涉选举法争议及失言风波辞职。国防部长小泉进次郎也因处理一名年轻军官的死讯受压，该军官据称休假期间在所谓“私人训练课程”中遭虐待。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/21035b8b7a09e3097da116a7bc746c35efd6fd0ef85b450238eaf98f66521a2b?w=1200&ssl=1&quality=75"></div><p align="center"><em>参院委员会否决高市减税法案 执政党延长国会会期图挽局</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/51a73ab283b6c249e1b24c76873bcf37ebf873435ed488169e9b354f7a6fc31a?w=1200&ssl=1&quality=75"></div><p align="center"><em>高市内阁再陷丑闻 在野党要求文科大臣辞职</em></p>
+
+不过，阁僚接连爆出争议，迄今对高市民望的打击有限，其政府仍维持相对较高的公众支持度。
+
+標籤：日本、内阁、高市早苗、辞职
 
 
 ---
@@ -868,7 +932,7 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 *2026-12-28 08:35｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1e5351d4b1d24dfb764a52fa1f89ad331f3abb0a7c88dd6741e1685b02f3568d?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普星期天再次施压美联储降息。图为美联储位于华盛顿的办公楼。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e5351d4b1d24dfb764a52fa1f89ad331f3abb0a7c88dd6741e1685b02f3568d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普星期天再次施压美联储降息。图为美联储位于华盛顿的办公楼。 （路透社档案照片）</em></p>
 
 美国总统特朗普再次向美联储施压，要求央行降息，甚至在社媒放话称，美联储比中国或俄罗斯更危险，是美国“最大、最危险的敌人”。
 
@@ -880,9 +944,9 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 开启第二任期以来，特朗普对美联储独立性的冲击前所未有，不仅试图解雇一名美联储理事，还对美联储前主席鲍威尔启动刑事调查。特朗普在帖文中写道，美国必须认真审视未来的成本结构，并指瑞士等基准利率接近零的经济体“正受到美国的大幅补贴”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0eeebe1036390ea0b2d693854978b176b29e3352effe39a0da3a19b78b22a83d?w=1200&ssl=1&quality=75"></div><p align="center"><em>美元涨势停滞带动金价反弹 今年迄今跌逾15%恐创2013年来最差</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0eeebe1036390ea0b2d693854978b176b29e3352effe39a0da3a19b78b22a83d&q=75"></div><p align="center"><em>美元涨势停滞带动金价反弹 今年迄今跌逾15%恐创2013年来最差</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b59ad7832c561756418e1b2c8f3437c3973be916d71ced490cfc6188a9a0a633?w=1200&ssl=1&quality=75"></div><p align="center"><em>贝森特：AI领先巩固美元地位 25年后仍会是全球主要储备货币</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb59ad7832c561756418e1b2c8f3437c3973be916d71ced490cfc6188a9a0a633&q=75"></div><p align="center"><em>贝森特：AI领先巩固美元地位 25年后仍会是全球主要储备货币</em></p>
 
 这呼应了特朗普前一周的说法。他在12月23日发文称：“我们面临的最大问题不是中国，而是美联储，以及他们那些荒唐的加息！”
 
@@ -896,7 +960,7 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 *2026-12-28 08:33｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2f9473019518cb0a6bbde10920866bf79b2e7e8249d2f2947debd4ce6f8d9dff?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f9473019518cb0a6bbde10920866bf79b2e7e8249d2f2947debd4ce6f8d9dff%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 谷歌表明，网络安全防御人员仍可使用Gemini协助软件转用后量子密码技术。 （路透社档案照片）
 
@@ -912,11 +976,11 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 消息：黑客用AI攻击逾50家中国第三方支付机构
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7&q=75"></div>
 
 中国将加快出台数据规则 支持AI训练和推理
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/27cd9f4f9b8c8d7ea781df68643383ad3071cb76733ab630218660caebfbceda?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27cd9f4f9b8c8d7ea781df68643383ad3071cb76733ab630218660caebfbceda&q=75"></div>
 
 谷歌和其他美国大型科技公司随后敦促各机构“尽快”转用后量子密码技术。
 
@@ -928,7 +992,7 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 *2026-12-28 08:08｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2f65cdc67f5445b56db2e44c19255b2fef1d53236f3e39c00a9f53fe8c5c5069?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f65cdc67f5445b56db2e44c19255b2fef1d53236f3e39c00a9f53fe8c5c5069%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 12月19日，美国副总统万斯在保守派组织“美国转折点”于亚利桑那州凤凰城举办的“美国节”（AmericaFest）大会上发表演讲。 （路透社）
 
@@ -944,9 +1008,9 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 报告：美军对伊战事初期出现多重失误 弹药消耗超出预期
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/041eaf3edda251d47862aee4cf36925cdb02565d7803eb4d919ab115dbb84094?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F041eaf3edda251d47862aee4cf36925cdb02565d7803eb4d919ab115dbb84094&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a647920191c2b0c35fef4141278ade27275d8601b5f88bf01bbf5b9e8eff9bd?w=1200&ssl=1&quality=75"></div><p align="center"><em>战事挤压财政 伊朗明年预算优先强军</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a647920191c2b0c35fef4141278ade27275d8601b5f88bf01bbf5b9e8eff9bd&q=75"></div><p align="center"><em>战事挤压财政 伊朗明年预算优先强军</em></p>
 
 特朗普此前说，他打算在新年后决定伊朗战事的下一步行动。不过，他上周与以色列总理艾森科特会晤后也表明，美国暂无计划对伊朗采取进一步军事行动。
 
@@ -958,7 +1022,7 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 *2026-12-28 08:02｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1b5a0f57d6abf8f4e105ed0e64752bf171cd67f2a687307ace887b7bf5fe5eeb?w=1200&ssl=1&quality=75"></div><p align="center"><em>美以对伊战事持续十个月，既未促成伊朗政权更迭，也未能彻底终结伊朗核武发展能力。图为2026年9月27日，德黑兰街头展出的导弹与印有最高领袖穆杰塔巴肖像的横幅。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1b5a0f57d6abf8f4e105ed0e64752bf171cd67f2a687307ace887b7bf5fe5eeb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美以对伊战事持续十个月，既未促成伊朗政权更迭，也未能彻底终结伊朗核武发展能力。图为2026年9月27日，德黑兰街头展出的导弹与印有最高领袖穆杰塔巴肖像的横幅。 （路透社档案照片）</em></p>
 
 一份此前从未公开的空军内部委托报告指出，美军在伊朗战争初期暴露出规划、目标锁定与通信等多重失误，不仅拖慢行动节奏，更可能削弱美国未来在重大战事中的应对能力。
 
@@ -970,9 +1034,9 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 熟悉战事运作的官员指出，伊朗防空系统的抗打击韧性超出预期，迫使美军更多动用造价高昂、更难量产的远程武器，而非冒险飞越领空投掷较不精密但存量更足的炸弹。同时，伊朗导弹设施遇袭后仍能迅速恢复运作，导致美军须反复打击。报告也顺带提及，空军面临的困境受到所谓“国家指挥当局”的微观干预而进一步恶化，但未点名批评具体文职或军方高层。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a647920191c2b0c35fef4141278ade27275d8601b5f88bf01bbf5b9e8eff9bd?w=1200&ssl=1&quality=75"></div><p align="center"><em>战事挤压财政 伊朗明年预算优先强军</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a647920191c2b0c35fef4141278ade27275d8601b5f88bf01bbf5b9e8eff9bd&q=75"></div><p align="center"><em>战事挤压财政 伊朗明年预算优先强军</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e28c7e9e85a613a7ad125a2c177f0d11516fe87b4c6f4cbfbe8f4c0fed85d325?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗称战时采取特别措施 保障中国船只安全通过霍尔木兹海峡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe28c7e9e85a613a7ad125a2c177f0d11516fe87b4c6f4cbfbe8f4c0fed85d325&q=75"></div><p align="center"><em>伊朗称战时采取特别措施 保障中国船只安全通过霍尔木兹海峡</em></p>
 
 报告也点出战事初期关键岗位人手短缺及美军依赖技术的问题。空军参战时缺乏足够人员识别、审核目标及规划行动，投弹与发射导弹后也难判定毁伤程度。兰德举例称，美军轰炸一处伊朗导弹基地后，空军耗时两至三天完成战损评估，届时伊方已挖出基地并重新启用，修复速度甚至快于美方判定是否已被摧毁的速度。
 
@@ -988,7 +1052,7 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 *2026-12-28 07:41｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b5b3cd260b98dc504f9c44314ec45e95143ca3c1653fd5b869fc273daa05e513?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月24日平安夜，美国总统特朗普在佛罗里达州棕榈滩的海湖庄园与美军人员视讯通话。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb5b3cd260b98dc504f9c44314ec45e95143ca3c1653fd5b869fc273daa05e513%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月24日平安夜，美国总统特朗普在佛罗里达州棕榈滩的海湖庄园与美军人员视讯通话。 （路透社）</em></p>
 
 美国总统特朗普说，他将很快签署行政令，禁止从美国汇款至索马里。他指索马里移民汇回国的款项经常流入“犯罪分子、恐怖分子和激进圣战分子”手中，但未提供任何证据。
 
@@ -1000,9 +1064,9 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 世界银行今年5月发布的索马里经济报告指出，索马里高度依赖海外汇款。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe26e9a4c8796ceeb3918c21dce570c19c7d46614d7f8b3dc7d14b2c23583940?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国限数千名索马里难民明年2月中离境</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe26e9a4c8796ceeb3918c21dce570c19c7d46614d7f8b3dc7d14b2c23583940&q=75"></div><p align="center"><em>美国限数千名索马里难民明年2月中离境</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/14af6b138b745ab0a09cbaf2aff664bc1fe80e16556889d1776d9cdcac3330a8?w=1200&ssl=1&quality=75"></div><p align="center"><em>延续逾30年后 联合国结束驻索马里和平建设任务</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F14af6b138b745ab0a09cbaf2aff664bc1fe80e16556889d1776d9cdcac3330a8&q=75"></div><p align="center"><em>延续逾30年后 联合国结束驻索马里和平建设任务</em></p>
 
 国际货币基金组织预计，索马里2026年收到的海外汇款将达28亿美元，相当于国内生产总值（GDP）的20%。
 
@@ -1022,7 +1086,7 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 *2026-12-28 07:23｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ca02e87bb9c399cddab27a1034e6d3576843041c92f384d700f9854aff69a13?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月27日，萨伊契奇（中）在塞尔维亚首都贝尔格莱德的竞选总部与支持者庆祝胜选。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ca02e87bb9c399cddab27a1034e6d3576843041c92f384d700f9854aff69a13%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月27日，萨伊契奇（中）在塞尔维亚首都贝尔格莱德的竞选总部与支持者庆祝胜选。 （彭博社）</em></p>
 
 塞尔维亚国家选举委员会的计票结果显示，获学生运动支持的65岁化学教授萨伊契奇以压倒性优势赢得总统选举。
 
@@ -1034,9 +1098,9 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 塞尔维亚总统的权力有限，行政权主要掌握在政府和总理手中。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/36bc496bb850ed6dca37a08ae4174c07a9e30a1b46ed6b9c14f78daa42e587a3?w=1200&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚前总理武切维奇涉贪腐被捕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36bc496bb850ed6dca37a08ae4174c07a9e30a1b46ed6b9c14f78daa42e587a3&q=75"></div><p align="center"><em>塞尔维亚前总理武切维奇涉贪腐被捕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/db671e4fd89c47b2cafc1f8c452196f03888c71d43b478e5d163104dc2f15873?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄情报部门被指涉案 塞尔维亚寻求国际协助调查军工厂爆炸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb671e4fd89c47b2cafc1f8c452196f03888c71d43b478e5d163104dc2f15873&q=75"></div><p align="center"><em>俄情报部门被指涉案 塞尔维亚寻求国际协助调查军工厂爆炸</em></p>
 
 萨伊契奇说：“作为总统，我将在宪法赋予的职权范围内与政府合作。”
 
@@ -1060,74 +1124,6 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 
 ---
-### 加勒比共同体愿居中调解 避免美古军事冲突
-
-*2026-12-28 07:09｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5656ddb4b7cd10e839e585c44cba7738810e9b14bdf71fcfd533922988aed469%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>加勒比共同体秘书长巴内特（中）今年8月19日在海地首都太子港举行的记者会上发言。 （法新社）</em></p>
-
-随着外界揣测美国可能动武推翻古巴政府，加勒比共同体表示愿意居中调解，促成美国和古巴对话，避免双方爆发军事冲突。
-
-法新社报道，加勒比共同体（CARICOM）星期天（12月27日）发表声明说，已准备好以调解人的身份同两国政府接触，推动建设性外交进程，缓和紧张局势、避免军事冲突、缓解古巴的人道主义困境，并为古巴经济、社会和政治逐步恢复正常创造条件。
-
-声明说，各成员国政府首脑对古巴人民的困境，以及军事行动可能对平民生活造成的严重影响表示关切。
-
-不过，圭亚那对此持保留立场，特立尼达和多巴哥则表明不参与这份声明。
-
-拥有加勒比共同体观察员地位的墨西哥同日重申支持古巴主权。墨西哥外交部发声明说，古巴人民有权在不受外来干涉的情况下，决定自己的命运以及政治、经济和社会制度。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9c7c8dbb336e14fbc4da5b84b8a0dd772621bed02dbf16209626edb853200c44&q=75"></div><p align="center"><em>美军集结引发动武揣测 古巴誓言绝不投降</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9dd3cd8fa7cbcde77efca76b109045bdaae867ca811c76bb7d35e5372a237416&q=75"></div><p align="center"><em>中国外交部吁美国停止对古巴武力威胁</em></p>
-
-路透社报道，墨西哥总统辛鲍姆当天呼吁美国和古巴通过外交途径和平解决分歧，并重申坚决反对威胁使用或使用武力，包括任何军事干预。
-
-美国多名民主党和部分共和党国会议员也在周末警告，未经国会批准对古巴发动袭击属违法行为，并可能使美国继今年2月与以色列联手对伊朗开战后，再次陷入代价高昂的战争。
-
-美国众议院少数党领袖杰弗里斯星期六（26日）在社交媒体X平台发文说：“美国绝不能对古巴采取军事行动。”他指任何针对古巴的军事打击都是侵略战争。
-
-共和党参议员卡西迪也指出，任何军事行动都须获得国会批准，迄今没有人尝试说明古巴为何对美国国家安全构成重大威胁。
-
-美军过去一周在加勒比海展开一系列海上和两栖演习，包括在古巴关塔那摩湾的美军海军基地附近，促使古巴加强防务准备。
-
-美国总统特朗普星期四（24日）说，他将在未来几周内决定是否对古巴采取军事行动。
-
-古巴国家主席迪亚斯-卡内尔星期天（27日）重申，美国对古巴发动军事打击缺乏正当性。“古巴对美国不构成威胁，也永远不会构成威胁。”
-
-標籤：美国、古巴、军事、冲突、调解
-
-
----
-### 特朗普改口称不签署晶片出口管制法案 警告或引爆第三次世界大战
-
-*2026-12-28 07:02｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F420b9397b5f670bb97440f2b7eae9cb6bf25a1bfc173409df9e468532d392f7a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普（右）与中国国家主席习近平12月15日在佛罗里达州出席二十国集团（G20）峰会双边晚宴前合影。两人此次会晤及后续表态，随后成为晶片出口管制法案争议的焦点之一。 （法新社档案照片）</em></p>
-
-美国总统特朗普星期天（12月27日）改口称不会签署针对中国的晶片出口管制法案，距其此前表态将签署仅隔数日。不过，他未明确表示会否决该法案。据报道，若未遭否决，法案仍可能在年底生效。
-
-据美国新闻网站Axios披露，白宫在假期期间以特朗普名义向国会共和党议员发出讯息，警告限制晶片出口的立法可能引发第三次世界大战，甚至称中国进攻台湾已变得“不可避免”，并呼吁与参众两院议员举行紧急会议。
-
-讯息写道：“我们为什么要去招惹中国。一场字面意义上可能演变成第三次世界大战的冲突？”
-
-特朗普星期天下午也在Truth Social发表长文重申部分警告，同样未明确表态会动用否决权。他在帖文中指责相关立法破坏了美中之间“有史以来最好的关系”，称局势在短短几分钟内从和平与合作转向类似战争的状态。
-
-在晶片与台湾议题上，特朗普辩称切断对中国的晶片供应缺乏意义，因为全球几乎所有先进人工智能（AI）晶片都在台湾制造。他并指称，台湾“无论你喜不喜欢，都被所有人视为中国的一部分”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F519d962121272db0f157abcbdf7585c025b12f2ab04f4bf1e7d0428d2657178f&q=75"></div><p align="center"><em>《纽时》：美对华晶片出口管制可拉大AI优势多两个半月</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc6831b1d5c27c08115769c668e01ed6a24072de3ce8c934001e87c4882a2df1f&q=75"></div><p align="center"><em>美拟签新法收紧对华晶片出口 中国商务部：必将反制</em></p>
-
-该讯息还提到，特朗普警告，这项法案至少会导致中国对台发动突击，并促使中国发展出强大的晶片制造能力。
-
-讯息也披露，他本月在二十国集团（G20）峰会休会后曾与中国国家主席习近平共进晚餐逾三小时。特朗普称，中方原本考虑将采购美国农产品的规模几乎翻倍，也预期能够买到美国晶片，但明白不会取得英伟达Blackwell等最先进的型号。
-
-美国国会上周在英伟达相关风波后全票通过《出口管制现代化法案》，除新增晶片销售限制外，也扩大国会对美国商务部审批决定的监督。中国商务部上周五曾警告，若法案获签署，将严重扰乱全球生产与供应链。
-
-標籤：特朗普、晶片、中美贸易
-
-
----
 ### 圣诞节后首个交易日 新加坡股市开盘下跌 三大银行股齐跌
 
 *2026-12-28 09:17｜甘田*
@@ -1136,11 +1132,11 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 新加坡股市在圣诞节假期后的首个交易日低开。截至星期一（12月28日）早上9时零5分，海峡时报指数跌9.62点或0.20%，报4816.08点。东京和首尔股市开盘也下跌。
 
-马来亚银行新加坡分行（Maybank Singapore） 网安事件 披露后，本地三大银行股的表现受到关注。星展集团（DBS）和华侨银行（OCBC）平开后曾短暂上扬，随后转跌；大华银行（UOB）则低开。
+马来亚银行新加坡分行（Maybank Singapore） 网络安全事件 披露后，本地三大银行股的表现受到关注。星展集团（DBS）和华侨银行（OCBC）平开后曾短暂上扬，随后转跌；大华银行（UOB）则低开。
 
 截至写稿时，星展集团跌0.10%至61.07元，大华银行跌0.26%至34.05元，华侨银行跌0.20%至24.81元。
 
-马来亚银行（新加坡）（Maybank Singapore）星期天（27日）披露，网安事件影响约1160名客户，其中138名客户的账户被未经授权转走共22万7000元。
+马来亚银行新加坡分行星期天（27日）披露，网安事件影响约1160名客户，其中138名客户的账户被未经授权转走共22万7000元。
 
 全场交易量约3051万股，交易额约3816万元；上升股65只，下跌股94只。
 
@@ -1172,7 +1168,7 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b69126c93bb7cb694e45543cf0f5ce68fdd7de8d725c433801f9ed289abf5c88?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来亚银行新加坡分行发生网安事件 138名客户损失22万7000元</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7?w=1200&ssl=1&quality=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7&q=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
 
 日本数字厅也通报，政府网站遭攻击，约30万人的个人信息可能外泄。
 
@@ -1796,6 +1792,42 @@ IHG东南亚及韩国董事经理巴拉（Vivek Bhalla）近日接受《联合�
 
 
 ---
+### 错失扩大英超榜首领先优势 阿申纳1比1战平水晶宫
+
+*2026-12-28 09:50｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/706e9867ea3ac33c6d14543459f6a029681c136c764ca2d01c21e6ae0b797901?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿申纳未能保持领先优势最终只能带走和局的一分，主帅阿特塔赛后批评球队防守松散。 （路透社）</em></p>
+
+（伦敦法新电）“炮兵” 阿申纳 （Arsenal）新加坡时间星期一（12月28日）凌晨在 英超联赛 客场以1比1战平水晶宫（Crystal Palace），错失将榜首领先优势恢复至六分的良机；面对联赛失球最多的防线，他们却在进攻端缺乏锐利度，最终付出沉重代价，主帅阿特塔（Arteta）赛后批评球队防守松散。
+
+阿申纳凭借哈弗茨（Havertz）在下半场攻入的一记存在争议的进球取得领先。然而，他们却未能全取三分。
+
+在比赛结束前10分钟，迪萨西（Disasi）抓住阿申纳防守盯人不紧的机会，以头球攻入扳平一球，从榜首球队身上获得一分。
+
+阿申纳已连续七场英超联赛未能保持零封，这是球队自2024年以来首次出现这样的情况。此外，他们在各项赛事中也已连续九场失球，是自2022年以来最差的防守纪录。
+
+两队主帅对这场比赛结果各有不满：阿特塔对球队未能守住哈弗茨带来的领先优势感到十分愤怒；水晶宫主帅弗兰克（Frank）则认为，哈弗茨的进球应该因手球在先而判无效。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/896408ee4d905095a07c2d006edd10e006808092d84f2f1ce0fa395e13874d88?w=1200&ssl=1&quality=75"></div><p align="center"><em>为蓝军包揽所有进球 佩德罗帽子戏法胜考文垂</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/628478fc4b6c47b0491823c1d424f6efd84b949a6c8d083143e8aeb3d311119b?w=1200&ssl=1&quality=75"></div><p align="center"><em>曼联两球挫森林逃离降级区 波切蒂诺力挺拉什福德成保级关键</em></p>
+
+阿特塔说：“上半场我们的表现非常出色，完全掌控了比赛。但下半场开始后，我们不断送给对手自由球，比赛踢得越来越混乱，局势也因此改变。
+
+“我们好不容易扭转局面，攻入一个精彩的进球，但随后就必须化解对方的进攻机会。我们防守做得不够好，最终让对手进球。我们必须好好反省自己。”
+
+水晶宫获得和局的一分后仍在降级区徘徊，目前他们以13分排在第19位。
+
+阿特塔继续说：“球队始终有进步的空间。如果对手表现出色、配得上这样的结果，我们也应该给予肯定。但像今天这样，在我们完全掌控比赛的情况下，却主动给对手机会，是我们必须改进的地方。”
+
+这场失分让阿申纳目前仅领先第二的 曼市 （Man City）四分。他们的领先优势逐渐缩小，在过去七场联赛中，阿申纳取得五场和局。
+
+尽管如此，阿申纳仍是英超夺冠呼声最高的球队，曼市目前正 等待针对英超财务违规指控定罪结果提出的上诉裁决 。
+
+標籤：阿申纳、英超、足球
+
+
+---
 ### 为蓝军包揽所有进球 佩德罗帽子戏法胜考文垂
 
 *2026-12-28 09:27｜联合早报*
@@ -1896,7 +1928,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c3b7be160d22a2e12a6e4690fac670e9ab290d23fd2fdf7349ea583b48f4edcd?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿申纳水晶宫英超大战在即 阿特塔：非常危险</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/68b4c302865bd549425e1a69dfc768905fa755f93e43c97356b87eb371bd70e0?w=1200&ssl=1&quality=75"></div><p align="center"><em>曼市客胜喜鹊 唐纳鲁马再犯低级失误</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68b4c302865bd549425e1a69dfc768905fa755f93e43c97356b87eb371bd70e0&q=75"></div><p align="center"><em>曼市客胜喜鹊 唐纳鲁马再犯低级失误</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a00e0a63fea65138e502ca28122a451282004cefadf4f04176d58115f9262dd0?w=1200&ssl=1&quality=75"></div><p align="center"><em>尽管本赛季数据有所下滑，但红魔队长布鲁诺·费尔南德斯依旧是球队摆脱困境的最大倚仗。（路透社）</em></p>
 
@@ -1936,7 +1968,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2764ceedc65199f7f0fa38f7e1fe3f6e5a5260c5db0b8244fc77410abcb16fe8&q=75"></div><p align="center"><em>欣谢尔伍德双响横扫富勒姆 布赖顿仍遭曼市反超排英超第三</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F87ed0f376c19a5113f2c470bad437a5223d50ef863e4147ec48cca0ee3806325&q=75"></div><p align="center"><em>红军受裁判争议所累 英超客场1比1遭赫尔市逼平</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/87ed0f376c19a5113f2c470bad437a5223d50ef863e4147ec48cca0ee3806325?w=1200&ssl=1&quality=75"></div><p align="center"><em>红军受裁判争议所累 英超客场1比1遭赫尔市逼平</em></p>
 
 这是埃泽（Eze）去年从水晶宫转会阿申纳后，再度回到老东家作战。他本赛季至今仅在英超首发五次，在左路进攻位置上阿特塔更倾向于选择索利斯（Tzolis）。
 
@@ -2000,7 +2032,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 “他们创造的机会比我们多一点。我认为我们在创造机会方面做得不够好。我们有很多球员缺阵。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F87ed0f376c19a5113f2c470bad437a5223d50ef863e4147ec48cca0ee3806325&q=75"></div><p align="center"><em>红军受裁判争议所累 英超客场1比1遭赫尔市逼平</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/87ed0f376c19a5113f2c470bad437a5223d50ef863e4147ec48cca0ee3806325?w=1200&ssl=1&quality=75"></div><p align="center"><em>红军受裁判争议所累 英超客场1比1遭赫尔市逼平</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2764ceedc65199f7f0fa38f7e1fe3f6e5a5260c5db0b8244fc77410abcb16fe8&q=75"></div><p align="center"><em>欣谢尔伍德双响横扫富勒姆 布赖顿仍遭曼市反超排英超第三</em></p>
 
@@ -2032,7 +2064,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2764ceedc65199f7f0fa38f7e1fe3f6e5a5260c5db0b8244fc77410abcb16fe8&q=75"></div><p align="center"><em>欣谢尔伍德双响横扫富勒姆 布赖顿仍遭曼市反超排英超第三</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/381c4f50f8615afdc5d797f505a4db771bda1de6e23888023d5dea901ca7918e?w=1200&ssl=1&quality=75"></div><p align="center"><em>节礼日分别做客喜鹊老虎 曼市红军期待英超二连胜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F381c4f50f8615afdc5d797f505a4db771bda1de6e23888023d5dea901ca7918e&q=75"></div><p align="center"><em>节礼日分别做客喜鹊老虎 曼市红军期待英超二连胜</em></p>
 
 “当时球传向赫尔市球员，裁判鸣哨中断比赛，于是赫尔市感到不满，随后球来到戈麦斯脚下，他站了起来。裁判慌了，于是让他离场。
 
@@ -2066,7 +2098,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 *2026-12-27 15:21｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d306ab6dbb6cc7b1a4d8b7dd9d314fe13ef099c7c0745e7fe78df1d827f00960?w=1200&ssl=1&quality=75"></div><p align="center"><em>布赖顿中场欣谢尔伍德（左四）此役梅开二度，率队在客场横扫富勒姆后，一度高居英超第二。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd306ab6dbb6cc7b1a4d8b7dd9d314fe13ef099c7c0745e7fe78df1d827f00960%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>布赖顿中场欣谢尔伍德（左四）此役梅开二度，率队在客场横扫富勒姆后，一度高居英超第二。 （路透社）</em></p>
 
 （布赖顿综合电）凭借欣谢尔伍德（Hinshelwood）的梅开二度，布赖顿（Brighton）在星期六（12月26日）的 英超 客场以4比0击败富勒姆（Fulham），全取三分后排在英超第三，目前距离少赛一轮的 阿申纳 （Arsenal）仅差四分。
 
@@ -2078,9 +2110,9 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 作为布赖顿的制胜功臣，欣谢尔伍德赛后说：“我们开局非常出色，早早取得进球让我们稳住阵脚。我们创造许多机会，高位逼抢也给对手制造不少麻烦。这是一场展现职业素养的比赛。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/68b4c302865bd549425e1a69dfc768905fa755f93e43c97356b87eb371bd70e0?w=1200&ssl=1&quality=75"></div><p align="center"><em>曼市客胜喜鹊 唐纳鲁马再犯低级失误</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68b4c302865bd549425e1a69dfc768905fa755f93e43c97356b87eb371bd70e0&q=75"></div><p align="center"><em>曼市客胜喜鹊 唐纳鲁马再犯低级失误</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3af5e160f50358505650ab2641e57986ed913277959aae117620dd57737b84d1?w=1200&ssl=1&quality=75"></div><p align="center"><em>收乌龙大礼维拉赶超利兹 升至英超第五放眼欧战席位</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3af5e160f50358505650ab2641e57986ed913277959aae117620dd57737b84d1&q=75"></div><p align="center"><em>收乌龙大礼维拉赶超利兹 升至英超第五放眼欧战席位</em></p>
 
 “每个人都清楚自己的角色和球队的战术打法。这要归功于主教练，我们很幸运拥有一些聪明的球员，他们能够胜任多个位置，今天大家做得非常好。”
 
@@ -2096,7 +2128,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 *2026-12-27 15:18｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b3d91962f7106565c2ad0068dfdc225c93c248464bbbaefad116635d77d5d98a?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb3d91962f7106565c2ad0068dfdc225c93c248464bbbaefad116635d77d5d98a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 因扎吉在离开国米后，于2025年6月以一份为期两年的合同接掌希拉尔帅位。 （路透社）
 
@@ -2112,53 +2144,15 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 帅罗攻入生涯第992球 助艾纳斯夺沙特超级杯
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/146249bd97b1b3568678e3aaf529c1d599517d0d65476642bed891d074773829?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F146249bd97b1b3568678e3aaf529c1d599517d0d65476642bed891d074773829&q=75"></div>
 
 梅开二度达助艾纳斯获胜 帅罗距千球里程碑仅个位数
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f8f9ae20993d5ecea73bbd498dcdc94a12bebdc74f399e5b95019b4d41e1c411?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff8f9ae20993d5ecea73bbd498dcdc94a12bebdc74f399e5b95019b4d41e1c411&q=75"></div>
 
 现年50岁的因扎吉在离开（Inter Milan）后，于2025年6月以一份为期两年的合同接掌了希拉尔。
 
 標籤：足球、沙特阿拉伯、罗纳尔多
-
-
----
-### 曼市客胜喜鹊 唐纳鲁马再犯低级失误
-
-*2026-12-27 14:44｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/45512af99d4f34b32eb55aaf6c6e8415e53bbca893ab7059586d9e88c76317d9?w=1200&ssl=1&quality=75"></div><p align="center"><em>曼市门将唐纳鲁马（1号）出人意料地将球直接扔给纽卡斯尔的墨菲，只能眼巴巴看着球被挑过他的头顶吊入球网。 （法新社）</em></p>
-
-（英格兰纽卡斯尔路透电） 曼市 （Manchester City）在新加坡时间星期天（12月27日）凌晨的英超联赛2比1战胜“喜鹊” 纽卡斯尔 （Newcastle），但门将唐纳鲁马（Donnarumma）再次出现荒唐失误让胜利蒙上阴影，主帅马雷斯卡（Maresca）表明，或许有必要让他暂时离开赛场避开舆论的风口浪尖。
-
-曼市在比赛第17分钟取得领先，格瓦迪奥尔（Gvardiol）送出直塞球， 哈兰德 （Haaland）拿捏完美时机冲刺后沉着破门，攻入他本赛季的第16个联赛进球。
-
-怎知道来到第41分钟，意大利国门唐纳鲁马出人意料地将球直接扔给纽卡斯尔的墨菲（Murphy），并惊恐地看着球被挑过他的头顶吊入球网。这是唐纳鲁马本赛季在各项赛事中第六次直接导致丢球的失误。
-
-在墨菲进球后重新开球几秒钟，多库（Doku）用一脚右脚弧线球高高吊入网窝，让曼市重新建立领先优势，也让曼市球迷集体松了口气。唐纳鲁马之后完成好几个关键扑救，让球队夺得最后胜利，一定程度上将功补过。
-
-马雷斯卡赛后告诉《天空体育》说：“或许我们需要考虑让他休息一下，因为你不能继续丢掉愚蠢的进球。当你以愚蠢的方式丢球时，这并不好，但在下半场他完成了一次非常好的扑救。”
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/381c4f50f8615afdc5d797f505a4db771bda1de6e23888023d5dea901ca7918e?w=1200&ssl=1&quality=75"></div><p align="center"><em>节礼日分别做客喜鹊老虎 曼市红军期待英超二连胜</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff4e0fddb340197f77b79c7758348ab737d130f2e444be54dac386603bfecbea3&q=75"></div><p align="center"><em>哈兰德双响再创英超里程碑 唐纳鲁马失误无阻曼市胜赫尔</em></p>
-
-在接受《英国广播公司》采访时被进一步追问唐纳鲁马带来的两难处境，马雷斯卡重申自己的立场。
-
-他被问及这名首席门将是否可能被收起时回答说：“是的，这种情况发生了太多次。你应该考虑改变一些东西或做点不同的事情，但今晚不是时候，因为我们想享受这场胜利。
-
-“但从明天开始我们会考虑的。（唐纳鲁马）上半场犯了巨大错误，下半场做出了巨大扑救。但再说一次，今晚我们享受胜利，明天我们开始考虑星期二（新加坡时间星期三）的比赛。”
-
-多库受访时则说：“我们是一个团队，共有11名球员。在比分变为1比1后，我们深知必须做出回应，用实际行动证明自己，而我们确实做到了。我们迅速发起进攻，进球也随之而来。
-
-“我们需要重新找回赢球的习惯。赢得这场比赛对我们而言，是一个巨大的鼓舞。”
-
-这是曼市自10月中旬以来的首场联赛客场胜利，在卫冕冠军 阿申纳 （Arsenal）星期一（28日）凌晨客场挑战水晶宫（Crystal Palace）之前，将与领头羊的差距缩小到三分。
-
-在17场比赛中积34分、排名第二的曼市，将于星期三再次客场作战，对阵埃弗顿（Everton）。
-
-標籤：曼市、英超、英超联赛
 
 
 ---
@@ -2786,6 +2780,38 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 
 ---
+### 辞去江西副省长职务一个多月后 任珠峰被查
+
+*2026-12-27 20:15｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff9a6ed1195531b53853b5658e9e2bbcfa2b91979c7005dbb9b156c6c23fc87cf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>辞去中国江西省副省长职务一个多月后，中共江西省委原常委任珠峰涉嫌严重违纪违法被查。 （互联网）</em></p>
+
+辞去中国江西省副省长职务一个多月后，中共江西省委原常委任珠峰涉嫌严重违纪违法被查。他曾因造成39人死亡的江西新余特别重大火灾事故受到党内警告处分。
+
+据央视新闻报道，中共中央纪委国家监委网站星期天（12月27日）晚通报，任珠峰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。
+
+江西省人大常委会今年11月11日召开会议，决定接受任珠峰辞去江西省副省长职务的请求。
+
+公开资料显示，现年56岁的任珠峰是四川渠县人，拥有中央财经大学经济学博士学位和伦敦商学院工商管理硕士学位。
+
+任珠峰长期在中国央企五矿集团任职，曾任五矿资本股份有限公司董事长、五矿资本控股有限公司董事长等职，2019年升任中国五矿集团副总经理、党组成员。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F13b75c0cf5838744d6794b028398a45835ee70900f91e215df561476e09cf671&q=75"></div><p align="center"><em>赣州市委书记黄喜忠任江西副省长</em></p>
+
+2021年，任珠峰从央企转战地方政坛，同年3月出任江西省副省长，八个月后跻身中共江西省委常委。
+
+任珠峰2023年初出任江西省常务副省长、省政府党组副书记，之后还曾兼任赣江新区党工委书记、江西省委金融办主任、省委金融工委书记等职。
+
+任珠峰此前曾因江西新余特别重大火灾事故被问责。
+
+2024年1月24日，江西省新余市渝水区佳乐苑临街店铺发生特别重大火灾，造成39人死亡、九人受伤。同年9月，任珠峰等三名中管干部和55名公职人员被问责。
+
+中纪委当时通报，任珠峰作为负责安全生产工作、分管人防部门和联系消防部门的省委常委、副省长，未严格落实地方党政领导干部安全生产责任制规定，对人防部门排查整顿违法地下室不力、消防部门安全整治重部署轻落实等问题失管失察，对事故发生负有重要领导责任，被给予党内警告处分。
+
+標籤：中共反腐、江西、中国政坛人事、中国政治
+
+
+---
 ### 大陆科考船在吕宋海峡海缆附近作业时间两年增近五倍
 
 *2026-12-27 20:04｜联合早报*
@@ -2978,7 +3004,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-27 16:01｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a8575ee533eaf92e981bbc66661836aa24a1b9d53a05f7b13950c1c7742da19?w=1200&ssl=1&quality=75"></div><p align="center"><em>以美国开国元勋亚历山大·汉密尔顿（Alexander Hamilton）为主角原型的百老汇音乐剧《汉密尔顿》（Hamilton），原定明年在中国大陆及香港的演出将无法如期上演。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a8575ee533eaf92e981bbc66661836aa24a1b9d53a05f7b13950c1c7742da19%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>以美国开国元勋亚历山大·汉密尔顿（Alexander Hamilton）为主角原型的百老汇音乐剧《汉密尔顿》（Hamilton），原定明年在中国大陆及香港的演出将无法如期上演。 （互联网）</em></p>
 
 以美国开国元勋亚历山大·汉密尔顿（Alexander Hamilton）为主角原型的百老汇音乐剧《汉密尔顿》（Hamilton），因未能取得必要许可，原定明年在中国大陆及香港的演出将无法如期上演。
 
@@ -3028,7 +3054,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 据悉，一家企业遭遇了“大几百万元”资金损失，其银企直联接口服务由上海一家第三方支付机构的代理商，即第四方机构提供。一名中国银联人士也证实，有第四方机构的接口被攻破。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c9403a441cf4f6929e9ed6cb18bafd1a3ba1b2baf444af0fcef372aa9c5e5a76?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国海关疑遭AI网攻 约86万旅客个资或外泄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc9403a441cf4f6929e9ed6cb18bafd1a3ba1b2baf444af0fcef372aa9c5e5a76&q=75"></div><p align="center"><em>韩国海关疑遭AI网攻 约86万旅客个资或外泄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0731497af070a1b76a8172b312ad216ad123d2691cc21d9de619d556d88d8faa&q=75"></div><p align="center"><em>专家：AI加快网安攻防 全球恐掀“漏洞海啸”</em></p>
 
@@ -3126,29 +3152,71 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 
 ---
-### 翔安机场投运前演练厦门—台北航班流程
+### 加勒比共同体愿居中调解 避免美古军事冲突
 
-*2026-12-27 12:34｜联合早报*
+*2026-12-28 07:09｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdab87dd953a5069832a61fc2352d0e6bf19eb457d1cf82d84f9359bb68c026b9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国福建厦门翔安国际机场星期六（12月26日）完成投运前第四次综合演练，首次在演练中加入厦门—台北模拟航班。 （厦门翔安机场微信公众号）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5656ddb4b7cd10e839e585c44cba7738810e9b14bdf71fcfd533922988aed469%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>加勒比共同体秘书长巴内特（中）今年8月19日在海地首都太子港举行的记者会上发言。 （法新社）</em></p>
 
-中国福建厦门翔安国际机场完成投运前第四次综合演练，首次在演练中加入厦门—台北模拟航班，测试台湾旅客出入境通关流程。
+随着外界揣测美国可能动武推翻古巴政府，加勒比共同体表示愿意居中调解，促成美国和古巴对话，避免双方爆发军事冲突。
 
-翔安机场在官方微信公众号发布，星期六（12月26日）上午组织开展投运前第四次综合演练，共模拟航班78架次、进出港旅客1万人次、托运行李6800件次。
+法新社报道，加勒比共同体（CARICOM）星期天（12月27日）发表声明说，已准备好以调解人的身份同两国政府接触，推动建设性外交进程，缓和紧张局势、避免军事冲突、缓解古巴的人道主义困境，并为古巴经济、社会和政治逐步恢复正常创造条件。
 
-据介绍，此次演练增加了厦门—台北模拟航班，检验台湾旅客出入境通关流程，涵盖了值机、海关、边检、安检、行李提取等环节。
+声明说，各成员国政府首脑对古巴人民的困境，以及军事行动可能对平民生活造成的严重影响表示关切。
 
-演练重点内容也包括飞行区作业保障，新增飞行区运行异常响应与处置科目，重点检验航空器地面运行、机坪作业保障、突发情况处置以及各驻场单位之间的协同联动能力。
+不过，圭亚那对此持保留立场，特立尼达和多巴哥则表明不参与这份声明。
 
-作为综合交通枢纽，翔安机场同步开展综合交通保障演练。现场设置大巴车120辆、小客车90辆，并组织约500辆私家车参与通行测试；同时设计约600名旅客通过地铁抵达，并经地面交通中心完成换乘，重点检验多种交通方式接驳、车辆疏导、旅客分流引导保障能力。
+拥有加勒比共同体观察员地位的墨西哥同日重申支持古巴主权。墨西哥外交部发声明说，古巴人民有权在不受外来干涉的情况下，决定自己的命运以及政治、经济和社会制度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F43b922534a5f1c2df4e7b660eff1c9362040b974bcffece900dbadeb23a6aaa0&q=75"></div><p align="center"><em>下午察：厦门翔安机场能成为两岸交流门户吗？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9c7c8dbb336e14fbc4da5b84b8a0dd772621bed02dbf16209626edb853200c44?w=1200&ssl=1&quality=75"></div><p align="center"><em>美军集结引发动武揣测 古巴誓言绝不投降</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F75574412bc45359d88d2ef6dace1a6bb19f299f7476e8fe31c3c55c1a95edc63&q=75"></div><p align="center"><em>台国安会秘书长：金厦不可能共用翔安机场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9dd3cd8fa7cbcde77efca76b109045bdaae867ca811c76bb7d35e5372a237416&q=75"></div><p align="center"><em>中国外交部吁美国停止对古巴武力威胁</em></p>
 
-翔安机场计划于明年1月21日零时起投入运营。届时，通航43年的厦门高崎机场将同步关闭。翔安机场位于厦门东南部的大嶝岛，与台湾外岛金门隔海相望，最近处相距仅约3公里。
+路透社报道，墨西哥总统辛鲍姆当天呼吁美国和古巴通过外交途径和平解决分歧，并重申坚决反对威胁使用或使用武力，包括任何军事干预。
 
-標籤：厦门、台北、机场、两岸
+美国多名民主党和部分共和党国会议员也在周末警告，未经国会批准对古巴发动袭击属违法行为，并可能使美国继今年2月与以色列联手对伊朗开战后，再次陷入代价高昂的战争。
+
+美国众议院少数党领袖杰弗里斯星期六（26日）在社交媒体X平台发文说：“美国绝不能对古巴采取军事行动。”他指任何针对古巴的军事打击都是侵略战争。
+
+共和党参议员卡西迪也指出，任何军事行动都须获得国会批准，迄今没有人尝试说明古巴为何对美国国家安全构成重大威胁。
+
+美军过去一周在加勒比海展开一系列海上和两栖演习，包括在古巴关塔那摩湾的美军海军基地附近，促使古巴加强防务准备。
+
+美国总统特朗普星期四（24日）说，他将在未来几周内决定是否对古巴采取军事行动。
+
+古巴国家主席迪亚斯-卡内尔星期天（27日）重申，美国对古巴发动军事打击缺乏正当性。“古巴对美国不构成威胁，也永远不会构成威胁。”
+
+標籤：美国、古巴、军事、冲突、调解
+
+
+---
+### 特朗普改口称不签署晶片出口管制法案 警告或引爆第三次世界大战
+
+*2026-12-28 07:02｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F420b9397b5f670bb97440f2b7eae9cb6bf25a1bfc173409df9e468532d392f7a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普（右）与中国国家主席习近平12月15日在佛罗里达州出席二十国集团（G20）峰会双边晚宴前合影。两人此次会晤及后续表态，随后成为晶片出口管制法案争议的焦点之一。 （法新社档案照片）</em></p>
+
+美国总统特朗普星期天（12月27日）改口称不会签署针对中国的晶片出口管制法案，距其此前表态将签署仅隔数日。不过，他未明确表示会否决该法案。据报道，若未遭否决，法案仍可能在年底生效。
+
+据美国新闻网站Axios披露，白宫在假期期间以特朗普名义向国会共和党议员发出讯息，警告限制晶片出口的立法可能引发第三次世界大战，甚至称中国进攻台湾已变得“不可避免”，并呼吁与参众两院议员举行紧急会议。
+
+讯息写道：“我们为什么要去招惹中国。一场字面意义上可能演变成第三次世界大战的冲突？”
+
+特朗普星期天下午也在Truth Social发表长文重申部分警告，同样未明确表态会动用否决权。他在帖文中指责相关立法破坏了美中之间“有史以来最好的关系”，称局势在短短几分钟内从和平与合作转向类似战争的状态。
+
+在晶片与台湾议题上，特朗普辩称切断对中国的晶片供应缺乏意义，因为全球几乎所有先进人工智能（AI）晶片都在台湾制造。他并指称，台湾“无论你喜不喜欢，都被所有人视为中国的一部分”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F519d962121272db0f157abcbdf7585c025b12f2ab04f4bf1e7d0428d2657178f&q=75"></div><p align="center"><em>《纽时》：美对华晶片出口管制可拉大AI优势多两个半月</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc6831b1d5c27c08115769c668e01ed6a24072de3ce8c934001e87c4882a2df1f&q=75"></div><p align="center"><em>美拟签新法收紧对华晶片出口 中国商务部：必将反制</em></p>
+
+该讯息还提到，特朗普警告，这项法案至少会导致中国对台发动突击，并促使中国发展出强大的晶片制造能力。
+
+讯息也披露，他本月在二十国集团（G20）峰会休会后曾与中国国家主席习近平共进晚餐逾三小时。特朗普称，中方原本考虑将采购美国农产品的规模几乎翻倍，也预期能够买到美国晶片，但明白不会取得英伟达Blackwell等最先进的型号。
+
+美国国会上周在英伟达相关风波后全票通过《出口管制现代化法案》，除新增晶片销售限制外，也扩大国会对美国商务部审批决定的监督。中国商务部上周五曾警告，若法案获签署，将严重扰乱全球生产与供应链。
+
+標籤：特朗普、晶片、中美贸易
 
 
 ---
@@ -3463,91 +3531,3 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 这份预算草案将先由国会辩论，然后提交给宪法监护委员会进行最终批准。
 
 標籤：伊朗、预算案、美伊冲突
-
-
----
-### 美媒揭朝鲜黑客借助AI行窃 逾1400人受害
-
-*2026-12-27 20:10｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F21c6f46c2bc47b4ba05d79da8ace92384c36df519371fd201a6b2df45347d340%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>据报道，朝鲜黑客利用虚假视讯通话诱骗受害者，盗用他们的账户及影像，进而诱骗更多人。美国联邦调查局将这项黑客行动称为“盗脸者”，至今已有超过4亿美元的加密资产遭窃取。 （示意图 / 档案照片）</em></p>
-
-（纽约讯）美国媒体调查发现，朝鲜黑客组织利用多款美国人工智能（AI）工具发动网络攻击，从诱骗受害者、编写恶意软件到筛查窃取的数据，几乎所有作案环节都有AI参与。
-
-全球最大加密货币交易所币安今年10月遭黑客窃取至少60亿美元（约78亿新元）加密资产，创下历来最大规模加密货币窃案纪录。美国联邦调查局指朝鲜黑客是幕后黑手，但朝鲜否认指控。
-
-但《华尔街日报》的调查发现，早在这起窃案发生前，另一个朝鲜黑客组织已陆续入侵至少五名币安员工，包括两名高管的电脑。
-
-该报取得与黑客行动有关的服务器数据，包括从1400多名受害者窃取的文件，以及黑客截至今年11月的一年内逾3万条网页浏览记录、搜索记录和AI对话记录。
-
-调查显示，黑客利用Gemini、Claude、ChatGPT及Grok等AI工具辅助作案。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe15321463b88e3f06c1c6b5c496d50b06cb89d60d098dc4c5610f9af8f09c90&q=75"></div><p align="center"><em>Coinbase遭黑客攻击 估计超过8000万美元资产被盗取</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7?w=1200&ssl=1&quality=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
-
-美国联邦调查局将这项黑客行动称为“盗脸者”（FaceStealer），因为黑客在诱骗受害者进行视频通话时，会暗中录制对方的影像，并用这些录像来诱骗更多人，至今已窃取超过4亿美元的加密资产。
-
-黑客窃取的资料还包括企业机密文件、私人通信记录、财务资料、护照及密码等。
-
-目前没有证据显示，这项黑客行动为10月币安窃案提供协助。不过，联邦调查局认为，两起行动都是朝鲜通过网络盗窃为军事活动筹措资金的一环。
-
-币安发言人说，公司早已知悉相关入侵事件，并及时采取补救措施，没有证据显示公司、用户或员工蒙受资金损失，也没有证据显示机构客户的资产面临风险。
-
-网络安全公司赛门铁克（Symantec）的专家塔库尔指出，黑客利用AI开发及散播恶意软件，并分析大量窃取的数据，从中寻找加密货币钱包及具有金钱价值的资料。
-
-黑客甚至开发AI工具，分析受害者的心理及社交特征，从而挑选冒充对象，扩大攻击范围。
-
-调查也发现，部分AI模型曾拒绝黑客提出的恶意请求，但黑客试图绕过平台的安全防护机制。
-
-OpenAI和Anthropic均指出，今年早些时候已关闭与这项黑客行动有关的账户。谷歌则强调，禁止利用旗下AI服务发动网络攻击。
-
-联邦调查局11月宣布已破坏相关黑客行动的网络基础设施，但《华尔街日报》调查的服务器直至12月12日才停止运作，最后一周仍新增逾50名受害者。
-
-標籤：美国、黑客、朝鲜、加密货币、人工智能
-
-
----
-### 疑似俄无人机侵入波兰领空坠毁 波军指或受乌军电子干扰
-
-*2026-12-27 20:05｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb49a672201348edc3090dfe46731a324624e896a55274adf9add6784abdec427%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄乌圣诞节停火结束后，俄军随即恢复空袭。乌克兰紧急事务部门发布的照片显示，星期六（12月26日）深夜，乌克兰执法人员在顿涅茨克州斯拉维扬斯克市遭空袭后，从瓦砾堆中救出一名居民。 （法新社）</em></p>
-
-（华沙/基辅综合电）一架疑似俄罗斯无人机侵入波兰领空后，在波兰东南部坠毁，未造成人员伤亡或财物损失。波兰军方相信，无人机可能受到乌克兰军方电子干扰而偏离航线。
-
-波兰国防部长科西尼亚克-卡梅什星期六（12月26日）在社媒平台X发文说，这架无人机在波兰东南部赫鲁别舒夫市以南约13公里处的村庄坠毁，远离建筑物。
-
-他说：“种种迹象显示，这架无人机的飞行受到乌克兰军方干扰。它在我国领空停留约两分半钟，飞行约20公里后坠毁。”
-
-他指出，波兰防空系统从一开始就追踪这架无人机，军警人员已在现场展开工作。
-
-波兰军方发言人告诉当地国营电视台，乌军看来是通过电子战手段干扰无人机的飞行路线。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be&q=75"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe870db9874ee2a01dded02148aac76379c613c910d799684769a0bd5a31d61d2&q=75"></div><p align="center"><em>圣诞停火刚结束 泽连斯基称俄动用朝鲜导弹袭基辅</em></p>
-
-波兰东南部多处响起防空警报，当局指示民众避险。北约一名官员说，北约正密切关注事态发展，并与波兰当局保持联系。
-
-芬兰政府星期五（25日）透露，芬兰军方两天前在境内击落的飞行物，极可能是一枚载有炸药的俄罗斯巡航导弹。芬兰总统斯图布说，目前没有理由相信俄罗斯蓄意攻击芬兰。
-
-芬兰国防部同天也通报，一架俄罗斯军机涉嫌于当天傍晚侵入芬兰领空。
-
-多个北约成员国的领空接连遭侵犯，引发外界担忧 俄乌战火 可能蔓延至北约成员国境内。
-
-俄乌为期48小时的圣诞节停火 结束仅约一小时，俄军就动用导弹和无人机袭击乌克兰首都基辅，造成一死13伤，部分地区断电、断水和供暖中断。
-
-乌克兰总统泽连斯基星期六说，俄军动用11枚弹道导弹和数十架喷气式无人机，袭击基辅的供电、供水和集中供暖设施，部分弹道导弹由朝鲜提供。
-
-乌克兰共有10个地区遭袭。基辅当时气温仅略高于零摄氏度，至少3000栋公寓楼供暖中断。
-
-泽连斯基批评俄罗斯总统普京蓄意破坏美国斡旋俄乌停火的努力。
-
-“普京刻意使尽一切手段让美方的外交努力失去公信力，让我国各城市和社区的民众生活苦不堪言，即使在双方商定的停火期间也不例外。”
-
-泽连斯基说，乌克兰军事情报部门已掌握的明确情报，显示俄军正为新一轮袭击做准备，可能在新年前几天发动大规模袭击。
-
-他呼吁美国更积极地维护外交努力，防止局势升级。
-
-標籤：俄乌战争、导弹、芬兰、波兰、乌克兰、俄罗斯、泽连斯基、坠毁

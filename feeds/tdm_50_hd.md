@@ -1,3 +1,19 @@
+### 經屋置換制度今起諮詢 擬優先處理T1家團增鼓勵生育評分
+
+*2026-12-28 09:44｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/32a769c5ff5ffa3b6c08c9bfd7c85d9c.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4524e2f097f25ebcfc38ff6bbd0a9a37.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 特區政府就修改《經濟房屋法》引入經屋置換制度今日 (28日)起至明年 (2027年) 2月 10日公開諮詢，為期 45 日。諮詢重點圍繞申請對象、申請條件、評分方式、定價機制及轉讓限制等，亦提出經屋申請得分表引入鼓勵生育評分因素，文本亦建議優先解決居住空間最緊迫的 T1家團需求，合資格申請人只能置換 1次。
+
+公開諮詢介紹會在房屋局總部舉行，由運輸工務司司長譚偉文及房屋局局長任利凌等主持。譚偉文致辭時表示，政府經第三方專題研究，提出首階段讓《經濟房屋法》生效後取得 T1 單位的住戶置換更大戶型，改善家團結構改變後的住屋需求。同時提出在經屋申請得分表，引入鼓勵生育評分因素，從公共房屋政策層面支援育兒家庭。
+
+首場公眾諮詢會下月 (2027年1月) 9日舉行，即日起可於專題網頁報名。 (陳嘉信 梁舒婷)
+
+
+---
 ### 居內地澳人醫保津貼元旦起擴至內地全境
 
 *2026-12-28 09:01｜澳廣視 TDM（澳門廣播電視）*
@@ -14,6 +30,10 @@
 
 *2026-12-28 09:15｜澳廣視 TDM（澳門廣播電視）*
 
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cbf29e0f74a35913b74df45eb99de984.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7bca8ff289a50ff0b01c46fba71469c8.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f96e42a25d3462a41e95ad4ec8423209.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 輕軌公司稱，由於電力系統故障，氹仔線來往媽閣站至蓮花站的列車服務暫停。蓮花站至氹仔碼頭站的列車服務維持約 15分鐘一班。石排灣線及橫琴線列車服務維持正常。 (鄭家賜 梁舒婷)
@@ -24,7 +44,7 @@
 
 *2026-12-28 09:33｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dd16c40e2b2ec63b8e2f13a68c49940c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9f7a6c70f25ff714ca36a9b04e981dc4.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 再多 5個公共停車場調整為半小時收費，分別是永寧街、何賢公園、文化中心、關閘綜合體育場館及麗都停車場，將於下月 (2027年1月) 6日起生效。輕型汽車日間每半小時收費 3元、夜間 1.5元；電單車日間 1元、夜間 0.5元。
 
@@ -78,7 +98,7 @@
 
 *2026-12-28 08:28｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/629e4aea63a9c696a6dd0b5e30b14e44.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F629e4aea63a9c696a6dd0b5e30b14e44.jpg&q=75"></div>
 
 (澳門電台消息) 英國最大流動通訊商 Vodafone指，部分數碼業務遭到網絡攻擊，有客戶的“有限資料”遭洩露，公司的通訊服務沒有受到影響。據報涉及約 2.5萬名客戶資料外洩，包括部分銀行卡資訊。
 
@@ -90,9 +110,9 @@
 
 *2026-12-28 07:53｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b9a453f53c85b28937384c38bc052360.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb9a453f53c85b28937384c38bc052360.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2f78d8745f403485a52a436c2c67d3a3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2f78d8745f403485a52a436c2c67d3a3.jpg&q=75"></div>
 
 (澳門電台消息) 黃色低溫及火災風險提示仍生效。氣象局稱，今日 (28日)天氣持續寒冷及乾燥。截至早上 7時半，大潭山監測站錄得最低溫 9.6℃。當局呼籲市民適當添衣，注意保暖，並小心防火。
 
@@ -114,7 +134,7 @@
 
 *2026-12-28 06:57｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/09331add7db784d4b2bd5d796954d527.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F09331add7db784d4b2bd5d796954d527.jpg&q=75"></div>
 
 (澳門電台消息) 烏克蘭總統澤連斯基稱，烏方首次完全使用本土研製彈道導彈，打擊俄羅斯境內目標。
 
@@ -128,7 +148,7 @@
 
 *2026-12-28 06:55｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3b13eab541492357154062cc6e510292.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3b13eab541492357154062cc6e510292.jpg&q=75"></div>
 
 (澳門電台消息) 古巴國家主席迪亞斯卡內爾強調，古巴不尋求戰爭，但也不懼怕戰爭，將捍衛國家主權和領土完整。
 
@@ -142,7 +162,7 @@
 
 *2026-12-28 00:29｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/11df0712327af15832b7679973153d92.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F11df0712327af15832b7679973153d92.jpg&q=75"></div>
 
 (澳門電台消息) 治安警公布，澳門特區成立紀念日及聖誕節 9天假期 (19至27日)，本澳各口岸出入境臨時統計數據顯示，入境旅客約 115萬人次，主要經關閘口岸、港珠澳大橋口岸及橫琴口岸通關；出境旅客則約 114.8萬人次。期內本澳各口岸出入境總人次 619.7萬，其中入境佔 309.1萬人次。
 
@@ -807,23 +827,3 @@
 (澳門電台消息) 2026橫琴馬拉松今早 (27日)在橫琴金融島中央公園起跑，吸引逾 1.8萬名選手參賽，其中澳門選手 754人。
 
 賽事設有全馬及半馬項目，賽道串聯橫琴天沐琴台、濕地公園、花海長廊等城市地標與景觀。橫琴馬拉松組織委員會表示，今年( 2026年)賽事將文商旅體融合作為重要方向，推動橫琴馬拉松由單一競技活動，向集體育、文化、旅遊、消費於一體的綜合城市節慶 IP升級。(譚偉浩 李芬艷)
-
-
----
-### 大廈外牆加裝監控指引出台 物管界促釐清執法權限
-
-*2026-12-27 15:22｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2f2c5dd77eb1f56f457f84325a101bfb.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fea161cd40c2d848b56172885eb4a7dc3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6925e1f654a5e6f82d077bf1d6be36ca.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe882753be6e9606157ed0d5e0ee7b8bc.jpg&q=75"></div>
-
-(澳門電台消息) 個人資料保護局出台大廈外牆安裝錄像系統指引，規範申請要求、鏡頭設置、私隱保障及資料安全管理。
-
-居民譚先生稱，相信大廈外牆安裝錄像設備有利追責及加強阻嚇，但安裝角度應避免拍攝到屋內，亦要加強與住戶溝通；林婆婆稱，時有聽聞墜物事件，應加強相關行為的刑事追責；黃女士則稱，只要錄像資料僅用於事件追責，並做好保密，她支持外牆安裝錄像設備。
-
-物管業商會理事長薛婉娜表示，業界對新指引持正面態度，認為可增加阻嚇力、助力警方取證及釐清物管責任。但她認為，部分“三無大廈”缺乏業主會，或業主對分攤費用意見不一，或導致計劃難以推進。薛婉娜又稱，不少業主誤以為安裝監控便可隨時翻查紀錄、追蹤所有墮物，但法律並不允許隨意翻查，監控亦受角度、光線等因素限制，促請當局加強社區宣傳及支援。物管公司將針對前線保安及系統管理人員開展專項培訓等。 (譚偉浩 郭錦冰 雷翠雲)

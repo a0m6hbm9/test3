@@ -24,8 +24,6 @@
 
 安华在面子书专页发文说：“双方也聚焦探讨如何为了人民福祉，以及实现沙巴的愿景而加强联邦与州政府之间的合作。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F547ed40aa122fee3dc5a8ec5bda0fa016b30c263b613f-medium&q=75"></div>
-
 標籤：安华明日入宫觐见元首 · 今晤哈芝芝谈加强合作、news malaysia
 
 
@@ -138,7 +136,7 @@
 
 除了亨利吉聂，砂民进党两名资深领袖拿督斯里黄顺舸及佐尼戈拉容也在11月23日宣布退党。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F547ed40aa122fee3dc5a8ec5bda0fa016b30c263b613f-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5574fb99f23ae1234d504f8679ca912b6b30d1bc0a054-medium&q=75"></div>
 
 標籤：亨利吉聂辞砂民进党署理主席职、news malaysia
 
@@ -146,17 +144,9 @@
 ---
 ### 帆船藏230公斤疑似可卡因 · 4大马人遭中国执法当局扣留
 
-*2026-12-27 17:16*
+*2026-12-27 17:16｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-普通新闻
-
-27/12/2026 05:16 PM
+帆船藏230公斤疑似可卡因 · 4大马人遭
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc77b074fd313ca8d3f341c5caae8922f5f2670459b269&q=75"></div>
 
@@ -184,59 +174,25 @@ APMM总监拿督莫哈末罗斯里说，被逮捕的人士年龄介于20至28岁
 
 “在处理这类受到高度关注的案件时，我们的首要任务是确保每一项行动以专业及协调一致的方式展开，并遵循法律和国际合作框架。”
 
-KEYWORDS
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5574fb99f23ae1234d504f8679ca912b6b30d1bc0a054-medium&q=75"></div>
 
-3h ago
+標籤：帆船藏230公斤疑似可卡因 · 4大马人遭中国执法当局扣留、news malaysia
 
-2h ago
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F547ed40aa122fee3dc5a8ec5bda0fa016b30c263b613f-medium&q=75"></div>
+---
+### 安华就雪州政局发展觐见雪苏丹
 
-5h ago
+*2026-12-27 15:46｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F547ed40aa122fee3dc5a8ec5bda0fa016b30c263b613f&q=75"></div>
 
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+（吉隆坡27日马新社讯）首相拿督斯里安华觐见雪兰莪苏丹沙拉弗丁，就雪州当前局势及州政府权力更迭事宜，征询殿下的意见。
 
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+安华今日在面子书发文，祈愿殿下时刻蒙受真主的恩泽与庇佑。
 
-PORTAL KERJAYA BERNAMA
+“祈求真主赐予殿下恩泽与庇佑，赐予殿下健康，并继续享有尊荣与威望。殿下万岁！”
 
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2652376#) helpdesk[at]bernama.com
-
-Post
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
+標籤：安华就雪州政局发展觐见雪苏丹、news malaysia
 
 
 ---
@@ -294,17 +250,7 @@ EOSB指出，有关水灾情况及车站通道的最新进展，将在东铁官�
 ---
 ### “我照亮你”倒数6天 · 各界名人亮相新年游行
 
-*2026-12-27 14:52*
-
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-普通新闻
-
-27/12/2026 02:52 PM
+*2026-12-27 14:52｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F94f01fa2fdfe9ae52de0f4533b2939a86b30887bbbfb0&q=75"></div>
 
@@ -318,47 +264,55 @@ EOSB指出，有关水灾情况及车站通道的最新进展，将在东铁官�
 
 他提到，2027年度的“我照亮你”活动则有来自不同领域的多名我国杰出人物出席，包括杨紫琼、乐坛天后拿督斯里茜蒂诺哈丽莎、壁球传奇拿督妮科大卫、羽球名将拿督李宗伟、残奥羽球金牌得主谢儮好、高塔竞速世界冠军苏为庆、2026年世界小姐季军塔努希雅，以及摇滚天后艾拉。
 
-KEYWORDS
+標籤：“我照亮你”倒数6天 · 各界名人亮相新年游行、news malaysia
 
-16h ago
 
-15h ago
+---
+### 我国5年通报1293宗土崩·极端天气加剧斜坡失稳
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
+*2026-12-27 10:12｜BERNAMA*
 
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+我国5年通报1293宗土崩·极端天气加剧
 
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1e327c31ddea229ad8ec5c8b7a47a9a263a6ca432efcc&q=75"></div>
 
-PORTAL KERJAYA BERNAMA
+（吉隆坡27日马新社讯）消拯局总监拿督斯里诺希山指出，我国正面临日益严峻的土崩问题，从2021年至2026年9月期间，全国通报1293宗土崩事故，其中今年首9个月已发生84宗。
 
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+他向马新社说，更令人担忧的是，由公共工程局斜坡工程组制定的斜坡危险与风险地图（PBRC）显示，全国有超过1572个地点被列为处于关键级别的高风险地点，亟需采取缓解措施。
 
-Close
+“消拯局对此高度关注，因为现阶段高强度降雨显著加剧斜坡结构失稳的风险，其潜在影响可能远比过去十年更为严重。”
 
-Para Pelanggan Yang Dihormati,
+他说，土崩事故在2021年12月明显激增，主要是当时发生的大规模水灾摧毁许多公共基础设施，尤其是在乌鲁冷岳和文冬，随后隔年发生的峇冬加里土崩悲剧更造成31人丧命。
 
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+诺希山补充，这与2023年的事故模式有所不同，当年一系列土崩事故频频发生在市中心及主要道路地区，包括马来西亚反贪污学院（MACA）及武吉东姑一带。
 
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+然而，自2024年以来，土崩事故则主要集中在道路斜坡结构失稳，包括沙巴兰瑙、云顶高原及槟城垄尾路段，不仅导致主要道路关闭，也造成人命伤亡。
 
-Maklum balas yang diberikan adalah SULIT.
+“根据消拯局的经验及行动记录，土崩风险地区通常具有一些共同特征，包括斜坡及丘陵地形，尤其是涉及开发活动、道路建设或土地开挖的地点。
 
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+“此外，也包括发展迅速的地区，以及排水系统不完善、阻塞或缺乏妥善维护的地点，尤其是在东北季候风来临前。”
 
-Sila klik pautan berikut:
+诺希山指出，气候的不确定性、东北季候风期间持续强降雨导致土壤含水量增加，以及降雨模式和强度的变化，都是加剧土崩风险的因素。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
+他说，该局旗下的特别策略行动及救援队（STORM）、搜救犬组（K9），以及救援机械和后勤资产也已做好准备，随时可在紧急情况下出动。
 
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+他提醒居住在高风险地区的居民保持警惕，留意土崩发生前的预警迹象，包括地面或墙壁出现新裂缝、树木或电线杆突然倾斜，以及河水或沟渠的水色从清澈转为混浊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
+“持续强降雨期间，应避免在陡峭的河岸或山坡地区进行任何活动。最重要的是，一旦当局发出疏散指示，必须立即遵从。
 
-Malaysian National News Agency
+“切勿等到情况变得危险才撤离，因为土崩可能在瞬间发生，而且往往毫无预警。”
 
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+另一方面，针对降雨模式的变化，气象局总监莫哈末希山博士则指出，过去25年的降雨数据分析显示，吉隆坡及巴生谷的降雨强度呈逐渐增强趋势。
 
-[[click here]](https://bernama.com/man/news.php?id=2652267#) helpdesk[at]bernama.com
+他接受马新社访问时说，根据卫星降雨数据与雨量测量站数据整合分析所得的结果，涵盖5个时期，即2001年至2005年、2006年至2010年、2011年至2015年、2016年至2020年，以及2021年至2025年，显示在下午2时至晚上8时之间的降雨量增幅更为明显。
+
+他说，过去10年的降雨数据分析显示，我国包括梳邦及周边地区，暴雨伴随雷暴的强度和发生频率均呈上升趋势。
+
+“气候变化的影响在全球各地随处可见，马来西亚也不例外。极端天气事件增加，包括高强度暴雨，日益受到关注……然而，降雨模式、频率及强度，仍因地点和时间而异。”
+
+根据政府间气候变化专门委员会（IPCC）的全球气候模型预测，未来极端降雨事件如雷暴，可能变得更加频繁及强烈。
+
+標籤：我国5年通报1293宗土崩·极端天气加剧斜坡失稳、news malaysia
 
 
 ---
@@ -416,21 +370,45 @@ Rapid Kl跨年夜延长公交时间·部分巴士
 
 
 ---
+### 马银行新加坡网络安全事故·138客户22.7万新元被转走
+
+*2026-12-28 09:47｜BERNAMA*
+
+马银行新加坡网络安全事故·138客户22.
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e81c9e2279e4d3b92fe50ea27e3688176b31bfa54a32d?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡28日马新社讯）马银行新加坡网上银行服务发生网络安全事故，约1160名客户受未经授权活动影响，其中138名客户的资金遭未经授权转账，涉及金额达22万7000新元（约72万6600令吉）。
+
+马银行新加坡昨日发文告指出，银行于12月24日发现部分个人客户账户出现异常活动及交易，并立即采取预防措施，暂停Maybank2u SG网上银行服务。
+
+“马来亚银行新加坡正处理一起影响Maybank2u SG网上银行平台的网络安全事件。自2026年12月25日起，该平台访问权限已受到限制。手机银行、银行卡及自动提款机服务仍可使用。”
+
+该银行指出，已与账户受影响的客户取得联系，并将对因这起事件而遭未经授权转账的客户作出赔偿。
+
+该银行补充，在审查其安全保障措施的同时，该银行业与新加坡金融管理局（MAS）、新加坡网络安全局（CSA）及新加坡警方合作调查此事。
+
+马来亚银行新加坡也对所有个人及企业客户的转账限额作出临时调整，以加强各类线上转账的安全保障，包括FAST即时转账、PayNow、电汇、PayNow跨境转账及DuitNow扫码付款服务，同时加强诈骗及安全监控措施。
+
+“客户仍可通过Maybank2u SG手机银行应用程式安全使用银行及支付服务，惟交易限额已作临时调整。扣账卡、信用卡、自动提款机及自助服务终端也维持运作。”
+
+该银行指出，未来数日可能进一步推出额外安全与验证措施，以加强保障，并会尽可能提前通知客户。
+
+“我们理解此次服务中断为客户带来的不便与担忧，并向客户致歉。保障客户资金及资料安全，始终是银行的首要任务。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5574fb99f23ae1234d504f8679ca912b6b30d1bc0a054-medium&q=75"></div>
+
+標籤：马银行新加坡网络安全事故·138客户22.7万新元被转走、news malaysia
+
+
+---
 ### 安华回顾2026年外交成果 · 大马在国际舞台发挥作用
 
-*2026-12-21 18:19*
+*2026-12-21 18:19｜BERNAMA*
 
-|
+安华回顾2026年外交成果 · 大马在国际
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-国际
-
-21/12/2026 06:19 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F41dea0de9f0efee85dfd49ac963cd5716ab2504475b13&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/41dea0de9f0efee85dfd49ac963cd5716ab2504475b13?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）回顾2026年，马来西亚继续巩固与各友好国家的友谊，探索及发掘新的经济合作领域，并在国际舞台上致力维护世界和平与公正。
 
@@ -450,65 +428,15 @@ Rapid Kl跨年夜延长公交时间·部分巴士
 
 安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
 
-KEYWORDS
-
-16h ago
-
-15h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2650453#) helpdesk[at]bernama.com
+標籤：安华回顾2026年外交成果 · 大马在国际舞台发挥作用、news malaysia
 
 
 ---
 ### 7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓
 
-*2026-12-16 18:53*
+*2026-12-16 18:53｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-国际
-
-16/12/2026 06:53 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2000c529cc57fbaa88d7762a474ca0746b226da51743a&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2000c529cc57fbaa88d7762a474ca0746b226da51743a?w=800&ssl=1&quality=75"></div>
 
 （拿笃16日马新社讯）上周在丹绒巴都海岸落网的7名持械菲律宾籍男子，今日在地庭和推事庭面对各项控罪。
 
@@ -540,103 +468,7 @@ Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysi
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
 
-KEYWORDS
-
-16h ago
-
-15h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2648887#) helpdesk[at]bernama.com
-
-Post
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
-
-
----
-### 印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒
-
-*2026-12-14 19:57｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F34f769992580158f3ad060b9673e83436b1fd9900384f&q=75"></div>
-
-（雅加达14日马新社讯）印尼警方捣破两个大型毒品贩运集团，涉及的资金交易额高达4兆5200亿印尼盾（约10亿2000万令吉）。
-
-印尼国家警察总长苏尤迪阿里奥将军指出，这两个集团涉嫌与马来西亚的毒品供应商有关联，警方也已确认一名化名“G”的大马公民，怀疑他向东爪哇的集团供应冰毒。
-
-他今日召开记者会说，警方在上述行动中一共逮捕30名嫌犯，当中没有一名是大马人，另外也起获涉嫌用以洗黑钱活动的资产。
-
-他说，这两个集团分别在东爪哇省和东加里曼丹省运作，多年来建立有系统的毒品贩运及财务管理网络，调查也显示，警方人员可能涉及其中。
-
-他说，印尼警方一直与大马警方展开联合行动及交换情报，包括有关往返印尼或大马的嫌犯资料，这反映两国执法机构之间的良好关系。
-
-他说，在持续进行的跨境合作框架下，印尼警方预计将在大马警方代表团近期访问印尼期间，与大马皇家警察部队讨论这两个集团，以及另一起与毒品有关的案件。
-
-警方也在记者会上安排嫌犯露面，包括涉嫌为东加里曼丹毒枭的莫哈末法杜拉曼，以及展示各类起获的资产。
-
-在30名嫌犯中，26人涉及法杜拉曼的贩毒网络，其中包括数名囚犯；另有4人因涉及东爪哇的贩毒集团而被捕。
-
-自警方周六宣布捣破上述集团以来，涉及法杜拉曼网络的嫌犯人数，已从22人增加至26人。
-
-单单是从法杜拉曼网络起获的资产，就包括22辆汽车、7辆摩托车、重型机械、位于旅游胜地峇厘岛的一栋别墅、28亿8000万印尼盾（65万2464令吉）现金、1000美元（4174令吉）及4公斤黄金。
-
-苏尤迪说，相信大部分毒品已被分销，销售所得则转化为资产，这是大型毒品贩运集团的特征。
-
-提到东爪哇的贩毒集团，他说，该集团涉嫌由马都拉岛邦卡兰的一名村长幕后操纵，并利用一家铁材贸易公司作为非法活动的掩护。
-
-他说，在2018至2025年期间，通过该公司银行账户进行的交易额高达1兆5700亿印尼盾（约3亿5568万令吉），这些资金就这样与商业收入混合，使其看起来像是合法收益。
-
-他还说，当局援引洗黑钱相关的法律条文，起获价值4000亿印尼盾（9062万令吉）的资产。
-
-另外，苏尤迪说，相信东加里曼丹的贩毒集团在2022至2026年8月期间分销了1.68吨冰毒，在2020至2026年期间的金融交易额，则高达2兆9500亿印尼盾（6亿6832万令吉）。
-
-他说，法杜拉曼于2016年开始担任停车场看守员，之后涉嫌在该省首府沙马林达设立6个毒品分销中心，该集团每月拨出1亿5000万印尼盾（3万3983令吉）分发给当地居民，相信是为了在当地社区建立影响力。
-
-“有些人把法杜拉曼视为罗宾汉式人物，因为他向居民分发钱财，但这种看法是错误的。他分发的钱来自毒品活动，而这些活动正在摧毁居民本身的健康、未来和家庭。”
-
-调查也显示，警方人员可能涉及泄露执法行动计划、协助毒品运送，以及在监狱内进行毒品分销活动。
-
-苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
-
-標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
+標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
 
 ---
@@ -662,15 +494,7 @@ Post
 ---
 ### 旺罗斯迪辞去MPUPK特别顾问职
 
-*2026-12-22 18:00*
-
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-22/12/2026 06:00 PM
+*2026-12-22 18:00｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360&q=75"></div>
 
@@ -686,79 +510,15 @@ Post
 
 巫统主席拿督斯里阿末扎希博士昨晚指出，巫统最高理事会会议一致拒绝接受任何内阁职位委任，包括副首相职、部长及副部长，以及任何政治委任职位。
 
-KEYWORDS
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0014659d99c8767a227a4e5375f1a036b2e444996af6-medium&q=75"></div>
-
-14h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium&q=75"></div>
-
-15h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F19322c714bee60d586778f41bcd646236b2e20e4e7788-medium&q=75"></div>
-
-16h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2650799#) helpdesk[at]bernama.com
-
-Post
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
+標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
 
 
 ---
 ### 携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力
 
-*2026-11-25 17:56*
+*2026-11-25 17:56｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-党团文告
-
-25/11/2026 05:56 PM
+携手UNIMAS办青年理财嘉年华 · 保诚：
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F46657878f37630e42606fa69b76768c06b06b01eec88f&q=75"></div>
 
@@ -790,47 +550,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 本次嘉年华由保诚保险与砂拉越马来西亚大学（UNIMAS）联办，并获得瀚亚投资、国民信托基金公司（ASNB）、艾芬银行、砂拉越进步阵线（AZAM），及砂拉越经济发展机构（SEDC）的支持。
 
-KEYWORDS
-
-16h ago
-
-15h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2639364#) helpdesk[at]bernama.com
+標籤：携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力、news malaysia
 
 
 ---
@@ -1124,11 +844,59 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 
 ---
+### 印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒
+
+*2026-12-14 19:57｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/34f769992580158f3ad060b9673e83436b1fd9900384f?w=800&ssl=1&quality=75"></div>
+
+（雅加达14日马新社讯）印尼警方捣破两个大型毒品贩运集团，涉及的资金交易额高达4兆5200亿印尼盾（约10亿2000万令吉）。
+
+印尼国家警察总长苏尤迪阿里奥将军指出，这两个集团涉嫌与马来西亚的毒品供应商有关联，警方也已确认一名化名“G”的大马公民，怀疑他向东爪哇的集团供应冰毒。
+
+他今日召开记者会说，警方在上述行动中一共逮捕30名嫌犯，当中没有一名是大马人，另外也起获涉嫌用以洗黑钱活动的资产。
+
+他说，这两个集团分别在东爪哇省和东加里曼丹省运作，多年来建立有系统的毒品贩运及财务管理网络，调查也显示，警方人员可能涉及其中。
+
+他说，印尼警方一直与大马警方展开联合行动及交换情报，包括有关往返印尼或大马的嫌犯资料，这反映两国执法机构之间的良好关系。
+
+他说，在持续进行的跨境合作框架下，印尼警方预计将在大马警方代表团近期访问印尼期间，与大马皇家警察部队讨论这两个集团，以及另一起与毒品有关的案件。
+
+警方也在记者会上安排嫌犯露面，包括涉嫌为东加里曼丹毒枭的莫哈末法杜拉曼，以及展示各类起获的资产。
+
+在30名嫌犯中，26人涉及法杜拉曼的贩毒网络，其中包括数名囚犯；另有4人因涉及东爪哇的贩毒集团而被捕。
+
+自警方周六宣布捣破上述集团以来，涉及法杜拉曼网络的嫌犯人数，已从22人增加至26人。
+
+单单是从法杜拉曼网络起获的资产，就包括22辆汽车、7辆摩托车、重型机械、位于旅游胜地峇厘岛的一栋别墅、28亿8000万印尼盾（65万2464令吉）现金、1000美元（4174令吉）及4公斤黄金。
+
+苏尤迪说，相信大部分毒品已被分销，销售所得则转化为资产，这是大型毒品贩运集团的特征。
+
+提到东爪哇的贩毒集团，他说，该集团涉嫌由马都拉岛邦卡兰的一名村长幕后操纵，并利用一家铁材贸易公司作为非法活动的掩护。
+
+他说，在2018至2025年期间，通过该公司银行账户进行的交易额高达1兆5700亿印尼盾（约3亿5568万令吉），这些资金就这样与商业收入混合，使其看起来像是合法收益。
+
+他还说，当局援引洗黑钱相关的法律条文，起获价值4000亿印尼盾（9062万令吉）的资产。
+
+另外，苏尤迪说，相信东加里曼丹的贩毒集团在2022至2026年8月期间分销了1.68吨冰毒，在2020至2026年期间的金融交易额，则高达2兆9500亿印尼盾（6亿6832万令吉）。
+
+他说，法杜拉曼于2016年开始担任停车场看守员，之后涉嫌在该省首府沙马林达设立6个毒品分销中心，该集团每月拨出1亿5000万印尼盾（3万3983令吉）分发给当地居民，相信是为了在当地社区建立影响力。
+
+“有些人把法杜拉曼视为罗宾汉式人物，因为他向居民分发钱财，但这种看法是错误的。他分发的钱来自毒品活动，而这些活动正在摧毁居民本身的健康、未来和家庭。”
+
+调查也显示，警方人员可能涉及泄露执法行动计划、协助毒品运送，以及在监狱内进行毒品分销活动。
+
+苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
+
+標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
+
+
+---
 ### 加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
 
 *2026-12-14 16:23｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡14日马新社讯）首相拿督斯里安华悼念享年88岁的加拿大前总理保罗马丁，缅怀这名坚守原则的政治家，以及在自己身陷囹圄期间一直给予支持的挚友。
 
@@ -1146,19 +914,9 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 ---
 ### 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-*2026-12-14 16:24*
+*2026-12-14 16:24｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-国际
-
-14/12/2026 04:24 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4f12369e444e0c33b14c923623e28b315ea143b30066c?w=800&ssl=1&quality=75"></div>
 
 （伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
 
@@ -1166,47 +924,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
 
-KEYWORDS
-
-16h ago
-
-15h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2647857#) helpdesk[at]bernama.com
+標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
 
 ---
@@ -1214,7 +932,7 @@ Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysi
 
 *2026-12-12 12:13｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=800&ssl=1&quality=75"></div>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
@@ -1244,7 +962,7 @@ Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysi
 
 *2026-12-11 18:07｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
@@ -1284,7 +1002,7 @@ Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysi
 
 *2026-12-12 09:14｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -1303,98 +1021,6 @@ Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysi
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
 
 標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
-
-
----
-### 安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克
-
-*2026-12-11 12:47*
-
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-国际
-
-11/12/2026 12:47 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div>
-
-（布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
-
-安华今日与拉赫蒙召开联合记者会时说，拉赫蒙提醒他，本身已三度访马，而大马至今尚未回访这个中亚国家。
-
-“所以，作为朋友、作为兄弟，我当然欣然接受邀请，也会尽量安排在明年初访问塔吉克这个伟大的国家。”
-
-安华指出，塔吉克在伊斯兰文明中占有独特地位，历史上对知识、文化及学术发展作出重大贡献，也曾涌现多名杰出的伊斯兰学者。
-
-“如今，我认为这对大马具有战略意义，也将惠及两国。”
-
-较早前，拉赫蒙在首相署出席官方欢迎仪式，为其为期3天的正式访马行程揭开序幕。
-
-这是拉赫蒙第3度访马，他于2003年来马展开工作访问，并于2014年对我国展开国事访问。
-
-2025年，马来西亚与塔吉克斯坦的双边贸易总额增至7200万令吉（1690万美元）。
-
-大马对塔吉克斯坦的出口总额为7190万令吉（1690万美元），进口额则为10万令吉（3万1000美元）。
-
-主要出口项目包括棕油及棕油类农产品、可可制品、木制家具，以及法定纸币印制服务。
-
-塔吉克是大马在全球范围内的第151大贸易伙伴，同时也是大马在中亚地区的第5大贸易伙伴、出口目的地及进口来源地。
-
-另一方面，安华在首相官邸设官方午宴款待拉赫蒙。
-
-出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
-
-KEYWORDS
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=800&ssl=1&quality=75"></div>
-
-32m ago
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=800&ssl=1&quality=75"></div>
-
-1h ago
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2646732#) helpdesk[at]bernama.com
 
 
 ---
@@ -1506,13 +1132,15 @@ SOURCE: YYForce Inc.
 ---
 ### Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedestal 注册临床试验
 
-*2026-12-18 18:24*
+*2026-12-18 18:24｜BERNAMA*
 
-_Zolucatetide 是首个且唯一直接靶向 β-catenin:TCF 相互作用的抑制剂，有望成为首款直接靶向硬纤维瘤致病驱动因子的治疗药物_
+Parabilis Medicines 启动 Zolucatetide 治疗硬
 
-_PEDESTAL 试验基于 1/2 期研究数据开展，据这些数据显示，在 32 周时间节点上，客观缓解率达到 72.2%，且安全性和耐受性表现良好；3 期试验主要结果预计于 2029 年公布_
+Zolucatetide 是首个且唯一直接靶向 β-catenin:TCF 相互作用的抑制剂，有望成为首款直接靶向硬纤维瘤致病驱动因子的治疗药物
 
-_Zolucatetide 进入注册临床开发阶段，标志着重大科学里程碑的到来_ _——_ _三十余年来一直被认为无成药性的靶点终于有望开发出治疗药物_
+PEDESTAL 试验基于 1/2 期研究数据开展，据这些数据显示，在 32 周时间节点上，客观缓解率达到 72.2%，且安全性和耐受性表现良好；3 期试验主要结果预计于 2029 年公布
+
+Zolucatetide 进入注册临床开发阶段，标志着重大科学里程碑的到来 —— 三十余年来一直被认为无成药性的靶点终于有望开发出治疗药物
 
 马萨诸塞州剑桥市, Dec 18 (Bernama) -- Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致力于攻克素来无成药性的靶点，为重疾患者开发卓越药物。该公司今日宣布启动 PEDESTAL 试验，这是其首个全球 3 期注册临床试验，旨在评估 zolucatetide 对硬纤维瘤患者的疗效。Zolucatetide 是该公司的核心在研 Helicon® 药物，也是首个且唯一直接抑制 β-catenin:TCF 相互作用（这一相互作用此前极难靶向）的药物。
 
@@ -1530,11 +1158,7 @@ Zolucatetide 还表现出良好的安全性和耐受性特征，治疗相关不�
 
 Zolucatetide 已获得 FDA 授予的用于治疗硬纤维瘤的快速通道资格和罕用药资格。1/2 期试验目前仍在进行中，研究人员正持续对硬纤维瘤患者进行随访，并评估 zolucatetide 在其他由 Wnt/β-catenin 信号通路异常驱动的疾病中的疗效，这些疾病包括家族性腺瘤性息肉病 (FAP)、造釉细胞型颅咽管瘤 (ACP)、肝细胞癌 (HCC) 以及多种其他类型的肿瘤。
 
-关于硬纤维瘤
-
 硬纤维瘤是起源于结缔组织的局部浸润性软组织肿瘤，具有侵袭性且易复发，常导致慢性疼痛、活动受限、身体畸形和器官功能障碍。据估计，仅在美国就有约 30,000 名硬纤维瘤患者，其中约 11,000 人正在接受积极治疗；放眼全球，巨大的治疗需求亟待满足。硬纤维瘤通常发生于年轻人，以女性为主，许多患者需要长期或间歇性治疗。Wnt/β-catenin 通路激活突变是硬纤维瘤的致病驱动因子，但目前尚无获批疗法能够直接靶向该疾病的潜在生物学机制。
-
-关于 Zolucatetide
 
 Zolucatetide 是一款处于研究阶段的同类首创药物，也是目前唯一能够直接抑制 β-catenin 与 T 细胞因子 (TCF) 家族转录因子之间相互作用的药物。这种相互作用已被基因研究证实是多种癌症及其他严重疾病的驱动因子，但长期以来一直被认为是无成药性的靶点。Zolucatetide 依托 Parabilis 公司的 Helicon® 肽平台开发，旨在通过直接靶向 Wnt/β-catenin 通路中的关键下游节点——β-catenin，阻止致病基因的激活。该方法有望解决 Wnt/β-catenin 信号通路异常问题，而不受导致通路激活的上游 APC 或 β-catenin 突变的影响，从而有可能克服针对该通路更上游环节的治疗方法所存在的一项关键局限。
 
@@ -1544,8 +1168,6 @@ Zolucatetide 的疗效目前正在接受一项 1/2 期临床试验 ( NCT05919264
 
 Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致力于攻克长期被认为无成药性且具有重要生物学意义的靶点，为重疾患者开发卓越药物。该公司开创了一类新型 α-螺旋肽——Helicons®，能够调节传统药物历来无法触及的细胞内蛋白。该公司的核心在研药物 zolucatetide 是首个且唯一直接抑制 β-catenin:TCF 相互作用的药物。这种相互作用是 Wnt/β-catenin 通路的核心节点，数十年来一直令药物研发人员束手无策。目前对 zolucatetide 疗效开展评估的研究项目包括一项针对硬纤维瘤的 3 期临床试验，以及一项针对多种其他 Wnt/β-catenin 驱动型疾病（包括家族性腺瘤性息肉病 (FAP)、造釉细胞型颅咽管瘤 (ACP)、肝细胞癌 (HCC) 以及其他罕见和常见实体瘤适应症）的 1/2 期临床试验。除 zolucatetide 外，Parabilis 还在推进后续的 β-catenin 降解剂项目，并继续开发基于 Helicon 平台、针对其他难以攻克靶点的项目，包括前列腺癌中的 ERG 和变构 ARON。公司相信，这些药物有望为患者的生活带来重大改变。如需了解更多信息，请浏览 www.parabilismed.com 或在 LinkedIn 上关注我们。
 
-前瞻性陈述
-
 本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的“前瞻性陈述”。除历史事实外，所有陈述均为前瞻性陈述。这些陈述包括但不限于关于以下内容的明示或暗示陈述：zolucatetide 治疗硬纤维瘤的 PEDESTAL 3 期临床试验的设计、受试者招募、开展情况及时间安排（包括预计于 2029 年公布的主要试验结果）；我们与美国 Food and Drug Administration (FDA) 就注册临床开发的剂量和给药方案、试验设计和主要终点进行的沟通；zolucatetide 正在进行的 1/2 期试验，包括对受试者的持续随访；zolucatetide 的潜在治疗获益、安全性、耐受性和差异化优势，以及其扩大潜在获益患者群体的潜力；快速通道资格和罕用药资格的潜在益处；zolucatetide 在其他适应症（包括 FAP、ACP、HCC 和其他 Wnt 驱动型肿瘤）中的开发；我们的战略、计划和目标。
 
 “预期”、“相信”、“继续”、“可能”、“估计”、“期望”、“打算”、“或许”、“计划”、“潜在”、“预测”、“预计”、“应该”、“目标”、“将”、“会”等词和类似的表达方式旨在识别前瞻性陈述，尽管并非所有前瞻性陈述都包含这些识别词。
@@ -1554,7 +1176,11 @@ Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致
 
 如需进一步了解这些风险及其他相关风险，请参阅我们截至 2026 年 9 月 30 日的季度报告（10-Q 表格）中的“Risk Factors”章节，以及我们随后向美国证券交易委员会提交的文件。本新闻稿中包含的任何前瞻性陈述仅代表截至本新闻稿发布之日的情况。除非法律要求，无论是由于新信息、未来事件或其他原因，我们均不承担更新或修改任何前瞻性陈述的义务。
 
-联系人
+投资者联系人 Kristen Kelleher investors@parabilismed.com
+
+SOURCE: Parabilis Medicines, Inc.
+
+標籤：news malaysia
 
 
 ---

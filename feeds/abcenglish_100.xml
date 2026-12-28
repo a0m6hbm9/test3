@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-28T01:21:52+00:00</updated>
+  <updated>2026-12-28T02:00:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/quick-and-easy-meals-to-clear-out-the-fridge/107484658</id>
+    <title>Four flexible meals that will help clear out your fridge</title>
+    <updated>2026-12-28T02:00:00+00:00</updated>
+    <author>
+      <name>Anna Chisholm</name>
+    </author>
+    <content type="html"><![CDATA[<p>If you are desperate for fridge space, have leftovers to finish before travelling or looking for a meal you can scrape together without shopping, these options will help.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/quick-and-easy-meals-to-clear-out-the-fridge/107484658"/>
+    <summary>If you are desperate for fridge space, have leftovers to finish before travelling or looking for a meal you can scrape together without shopping, these options will help.</summary>
+    <category term="Recipes"/>
+    <published>2026-12-28T02:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/not-the-bee-s-knees-diamonds-embrace-underdogs-tag/107540222</id>
+    <title>'Not the bee's knees': Diamonds embrace underdogs tag</title>
+    <updated>2026-12-28T01:49:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Kiera Austin says disappointment from failing to make the final at the Commonwealth Games has turned into determination as the Diamonds chase another World Cup.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/not-the-bee-s-knees-diamonds-embrace-underdogs-tag/107540222"/>
+    <summary>Kiera Austin says disappointment from failing to make the final at the Commonwealth Games has turned into determination as the Diamonds chase another World Cup.</summary>
+    <category term="Netball"/>
+    <category term="Sport"/>
+    <published>2026-12-28T01:49:23+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/man-charged-over-death-of-marilee-burt-1970/107540228</id>
     <title>Man charged over 1970 killing of teenage girl in Colorado</title>
@@ -56,18 +82,17 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/vic-fire-danger-catastrophic-wimmera-mallee-bans-parks-closures/107540004</id>
-    <title>Parks closed, trains and buses cancelled as Victoria prepares for catastrophic fire danger</title>
+    <title>Parks closed, trains cancelled as Vic prepares for catastrophic fire danger</title>
     <updated>2026-12-27T23:35:09+00:00</updated>
     <author>
       <name>Tyrone Dalton</name>
     </author>
-    <content type="html"><![CDATA[<p>Parks Victoria is asking campers in parks in the state's north and west to leave today, while some regional train and bus services will be cancelled on Tuesday due to catastrophic fire danger forecast in the Wimmera and Mallee.
+    <content type="html"><![CDATA[<p>Parks Victoria is asking campers in parks in the state's north and west to leave today, while some regional train and bus services will be cancelled due to catastrophic fire danger forecast in the Wimmera and Mallee tomorrow.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-28/vic-fire-danger-catastrophic-wimmera-mallee-bans-parks-closures/107540004"/>
-    <summary>Parks Victoria is asking campers in parks in the state's north and west to leave today, while some regional train and bus services will be cancelled on Tuesday due to catastrophic fire danger forecast in the Wimmera and Mallee.</summary>
+    <summary>Parks Victoria is asking campers in parks in the state's north and west to leave today, while some regional train and bus services will be cancelled due to catastrophic fire danger forecast in the Wimmera and Mallee tomorrow.</summary>
     <category term="Fires"/>
     <category term="Emergency Services"/>
-    <category term="Disaster and Emergency Response"/>
     <published>2026-12-27T23:35:09+00:00</published>
   </entry>
   <entry>
@@ -77,10 +102,10 @@
     <author>
       <name>Scout Wallen</name>
     </author>
-    <content type="html"><![CDATA[<p>From catastrophic fire danger to a tropical low system, wild weather is expected across the country today and tomorrow.
+    <content type="html"><![CDATA[<p>From catastrophic fire danger to a tropical low, wild weather is expected across the country today and tomorrow.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-28/wild-weather-australia-last-week-of-year/107539940"/>
-    <summary>From catastrophic fire danger to a tropical low system, wild weather is expected across the country today and tomorrow.</summary>
+    <summary>From catastrophic fire danger to a tropical low, wild weather is expected across the country today and tomorrow.</summary>
     <category term="Fires"/>
     <category term="Storms"/>
     <published>2026-12-27T23:25:10+00:00</published>
@@ -351,38 +376,5 @@
     <category term="Human Interest"/>
     <category term="Television"/>
     <published>2026-12-27T19:06:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/inflation-interest-rates-and-ai-generated-familiar-looking-force/107463410</id>
-    <title>Five rate hikes, AI and a fuel supply crisis: the economic year that was</title>
-    <updated>2026-12-27T19:00:19+00:00</updated>
-    <author>
-      <name>Daniel Ziffer</name>
-    </author>
-    <content type="html"><![CDATA[<p>From rogue AI hacks to the global impact of a narrow shipping route in the Middle East, few could have predicted the events of 2026.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/inflation-interest-rates-and-ai-generated-familiar-looking-force/107463410"/>
-    <summary>From rogue AI hacks to the global impact of a narrow shipping route in the Middle East, few could have predicted the events of 2026.</summary>
-    <category term="Business, Economics and Finance"/>
-    <category term="Economic Trends and Indicators"/>
-    <category term="Monetary Policy"/>
-    <published>2026-12-27T19:00:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/car-salesman-unknowingly-linked-to-demerit-points-scam/107397856</id>
-    <title>Unravelling the demerit points scam promoted by a non-existent British lawyer</title>
-    <updated>2026-12-27T18:52:41+00:00</updated>
-    <author>
-      <name>Tom Hartley and Xanthe Kleinig</name>
-    </author>
-    <content type="html"><![CDATA[<p>A used car dealer in Cairns and a fraudulent demerit point scheme shared the same phone number. Calling it exposed a scam hidden within a tangled web of AI deepfakes.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/car-salesman-unknowingly-linked-to-demerit-points-scam/107397856"/>
-    <summary>A used car dealer in Cairns and a fraudulent demerit point scheme shared the same phone number. Calling it exposed a scam hidden within a tangled web of AI deepfakes.</summary>
-    <category term="Scams and Fraud"/>
-    <category term="AI"/>
-    <category term="Traffic Offences"/>
-    <category term="Social Media"/>
-    <published>2026-12-27T18:52:41+00:00</published>
   </entry>
 </feed>

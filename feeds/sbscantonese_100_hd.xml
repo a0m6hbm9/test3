@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-28T11:54:00+11:00</updated>
+  <updated>2026-12-28T12:54:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/new-years-eve-new-years-day-weather-forecast-2026/vh049n6ty</id>
+    <title>冷鋒周中橫掃東岸 除夕外出倒數要帶遮</title>
+    <updated>2026-12-28T12:54:00+11:00</updated>
+    <content type="html"><![CDATA[<p>澳洲各地除夕及元旦天氣預測各異，東岸多個首府城市預料有驟雨及雷暴，可能影響戶外跨年活動；珀斯則預料天晴炎熱，元旦最高氣溫接近40度。<br /><br />#sbsaudiopodcast
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/new-years-eve-new-years-day-weather-forecast-2026/vh049n6ty"/>
+    <summary><![CDATA[澳洲各地除夕及元旦天氣預測各異，東岸多個首府城市預料有驟雨及雷暴，可能影響戶外跨年活動；珀斯則預料天晴炎熱，元旦最高氣溫接近40度。<br /><br />#sbsaudiopodcast]]></summary>
+    <published>2026-12-28T12:54:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/holiday-cyber-attack-safety/2ziz156ub</id>
     <title>【假期出遊自保】提防黑客AI詐騙 假網站及公共Wi-Fi</title>
@@ -999,15 +1009,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-considers-easing-building-code-amid-fears-of-weaker-energy-efficiency-and-accessibility-standards/3n0o50k07"/>
     <summary><![CDATA[澳洲房屋供應不足，樓價及租金持續高企，聯邦政府正研究簡化建築規範，降低建屋成本，加快增加房屋供應。反對黨兩黨聯盟提出更大幅度改革，建議將現時超過 2,000 頁的建築規範，大幅縮減至 80、90 頁，引起外界關注會否影響住宅質素。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-15T12:51:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/the-jobs-likely-to-take-a-hit-from-ai-and-those-that-will-benefit/ainptspl9</id>
-    <title>AI衝擊加上高息環境 澳洲就業市場受壓</title>
-    <updated>2026-12-15T12:50:00+11:00</updated>
-    <content type="html"><![CDATA[<p>人工智能衝擊，加上高息環境，預料澳洲就業市場將持續疲弱。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/the-jobs-likely-to-take-a-hit-from-ai-and-those-that-will-benefit/ainptspl9"/>
-    <summary><![CDATA[人工智能衝擊，加上高息環境，預料澳洲就業市場將持續疲弱。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-15T12:50:00+11:00</published>
   </entry>
 </feed>

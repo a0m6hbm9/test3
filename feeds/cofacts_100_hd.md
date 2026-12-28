@@ -1429,19 +1429,3 @@ Dove
 *2026-12-26 10:24｜Cofacts 真的假的（社群查核資料）*
 
 其實想想只要是我們子女買的東西，長輩收到都會很開心的哦，雖然平時給媽媽買東西都會批評的語氣說我，什麼都不缺，不需要給她買，讓我自己喜歡什麼買什麼，要給自己多買點，但是我也能感覺出來媽媽只是心疼我們賺錢辛苦，想把好的也都留給我每次這樣就感覺好感動，但我也已經長大，對我們好的人也更值得我們去愛，親愛的你說對不對呀？❤
-
-
----
-### https://ddowkqv.cn/products/gvod1n2md8?gad_source=2&gad_campaignid=24573626354&g…
-
-*2026-12-26 10:14｜Cofacts 真的假的（社群查核資料）*
-
-https://ddowkqv.cn/products/gvod1n2md8?gad_source=2&gad_campaignid=24573626354&gclid=Cj0KCQiA6L3ZBhD_ARIsAPN7R79aHyBw8lWACK2cSxOXR35JZdks4ii7A4fZJdZqXjlB3wFjm3bNVNcaAhRfEALw_wcB
-
-
----
-### https://vrizlo.com/detail/fcFDQGvp0X70kpx6fGMQ?from=google&utm_content=245409571…
-
-*2026-12-26 09:42｜Cofacts 真的假的（社群查核資料）*
-
-https://vrizlo.com/detail/fcFDQGvp0X70kpx6fGMQ?from=google&utm_content=24540957101&adset_id=202526530499&ad_id=832539795511&opt_id=632115&aatid=8392054196&gad_source=2&gad_campaignid=24540957101&gclid

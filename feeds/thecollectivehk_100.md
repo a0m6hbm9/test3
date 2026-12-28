@@ -14,7 +14,7 @@
 
 一輪「整風」運動，未令業界痛定思痛，今年第三、四季，施工醜聞連環引爆。剛才提及的「 安保工程 」，負責興建的瑪麗醫院新臨床大樓，在八月被揭 𨋢槽傾斜 ，發展局長甯漢豪起初以要索償等理由，對事件 諱莫如深 ，期間以「 揸𨋢員 」代搭客撳𨋢，及後在 11 月發表的 調查報告 終披露，大樓 28 部升降機，𨋢槽垂直度全部有偏差，最嚴重差 0.07˚度，令原本「長方形」的𨋢槽，變得斜如「平行四邊形」。發展局在報告指安保「責無旁貸 」，也批升降機承辦商安力，擅自打鑿井道混凝土，遷就升降機安裝，並指建築署人員巡查時已揭發問題，但監管「不到位」，沒向署長報告，要求建築署長考慮對涉事人員執行紀律處分。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228003922im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/20260914-YIK_2383.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228003922im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/20260914-YIK_2383.jpeg?w=800&quality=70"></div>
 
 九月中，又是 「安保工程」 再現，其負責的 東涌 42 區公營房屋項目 ，有石屎樣本的硬度被驗出不達標。時任房屋局長何永賢以 「開奶粉唔勻循」 形容事件，指已落了在樓宇的石屎，強度達標。「奶粉論」備受工程界質疑。約一個月後，她因宏福苑大火事件 下台 。
 
@@ -292,13 +292,13 @@ Now TV 新聞及財經資訊主管陳鐵彪就該台節目《經緯線》抽起�
 
 宏福苑大火去年 11 月 26 日發生，政府 12 月初便宣布成立獨立委員會審視起火及迅速蔓延原因。今年三月中，為期四個月、共 30 場的聽證會展開，委員會代表資深大律師杜淦堃開案陳詞指，火災當日幾乎所有保障生命的消防措施均因人為因素徹底失效。會上播放 999 求助錄音，又揭房屋局獨立審查組巡查前先通報、承建商購非阻燃棚網等，並首披露 812 個單位未受影響。多名政府人員、涉事消防工程和物管公司職員、法團成員、罹難者家屬及逃生居民等均有作供。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228000641im_/https:/thecollectivehk.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-10-at-19.41.11-1.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261228000641im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F06%2FWhatsApp-Image-2026-06-10-at-19.41.11-1.jpeg&q=75"></div>
 
 部分關鍵人物，包括鴻毅董事黃俠然、註冊檢驗人員吳躍、宏業董事侯華健及何建業，拒作供甚至拒答問題。委員會主席陸啟康今年六月 決定不申請 「升格」為法定獨立調查委員會；聽證會七月結案陳詞，杜淦堃批承建商和顧問偷工減料、專業把關人士淪為「簽名機器」，政府作為監管機構責無旁貸。
 
 <div align="center"><img src="http://web.archive.org/web/20261228000641im_/https://thecollectivehk.com/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-31-at-13.25.00-1024x663.jpeg"></div>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228000641im_/https:/thecollectivehk.com/wp-content/uploads/2026/03/DSC00459.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261228000641im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F03%2FDSC00459.jpeg&q=75"></div>
 
 委員會於 10 月 22 日向特首提交報告，一周後獲政府公開。報告指出大火最可能由宏昌閣低層天井一根點燃的香煙引起，加上非阻燃棚網及封窗發泡膠板、逃生梯開生口、消防裝置包括警報系統關閉等，令火災造成重大傷亡。報告點名鴻毅、宏業是「罪魁禍首」，並 點名四個政府部門 要為火災負部分責任。
 

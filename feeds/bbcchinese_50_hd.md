@@ -224,7 +224,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 記者會由東德電視台現場直播，消息迅速傳遍東西德。當有人問他，民眾何時可以開始申請前往西德時，他翻查手上的文件，隨即脫口而出：「Unverzüglich」——「立即」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe978%2Flive%2F150ff190-0065-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>Dominic McLaughlin plays Harry Potter in the new TV series</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
 
 不久後，數以千計東德居民開始湧向邊境檢查站。
 
@@ -360,7 +360,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 數百年來，鐵輪沸騰的泥漿池和灼熱的蒸氣噴口一直令人畏懼，被稱為「地獄」。根據當地傳說，一名佛教僧侶約在1276年降服了這些狂野的地熱水域，將鐵輪變成一處讓人享受溫泉療養的避世之地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46e0%2Flive%2F8c699da0-008c-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>日本大分縣別府市的海地獄溫泉（Umi Jigoku），藍天下可見木製釣竿和鳥居</em></p>
 
@@ -1114,8 +1114,6 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe978%2Flive%2F150ff190-0065-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>Dominic McLaughlin plays Harry Potter in the new TV series</em></p>
-
 雖然中國軍隊的傷亡遠高於美軍，但聯合國軍最終在中國軍隊的攻勢下撤向朝鮮東北部，並於1950年12月24日從興南港撤離，史稱「興南大撤退」。
 
 西方歷史學界通常將長津湖戰役的時間定為1950年11月27日至12月13日，但近年來，中國官媒逐漸將12月24日塑造為替代「平安夜」的敘事符號。
@@ -1566,7 +1564,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 特朗普週三接受《華爾街日報》訪問時承認，新法可能對全球經濟造成嚴重影響，稱其「很可能引發大規模貿易戰，甚至更糟」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe978%2Flive%2F150ff190-0065-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>Dominic McLaughlin plays Harry Potter in the new TV series</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
 
 中方聲明的強硬措辭，令全球兩大經濟體本週較早時候宣佈的 延長貿易戰休戰協議 蒙上陰影。
 
@@ -1821,8 +1819,6 @@ Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製�
 Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片對訓練大型語言模型至關重要，而這些模型使 Gemini、Claude 或 ChatGPT 等生成式人工智能得以運作。
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe978%2Flive%2F150ff190-0065-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>Dominic McLaughlin plays Harry Potter in the new TV series</em></p>
 
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 
@@ -3279,8 +3275,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 圖像來源， Song Kyung-Seok/AFP via Getty Images
 
 對利用AI輔助作弊的憂慮，遠非韓國獨有。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe978%2Flive%2F150ff190-0065-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>Dominic McLaughlin plays Harry Potter in the new TV series</em></p>
 
 今年夏天，印度德里警方指稱，一個犯罪網絡在一場政府招聘考試中，向考生提供由ChatGPT生成的答案。
 

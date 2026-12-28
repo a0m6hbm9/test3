@@ -174,30 +174,6 @@
 
 
 ---
-### Fatimah, Kim Shin penasihat kementerian
-
-*2026-12-27 03:56｜Amirah Shawel*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T115531.590.png&q=75"></div>
-
-KUCHING, 27 Dis: Dato Sri Fatimah Abdullah dan Dato Sri Lee Kim Shin akan dilantik sebagai penasihat kepada kementerian susulan penyusunan semula barisan Kabinet Sarawak yang baharu.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kedua-dua mereka yang sebelum ini menganggotai kabinet negeri akan terus menyumbang pengalaman dan kepakaran dalam membantu kementerian berkaitan.
-
-“Berhubung dengan dua anggota kabinet terdahulu yang tidak disenaraikan dalam barisan baharu iaitu Dato Sri Fatimah Abdullah dan Dato Sri Lee Kim Shin, mereka akan menggalas peranan sebagai penasihat bagi portfolio-portfolio yang berkaitan,” katanya.
-
-Beliau berkata demikian pada Sidang Media Khas yang diadakan di Kompleks Sri Pertiwi di sini, hari ini.
-
-Sebelum ini, Fatimah telah menerajui portfolio berkaitan pembangunan wanita, kanak-kanak dan kesejahteraan komuniti selama lebih 15 tahun.
-
-Lee Kim Shin yang menerajui Kementerian Pengangkutan Sarawak sejak penubuhannya pada Ogos 2019 telah berkhidmat dalam portfolio itu selama lebih tujuh tahun.
-
-Dalam pada itu, Abang Johari mengumumkan Ahli Dewan Undangan Negeri (ADUN) Kota Sentosa, Wilfred Yap Yao Sin sebagai Timbalan Speaker Dewan Undangan Negeri (DUN) Sarawak.
-
-“Saya juga berbesar hati untuk mengumumkan bahawa Ahli bagi N12, Kota Sontasa, Wilfred Yap akan dilantik sebagai Timbalan Speaker bagi Dewan Undangan Negeri Sarawak,” ujarnya.-TVS
-
-
----
 ### Lantikan timbalan menteri bagi dua portfolio satu amanah besar
 
 *2026-12-27 09:23｜Amirah Shawel*
@@ -219,6 +195,30 @@ Sementara itu, menyentuh peranan berkaitan UKAS dan komunikasi korporat, Fazzrud
 “Dalam aspek UKAS dan Komunikasi Korporat pula, adalah penting untuk memastikan rakyat memahami hala tuju pembangunan Sarawak, mengetahui peluang yang tersedia dan turut serta dalam menjayakan agenda pembangunan negeri,” ujarnya.
 
 Beliau berharap pengalaman yang diperoleh sepanjang penglibatannya dalam perkhidmatan awam dan politik dapat dimanfaatkan sebaik mungkin dalam melaksanakan tanggungjawab yang diamanahkan.-TVS
+
+
+---
+### Fatimah, Kim Shin penasihat kementerian
+
+*2026-12-27 03:56｜Amirah Shawel*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T115531.590.png&q=75"></div>
+
+KUCHING, 27 Dis: Dato Sri Fatimah Abdullah dan Dato Sri Lee Kim Shin akan dilantik sebagai penasihat kepada kementerian susulan penyusunan semula barisan Kabinet Sarawak yang baharu.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kedua-dua mereka yang sebelum ini menganggotai kabinet negeri akan terus menyumbang pengalaman dan kepakaran dalam membantu kementerian berkaitan.
+
+“Berhubung dengan dua anggota kabinet terdahulu yang tidak disenaraikan dalam barisan baharu iaitu Dato Sri Fatimah Abdullah dan Dato Sri Lee Kim Shin, mereka akan menggalas peranan sebagai penasihat bagi portfolio-portfolio yang berkaitan,” katanya.
+
+Beliau berkata demikian pada Sidang Media Khas yang diadakan di Kompleks Sri Pertiwi di sini, hari ini.
+
+Sebelum ini, Fatimah telah menerajui portfolio berkaitan pembangunan wanita, kanak-kanak dan kesejahteraan komuniti selama lebih 15 tahun.
+
+Lee Kim Shin yang menerajui Kementerian Pengangkutan Sarawak sejak penubuhannya pada Ogos 2019 telah berkhidmat dalam portfolio itu selama lebih tujuh tahun.
+
+Dalam pada itu, Abang Johari mengumumkan Ahli Dewan Undangan Negeri (ADUN) Kota Sentosa, Wilfred Yap Yao Sin sebagai Timbalan Speaker Dewan Undangan Negeri (DUN) Sarawak.
+
+“Saya juga berbesar hati untuk mengumumkan bahawa Ahli bagi N12, Kota Sontasa, Wilfred Yap akan dilantik sebagai Timbalan Speaker bagi Dewan Undangan Negeri Sarawak,” ujarnya.-TVS
 
 
 ---

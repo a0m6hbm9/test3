@@ -24,6 +24,10 @@
 
 2026-12-28 09:50(12-28 09:52更新)
 
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/31a1efae-7104-4634-b261-9e9c5fe07ad2.jpg?w=1200&ssl=1&quality=75"></div>
+
+加拿大外交部長安南德27日敦促美國和古巴尊重國際法，包含尊重國家主權。(資料照片)
+
 加拿大外交部長安南德(Anita Anand)27日敦促美國和古巴尊重國際法，包含尊重國家主權。因為有報導指出，華盛頓正在準備對這個共產主義島國發動攻擊。
 
 安南德在聲明中表示：「所有各方必須尊重國際法，包含尊重國家主權，捍衛古巴人民的人權，以及優先保護平民與民用基礎設施。」
@@ -41,6 +45,10 @@
 [Rti央廣新聞] 國民黨立委鄭正鈐辦公室今天(28日)傳出遭檢調搜索，立法院表示，基於偵查不公開，立法院對詳細案情並無...
 
 2026-12-28 09:38(12-28 09:40更新)
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0ae6ba2d-ca48-47fd-b95c-810930d99592.jpg?w=1200&ssl=1&quality=75"></div>
+
+國民黨立委鄭正鈐(圖)辦公室28日傳出遭檢調搜索。 (圖:中央社檔案照)
 
 國民黨立委鄭正鈐辦公室今天日傳出遭檢調搜索，立法院表示，基於偵查不公開，立法院對詳細案情並無所悉。
 
@@ -71,6 +79,8 @@
 *2026-12-28 09:26｜程寬厚*
 
 [Rti央廣新聞] 享譽全球的百老匯經典音樂劇《漢密爾頓》（Hamilton）原定於2027年展開的中國及香港巡演宣告全面取消。...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f9639741-15b4-46c7-b265-9b001958e765.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>百老匯熱門音樂劇「漢密爾頓」(Hamilton)。(圖：Hamilton臉書)</em></p>
 
 享譽全球的百老匯經典音樂劇《漢密爾頓》（Hamilton）原定於2027年展開的中國及香港巡演宣告全面取消。據媒體披露，該劇原計畫於2027年春季登陸上海與北京，但演出許可遲遲未獲批出；而此前已獲初步批准的深圳、成都及南京站，其許可亦遭當局撤回。更令外界關注的是，原定同年11月在香港西九演藝中心上演的場次，最終也因場地方以「政策有變」為由要求釋出檔期而告吹。中港兩地官方均未就事件作具體解釋，但這場文化交流突然遭叫停，無疑為當前的藝文生態投下震撼彈。
 
@@ -1076,7 +1086,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 為降低勞工從屋頂墜落、施工架倒塌等重大職災發生的風險，勞動部今天(22日)公告，明年元旦起，雇主在安...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F264c5ded-c0be-4c86-b332-ff55a19c5571.jpg&q=75"></div><p align="center"><em>勞動部表示，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/264c5ded-c0be-4c86-b332-ff55a19c5571.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>勞動部表示，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。</em></p>
 
 為降低勞工從屋頂墜落、施工架倒塌等重大職災發生的風險，勞動部今天(22日)公告，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。新制上路初期將有3個月的宣導及輔導期。
 
@@ -1174,7 +1184,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 預售屋解約潮持續升溫，永慶房產集團統計，今年前10月相較於2024年，解約件數大增175%，以台中、台南最...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261208000105.jpg&q=75"></div><p align="center"><em>永慶房產集團根據實價登錄資料統計，今年前10月相較於2024年，預售屋解約件數增加175%，解約物件總金額也增加159%。資料照。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261208000105.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>永慶房產集團根據實價登錄資料統計，今年前10月相較於2024年，預售屋解約件數增加175%，解約物件總金額也增加159%。資料照。</em></p>
 
 預售屋解約潮持續升溫，永慶房產集團統計，今年前 10 月相較於 2024 年，解約件數大增 175% ，以台中、台南最為明顯。房仲業者指出，目前以投資客認賠退場較為明顯，但近期銀行房貸資金再度吃緊，房貸排撥恐成下一波解約潮的變數。
 

@@ -224,7 +224,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 記者會由東德電視台現場直播，消息迅速傳遍東西德。當有人問他，民眾何時可以開始申請前往西德時，他翻查手上的文件，隨即脫口而出：「Unverzüglich」——「立即」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe978%2Flive%2F150ff190-0065-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>Dominic McLaughlin plays Harry Potter in the new TV series</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5e59/live/dbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
 
 不久後，數以千計東德居民開始湧向邊境檢查站。
 
@@ -360,7 +360,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 數百年來，鐵輪沸騰的泥漿池和灼熱的蒸氣噴口一直令人畏懼，被稱為「地獄」。根據當地傳說，一名佛教僧侶約在1276年降服了這些狂野的地熱水域，將鐵輪變成一處讓人享受溫泉療養的避世之地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe978%2Flive%2F150ff190-0065-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>Dominic McLaughlin plays Harry Potter in the new TV series</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5e59/live/dbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46e0%2Flive%2F8c699da0-008c-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>日本大分縣別府市的海地獄溫泉（Umi Jigoku），藍天下可見木製釣竿和鳥居</em></p>
 
@@ -660,7 +660,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 酸辣的泡菜、色彩繽紛的韓式拌飯，以及鮮嫩多汁的韓式烤肉，憑藉韓劇和Netflix《黑白大廚》等節目風靡全球，但在韓國本土，情況卻截然不同。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe978%2Flive%2F150ff190-0065-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>Dominic McLaughlin plays Harry Potter in the new TV series</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5e59/live/dbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
 
 數十年的經濟增長重塑了韓國的餐飲業，也令那些塑造韓國飲食特色的獨特烹飪傳統愈來愈難以延續。
 
@@ -1564,7 +1564,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 特朗普週三接受《華爾街日報》訪問時承認，新法可能對全球經濟造成嚴重影響，稱其「很可能引發大規模貿易戰，甚至更糟」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe978%2Flive%2F150ff190-0065-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>Dominic McLaughlin plays Harry Potter in the new TV series</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5e59/live/dbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
 
 中方聲明的強硬措辭，令全球兩大經濟體本週較早時候宣佈的 延長貿易戰休戰協議 蒙上陰影。
 
@@ -2001,8 +2001,6 @@ Snap 與谷歌（Google）今年也推出自己的智慧眼鏡，而蘋果（App
 圖像加註文字， 「阿提米絲二號」的四名太空人：瑞德·懷斯曼（Reid Wiseman）、維克多·格洛弗（Victor Glover）、克里斯蒂娜·科赫和傑里米·漢森（Jeremy Hansen）。
 
 美國太空總署具有歷史意義的「阿提米絲二號」（Artemis II）任務，將四名太空人送往人類歷來距離地球最遠的地方。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe978%2Flive%2F150ff190-0065-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>Dominic McLaughlin plays Harry Potter in the new TV series</em></p>
 
 今年4月，四人乘坐一艘大小相當於小型巴士的太空艙，在為期九天的旅程中飛越月球背面，再返回地球。
 
@@ -2601,8 +2599,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 「這有力地反映出全球機遇的版圖正在如何改變。」《非洲青年調查》的創辦人及委託人伊沃·伊奇科維茨（Ivor Ichikowitz）說。
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe978%2Flive%2F150ff190-0065-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>Dominic McLaughlin plays Harry Potter in the new TV series</em></p>
 
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
