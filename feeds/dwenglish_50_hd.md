@@ -1,8 +1,48 @@
-### Sheikh Hasina on her way to Bangladesh border — reports
+### Germany news: Job market faces 'lackluster' 2027
+
+*2026-12-28 07:41*
+
+Germany's employment agency predicted another difficult year for job seekers in 2027. Meanwhile, young Germans are drinking less, but festive peer pressure persists. Follow DW for the latest.
+
+標籤：News
+
+
+---
+### Trump says US military launched strike on Cuba
+
+*2026-12-28 07:36*
+
+The US president said he had authorized a 'precision' strike on a key Cuban naval yard.
+
+標籤：News
+
+
+---
+### India news: Banks face cyberattacks, Saraswat Bank latest hit
+
+*2026-12-28 05:02*
+
+India's banking sector is facing mounting cybersecurity concerns. Saraswat Bank has suspended its digital services following a cyber incident, while Axis Bank has also reported a security breach. DW has more.
+
+標籤：News
+
+
+---
+### US: Trump rejects export controls bill on AI chips, but allows passage
+
+*2026-12-28 04:52*
+
+Trump said the new legislation aimed at restricting China's access to advanced microchips was "bad and dangerous" for the US and its national security.
+
+標籤：News
+
+
+---
+### Ousted PM Sheikh Hasina fails to cross into Bangladesh
 
 *2026-12-28 02:53*
 
-Former Bangladeshi Prime Minister Sheikh Hasina is in India's West Bengal and heading for the Petrapole-Benapole border. Dhaka insists she will be arrested if she enters the country.
+Former Bangladeshi Prime Minister Sheikh Hasina arrived at the border but was turned back, she says. Dhaka insists she will be arrested if she enters the country.
 
 標籤：News
 
@@ -158,26 +198,6 @@ At least 20 women were killed in a stampede during a Christmas food distribution
 
 
 ---
-### Mada Masr case puts press freedom on trial in Egypt
-
-*2026-12-26 18:59*
-
-A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.
-
-標籤：World
-
-
----
-### 2 women killed in Riyadh as Yemen fighting escalates
-
-*2026-12-26 17:20*
-
-In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government forces in Yemen has also intensified, killing seven civilians in Taiz.
-
-標籤：News
-
-
----
 ### Ukraine: Zelenskyy warns of large Russian strikes before New Year
 
 *2026-12-26 17:10*
@@ -218,7 +238,7 @@ Russia's birthrate is the lowest it's been in two centuries. The state is invest
 
 
 ---
-### Georgia's surrogacy industry is booming, but at what cost?
+### Georgia's surrogacy industry is booming but at what cost?
 
 *2026-12-25 10:51*
 
@@ -475,23 +495,3 @@ How has Germany's security situation evolved in the decade since the terror atta
 The European Union has pledged support and financial assistance to Serbia and urged a push for reforms. Amid a power change in Belgrade, is there a genuine shift in EU-Serbia relations?
 
 標籤：World
-
-
----
-### How much power does Germany's first AfD state premier have?
-
-*2026-12-17 22:15*
-
-The AfD's Ulrich Siegmund is the first far-right head of government in Germany since World War II. What powers do state premiers in Germany have, and what is beyond their authority?
-
-標籤：Germany
-
-
----
-### Germany: Former transport minister sentenced for deceiving parliament
-
-*2026-12-17 17:14*
-
-Former German Transport Minister Andreas Scheuer has been found guilty of making false statements in connection with a failed scheme to charge foreign motorists highway tolls.
-
-標籤：Germany

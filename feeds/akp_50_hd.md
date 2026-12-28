@@ -290,23 +290,23 @@
 
 *2026-03-27｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_2.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_3.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_5.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_6.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_7.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_8.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_9.jpg?w=1200&ssl=1&quality=75"></div>
 
 驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
 
@@ -344,13 +344,13 @@
 
 *2026-03-02｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_5.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_6.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_7.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_8.jpg&q=75"></div>
 
@@ -390,13 +390,13 @@
 
 柬新社华盛顿，2026年2月20日 --
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_3.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_4.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_5.jpg&q=75"></div>
 

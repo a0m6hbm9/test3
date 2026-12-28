@@ -1,3 +1,85 @@
+### 快讯：特朗普宣布美军对古巴实施了精准打击
+
+*2026-12-28 07:35｜更新：2026-12-28 07:44｜古莉*
+
+美国总统唐纳德·特朗普周一宣布，美国军队对古巴发动了精确打击，摧毁了该岛的所有进攻性武器。
+
+发表时间： 28/12/2026 - 08:35 更改时间： 28/12/2026 - 08:44
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b4aea594-028f-11f2-b76a-b345180e84f4/w:1024/p:16x9/2026-12-28T041905Z-1954565629-RC2MEPASI87V-RTRMADP-3-USA-TRUMP-TAIWAN.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，美国总统唐纳德·特朗普和第一夫人梅拉尼娅·特朗普在佛罗里达州棕榈滩的海湖庄园与美国武装部队成员进行视频通话，庆祝圣诞夜。</em></p>
+
+2026年12月24日，美国总统唐纳德·特朗普和第一夫人梅拉尼娅·特朗普在佛罗里达州棕榈滩的海湖庄园与美国武装部队成员进行视频通话，庆祝圣诞夜。 REUTERS - Nathan Howard
+
+这位白宫主人随后在其社交平台 Truth Social 上详细说明，此次袭击摧毁了哈瓦那的一处军事设施和一个造船厂。
+
+唐纳德·特朗普警告称，如果古巴决定进行反击，美国将予以更强有力的回击。
+
+据路透社消息，美国国务卿卢比奥表示：总统下令对古巴政权所开发的无人机项目实施了打击，该项目对美国国家安全构成了威胁。
+
+美国防长赫格塞斯表示：古巴一直在秘密采购、组装、储存和测试攻击无人机。美国绝不容忍此类武器出现在我们海岸和国土的射程之内。
+
+標籤：美国、古巴、国际
+
+
+---
+### 美剧《咸美顿》中港六市巡演取消  评论忧「一国两制」渐失影响推动「文化之都」
+
+*2026-12-28 06:48｜香港特约记者 麦燕庭*
+
+以美国开国元勋咸美顿(Alexander Hamilton)一生为主轴来带出建立民主制度历程的百老汇经典音乐剧《咸美顿》(Hamilton，中国内地译作《汉密尔顿》或《汉弥尔顿》 ），原已排期在中港两地演出，但在各地未提供理由而撤回上演许可或不发出许可证的情况下全部取消，当中包括实行「一国两制」的香港。不少评论质疑，香港文艺审查制度是否要紧跟中国，更忧虑标准不一的审查制度会如何影响港府推动「文化之都」的步伐。
+
+发表时间： 28/12/2026 - 07:48
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/42ff8e04-028a-11f2-bc55-c96e65c7c051/w:1024/p:16x9/28-12-%E5%9B%A0%E8%AE%B8%E5%8F%AF%E8%AF%81%E5%92%8C%E5%9C%BA%E5%9C%B0%E9%97%AE%E9%A2%98-%E7%BE%8E%E5%9B%BD%E7%9D%80%E5%90%8D%E9%9F%B3%E4%B9%90%E5%89%A7-Hamilton-%E6%97%A0%E7%BC%98%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%92%8C%E9%A6%99%E6%B8%AF%E7%AD%89%E5%85%AD%E4%B8%AA%E5%9F%8E%E5%B8%82%E4%B8%8A%E6%BC%94-%E5%9C%82%E9%98%9F%E6%B7%B1%E8%A1%A8%E5%A4%B1%E6%9C%9B-%E5%89%A7%E7%85%A7%E6%94%B9%E5%9B%BE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>因许可证和场地问题，美国着名音乐剧《Hamilton》无缘在中国和香港等六个城市上演，圂队深表失望。(剧照改图)</em></p>
+
+因许可证和场地问题，美国着名音乐剧《Hamilton》无缘在中国和香港等六个城市上演，圂队深表失望。(剧照改图) © 麥燕庭提供
+
+由本月开始今次全球巡回演出的《咸美顿》，刻下正在南韩釜山与观众见面，原订明年4月至7月在中港等六个城市演出，但根据该剧监制佘勒(Jeffrey Seller)在当地时间上周六(26日)发表的声明和媒体报道，团队近日收到中国合作伙伴通知，在北京丶上海的表演至今仍未取得必要许可，在四川成都丶广东深圳及江苏南京已取得的许可亦已被撤销；另外，香港西九演艺中心已确定的11月上演档期，亦被通知会改作其他用途。为此，在上述城市的演出将无法继续，团队对此深感失望。
+
+今次的变故显然与《咸美顿》的内容有关，因为多部由原班人马出演的百老汇音乐剧近年都获准在中国演出，包括《六皇后》丶《芝加哥》丶《孤星泪》(Les Miserables，内地译作《悲惨世界》)丶《歌声魅影》等，佘勒直言，他们「就是不让《咸美顿》演出。」令他无言以对。团队的应变之策，是在亚洲其他城市寻求演出机会，以维持巡演团队的运作和落实让全球观众都可欣赏此剧的目标。
+
+《咸美顿》一剧以美国独立运动为历史背景揭开序幕，述说国父华盛顿军事副手的咸美顿合力推翻英国殖民者专制统治；在建立民主政权後，咸美顿当上美国首任财政部长，而华盛顿则在就任八年後，放弃竞逐连任。
+
+在中国，明年可说是政治敏感年，它既是解放军建军百周年纪念之年，亦是可能讨论领导人习近平寻求连任第四届任期的中共第21次党代表大会(「二十一大」)之际。
+
+香港资深传媒人李锦洪今(28日)早在网台节目表示，在现时中美关系外弛内张以及明年是中国政治大年的情况下，禁演《咸美顿》并不出奇，看看今年中国收紧庆祝圣诞节，便可见一斑；加上此剧讲的是美国革命精神，在中国想淡化美国影响力的时候，不禁演才教人意外；但香港禁演就难以解释。
+
+更大问题是，香港的审查尺度难以掌握。在过往，中国禁演但可在同一宗主国的香港上演的例子比比皆是，但近期已见日渐看齐，甚至有像内地般审查表演歌单的情况出现，但仍有分别，例如在内地未能试映和首映的《沙丘3》，能否在月底如期上演仍是未知数，但香港的公演则未受影响便是一例，但这就出现标准不一丶难以预测的忧虑。
+
+对此，李锦洪估计，《沙丘3》是预言式电影，但《咸美顿》是历史剧，容易在现实中作出对比。他指出，每当两国关系变得紧张，文化政策便首当其冲，例如在中日关系紧张时，多场日本在港演出均受影响便可为证，最近一例是本月初如期於中环海滨举行的大型户外音乐节「Clockenflap」首次不邀请日本艺人演唱，以免面对临时不获批而要安排退票的风险。
+
+他表示，退票的行政成本不低，若举办团体要把这些风险算在内，难以不影响香港发展文化盛事之都的步伐。他强调，发展文化盛事之都，必须有自由的土壤，而实行「一国两制」的香港，过往就是凭着这个可保持政策独立的优势而得益，让中国的禁书可在香港看到丶禁映的电影可在港观赏，日後发展令人关注。
+
+公开资料显示，《咸美顿》自2015年首演以来，经久不衰，夺得东尼奖丶普立兹奖及格林美等多个重量级奖项，并刷新票房纪录。
+
+在《十四五规划纲要》中明确支持香港发展成「中外文化艺术交流中心」之後，竹首在2021年的《施政报告》中表明，要把香港推向文化与创意之都，并设定在十年目标下，推动文艺创意产业增值 2000 亿港元(约 238.8亿欧元)。
+
+標籤：香港、文化、港台
+
+
+---
+### 来往港澳人才签注 中国即日起扩大至全国 最长五年
+
+*2026-12-28 06:24｜香港特约记者 麦燕庭*
+
+中国国家出入境管理局今(28日)早发布公告，即日起，把往来香港和澳门两个特别行政区的六类人才签注政策实施范围，扩大至全国。意味这项由粤港澳大湾区开始的试点计划，在短短不足四年间扩大至全国实施。
+
+发表时间： 28/12/2026 - 07:24
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/53b6e1aa-0287-11f2-9006-93f4f5b28d02/w:1024/p:16x9/28-%E4%B8%AD%E5%9B%BD%E4%BB%8A%E6%97%A5%E8%B5%B7%E6%8A%8A%E6%9D%A5%E5%BE%80%E6%B8%AF%E6%BE%B3%E4%BA%BA%E6%89%8D%E7%AD%BE%E6%B3%A8%E6%94%BF%E7%AD%96%E9%80%82%E7%94%A8%E8%8C%83%E5%9B%B4%E6%89%A9%E5%A4%A7%E8%87%B3%E5%85%A8%E5%9B%BD-%E9%BA%A6%E7%87%95%E5%BA%AD%E6%8F%90%E4%BE%9B.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国今日起把来往港澳人才签注政策适用范围扩大至全国。(麦燕庭提供)</em></p>
+
+中国今日起把来往港澳人才签注政策适用范围扩大至全国。(麦燕庭提供) © 麥燕庭提供
+
+根据往来港澳人才签注政策，受惠的六类中国内地居民中，凡属「杰出」丶科研丶文教丶卫健丶法律和「其他」等六类人才，若要往来港澳开展交流活动，只须凭有关部门认定材料或符合要求的证明材料，便可向工作地县级以上公安机关出入境管理机构申请此项签注，有效期分五年丶三年和一年，签注有效期内可不限次数往来港澳，每次停留不超过30天。
+
+根据港府向立法会提交的文件，截至今年1月底，有超过 8.5万人次持该签注的内地访客来港，其中，以一年期及三年期签注为主，分别占总数约五成和四成八。
+
+翻查资料，中国当局在2023年 2 月在大湾区内地城市试点实施「往来港澳人才签注」，翌年 5月起，适用范围扩展至北京和上海，并於去年 11月进一步扩展至长三角丶京津冀地区，以及全国所有自由贸易试验区；河套深港科技创新合作区科研院所丶科技创新企业等机构工作的内地人才，经深圳园区管理部门备案後，也可获签发三年人才签注。
+
+標籤：香港、港台
+
+
+---
 ### 塞尔维亚总统选举：学生团体推举的候选人萨伊契奇首轮胜出
 
 *2026-12-27 21:18｜安娜*
@@ -6,7 +88,7 @@
 
 发表时间： 27/12/2026 - 22:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffbca6c74-023a-11f2-9715-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-27T211650Z-50562835-RC2KGPA9IVEI-RTRMADP-3-SERBIA-ELECTION-PRESIDENT.jpg&q=75"></div><p align="center"><em>Presidential election, in Belgrade</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fbca6c74-023a-11f2-9715-c96e65c7c051/w:1024/p:16x9/2026-12-27T211650Z-50562835-RC2KGPA9IVEI-RTRMADP-3-SERBIA-ELECTION-PRESIDENT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Presidential election, in Belgrade</em></p>
 
 Presidential election, in Belgrade REUTERS - Marko Djurica
 
@@ -66,7 +148,7 @@ Presidential election, in Belgrade REUTERS - Marko Djurica
 
 发表时间： 27/12/2026 - 22:29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F921c46a6-023c-11f2-8823-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-26T113322Z-2073512150-RC2NFPAHT0MB-RTRMADP-3-UKRAINE-CRISIS-FINLAND.jpg&q=75"></div><p align="center"><em>Conscripts from the Kainuu Brigade guard a roadblock in the Havukkamaki area in Pyhajarvi</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/921c46a6-023c-11f2-8823-c96e65c7c051/w:1024/p:16x9/2026-12-26T113322Z-2073512150-RC2NFPAHT0MB-RTRMADP-3-UKRAINE-CRISIS-FINLAND.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Conscripts from the Kainuu Brigade guard a roadblock in the Havukkamaki area in Pyhajarvi</em></p>
 
 Conscripts from the Kainuu Brigade guard a roadblock in the Havukkamaki area in Pyhajarvi via REUTERS - Timo Heikkala
 
@@ -104,7 +186,7 @@ Conscripts from the Kainuu Brigade guard a roadblock in the Havukkamaki area in 
 
 圣诞节和家人一起看一部电影或电视剧不失为一件温馨的乐事。这个圣诞，有一部剧让全球的观众都翘首以盼。改编自畅销文学系列《哈利·波特》的电视剧于12月25日圣诞节当天在华纳兄弟旗下流媒体平台HBO上线，当天播出两集，并在全球约100个国家同步推出。第一季改编自系列小说第一部《哈利·波特与魔法石》。该剧制作成本高达2亿美元，被认为是电视史上制作费用最高的剧集之一。华纳兄弟于三年多前启动这一项目。按照计划，剧集将在未来十年推出七季，完整改编J·K·罗琳的七部原著小说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F32b44804-fc91-11f1-9453-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2Farabella-stanton-dominic-mclaughlin-alastair-stout.jpg&q=75"></div><p align="center"><em>这三位演员在新的《哈利·波特》系列中分别饰演赫敏、哈利和罗恩。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/32b44804-fc91-11f1-9453-c96e65c7c051/w:1024/p:16x9/arabella-stanton-dominic-mclaughlin-alastair-stout.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这三位演员在新的《哈利·波特》系列中分别饰演赫敏、哈利和罗恩。</em></p>
 
 这三位演员在新的《哈利·波特》系列中分别饰演赫敏、哈利和罗恩。 © Aidan Monaghan/HBO
 
@@ -132,7 +214,7 @@ Conscripts from the Kainuu Brigade guard a roadblock in the Havukkamaki area in 
 
 发表时间： 27/12/2026 - 22:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F28a0c45e-023c-11f2-b280-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T052504Z-1884232556-RC2GFMAV79AK-RTRMADP-3-HUAWEI-CHIPS.jpg&q=75"></div><p align="center"><em>World Artificial Intelligence Conference in Shanghai</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/28a0c45e-023c-11f2-b280-c96e65c7c051/w:1024/p:16x9/2026-12-18T052504Z-1884232556-RC2GFMAV79AK-RTRMADP-3-HUAWEI-CHIPS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>World Artificial Intelligence Conference in Shanghai</em></p>
 
 World Artificial Intelligence Conference in Shanghai REUTERS - Go Nakamura
 
@@ -157,6 +239,160 @@ DeepSeek也已公开针对华为昇腾芯片进行优化的部分软件源代码
 尽管中国人工智能企业正在加快建立本土芯片及软件生态系统，但美国的技术出口限制、先进半导体制造能力不足以及关键零部件供应短缺，仍是中国人工智能产业面临的重要挑战。
 
 標籤：中国、华为、人工智能
+
+
+---
+### 以色列反政府示威酿暴动 总理成立专案小组因应
+
+*2026-12-28 07:32｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社特拉维夫27日电） 以色列特拉维夫昨天一场反政府示威爆发暴动，新任总理艾森科特（Gadi Eisenkot）今天下令成立跨部会专案小组，以因应暴力问题。
+
+发表时间： 28/12/2026 - 08:32
+
+以色列前总理尼坦雅胡（Benjamin Netanyahu）号召示威抗议继任者的新政府，数以千计民众昨天晚间在特拉维夫（Tel Aviv）走上街头，期间与警方发生冲突。
+
+警方表示，这场抗议活动造成31名员警受伤、100人被捕，还有一匹警马遭尖锐物品所伤。此外，一辆警车遭人纵火，这是特拉维夫一周内第2起类似事件。
+
+艾森科特办公室在国家安全会议结束后，于今天晚间发表声明指出，艾森科特「已指示成立跨部会小组，处理暴力与煽动行为」，并由副总理柯恩（Yoram Cohen）领导。
+
+自艾森科特政府于12月10日上任以来，昨天的示威已是尼坦雅胡连续第3周号召的抗议活动。
+
+一名在现场采访的法新社摄影记者遭铺路石击中太阳穴，受了轻伤，脸上留下明显伤痕。
+
+艾森科特今天在每周例行内阁会议开场时表示：「一方面，我们看到一场充分展现民主精神的示威，民众挺身表达自身立场。」
+
+他说：「与此同时，我们也看到暴动、针对阿拉伯族群的攻击、与警方的冲突，以及大批人员受伤。」
+
+艾森科特指出：「对于诉诸暴力、伤害他人并从事危险煽动行为的人，我们必须采取坚定行动。」他也呼吁「各政治光谱的领袖」以负责任的态度行事。
+
+这番话似乎是冲着前总理尼坦雅胡而来；尼坦雅胡不仅号召这场抗议，近几周也一再痛批继任者的政府仰赖阿拉伯裔以色列政党，不具正当性。
+
+
+---
+### 百老汇音乐剧「汉密尔顿」中国演出受阻　制作人证实
+
+*2026-12-28 07:32｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社纽约28日电） 继电影「沙丘：第三部」（Dune: Part Three）相关风波后，音乐剧「汉密尔顿」（Hamilton）成为最新一部在中国演出受阻的美国文化作品。制作人表示，原定明年演出的核准申请未获批准。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+外国政府、企业、运动明星与电影人在面对中国政治敏感议题时，都必须谨慎行事，其中包括西藏、台湾及北京领导层。
+
+这部卖座音乐剧讲述美国开国元勋汉密尔顿（Alexander Hamilton）与殖民地同胞携手推翻英国统治、建立新民主共和国的故事。
+
+该剧自2015年首演以来，已成为史上最卖座的百老汇音乐剧之一，融合嘻哈饶舌曲目与传统歌舞剧旋律。
+
+然而「汉密尔顿」制作人指出，原定在北京、上海及香港举行的演出都将无法如期登场，原因是当地政府尚未核发许可。（编译：刘淑琴）
+
+
+---
+### 孟加拉前总理哈希纳抵印孟边境　盼返国恢复民主
+
+*2026-12-28 07:32｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社印度比特拉波28日电） 流亡印度的孟加拉前总理哈希纳（Sheikh Hasina）今天抵达印度与孟加拉边境的印度侧，表示希望返国「恢复民主」。她先前宣布将结束在印度的流亡生活，返回家园。
+
+发表时间： 28/12/2026 - 08:32
+
+孟加拉学生2024年带头起义，并于当年8月推翻哈希纳的政府，她自此流亡印度。哈希纳因在当年起义期间血腥镇压示威者，法院在她缺席的情况下，以违反人道罪判处她死刑。
+
+她此行宣称将返回家园，吸引大批支持者聚集。哈希纳若成功进入孟加拉，将面临遭逮捕的风险。
+
+身穿绿色纱丽的哈希纳在印度西孟加拉邦（West Bengal）戒备森严的比特拉波（Petrapole）关卡向记者表示：「这个国家现在的状况比我离开时糟糕得多。」
+
+数百名哈希纳所属「人民联盟党」（Awami League）的支持者聚集，迎接她前往印度西孟加拉邦首府加尔各答（Kolkata），再前往印度比特拉波与孟加拉贝纳波尔（Benapole）之间的边境关卡。
+
+人民联盟党支持者谢辛（Fakir Mohammad Shahin）在从加尔各答开往边境的巴士上告诉法新社：「我们决心与领袖哈希纳一同返回孟加拉，我们不怕面对死亡。」
+
+印度方面尚未对她的返国计画发表评论，孟加拉当局则警告，若她抵达孟加拉，将「立即逮捕」。
+
+
+---
+### 川普称Fed美国头号敌人 危险更胜中俄
+
+*2026-12-28 07:32｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社纽约27日电） 美国总统川普今天在社群平台发文，直呼联邦准备理事会（Fed）是美国最危险的敌人，而非中国、俄罗斯或其他国家，并再度敦促这家美国中央银行调降利率。
+
+发表时间： 28/12/2026 - 08:32
+
+川普在他的「真实社群」（Truth Social）平台写道：「联邦准备理事会才是我们国家最大且最危险的敌人，而非中国、俄罗斯或其他任何国家。」
+
+他接着表示：「当他们摧毁我们的财富，又不肯让过去两年建立起来的伟大经济引擎发挥它应有的作用时，非常糟糕的事情就会发生，而且发生得很快。」
+
+他写道：「美利坚合众国应该拥有全世界最低的利率！」
+
+联准会今年已升息两次，最近一次是在本月稍早升息至4.25%，理由是通货膨胀持续居高不下。
+
+川普自展开第二个任期以来，对联准会的独立性发起前所未见的攻击，不仅试图解雇一名联准会理事，也对现任联准会主席华许（Kevin Warsh）的前任鲍尔（Jerome Powell）启动刑事调查。
+
+他写道：「美国必须认真检视未来的成本结构。」他主张，像是他在贴文中点名的瑞士等基准利率接近零的国家，「正受到美国大幅补贴」。
+
+川普今天这篇贴文重申了他上周的论点。他于23日写道：「我们面临的最大问题不是中国，而是联准会，以及他们荒谬的升息举措！」
+
+川普过去经常就利率问题斥责与批评鲍尔，但至今尚未针对他提名接任联准会主席的华许提出相关批评。
+
+
+---
+### 古特瑞斯掌舵10年接任者难产 联合国陷分裂与失能
+
+*2026-12-28 07:02｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社联合国总部28日电） 执掌联合国10年后，秘书长古特瑞斯（Antonio Guterres）将于本周卸任，留下冲突未解、机构腐败以及以规则为基础的世界秩序陷入维生状态的污点遗产。
+
+发表时间： 28/12/2026 - 08:02
+
+自2017年1月以来，这位葡萄牙前总理不得不应对战争、疫情大流行与气候灾难带来的动荡。
+
+观察人士确实赞扬他在冲突地区支持人道援助、提高联合国领导职位女性人数，以及为较小国家发声的努力。
+
+他对抗气候变迁与推动人工智慧监管的行动──他称之为人类面临的「两大生存威胁」──为他赢得赞誉。
+
+美国前副总统兼知名气候倡议人士高尔（Al Gore）近日称77岁的古特瑞斯为环保倡议的「真正全球英雄」。
+
+气候行动人士辛赫（Harjeet Singh）向法新社表示：「古特瑞斯做了鲜少处于他这般地位的领袖敢做的事：点出罪魁祸首」，并将矛头指向化石燃料，称「从破坏中获利的公司必须为对社区造成的损害买单」。
+
+「填满基金」（Fill the Fund）运动全球召集人辛赫说：「他的话语并未得到他所喊话的各国政府以行动回应。那份失败属于他们，不属于他。」
+
+古特瑞斯基于对国际法的承诺，在俄罗斯2022年入侵乌克兰与加萨战争上采取的立场，也界定了他的任期。
+
+独立智库国际危机组织（International Crisis Group）联合国事务主管福尔蒂（Daniel Forti）说：「古特瑞斯对联合国在战争与和平角色的看法过于谨慎。」
+
+「他对安全理事会的外交契机，以及联合国作为组织与秘书长作为首席外交官的空间，抱持非常谨慎且受限的看法。」
+
+福尔蒂表示，这导致联合国错失影响冲突的机会。
+
+但古特瑞斯本人则将「缺乏领导力」归咎于会员国，尤其是联合国最高决策机构、由15个成员组成的安全理事会，其中包括5个握有否决权的常任理事国：英国、中国、法国、俄罗斯与美国──彼此常处于对立。
+
+2022年促成乌克兰谷物出口协议（俄罗斯一年后退出），或许是古特瑞斯最具代表性的成就。
+
+这位身材矮小、白发苍苍的官员在与记者座谈时说：「我最大的错误是，刚上任时，我没料到我们所面对的重大挑战会恶化到如今亲眼所见的程度。」
+
+总统普丁（Vladimir Putin）领导的俄罗斯，以及总统川普（Donald Trump）领导的美国，透过挑战联合国正当性或屡传违反国际法的行径，一再削弱多边体系。
+
+福尔蒂表示，无从得知究竟是古特瑞斯的领导风格，还是超级大国之间的权力角力，最阻碍联合国为世界行善的能力。
+
+由于部分会员国未缴纳会费，该组织也面临严峻财务困境。为填补缺口，曾任联合国难民事务高级专员的古特瑞斯于2025年启动大刀阔斧的改革，呼吁削减预算与裁减员额，引发联合国内部人士不安。
+
+在联合国前所未有的瘫痪状态下，安全理事会始终无法选出古特瑞斯的继任者。
+
+作为权宜之计，先前负责联合国管理的盖亚那外交官波拉德（Catherine Pollard）获任命出任代理秘书长，任期至2月28日。
+
+福尔蒂说：「在需要强而有力掌舵的时刻，接下来将出现巨大的领导真空，这会让许多问题得不到解答。」
 
 
 ---
@@ -250,146 +486,6 @@ Engines assembled are pictured as they make their way through the assembly line 
 
 
 ---
-### 美国会议员警告川普　不可对古巴动武
-
-*2026-12-27 22:02｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社华盛顿27日电） 美军在古巴周边地区集结兵力，引发外界担心可能对古巴发动攻击，愈来愈多美国国会议员今天警告川普政府，不应对古巴采取军事行动。
-
-发表时间： 27/12/2026 - 23:02
-
-美国媒体最近几周纷披露，总统川普可能下令采取行动，推翻古巴共党政权。法新社26日分析飞航资料发现，近日至少有22架空中加油机调往佛罗里达州。
-
-联邦参议院外交委员会成员布克（Cory Booker）今天表示，川普既未提出证据，证明古巴构成迫在眉睫的威胁，也未提出军事介入的「充分正当理由」，更没有后续计画。
-
-他在社群平台X写道：「我们不能容许这位总统让国家再度卷入一场违宪且欠缺周详考量的军事冲突。」
-
-随着美军调动兵力，包括一艘美国海军舰艇现身古巴外海，愈来愈多国会议员反对任何可能的军事行动，布克也加入这些议员的行列。
-
-明年将任众院议长的民主党籍联邦众议员杰福瑞斯（Hakeem Jeffries）26日在X贴文表示，古巴人道危机必须处理，战争侵略不是答案，美国绝不能对古巴采取军事行动。
-
-共和党籍联邦参议员保罗（Rand Paul）在X写道「请别再开启一场战事可以吗，部分人还再努力想停止上一场战争」。
-
-民主党籍联邦参议员范霍伦（Chris Van Hollen）再次于X表达反对立场指出，川普与国务卿卢比欧（Marco Rubio）在古巴引起人道梦魇，如今各种迹象显示他们准备采取军事行动。
-
-他表示国会未授权动武，美国民众也不想再见到另一场改变政权的战争。
-
-民主党籍联邦参议员加勒戈（Ruben Gallego）在X公布影像，呼吁别对古巴发动战争，美国可能陷另一场战事泥淖，「没人要求对古巴动武，美国社会在期中选举已清楚表明无意再有战争。因为川普是失败者，唯一让他感觉威武的手段就是用兵」。
-
-将任众院情报委员会主席的民主籍联邦众议员海姆斯（Jim Himes）在X写道「古巴政权糟透了，但对美国没有安全威胁。国会未授权对古巴采取军事行动，在国安威胁与现状上也未接获通知出现变化，此刻采取任何行动都是非法及不智的」。
-
-共和党籍联邦参议员施密特（Eric Schmitt）在福斯新闻（Fox News）节目表示，对古巴的经济制裁已经奏效，古巴在国际渐趋孤立，过去来自委内瑞拉的石油供应也被切断，古巴政权来日无多。他强调，美国应持续制裁。
-
-
----
-### 川普：将颁令禁止在美资金汇往索马利亚
-
-*2026-12-27 20:02｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社华盛顿27日电） 美国总统川普今天表示，将寻求禁止从美国汇款至索马利亚。这是他针对索马利亚移民社群的最新举措。
-
-发表时间： 27/12/2026 - 21:02
-
-川普在自家社群平台「真实社群」（Truth Social）发文：「索马利亚诈骗分子……侵吞数十亿美元社会福利金，将款项汇往索马利亚。」他声称这些钱「经常落入罪犯、恐怖及激进分子手中」。
-
-川普表示，将很快透过行政命令实施这项汇款禁令。
-
-这项命令将是川普政府打压索马利亚移民社群的又一项措施。川普经常出言贬抑索马利亚移民。
-
-美国国务院本月宣布，计划遣返未取得永久居留权的索马利亚难民，理由是这些人构成「威胁美国公共安全与国家利益一类的外国人」。
-
-一名联邦法官上周下令暂停这项计画，以便留出更多时间供各方陈述论点，并「避免对将受影响的4440名索马利亚难民造成无法弥补的伤害」。
-
-川普曾一概将索马利亚移民称为「低智商的人」。
-
-他也曾对明尼苏达州民主党籍联邦众议员欧玛（Ilhan Omar）人身攻击。欧玛具有索马利亚血统，10月曾遭联邦探员搜查。
-
-美国国土安全部先前已撤销索马利亚公民的「临时保护身分」。这项身分可让持有者免遭遣返，适用对象是因战争、天灾或其他特殊情况，被认定返国将面临危险的人。
-
-
----
-### 加勒比海共同体表态　愿居中斡旋古巴与美国
-
-*2026-12-27 18:12｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社盖亚那首都乔治城27日电） 随外界日益担心华府恐采军事行动推翻古巴的共党政府，加勒比海共同体（CARICOM）今天提出愿居中斡旋古巴与美国的谈判。
-
-发表时间： 27/12/2026 - 19:12
-
-由区域内23个国家地区组成的加勒比海共同体表示，他们「随时准备好」以对话协调者的身分与美、古政府接触，以免双方爆发冲突。美国与古巴皆非加勒比海共同体成员。
-
-加勒比海共同体在一份声明指出，他们的目标是推动「具建设性的外交进程，以缓和紧张局势、避免军事对抗、缓解人道主义危机，并创造有利于古巴逐步实现经济、社会与政治正常化的条件」。
-
-当前外界揣测美军可能军事介入古巴；法新社分析美军已向邻近古巴的佛罗里达州各基地部署至少22架军机。古巴总统则在26日誓言绝不会投降。
-
-之前有多家媒体披露，美军已针对古巴拟定军事干预计画。自今年1月委内瑞拉总统马杜洛（Nicolas Maduro）遭美军抓捕后，原本由委国供应古巴石油的管道中断，古巴实际上便一直处于美国的石油封锁之下。
-
-美国本周稍早举行大规模军事演习。总统川普24日表示，他将于未来几周内决定是否发动军事行动。
-
-加勒比海共同体在声明中说：「各国领袖对古巴人民的困境，以及军事行动对普通民众生活所带来的严重冲击表达关切。」
-
-声明强调，加勒比海共同体致力维护他们的原则，包括「不干涉、不干预他国内政、尊重主权、遵守法治，以及尊重人权与民主」。
-
-然而成员中的盖亚那（Guyana）对加勒比海共同体的表态「持保留立场」；而千里达及托巴哥（Trinidad and Tobago）则划清界线，表示「不参与这份声明」。
-
-千里达及托巴哥先前曾允许一艘美国军舰泊靠，作为华府在加勒比海军事部署的一环，当时也促成马杜洛遭美军抓捕。盖亚那则在与委内瑞拉就蕴藏丰富石油的艾瑟奎波（Essequibo）地区主权争议中，获美国支持。
-
-
----
-### ISS太空人再度出舱漫步　继续更换冷却泵
-
-*2026-12-27 14:32｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社华盛顿27日电） 美国国家航空暨太空总署（NASA）表示，国际太空站（ISS）两名太空人继平安夜出舱漫步后，今天上午再度展开太空漫步，以更换故障的冷却泵。
-
-发表时间： 27/12/2026 - 15:32
-
-NASA太空人梅农（Anil Menon）与加拿大太空总署（Canadian Space Agency）太空人库特里克（Joshua Kutryk）曾于24日出舱，历时超过6小时，但未能完成维修。
-
-美东时间今天上午7时30分（格林威治时间12时30分）前不久，两人再度离开这座绕行地球的太空实验室，执行维修任务。
-
-NASA曾表示，由于外部冷却回路21日意外停止运作，可能需要进行多次出舱作业。
-
-国际太空站还有另一套冷却系统，正持续正常运作。但NASA表示，为了安全起见，两套系统都必须全面正常运作。
-
-根据NASA的说法，两人今天将继续设法拆下故障的冷却泵，并在「时间允许的情况下」安装新装置。
-
-今天这次舱外活动，是人类为了建造、升级或维修这座轨道实验室所进行的第288次太空漫步。
-
-
----
-### 美官员批评禁庆祝耶诞和新年影响观光　马尔地夫撤销禁令
-
-*2026-12-27 14:02｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社马尔地夫首都玛莱27日电） 以伊斯兰教为国教的马尔地夫，近日宣布禁止庆祝耶诞节与新年，遭美国官员批评此举将会影响当地观光后，现已撤销这道禁令。
-
-发表时间： 27/12/2026 - 15:02
-
-法新社报导，马尔地夫是印度洋上的低洼岛国，由1192座小珊瑚岛与环礁组成，也是南亚顶级奢华旅游胜地之一，观光业是该国重要收入来源。
-
-马尔地夫伊斯兰事务与宗教基金部（Ministry of Islamic Affairs and Endowments）于12月21日发布命令，禁止庆祝或宣传耶诞节活动，包括设置耶诞树、穿着耶诞老人服装，以及举办音乐表演和派对等聚会。限制范围涵盖商业场所，还有外国游客经常造访的有人居住岛屿。命令下达后引发外界关切。
-
-该部门昨天表示，这份通告是在「部长交接期间发出，并未经过必要的核准流程及既定跨部会协商程序」。当局已下令对该通告的发布过程展开内部调查。
-
-美国国务次卿罗杰斯（Sarah Rogers）批评该禁令，警告这可能影响美国游客后不久，马尔地夫就撤回禁令。
-
-罗杰斯在社群平台X发文说：「马尔地夫先吸引国际游客花费钜资，前往偏远环礁过耶诞节，接着却宣布按伊斯兰教法（Sharia Law）禁止耶诞『活动』，甚至明确适用于外国游客。」
-
-她指出：「出国旅游的美国人有权知道自己即将面对什么情况」，并表示美国领事官员已准备好随时为美国公民提供协助。
-
-
----
 ### 美国跨党派议员反对特朗普对古巴动武
 
 *2026-12-27 19:32｜华盛顿特约记者 陈米亚*
@@ -398,7 +494,7 @@ NASA曾表示，由于外部冷却回路21日意外停止运作，可能需要�
 
 发表时间： 27/12/2026 - 20:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F25ff8b52-0077-11f2-8a2e-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26357702625753.jpg&q=75"></div><p align="center"><em>2026年12月23日星期三，在古巴哈瓦那，渔民亚历山大·罗德里格斯（Alexander Rodríguez）展示了他捕获的“鲣鱼”（bonito）。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/25ff8b52-0077-11f2-8a2e-b345180e84f4/w:1024/p:16x9/AP26357702625753.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月23日星期三，在古巴哈瓦那，渔民亚历山大·罗德里格斯（Alexander Rodríguez）展示了他捕获的“鲣鱼”（bonito）。</em></p>
 
 2026年12月23日星期三，在古巴哈瓦那，渔民亚历山大·罗德里格斯（Alexander Rodríguez）展示了他捕获的“鲣鱼”（bonito）。 AP Photo/Ramon Espinosa - Ramon Espinosa
 
@@ -450,7 +546,7 @@ NASA曾表示，由于外部冷却回路21日意外停止运作，可能需要�
 
 发表时间： 27/12/2026 - 19:38 更改时间： 27/12/2026 - 22:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9d6c10ee-0215-11f2-aab1-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2Fexterior-bhv-marais-by-1.jpg&q=75"></div><p align="center"><em>універмаг париж</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9d6c10ee-0215-11f2-aab1-c96e65c7c051/w:1024/p:16x9/exterior-bhv-marais-by-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>універмаг париж</em></p>
 
 BHV Marais（Bazar de l’Hôtel de Ville）位于历史悠久的玛黑区（Marais），坐落在巴黎市政厅对面，是巴黎最古老、最著名的百货商店之一。 © 网络
 
@@ -484,7 +580,7 @@ BHV总裁卡尔-斯特凡纳·科唐丹（Karl-Stéphane Cottendin）称：“BH
 
 发表时间： 27/12/2026 - 16:58
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fef1a2a32-020d-11f2-ac7d-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26361513523062.jpg&q=75"></div><p align="center"><em>2026年12月27日星期日，在黎巴嫩贝鲁特南郊达希耶（Dahiyeh），蒙面真主党人围在高级指挥官哈吉·阿布·伊萨（Hajj Abu Issa 真名穆罕默德·阿里·沙拉夫）的灵柩旁。伊萨在前一天的以色列袭击中丧生。（美联社照片/Hussein Malla）</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ef1a2a32-020d-11f2-ac7d-b345180e84f4/w:1024/p:16x9/AP26361513523062.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月27日星期日，在黎巴嫩贝鲁特南郊达希耶（Dahiyeh），蒙面真主党人围在高级指挥官哈吉·阿布·伊萨（Hajj Abu Issa 真名穆罕默德·阿里·沙拉夫）的灵柩旁。伊萨在前一天的以色列袭击中丧生。（美联社照片/Hussein Malla）</em></p>
 
 2026年12月27日星期日，在黎巴嫩贝鲁特南郊达希耶（Dahiyeh），蒙面真主党人围在高级指挥官哈吉·阿布·伊萨（Hajj Abu Issa 真名穆罕默德·阿里·沙拉夫）的灵柩旁。伊萨在前一天的以色列袭击中丧生。（美联社照片/Hussein Malla） AP Photo/Hussein Malla - Hussein Malla
 
@@ -516,7 +612,7 @@ BHV总裁卡尔-斯特凡纳·科唐丹（Karl-Stéphane Cottendin）称：“BH
 
 发表时间： 27/12/2026 - 16:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5c27fe32-020a-11f2-ace3-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26360673785973.jpg&q=75"></div><p align="center"><em>2026年12月26日星期六夜，在以色列特拉维夫，右翼示威者挥舞着以色列国旗，抗议阿拉伯各党支持的加迪·艾森科特（Gadi Eisenkot）政府。（美联社照片/Ariel Schalit）</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5c27fe32-020a-11f2-ace3-216aed18483f/w:1024/p:16x9/AP26360673785973.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月26日星期六夜，在以色列特拉维夫，右翼示威者挥舞着以色列国旗，抗议阿拉伯各党支持的加迪·艾森科特（Gadi Eisenkot）政府。（美联社照片/Ariel Schalit）</em></p>
 
 2026年12月26日星期六夜，在以色列特拉维夫，右翼示威者挥舞着以色列国旗，抗议阿拉伯各党支持的加迪·艾森科特（Gadi Eisenkot）政府。（美联社照片/Ariel Schalit） AP Photo/Ariel Schalit - Ariel Schalit
 
@@ -566,7 +662,7 @@ BHV总裁卡尔-斯特凡纳·科唐丹（Karl-Stéphane Cottendin）称：“BH
 
 发表时间： 27/12/2026 - 15:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6edf2edc-f225-11f1-8045-7347ce762d59%2Fw%3A1024%2Fp%3A16x9%2FAP26341080024056.jpg&q=75"></div><p align="center"><em>在这张截取自菲律宾海岸警卫队提供的视频画面中，2026年12月5日（周六），在存在争议的南海海域，一艘中国海警船正向菲律宾海岸警卫队的“特蕾莎·马格巴努阿”号（BRP Teresa Magbanua）发射高压水炮。（图片来源：菲律宾海岸警卫队，经由美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6edf2edc-f225-11f1-8045-7347ce762d59/w:1024/p:16x9/AP26341080024056.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在这张截取自菲律宾海岸警卫队提供的视频画面中，2026年12月5日（周六），在存在争议的南海海域，一艘中国海警船正向菲律宾海岸警卫队的“特蕾莎·马格巴努阿”号（BRP Teresa Magbanua）发射高压水炮。（图片来源：菲律宾海岸警卫队，经由美联社）</em></p>
 
 在这张截取自菲律宾海岸警卫队提供的视频画面中，2026年12月5日（周六），在存在争议的南海海域，一艘中国海警船正向菲律宾海岸警卫队的“特蕾莎·马格巴努阿”号（BRP Teresa Magbanua）发射高压水炮。（图片来源：菲律宾海岸警卫队，经由美联社） Philippine Coast Guard via AP
 
@@ -668,7 +764,7 @@ Stratbase执行长曼希特（Dindo Manhit）表示，调查结果反映出民�
 
 美国总统特朗普近日表示，将在未来几周内决定是否对古巴采取军事行动。与此同时，军方正在佛罗里达州及加勒比海地区加强部署。美国究竟在释放什么信号？军事干预古巴的可能性有多大？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F91f54ae0-012b-11f2-a07f-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg&q=75"></div><p align="center"><em>The USS Hershel "Woody" Williams at sea near the coast of Cuba, December 24, 2026, in this screengrab obtained from a video. Scott Sanfilippo/ScottsCruises.com/via REUTERS THIS IMAGE HAS BEEN SUPPLIED BY A THIRD PARTY. MANDATORY CREDIT. NO RESALES. NO ARCHIVES. THIS IMAGE WAS PROCESSED BY REUTERS TO ENHANCE QUALITY, AN UNPROCESSED VERSION HAS BEEN PROVIDED SEPARATELY. The location and date of the video was verified from original file metadata. Coordinates: 21.4435826,-76.6009737. Coordinates where the video was filmed are located 12 kilometers from Playa Covarrubias, Cuba. The identity of the vessel was verified from stern and deck that matched archive imagery of USS Hershel “Woody” Williams. Ship tracking data shows the US vessel passed right along the MS Volendam cruise, where the video was filmed, on December 24. TPX IMAGES OF THE DAY</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/91f54ae0-012b-11f2-a07f-dda51d11c6f2/w:1024/p:16x9/2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>The USS Hershel "Woody" Williams at sea near the coast of Cuba, December 24, 2026, in this screengrab obtained from a video. Scott Sanfilippo/ScottsCruises.com/via REUTERS THIS IMAGE HAS BEEN SUPPLIED BY A THIRD PARTY. MANDATORY CREDIT. NO RESALES. NO ARCHIVES. THIS IMAGE WAS PROCESSED BY REUTERS TO ENHANCE QUALITY, AN UNPROCESSED VERSION HAS BEEN PROVIDED SEPARATELY. The location and date of the video was verified from original file metadata. Coordinates: 21.4435826,-76.6009737. Coordinates where the video was filmed are located 12 kilometers from Playa Covarrubias, Cuba. The identity of the vessel was verified from stern and deck that matched archive imagery of USS Hershel “Woody” Williams. Ship tracking data shows the US vessel passed right along the MS Volendam cruise, where the video was filmed, on December 24. TPX IMAGES OF THE DAY</em></p>
 
 The USS Hershel "Woody" Williams at sea near the coast of Cuba, December 24, 2026, in this screengrab obtained from a video. Scott Sanfilippo/ScottsCruises.com/via REUTERS THIS IMAGE HAS BEEN SUPPLIED BY A THIRD PARTY. MANDATORY CREDIT. NO RESALES. NO ARCHIVES. THIS IMAGE WAS PROCESSED BY REUTERS TO ENHANCE QUALITY, AN UNPROCESSED VERSION HAS BEEN PROVIDED SEPARATELY. The location and date of the video was verified from original file metadata. Coordinates: 21.4435826,-76.6009737. Coordinates where the video was filmed are located 12 kilometers from Playa Covarrubias, Cuba. The identity of the vessel was verified from stern and deck that matched archive imagery of USS Hershel “Woody” Williams. Ship tracking data shows the US vessel passed right along the MS Volendam cruise, where the video was filmed, on December 24. TPX IMAGES OF THE DAY Scott Sanfilippo via REUTERS - Scott Sanfilippo
 
@@ -719,98 +815,6 @@ The USS Hershel "Woody" Williams at sea near the coast of Cuba, December 24, 202
 加勒比海的紧张气氛正在升高，但美国是否真的会对古巴动武，目前仍不明朗。
 
 標籤：美国、古巴、国际、要闻解说
-
-
----
-### 巴黎标志性百货商店BHV在营业170年后永久关门
-
-*2026-12-27 12:55｜古莉*
-
-巴黎标志性百货商店BHV玛黑店（BHV Marais）因未能获得足够有力的收购要约，周日晚将永久关闭，结束其170年的历史，这令最后一批在店内流连的顾客深感惋惜。
-
-发表时间： 27/12/2026 - 13:55
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7098f2ce-01bd-11f2-821a-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP25308540533663.jpg&q=75"></div><p align="center"><em>2025年11月4日，巴黎BHV百货公司（市政厅集市）的外景。</em></p>
-
-2025年11月4日，巴黎BHV百货公司（市政厅集市）的外景。 © Aurelien Morissard / AP
-
-这个“市政厅百货”（BHV）于1856年在法国首都巴黎市政厅附近开业，多年来已成为奠定巴黎商业声誉的标志性商号之一。
-
-BHV原本计划营业至2027年1月11日，届时巴黎经济事务法院将就清算事宜作出裁决。但在12月18日的听证会上，经审查的所有收购要约均未达到要求。
-
-据法新社报道，周日11点前不久，约有五十人正在等待商场开门，他们纷纷表达了看到这个商场最终关闭的悲伤之情。
-
-弗洛拉·特里斯坦在该商场的家居修缮区回忆她儿时与母亲共度的“童年往事”说：“这真令人难过（……），一个时代就此翻篇了”。
-
-法新社遇到了一位深受顾客喜爱的家居修缮区销售员，他拒绝接受采访，但还是忍不住喃喃道：“太难了，真的太难过了。”
-
-近年来一直经营困难的BHV拥有约650名员工，其困境主要源于跟供应商之间的紧张关系，以及2025年底与中国电商平台希音Shein达成合作后引发的争议。
-
-该公司已进入停付状态，并于11月初进入司法重组程序。
-
-2023年，这家百货公司曾被梅尔林（Frédéric Merlin）旗下的百货公司集团（SGM）从老佛爷百货（Galeries Lafayette）手中收购。2026年6月，梅尔林以亏损价格将SEGM BHV（旗下包括BHV Marais和位于巴黎郊区的BHV Parly2分店——后者也将于本周日关闭）转售给数名高管，这些高管随后公布了一项旨在使公司重回正轨的复兴计划。
-
-但据管理层称，由于与大楼业主存在利益分歧，公司出现了资金短缺。
-
-除了这些财务困难外，该公司还面临法律纠纷。法国女装成衣联合会以及来自时尚、装饰和美容行业的29家企业以“背信”为由对BHV百货的经营者提起诉讼，指控其拖欠290万欧元款项。
-
-企业家塞德里克·梅斯顿（Cédric Meston）——他于10月收购了著名的法国玻璃器皿品牌杜拉莱克斯（Duralex）——曾考虑收购该百货公司。但他周六向法新社表示，由于未能与物业所有者布鲁克菲尔德基金（Brookfield）就租金金额达成一致，最终未提交正式报价。
-
-標籤：法国、经济
-
-
----
-### 塞尔维亚总统选举：民主转型成为核心议题
-
-*2026-12-27 09:55｜更新：2026-12-27 11:44｜艾娃*
-
-塞尔维亚今天（12月27日）举行总统选举，这一选举被视为该国民主转型的重要一步。前总统武契奇辞职后，由反腐败、支持民主的学生运动所支持的政治力量，在10月25日的议会选举中获胜，取得多数席位。
-
-发表时间： 27/12/2026 - 10:55 更改时间： 27/12/2026 - 12:44
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc0eb082e-0141-11f2-aba0-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261224-E3D483H-v1-HighRes-SerbiaPoliticsElection.jpg&q=75"></div><p align="center"><em>Des panneaux d'affichage de campagne électorale du candidat à la présidence Radomir Saicic (à gauche), sur lesquels on peut lire « Nous savons qui », et du candidat à la présidence Ivica Dacic (à droite), sur lesquels on peut lire « Pas de capitulation », à Belgrade, en Serbie, le 24 décembre 2026.</em></p>
-
-Des panneaux d'affichage de campagne électorale du candidat à la présidence Radomir Saicic (à gauche), sur lesquels on peut lire « Nous savons qui », et du candidat à la présidence Ivica Dacic (à droite), sur lesquels on peut lire « Pas de capitulation », à Belgrade, en Serbie, le 24 décembre 2026. AFP - OLIVER BUNIC
-
-据报道，本次总统选举共有三名候选人，包括学生运动推举的贝尔格莱德大学化学教授拉多米尔·赛西奇、即将卸任的内政部长伊维察·达契奇，以及商人博戈柳布·卡里奇。前总统武契奇领导的塞尔维亚进步党没有推出候选人。此前民调显示，大选教授赛西奇的支持率领先其他候选人。
-
-本台驻贝尔格莱德记者发回的报道指出，塞尔维亚学生运动的崛起，源于2024年11月诺维萨德火车站顶棚坍塌事故。事故造成16人死亡，引发大规模反腐败抗议。此后，学生运动逐渐发展成为政治力量，并在议会选举中获得250个席位中的140席。
-
-新议会成立后，司法和警察系统展开一系列反腐行动，超过150名前政府时期的官员和商界人士被捕，其中包括前政府高层及安全部门负责人。不过，武契奇阵营仍保有约100个议席，并持续批评学生运动的政治路线。
-
-不过，塞尔维亚学生运动并未采取传统政党模式，而是通过各院系的学生举行会议，也就是所谓的“全体会议”，以集体讨论和投票方式决定政治事务。这种去中心化组织方式，既受到支持者的欢迎，也成为政治争议的焦点。
-
-新政府预计将于明年1月就职。反腐败、媒体透明度，以及安全部门改革，将成为新政治格局面临的主要挑战。不过，塞尔维亚是否能借本次选举实现制度性转型，仍有待观察。
-
-標籤：塞尔维亚、选举、欧洲
-
-
----
-### 东京举行要求释放被俄罗斯扣押的日本记者集会
-
-*2026-12-27 09:17｜东京特约记者 楚良一*
-
-12月26日，要求俄罗斯当局释放被拘押的《北海道新闻》记者今井裕纪的集会在东京池袋举行。现场约有200人参加，包括线上参与者在内，参加人数超过400人。观看YouTube直播时，发现已有600多人在线观看。
-
-发表时间： 27/12/2026 - 10:17
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F97d982e8-f481-11f1-9038-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F2026-12-09T162154Z-194527299-RC2F4PAIG9B1-RTRMADP-3-RUSSIA-JAPAN-JOURNALIST.jpg&q=75"></div><p align="center"><em>2026年12月9日，日本《北海道新闻》记者今井裕基，在莫斯科出席庭审后离开法庭。此前，法庭裁定延长了对其的审前羁押期限。</em></p>
-
-2026年12月9日，日本《北海道新闻》记者今井裕基，在莫斯科出席庭审后离开法庭。此前，法庭裁定延长了对其的审前羁押期限。 REUTERS - Anastasia Barashkova
-
-会上宣读了今井记者的留言：“多亏了大家，我才能继续保持希望。衷心感谢大家对我的支持。”
-
-她说：“我是今井裕纪的妻子望美。非常感谢大家关注我丈夫遭俄罗斯拘押一事，并给予声援和支持。大家的关切、鼓励的话语以及寄来的信件，都给了他极大的鼓舞。
-
-我从丈夫那里带来了他想对所有支持他的人说的话：‘多亏了大家，我才能继续保持希望。衷心感谢大家对我的支持。’
-
-拘押事件已经呈现出长期化的趋势。正因如此，我希望大家能够向身边的人传达这样一个事实：一位儿子、一位丈夫、一位父亲、一位同事、一位朋友、一位新闻记者，如今正被关押在狭小的牢房里。”
-
-俄罗斯莫斯科一家法院12月9日作出决定，将因涉嫌间谍活动而被拘押的《北海道新闻》记者今井裕纪的羁押期限延长3个月，至明年3月13日。此前，他的羁押期限原定于12月12日届满。出庭的今井记者表示：“我是一名《北海道新闻》的记者，除此之外，我什么也不是。”他否认了相关指控。
-
-今井的辩护律师于12月14日向莫斯科市法院提出申诉，对莫斯科列福尔托沃区法院将今井记者的羁押期限延长至明年3月13日的决定表示不服。该称，相关审理预计将在新年之后进行。
-
-標籤：日本、俄罗斯、国际
 
 
 ---
@@ -884,6 +888,98 @@ Des panneaux d'affichage de campagne électorale du candidat à la présidence R
 
 
 ---
+### 巴黎标志性百货商店BHV在营业170年后永久关门
+
+*2026-12-27 12:55｜古莉*
+
+巴黎标志性百货商店BHV玛黑店（BHV Marais）因未能获得足够有力的收购要约，周日晚将永久关闭，结束其170年的历史，这令最后一批在店内流连的顾客深感惋惜。
+
+发表时间： 27/12/2026 - 13:55
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7098f2ce-01bd-11f2-821a-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP25308540533663.jpg&q=75"></div><p align="center"><em>2025年11月4日，巴黎BHV百货公司（市政厅集市）的外景。</em></p>
+
+2025年11月4日，巴黎BHV百货公司（市政厅集市）的外景。 © Aurelien Morissard / AP
+
+这个“市政厅百货”（BHV）于1856年在法国首都巴黎市政厅附近开业，多年来已成为奠定巴黎商业声誉的标志性商号之一。
+
+BHV原本计划营业至2027年1月11日，届时巴黎经济事务法院将就清算事宜作出裁决。但在12月18日的听证会上，经审查的所有收购要约均未达到要求。
+
+据法新社报道，周日11点前不久，约有五十人正在等待商场开门，他们纷纷表达了看到这个商场最终关闭的悲伤之情。
+
+弗洛拉·特里斯坦在该商场的家居修缮区回忆她儿时与母亲共度的“童年往事”说：“这真令人难过（……），一个时代就此翻篇了”。
+
+法新社遇到了一位深受顾客喜爱的家居修缮区销售员，他拒绝接受采访，但还是忍不住喃喃道：“太难了，真的太难过了。”
+
+近年来一直经营困难的BHV拥有约650名员工，其困境主要源于跟供应商之间的紧张关系，以及2025年底与中国电商平台希音Shein达成合作后引发的争议。
+
+该公司已进入停付状态，并于11月初进入司法重组程序。
+
+2023年，这家百货公司曾被梅尔林（Frédéric Merlin）旗下的百货公司集团（SGM）从老佛爷百货（Galeries Lafayette）手中收购。2026年6月，梅尔林以亏损价格将SEGM BHV（旗下包括BHV Marais和位于巴黎郊区的BHV Parly2分店——后者也将于本周日关闭）转售给数名高管，这些高管随后公布了一项旨在使公司重回正轨的复兴计划。
+
+但据管理层称，由于与大楼业主存在利益分歧，公司出现了资金短缺。
+
+除了这些财务困难外，该公司还面临法律纠纷。法国女装成衣联合会以及来自时尚、装饰和美容行业的29家企业以“背信”为由对BHV百货的经营者提起诉讼，指控其拖欠290万欧元款项。
+
+企业家塞德里克·梅斯顿（Cédric Meston）——他于10月收购了著名的法国玻璃器皿品牌杜拉莱克斯（Duralex）——曾考虑收购该百货公司。但他周六向法新社表示，由于未能与物业所有者布鲁克菲尔德基金（Brookfield）就租金金额达成一致，最终未提交正式报价。
+
+標籤：法国、经济
+
+
+---
+### 塞尔维亚总统选举：民主转型成为核心议题
+
+*2026-12-27 09:55｜更新：2026-12-27 11:44｜艾娃*
+
+塞尔维亚今天（12月27日）举行总统选举，这一选举被视为该国民主转型的重要一步。前总统武契奇辞职后，由反腐败、支持民主的学生运动所支持的政治力量，在10月25日的议会选举中获胜，取得多数席位。
+
+发表时间： 27/12/2026 - 10:55 更改时间： 27/12/2026 - 12:44
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c0eb082e-0141-11f2-aba0-216aed18483f/w:1024/p:16x9/AFP-20261224-E3D483H-v1-HighRes-SerbiaPoliticsElection.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Des panneaux d'affichage de campagne électorale du candidat à la présidence Radomir Saicic (à gauche), sur lesquels on peut lire « Nous savons qui », et du candidat à la présidence Ivica Dacic (à droite), sur lesquels on peut lire « Pas de capitulation », à Belgrade, en Serbie, le 24 décembre 2026.</em></p>
+
+Des panneaux d'affichage de campagne électorale du candidat à la présidence Radomir Saicic (à gauche), sur lesquels on peut lire « Nous savons qui », et du candidat à la présidence Ivica Dacic (à droite), sur lesquels on peut lire « Pas de capitulation », à Belgrade, en Serbie, le 24 décembre 2026. AFP - OLIVER BUNIC
+
+据报道，本次总统选举共有三名候选人，包括学生运动推举的贝尔格莱德大学化学教授拉多米尔·赛西奇、即将卸任的内政部长伊维察·达契奇，以及商人博戈柳布·卡里奇。前总统武契奇领导的塞尔维亚进步党没有推出候选人。此前民调显示，大选教授赛西奇的支持率领先其他候选人。
+
+本台驻贝尔格莱德记者发回的报道指出，塞尔维亚学生运动的崛起，源于2024年11月诺维萨德火车站顶棚坍塌事故。事故造成16人死亡，引发大规模反腐败抗议。此后，学生运动逐渐发展成为政治力量，并在议会选举中获得250个席位中的140席。
+
+新议会成立后，司法和警察系统展开一系列反腐行动，超过150名前政府时期的官员和商界人士被捕，其中包括前政府高层及安全部门负责人。不过，武契奇阵营仍保有约100个议席，并持续批评学生运动的政治路线。
+
+不过，塞尔维亚学生运动并未采取传统政党模式，而是通过各院系的学生举行会议，也就是所谓的“全体会议”，以集体讨论和投票方式决定政治事务。这种去中心化组织方式，既受到支持者的欢迎，也成为政治争议的焦点。
+
+新政府预计将于明年1月就职。反腐败、媒体透明度，以及安全部门改革，将成为新政治格局面临的主要挑战。不过，塞尔维亚是否能借本次选举实现制度性转型，仍有待观察。
+
+標籤：塞尔维亚、选举、欧洲
+
+
+---
+### 东京举行要求释放被俄罗斯扣押的日本记者集会
+
+*2026-12-27 09:17｜东京特约记者 楚良一*
+
+12月26日，要求俄罗斯当局释放被拘押的《北海道新闻》记者今井裕纪的集会在东京池袋举行。现场约有200人参加，包括线上参与者在内，参加人数超过400人。观看YouTube直播时，发现已有600多人在线观看。
+
+发表时间： 27/12/2026 - 10:17
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/97d982e8-f481-11f1-9038-af8654021c81/w:1024/p:16x9/2026-12-09T162154Z-194527299-RC2F4PAIG9B1-RTRMADP-3-RUSSIA-JAPAN-JOURNALIST.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月9日，日本《北海道新闻》记者今井裕基，在莫斯科出席庭审后离开法庭。此前，法庭裁定延长了对其的审前羁押期限。</em></p>
+
+2026年12月9日，日本《北海道新闻》记者今井裕基，在莫斯科出席庭审后离开法庭。此前，法庭裁定延长了对其的审前羁押期限。 REUTERS - Anastasia Barashkova
+
+会上宣读了今井记者的留言：“多亏了大家，我才能继续保持希望。衷心感谢大家对我的支持。”
+
+她说：“我是今井裕纪的妻子望美。非常感谢大家关注我丈夫遭俄罗斯拘押一事，并给予声援和支持。大家的关切、鼓励的话语以及寄来的信件，都给了他极大的鼓舞。
+
+我从丈夫那里带来了他想对所有支持他的人说的话：‘多亏了大家，我才能继续保持希望。衷心感谢大家对我的支持。’
+
+拘押事件已经呈现出长期化的趋势。正因如此，我希望大家能够向身边的人传达这样一个事实：一位儿子、一位丈夫、一位父亲、一位同事、一位朋友、一位新闻记者，如今正被关押在狭小的牢房里。”
+
+俄罗斯莫斯科一家法院12月9日作出决定，将因涉嫌间谍活动而被拘押的《北海道新闻》记者今井裕纪的羁押期限延长3个月，至明年3月13日。此前，他的羁押期限原定于12月12日届满。出庭的今井记者表示：“我是一名《北海道新闻》的记者，除此之外，我什么也不是。”他否认了相关指控。
+
+今井的辩护律师于12月14日向莫斯科市法院提出申诉，对莫斯科列福尔托沃区法院将今井记者的羁押期限延长至明年3月13日的决定表示不服。该称，相关审理预计将在新年之后进行。
+
+標籤：日本、俄罗斯、国际
+
+
+---
 ### 中国50多家第三方支付机构遭黑客AI入侵，有企业损失数百万元
 
 *2026-12-27 09:08｜更新：2026-12-27 09:18｜林兰*
@@ -892,7 +988,7 @@ Des panneaux d'affichage de campagne électorale du candidat à la présidence R
 
 发表时间： 27/12/2026 - 10:08 更改时间： 27/12/2026 - 10:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2eea108a-01d4-11f2-9ff2-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-11T074304Z-1370663693-RC2K8OACWEQM-RTRMADP-3-CYBERSECURITY-BORDER.jpg&q=75"></div><p align="center"><em>路透社黑客网络攻击图片</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2eea108a-01d4-11f2-9ff2-216aed18483f/w:1024/p:16x9/2026-12-11T074304Z-1370663693-RC2K8OACWEQM-RTRMADP-3-CYBERSECURITY-BORDER.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>路透社黑客网络攻击图片</em></p>
 
 路透社黑客网络攻击图片 REUTERS - Dado Ruvic
 
@@ -918,7 +1014,7 @@ Des panneaux d'affichage de campagne électorale du candidat à la présidence R
 
 发表时间： 26/12/2026 - 22:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbbdaaf26-0171-11f2-b906-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-25T025415Z-1611013935-RC2MEPAX6JI4-RTRMADP-3-USA-TRUMP.jpg&q=75"></div><p align="center"><em>US President Donald Trump and first lady Melania Trump talk to members of the US Military via a virtual call on Christmas Eve at Mar-a-Lago in Palm Beach</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bbdaaf26-0171-11f2-b906-216aed18483f/w:1024/p:16x9/2026-12-25T025415Z-1611013935-RC2MEPAX6JI4-RTRMADP-3-USA-TRUMP.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>US President Donald Trump and first lady Melania Trump talk to members of the US Military via a virtual call on Christmas Eve at Mar-a-Lago in Palm Beach</em></p>
 
 US President Donald Trump and first lady Melania Trump talk to members of the US Military via a virtual call on Christmas Eve at Mar-a-Lago in Palm Beach REUTERS - Nathan Howard
 
@@ -964,7 +1060,7 @@ US President Donald Trump and first lady Melania Trump talk to members of the US
 
 发表时间： 26/12/2026 - 22:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F256e28a6-fdf7-11f1-96f7-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T091813Z-1069635771-RC2AAPAUOQIR-RTRMADP-3-UKRAINE-CRISIS-POLAND-RUSSIA.jpg&q=75"></div><p align="center"><em>Anti-tank barriers on Poland's border with Russia</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/256e28a6-fdf7-11f1-96f7-b345180e84f4/w:1024/p:16x9/2026-12-21T091813Z-1069635771-RC2AAPAUOQIR-RTRMADP-3-UKRAINE-CRISIS-POLAND-RUSSIA.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Anti-tank barriers on Poland's border with Russia</em></p>
 
 Anti-tank barriers on Poland's border with Russia REUTERS - Kuba Stezycki
 
@@ -979,122 +1075,6 @@ Anti-tank barriers on Poland's border with Russia REUTERS - Kuba Stezycki
 今年11月和7月，俄罗斯巡航导弹曾先后在波兰境内坠毁，波兰当时将这些事件定性为挑衅行为。
 
 標籤：波兰、俄罗斯、军事、欧洲
-
-
----
-### 要闻分析 - 华为22岁女员工疑遭霸凌坠楼身亡，中国年轻人的职场困境再引关注
-
-*2026-12-26 21:48*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div>
-
-发表时间： 26/12/2026 - 22:48
-
-长期以来，劳工议题一直是中国社会颇具争议的议题之一，往往能带来激烈的讨论，这次也不例外。星期五（12月25日）圣诞节当天，一则关于“华为财经 22 岁女员工疑遭霸凌跳楼”的话题冲上微博热搜。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7bf4675e-0175-11f2-b91d-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FScreenshot-2026-12-26-223619.png&q=75"></div><p align="center"><em>星期五（12月25日）圣诞节当天，一则关于“华为财经 22 岁女员工疑遭霸凌跳楼”的话题冲上微博热搜。</em></p>
-
-星期五（12月25日）圣诞节当天，一则关于“华为财经 22 岁女员工疑遭霸凌跳楼”的话题冲上微博热搜。 © 网络视频截图
-
-据悉，这名22岁的华为员工是华为财务部门的实习生，名为许艺馨。12月21日，她从公司宿舍24楼坠楼身亡。四天后，也就是12月25日，这起事件开始引发广泛的讨论，并且登上微博热搜榜首。许艺馨的家人指控，她生前长期遭受职场霸凌。
-
-根据许艺馨家属的指控，女儿在工作期间长期遭到公司导师的排挤、冷落和言语贬低。这篇广泛流传的聊天记录称，在开会的时候，许艺馨遇到不会的代码去问这位老师时，她却不予回应，而是发来几百页文件让她自己去找。平时大部分时候对许艺馨置之不理，家属称，到华为 3 个月，带教老师对许艺馨真正的辅导只有 2 次。许去问问题时，这位带教老师反而会讽刺称“新来的都会了，你还不会呀”。家属还指称，该导师与其他同事相处时态度热情、善于交际，但每当许艺馨靠近，便会突然变得冷漠甚至充满敌意，有意将她孤立于同事群体之外。
-
-除了这位导师外，许艺馨的上级和同事不断给她施加社交压力，部分同事聚在一起说许艺馨坏话，当上级交给许艺馨一个工作，需要大致整理部门所有岗位的工作进展，去询问每个岗位的同事工作内容，她被冷眼相待，鲜少有人配合，导致工作无法推进。另一个细节显示，许艺馨在离世前不久曾为部门所有同事购买咖啡，但没有一名同事敢于接受。
-
-这份尚未被华为官方回应和未被证实的聊天记录披露出许多细节，引发了公众强烈的愤怒，尤其是年轻人，不少人批评华为乃至“大厂”恶劣的职场环境，大量网民表达了对许艺馨的同情与支持，并批评华为企业内部的培训及考核压力。
-
-其实这并非劳工议题第一次进入公众舆论的视野。之前的劳工议题多与加班有关，尤其是中国的“996”工作制，每周工作六天，每天从早上9点到晚上9点，一周长达72小时，这种从阿里巴巴腾讯等大厂流传出的工作文化曾一度被广泛讨论和批评，但它并没有消失，反而成为科技公司一种常态，并且愈演愈烈，还拥有了诸如“内卷”之类的众多代名词。此前就有报道称，一名在Temu母公司拼多多工作的22岁女性在午夜过后下班回家途中晕倒身亡同样引起广泛的讨论。一些批评人士称中国的工作制度是残酷的劳动剥削，甚至可以说现代奴隶制。而华为同样以这种高强度的加班文化著称。
-
-不过，这一次的劳工议题公众讨论的核心除了工作压力，还有有毒的工作环境。许多网友对许的遭遇表示共情，不少人称自己也遭遇过类似的经历，并且呼吁停止职场PUA。甚至有自称是华为员工的网友发文称：“社会常常质疑当代年轻人的抗压能力，但我也希望社会和组织反思自己是否制造了不必要的过剩压力。我们生而为人，是有血有肉的人，有喜怒哀乐。如果组织只是想实现利益最大化而剥离我们作为人的情感和情绪诉求，那么组织需要的从来不是人，而是机器或者程序。这不是一个孤立的个案，而是我们这些平平凡凡普普通通年轻打工群体的一个缩影。”
-
-也有人跳出企业权力结构这个框架，呼吁去审视培养年轻人的教育体制和家庭环境，以及当下恶劣的经济环境。在这篇广为流传的控诉中，许艺馨的家人不断列举许本人的优秀成绩，从第一批少先队员到预备党员，因此招致了不少年轻人的反感，有人认为，家庭望子成龙式的期待为许本人带来了巨大的压力，让她不准失败，应该质疑这种从小到大被灌输的把竞争和作为人生主线的优绩主义成功学叙事，正是这套有毒的评价体系把人变得脆弱。此外，居高不下的青年失业率以及恶劣的经济环境也成为这起悲剧引发的众多讨论之一，不少人批评是当前的社会环境让许多年轻人过分恐惧失去工作，并陷入巨大的精神危机。
-
-许艺馨的一名朋友透露，悲剧发生前的几天，两人视频通话期间，许艺馨曾情绪崩溃、痛哭不止，反复质疑自己的学习能力，并透露人力资源部门人员曾暗示她可能无法通过试用期考核。与此同时，网上流传的疑似许艺馨手机备忘录内容显示，她生前可能已陷入严重的心理困境。相关文字称，她的抑郁状态已在一定程度上难以逆转，经常醒来便感到绝望，并长期受到失眠和压力困扰。
-
-许艺馨只是一个缩影，而随着科技行业有毒的工作文化日益受到公众关注，年轻人的反抗情绪也愈发高涨。但许多事件最终的结果都是相关报道与网友评论遭删帖。这次也不例外，截至目前，华为尚未给出任何官方回应，而微博热搜话题已遭屏蔽，此外，多篇呼吁问责的文章也已被删除。也有网民呼吁保持审慎，指出目前公开的信息主要来自单方面说法，事件的完整经过及相关指控仍有待进一步核实。尽管如此，围绕中国职场文化、企业责任及员工权益的讨论，恐怕并不会随着网络热度消退而结束。这起事件最终能否得到充分调查、公众关切能否获得回应，仍有待后续的观察。
-
-標籤：中国、政治、要闻分析
-
-
----
-### 基辅数千栋住宅楼供暖中断 泽连斯基警告俄军或在新年前发动大规模袭击
-
-*2026-12-26 21:24｜安娜*
-
-乌克兰总统泽连斯基周六(12月26日）表示，圣诞节停火刚一结束，俄军便再次对乌克兰发动导弹和无人机袭击，导致基辅至少3000栋住宅楼供暖中断。泽连斯基警告，俄罗斯可能在新年前发动新一轮大规模空袭。
-
-发表时间： 26/12/2026 - 22:24
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb2295b2a-0172-11f2-bed6-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-26T124052Z-2016077022-RC2OFPAYPF9Z-RTRMADP-3-UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA.jpg&q=75"></div><p align="center"><em>Aftermath of a Russian airstrike in Zaporizhzhia</em></p>
-
-Aftermath of a Russian airstrike in Zaporizhzhia via REUTERS - STATE EMERGENCY SERVICE OF UKRAI
-
-据乌克兰当局通报，此轮袭击已造成全国至少3人死亡。
-
-泽连斯基在社交媒体发表的每日例行讲话中表示，乌克兰情报部门已获得“明确情报”，显示俄方可能在新年前几天发动大规模袭击。他呼吁民众保持警惕。
-
-泽连斯基并同时呼吁缓和局势，敦促俄罗斯至少对外交努力取得的阶段性成果表现出一定的尊重。
-
-据乌克兰有关部门通报，俄军恢复空袭后，基辅的发电厂、电网及一座泵站受损。
-
-泽连斯基表示，俄军夜间共动用11枚导弹和数十架喷气式无人机，其中包括用于袭击能源设施的朝鲜制造的弹道导弹。此次袭击以及圣诞节停火生效前的一轮袭击，导致基辅至少3000栋住宅楼供暖中断，大批居民在严寒中被迫停止供暖。
-
-泽连斯基表示，受损设施的修复任务艰巨，希望欧盟作为乌克兰的主要援助方，进一步提供紧急援助。
-
-基辅市长克利奇科表示，一名在夜间袭击中受伤的人员经医院救治无效死亡，另有14人受伤，其中7人伤势严重。法新社记者周五晚间在导弹袭击警报响起后听到基辅市内传出多次爆炸声。
-
-俄罗斯方面证实恢复了对乌克兰的攻势。俄罗斯国防部在社交媒体上表示：“停火期限届满后，俄罗斯武装力量继续开展特别军事行动。”
-
-除基辅外，乌克兰其他地区也遭到袭击。在南部城市扎波罗热，当地政府通报，一名老妇死亡，另有4人受伤。近几周来，俄军加大了对这座城市的袭击力度。
-
-在美国总统特朗普斡旋下达成的圣诞节停火，是俄乌双方商定的年末节日期间三次停火中的第一次。其余两次停火分别定于12月31日至1月2日的新年期间，以及1月6日至8日的东正教圣诞节期间实施。
-
-在为期48小时的圣诞节停火期间，没有大规模空袭的报告。俄乌双方均表示，前线大部分地区的战斗已经停止，但同时相互指责对方数千次违反停火协议，主要涉及无人机袭击和炮击。
-
-参与俄乌谈判的美国特使库什纳在社交平台X上发文，感谢为维护节日期间停火作出努力的各方，并希望这几天的和平能够成为长久和平的开端。
-
-教皇利奥十四世周五在传统的圣诞祝福中为和平祈祷，特别提到乌克兰平民伤亡人数不断增加。
-
-乌克兰及其欧洲盟友呼吁俄方在接下来两次停火之间继续停止交火，但克里姆林宫周五表示，俄方将严格遵守与美国总统商定的三个停火时段，不再延长停火期限。
-
-標籤：乌克兰、俄罗斯、乌克兰战争、泽连斯基、欧洲
-
-
----
-### 欧安组织成员国就未来四年轮值主席国安排达成共识
-
-*2026-12-26 21:31｜更新：2026-12-26 21:32｜安娜*
-
-欧洲安全与合作组织（欧安组织）轮值主席国瑞士周六（12月26日）在社交平台X上宣布，尽管成员国在乌克兰战争问题上存在分歧，但各方最终就未来四年轮值主席国安排达成共识，将由挪威、阿塞拜疆、奥地利和亚美尼亚依次担任轮值主席国。
-
-发表时间： 26/12/2026 - 22:31 更改时间： 26/12/2026 - 22:32
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb5fac58a-0173-11f2-97bc-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-26T211514Z-1969814075-RC2H0PAQJ0J1-RTRMADP-3-OSCE-CHAIR.jpg&q=75"></div><p align="center"><em>33rd OSCE Ministerial Council in Lugano</em></p>
-
-33rd OSCE Ministerial Council in Lugano via REUTERS - MICHAEL BUHOLZER
-
-欧安组织是世界上最大的区域性安全组织，拥有57个成员国，也是为数不多的俄罗斯与乌克兰及西方国家共同参与的国际论坛之一。
-
-由于在乌克兰战争问题上存在分歧，欧安组织成员国此前一直未能就接替瑞士担任轮值主席国的人选达成一致。瑞士的任期将于12月底届满。
-
-欧安组织成员国周六在奥地利首都维也纳举行会议，最终不仅就下一任轮值主席国达成共识，还确定了未来四年的轮值主席国安排。
-
-瑞士外交部长卡西斯在社交平台X上表示：“常设理事会已批准有关挪威（2027年）、阿塞拜疆（2028年）、奥地利（2029年）和亚美尼亚（2030年）担任轮值主席国的提议。”他强调，这是“确保欧安组织未来四年工作连续性和行动能力的一项重大进展”。
-
-卡西斯表示，这项决定草案现已进入为期五天的所谓“默许程序”。如果欧安组织57个成员国均未提出异议，该决定将于12月31日正式获得通过。
-
-12月初，欧安组织在瑞士卢加诺举行年度峰会，但成员国未能就轮值主席国安排达成任何协议。
-
-经过数周的外交斡旋，应美国、法国、德国和英国等国的请求，挪威表示愿意于2027年接任轮值主席国。俄罗斯也表示不会提出反对，但格鲁吉亚周二阻止了协议的达成。
-
-格鲁吉亚自身竞选轮值主席国的申请遭到拒绝，因此此前一直反对由挪威、阿塞拜疆、奥地利和亚美尼亚依次担任未来四年轮值主席国的折中方案，指责这一安排未能顾及格鲁吉亚的利益。
-
-格鲁吉亚最终放弃反对，使各方得以达成共识。
-
-格鲁吉亚驻奥地利大使馆在社交平台X上表示：“格鲁吉亚展现了负责任和建设性的态度，同意欧安组织未来四年的轮值主席国安排，并同意成立一个专门工作组，推动建立按国名字母顺序轮任主席国的机制。”
-
-標籤：欧洲、政治、瑞士
 
 
 ---
@@ -1410,6 +1390,122 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 
 ---
+### 要闻分析 - 华为22岁女员工疑遭霸凌坠楼身亡，中国年轻人的职场困境再引关注
+
+*2026-12-26 21:48*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div>
+
+发表时间： 26/12/2026 - 22:48
+
+长期以来，劳工议题一直是中国社会颇具争议的议题之一，往往能带来激烈的讨论，这次也不例外。星期五（12月25日）圣诞节当天，一则关于“华为财经 22 岁女员工疑遭霸凌跳楼”的话题冲上微博热搜。
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7bf4675e-0175-11f2-b91d-216aed18483f/w:1024/p:16x9/Screenshot-2026-12-26-223619.png?w=800&ssl=1&quality=75"></div><p align="center"><em>星期五（12月25日）圣诞节当天，一则关于“华为财经 22 岁女员工疑遭霸凌跳楼”的话题冲上微博热搜。</em></p>
+
+星期五（12月25日）圣诞节当天，一则关于“华为财经 22 岁女员工疑遭霸凌跳楼”的话题冲上微博热搜。 © 网络视频截图
+
+据悉，这名22岁的华为员工是华为财务部门的实习生，名为许艺馨。12月21日，她从公司宿舍24楼坠楼身亡。四天后，也就是12月25日，这起事件开始引发广泛的讨论，并且登上微博热搜榜首。许艺馨的家人指控，她生前长期遭受职场霸凌。
+
+根据许艺馨家属的指控，女儿在工作期间长期遭到公司导师的排挤、冷落和言语贬低。这篇广泛流传的聊天记录称，在开会的时候，许艺馨遇到不会的代码去问这位老师时，她却不予回应，而是发来几百页文件让她自己去找。平时大部分时候对许艺馨置之不理，家属称，到华为 3 个月，带教老师对许艺馨真正的辅导只有 2 次。许去问问题时，这位带教老师反而会讽刺称“新来的都会了，你还不会呀”。家属还指称，该导师与其他同事相处时态度热情、善于交际，但每当许艺馨靠近，便会突然变得冷漠甚至充满敌意，有意将她孤立于同事群体之外。
+
+除了这位导师外，许艺馨的上级和同事不断给她施加社交压力，部分同事聚在一起说许艺馨坏话，当上级交给许艺馨一个工作，需要大致整理部门所有岗位的工作进展，去询问每个岗位的同事工作内容，她被冷眼相待，鲜少有人配合，导致工作无法推进。另一个细节显示，许艺馨在离世前不久曾为部门所有同事购买咖啡，但没有一名同事敢于接受。
+
+这份尚未被华为官方回应和未被证实的聊天记录披露出许多细节，引发了公众强烈的愤怒，尤其是年轻人，不少人批评华为乃至“大厂”恶劣的职场环境，大量网民表达了对许艺馨的同情与支持，并批评华为企业内部的培训及考核压力。
+
+其实这并非劳工议题第一次进入公众舆论的视野。之前的劳工议题多与加班有关，尤其是中国的“996”工作制，每周工作六天，每天从早上9点到晚上9点，一周长达72小时，这种从阿里巴巴腾讯等大厂流传出的工作文化曾一度被广泛讨论和批评，但它并没有消失，反而成为科技公司一种常态，并且愈演愈烈，还拥有了诸如“内卷”之类的众多代名词。此前就有报道称，一名在Temu母公司拼多多工作的22岁女性在午夜过后下班回家途中晕倒身亡同样引起广泛的讨论。一些批评人士称中国的工作制度是残酷的劳动剥削，甚至可以说现代奴隶制。而华为同样以这种高强度的加班文化著称。
+
+不过，这一次的劳工议题公众讨论的核心除了工作压力，还有有毒的工作环境。许多网友对许的遭遇表示共情，不少人称自己也遭遇过类似的经历，并且呼吁停止职场PUA。甚至有自称是华为员工的网友发文称：“社会常常质疑当代年轻人的抗压能力，但我也希望社会和组织反思自己是否制造了不必要的过剩压力。我们生而为人，是有血有肉的人，有喜怒哀乐。如果组织只是想实现利益最大化而剥离我们作为人的情感和情绪诉求，那么组织需要的从来不是人，而是机器或者程序。这不是一个孤立的个案，而是我们这些平平凡凡普普通通年轻打工群体的一个缩影。”
+
+也有人跳出企业权力结构这个框架，呼吁去审视培养年轻人的教育体制和家庭环境，以及当下恶劣的经济环境。在这篇广为流传的控诉中，许艺馨的家人不断列举许本人的优秀成绩，从第一批少先队员到预备党员，因此招致了不少年轻人的反感，有人认为，家庭望子成龙式的期待为许本人带来了巨大的压力，让她不准失败，应该质疑这种从小到大被灌输的把竞争和作为人生主线的优绩主义成功学叙事，正是这套有毒的评价体系把人变得脆弱。此外，居高不下的青年失业率以及恶劣的经济环境也成为这起悲剧引发的众多讨论之一，不少人批评是当前的社会环境让许多年轻人过分恐惧失去工作，并陷入巨大的精神危机。
+
+许艺馨的一名朋友透露，悲剧发生前的几天，两人视频通话期间，许艺馨曾情绪崩溃、痛哭不止，反复质疑自己的学习能力，并透露人力资源部门人员曾暗示她可能无法通过试用期考核。与此同时，网上流传的疑似许艺馨手机备忘录内容显示，她生前可能已陷入严重的心理困境。相关文字称，她的抑郁状态已在一定程度上难以逆转，经常醒来便感到绝望，并长期受到失眠和压力困扰。
+
+许艺馨只是一个缩影，而随着科技行业有毒的工作文化日益受到公众关注，年轻人的反抗情绪也愈发高涨。但许多事件最终的结果都是相关报道与网友评论遭删帖。这次也不例外，截至目前，华为尚未给出任何官方回应，而微博热搜话题已遭屏蔽，此外，多篇呼吁问责的文章也已被删除。也有网民呼吁保持审慎，指出目前公开的信息主要来自单方面说法，事件的完整经过及相关指控仍有待进一步核实。尽管如此，围绕中国职场文化、企业责任及员工权益的讨论，恐怕并不会随着网络热度消退而结束。这起事件最终能否得到充分调查、公众关切能否获得回应，仍有待后续的观察。
+
+標籤：中国、政治、要闻分析
+
+
+---
+### 基辅数千栋住宅楼供暖中断 泽连斯基警告俄军或在新年前发动大规模袭击
+
+*2026-12-26 21:24｜安娜*
+
+乌克兰总统泽连斯基周六(12月26日）表示，圣诞节停火刚一结束，俄军便再次对乌克兰发动导弹和无人机袭击，导致基辅至少3000栋住宅楼供暖中断。泽连斯基警告，俄罗斯可能在新年前发动新一轮大规模空袭。
+
+发表时间： 26/12/2026 - 22:24
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b2295b2a-0172-11f2-bed6-93f4f5b28d02/w:1024/p:16x9/2026-12-26T124052Z-2016077022-RC2OFPAYPF9Z-RTRMADP-3-UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Aftermath of a Russian airstrike in Zaporizhzhia</em></p>
+
+Aftermath of a Russian airstrike in Zaporizhzhia via REUTERS - STATE EMERGENCY SERVICE OF UKRAI
+
+据乌克兰当局通报，此轮袭击已造成全国至少3人死亡。
+
+泽连斯基在社交媒体发表的每日例行讲话中表示，乌克兰情报部门已获得“明确情报”，显示俄方可能在新年前几天发动大规模袭击。他呼吁民众保持警惕。
+
+泽连斯基并同时呼吁缓和局势，敦促俄罗斯至少对外交努力取得的阶段性成果表现出一定的尊重。
+
+据乌克兰有关部门通报，俄军恢复空袭后，基辅的发电厂、电网及一座泵站受损。
+
+泽连斯基表示，俄军夜间共动用11枚导弹和数十架喷气式无人机，其中包括用于袭击能源设施的朝鲜制造的弹道导弹。此次袭击以及圣诞节停火生效前的一轮袭击，导致基辅至少3000栋住宅楼供暖中断，大批居民在严寒中被迫停止供暖。
+
+泽连斯基表示，受损设施的修复任务艰巨，希望欧盟作为乌克兰的主要援助方，进一步提供紧急援助。
+
+基辅市长克利奇科表示，一名在夜间袭击中受伤的人员经医院救治无效死亡，另有14人受伤，其中7人伤势严重。法新社记者周五晚间在导弹袭击警报响起后听到基辅市内传出多次爆炸声。
+
+俄罗斯方面证实恢复了对乌克兰的攻势。俄罗斯国防部在社交媒体上表示：“停火期限届满后，俄罗斯武装力量继续开展特别军事行动。”
+
+除基辅外，乌克兰其他地区也遭到袭击。在南部城市扎波罗热，当地政府通报，一名老妇死亡，另有4人受伤。近几周来，俄军加大了对这座城市的袭击力度。
+
+在美国总统特朗普斡旋下达成的圣诞节停火，是俄乌双方商定的年末节日期间三次停火中的第一次。其余两次停火分别定于12月31日至1月2日的新年期间，以及1月6日至8日的东正教圣诞节期间实施。
+
+在为期48小时的圣诞节停火期间，没有大规模空袭的报告。俄乌双方均表示，前线大部分地区的战斗已经停止，但同时相互指责对方数千次违反停火协议，主要涉及无人机袭击和炮击。
+
+参与俄乌谈判的美国特使库什纳在社交平台X上发文，感谢为维护节日期间停火作出努力的各方，并希望这几天的和平能够成为长久和平的开端。
+
+教皇利奥十四世周五在传统的圣诞祝福中为和平祈祷，特别提到乌克兰平民伤亡人数不断增加。
+
+乌克兰及其欧洲盟友呼吁俄方在接下来两次停火之间继续停止交火，但克里姆林宫周五表示，俄方将严格遵守与美国总统商定的三个停火时段，不再延长停火期限。
+
+標籤：乌克兰、俄罗斯、乌克兰战争、泽连斯基、欧洲
+
+
+---
+### 欧安组织成员国就未来四年轮值主席国安排达成共识
+
+*2026-12-26 21:31｜更新：2026-12-26 21:32｜安娜*
+
+欧洲安全与合作组织（欧安组织）轮值主席国瑞士周六（12月26日）在社交平台X上宣布，尽管成员国在乌克兰战争问题上存在分歧，但各方最终就未来四年轮值主席国安排达成共识，将由挪威、阿塞拜疆、奥地利和亚美尼亚依次担任轮值主席国。
+
+发表时间： 26/12/2026 - 22:31 更改时间： 26/12/2026 - 22:32
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b5fac58a-0173-11f2-97bc-c96e65c7c051/w:1024/p:16x9/2026-12-26T211514Z-1969814075-RC2H0PAQJ0J1-RTRMADP-3-OSCE-CHAIR.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>33rd OSCE Ministerial Council in Lugano</em></p>
+
+33rd OSCE Ministerial Council in Lugano via REUTERS - MICHAEL BUHOLZER
+
+欧安组织是世界上最大的区域性安全组织，拥有57个成员国，也是为数不多的俄罗斯与乌克兰及西方国家共同参与的国际论坛之一。
+
+由于在乌克兰战争问题上存在分歧，欧安组织成员国此前一直未能就接替瑞士担任轮值主席国的人选达成一致。瑞士的任期将于12月底届满。
+
+欧安组织成员国周六在奥地利首都维也纳举行会议，最终不仅就下一任轮值主席国达成共识，还确定了未来四年的轮值主席国安排。
+
+瑞士外交部长卡西斯在社交平台X上表示：“常设理事会已批准有关挪威（2027年）、阿塞拜疆（2028年）、奥地利（2029年）和亚美尼亚（2030年）担任轮值主席国的提议。”他强调，这是“确保欧安组织未来四年工作连续性和行动能力的一项重大进展”。
+
+卡西斯表示，这项决定草案现已进入为期五天的所谓“默许程序”。如果欧安组织57个成员国均未提出异议，该决定将于12月31日正式获得通过。
+
+12月初，欧安组织在瑞士卢加诺举行年度峰会，但成员国未能就轮值主席国安排达成任何协议。
+
+经过数周的外交斡旋，应美国、法国、德国和英国等国的请求，挪威表示愿意于2027年接任轮值主席国。俄罗斯也表示不会提出反对，但格鲁吉亚周二阻止了协议的达成。
+
+格鲁吉亚自身竞选轮值主席国的申请遭到拒绝，因此此前一直反对由挪威、阿塞拜疆、奥地利和亚美尼亚依次担任未来四年轮值主席国的折中方案，指责这一安排未能顾及格鲁吉亚的利益。
+
+格鲁吉亚最终放弃反对，使各方得以达成共识。
+
+格鲁吉亚驻奥地利大使馆在社交平台X上表示：“格鲁吉亚展现了负责任和建设性的态度，同意欧安组织未来四年的轮值主席国安排，并同意成立一个专门工作组，推动建立按国名字母顺序轮任主席国的机制。”
+
+標籤：欧洲、政治、瑞士
+
+
+---
 ### 刚果（金）埃博拉疫情已致逾7000人死亡 病死率约达50%
 
 *2026-12-26 21:28｜更新：2026-12-26 21:28｜安娜*
@@ -1418,7 +1514,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 26/12/2026 - 22:28 更改时间： 26/12/2026 - 22:28
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F40e054e0-0173-11f2-94d8-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-25T122207Z-132306580-RC2DEPA1R985-RTRMADP-3-HEALTH-EBOLA-CONGO-CHRISTMAS.jpg&q=75"></div><p align="center"><em>Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Beni</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/40e054e0-0173-11f2-94d8-93f4f5b28d02/w:1024/p:16x9/2026-12-25T122207Z-132306580-RC2DEPA1R985-RTRMADP-3-HEALTH-EBOLA-CONGO-CHRISTMAS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Beni</em></p>
 
 Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Beni REUTERS - Gradel Muyisa Mumbere
 
@@ -1454,7 +1550,7 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 发表时间： 26/12/2026 - 19:58
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F75f195ca-ebdb-11f1-acc1-1991d4929b54%2Fw%3A1024%2Fp%3A16x9%2FAP26285558238982.jpg&q=75"></div><p align="center"><em>2026年10月12日，民众参观巴黎车展上的比亚迪展位。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/75f195ca-ebdb-11f1-acc1-1991d4929b54/w:1024/p:16x9/AP26285558238982.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月12日，民众参观巴黎车展上的比亚迪展位。</em></p>
 
 2026年10月12日，民众参观巴黎车展上的比亚迪展位。 AP Photo/Thibault Camus - Thibault Camus
 
@@ -1589,90 +1685,6 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 乍得军队于2025年2月结束了反攻行动，并保证该圣战组织“在乍得境内已无任何避难所”。
 
 標籤：乍得、非洲
-
-
----
-### 中国游客在海参崴发视频称当地历史上是中国领土被俄法庭判罚款
-
-*2026-12-26 13:17｜更新：2026-12-26 13:18｜古莉*
-
-一名中国男子在俄罗斯远东符拉迪沃斯托克（中国史称海参崴）观光时，因在微信发布视频表示当地史上属于中国领土，而被俄法庭判罚款。
-
-发表时间： 26/12/2026 - 14:17 更改时间： 26/12/2026 - 14:18
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F876be98c-012e-11f2-8630-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP25097602511866-1.jpg&q=75"></div><p align="center"><em>2025年4月7日星期一，俄罗斯远东太平洋沿岸城市符拉迪沃斯托克（海参崴）的商业海港集装箱码头。（美联社照片）</em></p>
-
-2025年4月7日星期一，俄罗斯远东太平洋沿岸城市符拉迪沃斯托克（海参崴）的商业海港集装箱码头。（美联社照片） AP
-
-据俄罗斯生意人报（kommersant）23日报道：符拉迪沃斯托克“列宁区”法院裁定，以游客身份来到滨海边疆区，音译名叫范金宇的中国公民，依照俄联邦行政法典第20.3.1条，犯有煽动仇恨罪，因此被处以罚款1万卢布。（约合人民币803 元）。
-
-根据案卷记录，范金宇在微信上发布的一段视频信息中，宣扬了居住在远东地区的俄罗斯人的负面形象。这位中国公民将该地区称为“中国原有领土”，并称当地居民是侵略者。
-
-俄罗斯生意人报说，这名中国公民在庭审中认罪，并表示悔恨，称自己“只是引用了历史资料”。
-
-標籤：中国、俄罗斯、国际
-
-
----
-### 巴黎东郊Pantin双婴被抛3楼窗外惨案震惊法国 嫌凶被正式立案调查
-
-*2026-12-26 15:45｜古莉*
-
-博比尼检察院26日向法新社表示，涉嫌于周三在庞坦（Pantin 塞纳-圣但尼省）将其前伴侣的双胞胎女婴扔出窗外的48岁男，于周六因涉嫌谋杀及谋杀未遂两项控罪被正式起诉（立案审查）。这两项罪行最高可判处无期徒刑。
-
-发表时间： 26/12/2026 - 16:45
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2a5cac80-0143-11f2-8f28-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FPantin-jumelles-2026-12-24.png&q=75"></div><p align="center"><em>L’homme suspecté d’avoir défenestré les jumelles de 3 mois à Pantin a été mis en examen pour meurtre et tentatives de meurtre, ce samedi 26 décembre.</em></p>
-
-L’homme suspecté d’avoir défenestré les jumelles de 3 mois à Pantin a été mis en examen pour meurtre et tentatives de meurtre, ce samedi 26 décembre. © media_express
-
-该男名叫阿布巴卡尔·G（Aboubacar G.），来自布基纳法索，现居意大利。他涉嫌先试图将其前伴侣从公寓窗户推下，随后对两名年仅三个月、且并非其亲生的女婴下毒手。
-
-其中一名女婴在案发当天死亡。另一名女婴截至周五晚间仍在重症监护室接受治疗。
-
-该男凶还因对14岁儿子实施暴力被起诉。这名儿子是他与前伴侣所生，案发时在场。
-
-一名负责审查羁押的法官今天下午将就对其是否予以羁押一事作出裁决。
-
-阿布巴卡尔·G与女婴的母亲已分居多年，但他仍与两人所生的两名子女保持定期联系。这两个孩子分别11岁和14岁，都与母亲一起住在巴黎东北郊城市庞坦（Pantin）。
-
-据目击者称，该男于周三上午来到他前伴侣的住所。
-
-据检察官周四表示：“在发现前伴侣又生了两个孩子后，他先试图将这名年轻女子推下窗户，随后袭击了公寓里的两名婴儿。在此过程中，他还对自己14岁的儿子实施了暴力。”
-
-这起发生在圣诞节前两天的惨剧深深震惊了当地居民乃至更广泛的社会群体。周四傍晚，约一百名民众怀着沉痛的心情聚集在事发公寓楼前悼念。
-
-据报，在案发当晚进行的血液检测未发现该嫌凶体内有酒精或毒品成分。
-
-標籤：法国、社会、布基纳法索
-
-
----
-### 路透：一艘美国海军船舰出现在古巴海岸附近
-
-*2026-12-26 12:59｜古莉*
-
-路透社25日布宜诺斯艾利斯消息，游轮沃伦丹号上的乘客12月24日在古巴海岸附近发现了美国海军远征支援舰赫歇尔·伍迪·威廉姆斯号。与此同时，哈瓦那居民正因美国可能对该岛发动军事干预而保持高度警惕。
-
-发表时间： 26/12/2026 - 13:59
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F91f54ae0-012b-11f2-a07f-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg&q=75"></div><p align="center"><em>2026年12月24日，古巴海岸附近海域，美国海军军舰赫歇尔·伍迪·威廉姆斯号（USS Hershel "Woody” Williams）在航行中。此图截取自一段视频。</em></p>
-
-2026年12月24日，古巴海岸附近海域，美国海军军舰赫歇尔·伍迪·威廉姆斯号（USS Hershel "Woody” Williams）在航行中。此图截取自一段视频。 Scott Sanfilippo via REUTERS - Scott Sanfilippo
-
-路透社核实的一段乘客拍摄的视频显示，在12月24日拍摄的视频中，美国海军赫歇尔·‘伍迪’·威廉姆斯号军舰（USS Hershel “Woody” Williams）正位于科瓦鲁比亚斯海滩（Playa Covarrubias）以西12公里处，该海滩距哈瓦那约10小时程。目击者还报告说，他们看到直升机出现在船的甲板上。
-
-船舶追踪数据显示，这艘美国军舰曾从客轮沃伦丹号（MS Volendam）旁边驶过，该视频正是从该客轮上拍摄的。
-
-尽管美国官员尚未证实任何相关计划，但多家媒体近日报道称，华盛顿可能会通过军事干预或秘密行动推翻古巴共产政权的统治。
-
-12月25日，美国总统特朗普表示，他将在未来几周内决定是否对古巴采取军事行动。
-
-美军近期在加勒比海地区，特别是靠近古巴关塔那摩湾海军基地附近，进行了一系列海上和两栖演习。
-
-古巴政府表示已更新了防卫计划，并加强了军事准备，以应对可能的袭击。
-
-標籤：美国、古巴、国际
 
 
 ---

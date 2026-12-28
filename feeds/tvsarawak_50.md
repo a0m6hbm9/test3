@@ -1,3 +1,41 @@
+### 紫辉阁新春布施送暖 吻龙雅沙再也60户受惠
+
+*2026-12-28 04:35｜Jeeridyne*
+
+（古晋28日讯）新春未至，温情先行！晋汉省德教会紫辉阁昨日分别前往吻龙及雅沙再也，派发2027丁未年新春布施礼盒及红包，让当地约60户贫困及弱势家庭受惠，提前感受农历新年的喜悦与温暖。
+
+吻龙及雅沙再也是紫辉阁今年在晋汉省六个乡镇展开新春布施活动的首两站。
+
+紫辉阁新春布施大会筹委会主席谢玶豪在雅沙再也中公体育馆举行布施仪式上致词时指出，布施不仅是物资上的给予，更是心灵上的关怀；行善不在于付出多少，而在于是否拥有一颗愿意奉献的心。
+
+他说，紫辉阁深入乡区展开布施活动，希望将关怀送到社区每个角落，不让任何有需要家庭因距离而被忽略。
+
+“农历新年是充满喜悦、团圆与希望的佳节，但在欢庆新年的同时，社会上仍有不少家庭需要关怀与援助。”
+
+因此，紫辉阁多年来坚持举办新春布施活动，希望在佳节来临之际，将温暖、祝福及实质援助送到有需要家庭手中，让他们感受到社会关爱。
+
+谢玶豪也感谢善心人士、热心商家、社会贤达及各界人士慷慨支持，让紫辉阁得以凝聚社会力量，将善心化为实际行动，惠及更多弱势家庭。
+
+他同时感谢参与筹备及执行工作的德长、同德及义工们，不辞劳苦地协助筹募、整理物资及安排各布施站的工作，充分体现德教会慈悲济世、行善积德精神。
+
+“一人行善，力量有限；众人行善，温暖无限。”
+
+他希望大家继续秉持德教会宗旨，以德化人、以善为本，让爱心延续，让慈悲传递。
+
+另一方面，雅沙再也社区领袖代表甲必丹蔡锦强致词时，感谢紫辉阁每年在农历新年来临之际举办布施活动，关怀当地各族贫困及弱势家庭，让他们也能欢度佳节。
+
+他表示，这项善举值得肯定与学习，并鼓励当地社区组织及JKKK以紫辉阁为榜样，积极推动社区关怀工作，共同营造充满温情的社会。
+
+雅沙再也本曼查杨慈德也率领当地各区甲必丹及市议员出席活动，共同主持布施礼盒及红包派发仪式。
+
+较早前，紫辉阁一众领导在谢玶豪及总务彭国良等人带领下，前往吻龙福德天圣宫亲善大会堂，向当地受惠家庭派发近30份新春布施礼盒及红包。
+
+吻龙福德天圣宫理事会主席汪木传、文书杨六亿及甲必丹杨立现也受邀主持派发仪式，共同将新春祝福与关怀送到受惠家庭手中。
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-7.15.27-PM.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>紫辉阁新春佈施筹委会在雅沙再也佈施大会上合影。</em></p>
+
+
+---
 ### 警追缉失车酿4车连撞 2男落网警疑走火伤腿
 
 *2026-12-27 14:58｜Jeeridyne*
@@ -30,9 +68,9 @@
 
 警方同时劝请公众勿作出任何可能影响案件调查的揣测，并欢迎民众积极提供罪案情报，与警方携手打击犯罪，共同维护社会安全及公共秩序。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fbd4eb46d-f376-4d08-a16f-2de91712ac57.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/bd4eb46d-f376-4d08-a16f-2de91712ac57.jpeg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F8ec54687-8d49-47bd-b875-8d6b40a0726c.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/8ec54687-8d49-47bd-b875-8d6b40a0726c.jpeg?w=800&ssl=1&quality=75"></div>
 
 
 ---
@@ -40,7 +78,7 @@
 
 *2026-12-27 10:55｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-27T164015.960.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-27T164015.960.png?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡27日讯）首相拿督斯里安华透露，他将于明天就部长任命及国会解散相关事宜入宫觐见国家元首苏丹依布拉欣陛下。
 
@@ -62,7 +100,7 @@
 
 *2026-12-27 10:39｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-2.08.35-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-2.08.35-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋27日讯）古晋南市市政局与中国江苏省镇江市进一步深化美食及文化交流，探讨将镇江著名的锅盖面引进古晋，同时推动砂胡椒拓展中国市场，为两地餐饮业者创造更多商业合作机会。
 
@@ -98,7 +136,7 @@
 
 *2026-12-27 10:28｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F04%2FWhatsApp-Image-2026-04-18-at-15.21.38.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-18-at-15.21.38.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋27日讯）网络非法借贷再添受害者！古晋一名家庭主妇因轻信脸书上的快速借贷广告，从最初借款1000令吉却仅收到600令吉，逐步陷入以债养债的困境，最终因不堪追债及恐吓压力而离家出走，一度萌生轻生念头。
 
@@ -144,36 +182,6 @@
 
 
 ---
-### 达万达雅路突发水灾 消拯员出艇救援母子
-
-*2026-12-27 09:19｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T071805.999.png&q=75"></div>
-
-（古晋27日讯）古晋达万达雅路第10巷昨晚因持续降雨引发突发水灾，一名妇女与婴儿受困家中，所幸消拯员及时赶抵现场，出动救生艇将两人安全撤离。
-
-由于当地地势低洼，事发时积水一度深达约3英尺。
-
-砂消拯局行动中心发文告指出，当局于昨晚10时39分接获求救投报后，立即调派达万再也消拯局人员赶往现场，并在6分钟后抵达展开救援。
-
-救援人员随后出动救生艇及罗里，在受灾地区展开巡查，并协助受水灾影响的居民。
-
-消拯员利用救生艇将受困母子安全送至大路旁，两人随后自行前往亲友家暂住。
-
-巡查期间，救援人员发现当地仍有数间民宅受到积水波及，不过水位已逐渐下降，当时仍下着毛毛细雨。
-
-整项救援及监测行动于今日凌晨12时30分受控，消拯员在确认现场安全后，于凌晨1时30分结束行动并收队。
-
-此次行动共出动9名达万再也消拯局人员，警方也到场协助维持秩序。
-
-消拯局指出，当局将继续在当地展开定期巡查，并提醒居民，若有需要，可随时联络达万再也消拯局，或拨打999紧急热线求助。
-
-另一方面，大马气象局已发布持续降雨警戒警报，预计本月28日至29日，古晋、三马拉汉、西连、浮刹、甲望、笼芽及板督等地区将出现持续降雨。
-
-民众受促密切留意天气变化及官方发布的最新资讯，并提前做好防灾准备。
-
-
----
 ### Lantikan timbalan menteri bagi dua portfolio satu amanah besar
 
 *2026-12-27 09:23｜Amirah Shawel*
@@ -198,33 +206,11 @@ Beliau berharap pengalaman yang diperoleh sepanjang penglibatannya dalam perkhid
 
 
 ---
-### 明年首季检讨内阁表现 阿邦佐要求交出实绩
-
-*2026-12-27 05:37｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-5-3.png&q=75"></div>
-
-（古晋27日讯）新一届砂内阁的表现及施政成效，将于2027年第一季度接受检讨，以确保各部门落实既定目标，并以实际成果兑现对人民的承诺。
-
-砂总理拿督巴丁宜丹斯里阿邦佐哈里今天在公布新一届砂内阁名单时指出，检讨工作将重点评估各部门在落实施政重点、工作目标及预期成果方面的进展，确保各部门履行职责，并按计划推进各项工作。
-
-他说，身为砂总理，他将全面监督各部门运作，确保各项政策、发展计划及措施得到有效协调和落实，并符合砂整体发展方向。
-
-阿邦佐哈里强调，新内阁成员的遴选经过审慎考量，兼顾族群平衡，确保砂多元族群获得公平代表。
-
-“委任新面孔及年轻成员，也体现砂政府对领导层新老交替及接班人培养的重视，确保砂在2030年及未来发展具有延续性。”
-
-他强调，年轻领袖将有机会累积经验、提升领导能力，为未来肩负更大责任做好准备，而资深内阁成员则可凭借丰富经验，为新一代领袖提供指导。
-
-阿邦佐哈里也要求所有内阁成员秉持廉正、尽责及问责精神，以果断领导、有效执行力及可衡量的施政成果，兑现对人民的承诺，不负人民所托。
-
-
----
 ### Safiee sedia pikul tanggungjawab baharu
 
 *2026-12-27 12:34｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-27T203402.545.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-27T203402.545.png?w=800&ssl=1&quality=75"></div>
 
 SIBU, 27 Dis: Ahli Dewan Undangan Negeri (ADUN) Daro, Dr Safiee Ahmad menyifatkan pelantikannya sebagai Timbalan Menteri di Jabatan Premier Sarawak (Integriti dan Ombudsman) sebagai satu penghormatan serta amanah besar yang akan dilaksanakan dengan penuh komitmen dan tanggungjawab.
 
@@ -253,6 +239,36 @@ Dalam pada itu, Safiee menegaskan bahawa keutamaan beliau adalah memastikan raky
 Jelasnya, agenda pembangunan negeri perlu dilaksanakan seiring dengan usaha menjaga kebajikan dan kesejahteraan rakyat secara menyeluruh.
 
 “Apa yang utama adalah untuk kita berbakti kepada rakyat, bukan sahaja memastikan segala pembangunan dapat dilaksanakan dengan baik, tetapi juga memastikan kesejahteraan rakyat secara keseluruhannya terbela dan terpelihara,” jelasnya.-TVS
+
+
+---
+### 达万达雅路突发水灾 消拯员出艇救援母子
+
+*2026-12-27 09:19｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T071805.999.png&q=75"></div>
+
+（古晋27日讯）古晋达万达雅路第10巷昨晚因持续降雨引发突发水灾，一名妇女与婴儿受困家中，所幸消拯员及时赶抵现场，出动救生艇将两人安全撤离。
+
+由于当地地势低洼，事发时积水一度深达约3英尺。
+
+砂消拯局行动中心发文告指出，当局于昨晚10时39分接获求救投报后，立即调派达万再也消拯局人员赶往现场，并在6分钟后抵达展开救援。
+
+救援人员随后出动救生艇及罗里，在受灾地区展开巡查，并协助受水灾影响的居民。
+
+消拯员利用救生艇将受困母子安全送至大路旁，两人随后自行前往亲友家暂住。
+
+巡查期间，救援人员发现当地仍有数间民宅受到积水波及，不过水位已逐渐下降，当时仍下着毛毛细雨。
+
+整项救援及监测行动于今日凌晨12时30分受控，消拯员在确认现场安全后，于凌晨1时30分结束行动并收队。
+
+此次行动共出动9名达万再也消拯局人员，警方也到场协助维持秩序。
+
+消拯局指出，当局将继续在当地展开定期巡查，并提醒居民，若有需要，可随时联络达万再也消拯局，或拨打999紧急热线求助。
+
+另一方面，大马气象局已发布持续降雨警戒警报，预计本月28日至29日，古晋、三马拉汉、西连、浮刹、甲望、笼芽及板督等地区将出现持续降雨。
+
+民众受促密切留意天气变化及官方发布的最新资讯，并提前做好防灾准备。
 
 
 ---
@@ -470,38 +486,22 @@ Jelasnya, agenda pembangunan negeri perlu dilaksanakan seiring dengan usaha menj
 
 
 ---
-### 砂新内阁48人阵容出炉 华裔正副部长职务迎调整
+### 明年首季检讨内阁表现 阿邦佐要求交出实绩
 
-*2026-12-27 05:25｜更新：2026-12-27 06:53｜Jeeridyne*
+*2026-12-27 05:37｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T110351.403.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-5-3.png?w=800&ssl=1&quality=75"></div>
 
-（古晋27日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里今天公布新一届砂内阁名单，除了他本人及3名副总理，新内阁还包括11名其他正部长和33名副部长，整个行政团队共有48人。
+（古晋27日讯）新一届砂内阁的表现及施政成效，将于2027年第一季度接受检讨，以确保各部门落实既定目标，并以实际成果兑现对人民的承诺。
 
-除了扩大内阁阵容，砂政府也重新整合多个部门，并调整部长职务及管辖范围，涵盖能源、新经济、财政、基本建设、数码科技及社会发展等领域。
+砂总理拿督巴丁宜丹斯里阿邦佐哈里今天在公布新一届砂内阁名单时指出，检讨工作将重点评估各部门在落实施政重点、工作目标及预期成果方面的进展，确保各部门履行职责，并按计划推进各项工作。
 
-根据最新公布的内阁名单，阿邦佐哈里将亲自掌管能源与新经济部，负责新能源、绿色能源、石油与天然气、循环经济，以及砂未来主权财富基金等事务。
+他说，身为砂总理，他将全面监督各部门运作，确保各项政策、发展计划及措施得到有效协调和落实，并符合砂整体发展方向。
 
-砂督区议员拿督依布拉欣巴基则获擢升为能源与新经济部第二部长。
+阿邦佐哈里强调，新内阁成员的遴选经过审慎考量，兼顾族群平衡，确保砂多元族群获得公平代表。
 
-3名副总理方面，拿督阿玛道格拉斯将掌管财政部与基本建设及港口发展部，交通事务也纳入其管辖范围。
+“委任新面孔及年轻成员，也体现砂政府对领导层新老交替及接班人培养的重视，确保砂在2030年及未来发展具有延续性。”
 
-拿督阿玛阿旺登雅则掌管土地发展及规划、城市化、房屋及环境部，负责天然资源、土地管理、城市规划、房屋发展及环境等事务。
+他强调，年轻领袖将有机会累积经验、提升领导能力，为未来肩负更大责任做好准备，而资深内阁成员则可凭借丰富经验，为新一代领袖提供指导。
 
-拿督阿玛沈桂贤继续掌管公共卫生及地方政府部，原有的房屋事务则划归阿旺登雅所领导的部门。
-
-华裔正副部长人事安排方面，原任砂旅游、创意产业及表演艺术部副部长兼砂人联党秘书长拿督陈超耀，获擢升为正部长，掌管青年及体育部。
-
-副部长方面，拿督程明智转任法律及社会发展部副部长，主管法律事务。
-
-钱进一受委为土地发展及规划、城市化、房屋及环境部副部长，负责安置及徙置事务。
-
-峇都吉当区议员拿督罗克强及马拉端区议员拿督陈冠勋双双受委为副部长，分别主管交通及家庭福祉事务。
-
-值得关注的是，原任砂交通部长拿督斯里李景胜未列入新内阁名单，转任砂交通部顾问。
-
-此外，哥打圣淘沙区议员叶耀星则获委为砂议会副议长。
-
-相较于2021年砂选举后组成的内阁，本届正部长人数由10人增至14人，副部长则由26人增至32人。
-
-连同砂总理在内，新一届砂政府行政团队由原有37人扩大至47人，增加了10人。
+阿邦佐哈里也要求所有内阁成员秉持廉正、尽责及问责精神，以果断领导、有效执行力及可衡量的施政成果，兑现对人民的承诺，不负人民所托。

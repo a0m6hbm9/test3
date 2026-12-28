@@ -1,16 +1,16 @@
-### Funeral held for Hezbollah commander killed in Israeli strike
+### Alcohol-related liver disease surges in over-60s in England, requiring more hospital care
 
-*2026-12-27 17:51*
+*2026-12-28 05:25*
 
-It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
+Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.
 
 
 ---
 ### Trump says he will not sign bill that puts tight limits on AI chip exports
 
-*2026-12-27 22:57*
+*2026-12-28 07:07*
 
-Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.
+Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.
 
 
 ---
@@ -22,14 +22,6 @@ Ukraine's leader says the country has achieved its goal of putting its home-made
 
 
 ---
-### Beau Greaves makes history as first woman to reach last 16 of World Darts Championship
-
-*2026-12-27 23:45*
-
-Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.
-
-
----
 ### Why the pressure on Burnham to deliver will ratchet up in 2027
 
 *2026-12-28 03:49*
@@ -38,11 +30,11 @@ The prime minister has announced his plans for the next 10 years - but what abou
 
 
 ---
-### Astronauts complete six-hour spacewalk to fix faulty pump on ISS
+### Beau Greaves makes history as first woman to reach last 16 of World Darts Championship
 
-*2026-12-27 19:07*
+*2026-12-27 23:45*
 
-Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.
+Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.
 
 
 ---
@@ -54,11 +46,19 @@ The firm is under scrutiny over alleged chip smuggling and an ex-executive's aff
 
 
 ---
-### Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services
+### Astronauts complete six-hour spacewalk to fix faulty pump on ISS
 
-*2026-12-27 19:16*
+*2026-12-27 19:07*
 
-Rail authorities have warned of "severe disruption" on popular routes in northern England and into Scotland.
+Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.
+
+
+---
+### Public sector workers can't afford pay cuts, TUC leader warns
+
+*2026-12-28 04:29*
+
+Paul Nowak told the BBC that the PM would fail to give employees promised "breathing space", unless he "put more money on the pockets of working people".
 
 
 ---
@@ -70,11 +70,11 @@ Student List candidate Radomir Saičić secured 83.7% of the vote, according to 
 
 
 ---
-### Ruth Jones rules out return of Gavin and Stacey to screens
+### Surprise sisters and epic adventures - five remarkable stories we heard this year
 
-*2026-12-27 15:45*
+*2026-12-28 02:36*
 
-Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.
+We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.
 
 
 ---
@@ -86,27 +86,27 @@ After very mild weather in December so far, temperatures will drop this week wit
 
 
 ---
-### 'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues
-
-*2026-12-27 18:22*
-
-Simon Harris says the Irish government will step up its planning for unification in the new year.
-
-
----
-### Surprise sisters and epic adventures - five remarkable stories we heard this year
-
-*2026-12-28 02:36*
-
-We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.
-
-
----
 ### Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary?
 
 *2026-12-28 01:01*
 
 How much attention did you pay to what happened in the world over the last three months of 2026.
+
+
+---
+### Don't miss vaccine deadline, say parents of uni student who died from meningitis
+
+*2026-12-28 07:20*
+
+Meg Draper was 18 when she died from meningitis while at university in October 2025.
+
+
+---
+### The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'
+
+*2026-12-28 06:26*
+
+A first look at what is dominating Monday's front page headlines.
 
 
 ---
@@ -118,11 +118,27 @@ Consumers have various rights for returns, exchanges or refunds - but shops ofte
 
 
 ---
-### The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'
+### Funeral held for Hezbollah commander killed in Israeli strike
 
-*2026-12-28 00:53*
+*2026-12-27 17:51*
 
-A first look at what is dominating Monday's front page headlines.
+It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
+
+
+---
+### 'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues
+
+*2026-12-27 18:22*
+
+Simon Harris says the Irish government will step up its planning for unification in the new year.
+
+
+---
+### Ruth Jones rules out return of Gavin and Stacey to screens
+
+*2026-12-27 15:45*
+
+Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.
 
 
 ---
@@ -142,43 +158,11 @@ The US president said he will sign an executive order to ban US remittances to S
 
 
 ---
-### Man charged with murder of teen stabbed in Eltham
+### Organisers detained after 21 die at Tiakola concert crush in Cameroon
 
-*2026-12-27 15:14*
+*2026-12-28 01:13*
 
-Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.
-
-
----
-### US northeast braces for another powerful winter storm
-
-*2026-12-27 22:04*
-
-Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.
-
-
----
-### More than 20 killed in crush at Cameroon stadium before Tiakola concert
-
-*2026-12-27 21:55*
-
-People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.
-
-
----
-### Two police motorcyclists seriously injured in M40 crash
-
-*2026-12-27 19:55*
-
-Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.
-
-
----
-### El Niño-linked heatwave in Bolivia kills 13, president says
-
-*2026-12-27 13:34*
-
-President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.
+Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.
 
 
 ---
@@ -222,11 +206,11 @@ Arsenal are top of the Premier League, but nine games without a clean sheet has 
 
 
 ---
-### 'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?
+### Australia v New Zealand - third Test scorecard
 
-*2026-12-27 23:01*
+*2026-12-25*
 
-Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.
+Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.
 
 
 ---
@@ -238,11 +222,19 @@ Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corn
 
 
 ---
-### Woods wants to play majors in 2027 after 'long journey'
+### Tigers ransack Bath to storm back to top of Prem
 
-*2026-12-27 22:11*
+*2026-12-27 20:27*
 
-Tiger Woods targets a return to golf's major championships next year as he reflects on embarking on his "long journey" back to the sport's elite level.
+Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.
+
+
+---
+### Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16
+
+*2026-12-28 07:15*
+
+The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.
 
 
 ---

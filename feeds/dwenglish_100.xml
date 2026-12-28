@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-28T02:53:00+00:00</updated>
+  <updated>2026-12-28T07:41:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -11,13 +11,57 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
   <entry>
-    <id>https://www.dw.com/en/sheikh-hasina-on-her-way-to-bangladesh-border-reports/a-80302475?maca=en-rss-en-all-1573-rdf</id>
-    <title>Sheikh Hasina on her way to Bangladesh border — reports</title>
-    <updated>2026-12-28T02:53:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Former Bangladeshi Prime Minister Sheikh Hasina is in India's West Bengal and heading for the Petrapole-Benapole border. Dhaka insists she will be arrested if she enters the country.
+    <id>https://www.dw.com/en/germany-news-job-market-faces-lackluster-2027/live-80302889?maca=en-rss-en-all-1573-rdf</id>
+    <title>Germany news: Job market faces 'lackluster' 2027</title>
+    <updated>2026-12-28T07:41:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Germany's employment agency predicted another difficult year for job seekers in 2027. Meanwhile, young Germans are drinking less, but festive peer pressure persists. Follow DW for the latest.
 </p>]]></content>
-    <link href="https://www.dw.com/en/sheikh-hasina-on-her-way-to-bangladesh-border-reports/a-80302475?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Former Bangladeshi Prime Minister Sheikh Hasina is in India's West Bengal and heading for the Petrapole-Benapole border. Dhaka insists she will be arrested if she enters the country.</summary>
+    <link href="https://www.dw.com/en/germany-news-job-market-faces-lackluster-2027/live-80302889?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Germany's employment agency predicted another difficult year for job seekers in 2027. Meanwhile, young Germans are drinking less, but festive peer pressure persists. Follow DW for the latest.</summary>
+    <category term="News"/>
+    <published>2026-12-28T07:41:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf</id>
+    <title>Trump says US military launched strike on Cuba</title>
+    <updated>2026-12-28T07:36:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The US president said he had authorized a 'precision' strike on a key Cuban naval yard.
+</p>]]></content>
+    <link href="https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The US president said he had authorized a 'precision' strike on a key Cuban naval yard.</summary>
+    <category term="News"/>
+    <published>2026-12-28T07:36:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-all-1573-rdf</id>
+    <title>India news: Banks face cyberattacks, Saraswat Bank latest hit</title>
+    <updated>2026-12-28T05:02:00+00:00</updated>
+    <content type="html"><![CDATA[<p>India's banking sector is facing mounting cybersecurity concerns. Saraswat Bank has suspended its digital services following a cyber incident, while Axis Bank has also reported a security breach. DW has more.
+</p>]]></content>
+    <link href="https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-all-1573-rdf"/>
+    <summary>India's banking sector is facing mounting cybersecurity concerns. Saraswat Bank has suspended its digital services following a cyber incident, while Axis Bank has also reported a security breach. DW has more.</summary>
+    <category term="News"/>
+    <published>2026-12-28T05:02:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf</id>
+    <title>US: Trump rejects export controls bill on AI chips, but allows passage</title>
+    <updated>2026-12-28T04:52:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Trump said the new legislation aimed at restricting China's access to advanced microchips was "bad and dangerous" for the US and its national security.
+</p>]]></content>
+    <link href="https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Trump said the new legislation aimed at restricting China's access to advanced microchips was "bad and dangerous" for the US and its national security.</summary>
+    <category term="News"/>
+    <published>2026-12-28T04:52:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-rdf</id>
+    <title>Ousted PM Sheikh Hasina fails to cross into Bangladesh</title>
+    <updated>2026-12-28T02:53:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Former Bangladeshi Prime Minister Sheikh Hasina arrived at the border but was turned back, she says. Dhaka insists she will be arrested if she enters the country.
+</p>]]></content>
+    <link href="https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Former Bangladeshi Prime Minister Sheikh Hasina arrived at the border but was turned back, she says. Dhaka insists she will be arrested if she enters the country.</summary>
     <category term="News"/>
     <published>2026-12-28T02:53:00+00:00</published>
   </entry>
@@ -187,28 +231,6 @@
     <published>2026-12-26T19:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-rdf</id>
-    <title>Mada Masr case puts press freedom on trial in Egypt</title>
-    <updated>2026-12-26T18:59:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.
-</p>]]></content>
-    <link href="https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.</summary>
-    <category term="World"/>
-    <published>2026-12-26T18:59:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf</id>
-    <title>2 women killed in Riyadh as Yemen fighting escalates</title>
-    <updated>2026-12-26T17:20:00+00:00</updated>
-    <content type="html"><![CDATA[<p>In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government forces in Yemen has also intensified, killing seven civilians in Taiz.
-</p>]]></content>
-    <link href="https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf"/>
-    <summary>In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government forces in Yemen has also intensified, killing seven civilians in Taiz.</summary>
-    <category term="News"/>
-    <published>2026-12-26T17:20:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf</id>
     <title>Ukraine: Zelenskyy warns of large Russian strikes before New Year</title>
     <updated>2026-12-26T17:10:00+00:00</updated>
@@ -254,7 +276,7 @@
   </entry>
   <entry>
     <id>https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-all-1573-rdf</id>
-    <title>Georgia's surrogacy industry is booming, but at what cost?</title>
+    <title>Georgia's surrogacy industry is booming but at what cost?</title>
     <updated>2026-12-25T10:51:00+00:00</updated>
     <content type="html"><![CDATA[<p>Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022. DW spoke with parents, and those who wanted to become parents, about the hidden costs of a booming industry.
 </p>]]></content>
@@ -834,28 +856,6 @@
     <summary>As ever more satellites and debris clutter outer space, calls for stricter rules and regulations are growing. So what are companies and governments permitted to do in space? And what is forbidden?</summary>
     <category term="Science"/>
     <published>2026-12-14T05:38:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-all-1573-rdf</id>
-    <title>How Germany's strict organ donation rules leave patients waiting</title>
-    <updated>2026-12-14T05:25:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Why does Germany prohibit organ donation after circulatory death? Countries like the UK, Italy, France and Spain allow it, resulting in higher organ donation rates.
-</p>]]></content>
-    <link href="https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Why does Germany prohibit organ donation after circulatory death? Countries like the UK, Italy, France and Spain allow it, resulting in higher organ donation rates.</summary>
-    <category term="World"/>
-    <published>2026-12-14T05:25:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf</id>
-    <title>Serbian prosecutors probe deadly blast at explosives factory</title>
-    <updated>2026-12-13T19:29:00+00:00</updated>
-    <content type="html"><![CDATA[<p>As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister.
-</p>]]></content>
-    <link href="https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf"/>
-    <summary>As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister.</summary>
-    <category term="News"/>
-    <published>2026-12-13T19:29:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-rdf</id>

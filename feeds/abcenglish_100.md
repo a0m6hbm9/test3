@@ -1,3 +1,123 @@
+### Camel farm and animal refuge at risk of closure amid tourism slump
+
+*2026-12-28 07:35｜Em Jensen*
+
+A local business and animal refuge in the tiny town of Silverton is facing closure due to falling tourist numbers in the region.
+
+標籤：Rural and Remote Communities、Travel and Tourism、Tourism and Leisure Industry、Small Businesses
+
+
+---
+### Live: US launches 'precision strike' against Cuba, Trump says
+
+*2026-12-28 07:22｜Georgie Hewson*
+
+President Donald Trump says US forces have launched a "precision strike" against Cuba, destroying a military facility and shipyard in Havana. Follow live.
+
+標籤：Unrest, Conflict and War、World Politics
+
+
+---
+### Protesters rally against Tasmanian salmon farms using antibiotics
+
+*2026-12-28 06:51｜Lucy MacDonald*
+
+Tasmanians concerned about the use of antibiotics on salmon farms have shared their concerns at a protest on Hobart's waterfront.
+
+標籤：Fishing and Aquaculture Industry、Environmental Management
+
+
+---
+### Bangladesh's ousted PM Hasina plans risky return despite death sentence
+
+*2026-12-28 06:32｜Libby Hogan*
+
+The ousted leader visits the Indian border in her first public appearance since 2024, ahead of a planned return home from self-imposed exile.
+
+標籤：World Politics、Law, Crime and Justice、Human Rights、Courts
+
+
+---
+### Residents rebuild sand dune washed away by Christmas storms
+
+*2026-12-28 06:27｜Jacinta Counihan*
+
+After a Christmas Day storm, residents of Surfside Beach on the NSW Far South Coast are chipping in to rebuild the sand dune that protects their homes from the ocean.
+
+標籤：Storms
+
+
+---
+### Death in custody CCTV footage not yet seen by SA Police chief
+
+*2026-12-28 06:15*
+
+South Australia's acting police commissioner says she is yet to review police body camera footage and CCTV footage from the scene of the death in custody of an Aboriginal man on the weekend.
+
+標籤：Black Deaths In Custody、Indigenous Australians、Indigenous Policy、Police
+
+
+---
+### Man arrested after police discover 92yo's body in Cooma
+
+*2026-12-28 06:11｜Isla Evans*
+
+Police arrested a 52-year-old man at a hospital soon after receiving reports about welfare concerns at the Cooma house.
+
+標籤：Police
+
+
+---
+### Victorian mother killed by tree falling on home
+
+*2026-12-28 05:36｜Elisha Walker*
+
+Police say the woman had been staying at the property with her husband and two children, who escaped unharmed.
+
+標籤：Accidents and Emergency Incidents
+
+
+---
+### David Jones shoppers snap up bargains as several stores open for last time
+
+*2026-12-28 05:20*
+
+Affected communities say David Jones stores will be missed, limiting in-store retail experiences and impacting local jobs.
+
+標籤：Retail Industry
+
+
+---
+### Live: Tribeca Loyal nears Hobart finish line
+
+*2026-12-28 05:02｜Daniel Miller*
+
+Tribeca Loyal has reached the River Derwent and is speeding towards the finish line, hoping to take out Line Honours in the 2026 Sydney Hobart Yacht Race.
+
+標籤：Sailing
+
+
+---
+### Man drowns at Trigg Beach over Christmas weekend
+
+*2026-12-28 04:56｜Keane Bourke*
+
+A man, believed to be a Chinese international student, drowned at Trigg Beach in Perth over the Christmas weekend.
+
+標籤：Accidents and Emergency Incidents、Crime、Marine Incidents
+
+
+---
+### Cuban president vows 'no surrender' as potential US invasion looms
+
+*2026-12-28 04:46｜Andrew Thorpe*
+
+Politicians from both major parties in the United States speak out about the possibility President Donald Trump will take military action against Cuba, amid tensions heightened by the presence of a US warship off the island's coast.
+
+標籤：World Politics、Unrest, Conflict and War
+
+
+---
 ### Singapore prosecutors charge Megaspeed in case linked to Nvidia chips
 
 *2026-12-28 04:26*
@@ -28,9 +148,9 @@ A Chinese-company’s international legal challenge over the Port of Darwin coul
 
 
 ---
-### Breaking: Catastrophic fire conditions in SA a 'different beast', CFS warns
+### Catastrophic fire conditions in SA a 'different beast', CFS warns
 
-*2026-12-28 03:56*
+*2026-12-28 03:56｜Eva Blandis*
 
 Catastrophic fire conditions are forecast for four of South Australia's districts tomorrow, with authorities warning of potentially "very significant" consequences to any breakouts and urging members of the public to rethink travel plans.
 
@@ -122,126 +242,6 @@ Next to a former leper colony on an island that was once home to a punitive gove
 
 *2026-12-27 23:35｜Tyrone Dalton*
 
-Parks Victoria is asking campers in parks in the state's north and west to leave today, while some regional train and bus services will be cancelled due to catastrophic fire danger forecast in the Wimmera and Mallee tomorrow.
+Parks Victoria is asking campers leave today ahead of national park closures due to fire conditions in the Mallee, Wimmera and South West districts.
 
 標籤：Fires、Emergency Services
-
-
----
-### Catastrophic fire danger for Vic and SA as intense rain threatens north Qld
-
-*2026-12-27 23:25｜Scout Wallen*
-
-From catastrophic fire danger to a tropical low, wild weather is expected across the country today and tomorrow.
-
-標籤：Fires、Storms、Public Emergencies
-
-
----
-### Delayed paperwork leaves landmark WA town in limbo
-
-*2026-12-27 23:13｜Kimberley Putland*
-
-Six years after Dampier was meant to be transferred from Rio Tinto to the City of Karratha, the WA government continues to sit on the required approvals.
-
-標籤：Land Management、Sports Organisations、Clubs and Associations、Local Government、State and Territory Government
-
-
----
-### Popovic departs as Socceroos coach
-
-*2026-12-27 23:07*
-
-Tony Popovic will leave his role as Socceroos coach as he looks to "pursue a new opportunity in club football".
-
-標籤：Soccer、Socceroos、Australia Soccer、Sport
-
-
----
-### Live: Black Caps take first-innings lead as Aussies toil with second new ball
-
-*2026-12-27 22:44｜Chris De Silva and Henry Hanson*
-
-Kiwi batters Tom Blundell and Daryl Mitchell bat their side into a first-innings lead with Australia's bowlers battling for a breakthrough at the MCG. Follow live.
-
-標籤：Cricket、Sport
-
-
----
-### Melbourne man dies after Christmas Day e-scooter crash
-
-*2026-12-27 22:12*
-
-Victoria Police said the 45-year-old man died in hospital after crashing an e-scooter at Craigieburn, in Melbourne's north.
-
-標籤：Road Accidents and Incidents
-
-
----
-### Fears native songbird's deadly habit could be spreading
-
-*2026-12-27 21:21｜Mikayla McGuirk-Scolaro*
-
-The chiming call of the bell miner is no longer music to the ears of NSW landholder Bill Braines.
-
-標籤：Native Species、Plant Diseases
-
-
----
-### Landlord shocked to learn of difficult process to evict extra tenants after arrest
-
-*2026-12-27 21:18｜Lottie Twyford*
-
-It has sparked calls to simplify the process, especially in extreme circumstances where a crime has been alleged to have occurred.
-
-標籤：Rental Housing
-
-
----
-### Heavy rain and strong winds expected from Tropical Low 04U
-
-*2026-12-27 20:42｜Holly Richardson*
-
-While the system is no longer expected to develop into a cyclone, the weather bureau says rain and strong winds are still a danger.
-
-標籤：Weather Warnings、Rain、Cyclones、Public Health
-
-
----
-### Concert stampede kills 21 people in Cameroon
-
-*2026-12-27 20:35*
-
-The stampede happened late on Saturday evening in the capital Yaoundé as thousands of fans headed for the concert, part of French rapper Tiakola's African tour to promote his latest album.
-
-標籤：Music、Hip Hop
-
-
----
-### This remote region's only swimming pool is at threat of closure
-
-*2026-12-27 20:33｜Elsie Lange*
-
-Without an urgent funding injection, the Barkly Regional Council fears the area's only public pool will close, leaving young people with nowhere to learn to swim and little to do over the long, hot summer.
-
-標籤：Infrastructure
-
-
----
-### Tactical battle ahead as leading Sydney Hobart yachts approach finish
-
-*2026-12-27 20:29｜Monty Jacka*
-
-Tribeca Loyal continues to lead the pack, closely followed by InfoTrack, as the supermaxis head for Hobart.
-
-標籤：Sailing
-
-
----
-### Australia will not 'curl up' as US and China challenge rules, Wong says
-
-*2026-12-27 20:09*
-
-Foreign Minister Penny Wong says Australia must build international partnerships to protect its interests when powerful nations disregard global rules.
-
-標籤：Foreign Affairs、Federal Government

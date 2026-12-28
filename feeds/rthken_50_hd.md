@@ -1,18 +1,90 @@
+### Mainland man held over 80 live birds found in luggage
+
+*2026-12-28 15:25*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883101_1_20261228141640.jpg&q=75"></div>
+
+The 80 birds were found in cages in the luggage of the mainland traveller. Photo courtesy of Information Services Department
+
+Customs have seized 80 suspected illegally imported live birds at Lo Wu that have an estimated market value of about HK$12,000. They were found in the luggage of a 31-year-old mainland man who had been stopped by officers on Sunday. He was arrested, and the case was handed over to the Agriculture, Fisheries and Conservation Department for follow-up investigations. Under the Public Health (Animals and Birds) Regulations, it is an offence to import any bird unless it is accompanied by a valid health certificate. Upon conviction, an offender can be fined up to HK$25,000. The Customs and Excise Department has called on the public to report any suspected illegal import of live birds.
+
+
+---
+### NPC pushes ahead with law draft on AI
+
+*2026-12-28 15:07｜Robert Yeap*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883107_2_20261228150732.jpg&q=75"></div>
+
+The law draft wants AI development to be people-centred, serve the common good and bring benefits to humanity. File photo: AFP
+
+A draft law on artificial intelligence was submitted to the nation's top legislature for its first reading on Monday. Designed as a foundational and comprehensive piece of legislation in the area, the draft sets out provisions on AI development, governance and international cooperation, while leaving room for the technology's application and development across various industries. The draft was submitted at the 26th session of the 14th National People's Congress Standing Committee, which runs from Monday to Thursday. In response to rapid advances in AI and the growing need for AI governance at home and globally, the draft outlines a development path with Chinese characteristics, built on independent innovation, application-driven growth, ecosystem collaboration, openness and mutually beneficial cooperation, and safety and controllability. It also aims to ensure that AI development remains people-centred, serves the common good and brings benefits to humanity. Consisting of six chapters and 81 articles, it calls for balancing AI development with security safeguards, establishing a national coordination mechanism to guide the sector's development, and building an efficient and coordinated innovation system. It also calls for building a comprehensive system to prevent and address safety risks throughout the entire life cycle of AI. To promote AI development, the draft seeks to strengthen innovation capacity across the industrial chain and foster a supportive ecosystem. It also emphasises the need to assess AI's social impact and respond proactively, while promoting research and development, wider application and industrial growth. And the draft law sets out rules for AI governance, including establishing a tiered and categorised governance mechanism and an effective and dynamically adaptable regulatory system, laying out basic principles for AI ethics and safety governance, and setting specific rules for the governance of key AI technologies. (Xinhua)
+
+
+---
+### HK, Macao talent reach extended to entire country
+
+*2026-12-28 14:58*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883097_1_20261228133118.jpg&q=75"></div>
+
+Mainland residents working in the tech, health, legal, culture and education sectors may apply for multiple-entry visas as part of exchange activities. File photo: RTHK
+
+The National Immigration Administration announced on Monday that, with immediate effect, it is expanding the scope of the talent endorsement policy for travel to Hong Kong and Macao from earlier pilot areas to the whole country. The move aims to facilitate personnel exchanges between the mainland and the two SARs, support their economic and social development and their integration into the country's overall development, it said, adding it will help them build hubs for high-end international talent. Mainland residents working in technology, healthcare, legal services, culture and education may, when travelling to Hong Kong and Macao for exchange activities, apply for multiple-entry visas for travel to the two SARs that will be valid for 12 months or three and five years. Within the validity period, holders may travel to Hong Kong and Macao an unlimited number of times, staying no more than 30 days per visit. The administration noted that people in these categories may, according to their actual needs, apply separately or simultaneously for travel to Hong Kong and Macao.
+
+
+---
+### Nation's top legislature mulls amendment to price law
+
+*2026-12-28 13:19｜Robert Yeap*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883092_2_20261228132002.jpg&q=75"></div>
+
+The draft amendment aims to further regulate pricing conduct, strengthen price oversight, and maintain normal price order. File photo: AFP
+
+A draft amendment to the Price Law was submitted on Monday to the 26th session of the Standing Committee of the 14th National People's Congress in Beijing for its first reading. Consisting of 11 articles, the draft amendment aims to further regulate pricing conduct, strengthen price oversight, and maintain normal price order. In addition to supplementing the overall requirements, the draft amendment improves the price governance mechanism and resolutely rectifies disorderly low-price competition, refines government pricing procedures to ensure that government-set prices are scientific and reasonable, and supplements and improves legal liability. In amending the law, the overarching principle is to coordinate the rule of law with reform, take a problem-oriented approach, and make targeted revisions to provisions that no longer meet current needs. (Xinhua)
+
+
+---
+### Japan-bound HK travellers brace for wintery conditions
+
+*2026-12-28 13:12*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883089_1_20261228124358.jpg&q=75"></div>
+
+A family of five heading to Hokkaido have prepared down jackets and snow boots for their trip. Photo: RTHK
+
+Hong Kong travellers heading to Japan to celebrate the new year have said they are ready to embrace wintery conditions, as the popular tourist destination is blasted by a cold front. Some holidaymakers departed from Hong Kong International Airport on Monday despite the prospect of sub-zero temperatures, heavy snow and travel disruptions as the northern and western regions of Japan are being hit by the strongest cold wave of this winter. A man said his family of five will spend about a week in Hokkaido. “Our itinerary isn’t set in stone – we plan to adjust it once we are there according to the weather,” he said. “We may put off skiing and other snow activities, and mainly stay indoors, such as going to shopping malls and eating. “We’ve booked a car in advance so we don’t have to rely on public transport.” The man added his family prepared down jackets and snow boots and that he has heard the weather is improving in Japan. He stressed that the trip would go on because he did not want to disappoint their children. Another traveller, a woman who was travelling to Hokkaido for a solo ski trip, set off in a long down jacket and boots. She said no changes will be made to her itinerary, since the weather there was improving. Meanwhile, a man said his family would celebrate the New Year in the city of Osaka. He said the family had made full preparations, including bringing along heat packs.
+
+
+---
+### Road closures set for New Year's Eve fireworks
+
+*2026-12-28 12:47*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883085_1_20261228124722.jpg&q=75"></div>
+
+Police urge members of the public to use public transportation on New Year's Eve. Photo: RTHK
+
+Parts of Hong Kong Island and Kowloon will be closed to traffic on New Year's Eve ahead of the SAR's largest-ever countdown fireworks, police said on Monday. Road closures on Hong Kong Island will begin near Lan Kwai Fong at 2pm. They will be extended to Wan Chai starting from 7pm, and North Point from 10.45pm. There could be more closures around Central depending on how busy it gets, the force added. In Kowloon, road closures will be implemented in four phases starting at 6pm, covering central Tsim Sha Tsui, Tsim Sha Tsui East and West Kowloon Cultural District. The Star Ferry Public Transport Interchange and Tsim Sha Tsui East (Mody Road) Public Transport Interchange will also be closed. Police urged residents to use public transportation as much as possible. Service at cross-border points will also be extended on New Year's Eve. The Lo Wu Control Point will operate until 3am, while Shenzhen Bay port will run overnight.
+
+
+---
 ### Hasina headed for Bangladesh crossing as bombs go off
 
 *2026-12-28 12:01*
 
 Bangladesh's ousted prime minister Sheikh Hasina landed in India's Kolkata on Monday and headed towards the bo...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883077_1_20261228115049.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883077_2_20261228135405.jpg&q=75"></div>
 
-Coaches gather in Kolkata to ferry Awami League supporters to the crossing at the border with Bangladesh. Photo: Reuters
+Sheikh Hasina waves as she arrives at the Petrapole land port border crossing with Bangladesh. Photo: Reuters
 
 Bangladesh's ousted prime minister Sheikh Hasina landed in India's Kolkata on Monday and headed towards the border in a bid to return home after more than two years in exile, even as anti-Hasina protesters detonated crude bombs on the Bangladeshi side. The 79-year-old, who fled to India in August 2024 after a deadly student-led uprising toppled her government, plans to return via Benapole Land Port despite facing a death sentence in her home country. Hundreds of supporters of Hasina's banned Awami League party, many exiled since 2024, gathered before dawn in Kolkata, about 90km from the border, and set off in a convoy of more than a dozen vehicles towards the crossing. Government supporters protesting Hasina's return detonated three crude bombs on the Bangladeshi side of the border, according to a witness. The current Tarique Rahman-led Bangladesh government has called for India to formally extradite her and says she faces arrest if she enters the country. Rahman has called for an urgent meeting with other political parties in Dhaka ahead of Hasina's return, the prime minister's office said. Naziul Khan, 33, an Awami League member, flew in from Australia late on Sunday to join the gathering. "Our leader is facing capital punishment but still willing to go. There is no reason she should not be allowed to go," Khan said. Senior Awami League leader Hasan Mahmud said Hasina had left New Delhi and reached West Bengal, and was on her way to the border. Hasina dominated Bangladeshi politics for decades, serving as prime minister for about 20 years and her planned return threatens to fuel fresh unrest in Bangladesh, a country of 175 million people still grappling with political divisions and violence following her ouster. Since Hasina announced plans to return to Bangladesh, Awami League supporters have clashed with security forces in several parts of the country, resulting in nearly one dozen deaths. In the latest violence, a police sub-inspector was shot dead on Sunday during clashes with Awami League activists in the border district of Jashore. Bangladesh Railway has cancelled 27 train services across the country until the end of the month, citing security concerns. Indian and Bangladeshi authorities have tightened security along the border. Security personnel patrolled the Indian border town of Petrapole, where shops were ordered to close. Crossings at the Petrapole-Benapole border have been suspended for two days. (Reuters)
 
 
 ---
-### Po Pin Chau no-show ban showing desired effect
+### 'Po Pin Chau no-show ban showing desired effect'
 
 *2026-12-28 11:58*
 
@@ -541,77 +613,3 @@ Democratic People's Republic of Korea (DPRK) leader Kim Jong-un attended the gra
 The New Territories South traffic special investigation team is investigating the accident. File photo: RTHK
 
 Police said a man died on Christmas night after he reportedly lost control of his car and hit a kerb in Tsuen Wan. Officers said the 52-year-old was driving the car along Tsing Long Highway towards Yuen Long at 8.22pm on Friday when the vehicle reportedly veered out of control and struck the kerb. He was taken unconscious to Yan Chai Hospital, where he was pronounced dead at 9.33pm. The New Territories South traffic special investigation team is investigating the accident.
-
-
----
-### King Charles warns on new technology's dangers
-
-*2026-12-26 08:33*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882883_1_20261226083324.jpg&q=75"></div>
-
-King Charles speaks with Reverend Canon Paul Rhys Williams, as his family walk behind, after attending a Christmas Day morning service. Photo: Reuters
-
-New technology should not be allowed to "eclipse" the "light of humanity within us", King Charles III said in his annual Christmas Day message broadcast on Friday, amid growing concerns about the rapid development of artificial intelligence. Without explicitly referencing AI, the king said new technologies had the power to revolutionise the world as never before. They were developing faster than ever but could never replicate the "fundamental force of compassion and selflessness" taught by all the great religions, said the monarch, who is also head of the Church of England. "As the white heat of technology burns ever brighter, we must therefore never allow it to eclipse the brightest flame of all: that light of humanity within us," he said in the pre-recorded message. The monarch in September hosted a conference bringing together tech leaders including senior representatives from Nvidia, Google DeepMind, OpenAI and Anthropic. He had warned tech giants of the "existential dangers" posed by AI falling into the wrong hands at the summit. New technologies had an almost "limitless" potential "both for tremendous good and also for great harm", Charles said in the Christmas message. But they could never be a substitute for the virtues of the people he met who worked tirelessly in their communities "to shape a better future", the king added. "It continues to give me great hope because the one quality they all share is something that cannot be written in computer code or embedded in a microchip," he said. "It is their selfless humanity, the desire to reach out to help others in need. It is the very essence, I believe, of what it means to be human," he added. The speech was broadcast hours after the royal family attended their annual Christmas service at a church in the king's Sandringham estate in eastern England. Buckingham Palace said his wife, Queen Camilla, missed the traditional service as she was recovering from a bout of flu. (AFP)
-
-
----
-### Jake Paul re-thinks retirement after clash with rival
-
-*2026-12-26 08:23*
-
-It didn't take long for Jake Paul to walk back the promise he made to retire from boxing if he lost to Cedric Doumb...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882882_1_20261226082353.jpg&q=75"></div>
-
-Cedric Doumbe looks on after knocking down Jake Paul. Photo: Reuters
-
-It didn't take long for Jake Paul to walk back the promise he made to retire from boxing if he lost to Cedric Doumbe in their Christmas Eve fight. The day after Doumbe knocked him out with a left hook in the sixth round of their bout in Dubai, Paul shared an update on his Instagram on Friday. "Alright guys, got knocked out. Not gonna lie, it's sad. It hurts physically and mentally," Paul said. "It's embarrassing, but that's a part of this sport. I've been the guy standing over others in the most dangerous sport, knocking people out. You have to be willing to be on both sides of the coin. No excuses. Cedric did what he did. Congratulations to him." Paul (12-3, 7 KOs) shared that he had a CT scan that came back with a good result after the knockout. He added that he is in concussion protocol and "taking it a little bit slower right now." While not getting into future specifics, Paul made it clear that he doesn't intend for that fight — the second in a row in which he was knocked out after Anthony Joshua broke his jaw last December — to be his last. "We're gonna heal up, go back to the drawing board," Paul said. "... I didn't come this far to let one night define me. I appreciate all the love, all the support, all the people messaging me. We will take this on the chin, literally. I'm 29. This is one chapter, not the book. "... Six years ago, people said I wouldn't do anything in this sport. I've given everything to this sport, inside and outside of the ring. I'd do it all again in a heartbeat. There's a Teddy Roosevelt quote: ‘It's not the critic who counts. It's the man who is actually in the arena, who tries, face covered in dust, who comes up short, comes back and risks it all and dares to be great.' The man in the arena, that was me last night. But at least if you fall, you're falling while daring to do something great." Paul originally said he was a "man of his word" regarding his retirement pledge in his post-fight interview on Thursday, but fellow YouTuber and longtime rival KSI interrupted the interview and challenged him to a fight. "I'm sorry, bro," said KSI, who is 2-1 as a professional boxer after earning a TKO victory over Jordan Weeks on December 17 in his first fight since 2023. "I think your little fun is over. You've done your little AJ (fight). You've fought Doumbe and got slept. Now it's time for a real man to knock you out." "I'm ready, KSI," Paul replied. The two exchanged insults before a brief scuffle broke out among KSI, Paul and others who had entered the ring. No date or venue has been announced for a potential Paul-KSI fight. (Reuters)
-
-
----
-### Tribe out of English Test side for eye surgery
-
-*2026-12-26 08:16*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882881_1_20261226081611.jpg&q=75"></div>
-
-England's Asa Tribe scored 56 and 36 on his debut in England's 218-run win in the first Test in Johannesburg. File photo: Reuters
-
-England batsman Asa Tribe will miss the rest of the Test series against South Africa after undergoing eye surgery in Johannesburg, an England team spokesperson announced on Friday. Tribe scored 56 and 36 on debut in England's 218-run win in the first Test in Johannesburg. He was propelled into the Test team a day after joining the squad when wicketkeeper-batsman Jamie Smith was ruled out by illness on the morning of the match. But he missed training for the second Test starting in Centurion on Saturday when it was reported he was ill. "Asa Tribe has been ruled out of the remainder of the Test series against South Africa after undergoing successful eye surgery in Johannesburg yesterday," the spokesperson said. "Asa is recovering in hospital and remains in excellent care from surgeons, theatre and ward staff," they added. No further details were announced but it was understood the surgery was related to his illness. (AFP)
-
-
----
-### Finland condemns suspected violations of its airspace
-
-*2026-12-26 08:09*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882880_1_20261226080907.jpg&q=75"></div>
-
-Picture from the scene taken near the interception place where the Finnish Air Force intercepted a suspected "unmanned aircraft" in the Havukkamaki area. Photo: Reuters
-
-Hours after declaring that an object shot down by fighter jets this week was probably a Russian missile carrying explosives, Finland said it had detected a new suspected violation on Friday by a Russian military plane. The defence ministry said the plane was monitored over the Gulf of Finland near the southern city of Porvoo. Finnish Defence Minister Antti Hakkanen said in a statement: "We take the suspected territorial violation seriously and an investigation has been initiated immediately." Earlier on Friday, Finland said that an object it shot down in its airspace two days ago was "highly likely" to have been a Russian cruise missile, the first such reported intercept in the Nordic and Baltic region during the Ukraine conflict. Finland President Alexander Stubb told a news conference the cruise missile was armed with explosives and suspected to have been a Russian Kh-101 cruise missile fired from an aircraft. There were no grounds to assume the missile incident was a "deliberate act against Finland", but it had been shot down in part because it flew near an ammunition storage depot, he said. "Russia's war of aggression in Ukraine has reached our neighbourhood and is leading to reckless and dangerous situations like this. The risk of unintended escalation is real. Europe must act together to end this war," Stubb said. Finland had received a warning shortly before Wednesday's airspace violation from St Petersburg's regional air traffic control that an unidentified object was headed towards Finnish airspace, the country's air force chief Timo Herranen said. The aircraft that was believed to have violated Finnish airspace on Friday crossed the Nordic country's maritime border in the Baltic Sea, Defence Minister Antti Hakkanen said in a statement. "We take the suspected territorial violation seriously, and an investigation was started immediately," Hakkanen said. There was no immediate comment from Moscow on Friday on either incident. The Russian embassy in Helsinki, shut for Christmas, did not immediately respond to multiple requests for comment. The missile incident was denounced by a chorus of European leaders and officials, who blame Russia for a steady increase in security incidents throughout the past year. "I commend the Finnish authorities for their swift and decisive response. These provocations only reinforce European unity and strengthen our resolve to help Ukraine prevail," European Commission President Ursula von der Leyen said. EU foreign policy chief Kaja Kallas called the incident "the latest in an ever-growing series of reckless provocations by Moscow". An eight-member group of Nordic and Baltic states said Russia was solely to blame for security incidents resulting from its conflict against Ukraine. Russian cruise missiles crashed in Poland in November and July, incidents that Poland described at the time as provocations. The Nordic and Baltic countries have also seen a spate of incursions by military drones throughout the year, many of them Ukrainian drones that Kyiv says were steered off course by Russian signal jamming. Some drones have been shot down, though there had been no previous reports of cruise missiles intercepted in the region. The suspected cruise missile entered Finnish airspace from Russia and was shot down by a Finnish air force plane on Wednesday around 30 kilometres from the Haapajarvi ammunition depot, where Finland stores artillery and mortar ammunition. Aerial photographs taken shortly after Wednesday's crash showed a bright but limited fire burning in a snow-covered forest, with thick grey smoke rising from the scene. "One reason why (the air force) made the decision to shoot down the missile was that it was in the vicinity of that depot, but this was only one reason in this whole situation, and we are not yet drawing conclusions from that," Stubb said. "Finland is not facing a direct military threat. Nevertheless, the incident was very serious and exceptional," said Stubb, adding that he had been in contact with Nato allies and the alliance's Secretary General Mark Rutte. Finland, which shares a 1,340-kilometre eastern border with Russia, joined the Nato alliance in 2023 in response to Russia escalating aggression against Ukraine, ending decades of neutrality that had survived the Cold War. Rutte said Nato stands in full solidarity with member nation Finland and will continue to strengthen defences along the eastern flank of the alliance. (Reuters)
-
-
----
-### China to expand fiscal spending in 2027: Lan Fo'an
-
-*2026-12-25 22:03｜Aaron Tam*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882863_1_20261225220331.jpg&q=75"></div>
-
-The Ministry of Finance says that fiscal work in 2027 will place greater emphasis on investing in people. File photo: AFP
-
-The nation will implement a more proactive and effective fiscal policy in 2027 and expand fiscal spending to strongly support economic growth, Finance Minister Lan Fo'an said. Speaking at the national fiscal work conference held on Thursday and Friday, Lan stressed the need to sustain policy support, make full use of available policy space and place greater emphasis on policy effectiveness. Lan said China will rationally allocate the quota for new local government debt, use bond proceeds more precisely, and strengthen coordination between fiscal and financial policies to amplify the multiplier effect of government spending. The country will optimise the structure of fiscal spending, increase transfer payments to local governments, and strengthen their own fiscal capacity and ability to coordinate the use of funds, he said. Lan noted that fiscal work in 2027 will place greater emphasis on investing in people, with a focus on ensuring and improving people's livelihoods. He said efforts will be made to promote employment among key groups, implement childcare subsidy policies, support efforts to accelerate the establishment of a long-term care insurance system, and appropriately raise basic old-age benefits for urban and rural residents and basic pensions for retirees. Lan added that China will continue to deepen fiscal and tax reform, further advance zero-based budgeting reform, and study ways to improve tax policies for new industries and new business formats. (Xinhua)
-
-
----
-### Pope prays for peace in Christmas blessing
-
-*2026-12-25 20:48*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882860_1_20261225204859.jpg&q=75"></div>
-
-Pope Leo delivers the traditional Christmas Day speech from St Peter's Basilica. Photo: Reuters
-
-Pope Leo XIV prayed for civilian victims in Gaza, Sudan, Ukraine and conflicts around the world in his traditional Christmas blessing on Friday, calling for an end to the "darkness of humanity". The pope spoke in St Peter's Square as a two-day Christmas truce in Ukraine began to fray, with Moscow and Kyiv accusing each other of multiple violations. Speaking in front of a crowd of thousands, the pope said civilian victims in Ukraine were becoming "ever more numerous" and spoke of "insufficient humanitarian aid" in Gaza and the "seemingly endless war" in Sudan. At a Christmas mass earlier, the pope also spoke of the "increasingly complex and urgent" challenges of artificial intelligence and called for a more humane form of technological progress. In Bethlehem, the Palestinian town venerated as the birthplace of Jesus Christ, Jerusalem's Latin patriarch held mass in the Church of Saint Catherine where every pew was occupied and worshippers spilled into the aisles. The patriarch, Cardinal Pierbattista Pizzaballa, who days ago visited Palestinian Christians in war-ravaged Gaza, said "we live in a constant state of uncertainty, precariousness". "We don't know when the wars will end, what the future holds for our young people," he said. But, he insisted, "we can't let fear, exhaustion, and the wounds of the past years be the only thing that determine our future".

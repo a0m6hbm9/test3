@@ -1,8 +1,16 @@
-### 冷鋒周中橫掃東岸 除夕外出倒數要帶遮
+### SBS晚間新聞 (2026 年 12 月 28 日)
+
+*2026-12-28 18:30*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 冷鋒本周中橫掃東岸 除夕外出倒數要帶遮
 
 *2026-12-28 12:54*
 
-澳洲各地除夕及元旦天氣預測各異，東岸多個首府城市預料有驟雨及雷暴，可能影響戶外跨年活動；珀斯則預料天晴炎熱，元旦最高氣溫接近 40 度。 #sbsaudiopodcast #sbscantonese #cantonese
+澳洲各地除夕及元旦天氣預測各異，東岸多個首府城市預料有驟雨及雷暴，可能影響戶外跨年活動；珀斯預料天晴炎熱，元旦最高氣溫接近 40 度。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -10,7 +18,7 @@
 
 *2026-12-28 11:54*
 
-早前網絡攻擊的消息不斷傳出，對於計劃在假期出國旅遊的澳洲國民，網絡安全已成為不可忽視的風險。官方海外旅遊建議服務 Smartraveller 正呼籲國民在出發前，要做好準備。 #sbsaudiopodcast
+網絡攻擊消息不斷，對於計劃假期出國旅遊的澳洲國民，網絡安全已成為不可忽視的風險。官方海外旅遊建議服務 Smartraveller 呼籲國民出發前，做好準備。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -26,7 +34,7 @@
 
 *2026-12-28 11:01*
 
-全球單月氣溫升幅在哥白尼氣候紀錄中首次突破攝氏 2 度，全球暖化遇上厄爾尼諾現象， 2027 年可能更熱？ #sbsaudiopodcast #sbscantonese #cantonese
+全球單月氣溫升幅在哥白尼氣候紀錄中，首次突破攝氏 2 度，全球暖化遇上厄爾尼諾現象， 2027 年是否很可能更熱？ #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -102,7 +110,7 @@
 
 
 ---
-### Have we reached the tipping point for Australians' privacy? - 【SBS Examines】數據外洩到智能眼鏡：澳洲人私隱何去何從？
+### Have we reached the tipping point for Australians' privacy? - 【SBS Examines】數據外洩到智能眼鏡 澳洲人私隱何去何從？
 
 *2026-12-24 18:30*
 
@@ -387,11 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-21 10:58*
 
 維州政府立法要求房地產經紀在物業拍賣或按指定日期出售前，必須公開真實底價，新法例實施至今兩個月。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞（2026 年 12 月 21 日）
-
-*2026-12-21 10:45*
-
-2026 年 12 月 21 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

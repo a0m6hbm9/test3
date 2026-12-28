@@ -180,6 +180,42 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「時事懶
 
 
 ---
+### 【查證】LINE沒綁電話會被刪、網頁版明年停用？整理3大官方公告與帳號檢查重點
+
+*2026-12-28*
+
+原始謠傳版本： 或這個版本： 查證解釋： 資料來源：LINE 官方部落格－ LINE 幫助中心－ 延伸閱讀：
+
+（1）LINE 推出「LINE 帳號設定檢查」功能，透過「危險」、「待加強」、「良好」三種狀態，讓用戶一眼掌握帳號安全度。 （2）台灣時間 2026 年 12 月 31 日 23:59 前，「僅連結 Facebook 且未綁定電話號碼」的帳號若未補綁門號，將會被系統刪除且資料無法復原。 （3）Chrome 版及 Whale 版 LINE 將於 2027 年 1 月 26 日結束服務，屆時須改用智慧手機版、電腦版（Windows／Mac）或平板電腦版。
+
+在告別 2026、迎接 2027 年之際，LINE 官方陸續發布多項帳號安全與服務調整公告，加上年底帳號清理期限逼近，近期網路上流傳各式不明的說明圖卡、短影音與轉傳訊息，內容參差不齊甚至容易誤導。提醒民眾切勿輕信不明來源的說法，務必以官方公告為主。以下整理 LINE 官方發布的 3 大重點消息、檢查設定步驟與防詐提醒，帶你快速確認自己的帳號狀態。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgA8F61Dqhjswoz9VlDPhzB3g-AM4XLbUiuznzty5t51y_B0KXOT3RT1R6kWj0NnNagkorI98XEzb8QkYB0owrw2LQBZ3YDXh21QyUXrLc-zfmP4WXAXn3BlksaZIGj6vUJnfk2CUcq1Baf5xgLcIuMOwzv23MrBXJatX-yvO5JcY3nCQiJeOZAkxabySo%2Fs1600%2Fsocial-cover-1798434352505.png&q=75"></div>
+
+LINE 推出帳號檢查？ 年底要刪哪種帳號？網頁版明年要退場？
+
+115年 12月31日前LINE要綁定電話號碼,不然所有的資料都會流失!!!先看設定→→進入我的帳號→是綠色就是正常→→如果紅色就是危險按LINE(下一步執行即可)
+
+LINE帳號年底恐遭刪除！12/31前快檢查 網頁版明年也退場
+
+為了協助用戶保護帳號，LINE 推出「」功能，透過直覺的狀態提示，讓用戶快速了解目前的帳號安全等級，分別為：若出現「待加強」或「危險」，用戶可打開手機 LINE App，前往「設定」＞「我的帳號」，依照畫面提示完成以下設定，日後在換機、忘記密碼或救援帳號時，都能更加安全順利：若已完成上述設定，「LINE帳號設定檢查」卡片可能不會顯示；顯示時，卡片上的狀態則顯示為「良好」。此功能支援 iPhone 及 Android 手機的 LINE 26.18.0（含）以上版本。 而凡是「」的 LINE 帳號，。 開啟 LINE 主頁，點選右上角的「設定」（齒輪圖示）＞「我的帳號」＞查看「電話號碼」欄位。若顯示為空白，代表尚未綁定，請點進去輸入電話號碼並完成驗證。一支門號只能綁一個 LINE 帳號。如果把已綁定其他帳號的門號用在新帳號，原本的帳號將會失效。 防詐提醒：。 LINE 官方宣布，Chrome 版及 Whale 版 LINE 將於 。屆時仍須使用 LINE 的用戶，需改用以下官方版本繼續使用： 無論是帳號補綁電話、進行安全檢查，或是因應 Chrome／Whale 版停止服務，官方皆提醒用戶：，以免落入釣魚陷阱、造成帳號被盜或財物損失。 總結來說，近期 LINE 的三項重點公告：1. 若你是「僅連結 Facebook 且未綁定電話號碼」的用戶，務必在 台灣時間 2026 年 12 月 31 日 23:59 前直接於手機 LINE App 內補綁門號，避免帳號被刪除無法復原。2. 建議所有用戶皆前往「設定」＞「我的帳號」，透過「LINE 帳號設定檢查」補齊 Apple／Google 帳號連動、電子郵件與密碼設定，讓帳號維持在「良好」狀態。3. 使用 Chrome 版或 Whale 版 LINE 的用戶，請留意 2027 年 1 月 26 日結束服務的時間點，提前改用電腦版（Windows／Mac）、平板版或手機版。
+
+LINE 推出帳號設定檢查，並將在2026年底刪除僅連結臉書、未綁定電話的 LINE 帳號
+
+連動 Apple 或 Google 帳號
+
+僅連結 Facebook 且未綁定電話號碼
+
+若未在台灣時間 2026 年 12 月 31 日 23:59 前透過手機 App 補綁門號，將會被系統刪除，且帳號內的資料將無法復原。以手機號碼註冊的用戶完全不受影響
+
+務必直接在 App 內操作。所有設定皆只需在手機 LINE App 內完成，切勿點擊任何不明網址進行認證
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh6qBEW0aPsYsfmExVzz_syJ65bHPb53eS6CyxKlnINaRIw1s9zVsm_-xtQWFVWmlA0dfb1Na81xxVK5p43kMjgiZVUdEtby4jtrf2M06kej-FVjWjv_pUlaRS3iRdUuN1s88azYnQLPFM9azkDE0R1YIBkgd_iuTB57ISbr2cJtWIjLRNq189XcoPkjMU%2Fs1600%2Fimage2.png&q=75"></div>
+
+Chrome 版及 Whale 版 LINE 將於 2027 年初退場
+
+
+---
 ### 【易誤解】枸杞泡水喝不到玉米黃素？枸杞乾比護眼保健品有效？研究劑量不同！不能直接比較
 
 *2026-12-28*
@@ -3363,47 +3399,3 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到 Fac
 我遇到詐騙了嗎？如何辨識及防範蝦皮購物釣魚網站、假的郵件簡訊及其他詐騙
 
 收到「驗證碼」先別急著給，您的門號可能正在被冒用（2026/9/22）
-
-
----
-### 【錯誤】網傳巴黎艾菲爾鐵塔頂端掛巴勒斯坦旗幟畫面？非真實狀況影片！社群AI創作
-
-*2026-10-22*
-
-原始謠傳版本： 主要流傳這段影片 並在社群平台流傳： 查證解釋： 資料來源：Jaranor Films - Full Fact - Reuters - AFP／The Straits Times -
-
-可追溯的 Instagram 來源已註明為 AI 創作內容，並非真實的掛旗抗議影片。
-
-網傳一段巴黎艾菲爾鐵塔懸掛大型旗幟的影片，搭配「巴勒斯坦首都～巴黎」及追究引進移民者責任的文字。經查，可追溯的 Instagram 來源已註明是 AI 非真實內容，並非法國巴黎的現況，網傳影片描述為不實內容，藉由生成畫面誤導移民身分或政策造成的狀況。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjnNOSPLKpGNtJZMP6luNm7cwo6z-xhLG9YnXjnhG3j90B2RPrq8AkSeb3aQ-NwJyrxYbqhc_yUHnJtwbnH4KzgBB1ivBL2DA0lp7Nl4wxC4-Ewvbc71jepPq8X1SiLrKg1cV1Y37e7Rzq86LPaDFSK3IjMRTis-oNDKAB3IW4ctW3qYzfO9ATpbdgm-48%2Fs1600%2Fsocial-cover-1792637882133.png&q=75"></div>
-
-巴黎艾菲爾鐵塔頂端掛上巴勒斯坦旗的影片？
-
-巴勒斯坦首都 ～巴黎 網：那些毫無選擇地引進移民的人是不是應該被追責？ #中共國 #輸出難民 #輸出災難 #輸出革命 #綏靖主義
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiyswcCnavbqK4i0Mee0voDbP0lhou2VqhVm4O2OW-nHNb8IC5bqzBGRhmky0GrhzzGtPRuBe5nGHBzcDS8efiTSvDpImJ7RxjrHdkanhlzK96ec4AA0n1wdpumWaKDByAuwuBE95XMPchE88E3L4De4jQvOp8KqD2KSVBDxlbRwFrafZyuOEcq94Oseas%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-22%2520%25E4%25B8%258A%25E5%258D%258810.35.04-stamped.png&q=75"></div>
-
-中文轉傳版本另外加上傳言字幕的影片，並非全球首發的貼文。經查證，發布於 2026 年 10 月 18 日，目前說明顯示「已編輯」，寫著「Bandera palestina en la Torre Eiffel (Contenido no real - IA)」，意思是「艾菲爾鐵塔上的巴勒斯坦旗（非真實內容－AI）」，。根據英國查核組織 指出，；另發現塔身構造與真實照片不符、金屬框架變形等問題。MyGoPen 實際透過 Meta 的 AI 檢測工具，確實出現 AI 生成訊號的結果（Created using Generative AI）。 經查證，顯示，在 2026 年 5 月 15 日確實有活動人士在巴黎艾菲爾鐵塔展開巴勒斯坦旗。但是根據 記錄，這是鐵塔較低層位置的抗議，並非網傳影片中塔尖與高處平台同時出現兩面大型旗幟的場景。網傳影片為社群 AI 創作，並非目前法國巴黎的現況，網傳貼文刻意將這段畫面連結誤導到移民政策與責任追究，為不實貼文資訊。
-
-這段影片並非真實狀況，為 AI 生成畫面
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhXAptHCbU_LRromzt0g3b_rDNHV2h9jsLnCSB4FkS64wKdwrXSz5cY5qPgyeSr0GLnP6cfLn4yZRYETrvcG0kLP30Jn_nMg5SCSlLu4sHSedQ2H3yzI5-S4zaiCcKXy0LZt1FCUG3f16hAtHCh4gnmOhh8chu6h2vVaZcH1QJTCWTZ3jSmoWOxnO3H2eE%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-22%2520%25E4%25B8%258A%25E5%258D%258810.39.19.png&q=75"></div>
-
-Full Fact 於 2026 年 10 月 20 日的報告
-
-將這段影片交由 Meta 的檢查後，得到含有 AI 生成訊號的結果
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiz1DfnmSoYkSWWAh7K56vFOOi3XbUBKneSd6MVIsrWXrhLV9vCuKKQ1ldTGOQjQUqr5wL_l9lUBYqtDTJihfu0tgWnau6j01OEXDmERKAczA0z_yiTg-pDM1dY4hC2kvPCfzNEiCwPWqm8PPpwiFUfr4eFUsDB920k297veezr_Zk5OYZrw1nTV9vjuy8%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-22%2520%25E4%25B8%258A%25E5%258D%258810.43.31.png&q=75"></div>
-
-AFP／The Straits Times 報導
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgBprNH7G5ag6IImv4fXeRjjP3R04ro8DfT7bHzrmr_5trimUoOF7fyXigzdfLNot7eYW4F5NqEj-qgKiAi4eukoV1_kSmPtvoYsJbtnig8Qviph3SB7h38N-_ZveYYU-ffedDvU3qWQnzwNrbyHjva5xQPILmpoydp-ttH1I_Jdv7RYZ_7nXMeh4PAc1k%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-22%2520%25E4%25B8%258A%25E5%258D%258810.51.15-side.png&q=75"></div>
-
-Bandera palestina en la Torre Eiffel (Contenido no real - IA)
-
-Palestine and Jordan flags Eiffel Tower AI-generated 影片查核
-
-Activists unfurl a large Palestinian flag from the Eiffel Tower in Paris
-
-France arrests 6 over Palestinian flag on Eiffel Tower

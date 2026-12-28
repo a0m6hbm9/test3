@@ -1,44 +1,8 @@
-### 贝鲁特南部鞋厂连环爆 真主党：化学反应酿祸非空袭
-
-*2026-12-28 04:05｜更新：2026-12-28 04:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92603112.jpg%3Fver%3De9f38af3&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社贝鲁特28日电） 黎巴嫩真主党（Hezbollah）表示，贝鲁特（Beirut）一家鞋厂今天因化学反应引发多起爆炸，爆炸发生后，居民纷纷逃离现场，并传出以色列发动空袭的消息。
-
-当地时间凌晨1时20分左右，贝鲁特市区接连传出3声爆炸巨响。一名法新社记者目击，市区南部真主党势力据点窜出浓烟。
-
-媒体最初引述不具名消息人士报导，以色列再度发动空袭，但以色列军方官员与真主党随即否认这项消息。
-
-真主党国会议员穆萨维（Ibrahim al-Moussawi）向该组织旗下的玛纳电视台（Al-Manar TV）表示：「实际情况是一间制鞋工厂发生火灾，厂内的稀释剂及其他化学物质发生化学反应，进而引发一连串爆炸。」
-
-穆萨维说：「没有人员受伤，也没有空袭或暗杀事件。」
-
-一名匿名的以色列军方官员告诉法新社，以军当晚并未发动任何新一轮空袭。
-
-数日前，以色列新任总理艾森科特（Gadi Eisenkot）上任后，以军首次空袭贝鲁特附近地区，造成一名真主党高阶指挥官身亡。
-
-
----
-### 加拿大外长吁美国与古巴尊重主权
-
-*2026-12-28 03:20｜更新：2026-12-28 03:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92603024.jpg%3Fver%3D6522f3ff&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社渥太华27日电） 有报导指出，美国正准备对共产党执政的岛国古巴发动攻击，加拿大外交部长安南德今天呼吁美国与古巴遵守国际法、尊重国家主权。
-
-安南德（Anita Anand）发布声明说：「各方都必须遵守国际法，包括尊重国家主权，保障古巴人民的人权，并优先保护平民与民用基础设施。」
-
-声明也呼吁所有加拿大公民，避免「一切前往古巴的非必要旅行」；已在古巴的加拿大公民则「应保持警觉，留意当地媒体报导，并遵循地方当局指示」。
-
-
----
 ### 川普拒签晶片出口管制法案 仍将让其自动生效
 
 *2026-12-28 02:05｜更新：2026-12-28 02:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92602896.jpg%3Fver%3D0ff50cac&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92602896.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿27日电） 美国总统川普今天表示，基于对美中关系构成风险，他不会签署一项加强晶片出口规定的法案，但仍会让这项法案成为法律。
 
@@ -58,7 +22,7 @@
 
 *2026-12-28 02:05｜更新：2026-12-28 02:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92602910.jpg%3Fver%3D573864de&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92602910.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝尔格勒27日电） 温文儒雅的化学教授赛契奇（Radomir Saicic）代表塞尔维亚声势日益壮大、由学生主导的运动参选，今天当选塞尔维亚总统，他承诺要「改变国家的价值观」。
 
@@ -108,7 +72,7 @@
 
 *2026-12-27 21:35｜更新：2026-12-27 22:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92602623.jpg%3Fver%3D9f466da4&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92602623.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿27日电） 美军在古巴周边地区集结兵力，引发外界担心可能对古巴发动攻击，愈来愈多美国国会议员今天警告川普政府，不应对古巴采取军事行动。
 
@@ -140,7 +104,7 @@
 
 *2026-12-27 21:20｜更新：2026-12-27 21:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92602604.jpg%3Fver%3Ddf1ba3c2&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92602604.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝尔格勒27日电） 塞尔维亚学生运动今天表示，他们推派的候选人已赢得总统大选。
 
@@ -879,3 +843,63 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 美国运输部长达菲（Sean Duffy）先前表示，美国航空旅运即将迎来20年来最繁忙的假期旺季，仅23日一天就创下排定近5万架次航班纪录。他指出12月21至27日期间，总计排定超过30万5000架次航班。
 
 受风暴影响，美国各家航空公司目前已豁免旅客的改票手续费。
+
+
+---
+### 芬兰击落疑似俄飞弹　盟邦谴责俄国
+
+*2026-12-26 04:35｜更新：2026-12-26 05:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92597727.jpg%3Fver%3D38e29d71&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社赫尔辛基25日电） 芬兰宣布本周在领空内击落的不明飞行物体极可能是俄罗斯Kh-101巡弋飞弹，不久后表示今天疑似又有俄罗斯军机侵犯领空。芬兰盟邦纷纷谴责俄罗斯。
+
+欧洲联盟领袖赞许芬兰有关当局迅速且果断应对。英国、法国与德国也表达相同看法。
+
+英国外交大臣米勒班（Ed Miliband）在社群媒体X上表示：「俄罗斯必须停止鲁莽行径。我们对芬兰、乌克兰及所有北大西洋公约组织（NATO）盟国的支持不会动摇。」
+
+法国外交部发言人谴责俄罗斯「不负责任的行为」，并表示法国「决意加强施压以削弱俄罗斯战争活动并制止敌对行动」。
+
+德国外交部长瓦德福（Johann Wadephul）在社群媒体表示，芬兰与北约「保持警戒，随时准备应对」。
+
+乌克兰外交部长西比哈（Andriy Sybiha）表示，乌克兰准备好分享「独特的战场经验」，协助芬兰强化防空能力。
+
+芬兰本月早已宣布将采购新的反无人机系统，政府本周宣布，芬兰防空系统将于明年初整合至北约共同作战系统，强化联盟追踪外部威胁能力。
+
+芬兰国防部表示今天疑似有一架俄罗斯军机侵犯领空，这架军机在南部城市波弗（Porvoo）附近的芬兰湾（Gulf of Finland）上空受到监控。
+
+芬兰国防部长哈卡宁（Antti Hakkanen）在声明中说：「我们严肃看待这起疑似侵犯领空事件，并已立即展开调查。」
+
+芬兰总统史塔布（Alexander Stubb）稍早表示，23日击落的飞行物内含炸药，疑似是由飞机发射的俄罗斯Kh-101巡弋飞弹。史塔布说，目前没有理由臆断这起飞弹事件是「蓄意针对芬兰的行动」，但击落飞弹的部分原因是飞行路径接近弹药储存设施。
+
+根据芬兰边境管理局（Finnish Border Guard）说法，这起领空遭侵犯事件持续约35分钟。F/A-18大黄蜂（Hornet）战斗机紧急升空追踪这个飞行物，并在皮海耶尔维（Pyhajarvi）乡间上空击落，距离设有国防军弹药库的哈帕耶尔维（Haapajarvi）约40公里。
+
+根据警方说法，这枚疑似飞弹遭击落时并未引爆，因此国防军今天晚间以控制爆破方式引爆处理。
+
+芬兰外交部长瓦尔托宁（Elina Valtonen）表示已召见俄罗斯大使，要求俄方就23日这起严重且不寻常的侵犯芬兰领空事件提出说明。
+
+俄国克里姆林宫发言人培斯科夫（Dmitry Peskov）昨天被问到飞弹事件时表示在适当调查完成前不会评论。
+
+
+---
+### 芬兰击落疑似俄飞弹　再传俄军机疑侵犯领空
+
+*2026-12-26 04:20｜更新：2026-12-26 04:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92597711.jpg%3Fver%3Dfe2d2b5d&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社赫尔辛基25日电） 芬兰宣布本周在领空内击落的不明飞行物体极可能是俄罗斯Kh-101巡弋飞弹，内含炸药，不久后表示今天疑似又有俄罗斯军机侵犯领空。
+
+芬兰国防部表示，这架军机是在南部城市波弗（Porvoo）附近的芬兰湾（Gulf of Finland）上空受到监控。
+
+芬兰国防部长哈卡宁（Antti Hakkanen）在声明中说：「我们严肃看待这起疑似侵犯领空事件，并已立即展开调查。」
+
+芬兰总统史塔布（Alexander Stubb）稍早表示，23日击落的飞行物内含炸药，疑似是由飞机发射的俄罗斯Kh-101巡弋飞弹。史塔布说，目前没有理由臆断这起飞弹事件是「蓄意针对芬兰的行动」，但击落飞弹的部分原因是飞行路径接近弹药储存设施。
+
+根据芬兰边境管理局（Finnish Border Guard）说法，这起领空遭侵犯事件持续约35分钟。F/A-18大黄蜂（Hornet）战斗机紧急升空追踪这个飞行物，并在皮海耶尔维（Pyhajarvi）乡间上空击落，距离设有国防军弹药库的哈帕耶尔维（Haapajarvi）约40公里。
+
+根据警方说法，这枚疑似飞弹遭击落时并未引爆，因此国防军今天晚间以控制爆破方式引爆处理。
+
+芬兰外交部长瓦尔托宁（Elina Valtonen）表示已召见俄罗斯大使，要求俄方就23日这起严重且不寻常的侵犯芬兰领空事件提出说明。
+
+俄国克里姆林宫发言人培斯科夫（Dmitry Peskov）昨天被问到飞弹事件时表示在适当调查完成前不会评论。

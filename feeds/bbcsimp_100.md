@@ -1,10 +1,44 @@
+### 特朗普：美國對古巴發動攻擊
+
+*2026-12-28 07:24｜更新：2026-12-28 07:40*
+
+特朗普（川普）稱，美軍部隊在其指示下對古巴發動「精確打擊」，摧毀對方「數量相當龐大」的武器。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd30/live/0b5d00d0-028f-11f2-857b-116d6e26972c.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>最新消息圖示</em></p>
+
+美國總統特朗普（Donald Trump；川普）稱，美軍已按照其指示，對古巴策動攻擊。
+
+特朗普於美東時間星期一（12月28日）凌晨在「真相社交」（TRUTH Social）發文稱：「美國軍方及美國南方司令部已對古巴發動精確打擊，旨在摧毀其規模龐大的攻擊性無人機及導彈計劃。」
+
+特朗普聲稱，攻擊行動「徹底成功」，美方已清除古方「數量相當龐大」的武器。
+
+目前未知攻擊對古巴造成的破壞情況，但古巴總統米格爾·迪亞斯—卡內爾（Miguel Díaz-Canel）稍早前表示，面對「潛在的侵略危險」，古巴不會投降。
+
+美國官員向BBC的美國媒體合作夥伴哥倫比亞廣播公司（CBS）表示，針對古巴的軍事行動於星期一美國東部時間02:00（格林尼治標準時間07:00）展開，擊中了四個倉庫單位。
+
+他們表示，這些位於哈瓦那的倉庫存放着古巴軍方的水下及空中無人機，而打擊行動是從古巴領空以外的位置發動的。
+
+其中兩名官員向CBS表示，這次行動規模有限，目前沒有計劃進一步發動打擊。
+
+特朗普在「真相社交」的帖文中稱：「我們已摧毀哈瓦那港的軍事設施及海軍造船廠。古巴政權一直在該處製造、組裝和測試各種兩棲及空中攻擊型無人機，這些無人機可能對美國構成直接威脅。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
+
+「如果古巴對美國採取任何攻擊行動，我們將對其發動威力更大、更猛烈的打擊。我們已做好充分準備，隨時可以採取行動！」
+
+此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
+
+本文部分內容原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+
+標籤：古巴、美國、美國對古巴禁運措施、軍事、拉丁美洲、唐納德·川普（唐納德·特朗普）、美國軍隊
+
+
+---
 ### 特朗普稱不會簽署晶片出口管制法案「免損中美關係」
 
 *2026-12-28 02:55｜納丁·優素福（Nadine Yousif）*
 
 唐納德·特朗普表示，這項法案將損害美國與中國的關係，但他仍會允許法案在沒有他簽署的情況下繼續推進。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
 
 美國總統唐納德·特朗普（Donald Trump；川普）表示，他不會簽署一項將進一步收緊人工智能（artificial intelligence, AI；人工智慧）晶片（芯片）出口限制的法案，稱這項法案「沒有必要」，並認為它將對美中關係造成「嚴重損害」。
 
@@ -21,6 +55,8 @@
 中國批評這項法案「性質惡劣」 ，北京警告，法案將導致「國際產供鏈的巨大震蕩和混亂」。
 
 中國又表示，將「堅決採取措施予以反制」，維護自身利益。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F39bb%2Flive%2F94e80810-026a-11f2-a480-7960d0b593a5.jpg.webp&q=75"></div><p align="center"><em>2024年11月15日，人們正在使用電腦參加香港網絡安全攻防演練。</em></p>
 
 特朗普星期日在其「真相社交」（TRUTH Social）帖文中，形容這項法案對中國「充滿敵意和侮辱性」。
 
@@ -56,13 +92,75 @@
 
 
 ---
+### Nvidia 晶片醜聞與 Megaspeed：新加坡率先提刑事起訴
+
+*2026-12-28 04:43｜凱蒂·西爾弗（Katie Silver）*
+
+這家公司因涉嫌走私晶片，以及一名前高層與黃仁勳的婚外情而受到審查。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e6b3/live/a6d1e250-ff52-11f1-a507-d7db742bae3e.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月10日，位於新加坡海洋金融中心的數據中心公司超速國際（Megaspeed）辦公室內，其標誌出現在照片中</em></p>
+
+圖像加註文字， 超速國際（Megaspeed）在新加坡本是家寂寂無名的公司。
+
+圖像來源， AFP via Getty Images
+
+新加坡已對科技公司超速國際（Megaspeed）提出刑事起訴。該公司正處於 Nvidia（輝達／英偉達） 醜聞持續發酵的風暴中心。
+
+Megaspeed 原本是一家總部設於新加坡、鮮為人知的公司，直到今年10月，Nvidia 行政總裁黃仁勳（Jensen Huang）被揭發曾與 Megaspeed 一名前高層有婚外情，而該名前高層被懷疑是中國政府的間諜。
+
+星期一（12月28日），Megaspeed 被控兩項違反打擊洗錢法律的罪名，使新加坡成為全球首個對該公司提出起訴的國家。
+
+美國目前也正在調查 Megaspeed，懷疑該公司協助將 Nvidia 晶片（芯片）運往中國，違反美國的出口管制規定。
+
+自2025年初以來，Megaspeed 一直受到新加坡當局調查，涉及涉嫌虛報運算伺服器採購資料及其他相關違法行為。
+
+星期一提出的控罪涉及規管將犯罪所得轉移出新加坡司法管轄範圍的法律。
+
+根據法庭文件，Megaspeed 涉嫌於2024年與一家名為 Aperia International 的公司串謀轉移透過犯罪行為取得的電腦伺服器。
+
+Aperia 是一家總部設於新加坡的科技公司，被美國政府指控將晶片轉運至中國。
+
+新加坡警察星期一發表聲明表示，這宗涉嫌串謀案件涉及非法轉移576台裝有 Nvidia 晶片、總值約1.62億美元（10.83億元人民幣；53.56億元新台幣）的伺服器，並將其轉交另一家在新加坡註冊、名為 Superphi 的公司。Superphi 已於11月被起訴。
+
+Megaspeed 的律師星期一在法庭上表示，他們只有「很短的時間」了解公司面臨的控罪，其後新加坡檢控官同意將法庭聆訊押後八星期。
+
+控方向法庭表示，他們已於12月23日通知Megaspeed，打算向該公司提出控罪。
+
+Megaspeed 的律師斯尼華申（Sreenivasan Narayanan）在庭外向記者表示，送達該公司的傳票並未附有任何控罪資料。
+
+公司一旦被定罪，可被罰款最高100萬新加坡元（77萬美元：515萬元人民幣；2541萬元新台幣），如果犯罪所得金額的兩倍高於這個數字，則可被判處相當於犯罪所得兩倍的罰款。
+
+Megaspeed 是東南亞最大的 Nvidia 晶片買家，涉嫌協助將先進晶片轉運至中國。該公司今年較早前曾表示，已就自身業務展開內部調查。
+
+BBC已聯絡 Megaspeed 及 Nvidia 尋求回應。
+
+新加坡警察表示，在涉及 Nvidia 晶片的調查中，Megaspeed 是當地第七家被起訴的公司。警方補充說，另有五人因涉及此案而被起訴。
+
+警方表示：「涉及這些公司的案件複雜且具有跨國性，牽涉多個司法管轄區的多名個人及多家公司。」警方並補充說，調查仍在進行。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/18fc/live/74cef8a0-025a-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2024年6月2日，台灣台北，Nvidia行政總裁黃仁勳在2024年台北國際電腦展（COMPUTEX 2024）發表主題演講後，向一名支持者打招呼，中國女商人黃樂（Alice Huang）在旁觀看。</em></p>
+
+圖像加註文字， Megaspeed的黃樂與Nvidia行政總裁黃仁勳。
+
+Megaspeed 前行政總裁黃樂（Alice Huang）被美國官員懷疑是中國間諜，北京方面否認這項指控。黃樂與 Nvidia 行政總裁黃仁勳並無親屬關係。Megaspeed 表示，黃樂已於2025年離開公司。
+
+Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，多次在公開及閉門場合向美國議員作證。他表示，自己對黃樂在該公司的職務所知甚少。
+
+黃仁勳曾表示， 他相信有晶片被走私進入中國 ，但他的公司沒有發現任何證據顯示 Megaspeed 曾參與其中。不過，美國檢察官不同意這項評估。
+
+半導體處於美中人工智能競賽的核心，因為晶片是推動這項技術運作的必要元件。
+
+標籤：International business、金融財經、輝達（英偉達、Nvidia）、新加坡、技術新知、人工智慧、黃仁勳、犯罪調查、中國
+
+
+---
 ### 澤連斯基稱讚烏克蘭單靠國產彈道及巡航導彈襲擊俄羅斯
 
 *2026-12-28 02:59｜楊天帥（Tinshui Yeung）*
 
 烏克蘭領導人表示，該國已達成目標，將國產彈道導彈於年底前投入實戰運用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4425%2Flive%2Fdcbd5350-0249-11f2-986a-536e62c96b00.jpg.webp&q=75"></div><p align="center"><em>烏克蘭總統澤連斯基身著黑衣，在一面帶有徽章的旗幟前，兩側各有一面烏克蘭國旗。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>烏克蘭總統澤連斯基身著黑衣，在一面帶有徽章的旗幟前，兩側各有一面烏克蘭國旗。</em></p>
 
 烏克蘭總統澤連斯基（Volodymyr Zelensky）表示，烏克蘭首次完全使用國產巡航導彈及彈道導彈，對俄羅斯境內目標發動打擊。
 
@@ -82,7 +180,7 @@
 
 俄羅斯布良斯克州州長葉戈爾·科瓦爾丘克（Egor Kovalchuk）表示，導彈擊中卡拉齊夫，造成三人受傷，並損毀建築物及民用基礎設施。他沒有提及該工廠。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pvq5bj.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：關於烏克蘭新型彈道導彈，我們已知道什麼？（英語影片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pvq5bj.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 觀看：關於烏克蘭新型彈道導彈，我們已知道什麼？（英語影片）</em></p>
 
 戰爭期間，烏克蘭一直使用美國和英國等盟友提供的武器，但供應有限。
 
@@ -94,7 +192,7 @@
 
 當地官員表示，在沃倫州（Volyn，沃林），一架無人機墜毀造成一人死亡；而自周六晚以來，尼古拉耶夫（Mykolaiv）已有至少五人喪生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F18df%2Flive%2F43080260-0234-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>夜間，一棟多層住宅大樓冒出滾滾濃煙，窗戶透出橙紅火光；消防人員則在雲梯車平台上向建築物射水灌救。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/18df/live/43080260-0234-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>夜間，一棟多層住宅大樓冒出滾滾濃煙，窗戶透出橙紅火光；消防人員則在雲梯車平台上向建築物射水灌救。</em></p>
 
 圖像加註文字， 12月27日，基輔，國家緊急服務部門的成員正利用水管，向一棟遭無人機攻擊受損的建築物噴水。
 
@@ -106,7 +204,7 @@
 
 澤連斯基引述烏克蘭情報人員的消息警告，俄羅斯可能在新年前發動「大規模」襲擊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F28e8%2Flive%2F5d7bcc90-026a-11f2-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>此地圖顯示俄軍沿烏克蘭東北部邊界（鄰近蘇梅與哈爾科夫）的部署位置。粉紅色區域代表俄軍控制區，橙色區域代表宣稱控制區，紅色條紋區域則代表有限控制區。地圖亦標示俄羅斯境內的庫爾斯克與別爾哥羅德。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/28e8/live/5d7bcc90-026a-11f2-83aa-1be806eb3ef7.png.webp?w=800&ssl=1&quality=1"></div><p align="center"><em>此地圖顯示俄軍沿烏克蘭東北部邊界（鄰近蘇梅與哈爾科夫）的部署位置。粉紅色區域代表俄軍控制區，橙色區域代表宣稱控制區，紅色條紋區域則代表有限控制區。地圖亦標示俄羅斯境內的庫爾斯克與別爾哥羅德。</em></p>
 
 我們使用了人工智慧協助翻譯這篇文章，它的原文是英文。在發佈之前，BBC記者檢查了翻譯的內容。
 
@@ -119,6 +217,8 @@
 *2026-12-28 00:24｜李雨夢*
 
 有專家警告，目前的資料外洩浪潮只屬第一波網絡攻擊，未來或會出現針對金融機構的第二波攻勢。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F39bb%2Flive%2F94e80810-026a-11f2-a480-7960d0b593a5.jpg.webp&q=75"></div><p align="center"><em>2024年11月15日，人們正在使用電腦參加香港網絡安全攻防演練。</em></p>
 
 圖像來源， Vernon Yuen/Nexpher Images via Getty Images
 
@@ -142,7 +242,7 @@
 
 數十個機構都受到波及，包括政府部門、公營機構、金融保險、大專院校、醫院、航空公司、網購平台、生活百貨等一一失守，涵蓋各個範疇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F697d%2Flive%2Fc69abaf0-008b-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>日本九州大分縣別府市，夕陽映照下，位於山谷中的市區多處溫泉浴場冒出裊裊蒸氣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
 
 香港創新科技及工業局局長孫東上月在記者會上表示，「全球網絡安全形勢急劇惡化，」而香港與全球一樣，正遭受到前所未有的瘋狂網絡攻擊，並形容這波網絡攻擊「來勢洶洶」。
 
@@ -238,7 +338,7 @@
 
 中共十八大以來，全國紀檢監察機關累計立案810.5萬件，處分792.2萬人，包括963名中管幹部。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F697d%2Flive%2Fc69abaf0-008b-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>日本九州大分縣別府市，夕陽映照下，位於山谷中的市區多處溫泉浴場冒出裊裊蒸氣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F39bb%2Flive%2F94e80810-026a-11f2-a480-7960d0b593a5.jpg.webp&q=75"></div><p align="center"><em>2024年11月15日，人們正在使用電腦參加香港網絡安全攻防演練。</em></p>
 
 隨着2027年下半年中共二十一大臨近，反腐被放在下一輪最高層人事布局的背景下理解。習近平屆時預計將尋求第四個五年任期，如何在維持個人權力主導地位的同時安排下一代官員，將成為觀察中國政治走向的重要切入點。
 
@@ -314,13 +414,69 @@
 
 
 ---
+### 喜馬拉雅山區降雪及降雨量創新高 雪崩、山體滑坡風險增加
+
+*2026-12-28 06:15｜更新：2026-12-28 06:19｜納文·辛格·卡達（Navin Singh Khadka）*
+
+過去 48 小時內，該地區至少有 12 人喪生；專家將降雨量增加歸因於厄爾尼諾現象。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月17日，在印度控制的克什米爾（Kashmir，喀什米爾）地區唐馬爾格（Tangmarg），村民走在剛降雪後的積雪地面上。</em></p>
+
+印度氣象官員表示，喜馬拉雅山脈西部部分地區錄得破紀錄降雪及降雨，引發雪崩和山體滑坡（山泥傾瀉），造成至少12人死亡，交通亦受到阻礙。
+
+印控克什米爾（Indian-administered Kashmir；印控喀什米爾）部分地區近日積雪深達6至9英尺（1.8至2.7米），另有三個氣象站在過去24小時錄得破紀錄降雨量，其中最高達126.6毫米。
+
+根據印度氣象局（India Meteorological Department）數據，今次降雪量已超過過去十年間任何一個冬季錄得的總降雪量，預計降雪仍將持續。
+
+這次錄得的降水量，與近年這片山區經歷的降水偏少情況形成鮮明對比，而後者被認為與氣候變化有關。
+
+部分專家認為，這次極端天氣是由來自地中海的低氣壓系統引起，而今年破紀錄的厄爾尼諾（El Niño；聖嬰現象）現象進一步增強了這些系統的強度。另一些專家則認為，需要針對這次極端天氣事件進行專門研究，以探討其與厄爾尼諾可能存在的關聯。
+
+部分印度氣象學家指出，過去約十年間，即使沒有厄爾尼諾現象，也曾出現冬季大雪。
+
+查謨和克什米爾（Jammu and Kashmir）首席部長奧馬爾·阿卜杜拉（Omar Abdullah）週六向記者表示：「在索納馬爾格（Sonamarg）(積雪接近9英尺），我們很可能從未見過12月有如此大的降雪量。」
+
+拉達克（Ladakh）及喜馬偕爾邦（Himachal Pradesh）部分高海拔地區亦錄得大雪。區內已通報十多宗雪崩及山體滑坡，當局因此發出警報。
+
+喜馬拉雅山脈西部所有12宗與山體滑坡及雪崩有關的死亡個案，均在過去48小時內通報。
+
+在邊境另一側的巴控克什米爾（Pakistan-administered Kashmir；巴控喀什米爾）地區，在吉爾吉特—巴爾蒂斯坦省（Gilgit-Baltistan）等地，大雪引發的山體滑坡和雪崩亦造成建築物及基礎設施損毀，並有人受傷。
+
+大雪令不穩定積雪承受更多重量，增加雪崩風險；降雨則可能令山坡上的積雪及下方地面變得不穩定，引發山體滑坡。
+
+氣象學家表示，該地區今次大雪主要是由接連出現的強烈西風擾動所致。這些低氣壓系統通常源自地中海，並帶來冷空氣。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ld312q.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 為何印度與巴基斯坦爭奪克什米爾？這對中國與美國意味著什麼？</em></p>
+
+印度氣象局喜馬偕爾邦分局的肖比特·卡蒂亞爾（Shobhit Katiyar）表示：「這種情況相當罕見。我們看到兩股西風擾動接連出現，更重要的是，它們移動得非常緩慢。」
+
+「因此，該地區部分地方錄得破紀錄降雪，而且持續了三、四天。」
+
+相比之下，由於西風擾動減弱，喜馬拉雅山脈過去幾個冬季的降雪量較少。這種趨勢的原因尚未獲得確認，但許多人懷疑氣候變化是主要因素。
+
+專家表示，今年的變化在於出現了一次特別強烈的厄爾尼諾現象。厄爾尼諾是指太平洋表層海水週期性升溫，影響全球各地的天氣模式。
+
+今年的厄爾尼諾被稱為「超級厄爾尼諾」（super El Niño），因為其發生區域今年錄得的溫度遠高於過往平均水平。
+
+曾研究西風擾動與厄爾尼諾之間關係，並發表相關報告的基蘭·亨特教授（Prof Kieran Hunt）表示，目前喜馬拉雅山脈上空的西風擾動中心位置相當偏南，顯示受到厄爾尼諾影響。
+
+亨特是英國雷丁大學（University of Reading）熱帶氣象學首席研究員，他表示：「厄爾尼諾會令副熱帶急流（一股由西向東流動的氣流）向南移動，導致西風擾動經過更偏南的地區。」
+
+他解釋，在這些較低緯度地區，西風擾動能夠「從阿拉伯海獲得充足水汽，並將其輸送至印度北部及喜馬拉雅山脈」。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0p6r3nm.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 追溯西藏尼泊爾致命山洪發生路徑</em></p>
+
+標籤：喜馬拉雅山脈、Snow、惡劣天氣、El Niño、喀什米爾、印度、氣候變化、全球變暖的效應、巴基斯坦
+
+
+---
 ### Z世代、AI 與塔羅牌：透過聊天機器人尋求關係連結的年輕人
 
 *2026-12-28 00:25｜賈絲敏`凱蒂布阿—福利（Jasmine Ketibuah-Foley）*
 
 使用人工智能進行塔羅牌占卜，是否已過於偏離這項活動所依循的傳統，甚至構成對傳統的不敬？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6974%2Flive%2Faa0de720-f886-11f1-9640-53a78e398cb4.jpg.webp&q=75"></div><p align="center"><em>一組三張塔羅牌，中間一張名為“隱士”，清晰可見。它們擺放在一塊深色花紋布料上。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6974/live/aa0de720-f886-11f1-9640-53a78e398cb4.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一組三張塔羅牌，中間一張名為“隱士”，清晰可見。它們擺放在一塊深色花紋布料上。</em></p>
 
 圖像加註文字， 使用塔羅牌進行占卜的做法可以追溯到18世紀末。
 
@@ -334,7 +490,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 我們訪問歷史學家與傳統塔羅師，詢問這是日益緊密的科技關係下可理解的反映，還是對塔羅悠久歷史的不敬。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f4e%2Flive%2Fe9e13130-f224-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>一張由兩張照片拼接而成的影像。左邊是紅髮瓦娜，她正看著鏡頭，手裡拿著一張卡片。右邊是她手中卡片的特寫，卡片上畫著一個人和一條蛇。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5f4e/live/e9e13130-f224-11f1-a094-5fdc692f3e33.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一張由兩張照片拼接而成的影像。左邊是紅髮瓦娜，她正看著鏡頭，手裡拿著一張卡片。右邊是她手中卡片的特寫，卡片上畫著一個人和一條蛇。</em></p>
 
 圖像加註文字， 金史密斯學院講師戈布洛特解釋，生活在充滿不確定性的時代會導致人們不惜一切代價尋找答案。
 
@@ -354,7 +510,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 但是，若談論到使用AI解牌，就不是人們通常願意談的事。因為，許多塔羅牌解牌師說AI解牌是較年輕塔羅師仍相當保密的事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F052f%2Flive%2F07db3a70-f886-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>一張瑪雅的兩張照片拼接而成。左邊的照片中，她面前的小桌上擺放著一副塔羅牌，她正對著鏡頭展示其中一張。她有著深色的頭髮，穿著一件深紅色連身裙。右邊的照片中，她穿著一件綴滿華麗花朵的絲綢連身裙，雙手放在膝上，微笑著坐著。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/052f/live/07db3a70-f886-11f1-a177-cdd300155b36.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一張瑪雅的兩張照片拼接而成。左邊的照片中，她面前的小桌上擺放著一副塔羅牌，她正對著鏡頭展示其中一張。她有著深色的頭髮，穿著一件深紅色連身裙。右邊的照片中，她穿著一件綴滿華麗花朵的絲綢連身裙，雙手放在膝上，微笑著坐著。</em></p>
 
 圖像加註文字， 塔羅牌占卜師巴亞特批評，使用 AI 工具解牌不尊重塔羅牌歷史。
 
@@ -380,7 +536,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 「有些人甚至會說，牌卡本身並不是真正重要的部分，而當你有自動化工具假裝抽牌並解讀時，你已移除了塔羅真正重要的唯一事物，」普利向BBC補充。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F15b7%2Flive%2Fc7c8fca0-f886-11f1-9640-53a78e398cb4.jpg.webp&q=75"></div><p align="center"><em>一副塔羅牌，攤開成一疊。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/15b7/live/c7c8fca0-f886-11f1-9640-53a78e398cb4.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一副塔羅牌，攤開成一疊。</em></p>
 
 圖像加註文字， 戈布洛特的研究表明，當面對複雜或矛盾的解讀時，參與者會求助於人工智慧。
 
@@ -402,7 +558,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 「但這也不是要羞辱任何人。作為學生我認為 AI 或許有幫助。但塔羅是如此可持續、某種神聖空間，都與「連結」（connection）有關。我們不希望那被拿走！」韋解釋。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc41d%2Flive%2F1f0a0810-f896-11f1-bf9a-b5a2f62eb40e.jpg.webp&q=75"></div><p align="center"><em>漢娜戴著黑色帽子，穿著黑色套頭衫，手裡拿著一副塔羅牌，站在擺滿塔羅牌相關物品的商店書架前。她面帶微笑，留著一頭深棕色的長髮。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c41d/live/1f0a0810-f896-11f1-bf9a-b5a2f62eb40e.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>漢娜戴著黑色帽子，穿著黑色套頭衫，手裡拿著一副塔羅牌，站在擺滿塔羅牌相關物品的商店書架前。她面帶微笑，留著一頭深棕色的長髮。</em></p>
 
 圖像加註文字， 漢娜·蒙克利表示，塔羅牌能幫助成人激發想像和創造力。
 
@@ -414,7 +570,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 無論如何，研究顯示，使用 AI 的塔羅師在面對複雜或衝突解讀時，會轉向這項科技。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F181f%2Flive%2F0c0d2ac0-f7ca-11f1-9602-df1e2a6c7f07.jpg.webp&q=75"></div><p align="center"><em>萊內特戴著眼鏡，穿著灰色長袖上衣和米色遮陽帽。她正扶著瀑布和樹葉旁的鋼製欄桿。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/181f/live/0c0d2ac0-f7ca-11f1-9602-df1e2a6c7f07.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>萊內特戴著眼鏡，穿著灰色長袖上衣和米色遮陽帽。她正扶著瀑布和樹葉旁的鋼製欄桿。</em></p>
 
 圖像加註文字， 萊內特懷特表示，人工智慧將「人」從基於人際互動的傳統實踐中「移除」。
 
@@ -448,7 +604,9 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 記者會由東德電視台現場直播，消息迅速傳遍東西德。當有人問他，民眾何時可以開始申請前往西德時，他翻查手上的文件，隨即脫口而出：「Unverzüglich」——「立即」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F697d%2Flive%2Fc69abaf0-008b-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>日本九州大分縣別府市，夕陽映照下，位於山谷中的市區多處溫泉浴場冒出裊裊蒸氣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F39bb%2Flive%2F94e80810-026a-11f2-a480-7960d0b593a5.jpg.webp&q=75"></div><p align="center"><em>2024年11月15日，人們正在使用電腦參加香港網絡安全攻防演練。</em></p>
 
 不久後，數以千計東德居民開始湧向邊境檢查站。
 
@@ -746,213 +904,13 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 
 ---
-### 芬蘭指俄羅斯一周兩度侵犯領空，境內擊落疑似巡航導彈
-
-*2026-12-27 02:33｜喬·因伍德（Joe Inwood）*
-
-芬蘭國防部長表示，會嚴肅看待這宗「涉嫌侵犯領土的事件」，並已展開調查。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6630%2Flive%2Fdca7bb10-012e-11f2-b23c-992667df8a33.jpg.webp&q=75"></div><p align="center"><em>芬蘭國防部長哈卡寧身穿深藍色西裝、繫着藍色領帶，在麥克風前發言。</em></p>
-
-圖像加註文字， 芬蘭國防部長哈卡寧表示，當局已展開調查。
-
-圖像來源， EPA-EFE/REX/Shutterstock
-
-芬蘭指控一架俄羅斯軍機侵犯其領空。就在數小時前，芬蘭當局宣佈，兩天前擊落的一個不明飛行物極有可能是俄羅斯導彈。
-
-芬蘭國防部表示，最新一宗涉嫌侵犯領空的事件發生在南部城市波爾沃（Porvoo）附近的芬蘭灣上空。
-
-國防部長安蒂·哈卡寧（Antti Häkkänen）表示，芬蘭「嚴肅看待這宗涉嫌侵犯領土的事件」，並已立即展開調查。
-
-相比之下，12月23日發生的事件可能更為嚴重。當天，一個如今被認為是俄羅斯Kh-101巡航導彈的飛行物進入芬蘭領空。
-
-芬蘭空軍隨即出動F/A-18「大黃蜂」戰鬥機追蹤該飛行物，並在哈武卡邁基（Havukkamäki）的空曠鄉郊地區上空將其擊落。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4382%2Flive%2Ffacc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg.webp&q=75"></div><p align="center"><em>一張航拍照片顯示芬蘭戰鬥機擊落無人機後的墜落地點。森林中央出現橙色火球，上方升起大量濃煙。</em></p>
-
-圖像加註文字， 芬蘭空軍提供的照片顯示，無人飛行物在哈武卡邁基被攔截後的情況。
-
-圖像來源， The Finnish Air Force/Reuters
-
-據信，這是第二次世界大戰以來，芬蘭首次在其領空擊落不明飛行物。
-
-芬蘭空軍司令蒂莫·赫拉寧（Timo Herranen）少將表示，按照該飛行物的飛行路線，它原本將飛越芬蘭其中一個最重要的彈藥庫。
-
-他在記者會上還表示，俄羅斯航空交通管制部門在該飛行物進入芬蘭領空之前，曾向芬蘭同行發出警告。
-
-芬蘭總統亞歷山大·斯圖布（Alexander Stubb）在社交媒體上表示，這宗事件「極其嚴重，且極不尋常」。不過，他表示，根據他的判斷，「芬蘭並未面臨軍事威脅」。
-
-芬蘭的盟友迅速譴責侵犯領空的行為。北約秘書長馬克·呂特（Mark Rutte）表示，這是俄羅斯入侵烏克蘭所引發的「又一起危險事件」。歐盟外交與安全政策高級代表卡婭·卡拉斯（Kaja Kallas）則形容，這是莫斯科一連串日益增多的「魯莽挑釁行為」中的最新一例。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff971%2Flive%2F6c0c2590-fee4-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>地圖顯示芬蘭中部哈武卡邁基的位置（紅底白字位置），芬蘭軍方在當地擊落了一個無人飛行物。該地位於芬蘭首都赫爾辛基以北約400公里，距離芬蘭與俄羅斯的邊境以西約180公里。</em></p>
-
-芬蘭外交部長埃琳娜·瓦爾托寧（Elina Valtonen）接受BBC訪問表示，北約將加強東翼和北翼的防禦。
-
-她還表示，芬蘭將與北約其他成員國「密切合作」，並透露已與英國外交大臣文立彬（Ed Miliband）取得聯繫。
-
-瓦爾托寧說：「我認為目前的局勢十分關鍵，聯盟內每一個成員國都必須確保我們加強防禦和威懾能力。」
-
-俄羅斯尚未就這兩宗事件發表評論，但芬蘭當局已召見俄羅斯駐芬蘭大使。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F772e%2Flive%2Fe61bdca0-014a-11f2-b31d-41f86b6a9378.jpg.webp&q=75"></div><p align="center"><em>瓦爾托寧身穿灰色開襟毛衣，圍着有圖案的圍巾，在室內面對鏡頭發言。</em></p>
-
-圖像加註文字， 瓦爾托寧警告，導彈若擊中芬蘭，可能造成嚴重破壞。
-
-芬蘭國會國防委員會主席海基·奧托（Heikki Autto）表示，俄羅斯自2022年起全面入侵烏克蘭，導致「歐洲各地出現各種危險情況」。
-
-不過，他在BBC第四電台《今日》（Today）節目中表示，目前沒有任何證據顯示最新一宗涉嫌侵犯領空的事件是蓄意為之，芬蘭政府也不認為國家面臨「任何迫在眉睫的威脅」。
-
-然而，國防情報公司賽比林（Sibylline）首席執行官賈斯汀·克倫普（Justin Crump）認為，導彈飛入芬蘭境內最有可能的解釋，是俄羅斯蓄意挑釁。
-
-他告訴BBC，一枚「配備相當先進電子系統的較新型導彈」不太可能以這種方式偏離航線，尤其是其飛行路線「將途經芬蘭的主要軍火庫，如果將這條路線延伸得足夠遠，甚至會抵達挪威軍方總部」。
-
-克倫普認為，更有可能的情況是，俄羅斯蓄意讓導彈飛入芬蘭境內，藉此測試對方的防禦能力和決心，同時避免局勢升級。
-
-他說，掌握北約空防系統、在芬蘭上空應對威脅所需的時間，以及北約能多快作出反應等大量資訊，「對俄羅斯而言非常有用」，而俄方同時仍可合理地否認這是蓄意行為。
-
-近年來，有關俄羅斯在歐洲發動「灰色地帶戰爭」或「混合戰爭」的警告日益增多，包括德國萊比錫機場發現載有爆炸物的無人機，以及國防設備生產設施涉嫌成為縱火和破壞陰謀的目標。
-
-克倫普認為，俄羅斯的最終目標是「通過接連發生的大量小型事件，令我們的決策陷入癱瘓，直至我們再也無法判斷甚麼程度的行為才算越過紅線」。
-
-標籤：俄羅斯、芬蘭、北大西洋公約組織、軍事、軍事設施、欧洲、俄烏戰爭
-
-
----
-### 從叫聲獨特的企鵝，到「像泰勒絲」的昆蟲：認識2026年前不為人知的物種
-
-*2026-12-26 05:21*
-
-每年，全球各地的科學家都會發現新的物種。這些動物都是新演化出來的生命形式嗎？科學家又是透過什麼程序，來確認這些動物界新成員的身分呢？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F39b9%2Flive%2F7f96f390-fd56-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>生物學家寶拉·諾加萊斯－阿斯庫蘭茲在玻利維亞安第斯雲霧森林地區的 Senda Verde 野生動物保護區的籠子裡觀察新發現的 Leopardus tilcayo Tigrino，它長約45厘米，重量僅1.36公斤。</em></p>
-
-圖像加註文字， 寶拉·諾加萊斯－阿斯庫蘭茲（Paola Nogales-Ascarrunz）領導了一項研究，確認 Tigrino 為一種獨立的虎貓物種。
-
-圖像來源， Fernando Faciole/National Geographic
-
-一隻家養小貓愈來愈頑皮，令主人一家難以招架，決定將牠送到野生動物庇護中心。
-
-這隻小貓的體型與一般家貓無異。當初一家人在玻利維亞的森林發現牠時，還以為牠只是一隻迷路的小貓，於是替牠取名為蒂格里諾（Tigrino）。後來，他們懷疑牠其實是一隻野生貓科動物。
-
-但他們萬萬沒想到，差不多十年後，這隻曾經的家庭寵物竟會成為一個全新科學分類的首個成員——蒂爾卡約虎貓（Leopardus tilcayo）——一個超過一個世紀以來首次被發現的現存野生貓科動物新物種。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9cc2%2Flive%2Ffe010da0-fd57-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>新發現的「蒂爾卡約虎貓」（Leopardus tilcayo）體長約 45 公分，體重僅 1.36 公斤；牠正漫步於玻利維亞安地斯山脈雲霧森林區（尤恩加斯地區）的「森達維德野生動物保護區」（Senda Verde Wildlife Sanctuary）地面上。</em></p>
-
-圖像加註文字， 蒂格里諾長約45公分，重量僅1.36公斤。
-
-為這個新物種命名的生物學家寶拉·諾加萊斯－阿斯庫蘭茲（Paola Nogales-Ascarrunz）接受BBC訪問時說：「當地居民多年來一直認識這種貓科動物。」
-
-「玻利維亞安第斯山脈雲霧森林永加斯（Yungas）的社區，一直稱牠為蒂爾卡約（tilcayo）。」
-
-「我們將牠命名為蒂爾卡約虎貓，是希望藉此向當地居民世代累積的知識，以及他們與這種動物之間的連繫致敬。」
-
-「我們研究的那隻貓，是由一個當地家庭送到庇護中心的。他們最初把牠當作寵物飼養，後來才發現牠並不是一般的家貓。」
-
-不過，要確認蒂格里諾確實屬於一個科學界此前未知的物種，諾加萊斯－阿斯庫蘭茲必須將牠的 DNA 與其他現存的「虎貓」，以及博物館收藏的骨骼標本進行比較。
-
-她說：「這些證據足以證明，牠們是不同的物種，擁有另一條獨立的演化分支。」
-
-2026年，諾加萊斯－阿斯庫蘭茲及其團隊發表研究報告，指出蒂爾卡約虎貓早在140萬年前，已經演化成一個獨立物種。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F95b5%2Flive%2F85824f70-fd65-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>一種鮮豔紅橙色的八放珊瑚，由米歇爾·泰勒博士博士所屬「海洋普查科學網絡」（Ocean Census Science Network）在南大西洋馬德普拉塔（Mar del Plata）海底峽谷的考察行動中所發現。</em></p>
-
-圖像加註文字， 一種鮮豔的紅橘色八放珊瑚，是2026年9月南大西洋馬德普拉塔（Mar del Plata）海底峽谷探勘中發現的57個物種之一。
-
-圖像來源， ROV SuBastian/Schmidt Ocean Institute
-
-只有當一種生物經過長時間演化，與原有的生命演化系統出現足夠明顯的差異，無論在基因、外形、行為特徵及繁殖能力等方面都能與其他物種區分，科學界才會將它界定為新物種。
-
-不過，海洋普查計劃（Ocean Census）首席科學家米歇爾·泰勒博士（Dr Michelle Taylor）接受BBC訪問時表示：「大自然的情況非常複雜。因此科學家會盡可能利用各種數據，作出有根據的判斷，確定一種生物是否新物種。」
-
-即使如此，2026年9月，海洋普查科學網絡只花了兩星期，便在南大西洋馬德普拉塔海底峽谷（Mar del Plata Submarine Canyon）檢視標本，辨認出57個新的海洋物種。
-
-泰勒說：「我的研究團隊致力加快發現海洋新物種，因為目前仍有90%的海洋物種尚未被辨認出來。」
-
-「物種多樣性是描述一個地區生物多樣性的基本方式，而這些知識亦有助制定海洋保護及保育措施。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdb99%2Flive%2Fb5e41030-fd66-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>在一次為期三週的科學考察中，人們在安哥拉偏遠的利西馬·利亞·姆沃諾（Lisima Lya Mwono）高原上發現了一種裝甲蟋蟀。此次考察由保護生態學家羅布·泰勒（Rob Taylor）領導，旨在執行「荒野計畫」（Wilderness Project）的相關任務。</em></p>
-
-圖像加註文字， 這種裝甲蟋蟀是在一趟為期三週、前往安哥拉偏遠的利西馬·利亞·姆沃諾（Lisima Lya Mwono）高原的科學考察行程中被發現的，牠會捕食其他昆蟲。
-
-圖像來源， Nicky Bay/The Wilderness Project
-
-為了增加發現新物種的機會，科學家通常會優先探索偏遠、過去較少進行生態調查的地區。
-
-2026年2月，保育生態學家羅布·泰勒（Rob Taylor）帶領一支科學考察隊，前往安哥拉偏遠的利西馬利亞穆沃諾高原（Lisima Lya Mwono plateau），進行為期三星期的考察。這次行動由 「荒野計劃」（Wilderness Project）組織策劃，研究人員日以繼夜工作，盡可能收集更多生物標本。
-
-泰勒向BBC表示：「白天，我們會設置陷阱，捕捉地面及飛行中的昆蟲，也會翻開倒下的樹木，檢查底下有甚麼生物。到了晚上，我們會搭起燈帳篷，吸引夜行動物前來。」
-
-泰勒說：「他們非常熟悉當地的動植物，也清楚知道應該會找到哪些物種。他們能夠辨認出不尋常的生物，而且往往一眼就能察覺。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc252%2Flive%2Ffbd43330-fdb2-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>在「荒野計畫」（Wilderness Project）一趟前往安哥拉偏遠的「利西馬·利亞·姆沃諾」（Lisima Lya Mwono）高原、為期三週的科學考察行程中，留著鬍子的保育生態學家羅伯·泰勒（Rob Taylor）——他身穿短褲、手持相機——與一名同事蹲在洞穴內，注視著一隻蝙蝠。</em></p>
-
-圖像加註文字， 泰勒表示，探險往往需要經歷漫長而艱辛的旅程。
-
-圖像來源， Piotr Naskrecki/The Wilderness Project
-
-辨認物種的工作，很多時候在考察期間已經開始。
-
-泰勒說：「我們會在自然棲息地觀察這些動物。例如，有一種甲殼蟋蟀屬於掠食性物種，遇到威脅時能夠從體內噴出血液作為防禦機制。」
-
-這次考察發現了數十種新物種，包括蝴蝶、飛蛾、蜻蜓、蚱蜢，以及蛇類。
-
-泰勒補充，待樣本的基因研究完成後，當中許多標本將會送回安哥拉，供日後科學研究使用。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb8bb%2Flive%2Fe456dff0-fd6c-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>兩隻巴布亞企鵝在雪地上並肩行走。</em></p>
-
-圖像加註文字， 科學家長期以來一直在爭論巴布亞企鵝究竟有多少個物種或亞種。
-
-不過，雖然大部分科學家仍然依靠實地考察發現新物種，亦有人透過重新審視現有的物種分類作出新發現。
-
-直到最近，巴布亞企鵝（gentoo penguin，學名 Pygoscelis papua）一直被視為單一物種，廣泛分布於南半球。
-
-但一支由美國加州大學柏克萊分校（University of California, Berkeley）及多間智利研究機構的科學家帶領的專家團隊，比較了幾乎全球所有巴布亞企鵝族群的DNA後，於2026年4月發現，活在地球上最偏遠地區之一——凱爾蓋朗群島（Kerguelen Islands，又稱荒涼群島，Desolation Islands）的企鵝，其實屬於一個科學界此前未知的獨立物種。該群島位於南極洲以北約1,931公里。
-
-這是逾一個世紀以來首次發現新的企鵝物種。新命名的物種學名為東南方巴布亞企鵝（Pygoscelis kerguelensis），除了體型和叫聲略有不同，外形幾乎與其他巴布亞企鵝一模一樣。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F503b%2Flive%2Ffe71c670-fd7b-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>這張合成影像呈現了多個元素：創作歌手泰勒絲（Taylor Swift）——她戴著長款彩色耳環，並以金髮紅唇的招牌造型亮相；一種新發現、屬於「Swiftiephylus」屬的澳洲植食性昆蟲——其外觀呈淡黃色，並帶有紅色斑紋；以及加州大學河濱分校（University of California, Riverside）的莎拉·施羅德（Sarah Schroeder），畫面背景則位於加州的優勝美地國家公園（Yosemite National Park）。</em></p>
-
-圖像加註文字， 加州大學河濱分校的莎拉·施羅德（右）表示，針對昆蟲的研究遠少於哺乳動物。
-
-圖像來源， Reuters/Sarah Schroeder
-
-來自加州大學河濱分校（University of California, Riverside）的莎拉·施羅德（Sarah Schroeder）接受BBC訪問時說：「科學家必須按照正式程序描述及分類物種，確保每個物種都有一個標準化的學名。」
-
-「這樣，世界各地的研究人員便能清楚地交流同一物種的資訊，不會產生混淆。」
-
-不過，當施羅德在2026年9月輪到為四種新發現的澳洲食植物昆蟲命名時，她還有另一個考量。
-
-她希望將這個新的昆蟲屬命名為「泰勒絲盲蝽屬」（Swiftiephylus），向美國創作歌手泰勒絲（Taylor Swift）致敬。泰勒絲標誌性的金髮和紅唇造型正是命名靈感之一。施羅德希望藉此吸引更多人關注昆蟲多樣性及保育工作。她又以泰勒絲四張不同的專輯，為這個昆蟲屬下的四個不同物種命名。
-
-施羅德說：「這些昆蟲呈淡黃色，身上各處帶有紅色斑紋。作為一個多年來一直支持泰勒絲的歌迷，我覺得用這種方式向她致敬非常合適。泰勒絲盲蝽屬的顏色亦有助牠們隱藏在寄主樹木的花朵之間。」
-
-她向BBC表示：「相比之下，哺乳類動物估計已有95%的物種被辨認出來，約有6,700種；但昆蟲目前只有3%至20%的物種獲得正式描述。我們估計，仍有500萬至3,000萬種昆蟲尚未被科學界發現。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d7c%2Flive%2F81f8dbc0-fd7f-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>在玻利維亞安地斯雲霧森林地區永加斯的森達維德野生動物保護區新發現的豹紋虎貓蒂格里諾，長約45厘米，體重僅1.36公斤。</em></p>
-
-圖像加註文字， 諾加萊斯－阿斯庫蘭茲希望能在野外發現一隻蒂爾卡約虎貓。
-
-圖像來源， Julie Van Collie
-
-不過，正如許多科學研究領域一樣，發現新物種只是工作的開始。
-
-泰勒說：「物種辨認是所有生物科學的基礎，支撐著生態學、演化生物學、生物安全及保育生物學等不同學科。」
-
-另一方面，諾加萊斯－阿斯庫蘭茲已在永加斯地區設置相機陷阱，希望能拍攝到野生環境中的 蒂爾卡約虎貓，了解這種行蹤隱秘的貓科動物。
-
-「我們亦正進行實地研究，希望找到牠們如何生活、吃什麼的證據。」她說，「還有很多問題有待解答。我們必須找到答案，才能制定保育這個物種的方法。」
-
-標籤：生物學、保護（自然世界）、科學天地、動物、自然
-
-
----
 ### 《哈利波特》電視劇首播：比電影更忠於原著，卻少了魔力？
 
 *2026-12-26 06:31｜加布里埃拉·波默羅伊（Gabriela Pomeroy）*
 
 距離首部《哈利波特》小說出版近30年，HBO新版電視劇正式登場。有粉絲盛讚新劇更忠於原著，人物刻畫也更細膩，但有劇評人認為它失去了電影版的魔力，甚至批評它不過是為了「圈錢」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3bf%2Flive%2F0c208c90-f947-11f1-91f0-89536d3253f4.jpg.webp&q=75"></div><p align="center"><em>從左至右：阿拉貝拉·史坦頓（飾演妙麗·格蘭傑）、多明尼克·麥克勞克林（飾演哈利·波特）和阿拉斯泰爾·史陶特（飾演榮恩·衛斯理）。三人身穿霍格華茲魔法學校的制服，站在一幢石砌建築前，地面和樹木覆蓋著薄薄的積雪。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d3bf/live/0c208c90-f947-11f1-91f0-89536d3253f4.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>從左至右：阿拉貝拉·史坦頓（飾演妙麗·格蘭傑）、多明尼克·麥克勞克林（飾演哈利·波特）和阿拉斯泰爾·史陶特（飾演榮恩·衛斯理）。三人身穿霍格華茲魔法學校的制服，站在一幢石砌建築前，地面和樹木覆蓋著薄薄的積雪。</em></p>
 
 圖像加註文字， 劇中三位主角：阿拉貝拉·史坦頓飾演妙麗·格蘭傑、多明尼克·麥克勞克林飾演哈利·波特，以及阿拉斯泰爾·史陶特飾演榮恩·衛斯理。
 
@@ -978,7 +936,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 編劇也為霍格華茲校長鄧不利多（Dumbledore）創作了一條全新的故事線，讓他在劇中嘗試破解一道棘手的難題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1c8d%2Flive%2F394961f0-fad3-11f1-a72f-8fcc7bf921f8.jpg.webp&q=75"></div><p align="center"><em>身穿霍格華茲魔法學校制服的珍妮弗·佩羅。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1c8d/live/394961f0-fad3-11f1-a72f-8fcc7bf921f8.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>身穿霍格華茲魔法學校制服的珍妮弗·佩羅。</em></p>
 
 圖像加註文字， 身穿霍格華茲魔法學校制服的《哈利波特》粉絲珍妮弗·佩羅認為，新版電視劇更忠於原著。
 
@@ -998,7 +956,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 她說，她很喜歡劇集中有關妙麗家庭生活的新情節，這些都是原著沒有的內容。電視劇也有更多空間呈現電影版無法容納的細節。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc4d9%2Flive%2Fb6768ec0-0030-11f2-94b1-193124f6f2f9.jpg.webp&q=75"></div><p align="center"><em>來自倫敦的安娜斯塔西婭。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c4d9/live/b6768ec0-0030-11f2-94b1-193124f6f2f9.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>來自倫敦的安娜斯塔西婭。</em></p>
 
 圖像加註文字， 12歲的《哈利波特》粉絲安娜斯塔西婭很喜歡新版電視劇，認為新版哈利和妙麗更容易讓人產生共鳴。
 
@@ -1026,7 +984,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 「演員們生活在一個不可思議的平行世界。他們在攝影棚裏上學，每天都在霍格華茲的片場度過，」他說，位於英格蘭赫特福德郡的片場實際上是一幢按照霍格華茲的模樣建造、可以在裏面自由走動的建築物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prhckw.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 《哈利波特》演員多明尼克·麥克勞克林、阿拉貝拉·史坦頓和阿拉斯泰爾·史陶特接受BBC訪問。（英文影片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0prhckw.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 《哈利波特》演員多明尼克·麥克勞克林、阿拉貝拉·史坦頓和阿拉斯泰爾·史陶特接受BBC訪問。（英文影片）</em></p>
 
 不過，並非所有人都是《哈利波特》的粉絲。《每日郵報》（Daily Mail）的劇評指出：「對於一般觀眾，尤其是較年輕的觀眾而言，這一切可能有點太多了。」
 
@@ -1054,7 +1012,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 這名作家近年因在性別認同議題上直言不諱而受到關注。她表示自己是在捍衛女性權利，並否認有關她歧視跨性別者的指控。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd920%2Flive%2F5f52cab0-f94f-11f1-b36e-f5b06db2f034.jpg.webp&q=75"></div><p align="center"><em>在HBO電視劇《哈利波特：神秘的魔法石》第一季中，珍妮特·麥提爾飾演的麥教授帶領一眾學生沿著霍格華茲大禮堂（學校的主要餐廳）的中央通道前行，廳內亮著桌燈和壁燈。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d920/live/5f52cab0-f94f-11f1-b36e-f5b06db2f034.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>在HBO電視劇《哈利波特：神秘的魔法石》第一季中，珍妮特·麥提爾飾演的麥教授帶領一眾學生沿著霍格華茲大禮堂（學校的主要餐廳）的中央通道前行，廳內亮著桌燈和壁燈。</em></p>
 
 圖像加註文字， 珍妮特·麥提爾飾演的麥教授帶領一眾學生走進霍格華茲的餐廳。這是華納兄弟利維斯登攝影棚內新搭建的場景。
 
@@ -1075,116 +1033,6 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 「我們已經有了主題樂園、《哈利波特》專賣店和各種衍生作品。但我們這些深愛哈利魔法世界的人，自從踏進這個世界，就從未想過要離開。」
 
 標籤：Harry Potter、J.K.羅琳、電視、娛樂、文化
-
-
----
-### 平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動
-
-*2026-12-25 07:43*
-
-學者對BBC中文表示，在中美競爭加劇下，地方官員為了「避免出事」，可能進一步加碼了限制措施。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc3c2%2Flive%2Fdc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
-圖像加註文字， 中國的聖誕節慶祝活動近年屢遭打壓。
-
-圖像來源， AFP via Getty Images
-
-12月24日是許多國家慶祝平安夜的日子，但在中國，當局卻提醒民眾它還有一個更值得銘記的名字——長津湖戰役勝利紀念日。
-
-包括新華社、中央電視台在內的中國官方媒體紛紛在當日發文，強調76年前的同日，中國部隊在韓戰（朝鮮戰爭）戰場上對美軍取得了一場關鍵勝利。
-
-與此同時，中國還延續了對聖誕節慶活動的打壓。儘管沒有全國層面的公開禁令，但多地都傳出商場聖誕樹被拆除、聖誕主題活動被取消的消息。
-
-學者對BBC中文表示，在中美競爭加劇下，西方節日在部分中國人眼裡的「政治含義」不斷增加，因此變得日益敏感。地方官員為了「避免出事」，可能進一步加碼了限制措施。
-
-中國官方新華社週四上午發佈兩則帖文，配上長津湖戰役的歷史照片，呼籲民眾記得這個發生在朝鮮北部的戰役。
-
-其中一條帖子寫道：「76年過去，炮火遠去，精神永存。今天我們依舊銘記長津湖戰役」。另一條則呼籲民眾「不能忘」，並附上「今天一起致敬最可愛的人」的話題標籤。
-
-另一家官方通訊社中新社則以《請記住，「平安夜」是這麼來的！》發文，介紹了長津湖戰役的歷史。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1821%2Flive%2Fc1b49350-002a-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>新華社微博截圖（24/12/2026）</em></p>
-
-1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
-
-雖然中國軍隊的傷亡遠高於美軍，但聯合國軍最終在中國軍隊的攻勢下撤向朝鮮東北部，並於1950年12月24日從興南港撤離，史稱「興南大撤退」。
-
-西方歷史學界通常將長津湖戰役的時間定為1950年11月27日至12月13日，但近年來，中國官媒逐漸將12月24日塑造為替代「平安夜」的敘事符號。
-
-據中國央視報導，在多個中國品牌手機的日曆上，12月24日也已被標注為「長津湖戰役勝利日」，12月25日則是「聖誕節」。
-
-長津湖戰役勝利日並非中國的法定假日，甚至在2021年熱門電影《長津湖》上映前並不廣為人知。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa151%2Flive%2F40c59bc0-002c-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>湖北武漢電影院內的《長津湖》海報與觀眾（資料圖片）</em></p>
-
-圖像加註文字， 2021年，電影《長津湖》在中國掀起觀影熱潮。一度成為中國影史票房冠軍。
-
-在官媒大張旗鼓地宣傳長津湖戰役勝利日的同時，包括北京、上海、重慶和西安在內的多座城市，有商業場所的大型聖誕樹及聖誕裝飾被移除。
-
-在北京三里屯和西安海德小鎮等地，原本聳立在室外的圓錐形聖誕樹已不見蹤影。有商家稱「無法透露」拆除裝飾的原因；還有商家表示，這是因為「不可抗力」。
-
-在重慶觀音橋北城天街商場外，一棵巨型銀色水晶聖誕樹也在一夜之間被拆除。網絡畫面顯示，現場有吊車和工人連夜施工，而該裝置原定展出至明年1月。
-
-該商場向BBC證實，聖誕樹已在週三（12月23日）至週四兩天內被拆除，如今現場「已經看不到什麼」。至於拆除原因，工作人員表示，是因為「設備出現損耗與故障」。
-
-不過，並非所有的聖誕樹都遭到拆除。一些商場——尤其是室內——仍可以看到許多聖誕裝飾。BBC中文無法獨立評估被移除的聖誕裝飾比例。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdbfe%2Flive%2Fd29d13d0-002b-11f2-83aa-1be806eb3ef7.jpg.webp&q=40"></div><p align="center"><em>北京一家商場外的聖誕樹吸引了許多遊客前來合影。</em></p>
-
-圖像加註文字， 並非所有的聖誕樹都遭到拆除。圖為北京一家商場外的聖誕樹吸引了許多遊客前來合影。
-
-此外，據報不少大學、中小學也已發出通知，要求師生不要參加聖誕聚會，或舉辦任何與聖誕節有關的活動。
-
-BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華傳統文化」，師生不得在學校「過西方帶有宗教色彩的洋節或在社交媒體發佈相關內容」。
-
-紐約大學全球事務中心（Center for Global Affairs, New York University）助理教授袁紹御對BBC表示，中國一邊對聖誕節活動進行限制，一邊透過官媒集中發聲強調長津湖戰役紀念日，是典型的「競爭性安排」（counter-programming），即在同一時間推出另一個主題，爭取公眾的注意力。
-
-美國智庫大西洋理事會（Atlantic Council）非常駐研究員宋文笛則認為，在習近平政府下，北京再三強調要「說好中國故事」，也不斷重申要「文化自信」。因此，在節日論述中突出中國主體性「是北京強化話語權的題內應有之義」。
-
-「自認已經站在世界舞台中央的大國，將中國論述放在西方論述之前，不令人意外。」他對BBC說道。
-
-當局不斷收緊聖誕節慶活動，在中國網絡上引發兩極化的回應。
-
-有社交媒體用戶表示：「聖誕節本來就不是我們的節日，為什麼要崇洋媚外」。還有人寫道：「平安夜不是聖誕老人帶給我們的，而是烈士用鮮血換來的。」
-
-不過，也有許多網民反對將長津湖戰役與聖誕節慶祝活動對立起來。一條評論寫道：「老百姓只是想高高興興過個節，為什麼什麼都要政治化？」
-
-還有網民貼出官方媒體在2013、2014年發佈的聖誕祝福貼文，或回憶小時候參加學校聖誕派對的經歷，感嘆「懷念以前那個更開放的時代」。
-
-中共官方《人民日報》旗下小報《環球時報》前總編輯胡錫進週四也在社交媒體發文表示：長津湖勝利紀念日和平安夜「兩者毫不相干」。
-
-「把兩個日子相關聯並製造對立的說法我不能同意⋯⋯它在拿一種『政治正確』壓抑很多人的正常感情。國家的宗教政策不會支持那樣的關聯和對立。」他寫道。這條微博現在已不可見。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe45b%2Flive%2F8c3f7670-0036-11f2-ac1e-99544ae47103.jpg.webp&q=75"></div><p align="center"><em>中國女子與聖誕樹合影。</em></p>
-
-聖誕節並非中國大陸的公共假期。官方數據顯示，中國約有3800萬新教徒和近600萬羅馬天主教徒，但一些海外組織指出，若計入未向政府註冊的「地下教會」的信徒，人數不止於此。
-
-不過，自中國改革開放以來，聖誕節逐漸在中國開始流行，尤其受到城市年輕一代歡迎，也衍生出不少商業和文化活動。
-
-袁紹御認為，當局對聖誕節的忌憚除了因為它有基督教背景，也不排除有公共安全的考慮。他表示，即便是在法定假日元旦，近年來多地也都取消了跨年活動。
-
-他還注意到，中國不同城市對聖誕節慶活動的管理尺度存在明顯差異，部分限制措施可能是在執行過程中被「層層加碼」所致。
-
-「其實對基層官員來說，撤掉聖誕樹幾乎沒有風險，但是留著的話卻可能被人舉報，現在又趕上不少地方黨委換屆，誰都不願意出錯。沒有書面文件，上下級也都保留了合理推諉（plausible deniability），出了爭議誰都可以說這不是自己的要求。」他說道。
-
-「不過，基層敢加碼，是因為上面確實有大方向。」他補充說。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F477b%2Flive%2F12be7760-002c-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>上海的聖誕裝飾。</em></p>
-
-圖像加註文字， 儘管中國基督徒比例較小，但聖誕節在中國成為一個商業化的節日，尤其受到城市年輕一代歡迎。
-
-習近平上台以來，當局持續強調弘揚中華傳統文化的重要性，甚至將其上升到維護「國家安全」的高度。
-
-當局在2017年的一份文件中提出「中國傳統節日振興工程」，要求「豐富春節、元宵、清明、端午、七夕、中秋、重陽等傳統節日文化內涵，形成新的節日習俗。」
-
-不過，袁紹御認為，中國正強調擴大內需，而年底旺季讓商場撤掉聖誕佈置，和這個目標是「矛盾」的。
-
-他稱，中國正在用免簽政策吸引外國遊客，海外年輕人中間也掀起了「中國化」（Chinamaxxing）熱潮，而這種打擊行動從軟實力的角度看，可能「得不償失」。
-
-「中國文化現在的吸引力已經很強，有這份自信，就應該要容得下商場裡的一棵聖誕樹。」他說道。
-
-標籤：中國、審查、中共、共產主義、文化、社會、習近平、歷史、中美關係、朝鮮
 
 
 ---
@@ -1211,6 +1059,8 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 中國為何在此時加強追查富豪的海外財富？這場監管收緊能否增加稅收、減少資本外流，還是反而促使更多資金、企業及人才離開中國？
 
 BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到回覆。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F13ea%2Flive%2Feaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp&q=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
 
@@ -1576,6 +1426,8 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F39bb%2Flive%2F94e80810-026a-11f2-a480-7960d0b593a5.jpg.webp&q=75"></div><p align="center"><em>2024年11月15日，人們正在使用電腦參加香港網絡安全攻防演練。</em></p>
+
 密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
 
 共和黨參議員莫雷諾（Bernie Moreno）也認同稱，美國不能冒險讓其公司成為「掠奪性、並由中國國有企業大規模補貼、一心要摧毀我們經濟的對手」。
@@ -1912,57 +1764,113 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 
 ---
-### 荷蘭法院宣布禁售Meta智慧眼鏡
+### 平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動
 
-*2026-12-25 09:56｜伊姆蘭·拉赫曼—瓊斯 (Imran Rahman-Jones)*
+*2026-12-25 07:43*
 
-Meta公司表示將提起上訴，稱該決定是基於對其產品和隱私保護措施的「錯誤評估」。
+學者對BBC中文表示，在中美競爭加劇下，地方官員為了「避免出事」，可能進一步加碼了限制措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7a21%2Flive%2F09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc3c2%2Flive%2Fdc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
-法院裁定，Meta 必須立即停止在荷蘭（Netherlands）銷售其智慧眼鏡。
+圖像加註文字， 中國的聖誕節慶祝活動近年屢遭打壓。
 
-阿姆斯特丹地方法院表示，這家科技巨頭「負責提供缺乏足夠有效保障、以保護他人隱私的眼鏡」。
+圖像來源， AFP via Getty Images
 
-這款搭載人工智能（artificial intelligence, AI；人工智慧）的眼鏡內建鏡頭，已成為全球消費者團體隱私疑慮的焦點，但這是迄今對該產品最嚴厲的限制之一。
+12月24日是許多國家慶祝平安夜的日子，但在中國，當局卻提醒民眾它還有一個更值得銘記的名字——長津湖戰役勝利紀念日。
 
-Meta 表示將對這項臨時決定提出上訴，稱其「基於對我們產品與隱私保護運作方式的錯誤評估」。
+包括新華社、中央電視台在內的中國官方媒體紛紛在當日發文，強調76年前的同日，中國部隊在韓戰（朝鮮戰爭）戰場上對美軍取得了一場關鍵勝利。
 
-裁定也禁止 Meta 使用居住在荷蘭的人的影片來訓練 AI。
+與此同時，中國還延續了對聖誕節慶活動的打壓。儘管沒有全國層面的公開禁令，但多地都傳出商場聖誕樹被拆除、聖誕主題活動被取消的消息。
 
-Meta 在聲明中補充：「我們的眼鏡內建的隱私保障遠超任何智慧手機，並符合包括GDPR在內的適用法規。」
+學者對BBC中文表示，在中美競爭加劇下，西方節日在部分中國人眼裡的「政治含義」不斷增加，因此變得日益敏感。地方官員為了「避免出事」，可能進一步加碼了限制措施。
 
-《一般數據保護條例》（GDPR）是規範歐盟企業如何使用個人數據的隱私法。
+中國官方新華社週四上午發佈兩則帖文，配上長津湖戰役的歷史照片，呼籲民眾記得這個發生在朝鮮北部的戰役。
 
-此案由消費者協會 Consumentenbond 以及權利團體 Offlimits 與 The Firewall 提告。 Consumentenbond 發言人米里亞姆·德維特（Mirjam de Witte）稱這項裁定對荷蘭是「極好的消息」。
+其中一條帖子寫道：「76年過去，炮火遠去，精神永存。今天我們依舊銘記長津湖戰役」。另一條則呼籲民眾「不能忘」，並附上「今天一起致敬最可愛的人」的話題標籤。
 
-她告訴路透社：「它（裁決）告訴我們，鏡頭眼鏡對社會、對每個人的隱私構成威脅。」
+另一家官方通訊社中新社則以《請記住，「平安夜」是這麼來的！》發文，介紹了長津湖戰役的歷史。
 
-路透社報導，從1月18日起，Meta若不遵守，可能面臨每日10萬歐元（10.7萬美元；71.83萬元人民幣；353萬元新台幣）罰款，上限1000萬歐元。
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1821/live/c1b49350-002a-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>新華社微博截圖（24/12/2026）</em></p>
 
-雖然眼鏡銷售已被停止，但先前已購買的眼鏡使用並未被視為非法。
+1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
 
-《沉浸式通訊》（The Immersive Wire）編輯湯姆·費斯克（Tom Ffiske）表示，這項裁定「代表從隱私角度對智慧眼鏡的公眾情緒高漲」。
+雖然中國軍隊的傷亡遠高於美軍，但聯合國軍最終在中國軍隊的攻勢下撤向朝鮮東北部，並於1950年12月24日從興南港撤離，史稱「興南大撤退」。
 
-「這種感覺全年都在增長，2026年下半年我們看到更多配備隱私功能的眼鏡問世，對硬體來說速度很快，」他補充。
+西方歷史學界通常將長津湖戰役的時間定為1950年11月27日至12月13日，但近年來，中國官媒逐漸將12月24日塑造為替代「平安夜」的敘事符號。
 
-「透過禁止銷售，法院明確高度重視隱私，我很好奇這會如何影響荷蘭以外的地方。」
+據中國央視報導，在多個中國品牌手機的日曆上，12月24日也已被標注為「長津湖戰役勝利日」，12月25日則是「聖誕節」。
 
-11月時 ，荷蘭隱私監管機構曾告訴民眾不要購買智慧眼鏡，但未特別點名Meta，也未呼籲禁止。
+長津湖戰役勝利日並非中國的法定假日，甚至在2021年熱門電影《長津湖》上映前並不廣為人知。
 
-它表示，在測試荷蘭市場上六款眼鏡時，這些設備曾建議使用者如何與兒童約會、誤讀藥物說明，並聲稱已呼叫救護車但實際上並未如此。
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a151/live/40c59bc0-002c-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>湖北武漢電影院內的《長津湖》海報與觀眾（資料圖片）</em></p>
 
-Meta 的智慧眼鏡與雷朋（Ray-Ban）和 Oakley 品牌合作製造，曾由克里斯與肯達爾·珍娜（Kris and Kendall Jenner）、克里斯·普萊特（Chris Pratt）和克里斯·漢斯沃（Chris Hemsworth）等人代言。
+圖像加註文字， 2021年，電影《長津湖》在中國掀起觀影熱潮。一度成為中國影史票房冠軍。
 
-但它們一直處於隱私疑慮的中心——特別是濫用科技在未經同意下拍攝女性，或在通常禁止拍攝的場所如醫療環境中錄影，這些爭議已被突顯。
+在官媒大張旗鼓地宣傳長津湖戰役勝利日的同時，包括北京、上海、重慶和西安在內的多座城市，有商業場所的大型聖誕樹及聖誕裝飾被移除。
 
-此外，Meta最近推出無鏡頭版本，部分評論者認為這是對隱私反彈的回應。
+在北京三里屯和西安海德小鎮等地，原本聳立在室外的圓錐形聖誕樹已不見蹤影。有商家稱「無法透露」拆除裝飾的原因；還有商家表示，這是因為「不可抗力」。
 
-但有些人——尤其是視障人士——表示這些眼鏡很有用，因為其鏡頭與 AI 能描述佩戴者環境中的事物或閱讀文字。
+在重慶觀音橋北城天街商場外，一棵巨型銀色水晶聖誕樹也在一夜之間被拆除。網絡畫面顯示，現場有吊車和工人連夜施工，而該裝置原定展出至明年1月。
 
-Snap 與谷歌（Google）今年也推出自己的智慧眼鏡，而蘋果（Apple）據傳正研發預計2027年推出的產品。
+該商場向BBC證實，聖誕樹已在週三（12月23日）至週四兩天內被拆除，如今現場「已經看不到什麼」。至於拆除原因，工作人員表示，是因為「設備出現損耗與故障」。
 
-標籤：技術新知、Meta公司、Privacy、可穿戴技術、人工智慧、智慧眼鏡、荷蘭、阿姆斯特丹、法律
+不過，並非所有的聖誕樹都遭到拆除。一些商場——尤其是室內——仍可以看到許多聖誕裝飾。BBC中文無法獨立評估被移除的聖誕裝飾比例。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dbfe/live/d29d13d0-002b-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=55"></div><p align="center"><em>北京一家商場外的聖誕樹吸引了許多遊客前來合影。</em></p>
+
+圖像加註文字， 並非所有的聖誕樹都遭到拆除。圖為北京一家商場外的聖誕樹吸引了許多遊客前來合影。
+
+此外，據報不少大學、中小學也已發出通知，要求師生不要參加聖誕聚會，或舉辦任何與聖誕節有關的活動。
+
+BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華傳統文化」，師生不得在學校「過西方帶有宗教色彩的洋節或在社交媒體發佈相關內容」。
+
+紐約大學全球事務中心（Center for Global Affairs, New York University）助理教授袁紹御對BBC表示，中國一邊對聖誕節活動進行限制，一邊透過官媒集中發聲強調長津湖戰役紀念日，是典型的「競爭性安排」（counter-programming），即在同一時間推出另一個主題，爭取公眾的注意力。
+
+美國智庫大西洋理事會（Atlantic Council）非常駐研究員宋文笛則認為，在習近平政府下，北京再三強調要「說好中國故事」，也不斷重申要「文化自信」。因此，在節日論述中突出中國主體性「是北京強化話語權的題內應有之義」。
+
+「自認已經站在世界舞台中央的大國，將中國論述放在西方論述之前，不令人意外。」他對BBC說道。
+
+當局不斷收緊聖誕節慶活動，在中國網絡上引發兩極化的回應。
+
+有社交媒體用戶表示：「聖誕節本來就不是我們的節日，為什麼要崇洋媚外」。還有人寫道：「平安夜不是聖誕老人帶給我們的，而是烈士用鮮血換來的。」
+
+不過，也有許多網民反對將長津湖戰役與聖誕節慶祝活動對立起來。一條評論寫道：「老百姓只是想高高興興過個節，為什麼什麼都要政治化？」
+
+還有網民貼出官方媒體在2013、2014年發佈的聖誕祝福貼文，或回憶小時候參加學校聖誕派對的經歷，感嘆「懷念以前那個更開放的時代」。
+
+中共官方《人民日報》旗下小報《環球時報》前總編輯胡錫進週四也在社交媒體發文表示：長津湖勝利紀念日和平安夜「兩者毫不相干」。
+
+「把兩個日子相關聯並製造對立的說法我不能同意⋯⋯它在拿一種『政治正確』壓抑很多人的正常感情。國家的宗教政策不會支持那樣的關聯和對立。」他寫道。這條微博現在已不可見。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e45b/live/8c3f7670-0036-11f2-ac1e-99544ae47103.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>中國女子與聖誕樹合影。</em></p>
+
+聖誕節並非中國大陸的公共假期。官方數據顯示，中國約有3800萬新教徒和近600萬羅馬天主教徒，但一些海外組織指出，若計入未向政府註冊的「地下教會」的信徒，人數不止於此。
+
+不過，自中國改革開放以來，聖誕節逐漸在中國開始流行，尤其受到城市年輕一代歡迎，也衍生出不少商業和文化活動。
+
+袁紹御認為，當局對聖誕節的忌憚除了因為它有基督教背景，也不排除有公共安全的考慮。他表示，即便是在法定假日元旦，近年來多地也都取消了跨年活動。
+
+他還注意到，中國不同城市對聖誕節慶活動的管理尺度存在明顯差異，部分限制措施可能是在執行過程中被「層層加碼」所致。
+
+「其實對基層官員來說，撤掉聖誕樹幾乎沒有風險，但是留著的話卻可能被人舉報，現在又趕上不少地方黨委換屆，誰都不願意出錯。沒有書面文件，上下級也都保留了合理推諉（plausible deniability），出了爭議誰都可以說這不是自己的要求。」他說道。
+
+「不過，基層敢加碼，是因為上面確實有大方向。」他補充說。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/477b/live/12be7760-002c-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>上海的聖誕裝飾。</em></p>
+
+圖像加註文字， 儘管中國基督徒比例較小，但聖誕節在中國成為一個商業化的節日，尤其受到城市年輕一代歡迎。
+
+習近平上台以來，當局持續強調弘揚中華傳統文化的重要性，甚至將其上升到維護「國家安全」的高度。
+
+當局在2017年的一份文件中提出「中國傳統節日振興工程」，要求「豐富春節、元宵、清明、端午、七夕、中秋、重陽等傳統節日文化內涵，形成新的節日習俗。」
+
+不過，袁紹御認為，中國正強調擴大內需，而年底旺季讓商場撤掉聖誕佈置，和這個目標是「矛盾」的。
+
+他稱，中國正在用免簽政策吸引外國遊客，海外年輕人中間也掀起了「中國化」（Chinamaxxing）熱潮，而這種打擊行動從軟實力的角度看，可能「得不償失」。
+
+「中國文化現在的吸引力已經很強，有這份自信，就應該要容得下商場裡的一棵聖誕樹。」他說道。
+
+標籤：中國、審查、中共、共產主義、文化、社會、習近平、歷史、中美關係、朝鮮
 
 
 ---
@@ -2774,6 +2682,134 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 
 ---
+### 從叫聲獨特的企鵝，到「像泰勒絲」的昆蟲：認識2026年前不為人知的物種
+
+*2026-12-26 05:21*
+
+每年，全球各地的科學家都會發現新的物種。這些動物都是新演化出來的生命形式嗎？科學家又是透過什麼程序，來確認這些動物界新成員的身分呢？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F39b9%2Flive%2F7f96f390-fd56-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>生物學家寶拉·諾加萊斯－阿斯庫蘭茲在玻利維亞安第斯雲霧森林地區的 Senda Verde 野生動物保護區的籠子裡觀察新發現的 Leopardus tilcayo Tigrino，它長約45厘米，重量僅1.36公斤。</em></p>
+
+圖像加註文字， 寶拉·諾加萊斯－阿斯庫蘭茲（Paola Nogales-Ascarrunz）領導了一項研究，確認 Tigrino 為一種獨立的虎貓物種。
+
+圖像來源， Fernando Faciole/National Geographic
+
+一隻家養小貓愈來愈頑皮，令主人一家難以招架，決定將牠送到野生動物庇護中心。
+
+這隻小貓的體型與一般家貓無異。當初一家人在玻利維亞的森林發現牠時，還以為牠只是一隻迷路的小貓，於是替牠取名為蒂格里諾（Tigrino）。後來，他們懷疑牠其實是一隻野生貓科動物。
+
+但他們萬萬沒想到，差不多十年後，這隻曾經的家庭寵物竟會成為一個全新科學分類的首個成員——蒂爾卡約虎貓（Leopardus tilcayo）——一個超過一個世紀以來首次被發現的現存野生貓科動物新物種。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9cc2%2Flive%2Ffe010da0-fd57-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>新發現的「蒂爾卡約虎貓」（Leopardus tilcayo）體長約 45 公分，體重僅 1.36 公斤；牠正漫步於玻利維亞安地斯山脈雲霧森林區（尤恩加斯地區）的「森達維德野生動物保護區」（Senda Verde Wildlife Sanctuary）地面上。</em></p>
+
+圖像加註文字， 蒂格里諾長約45公分，重量僅1.36公斤。
+
+為這個新物種命名的生物學家寶拉·諾加萊斯－阿斯庫蘭茲（Paola Nogales-Ascarrunz）接受BBC訪問時說：「當地居民多年來一直認識這種貓科動物。」
+
+「玻利維亞安第斯山脈雲霧森林永加斯（Yungas）的社區，一直稱牠為蒂爾卡約（tilcayo）。」
+
+「我們將牠命名為蒂爾卡約虎貓，是希望藉此向當地居民世代累積的知識，以及他們與這種動物之間的連繫致敬。」
+
+「我們研究的那隻貓，是由一個當地家庭送到庇護中心的。他們最初把牠當作寵物飼養，後來才發現牠並不是一般的家貓。」
+
+不過，要確認蒂格里諾確實屬於一個科學界此前未知的物種，諾加萊斯－阿斯庫蘭茲必須將牠的 DNA 與其他現存的「虎貓」，以及博物館收藏的骨骼標本進行比較。
+
+她說：「這些證據足以證明，牠們是不同的物種，擁有另一條獨立的演化分支。」
+
+2026年，諾加萊斯－阿斯庫蘭茲及其團隊發表研究報告，指出蒂爾卡約虎貓早在140萬年前，已經演化成一個獨立物種。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F95b5%2Flive%2F85824f70-fd65-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>一種鮮豔紅橙色的八放珊瑚，由米歇爾·泰勒博士博士所屬「海洋普查科學網絡」（Ocean Census Science Network）在南大西洋馬德普拉塔（Mar del Plata）海底峽谷的考察行動中所發現。</em></p>
+
+圖像加註文字， 一種鮮豔的紅橘色八放珊瑚，是2026年9月南大西洋馬德普拉塔（Mar del Plata）海底峽谷探勘中發現的57個物種之一。
+
+圖像來源， ROV SuBastian/Schmidt Ocean Institute
+
+只有當一種生物經過長時間演化，與原有的生命演化系統出現足夠明顯的差異，無論在基因、外形、行為特徵及繁殖能力等方面都能與其他物種區分，科學界才會將它界定為新物種。
+
+不過，海洋普查計劃（Ocean Census）首席科學家米歇爾·泰勒博士（Dr Michelle Taylor）接受BBC訪問時表示：「大自然的情況非常複雜。因此科學家會盡可能利用各種數據，作出有根據的判斷，確定一種生物是否新物種。」
+
+即使如此，2026年9月，海洋普查科學網絡只花了兩星期，便在南大西洋馬德普拉塔海底峽谷（Mar del Plata Submarine Canyon）檢視標本，辨認出57個新的海洋物種。
+
+泰勒說：「我的研究團隊致力加快發現海洋新物種，因為目前仍有90%的海洋物種尚未被辨認出來。」
+
+「物種多樣性是描述一個地區生物多樣性的基本方式，而這些知識亦有助制定海洋保護及保育措施。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdb99%2Flive%2Fb5e41030-fd66-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>在一次為期三週的科學考察中，人們在安哥拉偏遠的利西馬·利亞·姆沃諾（Lisima Lya Mwono）高原上發現了一種裝甲蟋蟀。此次考察由保護生態學家羅布·泰勒（Rob Taylor）領導，旨在執行「荒野計畫」（Wilderness Project）的相關任務。</em></p>
+
+圖像加註文字， 這種裝甲蟋蟀是在一趟為期三週、前往安哥拉偏遠的利西馬·利亞·姆沃諾（Lisima Lya Mwono）高原的科學考察行程中被發現的，牠會捕食其他昆蟲。
+
+圖像來源， Nicky Bay/The Wilderness Project
+
+為了增加發現新物種的機會，科學家通常會優先探索偏遠、過去較少進行生態調查的地區。
+
+2026年2月，保育生態學家羅布·泰勒（Rob Taylor）帶領一支科學考察隊，前往安哥拉偏遠的利西馬利亞穆沃諾高原（Lisima Lya Mwono plateau），進行為期三星期的考察。這次行動由 「荒野計劃」（Wilderness Project）組織策劃，研究人員日以繼夜工作，盡可能收集更多生物標本。
+
+泰勒向BBC表示：「白天，我們會設置陷阱，捕捉地面及飛行中的昆蟲，也會翻開倒下的樹木，檢查底下有甚麼生物。到了晚上，我們會搭起燈帳篷，吸引夜行動物前來。」
+
+泰勒說：「他們非常熟悉當地的動植物，也清楚知道應該會找到哪些物種。他們能夠辨認出不尋常的生物，而且往往一眼就能察覺。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc252%2Flive%2Ffbd43330-fdb2-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>在「荒野計畫」（Wilderness Project）一趟前往安哥拉偏遠的「利西馬·利亞·姆沃諾」（Lisima Lya Mwono）高原、為期三週的科學考察行程中，留著鬍子的保育生態學家羅伯·泰勒（Rob Taylor）——他身穿短褲、手持相機——與一名同事蹲在洞穴內，注視著一隻蝙蝠。</em></p>
+
+圖像加註文字， 泰勒表示，探險往往需要經歷漫長而艱辛的旅程。
+
+圖像來源， Piotr Naskrecki/The Wilderness Project
+
+辨認物種的工作，很多時候在考察期間已經開始。
+
+泰勒說：「我們會在自然棲息地觀察這些動物。例如，有一種甲殼蟋蟀屬於掠食性物種，遇到威脅時能夠從體內噴出血液作為防禦機制。」
+
+這次考察發現了數十種新物種，包括蝴蝶、飛蛾、蜻蜓、蚱蜢，以及蛇類。
+
+泰勒補充，待樣本的基因研究完成後，當中許多標本將會送回安哥拉，供日後科學研究使用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb8bb%2Flive%2Fe456dff0-fd6c-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>兩隻巴布亞企鵝在雪地上並肩行走。</em></p>
+
+圖像加註文字， 科學家長期以來一直在爭論巴布亞企鵝究竟有多少個物種或亞種。
+
+不過，雖然大部分科學家仍然依靠實地考察發現新物種，亦有人透過重新審視現有的物種分類作出新發現。
+
+直到最近，巴布亞企鵝（gentoo penguin，學名 Pygoscelis papua）一直被視為單一物種，廣泛分布於南半球。
+
+但一支由美國加州大學柏克萊分校（University of California, Berkeley）及多間智利研究機構的科學家帶領的專家團隊，比較了幾乎全球所有巴布亞企鵝族群的DNA後，於2026年4月發現，活在地球上最偏遠地區之一——凱爾蓋朗群島（Kerguelen Islands，又稱荒涼群島，Desolation Islands）的企鵝，其實屬於一個科學界此前未知的獨立物種。該群島位於南極洲以北約1,931公里。
+
+這是逾一個世紀以來首次發現新的企鵝物種。新命名的物種學名為東南方巴布亞企鵝（Pygoscelis kerguelensis），除了體型和叫聲略有不同，外形幾乎與其他巴布亞企鵝一模一樣。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F503b%2Flive%2Ffe71c670-fd7b-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>這張合成影像呈現了多個元素：創作歌手泰勒絲（Taylor Swift）——她戴著長款彩色耳環，並以金髮紅唇的招牌造型亮相；一種新發現、屬於「Swiftiephylus」屬的澳洲植食性昆蟲——其外觀呈淡黃色，並帶有紅色斑紋；以及加州大學河濱分校（University of California, Riverside）的莎拉·施羅德（Sarah Schroeder），畫面背景則位於加州的優勝美地國家公園（Yosemite National Park）。</em></p>
+
+圖像加註文字， 加州大學河濱分校的莎拉·施羅德（右）表示，針對昆蟲的研究遠少於哺乳動物。
+
+圖像來源， Reuters/Sarah Schroeder
+
+來自加州大學河濱分校（University of California, Riverside）的莎拉·施羅德（Sarah Schroeder）接受BBC訪問時說：「科學家必須按照正式程序描述及分類物種，確保每個物種都有一個標準化的學名。」
+
+「這樣，世界各地的研究人員便能清楚地交流同一物種的資訊，不會產生混淆。」
+
+不過，當施羅德在2026年9月輪到為四種新發現的澳洲食植物昆蟲命名時，她還有另一個考量。
+
+她希望將這個新的昆蟲屬命名為「泰勒絲盲蝽屬」（Swiftiephylus），向美國創作歌手泰勒絲（Taylor Swift）致敬。泰勒絲標誌性的金髮和紅唇造型正是命名靈感之一。施羅德希望藉此吸引更多人關注昆蟲多樣性及保育工作。她又以泰勒絲四張不同的專輯，為這個昆蟲屬下的四個不同物種命名。
+
+施羅德說：「這些昆蟲呈淡黃色，身上各處帶有紅色斑紋。作為一個多年來一直支持泰勒絲的歌迷，我覺得用這種方式向她致敬非常合適。泰勒絲盲蝽屬的顏色亦有助牠們隱藏在寄主樹木的花朵之間。」
+
+她向BBC表示：「相比之下，哺乳類動物估計已有95%的物種被辨認出來，約有6,700種；但昆蟲目前只有3%至20%的物種獲得正式描述。我們估計，仍有500萬至3,000萬種昆蟲尚未被科學界發現。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d7c%2Flive%2F81f8dbc0-fd7f-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>在玻利維亞安地斯雲霧森林地區永加斯的森達維德野生動物保護區新發現的豹紋虎貓蒂格里諾，長約45厘米，體重僅1.36公斤。</em></p>
+
+圖像加註文字， 諾加萊斯－阿斯庫蘭茲希望能在野外發現一隻蒂爾卡約虎貓。
+
+圖像來源， Julie Van Collie
+
+不過，正如許多科學研究領域一樣，發現新物種只是工作的開始。
+
+泰勒說：「物種辨認是所有生物科學的基礎，支撐著生態學、演化生物學、生物安全及保育生物學等不同學科。」
+
+另一方面，諾加萊斯－阿斯庫蘭茲已在永加斯地區設置相機陷阱，希望能拍攝到野生環境中的 蒂爾卡約虎貓，了解這種行蹤隱秘的貓科動物。
+
+「我們亦正進行實地研究，希望找到牠們如何生活、吃什麼的證據。」她說，「還有很多問題有待解答。我們必須找到答案，才能制定保育這個物種的方法。」
+
+標籤：生物學、保護（自然世界）、科學天地、動物、自然
+
+
+---
 ### 日本溫泉：走進「地獄」，體驗延續數百年的養生傳統
 
 *2026-12-27 06:15｜石川忍（Shinobu Ishikawa）*
@@ -2792,7 +2828,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 這裏的服務大致就是如此。旅館不提供每日客房清潔服務，沒有私人浴室，也幾乎沒有酒店式的設施。取而代之的是，住客可以在庭院裏粗獷簡樸的石砌廚房自行煮食，利用從溫泉噴氣口升起的地熱蒸氣烹調食物。伊東麻子口中的「地獄」，指的正是這些蒸氣，而這種煮食方式已有數百年歷史。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fae23%2Flive%2F2487aec0-008c-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>鐵輪溫泉區一段冒煙的街道</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ae23/live/2487aec0-008c-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>鐵輪溫泉區一段冒煙的街道</em></p>
 
 圖像加註文字， 數百年來，鐵輪（Kannawa）的地熱蒸氣形塑了該地區的日常生活。
 
@@ -2806,7 +2842,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 數百年來，鐵輪沸騰的泥漿池和灼熱的蒸氣噴口一直令人畏懼，被稱為「地獄」。根據當地傳說，一名佛教僧侶約在1276年降服了這些狂野的地熱水域，將鐵輪變成一處讓人享受溫泉療養的避世之地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46e0%2Flive%2F8c699da0-008c-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>日本大分縣別府市的海地獄溫泉（Umi Jigoku），藍天下可見木製釣竿和鳥居</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/46e0/live/8c699da0-008c-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>日本大分縣別府市的海地獄溫泉（Umi Jigoku），藍天下可見木製釣竿和鳥居</em></p>
 
 圖像加註文字， 儘管泉水很誘人，鐵輪的海地獄的溫度卻高達98 攝氏度。
 
@@ -2820,7 +2856,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 如今，蔬菜、雞蛋和海鮮在雙葉莊的蒸氣爐裏烹煮，住客則可以走進庭院的足湯，或坐在椅子上休息。陌生人之間自然地聊起天來——自1940年旅館開業以來，這樣的場景已經不知重複了多少次。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe2fe%2Flive%2Fac3fa3e0-008c-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一名男子在雙葉莊使用地熱蒸氣煮食</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e2fe/live/ac3fa3e0-008c-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名男子在雙葉莊使用地熱蒸氣煮食</em></p>
 
 圖像加註文字， 在雙葉莊，住客無論日夜，任何時間都可以使用地熱蒸氣煮食。
 
@@ -2836,7 +2872,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 「我當時想，這也可以稱為湯治吧。」她說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F57b0%2Flive%2Ff039d4d0-008c-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>日本別府某溫泉兩位白髮男子在露天風呂浸泡</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/57b0/live/f039d4d0-008c-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>日本別府某溫泉兩位白髮男子在露天風呂浸泡</em></p>
 
 圖像加註文字， 日本別府某溫泉兩位白髮男子在露天風呂浸泡。
 
@@ -2856,7 +2892,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 如果說菅野正嘗試調整湯治，讓它配合現代上班族的生活節奏，那麼湯治柳屋旅館（Toji Yanagiya）的老闆橋本榮子（Eiko Hashimoto），則在重新思考傳統旅館的住宿體驗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffb08%2Flive%2F27b7eaa0-008d-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>各種顏色的蔬菜</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fb08/live/27b7eaa0-008d-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>各種顏色的蔬菜</em></p>
 
 圖像加註文字， 溫泉蒸氣能引出蔬菜的天然甘甜，幾乎無需多加調味。
 
@@ -2874,7 +2910,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 「我喜歡這裏給我的空間恰到好處。」我在柳屋的溫泉浴池裏，與一名女子聊起天來，她這樣形容旅館。她已經連續10年來這裏住宿，這次獨自住上三晚，暫時逃離工作和家務。她稱這次行程為「甚麼都不做的假期」：不自己煮食，只是外出吃飯，想浸溫泉時便去浸。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbad6%2Flive%2F4bc72dc0-008d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>柳屋老闆橋本榮子</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bad6/live/4bc72dc0-008d-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>柳屋老闆橋本榮子</em></p>
 
 圖像加註文字， 柳屋老闆橋本榮子正協助調整傳統湯治住宿方式，以配合現代生活。
 
@@ -2900,7 +2936,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 糖分與脂肪大舉入侵，膳食纖維卻缺席——營養師與私人教練解析，這幾週的放縱飲食會對我們的身體造成什麼影響。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0172%2Flive%2F6bc586e0-fdf8-11f1-aeca-836e7cd560a6.jpg.webp&q=75"></div><p align="center"><em>香港一場家庭聖誕派對上，在放滿食物的餐桌前，一位男生（右）在切烤火雞，四位女生站在餐桌後，其中一人（左三）手抱一頭柯基犬，另外兩位女生與狗狗玩耍</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0172/live/6bc586e0-fdf8-11f1-aeca-836e7cd560a6.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>香港一場家庭聖誕派對上，在放滿食物的餐桌前，一位男生（右）在切烤火雞，四位女生站在餐桌後，其中一人（左三）手抱一頭柯基犬，另外兩位女生與狗狗玩耍</em></p>
 
 圖像加註文字， 聖誕節前後容易大餐連場，節後便有些關於身體要考慮的事情。
 
@@ -2924,7 +2960,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 她說：「我通常會建議大家在沒有節日活動的日子，盡量維持一個實際可行、相對健康的生活日常。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fea4d%2Flive%2F9e0ffee0-f895-11f1-bf9a-b5a2f62eb40e.jpg.webp&q=75"></div><p align="center"><em>一名年輕女子正拿著一個大三明治在吃，旁邊的桌上放著一杯啤酒。畫面中有一個角落。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ea4d/live/9e0ffee0-f895-11f1-bf9a-b5a2f62eb40e.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名年輕女子正拿著一個大三明治在吃，旁邊的桌上放著一杯啤酒。畫面中有一個角落。</em></p>
 
 圖像加註文字， 心理治療師埃洛伊絲·斯金納（Eloise Skinner）表示，大家不應該因為聖誕期間暫時放下日常生活而感到內疚。
 
@@ -2944,7 +2980,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 她說：「最重要的是，不要再給自己施加壓力，要求自己維持完美的生活規律，因為現實是這段時間大概不可能做到完美。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3d4d%2Flive%2Fff650ae0-f0a8-11f1-bc8d-79584d2d9d2b.jpg.webp&q=75"></div><p align="center"><em>勞倫·貝恩斯（Lauren Baines） 穿著一套同色系的棕色健身服，站在白牆前微笑。她身旁的長椅上放著三個啞鈴和一瓶水。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3d4d/live/ff650ae0-f0a8-11f1-bc8d-79584d2d9d2b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>勞倫·貝恩斯（Lauren Baines） 穿著一套同色系的棕色健身服，站在白牆前微笑。她身旁的長椅上放著三個啞鈴和一瓶水。</em></p>
 
 圖像加註文字， 創立「Strong Mommas Club」的私人教練勞倫·貝恩斯（Lauren Baines）說只是休息幾天，身體通常不會出現明顯變化。
 
@@ -2970,7 +3006,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 她指出，即使已經有幾星期沒有運動，也不代表大家需要在一月到健身室補回失去的時間。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F06d0%2Flive%2F124a0c20-e73d-11f1-8294-033bd8ee7e95.jpg.webp&q=75"></div><p align="center"><em>海澤·肖爾（Hazel Shore）留著一頭棕色長髮，正對著鏡頭微笑。她穿著粉色上衣，畫面中可見她肩膀以上的部位。背景經過模糊處理。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06d0/live/124a0c20-e73d-11f1-8294-033bd8ee7e95.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>海澤·肖爾（Hazel Shore）留著一頭棕色長髮，正對著鏡頭微笑。她穿著粉色上衣，畫面中可見她肩膀以上的部位。背景經過模糊處理。</em></p>
 
 圖像加註文字， 營養師海澤爾·肖爾（Hazel Shore）表示，1月份你不需要進行排毒或淨化療程。
 
@@ -2994,7 +3030,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 隨着生成式人工智能在撰寫文章和完成作業方面的能力愈來愈強，大學不得不重新思考如何評核學生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9c3f%2Flive%2Fc13380b0-fcee-11f1-8146-b7058b3e0bf9.png.webp&q=75"></div><p align="center"><em>一名身穿藍色T恤的人坐在書桌前，用筆在筆記本上書寫。桌上還放着一部打開的手提電腦和一個咖啡杯。紙頁上方浮現出以鮮藍色調勾勒的紙張圖案，以及充滿未來科技感的藍色圖案。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9c3f/live/c13380b0-fcee-11f1-8146-b7058b3e0bf9.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名身穿藍色T恤的人坐在書桌前，用筆在筆記本上書寫。桌上還放着一部打開的手提電腦和一個咖啡杯。紙頁上方浮現出以鮮藍色調勾勒的紙張圖案，以及充滿未來科技感的藍色圖案。</em></p>
 
 圖像來源， BBC/Getty Images
 
@@ -3012,7 +3048,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 據韓國教育部表示，在約50萬名考生中，有111人被發現攜帶違禁智能裝置。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffa4b%2Flive%2Ffa701870-f956-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>約20名學生坐在課室內一排排獨立的課桌前應試。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fa4b/live/fa701870-f956-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>約20名學生坐在課室內一排排獨立的課桌前應試。</em></p>
 
 圖像加註文字， 韓國大學修學能力考試（Suneung，又稱CSAT）是一項標準化考試，不僅可能決定學生能入讀哪所大學，還可能影響他們的職業前景，甚至社會地位。
 
@@ -3030,7 +3066,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 美國阿肯色州立大學（Arkansas State University）會計學碩士課程主任、副教授赫里希凱什·德賽（Hrishikesh Desai）表示，對於攸關重大的實體考試，需要採取「更精密的檢查措施」，並「更有效地管控考試環境」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F77ee%2Flive%2F98140ee0-f94f-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>雙手舉起一副粗黑框智能眼鏡。鏡框中央有一個幾乎難以察覺的小型圓形攝影機，其中一片鏡片上反射出一個鮮綠色的正方形。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/77ee/live/98140ee0-f94f-11f1-a11e-7d1d67700488.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>雙手舉起一副粗黑框智能眼鏡。鏡框中央有一個幾乎難以察覺的小型圓形攝影機，其中一片鏡片上反射出一個鮮綠色的正方形。</em></p>
 
 圖像加註文字， 韓國部分考試已實施檢查措施，以防考生暗中攜帶人工智能智能眼鏡，令一些佩戴眼鏡的考生感到不安。
 
@@ -3050,7 +3086,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 駱教授表示，教師應更加留意自己的評分是否準確反映學生的能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd99d%2Flive%2Fcede6410-f95a-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>從上方俯瞰，一名教師坐在書桌前，使用尺子和紅筆批改試卷，旁邊放着一部手提電腦和多疊其他試卷。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d99d/live/cede6410-f95a-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>從上方俯瞰，一名教師坐在書桌前，使用尺子和紅筆批改試卷，旁邊放着一部手提電腦和多疊其他試卷。</em></p>
 
 圖像加註文字， 研究顯示，教師難以準確辨別學生的原創作品與人工智能生成的作品。
 
@@ -3070,7 +3106,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 她解釋：「關鍵不僅在於運用資料，還在於問題沒有單一的正確答案。學生必須自行決定要提出甚麼建議，然後為自己的觀點提供理據。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0469%2Flive%2Fe4649650-f960-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一名戴着口罩的女護士舉起一袋液體，準備將其連接至監測儀器。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0469/live/e4649650-f960-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名戴着口罩的女護士舉起一袋液體，準備將其連接至監測儀器。</em></p>
 
 圖像加註文字， 除了筆試，其他評核方式還可以包括觀察實習教師在課室內的表現，或實習護士在醫院的工作情況等。
 
@@ -3092,7 +3128,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 在另一項作業中，學生必須學習如何從人工智能生成的氣候變化政策簡報中，辨別錯誤資訊及「被包裝成事實的觀點」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe47d%2Flive%2F0c3eceb0-f962-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一群學生坐在幾張書桌前一起討論，每人面前都有一部手提電腦，其中一人手持一本打開的書。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e47d/live/0c3eceb0-f962-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一群學生坐在幾張書桌前一起討論，每人面前都有一部手提電腦，其中一人手持一本打開的書。</em></p>
 
 圖像加註文字， 部分教師會布置要求學生使用生成式人工智能完成的作業，再在課堂上討論人工智能生成的內容。
 
@@ -3124,7 +3160,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 *2026-12-20 03:24｜貝莉·伯格（Bailey Berg）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3402%2Flive%2Fe194ae80-fb02-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>設計圖片：一名女子在家中整理放在床上的旅行行李箱。她因收到航班或住宿取消的壞消息而感到難過</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3402/live/e194ae80-fb02-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>設計圖片：一名女子在家中整理放在床上的旅行行李箱。她因收到航班或住宿取消的壞消息而感到難過</em></p>
 
 圖像加註文字， 從護照號碼到醫療資訊，預訂假期可能令我們生活中一些出乎意料的私密資料面臨外洩風險。
 
@@ -3144,7 +3180,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 前旅行社職員、現任美國公民自由組織「身份計劃」（The Identity Project）顧問愛德華·哈斯布魯克（Edward Hasbrouck），數十年來一直研究航空業所稱的旅客訂位紀錄（Passenger Name Records, PNR）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb898%2Flive%2F0e960300-fb00-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>設計圖片：晴朗天空下，游泳池旁擺放著附有遮陽傘的躺椅</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b898/live/0e960300-fb00-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>設計圖片：晴朗天空下，游泳池旁擺放著附有遮陽傘的躺椅</em></p>
 
 圖像加註文字， 預訂假期可能需要與遠比大多數旅客想像中更多的公司分享個人資料。
 
@@ -3166,7 +3202,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 維斯特說：「這些資訊不僅讓任何第三方網站得知你的旅行計劃，還能讓它們登入你的酒店預訂帳戶、更改或取消預訂，以及存取你可能上傳到該處的任何個人資料。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F06b9%2Flive%2F7de3d110-fb00-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>設計圖片：從肩膀後方拍攝的畫面，一名年輕亞洲男子正使用智能手機預訂機票及規劃假期</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06b9/live/7de3d110-fb00-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>設計圖片：從肩膀後方拍攝的畫面，一名年輕亞洲男子正使用智能手機預訂機票及規劃假期</em></p>
 
 圖像加註文字， 旅遊公司可能收集超出實際需要的個人資料，並在假期結束後長期保存。
 
@@ -3198,7 +3234,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 雖然旅客幾乎無法自行評估這些系統，但公司的私隱聲明仍可提供一些線索，儘管這恐怕不是規劃假期時最引人入勝的閱讀材料。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2fea%2Flive%2F2a4d15b0-fb01-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>設計圖片：一名女子在機場航班出發資訊顯示板前打電話</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2fea/live/2a4d15b0-fb01-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>設計圖片：一名女子在機場航班出發資訊顯示板前打電話</em></p>
 
 圖像加註文字， 旅客可以透過限制分享的個人資料，降低資料外洩的風險。
 
@@ -3251,57 +3287,3 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 這些改革包括更嚴格的安全要求、更完善地監察誰能存取旅客資料，以及加強處理資料的公司的問責機制。畢竟，旅客不應該需要具備網絡安全的專業知識，才能預訂一個在海灘度過一星期的假期。
 
 標籤：旅遊、旅遊休閒行業、酒店、度假村、航空旅行、電腦安全、電子商務、金融財經、技術新知、網絡購物
-
-
----
-### 如何分攤聖誕大餐費用，且不傷和氣
-
-*2026-12-15 00:52｜丹尼爾·托馬斯（Daniel Thomas）*
-
-分攤費用雖能減輕經濟負擔，但請賓客共同分攤可能會讓人感到有些尷尬。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fae21%2Flive%2F561dfac0-f830-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>4位亞洲人聖誕聚餐，桌上擺放蠟燭、彩帶</em></p>
-
-聖誕節邀請親友到家中聚會，開支可能相當高昂，從準備節日小食和飲品，到烹調豐盛的聖誕大餐，都需要花錢。
-
-分擔費用有助減輕經濟負擔，但開口請客人分攤開支，難免令人感到尷尬。
-
-以下是專家分享的建議，避免最終由自己承擔所有開支，甚至因此心生不滿。
-
-個人理財網站MoneyMagpie創辦人賈斯敏·伯特爾斯（Jasmine Birtles）表示，考慮到許多人正面對生活成本壓力，要求大家分擔聖誕節開支不應被視為難以啟齒的事。
-
-不過，她建議應在任何人開始購物前，及早討論有關安排。
-
-大家可以先商定聖誕大餐的共同預算，或決定由誰負責支付哪些食物和飲品的費用。但要記住，要求所有人支付相同金額，未必總是公平。
-
-伯特爾斯說：「應把分擔金額控制在聚會中經濟能力最弱的人也負擔得起的水平。」她補充，如果有人經濟拮据，可以考慮不要求對方分擔費用。「從長遠來看，人際關係比金錢更重要。」
-
-來自利物浦的內容創作者惠特尼·安斯科（Whitney Ainscough）最近在網上發文，表示過去三年一直向家人收取聖誕大餐費用，每名成人25英鎊、每名兒童15英鎊，引發討論。
-
-這名33歲女子表示，收取的費用不僅涵蓋食物開支，還包括準備餐點所使用的電費。
-
-她向BBC表示：「沒有人投訴。我喜歡招待客人。他們都收到了邀請。如果他們願意付錢，那又有甚麼問題？」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa7a6%2Flive%2Fcfb1a900-f30c-11f1-88b9-059a8c8889e3.jpg.webp&q=75"></div><p align="center"><em>一家人圍坐在餐桌旁，享用聖誕晚餐。</em></p>
-
-不過，有些人認為，開口要求親友付錢實在太過分。
-
-來自英國肯特郡（Kent）、35歲的阿什莉·考克斯（Ashleigh Cox）說：「這又不是餐廳。你是主人，這可是聖誕節。」
-
-但她也認為，分擔開支很重要。每逢聖誕節由父母招待聚餐時，她通常會帶甜品前往。
-
-理財專家馬丁·詹姆斯（Martyn James）表示，許多家庭都以這種方式分擔費用。他認為這種做法效果不錯，因為能讓大家覺得自己更有「參與感」。
-
-不過，他指出，重要的是大家事先商定各自負責帶甚麼，因為「沒有人希望為了誰做的乳脂鬆糕（trifle）或聖誕樹幹蛋糕（yule log）最好吃而吵起來」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0psk41k.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：你會向客人收取聖誕餐費嗎？（英文影片）</em></p>
-
-如果打算要求客人分擔費用，最好在聖誕節前先商定金額，並請大家把款項轉入你的銀行戶口。這樣便可避免由自己先墊付所有開支，然後等待數個月才能收回款項。
-
-伯特爾斯（Birtles）說：「可以由一個人負責採購，但要保留收據，並確保開支透明。」
-
-詹姆斯（James）則表示，另一個方法是使用Splitwise或HyperJar等分帳應用程式，協助大家計算各自應付的金額，「毋須尷尬地開口追討款項」。
-
-他說：「這些應用程式可以設定匿名付款，避免令遲交款項的人感到難堪。它們也很適合用於聖誕飲酒聚會和其他活動，尤其是當某些朋友或同事不願輪流請客買酒時。」
-
-標籤：金融財經、個人理財、家庭、社會
