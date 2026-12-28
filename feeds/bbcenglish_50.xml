@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-28T07:20:50+00:00</updated>
+  <updated>2026-12-28T08:29:23+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -23,12 +23,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo</id>
     <title>Trump says he will not sign bill that puts tight limits on AI chip exports</title>
-    <updated>2026-12-28T07:07:03+00:00</updated>
+    <updated>2026-12-28T08:29:23+00:00</updated>
     <content type="html"><![CDATA[<p>Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"/>
     <summary>Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.</summary>
-    <published>2026-12-28T07:07:03+00:00</published>
+    <published>2026-12-28T08:29:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cx2447z85m8do</id>
@@ -261,16 +261,6 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/ck86634eg437o</id>
-    <title>Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope</title>
-    <updated>2026-12-27T23:21:56+00:00</updated>
-    <content type="html"><![CDATA[<p>Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/ck86634eg437o"/>
-    <summary>Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.</summary>
-    <published>2026-12-27T23:21:56+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/scorecard/e-237191</id>
     <title>Australia v New Zealand - third Test scorecard</title>
     <updated>2026-12-25T00:00:00+00:00</updated>
@@ -279,26 +269,6 @@
     <link href="https://www.bbc.co.uk/sport/cricket/scorecard/e-237191"/>
     <summary>Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.</summary>
     <published>2026-12-25T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro</id>
-    <title>Rashford ends two-year wait for Man Utd goal - but no corner turned yet</title>
-    <updated>2026-12-27T21:11:37+00:00</updated>
-    <content type="html"><![CDATA[<p>Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro"/>
-    <summary>Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.</summary>
-    <published>2026-12-27T21:11:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo</id>
-    <title>Tigers ransack Bath to storm back to top of Prem</title>
-    <updated>2026-12-27T20:27:08+00:00</updated>
-    <content type="html"><![CDATA[<p>Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo"/>
-    <summary>Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.</summary>
-    <published>2026-12-27T20:27:08+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo</id>
@@ -319,5 +289,15 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko"/>
     <summary>After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?</summary>
     <published>2026-12-27T23:56:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/ck86634eg437o</id>
+    <title>Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope</title>
+    <updated>2026-12-27T23:21:56+00:00</updated>
+    <content type="html"><![CDATA[<p>Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/ck86634eg437o"/>
+    <summary>Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.</summary>
+    <published>2026-12-27T23:21:56+00:00</published>
   </entry>
 </feed>

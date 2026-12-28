@@ -1,3 +1,309 @@
+### 疑借旅游团掩护 柬警在柬老边境破获逾一吨毒品扣留30余人
+
+*2026-12-28 16:31｜8world*
+
+摘要：柬埔寨警方23日在柬老边境破获特大跨境贩毒案，从一辆老挝入境大巴起获1250块毒品，估计重逾一吨。
+
+警方扣留30余人，除一名柬埔寨籍导游外，其余均为老挝籍；案件仍在追查幕后主谋和跨境网络。
+
+警方怀疑贩毒集团以旅游团为幌子运毒；部分乘客据报可能不知情。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_at_3.14.55_pm.png%3Fitok%3DT4UNN7Zb&q=75"></div>
+
+警方察觉异常，在大巴底部查获1250块毒品。（图：《柬中时报》）
+
+柬埔寨警方在柬埔寨和老挝边境，破获一起特大跨境贩毒案，从老挝入境的大巴上起获1250块毒品，总重量估计超过一吨，扣留30多人。
+
+据《柬中时报》报道，这起事件发生于上个星期三（23日）上午。警方在上丁省（Steung Treng）特拉边克列国际口岸，发现这辆旅游大巴存在异常。
+
+警方随即联合肃毒警察、海关及有关执法部门展开搜查，在大巴底部查获1250块毒品，估计总重量超过一吨。
+
+警方怀疑幕后贩毒集团，以组织旅游团赴柬旅游团作为幌子，招募人员参加旅游行程，从事跨境毒品运输活动。
+
+据报道，部分乘客或并不晓得运毒计划，而柬埔寨籍导游可能仅负责接待yi游客前往暹粒（Siem Reap）旅游。
+
+警方在此次行动中，共扣留了30余人，除一名柬埔寨籍导游外，其余均为老挝籍人。
+
+警方正在深入调查案件，追查幕后主谋及相关跨境贩毒网络。
+
+据报道，当地肃毒局表示，这是警方近一个月在该口岸破获的第二起以大巴跨境运输毒品的案件。
+
+上个月29日，当地警方曾从一辆大巴上查获588块毒品，并拘捕九名老挝籍嫌犯。
+
+標籤：贩毒、跨境、毒品、柬埔寨、老挝
+
+
+---
+### 陆兆福：马国首相是唯一“掌舵人” 有权建议提前解散国会
+
+*2026-12-28 16:23｜8world*
+
+摘要：马来西亚民行党秘书长陆兆福说，只有首相有权向国家元首建议提前解散国会。
+
+他强调，除首相外，没人可建议国会解散日期或宣布大选日期，否则会制造混乱。
+
+民行党表示尊重首相职权，并将按国家元首谕令，继续履行职责、维持政府运作。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2Fscreenshot_2026-11-11_151911.png%3Fitok%3Dn_cGLenM&q=75"></div>
+
+马来西亚民主行动党秘书长陆兆福。（图：CNA/Fadza Ishak）
+
+马来西亚民主行动党秘书长陆兆福说，首相是联邦政府唯一的“掌舵人”，只有首相有权向国家元首建议提前解散国会。
+
+也是马国交通部长的陆兆福发声明说，除了首相以外，没有人可以向元首建议国会的解散日期，更不能宣布大选日期，这么做只会让民众感到混乱。
+
+他说，民行党尊重首相的职权，包括向国家元首建议委任内阁成员和解散国会。民行党将遵循国家元首苏丹依布拉欣的谕令，以人民利益和国家稳定为重，继续履行职责。
+
+民行党所有正副部也将继续专注于各部门的工作，确保政府运作顺畅。
+
+陆兆福也感谢国家元首遵循君主立宪原则，依据联邦宪法赋予的权力，并根据首相的建议，妥善处理当前的政治局势。
+
+標籤：马国国阵退出团结政府、马来西亚、Malaysia、陆兆福
+
+
+---
+### 赫格塞斯警告古巴若报复 美军将以压倒性武力回应
+
+*2026-12-28 16:18｜8world*
+
+美国战争部长赫格塞斯警告，如果古巴采取报复行动，美军将以压倒性的武力回应。《英国广播公司》报道，赫格塞斯在社交媒体发文说，美军对古巴首都哈瓦那一座海军造船厂发动精准打击，摧毁了威胁美国安全的攻击性武器，包括空中和海上攻击型无人机。他指古巴一直秘密采购、组装、储存和测试这些无人机，并强调美国绝不容忍这类武器对美国本土构成威胁。赫格塞斯表示，这次行动由美国南方司令部主导，并出动F-35战斗机执行。另外，美国国务卿卢比奥表示，特朗普下令打击古巴政权开发的无人机项目，并声称行动取得成功。卢比奥在社交媒体平台X发文批评古巴现行制度，指过去68年来，这套制度给古巴人民带来压迫和贫困，并强调古巴人民应该享有自由、繁荣与和平。父母来自古巴的卢比奥，一向被视为对古巴立场最强硬的美国官员之一。
+
+摘要：美国称对哈瓦那一座海军造船厂发动精准打击，摧毁威胁美国安全的攻击性无人机。
+
+美国战争部长赫格塞斯警告，若古巴报复，美军将以压倒性武力回应。
+
+美国国务卿卢比奥称，特朗普下令打击古巴无人机项目，行动取得成功。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2Fscreenshot_2026-11-11_065823.png%3Fitok%3DmYIGN3EV&q=75"></div><p align="center"><em>美国战争部长赫格塞斯。（图：路透社）</em></p>
+
+美国战争部长赫格塞斯警告，如果古巴采取报复行动，美军将以压倒性的武力回应。
+
+《英国广播公司》报道，赫格塞斯在社交媒体发文说，美军对古巴首都哈瓦那一座海军造船厂发动精准打击，摧毁了威胁美国安全的攻击性武器，包括空中和海上攻击型无人机。
+
+他指古巴一直秘密采购、组装、储存和测试这些无人机，并强调美国绝不容忍这类武器对美国本土构成威胁。
+
+赫格塞斯表示，这次行动由美国南方司令部主导，并出动F-35战斗机执行。
+
+另外，美国国务卿卢比奥表示，特朗普下令打击古巴政权开发的无人机项目，并声称行动取得成功。
+
+卢比奥在社交媒体平台X发文批评古巴现行制度，指过去68年来，这套制度给古巴人民带来压迫和贫困，并强调古巴人民应该享有自由、繁荣与和平。
+
+父母来自古巴的卢比奥，一向被视为对古巴立场最强硬的美国官员之一。
+
+標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、古巴、Cuba
+
+
+---
+### 里维拉地铁站工地隔音屏障增高 缓解施工噪音扰民问题
+
+*2026-12-28 14:51｜8world*
+
+摘要：为缓解施工噪音对榜鹅居民造成的困扰，未来的里维拉地铁站工地周围的隔音屏障已增高至12米。
+
+陆交局指出，由于施工初期空间不足，加上地下公用设施管线的限制，当时无法安装更高的隔音屏障。
+
+随着地下连续墙工程完工，施工团队如今能在周围建造12米高隔音屏障的地基。这也是承包商在我国建造过的最高隔音屏障之一。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_145953.png%3Fitok%3Djd_OB7nu&q=75"></div>
+
+榜鹅集选区议员杨涴淩发视频向居民介绍当局为减轻地铁站施工噪音所采取的改善措施。（图：Facebook/杨涴淩）
+
+为缓解施工噪音对榜鹅居民造成的困扰，未来的里维拉地铁站（Riviera MRT Station）工地周围的隔音屏障已增高至12米。
+
+榜鹅集选区议员杨涴淩昨天（27日）在Facebook发布视频说，随着地铁站工程持续进行，当局接获的施工噪音投诉有所增加。
+
+杨涴淩日前同陆路交通管理局和承包商代表走访相关工地，介绍了当局采取的降噪措施。
+
+陆交局代表指出，由于施工初期空间不足，加上原定安装隔音屏障的位置下方有地下公用设施管线，因此当时无法安装12米高的隔音屏障。
+
+不过据承包商代表解释，随着地下连续墙工程完工，施工团队如今能在地下连续墙周围建造隔音屏障的地基，将屏障增高至12米，为附近住户提供更好的隔音效果。
+
+12米高的屏障相当于三到四层楼高。据承包商介绍，这也是他们在新加坡建造过的最高隔音屏障之一。
+
+杨涴淩也在视频中提到，施工团队结合了我国、日本和中国在降噪及施工安全方面的良好作业方式。
+
+她说，将通过三部曲系列视频，带领居民了解当局为减轻地铁站施工噪音所采取的改善措施。
+
+这支视频是系列的第一集，主要介绍当局为何直至现在才将隔音屏障增高至12米。接下来的第二集将进一步介绍隔音屏障如何减低施工噪音。
+
+標籤：榜鹅、地铁站、工地、噪音、隔音屏障
+
+
+---
+### 明年4月起 日本成田机场将上调国际航线旅客设施使用费
+
+*2026-12-28 16:10｜8world*
+
+摘要：日本成田国际机场明年4月1日起调高国际航线旅客服务设施使用费，12岁及以上旅客最多多付640日元（约5新元）。
+
+第一和第二航站楼成人收费将从2460日元调至3100日元；2岁至未满12岁儿童调至1560日元。
+
+机场公司称调费因人力成本和物价上涨；相关费用随机票支付，用于设施维护管理和旅客服务。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_160657.png%3Fitok%3Db9Wj9aOx&q=75"></div><p align="center"><em>日本成田机场到达大厅。（图：共同社）</em></p>
+
+日本成田国际机场（Narita International Airport）将从明年4月1日起，调高国际航线旅客服务设施使用费，12岁及以上旅客每人最多须多付640日元，或约5新元。
+
+《共同网》报道，成田国际机场公司表示，受人力成本和物价上涨影响，机场将调高国际航线旅客服务设施使用费。
+
+这是机场自2023年9月以来，时隔约三年半再次调高收费。
+
+从第一和第二航站楼出境的12岁及以上旅客，收费将从2460日元，调高到3100日元；两岁到未满12岁的儿童，收费则调高320日元，到1560日元。
+
+至于廉价航空航班较多的第三航站楼，12岁及以上旅客的收费将调高360日元，到1730日元，儿童的收费则调高180日元，到870日元。
+
+旅客服务设施使用费在购买机票时一并支付，主要用于机场设施的维护和管理，以及旅客引导等服务。
+
+標籤：日本、成田国际机场、Japan、Narita Airport
+
+
+---
+### 樟宜机场T3部分新航登机柜台 下月13日起迁至第二排
+
+*2026-12-28 15:48｜8world*
+
+摘要：为配合樟宜机场第三搭客大厦的提升工程，新航部分登机柜台将从明年1月13日凌晨4点起，从第七排迁至第二排。
+
+优选经济舱乘客、KrisFlyer精英金卡和银卡会员，以及星空联盟金卡会员，须到第二排柜台办理登机手续。
+
+头等舱、商务舱和经济舱乘客，以及优待乘客服务（PPS）俱乐部会员的登机柜台位置维持不变。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fchangi_airport_t3_check_in_area_26jul221.jpeg%3Fitok%3D1ExIaYqe&q=75"></div>
+
+为配合樟宜机场第三搭客大厦的提升工程，新加坡航空公司将从明年1月13日凌晨4点起，把部分登机柜台从第七排（Row 7）迁至第二排（Row 2）。
+
+新航今天（28日）在Facebook发文说，届时，乘搭新航班机从第三搭客大厦出发的优选经济舱乘客、KrisFlyer精英金卡和银卡会员，以及星空联盟金卡会员，须到第二排柜台办理登机手续。
+
+头等舱、商务舱和经济舱乘客，以及优待乘客服务（PPS）俱乐部会员的登机柜台位置则维持不变。
+
+新航也就造成的不便，向受影响的乘客致歉。
+
+標籤：新加坡航空公司、新航、樟宜机场、值机柜台、Singapore Airlines、Changi Airport、krisflyer
+
+
+---
+### 德国公寓凌晨倒塌 造成11人失踪
+
+*2026-12-28 15:54｜8world*
+
+德国一栋公寓倒塌，造成11人失踪。《路透社》报道，倒塌的公寓位于德国城市勒沃库森（Leverkusen）。当地媒体引述附近居民的话报道，他们今天（28日）凌晨被一声巨响惊醒。救援人员正在废墟中搜寻失踪者，事发住宅区内相邻的两栋建筑已疏散人员。市政府发言人表示，目前已有一人获救。
+
+摘要：德国勒沃库森一栋公寓28日凌晨倒塌，造成11人失踪。
+
+救援人员正在废墟中搜寻失踪者；目前已有1人获救。
+
+事发住宅区相邻两栋建筑已疏散人员。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_155120.png%3Fitok%3DXsx-fhdV&q=75"></div>
+
+德国勒沃库森一栋公寓倒塌，造成11人失踪。（图：路透社）
+
+《路透社》报道，倒塌的公寓位于德国城市勒沃库森（Leverkusen）。
+
+当地媒体引述附近居民的话报道，他们今天（28日）凌晨被一声巨响惊醒。救援人员正在废墟中搜寻失踪者，事发住宅区内相邻的两栋建筑已疏散人员。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_160153.png%3Fitok%3DthtMjOvV&q=75"></div>
+
+德国公寓倒塌事故造成11人失踪。（图：路透社）
+
+標籤：德国、公寓、建筑倒塌、失踪、Germany、building collapse
+
+
+---
+### 前庭疾病患者可在综合诊疗所接受物理治疗 等候时间减半 开销最多省八成
+
+*2026-12-28 15:55｜曾琬瑜*
+
+摘要：符合条件的前庭疾病患者可直接在综合诊疗所接受物理治疗，无需先到医院看专科医生。
+
+平均等候时间从37天缩短至19天，治疗和交通开销最多可减少八成。
+
+目前新保集团旗下七家综合诊疗所提供这项服务，未来将逐步扩大至全部十家。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fimage_-_2026-12-28t155321.338.jpeg%3Fitok%3DpBI5d8s9&q=75"></div>
+
+前庭疾病患者如今可更快在住家附近接受物理治疗。（图：曾琬瑜）
+
+出现眩晕或平衡障碍等症状的前庭疾病患者，如今可更快在住家附近接受物理治疗，治疗和交通开销最多可减少八成。 新加坡中央医院和新保集团综合诊疗所合作，让病情较简单、符合条件的患者直接在综合诊疗所接受物理治疗，平均等候时间缩短近一半。 这项合作计划从去年年中开始推行。过去，前庭疾病患者一般须先转介到医院看耳鼻喉专科医生，再接受物理治疗。如今，综合诊疗所医生可直接将符合条件的患者转介给诊所的物理治疗师。 今年8月至10月，共有189名患者在新保集团综合诊疗所接受前庭物理治疗，平均等候时间为19天，比中央医院的37天短近一半。大部分患者接受一次治疗后，症状就完全消失，只有少数患者需要进一步接受专科评估。
+
+新保集团综合诊疗所物理治疗部主任吴锦熊受访时表示，目前每名物理治疗师每天平均接诊15名患者，现有人力足以应付合作计划带来的额外需求。 他说：“计划开始之后，我们平均每个月看80到90个前庭病患者。这意味着我们每个物理治疗师每个月只需要多看一到两个病患。” 集团没有为这项计划额外增聘人手，但会定期检讨人力配置和接诊量，并在有需要时增聘物理治疗师。 吴锦熊也分享了一名年长患者的案例。这名患者每次躺下时都感到天旋地转，以致连续四天无法入睡。患者接受第一次物理治疗后，当晚就能安然入睡，两次治疗后完全康复。
+
+综合诊疗所的物理治疗师在大学时期已学习如何治疗前庭疾病，但由于诊所过去没有提供这项服务，因此较少有机会累积相关临床经验。 为了让他们能够独立为这类病患提供安全有效的治疗，院方安排他们到中央医院接受了为期两个星期的培训。 中央医院高级物理治疗师周宜静受访时表示，医院每年都会举办相关培训课程，综合诊疗所的物理治疗师也能参与，并到医院观摩实际治疗过程。 双方每个月也会举行跨专业团队会议，让物理治疗师与听力师、耳鼻喉及神经内科医生讨论较复杂的病例，确保患者获得适当的治疗。 如果耳石症患者在综合诊疗所接受两到三次治疗后，症状仍未完全缓解，也可转介到医院接受进一步评估。
+
+合作计划也惠及无需动手术的肌肉骨骼疾病患者，符合条件的患者经医生转介后，可到综合诊疗所接受物理治疗，一般比在医院接受治疗早一到两个星期。 中央医院骨科门诊每月转介到综合诊疗所的相关病例，从去年的约80到90起增至目前的约200起，占新保集团综合诊疗所物理治疗患者总数的约一成。 中央医院物理治疗部门主任吴峻毅指出，随着我国人口老龄化，前庭疾病和肌肉骨骼疾病的病例预计将增加，进一步推高物理治疗服务的需求。 将病情较简单的患者分流到综合诊疗所，不仅能让他们更早就近接受治疗，也能让医院的专科医生和物理治疗师腾出更多时间和资源，照顾病情较复杂的患者。 目前，新保集团旗下七家综合诊疗所提供前庭物理治疗服务，分别位于红山、勿洛、友诺士、巴西立、榜鹅、淡滨尼和淡滨尼北。随着其余三家诊疗所重建，这项服务将逐步扩大至旗下全部十家综合诊疗所。
+
+標籤：物理治疗、Physiotherapy、新加坡中央医院、新保集团综合诊疗所
+
+
+---
+### 怀疑房东偷吃面包 台男持刀杀人判监15年
+
+*2026-12-28 14:10｜8world*
+
+摘要：台湾桃园男子疑房东偷吃面包，持刀刺死对方，被判监15年。
+
+最高法院23日驳回上诉，维持原判，全案定谳。
+
+法院指被告坦承罪行，但未与死者家属和解，原审量刑适当。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F07%2F05%2Fwesley-tingey-tdnljgxvh3s-unsplash.jpg%3Fitok%3DuZ0Lmg8D&q=75"></div><p align="center"><em>示意图。（图：Unsplash）</em></p>
+
+台湾桃园市一名男子怀疑房东偷吃自己的面包，竟持刀刺死对方，被判坐牢15年。台湾最高法院日前驳回男子的上诉，维持15年监禁的判决，被告不得再上诉。
+
+台湾媒体《东森新闻》报道，根据法院判决，被告蔡一铭与陈姓房东原是同事。
+
+蔡一铭从2024年7月中旬开始，向陈姓男子租用桃园市住处客厅的床位，每月租金为2000元新台币（约80新元）。
+
+报道指出，在去年4月9日晚上，蔡一铭怀疑房东未经同意吃了自己的面包，向对方质问未果，因而心生怨恨。
+
+当天深夜，蔡一铭再次持刀质问房东，房东否认偷吃面包后，蔡一铭持刀刺向对方背部，导致房东肺部受伤、大量出血，送院抢救后不治。
+
+桃园地方法院国民法庭审理时指出，被告的行为导致死者在意识清醒的情况下痛苦离世，也让死者家属顿失至亲，造成难以弥补的伤痛。
+
+法庭考虑到被告犯案后坦承罪行，但至今未与死者家属达成和解，因此以杀人罪判他坐牢15年。
+
+被告随后提出上诉，二审高等法院认为原审量刑适当，驳回上诉。被告再次提出上诉，最高法院本月23日驳回上诉，维持原判且全案定谳。
+
+標籤：Taiwan、台湾、房东、面包、刺死
+
+
+---
 ### 接替阿末扎希 赛夫丁今上任马国乡村及区域发展部长
 
 *2026-12-28 15:24｜8world*
@@ -94,38 +400,6 @@ Axios的报道称，特朗普质疑“为什么美国要挑起同中国的战争
 
 
 ---
-### 美国加州锡克庙发生枪击案 六人送院治疗
-
-*2026-12-28 15:03｜8world*
-
-美国加利福尼亚州一座锡克庙发生枪击事件，六人送院治疗。这起枪击案发生在美国时间星期天傍晚5点左右，地点是圣华金县（San Joaquin County）一座锡克庙，有一人被捕。当地警长办公室在社交媒体说，六人被送院接受治疗，目前伤势不详。加州候任州长贝塞拉在社交媒体发文，向受害者、他们的家属以及整个锡克教社群致以深切慰问，并表示，任何人都不应该需要在宗教场所担心个人安全。
-
-摘要：美国加州圣华金县一座锡克庙星期天傍晚发生枪击，6人送院治疗。
-
-当地警长办公室说，伤者伤势不详；一人已被捕。
-
-加州候任州长贝塞拉慰问受害者及锡克教社群，称任何人不应在宗教场所担心安全。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150348.png%3Fitok%3DyRVrXaL_&q=75"></div>
-
-美国加利福尼亚州一座锡克庙发生枪击事件。（图：KCRA）
-
-美国加利福尼亚州一座锡克庙发生枪击事件，六人送院治疗。
-
-这起枪击案发生在美国时间星期天傍晚5点左右，地点是圣华金县（San Joaquin County）一座锡克庙，有一人被捕。
-
-当地警长办公室在社交媒体说，六人被送院接受治疗，目前伤势不详。
-
-加州候任州长贝塞拉在社交媒体发文，向受害者、他们的家属以及整个锡克教社群致以深切慰问，并表示，任何人都不应该需要在宗教场所担心个人安全。
-
-標籤：枪击事件、送院治疗、hospitalized、加利福尼亚州
-
-
----
 ### 全民一心齐跨年 滨海湾和加冷汇将实施人流及交通管制
 
 *2026-12-28 14:24｜8world*
@@ -173,96 +447,6 @@ Axios的报道称，特朗普质疑“为什么美国要挑起同中国的战争
 警方也呼吁公众保持警惕，妥善保管个人财物，提防非礼和扒窃事件，并遵从现场人员的指示。
 
 標籤：全民一心齐跨年、ONE Countdown、警方、滨海湾、加冷汇
-
-
----
-### 马国拟为每日往返新柔通勤的马国人 推出RTS月票
-
-*2026-12-28 14:54｜8world*
-
-摘要：马来西亚政府考虑为每天搭新柔地铁往返新山和新加坡工作的马国民众推出月票，减轻交通费负担。
-
-交通部将向内阁提呈建议，回应公众对新柔地铁近期公布票价的意见。
-
-月票详情须经内阁讨论批准；票价由马新合资营运公司制定，并须兼顾双边协议和长期财务可持续性。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2Frts11.jpeg%3Fitok%3DskKn81xM&q=75"></div><p align="center"><em>（图：CNA/Lim Li Ting）</em></p>
-
-马来西亚政府正考虑为每天乘搭新柔地铁系统（RTS Link）往返新山和新加坡工作的马国民众推出月票，以减轻他们的交通费用负担。
-
-据马来西亚《马来邮报》报道，马国交通部长陆兆福今天（28日）发表文告说，交通部正准备向内阁提呈相关建议，以回应公众对新柔地铁近期公布的票价所提出的意见。
-
-他说，政府了解每天往返新山和新加坡工作的马国民众，对交通费用的担忧。
-
-“交通部认识到，确保这项服务的票价合理，并让马国民众负担得起，是非常重要的。”
-
-陆兆福表示，月票计划的具体详情，仍须经过内阁讨论和批准，之后才会进一步公布。
-
-他也解释，新柔地铁的票价结构由马新双方共同成立的合资营运公司RTS Operations制定，并须遵守两国就项目签署的双边协议。
-
-他说，指定票价时也必须考虑项目长期营运及财务方面的可持续性。
-
-標籤：马来西亚、Malaysia、RTS Link、新柔地铁、新柔地铁系统
-
-
----
-### 印控克什米尔遇十年最猛暴雪 至少九死多人失踪
-
-*2026-12-28 14:56｜8world*
-
-摘要：印控克什米尔遭遇十年来最猛烈暴雪，至少9人死亡，多人失踪。
-
-当地自上周五起发生雪崩、土崩和洪灾，多个村落交通中断，电供几乎全面瘫痪。
-
-马来西亚半岛东海岸暴雨逾6000人受灾；秘鲁北部暴雨冲毁公路、至少30户民宅被淹。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-印度控制的克什米尔地区，遭遇十年来最猛烈的暴雪，造成至少九人死亡，另外有多人下落不明。
-
-印控的克什米尔地区，自上星期五起暴发雪崩、土崩和洪灾，累计积雪量更是超过过去十年，任何一个完整冬季的总降雪量。这个月的降雨量也创下半个世纪以来的新高。多个村落因交通中断同外界隔绝。
-
-查谟和克什米尔首席部长说，恶劣天气导致电供几乎全面瘫痪，当局已加紧清除积雪和抢修电力，预计高海拔地区的降雪，可能会持续到星期一。
-
-而在邻国马来西亚，半岛东海岸则是暴雨成灾，登嘉楼州、吉兰丹州和彭亨州，有超过6000人受灾，当地政府已开放超过40个临时疏散中心安顿灾民。
-
-在另一边的南美洲秘鲁，连日暴雨导致北部皮乌拉地区一段公路坍塌，交通往来因此中断，皮乌拉河河水泛滥也导致至少30户民宅被淹。
-
-灾民控诉家园已完全被水淹没，但当局完全没有应对措施，让居民感到被遗弃。秘鲁气象局警告，恶劣天气将持续到当地时间星期一。
-
-而在白雪皑皑的法国阿尔卑斯山区则是吸引大批滑雪爱好者，齐聚位于格勒诺布尔附近的滑雪胜地，享受滑雪的乐趣。
-
-標籤：暴雪、snowfall、下落不明、雪崩、克什米尔
-
-
----
-### 泽连斯基：俄军圣诞停火后即恢复空袭 新年前恐发动大规模袭击
-
-*2026-12-28 14:44｜8world*
-
-摘要：泽连斯基说，圣诞节停火结束后，俄罗斯几乎立即恢复空袭，并警告俄军可能在新年前发动大规模袭击。
-
-基辅住宅遭无人机攻击，1人死亡、2人受伤；南部城市一名孕妇也在袭击中身亡。
-
-乌克兰首次以自主研发导弹袭击俄罗斯布良斯克州一座导弹电子元件工厂；俄方称袭击造成4人受伤。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-乌克兰总统泽连斯基表示，俄罗斯在圣诞节停火结束后，几乎立刻恢复对乌克兰的空袭，并警告俄军可能在新年前发动大规模袭击。在这同时，波兰和芬兰也先后证实，俄军侵犯两国领空。
-
-在乌克兰首都基辅，俄罗斯无人机攻击一栋五层楼住宅，造成一人死亡、两人受伤。南部城市也有一名孕妇在袭击中身亡。基辅至少3000栋民宅，在严寒中失去暖气供应。俄罗斯国防部证实，俄军在停火结束后恢复军事行动。
-
-乌克兰总统泽连斯基再次指责俄罗斯无意寻求和平，基辅同时展开反击行动，并首次以自主研发的导弹，袭击俄罗斯布良斯克州，一家生产导弹电子元件的工厂。布良斯克州州长说，乌军的袭击造成四人受伤，超过160栋民宅以及多所学校和幼儿园受损。俄罗斯国防部则表示，俄军在境内八个地区，克里米亚半岛和黑海上空，击落153架乌克兰无人机。
-
-標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
 
 
 ---
@@ -317,120 +501,6 @@ Axios的报道称，特朗普质疑“为什么美国要挑起同中国的战争
 随着各国的调查工作持续进行，肃毒局也将在需要时继续为海外执法伙伴提供协助。
 
 標籤：缉毒、跨国贩毒集团、大麻、Central Narcotics Bureau、drugs、united kingdom、Thailand
-
-
----
-### 疑不满在女儿身边换垃圾袋 台男子向麦当劳员工泼饮料
-
-*2026-12-28 14:05｜8world*
-
-摘要：新北市土城区一间麦当劳27日发生顾客与员工冲突，男顾客疑不满员工在女儿旁更换垃圾袋，拿饮料泼洒员工。
-
-餐厅主管事后向顾客道歉并补送饮料，引发网民批评；麦当劳称已关心员工，并可提供心理支持和法律咨询。
-
-被泼饮料的员工预计28日晚到警局提告公然侮辱；一名律师表示愿免费提供法律协助。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_at_2.04.42_pm.png%3Fitok%3DnZ2dSOnQ&q=75"></div>
-
-餐厅主管出面道歉，男顾客没消气，仍持续大骂。（图：ETtoday新闻云）
-
-台湾新北市一间麦当劳，发生顾客与员工的冲突！一名男顾客疑似不满员工在女儿旁边更换垃圾袋，情绪失控，竟拿桌上饮料泼洒员工。
-
-事件发生后，餐厅主管即刻出面向顾客道歉，并补上饮料，却引发舆论挞伐。被泼饮料的员工预计今晚（28日）将到警局报案提告。
-
-据台湾媒体ETtoday新闻云报道，这起事件发生在昨天（27日），地点在新北市土城区的一间麦当劳。
-
-报道说，整个事件被一名网民拍下，并分享到Threads上。网民表示，该男顾客因不满餐厅的一名男员工，在他女儿身边更换垃圾袋，情绪失控拿了桌上饮料泼向员工。
-
-事件发生后，地上一片狼藉，餐厅主管则出面边道歉，边动手收拾善后，承诺加强教育训练。此外，还补送饮料。
-
-但男顾客没消气，仍持续大骂表示：“两个垃圾桶都给我在这边弄”、“这不是教育训练的问题，这是工作态度的问题”。
-
-针对此事，麦当劳表示，事发后餐厅经理已了解情况，并且关心同仁，安排相应处理，并在有需要时，提供心理支持，法律咨询等协助。
-
-一名律师在看了影片后，则在Facebook发文力挺员工。他说：“这位先生，位子是你自己选的，工作是人家应该做的。一位基层员工，做自己该做的事，是怎么了吗？麦当劳经理也是莫名其妙，自己家的员工被客人泼洒饮料，还要向对方道歉？”
-
-他补充说：“人家也是人生父母养，可以这样被你公开羞辱吗？员工如果需要法律协助，尽管来找我，我免费帮你提告”。
-
-对于经理道歉这一举动，也引发网民痛批与热议，“主管为难跟道歉是一回事，但泼可乐在人家身上，主管就应该要帮忙报警，不然只会让这样的人越来越嚣张，而且又给小孩做了非常不应该的示范”。
-
-据报道，该名被泼洒饮料的员工，预计将在今天（28日）晚上，前往警局提告公然侮辱。
-
-標籤：麦当劳、垃圾袋、泼水、侮辱、台湾新北市
-
-
----
-### 马国元首御准所有正副部长重返内阁 同意小幅改组
-
-*2026-12-28 13:48｜8world*
-
-摘要：马来西亚国家元首苏丹依布拉欣御准所有正副部长重返内阁，并同意首相安华小幅改组内阁。
-
-国家元首谕令联邦政府维持现状，直到首相在国会任期届满前建议解散国会。
-
-苏丹依布拉欣警告，今后不会理会政党政治游说，觐见安排仅限国家行政事务。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F981281518_4660396500867834_6303584689683383614_n.jpg%3Fitok%3DaMuqUcIV&q=75"></div>
-
-2026年12月28日，马来西亚首相安华上午觐见国家元首苏丹依布拉欣。（图：Facebook/Sultan Ibrahim Sultan Iskandar﻿）
-
-马来西亚国家元首苏丹依布拉欣御准所有正副部长重返内阁履行职务，并同意首相安华提出的小幅内阁改组建议。
-
-马国媒体报道，国家王宫发文告说，苏丹依布拉欣在新山接见安华后，作出这项决定。国家元首也谕令，联邦政府维持现状，直到首相在国会任期届满前，提出解散国会的建议。与此同时，苏丹依布拉欣严厉警告，今后不会理会任何涉及政党政治事务的游说，觐见国家元首的安排也仅限于国家行政事务。他强调，各方应继续履行职责，以维护人民利益和国家稳定。
-
-標籤：马国国阵退出团结政府、Malaysia、马来西亚、安华、Anwar
-
-
----
-### 18岁中国留学生坠假绑架骗局 父母遭勒索约600万新元
-
-*2026-12-28 12:12｜8world*
-
-摘要：一名18岁中国留学生坠入假警察骗局，被诱骗拍摄遭捆绑殴打视频；父母遭勒索1亿5000万泰铢，泰国警方25日在曼谷酒店救出他。
-
-诈骗分子冒充警察，指学生银行账户涉诈骗及洗钱，先要求支付200万港元保释金，再诱导他辗转到越南、柬埔寨和泰国。
-
-涉嫌拍摄视频的44岁中国男子被撤销泰国居留许可并移交处理；学生则因非法入境及非法居留被控，警方将扩大调查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/thailand.jpg?w=800&ssl=1&quality=75"></div>
-
-泰国警方在曼谷一家酒店救出误坠假绑架骗局的中国留学生。（图：The Thaiger）
-
-一名18岁中国留学生误坠假警察骗局，被诱骗拍摄遭捆绑和殴打的视频，父母遭勒索1亿5000万泰铢（约600万新元）。泰国警方最终在曼谷一家酒店将他救出。
-
-泰国媒体《The Thaiger》报道，这名王姓留学生的父母曾收到儿子遭捆绑和殴打的视频，并被要求支付巨额赎金后，继而向中国驻泰国大使馆警务人员求助。
-
-警方锁定一名涉嫌拍摄视频的44岁凌姓中国男子，并追踪至曼谷拉甲邦（Lat Krabang）一家酒店，于上周五（25日）晚上7点左右，在另一间客房内找到王姓学生。
-
-王姓学生透露，他在香港求学期间，接获冒充警察的诈骗分子联系，对方声称他的银行账户涉及诈骗及洗钱活动，要求他支付200万港元（约33万新元）作为保释金。
-
-他随后按照对方指示前往越南拍摄一家银行的照片，以协助结案，却被告知案件资料已经外泄。
-
-诈骗分子接着指示他前往泰国，他辗转途经柬埔寨，从泰国尖竹汶府蓬南隆县（Pong Nam Ron）入境，并入住有关酒店。
-
-王姓学生说，凌姓男子冒充中国警察，要求他配合拍摄视频。
-
-他当时误以为视频旨在警示人们，电信诈骗集团成员可能遭受的酷刑及殴打，因此同意参与拍摄。
-
-警方从王姓学生处查获一部手机、约10米长的尼龙绳及胶带，并从凌姓男子处查获三部手机、一把玩具枪及一张警务辅助人员证件。
-
-调查发现，凌姓男子于本月17日经曼谷素万那普机场入境泰国。泰国移民警察已撤销他的居留许可，并将他移交其他部门处理。
-
-王姓学生则因非法入境及非法居留被控，并被移交调查人员处理。警方将进一步扩大调查范围。
-
-標籤：Thailand、china 中国、留学生、电信诈骗、勒索费
 
 
 ---
@@ -672,265 +742,107 @@ Axios的报道称，特朗普质疑“为什么美国要挑起同中国的战争
 
 
 ---
-### 我国明年接任亚细安国防部长会议主席国 分析：维持对话和防务合作是关键
+### 马国拟为每日往返新柔通勤的马国人 推出RTS月票
 
-*2026-12-28 09:56｜8world*
+*2026-12-28 14:54｜8world*
 
-摘要：我国将于2027年接任亚细安国防部长会议轮值主席国，届时面对的地缘政治环境将与九年前我国上一次担任主席国时截然不同。
+摘要：马来西亚政府考虑为每天搭新柔地铁往返新山和新加坡工作的马国民众推出月票，减轻交通费负担。
 
-学者指出，美中竞争加剧、亚细安内部存在分歧，以及美国提出的新防务合作框架，都可能成为我国面对的考验。
+交通部将向内阁提呈建议，回应公众对新柔地铁近期公布票价的意见。
 
-学者指出，衡量我国主席国任期的成效，或许不在于推出多少新防务倡议，而在于能否确保各国在政治局势紧张的情况下，继续保持对话和开展务实防务合作。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_095218.png%3Fitok%3DOoe6CNo_&q=75"></div>
-
-新加坡国防部长陈振声（右）10月29日在亚细安国防部长会议主席职务交接仪式上，从菲律宾防长特奥多罗手中接过2027年亚细安国防部长会议主席职务。（图：新加坡国防部）
-
-我国明年将出任亚细安轮值主席国，并担任亚细安国防部长会议（ADMM）轮值主席国。受访学者指出，同2018年我国上一次担任主席国时相比，如今的地缘政治环境更具挑战性。美中竞争加剧、南中国海对峙事件更加频繁，加上亚细安内部存在分歧，都使区域防务合作变得更加复杂。
-
-接受亚洲新闻台CNA访问的学者指出，在这更具挑战的背景下，衡量我国防长会议主席国任期是否成功的标准或许已经改变，不一定在于推出多少新倡议，而是能否确保各国在政治局势紧张的情况下，继续保持对话，并推动务实的防务合作。
-
-我国2018年担任主席国期间，促成区域首套预防军机空中相遇事故的多边指导原则等，以及亚细安同中国首次举行联合海上军演，并首次就亚细安同美国举行联合海上军演达成协议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_095500.png%3Fitok%3DMsBsNDUA&q=75"></div>
-
-我国前国防部长黄永宏2018年出席亚细安国防部长会议非正式会议期间，在早餐会上向各国防长发表讲话。（图：新加坡国防部）
-
-南洋理工大学拉惹勒南国际研究院（RSIS）的助理教授Sarah Teo指出，我国面对的最大挑战，是避免地缘政治和双边关系紧张局势波及亚细安防长会议及亚细安防长扩大会议（ADMM-Plus）。
-
-她指出，除了美中竞争，中国同个别亚细安成员国的关系也可能产生影响。而亚细安内部的缅甸问题，以及泰国和柬埔寨的边境争端，也使区域合作变得更加复杂。
-
-同个研究院的研究员Muhammad Faizal Abdul Rahman则指出，南中国海持续发生的事件，将继续考验亚细安的凝聚力，以及亚细安同外部大国的关系。
-
-Sarah Teo表示：“鉴于这些情况，新加坡面临的挑战，与其说是解决这些分歧（这并不现实），不如说是妥善管控这些分歧，确保它们不会阻碍对话和务实防务合作的持续进行。”
-
-美国今年10月提出建立新的亚细安-美国防务合作框架，也可能成为我国担任主席国初期面对的一项考验。
-
-我国国防部上个月表示，期待协助推动这项建议。“我国将同美国及其他亚细安成员国制定互惠互利的合作框架，让各方携手应对共同面对的挑战和关切的问题。”
-
-不过，新加坡尤索夫伊萨东南亚研究院亚细安研究中心高级研究员兼协调员林薇伶指出，亚细安成员国同美中两国的关系各异，要就新框架达成共识可能并不容易。
-
-Faizal认为，部分成员国可能担心，框架中的倡议会被视为亚细安在区域层面更加靠拢美国，进而引起中国不满。
-
-学者认为，尽管各国存在分歧，我国仍可在人道援助、海事安全、网络安全和能力建设等争议较少的领域，加强区域合作。
-
-Faizal指出，我国可制定新的概念文件，为区域应对新兴议题提供更明确的方向，包括在军事领域负责任地使用人工智能。
-
-Sarah Teo指出，衡量我国主席国任期是否成功的其中一个标准，是确保亚细安国防部长扩大会议的19个参与国继续致力于各层级的对话，同时确保专家工作组及其推动的务实防务合作持续运作。
-
-“如果我国能够协助维持这些合作，并推动合作取得进展，让未来的主席国能够延续这一势头，就可算是一项显著成果。”
-
-標籤：亚细安国防部长会议、亚细安、亚细安轮值主席国、地缘政治、加强防务合作
-
-
----
-### 大通旅游发警告 吁顾客勿打开WhatsApp可疑附件
-
-*2026-12-28 08:29｜8world*
-
-摘要：大通旅游提醒公众，来自旅行社或其员工WhatsApp号码的可疑信息可能附有恶意程序。
-
-旅行社呼吁顾客不要回复可疑信息或打开相关附件。
-
-大通旅游正积极处理有关问题，《8视界新闻网》已向公司询问详情。
+月票详情须经内阁讨论批准；票价由马新合资营运公司制定，并须兼顾双边协议和长期财务可持续性。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fctc_travel_security_alert.jpg%3Fitok%3DY5s9UDJ6&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2Frts11.jpeg%3Fitok%3DskKn81xM&q=75"></div><p align="center"><em>（图：CNA/Lim Li Ting）</em></p>
 
-大通旅游提醒公众，切勿打开WhatsApp上可能含有恶意程序的可疑附件。（图：Facebook/大通旅游）
+马来西亚政府正考虑为每天乘搭新柔地铁系统（RTS Link）往返新山和新加坡工作的马国民众推出月票，以减轻他们的交通费用负担。
 
-本地旅行社大通旅游（CTC Travel）提醒公众，如果收到来自旅行社或其员工WhatsApp号码的可疑信息，切勿打开相关附件。这些附件可能含有恶意程序。
+据马来西亚《马来邮报》报道，马国交通部长陆兆福今天（28日）发表文告说，交通部正准备向内阁提呈相关建议，以回应公众对新柔地铁近期公布的票价所提出的意见。
 
-大通旅游在Facebook发文说，目前即时通信平台WhatsApp上出现这类可疑信息，呼吁顾客提高警惕，不要回复信息，也不要打开或点击相关附件和文件。
+他说，政府了解每天往返新山和新加坡工作的马国民众，对交通费用的担忧。
 
-根据旅行社附上的图片，可疑附件的名称含有“Travel Agency Latest Deals”（旅行社最新优惠）字样，文件格式为iso。
+“交通部认识到，确保这项服务的票价合理，并让马国民众负担得起，是非常重要的。”
 
-警方上个月曾发文告提醒公众 ，提防一种新型恶意软件骗局。骗子会利用被盗用的WhatsApp账号向受害者发送恶意文件，诱骗他们在电脑上打开。如果受害者使用WhatsApp桌面版或网页版，恶意文件就会直接下载到电脑，骗徒借此窃取他们的个人资料，甚至还盗用他们的账号，向更多人散播恶意软件。
+陆兆福表示，月票计划的具体详情，仍须经过内阁讨论和批准，之后才会进一步公布。
 
-大通旅游表示，如果收到这类有附件的信息，应立即退出网页版的WhatsApp, 并在WhatsApp上退出所有不知名的设备连结，同时删除可疑信息。
+他也解释，新柔地铁的票价结构由马新双方共同成立的合资营运公司RTS Operations制定，并须遵守两国就项目签署的双边协议。
 
-如果已经打开有关附件，应立即通知WhatsApp通讯录的联系人提高警惕，以免他们受到影响。
+他说，指定票价时也必须考虑项目长期营运及财务方面的可持续性。
 
-公司表示，目前正积极处理这个问题，并感谢顾客的理解和耐心。
-
-《8视界新闻网》已向大通旅游发出询问，了解更多详情。
-
-大通旅游上个月也曾发出警告 ，指有骗子冒充旅行社，以优惠价格推出专为乐龄人士设计的旅游配套行骗。
-
-標籤：大通旅游、CTC Travel、恶意程序、malicious attachments、WhatsApp
+標籤：马来西亚、Malaysia、RTS Link、新柔地铁、新柔地铁系统
 
 
 ---
-### 回顾2026年：从生活变化到社会议题 一览本地十大新闻
+### 马国元首御准所有正副部长重返内阁 同意小幅改组
 
-*2026-12-21 17:21｜8world*
+*2026-12-28 13:48｜8world*
 
-摘要：《8视界新闻网》回顾2026年十大新闻，涵盖政治风波、民生压力、公共安全、环境和网安事件。
+摘要：马来西亚国家元首苏丹依布拉欣御准所有正副部长重返内阁，并同意首相安华小幅改组内阁。
 
-重大国内事件包括毕丹星被撤反对党领袖职、生育率降至0.87新低、部长薪金调整，以及费绍尔辞去政务官和议员职务。
+国家元首谕令联邦政府维持现状，直到首相在国会任期届满前建议解散国会。
 
-民生与安全议题则包括饮料瓶罐退费制全面实施、中东冲突推高成本、烟霾恶化、网安事故频发，以及CTE巴士连撞多车案。
+苏丹依布拉欣警告，今后不会理会政党政治游说，觐见安排仅限国家行政事务。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/download_5.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>2026年十大新闻回顾。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F981281518_4660396500867834_6303584689683383614_n.jpg%3Fitok%3DaMuqUcIV&q=75"></div>
 
-2026年已来到尾声，过去一年里，有些新措施改变了我们的生活，有些突发事件牵动人心，还有一些看似寻常的小事，竟演变成全民热议的话题。
+2026年12月28日，马来西亚首相安华上午觐见国家元首苏丹依布拉欣。（图：Facebook/Sultan Ibrahim Sultan Iskandar﻿）
 
-这一年，哪些事件让你震惊、感慨或深有共鸣？就让《8视界新闻网》顺着日历带您回顾2026年，看看十大新闻中，哪一则让您最有感。
+马来西亚国家元首苏丹依布拉欣御准所有正副部长重返内阁履行职务，并同意首相安华提出的小幅内阁改组建议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%286%29.png%3Fitok%3DjczFY8bM&q=75"></div><p align="center"><em>图：CNA/Raydza Rahman</em></p>
+马国媒体报道，国家王宫发文告说，苏丹依布拉欣在新山接见安华后，作出这项决定。国家元首也谕令，联邦政府维持现状，直到首相在国会任期届满前，提出解散国会的建议。与此同时，苏丹依布拉欣严厉警告，今后不会理会任何涉及政党政治事务的游说，觐见国家元首的安排也仅限于国家行政事务。他强调，各方应继续履行职责，以维护人民利益和国家稳定。
 
-工人党秘书长毕丹星因向国会特权委员会撒谎被判罪名成立，上诉也遭驳回。国会1月14日经过三个多小时的辩论后通过动议，认为毕丹星已不适合继续担任反对党领，黄循财总理隔天宣布撤除他的职务。
+標籤：马国国阵退出团结政府、Malaysia、马来西亚、安华、Anwar
 
-总理邀请工人党另行提名符合条件的议员接任，但工人党认为，反对党领袖通常应由最大反对党的领导人担任，或由该党自行决定，因此拒绝另提人选。政府接受工人党的决定，反对党领袖一职继续悬空。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fparl_dissent_recorded.png%3Fitok%3Dk3EzygLa&q=75"></div><p align="center"><em>国会通过动议 表决毕丹星不适合继续当反对党领袖</em></p>
+---
+### 18岁中国留学生坠假绑架骗局 父母遭勒索约600万新元
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fscreenshot_2026-01-14_143803.png%3Fitok%3DOLyQhvnI&q=75"></div><p align="center"><em>总理即刻撤除毕丹星反对党领袖一职 工人党可提名另一名议员接任</em></p>
+*2026-12-28 12:12｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F16%2F516984113_24885603501029565_7589238957955962692_n.jpg%3Fitok%3DexyB03Lc&q=75"></div><p align="center"><em>回拒黄总理邀请 工人党：不提名议员接任国会反对党领袖</em></p>
+摘要：一名18岁中国留学生坠入假警察骗局，被诱骗拍摄遭捆绑殴打视频；父母遭勒索1亿5000万泰铢，泰国警方25日在曼谷酒店救出他。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F05%2Fscreenshot_2025-09-05_at_10.00.12_pm.png%3Fitok%3DlRVY390N&q=75"></div><p align="center"><em>接受工人党不提名决定 政府：国会反对党领袖一职将悬空</em></p>
+诈骗分子冒充警察，指学生银行账户涉诈骗及洗钱，先要求支付200万港元保释金，再诱导他辗转到越南、柬埔寨和泰国。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%283%29.png%3Fitok%3DJPZbAky8&q=75"></div><p align="center"><em>图：iStock</em></p>
+涉嫌拍摄视频的44岁中国男子被撤销泰国居留许可并移交处理；学生则因非法入境及非法居留被控，警方将扩大调查。
 
-我国少子化问题进一步加剧。政府2月公布的数据显示，2025年整体生育率从前一年的0.97降至0.87，创下有记录以来的新低，公民新生儿人数也只有约2万7500人。
+本摘要由AI辅助生成，仅供参考
 
-面对生育率持续下降和人口老龄化的双重挑战，政府成立跨部门工作组，从政策、职场文化、社会观念及社区支持等层面探讨改善婚育环境，并广泛征询国人意见，包括探讨如何让年轻人更有信心组织家庭、养儿育女。
+---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F26%2Fistock-669538080.jpg%3Fitok%3D0bO7-qGc&q=75"></div><p align="center"><em>我国2025年整体生育率跌至0.87 再创历史新低</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fthailand.jpg%3Fitok%3DaRou1CY7&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F15%2Fistock-1323431279.jpg%3Fitok%3Dls-VM-kN&q=75"></div><p align="center"><em>婚育观需要重塑 政府成立跨机构工作组探讨婚育课题</em></p>
+泰国警方在曼谷一家酒店救出误坠假绑架骗局的中国留学生。（图：The Thaiger）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F29%2Fjem_0261.jpg%3Fitok%3DCuNXIx7Q&q=75"></div><p align="center"><em>政府成立跨部门工作组重塑婚育观念 从政策和社会层面协助国人</em></p>
+一名18岁中国留学生误坠假警察骗局，被诱骗拍摄遭捆绑和殴打的视频，父母遭勒索1亿5000万泰铢（约600万新元）。泰国警方最终在曼谷一家酒店将他救出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F23%2Findranee_at_redas_mid-autumn_luncheon.jpg%3Fitok%3DF5jq_g2s&q=75"></div><p align="center"><em>英兰妮：发展商在项目中纳入更多亲家庭空间</em></p>
+泰国媒体《The Thaiger》报道，这名王姓留学生的父母曾收到儿子遭捆绑和殴打的视频，并被要求支付巨额赎金后，继而向中国驻泰国大使馆警务人员求助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%288%29.png%3Fitok%3DJ8KIfKyk&q=75"></div><p align="center"><em>图：CNA/Wallace Woon</em></p>
+警方锁定一名涉嫌拍摄视频的44岁凌姓中国男子，并追踪至曼谷拉甲邦（Lat Krabang）一家酒店，于上周五（25日）晚上7点左右，在另一间客房内找到王姓学生。
 
-喝完饮料后，别急着把空瓶罐丢掉！我国4月开始启动饮料瓶罐退费制的过渡期，并在10月开始全面实施。消费者购买符合条件的饮料时须支付0.10元押金，再通过指定回收点取回押金。
+王姓学生透露，他在香港求学期间，接获冒充警察的诈骗分子联系，对方声称他的银行账户涉及诈骗及洗钱活动，要求他支付200万港元（约33万新元）作为保释金。
 
-从商家误收押金、消费者辨认标签，到回收机故障及周边卫生问题，新制度推行过程中面对不少挑战。当局也根据反馈陆续改善退款和回收安排。截至10月底，全岛已回收超过1亿个饮料瓶罐，环保逐渐成为更多民众的日常习惯，但有关舆论声浪依然未有停歇。
+他随后按照对方指示前往越南拍摄一家银行的照片，以协助结案，却被告知案件资料已经外泄。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F19%2Fscreenshot_2026-03-19_171924.png%3Fitok%3DJsnSgYbB&q=75"></div><p align="center"><em>饮料瓶罐退费制今起全面实施 推数码退款平台改善体验</em></p>
+诈骗分子接着指示他前往泰国，他辗转途经柬埔寨，从泰国尖竹汶府蓬南隆县（Pong Nam Ron）入境，并入住有关酒店。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F27%2Fjb_bcrs.jpg%3Fitok%3DXHq6ZITJ&q=75"></div><p align="center"><em>新山饮料瓶本地竟能退费? BCRS：国际条码已注册</em></p>
+王姓学生说，凌姓男子冒充中国警察，要求他配合拍摄视频。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2Fcan.jpeg%3Fitok%3Dxv_9CFOj&q=75"></div><p align="center"><em>男子疑重复扫描同个瓶罐换押金 BCRS：已调整回收机设置</em></p>
+他当时误以为视频旨在警示人们，电信诈骗集团成员可能遭受的酷刑及殴打，因此同意参与拍摄。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F08%2Fdesign_untitled_26.png%3Fitok%3DVJlALP9x&q=75"></div><p align="center"><em>民众投诉饮料瓶罐回收机肮脏有异味 BCRS：会加强清洁工作</em></p>
+警方从王姓学生处查获一部手机、约10米长的尼龙绳及胶带，并从凌姓男子处查获三部手机、一把玩具枪及一张警务辅助人员证件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%281%29.png%3Fitok%3DZ5bJEeYT&q=75"></div>
+调查发现，凌姓男子于本月17日经曼谷素万那普机场入境泰国。泰国移民警察已撤销他的居留许可，并将他移交其他部门处理。
 
-远在中东的战事，也让新加坡人感受到冲击。国际能源价格显著波动，推高商品运输和生产成本，家庭日常开销及企业营运成本也面对上涨压力。
+王姓学生则因非法入境及非法居留被控，并被移交调查人员处理。警方将进一步扩大调查范围。
 
-政府4月宣布在原有财政预算案措施之外，额外投入近10亿元提供援助，并提前半年发放500元邻里购物券，同时提高生活费特别补助金额。随着国际能源市场之后持续动荡，政府再推出第二轮援助措施，为家庭提供更多购物券及水电费回扣。两轮援助总额接近20亿元，以缓解外部冲突给本地民生和企业带来的压力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F21%2Fwhatsapp_image_2023-09-21_at_4.59.26_pm.jpeg%3Fitok%3Dhd-yiFbt&q=75"></div><p align="center"><em>政府额外投入近10亿元援助 确保国人无需独自承受重担</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F02%2F2026-01-02_17h23_13.png%3Fitok%3DOS1jXOaG&q=75"></div><p align="center"><em>政府将提前半年 在6月发放500元邻里购物券</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F02%2Fistock-535482426.jpg%3Fitok%3DwP4UMkJO&q=75"></div><p align="center"><em>中东局势推高小贩运营成本 冀政府提供更多支持</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F29%2Fgrab_20260729_170505_1.jpg%3Fitok%3Dg9wEg1vk&q=75"></div><p align="center"><em>政府再推9亿元援助配套 明年1月发300元邻里购物券</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%285%29.png%3Fitok%3DBjpXA5xG&q=75"></div><p align="center"><em>图：CNA/Syamil Sapari</em></p>
-
-拥有20年公共服务经验的费绍尔副教授，7月因与一名女公众互动失当，宣布退出政坛，辞去主管回教事务代部长兼内政部高级政务部长、国会议员等职务，并退出人民行动党，消息一出瞬间引起了极大关注。
-
-事件源于总理公署接获一名女公众的电邮。双方曾互相指控对方骚扰，不过警方调查并征询总检察署意见后，认定两人均未构成刑事犯罪。费绍尔承认自己判断失当，未能及早划清界限。黄循财总理接受他的辞呈，并感谢他愿意承担责任。事件也引起各界对政治职务者个人操守及行为标准的关注。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F20%2Fscreenshot_2026-07-20_123715.jpg%3Fitok%3DqHtGbgls&q=75"></div><p align="center"><em>费绍尔因同女公众互动失当提出辞呈</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F20%2F673431695_1495907708571682_3380137402408129656_n.jpg%3Fitok%3DsUl6ymUc&q=75"></div><p align="center"><em>费绍尔副教授：判断失当 将把时间和精力投入家庭</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F20%2F668232251_1486226999539753_4485285008623313132_n.jpg%3Fitok%3D9bmtOTJf&q=75"></div><p align="center"><em>费绍尔行为失当辞去所有政治职务 黄总理：难过但感谢他勇于负责</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F24%2Fcapture_0_5.png%3Fitok%3Dgntym0BK&q=75"></div><p align="center"><em>费绍尔正与国大商讨 重返学术界相关安排</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%282%29.png%3Fitok%3D1LX-t_eP&q=75"></div>
-
-中国广西9月传出52名新加坡公民因涉嫌参与传销活动及相关违法行为被捕的消息，相信是我国公民在海外单次执法行动中被捕人数最多的一次。我国外交部提供领事援助，警方也与中国当局联系，了解案件情况。
-
-事件让存在近20年的广西传销骗局再次受到关注。涉案投资计划相信与所谓的“1040阳光工程”有关，这类骗局往往以高额回报及政府秘密项目为诱饵，吸引投资者投入资金和招募新人。有关当局及投资者协会也提醒国人，切勿轻信来历不明的海外投资机会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F04%2Fchatgpt_image_sep_4_2026_12_52_54_pm.png%3Fitok%3DcE5I8bLB&q=75"></div><p align="center"><em>52新加坡人广西被捕 相信为海外单次被捕人数最多的一次</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2Fscam_0.jpg%3Fitok%3DbdM9XgjL&q=75"></div><p align="center"><em>【一文看懂】广西传销为何近20年屡禁不止？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F05%2Fistock-915806412.jpg%3Fitok%3DvAa6BB7m&q=75"></div><p align="center"><em>52名新加坡人广西被捕 证券投资者协会：切勿参与金字塔式投资安排</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F04%2Fchatgpt_image_sep_4_2026_06_50_48_pm.png%3Fitok%3D4RMbhPBg&q=75"></div><p align="center"><em>“他们不会比我笨”一度怀疑自己判断 国人亲述赴中国广西险坠骗局经历</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Flawrence_wong_cna_izzah_imran.png%3Fitok%3DqB1Osce1&q=75"></div><p align="center"><em>图：CNA/Izzah Imran</em></p>
-
-沿用15年的政治薪金参照基准迎来调整。独立检讨委员会9月公布报告，建议将初级部长的参照年薪从110万元提高至180万元，国会议员津贴也相应调高。政府接受有关建议，但决定分阶段落实政务官薪金调整。
-
-现任政务官从10月15日起获得一次性最高9%的加薪，往后再根据个人表现和所承担的职责逐年调整。总理黄循财也宣布，未来五年将把个人加薪所得捐作慈善用途。如何在吸引政治人才、维持公共服务素质及合理使用公共资金之间取得平衡，成为这次薪金检讨的讨论重点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-620709300.jpg%3Fitok%3D2kl5qNJi&q=75"></div><p align="center"><em>独立委员会政治薪金检讨报告出炉 政府接受六大建议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F08%2Fgrab_20260908_123048_1831.jpg%3Fitok%3DNHjrR4lw&q=75"></div><p align="center"><em>总理：部长薪金逐年调整 现任政务官加薪最高9%</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F08%2Fgrab_20260908_131738_1791.jpg%3Fitok%3DzukwU3N1&q=75"></div><p align="center"><em>陈振声：若所有政务官获最高9%薪金调整 政府每年将多支付500万元</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2Fgrab_20260910_190200_1831.jpg%3Fitok%3D7E4aFpLr&q=75"></div><p align="center"><em>政府能以三个方式回应调薪建议 最终选择接受建议但逐步落实</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%284%29.png%3Fitok%3D-_6c3T7C&q=75"></div>
-
-烟霾卷土重来！我国遭遇2015年以来最严重的烟霾情况。10月中，西部地区的PM2.5更一度飙至非常不健康水平。空气质量持续处于不健康状态，民众的户外活动、健康及日常生活均受影响。政府相隔11年再次启动烟霾津贴计划，协助符合条件的国人减轻求医负担。
-
-国家环境局也援引《跨境烟霾污染法令》，向多家印尼企业及在我国注册的企业发出通知，要求采取防火措施或提供相关资料。政府随后提出修法，加重对违规企业的处罚，并扩大执法权限。跨境烟霾这个困扰区域多年的环境问题，再次受到关注。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F14%2Fwhatsapp_image_2026-10-14_at_2.05.22_pm.jpeg%3Fitok%3DfJModjIm&q=75"></div><p align="center"><em>2015年以来最严重！西部PM2.5飙到非常高水平</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F08%2Fhaze_8oct_orchard_road.jpg%3Fitok%3DjkG0HikS&q=75"></div><p align="center"><em>【一文看懂】烟霾来袭：谁有看诊津贴？何时派N95口罩？学校何时停课？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F20%2F8world-air-quality-20-10-2026-1920x1080_2.png%3Fitok%3DybcqxBQu&q=75"></div><p align="center"><em>烟霾情况略有恶化 全岛四个地区PSI进入不健康水平</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F1792131341-image.jpg%3Fitok%3DBnz84Rew&q=75"></div><p align="center"><em>总理：探讨与他国联合行动 从源头解决跨境烟霾问题</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%287%29.png%3Fitok%3DZGZEZNvo&q=75"></div>
-
-从金融、电信到零售和航空业，本地今年接连发生网络安全事故。网络安全局指出，9月以来每月平均接获的网安事故通报数量，是今年首八个月平均数量的三倍。樟宜机场集团12月也发生网安事故，导致约170万名乘客的护照资料外泄。
-
-随着不法分子利用人工智能加快寻找系统漏洞和发动攻击，个人资料外泄也可能让诈骗手法更加逼真。政府呼吁各机构加强网络安全防护，个人资料保护委员会也表明，将对未能妥善保护个人资料的机构采取更严厉的执法行动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F09%2Fcsa.jpeg%3Fitok%3DASDq9mFO&q=75"></div><p align="center"><em>网安局：近期数据外泄事件 料不是针对我国的协同攻击</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F03%2Fistock-2275428989.jpg%3Fitok%3DXroNhRnz&q=70"></div><p align="center"><em>樟宜机场发生网安事故 约170万乘客护照资料外泄</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F17%2Fistock-2035601113.jpg%3Fitok%3DkXE52X0R&q=75"></div><p align="center"><em>个资委：未妥善保护个资机构 将面对更严厉执法行动</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F31%2Fistock-2240286508.jpg%3Fitok%3DDhZqjdqs&q=75"></div><p align="center"><em>【一文看懂】个人资料外泄恐让骗术更逼真 如何识破骗局及保护自己？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimg_8711_still.jpg%3Fitok%3DMKrtfyLi&q=75"></div><p align="center"><em>（图：CNA/Alyssa Tan）</em></p>
-
-一辆私人巴士12月23日在中央快速公路（CTE）横冲直撞，造成45辆车受损，21人受伤送院，所幸伤者均无生命危险。警方为保障警员及公众安全，向涉事的40岁印度籍司机开枪，司机中枪送院后不治。
-
-警方初步调查发现，司机有精神疾病病史，目前没有证据显示事件涉及恐怖主义。涉事巴士公司向受影响人士致歉，并表示将全力配合调查。这起本地罕见的事件，除了引发伤者及车主的保险索赔问题，也掀起各界对公路安全、警方使用武力及紧急警报机制的讨论。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fayt_3713.jpg%3Fitok%3DVKi9cy48&q=75"></div><p align="center"><em>CTE巴士撞多车 警现场开多枪 40岁司机身亡</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimg_8711_still.jpg%3Fitok%3DIipRk0sA&q=75"></div><p align="center"><em>【一文看懂】巴士连撞多车事件时间线 来了解这两小时18分钟发生什么事</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fhero_image_-_2026-12-24t120500.302.jpg%3Fitok%3D1vK7ikgg&q=75"></div><p align="center"><em>巴士司机CTE连撞多车事件 所属公司致歉且配合调查</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fbus-rampage-1.jpg%3Fitok%3DzAifcLwx&q=75"></div><p align="center"><em>巴士撞多车事故受害车主 若没投保综合险 索赔有难度</em></p>
-
-更多内容，请浏览 《2026年度十大新闻》专页 。
-
-標籤：2026年十大新闻、2026 Top Ten News、毕丹星、生育率、饮料瓶罐退费制、援助措施、费绍尔、中国广西、政务官薪金调整、网络攻击
+標籤：Thailand、china 中国、留学生、电信诈骗、勒索费
 
 
 ---
@@ -1170,57 +1082,91 @@ Sarah Teo指出，衡量我国主席国任期是否成功的其中一个标准�
 
 
 ---
-### 安华明日觐见国家元首 强调部长委任及解散国会须遵宪
+### 美国加州锡克庙发生枪击案 六人送院治疗
 
-*2026-12-27 16:56｜8world*
+*2026-12-28 15:03｜8world*
 
-摘要：马来西亚首相安华将于28日觐见国家元首，提供建议并聆听谕令。
+美国加利福尼亚州一座锡克庙发生枪击事件，六人送院治疗。这起枪击案发生在美国时间星期天傍晚5点左右，地点是圣华金县（San Joaquin County）一座锡克庙，有一人被捕。当地警长办公室在社交媒体说，六人被送院接受治疗，目前伤势不详。加州候任州长贝塞拉在社交媒体发文，向受害者、他们的家属以及整个锡克教社群致以深切慰问，并表示，任何人都不应该需要在宗教场所担心个人安全。
 
-安华强调，委任部长和解散国会须按《联邦宪法》，由国家元首根据首相建议行使权力。
+摘要：美国加州圣华金县一座锡克庙星期天傍晚发生枪击，6人送院治疗。
 
-国阵主席阿末扎希说，国阵部长和副部长将重返联邦政府并保留职务；第16届全国大选最迟须于2027年6月举行。
+当地警长办公室说，伤者伤势不详；一人已被捕。
 
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_165458.png%3Fitok%3DZ2yv-Opd&q=75"></div>
-
-马来西亚首相安华明天将觐见国家元首。（图：东方日报/马国首相办公室提供）
-
-马来西亚首相安华表示，他将于明天（28日）觐见国家元首苏丹依布拉欣，提供建议并聆听谕令。他强调，委任部长及解散国会等事宜须遵循《联邦宪法》。马国《东方日报》报道，安华今天（27日）在Facebook发文指出，根据《联邦宪法》，委任部长及解散国会等事宜，须由国家元首根据首相的建议行使相关权力。较早前，后宣布，他本人及所有来自国阵的部长和副部长将遵从国家元首谕令，重返联邦政府，并保留原有职务，继续履行国家职责。阿末扎希也说，国阵将遵从国家元首的谕令，即马国第16届全国大选最迟须于2027年6月举行。
-
-標籤：马国国阵退出团结政府、安华、马来西亚、马国国家元首苏丹依布拉欣
-
-
----
-### 马警于第二通道柏伶收费站执法 扣108摩托车逮126人
-
-*2026-12-27 15:37｜8world*
-
-摘要：马来西亚警方在柔佛柏伶收费站执法，扣押108辆摩托车并逮捕126人。
-
-警方指该处是非法飙摩托车族聚集热点，涉及危险动作和噪音滋扰。
-
-落网者年龄17岁至30岁；警方另开出163张罚单，充公64辆涉违法改装等摩托车。
+加州候任州长贝塞拉慰问受害者及锡克教社群，称任何人不应在宗教场所担心安全。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_153508.png%3Fitok%3DDFiwzBeH&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150348.png%3Fitok%3DyRVrXaL_&q=75"></div>
 
-马来西亚警方在柔佛州马新第二通道的柏伶收费站展开执法行动，扣押108辆摩托车，并逮捕126名男女。（图：星洲网/马国警方提供）
+美国加利福尼亚州一座锡克庙发生枪击事件。（图：KCRA）
 
-马来西亚警方在柔佛州马新第二通道的柏伶收费站展开执法行动，扣押108辆摩托车，并逮捕126名男女。
+美国加利福尼亚州一座锡克庙发生枪击事件，六人送院治疗。
 
-马国媒体报道，依斯干达公主城警区主任拉丁发表文告指出，有关地点被鉴定为非法飙摩托车族聚集热点，他们甚至在那里做出危险动作和制造噪音。
+这起枪击案发生在美国时间星期天傍晚5点左右，地点是圣华金县（San Joaquin County）一座锡克庙，有一人被捕。
 
-落网的117名男子和9名女子，年龄介于17岁到30岁。
+当地警长办公室在社交媒体说，六人被送院接受治疗，目前伤势不详。
 
-拉丁也指出，警方一共开出163张罚单，同时充公64辆摩托车，这些车主的违法行为包括擅自改装排气管结构和车牌，违反交通规则等。
+加州候任州长贝塞拉在社交媒体发文，向受害者、他们的家属以及整个锡克教社群致以深切慰问，并表示，任何人都不应该需要在宗教场所担心个人安全。
 
-標籤：马来西亚、马新第二通道、柏伶收费站、摩托车、违反交通规则、非法改装、Singapore-Malaysia Second Link、Perling Toll Plaza
+標籤：枪击事件、送院治疗、hospitalized、加利福尼亚州
+
+
+---
+### 印控克什米尔遇十年最猛暴雪 至少九死多人失踪
+
+*2026-12-28 14:56｜8world*
+
+摘要：印控克什米尔遭遇十年来最猛烈暴雪，至少9人死亡，多人失踪。
+
+当地自上周五起发生雪崩、土崩和洪灾，多个村落交通中断，电供几乎全面瘫痪。
+
+马来西亚半岛东海岸暴雨逾6000人受灾；秘鲁北部暴雨冲毁公路、至少30户民宅被淹。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+印度控制的克什米尔地区，遭遇十年来最猛烈的暴雪，造成至少九人死亡，另外有多人下落不明。
+
+印控的克什米尔地区，自上星期五起暴发雪崩、土崩和洪灾，累计积雪量更是超过过去十年，任何一个完整冬季的总降雪量。这个月的降雨量也创下半个世纪以来的新高。多个村落因交通中断同外界隔绝。
+
+查谟和克什米尔首席部长说，恶劣天气导致电供几乎全面瘫痪，当局已加紧清除积雪和抢修电力，预计高海拔地区的降雪，可能会持续到星期一。
+
+而在邻国马来西亚，半岛东海岸则是暴雨成灾，登嘉楼州、吉兰丹州和彭亨州，有超过6000人受灾，当地政府已开放超过40个临时疏散中心安顿灾民。
+
+在另一边的南美洲秘鲁，连日暴雨导致北部皮乌拉地区一段公路坍塌，交通往来因此中断，皮乌拉河河水泛滥也导致至少30户民宅被淹。
+
+灾民控诉家园已完全被水淹没，但当局完全没有应对措施，让居民感到被遗弃。秘鲁气象局警告，恶劣天气将持续到当地时间星期一。
+
+而在白雪皑皑的法国阿尔卑斯山区则是吸引大批滑雪爱好者，齐聚位于格勒诺布尔附近的滑雪胜地，享受滑雪的乐趣。
+
+標籤：暴雪、snowfall、下落不明、雪崩、克什米尔
+
+
+---
+### 泽连斯基：俄军圣诞停火后即恢复空袭 新年前恐发动大规模袭击
+
+*2026-12-28 14:44｜8world*
+
+摘要：泽连斯基说，圣诞节停火结束后，俄罗斯几乎立即恢复空袭，并警告俄军可能在新年前发动大规模袭击。
+
+基辅住宅遭无人机攻击，1人死亡、2人受伤；南部城市一名孕妇也在袭击中身亡。
+
+乌克兰首次以自主研发导弹袭击俄罗斯布良斯克州一座导弹电子元件工厂；俄方称袭击造成4人受伤。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+乌克兰总统泽连斯基表示，俄罗斯在圣诞节停火结束后，几乎立刻恢复对乌克兰的空袭，并警告俄军可能在新年前发动大规模袭击。在这同时，波兰和芬兰也先后证实，俄军侵犯两国领空。
+
+在乌克兰首都基辅，俄罗斯无人机攻击一栋五层楼住宅，造成一人死亡、两人受伤。南部城市也有一名孕妇在袭击中身亡。基辅至少3000栋民宅，在严寒中失去暖气供应。俄罗斯国防部证实，俄军在停火结束后恢复军事行动。
+
+乌克兰总统泽连斯基再次指责俄罗斯无意寻求和平，基辅同时展开反击行动，并首次以自主研发的导弹，袭击俄罗斯布良斯克州，一家生产导弹电子元件的工厂。布良斯克州州长说，乌军的袭击造成四人受伤，超过160栋民宅以及多所学校和幼儿园受损。俄罗斯国防部则表示，俄军在境内八个地区，克里米亚半岛和黑海上空，击落153架乌克兰无人机。
+
+標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
 
 
 ---
@@ -1320,7 +1266,7 @@ Sarah Teo指出，衡量我国主席国任期是否成功的其中一个标准�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/screenshot_2026-12-28_123815.png?w=800&ssl=1&quality=60"></div><p align="center"><em>芬兰空军击落的飞行物。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_123815.png%3Fitok%3DA5ZmZdAL&q=60"></div><p align="center"><em>芬兰空军击落的飞行物。（图：路透社）</em></p>
 
 芬兰当局证实，，是一枚载有炸药的俄罗斯巡航导弹。
 
@@ -1368,115 +1314,47 @@ Sarah Teo指出，衡量我国主席国任期是否成功的其中一个标准�
 
 
 ---
-### 香港餐厅插队风波 美国百万粉丝网红：视频全属事先编排
+### 疑不满在女儿身边换垃圾袋 台男子向麦当劳员工泼饮料
 
-*2026-12-28 09:34｜林宝慧*
+*2026-12-28 14:05｜8world*
 
-摘要：美国网红阿里斯称，他在香港餐厅要求插队的视频是事先编排的讽刺短剧。
+摘要：新北市土城区一间麦当劳27日发生顾客与员工冲突，男顾客疑不满员工在女儿旁更换垃圾袋，拿饮料泼洒员工。
 
-他说内容旨在讽刺自以为享有特权的游客，争议也是其创作风格一部分。
+餐厅主管事后向顾客道歉并补送饮料，引发网民批评；麦当劳称已关心员工，并可提供心理支持和法律咨询。
 
-早前视频显示，他试图凭网红身份优先入座，被餐厅经理要求按顺序排队。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fus.jpg%3Fitok%3DVV513qo5&q=75"></div>
-
-美国百万粉丝网红阿里斯（右）称视频是事先编排的短剧。（图：香港文汇网）
-
-早前因在香港一家知名中餐厅要求插队而引发争议的美国百万粉丝网红阿里斯（Aris Yeager） 称，相关视频是一段事先编排好的短剧，旨在讽刺一些自以为享有特权的游客，一切只是为了娱乐。
-
-他在接受《8视界新闻网》访问时澄清，当时他与一名香港朋友到访餐厅，并事先告知对方，自己将扮演一名自命不凡的年轻人，而这也是他平时拍摄短视频时所扮演的角色。
-
-“看到这段视频引起这么多媒体报道，我觉得很有趣。”
-
-他指出，他只花了几分钟就拍完这段视频，大多数熟悉他品牌的人都知道，他的内容一向具有讽刺性质。
-
-针对视频引发的批评，阿里斯表示，部分网民显然没有理解视频的讽刺性质，但引发争议也是他创作内容的一部分。
-
-“我的内容本来就是要引发争议的，一切都只是轻松的玩笑。”
-
-他说，自己喜欢通过视频揭示一些社会现象，尤其是那些自以为享有特权的游客在当地的行为。
-
-阿里斯也表示，他非常享受在香港度过的时光，并很高兴有机会与当地粉丝交流，未来一定会再到香港。
-
-早前报道，阿里斯与女友到香港中环知名中餐厅卅二公馆（Mott 32）用餐时，发现店外有不少顾客排队等候，便试图凭借网红身份要求优先入座，却遭餐厅经理拒绝。
-
-根据网上流传的视频，餐厅经理要求阿里斯按顺序排队，并强调所有顾客都必须遵守排队规则，香港不允许插队。
-
-標籤：美国、social media influencers、网红、剧本、餐馆
-
-
----
-### 特朗普再促美联储降息 斥其为美国“最危险”敌人
-
-*2026-12-28 09:46｜8world*
-
-美国总统特朗普再次促请美国联邦储备局降息，并指联储局是美国“最危险”的敌人。特朗普在自家社交平台发文说，美国最大和最危险的敌人不是中国、俄罗斯或其他国家，而是美联储。他指责联储局摧毁美国的财富，阻碍过去两年建立起来的经济增长动力。他强调，美国的利率应该是全球最低的。联储局今年以通货膨胀持续为由，两次调高利率，最近一次是在这个月初，把利率调高到百分之4.25。特朗普自开始第二个总统任期以来，不断挑战联储局的独立性，包括试图撤换一名联储局理事，以及对前主席鲍威尔展开刑事调查。特朗普过去经常因为利率问题抨击鲍威尔，但至今还没有把矛头指向由他提名的现任主席沃什。
-
-摘要：美国总统特朗普再次要求联邦储备局降息，并称美联储是美国“最危险”的敌人。
-
-他指责美联储摧毁美国财富、阻碍经济增长，称美国利率应是全球最低。
-
-美联储今年因通胀持续两次加息，最近一次在本月初把利率调至4.25%。
+被泼饮料的员工预计28日晚到警局提告公然侮辱；一名律师表示愿免费提供法律协助。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F02%2Fscreenshot_2026-04-11_131535_1.png%3Fitok%3Dmc5xiz4s&q=75"></div><p align="center"><em>美国联邦储备局。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_at_2.04.42_pm.png%3Fitok%3DnZ2dSOnQ&q=75"></div>
 
-美国总统特朗普再次促请美国联邦储备局降息，并指联储局是美国“最危险”的敌人。
+餐厅主管出面道歉，男顾客没消气，仍持续大骂。（图：ETtoday新闻云）
 
-特朗普在自家社交平台发文说，美国最大和最危险的敌人不是中国、俄罗斯或其他国家，而是美联储。
+台湾新北市一间麦当劳，发生顾客与员工的冲突！一名男顾客疑似不满员工在女儿旁边更换垃圾袋，情绪失控，竟拿桌上饮料泼洒员工。
 
-他指责联储局摧毁美国的财富，阻碍过去两年建立起来的经济增长动力。他强调，美国的利率应该是全球最低的。
+事件发生后，餐厅主管即刻出面向顾客道歉，并补上饮料，却引发舆论挞伐。被泼饮料的员工预计今晚（28日）将到警局报案提告。
 
-联储局今年以通货膨胀持续为由，两次调高利率，最近一次是在这个月初，把利率调高到百分之4.25。
+据台湾媒体ETtoday新闻云报道，这起事件发生在昨天（27日），地点在新北市土城区的一间麦当劳。
 
-特朗普自开始第二个总统任期以来，不断挑战联储局的独立性，包括试图撤换一名联储局理事，以及对前主席鲍威尔展开刑事调查。
+报道说，整个事件被一名网民拍下，并分享到Threads上。网民表示，该男顾客因不满餐厅的一名男员工，在他女儿身边更换垃圾袋，情绪失控拿了桌上饮料泼向员工。
 
-特朗普过去经常因为利率问题抨击鲍威尔，但至今还没有把矛头指向由他提名的现任主席沃什。
+事件发生后，地上一片狼藉，餐厅主管则出面边道歉，边动手收拾善后，承诺加强教育训练。此外，还补送饮料。
 
-標籤：美国联邦储备局、特朗普、降息、美联储降息、FED
+但男顾客没消气，仍持续大骂表示：“两个垃圾桶都给我在这边弄”、“这不是教育训练的问题，这是工作态度的问题”。
 
+针对此事，麦当劳表示，事发后餐厅经理已了解情况，并且关心同仁，安排相应处理，并在有需要时，提供心理支持，法律咨询等协助。
 
----
-### 美媒：美军对伊朗开战初期 作战规划与通讯等存严重缺失
+一名律师在看了影片后，则在Facebook发文力挺员工。他说：“这位先生，位子是你自己选的，工作是人家应该做的。一位基层员工，做自己该做的事，是怎么了吗？麦当劳经理也是莫名其妙，自己家的员工被客人泼洒饮料，还要向对方道歉？”
 
-*2026-12-28 08:42｜8world*
+他补充说：“人家也是人生父母养，可以这样被你公开羞辱吗？员工如果需要法律协助，尽管来找我，我免费帮你提告”。
 
-摘要：据报道，美国空军秘密研究发现，美军在对伊朗开战初期的规划、目标锁定和通讯存在严重缺失。
+对于经理道歉这一举动，也引发网民痛批与热议，“主管为难跟道歉是一回事，但泼可乐在人家身上，主管就应该要帮忙报警，不然只会让这样的人越来越嚣张，而且又给小孩做了非常不应该的示范”。
 
-报告称，美军头40天弹药消耗为预估两倍；若与中国开战，可能需5到10年补足进攻性武器库存。
+据报道，该名被泼洒饮料的员工，预计将在今天（28日）晚上，前往警局提告公然侮辱。
 
-报告还指空军人手不足、伊朗防空系统较预期难摧毁，保密通讯瘫痪一度影响同阿拉伯盟友协调。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F21%2Fscreenshot_2026-07-21_094825.png%3Fitok%3DXAoIi4bQ&q=75"></div>
-
-美国军方。（图：X/ 美国家军事指挥中心）
-
-据报道，美国军队在对伊朗开战初期，在作战规划、锁定攻击目标和通讯等方面存在严重缺失。
-
-《纽约时报》报道，美国空军委托进行的一项秘密研究发现，如果不加以改善，美国在面对中国等实力更强的对手时，恐怕会处于不利地位。
-
-报道说，这份长约80页的报告针对开战后头40天的军事行动进行检讨，今年六月底完成。
-
-报告发现，美军在开战后不到六个星期所消耗的弹药，是原先预估的两倍。美国可能需要五到十年，才能把进攻性武器库存补充到足以应付同中国开战的水平。
-
-报告也指出，美国空军投入战争时人手不足，难以及时确认攻击目标和评估轰炸造成的破坏程度。伊朗的防空系统也比预期更难摧毁。
-
-此外，美军的保密通讯系统一度瘫痪，也影响了美军同阿拉伯盟友之间的协调。
-
-特朗普政府没有针对报告内容作出回应，但坚称美军已实现既定军事目标。美国空军也拒绝置评。
-
-標籤：伊朗遇袭、Attack on Iran、伊朗、以色列
+標籤：麦当劳、垃圾袋、泼水、侮辱、台湾新北市
 
 
 ---
@@ -1494,7 +1372,7 @@ Sarah Teo指出，衡量我国主席国任期是否成功的其中一个标准�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/drone_collage_1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fdrone_collage_1.jpg%3Fitok%3DsYQkYjVS&q=75"></div>
 
 中国陕西一户人家因大雪导致山路难行，出动四架无人机将重约450公斤的棺木吊运上山。（图：中国新闻周刊）
 
@@ -1600,7 +1478,7 @@ Sarah Teo指出，衡量我国主席国任期是否成功的其中一个标准�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_223630.png?w=800&ssl=1&quality=75"></div><p align="center"><em>梁杰财的老家。（图：红星新闻）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_223630.png%3Fitok%3DLjzFTSGT&q=75"></div><p align="center"><em>梁杰财的老家。（图：红星新闻）</em></p>
 
 在美国纽约遇袭身亡的华裔厨师梁杰财，其 75 岁母亲今天（ 27 日）终于得知儿子离世的消息。
 
@@ -1819,44 +1697,6 @@ Sarah Teo指出，衡量我国主席国任期是否成功的其中一个标准�
 1999年，朱邦复出任香港文化传信副主席并迁居澳门，晚年专注于中文电子书及汉字基因等研究。
 
 標籤：仓颉输入法、朱邦复、逝世
-
-
----
-### 蒋万安重申将做满台北市长任期 吁民调勿再将他列为总统人选
-
-*2026-12-26 19:36｜8world*
-
-摘要：台北市长蒋万安重申将做满八年任期，无意参选2028年台湾总统选举。
-
-他希望未来总统选举民调不再将他列为潜在候选人，以免引起误会、模糊施政焦点。
-
-最新民调显示，若对上赖清德，蒋万安支持率39.4%，落后6.6个百分点，是五名国民党潜在人选中差距最小者。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_193548.png%3Fitok%3Duu-4pFW1&q=75"></div>
-
-台北市长蒋万安（前左）上午出席台北市三合一选举感恩茶会，国民党主席郑丽文（前右）等人到场同台。（图：联合新闻网）
-
-台湾台北市长蒋万安重申，他将做满八年市长任期，并希望未来有关2028年台湾总统选举的民调，不再将他列为潜在候选人。
-
-台湾媒体《联合新闻网》报道，蒋万安今天（26日）出席台北市三合一选举感恩茶会时，针对是否参选2028年总统选举作出上述回应。
-
-蒋万安表示，他将与市府团队及市民共同努力，让台北成为一座更光荣的城市，不辜负78万名市民的支持与托付。
-
-他也感谢相关单位的厚爱，但自己已向市民承诺做满八年任期。
-
-他希望未来有关总统选举的民调，不再将他列为潜在候选人，以免引起民众误会及模糊施政焦点。
-
-蒋万安指出，2028年实现政党轮替仍是在野阵营的共同期盼，他除了会全力助选，也希望国民党中央尽快确定提名办法及人选，并积极与其他在野政党沟通协调。
-
-台湾《美丽岛电子报》公布的12月民调显示，若2028年总统选举由现任总统赖清德对垒蒋万安，两人的支持率分别为46%和39.4%，相差6.6个百分点。
-
-在民调列出的五名国民党潜在人选中，蒋万安与赖清德的支持率差距最小。
-
-標籤：台湾九合一选举、taiwan local elections、国民党、民进党、蒋万安
 
 
 ---
@@ -2488,7 +2328,7 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sy.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
 新加坡男神再创佳绩！美国知名电影网站TC Candler昨天（27日）公布2026年“全球百大帅哥”（The 100 Most Handsome Faces）排行榜，本地男星 孙政 继去年打入三甲后，今年再下一城，跃升全球第2名，刷新个人最佳成绩！
 
@@ -2496,19 +2336,19 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 不过，今年榜单最令人动容的，莫过于冠军由去年离世的中国男星 于朦胧 夺下，让这场年度颜值盛事多了一份思念与感伤。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261228_ent_yu-menglong.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：YouTube截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_yu-menglong.png%3Fitok%3Dr-3VIiq3&q=75"></div><p align="center"><em>（图：YouTube截图）</em></p>
 
 时隔一年， 于朦胧 从第5名跃升榜首，主办方也特别在公布榜单的视频中献上悼念文字。不少粉丝纷纷留言表达思念与致敬。对喜爱他的粉丝而言，这份迟来的冠军荣誉，不仅是对他颜值的肯定，更寄托着大家对他的深深怀念。
 
 英格兰足球明星Jude Bellingham则首次入榜便拿下第3名，中国男星张哲瀚今年排名第4，澳大利亚男星Jacob Elordi位居第5名。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261228_ls_tc-candler-ayden-sng.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_tc-candler-ayden-sng.png%3Fitok%3DBavcKH4U&q=75"></div>
 
 孙政 的排名可说是年年攀升！他于2023年首度登榜便拿下第14名，2024年成功杀入10强，排名第9，2025年更一举冲上第3名。今年第4度入榜，再晋升一个名次，荣登亚军宝座，距离冠军仅一步之遥！
 
 容启航 今年也榜上有名，第5度入榜的他虽然从去年的第20名滑落至第49名，但依然稳守全球50强。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261228_ent_glenn-yong.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_glenn-yong.png%3Fitok%3DI8Qipf0W&q=75"></div>
 
 韩流男神方面，曾于2017年夺冠的BTS成员V（金泰亨），今年以第6名成为排名最高的韩国男星，队友Jungkook（田柾国）则位居第11名，BIGBANG前成员T.O.P排名第14，被誉为“脸蛋天才”的车银优则排在第40名。
 
@@ -2778,6 +2618,148 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 
 
 ---
+### 当文物遇上当代音乐，香港天籁敦煌乐团来新奏响千年古韵！
+
+*2026-12-28 16:28｜vibes by 8world*
+
+摘要：香港天籁敦煌乐团将于2027年1月9日在滨海艺术中心新电信水滨剧院呈献博物馆系列《来自文物的声音》音乐会，以音乐和影像带观众走近中华文化瑰宝。
+
+演出将上演9首原创作品，灵感来自敦煌壁画、故宫博物院藏品等文物；其中也包括取材自“唐代沉船”八棱金杯的全新曲目。
+
+作品《神》将特别改编为钢琴协奏曲，由李嘉龄与乐团同台演出；现场同步投映文物动态影像，强化沉浸式视听效果。
+
+2018年5月创立的香港天籁敦煌乐团，长期以当代音乐重现敦煌艺术，也曾与多家文博机构合作，并赴多个国家巡演。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_thesoundsfromculturalrelics_01.jpeg%3Fitok%3DNMlTI74O&q=75"></div><p align="center"><em>（图：香港天籁敦煌乐团）</em></p>
+
+千年文物也能“发声”！香港天籁敦煌乐团将于2027年1月9日登陆新加坡滨海艺术中心的新电信水滨剧院，呈献博物馆系列《来自文物的声音》音乐会，通过音乐与影像，带领观众探索中华文化瑰宝，感受跨越千年的艺术魅力。
+
+音乐会将呈献9首原创曲目，创作灵感源自敦煌壁画、故宫博物院珍藏及其他具代表性的中华艺术珍品，将千年文化遗产化为动人乐章。
+
+本场演出的一大亮点，是乐团携手新加坡亚洲文明博物馆创作的全新曲目，灵感取自“唐代沉船”打捞出水的八棱金杯。
+
+乐团也将献演以河南博物院镇馆之宝、西汉墓室壁画《四神云气图》为创作灵感的《神》。这首作品此次特别改编为钢琴协奏曲，由香港著名钢琴家李嘉龄与乐团联袂演绎。
+
+演出全程将辅以文物原件的动态投影，让音乐、艺术与历史相互呼应，为观众打造沉浸式视听体验。
+
+香港天籁敦煌乐团由香港商界及资深广告人纪文凤于2018年5月创办，秉持“传承、保护、创新”及“古韵新诠、古谱入音”的宗旨，致力以当代音乐重现敦煌壁画及古谱神韵。
+
+乐团参考敦煌壁画中的乐舞图编制，由2名驻团作曲家及8名香港青年中乐演奏家组成，并通过复制壁画中的曲项琵琶、箜篌等仿古乐器，结合多媒体动画，将失传的壁画乐舞场景转化为当代视听艺术。
+
+乐团曾与敦煌研究院、故宫博物院、香港大学饶宗颐学术馆等文博及学术机构合作，也曾与香港芭蕾舞团、香港小交响乐团等艺团携手演出。
+
+除了曾赴日本、英国、法国、加拿大及泰国等地巡演，乐团也是首支获邀在敦煌莫高窟标志性建筑“九层楼”前演出的香港乐团。
+
+日期：2027年1月9日（星期六） 时间：7.30pm 地点：滨海艺术中心新电信水滨剧院 演出时长：110分钟（含中场休息） 票价：$20、$30（未含行政费） 购票： www.sistic.com.sg/events/cultural0127
+
+標籤：香港天籁敦煌乐团
+
+
+---
+### 爱妻圣诞聚餐小腹微凸，潘玮柏爆升格二宝爸！
+
+*2026-12-28 16:14｜vibes by 8world*
+
+摘要：宣云日前晒出圣诞聚餐照，因穿着宽松针织上衣、腹部看似微隆，再度引发网民猜测她怀上二胎。
+
+其实这对夫妻近年多次被传迎来二宝，去年8月潘玮柏庆生照中的幼童还曾引发误会，之后由宣云出面澄清。
+
+今年10月宣云回南京过中秋及赴峇厘岛参加婚礼时，也因宽松造型屡被联想怀孕；截至目前，潘玮柏与宣云都未正式回应。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_wilber-pan.jpg%3Fitok%3DIYTTK49P&q=45"></div><p align="center"><em>（图：艺人社媒）</em></p>
+
+（综合讯） 潘玮柏 要当二宝爸了？潘玮柏与空姐老婆宣云（Luna）结婚6年，夫妻俩向来低调保护私生活，一举一动却依旧备受关注。近日，宣云晒出圣诞聚餐照，身穿宽松针织上衣的她，小腹看似微微隆起，再度掀起怀二胎的传闻！
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/s--tjbFuOGv--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/28/20261228_ent_luna.png?w=800&ssl=1&quality=50"></div>
+
+宣云前天（26日）在社媒分享圣诞聚餐的照片，只见她身穿白色针织上衣，打扮温柔又不失时尚感。不过，有眼尖网民发现，她近期的穿搭似乎偏向宽松风格，腹部曲线也略显隆起，忍不住猜测她是否再度有喜，更有人留言：“难道不是怀孕了吗？感觉都5、6个月了。”
+
+这其实不是夫妻俩第一次传出二胎消息。早在去年8月潘玮柏庆生时，聚会照片中出现两名幼童，一度让外界误以为夫妻俩已悄悄迎来二宝，后来宣云亲自澄清，其中一名小朋友是好友的孩子，才解开误会。
+
+今年10月，宣云回南京娘家欢度中秋节时， 一身宽松套装也曾引起网民揣测 。之后她飞往峇厘岛参加婚礼，所穿的香槟色礼服同样掀起怀孕联想。
+
+如今一张圣诞聚餐照又让二胎话题升温，不过，面对接二连三的怀孕传闻，潘玮柏与宣云始终保持低调，至今未正式回应。夫妻俩是否真的即将迎来新家庭成员，仍有待当事人证实。
+
+標籤：潘玮柏、Wilber Pan
+
+
+---
+### 2026全球百大美女出炉！Rosé卫冕失败跌至第8名，谁是新任冠军？
+
+*2026-12-28 15:45｜vibes by 8world*
+
+摘要：TC Candler公布2026年“全球百大最美脸孔”，Deva Cassel第2次入榜就登顶；aespa队长Karina升上第2，Whitney Peak排名第3。
+
+去年冠军Rosé今年退至第8，但BLACKPINK 4名成员全数打进40强：Lisa第26、Jisoo第32、Jennie第38。
+
+榜单也有多位亚洲面孔表现亮眼，BABYMONSTER的Pharita冲上第5，周子瑜第12并连续12年入榜，Nana排第14。
+
+中国网红“肖要自在”首度上榜即拿下第4，邓恩熙第19、田曦薇第42；邝玲玲第23，宁宁、包上恩、宋雨琦也榜上有名。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_rose.jpg%3Fitok%3D3lhRvpy9&q=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
+
+（综合讯）年度颜值大战再度洗牌！美国知名网站 TC Candler 公布2026年“全球百大最美脸孔”（The 100 Most Beautiful Faces）排行榜， 去年夺冠的韩国女团BLACKPINK成员Rosé 今年卫冕失败，退居第8名。新任冠军则由意法混血模特儿兼演员Deva Cassel拿下，仅第2度入榜便登顶，成绩亮眼！
+
+韩国女团aespa成员Karina荣登亚军宝座，拥有乌干达及加拿大背景的女星Whitney Peak则拿下季军。今年的3大美女各有魅力，究竟是什么来头？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_deva-cassel2.jpg%3Fitok%3Db3IF-lqe&q=75"></div>
+
+今年22岁的 Deva Cassel 来头可不小！妈妈是有“意大利性感女神”之称的Monica Bellucci，爸爸则是法国影星Vincent Cassel，拥有一双深邃迷人的眼睛及立体五官的她，完美遗传了父母的高颜值。
+
+身高179cm的Deva Cassel从14岁起便踏足模特儿界，曾为Dolce & Gabbana走秀，也是Dior及Cartier的品牌大使。
+
+除了在时尚圈闯出一片天，她也继承父母的演艺衣钵，2023年凭电影“The Beautiful Summer”踏入影坛，2025年参演Netflix年代剧“The Leopard”，逐渐摆脱星二代标签，展现自己的演艺实力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_karina.jpg%3Fitok%3D9uTq_wPM&q=75"></div>
+
+K-pop女神中，谁的颜值最能打？今年就属 aespa队长Karina （柳智敏）！
+
+26岁的Karina于2020年随aespa凭歌曲“Black Mamba”出道，精致小脸、立体五官加上充满未来感的冷艳气质，让她获封“AI神颜”，仿佛从虚拟世界走出来的美女。
+
+除了颜值出众，她的唱跳实力及舞台魅力也为她圈粉无数。
+
+Karina于2024年首度入榜时排名第24，去年冲上第8名，今年再跃升6个名次，拿下亚军，也是今年排名最高的K-pop女星。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_whitney-peak.jpg%3Fitok%3DjoEabifR&q=75"></div>
+
+23岁的Whitney Peak出生于乌干达，童年随家人移居加拿大，拥有一身健康肤色、深邃五官及极具辨识度的迷人笑容。
+
+她凭2021年新版美剧“Gossip Girl”打开知名度，之后参演Disney+电影“Hocus Pocus 2”，今年更凭“The Hunger Games: Sunrise on the Reaping”拓展演艺版图。
+
+戏外的她也是时尚圈宠儿，2023年接棒英国女星Keira Knightley，成为Chanel Coco Mademoiselle香水的代言人，演艺及时尚事业双线开花。
+
+虽然Rosé今年未能蝉联冠军，但 BLACKPINK 的颜值实力依然不容小觑！4名成员全数入榜，除了排名第8的 Rosé ，Lisa、Jisoo及Jennie分别拿下第26、第32及第38名，全员稳守40强。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_rose_0.png%3Fitok%3DqTuJIPWA&q=75"></div><p align="center"><em>（图：YouTube截图）</em></p>
+
+后起之秀的表现同样抢眼，韩国女团BABYMONSTER泰籍成员Pharita强势冲上第5名，IVE成员张员瑛排名第22。
+
+曾于2019年夺冠的TWICE成员周子瑜，今年位居第12名，不仅连续12年入榜，也是今年唯一上榜的台湾艺人。曾于2014年及2015年连续两年夺冠的After School出身女星Nana（林珍娜），则排名第14。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_xzmserena.png%3Fitok%3DI7fxihj3&q=75"></div>
+
+今年榜单还杀出一匹黑马！平时在社媒分享时尚穿搭的中国网红“肖要自在”，首度入榜便冲上第4名，成绩令人惊喜。
+
+其他中国人气女星方面，邓恩熙排名第19、田曦薇第42、aespa成员宁宁第65、包上恩第69，i-dle成员宋雨琦则位居第83名。
+
+近年来凭泰国GL剧集圈粉无数的港泰混血女星邝玲玲（Lingling Kwong），也拿下第23名。
+
+標籤：TC Candler、Blackpink rose、Deva Cassel、Karina、aespa Karina、Whitney Peak
+
+
+---
 ### 粉丝送Hermès围巾，Toro急发文寻人退礼！
 
 *2026-12-28 13:29｜vibes by 8world*
@@ -2792,7 +2774,7 @@ Toro也强调自己并非拒绝粉丝心意，尤其欢迎手作礼物，并感�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261228_ent_toro1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_toro1.jpg%3Fitok%3DoXxdu745&q=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
 
 （综合讯）粉丝送礼送到偶像急着“寻人”！ 台湾男团Energy 成员 Toro 日前出席品牌活动，结束后整理收到的物品时，竟发现当中藏着一条价值不菲的Hermès围巾，让他赶紧上网发文寻找送礼的粉丝，希望将礼物物归原主。
 
@@ -2800,7 +2782,7 @@ Toro昨天（27日）在IG限时动态晒出照片，只见一条蓝色围巾装
 
 对此，Toro表明自己的收礼原则：“我先说我不收有价的昂贵礼物啦，那个是我努力赚钱或是品牌找我合作才应该得到的，我是这样想的。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261228_ent_toro2.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_toro2.png%3Fitok%3DlMJQRrL8&q=75"></div>
 
 由于已经记不起是哪位粉丝送的礼物，Toro赶紧隔空喊话，希望对方能私讯他的IG工作账号，好让团队安排将围巾寄还。
 
@@ -2828,7 +2810,7 @@ Toro昨天（27日）在IG限时动态晒出照片，只见一条蓝色围巾装
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261228_ent_zhang-linghe.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_zhang-linghe.jpg%3Fitok%3Db7joBvjs&q=75"></div>
 
 （综合讯）中国男星“吸金大战”杀出新赢家！2026年即将进入尾声，年度品牌合作成绩陆续出炉，过去被视为品牌宠儿的 王一博 ，这回竟被人气小生 张凌赫 超车！
 
@@ -2840,7 +2822,7 @@ Toro昨天（27日）在IG限时动态晒出照片，只见一条蓝色围巾装
 
 他的合作品牌横跨时尚精品、美妆、服饰、食品及科技等领域，包括Bvlgari、PUMA、全棉时代、伊利、华帝、Lenovo及Lancôme等。从奢侈品到日常消费品牌，都能看见他的身影，俨然成为品牌争相合作的新宠儿。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261228_ent_wang-yibo.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>王一博（图：微博）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_wang-yibo.jpg%3Fitok%3DOm0gecH3&q=75"></div><p align="center"><em>王一博（图：微博）</em></p>
 
 张凌赫虽然在年度新增商务榜上拔得头筹， 王一博 的吸金实力依旧惊人！
 
@@ -2870,7 +2852,7 @@ KQ娱乐随后发声明，指不实内容已损害艺人名誉，将对最初发
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261228_ent_ateez-choi-san.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_ateez-choi-san.jpg%3Fitok%3DwB2RTbDd&q=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
 
 （综合讯）凭一曲“BAD”的“震胸舞”圈粉无数，韩国男团 ATEEZ 成员 崔伞 今年接连两次传出恋爱绯闻！眼见传闻越演越烈，他亲自发声给粉丝派定心丸，斩钉截铁地否认：“不是啦，别担心！”所属经纪公司KQ娱乐也宣布将采取法律行动，严惩恶意造谣者。
 
@@ -2902,7 +2884,7 @@ KQ娱乐今天也随即发表声明，指出网上持续出现不实传闻，已
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261228_ent_myboyfriendisablackcat.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：堂堂映画）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_myboyfriendisablackcat.jpg%3Fitok%3DbtsSAzzD&q=75"></div><p align="center"><em>（图：堂堂映画）</em></p>
 
 新加坡原创故事以韩语走向国际！本地制作公司堂堂映画推出首部AI短剧《我的男友是黑猫》（My Boyfriend Is a Black Cat），全剧共40集，将于2027年1月在短剧平台NetShort全球首播。
 
@@ -2952,86 +2934,6 @@ TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全�
 
 
 ---
-### 新片上映：五月天5525大电影: 昨日重现
-
-*2026-12-28 11:01｜vibes by 8world*
-
-TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全网泪崩
-
-父母漂洋过海谋生、当小贩早出晚归 陈建彬、许美珍、陈锦宏传承刻苦耐劳精神
-
-谈女性经济独立被指暗酸新加坡前夫，徐若瑄发声澄清！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261229_ent_maydayland_01.jpg%3Fitok%3DlpRFaxFc&q=75"></div>
-
-音乐是时光机，回忆是任意门。 从第1天到第9125+天，五月天走过25年，与歌迷一起写下无数青春与回忆。
-
-25年前，天团五月天从“疯狂世界”出发，唱进无数人的青春； 25年后，他们将162场体育演唱会的震撼与感动，凝结成双部曲演唱会电影，把这段盛大舞台旅程，完整留存为永恒的光影作品。
-
-第一部 《五月天 5525大电影：昨日重现》 聚焦巡回经典现场，定格最具共鸣的舞台时刻。电影收录巡演中最具代表性的舞台段落，包含跨年场烟火、彩带、万人合唱、全灯海等经典画面。
-
-选择在跨年夜上映，是希望在年末时刻，用一场满载回忆的舞台影像和听众一起整理时光、告别旧岁。
-
-穿越25年的音乐与回忆，五月天邀请“五迷”再次走进那一天，重温属于歌迷们的青春与感动。
-
-標籤：五月天、Mayday、五月天5525大电影: 昨日重现
-
-
----
-### 再好的戏约也要配合学校假期！李铭顺曝开明育儿观，不反对儿子刺青、穿耳洞
-
-*2026-12-28 10:33｜vibes by 8world*
-
-摘要：李铭顺透露，尽管常为工作往返新加坡和台湾，但会尽量把儿子Zed的学校长假留给家人，必要时主动协调戏约档期，珍惜陪伴孩子成长。
-
-随着Zed渐渐长大，李铭顺规划家庭旅行时会尊重儿子想法；若儿子成年后想刺青或穿耳洞，他也倾向尊重选择，并提醒相关后果。
-
-谈到新片《高寮大劫》，李铭顺饰演策划越狱的囚犯，认为6名角色在14小时内被迫结盟很有张力；他也点名与王阳明的对手戏最具火花。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_christopher-lee.png%3Fitok%3DGPVzqEQp&q=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
-
-（综合讯）戏约再多，也不能错过儿子的成长！从本地出道、近年在台湾影视圈交出亮眼成绩单的 李铭顺 ，戏里是实力派演员，戏外则是把老婆 范文芳 和儿子放在心上的暖爸。
-
-李铭顺近日为新片《高寮大劫》接受台湾媒体访问，大方分享自己的育儿观。随着12岁儿子Zed（李晞铨）逐渐长大，他越来越珍惜亲子时光，不仅会为了陪儿子度假，主动与剧组协调拍摄档期，就连儿子未来想刺青、穿耳洞，他也抱持开明态度。
-
-由于老婆范文芳和儿子长期住在本地，李铭顺经常为了工作往返新加坡和台湾，也因此格外珍惜儿子年中及年终学校长假，几乎都会把这段时间留给家人。
-
-他透露，若有戏约刚好碰上儿子的假期，即使工作邀约再吸引人，他也会先询问制作单位能否提前或延后开拍，尽可能兼顾事业与家庭。毕竟，孩子的成长只有一次，能陪伴的时候就要好好把握。
-
-随着Zed长大，越来越有自己的想法，李铭顺也不再是那个一手包办家庭旅游行程的爸爸。如今规划家庭旅行时，他会主动询问儿子想去哪里，让孩子也有决定权。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_christopher-lee2.jpg%3Fitok%3DhJhgqnp_&q=75"></div>
-
-李铭顺看来，有能力带孩子到不同地方走走看看，是一件很幸福的事，但更重要的是让孩子知道，自己的意见是受到父母重视的。
-
-“你虽然觉得他很小，但他其实会记得爸爸妈妈怎么看待他的想法。”
-
-如果有一天，儿子突然开口说想刺青或穿耳洞，李铭顺会有什么反应？
-
-他坦言，自己年轻时也曾动过刺青的念头，只是后来碍于拍戏而作罢。因此，若儿子成年后有类似想法，他不会一口否决。
-
-在李铭顺看来，孩子满18岁后，有权决定自己的身体，父母能做的是适时给予提醒，让孩子了解可能面对的问题，而不是一味禁止。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_christopher-lee3.jpg%3Fitok%3DxEjEIq-L&q=75"></div>
-
-话题转回新作《高寮大劫》，李铭顺这回化身监狱6人帮成员，与一群性格迥异、各怀心思的囚犯联手策划越狱。
-
-他认为，电影最有意思的地方，在于6个原本各有盘算的人，被迫在高压环境下成为队友。故事虽然浓缩在短短14小时内，却仿佛让这群人经历了好几年的相处。
-
-李铭顺尤其喜欢与王阳明的最后一场对手戏。两人的角色一路争执、互不信任，最后却展现出意想不到的默契。许多细节并非剧本原先设定，而是演员在拍摄现场通过眼神及反应，自然碰撞出来的火花。
-
-“这个人本来可能不相信你，但最后却愿意相信你，我觉得这就是一种生死情谊。”
-
-片中6名演员还有一场澡堂裸露戏。李铭顺解释，这场戏可不只是为了展现演员的身材，而是有剧情上的必要性。由于6人分别被关在不同牢房，澡堂成了他们难得能聚在一起商讨越狱计划的地方，也让观众看见角色最真实的一面。
-
-標籤：李铭顺、Christopher Lee、Zed Lee
-
-
----
 ### 澳门猪扒包变新加坡味！Cloudfields携手Champion Bolo Bun， 咖啡排骨夹菠萝包2027年1月11日开卖
 
 *2026-12-22 09:41｜吴淑慧*
@@ -3050,13 +2952,13 @@ Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_cloudfields-champion-bolo-bun-cny-2027-1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_cloudfields-champion-bolo-bun-cny-2027-1.png%3Fitok%3DiDYzVibe&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
 
 澳门猪扒包吃得多，但用Champion Bolo Bun的菠萝包来夹新加坡煮炒的咖啡排骨，你试过没？位于Tan Boon Liat Building的餐厅Cloudfields，配合农历新年与本地烘焙品牌Champion Bolo Bun联手，推出限定新品 “Coffee Meets Bolo” ，从2027年1月11日至2月28日独家开卖，售价 $28 。
 
 这道联名菜灵感来自新加坡煮炒摊常见的咖啡排骨：栗子猪里脊拍薄、腌制后裹上薄脆面衣油炸，再淋上Cloudfields招牌咖啡酱汁。酱汁用红糖、黑酱油、伍斯特酱（Worcestershire sauce）和米醋熬成，甜中带微酸。猪扒夹进Champion Bolo Bun的菠萝包里，配上焦糖洋葱和芥末蛋黄酱；旁边还有混合生菜、胡萝卜丝和黄瓜丝拌成的achar沙律，撒上花生碎，一口咬下有两种脆感。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_cloudfields-1.jpg?w=800&ssl=1&quality=55"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_cloudfields-1.jpg%3Fitok%3DLk_Kw6u9&q=70"></div>
 
 Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向。配合开幕1周年，餐厅也推出10道新菜，全部纳入全天候菜单。早餐桌灵感的有 Kaya French Toast（$24） ，班兰咖椰抹在brioche上，配温泉蛋、cheddar和枫糖培根，再撒椰子碎和黑胡椒；泰式烤肉串启发的 Mooping Benny（$28） ，用mooping猪肉饼代替火腿做班尼迪克蛋，配青芒果slaw、水波蛋和荷兰酱。
 
@@ -3092,25 +2994,25 @@ TWG Tea同步推荐1.2ℓ宜兴紫砂茶壶，售价$188，并推出传统杏仁
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-5.jpg%3Fitok%3DUpaI2Q6a&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
 
 农历新年快到，TWG Tea也端出应景新品！配合火羊年，品牌推出限量版“Red Mountain Tea”（红山茶），包装以抢眼的深红与金色为主，印上优雅的山羊图案，茶罐本身就像一件收藏品。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-1.jpg%3Fitok%3DuBdjF6qO&q=75"></div>
 
 这款来自Grand Mode Tea Collection的高海拔红茶，茶汤呈明亮琥珀红色，入口有熟莓果和柔和焦糖香，再带一点佛手柑与香草豆的细致气息，尾韵丝滑悠长。
 
 Red Mountain Tea每罐100g售价$50，2026年12月28日起在全岛TWG Tea沙龙与精品店及官网发售。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-2.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-2.jpg%3Fitok%3DLNrksfft&q=75"></div>
 
 配合新茶，TWG Tea也推出限定版8个装的Red Mountain Tea红包封套，同样以深红配金色，寓意丰盛、活力与好运。2026年12月28日起，凡购买Red Mountain Tea，即可获赠一套8个红包封套，只限新加坡TWG Tea沙龙与精品店及官网，送完为止。品牌同时推荐搭配传统宜兴紫砂茶壶，1.2ℓ售价$188，让茶香与茶具相得益彰。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-3.jpg%3Fitok%3Dz_sg8VN1&q=75"></div>
 
 Traditional King’s Cale Infused with Almond Tea（图：商家提供）
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-4.jpg%3Fitok%3DVRWLPv2y&q=75"></div>
 
 Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
@@ -3119,6 +3021,32 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 国王饼切片堂食每片$14，配冰淇淋$18；整个20cm国王饼可供6至8人享用，售价$56，2027年1月3日至31日在全岛TWG Tea沙龙与精品店发售。
 
 標籤：TWG Tea、2027新春攻略
+
+
+---
+### 新片上映：五月天5525大电影: 昨日重现
+
+*2026-12-28 11:01｜vibes by 8world*
+
+TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全网泪崩
+
+父母漂洋过海谋生、当小贩早出晚归 陈建彬、许美珍、陈锦宏传承刻苦耐劳精神
+
+谈女性经济独立被指暗酸新加坡前夫，徐若瑄发声澄清！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261229_ent_maydayland_01.jpg%3Fitok%3DlpRFaxFc&q=75"></div>
+
+音乐是时光机，回忆是任意门。 从第1天到第9125+天，五月天走过25年，与歌迷一起写下无数青春与回忆。
+
+25年前，天团五月天从“疯狂世界”出发，唱进无数人的青春； 25年后，他们将162场体育演唱会的震撼与感动，凝结成双部曲演唱会电影，把这段盛大舞台旅程，完整留存为永恒的光影作品。
+
+第一部 《五月天 5525大电影：昨日重现》 聚焦巡回经典现场，定格最具共鸣的舞台时刻。电影收录巡演中最具代表性的舞台段落，包含跨年场烟火、彩带、万人合唱、全灯海等经典画面。
+
+选择在跨年夜上映，是希望在年末时刻，用一场满载回忆的舞台影像和听众一起整理时光、告别旧岁。
+
+穿越25年的音乐与回忆，五月天邀请“五迷”再次走进那一天，重温属于歌迷们的青春与感动。
+
+標籤：五月天、Mayday、五月天5525大电影: 昨日重现
 
 
 ---
@@ -3620,48 +3548,6 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 
 ---
-### BTS演唱会最红打工妹！向她偷师4招职场圈粉术
-
-*2026-12-26 16:57｜陈宝珠*
-
-摘要：18岁兼职引导员Roanne在BTS狮城演唱会工作时，与V的自然互动引发关注，也让不少ARMY注意到她冷静、专业的表现。
-
-Roanne从兼职中练出沟通、应变和观察能力，说明基层工作同样能积累重要职场软实力。
-
-面对V和镜头采访，Roanne始终从容自然、表达清晰，还懂得幽默回应，展现专业感不等于拘谨生硬。
-
-Roanne受访时也不忘为幕后同事发声，反映她在个人走红之余，仍重视团队合作与分享功劳。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ls_career-bts_01.png%3Fitok%3D2vdqUubN&q=75"></div>
-
-（图：taemellhv@IG、翻拍The Kallang视频）
-
-别人买票追IDOL，她上个班就演起了IDOL drama！全球天团BTS狮城开唱，18岁现场引导员Roanne意外拿到偶像剧女主角剧本，与V的梦幻互动羡煞粉丝。神仙运气难复制，但她凭实力圈粉的4招职场软实力，值得打工人抄作业。
-
-本以为全网只会羡慕Roanne的好运，没想到视频疯传后，不少ARMY（BTS粉丝名称）反而被她冷静专业的表现圈粉。别人苦心经营LinkedIn，她上个班，全网已经替她写好推荐信。
-
-去年考完O水准后，Roanne开始兼职当引导员，赚零用钱之余，也练出跟陌生人打交道的本事。别嫌兼职或实习工作太琐碎或没技术含量。与人沟通、处理突发状况、察言观色，这些职场软实力，往往就是从不起眼的小事中练出来的。
-
-男神突然站到身旁，还俏皮模仿自己的站姿，Roanne当下脑子里闪过的竟是“饭碗要不保了”！她大方跟V相视一笑，接着继续盯场，连男神转身离开都没回头偷瞄一眼。这定力，连ARMY都自叹不如。
-
-换作日常上班，大老板突然凑过来搭话，你会紧张到当场背稿，还是恨不得把KPI全报一遍？妹妹示范了松弛自然的应对方式：平常心，别把对方当神拜。该聊就聊，该干活干活，松弛感比用力过猛讨喜得多。
-
-再看Roanne接受自家老板The Kallang采访的片段。才18岁，面对镜头聊得自然又有条理，还不忘幽默一把，形容V整个人都在发光。全程不见背稿痕迹，也没有尴尬的官腔。
-
-多少人私下吐槽老板时口若悬河，一进会议室就惜字如金？其实部门例会就是免费的口才训练营。试着用三两句话讲清重点，别每次都用一句“我没什么要补充的”草草收场。
-
-难得体验一把爆红滋味，Roanne在受访时还惦记着其他幕后同事，呼吁大家多给工作人员一点关爱。小小年纪就懂得分享掌声，光这一点就值得不少职场老鸟学习。
-
-办公室里总有一种神奇生物：出事秒隐身，邀功玩闪现。其实老板夸你时，顺嘴提一句谁帮忙救了火、谁出了好主意，丝毫不会影响你的功劳。下次真要找人救场，大家才愿意拉你一把。
-
-標籤：职场攻略、BTS
-
-
----
 ### 快闪新山Sutera巡店 杨明2026年收获满满
 
 *2026-12-24 11:05｜李宛纹*
@@ -3784,7 +3670,7 @@ HAPIDANBUI是Sanrio于2020年推出的6人男子偶像企划组合，主打用�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills02.jpg%3Fitok%3DTzD34EMf&q=75"></div><p align="center"><em>这家泰国餐厅的最大特色就是在店外停放了一辆可爱古董车（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/20261224_ls_puterihills14.png?w=800&ssl=1&quality=65"></div><p align="center"><em>Sunway Puteri Hills能看到Jeffrey Cheah Circuit 赛车场景观。（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261224_ls_puterihills14.png%3Fitok%3DN5TDvled&q=75"></div><p align="center"><em>Sunway Puteri Hills能看到Jeffrey Cheah Circuit 赛车场景观。（图：李宛纹）</em></p>
 
 今年8月才正式开放的 Sunway Puteri Hills，最近成为新山值得探索的休闲新地标。这里与一般购物商场很不一样，占地超过10英亩，采用独栋山坡式设计，集合餐厅、咖啡馆及休闲空间。这里最大的特色，就是一边可以眺望柔佛海峡及对岸新加坡方向的海景，另一边则能俯瞰 Jeffrey Cheah Circuit 赛车场景观。无论是吃饭、喝咖啡，还是沿着山坡散步，都有一种远离城市繁忙节奏的感觉。
 
@@ -3833,61 +3719,3 @@ RTS Operations今天（22日）发文告说，票价按出发国家的货币收�
 RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5分钟，不需要提前订票或划位。你可以选择在自动闸门直接付费，或通过RTS Link应用程式和网站购票，也可以在车站的售票机买票。
 
 標籤：新柔地铁、RTS Link
-
-
----
-### 歌手艾薇想当打女，霸气喊话：钱少没关系，我一定接！
-
-*2026-12-18 10:46｜林家豪*
-
-摘要：艾薇在音乐上已尝试多种风格，现阶段想跨界拍戏，尤其想挑战卧底、杀手或警察等动作角色，直言即使片酬不高也愿意接演。
-
-艾薇希望有机会与王识贤合作，饰演对方女儿，连台语剧也愿意尝试，继续朝武打女星梦迈进。
-
-艾薇与小3岁的吳霏感情稳定，并组成“iF”一起发展音乐；两人经历磨合后合作更顺，也暂时不急着结婚。
-
-谈到老板邱锋泽，艾薇形容对方私下比荧幕上更放得开，像哥哥般没有距离感，也很愿意支持和倾听旗下艺人。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_01.jpg%3Fitok%3D1pqCqEQu&q=75"></div><p align="center"><em>（图：艾薇IG）</em></p>
-
-在台湾发展演艺事业的马来西亚女歌手艾薇，不只拥有爆发力十足的唱功，还有一个武打女星梦！她自认身手不凡，渴望跨界挑战动作戏。
-
-艾薇接受vibes专访时透露，从R&B、抒情歌曲到摇滚及唱跳，她已尝试过多种音乐风格，现阶段更希望在音乐之外寻求突破，尤其钟情动作戏，想挑战卧底、杀手或警察等角色。
-
-艾薇对自己的身手相当有信心，更迫不及待想一圆武打女星梦，直言只要有机会出演动作戏，即使片酬不高也愿意接演。她更主动向影视圈喊话：“钱少没关系，我一定接！有人要找我拍戏吗？我很厉害打的哦！”
-
-艾薇还有一个演戏心愿，就是与台湾演员王识贤合作，饰演对方的女儿，甚至不介意挑战台语剧。王识贤早前担任她的演唱会嘉宾，两人曾在台上演出一小段戏，让她过足戏瘾。
-
-“这样就圆了我自己的梦，也圆了我爸爸的梦。但我相信吸引力法则，我一直想、一直想，我觉得有一天一定会成功的。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_02.jpg%3Fitok%3DZQAEkbyW&q=75"></div>
-
-艾薇与小3岁的男友吳霏交往多年，感情始终甜蜜，两人更从情侣变成音乐搭档，组成双人组合“iF”，携手在音乐路上探索更多可能性。
-
-艾薇透露，他和吳霏都是射手座，性格直接又有主见，早在组成组合之前，平时就难免发生争执。
-
-两人没有固定由谁先让步，而是视情况而定。“看那个事情谁错，如果我错的话，我就说对不起；他错的话，他就说对不起。但我比较少错，哈哈！”
-
-虽然交往多年，但艾薇笑称两人还没有“老夫老妻”的感觉，成为工作伙伴后，反而发现彼此还有不少需要磨合的地方。
-
-艾薇坦言，两人在组合成立初期经历了一个月的磨合期，尤其在工作节奏和沟通方式上有所不同。
-
-她自认个性较急，想到什么就会立即提出，希望对方尽快执行，吳霏则需要一些时间消化和思考。为了让合作更加顺利，两人都愿意为对方作出调整，而这段磨合过程也让彼此的感情进一步升温。
-
-尽管感情稳定，两人现阶段并不急于步入人生的下一阶段。艾薇透露，成家可能还需要等上几年，笑言：“因为吳霏小我3岁啦，他还很年轻，是千禧年出生的。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_03.jpg%3Fitok%3D7JLpgcQK&q=75"></div>
-
-艾薇与身为老板的本地歌手邱锋泽私交甚笃。她形容，尽管对方是乐坛大前辈，却从未让她感到有距离感。“其实我们跟锋泽哥的相处不像跟老板的相处，比较像是一个哥哥。”
-
-她更爆料：“他私底下比在荧幕上疯很多，是一个很疯狂的人，但可能一般人看不出来。他要跟你非常熟悉、关系很亲近，才会展现自己幼稚的一面。”
-
-艾薇也大赞邱锋泽是个十分支持旗下艺人的老板，不仅给予艺人支持，也愿意认真聆听大家的想法和需求。
-
-標籤：艾薇、Ivy Lee

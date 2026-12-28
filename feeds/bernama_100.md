@@ -2,7 +2,7 @@
 
 *2026-12-28 15:31｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03?w=800&ssl=1&quality=55"></div>
 
 （布城28日马新社讯）交通部长陆兆福指出，该部正准备一份内阁文件，建议为每日往返新山与新加坡且使用柔新捷运系统（RTS）通勤的马来西亚人推出月票。
 
@@ -18,7 +18,7 @@
 
 新柔捷运预计于2027年2月投入客运服务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1c78f262fb68a94e4e6555adcf0dcb1d6b31e62021c45-medium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d11b43d8da4833308426694e6914e0496b31ef31e8493-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：交通部拟推出柔新捷运月票·陆兆福：便利新马往返国人、news malaysia
 
@@ -50,7 +50,7 @@
 
 他今天发文告说，陛下作出维持现状的谕令也明确指出，联邦政府将保持不变，直至首相拿督斯里安华向陛下提出有关国会在任期届满前解散事宜的劝告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1c78f262fb68a94e4e6555adcf0dcb1d6b31e62021c45-medium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d11b43d8da4833308426694e6914e0496b31ef31e8493-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：国家元首：联邦政府维持现状·今后面圣仅限国家行政事务、news malaysia
 
@@ -110,6 +110,42 @@
 
 
 ---
+### 为免引发混淆负面观感维护党形象·亨利否认闹情绪辞民进党署理主席
+
+*2026-12-28 16:18｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/088882d6ca4e91b19f0a168cc825691d6b321b1ee89c7?w=800&ssl=1&quality=75"></div>
+
+（古晋28日马新社讯）石隆门州议员拿督亨利吉聂强调，他昨日宣布辞去砂拉越民进党（PDP）署理主席职并非由于未受委州部长而闹情绪，而是在砂拉越2026至2030年新届内阁阵容公布后，为维护党的形象而作出该决定。
+
+亨利解释，上述决定旨在避免因民进党高级副主席拿督朋光玛吉受委为砂旅游、艺术及文化部长，而引发外界对民进党的混淆和负面观感。
+
+他今日召开记者会说：“这就是为什么我在宣誓就职前宣布辞职的原因，以使整个安排更为妥当。如果我以署理主席的身份宣誓出任副部长，而党的高级副主席却出任部长，对党而言，观感并不好。
+
+“这会引起混淆，也会让外界对党产生负面观感。因此，为维护党的声誉，我选择退位，以普通党员的身份宣誓出任副部长……这样看起来才更得体、更有条理。”
+
+亨利也驳斥因未获委任为部长而闹情绪，以及他与朋光玛吉之间或党领导层内部，因这项任命而出现任何摩擦的说法。
+
+他强调，遴选州政府行政团队成员属于砂拉越总理丹斯里阿邦佐哈里的特权，因此，鉴于政治的弹性和动态变化性质，他作出辞职的最终决定，以避免党内出现分裂。
+
+询及民进党主席兼旅游、艺术及文化部长拿督斯里张庆信对他辞职的反应，亨利说，两人尚未会面讨论此事。
+
+亨利指出，他担任民进党署理主席两届共6年已值了，期间成功完善党的组织架构，并加强党员和各区部的凝聚力，如今是时候让路给新领导层。
+
+“我建议党召开特别代表大会，继而委任拿督朋光玛吉为署理主席，或暂时出任代署理主席。”
+
+此外，亨利感谢阿邦佐对他的信任，委任他为法律及社会发展部副部长（福利），并接受这项新职责，并形容新职务所肩负的责任，远比之前担任交通（河运与海运）副部长时更为重大。
+
+“福利事务涉及社会各阶层，无论老少、贫富、男女、子女、父亲或母亲，都会受到影响。这是一项重大挑战。”
+
+较早前，共有44名州议员，即11名部长和33名副部长，在砂拉越州元首府礼堂举行的仪式上接获委任状，并宣誓就职。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d11b43d8da4833308426694e6914e0496b31ef31e8493-medium?w=800&ssl=1&quality=75"></div>
+
+標籤：为免引发混淆负面观感维护党形象·亨利否认闹情绪辞民进党署理主席、news malaysia
+
+
+---
 ### 空军基地运毒案：大卫乌丁今起在SOSMA下被扣
 
 *2026-12-28 13:10｜BERNAMA*
@@ -131,8 +167,6 @@
 印尼国家警察总长苏尤迪将军指出，大卫乌丁是于12月9日在两国警方共享情报后落网。
 
 截至目前，共有29人被捕，包括9名空军军人、2名监狱局人员、1名关税局官员、15名平民及1名外籍人士。此案起获的毒品估计重达1136公斤，价值5688万令吉，另有总值77万8700令吉的资产遭扣押。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1c78f262fb68a94e4e6555adcf0dcb1d6b31e62021c45-medium&q=75"></div>
 
 標籤：空军基地运毒案：大卫乌丁今起在SOSMA下被扣、news malaysia
 
@@ -208,7 +242,7 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 *2026-12-27 17:31｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/170bacfb971eb58568651cf78c5595b46b30dad2f3048?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F170bacfb971eb58568651cf78c5595b46b30dad2f3048&q=75"></div>
 
 （古晋27日马新社讯）石隆门区州议员拿督亨利吉聂今日宣布辞去砂拉越民主进步党（PDP）署理主席职，即日起生效。
 
@@ -240,7 +274,7 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 帆船藏230公斤疑似可卡因 · 4大马人遭
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc77b074fd313ca8d3f341c5caae8922f5f2670459b269&q=75"></div>
 
 （布城27日马新社讯）大马海事执法机构（APMM）证实，中国执法当局于本月25日在一艘在浮罗交怡注册的私人帆船，发现230公斤疑似可卡因的毒品，并扣留4名大马公民。
 
@@ -274,7 +308,7 @@ APMM总监拿督莫哈末罗斯里说，被逮捕的人士年龄介于20至28岁
 
 *2026-12-27 15:46｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/547ed40aa122fee3dc5a8ec5bda0fa016b30c263b613f?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F547ed40aa122fee3dc5a8ec5bda0fa016b30c263b613f&q=75"></div>
 
 （吉隆坡27日马新社讯）首相拿督斯里安华觐见雪兰莪苏丹沙拉弗丁，就雪州当前局势及州政府权力更迭事宜，征询殿下的意见。
 
@@ -290,7 +324,7 @@ APMM总监拿督莫哈末罗斯里说，被逮捕的人士年龄介于20至28岁
 
 *2026-12-27 15:35｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/eef064c8b36f01863f07c9da96994ef06b30bfb2191fb?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Feef064c8b36f01863f07c9da96994ef06b30bfb2191fb&q=75"></div>
 
 （古晋27日马新社讯）砂拉越总理兼砂盟主席丹斯里阿邦佐哈里指出，若首相拿督斯里安华有意委任更多砂盟国会议员出任联邦部长，该联盟愿意接受相关献议。
 
@@ -320,7 +354,7 @@ APMM总监拿督莫哈末罗斯里说，被逮捕的人士年龄介于20至28岁
 
 *2026-12-27 14:52｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ee99a013c897611b4d67fb42844495eb6a30bb0323838?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fee99a013c897611b4d67fb42844495eb6a30bb0323838&q=75"></div>
 
 （关丹27日马新社讯）尽管进入东海岸铁路（ECRL）关丹遮拉丁站的道路受水灾影响，但东铁服务仍照常运作。
 
@@ -335,26 +369,6 @@ EOSB指出，有关水灾情况及车站通道的最新进展，将在东铁官�
 “对于所造成的不便，我们深表歉意，并感谢乘客的耐心与配合。”
 
 標籤：遮拉丁站入口道路因水灾受阻·东铁促乘客改用邻近车站乘车、news malaysia
-
-
----
-### “我照亮你”倒数6天 · 各界名人亮相新年游行
-
-*2026-12-27 14:52｜BERNAMA*
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/94f01fa2fdfe9ae52de0f4533b2939a86b30887bbbfb0?w=800&ssl=1&quality=75"></div>
-
-（布城27日马新社讯）配合迈向城市可持续照明创新项目的第二届“我照亮你”（I Lite U 2.0），民众将有机会于明年1月2日参与新年游行庆典活动，共庆马来西亚70年辉煌成就。
-
-根据房屋及地方政府部面子书专页发布的帖文，该庆典的口号为“点亮你心中的冠军”（Nyalakan Juara Dalam Dirimu），活动将从当天晚上8时开始在吉隆坡柏威年举行，并由首相拿督斯里安华主持亮灯仪式。
-
-“I LITE U”是迈向城市化的基础设施、照明、创新、科技及生态可持续发展的缩写，这是一项照明创新倡议，旨在美化城市环境，使其更具可持续性、永续及宜居。
-
-早前，房屋及地方政府部长倪可敏说，上一届活动录得线上观看超过1亿次，尤其是奥斯卡影后丹斯里杨紫琼亮相所带动的观看量。
-
-他提到，2027年度的“我照亮你”活动则有来自不同领域的多名我国杰出人物出席，包括杨紫琼、乐坛天后拿督斯里茜蒂诺哈丽莎、壁球传奇拿督妮科大卫、羽球名将拿督李宗伟、残奥羽球金牌得主谢儮好、高塔竞速世界冠军苏为庆、2026年世界小姐季军塔努希雅，以及摇滚天后艾拉。
-
-標籤：“我照亮你”倒数6天 · 各界名人亮相新年游行、news malaysia
 
 
 ---

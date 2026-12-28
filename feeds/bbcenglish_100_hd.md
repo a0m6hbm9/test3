@@ -8,7 +8,7 @@ Treatment for the age group is up by more than a third since before the pandemic
 ---
 ### Trump says he will not sign bill that puts tight limits on AI chip exports
 
-*2026-12-28 07:07*
+*2026-12-28 08:29*
 
 Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.
 
@@ -198,35 +198,11 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope
-
-*2026-12-27 23:21*
-
-Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.
-
-
----
 ### Australia v New Zealand - third Test scorecard
 
 *2026-12-25*
 
 Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.
-
-
----
-### Rashford ends two-year wait for Man Utd goal - but no corner turned yet
-
-*2026-12-27 21:11*
-
-Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.
-
-
----
-### Tigers ransack Bath to storm back to top of Prem
-
-*2026-12-27 20:27*
-
-Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.
 
 
 ---
@@ -243,3 +219,11 @@ The Kansas City Chiefs give the rest of the NFL a timely reminder as a record ru
 *2026-12-27 23:56*
 
 After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?
+
+
+---
+### Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope
+
+*2026-12-27 23:21*
+
+Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.

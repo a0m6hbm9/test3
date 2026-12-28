@@ -732,7 +732,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其表示，对巴拉圭发生的洪灾造成的人员伤亡和财产损失深表痛心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F24%2F6b2ce27ae59bf2a18a14a830%2Foriginal%2Fb9193ed2-e27a-46aa-8136-de915aeac7bd-1798103674173.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/24/6b2ce27ae59bf2a18a14a830/original/b9193ed2-e27a-46aa-8136-de915aeac7bd-1798103674173.webp?w=800&ssl=1&quality=75"></div>
 
 土耳其共和国外交部就巴拉圭发生的洪灾发表书面声明。
 

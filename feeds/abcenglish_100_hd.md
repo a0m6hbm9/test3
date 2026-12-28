@@ -1,3 +1,41 @@
+### Breaking: Two dead after jetski hits swimmers at Melbourne beach
+
+*2026-12-28 08:15*
+
+Four people were pulled from the water at Altona Beach but a man and girl died at the scene.
+
+
+---
+### Quick hits: Blundell raises a dirty rag and a trans-Tasman injustice remembered
+
+*2026-12-28 08:08｜Henry Hanson*
+
+The Beige Brigade down their drinks in the name of a wronged countryman and Tom Blundell makes history with an unwashed towel. Here are the quick hits from day three of the Boxing Day Test.
+
+標籤：Cricket、Sport
+
+
+---
+### Australia's fast bowlers go searching for trademark magic, but come up empty
+
+*2026-12-28 07:50｜Dean Bilton*
+
+With the MCG Test in the balance Australia's fast bowlers went searching for their trademark magic. This time, it was nowhere to be found.
+
+標籤：Cricket、Sport
+
+
+---
+### Airnorth cancels multiple flights as engineers take protected action
+
+*2026-12-28 07:46｜Joseph Hathaway-Wilson*
+
+Multiple Airnorth flights coming in and out of the Northern Territory have been cancelled today, amid protected industrial action by the company's engineers.
+
+標籤：Air Transport Industry、Rural and Remote Communities
+
+
+---
 ### Camel farm and animal refuge at risk of closure amid tourism slump
 
 *2026-12-28 07:35｜Em Jensen*
@@ -10,7 +48,7 @@ A local business and animal refuge in the tiny town of Silverton is facing closu
 ---
 ### Live: US launches 'precision strike' against Cuba, Trump says
 
-*2026-12-28 07:22｜Georgie Hewson*
+*2026-12-28 07:22｜Georgie Hewson and Tessa Flemming*
 
 President Donald Trump says US forces have launched a "precision strike" against Cuba, destroying a military facility and shipyard in Havana. Follow live.
 
@@ -28,11 +66,11 @@ Tasmanians concerned about the use of antibiotics on salmon farms have shared th
 
 
 ---
-### Bangladesh's ousted PM Hasina plans risky return despite death sentence
+### Ousted Bangladesh PM says she was turned back from border crossing
 
 *2026-12-28 06:32｜Libby Hogan*
 
-The ousted leader visits the Indian border in her first public appearance since 2024, ahead of a planned return home from self-imposed exile.
+Ousted former prime minister Sheikh Hasina says she has been turned back while attempting to enter Bangladesh from India, where she has been living in exile for more than two years.
 
 標籤：World Politics、Law, Crime and Justice、Human Rights、Courts
 
@@ -88,11 +126,11 @@ Affected communities say David Jones stores will be missed, limiting in-store re
 
 
 ---
-### Live: Tribeca Loyal nears Hobart finish line
+### Live: Tribeca Loyal takes out Line Honours in Sydney Hobart race
 
 *2026-12-28 05:02｜Daniel Miller*
 
-Tribeca Loyal has reached the River Derwent and is speeding towards the finish line, hoping to take out Line Honours in the 2026 Sydney Hobart Yacht Race.
+The supermaxi pulled far ahead of its competition to power to a speedy finish in Hobart, taking out Line Honours for 2026.
 
 標籤：Sailing
 
@@ -134,7 +172,7 @@ Singapore prosecutors charge cloud-computing firm Megaspeed, under investigation
 
 Nan's Early Learning Centre says it will rebuild and return to operations as soon as possible, after the site was destroyed by a fire deemed suspicious by authorities.
 
-標籤：Fires、Child Care
+標籤：Bushfires、Child Care
 
 
 ---
@@ -154,7 +192,7 @@ A Chinese-company’s international legal challenge over the Port of Darwin coul
 
 Catastrophic fire conditions are forecast for four of South Australia's districts tomorrow, with authorities warning of potentially "very significant" consequences to any breakouts and urging members of the public to rethink travel plans.
 
-標籤：Fires、Public Emergencies、Weather、Bushfires、Emergency Services
+標籤：Bushfires、Public Emergencies、Weather、Emergency Services
 
 
 ---
@@ -205,43 +243,3 @@ If you are desperate for fridge space, have leftovers to finish before travellin
 Kiera Austin says disappointment from failing to make the final at the Commonwealth Games has turned into determination as the Diamonds chase another World Cup.
 
 標籤：Netball、Sport
-
-
----
-### Man charged over 1970 killing of teenage girl in Colorado
-
-*2026-12-28 01:21*
-
-After 56 years, police have made an arrest in relation to the killing of US 15-year-old Marilee Burt.
-
-標籤：Courts、Missing Person、Crime
-
-
----
-### Couple airlifted from sinking jetski after tangled rope causes damage
-
-*2026-12-28 00:55｜Gemma Ferguson*
-
-Two people have been rescued by a helicopter after their jetski was damaged near a remote NT island, with tidal conditions complicating the rescue mission.
-
-標籤：Marine Incidents、Police
-
-
----
-### The island that is 'the nearest thing to utopia' is at a turning point
-
-*2026-12-27 23:37｜James Tugwell*
-
-Next to a former leper colony on an island that was once home to a punitive government-run reserve, some residents want to open their tropical paradise to tourism. But the locals are divided.
-
-標籤：Indigenous Culture、Travel and Tourism、History
-
-
----
-### Parks closed, trains cancelled as Vic prepares for catastrophic fire danger
-
-*2026-12-27 23:35｜Tyrone Dalton*
-
-Parks Victoria is asking campers leave today ahead of national park closures due to fire conditions in the Mallee, Wimmera and South West districts.
-
-標籤：Fires、Emergency Services

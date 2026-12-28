@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-28T07:35:09+00:00</updated>
+  <updated>2026-12-28T08:15:03+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,61 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/two-people-dead-after-jetski-incident-altona-beach-melbourne/107541472</id>
+    <title>Breaking: Two dead after jetski hits swimmers at Melbourne beach</title>
+    <updated>2026-12-28T08:15:03+00:00</updated>
+    <content type="html"><![CDATA[<p>Four people were pulled from the water at Altona Beach but a man and girl died at the scene.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/two-people-dead-after-jetski-incident-altona-beach-melbourne/107541472"/>
+    <summary>Four people were pulled from the water at Altona Beach but a man and girl died at the scene.</summary>
+    <published>2026-12-28T08:15:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/quick-hits-australia-new-zealand-boxing-day-test-day-three/107534822</id>
+    <title>Quick hits: Blundell raises a dirty rag and a trans-Tasman injustice remembered</title>
+    <updated>2026-12-28T08:08:25+00:00</updated>
+    <author>
+      <name>Henry Hanson</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Beige Brigade down their drinks in the name of a wronged countryman and Tom Blundell makes history with an unwashed towel. Here are the quick hits from day three of the Boxing Day Test.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/quick-hits-australia-new-zealand-boxing-day-test-day-three/107534822"/>
+    <summary>The Beige Brigade down their drinks in the name of a wronged countryman and Tom Blundell makes history with an unwashed towel. Here are the quick hits from day three of the Boxing Day Test.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-28T08:08:25+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/australia-new-zealand-boxing-day-test-day-three-analysis/107540452</id>
+    <title>Australia's fast bowlers go searching for trademark magic, but come up empty</title>
+    <updated>2026-12-28T07:50:01+00:00</updated>
+    <author>
+      <name>Dean Bilton</name>
+    </author>
+    <content type="html"><![CDATA[<p>With the MCG Test in the balance Australia's fast bowlers went searching for their trademark magic. This time, it was nowhere to be found.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/australia-new-zealand-boxing-day-test-day-three-analysis/107540452"/>
+    <summary>With the MCG Test in the balance Australia's fast bowlers went searching for their trademark magic. This time, it was nowhere to be found.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-28T07:50:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/airnorth-cancels-nt-flights-amid-engineers-industrial-action/107540870</id>
+    <title>Airnorth cancels multiple flights as engineers take protected action</title>
+    <updated>2026-12-28T07:46:59+00:00</updated>
+    <author>
+      <name>Joseph Hathaway-Wilson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Multiple Airnorth flights coming in and out of the Northern Territory have been cancelled today, amid protected industrial action by the company's engineers.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/airnorth-cancels-nt-flights-amid-engineers-industrial-action/107540870"/>
+    <summary>Multiple Airnorth flights coming in and out of the Northern Territory have been cancelled today, amid protected industrial action by the company's engineers.</summary>
+    <category term="Air Transport Industry"/>
+    <category term="Rural and Remote Communities"/>
+    <published>2026-12-28T07:46:59+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/tourism-slump-puts-camel-farm-animal-refuge-at-risk/107534282</id>
     <title>Camel farm and animal refuge at risk of closure amid tourism slump</title>
@@ -32,7 +87,7 @@
     <title>Live: US launches 'precision strike' against Cuba, Trump says</title>
     <updated>2026-12-28T07:22:31+00:00</updated>
     <author>
-      <name>Georgie Hewson</name>
+      <name>Georgie Hewson and Tessa Flemming</name>
     </author>
     <content type="html"><![CDATA[<p>President Donald Trump says US forces have launched a "precision strike" against Cuba, destroying a military facility and shipyard in Havana. Follow live.
 </p>]]></content>
@@ -59,15 +114,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/ousted-pm-hasina-plans-to-return-to-bangladesh/107540330</id>
-    <title>Bangladesh's ousted PM Hasina plans risky return despite death sentence</title>
+    <title>Ousted Bangladesh PM says she was turned back from border crossing</title>
     <updated>2026-12-28T06:32:59+00:00</updated>
     <author>
       <name>Libby Hogan</name>
     </author>
-    <content type="html"><![CDATA[<p>The ousted leader visits the Indian border in her first public appearance since 2024, ahead of a planned return home from self-imposed exile.
+    <content type="html"><![CDATA[<p>Ousted former prime minister Sheikh Hasina says she has been turned back while attempting to enter Bangladesh from India, where she has been living in exile for more than two years.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-28/ousted-pm-hasina-plans-to-return-to-bangladesh/107540330"/>
-    <summary>The ousted leader visits the Indian border in her first public appearance since 2024, ahead of a planned return home from self-imposed exile.</summary>
+    <summary>Ousted former prime minister Sheikh Hasina says she has been turned back while attempting to enter Bangladesh from India, where she has been living in exile for more than two years.</summary>
     <category term="World Politics"/>
     <category term="Law, Crime and Justice"/>
     <category term="Human Rights"/>
@@ -143,15 +198,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/blog-sydney-hobart-yacht-race-finish-2026/107540926</id>
-    <title>Live: Tribeca Loyal nears Hobart finish line</title>
+    <title>Live: Tribeca Loyal takes out Line Honours in Sydney Hobart race</title>
     <updated>2026-12-28T05:02:55+00:00</updated>
     <author>
       <name>Daniel Miller</name>
     </author>
-    <content type="html"><![CDATA[<p>Tribeca Loyal has reached the River Derwent and is speeding towards the finish line, hoping to take out Line Honours in the 2026 Sydney Hobart Yacht Race.
+    <content type="html"><![CDATA[<p>The supermaxi pulled far ahead of its competition to power to a speedy finish in Hobart, taking out Line Honours for 2026.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-28/blog-sydney-hobart-yacht-race-finish-2026/107540926"/>
-    <summary>Tribeca Loyal has reached the River Derwent and is speeding towards the finish line, hoping to take out Line Honours in the 2026 Sydney Hobart Yacht Race.</summary>
+    <summary>The supermaxi pulled far ahead of its competition to power to a speedy finish in Hobart, taking out Line Honours for 2026.</summary>
     <category term="Sailing"/>
     <published>2026-12-28T05:02:55+00:00</published>
   </entry>
@@ -210,7 +265,7 @@
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-28/nans-early-learning-canberra-daycare-suspicious-fire/107540418"/>
     <summary>Nan's Early Learning Centre says it will rebuild and return to operations as soon as possible, after the site was destroyed by a fire deemed suspicious by authorities.</summary>
-    <category term="Fires"/>
+    <category term="Bushfires"/>
     <category term="Child Care"/>
     <published>2026-12-28T04:16:57+00:00</published>
   </entry>
@@ -241,10 +296,9 @@
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-28/sa-bushfire-risk-catastrophic-conditions-south-east-riverland/107540556"/>
     <summary>Catastrophic fire conditions are forecast for four of South Australia's districts tomorrow, with authorities warning of potentially "very significant" consequences to any breakouts and urging members of the public to rethink travel plans.</summary>
-    <category term="Fires"/>
+    <category term="Bushfires"/>
     <category term="Public Emergencies"/>
     <category term="Weather"/>
-    <category term="Bushfires"/>
     <category term="Emergency Services"/>
     <published>2026-12-28T03:56:31+00:00</published>
   </entry>
@@ -322,64 +376,5 @@
     <category term="Netball"/>
     <category term="Sport"/>
     <published>2026-12-28T01:49:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/man-charged-over-death-of-marilee-burt-1970/107540228</id>
-    <title>Man charged over 1970 killing of teenage girl in Colorado</title>
-    <updated>2026-12-28T01:21:52+00:00</updated>
-    <content type="html"><![CDATA[<p>After 56 years, police have made an arrest in relation to the killing of US 15-year-old Marilee Burt.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/man-charged-over-death-of-marilee-burt-1970/107540228"/>
-    <summary>After 56 years, police have made an arrest in relation to the killing of US 15-year-old Marilee Burt.</summary>
-    <category term="Courts"/>
-    <category term="Missing Person"/>
-    <category term="Crime"/>
-    <published>2026-12-28T01:21:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/two-rescued-jetski-failed-near-the-vernon-islands-marine-rescue/107540112</id>
-    <title>Couple airlifted from sinking jetski after tangled rope causes damage</title>
-    <updated>2026-12-28T00:55:34+00:00</updated>
-    <author>
-      <name>Gemma Ferguson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Two people have been rescued by a helicopter after their jetski was damaged near a remote NT island, with tidal conditions complicating the rescue mission.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/two-rescued-jetski-failed-near-the-vernon-islands-marine-rescue/107540112"/>
-    <summary>Two people have been rescued by a helicopter after their jetski was damaged near a remote NT island, with tidal conditions complicating the rescue mission.</summary>
-    <category term="Marine Incidents"/>
-    <category term="Police"/>
-    <published>2026-12-28T00:55:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/tourism-palm-island-walking-tracks-divisive/107382984</id>
-    <title>The island that is 'the nearest thing to utopia' is at a turning point</title>
-    <updated>2026-12-27T23:37:50+00:00</updated>
-    <author>
-      <name>James Tugwell</name>
-    </author>
-    <content type="html"><![CDATA[<p>Next to a former leper colony on an island that was once home to a punitive government-run reserve, some residents want to open their tropical paradise to tourism. But the locals are divided.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/tourism-palm-island-walking-tracks-divisive/107382984"/>
-    <summary>Next to a former leper colony on an island that was once home to a punitive government-run reserve, some residents want to open their tropical paradise to tourism. But the locals are divided.</summary>
-    <category term="Indigenous Culture"/>
-    <category term="Travel and Tourism"/>
-    <category term="History"/>
-    <published>2026-12-27T23:37:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/vic-fire-danger-catastrophic-wimmera-mallee-bans-parks-closures/107540004</id>
-    <title>Parks closed, trains cancelled as Vic prepares for catastrophic fire danger</title>
-    <updated>2026-12-27T23:35:09+00:00</updated>
-    <author>
-      <name>Tyrone Dalton</name>
-    </author>
-    <content type="html"><![CDATA[<p>Parks Victoria is asking campers leave today ahead of national park closures due to fire conditions in the Mallee, Wimmera and South West districts.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/vic-fire-danger-catastrophic-wimmera-mallee-bans-parks-closures/107540004"/>
-    <summary>Parks Victoria is asking campers leave today ahead of national park closures due to fire conditions in the Mallee, Wimmera and South West districts.</summary>
-    <category term="Fires"/>
-    <category term="Emergency Services"/>
-    <published>2026-12-27T23:35:09+00:00</published>
   </entry>
 </feed>

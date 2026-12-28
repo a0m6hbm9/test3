@@ -90,6 +90,30 @@
 
 
 ---
+### 击败南非队的我国年轻国际象棋手今天将与美国和亚美尼亚队较量
+
+*2026-12-27 13:25｜Sherzod Isayev*
+
+在土耳其伊斯坦布尔市举行的国际象棋中小学生“FIDE ISCF World Schools Team Championship 2026”团体世界锦标赛小组赛首轮比赛已进行。
+
+
+---
+### 五人制足球：关注与认可保障新的胜利
+
+*2026-12-26 21:44｜Sherzod Isayev*
+
+从事体育和运动、发现新人才不仅是胜负感，更是巨大劳动、奉献和多年形成的经验学校。
+
+
+---
+### 适应性体育项目：坚韧者们夺得冠军
+
+*2026-12-26 21:24｜Sherzod Isayev*
+
+在乌兹别克斯坦适应性体育项目协会与乌兹别克斯坦盲人体育联合会合作举办的柔道——即视力障碍者全国锦标赛中，选出了最技艺精湛者。
+
+
+---
 ### 美国：委内瑞拉之后轮到古巴了吗？
 
 *2026-12-26 16:55｜Sherzod Isayev*
@@ -137,22 +161,6 @@
 *2026-12-25 15:41｜Sherzod Isayev*
 
 乌兹别克斯坦柔道运动员穆扎法尔别克·图拉博耶夫被认定为在“World Judo Masters”赛事中于不同重量级别两次夺冠的唯一运动员。
-
-
----
-### 铁尔梅兹柔道乌兹别克斯坦锦标赛开幕
-
-*2026-12-25 13:50｜Sherzod Isayev*
-
-全国锦标赛首日，男女多个重量级别的冠军已产生。
-
-
----
-### 乌兹别克斯坦正从原料销售国转变为成品和民族品牌出口国
-
-*2026-12-25 13:25｜Sherzod Isayev*
-
-沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表的咨文继续进行。
 
 
 ---
@@ -242,13 +250,31 @@
 
 
 ---
+### 乌兹别克斯坦正从原料销售国转变为成品和民族品牌出口国
+
+*2026-12-25 13:25｜Sherzod Isayev*
+
+沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表的咨文继续进行。
+
+
+---
 ### 克里斯蒂亚诺·罗纳尔多又向历史里程碑迈进一步
 
 *2026-12-24 10:01｜Sherzod Isayev*
 
 沙特阿拉伯超级杯决赛中，“利雅得胜利”队以3:1战胜“吉达国民”队，成为赛事冠军。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/12/28/17/42/MqpbRxxkOqLFC4htJltOi7lVpYWISJ4c_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>克里斯蒂亚诺·罗纳尔多又创下一项纪录</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F12%2F28%2F17%2F42%2FMqpbRxxkOqLFC4htJltOi7lVpYWISJ4c_low.jpg&q=75"></div><p align="center"><em>克里斯蒂亚诺·罗纳尔多又创下一项纪录</em></p>
+
+
+---
+### 俄罗斯空军基地遭到大规模袭击
+
+*2025-06-02 08:30｜Sherzod Isayev*
+
+6月1日夜间，俄罗斯战略航空兵的“奥列尼亚”（摩尔曼斯克州）、“别拉亚”（伊尔库茨克州）、“伊万诺沃”和“佳吉列沃”（梁赞）机场遭到大规模无人机袭击。据英国广播公司（BBC）乌克兰新闻社消息人士称，这是乌克兰安全部队（SFU）代号“Pautina”的特别行动，据初步统计，此次行动给俄罗斯造成了约20亿美元的损失。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F21%2F12%2F36%2FU1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg&q=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
 
 
 ---
@@ -260,21 +286,11 @@
 
 
 ---
-### 俄罗斯空军基地遭到大规模袭击
-
-*2025-06-02 08:30｜Sherzod Isayev*
-
-6月1日夜间，俄罗斯战略航空兵的“奥列尼亚”（摩尔曼斯克州）、“别拉亚”（伊尔库茨克州）、“伊万诺沃”和“佳吉列沃”（梁赞）机场遭到大规模无人机袭击。据英国广播公司（BBC）乌克兰新闻社消息人士称，这是乌克兰安全部队（SFU）代号“Pautina”的特别行动，据初步统计，此次行动给俄罗斯造成了约20亿美元的损失。
-
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/21/12/36/U1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
-
-
----
 ### 视频
 
 *2026-09-06*
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/25/b53180aec22b9c3541b8cd29c77273be_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F25%2Fb53180aec22b9c3541b8cd29c77273be_low.jpg&q=75"></div>
 
 
 ---
@@ -284,7 +300,7 @@
 
 沙夫卡特·米尔济约耶夫向首任总统塑像敬献了花圈。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/02/03/08/55/2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>每周摘要</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F02%2F03%2F08%2F55%2F2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg&q=75"></div><p align="center"><em>每周摘要</em></p>
 
 
 ---
@@ -294,7 +310,7 @@
 
 独立为乌兹别克斯坦科学家融入世界科学、与外国科研中心建立联系、参与国际科研项目开辟了广阔的机遇。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/25/15/53/oZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F25%2F15%2F53%2FoZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg&q=75"></div>
 
 在日内瓦联合国总部，中亚的科学和精神遗产得到了展示。
 
@@ -306,7 +322,7 @@
 
 《国际新闻》节目详细介绍了世界信息领域的最新新闻。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/18/13/41/3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F18%2F13%2F41%2F3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png&q=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
 
 
 ---
@@ -364,7 +380,7 @@
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫于12月24日接见了由伊朗伊斯兰共和国外交部长赛义德·阿巴斯·阿拉格齐率领的代表团。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2021/03/08/13/20/usVUxOnTBbmMgpqNSSmIy2N7G0GpoUeA_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦副总理会见伊朗外交部长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F03%2F08%2F13%2F20%2FusVUxOnTBbmMgpqNSSmIy2N7G0GpoUeA_low.jpg&q=75"></div><p align="center"><em>乌兹别克斯坦副总理会见伊朗外交部长</em></p>
 
 
 ---
@@ -374,7 +390,7 @@
 
 12月24日，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫与土库曼人民民族领袖、土库曼斯坦人民委员会主席古尔班古雷·别尔德穆哈梅多夫进行了电话交谈。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/12/18/36/fsaxl29lFcexVLDp2Jfjdi2iklCEsWcR_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦和土库曼斯坦领导人通了电话</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F12%2F18%2F36%2Ffsaxl29lFcexVLDp2Jfjdi2iklCEsWcR_low.jpg&q=75"></div><p align="center"><em>乌兹别克斯坦和土库曼斯坦领导人通了电话</em></p>
 
 
 ---
@@ -407,19 +423,3 @@
 *2026-12-16 16:00｜Sherzod Isayev*
 
 最高会议参议院主席坦齐拉·纳尔巴耶娃会见了欧盟中亚事务特别代表爱德华·斯蒂普赖斯。
-
-
----
-### 欧安组织：国际经验将服务于乌兹别克斯坦模式
-
-*2026-12-23 19:20｜Sherzod Isayev*
-
-中亚地区正展现出区域合作的新机遇。在这一进程中，与国际组织建立伙伴关系、将先进经验适配本国条件以及共同解决涉及总体安全的问题具有重要意义。欧洲安全与合作组织（欧安组织）在乌兹别克斯坦的活动也正是基于这些原则发展的。
-
-
----
-### 沙特阿拉伯航空公司将开通飞往纳曼干的定期航班
-
-*2026-12-23 15:25｜Sherzod Isayev*
-
-乌兹别克斯坦航空运输市场迎来一家新的外国航空公司。在我国地区机场融入国际航线网络项目框架内，乌兹别克斯坦与沙特阿拉伯之间的航空交通地理又扩展了一个重要方向。

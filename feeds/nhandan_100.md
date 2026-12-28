@@ -50,7 +50,7 @@
 
 越南国家航空于2027年1月1日增开胡志明市—奠边航线航班是一项务实举措，体现了该航司与奠边省携手招商引资、吸引游客、发展旅游业的积极行动。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fyIcV7yJyD9W5FV48hupAX/1-9741.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fyIcV7yJyD9W5FV48hupAX/1-9741.jpg.avif?w=800&ssl=1&quality=65"></div>
 
 奠边省已做好各项准备，迎接游客前来参观、体验樱花节。（黎兰 摄）
 
@@ -108,11 +108,11 @@
 
 我依然缓步前行。这里是格贺族、占族的文化空间，回荡着竹筒琴T’rưng的悠扬旋律、锣铮声、笛声、鼓声和扇舞。这里也是小提琴、吉他等乐器交织的艺术空间。在高原清冷的阳光下，还能听到来自京北地区的连兄、连姐在这片绿色高原安家创业后带来的官贺民歌。正因如此，音乐家武铁才创作出《在高原聆听官贺曲》这首乐曲，以悠扬旋律抒发对这片红土地的深深眷恋。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW3yZvP_ndJ6ubP4cpSpaIvYeQ7eLTZ5qgOcH71XJjh1u/8.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW3yZvP_ndJ6ubP4cpSpaIvYeQ7eLTZ5qgOcH71XJjh1u/8.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 大叻花节期间，春香湖畔的文化艺术体验空间。（宝文 摄）
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW8C3JqubmY_MXetSVvsLb9keQ7eLTZ5qgOcH71XJjh1u/9.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW8C3JqubmY_MXetSVvsLb9keQ7eLTZ5qgOcH71XJjh1u/9.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 大叻花节期间，春香湖畔响起官贺民歌。（宝文 摄）
 
@@ -152,7 +152,7 @@
 
 大叻自古以来便是一座花园城市，花园与街巷交融相映。蜿蜒起伏的道路、环绕城区的片片花园，簇拥着一幢幢宁静安详的民居。加之清新宜人的气候，大叻农民的形象为这座高原山城增添了独特的色彩。同样是常年与草木田园为伴的农耕生活，但他们身上始终透着一份自在与从容，仿佛从未经历过辛劳。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2VnwqcPFn_BjXMwCowAGzrc/17.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2VnwqcPFn_BjXMwCowAGzrc/17.jpg.avif?w=800&ssl=1&quality=70"></div>
 
 春香湖畔的艺术花卉空间。（宝文 摄）
 
@@ -374,7 +374,7 @@
 
 黎明兴总理及越南高级代表团参观了由5个主展厅组成的展区，展厅陈列约2000幅图片、史料和实物。展厅不仅留存教育记忆，也印证了困难时期中国人民对越南的帮助，体现了两国传统友谊在新时代的延续。自建成并对外开放以来，多位越南高层领导人曾参访纪念馆，彰显了这一红色地标的特殊意义。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByeqClTvRFCyOxHdngkWn9qDkaT9Ypx1iLs965__mKhJerxBjLumAC6pUgluua3ZiGUqkucuwMG6roV5xVO1GuJKcWjV75c9MfE-2gW1S7FOQD_v_uJnDNrLDy1cQcdcVf5nkvhgyxHmVW3byWv0MUNI/vna-potal-thu-tuong-le-minh-hung-tham-nha-ky-niem-cac-truong-hoc-viet-nam-tai-que-lam-1415.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByeqClTvRFCyOxHdngkWn9qDkaT9Ypx1iLs965__mKhJerxBjLumAC6pUgluua3ZiGUqkucuwMG6roV5xVO1GuJKcWjV75c9MfE-2gW1S7FOQD_v_uJnDNrLDy1cQcdcVf5nkvhgyxHmVW3byWv0MUNI/vna-potal-thu-tuong-le-minh-hung-tham-nha-ky-niem-cac-truong-hoc-viet-nam-tai-que-lam-1415.jpg.avif?w=800&ssl=1&quality=70"></div>
 
 黎明兴总理与各位代表合影。（图片来源：越通社）
 

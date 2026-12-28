@@ -2,7 +2,7 @@
 
 *2026-12-22 03:05｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FSa4cMs2kuB7BQcJAj&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FBNqMEmPJgZKeebhrp&q=75"></div>
 
 蒙通社乌兰巴托12月22日电， 2026年，蒙古国国家队共有216名运动员，在51名教练员的指导下，参加冬季、夏季及残疾人体育项目等26个运动项目的训练和备战工作。全年，国家队运动员参加了包括世界锦标赛、亚洲锦标赛、亚运会、大满贯赛、大奖赛等在内的54项国际赛事，共获得165枚奖牌。
 
@@ -22,7 +22,7 @@
 
 *2026-12-21 08:08｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FBNqMEmPJgZKeebhrp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FdACiWiPmrgpDE2Cr8&q=75"></div>
 
 蒙通社乌兰巴托12月21日电， 将于2026年12月21日至12月27日举行的活动目录：
 
@@ -60,7 +60,7 @@
 
 *2026-12-24 04:53｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FvLdKT5d6sCrSY9JYG&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FBNqMEmPJgZKeebhrp&q=75"></div>
 
 蒙通社乌兰巴托12月24日电， 据政府新闻办消息，蒙古国总理、国家儿童委员会主席尼·乌其日勒今日向33名在才艺、学识、劳动贡献及公益事业等方面表现突出、发挥同龄人榜样作用的青少年及儿童颁发了“2026年度杰出青少年及儿童”荣誉证书，并向他们表示祝贺。
 
@@ -77,6 +77,44 @@
 他还表示，孩子们的成就充分证明，只要给予青少年及儿童信任和机会，他们就能够实现自己的理想。作为成年人，必须将所有关于关爱儿童的承诺转化为实际行动。因此，蒙古国政府正在全国范围内开展“为了青少年及儿童，说到做到，就必须付诸行动”全国性倡议。
 
 他强调，无论青少年及儿童生活在哪里，都应享有平等机会，接受优质教育，在健康、安全的环境中成长，并充分发展自身才能。蒙古国政府正致力于为所有青少年及儿童创造这样的条件。
+
+
+---
+### 任命哈·钢呼亚格为家庭劳动和社会保障部部长
+
+*2026-12-28 07:53｜lkhavgadulam*
+
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/hnPZdz5eH6qQLQ4Jw?w=1200&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托12月28日电， 蒙古国总理尼·乌其日勒依据《蒙古国宪法》和《蒙古国政府法》，在行使特别授权的范围内，免去特•奥巴基尔的家庭劳动和社会保障部部长职务，并任命国家大呼拉尔议员哈·钢呼亚格担任该职务。
+
+总理指出，为顺利落实政府施政纲领，支持家庭和人的全面发展、增加就业机会、保障公民社会福利、提高家庭收入和生活质量至关重要。家庭劳动和社会保障部应发挥引领作用，加快推进从社会福利向劳动就业转型的政策，确保社会保险体系的可持续性，并向广大民众提供便捷、高效且普惠的社会保障服务。
+
+总理表示，考虑到哈·钢呼亚格议员在私营企业、立法机关及行政机关的工作经验，以及其对经济和商业环境的深入了解和组织管理能力，相信他能够成功落实该领域的政策与改革，因此委以这一重要职责。
+
+总理还表示，“我将要求政府全体成员尊重法律、忠诚公正地履行国家公务，遵循内阁集体负责原则，保持统一立场，并承担高度的道德责任和工作绩效责任，使劳动者实现就业、让家庭拥有稳定收入、让民众获得社会保障，应当成为国家可持续发展的基础，也是政府政策所要实现的最终目标。”
+
+国家大呼拉尔议员哈·钢呼亚格的工作经历：
+
+2003年起，担任“赫拉集团”创始人及董事会主席；
+
+2008—2014年，担任“Remicon”股份公司董事会主席；
+
+2013年起，成为“CEO”俱乐部成员；
+
+2013年起，成为YPO（蒙古国分会）成员；
+
+2015—2017年，担任蒙古国经济论坛组委会成员；
+
+2018年，担任巴彦高勒区蒙古人民党领导委员会成员及第22分区党支部书记；
+
+2019年，担任“ЗХЗ UB”俱乐部所有者及董事会成员；
+
+2020—2024年，担任国家大呼拉尔议员；
+
+2025年，担任国家大呼拉尔预算常设委员会主席；
+
+2025—2026年，担任蒙古国政府成员、蒙古国副总理；
 
 
 ---
@@ -102,7 +140,7 @@
 
 蒙通社乌兰巴托12月28日电，蒙通社评出2026年全球要闻。 军事突袭：马杜罗因涉毒指控遭“被绑架” 2026年伊始，在1月3日凌晨，美军特种部队“三角洲部队”在委内瑞拉首都加拉加斯实施了一项名为“绝...
 
-<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/okSuLiFwLBNA4usR6?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/hnPZdz5eH6qQLQ4Jw?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月28日电， 蒙通社评出2026年度全球要闻。
 
@@ -202,7 +240,7 @@
 
 *2026-12-28 02:22｜Myagmardulam S*
 
-<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/okSuLiFwLBNA4usR6?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/FYCLxD5zTRQm2v4EZ?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月28日电， 将于2026年12月28日至2027年1月3日举行的活动目录：
 
@@ -234,7 +272,7 @@
 
 *2026-12-26 06:49｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FvLdKT5d6sCrSY9JYG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/esKBbQKJZvs4nXkfF?w=1200&ssl=1&quality=75"></div>
 
 据蒙通社驻色楞格省记者报道， 蒙古国前任总统倡议实施的“十亿棵树”国家行动框架下，色楞格省今年进一步加大植树造林和森林恢复工作力度，在全省11个县的2120公顷土地上种植了超过530万株树苗。
 
@@ -254,7 +292,7 @@
 
 *2026-12-25 10:48｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FSa4cMs2kuB7BQcJAj&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F77pPiGkeAkBkDtnZ6&q=75"></div>
 
 蒙通社乌兰巴托12月25日电， 12月23日，蒙古国外长巴·巴特策策格会见了即将结束任期的日本驻蒙古国大使井川原贤。
 
@@ -274,7 +312,7 @@
 
 蒙通社乌兰巴托12月25日电，“巴嘎诺尔”股份公司计划于2027年开采495万吨煤炭，实现2913亿图格里克的营业收入。与此同时，公司表示，计划将土壤剥离量减少7.5%，控制在1980万立方米。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FSa4cMs2kuB7BQcJAj&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FG9ztAZv9AjPdr9mji&q=75"></div>
 
 “巴嘎诺尔”股份公司计划于2027年开采495万吨煤炭，实现2913亿图格里克的营业收入。与此同时，公司表示，计划将土壤剥离量减少7.5%，控制在1980万立方米。
 
@@ -290,7 +328,7 @@
 
 蒙通社乌兰巴托12月25日电，据外交部新闻办消息，蒙古国外交部长巴·巴特策策格于12月25日向蒙古国驻中国呼和浩特总领事特·扎纳巴扎尔颁发了领事证书。 期间，外交部长巴特策策格强调，发展与中国的友好关...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F5Rx4r5KdZ7nmAaXuD&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/5Rx4r5KdZ7nmAaXuD?w=1200&ssl=1&quality=75"></div>
 
 据外交部新闻办消息，蒙古国外交部长巴·巴特策策格于12月25日向蒙古国驻中国呼和浩特总领事特·扎纳巴扎尔颁发了领事证书。
 
@@ -304,7 +342,7 @@
 
 *2026-12-25 03:14｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FBaBkZfnii6h9WvEgx&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FBNqMEmPJgZKeebhrp&q=75"></div>
 
 蒙通社乌兰巴托12月25日电， 据外交部新闻办消息，12月24日，蒙古国外交部举行了以明·杭达多尔济命名的纪念堂揭幕仪式。杭达多尔济是蒙古国著名政治家、蒙古现代外交事业的奠基人之一，也是蒙古国首任外交部长，曾获和硕亲王封号。
 
@@ -324,7 +362,7 @@
 
 *2026-12-25 02:07｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FSa4cMs2kuB7BQcJAj&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FignaPpkXxLiK9ZJYB&q=75"></div>
 
 蒙通社乌兰巴托12月25日电， 据政府新闻办消息，蒙古国总理尼·乌其日勒于12月24日会见了国内企业代表，就增加国内制造业产品出口、扩大进入国外市场的机遇，以及消除企业经营活动中面临的障碍等问题进行交流。
 
@@ -340,7 +378,7 @@
 
 *2026-12-24 08:33｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FvLdKT5d6sCrSY9JYG&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FBNqMEmPJgZKeebhrp&q=75"></div>
 
 蒙通社乌兰巴托12月24日电， 蒙古国经济发展部认定，“成吉思汗”国家博物馆已全面满足被评定为科研机构的各项考核标准，并于12月23日正式授予其“科研机构”资格认证。
 
@@ -388,7 +426,7 @@
 
 蒙通社乌兰巴托12月24日电，蒙古国政府于2026年12月23日的例行会议上决定，自2027年1月1日起，重新调整并上调国家队运动员、教练员及队医的工资。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FSa4cMs2kuB7BQcJAj&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/FYCLxD5zTRQm2v4EZ?w=1200&ssl=1&quality=75"></div>
 
 蒙古国政府于2026年12月23日的例行会议上决定，自2027年1月1日起，重新调整并上调国家队运动员、教练员及队医的工资。
 
@@ -404,7 +442,7 @@
 
 蒙通社乌兰巴托12月24日电，蒙古国文化使者、蒙古族口簧琴协会主席宾·纳仁德勒格尔荣获蒙古国旅游协会颁发的“金星奖”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FSa4cMs2kuB7BQcJAj&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FG9ztAZv9AjPdr9mji&q=75"></div>
 
 蒙古国文化使者、蒙古族口簧琴协会主席宾·纳仁德勒格尔荣获蒙古国旅游协会颁发的“金星奖”。
 
@@ -414,29 +452,13 @@
 
 
 ---
-### 电动汽车及插电式混合动力汽车的特别消费税减免政策延长至2030年
-
-*2026-12-24 02:34｜lkhavgadulam*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FSa4cMs2kuB7BQcJAj&q=75"></div>
-
-蒙通社乌兰巴托12月24日电， 蒙古国政府在12月23日召开的会议上决定，自2027年1月1日起至2030年1月1日止，将外接电源充电式混合动力汽车及纯电动汽车的特别消费税税率调整为《特别消费税法》第6.3条规定税额的0%；自2030年1月1日起，税率调整为规定税额的50%。
-
-此外，政府还通过附件批准了免征关税的相关清单，包括电动汽车充电设备、太阳能电池板，以及自生产之日起使用年限不超过一年的客运和货运电动汽车及机械设备。
-
-在绿色减免政策框架下，蒙古国提出到2030年将可再生能源在能源生产中的占比提高至30%，并降低能源行业的温室气体排放。同时，蒙古国根据国家大呼拉尔2020年第52号决议批准的《远景2050》蒙古国长期发展政策，已将向绿色经济转型列为国家发展目标。
-
-蒙古国的汽油和柴油供应高度依赖国外市场。因此，为逐步降低对石油产品进口的依赖、实现能源来源多元化，政府决定通过税收政策支持电动交通工具及机械设备的普及，并鼓励建设利用可再生能源满足电动交通工具用电需求的基础设施。
-
-
----
 ### 额尔登特塔旺陶拉盖公司将于2027年第一季度通过查干德勒乌拉—乌勒吉口岸出口煤炭
 
 *2026-12-23 08:27｜Myagmardulam S*
 
 蒙通社乌兰巴托12月23日电，额尔登特塔旺陶拉盖公司领导人近日赴中国内蒙古自治区阿拉善盟考察，就启动查干德勒乌拉—乌勒吉口岸煤炭运输试运行事宜进行商讨。双方商定，计划于2027年第一季度通过该口岸出口煤炭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FSa4cMs2kuB7BQcJAj&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/5Rx4r5KdZ7nmAaXuD?w=1200&ssl=1&quality=75"></div>
 
 额尔登特塔旺陶拉盖公司领导人近日赴中国内蒙古自治区阿拉善盟考察，就启动查干德勒乌拉—乌勒吉口岸煤炭运输试运行事宜进行商讨。双方商定，计划于2027年第一季度通过该口岸出口煤炭。
 
@@ -452,7 +474,7 @@
 
 *2026-12-22 07:25｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FSa4cMs2kuB7BQcJAj&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FG9ztAZv9AjPdr9mji&q=75"></div>
 
 蒙通社乌兰巴托12月22日电， 据经济发展部消息，蒙古国第一副总理兼经济发展部长扎·恩赫巴雅尔在俄罗斯访问期间，于圣彼得堡市会见了俄罗斯天然气工业股份公司管理委员会主席阿列克谢·鲍里索维奇·米勒，双方就天然气领域合作及重大项目进展情况交换了意见。
 
@@ -470,7 +492,7 @@
 
 *2026-12-21 08:25｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FSa4cMs2kuB7BQcJAj&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/FYCLxD5zTRQm2v4EZ?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月21日电， 蒙古国科学院国际研究所与俄罗斯联邦驻蒙古国大使馆合作，在蒙古国科学院下设立了俄罗斯研究中心。
 
@@ -500,7 +522,7 @@
 
 *2026-12-11 10:53｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FSa4cMs2kuB7BQcJAj&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/5Rx4r5KdZ7nmAaXuD?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月11日电， 12月4日至6日，ENJOY AI 2026全球总决赛暨横店影视AI科技嘉年华在中国浙江省横店举办，世界81个国家和地区的青少年选手通过人工智能与科技技能展开激烈角逐。代表蒙古国参加本届比赛的蒙古国第11普通教育学校的学生再创佳绩，超越以往成绩，在世界舞台上取得了历史性突破。
 
@@ -514,7 +536,7 @@
 
 *2026-12-23 09:33｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FSa4cMs2kuB7BQcJAj&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/FYCLxD5zTRQm2v4EZ?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月23日电， “ToyArt Studio”创始人扎·娜木图雅在匈牙利首都布达佩斯开设了个人艺术画廊，并以蒙古画家巴·奥特贡图布登的部分代表作品举办了首场画展。
 
@@ -536,7 +558,7 @@
 
 *2026-12-22 03:21｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FSa4cMs2kuB7BQcJAj&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/FYCLxD5zTRQm2v4EZ?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月22日电， 2026汕头马拉松比赛于12月20日在中国广东省汕头市举行，来自全球各地近两万名参赛选手相聚汕头。蒙古国田径运动员、国际大师丹·甘图勒嘎参加本次比赛半程马拉松，以1小时09分02秒成绩夺冠。
 
@@ -608,7 +630,7 @@
 
 *2026-12-21 08:18｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FSa4cMs2kuB7BQcJAj&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/FYCLxD5zTRQm2v4EZ?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月21日电， 我叫米·巴特额尔等，现就读于蒙古国乌布苏省阿尔拜赫雷县“Merged”实验学校五年级。
 
@@ -630,7 +652,7 @@
 
 *2026-12-11 09:53｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FSa4cMs2kuB7BQcJAj&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/FYCLxD5zTRQm2v4EZ?w=1200&ssl=1&quality=75"></div>
 
 我从事自然保护和旅游业工作已有20多年。在这段时间里，通过自身的工作经历，我深刻认识到自然保护工作的价值，以及将自然资源和生物多样性遗产传承给子孙后代的重要性。我所负责的主要工作是推动乌布苏湖盆地国家特别保护区的旅游业朝着生态友好、负责任的方向发展。为此，我一直致力于规划旅游线路、完善露营点布局、提高周边地区居民参与自然保护工作的积极性，以及通过旅游活动宣传和普及自然保护的重要意义。
 
@@ -896,7 +918,7 @@
 
 *2026-12-14 10:01｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FSa4cMs2kuB7BQcJAj&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/hnPZdz5eH6qQLQ4Jw?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月14日电， 蒙古国邮政股份有限公司正式发行了以“蒙古皮革艺术”为主题的1套8枚邮票。为纪念 “青铜鹿” 蒙古皮革艺术协会成立10周年而发行的邮票首发仪式于12月13日在“成吉思汗”国家博物馆举行。
 
@@ -914,7 +936,7 @@
 
 蒙通社乌兰巴托12月7日电，据蒙古国总统2026年1月24日签署的《关于发展和推广蒙古骆驼文化》的第11号命令，冬季骆驼文化遗产节暨第六届全国牧驼人大会将于2027年1月24日至25日在南戈壁省达兰扎德嘎德县举行。上述活动筹备工作组于12月2日在国家宫召开了会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FSa4cMs2kuB7BQcJAj&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/hnPZdz5eH6qQLQ4Jw?w=1200&ssl=1&quality=75"></div>
 
 根据蒙古国总统2026年1月24日签署的《关于发展和推广蒙古骆驼文化》的第11号命令，冬季骆驼文化遗产节暨第六届全国牧驼人大会将于2027年1月24日至25日在南戈壁省达兰扎德嘎德县举行。上述活动筹备工作组于12月2日在国家宫召开了会议。
 
@@ -928,7 +950,7 @@
 
 *2026-12-05 06:21｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/okSuLiFwLBNA4usR6?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/hnPZdz5eH6qQLQ4Jw?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月5日电 ，为庆祝中国传统饮食文化列入联合国教科文组织人类非物质文化遗产代表作名录，12月5日，乌兰巴托中国文化中心与中国中央广播电视总台乌兰巴托记者站联合举办“中国味道”美食活动。
 
@@ -1026,7 +1048,7 @@
 
 *2026-08-27 16:23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a8ff3fc5ab27.jpeg&q=75"></div><p align="center"><em>COP 17 时装秀</em></p>
+<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6a8ff3fc5ab27.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>COP 17 时装秀</em></p>
 
 <div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/962a230ea4cf954cccef7c8420486dcb.png?w=1200&ssl=1&quality=75"></div>
 
@@ -1164,7 +1186,7 @@
 
 彭·莫伦成为首位夺得拉力赛世界冠军的蒙古运动员
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a8ff3fc5ab27.jpeg&q=75"></div><p align="center"><em>COP 17 时装秀</em></p>
+<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6a8ff3fc5ab27.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>COP 17 时装秀</em></p>
 
 
 ---
@@ -1202,7 +1224,7 @@
 
 彭·莫伦成为首位夺得拉力赛世界冠军的蒙古运动员
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a8ff3fc5ab27.jpeg&q=75"></div><p align="center"><em>COP 17 时装秀</em></p>
+<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6a8ff3fc5ab27.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>COP 17 时装秀</em></p>
 
 
 ---
@@ -1238,6 +1260,22 @@
 
 
 ---
+### 电动汽车及插电式混合动力汽车的特别消费税减免政策延长至2030年
+
+*2026-12-24 02:34｜lkhavgadulam*
+
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/hnPZdz5eH6qQLQ4Jw?w=1200&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托12月24日电， 蒙古国政府在12月23日召开的会议上决定，自2027年1月1日起至2030年1月1日止，将外接电源充电式混合动力汽车及纯电动汽车的特别消费税税率调整为《特别消费税法》第6.3条规定税额的0%；自2030年1月1日起，税率调整为规定税额的50%。
+
+此外，政府还通过附件批准了免征关税的相关清单，包括电动汽车充电设备、太阳能电池板，以及自生产之日起使用年限不超过一年的客运和货运电动汽车及机械设备。
+
+在绿色减免政策框架下，蒙古国提出到2030年将可再生能源在能源生产中的占比提高至30%，并降低能源行业的温室气体排放。同时，蒙古国根据国家大呼拉尔2020年第52号决议批准的《远景2050》蒙古国长期发展政策，已将向绿色经济转型列为国家发展目标。
+
+蒙古国的汽油和柴油供应高度依赖国外市场。因此，为逐步降低对石油产品进口的依赖、实现能源来源多元化，政府决定通过税收政策支持电动交通工具及机械设备的普及，并鼓励建设利用可再生能源满足电动交通工具用电需求的基础设施。
+
+
+---
 ### 东戈壁省：在大戈壁保护区开展野生动物监测工作
 
 *2026-12-23 09:19｜Myagmardulam S*
@@ -1254,33 +1292,17 @@
 
 
 ---
-### 双方就“绿色长城”项目未来合作事宜交换意见
-
-*2026-12-23 07:57｜lkhavgadulam*
-
-<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/hnPZdz5eH6qQLQ4Jw?w=1200&ssl=1&quality=75"></div>
-
-蒙通社乌兰巴托12月23日电，自然环境与气候变化部国务秘书沙·巴特巴亚尔于12月22日会见了蒙韩合作“绿色长城”项目韩方负责人李俊根（音译）。李俊根因在蒙古国的工作任期届满，即将返回韩国。
-
-会谈中，双方就项目实施情况、取得的成果、第四阶段工作计划，以及进一步扩大和深化两国林业领域合作等事宜交换了意见。
-
-沙·巴特巴亚尔强调，“绿色长城”项目是充分体现蒙古国与韩国在环境保护领域合作实际成果的成功项目之一，并表示，将于近期通过项目指导委员会会议讨论与项目后续实施有关的各项事宜。
-
-此外，沙·巴特巴亚尔国务秘书代表部门全体同仁，对李俊根为蒙古国防治荒漠化、开展植树造林、在林业领域引进先进设备与技术、提升本国专业人才能力，以及加强两国友好和主频关系作所作出的重要贡献表示感谢，并祝愿他今后的工作取得更大成就。
-
-
----
 ### 蒙古国科学院中国研究中心成立暨《习近平谈治国理政》第三卷首发式举行
 
 *2026-12-01 10:46｜Ariuka Ariunbold*
 
-<div align="center"><img src="https://i0.wp.com/img.youtube.com/vi/F0ggdLPZ9Uo/hqdefault.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英泰斯事务所年度专属客户会议圆满举行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FF0ggdLPZ9Uo%2Fhqdefault.jpg&q=75"></div><p align="center"><em>英泰斯事务所年度专属客户会议圆满举行</em></p>
 
-<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6aed8f6a467f0.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6aed8f6a467f0.jpeg&q=75"></div>
 
 芭蕾舞剧《罗密欧与朱丽叶》将在蒙古国再度上演
 
-<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6ace08bee0ac3.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>全球女性议员大会圆满结束</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ace08bee0ac3.jpeg&q=75"></div><p align="center"><em>全球女性议员大会圆满结束</em></p>
 
 
 ---
@@ -1900,6 +1922,38 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 
 ---
+### 乌兰巴托市计划于明年启动“智能有轨电车”和“SkyShuttle”项目
+
+*2026-12-28 08:37｜Myagmardulam S*
+
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/hnPZdz5eH6qQLQ4Jw?w=1200&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托12月28日电， 为了提高乌兰巴托市公共交通的覆盖率、运行速度和服务质量，缓解道路交通拥堵，乌兰巴托市计划于明年引入大运量“智能有轨电车”以及采用高架桥梁结构的“SkyShuttle” （云巴） 公共交通系统。
+
+“智能有轨电车”项目计划建设一条全长13.2公里的线路，起点为国家档案总局，途经那达慕道路，终点至成吉思汗大道与120区交叉路口，沿线共设17个站点。该系统无需建设专用铁路轨道设施，而是利用现有道路网络，通过虚拟传感器和道路标线引导车辆运行，是一种采用电力驱动的公共交通系统。其优势包括零尾气排放、噪音低、建设成本相对较低以及项目实施周期较短。
+
+“SkyShuttle”项目计划建设一条全长7.5公里的线路，起点为“Zunjin”购物中心，终点至32号环路，共设12个站点。该系统采用电池供电，并通过专用高架桥梁设施运行，因此能够与地面道路交通完全分离，不受地面道路拥堵的影响，为乘客提供稳定、可靠的公共交通服务。
+
+上述项目的实施将进一步丰富公共交通类型和出行选择，为乘客创造更加舒适、安全的出行环境，满足城市主要干道及交通繁忙区域的出行需求，并为缓解道路交通拥堵发挥积极作用。
+
+
+---
+### 双方就“绿色长城”项目未来合作事宜交换意见
+
+*2026-12-23 07:57｜lkhavgadulam*
+
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/hnPZdz5eH6qQLQ4Jw?w=1200&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托12月23日电，自然环境与气候变化部国务秘书沙·巴特巴亚尔于12月22日会见了蒙韩合作“绿色长城”项目韩方负责人李俊根（音译）。李俊根因在蒙古国的工作任期届满，即将返回韩国。
+
+会谈中，双方就项目实施情况、取得的成果、第四阶段工作计划，以及进一步扩大和深化两国林业领域合作等事宜交换了意见。
+
+沙·巴特巴亚尔强调，“绿色长城”项目是充分体现蒙古国与韩国在环境保护领域合作实际成果的成功项目之一，并表示，将于近期通过项目指导委员会会议讨论与项目后续实施有关的各项事宜。
+
+此外，沙·巴特巴亚尔国务秘书代表部门全体同仁，对李俊根为蒙古国防治荒漠化、开展植树造林、在林业领域引进先进设备与技术、提升本国专业人才能力，以及加强两国友好和主频关系作所作出的重要贡献表示感谢，并祝愿他今后的工作取得更大成就。
+
+
+---
 ### 南戈壁省：今年共实施76.85公里公路建设工程
 
 *2026-12-23 04:10｜lkhavgadulam*
@@ -1942,9 +1996,11 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 *2026-12-22 07:40｜lkhavgadulam*
 
+蒙通社乌兰巴托12月22日电，蒙古国第三中央医院今年共实施了1,361例心脏及血管相关手术。 其中，心脏手术超过500例，先天性心脏病手术231例、冠状动脉手术172例、心脏瓣膜手术61例、主动脉手术...
+
 <div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/hnPZdz5eH6qQLQ4Jw?w=1200&ssl=1&quality=75"></div>
 
-蒙通社乌兰巴托12月22日电， 蒙古国第三中央医院今年共实施了1,361例心脏及血管相关手术。
+蒙古国第三中央医院今年共实施了1,361例心脏及血管相关手术。
 
 其中，心脏手术超过500例，先天性心脏病手术231例、冠状动脉手术172例、心脏瓣膜手术61例、主动脉手术38例以及外周血管手术559例。
 
@@ -1960,9 +2016,11 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 *2026-12-21 09:52｜Myagmardulam S*
 
+蒙通社乌兰巴托12月21日电，据首都行政长官办公厅新闻办消息，首都行政长官办公厅、乌兰巴托投资与管理证券公司以及香港海通国际证券集团有限公司共同签署了三方投资与合作协议。
+
 <div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/hnPZdz5eH6qQLQ4Jw?w=1200&ssl=1&quality=75"></div>
 
-蒙通社乌兰巴托12月21日电， 据首都行政长官办公厅新闻办消息，首都行政长官办公厅、乌兰巴托投资与管理证券公司以及香港海通国际证券集团有限公司共同签署了三方投资与合作协议。
+据首都行政长官办公厅新闻办消息，首都行政长官办公厅、乌兰巴托投资与管理证券公司以及香港海通国际证券集团有限公司共同签署了三方投资与合作协议。
 
 该协议旨在为乌兰巴托市重大开发项目和计划吸引国际投资，拓宽融资渠道，并实施以资本市场为基础的融资解决方案。在此背景下，三方将通过投资基金共同为乌兰巴托建筑、基础设施、能源、绿色发展、公路和公共交通等领域的项目吸引必要的资金，并为国际投资者参与这些项目创造机会。
 
@@ -2025,37 +2083,3 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 在此期间，项目团队代表与肯特省省长副职巴·温尔朝勒孟以及相关部门和机构负责人、专业人员举行了会谈。双方就项目实施所需的信息进行了交流，并就下一阶段的合作事宜交换了意见。
 
 该项目咨询服务合同将持续至2027年8月6日，合同金额为8万科威特第纳尔，按照签约时的汇率折合约9.3亿图格里克。
-
-
----
-### 诺姆勒格自然保护区发现约600只马鹿等野生动物
-
-*2026-12-17 09:10｜Munkhtuul Banzragch*
-
-蒙通社乌兰巴托12月17日电，为观察和监测周边区域野生动物的迁徙活动，并开展巡查监测工作，诺姆勒格自然保护区管理局的自然保护工作人员于12月8日至11日前往阿勒坦河、德格河、乌斯泰扎嘎及希亚尔特泉水周边地区开展了实地调查。
-
-<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/hnPZdz5eH6qQLQ4Jw?w=1200&ssl=1&quality=75"></div>
-
-为观察和监测周边区域野生动物的迁徙活动，并开展巡查监测工作，诺姆勒格自然保护区管理局的自然保护工作人员于12月8日至11日前往阿勒坦河、德格河、乌斯泰扎嘎及希亚尔特泉水周边地区开展了实地调查。
-
-监测期间，工作人员共发现约600只马鹿、200多只狍子以及20多只驼鹿。
-
-诺姆勒格自然保护区管理局呼吁公众，不要为了拍摄野生动物的照片或视频而驾驶车辆或使用机械设备惊扰野生动物，以免给它们造成不必要的干扰和威胁。
-
-
----
-### 东方省：致力于扩大交通物流领域区域合作
-
-*2026-12-17 07:59｜Myagmardulam S*
-
-蒙通社乌兰巴托12月17日电，据蒙通社驻东方省记者报道，由东方省省长沙·余勒率领的代表团在乌兰巴托出席“大图们倡议”东北亚地方合作委员会第13次会议暨物流分委员会第11次会议。
-
-<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/hnPZdz5eH6qQLQ4Jw?w=1200&ssl=1&quality=75"></div>
-
-据蒙通社驻东方省记者报道，由东方省省长沙·余勒率领的代表团在乌兰巴托出席“大图们倡议”东北亚地方合作委员会第13次会议暨物流分委员会第11次会议。
-
-会议期间，东方省政府行政办公室区域及地方投资、政策规划司司长纳·格日勒策策格以“蒙古国东部地区及东方省交通物流发展与潜力”为题发表了演讲。她介绍了蒙古国东部地区的发展方向、交通物流领域的现状及未来发展机遇，并向国际代表就今后机遇做了介绍。
-
-“大图们倡议”旨在扩大东北亚地区的区域合作，推动经贸、交通及物流等领域交流与合作。
-
-本次会议有来自蒙古国、中国、韩国和俄罗斯的代表出席。此外，蒙古国东方、苏赫巴特尔和色楞格等省代表也出席会议。与会者就扩大区域合作、促进贸易发展以及加快交通物流领域发展等问题深入交换了意见。

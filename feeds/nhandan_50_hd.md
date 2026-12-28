@@ -50,7 +50,7 @@
 
 越南国家航空于2027年1月1日增开胡志明市—奠边航线航班是一项务实举措，体现了该航司与奠边省携手招商引资、吸引游客、发展旅游业的积极行动。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fyIcV7yJyD9W5FV48hupAX/1-9741.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fyIcV7yJyD9W5FV48hupAX/1-9741.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 奠边省已做好各项准备，迎接游客前来参观、体验樱花节。（黎兰 摄）
 
@@ -108,11 +108,11 @@
 
 我依然缓步前行。这里是格贺族、占族的文化空间，回荡着竹筒琴T’rưng的悠扬旋律、锣铮声、笛声、鼓声和扇舞。这里也是小提琴、吉他等乐器交织的艺术空间。在高原清冷的阳光下，还能听到来自京北地区的连兄、连姐在这片绿色高原安家创业后带来的官贺民歌。正因如此，音乐家武铁才创作出《在高原聆听官贺曲》这首乐曲，以悠扬旋律抒发对这片红土地的深深眷恋。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW3yZvP_ndJ6ubP4cpSpaIvYeQ7eLTZ5qgOcH71XJjh1u/8.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW3yZvP_ndJ6ubP4cpSpaIvYeQ7eLTZ5qgOcH71XJjh1u/8.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 大叻花节期间，春香湖畔的文化艺术体验空间。（宝文 摄）
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW8C3JqubmY_MXetSVvsLb9keQ7eLTZ5qgOcH71XJjh1u/9.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW8C3JqubmY_MXetSVvsLb9keQ7eLTZ5qgOcH71XJjh1u/9.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 大叻花节期间，春香湖畔响起官贺民歌。（宝文 摄）
 

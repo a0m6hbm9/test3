@@ -4,7 +4,7 @@
 
 美國國會上週無異議通過出口管制新法，川普24日曾說會簽署，27日改口表示不簽，如此一來法案將自動生效。川普並以「中國（台灣！）」描述晶片來源；據美媒消息，他甚至認為新法案會導致中國攻台「無法避免」。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80293765_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為今年12月24日，川普在佛州海湖莊園與美軍人員通話致意。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80293765_605.jpg&q=75"></div><p align="center"><em>圖為今年12月24日，川普在佛州海湖莊園與美軍人員通話致意。</em></p>
 
 美國總統川普認為國會的出口管制新法案不利於美中關係。 圖片來源： Jacquelyn Martin/AP Photo/picture alliance
 
@@ -22,7 +22,7 @@
 
 據路透社、彭博等媒體在12月川習會前的追蹤，大豆已接近採購目標，但玉米、小麥等其他農產品的採購量，早在出口管制新法案通過前就相當低迷。中國政府從未明確證實美方所稱的農產品採購目標。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80247296_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為今年12月15日，川普在佛州宴請習近平。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80247296_605.jpg&q=75"></div><p align="center"><em>圖為今年12月15日，川普在佛州宴請習近平。（資料照）</em></p>
 
 今年以來，美國總統川普和中國國家主席習近平曾四度會晤，最近的一次是在邁阿密。 圖片來源： Julia Demaree Nikhinson/AP Photo/dpa/picture alliance
 
@@ -42,7 +42,9 @@ Axios、《華爾街日報》等美媒27日另有報導稱，川普的助理哈�
 
 28日，台灣外交部重申「中華民國台灣與中華人民共和國互不隸屬」的主張，並強調「台灣就是台灣」，「Made in Taiwan就是在台灣製造」。
 
-北京尚未回應川普最新表態。此前在美國國會剛通過出口管制新法案時，中國政府曾稱將採取反制措施，維護中國企業權益。另外在27日，中國商務部表示有兩項針對美國的貿易壁壘調查已如期完成，最終調查結論「將適時公佈」。
+談及美國的出口管制新法案，中國外交部發言人毛寧28日稱這會嚴重損害兩國關係，背離兩國領袖達成的共識和雙方經貿磋商安排。她警告美方不要推動法案落實，否則中方將會反制。被問及川普關於台灣的言論，毛寧重申中國一貫主張，稱「台灣問題是中國內政」，要求美國應「慎重處理」。
+
+另外在27日，中國商務部表示有兩項針對美國的貿易壁壘調查已如期完成，最終調查結論「將適時公佈」。
 
 
 ---
@@ -52,7 +54,7 @@ Axios、《華爾街日報》等美媒27日另有報導稱，川普的助理哈�
 
 隨著明年月美國民主黨掌控國會，外界預期美國國會將推動加強對台灣的支持，並限制晶片出口。與此同時，美國總統川普的政治資本或許正在減弱，但中國領導人習近平則在進一步鞏固權力。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79978133_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月，習近平親自到機場迎接前來深圳出席apec峰會的川普</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79978133_605.jpg&q=75"></div><p align="center"><em>2026年11月，習近平親自到機場迎接前來深圳出席apec峰會的川普</em></p>
 
 眼下，世界超級大國之間的競爭處於一種脆弱的平衡之中。 圖片來源： Mandel Ngan/AFP
 
@@ -124,7 +126,7 @@ Axios、《華爾街日報》等美媒27日另有報導稱，川普的助理哈�
 
 23日，美國宣佈跟中國的貿易休戰再一次延長，中國商務部24日也證實此事。此前，美中貿易協議也曾延長2個月；如今再增加半年時間，兩國之間的貿易戰休兵至少會延續到明年7月。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80235321_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為今年12月15日，川習二人在邁阿密參加G20峰會。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80235321_605.jpg&q=75"></div><p align="center"><em>圖為今年12月15日，川習二人在邁阿密參加G20峰會。（資料照）</em></p>
 
 川普和習近平今年總共會晤四次，兩次在美國，兩次在中國。 圖片來源： Anna Moneymaker/Getty Images/AFP
 
@@ -211,32 +213,6 @@ AI和新能源產業的發展也帶動了銅、鋁等基礎金屬的需求。今
 據財新報導，中國企業與銀行之間的網上銀行業務介面大多使用金蝶國際、用友網路等公司提供的企業管理軟體。路透社未能在非工作時間聯繫到這兩家公司能夠就此事置評的人員。
 
 一名支付行業人士向財新透露，其內部團隊預計本周末可能還會發生新的網路攻擊。另一名業內人士表示，中國金融監管部門已於周五發出風險提示，要求金融機構加強安全防護，應對日益嚴峻的網路安全威脅。
-
-
----
-### 日本稅收預計增至近100兆日元，高市政府稱新增發債可控制在39.5兆日元以內
-
-*2026-12-27 08:21｜德才*
-
-日本政府計畫在下一財年創下支出新高，同時限新增發債規模。日本首相高市早苗本周向記者表示，自2027年4月起的新財年預算總額預計將達到151.7兆日元（約合8800億歐元），較本財年的122.3兆日元預算有顯著增長。這一增長主要源於債務償還成本和國防開支的增加。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74448045_605.jpg&q=75"></div><p align="center"><em>日本首相</em></p>
-
-高市早苗表示，通過對收支進行全面審視，政府得以將新增發債規模控制在合理範圍內，並維持市場信心。 圖片來源： Eugene Hoshiko/REUTERS
-
-（德國之聲中文網） 日本 首相高市早苗本周三（12月23日）表示，新發行的政府債券總額將控制在39.5兆日元以內。此舉旨在兌現她關於將新增發債規模限制在40兆日元左右的承諾。本周五（12月）她的政府批准了明年的財政計畫。
-
-得益於持續的通貨膨脹和強勁的企業盈利，日本稅收收入預計將大幅增長至近100兆日元，這為實現上述目標提供了條件。
-
-高市早苗表示：「此前人們曾對如何籌措資金存有種種擔憂。」然而，通過對收支進行全面審視，政府得以將新增發債規模控制在合理範圍內，並維持市場信心。
-
-日本是全球負債最嚴重的工業化國家。據經濟合作與發展組織（OECD）統計，今年日本的債務佔GDP比重預計將達到191%。
-
-路透社獲得的一份政府文件顯示，受利率上升影響，僅債務償還成本一項就將達到34.7兆日元，創下歷史最高紀錄。此外，該預算草案還涵蓋了歷史上最高的總額為66.3兆日元的 防務擴充 五年計畫相關支出，以及針對食品的臨時增值稅減免措施。
-
-日本財務大臣片山皋月表示，政府將動用約3.5兆日元的閒置政府資金，以幫助籌措這些措施所需的財源。日本內閣預計將於周五批准該預算草案。
-
-瑞穗綜合研究所經濟學家酒井才介表示，限制新增借貸的計畫有望緩解金融市場對公共財政狀況惡化的短期擔憂。不過他指出，對通膨所帶來的稅收收入的依賴，引發了人們對長期可持續性的質疑——尤其是考慮到支出仍在不斷增加，且部分政策措施的資金來源尚未落實。
 
 
 ---
@@ -576,7 +552,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 台灣近日有網紅前往中國旅遊、穿藏服擺拍，引發「文化挪用」等爭議。DW 採訪多名海外藏人以及台灣學者，試圖理解怎樣才算「文化挪用」？藏人怎麼看待自己的文化困境？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/72113583_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為遊客參加中國官方組織的旅行團走訪西藏自治區，攝於2025年。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F72113583_605.jpg&q=75"></div><p align="center"><em>圖為遊客參加中國官方組織的旅行團走訪西藏自治區，攝於2025年。</em></p>
 
 中國西藏自治區及周邊「藏區」興起「藏服旅拍」行程，數小時包辦服裝、道具、妝髮，卻引發「文化挪用」爭議。圖為遊客參加中國官方組織的旅行團走訪西藏自治區，攝於2025年。 圖片來源： Go Nakamura/REUTERS
 
@@ -594,7 +570,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 然而輿論仍在激辯，文化挪用該如何定義？又從哪裡劃下界線？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/56082508_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為西藏自治區阿裡地區普蘭縣，一群女子身當地傳統服飾。攝於2020年。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F56082508_605.jpg&q=75"></div><p align="center"><em>圖為西藏自治區阿裡地區普蘭縣，一群女子身當地傳統服飾。攝於2020年。</em></p>
 
 台灣網紅12月發佈藏服體驗照，卻被質疑將藏族傳統文化元素當成擺拍打卡素材，涉及「文化挪用」（cultural appropriation）。然而輿論仍在激辯，文化挪用該如何定義？又從哪裡劃下界線？ 圖為西藏自治區阿裡地區普蘭縣，一群女子身當地傳統服飾。攝於2020年。 圖片來源： Zhan Yan/Xinhua News Agency/picture alliance
 
@@ -612,7 +588,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 台灣國立陽明交通大學人文社會學系教授潘美玲則向DW表示，核心爭議在於前往西藏旅遊、穿著藏服的遊客，是否意識到藏人在中國所處的不對等權力關係。「如果我們沒有意識，很可能就會做出被視為文化挪用的行為。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/72113736_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為坐在拉薩一間寺廟周邊的藏人，攝於2025年。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F72113736_605.jpg&q=75"></div><p align="center"><em>圖為坐在拉薩一間寺廟周邊的藏人，攝於2025年。</em></p>
 
 學者認為，藏服體驗是否涉及文化挪用，需檢視產業是否存在剝削情況，爭議也關乎遊客是否意識到藏人在中國所處的不對等權力關係。圖為坐在拉薩一間寺廟周邊的藏人，攝於2025年。 圖片來源： Go Nakamura/REUTERS
 
@@ -662,7 +638,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 《華爾街日報》報導稱，美國總統川普认為限制晶片對華出口的法案可能引發貿易戰，他提出僅限制高端晶片出口。路透社引述消息人士稱，中國正在考慮對稀土元素實施更廣泛的新貿易限制，甚至可能全面禁止出口。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80229011_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>川普和習近平在邁阿密G20峰會上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80229011_605.jpg&q=75"></div><p align="center"><em>川普和習近平在邁阿密G20峰會上</em></p>
 
 川普：」我們要保持強硬，但同時也應尊重中國。「 圖片來源： Julia Demaree Nikhinson/AP Photo/dpa/picture alliance
 
@@ -894,7 +870,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 《法蘭克福匯報》評論稱，儘管美國在算力和模型方面仍佔據明顯優勢，但憑借成本和規模優勢，中國有望在人工智慧的商業應有領域領先美國。《南德意志報》評論指出，在制定對華政策問題上，美國總統川普的權限已經大大折扣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79428023_605.jpg&q=75"></div><p align="center"><em>中美競爭愈演愈烈</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79428023_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中美競爭愈演愈烈</em></p>
 
 德語媒體：誰將是人工智慧博弈的最後贏家？ 圖片來源： Valerio Rosati/Zoonar/picture alliance
 
@@ -914,7 +890,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 「這並不意味著中國已經在人工智慧領域超過了美國。美國在晶片、算力基礎設施、高端模型方面仍佔據優勢，而出口限制也仍在阻礙著中國人工智慧技術的發展。但投資者並不需要將全部籌碼押在唯一的贏家身上：美國仍將是最先進人工智慧的全球領跑者，而中國則是人工智慧實際應用的先行者。 歐洲和德國 也同樣有機會參與人工智慧領域的第二場革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79894268_605.jpg&q=75"></div><p align="center"><em>英偉達出產的晶片。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79894268_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達出產的晶片。</em></p>
 
 法蘭克福匯報：美國在晶片、算力基礎設施、高端模型方面仍佔據優勢。 圖片來源： Dado Ruvic/REUTERS
 
@@ -1336,7 +1312,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 芬蘭擊落一枚疑似俄羅斯巡航導彈僅兩天後，又通報一架俄軍機涉嫌侵犯領空。芬蘭總統說，導彈極有可能攜帶炸藥，但沒有理由認為是蓄意針對芬蘭。芬蘭已召見俄羅斯大使，要求作出解釋；北約和歐盟譴責俄方，承諾支持芬蘭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80296045_605.jpg&q=75"></div><p align="center"><em>2026年12月23日，芬蘭空軍在中芬蘭區皮赫蒂普達斯（Pihtipudas）東北約20公里的哈武卡邁基（Havukkamaki）一帶攔截了一架疑似"無人駕駛飛行器"。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80296045_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月23日，芬蘭空軍在中芬蘭區皮赫蒂普達斯（Pihtipudas）東北約20公里的哈武卡邁基（Havukkamaki）一帶攔截了一架疑似"無人駕駛飛行器"。</em></p>
 
 2026年12月23日，芬蘭空軍擊落了一個來自俄羅斯的飛行物，芬蘭當局認定它極有可能是一枚俄羅斯巡航導彈。 圖片來源： Ilmavoimat/REUTERS
 
@@ -1344,7 +1320,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 最新事件發生在南部城市波爾沃（Porvoo）附近海域。國防部長哈卡寧（Antti Hakkanen）說，芬蘭「嚴肅對待這起涉嫌侵犯領土的事件」，已立即展開調查。據芬蘭廣播公司（Yle）報導，邊防部門稱這架飛機短暫進入芬蘭領空，空軍出動了「大黃蜂」戰機。飛機的型號和目的不明，也不清楚是否與導彈事件有關。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80296076_605.jpg&q=75"></div><p align="center"><em>2026年12月25日，芬蘭總統斯圖布（Alexander Stubb）與芬蘭總理在赫爾辛基總統官邸曼蒂涅米（Mantyniemi）舉行新聞發布會。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80296076_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月25日，芬蘭總統斯圖布（Alexander Stubb）與芬蘭總理在赫爾辛基總統官邸曼蒂涅米（Mantyniemi）舉行新聞發布會。</em></p>
 
 芬蘭總統斯圖布（Alexander Stubb）周五說，空軍周三（12月23日）擊落的物體，極有可能是一枚空射型Kh-101巡航導彈，並攜帶炸藥。圖為斯圖布周五與芬蘭總理在赫爾辛基總統官邸曼蒂涅米（Mantyniemi）舉行新聞發布會。 圖片來源： Heikki Saukkomaa/Lehtikuva/AFP
 
@@ -1446,7 +1422,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 德國前總理施羅德在平安夜發表影片講話，呼籲通過外交途徑結束俄烏戰爭。然而，在談及這場持續多年的戰爭時，他既沒有提及俄羅斯，也沒有提及俄羅斯總統普丁。這番講話引發德國政界爭議，也讓施羅德與普丁長期以來的密切關係再次成為輿論焦點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79583352_605.jpg&q=75"></div><p align="center"><em>資料圖片：施羅德在零售商Hyperglobus旗下的一家超市發表講話</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79583352_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>資料圖片：施羅德在零售商Hyperglobus旗下的一家超市發表講話</em></p>
 
 資料圖片：施羅德和夫人金素妍拜訪零售商Hyperglobus旗下的一家超市 圖片來源： RBC/Handout/REUTERS
 
@@ -1480,7 +1456,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 20日至21日，美國參眾兩院先後無異議通過了更嚴格的出口管制新法案，內容關切了晶片遠端存取和非法轉運至中國等問題，並尋求美國盟友也配合設備出口的管制。中國商務部22日批評美方「長臂管轄」，敦促其「立即停止錯誤做法」，否則中國將會反制。歐盟則希望能對其網開一面。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74722890_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為輝達公司在加州聖塔克拉拉的總部外觀。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74722890_605.jpg&q=75"></div><p align="center"><em>圖為輝達公司在加州聖塔克拉拉的總部外觀。（資料照）</em></p>
 
 輝達（NVIDIA，又稱英偉達）執行長黃仁勳跟被美國情報機構認定為中國間諜的女子黃樂爆發婚外情，在美國掀起一系列國安爭議。 圖片來源： Justin Sullivan/Getty Images/AFP
 
@@ -1566,7 +1542,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 率先報導此事的《 好萊塢 報導》援引匿名消息人士的話稱，北京方面表示，韋斯特的言論觸及了「紅線」。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71359310_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名男子在說話</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71359310_605.jpg&q=75"></div><p align="center"><em>一名男子在說話</em></p>
 
 中國外交部發言人郭嘉昆：達賴喇嘛長期披著宗教外衣，從事反華分裂活動 圖片來源： Johannes Neudecker/dpa/picture alliance
 
@@ -1576,7 +1552,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 不過法新社的報導也指出，現在網上仍可購買12月31日在中國正式上映之後場次的《沙丘3》電影票。目前尚不清楚，影片能否如期在中國公映。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266318_605.jpeg&q=75"></div><p align="center"><em>一名男子和一名修女</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80266318_605.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名男子和一名修女</em></p>
 
 《沙丘3》劇照：主人公厄崔迪同一名修女 圖片來源： Niko Tavernise/Warner Bros/Everett Collection/picture alliance
 
@@ -1594,7 +1570,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 專家認為，亞裔美國人群體對梁傑財之死的強烈反應，折射出他們在疫情期間所經歷的集體種族創傷，以及他們在美國社會中長期感受到的邊緣化處境。除非改變助長這種敵意的社會和政治條件，否則針對亞裔的暴力不太可能消失。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80210614_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>三藩市舉行呼籲正義的示威，抗議者手舉標語</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210614_605.jpg&q=75"></div><p align="center"><em>三藩市舉行呼籲正義的示威，抗議者手舉標語</em></p>
 
 我們都是梁傑財——華裔廚師遇害案讓美國亞裔團結起來 圖片來源： Karl Mondon/AFP
 
@@ -1634,7 +1610,7 @@ Pei-Te Lien 則認為，「仇恨犯罪」是一個法律術語，但針對亞�
 
 「這表明，無論我們多麼努力工作，無論我們在各自的領域取得了多大的成功，在美國社會和政治中，我們依然被視為 『永遠的外國人』 和不可信的 『局外人』。」 Lien 說。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80210574_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>紐約示威者手舉標語</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210574_605.jpg&q=75"></div><p align="center"><em>紐約示威者手舉標語</em></p>
 
 「我們只是想安全回家」 圖片來源： Adam Gray/Getty Images/AFP
 
@@ -1652,7 +1628,7 @@ Kyeyoung 教授認為，要理解亞裔美國人當下的處境，需要審視�
 
 這種認知真空往往被種族主義刻板印象所填補，這些刻板印象多與西方帝國主義、不平等條約以及戰爭相關，將亞洲人（無論是作為敵人還是盟友）描繪成「非人」的存在。這種「非人化」觀念伴隨著亞洲移民進入美國；幾十年來，他們在美國一直被視為廉價且可隨意拋棄的勞動力。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80210535_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>紐約示威者舉著「停止對亞裔的仇恨」標語</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210535_605.jpg&q=75"></div><p align="center"><em>紐約示威者舉著「停止對亞裔的仇恨」標語</em></p>
 
 「停止對亞裔的仇恨」 圖片來源： Adam Gray/Getty Images/AFP
 
@@ -1678,7 +1654,7 @@ Kyeyoung 教授認為，這場動員也體現了亞裔日益增強的政治意�
 
 「 在某些方面，當前的這場運動讓我想起了1982年因陳果仁被殺而興起的亞裔美國人民權運動。陳果仁的死以及隨後的司法處理，激勵了不同種族和國籍的亞裔美國人，成為泛亞裔美國人政治意識和民權運動發展史上的一個里程碑。」Kyeyoung 教授說。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80210587_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>聲援梁傑財的紐約示威</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210587_605.jpg&q=75"></div><p align="center"><em>聲援梁傑財的紐約示威</em></p>
 
 不少韓裔美國人，包括知名人士都在這次運動中發揮重要作用 圖片來源： Adam Gray/Getty Images/AFP
 
@@ -1868,7 +1844,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 美國總統川普一度猶豫，如今表示將簽署國會一致通過的晶片出口管製法案，進一步限制中國獲取先進AI晶片。中國外交部敦促美方不得推動法案落地，否則必將堅決反制。中美兩國剛剛同意把貿易休戰延長六個月。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80293767_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>川普 2026 | 位於佛羅里達州棕櫚灘的海湖莊園</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80293767_605.jpg&q=75"></div><p align="center"><em>川普 2026 | 位於佛羅里達州棕櫚灘的海湖莊園</em></p>
 
 美國總統川普周四（12月24日）表示，他將簽署國會一致通過的一項法案，收緊對中國獲取美國先進人工智慧（AI）晶片的限制。此前，他對是否簽署一度顯得猶豫 圖片來源： Jacquelyn Martin/AP Photo/picture alliance
 
@@ -1919,6 +1895,32 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 婚外情曝光之際，又有新的報導稱，儘管美國實施出口限制，中國企業仍獲得了英偉達的AI晶片， 這使該公司與中國的往來受到更嚴格的審視。
 
 海港研究合夥公司（Seaport Research Partners）分析師戈德堡（Jay Goldberg）說：「美國晶片公司已經非常擅長利用這些法律中的漏洞，並游說政府加以弱化。」
+
+
+---
+### 日本稅收預計增至近100兆日元，高市政府稱新增發債可控制在39.5兆日元以內
+
+*2026-12-27 08:21｜德才*
+
+日本政府計畫在下一財年創下支出新高，同時限新增發債規模。日本首相高市早苗本周向記者表示，自2027年4月起的新財年預算總額預計將達到151.7兆日元（約合8800億歐元），較本財年的122.3兆日元預算有顯著增長。這一增長主要源於債務償還成本和國防開支的增加。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74448045_605.jpg&q=75"></div><p align="center"><em>日本首相</em></p>
+
+高市早苗表示，通過對收支進行全面審視，政府得以將新增發債規模控制在合理範圍內，並維持市場信心。 圖片來源： Eugene Hoshiko/REUTERS
+
+（德國之聲中文網） 日本 首相高市早苗本周三（12月23日）表示，新發行的政府債券總額將控制在39.5兆日元以內。此舉旨在兌現她關於將新增發債規模限制在40兆日元左右的承諾。本周五（12月）她的政府批准了明年的財政計畫。
+
+得益於持續的通貨膨脹和強勁的企業盈利，日本稅收收入預計將大幅增長至近100兆日元，這為實現上述目標提供了條件。
+
+高市早苗表示：「此前人們曾對如何籌措資金存有種種擔憂。」然而，通過對收支進行全面審視，政府得以將新增發債規模控制在合理範圍內，並維持市場信心。
+
+日本是全球負債最嚴重的工業化國家。據經濟合作與發展組織（OECD）統計，今年日本的債務佔GDP比重預計將達到191%。
+
+路透社獲得的一份政府文件顯示，受利率上升影響，僅債務償還成本一項就將達到34.7兆日元，創下歷史最高紀錄。此外，該預算草案還涵蓋了歷史上最高的總額為66.3兆日元的 防務擴充 五年計畫相關支出，以及針對食品的臨時增值稅減免措施。
+
+日本財務大臣片山皋月表示，政府將動用約3.5兆日元的閒置政府資金，以幫助籌措這些措施所需的財源。日本內閣預計將於周五批准該預算草案。
+
+瑞穗綜合研究所經濟學家酒井才介表示，限制新增借貸的計畫有望緩解金融市場對公共財政狀況惡化的短期擔憂。不過他指出，對通膨所帶來的稅收收入的依賴，引發了人們對長期可持續性的質疑——尤其是考慮到支出仍在不斷增加，且部分政策措施的資金來源尚未落實。
 
 
 ---
@@ -2290,7 +2292,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 服裝設計師賈桂林‧韋斯特（Jacqueline West）在12月11日刊出的《W》雜誌專訪中說：「它的靈感來自我看到 達賴喇嘛穿過的一款服裝 的設計，但它是在義大利手工織造的。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266318_605.jpeg&q=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，左起：安雅‧泰勒-喬伊（Anya Taylor-Joy）、蒂莫西‧查拉梅（Timothee Chalamet）。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80266318_605.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，左起：安雅‧泰勒-喬伊（Anya Taylor-Joy）、蒂莫西‧查拉梅（Timothee Chalamet）。</em></p>
 
 2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）。 圖片來源： Niko Tavernise/Warner Bros/Everett Collection/picture alliance
 

@@ -1,3 +1,69 @@
+### ATEEZ东家警告将依法应对虚假信息传播行为
+
+*2026-12-28 17:12｜朴慧润*
+
+韩联社首尔12月28日电 经纪公司KQ娱乐28日表示，近期网上不断出现有关旗下男团ATEEZ的不实传闻和恶意帖子，公司已就此提起刑事控告。
+
+近期，网上流传ATEEZ成员崔伞的恋爱传闻，他随即通过粉丝沟通平台予以否认。KQ娱乐表示，公司此前一直对毫无根据的传闻采取克制态度，但鉴于近期虚假信息持续传播，公司认为旗下艺人的名誉和人格权正受到侵害。
+
+KQ娱乐警告称，公司正通过自主监测和粉丝举报，收集散布虚假信息、恶意诽谤及损害名誉等行为的证据，并将依法追究虚假信息最初编造者及后续转载、传播者的法律责任，坚持零容忍原则。
+
+另一方面，ATEEZ将于明年1月22日至24日在仁川启动新一轮世界巡演“ZERO TO ALL”。（完）
+
+
+---
+### 2026年12月28日韩联社要闻简报
+
+*2026-12-28 17:00｜尹洪京*
+
+▲韩国26所高校学生通过决议谴责弹劾最高院院长截至28日，韩国已有26所高校通过学生大会表决通过谴责国会弹劾大法院（最高法院）院长曹喜大的决议。全国范围内，40多所高校及校区当天召...
+
+▲韩国26所高校学生通过决议谴责弹劾最高院院长
+
+截至28日，韩国已有26所高校通过学生大会表决通过谴责国会弹劾大法院（最高法院）院长曹喜大的决议。全国范围内，40多所高校及校区当天召开学生大会，讨论对国会弹劾大法院院长一事的立场。
+
+▲韩总统府：将严肃应对涉总统与记者座谈不实信息
+
+韩国总统府青瓦台官员28日表示，围绕总统李在明与访美随行记者团座谈的‌不实言论正在传播‌，青瓦台对散布此类虚假信息的行为予以严正警告。该官员表示，网上出现青瓦台似乎与媒体私下沟通并施压的说法。对于以这种方式编造、散布涉及总统首脑外交事务的虚假信息，青瓦台将严肃应对。
+
+韩国总统李在明28日在总统府青瓦台向行政安全部长官韩俊镐、外交部长官任雄淳、统一部长官洪翼杓、文化体育观光部长官姜由桢，以及国家情报院院长康锦实颁发任命书，距离五人获得提名已过35天。
+
+据朝中社28日报道，朝鲜国务委员会委员长金正恩前一日在平壤议事堂出席“纪念朝鲜民主主义人民共和国宪法节升国旗仪式暨中央宣誓大会”，表明维护宪法的决心。这是金正恩连续两年亮相宪法节纪念活动。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228002800881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+12月26日晚，在首尔中区的东国大学校园，学生们举行学生大会，就反对弹劾曹喜大的决议进行表决。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/28/MYH20261228007300038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明发文驳斥在野党所谓"独裁宣言"指责</em></p>
+
+
+---
+### 韩国外长任雄淳会见美国驻韩大使斯蒂尔
+
+*2026-12-28 16:51｜张黎莉*
+
+韩联社首尔12月28日电 韩国外交部长官任雄淳28日下午会见美国驻韩国大使米歇尔·斯蒂尔，双方就“联合情况说明”（韩美领导人2025年会谈成果文件）落实方案等交换了意见。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228003000881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+12月28日，任雄淳（右）会见美国驻韩大使米歇尔·斯蒂尔。 任雄淳社交平台X账号截图（图片严禁转载复制）
+
+会见后，任雄淳在社交平台X（原推特）发文介绍称，双方就迅速、切实落实韩美联合情况说明等进一步巩固韩美同盟关系的方案进行深入探讨。他说，韩美同盟是韩国外交安全政策的根基，也是维护印太地区和平与稳定的主轴，期待两国今后进一步紧密沟通与合作，促进韩美经济共同繁荣。
+
+斯蒂尔当天下午1时53分许抵达位于首尔钟路区的外交部大楼，面对记者提问，其未作答。这是任雄淳就任外长之后，两人首次会面。任雄淳将于明年1月访问美国。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122809940001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+12月28日，米歇尔·斯蒂尔步入外交部大楼。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228003000881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+12月28日，任雄淳（右）发文介绍与美国驻韩大使米歇尔·斯蒂尔会见情况。 任雄淳社交平台X账号截图（图片严禁转载复制）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/28/MYH20261228007300038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明发文驳斥在野党所谓"独裁宣言"指责</em></p>
+
+
+---
 ### 金俊秀翻唱版《落笔成书》成中国周庄旅游宣传曲
 
 *2026-12-28 16:01｜尹洪京*
@@ -128,7 +194,7 @@ XTNS由9人组成，其中8名成员曾作为练习生团队SMTR25，在去年�
 
 据消息，继高丽大学世宗校区、东亚大学、韩东大学和韩国圣书大学27日通过决议后，国立韩国交通大学也于当天零时45分许通过决议。至此，通过相关决议的高校增至26所。另一方面，随着各高校学期结束和假期的到来，部分高校因未能达到学生大会应到人数而导致会议流产。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122700250001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122700250001300_P4.jpg&q=75"></div>
 
 12月26日晚，在首尔中区的东国大学校园，学生们举行学生大会，就反对弹劾曹喜大的决议进行表决。 韩联社
 
@@ -150,7 +216,7 @@ XTNS由9人组成，其中8名成员曾作为练习生团队SMTR25，在去年�
 
 另外，古宫及王陵自助售票机提供的语言服务将在目前的英、中、日三种语言基础上，新增阿拉伯语、法语、俄罗斯语、西班牙语四种语言。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102817120088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102817120088100_P4.jpg&q=75"></div>
 
 资料图片：10月28日，在首尔景福宫，外国游客穿韩服拍照打卡。 韩联社
 
@@ -164,13 +230,13 @@ XTNS由9人组成，其中8名成员曾作为练习生团队SMTR25，在去年�
 
 李在明前一日在强调公共机构迁往地方的必要性时表示，职权是能够违背他人意愿强制推行某项事务的力量。之后，国民力量批评相关言论为“无视国民意愿的独裁宣言”。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228000600881_05_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：李在明 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228000600881_05_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：李在明 韩联社</em></p>
 
 李在明就前一日的言论解释称，职权是赋予公职人员的基本权力。当公共利益与私人利益发生冲突时，若缺乏站在国民立场上进行协调和落实的力量，即没有相应职权，任何矛盾和社会问题都将无法得到解决。他还表示，应先通过讨论和协商缩小分歧，若未能弥合分歧，主管部门公职人员就应行使职权、承担责任，这是公职人员的职责所在。
 
 对于公共机构迁往地方的问题，李在明表示，充分理解相关机构员工反对迁址，但配合落实国家均衡发展政策，也是公职人员应尽的责任。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228000600881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明贴文 李在明X账号截图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228000600881_03_i_P4.jpg&q=75"></div><p align="center"><em>李在明贴文 李在明X账号截图</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/28/MYH20261228007300038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明发文驳斥在野党所谓"独裁宣言"指责</em></p>
 
@@ -286,76 +352,6 @@ KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
 
 2023年 韩国与海湾阿拉伯国家合作委员会签署自由贸易协定（FTA）。
 
-
----
-### 韩国青少年集会游行谴责国会弹劾最高院院长
-
-*2026-12-27 16:46｜尹洪京*
-
-韩联社首尔12月27日电 继韩国大学生举行集会游行后，来自各地的初中和高中生27日在首尔汝矣岛的国会前举行集会，并游行至朝野两大党总部大楼，谴责国会弹劾大法院（最高法院）院长曹喜大。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122706610001300_P4.jpg&q=75"></div>
-
-12月27日，在首尔汝矣岛的韩国国会前，来自各地的初中生和高中生举行集会，反对国会弹劾大法院院长曹喜大。 韩联社
-
-“12·27青少年校服行进”活动参加者于当天下午2时35分许从首尔地铁国会议事堂站出发，随后途经最大在野党国民力量党总部大楼，游行至执政党共同民主党总部大楼。据主办方估算，以当天下午2时为准，约2100余名学生参加集会，为预先报备人员（1000人）的两倍以上。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122706630001300_P4.jpg&q=75"></div>
-
-在游行途中，身穿校服的学生们一边挥舞国旗和标牌，一边高喊“立即驳回报复性的弹劾”“由青少年守护课本上的三权分立原则”等口号，并于3时50分许解散。
-
-另外，学生们在游行前发表联合声明称，我们身穿的校服不仅是学生身份的象征，更是作为将在这一国家的宪政秩序下生活下去的下一代国民的庄严证明。我们在学校学过“三权分立”原则，司法部门的独立是宪法第103条明确规定的最后防线。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000600881_03_i_P4.jpg&q=75"></div>
-
-截至当天，以高丽大学为起点，中央大学、釜山大学、延世大学、西江大学、首尔大学、梨花女子大学、庆熙大学和檀国大学等全国22所高校陆续举行学生大会，表决通过关于谴责国会弹劾大法院院长的决议。本月23日，多所高校学生会组成的“维护民主宪政秩序全国高校学生会共同行动”在首尔新村举行大规模集会，并游行前往国会。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000600881_01_i_P4.jpg&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/28/MYH20261228007300038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明发文驳斥在野党所谓"独裁宣言"指责</em></p>
-
-
----
-### 韩国新年演出市场精彩纷呈‌ 国内外歌手扎堆开唱
-
-*2026-12-27 15:03｜张黎莉*
-
-韩联社首尔12月27日电 明年年初，国内外人气歌手将扎堆在韩开唱。据歌坛27日消息，Stray Kids将于明年1月1日至2日在首尔高尺巨蛋举行演唱会“RUN IT SEOUL S...
-
-韩联社首尔12月27日电 明年年初，国内外人气歌手将扎堆在韩开唱。
-
-据歌坛27日消息，Stray Kids将于明年1月1日至2日在首尔高尺巨蛋举行演唱会“RUN IT SEOUL SPECIAL”。金在中和金俊秀组建的小分队JX将于1月1日至3日在釜山国际会展中心、女团MAMAMOO将于1月2日至3日在首尔奥林匹克公园Ticketlink Live Arena（原手球馆）分别举行安可演唱会。
-
-NCT WISH将于1月14日至16日首次在高尺巨蛋开唱。少女时代成员泰妍将于1月15日至17日在KSPO巨蛋举办专场演出。男团ATEEZ将于1月22日至24日在仁川办演唱会，启动新一轮世界巡演。IVE将于1月29日至31日在KSPO巨蛋举办第二轮世巡的安可演唱会，ZEROBASEONE则将于2月5日至7日在高丽大学化汀体育场开启新一轮世巡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000500881_06_i_P4.jpg&q=75"></div>
-
-Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图（图片严禁转载复制）
-
-唱作歌手韩路路（HANRORO）将于1月2日至3日在仁川NAVER ARENA（原迎仕柏综艺馆）开演唱会。这是她出道后首次举办体育馆级演唱会，两天演出门票均售罄。乐队AKMU同样将于1月2日至3日在京畿道高阳市的韩国国际会展中心（KINTEX）开唱。
-
-另外，美国流行摇滚乐队魔力红（Maroon 5）将于明年1月27日在KINTEX举办演出。这是他们时隔3年再次访韩。（完）
-
-
----
-### 中日成为韩国人岁末年初出境游热门目的地
-
-*2026-12-27 13:34｜尹洪京*
-
-韩联社首尔12月27日电 在圣诞节假期和岁末年初，韩国人出境游需求明显集中在中国、日本等短途航线。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122308650001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
-
-12月23日，在仁川国际机场第一航站楼出境大厅，等待接受安检的游客排起长龙。 韩联社
-
-韩国综合旅游休闲平台NOL UNIVERSE27日发布的国际航线预订量数据显示，本月21日至明年1月3日期间‌，赴日航线占比达48.4%，同比上升1.1个百分点；赴华航线占比同比上升1.1个百分点至4.8%，排名从2025年的第6位跃升至第3位。
-
-另据“‌黄气球”旅行社发布的统计显示，日本跟团游产品预订量以30.6%的占比位居第一。对大中华地区‌的跟团游需求也扩大，中国大陆‌旅游产品‌预订量同比增加21.8%；台湾‌旅游产品‌预订量同比增加38%。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122308600001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
-
-业界预测，随着明年初燃油附加费下调、中国将免签政策延长至2028年底，韩国人出境游有望进一步呈现多元化趋势。一名业界人士表示，中国延长免签政策及旅游基础设施改善等将成为利好因素，韩国人对华旅游目的地正从上海、张家界等既有热门旅游地扩展至青岛、威海、烟台、大连等北部城市。（完）
-
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/28/MYH20261228007300038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明发文驳斥在野党所谓"独裁宣言"指责</em></p>
 
 
@@ -408,12 +404,6 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 当地时间12月24日，美国国务院发布新闻稿称，韩美外长日前通电话。 美国国务院资料截图（图片严禁转载复制）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122811560088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>牛奶盒明年起须分类处理</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/template/ck/20261228/ck_339_20261228145337_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>凌寒吐艳</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122810620088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>敦促撤回公共机构迁址计划</em></p>
-
 
 ---
 ### 李在明召开对美事宜会议 或商讨李特会后续措施
@@ -432,12 +422,6 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 资料图片：12月24日，在青瓦台，李在明举行首席秘书和辅佐官会议。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122811560088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>牛奶盒明年起须分类处理</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/template/ck/20261228/ck_339_20261228145337_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>凌寒吐艳</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122810620088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>敦促撤回公共机构迁址计划</em></p>
-
 
 ---
 ### 李在明呼吁公共机构配合地方迁移计划
@@ -455,12 +439,6 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122410810001300_P4.jpg&q=75"></div>
 
 12月24日，李在明在青瓦台主持召开首席秘书和辅佐官会议。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122815030088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会就最高院长弹劾事态与青年对话</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122811560088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>牛奶盒明年起须分类处理</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/template/ck/20261228/ck_339_20261228145337_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>凌寒吐艳</em></p>
 
 
 ---
@@ -554,12 +532,6 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122815030088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会就最高院长弹劾事态与青年对话</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122811560088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>牛奶盒明年起须分类处理</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/template/ck/20261228/ck_339_20261228145337_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>凌寒吐艳</em></p>
-
 
 ---
 ### 韩总统府：韩美元首会谈推动双边关系获进展
@@ -608,12 +580,6 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122811560088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>牛奶盒明年起须分类处理</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/template/ck/20261228/ck_339_20261228145337_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>凌寒吐艳</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122810620088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>敦促撤回公共机构迁址计划</em></p>
-
 
 ---
 ### 韩执政党党首：将同大学生就最高院长弹劾案进行沟通
@@ -632,28 +598,6 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 12月22日，在国会，金民锡就多所高校将联合举行集会谴责大法院院长曹喜大弹劾案表明立场。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122811560088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>牛奶盒明年起须分类处理</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/template/ck/20261228/ck_339_20261228145337_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>凌寒吐艳</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122810620088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>敦促撤回公共机构迁址计划</em></p>
-
-
----
-### 韩执政党最高委员崔民熙被中止党员权利两年
-
-*2026-12-21 19:46｜李政芸*
-
-韩联社首尔12月21日电 韩国执政党共同民主党伦理审判院（相当于纪委）21日驳回该党最高委员崔民熙的复审申请，中止其党员权利两年的处分正式生效。
-
-崔民熙今年10月在选区一场闭门座谈会上称，总统李在明在担任党首期间曾反对弹劾时任总统尹锡悦。她还在选区党员等人参与的群聊中将跑国会新闻的摄影摄像记者比作“一群鬣狗”，引发争议。
-
-伦理审判院于上月27日决定中止崔民熙党员权利两年。崔民熙对此表示不满，于本月8日申请复审。随着处分最终敲定，她将失去党最高委员职务，也无法代表共同民主党参加2028年国会议员选举。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122117190001300_P4.jpg&q=75"></div>
-
-12月21日，在国会，崔民熙出席共同民主党伦理审判院复审。 韩联社
-
 
 ---
 ### 朝媒在金正日纪录片中删除“统一”表述
@@ -662,7 +606,7 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 韩联社首尔12月27日电 朝鲜媒体按照“韩朝敌对的两个国家”路线，删除已故最高领导人金正日纪录片中涉及“祖国统一”的表述，以及韩国、韩半岛相关镜头。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000200881_04_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000200881_04_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 图为2012年制作的金正日纪录片原版中出现的韩半岛地图（红圈）。 朝鲜央视画面截图（图片仅限韩国国内使用，严禁转载复制）
 
@@ -670,17 +614,11 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 包含韩国及韩半岛地图的镜头也未出现。原版纪录片中曾出现叠加导弹、雷达、舰艇等图像的韩国地图、金正日身后大型地球仪以红色标示的韩半岛，以及未标注军事分界线的韩半岛地图等画面，而最新版中这些镜头均被删除。片中还出现朝鲜劳动党机关报《劳动新闻》1993年3月刊登的人民军最高司令命令的版面，其中的“南朝鲜”（韩国）、“韩朝”之类的词汇均被打上马赛克。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000200881_05_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000200881_05_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 图为朝媒近期播放的金正日纪录片中出现的《劳动新闻》版面对“南朝鲜““韩朝”等表述进行马赛克处理。 朝鲜央视画面截图（图片仅限韩国国内使用，严禁转载复制）
 
 分析认为，此举主要反映了朝鲜摒弃统一路线，将韩朝关系定性为“敌对的两个国家”关系的政策基调。朝鲜国务委员会委员长金正恩于2023年底宣布“朝韩是正在交战的两个国家”后，朝鲜在宪法和党章党规中都删除“统一”“民族团结”“南朝鲜”相关内容。本月17日，金正恩为金正日去世15周年中央追悼大会上致掉词时也未提及“韩朝统一”。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122811560088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>牛奶盒明年起须分类处理</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/template/ck/20261228/ck_339_20261228145337_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>凌寒吐艳</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122810620088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>敦促撤回公共机构迁址计划</em></p>
 
 
 ---
@@ -694,7 +632,7 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 名义GNI为48.5万亿韩元，为韩国（2717.1万亿韩元）的五十六分之一水平。朝鲜人均GNI同比增长9%，为187.3万韩元，与韩国（5257万韩元）相差27.1倍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121714240004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714240004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：12月16日，朝鲜平安北道宣川郡的轻工业工厂和综合服务中心竣工。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -703,44 +641,6 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 粮食产量同比增长2.3%，为489万吨，较韩国多出75万吨。其中大米产量同比增长4.5%，达225万吨，为韩国的63.5%水平。
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122815030088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会就最高院长弹劾事态与青年对话</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122811560088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>牛奶盒明年起须分类处理</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/template/ck/20261228/ck_339_20261228145337_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>凌寒吐艳</em></p>
-
-
----
-### 朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
-
-*2026-12-22 09:19｜刘羽安*
-
-韩联社首尔12月22日电 朝鲜国务委员会委员长金正恩在劳动党九届三中全会上再次强调加强核武力，并表示不容忍“敌对势力”单方面改变现状的企图，明确表达谋求拥核国家地位获得认可的意图。
-
-据朝中社22日报道，朝鲜劳动党第九届中央委员会第三次扩大全会于18日至21日举行，金正恩在会上发表“重要讲话”，阐述上述立场。金正恩表示，将自卫国防力量提升至世界最强水平，是朝鲜党和政府始终不变的首要重大任务。当前的地缘政治因素进一步凸显了加强核态势的战略意义及其必要性，并为包括核武在内的军事力量建设注入了加速度。
-
-金正恩称，朝鲜的军事力量又实现了一年的发展，接近了我们的最终目标值，这次通过党的决议，进一步采取了加强国家核态势的关键措施。他强调，朝鲜党和政府将坚持并切实贯彻落实无条件而向上向善的核武力强化路线。
-
-金正恩表示，对于敌对势力企图动摇朝鲜宪法和战略地位、单方面改变现状的行径，我们绝不容忍，将予以彻底遏制。他声称，朝鲜的武装力量结构已发生变化，新组建的部队已装备新型武器系统，并进入应对最新威胁的战备状态。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201320004200_P4.jpg&q=75"></div>
-
-朝中社12月22日报道称，朝鲜劳动党第九届中央委员会第三次扩大全会于18日至21日举行，金正恩在会上发表“重要讲话”。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
-
-对于经济工作，金正恩表示，要根据现阶段战略，保持稳定巩固化、循序渐进的高质量发展趋势，并要求明年在更加广泛的领域大力开展建设攻坚战。
-
-本次会议还进行了人事调整。劳动党中央委员会书记朱昌日被任命为最高人民会议常任委员会委员长，该职务被视为朝鲜国家机构权力序列中的第二号职位。此外，郑京择被任命为朝鲜人民军总政治局局长，林光日被任命为朝鲜人民军总参谋长。
-
-全会还讨论了2026年党和国家政策执行情况及2027年工作计划、劳动党中央检查委员会2026年度工作、改善残疾人保护工作、加强执法机关职能及作用、2026年国家预算执行情况及2027年国家预算案、组织问题等。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201230004200_P4.jpg&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122811560088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>牛奶盒明年起须分类处理</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/template/ck/20261228/ck_339_20261228145337_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>凌寒吐艳</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122810620088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>敦促撤回公共机构迁址计划</em></p>
 
 
 ---
@@ -796,12 +696,6 @@ SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（�
 
 KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122815030088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会就最高院长弹劾事态与青年对话</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122811560088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>牛奶盒明年起须分类处理</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/template/ck/20261228/ck_339_20261228145337_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>凌寒吐艳</em></p>
-
 
 ---
 ### 股市收盘:KOSPI▲22.99
@@ -809,12 +703,6 @@ KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 *2026-12-24 15:33｜中文新闻组*
 
 KOSPI收盘报5246.43点，较前一交易日上升22.99点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122811560088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>牛奶盒明年起须分类处理</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/template/ck/20261228/ck_339_20261228145337_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>凌寒吐艳</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122810620088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>敦促撤回公共机构迁址计划</em></p>
 
 
 ---
@@ -846,12 +734,6 @@ SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中�
 
 KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122815030088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会就最高院长弹劾事态与青年对话</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122811560088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>牛奶盒明年起须分类处理</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/template/ck/20261228/ck_339_20261228145337_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>凌寒吐艳</em></p>
-
 
 ---
 ### 股市开盘:KOSDAQ▲6.03
@@ -859,12 +741,6 @@ KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 *2026-12-24 09:01｜中文新闻组*
 
 KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122811560088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>牛奶盒明年起须分类处理</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/template/ck/20261228/ck_339_20261228145337_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>凌寒吐艳</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122810620088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>敦促撤回公共机构迁址计划</em></p>
 
 
 ---
@@ -884,8 +760,26 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 12月23日，在首尔明洞，“2027韩国购物季”活动开幕式举行。图为韩国文化体育观光部长官姜由祯（左三）和韩国访韩年委员会委员长、新罗酒店社长李富真（右三）等人士合影留念。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122815030088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会就最高院长弹劾事态与青年对话</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122811560088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>牛奶盒明年起须分类处理</em></p>
+---
+### 韩国三养食品首座海外工厂在浙江嘉兴建成
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/template/ck/20261228/ck_339_20261228145337_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>凌寒吐艳</em></p>
+*2026-12-23 16:20｜刘羽安*
+
+韩联社首尔12月23日电 韩国食品公司三养食品23日表示，当天在中国浙江省嘉兴市经济技术开发区举行嘉兴工厂竣工仪式。这是三养食品首座海外工厂。工厂将于明年1月正式投产，生产的产品将全部供应中国市场。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223002400881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+三养食品嘉兴工厂竣工仪式 三养食品供图（图片严禁转载复制）
+
+三养食品斥资2072亿韩元（约合人民币10.4亿元），在占地约5.5万平方米的厂区内建成8条方便面生产线。8条生产线全部投产后，年方便面产能最高可达11亿份，三养食品整体年产能预计将达到40亿份。今后，三养食品计划以嘉兴工厂为中心满足中国市场需求，同时将韩国工厂作为面向美国、欧洲等市场的出口基地。
+
+数据显示，三养食品中国分公司销售额从2024年的4110亿韩元增至去年的5804亿韩元。今年前三个季度累计销售额达5563亿韩元，较去年同期增长28.7%。（完）
+
+
+---
+### 股市收盘:KOSDAQ▼3.74
+
+*2026-12-23 15:32｜中文新闻组*
+
+KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。

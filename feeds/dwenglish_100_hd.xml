@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-28T07:41:00+00:00</updated>
+  <updated>2026-12-28T08:42:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/us-strikes-cuba-drone-facility-trump-says/live-80303551?maca=en-rss-en-all-1573-rdf</id>
+    <title>US strikes Cuba drone facility, Trump says</title>
+    <updated>2026-12-28T08:42:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The US president said he had ordered a "precision strike" against Cuba to destroy its offensive weapons. The Trump administration has repeatedly called for the removal of Cuba’s communist government.
+</p>]]></content>
+    <link href="https://www.dw.com/en/us-strikes-cuba-drone-facility-trump-says/live-80303551?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The US president said he had ordered a "precision strike" against Cuba to destroy its offensive weapons. The Trump administration has repeatedly called for the removal of Cuba’s communist government.</summary>
+    <category term="News"/>
+    <published>2026-12-28T08:42:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/germany-news-job-market-faces-lackluster-2027/live-80302889?maca=en-rss-en-all-1573-rdf</id>
     <title>Germany news: Job market faces 'lackluster' 2027</title>
@@ -25,10 +36,10 @@
     <id>https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf</id>
     <title>Trump says US military launched strike on Cuba</title>
     <updated>2026-12-28T07:36:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The US president said he had authorized a 'precision' strike on a key Cuban naval yard.
+    <content type="html"><![CDATA[<p>The US president said he had authorized a 'precision' strike on a key Cuban naval yard. He has threatened further military action if Cuba retaliates.
 </p>]]></content>
     <link href="https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The US president said he had authorized a 'precision' strike on a key Cuban naval yard.</summary>
+    <summary>The US president said he had authorized a 'precision' strike on a key Cuban naval yard. He has threatened further military action if Cuba retaliates.</summary>
     <category term="News"/>
     <published>2026-12-28T07:36:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary>A woman and her four-year-old daughter had been detained at Munich Airport since November. The case has attracted national attention and even an intervention from a UN committee.</summary>
     <category term="News"/>
     <published>2026-12-26T20:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf</id>
-    <title>Nigeria: At least 20 women killed in second Christmas stampede</title>
-    <updated>2026-12-26T19:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>At least 20 women were killed in a stampede during a Christmas food distribution in Nigeria's Bauchi State. This is the second deadly incident in Nigeria in two days, following the death of 19 people in Calabar.
-</p>]]></content>
-    <link href="https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf"/>
-    <summary>At least 20 women were killed in a stampede during a Christmas food distribution in Nigeria's Bauchi State. This is the second deadly incident in Nigeria in two days, following the death of 19 people in Calabar.</summary>
-    <category term="News"/>
-    <published>2026-12-26T19:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf</id>

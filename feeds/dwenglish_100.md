@@ -1,3 +1,13 @@
+### US strikes Cuba drone facility, Trump says
+
+*2026-12-28 08:42*
+
+The US president said he had ordered a "precision strike" against Cuba to destroy its offensive weapons. The Trump administration has repeatedly called for the removal of Cuba’s communist government.
+
+標籤：News
+
+
+---
 ### Germany news: Job market faces 'lackluster' 2027
 
 *2026-12-28 07:41*
@@ -12,7 +22,7 @@ Germany's employment agency predicted another difficult year for job seekers in 
 
 *2026-12-28 07:36*
 
-The US president said he had authorized a 'precision' strike on a key Cuban naval yard.
+The US president said he had authorized a 'precision' strike on a key Cuban naval yard. He has threatened further military action if Cuba retaliates.
 
 標籤：News
 
@@ -183,16 +193,6 @@ The Iran-backed Shiite militant group has been holding demonstrations for weeks 
 *2026-12-26 20:30*
 
 A woman and her four-year-old daughter had been detained at Munich Airport since November. The case has attracted national attention and even an intervention from a UN committee.
-
-標籤：News
-
-
----
-### Nigeria: At least 20 women killed in second Christmas stampede
-
-*2026-12-26 19:00*
-
-At least 20 women were killed in a stampede during a Christmas food distribution in Nigeria's Bauchi State. This is the second deadly incident in Nigeria in two days, following the death of 19 people in Calabar.
 
 標籤：News
 

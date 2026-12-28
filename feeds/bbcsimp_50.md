@@ -1,10 +1,12 @@
 ### 特朗普：美國對古巴發動攻擊
 
-*2026-12-28 07:24｜更新：2026-12-28 07:40*
+*2026-12-28 07:24｜更新：2026-12-28 08:38*
 
 特朗普（川普）稱，美軍部隊在其指示下對古巴發動「精確打擊」，摧毀對方「數量相當龐大」的武器。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd30/live/0b5d00d0-028f-11f2-857b-116d6e26972c.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>最新消息圖示</em></p>
+圖像加註文字， 美國證實對古巴採取軍事行動後，首都哈瓦那一座古巴海軍基地內的倉庫冒出滾滾濃煙。
+
+圖像來源， AFP via Getty Images
 
 美國總統特朗普（Donald Trump；川普）稱，美軍已按照其指示，對古巴策動攻擊。
 
@@ -14,17 +16,71 @@
 
 目前未知攻擊對古巴造成的破壞情況，但古巴總統米格爾·迪亞斯—卡內爾（Miguel Díaz-Canel）稍早前表示，面對「潛在的侵略危險」，古巴不會投降。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4d6e/live/d67dca10-0294-11f2-8bae-f330ea4b322a.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，美國總統特朗普在美國佛羅里達州棕櫚灘的海湖莊園參與北美防空司令部（NORAD）平安夜追蹤聖誕老人活動的電話通話期間，注視着前方。</em></p>
+
+圖像加註文字， 特朗普據報從佛羅里達州海湖莊園私宅內下令攻擊古巴。
+
+美國國防部長皮特·赫格塞斯（Pete Hegseth）在社交媒體上透露，攻擊由F-35戰鬥機執行。
+
+赫格塞斯寫道：「古巴軍方清楚知道，任何報復行動都將遭到壓倒性的武力反擊。」
+
+赫格塞斯其後發放了一輯三張照片，似乎顯示著一處儲物室和一些無人機，但他並未提供照片拍攝地點的任何資料，也沒有詳細說明照片中的內容。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/87e0/live/865db780-0298-11f2-8bae-f330ea4b322a.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>赫格塞斯發佈的疑似無人機照片（28/12/2026發佈）</em></p>
+
+圖像來源， X/Pete Hegseth
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8e3d/live/9b3764d0-0298-11f2-8bae-f330ea4b322a.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+圖像來源， X/Pete Hegseth
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c266/live/ad9319d0-0298-11f2-8bae-f330ea4b322a.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+圖像來源， X/Pete Hegseth
+
+《衛報》（The Guardian）駐古巴記者羅里·尼科爾（Ruaridh Nicoll）對BBC廣播電台第四台晨間新聞節目《今日》（Today, BBC Radio 4）表示，美國發動打擊後，哈瓦那港附近「沒有警報聲」，「似乎沒有任何動靜」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
+
+尼科爾報導說：「所有燈都亮着，沒有警報聲，實在沒有任何跡象讓我覺得情況發生了變化。」
+
+他說：「這實在令人難以置信⋯⋯我現在就在哈瓦那的港口附近，從我目前站的位置，可以看到海灣的入口。」
+
+「如果這是精確打擊⋯⋯那麼打擊的精確程度確實極高。」
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwd84l.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， BBC安全事務記者法蘭克·加德納（Frank Gardner）：美國攻擊古巴並非空穴來風。（英語影片）</em></p>
+
 美國官員向BBC的美國媒體合作夥伴哥倫比亞廣播公司（CBS）表示，針對古巴的軍事行動於星期一美國東部時間02:00（格林尼治標準時間07:00）展開，擊中了四個倉庫單位。
 
 他們表示，這些位於哈瓦那的倉庫存放着古巴軍方的水下及空中無人機，而打擊行動是從古巴領空以外的位置發動的。
 
 其中兩名官員向CBS表示，這次行動規模有限，目前沒有計劃進一步發動打擊。
 
+據CBS駐白宮記者珍妮弗·雅各布斯（Jennifer Jacobs）報導，特朗普是在佛羅里達州的海湖莊園（Mar-a-Lago）私人住所下令對古巴發動打擊，當時陪同特朗普的包括國務卿馬可·盧比奧（Marco Rubio，魯比奧／魯比歐）、國防部長赫格塞斯，以及參謀長聯席會議主席丹·凱恩（Dan Caine）。
+
 特朗普在「真相社交」的帖文中稱：「我們已摧毀哈瓦那港的軍事設施及海軍造船廠。古巴政權一直在該處製造、組裝和測試各種兩棲及空中攻擊型無人機，這些無人機可能對美國構成直接威脅。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
-
 「如果古巴對美國採取任何攻擊行動，我們將對其發動威力更大、更猛烈的打擊。我們已做好充分準備，隨時可以採取行動！」
+
+盧比奧在X平台上表示：「古巴人民理應享有自由、繁榮與和平，而不是一個在過去68年為他們帶來壓迫與貧困的失敗制度。」
+
+盧比奧的父母來自古巴，他被廣泛視為主張對古巴採取強硬立場的最積極倡導者之一。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a017/live/e0957d70-0296-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美國海軍遠征海上基地艦赫舍爾·伍迪·威廉斯號（USS Hershel "Woody" Williams）出現在古巴附近海域（24/12/2026）</em></p>
+
+圖像加註文字， 赫舍爾·伍迪·威廉斯號軍艦在平安夜被發現在古巴附近海域。
+
+圖像來源， ScottsCruises.com via REUTERS
+
+特朗普總統作出上述宣布前，已有連日報導指美國正計劃採取軍事行動。
+
+美國軍方上星期表示，正在加勒比海地區進行「海上及兩棲作戰訓練活動」，包括在關塔那摩灣（Guantanamo Bay）附近——美國在古巴島上的軍事基地就在該處。
+
+此外，亦有人發現一艘美國海軍軍艦出現在古巴近海：路透社核實的影片顯示，截至12月24日，美國海軍遠征海上基地艦赫舍爾·伍迪·威廉斯號（USS Hershel "Woody" Williams）位於古巴東端海岸約7.5英里（12公里）外。影片由一名郵輪乘客拍攝。
+
+BBC透過衛星數據公司 Kpler 確認，當時有一艘符合該軍艦描述的船隻位於上述位置。Kpler 表示，該船隻最後一次被發現是在上星期五（25日）23:00過後，當時位於關塔那摩灣東南方。
+
+特朗普本月較早時表示，他認為古巴很快就會「獲得自由」。星期六（26日），美國駐聯合國大使邁克·沃爾茨（Mike Waltz）表示，古巴政權正「搖搖欲墜」，「逐漸失去立足之地」。
 
 此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
 
@@ -56,7 +112,7 @@
 
 中國又表示，將「堅決採取措施予以反制」，維護自身利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F39bb%2Flive%2F94e80810-026a-11f2-a480-7960d0b593a5.jpg.webp&q=75"></div><p align="center"><em>2024年11月15日，人們正在使用電腦參加香港網絡安全攻防演練。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
 
 特朗普星期日在其「真相社交」（TRUTH Social）帖文中，形容這項法案對中國「充滿敵意和侮辱性」。
 
@@ -154,67 +210,9 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 
 ---
-### 澤連斯基稱讚烏克蘭單靠國產彈道及巡航導彈襲擊俄羅斯
-
-*2026-12-28 02:59｜楊天帥（Tinshui Yeung）*
-
-烏克蘭領導人表示，該國已達成目標，將國產彈道導彈於年底前投入實戰運用。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>烏克蘭總統澤連斯基身著黑衣，在一面帶有徽章的旗幟前，兩側各有一面烏克蘭國旗。</em></p>
-
-烏克蘭總統澤連斯基（Volodymyr Zelensky）表示，烏克蘭首次完全使用國產巡航導彈及彈道導彈，對俄羅斯境內目標發動打擊。
-
-他補充說，這次「重要」行動的目標，是位於俄羅斯布良斯克州（Bryansk）卡拉齊夫（Karachev）的Elektrodetal工廠。該廠為俄羅斯導彈供應電子零件，距離烏克蘭邊境約75英里（120公里）。
-
-俄烏雙方首輪短暫停火於周五結束後，戰鬥隨即恢復。雙方此前同意進行三輪短暫停火。周日，烏克蘭各地再傳出造成死亡的襲擊事件。
-
-澤連斯基警告，俄羅斯可能在除夕前發動「大規模」襲擊，而第二輪停火預定於除夕開始。
-
-周日，澤連斯基在社交媒體發文表示：「烏克蘭軍人首次完全使用烏克蘭自主研發的巡航導彈及彈道導彈，成功打擊俄羅斯境內目標。」
-
-他表示，烏克蘭已實現年底前將國產彈道導彈投入實戰使用的目標。
-
-這次襲擊使用了FP-5及「海王星」（Neptune）巡航導彈，以及「游隼」（Sapsan）和新研發的FP-7彈道導彈。
-
-彈道導彈以火箭推進，在下降過程中速度極快；巡航導彈則由噴射引擎推動，通常以較低高度飛行。
-
-俄羅斯布良斯克州州長葉戈爾·科瓦爾丘克（Egor Kovalchuk）表示，導彈擊中卡拉齊夫，造成三人受傷，並損毀建築物及民用基礎設施。他沒有提及該工廠。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pvq5bj.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 觀看：關於烏克蘭新型彈道導彈，我們已知道什麼？（英語影片）</em></p>
-
-戰爭期間，烏克蘭一直使用美國和英國等盟友提供的武器，但供應有限。
-
-烏克蘭一直嘗試在國內生產導彈，但目前的工業產能仍不足以生產與俄羅斯數量相當的長程武器。
-
-與此同時，俄羅斯持續襲擊烏克蘭各地。烏克蘭緊急救援部門表示，自周日凌晨起，全國已有18個地區遭到攻擊。
-
-在基輔，住宅樓宇及一家汽車維修店遭襲擊，造成一人死亡。克列緬丘克（Kremenchuk）一處住宅區遭襲擊，亦造成一人死亡。
-
-當地官員表示，在沃倫州（Volyn，沃林），一架無人機墜毀造成一人死亡；而自周六晚以來，尼古拉耶夫（Mykolaiv）已有至少五人喪生。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/18df/live/43080260-0234-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>夜間，一棟多層住宅大樓冒出滾滾濃煙，窗戶透出橙紅火光；消防人員則在雲梯車平台上向建築物射水灌救。</em></p>
-
-圖像加註文字， 12月27日，基輔，國家緊急服務部門的成員正利用水管，向一棟遭無人機攻擊受損的建築物噴水。
-
-澤連斯基周日表示，過去一星期，俄羅斯發射了超過1,750架攻擊型無人機及近1,000枚制導航空炸彈，期間包括於聖誕節當日結束、為期48小時的停火。
-
-雙方均表示，首輪停火大致得到遵守，但亦互相指責對方有較小規模的違規行為。
-
-其餘兩輪停火分別定於12月31日至1月2日，以及1月6日至8日，涵蓋1月7日的東正教聖誕節。
-
-澤連斯基引述烏克蘭情報人員的消息警告，俄羅斯可能在新年前發動「大規模」襲擊。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/28e8/live/5d7bcc90-026a-11f2-83aa-1be806eb3ef7.png.webp?w=800&ssl=1&quality=1"></div><p align="center"><em>此地圖顯示俄軍沿烏克蘭東北部邊界（鄰近蘇梅與哈爾科夫）的部署位置。粉紅色區域代表俄軍控制區，橙色區域代表宣稱控制區，紅色條紋區域則代表有限控制區。地圖亦標示俄羅斯境內的庫爾斯克與別爾哥羅德。</em></p>
-
-我們使用了人工智慧協助翻譯這篇文章，它的原文是英文。在發佈之前，BBC記者檢查了翻譯的內容。
-
-標籤：俄烏戰爭、烏克蘭、俄羅斯、軍事、弗拉基米爾·澤倫斯基
-
-
----
 ### 香港資料外洩事故激增，AI如何改變網絡攻擊？
 
-*2026-12-28 00:24｜李雨夢*
+*2026-12-28 00:24｜更新：2026-12-28 08:43｜李雨夢*
 
 有專家警告，目前的資料外洩浪潮只屬第一波網絡攻擊，未來或會出現針對金融機構的第二波攻勢。
 
@@ -232,7 +230,9 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 為應對漏洞，香港政府近日就《私隱條例》提出六大修例方向，包括引入強制性通報及行政罰款機制、制訂個人資料保留時限等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3456%2Flive%2F067f71e0-01c4-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>手機螢幕上顯示AI應用程式Grok、Claude、Meta AI等。</em></p>
+此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3456/live/067f71e0-01c4-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>手機螢幕上顯示AI應用程式Grok、Claude、Meta AI等。</em></p>
 
 圖像來源， Matteo Della Torre/NurPhoto via Getty Images
 
@@ -241,8 +241,6 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 當中，涉及黑客入侵的通報有171宗，按年增加一倍，亦佔整體近一半。
 
 數十個機構都受到波及，包括政府部門、公營機構、金融保險、大專院校、醫院、航空公司、網購平台、生活百貨等一一失守，涵蓋各個範疇。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
 
 香港創新科技及工業局局長孫東上月在記者會上表示，「全球網絡安全形勢急劇惡化，」而香港與全球一樣，正遭受到前所未有的瘋狂網絡攻擊，並形容這波網絡攻擊「來勢洶洶」。
 
@@ -254,7 +252,7 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 賴灼東指，過去需要掌握較高技術才能進行網絡攻擊，但在AI發展成熟的情況下，只需要進行簡單的指令，便可以自動執行網絡攻擊的工作，除了傳統的黑客外，也讓一些對於黑客攻擊（hacking）有興趣但缺乏技術的人，「執行到他們的任務。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2dbf%2Flive%2F9f8d1db0-01c4-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年2月23日，人們在恒生銀行前的馬路經過。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2dbf/live/9f8d1db0-01c4-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年2月23日，人們在恒生銀行前的馬路經過。</em></p>
 
 圖像來源， Sawayasu Tsuji/Getty Images
 
@@ -264,7 +262,7 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 賴灼東表示，在最壞的情況下，「可能是電力廠、運輸系統、銀行、甚至香港政府的『智方便』系統，如果遭到入侵了，後果會如何呢？」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F668f%2Flive%2Ff0eb58c0-01c4-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2026年1月11日，中國重慶的宜家家居，店外有一名男子和一名女子。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/668f/live/f0eb58c0-01c4-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年1月11日，中國重慶的宜家家居，店外有一名男子和一名女子。</em></p>
 
 圖像來源， Cheng Xin/Getty Images
 
@@ -276,7 +274,7 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 相比起傳統的廣發式詐騙，騙徒會利用外洩的個人資料，精準地掌握事主的姓名、地址、身份證、購買記錄、醫療記錄等資料，再冒充相關機構的職員及客戶服務人員，在來電或通訊聯絡中令事主誤以為真，從而進行轉帳、交出銀行資料。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0l1vcmm.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 身陷百萬騙局：新「港漂」、大陸學生為何成為電信詐騙目標？</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0l1vcmm.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 身陷百萬騙局：新「港漂」、大陸學生為何成為電信詐騙目標？</em></p>
 
 方保僑指，目前香港處於幾乎每個人的資料都已外洩的狀態，「差別只是外洩的資料有多少，究竟是只有姓名、地址、電郵，還是有我的銀行記錄、股票記錄、購物記錄、護照？」
 
@@ -284,7 +282,7 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 賴灼東提醒市民，提供個人資料時應提高意識，「不應該是所有資料都提供」，不要低估詐騙的程度，「不要幫詐騙集團去拼湊了這幅拼圖出來。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0cc9%2Flive%2Fe8fa2780-01c5-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>香港立法會外</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0cc9/live/e8fa2780-01c5-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>香港立法會外</em></p>
 
 圖像加註文字， 香港政府向立法會提出修訂《私隱條例》，以加強規管網絡安全。
 
@@ -314,11 +312,139 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 
 ---
+### 可捏可擠又搶手：軟膠玩具為何成為2026年熱潮？
+
+*2026-12-28 08:28｜艾米·沃克（Amy Walker）*
+
+「捏捏樂」軟膠玩具成為今年最熱門的玩具潮流之一，熱潮最初由兒童帶起，如今連成年人也紛紛加入。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3e20/live/b39b2f20-feba-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>這張分割畫面左側展示著層架與陳列架，上面擺滿了色彩繽紛、裝在盒裡的軟膠紓壓玩具（squishy toys）；架子上方掛著一個寫有「NEE DOH」字樣的粉黃色霓虹燈招牌。架上的商品包括 NeeDoh Fuzz Balls、Jelly Blox 以及其他感官玩具。畫面右側則是在室內場景中，一名女性與一名幼童手牽著手，兩人身上穿著紅白色聖誕圖案的親子睡衣。</em></p>
+
+圖像加註文字， 麗貝卡·柯林斯（右）花了約 600 英鎊，致力於「搜羅」一些最稀有、獨特的軟軟玩具（squishies）。
+
+圖像來源， Jukupop/Rebecca Collins
+
+去年夏天，當麗貝卡·柯林斯（Rebecca Collins）五歲的女兒艾拉（Ella）首次提起軟膠玩具（Squishies，又稱「捏捏樂」，即按壓後慢回彈的柔軟紓壓玩具）時，她完全不明白這些玩具有甚麼值得大驚小怪。
+
+但幾個月後，柯林斯卻發現自己要在半夜設定鬧鐘，查看美國亞馬遜（Amazon）網站上最搶手的款式是否補貨。
+
+到了聖誕節前夕，她用自己的話說，已經「染上了這股狂熱」，四處尋找女兒願望清單上其中一個最受歡迎的品牌。
+
+「捏捏樂」是一種色彩繽紛、富有彈性的軟膠玩具，可以反覆擠壓和拉伸，意外成為2026年最熱門的玩具潮流之一。
+
+在英國eBay平台，今年首九個月以「squishy toys」（軟膠玩具）為搜尋詞售出的商品數量，較2025年同期增長超過3,700%。在全球範圍內，平台上軟膠玩具品牌NeeDoh的產品銷量更增長超過9,400%。
+
+這股熱潮甚至席捲美國名人金·卡戴珊（Kim Kardashian）的家庭。在最近接受《星期日泰晤士報》時尚版（Sunday Times Style）訪問時，卡戴珊因孩子們爭奪這些玩具而被打斷，並透露自己剛在手袋裡找到一個。
+
+在英國，最搶手的軟膠玩具需求殷切，導致供應短缺。部分玩具在網上被大幅抬價出售，市場上亦出現冒牌貨。
+
+英國邊境部隊（Border Force）今年已檢獲超過25,000件冒牌軟膠玩具，並警告這些產品可能帶來安全風險。與此同時，英國特許貿易標準協會（Chartered Trading Standards Institute，CTSI）表示，已阻止超過130萬件不安全或「不符合規定」的軟膠玩具進入英國。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
+
+但這些技術簡單的玩具，究竟有甚麼魅力，令孩子、家長以至成年愛好者都如此渴望入手？
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/12ab/live/5d27e5a0-dd1a-11f1-b441-2b33b063138f.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>圖表顯示各類玩具銷售額的成長情形：軟膠玩具（Squishy toys）及貼紙增長 45%；積木套裝（Building sets）年初至今增長 32%；可動人偶及其配件增長 17%；傳統遊戲增長 17%；毛絨玩具增長 11%；戶外與運動玩具增長 9%；青少年電子產品增長 9%；車輛玩具增長 7%；遊戲及拼圖則下滑 1%。資料來源：Circana、Getty 與樂高（Lego）</em></p>
+
+來自唐卡斯特（Doncaster）、24歲的柯林斯表示，女兒喜歡軟膠玩具帶來的「感官體驗」，也喜歡它們「非常難獲得」這一點。
+
+艾拉（Ella）在聖誕節收到的玩具，包括雪糕筒、小貓造型的軟膠玩具，以及一些細小的「毛毛球」（fuzz balls），即表面帶有絨毛質感的橡膠玩具。這些款式在英國多家零售商均已售罄。
+
+雖然艾拉原本只要求八個，但最終收到近30個，因為母親花了約600英鎊，四處搜羅最稀有的款式。
+
+柯林斯承認，尋找這些玩具花了她大量時間。她說：「幸好我正在放產假。」她亦坦言，自己也被這股熱潮捲入其中。
+
+她說，有一次她花了50英鎊，向一名網上轉售商購買一個閃閃發亮的方塊軟膠玩具，因為賣家聲稱它是「稀有」款式。後來她才發現，這款玩具仍可在商店以13.99英鎊買到。
+
+33歲的黛比（Debbie，化名）表示，11歲的兒子萊利（Riley）今年初開始迷上Crazy Fun品牌的軟膠餃子玩具，其後透過YouTube開箱影片及學校朋友的介紹，認識了其他品牌。
+
+起初，黛比從一家網上快時尚零售商購買沒有品牌的軟膠玩具，但她表示，產品質素「非常差」，而且很容易破裂。
+
+黛比嘗試尋找正貨，結果亦付出了高昂代價。她希望為兒子購買正版軟膠玩具作為聖誕禮物，包括美國零售商出售的限量版款式，於是在一個網站花了約300英鎊，後來才發現該網站是假的。
+
+她最終透過銀行追回款項，但自10月以來，又花了700英鎊購買軟膠玩具。
+
+黛比說：「我的兒子患有專注力不足及過度活躍症（ADHD），這些玩具真的有助他透過雙手活動。他的聖誕願望清單上只有這一樣東西，而且他相信聖誕老人真的存在。」
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2ca8/live/1034c3c0-fec2-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一個小男孩手裡拿著一個閃閃發光的綠色餃子造型玩具，他用手指輕輕捏著它，玩具柔軟的表層內，亮粉在光線下閃爍著光芒；男孩神情專注，流露好奇的神色。</em></p>
+
+圖像加註文字， Crazy Fun的軟膠餃子玩具採用盲盒包裝，這意味著消費者在購買並拆開產品之前，無法預知會拿到什麼顏色。
+
+當利德爾（Lidl）於11月開始出售這些玩具時，黛比甚至在當地分店開門前四小時便到店外排隊。
+
+她說：「店門一開，所有人都衝進去，大家的手四處伸出去。」
+
+不過，來自康沃爾（Cornwall）、37歲的娜塔莎·亞當斯（Natasha Adams）沒有加入搶購最熱門玩具的行列，而是從折扣零售商購買較便宜的版本，送給三名女兒。
+
+亞當斯說：「我買過最貴的一個，是在Home Bargains（英國連鎖平價折扣店）花2.99英鎊買的。」
+
+「所以我可以買這些玩具給她們，而不會造成太大經濟負擔。我是一名單親媽媽，因此非常注重控制預算。」
+
+儘管女兒們從未主動要求購買這些玩具，亞當斯承認，自己不斷購買新款式，包括酸瓜和芝士造型的軟膠玩具，已變得有點上癮。
+
+她說：「當有這麼多人都想要某樣東西時，你也會因此想得到它。」
+
+臨床心理學家特雷西·金醫生（Tracy King）表示，這種持續收藏的慾望有時可能變成問題，尤其是當它干擾日常生活，例如令人失眠或花費大量金錢時。
+
+另一方面，她指出，收藏軟膠玩具也能讓人產生對某個群體的「歸屬感」，而找到稀有款式時，亦能帶來成就感。
+
+她曾見過患者把這些玩具帶到心理治療中，並表示它們也可能帶來益處。
+
+她說，反覆擠壓玩具的動作有助人們「調節神經系統」。
+
+金表示：「人們通常會有節奏地反覆擠壓玩具，而這有助調節呼吸，令呼吸變得更有規律。」
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/377f/live/664707d0-ff00-11f1-9fa6-cf13276c3d88.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>夏洛特·貝茨手裡拿著幾個軟膠玩具，身旁的大塑膠盒裡也裝著其他玩具。</em></p>
+
+圖像加註文字， 25 歲的夏洛特·貝茨發現，軟膠玩具有讓人平靜下來的效果。
+
+軟膠玩具可能帶來的鎮靜效果，來自西約克郡伊爾克利（Ilkley）、25歲的夏洛特·貝茨（Charlotte Bates）亦有所體會。
+
+貝茨收藏了約150個軟膠玩具。她表示，自己喜歡收藏這些玩具，同時發現它們有助她應對強迫症（OCD）及侵入性思維。
+
+貝茨說：「擠壓這些玩具能讓我的注意力集中在這個動作上。」
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4632/live/00ebb4b0-febc-11f1-b629-6b90790b66f4.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一組色彩鮮豔的軟膠紓壓玩具，陳列在兩個透明藍色的層架上。這些玩具包括粉嫩色系的貓咪、冰淇淋甜筒、彩虹冰棒、多層蛋糕、帶有亮粉的藍色方塊，以及粉紅色、紫色和橘色的球體。左側堆疊著兩個黑色的 NeeDoh 盒裝，其中包含一個彩虹色的「Nice-Sicle」冰棒造型軟膠玩具。整個展示架靠著一面素淨的白牆。</em></p>
+
+圖像加註文字， 夏洛特·貝茨的一些軟膠玩具——她收集了大約150個。
+
+圖像來源， Charlotte Bates
+
+不過，對玩具零售商而言，軟膠玩具熱潮則帶動了生意。
+
+在利物浦經營獨立玩具店Toys Toys Toys的珍·黑斯廷斯（Jane Hastings），入行20年來見證過不少玩具熱潮，包括彩虹橡皮筋（loom bands）和指尖陀螺（fidget spinners）。但她形容，今次軟膠玩具熱潮是「最瘋狂的一次」。
+
+去年聖誕節，她店內出售的軟膠玩具銷情並不特別理想，但今年1月熱潮興起後，黑斯廷斯表示，單是當月便透過TikTok商店售出12,600個軟膠玩具。
+
+她補充說，每逢店舖補貨，都有數百名顧客在門外排隊，部分人甚至遠道從美國和澳洲前來。
+
+她認為，這股軟膠玩具熱潮「讓全國各地的獨立玩具店重新受到關注」。
+
+NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland）表示，公司今年的軟膠玩具銷量較去年增長117%。
+
+愛爾蘭說：「這就像火上加油一樣。」截至12月22日，公司仍在運送預計於聖誕節前送抵商店的產品。
+
+零售商已開始展望2027年。擠壓時會發出類似踩雪碎裂聲響的「脆脆」軟膠玩具（crunchy squishies）愈來愈受歡迎，業界亦計劃在情人節和復活節推出新系列。
+
+回到唐卡斯特（Doncaster）的家中，艾拉（Ella）的軟膠玩具收藏仍在不斷增加。柯林斯（Collins）承認，只要女兒仍然喜歡，她便會繼續購買新款式。但她也準備好迎接新事物。
+
+被問到是否希望明年出現另一股玩具熱潮時，她說：「我希望會。」
+
+資料來源： 英國政府網站（gov.uk）
+
+我們使用了人工智慧協助翻譯這篇文章，它的原文是英文。在發佈之前，BBC記者檢查了翻譯的內容。
+
+標籤：Toy、孩子、金融財經、文化、心理健康、健康衛生
+
+
+---
 ### 2026中國年終回顧：高層反腐、習特會晤、經濟與就業
 
 *2026-12-28 00:24*
 
 2026年，中國政壇掀起高層反腐風暴，中美關係在緩和與科技競爭之間拉鋸，經濟轉型面臨考驗。回顧中國這一年的重大事件，梳理政治、經濟與社會的關鍵變化。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
 
 2026年，中國在內政與外交上經歷多重變化。
 
@@ -337,8 +463,6 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 1月24日，中國國防部宣布，中央軍委副主席 張又俠及軍委聯合參謀部參謀長劉振立因涉嫌嚴重違紀違法受查 。11月下旬，原中共中央政治局委員、上海市委書記 陳吉寧亦落馬 。
 
 中共十八大以來，全國紀檢監察機關累計立案810.5萬件，處分792.2萬人，包括963名中管幹部。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F39bb%2Flive%2F94e80810-026a-11f2-a480-7960d0b593a5.jpg.webp&q=75"></div><p align="center"><em>2024年11月15日，人們正在使用電腦參加香港網絡安全攻防演練。</em></p>
 
 隨着2027年下半年中共二十一大臨近，反腐被放在下一輪最高層人事布局的背景下理解。習近平屆時預計將尋求第四個五年任期，如何在維持個人權力主導地位的同時安排下一代官員，將成為觀察中國政治走向的重要切入點。
 
@@ -414,6 +538,64 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 
 ---
+### 澤連斯基稱讚烏克蘭單靠國產彈道及巡航導彈襲擊俄羅斯
+
+*2026-12-28 02:59｜楊天帥（Tinshui Yeung）*
+
+烏克蘭領導人表示，該國已達成目標，將國產彈道導彈於年底前投入實戰運用。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>烏克蘭總統澤連斯基身著黑衣，在一面帶有徽章的旗幟前，兩側各有一面烏克蘭國旗。</em></p>
+
+烏克蘭總統澤連斯基（Volodymyr Zelensky）表示，烏克蘭首次完全使用國產巡航導彈及彈道導彈，對俄羅斯境內目標發動打擊。
+
+他補充說，這次「重要」行動的目標，是位於俄羅斯布良斯克州（Bryansk）卡拉齊夫（Karachev）的Elektrodetal工廠。該廠為俄羅斯導彈供應電子零件，距離烏克蘭邊境約75英里（120公里）。
+
+俄烏雙方首輪短暫停火於周五結束後，戰鬥隨即恢復。雙方此前同意進行三輪短暫停火。周日，烏克蘭各地再傳出造成死亡的襲擊事件。
+
+澤連斯基警告，俄羅斯可能在除夕前發動「大規模」襲擊，而第二輪停火預定於除夕開始。
+
+周日，澤連斯基在社交媒體發文表示：「烏克蘭軍人首次完全使用烏克蘭自主研發的巡航導彈及彈道導彈，成功打擊俄羅斯境內目標。」
+
+他表示，烏克蘭已實現年底前將國產彈道導彈投入實戰使用的目標。
+
+這次襲擊使用了FP-5及「海王星」（Neptune）巡航導彈，以及「游隼」（Sapsan）和新研發的FP-7彈道導彈。
+
+彈道導彈以火箭推進，在下降過程中速度極快；巡航導彈則由噴射引擎推動，通常以較低高度飛行。
+
+俄羅斯布良斯克州州長葉戈爾·科瓦爾丘克（Egor Kovalchuk）表示，導彈擊中卡拉齊夫，造成三人受傷，並損毀建築物及民用基礎設施。他沒有提及該工廠。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pvq5bj.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 觀看：關於烏克蘭新型彈道導彈，我們已知道什麼？（英語影片）</em></p>
+
+戰爭期間，烏克蘭一直使用美國和英國等盟友提供的武器，但供應有限。
+
+烏克蘭一直嘗試在國內生產導彈，但目前的工業產能仍不足以生產與俄羅斯數量相當的長程武器。
+
+與此同時，俄羅斯持續襲擊烏克蘭各地。烏克蘭緊急救援部門表示，自周日凌晨起，全國已有18個地區遭到攻擊。
+
+在基輔，住宅樓宇及一家汽車維修店遭襲擊，造成一人死亡。克列緬丘克（Kremenchuk）一處住宅區遭襲擊，亦造成一人死亡。
+
+當地官員表示，在沃倫州（Volyn，沃林），一架無人機墜毀造成一人死亡；而自周六晚以來，尼古拉耶夫（Mykolaiv）已有至少五人喪生。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/18df/live/43080260-0234-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>夜間，一棟多層住宅大樓冒出滾滾濃煙，窗戶透出橙紅火光；消防人員則在雲梯車平台上向建築物射水灌救。</em></p>
+
+圖像加註文字， 12月27日，基輔，國家緊急服務部門的成員正利用水管，向一棟遭無人機攻擊受損的建築物噴水。
+
+澤連斯基周日表示，過去一星期，俄羅斯發射了超過1,750架攻擊型無人機及近1,000枚制導航空炸彈，期間包括於聖誕節當日結束、為期48小時的停火。
+
+雙方均表示，首輪停火大致得到遵守，但亦互相指責對方有較小規模的違規行為。
+
+其餘兩輪停火分別定於12月31日至1月2日，以及1月6日至8日，涵蓋1月7日的東正教聖誕節。
+
+澤連斯基引述烏克蘭情報人員的消息警告，俄羅斯可能在新年前發動「大規模」襲擊。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/28e8/live/5d7bcc90-026a-11f2-83aa-1be806eb3ef7.png.webp?w=800&ssl=1&quality=1"></div><p align="center"><em>此地圖顯示俄軍沿烏克蘭東北部邊界（鄰近蘇梅與哈爾科夫）的部署位置。粉紅色區域代表俄軍控制區，橙色區域代表宣稱控制區，紅色條紋區域則代表有限控制區。地圖亦標示俄羅斯境內的庫爾斯克與別爾哥羅德。</em></p>
+
+我們使用了人工智慧協助翻譯這篇文章，它的原文是英文。在發佈之前，BBC記者檢查了翻譯的內容。
+
+標籤：俄烏戰爭、烏克蘭、俄羅斯、軍事、弗拉基米爾·澤倫斯基
+
+
+---
 ### 喜馬拉雅山區降雪及降雨量創新高 雪崩、山體滑坡風險增加
 
 *2026-12-28 06:15｜更新：2026-12-28 06:19｜納文·辛格·卡達（Navin Singh Khadka）*
@@ -476,7 +658,7 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 使用人工智能進行塔羅牌占卜，是否已過於偏離這項活動所依循的傳統，甚至構成對傳統的不敬？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6974/live/aa0de720-f886-11f1-9640-53a78e398cb4.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一組三張塔羅牌，中間一張名為“隱士”，清晰可見。它們擺放在一塊深色花紋布料上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6974%2Flive%2Faa0de720-f886-11f1-9640-53a78e398cb4.jpg.webp&q=75"></div><p align="center"><em>一組三張塔羅牌，中間一張名為“隱士”，清晰可見。它們擺放在一塊深色花紋布料上。</em></p>
 
 圖像加註文字， 使用塔羅牌進行占卜的做法可以追溯到18世紀末。
 
@@ -490,7 +672,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 我們訪問歷史學家與傳統塔羅師，詢問這是日益緊密的科技關係下可理解的反映，還是對塔羅悠久歷史的不敬。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5f4e/live/e9e13130-f224-11f1-a094-5fdc692f3e33.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一張由兩張照片拼接而成的影像。左邊是紅髮瓦娜，她正看著鏡頭，手裡拿著一張卡片。右邊是她手中卡片的特寫，卡片上畫著一個人和一條蛇。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f4e%2Flive%2Fe9e13130-f224-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>一張由兩張照片拼接而成的影像。左邊是紅髮瓦娜，她正看著鏡頭，手裡拿著一張卡片。右邊是她手中卡片的特寫，卡片上畫著一個人和一條蛇。</em></p>
 
 圖像加註文字， 金史密斯學院講師戈布洛特解釋，生活在充滿不確定性的時代會導致人們不惜一切代價尋找答案。
 
@@ -502,6 +684,8 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 「我在 Instagram 看到一個迷因說，塔羅比心理治療便宜，我覺得這幾乎總結了一切，」倫敦大學金匠學院（Goldsmiths, University of London）媒體與傳播講師、塔羅與 AI 研究共同作者瓦娜·戈布洛特博士（Dr Vana Goblot）分析。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
+
 她向BBC解釋，新冠疫情帶來的不穩定，可能是態度轉向這些較非傳統實踐的部分原因。「我們活在非常不確定的時代——真相價值正在侵蝕的時代」。
 
 她說：「有政客公開說謊，經濟不確定與不平等正在加劇。自疫情以來，我注意到更多身心靈活動，不只是塔羅，所有與某種靈性形式相關的事物，都被Z世代接受並擁有。」
@@ -510,7 +694,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 但是，若談論到使用AI解牌，就不是人們通常願意談的事。因為，許多塔羅牌解牌師說AI解牌是較年輕塔羅師仍相當保密的事。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/052f/live/07db3a70-f886-11f1-a177-cdd300155b36.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一張瑪雅的兩張照片拼接而成。左邊的照片中，她面前的小桌上擺放著一副塔羅牌，她正對著鏡頭展示其中一張。她有著深色的頭髮，穿著一件深紅色連身裙。右邊的照片中，她穿著一件綴滿華麗花朵的絲綢連身裙，雙手放在膝上，微笑著坐著。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F052f%2Flive%2F07db3a70-f886-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>一張瑪雅的兩張照片拼接而成。左邊的照片中，她面前的小桌上擺放著一副塔羅牌，她正對著鏡頭展示其中一張。她有著深色的頭髮，穿著一件深紅色連身裙。右邊的照片中，她穿著一件綴滿華麗花朵的絲綢連身裙，雙手放在膝上，微笑著坐著。</em></p>
 
 圖像加註文字， 塔羅牌占卜師巴亞特批評，使用 AI 工具解牌不尊重塔羅牌歷史。
 
@@ -536,7 +720,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 「有些人甚至會說，牌卡本身並不是真正重要的部分，而當你有自動化工具假裝抽牌並解讀時，你已移除了塔羅真正重要的唯一事物，」普利向BBC補充。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/15b7/live/c7c8fca0-f886-11f1-9640-53a78e398cb4.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一副塔羅牌，攤開成一疊。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F15b7%2Flive%2Fc7c8fca0-f886-11f1-9640-53a78e398cb4.jpg.webp&q=75"></div><p align="center"><em>一副塔羅牌，攤開成一疊。</em></p>
 
 圖像加註文字， 戈布洛特的研究表明，當面對複雜或矛盾的解讀時，參與者會求助於人工智慧。
 
@@ -558,7 +742,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 「但這也不是要羞辱任何人。作為學生我認為 AI 或許有幫助。但塔羅是如此可持續、某種神聖空間，都與「連結」（connection）有關。我們不希望那被拿走！」韋解釋。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c41d/live/1f0a0810-f896-11f1-bf9a-b5a2f62eb40e.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>漢娜戴著黑色帽子，穿著黑色套頭衫，手裡拿著一副塔羅牌，站在擺滿塔羅牌相關物品的商店書架前。她面帶微笑，留著一頭深棕色的長髮。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc41d%2Flive%2F1f0a0810-f896-11f1-bf9a-b5a2f62eb40e.jpg.webp&q=75"></div><p align="center"><em>漢娜戴著黑色帽子，穿著黑色套頭衫，手裡拿著一副塔羅牌，站在擺滿塔羅牌相關物品的商店書架前。她面帶微笑，留著一頭深棕色的長髮。</em></p>
 
 圖像加註文字， 漢娜·蒙克利表示，塔羅牌能幫助成人激發想像和創造力。
 
@@ -570,7 +754,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 無論如何，研究顯示，使用 AI 的塔羅師在面對複雜或衝突解讀時，會轉向這項科技。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/181f/live/0c0d2ac0-f7ca-11f1-9602-df1e2a6c7f07.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>萊內特戴著眼鏡，穿著灰色長袖上衣和米色遮陽帽。她正扶著瀑布和樹葉旁的鋼製欄桿。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F181f%2Flive%2F0c0d2ac0-f7ca-11f1-9602-df1e2a6c7f07.jpg.webp&q=75"></div><p align="center"><em>萊內特戴著眼鏡，穿著灰色長袖上衣和米色遮陽帽。她正扶著瀑布和樹葉旁的鋼製欄桿。</em></p>
 
 圖像加註文字， 萊內特懷特表示，人工智慧將「人」從基於人際互動的傳統實踐中「移除」。
 
@@ -604,9 +788,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 記者會由東德電視台現場直播，消息迅速傳遍東西德。當有人問他，民眾何時可以開始申請前往西德時，他翻查手上的文件，隨即脫口而出：「Unverzüglich」——「立即」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F39bb%2Flive%2F94e80810-026a-11f2-a480-7960d0b593a5.jpg.webp&q=75"></div><p align="center"><em>2024年11月15日，人們正在使用電腦參加香港網絡安全攻防演練。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e59%2Flive%2Fdbc10ef0-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>一些人走過深圳街頭</em></p>
 
 不久後，數以千計東德居民開始湧向邊境檢查站。
 
@@ -901,138 +1083,6 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 「如果他們願意，我會很感激。但老實說，我會勸他們不要做。經營韓式餐廳，需要鋼鐵般的意志。」
 
 標籤：Korean cuisine、韓國、亞洲、食品、文化、飲食與營養、首爾
-
-
----
-### 《哈利波特》電視劇首播：比電影更忠於原著，卻少了魔力？
-
-*2026-12-26 06:31｜加布里埃拉·波默羅伊（Gabriela Pomeroy）*
-
-距離首部《哈利波特》小說出版近30年，HBO新版電視劇正式登場。有粉絲盛讚新劇更忠於原著，人物刻畫也更細膩，但有劇評人認為它失去了電影版的魔力，甚至批評它不過是為了「圈錢」。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d3bf/live/0c208c90-f947-11f1-91f0-89536d3253f4.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>從左至右：阿拉貝拉·史坦頓（飾演妙麗·格蘭傑）、多明尼克·麥克勞克林（飾演哈利·波特）和阿拉斯泰爾·史陶特（飾演榮恩·衛斯理）。三人身穿霍格華茲魔法學校的制服，站在一幢石砌建築前，地面和樹木覆蓋著薄薄的積雪。</em></p>
-
-圖像加註文字， 劇中三位主角：阿拉貝拉·史坦頓飾演妙麗·格蘭傑、多明尼克·麥克勞克林飾演哈利·波特，以及阿拉斯泰爾·史陶特飾演榮恩·衛斯理。
-
-備受期待的《哈利波特》電視劇終於首播，原著粉絲盛讚這是一次「精彩的改編」，比小說「更黑暗，也更幽默」。
-
-不過，電視劇評人的反應褒貶不一，有評論認為新劇「就是缺少電影版的魔力」。
-
-《哈利波特：神秘的魔法石》首兩集已在全球多個時區同步於HBO Max上架。
-
-距離首部小說出版近30年、首部電影上映25年，這部電視劇計劃耗時十年製作，涵蓋全部七部小說的內容。
-
-「看的時候我很感動，哭了好幾次，」住在瑞典斯德哥爾摩的《哈利波特》粉絲珍妮弗·佩羅（Jennifer Peiro）說。
-
-佩羅是所謂「Pottergram」社群的一員，成員在Instagram上經營以《哈利波特》為主題的帳號。她形容新劇是一次「精彩的改編」，而且「更忠於原著」。
-
-劇集主創團隊曾承諾，新劇將探索全新的故事線，這一點讓佩羅十分喜歡。
-
-她說：「在小說裏，妙麗告訴我們，當『麻瓜出身』的巫師（父母都不會魔法的巫師）收到霍格華茲的入學通知書時，總會有一位老師親自上門解釋。」
-
-「而在電視劇裏，我們真的看到了這一幕。我覺得非常棒。」
-
-她補充說：「我也很喜歡劇集交代了榮恩在霍格華茲特快列車上，鼻子為甚麼會沾上那塊大家熟悉的污漬。」
-
-編劇也為霍格華茲校長鄧不利多（Dumbledore）創作了一條全新的故事線，讓他在劇中嘗試破解一道棘手的難題。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1c8d/live/394961f0-fad3-11f1-a72f-8fcc7bf921f8.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>身穿霍格華茲魔法學校制服的珍妮弗·佩羅。</em></p>
-
-圖像加註文字， 身穿霍格華茲魔法學校制服的《哈利波特》粉絲珍妮弗·佩羅認為，新版電視劇更忠於原著。
-
-圖像來源， Jennifer Peiro
-
-電視劇第一季共八集，全長八小時。每季將改編一部小說，相比之下，電影版每部片長約兩個半小時。
-
-這讓電視劇有更多篇幅深入刻畫主要角色的背景故事，展現他們的家庭生活。
-
-「我太喜歡了，」來自倫敦的12歲《哈利波特》粉絲安娜斯塔西婭（Anastasia）說。她七歲時便已讀完全部小說。
-
-「我看過所有電影，本來以為腦海裏始終會浮現原來那些演員的樣子，但實際上並非如此。」
-
-她認為新版哈利「更可愛」，而且「看到學校裏其他孩子對他那麼差，你更容易設身處地理解他，也更心疼他」。
-
-安娜斯塔西婭覺得新版妙麗「更容易讓人產生共鳴，也更真實，沒有那麼自信。她不再只是電影裏那個過分誇張、自以為甚麼都懂的角色」。
-
-她說，她很喜歡劇集中有關妙麗家庭生活的新情節，這些都是原著沒有的內容。電視劇也有更多空間呈現電影版無法容納的細節。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c4d9/live/b6768ec0-0030-11f2-94b1-193124f6f2f9.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>來自倫敦的安娜斯塔西婭。</em></p>
-
-圖像加註文字， 12歲的《哈利波特》粉絲安娜斯塔西婭很喜歡新版電視劇，認為新版哈利和妙麗更容易讓人產生共鳴。
-
-「比原版電影好笑多了，」住在美國芝加哥、22歲的《哈利波特》新聞網站Wizarding Press編輯巴爾加夫·錢德拉穆利（Bhargav Chandramouli）說。
-
-他熬夜至當地時間凌晨兩點，在首集上架的一刻立即觀看。他認為劇情節奏有點太快，「很多場景都是一眨眼就會錯過」，但他形容多明尼克·麥克勞克林（Dominic McLaughlin）是他們所能期待的哈利扮演者中「最有表現力、也最俏皮的一位」。
-
-「那些電影是我童年很重要的一部分，」住在意大利西西里島、經營《哈利波特》粉絲Instagram帳號的27歲加埃塔諾·塞蒂卡西（Gaetano Setticasi）說。
-
-「之前我有些顧慮，但結果令人驚喜。我沒想到劇集會如此感人，尤其是看到哈利試圖尋找自己家人的時候。」
-
-另一名來自英格蘭薩里郡的《哈利波特》忠實粉絲蘇珊娜·尼爾（Suzanne Knill）說：「我喜歡那些1990年代的細節，像是汽車、電話亭、街頭廣告，還有劇中出現的Wimpy快餐店，以及穿著尼龍運動套裝快步走的人。」
-
-《哈利波特》作者JK·羅琳（JK Rowling）的七部小說於1997年至2007年間陸續出版，迄今全球銷量超過六億冊。她表示，對新劇感到「非常滿意」，希望「粉絲能像我一樣喜歡它」。
-
-劇集其餘集數將從1月4日起每周播出一集。
-
-新晉演員多明尼克·麥克勞克林飾演哈利·波特，阿拉斯泰爾·史陶特（Alastair Stout）飾演榮恩，阿拉貝拉·史坦頓（Arabella Stanton）則飾演妙麗。
-
-三人從逾三萬名參加試鏡的兒童中脫穎而出。
-
-成年演員陣容包括飾演鄧不利多的約翰·李斯高（John Lithgow）、飾演麥教授的珍妮特·麥提爾（Janet McTeer）、飾演石內卜的帕帕·艾西杜（Paapa Essiedu），以及飾演海格的尼克·佛洛斯特（Nick Frost）。華威克·戴維斯（Warwick Davis）則回歸飾演菲力·孚立維教授（Professor Filius Flitwick）。
-
-負責為娛樂業媒體Deadline報道《哈利波特》的傑克·坎特（Jake Kanter）告訴BBC：「我想粉絲會很喜歡這一點：這些年輕演員就住在片場，完全沉浸在這個世界裏。」
-
-「演員們生活在一個不可思議的平行世界。他們在攝影棚裏上學，每天都在霍格華茲的片場度過，」他說，位於英格蘭赫特福德郡的片場實際上是一幢按照霍格華茲的模樣建造、可以在裏面自由走動的建築物。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0prhckw.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 《哈利波特》演員多明尼克·麥克勞克林、阿拉貝拉·史坦頓和阿拉斯泰爾·史陶特接受BBC訪問。（英文影片）</em></p>
-
-不過，並非所有人都是《哈利波特》的粉絲。《每日郵報》（Daily Mail）的劇評指出：「對於一般觀眾，尤其是較年輕的觀眾而言，這一切可能有點太多了。」
-
-該報電視劇評人克里斯托弗·史蒂文斯（Christopher Stevens）給予劇集五星評價。他說：「只看一遍，根本不足以消化所有內容。」
-
-他寫道，對於原著粉絲，尤其是伴隨這些小說長大的千禧世代而言，觀看新劇將是一種「享受」，但Z世代觀眾可能會覺得「資訊量過大」。
-
-《泰晤士報》（The Times）給予新劇四星評價，認為劇集「相當令人興奮」，比電影版「更有深度」，也更令人信服。
-
-但《每日電訊報》（The Telegraph）的安妮塔·辛格（Anita Singh）寫道，劇集讓人有一種「令人不安的感覺，彷彿說到底不過是為了撈錢」，她只給予這部HBO劇集三星評價。
-
-她認為，電視劇「就是缺少電影版的魔力」，而且「有太多為填充篇幅而加入的內容」。
-
-《獨立報》（The Independent）的尼克·希爾頓（Nick Hilton）則只給予兩星評價。他認為劇集「畫面優美」，「對細節的講究令人驚歎」，卻是一部「毫無意義的圈錢之作」。
-
-電視劇於2025年開始拍攝，由弗朗西斯卡·加德納（Francesca Gardiner）擔任執行製作人兼首席編劇。
-
-「我認為任何精彩的故事都值得重新講述，而這是世界上最精彩的故事之一，」加德納本月早些時候說。
-
-她此前曾參與多部知名電視劇的製作，包括HBO的《繼承之戰》（Succession，港澳譯《傳媒家族繼承人》）和《黑暗元素》（His Dark Materials），以及BBC美國台的《追殺夏娃》（Killing Eve，中國大陸譯《殺死伊芙》或《雙姝》、台灣又譯《血腥迷戀伊芙》、港譯《獨行殺姬》或《血腥迷戀伊芙》、馬來西亞又譯《嗜血嬌娃》）。
-
-羅琳也是這部劇集的執行製作人，但據報她並未過多干預製作過程。
-
-她沒有出席本月早些時候在倫敦舉行的首映禮，稱這是出於「家庭原因」。
-
-這名作家近年因在性別認同議題上直言不諱而受到關注。她表示自己是在捍衛女性權利，並否認有關她歧視跨性別者的指控。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d920/live/5f52cab0-f94f-11f1-b36e-f5b06db2f034.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>在HBO電視劇《哈利波特：神秘的魔法石》第一季中，珍妮特·麥提爾飾演的麥教授帶領一眾學生沿著霍格華茲大禮堂（學校的主要餐廳）的中央通道前行，廳內亮著桌燈和壁燈。</em></p>
-
-圖像加註文字， 珍妮特·麥提爾飾演的麥教授帶領一眾學生走進霍格華茲的餐廳。這是華納兄弟利維斯登攝影棚內新搭建的場景。
-
-來自倫敦的安東尼·李（Anthony Lee）告訴BBC，作為原著和電影版的忠實粉絲，他原本對新版電視劇抱有很大的懷疑。
-
-「但看完第一和第二集後……我發現它們既幽默又黑暗，但最重要的是非常真實，比電影版更令人信服。」
-
-與此同時，住在美國馬薩諸塞州的《哈利波特》新聞網站The Leaky Cauldron編輯阿曼達·柯克（Amanda Kirk）說：「自從十歲以來，我從未對一部電視劇如此期待。」
-
-她告訴BBC，當初聽說HBO要重拍《哈利波特》時，「我翻了個白眼，並沒有抱太大期望」。
-
-她說，這「顯然是為了錢」，又指「掌管製作預算的人都希望投資穩賺不賠的項目」。
-
-「但後來我到片場參觀，發現所有參與製作的人，包括製作人、導演、服裝和場景設計師，都深愛著《哈利波特》的故事，而且真的很用心。」
-
-她說：「從粉絲網站上的留言，我可以看出大家都希望看到這部劇集。」
-
-「我們已經有了主題樂園、《哈利波特》專賣店和各種衍生作品。但我們這些深愛哈利魔法世界的人，自從踏進這個世界，就從未想過要離開。」
-
-標籤：Harry Potter、J.K.羅琳、電視、娛樂、文化
 
 
 ---
@@ -1425,8 +1475,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0lk4lmz.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國電動車產業為何崛起？</em></p>
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F39bb%2Flive%2F94e80810-026a-11f2-a480-7960d0b593a5.jpg.webp&q=75"></div><p align="center"><em>2024年11月15日，人們正在使用電腦參加香港網絡安全攻防演練。</em></p>
 
 密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
 
