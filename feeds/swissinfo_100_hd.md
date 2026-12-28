@@ -1087,19 +1087,3 @@
 以色列军方指控伊萨在2026年初的中东战争期间「指挥对以色列的作战行动」，并在「恢复真主党军事能力方面扮演重要角色」。
 
 一名以色列军方官员今晚告诉记者，军方预计未来几小时内就能确认伊萨是否身亡。
-
-
----
-### 法新社分析：美军调动关键军机至古巴附近
-
-*2026-12-26 22:35｜更新：2026-12-26 23:16｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600171.jpg%3Fver%3D56793088&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社华盛顿/迈阿密26日电） 法新社今天检视航班资料发现，过去24小时内，美军已从全国各地调动近20架空中加油机，至距古巴仅咫尺之遥的佛罗里达州。
-
-在媒体报导白宫与五角大厦正拟定可能采取行动的计画之际，外界日益揣测美国可能发动推翻古巴共产党政府的行动。
-
-美军南方司令部（Southern Command）发言人不愿说明这些军机重新部署的原因。
-
-这19架降落于佛州坦帕（Tampa）麦克迪空军基地（Macdill Air Force Base）及杰克森维尔市（Jacksonville）军民两用希赛尔机场（Cecil Airport）的军机，包括KC-135同温层加油机（KC-135 Stratotanker）和KC-46A加油机。

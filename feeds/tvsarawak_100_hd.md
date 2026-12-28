@@ -2,7 +2,7 @@
 
 *2026-12-28 11:43｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T171851.400.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T171851.400.png&q=75"></div>
 
 （古晋28日讯）民进党主席拿督斯里张庆信对拿督亨利吉纳辞去该党署理主席职务深表遗憾，并希望对方能冷静下来，重新考虑辞职决定，同时给予党一些空间，以研究接下来的应对方案。
 
@@ -140,7 +140,7 @@
 
 *2026-12-28 09:27｜Madeline Dugat*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T171851.400.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T171851.400.png&q=75"></div>
 
 KUCHING, 28 Dis: Presiden Parti Demokratik Progresif (PDP), Datuk Seri Tiong King Sing berharap Datuk Henry Harry Jinep bertenang dan mempertimbangkan semula keputusannya meletakkan jawatan sebagai timbalan presiden parti itu.
 
@@ -242,35 +242,11 @@ Bagaimanapun, kedua-dua insiden disiasat secara berasingan dan polis belum membu
 
 
 ---
-### Gerawat hargai kepercayaan Premier Sarawak, amanah turut bawa makna buat Orang Ulu
-
-*2026-12-28 01:08｜更新：2026-12-28 01:11｜Muqri Aziz*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F10%2FWATERMARK-TVS-DO-NOT-DELETE-1.png&q=75"></div>
-
-MIRI, 28 Dis: Menteri di Jabatan Premier Sarawak (Imigresen, Buruh dan Keselamatan), Datuk Gerawat Gala menyifatkan pelantikannya sebagai Menteri penuh dalam Kabinet Sarawak sebagai satu penghormatan besar yang turut membawa makna kepada seluruh masyarakat Orang Ulu.
-
-Beliau berkata kepercayaan yang diberikan Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg bukan sahaja satu pengiktirafan peribadi, malah penghargaan kepada masyarakat Orang Ulu yang selama ini bersama-sama mendukung perjuangan beliau.
-
-“Saya amat bersyukur dan berbesar hati atas kepercayaan yang diberikan oleh YAB Premier Sarawak. Penghargaan ini juga milik seluruh masyarakat yang telah bersama-sama mendukung perjuangan kita selama ini.
-
-“Semoga saya terus diberikan hikmat, kekuatan dan kerendahan hati untuk menggalas amanah ini demi kesejahteraan seluruh rakyat Sarawak,” menurutnya menerusi hantaran di Facebook semalam.
-
-Pelantikan Gerawat sebagai Menteri penuh turut mencatat sejarah apabila masyarakat Orang Ulu kembali mempunyai perwakilan pada peringkat itu dalam Kabinet Sarawak selepas penantian selama 40 tahun.
-
-Kali terakhir masyarakat Orang Ulu mempunyai wakil sebagai Menteri penuh ialah menerusi mendiang Datuk Seri Joseph Balan Seling yang memegang portfolio Kerajaan Tempatan Sarawak dari 1978 hingga 1986.
-
-Premier Sarawak dilaporkan menyifatkan pelantikan itu sebagai pengiktirafan kepada masyarakat Orang Ulu serta satu perkembangan penting dalam peranan komuniti berkenaan dalam pentadbiran negeri.
-
-Gerawat akan dibantu seorang timbalan menterinya iaitu Dato Rolland Duat Jubin yang memegang portfolio Buruh dan Keselamatan. – TVS
-
-
----
 ### Lepas jawatan demi menjaga imej dan reputasi parti
 
 *2026-12-28 11:55｜Izzah Kamilah Yunus*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T185155.790.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T185155.790.png?w=1200&ssl=1&quality=75"></div>
 
 KUCHING, 28 Dis: Keputusan Datuk Henry Harry Jinep melepaskan jawatan sebagai Timbalan Presiden Parti Demokratik Progresif (PDP) dibuat bagi menjaga imej dan reputasi parti susulan pelantikan Datuk Dr Penguang Manggil sebagai menteri penuh dalam Kabinet Sarawak baharu.
 
@@ -322,7 +298,7 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 
 *2026-12-28 10:42｜更新：2026-12-28 11:34｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T185155.790.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T185155.790.png?w=1200&ssl=1&quality=75"></div>
 
 （古晋28日讯）昨日辞去民进党署理主席职的拿督亨利吉纳澄清，他辞去有关职位，主要是为了维护党形象、声誉及内部团结，同时为获擢升为砂内阁正部长的民进党高级副主席拿督朋光曼吉让路，让后者拥有更稳固的党内领导平台，与党主席携手推动党发展。
 
@@ -468,7 +444,7 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 
 *2026-12-28 09:46｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T144514.217.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T144514.217.png?w=1200&ssl=1&quality=75"></div>
 
 （古晋28日讯）砂法律及社会发展部长拿督莎丽花哈茜达表示，其部门将全面检讨并评估更新及现代化砂法律需求，以确保相关法令能与时并进，贴合砂未来发展方向。
 
@@ -508,7 +484,7 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 
 *2026-12-28 09:35｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FDatuk-Dr-Lee-.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Datuk-Dr-Lee-.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋28日讯）砂新内阁通过部门重组，进一步明确发展方向，也让更多年轻领袖参与行政管理。不过，新内阁能否兼顾经济转型与城乡发展，仍是外界关注焦点。
 
@@ -540,7 +516,7 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 
 *2026-12-28 09:28｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-28-at-2.48.41-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-2.48.41-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋28日讯）砂人联党古晋支部代秘书兼青年团团长黄笃荣认为，砂新内阁的成立不仅是行政阵容调整，更重要的是通过明确部门分工及绩效评估机制，提升政府施政效率，确保各项发展政策落到实处，真正惠及人民。
 
@@ -574,7 +550,7 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 
 大马气象局发布持续降雨警报，预计多个地区将持续降雨，直到12月29日（星期二）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F28122026-met-msia.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/28122026-met-msia.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋28日讯）大马气象局发布持续降雨警报，彭亨、柔佛和砂拉越预计多个地区将持续降雨，直到12月29日（星期二）。
 
@@ -590,7 +566,7 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 
 *2026-12-28 09:07｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F35ecbc9af53069984a6d2b4906e38793.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/35ecbc9af53069984a6d2b4906e38793.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （瓜拉登嘉楼28日讯）登嘉楼5个县的沿海地区，在12月21日至26日期间，接连发现多包神秘包裹。警方随后展开搜查行动，成功起获重达111.74公斤、估计市值高达890万令吉大麻花。
 

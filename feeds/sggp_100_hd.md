@@ -206,19 +206,47 @@
 
 
 ---
+### 2026年越南外交活动成果彰显国家地位 增强海外侨胞信心
+
+*2026-12-29 06:00*
+
+据越通社报道，2026年，越南开展了多项重要外交活动，为提升越南在国际舞台上的地位和威望作出了贡献。对于海外越南人社群而言，国家取得的外交成就不仅激发了民族自豪感，也进一步增强了他们的信心，拓展了融入国际社会的机遇，并更好地发挥连接越南与所在国的桥梁作用。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075302-525.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月26日，韩国越南人总会主席陶俊雄在旅居蔚山越南人协会执行委员会成立仪式上发表讲话。图：越通社</em></p>
+
+接受越通社驻首尔记者采访时，韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄表示，2026年，越南充满活力、保持稳定、展现自信的国家形象日益鲜明，成为全球价值链中负责任、值得信赖的合作伙伴，并在地区和国际事务中拥有越来越大的发言权。他对过去一年越南发生的三大变化印象尤为深刻，包括高科技合作和绿色经济实现突破、坚定推进体制改革，以及海外越南人群体的地位日益提升。
+
+在经济领域，越南日益被国际合作伙伴视为半导体、人工智能（AI）、数字技术和清洁能源等未来产业的战略投资目的地。这一转变创造了新的合作机遇，同时也为海外越南知识分子、专家和企业家参与国家发展创造了条件。
+
+此外，韩国越南人总会主席陶俊雄高度评价越南推进体制改革、精简机构、改革行政手续和推动国家数字化转型的决心。这些举措进一步提振了国际企业界和海外越南企业家的信心，也为他们带来了新的发展动力。
+
+2026年给旅居韩国侨胞留下深刻印象的一项重要外交活动，是越南国会主席陈青敏偕夫人率领越南高级代表团于9月对韩国进行正式访问。陶俊雄认为，此次访问为推动越韩全面战略伙伴关系发展作出了贡献，也为议会外交和民间交流注入了新的动力。
+
+在双边关系层面之外，陶俊雄还高度评价越南在东盟（ASEAN）、东盟议会联盟（AIPA）和亚太经合组织（APEC）等多边机制中发挥的作用日益凸显。他认为，越南参与这些机制不仅是为了共享合作成果，还积极主动地提出倡议，参与构建共同合作框架，并推动解决地区实际问题。
+
+在2026年11月16日至21日于菲律宾马尼拉举行的第47届东盟议会联盟大会（AIPA-47）上，越南提出的4项决议全部获得通过，内容主要涉及治理相互交织的安全风险、推动包容性增长、增进民众相互了解和联系，以及发挥妇女在负责任的人工智能治理中的作用。
+
+对于海外越南人社群而言，国家对外交往取得的成就对于其与所在国合作伙伴建立关系也具有特殊意义。国家声誉的提升为越南企业家扩大贸易往来、知识分子加强专业交流，以及各类社团组织发挥民间交流作用提供了进一步的基础。
+
+韩国越南人总会主席陶俊雄强调：“国家在多边外交领域取得的每一项成功成果，都是宝贵的精神支撑和声誉依托，使我们在推动贸易往来、对接投资以及向国际友人宣传家乡形象时更加自信。”
+
+標籤：越南、韩国、越南国家形象、越韩关系、韩国越南人总会、韩国越南企业协会、高科技合作、人工智能、数字化转型、国际合作
+
+
+---
 ### 古巴宣布与美国断交
 
 *2026-12-28 22:40｜更新：2026-12-28 22:46｜越雄－海燕－妙香－友战－垂玲－玉光－邓玄／越通社*
 
 12月28日，古巴外交部长布鲁诺·罗德里格斯·帕里利亚（Bruno Rodríguez Parrilla）宣布，古巴决定与美国断交。此前，古巴首都哈瓦那雷格拉区卡萨布兰卡地区一处隶属于古巴军事企业体系的设施遭到袭击。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2F1000045417-8820.png&q=75"></div><p align="center"><em>古巴外交部长布鲁诺·罗德里格斯·帕里利亚。（图片：越雄／越通社）</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_28/1000045417-8820.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴外交部长布鲁诺·罗德里格斯·帕里利亚。（图片：越雄／越通社）</em></p>
 
 据越通社驻哈瓦那记者报道，罗德里格斯在接受媒体采访时表示，古巴将规定美国外交人员离境的期限，同时根据双方达成的移民协议，暂停遣返古巴移民的航班。
 
 同样在12月28日，多个国家纷纷发声，反对针对古巴的军事行动，同时呼吁有关各方保持克制，避免局势进一步紧张，并在尊重国际法和国家主权的基础上，通过对话解决分歧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2F1000045415-9512.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_28/1000045415-9512.png?w=1200&ssl=1&quality=75"></div>
 
 2026年12月28日，古巴哈瓦那港附近一栋受损建筑。图片：新华社/越通社。
 
@@ -248,7 +276,7 @@
 
 *2026-12-28 22:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fpotal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-1-2703.jpg&q=75"></div><p align="center"><em>苏林总书记、国家主席：坚守目标、不断适应，建设国家自主战略 。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/potal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-1-2703.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>苏林总书记、国家主席：坚守目标、不断适应，建设国家自主战略 。图自越通社</em></p>
 
 据越通社报道，12月28日，越南党中央总书记、国家主席苏林在河内主持与中央政策与战略部及有关机构的工作会议，讨论制定“国家自主战略”方案。
 
@@ -258,7 +286,7 @@
 
 在马克思列宁主义、胡志明思想和党的路线基础上，须明确当今条件下将民族力量与时代力量相结合这一经验教训的价值。战略必须实现现有各项决议、规划、计划之间的联通。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fpotal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-2-5131.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/potal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-2-5131.jpg?w=1200&ssl=1&quality=75"></div>
 
 会议现场。图自越通社
 
@@ -276,7 +304,7 @@
 
 *2026-12-28 21:03*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fanh-phat-ngay-2812-5890.jpg&q=75"></div><p align="center"><em>越南外交部发言人范秋姮。图自外交部</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/anh-phat-ngay-2812-5890.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南外交部发言人范秋姮。图自外交部</em></p>
 
 针对美国对古巴哈瓦那港军事设施和海军造船厂发动袭击，12月28日，越南外交部发言人范秋姮明确表示：
 
@@ -294,7 +322,7 @@
 
 12月28日，古巴国家主席米格尔·迪亚斯-卡内尔（Miguel Díaz-Canel）表示，古巴武装力量正处于最高战备状态，随时准备击退任何侵略行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2F1000045413-7182.png&q=75"></div><p align="center"><em>古巴国家主席米格尔·迪亚斯-卡内尔在美国纽约举行的联合国安理会会议上发表讲话。图片：新华社/越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_28/1000045413-7182.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴国家主席米格尔·迪亚斯-卡内尔在美国纽约举行的联合国安理会会议上发表讲话。图片：新华社/越通社</em></p>
 
 在社交媒体平台上，迪亚斯-卡内尔强调，古巴从未拥有或研发过针对其他国家领土的进攻性武器，未来也无意这样做。
 
@@ -307,48 +335,6 @@
 古巴外交部呼吁国际社会反对上述行为，并强调古巴人民有权在和平环境中生活，享有尊重并获得公正对待。
 
 標籤：古巴、米格尔·迪亚斯-卡内尔、最高战备状态、进攻性武器、哈瓦那
-
-
----
-### 越南政府总理黎明兴与中国国务院总理李强举行会谈
-
-*2026-12-28 20:16*
-
-据越通社报道，值出席湄公河—澜沧江合作第五次领导人会议之际，12月28日下午，越南政府总理黎明兴在中国广西壮族自治区桂林市，与中国国务院总理李强举行会谈。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-1-2778.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴与中国国务院总理李强。图自越通社</em></p>
-
-会谈中，政府总理黎明兴表示，很高兴以政府总理身份首次访问中国，并与中国总理李强举行首次直接会谈。黎明兴总理祝贺中国成功举办湄澜合作第五次领导人会议，高度评价中国在落实第十五个五年社经发展规划开局之年取得的全面成就，肯定中国继续对全球发展、安全、文明和治理问题作出日益重要的贡献。
-
-中国总理李强热烈欢迎黎明兴总理出席湄澜合作领导人会议并以越南政府首脑重任首次访问中国，同时高度评价越南对此次领导人会议成功举办的重要贡献，祝贺越南的发展成就。
-
-在友好、真诚和开放气氛中，双方一致高度评价两国关系2026年取得的积极而全面的进展。其中最突出的是政治互信增强，高层战略交流密切；务实合作更加深入，亮点众多，越南首次成为中国的第三大贸易伙伴。两国民意基础得到巩固，2026—2027年越中旅游合作年深入广泛开展，多边协调日益紧密。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-2-6280.jpg&q=75"></div>
-
-越南政府总理黎明兴与中国国务院总理李强举行会谈。图自越通社
-
-为继续将两党、两国高层共识具体化，黎明兴总理建议双方进一步巩固战略互信，保持高层战略对接，加强宏观经济调控、发展战略规划、提高政策执行效果经验交流，充分发挥越中双边合作指导委员会机制作用。黎明兴总理希望加强两个经济体对接，建议中国在2027年“共享大市场·出口中国”计划中优先考虑越南，为越南农水产品出口中国创造便利条件，推动检验检疫合作；深化战略基础设施对接，优先加快连接两国的标准轨铁路建设，尽早投运智慧口岸，试点建设跨境经济合作区，推动多式联运合作。
-
-黎明兴总理建议双方进一步扩大高质量投资合作，加快援助项目实施进度；深化科学技术合作，特别是在高科技、数字化转型、绿色低碳发展、农业和智能制造、低空经济、电力、新能源领域。
-
-黎明兴总理建议双方早日启动教育培养联合委员会机制，在高素质人力资源培训合作中实现实质转变；推进2026—2027年越中旅游合作年计划和项目，尽早恢复、新开连接两国航线；增进民间交流，其中包括两国青年红色之旅系列活动。
-
-中国国务院总理李强高度评价黎明兴总理的合作建议，并肯定，中国始终重视并确定对越关系为睦邻外交政策优先方向，愿与越南政府密切配合，紧跟两位总书记、国家主席共识，保持高层互动常态化，为双边合作提供战略定向。
-
-中国国务院总理李强希望进一步加强两国战略基础设施对接，重点是铁路合作，推动多式联运连接，加强电力对接合作，双方尽早开展智慧口岸、跨境经济合作区项目；推进供应链、贸易合作朝着更平衡方向发展，中方愿扩大进口越方优质商品，并将在越南担任2027年“共享大市场·出口中国”活动主题国期间创造便利条件；中方支持有实力的中国企业加强对越投资，扩大科学技术、数字经济、绿色转型、人工智能在农业和制造业应用合作。
-
-中国国务院总理李强赞同黎明兴关于有效开展旅游合作的提议，建议双方发挥地理相近优势，打造跨境旅游产品；推动教育培训领域合作；加强文化合作、民间交流，特别是两国年轻一代之间的交流，一致同意与越南共同办好两国青年红色之旅计划。
-
-会谈中，双方还就共同关心的地区和国际问题交换了意见；一致同意密切配合，确保2027 APEC“越南年”成功举办；推动湄公河—澜沧江框架内合作。双方一致同意共同更好管控和处理分歧，为维护地区和平稳定、为各自国家发展创造有利环境作出贡献。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-3-2999.jpg&q=75"></div>
-
-同日傍晚，黎明兴总理和越南高级代表团离开两江机场启程回国，圆满结束赴中国出席湄公河—澜沧江合作第五次领导人会议之行。图自越通社
-
-这是黎明兴总理在中国最后一项活动。同日傍晚，黎明兴总理和越南高级代表团离开两江机场启程回国，圆满结束赴中国出席湄公河—澜沧江合作第五次领导人会议之行。
-
-標籤：越南、政府总理、黎明兴、中国国务院总理、李强、中国、2027 APEC“越南年”、湄公河—澜沧江合作第五次领导人会议、越中青年红色之旅计划、智慧口岸
 
 
 ---
@@ -558,6 +544,48 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 
 ---
+### 越南政府总理黎明兴与中国国务院总理李强举行会谈
+
+*2026-12-28 20:16*
+
+据越通社报道，值出席湄公河—澜沧江合作第五次领导人会议之际，12月28日下午，越南政府总理黎明兴在中国广西壮族自治区桂林市，与中国国务院总理李强举行会谈。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-1-2778.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴与中国国务院总理李强。图自越通社</em></p>
+
+会谈中，政府总理黎明兴表示，很高兴以政府总理身份首次访问中国，并与中国总理李强举行首次直接会谈。黎明兴总理祝贺中国成功举办湄澜合作第五次领导人会议，高度评价中国在落实第十五个五年社经发展规划开局之年取得的全面成就，肯定中国继续对全球发展、安全、文明和治理问题作出日益重要的贡献。
+
+中国总理李强热烈欢迎黎明兴总理出席湄澜合作领导人会议并以越南政府首脑重任首次访问中国，同时高度评价越南对此次领导人会议成功举办的重要贡献，祝贺越南的发展成就。
+
+在友好、真诚和开放气氛中，双方一致高度评价两国关系2026年取得的积极而全面的进展。其中最突出的是政治互信增强，高层战略交流密切；务实合作更加深入，亮点众多，越南首次成为中国的第三大贸易伙伴。两国民意基础得到巩固，2026—2027年越中旅游合作年深入广泛开展，多边协调日益紧密。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-2-6280.jpg?w=1200&ssl=1&quality=75"></div>
+
+越南政府总理黎明兴与中国国务院总理李强举行会谈。图自越通社
+
+为继续将两党、两国高层共识具体化，黎明兴总理建议双方进一步巩固战略互信，保持高层战略对接，加强宏观经济调控、发展战略规划、提高政策执行效果经验交流，充分发挥越中双边合作指导委员会机制作用。黎明兴总理希望加强两个经济体对接，建议中国在2027年“共享大市场·出口中国”计划中优先考虑越南，为越南农水产品出口中国创造便利条件，推动检验检疫合作；深化战略基础设施对接，优先加快连接两国的标准轨铁路建设，尽早投运智慧口岸，试点建设跨境经济合作区，推动多式联运合作。
+
+黎明兴总理建议双方进一步扩大高质量投资合作，加快援助项目实施进度；深化科学技术合作，特别是在高科技、数字化转型、绿色低碳发展、农业和智能制造、低空经济、电力、新能源领域。
+
+黎明兴总理建议双方早日启动教育培养联合委员会机制，在高素质人力资源培训合作中实现实质转变；推进2026—2027年越中旅游合作年计划和项目，尽早恢复、新开连接两国航线；增进民间交流，其中包括两国青年红色之旅系列活动。
+
+中国国务院总理李强高度评价黎明兴总理的合作建议，并肯定，中国始终重视并确定对越关系为睦邻外交政策优先方向，愿与越南政府密切配合，紧跟两位总书记、国家主席共识，保持高层互动常态化，为双边合作提供战略定向。
+
+中国国务院总理李强希望进一步加强两国战略基础设施对接，重点是铁路合作，推动多式联运连接，加强电力对接合作，双方尽早开展智慧口岸、跨境经济合作区项目；推进供应链、贸易合作朝着更平衡方向发展，中方愿扩大进口越方优质商品，并将在越南担任2027年“共享大市场·出口中国”活动主题国期间创造便利条件；中方支持有实力的中国企业加强对越投资，扩大科学技术、数字经济、绿色转型、人工智能在农业和制造业应用合作。
+
+中国国务院总理李强赞同黎明兴关于有效开展旅游合作的提议，建议双方发挥地理相近优势，打造跨境旅游产品；推动教育培训领域合作；加强文化合作、民间交流，特别是两国年轻一代之间的交流，一致同意与越南共同办好两国青年红色之旅计划。
+
+会谈中，双方还就共同关心的地区和国际问题交换了意见；一致同意密切配合，确保2027 APEC“越南年”成功举办；推动湄公河—澜沧江框架内合作。双方一致同意共同更好管控和处理分歧，为维护地区和平稳定、为各自国家发展创造有利环境作出贡献。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-3-2999.jpg?w=1200&ssl=1&quality=75"></div>
+
+同日傍晚，黎明兴总理和越南高级代表团离开两江机场启程回国，圆满结束赴中国出席湄公河—澜沧江合作第五次领导人会议之行。图自越通社
+
+这是黎明兴总理在中国最后一项活动。同日傍晚，黎明兴总理和越南高级代表团离开两江机场启程回国，圆满结束赴中国出席湄公河—澜沧江合作第五次领导人会议之行。
+
+標籤：越南、政府总理、黎明兴、中国国务院总理、李强、中国、2027 APEC“越南年”、湄公河—澜沧江合作第五次领导人会议、越中青年红色之旅计划、智慧口岸
+
+
+---
 ### 胡志明市自12月30日起将迎来新一轮酷热天气
 
 *2026-12-28 19:52｜福文*
@@ -615,42 +643,6 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 电子商务和社交网络领域的违法活动具有匿名化、跨境化等特点，给调查取证带来较大困难。执法部门与数字平台、运输企业之间的数据共享和协调机制尚不健全，部分法律规定和处罚措施也未能及时适应新型违法手段。此外，一些单位的技术设备和检验鉴定能力仍需进一步提升。
 
 標籤：越南走私、商业欺诈、假冒伪劣商品、侵犯知识产权、打击走私、网络销售、越南国家打击走私指导委员会、国家财政、2026年工作总结
-
-
----
-### 越南绘本在国际市场崭露头角
-
-*2026-12-28 19:16*
-
-据越通社报道，从2026年接连获得国际奖项提名和大奖，到在意大利博洛尼亚、中国上海等大型国际书展上的身影日益活跃，越南绘本正步入一个备受瞩目的转型发展新阶段。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fgian-hang-truyen-tranh-viet-nam-tai-hoi-sach-frankfurt-2026-anh-sggporgvn-9800.jpg&q=75"></div><p align="center"><em>2026年法兰克福书展上的越南漫画展台。图自《西贡解放报》</em></p>
-
-每年10月举办的德国法兰克福书展（Frankfurter Buchmesse）汇聚了全球众多大型出版机构。2026年，越南出版业在“亚洲舞台”（Asian Stage）参与了多场重要专业研讨会。
-
-其中尤以“亚洲漫画-图像小说”研讨会备受关注，该活动为来自日本、菲律宾、新加坡和越南的多家漫画机构搭建了交流平台。
-
-应主办方邀请，专注于出版越南本土作者漫画的游笔图书公司（Du Bút Books）联合创始人申仲清琼出席了2026年法兰克福书展，分享了越南国内漫画及图像小说的创作与发展现状。
-
-这是越南漫画首次以独立展位形式亮相法兰克福书展，现场展出了20部作品，并附有介绍精选自国内多家出版机构的50余种越南漫画书目的图录。
-
-在该展位上，游笔图书公司进行了30多场国际版权洽谈，致力于将富有越南特色的原创新作进一步推向全球出版合作伙伴。
-
-通过游笔图书公司的牵线搭桥，专注于漫画、日漫、网漫及亚洲流行文化版权管理与活动策划的法国国际代理机构PLeaSe Comics Rights & Events已同意担任3部越南代表性漫画作品的国际版权代理，分别是：画家谢辉龙创作的《耶尔森——鲸鱼之歌》（金童出版社）、由阮庆阳、成风、美英创作团队打造的《龙神将》（Comicola）以及灵石创作的《万人记——暖》（游笔图书公司）。
-
-创始人申仲清琼表示：“我们的漫画在世界出版版图上几乎寂寂无名，因此能有一家国际机构愿意担任版权代理，可谓迈出了成功的第一步。截至目前，从法兰克福回国近两个月后，通过PLeaSe Comics Rights & Events的推动，《万人记——暖》已成功向土耳其售出版权，预计将于2027年6月出版”。
-
-越南绘本界迎来的另一则喜讯是，多个创作团队在国际权威奖项中获得表彰或提名。国际儿童读物联盟越南分会（VBBY）推选作家阮友琼香和画家谢辉龙作为2028年国际安徒生奖的越南候选人。
-
-这是该国际儿童文学大奖设立70多年来，越南首次有候选人入选。此外，作家阮友琼香还获得了2027年阿斯特丽德·林格伦纪念奖提名。
-
-与此同时，在去年11月举行的中国上海国际童书展上，越南插画家黄江凭借为金童出版社作品《爸爸的宝藏》创作的出色插画，荣获2026年金风车国际青年插画家大赛国际组大奖（Grand Award - International）。黄江也成为首位斩获该奖项的越南插画家。
-
-专注于越南本土原创绘本的Slowbooks创始人阮友琼香认为，在深耕国内市场20年后，近5年来越南各大出版机构才更清晰地意识到，发展本土图书不仅是为了服务国内读者，更应树立达到国际标准的雄心。正是这两大因素的叠加，为近期的一系列可喜成果注入了强劲动力。
-
-2026年迎来了一座重要里程碑——由Slowbooks联合越南出版协会、胡志明市综合科学图书馆、胡志明市书街及越南Room to Read组织共同主办的首届越南绘本节（VCPF）顺利举行。该绘本节在越南打造了一个专门面向绘本的文化教育空间。此外，活动还吸引了来自韩国、泰国、印度尼西亚、新加坡、斯里兰卡等多个国家的众多绘本领域专家参与。
-
-標籤：越南、国际奖项、意大利、博洛尼亚、中国、上海、大型国际书展、越南绘本、德国法兰克福书展（Frankfurter Buchmesse）、“亚洲漫画-图像小说”研讨会
 
 
 ---
@@ -834,11 +826,47 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 
 ---
+### 越南绘本在国际市场崭露头角
+
+*2026-12-28 19:16*
+
+据越通社报道，从2026年接连获得国际奖项提名和大奖，到在意大利博洛尼亚、中国上海等大型国际书展上的身影日益活跃，越南绘本正步入一个备受瞩目的转型发展新阶段。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/gian-hang-truyen-tranh-viet-nam-tai-hoi-sach-frankfurt-2026-anh-sggporgvn-9800.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年法兰克福书展上的越南漫画展台。图自《西贡解放报》</em></p>
+
+每年10月举办的德国法兰克福书展（Frankfurter Buchmesse）汇聚了全球众多大型出版机构。2026年，越南出版业在“亚洲舞台”（Asian Stage）参与了多场重要专业研讨会。
+
+其中尤以“亚洲漫画-图像小说”研讨会备受关注，该活动为来自日本、菲律宾、新加坡和越南的多家漫画机构搭建了交流平台。
+
+应主办方邀请，专注于出版越南本土作者漫画的游笔图书公司（Du Bút Books）联合创始人申仲清琼出席了2026年法兰克福书展，分享了越南国内漫画及图像小说的创作与发展现状。
+
+这是越南漫画首次以独立展位形式亮相法兰克福书展，现场展出了20部作品，并附有介绍精选自国内多家出版机构的50余种越南漫画书目的图录。
+
+在该展位上，游笔图书公司进行了30多场国际版权洽谈，致力于将富有越南特色的原创新作进一步推向全球出版合作伙伴。
+
+通过游笔图书公司的牵线搭桥，专注于漫画、日漫、网漫及亚洲流行文化版权管理与活动策划的法国国际代理机构PLeaSe Comics Rights & Events已同意担任3部越南代表性漫画作品的国际版权代理，分别是：画家谢辉龙创作的《耶尔森——鲸鱼之歌》（金童出版社）、由阮庆阳、成风、美英创作团队打造的《龙神将》（Comicola）以及灵石创作的《万人记——暖》（游笔图书公司）。
+
+创始人申仲清琼表示：“我们的漫画在世界出版版图上几乎寂寂无名，因此能有一家国际机构愿意担任版权代理，可谓迈出了成功的第一步。截至目前，从法兰克福回国近两个月后，通过PLeaSe Comics Rights & Events的推动，《万人记——暖》已成功向土耳其售出版权，预计将于2027年6月出版”。
+
+越南绘本界迎来的另一则喜讯是，多个创作团队在国际权威奖项中获得表彰或提名。国际儿童读物联盟越南分会（VBBY）推选作家阮友琼香和画家谢辉龙作为2028年国际安徒生奖的越南候选人。
+
+这是该国际儿童文学大奖设立70多年来，越南首次有候选人入选。此外，作家阮友琼香还获得了2027年阿斯特丽德·林格伦纪念奖提名。
+
+与此同时，在去年11月举行的中国上海国际童书展上，越南插画家黄江凭借为金童出版社作品《爸爸的宝藏》创作的出色插画，荣获2026年金风车国际青年插画家大赛国际组大奖（Grand Award - International）。黄江也成为首位斩获该奖项的越南插画家。
+
+专注于越南本土原创绘本的Slowbooks创始人阮友琼香认为，在深耕国内市场20年后，近5年来越南各大出版机构才更清晰地意识到，发展本土图书不仅是为了服务国内读者，更应树立达到国际标准的雄心。正是这两大因素的叠加，为近期的一系列可喜成果注入了强劲动力。
+
+2026年迎来了一座重要里程碑——由Slowbooks联合越南出版协会、胡志明市综合科学图书馆、胡志明市书街及越南Room to Read组织共同主办的首届越南绘本节（VCPF）顺利举行。该绘本节在越南打造了一个专门面向绘本的文化教育空间。此外，活动还吸引了来自韩国、泰国、印度尼西亚、新加坡、斯里兰卡等多个国家的众多绘本领域专家参与。
+
+標籤：越南、国际奖项、意大利、博洛尼亚、中国、上海、大型国际书展、越南绘本、德国法兰克福书展（Frankfurter Buchmesse）、“亚洲漫画-图像小说”研讨会
+
+
+---
 ### 越南党中央总书记、国家主席苏林：持续提升对党建的认识水平、完善体制机制并抓好组织实施
 
 *2026-12-28 18:56*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-toan-quoc-tong-ket-cong-tac-to-chuc-xay-dung-dang-nam-2026-9249995-1-5166.jpg&q=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林出席会议并发表指导讲话。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-toan-quoc-tong-ket-cong-tac-to-chuc-xay-dung-dang-nam-2026-9249995-1-5166.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林出席会议并发表指导讲话。图自越通社</em></p>
 
 据越通社报道，越南党中央组织部12月28日上午在河内召开2026年全国党建组织工作总结暨2027年任务部署会议。
 
@@ -852,7 +880,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 苏林总书记、国家主席强调，必须坦诚正视实践中的转变仍不够均衡，同中央在思维和方针上的革新尚不相匹配。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-toan-quoc-tong-ket-cong-tac-to-chuc-xay-dung-dang-nam-2026-9249995-2-3633.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-toan-quoc-tong-ket-cong-tac-to-chuc-xay-dung-dang-nam-2026-9249995-2-3633.jpg?w=1200&ssl=1&quality=75"></div>
 
 会议现场。图自越通社
 
@@ -880,7 +908,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 12月28日下午，受国际市场下行趋势影响，越南国内黄金价格随之走低。其中，SJC金条的跌幅明显大于9999金戒指。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fvang-sjc-9049jpg-442.jpg&q=75"></div><p align="center"><em>12月28日下午国内金价大幅下跌。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/vang-sjc-9049jpg-442.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日下午国内金价大幅下跌。</em></p>
 
 具体是，截至同日下午5时，富润金银珠宝公司（PNJ）和DOJI金银珠宝集团挂牌的每两SJC金条买入价与卖出价较前一交易日收盘均同步下跌110万元，买入价为1亿3040万元、卖出价1亿3440万元。
 
@@ -904,7 +932,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 据越通社报道，各职能部门必须持续开展打击走私、商业欺诈、制售假冒伪劣商品及侵犯知识产权行为的专项行动，做到不留禁区、不搞例外。政府常务副总理范家足于12月28日在国家打击走私、商业欺诈和假冒伪劣商品指委会2026年工作总结暨2027年任务部署全国视频会议上提出上述要求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-hoi-nghi-truc-tuyen-toan-quoc-tong-ket-cong-tac-phong-chong-buon-lau-gian-lan-thuong-mai-va-hang-gia-9250057-1-1884.jpg&q=75"></div><p align="center"><em>政府常务副总理范家足在会上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/potal-hoi-nghi-truc-tuyen-toan-quoc-tong-ket-cong-tac-phong-chong-buon-lau-gian-lan-thuong-mai-va-hang-gia-9250057-1-1884.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>政府常务副总理范家足在会上发表讲话。图自越通社</em></p>
 
 据指委会统计，2026年，各职能部门共查处走私、商业欺诈和假冒伪劣商品问题15万2019起，同比增长23.08%；上缴国库金额超过24.87万亿元，同比增长61.60%；立案调查2631起，涉案人员4603名。
 
@@ -990,7 +1018,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 据越通社报导，12月28日，越南巴刹—中国坝洒红河界河公路大桥合龙仪式在越南老街省巴刹乡隆重举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2Fpotal-lao-cai-hop-long-cay-cau-thu-tu-noi-viet-nam-trung-quoc-9250246-2425.png&q=75"></div><p align="center"><em>越南巴刹—中国坝洒红河界河公路大桥合龙仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_28/potal-lao-cai-hop-long-cay-cau-thu-tu-noi-viet-nam-trung-quoc-9250246-2425.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南巴刹—中国坝洒红河界河公路大桥合龙仪式。图自越通社</em></p>
 
 该大桥项目由越南和中国政府于2023年12月12日签署相关协定和议定书，上述协定和议定书自2024年4月29日起生效。两国于2025年3月31日正式启动该工程建设。
 
@@ -1003,24 +1031,6 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 该工程与口岸基础设施系统和交通路线投入使用后，将进一步提升货物流通能力，缩短运输时间，降低物流成本，为两国企业扩大进出口活动、发展商贸服务业及吸引投资创造便利条件。特别是，该工程对于加强公路、铁路交通基础设施与国际口岸系统的互联互通具有重要意义，有助于提升老街省在国际贸易往来中的地位，有力推动边境地区的经济社会发展。
 
 標籤：越南巴刹、中国坝洒、红河界河公路大桥、越中
-
-
----
-### 公布22名2026年“胡志明市模范年轻公民”名单
-
-*2026-12-28 16:40｜更新：2026-12-28 16:43｜锦雪*
-
-12月28日，共青年胡志明市市委公布了2026年22名“胡志明市模范年轻公民”名单。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Flanh-dao-tphcm-chup-hinh-cung-cac-cong-dan-tre-tieu-bieu-tphcm-nam-2025-chuong-trinh-vinh-danh-cong-dan-tre-tieu-bieu-tphcm-duoc-to-chuc-vao-ngay-1-1-hang-nam-8020.jpg&q=75"></div><p align="center"><em>胡志明市领导与2025年“胡志明市模范年轻公民”合影留念。“胡志明市模范年轻公民”表彰活动于每年1月1日举行。示意图：越勇</em></p>
-
-根据公布的名单，获表彰的22名模范年轻公民涵盖科学研究、创新、学习、国防安全、文化、体育及医疗卫生等多个领域。表彰大会预计将于2027年1月1日举行。上述杰出代表是由评委会从全市78个单位推荐的167份正式申报材料中层层遴选、严格评议产生。
-
-此外，评委会还从符合条件的申报卷宗中评选出5名2026年“胡志明市模范青年”。
-
-“胡志明市模范年轻公民”称号自2006年起由共青团胡志明市市委组织开展评选，是旨在表彰生活积极向上、怀揣远大理想抱负，并为社会公益与城市发展作出切实贡献的杰出青年榜样的崇高荣誉。
-
-標籤：胡志明市、共青团胡志明市市委、“胡志明市模范年轻公民”称号、杰出青年榜样、科学研究、革新创新、勤奋学习、国防安全、文化、体育
 
 
 ---
@@ -1840,7 +1850,7 @@ SGGP Đầu tư Tài chính
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
 : 阮玉英、范文长、裴氏红霜、张德义、范氏云英、杨文光、阮德显、阮克强、陈嘉宝
 
@@ -2576,6 +2586,24 @@ quangcaohoavan09@gmail.com;
 
 
 ---
+### 公布22名2026年“胡志明市模范年轻公民”名单
+
+*2026-12-28 16:40｜更新：2026-12-28 16:43｜锦雪*
+
+12月28日，共青年胡志明市市委公布了2026年22名“胡志明市模范年轻公民”名单。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Flanh-dao-tphcm-chup-hinh-cung-cac-cong-dan-tre-tieu-bieu-tphcm-nam-2025-chuong-trinh-vinh-danh-cong-dan-tre-tieu-bieu-tphcm-duoc-to-chuc-vao-ngay-1-1-hang-nam-8020.jpg&q=75"></div><p align="center"><em>胡志明市领导与2025年“胡志明市模范年轻公民”合影留念。“胡志明市模范年轻公民”表彰活动于每年1月1日举行。示意图：越勇</em></p>
+
+根据公布的名单，获表彰的22名模范年轻公民涵盖科学研究、创新、学习、国防安全、文化、体育及医疗卫生等多个领域。表彰大会预计将于2027年1月1日举行。上述杰出代表是由评委会从全市78个单位推荐的167份正式申报材料中层层遴选、严格评议产生。
+
+此外，评委会还从符合条件的申报卷宗中评选出5名2026年“胡志明市模范青年”。
+
+“胡志明市模范年轻公民”称号自2006年起由共青团胡志明市市委组织开展评选，是旨在表彰生活积极向上、怀揣远大理想抱负，并为社会公益与城市发展作出切实贡献的杰出青年榜样的崇高荣誉。
+
+標籤：胡志明市、共青团胡志明市市委、“胡志明市模范年轻公民”称号、杰出青年榜样、科学研究、革新创新、勤奋学习、国防安全、文化、体育
+
+
+---
 ### 林同省发生剧烈爆炸致1死2伤
 
 *2026-12-28 16:25｜段坚*
@@ -2608,11 +2636,11 @@ quangcaohoavan09@gmail.com;
 
 12月28日上午，胡志明市人委会与胡志明市交通工程投建项目管委会（简称交通工程管委会）为环市三路胡志明市段项目的胡志明市环市三路主线17公里路段（从胡志明市—隆城—油曳高速公路交汇处到新万交汇处路段）举行通车仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075304-5015.jpg&q=75"></div><p align="center"><em>12月28日上午，代表们为环市三路17公里路段通车举行剪彩仪式。图片：黄朝</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075304-5015.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日上午，代表们为环市三路17公里路段通车举行剪彩仪式。图片：黄朝</em></p>
 
 出席仪式的有：党中央委员、胡志明市委副书记、胡志明市人委会主席黎国锋；党中央委员、胡志明市人民议会主席武文明；胡志明市委副书记阮生日新、邓明通；市委常委、胡志明市人委会副主席黄原营；市委常委、胡志明市委宣教处主任裴青仁，以及胡志明市和同奈市各厅、部门领导代表。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075305-799.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075305-799.jpg?w=1200&ssl=1&quality=75"></div>
 
 胡志明市人委会主席黎国锋与胡志明市委副书记邓明通出席通车仪式。图片：黄朝
 
@@ -2620,7 +2648,7 @@ quangcaohoavan09@gmail.com;
 
 该路段投入运营后，将有助于分担现有超负荷道路的交通流量，形成连接胡志明市与隆城国际机场及东北面工业区的快速便捷交通走廊；同时扩大城市发展空间，加强区域互联互通，为胡志明市未来几年继续保持地区生产总值（GRDP）10%以上的增长速度注入新动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075306-2694.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075306-2694.jpg?w=1200&ssl=1&quality=75"></div>
 
 环市三路主线17公里路段建成通车，有助于缓解区域交通压力。图片：黄朝
 
@@ -2630,7 +2658,7 @@ quangcaohoavan09@gmail.com;
 
 经过3年多施工，此次正式通车的胡志明市环市三路主线长约17公里，采用高架道路设计，设有4车道，通行时速为80公里。该路段途经隆长坊、隆福坊、隆平坊及东和坊，起点连接仁泽桥，终点连接美福—新万公路。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075307-387.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075307-387.jpg?w=1200&ssl=1&quality=75"></div>
 
 从高空俯瞰环市三路全线。图片：黄雄
 
@@ -2654,7 +2682,7 @@ quangcaohoavan09@gmail.com;
 
 12月28日，《西贡解放报》与西贡供水总公司（SAWACO）联合举办“供水行业数字化转型：触达便民服务，开启数字未来”座谈会。此次活动彰显了双方携手将科技带入每一户居民、共同建设智能、安全及可持续供水系统的承诺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_28%2F2aobormal3emu91epwswchjg7oeuvqyst1z0b14y-1-8955jpg-8765.jpg&q=75"></div><p align="center"><em>各位代表在《西贡解放报》大楼出席“供水行业数字化转型：触达便民服务，开启数字未来”座谈会。图：黄雄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_28/2aobormal3emu91epwswchjg7oeuvqyst1z0b14y-1-8955jpg-8765.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>各位代表在《西贡解放报》大楼出席“供水行业数字化转型：触达便民服务，开启数字未来”座谈会。图：黄雄</em></p>
 
 在座谈会开幕致辞中，《西贡解放报》副总编辑范文长表示，此次座谈会对于具体落实SAWACO 2025—2030年任期党部大会决议，以及“2025—2030年提升客户服务质量”计划具有切实意义。
 
@@ -2662,7 +2690,7 @@ quangcaohoavan09@gmail.com;
 
 SAWACO副总经理阮文登认为，在胡志明市大力推进智慧城市、数字政府和数字经济建设的背景下，数字化转型已成为必然要求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbcgmbliv%2F2026_12_28%2F2aoborma9hnvhwymc6npfkuosnnpqzweqdn1vw2q-5449.jpg.webp&q=75"></div><p align="center"><em>SAWACO副总经理阮文登在“供水行业数字化转型：触达便民服务，开启数字未来”座谈会上发言。图：黄雄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bcgmbliv/2026_12_28/2aoborma9hnvhwymc6npfkuosnnpqzweqdn1vw2q-5449.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>SAWACO副总经理阮文登在“供水行业数字化转型：触达便民服务，开启数字未来”座谈会上发言。图：黄雄</em></p>
 
 ﻿SAWACO副总经理阮文登在“供水行业数字化转型：触达便民服务，开启数字未来”座谈会上发言。图：黄雄
 
@@ -2672,7 +2700,7 @@ SAWACO不仅推进内部流程数字化，还对服务处理时限作出具体�
 
 该单位还定期检查并优化繁琐手续。特别是，将各项服务整合到客户服务应用程式后，民众无需前往分支机构，即可轻松办理登记、提交申请并在线查询办理进度，从而节省时间和费用，提高办事透明度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbcgmbliv%2F2026_12_28%2F2aoborma6iggzbtzbuusm2761xftyqsrsdtlura8-368.jpg.webp&q=75"></div><p align="center"><em>《西贡解放报》副总编辑范文长和副总编辑范氏云英向出席座谈会的嘉宾赠花致谢。图：黄雄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bcgmbliv/2026_12_28/2aoborma6iggzbtzbuusm2761xftyqsrsdtlura8-368.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>《西贡解放报》副总编辑范文长和副总编辑范氏云英向出席座谈会的嘉宾赠花致谢。图：黄雄</em></p>
 
 ﻿《西贡解放报》副总编辑范文长和副总编辑范氏云英向出席座谈会的嘉宾赠花致谢。图：黄雄
 
@@ -2686,7 +2714,7 @@ SAWACO不仅推进内部流程数字化，还对服务处理时限作出具体�
 
 据工资与社保局称，目前全国有350万人领取退休金，人均每月的退休金为746万元。2026年，退休金、社保津贴和社会退休津贴均上调8%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_28%2Fchuyen-doi-so-trong-chi-tra-luong-huu-tro-cap-bhxh-kinh-nghiem-tu-bhxh-co-so-chi-lang-20260811143723-5160-4788jpg-7877.jpg&q=75"></div><p align="center"><em>指引领取者通过个人账户领取退休金和津贴。图：越南社保机构</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_28/chuyen-doi-so-trong-chi-tra-luong-huu-tro-cap-bhxh-kinh-nghiem-tu-bhxh-co-so-chi-lang-20260811143723-5160-4788jpg-7877.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>指引领取者通过个人账户领取退休金和津贴。图：越南社保机构</em></p>
 
 目前，超过退休年龄的人群中，有42.57%享有社会民生政策。截至2026年底，社保参保人数达2300万人，占适龄劳动人口的48.1%，完成既定指标。
 
@@ -2764,7 +2792,7 @@ SAWACO不仅推进内部流程数字化，还对服务处理时限作出具体�
 
 越南税务局212月5日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026号决议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-9247432-1-9541.jpg&q=75"></div><p align="center"><em>乘客在机场办理手续。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-9247432-1-9541.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乘客在机场办理手续。图自越通社</em></p>
 
 据越通社报道，越南税务局25日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026号决议。
 
@@ -2794,7 +2822,7 @@ SAWACO不仅推进内部流程数字化，还对服务处理时限作出具体�
 
 *2026-12-27 18:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-4685.jpg&q=75"></div><p align="center"><em>乘客办理登机手续。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-4685.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乘客办理登机手续。图自越通社</em></p>
 
 据越通社报道，据越南外交部消息，2026年12月25日，越南政府颁布了关于在执行税收管理法过程中实施特殊政策的第51号决议，旨在解决包括海外定居越南人在内的纳税人在未履行纳税义务导致的暂缓出境及税号办理手续方面面临的困难和障碍。
 
@@ -2841,17 +2869,3 @@ SAWACO不仅推进内部流程数字化，还对服务处理时限作出具体�
 此外，活动还将在盛安乡及昆岛特区开展多项环境保护、数字化转型及生计扶持项目。
 
 標籤：志愿春节、胡志明市、苡安坊、昆岛特区、盛安乡、共青团、市青联会、学生会、志愿者、春节慰问
-
-
----
-### 免费健康咨询 向青年工人赠送礼物
-
-*2026-12-27 16:41｜更新：2026-12-27 16:41*
-
-12月27日，胡志明市青年工人辅助中心与铃春坊越南祖国阵线委员会联合举办“青年工人及劳动者生育健康照护日”活动，服务对象包括铃中出口加工区及铃春坊的青年工人和劳动者。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_14%2Fngay-hoi-dai-doan-ket-phuong-linh-xuan-1-2519-6131-2015-9039.jpg&q=75"></div><p align="center"><em>胡志明市人民议会主席武文明向第十六街区赠送绿树表示祝贺。图：越勇</em></p>
-
-胡志明市人民议会主席武文明：凝聚工人力量 巩固出租房区自管模式
-
-標籤：胡志明市、铃春坊、青年工人辅助中心、铃中出口加工区、青年工人、贫困劳动者、生育健康照护、免费车票、平抑物价、购物券

@@ -170,11 +170,29 @@
 
 
 ---
+### 古巴稱不會在脅迫下與美國對話
+
+*2026-12-29 06:53｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd7d4717bd2fcd8591b2e561d759ca7bc.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F46280059895dccedc4662edf5b46ed02.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F62125c812300aac0dec9e174010f91c2.jpg&q=75"></div>
+
+(澳門電台消息) 古巴遭美軍襲擊，國家主席迪亞斯卡內爾發表電視講話，批評美國政府企圖消滅古巴，行為構成種族滅絕，政府將堅決捍衛國家。
+
+迪亞斯卡內爾週一 (28日) 並參加首都哈瓦那的遊行集會。他稱，古巴長期受美國軍事侵略威脅，美方今次施襲真正目的是控制古巴、掠奪資源並掌控經濟，古巴已準備好行使合法自衛權，包括使用武力，絕不在受壓或脅迫下與美國對話。他呼籲國民團結，共同捍衛國家主權獨立。
+
+美國總統特朗普早前表示，美方軍事行動已達成目標，警告古巴不要試圖報復，否則將遭受毀滅性打擊。他又稱可能與古巴領導層溝通，若事態發展不符合美方預期，將採取進一步行動。 (曾雪菲 何嘉敏)
+
+
+---
 ### 特朗普：對古巴不必採取更多行動
 
 *2026-12-28 23:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa5ab87424818cb08fd4d0743428c7bcf.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a5ab87424818cb08fd4d0743428c7bcf.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美國總統特朗普在佛羅里達州海湖莊園舉行記者會，交代軍事打擊古巴的行動，他宣稱，對古巴的軍事打擊完全成功，所有目標建築被摧毀，他不認為有必要對古巴採取更多行動。
 
@@ -238,7 +256,7 @@
 
 *2026-12-28 23:09｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F41b305baa87d3dc59d48583b4ea53c9d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/41b305baa87d3dc59d48583b4ea53c9d.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 古巴外長羅德里格斯宣布，古巴與美國斷絕外交關係。
 
@@ -652,7 +670,7 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 *2026-12-28 17:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F72006c72138ae75ab50f846dc4dde1dc.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/72006c72138ae75ab50f846dc4dde1dc.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 外交部發言人毛寧在例行記者會上，就美國出口管制法案提問表示，中方已多次闡明立場，也注意到各方都對有關法案表達反對和關切。有關法案嚴重背離兩國元首達成的重要共識和中美的經貿磋商安排，嚴重損害兩國關係。法案一旦落地實施，將對國際經貿秩序、全球半導體產供鏈的穩定和國際人工智能合作帶來嚴重的衝擊和影響，損人害己、不得人心。
 
@@ -749,15 +767,3 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 (澳門電台消息) 司警調查路環 1間酒店的懷疑縱火案，拘捕 1名任職酒店房務員的內地男僱員，懷疑他貪圖方便，取貨時用打火機燒斷紙皮箱上的膠帶，引致火警，酒店報稱損失 150萬元。
 
 案發上週四 (24日)晚上，火警導致酒店房務部的總倉庫貨物被燒燬，酒店設施亦受到波及。司警稱，嫌疑人在起火前曾進入倉庫取貨後離開，在他離開後約 9分鐘，火警警報器響起並冒煙，經調查，案發時段只有嫌疑人曾進出倉庫和保管鎖匙，相信與案件有關。(蔡宛凌 林智文)
-
-
----
-### 跨部門赴吉隆坡參與亞太反洗錢工作坊
-
-*2026-12-28 16:10｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6805aaacc712c33bc014453362578110.jpg&q=75"></div>
-
-(澳門電台消息) 警察總局金融情報辦公室協調跨部門反清洗黑錢及反恐怖融資工作小組，以“中國澳門”會員名義組團赴馬來西亞吉隆坡參與“亞太反洗錢組織”案件特徵工作坊，了解其他司法管轄區的實際執法及監管經驗，掌握打擊清洗黑錢、恐怖融資及擴散融資的國際標準與最新趨勢，完善風險評估及執法監管。
-
-為期 3天的工作坊於本月 (12月) 14日至16日舉行，由廉政公署、澳門金融管理局、博彩監察協調局、司法警察局及金情辦共 5個部門代表參與。與會者透過經驗分享及個案研究，分析犯罪手法、風險指標及挑戰，並探討國際合作與資訊共享。工作坊兩大主題中，“詐騙”主題聚焦“端到端的犯罪生態系統”，涵蓋跨司法管轄區主謀、招募及技術供應等共犯；“貿易融資清洗黑錢”主題則探討威脅評估，助各方按風險為本方法打擊威脅。 (陳嘉信 李芬艷)

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-28T21:49:34+00:00</updated>
+  <updated>2026-12-28T23:10:35+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -71,24 +71,14 @@
     <published>2026-12-28T20:03:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c65yyv74y2vqo</id>
-    <title>Sir Tony Robinson to join EastEnders for special appearance</title>
-    <updated>2026-12-28T20:00:02+00:00</updated>
-    <content type="html"><![CDATA[<p>The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.
+    <id>https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o</id>
+    <title>British couple in Iran sign letter appealing for help</title>
+    <updated>2026-12-28T18:24:06+00:00</updated>
+    <content type="html"><![CDATA[<p>The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c65yyv74y2vqo"/>
-    <summary>The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.</summary>
-    <published>2026-12-28T20:00:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o</id>
-    <title>Alcohol-related liver disease surges in over-60s in England, requiring more hospital care</title>
-    <updated>2026-12-28T09:09:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o"/>
-    <summary>Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.</summary>
-    <published>2026-12-28T09:09:15+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o"/>
+    <summary>The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.</summary>
+    <published>2026-12-28T18:24:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm755z9y31plo</id>
@@ -101,14 +91,14 @@
     <published>2026-12-28T10:58:53+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6702ldj0r45o</id>
-    <title>Why the pressure on Burnham to deliver will ratchet up in 2027</title>
-    <updated>2026-12-28T14:56:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The prime minister has announced his plans for the next 10 years - but what about the next 12 months?
+    <id>https://www.bbc.co.uk/news/articles/c65yyv74y2vqo</id>
+    <title>Sir Tony Robinson to join EastEnders for special appearance</title>
+    <updated>2026-12-28T20:00:02+00:00</updated>
+    <content type="html"><![CDATA[<p>The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6702ldj0r45o"/>
-    <summary>The prime minister has announced his plans for the next 10 years - but what about the next 12 months?</summary>
-    <published>2026-12-28T14:56:00+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c65yyv74y2vqo"/>
+    <summary>The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.</summary>
+    <published>2026-12-28T20:00:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo</id>
@@ -131,6 +121,26 @@
     <published>2026-12-28T16:06:35+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c94gg365ge5eo</id>
+    <title>Man accused of teen's murder appears in court</title>
+    <updated>2026-12-28T12:02:11+00:00</updated>
+    <content type="html"><![CDATA[<p>Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c94gg365ge5eo"/>
+    <summary>Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.</summary>
+    <published>2026-12-28T12:02:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6702ldj0r45o</id>
+    <title>Why the pressure on Burnham to deliver will ratchet up in 2027</title>
+    <updated>2026-12-28T14:56:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The prime minister has announced his plans for the next 10 years - but what about the next 12 months?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6702ldj0r45o"/>
+    <summary>The prime minister has announced his plans for the next 10 years - but what about the next 12 months?</summary>
+    <published>2026-12-28T14:56:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo</id>
     <title>Quiz of the Year 2026, Part 4: How much did Diana's revenge dress sell for?</title>
     <updated>2026-12-28T01:01:56+00:00</updated>
@@ -151,16 +161,6 @@
     <published>2026-12-28T11:14:28+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro</id>
-    <title>'I'm not a size 10!' - Your rights to return Christmas presents</title>
-    <updated>2026-12-28T09:25:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro"/>
-    <summary>Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.</summary>
-    <published>2026-12-28T09:25:52+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqd01k5xle15o</id>
     <title>I was love-bombed and stalked on Snapchat</title>
     <updated>2026-12-28T06:18:58+00:00</updated>
@@ -169,6 +169,56 @@
     <link href="https://www.bbc.co.uk/news/articles/cqd01k5xle15o"/>
     <summary>Gaia Rose Cawley says it took a conversation with university staff to realise she was experiencing abuse.</summary>
     <published>2026-12-28T06:18:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o</id>
+    <title>Hibs hit with double stand closure over pyro displays</title>
+    <updated>2026-12-28T15:30:19+00:00</updated>
+    <content type="html"><![CDATA[<p>Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o"/>
+    <summary>Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.</summary>
+    <published>2026-12-28T15:30:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ck0jxxxdny65o</id>
+    <title>One of the few dogs in the world to wear contact lenses qualifies for Crufts</title>
+    <updated>2026-12-28T21:34:38+00:00</updated>
+    <content type="html"><![CDATA[<p>Working bearded collie Shahla was facing retirement three years ago, now she's competing at Crufts.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck0jxxxdny65o"/>
+    <summary>Working bearded collie Shahla was facing retirement three years ago, now she's competing at Crufts.</summary>
+    <published>2026-12-28T21:34:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do</id>
+    <title>1,000 goals would top winning Ballon d'Or - Ronaldo</title>
+    <updated>2026-12-28T17:40:29+00:00</updated>
+    <content type="html"><![CDATA[<p>Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do"/>
+    <summary>Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.</summary>
+    <published>2026-12-28T17:40:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6kgg0r1gg5vo</id>
+    <title>Former fetish club site could reopen as church</title>
+    <updated>2026-12-28T19:53:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Dare To closed down in January 2026 after safety concerns were aired to Bristol City Council.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6kgg0r1gg5vo"/>
+    <summary>Dare To closed down in January 2026 after safety concerns were aired to Bristol City Council.</summary>
+    <published>2026-12-28T19:53:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o</id>
+    <title>Jake Paul considering retirement after knockout defeat on Christmas Eve</title>
+    <updated>2026-12-28T16:05:27+00:00</updated>
+    <content type="html"><![CDATA[<p>Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o"/>
+    <summary>Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.</summary>
+    <published>2026-12-28T16:05:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cm788w68y0vdo</id>
@@ -189,36 +239,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c9n77mk86jr7o"/>
     <summary>Paul Nowak told the BBC that the PM would fail to give employees promised "breathing space", unless he "put more money on the pockets of working people".</summary>
     <published>2026-12-28T04:29:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o</id>
-    <title>British couple in Iran sign letter appealing for help</title>
-    <updated>2026-12-28T18:24:06+00:00</updated>
-    <content type="html"><![CDATA[<p>The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o"/>
-    <summary>The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.</summary>
-    <published>2026-12-28T18:24:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo</id>
-    <title>Horner in the running to be Ferrari team boss</title>
-    <updated>2026-12-28T16:25:32+00:00</updated>
-    <content type="html"><![CDATA[<p>Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo"/>
-    <summary>Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.</summary>
-    <published>2026-12-28T16:25:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cv5yyewknr3go</id>
-    <title>Japan executes man who stabbed 19 people in a care home</title>
-    <updated>2026-12-28T07:15:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cv5yyewknr3go"/>
-    <summary>Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.</summary>
-    <published>2026-12-28T07:15:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -251,6 +271,26 @@
     <published>2026-12-28T19:06:37+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o</id>
+    <title>Second seed Van Veen out after superb Gurney comeback</title>
+    <updated>2026-12-28T23:10:35+00:00</updated>
+    <content type="html"><![CDATA[<p>Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o"/>
+    <summary>Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.</summary>
+    <published>2026-12-28T23:10:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo</id>
+    <title>Horner in the running to be Ferrari team boss</title>
+    <updated>2026-12-28T16:25:32+00:00</updated>
+    <content type="html"><![CDATA[<p>Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo"/>
+    <summary>Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.</summary>
+    <published>2026-12-28T16:25:32+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o</id>
     <title>Everton owners at heart of crisis - but Moyes must also take blame</title>
     <updated>2026-12-28T19:25:37+00:00</updated>
@@ -259,16 +299,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o"/>
     <summary>Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.</summary>
     <published>2026-12-28T19:25:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o</id>
-    <title>Humphries shakes off slow start but Self, 17, bows out</title>
-    <updated>2026-12-28T21:43:39+00:00</updated>
-    <content type="html"><![CDATA[<p>Luke Humphries is safely through to the last 16 at the PDC World Championship after a commanding 4-0 win over former European champion Ritchie Edhouse.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o"/>
-    <summary>Luke Humphries is safely through to the last 16 at the PDC World Championship after a commanding 4-0 win over former European champion Ritchie Edhouse.</summary>
-    <published>2026-12-28T21:43:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c6700jl72718o</id>

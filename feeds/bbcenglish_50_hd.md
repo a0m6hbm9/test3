@@ -46,19 +46,11 @@ The Russian president claimed a technical error was responsible for the incursio
 
 
 ---
-### Sir Tony Robinson to join EastEnders for special appearance
+### British couple in Iran sign letter appealing for help
 
-*2026-12-28 20:00*
+*2026-12-28 18:24*
 
-The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.
-
-
----
-### Alcohol-related liver disease surges in over-60s in England, requiring more hospital care
-
-*2026-12-28 09:09*
-
-Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.
+The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.
 
 
 ---
@@ -70,11 +62,11 @@ Despite facing a death sentence, the 79-year-old leader has said she wants to re
 
 
 ---
-### Why the pressure on Burnham to deliver will ratchet up in 2027
+### Sir Tony Robinson to join EastEnders for special appearance
 
-*2026-12-28 14:56*
+*2026-12-28 20:00*
 
-The prime minister has announced his plans for the next 10 years - but what about the next 12 months?
+The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.
 
 
 ---
@@ -94,6 +86,22 @@ England will need to make history to win the second Test against South Africa af
 
 
 ---
+### Man accused of teen's murder appears in court
+
+*2026-12-28 12:02*
+
+Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.
+
+
+---
+### Why the pressure on Burnham to deliver will ratchet up in 2027
+
+*2026-12-28 14:56*
+
+The prime minister has announced his plans for the next 10 years - but what about the next 12 months?
+
+
+---
 ### Quiz of the Year 2026, Part 4: How much did Diana's revenge dress sell for?
 
 *2026-12-28 01:01*
@@ -110,19 +118,51 @@ Athletes had been trying to break the two-hour barrier for the marathon for year
 
 
 ---
-### 'I'm not a size 10!' - Your rights to return Christmas presents
-
-*2026-12-28 09:25*
-
-Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.
-
-
----
 ### I was love-bombed and stalked on Snapchat
 
 *2026-12-28 06:18*
 
 Gaia Rose Cawley says it took a conversation with university staff to realise she was experiencing abuse.
+
+
+---
+### Hibs hit with double stand closure over pyro displays
+
+*2026-12-28 15:30*
+
+Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.
+
+
+---
+### One of the few dogs in the world to wear contact lenses qualifies for Crufts
+
+*2026-12-28 21:34*
+
+Working bearded collie Shahla was facing retirement three years ago, now she's competing at Crufts.
+
+
+---
+### 1,000 goals would top winning Ballon d'Or - Ronaldo
+
+*2026-12-28 17:40*
+
+Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.
+
+
+---
+### Former fetish club site could reopen as church
+
+*2026-12-28 19:53*
+
+Dare To closed down in January 2026 after safety concerns were aired to Bristol City Council.
+
+
+---
+### Jake Paul considering retirement after knockout defeat on Christmas Eve
+
+*2026-12-28 16:05*
+
+Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.
 
 
 ---
@@ -139,30 +179,6 @@ After very mild weather in December so far, temperatures will drop this week wit
 *2026-12-28 04:29*
 
 Paul Nowak told the BBC that the PM would fail to give employees promised "breathing space", unless he "put more money on the pockets of working people".
-
-
----
-### British couple in Iran sign letter appealing for help
-
-*2026-12-28 18:24*
-
-The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.
-
-
----
-### Horner in the running to be Ferrari team boss
-
-*2026-12-28 16:25*
-
-Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.
-
-
----
-### Japan executes man who stabbed 19 people in a care home
-
-*2026-12-28 07:15*
-
-Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.
 
 
 ---
@@ -190,19 +206,27 @@ As England toiled on day three of the second Test against South Africa, Sonny Ba
 
 
 ---
+### Second seed Van Veen out after superb Gurney comeback
+
+*2026-12-28 23:10*
+
+Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.
+
+
+---
+### Horner in the running to be Ferrari team boss
+
+*2026-12-28 16:25*
+
+Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.
+
+
+---
 ### Everton owners at heart of crisis - but Moyes must also take blame
 
 *2026-12-28 19:25*
 
 Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.
-
-
----
-### Humphries shakes off slow start but Self, 17, bows out
-
-*2026-12-28 21:43*
-
-Luke Humphries is safely through to the last 16 at the PDC World Championship after a commanding 4-0 win over former European champion Ritchie Edhouse.
 
 
 ---

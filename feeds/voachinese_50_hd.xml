@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.voachinese.com/</id>
   <title>美國之音中文網 VOA Chinese</title>
-  <updated>2026-12-28T20:14:54+00:00</updated>
+  <updated>2026-12-29T07:00:04+08:00</updated>
   <author>
     <name>美國之音中文網 VOA Chinese</name>
   </author>
@@ -10,6 +10,58 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.voachinese.com.ico</icon>
   <subtitle>美國之音中文網 VOA Chinese 自動轉載 ─ 授權：Public domain（僅限 VOA 原創內容）及公眾</subtitle>
+  <entry>
+    <id>https://www.voachinese.com/a/singapore-charges-former-nvidia-customer-megaspeed-over-162-million-in-alleged-criminal-proceeds-20261228/8241069.html</id>
+    <title>新加坡指控英伟达前客户超速国际涉嫌非法获利，金额超1.62亿美元</title>
+    <updated>2026-12-28T22:18:01+00:00</updated>
+    <author>
+      <name>美国之音</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa53aec04-21e7-4a56-80b8-29491d165eb3_cx0_cy8_cw0_w250_r1_s.jpg&q=75"/>
+</p>
+<p align="center"><em>审理超速国际(Megaspeed International)一案的新加坡国家法院外观全景。(2026年12月28日)</em>
+</p>
+<p>新加坡检方星期一(12月28日)正式对卷入美国芯片巨头英伟达(Nvidia)及其首席执行官黄仁勋(Jensen Huang)风波的云计算公司超速国际(Megaspeed International)提起两项刑事指控，称其与其他相关公司合谋转移了576台服务器，涉案总价值高达1.6184亿美元。
+</p>
+<p>两项指控的法律依据分别是新加坡《1992年贪污、贩毒和其他严重罪行(没收利益)法》和《1871年刑法典》的相关规定。当局称，转移服务器获利属于欺诈所得。
+</p>
+<p>检方的指控称，超速国际2024年与Aperia International公司合谋转移了这些服务器，并且Aperia International随后又将这些服务器出售给了Superphi公司。
+</p>
+<p>检方第一项指控涉及512台戴尔(Dell)H800服务器，价值1.428亿美元，当局称，这些服务器是Aperia International公司犯罪活动的所得。
+</p>
+<p>第二项指控涉及64台华硕(Asus)H800服务器，价值1904万美元。检察官指称，有合理理由相信这些服务器属于Aperia Cloud Services公司犯罪活动的所得。
+</p>
+<p>据新加坡亚洲新闻台(CAN)报道，上述两项指控常见于洗钱案件中。若罪名成立，超速国际公司面临的最高刑罚为：每项指控处以100万新元罚款，或涉案犯罪所得价值的两倍--以金额较高者为准。
+</p>
+<p>美国消费者新闻与商业频道(CNBC)报道说，新加坡当局自2025年2月起，便开始对超速国际展开调查，当时该公司涉嫌在采购服务器过程中存在虚假申报情况。
+</p>
+<p>新加坡国务资政兼国家安全统筹部长及内政部长尚穆根(K. Shanmugam)上周向亚洲新闻台表示，当局已在核查超速国际是否与那些已被起诉的其他公司所作的虚假申报存在关联。
+</p>
+<p>新加坡财政部12月21日宣布，财政部第二部长英兰妮(Indranee Thurai Rajah)已任命了一名监察员，对涉及超速国际及另外三家公司的事件进行调查。
+</p>
+<p>财政部说，自2025年2月起，新加坡警方和关税局一直在对超速国际及其他几家公司展开调查。重点在于这些公司在采购服务器的过程中，是否存在涉及虚假申报的违法行为，以及是否触犯了其他法律。
+</p>
+<p>新加坡财政部提到了最近的媒体报道以及美国国会听证会披露的更多指控，包括超速国际等公司卷入非法转运先进半导体。
+</p>
+<p>英伟达首席执行官黄仁勋被曝光与曾任超速国际高管的中国公民黄乐(Alice Huang)发生婚外情，而黄乐据称有可能是中国政府的情报资产。同时有报道称，美国虽有出口限制措施，但英伟达先进芯片通过超速国际这样的公司仍然流入了中国。
+</p>
+<p>本月早些时候，联邦检察官解封了一份取代前项起诉书的最新起诉书，指称三名男子串谋将装有英伟达高端芯片的服务器运往中国。
+</p>
+<p>其中一名被告--中国公民邵树伟(音译，Shuwei“Sam”Shao)被控曾代表超速国际及其中国客户采购包含英伟达芯片的服务器，其中一些客户甚至与中国军方有关联。
+</p>
+<p>不过超速国际否认有关转移芯片的指控，并表示从未授权邵书伟代表公司行事。
+</p>
+<p>美国国会就黄仁勋及英伟达芯片转运风波举行了一系列备受全美瞩目的听证会，两党议员加强限制向中国出口先进芯片的势头迅猛增加，并促使参众两院先后无异议通过史上最严厉的《出口管制现代化法案》。
+</p>
+<p>特朗普总统对这项法案有一些保留和不满，担心其冲击美中关系，让中国大规模购买美国农产品的承诺泡汤，但是他仍表示不会否决这一法案，会让其自然生效成为法律。
+</p>]]></content>
+    <link href="https://www.voachinese.com/a/singapore-charges-former-nvidia-customer-megaspeed-over-162-million-in-alleged-criminal-proceeds-20261228/8241069.html"/>
+    <summary>新加坡检方星期一(12月28日)正式对卷入美国芯片巨头英伟达(Nvidia)及其首席执行官黄仁勋(Jensen Huang)风波的云计算公司超速国际(Megaspeed International)提起两项刑事指控，称其与其他相关公司合谋转移了576台服务器，涉案总价值高达1.6184亿美元。</summary>
+    <category term="法律"/>
+    <category term="美中经贸"/>
+    <category term="每日要闻"/>
+    <published>2026-12-28T22:18:01+00:00</published>
+  </entry>
   <entry>
     <id>https://www.voachinese.com/a/president-trump-says-us-strikes-responded-to-direct-cuba-threat-to-homeland-as-havana-cuts-ties-20261228/8241020.html</id>
     <title>特朗普总统说，美军打击行动旨在回应古巴对美国的直接威胁；哈瓦那宣布与美断交</title>
@@ -1300,45 +1352,6 @@
     <published>2026-12-26T20:18:08+00:00</published>
   </entry>
   <entry>
-    <id>https://www.voachinese.com/a/us-defense-official-to-voa-military-movements-near-cuba-routine-20261226/8240347.html</id>
-    <title>美国国防官员向美国之音表示：古巴附近的军事调动属“例行”行动</title>
-    <updated>2026-12-26T18:07:07+00:00</updated>
-    <author>
-      <name>美国之音</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Faba8d79a-acf5-464e-94ce-09106bf86fe1_w250_r1_s.jpg&q=75"/>
-</p>
-<p align="center"><em>美国海军“赫舍尔·‘伍迪’·威廉姆斯”号(USS Hershel "Woody" Williams)在古巴海岸附近海域航行。此图截取自一段视频。图片来源：Scott Sanfilippo/ScottsCruises.com/路透社(REUTERS)。(2026年12月24日)</em>
-</p>
-<p>一名五角大楼官员向美国之音(VOA)表示，美国军舰出现在古巴海岸附近属于“例行”行动。但他同时强调，一旦接到命令，美军已做好执行相关行动的准备。
-</p>
-<p>这名官员是在回应路透社星期五(12月25日)一篇有关美国海军“赫舍尔·‘伍迪’·威廉姆斯”号(USS Hershel "Woody" Williams)军舰被发现出现在古巴东部科瓦鲁比亚斯海滩(Playa Covarrubias)外约12公里处的报道时作上述表示的。
-</p>
-<p>“美军为支持全球各地的训练与演习而进行的兵力调动，是维持军事战备状态的例行工作，”一位以不具名方式发言的官员在给美国之音的电子邮件中表示。“尽管我们不对假设性或未来的行动进行推测，但战争部始终是一个负责规划的机构，并随时准备执行由三军统帅下达的任何任务。”
-</p>
-<p>美国之音也就美国军舰在古巴附近出现一事，向美国南方司令部(SOUTHCOM)进行了询问；该司令部负责捍卫美国在中南美洲及加勒比地区的利益。
-</p>
-<p>“出于行动安全考虑，我们既不确认也不否认美军军事资产的位置或动向，也不会就其是否参与军事行动或演习进行推测，”美国南方司令部在一封电子邮件中表示。
-</p>
-<p>这些船只的出现，正值美国近期在包括古巴关塔那摩湾美军基地附近海域的加勒比海地区开展海上及两栖演习之际。
-</p>
-<p>与此同时，唐纳德·特朗普总统星期四表示，他将在未来几周内“研究决定”是否有必要对古巴采取军事行动。
-</p>
-<p>“我们还不知道，但在接下来的几周里，我们会弄清楚的，”特朗普星期四在接受美国全国广播公司(NBC)电话采访时表示。
-</p>
-<p>几十年来，美国与古巴之间的关系一直十分冷淡；美国对哈瓦那实施了制裁，原因在于古巴与美国的敌对国家关系密切，且存在人权方面的问题。
-</p>
-<p>特朗普在今年早些时候发布的一项行政令中，宣布针对古巴进入国家紧急状态。他指出，哈瓦那正与多个敌对国家及恶意行为体结盟，其中包括俄罗斯、中国、伊朗，以及哈马斯和真主党这两个中东恐怖组织。
-</p>
-<p>特朗普提出了对古巴进行“友好接管”的可能性。他表示，古巴正面临包括资金和石油短缺在内的重大挑战，处境“非常糟糕”。
-</p>]]></content>
-    <link href="https://www.voachinese.com/a/us-defense-official-to-voa-military-movements-near-cuba-routine-20261226/8240347.html"/>
-    <summary>一名五角大楼官员向美国之音(VOA)表示，美国军舰出现在古巴海岸附近属于“例行”行动。他同时强调，一旦接到命令，美军已做好执行相关行动的准备。</summary>
-    <category term="军事"/>
-    <category term="每日要闻"/>
-    <published>2026-12-26T18:07:07+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.voachinese.com/a/year-ender-beyond-chip-export-controls-how-congress-seeks-to-reshape-us-china-si-competition-20261225/8240074.html</id>
     <title>年终报道：从管制芯片出口到限制超级智能技术获取，美国会如何重塑美中科技竞争格局？</title>
     <updated>2026-12-26T17:23:18+00:00</updated>
@@ -1668,16 +1681,20 @@
     <published>2026-12-25T22:19:59+00:00</published>
   </entry>
   <entry>
-    <id>https://www.voachinese.com/a/8234181.html</id>
-    <title>美国之音中文广播 (2026年12月25日): 德黑兰威胁说，若军事行动重启，可能会中断该地区今后多年的能源供应</title>
-    <updated>2026-12-26T07:00:04+08:00</updated>
+    <id>https://www.voachinese.com/a/8235149.html</id>
+    <title>美国之音中文广播 (2026年12月28日): 特朗普总统说，一旦古巴政权试图报复，美国将会以他们从未见过的强大力量予以打击</title>
+    <updated>2026-12-29T07:00:04+08:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F56125c87-18b8-43f7-7dbc-08de3bec8ac7_w50_r5.jpg&q=75"/>
 </p>
 <p align="center"><em>美国之音中文广播</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb79da339-3b20-43e7-0d7a-08df5c402d69_w250_r1.jpg&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2b9a656f-f872-4858-0dc4-08df5c402d69_w250_r1.jpg&q=75"/>
 </p>
-<p>今天的重点新闻内容包括：1) 德黑兰威胁说，若军事行动重启，可能会中断该地区今后多年的能源供应 2) 俄罗斯和乌克兰分别通报说，双方此前商定遵守至当天结束的圣诞停火协议遭到了破坏 3) 苏丹军方12月25日说，正在与从苏丹和埃塞俄比亚东部边境越境而来的快速支援部队叛军交战 4)日本宣布，将于明年1月22日至23日在冲绳县等地举行联合实地演习和桌面推演。
+<p>今天的重点新闻内容包括：1) 特朗普总统说，一旦古巴政权试图报复，美国将会以他们从未见过的强大力量予以打击 2) 国会议员们对美国打击古巴褒贬不一：民主党人表达了批评，共和党人对此次打击表示赞赏，也有共和党人表示反对3) 美国国务卿卢比奥说，古巴和古巴人民有机会拥有一个更加美好的未来，而古巴人民理应拥有这样的未来4)美军参谋首长联席会议主席凯恩说，美军动用F-35战机对古巴实施打击，所有军机已经安全返航。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb79da339-3b20-43e7-0d7a-08df5c402d69_w33_r1.jpg&q=75"/>
+</p>
+<p>美国之音中文广播 (2026年12月25日): 德黑兰威胁说，若军事行动重启，可能会中断该地区今后多年的能源供应
 </p>
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F04a81f32-6664-4201-fdfa-08df5c4820b1_w33_r1.jpg&q=75"/>
 </p>
@@ -1699,10 +1716,10 @@
 </p>
 <p>美国之音中文广播 (2026年12月18日) 日本通过新版“安保三文件”：大增国防预算，沿用中国为“最大战略挑战”表述；特朗普为否决“爱泼斯坦文件”法案辩护：“没什么可隐瞒的”
 </p>]]></content>
-    <link href="https://www.voachinese.com/a/8234181.html"/>
-    <summary>今天的重点新闻内容包括：1) 德黑兰威胁说，若军事行动重启，可能会中断该地区今后多年的能源供应 2) 俄罗斯和乌克兰分别通报说，双方此前商定遵守至当天结束的圣诞停火协议遭到了破坏 3) 苏丹军方12月25日说，正在与从苏丹和埃塞俄比亚东部边境越境而来的快速支援部队叛军交战 4)日本宣布，将于明年1月22日至23日在冲绳县等地举行联合实地演习和桌面推演。</summary>
+    <link href="https://www.voachinese.com/a/8235149.html"/>
+    <summary>今天的重点新闻内容包括：1) 特朗普总统说，一旦古巴政权试图报复，美国将会以他们从未见过的强大力量予以打击 2) 国会议员们对美国打击古巴褒贬不一：民主党人表达了批评，共和党人对此次打击表示赞赏，也有共和党人表示反对3) 美国国务卿卢比奥说，古巴和古巴人民有机会拥有一个更加美好的未来，而古巴人民理应拥有这样的未来4)美军参谋首长联席会议主席凯恩说，美军动用F-35战机对古巴实施打击，所有军机已经安全返航。</summary>
     <category term="美国之音中文广播"/>
-    <published>2026-12-26T07:00:04+08:00</published>
+    <published>2026-12-29T07:00:04+08:00</published>
   </entry>
   <entry>
     <id>https://www.voachinese.com/a/explainer-where-will-japan-s-record-defense-budget-go-20261225/8240139.html</id>

@@ -112,7 +112,7 @@ Donald Trump said that further US military action against Cuba was unlikely, but
 
 *2026-12-28 07:41*
 
-Preliminary government data suggests 2026 saw a massive 55% increase on the previous record for arms exports. Meanwhile, an apartment collapse in Leverkusen has turned deadly. Follow DW for the latest.
+Preliminary government data suggests 2026 saw a massive 55% increase on the previous record for arms exports. Meanwhile, an apartment collapse in Leverkusen has turned deadly.
 
 標籤：News
 

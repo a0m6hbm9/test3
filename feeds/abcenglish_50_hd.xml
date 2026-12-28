@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-28T21:29:46+00:00</updated>
+  <updated>2026-12-28T23:00:20+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,75 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/jarman-impey-named-afl-player-missing-murray-river/107542428</id>
+    <title>Breaking: Jarman Impey named as AFL player involved in Murray River boating accident</title>
+    <updated>2026-12-28T23:00:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Hawthorn released a statement this morning confirming their player was involved in "a serious boating accident" and said the club was supporting his family.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/jarman-impey-named-afl-player-missing-murray-river/107542428"/>
+    <summary>Hawthorn released a statement this morning confirming their player was involved in "a serious boating accident" and said the club was supporting his family.</summary>
+    <category term="Accidents and Emergency Incidents"/>
+    <category term="AFL"/>
+    <published>2026-12-28T23:00:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/why-scrolling-is-making-us-question-our-relationships/107364844</id>
+    <title>Are you caught in a relationship comparison trap?</title>
+    <updated>2026-12-28T23:00:00+00:00</updated>
+    <author>
+      <name>Kellie Scott</name>
+    </author>
+    <content type="html"><![CDATA[<p>It's human nature to compare ourselves to others across many parts of our lives, but experts warn it can create relationship problems that weren't there to begin with.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/why-scrolling-is-making-us-question-our-relationships/107364844"/>
+    <summary>It's human nature to compare ourselves to others across many parts of our lives, but experts warn it can create relationship problems that weren't there to begin with.</summary>
+    <category term="Relationships"/>
+    <category term="Social Media"/>
+    <published>2026-12-28T23:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/wittenoom-memorial-fight-60-years-on-from-mine-closure/107448472</id>
+    <title>Fight for memorial to honour victims of Australia's worst industrial disaster</title>
+    <updated>2026-12-28T22:58:40+00:00</updated>
+    <author>
+      <name>Amy Rossbach</name>
+    </author>
+    <content type="html"><![CDATA[<p>Sixty years after the closure of the deadly Wittenoom asbestos mine, families are fighting for recognition with a dedicated memorial.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/wittenoom-memorial-fight-60-years-on-from-mine-closure/107448472"/>
+    <summary>Sixty years after the closure of the deadly Wittenoom asbestos mine, families are fighting for recognition with a dedicated memorial.</summary>
+    <category term="Asbestos"/>
+    <category term="History"/>
+    <published>2026-12-28T22:58:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/sydney-hobart-yacht-race-day-four/107542188</id>
+    <title>Fastest Sydney Hobart yachts cross the finish line after 'long race'</title>
+    <updated>2026-12-28T22:49:32+00:00</updated>
+    <content type="html"><![CDATA[<p>Several yachts finished overnight and early this morning, with the majority of the fleet expected to arrive in Hobart over the next two days.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/sydney-hobart-yacht-race-day-four/107542188"/>
+    <summary>Several yachts finished overnight and early this morning, with the majority of the fleet expected to arrive in Hobart over the next two days.</summary>
+    <category term="Sailing"/>
+    <category term="Sport"/>
+    <published>2026-12-28T22:49:32+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/australia-vs-new-zealand-boxing-day-test-live-updates-day-four/107542326</id>
+    <title>Live: Black Caps looking to ram home advantage as day four begins</title>
+    <updated>2026-12-28T22:45:29+00:00</updated>
+    <author>
+      <name>Chris De Silva and Henry Hanson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Australia is desperate for early wickets on day four of the Boxing Day Test, with New Zealand looking to extend its lead after a dominant third day. Follow live.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/australia-vs-new-zealand-boxing-day-test-live-updates-day-four/107542326"/>
+    <summary>Australia is desperate for early wickets on day four of the Boxing Day Test, with New Zealand looking to extend its lead after a dominant third day. Follow live.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-28T22:45:29+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/cairns-man-arrested-after-man-dies-from-gunshot-wound-in-ayr/107542146</id>
     <title>Man dies from chest gunshot wound in north Queensland hospital</title>
@@ -105,6 +174,7 @@
     <link href="https://www.abc.net.au/news/2026-12-29/tropical-low-drenches-north-qld-heatwave-grips-rest-of-state/107540550"/>
     <summary>More rain is on the way for Far North Queensland as a tropical low tracks inland, while the bureau issues a severe heatwave poses a potential health risk for the rest of the state.</summary>
     <category term="Weather"/>
+    <category term="Public Emergencies"/>
     <published>2026-12-28T20:52:04+00:00</published>
   </entry>
   <entry>
@@ -261,7 +331,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/cuba-us-tense-relations-go-back-a-century/107530540</id>
-    <title>The moments that defined the US volatile relationship with Cuba</title>
+    <title>The moments that defined the US's volatile relationship with Cuba</title>
     <updated>2026-12-28T19:05:31+00:00</updated>
     <author>
       <name>Elissa Fitzgerald</name>
@@ -322,86 +392,5 @@
     <category term="Public Emergencies"/>
     <category term="Weather Warnings"/>
     <published>2026-12-28T18:38:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/snow-patrol-kylie-minogue-gary-lightbody-interview-these-alarms/107511044</id>
-    <title>Snow Patrol had a problem only Kylie Minogue could solve</title>
-    <updated>2026-12-28T18:30:00+00:00</updated>
-    <author>
-      <name>Dan Condon</name>
-    </author>
-    <content type="html"><![CDATA[<p>Snow Patrol recorded a song they knew wasn't quite finished. There was only one person who could complete it.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/snow-patrol-kylie-minogue-gary-lightbody-interview-these-alarms/107511044"/>
-    <summary>Snow Patrol recorded a song they knew wasn't quite finished. There was only one person who could complete it.</summary>
-    <category term="Music"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <published>2026-12-28T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/rural/2026-12-29/irrigators-hope-artificial-intelligence-big-water-saver/107434676</id>
-    <title>Farmers hope AI will be the innovation of their lifetime for saving water</title>
-    <updated>2026-12-28T18:30:00+00:00</updated>
-    <author>
-      <name>Rio Davis</name>
-    </author>
-    <content type="html"><![CDATA[<p>A Victorian nut grower using artificial intelligence to irrigate his trees says the technology could be the next big leap forward in farming productivity, despite a few teething issues.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/rural/2026-12-29/irrigators-hope-artificial-intelligence-big-water-saver/107434676"/>
-    <summary>A Victorian nut grower using artificial intelligence to irrigate his trees says the technology could be the next big leap forward in farming productivity, despite a few teething issues.</summary>
-    <category term="Irrigated Farming"/>
-    <category term="Water Saving"/>
-    <category term="AI"/>
-    <published>2026-12-28T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/quiz-visual-arts-trivia-questions/107523570</id>
-    <title>Quiz: How well do you know Australian arts?</title>
-    <updated>2026-12-28T18:30:00+00:00</updated>
-    <author>
-      <name>Bhakthi Puvanenthiran</name>
-    </author>
-    <content type="html"><![CDATA[<p>How many times did Brett Whiteley win the Archibald Prize? And what was the price tag of Lindy Lee's Ouroboros sculpture? Welcome to the arts quiz.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/quiz-visual-arts-trivia-questions/107523570"/>
-    <summary>How many times did Brett Whiteley win the Archibald Prize? And what was the price tag of Lindy Lee's Ouroboros sculpture? Welcome to the arts quiz.</summary>
-    <category term="Visual Art"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <category term="Libraries, Museums and Galleries"/>
-    <category term="Painting"/>
-    <category term="Contemporary Art"/>
-    <published>2026-12-28T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/how-to-slash-your-bills-and-curb-your-cost-of-living-in-2027/107531178</id>
-    <title>How to slash your bills and curb your cost of living</title>
-    <updated>2026-12-28T18:30:00+00:00</updated>
-    <author>
-      <name>Jessica Irvine</name>
-    </author>
-    <content type="html"><![CDATA[<p>About 18.1 million Australians have set a financial goal for 2027 and the top three answers boil down to the same thing: it's time to find some extra cash, fast.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/how-to-slash-your-bills-and-curb-your-cost-of-living-in-2027/107531178"/>
-    <summary>About 18.1 million Australians have set a financial goal for 2027 and the top three answers boil down to the same thing: it's time to find some extra cash, fast.</summary>
-    <category term="Cost of Living"/>
-    <category term="Personal Finance"/>
-    <category term="New Year"/>
-    <published>2026-12-28T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/vic-bushfire-survivors-decision-evacuate-catastrophic-fires/107540492</id>
-    <title>Victorian bushfire survivors say early preparation key to leaving safely</title>
-    <updated>2026-12-28T18:21:27+00:00</updated>
-    <author>
-      <name>Tyrone Dalton and Andrew Mangelsdorf</name>
-    </author>
-    <content type="html"><![CDATA[<p>Authorities have forecast a catastrophic fire day for Victoria today. These Victorians faced bushfires last summer and share what it was like to face a fire or leave their properties.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/vic-bushfire-survivors-decision-evacuate-catastrophic-fires/107540492"/>
-    <summary>Authorities have forecast a catastrophic fire day for Victoria today. These Victorians faced bushfires last summer and share what it was like to face a fire or leave their properties.</summary>
-    <category term="Bushfires"/>
-    <category term="House Fires"/>
-    <category term="Public Emergencies"/>
-    <published>2026-12-28T18:21:27+00:00</published>
   </entry>
 </feed>

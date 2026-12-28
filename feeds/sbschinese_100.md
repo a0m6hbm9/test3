@@ -10,7 +10,7 @@
 
 Published 28 December 2026 6:00 pm
 
-Updated 11 hrs ago, 10:18 pm
+Updated 12 hrs ago, 10:18 pm
 
 澳洲廣播公司 (ABC) 報道，中國企業嵐橋集團 (Landbridge) 已向設於美國華盛頓的國際投資爭端解決中心 (ICSID) 提出仲裁申請，指控澳洲政府違反國際規則。
 
@@ -132,7 +132,7 @@ Updated 22 hrs ago, 11:39 am
 
 Published 27 December 2026 1:10 pm
 
-Updated 23 hrs ago, 9:59 am
+Updated 1 day ago, 9:59 am
 
 澳洲今個風季首個熱帶氣旋即將形成，預料將登陸沿岸地區，當局呼籲居民做好防範措施。
 
@@ -172,7 +172,7 @@ Updated 23 hrs ago, 9:59 am
 
 Published 27 December 2026 12:31 pm
 
-Updated 23 hrs ago, 10:13 am
+Updated 1 day ago, 10:13 am
 
 澳洲一名博士研究生可能發現至今最有力的暗星系 (Dark Galaxy) 候選天體之一。暗星系是一種神秘星系，據推測幾乎不含任何恆星。
 
@@ -214,32 +214,6 @@ Updated 23 hrs ago, 10:13 am
 
 
 ---
-### 【新西蘭山火】基督城宣布進入緊急狀態 聖誕節逾600人須撤離
-
-*2026-12-27 09:20*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F0a%2F43%2F62727efd4d4881660451a51c0943%2Fgettyimages-2009717153.jpg&q=75"></div><p align="center"><em>A helicopter drops water onto a bushfire burning across a steep hillside, with bright orange flames spreading through vegetation and thick smoke filling the sky.</em></p>
-
-這場山火令人想起新西蘭 Port Hills 於 2024 年發生山火，當時數百名當地居民被迫撤離。 Source: Getty / Joe Allison
-
-Published 27 December 2026 9:20 am
-
-新西蘭緊急服務部門周六表示，南島聖誕節發生山火，至少 19 間房屋被焚毀，數百人須撤離。暫時未有傷亡報告。
-
-新西蘭消防及緊急服務局 (Fire and Emergency New Zealand) 表示，距離基督城約 12 公里的 West Melton 附近，已有逾 2,900 公頃土地被燒毀。
-
-受強風及乾燥天氣影響，火勢加劇，大量濃煙升上半空。基督城市長莫格 (Phil Mauger) 周六早上宣布進入緊急狀態。
-
-逾 600 人在聖誕節當日被迫撤離，近 100 名消防員及多支直升機隊致力控制火勢。
-
-塞爾溫區 (Selwyn District) 市長格利登 (Lydia Gliddon) 表示：「聖誕節本應是與家人在家中團聚的日子，如今卻無法如願，對整個社區而言，實在令人心碎。」
-
-他說：「對於被迫離開家園的居民，你們的遭遇深感難過，我們的心與你們同在。」
-
-坎特伯雷區消防及緊急服務指揮官斯塔克豪斯 (Dave Stackhouse) 表示，情況已有所改善，防火控制線已有「七成穩固」，但警告風向一旦改變，附近房屋仍可能受到威脅。
-
-
----
 ### 芬蘭擊落疑似俄羅斯巡航導彈 歐洲多國領袖譴責
 
 *2026-12-27 11:27*
@@ -252,7 +226,7 @@ Published 27 December 2026 9:20 am
 
 Published 27 December 2026 11:27 am
 
-Updated 23 hrs ago, 10:08 am
+Updated 1 day ago, 10:08 am
 
 芬蘭周五表示，兩日前在該國領空擊落的飛行物，「極有可能」是俄羅斯巡航導彈。這是俄烏戰事爆發以來，北歐及波羅的海地區首宗有報告同類攔截事件。
 
@@ -593,6 +567,32 @@ Published 26 December 2026 8:18 am
 除维州外，澳大利亚其他地区也在开展类似的道路安全专项执法行动。新州道路事务部长卡特利（Yasmin Catley）表示，警方正在圣诞新年假期期间出动大批警力，以遏制危险驾驶行为：
 
 “今年，我们允许大家迟到。我们宁愿你们迟到，也希望你们能够平安抵达目的地，与家人和朋友一起享受这个夏天。”
+
+
+---
+### 【新西蘭山火】基督城宣布進入緊急狀態 聖誕節逾600人須撤離
+
+*2026-12-27 09:20*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F0a%2F43%2F62727efd4d4881660451a51c0943%2Fgettyimages-2009717153.jpg&q=75"></div><p align="center"><em>A helicopter drops water onto a bushfire burning across a steep hillside, with bright orange flames spreading through vegetation and thick smoke filling the sky.</em></p>
+
+這場山火令人想起新西蘭 Port Hills 於 2024 年發生山火，當時數百名當地居民被迫撤離。 Source: Getty / Joe Allison
+
+Published 27 December 2026 9:20 am
+
+新西蘭緊急服務部門周六表示，南島聖誕節發生山火，至少 19 間房屋被焚毀，數百人須撤離。暫時未有傷亡報告。
+
+新西蘭消防及緊急服務局 (Fire and Emergency New Zealand) 表示，距離基督城約 12 公里的 West Melton 附近，已有逾 2,900 公頃土地被燒毀。
+
+受強風及乾燥天氣影響，火勢加劇，大量濃煙升上半空。基督城市長莫格 (Phil Mauger) 周六早上宣布進入緊急狀態。
+
+逾 600 人在聖誕節當日被迫撤離，近 100 名消防員及多支直升機隊致力控制火勢。
+
+塞爾溫區 (Selwyn District) 市長格利登 (Lydia Gliddon) 表示：「聖誕節本應是與家人在家中團聚的日子，如今卻無法如願，對整個社區而言，實在令人心碎。」
+
+他說：「對於被迫離開家園的居民，你們的遭遇深感難過，我們的心與你們同在。」
+
+坎特伯雷區消防及緊急服務指揮官斯塔克豪斯 (Dave Stackhouse) 表示，情況已有所改善，防火控制線已有「七成穩固」，但警告風向一旦改變，附近房屋仍可能受到威脅。
 
 
 ---

@@ -680,13 +680,49 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 
 ---
+### 古巴要求联合国召开紧急会议讨论美军空袭
+
+*2026-12-29 06:58｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b475f2c1167b652ecfea89790cf883191f24a2bc392b6b83a06b6502ae99289a?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日，古巴常驻联合国代表索韦龙·古斯曼在纽约联合国总部告诉记者，古巴有正当防卫的权利，也为此做了准备，但从未制定袭击美国的计划。 （彭博社）</em></p>
+
+美国空袭古巴后，古巴要求联合国安全理事会和联合国大会分别召开紧急会议，并否认曾计划袭击美国。
+
+路透社报道，古巴常驻联合国代表索韦龙·古斯曼（Ernesto Soberon Guzman）星期一（12月28日）在纽约联合国总部 谴责美国的袭击 ，并透露古巴常驻联合国代表团已提出上述要求。
+
+四名不愿具名的联合国外交官告诉路透社，由15个成员国组成的安理会很可能在星期二（29日）召开紧急会议，但仍有待最终确认。
+
+美军战机星期一凌晨轰炸古巴首都哈瓦那的军事设施，旨在摧毁无人机。
+
+美国总统 特朗普为这次军事打击提出多项理由 ，指古巴过去曾是美国对手从事间谍活动的基地，并称古巴一直在推进一项涵盖无人机和鱼雷的“先进”武器计划。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/06f77e0dde497107e3b99dd91ad492d67c41e8a4683f62a9581c975ffa4cb581?w=800&ssl=1&quality=75"></div><p align="center"><em>美国打击哈瓦那港军事设施 古巴宣布与美断交</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2&q=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
+
+古斯曼告诉记者：“我断然否认古巴为袭击美国而研制或获取进攻性军事装备。古巴有正当防卫的权利，也为此做了准备，但古巴从未，我要强调，从未制定过袭击美国的计划。”
+
+他说：“古巴呼吁联合国履行维护国际和平与安全的职责。绝不能允许美国政府袭击一个对任何国家都不构成威胁、爱好和平的邻近小国，却逍遥法外。”
+
+他也呼吁包括安理会常任理事国和非常任理事国在内的主权独立国家，采取坚定果断的行动，捍卫联合国会员国享有和平的权利。
+
+在古斯曼发表讲话前几分钟，即将卸任的联合国秘书长古特雷斯谴责美军的袭击，指此举违反国际法和《联合国宪章》。
+
+特朗普星期一在佛罗里达州海湖庄园回答记者提问时说，他并不知晓有关美军空袭哈瓦那违反国际法的指控。他说，违反国际法的是古巴侵犯人权的行为，而非美军的袭击。
+
+古巴当局说，空袭造成一处军事设施受损，引发短暂火患，并导致一人受伤。
+
+標籤：美国、古巴、联合国、特朗普、美军、空袭
+
+
+---
 ### 古巴宣布与美国断交 将限令美外交人员离境
 
 *2026-12-29 00:01｜联合早报*
 
 美国空袭古巴首都哈瓦那后，古巴宣布与美国断绝外交关系，并将要求美国外交人员限期离境。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3db546fd1e592805b82a0dc4e259eed49e2564fb63915e7dd325daa12f26c0f4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3db546fd1e592805b82a0dc4e259eed49e2564fb63915e7dd325daa12f26c0f4?w=800&ssl=1&quality=75"></div>
 
 2026年12月28日，美国总统特朗普称美国袭击了古巴后，军人在被称为“哈瓦那造船厂”的军工综合体（EMI）内查看瓦砾。特朗普总统12月28日表示，美国对古巴发动了“精准”打击，旨在摧毁古巴的进攻性武器。特朗普政府正施压要求古巴共产党政府下台。 （法新社）
 
@@ -702,7 +738,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 美对古巴动武惹众怒 欧洲盟友与中俄齐斥违国际法
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc83ff673d292bfdd4970ab4760e7cbd25c8d21dd09ff03b14b8628f3acbaf18&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc83ff673d292bfdd4970ab4760e7cbd25c8d21dd09ff03b14b8628f3acbaf18?w=800&ssl=1&quality=75"></div>
 
 从猪湾事件到美军空袭 回顾美古逾60年恩怨
 
@@ -718,7 +754,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 22:52｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff48d6488a0ac48f5a87f147f7db63729d7f2ae366ce4b443ec7d17465ff85599%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，美军空袭古巴哈瓦那后，人们如往常一样骑车出行。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f48d6488a0ac48f5a87f147f7db63729d7f2ae366ce4b443ec7d17465ff85599?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日，美军空袭古巴哈瓦那后，人们如往常一样骑车出行。 （路透社）</em></p>
 
 美国 空袭 古巴 引发拉美国家立场分歧。 拉美两大经济体巴西和墨西哥强烈谴责美方动武 ，阿根廷和哥伦比亚总统则公开表示支持。
 
@@ -766,7 +802,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 法国总统马克龙星期一（12月28日）在社媒平台X发文直言：“美国对古巴采取的军事行动违反了国际法。”他也敦促美国保持克制，同时呼吁古巴政府倾听民众对自由与繁荣的诉求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc4c2c41e1a75fb5f8ea67d2dca77b6c8b6e71bfe4f899c233910a1b0e1a858a3&q=75"></div><p align="center"><em>法国总统马克龙12月28日在社媒平台X发文，谴责美国对古巴采取军事行动违反国际法，强调真正的变革只能由人民推动，并敦促美国保持克制、古巴政府正视民众对自由与繁荣的诉求。（取自马克龙X账号）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c4c2c41e1a75fb5f8ea67d2dca77b6c8b6e71bfe4f899c233910a1b0e1a858a3?w=800&ssl=1&quality=75"></div><p align="center"><em>法国总统马克龙12月28日在社媒平台X发文，谴责美国对古巴采取军事行动违反国际法，强调真正的变革只能由人民推动，并敦促美国保持克制、古巴政府正视民众对自由与繁荣的诉求。（取自马克龙X账号）</em></p>
 
 英国政府强调英国并未参与袭击，撇清与美国军事行动的关系。政府发言人说，维护国际法至关重要，所有行动都必须以国际法为评判依据。
 
@@ -800,7 +836,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 22:34｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fea70be5c98acc9d6f5353117017430b36e2ce4e30c92d22cc9c24e37cccca7bc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国民主党议员贾亚帕尔呼吁民主党通过她提出的法案，切断美国进一步袭击古巴的资金，并通过战争权力决议，重申国会对军事行动的决定权。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ea70be5c98acc9d6f5353117017430b36e2ce4e30c92d22cc9c24e37cccca7bc?w=800&ssl=1&quality=75"></div><p align="center"><em>美国民主党议员贾亚帕尔呼吁民主党通过她提出的法案，切断美国进一步袭击古巴的资金，并通过战争权力决议，重申国会对军事行动的决定权。 （路透社）</em></p>
 
 美国总统特朗普下令空袭 古巴 ，在 共和党内部引发分歧 。一些共和党议员质疑动武的必要性和合法性，另一些则期待美方乘势推翻古巴政府。民主党议员则呼吁国会切断进一步对古巴动武的资金。
 
@@ -840,7 +876,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 22:25｜李秈霓*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe914c61bdd6cdf3db106943e866cc81ace3edaa756dfe224e47c1ce8c0f5846%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国对古巴发动袭击后，古巴军方人员在被称为“哈瓦那造船厂”的军工综合体内检查废墟情况。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe914c61bdd6cdf3db106943e866cc81ace3edaa756dfe224e47c1ce8c0f5846?w=800&ssl=1&quality=75"></div><p align="center"><em>美国对古巴发动袭击后，古巴军方人员在被称为“哈瓦那造船厂”的军工综合体内检查废墟情况。 （法新社）</em></p>
 
 （华盛顿综合电）美国总统特朗普宣布， 美国已对古巴发动精确打击 ，旨在摧毁古巴的进攻性无人机和导弹项目。这标志着美国和古巴的争端出现危险升级，并延续了特朗普在第二个任期内接连对委内瑞拉、伊朗、也门等动武的激进外交方针。古巴随即宣布与美国断交，并表明保留自卫权利，但同时将尽一切努力防止军事升级。
 
@@ -852,11 +888,11 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 美国战争部长赫格塞斯说，这场军事行动由南方司令部主导， 美军F-35战斗机执行 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc83ff673d292bfdd4970ab4760e7cbd25c8d21dd09ff03b14b8628f3acbaf18&q=75"></div><p align="center"><em>美对古巴动武惹众怒 欧洲盟友与中俄齐斥违国际法</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc83ff673d292bfdd4970ab4760e7cbd25c8d21dd09ff03b14b8628f3acbaf18?w=800&ssl=1&quality=75"></div><p align="center"><em>美对古巴动武惹众怒 欧洲盟友与中俄齐斥违国际法</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9c7c8dbb336e14fbc4da5b84b8a0dd772621bed02dbf16209626edb853200c44&q=75"></div><p align="center"><em>美军集结引发动武揣测 古巴誓言绝不投降</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F482cbb8699fbe1e13de3d2bcaa159bb187bb1c723bcd0dc7690f12b8a09311ab&q=75"></div><p align="center"><em>总统特朗普（左二）由国务卿鲁比奥（左起）、防长赫格塞斯、参谋长联席会议主席凯恩、中央情报局局长拉特克利夫及国家情报总监克莱顿陪同，在海湖庄园召开记者会。特朗普称对古行动“完全成功”，但未出示证据证明古巴将对美国发动攻击。（法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/482cbb8699fbe1e13de3d2bcaa159bb187bb1c723bcd0dc7690f12b8a09311ab?w=800&ssl=1&quality=75"></div><p align="center"><em>总统特朗普（左二）由国务卿鲁比奥（左起）、防长赫格塞斯、参谋长联席会议主席凯恩、中央情报局局长拉特克利夫及国家情报总监克莱顿陪同，在海湖庄园召开记者会。特朗普称对古行动“完全成功”，但未出示证据证明古巴将对美国发动攻击。（法新社）</em></p>
 
 特朗普星期一上午在海湖庄园举行的记者会上就动武的决定辩称，古巴对美国构成直接威胁。他说，古巴一直在秘密推进一项武器计划，包括空中无人机、威胁性导弹和无人水下攻击系统，其中一些系统极其先进。他指出，古巴的武装无人机可在短短几分钟内飞抵美国。
 
@@ -890,7 +926,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 22:19｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F11477e3e30357fc055d66ea715ac6d007572e228c2f988dbb82a619aa9e39c0c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，美军对古巴发动袭击，哈瓦那造船厂严重受损。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/11477e3e30357fc055d66ea715ac6d007572e228c2f988dbb82a619aa9e39c0c?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日，美军对古巴发动袭击，哈瓦那造船厂严重受损。 （法新社）</em></p>
 
 古巴 国家主席迪亚斯—卡内尔证实， 美军空袭首都哈瓦那造成一人受伤 。古巴将竭尽所能避免军事冲突升级，但军队已全面进入战备状态，随时准备击退任何侵略。
 
@@ -902,9 +938,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 迪亚斯—卡内尔驳斥特朗普的说法，指“美国政府所用的借口完全是污蔑，毫无事实根据”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff6f6f5393831ca5dbeb9da8dd6e5dda98b315c9be0cefd64c4ce9898e7f12b76&q=75"></div><p align="center"><em>空袭古巴引发共和党内部分歧 民主党议员促切断军费</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f6f6f5393831ca5dbeb9da8dd6e5dda98b315c9be0cefd64c4ce9898e7f12b76?w=800&ssl=1&quality=75"></div><p align="center"><em>空袭古巴引发共和党内部分歧 民主党议员促切断军费</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/817bafa4767798ce700c7eca856dd33699b98510819680c647f645e4c3068e62?w=800&ssl=1&quality=75"></div><p align="center"><em>美监控古巴军备数月 前情报官员质疑无人机威胁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F817bafa4767798ce700c7eca856dd33699b98510819680c647f645e4c3068e62&q=75"></div><p align="center"><em>美监控古巴军备数月 前情报官员质疑无人机威胁</em></p>
 
 “古巴从未采购或研发用于攻击美国领土的进攻性武器，今后也不会这么做。”
 
@@ -928,7 +964,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 22:15｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3600d6bfba7552e549975ac1b27aa4f528b7a85ecff9fa11cc0b9fd8aac14edd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，美军对古巴发动袭击，军工综合体“哈瓦那造船厂”严重受损。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3600d6bfba7552e549975ac1b27aa4f528b7a85ecff9fa11cc0b9fd8aac14edd?w=800&ssl=1&quality=70"></div><p align="center"><em>12月28日，美军对古巴发动袭击，军工综合体“哈瓦那造船厂”严重受损。 （法新社）</em></p>
 
 美国 一名白宫高级官员透露，美国情报部门已监控 古巴 扩充军备的情况长达数月，古巴武器的规模和先进程度最终达到总统特朗普无法容忍的地步。
 
@@ -942,7 +978,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2&q=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49f84c0f90f19a8b1dab73b297fd28539198e3f2efb7419a8ad25865a64621b8&q=75"></div><p align="center"><em>美国冷战以来多次军事干预拉丁美洲</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49f84c0f90f19a8b1dab73b297fd28539198e3f2efb7419a8ad25865a64621b8?w=800&ssl=1&quality=75"></div><p align="center"><em>美国冷战以来多次军事干预拉丁美洲</em></p>
 
 一名白宫高级官员告诉《华尔街日报》，古巴不大可能直接从其他国家大批采购无人机和导弹成品，更可能是分别采购制造这些武器所需的零部件。
 
@@ -968,7 +1004,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 22:08｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F66cb474688fa11b8b5b85f4f974a1671917dbd257f39a31abf59b6693d7b44ec%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>5月22日，古巴共和国主席迪亚斯—卡内尔在哈瓦那出席抗议美国的集会。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/66cb474688fa11b8b5b85f4f974a1671917dbd257f39a31abf59b6693d7b44ec?w=800&ssl=1&quality=75"></div><p align="center"><em>5月22日，古巴共和国主席迪亚斯—卡内尔在哈瓦那出席抗议美国的集会。 （路透社）</em></p>
 
 美国总统 特朗普 星期一（12月28日）宣布， 美军对古巴首都哈瓦那的军事设施发动袭击 。这是美古两国自1959年古巴共产主义革命以来，长期紧张关系中的最新一起冲突。
 
@@ -978,9 +1014,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 卡斯特罗政府着手将美国在古巴的资产收归国有，并推行涉及征收土地的农业改革，激怒了美国。华盛顿于1961年与古巴断交。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5957b8a33cf8660419fa933c0557ff383cb37331c1495d5587ea77303ccb4804&q=75"></div><p align="center"><em>古巴谴责美国空袭违反国际法 称将行使自卫权</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5957b8a33cf8660419fa933c0557ff383cb37331c1495d5587ea77303ccb4804?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴谴责美国空袭违反国际法 称将行使自卫权</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1&q=75"></div><p align="center"><em>特朗普：古巴独裁政权不应继续存在</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：古巴独裁政权不应继续存在</em></p>
 
 三个月后，约1400名由美国中央情报局出资和训练的反卡斯特罗古巴人在古巴南部猪湾登陆，企图推翻共产党政府，但遭古巴军队挫败。
 
@@ -1034,7 +1070,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 21:46｜符祝慧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f6f6d5f3be1e0161ed84e59fc1835f531a19048dca888e9128ce56bcb7f2884%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日本教育部长关芳弘（中）星期一（12月28日）在东京首相官邸会见首相高市早苗并提出辞职后，向记者发表讲话。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4f6f6d5f3be1e0161ed84e59fc1835f531a19048dca888e9128ce56bcb7f2884?w=800&ssl=1&quality=75"></div><p align="center"><em>日本教育部长关芳弘（中）星期一（12月28日）在东京首相官邸会见首相高市早苗并提出辞职后，向记者发表讲话。 （路透社）</em></p>
 
 日本 教育部长 关芳弘因卷入金钱丑闻而饱受抨击 ，他星期一（12月28日）终于自行辞职，成为日相 高市早苗 9月 组阁后第二位离职的阁僚 。此外，防长小泉进次郎也因疏于处理陆上自卫队员参加“私人训练”致死事件而被问责。分析指出，高市在新的一年将面临更大的执政压力。
 
@@ -1046,9 +1082,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 随后，她宣布由自民党籍前厚生劳动副部长高阶惠美子接任教育部长。“她此前负责过教育工作，接下新任务后将致力于完善教育环境，使每个人都能在终身发展中最大限度地发挥自身潜能，同时推动文化艺术振兴及促进科学技术创新等工作。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d71fff8e4815abfd590b956b1ce347055bad02b32d4fca0b78b9fc38b38feea&q=75"></div><p align="center"><em>日本防长小泉陷困局 “首相人选”光环褪色</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d71fff8e4815abfd590b956b1ce347055bad02b32d4fca0b78b9fc38b38feea?w=800&ssl=1&quality=75"></div><p align="center"><em>日本防长小泉陷困局 “首相人选”光环褪色</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec276128762d091248a784a24dfc7f1546e6f5a435135aff5c822d206641225c&q=75"></div><p align="center"><em>日本防卫预算逾13万亿日元 连15年创新高</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec276128762d091248a784a24dfc7f1546e6f5a435135aff5c822d206641225c?w=800&ssl=1&quality=75"></div><p align="center"><em>日本防卫预算逾13万亿日元 连15年创新高</em></p>
 
 对于高市内阁接连有两名部长因金钱丑闻辞官，自民党内流露出不安。一名匿名党高层说：“党内早有声音认为教育部长迟早要辞职，这一连串丑闻对政权打击不小。”此外，党内也担心小泉会成为反对党试图拉下马的下一个目标。
 
@@ -1059,42 +1095,6 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 反对党国民民主党党魁玉木雄一郎在社交媒体上批评高市此前一直力保教育部长，结果对方还是辞职，不仅浪费了国会时间，更进一步加剧民众对政权的不信任。
 
 標籤：日本、高市早苗、丑闻、自民党、国防、辞职、内阁改组
-
-
----
-### 特朗普谈古巴前景：总得有人接手治理
-
-*2026-12-28 18:49｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F383fe175ad8925e60926e133821a10a9c6dbc567481071dc44add8147e198d58%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，古巴移民在美国佛州迈阿密“小哈瓦那”（Little Havana）街区庆祝美军空袭古巴。 （彭博社）</em></p>
-
-美国总统特朗普暗示，美方心中已有人选可以接手治理古巴，但没有明确说明推动古巴政权更迭是不是此次军事行动的最终目标。
-
-特朗普星期一（12月28日）凌晨下令 美军空袭古巴 后，接受《纽约时报》的电话采访。
-
-受询及古巴局势接下来可能如何发展时，他说：“就古巴而言，我们认为有些人能做得很好。毕竟还是得有人去接手治理这个国家。”
-
-特朗普将此次军事打击形容为削弱古巴共产党政府的行动。他说：“你知道，古巴人民过着地狱般的生活。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1&q=75"></div><p align="center"><em>特朗普：古巴独裁政权不应继续存在</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c7479af166f9cec6e23a2f3f77237afa3c607eefe6b2e8a0a99cfc309eae71a&q=75"></div><p align="center"><em>特朗普：空袭前数小时已通知古巴领导层</em></p>
-
-记者问及推动政权更迭是否可能是美方的最终目标时，特朗普以伊朗为例作答。
-
-“政权更迭是个很有意思的说法。就拿伊朗来说，我打掉一个政权，接着又来了一个，我们也把它打垮，然后又打掉现政权的一半。到了某个时候，你也得开始跟人谈。”
-
-特朗普证实，此次对古巴的军事行动没有出动地面部队。他没有立即说明这次行动的长远目标，但透露将在星期一上午于佛罗里达州海湖庄园举行记者会。
-
-他说，古巴囤积大量武器，迫使美国采取行动。
-
-“我们必须摧毁这些武器。那些仓库里存放大量武器。”
-
-受询及是否曾在攻打古巴的决定上动摇，特朗普说：“没有。这是迟早要发生的事。这个决定很容易做。”
-
-他补充说，若不采取行动，就是没有尽到自己的职责。
-
-標籤：特朗普、古巴
 
 
 ---
@@ -3148,6 +3148,42 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 
 ---
+### 特朗普谈古巴前景：总得有人接手治理
+
+*2026-12-28 18:49｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F383fe175ad8925e60926e133821a10a9c6dbc567481071dc44add8147e198d58%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，古巴移民在美国佛州迈阿密“小哈瓦那”（Little Havana）街区庆祝美军空袭古巴。 （彭博社）</em></p>
+
+美国总统特朗普暗示，美方心中已有人选可以接手治理古巴，但没有明确说明推动古巴政权更迭是不是此次军事行动的最终目标。
+
+特朗普星期一（12月28日）凌晨下令 美军空袭古巴 后，接受《纽约时报》的电话采访。
+
+受询及古巴局势接下来可能如何发展时，他说：“就古巴而言，我们认为有些人能做得很好。毕竟还是得有人去接手治理这个国家。”
+
+特朗普将此次军事打击形容为削弱古巴共产党政府的行动。他说：“你知道，古巴人民过着地狱般的生活。”
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：古巴独裁政权不应继续存在</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c7479af166f9cec6e23a2f3f77237afa3c607eefe6b2e8a0a99cfc309eae71a&q=75"></div><p align="center"><em>特朗普：空袭前数小时已通知古巴领导层</em></p>
+
+记者问及推动政权更迭是否可能是美方的最终目标时，特朗普以伊朗为例作答。
+
+“政权更迭是个很有意思的说法。就拿伊朗来说，我打掉一个政权，接着又来了一个，我们也把它打垮，然后又打掉现政权的一半。到了某个时候，你也得开始跟人谈。”
+
+特朗普证实，此次对古巴的军事行动没有出动地面部队。他没有立即说明这次行动的长远目标，但透露将在星期一上午于佛罗里达州海湖庄园举行记者会。
+
+他说，古巴囤积大量武器，迫使美国采取行动。
+
+“我们必须摧毁这些武器。那些仓库里存放大量武器。”
+
+受询及是否曾在攻打古巴的决定上动摇，特朗普说：“没有。这是迟早要发生的事。这个决定很容易做。”
+
+他补充说，若不采取行动，就是没有尽到自己的职责。
+
+標籤：特朗普、古巴
+
+
+---
 ### 德国西部公寓楼爆炸倒塌 至少一死四伤
 
 *2026-12-28 18:35｜联合早报*
@@ -3182,7 +3218,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 *2026-12-28 18:21｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4181d8bca0a0bbb197f346f88125325f8bd31578d9d8a3554f14bcbebfc4bbfa%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄罗斯总统助理乌沙科夫批评美国对古巴的空袭是公然的侵略，称这可能影响到美俄关系。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4181d8bca0a0bbb197f346f88125325f8bd31578d9d8a3554f14bcbebfc4bbfa?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统助理乌沙科夫批评美国对古巴的空袭是公然的侵略，称这可能影响到美俄关系。 （法新社）</em></p>
 
 俄罗斯 强烈谴责美国空袭盟友 古巴 ，指美方公然发动侵略，并警告此举可能影响美俄关系。莫斯科正评估局势，再决定如何回应。
 
@@ -3196,7 +3232,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fee91cc9942af3a7862f0627457d43a2e61dcd4fe66548a700bc5d97f7837a288&q=75"></div><p align="center"><em>美军出动F-35空袭古巴 暂无进一步打击计划</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1&q=75"></div><p align="center"><em>特朗普：古巴独裁政权不应继续存在</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：古巴独裁政权不应继续存在</em></p>
 
 据俄罗斯媒体RBC报道，乌沙科夫也透露，俄方暂未安排与古巴领导层接触。
 
@@ -3234,7 +3270,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 美国2003年正式承认，中央情报局以反共为名参与这场政变。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1&q=75"></div><p align="center"><em>特朗普：古巴独裁政权不应继续存在</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：古巴独裁政权不应继续存在</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa4c467451d35674e078d1ddae79605780ed99d2207e013fb0b85f4142bc8f78e&q=75"></div><p align="center"><em>美国会对古巴动武吗？五点看懂美古紧张局势</em></p>
 
@@ -3294,9 +3330,9 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 “如果消息属实，这将是彻头彻尾的犯罪行为，既违法，也毫无正当理由。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5957b8a33cf8660419fa933c0557ff383cb37331c1495d5587ea77303ccb4804&q=75"></div><p align="center"><em>古巴谴责美国空袭违反国际法 称将行使自卫权</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5957b8a33cf8660419fa933c0557ff383cb37331c1495d5587ea77303ccb4804?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴谴责美国空袭违反国际法 称将行使自卫权</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1&q=75"></div><p align="center"><em>特朗普：古巴独裁政权不应继续存在</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：古巴独裁政权不应继续存在</em></p>
 
 “古巴对美国不构成任何威胁，这一行动将使地区局势变得极为复杂。”
 
@@ -3386,7 +3422,7 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faeda312ae655b9f6995de6b0019678a5146daf0deeb5a3b6901aff35f9d51356&q=75"></div><p align="center"><em>孟加拉流亡前总理哈西娜重申将回国 政府斥政治作秀</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F519e6b5d12555ff3b5371271b74371b86b92f932e69997fb8aa85460ecbb7029&q=75"></div><p align="center"><em>孟加拉前总理哈西娜试图经印度边境回国受阻</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/519e6b5d12555ff3b5371271b74371b86b92f932e69997fb8aa85460ecbb7029?w=800&ssl=1&quality=75"></div><p align="center"><em>孟加拉前总理哈西娜试图经印度边境回国受阻</em></p>
 
 受询及哈西娜近期是否会再次尝试回国，瓦吉德说：“不会，反正这么做也毫无意义。”
 
@@ -3464,7 +3500,7 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd2c6ea44879cacc815f7d43aa3adc3cb61b77d33a26b4ac36b550a6bdb9e05ba&q=75"></div><p align="center"><em>伊朗战事未了 美两党议员已警告勿对古巴开战</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1&q=75"></div><p align="center"><em>特朗普：古巴独裁政权不应继续存在</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：古巴独裁政权不应继续存在</em></p>
 
 受询及美军是否即将发动新一轮袭击时，特朗普说：“我们没有这个打算。”
 
@@ -3496,7 +3532,7 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd2c6ea44879cacc815f7d43aa3adc3cb61b77d33a26b4ac36b550a6bdb9e05ba&q=75"></div><p align="center"><em>伊朗战事未了 美两党议员已警告勿对古巴开战</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1&q=75"></div><p align="center"><em>特朗普：古巴独裁政权不应继续存在</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：古巴独裁政权不应继续存在</em></p>
 
 曾在伊拉克和阿富汗服役的民主党籍众议员克罗说：“美国人已经明确表态，他们受够了。”
 
@@ -3532,7 +3568,7 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 
 “古巴不能以为制造和囤积强大武器，可以不受惩罚、不必承担后果。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F64c7f2b194e48c3ee886e394dc5a3d878bdef8b4f161a90988eadf2591f22fb4&q=75"></div><p align="center"><em>特朗普称美军精准打击古巴 摧毁军事设施</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/64c7f2b194e48c3ee886e394dc5a3d878bdef8b4f161a90988eadf2591f22fb4?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普称美军精准打击古巴 摧毁军事设施</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fee91cc9942af3a7862f0627457d43a2e61dcd4fe66548a700bc5d97f7837a288&q=75"></div><p align="center"><em>美军出动F-35空袭古巴 暂无进一步打击计划</em></p>
 
@@ -3558,7 +3594,7 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 
 美国战争部长赫格塞斯透露，美军出动F-35战斗机空袭古巴，行动由美军南方司令部主导。据美国媒体报道，美方目前没有进一步发动袭击的计划。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4181d8bca0a0bbb197f346f88125325f8bd31578d9d8a3554f14bcbebfc4bbfa%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4181d8bca0a0bbb197f346f88125325f8bd31578d9d8a3554f14bcbebfc4bbfa?w=800&ssl=1&quality=75"></div>
 
 12月28日，古巴哈瓦那的一处古巴海军基地仓库冒出滚滚浓烟。此前，美军出动F-35战机对古巴实施打击。 （法新社）
 
@@ -3572,7 +3608,7 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 
 不过，美联社指出，目前尚不清楚古巴是否拥有这类武器研发计划。特朗普执政以来，美军官员也未曾公开强调古巴对美国构成的军事威胁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F64c7f2b194e48c3ee886e394dc5a3d878bdef8b4f161a90988eadf2591f22fb4&q=75"></div><p align="center"><em>特朗普称美军精准打击古巴 摧毁军事设施</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/64c7f2b194e48c3ee886e394dc5a3d878bdef8b4f161a90988eadf2591f22fb4?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普称美军精准打击古巴 摧毁军事设施</em></p>
 
 美国会对古巴动武吗？五点看懂美古紧张局势
 
@@ -3588,7 +3624,7 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 
 *2026-12-28 15:34｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffba6522b14137bd60cc49447cfc670b960dba826e8478481adc3fa50b11b7cb7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>11月18日，日本海上自卫队最上级护卫舰名取号停靠在日本横须贺海军基地。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fba6522b14137bd60cc49447cfc670b960dba826e8478481adc3fa50b11b7cb7?w=800&ssl=1&quality=75"></div><p align="center"><em>11月18日，日本海上自卫队最上级护卫舰名取号停靠在日本横须贺海军基地。 （路透社）</em></p>
 
 美国国务院将简化向日本和韩国等可信赖盟友出口非敏感军事装备的程序，以促进造船等国防工业领域的合作。
 
@@ -3600,9 +3636,9 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 
 这名官员说，改革将惠及美国所有盟友，尤其是那些投入资源加强自身防御能力、在美国的计划和行动中扮演关键角色或占据重要地理位置，或为美国经济安全作出贡献的盟友。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68ab32332d00b94c2b0d17ba02b6d27a774b9874dc18e1a1e025f701def45563&q=75"></div><p align="center"><em>朝鲜警告将日本远程武器部署地点列为打击目标</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/68ab32332d00b94c2b0d17ba02b6d27a774b9874dc18e1a1e025f701def45563?w=800&ssl=1&quality=75"></div><p align="center"><em>朝鲜警告将日本远程武器部署地点列为打击目标</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff90a3dc5108dd7e46c45210fe3c0f7df350c8dd7da9cceb796cd9eb85fb5c01c&q=75"></div><p align="center"><em>日本拟设国防工业支持机构 强化军备出口与技术发展</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f90a3dc5108dd7e46c45210fe3c0f7df350c8dd7da9cceb796cd9eb85fb5c01c?w=800&ssl=1&quality=75"></div><p align="center"><em>日本拟设国防工业支持机构 强化军备出口与技术发展</em></p>
 
 许多武器采用机密军事技术，美国一直严格管制武器出口，以防技术泄露给敌国。
 
@@ -3619,25 +3655,3 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 日本造船业也对美日合作寄予厚望。美国海军内部有人呼吁采用日本研发的新一代最上级护卫舰。若美日同意合作研发大型军舰，简化出口管制程序将有助于双方合作。
 
 標籤：美国、日本、韩国、武器、出口
-
-
----
-### 特朗普称美军精准打击古巴 摧毁军事设施
-
-*2026-12-28 15:26｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F32f126f292e5887b3315370b22695794cc8b0e941b4c7253c9fdc313726e0a77%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-12月24日，一艘美国军舰出现在古巴北部近海。 （法新社）
-
-美国总统特朗普宣布，美军已对古巴发动精准打击，摧毁首都哈瓦那港的军事设施和海军造船厂。
-
-综合路透社和法新社报道，特朗普星期一（12月28日）在社交媒体平台Truth Social发文说：“我们摧毁了哈瓦那港的军事设施和海军造船厂，古巴政权一直在那里制造、组装和测试各类攻击型无人机。”
-
-特朗普称，这次打击取得圆满成功，摧毁了古巴所有进攻性武器。
-
-他警告，若古巴对美国采取任何进攻性行动，美国将发动威力更大、更猛烈的袭击。
-
-路透社另引述美国哥伦比亚广播公司（CBS）一名记者在社交媒体X平台发布的消息说，美军的空袭于凌晨2时（新加坡时间下午3时）展开，旨在摧毁古巴的进攻性导弹和无人机，并击中哈瓦那的四个仓库。
-
-標籤：美国、古巴、特朗普、美军

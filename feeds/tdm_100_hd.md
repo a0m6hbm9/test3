@@ -170,11 +170,29 @@
 
 
 ---
+### 古巴稱不會在脅迫下與美國對話
+
+*2026-12-29 06:53｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd7d4717bd2fcd8591b2e561d759ca7bc.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F46280059895dccedc4662edf5b46ed02.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F62125c812300aac0dec9e174010f91c2.jpg&q=75"></div>
+
+(澳門電台消息) 古巴遭美軍襲擊，國家主席迪亞斯卡內爾發表電視講話，批評美國政府企圖消滅古巴，行為構成種族滅絕，政府將堅決捍衛國家。
+
+迪亞斯卡內爾週一 (28日) 並參加首都哈瓦那的遊行集會。他稱，古巴長期受美國軍事侵略威脅，美方今次施襲真正目的是控制古巴、掠奪資源並掌控經濟，古巴已準備好行使合法自衛權，包括使用武力，絕不在受壓或脅迫下與美國對話。他呼籲國民團結，共同捍衛國家主權獨立。
+
+美國總統特朗普早前表示，美方軍事行動已達成目標，警告古巴不要試圖報復，否則將遭受毀滅性打擊。他又稱可能與古巴領導層溝通，若事態發展不符合美方預期，將採取進一步行動。 (曾雪菲 何嘉敏)
+
+
+---
 ### 特朗普：對古巴不必採取更多行動
 
 *2026-12-28 23:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa5ab87424818cb08fd4d0743428c7bcf.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a5ab87424818cb08fd4d0743428c7bcf.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美國總統特朗普在佛羅里達州海湖莊園舉行記者會，交代軍事打擊古巴的行動，他宣稱，對古巴的軍事打擊完全成功，所有目標建築被摧毀，他不認為有必要對古巴採取更多行動。
 
@@ -238,7 +256,7 @@
 
 *2026-12-28 23:09｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F41b305baa87d3dc59d48583b4ea53c9d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/41b305baa87d3dc59d48583b4ea53c9d.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 古巴外長羅德里格斯宣布，古巴與美國斷絕外交關係。
 
@@ -652,7 +670,7 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 *2026-12-28 17:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F72006c72138ae75ab50f846dc4dde1dc.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/72006c72138ae75ab50f846dc4dde1dc.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 外交部發言人毛寧在例行記者會上，就美國出口管制法案提問表示，中方已多次闡明立場，也注意到各方都對有關法案表達反對和關切。有關法案嚴重背離兩國元首達成的重要共識和中美的經貿磋商安排，嚴重損害兩國關係。法案一旦落地實施，將對國際經貿秩序、全球半導體產供鏈的穩定和國際人工智能合作帶來嚴重的衝擊和影響，損人害己、不得人心。
 
@@ -1110,13 +1128,13 @@ NBA常規賽，聖安東尼奧馬刺在主將雲班亞馬缺陣下，主場 132:
 
 *2026-12-28 12:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feca2249834a1350db31c9f74ed2b50dc.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/eca2249834a1350db31c9f74ed2b50dc.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F45cb29b7b52a4f60a5adcf8962f6178e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/45cb29b7b52a4f60a5adcf8962f6178e.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F90fde76c6c03bb29bb94ba7bf6143baa.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/90fde76c6c03bb29bb94ba7bf6143baa.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4d6d5bdf7855cf71af9e0cb56f604959.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4d6d5bdf7855cf71af9e0cb56f604959.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 保安司司長陳子勁在《新安全》雜誌澳門專刊發表題為“護國守澳 忠廉實幹 以高水平安全護航高質量發展”的署名文章，指出安全是發展的基石、平安是民生的福祉，今年 ( 2026年)是國家“十五五”規劃與澳門“三五”規劃開局之年，保安範疇在行政長官領導下全面貫徹總體國家安全觀，立足防範化解各類重大風險，推動實現高水平安全與高質量發展的良性互動，切實履行“護國守澳”使命。
 
@@ -1457,17 +1475,3 @@ NBA常規賽，聖安東尼奧馬刺在主將雲班亞馬缺陣下，主場 132:
 (澳門電台消息) 治安警公布，澳門特區成立紀念日及聖誕節 9天假期 (19至27日)，本澳各口岸出入境臨時統計數據顯示，入境旅客約 115萬人次，主要經關閘口岸、港珠澳大橋口岸及橫琴口岸通關；出境旅客則約 114.8萬人次。期內本澳各口岸出入境總人次 619.7萬，其中入境佔 309.1萬人次。
 
 另外，昨日全日 (27日)有 13.8萬人次旅客入境，主要經關閘口岸和港珠澳大橋口岸；出境旅客則為 15.3萬人次，而全日各口岸共錄得 71.1萬人次出入境，其中入境佔36.8萬人次。 (李惠珊 林智文)
-
-
----
-### 瑞典槍擊案釀2死 警拘2人
-
-*2026-12-27 23:43｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F39d11cea390e91975b07ff8454bab7cc.jpg&q=75"></div>
-
-(澳門電台消息) 瑞典首都斯德哥爾摩發生槍擊，2人死亡，警方拘捕 2名嫌疑人，正調查犯案動機。
-
-警方在當地週日 (27日)凌晨接獲多人報案，南部塔爾克羅根住宅區傳出槍聲，警員到場發現 2名中槍者死亡。
-
-瑞典司法大臣斯特勒默表示，無法容忍瑞典發生相關嚴重暴力犯罪事件，政府正密切關注事態發展。 (李惠珊 林智文)

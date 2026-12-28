@@ -198,11 +198,17 @@
 
 古巴總統迪亞斯-卡內爾（Miguel Díaz-Canel）在社交平臺 X 上寫道，襲擊造成一人受傷及基礎設施受損，并形容此次行動 有限但完全毫無正當理由 。
 
+迪亞斯-卡內爾在古巴電視臺發表講話，稱： 古巴永遠不會攻擊美國或任何其他國家。但我們永遠不會放棄自衛的主權權利。
+
+除了在電視上露面外，迪亞斯-卡內爾周一還參加了在哈瓦那美國大使館前舉行的示威活動。他的妻子奎斯塔（Lis Cuesta）陪同出席，兩人都身穿軍裝。
+
 他表示，古巴采取克制態度是為避免給軍事升級提供借口但同時警告美國，古巴將根據國際法行使自衛權， 對任何侵略行為作出有力回應 。
 
 古巴外交部譴責美國公然違反國際法和《聯合國憲章》，表示： 古巴不對美國或任何其他國家構成任何威脅。對一個和平的主權國家發動侵略毫無正當理由。
 
-加拿大政府尚未對襲擊作出回應。不過渥太華已更新對古巴的旅行指南，建議身在當地的加拿大人 就地避險直至另行通知，并密切關注事態發展 。指南稱： 目前古巴局勢緊張，可能迅速升級。
+加拿大總理卡尼表達了深切關切，但未明確譴責此次軍事行動，只呼吁各方保持克制、進行對話并緩和局勢。反對黨目前正呼吁政府作出更強硬的回應。
+
+不過渥太華已更新對古巴的旅行指南，建議身在當地的加拿大人 就地避險直至另行通知，并密切關注事態發展 。指南稱： 目前古巴局勢緊張，可能迅速升級。
 
 此前，美國兩大政黨的議員都曾警告特朗普政府不要攻擊古巴，稱未經國會授權的軍事行動屬于非法。
 
@@ -237,6 +243,8 @@
 法國總統馬克龍表示，此次打擊違反了國際法，法國希望美國 保持克制 。
 
 巴西呼吁 立即停止敵對行動 ，并表示 完全聲援古巴人民 。
+
+聯合國以及法國、意大利等部分歐洲國家表示，襲擊違反了國際法。
 
 
 ---
@@ -554,7 +562,7 @@
 
 歷史性原住民峰會、《印第安人法》修訂討論、抵制大型經濟項目的浪潮，以及省級政治轉向——第一民族（First Nations）在各個戰線上捍衛自身權利，并爭取更大自治權。以下是2026年五個重大事件的回顧。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/josee-primeau-viviane-leblanc-employees-spin-it.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>蒙克頓的 Spin-It Records & Video 唱片店。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/westjet-air-canada.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
 
 
 ---
@@ -2806,8 +2814,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/westjet-air-canada.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
 
-加東時間17：15更新：古巴總統周一發表電視講話，稱"永不會攻擊美國"。加拿大總理卡尼表達了深切關切，但未明確譴責此次軍事行動。
-
 
 ---
 ### 【分析】加拿大安全專家建議：如何應對可能的網絡攻擊？
@@ -2899,6 +2905,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 照片：La Presse canadienne / Adrian Wyld
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/westjet-air-canada.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
+
+美國對古巴發動軍事打擊。這是此前數月美國不斷威脅古巴政府并收緊經濟封鎖、導致古巴民眾生活急劇惡化后，局勢的急劇升級。
 
 
 ---
@@ -3016,7 +3024,9 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/josee-primeau-viviane-leblanc-employees-spin-it.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>蒙克頓的 Spin-It Records & Video 唱片店。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/westjet-air-canada.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
+
+美國對古巴發動軍事打擊。這是此前數月美國不斷威脅古巴政府并收緊經濟封鎖、導致古巴民眾生活急劇惡化后，局勢的急劇升級。
 
 
 ---
@@ -3207,6 +3217,8 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/westjet-air-canada.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
+
+美國對古巴發動軍事打擊。這是此前數月美國不斷威脅古巴政府并收緊經濟封鎖、導致古巴民眾生活急劇惡化后，局勢的急劇升級。
 
 
 ---
@@ -3560,6 +3572,8 @@ Radio Canada International.
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/westjet-air-canada.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
 
+美國對古巴發動軍事打擊。這是此前數月美國不斷威脅古巴政府并收緊經濟封鎖、導致古巴民眾生活急劇惡化后，局勢的急劇升級。
+
 
 ---
 ### 梁杰財今天舉殯
@@ -3639,6 +3653,8 @@ Radio Canada International.
 我們失去了一位無所畏懼的人。他不遠萬里來到地球的另一端，來到這里追尋機會——這是我們每個人每天都在爭取的機會，去實現一個我們中有許多人有幸活在其中的夢想。
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/westjet-air-canada.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
+
+美國對古巴發動軍事打擊。這是此前數月美國不斷威脅古巴政府并收緊經濟封鎖、導致古巴民眾生活急劇惡化后，局勢的急劇升級。
 
 
 ---
@@ -4768,8 +4784,6 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/westjet-air-canada.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
 
-加東時間17：15更新：古巴總統周一發表電視講話，稱"永不會攻擊美國"。加拿大總理卡尼表達了深切關切，但未明確譴責此次軍事行動。
-
 
 ---
 ### 【報道】加拿大生活成本上漲，華人亦無法獨善其身
@@ -4883,6 +4897,18 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 生活成本上漲令加拿大人緊張。各地的社區組織再努力，也只是 十個沙煲九個蓋 ⸺無法兼顧。
 
 恩典食物銀行顧問、北約恩典福音堂英文堂主任牧師譚紹南就以撿海星的故事，為各種社區支援的努力作出最佳比喻。
+
+溫哥華 ： 中僑互助會 S.U.C.C.E.S.S. （新窗口）
+
+多倫多： 家和專業輔導中心 Community Family Services of Ontario （新窗口）
+
+渥太華： 渥太華華人社區服務中心 Ottawa Chinese Community Service Centre （新窗口）
+
+卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/westjet-air-canada.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
+
+美國對古巴發動軍事打擊。這是此前數月美國不斷威脅古巴政府并收緊經濟封鎖、導致古巴民眾生活急劇惡化后，局勢的急劇升級。
 
 
 ---
@@ -5263,8 +5289,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 照片：Reuters / Ann Wang
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/westjet-air-canada.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
-
-加東時間17：15更新：古巴總統周一發表電視講話，稱"永不會攻擊美國"。加拿大總理卡尼表達了深切關切，但未明確譴責此次軍事行動。
 
 
 ---

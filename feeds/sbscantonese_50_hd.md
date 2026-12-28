@@ -1,3 +1,19 @@
+### 【人物誌】超市「半價」未必最抵 ? 移澳科技總監寫App追蹤價格
+
+*2026-12-29 10:00*
+
+面對生活開支壓力，如何避免在超市墮入「假特價」陷阱？科技總監 Andrew Chau 開發格價應用程式，追蹤五大零售商價格走勢。分享如何透過「折扣稀有度」判斷入貨時機，以及日常精明購物的心得。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS九點半新聞 (2026 年 12 月 29 日)
+
+*2026-12-29 09:36*
+
+2026 年 12 月 29 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 聖誕新年燈飾搜尋網站 助你節日打卡
 
 *2026-12-29 08:30*
@@ -379,19 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-21 18:30*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【聖誕前熱浪】全澳多州極端高溫 東岸降溫迎接假期
-
-*2026-12-21 14:40*
-
-全澳多個州在聖誕前受熱浪侵襲，南部地區未來兩日氣溫，預計突破攝氏 40 度。氣象局已向新州、維州、塔州、南澳及西澳發出熱浪警告，聖誕前夕會出現酷熱天氣。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【網絡攻擊潮升級】AI助黑客攻勢 澳洲企業政府防線受考驗
-
-*2026-12-21 11:41*
-
-近期全國接連發生網絡攻擊事件，大型超市零售商、金融機構，以至政府部門，都成為黑客目標。最新受影響的政府部門，是負責國家安全及網絡安全政策的內政部。 #sbsaudiopodcast #sbscantonese #cantonese

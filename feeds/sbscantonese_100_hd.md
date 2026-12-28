@@ -1,3 +1,19 @@
+### 【人物誌】超市「半價」未必最抵 ? 移澳科技總監寫App追蹤價格
+
+*2026-12-29 10:00*
+
+面對生活開支壓力，如何避免在超市墮入「假特價」陷阱？科技總監 Andrew Chau 開發格價應用程式，追蹤五大零售商價格走勢。分享如何透過「折扣稀有度」判斷入貨時機，以及日常精明購物的心得。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS九點半新聞 (2026 年 12 月 29 日)
+
+*2026-12-29 09:36*
+
+2026 年 12 月 29 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 聖誕新年燈飾搜尋網站 助你節日打卡
 
 *2026-12-29 08:30*
@@ -779,19 +795,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-15 18:58*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【醫家等你Call】選用軟毛牙刷較理想？手動電動刷法各有不同
-
-*2026-12-15 17:32*
-
-牙刷種類繁多，刷毛有軟硬之分，刷頭亦有大小選擇。近年電動牙刷成為不少人的日常用品，應該如何選擇？雪梨牙醫尹元晧醫生 (Dr Y.H. Wan) 在【醫家等你Call】表示，選擇牙刷最重要使用軟毛刷頭，避免長期使用中毛或硬毛牙刷，以免日積月累磨損牙肉及牙根位置。至於刷毛長短及平頭或波浪形設計分別不大，正確刷牙方法反而更重要。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【網絡安全股急升】AI的隱藏代價 企業加碼保安誰是贏家？
-
-*2026-12-15 17:03*
-
-全球接連發生網絡攻擊，企業用 AI 省下的人力成本，會否被新增的網絡保安開支抵銷？網絡安全股急升後，股價又反映多少未來增長？ #sbsaudiopodcast #sbscantonese #cantonese

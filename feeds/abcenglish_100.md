@@ -1,3 +1,53 @@
+### Breaking: Jarman Impey named as AFL player involved in Murray River boating accident
+
+*2026-12-28 23:00*
+
+Hawthorn released a statement this morning confirming their player was involved in "a serious boating accident" and said the club was supporting his family.
+
+標籤：Accidents and Emergency Incidents、AFL
+
+
+---
+### Are you caught in a relationship comparison trap?
+
+*2026-12-28 23:00｜Kellie Scott*
+
+It's human nature to compare ourselves to others across many parts of our lives, but experts warn it can create relationship problems that weren't there to begin with.
+
+標籤：Relationships、Social Media
+
+
+---
+### Fight for memorial to honour victims of Australia's worst industrial disaster
+
+*2026-12-28 22:58｜Amy Rossbach*
+
+Sixty years after the closure of the deadly Wittenoom asbestos mine, families are fighting for recognition with a dedicated memorial.
+
+標籤：Asbestos、History
+
+
+---
+### Fastest Sydney Hobart yachts cross the finish line after 'long race'
+
+*2026-12-28 22:49*
+
+Several yachts finished overnight and early this morning, with the majority of the fleet expected to arrive in Hobart over the next two days.
+
+標籤：Sailing、Sport
+
+
+---
+### Live: Black Caps looking to ram home advantage as day four begins
+
+*2026-12-28 22:45｜Chris De Silva and Henry Hanson*
+
+Australia is desperate for early wickets on day four of the Boxing Day Test, with New Zealand looking to extend its lead after a dominant third day. Follow live.
+
+標籤：Cricket、Sport
+
+
+---
 ### Man dies from chest gunshot wound in north Queensland hospital
 
 *2026-12-28 21:29｜Vanessa Jarrett*
@@ -54,7 +104,7 @@ Scattered across the tips of Far North Queensland's tallest mountains live rare 
 
 More rain is on the way for Far North Queensland as a tropical low tracks inland, while the bureau issues a severe heatwave poses a potential health risk for the rest of the state.
 
-標籤：Weather
+標籤：Weather、Public Emergencies
 
 
 ---
@@ -158,7 +208,7 @@ Police charge a man with domestic violence-related murder after a body was found
 
 
 ---
-### The moments that defined the US volatile relationship with Cuba
+### The moments that defined the US's volatile relationship with Cuba
 
 *2026-12-28 19:05｜Elissa Fitzgerald*
 
@@ -195,53 +245,3 @@ The families of residents at a regional SA aged care facility say it is deterior
 SA Power Networks says it is warning around 75,000 customers about the possibility of "last resort" power cuts as the state braces for another day of catastrophic fire danger.
 
 標籤：Bushfires、Public Emergencies、Weather Warnings
-
-
----
-### Snow Patrol had a problem only Kylie Minogue could solve
-
-*2026-12-28 18:30｜Dan Condon*
-
-Snow Patrol recorded a song they knew wasn't quite finished. There was only one person who could complete it.
-
-標籤：Music、Arts, Culture and Entertainment
-
-
----
-### Farmers hope AI will be the innovation of their lifetime for saving water
-
-*2026-12-28 18:30｜Rio Davis*
-
-A Victorian nut grower using artificial intelligence to irrigate his trees says the technology could be the next big leap forward in farming productivity, despite a few teething issues.
-
-標籤：Irrigated Farming、Water Saving、AI
-
-
----
-### Quiz: How well do you know Australian arts?
-
-*2026-12-28 18:30｜Bhakthi Puvanenthiran*
-
-How many times did Brett Whiteley win the Archibald Prize? And what was the price tag of Lindy Lee's Ouroboros sculpture? Welcome to the arts quiz.
-
-標籤：Visual Art、Arts, Culture and Entertainment、Libraries, Museums and Galleries、Painting、Contemporary Art
-
-
----
-### How to slash your bills and curb your cost of living
-
-*2026-12-28 18:30｜Jessica Irvine*
-
-About 18.1 million Australians have set a financial goal for 2027 and the top three answers boil down to the same thing: it's time to find some extra cash, fast.
-
-標籤：Cost of Living、Personal Finance、New Year
-
-
----
-### Victorian bushfire survivors say early preparation key to leaving safely
-
-*2026-12-28 18:21｜Tyrone Dalton and Andrew Mangelsdorf*
-
-Authorities have forecast a catastrophic fire day for Victoria today. These Victorians faced bushfires last summer and share what it was like to face a fire or leave their properties.
-
-標籤：Bushfires、House Fires、Public Emergencies
