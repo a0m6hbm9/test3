@@ -1,3 +1,29 @@
+### Hasina headed for Bangladesh crossing as bombs go off
+
+*2026-12-28 12:01*
+
+Bangladesh's ousted prime minister Sheikh Hasina landed in India's Kolkata on Monday and headed towards the bo...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883077_1_20261228115049.jpg&q=75"></div>
+
+Coaches gather in Kolkata to ferry Awami League supporters to the crossing at the border with Bangladesh. Photo: Reuters
+
+Bangladesh's ousted prime minister Sheikh Hasina landed in India's Kolkata on Monday and headed towards the border in a bid to return home after more than two years in exile, even as anti-Hasina protesters detonated crude bombs on the Bangladeshi side. The 79-year-old, who fled to India in August 2024 after a deadly student-led uprising toppled her government, plans to return via Benapole Land Port despite facing a death sentence in her home country. Hundreds of supporters of Hasina's banned Awami League party, many exiled since 2024, gathered before dawn in Kolkata, about 90km from the border, and set off in a convoy of more than a dozen vehicles towards the crossing. Government supporters protesting Hasina's return detonated three crude bombs on the Bangladeshi side of the border, according to a witness. The current Tarique Rahman-led Bangladesh government has called for India to formally extradite her and says she faces arrest if she enters the country. Rahman has called for an urgent meeting with other political parties in Dhaka ahead of Hasina's return, the prime minister's office said. Naziul Khan, 33, an Awami League member, flew in from Australia late on Sunday to join the gathering. "Our leader is facing capital punishment but still willing to go. There is no reason she should not be allowed to go," Khan said. Senior Awami League leader Hasan Mahmud said Hasina had left New Delhi and reached West Bengal, and was on her way to the border. Hasina dominated Bangladeshi politics for decades, serving as prime minister for about 20 years and her planned return threatens to fuel fresh unrest in Bangladesh, a country of 175 million people still grappling with political divisions and violence following her ouster. Since Hasina announced plans to return to Bangladesh, Awami League supporters have clashed with security forces in several parts of the country, resulting in nearly one dozen deaths. In the latest violence, a police sub-inspector was shot dead on Sunday during clashes with Awami League activists in the border district of Jashore. Bangladesh Railway has cancelled 27 train services across the country until the end of the month, citing security concerns. Indian and Bangladeshi authorities have tightened security along the border. Security personnel patrolled the Indian border town of Petrapole, where shops were ordered to close. Crossings at the Petrapole-Benapole border have been suspended for two days. (Reuters)
+
+
+---
+### Po Pin Chau no-show ban showing desired effect
+
+*2026-12-28 11:58*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883069_1_20261228105707.jpg&q=75"></div>
+
+Authorities say Po Pin Chau operations were smooth with the new arrangement. Photo courtesy of the Agriculture, Fisheries and Conservation Department
+
+A country parks officer said on Monday there were "significantly" fewer no-shows for reserved slots to hike along Sai Kung's Po Pin Chau trail, after rules were changed to ban these people from making further reservations for six months. It was the first sign that the Agriculture, Fisheries and Conservation Department's new mechanism to prevent people from hoarding the free slots was having the desired impact. A senior country parks officer of ranger services Aidia Chan told RTHK that the situation at Po Pin Chau was smooth after the arrangement took effect on Friday. She said the trail recorded an average of 1,400 daily visits from Friday to Sunday, with Sunday being the busiest day with 1,570 hikers turning up. "We have seen a significant drop in no-show figures," Chan said. "In the first phase of the reservation arrangement, the no-show rate was around 50 to 60 percent. "But over the past three days, the rate has clearly fallen to around 30 to 40 percent." Chan said authorities would continue to monitor the situation, adding that some people might not have shown up over the past weekend because of the cold weather. However, she said that people who decide not to visit the trail due to weather concerns would not be subject to the ban. The department attaches great importance to visitors' safety, Chan added, noting that officers would also be on site to remind visitors to be aware of weather conditions. Chan stressed the six-month ban was only levied to have a deterrent effect to prevent people from not showing up for no obvious reason. Looking ahead, she said reservations for New Year's Day and a day after that were full, she added. Meanwhile, New Territories South East lawmaker Christine Fong said the authorities could consider charging a booking fee of HK$100 to further prevent no-shows.
+
+
+---
 ### Three unis to be eligible under top-talent scheme
 
 *2026-12-28 11:25*
@@ -589,27 +615,3 @@ The nation will implement a more proactive and effective fiscal policy in 2027 a
 Pope Leo delivers the traditional Christmas Day speech from St Peter's Basilica. Photo: Reuters
 
 Pope Leo XIV prayed for civilian victims in Gaza, Sudan, Ukraine and conflicts around the world in his traditional Christmas blessing on Friday, calling for an end to the "darkness of humanity". The pope spoke in St Peter's Square as a two-day Christmas truce in Ukraine began to fray, with Moscow and Kyiv accusing each other of multiple violations. Speaking in front of a crowd of thousands, the pope said civilian victims in Ukraine were becoming "ever more numerous" and spoke of "insufficient humanitarian aid" in Gaza and the "seemingly endless war" in Sudan. At a Christmas mass earlier, the pope also spoke of the "increasingly complex and urgent" challenges of artificial intelligence and called for a more humane form of technological progress. In Bethlehem, the Palestinian town venerated as the birthplace of Jesus Christ, Jerusalem's Latin patriarch held mass in the Church of Saint Catherine where every pew was occupied and worshippers spilled into the aisles. The patriarch, Cardinal Pierbattista Pizzaballa, who days ago visited Palestinian Christians in war-ravaged Gaza, said "we live in a constant state of uncertainty, precariousness". "We don't know when the wars will end, what the future holds for our young people," he said. But, he insisted, "we can't let fear, exhaustion, and the wounds of the past years be the only thing that determine our future".
-
-
----
-### Evening News on TV32 - Dec 25
-
-*2026-12-25 20:37*
-
-Evening News on TV32 - Dec 25
-
-- John Lee vows stronger childcare support measures as he celebrates Christmas with local families. - Christmas cheer arrives for Hong Kong's hotels and restaurants. - China says the US should stop its threats of force against Cuba.
-
-
----
-### Hack on S Korean customs exposes 860k travellers' data
-
-*2026-12-25 18:55*
-
-South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration sy...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882848_1_20261225185556.jpg&q=75"></div>
-
-Experts have warned that AI agents capable of carrying out multi-stage cyberattacks with minimal human intervention are allowing hackers to strike faster and on a larger scale. Photo illustration: AFP
-
-South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers, exposing the personal data of an estimated 860,000 people. The suspected hack comes amid a wave of cyberattacks in South Korea in recent months, targeting banks and other financial firms, the state utility and the justice ministry. The Korea Customs Service said it detected abnormal access on Tuesday and immediately took emergency security measures to block it. It is still investigating the exact scale of the breach and how it occurred. The potentially exposed data includes names, dates of birth, the first three characters of passport numbers, customs declaration details, the number of accompanying family members and crew member status. The agency plans to notify everyone suspected to have been affected by the leak and seek a joint security inspection by South Korea's spy agency and cybersecurity agency. It did not identify any suspects or explain why it believed AI had been used in the attack. Experts have warned that AI agents capable of carrying out multi-stage cyberattacks with minimal human intervention are allowing hackers to strike faster and on a larger scale. (Reuters)

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-28T03:28:37+00:00</updated>
+  <updated>2026-12-28T04:26:26+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,65 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/singapore-charges-megaspeed-cloud-firm-nvidia-chip-smuggling/107540558</id>
+    <title>Singapore prosecutors charge Megaspeed in case linked to Nvidia chips</title>
+    <updated>2026-12-28T04:26:26+00:00</updated>
+    <content type="html"><![CDATA[<p>Singapore prosecutors charge cloud-computing firm Megaspeed, under investigation on suspicion of helping to smuggle advanced Nvidia chips into China, with two offences.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/singapore-charges-megaspeed-cloud-firm-nvidia-chip-smuggling/107540558"/>
+    <summary>Singapore prosecutors charge cloud-computing firm Megaspeed, under investigation on suspicion of helping to smuggle advanced Nvidia chips into China, with two offences.</summary>
+    <category term="Law, Crime and Justice"/>
+    <category term="Corporate Crimes"/>
+    <category term="Courts"/>
+    <published>2026-12-28T04:26:26+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/nans-early-learning-canberra-daycare-suspicious-fire/107540418</id>
+    <title>Canberra childcare centre 'heartbroken' after fire razes building</title>
+    <updated>2026-12-28T04:16:57+00:00</updated>
+    <author>
+      <name>Madeleine Rojahn</name>
+    </author>
+    <content type="html"><![CDATA[<p>Nan's Early Learning Centre says it will rebuild and return to operations as soon as possible, after the site was destroyed by a fire deemed suspicious by authorities.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/nans-early-learning-canberra-daycare-suspicious-fire/107540418"/>
+    <summary>Nan's Early Learning Centre says it will rebuild and return to operations as soon as possible, after the site was destroyed by a fire deemed suspicious by authorities.</summary>
+    <category term="Fires"/>
+    <category term="Child Care"/>
+    <published>2026-12-28T04:16:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/darwin-port-landbridge-legal-fight-washington-dc-albanese/107540248</id>
+    <title>Chinese company’s legal fight over Darwin port heads to Washington DC</title>
+    <updated>2026-12-28T04:09:01+00:00</updated>
+    <author>
+      <name>Matt Garrick</name>
+    </author>
+    <content type="html"><![CDATA[<p>A Chinese-company’s international legal challenge over the Port of Darwin could prove costly for Australian taxpayers, new documents reveal.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/darwin-port-landbridge-legal-fight-washington-dc-albanese/107540248"/>
+    <summary>A Chinese-company’s international legal challenge over the Port of Darwin could prove costly for Australian taxpayers, new documents reveal.</summary>
+    <category term="Trade"/>
+    <category term="Foreign Affairs"/>
+    <category term="Infrastructure"/>
+    <published>2026-12-28T04:09:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/sa-bushfire-risk-catastrophic-conditions-south-east-riverland/107540556</id>
+    <title>Breaking: Catastrophic fire conditions in SA a 'different beast', CFS warns</title>
+    <updated>2026-12-28T03:56:31+00:00</updated>
+    <content type="html"><![CDATA[<p>Catastrophic fire conditions are forecast for four of South Australia's districts tomorrow, with authorities warning of potentially "very significant" consequences to any breakouts and urging members of the public to rethink travel plans.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/sa-bushfire-risk-catastrophic-conditions-south-east-riverland/107540556"/>
+    <summary>Catastrophic fire conditions are forecast for four of South Australia's districts tomorrow, with authorities warning of potentially "very significant" consequences to any breakouts and urging members of the public to rethink travel plans.</summary>
+    <category term="Fires"/>
+    <category term="Public Emergencies"/>
+    <category term="Weather"/>
+    <category term="Bushfires"/>
+    <category term="Emergency Services"/>
+    <published>2026-12-28T03:56:31+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/beau-greaves-first-woman-to-reach-last-16-at-world-darts-titles/107540476</id>
     <title>Beau Greaves first woman to reach last 16 at world darts titles</title>
@@ -24,7 +83,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/experts-left-unsurprised-by-bunnings-cyber-attack-update/107540342</id>
-    <title>Cybersecurity experts unsurprised by Bunnings's latest update</title>
+    <title>Scale of Bunnings cyber attack will take a long time to understand, expert warns</title>
     <updated>2026-12-28T03:24:19+00:00</updated>
     <author>
       <name>Brianna Morris-Grant</name>
@@ -297,10 +356,10 @@
     <author>
       <name>Monty Jacka</name>
     </author>
-    <content type="html"><![CDATA[<p>Tribeca Loyal continues to lead the pack, closely followed by InfoTrack as the supermaxis head for Hobart.
+    <content type="html"><![CDATA[<p>Tribeca Loyal continues to lead the pack, closely followed by InfoTrack, as the supermaxis head for Hobart.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978"/>
-    <summary>Tribeca Loyal continues to lead the pack, closely followed by InfoTrack as the supermaxis head for Hobart.</summary>
+    <summary>Tribeca Loyal continues to lead the pack, closely followed by InfoTrack, as the supermaxis head for Hobart.</summary>
     <category term="Sailing"/>
     <published>2026-12-27T20:29:48+00:00</published>
   </entry>
@@ -315,68 +374,5 @@
     <category term="Foreign Affairs"/>
     <category term="Federal Government"/>
     <published>2026-12-27T20:09:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/gold-coast-police-officer-smashes-second-pull-up-world-record/107534518</id>
-    <title>Gold Coast police officer smashes second pull-up world record</title>
-    <updated>2026-12-27T19:42:56+00:00</updated>
-    <author>
-      <name>Danielle Mahe</name>
-    </author>
-    <content type="html"><![CDATA[<p>Jade Henderson has the record for the most pull-ups in 12 hours and is awaiting official confirmation of a 24-hour attempt that could be her third world record.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/gold-coast-police-officer-smashes-second-pull-up-world-record/107534518"/>
-    <summary>Jade Henderson has the record for the most pull-ups in 12 hours and is awaiting official confirmation of a 24-hour attempt that could be her third world record.</summary>
-    <category term="Sports Record"/>
-    <category term="Exercise and Fitness"/>
-    <published>2026-12-27T19:42:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/beehives-across-canberra-ravaged-by-varroa-mite/107503134</id>
-    <title>Beehives across Canberra ravaged by varroa mite</title>
-    <updated>2026-12-27T19:41:58+00:00</updated>
-    <author>
-      <name>Peter Lusted</name>
-    </author>
-    <content type="html"><![CDATA[<p>Experts say that despite efforts to slow the spread of the varroa mite, the number of bees in the ACT will continue to decrease over the next year or two.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/beehives-across-canberra-ravaged-by-varroa-mite/107503134"/>
-    <summary>Experts say that despite efforts to slow the spread of the varroa mite, the number of bees in the ACT will continue to decrease over the next year or two.</summary>
-    <category term="Beekeeping"/>
-    <category term="Environment"/>
-    <published>2026-12-27T19:41:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/insecure-funding-could-close-myrc-youth-hub-marrickville-sydney/107538120</id>
-    <title>Long-running Sydney youth hub forced to make 'heartbreaking' decision</title>
-    <updated>2026-12-27T19:24:32+00:00</updated>
-    <author>
-      <name>Nandini Dhir</name>
-    </author>
-    <content type="html"><![CDATA[<p>A youth hub that provides food, support and a safe space for many young people in Sydney's inner west is under threat due to insecure funding.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/insecure-funding-could-close-myrc-youth-hub-marrickville-sydney/107538120"/>
-    <summary>A youth hub that provides food, support and a safe space for many young people in Sydney's inner west is under threat due to insecure funding.</summary>
-    <category term="Young People"/>
-    <category term="Indigenous Australians"/>
-    <published>2026-12-27T19:24:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/scrubs-help-patients-communicate-symptoms-medical-needs/107511204</id>
-    <title>Symbol on scrubs help patients communicate symptoms and needs</title>
-    <updated>2026-12-27T19:19:33+00:00</updated>
-    <author>
-      <name>Natarsha Kallios</name>
-    </author>
-    <content type="html"><![CDATA[<p>Images and symbols are being put on medical scrubs to help patients with communication difficulties point to what symptoms and feelings they are experiencing.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/scrubs-help-patients-communicate-symptoms-medical-needs/107511204"/>
-    <summary>Images and symbols are being put on medical scrubs to help patients with communication difficulties point to what symptoms and feelings they are experiencing.</summary>
-    <category term="People With Disability"/>
-    <category term="Health"/>
-    <category term="Healthcare Facilities"/>
-    <category term="Medical Research"/>
-    <category term="Disabilities"/>
-    <published>2026-12-27T19:19:33+00:00</published>
   </entry>
 </feed>

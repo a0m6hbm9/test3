@@ -1,3 +1,33 @@
+### 新航酷航明年收紧充电宝限制 超过100瓦时一律禁带上机
+
+*2026-12-28 12:20｜黄佳琪*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe0c6201e1cf059bf5fff9dfdfd4351b93a4d38892e3a3aa8b1b8859c620319b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新航星期一（12月28日）在脸书发文说，根据国际航空运输协会规定，新航和旗下酷航将从2027年1月1日起，进一步收紧充电宝的携带限制。旅客须在登机前自行弃置超出规定数量或容量上限的充电宝。 （吴先邦摄）</em></p>
+
+明年1月1日起，搭乘 新加坡航空公司 和 酷航 航班的旅客，每人最多只能携带两个充电宝上机，且每个容量不得超过100瓦时（Wh）。
+
+新航星期一（12月28日）在脸书发文说，根据国际航空运输协会规定，新航和旗下酷航将从星期五（2027年1月1日）起，进一步收紧 充电宝 的携带限制。旅客须在登机前自行弃置超出规定数量或容量上限的充电宝。
+
+旅客仍不得将充电宝放入托运行李，也不得在飞行途中使用充电宝为电子设备充电，或为充电宝本身充电。充电宝须放在容易取出的位置，如前排座椅下方或座椅口袋内，不得放在座位上方的行李架内。
+
+自2025年以来，多地接连发生涉及充电宝或锂电池的机舱起火和冒烟事故，促使各国航空监管机构和航空公司陆续收紧相关规定。充电宝内的锂电池可能因过热或短路而起火，危及飞行安全。
+
+为降低机舱起火风险， 新加坡民航局 今年4月已规定，每名旅客 最多只能携带两个充电宝上机 。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F011bf2c4539d9db1bb2456433a7c8e2cf79a235a95a0401ccc5f44606ef4c09d&q=75"></div><p align="center"><em>又有充电宝引火患 环线列车内事主受伤其他乘客幸免</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F69f0a03201b2c69472d4c91e632be82da1989de59d9a8f0472eee0281d3524be&q=75"></div><p align="center"><em>搭飞机出国限带两个充电宝 一文看懂民航局新规定</em></p>
+
+根据现行规定，旅客可携带容量不超过100瓦时（约2万7000毫安时，mAh）的充电宝上机；容量超过100瓦时但不超过160瓦时的充电宝，须事先获得航空公司批准；超过160瓦时的则一律禁止携带。
+
+不过，新航和酷航明年起将不再批准旅客携带容量超过100瓦时的充电宝上机。
+
+民航局发言人今年4月受询时说，当局正与航空公司及业界伙伴协调落实相关措施，包括培训客服和安检人员，以及在机场显眼处张贴指引。
+
+標籤：新加坡航空公司、酷航、飞机、航空、国际航空运输协会、充电宝
+
+
+---
 ### 涉危险驾驶被警击毙 印度籍司机遗体已被亲属认领 预计运返印度
 
 *2026-12-28 10:45｜姚进顺*
@@ -422,61 +452,53 @@ FIDReC提醒金融机构，退款时应向客户清楚列明退款金额及所�
 
 
 ---
-### FIDReC调高审裁上限逾两年 350起索赔案超15万元
+### 大陆扩大赴港澳人才签注范围 六类人才有效期内可不限次数往返
 
-*2026-12-28｜傅丽云*
+*2026-12-28 12:08｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fda3b66ed9424303d85f9e34375dd2ef075cdf49ad71443d33d13b4f9c1012d8e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新加坡金融业争议调解中心（FIDReC）总裁蔡惠涵说，目前没有计划在短期内调高15万元的审裁索赔上限，但会继续密切关注索赔金额的变化趋势和消费者的需求，并对检讨上限持开放态度。 （萧紫薇摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
-理财顾问通过短信承诺投资保本，一名女子投入20万元购买基金，却在一年半后血本无归。她向金融业争议调解中心索赔，支付50元审裁费后，最终凭双方往来的手机短信，成功获赔15万元。
+中国大陆官方宣布，从星期一（12月28日）起，将往来港澳人才签注政策实施范围扩大至全国。符合条件的大陆六类人才可申请最长五年有效期的多次往来港澳签注，在签注有效期内不限次数往来港澳，每次停留不超过30天。
 
-金融业争议调解中心（Financial Industry Disputes Resolution Centre，简称FIDReC）自2024年7月起，将每起索赔的审裁上限从10万元提高至15万元，让消费者有机会通过审裁获得更高赔偿。
+据新华社报道，中国出入境管理局星期一公告，为便利大陆与港澳间人员往来，支持港澳经济社会发展、更好融入和服务国家发展大局，助力港澳打造国际高端人才集聚高地，在前期试点基础上，自星期一起，将往来港澳人才签注政策实施范围扩大至全国。
 
-FIDReC总裁蔡惠涵答复《联合早报》询问时说，从2024年7月1日至2026年11月30日，中心处理完毕的个案中，有666起索赔额超过10万元，其中超过一半（350起）的索赔额高于现行15万元的审裁上限。
+公告称，大陆居民中的杰出、科研、文教、卫健、法律和其他六类人才往来港澳开展交流活动，凭有关部门认定材料或符合要求的证明材料，可向工作地县级以上公安机关出入境管理机构申请有效期为五年、三年或一年的多次往来港澳人才签注，在签注有效期内可以不限次数往来港澳，在港澳每次停留不超过30天。
 
-在这666起个案中，有173起（约26%）是双方达成和解，或消费者接受审裁裁决。
+公告也提到，上述六类人才可以根据实际需要，单独或者同时申请办理往来香港人才签注和往来澳门人才签注。
 
-FIDReC提供免费调解服务，个人申请审裁则须为每起索赔缴付50元审裁费，另加消费税。
+网媒“香港01”报道，大陆自2023年2月起在大湾区大陆城市试点实施往来港澳人才签注，在2024年5月扩至北京及上海。2025年11月起扩大至长三角、京津冀地区，以及大陆所有自由贸易试验区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb3f9c1a4c49c081bc36312058352093b810df80e3419ebe7c03319b8d136e6ee&q=75"></div><p align="center"><em>社区医院未必符合保单定义 男子住院50天索取津贴遭拒</em></p>
+在河套深港科技创新合作区科研院所、科技企业等机构工作的大陆人才，经深圳园区管理部门备案后也可获签发三年人才签注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e751d3284b19ab1d769d620ef9324478fb62490b699e7e951960a109c050c2b&q=75"></div><p align="center"><em>金融业索偿案创新高 诈骗索偿中位数5000元 投诉者过半51岁以上</em></p>
+標籤：香港、澳门、人才、签证
 
-15万元的索赔上限只适用于审裁，调解不设金额上限。索赔额超过15万元的消费者若调解不成，可同意将索赔额限制在15万元以内，进入审裁程序。金融机构若同意，中心也可审裁索赔额超过15万元的个案。
 
-不过，消费者若同意降低索赔额，并接受对自己有利的审裁裁决，就不能再通过法庭或其他途径追讨超出上限的款项。
+---
+### 疑涉贪办公室被搜 国民党立委郑正钤下午质询后到案
 
-至于是否进一步提高上限，蔡惠涵说：“我们目前没有计划在短期内调高15万元的审裁索赔上限，但会继续密切关注索赔金额的变化趋势和消费者的需求，并对检讨上限持开放态度。”
+*2026-12-28 12:01｜联合早报*
 
-根据FIDReC在2025／26财政年报中披露的投资纠纷个案，40岁出头的美玲在一次华社活动上认识理财顾问佩雯（两人均为化名），随后加入对方设立的投资信息交流群组。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
-美玲私下联系佩雯，说明自己约三年后须动用积蓄，希望找到类似定期存款、但回报稍高的稳健投资。
+新北地检署疑以涉贪嫌疑，星期一（12月28日）上午分六路搜索国民党立委郑正钤办公室等处所，预计带回包括郑正钤在内的六人，郑正钤称将在下午质询后到案。
 
-佩雯推荐一只基金，称每年可取得6.3%的固定回报。美玲追问本金和回报是否有保证，佩雯通过短信回复：“是的，保证本金。”
+综合台湾中时新闻网、《自由时报》和ETtoday新闻云等报道，新北地检署星期一上午指挥法务部调查局台北市调查处侦办案件，搜索郑正钤办公室，但针对案情未说明，仅表示待搜索结束后，会视情况对外说明。
 
-美玲隔天便投入20万元。约一年半后，她接获通知，得知基金投资失败，无法收回投资款，遂向FIDReC申诉，向佩雯任职的金融机构索赔。
+据悉，检调兵分六路搜索，预计将带回包括郑正钤在内的六人，但郑正钤向前来搜索的调查官称目前仍在立法院开会，要等他下午质询完毕才愿意跟调查官离开，全案朝贪污治罪条例侦办中。
 
-双方调解不成，案件进入审裁程序。审裁员审阅两人的往来短信后认为，美玲是在佩雯明确承诺保本后才决定投资，金融机构不能仅以美玲已签署相关文件为由免除责任。
+郑正钤位于新竹市东区公园里的服务处星期一上午也遭到搜索，服务处主任谢国泰出现在服务处，只见办案人进进出出，不时操作影印机或拿起文件。
 
-审裁员最终裁定美玲的索赔成立，她已收到15万元赔款。
+郑正钤新竹服务处表示，目前正进一步了解相关情况，对于检调搜索原因及相关细节尚未完全掌握，待确认相关信息后，将适时对外说明。
 
-FIDReC在2025／26财政年共接获5344起索偿案，同比增加23%，创中心成立21年来新高。
+立法院长韩国瑜办公室称，有关检调星期一上午搜索立委研究室，院方依法及依循往例配合办理，基于侦查不公开原则，并不清楚详细案情。
 
-中心指出，个案经理留意到，消费者因不满所购买的商品或服务而要求银行拒付（chargeback，也称退单）所引发的纠纷有增加趋势，但目前没有详细统计数据。
+郑正钤去年6月曾被“新竹双罢”发言人林志洁等人告发，指控他涉嫌接受中国大陆资金投入选举、泄露政府信息及浮报助理费等，高等检察署、台北地检署当时均已分案侦办，并将郑正钤列为他字案被告。
 
-年报披露，内容创作者杰基（化名）在10个月内，多次向同一家商家购买数码工具和学习资料，希望提高网上平台的互动率。由于使用效果不如预期，他向商家要求退款不果，转而向发卡银行申请拒付。
+郑正钤办公室当时否认有陆资介入，并表示将对散播不实信息者依法追究责任。至于新北地检署这次发动搜索是否涉及上述案件，或另有其他案情，目前尚未明朗。
 
-尽管相关交易已超过一般申请拒付的期限，银行仍酌情代他提出申请，但商家提供证据，证明产品和服务已交付并使用，拒绝退款。
+国民党立法院党团书记长许宇甄表示，党团一贯的主张，司法应该公正、毋枉毋纵，也希望司法能够依据事证办理，必须有事证才能继续侦办，所以在还没有任何事证之前，本就应该依据无罪推定的原则。
 
-杰基随后向FIDReC申诉，认为银行应调查商家提供的产品和服务是否令人满意。
-
-调解期间，银行提出可付费通过信用卡组织的争议处理机制进一步申诉，但杰基拒绝，选择进入审裁程序。
-
-审裁员最终驳回他的索赔，指出中心审查的是银行处理交易纠纷时有无失当，而非商家提供的产品和服务是否符合消费者的期望。银行作为付款中介，无须调查商家的业务运作，也无须评断产品和服务的质量。
-
-FIDReC提醒，拒付申请须按信用卡组织的规则处理，每起申请都须根据具体情况和证据审查。消费者过去成功申请拒付，不代表日后类似申请也会获批。
-
-標籤：金融业、索赔、消费、投资、投资理财
+標籤：台湾政治、中国国民党、台湾立法院
 
 
 ---
@@ -512,7 +534,7 @@ FIDReC提醒，拒付申请须按信用卡组织的规则处理，每起申请�
 
 徐红星2014年任武汉大学物理科学与技术学院教授、副院长，武汉大学高等研究院副院长；2016年任武汉大学物理科学与技术学院院长。2017年11月，他当选中国科学院院士。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4d21f909a42d306640f2372db1c7377e2e3f104ac5f3078d891c41a3bf904192?w=800&ssl=1&quality=75"></div><p align="center"><em>中科院官网再撤下两名院士简历</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4d21f909a42d306640f2372db1c7377e2e3f104ac5f3078d891c41a3bf904192&q=75"></div><p align="center"><em>中科院官网再撤下两名院士简历</em></p>
 
 据澎湃新闻报道，此后，徐红星先后兼任武汉量子技术研究院院长、武汉产业创新发展研究院（武创院）医疗与物理研究所首席科学家兼所长，以及华东师范大学精密光谱科学与技术国家重点实验室学术委员会主任。2022年12月，徐红星受聘出任河南省科学院院长。
 
@@ -540,7 +562,7 @@ FIDReC提醒，拒付申请须按信用卡组织的规则处理，每起申请�
 
 美国总统特朗普星期天改口称不会签署针对中国的晶片出口管制法案，距其此前表态将签署仅隔数日。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4f42f304603e8fe0c28e7b4eb3514272a9ec78d51c4f6b1852a27a3741ee7ef3?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普改口称不签署晶片出口管制法案 警告或引爆第三次世界大战</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f42f304603e8fe0c28e7b4eb3514272a9ec78d51c4f6b1852a27a3741ee7ef3&q=75"></div><p align="center"><em>特朗普改口称不签署晶片出口管制法案 警告或引爆第三次世界大战</em></p>
 
 据美国新闻网站Axios披露，白宫在假期期间以特朗普名义向国会共和党议员发出讯息，警告限制晶片出口的立法可能引发第三次世界大战，甚至称中国大陆进攻台湾已变得“不可避免”。
 
@@ -554,7 +576,7 @@ FIDReC提醒，拒付申请须按信用卡组织的规则处理，每起申请�
 
 *2026-12-28 10:54｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a8eb8077a532a1c3bc9c0e07d7b8adb608a9a3bda1258ee61bac17f6089d7f3b?w=800&ssl=1&quality=75"></div><p align="center"><em>海南省长刘小明（中）星期天（12月27日）督导海口南北通物流园安全隐患整改整治工作，提出要查清谁在通风报信、谁在充当“内应”，严肃处理公职人员违纪违法问题。 （海南日报微信公众号）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa8eb8077a532a1c3bc9c0e07d7b8adb608a9a3bda1258ee61bac17f6089d7f3b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>海南省长刘小明（中）星期天（12月27日）督导海口南北通物流园安全隐患整改整治工作，提出要查清谁在通风报信、谁在充当“内应”，严肃处理公职人员违纪违法问题。 （海南日报微信公众号）</em></p>
 
 海南省长刘小明在督导海口南北通物流园安全隐患整改整治工作时，提出要查清谁在通风报信、谁在充当“内应”，严肃处理公职人员违纪违法问题。
 
@@ -718,63 +740,59 @@ IT之家报道，中国播客基础设施平台声湃（WavPub）、蚂蚁集团
 
 
 ---
-### 梁杰财母亲已知儿子死讯
+### 美国法院暂阻特朗普政府在原住民土地建边境墙
 
-*2026-12-28 08:44｜联合早报*
+*2026-12-28 12:27｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F09c8d90c57684b6aeb18d953c160bfdd5d79f2f3515fd2b5246e91412ec3c1f9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国广东厨师梁杰财遗体告别仪式当地时间12月18日在美国纽约市布鲁克林区举行。除亲友外，大批民众也专程前往送别。 （中新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F738ee9aa126a1e3d6ae03f8691abf4aeb347e0ba37e1469a9b1e8286727a97c4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月7日，美国亚利桑那州靠近美墨边境的托霍诺奥德姆部落领地内，部落领袖为阻止施工车辆进入，将一道大门上锁。 （路透社）</em></p>
 
-中国广东厨师梁杰财11月25日在美国纽约下班回家途中，在地铁上被三名青少年人袭击，12月4日伤重身亡。梁杰财的家属星期天（12月27日）上午飞抵广州，返回家乡将他的死讯告知其75岁母亲。
+美国联邦上诉法院下令，暂时禁止特朗普政府在美国西南部的原住民土地上动工兴建美墨边境墙。
 
-综合红星新闻、新民周刊等报道，梁杰财老家广东恩平圣堂镇的村民称，他的家属星期天上午9时30分抵达后，就前往看望他的母亲，“老人家今天刚得知儿子离世消息，来了很多人，但我们没有进去看，不知道是何种方式告诉老人家的。”
+路透社报道，美国哥伦比亚特区巡回上诉法院三名法官组成的合议庭星期六（12月26日）以二比一的表决结果作出这项决定。
 
-据报道，梁杰财老家如往常一样平静，鲜有人走动。村口一名老人星期天上午看到梁杰财家属一行七人抵达老家，随后将他的母亲接走离开老屋。
+根据法院命令，在法院审议紧急禁令申请期间，特朗普政府不得穿越或占用托霍诺奥德姆部落（Tohono O’odham Nation）位于罗斯福保留地（Roosevelt Reservation）以外的土地。
 
-一名村干部称，梁杰财家属安抚工作目前正稳步推进，他的老母亲已于星期天上午获悉梁杰财离世消息。村里也已统一告知村民，尽量不对外透露梁杰财一家的情况，以切实保护好他的家人。
+这项裁决是托霍诺奥德姆部落半年前展开法律行动以来取得的初步胜利。这个部落试图阻止联邦政府使用部落声称拥有主权的土地。
 
-梁杰财家属一行七人从纽约搭乘的班机星期天凌晨3时50分降落在广州白云机场。他们随后低调离开。
+托霍诺奥德姆部落一直反对特朗普政府在亚利桑那州索诺拉沙漠一段与墨西哥接壤的边境地带筑墙。这片地区称为罗斯福保留地。下级法院今年8月驳回了部落的诉求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84e06b4417f5dcd915252a5bc3801f704e227120d441fb4b8b290731d71d113b&q=75"></div><p align="center"><em>梁杰财家属将返华 告知梁母儿子死讯</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e63ccf88f83c4a9e7ee077e4a7b4a0a7a64015155919a62279ffae31c9da509&q=75"></div><p align="center"><em>美墨边境墙预计2027年末竣工</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Facaeb89dfa0824567aae54efa60143785aee48aabe33a8f334855609063ff275&q=75"></div><p align="center"><em>梁杰财家人飞抵广州 将返乡告知梁母噩耗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc681be0a24fae66a09e93f9177de3599167848b47347a6fa0396324a15b2be38&q=75"></div><p align="center"><em>美国跨党派强烈反对 得州国家公园边境建设项目暂停</em></p>
 
-梁杰财家属代理律师莫虎称，抵达广州后，梁杰财的表弟吴继明将与家人一同前往广东恩平送去梁杰财的牌位，并向梁杰财母亲告知他上月离世消息。
+支持颁布禁令的两名法官皮拉德（Cornelia Pillard）和米利特（Patricia Millett）均由美国前总统奥巴马任命，反对颁布禁令的法官卡萨斯（Gregory Katsas）则由特朗普任命。
 
-另据极目新闻报道，吴继明星期天深夜发文追念梁杰才时说，“表哥啊，我们竟以这样的方式‘荣归故里’。”
+特朗普长期以来将沿美墨边境兴建或加固屏障，视为他大规模收紧移民政策的标志性举措之一。不过，他试图将筑墙工程延伸至国家公园和原住民部落土地的做法，遭到强烈反对。
 
-吴继明写道：“表哥啊，我们回来了。回到了我们熟悉的故乡，回到了你日夜挂念的妈妈身边……”
-
-他回忆往年，身为厨师的梁杰财在节日时往往正忙碌，家人总延后聚餐等他下班，他是家里不可或缺的一员。如今，属于他们家的节日团聚，停留在感恩节前夕。
-
-吴继明向所有坚守灶台、成全他人团圆的厨师群体致敬，他说，表哥也曾是他们中的一员，而今年，表哥“休息了”。
-
-標籤：纽约、广东、美国、中国
+標籤：特朗普政府、美国、特朗普、美墨边境
 
 
 ---
-### 京沪高铁今起一站直达 最快仅需4小时零8分
+### AI教父警告：失控风险下人类恐迎“极其暗淡未来”
 
-*2026-12-28 08:43｜联合早报*
+*2026-12-28 12:07｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0f0e7c4eadb0f2e50d9baedf3e4f300a4f4e4f3c7e83b9234c3fd8518b025b7f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国全国铁路12月28日零时起实行2027年第一季度列车运行图。图为12月25日，中国铁路上海局集团有限公司上海机辆段‌高铁司机在模拟驾驶平台上进行途中标准化作业练习，为新图实施做准备。 （中新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb176d86875fd4292f12b1c5e30deda884c12e41782ce4c58acaa297047becc67%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>有“AI教父”之称的欣顿重申，或需类似1986年切尔诺贝利核灾难的事故，才能唤醒世人。图为2026年11月13日，欣顿在爱尔兰都柏林出席欧洲理事会非正式会议。 （路透社档案照片）</em></p>
 
-中国客流量最大的高铁线路之一京沪高铁，星期一（12月28日）起首次开行一站直达列车，北京至上海最快仅需4小时零8分。
+人工智能（AI）先驱、2024年诺贝尔物理学奖得主欣顿警告，若不设法管控AI，人类恐将走向“极其暗淡的未来”。
 
-据央视新闻报道，中国全国铁路星期一零时起实行2027年第一季度列车运行图。新运行图实施后，京沪间首次开行一站直达高铁动车组列车四列。
+欣顿（Geoffrey Hinton）日前做客题为《AI：希望与危机》（AI: The Promise & the Peril）的《本周》（This Week）特别节目。有“AI教父”之称的欣顿指出，除了已显现的网络攻击、潜在AI设计的生物病毒和大规模失业外，一旦AI超越人类智力，甚至可能反过来接管人类。
 
-星期一上午9时20分，G3次复兴号智能动车组将从北京南站始发，中途一站不停，直达上海虹桥站，全程4小时08分。
+欣顿直言，就目前而言，AI的发展方式并未激励它“把我们留下来”。谈到“美好的未来”，他说AI除了已是全球处理无数事务的得力工具外，还将革新医疗与教育。
 
-G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组设计，总定员1347人，最高运行时速350公里。
+欣顿强调，人类史上首次能创造智能设计的造物，而非进化产物。“我们应当认真思考想造出什么，不能只让这沦为大型科技公司赚快钱的竞争。”
 
-此次调图后，京沪高铁列车将全部采用复兴号动车组担当并按时速350公里高标运行，平均旅行速度提升3.6%，
+谈及应对方法，欣顿坦言并无一劳永逸的解决方法。他指出，AI与气候变化不同，涉及的风险更为多元，须对症下药。他主张仿效美国食品药品监督管理局（FDA）审批新药的做法，由企业先行举证AI“利大于弊”方可推向市场，但大型科技公司对此颇为抗拒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe547a6702dd057d706d245218a0ddf9777376c6652820b3d82c8d60d0223b9b3&q=75"></div><p align="center"><em>京沪高铁再提速 列车将全部按时速350公里运行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc13053da61d311b56d8512d371de67266a30cc808d033303a76e83847ab104bf&q=75"></div><p align="center"><em>安全医疗建议一经反问八成失守 AI聊天机器人“迎合倾向”在医疗领域变得危险</em></p>
 
-京沪高铁共安排开行628列列车，其中停站少、旅时短的大站快车141列，较调整前增加52列。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ce58312eb18bf199b7499faa7bd12c3665f4a0f04b2955d7187b550456c4dea&q=75"></div><p align="center"><em>谷歌加强防护 防止Gemini破解加密系统</em></p>
 
-京沪高速铁路连接京津冀（北京、天津、河北）和长江三角洲两大经济区，区域经济增长快，人口密度大，城市化程度高，具有良好的客流基础。
+被问及政界何时警觉时，他重申，或需类似1986年切尔诺贝利核灾难的AI事故，才能唤醒世人。
 
-另据央视新闻报道，香港西九龙与上海虹桥之间的高铁列车运行时间也进一步缩短，两地之间最快仅需8小时16分。
+美国国会两党已提出多项AI监管法案，参议员桑德斯呼吁将AI列为“国家紧急状态”，尽快暂停先进AI研发并禁止超级智能。总统特朗普则淡化放缓步伐的必要性，强调“谁在AI上赢了，谁就赢了”，凸显华盛顿在监管与竞逐之间的两难。
+
+標籤：人工智能、诺贝尔物理学奖、风险
 
 
 ---
@@ -782,7 +800,7 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 *2026-12-28 11:35｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4abc523e09715ed3485bd740994c4e4261984b43f40598eced9d99306c74f6b1?w=800&ssl=1&quality=75"></div><p align="center"><em>12月26日，芬兰国防军凯努旅的义务兵在芬兰中部哈武卡马基地区的封锁区外站岗。芬兰空军三天前在这一带击落一枚俄罗斯巡航导弹。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4abc523e09715ed3485bd740994c4e4261984b43f40598eced9d99306c74f6b1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月26日，芬兰国防军凯努旅的义务兵在芬兰中部哈武卡马基地区的封锁区外站岗。芬兰空军三天前在这一带击落一枚俄罗斯巡航导弹。 （法新社）</em></p>
 
 芬兰当局证实，日前闯入芬兰领空并遭空军击落的不明飞行物，是一枚载有炸药的俄罗斯Kh-101巡航导弹。
 
@@ -794,7 +812,7 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 芬兰空军星期三（23日）击落这个不明飞行物后，引发强烈外交反响。北约、欧盟和欧洲盟友纷纷谴责俄罗斯，芬兰也召见俄罗斯驻芬大使，要求俄方作出解释。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/093fc29fd2c1d6449686e6d34afc43ac3780966ec338be9d8ed19af23a59fe7a?w=800&ssl=1&quality=75"></div><p align="center"><em>疑似俄无人机侵入波兰领空坠毁 波军指或受乌军电子干扰</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F093fc29fd2c1d6449686e6d34afc43ac3780966ec338be9d8ed19af23a59fe7a&q=75"></div><p align="center"><em>疑似俄无人机侵入波兰领空坠毁 波军指或受乌军电子干扰</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be&q=35"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
 
@@ -814,19 +832,35 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 *2026-12-28 11:08｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a6d1aec3d864ef4158c656d0a72c7646447ad7dd7af6a20ea3307c64cd19c564?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa6d1aec3d864ef4158c656d0a72c7646447ad7dd7af6a20ea3307c64cd19c564%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>2016年7月27日，涉嫌在残障人士安养院持刀行凶的植松圣（Satoshi Uematsu）坐在警车内，离开日本神奈川县相模原市的一所警署，被押送至检察机关。 （美联社档案照片）</em></p>
 
-2016年7月27日，涉嫌在残障人士安养院持刀行凶的植松圣（Satoshi Uematsu）坐在警车内，离开日本神奈川县相模原市的一所警署，被押送至检察机关。 （美联社档案照片）
-
-日本对两名死囚执行绞刑，其中一人是2016年在一家安养院持刀杀害19名残障人士的植松圣。
+日本对两名死囚执行绞刑，其中一人是2016年在一家安养院持刀杀害19名残障人士的植松圣（Satoshi Uematsu）。
 
 法新社报道，日本法务部长山下贵司星期一（12月28日）在记者会上说：“经过最审慎的考虑后，我下令对这两人执行死刑。”
 
-另据日本时事通信社报道，这是日本自今年8月以来首次执行死刑，也是高市早苗内阁去年上台以来的第二次。
+这是日本自今年8月以来首次执行死刑，也是高市早苗内阁去年上台以来的第二次。
 
-现年36岁的植松圣（Satoshi Uematsu）曾是这家安养院的职员。他从未否认自己涉及这起命案，但他的律师辩称，他患有与吸食大麻有关的“精神障碍”。
+现年36岁的植松圣曾在东京西南部相模原市的涉案安养院工作。这起案件是日本死亡人数最多的大规模杀人案之一。植松圣抱持残障人士会给人带来不幸的歧视性观念，也是这起案件震惊日本社会的原因之一。
 
-另一名被处决的死囚是因抢劫杀人罪被判处死刑的西山省三（Shozo Nishiyama）。
+山下贵司说：“那些突然被夺去生命的受害者所经历的痛苦、恐惧和煎熬，是无法估量的。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F63e8eb20bd5e55787e41e72dcf96192d5e748f7572aa3f440f80a0de255304e0&q=75"></div><p align="center"><em>八年前诱杀九人 日本网络杀人魔正法</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F327d6ccaf8a5018ba988be9a27dcecfa2b47bbbfa492a8cd3876e9ee401d5bc3&q=75"></div><p align="center"><em>冤狱半世纪 日本死囚重审无罪</em></p>
+
+“遇难者家属以及那些将至亲托付给这家安养院的人所承受的悲痛，令人难以想象。”
+
+植松圣从未否认自己涉及这起命案，但他的律师辩称，他患有与吸食大麻有关的“精神障碍”。
+
+另一名被处决的死囚西山省三（Shozo Nishiyama）曾因抢劫杀人罪服刑，1992年在假释期间再度犯下同类罪行。
+
+山下贵司说，西山省三因欠下巨额赌债，出于“极度自私的动机”，与他人合谋勒死一名独居老人，犯罪情节尤其恶劣。
+
+日本和美国是七国集团（G7）中仅有的两个保留死刑的国家。日本民众普遍支持死刑，政府2024年的一项调查显示，83%的受访者认为死刑“无可避免”。
+
+日本通常以绞刑执行死刑，死囚往往到行刑当天清晨才获通知。
+
+日本上一次执行死刑是在今年8月，一名男子因2009年在大阪一家弹珠机店纵火，造成五人死亡而被处以绞刑。
 
 標籤：日本、死刑
 
@@ -836,7 +870,7 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 *2026-12-28 10:46｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b5b98ce7aaa40641c177084b51817541647a1cdc52c1fbdefba610bcc87ca4a4?w=800&ssl=1&quality=75"></div><p align="center"><em>三星电子是韩国在网络安全方面投入最多的企业。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb5b98ce7aaa40641c177084b51817541647a1cdc52c1fbdefba610bcc87ca4a4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>三星电子是韩国在网络安全方面投入最多的企业。 （路透社）</em></p>
 
 韩国一名国会议员透露，黑客通过入侵三星电子一家供应商的系统，攻破这家晶片制造商的云端系统，导致员工个人资料外泄。
 
@@ -862,7 +896,7 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 *2026-12-28 10:39｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/859fc088613cdc6f977d8804dc72266b1cc644c1cb8ed3e70899e4cc92cea910?w=800&ssl=1&quality=75"></div><p align="center"><em>老龄化与劳动力萎缩加剧，越来越多日本年长者在65岁后重新求职，以补充养老金或维持社会联系。 （彭博社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F859fc088613cdc6f977d8804dc72266b1cc644c1cb8ed3e70899e4cc92cea910%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>老龄化与劳动力萎缩加剧，越来越多日本年长者在65岁后重新求职，以补充养老金或维持社会联系。 （彭博社档案照片）</em></p>
 
 全球老龄化最快的国家之一日本，正把“退而不休”变成社会常态。
 
@@ -874,9 +908,9 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 近年劳动市场改革鼓励企业延后或废除强制退休制，并提供弹性岗位或降阶转任通道。丰田汽车（Toyota）便在2024年将返聘年龄上限延至70岁，以传承制造经验。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ee8c88afc7792031011c8ba3ce716f3d434a3817860c633a8963a4a7ad210e5e?w=800&ssl=1&quality=75"></div><p align="center"><em>一点一滴守护晚年 银发经济释放红利</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fee8c88afc7792031011c8ba3ce716f3d434a3817860c633a8963a4a7ad210e5e&q=75"></div><p align="center"><em>一点一滴守护晚年 银发经济释放红利</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f80a599a54ef6200c89ca13087e85d0df10a9cc427ba3c20775bf622410c78c1?w=800&ssl=1&quality=75"></div><p align="center"><em>日本有百万银发族加入护工行列</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff80a599a54ef6200c89ca13087e85d0df10a9cc427ba3c20775bf622410c78c1&q=75"></div><p align="center"><em>日本有百万银发族加入护工行列</em></p>
 
 对部分年长者而言，再就业源于现实压力。年轻时从事低薪或非正规工种者，年领养老金常不足2万美元，须靠储蓄或家人接济。但对积蓄充裕者来说，工作同样具吸引力。
 
@@ -894,7 +928,7 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 *2026-12-28 10:33｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fec18a67606cb1033f757085698c8d0e055c2cb0556e7386e05c39d73c1118ce?w=800&ssl=1&quality=75"></div><p align="center"><em>12月27日，孟加拉伊斯兰大会党成员和支持者在首都达卡街头高喊口号，抗议流亡印度的前总理哈西娜计划回国。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffec18a67606cb1033f757085698c8d0e055c2cb0556e7386e05c39d73c1118ce%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月27日，孟加拉伊斯兰大会党成员和支持者在首都达卡街头高喊口号，抗议流亡印度的前总理哈西娜计划回国。 （法新社）</em></p>
 
 孟加拉流亡前总理哈西娜已动身前往印度与孟加拉边境，准备回国。孟加拉政府此前已下令调派军队进驻边境地区，并表明她一旦入境将立即被捕。
 
@@ -906,9 +940,9 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 警方说，人民联盟支持者星期天在杰索尔走上街头，投掷汽油弹并开枪。一名警员在冲突中遭枪杀。孟加拉内政部长艾哈迈德指人民联盟成员干案，人民联盟否认指控。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aeda312ae655b9f6995de6b0019678a5146daf0deeb5a3b6901aff35f9d51356?w=800&ssl=1&quality=75"></div><p align="center"><em>孟加拉流亡前总理哈西娜重申将回国 政府斥政治作秀</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faeda312ae655b9f6995de6b0019678a5146daf0deeb5a3b6901aff35f9d51356&q=75"></div><p align="center"><em>孟加拉流亡前总理哈西娜重申将回国 政府斥政治作秀</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/edf2c7eb8ebf2784600cce64d91182081551481a63f25f9ff73643323a38f588?w=800&ssl=1&quality=75"></div><p align="center"><em>前总理拟12月回国 孟加拉部署安保人员应对动荡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fedf2c7eb8ebf2784600cce64d91182081551481a63f25f9ff73643323a38f588&q=75"></div><p align="center"><em>前总理拟12月回国 孟加拉部署安保人员应对动荡</em></p>
 
 艾哈迈德当天也下令警方、边防卫队和其他执法机构全面动员，平息骚乱，并阻止哈西娜及其他流亡印度的人民联盟领袖入境。
 
@@ -938,7 +972,7 @@ G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组
 
 *2026-12-28 10:04｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fca858fad0fa8c5104030cf0b8ac53032052f4fb2eeb559375a8cb83a172a2f8?w=800&ssl=1&quality=75"></div><p align="center"><em>Mistral AI今年9月宣布完成新一轮30亿欧元融资，估值达210亿欧元。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffca858fad0fa8c5104030cf0b8ac53032052f4fb2eeb559375a8cb83a172a2f8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>Mistral AI今年9月宣布完成新一轮30亿欧元融资，估值达210亿欧元。 （路透社）</em></p>
 
 法国人工智能（AI）初创公司Mistral AI透露，公司上月遭网络攻击，部分用于测试新模型的“沙盒”受影响，事件在数小时内得到控制。
 
@@ -952,7 +986,7 @@ Mistral在电邮声明中说：“我们已与有关当局展开独立调查，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F448294ce5af77e1972d62e246286059dd6dcedf616fa04e501fc233fad88a630&q=75"></div><p align="center"><em>亚洲银行假期期间 高度警惕网络攻击</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a410602e5f536d83e0d1e913eab9634b6adeb42f12ee21104255dfc4361c2fd?w=800&ssl=1&quality=75"></div><p align="center"><em>美媒揭朝鲜黑客借助AI行窃 逾1400人受害</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a410602e5f536d83e0d1e913eab9634b6adeb42f12ee21104255dfc4361c2fd&q=75"></div><p align="center"><em>美媒揭朝鲜黑客借助AI行窃 逾1400人受害</em></p>
 
 法国内政部12月24日说，手机管理系统遭网络攻击。 法国税务部门今年早些时候也遭网袭 ，导致数十万名纳税人的个人资料外泄，包括应税收入。
 
@@ -972,7 +1006,7 @@ Mistral在电邮声明中说：“我们已与有关当局展开独立调查，�
 
 *2026-12-28 09:55｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c7b9ea0b28c29c0a597e84222aff4174e4caa2a228aace839673154163d5f2c8?w=800&ssl=1&quality=75"></div><p align="center"><em>深陷丑闻的日本教育部长关芳弘（图）已在星期一向首相高市早苗递交辞呈。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc7b9ea0b28c29c0a597e84222aff4174e4caa2a228aace839673154163d5f2c8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>深陷丑闻的日本教育部长关芳弘（图）已在星期一向首相高市早苗递交辞呈。 （路透社档案照片）</em></p>
 
 日本深陷丑闻的教育部长关芳弘向首相高市早苗递交辞呈并获受理，成为高市执政一年来第二名去职的内阁部长。
 
@@ -984,9 +1018,9 @@ Mistral在电邮声明中说：“我们已与有关当局展开独立调查，�
 
 去年10月，高市内阁的农业部长梁和夫已因涉选举法争议及失言风波辞职。国防部长小泉进次郎也因处理一名年轻军官的死讯受压，该军官据称休假期间在所谓“私人训练课程”中遭虐待。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/21035b8b7a09e3097da116a7bc746c35efd6fd0ef85b450238eaf98f66521a2b?w=800&ssl=1&quality=75"></div><p align="center"><em>参院委员会否决高市减税法案 执政党延长国会会期图挽局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F21035b8b7a09e3097da116a7bc746c35efd6fd0ef85b450238eaf98f66521a2b&q=75"></div><p align="center"><em>参院委员会否决高市减税法案 执政党延长国会会期图挽局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/51a73ab283b6c249e1b24c76873bcf37ebf873435ed488169e9b354f7a6fc31a?w=800&ssl=1&quality=75"></div><p align="center"><em>高市内阁再陷丑闻 在野党要求文科大臣辞职</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51a73ab283b6c249e1b24c76873bcf37ebf873435ed488169e9b354f7a6fc31a&q=75"></div><p align="center"><em>高市内阁再陷丑闻 在野党要求文科大臣辞职</em></p>
 
 不过，阁僚接连爆出争议，迄今对高市民望的打击有限，其政府仍维持相对较高的公众支持度。
 
@@ -998,7 +1032,7 @@ Mistral在电邮声明中说：“我们已与有关当局展开独立调查，�
 
 *2026-12-28 09:38｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9ec145ef7cd8d7ad958394b80383d36f5d794d759f65b6f2056e14426dffdcc5?w=800&ssl=1&quality=75"></div><p align="center"><em>日本国防部长小泉进次郎因军官命案与防卫费谈判失利受挫，接班光环面临考验。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ec145ef7cd8d7ad958394b80383d36f5d794d759f65b6f2056e14426dffdcc5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日本国防部长小泉进次郎因军官命案与防卫费谈判失利受挫，接班光环面临考验。 （路透社档案照片）</em></p>
 
 日本国防部长小泉进次郎正承受执政以来的严峻考验。陆上自卫队一名三等陆尉死亡案引发震荡，他的危机管理能力备受质疑，“未来首相候选人”的光环也随之褪色。
 
@@ -1010,9 +1044,9 @@ Mistral在电邮声明中说：“我们已与有关当局展开独立调查，�
 
 在国会答辩时，小泉称当时正值修订三份安保文件与救灾等多线并行。党内却批评他未掌握汇报链与轻重，导致初期应对迟缓。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/de19cdbb1a5c7365b4db3ae753268f489ebbc0d701f8f77de31a099bc0f2a9e2?w=800&ssl=1&quality=75"></div><p align="center"><em>陆上自卫官私训身亡隐瞒逾两月 防长小泉遭国会炮轰去留成焦点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fde19cdbb1a5c7365b4db3ae753268f489ebbc0d701f8f77de31a099bc0f2a9e2&q=75"></div><p align="center"><em>陆上自卫官私训身亡隐瞒逾两月 防长小泉遭国会炮轰去留成焦点</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/62521c57c62e008c3cfb86a184c38a7abac5abe5271023f762d8bd6e988eb4db?w=800&ssl=1&quality=75"></div><p align="center"><em>日本向小学生分发防卫册子引争议 多地校方拒配合</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F62521c57c62e008c3cfb86a184c38a7abac5abe5271023f762d8bd6e988eb4db&q=75"></div><p align="center"><em>日本向小学生分发防卫册子引争议 多地校方拒配合</em></p>
 
 预算博弈也受挫。2027年度起五年的防卫费总额，内阁秘书长木原稔11月上旬提出的方案远低于国防部诉求。党内原盼他直接向首相高市早苗争取加码，最终却由官邸拍板。
 
@@ -1022,81 +1056,47 @@ Mistral在电邮声明中说：“我们已与有关当局展开独立调查，�
 
 
 ---
-### 美国会对古巴动武吗？五点看懂美古紧张局势
+### 三个月新元隔夜利率突破1.5% 创15个月新高
 
-*2026-12-28 09:27｜张梖真*
+*2026-12-28 12:20｜胡渊文*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a1ec48ac1b2b9b067a9d737ca16d999091c1753ed39db20c2386719af12d0a4?w=800&ssl=1&quality=75"></div><p align="center"><em>12月27日，几辆载客的电动三轮车行驶在古巴首都哈瓦那郊区的街道上，其中一辆挂着美国国旗。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F342b35aa911e370e45ec028ff4897785d52e2652c3164340570cf4395a198dad%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>本地银行的浮动利率房贷配套一般以三个月SORA为基准，再加上银行设定的利差来计算贷款利率。这一利率突破1.5%，意味着部分房贷借款人的利息负担将加重。 （邝启聪摄）</em></p>
 
-美军近期在加勒比海展开海上和两栖演习，并宣布将 向驻古巴的关塔那摩湾海军基地增派人员和调拨更多资源 。面对外界日益升温的军事干预揣测，正在佛罗里达州度假的美国总统特朗普依旧重复过去几个月来的说法：“看看接下来会发生什么。”
+作为本地浮动利率房屋贷款主要参考指标的三个月 新元隔夜利率 （SORA）已突破1.5%，创15个月新高，这意味着部分房贷借款人的利息负担将加重。
 
-美联社报道，特朗普星期天（12月27日）再度前往位于佛罗里达州西棕榈滩的高尔夫球俱乐部，逗留数小时。与此同时，即将重掌美国国会参众两院的民主党人纷纷公开敦促特朗普政府不要对古巴动武，古巴领导人则誓言绝不投降。
+新加坡金融管理局 星期一（12月28日）公布的数据显示，三个月复合新元隔夜利率上星期四（24日）进一步升至1.5462%。这一利率在上星期二（22日）首次突破1.5%。
 
-美古关系为何陷入数十年来的最低谷？ 特朗普对古巴的立场 又经历了哪些变化？以下是美古紧张局势的五大看点：
+三个月SORA今年先跌后升，年初报1.1797%，一路走低，在4月底跌至今年最低的1.0182%，随后震荡回升，并从8月中旬开始明显走高。
 
-正在佛罗里达州度假的特朗普星期天再度前往西棕榈滩的高尔夫球俱乐部，逗留数小时。即将重掌国会两院的民主党人则纷纷公开反对美国对古巴动武。
+进入第四季，三个月SORA的升势加快，从10月初的约1.23%，升至11月初的约1.30%，12月初进一步升至约1.39%。
 
-预计明年1月出任众议院议长的杰弗里斯在社交媒体X平台发文说：“古巴的人道主义危机必须解决。发动侵略战争解决不了问题。”
+与年初相比，三个月SORA已上升约37个基点，较年内低点则上升近53个基点，升幅约52%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e95203b22fee31562a913c4bd85d986a3f802fa2da36f2efdec0615c43c1352a?w=800&ssl=1&quality=75"></div><p align="center"><em>加勒比共同体愿居中调解 避免美古军事冲突</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67e9d8d7505da07e451088dda9b65ef8aec8b30b219b6e489330e233a73b8af4&q=75"></div><p align="center"><em>食品和服务价格上涨 11月核心通胀升至1.9%超预期</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9c7c8dbb336e14fbc4da5b84b8a0dd772621bed02dbf16209626edb853200c44&q=75"></div><p align="center"><em>美军集结引发动武揣测 古巴誓言绝不投降</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1859ced1a38c1077fe6e2ddb41146f5b4f653377fcb82e4b391ee120b5db58a6&q=75"></div><p align="center"><em>美联储加息25基点明年或再加息 美元黄金亚太市场剧烈拉锯</em></p>
 
-参议院外交关系委员会候任主席昆斯和军事委员会候任主席里德星期天也发表联合声明，强调古巴对美国不构成直接威胁。
+SORA反映新元无抵押隔夜银行间借贷交易的成交利率，三个月复合SORA则反映过去三个月的隔夜利率走势，因此相较每日隔夜利率，波动较小。
 
-今年1月，美国特种部队在抓捕委内瑞拉总统马杜罗的行动中，打死32名古巴精锐警卫。当时特朗普和现在一样，身处佛罗里达州的海湖庄园。
+本地银行的浮动利率房贷配套一般以三个月SORA为基准，再加上银行设定的利差来计算贷款利率。
 
-据古巴共产党机关报《格拉玛报》报道，古巴国家主席迪亚斯-卡内尔星期六（26日）说，古巴清楚可能遭受侵略的危险，并一直为此做准备，“我们绝不会投降，也绝不会被打个措手不及”。
+以一笔50万元、剩余还款期为25年的房贷为例，假设银行设定的利差为0.5个百分点，随着三个月SORA从今年低点回升至最新水平，房贷利率从约1.52%升至2.05%，每月还款额从约2004元增至2131元，即每月多约127元。
 
-古巴保卫革命委员会也警告，美方若发动袭击，将造成一场毫无正当理由的“血洗”。
+华侨银行汇率及利率策略主管张淑娴此前接受《联合早报》访问时说，由于SORA与短期新元利率走高且逐步正常化，与SORA挂钩的浮动房贷或其他短期贷款成本预计将温和上行，不过，整体水平仍处于相对低位，不像美元利率那样大幅攀升。
 
-特朗普政府在实施数十年的对古贸易禁运基础上追加制裁，并实施广泛的能源和金融限制措施，几乎切断古巴所有石油进口渠道。
+美国通货膨胀居高不下，促使 美联储本月加息25个基点 ，并释放明年进一步加息的信号。美国最新公布的通胀数据进一步强化市场对加息的预期，11月个人消费支出（PCE）价格指数同比上升3.8%，剔除食品和能源价格的核心指数则同比上升3.4%，为三年来最高，远超美联储的2%通胀目标。
 
-在特朗普政府威胁其他国家不得向古巴供应燃料之际，多米尼加共和国当局星期六从一艘驶往古巴的船只上扣押约26万5000公升柴油。
+芝加哥商品交易所的美联储观察工具显示，截至上星期三（23日），交易员预计美联储明年1月加息25个基点的概率约为85%，3月再度加息的概率也超过五成。
 
-美国若对古巴动武，将是两国自1961年猪湾入侵行动失败以来最直接的军事对抗。当年，1400名接受美国中央情报局训练的古巴流亡者试图推翻菲德尔·卡斯特罗，但行动在三天内就被粉碎。
+新加坡金融管理局通过汇率调控货币政策，本地利率很大程度上受全球利率走势影响，尤其是美国利率。若美联储明年进一步加息，本地利率也可能面对更大的上行压力。
 
-特朗普星期四（24日）再次称古巴是一个“失败的国家”，并透露身为古巴移民后代的美国国务卿鲁比奥正与古巴领导人对话。
+上周公布的数据显示， 本地11月核心通胀率升至1.9% ，高于市场预测的1.5%和10月的1.5%，不过经济师普遍预计1月金管局会保持货币政策不变。
 
-特朗普也说：“我们不希望他们拥有对美国构成任何威胁的军事力量，哪怕是很小的威胁。”
+花旗新加坡经济师吉伟正在报告中指出，新加坡经济各领域增长速度参差不齐，贸易相关指标表现强劲，但访客人数环比停滞不前，可能继续拖累零售和餐饮销售，房地产销售也在11月放缓，金管局应该不会倾向于在明年收紧货币政策。他预计金管局明年整年都维持现有政策不变。
 
-“他们不能拥有任何哪怕只是具有潜在进攻性的武器。”
+当美元利率走高，若新元汇率走势保持不变，投资者会要求新元提供更高回报率，即利率上涨。
 
-自马杜罗被捕以来，特朗普对古巴的立场一直摇摆不定。他有时暗示古巴政府已虚弱到可能自行垮台，有时又扬言要解决美古自1959年古巴革命以来的遗留问题。
-
-今年2月，美国对伊朗开战前一天，特朗普提出“友好接管古巴”的可能性。到了5月，尽管特朗普扬言“下一个就是古巴”，美国官员却表明暂无动武计划。
-
-美国检方也已以谋杀等罪名起诉95岁的古巴前领导人劳尔·卡斯特罗，指他涉嫌参与1996年击落两架民用飞机的事件。一些人认为，这可能是美方准备仿效抓捕马杜罗的做法，对劳尔采取类似行动的前奏。
-
-標籤：透视国际、美国、古巴、特朗普
-
-
----
-### 特朗普：美联储是美国“最大敌人” 比中俄更危险
-
-*2026-12-28 08:35｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1e5351d4b1d24dfb764a52fa1f89ad331f3abb0a7c88dd6741e1685b02f3568d?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普星期天再次施压美联储降息。图为美联储位于华盛顿的办公楼。 （路透社档案照片）</em></p>
-
-美国总统特朗普再次向美联储施压，要求央行降息，甚至在社媒放话称，美联储比中国或俄罗斯更危险，是美国“最大、最危险的敌人”。
-
-特朗普星期天（12月27日）在自家社媒平台Truth Social发文写道：“不是中国、俄罗斯或其他任何人，美联储才是我们国家最大、最危险的敌人。”
-
-他接着说，当美联储“摧毁我们的财富”，拒绝让过去两年建成的“伟大经济引擎”发挥应有作用时，非常糟糕的事情就会发生，而且会迅速发生。他并称，美国应有全球最低的利率。
-
-美联储今年已两度加息，最近一次在本月初，以通胀持续为由将利率调高至4.25%。
-
-开启第二任期以来，特朗普对美联储独立性的冲击前所未有，不仅试图解雇一名美联储理事，还对美联储前主席鲍威尔启动刑事调查。特朗普在帖文中写道，美国必须认真审视未来的成本结构，并指瑞士等基准利率接近零的经济体“正受到美国的大幅补贴”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0eeebe1036390ea0b2d693854978b176b29e3352effe39a0da3a19b78b22a83d&q=75"></div><p align="center"><em>美元涨势停滞带动金价反弹 今年迄今跌逾15%恐创2013年来最差</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b59ad7832c561756418e1b2c8f3437c3973be916d71ced490cfc6188a9a0a633?w=800&ssl=1&quality=75"></div><p align="center"><em>贝森特：AI领先巩固美元地位 25年后仍会是全球主要储备货币</em></p>
-
-这呼应了特朗普前一周的说法。他在12月23日发文称：“我们面临的最大问题不是中国，而是美联储，以及他们那些荒唐的加息！”
-
-不过，尽管过去常就利率问题炮轰鲍威尔，特朗普至今仍未对自己提名的美联储接班人沃什发难。
-
-標籤：特朗普、美国联邦储备局、降息
+標籤：利率、房贷、加息、新元隔夜利率、新加坡金融管理局、贷款
 
 
 ---
@@ -1104,7 +1104,7 @@ Mistral在电邮声明中说：“我们已与有关当局展开独立调查，�
 
 *2026-12-28 11:34｜林娉莹*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2133fa20267e1dd6df3aa9278e5f8d64ff91970cba45345f47af4c12d57ab594?w=800&ssl=1&quality=75"></div><p align="center"><em>欧元兑美元今年以来已累计下跌8.9%，主要因为市场预期美联储将继续加息，但欧洲央行的紧缩周期仍处于暂停状态。 （王彦燕摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2133fa20267e1dd6df3aa9278e5f8d64ff91970cba45345f47af4c12d57ab594%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>欧元兑美元今年以来已累计下跌8.9%，主要因为市场预期美联储将继续加息，但欧洲央行的紧缩周期仍处于暂停状态。 （王彦燕摄）</em></p>
 
 在法国财政前景的不确定压力下，加之欧洲央行与美国联邦储备局货币政策前景存在落差， 欧元 兑 美元 汇率不断走低，虽然星期一（12月28日）有小幅上涨，2026年仍有可能成为2015年以来表现最糟糕的一年。
 
@@ -1116,9 +1116,9 @@ Mistral在电邮声明中说：“我们已与有关当局展开独立调查，�
 
 另一方面，美元指数不断走强，也给欧元带来更多压力。衡量美元兑一篮子货币的美元指数，2026年已涨近8%，有望创下2022年以来的最佳表现。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/20c81e5acfc395a0d79f29db928739649216a94932d0221ab990c1477369abb6?w=800&ssl=1&quality=75"></div><p align="center"><em>美联储加息挤压新元升值 明年美元兑新元或升至1.31</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20c81e5acfc395a0d79f29db928739649216a94932d0221ab990c1477369abb6&q=75"></div><p align="center"><em>美联储加息挤压新元升值 明年美元兑新元或升至1.31</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d9971d711c1688a5546e0501b00105c5b8319250ae469ad032062d2a2c79e8f7?w=800&ssl=1&quality=75"></div><p align="center"><em>执政联盟分裂令吉下跌 1新元兑3.2197令吉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd9971d711c1688a5546e0501b00105c5b8319250ae469ad032062d2a2c79e8f7&q=75"></div><p align="center"><em>执政联盟分裂令吉下跌 1新元兑3.2197令吉</em></p>
 
 標籤：汇率、欧元、新元、货币
 
@@ -1128,7 +1128,7 @@ Mistral在电邮声明中说：“我们已与有关当局展开独立调查，�
 
 *2026-12-28 11:19｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/031721bc54f46412210505fc4550916f7272e6c7376f53bf9b2ddd7721662493?w=800&ssl=1&quality=75"></div><p align="center"><em>日本经济产业省星期一（12月28日）公布的数据显示，受飞机零部件和晶片制造设备产量大幅增加带动，日本11月工业产值环比增长0.2%，低于经济师预期的1.2%。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F031721bc54f46412210505fc4550916f7272e6c7376f53bf9b2ddd7721662493%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日本经济产业省星期一（12月28日）公布的数据显示，受飞机零部件和晶片制造设备产量大幅增加带动，日本11月工业产值环比增长0.2%，低于经济师预期的1.2%。 （路透社）</em></p>
 
 尽管全球人工智能（AI）投资热潮前景不明朗，加上中东局势紧张，日本11月工业产值仍取得小幅增长，显示制造业具备一定韧性，但增幅不及市场预期。
 
@@ -1140,9 +1140,9 @@ Mistral在电邮声明中说：“我们已与有关当局展开独立调查，�
 
 美国国会上周通过一项法案，将向日本和荷兰等盟友施压，要求它们收紧半导体设备出口管制，这可能限制日本制造商在中国市场的业务，进一步加剧行业的不确定性。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/da099e7afbda7c3866847402702b495bd44bba4def5d0f837844de602b75d44a?w=800&ssl=1&quality=75"></div><p align="center"><em>日元疲弱加剧通胀压力 日本央行料进一步加息</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fda099e7afbda7c3866847402702b495bd44bba4def5d0f837844de602b75d44a&q=75"></div><p align="center"><em>日元疲弱加剧通胀压力 日本央行料进一步加息</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b929a78bf19658b0f434701bff57029048b9335258d1f1a30c889030136c5e15?w=800&ssl=1&quality=75"></div><p align="center"><em>日央行加息后日元维持涨势 年内加息次数创1989年来新高</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb929a78bf19658b0f434701bff57029048b9335258d1f1a30c889030136c5e15&q=75"></div><p align="center"><em>日央行加息后日元维持涨势 年内加息次数创1989年来新高</em></p>
 
 瑞穗证券经济师小木实一（Iichi Ogimi，译音）说：“尽管10月以来生产有所恢复，但整体增幅仅为0.2%，低于市场预期，这一点值得留意。实际产量低于原定计划，以及库存不断增加，也让我有些担忧。”
 
@@ -1162,7 +1162,7 @@ AI行业的发展也日益影响日本的货币政策走向。日本央行行长
 
 *2026-12-28 11:08｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8f4cfb966828b31f8b36b9d3c2109d7d58e6e6209f62f92f5b6da77f73371acc?w=800&ssl=1&quality=75"></div><p align="center"><em>日本央行在12月18日结束的两天货币政策会议上，将政策利率上调至1.5%，创31年来新高。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8f4cfb966828b31f8b36b9d3c2109d7d58e6e6209f62f92f5b6da77f73371acc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日本央行在12月18日结束的两天货币政策会议上，将政策利率上调至1.5%，创31年来新高。 （路透社）</em></p>
 
 日元疲弱加剧日本的通货膨胀压力，日本中央银行决策官员认为，汇率走势是影响国内物价的最重要因素之一，制定货币政策时须密切关注。
 
@@ -1174,9 +1174,9 @@ AI行业的发展也日益影响日本的货币政策走向。日本央行行长
 
 会议意见摘要引述一名决策官员说：“美国和欧洲加息，使日元面对贬值压力。尽管货币政策并不直接以汇率为目标，但汇率是影响国内物价的最重要因素之一，因此在制定货币政策时应密切关注汇率走势。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fb6b3657aebf817b229f36e22b20290f85b18d3a5d466873cf21c79b81f59a14?w=800&ssl=1&quality=75"></div><p align="center"><em>受加息影响 东京公寓价格跌幅创近20多年新高</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffb6b3657aebf817b229f36e22b20290f85b18d3a5d466873cf21c79b81f59a14&q=75"></div><p align="center"><em>受加息影响 东京公寓价格跌幅创近20多年新高</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b929a78bf19658b0f434701bff57029048b9335258d1f1a30c889030136c5e15?w=800&ssl=1&quality=75"></div><p align="center"><em>日央行加息后日元维持涨势 年内加息次数创1989年来新高</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb929a78bf19658b0f434701bff57029048b9335258d1f1a30c889030136c5e15&q=75"></div><p align="center"><em>日央行加息后日元维持涨势 年内加息次数创1989年来新高</em></p>
 
 另一名决策官员指出，汇率波动对物价的影响越来越大，近期日元贬值可能导致通胀进一步超出预期，因此若在12月会议上按兵不动，将带来相当大的风险。
 
@@ -1194,7 +1194,7 @@ AI行业的发展也日益影响日本的货币政策走向。日本央行行长
 
 *2026-12-28 11:00｜林娉莹*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/daf4bde807fdc97b0cb5d8cec0b931dda8547d0acd72bb2a3cefb12a5a76f43d?w=800&ssl=1&quality=75"></div><p align="center"><em>公司股价星期一（12月28日）开市上涨，截至早间10时37分已涨1.65%，报1.23元。 （吴先邦摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdaf4bde807fdc97b0cb5d8cec0b931dda8547d0acd72bb2a3cefb12a5a76f43d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>公司股价星期一（12月28日）开市上涨，截至早间10时37分已涨1.65%，报1.23元。 （吴先邦摄）</em></p>
 
 康福德高（ComfortDelGro）上星期宣布2027年起调高平台与合作伙伴费用，公司股价星期一（12月28日）开市上涨，截至早间10时37分已涨1.65%，报1.23元。
 
@@ -1206,9 +1206,9 @@ Grab也在上星期二（22日）通知用户，将从2027年起调高平台与�
 
 随后，康福德高股价一度重挫超5%。截至目前，集团股价仍未涨回花旗下调评级前的1.82元目标价。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ddfe42b28e3d1236599c9f9ae92b5009980aa8e95103aad60b91f8fbfaa4b2e?w=800&ssl=1&quality=75"></div><p align="center"><em>康福德高明年1月起调高平台费 召车须多付3角至4角</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ddfe42b28e3d1236599c9f9ae92b5009980aa8e95103aad60b91f8fbfaa4b2e&q=75"></div><p align="center"><em>康福德高明年1月起调高平台费 召车须多付3角至4角</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/beff8338e47d42e03131695c50d33931b29447dbf586f39e1288b91e2b3b8c88?w=800&ssl=1&quality=75"></div><p align="center"><em>Grab明年1月起调高平台费 召车涨2角送餐超市快递起1角</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbeff8338e47d42e03131695c50d33931b29447dbf586f39e1288b91e2b3b8c88&q=75"></div><p align="center"><em>Grab明年1月起调高平台费 召车涨2角送餐超市快递起1角</em></p>
 
 此前也有其他分析机构对康福德高的德士业务前景感到担忧，星展集团研究上个月就已将目标价从1.4元下调至1.3元，维持“持有”评级。
 
@@ -1234,7 +1234,7 @@ Grab也在上星期二（22日）通知用户，将从2027年起调高平台与�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8169f82768eb34a96b373311c9faa599cbf378352e1a8734f23f9235df0b74d2&q=75"></div><p align="center"><em>美股2026年震荡收官 2027年AI盈利能否接棒？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4f42f304603e8fe0c28e7b4eb3514272a9ec78d51c4f6b1852a27a3741ee7ef3?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普改口称不签署晶片出口管制法案 警告或引爆第三次世界大战</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f42f304603e8fe0c28e7b4eb3514272a9ec78d51c4f6b1852a27a3741ee7ef3&q=75"></div><p align="center"><em>特朗普改口称不签署晶片出口管制法案 警告或引爆第三次世界大战</em></p>
 
 彭博社报道， 原油 、 黄金 和 比特币 价格也走低。布伦特原油下跌1%，至每桶89.90美元（约116.79新元）。尽管油轮遇袭，以及美国与伊朗外交谈判取得突破的前景渺茫，威胁中东石油运输，油价仍然下跌。
 
@@ -1382,31 +1382,29 @@ Grab也在上星期二（22日）通知用户，将从2027年起调高平台与�
 
 
 ---
-### Coinbase遭黑客攻击 估计超过8000万美元资产被盗取
+### 马国内长改任乡村部长 赛夫丁正式到新部门打卡上班
 
-*2026-12-27 18:34｜萧维旸*
+*2026-12-28 11:58｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06ba31aadbc71227cc484794b5908f9df9d07a4743a5f29a06e01e953160ca51%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>Coinbase的一个客户账号在星期五证实，公司遭黑客攻击，估计约有价值8000万美元的USDC稳定币被盗取；加密货币新闻网站The Block则在向分析师核实后报道，上述事件发生期间，共有8140万美元的USDC，以及价值500万美元的Coinbase cbBTC加密货币被盗取。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb27530839efa412569d7a9e68e70b64f068c0be63f1c0ad6d7a857833567d71b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>乡村及区域发展部在大厅萤幕播出“欢迎上任”的告示灯，欢迎赛夫丁上任乡村部长。 （星洲日报）</em></p>
 
-美国 加密货币 交易平台Coinbase遭黑客攻击，估计有超8000万美元（约1亿零390万新元）的资产被盗取。
+马来西亚原任内政部长赛夫丁改任乡村及区域发展部长后，正式到部门打卡上班，并直言他的现身“已经说明了一切”。
 
-Coinbase的一个客户账号在星期五（12月25日）证实，公司遭黑客攻击，估计约有价值8000万美元的USDC稳定币被盗取；加密货币新闻网站The Block则在向分析师核实后报道，上述事件发生期间，共有8140万美元的USDC，以及价值500万美元的Coinbase cbBTC加密货币被盗取。
+《星洲日报》报道，赛夫丁星期一（12月28日）到乡村及区域发展部正式上班。他在部门会议室对媒体说，首相安华已作出宣布，委任他出任乡村部长。
 
-Coinbase首席安全官朗尔霍弗（Jeff Lunglhofer）事后在社交媒体上发文直言，在25日清晨发现有黑客利用Coinbase存款处理系统的一处漏洞，盗取了少量公司资金。
+他说：“我今天在这个办公室打卡上班，所以这已经说明了一切，对吧？相关宣布已由首相宣布，他是国家行政最高领导人。除此之外，我不想作出任何回应或评论。”
 
-朗尔霍弗强调，客户资金未受任何影响。公司正追查涉事人员的责任，并设法追回相关资金。
+对于外界围绕内阁职务去留的各种声音，他表明不会作出任何回应，也不将这些言论纳入考量。
 
-《联合早报》针对此事询问Coinbase，但直至截稿，公司未给予任何回应。
+他透露，自己星期天（27日）会见安华时，对方还反问他何时正式履职，并指出相关任命宣布已发布好几天。他随后以轻松的语气开起休假的玩笑，引得现场一阵笑声。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ebecddbefbb6fed5fb83e19d95d2206fb36d5d8ac08ac39c09959d78686b993&q=75"></div><p align="center"><em>2026年加密货币失窃额达100亿美元 创历年最高纪录</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ab7bb222911abcb7afbe532a1291653a40918fa2e35c8b2f26f665f9144f0ea&q=75"></div><p align="center"><em>刘惟诚：国阵撤出信任后的安华困局</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd36019b0aa0fda7c9b88f416ab623fe8f4fd57a20e54687bd87bda164f7b8d71&q=75"></div><p align="center"><em>币安遭网袭涉及逾60亿美元资产 美国FBI传介入调查</em></p>
+赛夫丁指出，他星期一亲自前来报到，正是为了展现首相希望内阁成员能立即投入工作、履行职责的紧迫感。
 
-2012年创立的Coinbase，从事加密货币交易、加密资产托管、稳定币支付等业务。在今年第三季，Coinbase的月交易用户约740万人。截至9月30日，Coinbase为客户持有或管理的加密资产等，总值3770亿美元。
+赛夫丁现身新部门正式上班，格外引起政坛瞩目。该部门此前由副首相兼国阵主席阿末扎希掌管；而就在星期天，阿末扎希觐见国家元首苏丹依布拉欣后发文告宣布，他将遵从陛下谕令复职。
 
-近期有多家金融科技公司面临黑客攻击。加密货币交易所 币安（Binance）在10月遭黑客入侵 ，约有64亿美元加密资产被盗；加密货币交易所Bitget在9月遭黑客攻击，部分热钱包出现未经授权转账，涉及金额约3亿5160万美元。
-
-標籤：加密货币、黑客、黑客入侵、网络安全
+標籤：马来西亚、内政部
 
 
 ---
@@ -1414,21 +1412,21 @@ Coinbase首席安全官朗尔霍弗（Jeff Lunglhofer）事后在社交媒体上
 
 *2026-12-28 11:43｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd0d92dbc2626e14e333f5225e885517999e3cc6a24adaa41b868ce337a60be3?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚森美兰州最高统治者端姑慕力兹星期一（12月28日）谕令撤销17人的勋衔及奖章，除了王室成员，也包括多名曾获颁州级勋章及荣誉的人士。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd0d92dbc2626e14e333f5225e885517999e3cc6a24adaa41b868ce337a60be3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚森美兰州最高统治者端姑慕力兹星期一（12月28日）谕令撤销17人的勋衔及奖章，除了王室成员，也包括多名曾获颁州级勋章及荣誉的人士。 （档案照片）</em></p>
 
 马来西亚森美兰州最高统治者端姑慕力兹谕令撤销17人共26项勋衔及奖章，即时生效。
 
 《星洲日报》报道，森州勋衔注册官莫哈末扎菲尔星期一（12月28日）发文告指出，此举是为了维护森州王室机构的崇高、尊严与荣誉，但文告未说明个别人士被撤勋衔的具体原因。
 
-在被撤销勋衔者当中，除了王室成员，也包括多名曾获颁州级勋章及荣誉的人士，当中涉及拿督斯里、拿督及其他不同级别的荣衔，包括前联邦法院首席大法官敦劳勿斯、宪法专家旺阿末法兹，以及本地发展商兼芙蓉振华中学董事长胡国钦等。
+在被撤销勋衔者当中，除了王室成员，也包括多名曾获颁州级勋章及荣誉的人士，当中涉及拿督斯里、拿督及其他不同级别的荣衔，包括前联邦法院首席大法官敦劳勿斯、宪法专家旺阿末法兹，以及当地发展商兼芙蓉振华中学董事长胡国钦等。
 
 王室成员当中，曾与殿下争夺王位的东姑纳扎鲁丁及其胞姐妹东姑嘉娃希各被撤两项勋衔，妻子东姑米米娃希达则被撤一项。
 
 同时，东姑嘉娃希的“东姑布特丽”（Tunku Puteri）封号也一并撤销，东姑嘉娃希也是已故森州最高统治者端姑查化的女儿。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b78027d213b5d7450a7c9022aee654dd3584b92c6aea57c33f6ca20cab809693?w=800&ssl=1&quality=75"></div><p align="center"><em>森州宫廷风波首起藐视法庭案 五传统领袖罪成一人无罪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb78027d213b5d7450a7c9022aee654dd3584b92c6aea57c33f6ca20cab809693&q=75"></div><p align="center"><em>森州宫廷风波首起藐视法庭案 五传统领袖罪成一人无罪</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc48c534c673ad98b65c0460060526a8d90410eedcc3bdb04f1f48b3e08cd27b?w=800&ssl=1&quality=75"></div><p align="center"><em>终结宪政危机 森美兰州议会顺利召开并提呈预算案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc48c534c673ad98b65c0460060526a8d90410eedcc3bdb04f1f48b3e08cd27b&q=75"></div><p align="center"><em>终结宪政危机 森美兰州议会顺利召开并提呈预算案</em></p>
 
 文告也强调，与森州王室成员结婚，并不自动获得使用王室头衔的权利。
 
@@ -1444,7 +1442,7 @@ Coinbase首席安全官朗尔霍弗（Jeff Lunglhofer）事后在社交媒体上
 
 *2026-12-28 11:29｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/70059dc6cea514f1bc1d21dce6e408fc1bdf0a5e22df2174c41f7bc842c59fcb?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70059dc6cea514f1bc1d21dce6e408fc1bdf0a5e22df2174c41f7bc842c59fcb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 12月22日，安华改组内阁并撤换副首相后，在新内阁部长宣誓就职仪式结束后离开国家王宫。 （路透社）
 
@@ -1466,7 +1464,7 @@ Coinbase首席安全官朗尔霍弗（Jeff Lunglhofer）事后在社交媒体上
 
 *2026-12-27 22:09｜萧郡瑜*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/45d3437c3d9eede7b8b2884d3f5bf3c213f76cd1ba4131943bf0efc9317912eb?w=800&ssl=1&quality=35"></div><p align="center"><em>马来西亚国阵兼巫统主席阿末扎希（左）星期天（12月27日）前往柔佛巴西柏兰宜王宫觐见国家元首苏丹依布拉欣。他随后在脸书发文声明，国阵副首相及所有正副部长将遵从元首谕令重返内阁，履行原有职务。 （取自阿末扎希脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F45d3437c3d9eede7b8b2884d3f5bf3c213f76cd1ba4131943bf0efc9317912eb%3Fo%3Dzbimg%26oloc%3Dse&q=35"></div><p align="center"><em>马来西亚国阵兼巫统主席阿末扎希（左）星期天（12月27日）前往柔佛巴西柏兰宜王宫觐见国家元首苏丹依布拉欣。他随后在脸书发文声明，国阵副首相及所有正副部长将遵从元首谕令重返内阁，履行原有职务。 （取自阿末扎希脸书）</em></p>
 
 波谲云诡的马来西亚政局再现转折，国阵兼巫统主席阿末扎希宣布， 将遵从国家元首谕令 ，率领国阵所有正副部长重返内阁，最迟明年6月举行全国大选。
 
@@ -1478,9 +1476,9 @@ Coinbase首席安全官朗尔霍弗（Jeff Lunglhofer）事后在社交媒体上
 
 他说，自己已向元首说明，巫统撤回对团结政府的支持纯属政治考量，旨在维护党的尊严，并无任何意图推翻政府，更绝非有意违抗谕令。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9dd505ff3d7201352d21dfc6a119d73e3175343fa544447e14aa3d9174b4b600?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统副主席莫哈末卡立辞任防长 称安华多次献议他任副首相</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9dd505ff3d7201352d21dfc6a119d73e3175343fa544447e14aa3d9174b4b600&q=75"></div><p align="center"><em>巫统副主席莫哈末卡立辞任防长 称安华多次献议他任副首相</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bf1f0646a88a734355027e23f1be50671fddd0e834a69aebf9bfa84ca5b78c5d?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统明年1月9日召开特大 商讨正副部长留任</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf1f0646a88a734355027e23f1be50671fddd0e834a69aebf9bfa84ca5b78c5d&q=75"></div><p align="center"><em>巫统明年1月9日召开特大 商讨正副部长留任</em></p>
 
 “巫统的立场始终明确：当须维护马来统治者的尊严与主权，不应将王室卷入政党政治纷争之中。”
 
@@ -1518,7 +1516,7 @@ Coinbase首席安全官朗尔霍弗（Jeff Lunglhofer）事后在社交媒体上
 
 *2026-12-27 21:07｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5785127c240c4935c3747265ef1412df2927528c0f70fcbd74e76e65a5a96d98?w=800&ssl=1&quality=75"></div><p align="center"><em>泰国首相阿努廷说，他对自己支持率下滑并不担心。他坦言，自己并非样样精通，但懂得延揽人才，弥补自身不足。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5785127c240c4935c3747265ef1412df2927528c0f70fcbd74e76e65a5a96d98%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>泰国首相阿努廷说，他对自己支持率下滑并不担心。他坦言，自己并非样样精通，但懂得延揽人才，弥补自身不足。 （法新社）</em></p>
 
 （曼谷综合讯）尽管民调显示，只有13.5%的受访者对政府的表现感到满意或非常满意，但泰国首相阿努廷对自己和政府的支持率下滑不以为意。
 
@@ -1530,9 +1528,9 @@ Coinbase首席安全官朗尔霍弗（Jeff Lunglhofer）事后在社交媒体上
 
 阿努廷星期六（12月26日）在每周例行电视节目上对此回应说，他对民调结果并不担心。他坦言，自己并非样样精通，但懂得延揽人才，弥补自身不足。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/516a31ae59679f6bde5a5cbb0eda2961e118a3810ab26937311829a90a4ebf37?w=800&ssl=1&quality=75"></div><p align="center"><em>阿努廷：中泰柬下周商讨如何实现泰柬边境持久和平</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F516a31ae59679f6bde5a5cbb0eda2961e118a3810ab26937311829a90a4ebf37&q=75"></div><p align="center"><em>阿努廷：中泰柬下周商讨如何实现泰柬边境持久和平</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f01ac728ed84dd03748a251f6eba4a66009ae21bbc6980ef817c26c60bda0bec?w=800&ssl=1&quality=75"></div><p align="center"><em>泰国人民党扩大领先优势 阿努廷支持率跌至一成</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff01ac728ed84dd03748a251f6eba4a66009ae21bbc6980ef817c26c60bda0bec&q=75"></div><p align="center"><em>泰国人民党扩大领先优势 阿努廷支持率跌至一成</em></p>
 
 他指出，政府上台八个月来，致力于提高农民收入、降低能源成本、为投资提供便利，以及协助泰国企业融入新兴产业供应链。
 
@@ -1708,57 +1706,11 @@ Coinbase首席安全官朗尔霍弗（Jeff Lunglhofer）事后在社交媒体上
 
 
 ---
-### 长子辞职亲信涉叛国 佐科政治势力受重创恐成印尼政坛局外人
-
-*2026-12-27 15:24｜蓝云舟*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60b51e93618e31df49b988ce0a1fab9c7dcd9055cd2f0e3083f49f6f67512939%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>印度尼西亚前总统佐科（左）在长子和亲信离开总统普拉博沃（右）政府后势力大减，普拉博沃执政联盟目前也仍然牢固，佐科若想在2029年大选中有所斩获，并非易事。 （路透社档案照片）</em></p>
-
-长子辞去副总统职务，原任警察总长的亲信又涉叛国监听指控，印度尼西亚前总统佐科的政治势力接连受重创。分析指出， 佐科的政治生涯 虽不至于就此终结，但他恐已失去亲密盟友，政坛地位也大大削弱。
-
-三年前，进入最后一年任期的佐科属意长子吉布兰与两次败给他的普拉博沃搭档参加总统选举。这次权宜合作让普拉博沃凭借佐科的人气和民间支持，一举登上总统大位，出任副总统的吉布兰也成为佐科与权力中心的纽带。
-
-不过，这一切已成为过去式。今年11月，吉布兰因海外学历资格争议请辞。佐科任内提拔为警察总长的亲信里斯提约也因涉嫌窃听普拉博沃和其他政要、图谋叛国而遭逮捕。
-
-印尼战略与国际研究中心研究员艾伯特（Edbert Gani）接受《联合早报》访问时说，佐科卸任后最倚赖的是通往权力中心的渠道，而这两起事件恰恰击中要害，严重打乱他的布局。吉布兰的学历争议导致佐科所属的印尼团结党三名内阁成员选择退党。里斯提约案件虽未直接牵连佐科，但调查人员不时提到背后另有“终极用户”，使佐科陷入守势。
-
-新加坡尤索夫伊萨东南亚研究院客座资深研究员莱恩（Max Lane）指出，佐科自身学历同样面临争议，加上吉布兰和里斯提约接连出事，他在印尼主流政治中的形象已然受损，“很可能不再有任何亲密盟友”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f21a9bd46c0ceed77e87cb7ba8611c17b39022de78d4afb2fbeadf2105816d5&q=75"></div><p align="center"><em>印尼国会选出副总统 农业部长阿姆兰最后关头胜出</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3b31bcb3ca2311bf77e1ce02ef5ea59f3f3f76f45a576b58bf10b4d4c289e2b4&q=75"></div><p align="center"><em>印尼副总统吉布兰请辞 普拉博沃赞以国家利益为重</em></p>
-
-艾伯特认为，佐科的政治生涯尚未彻底结束，但他的政坛地位已被削弱至“拥有一个小党和一些群众支持的局外人”。
-
-在里斯提约案件审结前，预计佐科会避免公开与体制对抗。艾伯特说，为今之计，佐科最稳妥的选项仍是与普拉博沃保持近距离。
-
-与此同时，艾伯特预计，佐科会悄悄培养团结党势力，如果能在2029年选举中让这个至今未跨越议会门槛的小党占有一席之地，佐科便能握有更多政治筹码。
-
-“如果这两条路都行不通，他可以扮演造王者，让另一名候选人借助他的群众支持，以此换取影响力，但这需要愿意与他合作的候选人，经历今年的事情后，这样的人选恐怕更难找。”
-
-另一方面，印尼今年虽维持5％以上的经济增速，但印尼盾贬值和股市大幅下挫，仍引发外界对普拉博沃政府经济治理能力的担忧。印尼今年也爆发数次示威，抗议政府的经济政策、处理林火不力及薪资停滞等问题。
-
-不过，这似乎未动摇执政联盟的向心力。受访观察家认为，除非经济严重恶化，否则执政联盟各政党不太可能脱离，因为退出执政阵营，意味着放弃内阁职衔带来的资源和利益。
-
-莱恩说，无论现在或2029年，任何盟党若向普拉博沃发起挑战，都将意味着在议会支持政府的执政联盟瓦解。除非普拉博沃的民意在2028年崩盘，否则各盟党不太可能另起炉灶，与团结党、在野的斗争派民主党，或支持普拉博沃上届选举对手阿尼斯的人民运动党等势力联手。
-
-“对普拉博沃政策的批评，主要来自新一波由记者和学者发起的公民社会运动。这些批评能否赢得社会认同，以及普拉博沃的支持度会否滑落，到了2027年会有更明确的迹象。”
-
-艾伯特说，12月11日的副总统选举也印证了盟党对普拉博沃的支持。各党都在等候普拉博沃作出指示后才表明所支持的人选，最终以协商方式一致推举农业部长阿姆兰为副总统。
-
-阿姆兰在佐科任内两度受委为农业部长，两人有长达10年的工作交集。艾伯特认为，佐科与阿姆兰的关系不可低估。吉布兰虽已下台，但佐科并未完全失去通往总统府的渠道。
-
-“不过，吉布兰是佐科的家人，阿姆兰则是普拉博沃的人选，能当上副总统全靠普拉博沃。佐科与阿姆兰或许能保持友好关系，但他已无法将其视为自己人。”
-
-標籤：印度尼西亚、印尼政治、佐科
-
-
----
 ### 伍兹盼2027年重返大满贯 多参赛找回手感
 
 *2026-12-28 11:08｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7690598d1e111dae5faf22903c19c34695fc871969c43d770b7a63ea0a6c3bde?w=800&ssl=1&quality=75"></div><p align="center"><em>即将年满51岁的伍兹挥别伤病重新挥杆，放眼2027年重返大满贯赛场。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7690598d1e111dae5faf22903c19c34695fc871969c43d770b7a63ea0a6c3bde%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>即将年满51岁的伍兹挥别伤病重新挥杆，放眼2027年重返大满贯赛场。 （路透社）</em></p>
 
 （朱庇特路透电）15届高尔夫球大满贯冠军 老虎·伍兹 （Tiger Woods）希望在2027年重返大满贯赛场，并通过参加更多比赛找回状态。
 
@@ -1770,9 +1722,9 @@ Coinbase首席安全官朗尔霍弗（Jeff Lunglhofer）事后在社交媒体上
 
 伍兹目前已取得2027年四大满贯中三项赛事的参赛资格，唯独尚未获得美国公开赛的参赛豁免权。上星期，他刚启用职业生涯奖金榜前25名豁免资格，以争取参加更多美巡赛（PGA Tour）赛事。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e7b5c75d2feba51dacfaecc880d774fc8b90d9566b622ae2f088730d24fbe48?w=800&ssl=1&quality=75"></div><p align="center"><em>美国名将伍兹走出车祸低谷 本周巴哈马复出</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e7b5c75d2feba51dacfaecc880d774fc8b90d9566b622ae2f088730d24fbe48&q=75"></div><p align="center"><em>美国名将伍兹走出车祸低谷 本周巴哈马复出</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fabf9c6da411130852b6fee7666a1ffd8755869a4c3b31157f0c630474ff5fd5?w=800&ssl=1&quality=75"></div><p align="center"><em>隔两年参赛排名垫底 伍兹：复出需要时间</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffabf9c6da411130852b6fee7666a1ffd8755869a4c3b31157f0c630474ff5fd5&q=75"></div><p align="center"><em>隔两年参赛排名垫底 伍兹：复出需要时间</em></p>
 
 本月初，伍兹在巴哈马举行的英雄世界挑战赛（Hero World Challenge）复出。这是他在2024年英国公开赛后，首次参加正式比赛。不过，他最终在完成比赛的19名球员中排名垫底。
 
@@ -1790,7 +1742,7 @@ Tiger’s first shot in TGL this season pic.twitter.com/enU9GdfWNE
 
 *2026-12-28 10:32｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/30f9c94922660f6b1a8b83d6af01791a18c6df557d3b3bb43de5d206544defee?w=800&ssl=1&quality=75"></div><p align="center"><em>尽管新赛季开局不顺，维斯塔潘展现韧性并后来居上，最终稳居车手积分榜第二。 （法新社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F30f9c94922660f6b1a8b83d6af01791a18c6df557d3b3bb43de5d206544defee%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>尽管新赛季开局不顺，维斯塔潘展现韧性并后来居上，最终稳居车手积分榜第二。 （法新社档案照片）</em></p>
 
 （伦敦综合电）2026年世界一级方程式赛车（F1）赛季初，红牛车手 维斯塔潘 （Verstappen）因对F1新引擎规则极为不满，一度认真考虑退役。
 
@@ -1802,9 +1754,9 @@ Tiger’s first shot in TGL this season pic.twitter.com/enU9GdfWNE
 
 他坦言：“在那之后，我当然想过退役。我觉得整套规则实在太糟糕了。我也与F1管理方和国际汽联（FIA）进行多次沟通，强调我们必须做出改变，因为当时的情况简直令人无法忍受。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d3355fb8163949b674a2df973b991c169c09e49cb8f4a48936e6b81bcd2ad826?w=800&ssl=1&quality=75"></div><p align="center"><em>兰比亚斯明年7月加盟迈凯伦 法拉利双星向瓦塞尔致敬</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd3355fb8163949b674a2df973b991c169c09e49cb8f4a48936e6b81bcd2ad826&q=75"></div><p align="center"><em>兰比亚斯明年7月加盟迈凯伦 法拉利双星向瓦塞尔致敬</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/be1f65d3f2e866fd5fb2175938c5284d6f9c38e5957f3d09b23ff119b53f1d38?w=800&ssl=1&quality=75"></div><p align="center"><em>F1收官战绝杀豪取阿布扎比六连胜 维斯塔潘含泪将胜利献给逝世家人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe1f65d3f2e866fd5fb2175938c5284d6f9c38e5957f3d09b23ff119b53f1d38&q=75"></div><p align="center"><em>F1收官战绝杀豪取阿布扎比六连胜 维斯塔潘含泪将胜利献给逝世家人</em></p>
 
 维斯塔潘透露，自己对F1未来发展方向的疑虑，一度推迟与红牛的续约谈判。不过，他最终在8月与车队签下新约，合同期至2030年赛季，并夺得本赛季车手积分榜亚军。
 
@@ -1822,7 +1774,7 @@ F1已经宣布将在2030年赛季重新引入备受车迷和车手期待的V8引
 
 *2026-12-28 09:50｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/706e9867ea3ac33c6d14543459f6a029681c136c764ca2d01c21e6ae0b797901?w=800&ssl=1&quality=75"></div><p align="center"><em>阿申纳未能保持领先优势最终只能带走和局的一分，主帅阿特塔赛后批评球队防守松散。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F706e9867ea3ac33c6d14543459f6a029681c136c764ca2d01c21e6ae0b797901%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>阿申纳未能保持领先优势最终只能带走和局的一分，主帅阿特塔赛后批评球队防守松散。 （路透社）</em></p>
 
 （伦敦法新电）“炮兵” 阿申纳 （Arsenal）新加坡时间星期一（12月28日）凌晨在 英超联赛 客场以1比1战平水晶宫（Crystal Palace），错失将榜首领先优势恢复至六分的良机；面对联赛失球最多的防线，他们却在进攻端缺乏锐利度，最终付出沉重代价，主帅阿特塔（Arteta）赛后批评球队防守松散。
 
@@ -1834,9 +1786,9 @@ F1已经宣布将在2030年赛季重新引入备受车迷和车手期待的V8引
 
 两队主帅对这场比赛结果各有不满：阿特塔对球队未能守住哈弗茨带来的领先优势感到十分愤怒；水晶宫主帅弗兰克（Frank）则认为，哈弗茨的进球应该因手球在先而判无效。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/896408ee4d905095a07c2d006edd10e006808092d84f2f1ce0fa395e13874d88?w=800&ssl=1&quality=75"></div><p align="center"><em>为蓝军包揽所有进球 佩德罗帽子戏法胜考文垂</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F896408ee4d905095a07c2d006edd10e006808092d84f2f1ce0fa395e13874d88&q=75"></div><p align="center"><em>为蓝军包揽所有进球 佩德罗帽子戏法胜考文垂</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/628478fc4b6c47b0491823c1d424f6efd84b949a6c8d083143e8aeb3d311119b?w=800&ssl=1&quality=75"></div><p align="center"><em>曼联两球挫森林逃离降级区 波切蒂诺力挺拉什福德成保级关键</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F628478fc4b6c47b0491823c1d424f6efd84b949a6c8d083143e8aeb3d311119b&q=75"></div><p align="center"><em>曼联两球挫森林逃离降级区 波切蒂诺力挺拉什福德成保级关键</em></p>
 
 阿特塔说：“上半场我们的表现非常出色，完全掌控了比赛。但下半场开始后，我们不断送给对手自由球，比赛踢得越来越混乱，局势也因此改变。
 
@@ -1858,7 +1810,7 @@ F1已经宣布将在2030年赛季重新引入备受车迷和车手期待的V8引
 
 *2026-12-28 09:27｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1661fee4fdbf3dd5007e81f65acf56d31229178285a91fdbedf93dbdb8d3ce9b?w=800&ssl=1&quality=75"></div><p align="center"><em>佩德罗伤愈复出后表现出色，他在这场比赛上演帽子戏法，一人包揽蓝军的所有进球。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1661fee4fdbf3dd5007e81f65acf56d31229178285a91fdbedf93dbdb8d3ce9b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>佩德罗伤愈复出后表现出色，他在这场比赛上演帽子戏法，一人包揽蓝军的所有进球。 （法新社）</em></p>
 
 （考文垂法新电）“蓝军” 切尔西 前锋佩德罗（Pedro）伤愈复出后表现出色，帮助球队在星期天（12月27日）以3比1击败考文垂（Coventry）。切尔西主帅阿隆索（Alonso）赛后盛赞这名球员是世界上最出色的前锋之一。
 
@@ -1870,9 +1822,9 @@ F1已经宣布将在2030年赛季重新引入备受车迷和车手期待的V8引
 
 对于他的表现，阿隆索说：“这是一场特别的比赛。对我而言，他是世界上最出色的前锋之一。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/873345c50f713dd0c6d261c1190f401900b1e92253449fa2c09cb3feb5dc72f0?w=800&ssl=1&quality=75"></div><p align="center"><em>阿利松双响送圣诞大礼 10人维拉客挫切尔西迎英超12场不败</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F873345c50f713dd0c6d261c1190f401900b1e92253449fa2c09cb3feb5dc72f0&q=75"></div><p align="center"><em>阿利松双响送圣诞大礼 10人维拉客挫切尔西迎英超12场不败</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c660749cbc89944ef0100c122eaa0c6ee3c4ac1829fc6a9c278aa67310d6ae25?w=800&ssl=1&quality=75"></div><p align="center"><em>比赛期间住家入贼 切尔西球星帕尔默珠宝与名表被盗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc660749cbc89944ef0100c122eaa0c6ee3c4ac1829fc6a9c278aa67310d6ae25&q=75"></div><p align="center"><em>比赛期间住家入贼 切尔西球星帕尔默珠宝与名表被盗</em></p>
 
 “他缺阵两个月后复出，立即展现出这样的影响力，上演帽子戏法，攻入关键进球，而且始终对对手构成威胁。
 
@@ -1894,7 +1846,7 @@ F1已经宣布将在2030年赛季重新引入备受车迷和车手期待的V8引
 
 *2026-12-28 09:00｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8af6072c535a840a1dacff63c6a84d982430a1ae1b695d5e7c267ff340790f6a?w=800&ssl=1&quality=75"></div><p align="center"><em>时隔两年再为曼联建功，拉什福德助球队锁定这场来之不易的胜利，成功逃离降级区。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8af6072c535a840a1dacff63c6a84d982430a1ae1b695d5e7c267ff340790f6a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>时隔两年再为曼联建功，拉什福德助球队锁定这场来之不易的胜利，成功逃离降级区。 （法新社）</em></p>
 
 （曼彻斯特法新电）凭借蒂勒曼斯（Tielemans）和拉什福德（Rashford）在下半场四分钟内连下两城，“红魔” 曼联 （Manchester United）星期天（12月27日）在英超联赛主场以2比0击败诺丁汉森林（Nottingham Forest），成功逃离降级区。
 
@@ -1906,9 +1858,9 @@ F1已经宣布将在2030年赛季重新引入备受车迷和车手期待的V8引
 
 他说：“这对我们而言是一场关键胜利。球队表现出色，踢得十分严谨稳健，本赛季首次在英超零封对手同样至关重要。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0116ddec426c58c572fa9c969011ad18c9b24adea1b535d3980044ee269ba4d4?w=800&ssl=1&quality=75"></div><p align="center"><em>曼联主帅波切蒂诺欲招揽美国前锋巴洛贡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0116ddec426c58c572fa9c969011ad18c9b24adea1b535d3980044ee269ba4d4&q=75"></div><p align="center"><em>曼联主帅波切蒂诺欲招揽美国前锋巴洛贡</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/82953f70446b71c95212358d578f2e4634c6d987b53206d5b6a27f084a939290?w=800&ssl=1&quality=75"></div><p align="center"><em>曼联英超保级“压力山大” 主场迎森林难言稳胜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F82953f70446b71c95212358d578f2e4634c6d987b53206d5b6a27f084a939290&q=75"></div><p align="center"><em>曼联英超保级“压力山大” 主场迎森林难言稳胜</em></p>
 
 Youri breaking the deadlock 🔓😍 pic.twitter.com/4tpQESGt83
 
@@ -1940,7 +1892,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 *2026-12-27 18:49｜谢松达*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/392602baa7e6d21c9cd9b18145e8b34bf21476283db698132b3d9ac02717fbd9?w=800&ssl=1&quality=75"></div><p align="center"><em>积分榜垫底的曼联将在主场迎战森林，这场非赢不可的战役对主帅和球员来说是巨大的压力。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F392602baa7e6d21c9cd9b18145e8b34bf21476283db698132b3d9ac02717fbd9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>积分榜垫底的曼联将在主场迎战森林，这场非赢不可的战役对主帅和球员来说是巨大的压力。 （路透社）</em></p>
 
 英超将在新加坡时间星期一（12月28日）凌晨上演焦点战，深陷降级区的 曼联 （Manchester United）将在老特拉福德球场迎战诺丁汉森林（Nottingham Forest）。对于曼联而言，这是一次扭转保级局势的重要机会，但面对近期五轮不败的森林，波切蒂诺（Pochettino）的球队恐怕难以全取三分。
 
@@ -1952,11 +1904,11 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 虽然上轮客场以 2比3不敌阿申纳 ，但曼联下半场展现出的反扑能力，多少让球迷看到一丝希望。尤其是队长布鲁诺·费尔南德斯（Bruno Fernandes）梅开二度，本赛季已在联赛贡献七个进球和四次助攻，是曼联摆脱困境的重要倚仗。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c3b7be160d22a2e12a6e4690fac670e9ab290d23fd2fdf7349ea583b48f4edcd?w=800&ssl=1&quality=75"></div><p align="center"><em>阿申纳水晶宫英超大战在即 阿特塔：非常危险</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc3b7be160d22a2e12a6e4690fac670e9ab290d23fd2fdf7349ea583b48f4edcd&q=75"></div><p align="center"><em>阿申纳水晶宫英超大战在即 阿特塔：非常危险</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68b4c302865bd549425e1a69dfc768905fa755f93e43c97356b87eb371bd70e0&q=75"></div><p align="center"><em>曼市客胜喜鹊 唐纳鲁马再犯低级失误</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a00e0a63fea65138e502ca28122a451282004cefadf4f04176d58115f9262dd0?w=800&ssl=1&quality=75"></div><p align="center"><em>尽管本赛季数据有所下滑，但红魔队长布鲁诺·费尔南德斯依旧是球队摆脱困境的最大倚仗。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa00e0a63fea65138e502ca28122a451282004cefadf4f04176d58115f9262dd0&q=75"></div><p align="center"><em>尽管本赛季数据有所下滑，但红魔队长布鲁诺·费尔南德斯依旧是球队摆脱困境的最大倚仗。（路透社）</em></p>
 
 不过，防守依然是波切蒂诺最头疼的难题。曼联本赛季16轮场场失球，已累计丢掉35球。两名中卫利桑德罗·马丁内斯（Lisandro Martinez）和德利赫特（De Ligt）本场比赛均因伤缺席，进一步削弱防线实力。
 
@@ -1966,7 +1918,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 森林主帅格拉斯纳（Glasner）也逐渐找到合适的战术组合。面对曼联漏洞百出的防线，球队或将通过吉布斯—怀特（Gibbs-White）的组织串联，以及近两仗都进球的前锋德拉普（Delap）和恩多耶（Ndoye）制造威胁。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/73366541d86c4f870b94278c87271bcc1f6ad86ab7a6910d3cdeb6efc29491fb?w=800&ssl=1&quality=75"></div><p align="center"><em>森林前锋德拉普（右二）和恩多耶（右三）近两仗都有进球，两人将是曼联后防的心头大患。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F73366541d86c4f870b94278c87271bcc1f6ad86ab7a6910d3cdeb6efc29491fb&q=75"></div><p align="center"><em>森林前锋德拉普（右二）和恩多耶（右三）近两仗都有进球，两人将是曼联后防的心头大患。（路透社）</em></p>
 
 不过，森林的客场表现并不稳定，最近六场英超做客未尝胜绩，仅取得三和三负。即便最近五次联赛交手稍占优势（三胜一和一负），但面对急于抢分的曼联，森林断然不会掉以轻心。
 
@@ -1980,7 +1932,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 *2026-12-27 17:14｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/23d2cf31a7035260d97c0060f137d48508b80c34e7acb79f9496217282f5a374?w=800&ssl=1&quality=75"></div><p align="center"><em>与水晶宫即将展开较量，阿申纳主帅阿特塔（图）认为尽管对手排名低，却也不是容易战胜的。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F23d2cf31a7035260d97c0060f137d48508b80c34e7acb79f9496217282f5a374%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>与水晶宫即将展开较量，阿申纳主帅阿特塔（图）认为尽管对手排名低，却也不是容易战胜的。 （路透社）</em></p>
 
 （伦敦讯） 阿申纳 （Arsenal）主帅阿特塔（Arteta）将与水晶宫（Crystal Palace）的对决形容为“非常危险”的比赛，并要求麾下球员在冲击蝉联联赛冠军的征程中必须保持强劲势头，绝不能有丝毫松懈。
 
@@ -1992,9 +1944,9 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 “我看了他们最近四场比赛，对阵水晶宫肯定会非常艰难，我们对此心中有数。当然，我们也有能力赢下比赛。这支球队每天展现出来的饥饿感、求胜欲望和竞争精神，是我认为他们身上最宝贵的特质。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2764ceedc65199f7f0fa38f7e1fe3f6e5a5260c5db0b8244fc77410abcb16fe8?w=800&ssl=1&quality=75"></div><p align="center"><em>欣谢尔伍德双响横扫富勒姆 布赖顿仍遭曼市反超排英超第三</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2764ceedc65199f7f0fa38f7e1fe3f6e5a5260c5db0b8244fc77410abcb16fe8&q=75"></div><p align="center"><em>欣谢尔伍德双响横扫富勒姆 布赖顿仍遭曼市反超排英超第三</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/87ed0f376c19a5113f2c470bad437a5223d50ef863e4147ec48cca0ee3806325?w=800&ssl=1&quality=75"></div><p align="center"><em>红军受裁判争议所累 英超客场1比1遭赫尔市逼平</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F87ed0f376c19a5113f2c470bad437a5223d50ef863e4147ec48cca0ee3806325&q=75"></div><p align="center"><em>红军受裁判争议所累 英超客场1比1遭赫尔市逼平</em></p>
 
 这是埃泽（Eze）去年从水晶宫转会阿申纳后，再度回到老东家作战。他本赛季至今仅在英超首发五次，在左路进攻位置上阿特塔更倾向于选择索利斯（Tzolis）。
 
@@ -2010,7 +1962,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 *2026-12-27 16:19｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/073654956eddd14aeec86aa87bea420e7e9aa89024fa087ec3c721436bb2906a?w=800&ssl=1&quality=75"></div><p align="center"><em>小牛当家球星弗拉格（左）交出双响成绩单，在主场逆转布克领军的太阳。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F073654956eddd14aeec86aa87bea420e7e9aa89024fa087ec3c721436bb2906a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>小牛当家球星弗拉格（左）交出双响成绩单，在主场逆转布克领军的太阳。 （法新社）</em></p>
 
 （洛杉矶综合电）在新加坡时间星期天（12月27日）进行的 美国职业篮球赛 （NBA）中，弗拉格（Flagg）贡献41分和追平职业生涯最高的15次助攻，帮助达拉斯小牛（Dallas Mavericks）扭转第三节一度落后14分的颓势，最终在主场以117比109逆转菲尼克斯太阳（Phoenix Suns），并取得四连胜。
 
@@ -2022,9 +1974,9 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 在当天的其他场次中，底特律活塞（Detroit Pistons）的伊赛亚·乔（Isaiah Joe）砍下赛季新高的28分，帮助球队在客场以115比106击败芝加哥公牛（Chicago Bulls）。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf0701ef7c040a6b46f4c51b14b4fa978d35e08fe2ef398d7362613ce3df09bb?w=800&ssl=1&quality=75"></div><p align="center"><em>NBA中场表演突然晕倒 热浪啦啦队员发文报平安</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf0701ef7c040a6b46f4c51b14b4fa978d35e08fe2ef398d7362613ce3df09bb&q=75"></div><p align="center"><em>NBA中场表演突然晕倒 热浪啦啦队员发文报平安</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7f4f8610c89b94cb0eedf3ab5a1ea7f4a3017a1d6932e36747ad1e1352144c0d?w=800&ssl=1&quality=75"></div><p align="center"><em>圣诞大战重演总决赛马刺险胜尼克斯 詹姆斯回洛城写父子对决历史</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f4f8610c89b94cb0eedf3ab5a1ea7f4a3017a1d6932e36747ad1e1352144c0d&q=75"></div><p align="center"><em>圣诞大战重演总决赛马刺险胜尼克斯 詹姆斯回洛城写父子对决历史</em></p>
 
 活塞前锋柯林斯（Collins）开局仅几秒钟，便因左脚踝受伤退场。柯林斯随后被确认无法回归，这令本就缺少康宁汉姆（Cunningham）和杜伦（Duren）的活塞雪上加霜，也为本场比赛的胜利蒙上一层阴影。
 
@@ -2046,7 +1998,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 *2026-12-27 16:08｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7c1ef7b3770b3f066b444f2a17b0ced257eb43bccc6171f5090853e6de924d50?w=800&ssl=1&quality=75"></div><p align="center"><em>布里尔顿·迪亚斯（22号）为设菲尔德联队攻入制胜球。 （取自设菲尔德联队IG）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c1ef7b3770b3f066b444f2a17b0ced257eb43bccc6171f5090853e6de924d50%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>布里尔顿·迪亚斯（22号）为设菲尔德联队攻入制胜球。 （取自设菲尔德联队IG）</em></p>
 
 （伦敦法新电）在设菲尔德联队（Sheffield United）星期六（12月26日）以1比0击败英冠领头羊米德尔斯伯勒（Middlesbrough）后，主帅怀尔德（Wilder）指出，他的球队战胜了“这个联赛中最出色的队伍”。
 
@@ -2058,7 +2010,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 “他们创造的机会比我们多一点。我认为我们在创造机会方面做得不够好。我们有很多球员缺阵。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/87ed0f376c19a5113f2c470bad437a5223d50ef863e4147ec48cca0ee3806325?w=800&ssl=1&quality=75"></div><p align="center"><em>红军受裁判争议所累 英超客场1比1遭赫尔市逼平</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F87ed0f376c19a5113f2c470bad437a5223d50ef863e4147ec48cca0ee3806325&q=75"></div><p align="center"><em>红军受裁判争议所累 英超客场1比1遭赫尔市逼平</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2764ceedc65199f7f0fa38f7e1fe3f6e5a5260c5db0b8244fc77410abcb16fe8&q=75"></div><p align="center"><em>欣谢尔伍德双响横扫富勒姆 布赖顿仍遭曼市反超排英超第三</em></p>
 
@@ -2076,7 +2028,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 *2026-12-27 15:43｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/57de6e995d14a040982a07128caa876b1260cbe0d4b52dc87c2b97dc7590c9a4?w=800&ssl=1&quality=75"></div><p align="center"><em>利物浦中场麦卡利斯特上半场建功，为球队建立1比0的领先优势。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F57de6e995d14a040982a07128caa876b1260cbe0d4b52dc87c2b97dc7590c9a4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>利物浦中场麦卡利斯特上半场建功，为球队建立1比0的领先优势。 （路透社）</em></p>
 
 （赫尔法新电）“红军” 利物浦 （Liverpool）新加坡时间星期天（12月27日）凌晨受裁判的争议性决定所累，客场遭到“老虎”赫尔市（Hull City）1比1逼和，保持在联赛榜第四名。与此同时，同城死敌埃弗顿（Everton）主场0比2不敌桑德兰（Sunderland），无法扭转往下沉沦的颓势。
 
@@ -2117,6 +2069,64 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 此役战罢，桑德兰以17积分位居联赛第15位，以一分之差落后第14的埃弗顿。
 
 標籤：英超、足球、利物浦、英超联赛
+
+
+---
+### FIDReC调高审裁上限逾两年 350起索赔案超15万元
+
+*2026-12-28｜傅丽云*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fda3b66ed9424303d85f9e34375dd2ef075cdf49ad71443d33d13b4f9c1012d8e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新加坡金融业争议调解中心（FIDReC）总裁蔡惠涵说，目前没有计划在短期内调高15万元的审裁索赔上限，但会继续密切关注索赔金额的变化趋势和消费者的需求，并对检讨上限持开放态度。 （萧紫薇摄）</em></p>
+
+理财顾问通过短信承诺投资保本，一名女子投入20万元购买基金，却在一年半后血本无归。她向金融业争议调解中心索赔，支付50元审裁费后，最终凭双方往来的手机短信，成功获赔15万元。
+
+金融业争议调解中心（Financial Industry Disputes Resolution Centre，简称FIDReC）自2024年7月起，将每起索赔的审裁上限从10万元提高至15万元，让消费者有机会通过审裁获得更高赔偿。
+
+FIDReC总裁蔡惠涵答复《联合早报》询问时说，从2024年7月1日至2026年11月30日，中心处理完毕的个案中，有666起索赔额超过10万元，其中超过一半（350起）的索赔额高于现行15万元的审裁上限。
+
+在这666起个案中，有173起（约26%）是双方达成和解，或消费者接受审裁裁决。
+
+FIDReC提供免费调解服务，个人申请审裁则须为每起索赔缴付50元审裁费，另加消费税。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb3f9c1a4c49c081bc36312058352093b810df80e3419ebe7c03319b8d136e6ee&q=75"></div><p align="center"><em>社区医院未必符合保单定义 男子住院50天索取津贴遭拒</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e751d3284b19ab1d769d620ef9324478fb62490b699e7e951960a109c050c2b&q=75"></div><p align="center"><em>金融业索偿案创新高 诈骗索偿中位数5000元 投诉者过半51岁以上</em></p>
+
+15万元的索赔上限只适用于审裁，调解不设金额上限。索赔额超过15万元的消费者若调解不成，可同意将索赔额限制在15万元以内，进入审裁程序。金融机构若同意，中心也可审裁索赔额超过15万元的个案。
+
+不过，消费者若同意降低索赔额，并接受对自己有利的审裁裁决，就不能再通过法庭或其他途径追讨超出上限的款项。
+
+至于是否进一步提高上限，蔡惠涵说：“我们目前没有计划在短期内调高15万元的审裁索赔上限，但会继续密切关注索赔金额的变化趋势和消费者的需求，并对检讨上限持开放态度。”
+
+根据FIDReC在2025／26财政年报中披露的投资纠纷个案，40岁出头的美玲在一次华社活动上认识理财顾问佩雯（两人均为化名），随后加入对方设立的投资信息交流群组。
+
+美玲私下联系佩雯，说明自己约三年后须动用积蓄，希望找到类似定期存款、但回报稍高的稳健投资。
+
+佩雯推荐一只基金，称每年可取得6.3%的固定回报。美玲追问本金和回报是否有保证，佩雯通过短信回复：“是的，保证本金。”
+
+美玲隔天便投入20万元。约一年半后，她接获通知，得知基金投资失败，无法收回投资款，遂向FIDReC申诉，向佩雯任职的金融机构索赔。
+
+双方调解不成，案件进入审裁程序。审裁员审阅两人的往来短信后认为，美玲是在佩雯明确承诺保本后才决定投资，金融机构不能仅以美玲已签署相关文件为由免除责任。
+
+审裁员最终裁定美玲的索赔成立，她已收到15万元赔款。
+
+FIDReC在2025／26财政年共接获5344起索偿案，同比增加23%，创中心成立21年来新高。
+
+中心指出，个案经理留意到，消费者因不满所购买的商品或服务而要求银行拒付（chargeback，也称退单）所引发的纠纷有增加趋势，但目前没有详细统计数据。
+
+年报披露，内容创作者杰基（化名）在10个月内，多次向同一家商家购买数码工具和学习资料，希望提高网上平台的互动率。由于使用效果不如预期，他向商家要求退款不果，转而向发卡银行申请拒付。
+
+尽管相关交易已超过一般申请拒付的期限，银行仍酌情代他提出申请，但商家提供证据，证明产品和服务已交付并使用，拒绝退款。
+
+杰基随后向FIDReC申诉，认为银行应调查商家提供的产品和服务是否令人满意。
+
+调解期间，银行提出可付费通过信用卡组织的争议处理机制进一步申诉，但杰基拒绝，选择进入审裁程序。
+
+审裁员最终驳回他的索赔，指出中心审查的是银行处理交易纠纷时有无失当，而非商家提供的产品和服务是否符合消费者的期望。银行作为付款中介，无须调查商家的业务运作，也无须评断产品和服务的质量。
+
+FIDReC提醒，拒付申请须按信用卡组织的规则处理，每起申请都须根据具体情况和证据审查。消费者过去成功申请拒付，不代表日后类似申请也会获批。
+
+標籤：金融业、索赔、消费、投资、投资理财
 
 
 ---
@@ -2688,47 +2698,63 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 
 ---
-### 偷拍性爱视频恐吓已婚妇 男子监22周
+### 梁杰财母亲已知儿子死讯
 
-*2026-12-27 14:23｜李耀文*
+*2026-12-28 08:44｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F4f5aff79333d046ea4f39537dbc3d5f560a789bde6c2d957e96d739fe47de9f7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>被告偷拍性爱视频恐吓已婚妇。 （示意图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F09c8d90c57684b6aeb18d953c160bfdd5d79f2f3515fd2b5246e91412ec3c1f9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国广东厨师梁杰财遗体告别仪式当地时间12月18日在美国纽约市布鲁克林区举行。除亲友外，大批民众也专程前往送别。 （中新社）</em></p>
 
-男子约已婚妇到酒店开房并偷拍性爱视频，对方中途借故离开后，他以截图恐吓逼迫再发生关系，还勒索钱财，被判坐牢22周。
+中国广东厨师梁杰财11月25日在美国纽约下班回家途中，在地铁上被三名青少年人袭击，12月4日伤重身亡。梁杰财的家属星期天（12月27日）上午飞抵广州，返回家乡将他的死讯告知其75岁母亲。
 
-缅甸籍被告索敏图（24岁，Saw Min Htoo）面对一项偷拍及两项恐吓散播偷拍录像的控状，他承认其中两项，余项待法官下判时一并考虑。
+综合红星新闻、新民周刊等报道，梁杰财老家广东恩平圣堂镇的村民称，他的家属星期天上午9时30分抵达后，就前往看望他的母亲，“老人家今天刚得知儿子离世消息，来了很多人，但我们没有进去看，不知道是何种方式告诉老人家的。”
 
-受害者是一名31岁的菲律宾籍妇女。为保护受害者，法官令媒体不得报道任何会泄露其身份的资料。
+据报道，梁杰财老家如往常一样平静，鲜有人走动。村口一名老人星期天上午看到梁杰财家属一行七人抵达老家，随后将他的母亲接走离开老屋。
 
-案情显示，被告经TikTok结识受害者，互传短信后，同意于今年9月11日在被告下榻的廉价酒店见面并发生关系。当天傍晚5时30分，被告趁受害者在酒店浴室冲凉时，将手机藏在隐蔽处并开启录影，打算拍下两人性爱视频供日后观看。
+一名村干部称，梁杰财家属安抚工作目前正稳步推进，他的老母亲已于星期天上午获悉梁杰财离世消息。村里也已统一告知村民，尽量不对外透露梁杰财一家的情况，以切实保护好他的家人。
 
-不料，两人胡搞约10分钟至15分钟后，受害者称当晚须出国，匆匆离去。被告疑心对方不喜欢自己，隔天传了一段性爱视频截图给对方，扬言若遭封锁便将视频放上网。
+梁杰财家属一行七人从纽约搭乘的班机星期天凌晨3时50分降落在广州白云机场。他们随后低调离开。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F21e89b06a64c2984325895885c02309c5cb1fd2c8a768ee1eeb48c394aae16d1&q=75"></div><p align="center"><em>六天内泳池厕所偷拍38男洗澡 六旬叔监17周</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84e06b4417f5dcd915252a5bc3801f704e227120d441fb4b8b290731d71d113b&q=75"></div><p align="center"><em>梁杰财家属将返华 告知梁母儿子死讯</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd8ce82c6ce03c87b5c7a3f6b7aeb084b4629cd1323d647fde638118a55417ea1&q=75"></div><p align="center"><em>不甘外遇对象分手 男子散播性爱视频报复监20周</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Facaeb89dfa0824567aae54efa60143785aee48aabe33a8f334855609063ff275&q=75"></div><p align="center"><em>梁杰财家人飞抵广州 将返乡告知梁母噩耗</em></p>
 
-受害者哀求被告放她一马，称自己有丈夫和孩子，希望被告不要上传视频。
+梁杰财家属代理律师莫虎称，抵达广州后，梁杰财的表弟吴继明将与家人一同前往广东恩平送去梁杰财的牌位，并向梁杰财母亲告知他上月离世消息。
 
-被告随后要求与受害者再次见面发生性关系，但受害者不肯，被告因此于同月13日向她索讨150元。他继而发出一小段视频及受害者一名友人TikTok账号的截图给对方。
+另据极目新闻报道，吴继明星期天深夜发文追念梁杰才时说，“表哥啊，我们竟以这样的方式‘荣归故里’。”
 
-受害者恐视频被传给友人，最终转账30元。
+吴继明写道：“表哥啊，我们回来了。回到了我们熟悉的故乡，回到了你日夜挂念的妈妈身边……”
 
-被告发现妇女付款后不再回复，竟在当天五小时内发出51则短信、拨打19通电话骚扰。
+他回忆往年，身为厨师的梁杰财在节日时往往正忙碌，家人总延后聚餐等他下班，他是家里不可或缺的一员。如今，属于他们家的节日团聚，停留在感恩节前夕。
 
-他更在短信中恐吓，若对方不接电话，便会把视频发给她的家人和友人。
+吴继明向所有坚守灶台、成全他人团圆的厨师群体致敬，他说，表哥也曾是他们中的一员，而今年，表哥“休息了”。
 
-今年9月23日，被告又恐吓受害者，说他会把视频发到一个群组里。他知悉对方来自菲律宾，10月1日又威胁会把视频上传至社交媒体及一个菲律宾群组。
+標籤：纽约、广东、美国、中国
 
-警方在接获受害者报案后，于今年10月8日逮捕被告。
 
-被告自行求情时称自己是初犯，也是家中唯一经济支柱，须工作赚钱奉养年迈父母，恳请法官轻判。
+---
+### 京沪高铁今起一站直达 最快仅需4小时零8分
 
-控方陈词时指出，被告多次恐吓受害者，企图逼迫对方见面发生性关系，还向她索款，令受害者承受精神折磨。
+*2026-12-28 08:43｜联合早报*
 
-控方续指，被告属预谋干案，偷拍行径也严重侵犯隐私，因此促请法官判处他坐牢22周至27周。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0f0e7c4eadb0f2e50d9baedf3e4f300a4f4e4f3c7e83b9234c3fd8518b025b7f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国全国铁路12月28日零时起实行2027年第一季度列车运行图。图为12月25日，中国铁路上海局集团有限公司上海机辆段‌高铁司机在模拟驾驶平台上进行途中标准化作业练习，为新图实施做准备。 （中新社）</em></p>
 
-標籤：民生民声、偷拍、性爱视频、恐吓、法庭新闻
+中国客流量最大的高铁线路之一京沪高铁，星期一（12月28日）起首次开行一站直达列车，北京至上海最快仅需4小时零8分。
+
+据央视新闻报道，中国全国铁路星期一零时起实行2027年第一季度列车运行图。新运行图实施后，京沪间首次开行一站直达高铁动车组列车四列。
+
+星期一上午9时20分，G3次复兴号智能动车组将从北京南站始发，中途一站不停，直达上海虹桥站，全程4小时08分。
+
+G3次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组设计，总定员1347人，最高运行时速350公里。
+
+此次调图后，京沪高铁列车将全部采用复兴号动车组担当并按时速350公里高标运行，平均旅行速度提升3.6%，
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe547a6702dd057d706d245218a0ddf9777376c6652820b3d82c8d60d0223b9b3&q=75"></div><p align="center"><em>京沪高铁再提速 列车将全部按时速350公里运行</em></p>
+
+京沪高铁共安排开行628列列车，其中停站少、旅时短的大站快车141列，较调整前增加52列。
+
+京沪高速铁路连接京津冀（北京、天津、河北）和长江三角洲两大经济区，区域经济增长快，人口密度大，城市化程度高，具有良好的客流基础。
+
+另据央视新闻报道，香港西九龙与上海虹桥之间的高铁列车运行时间也进一步缩短，两地之间最快仅需8小时16分。
 
 
 ---
@@ -2778,7 +2804,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-28 05:00｜戴庆成*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7c8257ab2be4dbd1a2203e266f59be5345527f837af4b83d63689067aa091b8b?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c8257ab2be4dbd1a2203e266f59be5345527f837af4b83d63689067aa091b8b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 12月21日，中国国家主席习近平（右）在北京中南海会见赴京述职的香港特首李家超。这是李家超本届特首任内最后一次述职。 （新华社）
 
@@ -2796,7 +2822,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-27 23:09｜刘柳*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0814a64c5ebfb80d2a3c0dae45ccb43ab5a480153ac25e068326d611b679f91?w=800&ssl=1&quality=75"></div><p align="center"><em>最新一期《中国纪检监察》集中刊登数篇文章，聚焦系统性惩治“蝇贪蚁腐”，并披露中纪委直接指导县级办案，打掉一批侵害民利的“小官大贪”。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0814a64c5ebfb80d2a3c0dae45ccb43ab5a480153ac25e068326d611b679f91%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>最新一期《中国纪检监察》集中刊登数篇文章，聚焦系统性惩治“蝇贪蚁腐”，并披露中纪委直接指导县级办案，打掉一批侵害民利的“小官大贪”。 （路透社）</em></p>
 
 中共中央纪委和国家监委机关刊物《中国纪检监察》今年最后一期集中刊登多篇文章，聚焦系统性惩治“蝇贪蚁腐”，并披露中纪委直接指导县级主战场办案，打掉一批侵害民利的“小官大贪”。
 
@@ -2808,9 +2834,9 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 本期杂志至少还有五篇与“蝇贪蚁腐”直接相关的文章。其中一篇提到，整治“蝇贪蚁腐”重点聚焦农村集体“三资”（资金、资产和资源）、医保基金、养老服务等领域，严查贪污侵占、截留挪用、虚报冒领、优亲厚友等侵害群众利益问题。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792?w=800&ssl=1&quality=75"></div><p align="center"><em>下午察：中共打虎再破纪录 “还有很多人等着处理”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792&q=75"></div><p align="center"><em>下午察：中共打虎再破纪录 “还有很多人等着处理”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b45c35b51ccb9718fa9d59362f111be405f8f2b4892512cf7eeb96e289dcdee3?w=800&ssl=1&quality=75"></div><p align="center"><em>中共政治局开民主生活会 港媒：二十一大前高层集中“政治体检”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb45c35b51ccb9718fa9d59362f111be405f8f2b4892512cf7eeb96e289dcdee3&q=75"></div><p align="center"><em>中共政治局开民主生活会 港媒：二十一大前高层集中“政治体检”</em></p>
 
 “蝇贪蚁腐”主要指中国基层干部以及村级管理人员等，利用手中“小微权力”谋取私利、侵害民众利益的行为。
 
@@ -3082,47 +3108,81 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 
 ---
-### 中国完成对美两起贸易壁垒调查 将适时公布结论
+### 美国会对古巴动武吗？五点看懂美古紧张局势
 
-*2026-12-27 17:20｜联合早报*
+*2026-12-28 09:27｜张梖真*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff8b99f03da93a1123728d93288627d71b2ef0283b279a5e2d0d598e2d54b525f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国商务部星期天（12月27日）宣布，已完成对美国的两起贸易壁垒调查，将适时公布最终调查结论。图为今年9月25日悬挂在美国华盛顿白宫附近安全围栏上的中美国旗。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a1ec48ac1b2b9b067a9d737ca16d999091c1753ed39db20c2386719af12d0a4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月27日，几辆载客的电动三轮车行驶在古巴首都哈瓦那郊区的街道上，其中一辆挂着美国国旗。 （路透社）</em></p>
 
-中国商务部宣布，针对美国“破坏全球产供链”和“阻碍绿色产品贸易”发起的两起贸易壁垒调查已如期完成，将适时公布最终调查结论。
+美军近期在加勒比海展开海上和两栖演习，并宣布将 向驻古巴的关塔那摩湾海军基地增派人员和调拨更多资源 。面对外界日益升温的军事干预揣测，正在佛罗里达州度假的美国总统特朗普依旧重复过去几个月来的说法：“看看接下来会发生什么。”
 
-据央视新闻报道，中国商务部新闻发言人星期天（12月27日）就上述两起调查的进展答记者问时说，作为对美国两起涉华301调查的回应，商务部依据《对外贸易法》和《对外贸易壁垒调查规则》，今年3月27日宣布对等发起两起贸易壁垒调查，并于9月27日将调查期限延长三个月至12月27日。
+美联社报道，特朗普星期天（12月27日）再度前往位于佛罗里达州西棕榈滩的高尔夫球俱乐部，逗留数小时。与此同时，即将重掌美国国会参众两院的民主党人纷纷公开敦促特朗普政府不要对古巴动武，古巴领导人则誓言绝不投降。
 
-发言人说，立案后，商务部依照有关法律规定，公平、公正、公开地开展调查。“截至目前，两案调查已如期完成，商务部已依法得出最终调查结论，将适时公布。”
+美古关系为何陷入数十年来的最低谷？ 特朗普对古巴的立场 又经历了哪些变化？以下是美古紧张局势的五大看点：
 
-美国贸易代表办公室今年3月先后以制造业结构性产能过剩、未有效禁止进口强迫劳动产品为由，分别对包括中国在内的16个和60个经济体发起301调查。北京随后宣布启动上述两项调查作为回应。
+正在佛罗里达州度假的特朗普星期天再度前往西棕榈滩的高尔夫球俱乐部，逗留数小时。即将重掌国会两院的民主党人则纷纷公开反对美国对古巴动武。
 
-根据中国商务部今年3月发布的公告，针对美国“破坏全球产供链”的调查，涵盖美国限制或禁止中国产品进入美国市场、限制或禁止高新技术产品对华出口，以及限制或禁止两国在关键领域的双向投资等措施。
+预计明年1月出任众议院议长的杰弗里斯在社交媒体X平台发文说：“古巴的人道主义危机必须解决。发动侵略战争解决不了问题。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff2dce04384f0de412d9a823a00c5628fa810e1ad3d74955b36ad96bb74b851b9&q=75"></div><p align="center"><em>中国商务部：中美将落实贸易休战协议进一步延期</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe95203b22fee31562a913c4bd85d986a3f802fa2da36f2efdec0615c43c1352a&q=75"></div><p align="center"><em>加勒比共同体愿居中调解 避免美古军事冲突</em></p>
 
-针对美国“阻碍绿色产品贸易”的调查，则涉及美方限制中国绿色产品输美、减缓新能源项目部署，以及限制绿色产品相关技术合作等措施。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9c7c8dbb336e14fbc4da5b84b8a0dd772621bed02dbf16209626edb853200c44&q=75"></div><p align="center"><em>美军集结引发动武揣测 古巴誓言绝不投降</em></p>
 
-中国商务部当时称，上述做法可能严重损害中国企业的贸易利益，部分措施涉嫌违反世界贸易组织规则，以及中美两国共同缔结或参加的其他经贸条约或协定。
+参议院外交关系委员会候任主席昆斯和军事委员会候任主席里德星期天也发表联合声明，强调古巴对美国不构成直接威胁。
 
-標籤：中美关系、关税、贸易、中国、中国商务部
+今年1月，美国特种部队在抓捕委内瑞拉总统马杜罗的行动中，打死32名古巴精锐警卫。当时特朗普和现在一样，身处佛罗里达州的海湖庄园。
+
+据古巴共产党机关报《格拉玛报》报道，古巴国家主席迪亚斯-卡内尔星期六（26日）说，古巴清楚可能遭受侵略的危险，并一直为此做准备，“我们绝不会投降，也绝不会被打个措手不及”。
+
+古巴保卫革命委员会也警告，美方若发动袭击，将造成一场毫无正当理由的“血洗”。
+
+特朗普政府在实施数十年的对古贸易禁运基础上追加制裁，并实施广泛的能源和金融限制措施，几乎切断古巴所有石油进口渠道。
+
+在特朗普政府威胁其他国家不得向古巴供应燃料之际，多米尼加共和国当局星期六从一艘驶往古巴的船只上扣押约26万5000公升柴油。
+
+美国若对古巴动武，将是两国自1961年猪湾入侵行动失败以来最直接的军事对抗。当年，1400名接受美国中央情报局训练的古巴流亡者试图推翻菲德尔·卡斯特罗，但行动在三天内就被粉碎。
+
+特朗普星期四（24日）再次称古巴是一个“失败的国家”，并透露身为古巴移民后代的美国国务卿鲁比奥正与古巴领导人对话。
+
+特朗普也说：“我们不希望他们拥有对美国构成任何威胁的军事力量，哪怕是很小的威胁。”
+
+“他们不能拥有任何哪怕只是具有潜在进攻性的武器。”
+
+自马杜罗被捕以来，特朗普对古巴的立场一直摇摆不定。他有时暗示古巴政府已虚弱到可能自行垮台，有时又扬言要解决美古自1959年古巴革命以来的遗留问题。
+
+今年2月，美国对伊朗开战前一天，特朗普提出“友好接管古巴”的可能性。到了5月，尽管特朗普扬言“下一个就是古巴”，美国官员却表明暂无动武计划。
+
+美国检方也已以谋杀等罪名起诉95岁的古巴前领导人劳尔·卡斯特罗，指他涉嫌参与1996年击落两架民用飞机的事件。一些人认为，这可能是美方准备仿效抓捕马杜罗的做法，对劳尔采取类似行动的前奏。
+
+標籤：透视国际、美国、古巴、特朗普
 
 
 ---
-### 渤海海峡黄海北部部分海域将执行军事任务两周
+### 特朗普：美联储是美国“最大敌人” 比中俄更危险
 
-*2026-12-27 16:05｜联合早报*
+*2026-12-28 08:35｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e5351d4b1d24dfb764a52fa1f89ad331f3abb0a7c88dd6741e1685b02f3568d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普星期天再次施压美联储降息。图为美联储位于华盛顿的办公楼。 （路透社档案照片）</em></p>
 
-中国海事部门发布航行警告，渤海海峡黄海北部部分海域从星期天（12月27日）下午起执行为期两周的军事任务，期间禁止船舶驶入。
+美国总统特朗普再次向美联储施压，要求央行降息，甚至在社媒放话称，美联储比中国或俄罗斯更危险，是美国“最大、最危险的敌人”。
 
-据中国海事局网站消息，大连海事局发布航行警告，星期天下午4时至明年1月10日下午4时，渤海海峡黄海北部部分海域执行军事任务，禁止驶入。
+特朗普星期天（12月27日）在自家社媒平台Truth Social发文写道：“不是中国、俄罗斯或其他任何人，美联储才是我们国家最大、最危险的敌人。”
 
-此前，秦皇岛海事局也发布航行警告，星期天零时至星期三（30日）零时，渤海部分海域开展军事活动，禁止驶入。
+他接着说，当美联储“摧毁我们的财富”，拒绝让过去两年建成的“伟大经济引擎”发挥应有作用时，非常糟糕的事情就会发生，而且会迅速发生。他并称，美国应有全球最低的利率。
 
-这两则航行警告都未披露相关军事任务及活动的具体内容。
+美联储今年已两度加息，最近一次在本月初，以通胀持续为由将利率调高至4.25%。
 
-標籤：军事、中国、解放军
+开启第二任期以来，特朗普对美联储独立性的冲击前所未有，不仅试图解雇一名美联储理事，还对美联储前主席鲍威尔启动刑事调查。特朗普在帖文中写道，美国必须认真审视未来的成本结构，并指瑞士等基准利率接近零的经济体“正受到美国的大幅补贴”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0eeebe1036390ea0b2d693854978b176b29e3352effe39a0da3a19b78b22a83d&q=75"></div><p align="center"><em>美元涨势停滞带动金价反弹 今年迄今跌逾15%恐创2013年来最差</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb59ad7832c561756418e1b2c8f3437c3973be916d71ced490cfc6188a9a0a633&q=75"></div><p align="center"><em>贝森特：AI领先巩固美元地位 25年后仍会是全球主要储备货币</em></p>
+
+这呼应了特朗普前一周的说法。他在12月23日发文称：“我们面临的最大问题不是中国，而是美联储，以及他们那些荒唐的加息！”
+
+不过，尽管过去常就利率问题炮轰鲍威尔，特朗普至今仍未对自己提名的美联储接班人沃什发难。
+
+標籤：特朗普、美国联邦储备局、降息
 
 
 ---
@@ -3192,7 +3252,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-28 08:02｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1b5a0f57d6abf8f4e105ed0e64752bf171cd67f2a687307ace887b7bf5fe5eeb?w=800&ssl=1&quality=75"></div><p align="center"><em>美以对伊战事持续十个月，既未促成伊朗政权更迭，也未能彻底终结伊朗核武发展能力。图为2026年9月27日，德黑兰街头展出的导弹与印有最高领袖穆杰塔巴肖像的横幅。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1b5a0f57d6abf8f4e105ed0e64752bf171cd67f2a687307ace887b7bf5fe5eeb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美以对伊战事持续十个月，既未促成伊朗政权更迭，也未能彻底终结伊朗核武发展能力。图为2026年9月27日，德黑兰街头展出的导弹与印有最高领袖穆杰塔巴肖像的横幅。 （路透社档案照片）</em></p>
 
 一份此前从未公开的空军内部委托报告指出，美军在伊朗战争初期暴露出规划、目标锁定与通信等多重失误，不仅拖慢行动节奏，更可能削弱美国未来在重大战事中的应对能力。
 
@@ -3206,7 +3266,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a647920191c2b0c35fef4141278ade27275d8601b5f88bf01bbf5b9e8eff9bd&q=75"></div><p align="center"><em>战事挤压财政 伊朗明年预算优先强军</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e28c7e9e85a613a7ad125a2c177f0d11516fe87b4c6f4cbfbe8f4c0fed85d325?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗称战时采取特别措施 保障中国船只安全通过霍尔木兹海峡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe28c7e9e85a613a7ad125a2c177f0d11516fe87b4c6f4cbfbe8f4c0fed85d325&q=75"></div><p align="center"><em>伊朗称战时采取特别措施 保障中国船只安全通过霍尔木兹海峡</em></p>
 
 报告也点出战事初期关键岗位人手短缺及美军依赖技术的问题。空军参战时缺乏足够人员识别、审核目标及规划行动，投弹与发射导弹后也难判定毁伤程度。兰德举例称，美军轰炸一处伊朗导弹基地后，空军耗时两至三天完成战损评估，届时伊方已挖出基地并重新启用，修复速度甚至快于美方判定是否已被摧毁的速度。
 
@@ -3234,9 +3294,9 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 世界银行今年5月发布的索马里经济报告指出，索马里高度依赖海外汇款。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe26e9a4c8796ceeb3918c21dce570c19c7d46614d7f8b3dc7d14b2c23583940?w=800&ssl=1&quality=75"></div><p align="center"><em>美国限数千名索马里难民明年2月中离境</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe26e9a4c8796ceeb3918c21dce570c19c7d46614d7f8b3dc7d14b2c23583940&q=75"></div><p align="center"><em>美国限数千名索马里难民明年2月中离境</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/14af6b138b745ab0a09cbaf2aff664bc1fe80e16556889d1776d9cdcac3330a8?w=800&ssl=1&quality=75"></div><p align="center"><em>延续逾30年后 联合国结束驻索马里和平建设任务</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F14af6b138b745ab0a09cbaf2aff664bc1fe80e16556889d1776d9cdcac3330a8&q=75"></div><p align="center"><em>延续逾30年后 联合国结束驻索马里和平建设任务</em></p>
 
 国际货币基金组织预计，索马里2026年收到的海外汇款将达28亿美元，相当于国内生产总值（GDP）的20%。
 
@@ -3256,7 +3316,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-28 07:23｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ca02e87bb9c399cddab27a1034e6d3576843041c92f384d700f9854aff69a13?w=800&ssl=1&quality=75"></div><p align="center"><em>12月27日，萨伊契奇（中）在塞尔维亚首都贝尔格莱德的竞选总部与支持者庆祝胜选。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ca02e87bb9c399cddab27a1034e6d3576843041c92f384d700f9854aff69a13%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月27日，萨伊契奇（中）在塞尔维亚首都贝尔格莱德的竞选总部与支持者庆祝胜选。 （彭博社）</em></p>
 
 塞尔维亚国家选举委员会的计票结果显示，获学生运动支持的65岁化学教授萨伊契奇以压倒性优势赢得总统选举。
 
@@ -3268,9 +3328,9 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 塞尔维亚总统的权力有限，行政权主要掌握在政府和总理手中。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/36bc496bb850ed6dca37a08ae4174c07a9e30a1b46ed6b9c14f78daa42e587a3?w=800&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚前总理武切维奇涉贪腐被捕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36bc496bb850ed6dca37a08ae4174c07a9e30a1b46ed6b9c14f78daa42e587a3&q=75"></div><p align="center"><em>塞尔维亚前总理武切维奇涉贪腐被捕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/db671e4fd89c47b2cafc1f8c452196f03888c71d43b478e5d163104dc2f15873?w=800&ssl=1&quality=75"></div><p align="center"><em>俄情报部门被指涉案 塞尔维亚寻求国际协助调查军工厂爆炸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb671e4fd89c47b2cafc1f8c452196f03888c71d43b478e5d163104dc2f15873&q=75"></div><p align="center"><em>俄情报部门被指涉案 塞尔维亚寻求国际协助调查军工厂爆炸</em></p>
 
 萨伊契奇说：“作为总统，我将在宪法赋予的职权范围内与政府合作。”
 
@@ -3298,7 +3358,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-28 07:09｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5656ddb4b7cd10e839e585c44cba7738810e9b14bdf71fcfd533922988aed469?w=800&ssl=1&quality=75"></div><p align="center"><em>加勒比共同体秘书长巴内特（中）今年8月19日在海地首都太子港举行的记者会上发言。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5656ddb4b7cd10e839e585c44cba7738810e9b14bdf71fcfd533922988aed469%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>加勒比共同体秘书长巴内特（中）今年8月19日在海地首都太子港举行的记者会上发言。 （法新社）</em></p>
 
 随着外界揣测美国可能动武推翻古巴政府，加勒比共同体表示愿意居中调解，促成美国和古巴对话，避免双方爆发军事冲突。
 
@@ -3312,7 +3372,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9c7c8dbb336e14fbc4da5b84b8a0dd772621bed02dbf16209626edb853200c44&q=75"></div><p align="center"><em>美军集结引发动武揣测 古巴誓言绝不投降</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9dd3cd8fa7cbcde77efca76b109045bdaae867ca811c76bb7d35e5372a237416?w=800&ssl=1&quality=75"></div><p align="center"><em>中国外交部吁美国停止对古巴武力威胁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9dd3cd8fa7cbcde77efca76b109045bdaae867ca811c76bb7d35e5372a237416&q=75"></div><p align="center"><em>中国外交部吁美国停止对古巴武力威胁</em></p>
 
 路透社报道，墨西哥总统辛鲍姆当天呼吁美国和古巴通过外交途径和平解决分歧，并重申坚决反对威胁使用或使用武力，包括任何军事干预。
 
@@ -3336,7 +3396,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-28 07:02｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/420b9397b5f670bb97440f2b7eae9cb6bf25a1bfc173409df9e468532d392f7a?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普（右）与中国国家主席习近平12月15日在佛罗里达州出席二十国集团（G20）峰会双边晚宴前合影。两人此次会晤及后续表态，随后成为晶片出口管制法案争议的焦点之一。 （法新社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F420b9397b5f670bb97440f2b7eae9cb6bf25a1bfc173409df9e468532d392f7a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普（右）与中国国家主席习近平12月15日在佛罗里达州出席二十国集团（G20）峰会双边晚宴前合影。两人此次会晤及后续表态，随后成为晶片出口管制法案争议的焦点之一。 （法新社档案照片）</em></p>
 
 美国总统特朗普星期天（12月27日）改口称不会签署针对中国的晶片出口管制法案，距其此前表态将签署仅隔数日。不过，他未明确表示会否决该法案。据报道，若未遭否决，法案仍可能在年底生效。
 
@@ -3348,9 +3408,9 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 在晶片与台湾议题上，特朗普辩称切断对中国的晶片供应缺乏意义，因为全球几乎所有先进人工智能（AI）晶片都在台湾制造。他并指称，台湾“无论你喜不喜欢，都被所有人视为中国的一部分”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/519d962121272db0f157abcbdf7585c025b12f2ab04f4bf1e7d0428d2657178f?w=800&ssl=1&quality=75"></div><p align="center"><em>《纽时》：美对华晶片出口管制可拉大AI优势多两个半月</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F519d962121272db0f157abcbdf7585c025b12f2ab04f4bf1e7d0428d2657178f&q=75"></div><p align="center"><em>《纽时》：美对华晶片出口管制可拉大AI优势多两个半月</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c6831b1d5c27c08115769c668e01ed6a24072de3ce8c934001e87c4882a2df1f?w=800&ssl=1&quality=75"></div><p align="center"><em>美拟签新法收紧对华晶片出口 中国商务部：必将反制</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc6831b1d5c27c08115769c668e01ed6a24072de3ce8c934001e87c4882a2df1f&q=75"></div><p align="center"><em>美拟签新法收紧对华晶片出口 中国商务部：必将反制</em></p>
 
 该讯息还提到，特朗普警告，这项法案至少会导致中国对台发动突击，并促使中国发展出强大的晶片制造能力。
 
@@ -3366,7 +3426,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-28 05:01｜符祝慧*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/01fa8b4881efa24a6467e71093a23efdcec33458dafd1789bc9bef09b1449be5?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01fa8b4881efa24a6467e71093a23efdcec33458dafd1789bc9bef09b1449be5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 11月底，一名中国留学生涉嫌将一名日本女大学生推下东京月台致死。东京都知事小池百合子（图）谈及此案时，称“那个国家从早到晚都在播放抗日电影”，被指影射中国，引发争议。 （档案照片）
 
@@ -3422,9 +3482,9 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 星期天（12月27日），在阿布·伊萨的葬礼上，真主党执行委员会主席达穆什警告：“这名伟大指挥官遇刺……使黎巴嫩及周边地区进入一个美国以色列攻击升级的新阶段，这不仅将给黎巴嫩带来危险后果和深远的后续影响，整个区域也将难以幸免。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e96e752d4987001735c6d3c94d7a2f1e04a381e804ffad695592dbf665be7842?w=800&ssl=1&quality=75"></div><p align="center"><em>真主党封路致贝鲁特机场停航六小时 中东航空取消逾30航班</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe96e752d4987001735c6d3c94d7a2f1e04a381e804ffad695592dbf665be7842&q=75"></div><p align="center"><em>真主党封路致贝鲁特机场停航六小时 中东航空取消逾30航班</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/18de4cf7fa24e8ad9f9d5905e32975d78c4ec74772bcfdf3e6842c8826a4c2ed?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列限哈马斯三个月内解除武装 否则将采取行动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F18de4cf7fa24e8ad9f9d5905e32975d78c4ec74772bcfdf3e6842c8826a4c2ed&q=75"></div><p align="center"><em>以色列限哈马斯三个月内解除武装 否则将采取行动</em></p>
 
 以军当天继续空袭真主党在黎巴嫩东部的据点贝卡地区，包括两处真主党的军事设施，并自9月以来首次针对黎巴嫩居民发出疏散警告。
 
@@ -3434,7 +3494,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 真主党支持者星期六在贝鲁特机场附近举行抗议活动，并封锁通往机场的道路，导致原定星期天起降的30多趟航班取消。示威者星期天暂停抗议活动以参加阿布·伊萨的葬礼，但警告可能采取进一步行动。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/faff227ae7551961c593ef657bfbba046e3e33892175401172fefcc1969d013b?w=800&ssl=1&quality=75"></div><p align="center"><em>12月26日，加沙杰巴利耶据报遭以军无人机袭击。自2025年10月加沙停火生效以来，以军仍持续对当地发动袭击。（法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffaff227ae7551961c593ef657bfbba046e3e33892175401172fefcc1969d013b&q=75"></div><p align="center"><em>12月26日，加沙杰巴利耶据报遭以军无人机袭击。自2025年10月加沙停火生效以来，以军仍持续对当地发动袭击。（法新社）</em></p>
 
 以军星期六也在加沙城击毙哈马斯军事部门约旦河西岸总部负责人奥韦维，哈马斯已证实他的死讯。
 
@@ -3457,63 +3517,3 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 内坦亚胡则誓言，抗议活动将持续至新政府垮台，但也呼吁支持者以和平方式示威，不要袭击警员或高喊“阿拉伯人去死”等口号。
 
 標籤：以黎冲突、以哈冲突、中东局势、加沙、示威
-
-
----
-### 法国战时总统戴高乐故居被列为历史古迹
-
-*2026-12-27 23:05｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4ff1481ed167a5b1fe568d59b49aa708e532f2a92575f105641945b36d74cfcf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>法国文化部星期天（12月27日）宣布，已将战时总统戴高乐的故居拉布瓦瑟里庄园列为历史古迹。图为1979年，庄园最初向公众开放时的照片。 （法新社档案照片）</em></p>
-
-法国文化部宣布，战时领袖戴高乐的故居已被列为历史古迹，并继续保留在戴高乐家族名下。
-
-法国文化部长佩加尔（Catherine Pégard）星期天（12月27日）发表声明，宣布这个决定以及与戴高乐孙辈达成的协议。
-
-佩加尔说，她欢迎将这处“具有象征意义的纪念之地”列为古迹的决定，并称它“与自由法国领袖、第五共和国缔造者的形象，以及法国历史密不可分”。
-
-这座名为拉布瓦瑟里（La Boisserie）的庄园位于巴黎东南方约250公里处的上马恩省（Haute-Marne）科隆贝双教堂村（Colombey-les-Deux-Églises）。古迹认定也涵盖庄园场地、草地以及产业围墙。
-
-戴高乐孙子皮埃尔·戴高乐（Pierre de Gaulle）的代表律师诺伊尔（Jean-Jacques Neuer）说，这座向公众开放的产业将继续归家族所有。皮埃尔持有这座庄园50%的产权。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a3c3eb57fbd77380c97640f3fec24017e5c4dcb4aa70f904bba1fa95017bd6a&q=75"></div><p align="center"><em>受野火热浪等自然威胁 希腊更重视保护古迹</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a1a0774853d4de039baca9fd426af06f3d3ae7c85b0810a0086413591f8de44&q=75"></div><p align="center"><em>景德镇手工瓷业遗存日本飞鸟藤原遗址 列入联合国世界遗产名录</em></p>
-
-拉布瓦瑟里庄园由戴高乐与妻子伊冯娜（Yvonne）于1934年购入。这不仅是戴高乐的家族住所，也是他休养、写作和款待宾客的地方；戴高乐1970年在此逝世。
-
-目前，庄园每年接待约3万5000至4万名访客。
-
-在法国，获得历史古迹地位可享有维修和修缮拨款，以及用于保护与修复的特定税务优惠等。
-
-標籤：法国、历史
-
-
----
-### 以色列央行行长辞职
-
-*2026-12-27 22:34｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F759851f78919839ca5892c7f5cd70494cae3da76428be5a0e49859d606b5d027%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为2023年11月9日，以色列中央银行行长亚隆在美国华盛顿出席国际货币基金组织年度研究会议。 （路透社档案照片）</em></p>
-
-以色列中央银行行长亚隆（Amir Yaron）宣布辞职，但将留任至明年3月，以便让政府有时间委任继任者。
-
-路透社报道，亚隆在央行星期天（12月27日）发布的一封信函中宣布这个消息。
-
-他写道：“今天，我通知总理艾森科特，我将结束以色列央行行长的任期。为了让政府有更多时间委任新行长，并尽可能实现平稳过渡，我将根据需要留任至2027年3月。”
-
-亚隆在出任以色列央行行长前，是美国宾夕法尼亚大学沃顿商学院教授。他于2018年出任央行行长，五年任期于2023年届满，但当时他同意连任第二任期，即到2028年任满。
-
-亚隆说，在他任职期间，以色列经济应对多项危机，包括冠病疫情、哈马斯2023年10月7日袭击以色列所引发的区域动荡，以及前总理内坦亚胡政府试图推动的司法改革。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e97bb9c70c4b3057f5f62b58430d97bd26a5ef4cc5a3517cb5550a72a688054&q=75"></div><p align="center"><em>约瑟夫·泽拉：以色列战争的经济代价</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0d9429c0573d4e5a559135e452fe525b419e2e451083febcee8d7f883aeef369&q=75"></div><p align="center"><em>变革和克制：艾森科特上台意味着什么？</em></p>
-
-他敦促继任者维护央行的独立性与诚信，并呼吁政府维持财政责任和鼓励经济增长。
-
-亚隆不久前曾说，艾森科特政府计划在明年大幅增加国防开支，这将需要大幅加税，以防止预算赤字和公共债务负担激增。
-
-2018年，时任总理内坦亚胡以以色列需要一名全球经济专家为由，延揽当时担任美国宾夕法尼亚大学沃顿商学院教授的亚隆执掌以色列央行。
-
-標籤：以色列、央行

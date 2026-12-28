@@ -8,6 +8,32 @@
 
 
 ---
+### 5個公共停車場下月6日實施半小時收費
+
+*2026-12-28 11:00｜澳廣視 TDM（澳門廣播電視）*
+
+再有5個公共停車場將在明年1月6日起，實施半小時收費。
+
+為提升公共停車場泊車位周轉率，由明年1月6日起永寧街、何賢公園、澳門文化中心、關閘綜合體育場館及麗都公共停車場實施普通票半小時收費模式，輕型汽車日間每半小時或不足半小時收費3元，晚間1.5元，重型及輕型摩托車日間1元，夜間0.5元。
+
+
+---
+### 電力系統故障 輕軌媽閣往來蓮花站服務一度暫停
+
+*2026-12-28 11:02｜澳廣視 TDM（澳門廣播電視）*
+
+輕軌公司表示由於電力系統故障氹仔線來往媽閣站至蓮花站的列車服務曾一度暫停，氹仔線列車服務於早上10時53分起逐步恢復正常。
+
+市民：“（現在沒有輕軌會否妨礙你的時間？）是的，應該要提前通知，因為不是來到才（知道），我們差不多要上班的時間。（有甚麼打算？）坐的士。”
+
+市民：“現在怎麼辦，我現在又要找車，又要去，時間約了那個點去看醫生。（有甚麼打算？）現在始終都要過去。（的士還是巴士？）那裡的士都沒有，現在盡量看看去哪裡，它說蓮花有輕軌上，希望坐車去到蓮花那裡上，如果不行的士都要坐。”
+
+市民：“停運了就感覺每個人都有一點（影響），因為我打算坐輕軌，坐輕軌去口岸方便。”
+
+市民：“不怕，下面有車坐，下面有車坐到路環那邊，沒有問題，這個坐不了，就坐下面的汽車。”
+
+
+---
 ### 塞爾維亞總統選舉 教授薩伊契奇勝出
 
 *2026-12-28 10:06｜澳廣視 TDM（澳門廣播電視）*
@@ -32,9 +58,11 @@
 
 *2026-12-28 09:44｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/32a769c5ff5ffa3b6c08c9bfd7c85d9c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9c7ade8eacd5858b6383e80fce36ce5c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4524e2f097f25ebcfc38ff6bbd0a9a37.jpg?w=800&ssl=1&quality=35"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faaad9041308206c4ea1435f1dc6fe3d1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4524e2f097f25ebcfc38ff6bbd0a9a37.jpg&q=50"></div>
 
 (澳門電台消息) 特區政府就修改《經濟房屋法》引入經屋置換制度今日 (28日)起至明年 (2027年) 2月 10日公開諮詢，為期 45 日。諮詢重點圍繞申請對象、申請條件、評分方式、定價機制及轉讓限制等，亦提出經屋申請得分表引入鼓勵生育評分因素，文本亦建議優先解決居住空間最緊迫的 T1家團需求，合資格申請人只能置換 1次。
 
@@ -48,7 +76,7 @@
 
 *2026-12-28 09:01｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b410c567a9d84429da4c380b4425720c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb410c567a9d84429da4c380b4425720c.jpg&q=75"></div>
 
 (澳門電台消息) 本澳居民參加內地醫療保險津貼計劃範圍，元旦(2027年1月1日)起擴至內地全境。
 
@@ -82,11 +110,117 @@
 
 
 ---
+### 經屋申請倡引鼓勵生育評分 提高育兒家庭置業機會
+
+*2026-12-28 12:20｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0eff06c3ea92037327f52c062eefcced.jpg&q=55"></div>
+
+(澳門電台消息) 修改《經屋法》諮詢文本提出，在經屋申請得分表引入鼓勵生育評分因素，對育有新生嬰兒或有懷孕成員的家團額外加分，以提高育兒家庭的置業機會，減輕育兒負擔。
+
+文本提出 2個建議方案，方案一是對在申請截止日家團內每名 6歲或以下嬰幼兒給予額外加分；方案二是在方案一的基礎上，參考鄰近地區鼓勵生育政策，考慮加入對在申請截止日家團內成員懷孕滿 16週的情況給予額外加分。政府期望藉此配合特區政府完善支持生育政策，積極應對少子化問題的施政方針，發揮房屋政策對鼓勵生育的支援作用。
+
+至於經屋置換後的出售限制，諮詢文本初步建議，經屋置換申請人只可置換 1次，置換後若有意出售置換單位，須按《經屋法》規定，由單位簽訂買賣公證書日起計未滿 6年，有合理理由且經行政長官批准才可出售；若已滿 6年，可直接將單位售予房屋局。售價為購入置換單位時支付的價金，但須扣減恢復單位居住條件的工程費用，以及尚未繳交的管理費和水電費等。(譚偉浩 黃翠婷)
+
+
+---
+### 陳子勁:以高水平安全護航高質量發展
+
+*2026-12-28 12:15｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feca2249834a1350db31c9f74ed2b50dc.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F45cb29b7b52a4f60a5adcf8962f6178e.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F90fde76c6c03bb29bb94ba7bf6143baa.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4d6d5bdf7855cf71af9e0cb56f604959.jpg&q=75"></div>
+
+(澳門電台消息) 保安司司長陳子勁在《新安全》雜誌澳門專刊發表題為“護國守澳 忠廉實幹 以高水平安全護航高質量發展”的署名文章，指出安全是發展的基石、平安是民生的福祉，今年 ( 2026年)是國家“十五五”規劃與澳門“三五”規劃開局之年，保安範疇在行政長官領導下全面貫徹總體國家安全觀，立足防範化解各類重大風險，推動實現高水平安全與高質量發展的良性互動，切實履行“護國守澳”使命。
+
+文章稱，保安範疇始終把維護國家主權、安全、發展利益置於首位，堅定落實“中央主導、特區主責”憲制要求，持續完善國安執法體系並防範外部勢力干涉，特區上月( 11月)亦依法完成首宗涉及違反《維護國家安全法》案件的審理與宣判；以科技賦能治安治理，升級“天眼”系統、“海域智慧監控系統”及反詐程式，穩步推進反清洗黑錢及反恐立法研究；推進民防智慧化轉型，優化應急平台，今年“水晶魚”演習模擬約 40項突發事故；目前全澳 250條合作查驗通道已全面實現“刷臉”智能通關，累計逾 63.3萬人登記、1,657萬人次使用，護航經濟適度多元與澳琴一體化，並重拳打擊不法博彩與匯兌犯罪。(陳嘉信 李芬艷)
+
+
+---
+### 廣告物安裝指引發布  一站式平台元旦啟用
+
+*2026-12-28 12:01｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F27f164d828b84fed87ef751ac77c20a3.jpg&q=60"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa83135048b97155cfd031f93390502ca.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbedd3277b033203943aa9a925723d15a.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3e80bc2ec1a2156a6ac2d48f022bdd5e.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fab20cd7cd9dc48e3fd4fb7cc05c765f2.jpg&q=70"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F51fe82a739ac68640aec95495a167efc.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F54ee74703a624a310426843ba0c4d063.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2d888e87632f4c9ec8da3b8ccfb44f45.jpg&q=75"></div>
+
+(澳門電台消息) 修改《廣告法》及《廣告法施行細則》將於元旦 (2027年1月1日)正式生效，廣告物安裝准照制度將改為許可及登記制度，由經濟及科技發展局負責處理安裝許可申請及登記。當局已發布《廣告物安裝指引》，訂定具體規範，包括廣告物安裝須訂定安裝規則，並要求特定情況的廣告物安裝，實體須定期提交安全檢查報告及民事責任保險購買記錄。
+
+廣告物安裝及廣告活動一站式申請平台亦同步於元旦上線，由逾 14個公共部門及 13間公司參與提供服務，公眾可透過商社通申請廣告物安裝的許可、登記、工程准照、工程預先通知、文遺意見；以及提交藥品、醫療器械、保健產品、奶粉、武器等廣告的許可申請或報備。當局稱，透過跨部門協作提供廣告申請單一窗口服務，實現“數據多走路，民眾少跑腿”目標，進一步簡化行政程序，提升服務效率。 (梁舒婷 李芬艷)
+
+
+---
+### 經屋置換定價建議:舊法按通脹 新法用原價
+
+*2026-12-28 12:00｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F78c2f02fa7419e12b1054884e9a0b41d.jpg&q=75"></div>
+
+(澳門電台消息) 經屋置換制度正公開諮詢，定價機制涉及申請人將原有經屋單位售予房屋局，以及購買置換單位的2項售價計算。
+
+諮詢文本建議，按“舊經屋法”出售的經屋，引入綜合消費物價指數變動計算售價；至於按“新經屋法”出售的經屋，由於經屋永遠姓“經”，售價則為原定價 (即購入價)。若計算後原有單位售價高於置換單位，差額不作退還。
+
+文本以業興大廈 1個當年買入價約 61.2萬元的 1房單位為例，按消費物價指數調整後，截至今年(2026年) 8 月售價近 80萬元。若業主置換至按“新經屋法”出售、定價 152萬元的新城 A區東民大廈 2房單位，需補回差價約 72萬元；若置換至按“舊經屋法”計算、經調整後售價約 156.8萬元的東城大廈 2 房單位，則需補回 76.8萬元。
+
+至於置換申請及排序方式，文本指出置換申請是針對符合特定條件的既有經屋住戶，解決因家團結構改變而面臨的住屋需求問題。經參考研究團隊意見，建議在有可供置換單位時才開展置換申請，並設立評分制度，以識別並優先處理最有迫切需要的個案，讓符合資格的申請者按得分由高至低排序。(李芬艷 黃翠婷)
+
+
+---
+### 輕軌列車服務一度暫停 市民冀增渠道發信息
+
+*2026-12-28 11:58｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6c4e3fbbd61b3f1b41816f0e54f4a4a9.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3404e68a7cfb1bf0ccae7fba8f9ff4c9.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F85a6e70257f73e7dcd45299b86c50ea6.jpg&q=75"></div>
+
+(澳門電台消息) 輕軌氹仔線因電力系統故障，媽閣站至蓮花站列車服務一度暫停。列車服務暫停期間，輕軌媽閣站出入口有擺放告示，亦有職員在場向乘客解釋及指引轉乘巴士。
+
+市民鄭小姐表示，特意前往媽閣站轉乘輕軌前往協和醫院，到場才發現列車暫停服務，建議增加信息發放渠道，包括微信公眾號或應用程式等，方便市民及早規劃路線；市民陳先生稱，每日乘搭輕軌到氹仔上班，首次遇上突發情況對此表示理解。
+
+而在輕軌排角站，有來澳觀看演唱會的上海旅客稱，原本計劃乘搭輕軌前往機場，由於不熟悉本澳其他出行方式，擔心無法準時乘搭航班。她又期望輕軌在故障期間安排接駁巴士疏導乘客。(蔡鎮涵 鄭家賜)
+
+
+---
+### 日文部科學大臣涉政治籌款醜聞辭職
+
+*2026-12-28 11:41｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbf3db004d0744aa1d9507ca67fc0d1d6.jpg&q=75"></div>
+
+(澳門電台消息) 捲入政治籌款醜聞的日本文部科學大臣關芳弘辭職，獲首相高市早苗接納，是繼農林水產大臣梁和生後，第二名因醜聞而辭職的閣員。
+
+關芳弘今日 (28日)到首相官邸向高市早苗遞交辭呈時稱，辭職是因為不希望影響下月 (2027年1月)召開的例行國會議程。
+
+關芳弘被揭發曾舉辦多次政治籌款派對，向參會的生物醫藥企業收取每人 9萬日圓，並安排厚生勞動省、經濟產業省官員到場講解相關政策。在野黨質疑關芳弘涉嫌通過為企業提供便利籌集政治資金，要求他引咎辭職。(鄭家賜 鄭婉英)
+
+
+---
 ### 公共採購平台推供應能力調查冀提升成效
 
 *2026-12-28 11:37｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6ce30c4ec682322c51e967e413a80380.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6ce30c4ec682322c51e967e413a80380.jpg&q=75"></div>
 
 (澳門電台消息) 公共採購平台推出“供應能力調查”新功能，協助公共部門更有效識別合條件供應商，提升採購透明度及配對成效。當局將於明年(2027年)初透過電郵主動了解供應商最新供應能力。
 
@@ -100,7 +234,7 @@
 
 *2026-12-28 11:37｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4e230d3900864002dd388575e01f0c88.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4e230d3900864002dd388575e01f0c88.jpg&q=75"></div>
 
 (澳門電台消息) 經屋置換制度諮詢文本提出，經屋住戶只能置換 1次，申請人自交付單位日起計滿 3年才可申請，確保制度用於回應持續的居住需求，而非短暫變動；申請人及家團成員不可擁有其他物業。
 
@@ -112,11 +246,41 @@
 
 
 ---
+### 特朗普聲稱古巴生產導彈及無人機
+
+*2026-12-28 11:33｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F078cdbb24619db39bb9283dfb9a5d34d.jpg&q=75"></div>
+
+(澳門電台消息) 美國總統特朗普聲稱，古巴擁有並正在生產導彈和無人機，再次強調古巴對美國構成威脅，美國有機會“解放古巴”。
+
+特朗普接受霍士新聞電話訪問時稱，不滿古巴製造導彈和無人機，但拒絶談論可能對古巴採取軍事行動的具體細節。
+
+另外，特朗普在訪問中亦談及以色列和伊朗問題。對於以色列上週六 (26日)夜間空襲黎巴嫩貝魯等，擊斃真主黨參謀長伊薩，特朗普表示支持。(鄭婉英 鄭家賜)
+
+
+---
+### 塞爾維亞總統選舉大學教授薩伊契奇獲勝
+
+*2026-12-28 11:26｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0f56754cd279d0c955420209879defea.jpg&q=75"></div>
+
+(澳門電台消息) 塞爾維亞總統選舉，學生運動陣營推舉的大學教授薩伊契奇獲勝。
+
+塞爾維亞選委會網站顯示，點票接近完成，由“學生再次獲勝”公民團體推舉的貝爾格萊德大學化學教授薩伊契奇得票率逾 84%，大幅拋離 2名對手、社會黨主席達契奇及塞爾維亞力量運動領導人卡里奇。外電報道，選舉投票率約 33.2%，遠低於 10月國會大選。
+
+薩伊契奇向支持者發表講話，強調與周邊國家保持良好關係的重要性，又稱塞爾維亞願與全球主要國家坦誠對話合作。
+
+塞爾維亞前總統武契奇 9月辭職，在10月的國會選舉中落敗，由反腐學生運動發起的“學生名單”在國會佔絕對多數，相關政治力量組成“學生再次獲勝”公民團體，提名薩伊契奇參選總統，武契奇所屬的前進黨抵制選舉。 (梁舒婷 鄭婉英)
+
+
+---
 ### 往來港澳人才簽注範圍即日起擴至全國
 
 *2026-12-28 11:26｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/562073f57ff7df319b8d1c7fd6d206b4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F562073f57ff7df319b8d1c7fd6d206b4.jpg&q=75"></div>
 
 (澳門電台消息) 國家出入境管理局公告，往來港澳人才簽注政策實施範圍即日起擴大至全國。
 
@@ -128,9 +292,9 @@
 
 *2026-12-28 11:10｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6ac970459c4f72db83b999818798da86.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6ac970459c4f72db83b999818798da86.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ee0995dbe03f6d1ff3472ff41a55d19b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fee0995dbe03f6d1ff3472ff41a55d19b.jpg&q=75"></div>
 
 (澳門電台消息) 修改《經屋法》引入經屋置換制度公開諮詢，文本建議初期聚焦“以小換大”，首階段優先解決經屋單位 T1住戶因結婚、生育或原居住空間不足問題，容許置換至較大的經屋單位。置換對象包括 “萬九”公屋計劃、2013年 1房廳及多戶型、 2019年隨後的經屋申請人；日後亦可視條件考慮研究“以大換小”及開放 T2 置換 T3。
 
@@ -144,9 +308,9 @@
 
 *2026-12-28 11:07｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/837c461ddf2a837311cf624cc2704018.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F837c461ddf2a837311cf624cc2704018.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ecef1811841ffeb0fbd0f66f23dc82b6.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fecef1811841ffeb0fbd0f66f23dc82b6.jpg&q=75"></div>
 
 (澳門電台消息) 新城 A區教育用地 B1地段第 3區上蓋工程公開招標，下月(2027年1月) 28日開標，最長施工期 450工作天。
 
@@ -154,37 +318,11 @@
 
 
 ---
-### 電力系統故障 輕軌媽閣往來蓮花站服務一度暫停
-
-*2026-12-28 11:02｜澳廣視 TDM（澳門廣播電視）*
-
-輕軌公司表示由於電力系統故障氹仔線來往媽閣站至蓮花站的列車服務曾一度暫停，氹仔線列車服務於早上10時53分起逐步恢復正常。
-
-市民：“（現在沒有輕軌會否妨礙你的時間？）是的，應該要提前通知，因為不是來到才（知道），我們差不多要上班的時間。（有甚麼打算？）坐的士。”
-
-市民：“現在怎麼辦，我現在又要找車，又要去，時間約了那個點去看醫生。（有甚麼打算？）現在始終都要過去。（的士還是巴士？）那裡的士都沒有，現在盡量看看去哪裡，它說蓮花有輕軌上，希望坐車去到蓮花那裡上，如果不行的士都要坐。”
-
-市民：“停運了就感覺每個人都有一點（影響），因為我打算坐輕軌，坐輕軌去口岸方便。”
-
-市民：“不怕，下面有車坐，下面有車坐到路環那邊，沒有問題，這個坐不了，就坐下面的汽車。”
-
-
----
-### 5個公共停車場下月6日實施半小時收費
-
-*2026-12-28 11:00｜澳廣視 TDM（澳門廣播電視）*
-
-再有5個公共停車場將在明年1月6日起，實施半小時收費。
-
-為提升公共停車場泊車位周轉率，由明年1月6日起永寧街、何賢公園、澳門文化中心、關閘綜合體育場館及麗都公共停車場實施普通票半小時收費模式，輕型汽車日間每半小時或不足半小時收費3元，晚間1.5元，重型及輕型摩托車日間1元，夜間0.5元。
-
-
----
 ### 政府引導基金重大投資項目標準訂定
 
 *2026-12-28 10:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/81950323b35ddf8a32132d417554e8a2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F81950323b35ddf8a32132d417554e8a2.jpg&q=75"></div>
 
 (澳門電台消息) 經濟財政司司長批示，訂定政府引導基金的重大投資項目標準，分別是對單一企業或項目累計投資逾 1億元，以及對單一基金累計投資逾 3億元。
 
@@ -196,7 +334,7 @@
 
 *2026-12-28 10:35｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0880cffda68ac8f455ffc5f8d439ca45.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0880cffda68ac8f455ffc5f8d439ca45.jpg&q=75"></div>
 
 (澳門電台消息) 國家移民管理局宣布，明年元旦日起 (2027年1月1日)起，擴大公民出入境證件“全程網辦”政策實施範圍，新增浙江溫州和海南三亞等 52個城市或地區，增至 102個試點城市或地區，可申辦往來港澳通行證等相關出入境證件。
 
@@ -240,11 +378,11 @@
 
 *2026-12-28 09:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cbf29e0f74a35913b74df45eb99de984.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcbf29e0f74a35913b74df45eb99de984.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7bca8ff289a50ff0b01c46fba71469c8.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7bca8ff289a50ff0b01c46fba71469c8.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f96e42a25d3462a41e95ad4ec8423209.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff96e42a25d3462a41e95ad4ec8423209.jpg&q=75"></div>
 
 (澳門電台消息) 輕軌公司稱，由於電力系統故障，氹仔線來往媽閣站至蓮花站的列車服務暫停。蓮花站至氹仔碼頭站的列車服務維持約 15分鐘一班。石排灣線及橫琴線列車服務維持正常。 (鄭家賜 梁舒婷)
 
@@ -254,7 +392,7 @@
 
 *2026-12-28 08:49｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4ad4b2d0820e99d01b49adb76730f1af.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4ad4b2d0820e99d01b49adb76730f1af.jpg&q=75"></div>
 
 (澳門電台消息) 輕軌公司稱，於早上 8時 27分媽閣站至馬會站出現電力系統故障，氹仔線服務將稍有延誤。石排灣線及橫琴線列車服務維持正常。 (鄭家賜 梁舒婷)
 
@@ -282,7 +420,7 @@
 
 *2026-12-28 08:28｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/629e4aea63a9c696a6dd0b5e30b14e44.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F629e4aea63a9c696a6dd0b5e30b14e44.jpg&q=75"></div>
 
 (澳門電台消息) 英國最大流動通訊商 Vodafone指，部分數碼業務遭到網絡攻擊，有客戶的“有限資料”遭洩露，公司的通訊服務沒有受到影響。據報涉及約 2.5萬名客戶資料外洩，包括部分銀行卡資訊。
 
@@ -294,9 +432,9 @@
 
 *2026-12-28 07:53｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b9a453f53c85b28937384c38bc052360.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb9a453f53c85b28937384c38bc052360.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2f78d8745f403485a52a436c2c67d3a3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2f78d8745f403485a52a436c2c67d3a3.jpg&q=75"></div>
 
 (澳門電台消息) 黃色低溫及火災風險提示仍生效。氣象局稱，今日 (28日)天氣持續寒冷及乾燥。截至早上 7時半，大潭山監測站錄得最低溫 9.6℃。當局呼籲市民適當添衣，注意保暖，並小心防火。
 
@@ -318,7 +456,7 @@
 
 *2026-12-28 06:57｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/09331add7db784d4b2bd5d796954d527.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F09331add7db784d4b2bd5d796954d527.jpg&q=75"></div>
 
 (澳門電台消息) 烏克蘭總統澤連斯基稱，烏方首次完全使用本土研製彈道導彈，打擊俄羅斯境內目標。
 
@@ -332,7 +470,7 @@
 
 *2026-12-28 06:55｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3b13eab541492357154062cc6e510292.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3b13eab541492357154062cc6e510292.jpg&q=75"></div>
 
 (澳門電台消息) 古巴國家主席迪亞斯卡內爾強調，古巴不尋求戰爭，但也不懼怕戰爭，將捍衛國家主權和領土完整。
 
@@ -346,7 +484,7 @@
 
 *2026-12-28 00:29｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/11df0712327af15832b7679973153d92.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F11df0712327af15832b7679973153d92.jpg&q=75"></div>
 
 (澳門電台消息) 治安警公布，澳門特區成立紀念日及聖誕節 9天假期 (19至27日)，本澳各口岸出入境臨時統計數據顯示，入境旅客約 115萬人次，主要經關閘口岸、港珠澳大橋口岸及橫琴口岸通關；出境旅客則約 114.8萬人次。期內本澳各口岸出入境總人次 619.7萬，其中入境佔 309.1萬人次。
 
@@ -619,159 +757,3 @@
 攤位負責人：“不錯的，有人在那裡唱歌、播音樂，有表演那些。人流的話，這兩天就會多一點，開頭的時候，因為可能不是假期，還有些人要上班就比較少。”
 
 同場並舉行街坊廚神大賽頒獎禮，期望展現澳門街坊的烹飪創意與社區活力。
-
-
----
-### 【海陸遊反應熱烈】商會冀增班次帶旺路環
-
-*2026-12-27 19:01｜澳廣視 TDM（澳門廣播電視）*
-
-“海陸雙賞．周末趣遊”海上體驗舉辦至最後一場，有市民認為體驗豐富，有商會表示活動反應熱烈，但由於人數受限，效益不算太大，期望未來能放寬條件許可，增加場次。
-
-由媽閣碼頭上船，在海上觀賞澳琴兩岸風光後，到路環碼頭下船。
-
-小朋友：“第一次坐船，我覺得普通好玩。（為甚麼？）因為只可以看風景，有通過西灣大橋下面。”
-
-上岸後開始探索路環社區，更有手工環節製作專屬紀念品，再跟隨導遊前往媽祖文化村認識歷史文化。
-
-小朋友：“我有來過路環，但是沒有進來這裡玩手作。可以看風景，又可以來到這裡製作這個書籤。”
-
-家長：“我兒子很喜歡看歷史，因為我們平時很少會去媽祖，我們很少會上去，讓他可以順便跟團去聽歷史，比我們講給他聽更好。”
-
-家長：“通常小朋友可能在公園玩會更多，坐船會比較少，所以這些坐船的親身體驗都會比較有興趣。（有些85元現金券？）是的，這是吸引原因之一。（多商戶可用嗎？）主要是落腳點附近都已經是這些商戶，所以都方便。”
-
-有商戶認為現金券有助提升市民消費意欲。
-
-商戶：“通常遊船都不會一兩個人來，可能一家一起，他們非常願意消費，因為有兩張現金券就170元，可以吃很多東西了。有這些券一定有帶動，否則他們未必會過來。”
-
-商戶：“我看到有客人拿來用的，即是有客進來，多少都有些幫助，比沒有好。我覺得要做這些推廣要細水長流，不是做一兩次做個形式，才能帶動真正的消費。”
-
-“海陸雙賞．周末趣遊”海上體驗十二月逢周末舉行，舉辦至最後一場。離島工商業聯合會表示活動反應熱烈，合共約180人參與。今次海陸模式是很好的嘗試，亦有附贈現金券，參加者可挑選自己喜愛的商戶消費。
-
-離島工商業聯合會秘書長李漢榮：“認為整體成效不錯，但效益不算太大，因為航班較少，可參與人數不多。希望開始之後若能夠成功，未來資源充足的話，例如船班可以配合的話，我認為這項活動值得推廣。”
-
-他又表示商戶普遍反應正面，認為現金券使用方便，有助帶動社區經濟，期望能增加船班次及場次並改善相關配套。
-
-
----
-### 港澳小球賽：澳門 1-2 香港
-
-*2026-12-27 19:00｜澳廣視 TDM（澳門廣播電視）*
-
-本年度港澳小球埠際賽在鮑思高球場上演，澳門1比2不敵香港，連續四屆落敗。
-
-今屆輪值本澳舉行，澳門以本年度甲組七人足球錦標賽冠軍更新弟兄代表出戰，面對同往年班底差不多的香港，開賽後有來有往，澳門在上半場有不少攻勢都具威脅性，但把握力未如理想，防線方面則頂住壓力多次化解危機，雙方半場互無紀錄。香港近三屆都能夠奪冠，換邊後5分鐘把握到澳門稍有鬆懈，劉浩霖傳送給基奧雲尼一控一射，先開紀錄，有主場之利的澳門並未氣餒，相隔7分鐘一次反擊，後備入替的蘇顯能上場1分鐘便交到功課，取得皮球後推順一射，扳平比數。兩隊重回原點，再度陷入僵局，去到完場前4分鐘，香港獲得罰球機會，由射手基奧雲尼處理，直接射向龍門，力度十足，個人梅開二度。澳門之後未能扭轉敗局，最終1比2不敵香港。
-
-澳門隊隊長黃志順：“大概都滿意，只不過可能最後可能有少少緊張，亦有些少吝嗇，沒有清到那球，被他們反擊取得入球，感到很可惜。但前面打得不錯，我們亦沒有失禮澳門，都取得入球，但都感到遺憾。”
-
-香港連續四屆捧起冠軍獎盃。
-
-
----
-### 以軍空襲黎巴嫩及加沙聲稱要消除威脅
-
-*2026-12-27 19:00｜澳廣視 TDM（澳門廣播電視）*
-
-{2712-338A 梁雅詩}
-
-以色列特拉維夫再有大規模反政府示威，並演變成騷亂，造成逾120人受傷。另外，以軍以消除威脅為由，分別空襲黎巴嫩及加沙，導致真主黨和哈馬斯有高級官員身亡，並造成平民死傷。
-
-以色列國防軍當地周六晚空襲黎巴嫩，首都貝魯特以南的山省有住宅大樓受損，救援人員在瓦礫中搜救。黎巴嫩電視台報道，襲擊造成平民死傷。
-
-以軍其後發聲明稱，打擊了黎巴嫩真主黨二號人物、武裝參謀長阿布伊薩的“藏身點”，又指他多年來擔任過真主黨多個軍事高級職務，目前正致力重建真主黨的軍事力量。
-
-真主黨隨後證實，阿布伊薩在這次襲擊中身亡，並形容他是恢復和增強真主黨軍事能力的領導人之一。真主黨會在當地周日為其舉行喪禮。
-
-這是以色列新總理艾森科特就任以來首次對真主黨高級官員發動襲擊。以軍強調將繼續採取行動，消除迫在眉睫的威脅。
-
-以軍同日較早前又對加沙發動空襲，造成包括兒童在內多名巴勒斯坦人傷亡。以軍稱，擊斃巴勒斯坦武裝組織哈馬斯在約旦河西岸總部的負責人，指其招攬武裝人員參與並策劃從西岸地區發動針對以色列平民與士兵的襲擊，企圖恢復哈馬斯的軍事能力，違反停火協議。
-
-哈馬斯方面證實該負責人已身亡，指以軍襲擊不會削弱巴人的意志，將繼續展開抵抗。
-
-外電指，自艾森科特本月10日就任以色列總理以來，幾乎每天都對加沙發動攻擊，至今造成至少50名巴人死亡。
-
-另一方面，以色列中部特拉維夫當地周六晚再爆發大規模反政府示威。數千人響應前總理內塔尼亞胡的號召，抗議新政府依賴阿拉伯政黨。示威者封鎖市中心一條主幹道，期間有人縱火並放煙花。警方出動水炮驅散，並拘捕至少29人。騷亂造成包括警員在內過百人受傷。艾森科特宣布，將召開國家安全委員會特別會議，討論當地的暴力與煽動行為。
-
-
----
-### 女網邀請賽：安達莉娃2比0贏莎巴蘭卡奪冠
-
-*2026-12-27 19:00｜澳廣視 TDM（澳門廣播電視）*
-
-在韓國舉行的國際女子網球邀請賽，俄羅斯的安達莉娃，決賽直落兩盤擊敗白俄羅斯的莎巴蘭卡，奪得冠軍。
-
-這項表演賽滿足了莎巴蘭卡的“表演慾”，邀請安達莉娃上前進行拳擊賽般對視，不過比賽過程沒有“拳拳到肉”，這位白俄羅斯球手沒了賽前的氣勢，開局隨即被破發，落後0比2。比賽有六位球手，世界排名第三的莎巴蘭卡要由首圈打起，先後淘汰大坂娜奧米及“一姐”拉芭堅娜，而第二位的安達莉娃則首圈輪空，四強擊敗絲維特克。這分莎巴蘭卡藉強勁發球主動搶攻，安達莉娃救球後網前反擊取得關鍵一分，這局再次破發，以6比3先贏一盤。
-
-雙方今季只交手一次，當時安達莉娃直落兩盤勝出，這位19歲小將今季實力繼續提升，法網贏得首個大滿貫，以生涯新高世界排名第二完成賽季。第二盤安達莉娃出來便連贏四局，今場面臨七次被破發危機，挽救了六次，證明表現極具韌性，結果贏6比2，直落兩盤擊敗莎巴蘭卡，奪得冠軍。
-
-
----
-### 截肢者透過足球重拾人生目標
-
-*2026-12-27 19:00｜澳廣視 TDM（澳門廣播電視）*
-
-在巴勒斯坦加沙地區，有一班受到戰爭影響而被截肢的人士，透過足球重拾人生目標，期望代表巴勒斯坦參加國際賽事。
-
-在加沙一個足球場上，一班球員努力進行訓練，他們全部都是截肢者，依靠拐杖在場上移動，單腳盤球突破、傳球、射門等等，而門將由下肢健全，但其中一隻手臂殘缺的球員擔任。他們大部分都是受到戰爭影響而被截肢的人士，門將艾卡法拿表示雖然戰爭導致失去肢體，但沒有打沉他們的意志，經歷長達三年戰火與流離失所後，足球成為這班截肢者的精神寄托，幫助重拾人生目標，他們組建一支名為“加沙意志”的球隊，希望向世界傳達一個訊息，截肢者都有追求夢想的機會，他們渴望代表巴勒斯坦參加國際賽事，在球場上升起巴勒斯坦的國旗。
-
-資料顯示，截肢者足球運動起源於1982年的美國，採用七人制，目前最高級別的賽事是截肢者足球世界盃，每四年一屆。
-
-
----
-### 【視覺與聽覺體驗】中樂結合文物展呈現花木藝術
-
-*2026-12-27 19:00｜澳廣視 TDM（澳門廣播電視）*
-
-花木可以入畫，也可以入樂。文體局舉辦花木題材文物展，並邀請澳門中樂團演出，結合視覺與聽覺體驗，呈現中國花木藝術的多元面貌。
-
-中國自古以來都喜歡借花木表達情感，當中亦包括不少音樂作品。
-
-文化體育局聯合故宮博物院舉辦“歲華常新—紫禁城與濠江花木題材文物展”，展出來自故宮博物院和澳門藝術博物館共150套珍品。展覽亦邀請了澳門中樂團於本月27日舉行音樂會，演出共6首描繪自然風光與花木景致的中樂佳作，結合視覺與聽覺體驗，呈現中國花木藝術的多元面貌。
-
-小朋友：“特別喜歡最後那首歌，有大鼓和二胡。”
-
-小朋友：“有點開心，有點想睡覺，因為靠著媽媽，然後聽到音樂很溫柔。”
-
-家長：“我覺得都不錯的，一個比較新的刺激，可以令到一些小朋友或者其他大人，透過展覽連音樂，都可以是一個不同的體驗。”
-
-市民：“可以欣賞一些文化遺產，或者一些藝術各方面的東西，增長我們的見識，大開眼界，對我們市民是一個非常好的回憶。”
-
-他亦期望未來有更多結合不同中華文化元素的活動，可以吸引年輕人關注傳統文化。
-
-“歲華常新—紫禁城與濠江花木題材文物展”分為“芳菲鬥艷”、“草木扶疏”、“秀色迎霜”、“凌寒報春”及“四時吉慶”五個單元，展期至明年3月7日。
-
-
----
-### 日本北海道火災事故 2死3失蹤
-
-*2026-12-27 18:41｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faa77c1fdccc46cf1a6d19f90626fda46.jpg&q=70"></div>
-
-(澳門電台消息) 日本北海道岩內町多棟建築起火事故，外電引述當地消防稱，火災造成 2 人死亡、3 人失蹤。1名 50 多歲的男子獲救時意識清醒，隨即被送往醫院接受治療。
-
-報道稱，火災發生在今日 (27日)凌晨，現場住宅與商店林立，大火共燒毀 5 棟建築物，另有 1 棟受損。據報案者稱，當時有 6 人被困建築內。消防到場後，發現 2 具遺體，身份有待確認。目前火勢已大致撲滅，消防表示，正持續搜尋 3 名失蹤人士，起火原因仍在調查。(黃彩嬋 林智文)
-
-
----
-### 媽閣停車場封頂收費調整 意見冀助車位流轉減違泊
-
-*2026-12-27 18:21｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0351d9f7cf0aa39b61c6dff1e3050881.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd028358d3974829b94a74a9d5a965a7f.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9a366e6102d4e4f4c0b6d92eeff8a08b.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faab19cd4e501f55d4aaac157697282fb.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F99687c4f21ce4e4b3df897463f2d7a37.jpg&q=75"></div>
-
-(澳門電台消息) 媽閣交通樞紐停車場的 24小時泊車封頂收費明年元旦(2027年1月1日) 起調整，私家車上調至 75元，電單車下調至 10元。
-
-有私家車駕駛者稱，媽閣交通樞紐停車場自 4月推出封頂收費後，私家車位長期泊滿，未知今次調升收費能否減少泊車難現象，希望當局增加區內泊位。電單車駕駛者何先生認為媽閣停車場較遠離市區，即使電單車位封頂收費低亦不會考慮，形容錢不是問題，首要考慮地點方便。
-
-交諮委葉偉強稱，這個停車場在媽閣塘片區舉行活動時需求較高，今次調升私家車封頂收費，相信將令停車場泊位資源得到更充分使用。
-
-下環坊會會長羅志文指出，區內電單車違泊嚴重，希望電單車封頂收費下調能紓緩相關問題，又建議在片區舉行活動時作適當調整，改善私家車泊車難的問題。 (陳彩新 譚偉浩 黃翠婷)

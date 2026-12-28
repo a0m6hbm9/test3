@@ -2248,8 +2248,6 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 河南洛陽，有15名機關幹部「臥底」送餐，排查食品安全隱患，同時聽取外賣員的訴求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F697d%2Flive%2Fc69abaf0-008b-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>日本九州大分縣別府市，夕陽映照下，位於山谷中的市區多處溫泉浴場冒出裊裊蒸氣</em></p>
-
 浙江杭州一名區級街道幹部為了摸清騎手對休息驛站的實際需求，利用業餘時間當了60天外賣騎手。
 
 這些活動的目的各有不同，有的聚焦食品安全，有的關注騎手的工作環境，也有的了解騎手的配送工作流程，包括如何使用充電樁等細節。

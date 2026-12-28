@@ -1,3 +1,27 @@
+### 砂拉越新内阁今正式组成·11部长33副部长宣誓就职
+
+*2026-12-28 12:31｜BERNAMA*
+
+砂拉越新内阁今正式组成·11部长33副
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1c78f262fb68a94e4e6555adcf0dcb1d6b31e62021c45&q=75"></div>
+
+（古晋28日马新社讯）砂拉越新届州政府今日展开新篇章，11名部长及33名副部长在砂拉越元首敦旺祖乃迪面前宣誓就职。
+
+州内阁委任状移交及宣誓就职仪式于今早10时在砂拉越州元首府礼仪厅举行，并由砂拉越总理丹斯里阿邦佐哈里见证。
+
+阿邦佐哈里及3名副总理，即拿督阿玛道格拉斯、拿督阿玛阿旺登雅及拿督阿玛沈桂贤，早前已率先宣誓就职。
+
+随着今日举行宣誓仪式，砂拉越新届州内阁正式组成，共有48名成员，包括总理、14名部长包括3名副总理，以及33名副部长。
+
+阿邦佐哈里昨日宣布砂拉越新内阁阵容，部长人数从10人增至14人，同时有13名新面孔，全部受委为副部长。
+
+他昨日强调，新内阁的表现和施政成效将在2027年首季接受检讨，重点评估各项既定优先事项、目标和预期成果的落实进度。
+
+標籤：砂拉越新内阁今正式组成·11部长33副部长宣誓就职、news malaysia
+
+
+---
 ### 安华明日入宫觐见元首 · 今晤哈芝芝谈加强合作
 
 *2026-12-27 18:21｜BERNAMA*
@@ -80,33 +104,33 @@
 
 
 ---
-### 砂新内阁14部长33副部长·增设数码及通讯部推动科技
+### APM加强备灾应对东北季风 · 必要时调动各县州人力资产
 
-*2026-12-27 14:40｜BERNAMA*
+*2026-12-28 11:58｜BERNAMA*
 
-砂新内阁14部长33副部长·增设数码及
+APM加强备灾应对东北季风 · 必要时调
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4085c912522522fe2f176b50eb9822286b3096969a88c&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0bae5182a74b4cc131b0963eecc367de6947ccf341cca&q=75"></div>
 
-（古晋27日马新社讯）砂拉越总理丹斯里阿邦佐哈里今天宣布砂拉越新内阁阵容，由14名部长和33名副部长组成。
+（吉隆坡28日马新社讯）随着多个地区尤其是半岛东海岸州属发生水灾，马来西亚民防部队（APM）加强行动准备工作应对东北季候风。
 
-本次扩大行政阵容，是随着2025年11月24日通过砂拉越州宪法修正案，将部长人数上限从10人增至14人所作出的调整。
+APM今天发文告说，当务之急是把灾民迁至临时疏散中心，以确保受灾居民的安全，并提供紧急及后勤援助。
 
-阿邦佐将亲自执掌重组后的能源及新经济部，并由拿督依布拉欣巴基担任第二部长从旁协助，同时继续全面监督各部门的运作。
+文告指出，全国各地的APM官员及人员已准备就绪，并根据当前的灾害风险程度，在行动资产的支援下展开行动。
 
-其中一项主要调整是专门设立数码及通讯部（MDC），由拿督连达立夫掌管，旨在推动数码化、人工智能（AI）和科技发展。
+“若情况日益恶化，当局将马上协调县和州之间的人员和资产调动，以加强上述高风险区的行动。”
 
-阿邦佐说，新内阁阵容肩负落实砂拉越政党联盟（GPS）在第13届砂州选举竞选宣言提出的十大转型议程的重任，并与2030年后疫情发展策略（PCDS 2030）接轨。
+“APM致力整合所有人员、资产及行动力量，以确保在东北季候风期间，人民的生命安全及福祉始终成为首要考量。”
 
-“新内阁的表现和施政成效将在2027年首季接受检讨，重点评估各项既定优先事项、目标和预期成果的落实进度。”
+文告说，为确保顺利协调援助，APM通过灾害行动管控中心（PKOB）及灾区管控站（PKTK），与相关机构在灾害应对行动及管理方面展开密切合作，并通过APM县级行动管控中心（PKOD）全天候监测灾情。
 
-他今天在砂祖国英雄大厦召开特别记者会时也宣布，两名前部长，即拿督斯里法蒂玛陈赛明和拿督斯里李景胜则未入阁，将出任相关部门的顾问，而哥打圣淘沙州议员叶耀星则将获委为砂拉越州议会副议长。
+APM也劝请住在低洼地区、靠近河流及水灾高风险区的居民，时刻留意天气变化，遵从指示马上撤离，勿强行穿越急流或危险路段。
 
-所有新受委的正副部长将于明天在砂拉越州元首府宣誓就职。
+APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害的准备工作，以保障社区的安全及福祉。
 
-副部长：拿督阿都拉曼朱乃迪（计划监督、古晋北市市政局及伊斯兰事务）、拿督法兹鲁丁（企业事务及砂公共通讯单位）、拿督哈兹兰（能源）、克力斯多福吉拉（循环经济、永续发展）
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F596a02fe240da31fd9fa2fe9a27ad1ab695b79f2995f2-medium&q=75"></div>
 
-標籤：砂新内阁14部长33副部长·增设数码及通讯部推动科技、news malaysia
+標籤：APM加强备灾应对东北季风 · 必要时调动各县州人力资产、news malaysia
 
 
 ---
@@ -114,7 +138,7 @@
 
 *2026-12-28 11:42｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7bedb3f244d3bb987fe19e4b5ee8e4e06b31da72e9dcb?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F7bedb3f244d3bb987fe19e4b5ee8e4e06b31da72e9dcb&q=75"></div>
 
 （布城28日马新社讯）乡村及区域发展部长拿督斯里赛夫丁纳苏申指出，他将致力延续部门的政策与计划，并与2026至2030年乡村及区域发展部策略计划保持一致。
 
@@ -144,7 +168,7 @@
 
 “我昨天也与首相会面。他还问我什么时候打卡上班？有关委任已经宣布好几天了。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe81c9e2279e4d3b92fe50ea27e3688176b31bfa54a32d-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F596a02fe240da31fd9fa2fe9a27ad1ab695b79f2995f2-medium&q=75"></div>
 
 標籤：赛夫丁走马上任掌管乡村部·延续部门政策与计划以惠民、news malaysia
 
@@ -154,7 +178,7 @@
 
 *2026-12-27 17:31｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/170bacfb971eb58568651cf78c5595b46b30dad2f3048?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F170bacfb971eb58568651cf78c5595b46b30dad2f3048&q=75"></div>
 
 （古晋27日马新社讯）石隆门区州议员拿督亨利吉聂今日宣布辞去砂拉越民主进步党（PDP）署理主席职，即日起生效。
 
@@ -186,7 +210,7 @@
 
 帆船藏230公斤疑似可卡因 · 4大马人遭
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc77b074fd313ca8d3f341c5caae8922f5f2670459b269&q=75"></div>
 
 （布城27日马新社讯）大马海事执法机构（APMM）证实，中国执法当局于本月25日在一艘在浮罗交怡注册的私人帆船，发现230公斤疑似可卡因的毒品，并扣留4名大马公民。
 
@@ -220,7 +244,7 @@ APMM总监拿督莫哈末罗斯里说，被逮捕的人士年龄介于20至28岁
 
 *2026-12-27 15:46｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/547ed40aa122fee3dc5a8ec5bda0fa016b30c263b613f?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F547ed40aa122fee3dc5a8ec5bda0fa016b30c263b613f&q=75"></div>
 
 （吉隆坡27日马新社讯）首相拿督斯里安华觐见雪兰莪苏丹沙拉弗丁，就雪州当前局势及州政府权力更迭事宜，征询殿下的意见。
 
@@ -236,7 +260,7 @@ APMM总监拿督莫哈末罗斯里说，被逮捕的人士年龄介于20至28岁
 
 *2026-12-27 15:35｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/eef064c8b36f01863f07c9da96994ef06b30bfb2191fb?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Feef064c8b36f01863f07c9da96994ef06b30bfb2191fb&q=75"></div>
 
 （古晋27日马新社讯）砂拉越总理兼砂盟主席丹斯里阿邦佐哈里指出，若首相拿督斯里安华有意委任更多砂盟国会议员出任联邦部长，该联盟愿意接受相关献议。
 
@@ -266,7 +290,7 @@ APMM总监拿督莫哈末罗斯里说，被逮捕的人士年龄介于20至28岁
 
 *2026-12-27 14:52｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ee99a013c897611b4d67fb42844495eb6a30bb0323838?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fee99a013c897611b4d67fb42844495eb6a30bb0323838&q=75"></div>
 
 （关丹27日马新社讯）尽管进入东海岸铁路（ECRL）关丹遮拉丁站的道路受水灾影响，但东铁服务仍照常运作。
 
@@ -284,41 +308,11 @@ EOSB指出，有关水灾情况及车站通道的最新进展，将在东铁官�
 
 
 ---
-### APM加强备灾应对东北季风 · 必要时调动各县州人力资产
-
-*2026-12-28 11:58｜BERNAMA*
-
-APM加强备灾应对东北季风 · 必要时调
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0bae5182a74b4cc131b0963eecc367de6947ccf341cca?w=800&ssl=1&quality=75"></div>
-
-（吉隆坡28日马新社讯）随着多个地区尤其是半岛东海岸州属发生水灾，马来西亚民防部队（APM）加强行动准备工作应对东北季候风。
-
-APM今天发文告说，当务之急是把灾民迁至临时疏散中心，以确保受灾居民的安全，并提供紧急及后勤援助。
-
-文告指出，全国各地的APM官员及人员已准备就绪，并根据当前的灾害风险程度，在行动资产的支援下展开行动。
-
-“若情况日益恶化，当局将马上协调县和州之间的人员和资产调动，以加强上述高风险区的行动。”
-
-“APM致力整合所有人员、资产及行动力量，以确保在东北季候风期间，人民的生命安全及福祉始终成为首要考量。”
-
-文告说，为确保顺利协调援助，APM通过灾害行动管控中心（PKOB）及灾区管控站（PKTK），与相关机构在灾害应对行动及管理方面展开密切合作，并通过APM县级行动管控中心（PKOD）全天候监测灾情。
-
-APM也劝请住在低洼地区、靠近河流及水灾高风险区的居民，时刻留意天气变化，遵从指示马上撤离，勿强行穿越急流或危险路段。
-
-APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害的准备工作，以保障社区的安全及福祉。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe81c9e2279e4d3b92fe50ea27e3688176b31bfa54a32d-medium&q=75"></div>
-
-標籤：APM加强备灾应对东北季风 · 必要时调动各县州人力资产、news malaysia
-
-
----
 ### “我照亮你”倒数6天 · 各界名人亮相新年游行
 
 *2026-12-27 14:52｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/94f01fa2fdfe9ae52de0f4533b2939a86b30887bbbfb0?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F94f01fa2fdfe9ae52de0f4533b2939a86b30887bbbfb0&q=75"></div>
 
 （布城27日马新社讯）配合迈向城市可持续照明创新项目的第二届“我照亮你”（I Lite U 2.0），民众将有机会于明年1月2日参与新年游行庆典活动，共庆马来西亚70年辉煌成就。
 
@@ -340,7 +334,7 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 我国5年通报1293宗土崩·极端天气加剧
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1e327c31ddea229ad8ec5c8b7a47a9a263a6ca432efcc?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1e327c31ddea229ad8ec5c8b7a47a9a263a6ca432efcc&q=75"></div>
 
 （吉隆坡27日马新社讯）消拯局总监拿督斯里诺希山指出，我国正面临日益严峻的土崩问题，从2021年至2026年9月期间，全国通报1293宗土崩事故，其中今年首9个月已发生84宗。
 
@@ -486,7 +480,7 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 *2026-12-28 11:03｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/596a02fe240da31fd9fa2fe9a27ad1ab695b79f2995f2?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F596a02fe240da31fd9fa2fe9a27ad1ab695b79f2995f2&q=75"></div>
 
 （吉隆坡28日马新社讯）大马房地产发展商会（REHDA）研究院主席拿督黄中立指出，未售出的房产库存，并不一定意味着特定地区各类住宅市场皆出现供应过剩，成熟的城市地区对发展商仍具有吸引力，继续开发新的住宅项目。
 
@@ -518,8 +512,6 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 “完善数据整合的目的是让发展商能够根据实际市场需求作出更明智的决定，而非主要依赖假设或个别市场评估。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe81c9e2279e4d3b92fe50ea27e3688176b31bfa54a32d-medium&q=75"></div>
-
 標籤：未售房产库存非等同供应过剩·成熟区仍吸引发展商开发住宅、news malaysia
 
 
@@ -528,7 +520,7 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 *2026-12-24 18:22｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2&q=75"></div>
 
 （赛城24日马新社讯）税务预先裁决（Ketetapan Awal）申请费从今日起须通过虚拟账号（VA）缴付，以取代原有使用银行汇票及支票的人工缴费方式。
 
@@ -584,6 +576,36 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 
 ---
+### 砂新内阁14部长33副部长·增设数码及通讯部推动科技
+
+*2026-12-27 14:40｜BERNAMA*
+
+砂新内阁14部长33副部长·增设数码及
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4085c912522522fe2f176b50eb9822286b3096969a88c&q=75"></div>
+
+（古晋27日马新社讯）砂拉越总理丹斯里阿邦佐哈里今天宣布砂拉越新内阁阵容，由14名部长和33名副部长组成。
+
+本次扩大行政阵容，是随着2025年11月24日通过砂拉越州宪法修正案，将部长人数上限从10人增至14人所作出的调整。
+
+阿邦佐将亲自执掌重组后的能源及新经济部，并由拿督依布拉欣巴基担任第二部长从旁协助，同时继续全面监督各部门的运作。
+
+其中一项主要调整是专门设立数码及通讯部（MDC），由拿督连达立夫掌管，旨在推动数码化、人工智能（AI）和科技发展。
+
+阿邦佐说，新内阁阵容肩负落实砂拉越政党联盟（GPS）在第13届砂州选举竞选宣言提出的十大转型议程的重任，并与2030年后疫情发展策略（PCDS 2030）接轨。
+
+“新内阁的表现和施政成效将在2027年首季接受检讨，重点评估各项既定优先事项、目标和预期成果的落实进度。”
+
+他今天在砂祖国英雄大厦召开特别记者会时也宣布，两名前部长，即拿督斯里法蒂玛陈赛明和拿督斯里李景胜则未入阁，将出任相关部门的顾问，而哥打圣淘沙州议员叶耀星则将获委为砂拉越州议会副议长。
+
+所有新受委的正副部长将于明天在砂拉越州元首府宣誓就职。
+
+副部长：拿督阿都拉曼朱乃迪（计划监督、古晋北市市政局及伊斯兰事务）、拿督法兹鲁丁（企业事务及砂公共通讯单位）、拿督哈兹兰（能源）、克力斯多福吉拉（循环经济、永续发展）
+
+標籤：砂新内阁14部长33副部长·增设数码及通讯部推动科技、news malaysia
+
+
+---
 ### 国行：银行体系稳健存款安全·民众可通过多种渠道办理交易
 
 *2026-12-26 12:13｜BERNAMA*
@@ -620,7 +642,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 *2026-12-22 18:00｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360&q=75"></div>
 
 （北根22日马新社讯）彭亨州务大臣拿督斯里旺罗斯迪宣布辞去全国企业家与中小微型企业发展理事会（MPUPK）特别顾问职，即日起生效。
 
@@ -642,13 +664,13 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 *2026-12-21 20:52｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/efcd81347d7b3453b50032adfc70fa0c6b292161edf2d?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bf76074d376405401f693cd57c3a7a456b291f39eb9ad?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbf76074d376405401f693cd57c3a7a456b291f39eb9ad&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/819e2c3053fdc9a802916bcbba1c92036b292063bff75?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F819e2c3053fdc9a802916bcbba1c92036b292063bff75&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d2499d54f1257731e0c8b375c89c906d6b29211532b24?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd2499d54f1257731e0c8b375c89c906d6b29211532b24&q=75"></div>
 
 （吉隆坡21日马新社讯）ASG Advanced私人有限公司获委为特百惠（Tupperware）在马来西亚的唯一授权经销商，并于2027年1月8日起生效。
 
@@ -698,7 +720,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 逾213亿令吉多缴税款已退还 · 允商家
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ad45d2e20a1416518da817e713455bf1671099ccbef20?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20&q=75"></div>
 
 （吉隆坡21日马新社讯）国会上议院今日通过2026年税务征收、管理及执法措施法案，法案重点包括规定自明年1月1日起，境外电子商务平台须向内陆税收局注册，并开具电子发票（e-Invois）。
 
@@ -742,7 +764,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 石油收入占比降至15% · 财政逐步摆脱
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b6929ff9a104545b5db4318e625bf6bd67d111a265e9b?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb6929ff9a104545b5db4318e625bf6bd67d111a265e9b&q=75"></div>
 
 （吉隆坡21日马新社讯）财政部副部长刘镇东指出，联邦政府2026年的石油相关收入总额预计将从去年的580亿令吉，降至540亿令吉。
 
@@ -784,7 +806,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-20 14:00｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2&q=75"></div>
 
 （吉隆坡20日马新社讯）企业发展及合作社部今年推行多项举措，以强化中小微型企业生态系统，包括扩大融资渠道、提升企业家能力，以及开拓国内外市场商机。
 
@@ -838,7 +860,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 推槟城港口私人5G试点计划 · 张念群
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991&q=75"></div>
 
 （北海18日马新社讯）槟城港口通过推行专属频谱的私人5G网络，将网络可用率提升至99.95%，为未来迈向基于人工智能（AI）和自主运行技术的智能港口营运做好准备。
 

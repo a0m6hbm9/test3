@@ -1,8 +1,90 @@
+### 森严端撤17人勋衔 东姑纳扎鲁丁·胡国钦在列
+
+*2026-12-28 04:40｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F293266fc065c4f7945c49f2827bef7c2.webp&q=75"></div><p align="center"><em>森严端撤17人勋衔 东姑纳扎鲁丁·胡国钦在列</em></p>
+
+（芙蓉28日讯）森美兰最高统治者端姑慕力兹谕令撤销此前授予17名个人，共26项勋衔、勋章及奖章，即时生效。
+
+森州政府勋衔注册官拿督莫哈末扎菲尔今日发文告，宣布上述决定，包括 “新王”东姑纳扎鲁丁夫妇等多名王室成员，联邦法院前首席大法官敦劳勿斯，以及发展商胡国钦，都列入名单内。
+
+文告中提及，此举旨在维护森州王室制度的崇高地位、尊严及荣誉，而涉及的各项勋衔、勋章及奖章，相关宪报记录最早可追溯至1981年，最迟则为2025年。
+
+然而，文告并未进一步交代撤销各人勋衔、勋章及奖章的具体原因。
+
+根据名单，被撤销勋衔及勋章的王室成员，包括东姑纳扎鲁丁及其夫人东姑米米瓦希达、东姑纳奎尤丁之子东姑莫哈末阿拉乌丁、曾任副部长的丹斯里东姑阿兹兰、已故端姑查化之女东姑嘉瓦希、东姑雅各等人。
+
+此外，芙蓉振华国民型中学董事长胡国钦，于2017年荣膺的森州DBNS拿督勋衔，以及敦劳勿斯于2010年获颁的端姑慕里兹效忠斯里勋章（S.S.T.M.），均遭撤销。
+
+其他被撤销DBNS拿督勋衔的人士，包括苏莱曼阿末及莫哈末苏克里，其中苏莱曼阿末的优良服务奖章（P.P.T.）亦遭撤销。
+
+艾德林、旺阿末法兹博士及哈米的森州DPNS拿督勋衔也遭撤销，其中艾德林的优良品德勋章（D.P.T.）亦被撤销；慕斯达法则被撤销森州拿督勋衔（D.S.N.S.）及森州效忠勋章（D.N.S.）。
+
+此外，莫哈末拉菲扎、阿都拉萨及莫哈末卡马鲁扎曼的森州效忠臣民勋章（A.N.S.）也遭撤销；其中，阿都拉萨及莫哈末卡马鲁扎曼的社会服务优良勋章（P.M.C.）亦遭撤销，后者同时被撤销有功服务奖章（P.J.K.）。
+
+另一方面，端姑慕里兹较早前亦谕令，撤销东姑嘉瓦希所持有的“Tunku Puteri”王室头衔，即时生效。
+
+森美兰王宫总管今日稍早发文告表示，随著这项决定，目前已无任何人持有“Tunku Puteri”头衔。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F28dd9f4e8dbfde2c97c98601cc0c95e1.jpg&q=75"></div><p align="center"><em>加强大学治理巩固社会信任 森严端吁国大落实廉正问责</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F384520f0f4dbcfb404a07ac1959c1b9c.jpg&q=75"></div><p align="center"><em>依斯迈沙比里被控未申报资产 辩方将入禀高庭申请撤销控状</em></p>
+
+標籤：撤销、勋衔、森美兰、端姑慕力兹
+
+
+---
+### 劫匪趁屋主熟睡潜入洗劫 屋主损失现金与银行卡
+
+*2026-12-28 04:38｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div><p align="center"><em>劫匪趁屋主熟睡潜入洗劫 屋主损失现金与银行卡</em></p>
+
+（莎阿南28日讯）莎阿南第9区一间排屋昨日遭窃贼潜入，导致屋主损失现金及银行卡，警方证实接获有关案件，并已介入调查。
+
+莎阿南警区主任沙鲁丁助理总监指出，有关屋主在事发后透过社交媒体平台Threads发布贴文，引起广泛关注。
+
+他今日发文告表示，警方获悉有关事件后，立即派员到场展开调查。
+
+“事发时，投报人（屋主）与另外5名室友正在熟睡，因此没有人察觉嫌犯潜入屋内。”
+
+“警方发现，现场没有任何破门行窃的痕迹，因此相信嫌犯是从没上锁的后门，进入屋内。”
+
+沙鲁丁说，屋主事后发现，其70令吉现金及银行卡不翼而飞，警方目前正援引刑事法典第457条文，展开调查。
+
+他呼吁任何掌握此案线索的民众，联系查案官莫哈末赞里阿都拉曼：011-16652402，或前往邻近警局提供情报。
+
+较早前，有关事件在社交媒体引发网民热议，部分网民声称，莎阿南其他地区也曾发生类似案件，呼吁公众时刻提高警惕，同时促请警方加强巡逻，防止类似罪案再次发生。
+
+標籤：盗窃案、莎阿南警区主任
+
+
+---
+### 长巴南北大道起火 40名乘客及时逃生
+
+*2026-12-28 04:14｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fad2526721e3af1c4e1f723f2e5a9b6ec.jpg&q=75"></div><p align="center"><em>长巴南北大道起火 40名乘客及时逃生</em></p>
+
+（芙蓉28日讯）南北大道（PLUS）南下方向路段，今日凌晨发生长途巴士起火意外，所幸车上40名乘客皆及时逃生，未造成任何人命伤亡。
+
+森美兰州消防与拯救局今日发文告指出，当局于凌晨12点01分接到紧急求助电话，随后从汝来消拯局调派消防设备，赶往现场。
+
+“这起意外在南北大道南下方向第280公里处发生，该辆巴士从吉隆坡开往新山，所有乘客均安全无恙，无人受伤。”
+
+森州消拯局表示，起火巴士估计有90%的面积被烧毁，目前当局仍在调查事故原因。
+
+据悉，消防员使用了两条辅助水带、一条消防水带，以及消防设备水箱中的水源进行灭火行动，火势约在一小时后被完全扑灭。
+
+標籤：南北大道、长途巴士、起火、森州消拯局、消拯局
+
+
+---
 ### 掌乡村部不从零开始 赛夫丁：延续现有惠民措施
 
 *2026-12-28 04:06｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/763db01871a2b8ed2cdae0670c4d2d25.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>掌乡村部不从零开始 赛夫丁：延续现有惠民措施</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F763db01871a2b8ed2cdae0670c4d2d25.webp&q=75"></div><p align="center"><em>掌乡村部不从零开始 赛夫丁：延续现有惠民措施</em></p>
 
 （布城28日讯）今日走马上任乡村及区域发展部长的拿督斯里赛夫丁纳苏申指出，他并非是”从零开始“，皆因该部门已有完善的框架和议程，让他可专注于落实现有以民为本的措施。
 
@@ -28,7 +110,7 @@
 
 *2026-12-28 03:59｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ed29a5548d0b6ac7397a5beb07459e44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>赛夫丁走马上任掌管乡村部 延续部门政策与计划以惠民</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fed29a5548d0b6ac7397a5beb07459e44.jpg&q=75"></div><p align="center"><em>赛夫丁走马上任掌管乡村部 延续部门政策与计划以惠民</em></p>
 
 （布城28日讯）乡村及区域发展部长拿督斯里赛夫丁纳苏申指出，他将致力延续部门的政策与计划，并与2026至2030年乡村及区域发展部策略计划，保持一致。
 
@@ -52,9 +134,9 @@
 
 REHDA研究院主席拿督黄中立指出，未售出的房产库存，并不一定意味着特定地区各类住宅市场皆出现供应过剩，成熟的城市地区对发展商仍具有吸引力，继续开发新的住宅项目。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/10/0f77bee9eb2dc83d2055577904cca8bd.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>未售房产库存非等同供应过剩 成熟区仍吸引发展商开发住宅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F10%2F0f77bee9eb2dc83d2055577904cca8bd.jpg&q=75"></div><p align="center"><em>未售房产库存非等同供应过剩 成熟区仍吸引发展商开发住宅</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/08/d685ca5f16836df56609ef585190aa8c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F08%2Fd685ca5f16836df56609ef585190aa8c.jpg&q=75"></div>
 
 （吉隆坡28日讯）大马房地产发展商会（REHDA）研究院主席拿督黄中立指出，未售出的房产库存，并不一定意味着特定地区各类住宅市场皆出现供应过剩，成熟的城市地区对发展商仍具有吸引力，继续开发新的住宅项目。
 
@@ -72,7 +154,7 @@ REHDA研究院主席拿督黄中立指出，未售出的房产库存，并不一
 
 NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应量及未售出单位的重要性，从而有助于识别潜在的供过于求现象，并根据市场需求，制定更有系统的发展规划。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/4a141da7dce3a409eeceea1dff980a0e.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F4a141da7dce3a409eeceea1dff980a0e.png&q=75"></div>
 
 谈及NAPIC数据在住宅发展规划中的作用，黄中立指出，尽管有关数据是发展商重要的参考资料及市场指标，但未必是发展决策的唯一依据，因为现有数据可能不够全面或本地化，无法充分反映拟开发地区的实际情况。
 
@@ -82,7 +164,7 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 “然而，这些数据集目前仍然分散，在可获取性、整合程度及时效性方面各有差异，限制了它们提供全面及最新市场概况的能力，也影响了其支持科学决策的效用。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2017/03/785b6482c23bc4ec9596aec420d1f15e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2017%2F03%2F785b6482c23bc4ec9596aec420d1f15e.jpg&q=75"></div>
 
 他说，该研究院因此强调，有必要建立一个集中式监测系统，以促进数据共享、整合与分析，提高透明度，并为政策制定及发展决策提供更充分的依据。
 
@@ -98,11 +180,11 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 *2026-12-28 03:30｜Norrasyidah Arshad*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/a1a4977bc13dcdeb1ae55ef8bfb5f947.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州公务员获两个月特别援金 减轻开学及生活负担</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fa1a4977bc13dcdeb1ae55ef8bfb5f947.jpg&q=75"></div><p align="center"><em>雪州公务员获两个月特别援金 减轻开学及生活负担</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/8dba8c8952934c78c754d1ab6bdbc044.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F8dba8c8952934c78c754d1ab6bdbc044.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/cfbfa8144c853eacafd9b280679dae22.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fcfbfa8144c853eacafd9b280679dae22.jpg&q=75"></div>
 
 （莎阿南28日讯）雪兰莪州公务员获得相等于两个月薪资的 “2026年我们雪州特别援助金” （BKK Kita Selangor 2026），有助减轻人民的生活成本负担，包括应付子女新学年的开学开销。
 
@@ -112,7 +194,7 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 他接受《雪兰莪媒体》访问时表示，他将会充分利用该笔援金以支付孩子的开学费用，并为即将出生的孩子准备所需用品。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/249f9472619006c527ec30b158840c0b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F249f9472619006c527ec30b158840c0b.jpg&q=75"></div>
 
 雪州政府大厦（SUK）行政助理阿迪阿兹说，除了为孩子添购开学用品外，他也会利用这笔援金带家人出游及休闲放松。
 
@@ -120,7 +202,7 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 “有了这笔援助金，公务员肯定会更有动力，为雪州提供最优质的服务。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c2aa4115e9e5aac5c040dd004f031e3f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc2aa4115e9e5aac5c040dd004f031e3f.jpg&q=75"></div>
 
 另一方面，雪州伊斯兰宗教局（JAIS）公关努莎米拉则说，她计划利用这笔援助金增加朝圣基金局（Tabung Haji）的储蓄，同时购买家中所需的电器用品。
 
@@ -134,7 +216,7 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 “部分援金也会用来带家人度假，希望在新的一年到来前，让孩子和妻子开心，非常感谢州政府，养育孩子需要相当高的开销，因此我会把部分援金储蓄起来。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/42e190d4f182517079c335b5db9f1ecd.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F42e190d4f182517079c335b5db9f1ecd.jpg&q=75"></div>
 
 他认为，这笔援助金将进一步激励公务员履行职责，并祝愿雪州继续取得卓越成就。
 
@@ -144,13 +226,13 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 “感谢真主，BKK确实帮了大忙，除了孩子的开学费用，也能应付佳节的需求与开销。感谢州政府。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b5bda3c993391a38d2db93982b9278d1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb5bda3c993391a38d2db93982b9278d1.jpg&q=75"></div>
 
 与此同时，雪州政府大厦助理行政官诺艾妮说，随着新学年将于明年1月4日开课，因此家长必须承担一笔不小的开学开销。
 
 “我会利用特别援助金缴付孩子的学费和采买开学用品，这笔援助金非常有帮助，开学确实需要一笔费用，包括购买校服、文具及缴付学费等。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/96890bb0b5a074ae79b756e5c0799c44.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F96890bb0b5a074ae79b756e5c0799c44.jpg&q=75"></div>
 
 雪州所有公务员已于本月21日获得相等于两个月薪资或津贴的特别援助金， 涉及总额达1亿零31万令吉， 最低发放额为1000令吉，以表彰公务员致力为人民提供服务及援助的贡献。
 
@@ -694,71 +776,11 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 
 ---
-### 快餐店厨房失火浓烟弥漫 两员工呼吸困难送院
-
-*2026-12-27 11:02｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fa4e849300e1dbf3560e02428af742c0a.jpg&q=75"></div><p align="center"><em>快餐店厨房失火浓烟弥漫 两员工呼吸困难送院</em></p>
-
-（哥打峇鲁27日讯）一家快餐店今日上午发生火灾，造成两名员工因吸入浓烟而呼吸困难，事后被紧急送往医院接受治疗。
-
-哥打峇鲁消拯局局长朱祖基指出，两名伤者分别为一名25岁男子及一名29岁女子，事发后已送院接受进一步治疗。
-
-他说，消拯局于上午9时09分接获紧急投报，并于9分钟后抵达现场展开灭火行动。
-
-“火患涉及该建筑物底层及夹层的餐厅厨房，火势于上午9时23分成功受控。”
-
-他说，此次行动共出动14名来自哥打峇鲁消拯局的消拯员，并派出一辆消防车、一辆紧急医疗服务支援车及一辆四轮驱动车。
-
-至于火灾起因及损失金额，目前仍在调查中。
-
-標籤：快餐店、火灾、浓烟、呼吸困难
-
-
----
-### 观众攀爬桥梁引安全隐忧 警方将传召演唱会主办方
-
-*2026-12-27 10:47｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div><p align="center"><em>观众攀爬桥梁引安全隐忧 警方将传召演唱会主办方</em></p>
-
-（吉隆坡27日讯）警方将传召“Dongker: Melankolia di Kuala Lumpur”演唱会主办方，要求对活动期间观众管理及现场安全秩序问题作出进一步解释。
-
-金马警区主任阿末阿兹万助理总监今日发文告指出，警方在现场监督期间发现，部分观众攀爬桥梁结构，对自身及其他道路使用者的安全构成风险。
-
-他说，警方也接获有关拿督翁环交通圈周边交通拥堵及受到干扰的投诉，因此基于现场实际情况，以及维护公共安全与秩序的考量，指示主办方立即停止演出。
-
-“主办方配合并遵从有关指示，活动于上午9时10分结束，观众随后陆续离开现场。截至目前，警方尚未接获任何与该活动有关的投报。”
-
-他说，这场演唱会于上午8时在国会路的Jejak Pahlawan举行，并已获得吉隆坡市政局（DBKL）及外国电影拍摄与艺人演出申请中央委员会（PUSPAL）批准。
-
-较早前，社交媒体流传现场视频，显示大批民众聚集在活动地点，观看来自印尼万隆的乐队演出，期间有人攀爬现场桥梁结构。
-
-標籤：演唱会、安全、传召
-
-
----
-### 安华今晤哈芝芝谈加强合作
-
-*2026-12-27 10:35｜马新社*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0016914045ca689c4c68e2b9f4403217.jpg&q=75"></div><p align="center"><em>安华今晤哈芝芝谈加强合作</em></p>
-
-（吉隆坡27日讯）首相拿督斯里安华今日接待礼貌拜会的沙巴首席部长拿督斯里哈芝芝，双方探讨加强联邦与州政府的合作。
-
-他在脸书发帖说，双方会晤期间除了谈及当前局势，也探讨巩固昌明政府的举措。
-
-“双方也聚焦探讨如何为了人民福祉，以及实现沙巴的愿景而加强联邦与州政府之间的合作。”
-
-標籤：安华、哈芝芝
-
-
----
 ### 购物中心访客投诉遭索钱 武吉美拉华蒂协调官走访了解事件
 
 *2026-12-27 10:23｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0f135fc031c04a7614ac5d4431707263.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>购物中心访客投诉遭索钱 武吉美拉华蒂协调官走访了解事件</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0f135fc031c04a7614ac5d4431707263.jpg&q=75"></div><p align="center"><em>购物中心访客投诉遭索钱 武吉美拉华蒂协调官走访了解事件</em></p>
 
 （莎阿南27日讯）针对瓜拉雪兰莪一间购物中心传出有人向访客索取金钱，引发公众关注安全问题，武吉美拉华蒂州选区协调官迪班已亲自前往现场介入了解情况。
 
@@ -1080,9 +1102,9 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 *2026-12-26 11:55｜Norrasyidah Arshad*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e4954e9301c95be3ccaca4fec3a5041f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>巴生良木园免费理发迎开学 200学生受惠减轻家长负担</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe4954e9301c95be3ccaca4fec3a5041f.jpg&q=75"></div><p align="center"><em>巴生良木园免费理发迎开学 200学生受惠减轻家长负担</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7d01aaf47ffc6d56939ce274484b4177.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7d01aaf47ffc6d56939ce274484b4177.jpg&q=75"></div>
 
 （巴生26日讯）新学年即将于明年1月4日开课，巴生良木园（Klang Jaya）约200名学生参与免费理发活动，以崭新形象迎接新学年，同时减轻低收入家庭的开学负担。
 
@@ -1094,7 +1116,7 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 他说，虽然部分人士可能认为免费理发只是微不足道的援助，但对于家中有多名孩子上学的家庭而言，却具有重要意义。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/687c82d5bb22c0fbad3af66dc98b5a6e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F687c82d5bb22c0fbad3af66dc98b5a6e.jpg&q=75"></div>
 
 莫哈末沙比里指出，鉴于活动获得当地社区热烈响应，该会计划将这项惠民措施扩大至全国18个分会，重点帮助B40家庭聚居的地区。
 
@@ -1118,7 +1140,7 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 巴生甘榜布迪曼昨日发生土崩事故，导致部分道路受阻及电力供应中断，雪兰莪大臣机构（MBI）将于明日（27日）清晨展开清理及移除巨石工程，以恢复居民出入通道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=75"></div><p align="center"><em>【甘榜布迪曼土崩】已恢复电供 MBI评估情况采取紧急措施</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=70"></div><p align="center"><em>【甘榜布迪曼土崩】已恢复电供 MBI评估情况采取紧急措施</em></p>
 
 （莎阿南26日讯）巴生甘榜布迪曼（Kampung Budiman）昨日发生土崩事故，导致部分道路受阻及电力供应中断，雪兰莪大臣机构（MBI）将于明日（27日）清晨展开清理及移除巨石工程，以恢复居民出入通道。
 
@@ -1166,7 +1188,7 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 “事故发生时，其中一间住宅的住户不在家。据了解，目前雪州大臣机构土地范围内没有发生涉及建筑结构的坍塌情况。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2ec3c6d02df8c1e32352119eff6b13fb.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2ec3c6d02df8c1e32352119eff6b13fb.jpg&q=75"></div>
 
 莫哈末哈斯里向《雪兰莪媒体》指出，此次事故主要是巨石滚落阻挡道路，由于受到公共假期影响，清理及移除工程将于明日清晨展开。
 
@@ -1186,11 +1208,11 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 *2026-12-26 11:00｜Nurdini Rosliza*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0ee73366ffad9bacab7a47f8d19ceada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Amcorp Mall跳蚤市场 复古商品与手工艺品寻宝好去处</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0ee73366ffad9bacab7a47f8d19ceada.jpg&q=75"></div><p align="center"><em>Amcorp Mall跳蚤市场 复古商品与手工艺品寻宝好去处</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/aeb3138e4458214957737d99167d2b4b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Faeb3138e4458214957737d99167d2b4b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f4c5e5f98dc9b62417ea43f70a713c0b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff4c5e5f98dc9b62417ea43f70a713c0b.jpg&q=75"></div>
 
 （八打灵再也26日讯）复古商品、手工艺品及玩具收藏品，成为八打灵再也的Amcorp Mall持续吸引人潮的特色，让喜爱寻找独特商品的民众多了一个寻宝好去处。
 
@@ -1210,13 +1232,13 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 Amcorp Mall的特色也吸引不少访客前来寻找特定商品，或与家人共度休闲时光。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/655f27c6823b1e4d5b98ca2d831e836e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F655f27c6823b1e4d5b98ca2d831e836e.jpg&q=75"></div>
 
 26岁的丹尼斯依扎说，他从小便跟随家人到访该购物中心，尤其喜欢这里丰富的复古商品及玩具选择。
 
 “如果想找复古商品或玩具，这里有很多选择。此外，也有钟表维修店，以及价格吸引人的商品。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/05b1248ea07f7e2f416c581cdf29c70d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F05b1248ea07f7e2f416c581cdf29c70d.jpg&q=75"></div>
 
 68岁的简林（译音，Jane Lim）则喜欢带孙子到Amcorp Mall寻找玩具，并认为这里适合家庭前来游逛。
 
@@ -1272,7 +1294,7 @@ Amcorp Mall的特色也吸引不少访客前来寻找特定商品，或与家人
 
 “我们仍有空间改善首尾一里路的交通衔接，以鼓励居民使用公共交通。我们必须接受一个现实，即城市空间有限，道路及停车位的空间同样受到限制。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e4ec8b4b3a2a28c050bd9b1ba6425980.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe4ec8b4b3a2a28c050bd9b1ba6425980.jpg&q=75"></div>
 
 黄美诗接受《雪兰莪媒体》访问时说，若要改变民众的出行习惯，就必须改善首尾一里路的接驳服务，让居民从住家前往巴士站、轻快铁（LRT）、捷运（MRT）或电召客货车（DRT）站点时更加方便。
 
@@ -1302,11 +1324,11 @@ Amcorp Mall的特色也吸引不少访客前来寻找特定商品，或与家人
 
 *2026-12-26 06:59｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/28f76de8c7b37078273daad01f1d1153.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪邦市会营养早餐惠及5386学生 3个月供应逾12万份餐食</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F28f76de8c7b37078273daad01f1d1153.jpg&q=75"></div><p align="center"><em>雪邦市会营养早餐惠及5386学生 3个月供应逾12万份餐食</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ccd6bc94e8727a83f25444b70e0e8a8d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fccd6bc94e8727a83f25444b70e0e8a8d.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6f576e78ebc7c712fb4e62c475204d94.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6f576e78ebc7c712fb4e62c475204d94.jpg&q=75"></div>
 
 （雪邦26日讯）雪邦市议会（MPSepang）通过雪邦捐赠基金（TES），落实2026年雪州营养早餐计划（NutriSel），在3个月内为5386名学生提供12万9264份餐食，协助减轻低收入家庭的经济负担，同时照顾学童的营养需求。
 

@@ -2,7 +2,7 @@
 
 *2026-12-28 09:17｜更新：2026-12-28 09:22*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIbUnvDrZve4PV_TrcOdyeC-e_UYtsBqkm-vPBVnTmMWTA/vnanet-livestream.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIbUnvDrZve4PV_TrcOdyeC-e_UYtsBqkm-vPBVnTmMWTA%2Fvnanet-livestream.jpg.webp&q=75"></div>
 
 越通社河内——2026年，越南电子商务市场规模预计达约375亿美元，实现连续第10年增长。在规模扩张的同时，卖家实名认证、平台代扣代缴税款以及在线交易商品海关监管等法规框架已基本成型，按照越共中央政治局关于推进国家科学技术、创新与数字化转型突破发展的第57-NQ/TW号决议精神，推动数字市场迈入以数据驱动透明化的新阶段。 据工贸部电子商务局在12月底刚召开的2026年工贸行业总结会议上公布的数据，2026年越南电子商务规模同比增长21.1%，达成政府设定的20%—22%增长目标。市场仍高度集中于河内与胡志明市，合计占比逾60%；跨境线上出口仅占出口总额约0.22%。在规模扩张的同时，监管与秩序亦同步收紧，年内累计下架违规商品逾11.8万件，查封关闭店铺逾3.1万家。 制度层面的转折点始于2026年7月1日，两份文件同步生效：国会于2025年12月10日通过的《电子商务法》（第122/2025/QH15号）以及政府于2026年6月30日颁布、就该法若干条款作出细化规定的第248/2026/NĐ-CP号议定。核心要求在于商品或服务展示前须完成卖家身份核验：境内个人须提供姓名、出生日期、个人识别号及居住地；组织与个体工商户须提供名称、地址、编号及法定代表人信息；境外卖家须持有有效期不少于6个月的护照或同等有效证件。 SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品单证要求虽然在短期内迫使卖家及直播带货机构调整运营模式，但从长远来看有助于压缩假冒伪劣商品空间，营造公开透明的竞争环境。 《税务管理法》（第108/2025/QH15号，2026年7月1日生效）规定，个人及个体工商户的税号即为其个人识别号。自2026年1月1日起，根据第68-NQ/TW号决议与第198/2025/QH15号决议，个体工商户和个人经营者终止定额征税，改为自行申报；具备下单、支付功能的国内外电子商务平台及数字平台运营方须履行代扣代缴及代为申报纳税义务。 第252/2026/NĐ-CP号议定（2026年6月30日）专门设章规范数字平台经营活动，通过电子通知机制避免重复扣税，并在取消订单或退货时办理税款抵扣与退还。第89/2026/TT-BTC号通知（2026年6月30日）规定合并计算多渠道营收以核定每年10亿越盾的门槛，未超限额者可予抵扣或退还；法律同时规定应纳税额在5万越盾及以下的免予征税。 财政部税务局电子商务税务分局副局长吴氏垂玲表示，平台代缴税款将在电子税务账户中自动更新，清晰区分已代扣部分与自行申报部分。河内多平台美妆店主武氏秋水指出，卖家必须核对实际营收、已代扣税款并妥善留存数据。 胡志明市税务咨询与代理协会副主席阮玉静提醒，若属于应开票范围，缺少进项发票的存货在销售时仍须开具发票；可扣除费用及纳税义务则取决于计税方法。 据财政部数据，截至2026年10月底，电子商务及数字平台税收收入约达241万亿越盾，同比增长42%。 在海关领域，2025年12月15日至2026年12月14日期间，海关部门共受理近1.061亿份电商小额申报单。第417/2026/NĐ-CP号议定首次针对电子商务海关监管作出专门规定：单笔不超过100万越盾的进口商品免征进口关税，每人每年上限为4800万越盾。 当前挑战仍在于市场份额向拥有外资背景的平台集中，以及约30%的从业人员尚未接受系统培训。监管部门应按照第57-NQ/TW号决议精神，充分依托共享数据，避免要求企业重复提交已有信息。（完）
 
@@ -16,35 +16,35 @@
 
 成人礼是嘉莱族男子人生历程中的一项重要仪式，通常在男孩达到成年年龄时举行，以祈求神灵保佑其健康、平安，标志着男孩从少年迈入成年阶段。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN2-oBIYIHHG0_2syLPfV2WpS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_01-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN2-oBIYIHHG0_2syLPfV2WpS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_01-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
 
 得乐省埃苏乡嘉莱族成人礼在得乐省博物馆内再现。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN16wMKG6Rcou4FLLsMxjPapS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_02-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN16wMKG6Rcou4FLLsMxjPapS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_02-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
 
 得乐省埃苏乡A1村的嘉莱族姑娘跳起传统旋舞，庆祝仪式圆满完成。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN3kRNbUDsASebCElpaV3NakS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_03-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN3kRNbUDsASebCElpaV3NakS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_03-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
 
 在得乐省博物馆再现的成人礼吸引游客参与体验，品尝竹竿酒，并获得仪式主持人赠送的铜手镯。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN0GvAm8eEmHW-texgbaBWnVS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_04-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN0GvAm8eEmHW-texgbaBWnVS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_04-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
 
 村民共饮竹竿酒，祝贺男孩步入成年。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN3Wka2lq11DvCqr6D-Z9BnLS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_05-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN3Wka2lq11DvCqr6D-Z9BnLS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_05-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
 
 村民敲响铜锣、跳起传统旋舞，庆祝仪式圆满完成，祝贺男孩正式成年。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN2NzxIfnTLFRFddf-HbFEC_S5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_06-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN2NzxIfnTLFRFddf-HbFEC_S5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_06-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=70"></div>
 
 埃苏乡A1村的锣乐队敲响铜锣，拉开仪式的序幕。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN1lxNLidIlZOmop91W71i4ZS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_07-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN1lxNLidIlZOmop91W71i4ZS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_07-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
 
 小伙子饮用竹竿酒，象征仪式圆满完成。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN3TZ0ePVVgKska5ijpx8sEZS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_08-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN3TZ0ePVVgKska5ijpx8sEZS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_08-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
 
 仪式主持人举行成年确认仪式，并为小伙子戴上铜手镯。图自越通社
 
@@ -58,7 +58,7 @@
 
 越南选择富国岛作为2027年APEC领导人会议周举办地。富国岛自然风光壮丽，是一个正在崛起的旅游中心，力争发展成为创新、旅游和服务中心。越南希望向国际友人展示充满活力、富有吸引力的富国岛形象，将其打造成为集旅游、体验和创新于一体的目的地，展现国家在新时代的蓬勃发展。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/qJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV/de-an.png.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV%2Fde-an.png.avif&q=75"></div>
 
 《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
 
@@ -74,7 +74,7 @@
 
 越通社河内——越南财政部日前发文要求税务局、海关局做好通知、宣传及组织落实工作，自2027年1月1日起将此前享受2%减税政策的商品和服务增值税（GTGT）税率由8%恢复至10%。 根据公文，税务机关、海关机关及相关单位须主动向纳税人通报2%增值税减税政策即将结束的信息；同时加大宣传、指导与支持力度，协助各组织、企业、个体工商户及个人严格遵守关于纳税申报、税额计算、电子发票使用及相关义务的各项规定。 主动更新政策信息、提前做好发票与凭证系统准备并严格按规定执行税率，将有助于企业和个体工商户在政策过渡期间最大限度减少差错，确保自2027年初起纳税义务顺畅履行。 此前，根据越南国会2025年6月17日颁布关于下调增值税的第204/2025/QH15号决议，自2025年7月1日至2026年12月31日止，对适用10%税率的商品和服务类别实施下调2个百分点的增值税减税政策（部分不适用减税政策的商品和服务类别除外）。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D2xdXymC2iNDqEfghTW52H-Q6uIElVchgHXNnGTH15wi_aqxATxYjbOxDcv4wCzHwqErer1cX2H0TUwh_x-F0wLVNxj9Mj_v7NT0Zl9GDwFjmlktwBerD4iZzUYVm8fwt4xfVXJrZ6WawgccHFDEYGlE/vnanet-da-dang-cac-loai-banh-keo-tet-bay-ban-tai-go-thang-long-ha-noi-anh-minh-hoa-ttxvn.jpg.avif?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D2xdXymC2iNDqEfghTW52H-Q6uIElVchgHXNnGTH15wi_aqxATxYjbOxDcv4wCzHwqErer1cX2H0TUwh_x-F0wLVNxj9Mj_v7NT0Zl9GDwFjmlktwBerD4iZzUYVm8fwt4xfVXJrZ6WawgccHFDEYGlE%2Fvnanet-da-dang-cac-loai-banh-keo-tet-bay-ban-tai-go-thang-long-ha-noi-anh-minh-hoa-ttxvn.jpg.avif&q=60"></div>
 
 河内Go!升龙超市内琳琅满目的春节糖果糕点。图自越通社
 
@@ -90,7 +90,7 @@
 
 *2026-12-17 02:54*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIZW5WWlf_FUW2xKyhH3RHgvWg_Kc3ZM4s0PtkALtRzn4Qe6YQqt9ZJFITn_6cI9uoyxBFzGksKwThXbBakKIU3OljCjJr4atnkFEfgyHmUDMQ/vnanet_potal-le-kich-hoat-ngay-thuong-mai-dien-tu-quoc-gia-1212-9214291.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIZW5WWlf_FUW2xKyhH3RHgvWg_Kc3ZM4s0PtkALtRzn4Qe6YQqt9ZJFITn_6cI9uoyxBFzGksKwThXbBakKIU3OljCjJr4atnkFEfgyHmUDMQ%2Fvnanet_potal-le-kich-hoat-ngay-thuong-mai-dien-tu-quoc-gia-1212-9214291.jpg.webp&q=75"></div>
 
 越通社河内——电子商务正不断拓展消费空间，为越南商品突破地理限制、触达国内外广大消费者创造新机遇。同时也成为推动企业数字化转型、提升市场竞争力以及打响越南品牌的重要动力。 拓展越南商品消费空间 2026年12月12日标志着越南根据第248/2026/NĐ-CP号议定首次举办“国家电子商务日”。随着于2026年12月10日至16日在全国范围内开展的“2026年越南电子商务周——线上星期五（Online Friday 2026）”，该系列活动不仅是年末刺激消费的重要举措，还彰显了越南电子商务发展定位的战略转型。 本次活动以“零距离电商”为主题，旨在促进国家管理机构、企业、科技平台、物流与支付服务商以及广大消费者对接，从而为各地特色商品拓宽更广阔的市场空间创造便利条件，助力中小企业、个体工商户及合作社更深入地融入数字商业生态。 越南工贸部电子商务与数字经济局局长黎黄莺表示，将每年的12月12日正式确定为“国家电子商务日”具有重要意义，充分彰显了电子商务对数字经济增长的推动作用。这也是各方主体加强互联互通、明确自身责任、共同构建安全、透明、可持续市场环境的重要契机。 目前，越南电子商务正保持积极的增长势头。2026年，越南网络零售市场规模预计达372亿至378亿美元，同比增长20%至22%；企业电子商务应用率约为63%至64%，超出既定目标。此外，前10个月电子商务领域税收收入近240万亿越盾，同比增长42%。 促进地方特色产品进入广阔的消费市场 电子商务的突出价值在于能够助力地方特色产品突破地理局限和传统分销体系的束缚。过去，许多地方特产主要局限于本地消费或依赖中间商收购，如今借助线上店铺和直播带货模式，已能直接触达全国各地消费者，甚至走向国际市场。 在莱州省平卢乡，一场直播带货活动仅在4小时内便达成了超过1200笔订单；在老街省，经过3个月开展线上经营扶持活动，新增了66家网络商户。这些成果充分表明，只要配备相应的技能、工具和对接渠道，山区的生产者完全有能力融入数字大市场。 电子商务不仅开辟了新的销售渠道，还在于生产者、地方政府、分销平台、支付机构与物流企业之间构建起紧密的联动链条。当各个“环节”实现高效协同运转时，越南商品便能以更合理的成本进入市场，并具备更强的规模化拓展能力。 提升企业能力，铺就线上出口新通途 在深耕国内市场的同时，线上出口正成为越南企业触达国际客户的重要方向。借助跨境电商平台，企业能够直接推广产品、精准对接海外买家，减少对传统分销渠道的依赖，并逐步在全球市场上树立自主品牌。 越南电子商务与数字经济局与Shopee签署合作备忘录，并与TikTok Shop开展合作，共同支持国内企业更深入地融入全球电子商务体系，正是落实这一发展导向的具体举措。 黎黄莺表示，越南工贸部刚刚颁布了《促进跨境电子商务发展以提升至2030年越南企业出口能力提案》，明确将线上出口作为核心重点内容，并与政府的“走向全球”（Go Global）计划有机结合，从而为企业创造更多支持资源。 从企业角度来看，越南化学集团代表透露，该集团已建成并运营越南首个化工行业垂直电子商务交易平台。平台上线运营一年多以来，月均营业额已达约100亿越盾，累计吸引了数十万人次的访问量。 这一模式充分证明，电子商务不仅适用于消费品领域，还具备在专业细分行业纵深发展的巨大潜力，能够有效对接供需双方并优化交易流程。 电子商务的快速发展，也对市场监管、消费者权益保护以及违规商品治理提出了迫切要求。缺乏透明度的营商环境将削弱市场信任，进而损害诚信企业的声誉以及越南商品的整体品牌形象。 自2026年7月1日起正式生效的《电子商务法》与第248/2026/NĐ-CP号议定，为数字环境下的商业经营活动管理提供了更为坚实的法律依据。值得注意的是，该法首次针对直播带货制定了专门条款；同时，该议定也将国内和跨境电商平台纳入同一法律框架下进行统一规范管理。 在不断完善政策体系的同时，还需注重开展线上经营技能培训，普及法律、税务、支付及消费者权益保护等相关知识。广大消费者也应逐步养成选择来源清晰商品、核实卖家信息并在信誉良好的正规平台上进行交易的消费习惯。（完）
 
@@ -102,7 +102,7 @@
 
 *2026-12-22 16:10｜更新：2026-12-22 16:14*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D9wao6i9JWsB8yn7f5T9hs2bKMXJA4O4IFzMlAub_NpEoxRG9ck1uUf5pQf316qkfBhR74MKhJ_fyxeiVZSPn2ZAI4CRbTAhF-UGMa4OXtlxZ9cE9RzkbdPlH4ZnLjbuqk/vnanet-potal-viet-nam-du-kien-xuat-khau-hon-77-trieu-tan-gao-nam-2026-8547747.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D9wao6i9JWsB8yn7f5T9hs2bKMXJA4O4IFzMlAub_NpEoxRG9ck1uUf5pQf316qkfBhR74MKhJ_fyxeiVZSPn2ZAI4CRbTAhF-UGMa4OXtlxZ9cE9RzkbdPlH4ZnLjbuqk%2Fvnanet-potal-viet-nam-du-kien-xuat-khau-hon-77-trieu-tan-gao-nam-2026-8547747.jpg.webp&q=75"></div>
 
 越通社河内——越南农业与环境部预计，2027年越南在满足国内消费需求后，可供出口的商品大米约为822.9万吨，其中优质大米和香米占75%。出口供应主要集中在2027年2月、3月、8月和9月。该部建议有关部门提前做好稻米收购、加工和销售衔接，根据供应能力和市场需求灵活调控出口。 这是越南农业与环境部近日致工贸部的一份关于2027年商品稻谷、大米供需平衡情况的文件内容。 据测算，2027年九龙江三角洲地区预计水稻收获面积近395万公顷，总产量达2533.9万吨。扣除约888万吨国内消费需求后，预计剩余商品稻谷1645.9万吨，折合822.9万吨大米，可供出口。该地区是越南出口大米的主要供应来源，其他地区的稻米产量主要用于国内消费。
 
@@ -118,7 +118,7 @@
 
 *2026-12-28 09:55｜更新：2026-12-28 10:09*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jmi2B_UxzYz9JoA10GQsII2UGIzncr1ub94qK0ZVIqHm8u9xYhCvLOv8gaHTjLdIQifXBPUc5G3T5R-GZy427qp/vnanet_potal-10-su-kien-noi-bat-cua-viet-nam.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jmi2B_UxzYz9JoA10GQsII2UGIzncr1ub94qK0ZVIqHm8u9xYhCvLOv8gaHTjLdIQifXBPUc5G3T5R-GZy427qp%2Fvnanet_potal-10-su-kien-noi-bat-cua-viet-nam.jpg.webp&q=75"></div>
 
 越通社河内——2026年，尽管面临全球供应链波动、投入成本增加、绿色标准日益严格和技术障碍多样等挑战，越南农业仍保持生产稳定，促进出口增长。值得关注的是，数据数字化进程得到大力推进，逐步革新管理与生产方式，为农业开辟发展空间。 筑牢数据根基 越南农业与环境部副部长邓玉碟表示，2026年，全行业国内生产总值（GDP）增长超过4%，创8年来新高；稻谷产量预计达4367万吨。农林水产品出口额约达750亿美元，贸易顺差超过210亿美元，为保护国家粮食安全，确保农村居民生计作出贡献。 另外，数据数字化正在推动农业管理发生深刻变革。截至2026年12月14日，全国已完成约7500万块土地数据的同步工作，其中6718万块土地数据已接入国家数据中心。 在农产品生产领域，农业与环境部的农产品溯源系统自2026年6月30日起正式运行。截至12月中旬，该系统已记录252家企业、3059户农户登记超过130万种产品，其中超过16.5万种产品具备实际溯源数据。 全国累计发放种植区代码10252个、包装厂代码1841个。值得关注的是，中国批准了1577个榴莲种植区代码和247个榴莲包装厂代码。农业与环境部已针对输华15个集装箱的榴莲开展全流程电子溯源试点，缩短了通关时间，提升产品竞争力。 打通数据堵点 为2027年增长注入新动能
 
@@ -704,7 +704,7 @@
 
 越通社河内——革新深化、基建提速、外资加码等，2026年越南经济有哪些不可错过的瞬间？越通社评选2026年十大经济新闻为读者快速复盘这一年的关键转折与亮眼成绩。 一、越共十四大确立新增长模式 1月19日至23日在首都河内举行的越共十四大共有1586名代表出席，大会选举产生了由200名同志组成的第十四届中央委员会，选举苏林同志为总书记。大会确立了新的增长模式以及体制、人力资源、基础设施三大战略突破；强调行动精神与决心，力争实现到2030年越南成为具有现代工业、中等偏上收入的发展中国家，展望到2045年成为高收入发达国家的目标。 二、GDP增速创历史新高 经济体释放的积极信号为实现GDP两位数增长目标奠定了坚实基础。工业生产指数（IIP）创2019—2026年期间最高增幅；进出口总额突破1.2万亿美元；注册外商直接投资（FDI）超过580亿美元，创17年来新高。按世界银行（WB）分类标准，越南正式迈入中等偏上收入国家行列。在全球经济仍面临诸多困难的背景下，这些成果更显意义重大。 三、新增3个直辖市，拓展增长极 随着同奈市、广宁市和北宁市的设立，自9月20日起，越南共有9个中央直辖市。核心都市体系的发展，加上隆城机场（同奈市）、嘉平机场（北宁市）等重点基础设施项目，以及隆城特别经济区（同奈市）、云屯特区（广宁市）等的建设，有助于形成新的增长极，为6个经济社会区域释放辐射动能，并在新阶段重塑国家发展空间布局。 四、越美签署结束互惠、公平与平衡贸易协定谈判联合声明 越南时间12月15日凌晨，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普签署关于结束《越美互惠、公平与平衡贸易协定》内容谈判的联合声明。这是具有特别重要意义的里程碑，为双边合作奠定了稳定、长远的框架，兼顾双方正当利益并契合各自发展条件，为越美全面战略伙伴关系作出积极贡献。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5iV2TpwkIHnldQEj-Uj515et_rR2ijKKExHhHallpphWaU7LhpgjGlGjkGSjGD5FjhkHrid3yucr7bAfbDZBJL1XNFQnxD-53tY9wqTAnNWpo2GlfxYdyGzKpNP5rZaDfH5dBepO3swz9eU2VpCijgqVFlIAc6Cks7f_BSkN2kuuHRkg0ZUCkJz0WiIxzjj8eQ/vnanet_potal-10-su-kien-noi-bat-cua-viet-nam-nam-2026-do-binh-chon-su-kien-3tang-truong-gdp-cao-nhat-tu-truoc-den-nay-9244902-2.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5iV2TpwkIHnldQEj-Uj515et_rR2ijKKExHhHallpphWaU7LhpgjGlGjkGSjGD5FjhkHrid3yucr7bAfbDZBJL1XNFQnxD-53tY9wqTAnNWpo2GlfxYdyGzKpNP5rZaDfH5dBepO3swz9eU2VpCijgqVFlIAc6Cks7f_BSkN2kuuHRkg0ZUCkJz0WiIxzjj8eQ%2Fvnanet_potal-10-su-kien-noi-bat-cua-viet-nam-nam-2026-do-binh-chon-su-kien-3tang-truong-gdp-cao-nhat-tu-truoc-den-nay-9244902-2.jpg.avif&q=75"></div>
 
 位于宁平省同文二号工业区的本田越南公司生产线上的熟练工人。图自越通社
 
@@ -748,7 +748,7 @@
 
 *2026-12-26 10:00*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8ih2aJfyLQmSEHWUIGObmxapQcEWTevYNEfO3lOVExjWw/at9-1-ok20261207001136.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8ih2aJfyLQmSEHWUIGObmxapQcEWTevYNEfO3lOVExjWw%2Fat9-1-ok20261207001136.jpg.webp&q=75"></div>
 
 越通社河内——从美国纽约、澳大利亚墨尔本到德国柏林，胡志明市的形象亮相全球各大城市的LED大屏。“活力胡志明市”（Vibrant Ho Chi Minh City）宣传活动旨在推广旅游，传播一座现代、富有特色且融入国际的大都市形象。
 
@@ -782,7 +782,7 @@
 
 安江省已支持建设117个采用高密度聚乙烯（HDPE）材料的养殖网箱，鼓励按照VietGAP标准养殖高经济价值水产品，并为382家网箱养殖场颁发识别代码。值得关注的是，安江省已原则同意5家企业投资建设高科技海水养殖项目，总面积2908公顷，注册投资资金1.116万亿越盾。其中，澳大利亚越南水产有限责任公司在坚海特区实施的项目占地420公顷，设计年产鱼量达3万吨，总投资额为4千亿越盾。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/thxHeyXF0d0SHGLmA0ewc-o2uBtfaUhmwiw_pR2Byh3450_lhecCWqWZFk3ZOW_QTNveJQ9cJv_73nsHETF2uCUWZf7Ims5Y8xVQkxlr6mdbeTgzmZ6dD0AE_hts3dwe/vnanet-potal-du-lich-an-giang-but-pha-ngoan-muc-8849576.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FthxHeyXF0d0SHGLmA0ewc-o2uBtfaUhmwiw_pR2Byh3450_lhecCWqWZFk3ZOW_QTNveJQ9cJv_73nsHETF2uCUWZf7Ims5Y8xVQkxlr6mdbeTgzmZ6dD0AE_hts3dwe%2Fvnanet-potal-du-lich-an-giang-but-pha-ngoan-muc-8849576.jpg.avif&q=75"></div>
 
 安江省富国岛以南著名旅游地标——吻桥吸引许多游客观光游览。图片： 越通社
 
@@ -804,7 +804,7 @@
 
 越通社永隆 ——12月25日，永隆省文化、体育和旅游厅举行2026年全省旅游活动总结会议，并公布“越南自然洲渚系统最多地方”纪录。 永隆省人民委员会副主席阮黄善在会议上表示，旅游促进、宣传、对接、合作活动日益扩大，有助于提高永隆在越南旅游版图上的地位。2027年，该省力争接待游客近700万人次，逐步使旅游成为经济增长动力之一。 会议上，越南纪录组织副总秘书长武刘兰鸢公布确立“越南自然洲渚系统最多地方”纪录的决定，全省共有77个洲渚分布在所有33个乡、坊。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaY_ftSwcaFAZhw7i36J-IXbgHGjIGOcM0TK7p7jz05AbEI--kkwb17CTJ3-zjVJk92QYvlnE4wYv-QvNuOjwwhYxDkqFSxJocDeBkQsgkSLRZaWsJI2uNNqDT5SBMEt3Akh7IMingtrG59HrYqAIEAGhcFwZyWC4M3Nqb7TjB-8n/vnanet_potal-vinh-long-xac-lap-ky-luc-dia-phuong-co-he-thong-con-tu-nhien-nhieu-nhat-viet-nam-9245600-1.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaY_ftSwcaFAZhw7i36J-IXbgHGjIGOcM0TK7p7jz05AbEI--kkwb17CTJ3-zjVJk92QYvlnE4wYv-QvNuOjwwhYxDkqFSxJocDeBkQsgkSLRZaWsJI2uNNqDT5SBMEt3Akh7IMingtrG59HrYqAIEAGhcFwZyWC4M3Nqb7TjB-8n%2Fvnanet_potal-vinh-long-xac-lap-ky-luc-dia-phuong-co-he-thong-con-tu-nhien-nhieu-nhat-viet-nam-9245600-1.jpg.avif&q=75"></div>
 
 游客参观永隆省富足乡凤洲旅游区。图自越通社
 
@@ -820,13 +820,13 @@
 
 越通社河内——开放40年后，越南旅游业已发展成为全球增长最快的旅游目的地之一。2026年前11个月，越南接待国际游客近2160万人次，并第七次荣获“世界领先遗产目的地”称号。 从152间客房到全球旅游目的地 1960年成立时，整个旅游行业仅有9家酒店，共152间客房。随着机制逐步开放、住宿业所有制形式日益多样化，国际游客人数在1995年增至130万人次，2000年达到210万人次，并于2019年攀升至1800万人次的峰值，为国内生产总值（GDP）贡献约9.2%。 克服新冠疫情的考验后，这一“无烟产业”继续创造令人瞩目的新纪录：2025年接待国际游客2120万人次，总收入超过1万亿越盾；2026年前11个月，国际游客人数接近2160万人次。2026年前9个月，在全球国际游客人数仅增长1.3%的情况下，越南的增幅达到14.5%，是全球平均水平的11倍以上。 在全球旅游版图上，越南凭借9处联合国教科文组织世界遗产展现自身吸引力，并于2026年12月举行的世界旅游大奖评选中第七次荣获“世界领先遗产目的地”称号。 然而，在荣誉光环背后，遗产管理面临着日益严格的要求。联合国教科文组织驻越南首席代表乔纳森·华莱士·贝克（Jonathan Wallace Baker）高度评价越南与社区紧密相连的“活态遗产”体系。 新时代越南旅游业的新愿景 2026年8月22日，越共中央政治局颁布第26-NQ/TW号决议，其中提出在新时代将旅游业发展成为拳头经济产业。政府通过第263/NQ-CP号决议中的行动计划，将该决议具体化。决议提出的目标为，到2030年越南接待国际游客4500万至5000万人次，国内游客1.6亿人次，旅游总收入达到800亿至900亿美元，旅游业直接贡献GDP的10%—12%；到2045年，接待国际游客7000万人次，跻身全球旅游竞争力最强的30个国家之列。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbamKRq3e0yfgbOFuBvYSjjs_Pwgs09YnrlArXt_0W0rAr6qc054VoyxeRblyQ1EQClEyy-SRd8bZ7z87AjvyKA_Ml_13Y_u-ZvXt1H3gd4RsEQnaehN9CZr5BgkPTyGZZwQ/vnanet_potal-doan-chu-tich-quoc-hoi-hungary-tham-tinh-ninh-binh-8352132.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbamKRq3e0yfgbOFuBvYSjjs_Pwgs09YnrlArXt_0W0rAr6qc054VoyxeRblyQ1EQClEyy-SRd8bZ7z87AjvyKA_Ml_13Y_u-ZvXt1H3gd4RsEQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-doan-chu-tich-quoc-hoi-hungary-tham-tinh-ninh-binh-8352132.jpg.avif&q=75"></div>
 
 游客参观宁平省长安名胜群。图：越通社
 
 新时代的增长也伴随着严格的绿色发展要求，以避免以牺牲环境和特色为代价。在广宁市下龙湾，100%的旅游船只已安装油水分离设备，94%的泡沫浮筒已被替换，旅游景点的一次性塑料垃圾减少了90%。在会安、宁平等地，许多社区旅游经营单位已实行无塑料垃圾模式。 吸引游客再次到访的原因 如果说现代化基础设施和便利的签证政策是打开旅游之门的钥匙，那么真正吸引游客一次又一次重返越南的，则是当地真实的生活节奏、丰富深厚的地方美食文化以及人们发自内心的友善。 美国退伍军人马克伊兹（Markeiz）如今是优兔频道MarkeizEatsVietnam的内容创作者。他与越南结缘七年的经历，充分展现了这种吸引力。马克伊兹说：“让越南与众不同的，正是这里完全发自内心的友善。”
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaoUC-Vvay4sIsxvunlZ-4aelzxAZXLgN58hdYvwZJ_GtyCmrqpHLSb012xl32sWd-FOHBZsUhUMFUMFGwagZRvsNCKMZjWQ7uhtWU0fLRFl45d2iW_A2m-_NpcpEuzn8Sw/khach-quoc-te-tham-quan-trai-nghiem-khu-pho-dao-ngoc-ngu-xa-ba-dinh.jpg.avif?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaoUC-Vvay4sIsxvunlZ-4aelzxAZXLgN58hdYvwZJ_GtyCmrqpHLSb012xl32sWd-FOHBZsUhUMFUMFGwagZRvsNCKMZjWQ7uhtWU0fLRFl45d2iW_A2m-_NpcpEuzn8Sw%2Fkhach-quoc-te-tham-quan-trai-nghiem-khu-pho-dao-ngoc-ngu-xa-ba-dinh.jpg.avif&q=75"></div>
 
 国际游客参观河内五社玉岛街区。图：nhandan.vn
 
@@ -840,7 +840,7 @@
 
 *2026-12-23 15:05｜更新：2026-12-23 15:56*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0P_1MJsl4dVuJf4XxUGmV_Ee1w9sbozfTFt3g9osXsuQ/u17-nu-chau-a.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0P_1MJsl4dVuJf4XxUGmV_Ee1w9sbozfTFt3g9osXsuQ%2Fu17-nu-chau-a.jpg.webp&q=75"></div>
 
 越通社河内——据越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。 在C组中，日本队属于第一档种子队，也是上届赛事的亚军。该队在2026年决赛中以1比5负于朝鲜队。澳大利亚队属于第二档种子队，是上一届赛事并列第三名的两支球队之一。印度尼西亚队则位列第四档种子队，在预选赛中获得B组第一名，从而取得参加2027年亚足联U17女足亚洲杯决赛阶段的资格。
 
@@ -856,7 +856,7 @@
 
 越通社河内——12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。 老街省文化、体育与旅游厅领导代表在闭幕式上表示，本届赛事留下的不仅是成绩、奖牌和名次，更是越南老街与中国红河两地运动员、体育代表团及人民之间结下的深厚情谊与互助精神。赛事有助于促进老街省与红河州在体育、文化和旅游领域的交流，进一步深化双方友好合作，为建设和平、友好、稳定与发展的边境地区作出积极贡献。 本届国际自行车赛于12月18日至20日在老街省举行，为期三天。该赛事创办于2017年，今年是第七届。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI/vnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI%2Fvnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif&q=75"></div>
 
 颁奖典礼。图自越通社
 
@@ -870,7 +870,7 @@
 
 *2026-12-14 16:30｜更新：2026-12-14 16:37*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEY1pLCjnb5MGMuCD_6yfCsCZ_cu9w8Au5YcrqtqYgRuEHidgF7ZVyZhtvQBWqxWvA/214214-phan-hien-thu-huong.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEY1pLCjnb5MGMuCD_6yfCsCZ_cu9w8Au5YcrqtqYgRuEHidgF7ZVyZhtvQBWqxWvA%2F214214-phan-hien-thu-huong.jpg.webp&q=75"></div>
 
 越通社宁平——12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。 系列赛事包括世界体育舞蹈联合会（WDSF）拉丁秀舞世界锦标赛、WDSF拉丁舞和标准舞青年亚洲锦标赛、WDSF拉丁舞中年组II亚洲锦标赛，以及2026年宁平国际排名赛。各项比赛将在华闾坊丁先皇路宁平省体育馆举行。 组委会表示，潘显—邓秋香、玉安—黎素鸳等知名选手将代表越南体育舞蹈队参加WDSF拉丁秀舞世界锦标赛。体育舞蹈爱好者将有机会在本土赛场上，现场为参加国际赛事的越南选手加油助威。 本次活动的一大亮点是两位体育舞蹈名将志英和庆诗共同参与赛事专业组织工作。凭借丰富的比赛和执教经验，以及对国际体育舞蹈的深入了解，两人致力于在越南打造高水平竞技平台，为国内选手拓展参赛机会，并让国内观众有机会近距离欣赏高水平表演。 WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参赛。越南的两对选手潘显—邓秋香、玉安—黎素鸳将与来自美国、意大利、法国、奥地利、捷克等国家的选手展开角逐。潘显和邓秋香曾凭借融合舞蹈技巧与越南历史文化元素的参赛作品，在2025年美国举行的WDSF拉丁秀舞世界锦标赛上获得铜牌。这是越南在该项目世界锦标赛上获得的首枚铜牌。 本次活动以“舞动巅峰，汇聚遗产”为主题，秉持“把世界带到越南，让越南连接世界”的理念。除赛事活动外，国际代表团还将有机会探访华闾古都，体验当地文化，游览被联合国教科文组织列入《世界遗产名录》的长安名胜群世界文化与自然遗产。通过分享体验和故事，宁平形象和越南文化特色将进一步传播给国际友人。（完）
 
@@ -882,7 +882,7 @@
 
 *2026-12-11 15:40｜更新：2026-12-11 15:46*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8_qdXNqzuab3MS6T_ZlzpLEkG7edbxx5iIdQO-ePDJKevunv9SPKj57VerAgIZnVnvZDgdo7yOL_Kxuh6Q3ax2PwrD7KB7e2mBACF78IowgAeZMB0ojiwYRtTunB9uz4B8Kjc9ipeUcO4zv-PwuHDa28_RsgsAQ8--1Z8KaGxos/vnanet_potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8_qdXNqzuab3MS6T_ZlzpLEkG7edbxx5iIdQO-ePDJKevunv9SPKj57VerAgIZnVnvZDgdo7yOL_Kxuh6Q3ax2PwrD7KB7e2mBACF78IowgAeZMB0ojiwYRtTunB9uz4B8Kjc9ipeUcO4zv-PwuHDa28_RsgsAQ8--1Z8KaGxos%2Fvnanet_potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599.jpg.webp&q=75"></div>
 
 越通社老街 ——老街省文化、体育和旅游厅10日表示，截至目前，已有400多名越南和中国运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛。其中，越方有来自全国多个省市的23个代表团200多名运动员报名参赛。 比赛预计于2026年12月18日至20日举行，为期3天，由老街省与中国云南省红河州教育体育局联合举办。这是两地每年轮流主办的国际体育交流活动，有助于促进交流、合作并增进越中两国友谊。 各名运动员将在山地自行车（Mountain Bike）和公路自行车（Road Bike）两个项目中，按男女年龄组展开角逐。比赛将在越南老街省老街坊、甘塘坊和中国云南省红河州河口县举行。 比赛特别之处是越中友谊团体项目。两国俱乐部、协会或单位联合组成参赛队，每队6名运动员，其中3名越南运动员和3名中国运动员。由此，比赛成为运动员在跨境赛道上交流、分享经验和增进团结的机会。 目前，老街省文化、体育和旅游厅正与各部门、地方和中方配合完善相关工作，如审查路线、基础设施、安全保障、交通秩序、医疗和搜救方案、运动员出入境手续等。（完）
 
@@ -894,7 +894,7 @@
 
 *2026-12-07 11:25｜更新：2026-12-07 11:39*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hVZE-h9_5vOWb4iofj0LRFfm81VynFBpnEKwRPErcQVg/aaaaaaaaaaaaaa.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hVZE-h9_5vOWb4iofj0LRFfm81VynFBpnEKwRPErcQVg%2Faaaaaaaaaaaaaa.jpg.webp&q=75"></div>
 
 越通社广治省——12月6日晚，2026年越南长山国际越野拉力短道赛（Petrolimex XCR Sprint Cup Vietnam 2026 - Trường Sơn Rally）组委会在广治省举行闭幕式暨颁奖典礼，表彰取得优异成绩的车队和运动员。 在这项首次在越南举办的国际标准拉力短道赛上，泰国车队包揽汽车组前三名，展现出强劲实力；越南车手吴登科及其搭档表现亮眼，最终获得总成绩第八名。 在汽车组方面，泰国Isuzu Suphan Trane Titanium Yokohama Nexter Racing Team车队以37分44秒的总成绩夺得总冠军，亚军和季军同样由泰国车队摘得。由车手吴登科和领航员阮怀南组成的越南Redline 108 Racing车队以42分43秒的总成绩位列第八，并顺利完成全部9个特殊赛段，未出现任何受罚情况。 这一成绩标志着越南车手在逐步适应国际赛事标准、参与国际赛事方面迈出了令人鼓舞的一步。 在摩托车组方面，越南车手阮春添和阮光容分别夺得ADV组和Big ADV组冠军。 车手吴登科表示，希望长山国际越野拉力赛能够在越南每年定期举办，为国内运动员提供切磋交流、提升专业水平的平台，为越南车手进一步征战国际赛事创造条件。 赛事组委会副主任阮青海表示，按照国际标准举办该项赛事有助于越南车手熟悉通用竞赛规则，逐步融入世界赛车运动体系。 2026年越南长山国际越野拉力短道赛于12月2日至6日在广治省举行，隶属日本创办并拥有版权的XCR系列赛事，共吸引包括11支国际车队和5支越南车队在内的16支汽车车队以及34名摩托车手同场竞技。 国际拉力短道赛首次在越南成功举办，不仅为推动越南赛车运动向专业化方向发展奠定基础，还为吸引体育领域投资创造契机，同时向国际友人推介广治省的形象与旅游潜力，助力迎接2027年广治国家旅游年。（完）
 
@@ -924,7 +924,7 @@
 
 越通社宁平——依托芒族文化价值优势，宁平省各地正逐步将文化转化为旅游发展资源。通过保护和传承民间艺术形式、传统习俗与特色饮食，并将其与体验活动有机结合，当地成功打造了独具魅力的旅游目的地，为民众开辟了可持续的生计发展新路径。 保护与传承芒族文化 宁平是一片文化底蕴深厚的土地，多个民族在此共同生活，形成了独特的风貌与习俗，其中京族和芒族人数最多。宁平省的芒族同胞主要聚居在丘陵山区地带，集中分布在菊芳、富龙等乡。世世代代依山而居，这里的芒族民众依然完好保留着从语言、服饰、风俗习惯到民间艺术等独特的文化特征，共同塑造了当地鲜明的文化标识。 在菊芳乡，芒族人口占总人口的50%，传统文化在社区生活中随处可见。每逢节庆、婚嫁、乔迁新居及地方各类活动，当地居民与游客都有机会欣赏到浑厚雄壮、回荡山林的铜锣合奏，这是芒族最具代表性的艺术形式之一。此外，还有芒族传统舞蹈、扇子舞、竹竿舞以及民间歌谣，每种形式都独具韵味，生动反映了芒族同胞的劳动生活、真挚情感与传统习俗。 然而，在融入与发展进程中，上述文化价值的保护面临不少挑战。服饰、语言、歌谣等部分传统习俗和生活形式正在发生变化，年轻一代受现代生活方式影响，接触和实践民族文化的机会相对较少。与此同时，熟悉并掌握传统文化价值的民间艺人年龄日渐偏高，向下一代传承也遇到一定阻碍。 为此，菊芳乡整合各方资源，着力守护和弘扬传统文化。当地开设民间歌舞与铜锣艺术培训班，邀请精通芒族文化的艺人面对面、手把手向群众传艺；成立文艺俱乐部并使其常态化运转，鼓励年轻一代参与交流学习；同时把民族文化价值融入校园教育与体验活动之中。 2026年10月，同进村菊芳乡芒族文化活动中心正式移交启用，总投资24亿越盾。中心采用传统高脚屋风格，为当地民众开展文化活动、文艺交流和实践民间艺术提供了专门空间。这里既是丰富乡亲精神生活的场所，也有助于保护传承芒族文化特色，为当地发展社区旅游创造了有利条件。 依托芒族文化价值打造旅游吸引力 依托菊芳国家公园的自然景观与生态旅游优势，菊芳乡正着力挖掘芒族文化价值，打造独具标识的旅游产品。来到这里，游客不仅能探索丰富的森林生态系统，还有机会通过敲击铜锣、体验打莽（Đánh mảng）、品尝传统美食、了解高脚屋建筑及参与民间游戏等活动，深度融入本土文化生活。自然体验与文化探索的有机结合，不仅丰富了旅游产品供给，也为当地民众创造了多元生计。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D2wPB82lwXOIVPf90ZGTuzv3mUUv7sHhDRlBgCPVAFon5ceOV6eXERBqAbMugYP406yg9fuJrKxVbuQPzLXO5tGbdTvM9fJXlEhg0y5o6GWFAPZJMYLoQJ2raPUvCgHgoxUJ2noTfQma-QYJD08hmWcE/vnanet_potal-phat-huy-gia-tri-van-hoa-muong-tao-suc-hut-du-lich-o-ninh-binh-9246002-1.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D2wPB82lwXOIVPf90ZGTuzv3mUUv7sHhDRlBgCPVAFon5ceOV6eXERBqAbMugYP406yg9fuJrKxVbuQPzLXO5tGbdTvM9fJXlEhg0y5o6GWFAPZJMYLoQJ2raPUvCgHgoxUJ2noTfQma-QYJD08hmWcE%2Fvnanet_potal-phat-huy-gia-tri-van-hoa-muong-tao-suc-hut-du-lich-o-ninh-binh-9246002-1.jpg.avif&q=75"></div>
 
 为宁平省菊芳乡芒族群众举办锣钲敲击培训班。图自越通社
 
@@ -1650,7 +1650,7 @@ Bâng Cro Chắp Thmây寺社区舞蹈队负责人林氏厚：“我从小就非
 
 ·从美国纽约、澳大利亚墨尔本到德国柏林，胡志明市的形象亮相全球各大城市的LED大屏。“活力胡志明市”（Vibrant Ho Chi Minh City）宣传活动旨在推广旅游，传播一座现代、富有特色且融入国际的大都市形象。 全文
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D2wPB82lwXOIVPf90ZGTuzv3mUUv7sHhDRlBgCPVAFon5ceOV6eXERBqAbMugYP406yg9fuJrKxVbuQPzLXO5tGbdTvM9fJXlEhg0y5o6GWFAPZJMYLoQJ2raPUvCgHgoxUJ2noTfQma-QYJD08hmWcE/vnanet_potal-phat-huy-gia-tri-van-hoa-muong-tao-suc-hut-du-lich-o-ninh-binh-9246002-1.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D2wPB82lwXOIVPf90ZGTuzv3mUUv7sHhDRlBgCPVAFon5ceOV6eXERBqAbMugYP406yg9fuJrKxVbuQPzLXO5tGbdTvM9fJXlEhg0y5o6GWFAPZJMYLoQJ2raPUvCgHgoxUJ2noTfQma-QYJD08hmWcE%2Fvnanet_potal-phat-huy-gia-tri-van-hoa-muong-tao-suc-hut-du-lich-o-ninh-binh-9246002-1.jpg.avif&q=75"></div>
 
 为宁平省菊芳乡芒族群众举办锣钲敲击培训班。图自越通社
 

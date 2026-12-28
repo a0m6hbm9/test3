@@ -224,7 +224,7 @@ Beliau berharap pengalaman yang diperoleh sepanjang penglibatannya dalam perkhid
 
 *2026-12-27 12:34｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-27T203402.545.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-27T203402.545.png&q=75"></div>
 
 SIBU, 27 Dis: Ahli Dewan Undangan Negeri (ADUN) Daro, Dr Safiee Ahmad menyifatkan pelantikannya sebagai Timbalan Menteri di Jabatan Premier Sarawak (Integriti dan Ombudsman) sebagai satu penghormatan serta amanah besar yang akan dilaksanakan dengan penuh komitmen dan tanggungjawab.
 
@@ -284,7 +284,7 @@ Jelasnya, agenda pembangunan negeri perlu dilaksanakan seiring dengan usaha menj
 
 *2026-12-27 09:12｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/05/PIXX26052025-WILFREDYAP-Foto-TVS.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F05%2FPIXX26052025-WILFREDYAP-Foto-TVS.png&q=75"></div>
 
 （古晋27日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里宣布，哥打圣淘沙区议员叶耀星出任砂议会副议长，接替原任副议长拿督依德里斯布昂。
 
@@ -304,7 +304,7 @@ Jelasnya, agenda pembangunan negeri perlu dilaksanakan seiring dengan usaha menj
 
 *2026-12-27 09:01｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/05/PIXX-20230706-KUCHING-FAITULLAHMORNI-BNM-03-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F05%2FPIXX-20230706-KUCHING-FAITULLAHMORNI-BNM-03-1.jpg&q=75"></div>
 
 （吉隆坡27日讯）面对网络安全威胁，国家银行强调，我国银行体系依然稳健，民众存放在银行的款项安全无虞。
 
@@ -328,7 +328,7 @@ Jelasnya, agenda pembangunan negeri perlu dilaksanakan seiring dengan usaha menj
 
 *2026-12-27 08:54｜更新：2026-12-27 08:55｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T133019.757.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T133019.757.png&q=75"></div>
 
 （新山27日讯）持续近一周的团结政府内阁辞职风波，今日迎来重大转折！国阵兼巫统主席拿督斯里阿末扎希证实，他与国阵全体正副部长将遵循国家元首苏丹依布拉欣陛下的谕令，重返联邦政府，继续履行原有职务。
 
@@ -366,7 +366,7 @@ Jelasnya, agenda pembangunan negeri perlu dilaksanakan seiring dengan usaha menj
 
 *2026-12-27 08:43｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-81.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-81.jpg&q=75"></div>
 
 （新山27日讯）融合砂五大族群文化特色的峇迪，在2026年柔佛手工艺节上大放异彩，凭借独特的图案设计及优良品质，吸引国内外访客目光，也让更多人认识砂传统纺织工艺的独特魅力。
 
@@ -400,7 +400,7 @@ Jelasnya, agenda pembangunan negeri perlu dilaksanakan seiring dengan usaha menj
 
 *2026-12-27 08:37｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-10.57.18-AM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-10.57.18-AM.jpeg&q=75"></div>
 
 （古晋27日讯）砂必须提早栽培新一代领袖，提升他们的领导及接班能力，确保砂政府的发展政策得以延续，并为2030年以后的发展做好准备。
 
@@ -448,7 +448,7 @@ Jelasnya, agenda pembangunan negeri perlu dilaksanakan seiring dengan usaha menj
 
 *2026-12-27 07:02｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-10.57.17-AM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-10.57.17-AM.jpeg&q=75"></div>
 
 （古晋27日讯）砂政府通过增设新部门及重新整合现有部门职能，进一步明确施政方向、提升政府执行力，加速推动砂在2030年迈向高收入、先进及可持续发展的经济体。
 

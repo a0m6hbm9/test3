@@ -1,3 +1,43 @@
+### Singapore prosecutors charge Megaspeed in case linked to Nvidia chips
+
+*2026-12-28 04:26*
+
+Singapore prosecutors charge cloud-computing firm Megaspeed, under investigation on suspicion of helping to smuggle advanced Nvidia chips into China, with two offences.
+
+標籤：Law, Crime and Justice、Corporate Crimes、Courts
+
+
+---
+### Canberra childcare centre 'heartbroken' after fire razes building
+
+*2026-12-28 04:16｜Madeleine Rojahn*
+
+Nan's Early Learning Centre says it will rebuild and return to operations as soon as possible, after the site was destroyed by a fire deemed suspicious by authorities.
+
+標籤：Fires、Child Care
+
+
+---
+### Chinese company’s legal fight over Darwin port heads to Washington DC
+
+*2026-12-28 04:09｜Matt Garrick*
+
+A Chinese-company’s international legal challenge over the Port of Darwin could prove costly for Australian taxpayers, new documents reveal.
+
+標籤：Trade、Foreign Affairs、Infrastructure
+
+
+---
+### Breaking: Catastrophic fire conditions in SA a 'different beast', CFS warns
+
+*2026-12-28 03:56*
+
+Catastrophic fire conditions are forecast for four of South Australia's districts tomorrow, with authorities warning of potentially "very significant" consequences to any breakouts and urging members of the public to rethink travel plans.
+
+標籤：Fires、Public Emergencies、Weather、Bushfires、Emergency Services
+
+
+---
 ### Beau Greaves first woman to reach last 16 at world darts titles
 
 *2026-12-28 03:28*
@@ -8,7 +48,7 @@ Beau Greaves makes history at Alexandra Palace, becoming the first woman to reac
 
 
 ---
-### Cybersecurity experts unsurprised by Bunnings's latest update
+### Scale of Bunnings cyber attack will take a long time to understand, expert warns
 
 *2026-12-28 03:24｜Brianna Morris-Grant*
 
@@ -192,7 +232,7 @@ Without an urgent funding injection, the Barkly Regional Council fears the area'
 
 *2026-12-27 20:29｜Monty Jacka*
 
-Tribeca Loyal continues to lead the pack, closely followed by InfoTrack as the supermaxis head for Hobart.
+Tribeca Loyal continues to lead the pack, closely followed by InfoTrack, as the supermaxis head for Hobart.
 
 標籤：Sailing
 
@@ -205,43 +245,3 @@ Tribeca Loyal continues to lead the pack, closely followed by InfoTrack as the s
 Foreign Minister Penny Wong says Australia must build international partnerships to protect its interests when powerful nations disregard global rules.
 
 標籤：Foreign Affairs、Federal Government
-
-
----
-### Gold Coast police officer smashes second pull-up world record
-
-*2026-12-27 19:42｜Danielle Mahe*
-
-Jade Henderson has the record for the most pull-ups in 12 hours and is awaiting official confirmation of a 24-hour attempt that could be her third world record.
-
-標籤：Sports Record、Exercise and Fitness
-
-
----
-### Beehives across Canberra ravaged by varroa mite
-
-*2026-12-27 19:41｜Peter Lusted*
-
-Experts say that despite efforts to slow the spread of the varroa mite, the number of bees in the ACT will continue to decrease over the next year or two.
-
-標籤：Beekeeping、Environment
-
-
----
-### Long-running Sydney youth hub forced to make 'heartbreaking' decision
-
-*2026-12-27 19:24｜Nandini Dhir*
-
-A youth hub that provides food, support and a safe space for many young people in Sydney's inner west is under threat due to insecure funding.
-
-標籤：Young People、Indigenous Australians
-
-
----
-### Symbol on scrubs help patients communicate symptoms and needs
-
-*2026-12-27 19:19｜Natarsha Kallios*
-
-Images and symbols are being put on medical scrubs to help patients with communication difficulties point to what symptoms and feelings they are experiencing.
-
-標籤：People With Disability、Health、Healthcare Facilities、Medical Research、Disabilities

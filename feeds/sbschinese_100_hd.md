@@ -78,7 +78,7 @@ Cherrie 航空公司行政總裁梅伊 (David May) 今年 10 月表示，公司�
 
 Published 28 December 2026 11:36 am
 
-Updated 3 hrs ago, 11:39 am
+Updated 4 hrs ago, 11:39 am
 
 聯邦政府加強打擊國家殘障保險計劃詐騙。政府公布的數據顯示，2026 年十宗 NDIS 欺詐定罪案件中，有九宗判處監禁，刑期合共超過 36 年，另有七名被告已認罪，預計 2027 年判刑。
 
@@ -112,7 +112,7 @@ Updated 3 hrs ago, 11:39 am
 
 Published 27 December 2026 1:10 pm
 
-Updated 5 hrs ago, 9:59 am
+Updated 6 hrs ago, 9:59 am
 
 澳洲今個風季首個熱帶氣旋即將形成，預料將登陸沿岸地區，當局呼籲居民做好防範措施。
 
