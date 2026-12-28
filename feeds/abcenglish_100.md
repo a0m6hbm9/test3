@@ -1,3 +1,33 @@
+### Beau Greaves first woman to reach last 16 at world darts titles
+
+*2026-12-28 03:28*
+
+Beau Greaves makes history at Alexandra Palace, becoming the first woman to reach the last 16 at the World Darts Championships.
+
+標籤：Darts、Sport
+
+
+---
+### Cybersecurity experts unsurprised by Bunnings's latest update
+
+*2026-12-28 03:24｜Brianna Morris-Grant*
+
+It could be some time before the true number of customers affected by a series of high-profile cyber attacks is known, a cybersecurity expert says.
+
+標籤：Cyber Security
+
+
+---
+### The card or cash dilemma in the cyber attack world
+
+*2026-12-28 02:16｜Nassim Khadem*
+
+While governments around the world are advising people to stock up on cash and food supplies, Australia's government was urging people not to panic in the lead-up to Christmas.
+
+標籤：Financial Markets、Consumer Protection、Consumer Confidence、Business and Industry Regulation、Small Businesses、Businesses、Company News、Federal Government、Cyber Security、Cyber Crime
+
+
+---
 ### Four flexible meals that will help clear out your fridge
 
 *2026-12-28 02:00｜Anna Chisholm*
@@ -64,7 +94,7 @@ Parks Victoria is asking campers in parks in the state's north and west to leave
 
 From catastrophic fire danger to a tropical low, wild weather is expected across the country today and tomorrow.
 
-標籤：Fires、Storms
+標籤：Fires、Storms、Public Emergencies
 
 
 ---
@@ -88,11 +118,11 @@ Tony Popovic will leave his role as Socceroos coach as he looks to "pursue a new
 
 
 ---
-### Live: Murphy strikes as Black Caps battle for fluency on day three
+### Live: Black Caps take first-innings lead as Aussies toil with second new ball
 
 *2026-12-27 22:44｜Chris De Silva and Henry Hanson*
 
-Todd Murphy dismisses Rachin Ravindra after nightwatchman Michael Rae is run-out in the opening over of day three at the MCG. Follow live.
+Kiwi batters Tom Blundell and Daryl Mitchell bat their side into a first-innings lead with Australia's bowlers battling for a breakthrough at the MCG. Follow live.
 
 標籤：Cricket、Sport
 
@@ -134,7 +164,7 @@ It has sparked calls to simplify the process, especially in extreme circumstance
 
 While the system is no longer expected to develop into a cyclone, the weather bureau says rain and strong winds are still a danger.
 
-標籤：Weather Warnings、Rain、Cyclones
+標籤：Weather Warnings、Rain、Cyclones、Public Health
 
 
 ---
@@ -215,33 +245,3 @@ A youth hub that provides food, support and a safe space for many young people i
 Images and symbols are being put on medical scrubs to help patients with communication difficulties point to what symptoms and feelings they are experiencing.
 
 標籤：People With Disability、Health、Healthcare Facilities、Medical Research、Disabilities
-
-
----
-### Sleepy Canberra postings suddenly turned urgent as Albanese navigated a world in upheaval
-
-*2026-12-27 19:15*
-
-Global upheaval rattled Australians' sense of security in 2026, but diplomatic efforts could leave the country better placed to face the year ahead.
-
-標籤：Foreign Affairs、World Politics、National Security、Treaties
-
-
----
-### How Türkiye became too powerful to ignore
-
-*2026-12-27 19:11｜Laura Tingle*
-
-As the US disrupts the global order, Türkiye is positioning itself as a major military and diplomatic power.
-
-標籤：World Politics、Unrest, Conflict and War、Weapons、Defence Industry
-
-
----
-### Mischievous ship's extraordinary odyssey from drug runner to TV star
-
-*2026-12-27 19:06｜Chris Lewis*
-
-As she slipped out of knots tethering her to life's more mundane bollards, this ship of many disguises created news headlines around the world.
-
-標籤：Popular Culture、History、Drug Offences、Human Interest、Television

@@ -30,11 +30,11 @@ Beau Greaves makes history as the first woman to reach the PDC World Championshi
 
 
 ---
-### Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services
+### Why the pressure on Burnham to deliver will ratchet up in 2027
 
-*2026-12-27 19:16*
+*2026-12-28 03:49*
 
-Rail authorities have warned of "severe disruption" on popular routes in northern England and into Scotland.
+The prime minister has announced his plans for the next 10 years - but what about the next 12 months?
 
 
 ---
@@ -46,9 +46,25 @@ Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on 
 
 
 ---
+### Singapore becomes first country to charge Megaspeed in Nvidia chip scandal
+
+*2026-12-28 03:37*
+
+The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.
+
+
+---
+### Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services
+
+*2026-12-27 19:16*
+
+Rail authorities have warned of "severe disruption" on popular routes in northern England and into Scotland.
+
+
+---
 ### Serbia's student-led movement declares victory in presidential election
 
-*2026-12-27 21:08*
+*2026-12-28 03:10*
 
 Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
 
@@ -59,6 +75,54 @@ Student List candidate Radomir Saičić secured 83.7% of the vote, according to 
 *2026-12-27 15:45*
 
 Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.
+
+
+---
+### Colder air to return to UK this week with chances for snow
+
+*2026-12-28 03:12*
+
+After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.
+
+
+---
+### 'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues
+
+*2026-12-27 18:22*
+
+Simon Harris says the Irish government will step up its planning for unification in the new year.
+
+
+---
+### Surprise sisters and epic adventures - five remarkable stories we heard this year
+
+*2026-12-28 02:36*
+
+We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.
+
+
+---
+### Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary?
+
+*2026-12-28 01:01*
+
+How much attention did you pay to what happened in the world over the last three months of 2026.
+
+
+---
+### You don't need a receipt - your rights to return Christmas presents
+
+*2026-12-28 00:45*
+
+Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.
+
+
+---
+### The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'
+
+*2026-12-28 00:53*
+
+A first look at what is dominating Monday's front page headlines.
 
 
 ---
@@ -78,54 +142,6 @@ The US president said he will sign an executive order to ban US remittances to S
 
 
 ---
-### 'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues
-
-*2026-12-27 18:22*
-
-Simon Harris says the Irish government will step up its planning for unification in the new year.
-
-
----
-### US northeast braces for another powerful winter storm
-
-*2026-12-27 22:04*
-
-Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.
-
-
----
-### The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'
-
-*2026-12-28 00:53*
-
-A first look at what is dominating Monday's front page headlines.
-
-
----
-### Korean food is having a global moment but is struggling at home
-
-*2026-12-26 23:05*
-
-The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.
-
-
----
-### Deluxe albums are keeping us hooked - for better or worse
-
-*2026-12-27 07:36*
-
-Artists are adding to albums to keep us listening, but some critics question the quality of the music.
-
-
----
-### Five WSL players we should all know about for 2027
-
-*2026-12-27 08:35*
-
-BBC Sport takes a look at five under-the-radar players in the Women's Super League.
-
-
----
 ### Man charged with murder of teen stabbed in Eltham
 
 *2026-12-27 15:14*
@@ -134,11 +150,11 @@ Adam Salah is to appear in magistrates' court on Monday charged with the murder 
 
 
 ---
-### El Niño-linked heatwave in Bolivia kills 13, president says
+### US northeast braces for another powerful winter storm
 
-*2026-12-27 13:34*
+*2026-12-27 22:04*
 
-President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.
+Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.
 
 
 ---
@@ -158,27 +174,11 @@ Thames Valley Police says two of its motorcycle officers were seriously injured 
 
 
 ---
-### US ambassador says Cuba's regime is 'shaky' as military activity draws attention
+### El Niño-linked heatwave in Bolivia kills 13, president says
 
-*2026-12-27 08:33*
+*2026-12-27 13:34*
 
-UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.
-
-
----
-### Two women killed by intercepted Houthi missile debris in Riyadh, officials say
-
-*2026-12-27 12:01*
-
-The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.
-
-
----
-### Tributes to men killed in Christmas Day house fire
-
-*2026-12-27 19:27*
-
-Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.
+President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.
 
 
 ---

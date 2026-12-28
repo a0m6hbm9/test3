@@ -178,7 +178,7 @@
 
 *2026-12-27 09:23｜Amirah Shawel*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-27T164239.638.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-27T164239.638.png&q=75"></div>
 
 KUCHING, 27 Dis: Ahli Dewan Undangan Negeri (ADUN) Tupong, Dato Fazzrudin Abdul Rahman menyifatkan pelantikannya sebagai timbalan menteri yang menggalas tanggungjawab dalam dua portfolio berbeza sebagai satu amanah besar untuk terus berkhidmat kepada rakyat serta membantu merealisasikan visi Premier Sarawak.
 
@@ -198,35 +198,11 @@ Beliau berharap pengalaman yang diperoleh sepanjang penglibatannya dalam perkhid
 
 
 ---
-### Fatimah, Kim Shin penasihat kementerian
-
-*2026-12-27 03:56｜Amirah Shawel*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T115531.590.png&q=75"></div>
-
-KUCHING, 27 Dis: Dato Sri Fatimah Abdullah dan Dato Sri Lee Kim Shin akan dilantik sebagai penasihat kepada kementerian susulan penyusunan semula barisan Kabinet Sarawak yang baharu.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kedua-dua mereka yang sebelum ini menganggotai kabinet negeri akan terus menyumbang pengalaman dan kepakaran dalam membantu kementerian berkaitan.
-
-“Berhubung dengan dua anggota kabinet terdahulu yang tidak disenaraikan dalam barisan baharu iaitu Dato Sri Fatimah Abdullah dan Dato Sri Lee Kim Shin, mereka akan menggalas peranan sebagai penasihat bagi portfolio-portfolio yang berkaitan,” katanya.
-
-Beliau berkata demikian pada Sidang Media Khas yang diadakan di Kompleks Sri Pertiwi di sini, hari ini.
-
-Sebelum ini, Fatimah telah menerajui portfolio berkaitan pembangunan wanita, kanak-kanak dan kesejahteraan komuniti selama lebih 15 tahun.
-
-Lee Kim Shin yang menerajui Kementerian Pengangkutan Sarawak sejak penubuhannya pada Ogos 2019 telah berkhidmat dalam portfolio itu selama lebih tujuh tahun.
-
-Dalam pada itu, Abang Johari mengumumkan Ahli Dewan Undangan Negeri (ADUN) Kota Sentosa, Wilfred Yap Yao Sin sebagai Timbalan Speaker Dewan Undangan Negeri (DUN) Sarawak.
-
-“Saya juga berbesar hati untuk mengumumkan bahawa Ahli bagi N12, Kota Sontasa, Wilfred Yap akan dilantik sebagai Timbalan Speaker bagi Dewan Undangan Negeri Sarawak,” ujarnya.-TVS
-
-
----
 ### 明年首季检讨内阁表现 阿邦佐要求交出实绩
 
 *2026-12-27 05:37｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-5-3.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-5-3.png&q=75"></div>
 
 （古晋27日讯）新一届砂内阁的表现及施政成效，将于2027年第一季度接受检讨，以确保各部门落实既定目标，并以实际成果兑现对人民的承诺。
 
@@ -244,155 +220,39 @@ Dalam pada itu, Abang Johari mengumumkan Ahli Dewan Undangan Negeri (ADUN) Kota 
 
 
 ---
-### Premier umum senarai kabinet baharu Kerajaan Sarawak, 14 menteri dan 32 timbalan menteri
+### Safiee sedia pikul tanggungjawab baharu
 
-*2026-12-27 03:12｜更新：2026-12-27 05:55｜Amirah Shawel*
+*2026-12-27 12:34｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T110351.403.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-27T203402.545.png?w=800&ssl=1&quality=75"></div>
 
-KUCHING, 27 Dis: Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg mengumumkan senarai kabinet baharu Kerajaan Sarawak.
+SIBU, 27 Dis: Ahli Dewan Undangan Negeri (ADUN) Daro, Dr Safiee Ahmad menyifatkan pelantikannya sebagai Timbalan Menteri di Jabatan Premier Sarawak (Integriti dan Ombudsman) sebagai satu penghormatan serta amanah besar yang akan dilaksanakan dengan penuh komitmen dan tanggungjawab.
 
-Beliau berkata, sebanyak 13 kementerian diperkenal yang akan dipimpin oleh 14 menteri dan 32 timbalan menteri.
+Beliau merakamkan penghargaan kepada Kerajaan Sarawak khususnya Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg atas kepercayaan yang diberikan kepadanya untuk menganggotai barisan Kabinet Sarawak baharu.
 
-Menurutnya, senarai kabinet itu disusun dengan strategik dan menyeluruh bagi memastikan semua aspek pembangunan Sarawak diberi perhatian.
+Menurutnya, pelantikan itu bukan sahaja satu pengiktirafan terhadap dirinya, malah turut membawa harapan masyarakat di kawasan Daro untuk terus menyumbang kepada pembangunan negeri.
 
-“Fokus kami merangkumi transformasi global dan pembangunan infrastruktur, industri pertanian dan makanan, tenaga boleh baharu, pembangunan modal insan, penjagaan kesihatan, perumahan, serta kebajikan sosial,” katanya.
+“Alhamdulillah, saya mewakili masyarakat di kawasan N.43 Daro ingin mengucapkan terima kasih atas penghormatan dan pengiktirafan yang diberikan oleh Kerajaan Sarawak di bawah kepimpinan Premier Sarawak dengan melantik saya sebagai salah seorang timbalan menteri dalam barisan kabinet baharu.
 
-Beliau berkata demikian pada Sidang Media Khas di Kompleks Sri Pertiwi di sini, hari ini.
+“Ini merupakan satu amanah yang cukup besar dan saya akan berusaha melaksanakannya sebaik mungkin,” katanya ketika diminta mengulas mengenai pelantikannya dalam barisan Kabinet Sarawak baharu yang diumumkan hari ini.
 
-Antara kementerian baharu ialah Kementerian Digital dan Komunikasi, selain Kementerian Undang-Undang dan Pembangunan Sosial.
+Mengulas mengenai portfolio yang dipertanggungjawabkan kepadanya, Safiee berkata, aspek integriti dan ombudsman memainkan peranan penting dalam merealisasikan aspirasi Sarawak untuk muncul sebagai negeri maju menjelang 2030.
 
-Beliau berkata, Kerajaan Sarawak juga akan terus memperkukuh hubungan dengan Kerajaan Persekutuan menerusi pendekatan libat urus konstruktif bagi merealisasikan sepenuhnya hak dan kepentingan Sarawak.
+Katanya, kedua-dua aspek berkenaan perlu terus diberi perhatian dan diperkasakan bagi memastikan sistem penyampaian perkhidmatan kerajaan sentiasa berada pada tahap terbaik.
 
-Berikut merupakan senarai yang diumumkan:
+Beliau turut menyatakan keyakinan terhadap pengalaman serta kepakaran barisan kepimpinan Kerajaan Sarawak khususnya Premier Sarawak yang diyakini dapat memberikan panduan dalam melaksanakan tanggungjawab baharu itu.
 
-Kementerian Tenaga dan Ekonomi Baharu
+“Kita beruntung kerana mempunyai perkhidmatan awam yang komited serta barisan kepimpinan yang berpengalaman.
 
-Menteri: Datuk Patinggi Tan Sri Abang Johari Tun Openg Menteri II: Datuk Ibrahim Baki
+“Saya yakin Premier Sarawak akan terus memberikan bimbingan, nasihat, garis panduan dan tunjuk ajar dalam melaksanakan amanah ini.
 
-Timbalan Menteri (Pemantauan Projek, DBKU dan Hal Ehwal Islam): Datuk Dr Abdul Rahman Junaidi
+“Kita perlu memastikan aspek integriti dan ombudsman bukan sahaja terus dipelihara, malah diperkasakan selaras dengan usaha mencapai status negeri maju menjelang 2030,” ujarnya.
 
-Timbalan Menteri (Hal Ehwal Korporat dan UKAS): Dato Fazzrudin Abdul Rahman
+Dalam pada itu, Safiee menegaskan bahawa keutamaan beliau adalah memastikan rakyat terus mendapat perkhidmatan terbaik daripada kerajaan.
 
-Timbalan Menteri (Tenaga): Datuk Dr Hazland Abang Hipni
+Jelasnya, agenda pembangunan negeri perlu dilaksanakan seiring dengan usaha menjaga kebajikan dan kesejahteraan rakyat secara menyeluruh.
 
-Timbalan Menteri (Kelestarian Ekonomi Kitaran): Christopher Gira Sambang
-
-Kementerian Kewangan
-
-Menteri: Datuk Amar Douglas Uggah Embas
-
-Timbalan Menteri: Datuk Dr Annuar Rapaee
-
-Kementerian Infrastruktur dan Pembangunan Pelabuhan
-
-Timbalan Menteri (Pembangunan Infrastruktur): Datuk Aidel Lariwoo
-
-Timbalan Menteri (Pelabuhan): Datuk Gerald Rentap Jabu
-
-Timbalan Menteri (Pengangkutan): Dato Lo Khere Chiang
-
-Kementerian Pembangunan Tanah, Perancangan, Urbanisasi dan Perumahan dan Alam Sekitar
-
-Menteri: Datuk Amar Awang Tengah Ali Hasan
-
-Timbalan Menteri (Pembangunan Tanah): Datuk Dr Mohammad Razi Sitam
-
-Timbalan Menteri (Perancangan Bandar dan Perumahan): Abdul Yakub Arbi
-
-Timbalan Menteri (Alam Sekitar): Dr Johnichal Rayong Ngipa
-
-Timbalan Menteri (Penempatan Baharu dan Penempatan Semula): Joseph Chieng Jin Ek
-
-Kementerian Kesihatan Awam dan Kerajaan Tempatan
-
-Menteri: Datuk Amar Dr Sim Kui Hian
-
-Timbalan Menteri (Kerajaan Tempatan): Datuk Dr Abdul Rahman Ismail
-
-Timbalan Menteri (Kesihatan Awam): Datuk Dr Jerip Susil
-
-Kementerian Industri Makanan, Komoditi dan Pembangunan Pertanian
-
-Menteri: Dato Sri Dr Stephen Rundi Utom
-
-Timbalan Menteri (Industri Makanan dan Pembangunan Pertanian): Datuk Dr Juanda Jaya
-
-Timbalan Menteri (Komoditi): Datuk Liwan Lagang
-
-Kementerian Utiliti dan Telekomunikasi
-
-Menteri: Dato Sri Julaihi Narawi
-
-Timbalan Menteri (Telekomunikasi): Datuk Martin Ben
-
-Timbalan Menteri Utiliti (Air): Azizul Annuar Adenan
-
-Kementerian Perdagangan, Perindustrian, Industri Kreatif dan Pembangunan Usahawan
-
-Menteri: Dato Sri Abdul Karim Rahman Hamzah
-
-Timbalan Menteri (Perdagangan, Industri dan Pelaburan): Datuk Dr Malcolm Mussen Lamoh
-
-Timbalan Menteri (Industri dan Taman Agro): Allan Siden Gramong
-
-Timbalan Menteri (Pembangunan Usahawan): Dayang Noorazah Awang Sohor
-
-Kementerian Pendidikan, Inovasi dan Pembangunan Bakat
-
-Menteri: Dato Sri Roland Sagah Wee Inn
-
-Timbalan Menteri (Pendidikan dan Inovasi): Datuk Dr Annuar Rapaee
-
-Timbalan Menteri (Pembangunan Bakat): Dato Miro Simuh
-
-Kementerian Digital dan Komunikasi
-
-Menteri: Datuk Len Talif Salleh
-
-Timbalan Menteri (Digital): Datuk Snowdan Lawan
-
-Timbalan Menteri (Komunikasi): Datuk Abdullah Saidol
-
-Kementerian Pelancongan, Seni dan Budaya
-
-Menteri: Datuk Dr Penguang Manggil
-
-Timbalan Menteri (Pelancongan): Datuk Dr Ripin Lamat
-
-Timbalan Menteri (Seni dan Budaya): Datuk Majang Renggi
-
-Kementerian Belia dan Sukan
-
-Menteri: Datuk Sebastian Ting Chiew Yew
-
-Timbalan Menteri (Belia): Dato Dennis Ngau
-
-Timbalan Menteri (Sukan): Dato Fazzrudin Abdul Rahman
-
-Kementerian Undang-Undang dan Pembangunan Sosial
-
-Menteri: Datuk Sharifah Hasidah Sayeed Aman Ghazali
-
-Timbalan Menteri (Undang-undang): Datuk Michael Tiang Ming Tee
-
-Timbalan Menteri (Kebajikan): Datuk Henry Harry Jinep
-
-Timbalan Menteri (Kesejahteraan Kebajikan): Datuk Ding Kuong Hiing
-
-Jabatan Premier Sarawak (Undang-Undang dan Hak Adat Bumiputera)
-
-Menteri: Dato Sri John Sikie Tayai
-
-Timbalan Menteri (Integriti dan Ombudsman): Dr Safiee Ahmad
-
-Timbalan Menteri (Undang-Undang dan Hak Adat Bumiputera): Datuk Jefferson Jamit Unyat
-
-Jabatan Premier Sarawak (Imigresen, Buruh dan Keselamatan)
-
-Menteri: Datuk Gerawat Gala
-
-Timbalan Menteri (Buruh dan Keselamatan): Dato Rolland Duat Jubin
+“Apa yang utama adalah untuk kita berbakti kepada rakyat, bukan sahaja memastikan segala pembangunan dapat dilaksanakan dengan baik, tetapi juga memastikan kesejahteraan rakyat secara keseluruhannya terbela dan terpelihara,” jelasnya.-TVS
 
 
 ---
@@ -424,7 +284,7 @@ Timbalan Menteri (Buruh dan Keselamatan): Dato Rolland Duat Jubin
 
 *2026-12-27 09:12｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F05%2FPIXX26052025-WILFREDYAP-Foto-TVS.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/05/PIXX26052025-WILFREDYAP-Foto-TVS.png?w=800&ssl=1&quality=75"></div>
 
 （古晋27日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里宣布，哥打圣淘沙区议员叶耀星出任砂议会副议长，接替原任副议长拿督依德里斯布昂。
 
@@ -444,7 +304,7 @@ Timbalan Menteri (Buruh dan Keselamatan): Dato Rolland Duat Jubin
 
 *2026-12-27 09:01｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F05%2FPIXX-20230706-KUCHING-FAITULLAHMORNI-BNM-03-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/05/PIXX-20230706-KUCHING-FAITULLAHMORNI-BNM-03-1.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡27日讯）面对网络安全威胁，国家银行强调，我国银行体系依然稳健，民众存放在银行的款项安全无虞。
 
@@ -468,7 +328,7 @@ Timbalan Menteri (Buruh dan Keselamatan): Dato Rolland Duat Jubin
 
 *2026-12-27 08:54｜更新：2026-12-27 08:55｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T133019.757.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T133019.757.png?w=800&ssl=1&quality=75"></div>
 
 （新山27日讯）持续近一周的团结政府内阁辞职风波，今日迎来重大转折！国阵兼巫统主席拿督斯里阿末扎希证实，他与国阵全体正副部长将遵循国家元首苏丹依布拉欣陛下的谕令，重返联邦政府，继续履行原有职务。
 
@@ -506,7 +366,7 @@ Timbalan Menteri (Buruh dan Keselamatan): Dato Rolland Duat Jubin
 
 *2026-12-27 08:43｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-81.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-81.jpg?w=800&ssl=1&quality=75"></div>
 
 （新山27日讯）融合砂五大族群文化特色的峇迪，在2026年柔佛手工艺节上大放异彩，凭借独特的图案设计及优良品质，吸引国内外访客目光，也让更多人认识砂传统纺织工艺的独特魅力。
 
@@ -540,7 +400,7 @@ Timbalan Menteri (Buruh dan Keselamatan): Dato Rolland Duat Jubin
 
 *2026-12-27 08:37｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-10.57.18-AM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-10.57.18-AM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋27日讯）砂必须提早栽培新一代领袖，提升他们的领导及接班能力，确保砂政府的发展政策得以延续，并为2030年以后的发展做好准备。
 
@@ -588,7 +448,7 @@ Timbalan Menteri (Buruh dan Keselamatan): Dato Rolland Duat Jubin
 
 *2026-12-27 07:02｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-10.57.17-AM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-10.57.17-AM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋27日讯）砂政府通过增设新部门及重新整合现有部门职能，进一步明确施政方向、提升政府执行力，加速推动砂在2030年迈向高收入、先进及可持续发展的经济体。
 

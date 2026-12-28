@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-28T02:00:00+00:00</updated>
+  <updated>2026-12-28T03:28:37+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,55 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/beau-greaves-first-woman-to-reach-last-16-at-world-darts-titles/107540476</id>
+    <title>Beau Greaves first woman to reach last 16 at world darts titles</title>
+    <updated>2026-12-28T03:28:37+00:00</updated>
+    <content type="html"><![CDATA[<p>Beau Greaves makes history at Alexandra Palace, becoming the first woman to reach the last 16 at the World Darts Championships.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/beau-greaves-first-woman-to-reach-last-16-at-world-darts-titles/107540476"/>
+    <summary>Beau Greaves makes history at Alexandra Palace, becoming the first woman to reach the last 16 at the World Darts Championships.</summary>
+    <category term="Darts"/>
+    <category term="Sport"/>
+    <published>2026-12-28T03:28:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/experts-left-unsurprised-by-bunnings-cyber-attack-update/107540342</id>
+    <title>Cybersecurity experts unsurprised by Bunnings's latest update</title>
+    <updated>2026-12-28T03:24:19+00:00</updated>
+    <author>
+      <name>Brianna Morris-Grant</name>
+    </author>
+    <content type="html"><![CDATA[<p>It could be some time before the true number of customers affected by a series of high-profile cyber attacks is known, a cybersecurity expert says.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/experts-left-unsurprised-by-bunnings-cyber-attack-update/107540342"/>
+    <summary>It could be some time before the true number of customers affected by a series of high-profile cyber attacks is known, a cybersecurity expert says.</summary>
+    <category term="Cyber Security"/>
+    <published>2026-12-28T03:24:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/cash-resurgence-following-more-cyber-attacks-and-online-outages/107513368</id>
+    <title>The card or cash dilemma in the cyber attack world</title>
+    <updated>2026-12-28T02:16:35+00:00</updated>
+    <author>
+      <name>Nassim Khadem</name>
+    </author>
+    <content type="html"><![CDATA[<p>While governments around the world are advising people to stock up on cash and food supplies, Australia's government was urging people not to panic in the lead-up to Christmas.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/cash-resurgence-following-more-cyber-attacks-and-online-outages/107513368"/>
+    <summary>While governments around the world are advising people to stock up on cash and food supplies, Australia's government was urging people not to panic in the lead-up to Christmas.</summary>
+    <category term="Financial Markets"/>
+    <category term="Consumer Protection"/>
+    <category term="Consumer Confidence"/>
+    <category term="Business and Industry Regulation"/>
+    <category term="Small Businesses"/>
+    <category term="Businesses"/>
+    <category term="Company News"/>
+    <category term="Federal Government"/>
+    <category term="Cyber Security"/>
+    <category term="Cyber Crime"/>
+    <published>2026-12-28T02:16:35+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/quick-and-easy-meals-to-clear-out-the-fridge/107484658</id>
     <title>Four flexible meals that will help clear out your fridge</title>
@@ -108,6 +157,7 @@
     <summary>From catastrophic fire danger to a tropical low, wild weather is expected across the country today and tomorrow.</summary>
     <category term="Fires"/>
     <category term="Storms"/>
+    <category term="Public Emergencies"/>
     <published>2026-12-27T23:25:10+00:00</published>
   </entry>
   <entry>
@@ -144,15 +194,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/australia-vs-new-zealand-boxing-day-test-live-updates-day-three/107534726</id>
-    <title>Live: Murphy strikes as Black Caps battle for fluency on day three</title>
+    <title>Live: Black Caps take first-innings lead as Aussies toil with second new ball</title>
     <updated>2026-12-27T22:44:07+00:00</updated>
     <author>
       <name>Chris De Silva and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>Todd Murphy dismisses Rachin Ravindra after nightwatchman Michael Rae is run-out in the opening over of day three at the MCG. Follow live.
+    <content type="html"><![CDATA[<p>Kiwi batters Tom Blundell and Daryl Mitchell bat their side into a first-innings lead with Australia's bowlers battling for a breakthrough at the MCG. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-28/australia-vs-new-zealand-boxing-day-test-live-updates-day-three/107534726"/>
-    <summary>Todd Murphy dismisses Rachin Ravindra after nightwatchman Michael Rae is run-out in the opening over of day three at the MCG. Follow live.</summary>
+    <summary>Kiwi batters Tom Blundell and Daryl Mitchell bat their side into a first-innings lead with Australia's bowlers battling for a breakthrough at the MCG. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-27T22:44:07+00:00</published>
@@ -211,6 +261,7 @@
     <category term="Weather Warnings"/>
     <category term="Rain"/>
     <category term="Cyclones"/>
+    <category term="Public Health"/>
     <published>2026-12-27T20:42:11+00:00</published>
   </entry>
   <entry>
@@ -327,54 +378,5 @@
     <category term="Medical Research"/>
     <category term="Disabilities"/>
     <published>2026-12-27T19:19:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/albanese-and-labor-log-big-year-of-foreign-policy/107527724</id>
-    <title>Sleepy Canberra postings suddenly turned urgent as Albanese navigated a world in upheaval</title>
-    <updated>2026-12-27T19:15:14+00:00</updated>
-    <content type="html"><![CDATA[<p>Global upheaval rattled Australians' sense of security in 2026, but diplomatic efforts could leave the country better placed to face the year ahead.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/albanese-and-labor-log-big-year-of-foreign-policy/107527724"/>
-    <summary>Global upheaval rattled Australians' sense of security in 2026, but diplomatic efforts could leave the country better placed to face the year ahead.</summary>
-    <category term="Foreign Affairs"/>
-    <category term="World Politics"/>
-    <category term="National Security"/>
-    <category term="Treaties"/>
-    <published>2026-12-27T19:15:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/turkiye-the-rising-world-power-on-the-global-stage/107498094</id>
-    <title>How Türkiye became too powerful to ignore</title>
-    <updated>2026-12-27T19:11:38+00:00</updated>
-    <author>
-      <name>Laura Tingle</name>
-    </author>
-    <content type="html"><![CDATA[<p>As the US disrupts the global order, Türkiye is positioning itself as a major military and diplomatic power.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/turkiye-the-rising-world-power-on-the-global-stage/107498094"/>
-    <summary>As the US disrupts the global order, Türkiye is positioning itself as a major military and diplomatic power.</summary>
-    <category term="World Politics"/>
-    <category term="Unrest, Conflict and War"/>
-    <category term="Weapons"/>
-    <category term="Defence Industry"/>
-    <published>2026-12-27T19:11:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/ships-life-from-fu-long-to-solana-star-to-brazil-cannabis-cans/107238494</id>
-    <title>Mischievous ship's extraordinary odyssey from drug runner to TV star</title>
-    <updated>2026-12-27T19:06:06+00:00</updated>
-    <author>
-      <name>Chris Lewis</name>
-    </author>
-    <content type="html"><![CDATA[<p>As she slipped out of knots tethering her to life's more mundane bollards, this ship of many disguises created news headlines around the world.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/ships-life-from-fu-long-to-solana-star-to-brazil-cannabis-cans/107238494"/>
-    <summary>As she slipped out of knots tethering her to life's more mundane bollards, this ship of many disguises created news headlines around the world.</summary>
-    <category term="Popular Culture"/>
-    <category term="History"/>
-    <category term="Drug Offences"/>
-    <category term="Human Interest"/>
-    <category term="Television"/>
-    <published>2026-12-27T19:06:06+00:00</published>
   </entry>
 </feed>

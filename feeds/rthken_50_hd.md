@@ -1,3 +1,39 @@
+### Three unis to be eligible under top-talent scheme
+
+*2026-12-28 11:25*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883072_1_20261228112530.jpg&q=75"></div>
+
+Xiamen University is one of the institutions that will be added to the TTPS' aggregate list of eligible institutions. File photo: AFP
+
+Three universities will be added to the aggregate list of eligible institutions under the Top Talent Pass Scheme (TTPS), while six are to be removed, as the government announced updates on Monday to reflect changes in university rankings. The new list takes effect on January 1, 2027. Xiamen University, University College Dublin and Pratt Institute are the newly added institutions. Six others will be removed from the list: Nagoya University, University of Montreal, Technical University of Denmark, University of California, Santa Cruz, Dartmouth College and Hotelschool The Hague. From January 1, 2027, bachelor's degree graduates of these six institutions will no longer be eligible to apply under two of the three categories of the TTPS. The government said the removals reflect changes in the relevant 2026 university rankings. The number of eligible universities and institutions on the updated list will be 197, down from the current 200. The TTPS aims to attract high-earning professionals and graduates from top global universities. At present, the aggregate list comprises the top 100 universities or institutions in four world university rankings, the government said. They are the Times Higher Education World University Rankings, the Quacquarelli Symonds (QS) World University Rankings, the US News and World Report's Best Global Universities Rankings and the ShanghaiRanking's Academic Ranking of World Universities.
+
+
+---
+### HK slips as Trump makes his stance known on chip curbs
+
+*2026-12-28 11:10*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883064_2_20261228111053.jpg&q=75"></div>
+
+The Hang Seng Index started 43 points, or 0.19 percent, lower at 22,653 in Hong Kong on Monday. File photo: RTHK
+
+Asian stocks made a tentative start to the final week of the year on Monday as investor sentiment remained fragile after US President Donald Trump said he would allow a bill meant to curb China's access to advanced AI chips to become law but without his signature. In Hong Kong, the Hang Seng Index started trading for the day 43 points, or 0.19 percent, lower at 22,653, and its losses deepened to put the benchmark 210 points down at one stage in early trading. The tech index was 13 points, or 0.37 percent, down at 3,608 while the China Enterprises Index slipped 16 points, or 0.21 percent, to 7,732. Across the border, the Shanghai Composite Index opened down nine points or 0.26 percent, at 3,548. The Shenzhen Component Index was 47 points or 0.46 percent, lower at 10,262 while the ChiNext Index fell 12 points or 0.56 percent, to 2,177. The opening losses came after Trump had, in a post on his Truth Social network, called the export-control legislation an unnecessary measure that would harm ties with China and reduce Chinese dependence on US technology. "I will allow this misguided legislation to move forward, but will not sign it, because it is so bad and dangerous for our country, and its national security," he said. Tech stocks have been hammered in the past few weeks as the bill, which passed Congress last week with no opposition, raise the prospect of tit-for-tat measures with China just as the two countries agreed a six-month extension of their tariff-capping Busan trade agreement. After Trump initially indicated he would sign the bill, China reacted sharply, vowing "resolute countermeasures". In Tokyo, the Nikkei started 143 points, or 0.24 percent, lower at 60,102 and was 248 points down at one stage before noon on losses for the tech counters. In Seoul, the Kospi fell 73 points, or 1.4 percent, to 5,173 and was 65 points lower at one stage before lunch. "The market has taken this [legislation] as a full step up in China chip curbs and a major policy bottleneck for chipmakers," said Anna Wu, founder of Floodlines Research. "The bill is a lump of coal in the stocking of wishful thinkers who hope to bring the AI trade back with no lag." The developments have added to further doubts about the AI trade, which has been volatile for weeks as the market has questioned the amounts invested in AI and whether the stocks' valuations are justified. Investor focus during the holiday-shortened week will be on Wednesday's minutes covering the Federal Reserve's latest meeting, when the US central bank raised rates and suggested more hikes in 2027. Investors will examine the minutes for hints about the US central bank's plans for further interest rate hikes next year. The Fed is seeking to bring down inflation that has persistently run above its two percent annual target. Traders are pricing in at least two more hikes next year. (Agencies)
+
+
+---
+### Socceroos coach Popovic quits for 'club opportunity'
+
+*2026-12-28 10:40*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883063_1_20261228103550.jpg&q=75"></div>
+
+Tony Popovic was appointed head coach of the Socceroos in September 2024, replacing Graham Arnold. File photo: Reuters
+
+Socceroos coach Tony Popovic quit on Monday to pursue an "opportunity in club football" after the 2027 Asian Cup was postponed, leaving Australia scrambling to find a replacement. The 53-year-old's tenure was plunged into uncertainty when the Asian Cup in Saudi Arabia, due to begin in January, was pushed back to December 2027 because of regional tensions. "The decision to leave has been a very tough one, and one I've thought long and hard about," said Popovic. "The reality is that right now we should be in the Middle East preparing for our opening AFC Asian Cup match. Until recently, our absolute focus was on winning that tournament. "From the moment I took over, I made decisions in the short and the long-term interests of the Socceroos and Australian football," he added. "I leave proud of the progress we made, on and off the field, and I believe the Socceroos are in a better place than when I arrived." Popovic's "opportunity" in club football is unknown. He was appointed in September 2024 to replace Graham Arnold and went on to guide Australia to direct World Cup qualification for the first time since 2014. At the 2026 World Cup, Australia reached the knockout stage where they were beaten by Egypt on penalties. "Tony's track record as Socceroos head coach has been outstanding," said Football Australia chief Martin Kugeler. "Successful coaches will always attract opportunities across world football, and Football Australia recognises that as a reflection of their exceptional quality. "We are prepared for this transition and will take the time necessary to appoint the right head coach." (AFP)
+
+
+---
 ### India vows security for Hasina's return to Bangladesh
 
 *2026-12-28 07:50*
@@ -577,39 +613,3 @@ South Korea's customs agency said on Friday that a suspected AI-powered hack had
 Experts have warned that AI agents capable of carrying out multi-stage cyberattacks with minimal human intervention are allowing hackers to strike faster and on a larger scale. Photo illustration: AFP
 
 South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers, exposing the personal data of an estimated 860,000 people. The suspected hack comes amid a wave of cyberattacks in South Korea in recent months, targeting banks and other financial firms, the state utility and the justice ministry. The Korea Customs Service said it detected abnormal access on Tuesday and immediately took emergency security measures to block it. It is still investigating the exact scale of the breach and how it occurred. The potentially exposed data includes names, dates of birth, the first three characters of passport numbers, customs declaration details, the number of accompanying family members and crew member status. The agency plans to notify everyone suspected to have been affected by the leak and seek a joint security inspection by South Korea's spy agency and cybersecurity agency. It did not identify any suspects or explain why it believed AI had been used in the attack. Experts have warned that AI agents capable of carrying out multi-stage cyberattacks with minimal human intervention are allowing hackers to strike faster and on a larger scale. (Reuters)
-
-
----
-### China launches deep-sea expedition in Indian Ocean
-
-*2026-12-25 18:32｜Aaron Tam*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882847_1_20261225183228.jpg&q=75"></div>
-
-The Jiaolong is the nation's first manned submersible capable of operating at depths exceeding 7,000 metres. File photo: Xinhua
-
-A Chinese research vessel carrying an international team of scientists set sail from Shenzhen on Friday to explore little-studied deep-sea habitats in a central Indian Ocean region, where marine species from different regions meet. Organised by the Ministry of Natural Resources, the expedition is made up of around 20 scientists from seven countries and regions, and is expected to last about 50 days. The research vessel, Deep Sea No 1, is carrying Jiaolong, China's first manned submersible capable of operating at depths exceeding 7,000 metres. The area stretching from the Central Indian Ridge to the Saya de Malha Bank is a biogeographical crossroads. Previous research, however, has focused largely on a handful of hydrothermal zones, leaving virtually no data on habitats beyond these sites. "This expedition focuses on this data-scarce region, broadening the scope of investigation from hydrothermal zones alone to include seamounts and fracture zones," Zhou Yadong, chief scientist of the expedition said. "This will help us gain a more systematic understanding of how different seafloor habitats shape biodiversity." Seamounts are underwater mountains, while fracture zones are long, narrow features on the ocean floor formed by the movement of tectonic plates. Scientists will collect environmental data, water and seabed samples, and high-resolution imagery across these habitats. Zhou said the expedition also aims to help strengthen the deep-sea research capabilities of Indian Ocean coastal states and developing countries. Jiaolong, the manned submersible, has so far explored waters in the Pacific Ocean, Indian Ocean and Atlantic Ocean. (Xinhua)
-
-
----
-### Data risk looms for 300k Japanese after hack
-
-*2026-12-25 18:01*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882841_2_20261225180134.jpg&q=75"></div>
-
-The Mynaportal service has been offline for nearly a week. Photo illustration: AFP
-
-Japan said on Friday that the personal data of around 300,000 people may have been exposed following a cyberattack on an online portal for government services. The latest global wave of cyberattacks has hit Japan hard, fuelling concerns that artificial intelligence tools are making hacks quicker and easier to execute. The "Mynaportal" service – used by millions to file taxes and other official paperwork – was taken offline after abnormalities linked to unauthorised access, according to Japan's digital agency. Most of the leaked data consists of people's names and addresses, the agency said. However, 9,000 unique identification numbers as well as 11,000 bank account numbers may have also been compromised, it added. Those affected represent a fraction of the roughly 87 million people registered on the system, according to Digital Transformation Minister Toshiharu Furukawa. "We sincerely apologise to the public for the considerable inconvenience and concern we have caused," Furukawa said. Mynaportal has been offline for nearly a week, with the agency aiming to restore service next month. Tokyo has heavily invested in promoting the use of online public services to reduce administrative costs and boost efficiency. Japan has struggled in recent months with a wave of cyber incidents, as a range of entities – from banks to supermarkets to municipal governments – reported system breaches. (AFP)
-
-
----
-### Chilly Christmas as HK sees third cold spell of year
-
-*2026-12-25 17:23*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882843_1_20261225171224.jpg&q=75"></div>
-
-Minimum temperatures over urban areas in the morning and at night on Saturday will be around 11 degrees. Photo: RTHK
-
-The observatory issued a cold-weather warning at 4.20pm on Friday as a strong winter monsoon held sway over the coast of Guangdong and temperatures dropped by eight to 10 degrees Celsius lower than the day before. People have been advised to brace for stronger winds from the north as the weather turns colder. Minimum temperatures over urban areas in the morning and at night on Saturday will be around 11 degrees with severe cold over parts of the New Territories and on high ground. On Sunday, the urban minimum is forecast to fall to about nine degrees. The warning marks the city's third cold-weather alert this winter with the weather agency urging the public to prepare for the chill ahead. "People are advised to put on warm clothes and ensure adequate indoor ventilation," the weather forecaster said. Temperatures are expected to rebound by the middle of next week, with highs forecast to reach 23 degrees.

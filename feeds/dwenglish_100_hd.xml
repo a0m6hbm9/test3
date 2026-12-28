@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-27T20:31:00+00:00</updated>
+  <updated>2026-12-28T02:53:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/sheikh-hasina-on-her-way-to-bangladesh-border-reports/a-80302475?maca=en-rss-en-all-1573-rdf</id>
+    <title>Sheikh Hasina on her way to Bangladesh border — reports</title>
+    <updated>2026-12-28T02:53:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Former Bangladeshi Prime Minister Sheikh Hasina is in India's West Bengal and heading for the Petrapole-Benapole border. Dhaka insists she will be arrested if she enters the country.
+</p>]]></content>
+    <link href="https://www.dw.com/en/sheikh-hasina-on-her-way-to-bangladesh-border-reports/a-80302475?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Former Bangladeshi Prime Minister Sheikh Hasina is in India's West Bengal and heading for the Petrapole-Benapole border. Dhaka insists she will be arrested if she enters the country.</summary>
+    <category term="News"/>
+    <published>2026-12-28T02:53:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf</id>
     <title>Serbia's student movement declares victory in presidential election</title>
@@ -218,17 +229,6 @@
     <summary>Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?</summary>
     <category term="World"/>
     <published>2026-12-26T16:03:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-all-1573-rdf</id>
-    <title>Fact check: Did you fall for these viral fakes in 2026?</title>
-    <updated>2026-12-26T15:50:00+00:00</updated>
-    <content type="html"><![CDATA[<p>From election interference and AI-generated fakes to wartime propaganda and heat wave myths, DW Fact Check debunked more than 100 viral falsehoods in 2026. Here are the narratives that defined the year.
-</p>]]></content>
-    <link href="https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-all-1573-rdf"/>
-    <summary>From election interference and AI-generated fakes to wartime propaganda and heat wave myths, DW Fact Check debunked more than 100 viral falsehoods in 2026. Here are the narratives that defined the year.</summary>
-    <category term="World"/>
-    <published>2026-12-26T15:50:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-all-1573-rdf</id>

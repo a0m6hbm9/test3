@@ -766,140 +766,6 @@ noindex /noindex /noindex
 
 
 ---
-### 百年人生路：戈梅利如何祝贺伟大卫国战争老兵瑙姆·卡普兰
-
-*2026-12-27 14:32｜更新：2026-12-27 23:45*
-
-Sunday, 27 December 2026
-
-佩尔佐夫谈白俄罗斯从与西方信息对抗中得出哪些结论
-
-“我们想平静生活”：国防部长谈白俄罗斯在外交层面的立场
-
-赫列宁谈在不稳定的世界形势下白俄罗斯这一年是怎样的一年
-
-国防部解释白俄罗斯为何对“远弧”国家感兴趣
-
-肉冻、橘子、奥利维耶沙拉：童年味道的新年餐桌要花多少钱
-
-花样滑冰选手安德烈耶娃和布利诺夫夺得白俄罗斯锦标赛冰舞冠军
-
-古列耶娃和涅斯捷罗夫夺得白俄罗斯现代五项冠军
-
-卢卡申科就功勋教练塔季扬娜·塔拉索娃逝世致哀
-
-滑雪运动员菲利莫诺夫在克拉斯诺戈尔斯克俄罗斯杯分站赛短距离赛中获第三名
-
-总统工作周报：圣彼得堡峰会、青年舞会与周六汇报
-
-百年人生路：戈梅利如何祝贺伟大卫国战争老兵瑙姆·卡普兰
-
-布列斯特州介绍如何吸引青年参与文化遗产保护
-
-过去一天警方收到约100条电话诈骗来电报告
-
-白俄罗斯推出新年休闲指南：农庄、疗养院与旅游综合体任选
-
-完美节日的秘诀：不在于沙拉数量和装饰无可挑剔
-
-普罗塔斯兄弟在“华盛顿”获胜比赛中各得一分
-
-花样滑冰运动员斯塔霍维奇夺得白俄罗斯锦标赛金牌
-
-白俄罗斯女子手球队员启程赴中国参加热身赛
-
-专家：赢得认知对抗，须从网络资源到动画制作全方位布局
-
-简单而有意义：戈罗多克手工艺人谈全家可以制作的新年装饰
-
-一家人来都有意思的地方：“我的白俄罗斯” 展为什么让人印象深刻
-
-白俄罗斯和塞尔维亚选举委员会讨论总统选举进程
-
-白俄罗斯代表开始对塞尔维亚总统选举进行国际观察x
-
-穆拉韦伊科讲述私营企业如何参与上德文斯克区和罗索内区发展
-
-赫列宁：武装力量突击战备检查是强有力的推动
-
-重点押在奶牛场和肉牛养殖：穆拉韦伊科谈维捷布斯克州农业的增长点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798367563_50606_big.jpg&q=75"></div>
-
-白通社戈梅利12月27日电 白通社记者报道，伟大卫国战争老兵、荣誉边防军人、退役海军少校瑙姆·利沃维奇·卡普兰在戈梅利受到热烈祝贺，庆祝百岁寿辰。
-
-三十多年来，他在三个边防军区，即太平洋、西部和西北边防军区守卫海陆边境。瑙姆·利沃维奇从边防哨所副所长成长为边防舰艇政治副艇长。即使退役后，这位军官仍多年致力于老兵组织工作和青年爱国主义教育。他的倡议和贡献被人们铭记和尊敬。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9110_result-1.jpg&q=75"></div>
-
-戈梅利边防集群负责人德米特里·温尼科夫宣读了白俄罗斯总统亚历山大·卢卡申科的贺词。贺词中说：“您毕生致力于保卫祖国的崇高事业，从边防哨所副所长一路成长为苏联克格勃边防部队舰艇政治副艇长。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9552_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9615_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9567_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9605_result.jpg&q=75"></div>
-
-国家元首指出这位老兵最高的专业精神、责任感和对祖国的无私奉献。总统强调：“您作为边防军官和真正公民的一生，多年投身老兵组织社会工作和培养青少年爱国主义，今天是我们所有人的鼓舞人心的榜样。”
-
-瑙姆·利沃维奇还收到戈梅利边防集群全体人员赠送的纪念礼物，即一本收录他照片的相册。不同时期的照片被数字化并装订在皮面中。每张照片都反映这位受人尊敬的老兵百年人生路。德米特里·温尼科夫还向寿星颁发了国家边防委员会主席康斯坦丁·莫洛斯托夫的荣誉证书。戈梅利边防集群负责人祝愿说：“祝您身体最健康，瑙姆·利沃维奇，祝您一切安好，还有许多年。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9379_result-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9460_result.jpg&q=75"></div>
-
-白俄罗斯边防军老兵联盟赠送了“边防军老兵”胸章，以及一首反映老兵人生重要里程碑的诗体贺词。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9518_result.jpg&q=75"></div>
-
-戈梅利边防集群军乐队在老兵窗下举行了小型阅兵，并演奏了著名战争年代旋律。《胜利日》《喀秋莎》和《斯拉夫女人的告别》进行曲，这些曲目让寿星脸上绽放笑容。瑙姆·利沃维奇站在窗边向小伙子们致意。老兵感谢祝贺，把手举到帽檐敬礼，向年轻一代边防军人表达敬意。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9508_result.jpg&q=75"></div>
-
-他寄语说：“祝你们一切顺利，健康幸福。自豪地服役，保卫我们亲爱的白俄罗斯边境，永远做祖国真正的公民，无愧于边防军人的称号。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9345_result.jpg&q=75"></div>
-
-今天老兵家中宾客满堂：大家庭齐聚庆祝寿辰，贵宾前来祝贺。一大早，瑙姆·利沃维奇就收到了家庭奖章，上面写着“敬爱父亲、祖父和曾祖父百岁寿辰”。手机几乎响个不停：来自不同国家的朋友和同志向老兵祝贺。祝愿声通过免提传遍整个公寓。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9369_result.jpg&q=75"></div>
-
-瑙姆·卡普兰高兴见到从数千公里外赶来的亲人以及戈梅利边防集群全体人员。他满怀爱意和自豪地讲述自己的家庭：女儿安娜和加林娜以及三个孙辈和六个曾孙辈用温暖和关怀围绕着他。顺便说一句，其中一个曾孙也穿着军装。
-
-房间简直淹没在鲜花和证书中。门厅里挂着为瑙姆·卡普兰百岁寿辰新出的手工家庭墙报。亲人写道：“100年是一个充满智慧、善良和爱的整整一个世纪。您走过了漫长人生路，保持了精神力量、乐观，并慷慨地与我们分享温暖。”他们还祝愿他身体健康，并称赞老兵的精神矍铄。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9248_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9433_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9276_result-1-2-3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS9415_result.jpg&q=75"></div>
-
-noindex /noindex /noindex
-
-库布拉科夫：内务部为节日期间采取了补充安全措施，包括边境地区
-
-工业、投资：穆拉韦伊科谈维捷布斯克州发展的战略方向
-
-卢卡申科祝贺边防老战士瑙姆・卡普兰百岁寿辰
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-萨巴伦卡战胜世界第一，打进仁川表演赛决赛
-
-叶尔菲莫夫：白俄罗斯2026年地缘政治分量上升
-
-白俄罗斯内务部开始执行与白俄罗斯妇女年相关的赦免法
-
-花样滑冰运动员普扎诺夫夺得白俄罗斯男子单人滑冠军
-
-斯塔涅夫斯基都主教呼吁向新生的基督敞开自己的心门，并给出三条日常建议
-
-
----
 ### 布列斯特州介绍如何吸引青年参与文化遗产保护
 
 *2026-12-27 14:10｜更新：2026-12-27 14:12*
@@ -1299,3 +1165,23 @@ noindex /noindex /noindex
 花样滑冰运动员普扎诺夫夺得白俄罗斯男子单人滑冠军
 
 斯塔涅夫斯基都主教呼吁向新生的基督敞开自己的心门，并给出三条日常建议
+
+
+---
+### 重点押在奶牛场和肉牛养殖：穆拉韦伊科谈维捷布斯克州农业的增长点
+
+*2026-12-26 16:07*
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798310298_50594_big.jpg?w=800&ssl=1&quality=75"></div>
+
+白通社维捷布斯克 12 月 26 日电 白通社报道。维捷布斯克州执委会主席保罗・穆拉韦伊科在向白俄罗斯总统亚历山大・卢卡申科汇报后，向记者讲了本州农工综合体的增长点，即发展奶牛场和肉牛养殖。
+
+国家元首同州执委会主席讨论了维捷布斯克州农工综合体将如何发展。这个州属于风险农业区，种地的人常常不得不顺着天气的脾气来。保罗・穆拉韦伊科强调：“我向总统报告，农业发展框架内定下的那些战略决策和方向，今天在州里已经开始见到向好势头。特别提到，我们全年收了 120 多万吨各类粮食，把重点押在发展奶牛场、肉牛养殖上。主要着力点是确保落实各项工艺要求，靠这些来提高农产品产量。”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/AHIT5304_result-1.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/AHIT5599_result-1.jpg?w=800&ssl=1&quality=75"></div>
+
+他还点出了按全年初步结果看本州成绩不错的方向。州执委会主席说：“总的看，全州这一年牛奶、牛和猪的日均增重都增长得不差，这个潜力还没有完全发挥出来。有一定的储备，饲料基础扎实，每标准头牲畜有 30 多饲料单位。” 他补充说，今年农工综合体产品产量比去年增长 4.1%。
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/AHIT5362_result-1-2-3.jpg?w=800&ssl=1&quality=75"></div>

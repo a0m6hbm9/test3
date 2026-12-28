@@ -1,3 +1,51 @@
+### 可再生能源转型大势
+
+*2026-12-28 09:56｜Nhan Dan Online*
+
+亚洲在很大程度上依赖外部石油和液化天然气（LNG）供应，许多经济体因此面临供应中断、燃料价格攀升和通胀压力等风险。然而，正是这些冲击，为该地区加快向可再生能源转型增添了新的动力。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRtPXQqh4Ol1gir4Jb2wE1maenrwwU5Lw1kr5whfUKUOQ/nangluong.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+2025年，经霍尔木兹海峡运输的石油及石油产品约80%、液化天然气近90%均运往亚洲国家，该地区的依赖程度由此可见一斑。
+
+这种依赖使中东局势一有动荡，亚洲便很快面临经济风险。因此，发展可再生能源不单是履行减排承诺，更日益成为减少进口依赖、巩固自主权和增强经济韧性的迫切要求。
+
+亚太地区正崛起为能源转型的“火车头”。2025年，全球新增可再生能源装机容量一半以上来自中国。预计2026年至2031年，印度新增装机容量将位居全球第二。泰国大力发展生物燃料，以减少对进口原油的依赖；随着民众和企业希望自主掌握电力来源，泰国和菲律宾的屋顶光伏需求也大幅增长。
+
+值得关注的是，能源转型正超越清洁电力生产的范畴，拓展为涵盖电动汽车、电池技术、储能、充电基础设施和智慧用电管理的新型经济生态系统。这为各经济体带来了机遇，不仅可以降低能源成本，还能吸引投资、发展高科技产业、创造就业，并提升在全球供应链中的地位。
+
+可再生能源由此正从一种环保选择转变为经济竞争优势。然而，有潜力并不等于有能力开发。可再生能源资源分布不均，输电和储能基础设施以及资金仍是主要瓶颈。
+
+据国际能源署（IEA）统计，全球约有3000吉瓦的可再生能源和电池储能项目已取得实质性进展，但仍在等待并网。这表明，当前的挑战不仅在于新建更多清洁能源电厂，还在于能否以合理的成本，将电力适时输送到需要的地方。亚太地区同时面临环境危机，转型压力因而更加突出。
+
+联合国亚洲及太平洋经济社会委员会（亚太经社会，ESCAP）下属的环境与发展委员会警告称，到2030年，该地区多达88%的环境相关可持续发展目标可能无法实现；约90%的人口经常暴露在超出安全限值的空气污染之中。
+
+上述数据表明，能源转型与转变增长模式、保护生态系统和提高生活质量的要求密不可分。在此背景下，区域合作具有特别重要的意义。东盟电网倡议旨在实现各成员国电力系统互联互通，促进跨境电力贸易，更加高效地开发利用可再生能源。
+
+与此同时，亚太经合组织（APEC）采取灵活的方式，尊重各经济体在条件和发展水平上的差异，并强调“先立后破”原则，即先建设新能源，再逐步替代传统能源。事实上，尽管国际气候合作仍存在诸多分歧，经济动力和能源自主需求仍在推动可再生能源向前发展。
+
+关键在于各国必须将决心转化为行动：统筹投资电网和储能技术，破除融资障碍，加强技术转让，扩大跨境能源互联互通。尤其要确保民众和企业能够以合理的成本获得清洁能源，避免转型进程加剧不平等。
+
+为将挑战转化为增长动力，亚太各国正着力提升自主掌握技术的能力，保障能源稳定供应，创造新的经济价值。这已不再是一道选择题，而是正在成为地区各国巩固能源安全、在未来绿色经济中确立自身地位的战略要求。（完）
+
+標籤：可再生能源、转型、石油、液化天然气、'可再生能源、液化天然气'
+
+
+---
+### 富国岛：2027年APEC领导人会议周举办地【图表新闻】
+
+*2026-12-28 08:12｜更新：2026-12-28 09:56｜Nhan Dan Online*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75"></div>
+
+2026年12月28日星期一 08:12
+
+越南选择富国岛作为2027年APEC领导人会议周举办地。富国岛自然风光壮丽，是一个正在崛起的旅游中心，力争发展成为创新、旅游和服务中心。越南希望向国际友人展示充满活力、富有吸引力的富国岛形象，将其打造成为集旅游、体验和创新于一体的目的地，展现国家在新时代的蓬勃发展。
+
+標籤：富国岛、2027年APEC、旅游中心、'富国岛、旅游中心'
+
+
+---
 ### 赓续湄澜合作之流
 
 *2026-12-27 21:48｜更新：2026-12-27 22:58｜Nhan Dan Online*
@@ -8,7 +56,7 @@
 
 此访有助于落实越共十四大确定的对外路线，传播越南作为积极、主动并为湄澜合作作出实质性贡献的成员国形象，发挥越南在湄澜合作中的核心作用，推动合作走深走实、取得实效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW1jN2hAHEYl2o7n9j93sP37f8MBYn4kLqCpzy0hbR_mu%2F1-6767.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW1jN2hAHEYl2o7n9j93sP37f8MBYn4kLqCpzy0hbR_mu/1-6767.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 越南政府总理黎明兴。（图片来源：越通社）
 
@@ -18,7 +66,7 @@
 
 湄澜合作秉持协商一致、平等、协调配合、互利以及尊重《联合国宪章》和国际法等基本原则，不断发展并取得诸多成就，为各国人民带来实实在在的利益。湄澜合作专项基金于2017年设立，旨在支持各成员国在落实湄澜合作行动计划过程中实施的中小型项目。迄今为止，中国已向该基金出资3亿美元，基金已为各国近1000个项目提供资金支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWycMao0f7EOo6y-0YabsFlhegwcJimUq1dyCCZ8PxUGZ%2F2-628.jpg.avif&q=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWycMao0f7EOo6y-0YabsFlhegwcJimUq1dyCCZ8PxUGZ/2-628.jpg.avif"></div>
 
 （七）司法和执法合作（2025年新增）。
 
@@ -26,7 +74,7 @@
 
 2026年，越南主办第二届湄澜水资源合作部长级会议，主题为“促进全流域合作，迈向湄公河—澜沧江流域水资源可持续发展”。会议期间举行了《关于共享湄公河—澜沧江流域水文信息的谅解备忘录》签署仪式，各方同意共享24个重点水文站的实时信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW5Xfuw7s0zV4tYqQ9ROqRtwAVgyZUzLOG4OqP72GHkzp%2F3-2048.jpg.avif&q=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW5Xfuw7s0zV4tYqQ9ROqRtwAVgyZUzLOG4OqP72GHkzp/3-2048.jpg.avif"></div>
 
 2026年11月19日，第二届湄澜水资源合作部长级会议在河内举行。（图片来源：越南政府电子报）
 
@@ -34,13 +82,13 @@
 
 此次会议将开启合作新阶段，目标是提升合作成效、提升区域联通水平、提升各成员国自强能力等迈入新的合作十年，越南希望巩固和发扬已有成果，同时创新合作思维和方式，推动合作重心从拓展领域切实转向提高质量、落实成效以及产出具体成果的能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW_U_dLhWX_bA_5k1ZKjbzwfUZC2kbuWazqdZRQDBH6K_%2F4-2358.jpg.avif&q=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW_U_dLhWX_bA_5k1ZKjbzwfUZC2kbuWazqdZRQDBH6K_/4-2358.jpg.avif"></div>
 
 2026年11月4日，越共中央政治局委员、外交部长黎怀忠在中国北京举行的湄澜合作第十一次外长会上与各代表团团长合影。（图片来源：越通社）
 
 除具有多边意义外，黎明兴总理此次出访也有助于进一步加强越中关系。2026年以来，两国关系保持良好发展势头，并取得了积极进展。双方继续通过多种灵活形式开展高层交流与接触。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWwLvrHPSC16OPFiXF5vFJVEFU5PczmP3OoGdV12VLcXS%2F5-1872.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWwLvrHPSC16OPFiXF5vFJVEFU5PczmP3OoGdV12VLcXS/5-1872.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 2026年5月12日，黎明兴总理会见中华人民共和国驻越南特命全权大使何炜。（图片来源：越通社）
 
@@ -48,7 +96,7 @@
 
 双方在重点领域上的交流与合作持续开展，其中亮点包括首次举行外交-国防-公安部长级会议，第十届越中边境国防友好交流活动，以及第九次打击犯罪部长级会议。双方司法合作持续推进并不断深化，定期开展代表团互访，分享司法改革经验，开展干部培训和司法协助合作，共同打击跨国犯罪，并妥善处理两国民间交往、经贸和投资活动中产生的法律问题。地方合作十分活跃，务实性不断增强。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW6y1VFcNc5B-pytR6kHgpC7udBDzKEeYrbLGpmBdqpo0%2F6-1304.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW6y1VFcNc5B-pytR6kHgpC7udBDzKEeYrbLGpmBdqpo0/6-1304.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 2026年11月28日，越中（谅山）国际贸易旅游博览会开幕。（图片来源：越通社）
 
@@ -56,7 +104,7 @@
 
 有关旅游合作方面，2025年，越南接待中国游客528万人次，占入境外国游客总数的25%，中国位居越南客源市场首位。2026年前11个月，越南接待中国游客约482万人次，同比增长12.6%。双方本着加强多边协调与合作的精神，在多边机制框架内保持良好协调与合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW089PDQQnPgcs9uXihforh0OiViRFM8MFiMmr0jJdyay%2F7-6047.jpg.avif&q=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW089PDQQnPgcs9uXihforh0OiViRFM8MFiMmr0jJdyay/7-6047.jpg.avif"></div>
 
 2026年12月25日，嘉莱省在符吉机场迎接一架来自中国深圳的包机，机上载有185名国际游客。（图片来源：越通社）
 
@@ -64,7 +112,7 @@
 
 越南政府总理此次访华将有力推动两国共识和协议的落实，将其转化为具体工程项目和合作成果，让两国人民和企业从中获益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW4F5vWn2M_elOd_qoMP2iISlLQ1c--vuq7bhww21P6LV%2F8-9469.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW4F5vWn2M_elOd_qoMP2iISlLQ1c--vuq7bhww21P6LV/8-9469.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 2026年9月21日晚，由中国云南省代表团于2026年9月20日至22日在越南举办的2026越中中秋文艺晚会和“月照澜湄一江情”幸福云工坊中秋文明集市活动在剑湖剧院（河内），举行。（图片来源：越通社）
 
@@ -82,7 +130,7 @@
 
 *2026-12-27 21:43｜更新：2026-12-27 21:43｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV2FWQwNl34sedVX6hWu8HM5OsGs27mfHUiICoorYNBZpA%2F261227-tham-thi-vi.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV2FWQwNl34sedVX6hWu8HM5OsGs27mfHUiICoorYNBZpA/261227-tham-thi-vi.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 这是《中国简报》新闻信创办人兼主笔人、国际关系问题青年学者沈诗伟在接受越南《人民报》驻华记者专访，谈及澜湄合作机制建立10年来取得的成果以及越南在这一机制中的角色和作用时所强调的。
 
@@ -120,7 +168,7 @@
 
 应中华人民共和国国务院总理李强邀请，越南社会主义共和国政府总理黎明兴率领越南高级代表团，于12月27日至28日赴中国出席湄公河—澜沧江合作（以下简称“湄澜合作”）第五次领导人会议。这是黎明兴同志就任政府总理后首次出席湄澜合作领导人会议。借此机会，黎明兴总理将代表越南接任2027—2028年湄澜合作共同主席国，与中国共同主持这一机制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTSKWI-0wFZ9x6hHgiZLp6Ubc8FJgvd_IVxFEAVAKAMTw%2Fthutuong.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTSKWI-0wFZ9x6hHgiZLp6Ubc8FJgvd_IVxFEAVAKAMTw/thutuong.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 柬埔寨、老挝、缅甸、泰国、中国和越南六个成员国领导人将出席湄澜合作第五次领导人会议。此次会议意义重大，是回顾湄澜合作机制建立和发展10年历程、评估《五年行动计划（2023-2027）》落实情况，并就下一阶段战略方向和合作重点达成一致的契机。
 
@@ -148,75 +196,9 @@
 
 
 ---
-### 越南外交部要求加紧普及税收新政，助力侨胞安心回国
-
-*2026-12-27 21:42｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQv99J5HvD1SSCIcBDAHn4cnwpgp-5lfe3GL0O6uT_DgQ%2Fkieubao.jpg.webp&q=75"></div>
-
-据越南外交部消息，2026年12月25日，越南政府颁布了关于在执行税收管理法过程中实施特殊政策的第51/2026/NQ-CP号决议，旨在解决包括海外定居越南人在内的纳税人在未履行纳税义务导致的暂缓出境及税号办理手续方面面临的困难和障碍。
-
-根据政府总理黎明兴的指示，外交部已下发公函，要求越南各驻外代表机构加紧向当地越南人群体广泛普及该决议内容，帮助侨胞深入了解政策，安心回国探亲，特别是在即将到来的春节期间。
-
-外交部同时要求驻外代表机构在政策落实过程中主动掌握情况及侨胞反馈，及时向国内做出反映以便协调解决。
-
-政府及时颁布第51号决议，体现了越南党和国家在关心和保障包括海外越南人群体在内的民众权益方面的一贯主张和政策，坚持在政策制定和落实过程中将人民置于中心位置。
-
-越南外交部海外越南人国家委员会将继续与财政部税务局及相关部门密切配合，及时更新信息，协助侨胞解决新出现的困难和障碍。（完）
-
-標籤：越南外交部、税收新政、侨胞、安心回国、'越南外交部、安心回国'
-
-
----
-### 2026年越南经济十大经济新闻回顾
-
-*2026-12-27 21:41｜Nhan Dan Online*
-
-革新深化、基建提速、外资加码等，2026年越南经济有哪些不可错过的瞬间？越通社评选2026年十大经济新闻为读者快速复盘这一年的关键转折与亮眼成绩。
-
-1月19日至23日在首都河内举行的越共十四大共有1586名代表出席，大会选举产生了由200名同志组成的第十四届中央委员会，选举苏林同志为总书记。大会确立了新的增长模式以及体制、人力资源、基础设施三大战略突破；强调行动精神与决心，力争实现到2030年越南成为具有现代工业、中等偏上收入的发展中国家，展望到2045年成为高收入发达国家的目标。
-
-经济体释放的积极信号为实现GDP两位数增长目标奠定了坚实基础。工业生产指数（IIP）创2019—2026年期间最高增幅；进出口总额突破1.2万亿美元；注册外商直接投资（FDI）超过580亿美元，创17年来新高。按世界银行（WB）分类标准，越南正式迈入中等偏上收入国家行列。在全球经济仍面临诸多困难的背景下，这些成果更显意义重大。
-
-随着同奈市、广宁市和北宁市的设立，自9月20日起，越南共有9个中央直辖市。核心都市体系的发展，加上隆城机场（同奈市）、嘉平机场（北宁市）等重点基础设施项目，以及隆城特别经济区（同奈市）、云屯特区（广宁市）等的建设，有助于形成新的增长极，为6个经济社会区域释放辐射动能，并在新阶段重塑国家发展空间布局。
-
-四、越美签署结束互惠、公平与平衡贸易协定谈判联合声明
-
-越南时间12月15日凌晨，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普签署关于结束《越美互惠、公平与平衡贸易协定》内容谈判的联合声明。这是具有特别重要意义的里程碑，为双边合作奠定了稳定、长远的框架，兼顾双方正当利益并契合各自发展条件，为越美全面战略伙伴关系作出积极贡献。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWgZpy81ojGZDliD3KG6VrpwSvSqbfSUBzUiNfqtUWq0HHHlCfL68udt2w0URffSh1UCPQQ-N7vPHDnP71PWndTrsXQIvJ78e1PalngumoXZbnQeJtlXNqgH473bXX1psGaHIAuW3zd2sPZb2XvEELS_DiAMeP2_SaEM9YXhr940A%2Fvnanet-potal-10-su-kien-noi-bat-cua-viet-nam-nam-2026-do-binh-chon-su-kien-3tang-truong-gdp-cao-nhat-tu-truoc-den-nay.jpg.avif&q=75"></div><p align="center"><em>位于宁平省同文二号工业区的本田越南公司生产线上的熟练工人。（图片来源：越通社）</em></p>
-
-五、历时14年谈判 越南与欧洲自由贸易联盟自贸协定正式签署
-
-历时14年谈判的《越南—欧洲自由贸易联盟自由贸易协定》（VEFTA）10月18日在河内正式签署。这是越南与欧洲自由贸易联盟（EFTA）关系中的重要里程碑。VEFTA有望助力越南拓展多元化市场、深度融入全球价值链，并吸引来自欧洲的高质量资本、先进技术与治理经验。
-
-2026年，采用“一中心、双枢纽”模式的越南国际金融中心正式运营。其中，岘港国际金融中心于2026年1月9日揭牌启用，胡志明市国际金融中心于2026年2月11日正式亮相。两地正逐步完善体制机制与基础设施，吸引金融机构和投资者入驻。
-
-七、北南高速公路东线历时16年实现全线贯通
-
-2026年，全长2158公里、北起谅山南至金瓯的北南高速公路东线在历时16年建设后正式全线贯通，将各大经济中心、海港与机场串联起来，有效缓解1号国道通行压力。全国基础设施建设亦实现强劲跃升：胡志明市—隆城高速公路扩建工程基本完工；芹苴国际中转港、占湖—隆城高速公路、滨城—守添地铁线以及河内5条地铁线同步开工；北南高速铁路可行性研究报告编制标段顺利落定。
-
-八、出台多项机制 推动宁顺核电项目在停滞10年后重启
-
-3月30日，国会常委会颁布决议，补充、调整宁顺核电项目投资建设的若干特殊机制与政策；8月24日，国会通过决议，将宁顺核电项目拆分为独立项目，为加快征地拆迁和推进两座核电站投资筹备奠定基础。这些决策进一步推动了国会于2024年底批准重启该项目（自2016年暂停后）的各项工作，从而逐步落实越南核电发展目标。
-
-九、越南正式纳入富时全球股票指数系列新兴市场指数
-
-全球证券指数编制与管理机构富时罗素（FTSE Russell）发布并确认越南股市从前沿市场晋升为次级新兴市场的路线图，自2026年9月21日起正式生效。这一举措标志着越南正式纳入富时全球股票指数系列（FTSE GEIS）新兴市场指数，是具有里程碑意义的事件，体现了国际评级机构对越南证券市场改革进程、制度完善及运营能力提升的高度认可。
-
-10月16日，政府颁布第390/2026/NĐ-CP号法令，修订和补充黄金经营活动管理规定。其中明确，单日买卖黄金金额达500万越盾及以上的交易须强制采用非现金支付，同时取消珠宝首饰及工艺金制品的有条件经营行业规定等。这些举措有助于增强市场透明度、加强资金流监管并提升黄金市场管理效能。2026年，越南国内金价出现异常波动，一度突破每两1.9亿越南盾的历史高位，随后掉头大幅向下。（完）
-
-標籤：经济十大新闻、越南情况、'经济十大新闻、越南情况'
-
-
----
 ### 越南政府总理黎明兴会见中国广西壮族自治区党委书记陈刚
 
 *2026-12-27 17:39｜更新：2026-12-27 21:43｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhhDeauj9VX6N9HKL2XaGrV%2F1.jpg.webp&q=75"></div>
-
-2026年12月27日星期日 17:39
 
 12月27日，正在中国广西壮族自治区桂林市出席的湄澜合作第五次领导人会议的越南政府总理黎明兴会见了中共中央委员、广西壮族自治区党委书记陈刚。
 
@@ -544,25 +526,23 @@
 
 
 ---
-### 在白龙尾岛海域遇险的十名船员成功获救
+### 越南外交部要求加紧普及税收新政，助力侨胞安心回国
 
-*2026-12-27 20:45｜更新：2026-12-27 21:41｜Nhan Dan Online*
+*2026-12-27 21:42｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhLqOmRs9hQ2WgSZT8oQdKueuHUStDwkzTG5czZkeP95w%2Fcuu-ho-tau-ca.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQv99J5HvD1SSCIcBDAHn4cnwpgp-5lfe3GL0O6uT_DgQ/kieubao.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-据海防市边防部队指挥部消息，白龙尾边防哨所近日同有关职能部门配合，在白龙尾岛海域及时营救了一艘遇险渔船上的10名船员。
+据越南外交部消息，2026年12月25日，越南政府颁布了关于在执行税收管理法过程中实施特殊政策的第51/2026/NQ-CP号决议，旨在解决包括海外定居越南人在内的纳税人在未履行纳税义务导致的暂缓出境及税号办理手续方面面临的困难和障碍。
 
-据越通社报道，初步消息显示，12月26日7时30分许，由黎飞担任船长的ĐNa 90525-TS号渔船在白龙尾岛以西南方向约7海里的j海域作业时遇险。当时海上风浪达7至8级，船体船板破裂进水，面临沉没风险。船长随即发出求救信息，请求职能部门支援搜救。
+根据政府总理黎明兴的指示，外交部已下发公函，要求越南各驻外代表机构加紧向当地越南人群体广泛普及该决议内容，帮助侨胞深入了解政策，安心回国探亲，特别是在即将到来的春节期间。
 
-接到信息后，海防市边防部队迅速调集力量，通知附近海域作业渔船赶赴现场开展营救，同时与越南海军第一区、海警第一区及渔政部门协同开展救援工作。
+外交部同时要求驻外代表机构在政策落实过程中主动掌握情况及侨胞反馈，及时向国内做出反映以便协调解决。
 
-海军第一区司令部下令951号舰迅速前往事发海域组织搜救。与此同时，附近一艘岘港渔船也赶抵现场协助遇险渔船。
+政府及时颁布第51号决议，体现了越南党和国家在关心和保障包括海外越南人群体在内的民众权益方面的一贯主张和政策，坚持在政策制定和落实过程中将人民置于中心位置。
 
-受恶劣天气影响，接近遇险渔船难度较大。951号舰随即实施带缆拖带方案，将遇险渔船拖往安全区域。截至12月27日5时，951号舰成功将ĐNa 90525-TS号渔船拖至距白龙尾岛约3海里的港池口水域。
+越南外交部海外越南人国家委员会将继续与财政部税务局及相关部门密切配合，及时更新信息，协助侨胞解决新出现的困难和障碍。（完）
 
-随后，白龙尾边防哨所派出人员和船只接应，将渔船及10名船员安全拖带进岛。抵达后，有关职能部门协助开展抽水排涝、安全锚泊、核查受损情况以制定修复方案，并对船员提供协助。（完）
-
-標籤：越南、海防市、白龙尾岛、遇险、'越南、遇险'
+標籤：越南外交部、税收新政、侨胞、安心回国、'越南外交部、安心回国'
 
 
 ---
@@ -612,38 +592,6 @@
 
 
 ---
-### 续写友好合作新篇章
-
-*2026-12-26 23:56｜更新：2026-12-27 03:56｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGCgTJ9KtDTsyn1fke8Oa5ifwx4Cje8Wr0ZJFZzxcvOLGBlWKL4wFc6DrGXTZv_RAJ9chqZL6QYoD-6npO7tMrHIidFeU1aiX8dTF5LU7IFjoeNtf1c_cBycafKXJ0F2WUn-oJDRa8DENpxTrjPgc-6%2F1798224905331-7804174344200615546-g3407721013316432509-572ad5005e14c9aa223aa13d34f38cdb.jpg.webp&q=75"></div>
-
-成立10年来，湄公河—澜沧江合作机制（MLC，以下简称湄澜合作机制）稳步发展，逐步成为富有活力的次区域合作框架，在巩固睦邻友好关系、促进经济互联互通、增进民生福祉等方面发挥了积极作用。越南与其他成员国一道，积极参与机制建设，为推动实现区域共同发展愿景作出贡献。
-
-2016年，湄公河—澜沧江合作机制正式启动，由柬埔寨、老挝、缅甸、泰国、中国和越南等六个沿岸国家共同参与。本着发展优先、协商一致、平等、自愿、高效合作、互利共赢的原则，尊重《联合国宪章》和国际法，六国逐步将建设和平、繁荣、可持续发展的湄公河—澜沧江区域这一战略愿景付诸实践。
-
-为促进全面合作、维护次区域共同利益，近年来，各国重点围绕七大优先领域开展合作，包括：湄公河—澜沧江水资源管理、加强互联互通、加强生产能力建设、跨境经济合作、农业与减贫、创新以及司法与执法合作等。
-
-经过十年的建设与发展，湄公河—澜沧江合作机制已成为亚洲最具活力的次区域合作机制之一，在经济、安全和民间交往等领域取得了显著合作成果。越南外交部长黎怀忠在纪念湄澜合作机制成立十周年的文章中强调：“回顾湄公河—澜沧江合作取得的成果，令人难以置信的是短短十年间，六国通过共同努力，奠定了坚实的合作基础，取得了跨越式发展，使这一机制成为具有代表性的次区域合作机制。”
-
-通过建立常态化交流对话机制，各国关系日益密切，各领域合作不断深化。作为沿岸国家共同关注的重点问题，水资源合作取得实质性进展。各国持续共享水文数据，从而能够更加主动地防范和应对洪涝、干旱等灾害。在交通互联互通和物流领域，一系列跨境铁路、公路项目相继实施，为贸易往来、跨境合作和次区域经济一体化创造了有利条件。
-
-十年来，湄澜合作专项基金支持实施了约1000个项目，为改善民众生计、提高生活质量发挥了积极作用。民众生活发生的积极变化和取得的实际成效是衡量湄澜合作成果的重要标准。截至目前，越南已从湄澜合作专项基金争取到约1100万美元资金，用于支持越南各部委和地方实施的31个项目，重点涉及减贫、清洁用水、跨境合作和改善民众生计等领域。
-
-越南对湄澜合作机制作出的负责任贡献，突出体现在参与制定重要指导性文件，以及提出加强基础设施互联互通、物流和供应链建设，推动数字经济发展，深化湄澜合作机制与其他区域合作框架对接等建议。
-
-2026年，越南主办了第二届湄公河—澜沧江水资源合作部长级会议，主题为“促进全流域合作，迈向湄公河—澜沧江流域水资源可持续发展”。会议期间，各方举行了《关于共享湄公河—澜沧江流域水文信息的谅解备忘录》签署仪式，并一致同意共享24个重点水文站的实时水文信息。
-
-2026年12月在中国广西举行的湄公河—澜沧江合作第五次领导人会议具有重要意义，为各国共同回顾过去十年的合作历程、为湄澜合作机制注入新的合作动力提供了重要契机，并将以具体合作计划和项目以及相应资源为支撑。
-
-越南驻中国大使范清平表示，迈入下一个发展十年，湄澜合作机制各成员国既面临科学技术进步和世界经济转型带来的诸多机遇，也要应对气候变化、自然灾害和非传统安全挑战。越南将与各成员国密切配合，共同确定优先事项，制定并实施符合发展趋势、各国需求和共同利益的务实合作倡议。
-
-在六国过去十年共同取得的成果基础上，越南决心继续与湄澜合作机制各成员国携手努力，推动这一机制不断发展壮大，共同延续友谊、合作与共同繁荣的良好势头。面向新的发展阶段，越南外交部长黎怀忠强调，越南将继续为推动湄澜合作机制取得新进展作出积极贡献，朝着在次区域国家间构建和平、繁荣、可持续发展的命运共同体这一目标不断迈进。（完）
-
-標籤：湄公河、澜沧江、互联互通、发展愿景、'湄公河、发展愿景'
-
-
----
 ### 打造澜湄合作“金色样板” 拓展滇越合作发展新空间
 
 *2026-12-25 10:21｜Nhan Dan Online*
@@ -686,7 +634,7 @@
 
 应中国国务院总理李强的邀请，越南政府总理黎明兴即将来华出席澜湄合作第五次领导人会议，是其就任后首次访华，时机特殊、意义多重。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV0SOU4jxwyfiChxZboEGzRPAfAs546VNZBa0sRkecswDOU44HDQ0mFQW7f-qUrGm_8/261225-dai-su-truong-kien-quoc.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV0SOU4jxwyfiChxZboEGzRPAfAs546VNZBa0sRkecswDOU44HDQ0mFQW7f-qUrGm_8%2F261225-dai-su-truong-kien-quoc.jpg.webp&q=75"></div>
 
 这是中国察哈尔学会秘书长张建国大使在越南政府总理黎明兴即将来华出席澜湄合作第五次领导人会议前夕接受越南《人民报》驻华记者专访时所强调的。
 
@@ -728,7 +676,7 @@
 
 *2026-12-27 17:14｜更新：2026-12-27 21:42｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjArWDvg7s4nj0KMHJvGZd1hycjgRwH8k5bgFOBgXp3-eSMGaLZte0RVefd8OJHmF6sHg3x0IjjBNEBp52rGsXhHkO3i02eaoDnB-9VyY4dbg%2Fpotal-giao-luu-nghe-thuat-quang-ninh-quang-tay-nam-2026.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjArWDvg7s4nj0KMHJvGZd1hycjgRwH8k5bgFOBgXp3-eSMGaLZte0RVefd8OJHmF6sHg3x0IjjBNEBp52rGsXhHkO3i02eaoDnB-9VyY4dbg/potal-giao-luu-nghe-thuat-quang-ninh-quang-tay-nam-2026.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 应中华人民共和国国务院总理李强的邀请，越南社会主义共和国政府总理黎明兴于2026年12月27日至28日率领越南高级代表团赴中国广西桂林出席湄公河—澜沧江合作第五次领导人会议。
 
@@ -756,7 +704,7 @@
 
 越南税务局12月25日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026/NQ-CP号决议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi2r9LOxoOkUna5rWFqkZFwpCk1RNfCdzf9gd5gFU7d6Q%2Fxnc.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi2r9LOxoOkUna5rWFqkZFwpCk1RNfCdzf9gd5gFU7d6Q/xnc.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 据越通社报道，越南税务局25日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026/NQ-CP号决议。
 
@@ -779,6 +727,70 @@
 第51/2026/NQ-CP号决议自签署之日起生效。相关政策适用至2028年6月30日止，依据决议过渡性规定继续处理的情形除外。（完）
 
 標籤：越南、暂缓出境、税务局、'越南、税务局'
+
+
+---
+### 在白龙尾岛海域遇险的十名船员成功获救
+
+*2026-12-27 20:45｜更新：2026-12-27 21:41｜Nhan Dan Online*
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhLqOmRs9hQ2WgSZT8oQdKueuHUStDwkzTG5czZkeP95w/cuu-ho-tau-ca.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+据海防市边防部队指挥部消息，白龙尾边防哨所近日同有关职能部门配合，在白龙尾岛海域及时营救了一艘遇险渔船上的10名船员。
+
+据越通社报道，初步消息显示，12月26日7时30分许，由黎飞担任船长的ĐNa 90525-TS号渔船在白龙尾岛以西南方向约7海里的j海域作业时遇险。当时海上风浪达7至8级，船体船板破裂进水，面临沉没风险。船长随即发出求救信息，请求职能部门支援搜救。
+
+接到信息后，海防市边防部队迅速调集力量，通知附近海域作业渔船赶赴现场开展营救，同时与越南海军第一区、海警第一区及渔政部门协同开展救援工作。
+
+海军第一区司令部下令951号舰迅速前往事发海域组织搜救。与此同时，附近一艘岘港渔船也赶抵现场协助遇险渔船。
+
+受恶劣天气影响，接近遇险渔船难度较大。951号舰随即实施带缆拖带方案，将遇险渔船拖往安全区域。截至12月27日5时，951号舰成功将ĐNa 90525-TS号渔船拖至距白龙尾岛约3海里的港池口水域。
+
+随后，白龙尾边防哨所派出人员和船只接应，将渔船及10名船员安全拖带进岛。抵达后，有关职能部门协助开展抽水排涝、安全锚泊、核查受损情况以制定修复方案，并对船员提供协助。（完）
+
+標籤：越南、海防市、白龙尾岛、遇险、'越南、遇险'
+
+
+---
+### 2026年越南经济十大经济新闻回顾
+
+*2026-12-27 21:41｜Nhan Dan Online*
+
+革新深化、基建提速、外资加码等，2026年越南经济有哪些不可错过的瞬间？越通社评选2026年十大经济新闻为读者快速复盘这一年的关键转折与亮眼成绩。
+
+1月19日至23日在首都河内举行的越共十四大共有1586名代表出席，大会选举产生了由200名同志组成的第十四届中央委员会，选举苏林同志为总书记。大会确立了新的增长模式以及体制、人力资源、基础设施三大战略突破；强调行动精神与决心，力争实现到2030年越南成为具有现代工业、中等偏上收入的发展中国家，展望到2045年成为高收入发达国家的目标。
+
+经济体释放的积极信号为实现GDP两位数增长目标奠定了坚实基础。工业生产指数（IIP）创2019—2026年期间最高增幅；进出口总额突破1.2万亿美元；注册外商直接投资（FDI）超过580亿美元，创17年来新高。按世界银行（WB）分类标准，越南正式迈入中等偏上收入国家行列。在全球经济仍面临诸多困难的背景下，这些成果更显意义重大。
+
+随着同奈市、广宁市和北宁市的设立，自9月20日起，越南共有9个中央直辖市。核心都市体系的发展，加上隆城机场（同奈市）、嘉平机场（北宁市）等重点基础设施项目，以及隆城特别经济区（同奈市）、云屯特区（广宁市）等的建设，有助于形成新的增长极，为6个经济社会区域释放辐射动能，并在新阶段重塑国家发展空间布局。
+
+四、越美签署结束互惠、公平与平衡贸易协定谈判联合声明
+
+越南时间12月15日凌晨，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普签署关于结束《越美互惠、公平与平衡贸易协定》内容谈判的联合声明。这是具有特别重要意义的里程碑，为双边合作奠定了稳定、长远的框架，兼顾双方正当利益并契合各自发展条件，为越美全面战略伙伴关系作出积极贡献。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWgZpy81ojGZDliD3KG6VrpwSvSqbfSUBzUiNfqtUWq0HHHlCfL68udt2w0URffSh1UCPQQ-N7vPHDnP71PWndTrsXQIvJ78e1PalngumoXZbnQeJtlXNqgH473bXX1psGaHIAuW3zd2sPZb2XvEELS_DiAMeP2_SaEM9YXhr940A/vnanet-potal-10-su-kien-noi-bat-cua-viet-nam-nam-2026-do-binh-chon-su-kien-3tang-truong-gdp-cao-nhat-tu-truoc-den-nay.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>位于宁平省同文二号工业区的本田越南公司生产线上的熟练工人。（图片来源：越通社）</em></p>
+
+五、历时14年谈判 越南与欧洲自由贸易联盟自贸协定正式签署
+
+历时14年谈判的《越南—欧洲自由贸易联盟自由贸易协定》（VEFTA）10月18日在河内正式签署。这是越南与欧洲自由贸易联盟（EFTA）关系中的重要里程碑。VEFTA有望助力越南拓展多元化市场、深度融入全球价值链，并吸引来自欧洲的高质量资本、先进技术与治理经验。
+
+2026年，采用“一中心、双枢纽”模式的越南国际金融中心正式运营。其中，岘港国际金融中心于2026年1月9日揭牌启用，胡志明市国际金融中心于2026年2月11日正式亮相。两地正逐步完善体制机制与基础设施，吸引金融机构和投资者入驻。
+
+七、北南高速公路东线历时16年实现全线贯通
+
+2026年，全长2158公里、北起谅山南至金瓯的北南高速公路东线在历时16年建设后正式全线贯通，将各大经济中心、海港与机场串联起来，有效缓解1号国道通行压力。全国基础设施建设亦实现强劲跃升：胡志明市—隆城高速公路扩建工程基本完工；芹苴国际中转港、占湖—隆城高速公路、滨城—守添地铁线以及河内5条地铁线同步开工；北南高速铁路可行性研究报告编制标段顺利落定。
+
+八、出台多项机制 推动宁顺核电项目在停滞10年后重启
+
+3月30日，国会常委会颁布决议，补充、调整宁顺核电项目投资建设的若干特殊机制与政策；8月24日，国会通过决议，将宁顺核电项目拆分为独立项目，为加快征地拆迁和推进两座核电站投资筹备奠定基础。这些决策进一步推动了国会于2024年底批准重启该项目（自2016年暂停后）的各项工作，从而逐步落实越南核电发展目标。
+
+九、越南正式纳入富时全球股票指数系列新兴市场指数
+
+全球证券指数编制与管理机构富时罗素（FTSE Russell）发布并确认越南股市从前沿市场晋升为次级新兴市场的路线图，自2026年9月21日起正式生效。这一举措标志着越南正式纳入富时全球股票指数系列（FTSE GEIS）新兴市场指数，是具有里程碑意义的事件，体现了国际评级机构对越南证券市场改革进程、制度完善及运营能力提升的高度认可。
+
+10月16日，政府颁布第390/2026/NĐ-CP号法令，修订和补充黄金经营活动管理规定。其中明确，单日买卖黄金金额达500万越盾及以上的交易须强制采用非现金支付，同时取消珠宝首饰及工艺金制品的有条件经营行业规定等。这些举措有助于增强市场透明度、加强资金流监管并提升黄金市场管理效能。2026年，越南国内金价出现异常波动，一度突破每两1.9亿越南盾的历史高位，随后掉头大幅向下。（完）
+
+標籤：经济十大新闻、越南情况、'经济十大新闻、越南情况'
 
 
 ---
@@ -832,7 +844,7 @@
 
 通过此次考察，旅游企业有机会与昆岛当地有关单位就旅游线路、各景点停留时间及团队组织方式进行交流，从而根据不同游客群体的特点，制定结合生态体验的寻根之旅项目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyURvH0e-GhCbQUGCCx8iHdJlHQm4Gj1Dm6RKVL1pfjtnA%2Fvnanet-vung-tau.jpg.avif&q=75"></div><p align="center"><em>在胡志明市头顿坊三胜塔广场区域，水上体育活动精彩纷呈。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyURvH0e-GhCbQUGCCx8iHdJlHQm4Gj1Dm6RKVL1pfjtnA/vnanet-vung-tau.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>在胡志明市头顿坊三胜塔广场区域，水上体育活动精彩纷呈。（图片来源：越通社）</em></p>
 
 2026年12月，头顿坊举办了一系列活动，包括艺术表演、文化体验、传统手工艺村体验、地方美食展示和旅游产品推介。胡志明市旅游部门与当地政府组织这一系列活动，旨在为民众和游客提供丰富多样的休闲、娱乐和体验空间，同时宣传头顿坊乃至胡志明市的形象和旅游产品。
 
@@ -962,7 +974,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-12-26 15:08｜更新：2026-12-26 22:08｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHZ2jq5f74O2c2pPTVHQ4bD%2Fa2.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHZ2jq5f74O2c2pPTVHQ4bD/a2.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 12月26日上午，越南政府总理黎明兴在河内出席建设部2026年工作总结暨2027年工作任务部署会议，要求重点发展战略性交通基础设施和现代物流体系，加快推进重点项目建设，强化区域和国际互联互通，提升国家竞争力，为经济增长注入新动力。
 
@@ -998,7 +1010,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 十年来，湄公河－澜沧江合作成为连接六国的重要纽带。出席第五次湄澜合作领导人会议，越南将以创始成员国的责任担当，与各方携手开启务实、可持续、以人民为中心的合作新“金色十年”，推动越中关系取得更多务实成果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTofUEYw47s5cM8N2tcv6002J_qCQ0WvAxDacU64z4HPug%2Fimg.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTofUEYw47s5cM8N2tcv6002J_qCQ0WvAxDacU64z4HPug/img.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 应中国国务院总理李强邀请，越南政府总理黎明兴将于2026年12月27日至28日率领越南高级代表团赴广西桂林出席第五次湄公河－澜沧江合作（湄澜合作）领导人会议。这是黎明兴总理首次出席湄澜合作领导人会议，也是他首次以政府总理身份访华。
 
@@ -1180,7 +1192,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 12月26日上午，越南政府总理黎明兴在河内市出席建设部2026年工作总结暨2027年任务部署会议。越共中央政治局委员、政府常务副总理范嘉足以及中央各行业部委领导代表一同出席会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzHPkdQmRMDKnvUYQc-7NdDg8eKr6K7lRydr-oIBZ48mpBAFXmXBG8dAqKEY5oDRzJQ%2F2026-12-25tbt1.png.avif&q=75"></div><p align="center"><em>苏林总书记、国家主席在会上发表指导性讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzHPkdQmRMDKnvUYQc-7NdDg8eKr6K7lRydr-oIBZ48mpBAFXmXBG8dAqKEY5oDRzJQ/2026-12-25tbt1.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>苏林总书记、国家主席在会上发表指导性讲话。</em></p>
 
 越共中央总书记、国家主席苏林主持越共中央对外与融入国际指导委员会2026年工作总结会议【组图】
 
@@ -1194,23 +1206,23 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 12月26日上午，越南国会主席陈青敏在胡志明市统一会堂出席马山（Masan）集团股份公司成立30周年纪念活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiaF5MzGxSqx7yVrpMlsT8-Y%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan.jpg.avif&q=75"></div><p align="center"><em>越南国会主席陈青敏出席马山集团股份公司成立30周年纪念仪式【组图】 ảnh 1</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiaF5MzGxSqx7yVrpMlsT8-Y/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏出席马山集团股份公司成立30周年纪念仪式【组图】 ảnh 1</em></p>
 
 国会主席陈青敏出席马山集团股份公司成立30周年纪念仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kic2XYXap3hZus-UwAJQOVgikKTVE18J3N_2B3mAVTt3p%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-5371.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kic2XYXap3hZus-UwAJQOVgikKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-5371.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiVnQM07Huggcomm8o4dq5TukKTVE18J3N_2B3mAVTt3p%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-2426.jpg.avif&q=75"></div><p align="center"><em>国会主席陈青敏在纪念仪式上发表讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiVnQM07Huggcomm8o4dq5TukKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-2426.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会主席陈青敏在纪念仪式上发表讲话。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiSxfSQXN1s95beiUkLuOW3OkKTVE18J3N_2B3mAVTt3p%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-6187.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiSxfSQXN1s95beiUkLuOW3OkKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-6187.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 国会主席陈青敏向马山集团股份公司授予国家主席一级劳动勋章。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiSQ9fDVq0Yunp95pAJElJr0%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-728.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiSQ9fDVq0Yunp95pAJElJr0/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-728.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiXiP7HsfEAjKKHBYJzQfUiekKTVE18J3N_2B3mAVTt3p%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-9228.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiXiP7HsfEAjKKHBYJzQfUiekKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-9228.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kide0CzypTGYGB9k7h6FIY0akKTVE18J3N_2B3mAVTt3p%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-1132.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kide0CzypTGYGB9k7h6FIY0akKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-1132.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 政府副总理胡国勇向两名表现突出的个人颁发政府总理奖状。
 
@@ -1224,7 +1236,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 在广宁市平溪坊仙游山的清静空间中，琼林寺庙会成为一项独具特色的精神文化活动，每逢初春吸引众多僧尼、佛教信徒及四方游客前来参加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zJrWne0tRwrHfyjpb6VDtjVT7rejrsDlbH-Qv4OWOKSYaBzkBNK7_iWgvHGApiGF_g%2F720.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zJrWne0tRwrHfyjpb6VDtjVT7rejrsDlbH-Qv4OWOKSYaBzkBNK7_iWgvHGApiGF_g/720.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 这座古寺坐落在东潮陈区域朝历史遗迹群里，与竹林禅派的辉煌印记紧密相连。曾被誉为“第一名胜古迹”的琼林寺在煤炭之乡民众的精神生活中有着特殊地位。琼林寺庙会不仅是弘扬历史价值、缅怀先烈丰功伟绩的一系列庄严信仰仪式，而且成为一个生动的文化交流空间，充分展现东潮区域的浓厚传统文化。
 
@@ -1537,53 +1549,3 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 从当年的全国抗战号召到威震四方的寻于大捷，西南部地区军民所形成的感召力和豪迈气势表明：党心与民心相融合时，人民战争的力量能够战胜一切历史风暴，走向全面胜利。（完）
 
 標籤：寻于、西南部、全国抗战、法国殖民者、'寻于、法国殖民者'
-
-
----
-### 1946年底身处两极格局漩涡中的越南
-
-*2026-12-18 23:59｜Nhan Dan Online*
-
-从1946年底世界地缘政治的视角重新审视越南共产党和胡志明主席发动全国抗战的决定，更能深刻认识到，面对第二次世界大战后国际秩序的剧烈变动，越南革命展现出了坚定的独立自主精神和敏锐的战略思维。
-
-1946年底，世界大战结束后，国际政治格局发生深刻变化。苏联、美国和英国三大国在雅尔塔会议（1945年2月）和波茨坦会议（1945年7月）上达成的协议，勾勒出以划分势力范围为基础的世界新秩序。然而，到了1946年下半年，反法西斯同盟迅速瓦解，取而代之的是苏联和美国两大超级大国之间的对抗加剧。
-
-在欧洲，1946年3月5日，英国前首相温斯顿·丘吉尔在美国富尔顿发表“铁幕演说”，此后东西方分裂的态势日益明显。在当时的全球地缘政治棋局中，各大国的首要任务是战后经济重建和巩固在欧洲的势力范围。东南亚地区，特别是印度支那，当时尚未成为大国地缘政治博弈的焦点，由此形成了某种“权力真空”，为旧殖民主义势力谋求卷土重来提供了可乘之机。
-
-大国的地缘政治考量及其对法国殖民主义势力的妥协
-
-1946年底，西方大国态度的转变，使越南民主共和国捍卫国家独立的斗争面临极为不利的局面。
-
-摆脱德国法西斯的占领后，法国经济遭受重创，政局持续动荡，仅1946年就更换了四任总理。对于巴黎当局而言，重新夺回原有的殖民地体系，尤其是资源丰富的印度支那，被视为恢复经济和重振国际大国地位的关键。在法国国内，殖民主义主战派日益占据上风，直接破坏了枫丹白露会议（1946年7月至9月）后的和平谈判努力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKJzaGcHqw9hwd3ECYTz6rz5bl8z-NQ__sX6PM5YQThBl%2F1812kahngchien2.jpg.avif&q=75"></div>
-
-1946年7月6日，在法国举行的枫丹白露会议开幕式全景。（图片来源：越南国家档案中心）
-
-美国尽管曾在《大西洋宪章》中宣称支持各民族的自决权，但到1946年底，面对欧洲和亚洲共产主义运动的不断壮大，美国总统哈里·杜鲁门领导的政府开始调整战略。华盛顿需要一个稳定的法国，以此制衡苏联、遏制苏联在西欧影响力的扩大，因此，美国逐步向法国作出让步，并通过欧洲重建贷款等方式，为法国重新侵占印度支那提供所需的资金和武器支持。
-
-与此同时，英国和中华民国政府的妥协使越南进一步陷入不利境地。此前，进入北纬16度线以南地区解除日军武装的2万名英军，为法国军队于1945年9月23日发动武装进攻、重新侵占越南南方打开了道路。在越南北部，根据1946年2月28日在重庆签署的《中法协定》，蒋介石政府同意将约20万军队撤回国内，以集中兵力投入与中国共产党的内战，并正式将接替其在越南北部解除日军武装的权力移交给法国远征军。
-
-在这一风云变幻的国际背景下，新生的越南民主共和国在外交上陷入孤立境地。截至1946年底，世界上尚无任何国家同越南正式建立外交关系。
-
-作为世界社会主义阵营的重要力量，苏联正集中力量克服卫国战争造成的严重后果。同时在欧洲承受来自西方的巨大压力，因此尚无法将其影响力直接延伸至印度支那。在亚洲，尽管印度、印度尼西亚和缅甸等国的民族解放运动日益高涨，但这些国家仍在为争取自身独立而艰苦奋斗，尚无足够的资源相互支持。
-
-法国殖民主义者充分利用越南在外交上被孤立的处境，并依据1946年3月6日签署的《初步协定》，向越南北部派遣1.5万名正规军，随后不断增兵至数万人，并逐步控制各战略要地。尽管越南通过1946年9月14日签署的《临时协定》充分表达了维护和平的诚意，法国殖民主义者却公然背信弃约：于1946年11月攻占海防和谅山，12月17日在河内行奔街—安宁街制造血腥惨案，并于12月18日发出最后通牒，要求解散自卫武装力量，企图夺取首都控制权。
-
-在深刻研判世界局势和敌人阴谋的基础上，1946年12月12日，党中央常委会发布《全民抗战》指示，深刻揭示法国殖民主义者的反动本质，确立全民抗战、全面抗战、持久抗战和自力更生的抗战方针。该文件还明确指出，在遭受围困的形势下，应坚持的对外方针是紧密团结全国人民，同柬埔寨、老挝团结一致，同世界各爱好和平的民族友好相处，并联合法国人民共同反对法国殖民主义反动势力。
-
-自力更生、自强不息的精神及其在国际舞台上的反响
-
-从1946年底极为严峻的国际形势来看，越共中央和胡志明主席发动全国抗战的决定，体现了超越时代的战略眼光和坚定的政治定力。当法国殖民主义者彻底关闭了通往和平的大门，越南已无法寄希望于外部干预之时，越南选择了依靠全民族大团结的力量、自主决定自身命运的道路。1946年12月19日晚，胡志明主席发表《全国抗战号召书》，道出了不朽的真理：“我们希望和平，就必须作出让步。但是，我们越是让步，法国殖民主义者就越是得寸进尺，因为他们决心再次侵占我们的国家！不！我们宁可牺牲一切，也决不肯亡国，决不肯做奴隶。”
-
-1946年12月19日20时03分，河内打响了抗战的第一枪。此后，越南军民为保卫首都进行了长达60个昼夜的顽强战斗，初步粉碎了法国殖民主义者“速战速决”的战略，同时在当时的国际媒体和舆论界引起了强烈反响。早在1946年底，法国《人道报》（L'Humanité）等进步报刊以及美联社（AP）、《纽约时报》等西方媒体，就不得不接连报道越南军民面对一支装备先进武器的职业远征军所展现出的超乎想象的激烈抵抗。正是这一顽强战斗的实践，迫使世界认识到，越南是一个不可征服的独立实体，从而逐步打破被围困和孤立的局面，进而于1950年初获得中国、苏联及各人民民主国家的正式外交承认。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKJzaGcHqw9hwd3ECYTz6rz5iRjP_po2cHEMd6ivYThAE%2F1812khangchien3.jpg.avif&q=75"></div>
-
-法国及其他西方国家报刊对1946年底越南军民战斗情况的报道。（资料图片）
-
-八十年后的今天，回望历史，1946年底国际形势所带来的历史启示至今仍具有深刻的现实意义。当今世界正经历大国间激烈的战略竞争和难以预料的地缘政治变动，越南坚定奉行独立、自主、和平、友好、合作与发展的对外路线，推动国际关系多边化、多样化。
-
-1946年冬天的历史证明了一个永恒不变的真理：唯有强大的内生力量和坚定的独立自主精神，才能使国家在时代的各种风浪中屹立不倒，将国际形势带来的挑战转化为奋发向上的动力，从早从远牢牢捍卫祖国。（完）
-
-標籤：越南、世界地缘政治、第二次世界大战、'越南、第二次世界大战'

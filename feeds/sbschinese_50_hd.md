@@ -66,35 +66,35 @@ Cherrie 航空公司行政總裁梅伊 (David May) 今年 10 月表示，公司�
 
 
 ---
-### 【NDIS反詐騙】今年九宗定罪案件判監 刑期合共逾36年
+### 【NDIS詐騙】今年九宗定罪案件判監 刑期合共逾36年
 
 *2026-12-28 11:36*
 
-聯邦政府加強打擊國家殘障保險計劃（NDIS）詐騙，並表示相關監管措施已帶來約25億元的節省及資源效益。
+聯邦政府加強打擊國家殘障保險計劃 (NDIS) 詐騙，並表示相關監管措施已帶來約 25 億元的節省及資源效益。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fe2%2F0d%2F310f79194192b3c84387d4ba77df%2F20260803194712076577-original.jpg&q=75"></div><p align="center"><em>NDIS STOCK</em></p>
 
-雪梨一名57歲女子因詐騙NDIS，被判囚七年半，創下同類案件最高刑期紀錄。 Source: AAP / JAMES ROSS/AAPIMAGE
+雪梨一名 57 歲女子因詐騙 NDIS 資金，被判囚七年半，創下同類案件最高刑期紀錄。 Source: AAP / JAMES ROSS/AAPIMAGE
 
 Published 28 December 2026 11:36 am
 
-Updated 1 hr ago, 11:39 am
+Updated 3 hrs ago, 11:39 am
 
-聯邦政府加強打擊國家殘障保險計劃（National Disability Insurance Scheme，NDIS）詐騙。政府公布的數據顯示，2026年十宗NDIS詐騙定罪案件中，有九宗判處監禁，刑期合共超過36年，另有七名被告已認罪，預計2027年判刑。
+聯邦政府加強打擊國家殘障保險計劃詐騙。政府公布的數據顯示，2026 年十宗 NDIS 欺詐定罪案件中，有九宗判處監禁，刑期合共超過 36 年，另有七名被告已認罪，預計 2027 年判刑。
 
-其中，雪梨一名57歲女子今年9月因詐騙NDIS被判囚七年半，創下同類案件最高刑期紀錄。今年12月，墨爾本亦有一名男子因NDIS詐騙被判囚三年，成為全年第九宗判監個案。
+其中，雪梨一名 57 歲女子今年 9 月因騙取 NDIS 資金被判囚七年半，創下同類案件最高刑期紀錄。今年 12 月，墨爾本亦有一名男子因 NDIS 詐騙被判囚三年，成為全年第九宗判監個案。
 
-政府成立的「詐騙融合專責小組」（Fraud Fusion Taskforce）已進入第四年運作，由國家殘疾保險署（NDIA）及 澳洲民政部（Services Australia）共同領導，集合25個政府機構，集中調查涉及國家殘障保險計劃的嚴重有組織罪案。
+政府成立的專責小組 Fraud Fusion Taskforce 已進入第四年運作，由國家殘障保險署 (National Disability Insurance Agency, NDIA) 及澳洲民政部 (Services Australia) 共同領導，集合 25 個政府機構，集中調查涉及國家殘障保險計劃的嚴重有組織罪案。
 
-今年執法部門在13宗國家殘障保險計劃詐騙調查中，執行超過40次搜查令，拘捕及起訴八人，涉及詐騙及洗黑錢罪行，並扣押總值540萬元的現金、黃金、白銀及其他貴重物品。法院亦向被定罪人士頒發總值290萬元的賠償令。
+今年執法部門在 13 宗國家殘障保險計劃詐騙調查中，執行超過 40 次搜查令，拘捕及起訴八人，涉及詐騙及洗黑錢罪行，並扣押總值 540 萬元的現金、黃金、白銀及其他貴重物品。法院亦向被定罪人士頒發總值 290 萬元的賠償令。
 
-此外，國家殘障保險計劃品質及保障委員會今年1月至11月期間，共發出277項禁止令，禁止個別人士或服務提供者繼續參與相關服務。國家殘障保險局同期亦評估約19,000宗涉及NDIS詐騙的舉報，當中超過八成已進一步跟進。
+此外，國家殘障保險計劃品質及保障委員會今年 1 月至 11 月期間，共發出 277 項禁制令，禁止個別人士或服務提供者繼續參與相關服務。國家殘障保險署同期亦評估約 19,000 宗涉及 NDIS 詐騙的舉報，當中超過八成已進一步跟進。
 
-政府表示，自2022年11月至今年9月底，國家殘障保險計劃的資金監管及審查措施，估計已節省約25億元的資源效益。
+政府表示，自 2022 年 11 月至今年 9 月底，國家殘障保險計劃的資金監管及審查措施，估計已節省約 25 億元的資源效益。
 
-當中約14億元來自阻止不符合規定的付款，另外11億元則是將原本可能流向不法人士的參加者資金，重新引導至合規的支援服務。
+當中約 14 億元來自阻止不符合規定的付款，另外 11 億元則是將原本可能流向不法人士的參加者資金，重新引導至合規的支援服務。
 
-目前，國家殘疾保險署已對每宗付款申請進行風險評估，每日審查超過70萬宗申索，以識別及阻止涉嫌詐騙或不符合規定的申請。
+目前，國家殘疾保險署已對每宗付款申請進行風險評估，每日審查超過 70 萬宗申索，以識別及阻止涉嫌詐騙或不符合規定的申請。
 
 政府表示，加強監管及打擊詐騙的目的，是防止不法人士利用國家殘障保險計劃牟利，確保計劃資金能夠用於真正有需要的殘疾人士，保障他們獲得日常生活及必要支援的權利。
 
@@ -112,7 +112,7 @@ Updated 1 hr ago, 11:39 am
 
 Published 27 December 2026 1:10 pm
 
-Updated 3 hrs ago, 9:59 am
+Updated 5 hrs ago, 9:59 am
 
 澳洲今個風季首個熱帶氣旋即將形成，預料將登陸沿岸地區，當局呼籲居民做好防範措施。
 
@@ -152,7 +152,7 @@ Updated 3 hrs ago, 9:59 am
 
 Published 27 December 2026 12:31 pm
 
-Updated 3 hrs ago, 10:13 am
+Updated 5 hrs ago, 10:13 am
 
 澳洲一名博士研究生可能發現至今最有力的暗星系 (Dark Galaxy) 候選天體之一。暗星系是一種神秘星系，據推測幾乎不含任何恆星。
 
@@ -280,7 +280,7 @@ Supré 於 1984 年在雪梨創立，澳洲全國各地設有數十間門市。�
 
 Published 27 December 2026 11:27 am
 
-Updated 3 hrs ago, 10:08 am
+Updated 5 hrs ago, 10:08 am
 
 芬蘭周五表示，兩日前在該國領空擊落的飛行物，「極有可能」是俄羅斯巡航導彈。這是俄烏戰事爆發以來，北歐及波羅的海地區首宗有報告同類攔截事件。
 
@@ -364,7 +364,7 @@ Updated 25 December 2026 11:07 pm
 
 生活成本持續高企，但一年一度「拆禮物日」減價優惠依然吸引不少人趁機購物。預計全國消費額將達到 16.4 億元，反映面對經濟壓力，市民仍希望把握折扣優惠，節省購物開支。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/9b/d5/dc338c9b401788b402b8c259c6b9/20241226159431440207-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Dense crowds of pedestrians fill a tree-lined city shopping street, with a large digital advertising screen displaying a black-and-white portrait of a man.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F9b%2Fd5%2Fdc338c9b401788b402b8c259c6b9%2F20241226159431440207-original.jpg&q=75"></div><p align="center"><em>Dense crowds of pedestrians fill a tree-lined city shopping street, with a large digital advertising screen displaying a black-and-white portrait of a man.</em></p>
 
 隨著零售商在「拆禮物日」推出大減價優惠，預計數以百萬計的澳洲民眾趁機外出購物。 Source: AAP / Stephen Saphore
 
@@ -630,7 +630,7 @@ Published 25 December 2026 6:00 pm
 
 新州道路事务部长卡特利表示，警方正在圣诞新年假期期间出动大批警力，以遏制危险驾驶行为。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/yourlanguage/public/drive.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>drink driving NSW</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fdrive.jpg&q=75"></div><p align="center"><em>drink driving NSW</em></p>
 
 Source: Pixabay
 
@@ -662,7 +662,7 @@ Published 26 December 2026 8:18 am
 
 澳洲近日多間企業受網絡攻擊事件，導致服務中斷，加上現金運送公司醞釀罷工，專家建議民眾預留一定數量實體現金。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/48/96/1aaef1244ab889aa5424fecfec27/gettyimages-827446462.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A stack of Australian one-dollar coins sits on an assortment of Australian banknotes.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F48%2F96%2F1aaef1244ab889aa5424fecfec27%2Fgettyimages-827446462.jpg&q=75"></div><p align="center"><em>A stack of Australian one-dollar coins sits on an assortment of Australian banknotes.</em></p>
 
 聖誕假期現金供應或受干擾，專家籲民眾預留現金。 Source: Getty / Bloomberg
 
@@ -722,7 +722,7 @@ Updated 21 December 2026 5:27 pm
 
 SBS 廣東話節目報道澳洲各大城市、中、港、台及全球新聞，並在各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
 
-<div align="center"><img src="https://i0.wp.com/videocdn-sbs.akamaized.net/u/video/SBS/managed/images/2025/06/16/2433461315812_06160406_image162505_full.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvideocdn-sbs.akamaized.net%2Fu%2Fvideo%2FSBS%2Fmanaged%2Fimages%2F2025%2F06%2F16%2F2433461315812_06160406_image162505_full.jpg&q=75"></div>
 
 31 December 2024 11:23 am
 
@@ -792,7 +792,7 @@ Published 24 December 2026 2:16 pm
 
 *2026-12-22 10:35｜Mikele Syron*
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/a8/6c/7bff793c405da369fa23b0abf656/gettyimages-2153792576.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A man on a wooden stepladder and a woman standing beside him smile as they hang a colorful paper chain across a room decorated with a Christmas tree and holiday garlands</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fa8%2F6c%2F7bff793c405da369fa23b0abf656%2Fgettyimages-2153792576.jpg&q=75"></div><p align="center"><em>A man on a wooden stepladder and a woman standing beside him smile as they hang a colorful paper chain across a room decorated with a Christmas tree and holiday garlands</em></p>
 
 急症室醫生提醒澳洲民眾，掛聖誕裝飾亦存在安全風險。 Source: Getty / SolStock
 
@@ -878,7 +878,7 @@ Published 22 December 2026 10:35 am
 
 聖誕節不少孩子會收到手機、平板電腦及遊戲裝置，澳洲聯邦警察 (AFP) 提醒家長，除了設定家長監護功能，亦要留意定位、私隱及網上聊天等潛在風險。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/yourlanguage/public/kids_w_phones_gettyimages-1216426532.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>kids w phones</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fkids_w_phones_gettyimages-1216426532.jpg&q=75"></div><p align="center"><em>kids w phones</em></p>
 
 網上遊戲及社交平台可能成為不法分子接觸兒童的途徑，家長應留意孩子的網上活動。 Source: Getty / Getty Images/Halfpoint Images
 
@@ -894,7 +894,7 @@ Updated 24 December 2026 2:50 pm
 
 大部份手機、平板電腦及遊戲機設有家長監護功能。家長可利用功能限制孩子瀏覽成人網站、設定應用程式及遊戲年齡限制，亦可啟用搜尋引擎的安全搜尋，以及 YouTube 限制觀看模式。此外，應關閉不必要的定位功能，避免孩子實際位置及行蹤資料外洩。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/40/1a/ccd41c4a43dab810feb6368bfd08/screenshot-2026-12-24-125304.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>AFP Commander Human Exploitation Jo Cameron</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F40%2F1a%2Fccd41c4a43dab810feb6368bfd08%2Fscreenshot-2026-12-24-125304.png&q=75"></div><p align="center"><em>AFP Commander Human Exploitation Jo Cameron</em></p>
 
 澳洲聯邦警察 (AFP) 呼籲家長，聖誕節為子女的新電子產品設定適當的網絡安全措施，減低兒童接觸網上誘騙的風險。 Credit: AFP
 
@@ -1366,7 +1366,7 @@ By Niv Sadrolodabaee
 
 「雪梨至荷巴特帆船大賽」(Sydney to Hobart Yacht Race) 今日舉行，風向轉變可能為賽事增添變數，令部份奪冠熱門船隊面臨嚴峻考驗。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/50/88/20997ecf4d04b3acd5f59bc4bafe/20261225114814648666-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A person wearing a transparent rain poncho holds a purple umbrella while photographing rough seas from a waterfront lookout under dark, stormy skies.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F50%2F88%2F20997ecf4d04b3acd5f59bc4bafe%2F20261225114814648666-original.jpg&q=75"></div><p align="center"><em>A person wearing a transparent rain poncho holds a purple umbrella while photographing rough seas from a waterfront lookout under dark, stormy skies.</em></p>
 
 雪梨剛經歷有紀錄以來，風勢最強勁的聖誕節。 Source: AAP / Christian Gillies
 
@@ -1550,7 +1550,7 @@ SBS 新聞獲一名高級消息人士透露，當局目前考慮多個出訪日�
 
 澳洲網絡攻擊潮持續，百貨公司 David Jones 及維珍澳洲航空成為最新受影響企業。全球多個機構接連遭黑客入侵，部份國家公共服務亦受影響。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/6a/c4/2af66cee45d29eeee4f9252a0dc5/gettyimages-509285998.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A Virgin Australia and Qantas jet on the tarmac at an airport.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F6a%2Fc4%2F2af66cee45d29eeee4f9252a0dc5%2Fgettyimages-509285998.jpg&q=75"></div><p align="center"><em>A Virgin Australia and Qantas jet on the tarmac at an airport.</em></p>
 
 全球網絡攻擊事件接連發生，科技及安全問題預料將成為二十國集團 (G20) 峰會的焦點。 Source: Getty / Brendon Thorne
 
@@ -1776,7 +1776,7 @@ Canstar 研究發現，家庭只要針對五項最大宗開支，嘗試轉換服
 
 聯邦政府於日前公布年中經濟及財政展望 (MYEFO) 報告，財政部文件確認政府早前預測，淨海外移民人數將由 2025-26 年度的 29 萬人，降至本財政年度的 24.5 萬人，而在 2027-28 年度移民人數會穩定在 22.5 萬人。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/fb/10/b7b284e348ad9ea09e74eb19a2d7/38f8bf64-142d-4fae-ac42-9ebd0c673a25.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Anthony Albanese slightly blurred as he speaks in front of a police logo. Immigration minister Tony Burke is in focus behind him.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Ffb%2F10%2Fb7b284e348ad9ea09e74eb19a2d7%2F38f8bf64-142d-4fae-ac42-9ebd0c673a25.jpg&q=75"></div><p align="center"><em>Anthony Albanese slightly blurred as he speaks in front of a police logo. Immigration minister Tony Burke is in focus behind him.</em></p>
 
 《年中經濟與財政展望》(MYEFO) 報告估計，本年度實施上調的簽證申請費用，將於五年內為政府額外帶來 53 億元的收益。 Source: AAP / Hilary Wardhaugh
 
@@ -1860,7 +1860,7 @@ Published 2 December 2026 7:28 pm
 
 本地旅行社 Flight Centre 表示，正對與第三方訂房供應商的網絡事故作出調查。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/d7/70/1d13f03c47aab66cb30017e3f839/20250826113526941460-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>People walk past the glass-fronted entrance of a Flight Centre travel agency, with illuminated signage and holiday advertisements visible inside the store.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd7%2F70%2F1d13f03c47aab66cb30017e3f839%2F20250826113526941460-original.jpg&q=75"></div><p align="center"><em>People walk past the glass-fronted entrance of a Flight Centre travel agency, with illuminated signage and holiday advertisements visible inside the store.</em></p>
 
 Flight Centre 是本地其中一間旅行社巨頭。 Source: AAP / Con Chronis
 
@@ -1890,7 +1890,7 @@ Flight Centre 表示，調查仍在進行，會聯絡受影響客戶。而已預
 
 內政部長博克 (Tony Bouke) 在業界施壓下，宣布背包客申請工作假期簽證新措施，表示自己一直願意就有關政策進行協商。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/34/12/b643d48b4a8dad2c9dca9136c2b7/burke-presser.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Tony Burke, wearing a grey suit, blue tie and white shirt, speaking outside a grey building. There is an Australian flag in the background.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F34%2F12%2Fb643d48b4a8dad2c9dca9136c2b7%2Fburke-presser.jpg&q=75"></div><p align="center"><em>Tony Burke, wearing a grey suit, blue tie and white shirt, speaking outside a grey building. There is an Australian flag in the background.</em></p>
 
 內政部長博克同意就原先收緊工作假期簽證作出讓步。 Source: AAP / Hilary Wardhaugh
 
@@ -1926,7 +1926,7 @@ Published 17 November 2026 1:00 pm
 
 Advance Diversity Services 將舉辦新移民資訊講座。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/yourlanguage/public/podcast_images/aged_pension.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Aged Pension</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fpodcast_images%2Faged_pension.jpg&q=75"></div><p align="center"><em>Aged Pension</em></p>
 
 講座將介紹申領養老金的手續、等待期、收入和資產測試、養老金金額是多少等。 Source: AAP
 
@@ -1974,7 +1974,7 @@ Credit: Celine Zhou
 
 Get the latest Australian news and information in 65 languages
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/ed/ec/c336addd4d5f8357d46de9fe9213/whatsapp-image-2026-10-12-at-7-34-09-pm.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>WhatsApp Image 2026-10-12 at 7.34.09 PM.jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fed%2Fec%2Fc336addd4d5f8357d46de9fe9213%2Fwhatsapp-image-2026-10-12-at-7-34-09-pm.jpeg&q=75"></div><p align="center"><em>WhatsApp Image 2026-10-12 at 7.34.09 PM.jpeg</em></p>
 
 維省新生會每年會舉辦一次【防患於未然 . 慢性疾病資訊日】活動。 Credit: Chinese Cancer and Chronic Illness Society of Victoria (CCCIS)
 
@@ -1988,7 +1988,7 @@ Presented by Aaron Wan
 
 參與者可以在本年的活動認識常見的慢性疾病，聆聽專業講者分享，費用全免。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/44/65/d7756e7240a192a960d51cc0bd6d/final-cccis-2026-chronic-illnesses-awareness-day-poster.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>final CCCIS 2026 Chronic Illnesses Awareness Day Poster.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F44%2F65%2Fd7756e7240a192a960d51cc0bd6d%2Ffinal-cccis-2026-chronic-illnesses-awareness-day-poster.jpg&q=75"></div><p align="center"><em>final CCCIS 2026 Chronic Illnesses Awareness Day Poster.jpg</em></p>
 
 【防患於未然 慢性疾病資訊日 2026】海報。 Credit: Chinese Cancer and Chronic Illness Society of Victoria (CCCIS)
 
@@ -1998,7 +1998,7 @@ Presented by Aaron Wan
 
 講者包括: Dr. (Larry) Hin Lai 黎獻醫生 — 胃癌知多啲 Dr. (William) Ka Wah Lee李家驊醫生 — 常見的甲狀腺問題
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/15/97/250f8f7644339f2cffea6c6d03d8/whatsapp-image-2026-10-12-at-7-40-40-pm.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>WhatsApp Image 2026-10-12 at 7.40.40 PM.jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F15%2F97%2F250f8f7644339f2cffea6c6d03d8%2Fwhatsapp-image-2026-10-12-at-7-40-40-pm.jpeg&q=75"></div><p align="center"><em>WhatsApp Image 2026-10-12 at 7.40.40 PM.jpeg</em></p>
 
 【防患於未然 . 慢性疾病資訊日】獲不少市民捧場。 Credit: Chinese Cancer and Chronic Illness Society of Victoria (CCCIS)
 
@@ -2016,7 +2016,7 @@ Presented by Aaron Wan
 
 新州當局向一名美容師發出公開警告，禁止提供任何美容治療及操作，指顧客或有感染愛滋病毒、乙型肝炎及丙型肝炎的風險。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/yourlanguage/public/podcast_images/cosmetic_surgery_cosmetic_surgery_._can_be_risky_business_aap.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Cosmetic surgery</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fpodcast_images%2Fcosmetic_surgery_cosmetic_surgery_._can_be_risky_business_aap.jpg&q=75"></div><p align="center"><em>Cosmetic surgery</em></p>
 
 當局就一名美容師無牌執業發出公開警告。 Source: AAP
 
@@ -2062,7 +2062,7 @@ Updated 8 October 2026 6:24 pm
 
 更生會 (CanRevive) 將舉辦多項活動，支援華裔癌症患者及家人。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/yourlanguage/public/podcast_images/cancer_1_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Cancer death</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fpodcast_images%2Fcancer_1_0.jpg&q=75"></div><p align="center"><em>Cancer death</em></p>
 
 更生會舉行「面對癌症」資訊講座。 Credit: Tech Explorist
 
@@ -2076,7 +2076,7 @@ Nelune 綜合癌症中心不但提供講座場地，更安排該中心內的多�
 
 以上活動費用全免，並備有茶點招待; 現場提供普通話/廣東話傳譯服務。參加者必須預先報名及登記，報名及查詢：
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/bd/da/37b817c8489e9b2874eec30fce28/c-20261007-living-with-cancer-nelune-2026-poster.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>C-20261007 Living with Cancer Nelune 2026 poster.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fbd%2Fda%2F37b817c8489e9b2874eec30fce28%2Fc-20261007-living-with-cancer-nelune-2026-poster.png&q=75"></div><p align="center"><em>C-20261007 Living with Cancer Nelune 2026 poster.png</em></p>
 
 更生會雪梨總會將於10月6日（星期二） 舉辦「肺癌支援小組——同行不孤單：春日綠道同行」，邀請肺癌患者、照顧者及家人走出戶外，一起享受悉尼春日的陽光與自然景色。
 
@@ -2088,7 +2088,7 @@ Nelune 綜合癌症中心不但提供講座場地，更安排該中心內的多�
 
 活動最後將安排野餐聚會，讓大家享受春日悠閒時光。野餐後，參加者可以選擇乘坐輕軌返回中央火車站，或由組員陪同繼續沿綠道步行，按自己的體力及需要參與。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/06/eb/33cf6eb94dc8a276945bdbebe92d/c-20261006-lung-support-group-outing-06-oct.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>C-20261006 Lung Support Group Outing 06 Oct.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F06%2Feb%2F33cf6eb94dc8a276945bdbebe92d%2Fc-20261006-lung-support-group-outing-06-oct.png&q=75"></div><p align="center"><em>C-20261006 Lung Support Group Outing 06 Oct.png</em></p>
 
 更生會誠意邀請肺癌患者、照顧者及家人參加，一起走出戶外，呼吸新鮮空氣，在春日陽光下放鬆身心。有時候，康復之路不一定是一個人走；有人同行、有人聆聽、有人分享，每一步都可以多一份支持與希望。
 
@@ -2098,7 +2098,7 @@ Nelune 綜合癌症中心不但提供講座場地，更安排該中心內的多�
 
 活動歡迎確診癌症兩年內的患者、照顧者及家人參加，費用全免。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/86/52/6d8ce0f34f6ea7ce28736ec651f9/southern-sydney-living-with-cancer-program-2026.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Southern Sydney - Living with Cancer Program 2026.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F86%2F52%2F6d8ce0f34f6ea7ce28736ec651f9%2Fsouthern-sydney-living-with-cancer-program-2026.jpg&q=75"></div><p align="center"><em>Southern Sydney - Living with Cancer Program 2026.jpg</em></p>
 
 參加者必須預先報名，名額有限，額滿即止。如欲了解更多活動詳情，歡迎聯絡更生會南雪梨服務中心。
 
@@ -2130,7 +2130,7 @@ Published 23 September 2026 5:36 pm
 
 Advance Diversity Services 舉辦入籍須知專題講座，協助新移民了解如何申請成為澳洲公民。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/yourlanguage/public/podcast_images/australian_citizenship_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Australian citizenship</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fpodcast_images%2Faustralian_citizenship_0.jpg&q=75"></div><p align="center"><em>Australian citizenship</em></p>
 
 雪梨南區 Advance Diversity Service 舉辦免費「入籍須知」講座。 Source: AAP
 
@@ -2160,7 +2160,7 @@ Suite 231 Level 3, Building 2, 7-11 The Avenue, Hurstville
 
 2026年天恩繽紛同樂日邀請雪梨華人一同品嚐美食、享受音樂、參與精彩活動，並結識更多新朋友。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/a5/d4/80d32cdc43cb99fd438bee381ee3/image001.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fa5%2Fd4%2F80d32cdc43cb99fd438bee381ee3%2Fimage001.jpg&q=75"></div>
 
 Published 1 September 2026 12:36 pm
 
@@ -2168,7 +2168,7 @@ Published 1 September 2026 12:36 pm
 
 🍢 美食雲集 ｜特色小吃攤位齊聚一堂，各式美味讓您大飽口福！ 🎈 兒童活動 ｜有趣的兒童活動，讓小朋友盡情放電，大人也能輕鬆投入歡樂時光。 🎶 音樂表演 ｜精彩音樂演出輪番登場，在輕鬆愉快的氛圍中與大家同樂。 🚐 神秘車輛限時打卡 ｜神秘車輛登場，記得帶上手機，限時打卡。 🤝 社區服務攤位 ｜了解各類社區資源及實用資訊，包括：新州消防廳、華人服務社、康恩關懷中心、NDIS服務。 ☕ 新朋友專享免費咖啡 ｜首次到訪天恩華人長老會的朋友，可免費獲贈香濃咖啡一杯！
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/a5/d4/80d32cdc43cb99fd438bee381ee3/image001.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fa5%2Fd4%2F80d32cdc43cb99fd438bee381ee3%2Fimage001.jpg&q=75"></div>
 
 📅 日期： 2026年9月5日（星期六） ⏰時間 ：上午10點半至下午2點半 📍 地點： 天恩華人長老會 GracePoint Chinese Presbyterian Church 🏠 地址： 36–40 James Street, Lidcombe, NSW 🚆 交通： 從 Lidcombe 火車站（Railway Street 出口）步行約 10 分鐘即可到達
 

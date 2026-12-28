@@ -1,3 +1,217 @@
+### CHAS蓝橙卡平价超市6%折扣 延至明年2月26日
+
+*2026-12-28 11:14｜8world*
+
+摘要：平价集团将社保援助计划（CHAS）蓝卡和橙卡持有者分别在每周四和周五享有的6%折扣优惠延长至明年2月26日，帮助符合条件的家庭在农历新年期间节省更多开支。
+
+乐龄人士、建国一代和立国一代卡持有者的每周折扣优惠也将延长至明年底，折扣介于2%至3%，每名顾客每天可享折扣的消费额以200元为限。
+
+在平价基金会的支持下，集团今年已为CHAS蓝卡和橙卡持有者节省超过1000万元，并通过冻结日常必需品价格、调低并维持部分鸡肉和鸡蛋产品售价，以及发放购物回扣券等措施，帮助国人减轻生活费负担。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fcustomer_showing_chas_orange_card_at_fairprice.jpg%3Fitok%3DZZ3c42GB&q=75"></div>
+
+社保援助计划橙卡持有者可继续在每逢星期五享有6%折扣。（图：平价集团）
+
+社保援助计划（CHAS）蓝卡和橙卡持有者可继续在平价超市享有6%的购物折扣，直到明年2月26日。
+
+平价集团今天（28日）发文告说，这项折扣优惠原定2027年1月1日结束，如今延长是为了让符合条件的家庭在农历新年期间节省更多开支。
+
+蓝卡和橙卡持有者可分别在每个星期四和星期五，享有双倍折扣，优惠是原有3%折扣的两倍。
+
+集团也将延长为年长者、建国一代和立国一代持卡人提供的每周折扣，直到明年底。
+
+根据计划，建国一代每逢星期一和星期三享有3%折扣；立国一代则可在每周三获得同样优惠。
+
+这些优惠适用于全岛平价超市、精品超市、霸级超市、平价网购平台，以及仁益药房。每名顾客每天可享折扣的消费额以200元为限。
+
+平价集团总裁韦朴（Vipul Chawla）说，随着农历新年临近，不少家庭开始准备年货和团圆饭，延长折扣优惠能帮助有需要的家庭节省购买年货和日常必需品的开支。
+
+在平价基金会的支持下，集团今年已为社保援助计划蓝卡和橙卡持有者节省超过1000万元。
+
+平价集团今年也推出多项措施，帮助国人减轻生活费负担，包括冻结多达500种日常必需品的价格、调低并维持部分鸡肉和鸡蛋产品的售价，以及推出六轮购物回扣券。
+
+標籤：平价、Fairprice、社保援助计划、建国一代、立国一代
+
+
+---
+### 涉嫌转移逾1亿6000万美元伺服器 超速国际今被控
+
+*2026-12-28 11:25｜8world*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_111955.png%3Fitok%3DBl42PCn0&q=75"></div>
+
+总部设在新加坡的云计算服务公司超速国际今天被控。（图：法新社/Taryn Ng）
+
+涉嫌同另一家公司串谋转移价值超过1亿6000万美元（约2亿800万新元）的伺服器，总部设在新加坡的云计算服务公司超速国际（Megaspeed International）今天（28日）被控上法庭，共面对两项抵触《贪污、贩毒和严重罪案（没收利益）法令》的控状。
+
+亚洲新闻台CNA报道，超速国际涉嫌同Aperia International Pte Ltd串谋，将576台伺服器非法转移给Superphi Pte Ltd。
+
+根据控状，这些伺服器属于Aperia International或Aperia Cloud Services (II)的犯罪收益，总值约1亿6184万美元。
+
+代表超速国际出庭的资深律师Sreenivasan Narayanan告诉法庭，公司在平安夜通过电邮收到传票，但当时并没有附上控状。
+
+律师要求将案件展延八个星期，以了解控状内容，并征询客户的指示。
+
+控方没有异议，法官批准律师的申请，案展明年2月22日再度过堂。
+
+若罪名成立，公司可被判罚款最高100万元，或相等于涉案犯罪收益两倍的金额，以较高者为准。
+
+根据警方文告，超速国际是我国当局针对涉及英伟达晶片案件展开调查以来，第七家被控上法庭的公司。
+
+警方表示案件复杂，涉及多个司法管辖区的多名个人和多家公司。
+
+至今共有五人和七家公司因涉及这起案件被控，警方的调查仍在进行中。
+
+超速国际是英伟达的前客户，早前被指涉及规避美国出口管制措施，将英伟达的先进晶片转运到中国。
+
+《8视界新闻网》早前报道，我国当局于去年2月对超速国际等多家公司展开调查。英伟达联合创办人黄仁勋同超速国际前高管，中国女商人黄乐的婚外情今年11月曝光后，案件再次引起国际关注。
+
+国务资政兼国家安全统筹部长及内政部长尚穆根早前接受亚洲新闻台CNA专访时透露，总检察署已找到可能对超速国际采取进一步行动的法律依据。
+
+财政部这个月21日也宣布委任调查员，调查超速国际和另外三家公司的事务。
+
+财政部指出，超速国际在2025财政年的营收和资产大幅增加，引发当局对公司及相关实体业务范围和规模的疑问。
+
+標籤：Megaspeed International、超速国际、国家法院、state court
+
+
+---
+### 日本教育部长因政治献金风波辞职 成高市内阁第二位离职部长
+
+*2026-12-28 11:16｜8world*
+
+摘要：日本教育部长关芳弘因政治献金筹款活动争议辞职，是高市早苗内阁第二位离职部长。
+
+关芳弘承认曾邀官僚出席其筹款宴会，并要求他们向付费出席的企业代表说明政策，引发批评。
+
+高市已接受辞呈，将任命前厚生劳动副部长高阶惠美子接任教育部长。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_111619.png%3Fitok%3Dxr9chD7P&q=75"></div><p align="center"><em>日本教育部长关芳弘。（图：路透社）</em></p>
+
+在日本，近几个月因为政治献金筹款活动备受批评的教育部长关芳弘（Yoshihiro Seki）辞职，成为首相高市早苗内阁第二位离职的部长。
+
+《共同社》报道，关芳弘到首相办公室同高市会面后告诉记者，高市已经接受他的辞呈。
+
+他也为事件对国会审议和国民造成困扰道歉，并表示，辞职是因为不希望对明年1月召集的例行国会的日程造成影响。
+
+报道说，高市将任命前厚生劳动副部长高阶惠美子接任教育部长。
+
+关芳弘较早前承认在2024年到今年之间，曾邀请官僚出席自身的政治献金筹款宴会，并要求他们向付钱出席宴会的企业代表说明政策，结果招来批评。
+
+自事件于10月份发酵以来，关芳弘在国会被在野党议员多次质询。当时，他虽然为事件道歉，但一直拒绝下台。
+
+標籤：政治献金、筹款活动、高市早苗、离职、resigns
+
+
+---
+### 兀兰关卡附近有巴士起火 出境一度需时超过2小时
+
+*2026-12-28 10:40｜8world*
+
+摘要：一辆巴士今天（28日）早上在武吉知马快速公路10B出口后、通往兀兰关卡的匝道上起火，导致三条车道中的一条受阻。
+
+截至早上10点半，从兀兰关卡前往新山预计需90至135分钟，移民与关卡局提醒出境旅客做好通关延误的准备。
+
+目前尚不清楚起火原因及是否有人受伤。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fwhatsapp_image_2026-12-28_at_10.52.08_am.jpeg%3Fitok%3DHYyemtOd&q=75"></div>
+
+兀兰关卡出境交通拥堵。（图：Checkpoint.sg）
+
+一辆巴士在通往兀兰关卡的匝道上起火，导致一条车道受阻，从兀兰关卡出境的旅客出行时间预计将延长。移民与关卡局今天（28日）早上9点20分在社交媒体平台Facebook发文说，一辆巴士在武吉知马快速公路10B出口后、通往兀兰关卡的匝道上起火。事故导致三条车道的其中一条受阻，无法通行。当局提醒准备从兀兰关卡出境的旅客做好准备，通关可能会延误，并吁请驾车人士留意当局在Facebook页面发布的最新消息。根据Checkpoing.sg应用程序的关卡交通情况画面显示，从兀兰前往新山的交通拥堵。截至早上约10点半，出境时间预计需要90到135分钟。而经过兀兰关卡入境我国，则需时60到85分钟。目前还不清楚起火原因以及是否有人受伤。《8视界新闻网》已向警方和民防部队人员查询情况。
+
+標籤：兀兰关卡、移民与关卡局、起火
+
+
+---
+### 香港餐厅插队风波 美国百万粉丝网红：视频全属事先编排
+
+*2026-12-28 09:34｜林宝慧*
+
+摘要：美国网红阿里斯称，他在香港餐厅要求插队的视频是事先编排的讽刺短剧。
+
+他说内容旨在讽刺自以为享有特权的游客，争议也是其创作风格一部分。
+
+早前视频显示，他试图凭网红身份优先入座，被餐厅经理要求按顺序排队。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fus.jpg%3Fitok%3DVV513qo5&q=75"></div>
+
+美国百万粉丝网红阿里斯（右）称视频是事先编排的短剧。（图：香港文汇网）
+
+早前因在香港一家知名中餐厅要求插队而引发争议的美国百万粉丝网红阿里斯（Aris Yeager） 称，相关视频是一段事先编排好的短剧，旨在讽刺一些自以为享有特权的游客，一切只是为了娱乐。
+
+他在接受《8视界新闻网》访问时澄清，当时他与一名香港朋友到访餐厅，并事先告知对方，自己将扮演一名自命不凡的年轻人，而这也是他平时拍摄短视频时所扮演的角色。
+
+“看到这段视频引起这么多媒体报道，我觉得很有趣。”
+
+他指出，他只花了几分钟就拍完这段视频，大多数熟悉他品牌的人都知道，他的内容一向具有讽刺性质。
+
+针对视频引发的批评，阿里斯表示，部分网民显然没有理解视频的讽刺性质，但引发争议也是他创作内容的一部分。
+
+“我的内容本来就是要引发争议的，一切都只是轻松的玩笑。”
+
+他说，自己喜欢通过视频揭示一些社会现象，尤其是那些自以为享有特权的游客在当地的行为。
+
+阿里斯也表示，他非常享受在香港度过的时光，并很高兴有机会与当地粉丝交流，未来一定会再到香港。
+
+早前报道，阿里斯与女友到香港中环知名中餐厅卅二公馆（Mott 32）用餐时，发现店外有不少顾客排队等候，便试图凭借网红身份要求优先入座，却遭餐厅经理拒绝。
+
+根据网上流传的视频，餐厅经理要求阿里斯按顺序排队，并强调所有顾客都必须遵守排队规则，香港不允许插队。
+
+標籤：美国、social media influencers、网红、剧本、餐馆
+
+
+---
+### 榜鹅通道有大树倒下 两条巴士路线改道
+
+*2026-12-28 10:06｜8world*
+
+摘要：榜鹅通道今天（12月28日)早上发生树倒事故，部分路段关闭。
+
+50号和84G号巴士须改道，暂时不停靠三个巴士站。
+
+树倒原因和是否有人受伤仍不清楚；《8视界新闻网》已向民防部队和国家公园局查询。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fpunggol_tree.png%3Fitok%3DUojmuO5s&q=75"></div>
+
+榜鹅通道朝仙都弯方向，在抵达仙都弯交界处之前的路段有树木倒下。（图：谷歌地图）
+
+榜鹅通道（Punggol Drive）今早（28日）发生树倒事故，导致道路关闭，两条巴士路线受影响，必须改道行驶。
+
+陆路交通管理局通过社交媒体平台X发布交通消息说，榜鹅通道朝榜鹅坊（Punggol Place）方向，在经过榜鹅路（Punggol Road）后的路段出现障碍物，有关路段因此关闭。
+
+陆交局也在今早8点25分通过MyTransport.SG手机应用程序发布通告说，榜鹅通道朝仙都弯（Sentul Crescent）方向，在抵达仙都弯交界处之前的路段有树木倒下，导致50号和84G号巴士改道行驶，暂时不停靠三个巴士站。
+
+受影响的巴士站编号分别为65351、65221和65091。
+
+目前还不清楚树木倒下的原因，以及有没有人在事故中受伤。
+
+《8视界新闻网》已向民防部队和国家公园局发出询问，了解更多详情。
+
+標籤：树倒、fallen tree、国家公园局、NParks
+
+
+---
 ### 狂粉爬铁架燃照明弹 印尼乐队吉隆坡演出被令终止
 
 *2026-12-28 10:04｜8world*
@@ -112,7 +326,7 @@ Sarah Teo指出，衡量我国主席国任期是否成功的其中一个标准�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/02/screenshot_2026-04-11_131535_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国联邦储备局。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F02%2Fscreenshot_2026-04-11_131535_1.png%3Fitok%3Dmc5xiz4s&q=75"></div><p align="center"><em>美国联邦储备局。（图：路透社）</em></p>
 
 美国总统特朗普再次促请美国联邦储备局降息，并指联储局是美国“最危险”的敌人。
 
@@ -144,7 +358,7 @@ Sarah Teo指出，衡量我国主席国任期是否成功的其中一个标准�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/screenshot_2026-12-28_094101.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国京沪高铁。（图：新华社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_094101.png%3Fitok%3DhCtzGAKO&q=75"></div><p align="center"><em>中国京沪高铁。（图：新华社）</em></p>
 
 中国京沪高铁从今天（28日）起，首次推出北京和上海之间的直达列车服务，车程只需大约四个小时。
 
@@ -232,110 +446,6 @@ Sarah Teo指出，衡量我国主席国任期是否成功的其中一个标准�
 
 
 ---
-### 美媒：美军对伊朗开战初期 作战规划与通讯等存严重缺失
-
-*2026-12-28 08:42｜8world*
-
-摘要：据报道，美国空军秘密研究发现，美军在对伊朗开战初期的规划、目标锁定和通讯存在严重缺失。
-
-报告称，美军头40天弹药消耗为预估两倍；若与中国开战，可能需5到10年补足进攻性武器库存。
-
-报告还指空军人手不足、伊朗防空系统较预期难摧毁，保密通讯瘫痪一度影响同阿拉伯盟友协调。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F21%2Fscreenshot_2026-07-21_094825.png%3Fitok%3DXAoIi4bQ&q=75"></div>
-
-美国军方。（图：X/ 美国家军事指挥中心）
-
-据报道，美国军队在对伊朗开战初期，在作战规划、锁定攻击目标和通讯等方面存在严重缺失。
-
-《纽约时报》报道，美国空军委托进行的一项秘密研究发现，如果不加以改善，美国在面对中国等实力更强的对手时，恐怕会处于不利地位。
-
-报道说，这份长约80页的报告针对开战后头40天的军事行动进行检讨，今年六月底完成。
-
-报告发现，美军在开战后不到六个星期所消耗的弹药，是原先预估的两倍。美国可能需要五到十年，才能把进攻性武器库存补充到足以应付同中国开战的水平。
-
-报告也指出，美国空军投入战争时人手不足，难以及时确认攻击目标和评估轰炸造成的破坏程度。伊朗的防空系统也比预期更难摧毁。
-
-此外，美军的保密通讯系统一度瘫痪，也影响了美军同阿拉伯盟友之间的协调。
-
-特朗普政府没有针对报告内容作出回应，但坚称美军已实现既定军事目标。美国空军也拒绝置评。
-
-標籤：伊朗遇袭、Attack on Iran、伊朗、以色列
-
-
----
-### 新柔地铁通车或提振令吉 分析：跨境消费对汇率影响有限
-
-*2026-12-27 20:53｜朱静盈*
-
-摘要：分析员预计，2027年上半年新元兑令吉将在3.15至3.23区间波动。
-
-农历新年跨境消费和新柔地铁明年通车料为令吉带来温和支撑，但影响有限。
-
-令吉主要走势仍取决于宏观经济、外来投资、美元与人民币走势，以及马美货币政策。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fistock-680961888.jpg%3Fitok%3DmdQoH5uq&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-新柔地铁明年通车及农历新年跨境消费将对令吉带来温和的正面影响，主要驱动因素仍是宏观经济、外来投资与货币政策。受访的汇率分析员预计，2027年上半年新元兑令吉将在3.15至3.23区间波动。
-
-农历新年将至，跨境购物及汇款活动预计增加，但分析师认为，相关季节性需求对令吉汇率的支撑有限。
-
-马来亚银行外汇研究与策略主管安迪（Saktiandi Supaat）接受《8视界新闻网》访问时指出，这段期间可能增加令吉需求，为汇率提供短暂支撑，但这并不意味着令吉每年都会在佳节前升值。
-
-华侨银行外汇策略师沈茂雄（Sim Moh Siong）认为，相比农历新年前的跨境消费和汇款，美国联邦储备局的货币政策，以及美元和人民币走势，对令吉汇率的影响更大。
-
-此外，备受关注的新柔地铁系统（RTS Link）预计明年通车，将促进新马跨境往来和消费，增加市场对令吉的需求。
-
-花旗银行亚洲新兴市场利率及外汇策略主管罗希特·加格（Rohit Garg）表示，新柔地铁通车有望刺激消费，并对令吉带来正面影响。
-
-安迪也指出，新柔地铁配合柔新经济特区的发展，有望加强两国经济联系，吸引更多企业投资、创造就业机会，并增加服务业收入，为令吉提供更持久的支撑。
-
-沈茂雄则认为，跨境消费增加将为令吉带来温和的正面影响，但资金流动的规模可能不足以成为影响汇率的因素。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fistock-179671898.jpg%3Fitok%3DQKA0DA9M&q=75"></div>
-
-马来亚银行外汇研究与策略主管安迪表示，近期令吉兑新元走弱，部分原因是新元表现异常强劲，但这不一定意味着马国经济基本面恶化。
-
-根据马来亚银行预测，马国经济明年将增长4.8%，国内需求会逐渐成为主要的增长动力，加上该行预计，马国国家银行将在2027年加息25个基点，把政策利率（policy rate）提高至3%，也有助提升令吉资产的吸引力。
-
-他也指出，马国将继续受惠于人工智能相关投资、半导体需求、数据中心发展，以及柔佛-新加坡经济特区（JS-SEZ）带来的投资机会。随着各项投资承诺逐步转化为实际投资、生产能力及出口收入，将为令吉提供更持久的支撑。
-
-安迪预计，2027年上半年新元兑令吉汇率将大致维持在3.23左右，期间可能出现短暂波动。
-
-华侨银行外汇策略师沈茂雄（Sim Moh Siong）受访时表示，令吉短期内或会走弱，但之后有望逐步回升。该行预期，到了2027年年中，1新元可兑换约3.17令吉。
-
-他指出，美国联邦储备局维持鹰派货币政策立场，以及美国收紧晶片出口管制，将是短期影响令吉走势的不利因素。
-
-不过，马国国家银行可能加息、当地经济保持稳健增长，以及人民币逐步升值，预计为令吉提供支撑。
-
-渣打银行东南亚经济学家兼外汇分析师许添威（Jonathan Koh）预计，明年上半年1新元可兑换约3.15令吉。
-
-他指出，马国持续吸引外国投资，有助支撑令吉，但两国利率差距可能限制令吉短期升值。
-
-此外，渣打银行预计，未来几个月美元将走强，新元可能承受贬值压力。不过，新加坡经济基础稳健，预计可减缓新元的跌幅。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fsd-ringgit.png%3Fitok%3DMkkCGLe3&q=75"></div>
-
-花旗银行亚洲新兴市场利率及外汇策略主管罗希特·加格（Rohit Garg）指出，新元兑一篮子货币的汇率预计保持稳定，而令吉整体走势也相对平稳。
-
-该行预计，1新元可兑换约3.20至3.23令吉。
-
-不过，随着美元在2027年下半年预计普遍走弱，新元兑令吉汇率有望进一步下降，意味着令吉兑新元走强。
-
-综合四家银行观点，2027年上半年新元兑令吉预计将在3.15至3.23区间波动。新柔地铁通车和农历新年跨境消费虽为令吉带来一定支撑，但主要影响仍来自宏观经济、外来投资与货币政策等中长期因素。
-
-標籤：新元、令吉、RTS、新柔地铁、跨境
-
-
----
 ### 回顾2026年：从生活变化到社会议题 一览本地十大新闻
 
 *2026-12-21 17:21｜8world*
@@ -356,209 +466,149 @@ Sarah Teo指出，衡量我国主席国任期是否成功的其中一个标准�
 
 这一年，哪些事件让你震惊、感慨或深有共鸣？就让《8视界新闻网》顺着日历带您回顾2026年，看看十大新闻中，哪一则让您最有感。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/Untitled%20design%20%286%29.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>图：CNA/Raydza Rahman</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%286%29.png%3Fitok%3DjczFY8bM&q=75"></div><p align="center"><em>图：CNA/Raydza Rahman</em></p>
 
 工人党秘书长毕丹星因向国会特权委员会撒谎被判罪名成立，上诉也遭驳回。国会1月14日经过三个多小时的辩论后通过动议，认为毕丹星已不适合继续担任反对党领，黄循财总理隔天宣布撤除他的职务。
 
 总理邀请工人党另行提名符合条件的议员接任，但工人党认为，反对党领袖通常应由最大反对党的领导人担任，或由该党自行决定，因此拒绝另提人选。政府接受工人党的决定，反对党领袖一职继续悬空。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/14/parl_dissent_recorded.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会通过动议 表决毕丹星不适合继续当反对党领袖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fparl_dissent_recorded.png%3Fitok%3Dk3EzygLa&q=75"></div><p align="center"><em>国会通过动议 表决毕丹星不适合继续当反对党领袖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/14/screenshot_2026-01-14_143803.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>总理即刻撤除毕丹星反对党领袖一职 工人党可提名另一名议员接任</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fscreenshot_2026-01-14_143803.png%3Fitok%3DOLyQhvnI&q=75"></div><p align="center"><em>总理即刻撤除毕丹星反对党领袖一职 工人党可提名另一名议员接任</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/16/516984113_24885603501029565_7589238957955962692_n.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>回拒黄总理邀请 工人党：不提名议员接任国会反对党领袖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F16%2F516984113_24885603501029565_7589238957955962692_n.jpg%3Fitok%3DexyB03Lc&q=75"></div><p align="center"><em>回拒黄总理邀请 工人党：不提名议员接任国会反对党领袖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/05/screenshot_2025-09-05_at_10.00.12_pm.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>接受工人党不提名决定 政府：国会反对党领袖一职将悬空</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F05%2Fscreenshot_2025-09-05_at_10.00.12_pm.png%3Fitok%3DlRVY390N&q=75"></div><p align="center"><em>接受工人党不提名决定 政府：国会反对党领袖一职将悬空</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/Untitled%20design%20%283%29.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>图：iStock</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%283%29.png%3Fitok%3DJPZbAky8&q=75"></div><p align="center"><em>图：iStock</em></p>
 
 我国少子化问题进一步加剧。政府2月公布的数据显示，2025年整体生育率从前一年的0.97降至0.87，创下有记录以来的新低，公民新生儿人数也只有约2万7500人。
 
 面对生育率持续下降和人口老龄化的双重挑战，政府成立跨部门工作组，从政策、职场文化、社会观念及社区支持等层面探讨改善婚育环境，并广泛征询国人意见，包括探讨如何让年轻人更有信心组织家庭、养儿育女。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/26/istock-669538080.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国2025年整体生育率跌至0.87 再创历史新低</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F26%2Fistock-669538080.jpg%3Fitok%3D0bO7-qGc&q=75"></div><p align="center"><em>我国2025年整体生育率跌至0.87 再创历史新低</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/11/15/istock-1323431279.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>婚育观需要重塑 政府成立跨机构工作组探讨婚育课题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F15%2Fistock-1323431279.jpg%3Fitok%3Dls-VM-kN&q=75"></div><p align="center"><em>婚育观需要重塑 政府成立跨机构工作组探讨婚育课题</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/29/jem_0261.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>政府成立跨部门工作组重塑婚育观念 从政策和社会层面协助国人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F29%2Fjem_0261.jpg%3Fitok%3DCuNXIx7Q&q=75"></div><p align="center"><em>政府成立跨部门工作组重塑婚育观念 从政策和社会层面协助国人</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/23/indranee_at_redas_mid-autumn_luncheon.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英兰妮：发展商在项目中纳入更多亲家庭空间</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F23%2Findranee_at_redas_mid-autumn_luncheon.jpg%3Fitok%3DF5jq_g2s&q=75"></div><p align="center"><em>英兰妮：发展商在项目中纳入更多亲家庭空间</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/Untitled%20design%20%288%29.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>图：CNA/Wallace Woon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%288%29.png%3Fitok%3DJ8KIfKyk&q=75"></div><p align="center"><em>图：CNA/Wallace Woon</em></p>
 
 喝完饮料后，别急着把空瓶罐丢掉！我国4月开始启动饮料瓶罐退费制的过渡期，并在10月开始全面实施。消费者购买符合条件的饮料时须支付0.10元押金，再通过指定回收点取回押金。
 
 从商家误收押金、消费者辨认标签，到回收机故障及周边卫生问题，新制度推行过程中面对不少挑战。当局也根据反馈陆续改善退款和回收安排。截至10月底，全岛已回收超过1亿个饮料瓶罐，环保逐渐成为更多民众的日常习惯，但有关舆论声浪依然未有停歇。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/19/screenshot_2026-03-19_171924.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>饮料瓶罐退费制今起全面实施 推数码退款平台改善体验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F19%2Fscreenshot_2026-03-19_171924.png%3Fitok%3DJsnSgYbB&q=75"></div><p align="center"><em>饮料瓶罐退费制今起全面实施 推数码退款平台改善体验</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/27/jb_bcrs.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新山饮料瓶本地竟能退费? BCRS：国际条码已注册</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F27%2Fjb_bcrs.jpg%3Fitok%3DXHq6ZITJ&q=75"></div><p align="center"><em>新山饮料瓶本地竟能退费? BCRS：国际条码已注册</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/can.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>男子疑重复扫描同个瓶罐换押金 BCRS：已调整回收机设置</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2Fcan.jpeg%3Fitok%3Dxv_9CFOj&q=75"></div><p align="center"><em>男子疑重复扫描同个瓶罐换押金 BCRS：已调整回收机设置</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/08/design_untitled_26.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>民众投诉饮料瓶罐回收机肮脏有异味 BCRS：会加强清洁工作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F08%2Fdesign_untitled_26.png%3Fitok%3DVJlALP9x&q=75"></div><p align="center"><em>民众投诉饮料瓶罐回收机肮脏有异味 BCRS：会加强清洁工作</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/Untitled%20design%20%281%29.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%281%29.png%3Fitok%3DZ5bJEeYT&q=75"></div>
 
 远在中东的战事，也让新加坡人感受到冲击。国际能源价格显著波动，推高商品运输和生产成本，家庭日常开销及企业营运成本也面对上涨压力。
 
 政府4月宣布在原有财政预算案措施之外，额外投入近10亿元提供援助，并提前半年发放500元邻里购物券，同时提高生活费特别补助金额。随着国际能源市场之后持续动荡，政府再推出第二轮援助措施，为家庭提供更多购物券及水电费回扣。两轮援助总额接近20亿元，以缓解外部冲突给本地民生和企业带来的压力。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/09/21/whatsapp_image_2023-09-21_at_4.59.26_pm.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>政府额外投入近10亿元援助 确保国人无需独自承受重担</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F21%2Fwhatsapp_image_2023-09-21_at_4.59.26_pm.jpeg%3Fitok%3Dhd-yiFbt&q=75"></div><p align="center"><em>政府额外投入近10亿元援助 确保国人无需独自承受重担</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/02/2026-01-02_17h23_13.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>政府将提前半年 在6月发放500元邻里购物券</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F02%2F2026-01-02_17h23_13.png%3Fitok%3DOS1jXOaG&q=75"></div><p align="center"><em>政府将提前半年 在6月发放500元邻里购物券</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/02/istock-535482426.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中东局势推高小贩运营成本 冀政府提供更多支持</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F02%2Fistock-535482426.jpg%3Fitok%3DwP4UMkJO&q=75"></div><p align="center"><em>中东局势推高小贩运营成本 冀政府提供更多支持</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/29/grab_20260729_170505_1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>政府再推9亿元援助配套 明年1月发300元邻里购物券</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F29%2Fgrab_20260729_170505_1.jpg%3Fitok%3Dg9wEg1vk&q=75"></div><p align="center"><em>政府再推9亿元援助配套 明年1月发300元邻里购物券</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/Untitled%20design%20%285%29.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>图：CNA/Syamil Sapari</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%285%29.png%3Fitok%3DBjpXA5xG&q=75"></div><p align="center"><em>图：CNA/Syamil Sapari</em></p>
 
 拥有20年公共服务经验的费绍尔副教授，7月因与一名女公众互动失当，宣布退出政坛，辞去主管回教事务代部长兼内政部高级政务部长、国会议员等职务，并退出人民行动党，消息一出瞬间引起了极大关注。
 
 事件源于总理公署接获一名女公众的电邮。双方曾互相指控对方骚扰，不过警方调查并征询总检察署意见后，认定两人均未构成刑事犯罪。费绍尔承认自己判断失当，未能及早划清界限。黄循财总理接受他的辞呈，并感谢他愿意承担责任。事件也引起各界对政治职务者个人操守及行为标准的关注。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/20/screenshot_2026-07-20_123715.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>费绍尔因同女公众互动失当提出辞呈</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F20%2Fscreenshot_2026-07-20_123715.jpg%3Fitok%3DqHtGbgls&q=75"></div><p align="center"><em>费绍尔因同女公众互动失当提出辞呈</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/20/673431695_1495907708571682_3380137402408129656_n.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>费绍尔副教授：判断失当 将把时间和精力投入家庭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F20%2F673431695_1495907708571682_3380137402408129656_n.jpg%3Fitok%3DsUl6ymUc&q=75"></div><p align="center"><em>费绍尔副教授：判断失当 将把时间和精力投入家庭</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/20/668232251_1486226999539753_4485285008623313132_n.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>费绍尔行为失当辞去所有政治职务 黄总理：难过但感谢他勇于负责</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F20%2F668232251_1486226999539753_4485285008623313132_n.jpg%3Fitok%3D9bmtOTJf&q=75"></div><p align="center"><em>费绍尔行为失当辞去所有政治职务 黄总理：难过但感谢他勇于负责</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/05/24/capture_0_5.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>费绍尔正与国大商讨 重返学术界相关安排</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F24%2Fcapture_0_5.png%3Fitok%3Dgntym0BK&q=75"></div><p align="center"><em>费绍尔正与国大商讨 重返学术界相关安排</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/Untitled%20design%20%282%29.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%282%29.png%3Fitok%3D1LX-t_eP&q=75"></div>
 
 中国广西9月传出52名新加坡公民因涉嫌参与传销活动及相关违法行为被捕的消息，相信是我国公民在海外单次执法行动中被捕人数最多的一次。我国外交部提供领事援助，警方也与中国当局联系，了解案件情况。
 
 事件让存在近20年的广西传销骗局再次受到关注。涉案投资计划相信与所谓的“1040阳光工程”有关，这类骗局往往以高额回报及政府秘密项目为诱饵，吸引投资者投入资金和招募新人。有关当局及投资者协会也提醒国人，切勿轻信来历不明的海外投资机会。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/04/chatgpt_image_sep_4_2026_12_52_54_pm.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>52新加坡人广西被捕 相信为海外单次被捕人数最多的一次</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F04%2Fchatgpt_image_sep_4_2026_12_52_54_pm.png%3Fitok%3DcE5I8bLB&q=75"></div><p align="center"><em>52新加坡人广西被捕 相信为海外单次被捕人数最多的一次</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/28/scam_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【一文看懂】广西传销为何近20年屡禁不止？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2Fscam_0.jpg%3Fitok%3DbdM9XgjL&q=75"></div><p align="center"><em>【一文看懂】广西传销为何近20年屡禁不止？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/05/istock-915806412.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>52名新加坡人广西被捕 证券投资者协会：切勿参与金字塔式投资安排</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F05%2Fistock-915806412.jpg%3Fitok%3DvAa6BB7m&q=75"></div><p align="center"><em>52名新加坡人广西被捕 证券投资者协会：切勿参与金字塔式投资安排</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/04/chatgpt_image_sep_4_2026_06_50_48_pm.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“他们不会比我笨”一度怀疑自己判断 国人亲述赴中国广西险坠骗局经历</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F04%2Fchatgpt_image_sep_4_2026_06_50_48_pm.png%3Fitok%3D4RMbhPBg&q=75"></div><p align="center"><em>“他们不会比我笨”一度怀疑自己判断 国人亲述赴中国广西险坠骗局经历</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/lawrence_wong_cna_izzah_imran.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>图：CNA/Izzah Imran</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Flawrence_wong_cna_izzah_imran.png%3Fitok%3DqB1Osce1&q=75"></div><p align="center"><em>图：CNA/Izzah Imran</em></p>
 
 沿用15年的政治薪金参照基准迎来调整。独立检讨委员会9月公布报告，建议将初级部长的参照年薪从110万元提高至180万元，国会议员津贴也相应调高。政府接受有关建议，但决定分阶段落实政务官薪金调整。
 
 现任政务官从10月15日起获得一次性最高9%的加薪，往后再根据个人表现和所承担的职责逐年调整。总理黄循财也宣布，未来五年将把个人加薪所得捐作慈善用途。如何在吸引政治人才、维持公共服务素质及合理使用公共资金之间取得平衡，成为这次薪金检讨的讨论重点。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/14/istock-620709300.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>独立委员会政治薪金检讨报告出炉 政府接受六大建议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-620709300.jpg%3Fitok%3D2kl5qNJi&q=75"></div><p align="center"><em>独立委员会政治薪金检讨报告出炉 政府接受六大建议</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/08/grab_20260908_123048_1831.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>总理：部长薪金逐年调整 现任政务官加薪最高9%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F08%2Fgrab_20260908_123048_1831.jpg%3Fitok%3DNHjrR4lw&q=75"></div><p align="center"><em>总理：部长薪金逐年调整 现任政务官加薪最高9%</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/08/grab_20260908_131738_1791.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈振声：若所有政务官获最高9%薪金调整 政府每年将多支付500万元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F08%2Fgrab_20260908_131738_1791.jpg%3Fitok%3DzukwU3N1&q=75"></div><p align="center"><em>陈振声：若所有政务官获最高9%薪金调整 政府每年将多支付500万元</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/10/grab_20260910_190200_1831.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>政府能以三个方式回应调薪建议 最终选择接受建议但逐步落实</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2Fgrab_20260910_190200_1831.jpg%3Fitok%3D7E4aFpLr&q=75"></div><p align="center"><em>政府能以三个方式回应调薪建议 最终选择接受建议但逐步落实</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/Untitled%20design%20%284%29.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%284%29.png%3Fitok%3D-_6c3T7C&q=75"></div>
 
 烟霾卷土重来！我国遭遇2015年以来最严重的烟霾情况。10月中，西部地区的PM2.5更一度飙至非常不健康水平。空气质量持续处于不健康状态，民众的户外活动、健康及日常生活均受影响。政府相隔11年再次启动烟霾津贴计划，协助符合条件的国人减轻求医负担。
 
 国家环境局也援引《跨境烟霾污染法令》，向多家印尼企业及在我国注册的企业发出通知，要求采取防火措施或提供相关资料。政府随后提出修法，加重对违规企业的处罚，并扩大执法权限。跨境烟霾这个困扰区域多年的环境问题，再次受到关注。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/14/whatsapp_image_2026-10-14_at_2.05.22_pm.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2015年以来最严重！西部PM2.5飙到非常高水平</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F14%2Fwhatsapp_image_2026-10-14_at_2.05.22_pm.jpeg%3Fitok%3DfJModjIm&q=75"></div><p align="center"><em>2015年以来最严重！西部PM2.5飙到非常高水平</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/08/haze_8oct_orchard_road.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【一文看懂】烟霾来袭：谁有看诊津贴？何时派N95口罩？学校何时停课？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F08%2Fhaze_8oct_orchard_road.jpg%3Fitok%3DjkG0HikS&q=75"></div><p align="center"><em>【一文看懂】烟霾来袭：谁有看诊津贴？何时派N95口罩？学校何时停课？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/20/8world-air-quality-20-10-2026-1920x1080_2.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>烟霾情况略有恶化 全岛四个地区PSI进入不健康水平</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F20%2F8world-air-quality-20-10-2026-1920x1080_2.png%3Fitok%3DybcqxBQu&q=75"></div><p align="center"><em>烟霾情况略有恶化 全岛四个地区PSI进入不健康水平</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/1792131341-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>总理：探讨与他国联合行动 从源头解决跨境烟霾问题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F1792131341-image.jpg%3Fitok%3DBnz84Rew&q=75"></div><p align="center"><em>总理：探讨与他国联合行动 从源头解决跨境烟霾问题</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/Untitled%20design%20%287%29.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FUntitled%2520design%2520%287%29.png%3Fitok%3DZGZEZNvo&q=75"></div>
 
 从金融、电信到零售和航空业，本地今年接连发生网络安全事故。网络安全局指出，9月以来每月平均接获的网安事故通报数量，是今年首八个月平均数量的三倍。樟宜机场集团12月也发生网安事故，导致约170万名乘客的护照资料外泄。
 
 随着不法分子利用人工智能加快寻找系统漏洞和发动攻击，个人资料外泄也可能让诈骗手法更加逼真。政府呼吁各机构加强网络安全防护，个人资料保护委员会也表明，将对未能妥善保护个人资料的机构采取更严厉的执法行动。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/09/csa.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>网安局：近期数据外泄事件 料不是针对我国的协同攻击</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F09%2Fcsa.jpeg%3Fitok%3DASDq9mFO&q=75"></div><p align="center"><em>网安局：近期数据外泄事件 料不是针对我国的协同攻击</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>樟宜机场发生网安事故 约170万乘客护照资料外泄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F03%2Fistock-2275428989.jpg%3Fitok%3DXroNhRnz&q=75"></div><p align="center"><em>樟宜机场发生网安事故 约170万乘客护照资料外泄</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>个资委：未妥善保护个资机构 将面对更严厉执法行动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F17%2Fistock-2035601113.jpg%3Fitok%3DkXE52X0R&q=75"></div><p align="center"><em>个资委：未妥善保护个资机构 将面对更严厉执法行动</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/31/istock-2240286508.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【一文看懂】个人资料外泄恐让骗术更逼真 如何识破骗局及保护自己？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F31%2Fistock-2240286508.jpg%3Fitok%3DDhZqjdqs&q=75"></div><p align="center"><em>【一文看懂】个人资料外泄恐让骗术更逼真 如何识破骗局及保护自己？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/img_8711_still.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：CNA/Alyssa Tan）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimg_8711_still.jpg%3Fitok%3DMKrtfyLi&q=75"></div><p align="center"><em>（图：CNA/Alyssa Tan）</em></p>
 
 一辆私人巴士12月23日在中央快速公路（CTE）横冲直撞，造成45辆车受损，21人受伤送院，所幸伤者均无生命危险。警方为保障警员及公众安全，向涉事的40岁印度籍司机开枪，司机中枪送院后不治。
 
 警方初步调查发现，司机有精神疾病病史，目前没有证据显示事件涉及恐怖主义。涉事巴士公司向受影响人士致歉，并表示将全力配合调查。这起本地罕见的事件，除了引发伤者及车主的保险索赔问题，也掀起各界对公路安全、警方使用武力及紧急警报机制的讨论。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/ayt_3713.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>CTE巴士撞多车 警现场开多枪 40岁司机身亡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fayt_3713.jpg%3Fitok%3DVKi9cy48&q=75"></div><p align="center"><em>CTE巴士撞多车 警现场开多枪 40岁司机身亡</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/img_8711_still.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【一文看懂】巴士连撞多车事件时间线 来了解这两小时18分钟发生什么事</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimg_8711_still.jpg%3Fitok%3DIipRk0sA&q=75"></div><p align="center"><em>【一文看懂】巴士连撞多车事件时间线 来了解这两小时18分钟发生什么事</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/hero_image_-_2026-12-24t120500.302.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士司机CTE连撞多车事件 所属公司致歉且配合调查</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fhero_image_-_2026-12-24t120500.302.jpg%3Fitok%3D1vK7ikgg&q=75"></div><p align="center"><em>巴士司机CTE连撞多车事件 所属公司致歉且配合调查</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/bus-rampage-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士撞多车事故受害车主 若没投保综合险 索赔有难度</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fbus-rampage-1.jpg%3Fitok%3DzAifcLwx&q=75"></div><p align="center"><em>巴士撞多车事故受害车主 若没投保综合险 索赔有难度</em></p>
 
 更多内容，请浏览 《2026年度十大新闻》专页 。
 
 標籤：2026年十大新闻、2026 Top Ten News、毕丹星、生育率、饮料瓶罐退费制、援助措施、费绍尔、中国广西、政务官薪金调整、网络攻击
-
-
----
-### 谷歌加强Gemini安全防护 防用户利用AI破解加密技术
-
-*2026-12-28 07:38｜8world*
-
-摘要：谷歌为最新两款Gemini模型Carbon和Neon增设安全防护，防止用户用AI破解常用加密技术。
-
-DeepMind将更新生成式AI使用限制，明确禁止削弱常用加密软件安全性，但未说明违规处置方式。
-
-谷歌称，网络安全人员仍可用Gemini修改代码、采用后量子密码技术并加强软件安全。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_073800.png%3Fitok%3DdPl5RHKf&q=75"></div>
-
-谷歌旗下人工智能模型Gemini。（图：路透社）
-
-美国科技巨头谷歌加强旗下人工智能模型Gemini的安全防护措施，防止用户利用人工智能破解广泛使用的加密技术。
-
-《路透社》报道，谷歌旗下的人工智能研究机构DeepMind发表博文说，已开始为最新推出的两款Gemini模型Carbon和Neon增设安全防护措施。
-
-DeepMind也将更新生成式人工智能的使用限制政策，明确禁止用户利用旗下模型削弱常用加密软件的安全性。不过，DeepMind没有说明将如何处置违规用户。
-
-谷歌表示，网络安全人员仍可利用Gemini修改程序代码，采用能够抵御量子计算攻击的后量子密码技术，也可利用密码技术库加强软件的安全性。
-
-標籤：Gemini、Google、谷歌、安全加密技术、DeepMind、防护措施
-
-
----
-### 特朗普不签署也不否决 限制先进晶片出口到中国法案
-
-*2026-12-28 07:25｜8world*
-
-摘要：特朗普改称不会签署限制先进晶片出口中国的法案，也不否决，将让法案自行生效。
-
-法案已获美国国会参众两院一致通过，进一步限制先进AI晶片出口到中国等国，并防止非法走私。
-
-特朗普称法案危害美国国家安全和美中关系；中国批评美国滥用国家安全，并警告可能反制。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3D82ipR5yA&q=75"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
-
-美国总统特朗普改变立场，表示不会签署限制先进晶片出口到中国的法案，但也不会否决法案，而是让法案自行生效。
-
-《美国有线电视新闻网CNN》报道，特朗普在自家社交平台发文说，这项法案没有必要，不仅危害美国国家安全，也会破坏美中关系，损害美国农民、处方药制造商和纳税人的利益，并促使中国加快晶片研发进程。
-
-美国国会参众两院早前一致通过这项法案，旨在进一步限制美国企业向中国、古巴、伊朗、俄罗斯和朝鲜出口最先进的人工智能晶片，并建立新的安全机制，防止晶片被非法走私。
-
-报道指出，如果特朗普否决法案，国会只需以最少三分之二的票数，就能推翻他的决定。不过，特朗普不签署、也不否决法案，既能避免国会这么做，也能表达不满。
-
-中国商务部早前批评美国滥用国家安全概念。中方也警告，法案将给全球贸易带来巨大冲击和混乱，并表示如果特朗普签署法案，中方将采取反制措施。
-
-標籤：特朗普、先进晶片、Donald Trump
 
 
 ---
@@ -587,6 +637,8 @@ DeepMind也将更新生成式人工智能的使用限制政策，明确禁止用
 当局指出，马来亚银行已采取预防措施，保障银行服务和客户的安全，并联系受影响的客户，承诺赔偿他们因这起网安事故出现未经授权转账而蒙受的损失。银行也延长部分分行的营业时间，为客户提供额外协助。
 
 金管局将继续同马来亚银行合作，保障客户利益，并加强银行服务的安全性和应对风险的能力。
+
+警方星期一（28日）回复询问时证实已接获报案，目前调查仍在进行中。
 
 《8视界新闻网》早前报道 ，马来亚银行新加坡透露，这起网络安全事故影响约1160名客户，其中138名客户的账户出现未经授权的转账，涉及总金额达22万7000元。
 
@@ -744,140 +796,6 @@ Media Publishares至今没有向人力部提交裁员强制通知（Mandatory Re
 
 
 ---
-### 巴士司机遗体运返手续已办妥 最快明天空运回印度
-
-*2026-12-27 22:07｜8world*
-
-摘要：涉及开巴士连撞多辆车的男司机纳兰基利的遗体运返手续已办妥，最快明天（28日）空运回印度。
-
-殡葬业者表示，具体时间取决于航班的货运安排和货舱空间，一般会在24到48小时内完成运送。
-
-死者的亲友今天（27日）下午陆续抵达位于芽笼峇鲁的殡仪馆，瞻仰死者遗容，向他作最后道别。整个过程持续约一个小时。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-负责处理巴士司机纳兰基利身后事的殡葬业者表示，将死者遗体运返印度的相关手续已经办妥，预计最快明天（28日）就能将遗体空运回印度。
-
-殡葬服务公司Eternal Glory Bereavement营运经理阿尼尔·沙阿（Anil Shah）受访时说：“我无法给出确切的时间，因为这取决于货运航班的时间安排，以及航空公司何时有货舱空间。不过一般来说，我们的服务标准是在24到48小时内完成运送。”
-
-標籤：CTE巴士撞多车、bus driver、巴士司机
-
-
----
-### 网安专家呼吁本地机构 加强基础网络防御措施
-
-*2026-12-27 22:01｜8world*
-
-摘要：12月至今，本地已经发生至少15起数据外泄事件，相当于平均每两天发生至少一起网安事故，引发关注。
-
-受访网络专家指出，即使开发出人工智能防御工具，企业最快也要几个星期甚至几个月才能投入使用，让黑客抢占先机。
-
-网安专家也呼吁，本地各个机构应该尽快加强基础网络防御措施，以应对人工智能驱动工具发动的网络攻击。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-本地近期接连发生多起网络攻击和数据外泄事件，引发关注。警方和网络安全局的调查发现，干案者利用代理式攻击框架等人工智能驱动的工具来发动网络攻击。
-
-受访网安专家呼吁，本地各个机构尽快加强基础网络防御措施。
-
-12月至今，本地已经发生至少15起数据外泄事件，相当于平均每两天发生至少一起网安事故。
-
-当局指出，黑客利用的人工智能驱动工具，包括一款名为ARTEX的工具。这类工具原本主要是用来协助网络安全人员找出电脑系统的漏洞，如今却被黑客利用，自主发动网络攻击，同时入侵多个机构的系统。
-
-资讯通信专才协会执委叶谋成说：“这些黑客本身就有相当高的技术水平，也清楚自己的目标。这些工具让他们具备前所未见的攻击能力和速度。”
-
-调查也发现，黑客通常会利用一些基本安全漏洞，如登录凭证外泄、系统设置不当，以及应用程序防护不足等入侵系统。
-
-Strongkeep网络安全公司首席执行长Gaurav Keerthi说：“即使我开发出人工智能防御工具，企业最快也要几个星期，甚至几个月才能投入使用。这就让攻击者抢占了先机。”
-
-当局敦促各机构，加强基本网络安全防护措施，包括采用多重身份验证，定期扫描系统漏洞并及时修补。
-
-当局还指出，外泄的个人资料在事发很久后仍可能被用来行骗，因此提醒公众需提高警惕。
-
-警方已掌握可能涉及部分网络攻击事件的干案者身份，相信他们身处海外，并已寻求外国执法机构的协助。
-
-標籤：网络安全、网络防御、cybersecurity、cyber attack、数据外泄、data breach
-
-
----
-### BKE往兀兰关卡一带疑接连发生两起车祸 出境通关或延误
-
-*2026-12-27 19:09｜8world*
-
-摘要：武吉知马快速公路通往兀兰关卡的路段，今天（27日）下午疑接连发生两起车祸。移民与关卡局提醒出境旅客，通关时间可能延长。
-
-当局下午3点55分通报车祸，傍晚5点12分宣布所有车道恢复通行，却在短短27分钟后再次通报同一路段发生车祸，导致四条车道中的一条受阻。
-
-截至晚上7点，通过兀兰关卡前往新山的预计通关时间介于45到65分钟。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwoodlands_checkpoint.jpg%3Fitok%3DadB_XpTL&q=75"></div>
-
-根据Checkpoint.SG的实时交通信息，截至晚上7点，经兀兰关卡前往新山，预计需时45到65分钟。（图：Checkpoint.SG）
-
-武吉知马快速公路（BKE）通往兀兰关卡的路段，今天（27日）下午疑接连发生两起车祸。移民与关卡局提醒，计划通过兀兰关卡离境的旅客，须做好行程延误的准备。
-
-移民与关卡局今天（27日）下午3点55分在Facebook发文说，武吉知马快速公路（BKE）通往兀兰关卡方向、靠近10B出口前的路段发生车祸，四条车道中有一条受阻。
-
-当局随后在傍晚5点12分更新消息，指事故现场已清理完毕，所有车道恢复通行。
-
-不过，时隔短短27分钟，当局又在傍晚5点39分发文通报，指同一路段发生车祸，再次导致四条车道中的一条受阻。
-
-当局提醒驾车人士留意移民与关卡局Facebook专页，掌握最新交通情况。
-
-根据手机应用程序Checkpoint.SG的实时交通信息，截至晚上7点，经兀兰关卡前往新山，预计需时45到65分钟。
-
-新加坡民防部队回复《8视界新闻网》询问表示，今天傍晚5点30分左右接获通报，指武吉知马快速公路通往关卡方向、靠近高架桥前的路段发生车祸。一人被送往邱德拔医院。
-
-《8视界新闻网》也已向警方询问事故详情。
-
-標籤：BKE、武吉知马快速公路、兀兰关卡、Woodlands Checkpoint
-
-
----
-### 幕后支援性质零工年底受欢迎 仓储类岗位班次年比增加一倍
-
-*2026-12-27 18:48｜8world*
-
-摘要：今年年底假期，幕后支援性质的工作岗位受到欢迎，甚至超过了零售和餐饮等传统的节假日热门兼职岗位。
-
-有求职平台的数据显示，11月份仓储类岗位的收入，占零工总收入的超过三分之一，零工岗位班次也比去年同期增加一倍。
-
-受访求职平台认为，对雇主来说，每逢业务高峰期，聘请零工人员比聘用较长时间的合约员工，更方便甚至更具成本效益。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-今年年底假期，幕后支援性质的工作岗位受到欢迎，甚至超过了零售和餐饮等传统的节假日热门兼职岗位。
-
-而随着电子商务需求增加，越来越多物流业者转向灵活用工模式。有求职平台的数据显示，11月份仓储类岗位的收入，占零工总收入的超过三分之一。
-
-学校假期，一些学生选择到物流仓库打工，了解网购商品的运送过程。尽管仓库八成的作业流程已自动化，货物由机器人搬运，但拣货和包装仍需要人手。
-
-物流公司高级运营经理蔡祯荣说：“10月到12月通常是我们的高峰期，网购订单量确实有所增加，因此我们增聘人手协助处理订单。”
-
-另一边，为了应付年底销售旺季，大众书局需聘请160名兼职员工。而在他们聘请的零工中约95%是学生，业者表示,学生更熟悉文具和课本等货品，因此能更快上手。
-
-在这里兼职的学生陈慧心说：“现在我能更自在地和顾客交谈，也能更快带他们找到想要的商品。”
-
-有求职平台的数据显示，今年11月的零工岗位班次，比去年同期增加一倍。
-
-求职平台创始人兼首席执行长陈文佳受访时表示，随着更多雇主探讨灵活调配人手，预计未来将衍生更多零工工作机会。
-
-“每逢业务高峰期，聘请零工人员比聘用较长时间的合约员工更方便甚至更具成本效益。雇主可以自行决定提供多少个工作班次。”
-
-標籤：零工、零工经济、gig workers、gig economy
-
-
----
 ### 受严重旱情影响 泰国明年烟霾季恐从1月持续至5月
 
 *2026-12-28 06:33｜8world*
@@ -924,7 +842,7 @@ Strongkeep网络安全公司首席执行长Gaurav Keerthi说：“即使我开�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/2712senai.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F2712senai.jpeg%3Fitok%3DmymIhRsR&q=75"></div>
 
 女骑士驾驶的摩托车与另一辆摩托车相撞，当场身亡。（图：马新社）
 
@@ -1108,7 +1026,7 @@ Strongkeep网络安全公司首席执行长Gaurav Keerthi说：“即使我开�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_074550.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来西亚环境部长阿图。（图：马新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_074550.png%3Fitok%3DkpXpVkiB&q=75"></div><p align="center"><em>马来西亚环境部长阿图。（图：马新社）</em></p>
 
 马来西亚环境部长阿图（Arthur Joseph Kurup）表示，将遵从国家元首苏丹依布拉欣的谕令，继续履行部长职责。
 
@@ -1170,7 +1088,7 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 马来西亚移民局证实，马来西亚移民系统（MyIMMs）于今天早上（26日）9点41分发生技术故障，影响系统的正常使用。马来西亚移民局总监扎卡里亚（Zakaria bin Shaaban）发布声明说，技术团队立即展开修复工作，系统于同一天早上11点38分全面恢复运作。不过，声明中没有交代故障的具体原因，以及积压人潮何时完全疏散。当局正持续监测系统，以确保系统稳定及移民服务顺畅运作，并针对故障对公众造成的不便表示歉意。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_204442.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_204442.png%3Fitok%3Dh5Op13N2&q=75"></div>
 
 新山苏丹依斯干达大厦综合大楼外大排长龙。（图： Facebook/I Love JB）
 
@@ -1180,45 +1098,99 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 
 ---
-### 忧冲击边境经济 泰国检讨海陆17新元入境旅游费计划
+### 美媒：美军对伊朗开战初期 作战规划与通讯等存严重缺失
 
-*2026-12-26 18:47｜8world*
+*2026-12-28 08:42｜8world*
 
-摘要：泰国政府重新审视把450泰铢入境旅游费扩大至陆路和海路外国游客的决定。
+摘要：据报道，美国空军秘密研究发现，美军在对伊朗开战初期的规划、目标锁定和通讯存在严重缺失。
 
-原计划先向航空入境游客收费，一年后扩大范围；费用可让游客30天内多次出入并获保险保障。
+报告称，美军头40天弹药消耗为预估两倍；若与中国开战，可能需5到10年补足进攻性武器库存。
 
-业界担心收费冲击边境经济，并质疑基金透明度；当局也探讨把航空入境费纳入机票价格。
+报告还指空军人手不足、伊朗防空系统较预期难摧毁，保密通讯瘫痪一度影响同阿拉伯盟友协调。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F11%2F2026-04-15t211346z_648135215_rc2tieack7ap_rtrmadp_3_imf-worldbank-thailand.jpg%3Fitok%3DUoRO_te9&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F21%2Fscreenshot_2026-07-21_094825.png%3Fitok%3DXAoIi4bQ&q=75"></div>
 
-由于担心边境地区经济受到冲击，泰国政府重新审视将450泰铢（约17新元）的入境旅游费，扩大至由陆路和海路入境的外国游客的决定。
+美国军方。（图：X/ 美国家军事指挥中心）
 
-泰国当局此前已宣布率先对航空入境游客收费，目前考虑将这笔费用纳入机票价格。
+据报道，美国军队在对伊朗开战初期，在作战规划、锁定攻击目标和通讯等方面存在严重缺失。
 
-泰国媒体《民族报》报道，泰国首相府副发言人拉丽达（Lalida Perisvivatana）今天（26日）表示，拟议中的入境旅游费是国家旅游政策委员会今年第四次会议讨论的重点议题之一。会议由副首相兼商业部长素帕吉（Suphajee Suthumpun）主持。
+《纽约时报》报道，美国空军委托进行的一项秘密研究发现，如果不加以改善，美国在面对中国等实力更强的对手时，恐怕会处于不利地位。
 
-泰国内阁早前原则上批准有关收费的公告草案，拟向每名外国游客征收450泰铢（约17新元）的入境旅游费。游客缴费后，可在30天内多次出入泰国，并获得保险保障。
+报道说，这份长约80页的报告针对开战后头40天的军事行动进行检讨，今年六月底完成。
 
-根据原定计划，当局将在有关公告于政府宪报颁布的180天后，率先对航空入境游客收费，并在一年后扩大至经陆路和海路入境的游客。
+报告发现，美军在开战后不到六个星期所消耗的弹药，是原先预估的两倍。美国可能需要五到十年，才能把进攻性武器库存补充到足以应付同中国开战的水平。
 
-泰国政府预计，这项措施每年可带来约149亿泰铢（约5亿7000多万新元）的收入。这些钱将用于发展旅游景点、改善旅游安全措施，以及为外国游客提供保险保障。
+报告也指出，美国空军投入战争时人手不足，难以及时确认攻击目标和评估轰炸造成的破坏程度。伊朗的防空系统也比预期更难摧毁。
 
-不过，私营界代表在会议上指出，边境地区的游客经常往返泰国与邻国，征收入境旅游费可能影响当地经济及旅游业。
+此外，美军的保密通讯系统一度瘫痪，也影响了美军同阿拉伯盟友之间的协调。
 
-业界也对旅游基金管理的透明度及收费方式提出疑问。
+特朗普政府没有针对报告内容作出回应，但坚称美军已实现既定军事目标。美国空军也拒绝置评。
 
-素帕吉随后指示旅游及体育部长素拉萨（Surasak Phancharoenworakul）重新检讨三个关键问题，并提出明确建议。这包括评估向经陆路和海路入境的游客收费对边境地区经济的影响、确保旅游促进基金的管理透明并接受监督，以及探讨航空入境旅游费的征收方式。
+標籤：伊朗遇袭、Attack on Iran、伊朗、以色列
 
-其中，当局将探讨把入境旅游费纳入机票价格的可行性，以减少游客的不便，并避免关卡出现拥堵情况。
 
-据报道，泰国旅游及体育部将把检讨结果提交国家旅游政策委员会进一步审议。
+---
+### 谷歌加强Gemini安全防护 防用户利用AI破解加密技术
 
-標籤：450泰铢旅游费、旅游费、泰国
+*2026-12-28 07:38｜8world*
+
+摘要：谷歌为最新两款Gemini模型Carbon和Neon增设安全防护，防止用户用AI破解常用加密技术。
+
+DeepMind将更新生成式AI使用限制，明确禁止削弱常用加密软件安全性，但未说明违规处置方式。
+
+谷歌称，网络安全人员仍可用Gemini修改代码、采用后量子密码技术并加强软件安全。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_073800.png%3Fitok%3DdPl5RHKf&q=75"></div>
+
+谷歌旗下人工智能模型Gemini。（图：路透社）
+
+美国科技巨头谷歌加强旗下人工智能模型Gemini的安全防护措施，防止用户利用人工智能破解广泛使用的加密技术。
+
+《路透社》报道，谷歌旗下的人工智能研究机构DeepMind发表博文说，已开始为最新推出的两款Gemini模型Carbon和Neon增设安全防护措施。
+
+DeepMind也将更新生成式人工智能的使用限制政策，明确禁止用户利用旗下模型削弱常用加密软件的安全性。不过，DeepMind没有说明将如何处置违规用户。
+
+谷歌表示，网络安全人员仍可利用Gemini修改程序代码，采用能够抵御量子计算攻击的后量子密码技术，也可利用密码技术库加强软件的安全性。
+
+標籤：Gemini、Google、谷歌、安全加密技术、DeepMind、防护措施
+
+
+---
+### 特朗普不签署也不否决 限制先进晶片出口到中国法案
+
+*2026-12-28 07:25｜8world*
+
+摘要：特朗普改称不会签署限制先进晶片出口中国的法案，也不否决，将让法案自行生效。
+
+法案已获美国国会参众两院一致通过，进一步限制先进AI晶片出口到中国等国，并防止非法走私。
+
+特朗普称法案危害美国国家安全和美中关系；中国批评美国滥用国家安全，并警告可能反制。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3D82ipR5yA&q=75"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
+
+美国总统特朗普改变立场，表示不会签署限制先进晶片出口到中国的法案，但也不会否决法案，而是让法案自行生效。
+
+《美国有线电视新闻网CNN》报道，特朗普在自家社交平台发文说，这项法案没有必要，不仅危害美国国家安全，也会破坏美中关系，损害美国农民、处方药制造商和纳税人的利益，并促使中国加快晶片研发进程。
+
+美国国会参众两院早前一致通过这项法案，旨在进一步限制美国企业向中国、古巴、伊朗、俄罗斯和朝鲜出口最先进的人工智能晶片，并建立新的安全机制，防止晶片被非法走私。
+
+报道指出，如果特朗普否决法案，国会只需以最少三分之二的票数，就能推翻他的决定。不过，特朗普不签署、也不否决法案，既能避免国会这么做，也能表达不满。
+
+中国商务部早前批评美国滥用国家安全概念。中方也警告，法案将给全球贸易带来巨大冲击和混乱，并表示如果特朗普签署法案，中方将采取反制措施。
+
+標籤：特朗普、先进晶片、Donald Trump
 
 
 ---
@@ -1420,58 +1392,6 @@ Axis银行称已采取防范和补救措施，业务运作没有受到影响。
 
 
 ---
-### 金正恩盛赞新滑雪度假村 女儿金主爱大展滑雪身手
-
-*2026-12-27 23:22｜8world*
-
-摘要：金正恩26日携妻女出席三池渊新滑雪度假村开幕，称工程体现劳动党建设政策成功。
-
-金正恩希望当地发展为滑雪胜地，促进人民体能训练并提升生活水平。
-
-金主爱现场滑雪；韩国国情院认为，她正被培养为金正恩接班人。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F2712daughterkju.jpg%3Fitok%3DKk0WIFA4&q=75"></div>
-
-金正恩与妻子观看女儿在三池渊滑雪，朝鲜高级官员则在一旁为她欢呼。（图：劳动新闻）
-
-朝鲜领导人金正恩携妻女出席新滑雪度假村开幕仪式，并盛赞这项工程体现执政劳动党“革命建设政策“的成功。被外界视为潜在接班人的女儿金主爱也在现场一展滑雪身手。 路透社引述朝鲜中央通讯社报道，金正恩星期六（26日）出席位于朝鲜三池渊（Samjiyon）、靠近中国边境的山地滑雪度假村开幕仪式。 金正恩赞扬这项工程展现了高水平的建设能力，并希望当地发展成为具有吸引力的滑雪胜地，既能促进朝鲜人民的体能训练，也能提升人民的文明生活水平。 金正恩自2011年掌权以来，投入大量资源兴建度假村、水上乐园及住宅区等设施，以促进国家经济发展，也因此在执政初期获得“建设大师“的称号。
-
-朝鲜官媒发布的画面显示，金正恩携妻女及多名劳动党和军方高级官员出席开幕仪式。 身穿长款皮衣的金主爱从滑雪坡道滑下，随后在父母及现场官员面前停下。金正恩开怀大笑，现场官员也为她喝彩。 金主爱近年来频频陪同父亲出席重要公开活动。韩国国家情报院认为，她正被培养为金正恩的接班人。
-
-標籤：金正恩、金主爱、朝鲜、接班人、Kim Jong Un
-
-
----
-### 胡塞武装炮轰利雅得 两女被导弹碎片击中身亡
-
-*2026-12-27 22:02｜8world*
-
-摘要：沙特领导联军与也门胡塞武装交火升温，利雅得有2名妇女被拦截导弹碎片击中身亡。
-
-胡塞武装称，沙特星期六袭击也门多处民宅，造成至少6人死亡、30多人受伤。
-
-沙特联军公布视频称，在也门拉斯伊萨港附近攻击4艘涉嫌未经批准入境、走私物资给胡塞武装的船只。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-沙特阿拉伯领导的联军同也门胡塞武装的交火持续升温。沙特首都利雅得有两名妇女被拦下的胡塞武装导弹碎片击中身亡。
-
-胡塞武装星期六声称，沙特对也门多处民宅发动袭击，造成至少6人丧命，30多人受伤。
-
-胡塞武装随后炮轰沙特首都。有两名外国妇女被导弹碎片击中后不治，另外24人受伤，当中过半是外籍人士。
-
-另外，沙特领导的联军星期六也公布了视频，显示军队在也门的拉斯伊萨港附近水域，攻击了四艘船，指这些船只违反了联合国的审查和认证机制，未经批准驶入也门水域，并试图走私关键物品给胡塞武装组织。
-
-標籤：沙特阿拉伯、也门胡塞武装组织、导弹、Saudi Arabia、Houthis、missiles
-
-
----
 ### 中国完成对美两项贸易壁垒调查 将适时公布结果
 
 *2026-12-28 06:50｜8world*
@@ -1518,7 +1438,7 @@ Axis银行称已采取防范和补救措施，业务运作没有受到影响。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_223630.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>梁杰财的老家。（图：红星新闻）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_223630.png%3Fitok%3DLjzFTSGT&q=75"></div><p align="center"><em>梁杰财的老家。（图：红星新闻）</em></p>
 
 在美国纽约遇袭身亡的华裔厨师梁杰财，其 75 岁母亲今天（ 27 日）终于得知儿子离世的消息。
 
@@ -1849,3 +1769,81 @@ Axis银行称已采取防范和补救措施，业务运作没有受到影响。
 视频曝光后，不少网民赞赏餐厅经理坚持原则，没有因对方的网红身份而给予特殊待遇。
 
 標籤：美国、Hong Kong、餐馆、网红、优先座位
+
+
+---
+### 新柔地铁通车或提振令吉 分析：跨境消费对汇率影响有限
+
+*2026-12-27 20:53｜朱静盈*
+
+摘要：分析员预计，2027年上半年新元兑令吉将在3.15至3.23区间波动。
+
+农历新年跨境消费和新柔地铁明年通车料为令吉带来温和支撑，但影响有限。
+
+令吉主要走势仍取决于宏观经济、外来投资、美元与人民币走势，以及马美货币政策。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fistock-680961888.jpg%3Fitok%3DmdQoH5uq&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+新柔地铁明年通车及农历新年跨境消费将对令吉带来温和的正面影响，主要驱动因素仍是宏观经济、外来投资与货币政策。受访的汇率分析员预计，2027年上半年新元兑令吉将在3.15至3.23区间波动。
+
+农历新年将至，跨境购物及汇款活动预计增加，但分析师认为，相关季节性需求对令吉汇率的支撑有限。
+
+马来亚银行外汇研究与策略主管安迪（Saktiandi Supaat）接受《8视界新闻网》访问时指出，这段期间可能增加令吉需求，为汇率提供短暂支撑，但这并不意味着令吉每年都会在佳节前升值。
+
+华侨银行外汇策略师沈茂雄（Sim Moh Siong）认为，相比农历新年前的跨境消费和汇款，美国联邦储备局的货币政策，以及美元和人民币走势，对令吉汇率的影响更大。
+
+此外，备受关注的新柔地铁系统（RTS Link）预计明年通车，将促进新马跨境往来和消费，增加市场对令吉的需求。
+
+花旗银行亚洲新兴市场利率及外汇策略主管罗希特·加格（Rohit Garg）表示，新柔地铁通车有望刺激消费，并对令吉带来正面影响。
+
+安迪也指出，新柔地铁配合柔新经济特区的发展，有望加强两国经济联系，吸引更多企业投资、创造就业机会，并增加服务业收入，为令吉提供更持久的支撑。
+
+沈茂雄则认为，跨境消费增加将为令吉带来温和的正面影响，但资金流动的规模可能不足以成为影响汇率的因素。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fistock-179671898.jpg%3Fitok%3DQKA0DA9M&q=75"></div>
+
+马来亚银行外汇研究与策略主管安迪表示，近期令吉兑新元走弱，部分原因是新元表现异常强劲，但这不一定意味着马国经济基本面恶化。
+
+根据马来亚银行预测，马国经济明年将增长4.8%，国内需求会逐渐成为主要的增长动力，加上该行预计，马国国家银行将在2027年加息25个基点，把政策利率（policy rate）提高至3%，也有助提升令吉资产的吸引力。
+
+他也指出，马国将继续受惠于人工智能相关投资、半导体需求、数据中心发展，以及柔佛-新加坡经济特区（JS-SEZ）带来的投资机会。随着各项投资承诺逐步转化为实际投资、生产能力及出口收入，将为令吉提供更持久的支撑。
+
+安迪预计，2027年上半年新元兑令吉汇率将大致维持在3.23左右，期间可能出现短暂波动。
+
+华侨银行外汇策略师沈茂雄（Sim Moh Siong）受访时表示，令吉短期内或会走弱，但之后有望逐步回升。该行预期，到了2027年年中，1新元可兑换约3.17令吉。
+
+他指出，美国联邦储备局维持鹰派货币政策立场，以及美国收紧晶片出口管制，将是短期影响令吉走势的不利因素。
+
+不过，马国国家银行可能加息、当地经济保持稳健增长，以及人民币逐步升值，预计为令吉提供支撑。
+
+渣打银行东南亚经济学家兼外汇分析师许添威（Jonathan Koh）预计，明年上半年1新元可兑换约3.15令吉。
+
+他指出，马国持续吸引外国投资，有助支撑令吉，但两国利率差距可能限制令吉短期升值。
+
+此外，渣打银行预计，未来几个月美元将走强，新元可能承受贬值压力。不过，新加坡经济基础稳健，预计可减缓新元的跌幅。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fsd-ringgit.png%3Fitok%3DMkkCGLe3&q=75"></div>
+
+花旗银行亚洲新兴市场利率及外汇策略主管罗希特·加格（Rohit Garg）指出，新元兑一篮子货币的汇率预计保持稳定，而令吉整体走势也相对平稳。
+
+该行预计，1新元可兑换约3.20至3.23令吉。
+
+不过，随着美元在2027年下半年预计普遍走弱，新元兑令吉汇率有望进一步下降，意味着令吉兑新元走强。
+
+综合四家银行观点，2027年上半年新元兑令吉预计将在3.15至3.23区间波动。新柔地铁通车和农历新年跨境消费虽为令吉带来一定支撑，但主要影响仍来自宏观经济、外来投资与货币政策等中长期因素。
+
+標籤：新元、令吉、RTS、新柔地铁、跨境
+
+
+---
+### 美国华尔街股市圣诞前夕全面上扬
+
+*2026-12-25 06:35｜8world*
+
+美国华尔街股市在圣诞节前夕，全面上扬。美国股市提早收市。道琼斯工商指数起433点，报5万零539点；标准与普尔500指数升高52点，报7431点；反映科技股走势的纳斯达克指数则上扬158点，报2万5187点。交易员说，美中双方同意把贸易休战期延长六个月，提振了市场信心。另外，大型科技股表现强劲也带动股市上扬。
+
+標籤：美国华尔街股市、美国、United States、道琼斯工商指数、标准与普尔500指数、纳斯达克指数

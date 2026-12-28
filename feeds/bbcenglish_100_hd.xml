@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-28T00:53:17+00:00</updated>
+  <updated>2026-12-28T03:49:15+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -51,14 +51,14 @@
     <published>2026-12-27T23:45:03+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo</id>
-    <title>Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services</title>
-    <updated>2026-12-27T19:16:26+00:00</updated>
-    <content type="html"><![CDATA[<p>Rail authorities have warned of "severe disruption" on popular routes in northern England and into Scotland.
+    <id>https://www.bbc.co.uk/news/articles/c6702ldj0r45o</id>
+    <title>Why the pressure on Burnham to deliver will ratchet up in 2027</title>
+    <updated>2026-12-28T03:49:15+00:00</updated>
+    <content type="html"><![CDATA[<p>The prime minister has announced his plans for the next 10 years - but what about the next 12 months?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo"/>
-    <summary>Rail authorities have warned of "severe disruption" on popular routes in northern England and into Scotland.</summary>
-    <published>2026-12-27T19:16:26+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6702ldj0r45o"/>
+    <summary>The prime minister has announced his plans for the next 10 years - but what about the next 12 months?</summary>
+    <published>2026-12-28T03:49:15+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cm700qxlwqylo</id>
@@ -71,14 +71,34 @@
     <published>2026-12-27T19:07:14+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6wyy9080x2mo</id>
+    <title>Singapore becomes first country to charge Megaspeed in Nvidia chip scandal</title>
+    <updated>2026-12-28T03:37:58+00:00</updated>
+    <content type="html"><![CDATA[<p>The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6wyy9080x2mo"/>
+    <summary>The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.</summary>
+    <published>2026-12-28T03:37:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo</id>
+    <title>Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services</title>
+    <updated>2026-12-27T19:16:26+00:00</updated>
+    <content type="html"><![CDATA[<p>Rail authorities have warned of "severe disruption" on popular routes in northern England and into Scotland.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo"/>
+    <summary>Rail authorities have warned of "severe disruption" on popular routes in northern England and into Scotland.</summary>
+    <published>2026-12-27T19:16:26+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cw2447qzr0vro</id>
     <title>Serbia's student-led movement declares victory in presidential election</title>
-    <updated>2026-12-27T21:08:48+00:00</updated>
+    <updated>2026-12-28T03:10:33+00:00</updated>
     <content type="html"><![CDATA[<p>Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw2447qzr0vro"/>
     <summary>Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.</summary>
-    <published>2026-12-27T21:08:48+00:00</published>
+    <published>2026-12-28T03:10:33+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo</id>
@@ -89,6 +109,66 @@
     <link href="https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo"/>
     <summary>Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.</summary>
     <published>2026-12-27T15:45:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/weather/articles/cm788w68y0vdo</id>
+    <title>Colder air to return to UK this week with chances for snow</title>
+    <updated>2026-12-28T03:12:53+00:00</updated>
+    <content type="html"><![CDATA[<p>After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/weather/articles/cm788w68y0vdo"/>
+    <summary>After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.</summary>
+    <published>2026-12-28T03:12:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o</id>
+    <title>'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues</title>
+    <updated>2026-12-27T18:22:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Simon Harris says the Irish government will step up its planning for unification in the new year.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o"/>
+    <summary>Simon Harris says the Irish government will step up its planning for unification in the new year.</summary>
+    <published>2026-12-27T18:22:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro</id>
+    <title>Surprise sisters and epic adventures - five remarkable stories we heard this year</title>
+    <updated>2026-12-28T02:36:18+00:00</updated>
+    <content type="html"><![CDATA[<p>We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro"/>
+    <summary>We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.</summary>
+    <published>2026-12-28T02:36:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo</id>
+    <title>Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary?</title>
+    <updated>2026-12-28T01:01:56+00:00</updated>
+    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world over the last three months of 2026.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo"/>
+    <summary>How much attention did you pay to what happened in the world over the last three months of 2026.</summary>
+    <published>2026-12-28T01:01:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro</id>
+    <title>You don't need a receipt - your rights to return Christmas presents</title>
+    <updated>2026-12-28T00:45:30+00:00</updated>
+    <content type="html"><![CDATA[<p>Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro"/>
+    <summary>Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.</summary>
+    <published>2026-12-28T00:45:30+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ck877d4jv8rxo</id>
+    <title>The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'</title>
+    <updated>2026-12-28T00:53:17+00:00</updated>
+    <content type="html"><![CDATA[<p>A first look at what is dominating Monday's front page headlines.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck877d4jv8rxo"/>
+    <summary>A first look at what is dominating Monday's front page headlines.</summary>
+    <published>2026-12-28T00:53:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq788x74yjz2o</id>
@@ -111,66 +191,6 @@
     <published>2026-12-27T21:44:15+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o</id>
-    <title>'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues</title>
-    <updated>2026-12-27T18:22:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Simon Harris says the Irish government will step up its planning for unification in the new year.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o"/>
-    <summary>Simon Harris says the Irish government will step up its planning for unification in the new year.</summary>
-    <published>2026-12-27T18:22:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3x22jev7rpqo</id>
-    <title>US northeast braces for another powerful winter storm</title>
-    <updated>2026-12-27T22:04:40+00:00</updated>
-    <content type="html"><![CDATA[<p>Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3x22jev7rpqo"/>
-    <summary>Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.</summary>
-    <published>2026-12-27T22:04:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck877d4jv8rxo</id>
-    <title>The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'</title>
-    <updated>2026-12-28T00:53:17+00:00</updated>
-    <content type="html"><![CDATA[<p>A first look at what is dominating Monday's front page headlines.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck877d4jv8rxo"/>
-    <summary>A first look at what is dominating Monday's front page headlines.</summary>
-    <published>2026-12-28T00:53:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck987736p3v4o</id>
-    <title>Korean food is having a global moment but is struggling at home</title>
-    <updated>2026-12-26T23:05:52+00:00</updated>
-    <content type="html"><![CDATA[<p>The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck987736p3v4o"/>
-    <summary>The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.</summary>
-    <published>2026-12-26T23:05:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o</id>
-    <title>Deluxe albums are keeping us hooked - for better or worse</title>
-    <updated>2026-12-27T07:36:04+00:00</updated>
-    <content type="html"><![CDATA[<p>Artists are adding to albums to keep us listening, but some critics question the quality of the music.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o"/>
-    <summary>Artists are adding to albums to keep us listening, but some critics question the quality of the music.</summary>
-    <published>2026-12-27T07:36:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o</id>
-    <title>Five WSL players we should all know about for 2027</title>
-    <updated>2026-12-27T08:35:14+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Sport takes a look at five under-the-radar players in the Women's Super League.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o"/>
-    <summary>BBC Sport takes a look at five under-the-radar players in the Women's Super League.</summary>
-    <published>2026-12-27T08:35:14+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cv8eedpjkle5o</id>
     <title>Man charged with murder of teen stabbed in Eltham</title>
     <updated>2026-12-27T15:14:10+00:00</updated>
@@ -181,14 +201,14 @@
     <published>2026-12-27T15:14:10+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3y0085rxvlko</id>
-    <title>El Niño-linked heatwave in Bolivia kills 13, president says</title>
-    <updated>2026-12-27T13:34:38+00:00</updated>
-    <content type="html"><![CDATA[<p>President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.
+    <id>https://www.bbc.co.uk/news/articles/c3x22jev7rpqo</id>
+    <title>US northeast braces for another powerful winter storm</title>
+    <updated>2026-12-27T22:04:40+00:00</updated>
+    <content type="html"><![CDATA[<p>Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3y0085rxvlko"/>
-    <summary>President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.</summary>
-    <published>2026-12-27T13:34:38+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c3x22jev7rpqo"/>
+    <summary>Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.</summary>
+    <published>2026-12-27T22:04:40+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cv5yye85lrrro</id>
@@ -211,34 +231,14 @@
     <published>2026-12-27T19:55:12+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo</id>
-    <title>US ambassador says Cuba's regime is 'shaky' as military activity draws attention</title>
-    <updated>2026-12-27T08:33:11+00:00</updated>
-    <content type="html"><![CDATA[<p>UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.
+    <id>https://www.bbc.co.uk/news/articles/c3y0085rxvlko</id>
+    <title>El Niño-linked heatwave in Bolivia kills 13, president says</title>
+    <updated>2026-12-27T13:34:38+00:00</updated>
+    <content type="html"><![CDATA[<p>President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo"/>
-    <summary>UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.</summary>
-    <published>2026-12-27T08:33:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmrllk3glgp1o</id>
-    <title>Two women killed by intercepted Houthi missile debris in Riyadh, officials say</title>
-    <updated>2026-12-27T12:01:12+00:00</updated>
-    <content type="html"><![CDATA[<p>The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmrllk3glgp1o"/>
-    <summary>The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.</summary>
-    <published>2026-12-27T12:01:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c68005drrme8o</id>
-    <title>Tributes to men killed in Christmas Day house fire</title>
-    <updated>2026-12-27T19:27:49+00:00</updated>
-    <content type="html"><![CDATA[<p>Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c68005drrme8o"/>
-    <summary>Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.</summary>
-    <published>2026-12-27T19:27:49+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c3y0085rxvlko"/>
+    <summary>President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.</summary>
+    <published>2026-12-27T13:34:38+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmd773pyq2pyo</id>

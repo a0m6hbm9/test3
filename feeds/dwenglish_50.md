@@ -1,3 +1,13 @@
+### Sheikh Hasina on her way to Bangladesh border — reports
+
+*2026-12-28 02:53*
+
+Former Bangladeshi Prime Minister Sheikh Hasina is in India's West Bengal and heading for the Petrapole-Benapole border. Dhaka insists she will be arrested if she enters the country.
+
+標籤：News
+
+
+---
 ### Serbia's student movement declares victory in presidential election
 
 *2026-12-27 20:31*
@@ -183,16 +193,6 @@ The Ukrainian president warned that "massive" Russian strikes are possible befor
 *2026-12-26 16:03*
 
 Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?
-
-標籤：World
-
-
----
-### Fact check: Did you fall for these viral fakes in 2026?
-
-*2026-12-26 15:50*
-
-From election interference and AI-generated fakes to wartime propaganda and heat wave myths, DW Fact Check debunked more than 100 viral falsehoods in 2026. Here are the narratives that defined the year.
 
 標籤：World
 
