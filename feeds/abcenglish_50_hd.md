@@ -1,3 +1,23 @@
+### Man charged over 1970 killing of teenage girl in Colorado
+
+*2026-12-28 01:21*
+
+After 56 years, police have made an arrest in relation to the killing of US 15-year-old Marilee Burt.
+
+標籤：Courts、Missing Person、Crime
+
+
+---
+### Couple airlifted from sinking jetski after tangled rope causes damage
+
+*2026-12-28 00:55｜Gemma Ferguson*
+
+Two people have been rescued by a helicopter after their jetski was damaged near a remote NT island, with tidal conditions complicating the rescue mission.
+
+標籤：Marine Incidents、Police
+
+
+---
 ### The island that is 'the nearest thing to utopia' is at a turning point
 
 *2026-12-27 23:37｜James Tugwell*
@@ -8,11 +28,11 @@ Next to a former leper colony on an island that was once home to a punitive gove
 
 
 ---
-### Grampians visitors asked to leave before Tuesday's catastrophic fire danger
+### Parks closed, trains and buses cancelled as Victoria prepares for catastrophic fire danger
 
 *2026-12-27 23:35｜Tyrone Dalton*
 
-Parks Victoria is asking campers in parks in the state's north and west to leave today because it will close all parks in the Wimmera and Mallee fire weather districts tomorrow.
+Parks Victoria is asking campers in parks in the state's north and west to leave today, while some regional train and bus services will be cancelled on Tuesday due to catastrophic fire danger forecast in the Wimmera and Mallee.
 
 標籤：Fires、Emergency Services、Disaster and Emergency Response
 
@@ -225,23 +245,3 @@ From rogue AI hacks to the global impact of a narrow shipping route in the Middl
 A used car dealer in Cairns and a fraudulent demerit point scheme shared the same phone number. Calling it exposed a scam hidden within a tangled web of AI deepfakes.
 
 標籤：Scams and Fraud、AI、Traffic Offences、Social Media
-
-
----
-### Plastic rubbish floats from Indonesia to Victorian coastline
-
-*2026-12-27 18:41｜Jean Bell*
-
-New modelling estimates the amount of overseas plastic washing up on Australian shores will double by 2050.
-
-標籤：Oceans、Environmental Impacts、Environmental Health、Environmental Policy、Fishing and Aquaculture Industry、Recreational Fishing、Community Organisations、Volunteering
-
-
----
-### Body of missing kayaker found in lake in Victoria's north
-
-*2026-12-27 18:37*
-
-Police divers found a man's body on Sunday night at Kangaroo Lake, south-east of Swan Hill.
-
-標籤：Accidents and Emergency Incidents

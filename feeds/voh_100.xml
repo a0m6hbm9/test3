@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://voh.mnd.gov.tw/tw/News/ugC_News.aspx?CID=1</id>
   <title>漢聲廣播電臺 VOH（國防部）</title>
-  <updated>2026-12-25T00:00:00+00:00</updated>
+  <updated>2026-12-28T00:00:00+00:00</updated>
   <author>
     <name>漢聲廣播電臺 VOH（國防部）</name>
   </author>
@@ -10,6 +10,27 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fvoh.mnd.gov.tw.ico</icon>
   <subtitle>漢聲廣播電臺 VOH（國防部） 自動轉載 ─ 授權：版權屬漢聲廣播電臺及公眾</subtitle>
+  <entry>
+    <id><![CDATA[https://voh.mnd.gov.tw/tw/News/ugC_News_Detail.aspx?CID=1&ID=14920&P=1]]></id>
+    <title>今日中共機艦襲擾動態</title>
+    <updated>2026-12-28T00:00:00+00:00</updated>
+    <author>
+      <name>本網站由〔uGear 優吉兒網頁設計〕設計與製作</name>
+    </author>
+    <content type="html"><![CDATA[<p>中華民國115年12月27日(星期日)0600時至115年12月28日(星期一)0600時止。迄0600時止，偵獲共艦6艘，持續在臺海周邊活動。國軍運用任務機、艦岸及置飛彈系統嚴密佈控監控與應處。
+</p>]]></content>
+    <link href="https://voh.mnd.gov.tw/tw/News/ugC_News_Detail.aspx?CID=1&amp;ID=14920&amp;P=1"/>
+    <summary>中華民國115年12月27日(星期日)0600時至115年12月28日(星期一)0600時止。迄0600時止，偵獲共艦6艘，持續在臺海周邊活動。國軍運用任務機、艦岸及置飛彈系統嚴密佈控監控與應處。</summary>
+    <category term="漢聲廣播電臺"/>
+    <category term="漢聲"/>
+    <category term="電臺"/>
+    <category term="國防部新聞"/>
+    <category term="廣播"/>
+    <category term="臺灣國軍媒體"/>
+    <category term="臺灣"/>
+    <category term="經典回放"/>
+    <published>2026-12-28T00:00:00+00:00</published>
+  </entry>
   <entry>
     <id><![CDATA[https://voh.mnd.gov.tw/tw/News/ugC_News_Detail.aspx?CID=1&ID=14918&P=1]]></id>
     <title>陸軍工兵訓練中心辦理心輔講座 強化官兵自傷防治</title>
@@ -819,27 +840,6 @@
 </p>]]></content>
     <link href="https://voh.mnd.gov.tw/tw/News/ugC_News_Detail.aspx?CID=1&amp;ID=14879&amp;P=1"/>
     <summary>（記者 黃畹棋/綜合報導）為精進官兵戰場應變與戰時救護效能，陸軍第三地區支援指揮部龍潭甲型聯合保修廠日前實施基地鑑測－戰傷救護測驗項目，本次測驗以「戰場自救互救」為核心，採情境模擬方式，結合戰術止血帶、加壓止血繃帶操作、敵火下救護及傷患搬運等課目，透過高壓環境下的實務驗證，強化戰場下臨機應變與協同，檢視官兵戰傷應處能力。廠長侯上校表示，戰傷救護除了考驗官兵抗壓力，更是訓練在敵火威脅及惡劣環境下作業的心理素質，官兵須確依要領壓低姿勢、評估傷勢、快速止血並後送至安全區域，期勉全體同仁藉由持續演練熟稔處置流程，進而提升部隊整體維保戰力與戰場存活率。（供稿/陸軍第三地區支援指揮部龍潭甲型聯合保修廠）</summary>
-    <category term="漢聲廣播電臺"/>
-    <category term="漢聲"/>
-    <category term="電臺"/>
-    <category term="國防部新聞"/>
-    <category term="廣播"/>
-    <category term="臺灣國軍媒體"/>
-    <category term="臺灣"/>
-    <category term="經典回放"/>
-    <published>2026-12-18T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://voh.mnd.gov.tw/tw/News/ugC_News_Detail.aspx?CID=1&ID=14878&P=1]]></id>
-    <title>陸軍第二地區支援指揮部反毒巡查 確維部隊純淨</title>
-    <updated>2026-12-18T00:00:00+00:00</updated>
-    <author>
-      <name>本網站由〔uGear 優吉兒網頁設計〕設計與製作</name>
-    </author>
-    <content type="html"><![CDATA[<p>（記者 黃畹棋/綜合報導）為深化毒品防制工作，陸軍第二地區支援指揮部臺東丙型聯合保修廠日前申請臺東憲兵隊緝毒犬分組，入營實施毒品查察作業，針對官兵寢室、辦公室及公共區域等場所，進行全面性嗅聞檢查，透過緝毒犬專業嗅聞能力，落實營區安全維護與毒品防制工作，有效防杜毒品危害部隊，展現國軍堅定反毒及貫徹毒品「零容忍」之政策決心。指揮官廖上校表示，毒品防制是維護部隊紀律及鞏固戰力的重要環節，期勉本部官兵能建立反毒警覺，深化「識毒、拒毒、反毒」觀念，透過常態性安全查察及落實生活管理，從源頭杜絕毒品危害，共同營造健康、安全且純淨的部隊環境。（供稿/陸軍第二地區支援指揮部臺東丙型聯合保修廠）
-</p>]]></content>
-    <link href="https://voh.mnd.gov.tw/tw/News/ugC_News_Detail.aspx?CID=1&amp;ID=14878&amp;P=1"/>
-    <summary>（記者 黃畹棋/綜合報導）為深化毒品防制工作，陸軍第二地區支援指揮部臺東丙型聯合保修廠日前申請臺東憲兵隊緝毒犬分組，入營實施毒品查察作業，針對官兵寢室、辦公室及公共區域等場所，進行全面性嗅聞檢查，透過緝毒犬專業嗅聞能力，落實營區安全維護與毒品防制工作，有效防杜毒品危害部隊，展現國軍堅定反毒及貫徹毒品「零容忍」之政策決心。指揮官廖上校表示，毒品防制是維護部隊紀律及鞏固戰力的重要環節，期勉本部官兵能建立反毒警覺，深化「識毒、拒毒、反毒」觀念，透過常態性安全查察及落實生活管理，從源頭杜絕毒品危害，共同營造健康、安全且純淨的部隊環境。（供稿/陸軍第二地區支援指揮部臺東丙型聯合保修廠）</summary>
     <category term="漢聲廣播電臺"/>
     <category term="漢聲"/>
     <category term="電臺"/>

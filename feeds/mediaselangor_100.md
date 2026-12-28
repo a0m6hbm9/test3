@@ -1,3 +1,133 @@
+### 专家：轨道交通效益不限交通领域 提升人民整体福祉
+
+*2026-12-28 02:00｜Nurdini Rosliza*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ea36db0df0ab5e19e7213362d78208bb.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>专家：轨道交通效益不限交通领域 提升人民整体福祉</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7f1a0ff35558e5857e811bd5343ed115.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/3fc7d372367fa534919d14fce19cf677.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/d6dea63cda248d12d9aa948c48495661.jpg?w=800&ssl=1&quality=75"></div>
+
+（莎阿南28日讯）发展轨道交通基础设施不仅能提升公共交通的便利性，也有望通过提高劳动力生产力、增强民众购买力，以及带动车站周边商业活动，进一步推动雪兰莪州经济增长。
+
+博特拉商学院（PBS）工商管理硕士课程主任阿末拉兹曼教授指出，高效率的轨道交通系统能够减少交通阻塞所造成的生产力损失，同时方便员工往返住家与工作地点。
+
+他接受《雪兰莪媒体》访问时表示，完善的交通系统也能让员工接触更广泛地区的就业机会，减少依赖私人交通工具。
+
+“当劳动力流动变得更加便利和高效时，不仅员工受惠，也有助于企业及工业领域维持顺畅运作，尤其是需要大量人力流动的行业。”
+
+阿末拉兹曼指出，除了提高生产力，轨道交通建设也有助于减轻家庭生活成本，尤其是降低拥有及使用私人交通工具所带来的经济负担。
+
+他解释，拥车成本不仅涉及购车价格，还包括燃油、停车费及日常通勤等持续性支出，这些费用都可能加重家庭经济负担。
+
+“当民众拥有更高效的公共交通选择时，便能减轻日常通勤的经济负担，将节省下来的收入用于其他生活需求。”
+
+他说，这将间接提高民众的购买力及生活素质。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/754137cd3048d9a025cbef63a3d6bd4b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Pakar cadang perkenal sistem tram di bandar</em></p>
+
+另一方面，阿末拉兹曼表示，轨道交通建设也可通过公交导向型发展（TOD）模式，创造新的经济增长机会，使车站周边地区成为商业及经济活动中心。
+
+他说，轨道交通车站的建设能够刺激零售及服务业发展，同时为中小型企业创造拓展业务的机会。
+
+随着更多乘客使用轨道交通，车站附近的商店也有望迎来更多顾客，为当地商家带来经济效益。
+
+“例如，民众前往车站搭乘列车时，也可能顺道光顾附近的餐饮店及商店。”
+
+“这些消费不仅能让当地商家受惠，也有助于创造就业机会，带动轨道沿线的新经济活动。”
+
+阿末拉兹曼指出，便利的轨道交通网络也有望提高周边房地产项目的吸引力，尤其是邻近车站的住宅区。
+
+他说，公共交通的便利程度已成为购屋者考量的因素之一，房地产发展商也经常将交通便利作为推销住宅项目的卖点。
+
+“当一个地区拥有良好的交通连接，便有潜力提高房地产价值，并吸引更多商业发展项目。”
+
+“这不仅能提升有关地区的经济价值，也将创造更广泛的投资及商业机会。”
+
+他强调，轨道交通基础设施建设应被视为一项长期投资，其效益不仅局限于交通领域，更能够加强雪州的经济竞争力，并提升人民的整体福祉。
+
+標籤：轨道交通、经济增长、通勤、公共交通
+
+
+---
+### 印尼机场展开毒品筛检 5人结果呈阳性
+
+*2026-12-28 01:43｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7def70bce133f3e9415b9fabdd5a3a0b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>印尼机场展开毒品筛检 5人结果呈阳性</em></p>
+
+（丹格朗27日讯）印尼万丹省丹格朗苏加诺-哈达国际机场（Lapangan Terbang Antarabangsa Soekarno-Hatta）于上周六展开尿液毒品检测行动，并从153名航空公司机组人员中，发现5人的检测结果呈阳性反应。
+
+据印尼安塔拉通讯社（ANTARA）报道，苏加诺-哈达机场警察局局长汉德里奥高级警监指出，这项行动主要针对飞行员及客舱机组人员，旨在确保航空安全。
+
+“这项行动旨在确保机组人员不受毒品影响，让乘客能够安全、舒适地出行。”
+
+他表示，在153名接受筛检的机组人员中，148人的检测结果呈阴性，其余5人则呈阳性。
+
+他强调，当局已对上述5人展开进一步调查行动。
+
+他说，警方也正与相关的航空公司协调，以研究可能采取的纪律处分，同时要求国家肃毒局（BNN）评估并调查疑似毒品物质的来源。
+
+汉德里奥提及，这项综合执法行动由印尼国家警察刑事调查局毒品犯罪调查处的苏纳里奥警察准将率领，涉及多个机构逾100名执法人员。
+
+参与行动的人员包括31名机场警员、62名雅加达首都警察局肃毒组警员，以及8名医疗与卫生单位人员。
+
+汉德里奥也呼吁民众，若发现任何涉嫌滥用或贩运毒品的活动，应立即向附近的执法人员举报，或拨打印尼国家警察24小时免费紧急热线110。
+
+“让我们携手打击非法毒品贩运活动，保护下一代免受毒品危害。”
+
+標籤：印尼、机场、毒品筛检
+
+
+---
+### 道北日本岛河岸惊现男尸
+
+*2026-12-28 01:29｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0a13be644adb58dc488c0f5f53c4737e.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>道北日本岛河岸惊现男尸</em></p>
+
+（道北28日讯）位于巴西北根希里（Pasir Pekan Hilir）日本岛（Pulau Jepun）一带的河岸，昨日惊现一具男性遗体。
+
+道北警区主任莫哈末凯里助理总监指出，警方于昨日下午4时33分接获报案，一名男子于当天下午2时30分，在上述地点采摘蔬菜时发现一具遗体。
+
+他昨日发文告表示，经家属辨认，证实死者为来自甘榜峇鲁、年仅20岁的男子。
+
+“初步调查显示，截至目前，案件未发现涉及任何刑事成分，死者遗体已被送往道北医院进行验尸，以确定真正死因。”
+
+此外，他也劝请公众勿对此案作出任何揣测，或散播未经证实的消息。
+
+警方也呼吁任何掌握案件相关线索的民众，联系道北警区总部：09-725 7222，以提供情报助查。
+
+標籤：男尸、道北、警区主任
+
+
+---
+### “重返校园”市集今2地点举办 所有开学用品折扣30%
+
+*2026-12-28 01:15｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/139b93a484d8b0d8baa87e5ac39d3d34.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>“重返校园”市集今2地点举办 所有开学用品折扣30%</em></p>
+
+（莎阿南28日讯）由受惠群体经济发展公司（TERAS）主办的“昌明慈悯促销：重返校园”活动，将于今日举办，让家长有机会以更实惠的价格，购买各类开学用品。
+
+这项活动提供高达30%的折扣，涵盖校服、书包、校鞋及文具等开学用品。
+
+除了开学用品外，该促销活动也涵盖日常生活必需品及食品。
+
+根据TERAS脸书所发布的帖文显示，这项与国内贸易及生活成本部（KPDN）合作举办的活动，将在以下两个地点举行：
+
+万津峇都10里努鲁依曼清真寺（Masjid Nurul Iman, Batu 10, Banting） ；时间：上午10时至下午5时
+
+加影雪兰莪伊斯兰大学（UIS）学生村（Student Village）毗邻的Propem商业区（Ruang Niaga Propem） ；时间：上午9时至下午2时
+
+主办方也提醒民众自备购物袋，皆因现场不提供塑料袋。
+
+標籤：重返校园、开学用品、促销市集
+
+
+---
 ### 东铁通车未满两周传电缆失窃 民众促加强保安防列车延误
 
 *2026-12-28 00:55｜Aida Nyan*
@@ -492,60 +622,6 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 
 ---
-### 金銮今年拨24万令吉 助非穆斯林宗教团体
-
-*2026-12-27 09:01｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2F367c01e0387aca9ddbc4d71e111ceaad.jpg&q=75"></div><p align="center"><em>金銮今年拨24万令吉 助非穆斯林宗教团体</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2F4892844fcc569cb59f67e98b239ff5b3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F340bdcb73aaba2366f18cac6ad45207e.jpg&q=75"></div>
-
-（莎阿南27日讯）金銮州选区今年共拨出24万令吉予非穆斯林社群的，作为支持宗教场所、宗教组织及社区活动的经费。
-
-金銮区州议员黄思汉指出，这笔拨款体现持续推动包容共融的努力，旨在加强不同种族及宗教背景居民之间的联系。
-
-“一个和谐的社会，始于彼此尊重、理解与体谅，不论种族或宗教信仰，都应该如此。
-
-“在金銮，每一个群体都肩负着维系共同和谐的责任。 ”
-
-黄思汉也是雪州投资、贸易及公共交通行政议员及雪州佛教、基督教、兴都教、锡克教与道教委员会（LIMAS）联合主席，今日在脸书发文时，如是指出。
-
-他说，在这笔拨款中，雪州政府非穆斯林拨款占11万2000令吉，惠及6个宗教场所及宗教组织。
-
-其余12万8000令吉则由金銮服务中心拨出，用于支持社区活动、维修工程及特别一次性拨款。
-
-他也强调，必须确保各项援助能够惠及选区内不同群体，包括宗教组织及宗教场所。
-
-“身为人民代议士，我有责任确保所有群体的需求都获得应有的关注，包括协助宗教场所及宗教组织。 ”
-
-標籤：黄思汉、非穆斯林宗教场所
-
-
----
-### 外劳顾柜台兼售卖酒类违例 梳邦再也市厅扣押执照及物品
-
-*2026-12-27 08:44｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F93518995d8850789df98ece37ea155a6.jpg&q=75"></div><p align="center"><em>外劳顾柜台兼售卖酒类违例 梳邦再也市厅扣押执照及物品</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F100fc36cfa5a967acf2334ee9ba30119.jpg&q=75"></div>
-
-（莎阿南27日讯）梳邦再也市政厅（MBSJ）日前在沙登岭展开执法行动，发现一家商店违反营业执照条例，包括由外籍员工负责柜台工作及售卖酒类饮品，因此扣押店内物品及营业执照。
-
-梳邦再也市政厅通过脸书发文指出，执法人员于本月23日展开检查时，发现有关商店违反营业执照规定，因此采取执法行动。
-
-此次联合执法行动也获得沙登警区总部（IPD Serdang）配合，执法人员除了充公店内物品及营业执照，也向业者开出罚款通知书。
-
-“执法人员已充公有关物品及营业执照，同时向业者发出罚款通知书。”
-
-市政厅强调，即使商家持有合法营业执照，也不代表可以豁免执法行动。一旦违反执照所规定的条件，仍将面对执法对付。
-
-標籤：MBSJ、外籍劳工、酒类、执照
-
-
----
 ### 男子钓鱼遭鳄鱼拖入河 3天后寻获残缺遗体
 
 *2026-12-27 08:38｜雪兰莪媒体团队*
@@ -602,55 +678,57 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 
 ---
-### 安华就雪州政局发展觐见雪苏丹
+### 金銮今年拨24万令吉 助非穆斯林宗教团体
 
-*2026-12-27 07:58｜马新社*
+*2026-12-27 09:01｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe1c62d1c66d6a82cbc40c40b7e86bdcc.jpg&q=75"></div><p align="center"><em>安华就雪州政局发展觐见雪苏丹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2F367c01e0387aca9ddbc4d71e111ceaad.jpg&q=75"></div><p align="center"><em>金銮今年拨24万令吉 助非穆斯林宗教团体</em></p>
 
-（吉隆坡27日讯）首相拿督斯里安华觐见雪兰莪苏丹沙拉夫丁，就雪兰莪当前局势及州政府权力更迭事宜，征询殿下的意见。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2F4892844fcc569cb59f67e98b239ff5b3.jpg&q=75"></div>
 
-安华今日在脸书发文，祈愿殿下时刻蒙受真主的恩泽与庇佑。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F340bdcb73aaba2366f18cac6ad45207e.jpg&q=75"></div>
 
-“祈求真主赐予殿下恩泽与庇佑，赐予殿下健康，并继续享有尊荣与威望。殿下万岁！”
+（莎阿南27日讯）金銮州选区今年共拨出24万令吉予非穆斯林社群的，作为支持宗教场所、宗教组织及社区活动的经费。
 
-安华于本月21日宣布，委任原任雪州大臣拿督斯里出任首相署部长，惟有关任命须待新任大臣受委后才正式生效。
+金銮区州议员黄思汉指出，这笔拨款体现持续推动包容共融的努力，旨在加强不同种族及宗教背景居民之间的联系。
 
-副首相兼国阵主席拿督斯里阿末扎希也于当天早上抛出震撼弹，宣布国阵总辞，。
+“一个和谐的社会，始于彼此尊重、理解与体谅，不论种族或宗教信仰，都应该如此。
 
-他发文告说，国阵的所有正副部长已决定，并同意与国阵兼巫统主席一同辞官。
+“在金銮，每一个群体都肩负着维系共同和谐的责任。 ”
 
-標籤：安华、雪州苏丹
+黄思汉也是雪州投资、贸易及公共交通行政议员及雪州佛教、基督教、兴都教、锡克教与道教委员会（LIMAS）联合主席，今日在脸书发文时，如是指出。
+
+他说，在这笔拨款中，雪州政府非穆斯林拨款占11万2000令吉，惠及6个宗教场所及宗教组织。
+
+其余12万8000令吉则由金銮服务中心拨出，用于支持社区活动、维修工程及特别一次性拨款。
+
+他也强调，必须确保各项援助能够惠及选区内不同群体，包括宗教组织及宗教场所。
+
+“身为人民代议士，我有责任确保所有群体的需求都获得应有的关注，包括协助宗教场所及宗教组织。 ”
+
+標籤：黄思汉、非穆斯林宗教场所
 
 
 ---
-### 首相若献议砂盟任联邦部长 阿邦佐：愿意接受但不强求
+### 外劳顾柜台兼售卖酒类违例 梳邦再也市厅扣押执照及物品
 
-*2026-12-27 07:45｜马新社*
+*2026-12-27 08:44｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fda7ad6a4ecf117ab0e862f9053a83e89.jpg&q=75"></div><p align="center"><em>首相若献议砂盟任联邦部长 阿邦佐：愿意接受但不强求</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F93518995d8850789df98ece37ea155a6.jpg&q=75"></div><p align="center"><em>外劳顾柜台兼售卖酒类违例 梳邦再也市厅扣押执照及物品</em></p>
 
-（古晋27日讯）砂拉越总理兼砂盟主席丹斯里阿邦佐哈里指出，若首相拿督斯里安华有意委任更多砂盟国会议员出任联邦部长，该联盟愿意接受相关献议。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F100fc36cfa5a967acf2334ee9ba30119.jpg&q=75"></div>
 
-他说，不过截至目前，该联盟尚未接获任何正式献议，此事仍处于首相考量阶段。
+（莎阿南27日讯）梳邦再也市政厅（MBSJ）日前在沙登岭展开执法行动，发现一家商店违反营业执照条例，包括由外籍员工负责柜台工作及售卖酒类饮品，因此扣押店内物品及营业执照。
 
-“如果他（安华）给予，我们就接受。目前他还在考虑。如果有献议，砂盟会接受。或许他也会委任我们掌管重要部门。”
+梳邦再也市政厅通过脸书发文指出，执法人员于本月23日展开检查时，发现有关商店违反营业执照规定，因此采取执法行动。
 
-他今日在砂祖国英雄大厦召开特别记者会，宣布 砂拉越新内阁阵容 后，这么说。
+此次联合执法行动也获得沙登警区总部（IPD Serdang）配合，执法人员除了充公店内物品及营业执照，也向业者开出罚款通知书。
 
-针对砂盟是否会争取特定内阁职位，阿邦佐哈里强调，联邦内阁成员的委任完全是首相的特权，砂盟不会要求任何职位。
+“执法人员已充公有关物品及营业执照，同时向业者发出罚款通知书。”
 
-国阵兼巫统主席拿督斯里 阿末扎希 于12月21日宣布，国阵决定撤回对团结政府的支持，并辞去副首相职务。
+市政厅强调，即使商家持有合法营业执照，也不代表可以豁免执法行动。一旦违反执照所规定的条件，仍将面对执法对付。
 
-随着这项决定，7名巫统部长及5名副部长已向首相提呈正式辞职信，引发外界关注联邦内阁可能出现职位空缺及改组事宜。
-
-不过最新进展显示，阿末扎希中午在脸书发文感谢国家元首苏丹依布拉欣御准 国阵继续留在联邦政府 ，履行副首相、部长及副部长职务。
-
-他说，他与巫统及国阵全体党员感谢国家元首的谕旨，并指陛下将国家稳定、联邦政府行政延续及人民福祉列为优先事项。
-
-陛下周四谕令所有部长及副部长继续留在联邦政府，以避免政治局势出现不确定性，并确保现有政府能够继续执政至任期届满。
-
-標籤：阿邦佐哈里、砂盟、国阵
+標籤：MBSJ、外籍劳工、酒类、执照
 
 
 ---
@@ -704,13 +782,13 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 *2026-12-27 05:28｜Sarah Zulkifli*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F4370b638865d8175b5a0c94d717209e6.jpg&q=75"></div><p align="center"><em>LRT3开通刺激消费人潮 雪州商场景点推出乘客优惠</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/4370b638865d8175b5a0c94d717209e6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>LRT3开通刺激消费人潮 雪州商场景点推出乘客优惠</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F10%2F3f1ee480d7a74dbc05d0f6afc52a5fc1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/10/3f1ee480d7a74dbc05d0f6afc52a5fc1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fc2c1ff0748c7ab0d90358989e8944613.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/c2c1ff0748c7ab0d90358989e8944613.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fc14d52c264a313c83615e0a46ce5ca4f.jpg&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/c14d52c264a313c83615e0a46ce5ca4f.jpg?w=800&ssl=1&quality=60"></div>
 
 （莎阿南27日讯）莎阿南轻快铁第三路线（LRT3）开通后，带动雪兰莪州主要购物及休闲景点的人潮，包括i-City及1 Utama购物中心，反映公共交通网络改善有助于促进本地商业活动。
 
@@ -726,7 +804,7 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 “反应相当正面。这些措施成功吸引不少新会员加入ONECARD，也让我们迎来更多首次搭乘公共交通前来的访客。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9b49f1659c4789a93eee0885f482339d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9b49f1659c4789a93eee0885f482339d.jpg?w=800&ssl=1&quality=75"></div>
 
 杰里米指出，商场也为室内高空绳索障碍设施TreeTop Adventures等景点提供折扣，未来将继续探索新的促销活动，鼓励更多民众使用公共交通。
 
@@ -742,7 +820,7 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 “此外，访客通过i-City SuperApp充值50令吉，也可享有免费停车优惠，不过这项促销并非LRT3乘客专属。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F12%2Fd9a185b63bc61ee4f3ddc5a845649e72.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/12/d9a185b63bc61ee4f3ddc5a845649e72.jpg?w=800&ssl=1&quality=70"></div>
 
 他指出，配合与Rapid KL的合作，i-City也从9月1日至11月30日，为持有Rapid Kembara Pass的乘客提供WaterWorld水上乐园入场优惠，每人30令吉。
 
@@ -788,7 +866,7 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 *2026-12-27 03:05｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb084b50838254459654ce66aabc6b9ae.jpg&q=75"></div><p align="center"><em>瓜雪市会明年推MyHarta系统 产业转名减税申请可线上办理</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b084b50838254459654ce66aabc6b9ae.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>瓜雪市会明年推MyHarta系统 产业转名减税申请可线上办理</em></p>
 
 （莎阿南27日讯）瓜拉雪兰莪市议会（MPKS）将从明年1月4日起，推出MyHarta MPKS线上系统，让民众无需亲临市议会柜台，即可上网办理多项产业相关事务。
 
@@ -812,13 +890,13 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 *2026-12-27 02:05｜Suhaila Shahrul Annuar*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fa44bbb1995517ff7bb795ffdf2d69d72.jpg&q=75"></div><p align="center"><em>女性搭公交安全不应只限车厢 包括出门到返家过程保障</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/a44bbb1995517ff7bb795ffdf2d69d72.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>女性搭公交安全不应只限车厢 包括出门到返家过程保障</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2Fa7b8048d36745edb5c237ca7514154ca.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/a7b8048d36745edb5c237ca7514154ca.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F03%2Fb9002cf07d0e831dad59117b71ecb85f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/03/b9002cf07d0e831dad59117b71ecb85f.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F857ad82e0d36f26646f41c412dfdb993.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/857ad82e0d36f26646f41c412dfdb993.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南27日讯）女性使用公共交通工具的安全保障，不应仅局限于列车车厢或车站范围，而应涵盖从住家出发、前往目的地，直到安全返家的整个出行过程。
 
@@ -830,7 +908,7 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 “我们必须确保女性从踏出家门、前往车站、候车、乘搭公共交通工具，直到抵达目的地及安全返家，整个过程都受到保障。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fdc18d8da29bb134bbfe5c8b112acad6b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/dc18d8da29bb134bbfe5c8b112acad6b.jpg?w=800&ssl=1&quality=75"></div>
 
 西蒂法丽达强调， 公共交通 安全设施的改善，应涵盖乘客前往巴士站或车站沿途的照明，而非仅限于月台及候车区。
 
@@ -846,7 +924,7 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 此外，紧急求助设施也必须确保运作正常，并设置在容易使用的位置，让乘客在发生突发事故时，能够迅速获得援助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F86aaf288fc7860d9931e23268051cf6e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/86aaf288fc7860d9931e23268051cf6e.jpg?w=800&ssl=1&quality=75"></div>
 
 另一方面，西蒂法丽达透露，雪州妇女增值中心计划从明年起，针对州内女性使用公共交通工具的情况展开专项研究，以了解她们的实际需求及面对的安全挑战。
 
@@ -902,9 +980,9 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 *2026-12-26 11:55｜Norrasyidah Arshad*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe4954e9301c95be3ccaca4fec3a5041f.jpg&q=75"></div><p align="center"><em>巴生良木园免费理发迎开学 200学生受惠减轻家长负担</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e4954e9301c95be3ccaca4fec3a5041f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>巴生良木园免费理发迎开学 200学生受惠减轻家长负担</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7d01aaf47ffc6d56939ce274484b4177.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7d01aaf47ffc6d56939ce274484b4177.jpg?w=800&ssl=1&quality=75"></div>
 
 （巴生26日讯）新学年即将于明年1月4日开课，巴生良木园（Klang Jaya）约200名学生参与免费理发活动，以崭新形象迎接新学年，同时减轻低收入家庭的开学负担。
 
@@ -916,7 +994,7 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 他说，虽然部分人士可能认为免费理发只是微不足道的援助，但对于家中有多名孩子上学的家庭而言，却具有重要意义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F687c82d5bb22c0fbad3af66dc98b5a6e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/687c82d5bb22c0fbad3af66dc98b5a6e.jpg?w=800&ssl=1&quality=75"></div>
 
 莫哈末沙比里指出，鉴于活动获得当地社区热烈响应，该会计划将这项惠民措施扩大至全国18个分会，重点帮助B40家庭聚居的地区。
 
@@ -940,7 +1018,7 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 巴生甘榜布迪曼昨日发生土崩事故，导致部分道路受阻及电力供应中断，雪兰莪大臣机构（MBI）将于明日（27日）清晨展开清理及移除巨石工程，以恢复居民出入通道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=70"></div><p align="center"><em>【甘榜布迪曼土崩】已恢复电供 MBI评估情况采取紧急措施</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ede05171f7f43f889c7365e0c11b1d2c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【甘榜布迪曼土崩】已恢复电供 MBI评估情况采取紧急措施</em></p>
 
 （莎阿南26日讯）巴生甘榜布迪曼（Kampung Budiman）昨日发生土崩事故，导致部分道路受阻及电力供应中断，雪兰莪大臣机构（MBI）将于明日（27日）清晨展开清理及移除巨石工程，以恢复居民出入通道。
 
@@ -976,7 +1054,7 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 *2026-12-26 11:10｜Siti Rohaizah Zainal*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F227750572714dc1f47b73def52767ab3.jpg&q=70"></div><p align="center"><em>甘榜布迪曼土崩巨石阻路 明早清理及移除</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/227750572714dc1f47b73def52767ab3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>甘榜布迪曼土崩巨石阻路 明早清理及移除</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=70"></div>
 
@@ -988,7 +1066,7 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 “事故发生时，其中一间住宅的住户不在家。据了解，目前雪州大臣机构土地范围内没有发生涉及建筑结构的坍塌情况。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2ec3c6d02df8c1e32352119eff6b13fb.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2ec3c6d02df8c1e32352119eff6b13fb.jpg?w=800&ssl=1&quality=75"></div>
 
 莫哈末哈斯里向《雪兰莪媒体》指出，此次事故主要是巨石滚落阻挡道路，由于受到公共假期影响，清理及移除工程将于明日清晨展开。
 
@@ -1008,11 +1086,11 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 *2026-12-26 11:00｜Nurdini Rosliza*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0ee73366ffad9bacab7a47f8d19ceada.jpg&q=75"></div><p align="center"><em>Amcorp Mall跳蚤市场 复古商品与手工艺品寻宝好去处</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0ee73366ffad9bacab7a47f8d19ceada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Amcorp Mall跳蚤市场 复古商品与手工艺品寻宝好去处</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Faeb3138e4458214957737d99167d2b4b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/aeb3138e4458214957737d99167d2b4b.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff4c5e5f98dc9b62417ea43f70a713c0b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f4c5e5f98dc9b62417ea43f70a713c0b.jpg?w=800&ssl=1&quality=75"></div>
 
 （八打灵再也26日讯）复古商品、手工艺品及玩具收藏品，成为八打灵再也的Amcorp Mall持续吸引人潮的特色，让喜爱寻找独特商品的民众多了一个寻宝好去处。
 
@@ -1032,13 +1110,13 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 Amcorp Mall的特色也吸引不少访客前来寻找特定商品，或与家人共度休闲时光。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F655f27c6823b1e4d5b98ca2d831e836e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/655f27c6823b1e4d5b98ca2d831e836e.jpg?w=800&ssl=1&quality=75"></div>
 
 26岁的丹尼斯依扎说，他从小便跟随家人到访该购物中心，尤其喜欢这里丰富的复古商品及玩具选择。
 
 “如果想找复古商品或玩具，这里有很多选择。此外，也有钟表维修店，以及价格吸引人的商品。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F05b1248ea07f7e2f416c581cdf29c70d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/05b1248ea07f7e2f416c581cdf29c70d.jpg?w=800&ssl=1&quality=75"></div>
 
 68岁的简林（译音，Jane Lim）则喜欢带孙子到Amcorp Mall寻找玩具，并认为这里适合家庭前来游逛。
 
@@ -1054,9 +1132,9 @@ Amcorp Mall的特色也吸引不少访客前来寻找特定商品，或与家人
 
 *2026-12-26 09:06｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F213e72433b5bfc754dc60b6248845cce.jpg&q=75"></div><p align="center"><em>后巷沦商贩储物区 梳邦再也市厅充公营业器材</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/213e72433b5bfc754dc60b6248845cce.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>后巷沦商贩储物区 梳邦再也市厅充公营业器材</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F601eb01f98e95f144fb017b2b4a8d900.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/601eb01f98e95f144fb017b2b4a8d900.jpg?w=800&ssl=1&quality=75"></div>
 
 （蒲种26日讯）商贩将营业器材遗留在后巷，导致公共空间沦为储物区，梳邦再也市政厅（MBSJ）接获投诉后展开调查，并充公有关物品。
 
@@ -1080,11 +1158,11 @@ Amcorp Mall的特色也吸引不少访客前来寻找特定商品，或与家人
 
 *2026-12-26 08:48｜Suhaila Shahrul Annuar*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff4d2d9093c0802a5e77ceae9016e040f.jpg&q=75"></div><p align="center"><em>梳邦再也须完善公交接驳服务 黄美诗：助减少依赖私家车</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f4d2d9093c0802a5e77ceae9016e040f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>梳邦再也须完善公交接驳服务 黄美诗：助减少依赖私家车</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F68b1b96c6d03b3fd094f19f5e6f53852.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/68b1b96c6d03b3fd094f19f5e6f53852.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F527ad556500ac8da035234f5a5f6f808.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/527ad556500ac8da035234f5a5f6f808.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南26日讯）梳邦再也区州议员黄美诗指出，梳邦再也有必要进一步完善综合交通系统，提升 公共交通便利性 ，以减少居民对私家车的依赖。
 
@@ -1094,7 +1172,7 @@ Amcorp Mall的特色也吸引不少访客前来寻找特定商品，或与家人
 
 “我们仍有空间改善首尾一里路的交通衔接，以鼓励居民使用公共交通。我们必须接受一个现实，即城市空间有限，道路及停车位的空间同样受到限制。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe4ec8b4b3a2a28c050bd9b1ba6425980.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e4ec8b4b3a2a28c050bd9b1ba6425980.jpg?w=800&ssl=1&quality=75"></div>
 
 黄美诗接受《雪兰莪媒体》访问时说，若要改变民众的出行习惯，就必须改善首尾一里路的接驳服务，让居民从住家前往巴士站、轻快铁（LRT）、捷运（MRT）或电召客货车（DRT）站点时更加方便。
 
@@ -1124,11 +1202,11 @@ Amcorp Mall的特色也吸引不少访客前来寻找特定商品，或与家人
 
 *2026-12-26 06:59｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F28f76de8c7b37078273daad01f1d1153.jpg&q=75"></div><p align="center"><em>雪邦市会营养早餐惠及5386学生 3个月供应逾12万份餐食</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/28f76de8c7b37078273daad01f1d1153.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪邦市会营养早餐惠及5386学生 3个月供应逾12万份餐食</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fccd6bc94e8727a83f25444b70e0e8a8d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ccd6bc94e8727a83f25444b70e0e8a8d.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6f576e78ebc7c712fb4e62c475204d94.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6f576e78ebc7c712fb4e62c475204d94.jpg?w=800&ssl=1&quality=75"></div>
 
 （雪邦26日讯）雪邦市议会（MPSepang）通过雪邦捐赠基金（TES），落实2026年雪州营养早餐计划（NutriSel），在3个月内为5386名学生提供12万9264份餐食，协助减轻低收入家庭的经济负担，同时照顾学童的营养需求。
 
@@ -1201,70 +1279,6 @@ Amcorp Mall的特色也吸引不少访客前来寻找特定商品，或与家人
 在他领导雪州政府期间，州政府通过“雪州关爱承诺”（Iltizam Selangor Penyayang）框架推行多项福利计划，同时落实2021年至2025年的 第一雪兰莪计划 （RS-1），推动中期发展规划。
 
 標籤：雪州大臣、阿米鲁丁、首相署部长
-
-
----
-### 学者：AI协助地方政府监测风险 官员仍须实地核实
-
-*2026-12-26 05:00｜Nadhirah Fattah*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fcf027a8cfcdd100f4f75a73036339a66.jpg&q=75"></div><p align="center"><em>学者：AI协助地方政府监测风险 官员仍须实地核实</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1f5d284d828ada742f61e7b6be588a76.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8a994b502ffc41b9b229ecc6d5b846c7.png&q=75"></div>
-
-（莎阿南26日讯）学者提醒，地方政府在运用人工智能（AI）技术辅助决策时，即使因系统出错而作出错误判断，也不能因此免除法律责任。
-
-马来西亚国际伊斯兰大学（UIAM）荣誉教授艾努尔嘉丽雅迈丁教授指出，人工智能确实可用于监测风险及提高工作效率，但地方政府在采用有关技术前，必须先评估其适用性，确保系统符合各项工作的实际需求。
-
-她日前出席2026年雪州地方政府大会时说，人工智能是一项可协助地方政府监测特定风险的工具，但所采用的技术必须符合相关工作目的及需求。
-
-艾努尔嘉丽雅解释，科技辅助监测也能协助官员作出重要决定，在符合社会利益的同时，降低人为疏忽的风险。
-
-不过，她强调，地方政府官员不能完全依赖科技提供的分析结果，仍须亲自到现场视察，确保所掌握的资料与实际情况一致。
-
-她指出，法庭也会检视相关决策的形成过程，包括官员采用了哪些资料，以及有关行动是否依据法律条文作出。
-
-她说，人工智能能够减少对人力的依赖，也有助于收集更完整的资讯与数据，为监督工作及决策过程提供支持。
-
-“我们不能单纯将责任归咎于科技，因为官员有责任评估现有资料，并确保所作出的决定符合法律规定。”
-
-標籤：AI、地方政府、人工智能
-
-
----
-### 乌雪市会速度政策快速批准发展项目 吸引千万投资到双文丹
-
-*2026-12-26 04:34｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0fd08394486272aa0d2bb348df01517a.jpg&q=75"></div><p align="center"><em>乌雪市会速度政策快速批准发展项目 吸引千万投资到双文丹</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa49d91b09beed3b3017446437e390466.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Faf47dac7f85b79f40809bb0f20ac9925.jpg&q=75"></div>
-
-（莎阿南26日讯）乌鲁雪兰莪市议会（MPHS）通过“雪州速度”（Speed Selangor）政策，首次批准CRE8 Development私人有限公司的发展计划申请，有望吸引1000万令吉投资。
-
-乌雪市议会在脸书发文指出，雪州政府推出的“雪州速度”政策，通过一站式中心3.0 Plus系统（OSC 3.0 Plus）中的先决条件（Prerequisite，PR）平台，让发展计划审批程序可在30天内完成。
-
-该会表示，随着有关申请获批，CRE8 Development私人有限公司将在双文丹双溪布亚诺瓦工业城（Bandar Industri Nova Sungai Buaya）兴建厂房，首阶段投资额达1000万令吉。
-
-乌雪市议会主席祖莱哈于本月23日，在一站式中心发展规划委员会会议结束后，签署有关批准函，涵盖规划准证、建筑图测、土方工程图测，以及道路与沟渠图测。
-
-有关批准函随后移交予CRE8 Development私人有限公司代表扎图哈兹拉。
-
-祖莱哈也感谢各技术机构、一站式中心委员会市议员、H2S单位、市议会一站式中心部门，以及受委顾问团队的配合与努力。
-
-她指出，各方紧密合作，使事前咨询程序得以通过自我监管方式顺利进行，同时确保发展计划符合既定条件及技术要求。
-
-市议会表示，这项投资预计有助于提升当地房地产价值、带动地方经济增长，并为居民创造更多就业机会。
-
-市议会强调，这项成果体现当局致力提升行政服务效率、打造更有利的投资环境，以及强化市议会作为投资促进者的角色。
-
-当局也将继续配合“乌雪便利营商”倡议，推动当地投资与经济发展。
-
-標籤：MPHS、雪州速度政策、就业机会
 
 
 ---
@@ -2434,7 +2448,7 @@ LRT3将覆盖雪兰莪的三个地方政府管辖区，分别是：八打灵再�
 
 “虽然南方镇如今冷清，居民外迁、没有商场，但我相信LRT3能带动人潮，刺激经济复苏。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F527ad556500ac8da035234f5a5f6f808.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/527ad556500ac8da035234f5a5f6f808.jpg?w=800&ssl=1&quality=75"></div>
 
 LRT3不仅是一条交通线，更是一条复兴线。对居民，它意味着更便捷的通勤；对商家，它是久违的人潮；对城市，它承载着经济与文化共荣的希望。
 

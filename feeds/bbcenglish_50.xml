@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-27T23:56:04+00:00</updated>
+  <updated>2026-12-28T00:53:17+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -131,14 +131,14 @@
     <published>2026-12-27T22:04:40+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmd773pyq2pyo</id>
-    <title>Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year</title>
-    <updated>2026-12-26T23:51:05+00:00</updated>
-    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world between July and September?
+    <id>https://www.bbc.co.uk/news/articles/ck877d4jv8rxo</id>
+    <title>The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'</title>
+    <updated>2026-12-28T00:53:17+00:00</updated>
+    <content type="html"><![CDATA[<p>A first look at what is dominating Monday's front page headlines.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmd773pyq2pyo"/>
-    <summary>How much attention did you pay to what happened in the world between July and September?</summary>
-    <published>2026-12-26T23:51:05+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ck877d4jv8rxo"/>
+    <summary>A first look at what is dominating Monday's front page headlines.</summary>
+    <published>2026-12-28T00:53:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck987736p3v4o</id>
@@ -241,6 +241,16 @@
     <published>2026-12-27T19:27:49+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmd773pyq2pyo</id>
+    <title>Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?</title>
+    <updated>2026-12-26T23:51:05+00:00</updated>
+    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world between July and September?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmd773pyq2pyo"/>
+    <summary>How much attention did you pay to what happened in the world between July and September?</summary>
+    <published>2026-12-26T23:51:05+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1j6e1w00pko</id>
     <title>Dolly Parton, Jesse Jackson, Michael Caine and more notable deaths 2026</title>
     <updated>2026-12-24T00:09:06+00:00</updated>
@@ -249,16 +259,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm1j6e1w00pko"/>
     <summary>A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.</summary>
     <published>2026-12-24T00:09:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmgll2pn877eo</id>
-    <title>Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?</title>
-    <updated>2026-12-26T00:00:29+00:00</updated>
-    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmgll2pn877eo"/>
-    <summary>How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.</summary>
-    <published>2026-12-26T00:00:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>

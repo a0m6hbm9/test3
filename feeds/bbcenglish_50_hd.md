@@ -94,11 +94,11 @@ Major cities including New York, Philadelphia and Washington are under flood wat
 
 
 ---
-### Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year
+### The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'
 
-*2026-12-26 23:51*
+*2026-12-28 00:53*
 
-How much attention did you pay to what happened in the world between July and September?
+A first look at what is dominating Monday's front page headlines.
 
 
 ---
@@ -182,19 +182,19 @@ Lincolnshire Police say three people have been arrested in connection with the f
 
 
 ---
+### Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?
+
+*2026-12-26 23:51*
+
+How much attention did you pay to what happened in the world between July and September?
+
+
+---
 ### Dolly Parton, Jesse Jackson, Michael Caine and more notable deaths 2026
 
 *2026-12-24 00:09*
 
 A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.
-
-
----
-### Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?
-
-*2026-12-26 00:00*
-
-How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.
 
 
 ---

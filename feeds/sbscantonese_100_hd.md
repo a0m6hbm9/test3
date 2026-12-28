@@ -1,3 +1,11 @@
+### 【假期出遊自保】提防黑客AI詐騙 假網站及公共Wi-Fi
+
+*2026-12-28 11:54*
+
+早前網絡攻擊的消息不斷傳出，對於計劃在假期出國旅遊的澳洲國民，網絡安全已成為不可忽視的風險。官方海外旅遊建議服務 Smartraveller 正呼籲國民在出發前，要做好準備。 #sbsaudiopodcast
+
+
+---
 ### SBS廣東話新聞（2026 年 12 月 28 日）
 
 *2026-12-28 11:32*
@@ -787,11 +795,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-15 12:50*
 
 人工智能衝擊，加上高息環境，預料澳洲就業市場將持續疲弱。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【澳洲人海外求助】被捕個案泰國最多 中國91宗排第二
-
-*2026-12-15 11:20*
-
-聯邦外交部最新公布領事服務報告顯示，國民在海外尋求澳洲領事協助的個案有所增加，其中泰國錄得最多求助個案，意大利有最多澳洲人報失或報稱護照被盜。 #sbsaudiopodcast #sbscantonese #cantonese

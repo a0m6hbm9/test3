@@ -1,3 +1,35 @@
+### 韩国古宫及王陵票务网站即将上线
+
+*2026-12-28 10:18｜全寅庆*
+
+韩联社首尔12月28日电 据韩国国家遗产厅宫陵遗迹本部28日消息，古宫及王陵票务网站（）将于明年1月1日正式上线。
+
+目前，景福宫、德寿宫、昌庆宫以及王陵门票只可现场购买，昌德宫则开放线上预约。票务网站上线后，游客无需再排队购票，在票务网站购票后扫码入场即可。
+
+另外，古宫及王陵自助售票机提供的语言服务将在目前的英、中、日三种语言基础上，新增阿拉伯语、法语、俄罗斯语、西班牙语四种语言。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102817120088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+资料图片：10月28日，在首尔景福宫，外国游客穿韩服拍照打卡。 韩联社
+
+
+---
+### 李在明发文驳斥在野党所谓“独裁宣言”指责
+
+*2026-12-28 09:48｜尹洪京*
+
+韩联社首尔12月28日电 韩国总统李在明28日在社交平台X（原推特）发文，就最大在野党国民力量批评其言论为“独裁宣言”一事予以反驳，称在‌把‌正当、合理的施政行为说成“独裁”之前，国民力量应先反省自己曾通过非法戒严企图实行独裁，甚至包庇、美化和赞颂独裁的行为。
+
+李在明前一日在强调公共机构迁往地方的必要性时表示，职权是能够违背他人意愿强制推行某项事务的力量。之后，国民力量批评相关言论为“无视国民意愿的独裁宣言”。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228000600881_05_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：李在明 韩联社</em></p>
+
+李在明就前一日的言论解释称，职权是赋予公职人员的基本权力。当公共利益与私人利益发生冲突时，若缺乏站在国民立场上进行协调和落实的力量，即没有相应职权，任何矛盾和社会问题都将无法得到解决。他还表示，应先通过讨论和协商缩小分歧，若未能弥合分歧，主管部门公职人员就应行使职权、承担责任，这是公职人员的职责所在。
+
+对于公共机构迁往地方的问题，李在明表示，充分理解相关机构员工反对迁址，但配合落实国家均衡发展政策，也是公职人员应尽的责任。（完）
+
+
+---
 ### 股市开盘：KOSPI▼73.23
 
 *2026-12-28 09:01｜中文新闻组*
@@ -414,40 +446,6 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 
 ---
-### 详讯：韩国西南部海域两船相撞漏油 大规模污染风险较低
-
-*2026-12-25 15:34｜李政芸*
-
-韩联社全南光州12月25日电 韩国海警25日表示，当天凌晨在韩国西南部珍岛郡东巨次岛附近海域发生的船舶碰撞漏油事故预计不会引发大规模海洋污染，目前尚未发现周边养殖场受污染。
-
-当天凌晨4时20分许，4060吨级化学品运输船“N”号与7333吨级成品油运输船“D”号在东巨次岛以南3.7公里海域相撞，导致“D”号油舱破损，C型重油泄漏入海。事故未造成人员伤亡。
-
-据海警介绍，“D”号装有约64.8万升重油。由于破损处位于油舱上部，加上部分焦油凝固成块，实际泄漏量有限。截至下午1时，泄漏的重油已形成长约500至600米的油膜，向事发海域东南方向的外海漂移。清污船自上午9时40分起陆续抵达现场，并完成围油栏布设。尽管事发海域风高浪急，但尚未出现浮油越过围油栏的情况。海警正打捞海面上零星出现的焦油块。
-
-初步调查显示，事发时两船交叉航行，“N”号因不明原因改变航向，撞上“D”号尾部。海警判断已无进一步漏油风险，正考虑将“D”号转移至木浦新港，并调查事故具体原因。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122501280005400_P4.jpg&q=75"></div>
-
-12月25日凌晨4时20分许，一艘4060吨级化学品运输船与一艘7333吨级成品油运输船在东巨次岛以南3.7公里海域相撞。 韩联社/木浦海警供图（图片严禁转载复制）
-
-
----
-### 韩政府上调寒潮灾难危机预警至第二级别
-
-*2026-12-25 14:57｜更新：2026-12-25 15:50｜朴慧润*
-
-韩联社首尔12月25日电 韩国行政安全部（行安部）25日表示，当天下午1时将寒潮灾难危机预警级别从“关注”上调到第二级别的“注意”。
-
-行安部表示，在气象厅计划当天下午9时将针对全国235个预警区中220个发布寒潮预警的情况下，上调寒潮灾难危机预警级别旨在提前采取措施。据气象厅预测，26日至27日，韩半岛中部等早上最低气温将降至-15℃左右，白天最高气温也将低于0℃。本轮寒潮将于28日起逐步趋缓。
-
-行政安全部旗下中央灾难安全对策本部应急响应按照严重程度共分三级，三级响应是最高级别。各种灾害危机预警共分四级，从低到高分别是“关注”“注意”“警惕”“严重”。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122501990001300_P4.jpg&q=75"></div>
-
-12月25日圣诞节当天，首尔中区明洞小巷里市民和游客络绎不绝。 韩联社
-
-
----
 ### 韩日外长通电话 商定推动下月穿梭外交顺利开展
 
 *2026-12-25 14:34｜更新：2026-12-27 10:37｜李政芸*
@@ -476,9 +474,11 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 据韩国外交部介绍，两国外长重申就维护坚如磐石的韩美同盟关系的意志。任雄淳将于下月访问美国华盛顿，同鲁比奥举行会谈，并就落实韩美元首共识、推进韩半岛无核化等事宜进行讨论。任雄淳还解释，韩国对美贸易顺差并非源自不公正贸易等贸易惯性。在18日举行的韩美首脑会谈上，特朗普就韩国对美贸易顺差提出质疑，并谈及驻韩美军撤离可能性。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F25%2FACK20261225001000881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/25/ACK20261225001000881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月24日，美国国务院发布新闻稿称，韩美外长日前通电话。 美国国务院资料截图（图片严禁转载复制）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -494,11 +494,11 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 在韩美元首会谈上，特朗普不仅就美国对美贸易逆差达900亿美元表示不满，还以此为由提出驻韩美军撤离的可能性。当天会议可能就特朗普发言的真实意图进行分析，并就防止经贸问题影响到国家安全方面的方案进行讨论。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122411010001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122411010001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：12月24日，在青瓦台，李在明举行首席秘书和辅佐官会议。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122707730088100_P2.jpg&q=75"></div><p align="center"><em>天然雪场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -514,9 +514,11 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 李在明表示，由首都圈一极体制向全国各地共同发展的多级体制转型，是不可抗拒的时代使命，也是国家级课题。第二轮公共机构地方迁移计划将进一步扩充各地区发展据点、推动各地区发展走深走实，成为国家均衡发展的里程碑。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122410810001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122410810001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月24日，李在明在青瓦台主持召开首席秘书和辅佐官会议。 韩联社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -584,7 +586,7 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 韩国国防部长官姜信哲23日向韩联社记者表示，韩美一致认为，战权移交完成后，作战计划也应该随之更新。他说，作战计划本身需要不断更新，因此要由韩美双方协商作出决定，并非只由美方提出要求而予以修改。被问及明年初举行的第58次韩美安保会议（SCM）是否会讨论相关问题时，姜信哲回答，该会议不是讨论作战计划的场合。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223000800881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223000800881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：8月17日，韩美军方启动代号为“乙支自由护盾”（UFS）的例行联合军演，将持续至27日。图为驻韩美军士兵在京畿道平泽市汉弗莱斯营内忙碌奔走。 韩联社
 
@@ -592,7 +594,9 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 据预测，韩美将在战权移交完成之后研讨调整联合指挥结构，届时一并开展作战计划更新工作。据悉，韩美已就需制定符合未来战争作战体系的作战计划形成共识。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216990001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：韩国防长姜信哲 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216990001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：韩国防长姜信哲 韩联社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -608,9 +612,11 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 宪院庭前会议定于本月29日举行，届时控辩双方恐将围绕证人选择问题针锋相对。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216150001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216150001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -626,7 +632,9 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 就特朗普涉及撤军可能性的发言，该官员称，特朗普总统的意思并不是真正要撤离驻韩美军，而是出于商业逻辑作出相关发言，即在对韩出现巨额逆差的情况下不必进一步为韩方花费。这也是特朗普的固有话风。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2025%2F12%2F24%2F48%2FPCM20251224000048990_P4.jpg&q=75"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2025/12/24/48/PCM20251224000048990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -648,7 +656,7 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 韩联社首尔12月22日电 韩国国防部22日表示，韩美两国国防部门已就战时作战指挥权（以下简称“战权”）移交目标年份形成共识，计划在明年初举行的第58次韩美安保会议（SCM）上正式公布具体时间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700040001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700040001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）和美国战争部（国防部）部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
@@ -658,9 +666,11 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 对于外界有关战权移交后将采取“平行式指挥结构”以及韩美联军司令部可能解散的猜测，该官员予以否认。他说，有关联军司令部解散或平行式指挥结构已成定局的说法完全不属实。双方从未以采取平行式指挥结构为前提，讨论过解散司令部的问题。他同时表示，从近期战争史和未来战争形态来看，现在正是需要推动联合指挥结构适应新威胁、实现演进或变革的时期，但这一切的基础和起点都应是联军司令部体制。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700030001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700030001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -676,9 +686,11 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 在共同民主党和四大进步派政党的主导下，国会本月10日召开全体会议，表决通过曹喜大弹劾案。之后，各大高校学生会纷纷召开学生大会，就谴责曹喜大遭弹劾的决议案进行讨论。继高丽大学之后，总统李在明的母校中央大学，以及釜山大学、延世大学等多所高校的学生大会当天连夜通过决议，谴责国会通过曹喜大弹劾案。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122203640001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122203640001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月22日，在国会，金民锡就多所高校将联合举行集会谴责大法院院长曹喜大弹劾案表明立场。 韩联社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -692,7 +704,7 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 伦理审判院于上月27日决定中止崔民熙党员权利两年。崔民熙对此表示不满，于本月8日申请复审。随着处分最终敲定，她将失去党最高委员职务，也无法代表共同民主党参加2028年国会议员选举。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122117190001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122117190001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月21日，在国会，崔民熙出席共同民主党伦理审判院复审。 韩联社
 
@@ -708,7 +720,7 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 任雄淳表示，今后需要进一步研究有效方案，迅速、全面落实韩美“联合情况说明”（即韩美元首2025年庆州会谈成果文件），与此同时，确保有关工作不受美国对韩贸易逆差问题影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115980001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122115980001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月21日，在首尔外交部大楼，任雄淳接受媒体采访。 韩联社
 
@@ -716,7 +728,9 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 对于特朗普提及从韩半岛撤离驻韩美军可能性一事，任雄淳说，这并非特朗普第一次进行相关发言。安全问题事关国家存亡，应该严肃对待。但如今我国经济、军事实力较前大幅提升，无需持有过于悲观的态度，而应以冷静、理性的态度作出应对。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115710001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122115710001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -732,7 +746,7 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 对于总统李在明的施政支持率持续刷新低一事，该负责人称，青瓦台将致力于为总统施政提供支撑。被问及是否有提升支持率的方案时，该负责人表示，让国民高枕无忧是最好的办法，行民之所愿则是青瓦台职责所在。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122004060001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122004060001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：12月20日，在首尔铜雀区的中央大学，总学生会发出公告称，将于21日下午召开学生大会。 韩联社
 
@@ -744,7 +758,7 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 韩联社首尔12月21日电 韩国国防部发言人郑缤娜（音）21日在例行记者会上表示，韩美国防部门从未讨论过驻韩美军撤离或裁员等事宜。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701680088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121701680088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国战争部（国防部）部长皮特·赫格塞思举行会谈。图为两人在会谈开始之前共同出席欢迎仪式，并握手致意。 韩联社/韩国国防部供图（图片严禁转载复制）
 
@@ -754,27 +768,9 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 被问及韩美能否在定于明年初的第58次韩美安保会议（SCM）上发表韩国从美国收回战时作战指挥权的具体年份时，郑缤娜表示，韩美正在就此进行紧密的协调沟通，将在韩美安保会议之前持续展开协商，争取取得积极成果。据悉，韩美防长于15日在美国举行会谈，对2027年初在美举行的第58次韩美安保会议推动包括公布战时作战指挥权移交目标年份在内的韩美同盟现代化议题取得进展表示期待。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F10%2FPYH2026081006000001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/10/PYH2026081006000001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
 
-
----
-### 民调：李在明施政好评率首次跌破30%
-
-*2026-12-21 10:08｜边龙珠*
-
-韩联社首尔12月21日电 韩国民调机构Realmeter21日发布的民调结果显示，总统李在明的施政好评率降至29.3%，首次跌破30%。
-
-受日刊《亚洲经济》委托，Realmeter于14日至18日对全国18周岁以上的2517人进行上述调查。结果显示，李在明施政好评率较前一周下降3.9个百分点，为29.3%。差评率上升4.6个百分点，为68.9%。
-
-Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法院）院长曹喜大后，同司法部门矛盾升级，并且各大高校学生纷纷发表声明，谴责弹劾曹喜大。在此背景下，李在明执意任命行政安全部长官韩俊镐引发争议，加之党内矛盾、民生经济形势不稳等因素，导致负面评价增加。
-
-另外，Realmeter本月17日至18日对全国18周岁以上的1000人进行的政党支持率调查显示，共同民主党下降0.2个百分点至31.3%，最大在野党国民力量下降0.3个百分点至44.7%。
-
-施政好评率调查可信度为95%，抽样误差±2个百分点，应答率3.3%；政党支持率调查可信度95%，抽样误差±3.1个百分点，应答率3.8%。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122100860001300_P4.jpg&q=75"></div>
-
-资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -797,6 +793,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 粮食产量同比增长2.3%，为489万吨，较韩国多出75万吨。其中大米产量同比增长4.5%，达225万吨，为韩国的63.5%水平。
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -824,6 +822,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201230004200_P4.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
+
 
 ---
 ### 惠誉维持韩国主权信用评级AA-不变
@@ -837,6 +837,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 惠誉积极评价人工智能（AI）主导韩国经济保持稳健增长，出口表现良好，以及坚实的对外健全性。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2021%2F07%2F27%2F22%2FPCM20210727000022990_P4.jpg&q=75"></div><p align="center"><em>资料图片 韩联社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -854,6 +856,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121612140001300_P4.jpg&q=75"></div><p align="center"><em>韩国法院 韩联社</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
+
 
 ---
 ### 股市收盘:KOSDAQ▼3.30
@@ -862,6 +866,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
+
 
 ---
 ### 股市收盘:KOSPI▲22.99
@@ -869,6 +875,8 @@ KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 *2026-12-24 15:33｜中文新闻组*
 
 KOSPI收盘报5246.43点，较前一交易日上升22.99点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -894,6 +902,8 @@ SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102808720006100_P4.jpg&q=75"></div><p align="center"><em>资料图片：SK海力士总部大楼 韩联社</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
+
 
 ---
 ### 股市开盘:KOSPI▲69.88
@@ -902,6 +912,8 @@ SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中�
 
 KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲6.03
@@ -909,6 +921,8 @@ KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 *2026-12-24 09:01｜中文新闻组*
 
 KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -927,6 +941,8 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122312440001300_P4.jpg&q=75"></div>
 
 12月23日，在首尔明洞，“2027韩国购物季”活动开幕式举行。图为韩国文化体育观光部长官姜由祯（左三）和韩国访韩年委员会委员长、新罗酒店社长李富真（右三）等人士合影留念。 韩联社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -952,6 +968,8 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
+
 
 ---
 ### 股市收盘:KOSPI▲50.03
@@ -959,6 +977,8 @@ KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 *2026-12-23 15:32｜中文新闻组*
 
 KOSPI收盘报5223.44点，较前一交易日上升50.03点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -976,6 +996,8 @@ KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
 KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲1.38
@@ -983,6 +1005,8 @@ KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 *2026-12-23 09:01｜中文新闻组*
 
 KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -995,6 +1019,44 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 据介绍，SK海力士正为在美国加州圣何塞南部建立上述数据中心开展准备工作。该设施暂名为“SK AI测试平台”。SK海力士今年4月在当地投入4950万美元购置总楼面面积约为1万平方米的建筑物，数据中心将入驻此地。
 
 据悉，数据中心容量将达1至5兆瓦（MW），SK海力士计划使用英伟达、AMD等多家合作公司的AI芯片平台进行测试。测试目的在于，提高SK海力士存储芯片在实际AI数据中心的环境下与AI芯片搭配使用时的性能。（完）
+
+
+---
+### 详讯：韩国西南部海域两船相撞漏油 大规模污染风险较低
+
+*2026-12-25 15:34｜李政芸*
+
+韩联社全南光州12月25日电 韩国海警25日表示，当天凌晨在韩国西南部珍岛郡东巨次岛附近海域发生的船舶碰撞漏油事故预计不会引发大规模海洋污染，目前尚未发现周边养殖场受污染。
+
+当天凌晨4时20分许，4060吨级化学品运输船“N”号与7333吨级成品油运输船“D”号在东巨次岛以南3.7公里海域相撞，导致“D”号油舱破损，C型重油泄漏入海。事故未造成人员伤亡。
+
+据海警介绍，“D”号装有约64.8万升重油。由于破损处位于油舱上部，加上部分焦油凝固成块，实际泄漏量有限。截至下午1时，泄漏的重油已形成长约500至600米的油膜，向事发海域东南方向的外海漂移。清污船自上午9时40分起陆续抵达现场，并完成围油栏布设。尽管事发海域风高浪急，但尚未出现浮油越过围油栏的情况。海警正打捞海面上零星出现的焦油块。
+
+初步调查显示，事发时两船交叉航行，“N”号因不明原因改变航向，撞上“D”号尾部。海警判断已无进一步漏油风险，正考虑将“D”号转移至木浦新港，并调查事故具体原因。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122501280005400_P4.jpg&q=75"></div>
+
+12月25日凌晨4时20分许，一艘4060吨级化学品运输船与一艘7333吨级成品油运输船在东巨次岛以南3.7公里海域相撞。 韩联社/木浦海警供图（图片严禁转载复制）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
+
+
+---
+### 韩政府上调寒潮灾难危机预警至第二级别
+
+*2026-12-25 14:57｜更新：2026-12-25 15:50｜朴慧润*
+
+韩联社首尔12月25日电 韩国行政安全部（行安部）25日表示，当天下午1时将寒潮灾难危机预警级别从“关注”上调到第二级别的“注意”。
+
+行安部表示，在气象厅计划当天下午9时将针对全国235个预警区中220个发布寒潮预警的情况下，上调寒潮灾难危机预警级别旨在提前采取措施。据气象厅预测，26日至27日，韩半岛中部等早上最低气温将降至-15℃左右，白天最高气温也将低于0℃。本轮寒潮将于28日起逐步趋缓。
+
+行政安全部旗下中央灾难安全对策本部应急响应按照严重程度共分三级，三级响应是最高级别。各种灾害危机预警共分四级，从低到高分别是“关注”“注意”“警惕”“严重”。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122501990001300_P4.jpg&q=75"></div>
+
+12月25日圣诞节当天，首尔中区明洞小巷里市民和游客络绎不绝。 韩联社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -1013,6 +1075,8 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F25%2FACK20261225000300881_02_i_P4.jpg&q=75"></div>
 
 12月25日，珍岛附近海域两船相撞致重油泄漏。 木浦海警供图（图片严禁转载复制）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -1046,6 +1110,8 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 
 2018年 在距韩朝铁路和公路对接及升级改造项目开工仪式仅剩一天之际，载有30多名韩方相关人士和开工仪式所需物资的车辆由陆路启程赴朝。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
+
 
 ---
 ### 韩国高校学生会要求政界就曹喜大弹劾案作出回应
@@ -1068,6 +1134,8 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 
 12月23日，在首尔西大门区延世路举行的“为守护民主宪政秩序的全国大学总学生会共同行动”总动员预备大会上，学生们正在呼喊口号，反对弹劾大法院（最高法院）院长曹喜大。 韩联社
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
+
 
 ---
 ### 韩统一教总裁与尹锡悦政权勾结二审获刑两年四个月
@@ -1084,7 +1152,7 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F13%2FPYH2026101312040001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：韩鹤子 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122707730088100_P2.jpg&q=75"></div><p align="center"><em>天然雪场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -1130,6 +1198,8 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 
 在此之前，金建希同样因涉嫌违法接受民调服务被另案起诉。大法院全员合议庭于上月19日就此案作出终审判决，判处相关指控不成立。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
+
 
 ---
 ### 韩大法院终审裁定SK会长崔泰源向前妻分割9440亿韩元
@@ -1157,6 +1227,8 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 另外，今年前11个月，外国人在韩旅游相关刷卡消费额为19.9056万亿韩元（约合人民币999亿元），同比大增44.7%，创下历史新高。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F22%2FPYH2026112204630001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：首尔明洞 韩联社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -1234,7 +1306,7 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 韩联社洛杉矶12月22日电 据美国新墨西哥影评人协会22日在社交平台发布的消息，韩国电影《可能的爱》在第十一届新墨西哥影评人协会奖评选中，斩获最佳影片、最佳女主角、最佳外语片和最佳配乐奖，成为四冠王。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223000600881_03_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223000600881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 《可能的爱》剧照 奈飞供图（图片严禁转载复制）
 
@@ -1272,7 +1344,7 @@ YG娱乐方面表示，公司与TME在投资初期就建立了深度互信，此
 
 韩联社首尔12月19日电 【要闻回顾】韩片《可能的爱》狂揽北美两大影评人协会奖项；Stray Kids发布新数字专辑；BIGBANG世巡东京站演出圆满落幕；演员朴宝剑连续两年被评选为“年度最闪耀艺人”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_06_i_P4.jpg&q=75"></div><p align="center"><em>资料图片 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_06_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片 韩联社</em></p>
 
 ▲韩片《可能的爱》狂揽北美两大影评人协会奖项
 
@@ -1282,13 +1354,13 @@ YG娱乐方面表示，公司与TME在投资初期就建立了深度互信，此
 
 在此之前，该片荣膺美国波士顿影评人协会的年度最佳外语片奖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_01_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：李沧东（左）和全度妍 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：李沧东（左）和全度妍 韩联社</em></p>
 
 据经纪公司JYP娱乐17日消息，旗下人气男团Stray Kids当天发布新数字专辑《SKZ-REPLAY 2026 Pt.2》。
 
 新专辑共收录21首歌曲，包括主打歌《Irreplaceable》、日本正规二辑收录曲《Christmas Love》韩文版、《副作用》（音乐节版）、《13》、《Maybe》以及曾公开的自创歌曲。成员方灿、彰彬和铉辰参与了《Irreplaceable》词曲创作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_03_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 Stray Kids新专辑预告图 JYP娱乐供图（图片严禁转载复制）
 
@@ -1296,7 +1368,7 @@ Stray Kids新专辑预告图 JYP娱乐供图（图片严禁转载复制）
 
 这是BIGBANG纪念出道20周年世界巡演“XX : COSMOS”的东京站演出，此次他们时隔9年再次登上东京巨蛋舞台。他们还将于本月26日至27日在瑞穗PayPay福冈巨蛋举行演唱会，为日本四大巨蛋演出画上句号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_05_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_05_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
@@ -1306,7 +1378,9 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 韩国盖洛普自11月12日至12月2日，面向除济州外的全国1753名13周岁以上民众进行了关于“今年表现最活跃艺人”的问卷调查，并于16日公布调查结果。结果显示，选择朴宝剑的受访者最多，占11.6%。朴宝剑去年凭借奈飞（Netflix）剧集《苦尽柑来遇见你》获评第一，今年虽未推出新的影视作品，但仍成功守住榜首位置，连续两年成为最闪耀艺人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_02_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：朴宝剑 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：朴宝剑 韩联社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -1316,7 +1390,7 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 韩联社首尔12月18日电 据韩国流行音乐排行榜“Circle Chart”18日消息，今年前11个月K-POP唱片累计销量达1.0093亿张，时隔3年再次突破1亿张大关。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002500881_07_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002500881_07_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 图为首尔明洞的一家K-POP周边商店 韩联社
 
@@ -1326,7 +1400,7 @@ K-POP唱片销量于2023年达到1.1908亿张，2024年和2025年分别降至983
 
 Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载音乐的平台专辑（Platform Album）销量增加推高整体唱片销量。今年黑胶唱片销量为144万张，同比增加1.6倍。平台专辑销量从2020年的84.8万张增至2025年的1813万张，增幅约为21倍，今年前11个月累计销量已超过去年全年水平，达1962万张。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002500881_05_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002500881_05_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 2023年至2026年唱片（左起）、黑胶唱片、平台专辑销量走势 Circle Chart供图（图片严禁转载复制）
 
@@ -1340,7 +1414,7 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 
 韩联社首尔12月18日电 朝鲜职业女子足球队“我故乡”俱乐部将于下月赴美国参加2027年国际足联女子冠军杯。在朝美重启对话可能性犹存的情况下，美方是否会批准朝鲜女足队入境备受关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F06%2F02%2FPYH2026060203950004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/06/02/PYH2026060203950004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：朝鲜中央电视台6月2日报道称，朝鲜国务委员会委员长金正恩前一天访问劳动党中央干部学校，出席建校80周年纪念活动。图为金正恩（后排居中）在活动上勉励日前在2025—2026赛季亚足联女子冠军联赛上夺冠的“我故乡”女足队球员和教练，并合影留念。 韩联社/朝鲜央视画面（图片仅限韩国国内使用，严禁转载复制）
 
@@ -1350,11 +1424,13 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 
 外界普遍认为，鉴于伊朗国足球员今年6月至7月获签参加美加墨世界杯，美方拒绝朝鲜“我故乡”女足队入境的可能性不大。朝鲜女足队上一次访美还是在2003年9月至10月举行的第四届国际足联女足世界杯期间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F05%2F24%2FPYH2026052410260004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/05/24/PYH2026052410260004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：朝鲜中央电视台5月24日报道了朝鲜职业女子足球队“我故乡”俱乐部23日在韩国参加2025-2026赛季亚足联女子冠军联赛决赛并夺冠的消息。 韩联社/朝鲜央视截图（图片仅限韩国国内使用，严禁转载复制）
 
 今年5月，“我故乡”女足队曾访韩参加2025—2026赛季亚足联女子冠军联赛，先后击败韩国水原FC女子足球队和日本日视东京绿茵美人队，夺得冠军。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -1371,3 +1447,5 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F31%2FPYH2026103100330004200_P4.jpg&q=75"></div>
 
 资料图片：2026年10月30日，在平壤议事堂，朝鲜外务相崔善姬和瑞士外长举行会谈。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>

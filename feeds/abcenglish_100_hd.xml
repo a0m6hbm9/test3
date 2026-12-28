@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-27T23:37:50+00:00</updated>
+  <updated>2026-12-28T01:21:52+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,34 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/man-charged-over-death-of-marilee-burt-1970/107540228</id>
+    <title>Man charged over 1970 killing of teenage girl in Colorado</title>
+    <updated>2026-12-28T01:21:52+00:00</updated>
+    <content type="html"><![CDATA[<p>After 56 years, police have made an arrest in relation to the killing of US 15-year-old Marilee Burt.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/man-charged-over-death-of-marilee-burt-1970/107540228"/>
+    <summary>After 56 years, police have made an arrest in relation to the killing of US 15-year-old Marilee Burt.</summary>
+    <category term="Courts"/>
+    <category term="Missing Person"/>
+    <category term="Crime"/>
+    <published>2026-12-28T01:21:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/two-rescued-jetski-failed-near-the-vernon-islands-marine-rescue/107540112</id>
+    <title>Couple airlifted from sinking jetski after tangled rope causes damage</title>
+    <updated>2026-12-28T00:55:34+00:00</updated>
+    <author>
+      <name>Gemma Ferguson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Two people have been rescued by a helicopter after their jetski was damaged near a remote NT island, with tidal conditions complicating the rescue mission.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/two-rescued-jetski-failed-near-the-vernon-islands-marine-rescue/107540112"/>
+    <summary>Two people have been rescued by a helicopter after their jetski was damaged near a remote NT island, with tidal conditions complicating the rescue mission.</summary>
+    <category term="Marine Incidents"/>
+    <category term="Police"/>
+    <published>2026-12-28T00:55:34+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/tourism-palm-island-walking-tracks-divisive/107382984</id>
     <title>The island that is 'the nearest thing to utopia' is at a turning point</title>
@@ -28,15 +56,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/vic-fire-danger-catastrophic-wimmera-mallee-bans-parks-closures/107540004</id>
-    <title>Grampians visitors asked to leave before Tuesday's catastrophic fire danger</title>
+    <title>Parks closed, trains and buses cancelled as Victoria prepares for catastrophic fire danger</title>
     <updated>2026-12-27T23:35:09+00:00</updated>
     <author>
       <name>Tyrone Dalton</name>
     </author>
-    <content type="html"><![CDATA[<p>Parks Victoria is asking campers in parks in the state's north and west to leave today because it will close all parks in the Wimmera and Mallee fire weather districts tomorrow.
+    <content type="html"><![CDATA[<p>Parks Victoria is asking campers in parks in the state's north and west to leave today, while some regional train and bus services will be cancelled on Tuesday due to catastrophic fire danger forecast in the Wimmera and Mallee.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-28/vic-fire-danger-catastrophic-wimmera-mallee-bans-parks-closures/107540004"/>
-    <summary>Parks Victoria is asking campers in parks in the state's north and west to leave today because it will close all parks in the Wimmera and Mallee fire weather districts tomorrow.</summary>
+    <summary>Parks Victoria is asking campers in parks in the state's north and west to leave today, while some regional train and bus services will be cancelled on Tuesday due to catastrophic fire danger forecast in the Wimmera and Mallee.</summary>
     <category term="Fires"/>
     <category term="Emergency Services"/>
     <category term="Disaster and Emergency Response"/>
@@ -356,37 +384,5 @@
     <category term="Traffic Offences"/>
     <category term="Social Media"/>
     <published>2026-12-27T18:52:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/coastal-residents-taking-marine-debris-into-own-hands/107479496</id>
-    <title>Plastic rubbish floats from Indonesia to Victorian coastline</title>
-    <updated>2026-12-27T18:41:49+00:00</updated>
-    <author>
-      <name>Jean Bell</name>
-    </author>
-    <content type="html"><![CDATA[<p>New modelling estimates the amount of overseas plastic washing up on Australian shores will double by 2050.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/coastal-residents-taking-marine-debris-into-own-hands/107479496"/>
-    <summary>New modelling estimates the amount of overseas plastic washing up on Australian shores will double by 2050.</summary>
-    <category term="Oceans"/>
-    <category term="Environmental Impacts"/>
-    <category term="Environmental Health"/>
-    <category term="Environmental Policy"/>
-    <category term="Fishing and Aquaculture Industry"/>
-    <category term="Recreational Fishing"/>
-    <category term="Community Organisations"/>
-    <category term="Volunteering"/>
-    <published>2026-12-27T18:41:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/missing-kayaker-found-kangaroo-lake/107539808</id>
-    <title>Body of missing kayaker found in lake in Victoria's north</title>
-    <updated>2026-12-27T18:37:33+00:00</updated>
-    <content type="html"><![CDATA[<p>Police divers found a man's body on Sunday night at Kangaroo Lake, south-east of Swan Hill.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/missing-kayaker-found-kangaroo-lake/107539808"/>
-    <summary>Police divers found a man's body on Sunday night at Kangaroo Lake, south-east of Swan Hill.</summary>
-    <category term="Accidents and Emergency Incidents"/>
-    <published>2026-12-27T18:37:33+00:00</published>
   </entry>
 </feed>
