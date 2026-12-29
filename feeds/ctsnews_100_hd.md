@@ -174,7 +174,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 雖然目前看來比較像是一場網路玩笑，但也反映出房價高漲，讓買房這件事有了更多天馬行空的想像，甚至連旅館都能成為，網友揪團合資的目標。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117174.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117174.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117173.jpg&q=75"></div>
 

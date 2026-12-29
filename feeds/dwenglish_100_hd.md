@@ -132,7 +132,7 @@ More than 130 kilograms of explosives were found in a Berlin flat as Germany is 
 
 *2026-12-29 06:44*
 
-The Tangkhul Naga community in Manipur has alleged that the Naga men's vehicles were shot at by Kuki militants. DW has more.
+The Tangkhul Naga community in Manipur has alleged that the Naga men's vehicles were shot at by Kuki militants.
 
 標籤：News
 

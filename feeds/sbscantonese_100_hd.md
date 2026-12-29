@@ -1,3 +1,11 @@
+### 【今日偷資料 將來才解密？】量子電腦萬億商機與網絡安全危機
+
+*2026-12-30 09:00*
+
+黑客今日無法破解的加密資料，不代表將來無法破解。甚麼是「Q-Day」？為何量子電腦尚未成熟，全球已需要為加密系統升級作準備？量子電腦會否成為繼人工智能後的投資熱潮？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### Summer English: Everyday moments | Verbs about walking - 夏日英語《生活日常篇》 | 行路動詞識多啲
 
 *2026-12-30 08:35*
@@ -787,11 +795,3 @@ Koveve and her daughter narrowly missed the moment gunfire shattered so many liv
 *2026-12-16 13:38*
 
 澳洲消費者組織 CHOICE 公布最新季度超市價格調查，ALDI 再次成為四大超市中，價格最低的選擇。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【派對小食】韓式海鮮韭菜煎餅
-
-*2026-12-16 11:46*
-
-今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「韓式海鮮韭菜煎餅」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese

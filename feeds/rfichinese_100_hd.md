@@ -6,7 +6,7 @@
 
 发表时间： 29/12/2026 - 22:43
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b5b73328-9d92-11ec-8341-005056bfb2b6/w:1024/p:16x9/image-63.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯音乐家图甘·索希耶夫（Tugan Sokhiev）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb5b73328-9d92-11ec-8341-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2Fimage-63.png&q=75"></div><p align="center"><em>俄罗斯音乐家图甘·索希耶夫（Tugan Sokhiev）</em></p>
 
 俄罗斯音乐家图甘·索希耶夫（Tugan Sokhiev） © leparisien
 
@@ -40,7 +40,7 @@
 
 发表时间： 29/12/2026 - 22:25 更改时间： 29/12/2026 - 22:25
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/4d5f402a-03ce-11f2-9bf4-59ec80bf33d0/w:1024/p:16x9/2026-12-29T163906Z-1541178649-RC2SHPA1W3M4-RTRMADP-3-CUBA-CRISIS-USA-UN.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>United Nations Security Council meets on the situation in Cuba at UN headquarters in New York City</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4d5f402a-03ce-11f2-9bf4-59ec80bf33d0%2Fw%3A1024%2Fp%3A16x9%2F2026-12-29T163906Z-1541178649-RC2SHPA1W3M4-RTRMADP-3-CUBA-CRISIS-USA-UN.jpg&q=75"></div><p align="center"><em>United Nations Security Council meets on the situation in Cuba at UN headquarters in New York City</em></p>
 
 United Nations Security Council meets on the situation in Cuba at UN headquarters in New York City REUTERS - Eduardo Munoz
 
@@ -92,7 +92,7 @@ United Nations Security Council meets on the situation in Cuba at UN headquarter
 
 发表时间： 29/12/2026 - 22:28
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b9f508a0-03ce-11f2-a16b-59ec80bf33d0/w:1024/p:16x9/2026-12-22T133202Z-208548005-RC2G8PAZ2R65-RTRMADP-3-UKRAINE-CRISIS-ZELENSKIY-AMBASSADORS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Ukraine's President Zelenskiy speaks during an interview with Reuters in Kyiv</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb9f508a0-03ce-11f2-a16b-59ec80bf33d0%2Fw%3A1024%2Fp%3A16x9%2F2026-12-22T133202Z-208548005-RC2G8PAZ2R65-RTRMADP-3-UKRAINE-CRISIS-ZELENSKIY-AMBASSADORS.jpg&q=75"></div><p align="center"><em>Ukraine's President Zelenskiy speaks during an interview with Reuters in Kyiv</em></p>
 
 Ukraine's President Zelenskiy speaks during an interview with Reuters in Kyiv REUTERS - Valentyn Ogirenko
 
@@ -130,7 +130,7 @@ Ukraine's President Zelenskiy speaks during an interview with Reuters in Kyiv RE
 
 发表时间： 29/12/2026 - 22:36
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e3f7b480-03cf-11f2-9927-c96e65c7c051/w:1024/p:16x9/2026-12-07T131805Z-1495147833-RC224W9FI33T-RTRMADP-3-TESLA-M-A-SPACEX.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Musk gestures at SpaceX Starbase in Brownsville, Texas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe3f7b480-03cf-11f2-9927-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-07T131805Z-1495147833-RC224W9FI33T-RTRMADP-3-TESLA-M-A-SPACEX.jpg&q=75"></div><p align="center"><em>Musk gestures at SpaceX Starbase in Brownsville, Texas</em></p>
 
 Musk gestures at SpaceX Starbase in Brownsville, Texas REUTERS - Adrees Latif
 
@@ -162,7 +162,7 @@ Musk gestures at SpaceX Starbase in Brownsville, Texas REUTERS - Adrees Latif
 
 发表时间： 29/12/2026 - 22:33
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/852c49c0-03cf-11f2-9e98-59ec80bf33d0/w:1024/p:16x9/images-340.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Chine</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F852c49c0-03cf-11f2-9e98-59ec80bf33d0%2Fw%3A1024%2Fp%3A16x9%2Fimages-340.jpg&q=75"></div><p align="center"><em>Chine</em></p>
 
 Chine © 网络
 
@@ -190,7 +190,7 @@ Chine © 网络
 
 发表时间： 29/12/2026 - 22:41
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8ae4460a-03d0-11f2-80de-b345180e84f4/w:1024/p:16x9/160447ckdwzbfw55b7h58d-png-thumb.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>France</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8ae4460a-03d0-11f2-80de-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F160447ckdwzbfw55b7h58d-png-thumb.png&q=75"></div><p align="center"><em>France</em></p>
 
 France © REUTERS - Alice Sacco
 
@@ -224,7 +224,7 @@ France © REUTERS - Alice Sacco
 
 发表时间： 29/12/2026 - 22:34
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b7ac7d0e-1271-11ea-aeea-005056a99247/w:1024/p:16x9/960x614_no-caption.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平与美国总统特朗普资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb7ac7d0e-1271-11ea-aeea-005056a99247%2Fw%3A1024%2Fp%3A16x9%2F960x614_no-caption.jpg&q=75"></div><p align="center"><em>中国国家主席习近平与美国总统特朗普资料图片</em></p>
 
 中国国家主席习近平与美国总统特朗普资料图片 图片：法新社/AFP
 
@@ -382,7 +382,7 @@ NASA表示：「在关闭设备时，团队优先确保维生系统、关键电�
 
 发表时间： 29/12/2026 - 22:37
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/cbb0b50a-03bd-11f2-9250-dda51d11c6f2/w:1024/p:16x9/AFP-20261229-E3LB7UA-v1-HighRes-CubaUsConflictAttackAftermath.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月29日，在哈瓦那的卡萨布兰卡（Casablanca）街区，一名女子骑自行车经过一面古巴国旗。该街区在前一天遭到了美军的打击。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcbb0b50a-03bd-11f2-9250-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261229-E3LB7UA-v1-HighRes-CubaUsConflictAttackAftermath.jpg&q=75"></div><p align="center"><em>2026年12月29日，在哈瓦那的卡萨布兰卡（Casablanca）街区，一名女子骑自行车经过一面古巴国旗。该街区在前一天遭到了美军的打击。</em></p>
 
 2026年12月29日，在哈瓦那的卡萨布兰卡（Casablanca）街区，一名女子骑自行车经过一面古巴国旗。该街区在前一天遭到了美军的打击。 © Yamil Lage / AFP
 
@@ -416,7 +416,7 @@ NASA表示：「在关闭设备时，团队优先确保维生系统、关键电�
 
 发表时间： 29/12/2026 - 18:12
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ef8817b0-03aa-11f2-9799-c96e65c7c051/w:1024/p:16x9/2026-12-09T034001Z-152152480-RC204PAVDAT3-RTRMADP-3-CHINA-AIRSHOW.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A flag of Chinese Communist Party (CCP) flies next to a mobile missile launcher seen in the background at the China International Aviation and Aerospace Exhibition, or Airshow China, in Zhuhai, Guangdong Province, China, December 9, 2026. REUTERS/Maxim Shemetov</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fef8817b0-03aa-11f2-9799-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-09T034001Z-152152480-RC204PAVDAT3-RTRMADP-3-CHINA-AIRSHOW.jpg&q=75"></div><p align="center"><em>A flag of Chinese Communist Party (CCP) flies next to a mobile missile launcher seen in the background at the China International Aviation and Aerospace Exhibition, or Airshow China, in Zhuhai, Guangdong Province, China, December 9, 2026. REUTERS/Maxim Shemetov</em></p>
 
 A flag of Chinese Communist Party (CCP) flies next to a mobile missile launcher seen in the background at the China International Aviation and Aerospace Exhibition, or Airshow China, in Zhuhai, Guangdong Province, China, December 9, 2026. REUTERS/Maxim Shemetov REUTERS - Maxim Shemetov
 
@@ -472,7 +472,7 @@ A flag of Chinese Communist Party (CCP) flies next to a mobile missile launcher 
 
 发表时间： 29/12/2026 - 15:46
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/999aa82e-d43c-11f1-8551-a575454bc579/w:1024/p:16x9/2026-10-30T080034Z-1706611026-RC2JDOA5UY82-RTRMADP-3-FINTECH-CRYPTO-BINANCE-HACK.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>全球最大的加密货币交易所币安（Binance）遭遇了黑客攻击。2026年10月</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F999aa82e-d43c-11f1-8551-a575454bc579%2Fw%3A1024%2Fp%3A16x9%2F2026-10-30T080034Z-1706611026-RC2JDOA5UY82-RTRMADP-3-FINTECH-CRYPTO-BINANCE-HACK.jpg&q=75"></div><p align="center"><em>全球最大的加密货币交易所币安（Binance）遭遇了黑客攻击。2026年10月</em></p>
 
 全球最大的加密货币交易所币安（Binance）遭遇了黑客攻击。2026年10月 © Dado Ruvic / Reuters
 
@@ -504,7 +504,7 @@ A flag of Chinese Communist Party (CCP) flies next to a mobile missile launcher 
 
 发表时间： 29/12/2026 - 15:59
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f24208ca-0397-11f2-81f3-c96e65c7c051/w:1024/p:16x9/2026-12-28T071950Z-289758623-RC2TGPAJZ3P0-RTRMADP-3-BANGLADESH-POLITICS-HASINA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月28日，被罢免的孟加拉国总理谢赫·哈西娜在安保措施加强的情况下，抵达位于印度与孟加拉边界的佩特拉波尔陆路口岸，准备返回孟加拉国。路透社/阿德南·阿比迪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff24208ca-0397-11f2-81f3-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-28T071950Z-289758623-RC2TGPAJZ3P0-RTRMADP-3-BANGLADESH-POLITICS-HASINA.jpg&q=75"></div><p align="center"><em>2026年12月28日，被罢免的孟加拉国总理谢赫·哈西娜在安保措施加强的情况下，抵达位于印度与孟加拉边界的佩特拉波尔陆路口岸，准备返回孟加拉国。路透社/阿德南·阿比迪</em></p>
 
 2026年12月28日，被罢免的孟加拉国总理谢赫·哈西娜在安保措施加强的情况下，抵达位于印度与孟加拉边界的佩特拉波尔陆路口岸，准备返回孟加拉国。路透社/阿德南·阿比迪 REUTERS - Adnan Abidi
 
@@ -536,7 +536,7 @@ A flag of Chinese Communist Party (CCP) flies next to a mobile missile launcher 
 
 发表时间： 29/12/2026 - 15:21
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f33581bc-14d9-11ea-80b2-005056a99247/w:1024/p:16x9/901c4ac198d228fe0bb7007fcd8c7ab7d3204589_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片 2013年4月8日，中国外交部发言人洪磊在北京举行的记者会上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff33581bc-14d9-11ea-80b2-005056a99247%2Fw%3A1024%2Fp%3A16x9%2F901c4ac198d228fe0bb7007fcd8c7ab7d3204589_0.jpg&q=75"></div><p align="center"><em>资料图片 2013年4月8日，中国外交部发言人洪磊在北京举行的记者会上。</em></p>
 
 资料图片 2013年4月8日，中国外交部发言人洪磊在北京举行的记者会上。 AFP/Archivos
 
@@ -566,7 +566,7 @@ A flag of Chinese Communist Party (CCP) flies next to a mobile missile launcher 
 
 发表时间： 29/12/2026 - 14:24
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2a843ad2-ddff-11f1-ab65-3f371022a770/w:1024/p:16x9/AP25132076082143.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年5月12日星期一，中国外交部长王毅（右）与古巴外交部长布鲁诺·罗德里格斯·帕里利亚在中国北京钓鱼台国宾馆会晤前握手。（弗洛伦斯·罗/美联社供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2a843ad2-ddff-11f1-ab65-3f371022a770%2Fw%3A1024%2Fp%3A16x9%2FAP25132076082143.jpg&q=75"></div><p align="center"><em>2025年5月12日星期一，中国外交部长王毅（右）与古巴外交部长布鲁诺·罗德里格斯·帕里利亚在中国北京钓鱼台国宾馆会晤前握手。（弗洛伦斯·罗/美联社供图）</em></p>
 
 2025年5月12日星期一，中国外交部长王毅（右）与古巴外交部长布鲁诺·罗德里格斯·帕里利亚在中国北京钓鱼台国宾馆会晤前握手。（弗洛伦斯·罗/美联社供图） AP - FLORENCE LO
 
@@ -592,7 +592,7 @@ A flag of Chinese Communist Party (CCP) flies next to a mobile missile launcher 
 
 发表时间： 29/12/2026 - 14:10
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/99cfd73c-0386-11f2-a9fd-dda51d11c6f2/w:1024/p:16x9/2026-12-29T114200Z-2146333762-RC2MHPA51GKJ-RTRMADP-3-CUBA-CRISIS-SATELLITE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月28日，古巴哈瓦那——在美国总统唐纳德·特朗普表示美国已对古巴首都哈瓦那的军事设施实施打击并摧毁了进攻性无人机后，一张卫星图像显示了哈瓦那港建筑受损的情况。Pléiades Neo © Airbus DS 2026/路透社供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F99cfd73c-0386-11f2-a9fd-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-29T114200Z-2146333762-RC2MHPA51GKJ-RTRMADP-3-CUBA-CRISIS-SATELLITE.jpg&q=75"></div><p align="center"><em>2026年12月28日，古巴哈瓦那——在美国总统唐纳德·特朗普表示美国已对古巴首都哈瓦那的军事设施实施打击并摧毁了进攻性无人机后，一张卫星图像显示了哈瓦那港建筑受损的情况。Pléiades Neo © Airbus DS 2026/路透社供图</em></p>
 
 2026年12月28日，古巴哈瓦那——在美国总统唐纳德·特朗普表示美国已对古巴首都哈瓦那的军事设施实施打击并摧毁了进攻性无人机后，一张卫星图像显示了哈瓦那港建筑受损的情况。Pléiades Neo © Airbus DS 2026/路透社供图 via REUTERS - PlÃ©iades Neo Â© Airbus DS 2026
 
@@ -632,7 +632,7 @@ A flag of Chinese Communist Party (CCP) flies next to a mobile missile launcher 
 
 发表时间： 29/12/2026 - 10:23 更改时间： 29/12/2026 - 10:27
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e90f3f0a-f8ae-11f1-8081-216aed18483f/w:1024/p:16x9/2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe90f3f0a-f8ae-11f1-8081-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg&q=75"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
 
 12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。 © 路透社图片
 
@@ -836,7 +836,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d7349262-4505-11ea-860f-005056a917b9/w:1024/p:16x9/di_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>第二次播音 北京时间 19:00-20:00</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7349262-4505-11ea-860f-005056a917b9%2Fw%3A1024%2Fp%3A16x9%2Fdi_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg&q=75"></div><p align="center"><em>第二次播音 北京时间 19:00-20:00</em></p>
 
 第二次播音 北京时间 19:00-20:00 RFI
 
@@ -984,7 +984,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 发表时间： 29/12/2026 - 09:51
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6969a38c-0356-11f2-88c0-c96e65c7c051/w:1024/p:16x9/Le-pr%C3%A9sident-Donald-Trump-participe-%C3%A0-une-visioconf%C3%A9rence-avec-des-militaires-depuis-le-domaine-de-Mar-a-Lago-%C3%A0-Palm-Beach-en-Floride-ce-jeudi-24-d%C3%A9cembre-2026.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普于日本时间下午4时，命令对古巴发动攻击。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6969a38c-0356-11f2-88c0-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FLe-pr%25C3%25A9sident-Donald-Trump-participe-%25C3%25A0-une-visioconf%25C3%25A9rence-avec-des-militaires-depuis-le-domaine-de-Mar-a-Lago-%25C3%25A0-Palm-Beach-en-Floride-ce-jeudi-24-d%25C3%25A9cembre-2026.jpg&q=75"></div><p align="center"><em>美国总统特朗普于日本时间下午4时，命令对古巴发动攻击。</em></p>
 
 美国总统特朗普于日本时间下午4时，命令对古巴发动攻击。 AP Photo/Jacquelyn Martin - Jacquelyn Martin
 
@@ -1018,13 +1018,13 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 *2026-12-29 08:12｜东京特约记者 楚良一*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2c48bb24-6fe8-11ed-8e84-005056bfb2b6/w:480/p:1x1/carre-3000-%E4%B8%9C%E4%BA%AC%E4%B8%93%E6%A0%8F-relationssinojaponaises.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2c48bb24-6fe8-11ed-8e84-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25B8%259C%25E4%25BA%25AC%25E4%25B8%2593%25E6%25A0%258F-relationssinojaponaises.jpg&q=75"></div>
 
 发表时间： 29/12/2026 - 09:12
 
 2026年的日中关系，可以说是1972年日中关系正常化以来最糟糕的一年。去年11月7日，在日本众议院预算委员会上，高市早苗就“存立危机事态”所作的答辩，引发日中关系的持续恶化。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/4a018e38-0ec6-11ea-8ff4-005056a9aa4d/w:1024/p:16x9/dong_jing_zhuan_lan_wb15402-rfi-cn-20100304_cartouche.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>东京专栏</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4a018e38-0ec6-11ea-8ff4-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Fdong_jing_zhuan_lan_wb15402-rfi-cn-20100304_cartouche.jpg&q=75"></div><p align="center"><em>东京专栏</em></p>
 
 东京专栏 RFI
 
@@ -1088,7 +1088,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 发表时间： 28/12/2026 - 22:23
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f3bbaaf0-0304-11f2-88f3-b345180e84f4/w:1024/p:16x9/2026-12-28T163650Z-1912708253-RC24HPAWIFBI-RTRMADP-3-USA-TRUMP.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>US President Donald Trump signs the Major Richard Star Take Care of America’s Veterans Act into law at Mar-a-Lago in Palm Beach</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff3bbaaf0-0304-11f2-88f3-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-28T163650Z-1912708253-RC24HPAWIFBI-RTRMADP-3-USA-TRUMP.jpg&q=75"></div><p align="center"><em>US President Donald Trump signs the Major Richard Star Take Care of America’s Veterans Act into law at Mar-a-Lago in Palm Beach</em></p>
 
 US President Donald Trump signs the Major Richard Star Take Care of America’s Veterans Act into law at Mar-a-Lago in Palm Beach REUTERS - Eric Lee
 
@@ -1152,13 +1152,13 @@ US President Donald Trump signs the Major Richard Star Take Care of America’s 
 
 *2026-12-28 23:19｜更新：2026-12-28 23:19｜阿曼亭*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
 
 发表时间： 29/12/2026 - 00:19
 
 法国世界报周一刊出的社论，试图解释中国为什么对《沙丘3》和姆巴佩如此敏感？
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b0f09814-0ec6-11ea-bdff-005056a9aa4d/w:1024/p:16x9/fa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国世界报</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb0f09814-0ec6-11ea-bdff-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Ffa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg&q=75"></div><p align="center"><em>法国世界报</em></p>
 
 法国世界报 RFI
 
@@ -1208,7 +1208,7 @@ US President Donald Trump signs the Major Richard Star Take Care of America’s 
 
 发表时间： 28/12/2026 - 22:27 更改时间： 28/12/2026 - 22:36
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8225d306-0305-11f2-84cf-93f4f5b28d02/w:1024/p:16x9/2026-12-28T211732Z-1018090528-RC2NGPATW1Z5-RTRMADP-3-CUBA-CRISIS-USA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Aftermath of reported US strikes at military shipyard in Havana</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8225d306-0305-11f2-84cf-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-28T211732Z-1018090528-RC2NGPATW1Z5-RTRMADP-3-CUBA-CRISIS-USA.jpg&q=75"></div><p align="center"><em>Aftermath of reported US strikes at military shipyard in Havana</em></p>
 
 Aftermath of reported US strikes at military shipyard in Havana REUTERS - Norlys Perez
 
@@ -1252,7 +1252,7 @@ Aftermath of reported US strikes at military shipyard in Havana REUTERS - Norlys
 
 发表时间： 28/12/2026 - 22:35 更改时间： 28/12/2026 - 22:37
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/84d0cfa6-0306-11f2-a5b1-216aed18483f/w:1024/p:16x9/2026-12-16T125005Z-504296395-RC2HNMA8SXFA-RTRMADP-3-SOUTHKOREA-CHINA-ESPIONAGE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>CXMT chipmaker production facility in Beijing</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F84d0cfa6-0306-11f2-a5b1-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T125005Z-504296395-RC2HNMA8SXFA-RTRMADP-3-SOUTHKOREA-CHINA-ESPIONAGE.jpg&q=75"></div><p align="center"><em>CXMT chipmaker production facility in Beijing</em></p>
 
 CXMT chipmaker production facility in Beijing REUTERS - Maxim Shemetov
 
@@ -1690,17 +1690,17 @@ Cubans gather outside Miami's Cafe Versailles after US attack on Havana REUTERS 
 
 发表时间： 28/12/2026 - 21:34 更改时间： 28/12/2026 - 21:47
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/72f553be-02f8-11f2-8a97-c96e65c7c051/w:1024/p:16x9/2026-12-28-J-FMM-Image-Afrique-Sahara-occidental-La%C3%A2youne-archive-RFI.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>format adapté: 1920 x 1080</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F72f553be-02f8-11f2-8a97-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-28-J-FMM-Image-Afrique-Sahara-occidental-La%25C3%25A2youne-archive-RFI.jpg&q=75"></div><p align="center"><em>format adapté: 1920 x 1080</em></p>
 
 存档图片 / 非洲: 阿尤恩(Laâyoune)是西撒哈拉地区人口最多的城市，由摩洛哥实际控制。 Carte archive / Afrique : Laâyoune est la ville la plus peuplée du Sahara occidental (environ 262 791 habitants en 2024), située sur le littoral atlantique, sous administration marocaine. © Carte archive RFI
 
 综合本台法广 非洲 组（RFI Afrique）在2026年12月28号星期一、12月27号星期日和12月26日星期六连续三天的法文报道。在 西撒哈拉 （ Sahara occidental ）， 摩洛哥 （le Maroc ）与主张独立的[波利萨里奥阵线]（ Front Polisario ）之间长达五十年的冲突，现已失去了维护停火协议的主要保障方。自2026年10月31日起，简称[西撒特派团]（MINURSO）的联合国维和任务不再对这一冲突双方的分界线进行监测。然而，低强度的冲突仍在这一地区持续发生。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/72f553be-02f8-11f2-8a97-c96e65c7c051/w:1024/2026-12-28-J-FMM-Image-Afrique-Sahara-occidental-La%C3%A2youne-archive-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F72f553be-02f8-11f2-8a97-c96e65c7c051%2Fw%3A1024%2F2026-12-28-J-FMM-Image-Afrique-Sahara-occidental-La%25C3%25A2youne-archive-RFI.jpg&q=75"></div>
 
 本台法广 非洲 组（RFI Afrique）2026年12月28日星期一刊出特派记者马蒂亚斯（Matthias R，Envoyé Spécial）发回的法文报道标题中文可被译作：《西撒哈拉：在阿尤恩，西撒特派团（MINURSO）授权期满引发担忧》（ Sahara occidental : à Laâyoune, la fin du mandat de la Minurso suscite des inquiétudes ）。此前一天，即2026年12月27日星期天的法文报道标题，中文可被翻译为：《西撒哈拉：联合国特派团撤离后会产生哪些经济后果？》（ Sahara occidental : quelles conséquences économiques après le retrait de la Mission onusienne? ）。而2026年12月26日上星期六的第一篇法文报道标题中文则可被为：《西撒哈拉：联合国特派团撤离，扫雷工作遭遇困难。》（ Sahara occidental: avec le départ de la Mission onusienne, le déminage du territoire mis à mal ）。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8bcfe0a6-0132-11f2-896a-93f4f5b28d02/w:1024/Mohammed-Miri-pr%C3%A9sident-de-lassociation-marocaine-des-victimes-de-mines-et-des-personnes-aux-besoins-sp%C3%A9ciaux-de-Laayoune-brandit-lun-des-d%C3%A9pliants-qu-il-distribue-dans-les-%C3%A9coles.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Mohammed Miri, président de l'association marocaine des victimes de mines et des personnes aux besoins spéciaux de Laayoune, brandit l'un des dépliants qu’il distribue dans les écoles, fin décembre 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8bcfe0a6-0132-11f2-896a-93f4f5b28d02%2Fw%3A1024%2FMohammed-Miri-pr%25C3%25A9sident-de-lassociation-marocaine-des-victimes-de-mines-et-des-personnes-aux-besoins-sp%25C3%25A9ciaux-de-Laayoune-brandit-lun-des-d%25C3%25A9pliants-qu-il-distribue-dans-les-%25C3%25A9coles.jpeg&q=75"></div><p align="center"><em>Mohammed Miri, président de l'association marocaine des victimes de mines et des personnes aux besoins spéciaux de Laayoune, brandit l'un des dépliants qu’il distribue dans les écoles, fin décembre 2026.</em></p>
 
 Mohammed Miri, président de l'association marocaine des victimes de mines et des personnes aux besoins spéciaux de Laayoune, brandit l'un des dépliants qu’il distribue dans les écoles, fin décembre 2026. © Matthias Reynal / RFI
 
@@ -1710,7 +1710,7 @@ Mohammed Miri, président de l'association marocaine des victimes de mines et de
 
 据本台法广非洲组（RFI Afrique）的法文报道，简称[西撒特派团]（MINURSO）的联合国西撒哈拉全民投票特派团在西撒哈拉驻留35年后，正在准备离开这一地区。其人员已开始撤出，预计将于2027年01月31日之前完成撤离工作。鉴于[波利萨里奥阵线]（ Front Polisario ）已宣布进行总动员， 摩洛哥 可能也将加强其安全部署。联合国特派团的撤离可能对摩洛哥与西撒哈拉独立运动存在主权争议的这一地区的营商环境产生何种影响？
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f4f47eb0-025a-11f2-9c32-c96e65c7c051/w:1024/AP26309556503344.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Un panneau au siège de la Mission des Nations Unies pour le référendum au Sahara occidental (Minurso), avant son départ de la région après l’expiration de son mandat, à Laâyoune, Sahara occidental administré par le Maroc, le jeudi 5 novembre 2026 (image d'illustration).</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff4f47eb0-025a-11f2-9c32-c96e65c7c051%2Fw%3A1024%2FAP26309556503344.jpg&q=75"></div><p align="center"><em>Un panneau au siège de la Mission des Nations Unies pour le référendum au Sahara occidental (Minurso), avant son départ de la région après l’expiration de son mandat, à Laâyoune, Sahara occidental administré par le Maroc, le jeudi 5 novembre 2026 (image d'illustration).</em></p>
 
 Un panneau au siège de la Mission des Nations Unies pour le référendum au Sahara occidental (Minurso), avant son départ de la région après l’expiration de son mandat, à Laâyoune, Sahara occidental administré par le Maroc, le jeudi 5 novembre 2026 (image d'illustration). © Mosa'ab Elshamy/AP
 
@@ -1720,7 +1720,7 @@ Un panneau au siège de la Mission des Nations Unies pour le référendum au Sah
 
 接受本台法广非洲组（RFI Afrique）采访的区域投资中心（CRI- Centre régional d'investissement）的高管Mohammed J（Directeur Général）表示，人们相信，这不会对当地持续的经济增长势头，或是对私人投资的持续吸引力产生任何负面影响。本台法广非洲组（RFI Afrique）在报道中指出，这个中心是一家公共机构，其职责是提升阿尤恩（Laâyoune）的经济吸引力。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d46b26b8-2ecf-11f0-b545-005056bf30b7/w:1024/AP21009407946391.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>AP21009407946391</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd46b26b8-2ecf-11f0-b545-005056bf30b7%2Fw%3A1024%2FAP21009407946391.jpg&q=75"></div><p align="center"><em>AP21009407946391</em></p>
 
 L'entrée de la ville de Dakhla au Sahara occidental avec l'image du roi du Maroc Mohamed VI. La délégation de l'Agence française de développement y termine une visite de trois jours avec l'annonce d'investissements. © Mosa'ab Elshamy / AP
 
@@ -1730,7 +1730,7 @@ L'entrée de la ville de Dakhla au Sahara occidental avec l'image du roi du Maro
 
 本台法广 非洲 组（RFI Afrique）的报道提到，西撒哈拉独立运动武装团体[波利萨里奥阵线] （Front Polisario）已向投资人发出警告。 [波利萨里奥阵线] （Front Polisario）经常“对掠夺西撒哈拉资源”发出谴责。在2023年的一份声明中，独立派人士向那些选择在西撒哈拉开展业务的各方发出警告，称他们不仅会损失投资，还会使自身员工的生命安全面临风险。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ff2fa43e-05f5-11f1-99bb-005056bf30b7/w:1024/FMM-carte-archive-Afrique-Sahara-occidental-Data-RFI.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法广(RFI)存档地图 / 非洲 ：西撒哈拉（le Sahara occidental ） RFI carte d'archive / Afrique : le Sahara occidental</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fff2fa43e-05f5-11f1-99bb-005056bf30b7%2Fw%3A1024%2FFMM-carte-archive-Afrique-Sahara-occidental-Data-RFI.jpg&q=75"></div><p align="center"><em>法广(RFI)存档地图 / 非洲 ：西撒哈拉（le Sahara occidental ） RFI carte d'archive / Afrique : le Sahara occidental</em></p>
 
 法广(RFI)存档地图 / 非洲 ：西撒哈拉（le Sahara occidental ） RFI carte d'archive / Afrique : le Sahara occidental RFI
 
@@ -1752,7 +1752,7 @@ L'entrée de la ville de Dakhla au Sahara occidental avec l'image du roi du Maro
 
 发表时间： 28/12/2026 - 17:59
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/381e0348-02d6-11f2-aef6-c96e65c7c051/w:1024/p:16x9/AFP-20261228-E3HE2G3-v1-HighRes-UsCubaConflict.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>这张未注明日期的照片于 2026 年 12 月 28 日发布在美国总统唐纳德·特朗普的 Truth Social 账号上，照片显示据称是攻击型无人机出现在古巴哈瓦那港的军事基地和造船厂内。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F381e0348-02d6-11f2-aef6-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261228-E3HE2G3-v1-HighRes-UsCubaConflict.jpg&q=75"></div><p align="center"><em>这张未注明日期的照片于 2026 年 12 月 28 日发布在美国总统唐纳德·特朗普的 Truth Social 账号上，照片显示据称是攻击型无人机出现在古巴哈瓦那港的军事基地和造船厂内。</em></p>
 
 这张未注明日期的照片于 2026 年 12 月 28 日发布在美国总统唐纳德·特朗普的 Truth Social 账号上，照片显示据称是攻击型无人机出现在古巴哈瓦那港的军事基地和造船厂内。 © Compte Truth Social de Donald J. Trump / AFP
 
@@ -1788,7 +1788,7 @@ L'entrée de la ville de Dakhla au Sahara occidental avec l'image du roi du Maro
 
 发表时间： 28/12/2026 - 16:47
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1332f10a-029b-11f2-b7fd-93f4f5b28d02/w:1024/p:16x9/2026-12-28T061013Z-53267704-RC2TGPAFULFB-RTRMADP-3-BANGLADESH-POLITICS-HASINA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月28日，被罢免的孟加拉国总理谢赫·哈西娜在印度与孟加拉国接壤的佩特拉波尔陆路边境口岸向媒体发表讲话。当时安保措施已全面升级，她正计划返回祖国。路透社/阿维吉特·戈什</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1332f10a-029b-11f2-b7fd-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-28T061013Z-53267704-RC2TGPAFULFB-RTRMADP-3-BANGLADESH-POLITICS-HASINA.jpg&q=75"></div><p align="center"><em>2026年12月28日，被罢免的孟加拉国总理谢赫·哈西娜在印度与孟加拉国接壤的佩特拉波尔陆路边境口岸向媒体发表讲话。当时安保措施已全面升级，她正计划返回祖国。路透社/阿维吉特·戈什</em></p>
 
 2026年12月28日，被罢免的孟加拉国总理谢赫·哈西娜在印度与孟加拉国接壤的佩特拉波尔陆路边境口岸向媒体发表讲话。当时安保措施已全面升级，她正计划返回祖国。路透社/阿维吉特·戈什 REUTERS - Avijit Ghosh
 
@@ -1832,7 +1832,7 @@ L'entrée de la ville de Dakhla au Sahara occidental avec l'image du roi du Maro
 
 发表时间： 28/12/2026 - 17:35 更改时间： 28/12/2026 - 17:36
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/851031d4-02dc-11f2-8ad4-c96e65c7c051/w:1024/p:16x9/AP26362444825361.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月28日星期一，在迈阿密的小哈瓦那社区，民众举行集会，支持美国对古巴发动军事打击。（美联社照片/丽贝卡·布莱克韦尔）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F851031d4-02dc-11f2-8ad4-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26362444825361.jpg&q=75"></div><p align="center"><em>2026年12月28日星期一，在迈阿密的小哈瓦那社区，民众举行集会，支持美国对古巴发动军事打击。（美联社照片/丽贝卡·布莱克韦尔）</em></p>
 
 2026年12月28日星期一，在迈阿密的小哈瓦那社区，民众举行集会，支持美国对古巴发动军事打击。（美联社照片/丽贝卡·布莱克韦尔） AP Photo/Rebecca Blackwell - Rebecca Blackwell
 
@@ -1876,7 +1876,7 @@ L'entrée de la ville de Dakhla au Sahara occidental avec l'image du roi du Maro
 
 发表时间： 28/12/2026 - 17:20 更改时间： 28/12/2026 - 17:24
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6591a120-02ce-11f2-bbf8-b345180e84f4/w:1024/p:16x9/Capture-d-%C3%A9cran-2026-12-28-155127.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>这是唐纳德·特朗普于 2026 年 12 月 28 日在美国佛罗里达州海湖庄园举行的新闻发布会的截图。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6591a120-02ce-11f2-bbf8-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FCapture-d-%25C3%25A9cran-2026-12-28-155127.png&q=75"></div><p align="center"><em>这是唐纳德·特朗普于 2026 年 12 月 28 日在美国佛罗里达州海湖庄园举行的新闻发布会的截图。</em></p>
 
 这是唐纳德·特朗普于 2026 年 12 月 28 日在美国佛罗里达州海湖庄园举行的新闻发布会的截图。 © White House
 
@@ -1914,7 +1914,7 @@ L'entrée de la ville de Dakhla au Sahara occidental avec l'image du roi du Maro
 
 发表时间： 28/12/2026 - 14:48 更改时间： 28/12/2026 - 14:49
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1b84bc42-02c5-11f2-bcc1-dda51d11c6f2/w:1024/p:16x9/Chine-Hangzhou-la-voiture-b%C3%A9lier-a-fait-des-bless%C3%A9s-2026-12-28-144019.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日法新社消息，据社交媒体上流传的视频显示，中国警方周一表示，杭州发生一起汽车冲撞人群事件，造成多人受伤，其中两人伤势严重。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b84bc42-02c5-11f2-bcc1-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FChine-Hangzhou-la-voiture-b%25C3%25A9lier-a-fait-des-bless%25C3%25A9s-2026-12-28-144019.png&q=75"></div><p align="center"><em>12月28日法新社消息，据社交媒体上流传的视频显示，中国警方周一表示，杭州发生一起汽车冲撞人群事件，造成多人受伤，其中两人伤势严重。</em></p>
 
 12月28日法新社消息，据社交媒体上流传的视频显示，中国警方周一表示，杭州发生一起汽车冲撞人群事件，造成多人受伤，其中两人伤势严重。 © X视频截图
 
@@ -2002,13 +2002,13 @@ DeepSeek也已公开针对华为昇腾芯片进行优化的部分软件源代码
 
 *2026-12-27 14:04｜林兰*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
 
 发表时间： 27/12/2026 - 15:04
 
 法国《世界报》周日刊出驻北京特约记者哈罗德·蒂博的文章，题为《中国未能提振其居民消费》，指尽管北京在每一次重大政治会议上，均反复提及要提高消费在经济增长中的比重，因为这不仅是推动经济增长、消化产能的需要，也是其贸易伙伴长期的要求，但现实却是：中国出口持续增长、工业产能不断增加，但居民消费意愿始终未能同步提升。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5a9667ca-0dac-11ea-8cdd-005056bfe576/w:1024/p:16x9/11_1_2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国消费为什么难以提振？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5a9667ca-0dac-11ea-8cdd-005056bfe576%2Fw%3A1024%2Fp%3A16x9%2F11_1_2.jpg&q=75"></div><p align="center"><em>中国消费为什么难以提振？</em></p>
 
 报道首先给出了一组对比鲜明的数据：中国居民消费仅占国内生产总值的40%，而经合组织国家平均水平为53%，美国更高达68%；与此同时，中国生产仍在加速增长，出口的需求随之不断增加，今年前11个月中国贸易顺差达到1.16万亿美元，有望创下年度新纪录。与之形成反差的是，11月社会消费品零售总额同比仅增长0.5%，在人口2200万的北京，今年的零售额甚至下降2.7%。
 
@@ -2036,13 +2036,13 @@ DeepSeek也已公开针对华为昇腾芯片进行优化的部分软件源代码
 
 *2026-12-27 09:52｜艾娃*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
 
 发表时间： 27/12/2026 - 10:52
 
 《以色列：政府渴望与过去决裂》是周二出版的法国世界报的头版头条，指出加迪·艾森科特政府上任仅数日，便发布了一系列与前任内塔尼亚胡政策截然不同的声明。周一，政府批准成立一个调查2023年10月7日哈马斯袭击以色列事件及后续冲突的j委员会，而这位前总理一直拒绝这样做。新任国家安全部长亚伊尔·戈兰希望将打击被占领的西岸地区的定居者暴力作为其工作重点之一。欧洲方面对这些初步声明表示欢迎，但仍希望保持压力，并且不打算撤回制裁威胁。而一群知识分子在《世界报》发表评论文章，呼吁在巴勒斯坦举行自由选举。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5508ebc6-eab2-11f1-bd22-77d069279b82/w:1024/p:16x9/2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5508ebc6-eab2-11f1-bd22-77d069279b82%2Fw%3A1024%2Fp%3A16x9%2F2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg&q=75"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。</em></p>
 
 资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。 REUTERS - Tingshu Wang
 
@@ -2074,7 +2074,7 @@ DeepSeek也已公开针对华为昇腾芯片进行优化的部分软件源代码
 
 发表时间： 27/12/2026 - 10:08 更改时间： 27/12/2026 - 10:18
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2eea108a-01d4-11f2-9ff2-216aed18483f/w:1024/p:16x9/2026-12-11T074304Z-1370663693-RC2K8OACWEQM-RTRMADP-3-CYBERSECURITY-BORDER.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>路透社黑客网络攻击图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2eea108a-01d4-11f2-9ff2-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-11T074304Z-1370663693-RC2K8OACWEQM-RTRMADP-3-CYBERSECURITY-BORDER.jpg&q=75"></div><p align="center"><em>路透社黑客网络攻击图片</em></p>
 
 路透社黑客网络攻击图片 REUTERS - Dado Ruvic
 
@@ -2100,7 +2100,7 @@ DeepSeek也已公开针对华为昇腾芯片进行优化的部分软件源代码
 
 发表时间： 26/12/2026 - 13:40
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6f9eccde-0129-11f2-a250-93f4f5b28d02/w:1024/p:16x9/HunanShaoshanPlMaoZedong-2026-12-26-133400.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>X平台视频截图：湖南韶山毛泽东广场 2026年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6f9eccde-0129-11f2-a250-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FHunanShaoshanPlMaoZedong-2026-12-26-133400.png&q=75"></div><p align="center"><em>X平台视频截图：湖南韶山毛泽东广场 2026年12月25日</em></p>
 
 X平台视频截图：湖南韶山毛泽东广场 2026年12月25日 © resoundnews
 
@@ -2132,7 +2132,7 @@ X平台视频截图：湖南韶山毛泽东广场 2026年12月25日 © resoundne
 
 因为周末原因，今天出刊的法国主要报纸只有《解放报》和《费加罗报》，其中《解放报》为2026年回望特刊，报纸盘点了35件年度国际大事件，从美伊轰炸伊朗，德黑兰封锁霍尔木兹海峡、委内瑞拉总统马杜罗被美国特种部队突袭绑架至美国受审、以及席卷数十个国家的青年抗议浪潮等影响世界地缘政治重要事件，其中涉及中国的两大事件入选，一是被称为“新雅尔塔”的美中俄元首深圳三方峰会，另一件是“AI教父”英伟达总裁黄仁勋涉疑似中国间谍门婚外情事件。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/99022d5e-12c6-11ea-be40-005056bf7c53/w:1024/p:16x9/2013-12-24T101150Z_2107506737_GM1E9CO1DXY01_RTRMADP_3_CHINA_0.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>文档照片，韶山举行毛泽东诞辰120周年纪念活动前夕，现场的人群。2013年12月24日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F99022d5e-12c6-11ea-be40-005056bf7c53%2Fw%3A1024%2Fp%3A16x9%2F2013-12-24T101150Z_2107506737_GM1E9CO1DXY01_RTRMADP_3_CHINA_0.JPG&q=75"></div><p align="center"><em>文档照片，韶山举行毛泽东诞辰120周年纪念活动前夕，现场的人群。2013年12月24日</em></p>
 
 文档照片，韶山举行毛泽东诞辰120周年纪念活动前夕，现场的人群。2013年12月24日 REUTERS/Stringer
 
@@ -2224,7 +2224,7 @@ Vessels in the Strait of Hormuz near the beach of Bandar Abbas via REUTERS - Raz
 
 *2026-12-25 21:11｜呢喃*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
 
 发表时间： 25/12/2026 - 22:11
 
@@ -2614,7 +2614,7 @@ Le Premier ministre britannique Andy Burnham, à gauche, s'exprime aux côtés d
 
 发表时间： 12/12/2026 - 21:46 更改时间： 12/12/2026 - 21:47
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/db7a1c5a-c296-11f1-bbf1-c55799ef8309/w:1024/p:16x9/2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdb7a1c5a-c296-11f1-bbf1-c55799ef8309%2Fw%3A1024%2Fp%3A16x9%2F2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg&q=75"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
 
 2026年9月9日，位于法国巴黎的法国经济与财政部大楼。 © Abdul Saboor, Reuters
 
@@ -2638,7 +2638,7 @@ Le Premier ministre britannique Andy Burnham, à gauche, s'exprime aux côtés d
 
 发表时间： 10/11/2026 - 16:21
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9b6f452e-28fc-11f1-82eb-005056bf30b7/w:1024/p:16x9/barrot-2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片法国外长让-诺埃尔·巴罗2026年3月26日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9b6f452e-28fc-11f1-82eb-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2Fbarrot-2.jpg&q=75"></div><p align="center"><em>资料图片法国外长让-诺埃尔·巴罗2026年3月26日</em></p>
 
 资料图片法国外长让-诺埃尔·巴罗2026年3月26日 AFP - JACK GUEZ
 
@@ -2678,7 +2678,7 @@ Le Premier ministre britannique Andy Burnham, à gauche, s'exprime aux côtés d
 
 发表时间： 27/12/2026 - 22:23 更改时间： 27/12/2026 - 22:24
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c91efac8-023b-11f2-923e-c96e65c7c051/w:1024/p:16x9/2026-12-02T192021Z-660597006-RC2VZOA8VCDC-RTRMADP-3-FRANCE-NETHERLANDS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>France's President Emmanuel Macron welcomes Dutch Prime Minister Rob Jetten at The Elysee Presidential Palace in Paris</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc91efac8-023b-11f2-923e-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-02T192021Z-660597006-RC2VZOA8VCDC-RTRMADP-3-FRANCE-NETHERLANDS.jpg&q=75"></div><p align="center"><em>France's President Emmanuel Macron welcomes Dutch Prime Minister Rob Jetten at The Elysee Presidential Palace in Paris</em></p>
 
 France's President Emmanuel Macron welcomes Dutch Prime Minister Rob Jetten at The Elysee Presidential Palace in Paris via REUTERS - LUDOVIC MARIN
 
@@ -2710,7 +2710,7 @@ Mistral已与法国政府建立非独家合作伙伴关系，推动人工智能�
 
 发表时间： 27/12/2026 - 13:55
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7098f2ce-01bd-11f2-821a-c96e65c7c051/w:1024/p:16x9/AP25308540533663.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年11月4日，巴黎BHV百货公司（市政厅集市）的外景。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7098f2ce-01bd-11f2-821a-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP25308540533663.jpg&q=75"></div><p align="center"><em>2025年11月4日，巴黎BHV百货公司（市政厅集市）的外景。</em></p>
 
 2025年11月4日，巴黎BHV百货公司（市政厅集市）的外景。 © Aurelien Morissard / AP
 
@@ -2748,7 +2748,7 @@ BHV原本计划营业至2027年1月11日，届时巴黎经济事务法院将就�
 
 发表时间： 26/12/2026 - 16:45
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2a5cac80-0143-11f2-8f28-216aed18483f/w:1024/p:16x9/Pantin-jumelles-2026-12-24.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>L’homme suspecté d’avoir défenestré les jumelles de 3 mois à Pantin a été mis en examen pour meurtre et tentatives de meurtre, ce samedi 26 décembre.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2a5cac80-0143-11f2-8f28-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FPantin-jumelles-2026-12-24.png&q=75"></div><p align="center"><em>L’homme suspecté d’avoir défenestré les jumelles de 3 mois à Pantin a été mis en examen pour meurtre et tentatives de meurtre, ce samedi 26 décembre.</em></p>
 
 L’homme suspecté d’avoir défenestré les jumelles de 3 mois à Pantin a été mis en examen pour meurtre et tentatives de meurtre, ce samedi 26 décembre. © media_express
 
@@ -2782,7 +2782,7 @@ L’homme suspecté d’avoir défenestré les jumelles de 3 mois à Pantin a é
 
 发表时间： 24/12/2026 - 22:15 更改时间： 24/12/2026 - 22:26
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2b09ac06-ffdf-11f1-a596-93f4f5b28d02/w:1024/p:16x9/6b2d4b3383945928749229.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2b09ac06-ffdf-11f1-a596-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F6b2d4b3383945928749229.jpg&q=75"></div><p align="center"><em>Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026</em></p>
 
 Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026 © NICOLAS GUYONNET / HANS LUCAS / AFP
 
@@ -2814,7 +2814,7 @@ Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 déc
 
 发表时间： 24/12/2026 - 21:59
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e8fb2148-ffdc-11f1-9753-c96e65c7c051/w:1024/p:16x9/bhv-marais-b8dda5-1-1x.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>BHV : en redressement judiciaire, le célèbre grand magasin parisien contraint de fermer ses portes le 27 décembre 2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe8fb2148-ffdc-11f1-9753-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2Fbhv-marais-b8dda5-1-1x.jpeg&q=75"></div><p align="center"><em>BHV : en redressement judiciaire, le célèbre grand magasin parisien contraint de fermer ses portes le 27 décembre 2026</em></p>
 
 BHV : en redressement judiciaire, le célèbre grand magasin parisien contraint de fermer ses portes le 27 décembre 2026 AFP - MARTIN BUREAU
 
@@ -2840,7 +2840,7 @@ BHV : en redressement judiciaire, le célèbre grand magasin parisien contraint 
 
 发表时间： 24/12/2026 - 15:40 更改时间： 24/12/2026 - 15:40
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ebfac8e2-ffa7-11f1-a400-216aed18483f/w:1024/p:16x9/AP26287372665644.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Febfac8e2-ffa7-11f1-a400-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26287372665644.jpg&q=75"></div><p align="center"><em>2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。</em></p>
 
 2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。 © AP Photo/Teresa Suarez
 
@@ -2872,7 +2872,7 @@ BHV : en redressement judiciaire, le célèbre grand magasin parisien contraint 
 
 发表时间： 23/12/2026 - 21:50
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7f0cdf26-ff12-11f1-b4ec-dda51d11c6f2/w:1024/p:16x9/D74CQWLLKZHI7B5IWZMS7LXIKI.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au public prévue début 2030</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7f0cdf26-ff12-11f1-b4ec-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FD74CQWLLKZHI7B5IWZMS7LXIKI.jpg&q=75"></div><p align="center"><em>Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au public prévue début 2030</em></p>
 
 Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au public prévue début 2030 © LP/ Philippe Lavieille
 
@@ -2896,7 +2896,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 23/12/2026 - 16:14 更改时间： 23/12/2026 - 16:22
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ca44d736-f3f1-11f1-b633-efe0e62d6892/w:1024/p:16x9/000-9W926E-Vue-Palais-Elysee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴黎爱丽舍宫总统官邸的景观，面向花园一侧。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fca44d736-f3f1-11f1-b633-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2F000-9W926E-Vue-Palais-Elysee.jpg&q=75"></div><p align="center"><em>巴黎爱丽舍宫总统官邸的景观，面向花园一侧。</em></p>
 
 巴黎爱丽舍宫总统官邸的景观，面向花园一侧。 © Eric Feferberg / AFP
 
@@ -2918,7 +2918,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 23/12/2026 - 13:17 更改时间： 23/12/2026 - 16:11
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/92a07c48-feca-11f1-a126-c96e65c7c051/w:1024/p:16x9/2026-12-15T075627Z-1075363688-RC2A2DA9Q3MK-RTRMADP-3-STELLANTIS-DRIVERS-COMPENSATION.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年2月26日，法国巴黎郊区，斯泰兰蒂斯公司大楼上悬挂着其标志。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92a07c48-feca-11f1-a126-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T075627Z-1075363688-RC2A2DA9Q3MK-RTRMADP-3-STELLANTIS-DRIVERS-COMPENSATION.jpg&q=75"></div><p align="center"><em>2025年2月26日，法国巴黎郊区，斯泰兰蒂斯公司大楼上悬挂着其标志。</em></p>
 
 2025年2月26日，法国巴黎郊区，斯泰兰蒂斯公司大楼上悬挂着其标志。 REUTERS - Stephanie Lecocq
 
@@ -2942,7 +2942,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 22/12/2026 - 17:09
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5e8eddf0-fa29-11f1-acd5-b345180e84f4/w:1024/p:16x9/AP26345373500669.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5e8eddf0-fa29-11f1-acd5-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26345373500669.jpg&q=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。</em></p>
 
 2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。 © AP Photo/Thibault Camus - Thibault Camus
 
@@ -2966,7 +2966,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 22/12/2026 - 15:33 更改时间： 22/12/2026 - 16:29
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6b92b882-65a0-11f1-99e2-005056bf30b7/w:1024/p:16x9/AP21083410826922-3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6b92b882-65a0-11f1-99e2-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2FAP21083410826922-3.jpg&q=75"></div><p align="center"><em>在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。</em></p>
 
 在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。 © Corentin Charles, AP
 
@@ -2992,7 +2992,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 21/12/2026 - 10:30 更改时间： 21/12/2026 - 10:33
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fab8d9fe-fc83-11f1-9530-dda51d11c6f2/w:1024/p:16x9/AFP-20260218-97Z34X3-v2-HighRes-FrancePoliticsPartyKillingThreat.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffab8d9fe-fc83-11f1-9530-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAFP-20260218-97Z34X3-v2-HighRes-FrancePoliticsPartyKillingThreat.jpg&q=75"></div><p align="center"><em>警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。</em></p>
 
 警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。 © CHARLOTTE SIEMON, AFP
 
@@ -3018,7 +3018,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 21/12/2026 - 10:08 更改时间： 21/12/2026 - 10:10
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/76d8ca20-fd1b-11f1-9a43-dda51d11c6f2/w:1024/p:16x9/2026-12-21T084644Z-389441984-RC27CPATZ6O0-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F76d8ca20-fd1b-11f1-9a43-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T084644Z-389441984-RC27CPATZ6O0-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg&q=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。</em></p>
 
 2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。 © Amir Cohen, Reuters
 
@@ -3042,7 +3042,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 20/12/2026 - 22:17 更改时间： 20/12/2026 - 22:18
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d053b7a6-fcba-11f1-a196-216aed18483f/w:1024/p:16x9/2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd053b7a6-fcba-11f1-a196-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg&q=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
 
 EU leaders meet in Brussels REUTERS - Christian Hartmann
 
@@ -3084,7 +3084,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 19/12/2026 - 22:22 更改时间： 19/12/2026 - 22:22
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/44303678-fbf2-11f1-a3c1-dda51d11c6f2/w:1024/p:16x9/2026-12-19T130503Z-1812216276-RC20BPAK3G8E-RTRMADP-3-FRANCE-PROTEST.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Protest against the high cost of living and austerity in France</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F44303678-fbf2-11f1-a3c1-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T130503Z-1812216276-RC20BPAK3G8E-RTRMADP-3-FRANCE-PROTEST.jpg&q=75"></div><p align="center"><em>Protest against the high cost of living and austerity in France</em></p>
 
 Protest against the high cost of living and austerity in France REUTERS - Stephanie Lecocq
 
@@ -3128,7 +3128,7 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 发表时间： 19/12/2026 - 14:21
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6bbfdd90-5bbc-11ed-85df-005056a90284/w:1024/p:16x9/23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6bbfdd90-5bbc-11ed-85df-005056a90284%2Fw%3A1024%2Fp%3A16x9%2F23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png&q=75"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
 
 一种基于mRNA的疫苗，可同时预防新冠肺炎和流感 © AFP
 
@@ -3164,7 +3164,7 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 发表时间： 18/12/2026 - 22:39
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/771a06a8-fb2b-11f1-8c9c-dda51d11c6f2/w:1024/p:16x9/exterior-bhv-marais-by.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>France</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F771a06a8-fb2b-11f1-8c9c-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fexterior-bhv-marais-by.jpg&q=75"></div><p align="center"><em>France</em></p>
 
 France © 网络
 
@@ -3192,13 +3192,13 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 *2026-12-18 14:28｜艾米*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/cbf8333e-e753-11f1-a540-1bac47ab2f5d/w:480/p:1x1/carre-3000-%E4%BB%8A%E6%97%A5%E7%BB%8F%E6%B5%8E-economie.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>今日经济</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcbf8333e-e753-11f1-a540-1bac47ab2f5d%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25BB%258A%25E6%2597%25A5%25E7%25BB%258F%25E6%25B5%258E-economie.jpg&q=75"></div><p align="center"><em>今日经济</em></p>
 
 发表时间： 18/12/2026 - 15:28
 
 在2027年总统选举年到来之际，年底不断出炉的一系列数据暗示法国经济前景不容乐观，各种因素或导致未来几个月经济复苏乏力。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7103c136-151f-11ea-98a3-005056a99247/w:1024/p:16x9/000_Par8177795_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国国家统计与经济研究所（INSEE）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7103c136-151f-11ea-98a3-005056a99247%2Fw%3A1024%2Fp%3A16x9%2F000_Par8177795_0.jpg&q=75"></div><p align="center"><em>法国国家统计与经济研究所（INSEE）</em></p>
 
 法国国家统计与经济研究所（INSEE） THOMAS SAMSON/AFP
 
@@ -3240,7 +3240,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 18/12/2026 - 00:42 更改时间： 18/12/2026 - 00:42
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a91b7da4-f3e6-11f1-bfbe-79671445f994/w:1024/p:16x9/AP26211606109110.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>社交媒体</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa91b7da4-f3e6-11f1-bfbe-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAP26211606109110.jpg&q=75"></div><p align="center"><em>社交媒体</em></p>
 
 社交媒体 AP Photo/undefined
 
@@ -3272,7 +3272,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 16/12/2026 - 22:47
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3678e2aa-f99a-11f1-abbb-dda51d11c6f2/w:1024/p:16x9/2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3678e2aa-f99a-11f1-abbb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg&q=75"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
 
 France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicholson
 
@@ -3318,7 +3318,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 15/12/2026 - 20:58 更改时间： 16/12/2026 - 00:43
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/85f71d62-b5e1-11f1-a6b1-4d220c210a04/w:1024/p:16x9/AP26146481253686.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新生儿，示意图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F85f71d62-b5e1-11f1-a6b1-4d220c210a04%2Fw%3A1024%2Fp%3A16x9%2FAP26146481253686.jpg&q=75"></div><p align="center"><em>新生儿，示意图</em></p>
 
 新生儿，示意图 AP Photo/Evgeniy Maloletka - Evgeniy Maloletka
 
@@ -3348,7 +3348,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 14/12/2026 - 20:17
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bddb55de-f7f1-11f1-895b-2dd007c79b74/w:1024/p:16x9/2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbddb55de-f7f1-11f1-895b-2dd007c79b74%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg&q=75"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
 
 法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。 © Benoit Tessier, Reuters
 
@@ -3372,7 +3372,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 14/12/2026 - 19:17 更改时间： 14/12/2026 - 19:22
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/57eef73e-f7e8-11f1-9a34-c77440bc5c4d/w:1024/p:16x9/2026-12-14T175103Z-1089459953-RC22ZOAFZPUR-RTRMADP-3-FRANCE-MEDIA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F57eef73e-f7e8-11f1-9a34-c77440bc5c4d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T175103Z-1089459953-RC22ZOAFZPUR-RTRMADP-3-FRANCE-MEDIA.jpg&q=75"></div><p align="center"><em>2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。</em></p>
 
 2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。 © Sarah Meyssonnier, Reuters
 
@@ -3390,13 +3390,13 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 *2026-12-14 14:32｜艾米*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d05a247e-b451-11ee-94f4-005056bfb2b6/w:480/p:1x1/main-paris--autre-angle-v3.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国生活</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd05a247e-b451-11ee-94f4-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fmain-paris--autre-angle-v3.png&q=75"></div><p align="center"><em>法国生活</em></p>
 
 发表时间： 14/12/2026 - 15:32
 
 如今在法国做年轻人更难吗？这是一段时间以来，尤其是法国高中大学生抗议潮以来，媒体高度关注的话题，报道分析的一个焦点集中在Z 世代和婴儿潮一代之间代际冲突。退休、工作、住房等引发 Z 世代和婴儿潮一代之间代际冲突的热门话题。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/10d7825e-c709-11f1-adf6-e362370cce2e/w:1024/p:16x9/2026-10-13T130745Z-610076641-RC2C2OALYP27-RTRMADP-3-FRANCE-PROTEST.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F10d7825e-c709-11f1-adf6-e362370cce2e%2Fw%3A1024%2Fp%3A16x9%2F2026-10-13T130745Z-610076641-RC2C2OALYP27-RTRMADP-3-FRANCE-PROTEST.jpg&q=75"></div><p align="center"><em>2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。</em></p>
 
 2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。 REUTERS - Abdul Saboor
 
@@ -3438,7 +3438,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 13/12/2026 - 20:13 更改时间： 13/12/2026 - 20:13
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c84d548e-f6e5-11f1-bb46-79671445f994/w:1024/p:16x9/AFP-20261213-E2D96XV-v1-HighRes-France2027PoliticsElection.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc84d548e-f6e5-11f1-bb46-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261213-E2D96XV-v1-HighRes-France2027PoliticsElection.jpg&q=75"></div><p align="center"><em>2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。</em></p>
 
 2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。 © Kenzo Tribouillard / AFP
 
@@ -3466,7 +3466,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 13/12/2026 - 19:13 更改时间： 13/12/2026 - 21:42
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/09a3591e-f71e-11f1-b8fd-79671445f994/w:1024/p:16x9/AFP-20261213-E2DR4LC-v1-HighRes-France2027PoliticsElection.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F09a3591e-f71e-11f1-b8fd-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261213-E2DR4LC-v1-HighRes-France2027PoliticsElection.jpg&q=75"></div><p align="center"><em>2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。</em></p>
 
 2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。 © Alex Martin, AFP
 

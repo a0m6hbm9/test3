@@ -1,3 +1,11 @@
+### 【今日偷資料 將來才解密？】量子電腦萬億商機與網絡安全危機
+
+*2026-12-30 09:00*
+
+黑客今日無法破解的加密資料，不代表將來無法破解。甚麼是「Q-Day」？為何量子電腦尚未成熟，全球已需要為加密系統升級作準備？量子電腦會否成為繼人工智能後的投資熱潮？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### Summer English: Everyday moments | Verbs about walking - 夏日英語《生活日常篇》 | 行路動詞識多啲
 
 *2026-12-30 08:35*
@@ -387,11 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-22 16:08*
 
 不少人以為飲食清淡、不吃肉，可以保持身體健康，但原來素食者同樣有可能患上高血脂。一名年輕人吃素 3 年，平時亦有做健身運動，最近體檢卻發現血脂嚴重超標，三酸甘油脂高達 6.1，壞膽固醇亦偏高。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【聖誕甜品新選擇】黑芝麻牛油麻糬蛋糕
-
-*2026-12-22 14:48*
-
-今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「黑芝麻牛油麻糬蛋糕」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese

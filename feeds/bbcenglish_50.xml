@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T21:04:49+00:00</updated>
+  <updated>2026-12-29T22:06:58+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -82,13 +82,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o</id>
-    <title>Three dead after storms in US northeast as West Coast braces for more severe weather</title>
-    <updated>2026-12-29T18:33:55+00:00</updated>
+    <title>Four dead after storms in US northeast as West Coast braces for more severe weather</title>
+    <updated>2026-12-29T22:06:58+00:00</updated>
     <content type="html"><![CDATA[<p>After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"/>
     <summary>After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.</summary>
-    <published>2026-12-29T18:33:55+00:00</published>
+    <published>2026-12-29T22:06:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo</id>
@@ -329,15 +329,5 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo"/>
     <summary>There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.</summary>
     <published>2026-12-29T19:13:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo</id>
-    <title>Van Gerwen suffers shock early exit against Joyce</title>
-    <updated>2026-12-29T21:04:49+00:00</updated>
-    <content type="html"><![CDATA[<p>Michael van Gerwen suffers a shock early exit at the World Darts Championship against Ryan Joyce, while Stephen Bunting beats Raymond van Barneveld.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo"/>
-    <summary>Michael van Gerwen suffers a shock early exit at the World Darts Championship against Ryan Joyce, while Stephen Bunting beats Raymond van Barneveld.</summary>
-    <published>2026-12-29T21:04:49+00:00</published>
   </entry>
 </feed>

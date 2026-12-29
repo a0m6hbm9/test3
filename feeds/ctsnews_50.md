@@ -84,7 +84,7 @@
 
 以目前來說，跨年封路就會是市府評估人潮車流的壓力測試，等到具體的數據出爐後，交通局公園處等單位就會共同研議，再拍板最終動工日期，封路，畢竟縫合的是信義區黃金地段，牽動周遭未來交通狀況，每一步決策不可不慎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611243104597.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611243104597.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610273094360.jpg&q=1"></div>
 
@@ -112,7 +112,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 葡萄牙足球員C羅說：「如果我現在有他(姆巴佩)的速度，我再踢10年都沒問題，我一定能進2000球。」已經41歲的C羅，也提到自己和梅西，離退休愈來愈近，期待姆巴佩這一代，接下世界足壇的棒子。而追求生涯第1000球的過程，難免感到焦慮，但他相信只要保持耐心，千球總有一天會到來。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115358.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115358.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112957.jpg&q=75"></div>
 
@@ -190,7 +190,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 失控暴衝撞死外送員！71歲肇事婦稱「故障」 警疑誤踩油門釀禍
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3e%2F73%2Fa6%2F7a%2F3e73a67a1fd8c8dc1fa36705145eb0a1.webp&q=1"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3e%2F73%2Fa6%2F7a%2F3e73a67a1fd8c8dc1fa36705145eb0a1.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 台北市文山區昨(28)日傍晚發生重大車禍，71歲陳姓婦人駕車準備駛離路邊車格時，突然向前暴衝撞上46歲詹姓外送員，接著持續往前衝撞飛對向的19歲陳姓女行人，並波及19輛汽機車。詹姓外送員送醫搶救後宣告不治，女行人則頭部受傷、暫無生命危險。陳婦供稱，是因為車輛機械故障才釀禍，但警方也不排除是因緊張誤踩油門，全案依過失致死罪嫌偵辦。
 

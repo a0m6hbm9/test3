@@ -54,9 +54,9 @@ David Edwards, known as Eddie, was trying to intervene in a disturbance outside 
 
 
 ---
-### Three dead after storms in US northeast as West Coast braces for more severe weather
+### Four dead after storms in US northeast as West Coast braces for more severe weather
 
-*2026-12-29 18:33*
+*2026-12-29 22:06*
 
 After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.
 
@@ -251,11 +251,3 @@ RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collec
 *2026-12-29 19:13*
 
 There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.
-
-
----
-### Van Gerwen suffers shock early exit against Joyce
-
-*2026-12-29 21:04*
-
-Michael van Gerwen suffers a shock early exit at the World Darts Championship against Ryan Joyce, while Stephen Bunting beats Raymond van Barneveld.

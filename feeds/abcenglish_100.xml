@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-29T21:32:04+00:00</updated>
+  <updated>2026-12-29T21:49:36+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,13 +11,24 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/driver-dies-in-fatal-car-fire-on-sydney-harbour-bridge/107544518</id>
+    <title>Fatal car fire on Sydney Harbour Bridge, motorists warned of delays</title>
+    <updated>2026-12-29T21:49:36+00:00</updated>
+    <content type="html"><![CDATA[<p>NSW Police say the driver and sole occupant was found dead inside the vehicle, with all northbound traffic on the Sydney Harbour Bridge currently at a standstill.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/driver-dies-in-fatal-car-fire-on-sydney-harbour-bridge/107544518"/>
+    <summary>NSW Police say the driver and sole occupant was found dead inside the vehicle, with all northbound traffic on the Sydney Harbour Bridge currently at a standstill.</summary>
+    <category term="Transport Accidents and Incidents"/>
+    <published>2026-12-29T21:49:36+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-30/tas-syd-to-hob-day-five-wednesday/107544492</id>
     <title>Sydney Hobart overall winner expected today</title>
     <updated>2026-12-29T21:32:04+00:00</updated>
-    <content type="html"><![CDATA[<p>The top contenders for handicap winner of the 2026 Sydney Hobart Yacht race are due In Hobart today.
+    <content type="html"><![CDATA[<p>The top contenders for handicap winner of the 2026 Sydney Hobart Yacht race are due in Hobart today.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-30/tas-syd-to-hob-day-five-wednesday/107544492"/>
-    <summary>The top contenders for handicap winner of the 2026 Sydney Hobart Yacht race are due In Hobart today.</summary>
+    <summary>The top contenders for handicap winner of the 2026 Sydney Hobart Yacht race are due in Hobart today.</summary>
     <category term="Sailing"/>
     <published>2026-12-29T21:32:04+00:00</published>
   </entry>
@@ -84,7 +95,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416</id>
-    <title>Gemini AI code stolen by hacker, Google says</title>
+    <title>Google says Gemini AI code stolen by hackers in potential world first</title>
     <updated>2026-12-29T20:47:01+00:00</updated>
     <content type="html"><![CDATA[<p>Experts say the hack marks the first publicly known occurrence of code theft from a leading AI company.
 </p>]]></content>
@@ -361,22 +372,6 @@
     <link href="https://www.abc.net.au/news/2026-12-30/travel-quiz-december-30/107540406"/>
     <summary>Which state is home to the Adventure World roller coaster? And which Indian city is known as the Pink City?</summary>
     <category term="Travel and Tourism"/>
-    <published>2026-12-29T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/tash-tile-running-800km-to-raise-funds-for-preventable-disease/107480694</id>
-    <title>Doctor Tash Tile ran 800km unsupported so communities could access laundries</title>
-    <updated>2026-12-29T18:30:00+00:00</updated>
-    <author>
-      <name>Adelaide Miller</name>
-    </author>
-    <content type="html"><![CDATA[<p>When Tash Tile started working as a doctor in Darwin, she was shocked to learn how many patients were contracting a largely preventable disease. When experts didn't have the answer, she decided to start running.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/tash-tile-running-800km-to-raise-funds-for-preventable-disease/107480694"/>
-    <summary>When Tash Tile started working as a doctor in Darwin, she was shocked to learn how many patients were contracting a largely preventable disease. When experts didn't have the answer, she decided to start running.</summary>
-    <category term="Running"/>
-    <category term="Donation Based Crowd Funding"/>
-    <category term="Public Health"/>
     <published>2026-12-29T18:30:00+00:00</published>
   </entry>
 </feed>

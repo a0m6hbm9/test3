@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-30T08:35:00+11:00</updated>
+  <updated>2026-12-30T09:00:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-30122026/szbwkq3fu</id>
+    <title>【今日偷資料 將來才解密？】量子電腦萬億商機與網絡安全危機</title>
+    <updated>2026-12-30T09:00:00+11:00</updated>
+    <content type="html"><![CDATA[<p>黑客今日無法破解的加密資料，不代表將來無法破解。甚麼是「Q-Day」？為何量子電腦尚未成熟，全球已需要為加密系統升級作準備？量子電腦會否成為繼人工智能後的投資熱潮？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-30122026/szbwkq3fu"/>
+    <summary><![CDATA[黑客今日無法破解的加密資料，不代表將來無法破解。甚麼是「Q-Day」？為何量子電腦尚未成熟，全球已需要為加密系統升級作準備？量子電腦會否成為繼人工智能後的投資熱潮？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-30T09:00:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/summer-english-everyday-moments-verbs-about-walking/n9ri7chot</id>
     <title>Summer English: Everyday moments | Verbs about walking - 夏日英語《生活日常篇》 | 行路動詞識多啲</title>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/why-vegetarians-can-still-have-high-blood-lipid-levels/szt70ug50"/>
     <summary><![CDATA[不少人以為飲食清淡、不吃肉，可以保持身體健康，但原來素食者同樣有可能患上高血脂。一名年輕人吃素 3 年，平時亦有做健身運動，最近體檢卻發現血脂嚴重超標，三酸甘油脂高達 6.1，壞膽固醇亦偏高。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-22T16:08:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/fusion-express-black-sesame-butter-mochi-cake/3lwaz5wba</id>
-    <title>【聖誕甜品新選擇】黑芝麻牛油麻糬蛋糕</title>
-    <updated>2026-12-22T14:48:00+11:00</updated>
-    <content type="html"><![CDATA[<p>今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「黑芝麻牛油麻糬蛋糕」。詳盡食譜請參考以下網頁內容。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese<br>
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/fusion-express-black-sesame-butter-mochi-cake/3lwaz5wba"/>
-    <summary><![CDATA[今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「黑芝麻牛油麻糬蛋糕」。詳盡食譜請參考以下網頁內容。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese<br>]]></summary>
-    <published>2026-12-22T14:48:00+11:00</published>
   </entry>
 </feed>

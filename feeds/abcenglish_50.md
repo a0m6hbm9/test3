@@ -1,8 +1,18 @@
+### Fatal car fire on Sydney Harbour Bridge, motorists warned of delays
+
+*2026-12-29 21:49*
+
+NSW Police say the driver and sole occupant was found dead inside the vehicle, with all northbound traffic on the Sydney Harbour Bridge currently at a standstill.
+
+標籤：Transport Accidents and Incidents
+
+
+---
 ### Sydney Hobart overall winner expected today
 
 *2026-12-29 21:32*
 
-The top contenders for handicap winner of the 2026 Sydney Hobart Yacht race are due In Hobart today.
+The top contenders for handicap winner of the 2026 Sydney Hobart Yacht race are due in Hobart today.
 
 標籤：Sailing
 
@@ -48,7 +58,7 @@ Two blazes that burned through more than 1,000 hectares of South Australian gras
 
 
 ---
-### Gemini AI code stolen by hacker, Google says
+### Google says Gemini AI code stolen by hackers in potential world first
 
 *2026-12-29 20:47*
 
@@ -233,13 +243,3 @@ Find out what bestseller caught the attention of both Zan Rowe and Geraldine Doo
 Which state is home to the Adventure World roller coaster? And which Indian city is known as the Pink City?
 
 標籤：Travel and Tourism
-
-
----
-### Doctor Tash Tile ran 800km unsupported so communities could access laundries
-
-*2026-12-29 18:30｜Adelaide Miller*
-
-When Tash Tile started working as a doctor in Darwin, she was shocked to learn how many patients were contracting a largely preventable disease. When experts didn't have the answer, she decided to start running.
-
-標籤：Running、Donation Based Crowd Funding、Public Health
