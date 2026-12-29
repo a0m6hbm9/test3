@@ -188,43 +188,13 @@
 
 
 ---
-### 黎明兴总理：提升政府治理能力 推动实现两位数增长
-
-*2026-12-23*
-
-(北宁报网）越南政府总理黎明兴12月23日强调，提升政府治理能力是实现两位数增长、推动国家快速可持续发展的迫切要求。政府将重点提升战略分析与政策应对、体制建设、组织执行、资源配置、数据技术应用、社会共识凝聚以及执行评估监督七大方面的能力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F23%2Fct3.jpg&q=75"></div>
-
-越南政府总理黎明兴12月23日强调，提升政府治理能力是实现两位数增长、推动国家快速可持续发展的迫切要求。政府将重点提升战略分析与政策应对、体制建设、组织执行、资源配置、数据技术应用、社会共识凝聚以及执行评估监督七大方面的能力。
-
-当天上午，黎明兴在胡志明国家政治学院向第十四届中央委员会候补委员知识更新培训班作主题为《提升政府治理能力，为快速可持续发展和两位数增长创造强劲突破》的专题报告。
-
-黎明兴总理指出，越共十四大开启了越南民族发展的新纪元。2026—2030年是实现两个百年战略目标的关键阶段，经济必须实现突破，力争达到两位数增长。为此，除党和国家提出重大方针政策外，还必须切实提升政府治理能力和各级、各部门及地方的执行效能。
-
-他表示，政府治理能力主要体现在七个方面：战略分析预测和政策应对，体制政策建设与完善，组织实施和协调，资源动员与配置，数据和技术应用，凝聚社会共识与履行问责责任以及执行评估和监督。
-
-围绕这七个方面，政府将采取一系列措施：提高对全球经济、技术转型和地缘政治变化的分析预测能力，增强政策应对的及时性和灵活性；提高法律法规质量，解决规定之间相互重叠、矛盾等问题；完善部门间及中央与地方的协调机制，明确公务执行责任，及时调整不称职、未完成任务的干部，同时保护敢想敢干、为共同利益担当的干部。加大资源筹集和统筹配置力度，提高资源使用效益：将预算和人员编制分配与具体任务及实际成效挂钩，结合投资资本使用效率指标（ICOR），科学配置国家资源，优先投向重点经济区域、增长极和战略基础设施；完善相关机制，积极吸引社会资本参与公私合作（PPP）项目；发展现代化中长期资本市场，鼓励发行企业债券；充分利用国家信用评级提升带来的有利条件，拓宽国际融资渠道，吸引成本合理、期限较长、来源稳定的国际资金以及国际投资基金和长期间接投资资本。
-
-此外，政府将加强政策宣传和社会对话，及时回应社会关切，发挥新闻媒体和数字平台作用，增强人民、企业及投资者信心；完善政策评估机制，加强监察检查，及时发现和处理违规、腐败、浪费及执行中的瓶颈问题。
-
-黎明兴强调，2026年取得的成果为实现发展目标奠定了重要基础，但仍有许多工作需要做得更好、更快、更有效。他要求各位学员深入贯彻相关方针和任务，认真落实越共十四大决议、第18-KL/TW号结论、中央委员会第四次会议各项决议和结论以及政府和各部门、地方的行动计划。
-
-他表示，凭借革新开放40年来积累的基础和2026年取得的增长成果，越南有条件实现2026—2030年两位数增长和快速可持续发展目标。整个政治体系必须统一认识、坚决行动、严格监督，全力完成各项发展任务。
-
-专题报告结束后，黎明兴还与学员就公共投资和公共资产反浪费、发展国内企业、降低物流成本、改革通关手续、提高劳动力市场质量、保障能源安全、运行两级地方政府模式、人工智能应用、社会保障及公务执行中的回避和推诿责任等问题进行了交流讨论。（完）
-
-標籤：黎明兴总理：提升政府治理能力 推动实现两位数增长
-
-
----
 ### 企业加速冲刺，越南2026年出口额有望达6000亿美元
 
 *2026-12-23*
 
 (北宁报网）越南2026年前11个月出口额接近5650亿美元，全年出口额达到6000亿美元的目标有望实现。随着出口订单增加、年底进口需求回暖，加之企业积极扩大产能、提高产品质量以满足国际标准，越南出口有望在最后阶段进一步提速。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F23%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/23/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
 据越南工贸部统计，2026年11月越南货物出口额超过650亿美元，同比增长66.1%。前11个月累计出口额达5647亿美元，同比增长31%。据此，在今年最后一个月，越南距离6000亿美元的目标仅差约353亿美元。
 
@@ -252,7 +222,7 @@
 
 (北宁报网）物流业始终从辅助性服务产业改变为拉动经济增长的重要引擎。因此，越南需要继续在基础设施、体制机制、数字化转型以及提升企业竞争力方面实现协同突破。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fkt2-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/kt2-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 物流业始终从辅助性服务产业改变为拉动经济增长的重要引擎。因此，越南需要继续在基础设施、体制机制、数字化转型以及提升企业竞争力方面实现协同突破。
 
@@ -292,7 +262,7 @@
 
 (北宁报网）12月21日，越南评估报告股份公司（Vietnam Report）发布《二十年来越南大型企业版图重塑》报告。报告汇总分析了2007年至2026年越南500强企业（VNR500）排行榜20届数据。数据显示，500强企业总营收增长7.4倍，从1230万亿越盾增至10390万亿越盾，民营企业占比则从约20%升至64.6%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fkt2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/kt2.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月21日，越南评估报告股份公司（Vietnam Report）发布《二十年来越南大型企业版图重塑》报告。报告汇总分析了2007年至2026年越南500强企业（VNR500）排行榜20届数据。数据显示，500强企业总营收增长7.4倍，从1230万亿越盾增至10390万亿越盾，民营企业占比则从约20%升至64.6%。
 
@@ -318,11 +288,11 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 此外，Vietnam Report公布了“Vietnam The Leading”榜单，表彰在多届VNR500评选中持续保持可持续发展势头的企业。2026年越南企业500强排行榜颁奖仪式预计于2027年1月8日在河内举行。(完)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/tt.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fvh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/vh.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：越南大型企业规模二十年间增长7.4倍
 
@@ -334,7 +304,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 (北宁报网）近年来，越南企业持续参加非洲规模最大的食品、饮料及农产品国际展览会——Food Africa，积极推广和展示越南产品。这进一步彰显了越南通过系统、有序的贸易促进活动，深入开拓北非市场的战略部署。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/sk.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南企业在2026年Food Africa展上的展位。
 
@@ -364,7 +334,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 （北宁报网）北宁市正从传统的农业生产模式向现代化的绿色农业经济转型。这种转型有助于有效开发各地区的优势，为经济、环境和城市空间之间的增长与和谐发展营造空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁市凤山、朱、陆岸等地的许多柚子种植区都采用越南良好农业规范标准。
 
@@ -390,7 +360,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 （北宁报网）据有关部门消息，近期，北宁市橙子、柚子、青枣和番石榴等主要水果售价呈现积极上涨趋势，预计较2026年10月底上涨30%至36%。这对果农而言是鼓舞人心的信号，表明当地农产品的市场需求和商业价值正在提升。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁的橙子、柚子、青枣、番石榴等多种水果已上架胡志明市各大超市销售。
 
@@ -410,7 +380,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 (北宁报网）12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年越南OCOP产品节吸引逾30万人次，成交额近4000亿越盾。
 
@@ -440,7 +410,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 （北宁报网）12月4日晚，由北宁市人民委员会主办的以“北宁水果——越南农产品的精华”为主题的2026年北宁水果节开幕式在朱坊中心广场举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
 国会副主席阮氏清和各位代表举行2026年北宁水果节开幕式。
 
@@ -448,7 +418,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 北宁市委常务委员会委员、市人民委员会副主席、水果节组委会主任范文盛致开幕词时表示，在前几届成功举办和广泛影响的基础上，2026年北宁水果节将以开放、体验性强、充满数字时代精神设计。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fle-hoi-trai-cay-bac-ninh-2026-bac-ninh-luc-ngan-chu-cam-buoi2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/le-hoi-trai-cay-bac-ninh-2026-bac-ninh-luc-ngan-chu-cam-buoi2.jpg?w=1200&ssl=1&quality=75"></div>
 
 国会副主席阮氏清和各位代表参观北宁水果节上的水果产品展位。
 
@@ -460,7 +430,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 为了提升北宁水果的品质，打造可持续发展的北宁水果品牌，市人民委员会副主席建议农民、合作社和企业继续研究和选择适合各地区土壤条件的高经济价值水果品种；同时，不断提高质量，改进包装，完善包装、保鲜方法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fdau-gia2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/dau-gia2.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁市人民委员会副主席范文盛向参加北宁水果节期间两场美丽果树拍卖会的企业家赠送鲜花。
 
@@ -486,7 +456,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 (北宁报网）据越南果蔬协会统计，2026年11月，越南果蔬出口额超过9.13亿美元，环比下降9.96%，但同比增长30.2%。2026年前十一月，果蔬出口总额超过92亿美元，同比增长18.6%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南安江省周富乡ANTESCO公司现代化冷冻芒果出口产品加工生产线。
 
@@ -516,7 +486,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 (北宁报网）2026年第六届胡志明市国际音乐节——Hò dô（HOZO）于12月22日起启动系列活动，并于12月25日至26日在黎利大道和阮惠步行街举行为期两晚的免费大型音乐会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F23%2Fvh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/23/vh.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年第六届胡志明市国际音乐节——Hò dô（HOZO）于12月22日起启动系列活动，并于12月25日至26日在黎利大道和阮惠步行街举行为期两晚的免费大型音乐会。本届音乐节以“世界音乐之城”（City of World Music）为主题，预计将吸引超过20万人次观众。
 
@@ -542,7 +512,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 (北宁报网）越南正迎来依托基础设施同步建设、质量标准化和公私合作（PPP）三大支柱发展会奖旅游（MICE）的良好机遇。签证政策放宽与航线网络拓展，为开拓包括俄罗斯在内的潜力市场创造了广阔前景。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F23%2Fdl.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/23/dl.jpg?w=1200&ssl=1&quality=75"></div>
 
 在全球各旅游目的地竞争日趋激烈的背景下，发展会奖旅游、打造富有吸引力的旅游产品是越南旅游业的重要发展方向之一。
 
@@ -576,7 +546,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 (北宁报网）参加2026年斯里兰卡国家美食节不仅是推广越南美食的契机，也是旅斯越南人社群心系祖国、弘扬团结精神、增进彼此联系，并肩负起在所在国守护和传播越南文化价值责任的重要机会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fkt-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/kt-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 牛肉河粉、鸡肉河粉吸引了众多嘉宾和游客。（越南驻斯里兰卡大使馆供图）
 
@@ -606,13 +576,13 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 (北宁报网）12月21日晚，越南剑湖剧院与越南国家音乐学院、中国国家大剧院在剑湖剧院联合举办题为“山水同鸣”的越中友好音乐会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/ct1.jpg?w=1200&ssl=1&quality=75"></div>
 
 越共中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀，越共中央政治局委员、国会常务副主席杜文战，越共中央政治局委员、公安部部长梁三光大将，越共中央政治局委员、外交部部长黎怀忠，越共中央政治局委员、河内市委书记陈德胜，中共中央政治局常委、中国全国政协主席王沪宁，中国全国政协党组成员、副主席兼秘书长王东峰，中国驻越南大使何炜观看本次音乐会。
 
 本次音乐会以越中两国风土人情、历史传统和文化特色为灵感，在融合西方古典音乐精髓与东方传统艺术价值的基础上打造而成。本次音乐会通过多种演出形式介绍器乐、声乐和合唱作品，两国许多著名艺术家分别以民族乐器、小提琴、钢琴独奏或管弦合奏。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fvh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/vh.jpg?w=1200&ssl=1&quality=75"></div>
 
 来自越南剑湖剧院、越南国家音乐学院、中国国家大剧院的艺术家共同演出。《升龙之流》、《故乡的情怀》、《河内人》、《百年荣光》、《你来我往有情缘》、《我的祖国》、《我和我的祖国》、《越南—中国》等作品已刻画了两国山清水秀、对祖国的热爱以及两个民族的独特文化价值。
 
@@ -630,7 +600,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 （北宁报网）实施省级行政区划调整一年后，原太原省与原北件省合并组建新的太原省，为多个经济社会领域开辟了更广阔的发展空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F20%2Fdl.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/20/dl.jpg?w=1200&ssl=1&quality=75"></div>
 
 太原省三海湖是越南北部山区最具吸引力的旅游目的地之一。
 
@@ -676,7 +646,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 (北宁报网）12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/tt.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
 
@@ -700,7 +670,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 (北宁报网）越南宁平省与越南体育联合会、越南体育局12月19日晚在宁平省体育馆联合举办2026年国际体育舞蹈系列赛开幕式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/tt.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年国际体育舞蹈系列赛在宁平省举行。
 
@@ -722,7 +692,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 (北宁报网）第35届世界脑力锦标赛于12月13日晚在越南圆满落幕。本届赛事共打破4项世界纪录，其中越南选手打破两项。越南代表队团体总分位列第三，较2025年排名上升一位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Ftt2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/tt2.jpg?w=1200&ssl=1&quality=75"></div>
 
 经过三天激烈角逐，第35届世界脑力锦标赛（World Memory Championships - WMC 2026）于12月13日晚在越南圆满落幕。本届赛事共打破4项世界纪录，其中越南选手打破两项。越南代表队团体总分位列第三，较2025年排名上升一位。
 
@@ -750,7 +720,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 （北宁报网）2026年第十届全国运动会已收官，北宁市体育代表团共夺得了121枚奖牌，其中有42枚金牌，在36个参赛体育代表团中排名第7位。这是北宁市在历届全运会上所取得的最佳赛绩，标志着京北地区顶级体育迈出的大进步。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Ftt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/tt1.jpg?w=1200&ssl=1&quality=75"></div>
 
 阮氏莺运动员（中）夺得本届全运会3枚金牌。
 
@@ -772,7 +742,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 (北宁报网）2026年芽庄午夜马拉松赛12月12日晚在庆和省芽庄坊4月2日广场开幕。本次赛事由庆和省人民委员会主办，庆和报与广播电视台，文化、体育与旅游厅、省公安厅，芽庄坊人民委员会和北芽庄坊人民委员会协办。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/tt.jpg?w=1200&ssl=1&quality=75"></div>
 
 运动员在2026年芽庄午夜马拉松赛中率先冲线。
 
@@ -794,7 +764,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 (北宁报网）老街省文化、体育和旅游厅10日表示，截至目前，已有400多名越南和中国运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛。其中，越方有来自全国多个省市的23个代表团200多名运动员报名参赛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/tt.jpg?w=1200&ssl=1&quality=75"></div>
 
 数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛。
 
@@ -816,7 +786,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 （北宁报网）届时，第三次官贺之乡足迹北宁遗产马拉松赛吸引55000至6000国内外选手参加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/tt.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁市文化体育与旅游局副局长阮文影在会上发表总结讲话。
 
@@ -829,27 +799,3 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 第三次官贺之乡足迹北宁遗产马拉松赛不仅是一场有益的体育活动，更是为连接社区、推广旅游潜力、传播遗产价值搭建重要平台，同时也向国内外友人展现北宁市充满活力、富有文化特色的形象。（完）
 
 標籤：第三次官贺之乡足迹北宁遗产马拉松赛将于2027年1月10日开赛
-
-
----
-### 北宁市体育代表团12月8日夺得三枚全运会金牌
-
-*2026-11-14*
-
-（北宁报网）北宁市体育代表团12月8日在第十届全国运动会上夺得了三枚金牌。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Ftt.jpg&q=75"></div>
-
-北宁市柔术运动员邓氏垂云在一号颁奖台上领取柔术女子寝技57公斤级金牌。
-
-据此，阮文宝运动员斩获了男子摔跤130公斤级金牌；阮氏梅兰、高明妆、段氏云英组合夺得了东盟女子国际象棋快棋团体金牌；邓氏垂云运动员拿下了柔术女子寝技57公斤级金牌。
-
-除了12月8日所摘下的金牌以外，连日来北宁选手们在轮滑、武术、推杆、举重等比赛中纷纷夺得骄人的金牌，为本市体育代表团在奖牌榜上的赛绩献出力量。
-
-截至12月8日19时，在比赛中表现出色的北宁市体育代表团已夺得39枚金牌25枚银牌46枚铜牌共110枚奖牌，在本届全运会34个省市中名列奖牌榜第5位和36个省市、部门中名列奖牌榜第7位。
-
-第十届全国运动会2026年11月14日至12月12日在胡志明市以及周边地方举办，汇聚34个省市和公安、军队共36支体育代表团参赛。运动员们在48个比赛项目中争夺973套奖牌。
-
-由285名运动员和56名教练员组成的北宁市体育代表团在29个比赛项目参加角逐。北宁市体育代表团所制定的目标是夺得90多枚奖牌，其中起码摘下30枚金牌，跻身本届全运会奖牌榜上前十位。（完）
-
-標籤：北宁市体育代表团12月8日夺得三枚全运会金牌

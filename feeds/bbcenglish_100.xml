@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T07:13:33+00:00</updated>
+  <updated>2026-12-29T08:59:30+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -51,16 +51,6 @@
     <published>2026-12-28T20:03:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqn00l7z008zo</id>
-    <title>Special educational needs reform rollout 'patchy', minister says</title>
-    <updated>2026-12-29T03:11:34+00:00</updated>
-    <content type="html"><![CDATA[<p>Councils say a "chronic short supply" of speech and language therapists could undermine the plans.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqn00l7z008zo"/>
-    <summary>Councils say a "chronic short supply" of speech and language therapists could undermine the plans.</summary>
-    <published>2026-12-29T03:11:34+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo</id>
     <title>Be vigilant for end-of-year heart attack spike, NHS warns</title>
     <updated>2026-12-29T03:21:17+00:00</updated>
@@ -71,13 +61,23 @@
     <published>2026-12-29T03:21:17+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqn00l7z008zo</id>
+    <title>Special educational needs reform rollout 'patchy', minister says</title>
+    <updated>2026-12-29T03:11:34+00:00</updated>
+    <content type="html"><![CDATA[<p>Councils say a "chronic short supply" of speech and language therapists could undermine the plans.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqn00l7z008zo"/>
+    <summary>Councils say a "chronic short supply" of speech and language therapists could undermine the plans.</summary>
+    <published>2026-12-29T03:11:34+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqkggny12j9ro</id>
     <title>UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict</title>
     <updated>2026-12-29T05:11:42+00:00</updated>
-    <content type="html"><![CDATA[<p>UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.
+    <content type="html"><![CDATA[<p>UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqkggny12j9ro"/>
-    <summary>UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.</summary>
+    <summary>UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.</summary>
     <published>2026-12-29T05:11:42+00:00</published>
   </entry>
   <entry>
@@ -99,16 +99,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c65yyv74y2vqo"/>
     <summary>The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.</summary>
     <published>2026-12-28T20:00:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o</id>
-    <title>British couple in Iran sign letter appealing for help</title>
-    <updated>2026-12-28T18:24:06+00:00</updated>
-    <content type="html"><![CDATA[<p>The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o"/>
-    <summary>The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.</summary>
-    <published>2026-12-28T18:24:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck0jxxxdny65o</id>
@@ -149,6 +139,16 @@
     <link href="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"/>
     <summary>Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.</summary>
     <published>2026-12-29T05:18:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o</id>
+    <title>Macron and UN say US strikes on Cuba violated international law</title>
+    <updated>2026-12-29T01:11:43+00:00</updated>
+    <content type="html"><![CDATA[<p>Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o"/>
+    <summary>Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.</summary>
+    <published>2026-12-29T01:11:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwe99ne5gngdo</id>
@@ -221,24 +221,34 @@
     <published>2026-12-28T14:16:14+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o</id>
-    <title>Hibs hit with double stand closure over pyro displays</title>
-    <updated>2026-12-28T15:30:19+00:00</updated>
-    <content type="html"><![CDATA[<p>Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.
+    <id>https://www.bbc.co.uk/news/articles/ckvgg58j8rxqo</id>
+    <title>Chinese trail runner stripped of 100km title over missing cable</title>
+    <updated>2026-12-29T06:36:14+00:00</updated>
+    <content type="html"><![CDATA[<p>Chen Lin is disputing the disqualification, arguing that she had passed all mid-race gear checks.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o"/>
-    <summary>Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.</summary>
-    <published>2026-12-28T15:30:19+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckvgg58j8rxqo"/>
+    <summary>Chen Lin is disputing the disqualification, arguing that she had passed all mid-race gear checks.</summary>
+    <published>2026-12-29T06:36:14+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c94gg365ge5eo</id>
-    <title>Man accused of teen's murder appears in court</title>
-    <updated>2026-12-28T12:02:11+00:00</updated>
-    <content type="html"><![CDATA[<p>Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.
+    <id>https://www.bbc.co.uk/news/articles/cw200dg3jmzyo</id>
+    <title>Ukrainian pilot among four killed in plane crash near Nigerian airport</title>
+    <updated>2026-12-29T07:58:59+00:00</updated>
+    <content type="html"><![CDATA[<p>One survivor was recovered after the plane came down on Monday, authorities say.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c94gg365ge5eo"/>
-    <summary>Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.</summary>
-    <published>2026-12-28T12:02:11+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cw200dg3jmzyo"/>
+    <summary>One survivor was recovered after the plane came down on Monday, authorities say.</summary>
+    <published>2026-12-29T07:58:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o</id>
+    <title>British couple in Iran sign letter appealing for help</title>
+    <updated>2026-12-28T18:24:06+00:00</updated>
+    <content type="html"><![CDATA[<p>The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o"/>
+    <summary>The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.</summary>
+    <published>2026-12-28T18:24:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do</id>
@@ -249,16 +259,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do"/>
     <summary>Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.</summary>
     <published>2026-12-28T17:40:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6kgg0r1gg5vo</id>
-    <title>Former fetish club site could reopen as church</title>
-    <updated>2026-12-28T19:53:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Dare To closed down in January 2026 after safety concerns were aired to Bristol City Council.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6kgg0r1gg5vo"/>
-    <summary>Dare To closed down in January 2026 after safety concerns were aired to Bristol City Council.</summary>
-    <published>2026-12-28T19:53:59+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -281,14 +281,14 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o</id>
-    <title>Second seed Van Veen out after superb Gurney comeback</title>
-    <updated>2026-12-28T23:10:35+00:00</updated>
-    <content type="html"><![CDATA[<p>Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.
+    <id>https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo</id>
+    <title>The potential striker signings that could save a club's season</title>
+    <updated>2026-12-29T08:21:46+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Sport looks at some of the strikers who could be available this January.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o"/>
-    <summary>Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.</summary>
-    <published>2026-12-28T23:10:35+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo"/>
+    <summary>BBC Sport looks at some of the strikers who could be available this January.</summary>
+    <published>2026-12-29T08:21:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/scorecard/e-237191</id>
@@ -301,6 +301,16 @@
     <published>2026-12-25T00:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o</id>
+    <title>Second seed Van Veen out after superb Gurney comeback</title>
+    <updated>2026-12-28T23:10:35+00:00</updated>
+    <content type="html"><![CDATA[<p>Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o"/>
+    <summary>Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.</summary>
+    <published>2026-12-28T23:10:35+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo</id>
     <title>The Welshman trying to improve world's second-worst team</title>
     <updated>2026-12-29T04:45:25+00:00</updated>
@@ -311,33 +321,23 @@
     <published>2026-12-29T04:45:25+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o</id>
-    <title>Youth, exits and a left-side issue - Arsenal's transfer dilemmas</title>
-    <updated>2026-12-29T06:53:11+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.
+    <id>https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o</id>
+    <title>The amateur goalkeepers with millions of online fans</title>
+    <updated>2026-12-29T07:32:00+00:00</updated>
+    <content type="html"><![CDATA[<p>In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o"/>
-    <summary>BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.</summary>
-    <published>2026-12-29T06:53:11+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o"/>
+    <summary>In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.</summary>
+    <published>2026-12-29T07:32:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo</id>
-    <title>Horner in the running to be Ferrari team boss</title>
-    <updated>2026-12-28T16:25:32+00:00</updated>
-    <content type="html"><![CDATA[<p>Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.
+    <id>https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo</id>
+    <title>From dream debut to Vegas heartbreak - Lindblad's first F1 season</title>
+    <updated>2026-12-29T08:59:30+00:00</updated>
+    <content type="html"><![CDATA[<p>Arvid Lindblad reflects on the highs and lows of his debut Formula 1 season, from an emotional first race in Melbourne to a painful mistake in Las Vegas.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo"/>
-    <summary>Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.</summary>
-    <published>2026-12-28T16:25:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo</id>
-    <title>McParland hat-trick helps Northampton past Quins</title>
-    <updated>2026-12-28T19:47:10+00:00</updated>
-    <content type="html"><![CDATA[<p>Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo"/>
-    <summary>Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.</summary>
-    <published>2026-12-28T19:47:10+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo"/>
+    <summary>Arvid Lindblad reflects on the highs and lows of his debut Formula 1 season, from an emotional first race in Melbourne to a painful mistake in Las Vegas.</summary>
+    <published>2026-12-29T08:59:30+00:00</published>
   </entry>
 </feed>

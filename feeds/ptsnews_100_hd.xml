@@ -13,7 +13,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/842108</id>
     <title>廚餘養豬禁令明年元旦上路 去化配套及豬農轉型措施一次看</title>
-    <updated>2026-12-29T15:02:37+08:00</updated>
+    <updated>2026-12-29T07:02:37+00:00</updated>
     <author>
       <name>吳思嬋</name>
     </author>
@@ -82,7 +82,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/842105</id>
     <title>美國空襲古巴引發民意分歧 分析：川普想複製「委國模式」</title>
-    <updated>2026-12-29T14:45:45+08:00</updated>
+    <updated>2026-12-29T06:45:45+00:00</updated>
     <author>
       <name>黃韻玲</name>
     </author>
@@ -113,7 +113,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/842104</id>
     <title>美古關係一度正常化 敵對逾60年仍爆發軍事衝突</title>
-    <updated>2026-12-29T14:45:17+08:00</updated>
+    <updated>2026-12-29T06:45:17+00:00</updated>
     <author>
       <name>施慧中</name>
     </author>
@@ -142,12 +142,11 @@
   <entry>
     <id>https://news.pts.org.tw/article/842103</id>
     <title>涉收賄為國防廠商召開協調會 藍委鄭正鈐交保強調無不法</title>
-    <updated>2026-12-29T15:47:11+08:00</updated>
+    <updated>2026-12-29T09:04:19.143930+00:00</updated>
     <author>
       <name>彭耀祖</name>
     </author>
-    <content type="html"><![CDATA[<p>中研院上調今年經濟成長率至13.62% 估明年收斂至7.16%
-</p>
+    <content type="html"><![CDATA[
 <p>國民黨立委鄭正鈐遭檢調查出，涉嫌利用幫國防廠商召開協調會的機會，收受賄賂及不正利益。檢調昨（28）日搜索立院辦公室等相關處所，經漏夜複訊，今（29）日上午檢方原先諭知100萬元交保，最後降為28萬元。鄭正鈐交保後發出聲明，強調一向依法行使職權，謹守民代應有的分際，絕無任何不法情事，尊重司法，希望儘速釐清事實，捍衛清白。
 </p>
 <p>國民黨立委鄭正鈐面對媒體詢問案情時回應，「謝謝大家關心。」被問及是否有收國防廠商的錢，鄭正鈐表示，「完全沒有這樣的事情，謝謝，謝謝你們。」
@@ -163,7 +162,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/842102</id>
     <title>跨年晚會吸引民眾卡位 高雄加強巡邏、台南不定期清場</title>
-    <updated>2026-12-29T14:58:11+08:00</updated>
+    <updated>2026-12-29T06:58:11+00:00</updated>
     <author>
       <name>溫正衡</name>
     </author>
@@ -200,7 +199,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/842101</id>
     <title>台中大肚透天厝竄火警 34歲母與1歲多女童受困命危</title>
-    <updated>2026-12-29T14:57:35+08:00</updated>
+    <updated>2026-12-29T06:57:35+00:00</updated>
     <author>
       <name>彭煥羣</name>
     </author>
@@ -229,7 +228,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/842100</id>
     <title>基隆天外天垃圾場九月大火 消防局火調指人為因素造成</title>
-    <updated>2026-12-29T14:10:32+08:00</updated>
+    <updated>2026-12-29T06:10:32+00:00</updated>
     <author>
       <name>邱福財</name>
     </author>
@@ -252,7 +251,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/842099</id>
     <title>新十大癌症之首肺癌4連霸 癌症時鐘快轉每3分47秒1人罹癌</title>
-    <updated>2026-12-29T15:52:00+08:00</updated>
+    <updated>2026-12-29T07:52:00+00:00</updated>
     <author>
       <name>陳昌維</name>
     </author>
@@ -277,7 +276,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/842098</id>
     <title>全台25家醫院跨層級病歷互通 醫師經病人授權可線上查閱</title>
-    <updated>2026-12-29T14:21:56+08:00</updated>
+    <updated>2026-12-29T06:21:56+00:00</updated>
     <author>
       <name>謝其文</name>
     </author>
@@ -300,7 +299,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/842097</id>
     <title>福衛8號第2顆衛星啟程赴美 預計2027年2月搭乘SpaceX升空</title>
-    <updated>2026-12-29T14:09:37+08:00</updated>
+    <updated>2026-12-29T06:09:37+00:00</updated>
     <author>
       <name>謝政霖</name>
     </author>
@@ -324,8 +323,8 @@
   </entry>
   <entry>
     <id>https://news.pts.org.tw/article/842095</id>
-    <title>川普說法引發外界質疑 美眾議員重申台美關係不變</title>
-    <updated>2026-12-29T14:44:37+08:00</updated>
+    <title>川普疑稱「台灣是中國一部分」 美眾議員重申台美關係不變</title>
+    <updated>2026-12-29T09:04:19.143930+00:00</updated>
     <author>
       <name>方雋淮</name>
     </author>
@@ -353,8 +352,8 @@
   </entry>
   <entry>
     <id>https://news.pts.org.tw/article/842094</id>
-    <title>2026年估經濟成長13.62% AI需求強勁、股市上漲內外皆熱</title>
-    <updated>2026-12-29T15:14:38+08:00</updated>
+    <title>上修2026年經濟成長至13.62％ 中研院：AI需求、股市上漲帶動</title>
+    <updated>2026-12-29T09:04:19.143930+00:00</updated>
     <author>
       <name>許家瑞</name>
     </author>
@@ -381,12 +380,11 @@
   <entry>
     <id>https://news.pts.org.tw/article/842093</id>
     <title>廚餘養豬元旦全面禁止 環境部獎勵廚餘再利用機構</title>
-    <updated>2026-12-29T15:14:09+08:00</updated>
+    <updated>2026-12-29T09:04:19.143930+00:00</updated>
     <author>
       <name>陳泓屹</name>
     </author>
-    <content type="html"><![CDATA[<p>中研院上調今年經濟成長率至13.62% 估明年收斂至7.16%
-</p>
+    <content type="html"><![CDATA[
 <p>廚餘養豬於明（2027）年元旦起全面禁止，距離上路倒數2日。非洲豬瘟應變中心今（29）日上午開會，檢討相關配套，也強調為了防堵養豬場違規使用廚餘養豬，農業部也會和地方合作，全面專案稽查。
 </p>
 <p>非洲豬瘟應變中心指揮官陳駿季表示，「廚餘養豬的政策是在明年1月1日，一定是徹底的一個落實，並沒有模糊的空間。今（2026）年開始不能用廚餘養豬，但是他還是偷偷的使用廚餘，總共有27場。罰則調高到100萬以後，還是有一場，就是甘冒這樣的一個風險使用廚餘。」
@@ -399,8 +397,8 @@
   </entry>
   <entry>
     <id>https://news.pts.org.tw/article/842092</id>
-    <title>小港機場跨境運毒多達54件 旅客帶貨觸法最重恐判死刑</title>
-    <updated>2026-12-29T14:44:05+08:00</updated>
+    <title>小港機場跨境運毒件數倍增 檢方：最嚴重可判處死刑</title>
+    <updated>2026-12-29T09:04:19.143930+00:00</updated>
     <author>
       <name>許政俊</name>
     </author>
@@ -424,8 +422,8 @@
   </entry>
   <entry>
     <id>https://news.pts.org.tw/article/842091</id>
-    <title>呼籲判決符合社會公平正義 11起命案家屬向司法院遞陳情書</title>
-    <updated>2026-12-29T14:43:34+08:00</updated>
+    <title>11起命案受害者家屬聯合陳情 籲總統推翻「憲判8」判決結果</title>
+    <updated>2026-12-29T09:04:19.143930+00:00</updated>
     <author>
       <name>張梓嘉</name>
     </author>
@@ -455,8 +453,8 @@
   </entry>
   <entry>
     <id>https://news.pts.org.tw/article/842088</id>
-    <title>龍潭轉運站停車空間不足 增223格車位免費停1個月</title>
-    <updated>2026-12-29T14:42:55+08:00</updated>
+    <title>龍潭轉運站增223格民營車位 元旦起開放免費停車1個月</title>
+    <updated>2026-12-29T09:04:19.143930+00:00</updated>
     <author>
       <name>詹淑雲</name>
     </author>
@@ -483,7 +481,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/842087</id>
     <title>台南低溫農漁畜業防寒害 市府提醒戒備元旦冷氣團</title>
-    <updated>2026-12-29T15:13:51+08:00</updated>
+    <updated>2026-12-29T07:13:51+00:00</updated>
     <author>
       <name>溫正衡</name>
     </author>
@@ -505,8 +503,8 @@
   </entry>
   <entry>
     <id>https://news.pts.org.tw/article/842086</id>
-    <title>冬山富農路拓寬高低落差達40cm 縣府允逐戶討論改善</title>
-    <updated>2026-12-29T15:13:26+08:00</updated>
+    <title>宜蘭道路拓寬出現40公分高低差 縣府允協助居民解決出入問題</title>
+    <updated>2026-12-29T09:04:19.143930+00:00</updated>
     <author>
       <name>林敬倫</name>
     </author>
@@ -535,7 +533,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/842085</id>
     <title>花蓮好人會館發放冬衣 預計幫助500名移工過寒冬</title>
-    <updated>2026-12-29T15:13:02+08:00</updated>
+    <updated>2026-12-29T07:13:02+00:00</updated>
     <author>
       <name>溫嘉楷</name>
     </author>
@@ -796,12 +794,11 @@
   <entry>
     <id>https://news.pts.org.tw/article/842035</id>
     <title>美國宣布對古巴展開空襲 俄羅斯、伊朗聲明強烈譴責</title>
-    <updated>2026-12-29T07:57:02.612332+00:00</updated>
+    <updated>2026-12-29T09:04:19.143930+00:00</updated>
     <author>
       <name>徐家仁</name>
     </author>
-    <content type="html"><![CDATA[<p>中研院上調今年經濟成長率至13.62% 估明年收斂至7.16%
-</p>
+    <content type="html"><![CDATA[
 <p>針對美國宣布對古巴展開空襲，長期支持古巴的俄羅斯，以及與俄方同一陣線的伊朗，先後發表聲明強烈譴責。
 </p>
 <p>俄羅斯總統外交顧問烏沙科夫表示，「我們強烈譴責這種毫無理由的侵略。我國政府各部門正釐清相關細節，再決定下一步的做法。」
@@ -871,12 +868,11 @@
   <entry>
     <id>https://news.pts.org.tw/article/842030</id>
     <title>高院今傳訊柯文哲 審酌是否將延長監控</title>
-    <updated>2026-12-29T07:57:02.612332+00:00</updated>
+    <updated>2026-12-29T09:04:19.143930+00:00</updated>
     <author>
       <name>陳泓屹</name>
     </author>
-    <content type="html"><![CDATA[<p>中研院上調今年經濟成長率至13.62% 估明年收斂至7.16%
-</p>
+    <content type="html"><![CDATA[
 <p>民眾黨創黨主席柯文哲涉入京華城等案，一審判刑17年，全案上訴二審後，今（28）日被傳喚到庭，主要是要處理他的強制處分，將對是否變更交保、取消或延長科技監控等來做訊問。另外，前台北市議員應曉薇今日也有出庭，她的委任律師主張應曉薇僅是做選民服務，沒有犯罪故意、沒有違背職務，更沒有收賄施壓。
 </p>
 <p>民眾黨創黨主席柯文哲現身台灣高等法院，涉入京華城等案的他，一審被判刑17年，全案上訴二審審理後，28日被傳喚出庭。
@@ -1122,12 +1118,11 @@
   <entry>
     <id>https://news.pts.org.tw/article/842016</id>
     <title>詐團鎖定海外華人誘騙投資 15人受害財損達9.3億</title>
-    <updated>2026-12-29T07:57:02.612332+00:00</updated>
+    <updated>2026-12-29T09:04:19.143930+00:00</updated>
     <author>
       <name>陳泓屹</name>
     </author>
-    <content type="html"><![CDATA[<p>中研院上調今年經濟成長率至13.62% 估明年收斂至7.16%
-</p>
+    <content type="html"><![CDATA[
 <p>國內詐騙猖獗，刑事局日前破獲冒名輝達執行長黃仁勳的假投資跨國詐騙案，鎖定海外華人行騙。詐團為了製造斷點，還會派出台人到海外面交取款，全案共有15人受害，財損高達9億3000萬。有本國籍民眾特定回台報案，警方依據車手交給被害人的簽收單指紋，意外揪出多名在台嫌犯，陸續逮捕18名車手與水房成員到案。
 </p>
 <p>警方多波搜索，拘捕18名在台嫌犯，被控勾結境外詐騙集團洗錢、配合飛到海外取款，期間食宿全免。不法集團鎖定海外華人下手，冒名輝達執行長黃仁勳，用贈書、投資獲利當誘餌，在社群投放廣告，把被害人拉入假投資群組，再派國人出國面交取款，一年多來詐得15名被害人，超過9億3000萬元。
@@ -1609,13 +1604,11 @@
   <entry>
     <id>https://news.pts.org.tw/article/841932</id>
     <title>川普：已對古巴發動精準打擊 成功摧毀哈瓦那港軍事設施</title>
-    <updated>2026-12-29T07:57:02.612332+00:00</updated>
+    <updated>2026-12-29T09:04:19.143930+00:00</updated>
     <author>
       <name>姜筑</name>
     </author>
-    <content type="html"><![CDATA[<p>中研院上調今年經濟成長率至13.62% 估明年收斂至7.16%
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306219%2Fconversions%2FI5aSsSj7Fsov3SbzvRl8AMcfOv0orefDzZ1RGbIp-cover_lg.webp&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306219%2Fconversions%2FI5aSsSj7Fsov3SbzvRl8AMcfOv0orefDzZ1RGbIp-cover_lg.webp&q=75"/>
 </p>
 <p align="center"><em>川普28日宣布，美軍已對古巴發動精準打擊，摧毀哈瓦那港軍事設施及海軍造船廠。（圖／美聯社）</em>
 </p>
@@ -1634,13 +1627,11 @@
   <entry>
     <id>https://news.pts.org.tw/article/841931</id>
     <title>2027租金補貼元旦起開放申請 須承租合法房屋、最小面積2坪</title>
-    <updated>2026-12-29T07:57:02.612332+00:00</updated>
+    <updated>2026-12-29T09:04:19.143930+00:00</updated>
     <author>
       <name>姜筑</name>
     </author>
-    <content type="html"><![CDATA[<p>中研院上調今年經濟成長率至13.62% 估明年收斂至7.16%
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306211%2Fconversions%2FHKFV1KMSY0wFomvaiHYgNVa6eY24sU5QvaxKXzLq-cover_lg.webp&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306211%2Fconversions%2FHKFV1KMSY0wFomvaiHYgNVa6eY24sU5QvaxKXzLq-cover_lg.webp&q=75"/>
 </p>
 <p align="center"><em>2027年租金補貼新增2項規定，包含須承租合法房屋、租屋面積達2坪。（圖／資料照）</em>
 </p>
@@ -1839,12 +1830,11 @@
   <entry>
     <id>https://news.pts.org.tw/article/841924</id>
     <title>國民黨立委鄭正鈐辦公室被搜 綠稱尊重司法、藍批辦藍不辦綠</title>
-    <updated>2026-12-29T07:57:02.612332+00:00</updated>
+    <updated>2026-12-29T09:04:19.143930+00:00</updated>
     <author>
       <name>彭耀祖</name>
     </author>
-    <content type="html"><![CDATA[<p>中研院上調今年經濟成長率至13.62% 估明年收斂至7.16%
-</p>
+    <content type="html"><![CDATA[
 <p>國民黨立委鄭正鈐的國會辦公室今（28）日上午遭到檢調搜索，據了解由新北地檢署指揮偵辦。對此，立法院表示，此案是由檢方通知院方後，派員陪同配合。國民黨立院黨團書記長許宇甄則表示，希望司法公正、勿枉勿縱，卻也質疑司法是「辦藍不辦綠」。
 </p>
 <p>國民黨立院黨團書記長許宇甄表示，「在野黨的這些候選人的辦理，就用光速的速度，而針對執政黨的候選人，司法的辦理就用龜速的方式，事實上這是，我想大部分的民眾都沒有辦法認同。」
@@ -2175,12 +2165,11 @@
   <entry>
     <id>https://news.pts.org.tw/article/841909</id>
     <title>以檳榔園掩護製毒工廠 屏東警出動無人機勘查</title>
-    <updated>2026-12-29T07:57:02.612332+00:00</updated>
+    <updated>2026-12-29T09:04:19.143930+00:00</updated>
     <author>
       <name>謝政霖</name>
     </author>
-    <content type="html"><![CDATA[<p>中研院上調今年經濟成長率至13.62% 估明年收斂至7.16%
-</p>
+    <content type="html"><![CDATA[
 <p>毒品氾濫，警方緝毒又有展獲，保三總隊查獲孫姓男子，在屏東的偏僻地點設置製毒工廠，搜索查獲上千公斤的製毒原料，以及毛重2公斤毒品「喵喵」，並分裝成大量的毒品咖啡包，所幸被及時查獲，阻止毒品流入市面。
 </p>
 <p>保三總隊刑警大隊長陳力維說明，「犯嫌除了現場製造安非他命之外，也企圖分裝大批的毒品咖啡包，一併查獲大批製毒原料跟設備，估計可約製出上萬包毒品咖啡包。」
@@ -2250,13 +2239,11 @@
   <entry>
     <id>https://news.pts.org.tw/article/841899</id>
     <title>民眾黨拍板徵召吳皇昇、賴銀柱 投入中彰2席立委補選</title>
-    <updated>2026-12-29T07:57:02.612332+00:00</updated>
+    <updated>2026-12-29T09:04:19.143930+00:00</updated>
     <author>
       <name>姜筑</name>
     </author>
-    <content type="html"><![CDATA[<p>中研院上調今年經濟成長率至13.62% 估明年收斂至7.16%
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306172%2Fconversions%2FwW1uAGfOJuw6fpYCYyCPIK2qBmv8CDf46XffO2ne-cover_lg.webp&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306172%2Fconversions%2FwW1uAGfOJuw6fpYCYyCPIK2qBmv8CDf46XffO2ne-cover_lg.webp&q=75"/>
 </p>
 <p align="center"><em>民眾黨拍板徵召吳皇昇、賴銀柱參選立委補選。（圖／取自FB@吳皇昇﻿、賴銀柱）</em>
 </p>

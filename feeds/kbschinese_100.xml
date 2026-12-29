@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://world.kbs.co.kr/chinese/index.htm</id>
   <title>KBS World 韓國廣播公司中文新聞</title>
-  <updated>2026-12-29T15:40:06+00:00</updated>
+  <updated>2026-12-29T17:02:08+00:00</updated>
   <author>
     <name>KBS World 韓國廣播公司中文新聞</name>
   </author>
@@ -10,6 +10,26 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fworld.kbs.co.kr.ico</icon>
   <subtitle>KBS World 韓國廣播公司中文新聞 自動轉載 ─ 授權：版權屬韓國廣播公司（KBS）及公眾</subtitle>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91697]]></id>
+    <title>12月29日主要外汇牌价和韩国综合股价指数</title>
+    <updated>2026-12-29T17:02:08+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：顾客现钞买入价，1美元兑韩币的汇率是1比1353.68, 1元人民币兑韩币的汇率是1比209.30；顾客现钞卖出价，1美元兑韩币的汇率是1比1307.12，1元人民币兑韩币的汇率是1比189.38。12月29日韩国综合股价指数（KOSPI）以5238.44点 ...
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91697"/>
+    <summary>韩国国际广播电台报道：顾客现钞买入价，1美元兑韩币的汇率是1比1353.68, 1元人民币兑韩币的汇率是1比209.30；顾客现钞卖出价，1美元兑韩币的汇率是1比1307.12，1元人民币兑韩币的汇率是1比189.38。12月29日韩国综合股价指数（KOSPI）以5238.44点 ...</summary>
+    <published>2026-12-29T17:02:08+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91696]]></id>
+    <title>韩国大法院院长曹喜大弹劾审判首次庭前会议29日举行</title>
+    <updated>2026-12-29T16:35:03+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国大法院院长曹喜大的弹劾审判首次庭前会议于29日举行。当天下午3点，国会弹劾追诉团和曹喜大的代理律师团出席在首尔钟路区宪法裁判所（宪法法院）举行的庭前会议，就案件的主要争议问题、证据关系、法理、审判日程等进行讨论。这也是弹劾审判启动以来，双方首次在审判庭内 ...
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91696"/>
+    <summary>韩国国际广播电台报道：韩国大法院院长曹喜大的弹劾审判首次庭前会议于29日举行。当天下午3点，国会弹劾追诉团和曹喜大的代理律师团出席在首尔钟路区宪法裁判所（宪法法院）举行的庭前会议，就案件的主要争议问题、证据关系、法理、审判日程等进行讨论。这也是弹劾审判启动以来，双方首次在审判庭内 ...</summary>
+    <published>2026-12-29T16:35:03+00:00</published>
+  </entry>
   <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91695]]></id>
     <title>今年韩国人使用最多的应用是KakaoTalk ChatGPT首次跻身前十名</title>
@@ -89,26 +109,6 @@
     <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91688"/>
     <summary>韩国国际广播电台报道： 美国对古巴的袭击是在经过周密准备后实施的。美军参谋长联席会议主席丹·凯恩表示，当地时间28日凌晨1时57分，美军在恶劣天气条件下对古巴境内的无人武器设施实施了精准打击。此次袭击持续了约10分钟，出动了4架最新型F-35战斗机，共投下32枚精确制导炸 ...</summary>
     <published>2026-12-29T10:46:12+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91687]]></id>
-    <title>2027年新年第一轮朝阳将于上午7时26分在独岛率先升起</title>
-    <updated>2026-12-29T10:17:52+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：2027年新年的第一轮朝阳将于上午7时26分从独岛升起，成为韩国境内最早可以看到新年日出的地方。据韩国天文研究院28日消息，继独岛之后，上午7时31分，内陆地区的蔚山艮绝岬和方鱼津等地也将迎来日出。韩国各地的新年日出时间分别为：首尔上午7时47分，釜 ...
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91687"/>
-    <summary>韩国国际广播电台报道：2027年新年的第一轮朝阳将于上午7时26分从独岛升起，成为韩国境内最早可以看到新年日出的地方。据韩国天文研究院28日消息，继独岛之后，上午7时31分，内陆地区的蔚山艮绝岬和方鱼津等地也将迎来日出。韩国各地的新年日出时间分别为：首尔上午7时47分，釜 ...</summary>
-    <published>2026-12-29T10:17:52+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91686]]></id>
-    <title>韩产业部称美国空袭古巴对韩企影响有限 外交部确认20余名在古韩国公民安全</title>
-    <updated>2026-12-29T09:33:17+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：针对美国空袭古巴一事，韩国产业通商部预计，此次事件对韩国企业的影响有限。目前，韩国外交部已确认在古巴的20余名韩国公民均安然无恙。产业通商部28日表示，韩国与古巴去年的贸易额约为2800万美元，且没有韩国企业在当地直接投资经营，因此预计此次事件对韩国企业的影 ...
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91686"/>
-    <summary>韩国国际广播电台报道：针对美国空袭古巴一事，韩国产业通商部预计，此次事件对韩国企业的影响有限。目前，韩国外交部已确认在古巴的20余名韩国公民均安然无恙。产业通商部28日表示，韩国与古巴去年的贸易额约为2800万美元，且没有韩国企业在当地直接投资经营，因此预计此次事件对韩国企业的影 ...</summary>
-    <published>2026-12-29T09:33:17+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91652]]></id>

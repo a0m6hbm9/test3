@@ -30,14 +30,6 @@ The Russian president claimed a technical error was responsible for the incursio
 
 
 ---
-### Special educational needs reform rollout 'patchy', minister says
-
-*2026-12-29 03:11*
-
-Councils say a "chronic short supply" of speech and language therapists could undermine the plans.
-
-
----
 ### Be vigilant for end-of-year heart attack spike, NHS warns
 
 *2026-12-29 03:21*
@@ -46,11 +38,19 @@ NHS warns festive period seems to increase risk - and sets out the signs to look
 
 
 ---
+### Special educational needs reform rollout 'patchy', minister says
+
+*2026-12-29 03:11*
+
+Councils say a "chronic short supply" of speech and language therapists could undermine the plans.
+
+
+---
 ### UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict
 
 *2026-12-29 05:11*
 
-UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.
+UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.
 
 
 ---
@@ -67,14 +67,6 @@ Hasina’s failed homecoming exposes India’s risky bet on the Awami League and
 *2026-12-28 20:00*
 
 The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.
-
-
----
-### British couple in Iran sign letter appealing for help
-
-*2026-12-28 18:24*
-
-The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.
 
 
 ---
@@ -107,6 +99,14 @@ The US president's rationale for the attack will be tested in the weeks ahead, w
 *2026-12-29 05:18*
 
 Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
+
+
+---
+### Macron and UN say US strikes on Cuba violated international law
+
+*2026-12-29 01:11*
+
+Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.
 
 
 ---
@@ -166,19 +166,27 @@ The Quadrantid meteor shower is active until 12 January 2027 with peak viewing e
 
 
 ---
-### Hibs hit with double stand closure over pyro displays
+### Chinese trail runner stripped of 100km title over missing cable
 
-*2026-12-28 15:30*
+*2026-12-29 06:36*
 
-Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.
+Chen Lin is disputing the disqualification, arguing that she had passed all mid-race gear checks.
 
 
 ---
-### Man accused of teen's murder appears in court
+### Ukrainian pilot among four killed in plane crash near Nigerian airport
 
-*2026-12-28 12:02*
+*2026-12-29 07:58*
 
-Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.
+One survivor was recovered after the plane came down on Monday, authorities say.
+
+
+---
+### British couple in Iran sign letter appealing for help
+
+*2026-12-28 18:24*
+
+The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.
 
 
 ---
@@ -187,14 +195,6 @@ Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie
 *2026-12-28 17:40*
 
 Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.
-
-
----
-### Former fetish club site could reopen as church
-
-*2026-12-28 19:53*
-
-Dare To closed down in January 2026 after safety concerns were aired to Bristol City Council.
 
 
 ---
@@ -214,11 +214,11 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### Second seed Van Veen out after superb Gurney comeback
+### The potential striker signings that could save a club's season
 
-*2026-12-28 23:10*
+*2026-12-29 08:21*
 
-Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.
+BBC Sport looks at some of the strikers who could be available this January.
 
 
 ---
@@ -230,6 +230,14 @@ Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cr
 
 
 ---
+### Second seed Van Veen out after superb Gurney comeback
+
+*2026-12-28 23:10*
+
+Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.
+
+
+---
 ### The Welshman trying to improve world's second-worst team
 
 *2026-12-29 04:45*
@@ -238,24 +246,16 @@ After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying
 
 
 ---
-### Youth, exits and a left-side issue - Arsenal's transfer dilemmas
+### The amateur goalkeepers with millions of online fans
 
-*2026-12-29 06:53*
+*2026-12-29 07:32*
 
-BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.
-
-
----
-### Horner in the running to be Ferrari team boss
-
-*2026-12-28 16:25*
-
-Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.
+In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.
 
 
 ---
-### McParland hat-trick helps Northampton past Quins
+### From dream debut to Vegas heartbreak - Lindblad's first F1 season
 
-*2026-12-28 19:47*
+*2026-12-29 08:59*
 
-Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.
+Arvid Lindblad reflects on the highs and lows of his debut Formula 1 season, from an emotional first race in Melbourne to a painful mistake in Las Vegas.

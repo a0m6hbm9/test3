@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-29T07:37:59+00:00</updated>
+  <updated>2026-12-29T08:46:24+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,82 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470</id>
+    <title>Facial recognition paused in ACT Woolworths stores after cyber attacks</title>
+    <updated>2026-12-29T08:46:24+00:00</updated>
+    <author>
+      <name>Annabel Whitehouse</name>
+    </author>
+    <content type="html"><![CDATA[<p>Woolworths has paused its trial of facial recognition technology in two of its supermarkets in the national capital following the recent cyber attacks.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470"/>
+    <summary>Woolworths has paused its trial of facial recognition technology in two of its supermarkets in the national capital following the recent cyber attacks.</summary>
+    <category term="Supermarkets"/>
+    <published>2026-12-29T08:46:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/weaker-aussie-dollar-travellers-reserve-bank/107468776</id>
+    <title>'Perfect storm' for Aussie dollar hits travellers' pockets</title>
+    <updated>2026-12-29T08:31:45+00:00</updated>
+    <author>
+      <name>David Taylor</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Australian dollar has been in decline over the past 12 months and that has real consequences for those headed overseas.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/weaker-aussie-dollar-travellers-reserve-bank/107468776"/>
+    <summary>The Australian dollar has been in decline over the past 12 months and that has real consequences for those headed overseas.</summary>
+    <category term="Currency"/>
+    <category term="Budget Travel"/>
+    <category term="Travel Preparation"/>
+    <category term="Cost of Living"/>
+    <category term="Personal Finance"/>
+    <category term="Travel and Tourism"/>
+    <category term="Economic Trends and Indicators"/>
+    <category term="Tourism and Leisure Industry"/>
+    <published>2026-12-29T08:31:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/close-call-for-victorian-bushfires/107521584</id>
+    <title>Victoria 'got lucky' in catastrophic conditions with minimal fire damage</title>
+    <updated>2026-12-29T08:13:29+00:00</updated>
+    <author>
+      <name>Madeleine Stuchbery and Keira Proust</name>
+    </author>
+    <content type="html"><![CDATA[<p>Thousands of Victorians remain without power having avoided the worst of forecast catastrophic conditions as soaring temperatures and strong winds battered the state.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/close-call-for-victorian-bushfires/107521584"/>
+    <summary>Thousands of Victorians remain without power having avoided the worst of forecast catastrophic conditions as soaring temperatures and strong winds battered the state.</summary>
+    <category term="Fires"/>
+    <category term="Emergency Services"/>
+    <published>2026-12-29T08:13:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/video-shows-citizens-arrest-far-north-queensland/107543528</id>
+    <title>Man charged with assault arising from citizen's arrest of alleged shoplifter</title>
+    <updated>2026-12-29T08:11:24+00:00</updated>
+    <content type="html"><![CDATA[<p>A 31-year-old is due to face court next month accused of assaulting an alleged shoplifter while restraining him outside a Far North Queensland cafe.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/video-shows-citizens-arrest-far-north-queensland/107543528"/>
+    <summary>A 31-year-old is due to face court next month accused of assaulting an alleged shoplifter while restraining him outside a Far North Queensland cafe.</summary>
+    <category term="Crime"/>
+    <published>2026-12-29T08:11:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/quick-hits-australia-new-zealand-boxing-day-test-day-four/107542802</id>
+    <title>Quick hits: A graceful grab, a shelled sitter and a Green freeze</title>
+    <updated>2026-12-29T07:58:36+00:00</updated>
+    <author>
+      <name>Henry Hanson and Chris De Silva</name>
+    </author>
+    <content type="html"><![CDATA[<p>Two of the world's best fielders have contrasting fortunes in the cordon, Cam Green can't move and Steve Smith hurts himself while marking centre. Here are the quick hits from day four of the Boxing Day Test.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/quick-hits-australia-new-zealand-boxing-day-test-day-four/107542802"/>
+    <summary>Two of the world's best fielders have contrasting fortunes in the cordon, Cam Green can't move and Steve Smith hurts himself while marking centre. Here are the quick hits from day four of the Boxing Day Test.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-29T07:58:36+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/australia-new-zealand-boxing-day-test-day-four-analysis/107542982</id>
     <title>Gritty Smith leads Australia's riposte to make a game of MCG Test</title>
@@ -295,77 +371,5 @@
     <summary>NT Police have arrested nine people, including six youths, after a cache of weapons including crossbows and arrows were allegedly stolen from a Darwin business following two ram raids.</summary>
     <category term="Police"/>
     <published>2026-12-28T23:50:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346</id>
-    <title>Live: Near misses in Victoria and SA as fire warnings downgraded</title>
-    <updated>2026-12-28T23:48:14+00:00</updated>
-    <content type="html"><![CDATA[<p>A cool change looms after soaring temperatures and catastrophic fire warnings across much of Victoria and South Australia today.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346"/>
-    <summary>A cool change looms after soaring temperatures and catastrophic fire warnings across much of Victoria and South Australia today.</summary>
-    <category term="Heatwaves"/>
-    <category term="Bushfires"/>
-    <published>2026-12-28T23:48:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/jarman-impey-named-afl-player-missing-murray-river/107542428</id>
-    <title>AFL star Jarman Impey confirmed dead after Murray River boat crash</title>
-    <updated>2026-12-28T23:00:20+00:00</updated>
-    <author>
-      <name>Evan Young and Tyrone Dalton</name>
-    </author>
-    <content type="html"><![CDATA[<p>Hawthorn's president said Jarman Impey was a significant figure at the club whose "leadership extended beyond football".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/jarman-impey-named-afl-player-missing-murray-river/107542428"/>
-    <summary>Hawthorn's president said Jarman Impey was a significant figure at the club whose "leadership extended beyond football".</summary>
-    <category term="Accidents and Emergency Incidents"/>
-    <category term="AFL"/>
-    <published>2026-12-28T23:00:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/why-scrolling-is-making-us-question-our-relationships/107364844</id>
-    <title>Are you caught in a relationship comparison trap?</title>
-    <updated>2026-12-28T23:00:00+00:00</updated>
-    <author>
-      <name>Kellie Scott</name>
-    </author>
-    <content type="html"><![CDATA[<p>It's human nature to compare ourselves to others across many parts of our lives, but experts warn it can create relationship problems that weren't there to begin with.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/why-scrolling-is-making-us-question-our-relationships/107364844"/>
-    <summary>It's human nature to compare ourselves to others across many parts of our lives, but experts warn it can create relationship problems that weren't there to begin with.</summary>
-    <category term="Relationships"/>
-    <category term="Social Media"/>
-    <published>2026-12-28T23:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/wittenoom-memorial-fight-60-years-on-from-mine-closure/107448472</id>
-    <title>Fight for memorial to honour victims of Australia's worst industrial disaster</title>
-    <updated>2026-12-28T22:58:40+00:00</updated>
-    <author>
-      <name>Amy Rossbach</name>
-    </author>
-    <content type="html"><![CDATA[<p>Sixty years after the closure of the deadly Wittenoom asbestos mine, families are fighting for recognition with a dedicated memorial.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/wittenoom-memorial-fight-60-years-on-from-mine-closure/107448472"/>
-    <summary>Sixty years after the closure of the deadly Wittenoom asbestos mine, families are fighting for recognition with a dedicated memorial.</summary>
-    <category term="Asbestos"/>
-    <category term="History"/>
-    <published>2026-12-28T22:58:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/sydney-hobart-yacht-race-day-four/107542188</id>
-    <title>Yachts 'flying' as wind conditions flip in Sydney Hobart race</title>
-    <updated>2026-12-28T22:49:32+00:00</updated>
-    <author>
-      <name>Monty Jacka</name>
-    </author>
-    <content type="html"><![CDATA[<p>After days involving teams searching for wind, conditions for yachts still competing in the Sydney Hobart Yacht Race have flipped, with boats now "flying down the Tasmanian coast".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/sydney-hobart-yacht-race-day-four/107542188"/>
-    <summary>After days involving teams searching for wind, conditions for yachts still competing in the Sydney Hobart Yacht Race have flipped, with boats now "flying down the Tasmanian coast".</summary>
-    <category term="Sailing"/>
-    <category term="Sport"/>
-    <published>2026-12-28T22:49:32+00:00</published>
   </entry>
 </feed>

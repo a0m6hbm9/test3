@@ -1,3 +1,11 @@
+### SBS 晚間新聞 (2026 年 12 月 29 日)
+
+*2026-12-29 19:09*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【醫家等你Call】長者遇醫生要求購買禮品卡 十居其九遇上騙徒不可就範
 
 *2026-12-29 17:57*
@@ -787,11 +795,3 @@ Koveve and her daughter narrowly missed the moment gunfire shattered so many liv
 *2026-12-16 11:32*
 
 聯邦政府計劃改革技術移民計分制度，以吸引更多海外建築技工來澳洲，紓緩住屋短缺問題。有移民專家認為，單靠調整計分制度，未必能夠有效增加建築工人數目，海外技工的專業資格認證才是主要障礙。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### On Top of the World - 【SBS Examines】《Our Pacific》登上世界之巔：首位斐濟出生的珠峰登頂者
-
-*2026-12-16 11:11*
-
-Shika Raju became the first Fiji born person to climb to the top of Mount Everest. However, her story doesn’t start in the Himalayas. It starts with her family’s history in India and Fiji. - Shika Raju 成為首位在斐濟出生，成功登上珠穆朗瑪峰峰頂的人。她的人生故事要追溯至其家族在印度及斐濟的歷史。 #sbsaudiopodcast - #sbsaudiopodcast #cantonese #sbscantonese #sbsexamines

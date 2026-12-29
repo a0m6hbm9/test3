@@ -1,3 +1,53 @@
+### Facial recognition paused in ACT Woolworths stores after cyber attacks
+
+*2026-12-29 08:46｜Annabel Whitehouse*
+
+Woolworths has paused its trial of facial recognition technology in two of its supermarkets in the national capital following the recent cyber attacks.
+
+標籤：Supermarkets
+
+
+---
+### 'Perfect storm' for Aussie dollar hits travellers' pockets
+
+*2026-12-29 08:31｜David Taylor*
+
+The Australian dollar has been in decline over the past 12 months and that has real consequences for those headed overseas.
+
+標籤：Currency、Budget Travel、Travel Preparation、Cost of Living、Personal Finance、Travel and Tourism、Economic Trends and Indicators、Tourism and Leisure Industry
+
+
+---
+### Victoria 'got lucky' in catastrophic conditions with minimal fire damage
+
+*2026-12-29 08:13｜Madeleine Stuchbery and Keira Proust*
+
+Thousands of Victorians remain without power having avoided the worst of forecast catastrophic conditions as soaring temperatures and strong winds battered the state.
+
+標籤：Fires、Emergency Services
+
+
+---
+### Man charged with assault arising from citizen's arrest of alleged shoplifter
+
+*2026-12-29 08:11*
+
+A 31-year-old is due to face court next month accused of assaulting an alleged shoplifter while restraining him outside a Far North Queensland cafe.
+
+標籤：Crime
+
+
+---
+### Quick hits: A graceful grab, a shelled sitter and a Green freeze
+
+*2026-12-29 07:58｜Henry Hanson and Chris De Silva*
+
+Two of the world's best fielders have contrasting fortunes in the cordon, Cam Green can't move and Steve Smith hurts himself while marking centre. Here are the quick hits from day four of the Boxing Day Test.
+
+標籤：Cricket、Sport
+
+
+---
 ### Gritty Smith leads Australia's riposte to make a game of MCG Test
 
 *2026-12-29 07:37｜Dean Bilton*
@@ -195,53 +245,3 @@ The United States has attacked Cuba using military F-35 fighter jets to launch "
 NT Police have arrested nine people, including six youths, after a cache of weapons including crossbows and arrows were allegedly stolen from a Darwin business following two ram raids.
 
 標籤：Police
-
-
----
-### Live: Near misses in Victoria and SA as fire warnings downgraded
-
-*2026-12-28 23:48*
-
-A cool change looms after soaring temperatures and catastrophic fire warnings across much of Victoria and South Australia today.
-
-標籤：Heatwaves、Bushfires
-
-
----
-### AFL star Jarman Impey confirmed dead after Murray River boat crash
-
-*2026-12-28 23:00｜Evan Young and Tyrone Dalton*
-
-Hawthorn's president said Jarman Impey was a significant figure at the club whose "leadership extended beyond football".
-
-標籤：Accidents and Emergency Incidents、AFL
-
-
----
-### Are you caught in a relationship comparison trap?
-
-*2026-12-28 23:00｜Kellie Scott*
-
-It's human nature to compare ourselves to others across many parts of our lives, but experts warn it can create relationship problems that weren't there to begin with.
-
-標籤：Relationships、Social Media
-
-
----
-### Fight for memorial to honour victims of Australia's worst industrial disaster
-
-*2026-12-28 22:58｜Amy Rossbach*
-
-Sixty years after the closure of the deadly Wittenoom asbestos mine, families are fighting for recognition with a dedicated memorial.
-
-標籤：Asbestos、History
-
-
----
-### Yachts 'flying' as wind conditions flip in Sydney Hobart race
-
-*2026-12-28 22:49｜Monty Jacka*
-
-After days involving teams searching for wind, conditions for yachts still competing in the Sydney Hobart Yacht Race have flipped, with boats now "flying down the Tasmanian coast".
-
-標籤：Sailing、Sport

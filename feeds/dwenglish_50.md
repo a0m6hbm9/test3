@@ -122,7 +122,7 @@ From companionship and sensory satisfaction to sexual arousal, DW looks at the s
 
 *2026-12-28 08:53*
 
-Rescue workers are still searching for survivors after the building collapse in the western German city of Leverkusen that has left at least one person dead.
+Rescue workers are still searching for survivors after the building collapse in the western German city of Leverkusen that has left at least two people dead.
 
 標籤：News
 

@@ -206,7 +206,7 @@ Updated 1 day ago, 11:39 am
 
 Published 28 December 2026 6:00 pm
 
-Updated 21 hrs ago, 10:18 pm
+Updated 22 hrs ago, 10:18 pm
 
 澳洲廣播公司 (ABC) 報道，中國企業嵐橋集團 (Landbridge) 已向設於美國華盛頓的國際投資爭端解決中心 (ICSID) 提出仲裁申請，指控澳洲政府違反國際規則。
 

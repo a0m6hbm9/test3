@@ -1,18 +1,64 @@
-### 新北逆子毆打84歲老父「頭部重創」命危　母勸架被推倒右手骨折 - 社會
+### 民進黨6立委補選名單確定！王義川、高閔琳、吳音寧入列　台中人選無共識 - 政治
 
-*2026-12-29 15:40｜華視新聞網*
+*2026-12-29 16:50｜華視新聞網*
 
-新北逆子毆打84歲老父「頭部重創」命危 母勸架被推倒右手骨折
+民進黨6立委補選名單確定！王義川、高閔琳、吳音寧入列 台中人選無共識
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fda%2F43%2F06%2F2a%2Fda43062a4b9df5e2a25bd2cee1667967.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F6f%2Ffa%2Ff6%2Fb9%2F6ffaf6b9796b2ac68ccc3de07dfe86b3.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
 
-新北市泰山區民生路一處民宅今(29)日驚傳家暴致死案，47歲吳姓男子與84歲父親發生爭執，竟失控痛毆父親頭部，吳父頭部嚴重受創倒地不起，在旁勸架的81歲吳母隨即打電話報警，吳父送醫後OHCA尚在急救中。而逆子犯案後逃離現場，後於下午2時許返家，員警當場壓制逮捕歸案，詳細犯案過程尚待釐清。
+民進黨補選提名小組今(29)日開會討論立委補選名單，中常委陳茂松會後受訪公布，不包括金門縣，其他7個選區有6位人選有共識，包括彰化吳音寧、雲林蘇治芬、嘉義縣翁章梁、嘉義市曾錦源、台南王義川以及高雄高閔琳。台中的部分則有兩派意見，包括民視主播劉方慈以及前四連霸議員何明杰，待明(30)日中執會由黨主席賴清德親自拍板。
 
-事發在今日上午11時許，泰山區民生路一處民宅內，吳男疑似飲酒後與父親發生爭執，情緒失控徒手毆打吳父頭部、面部及胸部，吳父因頭部嚴重受創倒臥屋內。事發當下母親在一旁勸架，見吳父倒地不起立即報警，吳男行凶後則逃離家中。
+此次補選包含台中市、雲林縣、金門縣、嘉義縣、嘉義市、台南市、高雄市及彰化縣等8區立委，其中金門傾向不提人，其他7個選區有6位人選有共識，彰化由行政院中部辦公室副執行長吳音寧出戰；雲林派出前縣長蘇治芬；嘉義縣也由前縣長翁章梁參戰；嘉義市由律師曾錦源參選；台南派出不分區立委王義川；高雄則是提名前觀光局長高閔琳。
 
-救護人員獲報到場，將吳父送往輔大醫院救治，送醫後OHCA，尚在急救中。而吳母在勸架過程中也被兒子推倒在地，致右手骨折。警方表示，吳男犯案後逃離現場，並於下午2時許返回住家，當場遭警方壓制逮捕歸案，詳細犯案過程尚待釐清。
+至於台中部分，陳茂松表示，目前有劉方慈與何明杰兩個人選，今天不做決議，交由黨主席賴清德決定。陳茂松也表態，他個人支持何明杰，民進黨在台中有人才，而且是在地四連霸的議員，反觀劉方慈並沒有入黨，「這種方式的操作，我個人有意見。」
 
-標籤：毆打、家暴、父子、命案、新北
+標籤：立委、民進黨、補選、蘇治芬、吳音寧、高閔琳、王義川、翁章梁
+
+
+---
+### 黃傲天被朋友當成「真人版免費AI」　最常被問股票明牌 - 娛樂
+
+*2026-12-29 16:34｜華視新聞網*
+
+黃傲天被朋友當成「真人版免費AI」 最常被問股票明牌
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F22%2F59%2F84%2Fc3%2F225984c3a96bee44c9731e6ff5fdcb6e.webp&q=1"></div><p align="center"><em>主播黃傲天1月1日起接棒《52政經點》運用AI助攻帶領觀眾秒懂新聞</em></p>
+
+迎接 2027 年，華視新聞 52 台晚間十點《 52 政經點》將以全新風貌登場！科技財經主播黃傲天將於 1 月 1 日起正式接棒。長期深耕科技財經與國際新聞領域的黃傲天，擁有豐富的新聞播報及第一線採訪經驗，將以專業視角帶領觀眾深入解讀國內外重要政經議題，掌握全球局勢與產業脈動。節目中也特別推出全新單元《秒懂頭條》，透過 AI 輔助製作 60 秒新聞解說動畫，讓複雜的新聞議題更容易理解，展現新聞專業與科技創新的結合。 談及接下新的挑戰，黃傲天表示：「現在觀眾滑滑手機，就能掌握當天發生了哪些大事，但新聞可不是看完標題就能全部搞懂！」他期盼透過《 52 政經點》，將看似各自獨立的政治、經濟與國際新聞串連起來，帶領觀眾不只看熱鬧，更要看門道，理解事件背後的關聯與影響。他也將新聞解讀比喻為拼圖：「新聞就像拼拼圖，不能只看手上的一小塊，得把線索一塊塊拼起來，才能看見事情的全貌！」
+
+《52政經點》特別設計全新單元《秒懂頭條》結合了 AI 技術，以60秒動畫解說新聞。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F6d%2Fd6%2F31%2Fbb%2F6dd631bb96016e8c10ac92c31a5e8534.webp&q=75"></div>
+
+《 52 政經點》全新單元《秒懂頭條》特别結合了 AI 技術，以 60 秒動畫解說新聞，讓觀眾用更輕鬆的方式掌握複雜議題。談到單元名稱，黃傲天大方分享：「希望做到泡麵還沒泡好，新聞已經看懂！」面對資訊爆炸，黃傲天坦言，如何讓觀眾願意停下來看新聞是一大挑戰。他笑說：「不只是把新聞變短，更要讓觀眾看完有收穫！」單元除了濃縮新聞，也要「回答你最想知道的問題，提供你從沒想過的觀點」。
+
+至於 AI 的應用，黃傲天也不藏私分享實際案例，近期製作美國「豪豬法案」時，團隊就利用 AI 將法案概念轉化成一隻討喜的豪豬，讓原本嚴肅的政策議題多了可愛的視覺亮點。他笑說：「希望大家看到豪豬的時候，也能順便把法案記起來！」搭配 F-16 案例輔助說明，讓複雜的政策內容也能變得簡單好懂。
+
+黃傲天自建AI情蒐觀測站，每天起床就有專屬晨間報告
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F75%2F14%2F11%2F26%2F75141126ffa0b0961194affcc5169279.webp&q=1"></div>
+
+面對來勢洶洶的 AI ，黃傲天笑說：「 AI 確實很方便，整理資料、轉錄談話，甚至搜尋官方文件、企業財報都難不倒它！」他也分享，自己平時會建立 AI 情蒐觀測站，每天自動彙整國內外新聞與評論，一起床就能收到客製化晨間報告，彷彿有個 AI 助理幫忙「上早班」！不過，他強調：「 AI 可以幫我整理數據跟資訊，但新聞最重要的洞察，還是要靠自己的採訪經歷和思考。」資料整理可以交給 AI ，但追問真相、挖掘故事，仍得親自出馬！
+
+黃傲天認為AI 可以整理數據跟資訊，但新聞最重要的洞察，還是要靠自己的採訪經歷和思考。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbf%2F15%2Fc9%2F17%2Fbf15c917095d0ad0d6a8f20bc984e892.webp&q=1"></div>
+
+聊起國際採訪經驗，黃傲天分享不少意想不到的收穫。曾專訪輝達高階主管 Rev Lebaredian ，原以為會聚焦科技與 AI ，沒想到對方曾任職迪士尼視覺特效公司，讓話題從電影特效一路聊到 AI ；另一次專訪輝達副總裁 Chris Marriott ，則意外發現對方太太是台灣人，瞬間拉近距離。黃傲天笑說：「採訪有趣的地方，就是永遠不知道下一個話題會把你帶去哪裡！」他認為，除了事前做足功課，也要保持好奇心，才能發掘訪綱之外的精彩故事。
+
+身為長期追蹤產業與財經新聞的記者，黃傲天笑說，朋友偶爾會把他當成「真人版免費 AI 」，遇到不懂的時事就來求解，若是想了解事件始末，他很樂意幫忙整理重點，但一問到敏感內幕，就只能搬出「不予置評」、「不便透露」兩大標準答案！而朋友最愛問的，莫過於：「最近有沒有哪支股票可以買？這支還能不能抱？」讓他哭笑不得，只能謹慎提醒：「投資理財有賺有賠，務必量力而為。」
+
+黃傲天認為採訪有趣的地方，就是永遠不知道下一個話題會把你帶去哪裡！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F22%2Fa8%2F80%2F43%2F22a8804355c5b563b4058847a220620f.webp&q=75"></div>
+
+從科技產業、國際局勢到第一線新聞採訪，黃傲天希望透過《 52 政經點》，讓觀眾不只是接收新聞，更能理解事件背後的因果與影響。他也透露，未來很希望能有機會專訪台積電董事長魏哲家，深入了解台積電如何在地緣政治變化中維持競爭優勢，以及這座「護國神山」如何牽動全球政經局勢。全新主持陣容即將登場， 2027 年 1 月 1 日起，每週一至週五晚間 22:00 ，鎖定華視新聞 52 台《 52 政經點》，跟著黃傲天一起看懂新聞、掌握世界脈動！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612083109980.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610253093788.jpg&q=75"></div>
+
+標籤：科技、國際局勢、財經、AI、52政經點、黃傲天
 
 
 ---
@@ -234,14 +280,6 @@ Musetti以6比4、7比5爆冷勝出，和Djokovic預計台灣時間31日凌晨1�
 
 立委(國)許宇甄說：「因為其實到現在選後已經一個月了，但是我們並還沒有看到相關的檢討跟改進的一個，改革的方案出現，所以這是大家共同的焦慮。」 立委補選不僅是席次保衛戰，也考驗、藍營敗選後整隊決心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FtJhZSF420ZQ%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUpcjcb9daXQ%2Fhqdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fy6DNxFtx4uw%2Fhqdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FOtMybT8WHMo%2Fmaxresdefault.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112118.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612083109655.jpg&q=75"></div>
@@ -412,6 +450,36 @@ CNN古巴特派記者歐普曼說：「我們現在位於古巴一處軍事設�
 
 
 ---
+### 高雄防登革熱疫情！噴藥沒公告恐釀毛孩中毒　市府說明了 - 生活
+
+*2026-12-29 16:28｜華視新聞網*
+
+高雄防登革熱疫情！噴藥沒公告恐釀毛孩中毒 市府說明了
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2Fa3%2Fa2%2F64%2Feda3a264ecda6211bb0c7189f3e7a32e.webp&q=75"></div><p align="center"><em>示意圖／資料照</em></p>
+
+高雄為防堵登革熱疫情，市府近期在中央公園進行噴藥作業，不過，因未事先公告，引發不少民怨，甚至傳出有毛孩去公園走一圈後，隨即出現食慾不振、嘔吐、拉血等症狀，緊急送醫治療。對此，工務局公園處及衛生局等也出面說明了。
+
+近日有網友在threads發文表示，開車經過中央公園，看見全是白煙，並發現十幾個人全副武裝在噴藥，但上網查卻找不到公告，提醒其他飼主注意狗狗安全，一旦去到附近，要留意毛孩是否吃到或舔到噴藥，若有務必盡快送醫，因為過去已有很多狗狗案例，因為不慎接觸中毒送急診，甚至死亡等憾事。
+
+貼文一出，引發熱議，不少飼主紛紛回應，「這個藥劑很毒，我住鼓山區，我家狗狗已經急診4次了，8天噴4次了。人都受不了更何況狗狗，狗狗中毒症狀是ㄧ直流口水、舔地板、咳嗽，還有一直吐、很恐怖、真的快哭死了、請大家要注意自家毛孩、中毒症狀一出來趕快送醫院就對了」、「我們就是狗狗急診就醫三次的受害者 大家和狗狗都要小心 那個藥對狗狗真的很毒很毒 小朋友也要小心」、「我家狗狗之前就是去公園聞到含有除蟲菊的藥晚上整個大過敏送急診打了兩針才消腫」。
+
+還有飼主透露，自家毛孩那天去中央公園走一圈回家後，晚上開始食慾不振，隔天先是吐出深咖啡色嘔吐物，後來就拉黑血，隨即送急診。醫生後續為狗狗進行抽血、檢驗，並打點滴和注射，然後觀察2小時，大約在凌晨4點就讓狗狗出院休息。
+
+對此，公園處表示，因國民市場爆發群聚案有點趕，22日晚間才緊急通知廠商，還來不及貼公告，便於23日下午針對中央公園周邊的中華路及民生路側的樹洞、灌木叢、水溝陰井進行噴藥作業，承諾以後一定會先貼公告告知。
+
+公園處強調，現場使用的是「合成除蟲菊酯類」特殊環境用藥，採熱煙霧空間噴藥方式，依據世界衛生組織(WHO)指引，此類藥劑隨霧滴懸浮，通常不超過30分鐘，且具有快速擊倒成蚊、作用時間短和殘效性低等特性，也並無針對園內草皮噴藥。衛生局則說明，後續將請各施藥單位提供噴藥行程，統一於衛生局官網登革熱疫情專區公告，以利民眾提前因應。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F22%2F59%2F84%2Fc3%2F225984c3a96bee44c9731e6ff5fdcb6e.webp&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbd%2F50%2Fd1%2F59%2Fbd50d159f189715a39da3a7ae923e903.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293117076.jpg&q=75"></div>
+
+標籤：公園、中毒、公告、民怨、登革熱、疫情、噴藥、毛孩
+
+
+---
 ### 跨年倒數2天！　高雄.台南現場湧現卡位人潮 - 綜合
 
 *2026-12-29 13:50｜華視新聞網*
@@ -464,7 +532,7 @@ CNN古巴特派記者歐普曼說：「我們現在位於古巴一處軍事設�
 
 進一步觀察瑞絲朗(Restylane)正面討論，「使用後感受與維持度」及「質地與觸感」最常被提及，各約占三成多，其次為「劑型與部位選擇」，占近三成。也有網友分享施打經驗，表示「 要選對品牌～瑞絲朗Lyft高支撐力、低吸水性，不會位移！很自然～ 」，從術後是否自然、觸感如何，到不同部位的劑型選擇，成網友選擇瑞絲朗的原因。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2Fcf%2Feb%2Fd9%2Fedcfebd91f0551142a6d4dc4ef136ebc.webp&q=75"></div><p align="center"><em>圖三：瑞絲朗正面討論提及面向占比</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2Fcf%2Feb%2Fd9%2Fedcfebd91f0551142a6d4dc4ef136ebc.webp&q=75"></div><p align="center"><em>圖三：瑞絲朗正面討論提及面向占比</em></p>
 
 整體而言，饅化疑慮升溫，反映網友對術後自然感與填充用量的重視。在此次觀察的三大玻尿酸品牌中，瑞絲朗(Restylane)網路好感度居首，正面討論「使用後感受與維持度」及「質地與觸感」最常被提及，多元劑型也受網友肯定。實際施打仍需由合格醫師依個人條件評估，充分溝通預期變化、用量規劃與可能風險。
 
@@ -481,66 +549,6 @@ CNN古巴特派記者歐普曼說：「我們現在位於古巴一處軍事設�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116862.jpg&q=75"></div>
 
 標籤：玻尿酸、醫美
-
-
----
-### 運動部合作南加州大學　首派教練7週全英文研習 - 運動
-
-*2026-12-29 14:50｜華視新聞網*
-
-運動部合作南加州大學 首派教練7週全英文研習
-
-過去的金牌國手們，現在在幹嘛呢？有些在轉任教練之後，其實找到了更寬廣的出路。最近運動部派出了9位，選手時期都很優秀的年輕教練，前往美國南加州大學進行7個星期的進修，過程中是以全英文來上課，難度其實不低。而包括空手道的辜翠萍、滑輪溜冰的楊合貞，都從中受益良多，發生了哪些有趣的故事，來聽他們的分享。
-
-運動部長李洋說：「我覺得我們自然一點，借我坐一下喔，不好意思，我滿好奇3位這個部分啦。」什麼場合，讓運動部長李洋，突然間化身提問人。仔細一看，來賓一字排開，各個都拿過大賽獎牌。
-
-杭州亞運滑輪溜冰金牌楊合貞說：「在這7個星期裡，我們都為彼此鼓勵，每次老師說，找1個夥伴一起，我知道總有人會讓我依靠。」原來是運動部，跟美國南加州大學簽署合作備忘錄。
-
-首次派出9位，從過去優秀國手轉任的教練，前去進行7週的進修。除了重返校園上課，還看NBA、冰球，各大場館走透透。而這群運動明星當回學生，還要面對全英文授課，都說是很大的挑戰。
-
-台北世大運跆拳道金牌李晟綱說：「everyday ，我覺得每天都很挫折。」仁川亞運空手道金牌辜翠萍說：「就是點頭啦，對對對，都聽得懂，但是其實都聽不懂，我還有一個語言叫，body language(肢體語言)，有沒有，(李洋：yeah)，就是尬作伙。」
-
-英文加台語，就是接地氣。仁川亞運的空手道金牌辜翠萍，不只有國際通用的肢體語言，還有一顆不怕失敗的決心。仁川亞運空手道金牌辜翠萍說：「那個原本正確的是什麼，(call the shots)，然後我就講成，call the sxxt ，哈哈哈哈，沒關係啦，勇於犯錯嘛，犯錯老師就會指導了，經過這次就覺得自己的(英文)聽力比較好。」
-
-在名古屋亞運，遺憾的一戰出局後，辜翠萍目前把重心轉移到執教方面。而同樣在這趟美國行收穫滿滿的，還有滑輪溜冰楊合貞。他在選手時期，囊括亞運、世錦賽、世大運，大小國際賽，一共40面金牌，轉教練之後還想貢獻更多。
-
-杭州亞運滑輪溜冰金牌楊合貞說：「教練，研究者，或者是其他身分，我希望都能代表台灣去發聲嗎，對，讓世界去聽見台灣，我還記得我小學的那個學習單，曾經寫過我將來想要當英文老師，(這趟美國研習)對我來講是一個很大的鼓勵，那當然也為自己埋下一個小小的種子。」
-
-海外拓展視野，目光放眼世界。退役國手們跨出重要一步，期盼未來能參與國際事務，也為學生運動員開啟嶄新道路。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610133089401.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd0%2F00%2F0e%2Fb0%2Fd0000eb03a78f952048310d30f290ca7.webp&q=75"></div>
-
-標籤：教練、國手、南加大、辜翠萍、運動部
-
-
----
-### 恐怖遊戲激似「蝦皮店到店」！取貨櫃驚見蟲子噴飛、滲血　官方回應了 - 生活
-
-*2026-12-29 15:20｜華視新聞網*
-
-恐怖遊戲激似「蝦皮店到店」！取貨櫃驚見蟲子噴飛、滲血 官方回應了
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F88%2F96%2F66%2F0d%2F8896660db93add9a738709c67768cf38.webp&q=75"></div><p align="center"><em>圖／翻攝threads</em></p>
-
-現在許多人都會網購商品，再前往指定地點取貨。近日一款疑似以知名平台「蝦皮」為背景的遊戲，在網上爆紅，當中營造到店取貨的恐怖氛圍，讓不少人看過都直呼「以後不敢去取貨了」，就連蝦皮官方小編也來親自回應了。
-
-這位台灣創作者「台灣道路動畫」日前在threads公開遊戲開發畫面，只見遊戲背景疑似設定在為人熟知的「蝦皮店到店」，以第一視角看見店內滿滿的橘白配色，周圍包含自助繳費機、智能取貨櫃等等配置。
-
-而從分享的畫面可見，有些櫃子打開裡面裝有神秘紙箱；有的則是飛出大量蟲子或滲血，甚至還有一幕是所有櫃門忽然集體彈開，再加上昏暗的燈光，讓整個場景顯得十分詭異。對此，創作者表示，最近正在試著弄一款「店到店」為主題的恐怖遊戲，想做出這個台灣特色的閾限空間感覺。
-
-其他網友則紛紛驚呼「超酷 突然全部打開是真的很恐怖」、「你別說我家樓下蝦皮剛開的時候還真有那味」、「噴出蟲子我真的不敢取貨了」、「我晚上不敢幫家人取貨 一定是因為玩了這遊戲害的」。由於遊戲中的配色激似現實生活的「蝦皮店到店」，也讓不少人形容遊戲根本是「蝦皮版後室」，更有人笑稱「蝦皮現在大概正在煩惱，這應該要請你放上LOGO打廣告，還是應該要請法務準備提告」。
-
-沒想到，竟意外釣出蝦皮小編留言回應，「有點意思但我老闆會想在裡面放廣告」，更逗趣模仿老闆可能有的想法，像是「鬼抓到後可以置入一則15秒廣告復活嗎？鬼的正面衣服可以加蝦皮Logo嗎？鬼追人的時候可以順便喊優惠資訊嗎？鬼的衣服可以改成橘色嗎比較有辨識度？鬼可以一手拿刀一手拿優惠券嗎？鬼的出場背景音樂可以穿插我們蝦皮的音樂嗎？」對此，開發者也回覆蝦皮小編「放… 都給放…」，同意其置入廣告在遊戲裡，笑翻一票網友。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb6%2F02%2Fbc%2F31%2Fb602bc31f3b9f0f0d37a5f79d8e3bdee.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F41%2Ffc%2F18%2F20%2F41fc18206bed4206b7c8f59bf8c105ea.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fda%2F43%2F06%2F2a%2Fda43062a4b9df5e2a25bd2cee1667967.webp&q=75"></div>
-
-標籤：廣告、遊戲、網友、小編、蝦皮、蝦皮店到店
 
 
 ---
@@ -586,19 +594,11 @@ CNN古巴特派記者歐普曼說：「我們現在位於古巴一處軍事設�
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPm1fQREbLXU%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FTMV3Kije9EI%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FGVczJf8IUKI%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FZrk-IM8_o0A%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0d%2F16%2F50%2F15%2F0d165015a7b5f8be0e8ed7069fc02556.webp&q=75"></div>
 
@@ -738,18 +738,10 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPm1fQREbLXU%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FTMV3Kije9EI%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116997.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FGVczJf8IUKI%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FZrk-IM8_o0A%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116613.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116621.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116995.jpg&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

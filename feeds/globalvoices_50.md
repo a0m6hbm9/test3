@@ -874,7 +874,7 @@ Tiktok 上的埃及用戶 @100._._6 也經常發布影片，一邊讚揚埃及�
 
 為了深入了解身為紀錄片工作者在尼泊爾所要面臨到的挑戰與喜悅，全球之聲對加德滿都電影工作者 Rajan Kathet 進行了採訪
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FScreenshot-2024-09-02-at-6.18.20-AM.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FScreenshot-2024-09-02-at-6.18.20-AM.png&q=75"></div>
 
 來自 TIDF YouTube 頻道 的 Rajan Kathet 紀錄片《巡冬沒有假期》截圖
 

@@ -1,3 +1,11 @@
+### SBS 晚間新聞 (2026 年 12 月 29 日)
+
+*2026-12-29 19:09*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【醫家等你Call】長者遇醫生要求購買禮品卡 十居其九遇上騙徒不可就範
 
 *2026-12-29 17:57*
@@ -387,11 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-22 14:43*
 
 新州 HSC 考試成績已放榜，今年哪些學校取得優異成績？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 澳洲網絡攻擊不斷 政府自身保安漏洞曾屢遭警告
-
-*2026-12-22 12:37*
-
-近期澳洲掀起一波嚴重網絡攻擊，大型企業與政府部門相繼中招，影響民生和關鍵服務。 #sbsaudiopodcast #sbscantonese #cantonese

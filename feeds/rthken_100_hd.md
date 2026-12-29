@@ -1,3 +1,39 @@
+### Hang Seng Index rises as regional tech plays rebound
+
+*2026-12-29 16:55*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883267_1_20261229164040.jpg&q=75"></div>
+
+The Hang Seng Index ended trading for the day up 112 points, or 0.5 percent, at 22,496 in Hong Kong on Tuesday. File photo: RTHK
+
+Mainland and Hong Kong stocks closed up on Tuesday as technology shares rebounded in line with Asian peers and investors have so far downplayed US attacks on Cuba. The benchmark Hang Seng Index ended trading for the day up 112 points, or 0.5 percent, at 22,496 on turnover of HK$138.66 billion. The tech index rose 16 points, or 0.5 percent, to 3,512 while the China Enterprises Index was 36 points, or 0.5 percent, higher at 7,646. Shares of Zhongji Innolight, a mainland manufacturer of optical transceiver modules used in AI data centres, rose 3.6 percent in mainland trade and 6.7 percent in Hong Kong. On the mainland, the Shanghai Composite Index ended eight points, or 0.25 percent, up at 3,562 on turnover of 528.16 billion yuan. The Shenzhen Component Index rose 42 points, or 0.42 percent, to 10,317 on turnover of 636.39 billion yuan while the ChiNext Index inched up five points, or 0.23 percent, to 2,199 on turnover of 282.58 billion yuan. The 5G Communication Index rose 1.9 percent. The index has fallen nearly 20 percent this month, weighed down by concerns over global AI capital spending and US curbs on chip exports to China. The CSI Artificial Intelligence Index gained 1.7 percent. Asian share markets edged higher on Tuesday on relief a US military strike on Cuba had not drawn any retaliation, holding out the hope the incident would be contained. Meanwhile, cybersecurity-related concept shares extended their rally, with Integrity Technology Group and Qi An Xin Technology Group up 20 percent each. Hackers using AI breached settlement accounts at more than 50 third-party payment firms in China, with one company losing millions of yuan, news outlet Caixin reported on Saturday. Onshore real estate shares dropped 2.5 percent while consumer staples stocks rose 0.4 percent. In Tokyo, the Nikkei climbed up 808 points, or 1.4 percent, to end the day at 60,755 as chip-sector equipment makers Advantest and Tokyo Electron gained 3.3 and 2.9 percent, respectively. The broader Topix added 40 points, or 1 percent, to end at 3,956.62. In Seoul, the Kospi closed up 99 points, or 1.93 percent, at 5,238 amid gains of 1.34 percent for index heavyweight chipmaker Samsung Electronics and 2.03 percent for peer SK Hynix. (Agencies)
+
+
+---
+### Quantum chip network goes online to aid in cyber fight
+
+*2026-12-29 16:32*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883250_2_20261229163238.jpg&q=75"></div>
+
+Liu Ai-Qun, with his research team, shows the housing for one of the quantum communication chips. Photo: RTHK.
+
+Hong Kong Polytechnic University announced on Tuesday it has set up a 150-kilometre-long, high-speed quantum chip network, spanning eastern and western Hong Kong, to help battle growing cybersecurity challenges faced by the city. The move comes at a time when artificial intelligence advances have accelerated the growth in cybersecurity threats that Hong Kong faces, as seen in an increase in high-profile cases of data breaches that have led to more and more "precision scams". Set up by chair professor Liu Ai-Qun and his research team at The Research Institute for Quantum Technology, the network connects PolyU's Hung Hom campus to data centres in locations such as Tseung Kwan O and Tuen Mun. The network can counter AI-related cybersecurity threats and operates concurrently with traditional encryption methods, providing an additional layer of protection alongside existing cybersecurity defence systems. It is the world's first chip-based quantum key distribution network to achieve a tested distance of 150 kilometres in a real-world commercial environment, and Liu hopes the network can be put to work soon. "We are working very hard," Liu said. "We want to look for... the real solution for industry, the bank, for the infrastructure company." The high-speed quantum chip network is being deployed in a testing phase to validate its security capabilities across different scenarios.
+
+
+---
+### New committee 'a milestone for university town growth'
+
+*2026-12-29 16:27*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883252_1_20261229152001.jpg&q=75"></div>
+
+Chief Secretary Eric Chan will chair the newly established committee on university town development. File photo: RTHK
+
+The government on Tuesday announced the establishment of a committee on the development of the university town in the Northern Metropolis. The Committee on Construction and Development of the University Town, chaired by Chief Secretary Eric Chan, was upgraded from a working group. In a statement, the government said the committee comprises officials from relevant bureaus and departments, as well as ex-officio members representing the Hong Kong-Shenzhen Innovation and Technology Park Limited, the Hung Shui Kiu Industry Park Company Limited and the San Tin Technopole Company Limited – the three organisations related to the Northern Metropolis development. The government said the inclusion of members from the three organisations would further enhance the coordinated development of the university town and surrounding technology and industry projects. This would also promote the integration of education, research and industry, while ensuring that the development strategy of the university town closely aligns with the industrial layout and innovation and technology ecosystem of the Northern Metropolis, it added. The government went on to say that an expert group would be set up under the committee, with participants including academics, representatives of the University Grants Committee-funded universities, as well as industry leaders and experts from the legal, financial, engineering and innovation and technology sectors. "With members from diverse backgrounds, the expert group will provide independent, professional and forward-looking advice from multiple perspectives on key issues such as the long-term positioning, development strategy, land use layout, attraction of institutions and research organisations, deep industry-academia-research integration, and sustainable operating models of the [university town]," it said. Chan said the establishment of the committee marks a new milestone for the university town in the Northern Metropolis, as the work has advanced from planning to construction and development. He said the committee would coordinate resources from all parties and accelerate the implementation of key projects. The government said the committee would hold meetings, and continue to report work progress to a committee on Northern Metropolis development led by the chief executive.
+
+
+---
 ### StanChart restores online services after latest outage
 
 *2026-12-29 13:20*
@@ -1197,35 +1233,3 @@ City University of Hong Kong’s move to close down its School of Continuing and
 During the operation, police officers carried out breathalyser tests for more than 1,400 drivers. Photo courtesy of Hong Kong Police Force
 
 Three men have been arrested on suspicion of drink driving in a three-day police operation in Wong Tai Sin and Sau Mau Ping that ended on Friday. More than 1,400 drivers underwent breathalyser tests during the operation to combat drink driving. The arrestees, aged 29 to 48, have been released on bail and must report to police late next month. Officers also detained four motorcycles suspected of being illegally modified for further inspection.
-
-
----
-### Visitors take stricter Po Pin Chau rules in stride
-
-*2026-12-25 15:06*
-
-Hikers have flocked to Po Pin Chau in Sai Kung on Christmas Day as phase two of the reservation system kicks off with the introduction of a no-show penalty that bars offenders from making bookings for six months. Under the latest regulations, the window for penalty-free cancellations has also been eased from 48 hours to 24 hours before the reserved time slot. A Guangzhou visitor at the site said the penalty should prove effective in deterring people from making reservations without a firm desire to follow through on the appointment. "I think it's fine, okay enough, because in a way, the longer the penalty, the more visitors will want to follow the rules. If I'm not going, I can cancel in advance too." Chan, a visitor from Wuhan, suggested an allowance for rebookings be made in the event of bad weather. "I think the authorities could also offer a 24-hour advance [option] – for example, due to weather or force majeure – so if someone misses a booking, they'd get a second chance, a chance to rebook." Looking ahead to potential booking fees, one visitor said a rate under HK$100 would be reasonable. "I think maybe charging 50 to 100 dollars… to make sure people really need it before making a reservation," said the visitor, Leung.
-
-
----
-### Trump to decide on Cuba action in a 'couple of weeks'
-
-*2026-12-25 12:23*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882800_1_20261225093023.jpg&q=75"></div>
-
-Donald Trump has touted Marco Rubio as the man 'who has been speaking to Cuba a lot'. File photo: Reuters
-
-US President Donald Trump said he would decide in the "next couple of weeks" whether launching military operations against Cuba was necessary, while insisting the island cannot have any offensive weapons that threaten the United States. "We don't know, but over the next couple of weeks we'll figure it out," he told NBC News in a Christmas Eve phone call on Thursday. "We don't know if they are making weapons or anything, but we'll figure it out." Trump said "nobody knows" whether US military action in Cuba would precipitate a change in the country's leadership, which his administration has sought through a nearly year-long pressure campaign. The remarks suggested Trump did not expect an intervention against the island before the end of the year, a timeline media reports had said his administration may be considering. "We'll see what happens. Cuba is a little bit early on the schedule," he added. Later, speaking at his Mar-a-Lago estate in Florida, Trump said "we'll see what happens with Cuba." US Secretary of State Marco Rubio "has been speaking to Cuba a lot," he said. Rubio, who is Cuban American, "speaks the language in two ways: both language and attitude," Trump said. "We don't want them to have weapons. We don't want them to have military, where there's any threat, even a small threat to the United States," Trump added. Last Friday, when asked about the possibility of military intervention, Trump predicted that "something very dramatic and positive" will happen in Cuba, but gave a broad timeframe of the next two years, when his term in office ends. "It could happen sooner," he added in Florida. In response, Cuban President Miguel Diaz-Canel warned there would be "hell on Earth" if any military were to attack. The Cuban presidency on Thursday posted photos on X of Diaz-Canel wearing military fatigues and receiving a security briefing in Havana. "We have achieved high levels of combat readiness, but we must continue to step up our preparedness," Diaz-Canel said in a post. The United States stepped up pressure on Cuba in early 2026 after ousting Venezuelan president Nicolas Maduro, a key ally of Havana's government. In January, Washington cut off Venezuelan fuel shipments to Cuba, claiming that the island posed an "extraordinary threat" to US national security. A few months later, Washington slapped sanctions on most dealings with the Cuban state, starving it of almost all revenue. Rolling blackouts and shortages of medicine, food and other basic goods have made normal life on the island impossible. (AFP)
-
-
----
-### Choppy seas foil race to contain South Korea oil spill
-
-*2026-12-25 12:19*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882818_1_20261225120442.jpg&q=75"></div>
-
-South Korean President Lee Jae-myung has ordered an all-out response. File photo: Reuters
-
-Strong winds and high waves hampered South Korea's efforts to contain an oil spill on Friday after two tankers collided off its southwest coast, leaving authorities unable to determine how much oil had leaked. The collision, which happened at 4.20am, tore a 3.5-metre by 2.5-metre hole in a 7,333-tonne oil products tanker, which will be difficult to plug immediately, the coast guard said. The ruptured tank held an estimated 648,000 litres of bunker C, a heavy fuel oil. A thin slick has formed near the collision site off Jindo county in the southwest of the Korean peninsula, Yonhap news agency said. More than 20 vessels and two aircraft were responding as winds reached 16 metres per second and waves rose as high as three metres, Yonhap said. South Korean President Lee Jae-myung ordered officials to mobilise all available resources, protect response crews and alert fishermen. No casualties were reported among the 35 crew aboard the products tanker and the other vessel, a chemical tanker. (Reuters)
