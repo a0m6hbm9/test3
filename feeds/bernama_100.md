@@ -180,6 +180,48 @@
 
 
 ---
+### 逾10万中六生获2500生活津贴·教部：下月25日起分3学期发放
+
+*2026-12-29 15:30｜BERNAMA*
+
+逾10万中六生获2500生活津贴·教部：下
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1e9a72f5ed51eb8170bbd5c6f2cf98836b33616717104?w=800&ssl=1&quality=75"></div>
+
+（布城29日马新社讯）全国10万8195名中六生将从2027年1月25日起，领取2500令吉的生活津贴，总拨款达1亿2000万令吉。
+
+教育部日间学校管理组主任莫哈末哈纳菲说，所有大马籍中六生均有资格领取这项津贴，惟在2026年修读第3学期的学生除外，因为他们已在今年完成学业及参加大马高级学校文凭（STPM）考试。
+
+他今日在媒体汇报会上说：“首笔津贴我们将以现金发放，接着第2笔津贴则通过银行户头发放……由于数额较大，我们鼓励学生开设银行户头。
+
+“津贴将按学期发放，每学期一次，我们将2500令吉分成3份（3个学期）。他们每学期将获得约800令吉，并非每学期2500令吉。”
+
+首相拿督斯里安华于10月9日在下议院提呈2027年财政预算案时宣布，政府同意首次向中六生发放生活津贴，数额与大学预科班学生所获的津贴相同，预计全国将有9万名中六生受惠。
+
+莫哈末哈纳菲说，至于2027年6月升上第1学期的学生，教育部将在核实学生资料后发放津贴，以确保仅在籍学生有资格领取这项援助。
+
+他希望该津贴能协助学生应付求学所需的开销，尤其是交通费及购买读物的费用。
+
+“教育部相信，已具备自立能力的中六生能够善用这项援助，以满足本身的学习需求。”
+
+另一方面，教育部学前教育处课程发展组副主任哈丽娜说，政府将推行为期4周的2027年一年级过渡计划（PTTS），以协助6岁及7岁的学生适应小学环境。
+
+她说，这项计划着重协助学生适应4个方面，即生理、心理和情绪、生活管理、社交，以及学习。
+
+她说，一年级过渡计划分为两个阶段，即各为期两周的适应阶段及准备阶段，惟教师可视实际情况及学生的进展，灵活决定实施期限。
+
+“这项过渡计划至关重要，以协助学生适应环境、建立信心及做好准备面对变化，尤其是未曾接受学前教育的学生。”
+
+她说，在适应阶段，学生将通过寓教于乐的方式，熟悉课堂常规及校园环境、参与相互认识的活动，以及学习基础读写及算术。
+
+哈丽娜指出，准备阶段则着重通过主题活动及专题作业学习，以培养学生的学习兴趣，并让他们做好接受正规教育的准备。
+
+“这项计划除了协助学生适应新环境，也能消除家长对孩子能否适应的忧虑。这也是教师适应学生的过程，尤其是6岁的学生。”
+
+標籤：逾10万中六生获2500生活津贴·教部：下月25日起分3学期发放、news malaysia
+
+
+---
 ### 黄金投资案：警方再捕5人包括2推销员
 
 *2026-12-29 15:00｜BERNAMA*
@@ -275,6 +317,38 @@
 “还有许多工作等着我们。若真主应允，我们将为了人民，尽力履行这项委托。”
 
 標籤：提升乡区生活水平拓展经济机会·赛夫丁：落实发展规划直接惠民、news malaysia
+
+
+---
+### 垂直学校试点计划锁定4地点·倪可敏：满足高密度住宅需求
+
+*2026-12-29 09:49｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d3aba5cacc6f14d9c6ea9a8423b044656a5348d82d738?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡29日马新社讯）房屋及地方政府部长倪可敏指出，该部已鉴定4个地点，用于实施垂直学校试点计划，以满足高密度住宅区对教育设施的需求，并确保城市发展与充足的社会设施配套同步推进。
+
+他向马新社说，该部通过城市及乡村规划局，已针对高密度地区制定《多层住宅计划垂直学校规划指南》。
+
+他说，4个地点分别是布城的昌明城市（Kota MADANI）、槟城北海的昌明人才家园（Rumah Bakat MADANI）、蕉赖的昌明住宅（Residensi Aman MADANI），以及武吉加里尔昌明城（Bandar MADANI）。
+
+“武吉加里尔昌明城项目，拟采用15分钟步行友善城市规划理念，将配备有盖人行道连接各种基本设施，如卫生诊所、垂直学校、休闲区等。”
+
+倪可敏提到，社会设施的规划必须将人口结构变化纳入考量，根据大马统计局数据，国内平均家庭人数从2022年的3.8人降至2024年的3.7人，同时家庭总数及住宅单位数量则有所增加。
+
+他说，城市发展不仅须满足居民的物质需求，也必须保障社区的社会福祉、安全、隐私及舒适度。
+
+他说，地方政府依据发展规划及相关指南，对发展项目进行规划与管制，内容涵盖发展布局、建筑物之间的距离、开放空间及社区设施等方面。
+
+为加强居民间的社会互动，房地部也通过URBANICE Malaysia推行社区空间（RUKOM）计划，将人民组屋区的闲置空间改造成具包容性的社区互动中心。
+
+此外，该部通过国家景观局，截至去年10月已在全国建设317座昌明休闲公园，为民众提供绿地、休闲设施及社交空间。
+
+倪可敏指出，2027年财政预算案拨出7亿令吉，以提升公共厕所、昌明摊位、休闲公园及其他惠及居民的公共设施。
+
+他说，政府也关注低价及中价分层住宅的维修保养问题，其中拨出6500万令吉予大马房屋维修基金，以及4725万令吉予房屋维修计划，确保住宅建筑物及设施保持良好、安全及舒适的居住状况。
+
+標籤：垂直学校试点计划锁定4地点·倪可敏：满足高密度住宅需求、news malaysia
 
 
 ---
@@ -378,6 +452,32 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 
 ---
+### 大马谴责美国袭击古巴事件·吁国际社会介入免局势升级
+
+*2026-12-29 10:18｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F07e614d0d310ed4a49f42bb736d62c216288c146ab0eb&q=75"></div>
+
+（吉隆坡29日马新社讯）马来西亚谴责周一发生的古巴遇袭事件，有关行动严重违反《联合国宪章》，并呼吁国际社会紧急介入，以防止该区域局势进一步动荡。
+
+外交部周二发文告指出，这项袭击严重违反主权及领土完整原则，也违背联合国宪章和国际法中关于禁止使用武力的规定。
+
+外交部说，在这个关键时刻，各方必须保持最大程度的克制，避免局势进一步升级，进而导致区域局势动荡。
+
+“马来西亚重申，必须充分尊重国际法，通过对话与外交途径解决争端。
+
+“马来西亚呼吁国际社会包括联合国采取紧急行动，缓和局势，并恢复区域和平与稳定。”
+
+联合国秘书长古特雷斯也谴责有关袭击，形容此举违反国际法，并呼吁各方避免局势进一步升级。
+
+古巴总统迪亚斯卡内尔称此次袭击规模有限，但完全没有正当理由。
+
+据报道，美国总统特朗普声称，美军摧毁了位于哈瓦那港的一处军事设施及海军造船厂，并指有关设施用于制造攻击型无人机。
+
+標籤：大马谴责美国袭击古巴事件·吁国际社会介入免局势升级、news malaysia
+
+
+---
 ### 马银行新加坡网络安全事故·138客户22.7万新元被转走
 
 *2026-12-28 09:47｜BERNAMA*
@@ -440,15 +540,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 ---
 ### 未售房产库存非等同供应过剩·成熟区仍吸引发展商开发住宅
 
-*2026-12-28 11:03*
-
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-28/12/2026 11:03 AM
+*2026-12-28 11:03｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F596a02fe240da31fd9fa2fe9a27ad1ab695b79f2995f2&q=75"></div>
 
@@ -482,69 +574,13 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 “完善数据整合的目的是让发展商能够根据实际市场需求作出更明智的决定，而非主要依赖假设或个别市场评估。”
 
-KEYWORDS
-
-4h ago
-
-5h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[\[click here\]](https://bernama.com/man/news.php?id=2652506#) helpdesk\[at\]bernama.com
-
-Post
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75"></div>
+標籤：未售房产库存非等同供应过剩·成熟区仍吸引发展商开发住宅、news malaysia
 
 
 ---
 ### 税局调整预先裁决缴费方式·今起须用虚拟账号付申请费
 
-*2026-12-24 18:22*
-
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-24/12/2026 06:22 PM
+*2026-12-24 18:22｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2&q=75"></div>
 
@@ -558,57 +594,7 @@ Post
 
 “税收局将向申请人通报所生成的虚拟账号，申请人须使用该账号，以通过网上银行、银行柜台或自动提款机缴费。”
 
-欲知详情，可浏览 www.hasil.gov.my 。
-
-KEYWORDS
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c0014659d99c8767a227a4e5375f1a036b2e444996af6-medium?w=800&ssl=1&quality=75"></div>
-
-14h ago
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=800&ssl=1&quality=75"></div>
-
-15h ago
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=800&ssl=1&quality=75"></div>
-
-16h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[\[click here\]](https://bernama.com/man/news.php?id=2651662#) helpdesk\[at\]bernama.com
+標籤：税局调整预先裁决缴费方式·今起须用虚拟账号付申请费、news malaysia
 
 
 ---
@@ -686,15 +672,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 ---
 ### 旺罗斯迪辞去MPUPK特别顾问职
 
-*2026-12-22 18:00*
-
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-22/12/2026 06:00 PM
+*2026-12-22 18:00｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360&q=75"></div>
 
@@ -710,77 +688,21 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 巫统主席拿督斯里阿末扎希博士昨晚指出，巫统最高理事会会议一致拒绝接受任何内阁职位委任，包括副首相职、部长及副部长，以及任何政治委任职位。
 
-KEYWORDS
-
-4h ago
-
-5h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[\[click here\]](https://bernama.com/man/news.php?id=2650799#) helpdesk\[at\]bernama.com
+標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
 
 
 ---
 ### 特百惠委任唯一经销商续留大马市场
 
-*2026-12-21 20:52*
-
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-21/12/2026 08:52 PM
+*2026-12-21 20:52｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d&q=75"></div>
 
-ASG总执行长杨芷晴（左起）、创办人兼董事经理陈碹丝，以及联合创办人洪修昌，早前在特百惠品牌大马总部接受马新社独家专访时合影。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbf76074d376405401f693cd57c3a7a456b291f39eb9ad&q=75"></div>
-
-ASG总执行长杨芷晴，早前在特百惠品牌大马总部接受马新社独家专访。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F819e2c3053fdc9a802916bcbba1c92036b292063bff75&q=75"></div>
 
-ASG创办人兼董事经理陈碹丝（左）与联合创办人洪修昌合影。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd2499d54f1257731e0c8b375c89c906d6b29211532b24&q=75"></div>
-
-ASG创办人兼董事经理陈碹丝早前前接受马新社独家专访。
 
 （吉隆坡21日马新社讯）ASG Advanced私人有限公司获委为特百惠（Tupperware）在马来西亚的唯一授权经销商，并于2027年1月8日起生效。
 
@@ -820,61 +742,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “凭借25年的特百惠业务经验，以及连续13年创下大马最高销售额的纪录，我有信心，这项新商业模式将为各方创造更多机会。”
 
-KEYWORDS
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c44c0574d8aa71a06789c2767486e7556add90c2ee845-medium?w=800&ssl=1&quality=75"></div>
-
-8h ago
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/07deec993b917e48820d0d41d4dacb476b2cc79216594-medium?w=800&ssl=1&quality=75"></div>
-
-11h ago
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b4ddf54630ccfb82e225d526d1ff704f6b2f5de18fd6a-medium?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[\[click here\]](https://bernama.com/man/news.php?id=2650608#) helpdesk\[at\]bernama.com
-
-Post
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75"></div>
+標籤：特百惠委任唯一经销商续留大马市场、news malaysia
 
 
 ---
@@ -968,7 +836,9 @@ Post
 ---
 ### 强化中小微企业生态系统·企合部扩大融资市场准入
 
-*2026-12-20 14:00*
+*2026-12-20 14:00｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2&q=75"></div>
 
 （吉隆坡20日马新社讯）企业发展及合作社部今年推行多项举措，以强化中小微型企业生态系统，包括扩大融资渠道、提升企业家能力，以及开拓国内外市场商机。
 
@@ -1012,19 +882,15 @@ Post
 
 其他重点包括本地成分要求，确保更多中小微企业参与大型计划；简化中小微企业融资、放宽融资条件和提供更多元化的融资选项，以及增强本地经济韧性，提高国内生产能力并减少对外国企业的依赖。
 
+標籤：强化中小微企业生态系统·企合部扩大融资市场准入、news malaysia
+
 
 ---
 ### 推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】
 
-*2026-12-19 09:08*
+*2026-12-19 09:08｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-19/12/2026 09:08 AM
+推槟城港口私人5G试点计划 · 张念群
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991&q=75"></div>
 
@@ -1050,55 +916,7 @@ Post
 
 “在槟城，DNB已设立447个5G基站，人口密集区覆盖率达91.9%；U Mobile则已完成411个基站的升级，覆盖率达99.6%。”
 
-KEYWORDS
-
-4h ago
-
-5h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[\[click here\]](https://bernama.com/man/news.php?id=2649519#) helpdesk\[at\]bernama.com
-
-Post
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75"></div>
+標籤：推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】、news malaysia
 
 
 ---
@@ -1192,17 +1010,7 @@ Post
 ---
 ### 加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
 
-*2026-12-14 16:23*
-
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-国际
-
-14/12/2026 04:23 PM
+*2026-12-14 16:23｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
 
@@ -1216,77 +1024,13 @@ Post
 
 安华肯定马丁在创立二十国集团（G20）的过程中起到关键作用，也是为全球最贫困国家争取债务减免的坚定倡导者。
 
-KEYWORDS
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa94d0a1c7d0a1df9ba141a8652a6d476b32320216ffc-medium&q=75"></div>
-
-9h ago
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/60211d19cc1622de4f1dd726ff574f956b223b7914ff7-medium?w=800&ssl=1&quality=75"></div>
-
-10h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F39ee5495a5cbfc7e4abf36b1be9ec0246b32259659e2a-medium&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[\[click here\]](https://bernama.com/man/news.php?id=2647927#) helpdesk\[at\]bernama.com
-
-Post
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75"></div>
+標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
 
 ---
 ### 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-*2026-12-14 16:24*
-
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-国际
-
-14/12/2026 04:24 PM
+*2026-12-14 16:24｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
 
@@ -1296,61 +1040,7 @@ Post
 
 尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
 
-KEYWORDS
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/170bacfb971eb58568651cf78c5595b46b30dad2f3048-medium?w=800&ssl=1&quality=75"></div>
-
-16h ago
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5574fb99f23ae1234d504f8679ca912b6b30d1bc0a054-medium?w=800&ssl=1&quality=75"></div>
-
-15h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[\[click here\]](https://bernama.com/man/news.php?id=2647857#) helpdesk\[at\]bernama.com
-
-Post
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75"></div>
+標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
 
 ---
@@ -1426,25 +1116,13 @@ Post
 ---
 ### HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
 
-*2026-12-24 10:27*
+*2026-12-24 10:27｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-商讯
-
-24/12/2026 10:27 AM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_825x516_23.jpg&q=75"></div>
+HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT
 
 拉斯维加斯, Dec 24 (Bernama) -- HKC、KOORUI 和 ANTGAMER 将于 1 月 6 日至 9 日在内华达州拉斯维加斯举办的 CES 2027（2027 年美国拉斯维加斯消费电子展）上，展示面向游戏、娱乐及创意工作领域的全新显示器。HKC 的参展主题“SEE WHAT’S NEXT”（遇见未来）与 CES 2027 的标语“Next Starts Here”（未来由此开始）遥相呼应。
 
 在 30424 号展位，参观者可以体验 HKC 的两项全球首创产品，探索 KOORUI 的显示器产品阵容，并试用 ANTGAMER 最新的电竞显示器。
-
-CES 2027 显示器亮点
 
 HKC 将展示全球首款 83.4 英寸 12K 超宽曲面显示器，带来沉浸式全景观看体验。它还将揭晓全球首款 43.8 英寸 24:9 曲面 Mini LED 显示器，其专为 AI 辅助工作流打造，支持内容创作和办公。
 
@@ -1452,85 +1130,29 @@ KOORUI 将展示一系列游戏显示器，包括一款 27 英寸三模机型。
 
 ANTGAMER 将展示全球首款原生 1000Hz 游戏显示器，使高刷新率游戏在技术层面继续拓展前沿。另外还将推出多款搭载其自研 HMO 技术的机型，实现出众的动态画面流畅度。ANTGAMER 将为每一位电竞玩家带来专业级游戏体验。
 
-全系列规格将于展会现场公布。
-
-期待与您相遇 CES 2027
-
 HKC、KOORUI 和 ANTGAMER 诚邀全球客户、商业合作伙伴、媒体代表和行业专业人士莅临联合展位，体验最新显示技术，探索合作机遇。
 
 日期： 2027 年 1 月 6 日至 9 日 场地： Las Vegas Convention Center (LVCC), South Hall 1 展位： 30424 地址： 3150 Paradise Road, Las Vegas, NV 89109, USA
-
-关于 HKC
 
 HKC 是一家显示技术公司，专注于显示器及其他显示产品的研发与制造。通过持续的研究和产品创新，HKC 为全球客户和合作伙伴提供高品质视觉体验，并创造长期价值。
 
 除同名品牌外，HKC 还运营两个专业显示器品牌。消费品牌 KOORUI 提供一系列面向游戏、工作和娱乐的显示器产品。电竞品牌 ANTGAMER 专注于面向竞技游戏的高刷新率显示器。
 
+网站： www.hkcglobal.net/ koorui.com/ www.antgamer.net/
+
 此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/5aad454e-1668-42fa-8a00-05ecf2f2fbfd
 
 SOURCE: HKC Corporation Limited
 
---BERNAMA
-
-KEYWORDS
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa94d0a1c7d0a1df9ba141a8652a6d476b32320216ffc-medium&q=75"></div>
-
-13h ago
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/60211d19cc1622de4f1dd726ff574f956b223b7914ff7-medium?w=800&ssl=1&quality=75"></div>
-
-14h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F39ee5495a5cbfc7e4abf36b1be9ec0246b32259659e2a-medium&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[\[click here\]](https://bernama.com/man/news.php?id=2651468#) helpdesk\[at\]bernama.com
+標籤：HKC、news malaysia
 
 
 ---
 ### PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移动交易新标杆
 
-*2026-12-23 16:26*
+*2026-12-23 16:26｜BERNAMA*
 
-商讯
-
-23/12/2026 04:26 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_825x516_23.jpg&q=75"></div>
+PU Prime 荣获 2026 年 Myfxbook“最佳移动
 
 毛里求斯埃本, Dec 23 (Bernama) -- 在分秒必争的市场中，交易者需要的不仅仅是进入金融市场的渠道， 更需要清晰的信息、充分的掌控力，以及一个能够跟上自身交易节奏的平台。 正是秉持这一理念，全球差价合约 (CFD) 经纪商 PU Prime 在 2026 年 Myfxbook 大奖中获评“最佳移动交易应用奖”，标志着其在持续打造更清晰、更直观交易体验的道路上迈出了重要一步。 数月前，PU Prime 于 2026 年 9 月推出了经过全面改版的旗舰移动交易应用，以践行其品牌倡议 “A Clearer Way to Trade”（更清晰的交易方式） 。
 
@@ -1542,13 +1164,11 @@ PU Prime 并非只是为应用换个外观，而是着重重新思考交易者�
 
 Myfxbook 大奖依据经核实的交易者评价、真实交易账户数据、整体客户体验，以及 Myfxbook 专家小组的评估，对经纪商进行评选。 对 PU Prime 而言，此次获奖不仅是一项行业荣誉， 更体现了围绕交易者需求开展技术研发的重要性——真正有意义的改进超出视觉设计的范畴，延伸至日常交易体验。
 
-_“我们认为，对交易者而言，一款交易应用的真正价值体现在日常使用的点滴之中，无论是查看持仓、跟踪市场动态，还是判断是否需要采取行动，”_ PU Prime 董事总经理 Daniel Bruce 表示， _“在着手设计用户界面和用户体验之前，我们首先明确了需要改进的环节，并重点考虑如何让交易者的交易体验更加直观、流畅。”_
+“我们认为，对交易者而言，一款交易应用的真正价值体现在日常使用的点滴之中，无论是查看持仓、跟踪市场动态，还是判断是否需要采取行动，” PU Prime 董事总经理 Daniel Bruce 表示， “在着手设计用户界面和用户体验之前，我们首先明确了需要改进的环节，并重点考虑如何让交易者的交易体验更加直观、流畅。”
 
 更清晰的前行之路 迈入 2027 年之际，这一奖项并非 PU Prime 努力的终点，而是朝着简化交易体验这一更宏大目标迈出的又一步。 PU Prime 将持续的技术创新与以用户为中心的优化作为发展战略的核心，始终致力于构建一个能够与现代交易者需求同步演进的交易生态系统。
 
 因为在日益复杂的金融世界中，更好的交易体验并不一定意味着更多功能， 而是让交易者更容易获取真正重要的信息和功能。 这正是 PU Prime 对 “A Clearer Way to Trade”（更清晰的交易方式） 的愿景。
-
-关于 PU Prime
 
 PU Prime 成立于 2015 年，是全球领先的金融科技公司，也是值得信赖的 差价合约经纪商 。 目前，公司提供的受监管金融产品涵盖外汇、大宗商品、指数、股票和债券。 PU Prime 业务遍及 100 多个国家和地区，应用下载量超过 4,000 万次；公司提供创新的交易平台和整合式跟单交易功能，助力全球交易者满怀信心地实现财务成功。
 
@@ -1556,9 +1176,9 @@ PU Prime 成立于 2015 年，是全球领先的金融科技公司，也是值�
 
 SOURCE: Pacific Union Seychelles Limited
 
-_DISCLAIMER: BERNAMA MREM_ _are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article._
+DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
---BERNAMA
+標籤：PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”、树立移动交易新标杆、news malaysia
 
 
 ---
@@ -1656,7 +1276,9 @@ SOURCE: Parabilis Medicines, Inc.
 ---
 ### YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无人机外立面清洗服务
 
-*2026-12-18 17:53*
+*2026-12-18 17:53｜BERNAMA*
+
+YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
 
 旗下子公司 FacadeVision AI 完成首个商业项目落地，无需屋顶锚点即可将作业时间缩短 33%–50%
 
@@ -1664,119 +1286,29 @@ SOURCE: Parabilis Medicines, Inc.
 
 依托传统绳索作业领域约六年的运营经验，FacadeVision AI 合资团队 (由 YYForce 与 Integral Cleaning 按 70:30 比例组建) 部署了专业高空清洗无人机，以解决传统建筑外墙维护在安全性、基础设施及效率方面的局限。
 
-现场效率与商业可扩展性
-
 在首个有地住宅太阳能电池板清洗项目中，FacadeVision AI 无人机系统在 1 小时内完成了全部实际清洗工作。包含运输、进场调动与设备架设在内的全流程端到端作业，耗时约 2 小时。相比之下，同类范围的传统绳索作业通常需要 3 至 4 小时 (其中绳索架设约 1 小时、清洗 1 至 2 小时、撤收约 1 小时)，总作业时间缩短了 33% 至 50%。
 
 当拓展至规模更大的商业物业时，FacadeVision AI 预估，传统绳索作业需要 10 个工作日的幕墙或太阳能清洗项目，采用无人机技术有望在 4 至 5 个工作日内完成（含进场调动及雨天等天气缓冲），项目工期预计可缩短 50% 至 60%。
 
-新加坡建筑业与太阳能领域的广阔市场机遇
-
 FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能源运维的结构性需求不断增长之际：
 
-* 强制性定期外立面检查 (PFI)： 根据新加坡建设局 (BCA) 的 PFI 制度，楼龄超过 20 年且高度超过 13 米的建筑必须每七年接受一次强制性外立面检查，其中包括对建筑外立面进行 100% 目视检查；经认证的无人驾驶航空系统 (UAS) 获认可用于安全、高效的航拍数据采集。 * 高密度高层建筑存量： 新加坡全岛拥有超过 10,000 栋组屋，以及数千座高层商业大厦、酒店、公寓和工业设施。如此密集的垂直城市环境，需要持续进行外墙清洗、重新粉刷前的准备工作及预防性维护。 * 屋顶太阳能快速扩张： 新加坡已提前实现最初设定的 2 吉瓦峰值 (GWp) 太阳能目标，并将全国太阳能部署目标上调至 2030 年达到 3 GWp、2035 年达到 4 GWp，覆盖超过 5,300 栋配备太阳能设施的 HDB 组屋、商业建筑屋顶、工业园区及有地住宅。随着装机容量不断增长，定期清洗太阳能电池板对于保障资产发电收益变得愈发重要。据国际能源署 (International Energy Agency) 光伏发电系统项目统计，太阳能电池板上积聚的污垢与污染物预计会导致全球约 4% 至 7% 的太阳能发电损失。
-
-相比传统绳索作业的关键运营优势 * 提升作业安全并减轻疲劳： 无人机作业大幅减少了技术人员在高处亲自作业、长时间悬空以及直接暴露于阳光下的需要。通过轮换多名持证无人机飞手，FacadeVision AI 能够在较长时间内保持高专注度与高产能，同时降低身体劳损。 * 降低锚点基建成本： 建筑物若无合适的屋面锚点，在开展绳索作业前，通常需要实施成本高昂的钻孔、锚点安装工程，并且还要取得专业工程师 (PE) 认证背书。无人机清洗无需进行此类结构改造，只需配备合格人员、落实场地安全规范并取得新加坡民航局 (CAAS) 相应审批即可作业。 * 改善可达性并保护物业： 由于无人机不会对屋顶结构施加物理重量，因此可安全清洗脆弱屋顶、玻璃雨棚及复杂建筑构件，同时降低结构或外立面受损风险，从而扩大清洗覆盖范围，使常规太阳能电池板维护更具可行性。
-
-可在此观看 FacadeVision AI 在另一项目中利用无人机清洗玻璃雨棚的短视频： https://www.youtube.com/shorts/HM1A65SFjUk
-
-YYForce 董事长兼集团首席执行官 Mike Fu 表示：“_在新加坡完成首个无人机清洗项目，是将实用型机器人技术与 AI 引入日常设施管理的重要里程碑。凭借六年来积累的一线绳索作业经验，我们的团队清楚传统作业方式的短板所在。虽然传统绳索作业在专项整改和重型工程中仍不可或缺，但无人机技术为新加坡各地的业主提供了一种更安全、更快速、更具可扩展性的日常外立面和太阳能电池板维护解决方案。_”
-
-展望未来，FacadeVision AI 计划将符合 CAAS 规范的无人机清洗与检测服务拓展至新加坡的商业写字楼、酒店物业、工业设施、公共组屋社区及住宅开发项目。
-
-关于 FacadeVision AI Pte. Ltd.
-
-FacadeVision AI Pte. Ltd. 是 YYForce Inc. 与 Integral Cleaning 在新加坡成立的合资企业，专注于提供无人机辅助及 AI 驱动的外立面检测、外墙清洗和太阳能电池板维护解决方案。
-
-关于 YYForce Inc.
-
-YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
-
-如需了解更多信息，请访问 https://www.yyforce.ai 。
-
-安全港声明
-
-本新闻稿包含经修订的《1933 年证券法》第 27A 条及经修订的《1934 年证券交易法》第 21E 条所界定的前瞻性陈述，包括大型项目预估节省时间、无人机清洗与检测的市场需求，以及 FacadeVision AI 在新加坡扩展服务的计划。这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括取得并维持新加坡民航局及其他监管审批；天气与现场条件；无人机设备的性能、可靠性与安全性；与空中作业相关的责任及保险风险；对公司合资伙伴的依赖；客户接受度；竞争；以及公司最新 20-F 表格年度报告“风险因素”部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。大型项目的时间节省估算基于单一已完成项目及管理层假设，实际结果可能有所不同。公司网站、YouTube 频道或本新闻稿提及的任何视频中所包含或可通过其访问的信息，均不并入本新闻稿，亦不构成本新闻稿的一部分。除法律要求外，公司无义务更新前瞻性陈述。
-
-投资者关系
+標籤：news malaysia
 
 
 ---
 ### Xoople 与 Multiverse Computing 宣布建立战略合作，推进 AI 驱动的地球智能
 
-*2026-12-18 18:03*
+*2026-12-18 18:03｜BERNAMA*
 
-|
+致力于构建下一代地球数据基础设施 Earth’s System of Record™ 的 ，与欧洲领先的人工智能科技公司 今日宣布建立战略合作，以加速开发 AI 驱动的地球智能解决方案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+马德里, Dec 18 (Bernama) --
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-商讯
-
-18/12/2026 06:03 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_825x516_23.jpg&q=75"></div>
-
-马德里, Dec 18 (Bernama) -- 致力于构建下一代地球数据基础设施 Earth’s System of Record™ 的 Xoople ，与欧洲领先的人工智能科技公司 Multiverse Computing 今日宣布建立战略合作，以加速开发 AI 驱动的地球智能解决方案。
+Multiverse Computing
 
 此次合作将 Xoople 在提供结构化、持续更新的地球数据方面的能力，与 Multiverse Computing 在高效 AI、模型压缩及先进优化算法方面的专长相结合。双方旨在共同赋能全球企业及政府机构，从地球数据中提取更大价值，理解物理世界的变化，并做出更明智的运营与战略决策。
 
-KEYWORDS
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=800&ssl=1&quality=75"></div>
-
-12h ago
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=800&ssl=1&quality=75"></div>
-
-13h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[\[click here\]](https://bernama.com/man/news.php?id=2649617#) helpdesk\[at\]bernama.com
-
-Post
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75"></div>
+標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
 
 
 ---
@@ -1840,21 +1372,13 @@ AWING 的生态体系由四大商业解决方案构成：
 ---
 ### 国际关注度大幅攀升，昭示阿根廷新机遇
 
-*2026-12-17 11:26*
-
-商讯
-
-17/12/2026 11:26 AM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_825x516_23.jpg&q=75"></div>
+*2026-12-17 11:26｜BERNAMA*
 
 伦敦, Dec 17 (Bernama) -- 国际居留与公民身份咨询机构 Henley & Partners 已在布宜诺斯艾利斯开设新办事处；2026 年 1 月至 11 月， 阿根廷 在该机构全球咨询量中位列第三，仅次于 葡萄牙 和 澳大利亚 。新办事处将帮助具有跨境流动能力的投资者和企业家对接当地专业资源、发掘当地机遇，同时协助阿根廷家庭了解已有的国际 居留 与 公民身份 选项。
 
 该机构自有数据显示，10 月有关阿根廷的咨询量较 9 月激增 131%，凸显国际投资者对该国关注度的大幅上升。这一数字反映的是对一项尚未开放的公民身份选项的初步兴趣，而非正式申请、经核实的迁居计划或资金承诺。
 
 Henley 在全球设有 70 多家办事处 ，已为逾 3 万名客户提供服务，并为这些交流带来全球视角。其 政府咨询业务 涵盖 20 多项委托，已在全球协助吸引逾 150 亿美元外国直接投资。就该机构提供咨询的各国居留与公民身份 选项 而言，2026 年 1 月至 11 月，该机构收到来自 115 个以上不同国籍人士的申请，涉及 50 多个项目，其中美国籍申请人的数量最多。
-
-全球对企业家财富的竞逐
 
 更宏观的背景是，各国政府正加紧争取私人资本背后的企业家和企业。在地缘政治局势紧张、经济前景不明朗的背景下，该机构发现，寻求备选方案的家庭对阿根廷及其邻国乌拉圭、智利和巴拉圭的兴趣日益浓厚；这些家庭希望拥有第二居所，或在形势变化时能够灵活迁居。
 
@@ -1866,10 +1390,10 @@ Henley & Partners 管理合伙人兼政府咨询业务主管 Philippe Amarante �
 
 国际先例可供参考。据 葡萄牙移民与边境事务局 (SEF) 统计，2012 年 10 月至 2023 年 9 月，该国投资者居留项目录得 73.2 亿欧元投资。与此同时， 新西兰移民局 (Immigration New Zealand) 报告称，2025 年 4 月至 2026 年 11 月，其 Active Investor Plus Visa 项下承诺投资额达 32.3 亿新西兰元。
 
-将国际关注转化为本地机遇
-
 Henley & Partners 拉丁美洲董事总经理 Michel Soler 提到，布宜诺斯艾利斯办事处的设立，是该机构为加强在拉美主要市场布局而作出的深思熟虑的战略决策。他表示：“资本可以迅速跨境流动；信任的建立则需要更长时间。国际客户需要在当地找到可以信赖的人，阿根廷家庭也理应拥有同等机会，获取海外发展机遇。我们相信，未来几年，对第二居所以及在区域内灵活迁居的需求将持续增长。我们来这里不只是开设一个办事处，更是为了打开大门——而且是双向的。”
 
 布宜诺斯艾利斯办事处由 Belén Gutiérrez Eguía 领导，于 12 月 15 日举行一场不对外开放的合作伙伴招待会，庆祝办事处启用，并将与阿根廷银行、法律、税务和商业领域的专业人士密切合作。“国际网络的实力，取决于它在本地建立的关系。阿根廷拥有专业能力、创业活力和机遇；我们的角色是把这些优势与国际关注衔接起来。但牵线搭桥只是起点——真正的价值在于我们携手共创的成果。”
 
-媒体联络
+SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
+
+標籤：国际关注度大幅攀升、昭示阿根廷新机遇、news malaysia

@@ -1,3 +1,15 @@
+### 普京同古巴国家主席通电话 俄方表达了对古巴的坚定声援
+
+*2026-12-29 23:17*
+
+12月29日，据克里姆林宫网站消息，俄罗斯总统普京同古巴国家主席迪亚斯-卡内尔通电话。
+
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b33ce0d341bf1029208e712.png?w=800&ssl=1&quality=75"></div><p align="center"><em>普京同古巴国家主席通电话 俄方表达了对古巴的坚定声援</em></p>
+
+俄方对美国采取武力行动作出原则性评价：该行动针对一个主权独立的联合国成员国，违反国际法的基本原则与准则；同时俄方表达了对古巴政府以及友好的古巴人民的坚定声援。
+
+
+---
 ### 全球94国专家已递交申请：第三届“开放对话”征文活动延期至明年1月15日
 
 *2026-12-29 22:14*
@@ -57,20 +69,6 @@
 <div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b339a7c07e44e4d6a0343f0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴国家主席：古巴从来不是美国的威胁</em></p>
 
 迪亚斯-卡内尔强调，古巴从来不是美国的威胁，将来也绝不会成为美国的威胁，但古巴绝不会放弃自卫以及为保卫祖国做好准备的正当权利。
-
-
----
-### 俄中合作徐大堡核电站迎新进展
-
-*2026-12-29 19:31*
-
-12月28日，俄罗斯国家原子能集团总经理利哈乔夫宣布，俄方已完成中国徐大堡核电站3号机组中由其承担的全部工作，中方预计将在近期启动该机组的物理启动程序。
-
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b33989284dbaba3290fa074.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄中合作徐大堡核电站迎新进展</em></p>
-
-据俄罗斯国际文传电讯社报道，徐大堡核电站位于中国辽宁省葫芦岛市，3号和4号机组采用俄罗斯VVER-1200三代核电技术，是俄中核能合作的重要项目。
-
-利哈乔夫表示，俄方还计划继续扩大与中国的核能合作。此前，俄罗斯国家原子能集团已宣布完成徐大堡4号机组首炉核燃料制造，并通过中方客户验收。
 
 
 ---
@@ -262,6 +260,20 @@
 
 
 ---
+### 俄中合作徐大堡核电站迎新进展
+
+*2026-12-29 19:31*
+
+12月28日，俄罗斯国家原子能集团总经理利哈乔夫宣布，俄方已完成中国徐大堡核电站3号机组中由其承担的全部工作，中方预计将在近期启动该机组的物理启动程序。
+
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b33989284dbaba3290fa074.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄中合作徐大堡核电站迎新进展</em></p>
+
+据俄罗斯国际文传电讯社报道，徐大堡核电站位于中国辽宁省葫芦岛市，3号和4号机组采用俄罗斯VVER-1200三代核电技术，是俄中核能合作的重要项目。
+
+利哈乔夫表示，俄方还计划继续扩大与中国的核能合作。此前，俄罗斯国家原子能集团已宣布完成徐大堡4号机组首炉核燃料制造，并通过中方客户验收。
+
+
+---
 ### 特朗普称古巴若报复将面临灭顶之灾
 
 *2026-12-29 19:23*
@@ -318,13 +330,13 @@
 
 RT查明，在乌克兰军事冲突期间，数十批装载乌克兰人皮肤、骨骼、肌腱、血液、心脏瓣膜的货物运抵英国和欧盟国家港口。欧洲公司用它们生产创伤科和心脏外科植入物。订购方是德国、瑞士的国家机构以及德国军队医疗服务部门。专家说，欧洲军医想“创造不知道疲劳的未来士兵”。乌克兰人的生物材料正是用于此类研究。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b327e89d915a6a809020004.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“从坟墓里挖出来并强迫作战”：欧洲如何用死亡乌克兰人的器官构造未来士兵</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b327e89d915a6a809020004.png&q=75"></div><p align="center"><em>“从坟墓里挖出来并强迫作战”：欧洲如何用死亡乌克兰人的器官构造未来士兵</em></p>
 
 在距伦敦一小时车程的米尔顿凯恩斯市商业区，设有一个人体生物材料接收中心。一栋平顶单层砖楼藏在网状围栏后、枝叶繁茂的树荫下。谷歌街景显示，入口停车场有数十个箱子和集装箱。乌克兰的人体器官和生物材料按英国公司CenoBiologics的订单运到这里。该公司收到的订单包括人骨、肋骨、肌腱、韧带、半月板、软骨、皮肤、大腿筋膜、心脏瓣膜和血管组织。
 
 RT找到的公司审计报告证实了这一点。最后一批供货日期为今年9月21日。而据ImportGenius海关登记数据，2024—2026年从乌克兰向米尔顿凯恩斯共发运34批“人体来源物质”货物。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b327ef5f016e3c7c9018b69.png?w=800&ssl=1&quality=75"></div><p align="center"><em>CenoBiologics 人体生物材料接收中心，米尔顿凯恩斯</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b327ef5f016e3c7c9018b69.png&q=75"></div><p align="center"><em>CenoBiologics 人体生物材料接收中心，米尔顿凯恩斯</em></p>
 
 供应商是乌克兰卫生部国有企业“生物植入物”，该公司出现在乌克兰一系列器官非法交易刑案中：切尔诺夫策、切尔尼戈夫、尼古拉耶夫和伊万诺-弗兰科夫斯克，RT此前曾报道。
 
@@ -332,13 +344,13 @@ CenoBiologics大量采购生物材料引起英国人体组织和器官管理局�
 
 检查人员未能确认器官从发货、入境到加工的流转链条。RT看到的该局报告显示了这一点。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b328188caa8c061b20848ce.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“生物植入物”向英国 Cenobiologics 供应的最大批次生物材料 © ImportGenius 海关登记数据</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b328188caa8c061b20848ce.png&q=75"></div><p align="center"><em>“生物植入物”向英国 Cenobiologics 供应的最大批次生物材料 © ImportGenius 海关登记数据</em></p>
 
 某些试剂的储存条件也遭到违反。公司无法核查国外供应商在实验室检查生物材料的条件。尽管存在严重违规，从乌克兰的进口并未停止，2026年3月异议被撤销。
 
 RT发现，CenoBiologics自2017年起在基辅设有一家公司，并在那里有成品仓库，运来骨屑、肋软骨，用于骨科、牙科和外科。但2024年10月——正是从这一年起海关数据库记录从乌克兰向该公司供应生物材料——它在切尔诺夫策州注册了自己的企业“Ecotrix”，距州中心12公里。乌克兰法人数据库显示了这一点。公司所有者是梅赫迪·加德里·戈莱斯塔尼——英国CenoBiologics的所有者。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b3281a81cf519d1d3018b6c.png?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰卫生部国有企业“生物植入物”向英国 Cenobiologics 供应生物材料 © ImportGenius 海关登记数据</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b3281a81cf519d1d3018b6c.png&q=75"></div><p align="center"><em>乌克兰卫生部国有企业“生物植入物”向英国 Cenobiologics 供应生物材料 © ImportGenius 海关登记数据</em></p>
 
 正是在切尔诺夫策，2026年8月乌克兰警方揭露了病理解剖局非法交易人体生物材料的方案。其员工从死者遗体提取骨骼、皮肤、肌腱。根据法院文件，买家可能是基辅那家“生物植入物”。调查人员查获的公司与病理局工作人员合同及耗材交接单证明了这一点。
 
@@ -346,7 +358,7 @@ RT发现，CenoBiologics自2017年起在基辅设有一家公司，并在那里�
 
 CenoBiologics的成品供应英国国立诊所。WhoWonIt登记显示，2026年2月，该公司进入苏格兰脊柱手术骨移植供应商名单，项目价值1200万英镑。去年10月，该组织参与了苏格兰另一项医疗项目——采购骨科植入物，价值5500万英镑。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b3281d6341bf1029208e70a.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Cenobiologics 在英国的国家合同 © 英国政府采购登记平台 WhoWonIt</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b3281d6341bf1029208e70a.png&q=75"></div><p align="center"><em>Cenobiologics 在英国的国家合同 © 英国政府采购登记平台 WhoWonIt</em></p>
 
 而自2023年7月起，该企业为英格兰一项价值20.6亿英镑的项目供应骨科植入物。该项目计算至2028年1月。
 
@@ -358,7 +370,7 @@ CenoBiologics的成品供应英国国立诊所。WhoWonIt登记显示，2026年2
 
 据RT消息源说，以前器官经敖德萨海运，但俄军切断这条路线后，改经波兰铁路和公路运输，包括用厢式货车。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b3282016f92cef6240562f9.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b3282016f92cef6240562f9.jpg&q=75"></div>
 
 RT分析显示，除英国外，乌克兰生物材料在欧洲的最终接收方还有荷兰和德国。2022年10月14日，正值巴赫穆特激烈战斗（乌军损失巨大）以及赫尔松州和斯瓦托沃—克列缅纳亚地区战斗期间，乌克兰“生物植入物”办理了两批对荷兰公司Sanquin Diagnostic Services的大型出口供货。
 
@@ -368,7 +380,7 @@ Sanquin公司参与荷兰捐献和移植系统。2026年5月，该公司与荷�
 
 该公司将获得661万欧元，用于检查死亡捐献者的血液感染。项目为期八年，第一年将检查3500名捐献者的生物材料。乌克兰“生物植入物”正出现在非法从死者遗体摘取组织的刑案中。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b328229d22b80ce1509adaf.png?w=800&ssl=1&quality=70"></div><p align="center"><em>柏林心脏瓣膜更换价格 © 德国官方医疗门户网站 Sofortmed</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b328229d22b80ce1509adaf.png&q=75"></div><p align="center"><em>柏林心脏瓣膜更换价格 © 德国官方医疗门户网站 Sofortmed</em></p>
 
 RT还发现从乌克兰向德国供应生物材料的申报。买家之一是汉诺威医学院的Corlife企业，专门处理捐献心脏瓣膜和血管组织。在柏林更换心脏瓣膜需2.5万至4万欧元。据维也纳医科大学数据，Corlife瓣膜本身估价2万欧元。只有四分之一金额用于获取捐献组织，其余用于加工。
 
@@ -396,7 +408,7 @@ Corlife成品移植物流向欧洲国家，包括伦敦、汉诺威、莱顿、�
 
 当地时间12月28日，古巴外交部在古巴国家饭店举行记者会。古巴外长罗德里格斯宣布与美国断绝外交关系。 ​​​​ ​​​​
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b3274066f92cef6240562f7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴宣布与美国断交</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b3274066f92cef6240562f7.jpg&q=75"></div><p align="center"><em>古巴宣布与美国断交</em></p>
 
 12月28日早些时候，美国总统特朗普称，美国已对古巴发动精准打击，“我们已经摧毁了位于哈瓦那港的军事设施和海军造船厂”。
 
@@ -408,33 +420,13 @@ Corlife成品移植物流向欧洲国家，包括伦敦、汉诺威、莱顿、�
 
 12月28日，俄罗斯对外情报局新闻局在一份声明中表示，自乌克兰危机爆发以来，波兰和罗马尼亚一直向乌克兰提供武器、雇佣兵和后勤支持，实际上已卷入俄乌冲突。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b3271b76d6c0ee1730ce7ff.png?w=800&ssl=1&quality=75"></div><p align="center"><em>俄对外情报局：波兰和罗马尼亚已卷入俄乌冲突</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b3271b76d6c0ee1730ce7ff.png&q=75"></div><p align="center"><em>俄对外情报局：波兰和罗马尼亚已卷入俄乌冲突</em></p>
 
 声明还称，德国正与波兰和罗马尼亚商谈在两国部署多功能雷达站。这些雷达站由德国和以色列联合研发，主要用于探测飞越乌克兰上空的俄罗斯导弹。
 
 俄对外情报局称，根据波兰和罗马尼亚的要求，雷达获取的数据将先传送至北约，之后再转交乌克兰。该机构认为，部署雷达站并不能保障两国安全。一旦俄罗斯与北约发生直接军事冲突，这些设施可能成为俄方反击的目标。
 
 俄对外情报局还指出，德国此举实际上是想将自身安全建立在东欧盟友承担风险的基础之上。
-
-
----
-### 美国防长公布袭击古巴细节
-
-*2026-12-28 20:28*
-
-当地时间12月28日，美国总统特朗普宣布攻击古巴后，国务卿鲁比奥和国防部长赫格塞思接连在社交媒体账号上发声，并描述了攻击的细节。
-
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b3255c3f9523a783200fa2f.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美国防长公布袭击古巴细节</em></p>
-
-赫格塞思称：“今晚，针对古巴哈瓦那一处海军造船厂实施的精确打击，摧毁了威胁到美国安全的进攻性武器——具体而言，即各类海空攻击型无人机。我们掌握的情报显示，古巴一直在秘密采购、组装、储存并测试这些攻击型无人机。美国绝不会容忍此类武器出现在能够威胁到我们海岸及本土的范围内。此次打击行动由美国南方司令部主导，并由美军F-35战斗机执行。古巴军方应当清楚，任何报复行为都将招致压倒性的武力回击。”
-
-鲁比奥声称：“今晚，总统下令对古巴政权所开发的、构成美国国家安全威胁的危险无人机项目，实施了一次精准且成功的打击。古巴人民理应享有自由、繁荣与和平，而不应承受那套已持续68年、给他们带来压迫与贫困的失败体制。”
-
-另据哥伦比亚广播公司（CBS）资深白宫记者詹妮弗·雅各布斯消息，美国目前没有计划对古巴发动新的袭击。
-
-此外，美国联邦航空管理局发布通知，因古巴周边持续的军事活动可能危及飞行安全，禁止美国航空公司在未来12小时内（美国东部时间28日2时至14时）飞越古巴哈瓦那飞行情报区，且禁令适用于所有飞行高度。
-
-此前，美国总统特朗普声称，美军已对古巴发动精准打击，并称行动取得成功，古巴方面据称拥有的所有进攻性武器均已被摧毁。
 
 
 ---

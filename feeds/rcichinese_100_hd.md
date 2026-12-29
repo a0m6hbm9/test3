@@ -252,7 +252,7 @@
 
 *2026-12-26 13:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Ffete-canada-vancouver-24295.JPG&q=75"></div><p align="center"><em>身著愛國海盜裝扮的男子舉著加拿大國旗，一手喝著摩森加拿大（Molson Canadian）啤酒。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/fete-canada-vancouver-24295.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>身著愛國海盜裝扮的男子舉著加拿大國旗，一手喝著摩森加拿大（Molson Canadian）啤酒。</em></p>
 
 2026年獲加拿大人記住的名字之中，有人成就輝煌，也有人悻悻然離場。 照片：La Presse canadienne / Darryl Duck
 
@@ -520,7 +520,7 @@
 
 *2024-12-27 18:29*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Ffete-canada-vancouver-24295.JPG&q=75"></div><p align="center"><em>身著愛國海盜裝扮的男子舉著加拿大國旗，一手喝著摩森加拿大</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/fete-canada-vancouver-24295.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>身著愛國海盜裝扮的男子舉著加拿大國旗，一手喝著摩森加拿大</em></p>
 
 2026年加拿大大事回顧 照片：La Presse canadienne / Darryl Duck
 

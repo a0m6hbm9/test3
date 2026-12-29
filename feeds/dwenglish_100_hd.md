@@ -1,3 +1,13 @@
+### Spain's King Felipe asks conservative leader Feijoo to form government
+
+*2026-12-29 15:07*
+
+Spain's conservative opposition leader, Alberto Nunez Feijoo, is set to become the country's next prime minister after the far-right Vox party pledged its support for him.
+
+標籤：News
+
+
+---
 ### An 11-year-old takes Mongolia's highest Buddhist throne
 
 *2026-12-29 14:14*
@@ -112,7 +122,7 @@ Donald Trump's airstrikes on Cuba have drawn international condemnation and thre
 
 *2026-12-28 15:25*
 
-​​​​​​​The 75th edition of the Four Hills Tournament is the first to feature women competing parallel to the men. The prize money they are being offered is a fraction of what the men stand to earn.
+​​​​​​​The 75th edition of the Four Hills Tournament is the first to feature women competing parallel to the men, but their prize money is a fraction of what the men can earn.
 
 標籤：Sports
 
@@ -183,16 +193,6 @@ Rescue workers are still searching for survivors after the building collapse in 
 *2026-12-28 08:42*
 
 The US strike on a Havana naval yard has met with almost universal condemnation. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.
-
-標籤：News
-
-
----
-### Germany news: Arms exports hit record high in 2026
-
-*2026-12-28 07:41*
-
-Preliminary government data suggests 2026 saw a massive 55% increase on the previous record for arms exports. Meanwhile, an apartment collapse in Leverkusen has turned deadly.
 
 標籤：News
 

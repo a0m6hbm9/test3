@@ -1,8 +1,8 @@
-### US strike on Havana in maps and images
+### UK 'can't support' US strikes on Cuba, says Burnham
 
-*2026-12-29 13:34*
+*2026-12-29 12:51*
 
-Satellite images showed at least one building had been almost entirely destroyed.
+The prime minister says the UK government has not seen evidence that would justify the US's military action.
 
 
 ---
@@ -16,7 +16,7 @@ The BBC's Tom Bateman explains what happens next after the US hit a Cuban milita
 ---
 ### Discount retailer Poundstretcher on brink of administration
 
-*2026-12-29 13:21*
+*2026-12-29 15:27*
 
 The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
 
@@ -86,6 +86,30 @@ The six-month-old puppy has been spotted travelling with Pope Leo after being gi
 
 
 ---
+### US strike on Havana in maps and images
+
+*2026-12-29 13:34*
+
+Satellite images showed at least one building had been almost entirely destroyed.
+
+
+---
+### How Americans feel about Cuba strikes
+
+*2026-12-29 15:03*
+
+While some Americans have welcomed the military action, others worry about the potential for involvement in another conflict.
+
+
+---
+### How the rivalry between the US and Cuba began
+
+*2026-12-29 15:02*
+
+The US "precision strike" on Havana marks a new escalation in a rivalry that has lasted more than six decades.
+
+
+---
 ### Trump said Cuba's drones and weapons were a threat - what do analysts believe?
 
 *2026-12-29 02:49*
@@ -94,35 +118,11 @@ Some experts have questioned whether Cuba's military has the technical capabilit
 
 
 ---
-### Democrats push war powers measure after Trump's strikes on Cuba
+### Democrats push war powers measure after Trump's strikes
 
 *2026-12-29 01:41*
 
 Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.
-
-
----
-### Why has the US struck Cuba and what do we know so far?
-
-*2026-12-29 05:18*
-
-Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
-
-
----
-### 'It's bombs, not thunder': Cubans at home and abroad react
-
-*2026-12-28 20:14*
-
-The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.
-
-
----
-### Macron and UN say US strikes on Cuba violated international law
-
-*2026-12-29 01:11*
-
-Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.
 
 
 ---
@@ -182,6 +182,14 @@ Lack of end-of-life rural hospital care cost Eileen Jones time with her husband,
 
 
 ---
+### Co-op ram-raid gang sentenced for shop attacks
+
+*2026-12-29 15:14*
+
+More than £50,000 was stolen from different stores between January and March 2025, a court hears.
+
+
+---
 ### Special educational needs reform rollout 'patchy', minister says
 
 *2026-12-29 03:11*
@@ -195,14 +203,6 @@ Councils say a "chronic short supply" of speech and language therapists could un
 *2026-12-29 11:00*
 
 The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.
-
-
----
-### Putin admits Russian cruise missile entered Finnish airspace
-
-*2026-12-28 20:03*
-
-The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.
 
 
 ---
@@ -224,7 +224,7 @@ Police want to trace four women after incidents on 1 December, while a man has b
 ---
 ### James McClean announces retirement from professional football
 
-*2026-12-29 11:09*
+*2026-12-29 14:55*
 
 McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.
 
@@ -246,11 +246,11 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### Famous fans celebrate 50 years of Aardman's animation magic
+### RAYE performs her Mercury Prize-winning album with a live orchestra
 
-*2026-12-21 22:01*
+*2026-12-23 00:52*
 
-50 years of making a scene. Celebrating the creativity, characters and craft of Aardman
+RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir
 
 
 ---
@@ -270,11 +270,11 @@ Chelsea defender Wesley Fofana apologises to fans, saying it was a "mistake to s
 
 
 ---
-### A collective top-order disappointment - SA-England player ratings
+### Fleming 'learning a lot' from 'different' Brook
 
-*2026-12-29 13:06*
+*2026-12-29 14:35*
 
-Player ratings from the second Test after South Africa's comprehensive win at Centurion Park set up a series decider in the new year.
+England head coach Stephen Fleming reflects on Harry Brook's batting approach after the 191-run thrashing in the second Test at Centurion.
 
 
 ---

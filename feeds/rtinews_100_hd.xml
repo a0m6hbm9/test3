@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id><![CDATA[https://www.rti.org.tw/newslist?uid=3&cid=1]]></id>
   <title>中央廣播電臺 Rti（國家對外廣播）</title>
-  <updated>2026-12-29T22:42:51+08:00</updated>
+  <updated>2026-12-29T23:07:04+08:00</updated>
   <author>
     <name>中央廣播電臺 Rti（國家對外廣播）</name>
   </author>
@@ -10,6 +10,46 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.rti.org.tw.ico</icon>
   <subtitle>中央廣播電臺 Rti（國家對外廣播） 自動轉載 ─ 授權：版權屬中央廣播電臺及公眾</subtitle>
+  <entry>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060417]]></id>
+    <title>支持統一 北賽新總理上任承諾「社會和平時代」</title>
+    <updated>2026-12-29T23:07:04+08:00</updated>
+    <author>
+      <name>余思瑩</name>
+    </author>
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 一個支持賽普勒斯統一的政府，今天(29日)在僅獲土耳其承認的北賽普勒斯土耳其共和國(Turkish Republic...
+</p>
+<p>一個支持賽普勒斯統一的政府，今天(29日)在僅獲土耳其承認的北賽普勒斯土耳其共和國(Turkish Republic of Northern Cyprus, TRNC，北賽)正式上任。新總理英吉爾里(Sila Usar Incirli)承諾，將加速在這座分裂的島嶼上增建新的過境點。
+</p>
+<p>這是7年多來當地首度由支持統一的陣營執政。此前，同樣支持統一的艾爾赫曼(Tufan Erhurman)，已於一年多前當選總統。
+</p>
+<p>英吉爾里正式就任總理。此前，她所屬的中左派政黨「共和土耳其黨」(Republican Turkish Party, CTP)在本月初的國會選舉中，贏得了50個席次中的25席。由於距離絕對多數僅差一席，她與中左翼的社會民主黨(Social Democracy Party, TDP)議員結成了聯盟。
+</p>
+<p>在正式的交接儀式上，英吉爾里承諾，將開啟一個新的「社會和平時代」。前任總理于斯泰爾(Unal Ustel)人在國外，並未出席儀式。
+</p>
+<p>她說：「土耳其裔賽普勒斯女性擁有獨特的特質，我深感榮幸能代表她們的精神，不僅是代表所有的土裔賽普勒斯女性，也代表這片土地上的每一位居民。」
+</p>
+<p>她稍早承諾，將加速建設連接北賽與賽普勒斯共和國(Republic of Cyprus)的過境點。賽普勒斯共和國控制著主要由希臘裔賽普勒斯人居住的島嶼南部，簡稱「南賽」。
+</p>
+<p>本月稍早，在與聯合國秘書長古特瑞斯(Antonio Guterres)會談時，艾爾赫曼與南賽總統克里斯托多里底斯(Nikos Christodoulides)達成共識，同意在現有的9個過境點之外，增設新的過境點。
+</p>
+<p>賽普勒斯自1974年起陷入分裂。當時，雅典當局策劃了一場政變，試圖推動賽普勒斯與希臘合併，土耳其隨即出兵入侵，佔領了該島北部三分之一的區域。
+</p>
+<p>如今，賽普勒斯島上存在著兩個政治實體，僅獲安卡拉承認的「北賽普勒斯土耳其共和國」，以及身為歐洲聯盟(European Union, EU)成員的「賽普勒斯共和國」。
+</p>
+<p>在此次選舉前，北賽自2019年5月以來一直由中右翼聯合政府執政，這些政府支持安卡拉維持兩個獨立國家現狀的立場。
+</p>
+<p>雙方之間的正式和平談判在2017年破裂，但本月的選舉為展開新一輪談判帶來了新的希望。
+</p>]]></content>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1060417"/>
+    <summary>[Rti央廣新聞]  一個支持賽普勒斯統一的政府，今天(29日)在僅獲土耳其承認的北賽普勒斯土耳其共和國(Turkish Republic...</summary>
+    <category term="Rti"/>
+    <category term="中央廣播電臺"/>
+    <category term="Radio Taiwan International"/>
+    <category term="央廣"/>
+    <category term="中央電台"/>
+    <published>2026-12-29T23:07:04+08:00</published>
+  </entry>
   <entry>
     <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060415]]></id>
     <title>趨勢科技：連假資安風險升高 企業預防性下架服務成選項</title>
@@ -91,30 +131,6 @@
     <category term="央廣"/>
     <category term="中央電台"/>
     <published>2026-12-29T22:37:36+08:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060412]]></id>
-    <title>MyData爆資安事件 在野質疑數發部延遲公布要求徹查</title>
-    <updated>2026-12-29T22:33:17+08:00</updated>
-    <author>
-      <name>陳怡君</name>
-    </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 針對MyData系統爆出資安事件，數位發展部今天(29日)表示，45萬8986戶的戶籍資料可能遭不當下載或讀取。...
-</p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ced2b7f1-6511-48e1-9dd8-216a588864ad.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>數發部指出，MyData系統服務在12月16日出現異常，超過45萬筆戶籍資料可能遭不當下載或讀取。資料照。</em>
-</p>
-<p>針對MyData系統爆出資安事件，數位發展部今天(29日)表示，45萬8986戶的戶籍資料可能遭不當下載或讀取。民眾黨立法院黨團晚間表示，數發部延遲13天才向社會公布此事，也要求數發部長林宜敬解釋。 國民黨立法院黨團書記長許宇甄則質疑，數發部身為國家資通安全主管機關，螺絲究竟鬆到什麼程度，豈是一句道歉就能交代。 數發部今天指出，駭客利用人工智慧(AI)工具，繞過個人化資料自主運用(MyData)身分驗證程式，透過內政部戶籍資料庫與MyData系統的程式介面(API)，取得戶籍及國民身分證資料，共45萬8986戶的戶籍資料可能遭不當下載或讀取，30日上午10時起，MyData網站上會公告查詢網址，供民眾確認是否受到影響。 民眾黨立法院黨團總召陳清龍晚間透過新聞稿表示，數發部身負全國資安重任，自家平台卻被駭客破門而入，林宜敬守護人民個資漏洞百出，實在相當諷刺。 陳清龍說，數發部早在16日就知道出事，卻拖到29日才向社會公布，這13天民眾完全蒙在鼓裡。戶籍、身分證資料一旦落入詐騙集團手中，後果誰要負責，難道數發部一句道歉就想矇混過去。 對於數發部將公告網址供民眾確認是否受影響，陳清龍認為是離譜作法，也要求林宜敬應該出來解釋清楚。 此外，許宇甄指出，戶籍資料大規模外流，不僅可能助長詐騙犯罪，更可能衍生國家安全風險。行政院必須徹查駭客身分、攻擊動機、資料流向，以及有無境外敵對勢力或國家級駭客組織介入，並追究相關行政疏失。
-</p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1060412"/>
-    <summary>[Rti央廣新聞]  針對MyData系統爆出資安事件，數位發展部今天(29日)表示，45萬8986戶的戶籍資料可能遭不當下載或讀取。...</summary>
-    <category term="Rti"/>
-    <category term="中央廣播電臺"/>
-    <category term="Radio Taiwan International"/>
-    <category term="央廣"/>
-    <category term="中央電台"/>
-    <published>2026-12-29T22:33:17+08:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060406]]></id>

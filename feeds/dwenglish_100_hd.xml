@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-29T14:14:00+00:00</updated>
+  <updated>2026-12-29T15:07:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf</id>
+    <title>Spain's King Felipe asks conservative leader Feijoo to form government</title>
+    <updated>2026-12-29T15:07:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Spain's conservative opposition leader, Alberto Nunez Feijoo, is set to become the country's next prime minister after the far-right Vox party pledged its support for him.
+</p>]]></content>
+    <link href="https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Spain's conservative opposition leader, Alberto Nunez Feijoo, is set to become the country's next prime minister after the far-right Vox party pledged its support for him.</summary>
+    <category term="News"/>
+    <published>2026-12-29T15:07:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543?maca=en-rss-en-all-1573-rdf</id>
     <title>An 11-year-old takes Mongolia's highest Buddhist throne</title>
@@ -135,10 +146,10 @@
     <id>https://www.dw.com/en/women-finally-compete-at-four-hills-ski-jumping-tournament/a-80308229?maca=en-rss-en-all-1573-rdf</id>
     <title>Women finally compete at Four Hills ski jumping tournament</title>
     <updated>2026-12-28T15:25:00+00:00</updated>
-    <content type="html"><![CDATA[<p>​​​​​​​The 75th edition of the Four Hills Tournament is the first to feature women competing parallel to the men. The prize money they are being offered is a fraction of what the men stand to earn.
+    <content type="html"><![CDATA[<p>​​​​​​​The 75th edition of the Four Hills Tournament is the first to feature women competing parallel to the men, but their prize money is a fraction of what the men can earn.
 </p>]]></content>
     <link href="https://www.dw.com/en/women-finally-compete-at-four-hills-ski-jumping-tournament/a-80308229?maca=en-rss-en-all-1573-rdf"/>
-    <summary>​​​​​​​The 75th edition of the Four Hills Tournament is the first to feature women competing parallel to the men. The prize money they are being offered is a fraction of what the men stand to earn.</summary>
+    <summary>​​​​​​​The 75th edition of the Four Hills Tournament is the first to feature women competing parallel to the men, but their prize money is a fraction of what the men can earn.</summary>
     <category term="Sports"/>
     <published>2026-12-28T15:25:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary>The US strike on a Havana naval yard has met with almost universal condemnation. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.</summary>
     <category term="News"/>
     <published>2026-12-28T08:42:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/germany-news-arms-exports-hit-record-high-in-2026/live-80302889?maca=en-rss-en-all-1573-rdf</id>
-    <title>Germany news: Arms exports hit record high in 2026</title>
-    <updated>2026-12-28T07:41:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Preliminary government data suggests 2026 saw a massive 55% increase on the previous record for arms exports. Meanwhile, an apartment collapse in Leverkusen has turned deadly.
-</p>]]></content>
-    <link href="https://www.dw.com/en/germany-news-arms-exports-hit-record-high-in-2026/live-80302889?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Preliminary government data suggests 2026 saw a massive 55% increase on the previous record for arms exports. Meanwhile, an apartment collapse in Leverkusen has turned deadly.</summary>
-    <category term="News"/>
-    <published>2026-12-28T07:41:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf</id>

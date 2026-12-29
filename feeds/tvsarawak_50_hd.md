@@ -118,37 +118,11 @@
 
 
 ---
-### Abang Johari mahu keperluan pembangunan Muara Tuang dikenal pasti
-
-*2026-12-28 14:45｜Ahmad Burhanuddin*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222926.559.png&q=75"></div>
-
-KOTA SAMARAHAN, 28 Dis: Ahli Dewan Undangan Negeri (ADUN) Muara Tuang, Dr Dayang Nurfizawati Abang Abdul Karim diminta mengemukakan senarai keperluan pembangunan di kawasan itu untuk diteliti dan diberi perhatian oleh Kerajaan Sarawak.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, Kerajaan Sarawak bersedia meneliti setiap keperluan yang dikenal pasti bagi memastikan kemudahan asas dan infrastruktur diperlukan penduduk dapat disediakan secara berperingkat.
-
-“Bagi Muara Tuang, perkara itu terpulang kepada wakil rakyat baharu. Beliau mengetahui perkara yang masih kurang di kawasannya. Senaraikan sahaja dan kita akan mengaturnya,” katanya.
-
-Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
-
-Menurut Abang Johari, antara keutamaan pembangunan yang boleh diberi perhatian termasuk menaik taraf jalan raya, membina dewan dan menyediakan kemudahan infrastruktur lain yang diperlukan penduduk.
-
-Katanya, Kerajaan Sarawak mempunyai peruntukan bagi melaksanakan projek pembangunan dan akan terus meningkatkan jumlah peruntukan berkenaan dari tahun ke tahun mengikut keperluan.
-
-“Kerajaan kita sememangnya mempunyai peruntukan dan kita akan meningkatkannya dari tahun ke tahun secara berperingkat,” ujarnya.
-
-Dalam pada itu, Abang Johari turut menyentuh latar belakang profesional Dr Dayang Nurfizawati atau lebih dikenali sebagai Dr Fifi yang mempunyai pengalaman dalam industri minyak dan gas antarabangsa.
-
-Beliau berharap pengalaman dan kepakaran yang dimiliki wakil rakyat berkenaan dapat dimanfaatkan untuk membawa pembangunan dan meningkatkan kesejahteraan masyarakat di kawasan Muara Tuang.-TVS
-
-
----
 ### Ahmad Zahid bukan lagi TPM, ditawar Menteri di Jabatan Perdana Menteri- Anwar
 
 *2026-12-29 03:07｜更新：2026-12-29 04:46｜Azib Zikry Abdul Halim*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-29T110711.545.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-29T110711.545.png?w=1200&ssl=1&quality=75"></div>
 
 IPOH, 29 Dis: Perdana Menteri, Datuk Seri Anwar Ibrahim mengesahkan, Presiden UMNO, Datuk Seri Dr Ahmad Zahid Hamidi tidak lagi memegang jawatan Timbalan Perdana Menteri.
 
@@ -228,7 +202,7 @@ JPJ Sarawak akan meneruskan rondaan, pemantauan dan aktiviti penguatkuasaan sepa
 
 *2026-12-29 02:56｜更新：2026-12-29 05:45｜Azib Zikry Abdul Halim*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-29T105241.222.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-29T105241.222.png?w=1200&ssl=1&quality=75"></div>
 
 IPOH, 31 Dis: Enam menteri daripada Barisan Nasional (BN) diberi tempoh hingga 31 Disember ini untuk memuktamadkan keputusan sama ada mahu kekal atau menamatkan khidmat dalam Kabinet Kerajaan Persekutuan.
 
@@ -245,6 +219,32 @@ Sementara itu, rombakan kecil Kabinet yang diumumkan oleh Anwar harii menyaksika
 Portfolio berkenaan akan disandang oleh Ahli Parlimen Sibuti, Datuk Lukanisman Awang Sauni.
 
 Anwar juga mengumumkan pelantikan Ahli Parlimen Labuan, Datuk Dr Suhaili Abdul Rahman sebagai Timbalan Menteri di Jabatan Perdana Menteri (Wilayah Persekutuan) dan Datuk Lo Su Fui sebagai Timbalan Menteri Luar. – TVS
+
+
+---
+### Rombakan Kabinet: Fadillah kekal TPM tunggal
+
+*2026-12-29 03:18｜更新：2026-12-29 04:34｜Azib Zikry Abdul Halim*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/07/Watermark-2026-07-06T111204.481.jpg?w=1200&ssl=1&quality=75"></div>
+
+IPOH, 29 Dis: Datuk Amar Fadillah Yusof kekal sebagai satu-satunya Timbalan Perdana Menteri selepas Perdana Menteri, Datuk Seri Anwar Ibrahim mengumumkan rombakan kecil Kabinet hari ini.
+
+Anwar berkata cadangan untuk tidak lagi mempunyai dua Timbalan Perdana Menteri itu dibuat selepas mengambil kira keadaan politik semasa serta keperluan mengelakkan ketegangan berpanjangan.
+
+“Saya telah persembahkan kepada Tuanku semalam, sekarang hanya ada satu Timbalan Perdana Menteri iaitu Datuk Amar Fadillah Yusof. Tuanku perkenan pandangan saya bahawa tidak perlu lagi dua Timbalan Perdana Menteri,” katanya pada sidang media berhubung rombakan Kabinet di Jabatan Pendidikan Negeri Perak, hari ini.
+
+Sementara itu, mengulas kedudukan Datuk Seri Ahmad Zahid Hamidi, Anwar berkata, Presiden UMNO itu tidak lagi memegang jawatan Timbalan Perdana Menteri, sebaliknya dipelawa menyertai semula Kabinet sebagai Menteri di Jabatan Perdana Menteri.
+
+Anwar berkata, tawaran itu dibuat bagi meredakan ketegangan politik serta mengekalkan hubungan baik antara parti dalam Kerajaan Perpaduan.
+
+“Jika bersetuju, beliau terpaksa mengangkat sumpah baharu kerana beliau sudah meletakkan jawatan (Timbalan Perdana Menteri) dan peletakan jawatan itu diterima.
+
+“Ini diterima sejak dua minggu yang lalu, yang sudah saya persembahkan kepada Tuanku Yang di-Pertuan Agong, Sultan Ibraim. Jadi, jika beliau (Ahmad Zahid) bersetuju, beliau hanya akan menjadi Menteri di JPM dengan tugas-tugas khas yang akan ditentukan oleh Perdana Menteri,” katanya.
+
+Mengulas lanjut, Anwar berkata, walaupun kerajaan mempunyai sokongan mencukupi di Parlimen, beliau tetap mengutamakan keharmonian dan persefahaman antara parti yang membentuk kerajaan.
+
+“Kita mahu keadaan tenang dan nampak ada persefahaman memulihkan keadaan begitu kukuh,” katanya. – TVS
 
 
 ---
@@ -388,32 +388,6 @@ Anwar juga mengumumkan pelantikan Ahli Parlimen Labuan, Datuk Dr Suhaili Abdul R
 
 
 ---
-### Rombakan Kabinet: Fadillah kekal TPM tunggal
-
-*2026-12-29 03:18｜更新：2026-12-29 04:34｜Azib Zikry Abdul Halim*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2FWatermark-2026-07-06T111204.481.jpg&q=75"></div>
-
-IPOH, 29 Dis: Datuk Amar Fadillah Yusof kekal sebagai satu-satunya Timbalan Perdana Menteri selepas Perdana Menteri, Datuk Seri Anwar Ibrahim mengumumkan rombakan kecil Kabinet hari ini.
-
-Anwar berkata cadangan untuk tidak lagi mempunyai dua Timbalan Perdana Menteri itu dibuat selepas mengambil kira keadaan politik semasa serta keperluan mengelakkan ketegangan berpanjangan.
-
-“Saya telah persembahkan kepada Tuanku semalam, sekarang hanya ada satu Timbalan Perdana Menteri iaitu Datuk Amar Fadillah Yusof. Tuanku perkenan pandangan saya bahawa tidak perlu lagi dua Timbalan Perdana Menteri,” katanya pada sidang media berhubung rombakan Kabinet di Jabatan Pendidikan Negeri Perak, hari ini.
-
-Sementara itu, mengulas kedudukan Datuk Seri Ahmad Zahid Hamidi, Anwar berkata, Presiden UMNO itu tidak lagi memegang jawatan Timbalan Perdana Menteri, sebaliknya dipelawa menyertai semula Kabinet sebagai Menteri di Jabatan Perdana Menteri.
-
-Anwar berkata, tawaran itu dibuat bagi meredakan ketegangan politik serta mengekalkan hubungan baik antara parti dalam Kerajaan Perpaduan.
-
-“Jika bersetuju, beliau terpaksa mengangkat sumpah baharu kerana beliau sudah meletakkan jawatan (Timbalan Perdana Menteri) dan peletakan jawatan itu diterima.
-
-“Ini diterima sejak dua minggu yang lalu, yang sudah saya persembahkan kepada Tuanku Yang di-Pertuan Agong, Sultan Ibraim. Jadi, jika beliau (Ahmad Zahid) bersetuju, beliau hanya akan menjadi Menteri di JPM dengan tugas-tugas khas yang akan ditentukan oleh Perdana Menteri,” katanya.
-
-Mengulas lanjut, Anwar berkata, walaupun kerajaan mempunyai sokongan mencukupi di Parlimen, beliau tetap mengutamakan keharmonian dan persefahaman antara parti yang membentuk kerajaan.
-
-“Kita mahu keadaan tenang dan nampak ada persefahaman memulihkan keadaan begitu kukuh,” katanya. – TVS
-
-
----
 ### 厄尔尼诺逼近峰值 全球天灾风险加剧
 
 *2026-12-29 08:10｜Siaw Yan*
@@ -456,7 +430,7 @@ Mengulas lanjut, Anwar berkata, walaupun kerajaan mempunyai sokongan mencukupi d
 
 *2026-12-29 08:06｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-65-4.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-65-4.png?w=1200&ssl=1&quality=75"></div>
 
 （布城29日讯）全国共有10万8195名中六学生将从2027年1月25日起，陆续获得总额2500令吉的生活津贴，涉及拨款达1亿2000万令吉。
 
@@ -496,7 +470,7 @@ Mengulas lanjut, Anwar berkata, walaupun kerajaan mempunyai sokongan mencukupi d
 
 *2026-12-29 07:37｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FWATERMARK-TVS-DO-NOT-DELETE-2026-11-15T152210.118.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/WATERMARK-TVS-DO-NOT-DELETE-2026-11-15T152210.118.jpg?w=1200&ssl=1&quality=75"></div>
 
 （怡保29日讯）首相拿督斯里安华今日宣布联邦内阁小幅改组，原任副首相拿督阿玛法迪拉尤索夫继续留任，成为我国目前唯一副首相。
 
@@ -516,7 +490,7 @@ Mengulas lanjut, Anwar berkata, walaupun kerajaan mempunyai sokongan mencukupi d
 
 *2026-12-29 07:33｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-29T114033.975.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-29T114033.975.png?w=1200&ssl=1&quality=75"></div>
 
 （怡保29日讯）首相拿督斯里安华宣布，目前仍在任的6名国阵部长暂时维持原职，但必须在12月31日之前明确表态是否继续留任，否则将被视为自动放弃部长职位。
 
@@ -534,7 +508,7 @@ Mengulas lanjut, Anwar berkata, walaupun kerajaan mempunyai sokongan mencukupi d
 
 *2026-12-29 07:28｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T210334.953.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T210334.953.png?w=1200&ssl=1&quality=75"></div>
 
 （怡保29日讯）首相拿督斯里安华感谢沙巴和砂拉越盟党，在有人企图动摇政局时，依然选择与团结政府并肩同行。
 

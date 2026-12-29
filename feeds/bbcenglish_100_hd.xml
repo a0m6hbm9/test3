@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T14:27:41+00:00</updated>
+  <updated>2026-12-29T15:27:43+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,14 +11,14 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckg55yr1yv29o</id>
-    <title>US strike on Havana in maps and images</title>
-    <updated>2026-12-29T13:34:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Satellite images showed at least one building had been almost entirely destroyed.
+    <id>https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o</id>
+    <title>UK 'can't support' US strikes on Cuba, says Burnham</title>
+    <updated>2026-12-29T12:51:37+00:00</updated>
+    <content type="html"><![CDATA[<p>The prime minister says the UK government has not seen evidence that would justify the US's military action.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckg55yr1yv29o"/>
-    <summary>Satellite images showed at least one building had been almost entirely destroyed.</summary>
-    <published>2026-12-29T13:34:52+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o"/>
+    <summary>The prime minister says the UK government has not seen evidence that would justify the US's military action.</summary>
+    <published>2026-12-29T12:51:37+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/c6n88rgk1e30o</id>
@@ -33,12 +33,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq999y8ezkxxo</id>
     <title>Discount retailer Poundstretcher on brink of administration</title>
-    <updated>2026-12-29T13:21:02+00:00</updated>
+    <updated>2026-12-29T15:27:43+00:00</updated>
     <content type="html"><![CDATA[<p>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cq999y8ezkxxo"/>
     <summary>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.</summary>
-    <published>2026-12-29T13:21:02+00:00</published>
+    <published>2026-12-29T15:27:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c64gg5nzdd15o</id>
@@ -121,6 +121,36 @@
     <published>2026-12-29T11:19:52+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckg55yr1yv29o</id>
+    <title>US strike on Havana in maps and images</title>
+    <updated>2026-12-29T13:34:52+00:00</updated>
+    <content type="html"><![CDATA[<p>Satellite images showed at least one building had been almost entirely destroyed.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckg55yr1yv29o"/>
+    <summary>Satellite images showed at least one building had been almost entirely destroyed.</summary>
+    <published>2026-12-29T13:34:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwj33e3vxmglo</id>
+    <title>How Americans feel about Cuba strikes</title>
+    <updated>2026-12-29T15:03:20+00:00</updated>
+    <content type="html"><![CDATA[<p>While some Americans have welcomed the military action, others worry about the potential for involvement in another conflict.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwj33e3vxmglo"/>
+    <summary>While some Americans have welcomed the military action, others worry about the potential for involvement in another conflict.</summary>
+    <published>2026-12-29T15:03:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o</id>
+    <title>How the rivalry between the US and Cuba began</title>
+    <updated>2026-12-29T15:02:48+00:00</updated>
+    <content type="html"><![CDATA[<p>The US "precision strike" on Havana marks a new escalation in a rivalry that has lasted more than six decades.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o"/>
+    <summary>The US "precision strike" on Havana marks a new escalation in a rivalry that has lasted more than six decades.</summary>
+    <published>2026-12-29T15:02:48+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6d99q3lgje4o</id>
     <title>Trump said Cuba's drones and weapons were a threat - what do analysts believe?</title>
     <updated>2026-12-29T02:49:28+00:00</updated>
@@ -132,43 +162,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwe99ne5gngdo</id>
-    <title>Democrats push war powers measure after Trump's strikes on Cuba</title>
+    <title>Democrats push war powers measure after Trump's strikes</title>
     <updated>2026-12-29T01:41:10+00:00</updated>
     <content type="html"><![CDATA[<p>Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cwe99ne5gngdo"/>
     <summary>Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.</summary>
     <published>2026-12-29T01:41:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo</id>
-    <title>Why has the US struck Cuba and what do we know so far?</title>
-    <updated>2026-12-29T05:18:53+00:00</updated>
-    <content type="html"><![CDATA[<p>Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"/>
-    <summary>Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.</summary>
-    <published>2026-12-29T05:18:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o</id>
-    <title>'It's bombs, not thunder': Cubans at home and abroad react</title>
-    <updated>2026-12-28T20:14:24+00:00</updated>
-    <content type="html"><![CDATA[<p>The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o"/>
-    <summary>The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.</summary>
-    <published>2026-12-28T20:14:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o</id>
-    <title>Macron and UN say US strikes on Cuba violated international law</title>
-    <updated>2026-12-29T01:11:43+00:00</updated>
-    <content type="html"><![CDATA[<p>Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o"/>
-    <summary>Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.</summary>
-    <published>2026-12-29T01:11:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3vg2d0d59pwo</id>
@@ -241,6 +241,16 @@
     <published>2026-12-29T07:10:25+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o</id>
+    <title>Co-op ram-raid gang sentenced for shop attacks</title>
+    <updated>2026-12-29T15:14:44+00:00</updated>
+    <content type="html"><![CDATA[<p>More than £50,000 was stolen from different stores between January and March 2025, a court hears.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o"/>
+    <summary>More than £50,000 was stolen from different stores between January and March 2025, a court hears.</summary>
+    <published>2026-12-29T15:14:44+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqn00l7z008zo</id>
     <title>Special educational needs reform rollout 'patchy', minister says</title>
     <updated>2026-12-29T03:11:34+00:00</updated>
@@ -259,16 +269,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cxg55y535y61o"/>
     <summary>The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.</summary>
     <published>2026-12-29T11:00:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9m223jg817po</id>
-    <title>Putin admits Russian cruise missile entered Finnish airspace</title>
-    <updated>2026-12-28T20:03:17+00:00</updated>
-    <content type="html"><![CDATA[<p>The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9m223jg817po"/>
-    <summary>The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.</summary>
-    <published>2026-12-28T20:03:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqkggny12j9ro</id>
@@ -293,12 +293,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqrllxj2xd71o</id>
     <title>James McClean announces retirement from professional football</title>
-    <updated>2026-12-29T11:09:46+00:00</updated>
+    <updated>2026-12-29T14:55:16+00:00</updated>
     <content type="html"><![CDATA[<p>McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqrllxj2xd71o"/>
     <summary>McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.</summary>
-    <published>2026-12-29T11:09:46+00:00</published>
+    <published>2026-12-29T14:55:16+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckvgg58j8rxqo</id>
@@ -321,14 +321,14 @@
     <published>2025-04-30T14:04:28+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/iplayer/episode/m0033hjn</id>
-    <title>Famous fans celebrate 50 years of Aardman's animation magic</title>
-    <updated>2026-12-21T22:01:00+00:00</updated>
-    <content type="html"><![CDATA[<p>50 years of making a scene. Celebrating the creativity, characters and craft of Aardman
+    <id>https://www.bbc.co.uk/iplayer/episode/m0035zls</id>
+    <title>RAYE performs her Mercury Prize-winning album with a live orchestra</title>
+    <updated>2026-12-23T00:52:55+00:00</updated>
+    <content type="html"><![CDATA[<p>RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/iplayer/episode/m0033hjn"/>
-    <summary>50 years of making a scene. Celebrating the creativity, characters and craft of Aardman</summary>
-    <published>2026-12-21T22:01:00+00:00</published>
+    <link href="https://www.bbc.co.uk/iplayer/episode/m0035zls"/>
+    <summary>RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir</summary>
+    <published>2026-12-23T00:52:55+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o</id>
@@ -351,14 +351,14 @@
     <published>2026-12-29T14:17:07+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o</id>
-    <title>A collective top-order disappointment - SA-England player ratings</title>
-    <updated>2026-12-29T13:06:40+00:00</updated>
-    <content type="html"><![CDATA[<p>Player ratings from the second Test after South Africa's comprehensive win at Centurion Park set up a series decider in the new year.
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo</id>
+    <title>Fleming 'learning a lot' from 'different' Brook</title>
+    <updated>2026-12-29T14:35:57+00:00</updated>
+    <content type="html"><![CDATA[<p>England head coach Stephen Fleming reflects on Harry Brook's batting approach after the 191-run thrashing in the second Test at Centurion.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o"/>
-    <summary>Player ratings from the second Test after South Africa's comprehensive win at Centurion Park set up a series decider in the new year.</summary>
-    <published>2026-12-29T13:06:40+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo"/>
+    <summary>England head coach Stephen Fleming reflects on Harry Brook's batting approach after the 191-run thrashing in the second Test at Centurion.</summary>
+    <published>2026-12-29T14:35:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo</id>
