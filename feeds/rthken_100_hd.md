@@ -1,3 +1,13 @@
+### Evening News on TV32 - Dec 29
+
+*2026-12-29 20:32*
+
+Evening News on TV32 - Dec 29
+
+- A company director's arrested after an illegal worker was killed by falling mud and rocks. - Queen Mary Hospital says it's fixed the faulty lifts in its new clinical building. - China denounces America's military strikes on Cuba.
+
+
+---
 ### Company director arrested over Sha Tin slope collapse
 
 *2026-12-29 19:49*
@@ -6,7 +16,7 @@
 
 Police said the employer allegedly failed to take any safety measures at the site. Photo: RTHK
 
-Police on Tuesday said 17 people were arrested following a fatal industrial incident in Sha Tin the day before. A 50-year-old suspected illegal worker from the mainland died after mud and rocks collapsed on him at a works site on a slope at Fu Yung Pei village on Fei Ngo Shan Road on Monday. Speaking at a press conference, senior superintendent of Kowloon East Regional Crime Headquarters Hung Ngan said a director of the company in charge of the site concerned was among those taken into custody. The 49-year-old man was arrested on suspicion of manslaughter and hiring illegal workers. Police are looking for two other company shareholders. “Our on-site investigation also revealed that the employer failed to take any measures to ensure structural and construction safety of the site, did not engage any authorised persons or registered contractors to carry out the works, and failed to provide occupational safety and health measures for the workers,” Hung said. “That may be the cause resulting in this tragedy.” Hung said five other suspected illegal workers who were believed to have been engaged in the slope works along with the victim, as well as 10 other workers at the site, were also arrested. The remaining suspect worked as the driver and assistant of the employer, he added. Police said they have not ruled out making further arrests. Assistant Director of Buildings Ella Yeung said the works were not approved by the authorities, and the Buildings Department would take law enforcement actions. She added that the authorities believed the slope collapse was caused by human factors, rather than natural causes. Assistant Principal Immigration Officer Henry Ng, meanwhile, said the department attaches great importance to combating the employment of illegal workers. “The Immigration Department has all along been closely monitoring the trend of illegal worker-related offences and taking timely enforcement action against illegal workers across different sectors, with a will to protecting job opportunities for local workers,” he said.
+Police on Tuesday said 17 people were arrested following a fatal industrial accident in Sha Tin the day before. A 50-year-old suspected illegal worker from the mainland died after mud and rocks collapsed on him at a works site on a slope at Fu Yung Pei village on Fei Ngo Shan Road on Monday. Speaking at a press conference, senior superintendent of Kowloon East Regional Crime Headquarters Hung Ngan said a director of the company in charge of the site concerned was among those taken into custody. The 49-year-old man was arrested on suspicion of manslaughter and hiring illegal workers. Police are looking for two other company shareholders. “Our on-site investigation also revealed that the employer failed to take any measures to ensure structural and construction safety of the site, did not engage any authorised persons or registered contractors to carry out the works, and failed to provide occupational safety and health measures for the workers,” Hung said. “That may be the cause resulting in this tragedy.” Hung said five other suspected illegal workers who were believed to have been engaged in the slope works along with the victim, as well as 10 other workers at the site, were also arrested. The remaining suspect worked as the driver and assistant of the employer, he added. Police said they have not ruled out making further arrests. Assistant Director of Buildings Ella Yeung said the works were not approved by the authorities, and the Buildings Department would take law enforcement actions. She added that the authorities believed the slope collapse was caused by human factors, rather than natural causes. Assistant Principal Immigration Officer Henry Ng, meanwhile, said the department attaches great importance to combating the employment of illegal workers. “The Immigration Department has all along been closely monitoring the trend of illegal worker-related offences and taking timely enforcement action against illegal workers across different sectors, with a will to protecting job opportunities for local workers,” he said.
 
 
 ---
@@ -1219,15 +1229,3 @@ A Chinese research vessel carrying an international team of scientists set sail 
 The Mynaportal service has been offline for nearly a week. Photo illustration: AFP
 
 Japan said on Friday that the personal data of around 300,000 people may have been exposed following a cyberattack on an online portal for government services. The latest global wave of cyberattacks has hit Japan hard, fuelling concerns that artificial intelligence tools are making hacks quicker and easier to execute. The "Mynaportal" service – used by millions to file taxes and other official paperwork – was taken offline after abnormalities linked to unauthorised access, according to Japan's digital agency. Most of the leaked data consists of people's names and addresses, the agency said. However, 9,000 unique identification numbers as well as 11,000 bank account numbers may have also been compromised, it added. Those affected represent a fraction of the roughly 87 million people registered on the system, according to Digital Transformation Minister Toshiharu Furukawa. "We sincerely apologise to the public for the considerable inconvenience and concern we have caused," Furukawa said. Mynaportal has been offline for nearly a week, with the agency aiming to restore service next month. Tokyo has heavily invested in promoting the use of online public services to reduce administrative costs and boost efficiency. Japan has struggled in recent months with a wave of cyber incidents, as a range of entities – from banks to supermarkets to municipal governments – reported system breaches. (AFP)
-
-
----
-### Chilly Christmas as HK sees third cold spell of year
-
-*2026-12-25 17:23*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882843_1_20261225171224.jpg&q=75"></div>
-
-Minimum temperatures over urban areas in the morning and at night on Saturday will be around 11 degrees. Photo: RTHK
-
-The observatory issued a cold-weather warning at 4.20pm on Friday as a strong winter monsoon held sway over the coast of Guangdong and temperatures dropped by eight to 10 degrees Celsius lower than the day before. People have been advised to brace for stronger winds from the north as the weather turns colder. Minimum temperatures over urban areas in the morning and at night on Saturday will be around 11 degrees with severe cold over parts of the New Territories and on high ground. On Sunday, the urban minimum is forecast to fall to about nine degrees. The warning marks the city's third cold-weather alert this winter with the weather agency urging the public to prepare for the chill ahead. "People are advised to put on warm clothes and ensure adequate indoor ventilation," the weather forecaster said. Temperatures are expected to rebound by the middle of next week, with highs forecast to reach 23 degrees.

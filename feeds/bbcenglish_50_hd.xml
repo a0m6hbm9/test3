@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T11:59:19+00:00</updated>
+  <updated>2026-12-29T13:21:02+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,6 +31,16 @@
     <published>2026-12-29T01:01:47+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq999y8ezkxxo</id>
+    <title>Discount retailer Poundstretcher on brink of administration</title>
+    <updated>2026-12-29T13:21:02+00:00</updated>
+    <content type="html"><![CDATA[<p>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq999y8ezkxxo"/>
+    <summary>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.</summary>
+    <published>2026-12-29T13:21:02+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c64gg5nzdd15o</id>
     <title>Small boat arrivals fell in 2026 - what might be behind the drop?</title>
     <updated>2026-12-29T05:48:49+00:00</updated>
@@ -39,16 +49,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c64gg5nzdd15o"/>
     <summary>The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".</summary>
     <published>2026-12-29T05:48:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq999y8ezkxxo</id>
-    <title>Discounter retailer Poundstretcher on brink of administration</title>
-    <updated>2026-12-29T11:59:19+00:00</updated>
-    <content type="html"><![CDATA[<p>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq999y8ezkxxo"/>
-    <summary>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.</summary>
-    <published>2026-12-29T11:59:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo</id>
@@ -62,7 +62,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo</id>
-    <title>Harry Potter series reaches 46.8m global viewers, Skydance says</title>
+    <title>Harry Potter series reaches 46.8m global viewers, HBO owners say</title>
     <updated>2026-12-29T11:27:13+00:00</updated>
     <content type="html"><![CDATA[<p>The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.
 </p>]]></content>
@@ -161,6 +161,16 @@
     <published>2026-12-29T01:11:43+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c3vg2d0d59pwo</id>
+    <title>They left the UK for a better life abroad – how did it work out?</title>
+    <updated>2026-12-29T06:43:38+00:00</updated>
+    <content type="html"><![CDATA[<p>Last year, we spoke to three young people who were starting a new life abroad. We caught up with them to see how the year has been, and ask if they'll they ever move home?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c3vg2d0d59pwo"/>
+    <summary>Last year, we spoke to three young people who were starting a new life abroad. We caught up with them to see how the year has been, and ask if they'll they ever move home?</summary>
+    <published>2026-12-29T06:43:38+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo</id>
     <title>Samantha Morton says being in The Odyssey 'has changed my life'</title>
     <updated>2026-12-29T04:56:34+00:00</updated>
@@ -171,6 +181,16 @@
     <published>2026-12-29T04:56:34+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o</id>
+    <title>The amateur goalkeepers with millions of online fans</title>
+    <updated>2026-12-29T07:32:00+00:00</updated>
+    <content type="html"><![CDATA[<p>In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o"/>
+    <summary>In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.</summary>
+    <published>2026-12-29T07:32:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm8e00xw37lno</id>
     <title>VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027</title>
     <updated>2026-12-29T01:44:59+00:00</updated>
@@ -179,16 +199,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm8e00xw37lno"/>
     <summary>Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.</summary>
     <published>2026-12-29T01:44:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3vg2d0d59pwo</id>
-    <title>They left the UK for a better life abroad – how did it work out?</title>
-    <updated>2026-12-29T06:43:38+00:00</updated>
-    <content type="html"><![CDATA[<p>Three young Britons explain why they are happy to have moved overseas.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3vg2d0d59pwo"/>
-    <summary>Three young Britons explain why they are happy to have moved overseas.</summary>
-    <published>2026-12-29T06:43:38+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3n001v128ero</id>
@@ -211,16 +221,6 @@
     <published>2026-12-29T00:08:40+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o</id>
-    <title>The amateur goalkeepers with millions of online fans</title>
-    <updated>2026-12-29T07:32:00+00:00</updated>
-    <content type="html"><![CDATA[<p>In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o"/>
-    <summary>In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.</summary>
-    <published>2026-12-29T07:32:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cvze72gk09n2o</id>
     <title>I travelled six hours a day by bus to watch my husband die</title>
     <updated>2026-12-29T07:10:25+00:00</updated>
@@ -241,6 +241,16 @@
     <published>2026-12-29T11:00:35+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmzxxkwnzdxro</id>
+    <title>Man in court charged with Christmas Day murder</title>
+    <updated>2026-12-29T11:53:09+00:00</updated>
+    <content type="html"><![CDATA[<p>Police are investigating after a man in his 40s died in Newton Aycliffe on Friday.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmzxxkwnzdxro"/>
+    <summary>Police are investigating after a man in his 40s died in Newton Aycliffe on Friday.</summary>
+    <published>2026-12-29T11:53:09+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqrllxj2xd71o</id>
     <title>James McClean announces retirement from professional football</title>
     <updated>2026-12-29T11:09:46+00:00</updated>
@@ -251,14 +261,14 @@
     <published>2026-12-29T11:09:46+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmzxxkwnzdxro</id>
-    <title>Man in court charged with Christmas Day murder</title>
-    <updated>2026-12-29T11:53:09+00:00</updated>
-    <content type="html"><![CDATA[<p>Police are investigating after a man in his 40s died in Newton Aycliffe on Friday.
+    <id>https://www.bbc.co.uk/news/articles/cmx22epywlv9o</id>
+    <title>Police appeal over alleged Canary Wharf assaults</title>
+    <updated>2026-12-29T12:49:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmzxxkwnzdxro"/>
-    <summary>Police are investigating after a man in his 40s died in Newton Aycliffe on Friday.</summary>
-    <published>2026-12-29T11:53:09+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmx22epywlv9o"/>
+    <summary>Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.</summary>
+    <published>2026-12-29T12:49:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c68jj8vmkvpko</id>
@@ -289,16 +299,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cw200dg3jmzyo"/>
     <summary>One survivor was recovered after the plane came down on Monday, authorities say.</summary>
     <published>2026-12-29T09:13:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c65yyv74y2vqo</id>
-    <title>Sir Tony Robinson to join EastEnders for special appearance</title>
-    <updated>2026-12-28T20:00:02+00:00</updated>
-    <content type="html"><![CDATA[<p>The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c65yyv74y2vqo"/>
-    <summary>The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.</summary>
-    <published>2026-12-28T20:00:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -341,6 +341,16 @@
     <published>2026-12-29T10:11:39+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o</id>
+    <title>England crumble to huge defeat in second Test</title>
+    <updated>2026-12-29T13:15:53+00:00</updated>
+    <content type="html"><![CDATA[<p>England surrender to a chastening defeat in the second Test after their top-order is steamrollered by South Africa at Centurion Park.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o"/>
+    <summary>England surrender to a chastening defeat in the second Test after their top-order is steamrollered by South Africa at Centurion Park.</summary>
+    <published>2026-12-29T13:15:53+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo</id>
     <title>The potential striker signings that could save a club's season</title>
     <updated>2026-12-29T08:21:46+00:00</updated>
@@ -359,25 +369,5 @@
     <link href="https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo"/>
     <summary>Australian Football League star Jarman Impey dies at the age of 31 after a boating accident in northern Victoria.</summary>
     <published>2026-12-29T09:48:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/rugby-union/articles/cjr442zwnqw6o</id>
-    <title>Misfiring Bath, a Bristol bolter and restart skullduggery - Prem talking points</title>
-    <updated>2026-12-29T10:34:07+00:00</updated>
-    <content type="html"><![CDATA[<p>A festive round of fixtures featured big crowds, big moments and movement among the top four in the Prem.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cjr442zwnqw6o"/>
-    <summary>A festive round of fixtures featured big crowds, big moments and movement among the top four in the Prem.</summary>
-    <published>2026-12-29T10:34:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/scorecard/e-237191</id>
-    <title>Smith keeps Australia afloat against New Zealand - third Test scorecard</title>
-    <updated>2026-12-25T00:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/scorecard/e-237191"/>
-    <summary>Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.</summary>
-    <published>2026-12-25T00:00:00+00:00</published>
   </entry>
 </feed>

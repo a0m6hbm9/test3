@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-29T11:51:00+00:00</updated>
+  <updated>2026-12-29T12:24:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-all-1573-rdf</id>
+    <title>Hasina's failed return poses a dilemma for India</title>
+    <updated>2026-12-29T12:24:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Former Bangladeshi PM Sheikh Hasina's attempted return to her country from India has put New Delhi's calculations under scrutiny, highlighting the challenges of balancing political interests and bilateral ties.
+</p>]]></content>
+    <link href="https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Former Bangladeshi PM Sheikh Hasina's attempted return to her country from India has put New Delhi's calculations under scrutiny, highlighting the challenges of balancing political interests and bilateral ties.</summary>
+    <category term="World"/>
+    <published>2026-12-29T12:24:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-all-1573-rdf</id>
     <title>Fact check: Old videos falsely linked to US attack on Cuba</title>
@@ -218,17 +229,6 @@
     <summary>The US president said he had authorized a 'precision' strike on a key Cuban naval yard. He has threatened further military action if Cuba retaliates.</summary>
     <category term="News"/>
     <published>2026-12-28T07:36:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-all-1573-rdf</id>
-    <title>India news: Banks face cyberattacks, Saraswat Bank latest hit</title>
-    <updated>2026-12-28T05:02:00+00:00</updated>
-    <content type="html"><![CDATA[<p>India's banking sector is facing mounting cybersecurity concerns. Saraswat Bank has suspended its digital services following a cyber incident, while Axis Bank has also reported a security breach.
-</p>]]></content>
-    <link href="https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-all-1573-rdf"/>
-    <summary>India's banking sector is facing mounting cybersecurity concerns. Saraswat Bank has suspended its digital services following a cyber incident, while Axis Bank has also reported a security breach.</summary>
-    <category term="News"/>
-    <published>2026-12-28T05:02:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf</id>

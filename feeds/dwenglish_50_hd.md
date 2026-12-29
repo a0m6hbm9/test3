@@ -1,3 +1,13 @@
+### Hasina's failed return poses a dilemma for India
+
+*2026-12-29 12:24*
+
+Former Bangladeshi PM Sheikh Hasina's attempted return to her country from India has put New Delhi's calculations under scrutiny, highlighting the challenges of balancing political interests and bilateral ties.
+
+標籤：World
+
+
+---
 ### Fact check: Old videos falsely linked to US attack on Cuba
 
 *2026-12-29 11:51*
@@ -183,16 +193,6 @@ Preliminary government data suggests 2026 saw a massive 55% increase on the prev
 *2026-12-28 07:36*
 
 The US president said he had authorized a 'precision' strike on a key Cuban naval yard. He has threatened further military action if Cuba retaliates.
-
-標籤：News
-
-
----
-### India news: Banks face cyberattacks, Saraswat Bank latest hit
-
-*2026-12-28 05:02*
-
-India's banking sector is facing mounting cybersecurity concerns. Saraswat Bank has suspended its digital services following a cyber incident, while Axis Bank has also reported a security breach.
 
 標籤：News
 

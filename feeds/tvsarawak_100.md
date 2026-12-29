@@ -118,37 +118,11 @@
 
 
 ---
-### Abang Johari mahu keperluan pembangunan Muara Tuang dikenal pasti
-
-*2026-12-28 14:45｜Ahmad Burhanuddin*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T222926.559.png?w=800&ssl=1&quality=75"></div>
-
-KOTA SAMARAHAN, 28 Dis: Ahli Dewan Undangan Negeri (ADUN) Muara Tuang, Dr Dayang Nurfizawati Abang Abdul Karim diminta mengemukakan senarai keperluan pembangunan di kawasan itu untuk diteliti dan diberi perhatian oleh Kerajaan Sarawak.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, Kerajaan Sarawak bersedia meneliti setiap keperluan yang dikenal pasti bagi memastikan kemudahan asas dan infrastruktur diperlukan penduduk dapat disediakan secara berperingkat.
-
-“Bagi Muara Tuang, perkara itu terpulang kepada wakil rakyat baharu. Beliau mengetahui perkara yang masih kurang di kawasannya. Senaraikan sahaja dan kita akan mengaturnya,” katanya.
-
-Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
-
-Menurut Abang Johari, antara keutamaan pembangunan yang boleh diberi perhatian termasuk menaik taraf jalan raya, membina dewan dan menyediakan kemudahan infrastruktur lain yang diperlukan penduduk.
-
-Katanya, Kerajaan Sarawak mempunyai peruntukan bagi melaksanakan projek pembangunan dan akan terus meningkatkan jumlah peruntukan berkenaan dari tahun ke tahun mengikut keperluan.
-
-“Kerajaan kita sememangnya mempunyai peruntukan dan kita akan meningkatkannya dari tahun ke tahun secara berperingkat,” ujarnya.
-
-Dalam pada itu, Abang Johari turut menyentuh latar belakang profesional Dr Dayang Nurfizawati atau lebih dikenali sebagai Dr Fifi yang mempunyai pengalaman dalam industri minyak dan gas antarabangsa.
-
-Beliau berharap pengalaman dan kepakaran yang dimiliki wakil rakyat berkenaan dapat dimanfaatkan untuk membawa pembangunan dan meningkatkan kesejahteraan masyarakat di kawasan Muara Tuang.-TVS
-
-
----
 ### Pendidikan percuma anak Sarawak di UNIMAS semakin hampir direalisasikan
 
 *2026-12-28 14:21｜Ahmad Burhanuddin*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T222009.784.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222009.784.png&q=75"></div>
 
 KOTA SAMARAHAN, 28 Dis: Hasrat Kerajaan Sarawak untuk memperluaskan kemudahan pendidikan tinggi percuma kepada anak Sarawak yang melanjutkan pengajian di Universiti Malaysia Sarawak (UNIMAS) semakin hampir menjadi kenyataan.
 
@@ -169,6 +143,32 @@ Katanya, inisiatif berkenaan terbuka kepada anak Sarawak tanpa mengira latar bel
 Abang Johari berkata, peluasan kemudahan pendidikan percuma itu merupakan sebahagian daripada komitmen Kerajaan Sarawak untuk melahirkan lebih ramai tenaga kerja tempatan berpendidikan tinggi dan berkemahiran.
 
 Menurutnya, usaha berkenaan penting bagi membangunkan modal insan berkualiti yang mampu menambah nilai kepada sumber negeri, sekali gus memenuhi keperluan tenaga pakar dalam mendepani perkembangan ekonomi baharu Sarawak.-TVS
+
+
+---
+### Abang Johari mahu keperluan pembangunan Muara Tuang dikenal pasti
+
+*2026-12-28 14:45｜Ahmad Burhanuddin*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222926.559.png&q=75"></div>
+
+KOTA SAMARAHAN, 28 Dis: Ahli Dewan Undangan Negeri (ADUN) Muara Tuang, Dr Dayang Nurfizawati Abang Abdul Karim diminta mengemukakan senarai keperluan pembangunan di kawasan itu untuk diteliti dan diberi perhatian oleh Kerajaan Sarawak.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, Kerajaan Sarawak bersedia meneliti setiap keperluan yang dikenal pasti bagi memastikan kemudahan asas dan infrastruktur diperlukan penduduk dapat disediakan secara berperingkat.
+
+“Bagi Muara Tuang, perkara itu terpulang kepada wakil rakyat baharu. Beliau mengetahui perkara yang masih kurang di kawasannya. Senaraikan sahaja dan kita akan mengaturnya,” katanya.
+
+Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
+
+Menurut Abang Johari, antara keutamaan pembangunan yang boleh diberi perhatian termasuk menaik taraf jalan raya, membina dewan dan menyediakan kemudahan infrastruktur lain yang diperlukan penduduk.
+
+Katanya, Kerajaan Sarawak mempunyai peruntukan bagi melaksanakan projek pembangunan dan akan terus meningkatkan jumlah peruntukan berkenaan dari tahun ke tahun mengikut keperluan.
+
+“Kerajaan kita sememangnya mempunyai peruntukan dan kita akan meningkatkannya dari tahun ke tahun secara berperingkat,” ujarnya.
+
+Dalam pada itu, Abang Johari turut menyentuh latar belakang profesional Dr Dayang Nurfizawati atau lebih dikenali sebagai Dr Fifi yang mempunyai pengalaman dalam industri minyak dan gas antarabangsa.
+
+Beliau berharap pengalaman dan kepakaran yang dimiliki wakil rakyat berkenaan dapat dimanfaatkan untuk membawa pembangunan dan meningkatkan kesejahteraan masyarakat di kawasan Muara Tuang.-TVS
 
 
 ---
@@ -224,41 +224,35 @@ Menurutnya, usaha itu selaras dengan hala tuju ekonomi baharu Sarawak yang membe
 
 
 ---
-### Anwar hargai kesetiaan Sabah, Sarawak kekal bersama-sama Kerajaan Perpaduan
+### Serangan AS tidak lunturkan keazaman rakyat Cuba pertahankan tanah air - Presiden Cuba
 
-*2026-12-28 13:04｜Bernama*
+*2026-12-28 23:39｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T210334.953.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/AFP__20261228__E3JU9G2__v1__MidRes__CubaUsConflictAttackProtest.jpg?w=800&ssl=1&quality=75"></div>
 
-IPOH, 28 Dis: Perdana Menteri Datuk Seri Anwar Ibrahim menzahirkan penghargaan terhadap kesetiaan rakan-rakan dari Sabah dan Sarawak yang terus bersama-sama Kerajaan Perpaduan, meskipun berdepan percubaan menggugat kestabilan pentadbiran kerajaan.
+HAVANA, 29 Dis: Presiden Cuba Miguel Diaz-Canel berkata pada Isnin serangan Amerika Syarikat (AS) tidak akan sekali-kali melemahkan keazaman rakyat Cuba untuk mempertahankan tanah air mereka, lapor Xinhua.
 
-Beliau berkata sokongan dan kesetiaan parti dari kedua-dua negeri itu penting dalam memastikan kerajaan dapat meneruskan pentadbiran serta memberikan tumpuan kepada agenda pembangunan dan kebajikan rakyat.
+Dalam satu hantaran di platform X, Diaz-Canel berkata pesawat tentera AS menyerang sebuah kemudahan milik rangkaian perniagaan Angkatan Tentera Revolusi Cuba, menyebabkan seorang individu cedera dan merosakkan infrastrukturnya.
 
-Anwar berkata meskipun kerajaan telah memberikan ruang secukupnya kepada semua rakan dalam semangat perpaduan dan rundingan, masih terdapat usaha untuk menggagalkan kerajaan dan memaksa peralihan kuasa.
+Beliau menegaskan bahawa pencerobohan itu, yang menambah penderitaan keluarga di Cuba akibat sekatan bahan api dan hukuman kolektif, tidak akan sekali-kali menggugat keazaman rakyat negara itu untuk mempertahankan tanah air, revolusi dan sosialisme.
 
-“Saya tidak tahu apa perkiraan mereka, tetapi mereka rasa mereka boleh sokong, dapat sokongan parti-parti dan pimpinan pembangkang termasuk terutamanya Sabah dan Sarawak.
+“Ini merupakan serangan terhad tetapi sama sekali tidak mempunyai justifikasi. Alasan yang digunakan oleh Kerajaan AS adalah fitnah dan sama sekali tidak benar,” kata Diaz-Canel.
 
-“Jadi saya nak sebut di sini, saya salute kesetiaan rakan-rakan Sarawak dan Sabah bersama-sama dengan kita dalam perpaduan,” kata beliau ketika berucap pada Majlis Rapat Umum PMX Bersama Pimpinan dan Akar Umbi Keadilan Negeri Perak di sini hari ini.
+Beliau menegaskan bahawa Cuba tidak pernah memperoleh atau membangunkan senjata ofensif untuk menyerang wilayah AS dan tidak akan berbuat demikian pada masa hadapan.
 
-Yang turut hadir ialah Pengerusi Jawatankuasa Perumahan dan Kerajaan Tempatan negeri Datuk Sandrea Ng Shy Ching, Pengerusi Jawatankuasa Komunikasi, Multimedia dan NGO negeri Mohd Azlan Helmi, Pengerusi Majlis Pimpinan Negeri Perak Mohamad Hairul Amir Sabri dan Timbalan Pengerusi PKR Perak Tan Kar Hing.
+“Namun, Cuba tidak akan melepaskan hak kedaulatannya untuk mempertahankan diri serta mengambil segala langkah yang sah bagi tujuan itu,” kata presiden berkenaan.
 
-Anwar yang juga Presiden PKR berkata perkembangan politik kebelakangan ini menjadi pengajaran bahawa setiap perjuangan perlu berlandaskan keikhlasan, istiqamah dan kesabaran, khususnya dalam melaksanakan perubahan tanpa tergesa-gesa atau memaksa.
+Diaz-Canel turut memberi amaran kepada rakyat Amerika bahawa kerajaan mereka cuba “mengheret mereka ke dalam satu lagi peperangan yang akan mengakibatkan kehilangan nyawa yang besar”.
 
-Beliau berkata walaupun mempunyai kuasa sebagai Perdana Menteri, pelaksanaan sesuatu perubahan memerlukan pertimbangan serta proses yang sewajarnya, seperti yang ditunjukkan menerusi ketidaktentuan politik yang berlaku sejak beberapa minggu lepas.
+“Cuba ialah sebuah negara yang cintakan keamanan dan akan melakukan segala yang termampu untuk mengelakkan peningkatan konflik ketenteraan,” katanya.
 
-“Betul kita ada kuasa, saya Perdana Menteri sekarang, tetapi minggu-minggu yang lalu itu membawa satu keadaan yang simpang-siur yang tidak ada kepastian,” kata beliau.
+Beliau turut menggesa Pertubuhan Bangsa-Bangsa Bersatu (PBB) melaksanakan tanggungjawabnya dalam mengekalkan keamanan dan keselamatan antarabangsa, selain menyeru masyarakat antarabangsa agar tampil mempertahankan Cuba.
 
-Perdana Menteri berkata situasi berkenaan memerlukan masa untuk mendapatkan penjelasan daripada pelbagai pihak, termasuk rakan-rakan politik, dengan ada yang berterus terang, manakala sebahagian lagi memilih untuk mengelak.
+Menurut Diaz-Canel, Majlis Pertahanan Negara sedang mengambil langkah yang diperlukan manakala majlis pertahanan di peringkat wilayah, perbandaran dan tempatan terus diaktifkan.
 
-Beliau berkata sokongan ahli Parlimen daripada Pakatan Harapan (PH), Gabungan Parti Sarawak (GPS), Gagasan Rakyat Sabah (GRS), Bersatu serta beberapa pemimpin dari Barisan Nasional (BN) dan UMNO yang memilih untuk terus menyokong Kerajaan Perpaduan membolehkan pentadbiran negara diteruskan.
+Beliau menggesa rakyat Cuba agar kekal tenang, tabah dan berwaspada serta mematuhi arahan Majlis Pertahanan Negara.
 
-Anwar berkata beliau tidak berhasrat untuk memanjangkan polemik politik berkenaan, sebaliknya mahu memastikan kerajaan mempunyai ruang dan masa untuk melaksanakan tanggungjawab kepada rakyat.
-
-Mengulas perkembangan itu, beliau berkata pelbagai spekulasi mengenai kemungkinan pilihan raya umum diadakan dalam tempoh terdekat turut timbul, namun sesi menghadap Yang di-Pertuan Agong Sultan Ibrahim hari ini membuka ruang kepada penyelesaian, termasuk menerusi rombakan kecil Kabinet.
-
-Terdahulu, Perdana Menteri memaklumkan akan membuat pengumuman penting berhubung rombakan kecil Kabinet di Ipoh, esok selepas usul berkenaan dipersembahkan dan mendapat perkenan Seri Paduka Baginda dalam sesi menghadap di Istana Pasir Pelangi, Johor Bahru pagi tadi.
-
-Anwar berkata rombakan itu perlu dilaksanakan bagi membolehkan kerajaan memberikan tumpuan sepenuhnya kepada projek pembangunan negara, selain merungkai kekeliruan yang timbul berhubung kedudukan Jemaah Menteri. – TVS
+Terdahulu pada Isnin, Presiden AS Donald Trump mengumumkan bahawa Amerika Syarikat melancarkan serangan ketenteraan terhadap Cuba, sambil mendakwa semua senjata ofensif di negara kepulauan Caribbean itu dimusnahkan.-TVS
 
 
 ---

@@ -514,10 +514,6 @@ ART谈判取得的成果表明，关键不仅在于拓展贸易机遇，更重�
 
 *2026-12-28 21:30｜更新：2026-12-28 22:34｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUL-XpiaGZAOYjxDrSYQlRjJz9jAdmNauuIwT_H6lrVbKsWp5D4fTK-VWhNOaNPmLb7Whj8sB1IF79gbj-lV0yE3GWnl--EIN3RRnSiT2X5GdA%2Fvna-potal-thu-tuong-le-minh-hung-tiep-doanh-nghiep-quang-tay-421.jpg.webp&q=75"></div>
-
-2026年12月28日星期一 21:30
-
 在中国广西壮族自治区桂林市出席湄公河—澜沧江合作第五次领导人会议期间，越南政府总理黎明兴12月28日下午会见了正在越南投资的若干中国企业领导人。
 
 標籤：越中、黎明兴、广西、湄公河、澜沧江、'越中、澜沧江'

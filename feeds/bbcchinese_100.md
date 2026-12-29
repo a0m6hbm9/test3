@@ -22,8 +22,6 @@
 
 特朗普說：「一個敵對政權竟然在距離美國領土僅咫尺之遙、可以立即發動打擊的範圍內研發和部署這些武器，這是完全不能容忍的。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F54d7%2Flive%2F71efaf90-02e0-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>左側的迪亞斯—卡內爾身穿灰色西裝外套，內搭淺藍色V領上衣，面向這張合成照片的中央；另一側則是特朗普，他身穿藍色西裝，以藍色為背景，同樣面向照片中央。</em></p>
-
 然而，一些專家質疑特朗普政府聲稱這些武器「先進」並對美國構成危險的說法。
 
 圖像加註文字， 一些專家質疑，照片中展示的古巴無人機是否具備對美國本土構成威脅的技術能力。
@@ -85,8 +83,6 @@
 *2026-12-29 08:16｜丹尼爾·布殊（Daniel Bush）*
 
 美國總統發動此次攻擊的理由，將在未來幾週內受到檢驗。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F54d7%2Flive%2F71efaf90-02e0-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>左側的迪亞斯—卡內爾身穿灰色西裝外套，內搭淺藍色V領上衣，面向這張合成照片的中央；另一側則是特朗普，他身穿藍色西裝，以藍色為背景，同樣面向照片中央。</em></p>
 
 圖像加註文字， 古巴總統米格爾·迪亞斯—卡內爾與美國總統特朗普
 
@@ -185,8 +181,6 @@
 「特朗普還希望，透過公開稱台灣是中國的一部分，能減輕中國可能採取反制措施的衝擊。」她透過電郵回覆記者說。
 
 特朗普最新發言強調，中國原本準備大幅增加對美國農產品的採購，卻因為這項「充滿敵意」的立法而猶豫。這種說法把焦點從國家安全拉回經濟與農民利益。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F54d7%2Flive%2F71efaf90-02e0-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>左側的迪亞斯—卡內爾身穿灰色西裝外套，內搭淺藍色V領上衣，面向這張合成照片的中央；另一側則是特朗普，他身穿藍色西裝，以藍色為背景，同樣面向照片中央。</em></p>
 
 許多評論認為，特朗普選擇「不簽也不否決」，既避開與國會正面衝突，又向北京釋出「這不是我的主張」的訊號。
 
@@ -381,8 +375,6 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 陳霖參加的 Torx Chn100 賽事，其英文版強制裝備清單列明必須攜帶「充滿電的行動電源及充電線」，但中文版則只列出「可正常使用的行動電源」。
 
 賽事主辦方表示，儘管兩個版本的措辭不同，但原意都是要求跑手配備能夠在緊急情況下提供電力的行動電源。他們認為，陳霖的裝置不支援無線充電，因此在沒有充電線的情況下，便無法發揮這項功能。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F54d7%2Flive%2F71efaf90-02e0-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>左側的迪亞斯—卡內爾身穿灰色西裝外套，內搭淺藍色V領上衣，面向這張合成照片的中央；另一側則是特朗普，他身穿藍色西裝，以藍色為背景，同樣面向照片中央。</em></p>
 
 然而，陳霖質疑，為何賽事人員沒有在比賽較早階段指出這個問題。
 
@@ -649,8 +641,6 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 赫格塞斯寫道：「古巴軍方清楚知道，任何報復行動都將遭到壓倒性的武力反擊。」
 
 赫格塞斯其後發放了一輯三張照片，似乎顯示著一處儲物室和一些無人機，但他並未提供照片拍攝地點的任何資料，也沒有詳細說明照片中的內容。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F54d7%2Flive%2F71efaf90-02e0-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>左側的迪亞斯—卡內爾身穿灰色西裝外套，內搭淺藍色V領上衣，面向這張合成照片的中央；另一側則是特朗普，他身穿藍色西裝，以藍色為背景，同樣面向照片中央。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F87e0%2Flive%2F865db780-0298-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>赫格塞斯發佈的疑似無人機照片（28/12/2026發佈）</em></p>
 

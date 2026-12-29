@@ -14,19 +14,19 @@ The BBC's Tom Bateman explains what happens next after the US hit a Cuban milita
 
 
 ---
+### Discount retailer Poundstretcher on brink of administration
+
+*2026-12-29 13:21*
+
+The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
+
+
+---
 ### Small boat arrivals fell in 2026 - what might be behind the drop?
 
 *2026-12-29 05:48*
 
 The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".
-
-
----
-### Discounter retailer Poundstretcher on brink of administration
-
-*2026-12-29 11:59*
-
-The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
 
 
 ---
@@ -38,7 +38,7 @@ NHS warns festive period seems to increase risk - and sets out the signs to look
 
 
 ---
-### Harry Potter series reaches 46.8m global viewers, Skydance says
+### Harry Potter series reaches 46.8m global viewers, HBO owners say
 
 *2026-12-29 11:27*
 
@@ -118,6 +118,14 @@ Countries including Germany, the UK and Canada have also raised concerns after t
 
 
 ---
+### They left the UK for a better life abroad – how did it work out?
+
+*2026-12-29 06:43*
+
+Last year, we spoke to three young people who were starting a new life abroad. We caught up with them to see how the year has been, and ask if they'll they ever move home?
+
+
+---
 ### Samantha Morton says being in The Odyssey 'has changed my life'
 
 *2026-12-29 04:56*
@@ -126,19 +134,19 @@ Countries including Germany, the UK and Canada have also raised concerns after t
 
 
 ---
+### The amateur goalkeepers with millions of online fans
+
+*2026-12-29 07:32*
+
+In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.
+
+
+---
 ### VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027
 
 *2026-12-29 01:44*
 
 Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.
-
-
----
-### They left the UK for a better life abroad – how did it work out?
-
-*2026-12-29 06:43*
-
-Three young Britons explain why they are happy to have moved overseas.
 
 
 ---
@@ -158,14 +166,6 @@ From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026,
 
 
 ---
-### The amateur goalkeepers with millions of online fans
-
-*2026-12-29 07:32*
-
-In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.
-
-
----
 ### I travelled six hours a day by bus to watch my husband die
 
 *2026-12-29 07:10*
@@ -182,6 +182,14 @@ The investigation will assess whether cuts to Radio Cymru programmes comply with
 
 
 ---
+### Man in court charged with Christmas Day murder
+
+*2026-12-29 11:53*
+
+Police are investigating after a man in his 40s died in Newton Aycliffe on Friday.
+
+
+---
 ### James McClean announces retirement from professional football
 
 *2026-12-29 11:09*
@@ -190,11 +198,11 @@ McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athl
 
 
 ---
-### Man in court charged with Christmas Day murder
+### Police appeal over alleged Canary Wharf assaults
 
-*2026-12-29 11:53*
+*2026-12-29 12:49*
 
-Police are investigating after a man in his 40s died in Newton Aycliffe on Friday.
+Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.
 
 
 ---
@@ -219,14 +227,6 @@ Chen Lin is disputing the disqualification, arguing that she had passed all mid-
 *2026-12-29 09:13*
 
 One survivor was recovered after the plane came down on Monday, authorities say.
-
-
----
-### Sir Tony Robinson to join EastEnders for special appearance
-
-*2026-12-28 20:00*
-
-The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.
 
 
 ---
@@ -262,6 +262,14 @@ Ibrahima Konate says his Liverpool departure was "not what the fans think" as he
 
 
 ---
+### England crumble to huge defeat in second Test
+
+*2026-12-29 13:15*
+
+England surrender to a chastening defeat in the second Test after their top-order is steamrollered by South Africa at Centurion Park.
+
+
+---
 ### The potential striker signings that could save a club's season
 
 *2026-12-29 08:21*
@@ -275,19 +283,3 @@ BBC Sport looks at some of the strikers who could be available this January.
 *2026-12-29 09:48*
 
 Australian Football League star Jarman Impey dies at the age of 31 after a boating accident in northern Victoria.
-
-
----
-### Misfiring Bath, a Bristol bolter and restart skullduggery - Prem talking points
-
-*2026-12-29 10:34*
-
-A festive round of fixtures featured big crowds, big moments and movement among the top four in the Prem.
-
-
----
-### Smith keeps Australia afloat against New Zealand - third Test scorecard
-
-*2026-12-25*
-
-Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.
