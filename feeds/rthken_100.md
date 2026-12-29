@@ -1,3 +1,29 @@
+### 'New Kowloon waterfront walkway to improve over time'
+
+*2026-12-29 12:57*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883237_1_20261229123652.jpg&q=75"></div>
+
+The new waterfront link between West Kowloon Cultural District and Tai Kok Tsui opened on Monday. Photo courtesy of Information Services Department
+
+The Harbourfront Commission on Tuesday said a balance needed to be struck between the needs of pedestrians and cargo docks when the new waterfront path between West Kowloon and Tai Kok Tsui was planned. The walkway opened on Monday, running along the New Yau Ma Tei Typhoon Shelter and past the New Yau Ma Tei Public Cargo Working Area. Speaking on RTHK’s Backchat programme, the commission's chairman Ivan Ho explained that officials spent several years working with cargo operators there to revise site rules, allowing them to carve out space for pedestrians without disrupting the vital shipping trade. “All the building materials from the marine side land here, and then [are] distributed to different parts of Hong Kong,” he said. “This is a very important area for the economy of Hong Kong, which at the time being, cannot [be] relocated.” He said the project takes an ”incremental approach” – connecting the two locations first and then improving the passageway over time. With roughly 13 kilometres of the Hong Kong Island waterfront now connected from Kennedy Town to Shau Kei Wan, Ho also said city planners are shifting their focus to Kowloon. He noted that bridging Kowloon's remaining gaps, such as the Cheung Sha Wan market and the waterfront along the Kowloon City district, will be more challenging. Beyond walking paths, Ho also said the commission wants to pair green spaces with more food and drink options, moving from basic snack kiosks to outdoor dining moving forward.
+
+
+---
+### Hong Kong home prices fall again, rents hit record
+
+*2026-12-29 12:36*
+
+Hong Kong’s private residential property prices fell for a second straight month in November, government data show...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883229_1_20261229112119.jpg&q=75"></div>
+
+On an annual basis, small and medium-sized units rose 5.6 percent and large units rose 7.9 percent. File photo: RTHK
+
+Hong Kong’s private residential property prices fell for a second straight month in November, government data showed on Tuesday, while rents continued to climb to record highs. The Rating and Valuation Department’s private residential price index fell to 315.9 last month, down more than 0.7 percent from October. Despite the monthly decline, prices were nearly 5.8 percent higher than a year earlier and have gained 5.4 percent over the first 11 months of the year. Small and medium-sized units led the monthly softening, with prices down nearly 0.8 percent from October, while large-unit prices edged down about 0.2 percent. On an annual basis, small and medium-sized units rose 5.6 percent and large units rose 7.9 percent. Their cumulative gains over the first 11 months were 5.3 percent and 7.6 percent, respectively. Rents, by contrast, remained on an upward trajectory. The rental index reached 213.8 in November – a record high and its 13th consecutive monthly increase. It was up 0.09 percent from October and nearly 6.7 percent from a year earlier, bringing its cumulative gain for the first 11 months to 6.6 percent.
+
+
+---
 ### Motorists hail auto-clearance scheme at HZMB
 
 *2026-12-29 12:23*
@@ -1203,29 +1229,3 @@ The number of outbound tour groups has dropped this festive season, travel indus
 The Shanghai Composite Index opened down almost six points, or 0.16 percent, at 3,577 on Friday. File photo: RTHK
 
 Mainland stocks opened lower on Friday in a mostly closed Asian market, with the benchmark Shanghai Composite Index down almost six points, or 0.16 per cent, to 3,577. The Shenzhen Component Index fell 30 points, or 0.29 percent, to 10,447, while the ChiNext fell 12 points, or 0.54 percent, to 2,226. The Star Composite Index, which reflects the performance of stocks on China's sci-tech innovation board, opened almost 10 points, or 0.68 percent, lower at 1,449, while the Star50 Index was 12 points, or 1.02 percent, down at 1,250. In Tokyo, the Nikkei opened down 122 points, or 0.2 percent, at 60,493 as tech stocks declined, tracking moves in US chip stocks overnight. The broader Topix inched up four points to 3,929. The Nikkei fell 266 points at one point before lunch. (Agencies)
-
-
----
-### Christmas cheer arrives for hotels and restaurants
-
-*2026-12-25 10:57*
-
-Hong Kong’s hotels and restaurants are seeing a brisk trade over the Christmas festive season, according to indust...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882804_1_20261225093857.jpg&q=75"></div>
-
-Restaurants are seeing their fair share of cash registers ringing this Christmas. File photo: RTHK
-
-Hong Kong’s hotels and restaurants are seeing a brisk trade over the Christmas festive season, according to industry representatives. The chairman of the Hong Kong Feast and Retreat Association, Edward Leung, said hotel occupancy rates had risen from last year, with bookings expected to top 90 percent over Christmas and New Year’s Day. Room rates have also surged by 10 to 15 percent year on year, he added, with rates on New Year’s Eve double those over Christmas, showing how much of a draw the Victoria Harbour fireworks are for revellers. Speaking on RTHK, Leung noted that five-star hotel buffets on both sides of Victoria Harbour were fully booked for two sittings, while more prominent Western restaurants in Central and Tsim Sha Tsui saw bookings rise by 10 to 15 percent. He said even Chinese restaurants – not traditionally associated with the Christmas atmosphere – have seen a boost in business. A large influx of mainland visitors is expected this weekend, he said, even though Christmas isn't a holiday across the border. “If we look back at Halloween not long ago, it fell on a weekend so the atmosphere was much richer,” Leung said. “This year, Christmas fell on a Friday. During the weekend that follows it, travellers from the mainland can come to Hong Kong after work without needing to take leave, so there will be more of them.” Various large-scale concerts running between Christmas and New Year’s Day will also be a big draw for travellers, Leung added. Simon Wong, president of the Hong Kong Federation of Restaurants and Related Trades, estimated that catering revenue on Christmas Eve had reached HK$350 million. “While this number is not a record – because during peak periods before the pandemic, we saw HK$430 million in revenue at one stage – HK$350 million is a relatively high figure since the end of the pandemic,” he said. “As for Christmas Day, the level of business done normally differs by around 10 percent from Christmas Eve, meaning revenue could reach around HK$320 million. "This is still an increase compared to last year.” Wong said locals accounted for around 88 percent of recent revenue for the catering sector and were more willing to spend towards the end of the year, partly thanks to government-held festive events across different districts. With cooler weather expected between Christmas and the New Year, he said hotpot and poon choi eateries will fare well. For the year as a whole, Wong said the catering sector saw a 10 percent boost in business compared to last year, with Western and themed restaurants performing better than Chinese eateries.
-
-
----
-### Wretched weather in US causes holiday travel chaos
-
-*2026-12-25 07:54*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882778_1_20261225044802.jpg&q=75"></div>
-
-As of 1715 GMT, there had been about 3,300 flights delayed across the US and more than 490 cancellations. File photo: Reuters
-
-A major winter storm was wreaking havoc during the busy US holiday travel period on Thursday, with heavy rain and winds prompting Christmas Eve flight disruptions in New York and elsewhere. Some airports in the US Midwest saw another day of meaningful delays after a difficult Wednesday, but the storm's shifting trajectory steered much of the worst weather to the East Coast. A woeful forecast prompted New Jersey Governor Mikie Sherrill to declare a pre-emptive state of emergency on Wednesday night. "Heavy rain will continue across New Jersey throughout the day, with the risk of flash, river, and coastal flooding," Sherrill, who has urged travellers to wait until Friday, said on X. Jenny Sullivan, who was originally supposed to travel from Salt Lake City on Thursday morning, flew to the East Coast overnight instead. We "were supposed to leave Salt Lake City this morning, but we moved our flight to a red-eye last night to try to make it before the storm hit," Sullivan said after landing in Boston. Near 1715 GMT, there were about 3,300 flights delayed nationwide and more than 490 cancellations, according to FlightAware. Flights bound for Newark, New Jersey, were delayed an average of nearly four hours due to wind, while departures were averaging a 30-minute pushback, according to a US Federal Aviation Administration (FAA) website. Heavy winds were also delaying flights to New York's JFK Airport. New York's third major airport, LaGuardia, so far had seen the cancellation of more than one-quarter of its flights and the delay of nearly 40 percent. Flights were suspended on Thursday morning for a few hours at both JFK and LaGuardia due to heavy wind, the FAA said. The National Weather Service's latest forecast points to heavy snow over the Great Lakes and mountains in the Great Plains, the Pacific Northwest and California. The weather service signalled it expects heavy rains in the North-east and the mid-Atlantic, while the agency flagged a risk of "extreme cold" in southern Arizona. Transportation Secretary Sean Duffy has said US air travel was set to experience its busiest holiday season in 20 years, with a record of nearly 50,000 flights scheduled for Wednesday alone. In total, more than 305,000 flights are scheduled between December 21 and 27, he said. US airlines were waiving change fees due to the storm, which forecasters see building through Christmas Eve, with Christmas Day looking clearer. Currently almost 275,000 customers have lost power, with New York the most impacted state, followed by Connecticut and Michigan, according to Electric Choice. (AFP)

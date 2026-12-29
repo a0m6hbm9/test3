@@ -1,39 +1,3 @@
-### 澳洲南部野火警报升高 音乐节取消前两天活动
-
-*2026-12-29 02:20｜更新：2026-12-29 02:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608174.jpg%3Fver%3D74d9a224&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社墨尔本29日电） 澳洲南部大片地区今天接获可能发生「灾难性」野火的警报，气温飙升与强风助长在两个州造成危险的火灾条件。 维多利亚州（Victoria）与南澳州（South Australia）部分地区已实施全面禁火令，当局敦促位于高风险地区的民众撤离家园。
-
-官员警告，澳洲第2大城墨尔本面临「极高」火灾危险。
-
-在墨尔本以西约90分钟车程举行的知名音乐节Beyond the Valley表示，由于当接获极端高温、强风及火灾风险增加的警报，已取消前两天的活动。
-
-维多利亚州乡村消防局局长库克（Garry Cook）告诉澳洲广播公司新闻网（ABC）：「今天的情况极不稳定，一旦起火，将会非常难以控制。我们呼吁民众首先务必对周遭环境保持高度警觉。」
-
-澳洲长期饱受严重野火威胁。2019年底至2020年初的「黑色夏季」野火烧毁数百万公顷土地、摧毁数千栋房屋，并使多座城市笼罩在有害烟雾中。
-
-科学家表示，人为造成的气候变迁，使助长这类野火的极端条件发生机率，较工业化前的气候增加一倍。
-
-
----
-### 川普下令攻击古巴 安理会29日将召开紧急会议
-
-*2026-12-29 00:05｜更新：2026-12-29 00:36｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608114.jpg%3Fver%3Deecd6b76&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社纽约联合国总部28日电） 联合国安全理事会轮值主席表示，针对美国总统川普下令攻击古巴一事，安理会将于美东时间29日召开紧急会议。
-
-安理会现任轮值主席国赖比瑞亚宣布，这场由俄罗斯与中国要求召开的会议，将于美东时间29日早上10时（台湾时间晚间11时）开始，这也证实了俄罗斯稍早发布的会议召开消息。
-
-国际社会大多谴责美国于今天凌晨对哈瓦那一座海军造船厂发动的攻击。联合国秘书长古特瑞斯（Antonio Guterres）称此举违反国际法。
-
-古巴也要求安理会召开紧急会议，并否认川普所谓古巴对美国构成直接军事威胁的说法。川普以此作为下令发动攻击的理由。
-
-
----
 ### 古巴总统一身戎装　上街抗议美国空袭哈瓦那
 
 *2026-12-28 20:05｜更新：2026-12-28 20:40｜SWI swissinfo.ch*
@@ -568,7 +532,7 @@
 
 *2026-12-28 04:05｜更新：2026-12-28 04:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92603112.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92603112.jpg%3Fver%3De9f38af3&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝鲁特28日电） 黎巴嫩真主党（Hezbollah）表示，贝鲁特（Beirut）一家鞋厂今天因化学反应引发多起爆炸，爆炸发生后，居民纷纷逃离现场，并传出以色列发动空袭的消息。
 
@@ -590,7 +554,7 @@
 
 *2026-12-28 03:20｜更新：2026-12-28 03:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92603024.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92603024.jpg%3Fver%3D6522f3ff&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社渥太华27日电） 有报导指出，美国正准备对共产党执政的岛国古巴发动攻击，加拿大外交部长安南德今天呼吁美国与古巴遵守国际法、尊重国家主权。
 
@@ -604,7 +568,7 @@
 
 *2026-12-28 02:05｜更新：2026-12-28 02:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92602896.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92602896.jpg%3Fver%3D0ff50cac&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿27日电） 美国总统川普今天表示，基于对美中关系构成风险，他不会签署一项加强晶片出口规定的法案，但仍会让这项法案成为法律。
 
@@ -624,7 +588,7 @@
 
 *2026-12-28 02:05｜更新：2026-12-28 02:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92602910.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92602910.jpg%3Fver%3D573864de&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝尔格勒27日电） 温文儒雅的化学教授赛契奇（Radomir Saicic）代表塞尔维亚声势日益壮大、由学生主导的运动参选，今天当选塞尔维亚总统，他承诺要「改变国家的价值观」。
 
@@ -953,3 +917,173 @@
 黎国航空公司中东航空（Middle East Airlines）26日深夜宣布，取消36架往返贝鲁特的航班，部分原定今天上午停飞时段之前起飞的航班似乎也已取消。
 
 在首都南方的卡德（Khaldeh）地区，也有支持者试图封锁道路，引发紧张情势。黎巴嫩国家通讯社（NNA）报导，当地传出「密集枪声」后，安全部队介入。当地过去也曾发生部分居民与真主党之间的冲突。
+
+
+---
+### 哥伦比亚总统大砍40%官僚 专家质疑难以达成
+
+*2026-12-27 03:05｜更新：2026-12-27 03:40｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600361.jpg%3Fver%3Da6647f86&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社波哥大26日电） 哥伦比亚总统艾思普雷雅为因应不断扩大的财政赤字，下令缩减40%政府编制，预定2027年6月前达标。但专家质疑多数法定支出无法削减，此一瘦身幅度恐难达成。
+
+哥伦比亚右派总统艾思普雷雅（Abelardo de la Espriella）竞选时主张大幅缩减政府规模，灵感来自同为拉丁美洲右派领袖的阿根廷总统米雷伊（Javier Milei）。米雷伊以「电锯」模式推动紧缩，大幅删减政府支出。
+
+艾思普雷雅在社群平台X写道：「每个机构都必须证明自身存在的正当性，以及打算花费的每一分披索。」但他并未具体说明哪些机构将面临预算与人力删减。
+
+哥伦比亚今年赤字已达国内生产毛额（GDP）6.4%。现年48岁的艾思普雷雅表示，计画合并部会并裁撤部分机构与合约，以因应不断扩大的财政赤字。
+
+哥伦比亚国会已为此通过一项法案，除提高税收外，并授予总统为期6个月的临时权力以大幅删减支出。
+
+艾思普雷雅表示，希望2027年6月前瘦身40%。但专家指出此幅度不切实际，因为大多数公共支出，例如宪法保障的公共退休金以及地方政府拨款，都无法删减。
+
+哈维里亚纳大学（Javeriana University）经济学教授沙拉萨（Jose Mauricio Salazar）表示：「将政府官僚编制缩减40%，看来难以达成。」
+
+专家也警告，即便加上瘦身所节省的开支，以及增税法案带来的新税收，仍不足以弥补赤字。
+
+官方预估，哥伦比亚2027年预算赤字将达国内生产毛额9.4%。根据拉丁美洲暨加勒比海经济委员会（Economic Commission for Latin America and the Caribbean）资料，这是区域内仅次于巴西的第二大赤字。
+
+
+---
+### 面对美可能采取军事行动　古巴总统：绝不投降
+
+*2026-12-27 03:05｜更新：2026-12-27 03:41｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600375.jpg%3Fver%3D6b152e83&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社哈瓦那26日电） 在外界日益揣测美国可能对古巴采取军事行动之际，国营「格兰玛报」（Granma）报导，总统狄亚士-卡奈（Miguel Diaz-Canel）今天宣示，面对美方侵略绝不投降。
+
+根据法新社今天分析的飞航资料，美军过去24小时内将至少22架空中加油机调往距古巴仅约145公里的佛罗里达州基地，推升紧张情势。
+
+「格兰玛报」网站报导，狄亚士-卡奈在中部维拉克拉拉省（Villa Clara）与地方民意代表会面时表示：「我们完全了解所面临的挑战，以及国家遭受侵略的潜在危险。我们一直在为这种情况做准备，因为我们绝不会投降，也不会毫无防备。」
+
+多家美国媒体近日报导，白宫与五角大厦正拟定可能对古巴采取行动的计画。
+
+美国总统川普（Donald Trump）24日表示，他将在「未来几周」决定是否有必要对古巴发动军事行动。
+
+格兰玛报指出，狄亚士-卡奈还说，古巴正承受强大的经济压力，以及「心理战和对国家未来的种种揣测」，他承诺将以「智慧与冷静」因应。
+
+自1月以来，华府对古巴实施近乎全面的石油禁运，并制裁古巴机构与官员，使古巴严重的经济危机雪上加霜，国家濒临崩溃。
+
+
+---
+### 欧安组织动荡不已 挪威接任轮值主席国
+
+*2026-12-27 03:05｜更新：2026-12-27 03:41｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600389.jpg%3Fver%3D4009ff7b&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社日内瓦26日电） 欧洲安全暨合作组织（OSCE）轮值主席国瑞士今天表示，已就未来领导层达成协议，挪威将于2027年接任主席国，其后依序由亚塞拜然、奥地利与亚美尼亚接力。
+
+瑞士表示，在成员国致力处理因俄罗斯对乌克兰发动战争而引发的严重分歧之际，深陷危机的安全论坛欧安组织，已就未来领导层达成协议。
+
+瑞士外交部长凯西斯（Ignazio Cassis）今天晚间在社群平台X表示，经过在维也纳进行的会谈后，挪威将于2027年领导欧安组织，其后依序由亚塞拜然、奥地利与亚美尼亚轮值。
+
+欧安组织拥有57个成员国，是全球最大的区域安全组织。美国是其中成员，俄罗斯与乌克兰亦是。
+
+瑞士任期于12月届满之际，成员原先一直无法就下任轮值主席国达成共识。乔治亚先前申请担任主席国遭拒后，一直阻挠协议达成。
+
+协议达成后，乔治亚驻维也纳大使馆在X上表示：「乔治亚展现负责且具建设性态度，支持此一欧安组织的4年主席国方案。」
+
+凯西斯表示，这项协议若无成员国异议，将于12月31日生效，这是「确保欧安组织在未来4年维持延续性与行动能力的重大一步」。
+
+
+---
+### 美军大批机舰迫近古巴　军事行动可能性升温
+
+*2026-12-27 02:50｜更新：2026-12-27 03:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600345.jpg%3Fver%3Dfc9a4fbb&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿26日电） 美军在过去一天内，至少将22架空中加油机调往佛罗里达州，同时派遣搜救机与大型军舰逼近古巴外海，外界认为美军对古巴动武的机会持续上升。
+
+飞航追踪资料显示，3架美国空军搜救机正飞往佛罗里达岛礁（Florida Keys），另有一艘大型美国海军军舰，部署在古巴东南海岸外约37公里处。
+
+古巴仅距佛州约145公里，外界对美国恐以军事力量推翻古巴共产政府的揣测日益升温
+
+邮轮乘客24日在古巴东南外海目击「赫舍尔．伍迪．威廉斯号」（USS Hershel “Woody” Williams），舰上至少载有4架直升机。
+
+美国海军研究协会（US Naval Institute）曾将这类军舰形容为「海上浮动基地」，可执行包括支援「特种作战部队」等任务。
+
+飞航资料显示，3架HC-130J搜救机今天从乔治亚州的穆迪空军基地（Moody Air Force Base）飞往佛罗里达岛礁，其中至少一架往返两趟。
+
+穆迪空军基地是第71救援中队（71st Rescue Squadron）驻地，此中队专责在艰困条件下执行救援任务，并为直升机进行空中加油。
+
+美军南方司令部（Southern Command）发言人拒绝说明为何将这些军机调往佛州。
+
+这名发言人告诉法新社：「基于作战安全考量，我们不会证实或否认美军资产的位置或动向，也不会揣测是否参与军事行动。」
+
+这些飞抵佛州的空中加油机，分别降落在坦帕（Tampa）麦克迪空军基地（MacDill Air Force Base），以及杰克森维尔（Jacksonville）军民合用的希赛尔机场（Cecil Airport），机型包括KC-135空中加油机（KC-135 Stratotanker）与KC-46A加油机。
+
+根据飞航追踪平台ADS-B Exchange详细资料，这些军机最远是从华盛顿州的费加德空军基地（Fairchild Air Force Base）起飞，航程横跨整个美国本土。
+
+
+---
+### 以色列数千人反政府示威　爆发警民冲突
+
+*2026-12-27 01:05｜更新：2026-12-27 01:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600287.jpg%3Fver%3D58ade1d1&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社耶路撒冷26日电） 继一周前，一场反对新任总理艾森科特（Gadi Eisenkot）政府的集会演变为暴力冲突后，数千人今天再度响应以色列前总理尼坦雅胡（Benjamin Netanyahu）号召，走上特拉维夫（Tel Aviv）街头。
+
+抗议开始后不久，群众便冲破安全围栏，封锁市内一条主要道路。
+
+警方出动逾2000名警力，并表示有5名员警在与抗议民众的冲突中受伤，另逮捕3名「暴徒」。
+
+以色列10月底大选过后，尼坦雅胡于本月下台。他在随后数周不断抨击对手的执政联盟，指其仰赖代表以色列阿拉伯裔少数族群的政党，因此不具正当性。
+
+他将这些政党描绘为恐怖主义的支持者。在他上周发起、同样吸引数千人参与的抗议活动中，示威者高喊「阿拉伯人去死」，并攻击阿拉伯裔以色列人与记者。
+
+集会约于晚间8时30分开始，数千人挥舞以色列国旗，并高举标语，上面写着：「艾森科特，你真可耻。骗子、无赖、诈欺犯。」
+
+艾森科特昨天将矛头指向尼坦雅胡，表示：「如果空泛呼吁停止暴力后，紧接着又散布充满仇恨、虚假且卑劣的言论，这样的呼吁就毫无价值。」
+
+艾森科特已宣布，国家安全会议将于明天召开特别会议，讨论「以色列社会的暴力与煽动仇恨问题」。
+
+
+---
+### 波兰防长：疑俄无人机坠农田　距乌边界20公里
+
+*2026-12-27 00:20｜更新：2026-12-27 00:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600245.jpg%3Fver%3Df3228d38&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华沙26日电） 波兰国防部长科西尼亚克-卡梅什（Wladyslaw Kosiniak-Kamysz）在社群平台X发文表示，一架疑似来自俄罗斯的无人机，今天晚间坠落波兰东南部一处农田。
+
+科西尼亚克-卡梅什在X写道：「种种迹象显示，这架无人机的飞行被乌克兰军方阻拦。」
+
+这架无人机坠落在远离住宅建筑的农田，距离波兰与乌克兰边界约20公里。
+
+地方当局告诉法新社：「最有可能的情况是，这架无人机遭电子拦截设备瘫痪，飞行路径因此改变。」
+
+这起事件发生前一天，俄罗斯与乌克兰为期48小时的耶诞节停火刚告结束。停火结束约一小时后，俄罗斯便恢复对基辅（Kyiv）发动飞弹与无人机攻击。
+
+今天稍早，波兰战机在距离波兰海岸线约140公里的波罗的海国际水域上空，拦截一架俄罗斯侦察机。
+
+当局表示，这架侦察机未开启航空询答机，也未提交飞行计画，但并未侵犯波兰空域。
+
+自俄罗斯2022年2月全面入侵乌克兰以来，身为北大西洋公约组织（NATO）成员国的波兰，一直对可能发生的空域侵犯事件保持高度戒备。
+
+
+---
+### 以军空袭贝鲁特南郊锁定真主党参谋长　死讯未明
+
+*2026-12-27 00:05｜更新：2026-12-27 00:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600231.jpg%3Fver%3Dc6d70454&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社耶路撒冷26日电） 以色列军方今天表示，以军空袭黎巴嫩首都贝鲁特以南，锁定真主党军事部门首长。军方消息人士指出，目前尚未确认他是否身亡。
+
+以色列军方确认，攻击目标是伊萨（Bilal Abu Issa），并表示他「约一年前接任真主党参谋长一职」。
+
+以军声明指出，自2023年10月真主党（Hezbollah）为声援在加萨的巴勒斯坦组织哈玛斯（Hamas）而对以色列开战以来，伊萨是以色列暗杀的这个什叶派组织第3名军事领袖。
+
+黎巴嫩国营国家通讯社（NNA）报导，以色列敌军战机「空袭贝鲁特南郊杜哈特胡斯（Dohat al-Hoss）一处住宅大楼内的公寓」。
+
+法新社记者目击，遭空袭的公寓外墙严重受损，浓烟不断窜出，当地居民在一旁观看。
+
+以色列军方指控伊萨在2026年初的中东战争期间「指挥对以色列的作战行动」，并在「恢复真主党军事能力方面扮演重要角色」。
+
+一名以色列军方官员今晚告诉记者，军方预计未来几小时内就能确认伊萨是否身亡。

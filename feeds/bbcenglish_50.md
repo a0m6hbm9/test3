@@ -6,6 +6,14 @@ The Cuban government told its citizens to prepare for a possible US attack for y
 
 
 ---
+### Bombs and severed ties: What's next after US strikes on Cuba?
+
+*2026-12-29 01:01*
+
+The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.
+
+
+---
 ### Putin admits Russian cruise missile entered Finnish airspace
 
 *2026-12-28 20:03*
@@ -46,6 +54,14 @@ The actor and broadcaster said he 'felt completely at home' on the set of the BB
 
 
 ---
+### Hasina's foiled homecoming tests India's gamble on Bangladesh
+
+*2026-12-29 00:02*
+
+Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
+
+
+---
 ### 'Fireball' meteor shower to end the year and start 2027
 
 *2026-12-28 14:16*
@@ -62,27 +78,43 @@ England will need to make history to win the second Test against South Africa af
 
 
 ---
-### Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh
-
-*2026-12-28 10:58*
-
-Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.
-
-
----
-### Man accused of teen's murder appears in court
-
-*2026-12-28 12:02*
-
-Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.
-
-
----
 ### One of the few dogs in the world to wear contact lenses qualifies for Crufts
 
 *2026-12-28 21:34*
 
 Working bearded collie Shahla was facing retirement three years ago, now she's competing at Crufts.
+
+
+---
+### Trump said Cuba's drones and weapons were a threat - what do analysts believe?
+
+*2026-12-29 02:49*
+
+Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
+
+
+---
+### Trump chose a limited strike on Cuba - but what comes next is unclear
+
+*2026-12-29 02:51*
+
+The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.
+
+
+---
+### What we know so far about US attack on Cuba
+
+*2026-12-29 02:58*
+
+Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
+
+
+---
+### Cross-party MPs urge Burnham to condemn US strike on Cuba
+
+*2026-12-28 21:49*
+
+The group of MPs and peers say the US strike on Havana "bypasses the international rule of law".
 
 
 ---
@@ -94,11 +126,11 @@ Your guide to five gadgets set to launch next year, alongside some major expecte
 
 
 ---
-### Hasina's foiled homecoming tests India's gamble on Bangladesh
+### Samantha Morton says being in The Odyssey 'has changed my life'
 
-*2026-12-29 00:02*
+*2026-12-29 04:56*
 
-Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
+"I feel like the cat who's got the cream," says the actress, who's been nominated for a Golden Globe for her role.
 
 
 ---
@@ -134,6 +166,14 @@ Hibernian will have to close part of their North Stand for Scottish Premiership 
 
 
 ---
+### Man accused of teen's murder appears in court
+
+*2026-12-28 12:02*
+
+Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.
+
+
+---
 ### 1,000 goals would top winning Ballon d'Or - Ronaldo
 
 *2026-12-28 17:40*
@@ -155,14 +195,6 @@ Dare To closed down in January 2026 after safety concerns were aired to Bristol 
 *2026-12-28 16:05*
 
 Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.
-
-
----
-### Colder air to return to UK this week with chances for snow
-
-*2026-12-28 03:12*
-
-After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.
 
 
 ---

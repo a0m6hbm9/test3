@@ -1,3 +1,29 @@
+### 'New Kowloon waterfront walkway to improve over time'
+
+*2026-12-29 12:57*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883237_1_20261229123652.jpg&q=75"></div>
+
+The new waterfront link between West Kowloon Cultural District and Tai Kok Tsui opened on Monday. Photo courtesy of Information Services Department
+
+The Harbourfront Commission on Tuesday said a balance needed to be struck between the needs of pedestrians and cargo docks when the new waterfront path between West Kowloon and Tai Kok Tsui was planned. The walkway opened on Monday, running along the New Yau Ma Tei Typhoon Shelter and past the New Yau Ma Tei Public Cargo Working Area. Speaking on RTHK’s Backchat programme, the commission's chairman Ivan Ho explained that officials spent several years working with cargo operators there to revise site rules, allowing them to carve out space for pedestrians without disrupting the vital shipping trade. “All the building materials from the marine side land here, and then [are] distributed to different parts of Hong Kong,” he said. “This is a very important area for the economy of Hong Kong, which at the time being, cannot [be] relocated.” He said the project takes an ”incremental approach” – connecting the two locations first and then improving the passageway over time. With roughly 13 kilometres of the Hong Kong Island waterfront now connected from Kennedy Town to Shau Kei Wan, Ho also said city planners are shifting their focus to Kowloon. He noted that bridging Kowloon's remaining gaps, such as the Cheung Sha Wan market and the waterfront along the Kowloon City district, will be more challenging. Beyond walking paths, Ho also said the commission wants to pair green spaces with more food and drink options, moving from basic snack kiosks to outdoor dining moving forward.
+
+
+---
+### Hong Kong home prices fall again, rents hit record
+
+*2026-12-29 12:36*
+
+Hong Kong’s private residential property prices fell for a second straight month in November, government data show...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883229_1_20261229112119.jpg&q=75"></div>
+
+On an annual basis, small and medium-sized units rose 5.6 percent and large units rose 7.9 percent. File photo: RTHK
+
+Hong Kong’s private residential property prices fell for a second straight month in November, government data showed on Tuesday, while rents continued to climb to record highs. The Rating and Valuation Department’s private residential price index fell to 315.9 last month, down more than 0.7 percent from October. Despite the monthly decline, prices were nearly 5.8 percent higher than a year earlier and have gained 5.4 percent over the first 11 months of the year. Small and medium-sized units led the monthly softening, with prices down nearly 0.8 percent from October, while large-unit prices edged down about 0.2 percent. On an annual basis, small and medium-sized units rose 5.6 percent and large units rose 7.9 percent. Their cumulative gains over the first 11 months were 5.3 percent and 7.6 percent, respectively. Rents, by contrast, remained on an upward trajectory. The rental index reached 213.8 in November – a record high and its 13th consecutive monthly increase. It was up 0.09 percent from October and nearly 6.7 percent from a year earlier, bringing its cumulative gain for the first 11 months to 6.6 percent.
+
+
+---
 ### Motorists hail auto-clearance scheme at HZMB
 
 *2026-12-29 12:23*
@@ -599,25 +625,3 @@ Various land boundary checkpoints have been busy handling an influx of people at
 The Commerce Ministry says the findings will be released in due course. File photo: Xinhua
 
 China has completed two trade barrier investigations into US actions that undermine global production and supply chains and impede trading of green products, and will release the final findings at an appropriate time, the Ministry of Commerce said on Sunday. A spokesperson said the ministry has conducted the investigations in a fair, impartial and transparent manner and drawn conclusions in accordance with relevant laws and regulations. The two investigations were launched on March 27 as a reciprocal move after Washington launched two Section 301 investigations targeting China earlier that month, into claims of excess industrial capacity and forced labour. Beijing extended the probes by three months on September 27 to Sunday. The announcement by the Ministry of Commerce came days after the two countries agreed to extend their trade truce by six months to July 2027 and Beijing criticised legislation passed by US lawmakers to tighten export controls on chips crucial to artificial intelligence, saying it would disrupt the global trade order. (Xinhua & agencies)
-
-
----
-### Evening News on TV32 - Dec 27
-
-*2026-12-27 20:31*
-
-Evening News on TV32 - Dec 27
-
-- A health expert warns the flu outbreak may last until the Lunar New Year. - Financial Secretary Paul Chan embraces a bottom-line mentality to cope with uncertainties. - Cuba warns it won't surrender in the face of US aggression.
-
-
----
-### Israel steps up military campaign in Lebanon
-
-*2026-12-27 19:33*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883010_1_20261227193322.jpg&q=75"></div>
-
-An Israeli strike on Saturday south of Beirut killed Hezbollah military commander Mohammed Ali Sharf. Photo: Reuters
-
-Israel carried out a series of airstrikes in Lebanon's eastern Bekaa region, a Hezbollah stronghold, on Sunday, security officials and witnesses told Reuters, a day after it killed the Iran-backed group's military commander in a strike south of Beirut. The strikes mark an escalation in Israeli military action in Lebanon since Prime Minister Gadi Eisenkot took office earlier this month. Israel said its actions were intended to remove immediate threats to its civilians and forces. Israel's new Defence Minister Avigdor Lieberman said following the strikes that Israel would operate across all fronts to prevent its enemies from recovering, rebuilding their strength and threatening Israel again. Two airstrikes targeted a building in the village of Nabi Chit, three security officials told Reuters. They followed an Israeli military evacuation warning – the first in Lebanon since early September – urging residents of the building and neighbouring homes to move at least 300 metres away from what it said were Hezbollah facilities. Israel also carried out more than 17 airstrikes on the Shaara Heights near Nabi Chit, with eight fighter jets taking part in the attacks, two security officials and witnesses told Reuters. Two civil defence personnel were wounded in an airstrike as they headed to rescue a woman near the site of an earlier strike in Nabi Chit, Lebanon's civil defence said, adding that a vehicle was also damaged. The Bekaa Valley has been a regular target for Israeli strikes, including earlier this month when the Israeli military said it had struck Hezbollah's underground infrastructure there. Saturday's strike killed Hezbollah's military commander Mohammed Ali Sharf, known as Abu Issa, who oversaw planning operations and the rebuilding of capabilities, the group said. It was the closest strike to the Lebanese capital since a ceasefire agreed in June took effect. US-backed Lebanese President Joseph Aoun said the strikes this weekend constituted "a dangerous escalation and a flagrant violation of Lebanon's sovereignty and territorial integrity", and a new breach of international agreements and commitments. His comments come as his government mounts pressure on Hezbollah to disarm. Government decisions banning the group's military activities have been met with weeks of protests by Hezbollah, including staging their longest sit-in yet outside Lebanon's main airport. The sit-in, which blocked travellers’ access for hours and forced the airport in Beirut to cancel flights, was suspended on Sunday morning to prepare for Abu Issa's funeral procession, the group's Al-Manar TV reported. The airport announced the resumption of operations soon after. Eisenkot signalled on Sunday that further military action could follow. "We are strong and determined in facing our enemies. That is how we have acted and how we will continue to operate in the coming period," Eisenkot said in broadcast remarks at the start of his cabinet meeting in Jerusalem. The Israeli military have also been launching strikes in Gaza almost daily since Eisenkot took office, with the Hamas-run health ministry saying on Sunday that 10 Palestinians had been killed in the last 24 hours. The military also said on Sunday it had killed a Hamas commander in the West Bank. It also said its air force "eliminated" a person in southern Syria after a report of gunfire near one of its posts. The Syrian energy ministry said Israeli artillery shelling damaged a water pumping station the southern Quneitra province on Sunday. Following the series of Israeli attacks, Lieberman said in a post on X: "We will continue to strike our enemies with an iron fist and without mercy. The era of waiting for the enemy to strike us first is over." (Reuters)

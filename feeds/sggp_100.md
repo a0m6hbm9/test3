@@ -330,7 +330,7 @@
 
 *2026-12-29 10:11*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_29/quan-de-1111-page-0001-6435.jpg?w=800&ssl=1&quality=20"></div><p align="center"><em>鸣谢启事</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_29%2Fquan-de-1111-page-0001-6435.jpg&q=25"></div><p align="center"><em>鸣谢启事</em></p>
 
 岁序更新，辞旧迎新，春回大地之际，古芝关帝庙全体理事会成员谨向各华人社团、各会馆及社会各界热心人士致以诚挚的问候和美好的祝福，恭祝大家吉祥如意、瑞气盈门、身心康泰、阖家幸福！
 
@@ -538,13 +538,13 @@
 
 开幕仪式上，释传强上座致欢迎词，并介绍胡志明市华人佛教的发展历程。目前，全市华人寺院、精舍共有54座，僧尼约90位。华人佛教于1973年5月20日正式成立，先后由超尘长老、福光长老、德本长老、宗实长老等领导。2010年，释慧功和尚接任，2012年起实行5年一届任期规制，并先后担任3届华人佛教正代表。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_29/a1079592-09a1-46e5-ae35-be9186ef30b7-7057.jpeg?w=800&ssl=1&quality=65"></div><p align="center"><em>市越南佛教证明释日喜和尚向市华人佛教执委成员办法证书。曾原健/摄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_29%2Fa1079592-09a1-46e5-ae35-be9186ef30b7-7057.jpeg&q=70"></div><p align="center"><em>市越南佛教证明释日喜和尚向市华人佛教执委成员办法证书。曾原健/摄</em></p>
 
 大会同时总结上一届的工作活动成果。华人佛教与义安会馆曾联合举办多次“万人缘祈安普度大法会”；2026年4月21日至24日，承办世界华僧佛教会第十二届第三次会议，促进各国华人法师交流与弘法经验分享。此外，该单位积极推动僧众及居士佛学教育，鼓励学习佛法、建立正信。各寺院及精舍也积极参与慈善福利工作，通过扶助贫困家庭、赈济风灾水灾灾民、兴建爱心房屋等善举，发扬佛教慈悲济世精神。
 
 在2026至2031年任期，新一届代表委员会共有24名成员。释慧功和尚荣任僧长，释传强上座荣任正代表，副代表有释惟镇和尚、释了明上座及释明通上座；越文文书由释忠义法师担任，中文文书由陈健安居士担任，总务由释心德、释振宝法师负责，另有多位僧尼担任各职责。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_29/2dad2571-babc-457c-b978-bb5e5b95c176-9081.png?w=800&ssl=1&quality=70"></div><p align="center"><em>2DAD2571-BABC-457C-B978-BB5E5B95C176.png-nguoi-hoa</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_29%2F2dad2571-babc-457c-b978-bb5e5b95c176-9081.png&q=70"></div><p align="center"><em>2DAD2571-BABC-457C-B978-BB5E5B95C176.png-nguoi-hoa</em></p>
 
 市越南佛教理事会证明释日喜和尚向市华人佛教执委成员颁发证书。曾原健/摄
 
@@ -552,11 +552,11 @@
 
 释传强上座表示，承蒙佛教会的信任与推举，出任新一届正代表，深感荣幸与责任重大。未来将竭尽所能，团结华人僧尼及信众，推动华人佛教持续发展，并配合佛教教会宪章及《宗教信仰法》的相关规定，开创佛教事业新局面。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_29/img-6859-2774.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_29%2Fimg-6859-2774.jpeg&q=75"></div>
 
 市华人佛教正代表释传强上座（右）向释慧功和尚赠送礼物祝贺荣获二等劳动勋章。曾原健/摄
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_29/img-6860-5486.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>IMG_6860.jpeg- nguoi-hoa</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_29%2Fimg-6860-5486.jpeg&q=75"></div><p align="center"><em>IMG_6860.jpeg- nguoi-hoa</em></p>
 
 市华人佛教向释传强（左二）赠送礼物祝贺荣任正代表。曾原健/摄
 
@@ -564,11 +564,11 @@
 
 仪式上，多个单位向新一届执委赠送鲜花祝贺。华人佛教也分别向释慧功和尚及释传强上座赠送纪念品，祝贺前者荣获二等劳动勋章，后者荣任正代表。此外，华人佛教向市越南祖国阵线委员会捐助6000万元，支持兴建一间大团结屋。市越南祖国阵线委员会也向华人佛教颁发奖状，以表彰其积极参与社会公益及慈善工作的贡献。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_29/img-6861-964.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_29%2Fimg-6861-964.jpeg&q=75"></div>
 
 市华人佛教赞助捐建一间“大团结”屋6000万元。曾原健/摄
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_29/img-6862-9061.jpeg?w=800&ssl=1&quality=70"></div><p align="center"><em>IMG_6862.jpeg-nguoi-hoa</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_29%2Fimg-6862-9061.jpeg&q=75"></div><p align="center"><em>IMG_6862.jpeg-nguoi-hoa</em></p>
 
 市越南祖国阵线委员会向市华人佛教颁发奖状。曾原健/摄
 
@@ -582,7 +582,7 @@
 
 气象机构预报，南部地区天气将逐渐转为闷热干燥，民众在日常生活和生产经营过程中需严防火灾、爆炸及电气短路风险。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/nhiet-do-tphcm-sang-29-12-la-23-do-c-khi-do-nhiet-ke-gia-dinh-9730.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>12月29日上午，家用温度计测得胡志明市气温为23摄氏度。图：国英</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fnhiet-do-tphcm-sang-29-12-la-23-do-c-khi-do-nhiet-ke-gia-dinh-9730.jpeg&q=75"></div><p align="center"><em>12月29日上午，家用温度计测得胡志明市气温为23摄氏度。图：国英</em></p>
 
 据南部气象水文台消息稱，12月29日至31日期间，陆地冷高压维持稳定后趋于减弱。受北部冷空气减弱影响，南面海域的东北季候风逐渐减缓，仅维持中等强度。
 
@@ -704,7 +704,7 @@
 
 南部气象水文台表示，加强冷空气向南扩散，导致南部地区气温下降，南部东区夜间及清晨天气较为凉爽。此前，12月27日，南部大部分地区气温下降1至2摄氏度。同奈省斜莉气象站录得最低气温为摄氏19.8度。胡志明市的土龙木和芽皮站气温分别为22.5及23.5摄氏度。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1798420656197-618762590631194436-618762590631194436-640be69ca05dc1d65b72a39c268ca838-2051.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市民众清晨穿上保暖外套。图：黄朝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1798420656197-618762590631194436-618762590631194436-640be69ca05dc1d65b72a39c268ca838-2051.jpg&q=75"></div><p align="center"><em>胡志明市民众清晨穿上保暖外套。图：黄朝</em></p>
 
 南部气象水文台预测，12月28日，南部地区大范围天气晴朗，最高气温普遍介于31至34摄氏度。胡志明市白天气温约33摄氏度，夜间则降至22摄氏度左右。
 
@@ -774,7 +774,7 @@
 
 *2026-12-29 08:46*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_29/img-9807-4316.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴哈瓦那一处军事设施遇袭现场。图片：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9807-4316.jpeg&q=75"></div><p align="center"><em>古巴哈瓦那一处军事设施遇袭现场。图片：新华社</em></p>
 
 据新华社报道，美国12月28日军事打击古巴后，联合国安理会定于12月29日就古巴局势举行紧急会议。
 
@@ -794,7 +794,7 @@
 
 在12月29日的交易时段内，全球金融市场呈现分化走势，投资者正密切评估美国针对古巴发动军事打击带来的影响，以及华盛顿与德黑兰之间开展对话的前景。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/gia-dau-29-12-2130-6398.png?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月29日交易时段国际油价走势。图：OIL PRICE</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fgia-dau-29-12-2130-6398.png&q=75"></div><p align="center"><em>2026年12月29日交易时段国际油价走势。图：OIL PRICE</em></p>
 
 据能源资讯网站《油价网》（Oil Price）报道，国际油价在短线快速冲高后再度回落。其中，布伦特原油期货报每桶90.15美元，下跌0.72%；美国西德克萨斯轻质原油（WTI）期货小幅反弹0.28%，升至每桶80.13美元，此前该品种一度下跌1.3%。
 
@@ -846,7 +846,7 @@
 
 据越通社报道，2026年，越南开展了多项重要外交活动，为提升越南在国际舞台上的地位和威望作出了贡献。对于海外越南人社群而言，国家取得的外交成就不仅激发了民族自豪感，也进一步增强了他们的信心，拓展了融入国际社会的机遇，并更好地发挥连接越南与所在国的桥梁作用。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075302-525.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月26日，韩国越南人总会主席陶俊雄在旅居蔚山越南人协会执行委员会成立仪式上发表讲话。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075302-525.jpg&q=75"></div><p align="center"><em>2026年12月26日，韩国越南人总会主席陶俊雄在旅居蔚山越南人协会执行委员会成立仪式上发表讲话。图：越通社</em></p>
 
 接受越通社驻首尔记者采访时，韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄表示，2026年，越南充满活力、保持稳定、展现自信的国家形象日益鲜明，成为全球价值链中负责任、值得信赖的合作伙伴，并在地区和国际事务中拥有越来越大的发言权。他对过去一年越南发生的三大变化印象尤为深刻，包括高科技合作和绿色经济实现突破、坚定推进体制改革，以及海外越南人群体的地位日益提升。
 
@@ -874,13 +874,13 @@
 
 12月28日，古巴外交部长布鲁诺·罗德里格斯·帕里利亚（Bruno Rodríguez Parrilla）宣布，古巴决定与美国断交。此前，古巴首都哈瓦那雷格拉区卡萨布兰卡地区一处隶属于古巴军事企业体系的设施遭到袭击。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_28/1000045417-8820.png?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴外交部长布鲁诺·罗德里格斯·帕里利亚。（图片：越雄／越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2F1000045417-8820.png&q=75"></div><p align="center"><em>古巴外交部长布鲁诺·罗德里格斯·帕里利亚。（图片：越雄／越通社）</em></p>
 
 据越通社驻哈瓦那记者报道，罗德里格斯在接受媒体采访时表示，古巴将规定美国外交人员离境的期限，同时根据双方达成的移民协议，暂停遣返古巴移民的航班。
 
 同样在12月28日，多个国家纷纷发声，反对针对古巴的军事行动，同时呼吁有关各方保持克制，避免局势进一步紧张，并在尊重国际法和国家主权的基础上，通过对话解决分歧。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_28/1000045415-9512.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2F1000045415-9512.png&q=75"></div>
 
 2026年12月28日，古巴哈瓦那港附近一栋受损建筑。图片：新华社/越通社。
 
@@ -1744,7 +1744,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 阮氏波（证件姓名：Nguyễn Thị Ba），77岁，现与丈夫居住在西宁省（原隆安省）美禄乡顺南邑。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_22/img-6309-6486-2914.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>女儿阮氏波照料阮氏鸾。求助者供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_22%2Fimg-6309-6486-2914.jpeg&q=75"></div><p align="center"><em>女儿阮氏波照料阮氏鸾。求助者供图</em></p>
 
 阮氏波患有高血压20多年，疫情期间开始出现肾病，当时仅靠服药控制病情。两年多前，肾病逐渐恶化，必须接受洗肾治疗，至今一直在7A军医医院洗肾，每周3次。由于病情严重，也引发其他并发症，包括高血压、甲状腺肿及心脏衰竭等。每月医疗费用约需600万元，对家庭而言是一笔沉重的负担。
 
@@ -2790,7 +2790,7 @@ quangcaohoavan09@gmail.com;
 
 12月28日，《西贡解放报》与西贡供水总公司（SAWACO）联合举办“供水行业数字化转型：触达便民服务，开启数字未来”座谈会。此次活动彰显了双方携手将科技带入每一户居民、共同建设智能、安全及可持续供水系统的承诺。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_28/2aobormal3emu91epwswchjg7oeuvqyst1z0b14y-1-8955jpg-8765.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>各位代表在《西贡解放报》大楼出席“供水行业数字化转型：触达便民服务，开启数字未来”座谈会。图：黄雄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_28%2F2aobormal3emu91epwswchjg7oeuvqyst1z0b14y-1-8955jpg-8765.jpg&q=75"></div><p align="center"><em>各位代表在《西贡解放报》大楼出席“供水行业数字化转型：触达便民服务，开启数字未来”座谈会。图：黄雄</em></p>
 
 在座谈会开幕致辞中，《西贡解放报》副总编辑范文长表示，此次座谈会对于具体落实SAWACO 2025—2030年任期党部大会决议，以及“2025—2030年提升客户服务质量”计划具有切实意义。
 
@@ -2798,7 +2798,7 @@ quangcaohoavan09@gmail.com;
 
 SAWACO副总经理阮文登认为，在胡志明市大力推进智慧城市、数字政府和数字经济建设的背景下，数字化转型已成为必然要求。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bcgmbliv/2026_12_28/2aoborma9hnvhwymc6npfkuosnnpqzweqdn1vw2q-5449.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>SAWACO副总经理阮文登在“供水行业数字化转型：触达便民服务，开启数字未来”座谈会上发言。图：黄雄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbcgmbliv%2F2026_12_28%2F2aoborma9hnvhwymc6npfkuosnnpqzweqdn1vw2q-5449.jpg.webp&q=75"></div><p align="center"><em>SAWACO副总经理阮文登在“供水行业数字化转型：触达便民服务，开启数字未来”座谈会上发言。图：黄雄</em></p>
 
 ﻿SAWACO副总经理阮文登在“供水行业数字化转型：触达便民服务，开启数字未来”座谈会上发言。图：黄雄
 
@@ -2808,7 +2808,7 @@ SAWACO不仅推进内部流程数字化，还对服务处理时限作出具体�
 
 该单位还定期检查并优化繁琐手续。特别是，将各项服务整合到客户服务应用程式后，民众无需前往分支机构，即可轻松办理登记、提交申请并在线查询办理进度，从而节省时间和费用，提高办事透明度。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bcgmbliv/2026_12_28/2aoborma6iggzbtzbuusm2761xftyqsrsdtlura8-368.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>《西贡解放报》副总编辑范文长和副总编辑范氏云英向出席座谈会的嘉宾赠花致谢。图：黄雄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbcgmbliv%2F2026_12_28%2F2aoborma6iggzbtzbuusm2761xftyqsrsdtlura8-368.jpg.webp&q=75"></div><p align="center"><em>《西贡解放报》副总编辑范文长和副总编辑范氏云英向出席座谈会的嘉宾赠花致谢。图：黄雄</em></p>
 
 ﻿《西贡解放报》副总编辑范文长和副总编辑范氏云英向出席座谈会的嘉宾赠花致谢。图：黄雄
 

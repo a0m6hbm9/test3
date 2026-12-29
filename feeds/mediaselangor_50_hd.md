@@ -1,10 +1,64 @@
+### 安华促各造善用任期 专注造福人民与经济发展
+
+*2026-12-29 05:23｜马新社*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F65780f4972a1c7b98545dbee1109d36a.jpg&q=75"></div><p align="center"><em>安华促各造善用任期 专注造福人民与经济发展</em></p>
+
+（怡保29日讯） 首相拿督斯里安华 强调，各方须充分利用本届政府任期所剩的一年时间，专注于行政事务、人民福祉及国家经济发展。
+
+他表示，政治上的纷纷扰扰仅限于精英阶层及一些关注（政治）的人，但这些纷扰无助于解决人民的问题。
+
+另一方面，他说，已指示国家灾害管理机构（NADMA）及所有相关机构，全力援助登嘉楼、吉兰丹、柔佛及彭亨的水灾灾民。
+
+他也希望下周顺利向每名学生发放200令吉开学援助金，以及中六生的2500令吉援金。
+
+同时，他促请加快防洪及沟渠和河流疏通工程，以解决水灾问题。
+
+此外，安华要求马来西亚皇家警察、大马反贪污委员会及执法机构，继续采取严厉行动打击毒品走私、贪污及罪案，无需等待新指示。
+
+他说，当局必须立即采取果断且全面的措施，因为毒害已断送数十万年轻人的前途，却让少数不负责任者从中牟利。
+
+他强调，政治风波不应妨碍执法机构执行打击走私、贪污及罪案的任务，同时须确保在本届政府任期届满前所剩的一年内，继续以人民福祉为优先。
+
+標籤：首相、安华、NADMA、任期届满
+
+
+---
+### 大马谴责美国袭击古巴事件 吁国际社会介入免局势升级
+
+*2026-12-29 04:59｜马新社*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F04%2F380b86eeb3b3fb396ab054b0a1b57dd2.jpg&q=75"></div><p align="center"><em>大马谴责美国袭击古巴事件 吁国际社会介入免局势升级</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F46be63c72b1aeff7b73dbd416b090351.jpg&q=75"></div>
+
+（吉隆坡29日讯）马来西亚谴责周一发生的古巴遇袭事件，有关行动严重违反《联合国宪章》，并呼吁国际社会紧急介入，以防止该区域局势进一步动荡。
+
+外交部周二（28日）发文告指出，这项袭击严重违反主权及领土完整原则，也违背联合国宪章和国际法中关于禁止使用武力的规定。
+
+外交部说，在这个关键时刻，各方必须保持最大程度的克制，避免局势进一步升级，进而导致区域局势动荡。
+
+“马来西亚重申，必须充分尊重国际法，通过对话与外交途径解决争端。
+
+“马来西亚呼吁国际社会包括联合国采取紧急行动，缓和局势，并恢复区域和平与稳定。”
+
+联合国秘书长古特雷斯也谴责有关袭击，形容此举违反国际法，并呼吁各方避免局势进一步升级。
+
+古巴总统迪亚斯卡内尔称此次袭击规模有限，但完全没有正当理由。
+
+据报道，美国总统特朗普声称，美军摧毁了位于哈瓦那港的一处军事设施及海军造船厂，并指有关设施用于制造攻击型无人机。
+
+標籤：遇袭、联合国宪章、外交部
+
+
+---
 ### 否认为撤换扎希而改组内阁 安华：对方早已辞职
 
 *2026-12-29 04:49｜马新社*
 
 首相拿督斯里安华驳斥指控，否认曾为撤换副首相拿督斯里阿末扎希而进行内阁改组，并强调阿末扎希早在内阁改组前就已辞职。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/089a0985cad3d8e8fd7ec5938da4c83f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>否认为撤换扎希而改组内阁 安华：对方早已辞职</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F089a0985cad3d8e8fd7ec5938da4c83f.jpg&q=75"></div><p align="center"><em>否认为撤换扎希而改组内阁 安华：对方早已辞职</em></p>
 
 （吉隆坡29日讯）首相拿督斯里安华驳斥指控，否认为撤换副首相拿督斯里阿末扎希而进行内阁改组，并强调阿末扎希早在内阁改组前就已辞职。
 
@@ -36,11 +90,11 @@
 
 市议员普遍认同雪州政府为商家提供两年营业执照的新措施有助减轻商家行政负担，但认为当局仍须厘清评估标准、简化申请程序，并确保新旧商家公平受惠。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/e0585c70ac1af9ece85a77f89adc604d.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>两年营业执照减商家负担 市议员吁评估标准公平落实</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe0585c70ac1af9ece85a77f89adc604d.png&q=75"></div><p align="center"><em>两年营业执照减商家负担 市议员吁评估标准公平落实</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/419c92806c8fe4fd0cbc1dede055c3a5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F419c92806c8fe4fd0cbc1dede055c3a5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/3cd73758e831e240235b56e53c6a6b52.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F3cd73758e831e240235b56e53c6a6b52.jpg&q=75"></div>
 
 （莎阿南29日讯）雪兰莪州政府明年起为合规纪录良好的商家提供两年营业执照，受访雪州地方政府市议员普遍认同新措施有助减轻商家行政负担，但认为当局仍须厘清评估标准、简化申请程序，并确保新旧商家公平受惠。
 
@@ -54,7 +108,7 @@
 
 他们也指出，政策成效不应只以审批速度作为衡量标准，还应考量商家满意度、行政程序是否真正简化，以及地方政府是否定期收集业者反馈，确保两年营业执照制度切实回应商家的经营需求。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/af47dac7f85b79f40809bb0f20ac9925.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Faf47dac7f85b79f40809bb0f20ac9925.jpg&q=75"></div>
 
 据《雪兰莪媒体》此前报道，雪州地方政府、旅游及新村事务行政议员拿督黄瑞林指出，这项 “雪州人民速度”的政策 （Dasar Speed Rakyat）旨在减少官僚程序、节省时间，并简化商家与地方政府之间的事务。
 
@@ -68,7 +122,7 @@
 
 不过，他指出，梳邦再也市政厅（MBSJ）目前尚未深入讨论合规纪录的具体评估标准，但他认为，有关条件必须公开透明，并制定具体及可量化的准则，同时通过官方网站公布，让商家清楚了解申请资格。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/3d2768676e09b91ad61701c308df5d1e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F3d2768676e09b91ad61701c308df5d1e.jpg&q=75"></div>
 
 针对新商家可能因缺乏过往经营纪录而无法申请两年执照的问题，他建议地方政府也应让新业者享有同样待遇，惟一旦出现违规行为，营业执照仍可依法吊销。
 
@@ -88,7 +142,7 @@
 
 谈及政策成效，他认为不能单以审批速度作为衡量标准，还应检视繁文缛节是否减少，以及市政厅是否定期收集商家意见，并根据反馈持续改善执行方式。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/a6717b3cedc8b52c4fd3f2a7bc497452.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fa6717b3cedc8b52c4fd3f2a7bc497452.jpg&q=75"></div>
 
 加影市议员陈狄源指出，地方政府若要加快审批速度，除了简化程序也必须增加执照组及建筑管制组的人手。
 
@@ -122,7 +176,7 @@
 
 *2026-12-29 04:34｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/745f6ec0e9b7a66d7087d36616fb53e8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>政府重组合法稻米种子分配机制 确保透明公平·惠及稻农</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F745f6ec0e9b7a66d7087d36616fb53e8.jpg&q=75"></div><p align="center"><em>政府重组合法稻米种子分配机制 确保透明公平·惠及稻农</em></p>
 
 （吉隆坡29日讯）农业及粮食安全部将重组合法稻米种子（BPS）补贴配额的分配机制，确保有关机制更透明、公平及奏效。
 
@@ -142,7 +196,7 @@
 
 *2026-12-29 04:13｜蔡琦淮*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/924868d70a66b8c534dedfbfc20c4982.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>龙邦诊所后巷封闭6年 长者绕道繁忙公路求医</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F924868d70a66b8c534dedfbfc20c4982.jpg&q=75"></div><p align="center"><em>龙邦诊所后巷封闭6年 长者绕道繁忙公路求医</em></p>
 
 （龙邦29日讯）龙邦政府诊所后方小路自行动管制令（MCO）关闭后，至今仍未开放，导致老村民被迫取道繁忙的联邦公路，走到诊所就医，对行人构成安全风险。
 
@@ -154,7 +208,7 @@
 
 ”大部分村民都是步行或以脚车代步，过去多年都是取用安康路前往诊所看诊或复诊。“
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fd3159aa18c7c7c0dfefeebfec4a53b5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ffd3159aa18c7c7c0dfefeebfec4a53b5.jpg&q=75"></div>
 
 邓月嫦说，自从安康路被封后，村民唯有取道车水马龙的联邦公路到诊所，惟该路段车流繁忙，去年有村民骑脚车时前往诊所时，为闪避车辆而坠入沟渠和受伤。
 
@@ -174,7 +228,7 @@
 
 *2026-12-29 03:59｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/cb4015773e94811d1719081e8c6ba22d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>全国今早尚有6516灾民 仍滞留临时疏散中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fcb4015773e94811d1719081e8c6ba22d.jpg&q=75"></div><p align="center"><em>全国今早尚有6516灾民 仍滞留临时疏散中心</em></p>
 
 （吉隆坡29日讯）截至今早8时，全国5个州属尚有6516名灾民，仍被安置在多个临时疏散中心（PPS）。
 
@@ -242,9 +296,9 @@
 
 *2026-12-29 03:45｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/5f44f2386020600005252598be19b3c0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普突转态 称台湾是”中国一部分“</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5f44f2386020600005252598be19b3c0.jpg&q=75"></div><p align="center"><em>特朗普突转态 称台湾是”中国一部分“</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7bde1e248160aff2cba62a0acbe4c64a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7bde1e248160aff2cba62a0acbe4c64a.jpg&q=75"></div>
 
 （华盛顿29日讯）美国总统特朗普周日（27日）将台湾称为“中国的一部分”，而这一表态与美国长期以来，在台湾问题及对华政策上的立场相悖。
 
@@ -284,7 +338,7 @@
 
 随着雪兰莪州发展步伐加快，城市地区兴建废料转能源厂（WTE）有望缓解垃圾填埋场空间不足的问题。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0c103964203a47e8171ed293c9082841.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州垃圾处理空间有限 废料转能源厂成可行方案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0c103964203a47e8171ed293c9082841.jpg&q=75"></div><p align="center"><em>雪州垃圾处理空间有限 废料转能源厂成可行方案</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F16deb8f39cb8411e35705a4e560e2d2d.jpg&q=75"></div>
 
@@ -298,7 +352,7 @@
 
 他日前在莎阿南市政厅会议中心出席2026年雪州地方政府大会期间，接受《雪兰莪媒体》访问时，这么指出。当天举行的论坛主题为“城市化进程中的固体废料赋能”。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/89f24a37c788c5e14e7870cb46526b11.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F89f24a37c788c5e14e7870cb46526b11.jpg&q=75"></div>
 
 再因阿兹里认为，德国落实的固体废料管理模式，可作为雪州发展废料转能源设施的参考，尤其是如何让当地居民直接受惠。
 
@@ -312,7 +366,7 @@
 
 他也认为，州政府在计划初期有必要提供财政支持，因为兴建废料再生能源厂所需的成本相当高。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/cd166442aa413f69773d31a66fadca01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fcd166442aa413f69773d31a66fadca01.jpg&q=75"></div>
 
 不过，他相信，这项投资从长远来看可为州政府带来回报，同时推动更具永续性的固体废料管理方式。
 
@@ -338,9 +392,9 @@
 
 *2026-12-29 03:07｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/74145d7a1f9debe8d258350bab7bcc94.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华邀扎希重返内阁 出任首相署部长掌特别事务</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F74145d7a1f9debe8d258350bab7bcc94.jpg&q=75"></div><p align="center"><em>安华邀扎希重返内阁 出任首相署部长掌特别事务</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/ba520bf7c635f79f8febbf6127125de0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fba520bf7c635f79f8febbf6127125de0.png&q=75"></div>
 
 （怡保29日讯）首相拿督斯里安华指出，前副首相拿督斯里阿末扎希博士将受邀重返内阁，出任掌管特别事务的首相署部长。
 
@@ -362,7 +416,7 @@
 
 龙邦新村民众会堂急需撥款提升，以便為村民提供舒適的活动場所。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ad73523ba4cd78a3f0f01746eba83ba0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>盼获拨款提升民众会堂 邓月嫦：多项设施损坏</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fad73523ba4cd78a3f0f01746eba83ba0.jpg&q=75"></div><p align="center"><em>盼获拨款提升民众会堂 邓月嫦：多项设施损坏</em></p>
 
 （龙邦29日讯）龙邦新村民众会堂急需拨款提升，以便为村民提供舒适的活动场所。
 
@@ -376,7 +430,7 @@
 
 ”然而，会堂的电箱并未同步更新，由于电力不足，每当开启超过一台冷气时，都会出现跳电情况，令冷气设备‘可看不可用’。 ”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fd3159aa18c7c7c0dfefeebfec4a53b5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ffd3159aa18c7c7c0dfefeebfec4a53b5.jpg&q=75"></div>
 
 同时，邓月嫦说，民众会堂的厕所和锌板都已非常老旧，如厕所马桶经常阻塞，多次请人疏通却仍无法根治问题，锌板也因破损而出现漏水情况。
 
@@ -384,7 +438,7 @@
 
 龙邦新村今年获拨17万令吉新村拨款，以提升沟渠、篮球场与局部路段。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/9c0fabd5f0ee55a4922d4d5d01a629ac.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州拨15万提升李金狮新村民众会堂 蔡伟杰：打造舒适社区活动空间</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F9c0fabd5f0ee55a4922d4d5d01a629ac.jpg&q=75"></div><p align="center"><em>雪州拨15万提升李金狮新村民众会堂 蔡伟杰：打造舒适社区活动空间</em></p>
 
 標籤：龙邦新村、邓月嫦、民众会堂
 
@@ -394,7 +448,7 @@
 
 *2026-12-29 03:00｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/476a0310c39763916ed5eabf6b19cf67.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华：法迪拉成唯一副揆 卢卡尼斯曼受委高教部长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F476a0310c39763916ed5eabf6b19cf67.png&q=75"></div><p align="center"><em>安华：法迪拉成唯一副揆 卢卡尼斯曼受委高教部长</em></p>
 
 （怡保29日讯）首相拿督斯里安华今日宣布，随着拿督斯里阿末扎希哈末辞去副首相职，拿督斯里法迪拉目前成为昌明政府内阁中唯一的副首相。
 
@@ -414,7 +468,7 @@
 
 *2026-12-29 02:43｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/106860ad38a56abdeb683fb551d47ff0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>垂直学校试点计划锁定4地点 倪可敏：满足高密度住宅需求</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F106860ad38a56abdeb683fb551d47ff0.webp&q=75"></div><p align="center"><em>垂直学校试点计划锁定4地点 倪可敏：满足高密度住宅需求</em></p>
 
 （吉隆坡29日讯）房屋及地方政府部长倪可敏指出，该部已鉴定4个地点，用于实施垂直学校试点计划，以满足高密度住宅区对教育设施的需求，并确保城市发展与充足的社会设施配套同步推进。
 
@@ -426,7 +480,7 @@
 
 倪可敏提到，社会设施的规划必须将人口结构变化纳入考量，根据大马统计局数据，国内平均家庭人数从2022年的3.8人降至2024年的3.7人，同时家庭总数及住宅单位数量则有所增加。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/3c241bdc737e03330645ef0dd057faf1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F3c241bdc737e03330645ef0dd057faf1.jpg&q=75"></div>
 
 他表示，城市发展不仅须满足居民的物质需求，也必须保障社区的社会福祉、安全、隐私及舒适度。
 
@@ -674,50 +728,6 @@
 
 
 ---
-### 两年营业执照应保留弹性 陈芳心促提供费用优惠
-
-*2026-12-29 00:00｜刘淑美*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F8635e7e19a91ff11071226d82b422863.jpg&q=75"></div><p align="center"><em>两年营业执照应保留弹性 陈芳心促提供费用优惠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F9b9563cb1ab96634d911f925175c3b36.jpg&q=75"></div>
-
-（莎阿南29日讯）马来西亚食品厂商联合会总会长陈芳心赞成将营业执照改为 每两年更新一次 ，但建议政府为第二年的执照费用提供特别折扣，以减轻商家的现金流负担。
-
-他说，若商家必须一次过缴付 两年的执照 费用，等于提前动用第二年的营运资金，因此政府应提供适当优惠，而非直接向商家征收全额费用。
-
-“这等于要求商家在一年内缴付两年的执照费。如果没有任何优惠，商家为何要提前把资金交给政府？毕竟，他们原本可以每年按时缴费，除非本身的资金流动非常充裕。”
-
-他指出，目前各行业的营业执照费用介于1000至2000令吉，实际收费则视行业性质及经营模式而定，包括是否设有冷冻、冷藏设备或办公室等。
-
-陈芳心认为，执照更新制度应保留弹性，让商家自行选择每年或每两年更新一次，可参考驾驶执照或护照的更新方式，而不应强制所有商家采用两年更新制度。
-
-“我并不反对两年更新执照的构想，但希望政府赋予商家选择权，同时提供适当折扣和伸缩性。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2016%2F02%2Fac5576ae524cb98cfe8fd858fc6f66a0.jpg&q=75"></div>
-
-据《雪兰莪媒体》此前报道，雪州地方政府、旅游及新村事务行政议员拿督黄瑞林在2026年11月期间指出，这项“雪州人民速度”的政策（Dasar Speed Rakyat）旨在减少官僚程序、节省时间，并 简化商家与地方政府 之间的事务。
-
-“大臣已指示，凡是没有问题、未被列入黑名单且拥有良好纪录的商家，营业执照可获批为期两年，这是全新的突破，也是所有商家的好消息。他们可以一次缴付两年的执照费用，之后才进行重新评估。”
-
-营运成本上涨加重负担 陈芳心促政府与业界对话
-
-在行政程序方面，陈芳心认为，地方政府目前已逐步落实电脑化及线上服务，包括营业执照和门牌税更新，商家无需亲自携带文件到柜台办理，办事便利性较以往有所提升。
-
-至于无法更新营业执照的厂家，他指出，主要是因为拖欠罚款，只要清还相关款项，便可继续办理更新手续。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fwp-content%2Fuploads%2F2025%2F07%2Fmb-new.jpg&q=75"></div>
-
-陈芳心也透露，目前雪州新设立工厂的营业执照须每6个月更新一次，但商家仍需一次过缴付全年的执照费用，增加业者的资金负担。
-
-“目前市场行情欠佳，人工及各项营运成本持续上涨，但产品价格却不能随意调高，即使只是小幅度起价，累积起来也会加重商家的经营压力。”
-
-他表示，已就上述问题向雪州行政议员反映，并建议政府在推行或调整营业执照相关规定前，先与商会、行业工会及其他商业组织展开对话，听取实际经营者的意见，再制定合适的执行方式。
-
-標籤：执照、陈芳心、营业执照、雪州人民速度政策
-
-
----
 ### 泗里街接连发生枪击案 警方追查涉案嫌犯
 
 *2026-12-28 11:41｜雪兰莪媒体团队*
@@ -890,63 +900,47 @@
 
 
 ---
-### 和丰获350万额外拨款 安华：修复维护人民设施
+### 两年营业执照应保留弹性 陈芳心促提供费用优惠
 
-*2026-12-28 10:03｜马新社*
+*2026-12-29 00:00｜刘淑美*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F41a57a30e759e02a5e9abe913862278c.png&q=75"></div><p align="center"><em>和丰获350万额外拨款 安华：修复维护人民设施</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F8635e7e19a91ff11071226d82b422863.jpg&q=75"></div><p align="center"><em>两年营业执照应保留弹性 陈芳心促提供费用优惠</em></p>
 
-（和丰28日讯）首相拿督斯里安华宣布发放350万令吉额外拨款予和丰国会选区，以修复及维护当地的人民设施。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F9b9563cb1ab96634d911f925175c3b36.jpg&q=75"></div>
 
-他指出，其中200万令吉获批准用于立即修补道路坑洞、修葺受损房屋及整修受水灾影响的设施，无需等到防洪工程全面竣工。
+（莎阿南29日讯）马来西亚食品厂商联合会总会长陈芳心赞成将营业执照改为 每两年更新一次 ，但建议政府为第二年的执照费用提供特别折扣，以减轻商家的现金流负担。
 
-他说，另有50万令吉充作该区一带学校教师办公室的维修经费，余下100万令吉则用于提升伊斯兰及非伊斯兰宗教场所。
+他说，若商家必须一次过缴付 两年的执照 费用，等于提前动用第二年的营运资金，因此政府应提供适当优惠，而非直接向商家征收全额费用。
 
-“这包括修葺民宅及提升宗教场所。至于清真寺和祈祷所的拨款，如同州政府秘书所知，我们根据州伊斯兰宗教理事会的建议及意见处理。
+“这等于要求商家在一年内缴付两年的执照费。如果没有任何优惠，商家为何要提前把资金交给政府？毕竟，他们原本可以每年按时缴费，除非本身的资金流动非常充裕。”
 
-“但我们也关注其他宗教，包括兴都教、基督教及佛教的宗教场所，我批准额外拨款100万令吉。”
+他指出，目前各行业的营业执照费用介于1000至2000令吉，实际收费则视行业性质及经营模式而定，包括是否设有冷冻、冷藏设备或办公室等。
 
-他今日在“与和丰社群人民宴会”上致词时，这么说。
+陈芳心认为，执照更新制度应保留弹性，让商家自行选择每年或每两年更新一次，可参考驾驶执照或护照的更新方式，而不应强制所有商家采用两年更新制度。
 
-安华也保证，防洪工程以及乡区和原住民村落的道路设施工程，将尽快通过执行协调单位（ICU）于明年初执行。
+“我并不反对两年更新执照的构想，但希望政府赋予商家选择权，同时提供适当折扣和伸缩性。”
 
-安华也在会上向5名受惠者分发开学援助金，并移交昌明设备予5名大专生，以及通过昌明社区繁荣计划@B40企业家扶持计划（SejaTI MADANI@Usahawan B40），向5名从事食品及缝纫业的本地企业家发放援助。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2016%2F02%2Fac5576ae524cb98cfe8fd858fc6f66a0.jpg&q=75"></div>
 
-標籤：安华、和丰、设施、修复
+据《雪兰莪媒体》此前报道，雪州地方政府、旅游及新村事务行政议员拿督黄瑞林在2026年11月期间指出，这项“雪州人民速度”的政策（Dasar Speed Rakyat）旨在减少官僚程序、节省时间，并 简化商家与地方政府 之间的事务。
 
+“大臣已指示，凡是没有问题、未被列入黑名单且拥有良好纪录的商家，营业执照可获批为期两年，这是全新的突破，也是所有商家的好消息。他们可以一次缴付两年的执照费用，之后才进行重新评估。”
 
----
-### 4大马人游艇藏毒品在中国落网 武吉阿曼立案调查涉案贩毒集团
+营运成本上涨加重负担 陈芳心促政府与业界对话
 
-*2026-12-28 09:49｜马新社*
+在行政程序方面，陈芳心认为，地方政府目前已逐步落实电脑化及线上服务，包括营业执照和门牌税更新，商家无需亲自携带文件到柜台办理，办事便利性较以往有所提升。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div><p align="center"><em>4大马人游艇藏毒品在中国落网 武吉阿曼立案调查涉案贩毒集团</em></p>
+至于无法更新营业执照的厂家，他指出，主要是因为拖欠罚款，只要清还相关款项，便可继续办理更新手续。
 
-（吉隆坡28日讯）随着中国执法当局上周五在一艘私人游艇上查获230公斤疑似可卡因的毒品，并扣留4名马来西亚公民，大马警方已立案调查，以鉴定涉及此案的贩毒集团。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fwp-content%2Fuploads%2F2025%2F07%2Fmb-new.jpg&q=75"></div>
 
-武吉阿曼毒品罪案调查局总监拿督胡申奥马指出，调查也将追查该贩毒集团的成员。
+陈芳心也透露，目前雪州新设立工厂的营业执照须每6个月更新一次，但商家仍需一次过缴付全年的执照费用，增加业者的资金负担。
 
-他今日受询时告诉马新社：“毒品罪案调查局已立案调查，以鉴定相关贩毒集团和涉案成员。”
+“目前市场行情欠佳，人工及各项营运成本持续上涨，但产品价格却不能随意调高，即使只是小幅度起价，累积起来也会加重商家的经营压力。”
 
-谈及事发经过，胡申指出，这4名年龄介于20至28岁的男子，所乘坐的私人游艇当时向有关当局通报引擎故障求援，中国海警局随后对该游艇展开紧急救援行动后发现上述毒品。
+他表示，已就上述问题向雪州行政议员反映，并建议政府在推行或调整营业执照相关规定前，先与商会、行业工会及其他商业组织展开对话，听取实际经营者的意见，再制定合适的执行方式。
 
-他说，中国海警执法人员发现游艇的燃油管路出现故障，导致两台主引擎无法运作。
-
-“基于安全考量，3名船员被转移，但他们表现出可疑举止，而船长则继续留在游艇上。”
-
-胡申说，翌日（25日），5名中国海警人员返回该游艇继续进行维修工作，并在检查过程中发现7包疑似可卡因的毒品，估计重达230公斤。
-
-他说，经查证，目前遭中国海警扣留的4名男子中，有3人拥有涉及毒品的严重犯罪前科。
-
-他指出，初步调查也发现，该游艇此前从丹绒彭利哥码头出发，驶往沙巴亚庇丝绸港湾码头。
-
-“该游艇随后于12月16日从丝绸港湾码头出发，最终目的地为香港。”
-
-据媒体昨日报道，大马海事执法机构（APMM）证实，上述4名大马人于本月25日遭中国执法当局扣留。
-
-APMM总监拿督莫哈末罗斯里说，该游艇和所有涉案人士目前均被中国执法当局扣留，以根据该国法律展开进一步调查。
-
-標籤：中国、执法、游艇、可卡因、毒品、大马
+標籤：执照、陈芳心、营业执照、雪州人民速度政策
 
 
 ---
@@ -994,9 +988,9 @@ APMM总监拿督莫哈末罗斯里说，该游艇和所有涉案人士目前均�
 
 *2026-12-28 11:30｜Siti Rohaizah Zainal*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/03/30c3c6b163eb6a6823fbf3f1a680cb86.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州道路蓝图以交通效率为基础 助力经济区发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F03%2F30c3c6b163eb6a6823fbf3f1a680cb86.jpg&q=75"></div><p align="center"><em>雪州道路蓝图以交通效率为基础 助力经济区发展</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fa00ffb3dc44367ebbe960e61307c828.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ffa00ffb3dc44367ebbe960e61307c828.jpg&q=75"></div>
 
 （莎阿南28日讯）2026至2035年雪兰莪州道路及大道策略蓝图（JALUR Selangor）不仅着眼于缓解交通拥堵，也将通过提升道路基础设施效率，进一步带动州内经济发展。
 
@@ -1010,7 +1004,7 @@ APMM总监拿督莫哈末罗斯里说，该游艇和所有涉案人士目前均�
 
 依兹汉接受《雪兰莪媒体》访问时，这么指出。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/214318912b821cb325e7896af5255d5c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F214318912b821cb325e7896af5255d5c.jpg&q=75"></div>
 
 雪州政府于9月30日推介雪兰莪州道路及大道策略蓝图， 拨款总额达770亿令吉 ，旨在配合州内持续发展，确保交通管理更加顺畅。
 
@@ -1026,9 +1020,9 @@ APMM总监拿督莫哈末罗斯里说，该游艇和所有涉案人士目前均�
 
 他说，通过交通模拟分析，当局可规划拓宽道路、兴建替代路线、连接尚未衔接的道路路段，以及改善交通路口，以协助缓解交通拥堵，并确保早晚交通高峰时段的行程更加顺畅。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/0655ab8de18eedc90cd0fef8308077f6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州扩大青年发展议程 加强辩论等知识型活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F0655ab8de18eedc90cd0fef8308077f6.jpg&q=75"></div><p align="center"><em>雪州扩大青年发展议程 加强辩论等知识型活动</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/afbf2922a85c3eb59e334ed0895df7b2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>直落昂新建桥梁与衔接道路 料缓解当地交通拥堵</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fafbf2922a85c3eb59e334ed0895df7b2.jpg&q=75"></div><p align="center"><em>直落昂新建桥梁与衔接道路 料缓解当地交通拥堵</em></p>
 
 標籤：JALUR Selangor、交通、依兹汉
 
@@ -1038,7 +1032,7 @@ APMM总监拿督莫哈末罗斯里说，该游艇和所有涉案人士目前均�
 
 *2026-12-28 09:37｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e06e8b85e53b0529f7b1bf7a18109ab3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>40名学生获返校现金援助 阿兹里助家庭减轻开销</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe06e8b85e53b0529f7b1bf7a18109ab3.jpg&q=75"></div><p align="center"><em>40名学生获返校现金援助 阿兹里助家庭减轻开销</em></p>
 
 （莎阿南28日讯）莎阿南国会议员阿兹里向40名学生发放现金援助，协助有需要的家庭应付开学前的用品开销，减轻家长的经济压力。
 
@@ -1868,9 +1862,9 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/9d17bb6a570afe1b37bc281d259f9e5c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F9d17bb6a570afe1b37bc281d259f9e5c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/4f26e7c3c8c1ad3c8846bb1db8e61c1b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F4f26e7c3c8c1ad3c8846bb1db8e61c1b.jpg&q=75"></div>
 
 （莎阿南9日讯） 坐拥马六甲海峡黄金航道的雪兰莪巴生港口，凭借优越地理位置、亲商政策和高效率营运体系，不仅稳居我国最繁忙港口之列，更首次跻身全球十大最繁忙集装箱港口，为雪州乃至我国海事贸易写下历史性新篇章。
 

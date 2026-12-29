@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-29T12:31:00+00:00</updated>
+  <updated>2026-12-29T12:44:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -10,20 +10,6 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.tdm.com.mo.ico</icon>
   <subtitle>澳廣視 TDM 新聞（澳門廣播電視股份有限公司） 自動轉載 ─ 授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾</subtitle>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277703</id>
-    <title>科技園E1區首期大樓基礎地庫工程預計明年第二季動工</title>
-    <updated>2026-12-29T11:14:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>澳門科技研發產業園E1區第一期大樓基礎及地庫建造工程公開開標，公共建設局共收到9份標書，工程預計明年第二季動工，在2029年第三季落成。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277703"/>
-    <published>2026-12-29T11:14:00+00:00</published>
-  </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277676</id>
     <title>科技園E1-3地段大樓基礎地庫工程料明年次季動工</title>
@@ -49,6 +35,38 @@
     <published>2026-12-29T10:48:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277703</id>
+    <title>科技園E1區首期大樓基礎地庫工程預計明年第二季動工</title>
+    <updated>2026-12-29T11:14:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>澳門科技研發產業園E1區第一期大樓基礎及地庫建造工程公開開標，公共建設局共收到9份標書，工程預計明年第二季動工，在2029年第三季落成。
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277703"/>
+    <published>2026-12-29T11:14:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277751</id>
+    <title>跨年回暖有微雨  元旦後再轉寒冷</title>
+    <updated>2026-12-29T12:44:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F81c8920efd9fbca588e51b2a22dced53.jpg&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F57f1c22299b7de5390f5f27d7cb8d43e.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 隨著冬季季風逐漸緩和，週四(31日)除夕將短暫回暖。氣象局稱，受偏東氣流帶來的水氣影響，除夕前後雲量較多，並伴有幾陣微雨及薄霧，市民在除夕夜外出跨年倒數時，需留意路面濕滑，備妥雨具。
+</p>
+<p>氣象局預料，元旦(2027年 1月 1日)有另一股冬季季風抵達華南沿岸。屆時本澳北風將明顯增強，隨後氣溫再度下降。週末期間氣溫將降至 11℃或以下，呼籲市民注意天氣變化，適時添衣保暖。 (梁舒婷  李芬艷)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277751"/>
+    <published>2026-12-29T12:44:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277673</id>
     <title>有團體料車流感應交通燈助緩交通壓力</title>
     <updated>2026-12-29T10:43:00+00:00</updated>
@@ -56,39 +74,23 @@
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
     <content type="html"><![CDATA[<p>
-  <p>望德聖母灣大馬路增設掉頭車道以及可按車流自動調節的交通燈，有團體相信有助紓緩附近兩個圓形地的交通壓力。
+  <p>望德聖母灣大馬路增設掉頭車道，以及可按車流自動調節的交通燈，有團體相信，有助紓緩附近兩個圓形地的交通壓力。
   </p>
   <p>望德聖母灣大馬路平日不少重型客車行駛，車流量大之餘，主幹道車速較快。隨著近軍營路口具備車流感應控制的交通燈正式投入運作，奧林匹克游泳館圓形地亦增設掉頭車道，司機有何睇法？
   </p>
-  <p>旅遊巴司機：“有交通燈應該好點，至少從彎位（讓先位）出來的車會較易出路口好走一點。”
+  <p>旅遊巴司機：“有交通燈應該好點，至少從彎位（讓先位）出來的車會較易出路口，好走一點。”
   </p>
   <p>旅遊巴司機：“車少燈號就短一點，車多時間就長一點，至少交通壓力不會太大，其實這是進步來的。”
   </p>
-  <p>有團體期望車流感應交通燈配合附近兩個掉頭車道，能夠紓緩望德聖母灣大馬路兩個圓形地的交通壓力。
+  <p>有團體期望，車流感應交通燈配合附近兩個掉頭車道，能夠紓緩望德聖母灣大馬路兩個圓形地的交通壓力。
   </p>
-  <p>氹仔社區發展促進會副理事長余致力：“這條主幹道在繁忙時段兩邊都會多車，如果配合這個智能系統，我見到開設兩個新掉頭位，配合兩個新掉頭位，看看能否減輕頭尾，兩個圓形地的交通壓力，令到左右兩條主幹道車流量能夠暢通一點。”
+  <p>氹仔社區發展促進會副理事長余致力：“這條主幹道在繁忙時段，兩邊都會多車。如果配合這個智能系統，我見到開設兩個新掉頭位，配合兩個新掉頭位，看看能否減輕頭尾兩個圓形地的交通壓力，令到左右兩條主幹道車流量能夠暢通一點。”
   </p>
-  <p>他又建議當局收集新交通燈的運作數據，再評估日後能否普及至其他有條件的主幹道。
+  <p>他又建議當局，收集新交通燈的運作數據，再評估日後能否普及至其他有條件的主幹道。
   </p>
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277673"/>
     <published>2026-12-29T10:43:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277643</id>
-    <title>明後2天回暖  除夕最低17℃</title>
-    <updated>2026-12-29T07:41:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe51b8872853c5ae046ee99f91e0581f4.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 冬季季風逐漸緩和，本澳氣溫略為回升，今日 (29日) 介乎 12至 19℃。天氣預報顯示，明後 2天進一步回暖，週四除夕最低溫約 17℃，元旦起再度降溫，週日跌至最低 11℃。
-</p>
-<p>氣象局預測本週中期氣溫逐步回升，多雲及有微雨，早晚仍然清涼。展望另一股冬季季風將於週五元旦抵達華南沿岸，本澳氣溫再度下降，北風增強，週末至下週初天氣寒冷。 (何嘉敏 曾雪菲)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277643"/>
-    <published>2026-12-29T07:41:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277694</id>
@@ -175,6 +177,24 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277736"/>
     <published>2026-12-29T12:26:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277748</id>
+    <title>新輪醫藥產業升級發展鼓勵計劃週五起申請</title>
+    <updated>2026-12-29T12:41:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb638da52ec48976374e7bad5bbac477d.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 新一期促進澳門醫藥產業升級發展鼓勵計劃，週五(2027年1月1日)起接受申請，為期 1年。
+</p>
+<p>當中“GMP認證鼓勵計劃”設 3個名額，合資格並取得計劃規定的相關准照或GMP認證的中、西藥廠，可獲 300萬元鼓勵金；而“中成藥本地註冊鼓勵計劃”則共設28個名額，其中“經典名方”8個，合資格註冊藥方可獲30萬元鼓勵金；“同名同方”則有20個名額，合資格註冊藥方獲10萬元鼓勵金。每款產品只可獲一次鼓勵金，每名申請人最多申請 5款產品，其中“經典名方”上限 2款。
+</p>
+<p>生產力暨科技轉移中心稱，計劃旨在透過財政支援，減輕企業升級廠房及建立品質體系的資金壓力，協助藥廠達到本地及國際標準，從而提升“澳門製造”醫藥產品的認受性及競爭力，拓展大灣區和葡語國家等市場發展空間。中心將於確認申請手續完成後 45個工作天內，以電郵通知審批結果，獲批者將獲發放相關鼓勵金。 (李惠珊  雷翠雲)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277748"/>
+    <published>2026-12-29T12:41:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277727</id>
@@ -336,7 +356,17 @@
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
     <content type="html"><![CDATA[<p>
-  <p>社會文化司司長柯嵐在《新安全》澳門專刊發表署名文章表示，社會文化範疇以教育築基、文化鑄魂，將促進全社會尤其是青少年的中華文化認同和國家認同作為維護國家安全的核心目標，持續在實踐中探索前行。
+  <p>社會文化司司長柯嵐在《新安全》澳門專刊發表署名文章，指社文範疇以教育築基、文化鑄魂，將促進全社會，尤其是青少年的中華文化認同和國家認同，作為維護國家安全的核心目標，持續在實踐中探索前行。
+  </p>
+  <p>社會文化司司長柯嵐在文章中提到，特區政府高度重視青少年愛國主義教育，將“愛國愛澳”核心價值貫穿教育工作全過程，將憲法和澳門基本法教育、國家安全教育列入教育、青年領域十年規劃核心發展目標。近年亦進一步完善學校課程規範，在關鍵科目中擴大國家安全教育覆蓋面，同時構建愛國主義教育品牌活動鏈，推出覆蓋全學段、階梯式的愛國主義教育品牌活動，讓學生更直觀地了解國家發展建設成就，培育家國擔當。特區政府更在內地多個省市設立愛國主義教育基地，為澳門青年學生打開紅色尋根的新窗口。
+  </p>
+  <p>特區政府與人民教育出版社等專業機構共同編寫出版《品德與公民》、《憲法教育》、《國家安全教育》等一系列本地教材，徹底改變了回歸前澳門沒有本地教材、保障愛國主義教育的不利局面；亦制度化推動教師的國安教育培訓，並與內地高校共建澳門教學人員研修基地，全面提升教學人員的教學技能、法治素養及國家安全意識等。未來將進一步跨領域凝聚多方合力，推動愛國主義教育和國家安全教育邁上新台階，為澳門青年學生融入和服務國家發展大局開新機、譜新篇。
+  </p>
+  <p>柯嵐又表示，特區政府持續向澳門社會推廣中華文化的主流價值，把文化資源與教育手段有機結合，強化青少年乃至全社會的中華文化精神信仰和文化安全意識，並在歷史資源中挖掘“愛國愛澳”新價值；同時不斷推進對外文化交流與傳播，以更加開放包容的氣度，積極守護中華文化根脈，維護民族與國家文化認同。亦將培育新的文化傳承體驗場景，推進“國博文化館”建設，進一步優化抗戰紀念設施的軟硬件建設，並結合歷史建築活化、教育推廣和文明互鑒論壇，增強中華文化傳統在新時代的生命力。
+  </p>
+  <p>而面對網絡空間、人工智能對青少年思想和價值觀帶來的潛在衝擊，特區政府將深化青少年赴內地交流的規範化機制，在現有基礎上，把中小學各教育階段學生參與愛國主義內地研學的表現納入學生多元評核體系，並記入學生成長檔案。
+  </p>
+  <p>特區政府將引導社會大眾和廣大青少年堅定文化自信，在交流互鑒中構築深層次的文化認同，自覺向世界講好具澳門特色的“一國兩制”成功故事，展現當代澳門青少年的愛國愛澳精神風貌，在全面推進強國建設、民族復興偉業的新征程上，充分書寫澳門青少年的時代擔當。
   </p>
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277700"/>
@@ -523,6 +553,22 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277649"/>
     <published>2026-12-29T08:32:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277643</id>
+    <title>明後2天回暖  除夕最低17℃</title>
+    <updated>2026-12-29T07:41:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe51b8872853c5ae046ee99f91e0581f4.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 冬季季風逐漸緩和，本澳氣溫略為回升，今日 (29日) 介乎 12至 19℃。天氣預報顯示，明後 2天進一步回暖，週四除夕最低溫約 17℃，元旦起再度降溫，週日跌至最低 11℃。
+</p>
+<p>氣象局預測本週中期氣溫逐步回升，多雲及有微雨，早晚仍然清涼。展望另一股冬季季風將於週五元旦抵達華南沿岸，本澳氣溫再度下降，北風增強，週末至下週初天氣寒冷。 (何嘉敏 曾雪菲)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277643"/>
+    <published>2026-12-29T07:41:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277640</id>
@@ -1956,39 +2002,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277373"/>
     <published>2026-12-28T12:36:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277370</id>
-    <title>亞冠精英：艾納斯 1-2 艾華斯爾</title>
-    <updated>2026-12-28T12:35:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>亞洲冠軍精英聯賽，沙特阿拉伯的艾納斯尾段踢少一人，主場1比2不敵阿聯酋的艾華斯爾，跌至西區第五。
-  </p>
-  <p>艾納斯最近在沙特超級盃封王，來到亞冠主場對黑衫的艾華斯爾，多位球星不在比賽名單當中，包括隊長C朗拿度、祖奧菲歷斯及文尼。正選陣容只有京士利高文一位外援，艾納斯前線威脅大減，更在開賽18分鐘先失守，沙真奴禁區外起腳，角度不算刁鑽，門將艾拿治送大禮，讓皮球從胯下漏入網，艾華斯爾領先1比0。艾納斯稍後再受打擊，近期才傷癒復出的京士利高文疑似觸發舊患，半場未夠要退下火線。
-  </p>
-  <p>從數據上看，兩隊同樣錄得11次攻門，不過賽場上，艾華斯爾更具威脅，射手泰利美兩次機會只是被門框壞了好事，這位伊朗國腳換邊後21分鐘終於找到入球方式，把握角球頂入，艾華斯爾擴大到2比0。艾納斯臨近完場前有艾拿積蓄意推跌對手，取第二面黃牌被逐出場。踢少一人下，補時階段靠後備入替的馬蘭頭鎚追回一球，艾納斯仍然輸1比2，被對手取代，下跌一位排第五，艾華斯爾則升上第四位。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277370"/>
-    <published>2026-12-28T12:35:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277367</id>
-    <title>居內地澳人醫保津貼元旦起擴至內地全境</title>
-    <updated>2026-12-28T12:33:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>本澳居民參加內地醫療保險津貼計劃範圍，明年1月1日起擴至內地全境。
-  </p>
-  <p>特區公報刊登行政長官批示，訂定居住於內地的澳門居民醫療保險津貼計劃，相關行政法規條款中所指的內地地區為內地全境，自明年1月1日起生效，補貼上限維持1,000澳門元。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277367"/>
-    <published>2026-12-28T12:33:00+00:00</published>
   </entry>
 </feed>

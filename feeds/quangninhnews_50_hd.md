@@ -1,154 +1,168 @@
-### 安炭工业集群竣工
+### 下龙湾上的帆船之舞
 
-*2026-12-27 16:36｜新闻 - 广宁报纸*
+*2026-12-29 12:08｜新闻 - 广宁报纸*
 
-12月26日，在田舍乡，新大洋国际进出口股份公司举行安炭工业集群竣工仪式。越共中央委员、广宁市委书记、市国会代表团团长管明强出席仪式并献花祝贺。
+从巡洲游艇码头的热闹氛围，到层峦叠翠群岛间的精彩角逐，2026年下龙国际帆船赛为这座遗产海湾在冬日里增添了跃动而绚丽的色彩。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEYqAHseI6Z8d73R1sq_w29%2Fyt111.jpg.avif&q=75"></div>
+赛前，游艇码头区域便已热闹非凡，国内外各参赛船队纷纷忙着组装器材、检查设备、升帆调试、适应下龙湾的海浪与水文条件，全力备战为期3天的精彩赛事。在3天赛程（12月17日至19日）中，来自7个国家和地区的11支船队、47名运动员历经9轮扣人心弦的比拼。时而首尾相接破浪前行，时而齐齐倾身迎风借力，点点白帆在世界自然奇观的怀抱中绘就了一幅动感绝美的“海上之舞”。
 
-越共中央委员、广宁市委书记、市国会代表团团长管明强与各代表共同为安炭工业集群剪彩。
+让我们一同回顾这场在下龙湾首次举办的赛事中的精彩瞬间。
 
-安炭工业集群占地面积近48公顷，总投资超过6000亿越盾，由新大洋国际进出口股份公司作为投资业主。项目交通区位优势明显，连接4B号国道和18C号国道，为货物运输和招商引资创造了有利条件。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFQDiRkbA46SCaw5_babenmRbIX0PV2liqicwxCg4uAwA%2Fthuyen-4396.jpg.avif&q=75"></div>
 
-经过一年多的投资建设，安炭工业集群已完成主要技术基础设施项目，具备条件迎接二级企业入驻投资生产经营。
+12月17日清晨，迎着初冬的寒意，巡洲游艇码头已是一片繁忙景象，各参赛船队齐聚于此，紧张有序地为首轮比赛做准备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGIqqKyeZOiBQ0j0ncloHBq%2Fyt222222.jpg.avif&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHjus6_3ertt4iZp8DUUtffRbIX0PV2liqicwxCg4uAwA%2Fthuyen-4340.jpg.avif&q=75"></div>
 
-越共中央委员、广宁市委书记、市国会代表团团长管明强向项目献花祝贺。
+来自俄罗斯的选手们在出发前神采奕奕、信心满满。
 
-安炭工业集群按照同步、现代、环保的标准投资建设。项目建成后，将服务于将小型手工业生产设施迁出城市规划区，以降低环境污染风险；同时打造净地资源和完善的技术基础设施，吸引工业生产、小型手工业、物流以及农林产品加工等企业入驻，助力形成与当地优势相结合的工业价值链。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcF2z9PWd29Xo5oKDuV19nX0RbIX0PV2liqicwxCg4uAwA%2Fthuyen-4958.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHQHs1yZaE7eGv7x5CSX8vS%2Fyt222223.jpg.avif&q=75"></div>
+完成周密准备后，各参赛船队依次驶入起航区，蓄势待发，准备在下龙湾的碧波上展开角逐。
 
-越共中央委员、广宁市委书记、市国会代表团团长管明强与各代表参观安炭工业集群。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHRXJamVdGoR9UA5rgr09ghRbIX0PV2liqicwxCg4uAwA%2Fthuyen-8345.jpg.avif&q=75"></div>
 
-投入运营后，安炭工业集群有望为当地及周边地区劳动者创造稳定就业机会，提高居民收入，增加财政预算收入，并推动经济结构向工业化方向转型。
+运动员们配合默契，灵活调整帆面角度，并在船上迅速移动以在转弯时保持平衡，最大限度地借助风力。
 
-下一步，公司将继续完善基础设施服务体系，加大招商引资推介力度；在场地、手续及相关服务等方面为二级企业提供便利与支持，确保生产经营活动早日稳定高效运行。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFGQn0nyAY-9CipGuNtqVKHRbIX0PV2liqicwxCg4uAwA%2Fthuyen-9856.jpg.avif&q=75"></div>
 
-標籤：安炭工业集群竣工
+除了海上紧张激烈的角逐，运动员们还兴致勃勃地探索当地文化，品尝独具特色的本土美食。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG4YDzEqvNRTZaBpms75XsORbIX0PV2liqicwxCg4uAwA%2Fthuyen-6154.jpg.avif&q=75"></div>
 
----
-### 逾60艘游船将点亮下龙湾除夕夜
+经过三天在下龙湾海浪上的激烈比拼，夺得冠军的印度船队成员共同高举奖杯，共享胜利的喜悦。
 
-*2026-12-27 14:18｜新闻 - 广宁报纸*
-
-为迎接2027年新年，下龙国际邮轮港将于12月31日晚举办“游船码头烟花晚宴”，届时将有60余艘游船共同参与。该活动预计将为市民和游客在辞旧迎新之际带来令人印象深刻的体验和难忘的瞬间。
-
-活动将于16时30分持续至22时，期间将开展一系列节庆活动、礼品派送及迎新氛围体验。游客将置身于游船派对之中，在世界遗产海湾的怀抱里尽享音乐与娱乐盛宴。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHgc6yHoBfN0tdEhDM9gqw0FAAdN8Mh3t8XDYYAtbLACw%2F33333333-20261224.jpg.avif&q=75"></div>
-
-2026年10月20日，游船燃放烟花庆祝越南妇女节。
-
-当晚的最大亮点是将于20时30分在海湾空间绽放的璀璨烟花秀，光影与音乐交相辉映，共同勾勒出一幅生动的除夕画卷。60艘游船齐聚湾面，进一步提升了迎新体验的吸引力，为游客定格下难忘的美好时刻。据悉，此次参与活动的游船数量较此前举办的同类活动翻了一番。
-
-“游船码头烟花晚宴”不仅是一场迎接新年的娱乐盛会，更有助于推动夜间经济发展，高效发挥下龙国际邮轮港的遗产景观优势与现代化空间价值。凭借在规模、内容和体验上的精心投入，该活动正逐步打造成每逢节假日备受瞩目的常态化旅游产品，成为深受市民与游客喜爱的精彩打卡地，进一步提升广宁旅游的吸引力。
-
-標籤：游船码头烟花晚宴
+標籤：2026年下龙国际帆船赛
 
 
 ---
-### 打造安全顺畅的口岸环境
+### 浓郁醇厚的山区风味
 
-*2026-12-27 14:17｜新闻 - 广宁报纸*
+*2026-12-29 12:07｜新闻 - 广宁报纸*
 
-在保持通关活动稳定的同时，广宁市注重提升各力量间的协同配合效率，严格管控出入境活动，严厉打击走私和商业欺诈，并大力推进口岸区域行政审批制度改革。
+从日常餐桌上熟悉的菜肴，到传统节庆中的特色美食，越南广宁山区美食凭借独特的风味和浓郁的本土烹饪印记，始终散发着别具一格的魅力。每一道菜肴不仅为食客带来新奇有趣的体验，更生动讲述着当地人的生活故事与风俗习惯，共同勾勒出广宁少数民族同胞饮食文化的独特风貌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG_MK2qQKLyQk83cAXg2fDR71ApUNVRfZwCnysbhnCiMrtSH7x22ugNpQESiQXxunJkLy2cmDeRwD4h8Nc5dxEua14reGLWyqB8x19-iowuEb3YZySUj6o4TgCWoJbKZDLfn3xQ2Ww-QuftGNzW7GqSv5IFH_Afy-St6GrC18Bbt4lScxWEXZWYU2DNp4uo0pgaKzV69w8pADnOibJG_hbk0xTD6h-yxnEyyrGCoqMDCIMnnLKo1L-jA-V1O3bJDN39jbI91-P-hYcxCoAsyQggHcpSw68AJxDF28QP8hnqZQ%2Fbo-phan-tiep-nhan-giai-quyet-tthc-tap-trung-tai-cua-khau-bac-luan-ii-khai-truong-di-vao-hoat-dong-tu-ngay-13-6-2026-tao-thuan-loi-cho-cac-doanh-nghiep-thuc-hien-thu-tuc-xuat-nhap-canh-xuat-nhap-khau-20261227.jpg.avif&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFkbFEk-IujWzcwxYkhCrry%2F89.jpg.avif&q=75"></div>
 
-北仑二桥区域集中行政手续受理与办理点自2026年6月13日起正式揭牌运行，为企业办理出入境及进出口手续提供了便利。
+陆魂乡岱依族同胞的新米饭筵席上，姜叶糯米饭与充满地方风味的传统菜肴格外引人注目。
 
-广宁市经济区管理委员会已指导口岸管理委员会严格执行协调机制和口岸区域各项规章制度；持续与各相关部门和职能力量保持配合，切实帮助企业排忧解难；及时处理进出口、出入境及边境旅游活动中出现的问题。同时，广宁市已编制新建口岸经济区方案，以横模—同文口岸经济区、北风生口岸经济区边界范围为基础，研究纳入具备条件、潜力、优势和联通能力的周边区域，确保发展空间的联动性、同步性和统一性。
+10月底，当层层梯田迎来丰收季，陆魂乡陆那亭便迎来当地民众与八方游客，共赴“庆新米节”。对于岱依族同胞而言，这是一个标志着辛勤劳作收获成果的时刻，用以感恩神灵与祖先护佑村寨风调雨顺、生活富足安康。
 
-口岸区域基础设施、服务设施及公共设施使用费政策朝着支持进出口的方向进行了调整。市人民议会颁布了第04号决议，规定对使用上述设施的车辆实行“零元”收费标准。
+趁此机会来到陆魂乡的游客，不仅能融入欢腾的节日氛围，还能深入了解并体验岱依族的传统饮食文化，其中就包括姜叶糯米饭的制作技艺。人们精选刚收获的优质糯米，蒸熟后拌入姜叶汁，使其呈现出赏心悦目的翠绿色。糯米饭的绿色象征着郁郁葱葱的山林与生机盎然的田野，寄托着民众对来年五谷丰登的美好期盼。从一道日常美食出发，姜叶糯米饭已成为岱依族同胞传统礼仪中不可或缺的一部分。
 
-得益于上述举措，截至2026年11月中旬，全市各口岸、通道及通关口岸进出口货物量达2,604,141吨；进出口税收达53,165.8亿越盾。2026年全年，出口额预计约49亿美元，同比增长18.9%；进口额预计约54.7亿美元，同比增长19.5%。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGcgCmFTJf7U8WFkjJzFPZJ%2Fimg.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHfOja4r_2EOW3zzk5Sqzbm4jbDdxhu54zA-0d07rXn7IFcRpcjiA1-J1LVjobijgXIBL1sH5GfN_loqsc_5-mdz7uSzUs9KjUmkvhCgFBDtLJg9asTAE_6umEsFfXEbHGmlrtF3fmzL95TevqQmS4KPULWtYe5CdVewrBT2ZC4tLZVT4VmEef2-TpS-gVfKf_WAQG6-4A3O4DnNjkOR2IvPR0r62n0QLOAYzwYXiSHKNtnJsiinmgwsx5QwNlTsoU%2Fcong-chuc-hai-quan-cua-khau-quoc-te-mong-cai-kiem-tra-phuong-tien-chuyen-dung-nhap-khau-qua-loi-thong-quan-cua-khau-cau-bac-luan-ii-phuong-mong-cai-1-anh-trung-thanh-20261227.jpg.avif&q=75"></div>
+在2026年平辽乡“山歌节”上，当地居民向游客介绍传统糕点。
 
-芒街国际口岸海关工作人员在北仑二桥通关通道（芒街一坊）查验进口专用车辆。图：忠诚
+美食不仅为游客带来迷人的体验，更有助于传承代代相传的文化价值。据此，陆魂乡注重将传统美食融入各类文化活动与节庆之中，以此助推地方形象宣传。
 
-管理方式上的另一项创新举措，是自2026年6月13日起启用北仑二桥口岸集中行政手续受理与办理区。该模式进一步加强了协同配合、减少了中间环节，将芒街—东兴口岸智慧口岸建设试点方案落到实处。
+与陆魂乡一样，在广拉、平辽、横模、海山、田舍、堂花、海浪等少数民族聚居地区，美食始终在凝聚和传播社区文化特色方面发挥着不可替代的作用。山区美食的吸引力，还在于其与生活环境及本土智慧的紧密相连。
 
-在为贸易往来创造便利的同时，严格管控出入境活动也是一项重要任务。据此，驻守芒街国际口岸（包括北仑一桥和北仑二桥区域）、横模口岸及北风生通关通道的各协调管理力量，重点加强对旅客以及边民买卖、交换活动的管控，并进一步加大打击走私和商业欺诈力度。
+依据季节与自然条件，当地居民选用现成的天然山产或自家种养的食材，烹制出各式特色菜肴，如驼背粽、艾叶糕、太笼叶糕、五色糯米饭、山螺、溪鱼、乌骨鸭、酒煮鸡、扣肉、野菜、野竹笋等。有些菜肴融入日常生活，有些则仅在节庆、春节、婚嫁或社区仪式上才有。
 
-芒街—东兴智慧口岸建设启动仪式于2026年2月11日举行。双方还就促进横模—峒中、北风生—里火口岸进出口贸易的解决方案进行了交流；筹备运行峒中—里火边民互市贸易区，并试点开展越南出口货车直达当地加工制造工厂的运输模式。
+因此，探索美食也是游客读懂当地生活节奏、风俗习惯以及代代相传的文化观念的一扇窗口。这份多样性造就了独特的吸引力，让每一次山区之旅不再局限于观光赏景，更能通过舌尖上的风味收获别样体验。
 
-標籤：通关活动
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFsd95QemCjiWQcyshjMzQ_%2F1-2.jpg.avif&q=75"></div>
 
+2026年田舍乡各民族文化体育节上的传统美食竞赛环节。
 
----
-### “闪耀拜寨·喜迎2027年广宁市”文艺演出热闹非凡
+为进一步提升成效，各地在保护传统菜肴的同时，正逐步注重在社区打造美食体验空间，将其与住宿点、村寨探索线路及特色节庆有机衔接。与此同时，不断提升烹饪品质，严把食品安全卫生关，清晰介绍食材来源、文化故事及每道菜肴的价值，鼓励民众、民间艺人及经营户共同参与旅游产品打造。
 
-*2026-12-26 21:42｜新闻 - 广宁报纸*
+挖掘饮食文化价值是一条契合实际的路径，有助于推动少数民族地区旅游业发展。只要坚持系统投入，并与文化特色的保护和弘扬相结合，美食必将成为独具魅力的旅游产品，不断提升地方特产的附加值，为民众拓宽生计渠道，并为当地旅游业增添独特吸引力。
 
-值此圣诞节暨迎接2027年新年之际，12月24日晚，广宁市拜寨坊举办了“闪耀拜寨·喜迎2027年广宁市”文艺演出。越共中央委员、市委书记、市国会代表团团长管明强，市人民议会、市国会代表团、市各厅局、部门、团体领导以及拜寨坊领导出席活动。
-
-值此圣诞节暨迎接2027年新年之际，12月24日晚，拜寨坊举办了“闪耀拜寨·喜迎2027年广宁市”文艺演出。越共中央委员、市委书记、市国会代表团团长管明强，市人民议会、市国会代表团、市各厅局、部门、团体领导以及拜寨坊领导出席活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGNM2oCEOnX9rAmXpYPbEl7rk6A4PZKwa4lwXqQdgJ8Wg%2Fanh-6015-20261226.jpg.avif&q=75"></div>
-
-越共中央委员、市委书记、市国会代表团团长管明强及各位代表出席文艺演出。
-
-以“闪耀拜寨·喜迎2027年广宁市”为主题，本次演出汇聚了坊内专业及业余舞者、歌手，呈现了一场音乐与舞蹈和谐融合的活力艺术盛宴。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGAFXpyvYjFYIt77vt3dxej248kqmORQB5-OodisjuDrg%2Fbai-chay-8536.jpg.avif&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEJeP1t7HvWPU3vC_lGMxQa248kqmORQB5-OodisjuDrg%2Fbai-chay-5861.jpg.avif&q=75"></div>
-
-“闪耀拜寨·喜迎2027年广宁市”文艺演出上的精彩节目。
-
-通过演出，生动描绘了广宁的风土人情与城市魅力，同时传递出对2026年全市发展里程碑的自豪之情。
-
-演出在歌曲《你好！你好》中拉开帷幕，随后献上了《过去一年我们做了什么》《骄傲的越南》《下龙春日奇观》《环游越南》《今日闪耀的广宁市》《开启爱》等多场精彩歌舞节目。各节目编排精致，音乐风格多元，饱含着对家乡与祖国的热爱。
-
-此外，现代民族服饰秀、艺术杂技表演等也成为吸睛亮点，赢得了现场众多观众的热烈欢呼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH0VBq25TMyA5GGsTeS3YVW248kqmORQB5-OodisjuDrg%2Fbai-chay-2522.jpg.avif&q=75"></div>
-
-演出汇聚了专业及业余舞者、歌手，营造出充满活力的艺术空间。
-
-现场还安排了与少年儿童互动的环节，圣诞老人的惊喜现身及向观众派发圣诞礼物将气氛推向高潮。演出在璀璨的烟花表演中落下帷幕，营造出欢乐祥和、振奋人心的节日氛围。
-
-本次演出的创新亮点在于将文艺演出与欢聚畅饮啤酒及品尝特色美食相结合，为市民和游客带来多元化的娱乐与文化体验。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFJEWzDaM-ASGO4BxqnDQC0%2Fbai-chay.jpg.avif&q=75"></div>
-
-璀璨的烟花表演为文艺演出画上圆满句号。
-
-这场专业且富有创意的文艺演出不仅丰富了人民群众的精神文化生活，也为拜寨增添了新的旅游吸引力。同时，这也是向国内外广大游客宣传推广拜寨乃至充满活力、友好热情的广宁市形象的良好契机，进一步激发团结精神与发展渴望，鼓舞广大干部群众决心圆满完成2027年经济社会发展各项目标任务。
-
-標籤：闪耀拜寨
+標籤：山区风味
 
 
 ---
-### 广宁市举行会谈 推动芒街—东兴跨境经济合作区建设
+### 秋染安子山：名胜之境呈静美
 
-*2026-12-26 21:42｜新闻 - 广宁报纸*
+*2026-12-29 12:07｜更新：2026-12-29 12:07｜新闻 - 广宁报纸*
 
-12月25日，由越南广宁市工贸厅率领的工作代表团与中国广西壮族自治区防城港市人民政府举行会谈，就推动建设中国东兴—越南芒街跨境经济合作区进行交流。
+秋季是探索安子山最美的时节之一。若试着在天亮前登山，游客将领略到一个截然不同的安子山。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEhi3qL5n0FzHwwbQkjkguFrk6A4PZKwa4lwXqQdgJ8Wg%2Fduc-0855-20261226.jpg.avif&q=75"></div><p align="center"><em>会谈现场。</em></p>
+不同于热闹的朝山法会季，秋日里的安子山群山云雾缭绕，古松小径、翠竹丛林与古刹飞檐掩映在宁静之中。清新的空气、苍翠的古松林与竹海、若隐若现的佛塔古寺，勾勒出一幅既开阔又清幽的世外画卷。这正是放缓脚步、徒步赏景并细细品味遗产空间独特韵味的绝佳时节。
 
-截至目前，越南工贸部与中国商务部工作组已举行两轮谈判，取得诸多积极成果，逐步缩小了政府间协议草案中的分歧。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACXNQ3JnStGrZ1ZJ5vof9zxEjKQDAGR7JxxInUg3Qgn3wAoXFnUHsnJ5G-m8nPETm1UWyF9D1dpYqonMMQoOLgMA%2Fbqn_tl_56-4211-jpg-20260927.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHUVnBzlD2i7GHdwrA6Ub49rk6A4PZKwa4lwXqQdgJ8Wg%2Fduc-0884-20261226.jpg.avif&q=75"></div>
+拂晓时分踏上苔痕滋生的石阶，在秋日的微寒中攀登安子山。
 
-广宁市工贸厅厅长胡光辉在会谈上发言。
+夜间徒步，或是选择在凌晨三四点踏上登山之路，已成为许多游客的新选择。这份乐趣不仅在于抵达海拔1068米的金顶铜寺，更在于脚下丈量的每一个节奏。从山脚出发，沿着解冤寺—松林小径—惠光塔园—华安寺—安奇生石像—铜寺这条路线穿行，游客将次第领略不同层次的山水景观。时而穿行于参天古树的荫蔽之下，时而置身于山腰开阔的天地之间，蜿蜒在翠竹林中的石阶层层递进，越往高处空气越发清冽宜人。
 
-广宁市方面主动梳理规划，研究合作区的选址、范围、面积、产业发展方向、基础设施互联互通及管理机制等方案，并与工贸部密切配合完善政府间协议草案。 在梳理芒街口岸经济区规划、现状条件、基础设施互联互通能力以及工业、贸易、服务、物流发展用地的基础上，广宁市研究了合作区建设方案，总规划面积约1,339公顷，划分为3个与东兴市接壤的区域。
+对于喜爱挑战自我的人来说，凌晨登山是一段令人难忘的体验。脚步踏在石阶上的叩响声、微风拂过树梢的风声，抑或是忽如其来的薄雾弥漫小径，都让眼前景色变得若隐若现。天色微明，空气澄澈，游人可在华烟寺久久停留，或在古松小径漫步，亦可在林间憩息，切身感受安子山秋日里这分难得的宁静。当在破晓之际登上铜寺区域，数小时攀爬的辛劳都在迎接到第一缕晨光、置身于浩瀚群山之中的那一刻化为无尽的满足。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFCIk_Em_Tt4RyLYJke02iIrk6A4PZKwa4lwXqQdgJ8Wg%2Fduc-0902-20261226.jpg.avif&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACXNQ3JnStGrZ1ZJ5vof9zxEvboX_3ZR-gyYUgzIck5hHBXAYMHqhl-do4el30iytQA%2Fbqn_tl_6666-jpg-20260927.jpg.avif&q=75"></div>
 
-广西壮族自治区商务厅副厅长陈彦宇在会谈上发言。
+在旭日未升之际征服圣山之巅，这是馈赠给每位登顶游客的最佳奖赏。
 
-会谈中，双方重点就地点、区域、面积、边界，重点合作领域，确定牵头机构，指派专责官员保持信息沟通，协调研究规划对接，以及提出特殊机制政策等内容进行了交流、阐明并力求达成一致。 上述内容对于纳入越南工贸部与中国商务部工作组第三轮谈判的正式议程具有重要意义。
+然而，若想感受安子山的别样魅力，并非一定要夜攀挑战。游客可以挑选周末清晨，参加“2026禅意秋色”系列活动中的“铜寺日出”之旅。该项目专为渴望早起登山、观赏日出、体验“猎云”摄影并享受静心时光的游客打造。这段行程的美妙之处，恰在于山林由暗转亮的那一瞬间——随着薄雾褪去，山峦渐渐显露轮廓，清晨的第一缕阳光开始洒满整座安子山。
 
-通过此次会谈，两地继续开展务实交流，进一步厘清双方共同关切的内容，增强地方层面共识，为向两国工作组报告并提出建议、供第三轮谈判审议奠定基础，力争早日完善并签署政府间协议。
+而对于想要“一览众山小”却缺乏长途徒步体力的游客，“回归圣山之路”游览线路则提供了一种更为轻松的探索方式。该行程每天8:00至15:00开放，沿解冤寺—华烟寺—铜寺路线展开，结合了索道、电动观光车及午餐等配套服务。得益于此，长者、带小孩的家庭以及希望充裕赏景的游客，无需全程徒步即可完美体验遗产空间的文化魅力。
 
-標籤：中国东兴—越南芒街跨境经济合作区
+若时间充裕且希望深入探索安子山、进一步挑战自我，可选择两天一夜的深度行程：下午抵达安子山，在竹林禅院参加“幸福归来”禅修活动；夜晚在娘村观赏民俗晚会并留宿山脚；次日清晨可选择观日出之旅，或继续登顶铜寺。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACXNQ3JnStGrZ1ZJ5vof9zxFWXtLw7Iro0EOZg6rSCwEru7LkcaHrmI1TH5nn4ln9KQ%2Fbqn_tl_88-jpg-20260927.jpg.avif&q=75"></div>
+
+穿行于翠竹林间，在凉爽的秋风与金色的阳光下漫步，是许多游客梦寐以求的惬意体验。
+
+正是这种丰富的游览体验，让秋日的安子山满足了不同群体需求。年轻人可以选择长线徒步挑战自我；寻求心灵宁静的游客可以清晨登山、观日出、在自然中静坐冥想；家庭游客则可将索道观光与休假养生、特色美食及娘村文化体验完美结合。娘村还提供吐纳禅修、松弛冥想及文化体验项目，为运动后的游客提供轻松的休憩时光。
+
+无论是选择夜攀、晨登，还是体验两天一夜的安子山之旅，秋天都是攀登这座圣山之巅的绝佳时节。对于夜攀爱好者而言，抓地力良好的登山鞋、头灯、保暖外套、饮用水、登山杖以及提前查看天气预报是必不可少的准备；而对于希望慢下来品味的游人来说，最重要的或许只是留足惬意享受的时间。
+
+標籤：安子山、禅意秋色
+
+
+---
+### 登上安子圣山之巅
+
+*2026-12-29 12:06｜新闻 - 广宁报纸*
+
+（本报讯）今年9月2日，数千人踏着青苔石阶，穿过秋夜，登上安子山，在山顶铜寺唱响国歌，迎来国庆日的第一缕晨光。然而，海拔1068米似乎并非此行的终点。攀登安子山，对每个人而言都有着不同的意义——有人想翻越眼前的陡坡，有人则想突破自身的极限。
+
+凌晨两点，安子山仍在雾霭中沉睡，娘村村亭前已灯火点点。跨过小溪上的石径，寂静中水声愈发清晰。头顶前方的秋月皎洁，伴着入山的脚步若隐若现，映照着仍濡湿着雾气的青苔石级。我随人流一步步向山林深处行进。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXQHB5MIcbvMvqoJb9nWNM_aiuJq0pYNV8KUiXb1aVtb-%2F688.jpg.avif&q=75"></div>
+
+天还未亮，许多年轻人已踏着石阶，向安子山顶奋力攀登。
+
+上山不久，我们遇见了从宁平结伴而来的阮才和他的朋友们。这是阮才第一次来安子，他满怀期待，希望能靠自己的双脚登上山顶的铜寺。得知此行还能在海拔1068米的山巅参加国庆日清晨那场特别的升旗仪式，这个年轻人的脚步似乎更有劲了。
+
+和当天同行的许多年轻人一样，阮才来到安子，除了拜佛之外，还有更多期待。与我们同行的越南佛教教会广宁市治事委员会常务委员释开慈法师说，如今的年轻人热爱探索、勇于挑战自我，对未知事物充满好奇。将登山、观日出、拜佛与探访文化遗产相结合，他们便自然而然地走近了安子。一路亲眼所见、亲身体验，历史文化故事也变得可亲可感，年轻人由此对这片圣地、对家乡和祖国生发出真挚的自豪之情。
+
+沿着山路拾级而上，山路渐渐攀升，一处处熟悉的佛国胜境随之展开。解冤溪的水声退向身后。灯光下，古松盘虬的树根裸露在地面上。慧光塔院沉浸在一片宁静之中。随后，花烟寺在夜色里浮现。凌晨两三点钟，上山的路上已满是行人的脚步，灯光间闪烁着国旗的红色。我们静静走过，仿佛正循着一代代朝圣者的足迹前行。
+
+一路上，安子的故事伴着脚步声延续。行至林间石阶，同行者说起陈仁宗佛皇，说起历代先贤、祖师与修行者曾走过的道路。行行赤松、草木，以及寺庙屋檐与宝塔，在叙述中不再仅仅是路旁的风景，而更像是连接今人与历经数个世纪积淀而成的安子的印记。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbRP7hXE9g3-ubHyxYlAuGChy8eiXodaTNfr_opTx65Q%2F599.jpg.avif&q=75"></div>
+
+阮才和朋友们早早出发，抵达安子山顶时，天色刚刚泛白。
+
+山势越陡，一路上的交谈也渐渐少了，只剩下脚步声、呼吸声，以及偶尔片刻的停歇。有人把登山比作人生：山路并非总是平坦，总有陡峭的坡道和迫使我们努力跨越的障碍。当双脚愈发沉重时，这些话听来格外质朴；但也正是在这样的时刻，“征服”二字仿佛多了一层深意——登山不仅是对体力的考验，更是对毅力与不轻言放弃精神的磨砺。
+
+夜色渐褪，天门赫然出现在眼前。山风愈发强劲，寒意更浓，岩头仍笼罩在雾霭中，东方已透出一抹微光。身披金星红旗的登山者在雾中时隐时现。我们踏上通往铜寺的最后几级石阶，山顶的轮廓渐渐从云间显露出来。
+
+清晨6时整，4000余名佛教信众、当地民众与游客一同面向国旗。徒步一夜后，迎着晨风与初露的曙光，人们在海拔1068米的安子山顶唱响国歌。随后，在鲜红的国旗下，大家共同祈愿国泰民安。走过数千级石阶，在圣山之巅迎来黎明，这一刻让仪式更显庄重而深切。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbRP7hXE9g3-ubHyxYlAuGBtIJRShWxltnOuIkOKXdWP%2F555.jpg.avif&q=75"></div>
+
+越南佛教教会广宁市治事委员会常务委员释开慈法师（中，着黄色僧衣）在安子山顶主持祈愿国泰民安的法会。
+
+直到此时，释开慈法师一路讲述的故事，仿佛才迎来了最圆满的收束。他说：“竹林佛教的精神，是佛教的入世精神；更确切地说，就是佛教的爱国精神。”在他看来，与民族同行的精神贯穿了越南佛教的历史。因此，在这片与陈仁宗佛皇结下深厚渊源的土地上，国庆清晨的国歌声与山中的礼佛祈愿自然相融。翻山一夜，此刻我们仿佛触及了安子更深处的历史——在这里，佛法与人间生活早已交融。
+
+如今，人们走进安子、挑战自我的方式多种多样，彻夜登山只是其中之一。释开慈法师说，运动、探访、朝圣与观日出，这些亲身体验正拉近年轻人与文化遗产的距离。在此过程中，他们对安子的历史文化有了更深的理解，也懂得了如何在游览时尊重与爱护遗产。
+
+近年来，也有越来越多人以奔跑的方式登上安子山。2026年4月，“登顶浮云峰”登山赛吸引了1168名运动员参赛；9月初，2026年安子越野跑又迎来了近2000名跑者。赛事共设五个组别，赛程涵盖5公里至70公里。选手们沿山间小径攀岩坡、穿松林、过竹林，长距离组别的跑者还需在夜色中奔跑数小时。这些穿行山间的脚步，为人们探索这片遗产地、挑战自我提供了另一种方式。
+
+有人来到安子，是为了走得更快；也有人重返此地，学着放慢脚步。在山顶铜寺观日出、静坐参禅、练瑜伽、步入森林，或是参加面向年轻人的修习课程，这些活动赋予了“征服”另一番含义。释开慈法师说，人们需要安子这样庄严宁静的地方，借以重拾力量、安顿身心，再回归工作、尽己所能贡献力量。从这个意义上说，能让自己从匆忙中慢下来，让浮躁的心绪平复下来，有时何尝不是登上了另一座高峰。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXqDmBVrNLddWG7T8cPJhfN4ETEZxyrM05tEa3UBHews%2F13.jpg.avif&q=75"></div>
+
+近年来，多种体验活动与体育赛事吸引着众多游客踏上登临安子圣山之巅的旅程。
+
+归根结底，在安子，这场攀登并不只指向铜寺之巅。在从山脚算起约6公里的陆路行程上，每一段路程都铺展开一层文化遗产：解冤溪、慧光塔院、花烟寺、安期生……直至铜寺。因此，朝圣者跨越的不仅是山路与高度，更是以自己的脚步探寻这片佛国圣地的文化与历史纵深。越往前行，这段路途便越成为体验的一部分。景致随海拔推移而变幻——从溪声、松林与雾中隐现的寺塔，到山顶的奇石、云天与猎猎山风。那些看似散落的名胜，骤然被汗水、呼吸以及突破自我极限的瞬间串联起来。
+
+因此，尽管铜寺有着1068米的确定海拔，但每一次对安子的攀登与超越，似乎都难以用同一把尺子衡量。离开山顶时，我忽然想到：一趟圣山之行留下的，未必是我们究竟站得多高，而是走过陡峭石阶、穿过云雾、历经超越自我的那一刻后，我们究竟带了些什么下山。
+
+標籤：遗产城市
 
 
 ---
@@ -169,6 +183,134 @@
 “广宁喜迎2027年新年” 一乡一品博览会是广宁市2026年岁末及春节期间刺激消费、拓展市场、促进贸易系列活动之一。此次活动旨在搭建对接推介与宣传平台，切实推动广宁市一乡一品产品和特色产品销售，打造特色“旅游目的地”，更好满足市内外民众和游客的消费与购物需求。
 
 標籤：一乡一品博览会
+
+
+---
+### 鸿基让文化遗产焕发新活力
+
+*2026-12-29 12:10｜新闻 - 广宁报纸*
+
+（本报讯）越南广宁市鸿基坊依托丰富的文化遗产，将地方历史、文化传统与矿区生活融入旅游体验，不断丰富旅游产品供给，为这座坐落于世界遗产下龙湾畔的滨海城区增添独特魅力。
+
+除了海湾沿岸的都市风光，鸿基的历史掌故与人文故事也日益成为当地开发旅游产品的鲜活素材。日前，陈国巘庙举办系列主题活动，迎接11月24日越南文化日。活动现场设立多个主题展区，生动再现昔日渡口与下龙市场的生活场景，展现矿区传统风貌，并配套越南传统服饰展演、特色饮食推介等互动体验，让游客近距离感受这座滨海城区在不同历史时期的独特底蕴。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbRP7hXE9g3-ubHyxYlAuGCvDnYBUrfGuEcdWa_OPaCG%2F58.jpg.avif&q=75"></div>
+
+陈国巘庙举办的越南文化日（11月24日）系列活动，以及各类节庆与文化体验项目，生动展现了鸿基文化旅游的独特吸引力。
+
+鸿基坊人民委员会副主席阮俊胜表示，为进一步释放地方文化魅力，当地正着力优化活动内容，提升服务质量，深化与旅行社的对接合作，推动现有历史文化资源转化为常态化旅游产品，更好满足游客的日常体验需求。
+
+鸿基坊发展文化体验旅游具备得天独厚的优势。诗山镌刻着不同时期的历史印记，龙仙寺、陈国巘庙、关山庙与婆主庙深度融入当地民众的信仰生活；法国北圻煤矿公司旧址、法属时期政治犯监狱旧址等历史遗存，共同见证了这片矿区的沧桑过往。文化遗产、海湾风光与都市生活在此交融共生，为当地串联文化探访线路、完善配套旅游服务创造了有利条件。
+
+为充分发挥这些优势，鸿基坊正不断创新遗产推介与价值活化方式。当地上线数字地图，综合运用图文影像、二维码及VR360全景虚拟现实技术介绍名胜古迹，并在陈国巘庙与龙仙寺布设互动显示屏。依托这些数字化设施，游客可自主开展游览导览，更深入地领略各处遗产的历史底蕴与文化内涵。
+
+在推进数字技术应用的同时，当地亦注重激发社区居民的创造活力。“鸿基之声”街头艺术演出及各类传统文化展演、互动体验活动，为城市公共空间注入了蓬勃生机，并将旅游体验延伸至文物古迹之外。
+
+上述举措已通过2026年6月27日正式推出的“鸿基——文化体验之旅”线路产品落地见效，将诗山脚下的遗迹群与保海灵通寺有机串联。在陈国巘庙，游客可聆听这位陈朝名将的传奇故事，了解沿海居民的信仰习俗，并探访一口毗邻大海却水质清甜的古井。行程中还穿插了品茗、听盲人唱歌 （hát xẩm）筹、体验越服，以及手工制作沉香与香薰蜡烛、欣赏传统艺术等特色项目。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXWOBtwVnpBwkb25CvV6Rd4DpBgG0miIWe2EGJNi2V7mW%2F89.jpg.avif&q=75"></div>
+
+下龙湾传统“三板船”体验游，正是当地旅游企业发掘与弘扬海洋文化的一项创新举措。
+
+为夯实旅游资源长远开发的基础，当地亦高度重视原生资源的保护工作。目前，诗山历史与名胜遗迹区及法属时期政治犯监狱旧址两处遗产的保护、修缮与复原项目，其申报材料正处于评审阶段。与此同时，推动文化探访线路与观光游船、餐饮服务、购物及夜间经济有机串联的发展方向，也为延长游客停留时间、提升旅游消费水平拓展了广阔空间。
+
+为将上述发展前景转化为现实，鸿基坊仍需立足市场需求持续优化旅游产品，不断提升从业人员专业素养，加快数字化转型步伐，并加强资源开发利用成效评估，逐步塑造植根于本土文化底蕴的鲜明旅游特色。
+
+標籤：遗产城市
+
+
+---
+### 唤醒安子文化遗产地带
+
+*2026-12-29 12:09｜新闻 - 广宁报纸*
+
+（本报讯）史籍中，安子被誉为“交州第四福地”，素有越南“佛教之都”之称，独具越南特色的安子竹林禅派便发源于此。这片圣地与陈仁宗皇帝的赫赫功业密不可分——他创立竹林禅派，被尊为开山初祖。在越南民间，安子是人们一生向往的心灵归宿，正如民谚所云：“百年积德修行，未到安子，难成正果。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSzpOFzejVbo8qve050u3AxWmqVhxSgabA7QHF6U2Z466ZbzRFwem2Kb_B69_TBL0CEvpPnt397licoNf4XSI1Q%2F2542244-wtm-ad6828bdc44ac4dc6a69230e5b0fb531.jpg.avif&q=75"></div>
+
+暮色中的安子山巅一景。（松林发展股份公司供图）
+
+安子的文化脉络肇始于13世纪。近八个世纪以来，其历史文化价值一直备受珍视，并不断得到传承弘扬。2025年7月12日，安子迎来崭新里程碑——“安子—永严—昆山、劫泊”遗迹与名胜群被联合国教科文组织列入《世界遗产名录》。其中，涵盖花烟寺、卧云庵、太庙、白藤江木桩遗址和麟寺5大核心节点的安子遗产区，构成整个遗产群的核心组成部分。跻身世界遗产之列，让安子所承载的“三和”思想——和解、和合与和平——愈发彰显。
+
+越南国家文化遗产委员会副主席邓文排副教授在多场有关安子的研讨会上指出，竹林佛教融汇大乘佛教、儒家思想、道教与本土信仰，由此孕育出崇尚和平、倡导和合与和谐共处的文化传统。陈朝历代君主、皇族成员与高僧大德共同推动了竹林佛教的形成与发展，其中尤以被尊为“佛皇”的陈仁宗最为代表——这位英明君主主动舍弃皇位，皈依佛门，潜心修行。
+
+越南佛教教会理事会副主席释清决和尚表示，世界上，尚无哪位正值鼎盛时期的帝王会舍弃皇位，归隐过着简朴清修的生活。他正是“三和”核心理念的典范代表：和解、和合与和平。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSzpOFzejVbo8qve050u3AxYZAGiYY9k8nxgu1r3MRu_rZHMPd7VE7gqFGBH6GILxKp6ZrNfeEq3WRAdVgxkT_0%2F2542246-wtm-5bc531431d3bb3af5e211fad3ad500a5.jpg.avif&q=75"></div>
+
+长久以来，安子遗产群与竹林禅派始终是悠久文化及宗教信仰传统的践行之地，持续为国内外民众带来心灵启迪。安子各处圣地的礼仪、庙会、典籍与朝圣传统得以代代相传，生动彰显了这一心灵哲理的深厚生命力——它倡导自觉修身、顺应自然、珍视和平与仁慈博爱。
+
+当前，越南的遗产保护利用方式正在发生深刻转变——从侧重静态保护，逐步转向充分发掘遗产的经济价值。传统文化借助新的现代表达融入当代生活，正日益成为推动经济发展、增强国家软实力的新动能。如何在切实保护遗产的同时，探索出契合新时代语境的传承利用路径，成为亟待破解的重要课题。
+
+岘港、顺化相继推出“遗产护照”，并在此基础上开发“Hue City Passport”数字应用，让文化遗产自己“讲故事”。在河内，游客既可以参加火炉监狱遗址的“神圣之夜”沉浸式体验，游览升龙皇城夜游线路，也可走进文庙—国子监探寻“儒学精华”。这些项目将现代科技与互动体验有机结合，生动再现历史场景。此外，《会安记忆》《北部精华》等大型实景演出，以及水上木偶戏、传统手工艺村深度游，也都是让传统文化焕发新意的鲜活实践。
+
+对广宁安子而言，新形势同样对遗产保护提出了新要求——当地正从侧重“守护”遗产，加快转向对遗产资源实施系统化管理。
+
+安子—永严—昆山、劫泊古迹与风景名胜群成功跻身《世界遗产名录》后，遗产区首次举办了以“禅意秋色”为主题的安子秋季文化节。作为遗产所在地的基层政府，安子坊在发掘和弘扬遗产价值方面不断实现新突破。
+
+安子坊是越南首个每年至少举办三项全国性或区域性体育赛事的乡级行政单位。自2025年以来，安子登山赛“征服浮云峰”、安子越野跑“探寻遗产·传扬精粹”以及安子马拉松“走近遗产之地”已成长为当地品牌赛事，每年均推陈出新以提升吸引力。以安子越野跑为例，2025年赛事吸引了来自12个国家和地区的运动员参赛，并首次增设70公里组别，选手需连夜穿越山林；2026年赛事进一步增设100公里组别，为专业跑者及热衷探索冒险的选手打造了挑战自我的竞技舞台。
+
+与此同时，广宁各级政府已逐步明晰建设“安子遗产城市”的发展思路。安子坊也是越南最早举办学术研讨会、听取国内外知名专家学者的乡级行政单位之一。通过广泛听取意见，当地进一步明确了安子的城市发展定位：属遗产所有、由遗产塑造、为遗产服务、与遗产共生、依托遗产发展、其本身即为遗产。
+
+目前，安子坊推出的“铜寺之巅观日出”精品旅游线路，吸引了来自四面八方的众多游客，尤受年轻群体及体验游、文化宗教游爱好者的关注。此外，安子坊还积极参与相关筹备工作，力争在2058年陈仁宗诞辰800周年、圆寂750周年之际，提请联合国教科文组织将这位“佛皇”列为世界文化名人。随着各项举措陆续落地见效，2026年上半年，安子共接待游客约165万人次，已与2025年全年接待总量持平。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSzpOFzejVbo8qve050u3AzQjUUgzafkrxivMp8ximdHWB2mhmD8npn4xr5pgTDRemdv87FMatxZ_Xm1hVBgGzw%2F2542250-wtm-9c0c6c705600f488f456e7c6c4fde2d4.jpg.avif&q=75"></div>
+
+安子山上的佛事活动。
+
+安子—永严—昆山、劫泊古迹与风景名胜群正式列入联合国教科文组织《世界遗产名录》，为安子带来重大发展机遇。世界遗产的崭新地位拓展了安子的发展空间，基层政府治理效能不断增强，战略性基础设施互联互通持续深化。广宁升级为中央直辖市，更为安子注入了强劲的发展动能。这片遗产圣地由此迎来了腾飞的新契机。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSzpOFzejVbo8qve050u3Ax_9SaphHuV6k2RREB5ojeQi67vs5O03Da20GgeMTeHnolK7cUxwPlJyBrGb7Q4Q8U%2F2542253-wtm-d4318ba5730796b01518354b97e8141d.jpg.avif&q=75"></div>
+
+参加安子越野跑“探寻遗产”赛事的运动员。
+
+2026年3月，在安子坊举办的“安子遗产城市发展方向专家咨询研讨会”上，越南国家文化遗产委员会副主席阮文金教授指出，安子遗产城市应实施分区发展战略：核心区须对遗产实行最严格的保护，并充分彰显其独特价值；衔接区可大胆布局与当地历史文化相契合的高端服务业，打造一流旅游体验，使安子与下龙湾一道，成为到访广宁的必访之地；周边辐射区则可协同发展工业、服务业与高尔夫休闲产业，不断完善各类配套设施，特别是加快文化旅游基础设施建设，实现与白藤江、云屯等地的互联互通。
+
+以往的投资布局如今已显局促，安子亟待拓展新的发展空间。将禅修与高尔夫运动相结合的“禅意高尔夫”，正是当地有望培育的独具特色的新体验。安子坊负责人表示，这一设想已具备现实基础：由下龙湾高尔夫球场投资股份公司投资建设的汪秘高尔夫球场项目正加紧施工，该项目规划建设36洞球场，占地140公顷，总投资近1.14万亿越盾。此外，安子还谋划了多项切实可行的生态举措，如恢复大径材林与竹林的生物多样性及林产资源，重现山涧溪流的自然风貌，推动安子迈向更加绿色、更可持续的发展之路。站在崭新起点上，伴随保护与发展方向的日益明晰，安子这座圣山将继续向世人讲述它的千年故事。
+
+標籤：遗产城市
+
+
+---
+### 民族文化村旅游：魅力源于真实的生活体验
+
+*2026-12-29 12:09｜新闻 - 广宁报纸*
+
+（本报讯）在越南广宁，各民族文化村正以贴近生活、真实质朴且独具民族特色的体验，为当地旅游增添吸引力；但要持续发挥实效，相关建设与运营仍需进一步完善。
+
+11月8日，一场社区交流活动让云屯特区平民村的山由族文化村热闹非凡。在山由族传统民歌“双菇”的歌声响起之前，参与者先了解了山由族的服饰与习俗，还亲手体验了传统糕点“白头糕”的制作。这一交流活动让民族文化走出展陈空间，成为游客可亲身参与的活态体验。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXWOBtwVnpBwkb25CvV6Rd4DKRoXUncxrIvGn8aETmZdH%2F8999.jpg.avif&q=75"></div>
+
+在云屯特区平民村的山由族文化村，亲手制作白头糕是深受游客喜爱的体验项目之一。
+
+这场活动是当地将本土文化融入旅游体验的一个缩影。
+
+2026年以来，山由族文化村已接待游客近3万人次。云屯服务供应中心副主任梁氏云英介绍，当地注重设计游客能亲身参与的实际活动，让大家在参观展览之外，也能通过动手体验了解本土文化生活。
+
+如果说云屯正不断丰富游客的体验，那么在少数民族文化村建设试点之一的陆魂乡本沟（Bản Cáu）村，旅游产品的开发灵感则源于岱依族村民的日常生活：走进传统民居，了解村民的起居习惯，学习手工技艺等。2026年4月，在日本国际协力机构支持项目框架下的一次示范游中，日本游客走进当地传统民居，亲手蒸制五色糯米饭，并体验编织竹匾等传统技艺。
+
+本沟村的魅力还在于村落本身的风貌。村里已对14座土坯房进行摸排，为后续保护和修缮做准备；与水稻种植相伴的习俗、当地的饮食传统和编织技艺，至今仍融入村民的日常生活之中。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbRP7hXE9g3-ubHyxYlAuGBGVn26eAmPMeaEhVexyaG_%2F56.jpg.avif&q=75"></div>
+
+除了项目投入，真正赋予文化村持久吸引力的，是村民在日常生活中守护和传承的文化传统。
+
+从这四个试点村的实践来看，文化村能否吸引游客，关键不在于建设了多少个项目，而在于当地文化传统能否在村民生活中得以延续，并转化为游客可参与的体验。了解一支曲调的演唱场合，聆听时便更有韵味；与村民亲手共做一道菜，品尝后便更觉难忘；一座传统民居唯有保留当地人的生活习惯、承载他们的故事，才更具价值。这种模式有助于减少刻意编排的舞台化表演，让地方文化更真实、鲜活地呈现在游客面前。
+
+广宁社区旅游俱乐部主任黎明次表示，除村里的建筑和节庆活动外，文化村尤为珍贵的资源，是村民世代生活的空间，以及他们在日常生活中传承的知识、技艺和习俗。正是这些资源，持续为游客提供着真实、富有吸引力且具可持续性的体验。
+
+这些传统在各村都有着鲜活的体现。在云屯特区平民村，山由族村民仍保持着山歌对唱俱乐部与制饼小组的活力；在陆魂乡本沟村，传统夯土房、日常生活风貌与竹编手艺仍得以完整保留。深入挖掘并用好各村独有的文化资源，有助于塑造各具特色的旅游品牌。
+
+然而，从资源潜力转化为稳定产品，仍有明显差距。目前，各文化村的活动缺乏联动，常态化开展不足，尚未形成协同一致的运营机制。不少文艺展演、节庆场景再现和传统技艺展示仍呈零散状态，多集中于节庆或特定活动期间。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXQHB5MIcbvMvqoJb9nWNM_bpBgG0miIWe2EGJNi2V7mW%2F69.jpg.avif&q=75"></div>
+
+在陆魂乡本沟村，村民在日常生活中传承与重现的传统习俗和技艺，已成为吸引游客前来体验的特色亮点。
+
+因此，要想持续招徕游客，各项体验需打造成行程、服务、定价和预约机制均清晰明确的旅游产品。更重要的是，要让村民直接参与并从中获益，同时保留原有的生活方式。唯有在非节庆期间依然能提供真实体验，文化村才能拥有持久吸引力，为村民拓宽生计，并守护好自身的文化底色。
+
+標籤：遗产城市
 
 
 ---
@@ -250,67 +392,65 @@
 
 
 ---
-### 越南广宁市莲和保障性住房及租赁住房项目正式开工
+### 安炭工业集群竣工
 
-*2026-12-25 17:36｜新闻 - 广宁报纸*
+*2026-12-27 16:36｜新闻 - 广宁报纸*
 
-12月24日，由越南Hateco升龙股份公司、Hateco龙边股份公司和Hateco物流股份公司组成的联合体在广宁市莲和坊举行莲和保障性住房及租赁住房投资建设项目的开工仪式。
+12月26日，在田舍乡，新大洋国际进出口股份公司举行安炭工业集群竣工仪式。越共中央委员、广宁市委书记、市国会代表团团长管明强出席仪式并献花祝贺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGiRX19NbxcRzvEfwzPdak8x4R854RfHBPiK_D19-cxMg%2Fdsc08671-20261225.jpg.avif&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEYqAHseI6Z8d73R1sq_w29%2Fyt111.jpg.avif&q=75"></div>
 
-代表领导按下按钮，正式启动项目投资建设。
+越共中央委员、广宁市委书记、市国会代表团团长管明强与各代表共同为安炭工业集群剪彩。
 
-该项目是目前广宁市规模最大的保障性住房及租赁住房项目，占地面积29.7公顷，总投资超过4.8万亿越盾。
+安炭工业集群占地面积近48公顷，总投资超过6000亿越盾，由新大洋国际进出口股份公司作为投资业主。项目交通区位优势明显，连接4B号国道和18C号国道，为货物运输和招商引资创造了有利条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcE2gtdFqVFCRsDSMO1PlktNfJzrZbfmlPYAXEqLPt4iAA%2F07-ho-dieu-hoa-20261225.jpg.avif&q=75"></div>
+经过一年多的投资建设，安炭工业集群已完成主要技术基础设施项目，具备条件迎接二级企业入驻投资生产经营。
 
-莲和保障性住房配图
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGIqqKyeZOiBQ0j0ncloHBq%2Fyt222222.jpg.avif&q=75"></div>
 
-项目将建设5,429套保障性住房，户型面积为32至70平方米，旨在满足低收入群体、产业工人、劳动者以及按照规定享受保障性住房政策支持人员的住房需求，可满足1万多名居民的居住需求。值得注意的是，在5,429套保障性住房中，项目专门安排594套用于出租，以丰富住房供应形式，为工业园区劳动者提供更多住房选择，更好地满足其经济条件和居住需求。
+越共中央委员、广宁市委书记、市国会代表团团长管明强向项目献花祝贺。
 
-標籤：莲和保障性住房
+安炭工业集群按照同步、现代、环保的标准投资建设。项目建成后，将服务于将小型手工业生产设施迁出城市规划区，以降低环境污染风险；同时打造净地资源和完善的技术基础设施，吸引工业生产、小型手工业、物流以及农林产品加工等企业入驻，助力形成与当地优势相结合的工业价值链。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHQHs1yZaE7eGv7x5CSX8vS%2Fyt222223.jpg.avif&q=75"></div>
 
----
-### 广宁规划建设近8.75万公顷拜子龙海洋公园
+越共中央委员、广宁市委书记、市国会代表团团长管明强与各代表参观安炭工业集群。
 
-*2026-12-24 17:36｜更新：2026-12-29 11:30｜新闻 - 广宁报纸*
+投入运营后，安炭工业集群有望为当地及周边地区劳动者创造稳定就业机会，提高居民收入，增加财政预算收入，并推动经济结构向工业化方向转型。
 
-广宁市人民委员会日前批准了拜子龙海洋公园发展规划方案，总面积约87,488公顷，空间范围涵盖拜子龙湾及云屯经济区。
+下一步，公司将继续完善基础设施服务体系，加大招商引资推介力度；在场地、手续及相关服务等方面为二级企业提供便利与支持，确保生产经营活动早日稳定高效运行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHwe4BjChvpGEiJY5yyPAg8FAAdN8Mh3t8XDYYAtbLACw%2Fimage-53-20261224.jpg.avif&q=75"></div>
-
-拜子龙海洋公园定位为高质量海岛生态旅游空间，规划设立5个功能分区，将自然保护与社区旅游、度假休闲、体育娱乐及海岛历史文化价值弘扬有机结合。到2030年，拜子龙海洋公园力争接待游客约280万人次，实现旅游收入14.2万亿越盾，打造10个以上特色旅游产品。方案同时提出恢复30%珊瑚礁面积的目标，确保旅游开发与海洋生态系统保护协调发展。
-
-標籤：拜子龙海洋公园
+標籤：安炭工业集群竣工
 
 
 ---
-### 广宁举办“璀璨拜寨”圣诞之夜 艺术盛宴与高空烟花秀闪耀登场
+### 打造安全顺畅的口岸环境
 
-*2026-12-24 17:35｜新闻 - 广宁报纸*
+*2026-12-27 14:17｜新闻 - 广宁报纸*
 
-12月24日晚，广宁市拜寨坊将迎来洋溢着热烈气氛的圣诞之夜，以“璀璨拜寨——平安圣诞——喜迎2027新年”为主题的特别文艺演出在此盛大举行。活动汇聚众多知名艺术家与歌手，呈现精彩纷呈的文艺节目及丰富的社区互动体验，压轴环节的高空烟花秀预计将为广大市民和游客献上一场充满温情与感动的圣诞狂欢。
+在保持通关活动稳定的同时，广宁市注重提升各力量间的协同配合效率，严格管控出入境活动，严厉打击走私和商业欺诈，并大力推进口岸区域行政审批制度改革。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFowxEdxI54b4yEOgAVuTAaUHUv2hveA1CJg_HGKG4Kdg%2Fimage6-20261224.jpg.avif&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG_MK2qQKLyQk83cAXg2fDR71ApUNVRfZwCnysbhnCiMrtSH7x22ugNpQESiQXxunJkLy2cmDeRwD4h8Nc5dxEua14reGLWyqB8x19-iowuEb3YZySUj6o4TgCWoJbKZDLfn3xQ2Ww-QuftGNzW7GqSv5IFH_Afy-St6GrC18Bbt4lScxWEXZWYU2DNp4uo0pgaKzV69w8pADnOibJG_hbk0xTD6h-yxnEyyrGCoqMDCIMnnLKo1L-jA-V1O3bJDN39jbI91-P-hYcxCoAsyQggHcpSw68AJxDF28QP8hnqZQ%2Fbo-phan-tiep-nhan-giai-quyet-tthc-tap-trung-tai-cua-khau-bac-luan-ii-khai-truong-di-vao-hoat-dong-tu-ngay-13-6-2026-tao-thuan-loi-cho-cac-doanh-nghiep-thuc-hien-thu-tuc-xuat-nhap-canh-xuat-nhap-khau-20261227.jpg.avif&q=75"></div>
 
-本次活动适逢圣诞佳节与2027新年即将到来之际举办，旨在营造充满活力的社区文化艺术空间，进一步丰富群众的文娱生活，同时积极推介拜寨这一广宁市在年末节日季极具吸引力的旅游目的地形象。
+北仑二桥区域集中行政手续受理与办理点自2026年6月13日起正式揭牌运行，为企业办理出入境及进出口手续提供了便利。
 
-音乐、舞蹈、杂技及多元化舞台表演的有机融合，将打造出一场丰富多彩的艺术盛宴，满足从亲子家庭到年轻群体以及喜爱节日氛围的游客等不同观众群体的观赏需求。
+广宁市经济区管理委员会已指导口岸管理委员会严格执行协调机制和口岸区域各项规章制度；持续与各相关部门和职能力量保持配合，切实帮助企业排忧解难；及时处理进出口、出入境及边境旅游活动中出现的问题。同时，广宁市已编制新建口岸经济区方案，以横模—同文口岸经济区、北风生口岸经济区边界范围为基础，研究纳入具备条件、潜力、优势和联通能力的周边区域，确保发展空间的联动性、同步性和统一性。
 
-值得一提的是，现场还将通过“铃儿响叮当”互动节目进一步传递浓浓的圣诞气息。多位圣诞老人将亲临现场，与观众近距离互动并派发圣诞礼物，带来温馨而充满惊喜的难忘瞬间。
+口岸区域基础设施、服务设施及公共设施使用费政策朝着支持进出口的方向进行了调整。市人民议会颁布了第04号决议，规定对使用上述设施的车辆实行“零元”收费标准。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHz-h0xhAuNf2H7tDHRTesCUHUv2hveA1CJg_HGKG4Kdg%2Fimage3-20261224.jpg.avif&q=75"></div>
+得益于上述举措，截至2026年11月中旬，全市各口岸、通道及通关口岸进出口货物量达2,604,141吨；进出口税收达53,165.8亿越盾。2026年全年，出口额预计约49亿美元，同比增长18.9%；进口额预计约54.7亿美元，同比增长19.5%。
 
-除了精彩的舞台演出，“璀璨拜寨”还专门设置了互动体验空间，鼓励参与者彼此连接、分享喜悦，共同珍藏年末的美好回忆。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHfOja4r_2EOW3zzk5Sqzbm4jbDdxhu54zA-0d07rXn7IFcRpcjiA1-J1LVjobijgXIBL1sH5GfN_loqsc_5-mdz7uSzUs9KjUmkvhCgFBDtLJg9asTAE_6umEsFfXEbHGmlrtF3fmzL95TevqQmS4KPULWtYe5CdVewrBT2ZC4tLZVT4VmEef2-TpS-gVfKf_WAQG6-4A3O4DnNjkOR2IvPR0r62n0QLOAYzwYXiSHKNtnJsiinmgwsx5QwNlTsoU%2Fcong-chuc-hai-quan-cua-khau-quoc-te-mong-cai-kiem-tra-phuong-tien-chuyen-dung-nhap-khau-qua-loi-thong-quan-cua-khau-cau-bac-luan-ii-phuong-mong-cai-1-anh-trung-thanh-20261227.jpg.avif&q=75"></div>
 
-在体验区，游客可从30个礼品盲盒中任选其一，解锁趣味挑战。游戏系统共分为6大主题，每个主题包含5个格子，内容随机排列。
+芒街国际口岸海关工作人员在北仑二桥通关通道（芒街一坊）查验进口专用车辆。图：忠诚
 
-为整场艺术与体验盛宴画上圆满句号的，将是由下龙太阳有限责任公司负责实施的高空烟花秀。
+管理方式上的另一项创新举措，是自2026年6月13日起启用北仑二桥口岸集中行政手续受理与办理区。该模式进一步加强了协同配合、减少了中间环节，将芒街—东兴口岸智慧口岸建设试点方案落到实处。
 
-绽放在拜寨夜空中的璀璨烟花，预计将成为当晚最令人瞩目的亮点，为市民与游客定格下欢度圣诞、喜迎2027新年的难忘时刻。
+在为贸易往来创造便利的同时，严格管控出入境活动也是一项重要任务。据此，驻守芒街国际口岸（包括北仑一桥和北仑二桥区域）、横模口岸及北风生通关通道的各协调管理力量，重点加强对旅客以及边民买卖、交换活动的管控，并进一步加大打击走私和商业欺诈力度。
 
-標籤：璀璨拜寨
+芒街—东兴智慧口岸建设启动仪式于2026年2月11日举行。双方还就促进横模—峒中、北风生—里火口岸进出口贸易的解决方案进行了交流；筹备运行峒中—里火边民互市贸易区，并试点开展越南出口货车直达当地加工制造工厂的运输模式。
+
+標籤：通关活动
 
 
 ---
@@ -387,6 +527,42 @@
 广宁市工作代表团代表对邓明魁大使及大使馆在代表团赴莫斯科开展工作期间给予的关心和支持表示感谢。通过在2026年国际会奖旅游大会（MICE）期间与各合作伙伴的会见和交流，代表团希望进一步加强与俄罗斯各地方及旅行社、旅游企业的对接；建议大使馆协助向俄罗斯市场推介广宁的旅游目的地和旅游产品，同时为双方企业深入了解游客需求、设计符合市场需求的旅游线路以及吸引更多俄罗斯游客赴广宁旅游创造有利条件。
 
 標籤：莫斯科
+
+
+---
+### 越南广宁市莲和保障性住房及租赁住房项目正式开工
+
+*2026-12-25 17:36｜新闻 - 广宁报纸*
+
+12月24日，由越南Hateco升龙股份公司、Hateco龙边股份公司和Hateco物流股份公司组成的联合体在广宁市莲和坊举行莲和保障性住房及租赁住房投资建设项目的开工仪式。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGiRX19NbxcRzvEfwzPdak8x4R854RfHBPiK_D19-cxMg%2Fdsc08671-20261225.jpg.avif&q=75"></div>
+
+代表领导按下按钮，正式启动项目投资建设。
+
+该项目是目前广宁市规模最大的保障性住房及租赁住房项目，占地面积29.7公顷，总投资超过4.8万亿越盾。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcE2gtdFqVFCRsDSMO1PlktNfJzrZbfmlPYAXEqLPt4iAA%2F07-ho-dieu-hoa-20261225.jpg.avif&q=75"></div>
+
+莲和保障性住房配图
+
+项目将建设5,429套保障性住房，户型面积为32至70平方米，旨在满足低收入群体、产业工人、劳动者以及按照规定享受保障性住房政策支持人员的住房需求，可满足1万多名居民的居住需求。值得注意的是，在5,429套保障性住房中，项目专门安排594套用于出租，以丰富住房供应形式，为工业园区劳动者提供更多住房选择，更好地满足其经济条件和居住需求。
+
+標籤：莲和保障性住房
+
+
+---
+### 广宁规划建设近8.75万公顷拜子龙海洋公园
+
+*2026-12-24 17:36｜更新：2026-12-29 11:30｜新闻 - 广宁报纸*
+
+广宁市人民委员会日前批准了拜子龙海洋公园发展规划方案，总面积约87,488公顷，空间范围涵盖拜子龙湾及云屯经济区。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHwe4BjChvpGEiJY5yyPAg8FAAdN8Mh3t8XDYYAtbLACw%2Fimage-53-20261224.jpg.avif&q=75"></div>
+
+拜子龙海洋公园定位为高质量海岛生态旅游空间，规划设立5个功能分区，将自然保护与社区旅游、度假休闲、体育娱乐及海岛历史文化价值弘扬有机结合。到2030年，拜子龙海洋公园力争接待游客约280万人次，实现旅游收入14.2万亿越盾，打造10个以上特色旅游产品。方案同时提出恢复30%珊瑚礁面积的目标，确保旅游开发与海洋生态系统保护协调发展。
+
+標籤：拜子龙海洋公园
 
 
 ---
@@ -576,6 +752,98 @@
 
 
 ---
+### 逾60艘游船将点亮下龙湾除夕夜
+
+*2026-12-27 14:18｜新闻 - 广宁报纸*
+
+为迎接2027年新年，下龙国际邮轮港将于12月31日晚举办“游船码头烟花晚宴”，届时将有60余艘游船共同参与。该活动预计将为市民和游客在辞旧迎新之际带来令人印象深刻的体验和难忘的瞬间。
+
+活动将于16时30分持续至22时，期间将开展一系列节庆活动、礼品派送及迎新氛围体验。游客将置身于游船派对之中，在世界遗产海湾的怀抱里尽享音乐与娱乐盛宴。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHgc6yHoBfN0tdEhDM9gqw0FAAdN8Mh3t8XDYYAtbLACw%2F33333333-20261224.jpg.avif&q=75"></div>
+
+2026年10月20日，游船燃放烟花庆祝越南妇女节。
+
+当晚的最大亮点是将于20时30分在海湾空间绽放的璀璨烟花秀，光影与音乐交相辉映，共同勾勒出一幅生动的除夕画卷。60艘游船齐聚湾面，进一步提升了迎新体验的吸引力，为游客定格下难忘的美好时刻。据悉，此次参与活动的游船数量较此前举办的同类活动翻了一番。
+
+“游船码头烟花晚宴”不仅是一场迎接新年的娱乐盛会，更有助于推动夜间经济发展，高效发挥下龙国际邮轮港的遗产景观优势与现代化空间价值。凭借在规模、内容和体验上的精心投入，该活动正逐步打造成每逢节假日备受瞩目的常态化旅游产品，成为深受市民与游客喜爱的精彩打卡地，进一步提升广宁旅游的吸引力。
+
+標籤：游船码头烟花晚宴
+
+
+---
+### “闪耀拜寨·喜迎2027年广宁市”文艺演出热闹非凡
+
+*2026-12-26 21:42｜新闻 - 广宁报纸*
+
+值此圣诞节暨迎接2027年新年之际，12月24日晚，广宁市拜寨坊举办了“闪耀拜寨·喜迎2027年广宁市”文艺演出。越共中央委员、市委书记、市国会代表团团长管明强，市人民议会、市国会代表团、市各厅局、部门、团体领导以及拜寨坊领导出席活动。
+
+值此圣诞节暨迎接2027年新年之际，12月24日晚，拜寨坊举办了“闪耀拜寨·喜迎2027年广宁市”文艺演出。越共中央委员、市委书记、市国会代表团团长管明强，市人民议会、市国会代表团、市各厅局、部门、团体领导以及拜寨坊领导出席活动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGNM2oCEOnX9rAmXpYPbEl7rk6A4PZKwa4lwXqQdgJ8Wg%2Fanh-6015-20261226.jpg.avif&q=75"></div>
+
+越共中央委员、市委书记、市国会代表团团长管明强及各位代表出席文艺演出。
+
+以“闪耀拜寨·喜迎2027年广宁市”为主题，本次演出汇聚了坊内专业及业余舞者、歌手，呈现了一场音乐与舞蹈和谐融合的活力艺术盛宴。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGAFXpyvYjFYIt77vt3dxej248kqmORQB5-OodisjuDrg%2Fbai-chay-8536.jpg.avif&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEJeP1t7HvWPU3vC_lGMxQa248kqmORQB5-OodisjuDrg%2Fbai-chay-5861.jpg.avif&q=75"></div>
+
+“闪耀拜寨·喜迎2027年广宁市”文艺演出上的精彩节目。
+
+通过演出，生动描绘了广宁的风土人情与城市魅力，同时传递出对2026年全市发展里程碑的自豪之情。
+
+演出在歌曲《你好！你好》中拉开帷幕，随后献上了《过去一年我们做了什么》《骄傲的越南》《下龙春日奇观》《环游越南》《今日闪耀的广宁市》《开启爱》等多场精彩歌舞节目。各节目编排精致，音乐风格多元，饱含着对家乡与祖国的热爱。
+
+此外，现代民族服饰秀、艺术杂技表演等也成为吸睛亮点，赢得了现场众多观众的热烈欢呼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH0VBq25TMyA5GGsTeS3YVW248kqmORQB5-OodisjuDrg%2Fbai-chay-2522.jpg.avif&q=75"></div>
+
+演出汇聚了专业及业余舞者、歌手，营造出充满活力的艺术空间。
+
+现场还安排了与少年儿童互动的环节，圣诞老人的惊喜现身及向观众派发圣诞礼物将气氛推向高潮。演出在璀璨的烟花表演中落下帷幕，营造出欢乐祥和、振奋人心的节日氛围。
+
+本次演出的创新亮点在于将文艺演出与欢聚畅饮啤酒及品尝特色美食相结合，为市民和游客带来多元化的娱乐与文化体验。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFJEWzDaM-ASGO4BxqnDQC0%2Fbai-chay.jpg.avif&q=75"></div>
+
+璀璨的烟花表演为文艺演出画上圆满句号。
+
+这场专业且富有创意的文艺演出不仅丰富了人民群众的精神文化生活，也为拜寨增添了新的旅游吸引力。同时，这也是向国内外广大游客宣传推广拜寨乃至充满活力、友好热情的广宁市形象的良好契机，进一步激发团结精神与发展渴望，鼓舞广大干部群众决心圆满完成2027年经济社会发展各项目标任务。
+
+標籤：闪耀拜寨
+
+
+---
+### 广宁举办“璀璨拜寨”圣诞之夜 艺术盛宴与高空烟花秀闪耀登场
+
+*2026-12-24 17:35｜新闻 - 广宁报纸*
+
+12月24日晚，广宁市拜寨坊将迎来洋溢着热烈气氛的圣诞之夜，以“璀璨拜寨——平安圣诞——喜迎2027新年”为主题的特别文艺演出在此盛大举行。活动汇聚众多知名艺术家与歌手，呈现精彩纷呈的文艺节目及丰富的社区互动体验，压轴环节的高空烟花秀预计将为广大市民和游客献上一场充满温情与感动的圣诞狂欢。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFowxEdxI54b4yEOgAVuTAaUHUv2hveA1CJg_HGKG4Kdg%2Fimage6-20261224.jpg.avif&q=75"></div>
+
+本次活动适逢圣诞佳节与2027新年即将到来之际举办，旨在营造充满活力的社区文化艺术空间，进一步丰富群众的文娱生活，同时积极推介拜寨这一广宁市在年末节日季极具吸引力的旅游目的地形象。
+
+音乐、舞蹈、杂技及多元化舞台表演的有机融合，将打造出一场丰富多彩的艺术盛宴，满足从亲子家庭到年轻群体以及喜爱节日氛围的游客等不同观众群体的观赏需求。
+
+值得一提的是，现场还将通过“铃儿响叮当”互动节目进一步传递浓浓的圣诞气息。多位圣诞老人将亲临现场，与观众近距离互动并派发圣诞礼物，带来温馨而充满惊喜的难忘瞬间。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHz-h0xhAuNf2H7tDHRTesCUHUv2hveA1CJg_HGKG4Kdg%2Fimage3-20261224.jpg.avif&q=75"></div>
+
+除了精彩的舞台演出，“璀璨拜寨”还专门设置了互动体验空间，鼓励参与者彼此连接、分享喜悦，共同珍藏年末的美好回忆。
+
+在体验区，游客可从30个礼品盲盒中任选其一，解锁趣味挑战。游戏系统共分为6大主题，每个主题包含5个格子，内容随机排列。
+
+为整场艺术与体验盛宴画上圆满句号的，将是由下龙太阳有限责任公司负责实施的高空烟花秀。
+
+绽放在拜寨夜空中的璀璨烟花，预计将成为当晚最令人瞩目的亮点，为市民与游客定格下欢度圣诞、喜迎2027新年的难忘时刻。
+
+標籤：璀璨拜寨
+
+
+---
 ### 万安亭、庙大祈福庙会开幕
 
 *2026-12-23 22:36｜新闻 - 广宁报纸*
@@ -623,6 +891,34 @@
 近日，鸿基教区的教民家庭纷纷开展清洁、装饰工作，以迎接圣诞节的到来。圣诞树是各家各户节日装饰的主要元素，为家中增添了欢乐、温馨的节日氛围。与此同时，鸿基教堂区域也正在加紧完成各项装饰布置，为即将举行的圣诞庆祝活动做好准备，确保整个教堂既庄严肃穆，又华丽庄重。今年圣诞节，鸿基教区计划动员社会力量筹集资金，向40多名残疾人、贫困学生和困难家庭赠送礼物，包括奖学金、轮椅和现金。这一务实活动有助于传递关爱与分享的精神，并向千家万户送上圣诞和新年的平安祝福。
 
 標籤：圣诞节
+
+
+---
+### 广宁市举行会谈 推动芒街—东兴跨境经济合作区建设
+
+*2026-12-26 21:42｜新闻 - 广宁报纸*
+
+12月25日，由越南广宁市工贸厅率领的工作代表团与中国广西壮族自治区防城港市人民政府举行会谈，就推动建设中国东兴—越南芒街跨境经济合作区进行交流。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEhi3qL5n0FzHwwbQkjkguFrk6A4PZKwa4lwXqQdgJ8Wg%2Fduc-0855-20261226.jpg.avif&q=75"></div><p align="center"><em>会谈现场。</em></p>
+
+截至目前，越南工贸部与中国商务部工作组已举行两轮谈判，取得诸多积极成果，逐步缩小了政府间协议草案中的分歧。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHUVnBzlD2i7GHdwrA6Ub49rk6A4PZKwa4lwXqQdgJ8Wg%2Fduc-0884-20261226.jpg.avif&q=75"></div>
+
+广宁市工贸厅厅长胡光辉在会谈上发言。
+
+广宁市方面主动梳理规划，研究合作区的选址、范围、面积、产业发展方向、基础设施互联互通及管理机制等方案，并与工贸部密切配合完善政府间协议草案。 在梳理芒街口岸经济区规划、现状条件、基础设施互联互通能力以及工业、贸易、服务、物流发展用地的基础上，广宁市研究了合作区建设方案，总规划面积约1,339公顷，划分为3个与东兴市接壤的区域。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFCIk_Em_Tt4RyLYJke02iIrk6A4PZKwa4lwXqQdgJ8Wg%2Fduc-0902-20261226.jpg.avif&q=75"></div>
+
+广西壮族自治区商务厅副厅长陈彦宇在会谈上发言。
+
+会谈中，双方重点就地点、区域、面积、边界，重点合作领域，确定牵头机构，指派专责官员保持信息沟通，协调研究规划对接，以及提出特殊机制政策等内容进行了交流、阐明并力求达成一致。 上述内容对于纳入越南工贸部与中国商务部工作组第三轮谈判的正式议程具有重要意义。
+
+通过此次会谈，两地继续开展务实交流，进一步厘清双方共同关切的内容，增强地方层面共识，为向两国工作组报告并提出建议、供第三轮谈判审议奠定基础，力争早日完善并签署政府间协议。
+
+標籤：中国东兴—越南芒街跨境经济合作区
 
 
 ---
@@ -1269,221 +1565,3 @@
 云屯和冒溪被评定为特级乡级行政单位，不仅充分体现了对两地发展规模、区位优势及特殊因素的认可，也对进一步创新管理和调控方式、充分挖掘潜力和发挥优势提出了新的要求。这也是全市及各地进一步完善组织机构、制定符合实际的发展政策、提升服务民众和企业的质量，推动经济社会发展与国防安全保障紧密结合的重要基础。
 
 標籤：特级社级
-
-
----
-### 广宁市第一届人民议会（2026—2031年任期）第二次会议
-
-*2026-12-08 15:09｜新闻 - 广宁报纸*
-
-（本报讯）越南广宁市第一届人民议会（2026—2031年任期）第二次会议将于12月7日至8日举行，会期两天，审议并通过多项事关全市经济社会发展的重要事项。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSigUHMZNhBec9n_3njX4wh3KQn2Eo6aCd-7XT6TTjExFPyvuwvLoCZD_bRElHUsmWyn08H1gvOP093sZCKiXMU%2F2hgb6frdjbmgoieyqb7qufmta4uoswyecjza-11zon.jpg.avif&q=75"></div>
-
-广宁市第一届人民议会（2026—2031年任期）第一次会议。
-
-根据初步议程，广宁市人民议会将重点评估2026年全市经济社会发展任务完成情况、工作指导和行政管理情况，以及国家预算收支情况；确定2027年经济社会发展目标、任务和措施；审议2026—2030年五年财政计划、地方财政收入来源和支出任务划分方案，以及地方预算分配方案。
-
-广宁市人民议会还将审议并通过一系列涉及经济社会发展和群众生活的机制、政策及公共投资计划。此次会议对于总结评估2026年各项任务完成情况具有重要意义，同时还将就相关机制、政策和重点任务作出决定，为广宁2027年及今后一个时期的经济社会发展注入动力。
-
-標籤：会议
-
-
----
-### 广宁继续成为快速、可持续发展的典范
-
-*2026-12-07 10:36｜新闻 - 广宁报纸*
-
-（本报讯) 近日，越共中央书记处与广宁市委常委会举行工作会议，听取关于贯彻落实越共第十四次全国代表大会决议第一年工作成果，以及广宁下一阶段发展方向和任务的汇报。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q99_UDHBc3s3R6j66gNmkeZ%2Fqn-15.jpg.avif&q=75"></div>
-
-越共中央总书记、国家主席苏林在会议上发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q__xBMXICgrciKmbJG7nKDc%2Fqn-4095.jpg.avif&q=75"></div>
-
-广宁市委书记管明强在会议上作报告。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q9HxXUpF0Wvo6JP1yOsV85v%2Fqn.jpg.avif&q=75"></div>
-
-越共中央总书记、国家主席苏林与政治局委员们同广宁市委常务委员会合影留念。
-
-越共中央总书记、国家主席苏林对广宁市党部、政府和人民取得的成果给予充分肯定，同时要求广宁立足新的基础、潜力和地位，制定更高、更全面的发展目标。广宁必须继续保持较高增长速度，在发展质量、效益和可持续性方面取得明显进展。重点是创新增长模式，发展科技、高科技产业、配套工业、海洋经济、物流业、遗产经济、文化产业、旅游业以及高附加值服务业。同时，广宁必须构建可持续的财政收入结构，逐步降低对资源开采和土地收入的依赖。要将经济发展与环境保护、遗产保护紧密结合起来。
-
-標籤：国家主席苏、广宁市委常委会
-
-
----
-### 越南广宁推动与古巴各地深化合作
-
-*2026-12-06 07:52｜新闻 - 广宁报纸*
-
-（本报讯）12月4日上午，值越南与古巴建交66周年（1960年12月2日—2026年12月2日）之际，广宁市人民委员会副主席黎文映礼节性会见了由古巴司法部部长罗莎贝尔·加蒙·维尔德（Rosabel Gamón Verde）率领的古巴司法部代表团。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfYVVl1-UyNygyEf25Ui8BpiBq8OW2cq2fsL5eOFpXQr%2Fdsc08026.jpg.avif&q=75"></div>
-
-广宁市人民委员会副主席黎文映表示，希望进一步拓展广宁与古巴各地的合作关系。
-
-会见时，黎文映对代表团到访广宁表示欢迎，并简要介绍了广宁市经济社会发展情况、发展潜力和优势以及今后的发展方向。他表示，广宁正着力吸引投资，重点面向加工制造业、高新技术、数字技术和绿色技术等领域。目前，全市拥有27个工业园区、62个工业集群和252个外商直接投资（FDI）项目。
-
-黎文映强调，广宁希望进一步拓展对外合作。他建议，今后广宁与古巴各地加强交流对接，分享发展经验，共同探寻在经济、医疗卫生、文化、教育、旅游等具有较大发展潜力的领域开展合作的机会，为巩固和深化越古两国传统团结友好关系作出贡献。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfYVVl1-UyNygyEf25Ui8BpvruwilnNct0iupCONKrpb%2Fdsc08033.jpg.avif&q=75"></div>
-
-广宁市人民委员会副主席黎文映向古巴司法部代表团赠送纪念品。
-
-古巴司法部部长罗莎贝尔·加蒙·维尔德（Rosabel Gamón Verde）对广宁市领导的热情接待表示感谢，高度评价广宁经济社会发展取得的成就，并介绍了古巴健全和完善法律体系的有关情况。据介绍，古巴已颁布多项规范性法律文件，旨在将各项主张、路线和政策具体化，为国家发展提供法律保障，同时提高民众对相关政策的认识，鼓励民众参与政策实施过程。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfYVVl1-UyNygyEf25Ui8Brb5lI3rUrlBNJKzFAF_R4f%2Fdsc08037.jpg.avif&q=75"></div>
-
-罗莎贝尔·加蒙·维尔德表示，希望进一步加强与越方的交流，学习借鉴越南特别是广宁在经济发展实践中积累的经验。她相信，古越两国传统友好合作关系将不断巩固和发展，合作领域将进一步拓展，双方将取得更多务实合作成果。
-
-標籤：古巴
-
-
----
-### 越南广宁市下龙大学庆祝老挝人民民主共和国成立51周年
-
-*2026-12-04 14:21｜新闻 - 广宁报纸*
-
-（本报讯）12月2日下午，下龙大学举行老挝人民民主共和国成立51周年（1975年12月2日—2026年12月2日）纪念活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXVCmgd82q7Exz89SJKsPyk_up_elgbuamgmWLc9dHW6uecTiu4mFV4_cgITw3Q_IDw%2Fimg-7743-11zon.jpg.avif&q=75"></div>
-
-下龙大学对15名在学习、品德修养和社区服务方面表现突出的老挝留学生予以表彰和奖励。
-
-此次纪念活动是回顾老挝人民民主共和国的传统、建国历史和发展成就，以及越老团结友谊、特殊友好关系和全面合作的重要契机。广宁市始终将巩固和发展与老挝各地的友好合作关系作为全省对外工作的重要内容之一。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXVCmgd82q7Exz89SJKsPyk8AJGYYe4EYm7yjZ8ztuI_zecTiu4mFV4_cgITw3Q_IDw%2Fimg-7741-11zon.jpg.avif&q=75"></div>
-
-越老两国学生在纪念活动上共同献上精彩的文艺表演。
-
-值此之际，学校还举办了多项文化和体育交流活动，吸引众多老挝和越南学生积极参与，为进一步增进师生之间的友谊、加强团结作出了积极贡献。
-
-標籤：老挝
-
-
----
-### 将广宁建设成为全国海洋经济中心
-
-*2026-12-03 15:08｜更新：2026-12-03 15:38｜新闻 - 广宁报纸*
-
-（本报讯）广宁市拥有250多公里海岸线、辽阔的海域和数千座岛屿，海港、口岸、高速公路和机场等配套完善的基础设施，具备发展成为全国海洋经济中心的有利条件。依托这些优势，广宁正加快构建绿色、多元的现代化海洋经济发展格局，努力实现靠海致富、向海图强，走海洋经济可持续发展之路。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXU4GPXj9yUqa2nPcCu44TYrYl8cCIt5l2OKyNVQE64PXIKvypMLzR3JpUCxtsz_Yy6zg9YIlJI9s0d-0yv1d2-beLWUxXMBqbrmYe3jojosj%2Fkhu-nghi-duong-dau-rong-tren-dao-cai-chien-2522-11zon.jpg.avif&q=75"></div>
-
-钙占岛上的龙头度假村。
-
-大海不仅造就了广宁独特的自然景观和旅游品牌，也为其开辟了具有战略意义的发展空间。依托海域、岛屿、深水港、沿海经济区和跨区域交通网络，广宁具备统筹布局多元产业、培育多元增长动力的有利条件，能够进一步挖掘海洋经济价值。
-
-广宁地处国际贸易通道，拥有250多公里海岸线、约6100平方公里海域和数千座岛屿，具有得天独厚的地缘经济优势。这片海域不仅将广宁与越南北部重点经济区紧密相连，也为广宁加强与区域及世界各地的联系创造了有利条件。海港、公路、内河航道、国际机场和口岸等基础设施，为构建大规模供应链、服务网络和贸易网络奠定了坚实基础。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfHOfu2H9_zryYkipRy8Jtu6QUyHmDtQPXvuylpQXpxWLDLQBJwkwAxuhtx4FXqNartD0Ijfvyy7hBEbs77KO1o%2Fboc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg.avif&q=75"></div>
-
-钙麟国际集装箱码头一角。
-
-广宁力争到2030年建设成为实力雄厚、具有国际影响力的现代化海洋经济中心，成为越南北部重点经济区的门户和带动区域发展的重要引擎，同时建成联通区域、面向世界的国家级旅游中心。展望2045年，广宁将依托具有国际影响力的遗产资源，力争成为越南乃至东盟具有较强实力的海洋经济中心，建设成为一座治理现代化、智能化，能够适应气候变化、实现可持续发展的现代化大城市，统筹兼顾经济、社会和环境的长远利益。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXRWHDMMXB194_6rgP7gJuqWDJq65RVEiQZyZaZ6vxPCEf9wSwg438TjQxEMEDouVAmnGuv8S9MoZHRGn6mv5FWrllSAO3KdZbbVEdMl6lRy5lfX6VWn7m-x4WzfPl0rPAw%2Fvan-don-duoc-phat-trien-thanh-trung-tam-logicsssstic-cong-nghe-cao-11zon.jpg.avif&q=75"></div>
-
-云屯正着力打造高科技物流中心。
-
-为实现上述目标，需要优化海洋经济空间布局，加强工业、服务业、港口、物流、旅游、渔业、能源和新兴产业之间的联系。广宁正推动各产业从各自发展向协同发展转变，构建相互衔接的海洋经济生态体系，使各产业在创造自身价值的同时，实现优势互补、相互带动。
-
-港口和物流是海洋经济的重要组成部分，对相关产业具有较强的带动作用。广宁的港口和交通网络连接工业园区、经济区、口岸和国际市场，为发展运输、仓储、货运代理、分销和进出口业务创造了有利条件，也为工业生产和商贸活动提供了有力支撑。
-
-2026年上半年，广宁各港口货物吞吐量超过9370万吨，较2025年同期增长14.21%。海运业务保持增长势头，进一步彰显了广宁港口在越南北部物流链中的重要作用及其作为国际贸易门户的地位。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXQC96sffsaV2MqhFA2--UyzlIyiqOXgCyvmy4yKmbN6RkIx6LY2uPheO-1sdLxaAc3UuLyVVrrr6zqGV7jdf-_4VH-z_3V8aM9QiDuNvsH_9B0WS1JUu4VtHfY9Lw4YkMw%2Fday-chuyen-boc-xuc-hang-roi-tai-cang-container-quoc-te-cai-lan-cict-11zon.jpg.avif&q=75"></div>
-
-钙麟国际集装箱码头（CICT）的散货装卸作业线。
-
-除港口经济外，海岛旅游也能将自然资源、景观和遗产优势转化为经济效益，带动服务业发展，创造就业机会。下龙湾、拜子龙湾、云屯、姑苏、观澜、明珠、玉麻、茶古、盖占等地共同构成了多元化的旅游目的地网络。各地风貌各异、特色互补，有助于丰富旅游产品，提升游客体验。
-
-2026年前10个月，广宁接待游客2030万人次，实现旅游收入61.324万亿越南盾。预计2026年全年，全市接待游客将达2357万人次，其中国际游客约600万人次，旅游收入预计达72万亿越南盾。这些数据体现了海岛旅游的吸引力，也表明旅游业对经济增长的贡献日益显著。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXQC96sffsaV2MqhFA2--Uyz6yz_oECRMdKmQ5pW9yjQ5FbLkUlqJWtnwglOm5CXwFA%2Fdsc07147-11zon-1.jpg.avif&q=75"></div>
-
-邮轮游客准备游览广宁的风景名胜。
-
-广阔的海域也为发展可再生能源，特别是海上风电提供了机遇，同时为液化天然气（LNG）、配套产业和新兴服务业拓展了发展空间。根据已获批准的进度安排，广宁力争到2030年实现海上风电装机容量50万千瓦。发展海上风电有助于培育新的增长动力，推动能源发展与绿色转型相结合，保障能源安全。
-
-要让这些增长动力持续发挥作用，广宁需要吸引有实力的企业，改善投资环境，加强人才培养，推动科技进步和创新发展。做强海洋经济，需要一批能够构建价值链、掌握核心技术、拥有市场渠道，并切实履行环境保护和社会责任的企业。
-
-衡量海洋经济发展水平，不能只看投资规模或资源开发量。保护海洋资源、维护生态系统、加强环境监管、保障沿海居民生活稳定，都是做强海洋经济的重要基础。随着航运、旅游、养殖、捕捞、服务、能源开发和生态保护等活动在同一海域日益交织，这些要求必须贯穿海洋经济发展的全过程。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfHYFHwEaVsTMvt_e15Tyum5IhVP5EU1ECrVEtHb5xCOxSno6bXJ3o-FNf3guHc3mQ%2Fcon-ong-11zon.jpg.avif&q=75"></div>
-
-Con Ong－Hòn Nét港区的物流作业。
-
-其中，严格管理海洋资源开发利用、水产养殖和捕捞活动尤为重要。为打击非法、不报告和不管制捕捞（IUU），广宁进一步加强渔船管理和海上作业监管，强化渔船航迹监测、渔获物上岸数量核查和渔获物溯源管理。当地渔业监管正逐步从分散的人工检查转向依托数据、设备和监控系统开展精准监管。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbeekYeRBbOuWYK4K0UG0PTa9byngdiO5QkD0RLvOJDxqoUrnGZiWf5RxsnhXMMCECy9A31PGuDhtKPtkhzBPp4u4eN5c-zCSFoddkdY7IdU%2Fnguoi-dan-dac-khu-van-don-thu-hoach-hau-nuoi-viet-hoa-11zon.jpg.avif&q=75"></div>
-
-云屯特区渔民收获养殖牡蛎。
-
-目前，广宁将环境保护监管落实到每一个项目。发展工业化海水养殖须开展环境影响评价，加强水质和废弃物管控，并将养殖规模控制在养殖海域的环境承载能力范围内。旅游业着力减少塑料垃圾，维护自然景观，加强船舶管理，保护海湾和岛屿。港口及沿海工业项目须妥善处理废水和废弃物，防范环境事故，并开展常态化监测。
-
-根据广宁市人民委员会制定的计划，到2030年，所有已投入运营的工业园区和工业集聚区均须配备符合标准的集中式污水处理系统，沿海塑料废弃物收集处理率达到100%；重点岛屿和有人居住的海岛均须建有污水处理系统，岛上生活垃圾须得到收集和处理。同时，所有海洋信息均须纳入国家数据库并及时更新，海洋资源、环境、基础设施和经济活动等数据实现数字化管理，海洋功能分区和海洋空间利用须按照规划实施。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXQC96sffsaV2MqhFA2--Uyz9oWJQPXc2UG9EOz_-5Cy1hiRd_SqUqNfTNjyBVfloFP4fwTaB-yYq-gMLQYWMwv8KuTwEGUc0poCrDXIEufg8%2Fdao-7-sao-la-mot-trong-nhung-hon-dao-dep-nhat-co-to-11zon.jpg.avif&q=75"></div>
-
-七星岛是姑苏最美的岛屿之一。
-
-广宁明确提出，发展海洋经济必须与维护国家主权、巩固国防、保障安全和维护社会秩序紧密结合。要确保港口、海上能源设施、海洋数字基础设施和重点项目的安全，沿海和海岛地区要主动应对自然灾害、气候变化、海平面上升以及非传统安全挑战。这是保障投资、生产、贸易和海洋开发活动稳定开展的重要基础。
-
-要将广宁建设成为全国海洋经济强市，需要树立长远眼光，创新发展思路，并凝聚整个政治体系、企业和社区的合力。广宁正依托海洋和岛屿优势，培育新的增长动力，推动海洋经济朝着现代化、绿色化、可持续方向发展，不断增强竞争力，提升其在全国、区域乃至国际上的地位。
-
-標籤：海洋经济
-
-
----
-### 越南广宁市积极推动与俄罗斯旅游客源市场的合作对接
-
-*2026-11-27 16:14｜新闻 - 广宁报纸*
-
-11月26日下午，广宁市人民委员会副主席武氏梅英与俄罗斯联邦旅游考察团举行工作会谈，就拓展合作机遇、促进企业对接、开发旅游产品以及推动俄罗斯游客赴广宁旅游等事宜进行交流。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_H99_xBbowLgbIaJo96zC3ELleIrSaNpVW2chExJfrjQ%2Fdsc08665-20261127.jpg.avif&q=75"></div>
-
-广宁市人民委员会副主席武氏梅英介绍广宁旅游的发展潜力、优势及发展方向。
-
-座谈会上，广宁市人民委员会副主席武氏梅英介绍了广宁旅游的发展潜力、资源优势及未来发展方向，提出将旅游业朝着高质量、可持续方向发展。其中，下龙湾、安子两处世界遗产，以及海岛度假、游轮观光、康养保健等系列旅游产品，被视为开发符合俄罗斯及独立国家联合体（CIS）市场需求的旅游线路的重要优势。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9MNpjzijMX_9Q1D6m8HWMiELleIrSaNpVW2chExJfrjQ%2Fdsc08617-20261127.jpg.avif&q=75"></div>
-
-俄罗斯旅游考察团代表高度评价广宁的旅游资源，认为这些资源符合俄罗斯游客的旅游偏好。
-
-她建议俄罗斯旅行社、旅游协会及新闻媒体加强合作，共同宣传推广广宁旅游目的地；同时加强与当地企业的对接，共同开发海岛度假、游轮观光、康养保健及长住度假等旅游产品。在旅游线路设计方面，应注重服务质量、价格水平、接待方式，以及广宁与越南其他旅游目的地之间的交通衔接，以进一步增强旅游吸引力，延长游客停留时间。
-
-她同时建议各航空公司、旅行社及云屯国际机场应加强协作，研究组织旅游包机航班，并在条件成熟时逐步开通俄罗斯联邦至云屯的直飞商业航线。 座谈会上，俄罗斯联邦旅游企业及旅游协会代表对广宁旅游资源的潜力和旅游产品的多样性表示赞赏和高度评价，并就俄罗斯游客的需求与偏好、与当地企业合作开发适宜的旅游线路等问题进行了交流。俄方企业及旅游协会代表还就高端度假产品开发、滨海旅游、国际客运港服务以及俄语旅游人才培养等领域的合作机会进行了探讨。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9q1-E3Fb92dpWuwtuN2yquELleIrSaNpVW2chExJfrjQ%2Fdsc08704-20261127.jpg.avif&q=75"></div>
-
-广宁市人民委员会副主席武氏梅英向俄罗斯旅行社及旅游机构代表赠送纪念品。
-
-俄罗斯旅游考察团与广宁省酒店协会分会、遗产会展旅游 （Heritage Tour and MICE）有限责任公司签署合作谅解备忘录。
-
-標籤：俄罗斯联邦旅游考察团
-
-
----
-### 广宁市人民委员会主席礼节性会见俄罗斯圣彼得堡市市长
-
-*2026-11-27 10:14｜新闻 - 广宁报纸*
-
-11月24日下午，广宁市人民委员会主席裴文康礼节性会见了来广宁访问工作的俄罗斯联邦圣彼得堡市市长亚历山大·德米特里耶维奇·别格洛夫（Beglov Alexander Dmitrievich）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--7HiWKC8i9TY_tezYbnqYDRbIX0PV2liqicwxCg4uAwA%2Fs1-20261126.jpg.avif&q=75"></div>
-
-会见中，广宁市人民委员会主席裴文康建议两地持续深化在具有巨大合作潜力的各领域务实合作，重点聚焦旅游开发、航空互联互通、城市建设、海港物流、能源、文化、教育及文化遗产保护等领域。同时，进一步密切代表团互访，加强管理经验交流，搭建两地机关单位、社会组织及企业界对接桥梁，逐步将合作机遇转化为切实可行的具体项目与计划，实现互利共赢。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9Iv7eybTBFy0jIDsMiyzw6RbIX0PV2liqicwxCg4uAwA%2Fs2-20261126.jpg.avif&q=75"></div>
-
-越南广宁市人民委员会主席裴文康向俄罗斯联邦圣彼得堡市市长赠送纪念品。
-
-圣彼得堡市市长提议双方共同研究开通圣彼得堡至云屯国际机场的直飞航线。这一倡议具有重要的现实意义，不仅将为两地人员往来、人文交流提供极大便利，助力吸引更多俄罗斯游客赴广宁旅游及越南游客赴圣彼得堡观光，还将为两地企业对接、促进贸易与投资合作开辟新空间。
-
-圣彼得堡市代表团此次赴广宁访问工作，是两地增进相互了解、巩固传统友谊、拓展务实高效合作的重要契机，从而为不断深化越俄传统友谊与全面战略伙伴关系作出积极贡献。
-
-標籤：俄罗斯联邦圣彼得堡市

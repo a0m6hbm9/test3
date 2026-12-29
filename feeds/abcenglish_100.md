@@ -198,11 +198,11 @@ Several yachts finished overnight and early this morning, with the majority of t
 
 
 ---
-### Live: Smith and Green rebuilding after double strike rocks Australia
+### Live: Green bounced out after tea break as New Zealand takes control
 
 *2026-12-28 22:45｜Chris De Silva and Henry Hanson*
 
-Steve Smith and Cam Green have batted Australia into a second-innings lead after the hosts lost both Travis Head and Jack Clayton in a destructive two-over spell. Follow live.
+Cam Green freezes while trying to play a short delivery and pays the ultimate price in the final session of day four. Follow live.
 
 標籤：Cricket、Sport
 

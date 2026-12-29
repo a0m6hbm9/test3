@@ -1,3 +1,55 @@
+### 摩拉端基建逐步完善 阿邦佐促呈发展清单
+
+*2026-12-29 04:32｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222645.895.png&q=75"></div>
+
+（哥打三马拉汉29日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里促请摩拉端区议员达央诺菲扎瓦蒂整理并提呈选区发展需求清单，以便砂政府作出评估及跟进。
+
+他说，砂政府将逐一研究有关需求，并分阶段落实各项基础建设项目，进一步改善当地居民的生活条件。
+
+“至于摩拉端，就交由新任议员负责。她了解当地哪些方面有所欠缺，只管列出清单，之后我们会作出安排，包括提升道路及其他设施。”
+
+“政府已有相关拨款，并将逐年增加拨款，逐步改善当地的基础设施。”
+
+阿邦佐哈里于周一晚在哥打三马拉汉民众会堂出席摩拉端选区联谊晚宴并致词时，如是表示。
+
+与此同时，他也提及达央诺菲扎瓦蒂的专业背景，指她拥有国际石油与天然气行业的工作经验。
+
+他希望这名人民代议士能够善用自身的经验与专业知识，推动摩拉端区的发展，进一步提升当地居民的生活水平及福祉。
+
+
+---
+### 砂大免费高教有望落实 阿邦佐：磋商进展良好
+
+*2026-12-29 04:25｜更新：2026-12-29 04:35｜Siaw Yan*
+
+（哥打三马拉汉28日讯）砂政府有意扩大免费高等教育政策，让就读于砂拉越大学的砂子民也能受惠，而这一愿景正逐步迈向落实。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222009.784.png&q=75"></div>
+
+（哥打三马拉汉29日讯）砂政府有意扩大免费高等教育政策，让就读于砂拉越大学的砂子民也能受惠，而这一愿景正逐步迈向落实。
+
+砂总理拿督巴丁宜丹斯里阿邦佐哈里表示，有关磋商目前仍在进行中，并取得积极进展，若磋商顺利，砂政府有望承担砂子民在该大学就读的学费。
+
+“目前，我们也正在就砂子民在砂大就读的事宜进行磋商。如果磋商顺利，今后在砂大就读的砂子民，其学费也可能由砂政府承担。”
+
+“这件事已接近落实阶段，所以我今晚才敢在这里宣布，因为距离落实已不远。”
+
+他于周一晚在哥打三马拉汉民众会堂出席摩拉端选区联谊晚宴并致词时，如是表示。
+
+阿邦佐哈里指出，砂政府今年拨款2亿5000万令吉，以资助砂子民修读大学课程。
+
+他说，免费高等教育政策不分家庭背景，符合相关条件并进入指定高等教育机构深造的砂子民，均可享有由砂政府承担学费的待遇。
+
+有关高等教育机构包括斯威本科技大学、科廷大学、位于诗巫的砂科技大学，以及位于古晋的砂卓越技术中心。
+
+阿邦佐哈里表示，扩大免费高等教育政策的受惠范围，是砂政府致力于培养更多具备高学历及专业技能的本地人才的举措之一。
+
+他强调，这项举措对于培育优质人力资本至关重要，不仅有助于提升砂拉越现有资源的附加价值，也能满足砂新经济发展对专业人才的需求。
+
+
+---
 ### 安华宣布内阁小改组 扎希卸任副揆另获安排
 
 *2026-12-29 04:20｜Jeeridyne*
@@ -60,7 +112,7 @@
 
 *2026-12-29 03:52｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-11T170912.248.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T170912.248.jpg&q=75"></div>
 
 （哥打三马拉汉28日讯）从三马拉汉冷布斯（Rembus）至达万区Northbank的智轨列车服务，预计将于2027年4月投入运作，进一步完善公共交通系统，并缓解道路交通拥堵问题。
 
@@ -79,44 +131,6 @@
 他指出，采用现代化科技的智轨列车系统，不仅能为乘客提供更便利的出行体验，也有望带动三马拉汉及周边地区的发展。
 
 这项交通计划预计将为居民提供更舒适、高效的出行选择，尤其是经常往返三马拉汉与古晋两地的民众。
-
-
----
-### 对亨利吉纳辞职表遗憾 张庆信冀冷静重新考虑
-
-*2026-12-28 11:43｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T171851.400.png&q=75"></div>
-
-（古晋28日讯）民进党主席拿督斯里张庆信对拿督亨利吉纳辞去该党署理主席职务深表遗憾，并希望对方能冷静下来，重新考虑辞职决定，同时给予党一些空间，以研究接下来的应对方案。
-
-“我对亨利吉纳辞去署理主席职务感到遗憾，希望他能冷静下来，重新考虑有关决定。之后，我们再研究下一步可采取的行动。”
-
-张庆信今日在砂土保党总部出席砂盟最高理事会会议后，接受媒体访问时，如是表示。
-
-他说，民进党总部已接获亨利吉纳的辞职信，有关事项将提呈该党最高理事会会议，以作进一步讨论。
-
-谈及亨利吉纳在砂新内阁中的职务安排，张庆信透露，民进党早前确实曾推荐亨利吉纳出任砂内阁正部长。
-
-他说，这项推荐符合民进党早前向砂政府提出的要求，即争取一个正部长及两个副部长职务。
-
-不过，他强调，内阁成员的遴选及委任，属于砂总理拿督巴丁宜丹斯里阿邦佐哈里的特权，各方必须尊重砂总理所作出的决定。
-
-“我们确实曾推荐亨利吉纳出任正部长，但砂总理有权遴选他认为适合的人选担任有关职务，而我们必须尊重已作出的决定。”
-
-另一方面，张庆信指出，民进党也必须从整体角度审视该党目前在砂政府中的代表性。
-
-他说，民进党目前拥有6个议席，随着他在联邦政府任职，其余5名议员则留在砂层级服务。
-
-此次民进党在砂新内阁中获得3个职务，相等于该党议员总人数的约50%。
-
-针对亨利吉纳辞职是否会引发党内动荡，张庆信予以否认，并强调民进党内部并不存在任何纷争。
-
-“亨利吉纳目前仍担任砂副部长，可继续在砂政府行政体系中履行职责。”
-
-较早前，随着2026年至2030年任期的砂新内阁阵容公布，亨利吉纳宣布辞去民进党署理主席职务。
-
-亨利吉纳随后在记者会上解释，辞职是为了维护党形象、声誉及内部团结，同时为获擢升为正部长的民进党高级副主席拿督朋光曼吉让路，让后者与党主席携手推动党发展。
 
 
 ---
@@ -247,6 +261,72 @@ Henry turut memaklumkan bahawa beliau telah menyampaikan sendiri hasratnya kepad
 Semalam, Henry mengumumkan peletakan jawatannya sebagai Timbalan Presiden PDP berkuat kuasa serta-merta.
 
 Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepada Presiden PDP, Datuk Seri Tiong King Sing.-TVS
+
+
+---
+### Pendidikan percuma anak Sarawak di UNIMAS semakin hampir direalisasikan
+
+*2026-12-28 14:21｜Ahmad Burhanuddin*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222009.784.png&q=75"></div>
+
+KOTA SAMARAHAN, 28 Dis: Hasrat Kerajaan Sarawak untuk memperluaskan kemudahan pendidikan tinggi percuma kepada anak Sarawak yang melanjutkan pengajian di Universiti Malaysia Sarawak (UNIMAS) semakin hampir menjadi kenyataan.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, rundingan berhubung perkara itu sedang berlangsung dan menunjukkan perkembangan positif ke arah membolehkan Kerajaan Sarawak membiayai kos pengajian anak tempatan di universiti berkenaan.
+
+“Kita sedang mengadakan rundingan dan sekiranya berjalan lancar, kemungkinan pengajian anak Sarawak di UNIMAS juga akan dibiayai oleh Kerajaan Sarawak.
+
+“Perkara ini sudah semakin hampir dan itulah yang saya berani umumkan malam ini,” katanya.
+
+Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
+
+Menurutnya, Kerajaan Sarawak memperuntukkan RM250 juta tahun ini bagi membiayai pengajian anak Sarawak di peringkat universiti termasuk di Universiti Teknologi Swinburne dan Universiti Curtin.
+
+Katanya, inisiatif berkenaan terbuka kepada anak Sarawak tanpa mengira latar belakang, dengan Kerajaan Sarawak menanggung kos pengajian mereka di institusi terbabit.
+
+“Tanpa mengira latar belakang, apabila anak Sarawak memasuki universiti berkenaan, mereka dapat mengikuti pengajian secara percuma kerana kerajaan akan membiayai pengajian mereka,” ujarnya.
+
+Abang Johari berkata, peluasan kemudahan pendidikan percuma itu merupakan sebahagian daripada komitmen Kerajaan Sarawak untuk melahirkan lebih ramai tenaga kerja tempatan berpendidikan tinggi dan berkemahiran.
+
+Menurutnya, usaha berkenaan penting bagi membangunkan modal insan berkualiti yang mampu menambah nilai kepada sumber negeri, sekali gus memenuhi keperluan tenaga pakar dalam mendepani perkembangan ekonomi baharu Sarawak.-TVS
+
+
+---
+### 对亨利吉纳辞职表遗憾 张庆信冀冷静重新考虑
+
+*2026-12-28 11:43｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T171851.400.png&q=75"></div>
+
+（古晋28日讯）民进党主席拿督斯里张庆信对拿督亨利吉纳辞去该党署理主席职务深表遗憾，并希望对方能冷静下来，重新考虑辞职决定，同时给予党一些空间，以研究接下来的应对方案。
+
+“我对亨利吉纳辞去署理主席职务感到遗憾，希望他能冷静下来，重新考虑有关决定。之后，我们再研究下一步可采取的行动。”
+
+张庆信今日在砂土保党总部出席砂盟最高理事会会议后，接受媒体访问时，如是表示。
+
+他说，民进党总部已接获亨利吉纳的辞职信，有关事项将提呈该党最高理事会会议，以作进一步讨论。
+
+谈及亨利吉纳在砂新内阁中的职务安排，张庆信透露，民进党早前确实曾推荐亨利吉纳出任砂内阁正部长。
+
+他说，这项推荐符合民进党早前向砂政府提出的要求，即争取一个正部长及两个副部长职务。
+
+不过，他强调，内阁成员的遴选及委任，属于砂总理拿督巴丁宜丹斯里阿邦佐哈里的特权，各方必须尊重砂总理所作出的决定。
+
+“我们确实曾推荐亨利吉纳出任正部长，但砂总理有权遴选他认为适合的人选担任有关职务，而我们必须尊重已作出的决定。”
+
+另一方面，张庆信指出，民进党也必须从整体角度审视该党目前在砂政府中的代表性。
+
+他说，民进党目前拥有6个议席，随着他在联邦政府任职，其余5名议员则留在砂层级服务。
+
+此次民进党在砂新内阁中获得3个职务，相等于该党议员总人数的约50%。
+
+针对亨利吉纳辞职是否会引发党内动荡，张庆信予以否认，并强调民进党内部并不存在任何纷争。
+
+“亨利吉纳目前仍担任砂副部长，可继续在砂政府行政体系中履行职责。”
+
+较早前，随着2026年至2030年任期的砂新内阁阵容公布，亨利吉纳宣布辞去民进党署理主席职务。
+
+亨利吉纳随后在记者会上解释，辞职是为了维护党形象、声誉及内部团结，同时为获擢升为正部长的民进党高级副主席拿督朋光曼吉让路，让后者与党主席携手推动党发展。
 
 
 ---
@@ -486,7 +566,7 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 
 *2026-12-28 09:46｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T144514.217.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T144514.217.png&q=75"></div>
 
 （古晋28日讯）砂法律及社会发展部长拿督莎丽花哈茜达表示，其部门将全面检讨并评估更新及现代化砂法律需求，以确保相关法令能与时并进，贴合砂未来发展方向。
 
