@@ -182,6 +182,26 @@
 
 
 ---
+### 吉尔吉斯斯坦或将采购波音飞机
+
+*2026-12-29 08:28*
+
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/IMG_47.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+
+据吉尔吉斯斯坦国家民航局消息，该局与波音公司国际代表讨论了为吉尔吉斯斯坦本国航空公司采购波音飞机的可能性。
+
+（比什凯克，12月28日，卡巴尔通讯社）
+
+该问题在国家民航局局长达尼亚尔·博斯托诺夫与波音公司国际运营与政策副总裁迈克·施纳贝尔和区域营销总监科迪·舒尔曼的会晤中提出。
+
+双方在谈判中特别关注发展“阿斯曼航空”、扩大航线网络和组建机队等问题，还研究了采购和使用波音飞机的可能性。
+
+需要指出的是，此前吉尔吉斯斯坦航空业代表曾与美国联合航空公司讨论开通芝加哥—比什凯克直航的前景。
+
+吉尔吉斯斯坦航空计划采购新型空客或波音飞机
+
+
+---
 ### 吉尔吉斯斯坦电力消费仍处高位
 
 *2026-12-29 08:25*
@@ -204,7 +224,7 @@
 
 *2026-12-29 08:23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2FIMG_03_OuZIb7p.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/IMG_03_OuZIb7p.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦建设部消息，2026年在建筑工地进行了2969次检查，查出违规罚款总额2.21亿索姆，比去年增长56.7%。建设部长努尔丹·奥伦塔耶夫在年度成果新闻发布会上通报了这一数据。
 
@@ -228,7 +248,7 @@
 
 *2026-12-28 17:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2FWeiXin_e9ppKHx.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/WeiXin_e9ppKHx.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦交通和通信部消息，因比什凯克—奥什公路降雪，“索斯诺夫卡”检查站自12月28日14:20起临时限制重型货车通行。
 
@@ -248,7 +268,7 @@
 
 *2026-12-28 17:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2FIMG_82_wm59aFp.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/IMG_82_wm59aFp.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦农业部消息，四个区级饮用水供应和污水处理服务提供商获得了通过核查的证书。
 
@@ -268,7 +288,7 @@
 
 *2026-12-28 17:16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F2141.2.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/2141.2.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据俄罗斯新闻社报道，花样滑冰史上最成功的教练之一塔季扬娜·塔拉索娃于12月27日去世，享年79岁。
 
@@ -282,7 +302,7 @@
 
 *2026-12-28 17:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F8d76.2.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/8d76.2.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦科学、高等教育和创新部消息，对高等和中等职业教育机构教学日历的修改不会妨碍学生暑期出国务工。
 
@@ -304,7 +324,7 @@
 
 *2026-12-28 17:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2FFB_I_T.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/FB_I_T.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦国家电网消息，吉尔吉斯-俄罗斯斯拉夫大学在主楼屋顶启用了自有光伏电站。
 
@@ -313,30 +333,6 @@
 据该电网数据，该项目对培养工程人才具有特殊意义。运行中的光伏电站可作为教学研究平台，技术专业学生将在此学习现代可再生能源技术。
 
 消息称：“在吉尔吉斯斯坦电力需求日益增长的条件下，我们感谢支持吉俄斯拉夫大学落实国家发展可再生能源、提高能效和降低电力进口依赖方针的组织。”
-
-
----
-### 比什凯克第111中学安装现代化供暖系统
-
-*2026-12-28 17:09*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F49f2c1.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
-
-据吉尔吉斯斯坦自然资源、生态和技术监督部消息，比什凯克第111中学已安装并投用基于热泵的现代化供暖系统，旨在改善空气质量并减少有害物质排放。
-
-（比什凯克，12月28日，卡巴尔通讯社）
-
-据该部指出，目前在首都教育机构和幼儿园已安装并投用16套热泵供暖系统，这是落实大气保护措施的重要步骤。
-
-此前上述机构使用煤炭燃料供暖，导致烟雾和有害物质排放到大气中。引入新技术将减少煤炭消耗并降低空气污染水平。
-
-热泵系统自动运行。在天气急剧变化或气温下降时，可通过电力额外保障供暖。系统使用功率600瓦的泵，可节约用电。
-
-该技术的主要优势是在提高供暖效率的同时减少燃煤和其他固体燃料造成的大气污染。
-
-自然资源部补充说，引入现代化供暖系统的工作将在2027年继续。具体而言，计划将比什凯克市和楚河州更多教育机构和幼儿园转为热泵供暖系统。
-
-吉尔吉斯斯坦将在21家国立机构推广环保供暖系统
 
 
 ---
@@ -367,24 +363,6 @@
 （比什凯克，12月22日，卡巴尔通讯社） 据吉尔吉斯斯坦总统办公厅消息，12月22日在圣彼得堡举行的最高欧亚经济理事会例行会议成果是签署了一系列文件。
 
 ——《关于欧亚经济联盟2027年国际活动主要方向》； ——《关于授予缅甸联邦共和国欧亚经济联盟观察员国地位》； ——《关于授予尼加拉瓜共和国欧亚经济联盟观察员国地位》； ——《关于与巴基斯坦伊斯兰共和国启动自由贸易协定谈判》； ——《关于签署2019年10月25日欧亚经济联盟及其成员国与塞尔维亚共和国自由贸易区协定修改议定书问题》； ——《关于签署2017年4月11日欧亚经济联盟海关法典条约修改议定书》； ——《关于执行2024年12月26日最高欧亚经济理事会第22号〈关于形成欧亚经济联盟共同天然气市场〉决定》； ——《关于欧亚经济联盟石油和石油产品共同市场形成进展》； ——《关于欧亚经济联盟框架内统一服务市场运行》； ——《关于修改最高欧亚经济理事会若干决定（修改统一市场运行服务部门清单第55项脚注14）》； ——《关于批准欧亚经济联盟法院院长》； ——《关于批准经济主体向欧亚经济联盟法院起诉时缴纳规费金额》； ——《关于欧亚经济联盟机构轮值主席国》； ——《关于最高欧亚经济理事会下次会议时间和地点》。
-
-
----
-### “阿拉套度假区”热尔加兰地段或将发生雪崩
-
-*2026-12-22 17:25*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__VZknLpy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
-
-据卡巴尔通讯社报道，12月23日至25日，吉尔吉斯斯坦山区预计发生雪崩并形成积雪堆。危险预报包括“阿拉套度假区”山地滑雪集群热尔加兰地段以及卡拉科尔—埃尼尔切克公路。
-
-（比什凯克，12月22日，卡巴尔通讯社）
-
-据吉尔吉斯斯坦紧急情况部数据，雪崩危险与降水和持续强风有关。
-
-预计卡拉科尔—埃尼尔切克公路45至50公里和70至90公里处、琼阿舒山口地区、热尔加兰河流域以及“阿拉套度假区”山地滑雪集群热尔加兰地段将发生雪崩。
-
-道路上可能出现结冰。建议驾驶员保持车辆间不少于500米的距离。
 
 
 ---
@@ -419,6 +397,24 @@
 需要指出的是，12月25日，在比什凯克一处私人住宅中发现22名五个月以下婴儿。社交媒体传播信息称这些儿童据称由代孕母亲生育。所有儿童已被送至儿童康复和家庭支持中心。
 
 内务部通报了发现的非法安置新生儿和为其办理文件的事实。已就此依据吉尔吉斯共和国刑法第262条刑事立案。
+
+
+---
+### “阿拉套度假区”热尔加兰地段或将发生雪崩
+
+*2026-12-22 17:25*
+
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__VZknLpy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+
+据卡巴尔通讯社报道，12月23日至25日，吉尔吉斯斯坦山区预计发生雪崩并形成积雪堆。危险预报包括“阿拉套度假区”山地滑雪集群热尔加兰地段以及卡拉科尔—埃尼尔切克公路。
+
+（比什凯克，12月22日，卡巴尔通讯社）
+
+据吉尔吉斯斯坦紧急情况部数据，雪崩危险与降水和持续强风有关。
+
+预计卡拉科尔—埃尼尔切克公路45至50公里和70至90公里处、琼阿舒山口地区、热尔加兰河流域以及“阿拉套度假区”山地滑雪集群热尔加兰地段将发生雪崩。
+
+道路上可能出现结冰。建议驾驶员保持车辆间不少于500米的距离。
 
 
 ---
@@ -534,23 +530,77 @@
 
 
 ---
-### 萨德尔·扎帕罗夫呼吁在欧亚经济联盟平台上建立统一贸易规则
+### 别克舍夫呼吁卫生部明确对保健品广告的立场
 
-*2026-12-23 17:15*
+*2026-12-24 16:13*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__sduX2IT.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__Cw8tW1n.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
-据卡巴尔通讯社报道，吉尔吉斯斯坦总统萨德尔·扎帕罗夫12月22日在圣彼得堡最高欧亚经济理事会会议上表示，必须确保国内外卖家平等进入市场和平台上统一的贸易活动规则。
+（比什凯克，12月24日，卡巴尔通讯社） 据吉尔吉斯斯坦最高议会消息，议员达斯坦·别克舍夫在12月24日的议会会议上呼吁卫生部就生物活性添加剂（保健品）及可能对其广告实施的限制形成明确立场。
+
+讨论中，议员询问卫生部副部长努尔别克·布库耶夫是否存在证实保健品益处或危害的科学研究。
+
+据副部长介绍，吉尔吉斯斯坦不开展此类研究，因为该国不生产保健品。同时他指出，生产商提交其产品研究结果，这些结果可在公开来源中找到。
+
+别克舍夫质疑此类研究的客观性，指出它们可能带有广告性质。他还关注到，禁止广告不会使添加剂本身消失，其推广可能转入医疗环境。
+
+议员指出，一些医生现在就在向患者推荐保健品，尽管它们不是药品。据他介绍，存在一种风险：实施限制后，公司可能开始通过医务人员推广产品，邀请他们参加会议、研讨会并提供其他服务。
+
+别克舍夫表示：“激进的广告会结束，但会更糟，只是转移到另一部分。医生自己将从事广告。他们本来就在做这个。”
+
+努尔别克·布库耶夫同意此类情况确实存在，并表示法律通过后将研究对参与保健品激进广告的医务人员采取措施。
+
+最后，议员强调，卫生部必须就这一问题形成明确立场，不仅基于情绪评价，还应基于科学数据。
+
+
+---
+### 吉尔吉斯斯坦总统扎帕罗夫祝贺阿利耶夫生日
+
+*2026-12-24 08:55*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__JTNu0R4.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+
+据吉尔吉斯斯坦总统办公厅消息，12月23日，吉尔吉斯共和国总统萨德尔·扎帕罗夫与阿塞拜疆共和国总统伊利哈姆·阿利耶夫通电话。
 
 （比什凯克，12月23日，卡巴尔通讯社）
 
-据他介绍，欧亚经济联盟电子商务每年增长约20%，但与此同时大型平台影响力增强，导致经济发展不均衡。
+通话开始时，萨德尔·扎帕罗夫祝贺伊利哈姆·阿利耶夫即将到来的65岁生日，祝愿他身体健康、家庭幸福并在国家活动中取得更大成功。
 
-国家元首指出，联盟国家卖家在贸易平台上的工作条件有时比享有优惠条件的外国市场参与者更为苛刻。
+他指出伊利哈姆·阿利耶夫在加强双边联系中的特殊作用，强调兄弟国家互动的战略性质。
 
-扎帕罗夫强调：“我们的任务是使平台和人工智能首先服务于联盟内部贸易，减少时间和成本，并使市场对小型企业也可及。”
+通话中，两国元首总结了2026年富有成效的合作，指出吉阿关系提升到同盟新水平。
 
-卡瑟马利耶夫呼吁在欧亚经济联盟框架内加强对小经济体支持
+两国元首还讨论了2027年双边合作进一步发展的计划和前景，确定了扩大各方向互动的后续步骤。
+
+最后，萨德尔·扎帕罗夫祝愿兄弟的阿塞拜疆人民和平、幸福与繁荣。
+
+伊利哈姆·阿利耶夫：与吉尔吉斯斯坦的合作已提升至最高水平
+
+萨德尔·扎帕罗夫祝贺沙夫卡特·米尔济约耶夫69岁生日
+
+
+---
+### 吉总统：担任欧亚经济联盟轮值主席国是贡献一体化发展的机会
+
+*2026-12-23 17:21*
+
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__eXctqc6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+
+据卡巴尔通讯社报道，吉尔吉斯斯坦总统萨德尔·扎帕罗夫12月22日在圣彼得堡最高欧亚经济理事会会议上表示，2027年担任欧亚经济联盟机构轮值主席国对吉尔吉斯斯坦而言是重大责任，也是为一体化组织发展作贡献的机会。
+
+（比什凯克，12月23日，卡巴尔通讯社）
+
+据他介绍，这将是吉尔吉斯斯坦第三次担任欧亚经济联盟轮值主席国。
+
+国家元首表示：“我们将在今年年底前向委员会提交我们对轮值主席国优先方向的愿景。我们工作的基础将是我国人民的友谊、联盟目标以及《欧亚经济之路》宣言。”
+
+萨德尔·扎帕罗夫还邀请各国元首和政府首脑以及国家机关和商界代表参加将在吉尔吉斯斯坦举行的活动。
+
+总统强调：“我们期待明年5月26日至27日在吉尔吉斯斯坦举行的最高欧亚经济理事会会议和欧亚经济论坛将成为推进联合倡议、制定联盟进一步发展务实解决方案的重要步骤。我们希望所有成员国积极参与和支持落实吉尔吉斯斯坦2027年轮值主席国优先方向。”
+
+吉尔吉斯斯坦将于2027年担任欧亚经济联盟轮值主席国
+
+吉尔吉斯斯坦确定2027年欧亚经济联盟轮值主席国优先方向
 
 
 ---
@@ -558,7 +608,7 @@
 
 *2026-12-23 08:13*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__u1iQzXq.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__u1iQzXq.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦总统办公厅消息，吉尔吉斯斯坦总统萨德尔·扎帕罗夫12月22日在圣彼得堡参加最高欧亚经济理事会会议。
 
@@ -574,41 +624,11 @@
 
 
 ---
-### 吉总理卡瑟马利耶夫：卫星技术将有助于防止土地分配纠纷
-
-*2026-12-18 15:27*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__nQIEu4K.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
-
-（比什凯克，12月18日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦内阁总理阿德尔别克·卡瑟马利耶夫在第五届人民库鲁尔台大会上表示，卫星技术将能够跟踪农业用地和牧场状况、评估干旱风险并监控地块变化。此外，引入地籍规划将有助于排除同一地块被分配给不同人的情况。
-
-据他介绍，航天技术对监测、自然资源合理利用和农业发展具有重要意义。
-
-卡瑟马利耶夫指出，卫星数据能够获取关于受干旱风险影响区域、土壤水分保持水平和牧场状况的准确信息。
-
-此外，卫星图像能够比较地块过去和现在的状况并确定发生的变化。
-
-内阁总理指出：“地籍规划已投入使用，现在不可能对同一地块作出两项不同决议。”
-
-他还强调卫星技术在保障生态安全和工程规划方面的意义。
-
-卡瑟马利耶夫提醒，自2026年10月1日起开始实施2027至2031年航天行业发展国家计划。他称其为该国技术发展的重要步骤，并建议代表们了解基于卫星数据编制的视频材料。
-
-发言最后，内阁总理强调，吉尔吉斯斯坦的未来取决于人民的知识潜力。
-
-据他介绍，政府将继续落实至2030年国家发展计划规定的任务以及总统萨德尔·扎帕罗夫提出的方向。
-
-阿德尔别克·卡瑟马利耶夫指出，经济增长应伴随社会精神和道德发展。他呼吁公民将国家财产和国家利益视为共同责任。
-
-他说：“对祖国的爱始于我们的小小举动。这是最重要的价值。”
-
-
----
 ### 吉尔吉斯斯坦讨论改善空气质量措施
 
 *2026-12-28 16:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F374f1f.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/374f1f.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月28日，卡巴尔通讯社） 据吉尔吉斯斯坦自然资源、生态和技术监督部消息，吉尔吉斯斯坦举行了改善空气质量跨部门委员会例行会议。
 
@@ -632,7 +652,7 @@
 
 *2026-12-25 09:09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__zJe8u4E.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__zJe8u4E.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦自然资源、生态和技术监督部消息，奥尔托-托科伊林场播种了3000粒核桃种子，用于培育闭根育苗材料。
 
@@ -654,7 +674,7 @@
 
 *2026-12-22 08:24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__b1SkyD5.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__b1SkyD5.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦总统驻奥什州全权代表处消息，青少年和少年组世界踢拳冠军阿布巴克尔·阿利莫夫因在意大利锦标赛上夺得金牌，获颁5万索姆证书。
 
@@ -672,7 +692,7 @@
 
 *2026-12-21 08:38*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ADE4obm.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__ADE4obm.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据卡巴尔通讯社报道，吉尔吉斯斯坦总统萨德尔·扎帕罗夫在第五届人民库鲁尔台大会上回应代表诉求时，呼吁伊塞克湖州居民停止在湖中设置渔网。他表示，清理工作已持续五年，但仍不断发现新渔网。
 
@@ -692,7 +712,7 @@
 
 *2026-12-18 08:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__lPPyx5v.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__lPPyx5v.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月17日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦文化领域拨款从2020年的22.33亿索姆增至2026年的100亿索姆，这一时期拨款额增长超过四倍。近些年文化领域工作数据证明了这一点。
 
@@ -726,7 +746,7 @@
 
 *2026-12-17 15:23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__1ebqOLy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__1ebqOLy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据比什凯克市政府消息，12月18日和19日18:00至19:00，阿拉套广场将为市民和首都宾客举办节日音乐会。
 
@@ -746,7 +766,7 @@
 
 *2026-12-17 08:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Ke7COnz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__Ke7COnz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦文化、信息和青年政策部消息，比什凯克举行了上合组织文化人文对话和人民外交框架内“上海合作组织文化一体化中心”国家机构工作展示活动。
 
@@ -766,7 +786,7 @@
 
 *2026-12-17 08:31*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ppC9LdH.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__ppC9LdH.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦击剑联合会消息，吉尔吉斯斯坦国家重剑击剑队运动员别克苏尔坦·托克托古洛夫在青少年亚洲击剑杯分站赛个人赛中夺得金牌。
 
@@ -784,7 +804,7 @@
 
 *2026-12-16 16:04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__4g3Npr5.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__4g3Npr5.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月16日，卡巴尔通讯社） 据比什凯克市政府消息，12月15日，比什凯克Nomad冰上竞技场举行了“ORXIS—伟大丝绸之路”国际青少年冰球锦标赛隆重的闭幕式。
 
@@ -800,7 +820,7 @@
 
 *2026-12-15 13:47*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__s7AiQwe.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__s7AiQwe.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月15日，卡巴尔通讯社） 吉尔吉斯斯坦的通胀水平仍是经济和社会政策的现实问题。这是因为日用品和服务价格上涨对居民收入来源、购买力、家庭预算和企业支出产生负面影响。尽管收入增长，但其中相当一部分被通胀“吞噬”，这在当前引发积极讨论。因此，当局正采取相应措施抑制价格并保护居民免受通胀后果影响。具体采取了哪些措施？
 
@@ -848,7 +868,7 @@
 
 卡巴尔通讯社新闻中心将于2026年10月1日举行新闻发布会。 10:00——“教育系统腐败预防” 参会人员： 杜伊申·阿卜德马纳波维奇·阿基姆扎诺夫，吉尔吉斯斯坦基础教育部法律保障处处长； 阿尔滕别克·埃尔基姆别科维奇·埃尔基姆别科夫，吉尔吉斯斯坦基础教育部教育及补充教育处处长； 古丽扎·努尔别科夫娜·科乔尔巴耶娃，数字化转型处首席专家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__R1rDY9g.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__R1rDY9g.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 卡巴尔通讯社新闻中心将于2026年10月1日举行新闻发布会。
 
@@ -866,7 +886,7 @@
 
 2026年1月15日，卡巴尔通讯社将举行新闻发布会。 时间：11:00，主题：“第六届世界游牧民族运动会的筹备工作及体育赛事安排” 出席嘉宾： 卡兹别克·伊利亚斯卡罗维奇·莫尔达日耶夫，吉尔吉斯共和国国家体育与体育文化署署长； 努尔苏尔坦·努尔兰诺维奇·阿德诺夫，世界游牧民族运动会国际秘书处负责人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__URRfsuy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__URRfsuy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年1月15日，卡巴尔通讯社将举行新闻发布会。
 
@@ -884,7 +904,7 @@
 
 预告：卡巴尔通讯社新闻发布会 2025年11月21日 14:00 – "中吉'护心2025'项目（ «Защита сердца 2025» ）" 参会人员： 中方外科医生： Shao Rong, Liu Wei, Wang Lu, Miao Peng, Zou Yifang, Shu Ruo 艾布拉克·朱马克， "护心"慈善基金会主任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F424_wO.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/424_wO.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 2025年11月21日 14:00 – "中吉'护心2025'项目（ ）"
 
@@ -900,7 +920,7 @@
 
 *2026-12-22 17:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__MsrUCQU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__MsrUCQU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月22日，卡巴尔通讯社） 据卡巴尔通讯社报道，2027年索姆汇率将取决于外汇市场形势、对外经济因素以及供求关系。国家货币大幅波动的可能性有多大，汇率变化如何影响价格、工资和房地产成本，吉尔吉斯斯坦民众应以何种方式储蓄——卡巴尔通讯社就这些问题及其他问题采访了吉尔吉斯斯坦国家银行代表。
 
@@ -936,7 +956,7 @@
 
 *2026-12-04 15:34*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__TTTuoVX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__TTTuoVX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月4日，卡巴尔通讯社） 吉尔吉斯斯坦中央选举委员会主席滕奇克·沙伊纳扎罗夫回答了有关总统选举组织、竞选宣传规则和候选人登记的问题。以下为发布在委员会网站上的专访全文。
 
@@ -980,7 +1000,7 @@
 
 *2026-11-18 13:19*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__rLWWz7D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__rLWWz7D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，11月17日，卡巴尔通讯社） 许多吉尔吉斯斯坦年轻人正在国外学习、积累新经验。努尔苏丹和别克苏丹这对双胞胎兄弟就是其中之一。目前他们在位于中国克拉玛依市的中国石油大学学习。在接受卡巴尔通讯社采访时，这对双胞胎讲述了海外求学的特点、学生生活以及未来规划。
 
@@ -1032,7 +1052,7 @@
 
 *2026-12-28 09:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fhd-179.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/hd-179.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦议会新闻处消息，12月26日，吉尔吉斯共和国最高议会议长马尔伦·马马塔利耶夫的新年枞树节举行。
 
@@ -1157,93 +1177,3 @@
 据他介绍，12月1日开业当天几乎没有积雪，但12月5日至6日降下大雪，积雪深度达1米20厘米，此后总长47公里的所有滑雪道均已开放。
 
 纳尔别科夫表示：“我们从12月2日开始接待游客。截至12月22日，度假区已接待约1万名国内外游客。我们继续为他们创造更多条件。”
-
-
----
-### 押注群山：吉尔吉斯斯坦能否成为中亚山地滑雪旅游中心
-
-*2026-12-22 08:13*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__zMCPlwN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
-
-（比什凯克，12月21日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦拥有可使其成为中亚主要山地滑雪旅游目的地之一的自然条件。漫长的冬季、高山景观和雪坡为行业发展奠定了基础，而新度假区建设、数亿美元投资和交通基础设施现代化正逐步将这一潜力转化为实际项目。
-
-在第五届人民库鲁尔台大会上，总统萨德尔·扎帕罗夫谈到旅游业前景时表示，2026年共和国预算来自旅游业的收入超过850亿索姆，而2020年约为180亿索姆。
-
-他说：“游客数量也增加了：如果说六年前访吉游客约350万人次，那么今年超过1200万人次。”
-
-此外，国家元首还介绍了发展新旅游设施的规划。在大型投资项目实施的背景下，问题在于：吉尔吉斯斯坦在多大程度上准备好成为中亚领先的山地滑雪旅游目的地之一，以及实现这一目标需要哪些条件？
-
-卡巴尔通讯社编写了关于该国山地旅游发展前景、新项目、区域竞争和现有挑战的材料。
-
-“阿拉套度假区”：三个度假区和250公里雪道
-
-山地旅游领域最大的项目之一是“阿拉套度假区”集群，其一期于12月1日在热尔加兰开业。项目规定创建中亚最大的山地旅游集群，全年运营并将提供数千个就业岗位。
-
-该集群将整合热尔加兰、阿克-布拉克和博兹-乌丘克三个度假区。项目初步造价估计约12亿欧元。
-
-造价2亿美元的新山地度假区：拜蒂克将建什么
-
-另一个旨在发展山地旅游的项目是拜蒂克村的“拜蒂克度假区”。计划将其打造为全年度假区，冬夏两季接待游客。
-
-旅游发展支持基金负责人阿迪列特·贾努扎科夫表示，综合体建设预计在三至五年内完成。
-
-贾努扎科夫说：“项目实施投资者已确定，相应协议已签署。建设计划在公私伙伴关系框架内分阶段进行。项目 allotted 三至五年，投资额为2亿美元。”
-
-冬季将为游客创造滑雪条件，包括建设缆车和提升设备。夏季综合体也将提供休闲机会。
-
-该基金负责人强调，项目工作自2022年起开展，但去年和今年特别重视其实施。
-
-山地旅游领域另一个前景项目是计划在贾拉拉巴德州恰特卡尔区创建的“恰特卡尔度假区”。它将是一个全年山地滑雪疗养度假区，面向冬季和全年旅游发展。
-
-据旅游发展支持基金此前通报，项目实施计划与国际伙伴包括与乌兹别克斯坦合作，旨在可持续发 展地区经济和旅游基础设施。
-
-除新的大型项目外，吉尔吉斯斯坦已有山地滑雪场和基地在运营。国家旅游发展署此前向卡巴尔通讯社通报，全国注册有23个此类设施，大部分位于楚河州和伊塞克湖州。
-
-比什凯克附近有若干山地滑雪基地，最著名的包括“诺鲁斯”“奥尔洛夫卡”“吉尔厂”“琼库尔恰克”“卡什卡苏”和“奥鲁赛”旅游中心。伊塞克湖同名城市附近的“卡拉科尔”山地滑雪基地仍是热门目的地。
-
-旅游专家库尔乔罗·卡德拉利耶夫向卡巴尔通讯社介绍了吉尔吉斯斯坦发展山地滑雪旅游的机会以及提高竞争力需要做什么。
-
-他认为，得益于自然条件和基础设施发展，该国可以争取成为中亚山地滑雪旅游中心之一。
-
-卡德拉利耶夫指出：“第一也是最重要的——自然。我们的冬季是中亚最长的之一：滑雪季持续约五个月，从12月到4月。高山、优质雪、美丽景色——这些是买不到也建不出来的，是大自然赐予我们的。”
-
-卡德拉利耶夫还关注国家基础设施正在发生的变化。据他介绍，近年来为发展旅游方向采取了重要步骤，包括建设新公路和改造卡拉科尔机场。
-
-改造后机场跑道长度增至3750米，可接收波音737飞机。
-
-卡德拉利耶夫指出：“当然，今年冬天热尔加兰‘阿拉套度假区’一期开业：6条缆车和47公里雪道，计划达到250公里。这将是该地区最大的山地滑雪集群。也就是说基础已经奠定。现在重要的是持续发展并保持国家稳定。如果这样，吉尔吉斯斯坦完全有机会成为中亚主要山地滑雪旅游中心之一。”
-
-同时，专家认为不应试图一下子覆盖所有旅游类型。该地区每个国家都有自己的优势。
-
-他认为，历史文化旅游方面乌兹别克斯坦领先——撒马尔罕、布哈拉、希瓦。
-
-卡德拉利耶夫强调：“我们的优势是群山和游牧文化。因此应重点发展积极旅游：徒步、远足、登山、山地滑雪，以及民族旅游——毡房、骑马路线、游牧传统。”
-
-同时，卡德拉利耶夫认为中亚五国不应相互竞争。
-
-他说：“我们应作为一个统一品牌行动，每个国家强化自己的优势。对来自欧洲、海湾或亚洲的游客而言，我们地区是一次大旅行。可以制作丝绸之路精神的联合旅游套餐：乌兹别克斯坦的历史城市、吉尔吉斯斯坦的群山和伊塞克湖、哈萨克斯坦的阿拉木图。这方面已有具体步骤：后苏联空间有欧亚山地度假区联盟，包括乌兹别克斯坦、哈萨克斯坦、阿塞拜疆和俄罗斯的度假区。吉尔吉斯斯坦应加入。”
-
-尽管拥有自然资源并实施大型项目，仅建设滑雪道不足以形成有竞争力的旅游行业。
-
-据库尔乔罗·卡德拉利耶夫介绍，首先必须确保稳定，因为外国游客和投资者关心安全和可预测的条件。
-
-交通可达性同样是重要因素。具体而言，卡拉科尔机场改造后需扩大航线网络并开通来自其他国家的直飞航班。
-
-卡德拉利耶夫指出：“卡拉科尔机场已准备好接收大型飞机，现在需要航班，理想情况下是直飞：从迪拜、从亚洲、从欧洲。目前飞往卡拉科尔的航班仅在周五和周日，且只从比什凯克出发。飞一周滑雪的游客不想把一天花在路上。”
-
-此外，为接待外国宾客，必须发展酒店、餐厅、设备租赁点、医疗服务、通信和其他配套服务。
-
-卡德拉利耶夫强调，山地滑雪休闲属于昂贵旅游类型，因此发展新度假区时重要的是面向中等和高收入游客。同时他认为，必须保留民宿和当地特色，这也可能成为吉尔吉斯斯坦的优势。
-
-因此，旅游基础设施发展不仅应包括度假区直接设施建设，还应改善游客全程旅行条件。
-
-据专家介绍，山地滑雪旅游发展可成为地区额外收入来源，为当地居民提供工作和就业机会。他指出，每个地点需单独评估：是否适合此类发展以及是否对其有利。例如，南部有些地区雪期长且条件允许——阿尔斯兰博布、西天山。但那里自然独特，建设不应损害自然。
-
-卡德拉利耶夫强调：“根据官方计划，仅‘阿拉套度假区’就应创造5000多个就业岗位。但要让这些工作真正属于当地人，需要培训人员：教练、导游、厨师、管理人员。当地产品、民宿、交通也应成为度假区经济的一部分。”
-
-同时他表示，山地滑雪旅游只有在与生态和当地居民文化相协调时才对经济有益。因此旅游需要良好规划。
-
-因此，吉尔吉斯斯坦拥有一系列加强其在区域山地旅游市场地位的前提条件。自然条件、冬季长度、大型投资项目实施和交通基础设施发展形成了行业进一步增长的基础。
-
-与中亚国家合作也可能成为重要方向。联合旅游路线和在国际市场推广该地区将扩大游客选择并补充邻国旅游产品。

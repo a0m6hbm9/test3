@@ -486,37 +486,13 @@ IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物�
 
 
 ---
-### 越南政府总理黎明兴抵达中国广西桂林市 开始出席湄澜合作第五次领导人会议之行
-
-*2026-12-27 13:38｜Nhan Dan Online*
-
-应中华人民共和国国务院总理李强邀请，12月27日上午，越南政府总理黎明兴及越南高级代表团抵达中国广西桂林市两江机场，开始出席湄公河-澜沧江合作第五次领导人会议的行程。
-
-前往机场迎接黎明兴总理及越南高级代表团的中方代表有：广西壮族自治区政协主席孙大伟、中国驻越南大使何炜以及广西外事办领导等。越方代表有：越南驻华大使范清平、越南驻南宁总领事阮氏香以及大使馆和总领事馆工作人员。
-
-湄澜合作第五次领导人会议于12月27日至29日在桂林市举行，由中国国务院总理李强与泰国总理阿努廷·参威拉军（Anutin Charnvirakul）共同主持。越南政府总理黎明兴、柬埔寨首相洪玛奈（Hun Manet）、老挝总理沙伦赛·贡玛西（Saleumxay Kommasith）以及缅甸总统敏昂莱（Min Aung Hlaing）应邀出席。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWtZjS8q60sMH4FiQ6KSDtiZx9bnC5k--xdq6EbY38V2V223sy6XOy0MW6RrBN4gRJ99Wfzha-Z7pOhg2k_gkQyr4_d7EPtyQGddDh-tNseo1_sr9fGzO3SO3vw6ijIgcjx-pKWjk1HRSmtTPCiqC5qYZHMlCHoCnoT8diKMyWl1R5Dt4tNnmqA5wfvVcmOHW4%2Fvnanet-potal-thu-tuong-le-minh-hung-bat-dau-chuyen-tham-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-lan-thu-5-tai-trung-quoc.jpg.avif&q=75"></div><p align="center"><em>中方为黎明兴总理一行举行欢迎仪式。（图片来源：越通社）</em></p>
-
-湄澜合作第五次领导人会议具有重要意义，标志着该合作机制走过十年形成与发展历程，也是各成员国回顾过去十年合作成果、评估《湄澜合作五年行动计划（2023—2027）》落实情况，并就下一阶段战略方向与合作重点达成共识的重要契机。
-
-作为湄澜合作的创始成员国，越南始终主动、积极、负责任地参与该机制合作方向与项目的制定与落实，并作出实质性贡献。这是黎明兴首次以越南政府总理身份出席湄澜合作领导人会议。借此契机，黎明兴总理将接任2027—2028年越南与中国共同主持会议的职务。
-
-此访期间，黎明兴总理将同中国国务院总理李强举行首次面对面会谈，预计重点围绕加强政治关系、推动务实合作的方向与重大举措展开深入交流，特别是经贸、投资、战略基础设施互联互通、文化、教育培训以及科技等领域，并进一步密切在多边机制和论坛中的协调配合。黎明兴总理还将会见中国广西壮族自治区党委书记陈刚，就推动越南各部委、地方与广西的关系，加强人文交流及各领域合作等举措交换意见。
-
-越南出席湄澜合作第五次领导人会议，旨在进一步重申独立自主、对外关系多边化多样化以及主动、积极、深层次、全面、高效融入国际社会的外交路线，体现越南对湄公河次区域合作及与各成员国友好合作关系的高度重视。（完）
-
-標籤：黎明兴总理、桂林两江机场、湄澜合作峰会、机制成立十周年、五年行动计划、李强与阿努廷、次区域合作共识、'黎明兴总理、次区域合作共识'
-
-
----
 ### 越南总理黎明兴就任后首次访华：时机特殊 意义多重
 
 *2026-12-26 12:26｜Nhan Dan Online*
 
 应中国国务院总理李强的邀请，越南政府总理黎明兴即将来华出席澜湄合作第五次领导人会议，是其就任后首次访华，时机特殊、意义多重。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV0SOU4jxwyfiChxZboEGzRPAfAs546VNZBa0sRkecswDOU44HDQ0mFQW7f-qUrGm_8%2F261225-dai-su-truong-kien-quoc.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV0SOU4jxwyfiChxZboEGzRPAfAs546VNZBa0sRkecswDOU44HDQ0mFQW7f-qUrGm_8/261225-dai-su-truong-kien-quoc.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 这是中国察哈尔学会秘书长张建国大使在越南政府总理黎明兴即将来华出席澜湄合作第五次领导人会议前夕接受越南《人民报》驻华记者专访时所强调的。
 
@@ -551,6 +527,30 @@ IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物�
 张建国大使总结道，中越在多边框架内的协调正从“相互支持”走向“议程共建”。在地区格局深刻演变背景下，两国以务实合作锚定共同利益，以机制协调管控分歧外溢，既服务于各自发展目标，也为澜湄地区乃至亚太的和平稳定注入确定性。（完）
 
 標籤：中国、澜湄合作、张建国大使、黎明兴总理、'中国、黎明兴总理'
+
+
+---
+### 越南政府总理黎明兴抵达中国广西桂林市 开始出席湄澜合作第五次领导人会议之行
+
+*2026-12-27 13:38｜Nhan Dan Online*
+
+应中华人民共和国国务院总理李强邀请，12月27日上午，越南政府总理黎明兴及越南高级代表团抵达中国广西桂林市两江机场，开始出席湄公河-澜沧江合作第五次领导人会议的行程。
+
+前往机场迎接黎明兴总理及越南高级代表团的中方代表有：广西壮族自治区政协主席孙大伟、中国驻越南大使何炜以及广西外事办领导等。越方代表有：越南驻华大使范清平、越南驻南宁总领事阮氏香以及大使馆和总领事馆工作人员。
+
+湄澜合作第五次领导人会议于12月27日至29日在桂林市举行，由中国国务院总理李强与泰国总理阿努廷·参威拉军（Anutin Charnvirakul）共同主持。越南政府总理黎明兴、柬埔寨首相洪玛奈（Hun Manet）、老挝总理沙伦赛·贡玛西（Saleumxay Kommasith）以及缅甸总统敏昂莱（Min Aung Hlaing）应邀出席。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWtZjS8q60sMH4FiQ6KSDtiZx9bnC5k--xdq6EbY38V2V223sy6XOy0MW6RrBN4gRJ99Wfzha-Z7pOhg2k_gkQyr4_d7EPtyQGddDh-tNseo1_sr9fGzO3SO3vw6ijIgcjx-pKWjk1HRSmtTPCiqC5qYZHMlCHoCnoT8diKMyWl1R5Dt4tNnmqA5wfvVcmOHW4%2Fvnanet-potal-thu-tuong-le-minh-hung-bat-dau-chuyen-tham-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-lan-thu-5-tai-trung-quoc.jpg.avif&q=75"></div><p align="center"><em>中方为黎明兴总理一行举行欢迎仪式。（图片来源：越通社）</em></p>
+
+湄澜合作第五次领导人会议具有重要意义，标志着该合作机制走过十年形成与发展历程，也是各成员国回顾过去十年合作成果、评估《湄澜合作五年行动计划（2023—2027）》落实情况，并就下一阶段战略方向与合作重点达成共识的重要契机。
+
+作为湄澜合作的创始成员国，越南始终主动、积极、负责任地参与该机制合作方向与项目的制定与落实，并作出实质性贡献。这是黎明兴首次以越南政府总理身份出席湄澜合作领导人会议。借此契机，黎明兴总理将接任2027—2028年越南与中国共同主持会议的职务。
+
+此访期间，黎明兴总理将同中国国务院总理李强举行首次面对面会谈，预计重点围绕加强政治关系、推动务实合作的方向与重大举措展开深入交流，特别是经贸、投资、战略基础设施互联互通、文化、教育培训以及科技等领域，并进一步密切在多边机制和论坛中的协调配合。黎明兴总理还将会见中国广西壮族自治区党委书记陈刚，就推动越南各部委、地方与广西的关系，加强人文交流及各领域合作等举措交换意见。
+
+越南出席湄澜合作第五次领导人会议，旨在进一步重申独立自主、对外关系多边化多样化以及主动、积极、深层次、全面、高效融入国际社会的外交路线，体现越南对湄公河次区域合作及与各成员国友好合作关系的高度重视。（完）
+
+標籤：黎明兴总理、桂林两江机场、湄澜合作峰会、机制成立十周年、五年行动计划、李强与阿努廷、次区域合作共识、'黎明兴总理、次区域合作共识'
 
 
 ---

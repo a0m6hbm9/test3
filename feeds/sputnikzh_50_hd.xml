@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://sputniknews.cn/</id>
   <title>俄羅斯衛星通訊社 Sputnik 中文（Rossiya Segodnya）</title>
-  <updated>2026-12-29T08:37:00+08:00</updated>
+  <updated>2026-12-29T10:38:00+08:00</updated>
   <author>
     <name>俄羅斯衛星通訊社 Sputnik 中文（Rossiya Segodnya）</name>
   </author>
@@ -2101,6 +2101,28 @@
     <published>2026-12-26T15:19:00+08:00</published>
   </entry>
   <entry>
+    <id>https://sputniknews.cn/20261229/1074866912.html</id>
+    <title>俄副外长：俄美领导人对话是调解乌克兰冲突的推动力量</title>
+    <updated>2026-12-29T10:38:00+08:00</updated>
+    <author>
+      <name>俄罗斯卫星通讯社</name>
+    </author>
+    <content type="html"><![CDATA[<p>俄罗斯卫星通讯社莫斯科12月29日电 俄罗斯外交部副部长米哈伊尔·加卢津认为，俄总统弗拉基米尔·普京和美国总统唐纳德·特朗普的对话是俄美在和平调解乌克兰冲突中合作的推动力量。
+</p>
+<p>加卢津向《消息报》表示：“总统弗拉基米尔·普京和总统唐纳德·特朗普的对话是俄美在通过政治和外交手段和平调解中合作的主要推动力量。”
+</p>
+<p>加卢津提到，两国元首最后一次谈话是在12月11日，“我们在按照这些协议行动，美国总统的特使威特科夫和库什纳也在这么行动”。
+</p>
+<p>他强调，美国特使们正在积极努力，包括与乌克兰和欧洲各方进行对话。
+</p>]]></content>
+    <link href="https://sputniknews.cn/20261229/1074866912.html"/>
+    <summary>俄罗斯卫星通讯社莫斯科12月29日电 俄罗斯外交部副部长米哈伊尔·加卢津认为，俄总统弗拉基米尔·普京和美国总统唐纳德·特朗普的对话是俄美在和平调解乌克兰冲突中合作的推动力量。</summary>
+    <category term="俄罗斯"/>
+    <category term="美国"/>
+    <category term="乌克兰危机"/>
+    <published>2026-12-29T10:38:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://sputniknews.cn/20261229/1074865117.html</id>
     <title>统计数据：越南的俄罗斯游客接待量正逐步接近泰国</title>
     <updated>2026-12-29T07:40:00+08:00</updated>
@@ -2149,37 +2171,5 @@
     <category term="普京"/>
     <category term="无人机"/>
     <published>2026-12-29T04:57:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://sputniknews.cn/20261229/1074862465.html</id>
-    <title>普京总统：俄方将就导弹落入芬兰境内一事展开调查</title>
-    <updated>2026-12-29T01:32:00+08:00</updated>
-    <author>
-      <name>俄罗斯卫星通讯社</name>
-    </author>
-    <content type="html"><![CDATA[<p>LiveInternet counter /LiveInternet
-</p>
-<p>俄罗斯卫星通讯社莫斯科12月28日电 俄罗斯总统普京表示，俄方将就导弹落入芬兰境内一事展开调查。 2026年12月29日, 俄罗斯卫星通讯社
-</p>
-<p>2026-12-29T01:32+0800
-</p>
-<p>12月28日，普京总统表示，与芬兰总统斯图布通电话。普京总统指出，交谈的主题是一枚俄罗斯导弹侵犯芬兰领空并落入芬兰境内事件。
-</p>
-<p>© Sputnik / Kirill Zykov
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074586001_0%3A4%3A1024%3A580_1920x0_80_0_0_d846ac0f8598299699042e6c895fc226.jpg&q=75"/>
-</p>
-<p align="center"><em>普京总统：俄方将就导弹落入芬兰境内一事展开调查 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em>
-</p>
-<p>俄罗斯卫星通讯社莫斯科12月28日电 俄罗斯总统普京表示，俄方将就导弹落入芬兰境内一事展开调查。
-</p>
-<p>普京总统对媒体说：“我向总统保证，俄方正在并将把相关调查进行到底，并将尽我们所能，防止今后再次发生类似事件。”
-</p>]]></content>
-    <link href="https://sputniknews.cn/20261229/1074862465.html"/>
-    <summary>俄罗斯卫星通讯社莫斯科12月28日电 俄罗斯总统普京表示，俄方将就导弹落入芬兰境内一事展开调查。</summary>
-    <category term="俄罗斯"/>
-    <category term="芬兰"/>
-    <category term="国际"/>
-    <published>2026-12-29T01:32:00+08:00</published>
   </entry>
 </feed>

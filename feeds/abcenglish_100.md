@@ -1,8 +1,18 @@
+### Alone Australia winner Gina Chick is ready for the 'hackapocalypse'
+
+*2026-12-29 02:23｜Rachel Jewell*
+
+The author says someone tried to take out a $1,000 loan using her ID details, but was blocked as she had a credit report ban in place.
+
+標籤：Cyber Security
+
+
+---
 ### Melbourne jet ski incident victim Walid Akoumi 'loved by everyone'
 
 *2026-12-29 01:58｜Costa Haritos and Kate Ashton*
 
-A 66-year-old man who died in a collision with a jet ski at Altona Beach in Melbourne has been identified as Walid Akoumi.
+A 66-year-old man who died after being hit by a jet ski while swimming at Melbourne's Altona Beach has been identified as Walid Akoumi.
 
 標籤：Accidents and Emergency Incidents
 
@@ -68,7 +78,7 @@ Soaring temperatures are forecast across Victoria and South Australia today, wit
 
 
 ---
-### Body found in Murray River amid search for missing Hawthorn AFL star Jarman Impey
+### Body found in Murray River amid search for AFL star Jarman Impey
 
 *2026-12-28 23:00｜Evan Young and Tyrone Dalton*
 
@@ -108,11 +118,11 @@ Several yachts finished overnight and early this morning, with the majority of t
 
 
 ---
-### Live: Aussies come out swinging but lose Weatherald after explosive cameo
+### Live: Phillips spills sitter after lunch as Head cops awful bounce
 
 *2026-12-28 22:45｜Chris De Silva and Henry Hanson*
 
-Australia has made a positive start to its second innings after New Zealand was bowled out for 374 to limit its first-innings lead to 146 runs. Follow live.
+Glenn Phillips gives Jack Clayton a life after lunch but Travis Head falls to give New Zealand a much-needed boost. Follow live.
 
 標籤：Cricket、Sport
 
@@ -235,13 +245,3 @@ Football Australia may appoint a short-term Socceroos coach to replace Tony Popo
 In large water tanks on an empty lot in Brisbane's north, scientists are breeding weevils to keep an invasive weed from spreading.
 
 標籤：Invasive Species、Aquatic Weeds
-
-
----
-### Students to be taught most subjects in 'lost' Indigenous language
-
-*2026-12-28 19:37｜Claire Simmonds*
-
-From 2027, Gumbaynggirr will be the dominant language spoken in kindergarten classes at the first indigenous school in New South Wales.
-
-標籤：Aboriginal Language、Indigenous Culture

@@ -210,27 +210,13 @@
 
 
 ---
-### 2027年越南APEC年标志与识别系统
-
-*2026-12-17*
-
-2026年12月17日 星期四 15:50
-
-(北宁报网）2027年越南APEC年标志与识别系统紧扣“共建自立自强、创新创意与共同繁荣的新纪元”主题，以越南莲花形象为灵感，是民族文化认同、APEC合作精神与地区发展愿景的和谐结合，传达APEC年主题。该标志设计深刻体现APEC合作精神，即推动亚太地区团结、自强、经济联通与共同繁荣；同时完整反映一个文化底蕴深厚、创新进取、奋发崛起的越南形象。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fct-copy-1.jpg&q=75"></div>
-
-標籤：2027年越南APEC年标志与识别系统
-
-
----
 ### 黎明兴总理：提升政府治理能力 推动实现两位数增长
 
 *2026-12-23*
 
 (北宁报网）越南政府总理黎明兴12月23日强调，提升政府治理能力是实现两位数增长、推动国家快速可持续发展的迫切要求。政府将重点提升战略分析与政策应对、体制建设、组织执行、资源配置、数据技术应用、社会共识凝聚以及执行评估监督七大方面的能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F23%2Fct3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/23/ct3.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南政府总理黎明兴12月23日强调，提升政府治理能力是实现两位数增长、推动国家快速可持续发展的迫切要求。政府将重点提升战略分析与政策应对、体制建设、组织执行、资源配置、数据技术应用、社会共识凝聚以及执行评估监督七大方面的能力。
 
@@ -260,7 +246,7 @@
 
 （北宁报网）12月22日，北宁市委常委、市人民委员会副主席陶清长前往日本驻越南大使馆和韩国驻越南大使馆拜年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F23%2Fchuc-mung-nam-moi-dai-su-quan-pho-chu-tich-ubnd-dao-thanh-truong-tang-hoa-ngai-dai-su-nhat-ban.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/23/chuc-mung-nam-moi-dai-su-quan-pho-chu-tich-ubnd-dao-thanh-truong-tang-hoa-ngai-dai-su-nhat-ban.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁市人民委员会副主席陶清长向日本大使伊藤直树赠送鲜花。
 
@@ -270,7 +256,7 @@
 
 伊藤直树大使衷心感谢北宁市领导人的感情，祝贺北宁市经济社会发展取得的成就，同时希望双方继续推动合作，也希望北宁市着力于优化投资环境、提高竞争力，吸引更多日本企业。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F23%2Fchuc-mung-nam-moi-dai-su-quan-pho-chu-tich-ubnd-dao-thanh-truong-tang-hoa-pho-dai-su-han-quoc.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/23/chuc-mung-nam-moi-dai-su-quan-pho-chu-tich-ubnd-dao-thanh-truong-tang-hoa-pho-dai-su-han-quoc.jpg?w=1200&ssl=1&quality=75"></div>
 
 陶清长同志向徐元三公使赠送鲜花表示祝贺。
 
@@ -279,28 +265,6 @@
 陶清长副主席郑重向徐元三公使及韩国大使馆全体馆员致以最美好的新年祝福。陶清长副主席强调，近年来北宁市与韩国之间传统友好合作关系呈现良好发展态势。韩国是北宁市的战略投资伙伴之一，对北宁市工业发展扮演着特别重要的角色。（完）
 
 標籤：北宁市人民委员会副主席陶清长向日本和韩国驻越南大使馆拜年
-
-
----
-### 中央及北宁市领导致以2026年圣诞祝福
-
-*2026-12-23*
-
-（北宁报网）值此2026年圣诞节之际，由越共中央委员、民族与宗教部部长阮廷康率领的民族与宗教部代表团走访了北宁教区，并致以节日问候。陪同代表团的还有政府宗教委员会主任武海北。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F23%2Fbo-truong-bo-dan-toc-va-ton-giao-tham-chuc-mung-giang-sinh-tai-toa-giam-muc-bac-ninh.jpg&q=75"></div>
-
-民族与宗教部部长阮廷康向北宁教区献花表示祝贺。
-
-北宁教区主教杜光康、北宁教区牧师、北江教区牧师以及北宁教区的牧师、修士、神职人员会见代表团。
-
-在温馨友好的氛围中，阮廷康同志向杜光康主教、教区牧师、修士、神职人员以及全体天主教信众致以圣诞平安幸福的美好祝愿。他肯定了神职人员、修士和天主教信众在建设全民族大团结方面所作出的积极贡献。他还希望北宁教区继续秉持团结的传统，并鼓励教区居民携手共建更加繁荣昌盛的家乡、祖国。
-
-杜光康主教对民族与宗教部领导的关注表示衷心感谢；并表示希望进一步加强各级政府与教会之间的密切关系，为巩固全民族大团结做出贡献。
-
-此前，12月21日上午，由北宁市委副书记陈辉方率领的北宁市代表团走访慰问了北江管辖牧师，春锦乡午舍教区和教民们致以2026年圣诞节的问候。（完）
-
-標籤：中央及北宁市领导致以2026年圣诞祝福
 
 
 ---
@@ -476,7 +440,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 （北宁报网）北宁市正从传统的农业生产模式向现代化的绿色农业经济转型。这种转型有助于有效开发各地区的优势，为经济、环境和城市空间之间的增长与和谐发展营造空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁市凤山、朱、陆岸等地的许多柚子种植区都采用越南良好农业规范标准。
 
@@ -502,7 +466,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 （北宁报网）据有关部门消息，近期，北宁市橙子、柚子、青枣和番石榴等主要水果售价呈现积极上涨趋势，预计较2026年10月底上涨30%至36%。这对果农而言是鼓舞人心的信号，表明当地农产品的市场需求和商业价值正在提升。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁的橙子、柚子、青枣、番石榴等多种水果已上架胡志明市各大超市销售。
 
@@ -522,7 +486,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 (北宁报网）12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年越南OCOP产品节吸引逾30万人次，成交额近4000亿越盾。
 
@@ -552,7 +516,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 （北宁报网）12月4日晚，由北宁市人民委员会主办的以“北宁水果——越南农产品的精华”为主题的2026年北宁水果节开幕式在朱坊中心广场举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
 国会副主席阮氏清和各位代表举行2026年北宁水果节开幕式。
 
@@ -560,7 +524,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 北宁市委常务委员会委员、市人民委员会副主席、水果节组委会主任范文盛致开幕词时表示，在前几届成功举办和广泛影响的基础上，2026年北宁水果节将以开放、体验性强、充满数字时代精神设计。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fle-hoi-trai-cay-bac-ninh-2026-bac-ninh-luc-ngan-chu-cam-buoi2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/le-hoi-trai-cay-bac-ninh-2026-bac-ninh-luc-ngan-chu-cam-buoi2.jpg?w=1200&ssl=1&quality=75"></div>
 
 国会副主席阮氏清和各位代表参观北宁水果节上的水果产品展位。
 
@@ -572,7 +536,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 为了提升北宁水果的品质，打造可持续发展的北宁水果品牌，市人民委员会副主席建议农民、合作社和企业继续研究和选择适合各地区土壤条件的高经济价值水果品种；同时，不断提高质量，改进包装，完善包装、保鲜方法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fdau-gia2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/dau-gia2.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁市人民委员会副主席范文盛向参加北宁水果节期间两场美丽果树拍卖会的企业家赠送鲜花。
 
@@ -598,7 +562,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 (北宁报网）据越南果蔬协会统计，2026年11月，越南果蔬出口额超过9.13亿美元，环比下降9.96%，但同比增长30.2%。2026年前十一月，果蔬出口总额超过92亿美元，同比增长18.6%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南安江省周富乡ANTESCO公司现代化冷冻芒果出口产品加工生产线。
 
@@ -628,59 +592,19 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 (北宁报)12月21日下午，北宁市委常务委员会委员、市人民委员会副主席陶清长会见了前来探望结义坊北江坊、由区厅长全文学率领的韩国大田市西区工作代表团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fpho-chu-tich-ubnd-thanh-pho-dao-thanh-truong-tiep-xa-giao-doan-cong-tac-quan-seo-han-quoc.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/pho-chu-tich-ubnd-thanh-pho-dao-thanh-truong-tiep-xa-giao-doan-cong-tac-quan-seo-han-quoc.jpg?w=1200&ssl=1&quality=75"></div>
 
 陶清长同志向全文学先生赠送北宁市纪念品。
 
 在会见中，陶清长同志表示很高兴接待全文学先生及代表团成员访问北宁市；衷心感谢西区政府对两地友好关系的关心、情谊和贡献。他希望，在多年来培育的合作基础上，双方继续维持交流，增进了解，并在今后拓展务实合作活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2F6doan-quan-seo-han-quoc-6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/6doan-quan-seo-han-quoc-6.jpg?w=1200&ssl=1&quality=75"></div>
 
 陶清长同志强调：朝着建设绿色、智慧、现代、富有京北文化特色的城市方向，北宁希望继续扩大与韩国各地方的关系，其中包括西区。他建议全文学先生及西区政府继续发挥桥梁作用，支持连接韩国企业前来北宁了解投资机会。
 
 全文学先生感谢市领导的盛情接待，同时分享说，西区是大田市5个自治区之一。他肯定，此次访问是西区工作代表团了解各工业行业培训模式和人力资源供应、了解当地经济、教育和农业发展潜力的契机，从而为今后开启对接与合作机会。（完）
 
 標籤：北宁推动与韩国西区合作
-
-
----
-### APEC 2027两大建筑地标从设计图纸蜕变为现实
-
-*2026-12-22*
-
-（北宁报网）经过一年多的施工，安江省富国特区APEC会览中心和多功能演艺中心已逐渐呈现出标志性建筑线条。不仅外观面貌发生变化，内部大型室内空间也日渐成形，为2027年亚太经合组织（APEC）领导人会议周做好准备。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fkt.jpg&q=75"></div>
-
-经过一年多的施工，安江省富国特区APEC会览中心和多功能演艺中心已逐渐呈现出标志性建筑线条。不仅外观面貌发生变化，内部大型室内空间也日渐成形，为2027年亚太经合组织（APEC）领导人会议周做好准备。
-
-如果说APEC会展中心以如海浪般起伏的层叠屋顶给人留下深刻印象，那么多功能演艺中心则以圆形建筑体量和环绕四周的高耸柱体引人注目。该项目由太阳集团（Sun Group）投资建设，总投资额为21.86万亿越盾。截至12月初，两座建筑的施工量已完成近80%。
-
-在APEC会展中心施工现场，随着一组组大型钢构件陆续吊装，整个钢结构和屋面金属板铺设工程现已完成。
-
-截至12月初，APEC会展中心外立面及前方喷泉已基本完工。各承包商继续完善建筑细节，同时推进周边基础设施和景观工程建设。
-
-该建筑总建筑面积为15.3多万平方米，内部交通系统正与各功能空间同步完善。大厅区域的自动扶梯此前已安装并进行试运行。地面、墙面、天花板、机电和照明等收尾工作继续推进，逐步形成连接各会议楼层的系统。
-
-APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会厅，其结构跨度达到81米，而无需设置中间支柱。
-
-从结构设计到音响、灯光、空调和室内装饰系统的整合，太阳集团正与设计咨询机构SOM及各承包商一道，逐步将这一世界上规模特别大的无柱式宴会空间之一变为现实。
-
-除面积超过1公顷的大型宴会厅外，中心还设有会议室系统及服务于各类会议活动的专用空间。三楼设有一处面积约3000平方米的空间，专门用于正式会议，并可根据活动需求转换功能。
-
-毗邻APEC会展中心的多功能演艺中心，其标志性的圆形建筑体量正逐步完善，与会展中心的方形建筑体量形成呼应，让人联想到东方文化中“天圆地方”的观念。
-
-该建筑总建筑面积为54680平方米，包括地上六层、地下一层以及一个拥有4030个座位的观众厅。它不仅服务于2027年APEC框架内的各项活动，还旨在成为举办国际规模艺术演出的场所。
-
-多功能演艺中心的建筑亮点是50根呈竹林造型的立柱，象征着跟随父亲貉龙君下海的50个儿子。结合屋顶上宛如龙鳞的图案设计，该建筑以当代建筑语言再现了“龙子仙孙”的传说。目前，立柱的造型已清晰呈现，装饰面板铺设和幕墙玻璃安装工程正在推进，逐步完善这座富国海滨建筑的整体面貌。
-
-演艺中心内继续以柔和的曲线讲述海洋岛屿的故事，其设计灵感源自珍珠的形象和富国的日落色彩。一楼的迎宾大厅和贵宾接待区采用香槟金色金属元素作为设计亮点。
-
-多功能演艺中心内部可容纳4030名观众的艺术空间正逐渐呈现完整面貌。观众厅结构、观众席和中央舞台区域已基本完工。根据设计，室内装饰采用波尔多红色调，搭配香槟金色线条，营造出优雅华贵的演出空间。
-
-通过同时组织多个施工点开展作业，投资方太阳集团和各承包商正朝着2027年6月30日前完成整个项目群的目标推进。建筑设计图纸与现实工程之间的距离正一天天缩小。2027年APEC会议结束后，这两座建筑将继续为会展旅游、文化和艺术活动开辟新的空间，为塑造富国未来数十年的城市面貌作出贡献。（完）
-
-標籤：APEC 2027两大建筑地标从设计图纸蜕变为现实
 
 
 ---
@@ -804,7 +728,7 @@ APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会�
 
 （北宁报网）实施省级行政区划调整一年后，原太原省与原北件省合并组建新的太原省，为多个经济社会领域开辟了更广阔的发展空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F20%2Fdl.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/20/dl.jpg?w=1200&ssl=1&quality=75"></div>
 
 太原省三海湖是越南北部山区最具吸引力的旅游目的地之一。
 

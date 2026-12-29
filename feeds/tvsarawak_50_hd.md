@@ -230,38 +230,6 @@ Beliau berharap pengalaman dan kepakaran yang dimiliki wakil rakyat berkenaan da
 
 
 ---
-### Lepas jawatan demi menjaga imej dan reputasi parti
-
-*2026-12-28 11:55｜Izzah Kamilah Yunus*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T185155.790.png&q=75"></div>
-
-KUCHING, 28 Dis: Keputusan Datuk Henry Harry Jinep melepaskan jawatan sebagai Timbalan Presiden Parti Demokratik Progresif (PDP) dibuat bagi menjaga imej dan reputasi parti susulan pelantikan Datuk Dr Penguang Manggil sebagai menteri penuh dalam Kabinet Sarawak baharu.
-
-Henry berkata, keputusan itu juga bertujuan memberi ruang kepada Penguang mengambil alih kedudukan kepimpinan parti agar dapat bekerjasama dengan Presiden PDP, Datuk Seri Tiong King Sing dalam memperkukuh organisasi berkenaan.
-
-“Untuk menjaga imej dan reputasi parti, saya mengundur diri bagi memberi peluang kepada menteri penuh, Datuk Dr Penguang Manggil (Menteri Pelancongan, Seni dan Budaya) untuk mengambil alih pucuk pimpinan supaya beliau mempunyai platform yang kukuh sebagai menteri penuh, sekali gus boleh bekerjasama dengan presiden.
-
-“Ia akan nampak lebih pelik seolah-olah timbalan presiden akan mengangkat sumpah sebagai timbalan menteri, manakala naib presiden kanan akan mengangkat sumpah sebagai menteri penuh. Jadi, ia akan mengundang kekeliruan dan persepsi yang tidak baik terhadap parti,” katanya.
-
-Beliau berkata demikian ketika ditemui pemberita pada sidang media di sini, hari ini.
-
-Mengulas dakwaan bahawa peletakan jawatan itu berpunca daripada rasa kecewa kerana tidak dilantik sebagai menteri penuh, Henry menafikan perkara berkenaan.
-
-Sebaliknya, beliau menegaskan keputusan itu dibuat atas pertimbangan kepentingan parti dan telah disampaikan kepada Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg pada 26 Disember lalu.
-
-“Jadi, kita perlu memberi ruang dan menyesuaikan diri dengan keadaan semasa. Politik memerlukan fleksibiliti dan bukannya ketegaran.
-
-“Politik perlu bersifat dinamik dan kita tidak boleh terlalu kaku serta tidak fleksibel kerana keadaan sentiasa berubah. Kita harus menyesuaikan diri dengan situasi. Jika terlalu kaku dan tidak fleksibel, ia boleh menyebabkan perpecahan dalam perpaduan parti,” ujarnya.
-
-Henry turut memaklumkan bahawa beliau telah menyampaikan sendiri hasratnya kepada Penguang dan menyarankan supaya beliau meneruskan peranan kepimpinan bersama Presiden PDP bagi memperkukuh parti serta jentera menjelang pilihan raya akan datang.
-
-Semalam, Henry mengumumkan peletakan jawatannya sebagai Timbalan Presiden PDP berkuat kuasa serta-merta.
-
-Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepada Presiden PDP, Datuk Seri Tiong King Sing.-TVS
-
-
----
 ### 砂新内阁重塑经济布局 施政思维从守财转造财
 
 *2026-12-28 10:08｜更新：2026-12-28 10:15｜Jeeridyne*
@@ -293,6 +261,38 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 “部门越分越细，行政协调的难度也会跟着上升。提前进行绩效评估，就是为了防止团队扩大之后，效率反而变慢。”
 
 沈铂斯认为，新内阁能否发挥部门重组的预期效益，关键不仅在于人事布局及职权分配，更在于各部门能否有效协调、落实政策，并将砂经济发展蓝图转化为实际成果。
+
+
+---
+### Lepas jawatan demi menjaga imej dan reputasi parti
+
+*2026-12-28 11:55｜Izzah Kamilah Yunus*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T185155.790.png&q=75"></div>
+
+KUCHING, 28 Dis: Keputusan Datuk Henry Harry Jinep melepaskan jawatan sebagai Timbalan Presiden Parti Demokratik Progresif (PDP) dibuat bagi menjaga imej dan reputasi parti susulan pelantikan Datuk Dr Penguang Manggil sebagai menteri penuh dalam Kabinet Sarawak baharu.
+
+Henry berkata, keputusan itu juga bertujuan memberi ruang kepada Penguang mengambil alih kedudukan kepimpinan parti agar dapat bekerjasama dengan Presiden PDP, Datuk Seri Tiong King Sing dalam memperkukuh organisasi berkenaan.
+
+“Untuk menjaga imej dan reputasi parti, saya mengundur diri bagi memberi peluang kepada menteri penuh, Datuk Dr Penguang Manggil (Menteri Pelancongan, Seni dan Budaya) untuk mengambil alih pucuk pimpinan supaya beliau mempunyai platform yang kukuh sebagai menteri penuh, sekali gus boleh bekerjasama dengan presiden.
+
+“Ia akan nampak lebih pelik seolah-olah timbalan presiden akan mengangkat sumpah sebagai timbalan menteri, manakala naib presiden kanan akan mengangkat sumpah sebagai menteri penuh. Jadi, ia akan mengundang kekeliruan dan persepsi yang tidak baik terhadap parti,” katanya.
+
+Beliau berkata demikian ketika ditemui pemberita pada sidang media di sini, hari ini.
+
+Mengulas dakwaan bahawa peletakan jawatan itu berpunca daripada rasa kecewa kerana tidak dilantik sebagai menteri penuh, Henry menafikan perkara berkenaan.
+
+Sebaliknya, beliau menegaskan keputusan itu dibuat atas pertimbangan kepentingan parti dan telah disampaikan kepada Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg pada 26 Disember lalu.
+
+“Jadi, kita perlu memberi ruang dan menyesuaikan diri dengan keadaan semasa. Politik memerlukan fleksibiliti dan bukannya ketegaran.
+
+“Politik perlu bersifat dinamik dan kita tidak boleh terlalu kaku serta tidak fleksibel kerana keadaan sentiasa berubah. Kita harus menyesuaikan diri dengan situasi. Jika terlalu kaku dan tidak fleksibel, ia boleh menyebabkan perpecahan dalam perpaduan parti,” ujarnya.
+
+Henry turut memaklumkan bahawa beliau telah menyampaikan sendiri hasratnya kepada Penguang dan menyarankan supaya beliau meneruskan peranan kepimpinan bersama Presiden PDP bagi memperkukuh parti serta jentera menjelang pilihan raya akan datang.
+
+Semalam, Henry mengumumkan peletakan jawatannya sebagai Timbalan Presiden PDP berkuat kuasa serta-merta.
+
+Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepada Presiden PDP, Datuk Seri Tiong King Sing.-TVS
 
 
 ---

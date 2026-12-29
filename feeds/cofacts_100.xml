@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-29T01:26:39.968000+00:00</updated>
+  <updated>2026-12-29T02:44:23.801000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/i5b9tfo3wria</id>
+    <title><![CDATA[https://www.nownews.com/news/6903052?utm_source=recommend&utm_medium=RWD&utm_con…]]></title>
+    <updated>2026-12-29T02:44:23.801000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.nownews.com/news/6903052?utm_source=recommend&utm_medium=RWD&utm_content=6903068
+</p>]]></content>
+    <link href="https://cofacts.tw/article/i5b9tfo3wria"/>
+    <summary><![CDATA[https://www.nownews.com/news/6903052?utm_source=recommend&utm_medium=RWD&utm_content=6903068]]></summary>
+    <published>2026-12-29T02:44:23.801000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/3qwanggt8d1rn</id>
     <title>https://ec.ltn.com.tw/article/breakingnews/5686018?fbclid=IwZnRzaAWf6Y1leHRuA2Fl…</title>
@@ -1490,48 +1503,5 @@
     <link href="https://cofacts.tw/article/jDoWu6IBEY7yIwhpni2v"/>
     <summary>摩爾證券投資顧問股份有限公司的</summary>
     <published>2026-12-28T05:19:11.403000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3dci6vgcd252u</id>
-    <title>🎄這個聖誕</title>
-    <updated>2026-12-28T05:04:32.449000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>邀請你一起為第1型糖尿病連署
-</p>
-<p>我寫下了一張許願卡，送給自己當作聖誕禮物。
-</p>
-<p>🎐願台灣第 1 型糖尿病的照護，能帶著醫療科技的光，為我們照亮前行的路，讓每段生命有更多的可能。
-</p>
-<p>我把這個願望寫成一份政策倡議，建立了一個倡議網頁。
-</p>
-<p>但一個的心願，要成為更多人的共同期待，需要更多人的參與。
-</p>
-<p>👉邀請你一起閱讀、了解這項倡議，並留下連署，讓這份期待有機會被更多人看見，也讓政策制定者聽見我們的聲音。
-</p>
-<p>🔗政策倡議網頁｜邀請你一起連署
-</p>
-<p>📘 追蹤 Islet Diary｜持續關注 T1D 研究、科技與生活
-</p>
-<p>願聖誕老人🎅許我一個願
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3dci6vgcd252u"/>
-    <summary>🎄這個聖誕</summary>
-    <published>2026-12-28T05:04:32.449000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1d1qu9qo0ig1s</id>
-    <title>(heart) 台灣 LINE 官方已公告，「僅連結 Facebook 且未綁定電話號碼」的帳號將於 2026 年 12 月 31 日 23:59 後被刪除（距…</title>
-    <updated>2026-12-28T03:52:56.250000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>(heart) 台灣 LINE 官方已公告，「僅連結 Facebook 且未綁定電話號碼」的帳號將於 2026 年 12 月 31 日 23:59 後被刪除（距離現在僅剩幾天）。若該帳號沒有門號且當初只用 Facebook 登入，務必立刻到「設定」＞「我的帳號」中，將 Apple ID 或 Google 帳號 設為「開始同步」，帳號即可安全保留。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1d1qu9qo0ig1s"/>
-    <summary>(heart) 台灣 LINE 官方已公告，「僅連結 Facebook 且未綁定電話號碼」的帳號將於 2026 年 12 月 31 日 23:59 後被刪除（距離現在僅剩幾天）。若該帳號沒有門號且當初只用 Facebook 登入，務必立刻到「設定」＞「我的帳號」中，將 Apple ID 或 Google 帳號 設為「開始同步」，帳號即可安全保留。</summary>
-    <published>2026-12-28T03:52:56.250000+00:00</published>
   </entry>
 </feed>

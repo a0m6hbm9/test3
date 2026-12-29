@@ -1,3 +1,55 @@
+### 土城大安圳「大量泡沫堆積」！　環保局揪出元凶了：最高可罰300萬 - 生活
+
+*2026-12-29 10:37｜華視新聞網*
+
+土城大安圳「大量泡沫堆積」！ 環保局揪出元凶了：最高可罰300萬
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/2f/23/30/782f2330ff9a8d43d0362b4b689f3b2c.webp"></div><p align="center"><em>圖／新北環保局提供</em></p>
+
+新北市土城區大安圳日前發生泡沫污染，環保局昨天(28日)接獲民眾通報後，立即派員趕赴現場稽查，並啟動污染溯源追查，迅速鎖定污染源，查獲某建商清洗科技路社區雨水回收池時，因清洗過程產生含泡沫污水，未妥善收集及處理，直接經由排水溝渠流入大安圳。環保局當場依違反《水污染防治法》告發，並命業者立即停止排放及改善，最高可處新台幣300萬罰鍰。
+
+環保局表示，稽查人員於昨天12時許抵達土城區金信街旁的大安圳，發現圳內水面有明顯泡沫堆積，研判可能有清潔劑或其他含界面活性劑的清洗污水流入，隨即進行水質快篩，並沿圳道往上游逐段追查，鎖定科技路某社區為疑似污染來源。
+
+環保局說明，為確認實際排水路徑，稽查人員進一步運用示蹤劑進行追查，證實該社區清洗雨水回收池所產生的含泡沫污水，未經妥善收集處理，即透過排水溝渠直接流入大安圳，造成水體污染。環保局隨即依《水污染防治法》第30條第1項第2款規定告發，後續將依同法第52條規定裁處，最高可處300萬罰鍰，絕不寬貸。
+
+環保局強調，河川及區域排水是城市重要的水環境資源，任何未經妥善處理而將污水排入溝渠、河川的行為，都可能造成水質污染。環保局對於違法排污案件絕不寬貸，接獲通報即刻派員查處，並透過現場採證、科技工具及污染路徑追查，積極揪出污染源、依法究責。
+
+環保局也提醒，建商、物業管理單位及社區等，在清洗雨水回收池、水塔或進行設備維護時，務必妥善收集及處理清洗污水，切勿任意排入雨水溝渠。民眾如發現河川或溝渠有泡沫堆積、水色異常或疑似違規排放情形，請立即撥打1999市政服務專線通報，提供發現時間及地點，環保局將即時派員查處，共同守護新北水環境。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/2b/7e/96/7f/2b7e967f1be928bd9f4a2d6faf2feeff.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111727.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/cc/ba/bc/a3/ccbabca38e285a364922404a6fef87a6.webp"></div>
+
+標籤：污染、建商、環保局、罰鍰、泡沫、大安圳
+
+
+---
+### 台中榮總名醫爆收回扣！　醫材每支抽35%「涉貪665萬」遭起訴 - 社會
+
+*2026-12-29 10:35｜華視新聞網*
+
+台中榮總名醫爆收回扣！ 醫材每支抽35%「涉貪665萬」遭起訴
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/80/0c/50/e7/800c50e7a011196e538e4f7e7a9a6b09.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
+
+台中榮總神經醫學中心副主任鄒錫凱日前遭指控在辦公室收賄，檢方介入調查發現，鄒錫凱涉嫌與醫材廠商約定提取回扣，自2024年7月至今共收賄665萬元。台中地檢署近日偵結，依貪污治罪條例對於職務上之行為收受賄賂罪將他起訴。不過檢方考量鄒錫凱坦承犯行，並繳回全部犯罪所得，建請法院減刑並從輕量刑。
+
+檢方調查，鄒錫凱於2004年起任職台中榮總，2024年起擔任神經醫學中心代理科主任，今年3月陞兼副主任，負責神經外科醫材採購。而某醫材公司黃姓負責人在10多年前就拜訪鄒錫凱，並與其約定提取回扣。而鄒錫凱在辦理「腰椎軟骨止血氣化槍」採購案時，與統包商魏男議定，每支決標價5萬元的氣化槍抽成35%，即1萬7500元。
+
+檢方表示，魏男按照每月購入數量計算，回報給醫材公司黃姓負責人，黃妻計算金額領現交給魏男，再裝入牛皮紙袋後送到鄒錫凱手上。檢方查出，鄒錫凱收受獻金地點，包含醫院外、補習班外、住處後門以及醫院停車場，也會指示助理林男協助。
+
+檢方統計，2024年7月至2026年9月間，台中榮總因鄒錫凱手術購入380支氣化槍，鄒共收賄665萬元；另今年10月26支的45.5萬元賄款已期約，但因檢方再11月20日發動搜索未及收受。
+
+鄒錫凱與代收的林姓研究助理，還有黃姓廠商夫妻與魏姓業者等5人於偵查中均坦承犯行，鄒錫凱也於偵查中自動繳交全部犯罪所得。檢方依貪污收受賄賂罪嫌起訴鄒錫凱與林姓助理，另依行賄罪起訴黃姓廠商夫妻與魏姓業者，建請法院依法減刑並從輕量刑。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/c8/b0/f2/c5/c8b0f2c5ded6fda7672542be71dcf179.webp"></div>
+
+標籤：貪污、起訴、賄賂、台中榮總、回扣、醫材
+
+
+---
 ### 跨年天氣出爐！2波強冷氣團將接力報到　低溫下探12度、水氣偏多 - 氣象
 
 *2026-12-29 10:13｜華視新聞網*
@@ -16,7 +68,7 @@
 
 賈新興也透露，若計畫前往日韓或歐洲跨年，留意12/31–1/1韓國濟州島、漢拿山、首爾有機會降雪；日本北海道及日本海側留意大雪，務必提前確認航班與陸路交通；北歐、英國、法國、荷蘭、比利時、德國、瑞士、奧地利山區也有機會迎來白色跨年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F01%2F18%2F80%2F9b%2F0118809b851f6f9f44f1352f779e75b6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/01/18/80/9b/0118809b851f6f9f44f1352f779e75b6.webp"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116891.jpg"></div>
 
@@ -66,11 +118,11 @@
 
 意外發生當下，適逢下班下課的尖峰時間，婦人從路邊停車格起步後，就突然失控暴衝，前進了110公尺後，與外送員發生碰撞，接著再一路逆向，撞倒一名行人，及路邊12輛機車，北市文山第一分局交通組組長蔡再璧說：「目前我們審核她的車籍狀況，是可以到119年的，是屬於正常狀況。」肇事的7旬婦人自稱，是因為機械故障才會釀禍，但無論如何，這一撞已經使的好幾個家庭因此破碎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116886.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116886.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116887.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116889.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116889.jpg"></div>
 
 標籤：肇事、事故、車禍
 
@@ -94,7 +146,7 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/3e/73/a6/7a/3e73a67a1fd8c8dc1fa36705145eb0a1.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611103099300.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611103099300.jpg"></div>
 
 標籤：車禍、機械故障、暴衝、木柵、連環
 
@@ -118,7 +170,7 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173112959.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610293095186.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610293095186.jpg"></div>
 
 標籤：輔選、許舒博、商總、劉錦村
 
@@ -146,106 +198,6 @@
 
 
 ---
-### 統促黨滲透宮廟遍及9縣市！　蔡明彥：宗教應單純化 - 綜合
-
-*2026-12-29 10:05｜華視新聞網*
-
-統促黨滲透宮廟遍及9縣市！ 蔡明彥：宗教應單純化
-
-中共滲透手法不斷翻新，國安調查報告再度揭露，統促黨長期透過安排黨員和幹部擔任宮廟職務等方式，試圖擴大自身影響力，相關名單涵蓋新北、桃園、新竹、苗栗、彰化、雲林、嘉義、台南及花蓮等9縣市、一共25個宗教據點，其中香火鼎盛的雲林北港朝天宮、嘉義新港奉天宮都被點名。對此國安局長蔡明彥就呼籲，宗教應該要純粹宗教化與單純化，有違法事證也會移送司法單位來查察。
-
-另外，平面媒體報導，「反滲透法」修法草案已經送至行政院，內容將按照行為來區分等級，未來，在地協力者若協助「境外敵對勢力」跨國鎮壓，可重判10年有期徒刑。對此，國安局強調會全力配合修法。
-
-雲林北港朝天宮香火鼎盛，不過近期國安調查報告就揭露，在朝天宮擔任委員的吳東合，疑似就是統促黨乾隆黨部黨員，而統促黨也長期藉由，安排黨部幹部或黨員，擔任宮廟職務，或是藉由黨中央或地方黨部幹部，以顧問志工等身分參與廟務等，兩大手法藉此擴大影響力，也不排除進一步從事政治動員，或引介對岸資源。
-
-朝天宮總幹事何宗霖說：「後來他完全就沒有參加這些活動了，他現在也是選上里長，都沒有跟統促黨都沒有關係，也在廟裡面都沒有什麼業務，跟我們有連接啊。」廟方反駁之餘，也強調若有關單位查察，將會全力配合，不過除了朝天宮，同樣是當地信仰中心的嘉義新港奉天宮，也有自忠黨部的榮譽主委胡志偉擔任志工。
-
-看看這份報告內容，統促黨的宮廟布局，遍布新北桃園新竹，苗栗等全台9縣市，一共25個宗教據點，其中14名統促黨幹部及黨員，身兼宮廟主委顧問或志工，包括台南天后宮，國安局長蔡明彥說：「宗教活動應該要純粹宗教化跟單純化，那不應該變成是，有一些特定的黑道的勢力，甚至去配合到對岸，可能的一些統戰的一個活動，有關有沒有違法的事證，那假如有的話，我們就會移送到司法單位，來進行必要的偵辦。」
-
-平面媒體報導，反滲透法修法草案，目前已送至行政院，未來在地協力者，協助境外敵對勢力的跨國鎮壓，可以重判10年有期徒刑，罰則部分會參考，美國《停止跨境鎮壓法案》，涉及跨境鎮壓行為者，可處10年有期徒刑的相關立法設計，會按照行為來區分等級，只要在地協力者的身分確立後，按照證據就可以重判10年。
-
-台灣智庫諮詢委員吳瑟致說：「台灣因應來自於中共，不管是滲透或者是統戰，當然台灣必須提升，自己的法治能力，針對反滲透法的修法，我覺得這個有必要性，但是問題是說，恐怕國會朝野的態勢，修正是不是能夠達到效果，這個是需要(社會)一定程度的關注，反滲透法提升刑責，刑法上是符合罪刑法定原則，犯罪行為這件事情，我覺得有必要做這樣的作為，當然這也需要整個司法體系，針對這樣涉及國人的人身安全，有更加的認知。」
-
-反滲透法的設立宗旨，是為防範境外敵對勢力滲透干預，2020年施行以來，是否有效評價不同，提高量刑之餘，恐怕還需搭配配套措施，才能發揮完整的嚇阻作用。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116580.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115985.jpg&q=75"></div>
-
-標籤：宗教、滲透、宮廟、統促黨
-
-
----
-### 陶晶瑩聊「沈伯洋選舉經費」惹議　沈：可問我本人 - 政治
-
-*2026-12-29 10:00｜華視新聞網*
-
-陶晶瑩聊「沈伯洋選舉經費」惹議 沈：可問我本人
-
-藝人陶晶瑩，最近在節目上談到民進黨立委沈伯洋參選台北市長的競選經費，沈伯洋昨天表示，陶晶瑩身為主持人要問什麼問題都可以，但可以直接詢問本人或辦公室，不需要猜測。網友也翻出,其實早在10年前，沈伯洋就曾公開點名陶晶瑩，說陶晶瑩太扯了，當時又是為了什麼槓上呢？
-
-主持人陶晶瑩VS.新北市議員(眾)陳世軒說：「請問沈伯洋你們覺得他花了多少錢(選舉)，絕對破億。」在自己的節目中訪談新科議員，主持人陶晶瑩好奇民進黨立委沈伯洋的選舉經費，新北市議員陳世軒推估經費破億，讓陶晶瑩很驚訝，主持人陶晶瑩說：「我看網路上有一些比較開玩笑的言論，就說哇如果這個團隊來做演藝圈，他們真的可以推出韓團。」
-
-節目內容一曝光立刻在網路上掀起論戰，有網友質疑為何沈伯洋的選舉經費要問陳世軒，而沈伯洋本人這樣說，立委(民)沈伯洋說：「其實問本人也可以，就是妳可以問我們辦公室嘛，那既然有法規的規定，其實自然大家到時候就會知道，到底支出是多少。」
-
-根據政治獻金法規定，擬參選人須在選舉投票日後三個月內申報政治獻金，監察院則須在受理申報截止後六個月內，將相關資料公開上網，也就是說這回沈伯洋申報的競選支出，依規定最晚約在明年8月28日民眾就能上網查閱。
-
-而回顧歷屆台北市長選舉，破億花費其實並不少見，2022年蔣萬安參選花費超過九千萬，2014年柯文哲首次參選申報支出更是突破1.4億，除了選舉經費引發討論，陶晶瑩跟沈伯洋的糾葛還有另一樁。
-
-有網友翻出沈伯洋十年前的臉書貼文，點名陶晶瑩直呼太扯了吧究竟是怎麼回事，柯瑞舊畫面，原來是2016年時，NBA球星Stephen Curry訪台出席表演賽，卻被對手蓋火鍋，當時坐在觀眾席的陶晶瑩，衝上場搶走主持人的麥克風，鼓譟現場觀眾要求柯瑞重賽5秒。
-
-立委(民)沈伯洋說：「作為籃球迷來講實在太扯了，所以當時才發這篇文，但是事情也就已經過去了。」十年前的體壇插曲，意外再被翻出，原來沈伯洋和陶晶瑩，早有另類交集！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115749.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F8b%2F15%2F21%2Fea%2F8b1521ea37ddb2e57b26919853aef5b4.webp&q=75"></div>
-
-標籤：選舉、陶晶瑩、經費、沈伯洋
-
-
----
-### 失控暴衝撞死外送員！71歲肇事婦稱「故障」　警疑誤踩油門釀禍 - 社會
-
-*2026-12-29 10:00｜華視新聞網*
-
-失控暴衝撞死外送員！71歲肇事婦稱「故障」 警疑誤踩油門釀禍
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/3e/73/a6/7a/3e73a67a1fd8c8dc1fa36705145eb0a1.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
-
-台北市文山區昨(28)日傍晚發生重大車禍，71歲陳姓婦人駕車準備駛離路邊車格時，突然向前暴衝撞上46歲詹姓外送員，接著持續往前衝撞飛對向的19歲陳姓女行人，並波及19輛汽機車。詹姓外送員送醫搶救後宣告不治，女行人則頭部受傷、暫無生命危險。陳婦供稱，是因為車輛機械故障才釀禍，但警方也不排除是因緊張誤踩油門，全案依過失致死罪嫌偵辦。
-
-事故發生在28日傍晚5時許，台北市文山區木柵路一段171號前，肇事的71歲陳姓婦人當時準備牽車駛離路旁停車格，但在倒車出格時，先是不慎撞上後方停車格內的1輛汽車，下一秒車輛突然往道路暴衝，撞飛騎車經過的詹姓foodpanda外送員，接著持續往前衝跨越雙黃線，再撞飛對向的19歲陳姓女行人，最後撞上變電箱才停下。
-
-警消獲報趕抵時，詹姓外送員已失去呼吸心跳，緊急送往搶救仍不幸宣告不治。另名陳姓女路人則是頭部受傷、意識不清，經送醫治療後暫無生命危險。而這起事故也造成路邊多台汽機車毀損，警方陸續接獲報案，共計19車（3自小客、14普重機、1微型二輪車、1自行車）都遭波及。
-
-肇事的陳姓婦人向警方供稱，是因車輛機械故障才會釀禍，不過警方初步調查懷疑，駕駛可能是因倒車時不慎擦撞後方車輛，一時緊張誤踩油門，才釀成憾事。詳細肇事原因、責任歸屬，仍待進一步調查釐清。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611103099300.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610073087057.jpg&q=1"></div>
-
-標籤：車禍、暴衝、木柵、外送員
-
-
----
-### 籌不到百萬交保金降保28萬！　鄭正鈐駁涉國防弊案：絕無此事 - 政治
-
-*2026-12-29 09:54｜華視新聞網*
-
-籌不到百萬交保金降保28萬！ 鄭正鈐駁涉國防弊案：絕無此事
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/66/01/40/c0/660140c0901920bf6dd3040414c98434.webp"></div><p align="center"><em>圖/資料照</em></p>
-
-國民黨立委鄭正鈐涉犯《貪污治罪條例》案件，檢調昨（28）日兵分6路搜索並約談21人。鄭正鈐與鄭姓助理今（29）日凌晨被以被告身分被移送新北地檢署，經複訊後，檢方認為被告鄭鈴與助理涉犯《貪污治罪條例》第5條第1項第3款「對於職務上之行為收受賄賂、不正利益罪嫌」，犯罪嫌疑重大，裁定鄭正鈐以新台幣100萬元交保、助理以20萬元交保，並均限制出境、出海。但傳出鄭正鈐疑似交不出保金，最後檢方降保至28萬。
-
-針對外界傳聞全案可能與國防採購弊案有關，鄭正鈐於辦理交保手續後離開新北地檢署，面對媒體詢問時僅回應「完全沒有這樣的事情」，隨即搭車離去。新北地檢署表示，全案將持續釐清相關事證，依法偵辦。
-
-標籤：立委、國民黨、交保、鄭正鈐
-
-
----
 ### 嘉義綠營聯合請命徵召翁章梁補選　翁：尊重中央 - 政治
 
 *2026-12-28 19:55｜華視新聞網*
@@ -268,9 +220,9 @@
 
 立委(民)王義川說：「現在中央就是禮拜三黨才會公布名單啊，後續的想法，這個都是黨在決定的。」立委補選戰鼓未響，地方已經先行布局，最後由誰出線，就等黨中央最後拍板。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612083109655.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612083109655.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116630.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612283116630.jpg"></div>
 
 標籤：嘉義、補選、徵召、蔡易餘、翁章梁
 
@@ -296,11 +248,11 @@
 
 除了普發現金，何欣純也把交通改革，列為上任後的首要市政急事之一，但交通、財政兩大局長懸缺，能否順利落實選前政見，將會是何欣純上任後的新挑戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116588.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116588.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115887.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114539.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114539.jpg&q=1"></div>
 
 標籤：台中、內閣、何欣純、財政局長、普發現金
 
@@ -316,7 +268,7 @@
 
 迎接2027年，新北歲末盛事「閃耀新北1314跨河煙火」將於12月31日晚間8點27分施放長達13分14秒、展演範圍逾2公里的超廣角煙火。今年因應活動場域移至淡水金色水岸，新北市政府公布周邊交通管制及疏運措施，並建議民眾搭乘大眾運輸前往會場，捷運淡水信義線至「淡水站」，出站後步行約3分鐘即可抵達活動會場。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F96%2Fc2%2F8a%2F69%2F96c28a694d80d63473d66cc21024e9c7.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/96/c2/8a/69/96c28a694d80d63473d66cc21024e9c7.webp"></div>
 
 新北市政府表示，為維護活動期間行人安全及交通順暢，12月31日下午4點至晚間11點，淡水中正路（淡水老街）、公明街及環河道路將實施交通管制，規劃為行人徒步區，除救護等緊急車輛外，汽、機車禁止進入；自行車於中正路開放牽行，其餘管制路段禁止進入，周邊道路亦可能受到影響，請用路人配合現場交通指揮及改道標示，並預留交通管制及散場疏運時間。
 
@@ -346,7 +298,7 @@
 
 金門縣衛生局長「中國學歷」不被承認 陳玉珍反擊：唐鳳也沒念大學
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4c%2F0e%2F26%2Ff6%2F4c0e26f684faaac5bab08e54a02a3a7a.webp&q=1"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4c/0e/26/f6/4c0e26f684faaac5bab08e54a02a3a7a.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 金門縣政府今(28)日舉行地政局及衛生局新卸任局長交接典禮，其中新任衛生局長由37歲的張陽揚接任，不過張陽揚高中畢業後赴中國讀書，他的醫學學歷、醫師資格都來自中國，引發外界質疑。對此，金門縣長陳玉珍表示，學歷並非擔任政務官必要資格，「唐鳳國中肄業，沒念大學，但無損大家對他的評價」。陳玉珍也強調，兩岸交流本來就是正面的事情，不要用意識形態看待。
 
@@ -358,7 +310,7 @@
 
 陳玉珍說，張陽揚是土生土長的優秀金門子弟，而她用人最重要的是看當事人是否用心、願不願意在職務上認真付出，以及能否帶來新的改變，這才是任用張陽揚的原因。陳玉珍也強調，無論是醫療或其他領域，兩岸交流本來就是正面的事情，不需要用意識形態看待，「醫療最重要的是以民為本，怎麼樣為民眾做出最好的服務」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115971.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115971.jpg"></div>
 
 標籤：金門、中醫、中國、陳玉珍、張陽揚
 
@@ -406,13 +358,45 @@
 
 頭份市斗煥里長謝喜松說：「拍到他(屋主)電力公司的表，他以為說拍他的狗，拿著一支疑似鐮刀的追著他出來。」里長透露這名屋主並非當地人，搬來才一年多，平時很少與人打交道，過去就曾傳出有脫序行為，這回又鬧出縱火風波，不只耗費大量警消人力，對附近住戶來說，生活也因此變得緊繃，時時刻刻都得擔心自身安危。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115598.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115598.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116731.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116731.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116730.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116730.jpg&q=1"></div>
 
 標籤：救災、縱火、鬧事
+
+
+---
+### 統促黨滲透宮廟遍及9縣市！　蔡明彥：宗教應單純化 - 綜合
+
+*2026-12-29 10:05｜華視新聞網*
+
+統促黨滲透宮廟遍及9縣市！ 蔡明彥：宗教應單純化
+
+中共滲透手法不斷翻新，國安調查報告再度揭露，統促黨長期透過安排黨員和幹部擔任宮廟職務等方式，試圖擴大自身影響力，相關名單涵蓋新北、桃園、新竹、苗栗、彰化、雲林、嘉義、台南及花蓮等9縣市、一共25個宗教據點，其中香火鼎盛的雲林北港朝天宮、嘉義新港奉天宮都被點名。對此國安局長蔡明彥就呼籲，宗教應該要純粹宗教化與單純化，有違法事證也會移送司法單位來查察。
+
+另外，平面媒體報導，「反滲透法」修法草案已經送至行政院，內容將按照行為來區分等級，未來，在地協力者若協助「境外敵對勢力」跨國鎮壓，可重判10年有期徒刑。對此，國安局強調會全力配合修法。
+
+雲林北港朝天宮香火鼎盛，不過近期國安調查報告就揭露，在朝天宮擔任委員的吳東合，疑似就是統促黨乾隆黨部黨員，而統促黨也長期藉由，安排黨部幹部或黨員，擔任宮廟職務，或是藉由黨中央或地方黨部幹部，以顧問志工等身分參與廟務等，兩大手法藉此擴大影響力，也不排除進一步從事政治動員，或引介對岸資源。
+
+朝天宮總幹事何宗霖說：「後來他完全就沒有參加這些活動了，他現在也是選上里長，都沒有跟統促黨都沒有關係，也在廟裡面都沒有什麼業務，跟我們有連接啊。」廟方反駁之餘，也強調若有關單位查察，將會全力配合，不過除了朝天宮，同樣是當地信仰中心的嘉義新港奉天宮，也有自忠黨部的榮譽主委胡志偉擔任志工。
+
+看看這份報告內容，統促黨的宮廟布局，遍布新北桃園新竹，苗栗等全台9縣市，一共25個宗教據點，其中14名統促黨幹部及黨員，身兼宮廟主委顧問或志工，包括台南天后宮，國安局長蔡明彥說：「宗教活動應該要純粹宗教化跟單純化，那不應該變成是，有一些特定的黑道的勢力，甚至去配合到對岸，可能的一些統戰的一個活動，有關有沒有違法的事證，那假如有的話，我們就會移送到司法單位，來進行必要的偵辦。」
+
+平面媒體報導，反滲透法修法草案，目前已送至行政院，未來在地協力者，協助境外敵對勢力的跨國鎮壓，可以重判10年有期徒刑，罰則部分會參考，美國《停止跨境鎮壓法案》，涉及跨境鎮壓行為者，可處10年有期徒刑的相關立法設計，會按照行為來區分等級，只要在地協力者的身分確立後，按照證據就可以重判10年。
+
+台灣智庫諮詢委員吳瑟致說：「台灣因應來自於中共，不管是滲透或者是統戰，當然台灣必須提升，自己的法治能力，針對反滲透法的修法，我覺得這個有必要性，但是問題是說，恐怕國會朝野的態勢，修正是不是能夠達到效果，這個是需要(社會)一定程度的關注，反滲透法提升刑責，刑法上是符合罪刑法定原則，犯罪行為這件事情，我覺得有必要做這樣的作為，當然這也需要整個司法體系，針對這樣涉及國人的人身安全，有更加的認知。」
+
+反滲透法的設立宗旨，是為防範境外敵對勢力滲透干預，2020年施行以來，是否有效評價不同，提高量刑之餘，恐怕還需搭配配套措施，才能發揮完整的嚇阻作用。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116580.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115985.jpg&q=75"></div>
+
+標籤：宗教、滲透、宮廟、統促黨
 
 
 ---
@@ -444,13 +428,13 @@
 
 市場上玻尿酸品牌主要以瑞絲朗(Restylane)、保柔緹(Belotero)與喬雅登(Juvederm)為主，不少網友會把三大品牌拿來相互比較。而從品牌好感度觀察，瑞絲朗(Restylane)好感度達 4.59，居三大品牌之首，高於保柔緹與喬雅登，在追求自然變美的討論中，呈現相對突出的網路口碑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F41%2Fc3%2F4a%2F95%2F41c34a95e26bfdfb43dd82f2a5018413.webp&q=1"></div><p align="center"><em>圖二：三大玻尿酸品牌好感度</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/41/c3/4a/95/41c34a95e26bfdfb43dd82f2a5018413.webp"></div><p align="center"><em>圖二：三大玻尿酸品牌好感度</em></p>
 
 *好感度＝正面聲量／負面聲量，數值越高，代表網友討論中的好評度越高。
 
 進一步觀察瑞絲朗(Restylane)正面討論，「使用後感受與維持度」及「質地與觸感」最常被提及，各約占三成多，其次為「劑型與部位選擇」，占近三成。也有網友分享施打經驗，表示「 要選對品牌～瑞絲朗Lyft高支撐力、低吸水性，不會位移！很自然～ 」，從術後是否自然、觸感如何，到不同部位的劑型選擇，成網友選擇瑞絲朗的原因。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2Fcf%2Feb%2Fd9%2Fedcfebd91f0551142a6d4dc4ef136ebc.webp&q=1"></div><p align="center"><em>圖三：瑞絲朗正面討論提及面向占比</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ed/cf/eb/d9/edcfebd91f0551142a6d4dc4ef136ebc.webp"></div><p align="center"><em>圖三：瑞絲朗正面討論提及面向占比</em></p>
 
 整體而言，饅化疑慮升溫，反映網友對術後自然感與填充用量的重視。在此次觀察的三大玻尿酸品牌中，瑞絲朗(Restylane)網路好感度居首，正面討論「使用後感受與維持度」及「質地與觸感」最常被提及，多元劑型也受網友肯定。實際施打仍需由合格醫師依個人條件評估，充分溝通預期變化、用量規劃與可能風險。
 
@@ -460,11 +444,11 @@
 
 玻尿酸屬於醫療器材，相關療程具醫療風險，須由合格醫師親自診斷與評估後施作。本文係依公開網路社群之討論數據與情緒聲量進行統計分析，數據反映網路討論輿情，不代表產品療效、安全性或品質，亦不構成任何品牌、產品或療程之推薦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116864.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116864.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116861.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116861.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116862.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116862.jpg"></div>
 
 標籤：玻尿酸、醫美
 
@@ -518,7 +502,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0d%2F16%2F50%2F15%2F0d165015a7b5f8be0e8ed7069fc02556.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0d%2F16%2F50%2F15%2F0d165015a7b5f8be0e8ed7069fc02556.webp&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -594,9 +578,9 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116833.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116833.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116828.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612283116828.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -613,18 +597,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 根據起訴文件，Megaspeed涉嫌在2024年1月至5月間，與另一家公司共謀，把涉嫌透過詐欺取得的576台伺服器，非法轉移給第三家公司，其中包括512台戴爾及64台華碩的伺服器，全都搭載輝達H800晶片，總價值超過新台幣53億元。目前新加坡當局已針對這起案件，起訴總共5人及7家公司，Megaspeed的委任律師則拒絕評論，案件預計將在明年2月22號再度開庭。
 
 標籤：起訴、晶片、新加坡、非法、輝達、Megaspeed
-
-
----
-### 今水氣增降雨機率高　中部以北.東部.恆春短暫雨 - 氣象
-
-*2026-12-29 08:40｜華視新聞網*
-
-今水氣增降雨機率高 中部以北.東部.恆春短暫雨
-
-今(29)日水氣增多，各地降雨機率提高，中部以北、東半部及恆春半島有局部短暫雨，其他地區也有零星降雨，外出請記得攜帶雨具備用；溫度方面，清晨天氣仍偏涼，各地低溫普遍在15至17度，白天高溫和昨天大致類似，臺南以北及東半部約20至24度，高屏可以來到25、26度。
-
-標籤：天氣、氣象、華視生活氣象
 
 
 ---

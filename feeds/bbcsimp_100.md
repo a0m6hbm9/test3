@@ -30,7 +30,7 @@
 
 赫格塞斯其後發放了一輯三張照片，似乎顯示著一處儲物室和一些無人機，但他並未提供照片拍攝地點的任何資料，也沒有詳細說明照片中的內容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe6b3%2Flive%2Fa6d1e250-ff52-11f1-a507-d7db742bae3e.jpg.webp&q=75"></div><p align="center"><em>2026年11月10日，位於新加坡海洋金融中心的數據中心公司超速國際（Megaspeed）辦公室內，其標誌出現在照片中</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/aff3/live/5a3e9360-02a0-11f2-842d-97e6dbca8917.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F87e0%2Flive%2F865db780-0298-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>赫格塞斯發佈的疑似無人機照片（28/12/2026發佈）</em></p>
 
@@ -450,7 +450,7 @@ BBC駐古巴記者威爾·格蘭特（Will Grant）報導，社交媒體上流�
 
 中國又表示，將「堅決採取措施予以反制」，維護自身利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe6b3%2Flive%2Fa6d1e250-ff52-11f1-a507-d7db742bae3e.jpg.webp&q=75"></div><p align="center"><em>2026年11月10日，位於新加坡海洋金融中心的數據中心公司超速國際（Megaspeed）辦公室內，其標誌出現在照片中</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/aff3/live/5a3e9360-02a0-11f2-842d-97e6dbca8917.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月28日，美國國防部長皮特·赫格塞斯表示，美軍F-35隱形戰機對古巴發動打擊後，位於哈瓦那的一座古巴海軍基地內，一個倉庫冒出滾滾濃煙。</em></p>
 
 特朗普星期日在其「真相社交」（TRUTH Social）帖文中，形容這項法案對中國「充滿敵意和侮辱性」。
 
@@ -776,7 +776,7 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 英國邊境部隊（Border Force）今年已檢獲超過25,000件冒牌軟膠玩具，並警告這些產品可能帶來安全風險。與此同時，英國特許貿易標準協會（Chartered Trading Standards Institute，CTSI）表示，已阻止超過130萬件不安全或「不符合規定」的軟膠玩具進入英國。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe6b3%2Flive%2Fa6d1e250-ff52-11f1-a507-d7db742bae3e.jpg.webp&q=75"></div><p align="center"><em>2026年11月10日，位於新加坡海洋金融中心的數據中心公司超速國際（Megaspeed）辦公室內，其標誌出現在照片中</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/aff3/live/5a3e9360-02a0-11f2-842d-97e6dbca8917.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月28日，美國國防部長皮特·赫格塞斯表示，美軍F-35隱形戰機對古巴發動打擊後，位於哈瓦那的一座古巴海軍基地內，一個倉庫冒出滾滾濃煙。</em></p>
 
 但這些技術簡單的玩具，究竟有甚麼魅力，令孩子、家長以至成年愛好者都如此渴望入手？
 
@@ -1122,7 +1122,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 記者會由東德電視台現場直播，消息迅速傳遍東西德。當有人問他，民眾何時可以開始申請前往西德時，他翻查手上的文件，隨即脫口而出：「Unverzüglich」——「立即」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe6b3%2Flive%2Fa6d1e250-ff52-11f1-a507-d7db742bae3e.jpg.webp&q=75"></div><p align="center"><em>2026年11月10日，位於新加坡海洋金融中心的數據中心公司超速國際（Megaspeed）辦公室內，其標誌出現在照片中</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/aff3/live/5a3e9360-02a0-11f2-842d-97e6dbca8917.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月28日，美國國防部長皮特·赫格塞斯表示，美軍F-35隱形戰機對古巴發動打擊後，位於哈瓦那的一座古巴海軍基地內，一個倉庫冒出滾滾濃煙。</em></p>
 
 不久後，數以千計東德居民開始湧向邊境檢查站。
 

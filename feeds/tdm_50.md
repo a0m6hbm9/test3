@@ -46,11 +46,103 @@
 
 
 ---
+### 有團體料車流感應交通燈助緩交通壓力
+
+*2026-12-29 10:43｜澳廣視 TDM（澳門廣播電視）*
+
+望德聖母灣大馬路增設掉頭車道以及可按車流自動調節的交通燈，有團體相信有助紓緩附近兩個圓形地的交通壓力。
+
+望德聖母灣大馬路平日不少重型客車行駛，車流量大之餘，主幹道車速較快。隨著近軍營路口具備車流感應控制的交通燈正式投入運作，奧林匹克游泳館圓形地亦增設掉頭車道，司機有何睇法？
+
+旅遊巴司機：“有交通燈應該好點，至少從彎位（讓先位）出來的車會較易出路口好走一點。”
+
+旅遊巴司機：“車少燈號就短一點，車多時間就長一點，至少交通壓力不會太大，其實這是進步來的。”
+
+有團體期望車流感應交通燈配合附近兩個掉頭車道，能夠紓緩望德聖母灣大馬路兩個圓形地的交通壓力。
+
+氹仔社區發展促進會副理事長余致力：“這條主幹道在繁忙時段兩邊都會多車，如果配合這個智能系統，我見到開設兩個新掉頭位，配合兩個新掉頭位，看看能否減輕頭尾，兩個圓形地的交通壓力，令到左右兩條主幹道車流量能夠暢通一點。”
+
+他又建議當局收集新交通燈的運作數據，再評估日後能否普及至其他有條件的主幹道。
+
+
+---
+### 中山大力實施融灣入圈行動
+
+*2026-12-29 10:41｜澳廣視 TDM（澳門廣播電視）*
+
+中山市第十六次黨代表大會報告提出，今後五年中山要積極參與粵港澳大灣區建設，加快建設珠江口東西兩岸融合發展戰略支點。
+
+報告指出，粵港澳大灣區建設已經進入融合發展嶄新階段，要充分發揮交通開路先鋒作用，著力構建“海陸空鐵”，全方位融合交通體系，又提到要探索跨市合作實體化運作機制，積極融入深圳都市圈。
+
+中山市第十六次黨代會代表、板芙鎮黨委副書記鎮長朱俊樸：“我們積極融入灣區，和周邊的深圳、廣州、珠海，在半導體產業、高端裝備和新材料三個主打方向，佈局了一大批的具體的措施，為企業提供優質的服務，使我們的板芙經開區在產業能級、基礎設施配套、產城融合等方面都力爭走在全市、全省前列。”
+
+中山市第十六次黨代會代表、坦洲鎮黨委副書記鎮長張才合：“我們一是做實‘東承’，加快高端顯示、低空經濟的深圳研發，在我們坦洲製造落地。第二是做優‘南聯’，我們加快同珠海、澳門的銜接。”
+
+報告提出，持續深化與港澳合作，深入實施“灣區通”工程，深化與港澳規則銜接、機制對接，借助港澳“超級聯絡人”“超級增值人”功能優勢，積極引入科創資源、產業資金，實現更多領域深度協作。
+
+
+---
+### 普京承認俄導彈因技術故障誤入芬蘭 將徹查
+
+*2026-12-29 10:33｜澳廣視 TDM（澳門廣播電視）*
+
+日本防衛大臣小泉進次郎對未有主動跟進一名自衛隊員參加私人訓練後死亡事件，表示深刻反省。
+
+小泉進次郎周一在社交平台向防衛省和自衛隊全體人員發表年終講話，並提及這宗死亡事件，承認自己應該更加主動掌握相關資訊，對此深刻反省。
+
+今年九月，日本一名陸上自衛隊員參加所謂“私人訓練”後死亡，生前懷疑遭暴力毆打。事件曝光前，小泉被指曾三次收到相關報告，內容涉及死者全身多處傷痕、警方介入調查等信息，但小泉未及時採取相應措施。
+
+日本防衛省初步報告指出，防衛省和自衛隊內部的通報機制存在問題，小泉本人也缺乏主動掌握資訊的意識。
+
+
+---
+### 望德聖母灣增掉頭道及感應燈 意見:助紓交通壓力
+
+*2026-12-29 10:32｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0c4e1c780da0d135d0ca17678144d326.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e7b22cce6ba26906382cd573b88c500a.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cfd1391e55175bd41ed82367e1876a17.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/faff9475e748ff7f2be14938167364b0.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/84ad1dd79c4a327e7e321375c64bb135.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1eea6ff7569d5ab2861d4fca905ca9ea.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4e1e8d884789bd5aaada321c5b5037e8.jpeg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 望德聖母灣大馬路近奧林匹克游泳館圓形地增設掉頭車道，近軍營路口亦增設具備車流感應控制的交通燈。
+
+近軍營路段原設有讓先路口，且有不少重型客車駛過。旅遊巴司機何先生受訪時，贊同於相關路口增設可按車流自動調節的交通燈，認為措施方便及合理，有效紓緩交通壓力，期望進一步擴展至其他車流量較大的路段。另 1名駕駛者幸先生認為，增設交通燈號方便原本讓先位置的車輛駛出路口。
+
+氹仔社區發展促進會副理事長余致力稱，本澳正積極推動智慧交通建設，望德聖母灣大馬路車流量大，增設調頭車道相信可減輕交通壓力，而車流感應控制交通燈可作為智慧交通試點，他建議當局檢視成效，逐步擴展至其他繁忙路段，進一步提升道路通行效率。 (蔡鎮涵 李芬艷)
+
+
+---
+### 人才培養考證激勵計劃即日起接受申請
+
+*2026-12-29 10:26｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/76f6505e3ea547365a1040691484ba43.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/28c48d698fb47ac53307d0f92e0af53c.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/78cb8976ee88221caf620cbfad8896e7.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 人才培養考證激勵計劃即日起至明年(2027年) 3月 31日接受申請，合資格申請人為今年期間考獲證照的澳門居民。總獎勵名額增至 1,210個，獎勵目錄包括外語能力測試、行業導向認證考試、現代金融人才專業認證及資訊技術人才專業認證，其中現代金融人才獎勵金最高升至 1萬元，資訊技術人才獎勵金最高升至 6,000元。
+
+人才發展委員會稱，經聽取業界意見，拓展本年度各計劃獎勵目錄，包括西班牙語、碳排放、健康照護、ESG投資分析、可持續投資、信息產業、網絡安全等的證照。獎勵範圍均集中在中級至高級程度，以鼓勵居民考取更高級別證照，提升專業技能。 (梁舒婷 雷翠雲)
+
+
+---
 ### 美毀伊朗布雷艇  伊朗拒無條件對話
 
 *2026-12-29 09:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8eeceac45f947e50d51635a373175184.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8eeceac45f947e50d51635a373175184.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美軍中央司令部表示已摧毀 1艘伊朗無人艇，懷疑試圖在霍爾木茲海峽布設水雷。軍方稱，伊朗革命衛隊週一 (28日) 在中部沿海投放無人艇後，被美軍精確制導彈藥擊毀；伊朗未有回應。
 
@@ -64,7 +156,7 @@
 
 *2026-12-29 09:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fca6507b54d1e18990cf644402f21568c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ca6507b54d1e18990cf644402f21568c.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美國政府將中國晶片製造商長鑫存儲剔出“中國軍事企業名單”，不再認定為涉軍企業。
 
@@ -78,7 +170,7 @@
 
 *2026-12-29 08:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F247eb857c106176465c2edc50ecc0d06.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/247eb857c106176465c2edc50ecc0d06.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 聯合國安理會今日 (29日) 稍後將召開緊急會議，討論美國軍事襲擊古巴事宜。
 
@@ -695,75 +787,3 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 除夕夜本澳各區將舉辦多項晚會及倒數活動，多處道路將實施臨時交通安排，交通事務局建議公眾盡量使用公共交通工具往返活動場地。
 
 公共巴士22條日間路線延長服務時間至元旦日凌晨1時至3時開出尾班車，部分夜間路線加密班次，25B特班車（25BS）路線除夕夜晚上9時至11時30分增開特別班次。輕軌服務時間延長至元旦日凌晨3時開出各路線尾班車，並因應情況加密班次。12月31晚上8時至元旦日凌晨時段，西灣湖廣場一帶、氹仔嘉模周邊道路及路氹連貫公路均會實施道路通行限制，區域內部分巴士站點和的士站臨時調整，途經的多條巴士路線改道行駛及調整停靠站點。金光大道倒數活動離場時段，周邊設置3條散場專車路線，各綜合旅遊休閒企業延長轄下穿梭巴士服務時間及加密班次。
-
-
----
-### 全澳醫院衛生設施出入口元旦起禁煙
-
-*2026-12-28 18:15｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F25f0131c45bd6ab047353664a40abe71.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feaa6446317f084fe858231b89f44f507.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F02e4dfd2d4bab27533577ef1a8f1f47b.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcaf8ebabc736ef876a8a45a5482e6814.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5d04acffb3989213ece3bca830e03083.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F04d6da7bc8e68d3b37f1bb129db8a397.jpg&q=65"></div>
-
-(澳門電台消息) 本澳所有醫院、衛生中心及衛生站出入口，於明年元旦 (2027年 1月1日)起設為禁煙地點。衛生局稱，相關設施出入口兩側地面已劃定白色界線和禁止吸煙圖示，門外當眼處亦已張貼法定禁煙標誌，違者可被罰款 1,500元。
-
-當局指出，山頂醫院、協和澳門醫學中心、氹仔湖畔嘉模衛生中心及新城 A區衛生站出入口早已設為禁煙地點，而科技大學校園亦屬禁煙地點，校內的科大醫院出入口則自動成為禁煙地點。(譚偉浩 李芬艷)
-
-
----
-### 外交部:美國出口管制法案損人害己不得人心
-
-*2026-12-28 17:45｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F72006c72138ae75ab50f846dc4dde1dc.jpg&q=75"></div>
-
-(澳門電台消息) 外交部發言人毛寧在例行記者會上，就美國出口管制法案提問表示，中方已多次闡明立場，也注意到各方都對有關法案表達反對和關切。有關法案嚴重背離兩國元首達成的重要共識和中美的經貿磋商安排，嚴重損害兩國關係。法案一旦落地實施，將對國際經貿秩序、全球半導體產供鏈的穩定和國際人工智能合作帶來嚴重的衝擊和影響，損人害己、不得人心。
-
-毛寧表示，再次敦促美方停止將經貿和科技問題政治化、武器化，不得推動法案落地實施，否則中方必將堅決反制。(黃彩嬋 林智文)
-
-
----
-### 除夕夜多處交管 巴士輕軌延長服務時間
-
-*2026-12-28 17:45｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F46b9416b309187c6ab8639c6710dd743.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe999872fd2a7e7293803ce71441d7e8a.jpg&q=75"></div>
-
-(澳門電台消息) 除夕夜(12月31日)各區舉辦晚會及倒數活動，兩巴、輕軌公司及休企穿梭巴延長當晚的服務時間及加密班次。其中 22條日間巴士延至元旦( 1月1日)凌晨 1時至 3時開出尾班車；25B特班車(25BS)於除夕晚上 9時至 11時 30分增開特別班次。輕軌各線延至元旦凌晨 3時開尾班車。
-
-交通事務局表示，西灣湖廣場、氹仔龍環葡韻及金光大道分別舉行除夕晚會及倒數活動，除夕晚上8時至元旦凌晨，西灣湖廣場一帶、氹仔嘉模周邊及路氹連貫公路實施道路通行限制，部分巴士和的士站點臨時調整，多條巴士線改道。金光大道活動離場設 3條散場專車路線，包括25T往亞馬喇前地、701T往橫琴澳方口岸，及主辦方免費專線往關閘或青茂。當局呼籲公眾盡量使用公交出行。(陳嘉信 黃翠婷)
-
-
----
-### 關閘及澳門機場一帶將滅蚊
-
-*2026-12-28 17:23｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1c1548ba5a5f731f47d5c64573382700.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F45fc4faa488939afa23722ceef60120f.jpg&q=75"></div>
-
-(澳門電台消息) 衛生局接獲內地通報 1宗曾訪澳的登革熱確診病例，近日將聯同相關場所管理實體，於關閘口岸及澳門機場附近一帶風險區域採取滅蚊措施，風險區域 100米半徑範圍列為滅蚊工作區域。當局提醒居民注意有關安排和共同採取預防措施，加強防範蚊媒傳染病。 (陳嘉信 李芬艷)
-
-
----
-### 黑客企圖破解網銀密碼 司警籲提高警惕
-
-*2026-12-28 17:14｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd8ae832998a1fd27a113ddbca3dc463f.jpg&q=75"></div>
-
-(澳門電台消息) 司警今日 (28日)接獲本澳個別銀行通報，偵測到黑客企圖破解個人客戶的網上銀行登入密碼，未造成實際損失。當局已促請本澳銀行業界加強客戶帳戶安全監察。
-
-司警呼籲機構及市民提高警惕，只透過銀行官方網站或手機應用程式操作網上銀行，切勿點擊短訊、電郵、社交軟件或不明連結；市民亦應設定高強度且不重複的登入及交易密碼，啟用雙重驗證和設定交易上限，切勿向他人透露密碼及一次性驗證碼。當局強調，機構及企業應持續加強網絡安全防護，及時更新修補程式漏洞；倘發現外地或陌生裝置登入、可疑轉帳或異常交易，應立即致電銀行官方熱線或司警報案熱線 993求助。 (陳嘉信 李芬艷)
