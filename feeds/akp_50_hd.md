@@ -384,7 +384,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_2.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_3.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_4.jpg&q=75"></div>
 

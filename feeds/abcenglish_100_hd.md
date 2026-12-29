@@ -1,3 +1,63 @@
+### Student prac payment increase among January 1 changes
+
+*2026-12-29 18:44｜Ewa Staszewska*
+
+A new year means a host of new laws, regulations and guidelines. Here are some of the changes coming into effect on New Year's Day.
+
+標籤：Federal Government、Government and Politics、Federal Parliament
+
+
+---
+### Donna thought she'd met her dream man. Then the violence began
+
+*2026-12-29 18:42｜Erin Parke*
+
+National data shows domestic violence spikes on the public holidays of Christmas and New Year, with survivors saying the festive season can be the scariest time of year.
+
+標籤：Domestic Violence、Police、Crime、Christmas
+
+
+---
+### Farmers saving money, time by feeding business data to AI
+
+*2026-12-29 18:31*
+
+These Tasmanian farmers are using AI as a virtual consultant to tackle paperwork, reduce costs and boost productivity.
+
+標籤：Agricultural and Farming Practice、AI
+
+
+---
+### ABC book lovers reveal the word-of-mouth hit they're reading this summer
+
+*2026-12-29 18:30｜Zan Rowe, Geraldine Doogue, Rudi Bremer, Kate Evans, and Bhakthi Puvanenthiran*
+
+Find out what bestseller caught the attention of both Zan Rowe and Geraldine Doogue and which book was the year's most undeservedly overlooked.
+
+標籤：Books、Arts, Culture and Entertainment、Authors、Fiction、Novels、Romance Books
+
+
+---
+### Quiz: Join our magical mystery tour around the world
+
+*2026-12-29 18:30*
+
+Which state is home to the Adventure World roller coaster? And which Indian city is known as the Pink City?
+
+標籤：Travel and Tourism
+
+
+---
+### Doctor Tash Tile ran 800km unsupported so communities could access laundries
+
+*2026-12-29 18:30｜Adelaide Miller*
+
+When Tash Tile started working as a doctor in Darwin, she was shocked to learn how many patients were contracting a largely preventable disease. When experts didn't have the answer, she decided to start running.
+
+標籤：Running、Donation Based Crowd Funding、Public Health
+
+
+---
 ### Russia and Ukraine to hold prisoner swap as New Year truce approaches
 
 *2026-12-29 18:24*
@@ -183,63 +243,3 @@ The Hawthorn and wider AFL community mourns Jarman Impey, a beloved player to ma
 A man in his 50s remains in a critical condition in hospital, two days after an alleged one-punch assault outside Si Paradiso along Perth's Beaufort Street entertainment strip.
 
 標籤：Assault、Crime、Accidents and Emergency Incidents
-
-
----
-### Experts say US photos of Cuba weapons looked like a 'garage experiment'
-
-*2026-12-29 04:13｜Annika Burgess*
-
-Defence experts say the Cuban drones, shown in images shared by the White House, appear rudimentary and short-range.
-
-標籤：Unrest, Conflict and War
-
-
----
-### Nathan Tinkler returns to coal industry, takes over mine with $315m debt
-
-*2026-12-29 03:58｜Alex Turner-Cohen*
-
-The former Newcastle mining magnate is back in the coal business following his shock takeover of an insolvent Hunter Valley mine.
-
-標籤：Coal、Mining and Metals Industry
-
-
----
-### ACT government makes exemption to cat containment laws
-
-*2026-12-29 03:57｜Emmy Groves*
-
-Stray cats from a Richardson street cat colony can now be desexed and returned to the site, after an exemption from ACT cat containment laws.
-
-標籤：Cats、Environmental Management
-
-
----
-### Union boss calls for Queensland Labor renewal
-
-*2026-12-29 03:49｜Alex Brewster*
-
-Queensland Council of Unions secretary Jacqueline King says Victorian Labor's November wipe-out should be a wake-up call.
-
-標籤：Political Leadership、Unions
-
-
----
-### Rising star Gibson just getting started after breakout year
-
-*2026-12-29 03:16*
-
-Australian Talia Gibson rockets to number 36 in the world by the end of 2026 and the young gun is just getting started.
-
-標籤：Tennis、Sport
-
-
----
-### Dolphin safety blitz extended as 'concerning' behaviour persists on SA waters
-
-*2026-12-29 02:58｜Olivia Mason*
-
-An alarming number of boaties are failing to comply with marine safety rules within the Adelaide Dolphin Sanctuary, prompting South Australian authorities to extend its dolphin safety blitz.
-
-標籤：Marine Parks、Safety Education、Rivers、Oceans

@@ -184,7 +184,7 @@
 
 特朗普說：「一個敵對政權竟然在距離美國領土僅咫尺之遙、可以立即發動打擊的範圍內研發和部署這些武器，這是完全不能容忍的。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F14f8%2Flive%2F27d23180-038f-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>貝安德在英格蘭白金漢郡米爾頓凱恩斯市視察一所養老院時發言（18/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21ff%2Flive%2F426e3750-02cc-11f2-abcf-c1c05d62fe1b.jpg.webp&q=75"></div><p align="center"><em>古巴軍方人員在哈瓦那遭受美軍空襲的海軍船塢外踱步（28/12/2026）</em></p>
 
 然而，一些專家質疑特朗普政府聲稱這些武器「先進」並對美國構成危險的說法。
 

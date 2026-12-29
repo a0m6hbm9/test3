@@ -78,7 +78,7 @@
 
 調查亦有就諮詢期時間收集意見，達 96.6% 人認為諮詢期不足夠，當中認為「十分不足夠」有達 76.1%。當中九成六受訪者認為，當局需要舉行公開諮詢會，讓同工和公眾當面追問，註冊局亦有機會公開回應質疑。由於目前諮詢只限實名遞交意見，92.5% 人則認為網上應設不記名選項。諮詢過程要公開，參與者亦應有權選擇不具名回應。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228162131im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/0N5A1449.jpeg?w=800&quality=45"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228162131im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/0N5A1449.jpeg?w=800&quality=40"></div>
 
 「無咗 social 就無得 work」
 

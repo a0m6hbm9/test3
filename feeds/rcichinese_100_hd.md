@@ -542,7 +542,7 @@
 
 *2024-12-27 18:29*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/fete-canada-vancouver-24295.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>身著愛國海盜裝扮的男子舉著加拿大國旗，一手喝著摩森加拿大</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Ffete-canada-vancouver-24295.JPG&q=75"></div><p align="center"><em>身著愛國海盜裝扮的男子舉著加拿大國旗，一手喝著摩森加拿大</em></p>
 
 2026年加拿大大事回顧 照片：La Presse canadienne / Darryl Duck
 
@@ -3144,7 +3144,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Faltannar-reincarnation-jebtsundamba-khutuktu-bogd-gegeen-mongolia-buddhism-tibetan-dalai-lama.jpg&q=75"></div><p align="center"><em>A·阿爾坦納爾（A. Altannar)。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/altannar-reincarnation-jebtsundamba-khutuktu-bogd-gegeen-mongolia-buddhism-tibetan-dalai-lama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A·阿爾坦納爾（A. Altannar)。</em></p>
 
 
 ---

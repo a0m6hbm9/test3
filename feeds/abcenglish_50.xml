@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-29T18:24:11+00:00</updated>
+  <updated>2026-12-29T18:44:58+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,97 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/2027-new-laws-regulations-changes-come-into-effect/107529830</id>
+    <title>Student prac payment increase among January 1 changes</title>
+    <updated>2026-12-29T18:44:58+00:00</updated>
+    <author>
+      <name>Ewa Staszewska</name>
+    </author>
+    <content type="html"><![CDATA[<p>A new year means a host of new laws, regulations and guidelines. Here are some of the changes coming into effect on New Year's Day.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/2027-new-laws-regulations-changes-come-into-effect/107529830"/>
+    <summary>A new year means a host of new laws, regulations and guidelines. Here are some of the changes coming into effect on New Year's Day.</summary>
+    <category term="Federal Government"/>
+    <category term="Government and Politics"/>
+    <category term="Federal Parliament"/>
+    <published>2026-12-29T18:44:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/christmas-and-new-year-domestic-violence/107501408</id>
+    <title>Donna thought she'd met her dream man. Then the violence began</title>
+    <updated>2026-12-29T18:42:40+00:00</updated>
+    <author>
+      <name>Erin Parke</name>
+    </author>
+    <content type="html"><![CDATA[<p>National data shows domestic violence spikes on the public holidays of Christmas and New Year, with survivors saying the festive season can be the scariest time of year.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/christmas-and-new-year-domestic-violence/107501408"/>
+    <summary>National data shows domestic violence spikes on the public holidays of Christmas and New Year, with survivors saying the festive season can be the scariest time of year.</summary>
+    <category term="Domestic Violence"/>
+    <category term="Police"/>
+    <category term="Crime"/>
+    <category term="Christmas"/>
+    <published>2026-12-29T18:42:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/tasmanian-farmers-using-ai-to-save-money-time/107543648</id>
+    <title>Farmers saving money, time by feeding business data to AI</title>
+    <updated>2026-12-29T18:31:56+00:00</updated>
+    <content type="html"><![CDATA[<p>These Tasmanian farmers are using AI as a virtual consultant to tackle paperwork, reduce costs and boost productivity.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/tasmanian-farmers-using-ai-to-save-money-time/107543648"/>
+    <summary>These Tasmanian farmers are using AI as a virtual consultant to tackle paperwork, reduce costs and boost productivity.</summary>
+    <category term="Agricultural and Farming Practice"/>
+    <category term="AI"/>
+    <published>2026-12-29T18:31:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/books-to-read-this-summer-zan-rowe-geraldine-doogue/107523532</id>
+    <title>ABC book lovers reveal the word-of-mouth hit they're reading this summer</title>
+    <updated>2026-12-29T18:30:00+00:00</updated>
+    <author>
+      <name>Zan Rowe, Geraldine Doogue, Rudi Bremer, Kate Evans, and Bhakthi Puvanenthiran</name>
+    </author>
+    <content type="html"><![CDATA[<p>Find out what bestseller caught the attention of both Zan Rowe and Geraldine Doogue and which book was the year's most undeservedly overlooked.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/books-to-read-this-summer-zan-rowe-geraldine-doogue/107523532"/>
+    <summary>Find out what bestseller caught the attention of both Zan Rowe and Geraldine Doogue and which book was the year's most undeservedly overlooked.</summary>
+    <category term="Books"/>
+    <category term="Arts, Culture and Entertainment"/>
+    <category term="Authors"/>
+    <category term="Fiction"/>
+    <category term="Novels"/>
+    <category term="Romance Books"/>
+    <published>2026-12-29T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/travel-quiz-december-30/107540406</id>
+    <title>Quiz: Join our magical mystery tour around the world</title>
+    <updated>2026-12-29T18:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Which state is home to the Adventure World roller coaster? And which Indian city is known as the Pink City?
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/travel-quiz-december-30/107540406"/>
+    <summary>Which state is home to the Adventure World roller coaster? And which Indian city is known as the Pink City?</summary>
+    <category term="Travel and Tourism"/>
+    <published>2026-12-29T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/tash-tile-running-800km-to-raise-funds-for-preventable-disease/107480694</id>
+    <title>Doctor Tash Tile ran 800km unsupported so communities could access laundries</title>
+    <updated>2026-12-29T18:30:00+00:00</updated>
+    <author>
+      <name>Adelaide Miller</name>
+    </author>
+    <content type="html"><![CDATA[<p>When Tash Tile started working as a doctor in Darwin, she was shocked to learn how many patients were contracting a largely preventable disease. When experts didn't have the answer, she decided to start running.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/tash-tile-running-800km-to-raise-funds-for-preventable-disease/107480694"/>
+    <summary>When Tash Tile started working as a doctor in Darwin, she was shocked to learn how many patients were contracting a largely preventable disease. When experts didn't have the answer, she decided to start running.</summary>
+    <category term="Running"/>
+    <category term="Donation Based Crowd Funding"/>
+    <category term="Public Health"/>
+    <published>2026-12-29T18:30:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344</id>
     <title>Russia and Ukraine to hold prisoner swap as New Year truce approaches</title>
@@ -280,93 +371,5 @@
     <category term="Crime"/>
     <category term="Accidents and Emergency Incidents"/>
     <published>2026-12-29T04:17:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/did-cubas-weapons-pose-threat-to-us-drone-missile-capabilities/107542212</id>
-    <title>Experts say US photos of Cuba weapons looked like a 'garage experiment'</title>
-    <updated>2026-12-29T04:13:27+00:00</updated>
-    <author>
-      <name>Annika Burgess</name>
-    </author>
-    <content type="html"><![CDATA[<p>Defence experts say the Cuban drones, shown in images shared by the White House, appear rudimentary and short-range.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/did-cubas-weapons-pose-threat-to-us-drone-missile-capabilities/107542212"/>
-    <summary>Defence experts say the Cuban drones, shown in images shared by the White House, appear rudimentary and short-range.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <published>2026-12-29T04:13:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/tinkler-buys-debt-of-dartbrook-coal-mine-locals-concerned/106408356</id>
-    <title>Nathan Tinkler returns to coal industry, takes over mine with $315m debt</title>
-    <updated>2026-12-29T03:58:43+00:00</updated>
-    <author>
-      <name>Alex Turner-Cohen</name>
-    </author>
-    <content type="html"><![CDATA[<p>The former Newcastle mining magnate is back in the coal business following his shock takeover of an insolvent Hunter Valley mine.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/tinkler-buys-debt-of-dartbrook-coal-mine-locals-concerned/106408356"/>
-    <summary>The former Newcastle mining magnate is back in the coal business following his shock takeover of an insolvent Hunter Valley mine.</summary>
-    <category term="Coal"/>
-    <category term="Mining and Metals Industry"/>
-    <published>2026-12-29T03:58:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/canberra-street-cat-colony-granted-exemption/107520010</id>
-    <title>ACT government makes exemption to cat containment laws</title>
-    <updated>2026-12-29T03:57:02+00:00</updated>
-    <author>
-      <name>Emmy Groves</name>
-    </author>
-    <content type="html"><![CDATA[<p>Stray cats from a Richardson street cat colony can now be desexed and returned to the site, after an exemption from ACT cat containment laws.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/canberra-street-cat-colony-granted-exemption/107520010"/>
-    <summary>Stray cats from a Richardson street cat colony can now be desexed and returned to the site, after an exemption from ACT cat containment laws.</summary>
-    <category term="Cats"/>
-    <category term="Environmental Management"/>
-    <published>2026-12-29T03:57:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/union-boss-calls-for-labor-opposition-renewal/107542828</id>
-    <title>Union boss calls for Queensland Labor renewal</title>
-    <updated>2026-12-29T03:49:44+00:00</updated>
-    <author>
-      <name>Alex Brewster</name>
-    </author>
-    <content type="html"><![CDATA[<p>Queensland Council of Unions secretary Jacqueline King says Victorian Labor's November wipe-out should be a wake-up call.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/union-boss-calls-for-labor-opposition-renewal/107542828"/>
-    <summary>Queensland Council of Unions secretary Jacqueline King says Victorian Labor's November wipe-out should be a wake-up call.</summary>
-    <category term="Political Leadership"/>
-    <category term="Unions"/>
-    <published>2026-12-29T03:49:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/tahlia-gibson-tennis-ranking-rises-australias-womens-number-one/107542950</id>
-    <title>Rising star Gibson just getting started after breakout year</title>
-    <updated>2026-12-29T03:16:09+00:00</updated>
-    <content type="html"><![CDATA[<p>Australian Talia Gibson rockets to number 36 in the world by the end of 2026 and the young gun is just getting started.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/tahlia-gibson-tennis-ranking-rises-australias-womens-number-one/107542950"/>
-    <summary>Australian Talia Gibson rockets to number 36 in the world by the end of 2026 and the young gun is just getting started.</summary>
-    <category term="Tennis"/>
-    <category term="Sport"/>
-    <published>2026-12-29T03:16:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/dolphin-safety-blitz-extended-sa-waters/107542804</id>
-    <title>Dolphin safety blitz extended as 'concerning' behaviour persists on SA waters</title>
-    <updated>2026-12-29T02:58:51+00:00</updated>
-    <author>
-      <name>Olivia Mason</name>
-    </author>
-    <content type="html"><![CDATA[<p>An alarming number of boaties are failing to comply with marine safety rules within the Adelaide Dolphin Sanctuary, prompting South Australian authorities to extend its dolphin safety blitz.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/dolphin-safety-blitz-extended-sa-waters/107542804"/>
-    <summary>An alarming number of boaties are failing to comply with marine safety rules within the Adelaide Dolphin Sanctuary, prompting South Australian authorities to extend its dolphin safety blitz.</summary>
-    <category term="Marine Parks"/>
-    <category term="Safety Education"/>
-    <category term="Rivers"/>
-    <category term="Oceans"/>
-    <published>2026-12-29T02:58:51+00:00</published>
   </entry>
 </feed>

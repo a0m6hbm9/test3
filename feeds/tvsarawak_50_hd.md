@@ -178,6 +178,32 @@ Susulan keputusan itu, Ahmad Zahid turut mengumumkan bahawa semua Menteri dan Ti
 
 
 ---
+### Rombakan Kabinet: Fadillah kekal TPM tunggal
+
+*2026-12-29 03:18｜更新：2026-12-29 04:34｜Azib Zikry Abdul Halim*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2FWatermark-2026-07-06T111204.481.jpg&q=75"></div>
+
+IPOH, 29 Dis: Datuk Amar Fadillah Yusof kekal sebagai satu-satunya Timbalan Perdana Menteri selepas Perdana Menteri, Datuk Seri Anwar Ibrahim mengumumkan rombakan kecil Kabinet hari ini.
+
+Anwar berkata cadangan untuk tidak lagi mempunyai dua Timbalan Perdana Menteri itu dibuat selepas mengambil kira keadaan politik semasa serta keperluan mengelakkan ketegangan berpanjangan.
+
+“Saya telah persembahkan kepada Tuanku semalam, sekarang hanya ada satu Timbalan Perdana Menteri iaitu Datuk Amar Fadillah Yusof. Tuanku perkenan pandangan saya bahawa tidak perlu lagi dua Timbalan Perdana Menteri,” katanya pada sidang media berhubung rombakan Kabinet di Jabatan Pendidikan Negeri Perak, hari ini.
+
+Sementara itu, mengulas kedudukan Datuk Seri Ahmad Zahid Hamidi, Anwar berkata, Presiden UMNO itu tidak lagi memegang jawatan Timbalan Perdana Menteri, sebaliknya dipelawa menyertai semula Kabinet sebagai Menteri di Jabatan Perdana Menteri.
+
+Anwar berkata, tawaran itu dibuat bagi meredakan ketegangan politik serta mengekalkan hubungan baik antara parti dalam Kerajaan Perpaduan.
+
+“Jika bersetuju, beliau terpaksa mengangkat sumpah baharu kerana beliau sudah meletakkan jawatan (Timbalan Perdana Menteri) dan peletakan jawatan itu diterima.
+
+“Ini diterima sejak dua minggu yang lalu, yang sudah saya persembahkan kepada Tuanku Yang di-Pertuan Agong, Sultan Ibraim. Jadi, jika beliau (Ahmad Zahid) bersetuju, beliau hanya akan menjadi Menteri di JPM dengan tugas-tugas khas yang akan ditentukan oleh Perdana Menteri,” katanya.
+
+Mengulas lanjut, Anwar berkata, walaupun kerajaan mempunyai sokongan mencukupi di Parlimen, beliau tetap mengutamakan keharmonian dan persefahaman antara parti yang membentuk kerajaan.
+
+“Kita mahu keadaan tenang dan nampak ada persefahaman memulihkan keadaan begitu kukuh,” katanya. – TVS
+
+
+---
 ### Serangan AS tidak lunturkan keazaman rakyat Cuba pertahankan tanah air - Presiden Cuba
 
 *2026-12-28 23:39｜Bernama*
@@ -227,32 +253,6 @@ Menurut kenyataan JPJ Sarawak, hasil pemeriksaan mendapati beberapa kesalahan di
 “Semua kesalahan yang dikesan telah diambil tindakan sewajarnya mengikut peruntukan undang-undang dan peraturan yang sedang berkuat kuasa,” menurut kenyataan itu.
 
 JPJ Sarawak akan meneruskan rondaan, pemantauan dan aktiviti penguatkuasaan sepanjang Ops Krismas 2026 bagi memastikan pengguna jalan raya sentiasa mematuhi peraturan serta mengutamakan keselamatan ketika memandu.-TVS
-
-
----
-### Rombakan Kabinet: Fadillah kekal TPM tunggal
-
-*2026-12-29 03:18｜更新：2026-12-29 04:34｜Azib Zikry Abdul Halim*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2FWatermark-2026-07-06T111204.481.jpg&q=75"></div>
-
-IPOH, 29 Dis: Datuk Amar Fadillah Yusof kekal sebagai satu-satunya Timbalan Perdana Menteri selepas Perdana Menteri, Datuk Seri Anwar Ibrahim mengumumkan rombakan kecil Kabinet hari ini.
-
-Anwar berkata cadangan untuk tidak lagi mempunyai dua Timbalan Perdana Menteri itu dibuat selepas mengambil kira keadaan politik semasa serta keperluan mengelakkan ketegangan berpanjangan.
-
-“Saya telah persembahkan kepada Tuanku semalam, sekarang hanya ada satu Timbalan Perdana Menteri iaitu Datuk Amar Fadillah Yusof. Tuanku perkenan pandangan saya bahawa tidak perlu lagi dua Timbalan Perdana Menteri,” katanya pada sidang media berhubung rombakan Kabinet di Jabatan Pendidikan Negeri Perak, hari ini.
-
-Sementara itu, mengulas kedudukan Datuk Seri Ahmad Zahid Hamidi, Anwar berkata, Presiden UMNO itu tidak lagi memegang jawatan Timbalan Perdana Menteri, sebaliknya dipelawa menyertai semula Kabinet sebagai Menteri di Jabatan Perdana Menteri.
-
-Anwar berkata, tawaran itu dibuat bagi meredakan ketegangan politik serta mengekalkan hubungan baik antara parti dalam Kerajaan Perpaduan.
-
-“Jika bersetuju, beliau terpaksa mengangkat sumpah baharu kerana beliau sudah meletakkan jawatan (Timbalan Perdana Menteri) dan peletakan jawatan itu diterima.
-
-“Ini diterima sejak dua minggu yang lalu, yang sudah saya persembahkan kepada Tuanku Yang di-Pertuan Agong, Sultan Ibraim. Jadi, jika beliau (Ahmad Zahid) bersetuju, beliau hanya akan menjadi Menteri di JPM dengan tugas-tugas khas yang akan ditentukan oleh Perdana Menteri,” katanya.
-
-Mengulas lanjut, Anwar berkata, walaupun kerajaan mempunyai sokongan mencukupi di Parlimen, beliau tetap mengutamakan keharmonian dan persefahaman antara parti yang membentuk kerajaan.
-
-“Kita mahu keadaan tenang dan nampak ada persefahaman memulihkan keadaan begitu kukuh,” katanya. – TVS
 
 
 ---
