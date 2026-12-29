@@ -1,3 +1,53 @@
+### Scuttled ship showing signs of life months after sinking off SA coast
+
+*2026-12-29 19:11｜Sarah Maunder*
+
+Three months after a long-serving dredging ship was sunk off the Adelaide coastline to create an artificial reef, recreational divers say the wreck is teeming with new life.
+
+標籤：Algal Blooms、Diving、Environmental Management、Oceans
+
+
+---
+### Mine worker says safety warnings ignored before deadly explosion
+
+*2026-12-29 18:55｜Rachel Clayton*
+
+A mine operator repeatedly ignored warnings about hazardous conditions before a deadly explosion, workers say.
+
+標籤：Mining Accidents and Incidents、Disasters and Hazards
+
+
+---
+### How a campaign for US action against Cuba was built in 12 months
+
+*2026-12-29 18:51｜Lachlan Bennett and Lucia Stein*
+
+The US's military action against Cuba, its most significant in decades, began in January, with an attack on an entirely different country.
+
+標籤：Unrest, Conflict and War、World Politics
+
+
+---
+### How to save on your insurance in 2027
+
+*2026-12-29 18:49｜Jessica Irvine*
+
+Annual insurance premiums have skyrocketed 55 per cent since the onset of COVID, making them one of the fastest-rising household expenses.
+
+標籤：Cost of Living、Personal Finance、New Year
+
+
+---
+### Was 2026 the year the energy transition went mainstream?
+
+*2026-12-29 18:47*
+
+Glaciers collapsed, fuel prices surged and the world was set to overshoot 1.5 degrees of warming. But as the use of EVs and batteries surged, the energy transition went mainstream in 2026.
+
+標籤：Global Warming、Extreme Weather Events、Electric Vehicles
+
+
+---
 ### Student prac payment increase among January 1 changes
 
 *2026-12-29 18:44｜Ewa Staszewska*
@@ -193,53 +243,3 @@ Down in the series and on the ropes in the match, Australia showed real fighting
 A jet ski operator has been arrested and charged with causing harm by dangerous driving after allegedly crashing into a boat on Monday night and injuring two people at Murray Bridge.
 
 標籤：Marine Incidents
-
-
----
-### Families left in lurch after suspicious fire destroys childcare centre
-
-*2026-12-29 05:37｜Madeleine Rojahn*
-
-Three days after a fire tore through a loved childcare centre in Canberra, families and staff left "scrambling" have shared their grief and uncertainty over the future.
-
-標籤：Child Care、Fires
-
-
----
-### AFL tributes flow for 'most loved' Hawks player Jarman Impey
-
-*2026-12-29 05:33｜Melissa Brown*
-
-The Hawthorn player is being remembered as an inspirational friend and a talented footballer after his death in a boating accident on the Murray River.
-
-標籤：AFL
-
-
----
-### Firebugs could be forced to pay cost of firefighting efforts
-
-*2026-12-29 05:27｜Lucy MacDonald*
-
-People who deliberately light fires could be forced to repay the cost of fighting them, the Tasmanian Fire Service has warned.
-
-標籤：Bushfires、Arson、Public Emergencies
-
-
----
-### 'Loved by everyone': Jarman Impey to be remembered as one of the best
-
-*2026-12-29 04:38｜Marnie Vinall*
-
-The Hawthorn and wider AFL community mourns Jarman Impey, a beloved player to many who will be remembered as a great human.
-
-標籤：Sport、AFL
-
-
----
-### Man in coma after alleged one-punch assault by former West Coast Eagle
-
-*2026-12-29 04:17*
-
-A man in his 50s remains in a critical condition in hospital, two days after an alleged one-punch assault outside Si Paradiso along Perth's Beaufort Street entertainment strip.
-
-標籤：Assault、Crime、Accidents and Emergency Incidents

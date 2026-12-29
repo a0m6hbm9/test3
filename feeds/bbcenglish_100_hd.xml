@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T18:33:55+00:00</updated>
+  <updated>2026-12-29T19:13:29+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -141,14 +141,14 @@
     <published>2026-12-29T15:03:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c6n88rgk1e30o</id>
-    <title>Bombs and severed ties: What's next after US strikes on Cuba?</title>
-    <updated>2026-12-29T01:01:47+00:00</updated>
-    <content type="html"><![CDATA[<p>The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.
+    <id>https://www.bbc.co.uk/news/articles/c6p99y8k31xgo</id>
+    <title>Why US strike on Cuba won't play out like its attack on Venezuela</title>
+    <updated>2026-12-29T18:35:25+00:00</updated>
+    <content type="html"><![CDATA[<p>The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c6n88rgk1e30o"/>
-    <summary>The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.</summary>
-    <published>2026-12-29T01:01:47+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6p99y8k31xgo"/>
+    <summary>The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.</summary>
+    <published>2026-12-29T18:35:25+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o</id>
@@ -331,6 +331,16 @@
     <published>2026-12-23T00:52:55+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo</id>
+    <title>Fleming is a coach, not a magician - he needs time to fix England's top seven</title>
+    <updated>2026-12-29T19:13:29+00:00</updated>
+    <content type="html"><![CDATA[<p>There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo"/>
+    <summary>There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.</summary>
+    <published>2026-12-29T19:13:29+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo</id>
     <title>Bunting sends Barney packing as Chisnall wins again</title>
     <updated>2026-12-29T17:03:54+00:00</updated>
@@ -349,15 +359,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o"/>
     <summary>Former Manchester United midfielder Paul Pogba urges ex-players to stop "killing" the current squad in the media amid the club's struggles this season.</summary>
     <published>2026-12-29T11:39:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o</id>
-    <title>'Mistake to stay quiet' - Fofana apologises to Chelsea fans</title>
-    <updated>2026-12-29T14:17:07+00:00</updated>
-    <content type="html"><![CDATA[<p>Chelsea defender Wesley Fofana apologises to fans, saying it was a "mistake to stay quiet" following a controversial interview with a YouTuber last month.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o"/>
-    <summary>Chelsea defender Wesley Fofana apologises to fans, saying it was a "mistake to stay quiet" following a controversial interview with a YouTuber last month.</summary>
-    <published>2026-12-29T14:17:07+00:00</published>
   </entry>
 </feed>

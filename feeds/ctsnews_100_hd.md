@@ -88,6 +88,14 @@
 
 以目前來說，跨年封路就會是市府評估人潮車流的壓力測試，等到具體的數據出爐後，交通局公園處等單位就會共同研議，再拍板最終動工日期，封路，畢竟縫合的是信義區黃金地段，牽動周遭未來交通狀況，每一步決策不可不慎。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/MVpXmIqzGaU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/BIoO79uZ_zA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tbtNWUK_uyo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xQalyBEdUIc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611243104597.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610273094360.jpg&q=75"></div>
@@ -203,10 +211,6 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 警消獲報趕抵時，詹姓外送員已失去呼吸心跳，緊急送往搶救仍不幸宣告不治。另名陳姓女路人則是頭部受傷、意識不清，經送醫治療後暫無生命危險。而這起事故也造成路邊多台汽機車毀損，警方陸續接獲報案，共計19車（3自小客、14普重機、1微型二輪車、1自行車）都遭波及。
 
 肇事的陳姓婦人向警方供稱，是因車輛機械故障才會釀禍，不過警方初步調查懷疑，駕駛可能是因倒車時不慎擦撞後方車輛，一時緊張誤踩油門，才釀成憾事。詳細肇事原因、責任歸屬，仍待進一步調查釐清。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/BIoO79uZ_zA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xQalyBEdUIc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611103099300.jpg&q=75"></div>
 
@@ -427,8 +431,6 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 南美洲總主持妙佑法師說：「我們來自巴西，這是我們第三次參加神明聯誼會，從2017年，我們帶了巴西國家聖母院的黑聖母來參加，第二次，我們帶了耶穌像來參加，第三次，我們帶聖方濟各，以及聖母瑪利亞。」
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xQalyBEdUIc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116886.jpg&q=75"></div>
 

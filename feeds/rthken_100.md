@@ -888,45 +888,15 @@ The government will adopt a bottom-line mindset in the coming year to manage ris
 ---
 ### Industrial firm profits up 14.8pc in first 11 months
 
-*2026-12-27*
+*2026-12-27 11:32｜Tony Sabine*
 
-* Apps
-
-A A A
-
-Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
-
-Search
-
-Can search within past 12 months
-
-Share this story
-
-* The high-tech sector has helped the country keep on track to meet its growth targets for 2026. File photo: Reuters
+Profits of China's major industrial firms increased 14.8 percent year on year during the first 11 months of 2026, d...
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882974_1_20261227113202.jpg&q=75"></div>
 
-Profits of China's major industrial firms increased 14.8 percent year on year during the first 11 months of 2026, data from the National Bureau of Statistics showed on Sunday.
+The high-tech sector has helped the country keep on track to meet its growth targets for 2026. File photo: Reuters
 
-"Rapid advances in AI have continued to unlock demand in areas including computing chips, smart terminals, automated manufacturing and basic materials, driving up rapid profit growth in the electronics industry," said Yu Weining, chief statistician of the industrial department of the statistics bureau.
-
-Profits at makers of computers, communication equipment and other electronics jumped 103.1 percent in January-November, making it the strongest-performing sector, as Beijing doubled down on advanced manufacturing as a core economic and security pillar.
-
-By contrast, profits in traditional industries such as furniture manufacturing plunged 41.7 percent for the 11 months, according to a breakdown of the bureau's data.
-
-Profits at automakers fell 28.5 percent for the period amid weakening demand at home.
-
-Export-driven industries, resilient so far, could face new challenges next year.
-
-China has confirmed a six-month extension of its trade truce with the United States, but persistent tensions over AI chips cloud the trade outlook.
-
-US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's access to advanced American AI chips.
-
-Strong exports have helped keep the world's second-largest economy on track to meet its 2026 growth target of between 4.5 and five percent for the entire year.
-
-At a key economic policy conference this month, policymakers pledged to promote "more balanced trade" and address weakness in domestic demand, the job market and the property sector.
-
-Industrial profit data cover firms with annual revenue of at least 20 million yuan from their main operations. (Xinhua/Reuters)
+Profits of China's major industrial firms increased 14.8 percent year on year during the first 11 months of 2026, data from the National Bureau of Statistics showed on Sunday. "Rapid advances in AI have continued to unlock demand in areas including computing chips, smart terminals, automated manufacturing and basic materials, driving up rapid profit growth in the electronics industry," said Yu Weining, chief statistician of the industrial department of the statistics bureau. Profits at makers of computers, communication equipment and other electronics jumped 103.1 percent in January-November, making it the strongest-performing sector, as Beijing doubled down on advanced manufacturing as a core economic and security pillar. By contrast, profits in traditional industries such as furniture manufacturing plunged 41.7 percent for the 11 months, according to a breakdown of the bureau's data. Profits at automakers fell 28.5 percent for the period amid weakening demand at home. Export-driven industries, resilient so far, could face new challenges next year. China has confirmed a six-month extension of its trade truce with the United States, but persistent tensions over AI chips cloud the trade outlook. US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's access to advanced American AI chips. Strong exports have helped keep the world's second-largest economy on track to meet its 2026 growth target of between 4.5 and five percent for the entire year. At a key economic policy conference this month, policymakers pledged to promote "more balanced trade" and address weakness in domestic demand, the job market and the property sector. Industrial profit data cover firms with annual revenue of at least 20 million yuan from their main operations. (Xinhua/Reuters)
 
 
 ---

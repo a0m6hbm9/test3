@@ -178,6 +178,32 @@ Susulan keputusan itu, Ahmad Zahid turut mengumumkan bahawa semua Menteri dan Ti
 
 
 ---
+### Tiada pemilik berdaftar tampil tuntut kereta disita – JPJ Sarawak
+
+*2026-12-29 10:37｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-5.36.06-PM.jpeg&q=75"></div>
+
+KUCHING, 29 Dis: Jabatan Pengangkutan Jalan (JPJ) Sarawak menjelaskan tiada pemilik berdaftar tampil menuntut sebuah kereta yang disita, susulan isu berhubung kenderaan berkenaan yang tular di media sosial baru-baru ini.
+
+JPJ Sarawak dalam kenyataan hari ini memaklumkan, berdasarkan semakan rekod jabatan, surat pemakluman berkaitan proses lelongan kenderaan akan dihantar kepada pemilik berdaftar menggunakan alamat kediaman yang direkodkan dalam sistem JPJ.
+
+“Sehubungan itu, tuntutan terhadap kenderaan yang disita hanya boleh dibuat oleh pemilik berdaftar atau waris yang sah, tertakluk kepada prosedur serta dokumen sokongan yang ditetapkan.
+
+“JPJ Sarawak turut menegaskan bahawa tindakan pengurusan kenderaan sita dilaksanakan mengikut peruntukan undang-undang dan prosedur yang berkuat kuasa serta menafikan dakwaan berlaku ketidakpatuhan prosedur dalam menangani perkara berkenaan,” demikian menurut kenyataan itu.
+
+Dalam pada itu, JPJ Sarawak mengingatkan pemilik kenderaan berdaftar dan pemegang lesen memandu supaya memastikan maklumat peribadi serta alamat kediaman dalam rekod jabatan sentiasa tepat dan terkini.
+
+Ia selaras dengan Subseksyen 58A(1) Akta Pengangkutan Jalan 1987 (Akta 333) yang mewajibkan pemilik berdaftar kenderaan atau pemegang lesen memandu memaklumkan kepada JPJ mengenai sebarang pertukaran alamat kediaman dalam tempoh dua bulan.
+
+Kegagalan memaklumkan pertukaran alamat, termasuk memberikan alamat tidak lengkap atau palsu, merupakan satu kesalahan di bawah peruntukan berkenaan.
+
+Pengemaskinian maklumat dan alamat kediaman boleh dilakukan secara percuma di mana-mana pejabat JPJ atau Pusat Transformasi Bandar (UTC) di seluruh Sarawak bagi memastikan segala surat-menyurat dan notis rasmi dapat disampaikan kepada pemilik berdaftar.
+
+JPJ Sarawak turut menasihatkan orang ramai supaya tidak membuat spekulasi atau menyebarkan maklumat yang belum disahkan berhubung isu berkenaan, sebaliknya mendapatkan penjelasan menerusi saluran rasmi jabatan.
+
+
+---
 ### Rombakan Kabinet: Fadillah kekal TPM tunggal
 
 *2026-12-29 03:18｜更新：2026-12-29 04:34｜Azib Zikry Abdul Halim*
@@ -201,38 +227,6 @@ Anwar berkata, tawaran itu dibuat bagi meredakan ketegangan politik serta mengek
 Mengulas lanjut, Anwar berkata, walaupun kerajaan mempunyai sokongan mencukupi di Parlimen, beliau tetap mengutamakan keharmonian dan persefahaman antara parti yang membentuk kerajaan.
 
 “Kita mahu keadaan tenang dan nampak ada persefahaman memulihkan keadaan begitu kukuh,” katanya. – TVS
-
-
----
-### Serangan AS tidak lunturkan keazaman rakyat Cuba pertahankan tanah air - Presiden Cuba
-
-*2026-12-28 23:39｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FAFP__20261228__E3JU9G2__v1__MidRes__CubaUsConflictAttackProtest.jpg&q=75"></div>
-
-HAVANA, 29 Dis: Presiden Cuba Miguel Diaz-Canel berkata pada Isnin serangan Amerika Syarikat (AS) tidak akan sekali-kali melemahkan keazaman rakyat Cuba untuk mempertahankan tanah air mereka, lapor Xinhua.
-
-Dalam satu hantaran di platform X, Diaz-Canel berkata pesawat tentera AS menyerang sebuah kemudahan milik rangkaian perniagaan Angkatan Tentera Revolusi Cuba, menyebabkan seorang individu cedera dan merosakkan infrastrukturnya.
-
-Beliau menegaskan bahawa pencerobohan itu, yang menambah penderitaan keluarga di Cuba akibat sekatan bahan api dan hukuman kolektif, tidak akan sekali-kali menggugat keazaman rakyat negara itu untuk mempertahankan tanah air, revolusi dan sosialisme.
-
-“Ini merupakan serangan terhad tetapi sama sekali tidak mempunyai justifikasi. Alasan yang digunakan oleh Kerajaan AS adalah fitnah dan sama sekali tidak benar,” kata Diaz-Canel.
-
-Beliau menegaskan bahawa Cuba tidak pernah memperoleh atau membangunkan senjata ofensif untuk menyerang wilayah AS dan tidak akan berbuat demikian pada masa hadapan.
-
-“Namun, Cuba tidak akan melepaskan hak kedaulatannya untuk mempertahankan diri serta mengambil segala langkah yang sah bagi tujuan itu,” kata presiden berkenaan.
-
-Diaz-Canel turut memberi amaran kepada rakyat Amerika bahawa kerajaan mereka cuba “mengheret mereka ke dalam satu lagi peperangan yang akan mengakibatkan kehilangan nyawa yang besar”.
-
-“Cuba ialah sebuah negara yang cintakan keamanan dan akan melakukan segala yang termampu untuk mengelakkan peningkatan konflik ketenteraan,” katanya.
-
-Beliau turut menggesa Pertubuhan Bangsa-Bangsa Bersatu (PBB) melaksanakan tanggungjawabnya dalam mengekalkan keamanan dan keselamatan antarabangsa, selain menyeru masyarakat antarabangsa agar tampil mempertahankan Cuba.
-
-Menurut Diaz-Canel, Majlis Pertahanan Negara sedang mengambil langkah yang diperlukan manakala majlis pertahanan di peringkat wilayah, perbandaran dan tempatan terus diaktifkan.
-
-Beliau menggesa rakyat Cuba agar kekal tenang, tabah dan berwaspada serta mematuhi arahan Majlis Pertahanan Negara.
-
-Terdahulu pada Isnin, Presiden AS Donald Trump mengumumkan bahawa Amerika Syarikat melancarkan serangan ketenteraan terhadap Cuba, sambil mendakwa semua senjata ofensif di negara kepulauan Caribbean itu dimusnahkan.-TVS
 
 
 ---

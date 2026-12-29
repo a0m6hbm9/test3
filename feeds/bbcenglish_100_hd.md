@@ -102,11 +102,11 @@ While some Americans have welcomed the military action, others worry about the p
 
 
 ---
-### Bombs and severed ties: What's next after US strikes on Cuba?
+### Why US strike on Cuba won't play out like its attack on Venezuela
 
-*2026-12-29 01:01*
+*2026-12-29 18:35*
 
-The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.
+The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.
 
 
 ---
@@ -254,6 +254,14 @@ RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collec
 
 
 ---
+### Fleming is a coach, not a magician - he needs time to fix England's top seven
+
+*2026-12-29 19:13*
+
+There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.
+
+
+---
 ### Bunting sends Barney packing as Chisnall wins again
 
 *2026-12-29 17:03*
@@ -267,11 +275,3 @@ Stephen Bunting beats Raymond van Barneveld in the World Darts Championship on T
 *2026-12-29 11:39*
 
 Former Manchester United midfielder Paul Pogba urges ex-players to stop "killing" the current squad in the media amid the club's struggles this season.
-
-
----
-### 'Mistake to stay quiet' - Fofana apologises to Chelsea fans
-
-*2026-12-29 14:17*
-
-Chelsea defender Wesley Fofana apologises to fans, saying it was a "mistake to stay quiet" following a controversial interview with a YouTuber last month.

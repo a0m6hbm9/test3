@@ -78,7 +78,7 @@
 
 調查亦有就諮詢期時間收集意見，達 96.6% 人認為諮詢期不足夠，當中認為「十分不足夠」有達 76.1%。當中九成六受訪者認為，當局需要舉行公開諮詢會，讓同工和公眾當面追問，註冊局亦有機會公開回應質疑。由於目前諮詢只限實名遞交意見，92.5% 人則認為網上應設不記名選項。諮詢過程要公開，參與者亦應有權選擇不具名回應。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228162131im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/0N5A1449.jpeg?w=800&quality=40"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228162131im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/0N5A1449.jpeg?w=800&quality=45"></div>
 
 「無咗 social 就無得 work」
 
@@ -158,46 +158,6 @@
 
 
 ---
-### 2026 回顧｜大火餘煙　終局施政　北都生死　言論紅線　國安大案　以一條新聞時間線回望這一年
-
-*2026-12-28 15:54*
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div>
-
-專業傳承 在地記錄
-
-Search
-
-* 深度 * 2026-12-28 * 3:54 pm * 集誌社記者
-
-分享：
-
-轉眼間，2026 年快走到盡頭，春分冬至，這一年香港到底經過什麼事？《集誌社》以宏福苑大火「餘煙未了」、國安案世紀判刑、言論、表達自由紅線、本屆政府終局施政、政客的「負面行為清單」、北都發展與消逝、建造業施工醜聞、不似預期的極端天氣九個主題，整合了 2026 新聞回顧的時間線。
-
-(點擊小標題，閱讀相關文章）
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261229-YIK_3372-1-e1798540892826-500x263.jpeg?v=1798540898"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_5405-1-e1798527754282-500x263.jpeg?v=1798527760"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-21.51.59-4-500x225.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/BHC_4610-1-e1798449465240-500x263.jpeg?v=1798449473"></div>
-
-* 2026回顧
-
-Prev Previous 2026 回顧．天氣｜歲晚、霜降皆創最熱紀錄 八月破142 年來最高温 超級厄爾尼諾將達高峰
-
-Next 聖誕假期｜136 萬港人外遊 逾 88％ 北上 旅客逆差近 82 萬人次 Next
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div>
-
-一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
-
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： [\[email protected\]](https://thecollectivehk.com/cdn-cgi/l/email-protection) * WhatsApp/Signal 報料：64631619
-
-
----
 ### 2026 回顧．天氣｜歲晚、霜降皆創最熱紀錄　八月破142 年來最高温　超級厄爾尼諾將達高峰
 
 *2026-12-28 11:56｜集誌社記者*
@@ -252,7 +212,7 @@ Next 聖誕假期｜136 萬港人外遊 逾 88％ 北上 旅客逆差近 82 萬�
 
 該項目前年起被揭六幢大樓均有鋼筋配置嚴重偏離批准圖則，修補方案一直未能落實，長實決定將其中三座拆卸重建，表示這方案最節省時間。屋宇署曾回應指已批准拆卸圖則，但未有收到拆卸工程的申請。記者日前再到地盤視察，未見開始拆樓的動靜。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228192423im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/DJI_20261004122022_0013_D.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261228192423im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FDJI_20261004122022_0013_D.jpeg&q=75"></div>
 
 億元豪宅也出現施工醜聞。今年十月，網媒《胡‧說樓市》揭發，赤柱 One Stanley 一幢逾億元獨立屋，部分位置鋼筋數量，較批准圖則少約 41%至 75%。屋宇署檢驗後發現，獨立屋地面低層一條橫樑保護層沒按圖則配置鋼絲網，部分樓板鋼筋配置與圖則不符。 屋宇署其後再要求對 八幢獨立屋 ，及其中一座的公眾地方進行調查。One Stanley的發展商為建灝地產。
 

@@ -274,16 +274,6 @@
 
 
 ---
-### 金融时报: 欧元可能创下十年来的最大跌幅
-
-*2026-12-23 12:58｜Sherzod Isayev*
-
-伊朗战争和法国债券抛售引发的通胀恐慌，使欧元区经济前景受到质疑。就这样，欧元兑美元正经历十多年来最大的年度跌幅。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F29%2F18%2F44%2F3S92wVqFEAWjxW7Z51Pnb8GhaqDFgpC2_low.jpg&q=75"></div><p align="center"><em>德国和其他五个国家赞成削减欧盟预算</em></p>
-
-
----
 ### 乌兹别克斯坦正从原料销售国转变为成品和民族品牌出口国
 
 *2026-12-25 13:25｜Sherzod Isayev*
@@ -297,6 +287,16 @@
 *2026-12-25 11:42｜Sherzod Isayev*
 
 我国总统沙夫卡特·米尔济约耶夫正在向最高会议和乌兹别克斯坦人民发表咨文。可通过本链接观看国家元首讲话的直播。
+
+
+---
+### 克里斯蒂亚诺·罗纳尔多又向历史里程碑迈进一步
+
+*2026-12-24 10:01｜Sherzod Isayev*
+
+沙特阿拉伯超级杯决赛中，“利雅得胜利”队以3:1战胜“吉达国民”队，成为赛事冠军。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F12%2F28%2F17%2F42%2FMqpbRxxkOqLFC4htJltOi7lVpYWISJ4c_low.jpg&q=75"></div><p align="center"><em>克里斯蒂亚诺·罗纳尔多又创下一项纪录</em></p>
 
 
 ---

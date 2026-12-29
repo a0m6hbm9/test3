@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-29T18:44:58+00:00</updated>
+  <updated>2026-12-29T19:11:47+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,82 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/scuttled-ship-off-adelaide-coast-shows-signs-of-life/107501200</id>
+    <title>Scuttled ship showing signs of life months after sinking off SA coast</title>
+    <updated>2026-12-29T19:11:47+00:00</updated>
+    <author>
+      <name>Sarah Maunder</name>
+    </author>
+    <content type="html"><![CDATA[<p>Three months after a long-serving dredging ship was sunk off the Adelaide coastline to create an artificial reef, recreational divers say the wreck is teeming with new life.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/scuttled-ship-off-adelaide-coast-shows-signs-of-life/107501200"/>
+    <summary>Three months after a long-serving dredging ship was sunk off the Adelaide coastline to create an artificial reef, recreational divers say the wreck is teeming with new life.</summary>
+    <category term="Algal Blooms"/>
+    <category term="Diving"/>
+    <category term="Environmental Management"/>
+    <category term="Oceans"/>
+    <published>2026-12-29T19:11:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/west-bengal-coal-mine-disaster-operator-ignored-warnings-india/104104838</id>
+    <title>Mine worker says safety warnings ignored before deadly explosion</title>
+    <updated>2026-12-29T18:55:54+00:00</updated>
+    <author>
+      <name>Rachel Clayton</name>
+    </author>
+    <content type="html"><![CDATA[<p>A mine operator repeatedly ignored warnings about hazardous conditions before a deadly explosion, workers say.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/west-bengal-coal-mine-disaster-operator-ignored-warnings-india/104104838"/>
+    <summary>A mine operator repeatedly ignored warnings about hazardous conditions before a deadly explosion, workers say.</summary>
+    <category term="Mining Accidents and Incidents"/>
+    <category term="Disasters and Hazards"/>
+    <published>2026-12-29T18:55:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/how-a-campaign-was-built-for-us-action-in-cuba/107542806</id>
+    <title>How a campaign for US action against Cuba was built in 12 months</title>
+    <updated>2026-12-29T18:51:54+00:00</updated>
+    <author>
+      <name>Lachlan Bennett and Lucia Stein</name>
+    </author>
+    <content type="html"><![CDATA[<p>The US's military action against Cuba, its most significant in decades, began in January, with an attack on an entirely different country.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/how-a-campaign-was-built-for-us-action-in-cuba/107542806"/>
+    <summary>The US's military action against Cuba, its most significant in decades, began in January, with an attack on an entirely different country.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <category term="World Politics"/>
+    <published>2026-12-29T18:51:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/how-to-save-on-your-health-home-and-car-insurance-in-2027/107532702</id>
+    <title>How to save on your insurance in 2027</title>
+    <updated>2026-12-29T18:49:49+00:00</updated>
+    <author>
+      <name>Jessica Irvine</name>
+    </author>
+    <content type="html"><![CDATA[<p>Annual insurance premiums have skyrocketed 55 per cent since the onset of COVID, making them one of the fastest-rising household expenses.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/how-to-save-on-your-health-home-and-car-insurance-in-2027/107532702"/>
+    <summary>Annual insurance premiums have skyrocketed 55 per cent since the onset of COVID, making them one of the fastest-rising household expenses.</summary>
+    <category term="Cost of Living"/>
+    <category term="Personal Finance"/>
+    <category term="New Year"/>
+    <published>2026-12-29T18:49:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/extreme-weather-heatwaves-iran-war-evs-batteries-2026/107531676</id>
+    <title>Was 2026 the year the energy transition went mainstream?</title>
+    <updated>2026-12-29T18:47:14+00:00</updated>
+    <content type="html"><![CDATA[<p>Glaciers collapsed, fuel prices surged and the world was set to overshoot 1.5 degrees of warming. But as the use of EVs and batteries surged, the energy transition went mainstream in 2026.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/extreme-weather-heatwaves-iran-war-evs-batteries-2026/107531676"/>
+    <summary>Glaciers collapsed, fuel prices surged and the world was set to overshoot 1.5 degrees of warming. But as the use of EVs and batteries surged, the energy transition went mainstream in 2026.</summary>
+    <category term="Global Warming"/>
+    <category term="Extreme Weather Events"/>
+    <category term="Electric Vehicles"/>
+    <published>2026-12-29T18:47:14+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/2027-new-laws-regulations-changes-come-into-effect/107529830</id>
     <title>Student prac payment increase among January 1 changes</title>
@@ -298,78 +374,5 @@
     <summary>A jet ski operator has been arrested and charged with causing harm by dangerous driving after allegedly crashing into a boat on Monday night and injuring two people at Murray Bridge.</summary>
     <category term="Marine Incidents"/>
     <published>2026-12-29T06:03:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/families-gather-after-canberra-childcare-centre-destroyed/107542600</id>
-    <title>Families left in lurch after suspicious fire destroys childcare centre</title>
-    <updated>2026-12-29T05:37:33+00:00</updated>
-    <author>
-      <name>Madeleine Rojahn</name>
-    </author>
-    <content type="html"><![CDATA[<p>Three days after a fire tore through a loved childcare centre in Canberra, families and staff left "scrambling" have shared their grief and uncertainty over the future.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/families-gather-after-canberra-childcare-centre-destroyed/107542600"/>
-    <summary>Three days after a fire tore through a loved childcare centre in Canberra, families and staff left "scrambling" have shared their grief and uncertainty over the future.</summary>
-    <category term="Child Care"/>
-    <category term="Fires"/>
-    <published>2026-12-29T05:37:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/jarman-impey-tributes-after-boating-death-on-murray-river/107543176</id>
-    <title>AFL tributes flow for 'most loved' Hawks player Jarman Impey</title>
-    <updated>2026-12-29T05:33:02+00:00</updated>
-    <author>
-      <name>Melissa Brown</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Hawthorn player is being remembered as an inspirational friend and a talented footballer after his death in a boating accident on the Murray River.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/jarman-impey-tributes-after-boating-death-on-murray-river/107543176"/>
-    <summary>The Hawthorn player is being remembered as an inspirational friend and a talented footballer after his death in a boating accident on the Murray River.</summary>
-    <category term="AFL"/>
-    <published>2026-12-29T05:33:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/fire-bugs-could-be-forced-to-pay-cost-of-firefighting-efforts/107543044</id>
-    <title>Firebugs could be forced to pay cost of firefighting efforts</title>
-    <updated>2026-12-29T05:27:18+00:00</updated>
-    <author>
-      <name>Lucy MacDonald</name>
-    </author>
-    <content type="html"><![CDATA[<p>People who deliberately light fires could be forced to repay the cost of fighting them, the Tasmanian Fire Service has warned.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/fire-bugs-could-be-forced-to-pay-cost-of-firefighting-efforts/107543044"/>
-    <summary>People who deliberately light fires could be forced to repay the cost of fighting them, the Tasmanian Fire Service has warned.</summary>
-    <category term="Bushfires"/>
-    <category term="Arson"/>
-    <category term="Public Emergencies"/>
-    <published>2026-12-29T05:27:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/jarman-impey-beloved-by-teammates-and-wider-afl-community/107542510</id>
-    <title>'Loved by everyone': Jarman Impey to be remembered as one of the best</title>
-    <updated>2026-12-29T04:38:13+00:00</updated>
-    <author>
-      <name>Marnie Vinall</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Hawthorn and wider AFL community mourns Jarman Impey, a beloved player to many who will be remembered as a great human.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/jarman-impey-beloved-by-teammates-and-wider-afl-community/107542510"/>
-    <summary>The Hawthorn and wider AFL community mourns Jarman Impey, a beloved player to many who will be remembered as a great human.</summary>
-    <category term="Sport"/>
-    <category term="AFL"/>
-    <published>2026-12-29T04:38:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/kevin-bernard-caton-charged-si-paradiso-one-punch-assault/107543170</id>
-    <title>Man in coma after alleged one-punch assault by former West Coast Eagle</title>
-    <updated>2026-12-29T04:17:30+00:00</updated>
-    <content type="html"><![CDATA[<p>A man in his 50s remains in a critical condition in hospital, two days after an alleged one-punch assault outside Si Paradiso along Perth's Beaufort Street entertainment strip.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/kevin-bernard-caton-charged-si-paradiso-one-punch-assault/107543170"/>
-    <summary>A man in his 50s remains in a critical condition in hospital, two days after an alleged one-punch assault outside Si Paradiso along Perth's Beaufort Street entertainment strip.</summary>
-    <category term="Assault"/>
-    <category term="Crime"/>
-    <category term="Accidents and Emergency Incidents"/>
-    <published>2026-12-29T04:17:30+00:00</published>
   </entry>
 </feed>
