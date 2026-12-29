@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-29T14:05:21+00:00</updated>
+  <updated>2026-12-29T18:24:11+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344</id>
+    <title>Russia and Ukraine to hold prisoner swap as New Year truce approaches</title>
+    <updated>2026-12-29T18:24:11+00:00</updated>
+    <content type="html"><![CDATA[<p>Ukraine fears an intense missile attack before the two-day ceasefire, as both countries preparing to complete the largest prisoner-of-war exchange of the war so far.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"/>
+    <summary>Ukraine fears an intense missile attack before the two-day ceasefire, as both countries preparing to complete the largest prisoner-of-war exchange of the war so far.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <category term="Territorial Disputes"/>
+    <category term="World Politics"/>
+    <published>2026-12-29T18:24:11+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256</id>
     <title>Taipei alarmed after Trump describes Taiwan as part of China</title>
@@ -355,19 +368,5 @@
     <category term="Rivers"/>
     <category term="Oceans"/>
     <published>2026-12-29T02:58:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/gina-chick-explains-how-shes-fighting-the-hackapocalypse/107540652</id>
-    <title>Alone Australia winner Gina Chick is ready for the 'hackapocalypse'</title>
-    <updated>2026-12-29T02:23:37+00:00</updated>
-    <author>
-      <name>Rachel Jewell</name>
-    </author>
-    <content type="html"><![CDATA[<p>The author says someone tried to take out a $1,000 loan using her ID details, but was blocked as she had a credit report ban in place.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/gina-chick-explains-how-shes-fighting-the-hackapocalypse/107540652"/>
-    <summary>The author says someone tried to take out a $1,000 loan using her ID details, but was blocked as she had a credit report ban in place.</summary>
-    <category term="Cyber Security"/>
-    <published>2026-12-29T02:23:37+00:00</published>
   </entry>
 </feed>

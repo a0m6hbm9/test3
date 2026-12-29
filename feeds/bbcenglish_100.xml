@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T17:09:57+00:00</updated>
+  <updated>2026-12-29T18:11:48+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -101,14 +101,14 @@
     <published>2026-12-29T03:21:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o</id>
-    <title>England crumble to huge defeat in second Test</title>
-    <updated>2026-12-29T13:15:53+00:00</updated>
-    <content type="html"><![CDATA[<p>England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.
+    <id>https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o</id>
+    <title>Eleven-year-old becomes Mongolia's top Buddhist leader</title>
+    <updated>2026-12-29T17:54:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o"/>
-    <summary>England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.</summary>
-    <published>2026-12-29T13:15:53+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o"/>
+    <summary>The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.</summary>
+    <published>2026-12-29T17:54:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq7778nxlre4o</id>
@@ -223,12 +223,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3n001v128ero</id>
     <title>Beau Greaves buzz inspiring new darts players, clubs say</title>
-    <updated>2026-12-29T07:21:06+00:00</updated>
+    <updated>2026-12-29T18:11:48+00:00</updated>
     <content type="html"><![CDATA[<p>The Doncaster star is the first woman to reach the last 16 of the World Darts Championship.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c3n001v128ero"/>
     <summary>The Doncaster star is the first woman to reach the last 16 of the World Darts Championship.</summary>
-    <published>2026-12-29T07:21:06+00:00</published>
+    <published>2026-12-29T18:11:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvze72gk09n2o</id>
@@ -271,6 +271,16 @@
     <published>2026-12-29T12:49:24+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o</id>
+    <title>England crumble to huge defeat in second Test</title>
+    <updated>2026-12-29T13:15:53+00:00</updated>
+    <content type="html"><![CDATA[<p>England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o"/>
+    <summary>England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.</summary>
+    <published>2026-12-29T13:15:53+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o</id>
     <title>Co-op ram-raid gang sentenced for shop attacks</title>
     <updated>2026-12-29T15:14:44+00:00</updated>
@@ -289,16 +299,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqn00l7z008zo"/>
     <summary>Councils say a "chronic short supply" of speech and language therapists could undermine the plans.</summary>
     <published>2026-12-29T03:11:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxg55y535y61o</id>
-    <title>BBC faces probe over claims £9m cuts could breach Welsh language standards</title>
-    <updated>2026-12-29T11:00:35+00:00</updated>
-    <content type="html"><![CDATA[<p>The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxg55y535y61o"/>
-    <summary>The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.</summary>
-    <published>2026-12-29T11:00:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckvgg58j8rxqo</id>
@@ -359,15 +359,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o"/>
     <summary>Chelsea defender Wesley Fofana apologises to fans, saying it was a "mistake to stay quiet" following a controversial interview with a YouTuber last month.</summary>
     <published>2026-12-29T14:17:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo</id>
-    <title>Australian rules player Impey dies in boat accident</title>
-    <updated>2026-12-29T09:48:37+00:00</updated>
-    <content type="html"><![CDATA[<p>Australian Football League star Jarman Impey dies at the age of 31 after a boating accident in northern Victoria.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo"/>
-    <summary>Australian Football League star Jarman Impey dies at the age of 31 after a boating accident in northern Victoria.</summary>
-    <published>2026-12-29T09:48:37+00:00</published>
   </entry>
 </feed>

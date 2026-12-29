@@ -1,3 +1,13 @@
+### Russia and Ukraine to hold prisoner swap as New Year truce approaches
+
+*2026-12-29 18:24*
+
+Ukraine fears an intense missile attack before the two-day ceasefire, as both countries preparing to complete the largest prisoner-of-war exchange of the war so far.
+
+標籤：Unrest, Conflict and War、Territorial Disputes、World Politics
+
+
+---
 ### Taipei alarmed after Trump describes Taiwan as part of China
 
 *2026-12-29 14:05*
@@ -233,13 +243,3 @@ Australian Talia Gibson rockets to number 36 in the world by the end of 2026 and
 An alarming number of boaties are failing to comply with marine safety rules within the Adelaide Dolphin Sanctuary, prompting South Australian authorities to extend its dolphin safety blitz.
 
 標籤：Marine Parks、Safety Education、Rivers、Oceans
-
-
----
-### Alone Australia winner Gina Chick is ready for the 'hackapocalypse'
-
-*2026-12-29 02:23｜Rachel Jewell*
-
-The author says someone tried to take out a $1,000 loan using her ID details, but was blocked as she had a credit report ban in place.
-
-標籤：Cyber Security

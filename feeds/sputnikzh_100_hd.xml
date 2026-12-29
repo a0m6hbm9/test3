@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://sputniknews.cn/</id>
   <title>俄羅斯衛星通訊社 Sputnik 中文（Rossiya Segodnya）</title>
-  <updated>2026-12-30T02:00:00+08:00</updated>
+  <updated>2026-12-30T02:30:00+08:00</updated>
   <author>
     <name>俄羅斯衛星通訊社 Sputnik 中文（Rossiya Segodnya）</name>
   </author>
@@ -10,33 +10,6 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fsputniknews.cn.ico</icon>
   <subtitle>俄羅斯衛星通訊社 Sputnik 中文（Rossiya Segodnya） 自動轉載 ─ 授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾</subtitle>
-  <entry>
-    <id>https://sputniknews.cn/20261229/1074881170.html</id>
-    <title>直播：联合国安理会就古巴问题召开紧急会议</title>
-    <updated>2026-12-30T01:24:00+08:00</updated>
-    <author>
-      <name>俄罗斯卫星通讯社</name>
-    </author>
-    <content type="html"><![CDATA[<p>12月28日，应中国和俄罗斯要求，联合国安理会定于29日上午召开紧急会议，讨论美国对古巴使用武力一事。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1d%2F1074881014_0%3A0%3A0%3A0_600x0_80_0_0_57ff809ee416628670da64dab8a32d87.jpg&q=75"/>
-</p>
-<p>美国总统特朗普12月28日表示，美军对哈瓦那港的一处军事设施（含一处造船厂）发动了空袭。据他称，这些设施用于组装和测试攻击无人机。他还威胁称，若古巴采取报复行动，美方将发动更猛烈的打击。
-</p>
-<p>古巴领导层表示，美国的侵略行径违反国际法准则。古巴外交部宣布，古巴决定中断与美国的外交关系。
-</p>
-<p>俄罗斯外交部坚决谴责美国对古巴使用武力，称其完全没有理由且非法。俄外交部指出，俄方愿在国际法的基础上，协助寻求和平解决局势的途径‌。
-</p>]]></content>
-    <link href="https://sputniknews.cn/20261229/1074881170.html"/>
-    <summary>12月28日，应中国和俄罗斯要求，联合国安理会定于29日上午召开紧急会议，讨论美国对古巴使用武力一事。</summary>
-    <category term="联合国"/>
-    <category term="美国"/>
-    <category term="古巴"/>
-    <category term="联合国安理会"/>
-    <category term="видео"/>
-    <category term="Видео"/>
-    <published>2026-12-29T23:03:00+08:00</published>
-  </entry>
   <entry>
     <id>https://sputniknews.cn/20261229/1074880770.html</id>
     <title>普京与古巴总统通电话</title>
@@ -105,6 +78,33 @@
     <category term="乌克兰冲突"/>
     <category term="国际"/>
     <published>2026-12-29T18:32:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://sputniknews.cn/20261229/1074881170.html</id>
+    <title>直播：联合国安理会就古巴问题召开紧急会议</title>
+    <updated>2026-12-30T01:24:00+08:00</updated>
+    <author>
+      <name>俄罗斯卫星通讯社</name>
+    </author>
+    <content type="html"><![CDATA[<p>12月28日，应中国和俄罗斯要求，联合国安理会定于29日上午召开紧急会议，讨论美国对古巴使用武力一事。
+</p>
+<p align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1d/1074881014_0:0:0:0_600x0_80_0_0_57ff809ee416628670da64dab8a32d87.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p>美国总统特朗普12月28日表示，美军对哈瓦那港的一处军事设施（含一处造船厂）发动了空袭。据他称，这些设施用于组装和测试攻击无人机。他还威胁称，若古巴采取报复行动，美方将发动更猛烈的打击。
+</p>
+<p>古巴领导层表示，美国的侵略行径违反国际法准则。古巴外交部宣布，古巴决定中断与美国的外交关系。
+</p>
+<p>俄罗斯外交部坚决谴责美国对古巴使用武力，称其完全没有理由且非法。俄外交部指出，俄方愿在国际法的基础上，协助寻求和平解决局势的途径‌。
+</p>]]></content>
+    <link href="https://sputniknews.cn/20261229/1074881170.html"/>
+    <summary>12月28日，应中国和俄罗斯要求，联合国安理会定于29日上午召开紧急会议，讨论美国对古巴使用武力一事。</summary>
+    <category term="联合国"/>
+    <category term="美国"/>
+    <category term="古巴"/>
+    <category term="联合国安理会"/>
+    <category term="видео"/>
+    <category term="Видео"/>
+    <published>2026-12-29T23:03:00+08:00</published>
   </entry>
   <entry>
     <id>https://sputniknews.cn/20261229/1074879198.html</id>
@@ -3025,6 +3025,34 @@
     <published>2026-12-23T18:55:00+08:00</published>
   </entry>
   <entry>
+    <id>https://sputniknews.cn/20261230/1074882191.html</id>
+    <title>外媒：以色列面临兵员短缺 拟为军队配备百万架无人机</title>
+    <updated>2026-12-30T02:30:00+08:00</updated>
+    <author>
+      <name>俄罗斯卫星通讯社</name>
+    </author>
+    <content type="html"><![CDATA[<p>据外媒报道，以色列国防军计划在2028年底前为部队配备100万架无人机、1万辆地面自主车辆和1000艘无人艇，以减轻连年作战给官兵带来的压力。
+</p>
+<p>此前，以色列国防军宣布组建一个新军种，主要负责机器人技术和自主系统的应用，以及在敌方境内开展军事行动。该军种将成为继陆军、空军和海军之后，以色列武装力量的第四大军种。
+</p>
+<p>报道称：“到2028年底，新军种计划装备100万架无人机、1万辆地面自助车辆和1000艘无人艇。这些装备既可独立执行任务，也可在军人协助下执行任务，从而确保以军在战场上的优势，提升整体作战能力。”
+</p>
+<p>报道指出，由于兵员短缺，以色列不得不更加频繁地征召预备役人员，给经济带来额外负担。美国多年来向以色列提供的军事援助也可能中断，令局势更加严峻。与此同时，以色列极端正统派犹太人和阿拉伯裔少数族群中，大部分人可免服义务兵役。
+</p>
+<p>今年12月，总理加迪·艾森科特在政府会议上表示，以色列国防军目前兵员缺口达1.2万至1.5万人，主要缺少作战人员。为缓解兵员短缺问题，以色列政府正在制定新的征兵计划，其中征召包括宗教院校学生。
+</p>
+<p align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/0b/03/1054678417_0:137:1023:546_1920x0_80_0_0_e81937600000d5fd002ff82dc2c3d70c.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>以色列国防军宣布设立“机器人”军种 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em>
+</p>]]></content>
+    <link href="https://sputniknews.cn/20261230/1074882191.html"/>
+    <summary>据外媒报道，以色列国防军计划在2028年底前为部队配备100万架无人机、1万辆地面自主车辆和1000艘无人艇，以减轻连年作战给官兵带来的压力。</summary>
+    <category term="以色列"/>
+    <category term="国际"/>
+    <category term="军事"/>
+    <published>2026-12-30T02:30:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://sputniknews.cn/20261230/1074881765.html</id>
     <title>韩国法务部称近40万条外国公民信息泄露</title>
     <updated>2026-12-30T02:00:00+08:00</updated>
@@ -3041,7 +3069,7 @@
 </p>
 <p>法务部表示，为防止信息泄露造成进一步损失，目前已暂停相关信息查询和浏览服务。同时，韩国法务部强调，正在修复系统安全漏洞。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102030%2F37%2F1020303758_0%3A73%3A2048%3A892_1920x0_80_0_0_a42e37d972314675f297b727eb202124.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102030/37/1020303758_0:73:2048:892_1920x0_80_0_0_c6a60e921b6613d38d43c76913ac0bd3.jpg.webp?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>韩国外交系统全员信息疑因黑客攻击外泄 - 俄罗斯卫星通讯社, 1920, 22.07.2026</em>
 </p>]]></content>
@@ -3061,8 +3089,6 @@
     </author>
     <content type="html"><![CDATA[<p>LiveInternet counter /LiveInternet
 </p>
-<p>直播：联合国安理会就古巴问题召开紧急会议
-</p>
 <p>厄瓜多尔政治学博士雷纳托·维利亚维森西奥向俄罗斯卫星通讯社表示：“对一个正经历人道主义危机的国家——不仅受到封锁的扼杀，而且过去一年或一年半以来封锁还在加剧——炫耀军事干预，是一种转移国内问题注意力的方式。” 2026年12月30日, 俄罗斯卫星通讯社
 </p>
 <p>2026-12-30T01:30+0800
@@ -3073,7 +3099,7 @@
 </p>
 <p>© AP Photo / Jacquelyn Martin
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F06%2F11%2F1071888354_0%3A255%3A2448%3A1632_1920x0_80_0_0_eb07d876fd2d70a818ec41a0c0c9e114.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/06/11/1071888354_0:255:2448:1632_1920x0_80_0_0_eb07d876fd2d70a818ec41a0c0c9e114.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>专家：美国对古巴的袭击是对其国内问题的直接回应 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em>
 </p>
@@ -3335,28 +3361,5 @@
     <category term="抗议"/>
     <category term="申根区"/>
     <published>2026-12-29T21:31:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://sputniknews.cn/20261229/1074877553.html</id>
-    <title>伊朗国家石化公司总经理：伊朗石化产能将于明年3月前全面恢复</title>
-    <updated>2026-12-29T21:20:00+08:00</updated>
-    <author>
-      <name>俄罗斯卫星通讯社</name>
-    </author>
-    <content type="html"><![CDATA[<p>伊朗国家石化公司 （National Petrochemical Company，NPC）总经理哈桑·阿巴斯扎德表示，伊朗石化行业产能将于2027年3月底前全面恢复。
-</p>
-<p>伊朗石油部Telegram官方频道援引阿巴斯扎德的话称：“受损企业的修复工作进展顺利。剩余产能将在今年年底前（编注：按伊朗历计算，即2027年3月前）恢复。”
-</p>
-<p>阿巴斯扎德指出，伊朗石化行业在与美国交战期间受损的产能目前已恢复约70%。
-</p>
-<p>美国和以色列于2月28日开始对境内目标发动袭击，伊朗随后予以反击。尽管目前战事暂时平息，但冲突仍未得到解决，战火仍有重燃的风险。
-</p>]]></content>
-    <link href="https://sputniknews.cn/20261229/1074877553.html"/>
-    <summary>伊朗国家石化公司 （National Petrochemical Company，NPC）总经理哈桑·阿巴斯扎德表示，伊朗石化行业产能将于2027年3月底前全面恢复。</summary>
-    <category term="伊朗"/>
-    <category term="石油"/>
-    <category term="美国"/>
-    <category term="国际"/>
-    <published>2026-12-29T21:20:00+08:00</published>
   </entry>
 </feed>

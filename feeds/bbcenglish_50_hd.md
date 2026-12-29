@@ -70,11 +70,11 @@ NHS warns festive period seems to increase risk - and sets out the signs to look
 
 
 ---
-### England crumble to huge defeat in second Test
+### Eleven-year-old becomes Mongolia's top Buddhist leader
 
-*2026-12-29 13:15*
+*2026-12-29 17:54*
 
-England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.
+The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.
 
 
 ---
@@ -168,7 +168,7 @@ Your guide to five gadgets set to launch next year, alongside some major expecte
 ---
 ### Beau Greaves buzz inspiring new darts players, clubs say
 
-*2026-12-29 07:21*
+*2026-12-29 18:11*
 
 The Doncaster star is the first woman to reach the last 16 of the World Darts Championship.
 
@@ -206,6 +206,14 @@ Police want to trace four women after incidents on 1 December, while a man has b
 
 
 ---
+### England crumble to huge defeat in second Test
+
+*2026-12-29 13:15*
+
+England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.
+
+
+---
 ### Co-op ram-raid gang sentenced for shop attacks
 
 *2026-12-29 15:14*
@@ -219,14 +227,6 @@ More than £50,000 was stolen from different stores between January and March 20
 *2026-12-29 03:11*
 
 Councils say a "chronic short supply" of speech and language therapists could undermine the plans.
-
-
----
-### BBC faces probe over claims £9m cuts could breach Welsh language standards
-
-*2026-12-29 11:00*
-
-The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.
 
 
 ---
@@ -275,11 +275,3 @@ Former Manchester United midfielder Paul Pogba urges ex-players to stop "killing
 *2026-12-29 14:17*
 
 Chelsea defender Wesley Fofana apologises to fans, saying it was a "mistake to stay quiet" following a controversial interview with a YouTuber last month.
-
-
----
-### Australian rules player Impey dies in boat accident
-
-*2026-12-29 09:48*
-
-Australian Football League star Jarman Impey dies at the age of 31 after a boating accident in northern Victoria.
