@@ -1394,13 +1394,13 @@ CNN报道：古巴无人机能力简陋，对美国不构成严重威胁
 
 土耳其共和国外交部就刚果民主共和国首都金沙萨强降雨引发的洪灾遇难者发表了慰问电。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b071168be91838f6fdd8188%2Foriginal%2F37b6ae98-62b3-4c68-9dbb-f2eba3ffa692-1795625320327.png&q=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b071168be91838f6fdd8188%2Foriginal%2F37b6ae98-62b3-4c68-9dbb-f2eba3ffa692-1795625320327.png&q=70"></div><p align="center"><em>土耳其向刚果民主共和国发出慰问电</em></p>
+
+土耳其共和国外交部 / АА
 
 该部在书面声明中表示，对金沙萨暴雨引发洪水造成人员死亡深感悲痛。
 
 声明说：“我们向遇难者家属和刚果民主共和国人民表示慰问，并祝愿伤者早日康复。”
-
-埃尔多安：“24年来我们在医疗卫生服务领域取得革命性进展”
 
 金沙萨省省长丹尼尔·本巴此前表示，首都遭遇强降雨引发洪水，据初步统计，已有115人死亡、12人失联。
 

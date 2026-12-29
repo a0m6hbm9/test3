@@ -1,3 +1,19 @@
+### 越共中央总书记、国家主席苏林：检查、监督工作要更加主动，助力推动发展
+
+*2026-12-29 15:04｜更新：2026-12-29 15:07*
+
+越通社河内——越共中央书记处12月29日上午在河内召开全国2026年党的检查、监督和纪律工作总结和2027年任务部署会议。越共中央总书记、国家主席苏林主持会议并发表指导性讲话。会议以线下与线上相结合的方式举行，各分会场共吸引近8300名代表出席。 党的检查、监督工作取得进展 越共中央政治局委员、中央书记处常务书记陈锦秀在会议开幕式上发表讲话时强调，2026年，检查、监督工作逐步实现从“检查、处理”向“监督、预防”转变，为建党整党和经济社会发展事业作出了积极贡献。 在听取会议报告和代表意见后，越共中央总书记、国家主席苏林对2026年各级党委、党组织、各级检查委员会以及党的全体检查干部队伍所付出的努力、所展现的责任精神及所取得的工作成果予以肯定和表彰；同时坦诚指出了工作中尚存的不足，要求各地、各机关、各单位及基层党支部立即开展自查自纠，切实克服自身存在的局限。 苏林总书记、国家主席强调，2027年是贯彻落实越共十四大决议的第二年，是必须加速突破以实现整个任期各项目标的关键之年。检查、监督工作必须更加主动、更加深入、更加有效，既要严明纪律规矩，又要助力推动发展。越共中央已较为同步地出台了关于党的检查、监督和纪律工作的新方针和新规定。2027年的工作重点是抓好组织落实，将思维、体制和工作方式上的创新转化为具体成效。 苏林总书记、国家主席要求各级党委、党组织和各级检查委员会大力推进党的建设和发挥党的自我整顿、自我革新、自我完善、自我提升能力，且从每一个党支部、每一个党组织、每一名干部和党员做起。党本身必须具备自我检查、自我监督、自我发现和自我纠正自身局限与缺点的能力。这种能力必须在每一个党组织中建立起来，成为每一名干部、党员的自觉意识，以及党内的一种文化。
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5p01zKvq8u78ghJEVeP9FCW0nRiJlSWj5YKRURuy2cWG/vnanet-to-lam8.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+越共中央总书记、国家主席苏林发表讲话。图自越通社
+
+苏林总书记要求将检查、监督同严格、全面、严明的党内管理紧密结合起来，绝不允许任何党组织、任何党员处于党的管理、检查和监督之外。 继续大力创新检查、监督方式 苏林总书记、国家主席要求将检查、监督工作同贯彻落实党的大政方针和国家发展任务紧密结合，强调检查、监督计划必须紧贴各级党委的工作议程；坚持关口前移、靠前监督，突出重点开展检查。 每一项重大方针政策都要细化为可检查的任务、可量化的成果。要坚决克服学习贯彻全面、报告写得精美、但实际成效仍显有限的现象。要通过检查、监督，同时发掘好模式、好经验和创新做法，进而予以推广、鼓励和激励。 苏林总书记、国家主席强调，要继续大力创新检查、监督方式，注重预防、早发现和检查后的实际成效。本着务实高效的原则创新检查、监督开展方式，减少不必要的会议、汇报和繁琐程序。加强检查、监察、审计、侦查机关及有关部门之间的协调配合；切实克服结论下得多、但落实不到位的现象，绝不能把出具结论等同于完成检查任务。 苏林总书记、国家主席要求严明党的纪律规矩，保护正确做法，鼓励干部为了共同利益勇于创新。要加强实践总结，持续完善体制机制，推进检查、监督工作现代化；中央检查委员会需同各有关机关配合，深刻总结党的检查、监督和纪律工作实践，为党的总结工作做出贡献。 苏林总书记指出，要建设坚强有力的检查机关，打造一支政治过硬、能力突出、品行廉洁的检查干部队伍。要特别重视提升乡级检查委员会的能力；上级必须经常对基层处理新情况、棘手案件予以指导和支持。各级党委要关心爱护检查干部，加强教育培训，为其圆满完成任务创造良好条件。（完）
+
+標籤：党的检查监督、任务部署、苏林总书记、监督预防、十四大决议、可量化成效、乡级检查能力、新纪元
+
+
+---
 ### 黎明兴总理：让文化成为国家发展的内生动力和重要支撑
 
 *2026-12-29 14:59｜更新：2026-12-29 15:04*
@@ -18,7 +34,7 @@
 
 *2026-12-29 09:47｜更新：2026-12-29 10:19*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jlm7ytt_E0nie9wbGWu3VC2/image.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jlm7ytt_E0nie9wbGWu3VC2%2Fimage.png.webp&q=75"></div>
 
 越通社河内——在劳动与人力资源开发领域，提升就业质量、劳动生产率、专业技能以及劳动者的适应能力正变得比以往任何时候都更为紧迫。 在12月16日举行的2026年越南内务部与国际伙伴政策对话会上，越南内务部副部长武战胜表示，科学、技术、人工智能及数字化转型的快速发展正深刻改变着治理方式与就业结构。 自动化重塑就业岗位 武战胜指出，人工智能、自动化和数字化转型正在改变技能需求、劳动生产率以及经济体竞争力。这要求创新人力资源开发政策，提升技能水平，促进可持续就业；同时确保各类劳动群体都有机会参与并享受发展成果。 在CareerViet针对82484名劳动者开展的“2026年最受青睐企业”调查中，70%的受访者已在工作中应用人工智能。人工智能正成为帮助企业弥补劳动力短缺的重要解决方案之一。 针对342家企业的调查结果显示，27%的企业选择应用人工智能和自动化，以解决劳动力短缺问题。尽管69%的企业计划明年扩大招聘，仅4%的企业预计缩减或冻结招聘，但招聘趋势日益趋于审慎。 然而，Anphabe发布的“2026年职场人与工作”调查结果显示，58%的劳动者自学并经常使用人工智能，但仅有13%的企业制定了正式的人工智能应用计划，仅4%的企业建立了规范的人机协同工作流程。Anphabe首席执行官阮清表示，未来的人才不再仅仅是人本身，而是人与机器的结合。 加强国际合作 从管理与品牌战略经验出发，Stamford Global Leadership Center创始人兼首席执行官陈慧芝认为，国际合作是越南走捷径的最好途径。与科技集团的合作时需要同步推进师资培训、实习项目、在越设立研发与应用中心并承诺招聘越南人才。 为形成实质性能力，所有合作项目都必须贴合越南实际情况。学员需要为企业、机构和地方开展实际项目，并通过产出结果进行评估。此外，还必须衡量培训后的实际成效。 从品牌视角看，陈慧芝认为，人力资源也是国家品牌的一部分。长期以来，越南劳动力以勤奋和具有成本竞争力著称，但在人工智能时代，成本优势将逐渐减弱。越南需要重新定位：越南劳动者是聪明、适应力强、精通人工智能且值得信赖的。 除了教授使用方法外，相关培训项目还必须帮助民众了解如何负责任地使用人工智能，并识别其带来的潜在风险。（完）
 
@@ -26,15 +42,33 @@
 
 
 ---
-### 秘鲁愿助力越南成功举办2027年APEC年
+### 越共中央总书记、国家主席苏林主持有关提高经济生产率、质量和竞争力的会议
 
-*2026-12-29 08:45｜更新：2026-12-29 09:28*
+*2026-12-29 18:31｜更新：2026-12-29 18:34*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D8gcfgEeOy2LhQUJx2XhaMHOxCp-yIeN10yy4cOMhT-kg/vnanet_dai-su-210826.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYE6GUFJsi_PbFjG6M7SPol6bW_kqwwnNjzLcLfeicB2ug/vnanet_tl-dec29.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-越通社河内——秘鲁愿与越南分享举办APEC会议的经验，特别是在凝聚共识、确定优先事项和落实各项承诺方面的做法，为越南成功举办2027 APEC “越南年”贡献力量。这是秘鲁驻越南大使帕特里西亚·拉埃斯·波尔托卡雷罗（Patricia Ráez Portocarrero）在接受越南通讯社采访时作出的表述。 1998年，秘鲁与越南同年加入亚太经合组织（APEC）。此后，APEC在推动秘鲁融入国际经济体系的进程中发挥了重要作用。 2025年，秘鲁与APEC成员经济体的贸易额接近1000亿美元，约占该国国际贸易总额的三分之二。过去20年间，秘鲁共获批232个合作项目，总金额约2070万美元。 根据2024年担任APEC东道主的经验，秘鲁认为，衡量APEC年是否成功，不能仅看通过了多少份文件，更重要的是这些文件能否得到有效落实以及能否为实现《布特拉再也愿景2040》和《奥特亚罗瓦行动计划》确立的长期目标作出贡献。 面对世界经济形势变化以及区域贸易和供应链面临的挑战，秘鲁大使高度评价越南提出的2027 APEC年三大优先事项，即提高生产率、促进贸易与投资以及增强韧性、活力和繁荣。她认为，这些优先事项切合当前亚太地区面临的现实挑战。 在提高生产率方面，大使认为，应着力推进结构性改革，促进创新和数字化转型，加强人力资源开发，提升微型、小型和中型企业的能力。对秘鲁而言，推动经济活动正规化，帮助企业进入国际市场、融入全球价值链具有特别重要的意义，这也符合《2025—2040年利马路线图》的方向。 在贸易与投资领域，帕特里西亚·拉埃斯·波尔托卡雷罗大使认为，APEC应继续营造开放、透明、可预期的贸易和投资环境，支持多边贸易体系，并在秘鲁于2024年推动形成的《伊奇马宣言》基础上，进一步推进亚太自由贸易区（FTAAP）建设相关工作。 帕特里西亚·拉埃斯·波尔托卡雷罗大使强调，加强区域互联互通是促进经济一体化、提升竞争力和应对全球供应链重组的重要战略举措。随着秘鲁日益巩固其作为南美太平洋沿岸物流和贸易枢纽的地位，这一议程对秘鲁尤为重要。 在增强韧性方面，秘鲁正推动加大防灾减灾领域的预防性投资，以降低自然灾害风险。相关倡议已纳入APEC新的互联互通总体规划。 谈及2027 APEC“越南年”，帕特里西亚·拉埃斯·波尔托卡雷罗大使重申，秘鲁坚定支持越南担任APEC东道主。 秘鲁特别赞赏越南提出的有关推动制定APEC经济体领导人层级的生产率和银发经济相关文件以及将正规经济纳入议程的倡议。她指出，这些内容将有助于进一步落实《利马路线图》。 此外，秘鲁希望继续推动与《阿雷基帕目标》、《特鲁希略原则》及减少自然灾害风险有关的倡议，同时通过开展数字创新合作项目、推动小农正规化，为越南的APEC议程作出贡献。 帕特里西亚·拉埃斯·波尔托卡雷罗再次强调，秘鲁将通过积极参与、分享经验和凝聚共识，为越南成功举办2027 APEC年提供支持。这一承诺具有特殊意义，因为秘鲁将于2028年迎来加入APEC 30周年，并于2034年第四次担任APEC东道主。(完)
+越通社河内——12月29日下午，越共中央总书记、国家主席苏林在河内主持会议，与中央政策与战略部及有关机构就制定《提高经济生产率、质量和竞争力的国家战略提案》进行讨论。 在发展体制和国家生产率治理机制方面实现突破 在听取工作汇报和与会代表的意见后，越共中央总书记、国家主席苏林明确指出，该提案必须与国家自主战略以及越共中央委员会、政治局的各项战略决议紧密衔接，明确其在国家发展总体战略中的作用和附加价值，确保各项战略协调统一、相互衔接，避免相互重叠。 关于制定该提案的指导思想，越共中央总书记、国家主席苏林认为，应将提高生产率、质量和竞争力视为核心且贯穿始终的任务，因为这决定着增长模式的革新以及国家两个百年战略目标的实现。提高生产率取得的成果必须转化为人民收入、就业、生活水平和福利的改善。 关于重点解决方案，越共中央总书记、国家主席苏林指出，必须在发展体制和国家生产率治理机制方面实现突破。体制突破不能仅停留在改善营商环境层面，而必须创造新的生产能力，推动新兴经济产业和商业模式发展。要主动完善新兴经济领域和新技术领域的体制机制，实施受控试点机制，保护经营自由权、财产权和知识产权。 国家资源配置必须以经济社会效益、创造附加值的能力、形成新生产能力的潜力以及辐射带动效应为依据。要坚决重组或终止低效项目和计划，释放被低生产率活动占用的资源。优先安排公共投资，解决基础设施瓶颈问题，连接各增长极，降低物流成本，畅通私人投资渠道。 制定国家计划，发展具有引领作用的企业和基础工业企业。发挥国有企业在战略领域的作用，发展大型私营集团，鼓励企业对外投资，以引进并掌握核心技术和战略性知识产权。优先考虑能够转让技术、培训人才、扶持本土供应商研发的外商直接投资（FDI）项目，将优惠政策与承诺履行情况挂钩，并确保符合相关法律和国际承诺。 推动生产率、质量和竞争力实现根本性转变 越共中央总书记、国家主席苏林建议，在按照产业生态系统和战略价值链重新组织国家生产体系方面实现突破。国家发挥引领、协调和破解瓶颈的作用。大型企业发挥带头作用，连接中小企业、配套工业企业、大学和研究机构。要选择重点发展能够带动生产率提升、夯实能力基础并对国家自主具有重要意义的产业和战略价值链。 贯彻标准和技术规范先行一步的原则。主动预测、适应并协调国际标准，积极参与塑造国际标准，特别是在绿色转型、数字化转型、人工智能、排放和供应链责任等领域。统筹发展国家质量基础设施，提高计量、试验、检验、认可和符合国际标准的认证能力。 推动知识、技术和先进管理方式的传播，将缩小不同企业、地区和经济部门之间的生产率差距，与培育先行企业置于同等重要的位置。公共部门必须在提高生产率和质量方面走在前列。 为确保该提案的质量和进度，越共中央总书记、国家主席苏林要求中央政策与战略部及有关机构充分集中智慧、政治定力和责任担当，制定一份具有战略深度、科学依据扎实、政策举措有突破性、实施切实可行的提案，推动生产率、质量和竞争力实现根本性转变，为实现国家繁荣、强盛的发展愿景作出贡献。（完）
 
-標籤：越南、秘鲁、2027年APEC、APEC越南年、帕特里西亚·拉埃斯·波尔托卡雷罗、越秘合作、亚太自由贸易区、利马路线图、区域互联互通、银发经济
+標籤：越共中央总书记、国家主席、苏林、中央政策与战略部、经济生产率、质量、竞争力国家战略、新纪元
+
+
+---
+### 在经济增长新周期中发挥企业力量
+
+*2026-12-23 19:50｜更新：2026-12-23 20:32*
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jn_KbTGUbmhGFCyUWhFhrfl9JvhLZIMKGcWl8dfhj3XIiDnW0j5EIyHrQhyukavahY5AjLLlQF-8onuPFrL2dE_Off1wi1j7O35nt5N3wwUjA/vnanet_potal-cao-bang-san-xuat-cong-nghiep-tang-truong-kha-9102284.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+越通社河内——投资、贸易以及体制变革正为越南经济步入新增长周期奠定有利基础。然而，为保持可持续发展势头，企业界的主动投资能力、资金使用效率以及提升生产率的能力具有尤为重要的意义。 拓展增长空间
+
+FiinGroup及FiinRatings董事长阮光顺评价称，在投资与贸易的拉动下，越南经济正保持积极发展势头。2026年前9个月，越南国内生产总值（GDP）实现高增长，仅第三季度已达9.95%。前11个月，进出口总额达1.13万亿多美元，同比增长35%，其中出口额达5650亿美元，增长31%。值得关注的是，得益于与人工智能（AI）相关的科技产品需求增加，电子产品对出口额增长的贡献率达61%。国家预算投资资金也增长了20%。
+
+FinSuccess投资股份公司总经理阮诚忠认为，越南正迈向高增长周期，公共投资通过一系列基础设施项目继续发挥重要作用。与此同时，越南投资集团（VIG）代表陈德评价称，体制变革、组织机构改革、证券市场升级以及国际金融中心建设等举措正为经济注入更多新动能。
+
+然而，企业依然面临资金成本和流动性压力。平均贷款利率已从7.85%上升至9.75%。步入2027年，全球贸易、能源价格以及汇率方面的风险可能继续影响生产经营活动。年底资金需求攀升也给银行系统带来额外压力。 将资源转化为生产率 除了融资能力之外，投资资源的利用效率是决定长期增长质量的关键因素。阮诚忠表示，对交通基础设施、海港和能源的投资在初期能够产生强劲动力。然而，在各项工程竣工投入使用后，经济体需要有效利用所形成的优势，以保持发展势头。缩短运输时间、降低物流成本是帮助企业扩大经营规模和提升竞争力的重要条件。 增长质量应体现在生产率和利润率的改善上，而不能仅仅依赖信贷扩张带来的营收增长。此外，发展退出渠道，特别是首次公开募股（IPO），也有助于提升市场对长期投资者的吸引力。 将投资、体制改革和营商环境改善所带来的优势转化为企业的生产率、运营效率和竞争力将是越南迈向两位数可持续增长目标的重要基础。（完）
+
+標籤：投资、贸易、体制变革、越南经济、新增长周期、可持续发展、企业、民营、国有、Nghị quyết 79
 
 
 ---
@@ -50,36 +84,6 @@
 
 
 ---
-### 越南颁发首张加密资产交易平台许可证
-
-*2026-12-28 23:08｜更新：2026-12-28 23:28*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt94fP1iD7TtyAd6ONWStYZwy93j2fh8P48-CD6DembJ_wSWAbRTfgkZqvBNjeR3euw%2Fgiao-dich-ma-hoa.png.webp&q=75"></div>
-
-越通社河内 ——越南财政部已向Sacom加密资产交易平台股份公司（SCEX）颁发加密资产交易市场组织服务许可证，标志着越南加密资产市场试点工作迈出实质性一步。SCEX注册资本为10万亿越盾，获准开展涉及加密资产交易、自营、托管及发行的四大类业务。 2026年12月24日，受财政部长委托，越南国家证券委员会主席武氏真芳根据第05/2025/NQ-CP号决议确立的试点框架，向SCEX签发第01/GP-BTC号加密资产交易市场组织服务许可证。 根据许可证，SCEX总部设在胡志明市，获准开展四项业务，包括组织加密资产交易市场、加密资产自营交易、加密资产托管以及提供加密资产发行平台。该许可证自2026年12月24日起生效。 在财务实力方面，该企业拥有10万亿越盾注册资本，符合第05/2025/NQ-CP号决议的相关要求。值得注意的是，2026年10月22日，SCEX提交的四级信息安全等级保护申报方案已获越南公安部网络安全局批准。大部分投资者资产预计将存放于冷钱包中，交易系统与托管系统实行独立分设，并采用多重身份验证及全天候（24/7）监控机制。 在获得许可证前，SCEX已在胡志明市越南国际金融中心（VIFC-HCM）举办的活动框架下推出了模拟交易应用SCEX Simulator。上线三个多月来，该平台吸引超过6万名投资者参与体验。 据SCEX援引区块链分析公司Chainalysis发布的2025年报告，越南位列全球数字资产普及率最高的五大国家之列，约有1700万人关注或持有数字资产。 获许可证后，SCEX将面向国内外投资者开发产品，重点布局全球市值排名前列的代币（token）；同时在面向外国投资者的产品组合中，重点关注与现实世界资产挂钩的代币化资产（RWA）。 面向机构和企业，SCEX计划为有资产代币化需求的现实世界资产持有者、希望将在海外上市代币迁回国内交易的越南企业，以及有意将客户接入加密资产服务的银行、证券公司和金融平台提供解决方案。 正式上线提供服务的日期及拟纳入交易的加密资产清单，将由SCEX按规定另行公布。（完）
-
-標籤：Sacom、加密资产、交易平台、SCEX、加密资产交易市场、Kinh tế tư nhân、NQ 68
-
-
----
-### 越航将自2027年初起加密胡志明市至金瓯航线
-
-*2026-12-17 16:46｜更新：2026-12-17 16:53*
-
-越南航空集团将于2026年12月24日起恢复胡志明市至金瓯航线，初期每周执飞10班，自2027年初起将增至每周14班。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JmJbRV057cmBBzwiix-v9eWH_rQ5jK9gDBpH1vHOKiCvwE1LwGpL_MrkowQ4AjsaErzdr6g7xx19U4D2f2fm_uewl5eS7u8y8YTT86JcGyplSMzuGPwWczf7F8sjWpFNqBCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-vietnam-airlines-dat-doanh-thu-hop-nhat-hon-114000-ty-dong-trong-9-thang-9123938.jpg.webp&q=75"></div>
-
-越通社河内——越南航空集团（Vietnam Airlines Group）将于2026年12月24日起恢复胡志明市至金瓯航线，初期每周执飞10班，自2027年初起将增至每周14班。 为推进扩建项目，金瓯机场自2025年10月30日起暂停运营。扩建后，该机场将于2026年12月24日恢复运营，并具备接收空客A321客机的能力。越南航空集团将在胡志明市至金瓯航线上同步执飞空客A321和ATR72两种机型。 目前，胡志明市至金瓯航线复航初期单程含税费票价85万越盾（约合人民币218元）起的机票已正式开售。旅客可通过越南航空公司官方网站、手机应用程序、官方售票处及授权代理机构预订机票。 依托新山一国际机场航空中转枢纽，从金瓯出发的旅客可便捷中转至国内外众多目的地。该航线的恢复也帮助游客、企业和投资者前往越南最南端。
-
-金瓯机场扩建后，我们得以执飞载客量更大的机型并加密航班频次，更好满足民众出行需求。越南航空将同地方政府密切配合，共同开发客源市场，高效运营该航线，促进经贸往来并推介金瓯旅游潜力。
-
-2026年，金瓯省预计接待游客约880万人次，同比增长8.6%；旅游总收入约达9.69万亿越盾（约合人民币24.85亿元），同比增长12.8%。该省力争2027年接待游客930万人次，到2030年突破1150万人次。 凭借红树林、白千层林生态系统以及独具特色的南部文化风情，金瓯在吸引生态旅游和体验式旅游客源方面具有显著优势。金瓯角、幽冥下国家公园及各滨海旅游区均是当地极具吸引力的旅游目的地。 飞往金瓯航线的恢复也充分彰显了越南国家航空公司在连接各区域间的骨干作用。越航重视拓展飞往偏远地区、边境地区及岛屿等地方的航线网络，为促进当地经济发展和保障民生福祉作出积极贡献。（完）
-
-標籤：越航、胡志明市至金瓯航线、航空、航线、旅客、旅游、国有经济、国有企业、Nghị quyết 79、Kinh tế nhà nước
-
-
----
 ### 提升水文气象预报能力 为2027 APEC“越南年”提供服务
 
 *2026-12-29 15:23｜更新：2026-12-29 16:34*
@@ -89,22 +93,6 @@
 越通社胡志明市——面对确保水文气象信息，以服务于在安江省富国举行的2027年亚太经合组织（APEC）系列活动的要求，越南水文气象部门正集中提升预报质量、推动观测网络现代化并增强提供专题信息的能力。 越南水文气象局常务副局长黄德强称，2026年，南部水文气象台有效维持了观测、预报和预警工作；密切跟踪天气与水文形势，开展盐度测量与调查，并将数据实时更新至在线盐度监测软件，有效服务于业务工作。 水文气象局领导要求南部水文气象台继续健全组织机构，提升干部队伍素质，按照专业特长和岗位需求合理配置人力资源；巩固观测网络，确保监测数据完整、连续、准确。 同时，南部水文气象台须加强与国家水文气象预报中心、各专业单位及地方政府的协调配合，提升信息服务效能。 南部水文气象台副台长陈文兴表示，2027年，该台将危险天气现象的预报预警确立为重点任务。各水文气象监测站网络运行情况将接受全面排查与监控，及时开展维护保养、零部件与设备更换以及故障排除工作，确保数据传输持续稳定。 该台还注重维持服务器系统、通信线路及备用设备，推进数据采集、处理与共享流程的自动化；同时大力推进科学技术在观测网络管理中的应用，以提高各监测站的运行效率，为南部地区预报预警工作提供稳定可靠的数据。 国家水文气象预报中心副主任黄福林表示，在制定2027年重点任务过程中，水文气象局已将为在富国举行的APEC系列活动提供预报服务列为各直属单位的重要任务之一。为增强活动举办区域的天气监测能力，该局可调配多座移动雷达站，增强对异常天气演变的跟踪与探测能力。 南部水文气象台将与国家水文气象预报中心密切配合，定期制作并更新天气预报信息专报，确保信息的时效性与准确性，为2027年APEC会议的组织与运行提供服务。（完）
 
 標籤：水文气象、富国、APEC、天气监测能力、天气、亚太经合组织、Biến đổi khí hậu、BĐKH
-
-
----
-### 越共中央总书记、国家主席苏林：检查、监督工作要更加主动，助力推动发展
-
-*2026-12-29 15:04｜更新：2026-12-29 15:07*
-
-越通社河内——越共中央书记处12月29日上午在河内召开全国2026年党的检查、监督和纪律工作总结和2027年任务部署会议。越共中央总书记、国家主席苏林主持会议并发表指导性讲话。会议以线下与线上相结合的方式举行，各分会场共吸引近8300名代表出席。 党的检查、监督工作取得进展 越共中央政治局委员、中央书记处常务书记陈锦秀在会议开幕式上发表讲话时强调，2026年，检查、监督工作逐步实现从“检查、处理”向“监督、预防”转变，为建党整党和经济社会发展事业作出了积极贡献。 在听取会议报告和代表意见后，越共中央总书记、国家主席苏林对2026年各级党委、党组织、各级检查委员会以及党的全体检查干部队伍所付出的努力、所展现的责任精神及所取得的工作成果予以肯定和表彰；同时坦诚指出了工作中尚存的不足，要求各地、各机关、各单位及基层党支部立即开展自查自纠，切实克服自身存在的局限。 苏林总书记、国家主席强调，2027年是贯彻落实越共十四大决议的第二年，是必须加速突破以实现整个任期各项目标的关键之年。检查、监督工作必须更加主动、更加深入、更加有效，既要严明纪律规矩，又要助力推动发展。越共中央已较为同步地出台了关于党的检查、监督和纪律工作的新方针和新规定。2027年的工作重点是抓好组织落实，将思维、体制和工作方式上的创新转化为具体成效。 苏林总书记、国家主席要求各级党委、党组织和各级检查委员会大力推进党的建设和发挥党的自我整顿、自我革新、自我完善、自我提升能力，且从每一个党支部、每一个党组织、每一名干部和党员做起。党本身必须具备自我检查、自我监督、自我发现和自我纠正自身局限与缺点的能力。这种能力必须在每一个党组织中建立起来，成为每一名干部、党员的自觉意识，以及党内的一种文化。
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5p01zKvq8u78ghJEVeP9FCW0nRiJlSWj5YKRURuy2cWG/vnanet-to-lam8.jpg.avif?w=1200&ssl=1&quality=75"></div>
-
-越共中央总书记、国家主席苏林发表讲话。图自越通社
-
-苏林总书记要求将检查、监督同严格、全面、严明的党内管理紧密结合起来，绝不允许任何党组织、任何党员处于党的管理、检查和监督之外。 继续大力创新检查、监督方式 苏林总书记、国家主席要求将检查、监督工作同贯彻落实党的大政方针和国家发展任务紧密结合，强调检查、监督计划必须紧贴各级党委的工作议程；坚持关口前移、靠前监督，突出重点开展检查。 每一项重大方针政策都要细化为可检查的任务、可量化的成果。要坚决克服学习贯彻全面、报告写得精美、但实际成效仍显有限的现象。要通过检查、监督，同时发掘好模式、好经验和创新做法，进而予以推广、鼓励和激励。 苏林总书记、国家主席强调，要继续大力创新检查、监督方式，注重预防、早发现和检查后的实际成效。本着务实高效的原则创新检查、监督开展方式，减少不必要的会议、汇报和繁琐程序。加强检查、监察、审计、侦查机关及有关部门之间的协调配合；切实克服结论下得多、但落实不到位的现象，绝不能把出具结论等同于完成检查任务。 苏林总书记、国家主席要求严明党的纪律规矩，保护正确做法，鼓励干部为了共同利益勇于创新。要加强实践总结，持续完善体制机制，推进检查、监督工作现代化；中央检查委员会需同各有关机关配合，深刻总结党的检查、监督和纪律工作实践，为党的总结工作做出贡献。 苏林总书记指出，要建设坚强有力的检查机关，打造一支政治过硬、能力突出、品行廉洁的检查干部队伍。要特别重视提升乡级检查委员会的能力；上级必须经常对基层处理新情况、棘手案件予以指导和支持。各级党委要关心爱护检查干部，加强教育培训，为其圆满完成任务创造良好条件。（完）
-
-標籤：党的检查监督、任务部署、苏林总书记、监督预防、十四大决议、可量化成效、乡级检查能力、新纪元
 
 
 ---
@@ -274,7 +262,7 @@ Maz Asia合资有限责任公司（越南—白俄罗斯合资企业）在兴安
 
 根据 2026 年工作总结和 2027 年任务部署的报告，工贸部已将 4500 多万条工商业经济数据记录与国家数据中心实现同步；并在所有 34 个地方部署了电子商务管理数据系统。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/qJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV/de-an.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV%2Fde-an.png.avif&q=75"></div>
 
 《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
 
@@ -324,7 +312,7 @@ Maz Asia合资有限责任公司（越南—白俄罗斯合资企业）在兴安
 
 回顾越南加入亚太经合组织（APEC）近30年的历程，有几个重要时刻已成为值得自豪的历史记忆：2006年的河内峰会，当时越南刚刚加入世界贸易组织（WTO），以开放市场、融入国际社会的崭新姿态亮相；2017年的岘港峰会，则是在全球化面临诸多挑战和转折的背景下，越南再次展现了出色的组织能力与担当。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt0-RF-rXBXIQweHMdNn113vAyDkoi9XJTzAdrE9BcLqDFPYWIDR2rXSOEGErGXh2Rw/d795fd716b3a8264db2b.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt0-RF-rXBXIQweHMdNn113vAyDkoi9XJTzAdrE9BcLqDFPYWIDR2rXSOEGErGXh2Rw%2Fd795fd716b3a8264db2b.jpg.webp&q=75"></div>
 
 如今，越南第三次接过举办APEC会议的重任。刚刚过去的12月7日至9日，亚太经合组织非正式高官会在嘉莱省举行，正式拉开了越南2027年APEC会议的序幕。
 
@@ -630,7 +618,7 @@ VGC v1.0专用安全芯片。图自Vietnam+
 
 越南航空公司将新增近200个航班，并开通四条连接荣市和海防市与中部以南地区、西原地区以及九龙江三角洲的国内新航线。此外，该公司还在春节假期期间恢复胡志明市至奠边的航线。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JmJbRV057cmBBzwiix-v9eWH_rQ5jK9gDBpH1vHOKiCvwE1LwGpL_MrkowQ4AjsaErzdr6g7xx19U4D2f2fm_uewl5eS7u8y8YTT86JcGyplSMzuGPwWczf7F8sjWpFNqBCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-vietnam-airlines-dat-doanh-thu-hop-nhat-hon-114000-ty-dong-trong-9-thang-9123938.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JmJbRV057cmBBzwiix-v9eWH_rQ5jK9gDBpH1vHOKiCvwE1LwGpL_MrkowQ4AjsaErzdr6g7xx19U4D2f2fm_uewl5eS7u8y8YTT86JcGyplSMzuGPwWczf7F8sjWpFNqBCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-vietnam-airlines-dat-doanh-thu-hop-nhat-hon-114000-ty-dong-trong-9-thang-9123938.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——为迎接2027年丁未春节假期高峰，越南航空公司（Vietnam Airlines，以下简称“越航”）将新增近200个航班，并开通四条连接荣市和海防市与中部以南地区、西原地区以及九龙江三角洲的国内新航线。此外，该公司还在元旦假期期间恢复胡志明市至奠边的航线。 自2027年1月21日至2月20日，越航将开发荣市—邦美蜀航线，每周执行四个往返航班（周二、周四、周五和周日）；荣市—芽庄航线每周执行三个往返航班（周一、周三和周六）；荣市—芹苴及海防—芹苴两条航线均按每天执行一个往返航班。上述四条航线全部使用空客A321客机执飞。 此外，越航将于2027年1月1日和1月3日开发“胡志明市—奠边—河内—胡志明市”航线，以满足人民元旦出行需求，并服务于参加1月1日至4日在奠边省芒峰乡举行的2027年奠边省樱花节的游客。 越航副总经理阮光忠表示：“除增加胡志明市至河内、岘港的航班外，越航还注重加强各地方之间的连接，为民众提供更多选择，节省返乡过年及节后返岗复工的出行时间。越航将继续统筹运力资源，根据旅客实际需求灵活调整执飞计划。” 在2027年1月22日至2月20日（即农历腊月十五至正月十五）的春节高峰期内，越南航空集团（包括越航、太平洋航空和VASCO航空公司）预计将开发1.2万个国内航班，提供超过230万个座位。 此前，越航宣布湿租两架客机（即连同机组人员一起租赁），新增航班近450班和约9万个座位。 在获得主管部门批准的前提下，越南航空集团随时准备在需求旺盛的市场进一步加密航班，特别是临近春节及假期结束后的出行高峰日。 越航建议旅客主动制定飞行计划，灵活选择航班时刻，并通过越航官网、手机应用程序或官方售票处及授权代理商提前购票，以保障自身合法权益，避免误购假票或无效机票。 旅客可通过官网www.vietnamairlines.com、Zalo官方账号（https://zalo.me/3149253679280388721）、越航官方Facebook主页（fb.com/VietnamAirlines）留言，或拨打客服热线1900 1100以及联系官方售票处和授权代理商获取直接咨询与协助。（完）
 
@@ -642,7 +630,7 @@ VGC v1.0专用安全芯片。图自Vietnam+
 
 *2026-12-29 09:53｜更新：2026-12-29 10:22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_Q58co2DxUFBp57UgXLMfX7FeSG65ZrYiFlvLCBsBZaRLkyTrd0KysbchwGCYiFK4WYuCxEttt1tyXs8COTJOCl6nvfFgGy1AuMd22CHCBKy_ODxjMrGlSNFXQY2YtRB5DD8i6p0x_hjooiLpfmlMQ%2Fvnanet_potal-mo-rong-du-dia-tang-truong-thuong-mai-viet-nam-australia-nam-2027-9251555.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_Q58co2DxUFBp57UgXLMfX7FeSG65ZrYiFlvLCBsBZaRLkyTrd0KysbchwGCYiFK4WYuCxEttt1tyXs8COTJOCl6nvfFgGy1AuMd22CHCBKy_ODxjMrGlSNFXQY2YtRB5DD8i6p0x_hjooiLpfmlMQ/vnanet_potal-mo-rong-du-dia-tang-truong-thuong-mai-viet-nam-australia-nam-2027-9251555.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内 ——越南与澳大利亚经贸关系在2026年继续取得积极进展，双边贸易额预计达约170亿美元。然而，为在2027年更有效开发澳大利亚市场潜力，越南企业需提高产品质量、满足严格技术标准并主动应对贸易防卫措施。这是越南驻澳大利亚商务处负责人陈氏清美在接受越通社驻当地记者采访时提出的意见。 陈氏清美表示，过去一年，两国继续巩固经济合作机制，努力实现双边贸易额200亿美元、今后5年双向投资翻倍，并将合作扩大到半导体、人工智能、清洁能源和矿产深加工等新领域的目标。 据越南海关数据，2026年前10个月，双边贸易额达139.4亿美元，较2025年同期增长约20%，其中越南对澳出口达65.7亿美元，进口达73.7亿美元。 陈氏清美表示，许多主要出口商品组取得令人印象深刻的增长，如计算机、电子产品及零部件增长54%，机械、设备增长38%，手机及零部件增长25%。水产品、蔬果和大米出口增长11%—16%，咖啡增长34%，胡椒增长55%。反过来，从澳大利亚进口服务生产的原料和保障能源供应的原料也显著增加，表明两个经济体的高度互补。 2026年，越南驻澳大利亚商务处推进贸易促进、支持市场开放、更新政策和预警出口企业风险。突出印记之一是支持越南鲜柚子进入澳大利亚市场、宣传产品并连接当地进口商。 商务处还配合组织60多家澳大利亚企业代表团于5月赴胡志明市参加2026年Meet Australia活动，以及20多家企业代表团于9月参加在越南举行的国际供应对接系列活动。在澳大利亚，商务处在悉尼Foodservice展览组织宣传越南农产品、食品和饮料，同时为两国建筑材料领域100多家企业对接贸易。 与促进活动并行，商务处还直接支持企业解决通关、检疫、贸易争端和核实伙伴信息等障碍，以降低当地经营风险。 面向2027年，陈氏清美表示，越南商品在澳大利亚增长空间仍很大，得益于双边关系发展顺利和两国共同参加的自由贸易协定优惠。然而，竞争压力和技术壁垒正对企业提出日益高的要求。 为在2027年有效开发澳大利亚市场，她建议企业集中三组措施，包括严格控制质量和生物安全；企业，特别是在建筑材料和钢铁行业，需标准化会计账簿、确保货物原产地和供应链透明化；投资满足绿色标准，符合澳大利亚消费趋势，与管理部门、商务处和行业协会保持联系，以及时掌握政策和技术标准变化。 陈氏清美表示，凭借顺利的双边关系基础，坚持确保产品质量和建立品牌信誉，将是帮助越南商品扩大市场份额并在澳大利亚市场确立可持续地位的关键。（完）
 
@@ -676,35 +664,35 @@ VGC v1.0专用安全芯片。图自Vietnam+
 
 成人礼是嘉莱族男子人生历程中的一项重要仪式，通常在男孩达到成年年龄时举行，以祈求神灵保佑其健康、平安，标志着男孩从少年迈入成年阶段。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN2-oBIYIHHG0_2syLPfV2WpS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_01-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN2-oBIYIHHG0_2syLPfV2WpS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_01-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
 
 得乐省埃苏乡嘉莱族成人礼在得乐省博物馆内再现。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN16wMKG6Rcou4FLLsMxjPapS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_02-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN16wMKG6Rcou4FLLsMxjPapS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_02-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
 
 得乐省埃苏乡A1村的嘉莱族姑娘跳起传统旋舞，庆祝仪式圆满完成。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN3kRNbUDsASebCElpaV3NakS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_03-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN3kRNbUDsASebCElpaV3NakS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_03-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
 
 在得乐省博物馆再现的成人礼吸引游客参与体验，品尝竹竿酒，并获得仪式主持人赠送的铜手镯。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN0GvAm8eEmHW-texgbaBWnVS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_04-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN0GvAm8eEmHW-texgbaBWnVS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_04-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
 
 村民共饮竹竿酒，祝贺男孩步入成年。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN3Wka2lq11DvCqr6D-Z9BnLS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_05-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN3Wka2lq11DvCqr6D-Z9BnLS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_05-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
 
 村民敲响铜锣、跳起传统旋舞，庆祝仪式圆满完成，祝贺男孩正式成年。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN2NzxIfnTLFRFddf-HbFEC_S5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_06-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN2NzxIfnTLFRFddf-HbFEC_S5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_06-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
 
 埃苏乡A1村的锣乐队敲响铜锣，拉开仪式的序幕。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN1lxNLidIlZOmop91W71i4ZS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_07-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN1lxNLidIlZOmop91W71i4ZS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_07-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
 
 小伙子饮用竹竿酒，象征仪式圆满完成。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN3TZ0ePVVgKska5ijpx8sEZS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_08-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN3TZ0ePVVgKska5ijpx8sEZS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_08-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
 
 仪式主持人举行成年确认仪式，并为小伙子戴上铜手镯。图自越通社
 
@@ -843,3 +831,33 @@ VGC v1.0专用安全芯片。图自Vietnam+
 越通社广治省——12月6日晚，2026年越南长山国际越野拉力短道赛（Petrolimex XCR Sprint Cup Vietnam 2026 - Trường Sơn Rally）组委会在广治省举行闭幕式暨颁奖典礼，表彰取得优异成绩的车队和运动员。 在这项首次在越南举办的国际标准拉力短道赛上，泰国车队包揽汽车组前三名，展现出强劲实力；越南车手吴登科及其搭档表现亮眼，最终获得总成绩第八名。 在汽车组方面，泰国Isuzu Suphan Trane Titanium Yokohama Nexter Racing Team车队以37分44秒的总成绩夺得总冠军，亚军和季军同样由泰国车队摘得。由车手吴登科和领航员阮怀南组成的越南Redline 108 Racing车队以42分43秒的总成绩位列第八，并顺利完成全部9个特殊赛段，未出现任何受罚情况。 这一成绩标志着越南车手在逐步适应国际赛事标准、参与国际赛事方面迈出了令人鼓舞的一步。 在摩托车组方面，越南车手阮春添和阮光容分别夺得ADV组和Big ADV组冠军。 车手吴登科表示，希望长山国际越野拉力赛能够在越南每年定期举办，为国内运动员提供切磋交流、提升专业水平的平台，为越南车手进一步征战国际赛事创造条件。 赛事组委会副主任阮青海表示，按照国际标准举办该项赛事有助于越南车手熟悉通用竞赛规则，逐步融入世界赛车运动体系。 2026年越南长山国际越野拉力短道赛于12月2日至6日在广治省举行，隶属日本创办并拥有版权的XCR系列赛事，共吸引包括11支国际车队和5支越南车队在内的16支汽车车队以及34名摩托车手同场竞技。 国际拉力短道赛首次在越南成功举办，不仅为推动越南赛车运动向专业化方向发展奠定基础，还为吸引体育领域投资创造契机，同时向国际友人推介广治省的形象与旅游潜力，助力迎接2027年广治国家旅游年。（完）
 
 標籤：越南车手、国际拉力短道赛、2026年越南长山国际越野拉力短道赛、Nghị quyết 72、Sức khỏe、NQ 72
+
+
+---
+### 越南杂技节目赢得印度观众热烈欢迎
+
+*2026-12-28 23:38｜更新：2026-12-28 23:39*
+
+越南杂技艺术家首次参加2026年Rambo国际马戏节，并留下深刻印象。马戏节由印度最著名杂技团Rambo Circus在该国巡演期间于新德里及其他大城市举办。
+
+越通社河内 ——越南杂技艺术家首次参加2026年Rambo国际马戏节，并留下深刻印象。
+
+马戏节由印度最著名杂技团Rambo Circus在该国巡演期间于新德里及其他大城市举办。
+
+在Talkatora体育馆活动间隙接受越通社记者采访时，Rambo Circus第二代所有者苏吉特·迪利普肯定，越南代表出席是从未有过的事件。印度观众对来自越南的杂技节目给予特别热烈的感情，最明显的证明是，在海得拉巴、浦那、班加罗尔和新德里等大城市所有停靠点，通过观众在线调查和投票系统，越南艺术家组合均出色夺得第一名。
+
+印度观众确实非常喜爱越南艺术家。我们组织了扫码投票比赛，越南杂技艺术家组合在所有地点获得最高票数。在班加罗尔St John剧场，他们甚至获颁纪念奖杯。
+
+Rambo Circus第二代所有者苏吉特·迪利普
+
+越南艺术家黄德胜分享说：“这是我们第一次到印度演出并参加国际马戏节。真的非常意外，因为规模和观众数量如此之多。感谢印度人民给予越南艺术家很多感情。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1X3RRLQEb0F0BlkxoVGyXHmhgLrLBvY7zKfWpvQzW8MK-agrXh2xYrgttauLHi_MRpi3jwudjVWLrqnCY6qQgua-rraqsy22MMJvFw_uknigQ%2Fvnanet_potal-xiec-viet-nam-tao-dau-an-lich-su-chinh-phuc-khan-gia-an-do-9251124-2.jpg.avif&q=75"></div>
+
+越南杂技艺术家顶罐平衡节目获得印度观众青睐。图自越通社
+
+从这一初步成功出发，苏吉特·迪利普表示希望与越方开展更紧密的合作，让印度艺术家赴越南与越南杂技艺术家交流、培训、锻炼技能，从而为参加更大国际杂技赛场做准备。
+
+Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个越南杂技团赴印度重点城市进行大规模巡演，推动这一特色艺术领域交流。（完）
+
+標籤：越南杂技、杂技、马戏、印度观众、第80号决议、NQ80

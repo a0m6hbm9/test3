@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T11:22:35+00:00</updated>
+  <updated>2026-12-29T11:39:58+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -41,14 +41,14 @@
     <published>2026-12-29T05:48:49+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9m223jg817po</id>
-    <title>Putin admits Russian cruise missile entered Finnish airspace</title>
-    <updated>2026-12-28T20:03:17+00:00</updated>
-    <content type="html"><![CDATA[<p>The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.
+    <id>https://www.bbc.co.uk/news/articles/cq999y8ezkxxo</id>
+    <title>Discounter retailer Poundstretcher on brink of administration</title>
+    <updated>2026-12-29T11:34:35+00:00</updated>
+    <content type="html"><![CDATA[<p>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9m223jg817po"/>
-    <summary>The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.</summary>
-    <published>2026-12-28T20:03:17+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq999y8ezkxxo"/>
+    <summary>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.</summary>
+    <published>2026-12-29T11:34:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo</id>
@@ -59,6 +59,26 @@
     <link href="https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo"/>
     <summary>NHS warns festive period seems to increase risk - and sets out the signs to look out for.</summary>
     <published>2026-12-29T03:21:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo</id>
+    <title>Harry Potter series reaches 46.8m global viewers, Skydance says</title>
+    <updated>2026-12-29T11:27:13+00:00</updated>
+    <content type="html"><![CDATA[<p>The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo"/>
+    <summary>The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.</summary>
+    <published>2026-12-29T11:27:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c9m223jg817po</id>
+    <title>Putin admits Russian cruise missile entered Finnish airspace</title>
+    <updated>2026-12-28T20:03:17+00:00</updated>
+    <content type="html"><![CDATA[<p>The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9m223jg817po"/>
+    <summary>The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.</summary>
+    <published>2026-12-28T20:03:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqn00l7z008zo</id>
@@ -79,26 +99,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqkggny12j9ro"/>
     <summary>UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.</summary>
     <published>2026-12-29T11:22:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c68jj8vmkvpko</id>
-    <title>Sheikh Hasina's foiled homecoming tests India's gamble on Bangladesh</title>
-    <updated>2026-12-29T00:02:30+00:00</updated>
-    <content type="html"><![CDATA[<p>Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c68jj8vmkvpko"/>
-    <summary>Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.</summary>
-    <published>2026-12-29T00:02:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c65yyv74y2vqo</id>
-    <title>Sir Tony Robinson to join EastEnders for special appearance</title>
-    <updated>2026-12-28T20:00:02+00:00</updated>
-    <content type="html"><![CDATA[<p>The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c65yyv74y2vqo"/>
-    <summary>The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.</summary>
-    <published>2026-12-28T20:00:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck0jxxxdny65o</id>
@@ -231,14 +231,24 @@
     <published>2026-12-29T07:10:25+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo</id>
-    <title>'Fireball' meteor shower to end the year and start 2027</title>
-    <updated>2026-12-28T14:16:14+00:00</updated>
-    <content type="html"><![CDATA[<p>The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.
+    <id>https://www.bbc.co.uk/news/articles/cq7778nxlre4o</id>
+    <title>Pope welcomes Chow Chow puppy Max to Vatican</title>
+    <updated>2026-12-29T11:19:52+00:00</updated>
+    <content type="html"><![CDATA[<p>The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo"/>
-    <summary>The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.</summary>
-    <published>2026-12-28T14:16:14+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq7778nxlre4o"/>
+    <summary>The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.</summary>
+    <published>2026-12-29T11:19:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqrllxj2xd71o</id>
+    <title>James McClean announces retirement from professional football</title>
+    <updated>2026-12-29T11:09:46+00:00</updated>
+    <content type="html"><![CDATA[<p>McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqrllxj2xd71o"/>
+    <summary>McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.</summary>
+    <published>2026-12-29T11:09:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmzxxkwnzdxro</id>
@@ -251,14 +261,14 @@
     <published>2026-12-29T08:19:48+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqrllxj2xd71o</id>
-    <title>James McClean announces retirement from professional football</title>
-    <updated>2026-12-29T11:09:46+00:00</updated>
-    <content type="html"><![CDATA[<p>McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.
+    <id>https://www.bbc.co.uk/news/articles/c68jj8vmkvpko</id>
+    <title>Sheikh Hasina's foiled homecoming tests India's gamble on Bangladesh</title>
+    <updated>2026-12-29T00:02:30+00:00</updated>
+    <content type="html"><![CDATA[<p>Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqrllxj2xd71o"/>
-    <summary>McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.</summary>
-    <published>2026-12-29T11:09:46+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c68jj8vmkvpko"/>
+    <summary>Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.</summary>
+    <published>2026-12-29T00:02:30+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckvgg58j8rxqo</id>
@@ -281,24 +291,14 @@
     <published>2026-12-29T09:13:04+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o</id>
-    <title>British couple in Iran sign letter appealing for help</title>
-    <updated>2026-12-28T18:24:06+00:00</updated>
-    <content type="html"><![CDATA[<p>The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.
+    <id>https://www.bbc.co.uk/news/articles/c65yyv74y2vqo</id>
+    <title>Sir Tony Robinson to join EastEnders for special appearance</title>
+    <updated>2026-12-28T20:00:02+00:00</updated>
+    <content type="html"><![CDATA[<p>The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o"/>
-    <summary>The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.</summary>
-    <published>2026-12-28T18:24:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do</id>
-    <title>1,000 goals would top winning Ballon d'Or - Ronaldo</title>
-    <updated>2026-12-28T17:40:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do"/>
-    <summary>Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.</summary>
-    <published>2026-12-28T17:40:29+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c65yyv74y2vqo"/>
+    <summary>The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.</summary>
+    <published>2026-12-28T20:00:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -331,16 +331,6 @@
     <published>2026-12-29T09:48:37+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo</id>
-    <title>The potential striker signings that could save a club's season</title>
-    <updated>2026-12-29T08:21:46+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Sport looks at some of the strikers who could be available this January.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo"/>
-    <summary>BBC Sport looks at some of the strikers who could be available this January.</summary>
-    <published>2026-12-29T08:21:46+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o</id>
     <title>Konate on Liverpool exit and wanting to become best in the world</title>
     <updated>2026-12-29T10:11:39+00:00</updated>
@@ -351,6 +341,36 @@
     <published>2026-12-29T10:11:39+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo</id>
+    <title>The potential striker signings that could save a club's season</title>
+    <updated>2026-12-29T08:21:46+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Sport looks at some of the strikers who could be available this January.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo"/>
+    <summary>BBC Sport looks at some of the strikers who could be available this January.</summary>
+    <published>2026-12-29T08:21:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o</id>
+    <title>Pogba urges legends to stop 'killing' Man Utd in media</title>
+    <updated>2026-12-29T11:39:58+00:00</updated>
+    <content type="html"><![CDATA[<p>Former Manchester United midfielder Paul Pogba urges ex-players to stop "killing" the current squad in the media amid the club's struggles this season.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o"/>
+    <summary>Former Manchester United midfielder Paul Pogba urges ex-players to stop "killing" the current squad in the media amid the club's struggles this season.</summary>
+    <published>2026-12-29T11:39:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/rugby-union/articles/cjr442zwnqw6o</id>
+    <title>Misfiring Bath, a Bristol bolter and restart skullduggery - Prem talking points</title>
+    <updated>2026-12-29T10:34:07+00:00</updated>
+    <content type="html"><![CDATA[<p>A festive round of fixtures featured big crowds, big moments and movement among the top four in the Prem.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cjr442zwnqw6o"/>
+    <summary>A festive round of fixtures featured big crowds, big moments and movement among the top four in the Prem.</summary>
+    <published>2026-12-29T10:34:07+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/scorecard/e-237191</id>
     <title>Smith keeps Australia afloat against New Zealand - third Test scorecard</title>
     <updated>2026-12-25T00:00:00+00:00</updated>
@@ -359,15 +379,5 @@
     <link href="https://www.bbc.co.uk/sport/cricket/scorecard/e-237191"/>
     <summary>Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.</summary>
     <published>2026-12-25T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o</id>
-    <title>Second seed Van Veen out after superb Gurney comeback</title>
-    <updated>2026-12-28T23:10:35+00:00</updated>
-    <content type="html"><![CDATA[<p>Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o"/>
-    <summary>Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.</summary>
-    <published>2026-12-28T23:10:35+00:00</published>
   </entry>
 </feed>

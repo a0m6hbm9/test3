@@ -204,49 +204,11 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 
 
 ---
-### 对亨利吉纳辞职表遗憾 张庆信冀冷静重新考虑
-
-*2026-12-28 11:43｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T171851.400.png&q=75"></div>
-
-（古晋28日讯）民进党主席拿督斯里张庆信对拿督亨利吉纳辞去该党署理主席职务深表遗憾，并希望对方能冷静下来，重新考虑辞职决定，同时给予党一些空间，以研究接下来的应对方案。
-
-“我对亨利吉纳辞去署理主席职务感到遗憾，希望他能冷静下来，重新考虑有关决定。之后，我们再研究下一步可采取的行动。”
-
-张庆信今日在砂土保党总部出席砂盟最高理事会会议后，接受媒体访问时，如是表示。
-
-他说，民进党总部已接获亨利吉纳的辞职信，有关事项将提呈该党最高理事会会议，以作进一步讨论。
-
-谈及亨利吉纳在砂新内阁中的职务安排，张庆信透露，民进党早前确实曾推荐亨利吉纳出任砂内阁正部长。
-
-他说，这项推荐符合民进党早前向砂政府提出的要求，即争取一个正部长及两个副部长职务。
-
-不过，他强调，内阁成员的遴选及委任，属于砂总理拿督巴丁宜丹斯里阿邦佐哈里的特权，各方必须尊重砂总理所作出的决定。
-
-“我们确实曾推荐亨利吉纳出任正部长，但砂总理有权遴选他认为适合的人选担任有关职务，而我们必须尊重已作出的决定。”
-
-另一方面，张庆信指出，民进党也必须从整体角度审视该党目前在砂政府中的代表性。
-
-他说，民进党目前拥有6个议席，随着他在联邦政府任职，其余5名议员则留在砂层级服务。
-
-此次民进党在砂新内阁中获得3个职务，相等于该党议员总人数的约50%。
-
-针对亨利吉纳辞职是否会引发党内动荡，张庆信予以否认，并强调民进党内部并不存在任何纷争。
-
-“亨利吉纳目前仍担任砂副部长，可继续在砂政府行政体系中履行职责。”
-
-较早前，随着2026年至2030年任期的砂新内阁阵容公布，亨利吉纳宣布辞去民进党署理主席职务。
-
-亨利吉纳随后在记者会上解释，辞职是为了维护党形象、声誉及内部团结，同时为获擢升为正部长的民进党高级副主席拿督朋光曼吉让路，让后者与党主席携手推动党发展。
-
-
----
 ### ART Samarahan hingga Northbank disasar mula beroperasi April 2027
 
 *2026-12-28 14:27｜Ahmad Burhanuddin*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T222645.895.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222645.895.png&q=75"></div>
 
 KOTA SAMARAHAN, 28 Dis: Perkhidmatan Transit Aliran Autonomi (ART) dari Rembus, Samarahan hingga Northbank di Tabuan disasarkan mula beroperasi pada April 2027, sekali gus memperkukuh sistem pengangkutan awam dan mengurangkan kesesakan lalu lintas.
 
@@ -265,6 +227,32 @@ Menurutnya, keseluruhan rangkaian ART dijangka dapat dihubungkan dalam tempoh em
 Beliau berkata, penggunaan sistem pengangkutan berkenaan yang dilengkapi teknologi moden bukan sahaja meningkatkan kemudahan perjalanan penumpang, malah berpotensi merangsang pembangunan kawasan Samarahan dan kawasan sekitarnya.
 
 Inisiatif itu dijangka memberi pilihan perjalanan yang lebih selesa dan efisien kepada penduduk, khususnya mereka yang berulang-alik antara Samarahan dan Kuching.-TVS
+
+
+---
+### Tolak peluang Borneo Rising, Fadhil rangkul kejuaraan nyanyian MAF26
+
+*2026-12-28 12:00｜Muqri Aziz*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T200023.231.png?w=800&ssl=1&quality=75"></div>
+
+MIRI, 28 Dis: Selepas 15 tahun mengharungi perjalanan dalam bidang nyanyian tanpa pernah bergelar juara, Mohamad Fadhil Hipni akhirnya mengecapi kejayaan sulung apabila dinobatkan sebagai juara Pertandingan Nyanyian Miri Arts Festival 2026 (MAF26).
+
+Lebih bermakna, kejayaan itu hadir selepas beliau sebelum ini terpaksa melepaskan peluang menyertai pertandingan Borneo Rising anjuran Astro meskipun berjaya melepasi peringkat saringan, berikutan kekangan masa.
+
+Fadhil berkata kemenangan tersebut cukup bermakna dalam perjalanan seninya, memandangkan pencapaian terbaik sebelum ini hanya sekadar meraih tempat ketiga dalam pertandingan nyanyian.
+
+Beliau yang juga vokalis Cornbeef Band, kumpulan lima anggota yang ditubuhkan pada 2015, menegaskan tidak pernah berputus asa untuk memburu kejayaan meskipun mengambil masa 15 tahun untuk meraih gelaran juara.
+
+Kemenangan itu melayakkan Fadhil membawa pulang wang tunai RM1,000 berserta sijil penghargaan dan cenderamata.
+
+Sementara itu, Claudius Clayton Weson @ Desit menduduki tempat kedua dan turut memenangi anugerah Persembahan Terbaik dengan membawa pulang wang tunai RM500, sijil serta cenderamata.
+
+Tempat ketiga pula menjadi milik Jecinta Olivia Malina yang menerima sijil penghargaan dan cenderamata.
+
+Pertandingan yang berlangsung pada 22 Disember itu menyaksikan keputusan rasmi diumumkan pada 26 Disember sempena Malam Kemuncak MAF26 di Boulevard Shopping Mall, Miri.
+
+Penganjuran pertandingan berkenaan merupakan antara usaha Miri Arts Festival mengetengahkan bakat dan potensi penggiat seni tempatan, sekali gus memperkaya landskap seni dan budaya bandar raya Miri. – TVS
 
 
 ---
@@ -405,6 +393,44 @@ Inisiatif itu dijangka memberi pilihan perjalanan yang lebih selesa dan efisien 
 他说，尽管自己尚未正式到内政部履职，但已要求相关机构立即采取行动，无须等待。
 
 “我现在要搁置这些政治纷争，并采取实际行动。”
+
+
+---
+### 对亨利吉纳辞职表遗憾 张庆信冀冷静重新考虑
+
+*2026-12-28 11:43｜Jeeridyne*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T171851.400.png?w=800&ssl=1&quality=75"></div>
+
+（古晋28日讯）民进党主席拿督斯里张庆信对拿督亨利吉纳辞去该党署理主席职务深表遗憾，并希望对方能冷静下来，重新考虑辞职决定，同时给予党一些空间，以研究接下来的应对方案。
+
+“我对亨利吉纳辞去署理主席职务感到遗憾，希望他能冷静下来，重新考虑有关决定。之后，我们再研究下一步可采取的行动。”
+
+张庆信今日在砂土保党总部出席砂盟最高理事会会议后，接受媒体访问时，如是表示。
+
+他说，民进党总部已接获亨利吉纳的辞职信，有关事项将提呈该党最高理事会会议，以作进一步讨论。
+
+谈及亨利吉纳在砂新内阁中的职务安排，张庆信透露，民进党早前确实曾推荐亨利吉纳出任砂内阁正部长。
+
+他说，这项推荐符合民进党早前向砂政府提出的要求，即争取一个正部长及两个副部长职务。
+
+不过，他强调，内阁成员的遴选及委任，属于砂总理拿督巴丁宜丹斯里阿邦佐哈里的特权，各方必须尊重砂总理所作出的决定。
+
+“我们确实曾推荐亨利吉纳出任正部长，但砂总理有权遴选他认为适合的人选担任有关职务，而我们必须尊重已作出的决定。”
+
+另一方面，张庆信指出，民进党也必须从整体角度审视该党目前在砂政府中的代表性。
+
+他说，民进党目前拥有6个议席，随着他在联邦政府任职，其余5名议员则留在砂层级服务。
+
+此次民进党在砂新内阁中获得3个职务，相等于该党议员总人数的约50%。
+
+针对亨利吉纳辞职是否会引发党内动荡，张庆信予以否认，并强调民进党内部并不存在任何纷争。
+
+“亨利吉纳目前仍担任砂副部长，可继续在砂政府行政体系中履行职责。”
+
+较早前，随着2026年至2030年任期的砂新内阁阵容公布，亨利吉纳宣布辞去民进党署理主席职务。
+
+亨利吉纳随后在记者会上解释，辞职是为了维护党形象、声誉及内部团结，同时为获擢升为正部长的民进党高级副主席拿督朋光曼吉让路，让后者与党主席携手推动党发展。
 
 
 ---

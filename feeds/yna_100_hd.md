@@ -1,3 +1,21 @@
+### 韩法务部出入境网页遭袭 39.8万条外国人信息被泄
+
+*2026-12-29 20:19｜张黎莉*
+
+韩联社首尔12月29日电 韩国法务部出入境相关网页遭遇外部攻击，约39.8万条外国人个人信息外泄。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122407610001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+资料图片：首尔景福宫附近，大批外国人前来旅游。 韩联社
+
+法务部29日表示，根据迄今对异常访问记录等进行的分析，发现约39.8万条个人信息遭泄露，具体包括1.2万条电子旅行许可（K-ETA）申请信息、约35.2万条签证门户网站的签证申请信息，以及约3.4万条外国人居留服务综合网站“Hi Korea”的外国人居留信息等。
+
+疑似遭泄的信息中包括姓名、出生日期、国籍、护照号码、联系方式等个人信息，以及电子旅行许可、签证申请信息等居留相关信息。但由于各网站要求登记的个人信息项目不同，外泄的个人信息种类也存在差异。
+
+据法务部介绍，电子旅行许可主页本月13日、签证门户网站和Hi Korea网站分别于本月14日遭遇外部攻击，Hi Korea网站19日再次遭攻击。法务部已向疑似个人信息被外泄的相关人员发送通知，告知遭泄的信息项目以及防范发生损失的方法等，并在官方网站上发布了相关公告。法务部还请求警察厅就此事展开调查。（完）
+
+
+---
 ### 韩政府12·29济州航空空难中期调查报告出炉
 
 *2026-12-29 19:39｜张黎莉*
@@ -102,7 +120,7 @@
 
 韩联社首尔12月29日电 古巴驻韩国大使克劳迪奥·蒙松29日在接受韩联社书面采访时就美国打击古巴一事表示，期待国际社会各成员依照国际法和《联合国宪章》，对美国实施的非法且毫无正当理由的军事侵略行为予以谴责。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F19%2FPYH2026101918190001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/19/PYH2026101918190001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：古巴驻韩国大使克劳迪奥·蒙松 韩联社
 
@@ -178,7 +196,7 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 韩圣淑在致悼词时表示，政府在遇难者遗体收敛和给予应有礼遇方面的工作不到位，她代表政府再次致歉。她强调，将彻查事故原因，并明确追究事故善后过程中出现问题所涉及的责任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905980001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122905980001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月29日，在务安机场，韩圣淑在12·29空难两周年悼念活动上向遗属鞠躬致歉。 韩联社
 
@@ -212,7 +230,7 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 韩联社襄阳12月29日电 韩国航司PARATA航空（前身为江原航空）29日表示，公司本月26日至28日邀请十余名中国旅行社代表来韩开展旅游考察交流活动，向其介绍江原道的旅游资源。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229002100881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229002100881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 PARATA航空邀请中国旅游业人士来韩开展旅游考察交流活动。 PARATA航空供图（图片严禁转载复制）
 
@@ -232,7 +250,7 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 农心正在国内外开展丰富多彩的活动，庆祝辛拉面上市40周年。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229001500881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229001500881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 农心在上海虹桥祥源希尔顿酒店打造辛拉面体验区。 农心供图（图片严禁转载复制）
 
@@ -252,7 +270,7 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 据介绍，全国高校学生会联合组织“共同行动”将于31日召开代表会议，商讨后续应对方案。该组织曾于23日在首尔新村举行集会，后行进至汝矣岛国会前。据主办方估算，约8500人参加国会前的集会。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122902030006200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122902030006200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月29日凌晨，江原大学学生大会在该校春川校区举行。 韩联社/江原大学供图（图片严禁转载复制）
 
@@ -278,7 +296,7 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 韩联社首尔12月29日电 韩国海军29日在庆尚南道镇海海军基地为第一代国产护卫舰“釜山”号和“清州”号举行退役仪式。至此，韩国海军9艘蔚山级护卫舰全部退役，负责东、西、南部海域防务的各舰队主力舰均已换装新型护卫舰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229001200881_03_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229001200881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 “釜山”号护卫舰 海军供图（图片严禁转载复制）
 
@@ -302,14 +320,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 
 ---
-### 股市开盘：KOSPI▲42.09
-
-*2026-12-29 09:01｜中文新闻组*
-
-KOSPI开盘报5181.18点，较前一交易日上升42.09点。
-
-
----
 ### 韩外交部：确认在古巴20余名韩公民安全
 
 *2026-12-29 08:30｜李政芸*
@@ -323,6 +333,12 @@ KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229000500881_01_i_P4.jpg&q=75"></div>
 
 12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大天鹅越冬</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
 
 
 ---
@@ -365,6 +381,12 @@ KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122813620001300_P4.jpg&q=75"></div>
 
 12月28日，在中央政府果川办公楼，检察总长人选推荐委员会委员长文武一发言。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大天鹅越冬</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
 
 
 ---
@@ -686,6 +708,20 @@ KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 
 
 ---
+### 股市开盘：KOSPI▲42.09
+
+*2026-12-29 09:01｜中文新闻组*
+
+KOSPI开盘报5181.18点，较前一交易日上升42.09点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大天鹅越冬</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
+
+
+---
 ### 股市开盘：KOSDAQ▲3.83
 
 *2026-12-29 09:01｜中文新闻组*
@@ -859,24 +895,6 @@ KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大天鹅越冬</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
-
-
----
-### 韩法务部出入境网页遭袭 39.8万条外国人信息被泄
-
-*2026-12-29 20:19｜张黎莉*
-
-韩联社首尔12月29日电 韩国法务部出入境相关网页遭遇外部攻击，约39.8万条外国人个人信息外泄。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122407610001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
-
-资料图片：首尔景福宫附近，大批外国人前来旅游。 韩联社
-
-法务部29日表示，根据迄今对异常访问记录等进行的分析，发现约39.8万条个人信息遭泄露，具体包括1.2万条电子旅行许可（K-ETA）申请信息、约35.2万条签证门户网站的签证申请信息，以及约3.4万条外国人居留服务综合网站“Hi Korea”的外国人居留信息等。
-
-疑似遭泄的信息中包括姓名、出生日期、国籍、护照号码、联系方式等个人信息，以及电子旅行许可、签证申请信息等居留相关信息。但由于各网站要求登记的个人信息项目不同，外泄的个人信息种类也存在差异。
-
-据法务部介绍，电子旅行许可主页本月13日、签证门户网站和Hi Korea网站分别于本月14日遭遇外部攻击，Hi Korea网站19日再次遭攻击。法务部已向疑似个人信息被外泄的相关人员发送通知，告知遭泄的信息项目以及防范发生损失的方法等，并在官方网站上发布了相关公告。法务部还请求警察厅就此事展开调查。（完）
 
 
 ---

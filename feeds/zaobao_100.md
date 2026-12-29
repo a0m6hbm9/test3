@@ -1,3 +1,31 @@
+### 松鱼牌黄瓜虾仁水饺被召回 疑含未申报鱼类及牛奶过敏原
+
+*2026-12-29 19:37｜邝瑜慧*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9ef993032ac7cc28e9b339d4b3e74c41c5fe9ce6b626fcd1a5070338931c793b?w=800&ssl=1&quality=75"></div><p align="center"><em>由松鱼业私人有限公司分销的500克装黄瓜虾仁水饺，由于测出含有食物包装上未标明，且可能导致过敏的鱼类与牛奶成分，被新加坡食品局召回。 （新加坡食品局提供）</em></p>
+
+一款本地产的黄瓜虾仁水饺因含有未申报的鱼类与牛奶过敏原，被 新加坡食品局 召回。
+
+食品局星期二（12月29日）发布文告说，召回的是松鱼业私人有限公司（Song Fish Dealer Pte Ltd）分销的500克装冷冻黄瓜虾仁水饺，生产批号为PR5L10，最佳食用期限是2027年4月17日。
+
+由于这款食品中测出食物包装上未标明，且可能导致过敏的鱼类与牛奶成分，当局已指示分销商召回受影响产品。召回工作目前正在进行。
+
+食物中的过敏原可能导致部分人出现 过敏 反应。根据食品条例规定，食品包装标签上须注明含已知会导致过敏的配料，以保护对食物过敏的消费者。
+
+此外，所有预先包装的食品所含成分，必须按重量比例依次在产品标签上列明。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cce76d5e1c34180e29b699dcf3f4ca7f59bf9e8fc3c114fd20dffb74c58e85ad?w=800&ssl=1&quality=75"></div><p align="center"><em>燕麦谷物棒混入金属丝 食品局令召回</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cfbbf12a7d7903c0ce98e5b8ee631a5e9081f97fa0a7b31bcd997e8c99a9a376?w=800&ssl=1&quality=75"></div><p align="center"><em>湿疹膏含强效类固醇等成分 卫科局吁勿购买已用者应尽快求医</em></p>
+
+当局指出，对一般消费者而言，鱼类和牛奶不会带来食品安全风险，只有对鱼类或牛奶过敏或不耐受的人群会受影响。属于后一类情况的消费者，若已购买上述产品，应避免食用。万一已食用，且担心自己的健康状况，应尽早求医。
+
+消费者也可联系上述产品的销售处，进一步了解情况。
+
+標籤：新加坡食品局、过敏、食品安全、召回
+
+
+---
 ### 外交部：新加坡对古巴局势深表关切
 
 *2026-12-29 18:55｜联合早报*
@@ -44,7 +72,7 @@ IHH医疗集团首席资讯官谭维忠星期二（29日）答复《联合早报
 
 谭维忠说，集团已通知相关当局和可能受影响的个人。他也强调，保护病患资料是集团高度重视的责任，集团将继续致力于维持高标准的网络安全防护。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15e8c462e4df3a9a9afb9a582ea256dcd16647f8389ee179bd0fd7ac0bd78cb1&q=75"></div><p align="center"><em>安微尼亚山医院网安事件 约1万2300笔病人资料遭未授权访问</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/15e8c462e4df3a9a9afb9a582ea256dcd16647f8389ee179bd0fd7ac0bd78cb1?w=800&ssl=1&quality=75"></div><p align="center"><em>安微尼亚山医院网安事件 约1万2300笔病人资料遭未授权访问</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aefd974f1fcd71f544d97a99da9284ada5c7586329aced16850674e32877dfa1?w=800&ssl=1&quality=75"></div><p align="center"><em>国立健保集团系统遭未经授权访问 约110万人个人资料恐外泄</em></p>
 
@@ -320,7 +348,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 15:56｜管雅凡*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0de6c1e46f556ffa45eb7bb9148e6562463af950e05bb3402f5cafb6ed924f46%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0de6c1e46f556ffa45eb7bb9148e6562463af950e05bb3402f5cafb6ed924f46?w=800&ssl=1&quality=75"></div>
 
 眼尖女职员避免了潜在窃案的发生，获警表扬。 （取自榜鹅邻里警局脸书）
 
@@ -335,42 +363,6 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 据了解，寿司店随后也就此事报案。记者走访该店时，发现店面外装有至少三个电眼，但值班员工表示不便多谈。警方也在贴文中鼓励零售商牢记“A.S.K.”守则：A即“询问”（Ask），礼貌询问顾客是否需要协助；S是“安全第一”（Safety First），若不确定情况，应向同事寻求协助；K则是“保持关注”（Keep Close），在安全距离内保持关注，以震慑偷窃行为。
 
 標籤：民生民声、零售、偷窃
-
-
----
-### 59岁男挑衅70岁老邻居 打掉三颗牙判监九天
-
-*2026-12-29 15:52｜杨量而*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd01b53bacfa665963cef6efe13de38bd1768344a8796e61d3979c740ab05dd40%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>两人挥拳打架，一人牙齿脱落，一人被测电笔刺伤。 （示意图）</em></p>
-
-两名邻居长期不和，一天在停车场相遇起口角，59岁男子挑衅70岁老伯，双方随后互殴，老伯更掏出测电笔刺向对方腹部及手臂，自己则被打掉三颗牙。
-
-被告谢国华（59岁）早前承认一项蓄意伤人的罪行，被判入狱九天。
-
-这起事件发生在2025年4月30日傍晚6时10分，地点在淡滨尼83街第831座的停车场。
-
-被告与郑春杰（70岁）为邻居，但双方闹翻。事发当天，被告在停车场停车时看到郑春杰，当时被告的妻子也在车上。
-
-被告与郑春杰起口角，还挑衅对方说“如果要打架，等我先停好车”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fcc402663d8dcd98c776d2b87eea9fcf3df8af997dc94f28e2f465233d958993a&q=75"></div><p align="center"><em>疑酒后爆争执 七男芽笼当街混战</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c76e3ae426f079a8962ee921c4796998305cfa6023302d4bb5d423989f57f20&q=75"></div><p align="center"><em>阿叔与邻居爆冲突 亮刀被夺 持串签追人</em></p>
-
-被告停车时，看到郑春杰走向货车，他于是下车向前，两人又吵了起来，随后还上升到肢体冲突。
-
-其间，两人挥拳互揍，当被告后退时，郑春杰在案情中被指逼近并推对方，试图把被告推向墙壁。被告也试图攻击郑春杰脸部，但反遭郑春杰抓着肩膀和头部，推向一辆汽车后方，脸还被揍。
-
-过后，被告击打郑春杰胸部，也两次拳打对方脸部。怎料此时郑春杰涉及从口袋里掏出测电笔，刺向被告腹部，还试图再刺多几下，但被告马上后退。
-
-被告后退的过程中，郑春杰被指继续挥动测电笔，结果刺中被告左右手臂。被告倒地后，郑春杰涉将被告的头部按在地面，并多次击打被告的右腹部。同时，郑春杰也拉扯被告的耳朵，并企图挖其眼窝，被告则用手阻挡。
-
-被告的妻子呼救后，郑春杰才放开被告。两人打架的过程也被被告的妻子录下，当时还有公众报警。
-
-郑春杰过后到医院急诊室看诊，报告显示他上唇挫伤和三颗牙齿脱落。（人名译音）
-
-標籤：民生民声、蓄意伤人、打架
 
 
 ---
@@ -644,6 +636,88 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 
 ---
+### 古巴民众为美军袭击喝彩？核查四组网传“现场”
+
+*2026-12-29 19:38｜黎康*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d4ab210ed12351d6d9243fe1fd7908e3bcd2f03fac1cc7061654530afe167c1c?w=800&ssl=1&quality=75"></div><p align="center"><em>美国对古巴发动军事袭击后，网传古巴民众走上街头欢呼的视频，实际上为AI生成。</em></p>
+
+美国星期一（12月28日）对古巴发动 军事袭击 后，社交媒体上迅速出现大量声称拍摄于古巴的现场画面，有民众涌上街头欢呼的场景，也有夜间爆炸、火光冲天的画面。
+
+SPH事实核查组“非查不可”梳理了四组网传视频发现，有的是人工智能（AI）生成的画面，有的是发生在其他国家的旧视频。确实有古巴裔民众上街庆祝，但地点在美国迈阿密。
+
+一段视频显示，大批民众挥舞古巴国旗、高举标语，相互拥抱庆祝。一部分配文称，这是古巴首都哈瓦那的民众上街，呼吁美国总统特朗普“解放古巴”。
+
+这段视频在X脸书、TikTok、抖音等多个平台流传。短短两天内，仅X上两则分别以英语和西班牙语发布的贴文，浏览量就超过110万。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5da6b3dfbccbcc1b23225bd62dc86d7bc816f37fd3ca4fc41b5c81b94d93da9?w=800&ssl=1&quality=75"></div><p align="center"><em>两个发布同一段视频的账号，对视频的说明截然不同。（X截图）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ec9bbd8bfef3927a0b5c287f67f7d239dcde1bc898379ade3979703f2b4b809?w=800&ssl=1&quality=75"></div><p align="center"><em>几秒之内，视频中人物衣服上文字有小写字母“i”变成大写的“I”。（视频截图）</em></p>
+
+值得注意的是，两个账号对同一段视频给出不同的说明。英语账号配文说，这是古巴民众欢迎美国介入；土耳其语账号则称，这是古巴民众上街抗议美国入侵。
+
+实际上，这段视频在美军发动袭击之前就已开始流传。西班牙埃菲通讯社（EFE）找到的早期版本，发布于当地时间12月27日上午9时。
+
+仔细观察视频，也能发现多处AI生成画面的常见破绽，如人群中出现样貌相似的人物，不同人的拥抱动作相同，一些标语上的文字随着镜头移动而改变等等。
+
+埃菲通讯社驻哈瓦那的记者在报道中也证实，当地并没有发生视频中展示的大规模集会。
+
+在另一段流传的视频中，一名男子站在车上拍摄，街道上挤满欢呼的人群，不少人举起手机。
+
+3:00 AM in Cuba 🇨🇺 and people are flooding the streets in celebration, chanting "USA CHAMPIONS" after the U.S. attack! Wonder why they're so happy 😊 #Cuba pic.twitter.com/hfWq0mN5cx
+
+视频上保留着原发布者的Instagram账号名称。法新社根据这个线索，找到了今年10月25日发布的原视频。
+
+视频拍摄于委内瑞拉，记录的是当地民众欢迎反对派领袖马查多结束流亡、返回祖国的场景。视频中民众挥舞的也是委内瑞拉国旗，而非古巴国旗。
+
+另一端夜间火光冲天的视频，被指是美军袭击古巴的现场画面。
+
+路透社核查证实，这段视频实际上记录的是2025年1月31日美国费城发生的一起坠机事故。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc668ba15f14a5d9abfc767d494589ccbd9a766e0e86f51bb7f0086b79363cb3?w=800&ssl=1&quality=75"></div><p align="center"><em>网传夜间古巴被袭画面，实际为2025年1月美国费城发生的一起坠机事故。（X截图）</em></p>
+
+将视频中的画面截图，再通过搜索引擎进行反向搜图，就能找到事故发生当天发布的相同视频，比这次美国袭击古巴早了近两年。
+
+美国发动袭击后，确实有数百人涌上街头庆祝，但这是在美国佛罗里达州迈阿密的“小哈瓦那”（Little Havana），而非古巴首都哈瓦那。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7a088729cdfaaef44bb38dcdd3577992d3beafc320f8fb84deeafa6641cc6bc8?w=800&ssl=1&quality=75"></div><p align="center"><em>美联社星期一（12月28日）发布美国迈阿密“小哈瓦那”民众涌上街头庆祝的视频。（视频截图）</em></p>
+
+小哈瓦那是美国古巴裔居民的聚居区。美联社和路透社发布的现场视频显示，部分当地居民挥舞古巴和美国国旗，高喊“自由古巴”等口号。
+
+与此同时，路透社也在古巴首都哈瓦那拍摄到数千人响应古巴政府号召，上街抗议美国发动军事袭击的画面。
+
+標籤：非查不可 Check! by SPH、古巴、美国、社交媒体、视频
+
+
+---
+### 澳洲极端高温加剧林火风险 多地或面临断电
+
+*2026-12-29 19:26｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/21f56aa649d1989c9cf653488e4bd6dc398f98b4d5bfbe29334f70b15b712b57?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日，澳洲墨尔本天气炎热，一名观众躺在墨尔本板球场的一排座椅上，当时现场正在进行澳洲和新西兰的板球比赛。 （法新社）</em></p>
+
+（墨尔本综合电） 澳大利亚 多地遭遇极端高温和强风侵袭，林火风险急剧上升，部分地区发布最高级别的“灾难性”火险警报，电力供应也可能受到影响。
+
+澳洲气象局星期二（12月29日）向全国所有州及北领地发布热浪或火险警报。其中，维多利亚州部分地区的风速高达每小时100公里，进一步加剧林火风险。
+
+澳洲第二大城市墨尔本星期二录得39.1摄氏度高温，预计最高气温将达41摄氏度。维州和南澳州部分地区已实施全面禁火令，当局呼吁高风险地区居民撤离住所。墨尔本以西举行的知名音乐节也取消了首两天的活动。
+
+维州乡村消防局局长库克警告：“一旦林火发生并蔓延，极端天气将危及你和家人的生命安全。”
+
+极端高温也给电力供应带来压力。南澳州电力公司说，必要时可能切断部分地区的电力供应，以防输电线路引发林火。维州电力供应商则已启动应急预案，以应对电力设施受损及局部停电的风险。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/059ff744ac2853311f469f8d673e09df587bf4301959e2e8528f129f00868e26?w=800&ssl=1&quality=75"></div><p align="center"><em>气候变暖下的奢华转型：北美滑雪胜地引入再生水造雪</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7418d2103e5d7a44e17659b3939f988f943709d41fc790822032018c06f9b9f9&q=30"></div><p align="center"><em>马国自2021年通报1293起土崩 逾1500地点列高风险区</em></p>
+
+随着全球气候变暖，澳洲人口最稠密地区的林火季正不断延长，火情也趋于猛烈。当局此前警告，今年的厄尔尼诺现象可能是有记录以来最强的一次，恐进一步加剧林火灾情。
+
+2024年的一份独立评估报告估计，到2050年，自然灾害每年可能给澳洲造成超过400亿澳元（约340亿新元）的经济损失，这还未计入气候变化带来的额外影响。
+
+標籤：澳大利亚、野火、极端气候、厄尔尼诺现象、高温、澳洲
+
+
+---
 ### 韩国出入境网站遭攻击 近40万外国人资料恐泄露
 
 *2026-12-29 19:08｜联合早报*
@@ -722,7 +796,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 美军夜袭哈瓦那 五道问题看懂古巴危机走向
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bf74e5bdf90bcc525ce42499da809178c05a5275cd8ffa35aa36632f29bc2fcf?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf74e5bdf90bcc525ce42499da809178c05a5275cd8ffa35aa36632f29bc2fcf&q=75"></div>
 
 克里姆林宫发言人佩斯科夫在电话记者会上说，俄方认为，美古两国应通过对话解决争端。
 
@@ -746,7 +820,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 即将出任参议院外交关系委员会主席的民主党参议员库恩斯已致信鲁比奥，要求他于明年1月27日出席听证会。多名民主党人也要求战争部长赫格塞斯出面说明，若政府高官拒绝作证，国会不排除发出传票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf74e5bdf90bcc525ce42499da809178c05a5275cd8ffa35aa36632f29bc2fcf&q=75"></div><p align="center"><em>美军夜袭哈瓦那 五道问题看懂古巴危机走向</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bf74e5bdf90bcc525ce42499da809178c05a5275cd8ffa35aa36632f29bc2fcf?w=800&ssl=1&quality=75"></div><p align="center"><em>美军夜袭哈瓦那 五道问题看懂古巴危机走向</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c9ad82b440ece559883f37f0df6adddefa52c97522379a8d702632f7be388a5a?w=800&ssl=1&quality=75"></div><p align="center"><em>美军空袭古巴 迈阿密小哈瓦那有人欢庆有人忧</em></p>
 
@@ -832,7 +906,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 美国负责全球公共事务的助理国务卿约翰逊随后在社媒平台X发文说，保障美方人员的安全是国务院的首要任务。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bf74e5bdf90bcc525ce42499da809178c05a5275cd8ffa35aa36632f29bc2fcf?w=800&ssl=1&quality=75"></div><p align="center"><em>美军夜袭哈瓦那 五道问题看懂古巴危机走向</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf74e5bdf90bcc525ce42499da809178c05a5275cd8ffa35aa36632f29bc2fcf&q=75"></div><p align="center"><em>美军夜袭哈瓦那 五道问题看懂古巴危机走向</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/459845fb2d4fcfadc5a27c4fead75a49cd1550e4f94ad260a442496b49283c16?w=800&ssl=1&quality=75"></div><p align="center"><em>美国航空暂停飞往古巴航班至2027年1月1日</em></p>
 
@@ -866,7 +940,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 不过，特朗普承认，美国并没有掌握显示古巴即将发动袭击的情报。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bf74e5bdf90bcc525ce42499da809178c05a5275cd8ffa35aa36632f29bc2fcf?w=800&ssl=1&quality=75"></div><p align="center"><em>美军夜袭哈瓦那 五道问题看懂古巴危机走向</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf74e5bdf90bcc525ce42499da809178c05a5275cd8ffa35aa36632f29bc2fcf&q=75"></div><p align="center"><em>美军夜袭哈瓦那 五道问题看懂古巴危机走向</em></p>
 
 美国哈佛大学古巴研究项目主任德拉富恩特说：“古巴对美国构成军事威胁的说法，很难令人信服。”
 
@@ -896,7 +970,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 这期的早报播客《 东谈西论 》，听主持人 韩咏红 与新加坡优势研究咨询公司创始人兼CEO张帆为你深度解析。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/27c2576ca5c5b4eb83d04c6897fc5fcff6eba2ad916e2011e50c567354c8fa9b?w=800&ssl=1&quality=75"></div><p align="center"><em>美加码对华AI晶片管制 学者：第三方恐陷两难</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27c2576ca5c5b4eb83d04c6897fc5fcff6eba2ad916e2011e50c567354c8fa9b&q=75"></div><p align="center"><em>美加码对华AI晶片管制 学者：第三方恐陷两难</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f42f304603e8fe0c28e7b4eb3514272a9ec78d51c4f6b1852a27a3741ee7ef3&q=75"></div><p align="center"><em>特朗普改口拒签晶片管制法案 警告恐掀第三次世界大战</em></p>
 
@@ -911,56 +985,6 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 纵观天下，监测中国心跳， 国际时事播客《东谈西论》 ，探讨国际热点话题，分析国际时政动态。每周二更新。
 
 標籤：东谈西论、早报播客、Podcast、晶片、芯片、中美关系、科技
-
-
----
-### 中国趁价格下跌买入逾70万吨美国大豆
-
-*2026-12-29 17:53｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e665073735a4978e2203c74c4ed8a1fac8d3c1c652c5f388eebd32c43364855e?w=800&ssl=1&quality=75"></div><p align="center"><em>美国近期推出的人工智能（AI）晶片出口限制措施，虽然恐影响中国采购美国农产品的意愿，但仍有中国国有企业仍趁大豆价格下跌购入。 （路透社档案照片）</em></p>
-
-尽管市场担忧 美国 出台新的 人工智能 （AI）晶片出口限制措施，可能影响中国采购美国农产品的意愿，中国国有企业仍趁大豆价格下跌，隔夜买入多达11船、总计超过70万吨的美国大豆。
-
-路透社报道，三名交易员星期二（12月29日）透露，这批大豆定于明年1月至4月装运。每艘巴拿马型散货船可装载约6万5000吨大豆。
-
-其中一名交易员说：“中国仍须完成既定的2500万吨美国大豆采购目标。”他透露，中国买家趁价格下跌入市采购。
-
-美国总统特朗普星期天（27日）说，他将让一项旨在限制中国获取先进AI晶片的出口管制法案在未经他签署的情况下自动生效。
-
-不过，特朗普批评这项法案无谓地损害美中贸易关系，还会导致中国搁置增购美国农产品的计划，损害美国农民的利益。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f42f304603e8fe0c28e7b4eb3514272a9ec78d51c4f6b1852a27a3741ee7ef3&q=75"></div><p align="center"><em>特朗普改口拒签晶片管制法案 警告恐掀第三次世界大战</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a0df429a2b72b12039d97a52387520bccc2315babbeb85c466f5e66499626db6?w=800&ssl=1&quality=75"></div><p align="center"><em>贸易商：中国一夜采购逾70万吨美国大豆 接近兑现年度承诺</em></p>
-
-中国此前警告，若法案生效，中方可能采取反制措施。
-
-市场担忧这项法案可能削弱中国对美国大豆的需求，导致芝加哥大豆期货价格星期一下跌1.78%，星期二则略有回升。
-
-中国已接近完成在2026至2027销售年度采购2500万吨美国大豆的承诺。交易员估计，在最新一批交易达成前，中国距离采购目标还差250万至300万吨。
-
-標籤：中美贸易、中国、美国、中美关系
-
-
----
-### 印控克什米尔雪崩 四士兵遇难
-
-*2026-12-29 17:16｜联合早报*
-
-印度控制的克什米尔地区遭遇半个多世纪以来最严重的冬季风暴，当地星期一（12月28日）发生雪崩，导致四名印度士兵丧命。印度军方说，四名士兵是在库普瓦拉地区（Kupwara）执行作战任务时遇难。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/33b59b0ed8499b58990357bd963dc758f292315ed2f7e4d0709911fc3bd30c41?w=800&ssl=1&quality=75"></div>
-
-控制的克什米尔地区遭遇半个多世纪以来最严重的冬季风暴，当地星期一（12月28日）发生雪崩，导致四名印度士兵丧命。印度军方说，四名士兵是在库普瓦拉地区（Kupwara）执行作战任务时遇难。
-
-自上星期五（25日）以来，强降雪与暴雨已在克什米尔山谷与周边地区夺走13条人命。图中的斯利那加市（Srinagar）星期天（27日）降下大雪，著名地标拉尔乔克（Lal Chowk）钟楼和周边建筑都覆盖在皑皑白雪中。
-
-当地气象部门把此次风暴归因于从阿拉伯海带来暖湿气流的西风扰动。风暴带来的降雪和降雨量已超过37厘米，是当地56年来的最高纪录。
-
-风暴引发停电，并导致公路受阻，使印控克什米尔地区多地陷入瘫痪。部分地区积雪厚达三米，山体滑坡和雪崩还切断了一些偏远社区与外界的联系。当地机场也因恶劣天气停运三天，星期一才部分恢复。（路透社）
-
-標籤：克什米尔地区、印度、风暴、降雨量
 
 
 ---
@@ -1504,7 +1528,7 @@ FSM Global研究及投资组合管理部研究分析员陈秋伊指出，截至1
 
 *2026-12-29 15:10｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/958cdadca013caf463f82bd67a6c463401afd4043f6b629e50eda032a3d845eb?w=800&ssl=1&quality=65"></div><p align="center"><em>马来西亚万字票诈骗集团肆虐，先对受害者谎称中奖，过后以各种理由诱使对方持续转账，骗取巨额现金。最新中招的是吉隆坡一名70岁的叶姓妇人。 （彭博社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/958cdadca013caf463f82bd67a6c463401afd4043f6b629e50eda032a3d845eb?w=800&ssl=1&quality=70"></div><p align="center"><em>马来西亚万字票诈骗集团肆虐，先对受害者谎称中奖，过后以各种理由诱使对方持续转账，骗取巨额现金。最新中招的是吉隆坡一名70岁的叶姓妇人。 （彭博社）</em></p>
 
 马来西亚一名70岁女子落入诈骗集团圈套，误信自己中了万字票（4D）次奖22万5000令吉（约7万零300新元），多次转账给对方，最终损失3万6050令吉。
 
@@ -2144,6 +2168,42 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 
 
 ---
+### 59岁男挑衅70岁老邻居 打掉三颗牙判监九天
+
+*2026-12-29 15:52｜杨量而*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d01b53bacfa665963cef6efe13de38bd1768344a8796e61d3979c740ab05dd40?w=800&ssl=1&quality=75"></div><p align="center"><em>两人挥拳打架，一人牙齿脱落，一人被测电笔刺伤。 （示意图）</em></p>
+
+两名邻居长期不和，一天在停车场相遇起口角，59岁男子挑衅70岁老伯，双方随后互殴，老伯更掏出测电笔刺向对方腹部及手臂，自己则被打掉三颗牙。
+
+被告谢国华（59岁）早前承认一项蓄意伤人的罪行，被判入狱九天。
+
+这起事件发生在2025年4月30日傍晚6时10分，地点在淡滨尼83街第831座的停车场。
+
+被告与郑春杰（70岁）为邻居，但双方闹翻。事发当天，被告在停车场停车时看到郑春杰，当时被告的妻子也在车上。
+
+被告与郑春杰起口角，还挑衅对方说“如果要打架，等我先停好车”。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/cc402663d8dcd98c776d2b87eea9fcf3df8af997dc94f28e2f465233d958993a?w=800&ssl=1&quality=75"></div><p align="center"><em>疑酒后爆争执 七男芽笼当街混战</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c76e3ae426f079a8962ee921c4796998305cfa6023302d4bb5d423989f57f20?w=800&ssl=1&quality=75"></div><p align="center"><em>阿叔与邻居爆冲突 亮刀被夺 持串签追人</em></p>
+
+被告停车时，看到郑春杰走向货车，他于是下车向前，两人又吵了起来，随后还上升到肢体冲突。
+
+其间，两人挥拳互揍，当被告后退时，郑春杰在案情中被指逼近并推对方，试图把被告推向墙壁。被告也试图攻击郑春杰脸部，但反遭郑春杰抓着肩膀和头部，推向一辆汽车后方，脸还被揍。
+
+过后，被告击打郑春杰胸部，也两次拳打对方脸部。怎料此时郑春杰涉及从口袋里掏出测电笔，刺向被告腹部，还试图再刺多几下，但被告马上后退。
+
+被告后退的过程中，郑春杰被指继续挥动测电笔，结果刺中被告左右手臂。被告倒地后，郑春杰涉将被告的头部按在地面，并多次击打被告的右腹部。同时，郑春杰也拉扯被告的耳朵，并企图挖其眼窝，被告则用手阻挡。
+
+被告的妻子呼救后，郑春杰才放开被告。两人打架的过程也被被告的妻子录下，当时还有公众报警。
+
+郑春杰过后到医院急诊室看诊，报告显示他上唇挫伤和三颗牙齿脱落。（人名译音）
+
+標籤：民生民声、蓄意伤人、打架
+
+
+---
 ### 六旬独居妇卧尸家中 有邻居不知单位住人
 
 *2026-12-29 15:48｜陈秋静*
@@ -2378,7 +2438,7 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 
 *2026-12-29 12:23｜林伟杰*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fcc28e94836ec4b77c46f2f5ad257efdcbf7613d9fc3055d4045714913ee28a1?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡交通部指出，会密切观察我国公民的通勤情况，评估是否有必要提供针对性的援助。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffcc28e94836ec4b77c46f2f5ad257efdcbf7613d9fc3055d4045714913ee28a1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新加坡交通部指出，会密切观察我国公民的通勤情况，评估是否有必要提供针对性的援助。 （档案照片）</em></p>
 
 新柔地铁 票价出炉后，引起跨境通勤者对交通费负担的关注。马来西亚政府正研拟推出月票配套，新加坡政府现阶段则无意提供车资补贴，但官方表示会根据新加坡公民的跨境通勤情况，评估是否有必要提供针对性的援助。
 
@@ -2392,7 +2452,7 @@ RTSO当时指出，公司通过客流研究和财务模型分析，综合考虑�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84810968cd514c8498874b10009fc7da14aa4d97ec06777548d51bba504d244b&q=75"></div><p align="center"><em>新柔地铁公布标准票价 网民算“早坐巴士晚搭地铁”省逾半</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/92bda5618df3f2dc135f698f690749410683576f883c22a40db0b4c1da49a28c?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚拟为新柔地铁推出月票 减轻越堤族负担</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92bda5618df3f2dc135f698f690749410683576f883c22a40db0b4c1da49a28c&q=75"></div><p align="center"><em>马来西亚拟为新柔地铁推出月票 减轻越堤族负担</em></p>
 
 至于我国政府是否也考虑跟进，为新加坡公民提供车资优惠， 交通部 星期二（29日）答复《联合早报》询问时说，目前没有这样的计划，“但政府将密切观察新加坡公民的通勤模式，评估是否有必要提供针对性的支持”。
 
@@ -2636,50 +2696,6 @@ RTSO当时指出，公司通过客流研究和财务模型分析，综合考虑�
 
 
 ---
-### 火针疗法如何操作？中医师演示两种施针手法
-
-*2026-12-28 21:54｜张俊*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9834af8c2a7449fbf806059888cd9894dc3557f27fc98943034940faf0ed4a54%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>火针疗法所用的针具有不同的长短、粗细和形状。图为谭国才医师展示的三种常用火针针具，后方是他多年来收藏的四五十种针灸针具。 （梁麒麟摄）</em></p>
-
-一根长针在酒精灯的火苗上烧得通红，75岁的谭国才医师随即持针，快速掠过病患的手臂。皮肤上没有留下明显痕迹，病患也说没有感到明显疼痛。
-
-这是中医火针疗法的其中一种施针手法，俗称“飞针”。随着政府拟对火针疗法实施管制，一些中医师和病患担心，今后将少了一种治疗病症的选择。
-
-从业31年的谭国才是新加坡中华医学会会员，几乎每星期都为病患施以火针治疗。他借用学会附属诊所，向《联合早报》记者演示不同的火针施针手法。
-
-对于火针疗法的安全性，他说：“保护病患安全有两个层面，不仅要确保治疗手法安全，也要为病患提供最有效的治疗。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F520245873f17d979567ceb0c1184e1df242f4127666d9d3a02a839601f6e75e7&q=75"></div><p align="center"><em>陈慧贞主动配合中医师，向记者演示火针疗法的施针过程。（梁麒麟摄）</em></p>
-
-谭国才指出，火针疗法已有2000多年历史，所用的针具和施针手法不尽相同，须视病患的病情而定。除了不刺破皮肤的“飞针”，另一种常用手法是使用较短、较细的针，快速刺入穴位后拔出。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5553b6cb436c1da23d165ff5dff51f1a35009dac3b478faa5699f8501159d0c7&q=75"></div><p align="center"><em>“不得使用”火针引争议 中医管委会行文改为“必须避免”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc634b7909bb9db9583fdc5940b83b039a92b27a7d5734c08c6712a7a8b1601fc&q=75"></div><p align="center"><em>本地明年起禁用火针等高风险中医疗法 业者看法不一</em></p>
-
-据他解释，火针借助高温刺激穴位、温通经络，对某些病症的疗效比普通针灸更显著，常用于治疗中风后遗症、湿疹、带状疱疹和静脉曲张等病症。
-
-在演示第二种施针手法时，64岁病患陈慧贞的皮肤上留下轻微针痕，谭国才随即涂药，以防感染。他说，针痕一般会在数天至两周内消退。
-
-他认为，火针的疗效难以取代，若今后不能再使用火针，只能改用普通针灸、推拿或中药等方法，他估计，疗效将至少打五折。
-
-陈慧贞2020年中风，到莱佛士医院就诊后，仍受面瘫和手指活动不灵活等后遗症困扰。她后来接受三四次火针治疗，自觉症状明显改善。
-
-她说：“如果明年起不能用火针，那将是新加坡人的遗憾……中风和慢性病对整个家庭都是折磨。”
-
-陈慧贞的丈夫沈来发（71岁）也曾接受火针治疗。他说，自己的后脑勺2017年长出一个肿块，后来逐渐增大至鹌鹑蛋般大小。两年前，他接受火针治疗后，肿块消退。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b6ab7f4fbc1909fb6768200a44d4510a61d418b2fc75a18acf2a37236c8337c&q=75"></div><p align="center"><em>2017年，沈来发的后脑勺长出一个肿块，后来逐渐增大至鹌鹑蛋般大小。两年前，他接受火针治疗后，肿块消退。（梁麒麟摄）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1382833613d6db2bb4b3d3afdc9cc2c53bcf53a7af6e3532cef3adb1d7195af6&q=75"></div><p align="center"><em>陈慧贞的丈夫沈来发借助道具，向记者比划两年前长在后脑勺的肿块有多大。（梁麒麟摄）</em></p>
-
-他说：“火针是几千年历史的宝，如果禁用，是新加坡人没福气。”
-
-標籤：中医、针灸
-
-
----
 ### 王毅：中国大国强国外交进入更有作为新阶段
 
 *2026-12-29 15:56｜联合早报*
@@ -2814,13 +2830,13 @@ RTSO当时指出，公司通过客流研究和财务模型分析，综合考虑�
 
 *2026-12-29 14:29｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d5dde7975378c05d89c16b383f08de01a2cfbfb5e70bc3cad0e950e30299eb76?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾海巡署计划增建大型巡防舰，研发更多低致命性武器，以应对中国大陆海上民兵的灰色地带行动。图为台湾海巡署“高雄舰”2016年11月29日在南海太平岛附近海域参加救援演习。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d5dde7975378c05d89c16b383f08de01a2cfbfb5e70bc3cad0e950e30299eb76?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾海巡署计划增建大型巡防舰，研发更多低致命性武器，以应对中国大陆海上民兵的灰色地带行动。图为台湾海巡署“高雄舰”2016年11月29日在南中国海太平岛附近海域参加救援演习。 （路透社档案照）</em></p>
 
-台湾海巡署已将具有党政背景的中国大陆船舶列入监控名单，并计划增建大型巡防舰、研发更多低致命性武器和配备舰载无人机，以应对大陆海上民兵的灰色地带行动。
+（台北综合讯）台湾海巡署已将具有党政背景的中国大陆船舶列入监控名单，并计划增建大型巡防舰、研发更多低致命性武器和配备舰载无人机，以应对大陆海上民兵的灰色地带行动。
 
 综合台湾《联合报》和香港《南华早报》报道，台湾海巡署近期向立法院提交《海上民兵具体应对策略与标准作业程序》报告，披露上述应对措施。
 
-海巡署指出，大陆渔船异常集结及疑似海上民兵的行动，已成为大陆“灰色地带袭扰的重要样态”，对台湾周边海域秩序、渔民作业安全及台湾整体安全构成重大影响。
+台湾海巡署指出，大陆渔船异常集结及疑似海上民兵的行动，已成为大陆“灰色地带袭扰的重要样态”，对台湾周边海域秩序、渔民作业安全及台湾整体安全构成重大影响。
 
 海巡署称，大陆海上民兵多以渔船或民用船舶为掩护，平时从事捕鱼活动，必要时则接受政府组织、指挥或动员，配合大陆海警和海军开展灰色地带行动。这类行动具有民用掩护、任务协同和模糊归责等特点。
 
@@ -2832,15 +2848,15 @@ RTSO当时指出，公司通过客流研究和财务模型分析，综合考虑�
 
 海巡署研判，这些行动可能旨在彰显海上存在、测试台湾的监侦和执法反应、压缩台湾渔民的作业空间，并在必要时配合大陆海警或海军执行监视、通报、阻滞和牵制等任务。
 
-海巡署透露，已将具有党政背景的大陆船舶列入监控名单。一旦雷达或海情系统侦测到这些船舶驶入台湾周边海域，便会自动发出警报，以便通报相关部门并派遣舰艇赶赴现场处置。
+海巡署透露，已将具有党政背景的大陆船舶列入监控名单。一旦雷达或海情系统侦测到这些船舶驶入台湾周边海域，便会自动发出警报，以便通报相关部门并派遣舰艇到现场处置。
 
 海巡署目前拥有30艘大型舰船，未来将陆续建造新式大型巡防舰，以增强应对恶劣海况的能力和威慑力。海巡署也正与台湾中山科学研究院等机构合作研发低致命性武器，并计划配备舰载无人机。
 
-据《联合报》12月26日报道，台湾中科院已向海巡署交付的低致命性武器，包括“镇海”火箭系统使用的音爆弹、激光眩目系统、便携式漆弹和“臭弹”发射系统，以及配备低致命性专用弹药的榴弹枪和手枪等。
+据《联合报》报道，台湾中科院已向海巡署交付的低致命性武器，包括“镇海”火箭系统使用的音爆弹、激光眩目系统、便携式漆弹和“臭弹”发射系统，以及配备低致命性专用弹药的榴弹枪和手枪等。
 
 除了台湾海巡署所指的海上民兵活动，中国大陆近期也加强在台湾周边海域的海事执法。
 
-中国大陆交通运输部上星期六（12月26日）结束今年第二次在台湾以东海域开展的海上交通专项执法行动。新华社报道，为期四天的行动总航程达1075海里，累计点验过往船舶205艘次。
+中国大陆交通运输部上星期六（12月26日）结束今年第二次在台湾以东海域开展的海上交通专项执法行动。据新华社报道，为期四天的行动总航程达1075海里，累计点验过往船舶205艘次。
 
 中国大陆称，此次执法行动是针对日本和菲律宾单方面宣布启动台湾以东海域划界谈判所采取的必要行动，指日菲此举严重侵犯中国领土主权和海洋权益。台湾外交部则批评大陆干扰航行自由，破坏区域稳定。
 
@@ -3090,6 +3106,56 @@ RTSO当时指出，公司通过客流研究和财务模型分析，综合考虑�
 
 
 ---
+### 中国趁价格下跌买入逾70万吨美国大豆
+
+*2026-12-29 17:53｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e665073735a4978e2203c74c4ed8a1fac8d3c1c652c5f388eebd32c43364855e?w=800&ssl=1&quality=75"></div><p align="center"><em>美国近期推出的人工智能（AI）晶片出口限制措施，虽然恐影响中国采购美国农产品的意愿，但仍有中国国有企业仍趁大豆价格下跌购入。 （路透社档案照片）</em></p>
+
+尽管市场担忧 美国 出台新的 人工智能 （AI）晶片出口限制措施，可能影响中国采购美国农产品的意愿，中国国有企业仍趁大豆价格下跌，隔夜买入多达11船、总计超过70万吨的美国大豆。
+
+路透社报道，三名交易员星期二（12月29日）透露，这批大豆定于明年1月至4月装运。每艘巴拿马型散货船可装载约6万5000吨大豆。
+
+其中一名交易员说：“中国仍须完成既定的2500万吨美国大豆采购目标。”他透露，中国买家趁价格下跌入市采购。
+
+美国总统特朗普星期天（27日）说，他将让一项旨在限制中国获取先进AI晶片的出口管制法案在未经他签署的情况下自动生效。
+
+不过，特朗普批评这项法案无谓地损害美中贸易关系，还会导致中国搁置增购美国农产品的计划，损害美国农民的利益。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f42f304603e8fe0c28e7b4eb3514272a9ec78d51c4f6b1852a27a3741ee7ef3&q=75"></div><p align="center"><em>特朗普改口拒签晶片管制法案 警告恐掀第三次世界大战</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a0df429a2b72b12039d97a52387520bccc2315babbeb85c466f5e66499626db6?w=800&ssl=1&quality=75"></div><p align="center"><em>贸易商：中国一夜采购逾70万吨美国大豆 接近兑现年度承诺</em></p>
+
+中国此前警告，若法案生效，中方可能采取反制措施。
+
+市场担忧这项法案可能削弱中国对美国大豆的需求，导致芝加哥大豆期货价格星期一下跌1.78%，星期二则略有回升。
+
+中国已接近完成在2026至2027销售年度采购2500万吨美国大豆的承诺。交易员估计，在最新一批交易达成前，中国距离采购目标还差250万至300万吨。
+
+標籤：中美贸易、中国、美国、中美关系
+
+
+---
+### 印控克什米尔雪崩 四士兵遇难
+
+*2026-12-29 17:16｜联合早报*
+
+印度控制的克什米尔地区遭遇半个多世纪以来最严重的冬季风暴，当地星期一（12月28日）发生雪崩，导致四名印度士兵丧命。印度军方说，四名士兵是在库普瓦拉地区（Kupwara）执行作战任务时遇难。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/33b59b0ed8499b58990357bd963dc758f292315ed2f7e4d0709911fc3bd30c41?w=800&ssl=1&quality=75"></div>
+
+控制的克什米尔地区遭遇半个多世纪以来最严重的冬季风暴，当地星期一（12月28日）发生雪崩，导致四名印度士兵丧命。印度军方说，四名士兵是在库普瓦拉地区（Kupwara）执行作战任务时遇难。
+
+自上星期五（25日）以来，强降雪与暴雨已在克什米尔山谷与周边地区夺走13条人命。图中的斯利那加市（Srinagar）星期天（27日）降下大雪，著名地标拉尔乔克（Lal Chowk）钟楼和周边建筑都覆盖在皑皑白雪中。
+
+当地气象部门把此次风暴归因于从阿拉伯海带来暖湿气流的西风扰动。风暴带来的降雪和降雨量已超过37厘米，是当地56年来的最高纪录。
+
+风暴引发停电，并导致公路受阻，使印控克什米尔地区多地陷入瘫痪。部分地区积雪厚达三米，山体滑坡和雪崩还切断了一些偏远社区与外界的联系。当地机场也因恶劣天气停运三天，星期一才部分恢复。（路透社）
+
+標籤：克什米尔地区、印度、风暴、降雨量
+
+
+---
 ### 哈西娜现身印孟边境 孟加拉批印度或暗中协助
 
 *2026-12-29 17:13｜联合早报*
@@ -3170,7 +3236,7 @@ RTSO当时指出，公司通过客流研究和财务模型分析，综合考虑�
 
 *2026-12-29 15:03｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/157e52606e3fedee6494dabf8d49816a4b7982292e84e25670eab6a8ceac89e9?w=800&ssl=1&quality=75"></div><p align="center"><em>美国联邦调查局指朝鲜2026年10月从加密货币交易所币安窃取价值超过60亿美元（约78亿新元）的加密资产。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F157e52606e3fedee6494dabf8d49816a4b7982292e84e25670eab6a8ceac89e9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国联邦调查局指朝鲜2026年10月从加密货币交易所币安窃取价值超过60亿美元（约78亿新元）的加密资产。 （路透社档案照片）</em></p>
 
 韩国国家情报院估计， 朝鲜 2026年从海外企业窃取总值9.3万亿韩元（约91亿新元）的虚拟资产，金额创历来新高。
 
@@ -3182,9 +3248,9 @@ RTSO当时指出，公司通过客流研究和财务模型分析，综合考虑�
 
 2026年，黑客的攻击目标包括韩国政府机构和关键设施，以及制造业和国防领域的民营企业。他们利用软件或安全设备的漏洞发动攻击，或通过供应商防护较弱的网络入侵目标系统。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a410602e5f536d83e0d1e913eab9634b6adeb42f12ee21104255dfc4361c2fd?w=800&ssl=1&quality=75"></div><p align="center"><em>美媒揭朝鲜黑客借助AI行窃 逾1400人受害</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a410602e5f536d83e0d1e913eab9634b6adeb42f12ee21104255dfc4361c2fd&q=75"></div><p align="center"><em>美媒揭朝鲜黑客借助AI行窃 逾1400人受害</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ebecddbefbb6fed5fb83e19d95d2206fb36d5d8ac08ac39c09959d78686b993?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年加密货币失窃额达100亿美元 创历年最高纪录</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ebecddbefbb6fed5fb83e19d95d2206fb36d5d8ac08ac39c09959d78686b993&q=75"></div><p align="center"><em>2026年加密货币失窃额达100亿美元 创历年最高纪录</em></p>
 
 国情院说，黑客更多地利用恶意代码或未经授权的访问方式发动攻击，对电邮攻击的依赖则有所减少。
 
@@ -3200,7 +3266,7 @@ RTSO当时指出，公司通过客流研究和财务模型分析，综合考虑�
 
 *2026-12-29 14:34｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a0dea744243d5d8bf640e4817b08e5f9f696a184f41869672ef5e3f4cb358d8b?w=800&ssl=1&quality=75"></div><p align="center"><em>霍尔木兹海峡水域 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa0dea744243d5d8bf640e4817b08e5f9f696a184f41869672ef5e3f4cb358d8b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>霍尔木兹海峡水域 （路透社）</em></p>
 
 韩国国会批准延长海军清海部队的派驻期限至2027年底，并将行动范围扩大至更靠近霍尔木兹海峡的阿曼以南海域。
 
@@ -3212,11 +3278,11 @@ RTSO当时指出，公司通过客流研究和财务模型分析，综合考虑�
 
 韩国政府在动议中指出，伊朗封锁霍尔木兹海峡，导致联军从索马里附近海域的反海盗行动中抽调兵力，造成海盗活动激增，因此有必要加强监视和应对水雷的能力。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa93976093695ce7f804eaa1d99189486f642a92918dcc7bc782f566ae4cc5e9?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗警告韩国扩大海军行动恐加剧中东紧张</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa93976093695ce7f804eaa1d99189486f642a92918dcc7bc782f566ae4cc5e9&q=75"></div><p align="center"><em>伊朗警告韩国扩大海军行动恐加剧中东紧张</em></p>
 
 海运受阻迫使卡塔尔转型中间商 向美国采购天然气转售
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/209086dabedad180cad506849a4c0b5f5838aefb2766ac800546af4ed7441681?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F209086dabedad180cad506849a4c0b5f5838aefb2766ac800546af4ed7441681&q=75"></div>
 
 清海部队自2009年起驻扎在亚丁湾，接下来将增配一架海上巡逻机和无人反水雷装备，兵力上限为395人。
 
@@ -3232,7 +3298,7 @@ RTSO当时指出，公司通过客流研究和财务模型分析，综合考虑�
 
 *2026-12-29 14:29｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9194e61df5df6ebcf99b5cbbc799d08875b7970aca682a3b03be540621e4b5a5?w=800&ssl=1&quality=75"></div><p align="center"><em>BBC报道，数码地面电视服务系统存在两个类似“千年虫”的软件缺陷，导致非通过互联网收看电视节目的电视机在2038年停止运作。受影响者料多数是低收入和年长者。 （欧新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9194e61df5df6ebcf99b5cbbc799d08875b7970aca682a3b03be540621e4b5a5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>BBC报道，数码地面电视服务系统存在两个类似“千年虫”的软件缺陷，导致非通过互联网收看电视节目的电视机在2038年停止运作。受影响者料多数是低收入和年长者。 （欧新社）</em></p>
 
 由于两个类似“千年虫”（Y2K bugs）的软件缺陷，英国数以百万计的电视机可能在2038年无法正常运作。
 
@@ -3246,7 +3312,7 @@ DTT信号通过天线和机顶盒传送至家庭，而BBC iPlayer、Netflix和Fr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5b954189119795a5eac665c2fa80b22f363b65ab539ad356017b077ac844d6d4&q=75"></div><p align="center"><em>DeepSeek研究员：AI明年底将强大到难以想象</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/439d8e472e5706da019c96a900058c3061b5b4f6a3e56b34af42af3ce86096e0?w=800&ssl=1&quality=75"></div><p align="center"><em>当电脑把2000年认作1900年 千年虫惊魂一夜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F439d8e472e5706da019c96a900058c3061b5b4f6a3e56b34af42af3ce86096e0&q=75"></div><p align="center"><em>当电脑把2000年认作1900年 千年虫惊魂一夜</em></p>
 
 近期发布、关于BBC未来的白皮书曾间接提及这一问题。随着宽带和卫星覆盖不断改善，DTT信号预计将在下个十年的某个时点关闭。观众将分阶段迁移至互联网电视（即IPTV），如同2007年首次从模拟电视（analog TV）大规模转向数码电视。
 
@@ -3276,7 +3342,7 @@ BBC认为，既然部分DTT电视机反正都得更换，那么在2034年关闭D
 
 *2026-12-29 13:48｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a596cb15858059c5ae5b0eab053d5ead9861ca21543274bb21ed80ff5487fd9a?w=800&ssl=1&quality=75"></div><p align="center"><em>Polymarket称，公司一直致力于侦测和遏制内幕交易，并向执法和监管机构举报可疑账户。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa596cb15858059c5ae5b0eab053d5ead9861ca21543274bb21ed80ff5487fd9a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>Polymarket称，公司一直致力于侦测和遏制内幕交易，并向执法和监管机构举报可疑账户。 （路透社档案照片）</em></p>
 
 数据分析公司BETINT的一份报告显示，美军空袭古巴前，预测市场平台Polymarket的61个新注册账户押注美国将袭击古巴，引发有人利用军事机密下注的疑虑。
 
@@ -3312,7 +3378,7 @@ Polymarket此前说，公司致力于侦测和遏制内幕交易，并与执法�
 
 *2026-12-29 13:44｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/be192c58e77589805fa6d83a0b701b2737eb3a9456978881780181c48ea9aab5?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe192c58e77589805fa6d83a0b701b2737eb3a9456978881780181c48ea9aab5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 韩国通胀居高不下，首尔政府宣布，计划每两年根据通胀情况调整一次税级区间，将所得税与物价挂钩，以回应民间对实际收入停滞，税负却被加重的抱怨。 （法新社）
 
@@ -3328,11 +3394,11 @@ Polymarket此前说，公司致力于侦测和遏制内幕交易，并与执法�
 
 生活费上涨推动消费转变 韩国二手时尚走向主流
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1f3220561c6fb220f57a1803fb1f9c6d20f3e85cf4e8fc3686c69227700aa34?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1f3220561c6fb220f57a1803fb1f9c6d20f3e85cf4e8fc3686c69227700aa34&q=75"></div>
 
 韩国高龄就业人数首破1000万 近七成希望工作至74岁
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/84b5dbd1cf9cda0b85db108604289dc89aeb839ab434257557a60492ca33aa1c?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84b5dbd1cf9cda0b85db108604289dc89aeb839ab434257557a60492ca33aa1c&q=75"></div>
 
 拟议的税改须经国会批准，并将从2027年起生效。
 
@@ -3344,7 +3410,7 @@ Polymarket此前说，公司致力于侦测和遏制内幕交易，并与执法�
 
 *2026-12-29 13:41｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc14c3d183843067469c09c4ce52b224b7c98224e02c33e7c6389300677bcb05?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc14c3d183843067469c09c4ce52b224b7c98224e02c33e7c6389300677bcb05%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 俄乌在圣诞节短暂的停火后恢复交火。在乌克兰首都基辅，一名消防员为被俄方击中燃烧的车辆灭火。 （法新社）
 
@@ -3364,7 +3430,7 @@ Polymarket此前说，公司致力于侦测和遏制内幕交易，并与执法�
 
 斯洛伐克总理会晤普京 吁俄乌增加停火次数
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec991216f73602d1ba06ea38ea729b54769dfb3b2a6ea3d712b7939d7c50fb3e?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec991216f73602d1ba06ea38ea729b54769dfb3b2a6ea3d712b7939d7c50fb3e&q=75"></div>
 
 面对外交僵局和战事持续，华盛顿选择将重点放在战俘交换，以及计划在年末假期实施的三次短暂停火上。
 
@@ -3422,76 +3488,10 @@ Polymarket此前说，公司致力于侦测和遏制内幕交易，并与执法�
 
 事发时，列车上有21名乘客和五名乘务人员。27岁的列车司机脸部被玻璃碎片划伤，初步判断伤势轻微。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/205977316208f8d318208128c6897f38bbd49465979183e1058c1ee0e0726115?w=800&ssl=1&quality=75"></div><p align="center"><em>东京晴空塔附近列车脱轨五人受伤 往返成田机场路线延误</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F205977316208f8d318208128c6897f38bbd49465979183e1058c1ee0e0726115&q=75"></div><p align="center"><em>东京晴空塔附近列车脱轨五人受伤 往返成田机场路线延误</em></p>
 
 JR四国在官网发布的列车运行通告显示，事故发生在予赞线香西站和鬼无站之间，导致高松站至坂出站之间的双向列车服务暂停，多趟列车延误或取消。
 
 JR四国于日本时间下午2时20分更新通告，预计列车服务将在下午3时（新加坡时间下午2时）左右恢复，具体时间视抢修进度而定。
 
 標籤：日本、意外、铁路
-
-
----
-### 南苏丹将迎独立后首次大选 总统基尔启动竞选
-
-*2026-12-29 11:03｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb2c441cd6ecad60c9bcd4ecc3b9ac4b091d4d42a84a8c8edead9502e6ca11ef%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，南苏丹前副总统伊加出席在首都朱巴国家体育场举行的基尔总统竞选活动启动仪式。 （路透社）</em></p>
-
-南苏丹总统基尔正式启动竞选活动，迎战定于2027年2月举行的全国大选。这将是南苏丹自2011年脱离苏丹独立以来首次举行全国大选。
-
-路透社报道，现年75岁的基尔（Salva Kiir）星期一（12月28日）启动竞选活动。他自南苏丹独立以来一直执政。
-
-南苏丹选民将选出总统和国会议员，取代自2018年长达五年的内战结束以来执政的过渡政府。
-
-过渡政府此前以筹备工作不足为由，先后推迟原定于2022年、2024年和2026年12月举行的选举。
-
-南苏丹选举委员会星期天（27日）初步批准包括基尔在内的九人参选，并驳回另外九人的参选申请。最终候选人名单预计于2027年1月18日公布。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68b353d59c4b56aacfc01797533c34fb0a0b95f0c60f867dac207a12a990468e&q=75"></div><p align="center"><em>全球饥饿危机恶化 联合国警告五国面临最严峻威胁</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef6efa37b58d7efdc996267bec8cf3f2e709d3e88ee2aca38821093ec263386f&q=75"></div><p align="center"><em>南苏丹首次全国大选推迟至明年2月举行</em></p>
-
-基尔在内战期间的对手马沙尔（Riek Machar）并未参选。马沙尔在内战结束后出任过渡政府第一副总统。
-
-马沙尔自2025年3月起遭软禁，随后因涉嫌参与袭击南苏丹军人的行动而被控叛国罪。他否认有关指控。
-
-联合国数据显示，南苏丹政府军与反对派武装再度爆发冲突，2026年以来已造成超过1000人死亡，约46万5000人流离失所。
-
-全球粮食安全监测机制“粮食安全阶段综合分类”（IPC）旗下的饥荒审查委员会上周警告，南苏丹琼莱州（Jonglei）三个地区很可能在2026年12月至2027年3月底期间发生饥荒。
-
-標籤：大选、投票
-
-
----
-### 斯洛伐克总理会晤普京 吁俄乌增加停火次数
-
-*2026-12-29 10:39｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b6949dd3a5fd4c815f5325051de7eb593b03a52d8c0c98346b8437769ba3a0a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，俄罗斯总统普京与斯洛伐克总理菲佐在莫斯科克里姆林宫握手。这是菲佐三年来第四次访问莫斯科。 （法新社）</em></p>
-
-斯洛伐克总理菲佐在莫斯科会晤俄罗斯总统普京时，建议俄罗斯和乌克兰更频繁地停火和交换战俘。
-
-路透社报道，菲佐星期一（12月28日）会后在脸书发布视频说：“在讨论乌克兰战争时，我多次向俄罗斯总统建议，像过去几天和几周那样，更频繁地停火和交换战俘。”
-
-彭博社报道，这是菲佐2026年第二次到莫斯科与普京会面，也是他三年来第四次访问莫斯科。自俄罗斯2022年全面入侵乌克兰以来，欧盟成员国领导人鲜少访问莫斯科。
-
-普京在会谈前对菲佐说，他理解菲佐此行是为了维持双边关系而作出的个人决定，并认为此行也有助于为俄罗斯全面恢复与欧洲各国的关系奠定基础。
-
-菲佐一向对普京持友好态度，主张与莫斯科就能源供应和经济合作展开对话，近年也多次在莫斯科与普京讨论这些课题。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe2c567b18a098949da76f599488966905eee30f3b09f7a7a8fc7dd68c455da7a&q=75"></div><p align="center"><em>欧盟力挺泽连斯基 同意全面开启乌入盟谈判</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdedb7f06b124a86558a4a780bc699a5c0dcf84236776f8766648e6ec5e9bbeb3&q=70"></div><p align="center"><em>克宫：俄对美柴油出口协议与俄乌和平谈判无直接联系</em></p>
-
-斯洛伐克与匈牙利和捷克均拒绝参与欧盟向乌克兰提供900亿欧元（约1250亿新元）贷款的计划，也不愿进一步通过联合融资援助乌克兰。
-
-斯洛伐克所需的天然气和石油，很大一部分仍从俄罗斯进口。菲佐政府批评欧盟试图切断俄罗斯能源供应，认为此举将推高能源成本，使以制造业为主的斯洛伐克经济丧失竞争力。
-
-菲佐2024年12月飞往莫斯科，与普京商讨天然气供应方案。2025年和2026年，他都是唯一出席莫斯科胜利日庆典的欧盟成员国领导人。
-
-斯洛伐克与俄罗斯政府间委员会2026年10月也举行会议，讨论能源、农业和旅游业等课题。
-
-双方也探讨如何避免俄罗斯天然气工业公司（Gazprom）在欧盟的俄罗斯天然气进口禁令于2027年秋季生效后提起仲裁。
-
-標籤：普京、俄罗斯、斯洛伐克、俄乌战争、莫斯科

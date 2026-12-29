@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-29T18:32:00+00:00</updated>
+  <updated>2026-12-29T19:40:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -10,6 +10,42 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.tdm.com.mo.ico</icon>
   <subtitle>澳廣視 TDM 新聞（澳門廣播電視股份有限公司） 自動轉載 ─ 授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾</subtitle>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277922</id>
+    <title>特區設“三五”規劃督導小組及督辦專班</title>
+    <updated>2026-12-29T19:03:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>特區政府設立“三五”規劃督導小組及督辦專班，小組由行政長官擔任組長，落實五年規劃各項目標任務。
+  </p>
+  <p>為有效落實特區“三五”規劃總體部署，強化跨範疇、跨部門統籌協調，確保規劃各項目標任務如期完成，行政長官岑浩輝作出內部批示，設立“《澳門特別行政區經濟和社會發展第三個五年規劃》實施工作督導小組”及“《澳門特別行政區經濟和社會發展第三個五年規劃》實施工作督辦專班”，專責統籌協調督辦落實“三五”規劃各項目標任務。
+  </p>
+  <p>“三五”規劃督導小組由行政長官擔任組長，成員由五司司長、廉政專員、審計長、行政長官辦公室主任及政策研究和區域發展局局長組成。主要職責包括監督規劃的整體執行進度與實施成效，統籌協調及審議決定規劃實施過程中的重大事項，合理配置公共資源，積極引導社會資源，全力支持規劃各項任務有效落實，協調解決規劃推進過程中跨範疇重點難點問題，統籌推進與規劃實施相關其他重大工作。
+  </p>
+  <p>而督辦專班則由政策研究和區域發展局局長擔任組長，成員由行政長官辦公室、各司長辦公室、廉政公署、審計署、政府總部事務局、政策研究和區域發展局代表組成。督辦專班負責落實督導小組各項決策部署，圍繞重點項目、重點工作、重大改革舉措，督辦推進各項工作任務，加強對規劃實施情況動態監測，開展半年總結、年度評估、中期評估和總結評估等工作。
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277922"/>
+    <published>2026-12-29T19:03:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277874</id>
+    <title>跨境支付通首兩周雙向轉賬逾6,200萬元人民幣</title>
+    <updated>2026-12-29T18:12:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>“跨境支付通”推出兩周，錄得超過2.4萬筆跨境轉賬，雙向轉賬涉及總額等值逾6,200萬元人民幣。
+  </p>
+  <p>金融管理局稱，“跨境支付通”12月14日推出兩周以來，整體運作大致暢順。截至12月28日，北向，即澳門轉內地的轉賬約1.8萬筆；南向，即內地轉澳門的轉賬約6千筆；雙向轉賬涉及總額等值逾6,200萬元人民幣。金管局表示，明年將增加支援澳門與內地港元轉賬。另外，同期推出的“過數易”人民幣本地即時跨行轉賬服務亦運作暢順，截至周一，新增逾1.6萬個人民幣賬戶登記，轉賬總額逾1,700萬元人民幣。
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277874"/>
+    <published>2026-12-29T18:12:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277925</id>
     <title>首輪賭牌檢討: 3年非博投資逾260億元</title>
@@ -69,9 +105,9 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F81c8920efd9fbca588e51b2a22dced53.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/81c8920efd9fbca588e51b2a22dced53.jpg?w=800&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F57f1c22299b7de5390f5f27d7cb8d43e.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/57f1c22299b7de5390f5f27d7cb8d43e.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 隨著冬季季風逐漸緩和，週四(31日)除夕將短暫回暖。氣象局稱，受偏東氣流帶來的水氣影響，除夕前後雲量較多，並伴有幾陣微雨及薄霧，市民在除夕夜外出跨年倒數時，需留意路面濕滑，備妥雨具。
 </p>
@@ -99,56 +135,6 @@
     <published>2026-12-29T18:19:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277700</id>
-    <title>柯嵐：促青年中華文化和國家認同</title>
-    <updated>2026-12-29T13:32:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>社會文化司司長柯嵐在《新安全》澳門專刊發表署名文章，指社文範疇以教育築基、文化鑄魂，將促進全社會，尤其是青少年的中華文化認同和國家認同，作為維護國家安全的核心目標，持續在實踐中探索前行。
-  </p>
-  <p>社會文化司司長柯嵐在文章中提到，特區政府高度重視青少年愛國主義教育，將“愛國愛澳”核心價值貫穿教育工作全過程，將憲法和澳門基本法教育、國家安全教育列入教育、青年領域十年規劃核心發展目標。近年亦進一步完善學校課程規範，在關鍵科目中擴大國家安全教育覆蓋面，同時構建愛國主義教育品牌活動鏈，推出覆蓋全學段、階梯式的愛國主義教育品牌活動，讓學生更直觀地了解國家發展建設成就，培育家國擔當。特區政府更在內地多個省市設立愛國主義教育基地，為澳門青年學生打開紅色尋根的新窗口。
-  </p>
-  <p>特區政府與人民教育出版社等專業機構共同編寫出版《品德與公民》、《憲法教育》、《國家安全教育》等一系列本地教材，徹底改變了回歸前澳門沒有本地教材、保障愛國主義教育的不利局面；亦制度化推動教師的國安教育培訓，並與內地高校共建澳門教學人員研修基地，全面提升教學人員的教學技能、法治素養及國家安全意識等。未來將進一步跨領域凝聚多方合力，推動愛國主義教育和國家安全教育邁上新台階，為澳門青年學生融入和服務國家發展大局開新機、譜新篇。
-  </p>
-  <p>柯嵐又表示，特區政府持續向澳門社會推廣中華文化的主流價值，把文化資源與教育手段有機結合，強化青少年乃至全社會的中華文化精神信仰和文化安全意識，並在歷史資源中挖掘“愛國愛澳”新價值；同時不斷推進對外文化交流與傳播，以更加開放包容的氣度，積極守護中華文化根脈，維護民族與國家文化認同。亦將培育新的文化傳承體驗場景，推進“國博文化館”建設，進一步優化抗戰紀念設施的軟硬件建設，並結合歷史建築活化、教育推廣和文明互鑒論壇，增強中華文化傳統在新時代的生命力。
-  </p>
-  <p>而面對網絡空間、人工智能對青少年思想和價值觀帶來的潛在衝擊，特區政府將深化青少年赴內地交流的規範化機制，在現有基礎上，把中小學各教育階段學生參與愛國主義內地研學的表現納入學生多元評核體系，並記入學生成長檔案。
-  </p>
-  <p>特區政府將引導社會大眾和廣大青少年堅定文化自信，在交流互鑒中構築深層次的文化認同，自覺向世界講好具澳門特色的“一國兩制”成功故事，展現當代澳門青少年的愛國愛澳精神風貌，在全面推進強國建設、民族復興偉業的新征程上，充分書寫澳門青少年的時代擔當。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277700"/>
-    <published>2026-12-29T13:32:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277673</id>
-    <title>新增車流感應交通燈 團體冀緩交通壓力</title>
-    <updated>2026-12-29T13:31:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>望德聖母灣大馬路增設掉頭車道，以及可按車流自動調節的交通燈，有團體相信，有助紓緩附近兩個圓形地的交通壓力。
-  </p>
-  <p>望德聖母灣大馬路平日不少重型客車行駛，車流量大之餘，主幹道車速較快。隨著近軍營路口具備車流感應控制的交通燈正式投入運作，奧林匹克游泳館圓形地亦增設掉頭車道，司機有何睇法？
-  </p>
-  <p>旅遊巴司機：“有交通燈應該好點，至少從彎位（讓先位）出來的車會較易出路口，好走一點。”
-  </p>
-  <p>旅遊巴司機：“車少燈號就短一點，車多時間就長一點，至少交通壓力不會太大，其實這是進步來的。”
-  </p>
-  <p>有團體期望，車流感應交通燈配合附近兩個掉頭車道，能夠紓緩望德聖母灣大馬路兩個圓形地的交通壓力。
-  </p>
-  <p>氹仔社區發展促進會副理事長余致力：“這條主幹道在繁忙時段，兩邊都會多車。如果配合這個智能系統，我見到開設兩個新掉頭位，配合兩個新掉頭位，看看能否減輕頭尾兩個圓形地的交通壓力，令到左右兩條主幹道車流量能夠暢通一點。”
-  </p>
-  <p>他又建議當局，收集新交通燈的運作數據，再評估日後能否普及至其他有條件的主幹道。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277673"/>
-    <published>2026-12-29T13:31:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277448</id>
     <title>《澳門講場特派員》2026年12月28日</title>
     <updated>2026-12-28T15:30:00+00:00</updated>
@@ -165,6 +151,30 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277448"/>
     <published>2026-12-28T15:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277898</id>
+    <title>王毅指今年中美關係取得歷史性進展</title>
+    <updated>2026-12-29T19:01:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>中共中央政治局委員、外長王毅盤點今年外交工作，提到今年是中美關係史上具有歷史性和標誌性的一年，明年將全力保障元首外交，亦將積極勸和促談，為緩解地區緊張局勢發揮建設性作用。
+  </p>
+  <p>外長王毅在北京釣魚台國賓館出席國際形勢與中國外交研討會。王毅發言時指，今年中國外交工作卓有成效，其中有七大亮點，包括中美元首四度會晤，並在半年內實現國事互訪，雙方確立建設性戰略穩定關係的新定位，為兩國探索正確相處之道明確了方向。王毅強調，發展中美關係只要摒棄成見、拿出誠意、排除干擾，就可以在務實合作中實現互利共贏，在求同存異中妥善處理分歧。
+  </p>
+  <p>王毅又提到台灣問題，重申中方堅決反制“台獨”勢力挑釁，堅決反對日本涉台錯誤言行，與國際社會共同警惕軍國主義死灰復燃。
+  </p>
+  <p>王毅：“台灣問題是中國核心利益中的核心，是不可觸碰的紅線和底線。我們將推動兩岸關係和平發展，推進祖國統一大業，堅決挫敗一切分裂國家的行徑。”
+  </p>
+  <p>王毅又強調，南海和平穩定符合各方共同利益，中方反對任何侵權挑釁圖謀，將努力完成“南海行為準則”磋商。
+  </p>
+  <p>展望明年外交工作，王毅表示，中方將積極勸和促談，為緩解烏克蘭危機以及伊朗和古巴緊張局勢發揮建設性作用。同時捍衛自由貿易，反對保護主義和脫鈎斷鏈，推動世界經濟均衡發展。無論國際形勢如何變化，中方將繼續發揮負責任大國作用，同世界各國共享發展機遇，推動構建人類命運共同體。
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277898"/>
+    <published>2026-12-29T19:01:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277646</id>
@@ -245,6 +255,202 @@
     <published>2026-12-29T13:31:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277946</id>
+    <title>“廟宇多點”文化走進社區系列活動圓滿舉行</title>
+    <updated>2026-12-29T19:40:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a6d40250216b12d4dd8c79442c4ba15c.jpg?w=800&ssl=1&quality=70"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/24b800e4e083307856fad079a686b9c9.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a959054088f7a262038bdb5567e5fb8c.jpg?w=800&ssl=1&quality=65"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d677cd92fc7cd67b862ddca2e94b4088.jpg?w=800&ssl=1&quality=70"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c35371475d7d220437caaf8983d9388f.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8977bb52ef8a6732fcc24f947104dd25.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>(澳門電台消息) 以“廟宇多點”為主題的文化走進社區系列活動圓滿舉行。本月 (12月)在康公廟前地與蓮溪新廟前地舉行  8場廟會和 4場傳統盆菜宴，並結合非遺技藝表演、民間信俗體驗及社區盆菜宴等，讓居民及旅客透過文化表演、互動體驗等，感受澳門廟宇文化的特色及街坊鄰里的溫暖情誼。
+</p>
+<p>兩廟前地設有廟會市集、懷舊小食及傳統遊戲，並設香囊製作、宋錦風鈴和剪紙等非遺手作坊，以及特設夜間開放參觀，安排祈福袋過爐文化體驗，讓居民及旅客透過互動加深對本澳廟宇文化的瞭解。
+</p>
+<p>文化體育局稱，期望透過活動推廣澳門廟宇文化，讓居民及旅客認識廟宇承載的歷史、民間信俗及文化內涵，鼓勵公眾多加關注本澳廟宇文化的傳承與保育。(蔡宛凌  黃彩嬋)<br/>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277946"/>
+    <published>2026-12-29T19:40:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277943</id>
+    <title>女子疑吸入一氧化碳暈眩送院</title>
+    <updated>2026-12-29T19:25:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dfc2d66fbea366edf4d1cf180a4b62f8.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>(澳門電台消息) 32歲緬甸女子懷疑吸入一氧化碳感到暈眩及四肢乏力，送往山頂醫院治理。
+</p>
+<p>事發於晚上 7時，現場位於黑沙環祐昇大廈，消防接報到場，使用氣體探測器於單位廁所內檢測，錄得一氧化碳讀數為 20ppm。(李美琪  黃彩嬋)<br/>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277943"/>
+    <published>2026-12-29T19:25:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277940</id>
+    <title>文體局辦2國際培訓項目促文遺保護交流</title>
+    <updated>2026-12-29T19:20:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/543df8c553f38583f0dd7344ad9aba60.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/30af115419e670bab9488294761af961.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e5ff51a71320b32643b58b3784d2c030.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f90ddf334dc45fc33f8cbec62c802e0d.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a0d39632ccb017a43d586ea33176e626.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>(澳門電台消息) 文化體育局與聯合國教科文組織亞太地區世界遺產培訓與研究中心主辦 2項國際培訓項目。文體局稱，未來澳門故宮文化遺產保護傳承中心將打造中西建築與文物修復專業交流平台，致力發揮澳門豐富中西建築遺產資源，以及國際文化交流平台優勢，促進文化遺產保護交流。
+</p>
+<p>2項國際培訓項目包括“2026亞太地區古建築保護與修復技術高級人才研修班”及“亞太地區‘世界遺產地管理：從理論到實踐’能力建設”培訓班，分別於聯合國教科文組織蘇州和上海分中心圓滿結束。培訓項目以線下集中、深度研修的形式，融合理論授課、互動學習、同行交流與實操演練等多元教學模式，協助學員深入研判複雜的遺產修復及管理問題，並將專業理論靈活運用於實際工作場景。有參與的學員認為，課程能深化對世界遺產管理工具應用的理解，未來會將所學知識帶回崗位應用改進。(蔡宛凌  黃彩嬋)<br/>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277940"/>
+    <published>2026-12-29T19:20:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277937</id>
+    <title>馬來西亞總理宣布小幅改組內閣</title>
+    <updated>2026-12-29T19:05:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b0f177abaccf95f8010577677f5069da.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>(澳門電台消息) 馬來西亞總理安華今日 (29日)宣布小幅改組內閣，並公布內閣成員最新任命安排。
+</p>
+<p>安華在新聞發布會上稱，內閣改組方案已獲馬來西亞最高元首易卜拉欣批准。他已邀請早前退出團結政府的國民陣線兼巫統主席扎希德出任總理府部長，但尚未收到對方答覆。扎希德最遲可於週四 (31日)決定是否接受相關職務。
+</p>
+<p>國民陣線上週宣布不再支持團結政府，所有來自國陣的部長和副部長決定辭職。馬來西亞國家王宮週一 (28日)發表聲明稱，易卜拉欣同意所有部長和副部長恢復職務，但最遲須於週四決定是否留任。至於其他人事變動，包括撤換高等教育部部長和 2名副部長等。(黃彩嬋 李美琪)<br/>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277937"/>
+    <published>2026-12-29T19:05:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277916</id>
+    <title>家居防火設備試點安裝將試行3個月</title>
+    <updated>2026-12-29T19:02:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>平安通分階段為居於“三無大廈”或唐樓的長者住戶安裝煙霧探測器及進行消防安全知識講解，首批試行三個月後將視乎設備穩定性逐步擴展安裝戶數。
+  </p>
+  <p>這一天，平安通呼援服務中心、社工局以及消防局人員到筷子基宏昌大廈，為多戶長者家庭上門安裝煙霧探測器，並向住戶派發小型滅火器、防煙頭套等。
+  </p>
+  <p>陳太太：“因為我們兩個都是獨居長者，有甚麼事，自己都懂得注意安全。”
+  </p>
+  <p>黃伯伯：“安心，安裝了（煙霧探測器）當然安心，安全了，能防火。”
+  </p>
+  <p>只要在響的時候保持冷靜，看看我們的單位或單位附近有沒有火警，那如果沒有的話，基本上可以歸類為一個誤鳴的情況。可以看一下可能是這些原因，這個時候我們要怎樣做呢？其實就要打開我們的窗戶去做一個通風，煙其實一散開就不會再響。
+  </p>
+  <p>平安通表示，今次試行期優先選擇唐樓大廈中獨居及雙老家庭，且行動較便利的長者住戶，計劃測試三個月。現時服務人數中，居於唐樓的長者約有1,500人，將視乎長者意願及行動情況逐步擴展安裝戶數。
+  </p>
+  <p>平安通呼援服務中心經理潘嘉倫：“區份上，我們沒有特定的選擇，但是當然可能一些唐樓比較密集的地區，可能一些下環的區域，我們都會可能在下一階段考慮在那個區域上進行一些安裝工作。”
+  </p>
+  <p>消防局表示，油煙、水氣和粉塵等均有機會誤觸煙霧探測器，當排除誤鳴情況，一旦發生火警，市民應帶備“逃生三寶”撤離。又表示今年1月至11月，五層高大廈共接警131宗，其中14宗需開喉救熄，主要涉及電線短路。而近日寒冷天氣下，長者使用電熱氈、電暖爐頻率較高，時間亦較長，提醒要注意用電安全。
+  </p>
+  <p>消防局副一等消防區長黃俊龍：“其實就是用那些大功率的電器時，有一些長者會將相關的電器接入同一個電拖板裡面，導致負荷過高時，就有可能會引致火警的情況。”
+  </p>
+  <p>他又稱，根據過往數據顯示，燃氣式熱水爐引發一氧化碳中毒事故機率相當高，提醒市民要使用具產品認證的熱水爐，以及使用時須注意通風。<br />
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277916"/>
+    <published>2026-12-29T19:02:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277919</id>
+    <title>就診易推出 助縮減就診等候時間</title>
+    <updated>2026-12-29T19:02:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>“一戶通”新增“就診易”功能，有市民認為有助縮短候診時間。仁伯爵綜合醫院表示，截至下午5時約1,800人次透過“就診易”查詢資訊，相信有助非急症病人選擇適合自己的醫療機構。
+  </p>
+  <p>“一戶通”內“我的健康”平台推出全新“就診易”功能，整合全澳公私營主要醫療服務資訊，讓居民掌握個人醫療服務預約、實時急診及門診輪候狀況等。有市民認為有助縮短候診時間。
+  </p>
+  <p>市民：“現在一打開這個就診程式裡面，我就可以看到這麼多間無論是公立醫院也好，私人醫院也好，究竟有哪一間是應診中。”
+  </p>
+  <p>市民：“當下如果急的話直接在家就可以見到附近哪一間最近，可能有時候甚至可能有些開了我都不知道。”
+  </p>
+  <p>有醫療機構醫生認為，有助市民了解就近醫療機構，並減少急診輕症積壓與等候時間。
+  </p>
+  <p>醫療機構醫生陳國強：“現在有些診所其實都是24小時服務，他點開程式後就可以看到原來我就近有些診所是綠燈，原來現在就診中，有醫生駐診。”
+  </p>
+  <p>仁伯爵綜合醫院稱，新界面強化圖表與色彩提示，有助輕症或非急症患者，可作較合適選擇。而急症則仍會按分流制度優先處理。
+  </p>
+  <p>仁伯爵綜合醫院醫務主任曾潭飛：“經過分流，你真是一個急症的話，其實當然就算他是紅色，亦會獲得優先處理。其實我們都是用回這些後台的統計資料，去了解我們的人手需不需要增加。”
+  </p>
+  <p>他又表示，將視乎使用情況，研究是否統計更多特定數據，以呈現更豐富的資訊。並研究結合智慧醫療例如在急診站前，引入預問診等，進一步提升就診體驗。<br />
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277919"/>
+    <published>2026-12-29T19:02:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277901</id>
+    <title>有商會冀元旦及新年間續推刺激經濟措施</title>
+    <updated>2026-12-29T19:01:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>不少旅客都會選擇在聖誕期間來澳旅遊。有商會表示，今年回歸日至聖誕前夕，市況整體較去年好，國際旅客亦有所增加。
+  </p>
+  <p>每年聖誕節期間，都有不少旅客來澳旅遊消費，感受與別不同的節日氣氛。有商戶表示，今年生意額與往年持平，期望元旦及新年期間會有所提升。
+  </p>
+  <p>商戶：“優惠會的，全力做優惠。新曆新年元旦，希望澳門人多點留澳消費。”
+  </p>
+  <p>商戶：“希望元旦過後，趁這段時間做多點生意。按照往常趁這階段，生意會好一些，我們當然希望這樣做。”
+  </p>
+  <p>有商會表示，近年旅客消費較為謹慎，旅遊區消費情況不太理想。不過，今年由回歸日至聖誕前夕，市況雖未算非常暢旺，但整體較去年好，展望元旦假期市況樂觀。
+  </p>
+  <p>中小型企業聯合總商會監事長馮健富：“其實我看到遊客，有很多不同的變化。今年我們發現，有些國際的客人多了，而香港的客人也多了。”
+  </p>
+  <p>馮健富又建議政府，明年繼續推出針對本地市民和旅客的優惠活動。
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277901"/>
+    <published>2026-12-29T19:01:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277904</id>
+    <title>旅局：冀藉內地航空樞紐拓國際市場</title>
+    <updated>2026-12-29T19:01:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>旅遊局局長文綺華表示，截至11月的總旅客數量按年增長約8%，預期12月會保持相若水平，又稱明年會更注重提升服務質量及拓展國際客源。
+  </p>
+  <p>旅遊局局長文綺華表示，截至今年第三季，無論是旅客總人數抑或消費水平，均較去年上升。截至11月，總旅客數量按年增8%，料12月會保持相若水平，形容整體趨勢向上。
+  </p>
+  <p>她又指在環球局勢及經濟因素影響下，國際旅客有輕微增長，但仍未恢復至疫情前水平，期望未來能利用內地航空樞紐，配合內地多國免簽及240小時過境免簽政策等，吸引更多外國旅客。
+  </p>
+  <p>旅遊局局長文綺華：“譬如像月初的南方航空也開了澳門至廣州的線路，其實這條線路著重不是去廣州的短線，而是透過廣州能夠去更廣闊的一個地方。”
+  </p>
+  <p>至於明年，她表示會繼續線上線下並行，深化與國家文旅部合作，包括將參與國家文旅部駐巴黎文化中心的當地春節活動，藉此在長線市場推廣“一程多站”旅遊。
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277904"/>
+    <published>2026-12-29T19:01:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277847</id>
     <title>新一期本地居民失業率維持2.4%</title>
     <updated>2026-12-29T18:21:00+00:00</updated>
@@ -254,7 +460,7 @@
     <content type="html"><![CDATA[<p>
   <p>統計暨普查局公布新一期本地居民失業率維持2.4%。
   </p>
-  <p>9月至11月本地居民失業率與上一期數字相同，而本地居民就業不足率為2%，回落0.2個百分點。就業不足居民以從事工商服務業和建築業的佔多，總體失業率維持1.9%，就業不足率為1.6%，下跌0.1個百分點。
+  <p>9月至11月本地居民失業率與上一期數字相同，而本地居民就業不足率為2%，回落0.2個百分點。就業不足居民以從事工商服務業和建築業的佔多。總體失業率維持1.9%，就業不足率為1.6%，下跌0.1個百分點。
   </p>
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277847"/>
@@ -283,24 +489,6 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277703"/>
     <published>2026-12-29T18:15:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277874</id>
-    <title>跨境支付通首兩周雙向轉賬逾6,200萬元人民幣</title>
-    <updated>2026-12-29T18:12:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>“跨境支付通”推出兩周錄得超過2.4萬筆跨境轉賬，雙向轉賬涉及總額等值逾6,200萬元人民幣。
-  </p>
-  <p>金融管理局稱“跨境支付通”12月14日推出兩周以來，整體運作大致暢順，截至12月28日，北向即澳門轉內地的轉賬約1.8萬筆，南向即內地轉澳門的轉賬約6千筆，雙向轉賬涉及總額等值逾6,200萬元人民幣。金管局稱將持續聆聽公眾意見優化服務，包括明年增加支援澳門與內地間的港元轉賬。
-  </p>
-  <p>另外，同期推出的“過數易”人民幣本地即時跨行轉賬服務亦運作暢順，截至周一，新增逾1.6萬個人民幣賬戶登記，轉賬總額逾1,700萬元人民幣。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277874"/>
-    <published>2026-12-29T18:12:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277844</id>
@@ -488,9 +676,9 @@
     <content type="html"><![CDATA[<p>
   <p>國家航天局指，今年中國航天發射共99次，再創歷史新高，其中商業航天發射佔三分之二。
   </p>
-  <p>國家航天局局長單忠德：2026年，我國商業航天發射達到創紀錄的66次，佔到了全年航天發射次數的三分之二，標誌著我國商業航天逐漸構建起火箭、衛星、發射、測控、應用與服務的完整的產業鏈向規模化發射、規模化組網和商業化應用加速演進。
+  <p>國家航天局局長單忠德：“2026年，我國商業航天發射達到創紀錄的66次，佔到了全年航天發射次數的三分之二，標誌著我國商業航天逐漸構建起火箭、衛星、發射、測控、應用與服務的完整的產業鏈，向規模化發射、規模化組網和商業化應用加速演進。”
   </p>
-  <p>單忠德又預計，明年中國航天發射次數將突破100次，指中國將加快重複使用運載火箭復用飛行、和重型運載火箭研製攻關，完善發射、回收、測控保障體系。
+  <p>他又預計，明年中國航天發射次數將突破100次，指中國將加快重複使用運載火箭復用飛行和重型運載火箭研製攻關，完善發射、回收、測控保障體系。
   </p>
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277838"/>
@@ -631,7 +819,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5d00eeb5e714f216e3473b563ded0900.jpg?w=800&ssl=1&quality=45"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5d00eeb5e714f216e3473b563ded0900.jpg?w=800&ssl=1&quality=50"/>
 </p>
 <p>(澳門電台消息) 統計暨普查局公布，今年(2026年) 9月至 11月總體失業率維持 1.9%，本地居民失業率亦維持 2.4%；總體就業不足率下跌 0.1個百分點至 1.6%，本地居民就業不足率則回落 0.2 個百分點至 2%。
 </p>
@@ -845,6 +1033,28 @@
     <published>2026-12-29T14:14:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277700</id>
+    <title>柯嵐：促青年中華文化和國家認同</title>
+    <updated>2026-12-29T13:32:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>社會文化司司長柯嵐在《新安全》澳門專刊發表署名文章，指社文範疇以教育築基、文化鑄魂，將促進全社會尤其是青少年的中華文化認同和國家認同作為維護國家安全的核心目標，持續在實踐中探索前行。
+  </p>
+  <p>社會文化司司長柯嵐在文章中提到，特區政府高度重視青少年愛國主義教育，將“愛國愛澳”核心價值貫穿教育工作全過程，將憲法和澳門基本法教育、國家安全教育列入教育、青年領域十年規劃核心發展目標，近年亦進一步完善學校課程規範，同時構建愛國主義教育品牌活動鏈，推出覆蓋全學段、階梯式的愛國主義教育品牌活動。特區政府更在內地多個省市設立愛國主義教育基地，為澳門青年學生打開紅色尋根的新窗口。
+  </p>
+  <p>特區政府與人民教育出版社等專業機構共同編寫出版《品德與公民》《憲法教育》《國家安全教育》等一系列本地教材，徹底改變了回歸前澳門沒有本地教材保障愛國主義教育的不利局面。
+  </p>
+  <p>柯嵐又表示，特區政府持續向澳門社會推廣中華文化的主流價值，並在歷史資源中挖掘愛國愛澳新價值，同時不斷推進對外文化交流與傳播，亦將培育新的文化傳承體驗場景，推進“國博文化館”建設，進一步優化抗戰紀念設施的軟硬件建設。
+  </p>
+  <p>特區政府將引導社會大眾和廣大青少年堅定文化自信，在交流互鑒中構築深層次的文化認同，自覺向世界講好具澳門特色的“一國兩制”成功故事。
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277700"/>
+    <published>2026-12-29T13:32:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277763</id>
     <title>輕軌放寬單車入閘元旦起擴至每日適用</title>
     <updated>2026-12-29T13:31:00+00:00</updated>
@@ -858,6 +1068,32 @@
   </p>
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277763"/>
+    <published>2026-12-29T13:31:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277673</id>
+    <title>新增車流感應交通燈 團體冀緩交通壓力</title>
+    <updated>2026-12-29T13:31:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>望德聖母灣大馬路增設掉頭車道，以及可按車流自動調節的交通燈，有團體相信，有助紓緩附近兩個圓形地的交通壓力。
+  </p>
+  <p>望德聖母灣大馬路平日不少重型客車行駛，車流量大之餘，主幹道車速較快。隨著近軍營路口具備車流感應控制的交通燈正式投入運作，奧林匹克游泳館圓形地亦增設掉頭車道，司機有何睇法？
+  </p>
+  <p>旅遊巴司機：“有交通燈應該好點，至少從彎位（讓先位）出來的車會較易出路口，好走一點。”
+  </p>
+  <p>旅遊巴司機：“車少燈號就短一點，車多時間就長一點，至少交通壓力不會太大，其實這是進步來的。”
+  </p>
+  <p>有團體期望，車流感應交通燈配合附近兩個掉頭車道，能夠紓緩望德聖母灣大馬路兩個圓形地的交通壓力。
+  </p>
+  <p>氹仔社區發展促進會副理事長余致力：“這條主幹道在繁忙時段，兩邊都會多車。如果配合這個智能系統，我見到開設兩個新掉頭位，配合兩個新掉頭位，看看能否減輕頭尾兩個圓形地的交通壓力，令到左右兩條主幹道車流量能夠暢通一點。”
+  </p>
+  <p>他又建議當局，收集新交通燈的運作數據，再評估日後能否普及至其他有條件的主幹道。
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277673"/>
     <published>2026-12-29T13:31:00+00:00</published>
   </entry>
   <entry>
@@ -1090,17 +1326,17 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277694</id>
     <title>柯嵐: 以促青少年國家認同為維護國安核心目標</title>
-    <updated>2026-12-29T11:24:46.695134+00:00</updated>
+    <updated>2026-12-29T11:53:13.972749+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff26180a3509983dc2d8d4be7f9db472a.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f26180a3509983dc2d8d4be7f9db472a.jpg?w=800&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe8fe1c0c0c8e415707288e4ff251836a.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e8fe1c0c0c8e415707288e4ff251836a.jpg?w=800&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F82c67811fef523e1e9731d33de9a5027.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/82c67811fef523e1e9731d33de9a5027.jpg?w=800&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbed2a4950544a603aeceaee70bfe4aa0.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bed2a4950544a603aeceaee70bfe4aa0.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 社會文化司司長柯嵐在《新安全》雜誌澳門專刊發表題為“教育築基 文化鑄魂——促進澳門社會尤其是青少年的中華文化認同和國家認同”的署名文章，強調青年是澳門的希望和未來，社文範疇將促進全社會尤其青少年的中華文化認同和國家認同作為維護國家安全的核心目標，持續在實踐中探索前行。
 </p>
@@ -1132,15 +1368,15 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277676</id>
     <title>科技園E1-3地段大樓基礎地庫工程料明年次季動工</title>
-    <updated>2026-12-29T11:24:46.695134+00:00</updated>
+    <updated>2026-12-29T11:53:13.972749+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4e4c45025df8a84ed1ec2f5e31786ac9.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4e4c45025df8a84ed1ec2f5e31786ac9.jpg&q=75"/>
 </p>
-<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b6080099605e8cac2e7a320b77b7c948.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb6080099605e8cac2e7a320b77b7c948.jpg&q=75"/>
 </p>
-<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a8cdc6390195417c460df0c0983babae.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa8cdc6390195417c460df0c0983babae.jpg&q=75"/>
 </p>
 <p>(澳門電台消息) 澳門科技研發產業園第 1期的 E1-3地段大樓基礎及地庫建造工程公開開標， 預計明年(2027年)第 2季動工。公共建設局共收到 9份標書，全部獲接納，造價介乎 6.8億至 8億元，施工期均為 380個日曆天。
 </p>
@@ -1282,11 +1518,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277643</id>
     <title>明後2天回暖  除夕最低17℃</title>
-    <updated>2026-12-29T11:24:46.695134+00:00</updated>
+    <updated>2026-12-29T11:53:13.972749+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e51b8872853c5ae046ee99f91e0581f4.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe51b8872853c5ae046ee99f91e0581f4.jpg&q=75"/>
 </p>
 <p>(澳門電台消息) 冬季季風逐漸緩和，本澳氣溫略為回升，今日 (29日) 介乎 12至 19℃。天氣預報顯示，明後 2天進一步回暖，週四除夕最低溫約 17℃，元旦起再度降溫，週日跌至最低 11℃。
 </p>
@@ -1893,204 +2129,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277514"/>
     <published>2026-12-28T19:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277517</id>
-    <title>NBA：快艇 117-119 七十六人</title>
-    <updated>2026-12-28T19:00:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸次席。
-  </p>
-  <p>紅衫的七十六人有勒邦占士休戰，作客快艇早段較為慢熱，一度落後11分，憑著麥斯爆發，全場射入7個三分球，打出19比0攻勢扭轉局面，快艇多位主力缺陣之下，打出團隊籃球，上陣十人全部有分數進帳，六人得分上雙，新秀域格拿射入遠距離三分球，貢獻19分，半場落後58比61<br />
-麥斯手感火熱，攻入今季新高39分，七十六人陣中有五人得分達雙位數，積倫布朗急停射入，取得12分和8個籃板球，尾段兩隊皆只是個位數分差，關鍵時刻七十六人有足夠火力，助攻的恩比特和射入三分的艾治甘比，一樣有16分進帳，帶領客隊險勝119比117，取得兩連勝，繼續排在東岸次席。
-  </p>
-  <p>至於白衫的馬刺，同樣有球星雲班耶馬因傷缺陣，但主場鬥鷹隊輕鬆得多，上半場防守強硬，限制對手投射命中率不足三成，半場已經大比數，領先65比41，換邊後更一度建立38分優勢，陣中有三人得分達至“二字頭”，包括迪蘭夏巴，交出26分和8次助攻，帶領馬刺大勝132比96，豪取五連勝，位列西岸榜首。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277517"/>
-    <published>2026-12-28T19:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277523</id>
-    <title>內地鐵路首開京滬高鐵一站直達列車</title>
-    <updated>2026-12-28T19:00:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>內地鐵路今日起實行新的列車運行圖，增加旅客及貨物列車數量及優化既有列車運行方案。其中，全國最繁忙的線路之一，京滬高鐵新增一站直達列車，車程只需大約四小時。
-  </p>
-  <p>全國鐵路2027年第一季度運行圖今日零時起正式實行，除了增加94列貨物列車，還新增固定旅客列車219列至超過12400列，同時優化既有列車運行方案。
-  </p>
-  <p>其中，內地客流量最大的高鐵線路之一，京滬高鐵全線逾620列列車，改用“G”字頭的復興號動車組，並按時速350公里運行，平均速度提升百分之三點六。同時新開設四列雙向始發於北京南站及上海虹橋站的一站直達列車，全程不設途經點，僅需四小時零八分鐘就可直達對方車站，較以往快十六分鐘，促進京津冀與長三角兩大城市群間的經濟交流與合作。列車票價為692人民幣，折合逾830澳門元。
-  </p>
-  <p>另外，廣深港高鐵香港段今日起亦新增二十一個直達內地城市站點，包括新開通往返山東省青島站至香港西九龍高鐵站的線路，串連廣東、江西等五個城市，全程需時約13小時。
-  </p>
-  <p>這次新的列車運行圖另一重大改變，是啟用新的列車車次編碼體系，包括將最高運行時速300公里、原定為G、C字頭的動車組，改為意味著特快的“T”字頭；時速200至250公里、原定為D、C字頭的動車組，就改為代表快速的“K”字頭，讓旅客直觀判斷列車的運行速度。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277523"/>
-    <published>2026-12-28T19:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277526</id>
-    <title>杭州有汽車撞人群多人傷 男司機被捕</title>
-    <updated>2026-12-28T19:00:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>浙江杭州市中心有汽車衝向正橫過斑馬線的人群，造成多人受傷，其中兩人重傷，涉事25歲男司機被捕，事故原因調查中。
-  </p>
-  <p>事發今日下午約1時半，從網上片段可見，有幾十人在斑馬線過馬路時，突然有一輛私家車高速衝向人群，多人被撞飛和倒地，物品散落一地。
-  </p>
-  <p>警方接報後到場，將傷者送院，而涉事私家車車頭嚴重損毀。
-  </p>
-  <p>市公安交警發出公告，指已經控制25歲男司機，排除酒駕嫌疑。有報道引述男司機家人指，他患有精神疾病。
-  </p>
-  <p>消息指，發生事故的延安路是杭州繁華街道之一，人流量較高。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277526"/>
-    <published>2026-12-28T19:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277529</id>
-    <title>路環酒店火警疑房務員留下火種引致</title>
-    <updated>2026-12-28T19:00:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>日前路環一間酒店發生火警，司警經調查拘捕任職酒店房務員的內地男外僱，懷疑他留下火種引致火警，酒店報稱損失150萬元。
-  </p>
-  <p>司警發言人張遠鴻：“本案的嫌犯在起火前曾經進入倉庫內取貨，之後離開，而倉庫入面存有大量紙箱，以及用膠帶包紮的酒店物資，當中包括一些拖鞋、梳及紙巾等，相隔約九分鐘後倉庫內的警報器響起，現場冒煙。消防接報到場將火救熄，經過調查及客觀證據，我們鎖定作案人的身份，並在今年12月25日早上將作案人即本案的嫌犯帶回本局調查，綜合調查結果，尤其是案發時段，只有嫌犯進出起火倉庫及管有鎖匙，而嫌犯為了方便曾經使用打火機燒斷紙皮箱包紮的膠帶，所以有強烈跡象顯示嫌犯留下火種而引起是次火警。”
-  </p>
-  <p>另外司法警察局周一接獲本澳個別銀行通報，偵測到黑客企圖破解個人客戶的網上銀行登入密碼，但未造成實際損失已促請本澳銀行業界加強客戶帳戶安全監察，同時強烈呼籲本澳機構及市民提高警惕。<br />
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277529"/>
-    <published>2026-12-28T19:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277535</id>
-    <title>大灣區養老服務消費需求調查報告公布</title>
-    <updated>2026-12-28T19:00:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>2026年粵港澳大灣區養老服務消費需求調查報告顯示，約三分一受訪長者在養老服務過程中曾發生消費糾紛。
-  </p>
-  <p>調查報告由粵港澳三地聯合發布，於今年7至8月期間展開，對象涵蓋大灣區內60周歲及以上的常住老年人及家屬，收回有效問卷共4,936份，澳門佔379份。報告顯示，約三分一受訪長者在服務過程中曾發生消費糾紛，其中澳門受訪者佔約4%，主要反映“貨不對辦”，包括服務質素及數量未達約定標準。受訪的澳門長者最希望使用的適老化設備，依次為緊急呼叫器、健康監測手環及跌倒監測設備。澳門經科局稱，繼續透過粵港澳消費者權益保障合作機制，加強與大灣區相關部門及消費者組織的交流協作。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277535"/>
-    <published>2026-12-28T19:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277538</id>
-    <title>2025年人均本地居民總收入逾60萬元</title>
-    <updated>2026-12-28T19:00:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>統計暨普查局公布2025年全年人均本地居民總收入逾60萬元。
-  </p>
-  <p>統計暨普查局資料顯示2025年本地居民總收入，包括個人及機構，按年實質上升5.7%至4,134.7億元，全年人均本地居民總收入為600,618元，同年的人均本地生產總值為602,362元。
-  </p>
-  <p>隨著本地居民持續優化境外資產配置，2025年有價證券投資收益370億元，按年上升4.1%，而本地企業及投資者在境外的其他投資收益558.1億元，則隨外圍市場變化按年下跌13.2%。
-  </p>
-  <p>另一方面，非本地居民在境內賺取的收益，按年減少15.7%至995.1億元，由於總流出減幅高於總流入，對外要素收益淨流出規模顯著收窄至12億元。
-  </p>
-  <p>2025年本地居民在橫琴粵澳深度合作區就業取得的僱員報酬錄得1.3億元淨流入，受個別投資項目仍處於前期投入及業務調整影響，直接投資收益錄得5.2億元淨流出。<br />
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277538"/>
-    <published>2026-12-28T19:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277418</id>
-    <title>北海道暴雪交通受阻 旅遊局:暫沒澳人求助</title>
-    <updated>2026-12-28T21:14:39.685122+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2c3f2213b519900a9db73e725325cdcf.jpg&q=55"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdb24b34ae3d0977b7c9c787085bee3ad.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F84cdb807d76d48c5d63a0aa69d72f51b.jpg&q=60"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F70abb3db97a70b407d7fcd5ee7661c17.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 日本多地出現嚴寒及大雪天氣，陸空交通嚴重受阻，其中北海道一度有大批旅客在機場滯留。旅遊局回覆本台查詢時表示，旅遊熱線目前暫沒收到相關的澳門居民查詢或求助。
-</p>
-<p>市民孫先生一家大細昨日( 27日)隨團抵達北海道旅遊，他透過電話受訪稱，近 2日當地天氣穩定，沒有較大的風雪，雖然有少少擔心元旦返程航班受影響，但相信旅行社會做好相關安排。
-</p>
-<p>旅行社總經理翁月容指出，截至昨日，約有 20名澳門團客在北海道，其中約 6人今日(28日)飛抵香港並回澳；另有 7名團客今日經香港出發前往北海道。她稱，北海道冬季出現大雪並不罕見，當地機場具處理經驗，暫時未有收到涉團航班取消，繼續行程的旅行團亦大致安全。(譚偉浩  黃翠婷)<br/>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277418"/>
-    <published>2026-12-28T19:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277556</id>
-    <title>古巴大使和俄總統助理譴責美襲擊古巴</title>
-    <updated>2026-12-28T21:14:39.685122+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa6e9d96eaa387ebdd6c10f48e391cc53.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 古巴駐西班牙大使梅迪納在接受採訪時，譴責美國總統特朗普宣佈對古巴發動軍事襲擊的行為，違反國際法。
-</p>
-<p>梅迪納表示，古巴奉行防禦性政策，是自由、主權和獨立的國家，有權自衛。他同時表示，尚未收到古巴國內關於襲擊的正式確認消息。古巴通訊部亦在社交媒體上發文，譴責美國發動侵略，要求尊重古巴主權，指這種侵略行徑違反國際法。
-</p>
-<p>另外，俄羅斯總統助理烏沙科夫表示，美國對古巴軍事設施的打擊是蓄意挑起的侵略，俄方強烈譴責，並將進一步瞭解情況。烏沙科夫還說，俄方尚未計劃與古巴領導層接觸。(黃彩嬋 林智文)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277556"/>
-    <published>2026-12-28T18:45:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277559</id>
-    <title>特區政府感謝中央進一步支持內地人才往來澳門</title>
-    <updated>2026-12-28T21:14:39.685122+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7329d95e109f65506d5928652e21ed1d.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 新聞局表示，為便利內地與港澳間人員往來，支持港澳經濟社會發展、更好融入和服務國家發展大局，助力港澳打造國際高端人才集聚高地，國家移民管理局（中華人民共和國出入境管理局）今（28）日發出公告，即日起將往來港澳人才簽注政策實施範圍擴大至全國。行政長官岑浩輝代表澳門特區政府，對中央進一步支持內地人才便利來澳政策致以衷心感謝。
-</p>
-<p>岑浩輝表示，中央此舉是支持特區“人才建澳”、 “人才興澳”策略的重要體現，充分彰顯國家對澳門推進經濟適度多元發展和提升綜合競爭力的高度重視。有關措施將有利於澳門持續推進教育、科技、人才一體化發展佈局，為助力澳門打造為國際高端人才集聚高地提供有力支撐。
-</p>
-<p>岑浩輝指出，2027年是澳門“三五”規劃由藍圖邁向實踐的關鍵之年。特區政府從“優化引才實務工作”與“推進法律制度檢視”兩方面開展相關工作。2027年將首次全面檢視《人才引進法律制度》，構思創設更靈活的逗留制度，吸引具潛力的國際及灣區人才來澳發展商業活動和尋找機遇，促進高質量人才流動與集聚。
-</p>
-<p>特區政府將帶領澳門各行各業，積極發揮中央惠澳的人才往來政策優勢，制定更“開放、精準、高效”的人才引進政策，構建靈活多樣的人才聚集形態，提升澳門招攬國際人才的競爭力，以答謝中央的關愛和支持。
-</p>
-<p>公告提及，在前期試點基礎上，自 12月 28日起將往來港澳人才簽注政策實施範圍擴大至全國。內地居民中的傑出、科研、文教、衛健、法律和其他 6類人才往來港澳開展交流活動，憑有關部門認定材料或符合要求的證明材料，可向工作地縣級以上公安機關出入境管理機構申請有效期為5年、3年或1年的多次往來港澳人才簽注，在簽注有效期內可以不限次數往來港澳，在港澳每次停留不超過 30天。<br/>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277559"/>
-    <published>2026-12-28T18:43:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277490</id>
-    <title>李良汪促按機制調升養老金殘疾金</title>
-    <updated>2026-12-28T21:14:39.685122+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8a060a86280440112f6f0b4b0ed6028f.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 議員李良汪提出書面質詢，促請政府盡快檢視社保調整機制，調升養老金及殘疾金，減輕居民生活負擔。
-</p>
-<p>李良汪表示，經計算，累積綜合消費物價指數變動率已達 2%，他引述政府曾表示當變動達2%便會啟動社保調整機制，調升幅度不低於2%，金額追溯至達標當月。他促請政府說明何時落實調升養老金及殘疾金，同時質詢當局如何進一步鼓勵僱主及居民參與非強制央積金制度，完善雙層式社保。(李芬艷  黃翠婷)<br/>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277490"/>
-    <published>2026-12-28T18:38:00+00:00</published>
   </entry>
 </feed>

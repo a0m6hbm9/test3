@@ -22,7 +22,9 @@
 
 特朗普說：「一個敵對政權竟然在距離美國領土僅咫尺之遙、可以立即發動打擊的範圍內研發和部署這些武器，這是完全不能容忍的。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F136c%2Flive%2F85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>拼接圖片顯示一個放在架子邊緣的地球儀，旁邊是BBC記者約翰·辛普森</em></p>
 
 然而，一些專家質疑特朗普政府聲稱這些武器「先進」並對美國構成危險的說法。
 
@@ -190,7 +192,7 @@
 
 特朗普最新發言強調，中國原本準備大幅增加對美國農產品的採購，卻因為這項「充滿敵意」的立法而猶豫。這種說法把焦點從國家安全拉回經濟與農民利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F136c%2Flive%2F85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>拼接圖片顯示一個放在架子邊緣的地球儀，旁邊是BBC記者約翰·辛普森</em></p>
 
 許多評論認為，特朗普選擇「不簽也不否決」，既避開與國會正面衝突，又向北京釋出「這不是我的主張」的訊號。
 
@@ -366,8 +368,6 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 陳霖對取消其比賽資格的決定提出異議，稱她已通過比賽期間所有裝備檢查。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a3b7/live/1f153980-0348-11f2-88f8-159a9d36a6f5.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>陳霖今年較早前參加環繞阿爾卑斯山勃朗峰（Mont Blanc）舉行的一場賽事</em></p>
-
 圖像加註文字， 陳霖今年較早前參加環繞阿爾卑斯山勃朗峰（Mont Blanc）舉行的一場賽事。
 
 圖像來源， Chen Lin/Instagram
@@ -387,6 +387,8 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 陳霖參加的 Torx Chn100 賽事，其英文版強制裝備清單列明必須攜帶「充滿電的行動電源及充電線」，但中文版則只列出「可正常使用的行動電源」。
 
 賽事主辦方表示，儘管兩個版本的措辭不同，但原意都是要求跑手配備能夠在緊急情況下提供電力的行動電源。他們認為，陳霖的裝置不支援無線充電，因此在沒有充電線的情況下，便無法發揮這項功能。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F136c%2Flive%2F85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>拼接圖片顯示一個放在架子邊緣的地球儀，旁邊是BBC記者約翰·辛普森</em></p>
 
 然而，陳霖質疑，為何賽事人員沒有在比賽較早階段指出這個問題。
 
@@ -658,7 +660,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 赫格塞斯其後發放了一輯三張照片，似乎顯示著一處儲物室和一些無人機，但他並未提供照片拍攝地點的任何資料，也沒有詳細說明照片中的內容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F136c%2Flive%2F85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>拼接圖片顯示一個放在架子邊緣的地球儀，旁邊是BBC記者約翰·辛普森</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F87e0%2Flive%2F865db780-0298-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>赫格塞斯發佈的疑似無人機照片（28/12/2026發佈）</em></p>
 
@@ -886,8 +888,6 @@ BBC駐古巴記者威爾·格蘭特（Will Grant）報導，社交媒體上流�
 
 此次「精確打擊」發生前，外界已猜測數個星期，認為美國將對這個共產主義國家發動自1961年「豬灣事件」（Bay of Pigs Invasion）失敗以來最直接的攻勢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
 在美國發動打擊的數小時前，古巴外交部長布魯諾·羅德里格斯·帕里利亞（Bruno Rodríguez Parrilla）指責美國「居心叵測且危險地」將古巴描繪成一種軍事威脅。
 
 他在社交平台X上寫道：「捏造藉口是美國政府骯髒政治手段的一部分。」
@@ -1085,8 +1085,6 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 記者會由東德電視台現場直播，消息迅速傳遍東西德。當有人問他，民眾何時可以開始申請前往西德時，他翻查手上的文件，隨即脫口而出：「Unverzüglich」——「立即」。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
 
 不久後，數以千計東德居民開始湧向邊境檢查站。
 
@@ -1622,7 +1620,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 美國克里斯多福紐波特大學（Christopher Newport University）政治學副教授孫太一向BBC中文表示，華盛頓的最新措施如果得到嚴格落實，短期內可能增加中國先進製程晶片的生產成本，延緩產能擴張；但中長期也會進一步強化中國半導體產業自主研發和國產替代的動力。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac24/live/ff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一顆晶片</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac24/live/ff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>一顆晶片</em></p>
 
 國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
 

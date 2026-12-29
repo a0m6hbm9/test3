@@ -1,3 +1,97 @@
+### 从戏剧到艺术疗愈 RUSPA为本查阿南居民打开创意之门
+
+*2026-12-29 12:00｜Fatihah Nizam*
+
+本查阿南艺术空间RUSPA成立，为居民提供戏剧、绘画、艺术疗愈及手工艺工作坊，打造社区创意据点。创办人阿末再克里希望让年轻人自由发挥创意，建立自信与沟通能力。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/21e91d426873c9e58de46e750316c991.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>从戏剧到艺术疗愈 RUSPA为本查阿南居民打开创意之门</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3b70b578debcb2fc29f4bb2b63bf36b9.jpg?w=1200&ssl=1&quality=75"></div>
+
+（莎阿南29日讯）随着本查阿南（Puncak Alam）迅速发展，当地居民举办艺术活动及探索创意的空间，却仍然相当有限。
+
+为了填补这项缺口，本查阿南艺术之家（Rumah Seni Puncak Alam，简称RUSPA）于2月初成立，希望打造一个社区艺术据点，让居民有机会认识及探索不同艺术领域。
+
+32岁的创办人阿末兹克里发现，当地艺术活动的发展步伐，尚未跟上社区建设的速度，因此萌生创办艺术空间的想法。
+
+“我们在本查阿南居住超过3年，期间发现这里缺乏创意据点，也没有太多推动艺术发展的组织。
+
+“我们希望为社区，尤其是年轻人，提供一个安全的空间，让他们能够自由发挥创意，而不必担心受到评判。”
+
+这名国家艺术文化与遗产学院（ASWARA）毕业生接受《雪兰莪媒体》访问时指出，RUSPA目前提供戏剧与表演、绘画、艺术疗愈及手工艺工作坊，以及轻松歌唱活动，让参与者根据个人兴趣发掘及培养才华。
+
+他说，RUSPA举办的戏剧课程开放给不同年龄层人士参与，从幼儿园儿童到成年人都能报名。
+
+参与RUSPA的艺术活动，并不要求参与者具备相关经验或技能。
+
+阿末兹克里认为，艺术活动的目的不只是发掘有才华的人，更重要的是让参与者在创作过程中建立自信、提升沟通能力，并学习与他人互动及合作。
+
+“我们希望提供一个空间，让他们建立自信、加强沟通能力，并与其他人建立更紧密的联系。”
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a25f8e45add6a377af96ba52d4065991.jpg?w=1200&ssl=1&quality=75"></div>
+
+阿末兹克里相信，艺术创作能够让人通过不同形式的创意活动，表达内心感受及情绪。
+
+“我们也将艺术视为一种疗愈方式。例如，面对心理健康或情绪问题的人士，需要一个空间，通过艺术表达自己的感受。”
+
+除了课堂活动，RUSPA也通过“作品市集”（Pasar Karya）将艺术带入社区，让本地创作者有机会展示及售卖作品。
+
+今年8月，RUSPA也在本查阿南SAFA Food Hub举办“2026年独立艺术风采节”（Festival Citra Seni Merdeka 2026），希望借此带动当地艺术与文化活动，同时为社区经济注入活力。
+
+阿末兹克里指出，RUSPA也经营商业项目，以承担组织活动所需的开销，相关业务所得利润将重新投入，用于推动更多艺术活动。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ec5862fd414457b01489cfd11bd5a869.png?w=1200&ssl=1&quality=75"></div>
+
+阿末兹克里致力于为社区开拓艺术空间，其实与家族深厚的艺术背景息息相关。
+
+他是吉隆坡雪兰莪戏剧俱乐部的创办人，也是已故演员兼喜剧演员哈仑沙林巴吉（Harun Salim Bachik）的儿子。
+
+其祖父已故沙林巴吉（Salim Bachik）同样活跃于戏剧及表演艺术领域。阿末兹
+
+阿末兹克里因此成为家族第三代延续艺术热忱的成员。
+
+不过，他选择了与上一代不同的道路。祖辈通过舞台及娱乐产业推广艺术，而他更希望将所传承的知识直接分享给大众，让更多人有机会接触艺术。
+
+“作为艺术世家的第三代，这些知识传承到了我手中。因此，我希望把从家人身上学到的知识，转化为教育社区的力量。”
+
+他说，成立RUSPA不仅是延续家族传统，更希望通过实际行动，让更多人认识自己的潜能。
+
+“我们希望社会大众明白，艺术不只是娱乐，也蕴含值得珍惜及传承的价值与内涵。”
+
+標籤：本查阿南、艺术、社区空间
+
+
+---
+### 登嘉楼沿岸两天发现7包大麻 近38公斤总值逾301万
+
+*2026-12-29 11:46｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3e65a8d1bbfa7ffd58e79feb4ad983d2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>登嘉楼沿岸两天发现7包大麻 近38公斤总值逾301万</em></p>
+
+（瓜拉登嘉楼29日讯）登嘉楼州4个县属的海岸地区于本月27日及28日接连发现大麻包裹，警方共起获37.69公斤大麻，估计市值达301万5000令吉。
+
+登嘉楼总警长莫哈末凯里凯鲁丁指出，警方于12月27日发现3包大麻，其中两包在马江寻获，另一包则在龙运发现，总重量达24.47公斤，估计价值195万7600令吉。
+
+他说，最新一轮发现涉及另外4包大麻，包括两包在甘马挽，以及瓜拉登嘉楼和马江各一包。这批毒品于昨日寻获，总重量13.22公斤，估计价值105万7000令吉。
+
+“短短两天内，我们在甘马挽、龙运、马江及瓜拉登嘉楼4个县属，接获7宗发现大麻包裹的投报。毒品总重量为37.69公斤，估计价值301万5000令吉。”
+
+莫哈末凯里说，警方已于12月28日召开跨机构联合行动协调会议，以加强各单位之间的合作，并提升对登州海岸及海域的监控与管制。
+
+他说，参与合作的机构包括马来西亚海事执法机构（APMM）、海事警察（PPM）、普通行动部队（PGA）、马来西亚海事局、大马皇家关税局及渔业局，以协调各单位的执法资产、专业能力及人力资源。
+
+此外，警方也向空中行动部队（PGU）及相关机构寻求协助，扩大监控、巡逻及追踪范围，包括陆路难以抵达的地区。
+
+他说，有关措施旨在加强登州沿海及海域的管制，确保任何可疑包裹一旦被发现，都能迅速采取行动。
+
+莫哈末凯里指出，警方仍在调查这批毒品出现的真正原因，也不排除当地海岸及海域可能陆续发现类似包裹。
+
+警方此前也在12月21日至26日期间，于登州沿海地区多次发现毒品包裹，共起获111.74公斤大麻，估计价值890万令吉。
+
+標籤：登嘉楼、警方、大马、毒品
+
+
+---
 ### 前总警长起诉部落客诽谤案 高庭择定明年3月29日下判
 
 *2026-12-29 11:31｜马新社*
@@ -196,11 +290,11 @@ YANIS今日透过脸书发文指出，有兴趣的家长及监护人，可通过
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/f21e6c53ae28829b14d62b42848a3cc7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SIDEC助雪州初创企业 开拓国际市场</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/af3a38f772032527285ee75244a4733b.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Faf3a38f772032527285ee75244a4733b.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fc36245c124137950258d99741519f99.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ffc36245c124137950258d99741519f99.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d2aa5c5be3f62cd07240cb6fab1959b8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd2aa5c5be3f62cd07240cb6fab1959b8.jpg&q=75"></div>
 
 （莎阿南29日讯）雪兰莪州持续通过各项商业考察团及策略合作，加强国际贸易网络，为本地企业创造更多进军全球市场的机会。
 
@@ -264,7 +358,7 @@ SIDEC的努力，也与雪州政府通过举办雪州国际商务峰会（SIBS�
 
 *2026-12-29 08:47｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75"></div><p align="center"><em>纵火收700·泼漆收400 男女受雇于大耳窿被捕</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>纵火收700·泼漆收400 男女受雇于大耳窿被捕</em></p>
 
 （吉隆坡29日讯）一对男女涉嫌受雇于非法放贷集团（大耳窿），以每次纵火收取700令吉、泼漆收取400令吉的酬劳，犯下多宗刑事毁坏案而遭警方逮捕。
 
@@ -760,7 +854,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 *2026-12-29 04:34｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/745f6ec0e9b7a66d7087d36616fb53e8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>政府重组合法稻米种子分配机制 确保透明公平·惠及稻农</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F745f6ec0e9b7a66d7087d36616fb53e8.jpg&q=75"></div><p align="center"><em>政府重组合法稻米种子分配机制 确保透明公平·惠及稻农</em></p>
 
 （吉隆坡29日讯）农业及粮食安全部将重组合法稻米种子（BPS）补贴配额的分配机制，确保有关机制更透明、公平及奏效。
 
@@ -881,28 +975,6 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 美国与这一处于独立治理状态的岛屿，保持着密切的非官方关系，并多次重申反对任何改变两岸现状的行为，如今年初亦是如此；此外，华盛顿更是台湾主要的武器供应方。
 
 標籤：特朗普、台湾、中国
-
-
----
-### 安华邀扎希重返内阁 出任首相署部长掌特别事务
-
-*2026-12-29 03:07｜马新社*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F74145d7a1f9debe8d258350bab7bcc94.jpg&q=75"></div><p align="center"><em>安华邀扎希重返内阁 出任首相署部长掌特别事务</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fba520bf7c635f79f8febbf6127125de0.png&q=75"></div>
-
-（怡保29日讯）首相拿督斯里安华指出，前副首相拿督斯里阿末扎希博士将受邀重返内阁，出任掌管特别事务的首相署部长。
-
-他说，这项邀请已获国家元首，惟最终仍取决于兼任巫统主席的阿末扎希是否同意。
-
-他在霹雳州教育局宣布内阁小改组时说：“若他同意，他就必须重新宣誓就职，因为他已辞职，而辞呈也已获接纳（国家元首御准）。
-
-“……这（辞呈）早在两周前就已获接纳，我当时已向陛下呈禀此事。因此，若他同意，他将仅出任首相署部长，掌管由首相指定的特别事务。
-
-“这是我们所提出的邀请，以遵奉陛下严正的谕示，也就是保留现有部长的职位，仅进行小改组。”
-
-標籤：国阵总辞、安华、阿末扎希、内阁改组
 
 
 ---
@@ -1044,11 +1116,11 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 市议员普遍认同雪州政府为商家提供两年营业执照的新措施有助减轻商家行政负担，但认为当局仍须厘清评估标准、简化申请程序，并确保新旧商家公平受惠。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe0585c70ac1af9ece85a77f89adc604d.png&q=75"></div><p align="center"><em>两年营业执照减商家负担 市议员吁评估标准公平落实</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/e0585c70ac1af9ece85a77f89adc604d.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>两年营业执照减商家负担 市议员吁评估标准公平落实</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F419c92806c8fe4fd0cbc1dede055c3a5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/419c92806c8fe4fd0cbc1dede055c3a5.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F3cd73758e831e240235b56e53c6a6b52.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/3cd73758e831e240235b56e53c6a6b52.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南29日讯）雪兰莪州政府明年起为合规纪录良好的商家提供两年营业执照，受访雪州地方政府市议员普遍认同新措施有助减轻商家行政负担，但认为当局仍须厘清评估标准、简化申请程序，并确保新旧商家公平受惠。
 
@@ -1062,7 +1134,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 他们也指出，政策成效不应只以审批速度作为衡量标准，还应考量商家满意度、行政程序是否真正简化，以及地方政府是否定期收集业者反馈，确保两年营业执照制度切实回应商家的经营需求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Faf47dac7f85b79f40809bb0f20ac9925.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/af47dac7f85b79f40809bb0f20ac9925.jpg?w=1200&ssl=1&quality=75"></div>
 
 据《雪兰莪媒体》此前报道，雪州地方政府、旅游及新村事务行政议员拿督黄瑞林指出，这项 “雪州人民速度”的政策 （Dasar Speed Rakyat）旨在减少官僚程序、节省时间，并简化商家与地方政府之间的事务。
 
@@ -1076,7 +1148,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 不过，他指出，梳邦再也市政厅（MBSJ）目前尚未深入讨论合规纪录的具体评估标准，但他认为，有关条件必须公开透明，并制定具体及可量化的准则，同时通过官方网站公布，让商家清楚了解申请资格。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F3d2768676e09b91ad61701c308df5d1e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/3d2768676e09b91ad61701c308df5d1e.jpg?w=1200&ssl=1&quality=75"></div>
 
 针对新商家可能因缺乏过往经营纪录而无法申请两年执照的问题，他建议地方政府也应让新业者享有同样待遇，惟一旦出现违规行为，营业执照仍可依法吊销。
 
@@ -1096,7 +1168,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 谈及政策成效，他认为不能单以审批速度作为衡量标准，还应检视繁文缛节是否减少，以及市政厅是否定期收集商家意见，并根据反馈持续改善执行方式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fa6717b3cedc8b52c4fd3f2a7bc497452.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/a6717b3cedc8b52c4fd3f2a7bc497452.jpg?w=1200&ssl=1&quality=75"></div>
 
 加影市议员陈狄源指出，地方政府若要加快审批速度，除了简化程序也必须增加执照组及建筑管制组的人手。
 
@@ -1220,7 +1292,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 龙邦新村民众会堂急需撥款提升，以便為村民提供舒適的活动場所。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fad73523ba4cd78a3f0f01746eba83ba0.jpg&q=75"></div><p align="center"><em>盼获拨款提升民众会堂 邓月嫦：多项设施损坏</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ad73523ba4cd78a3f0f01746eba83ba0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>盼获拨款提升民众会堂 邓月嫦：多项设施损坏</em></p>
 
 （龙邦29日讯）龙邦新村民众会堂急需拨款提升，以便为村民提供舒适的活动场所。
 
@@ -1242,7 +1314,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 龙邦新村今年获拨17万令吉新村拨款，以提升沟渠、篮球场与局部路段。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F9c0fabd5f0ee55a4922d4d5d01a629ac.jpg&q=75"></div><p align="center"><em>雪州拨15万提升李金狮新村民众会堂 蔡伟杰：打造舒适社区活动空间</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/9c0fabd5f0ee55a4922d4d5d01a629ac.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州拨15万提升李金狮新村民众会堂 蔡伟杰：打造舒适社区活动空间</em></p>
 
 標籤：龙邦新村、邓月嫦、民众会堂
 
@@ -1503,26 +1575,6 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fafbf2922a85c3eb59e334ed0895df7b2.jpg&q=75"></div><p align="center"><em>直落昂新建桥梁与衔接道路 料缓解当地交通拥堵</em></p>
 
 標籤：JALUR Selangor、交通、依兹汉
-
-
----
-### 40名学生获返校现金援助 阿兹里助家庭减轻开销
-
-*2026-12-28 09:37｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe06e8b85e53b0529f7b1bf7a18109ab3.jpg&q=75"></div><p align="center"><em>40名学生获返校现金援助 阿兹里助家庭减轻开销</em></p>
-
-（莎阿南28日讯）莎阿南国会议员阿兹里向40名学生发放现金援助，协助有需要的家庭应付开学前的用品开销，减轻家长的经济压力。
-
-阿兹里在脸书发文指出，由莎阿南第1区居民代表委员会（MPP）主办的“返校计划”，旨在减轻家长的经济负担，让学生做好开学准备，以愉快的心情迎接新学年。
-
-“有时候，对我们而言，这或许只是一笔小额援助，但对受惠家庭来说却意义重大，尤其是能够帮助家长为孩子做好开学准备。”
-
-他也勉励学生继续保持学习热忱，并在学业上取得优异成绩。
-
-此外，他也感谢所有协助推动这项计划的单位，尤其是积极促成这项倡议的莎阿南市议员麦占阿都马吉。
-
-標籤：阿兹里、开学援助金、莎阿南国会议员
 
 
 ---

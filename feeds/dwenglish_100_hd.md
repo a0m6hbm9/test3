@@ -1,3 +1,13 @@
+### 5 global economic risks in 2027
+
+*2026-12-29 11:42*
+
+2026 exposed major cracks in energy, trade, inflation, AI and government debt. Will the new year bring the turnaround the world needs, or the moment something finally gives?
+
+標籤：Business
+
+
+---
 ### Berlin: Police locate illegal pyrotechnics warehouse
 
 *2026-12-29 09:30*
@@ -183,16 +193,6 @@ India's banking sector is facing mounting cybersecurity concerns. Saraswat Bank 
 *2026-12-28 04:52*
 
 Trump said the new legislation aimed at restricting China's access to advanced microchips was "bad and dangerous" for the US and its national security.
-
-標籤：News
-
-
----
-### Ousted PM Sheikh Hasina fails to cross into Bangladesh
-
-*2026-12-28 02:53*
-
-Former Bangladeshi Prime Minister Sheikh Hasina arrived at the border but was turned back, she says. Dhaka insists she will be arrested if she enters the country.
 
 標籤：News
 

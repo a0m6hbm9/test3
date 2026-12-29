@@ -22,7 +22,7 @@
 
 特朗普說：「一個敵對政權竟然在距離美國領土僅咫尺之遙、可以立即發動打擊的範圍內研發和部署這些武器，這是完全不能容忍的。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa3b7%2Flive%2F1f153980-0348-11f2-88f8-159a9d36a6f5.png.webp&q=75"></div><p align="center"><em>陳霖今年較早前參加環繞阿爾卑斯山勃朗峰（Mont Blanc）舉行的一場賽事</em></p>
 
 然而，一些專家質疑特朗普政府聲稱這些武器「先進」並對美國構成危險的說法。
 
@@ -186,7 +186,7 @@
 
 特朗普最新發言強調，中國原本準備大幅增加對美國農產品的採購，卻因為這項「充滿敵意」的立法而猶豫。這種說法把焦點從國家安全拉回經濟與農民利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F54d7%2Flive%2F71efaf90-02e0-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>左側的迪亞斯—卡內爾身穿灰色西裝外套，內搭淺藍色V領上衣，面向這張合成照片的中央；另一側則是特朗普，他身穿藍色西裝，以藍色為背景，同樣面向照片中央。</em></p>
 
 許多評論認為，特朗普選擇「不簽也不否決」，既避開與國會正面衝突，又向北京釋出「這不是我的主張」的訊號。
 
@@ -414,7 +414,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 ---
 ### 2026台灣年終回顧：安全壓力持續、AI熱潮帶動經濟、九合一選舉
 
-*2026-12-29 00:27｜蔣宜婷*
+*2026-12-29 00:27｜更新：2026-12-29 11:13｜蔣宜婷*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3f5f%2Flive%2F1e4b9a50-ff4a-11f1-8040-bf175cbc456c.jpg.webp&q=75"></div><p align="center"><em>一名支持者在競選活動。</em></p>
 
@@ -451,6 +451,8 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 但美國總統特朗普今年5月在北京會晤中國國家主席習近平後，表示暫緩推進約140億美元的對台軍售案，並形容軍售是美中談判的「良好籌碼」。台灣對應相關軍售的國防特別預算，也因美方尚未正式知會而暫難動支。
 
 隨著美國新一屆國會將於2027年1月上任，外界關注國會是否進一步施壓特朗普政府放行軍售。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwj1fj.jpg.webp&q=65"></div><p align="center"><em>音頻加註文字， 2026年終回顧：兩岸四地走過的一年</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0p3vy7z.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 台灣城鎮韌性演習首次加入「斷網半小時」 模擬台海戰時通訊受限情境</em></p>
 
@@ -541,6 +543,8 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 1月24日，中國國防部宣布，中央軍委副主席 張又俠及軍委聯合參謀部參謀長劉振立因涉嫌嚴重違紀違法受查 。11月下旬，原中共中央政治局委員、上海市委書記 陳吉寧亦落馬 。
 
 中共十八大以來，全國紀檢監察機關累計立案810.5萬件，處分792.2萬人，包括963名中管幹部。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa3b7%2Flive%2F1f153980-0348-11f2-88f8-159a9d36a6f5.png.webp&q=75"></div><p align="center"><em>陳霖今年較早前參加環繞阿爾卑斯山勃朗峰（Mont Blanc）舉行的一場賽事</em></p>
 
 隨着2027年下半年中共二十一大臨近，反腐被放在下一輪最高層人事布局的背景下理解。習近平屆時預計將尋求第四個五年任期，如何在維持個人權力主導地位的同時安排下一代官員，將成為觀察中國政治走向的重要切入點。
 
@@ -648,7 +652,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 赫格塞斯其後發放了一輯三張照片，似乎顯示著一處儲物室和一些無人機，但他並未提供照片拍攝地點的任何資料，也沒有詳細說明照片中的內容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F54d7%2Flive%2F71efaf90-02e0-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>左側的迪亞斯—卡內爾身穿灰色西裝外套，內搭淺藍色V領上衣，面向這張合成照片的中央；另一側則是特朗普，他身穿藍色西裝，以藍色為背景，同樣面向照片中央。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F87e0%2Flive%2F865db780-0298-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>赫格塞斯發佈的疑似無人機照片（28/12/2026發佈）</em></p>
 
@@ -1070,7 +1074,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 記者會由東德電視台現場直播，消息迅速傳遍東西德。當有人問他，民眾何時可以開始申請前往西德時，他翻查手上的文件，隨即脫口而出：「Unverzüglich」——「立即」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Faff3%2Flive%2F5a3e9360-02a0-11f2-842d-97e6dbca8917.jpg.webp&q=75"></div><p align="center"><em>2026年12月28日，美國國防部長皮特·赫格塞斯表示，美軍F-35隱形戰機對古巴發動打擊後，位於哈瓦那的一座古巴海軍基地內，一個倉庫冒出滾滾濃煙。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F54d7%2Flive%2F71efaf90-02e0-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>左側的迪亞斯—卡內爾身穿灰色西裝外套，內搭淺藍色V領上衣，面向這張合成照片的中央；另一側則是特朗普，他身穿藍色西裝，以藍色為背景，同樣面向照片中央。</em></p>
 
 不久後，數以千計東德居民開始湧向邊境檢查站。
 

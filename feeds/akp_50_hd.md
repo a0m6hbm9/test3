@@ -262,6 +262,8 @@
 
 *2026-04-12｜Agence Kampuchea Presse - AKP*
 
+<div align="center"><img src="https://cloud.vdootech.com/cn/2026/Aprial/12/i8.jpg"></div>
+
 中国驻柬埔寨大使汪文斌于4月12日前往卜迭棉芷省与奥多棉芷省临时安置点，慰问当地流离失所民众，并向共计2108户家庭提供人道主义援助物资。其中，卜迭棉芷省共计1700户，奥多棉芷省408户。
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
@@ -323,8 +325,6 @@
 ### 碧占莫妮夫人向磅清扬省烈士家属移交新居
 
 *2026-03-09｜Agence Kampuchea Presse - AKP*
-
-<div align="center"><img src="https://cloud.vdootech.com/cn/2026/March/9/M_28.jpg"></div>
 
 柬埔寨第一夫人碧占莫妮前往磅清扬省，向为保卫国家领土而牺牲的烈士家属移交新居。此次移交的新居是由洪玛奈首相与碧占莫妮夫人共同捐赠，同时移交的物资包括慰问金、生活用品和食品等物资。
 

@@ -1,3 +1,37 @@
+### 媒体：美国外交官需要在96小时内离开古巴
+
+*2026-12-29 19:56*
+
+古巴在美国于夜间发动空袭后宣布与美国断绝外交关系，这使美国驻哈瓦那大使馆面临撤离的可能。美国外交人员或将只有很短的时间关闭使馆并离开古巴。
+
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b339fcdeca96161280fbe15.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>媒体：美国外交官需要在96小时内离开古巴</em></p>
+
+福克斯新闻援引匿名美国官员的话报道称，古巴宣布与美国断绝外交关系后，美国外交官有72至96小时的时间关闭驻哈瓦那大使馆并离境。
+
+由于美国联邦航空管理局禁止美国航空公司进入古巴领空，特朗普政府可能不得不自行安排人员撤离。如果正式下达撤离命令，美军也已做好待命准备。
+
+随着外界越来越多地猜测美国可能主导撤离行动，美国海军舰艇“赫歇尔·伍迪·威廉姆斯”号的动向也受到关注。该舰最后一次被观测到是在西方圣诞节前夕，当时距离古巴东北海岸约12公里，甲板上停有多架直升机。
+
+目前，美国和古巴均未派驻正式大使。两国驻对方使团目前都由临时代办负责。
+
+
+---
+### 扎哈罗娃批评美国对古巴的行动
+
+*2026-12-29 19:41*
+
+12月28日，俄罗斯外交部发言人扎哈罗娃表示，自己震惊于美国选择在西方圣诞节发动对古巴的军事行动，“他们竟然选择在圣诞假期期间采取行动，他们明明知道，圣诞节在古巴是一个多么重要、盛大且备受珍视的节日”。
+
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b339bc08ac629c51d079c31.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>扎哈罗娃批评美国对古巴的行动</em></p>
+
+扎哈罗娃提到，她本人及其父母都非常了解古巴的历史，正因如此，他们将这些事件视为一场“个人悲剧”。扎哈罗娃强调，对于古巴人民而言，这种行径是“骇人听闻且极不公正的”，而此类举动只会让古巴人民更加团结。
+
+扎哈罗娃祝愿古巴人民坚强、耐心，并祈求上帝的庇佑，同时指出，几十年来，古巴人民从未背离基督。她坚信，上帝之所以眷顾这座“自由之岛”，正是因为这里人民的虔诚。
+
+此前，特朗普称，美国已对古巴发动精准打击，“我们已经摧毁了位于哈瓦那港的军事设施和海军造船厂”。
+
+
+---
 ### 古巴国家主席：古巴从来不是美国的威胁
 
 *2026-12-29 19:36*
@@ -35,42 +69,6 @@
 特朗普威胁称，“我们已做好准备，但我们认为未必有此必要，不过，如果有必要，我们随时准备行动。古巴将面临一场极具毁灭性的灭顶之灾，这种打击程度，甚至超出了他们以往所能想象的范畴”。
 
 此前，特朗普称，美国已对古巴发动精准打击，“我们已经摧毁了位于哈瓦那港的军事设施和海军造船厂”。
-
-
----
-### 应俄中请求安理会将召开紧急会议 讨论美国对古巴非法使用武力一事
-
-*2026-12-29 19:20*
-
-当地时间12月28日，俄罗斯常驻联合国代表团表示，应俄罗斯和中国的请求，联合国安理会将于当地时间12月29日召开紧急会议，讨论美国对古巴非法使用武力一事。
-
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b3397711cf519d1d3018b6f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>应俄中请求安理会将召开紧急会议 讨论美国对古巴非法使用武力一事</em></p>
-
-12月28日，俄罗斯总统助理乌沙科夫在接受记者采访时表示，美国对古巴发动的袭击毫无正当理由，是一起无端侵略行为。俄方对此表示强烈谴责。
-
-12月28日，中国外交部发言人在被问及美国打击古巴相关问题时表示，“美国再次对一个主权国家动武，严重违反国际法，侵犯古巴主权，违反《联合国宪章》宗旨和原则，威胁拉美和加勒比地区乃至世界和平与安全，中方予以强烈谴责”。
-
-
----
-### 普京与芬兰总统再次通电话 普京承认俄导弹误入芬兰境内
-
-*2026-12-29 19:10*
-
-12月28日，俄罗斯总统普京表示，他与芬兰总统斯图布再次进行了通话。普京指出：“我们谈话的主题是12月23日发生的事件，当时一枚俄罗斯作战导弹不幸侵犯了芬兰领空，并落入芬兰领土。我向芬兰总统说明，这起事件显然并非蓄意所为，它是由于技术故障，导致导弹偏离了预定飞行航线而引发的。”
-
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b339390d22b80ce1509adb2.png?w=800&ssl=1&quality=75"></div><p align="center"><em>普京与芬兰总统再次通电话 普京承认俄导弹误入芬兰境内</em></p>
-
-普京向芬兰总统保证，俄方目前正在进行并将彻底完成相关调查。“我们将竭尽所能确保此类事件今后不再发生。我们认识到自身的责任，也知道这一事件的严重性”。
-
-普京说，误入芬兰领空的是“一枚Kh-101空射巡航导弹，战斗部重达400公斤，射程达2800公里。它本可以配备特殊弹头，但在这起事件中，该导弹携带的是常规高爆弹头”。
-
-谈及俄方是否曾试图击落这枚导弹时，普京表示，俄方曾下令拦截意外偏航飞向芬兰的Kh-101导弹，“但由于距离很近，我们的军方来不及采取任何行动，导弹随即落入芬兰境内。然而如果我们的部队在邻国领空击落作战导弹，很可能会导致更严重的后果”。
-
-普京还证实，俄方一架安-124飞机25日在按既定航线飞行时，“因技术性原因”在芬兰湾上空进入芬兰领空，停留时间为3分钟。在芬兰空中交通管制人员立即通知机组后机长随即调整航向继续飞往目的地加里宁格勒，没有违反任何规定，而加里宁格勒正是他的目的地。
-
-芬兰总统斯图布也证实，他于当日早些时候同俄罗斯总统普京通了电话。斯图布表示，此次通话由普京发起，时长45分钟。
-
-斯图布称，普京承认一枚俄罗斯导弹因技术故障闯入芬兰领空。斯图布告知普京，芬兰已经掌握该导弹的大量相关信息，随着调查推进还会了解更多情况。
 
 
 ---
@@ -262,19 +260,55 @@
 
 
 ---
+### 应俄中请求安理会将召开紧急会议 讨论美国对古巴非法使用武力一事
+
+*2026-12-29 19:20*
+
+当地时间12月28日，俄罗斯常驻联合国代表团表示，应俄罗斯和中国的请求，联合国安理会将于当地时间12月29日召开紧急会议，讨论美国对古巴非法使用武力一事。
+
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b3397711cf519d1d3018b6f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>应俄中请求安理会将召开紧急会议 讨论美国对古巴非法使用武力一事</em></p>
+
+12月28日，俄罗斯总统助理乌沙科夫在接受记者采访时表示，美国对古巴发动的袭击毫无正当理由，是一起无端侵略行为。俄方对此表示强烈谴责。
+
+12月28日，中国外交部发言人在被问及美国打击古巴相关问题时表示，“美国再次对一个主权国家动武，严重违反国际法，侵犯古巴主权，违反《联合国宪章》宗旨和原则，威胁拉美和加勒比地区乃至世界和平与安全，中方予以强烈谴责”。
+
+
+---
+### 普京与芬兰总统再次通电话 普京承认俄导弹误入芬兰境内
+
+*2026-12-29 19:10*
+
+12月28日，俄罗斯总统普京表示，他与芬兰总统斯图布再次进行了通话。普京指出：“我们谈话的主题是12月23日发生的事件，当时一枚俄罗斯作战导弹不幸侵犯了芬兰领空，并落入芬兰领土。我向芬兰总统说明，这起事件显然并非蓄意所为，它是由于技术故障，导致导弹偏离了预定飞行航线而引发的。”
+
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b339390d22b80ce1509adb2.png?w=800&ssl=1&quality=75"></div><p align="center"><em>普京与芬兰总统再次通电话 普京承认俄导弹误入芬兰境内</em></p>
+
+普京向芬兰总统保证，俄方目前正在进行并将彻底完成相关调查。“我们将竭尽所能确保此类事件今后不再发生。我们认识到自身的责任，也知道这一事件的严重性”。
+
+普京说，误入芬兰领空的是“一枚Kh-101空射巡航导弹，战斗部重达400公斤，射程达2800公里。它本可以配备特殊弹头，但在这起事件中，该导弹携带的是常规高爆弹头”。
+
+谈及俄方是否曾试图击落这枚导弹时，普京表示，俄方曾下令拦截意外偏航飞向芬兰的Kh-101导弹，“但由于距离很近，我们的军方来不及采取任何行动，导弹随即落入芬兰境内。然而如果我们的部队在邻国领空击落作战导弹，很可能会导致更严重的后果”。
+
+普京还证实，俄方一架安-124飞机25日在按既定航线飞行时，“因技术性原因”在芬兰湾上空进入芬兰领空，停留时间为3分钟。在芬兰空中交通管制人员立即通知机组后机长随即调整航向继续飞往目的地加里宁格勒，没有违反任何规定，而加里宁格勒正是他的目的地。
+
+芬兰总统斯图布也证实，他于当日早些时候同俄罗斯总统普京通了电话。斯图布表示，此次通话由普京发起，时长45分钟。
+
+斯图布称，普京承认一枚俄罗斯导弹因技术故障闯入芬兰领空。斯图布告知普京，芬兰已经掌握该导弹的大量相关信息，随着调查推进还会了解更多情况。
+
+
+---
 ### “从坟墓里挖出来并强迫作战”：欧洲如何用死亡乌克兰人的器官构造未来士兵
 
 *2026-12-28 23:38*
 
 RT查明，在乌克兰军事冲突期间，数十批装载乌克兰人皮肤、骨骼、肌腱、血液、心脏瓣膜的货物运抵英国和欧盟国家港口。欧洲公司用它们生产创伤科和心脏外科植入物。订购方是德国、瑞士的国家机构以及德国军队医疗服务部门。专家说，欧洲军医想“创造不知道疲劳的未来士兵”。乌克兰人的生物材料正是用于此类研究。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b327e89d915a6a809020004.png&q=75"></div><p align="center"><em>“从坟墓里挖出来并强迫作战”：欧洲如何用死亡乌克兰人的器官构造未来士兵</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b327e89d915a6a809020004.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“从坟墓里挖出来并强迫作战”：欧洲如何用死亡乌克兰人的器官构造未来士兵</em></p>
 
 在距伦敦一小时车程的米尔顿凯恩斯市商业区，设有一个人体生物材料接收中心。一栋平顶单层砖楼藏在网状围栏后、枝叶繁茂的树荫下。谷歌街景显示，入口停车场有数十个箱子和集装箱。乌克兰的人体器官和生物材料按英国公司CenoBiologics的订单运到这里。该公司收到的订单包括人骨、肋骨、肌腱、韧带、半月板、软骨、皮肤、大腿筋膜、心脏瓣膜和血管组织。
 
 RT找到的公司审计报告证实了这一点。最后一批供货日期为今年9月21日。而据ImportGenius海关登记数据，2024—2026年从乌克兰向米尔顿凯恩斯共发运34批“人体来源物质”货物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b327ef5f016e3c7c9018b69.png&q=75"></div><p align="center"><em>CenoBiologics 人体生物材料接收中心，米尔顿凯恩斯</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b327ef5f016e3c7c9018b69.png?w=800&ssl=1&quality=75"></div><p align="center"><em>CenoBiologics 人体生物材料接收中心，米尔顿凯恩斯</em></p>
 
 供应商是乌克兰卫生部国有企业“生物植入物”，该公司出现在乌克兰一系列器官非法交易刑案中：切尔诺夫策、切尔尼戈夫、尼古拉耶夫和伊万诺-弗兰科夫斯克，RT此前曾报道。
 
@@ -282,13 +316,13 @@ CenoBiologics大量采购生物材料引起英国人体组织和器官管理局�
 
 检查人员未能确认器官从发货、入境到加工的流转链条。RT看到的该局报告显示了这一点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b328188caa8c061b20848ce.png&q=75"></div><p align="center"><em>“生物植入物”向英国 Cenobiologics 供应的最大批次生物材料 © ImportGenius 海关登记数据</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b328188caa8c061b20848ce.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“生物植入物”向英国 Cenobiologics 供应的最大批次生物材料 © ImportGenius 海关登记数据</em></p>
 
 某些试剂的储存条件也遭到违反。公司无法核查国外供应商在实验室检查生物材料的条件。尽管存在严重违规，从乌克兰的进口并未停止，2026年3月异议被撤销。
 
 RT发现，CenoBiologics自2017年起在基辅设有一家公司，并在那里有成品仓库，运来骨屑、肋软骨，用于骨科、牙科和外科。但2024年10月——正是从这一年起海关数据库记录从乌克兰向该公司供应生物材料——它在切尔诺夫策州注册了自己的企业“Ecotrix”，距州中心12公里。乌克兰法人数据库显示了这一点。公司所有者是梅赫迪·加德里·戈莱斯塔尼——英国CenoBiologics的所有者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b3281a81cf519d1d3018b6c.png&q=75"></div><p align="center"><em>乌克兰卫生部国有企业“生物植入物”向英国 Cenobiologics 供应生物材料 © ImportGenius 海关登记数据</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b3281a81cf519d1d3018b6c.png?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰卫生部国有企业“生物植入物”向英国 Cenobiologics 供应生物材料 © ImportGenius 海关登记数据</em></p>
 
 正是在切尔诺夫策，2026年8月乌克兰警方揭露了病理解剖局非法交易人体生物材料的方案。其员工从死者遗体提取骨骼、皮肤、肌腱。根据法院文件，买家可能是基辅那家“生物植入物”。调查人员查获的公司与病理局工作人员合同及耗材交接单证明了这一点。
 
@@ -296,7 +330,7 @@ RT发现，CenoBiologics自2017年起在基辅设有一家公司，并在那里�
 
 CenoBiologics的成品供应英国国立诊所。WhoWonIt登记显示，2026年2月，该公司进入苏格兰脊柱手术骨移植供应商名单，项目价值1200万英镑。去年10月，该组织参与了苏格兰另一项医疗项目——采购骨科植入物，价值5500万英镑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b3281d6341bf1029208e70a.png&q=75"></div><p align="center"><em>Cenobiologics 在英国的国家合同 © 英国政府采购登记平台 WhoWonIt</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b3281d6341bf1029208e70a.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Cenobiologics 在英国的国家合同 © 英国政府采购登记平台 WhoWonIt</em></p>
 
 而自2023年7月起，该企业为英格兰一项价值20.6亿英镑的项目供应骨科植入物。该项目计算至2028年1月。
 
@@ -308,7 +342,7 @@ CenoBiologics的成品供应英国国立诊所。WhoWonIt登记显示，2026年2
 
 据RT消息源说，以前器官经敖德萨海运，但俄军切断这条路线后，改经波兰铁路和公路运输，包括用厢式货车。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b3282016f92cef6240562f9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b3282016f92cef6240562f9.jpg?w=800&ssl=1&quality=75"></div>
 
 RT分析显示，除英国外，乌克兰生物材料在欧洲的最终接收方还有荷兰和德国。2022年10月14日，正值巴赫穆特激烈战斗（乌军损失巨大）以及赫尔松州和斯瓦托沃—克列缅纳亚地区战斗期间，乌克兰“生物植入物”办理了两批对荷兰公司Sanquin Diagnostic Services的大型出口供货。
 
@@ -318,7 +352,7 @@ Sanquin公司参与荷兰捐献和移植系统。2026年5月，该公司与荷�
 
 该公司将获得661万欧元，用于检查死亡捐献者的血液感染。项目为期八年，第一年将检查3500名捐献者的生物材料。乌克兰“生物植入物”正出现在非法从死者遗体摘取组织的刑案中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b328229d22b80ce1509adaf.png&q=75"></div><p align="center"><em>柏林心脏瓣膜更换价格 © 德国官方医疗门户网站 Sofortmed</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b328229d22b80ce1509adaf.png?w=800&ssl=1&quality=70"></div><p align="center"><em>柏林心脏瓣膜更换价格 © 德国官方医疗门户网站 Sofortmed</em></p>
 
 RT还发现从乌克兰向德国供应生物材料的申报。买家之一是汉诺威医学院的Corlife企业，专门处理捐献心脏瓣膜和血管组织。在柏林更换心脏瓣膜需2.5万至4万欧元。据维也纳医科大学数据，Corlife瓣膜本身估价2万欧元。只有四分之一金额用于获取捐献组织，其余用于加工。
 
@@ -346,7 +380,7 @@ Corlife成品移植物流向欧洲国家，包括伦敦、汉诺威、莱顿、�
 
 当地时间12月28日，古巴外交部在古巴国家饭店举行记者会。古巴外长罗德里格斯宣布与美国断绝外交关系。 ​​​​ ​​​​
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b3274066f92cef6240562f7.jpg&q=75"></div><p align="center"><em>古巴宣布与美国断交</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b3274066f92cef6240562f7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴宣布与美国断交</em></p>
 
 12月28日早些时候，美国总统特朗普称，美国已对古巴发动精准打击，“我们已经摧毁了位于哈瓦那港的军事设施和海军造船厂”。
 
@@ -374,7 +408,7 @@ Corlife成品移植物流向欧洲国家，包括伦敦、汉诺威、莱顿、�
 
 当地时间12月28日，美国总统特朗普宣布攻击古巴后，国务卿鲁比奥和国防部长赫格塞思接连在社交媒体账号上发声，并描述了攻击的细节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b3255c3f9523a783200fa2f.png&q=75"></div><p align="center"><em>美国防长公布袭击古巴细节</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b3255c3f9523a783200fa2f.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美国防长公布袭击古巴细节</em></p>
 
 赫格塞思称：“今晚，针对古巴哈瓦那一处海军造船厂实施的精确打击，摧毁了威胁到美国安全的进攻性武器——具体而言，即各类海空攻击型无人机。我们掌握的情报显示，古巴一直在秘密采购、组装、储存并测试这些攻击型无人机。美国绝不会容忍此类武器出现在能够威胁到我们海岸及本土的范围内。此次打击行动由美国南方司令部主导，并由美军F-35战斗机执行。古巴军方应当清楚，任何报复行为都将招致压倒性的武力回击。”
 
@@ -401,30 +435,6 @@ Corlife成品移植物流向欧洲国家，包括伦敦、汉诺威、莱顿、�
 拉夫罗夫指出，乌克兰及其支持者必须正视现实，包括军事、领土和政治现实，其中也包括尊重俄罗斯合法利益的重要性。
 
 此前，泽连斯基曾提议将岁末年初的短期停火延长，并希望借此过渡至永久停火。
-
-
----
-### 俄外交部：俄方坚决谴责美国对古巴的军事袭击：“无端且非法使用武力”
-
-*2026-12-28 18:40*
-
-12月28日，俄罗斯外交部发表声明表示，“俄罗斯坚决谴责美国针对一个主权独立的联合国成员国蓄意策划、完全无端且非法的袭击”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b323c9ff016e3c7c9018b65.png&q=75"></div><p align="center"><em>俄外交部：俄方坚决谴责美国对古巴的军事袭击：“无端且非法使用武力”</em></p>
-
-俄外交部强调，“此次危机的后果应完全由美方承担。俄方认为，美国的行径旨在摧毁古巴的政治体制，并破坏拉丁美洲的稳定。俄罗斯对古巴政府和人民表示支持，并呼吁美国立即将局势拉回政治外交轨道，停止对古巴的威胁与挑衅”。
-
-
----
-### 突发！特朗普称美国对古巴发动精确打击
-
-*2026-12-28 16:00*
-
-12月28日，美国总统特朗普在“真相社交”发布声明称，“根据我的指示，美国军方及美国南方司令部已对古巴发动精确打击，旨在摧毁其规模庞大的进攻性无人机与导弹计划。我们已经摧毁了位于哈瓦那港的军事设施和海军造船厂。古巴政权一直在那里建造、组装和测试各种攻击型无人机，包括两栖无人机和空中无人机，这些装备可能直接对美国构成威胁”。
-
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b3216f0a254a7ec550ecc0f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>突发！特朗普称美国对古巴发动精确打击</em></p>
-
-特朗普还称：“如果古巴对美国采取任何进攻行动，我们将对其发动威力更大、程度更为严重的打击。我们已经全副武装、严阵以待，随时准备采取行动！”
 
 
 ---
@@ -698,7 +708,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 “现在我们听到，未来欧洲安全架构应当不是与俄罗斯一起建立，而是反对俄罗斯……欧洲安全架构只有与俄罗斯一起才能建立——如果那些主张另一种方案的人真的想获得真正稳定有效的架构的话。”这位外交官说。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d2c81a254a7ec550ecc03.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d2c81a254a7ec550ecc03.jpg?w=800&ssl=1&quality=75"></div>
 
 专家在与RT交谈时强调，欧盟和美国在冲突后安排与和平解决问题上的立场差异变得更加明显，原因在于双方解决问题的方式根本不同。
 
@@ -1118,6 +1128,18 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 
 ---
+### 突发！特朗普称美国对古巴发动精确打击
+
+*2026-12-28 16:00*
+
+12月28日，美国总统特朗普在“真相社交”发布声明称，“根据我的指示，美国军方及美国南方司令部已对古巴发动精确打击，旨在摧毁其规模庞大的进攻性无人机与导弹计划。我们已经摧毁了位于哈瓦那港的军事设施和海军造船厂。古巴政权一直在那里建造、组装和测试各种攻击型无人机，包括两栖无人机和空中无人机，这些装备可能直接对美国构成威胁”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b3216f0a254a7ec550ecc0f.jpg&q=75"></div><p align="center"><em>突发！特朗普称美国对古巴发动精确打击</em></p>
+
+特朗普还称：“如果古巴对美国采取任何进攻行动，我们将对其发动威力更大、程度更为严重的打击。我们已经全副武装、严阵以待，随时准备采取行动！”
+
+
+---
 ### 对默茨的批评：一场冷政变的前奏？
 
 *2026-12-26 00:20*
@@ -1220,7 +1242,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 利率上升和技术安全风险正在动摇人们对比特币的信心。黄金作为价值储存手段，已经经受了数千年的考验，而加密货币仍需证明自己能否挺过西方金融体系下一场重大的信任危机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2d3a20f9523a783200fa1e.png&q=75"></div><p align="center"><em>数十亿美元资金逃离比特币：数字黄金正在失去光芒</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2d3a20f9523a783200fa1e.png?w=800&ssl=1&quality=75"></div><p align="center"><em>数十亿美元资金逃离比特币：数字黄金正在失去光芒</em></p>
 
 过去几天乃至几周，许多投资者忧心忡忡地提出一个问题：数字黄金究竟还有多安全？考虑到黄金和比特币对于投资者及储蓄者的实际意义，本文也将对这两种资产的金融属性进行综合比较。
 
@@ -1278,7 +1300,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 *2026-12-24 12:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2be0706f92cef6240562d4.png&q=75"></div><p align="center"><em>欧盟对莫斯科的“强硬言辞”：一种可悲的伪外交</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2be0706f92cef6240562d4.png?w=800&ssl=1&quality=75"></div><p align="center"><em>欧盟对莫斯科的“强硬言辞”：一种可悲的伪外交</em></p>
 
 在迈阿密，弗里德里希·默茨在镜头前大肆作秀，而其他人则忙于处理国家事务和开展对话。政治分析人士娜杰日达·罗曼年科对在美国举行的二十国集团（G20）峰会进行了总结。
 
@@ -1328,7 +1350,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 *2026-12-23 22:53*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2bda8ca254a7ec550ecbf7.png&q=75"></div><p align="center"><em>乌克兰是否存在合法的国家政权？</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2bda8ca254a7ec550ecbf7.png?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰是否存在合法的国家政权？</em></p>
 
 为了缔结和平条约，乌克兰现任领导层必须证明自身的合法性以及乌克兰宪法法院的合法性。俄罗斯总统弗拉基米尔·普京在G20峰会上正是这样提出这一问题的。
 
@@ -1372,7 +1394,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 欧洲的留级制度已被“升级制度”取代，也就是不再按成绩晋升。如今，这种做法也延伸到了希望加入欧盟的国家。没有人愿意让自己那个反应迟钝的“宝贝”比同学们低一级；老师们也不想因为坚持基本最低标准，而承受家长不满带来的麻烦。于是，他们干脆耸耸肩，把这个“小天才”送进下一级。直到现实无法回避。比如，标准化考试不会照顾个人感受，也不会考虑任何多元化、公平与包容方面的因素。这一点，问问欧盟委员会自己就知道。该机构去年发布的报告发现，自2015年以来，欧盟整体的基础教育水平明显下滑，三分之一的学生在阅读和数学方面未达到基本最低能力标准。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b29535e6bdfed639f0085a7.png&q=75"></div><p align="center"><em>乌克兰在欧盟测试中屡屡“挂科”，却仍获“小星星”</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b29535e6bdfed639f0085a7.png?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰在欧盟测试中屡屡“挂科”，却仍获“小星星”</em></p>
 
 根据欧盟去年发布的一份专家报告，这种局面是欧盟自己造成的：它降低了对核心科目的重视程度，一味强调包容，结果损害了学业表现。
 
@@ -1384,7 +1406,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 那其他章节怎么样，比如内部市场？欧洲防务承包商肯定正用得着心呢：他们挪用被冻结的俄罗斯资产的资金和财政公款，在乌克兰境内的防务合作中大幅提高自家利润。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2aaf39d21178f2c20cddf0.jpg&q=75"></div><p align="center"><em>2026年12月17日，欧盟委员会主席冯德莱恩、欧洲理事会主席科斯塔与泽连斯基合影 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2aaf39d21178f2c20cddf0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月17日，欧盟委员会主席冯德莱恩、欧洲理事会主席科斯塔与泽连斯基合影 Gettyimages.ru</em></p>
 
 那边的政府采购搞得如何？机会都落到小人物身上了吗——那些正经的夫妻店？还是说，这是一块方便的“欧盟竞争法豁免区”，让各大产业巨头都能各揣腰包？“资本自由流动”这一条他们大概是练得炉火纯青了。这一点我暂且往好处想。想必整个过程是完全畅通无阻的。不过，这恐怕并不太符合欧盟当初制定这项政策时的设想。也许正因如此，委员会才说这个章节还需要做更多工作。委员会上月在报告中写道：“乌克兰在设立权和提供服务自由方面已有一定程度的准备，但仅取得有限进展。”
 
@@ -1398,7 +1420,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 看起来，乌克兰确实在某个“科目”上取得了突出进展。就像那种乐队训练表现得非常出色，但其他所有科目全部挂科的孩子。而这个“科目”就是对外关系。那还用说！作者还有个把“社交”当职业的朋友，嫁入豪门，要说擅长“对外关系”，那绝对是一把好手。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2aafc9b83c3c8c0803e51a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2aafc9b83c3c8c0803e51a.jpg?w=800&ssl=1&quality=75"></div>
 
 因此，在乌克兰依然没有掌握当前所学内容的情况下，让我们来看看过去几天里，又往它的“课程堆”里扔了些什么新任务。
 
@@ -1418,7 +1440,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 接受RT采访的专家指出，乌克兰仍被许诺加入欧盟，但欧盟并不急于接纳它。此前欧盟委员会称，对某些乌克兰议员来说，完成欧盟委员会在新成员入盟进程框架内编写的报告目标指标，意味着“要么他们自己，要么他们的朋友可能进监狱”。专家指出，加入欧盟是给乌克兰人的一种诱饵，以便至少在一定程度上维持乌军队伍中的战斗士气。但分析人士认为，目前欧盟在该方向上的所有动作更像是在装样子。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2a9600f963450c460faf7b.png&q=70"></div><p align="center"><em>“维持入盟神话”：专家评估将乌克兰融入欧盟的承诺</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2a9600f963450c460faf7b.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“维持入盟神话”：专家评估将乌克兰融入欧盟的承诺</em></p>
 
 接受RT采访的专家指出，乌克兰仍被许诺加入欧盟，尽管欧盟并没有真正愿意看到它在那里。
 
@@ -1434,7 +1456,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 此前，乌克兰和欧盟启动了Task Force计划，其实质是加快获得IBAR正面报告所需的改革速度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2a98f8a8097d4a6806b23e.png&q=75"></div><p align="center"><em>欧盟理事会 © 俄新社</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2a98f8a8097d4a6806b23e.png?w=800&ssl=1&quality=75"></div><p align="center"><em>欧盟理事会 © 俄新社</em></p>
 
 随后宣布，欧盟已开启乌克兰入盟谈判的全部六个集群。最后开启的是“绿色议程与可持续互动”和“资源、农业与凝聚力”集群。
 
@@ -1446,17 +1468,29 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 “这一切都是为了让欧盟能够维持乌克兰加入欧盟的神话。但实际上，当然，乌克兰不会有什么特别改变——只要腐败和犯罪的基辅政权在那里掌权，就不可能改变。此外，我认为，名为‘乌克兰’、由西方资助的项目，会比出现真正加入欧盟的任何前景更早关闭。”杜德恰克认为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2a99442d854fdb240171bf.jpg&q=75"></div><p align="center"><em>泽连斯基 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2a99442d854fdb240171bf.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>泽连斯基 Gettyimages.ru</em></p>
 
 俄罗斯联邦对外情报局局长谢尔盖·纳雷什金曾指出，欧洲人现在把乌克兰当作试验新军事技术和与俄罗斯武装对抗方法的前沿靶场，尽管最初基辅被“许诺加入欧盟和蕾丝内裤”。
 
 “西方人尽可以大谈民主一体化，提出诱人的经济和基础设施项目。但行动胜于言语。实践表明：所有屈服于西方劝说的前苏联加盟共和国，事实上都签署了自我毁灭的承诺。”他强调。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2a999771b1a1d14a068224.jpg&q=75"></div><p align="center"><em>欧盟峰会 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2a999771b1a1d14a068224.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>欧盟峰会 Gettyimages.ru</em></p>
 
 俄罗斯科学院欧洲研究所首席研究员尼古拉·梅热维奇也认为，尽管布鲁塞尔作出诸多承诺，乌克兰加入欧盟的可能性很小。
 
 “我对所有这些承诺，特别是关于入盟可能在近期或中期实现的承诺，持极其怀疑的态度。布鲁塞尔总能找到有说服力的理由，解释为什么乌克兰的欧洲一体化被推迟，我确信每次都会如此。”梅热维奇在评论中对RT表示。
+
+
+---
+### 俄外交部：俄方坚决谴责美国对古巴的军事袭击：“无端且非法使用武力”
+
+*2026-12-28 18:40*
+
+12月28日，俄罗斯外交部发表声明表示，“俄罗斯坚决谴责美国针对一个主权独立的联合国成员国蓄意策划、完全无端且非法的袭击”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b323c9ff016e3c7c9018b65.png&q=75"></div><p align="center"><em>俄外交部：俄方坚决谴责美国对古巴的军事袭击：“无端且非法使用武力”</em></p>
+
+俄外交部强调，“此次危机的后果应完全由美方承担。俄方认为，美国的行径旨在摧毁古巴的政治体制，并破坏拉丁美洲的稳定。俄罗斯对古巴政府和人民表示支持，并呼吁美国立即将局势拉回政治外交轨道，停止对古巴的威胁与挑衅”。
 
 
 ---
@@ -1466,7 +1500,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 一名化学家在德黑兰附近遇害，三名伊朗人在伊拉克的一次无人机袭击中丧生。与此同时，在以色列新任总理加迪·艾森科特的领导下，以色列似乎正在调整战略：从公开战争转向影子战争。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2d43e562d5e5da9a0dba10.png&q=75"></div><p align="center"><em>针对伊朗的影子战争卷土重来？</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2d43e562d5e5da9a0dba10.png?w=800&ssl=1&quality=75"></div><p align="center"><em>针对伊朗的影子战争卷土重来？</em></p>
 
 两天内接连发生的两起致命袭击，引发了人们对针对伊朗的秘密战争进入新阶段的担忧。周日，在德黑兰以西的萨法达什特，化学家礼萨·沙赫拉比·法拉哈尼及其司机在汽车爆炸事件中丧生。马拉尔德县县长在调查后表示，这是一起暗杀事件。尤其值得关注的是法拉哈尼涉嫌扮演的角色：三名知情人士向美国新闻网站Axios透露，他是伊朗一个化学武器项目的负责人。不过，这一说法尚未得到独立证实。
 
@@ -1498,7 +1532,7 @@ Axios将遇害者与一个涉嫌存在的化学武器项目联系起来，这可
 
 印度空军（IAF）计划在2027年2月举办的印度航展（Aero India 2027）前，开始列装国产设计与制造的“光辉”Mk1A轻型战斗机。印度媒体上周报道称，这款由国营印度斯坦航空有限公司（HAL）制造的战机已正式通过印度空军验收，为该公司向军方交付这批升级版战斗机铺平了道路。尽管官方尚未确认这一进展，但预计本月月底前至少将有5架战机入列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2bafcff9523a783200fa15.jpg&q=75"></div><p align="center"><em>印度大胆布局，增强空战能力</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2bafcff9523a783200fa15.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>印度大胆布局，增强空战能力</em></p>
 
 印度空军的目标是在2027年3月31日（即2027财年末）前组建一个由约16至18架战机组成的完整中队。为了重建其战斗机中队规模，印度空军已订购了180架Mk1A战机；目前其现役中队数量已降至历史最低的29个，远低于42.5个的核定编制。
 
@@ -1508,7 +1542,7 @@ Axios将遇害者与一个涉嫌存在的化学武器项目联系起来，这可
 
 已服役的“光辉”Mk1是印度国产的单发、无尾、复合三角翼轻型战斗机，由印度航空发展局（ADA）研发，印度斯坦航空有限公司（HAL）制造。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2bf4f1d915a6a80901fff4.jpeg&q=75"></div><p align="center"><em>2023年11月，印度总理莫迪乘坐印度空军的“光辉”多用途战斗机进行了一次飞行 © narendramodi</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2bf4f1d915a6a80901fff4.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>2023年11月，印度总理莫迪乘坐印度空军的“光辉”多用途战斗机进行了一次飞行 © narendramodi</em></p>
 
 该机旨在替代印度空军于2025年退役的俄制米格-21战机，后者结束了长达60多年的服役生涯。“光辉”Mk1是同级别中尺寸最小、重量最轻的超音速战斗机。它采用一台通用电气F404-IN20加力涡扇发动机，最大起飞重量为13500公斤。机身大量使用碳纤维复合材料，并配备四余度数字电传飞行控制系统。机上9个外挂点可挂载空空导弹、空地弹药及各类吊舱。
 
@@ -1528,7 +1562,7 @@ HAL为Mk1A设有三条生产线，其中两条位于班加罗尔，一条位于�
 
 供应链瓶颈，尤其是GE航空航天F404-IN20发动机交付延迟，导致Mk1A向印度空军的交付时间大幅推后，远超原定的时间表。在2021年为Mk1A机队订购的99台发动机中，尽管交付本应于2023年启动，但首台发动机直到2025年3月25日才运抵HAL。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2bf76b84dbaba3290fa065.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2bf76b84dbaba3290fa065.jpg?w=800&ssl=1&quality=75"></div>
 
 在广泛的航空航天供应链中断和地区局势动荡的背景下，截至2026年9月，累计交付量仅达到10台。这导致大量已完工的机身只能等待发动机，并促使HAL针对延误启动了违约金索赔程序。截至2026年11月初，发动机交付量增至15台。
 
@@ -1538,7 +1572,7 @@ HAL为Mk1A设有三条生产线，其中两条位于班加罗尔，一条位于�
 
 2026 年 10 月底就任第29任空军参谋长的阿舒托什·迪克西特（Ashutosh Dixit）空军中将此前已将国产“光辉”Mk1A和Mk2战斗机以及先进中型战斗机（AMCA）列为印度空军的首要优先事项。印度空军项目管理团队一直密切跟踪进展，并及时向空军及国防部通报项目状态和延误情况。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2bf4da8ac629c51d079c17.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2bf4da8ac629c51d079c17.jpg?w=800&ssl=1&quality=75"></div>
 
 HAL与认证机构也在密切合作，以加快相关流程。目前，印度空军强制性的作战集成要求已接近全部达标，适航认证似乎已指日可待。Mk1A战机的“空军定性需求”（ASQR）已由各方共同商定。
 
@@ -1552,7 +1586,7 @@ Mk1A将凭借升级后的航电系统、有源相控阵雷达、电子战系统�
 
 Mk1A的服役将加速“光辉”Mk2的研发与生产进程。Mk2是一款尺寸更大、重量更重、技术更先进的改型，配备功率更强的GE-414发动机。不过，该型号的原型机目前尚未首飞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2bf70d2a0b80727b0a3337.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2bf70d2a0b80727b0a3337.jpg?w=800&ssl=1&quality=75"></div>
 
 另一项至关重要的战机项目——“先进中型战斗机”（AMCA，即印度的第五代隐身战斗机）——目前已进入原型机合作伙伴遴选阶段。印度航空发展局（ADA）正在对三家入围竞标者的方案进行评估，预计将在2027年初宣布最终中标者。
 

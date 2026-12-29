@@ -22,11 +22,11 @@ The government says its strategy of going after people smugglers is working - op
 
 
 ---
-### Putin admits Russian cruise missile entered Finnish airspace
+### Discounter retailer Poundstretcher on brink of administration
 
-*2026-12-28 20:03*
+*2026-12-29 11:34*
 
-The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.
+The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
 
 
 ---
@@ -35,6 +35,22 @@ The Russian president claimed a technical error was responsible for the incursio
 *2026-12-29 03:21*
 
 NHS warns festive period seems to increase risk - and sets out the signs to look out for.
+
+
+---
+### Harry Potter series reaches 46.8m global viewers, Skydance says
+
+*2026-12-29 11:27*
+
+The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.
+
+
+---
+### Putin admits Russian cruise missile entered Finnish airspace
+
+*2026-12-28 20:03*
+
+The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.
 
 
 ---
@@ -51,22 +67,6 @@ Councils say a "chronic short supply" of speech and language therapists could un
 *2026-12-29 11:22*
 
 UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.
-
-
----
-### Sheikh Hasina's foiled homecoming tests India's gamble on Bangladesh
-
-*2026-12-29 00:02*
-
-Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
-
-
----
-### Sir Tony Robinson to join EastEnders for special appearance
-
-*2026-12-28 20:00*
-
-The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.
 
 
 ---
@@ -174,11 +174,19 @@ Lack of end-of-life rural hospital care cost Eileen Jones time with her husband,
 
 
 ---
-### 'Fireball' meteor shower to end the year and start 2027
+### Pope welcomes Chow Chow puppy Max to Vatican
 
-*2026-12-28 14:16*
+*2026-12-29 11:19*
 
-The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.
+The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.
+
+
+---
+### James McClean announces retirement from professional football
+
+*2026-12-29 11:09*
+
+McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.
 
 
 ---
@@ -190,11 +198,11 @@ Police are investigating after a man in his 40s died in Newton Aycliffe on Frida
 
 
 ---
-### James McClean announces retirement from professional football
+### Sheikh Hasina's foiled homecoming tests India's gamble on Bangladesh
 
-*2026-12-29 11:09*
+*2026-12-29 00:02*
 
-McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.
+Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
 
 
 ---
@@ -214,19 +222,11 @@ One survivor was recovered after the plane came down on Monday, authorities say.
 
 
 ---
-### British couple in Iran sign letter appealing for help
+### Sir Tony Robinson to join EastEnders for special appearance
 
-*2026-12-28 18:24*
+*2026-12-28 20:00*
 
-The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.
-
-
----
-### 1,000 goals would top winning Ballon d'Or - Ronaldo
-
-*2026-12-28 17:40*
-
-Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.
+The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.
 
 
 ---
@@ -254,14 +254,6 @@ Australian Football League star Jarman Impey dies at the age of 31 after a boati
 
 
 ---
-### The potential striker signings that could save a club's season
-
-*2026-12-29 08:21*
-
-BBC Sport looks at some of the strikers who could be available this January.
-
-
----
 ### Konate on Liverpool exit and wanting to become best in the world
 
 *2026-12-29 10:11*
@@ -270,16 +262,32 @@ Ibrahima Konate says his Liverpool departure was "not what the fans think" as he
 
 
 ---
+### The potential striker signings that could save a club's season
+
+*2026-12-29 08:21*
+
+BBC Sport looks at some of the strikers who could be available this January.
+
+
+---
+### Pogba urges legends to stop 'killing' Man Utd in media
+
+*2026-12-29 11:39*
+
+Former Manchester United midfielder Paul Pogba urges ex-players to stop "killing" the current squad in the media amid the club's struggles this season.
+
+
+---
+### Misfiring Bath, a Bristol bolter and restart skullduggery - Prem talking points
+
+*2026-12-29 10:34*
+
+A festive round of fixtures featured big crowds, big moments and movement among the top four in the Prem.
+
+
+---
 ### Smith keeps Australia afloat against New Zealand - third Test scorecard
 
 *2026-12-25*
 
 Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.
-
-
----
-### Second seed Van Veen out after superb Gurney comeback
-
-*2026-12-28 23:10*
-
-Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.
