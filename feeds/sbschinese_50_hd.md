@@ -170,53 +170,13 @@ Updated 1 day ago, 11:39 am
 
 
 ---
-### 澳洲今季首個熱帶氣旋將形成 昆州北部料迎狂風暴雨
-
-*2026-12-27 13:10*
-
-熱帶氣旋歐文 (Owen) 預料於周日及周一影響昆州最北部沿岸地區。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F73%2F6f%2F93b8063a48539f8f9512adaf6e39%2Fcyclone-owen-storm-far-north-queensland.jpg&q=75"></div><p align="center"><em>A car goes through a flooded road lined with trees, splashing water around it</em></p>
-
-澳洲氣象局表示，凱恩斯以北地區預料受到惡劣天氣影響。 Source: AAP / Brian Cassey
-
-Published 27 December 2026 1:10 pm
-
-Updated 1 day ago, 9:59 am
-
-澳洲今個風季首個熱帶氣旋即將形成，預料將登陸沿岸地區，當局呼籲居民做好防範措施。
-
-位於昆州最北部對開海域的熱帶低氣壓，預料將發展成熱帶氣旋，在向西南方 Cape Melville 移動期間，增強為一級熱帶氣旋。
-
-風暴預料帶來時速高達 120 公里的破壞性陣風，影響範圍最南可達 Cooktown，帶來暴雨及山洪暴發威脅。
-
-熱帶低氣壓 04U 預料於周日及周一，影響昆州最北部沿岸地區，其中周一的降雨情況預料最為嚴重。
-
-澳洲氣象局 (BoM) 表示，熱帶低氣壓預料周日晚上增強至熱帶氣旋級別，屆時將名為歐文 (Owen)。
-
-風暴預料將維持強度，並於周一早上在 Cape Melville 附近登陸。
-
-澳洲氣象局高級氣象專家何德 (Jonathan How) 周日早上，接受澳洲廣播公司 (ABC) 電視訪問時表示 :「在開闊海域停留的時間越長，有更多時間增強及發展。一旦開始向沿岸移動，登陸時的移動速度將相當緩慢，相當於步行至慢跑的速度。」
-
-位於凱恩斯以北、Cape Melville 至 Cape Tribulation 之間地區人士，包括 Cooktown 及 Wujal Wujal，應做好應對惡劣天氣的準備。
-
-當局呼籲身處上述地區人士採取防範措施，並留意最新指引。
-
-何德表示：「我們可能見到山洪暴發，隨著風暴逐漸逼近，預料會出現非常大的風暴潮。」
-
-他呼籲民眾不要過於著重熱帶氣旋級別，指強風已足以吹倒樹木及造成破壞。
-
-他指：「這可能造成相當程度的破壞，尤其對目前正在昆州最北部各地度假人士。」
-
-
----
 ### 芬蘭擊落疑似俄羅斯巡航導彈 歐洲多國領袖譴責
 
 *2026-12-27 11:27*
 
 芬蘭總統表示，烏克蘭戰事已波及鄰近地區，並引發魯莽及危險的情況。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F8d%2Fb8%2F0a19b2dc4f69a72e22864d5eb209%2F20261224160546431544-original.jpg&q=75"></div><p align="center"><em>A bright orange glow and a thick plume of white smoke rise from a small fire among snow-covered evergreen trees on a steep mountainside.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/8d/b8/0a19b2dc4f69a72e22864d5eb209/20261224160546431544-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A bright orange glow and a thick plume of white smoke rise from a small fire among snow-covered evergreen trees on a steep mountainside.</em></p>
 
 芬蘭國防部長表示，空軍軍機從邊境開始追蹤一個飛行物，其後在芬蘭中部 Pihtipudas 東北約 20 公里 Havukkamäki 地區將其擊落。 Source: AAP / Finland Air Force / EPA
 
@@ -278,7 +238,7 @@ Updated 1 day ago, 10:08 am
 
 新加坡國立保健集團 (NHG Health) 客戶關係管理系統，發現於今年 8 月及 9 月遭未經授權登入，約 110 萬名居民的個人資料被未經授權存取。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F05%2F68%2Febbabaf4434d800d80ff4b12d5cf%2Fpexels-shkrabaanthony-5475779.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/05/68/ebbabaf4434d800d80ff4b12d5cf/pexels-shkrabaanthony-5475779.jpg?w=1200&ssl=1&quality=75"></div>
 
 新加坡國立保健集團 (NHG Health) 客戶關係管理系統遭黑客三度非法入侵。 Credit: Pexels/Antoni Shkraba
 
@@ -290,7 +250,7 @@ Updated 25 December 2026 11:07 pm
 
 保健衛生部長王乙康在社交媒體上發文，訊息技術機構過去星期二 (12 月 22 日) 發現事件，相信是黑客利用外部廠商提供的顧客滿意度調查程式漏洞，入侵託管於外部雲端的客戶關係管理系統 (CRM)。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F8d%2F4c%2Fbf136cfe456790732f232213ef4b%2F20180612001349257843-original.jpg&q=75"></div><p align="center"><em>SINGAPORE USA NORTH KOREA SUMMIT</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/8d/4c/bf136cfe456790732f232213ef4b/20180612001349257843-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SINGAPORE USA NORTH KOREA SUMMIT</em></p>
 
 2018 年新加坡時任外長維文 (左) 在新加坡濱海藝術中心附近，與北韓領袖金正恩 (中) 及新加坡時任教育部長王乙康 (右) 合照。 Source: AAP / EPA
 
@@ -306,7 +266,7 @@ Updated 25 December 2026 11:07 pm
 
 生活成本持續高企，但一年一度「拆禮物日」減價優惠依然吸引不少人趁機購物。預計全國消費額將達到 16.4 億元，反映面對經濟壓力，市民仍希望把握折扣優惠，節省購物開支。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F9b%2Fd5%2Fdc338c9b401788b402b8c259c6b9%2F20241226159431440207-original.jpg&q=75"></div><p align="center"><em>Dense crowds of pedestrians fill a tree-lined city shopping street, with a large digital advertising screen displaying a black-and-white portrait of a man.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/9b/d5/dc338c9b401788b402b8c259c6b9/20241226159431440207-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Dense crowds of pedestrians fill a tree-lined city shopping street, with a large digital advertising screen displaying a black-and-white portrait of a man.</em></p>
 
 隨著零售商在「拆禮物日」推出大減價優惠，預計數以百萬計的澳洲民眾趁機外出購物。 Source: AAP / Stephen Saphore
 
@@ -358,7 +318,7 @@ Updated 26 December 2026 5:20 pm
 
 生活成本壓力依然沉重，但有調查顯示，未有影響澳洲人 2027 年假期的外遊計劃。比較機票價格、住宿費用及匯率後，哪些旅遊目的地能在 2027 年脫穎而出？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F7c%2F4f%2F6d0a4e124a02a3c0818b4c80f34d%2Fgettyimages-550859205.jpg&q=75"></div><p align="center"><em>An aerial shot of a small city among trees and the water.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/7c/4f/6d0a4e124a02a3c0818b4c80f34d/gettyimages-550859205.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>An aerial shot of a small city among trees and the water.</em></p>
 
 有旅遊公司指出，斯里蘭卡是其中一個性價比較高的旅遊目的地。 Source: Getty / Tuul & Bruno Morandi
 
@@ -376,7 +336,7 @@ Expedia Australia 高級總監卡沙根 (Darren Karshagen) 向 SBS 新聞表示�
 
 Skyscanner 根據經濟艙票價趨勢作出的分析，發現多個目的地機票價格較一年前有所回落。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F41%2F6e%2Fa87b293f40a2b37462ef7dff1190%2Fexpedia-best-value-destinations.png&q=75"></div><p align="center"><em>A graph showing the travel destinations that have dropped in flight cost.</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/41/6e/a87b293f40a2b37462ef7dff1190/expedia-best-value-destinations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>A graph showing the travel destinations that have dropped in flight cost.</em></p>
 
 機票跌幅較大十個目的地。 Source: SBS
 
@@ -416,7 +376,7 @@ Expedia 數據反映出類似行為轉變，使用「經濟型住宿」篩選器
 
 維州選舉創下歷史，一名年僅 19 歲大學生成功當選，成為澳洲聯邦或州議員中，歷來最年輕，亦標誌綠黨勢力進一步擴展至工薪階層聚居的地區。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F01%2F7b%2F395d40864e7d8f1778d729fff2a8%2F20261213186313748642-original.jpg&q=75"></div><p align="center"><em>A woman wearing a pink headscarf speaks to the media. There are two women in the background.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/01/7b/395d40864e7d8f1778d729fff2a8/20261213186313748642-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman wearing a pink headscarf speaks to the media. There are two women in the background.</em></p>
 
 綠黨的納西姆 (Maryam Nasim) 贏得 Broadmeadows 選區議席，成為澳洲聯邦或州議員中歷來最年輕。 Source: AAP / Jay Kogler
 
@@ -438,7 +398,7 @@ Published 14 December 2026 11:10 am
 
 在 Broadmeadows 長大的綠黨上議院議員格雷-巴貝里奧 (Anasina Gray-Barberio) 表示，納西姆創下的歷史勝利，反映多元文化社區的力量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Faa%2F29%2Feba0442e4199a5b4f430f3becdd2%2F20261213181987408592-original.jpg&q=75"></div><p align="center"><em>A woman in a pink headscarf speaks to the media at a press conference on a suburban street.</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/aa/29/eba0442e4199a5b4f430f3becdd2/20261213181987408592-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman in a pink headscarf speaks to the media at a press conference on a suburban street.</em></p>
 
 納西姆 (Maryam Nasim) 表示，今次勝選向與她背景相似的年輕人證明，他們「理應在政壇佔一席位」。 Source: AAP / Jay Kogler
 
@@ -470,7 +430,7 @@ Published 14 December 2026 11:10 am
 
 一名男子被指為中國政府從事間諜活動，包括監視澳洲官員和香港民主活動人士，因涉嫌外國干預罪行被捕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&q=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/cb/2a/3722033a4825b3931cc1edaeb73d/spy-presser.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
 
 聯邦警察負責國家安全的副警務處長西雷克。 Source: AAP / Mick Tsikas
 
@@ -506,7 +466,7 @@ Published 8 December 2026 5:26 pm
 
 一名中國太陽能公司經理涉嫌將現金藏在茶葉禮盒內，企圖賄賂聯邦公職人員，被判囚 12 個月，刑期獲暫緩執行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F74%2Fd6%2F1a05218b497e921f1500b783a623%2Funtitled.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/74/d6/1a05218b497e921f1500b783a623/untitled.jpg?w=1200&ssl=1&quality=75"></div>
 
 被告在雪梨國際機場準備離境時被捕，之後被引渡到昆州。 Credit: AFP/Queensland Police
 
@@ -540,7 +500,7 @@ Published 20 August 2026 3:04 pm
 
 新州道路事务部长卡特利表示，警方正在圣诞新年假期期间出动大批警力，以遏制危险驾驶行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fdrive.jpg&q=75"></div><p align="center"><em>drink driving NSW</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/yourlanguage/public/drive.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>drink driving NSW</em></p>
 
 Source: Pixabay
 
@@ -563,6 +523,46 @@ Published 26 December 2026 8:18 am
 除维州外，澳大利亚其他地区也在开展类似的道路安全专项执法行动。新州道路事务部长卡特利（Yasmin Catley）表示，警方正在圣诞新年假期期间出动大批警力，以遏制危险驾驶行为：
 
 “今年，我们允许大家迟到。我们宁愿你们迟到，也希望你们能够平安抵达目的地，与家人和朋友一起享受这个夏天。”
+
+
+---
+### 澳洲今季首個熱帶氣旋將形成 昆州北部料迎狂風暴雨
+
+*2026-12-27 13:10*
+
+熱帶氣旋歐文 (Owen) 預料於周日及周一影響昆州最北部沿岸地區。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F73%2F6f%2F93b8063a48539f8f9512adaf6e39%2Fcyclone-owen-storm-far-north-queensland.jpg&q=75"></div><p align="center"><em>A car goes through a flooded road lined with trees, splashing water around it</em></p>
+
+澳洲氣象局表示，凱恩斯以北地區預料受到惡劣天氣影響。 Source: AAP / Brian Cassey
+
+Published 27 December 2026 1:10 pm
+
+Updated 1 day ago, 9:59 am
+
+澳洲今個風季首個熱帶氣旋即將形成，預料將登陸沿岸地區，當局呼籲居民做好防範措施。
+
+位於昆州最北部對開海域的熱帶低氣壓，預料將發展成熱帶氣旋，在向西南方 Cape Melville 移動期間，增強為一級熱帶氣旋。
+
+風暴預料帶來時速高達 120 公里的破壞性陣風，影響範圍最南可達 Cooktown，帶來暴雨及山洪暴發威脅。
+
+熱帶低氣壓 04U 預料於周日及周一，影響昆州最北部沿岸地區，其中周一的降雨情況預料最為嚴重。
+
+澳洲氣象局 (BoM) 表示，熱帶低氣壓預料周日晚上增強至熱帶氣旋級別，屆時將名為歐文 (Owen)。
+
+風暴預料將維持強度，並於周一早上在 Cape Melville 附近登陸。
+
+澳洲氣象局高級氣象專家何德 (Jonathan How) 周日早上，接受澳洲廣播公司 (ABC) 電視訪問時表示 :「在開闊海域停留的時間越長，有更多時間增強及發展。一旦開始向沿岸移動，登陸時的移動速度將相當緩慢，相當於步行至慢跑的速度。」
+
+位於凱恩斯以北、Cape Melville 至 Cape Tribulation 之間地區人士，包括 Cooktown 及 Wujal Wujal，應做好應對惡劣天氣的準備。
+
+當局呼籲身處上述地區人士採取防範措施，並留意最新指引。
+
+何德表示：「我們可能見到山洪暴發，隨著風暴逐漸逼近，預料會出現非常大的風暴潮。」
+
+他呼籲民眾不要過於著重熱帶氣旋級別，指強風已足以吹倒樹木及造成破壞。
+
+他指：「這可能造成相當程度的破壞，尤其對目前正在昆州最北部各地度假人士。」
 
 
 ---

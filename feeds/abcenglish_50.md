@@ -1,3 +1,13 @@
+### Veteran ABC Sport broadcaster Jim Maxwell to retire from cricket commentary
+
+*2026-12-29 01:18*
+
+Long-time ABC Sport broadcaster Jim Maxwell announces his retirement from the cricket commentary box, having called Test matches for the last 53 years.
+
+標籤：Cricket、Sport
+
+
+---
 ### Why has the US attacked Cuba now?
 
 *2026-12-28 23:59｜Adelaide Miller*
@@ -30,7 +40,7 @@ Soaring temperatures are forecast across Victoria and South Australia today, wit
 ---
 ### Breaking: Body found in Murray River amid search for missing Hawthorn AFL star Jarman Impey
 
-*2026-12-28 23:00*
+*2026-12-28 23:00｜Evan Young and Tyrone Dalton*
 
 Hawthorn released a statement this morning confirming their player was involved in "a serious boating accident" and said the club was supporting his family.
 
@@ -78,11 +88,11 @@ Australia has made a positive start to its second innings after New Zealand was 
 
 
 ---
-### Murder charges as man dies from gunshot wound to chest in north Queensland
+### Murder charge laid after man dies from gunshot wound in north Queensland
 
-*2026-12-28 21:29｜Vanessa Jarrett*
+*2026-12-28 21:29｜Vanessa Jarrett, Chloe Chomicki, and Baz Ruddick*
 
-The injured man was rushed to hospital by two bystanders, but later died
+The injured man was rushed to hospital by two women, but later died.
 
 標籤：Police
 
@@ -235,13 +245,3 @@ Britain is racing to prepare for a growing threat of cyber attacks on its critic
 Police charge a man with domestic violence-related murder after a body was found in a chest freezer at a home in the New South Wales Snowy Mountains.
 
 標籤：Police
-
-
----
-### The moments that defined the US's volatile relationship with Cuba
-
-*2026-12-28 19:05｜Elissa Fitzgerald*
-
-From Cuba's War for Independence to Donald Trump's actions, here are some of the defining events in more than a century of relations between Cuba and the US.
-
-標籤：World Politics、History、Unrest, Conflict and War

@@ -1,3 +1,19 @@
+### https://ec.ltn.com.tw/article/breakingnews/5686018?fbclid=IwZnRzaAWf6Y1leHRuA2Fl…
+
+*2026-12-29 01:26｜Cofacts 真的假的（社群查核資料）*
+
+https://ec.ltn.com.tw/article/breakingnews/5686018?fbclid=IwZnRzaAWf6Y1leHRuA2FlbQIxMQBwZG9mBWZkaWQWUVCOXTE7NiIlXrgyhSf7aOx5wweaNnNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR-F3pWKPgEqqfOro51Y1aBtqWA_rRLSxE_t_-g_
+
+
+---
+### https://edh.tw/articles/dQbmDUy?utm_source=FACEBOOK&utm_medium=EDH&utm_campaign=…
+
+*2026-12-29 01:18｜Cofacts 真的假的（社群查核資料）*
+
+https://edh.tw/articles/dQbmDUy?utm_source=FACEBOOK&utm_medium=EDH&utm_campaign=FACEBOOK&fbclid=IwVERTSAWDZm9leHRuA2FlbQIxMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHwSwsvfPPVfcW2N_1yq6hlwGCnr5bnslUl
+
+
+---
 ### 盤踞一下，大家互相檢查一下，手機拿出來，有沒有做一件事情，就是我們之前有說過，這個LINE的帳號。注意喔，你現在LINE沒有做一件事情，你到12月31號以後，有…
 
 *2026-12-29 00:33｜Cofacts 真的假的（社群查核資料）*
@@ -1245,51 +1261,3 @@ con SAL
 *2026-12-28 03:52｜Cofacts 真的假的（社群查核資料）*
 
 (heart) 台灣 LINE 官方已公告，「僅連結 Facebook 且未綁定電話號碼」的帳號將於 2026 年 12 月 31 日 23:59 後被刪除（距離現在僅剩幾天）。若該帳號沒有門號且當初只用 Facebook 登入，務必立刻到「設定」＞「我的帳號」中，將 Apple ID 或 Google 帳號 設為「開始同步」，帳號即可安全保留。
-
-
----
-### 渣打銀行近日發布開戶總約定書條款變更公告，最受矚目的是自2027年2月15日起，將針對旗下4大客群收取「帳戶管理費」，就連一般客戶只要每月往來資產餘額未達新台幣…
-
-*2026-12-28 03:33｜Cofacts 真的假的（社群查核資料）*
-
-渣打銀行近日發布開戶總約定書條款變更公告，最受矚目的是自2027年2月15日起，將針對旗下4大客群收取「帳戶管理費」，就連一般客戶只要每月往來資產餘額未達新台幣50萬元，每個月就要被收取100元。（示意圖／
-
-
----
-### 11:19
-
-*2026-12-28 03:21｜Cofacts 真的假的（社群查核資料）*
-
-LIVE
-
-社群 關注中 為您推薦
-
-把马桶口上的空气切成一道绿幕
-
-694
-
-全螢幕
-
-18
-
-273
-
-DT
-
-1,085
-
-冲马桶不盖盖子,脏东西竟然会被冲出
-
-来#科普 #生活小... 更多 | 查看翻譯
-
-包含AI 生成媒體
-
-首頁
-
-好友
-
-Do
-
-收信匣
-
-個人資料

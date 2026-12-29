@@ -1,3 +1,11 @@
+### 美國空襲古巴軍事設施 特朗普警告切勿報復
+
+*2026-12-29 12:32*
+
+美國與古巴長達數十年的敵對關係，終於演變成直接軍事衝突。特朗普在社交平台 Truth Social 宣布，美軍已經在美國東岸時間 2026 年 12 月 28 日凌晨 2 時左右展開「精準打擊」，摧毀夏灣拿港口的軍事設施及海軍造船廠。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS廣東話新聞（2026 年 12 月 29 日）
 
 *2026-12-29 11:06*
@@ -787,11 +795,3 @@ Shika Raju became the first Fiji born person to climb to the top of Mount Everes
 *2026-12-16 09:33*
 
 2026 年 12 月 16 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### #125 Returning or exchanging an item (Med) - 【SBS學英語】第 125 集：貨品唔啱心水點算好？
-
-*2026-12-16 07:00*
-
-Learn everyday English useful for taking an item back to a shop. Practise explaining why an item isn't right for you, and asking about a refund, exchange or store credit. - 學習日常實用英語，掌握到商店退貨時常用的表達方式，包括如何解釋貨品不適合自己，以及如何查詢退款、換貨或換取購物額。 Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE . #sbsaudiopodcast - 練習今集學到的實用英語，透過我們的 測驗 ，測試你的學習成果。 #sbslearnenglish

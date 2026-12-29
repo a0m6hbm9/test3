@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-29T08:32:00+00:00</updated>
+  <updated>2026-12-29T09:40:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -73,13 +73,31 @@
     <published>2026-12-29T07:58:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277652</id>
+    <title>長鑫存儲獲華府剔出涉軍企業名單</title>
+    <updated>2026-12-29T09:40:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ca6507b54d1e18990cf644402f21568c.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>(澳門電台消息) 美國政府將中國晶片製造商長鑫存儲剔出“中國軍事企業名單”，不再認定為涉軍企業。
+</p>
+<p>美國聯邦公報顯示，國防部週一 (28日) 引用聯邦上訴法院的裁決作出除名決定，但稱不影響後續行動，即保留以額外或補充理據，重新將長鑫存儲列入名單的權利。有關裁決涉及另一中國企業禾賽科技，法院認定五角大樓沒提供抗辯機會便將企業列入黑名單，屬侵犯權利。
+</p>
+<p>長鑫存儲主要生產動態隨機存取記憶體 (DRAM) 晶片，被視為中國建構本土人工智能 (AI) 晶片供應鏈的重要企業。公司 8月曾起訴五角大樓，反對被列入軍企名單。 (何嘉敏 曾雪菲)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277652"/>
+    <published>2026-12-29T09:40:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277649</id>
     <title>聯合國安理會將緊急開會商古巴局勢</title>
     <updated>2026-12-29T08:32:00+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F247eb857c106176465c2edc50ecc0d06.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/247eb857c106176465c2edc50ecc0d06.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 聯合國安理會今日 (29日) 稍後將召開緊急會議，討論美國軍事襲擊古巴事宜。
 </p>
@@ -113,7 +131,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/987e799134eab9bc3b13b3fa6869c873.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F987e799134eab9bc3b13b3fa6869c873.jpg&q=75"/>
 </p>
 <p>(澳門電台消息) 俄羅斯總統普京證實曾有巡航導彈及軍機誤入芬蘭領空，強調屬無心之失，俄方將會徹查，全力避免同類事件再現。
 </p>
@@ -269,11 +287,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277628</id>
     <title>古巴宣布與美國斷交</title>
-    <updated>2026-12-29T01:14:55.751913+00:00</updated>
+    <updated>2026-12-29T01:44:44.011270+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/41b305baa87d3dc59d48583b4ea53c9d.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F41b305baa87d3dc59d48583b4ea53c9d.jpg&q=75"/>
 </p>
 <p>(澳門電台消息) 古巴外長羅德里格斯宣布，古巴與美國斷絕外交關係。
 </p>
@@ -287,11 +305,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277625</id>
     <title>李強主持中柬泰三方領導人會晤</title>
-    <updated>2026-12-29T01:14:55.751913+00:00</updated>
+    <updated>2026-12-29T01:44:44.011270+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/34763c4547a44e0620b68e8480598ba2.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F34763c4547a44e0620b68e8480598ba2.jpg&q=75"/>
 </p>
 <p>(澳門電台消息) 國務院總理李強和柬埔寨首相洪瑪奈、泰國總理阿努廷在廣西桂林共同出席中柬泰三方領導人會晤。
 </p>
@@ -305,17 +323,17 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277622</id>
     <title>“健康加油站”明年擬升級增體驗區</title>
-    <updated>2026-12-29T01:14:55.751913+00:00</updated>
+    <updated>2026-12-29T01:44:44.011270+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/19268f40d3daf9b5d87627766168aaaf.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F19268f40d3daf9b5d87627766168aaaf.jpg&q=75"/>
 </p>
-<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6746e0c7fc904e91aee5f010f1a8d1ec.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6746e0c7fc904e91aee5f010f1a8d1ec.jpg&q=75"/>
 </p>
-<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ceb6efa6d3ced12d1e2aa0366f87d4be.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fceb6efa6d3ced12d1e2aa0366f87d4be.jpg&q=75"/>
 </p>
-<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f095753c4cb9f5f35a3498223b3df0bf.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff095753c4cb9f5f35a3498223b3df0bf.jpg&q=75"/>
 </p>
 <p>(澳門電台消息) 第 12場社文茶座舉行，主題為“閱讀推廣X大眾運動”，社會文化司司長柯嵐率領社文範疇團隊代表出席，約 100人參與。
 </p>
@@ -351,11 +369,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277580</id>
     <title>多國公開譴責美國對古巴發動襲擊</title>
-    <updated>2026-12-29T01:14:55.751913+00:00</updated>
+    <updated>2026-12-29T01:44:44.011270+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f26e533a9240e3e612ea3077ac9fe4f4.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff26e533a9240e3e612ea3077ac9fe4f4.jpg&q=75"/>
 </p>
 <p>(澳門電台消息) 美國對古巴發動打擊，古巴強烈譴責美方侵略行徑，多國政府、政黨及政要相繼發聲，譴責美方軍事行動違反國際法、侵犯古巴主權。
 </p>
@@ -367,11 +385,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277577</id>
     <title>本澳增2宗登革熱輸入病例</title>
-    <updated>2026-12-29T01:14:55.751913+00:00</updated>
+    <updated>2026-12-29T01:44:44.011270+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/673bd5b98bbb79a6c7eb995d9d19113b.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F673bd5b98bbb79a6c7eb995d9d19113b.jpg&q=75"/>
 </p>
 <p>(澳門電台消息) 30歲本澳女子和 10歲菲律賓男童，分別從菲律賓來澳後確診登革熱，列為本澳今年 (2026年)第 14及第 15例登革熱輸入病例，衛生局呼籲居民外遊前往登革熱及基孔肯雅熱流行地區時，應加強防蚊措施。
 </p>
@@ -387,11 +405,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277574</id>
     <title>古巴稱處於全面戰備狀態</title>
-    <updated>2026-12-29T01:14:55.751913+00:00</updated>
+    <updated>2026-12-29T01:44:44.011270+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2f50ddab32545d11af08d71881561215.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2f50ddab32545d11af08d71881561215.jpg&q=75"/>
 </p>
 <p>(澳門電台消息) 古巴國家主席迪亞斯卡內爾在社交媒體發文說，古巴武裝力量處於全面戰備狀態，隨時準備擊退任何侵略。他還說，古巴沒有採購或研製用於攻擊美國領土的進攻性武器，今後也不會。
 </p>
@@ -405,11 +423,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277562</id>
     <title>朱邦復發明倉頡輸入法把中文帶入電腦</title>
-    <updated>2026-12-29T01:14:55.751913+00:00</updated>
+    <updated>2026-12-29T01:44:44.011270+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c63b05f77a07853d01854764df017217.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc63b05f77a07853d01854764df017217.jpg&q=75"/>
 </p>
 <p>(澳門電台專稿) 有“中文電腦之父”之稱、倉頡輸入法發明者朱邦復上周五(25日)在澳門離世，享年89歲。朱邦復是如何發明倉頡輸入法，把中文帶入電腦世界？請點擊收聽鄭婉英報道。
 </p>]]></content>
@@ -419,11 +437,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277571</id>
     <title>中方將同國際社會支持古巴維護國家主權安全</title>
-    <updated>2026-12-29T01:14:55.751913+00:00</updated>
+    <updated>2026-12-29T01:44:44.011270+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1647ebf51ae47968db849e0a9fdd547b.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1647ebf51ae47968db849e0a9fdd547b.jpg&q=75"/>
 </p>
 <p>(澳門電台消息) 美國對古巴發動打擊。在北京，外交部發言人回答相關提問表示，美國再次對主權國家動武，嚴重違反國際法，侵犯古巴主權，違反《聯合國憲章》宗旨和原則，威脅拉美和加勒比地區乃至世界和平與安全，中方強烈譴責，並敦促美方立即停止對古巴的軍事行動、封鎖制裁等任何形式的脅迫施壓。中方將同國際社會一道，堅定支持古巴維護國家主權和安全。
 </p>
@@ -999,11 +1017,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277484</id>
     <title>美防長稱用F-35戰機執行打擊古巴行動</title>
-    <updated>2026-12-29T01:14:55.751913+00:00</updated>
+    <updated>2026-12-29T01:44:44.011270+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/036fc40d1af5f602fdb3e464553d0c2e.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F036fc40d1af5f602fdb3e464553d0c2e.jpg&q=75"/>
 </p>
 <p>(澳門電台消息) 美國總統特朗普下令對古巴發動“有限打擊”，協同人員包括國務卿魯比奧、國防部長赫格塞思以及參謀長聯席會議主席凱恩。
 </p>
@@ -1015,21 +1033,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277484"/>
     <published>2026-12-28T17:10:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277475</id>
-    <title>伊朗譴責美國對古巴軍事侵略</title>
-    <updated>2026-12-29T01:14:55.751913+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/51ba6e80896a2da6d47c1a45c6696884.jpg?w=800&ssl=1&quality=75"/>
-</p>
-<p>(澳門電台消息) 伊朗外交部發言人巴加埃在新聞發布會上表示，伊朗譴責美國針對古巴的軍事侵略。
-</p>
-<p>巴加埃表示，美國針對古巴的軍事行動公然違反《聯合國憲章》及國際法基本原則，伊朗予以最強烈的譴責。(黃彩嬋 林智文)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277475"/>
-    <published>2026-12-28T16:45:00+00:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-28T23:59:39+00:00</updated>
+  <updated>2026-12-29T01:18:55+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/abc-sport-jim-maxwell-announces-cricket-broadcasting-retirement/107542524</id>
+    <title>Veteran ABC Sport broadcaster Jim Maxwell to retire from cricket commentary</title>
+    <updated>2026-12-29T01:18:55+00:00</updated>
+    <content type="html"><![CDATA[<p>Long-time ABC Sport broadcaster Jim Maxwell announces his retirement from the cricket commentary box, having called Test matches for the last 53 years.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/abc-sport-jim-maxwell-announces-cricket-broadcasting-retirement/107542524"/>
+    <summary>Long-time ABC Sport broadcaster Jim Maxwell announces his retirement from the cricket commentary box, having called Test matches for the last 53 years.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-29T01:18:55+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/why-has-trump-attacked-cuba-with-us-military-fighter-jets/107542258</id>
     <title>Why has the US attacked Cuba now?</title>
@@ -54,6 +66,9 @@
     <id>https://www.abc.net.au/news/2026-12-29/jarman-impey-named-afl-player-missing-murray-river/107542428</id>
     <title>Breaking: Body found in Murray River amid search for missing Hawthorn AFL star Jarman Impey</title>
     <updated>2026-12-28T23:00:20+00:00</updated>
+    <author>
+      <name>Evan Young and Tyrone Dalton</name>
+    </author>
     <content type="html"><![CDATA[<p>Hawthorn released a statement this morning confirming their player was involved in "a serious boating accident" and said the club was supporting his family.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-29/jarman-impey-named-afl-player-missing-murray-river/107542428"/>
@@ -121,15 +136,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/man-arrested-after-man-dies-from-gunshot-wound-in-mt-surround/107542146</id>
-    <title>Murder charges as man dies from gunshot wound to chest in north Queensland</title>
+    <title>Murder charge laid after man dies from gunshot wound in north Queensland</title>
     <updated>2026-12-28T21:29:46+00:00</updated>
     <author>
-      <name>Vanessa Jarrett</name>
+      <name>Vanessa Jarrett, Chloe Chomicki, and Baz Ruddick</name>
     </author>
-    <content type="html"><![CDATA[<p>The injured man was rushed to hospital by two bystanders, but later died
+    <content type="html"><![CDATA[<p>The injured man was rushed to hospital by two women, but later died.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-29/man-arrested-after-man-dies-from-gunshot-wound-in-mt-surround/107542146"/>
-    <summary>The injured man was rushed to hospital by two bystanders, but later died</summary>
+    <summary>The injured man was rushed to hospital by two women, but later died.</summary>
     <category term="Police"/>
     <published>2026-12-28T21:29:46+00:00</published>
   </entry>
@@ -368,21 +383,5 @@
     <summary>Police charge a man with domestic violence-related murder after a body was found in a chest freezer at a home in the New South Wales Snowy Mountains.</summary>
     <category term="Police"/>
     <published>2026-12-28T19:14:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/cuba-us-tense-relations-go-back-a-century/107530540</id>
-    <title>The moments that defined the US's volatile relationship with Cuba</title>
-    <updated>2026-12-28T19:05:31+00:00</updated>
-    <author>
-      <name>Elissa Fitzgerald</name>
-    </author>
-    <content type="html"><![CDATA[<p>From Cuba's War for Independence to Donald Trump's actions, here are some of the defining events in more than a century of relations between Cuba and the US.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/cuba-us-tense-relations-go-back-a-century/107530540"/>
-    <summary>From Cuba's War for Independence to Donald Trump's actions, here are some of the defining events in more than a century of relations between Cuba and the US.</summary>
-    <category term="World Politics"/>
-    <category term="History"/>
-    <category term="Unrest, Conflict and War"/>
-    <published>2026-12-28T19:05:31+00:00</published>
   </entry>
 </feed>

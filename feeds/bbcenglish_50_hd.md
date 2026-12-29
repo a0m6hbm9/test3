@@ -110,6 +110,14 @@ The prime minister has announced his plans for the next 10 years - but what abou
 
 
 ---
+### I travelled six hours a day to watch my husband die
+
+*2026-12-28 21:34*
+
+Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.
+
+
+---
 ### The athlete who made history 11 seconds too late
 
 *2026-12-28 11:14*

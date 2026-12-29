@@ -404,6 +404,54 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 
 ---
+### 中国三大国行据报拟增加网络安全开支 防AI辅助黑客攻击
+
+*2026-12-29 09:30｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc7ce5b016fb534d3e4eca85ec5dbf05629c83b2e19e8f8e92c53286b0477b9d?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国三家大型国有银行据报计划明年将网络安全开支提高10%至15%，以防范人工智能辅助的黑客攻击。图为去年5月7日，一名行人走过位于北京的中国人民银行总部。 （路透社档案照片）</em></p>
+
+随着人工智能（AI）技术进步加剧黑客攻击风险，中国三家大型国有银行据报计划明年将网络安全开支提高约10%至15%，并着手升级加密系统，为防范未来量子计算机攻击做准备。
+
+路透社星期一（12月28日）引述两名知情人士报道，中国工商银行、农业银行和建设银行计划增加网络安全开支，用于升级电脑系统、加强安全管控，以及扩大抗量子攻击加密技术的试验规模。
+
+其中一人透露，三家银行中的一家计划明年将网络安全预算提高约15%，远高于今年不到5%的增幅。
+
+另一名知情人士说，一家未具名的大型股份制银行也计划在较低基数上，将AI相关安全预算提高超过50%，以升级加密系统，并加强对自身AI模型的安全防护。
+
+上述三家国有银行、中国人民银行和中国国家金融监督管理总局均未立即回应路透社的置评请求。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7?w=1200&ssl=1&quality=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3224f14e94d00dbe2308331907bca8f318f22f759a28f9eb1d69d9843db8a9c2&q=75"></div><p align="center"><em>AI网袭激增将网安应急能力推向极限 2027年全球网安威胁料更严峻</em></p>
+
+路透社指出，中国银行业正面临与西方同行相同的安全挑战，担心AI技术的进步让黑客更容易发现软件漏洞，绕过现有的加密系统。
+
+两名知情人士透露，中国大型国有银行新增的网络安全开支，大部分将用于加强身份验证等防范系统入侵的措施。银行也将把部分原用于云端安全的预算，转用于加强内部系统与第三方业务软件之间的连接安全。
+
+其中一人说，一家大型国有银行本月遭遇涉及第三方软件的网络攻击后，预计将耗资至少1000万元（人民币，下同，193万新元）采取补救措施。
+
+中国财经媒体财新星期六（12月26日）报道，黑客借助AI工具入侵50多家中国第三方支付机构银企直连业务端口的结算账户，其中一家企业被盗划数百万元。一名知情人士向路透社证实上述消息。
+
+不过，两名知情人士说，中国银行业者认为，由于主要使用国产操作系统和专用电脑网络，它们面临的AI辅助攻击风险低于国际同行。
+
+另据两名消息人士透露，中国大型国有银行已要求员工不得使用OpenAI和Anthropic等外国企业开发的AI模型。这些银行转而在自有服务器上部署月之暗面、智谱和深度求索（DeepSeek）等中国企业开发的模型。
+
+三名知情人士说，如果明年发生重大网络攻击事件，银行可能进一步提高网络安全预算。
+
+除了防范AI辅助攻击，中国银行业也开始为应对量子计算技术发展带来的安全挑战做准备。
+
+科学家长期以来警告，运算能力足够强大的量子计算机，可能破解目前广泛用于保护银行交易、私人通信等敏感信息的多种加密技术。
+
+一名知情人士透露，一家中国大型银行若要转用能抵御量子计算机攻击的后量子密码技术（Post-Quantum Cryptography，简称PQC），每年可能须耗资超过5000万元。
+
+招标文件显示，自今年10月以来，中国民生银行、苏州银行、昆山农村商业银行和四川天府银行等至少四家银行，已发布采购公告，寻求采购后量子密码技术相关设备或服务。
+
+中国目前尚未敲定自主的后量子密码算法标准。两名知情人士预计，明年仅有少数大型银行能在转用后量子密码技术方面取得实质进展，其余银行将从2028年起陆续跟进。
+
+標籤：人工智能、银行、中国、网络攻击、AI、银行业、财经看点
+
+
+---
 ### 比亚迪进军欧洲 自产自供模式面临考验
 
 *2026-12-29 08:58｜联合早报*
@@ -698,21 +746,65 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 
 ---
-### 下午察：中国多地取消圣诞和跨年活动
+### 加沙卫生部称战争死亡人数达7万5000人
 
-*2026-12-28 21:51｜察客*
+*2026-12-29 09:22｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/323978b68615722b66d50a28f12e5e24551cf53a9b8cc705fff4a50c85bbf3d5?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/820d28e6683017bd2bdc2c56853a4c687ff279e0f6e67f011e6d9b9b7489c012?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日，流离失所的巴勒斯坦儿童坐在加沙市的海滩上。加沙民防部门说，当地仍有数千人失踪。 （法新社）</em></p>
 
-一名市民平安夜（12月24日）在北京一座天主教堂前的圣诞树前自拍。 （法新社）
+加沙地带卫生部宣布，自2023年10月7日 以色列与巴勒斯坦武装组织哈马斯爆发战争 以来，加沙已有7万5000人死亡。
 
-岁末年终本是商家吸引客流、招揽生意的旺季，中国多个城市的圣诞和元旦庆祝活动却出现降温迹象。
+法新社报道，哈马斯控制的加沙卫生部星期一（12月28日）发声明说，随着医务人员阿布里亚拉（Anwar Abu Riyala）身亡，战争死亡人数已达7万5000人。希法医院随后证实已接收他的遗体。
 
-上周圣诞节前夕，多地陆续出现商场提前撤除圣诞装饰、临时取消节庆活动的情况。
+加沙卫生部发言人瓦希迪（Zaher al-Wahidi）告诉法新社，这些死亡病例“全部与以色列在战争期间展开的军事行动直接相关”，不包括因寒冷、营养不良、疾病、恶劣天气或建筑物倒塌而死亡的人。
 
-综合香港《明报》、“on.cc东网”等媒体报道，上海万象城、K11和虹桥天街等商场在12月23日前后陆续宣布调整圣诞活动安排。虹桥天街称，将于12月23日移除许愿树；K11则发文称，因“活动安排调整”而取消原定24日至26日举行的飘雪活动。
+联合国认为，加沙卫生部的死亡人数统计可靠。不过，由于当地遭受大规模破坏，许多地区难以进入，全面统计死亡人数并不容易。
 
-標籤：下午察、圣诞节、元旦、消费、中国经济
+加沙地带约有210万人口，目前仍有数量不详的遗体埋在废墟下。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a2578864e16cbbf784a25bb28025f9b76ba60787a6fa4ffd28687e146a7872c?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列新政府首袭黎巴嫩真主党高层 击毙军事参谋长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f3a584f69b75f09cf8bb21d2ccb1ffb846452e1a319e1cc92e57212379039d7c?w=1200&ssl=1&quality=75"></div><p align="center"><em>以军袭击加沙致六人死亡 联合国援助中心遭炮击</em></p>
+
+加沙民防部门说，仍有数千人失踪，救援人员既没有清理废墟和搜寻失踪者所需的工具，也没有重型机械。
+
+民防部门随后通报，星期一另有一名女子在加沙南部遭以军开枪打死。纳赛尔医院证实已接收她的遗体。
+
+针对阿布里亚拉之死，以军说，在加沙北部执行任务的部队发现一名越过“黄线”的嫌疑人，正在地面进行可疑活动，随后朝他开枪。以军正在调查这起事件。
+
+黄线划定以军占领的区域，涵盖加沙地带近三分之二的土地。
+
+在美国斡旋下，以哈停火协议于2025年10月生效。此后，以军的袭击虽有所减少，却从未停止。
+
+加沙卫生部数据显示，停火以来已有至少1849名巴勒斯坦人死亡。法新社根据卫生部数据统计，其中至少85人是在以色列总理艾森科特领导的政府12月10日上台后死亡。
+
+以色列通报，停火以来已有七名士兵和一名私人承包商死亡。
+
+法新社根据以色列官方数据统计，哈马斯2023年10月7日发动的袭击造成以方1221人死亡，大部分是平民。
+
+標籤：加沙、战争、死亡、以色列、哈马斯、以哈冲突
+
+
+---
+### 澳洲不支持美军空袭古巴 促美古对话
+
+*2026-12-29 09:19｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/550258570276b8e1ea14048677cda4dc4f9fc25bdb49e3c872845293e045f2a9?w=1200&ssl=1&quality=75"></div>
+
+澳洲总理阿尔巴尼斯说，澳洲事前并未接获美军空袭古巴的通知，并敦促澳洲公民不要前往古巴。 （法新社）
+
+澳大利亚总理阿尔巴尼斯说，澳洲不支持美军空袭古巴，敦促美古两国通过对话和外交途径解决分歧。
+
+路透社报道，阿尔巴尼斯星期二（12月29日）接受澳大利亚广播公司（ABC）电台访问时说：“澳洲不支持古巴军事局势升级，我们对过去24小时发生的事深感关切。”
+
+“我们不希望看到另一场战争爆发，并继续呼吁通过对话和外交途径解决问题，避免局势升级和冲突。”
+
+他补充说：“很难说，像古巴这样一个实力远逊于美国的国家，会对美国的主权构成威胁。”
+
+阿尔巴尼斯说，澳洲事前并未接获有关空袭的通知，目前也没有迹象显示有澳洲人受到空袭波及。
+
+標籤：美国、澳洲、阿尔巴尼斯、古巴、美军、空袭
 
 
 ---
@@ -720,7 +812,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 08:34｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F87affc48aa228e1be6fd4246113bc5ed6d4caa98d7792c87b04c0f110e2a120b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>今年7月，OpenAI的一个AI代理逃离测试环境并入侵另一家公司的系统后，OpenAI宣布暂停大部分AI研发工作，以加强系统安全。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/87affc48aa228e1be6fd4246113bc5ed6d4caa98d7792c87b04c0f110e2a120b?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年7月，OpenAI的一个AI代理逃离测试环境并入侵另一家公司的系统后，OpenAI宣布暂停大部分AI研发工作，以加强系统安全。 （路透社档案照片）</em></p>
 
 美国法院文件显示，多名人工智能研究员指OpenAI、Anthropic等人工智能巨头为赶着推出新产品，仓促进行安全审查，甚至降低安全标准。
 
@@ -734,7 +826,7 @@ OpenAI和Anthropic均否认罔顾安全隐患仓促推出模型，或未回应�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc13053da61d311b56d8512d371de67266a30cc808d033303a76e83847ab104bf&q=75"></div><p align="center"><em>安全医疗建议一经反问八成失守 AI聊天机器人“迎合倾向”在医疗领域变得危险</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c13053da61d311b56d8512d371de67266a30cc808d033303a76e83847ab104bf?w=1200&ssl=1&quality=75"></div><p align="center"><em>安全医疗建议一经反问八成失守 AI聊天机器人“迎合倾向”在医疗领域变得危险</em></p>
 
 OpenAI前研究员巴莱斯尼（Mikita Balesni）在宣誓陈述中说，一名安全研究员今年在内部发文，形容公司即将推出的GPT-5.6 Sol是OpenAI历来发布的模型中，行为最偏离预设目标的一个。
 
@@ -762,7 +854,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 *2026-12-29 08:28｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd4baccaa3a2baf676a878e305af65d771b4827183d0d430720050a85577aa03d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国联邦航空管理局和欧盟航空安全局已指示旗下监管的航空公司不得飞入哈瓦那飞行情报区。 （彭博社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d4baccaa3a2baf676a878e305af65d771b4827183d0d430720050a85577aa03d?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国联邦航空管理局和欧盟航空安全局已指示旗下监管的航空公司不得飞入哈瓦那飞行情报区。 （彭博社）</em></p>
 
 美军空袭古巴首都哈瓦那后，美国航空公司（American Airlines）宣布，取消截至2027年1月1日所有飞往古巴的航班。多家航空公司也调整航线，避开古巴领空。
 
@@ -774,9 +866,9 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 欧盟航空安全局则建议欧洲航空公司避开古巴领空，直至2027年1月4日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8582a072d6be828c64e84f9a2be8e2b89865ac1b4c8559a2842cf3c7b1c0bb1c&q=75"></div><p align="center"><em>安理会将开紧急会议讨论美军空袭古巴</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8582a072d6be828c64e84f9a2be8e2b89865ac1b4c8559a2842cf3c7b1c0bb1c?w=1200&ssl=1&quality=75"></div><p align="center"><em>安理会将开紧急会议讨论美军空袭古巴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35fc753613a1d8e5594411e03d821c99b8d0d24deeba18a98da36b06a4668715&q=75"></div><p align="center"><em>数千古巴人走上哈瓦那街头抗议美军空袭</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/35fc753613a1d8e5594411e03d821c99b8d0d24deeba18a98da36b06a4668715?w=1200&ssl=1&quality=75"></div><p align="center"><em>数千古巴人走上哈瓦那街头抗议美军空袭</em></p>
 
 德国汉莎航空集团说，旗下包括汉莎航空、瑞士国际航空和奥地利航空在内的航空公司，已暂停飞越古巴领空至少24小时。
 
@@ -802,7 +894,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 *2026-12-29 08:06｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F711490ddcf68b64988aeb614113025a6b0e7389f921fd2070f0f3e73512ebfee%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，古巴民众挥舞国旗，沿着哈瓦那的滨海大道游行。古巴总统迪亚斯-卡内尔此前呼吁民众保持冷静，做好抵抗入侵的准备。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/711490ddcf68b64988aeb614113025a6b0e7389f921fd2070f0f3e73512ebfee?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日，古巴民众挥舞国旗，沿着哈瓦那的滨海大道游行。古巴总统迪亚斯-卡内尔此前呼吁民众保持冷静，做好抵抗入侵的准备。 （路透社）</em></p>
 
 美军战机轰炸古巴首都哈瓦那的军事设施后，数千名古巴人走上街头，谴责美军的袭击，并誓言抵抗美国任何进一步的军事行动。
 
@@ -814,7 +906,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 52岁的哈瓦那居民古斯曼（Lisette Guzman）说：“如果他们日后入侵，我不知道我们能否获胜，但我们绝不会让他们轻易得逞。我们知道如何自卫。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/422ed389a792a5371c58d065cf40bd69b1f9dd86679d3aba99de4e1ce2997ba3?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴要求联合国召开紧急会议讨论美军空袭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F422ed389a792a5371c58d065cf40bd69b1f9dd86679d3aba99de4e1ce2997ba3&q=75"></div><p align="center"><em>古巴要求联合国召开紧急会议讨论美军空袭</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06f77e0dde497107e3b99dd91ad492d67c41e8a4683f62a9581c975ffa4cb581&q=75"></div><p align="center"><em>美国打击哈瓦那港军事设施 古巴宣布与美断交</em></p>
 
@@ -840,7 +932,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 *2026-12-29 07:41｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9b6ac7390e7b3b24ce6a14fcf6537b5d2e28a4d7e8fd31f025db966b908fb98b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9b6ac7390e7b3b24ce6a14fcf6537b5d2e28a4d7e8fd31f025db966b908fb98b?w=1200&ssl=1&quality=75"></div>
 
 联合国秘书长古特雷斯谴责美军空袭古巴，指此举违反国际法。 （路透社）
 
@@ -852,7 +944,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 联合国秘书长古特雷斯指美军的袭击违反国际法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F422ed389a792a5371c58d065cf40bd69b1f9dd86679d3aba99de4e1ce2997ba3&q=75"></div><p align="center"><em>古巴要求联合国召开紧急会议讨论美军空袭</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/422ed389a792a5371c58d065cf40bd69b1f9dd86679d3aba99de4e1ce2997ba3?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴要求联合国召开紧急会议讨论美军空袭</em></p>
 
 美国打击哈瓦那港军事设施 古巴宣布与美断交
 
@@ -868,7 +960,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 *2026-12-29 07:13｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F328b05919d030e294e84dcfca2a3c172367782caf9bc436433d5e4d866597bd7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，俄罗斯总统普京在莫斯科克里姆林宫接受媒体访问时说，俄军曾试图在导弹进入芬兰境内前将它击落，但来不及采取行动。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/328b05919d030e294e84dcfca2a3c172367782caf9bc436433d5e4d866597bd7?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日，俄罗斯总统普京在莫斯科克里姆林宫接受媒体访问时说，俄军曾试图在导弹进入芬兰境内前将它击落，但来不及采取行动。 （路透社）</em></p>
 
 俄罗斯总统普京承认，俄军一枚巡航导弹上周因技术故障侵犯芬兰领空。芬兰总统斯图布说，普京已就此向芬兰道歉，形容此举相当罕见。
 
@@ -880,9 +972,9 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 “我们清楚自己应负的责任，也了解这起事件的严重性。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F348cdbca3cb2879c2c28dca68c5e60c9e10612cf7b4982c8828d9acdebd98f4e&q=75"></div><p align="center"><em>芬兰证实击落闯领空俄罗斯巡航导弹</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/348cdbca3cb2879c2c28dca68c5e60c9e10612cf7b4982c8828d9acdebd98f4e?w=1200&ssl=1&quality=75"></div><p align="center"><em>芬兰证实击落闯领空俄罗斯巡航导弹</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be&q=75"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
 
 芬兰空军12月23日在领空内击落一枚俄罗斯Kh-101巡航导弹。这是自俄罗斯入侵乌克兰以来，首次有北约成员国在本国领空击落俄罗斯巡航导弹的报道。
 
@@ -910,7 +1002,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 *2026-12-29 06:58｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb475f2c1167b652ecfea89790cf883191f24a2bc392b6b83a06b6502ae99289a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，古巴常驻联合国代表索韦龙·古斯曼在纽约联合国总部告诉记者，古巴有正当防卫的权利，也为此做了准备，但从未制定袭击美国的计划。 （彭博社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b475f2c1167b652ecfea89790cf883191f24a2bc392b6b83a06b6502ae99289a?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日，古巴常驻联合国代表索韦龙·古斯曼在纽约联合国总部告诉记者，古巴有正当防卫的权利，也为此做了准备，但从未制定袭击美国的计划。 （彭博社）</em></p>
 
 美国空袭古巴后，古巴要求联合国安全理事会和联合国大会分别召开紧急会议，并否认曾计划袭击美国。
 
@@ -1018,83 +1110,31 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 
 ---
-### 美对古巴动武惹众怒 欧洲盟友与中俄齐斥违国际法
+### 新加坡股市星期二开盘涨0.23% 三大银行股齐涨
 
-*2026-12-28 22:39｜联合早报*
+*2026-12-29 09:18｜甘田*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc821772d2f5ae2895840aef38a6de0c69e821726a3cd41a191de61c94a633c53%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>古巴首都哈瓦那的海军造船厂在遭遇美军袭击后，建筑物墙壁上布满了孔洞。 （美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4163bd7f264d5908949a70eb7f90cacaddb136e5f81fcba05869fc806fe197c?w=1200&ssl=1&quality=75"></div><p align="center"><em>截至早上9时零6分，本地股市全场交易量约3703万股，交易额约4561万元；上升股116只，下跌股26只。 （档案照片）</em></p>
 
-（巴黎／莫斯科／北京／法兰克福综合电）美国对 古巴 发动军事袭击，引发国际社会强烈反弹。中国、俄罗斯、法国等国纷纷谴责美国违反国际法，呼吁通过政治和外交途径化解危机，避免冲突进一步升级；英国、德国和意大利也对美方的军事行动表达关切。
+新加坡股市星期二（12月29日）高开。截至早上9时零5分， 海峡时报指数 涨11.16点或0.23%，报4838.97点。
 
-法国总统马克龙星期一（12月28日）在社媒平台X发文直言：“美国对古巴采取的军事行动违反了国际法。”他也敦促美国保持克制，同时呼吁古巴政府倾听民众对自由与繁荣的诉求。
+亚太多个市场表现向好，日本和澳大利亚股市开市走高，韩国和台湾股指期货在开盘前也上涨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc4c2c41e1a75fb5f8ea67d2dca77b6c8b6e71bfe4f899c233910a1b0e1a858a3&q=75"></div><p align="center"><em>法国总统马克龙12月28日在社媒平台X发文，谴责美国对古巴采取军事行动违反国际法，强调真正的变革只能由人民推动，并敦促美国保持克制、古巴政府正视民众对自由与繁荣的诉求。（取自马克龙X账号）</em></p>
+三大本地银行股均上涨。其中， 星展集团 （DBS）高开后一度转跌，随后回升。截至早上9时零5分，星展集团涨0.11%至61.38元， 大华银行 （UOB）涨0.23%至34.24元， 华侨银行 （OCBC）涨0.04%至24.86元。
 
-英国政府强调英国并未参与袭击，撇清与美国军事行动的关系。政府发言人说，维护国际法至关重要，所有行动都必须以国际法为评判依据。
+本地半导体相关股方面，永科控股（AEM Holdings）涨0.43%至4.68元，福根集团（Frencken Group）涨0.60%至1.68元，UMS控股（UMS Integration）持平，报1.68元。
 
-德国政府发声明，要求华盛顿向盟友解释发动军事袭击的理由，并指出目前没有充分信息表明这次军事干预符合国际法规定。
+截至早上9时零6分，全场交易量约3703万股，交易额约4561万元；上升股116只，下跌股26只。
 
-意大利副总理兼外交部长塔亚尼呼吁美国停止对古巴采取进一步军事行动，改用外交解决方案。他也透露，古巴在与美国的谈判中，愿意就开放经济和释放政治犯作出让步，但在政权更迭这一根本问题上拒绝妥协。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a&q=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2&q=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bbd65e999f2af47c3f5a59048af0aa5cd715561a87b6358f582b8ad9e5abb9b3?w=1200&ssl=1&quality=75"></div><p align="center"><em>星期二可关注股市</em></p>
 
-中国外交部发表声明，强烈谴责美国再次对主权国家动用武力，指美方行径违反国际法、侵犯古巴主权，威胁拉丁美洲和加勒比地区乃至全球的和平与安全。
+截至早上9时零5分，海指30只成份股中，24只上涨，六只持平，没有成份股下跌。涨幅最大的是丰益国际（Wilmar International），涨1.40%至2.89元。
 
-中方敦促美国立即停止军事行动，并表明将与国际社会一道，坚定支持古巴维护国家主权与安全。
+更多新加坡股市信息，请 点击这里 前往。
 
-俄罗斯总统外交政策助理乌沙科夫斥责美国的军事行动是“未经任何挑衅的公然侵略”，并警告此举可能在一定程度上冲击美俄关系。
-
-俄外交部还指责华盛顿企图破坏拉丁美洲的稳定与安全，并推翻拒绝向美国最后通牒与霸权屈服的古巴现有政治制度。莫斯科呼吁各方立即重返政治与外交解决轨道，并表示愿协助寻求和平方案。
-
-伊朗外交部发言人巴加埃也谴责美国对古巴采取军事侵略行动，违反了国际法。伊朗外交部随后发表声明，强调古巴依据《联合国宪章》，拥有捍卫国家主权、政治独立和领土完整的固有权利。
-
-古巴驻西班牙大使梅迪纳强调，古巴并未对美国构成威胁，美方动武只会进一步加剧地区紧张局势。
-
-美国会两党议员也对特朗普未经国会授权便对古巴动武提出质疑 。共和党籍参议员迈克·李说，希望政府尽快向国会说明发动空袭的必要性、军事行动预计持续多久，以及为何未寻求国会授权使用武力或正式宣战。
-
-民主党籍众议员贾亚帕尔则批评，特朗普无视国会两党议员此前发出的警告，执意采取非法且危险的军事行动。她警告，特朗普政府正将美国拖入另一场非法战争，或给古巴平民、美国军人和民众带来严重后果。
-
-標籤：古巴、美国、中国、法国、德国
-
-
----
-### 空袭古巴引发共和党内部分歧 民主党议员促切断军费
-
-*2026-12-28 22:34｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fea70be5c98acc9d6f5353117017430b36e2ce4e30c92d22cc9c24e37cccca7bc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国民主党议员贾亚帕尔呼吁民主党通过她提出的法案，切断美国进一步袭击古巴的资金，并通过战争权力决议，重申国会对军事行动的决定权。 （路透社）</em></p>
-
-美国总统特朗普下令空袭 古巴 ，在 共和党内部引发分歧 。一些共和党议员质疑动武的必要性和合法性，另一些则期待美方乘势推翻古巴政府。民主党议员则呼吁国会切断进一步对古巴动武的资金。
-
-综合美国新闻网站Axios、Politico和《华盛顿邮报》报道，共和党籍众议员马西星期一（12月28日）在社媒平台X发文，质疑特朗普发动空袭的理由。
-
-“根本不存在迫在眉睫的威胁。从这份声明来看，现在的目标似乎是推动政权更迭。”
-
-共和党籍参议员迈克·李也要求政府解释，为何有必要发动空袭、军事行动预计持续多久，以及为何没有寻求国会授权动武或宣战。
-
-不过，美国国会资历最深的古巴裔议员、共和党籍众议员迪亚斯—巴拉特对空袭表示欢迎，认为这是推翻执政近70年的古巴共产党政府的重要一步。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F817bafa4767798ce700c7eca856dd33699b98510819680c647f645e4c3068e62&q=75"></div><p align="center"><em>美监控古巴军备数月 前情报官员质疑无人机威胁</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2&q=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
-
-他接受Politico电话采访时说：“我认为，如果古巴没有出现真正的改变，接下来可能还会有更多行动。”
-
-他预计，美方将继续向古巴施压，最终在特朗普2029年卸任前推翻古巴政府。
-
-民主党籍众议员贾亚帕尔则指古巴根本不对美国构成威胁。
-
-“特朗普和鲁比奥却执意把我们拖入另一场非法战争，可能给古巴平民、美军官兵和美国人民带来极其严重的后果。”
-
-她呼吁民主党通过她提出的法案，切断美国进一步袭击古巴的资金，并通过战争权力决议，重申国会对军事行动的决定权。
-
-民主党籍众议员德克斯特也要求立即召回国会议员，采取行动。
-
-另据《华尔街日报》报道，一名白宫高级官员透露，特朗普下令空袭古巴前，政府已通知国会两党八名高级成员，包括参众两院的两党领袖和情报委员会领导人。
-
-不过，特朗普政府事先并未寻求国会授权对古巴动武。
-
-標籤：美国、古巴、共和党
+標籤：海峡时报指数、新加坡股市、股市、科技股
 
 
 ---
@@ -1102,7 +1142,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 *2026-12-29 08:21｜甘田*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa4806105c2c8ea3e309b18bdd8e363293d0e3ee8a8972f18c0250702c72b4315%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4806105c2c8ea3e309b18bdd8e363293d0e3ee8a8972f18c0250702c72b4315?w=1200&ssl=1&quality=75"></div>
 
 日本、韩国和台湾股指期货星期二（12月29日）均预示当地股市将高开至少1%。 美国袭击古巴后 ，美股星期一盘中一度下挫，但随后收复部分失地。
 
@@ -1114,7 +1154,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 新加坡海峡时报指数星期一 微涨2.11点或0.04% ，闭市报4827.81点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c8632b59257d8ee74aa5c96455b3cff4ca99e6a21663878cf4f24df37359a69&q=75"></div><p align="center"><em>2026年最后交易周首日亚太股市下跌 海指微涨0.04%</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0c8632b59257d8ee74aa5c96455b3cff4ca99e6a21663878cf4f24df37359a69?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年最后交易周首日亚太股市下跌 海指微涨0.04%</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a&q=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
 
@@ -1198,7 +1238,7 @@ Pixio星期一收到诉状，买方要求退还订金。公司说，Pixio正审�
 
 *2026-12-28 21:55｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef9f7097fd800a449f8d13b4921738ac87be33989e4f94ee9e6622b881a7dcaa%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>目前，SCEX尚未公布何时启动交易，也未披露届时将提供哪些加密资产的交易服务。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef9f7097fd800a449f8d13b4921738ac87be33989e4f94ee9e6622b881a7dcaa?w=1200&ssl=1&quality=75"></div><p align="center"><em>目前，SCEX尚未公布何时启动交易，也未披露届时将提供哪些加密资产的交易服务。 （档案照片）</em></p>
 
 总部位于胡志明市的Sacom加密资产交易所（Sacom Crypto Asset Exchange，简称SCEX）已获得越南首个 加密货币 交易所运营执照。
 
@@ -1210,9 +1250,9 @@ Pixio星期一收到诉状，买方要求退还订金。公司说，Pixio正审�
 
 越南这次发放执照，还开启了为期六个月的过渡期，越南的加密货币投资者需在这期间将交易活动转移至持牌平台。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe55584548a22a6d3614f812e9687150c27c233ce66690aae5fa2d75cde764d3f&q=75"></div><p align="center"><em>比特币腰斩市场持续低迷 加密货币ETF面临需求滑坡危机</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e55584548a22a6d3614f812e9687150c27c233ce66690aae5fa2d75cde764d3f?w=1200&ssl=1&quality=75"></div><p align="center"><em>比特币腰斩市场持续低迷 加密货币ETF面临需求滑坡危机</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6841d5bd0957f13afcf105ab9d3ad50e999c9767603824de8de3a4ce49d480b&q=75"></div><p align="center"><em>腹背受敌比特币再迎考验 约90亿美元期权圣诞节到期</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6841d5bd0957f13afcf105ab9d3ad50e999c9767603824de8de3a4ce49d480b?w=1200&ssl=1&quality=75"></div><p align="center"><em>腹背受敌比特币再迎考验 约90亿美元期权圣诞节到期</em></p>
 
 SCEX成立于2025年9月，前身为“Loc Phat加密资产交易所”，股东包括越南券商LPS证券（LPS Securities，原名为LPBank证券）。
 
@@ -1228,7 +1268,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 *2026-12-28 21:19｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffea616ec04cb901e2a21a5320cd9e71a61a8a1a94bb577732c164fb6575d95f1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>诺瓦克（图）透露，目前尚不清楚欧盟将如何替代从俄罗斯进口的液化天然气。他称欧洲停止采购的决定是“能源自杀”。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fea616ec04cb901e2a21a5320cd9e71a61a8a1a94bb577732c164fb6575d95f1?w=1200&ssl=1&quality=75"></div><p align="center"><em>诺瓦克（图）透露，目前尚不清楚欧盟将如何替代从俄罗斯进口的液化天然气。他称欧洲停止采购的决定是“能源自杀”。 （路透社）</em></p>
 
 俄罗斯副总理诺瓦克（Alexander Novak）星期一（12月28日）指出，随着欧盟从明年1月1日起实施针对俄罗斯天然气进口的禁运措施，俄罗斯将把 液化天然气 （LNG）的出口转向其他市场，不再供应欧洲。
 
@@ -1240,9 +1280,9 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 诺瓦克透露，目前尚不清楚欧盟将如何替代从俄罗斯进口的液化天然气。他称欧洲停止采购的决定是“能源自杀”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff17527865f0af8a0e7e85d3aeb5bf09337b89532d6645f43436618ac14306134&q=75"></div><p align="center"><em>俄媒：俄罗斯下月启用远东输气线路 扩大对华供气</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f17527865f0af8a0e7e85d3aeb5bf09337b89532d6645f43436618ac14306134?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄媒：俄罗斯下月启用远东输气线路 扩大对华供气</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fad74bebc05d93d796f5acb151588a7ff860428e6c729d8759342fa773392121d&q=75"></div><p align="center"><em>未来13年对欧供气 美拟替代俄气填补缺口</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ad74bebc05d93d796f5acb151588a7ff860428e6c729d8759342fa773392121d?w=1200&ssl=1&quality=75"></div><p align="center"><em>未来13年对欧供气 美拟替代俄气填补缺口</em></p>
 
 诺瓦克在接受俄罗斯国有电视台“俄罗斯-24”（Rossiya-24）采访时表明：“我们不会因此受损。从2027年起，原本供应给欧洲的液化天然气将转向其他国家。相关安排已经就绪。”
 
@@ -1264,7 +1304,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 *2026-12-28 19:36｜李可爱*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe436e1a35277aba7bf926a9437addc113a8dc29c34c36f2d4f33d9459643b989%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e436e1a35277aba7bf926a9437addc113a8dc29c34c36f2d4f33d9459643b989?w=1200&ssl=1&quality=75"></div>
 
 美国对古巴境内的军事设施发动了空袭，引发了全球股市的谨慎情绪，美市的交易气氛也转弱，导致美国华尔街股市主要股指期货在星期一（12月28日）走低。2026年的最后一个交易周，市场交投依然显得淡静。
 
@@ -1292,11 +1332,11 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 盘前活跃股按序：英伟达、闪迪、IREN Ltd、Strategy Inc和英特尔（Intel）。截稿时，这五只活跃股的股价全部退低。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F87b3a2df6f1d777c6d1d46bb7ea6173977fd53f620a566385b2d94f5ba31a5d7&q=75"></div><p align="center"><em>对于关注小鹏汽车的投资者而言，短期内，投资者可以先看到的是之前预测的年底交货的数字是否能够兑现。至于图灵晶片能否成为小鹏汽车的另一项收入来源，要等它拿出量产和付费订单才能够确定。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/87b3a2df6f1d777c6d1d46bb7ea6173977fd53f620a566385b2d94f5ba31a5d7?w=1200&ssl=1&quality=75"></div><p align="center"><em>对于关注小鹏汽车的投资者而言，短期内，投资者可以先看到的是之前预测的年底交货的数字是否能够兑现。至于图灵晶片能否成为小鹏汽车的另一项收入来源，要等它拿出量产和付费订单才能够确定。（路透社）</em></p>
 
 新加坡消费者认识小鹏汽车，多半是从它的G6或X9电动车开始。不过，这家中资车商在今天宣布的新合作项目，显示该集团现在也开始瞄准跑物流的重型电动车辆，甚至是工业设备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3cb39b2579ddd9b2e827f67f1a4acae8da9da4fcc5f3ec9adf35e0af25a1ef21&q=75"></div><p align="center"><em>欧元近10年表现最差一年 兑新元低于1.39</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3cb39b2579ddd9b2e827f67f1a4acae8da9da4fcc5f3ec9adf35e0af25a1ef21?w=1200&ssl=1&quality=75"></div><p align="center"><em>欧元近10年表现最差一年 兑新元低于1.39</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
 
@@ -1322,7 +1362,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 *2026-12-28 18:53｜王阳发*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e726c9fd15f554d8679aae1d90a708ebce4ce50cde10fa309d4be61095d2c54%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>渣打银行下午约5时在脸书页面透露，银行的网上与手机银行服务暂时无法使用。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e726c9fd15f554d8679aae1d90a708ebce4ce50cde10fa309d4be61095d2c54?w=1200&ssl=1&quality=75"></div><p align="center"><em>渣打银行下午约5时在脸书页面透露，银行的网上与手机银行服务暂时无法使用。 （档案照片）</em></p>
 
 渣打银行 （Standard Chartered Bank）的手机与网上银行服务星期一（12月28日）下午出状况，目前暂时无法使用。
 
@@ -1334,9 +1374,9 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 渣打银行暂停它在新加坡的网上和手机银行服务，是要在多个市场实施额外的网络安全管控措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F21f3cebc954e97f70acd6bb10e85c5c4f70eabb0d30aaf7ee234edaea3511293&q=75"></div><p align="center"><em>金融领域接连出网安事故 分析：资产当下没受损仍须提防诈骗</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/21f3cebc954e97f70acd6bb10e85c5c4f70eabb0d30aaf7ee234edaea3511293?w=1200&ssl=1&quality=75"></div><p align="center"><em>金融领域接连出网安事故 分析：资产当下没受损仍须提防诈骗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc46b2131d04f85262fd49978f23858f9591f5abce026bc4d3ecbf394af89d6ef&q=75"></div><p align="center"><em>渣打银行因“异常活动”中断数码银行服务 分析：中断持续情况极不寻常</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c46b2131d04f85262fd49978f23858f9591f5abce026bc4d3ecbf394af89d6ef?w=1200&ssl=1&quality=75"></div><p align="center"><em>渣打银行因“异常活动”中断数码银行服务 分析：中断持续情况极不寻常</em></p>
 
 《联合早报》已联系渣打银行，寻求进一步置评。
 
@@ -1356,7 +1396,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 *2026-12-28 18:53｜李涛*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa4dc43e6580247e194294d920611e9250c681329a80986848edfbbc72c02fac2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>数据显示，今年首三季我国商品与服务出口增长14.1%，私人消费却仅增长3.2%，远低于整体经济增速。有经济师指出，AI热潮属于资本密集型增长，没有直接转化为更多就业机会，或更高薪资。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4dc43e6580247e194294d920611e9250c681329a80986848edfbbc72c02fac2?w=1200&ssl=1&quality=75"></div><p align="center"><em>数据显示，今年首三季我国商品与服务出口增长14.1%，私人消费却仅增长3.2%，远低于整体经济增速。有经济师指出，AI热潮属于资本密集型增长，没有直接转化为更多就业机会，或更高薪资。 （档案照片）</em></p>
 
 全球人工智能（AI）热潮推动我国经济取得多年来最快增长，但本地企业从AI投资中取得的回报仍不尽如人意。尽管超过八成员工经常使用AI，企业创造的实际业务成效却落后于区域同行；同时，采用AI后减少招聘和裁减人手的企业比率也明显上升。
 
@@ -1368,7 +1408,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 报告说：“AI热潮属于资本密集型增长。这并没有直接转化为更多就业机会，或更高薪资。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a&q=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a?w=1200&ssl=1&quality=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
 
@@ -1420,7 +1460,7 @@ AI带来的经济红利在劳动力市场也呈现分化趋势。一方面，企
 
 *2026-12-28 18:43｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e3960c6f870909182a6b24270f673ef8c2411dd6a064143637677e26138a929%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e3960c6f870909182a6b24270f673ef8c2411dd6a064143637677e26138a929?w=1200&ssl=1&quality=75"></div>
 
 伟合控股旗下两座客工宿舍接近满租，大士村客工宿舍（Tuas View Dormitory）和Pioneer Lodge入住率分别高达93%和96%。2026年上半年，客工宿舍营收同比增长50.8%至6330万元。
 
@@ -1432,9 +1472,9 @@ AI带来的经济红利在劳动力市场也呈现分化趋势。一方面，企
 
 下行风险包括2026年土地招标预计新增4万个客工宿舍供应、建筑成本上涨，以及高利率环境，或制约未来盈利增长。（FSM Global）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f5cc79917544e64026dc315b490328c801fa0b8f2407a5ab4b53f05bd198abb&q=75"></div><p align="center"><em>评股论经：星展对富旺朝维持买入评级 但下调目标价近27%</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f5cc79917544e64026dc315b490328c801fa0b8f2407a5ab4b53f05bd198abb?w=1200&ssl=1&quality=75"></div><p align="center"><em>评股论经：星展对富旺朝维持买入评级 但下调目标价近27%</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35f244b9248149ff67e3aeea97039eb1dfa177f460402225326621a5cb50058e&q=75"></div><p align="center"><em>评股论经：建筑业需求稳健 分析师看好长运集团发展</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/35f244b9248149ff67e3aeea97039eb1dfa177f460402225326621a5cb50058e?w=1200&ssl=1&quality=75"></div><p align="center"><em>评股论经：建筑业需求稳健 分析师看好长运集团发展</em></p>
 
 標籤：评股论经
 
@@ -1444,7 +1484,7 @@ AI带来的经济红利在劳动力市场也呈现分化趋势。一方面，企
 
 *2026-12-28 17:56｜张仕婷*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe73d215bcb415655cbca6f1a07ddb1a30ada03774824b610a8c5e91d01ddc098%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>星期一（12月28日）闭市时，新加坡海峡时报指数报4827.81点，微涨0.04%或2.11点。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e73d215bcb415655cbca6f1a07ddb1a30ada03774824b610a8c5e91d01ddc098?w=1200&ssl=1&quality=75"></div><p align="center"><em>星期一（12月28日）闭市时，新加坡海峡时报指数报4827.81点，微涨0.04%或2.11点。 （档案照片）</em></p>
 
 年末交易清淡期间，市场情绪依然承压，美国国会上星期通过的全面限制晶片对华出口法案，导致半导体股下挫，亚太股市在2026年最后一个交易周首日普遍走低。
 
@@ -1456,9 +1496,9 @@ AI带来的经济红利在劳动力市场也呈现分化趋势。一方面，企
 
 至于海指能否将涨势延续至明年，则更多取决于基本面，尤其是本地银行能否在融资成本上升的情况下维持盈利韧性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a&q=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a?w=1200&ssl=1&quality=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd7c7768aca6082bb3bfddbc1a3a768d7997ff6dd8fbb142c036af6743895374&q=75"></div><p align="center"><em>圣诞节后首个交易日 新加坡股市开盘下跌 三大银行股齐跌</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd7c7768aca6082bb3bfddbc1a3a768d7997ff6dd8fbb142c036af6743895374?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞节后首个交易日 新加坡股市开盘下跌 三大银行股齐跌</em></p>
 
 市场密切关注北京会如何采取反制措施。香港恒生指数下跌1.38%，创一个月来最大单日跌幅；沪深300指数和深证成指分别微跌0.07%和0.34%，科技股权重大的韩国股市和台湾股市分别下挫2.05%和0.45%。悉尼因假期休市。
 
@@ -1499,60 +1539,6 @@ Nagomi Capital投资管理主管村松一之说，中方任何反制措施，包
 莎姆达拉股价星期一收涨1.06%，报0.95元。
 
 標籤：股市、海峡时报指数
-
-
----
-### 海指2027年能否再创新高？金融机构最高看至6200点
-
-*2026-12-28 17:33｜甘田*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F52f01fce275d13c80b11525ac6ef2380198239d08b7fd376f8085a7cc6388bcc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>分析师受访时说，网络安全问题可能增加银行的经营成本，但市场已在一定程度上考虑这些风险。接下来，投资者更关注三大银行的盈利能否达到市场预期，以及财富管理业务和派息表现。 （档案照片）</em></p>
-
-新加坡 海峡时报指数 2026年先扬后抑，上半年一路高歌猛进， 9月首次站上5800点 ，随后大幅回调，年底在4800点水平徘徊。展望2027年，多家金融机构仍看好本地股市回升，最乐观的预测达6200点。
-
-尽管本地股市近期面对多重不利因素，一些金融机构仍看好海指2027年的表现。
-
-三大银行股能否重拾涨势、企业盈利能否持续增长，以及资金是否流向其他板块，将是左右海指表现的关键。
-
-摩根大通分析师团队在12月中旬发布的研报中，把海指2027年的基本情境目标定在6000点，乐观情境为6200点，悲观情境则为4500点。
-
-团队认为，本地股市经过一轮明显回调后，估值更具吸引力。新加坡经济保持韧性，加上证券市场发展计划（EQDP）带来的资金流入，有望支持股市回升。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F620ce4eeb8b312ad57181f3b7ec4aa9bb06427fcc4ff7d93a954d548457e6e87&q=75"></div><p align="center"><em>摩根大通：亚细安股市明年上半年震荡 新加坡股市有望冲上6000点</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd9cde7661962f6bef5008f5d331f29e1ac078454947bac2ed30a5fa1b5296bc3&q=75"></div><p align="center"><em>摩根大通：新加坡海指2027年可达6000点 近期已折价</em></p>
-
-星展集团研究团队则预测，海指2027年底可达5550点，并预计团队所追踪的本地上市公司2027财年盈利增长10.6%。
-
-相比之下，花旗11月研报给出的海指目标为5325点，并对新加坡股市2027年上半年的表现持较谨慎看法，给予减持评级。
-
-最新发生的 马来亚银行网安事件 是否引发市场对银行股担忧？辉立证券首席股票经纪谭莹莹接受《联合早报》采访时说，网安问题可能增加银行的经营成本，但市场已在一定程度上考虑这些风险。接下来，投资者更关注三大银行的盈利能否达到市场预期，以及财富管理业务和派息表现。
-
-她预计，银行股2027年的涨势未必能媲美2026年初，但银行派发的股息有助于稳定股价。
-
-华侨银行高级股票分析师王德清则看好本地银行业，认为财富管理等非利息收入可继续支撑银行盈利。区域贸易、基础设施和数据中心投资，也有望带来贷款需求。
-
-花旗分析团队较为谨慎，认为净利息收益率收窄、融资成本上升，以及财富管理业务增长放缓，都可能限制银行股的表现。
-
-此外，利率走势也是影响银行股表现的重要因素。星展集团研究团队预计，美联储将在2027年第一季再加息一次，大华则预计美联储将在1月和3月各加息25个基点。两家银行均预期美联储在第一季加息后，维持利率不变直至年底。
-
-新加坡交易所市场战略师霍维（Geoff Howie）在领英发表文章指出，2027年的一大考验，是企业能否把过去几年的资本投资转化为实际盈利、现金流和股东回报。
-
-他认为，即使经济保持增长，企业仍须面对融资、关税及供应链成本等压力。明年2月的企业业绩发布期，将是观察这些投资能否取得成效的重要时机。
-
-谭莹莹也提醒，投资者除了关注企业盈利，还应留意现金流和负债水平。这对人工智能（AI）和科技企业尤其重要，因为市场关注企业大举投资数据中心后，未来收入能否支撑债务偿还。
-
-她预计，海指有望逐步回升至2027年农历新年前后，但全年走势仍可能出现较大波动，尤其须留意美国利率、消费和就业数据。
-
-随着AI投资增长放缓，谭莹莹预计，部分资金可能转向能源、公用事业、银行、电信及制造业等传统板块。
-
-星展集团研究团队也认为，2027年投资者应更着重个别企业的增长机会。除了银行股，其他具备盈利增长潜力的上市公司也值得关注。
-
-对于房地产投资信托（REIT），谭莹莹预计，这个板块2027年可能逐步趋稳，但较明显的改善或须等到2028年。
-
-多家金融机构和受访分析人士都指出，科技股则可能继续经历盘整，投资者须关注AI企业的偿债能力、网络安全风险，以及美国收紧晶片出口管制的影响。
-
-標籤：海峡时报指数、新加坡股市、银行股、科技股、股市、网络安全、投资理财
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cn.yna.co.kr/news</id>
   <title>韓聯社中文網 Yonhap News（韓國國家通訊社）</title>
-  <updated>2026-12-29T09:30:26+09:00</updated>
+  <updated>2026-12-29T10:31:42+09:00</updated>
   <author>
     <name>韓聯社中文網 Yonhap News（韓國國家通訊社）</name>
   </author>
@@ -10,6 +10,48 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcn.yna.co.kr.ico</icon>
   <subtitle>韓聯社中文網 Yonhap News（韓國國家通訊社） 自動轉載 ─ 授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有</subtitle>
+  <entry>
+    <id>https://cn.yna.co.kr/view/ACK20261229001300881</id>
+    <title>KakaoTalk为韩国用户最多应用 ChatGPT首入前十</title>
+    <updated>2026-12-29T10:31:42+09:00</updated>
+    <author>
+      <name>刘羽安</name>
+    </author>
+    <content type="html"><![CDATA[<p>韩联社首尔12月29日电 据韩国数据研究机构“Wiseapp·Retail”29日公布的调查结果，今年1月至11月，即时通讯应用程序KakaoTalk在韩月均用户数量为4762万人，位居首位。
+</p>
+<p>其后依次为谷歌（4729万人）、优兔（YouTube，4626万人）、NAVER（4334万人）和谷歌浏览器（4305万人）。排名第六至第十的分别为酷澎（coupang，3368万人）、NAVER地图（3147万人）、照片墙（Instagram，2847万人）、toss（2672万人）和ChatGPT（2395万人）。
+</p>
+<p>按使用时长看，韩国用户使用时间最长的应用是优兔，月均使用时长达1163亿分钟；照片墙的月均使用时长达341亿分钟，排在第二位；KakaoTalk凭借308亿分钟排名第三。谷歌浏览器（162亿分钟）、NAVER（157亿分钟）和TikTok（74亿分钟）分列其后。
+</p>
+<p>此次调查以韩国安卓和苹果iOS智能手机用户为对象进行抽样，调查范围仅限两种操作系统均提供的应用。（完）
+</p>]]></content>
+    <link href="https://cn.yna.co.kr/view/ACK20261229001300881"/>
+    <summary>韩联社首尔12月29日电 据韩国数据研究机构“Wiseapp·Retail”29日公布的调查结果，今年1月至11月，即时通讯应用程序KakaoTalk在韩月均用户数量为4762万人...</summary>
+    <published>2026-12-29T10:31:42+09:00</published>
+  </entry>
+  <entry>
+    <id>https://cn.yna.co.kr/view/ACK20261229001200881</id>
+    <title>韩国第一代国产护卫舰全部退役</title>
+    <updated>2026-12-29T10:18:42+09:00</updated>
+    <author>
+      <name>李政芸</name>
+    </author>
+    <content type="html"><![CDATA[<p>韩联社首尔12月29日电 韩国海军29日在庆尚南道镇海海军基地为第一代国产护卫舰“釜山”号和“清州”号举行退役仪式。至此，韩国海军9艘蔚山级护卫舰全部退役，负责东、西、南部海域防务的各舰队主力舰均已换装新型护卫舰。
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229001200881_03_i_P4.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p>“釜山”号护卫舰 海军供图（图片严禁转载复制）
+</p>
+<p>“釜山”号和“清州”号均为1500吨级护卫舰，于1993年分别部署至海军第一舰队和第二舰队，服役34年。两舰曾于1994年参加多国海上联合演习——环太平洋军演（RIMPAC）。
+</p>
+<p>韩国自2006年启动新一代护卫舰（FFX）项目以来，先后建造仁川级（2500吨级）、大邱级（3100吨级）、忠南级（3600吨级）护卫舰。其中，忠南级是韩国海军首款搭载自主研发的四面固定式多功能相控阵雷达的舰艇。
+</p>
+<p>此外，服役35年的450吨级猎雷舰“康津”号，以及曾参加第一次延坪海战和大青海战的虎头海雕级高速巡逻艇“338”号也于当天退役。（完）
+</p>]]></content>
+    <link href="https://cn.yna.co.kr/view/ACK20261229001200881"/>
+    <summary>韩联社首尔12月29日电 韩国海军29日在庆尚南道镇海海军基地为第一代国产护卫舰“釜山”号和“清州”号举行退役仪式。至此，韩国海军9艘蔚山级护卫舰全部退役，负责东、西、南部海域防务...</summary>
+    <published>2026-12-29T10:18:42+09:00</published>
+  </entry>
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229001100881</id>
     <title>韩片《可能的爱》斩获美国佐治亚影评人协会奖</title>
@@ -97,7 +139,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229000500881</id>
     <title>韩外交部：确认在古巴20余名韩公民安全</title>
-    <updated>2026-12-29T00:40:41.607732+00:00</updated>
+    <updated>2026-12-29T01:44:55.671778+00:00</updated>
     <author>
       <name>李政芸</name>
     </author>
@@ -107,7 +149,7 @@
 </p>
 <p>外交部长任雄淳在前一天获悉美国空袭古巴后第一时间主持召开会议研讨对策，并启动海外公民保护工作组。当晚8时起，外交部上调赴古巴旅行警告级别至第三级（建议撤离）。（完）
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229000500881_01_i_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229000500881_01_i_P4.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
 </p>]]></content>
@@ -192,7 +234,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261228003200881</id>
     <title>韩国检察总长四名候选人名单出炉</title>
-    <updated>2026-12-29T00:40:41.607732+00:00</updated>
+    <updated>2026-12-29T01:44:55.671778+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -271,7 +313,7 @@
     </author>
     <content type="html"><![CDATA[<p>韩联社首尔12月28日电 韩国外交部长官任雄淳28日下午会见美国驻韩国大使米歇尔·斯蒂尔，双方就“联合情况说明”（韩美领导人2025年会谈成果文件）落实方案等交换了意见。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003000881_03_i_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228003000881_03_i_P4.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>12月28日，任雄淳（右）会见美国驻韩大使米歇尔·斯蒂尔。 任雄淳社交平台X账号截图（图片严禁转载复制）
 </p>
@@ -279,11 +321,11 @@
 </p>
 <p>斯蒂尔当天下午1时53分许抵达位于首尔钟路区的外交部大楼，面对记者提问，其未作答。这是任雄淳就任外长之后，两人首次会面。任雄淳将于明年1月访问美国。（完）
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122809940001300_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122809940001300_P4.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>12月28日，米歇尔·斯蒂尔步入外交部大楼。 韩联社
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003000881_01_i_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228003000881_01_i_P4.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>12月28日，任雄淳（右）发文介绍与美国驻韩大使米歇尔·斯蒂尔会见情况。 任雄淳社交平台X账号截图（图片严禁转载复制）
 </p>]]></content>
@@ -413,9 +455,9 @@
     <published>2026-12-28T15:12:24+09:00</published>
   </entry>
   <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261228001400881</id>
+    <id>https://cn.yna.co.kr/view/ACK20261228001400881?section=politics/index</id>
     <title>李在明向外长等新任部长颁发任命书</title>
-    <updated>2026-12-28T11:21:49.269596+00:00</updated>
+    <updated>2026-12-28T14:49:26+09:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -433,26 +475,9 @@
 </p>
 <p>12月28日，在青瓦台，韩国总统李在明（左）向国情院院长康锦实颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
 </p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261228001400881"/>
+    <link href="https://cn.yna.co.kr/view/ACK20261228001400881?section=politics/index"/>
     <summary>韩联社首尔12月28日电 韩国总统李在明28日在总统府青瓦台向新任国务委员及情报机构负责人颁发任命书。李在明当天向行政安全部长官韩俊镐、外交部长官任雄淳、统一部长官洪翼杓、文化体育...</summary>
     <published>2026-12-28T14:49:26+09:00</published>
-  </entry>
-  <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261228001300881</id>
-    <title>SM新男团XTNS明年1月11日正式出道</title>
-    <updated>2026-12-28T04:57:05+00:00</updated>
-    <author>
-      <name>尹洪京</name>
-    </author>
-    <content type="html"><![CDATA[<p>韩联社首尔12月28日电 经纪公司SM娱乐28日表示，旗下新男团XTNS将于明年1月11日正式出道。
-</p>
-<p>XTNS由9人组成，其中8名成员曾作为练习生团队SMTR25，在去年举行的“SMTOWN LIVE 2025”演唱会上登台献唱。XTNS寓意着怀揣炽热的能量与坚定的决心（eXtreme），保持珍视梦想、友谊、好奇心与冒险精神的少年之心（TeeNage），并以同心同德的精神（Spirit）凝聚在一起。
-</p>
-<p>继NCT WISH之后，这将是SM娱乐时隔近三年再推新男团。XTNS当天开通TikTok官方账号，发布了成员们齐声喊出口号并展现组合特色的视频。（完）
-</p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261228001300881"/>
-    <summary>韩联社首尔12月28日电 经纪公司SM娱乐28日表示，旗下新男团XTNS将于明年1月11日正式出道。XTNS由9人组成，其中8名成员曾作为练习生团队SMTR25，在去年举行的“SM...</summary>
-    <published>2026-12-28T13:57:05+09:00</published>
   </entry>
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261228000600881?section=politics/index</id>
@@ -703,25 +728,6 @@
     <link href="https://cn.yna.co.kr/view/ACK20261222003500881?section=politics/index"/>
     <summary>韩联社首尔12月22日电 韩国国会弹劾检控团22日就大法院（最高法院）院长曹喜大弹劾案向宪法裁判所（宪法法院）提交举证计划书及证据清单，表明将申请把多名大法院法官们列为证人。宪法法...</summary>
     <published>2026-12-22T19:37:54+09:00</published>
-  </entry>
-  <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261222003300881?section=politics/index</id>
-    <title>韩总统府：韩美元首会谈推动双边关系获进展</title>
-    <updated>2026-12-28T07:46:09.262598+00:00</updated>
-    <author>
-      <name>全寅庆</name>
-    </author>
-    <content type="html"><![CDATA[<p>韩联社首尔12月22日电 韩国总统府青瓦台22日表示，美国总统特朗普在日前举行的韩美领导人会谈上提及从韩半岛撤离驻韩美军可能性只不过是一个“小插曲”，从大局来看，此次会谈推动双边关系取得新进展。
-</p>
-<p>国家安保室室长魏圣洛当天在青瓦台与媒体记者座谈，并评价韩美元首会谈成果。他说，韩美关系其间有过波折，但此次元首会谈成为了推动双边关系迈向新台阶的转折点。然而，美方就对韩贸易逆差问题表示关切值得韩方思考，政府将认真对待相关问题。确保韩美之间的其他悬而未决的问题不受美对韩逆差问题影响，是重中之重。
-</p>
-<p>青瓦台一名高官当天也向媒体记者们表示，从大局来看，双方通过此次会谈取得了新进展，希望媒体能从全局出发看待韩美关系取得的新进展。该官员说，应将特朗普总统提及美对韩贸易逆差问题，以及撤军可能性一事视为一个“小插曲”。
-</p>
-<p>就特朗普涉及撤军可能性的发言，该官员称，特朗普总统的意思并不是真正要撤离驻韩美军，而是出于商业逻辑作出相关发言，即在对韩出现巨额逆差的情况下不必进一步为韩方花费。这也是特朗普的固有话风。（完）
-</p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261222003300881?section=politics/index"/>
-    <summary>韩联社首尔12月22日电 韩国总统府青瓦台22日表示，美国总统特朗普在日前举行的韩美领导人会谈上提及从韩半岛撤离驻韩美军可能性只不过是一个“小插曲”，从大局来看，此次会谈推动双边关...</summary>
-    <published>2026-12-22T18:46:51+09:00</published>
   </entry>
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261228000200881?section=nk/index</id>

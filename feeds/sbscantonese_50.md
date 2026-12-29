@@ -1,3 +1,11 @@
+### 美國空襲古巴軍事設施 特朗普警告切勿報復
+
+*2026-12-29 12:32*
+
+美國與古巴長達數十年的敵對關係，終於演變成直接軍事衝突。特朗普在社交平台 Truth Social 宣布，美軍已經在美國東岸時間 2026 年 12 月 28 日凌晨 2 時左右展開「精準打擊」，摧毀夏灣拿港口的軍事設施及海軍造船廠。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS廣東話新聞（2026 年 12 月 29 日）
 
 *2026-12-29 11:06*
@@ -387,11 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-22 10:30*
 
 現居墨爾本的西洋書法及現場雕刻藝術家盧蔚琛 (Winsome)，十多年前因籌備婚禮而接觸西洋書法，從個人興趣逐步發展成事業。移居澳洲後，憑藉沾水筆及雕刻機，在品牌活動與婚禮現場展現手藝。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 12 月 22 日)
-
-*2026-12-22 09:32*
-
-2026 年 12 月 22 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

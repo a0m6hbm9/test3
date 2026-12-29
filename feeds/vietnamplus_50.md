@@ -1,3 +1,19 @@
+### 越共中央书记处常务书记陈锦秀出席党内政部门2027年任务部署会议
+
+*2026-12-28 22:32｜更新：2026-12-28 23:41*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8i4IJ2gvDkINmacIzHEeBn8Vy_Q25XU9H1h1Jd2keQdV5zZ6cOxUnf9gRhJs9kYVTUJHFvp_QCR9U3J3I6fN2I4rFvg50fqVqsQM9aTgJViTBOes2dwF6sSvWJZVeLo5EplELMWG7Pp_O86LdB3sDSmQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-thuong-truc-ban-bi-thu-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-noi-chinh-dang-9250639.jpg.webp&q=75"></div>
+
+越通社河内——12月28日下午，党内政部门2026年工作总结暨2027年任务部署会议在河内举行，会议以视频形势召开，在34个省委、市委总部设分会场。越共中央书记处常务书记陈锦秀主持会议。 据汇报，2026年是贯彻落实越共十四大决议的第一年，党内政部门在战略参谋方面取得了诸多突出成效，包括总结越共十届三中全会决议实施20年情况，在此基础上向中央建言颁布关于在新阶段进一步加强党对反腐败、反浪费、反消极工作领导的第04-NQ/TW号决议；协调参与建言制定国会三项专项决议，涉及处理土地违法行为、国有经济与民营经济、科学技术应用、创新及数字化转型，以及试点未经有罪判决追缴和处置涉及犯罪财产。 2026年，越共中央内政部投入运行了党内政部门智能运行中心，并集中完成了国家反腐败、反浪费、反消极现象数据库建设方案，为将参谋方式转向以数字数据为依托、主动识别、预测和预警违法违规行为奠定了基础。 陈锦秀同志在会上发表讲话时充分肯定了2026年反腐败、反浪费工作取得的明显进展，认为这为疏通发展资源、改善人民生活作出了积极贡献。截至2026年11月底，在5000多个长期积压、停滞项目中，已有3783个项目完成处置并扫清障碍；近3.1万处闲置房产和土地被投入开发利用。
+
+谈及2027年任务，陈锦秀同志要求党内政部门继续为有效落实反腐败、反浪费、反消极现象及司法改革的各项方针政策提供参谋建议，重点是参与建言修改《反腐败法》《监察法》并研究制定《财产登记法》。
+
+陈锦秀同志指出，2027年必须彻底处置长期积压的项目以及机构调整后的腾退房产和土地；具备条件的项目要加快进度、尽早投入使用，无法继续推进的项目要依法终止，绝不允许将违法违规行为合法化。同时，要做好充分准备，确保自2027年3月1日起试点未经有罪判决追缴和处置涉及犯罪财产。 此外，党内政部门需提高研判预测能力，深思远虑，主动识别和防范各类不稳定风险，保障政治安全和人的安全，营造稳定、安全、廉洁且有利于发展的环境；同时加大科学技术应用和数字化转型力度，高效推进国家反腐败、反浪费、反消极现象数据库建设与运行。（完）
+
+標籤：越共中央书记处常务书记陈锦秀、党内政部门、2027年任务部署会议、越共十四大决议、Nghị quyết 66、pháp luật、đột phá thể chế、NQ 66
+
+
+---
 ### 越南呼吁立即停止针对古巴的军事行动
 
 *2026-12-28 20:23｜更新：2026-12-28 20:32*
@@ -16,11 +32,11 @@
 
 越通社河内 —— 越通社驻中国记者报道，值此出席湄公河—澜沧江合作第五次领导人会议之际，12月28日下午，越南政府总理黎明兴在中国广西壮族自治区桂林市，与中国国务院总理李强举行会谈。 会谈中，政府总理黎明兴表示，很高兴以政府总理身份首次访问中国，并与中国总理李强举行首次直接会谈。黎明兴总理祝贺中国成功举办湄澜合作第五次领导人会议，高度评价中国在落实第十五个五年经济社会发展规划开局之年取得的全面成就，肯定中国继续对全球发展、安全、文明和治理问题作出日益重要的贡献。 中国总理李强热烈欢迎黎明兴总理出席湄澜合作领导人会议并以越南政府首脑重任首次访问中国，同时高度评价越南对此次领导人会议成功举办的重要贡献，祝贺越南的发展成就。 在友好、真诚和开放气氛中，双方一致高度评价两国关系2026年取得的积极而全面的进展。其中最突出的是政治互信增强，高层战略交流密切；务实合作更加深入，亮点众多，越南首次成为中国的第三大贸易伙伴。两国民意基础得到巩固，2026—2027年越中旅游合作年深入广泛开展，多边协调日益紧密。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1WvBs1ulzcsN8KYwtvQkF3KOpRcNGlh5Jt-60K0fd2XBX-Pb2Xttt05NZWQa1ilEg0E0R-Fnsm5fQ2jrpgNE7ddioZEa5cjRx5T2REoTnvHdaFwXBnJYLgzc2pvtOMH7yc/vnanet_potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-2.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1WvBs1ulzcsN8KYwtvQkF3KOpRcNGlh5Jt-60K0fd2XBX-Pb2Xttt05NZWQa1ilEg0E0R-Fnsm5fQ2jrpgNE7ddioZEa5cjRx5T2REoTnvHdaFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-2.jpg.avif&q=75"></div>
 
 为继续将两党、两国高层共识具体化，黎明兴总理建议双方进一步巩固战略互信，保持高层战略对接，加强宏观经济调控、发展战略规划、提高政策执行效果经验交流，充分发挥越中双边合作指导委员会机制作用。黎明兴总理希望加强两个经济体对接，建议中国在2027年“共享大市场·出口中国”计划中优先考虑越南，为越南农水产品出口中国创造便利条件，推动检验检疫合作；深化战略基础设施对接，优先加快连接两国的标准轨铁路建设，尽早投运智慧口岸，试点建设跨境经济合作区，推动多式联运合作。 黎明兴总理建议双方进一步扩大高质量投资合作，加快援助项目实施进度；深化科学技术合作，特别是在高科技、数字化转型、绿色低碳发展、农业和智能制造、低空经济、电力、新能源领域。 黎明兴总理建议双方早日启动教育培养联合委员会机制，在高素质人力资源培训合作中实现实质转变；推进2026—2027年越中旅游合作年计划和项目，尽早恢复、新开连接两国航线；增进民间交流，其中包括两国青年红色之旅系列活动。 中国国务院总理李强高度评价黎明兴总理的合作建议，并肯定，中国始终重视并确定对越关系为睦邻外交政策优先方向，愿与越南政府密切配合，紧跟两位总书记、国家主席共识，保持高层互动常态化，为双边合作提供战略定向。 李强希望进一步加强两国战略基础设施对接，重点是铁路合作，推动多式联运连接，加强电力对接合作，双方尽早开展智慧口岸、跨境经济合作区项目；推进供应链、贸易合作朝着更平衡方向发展，中方愿扩大进口越方优质商品，并将在越南担任2027年“共享大市场·出口中国”活动主题国期间创造便利条件；中方支持有实力的中国企业加强对越投资，扩大科学技术、数字经济、绿色转型、人工智能在农业和制造业应用合作。 李强赞同黎明兴关于有效开展旅游合作的提议，建议双方发挥地理相近优势，打造跨境旅游产品；推动教育培训领域合作；加强文化合作、民间交流，特别是两国年轻一代之间的交流，一致同意与越南共同办好两国青年红色之旅计划。 会谈中，双方还就共同关心的地区和国际问题交换了意见；一致同意密切配合，确保2027 APEC“越南年”成功举办；推动湄公河—澜沧江框架内合作。双方一致同意共同更好管控和处理分歧，为维护地区和平稳定、为各自国家发展创造有利环境作出贡献。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1WvBs1ulzcsN8KYwtvQkF3KOpRcNGlh5Jt-60K0fd2XBX-Pb2Xttt05NZWQa1ilEg0E0R-Fnsm5fQ2jrpgNE7dd_l-vtDLOa5hhrNBOY8cRGaFwXBnJYLgzc2pvtOMH7yc/vnanet_potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-3.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1WvBs1ulzcsN8KYwtvQkF3KOpRcNGlh5Jt-60K0fd2XBX-Pb2Xttt05NZWQa1ilEg0E0R-Fnsm5fQ2jrpgNE7dd_l-vtDLOa5hhrNBOY8cRGaFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-3.jpg.avif&q=75"></div>
 
 当天傍晚，黎明兴总理和越南高级代表团离开两江机场启程回国，圆满结束赴中国出席湄公河—澜沧江合作第五次领导人会议之行。图自越通社
 
@@ -30,15 +46,65 @@
 
 
 ---
-### 越南国会主席陈青敏：数字化转型须与具体成效和成果挂钩
+### 胡志明市旅游业挖掘遗产和海洋景观的经济价值
 
-*2026-12-28 21:13｜更新：2026-12-28 21:28*
+*2026-12-27 14:00*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8i4IJ2gvDkINmacIzHEeBn8A73edSrRrpwSNNZ7EeUTj0XmS3Py19Q_H6xMVkbylMPbKs-M98uD6ilYDbKICU4m1X3ZnSeB0APlrcRGfsTxJvK4uVY9GkmAuquJh-mPSM8GAWRd4iB_FSaZlDjNW5OKuUtoNvP_E27ggZQcv1268Q/vnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-chu-tri-cuoc-hop-ve-hoan-thien-khung-kien-truc-so-cua-quoc-hoi-9250407.jpg.webp?w=800&ssl=1&quality=75"></div>
+越通社胡志明市——年末阶段，胡志明市旅游业致力于将活动的吸引力转化为切实的经济价值，通过延长游客停留时间、增加游客消费、拓展企业经营机会，并让旅游业带来的收益惠及各地方和民众。
 
-越通社河内——12月28日下午，越南国会主席陈青敏在国会大厦主持会议，就以下文件草案提出意见：关于修改、补充关于批准《2025—2030年国会数字化转型方案》的第1637/NQ-UBTVQH15号决议部分条款的决议草案，关于批准国会数字架构框架（2.0版）的决议草案以及建设和发展服务于国会工作的人工智能（AI）应用研究中心的计划。 越南国会秘书长、国会办公厅主任黎光孟在会上汇报时表示，第1637/NQ-UBTVQH15号决议实施19个月以来，国会数字化转型有力支撑了立法工作，逐步将数据引入监督及国家重大问题决策中，同时显著改变了服务代表及组织会议的方式。 关于数字架构框架2.0版，该版本在继承现有成果基础上构建，确保与国家数字总体架构框架相衔接，以国会业务为中心，采用4层统一架构，明确数据为核心资源，并从架构设计与业务流程阶段即融入人工智能。在此基础上，国会办公厅提议建设国会集中式人工智能应用平台（Q-AI）。 国会主席陈青敏在对所取得成果给予认可的同时，也指出了一些存在和不足。具体为，在属于架构框架内需升级至2.0版的34个系统中，截至2026年10月底仅10个投入运行，仍有13个尚未启动实施。 国会主席强调，评估数字化转型成效不能仅以软件数量为依据，更重要的是立法质量是否得到提升、监督活动是否落实到位以及答复选民是否更加及时。他要求梳理、合并或重新设计业务流程，并明确尚未实现共享的数据；确定2027年各项任务的优先顺序，确保投入经费与具体成效和成果挂钩；同时明确交由人工智能处理的工作内容、核查责任主体以及国会自主掌握技术的程度。 国会主席陈青敏提议研究设立国会人工智能中心，按照用户、人工智能与法律专家团队以及基础设施运营单位三方协同的“三方联动”模式，建设专属人工智能系统。他还建议将人工智能融入立法、监督、决定国家重大问题、对外工作、代表工作和民愿工作等6大重点领域；其中注重实现起草机构与审查机构之间的联动，分析政策执行趋势，对需优先监督的领域发出早期预警，并为对外工作提供翻译和材料筹备支持。 此外，国会主席要求构建国内外人工智能培训与研究合作生态系统，加强与全球数字议会以及国内科技企业界的对接。培训工作必须符合各组业务、工作岗位实际需求，确保干部有能力将人工智能应用于实践中。（完）
+胡志明市昆岛特区人民委员会副主席阮文孟表示，这里的遗产不仅留存在记忆和历史书籍中，也体现在保护自然环境的责任之中，通过艺术和真挚情感得以传播，并通过一个个绿色、人文、可持续的旅游产品延续和弘扬下去。
 
-標籤：越南国会主席陈青敏、数字化转型、具体成效、人工智能、Nghị quyết 57、NQ 57
+为让这座海上前哨岛屿的独特风貌更加贴近胡志明市公众和游客，2026年12月，昆岛特区人民委员会在胡志明市西贡坊阮文平书街展出80幅画作，介绍昆岛的历史遗迹、自然风光和传统节庆。
+
+阮文孟补充说，2026年最后几个月，许多将文化、遗产与旅游相结合的活动留下了鲜明印记。其中较为突出的是书籍展览空间、昆岛历史知识介绍活动；被列为国家级非物质文化遗产的菲燕夫人忌辰节；七家旅游经营单位获评“2026年友好旅游目的地”，以及“情感讲述者”比赛。这些活动有助于提升旅游目的地导游队伍的服务质量。
+
+在胡志明市旅游业发展方向中，昆岛是一个具有鲜明特色的旅游目的地，其历史、文化和自然价值共同构成了独特的吸引力。胡志明市旅游业致力于将昆岛发展成为高品质、可持续和负责任的旅游目的地，以遗产保护为基础，以提升游客体验质量为目标，并将旅游发展与当地社区利益相结合。
+
+此外，昆岛拥有一批与革命斗争历史相关的国家级特别遗迹，以及包括昆岛国家公园和拉姆萨尔湿地在内的自然保护区。这些资源为开发融合传统教育与自然体验的旅游项目创造了优势。
+
+通过此次考察，旅游企业有机会与昆岛当地有关单位就旅游线路、各景点停留时间及团队组织方式进行交流，从而根据不同游客群体的特点，制定结合生态体验的寻根之旅项目。
+
+同样在2026年12月，头顿坊举办了一系列活动，包括艺术表演、文化体验、传统手工艺村体验、地方美食展示和旅游产品推介。胡志明市旅游部门与当地政府组织这一系列活动，旨在为民众和游客提供丰富多样的休闲、娱乐和体验空间，同时宣传头顿坊乃至胡志明市的形象和旅游产品。
+
+2026年，胡志明市旅游业取得令人瞩目的成绩，接待国际游客1130万人次、国内游客5250万人次，旅游总收入达365万亿越盾，均超过既定目标，尤其是同比增长30%以上。
+
+胡志明市旅游局局长范辉平指出，在旅游发展空间不断扩大的背景下，发掘和推广具有代表性的模式、产品和服务，对于连接资源、拓展市场以及提升旅游经济价值具有切实意义。此外，胡志明市拥有突出的优势，具备多元化的旅游生态体系，涵盖现代化都市、文化遗产、特色美食、自然风光和海岛资源。这为该市扩大旅游产品种类、提升竞争力以及开拓高价值国际游客市场奠定了基础。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbatbPnZdRPVwUbHUXxMuMaVDDQwH67KjntpXf9WKYSbDK%2Fvnanet-vung-tau.jpg.avif&q=75"></div>
+
+在胡志明市头顿坊三胜塔广场区域，水上体育活动精彩纷呈。图：越通社发
+
+除了文化旅游、历史旅游、美食旅游和都市生活方式体验等优势外，占湖（Hồ Tràm）的高端度假设施，包括Angsana、Dhawa、InterContinental、Holiday Inn等品牌，以及The Bluffs高尔夫球场等，也为开发综合旅游项目创造了机遇，以服务消费能力较强、需要长期停留的游客群体。
+
+范辉平强调，通过将旅游目的地考察、商务对接与重点旅游活动系列相结合，胡志明市旅游局致力于构建协调统一、内容深入的旅游推广模式，以市场拓展成效和经济价值为导向。这是该市旅游推广方式的一项创新，旨在同时挖掘活动的传播价值和商业价值，有效发挥组织资源的作用，扩大企业经营机会，助力活动经济、夜间经济发展以及胡志明市经济增长。（完）
+
+標籤：胡志明市旅游业、昆岛、头顿、范辉平、旅游总收入
+
+
+---
+### 活力胡志明市——Vibrant Ho Chi Minh City 助力胡志明市品牌走向世界
+
+*2026-12-26 10:00*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8ih2aJfyLQmSEHWUIGObmxapQcEWTevYNEfO3lOVExjWw%2Fat9-1-ok20261207001136.jpg.webp&q=75"></div>
+
+越通社河内——从美国纽约、澳大利亚墨尔本到德国柏林，胡志明市的形象亮相全球各大城市的LED大屏。“活力胡志明市”（Vibrant Ho Chi Minh City）宣传活动旨在推广旅游，传播一座现代、富有特色且融入国际的大都市形象。
+
+胡志明市文化与体育局代表在介绍自2026年11月20日起正式启动的该项宣传活动的意义时强调：“让胡志明市形象在纽约、墨尔本、柏林等国际大都市以及本市核心空间同步亮相，不仅是年底促进旅游消费的活动，更是胡志明市对外宣传与文化品牌推广战略中的具体举措。通过现代视觉语言和多触点传播方式，我们希望向国际友人介绍一个历史底蕴深厚、文化特色鲜明，同时又充满青春活力、富有创新精神和融入国际的胡志明市。”
+
+该活动通过户外数字广告（DOOH）及程序化户外数字广告（Programmatic DOOH）系统，在美国、澳大利亚和德国三大重点市场展开。
+
+在纽约，胡志明市形象在时报广场区域的百老汇广场（Broadway Plaza）LED大屏上展播。活动自2026年11月20日起持续6周，直至跨年夜，面向往来曼哈顿中心的庞大人流，包括国际游客以及在美生活、学习的越南侨胞和留学生。
+
+在澳大利亚墨尔本，活动自2026年11月20日起持续4周，在中央商务区（CBD）及通往墨尔本机场沿线的三个重点位置的LED屏幕上投放，同步触达市中心游客、航空口岸旅客以及计划返乡迎接2027年丁未春节的旅澳越南侨胞。
+
+在德国柏林，活动在波茨坦广场和亚历山大广场两大旅游中心半径2公里范围内的公交车站共布设99块LED屏幕，自2026年11月20日起持续投放4周。
+
+据胡志明市文化与体育局介绍，除海外宣传外，该活动还在市内新山一国际机场、阮惠步行街等重要地点的LED屏幕系统上同步播出，旨在建立起国际传播与游客实际体验之间的联系。
+
+下一阶段，胡志明市文化与体育局将继续将该宣传活动与年底一系列特色文化、艺术、体育和节庆活动相结合，把LED屏幕上的视觉印象转化为游客到访胡志明市的真实、难忘体验，助力本市文化旅游品牌进一步走近国际公众，为年底旅游旺季及今后几年进一步提升目的地吸引力注入新动力。 （完）
+
+標籤：活力、胡志明市、Vibrant Ho Chi Minh City、品牌、走向世界
 
 
 ---
@@ -49,26 +115,6 @@
 位于木山坊的蝙蝠洞（山木香洞）历史文化遗迹，既是山罗省的一处天然名胜和考古遗址，也是一处抗战历史遗迹。
 
 標籤：蝙蝠洞、山罗省、名胜
-
-
----
-### 山罗省边境地区学生在崭新的学校里欢度开学季
-
-*2026-09-05 08:30*
-
-今年，山罗省边境各乡的学生们迎来了一个特别的开学季，因为他们得以在宽敞、现代、设施齐全的新寄宿学校里学习和生活。
-
-標籤：山罗省、边境地区、寄宿学校、新学年、少数民族学生、教育设施、学校落成、山区教育、开学季、现代化学校
-
-
----
-### 山罗：芒罗乡梯田迎来灌水季
-
-*2026-07-29 08:00*
-
-山罗省芒罗乡目前共有约360公顷水稻种植面积。梯田是当地各民族群众世代沿袭的特色耕作方式。
-
-標籤：山罗省、梯田、灌水季、水稻种植、特色耕作方式
 
 
 ---
@@ -85,22 +131,6 @@
 展开实施《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》（06号提案），依托国家人口数据库、居民身份证和VNeID电子身份认证平台等三大平台，逐步改变国家管理方式，精简业务流程，减少人工工作量和人力资源需求。
 
 標籤：数据、电子商务
-
-
----
-### 越共中央书记处常务书记陈锦秀出席党内政部门2027年任务部署会议
-
-*2026-12-28 22:32｜更新：2026-12-28 23:41*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8i4IJ2gvDkINmacIzHEeBn8Vy_Q25XU9H1h1Jd2keQdV5zZ6cOxUnf9gRhJs9kYVTUJHFvp_QCR9U3J3I6fN2I4rFvg50fqVqsQM9aTgJViTBOes2dwF6sSvWJZVeLo5EplELMWG7Pp_O86LdB3sDSmQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-thuong-truc-ban-bi-thu-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-noi-chinh-dang-9250639.jpg.webp&q=75"></div>
-
-越通社河内——12月28日下午，党内政部门2026年工作总结暨2027年任务部署会议在河内举行，会议以视频形势召开，在34个省委、市委总部设分会场。越共中央书记处常务书记陈锦秀主持会议。 据汇报，2026年是贯彻落实越共十四大决议的第一年，党内政部门在战略参谋方面取得了诸多突出成效，包括总结越共十届三中全会决议实施20年情况，在此基础上向中央建言颁布关于在新阶段进一步加强党对反腐败、反浪费、反消极工作领导的第04-NQ/TW号决议；协调参与建言制定国会三项专项决议，涉及处理土地违法行为、国有经济与民营经济、科学技术应用、创新及数字化转型，以及试点未经有罪判决追缴和处置涉及犯罪财产。 2026年，越共中央内政部投入运行了党内政部门智能运行中心，并集中完成了国家反腐败、反浪费、反消极现象数据库建设方案，为将参谋方式转向以数字数据为依托、主动识别、预测和预警违法违规行为奠定了基础。 陈锦秀同志在会上发表讲话时充分肯定了2026年反腐败、反浪费工作取得的明显进展，认为这为疏通发展资源、改善人民生活作出了积极贡献。截至2026年11月底，在5000多个长期积压、停滞项目中，已有3783个项目完成处置并扫清障碍；近3.1万处闲置房产和土地被投入开发利用。
-
-谈及2027年任务，陈锦秀同志要求党内政部门继续为有效落实反腐败、反浪费、反消极现象及司法改革的各项方针政策提供参谋建议，重点是参与建言修改《反腐败法》《监察法》并研究制定《财产登记法》。
-
-陈锦秀同志指出，2027年必须彻底处置长期积压的项目以及机构调整后的腾退房产和土地；具备条件的项目要加快进度、尽早投入使用，无法继续推进的项目要依法终止，绝不允许将违法违规行为合法化。同时，要做好充分准备，确保自2027年3月1日起试点未经有罪判决追缴和处置涉及犯罪财产。 此外，党内政部门需提高研判预测能力，深思远虑，主动识别和防范各类不稳定风险，保障政治安全和人的安全，营造稳定、安全、廉洁且有利于发展的环境；同时加大科学技术应用和数字化转型力度，高效推进国家反腐败、反浪费、反消极现象数据库建设与运行。（完）
-
-標籤：越共中央书记处常务书记陈锦秀、党内政部门、2027年任务部署会议、越共十四大决议、Nghị quyết 66、pháp luật、đột phá thể chế、NQ 66
 
 
 ---
@@ -122,7 +152,7 @@ Rambo Circus第二代所有者苏吉特·迪利普
 
 越南艺术家黄德胜分享说：“这是我们第一次到印度演出并参加国际马戏节。真的非常意外，因为规模和观众数量如此之多。感谢印度人民给予越南艺术家很多感情。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1X3RRLQEb0F0BlkxoVGyXHmhgLrLBvY7zKfWpvQzW8MK-agrXh2xYrgttauLHi_MRpi3jwudjVWLrqnCY6qQgua-rraqsy22MMJvFw_uknigQ%2Fvnanet_potal-xiec-viet-nam-tao-dau-an-lich-su-chinh-phuc-khan-gia-an-do-9251124-2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1X3RRLQEb0F0BlkxoVGyXHmhgLrLBvY7zKfWpvQzW8MK-agrXh2xYrgttauLHi_MRpi3jwudjVWLrqnCY6qQgua-rraqsy22MMJvFw_uknigQ/vnanet_potal-xiec-viet-nam-tao-dau-an-lich-su-chinh-phuc-khan-gia-an-do-9251124-2.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越南杂技艺术家顶罐平衡节目获得印度观众青睐。图自越通社
 
@@ -206,7 +236,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 政府党委副书记、35号指导委员会常务副主任赖春林在会上发表讲话时要求，政府直属机关党委35号指导委员会、指导委员会常设机构以及直接参与捍卫党的思想基础工作的参谋与执行干部队伍要就新形势下任务要求的认识达成一致，更加主动地掌握、识别和研判形势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tKGL6htotdVRhVPMl6ZrQRlneO1rDXCUSZzuVZpK09JiiDhKsHp980GXQwRKBdvEcTzO3t0Ij1JBRpG31jMqg4cREzi_MwVg0mb04RNHM_7AULiz2xdXR2en_DPjgVRacztgPYmY7PbdcFGDryvlRGDK7MnBmv3Nr31vDLMkZA43%2Fvnanet_potal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc-9210385.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tKGL6htotdVRhVPMl6ZrQRlneO1rDXCUSZzuVZpK09JiiDhKsHp980GXQwRKBdvEcTzO3t0Ij1JBRpG31jMqg4cREzi_MwVg0mb04RNHM_7AULiz2xdXR2en_DPjgVRacztgPYmY7PbdcFGDryvlRGDK7MnBmv3Nr31vDLMkZA43/vnanet_potal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc-9210385.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 政府党委副书记、35号指导委员会常务副主任赖春林在会上发表讲话。图自越通社
 
@@ -482,7 +512,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-15 06:18｜更新：2026-12-15 06:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt6oU7Slm_qX8nHJkvxFi6qGll0Z0YKwb0umd2hnA3F8ChF066XrFl3bEf9mQIBDk-64ybevV7tfV-7nHzLC7SI2cpKFQCvRoKo1QGWq_aDsSwqPW_HBbHNC8_Gfc2as235kRUfJ6oUcBwxasN6386o1sCVmaRQlM-k7sIp9iq0oa%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt6oU7Slm_qX8nHJkvxFi6qGll0Z0YKwb0umd2hnA3F8ChF066XrFl3bEf9mQIBDk-64ybevV7tfV-7nHzLC7SI2cpKFQCvRoKo1QGWq_aDsSwqPW_HBbHNC8_Gfc2as235kRUfJ6oUcBwxasN6386o1sCVmaRQlM-k7sIp9iq0oa/vnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——据越通社特派记者报道，当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。 在签署仪式上发表讲话时，特朗普总统高度评价苏林总书记、国家主席的领导力，并强调两国领导人之间的相互理解。特朗普指出，越南是美国第七大贸易伙伴，两国经贸合作给双方人民带来了巨大福祉。 特朗普表示，该协定具有历史性和突破性意义，有助于解决双边贸易关系中的结构性问题，推动建立更加稳固、可持续的经济伙伴关系。他说，这是一项对越南和美国而言均堪称“黄金标准”的贸易协议，标志着两国关系开启新的篇章。 他还强调，双方已就市场开放、消除贸易壁垒和加强知识产权保护等达成共识，并介绍了双边合作取得的具体成果，包括越南企业采购美国农产品和波音飞机以及双方在越南开展飞机发动机维修合作等。此外，两国在民用核能和超级智能领域的合作也取得新进展。特朗普表示，双方将加快完成剩余工作，推动协定尽早正式签署，并相信这将成为两国友好合作关系迈向新发展阶段的重要起点。 苏林总书记、国家主席指出，联合声明的签署是越美关系发展进程中的重要历史里程碑，不仅为双方拓展合作空间创造了新的机遇，也为推动两国经贸关系稳定、务实、高效和可持续发展奠定了基础，将为两国人民和企业带来切实利益，并助力落实越美全面战略伙伴关系框架。此次签署恰逢《越美双边贸易协定》（BTA）生效25周年，更具特殊意义。 苏林表示，越南拥有超过1亿人口的市场，对美国投资以及高科技、高附加值产品有着巨大需求。目前，越南企业已与美国合作伙伴签署总额近1400亿美元的商业合同，其中采购和租赁波音飞机的合同总额近1000亿美元。 苏林总书记、国家主席强调，越南将继续为美国企业在越南长期投资经营创造有利条件，并与美国密切合作，推动双边贸易朝着平衡、协调、互利共赢的方向发展。 值此机会，苏林总书记、国家主席诚挚邀请特朗普总统对越南进行国事访问并出席2027年亚太经合组织（APEC）领导人会议，同时欢迎美国企业赴越考察，积极寻找投资经营合作机遇。（完）
 
@@ -496,7 +526,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 越通社河内——12月21日上午，高科技研发中心与人工智能数据中心综合体（G-Campus）在河内市和乐高新技术园区正式动工。该项目总投资额近7.6万亿越盾，被确定为技术研发及商业化生态系统中的关键一环。 河内市人民委员会副主席张越勇在仪式上发表讲话强调，面对人工智能的迅猛发展，越南全国特别是河内市需要主动投资于三大战略资源：数据、人才和算力基础设施。 张越勇表示，河内市承诺为投资者创造有利条件，确保项目按期推进，同时期待工程能够务实落地，而非止步于开工仪式。根据仪式上公布的计划，两栋建筑的施工期约为12个月，整个项目预计在约2年内竣工并投入运营。 G-Campus占地面积近4公顷，总建筑面积约6.8万平方米，由两座研发楼和两座服务于人工智能及高性能计算的数据中心组成。项目瞄准Tier 3国际标准，设计信息技术电力容量为20兆瓦（MW），并可扩展至30兆瓦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D25sVW35-8Uamg0JHIMqKIHShcFwZyWC4M3Nqb7TjB-8n%2Fdsc.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D25sVW35-8Uamg0JHIMqKIHShcFwZyWC4M3Nqb7TjB-8n/dsc.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 河内市人民委员会副主席张越勇在仪式上发表讲话。图自Vietnam+
 
@@ -516,7 +546,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 14天—14架飞机—15岁印记 同日，在内排国际机场，越捷迎来另外4架空客A321neo ACF飞机，注册号VN-A204、VN-A205、VN-A206和VN-A207。 在此次接收批次中，越捷预计共补充2架空客A330neo宽体飞机、6架空客A321neo ACF飞机和6架波音737-8飞机。 来自两家世界领先制造商的三种新一代机型在一次特别规模交付中汇聚，标志着越捷机队能力、航线网络和国际地位的强劲发展，同时为民众和游客带来数百万飞行机会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaRzA54GI1Ku4tBuNdQfSWKGfXBPUc5G3T5R-GZy427qp%2Fimg-7355.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaRzA54GI1Ku4tBuNdQfSWKGfXBPUc5G3T5R-GZy427qp/img-7355.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越捷首架空客A330neo投入机队。图自越通社
 
@@ -542,7 +572,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-11 16:45｜更新：2026-12-11 17:02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt6oU7Slm_qX8nHJkvxFi6qHdeZB1fJyEdLhxZHgT5qBejedFlGvrl3NsO1ie1T6BVjkGMcj-UbBX-n_Kg7opF8VVOnO7gICId0wq_r3OqBr0OFkdKhTBZFN4OeSIibTYvn_MbKpJqHrqWOnW5asKWH0fBW2mGHB6BDKp8Pn7jEkz%2Fvnanet_potal-cong-bo-19-luat-bo-luat-duoc-thong-qua-tai-ky-hop-thu-hai-quoc-hoi-khoa-xvi-9213951.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt6oU7Slm_qX8nHJkvxFi6qHdeZB1fJyEdLhxZHgT5qBejedFlGvrl3NsO1ie1T6BVjkGMcj-UbBX-n_Kg7opF8VVOnO7gICId0wq_r3OqBr0OFkdKhTBZFN4OeSIibTYvn_MbKpJqHrqWOnW5asKWH0fBW2mGHB6BDKp8Pn7jEkz/vnanet_potal-cong-bo-19-luat-bo-luat-duoc-thong-qua-tai-ky-hop-thu-hai-quoc-hoi-khoa-xvi-9213951.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——12月11日上午，越南国家主席办公室举行新闻发布会，公布国家主席关于越南第十六届国会第二次会议通过的19部法律和法典的主席令。
 
@@ -596,81 +626,15 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 
 ---
-### 胡志明市旅游业挖掘遗产和海洋景观的经济价值
+### 越南国会主席陈青敏：数字化转型须与具体成效和成果挂钩
 
-*2026-12-27 14:00*
+*2026-12-28 21:13｜更新：2026-12-28 21:28*
 
-越通社胡志明市——年末阶段，胡志明市旅游业致力于将活动的吸引力转化为切实的经济价值，通过延长游客停留时间、增加游客消费、拓展企业经营机会，并让旅游业带来的收益惠及各地方和民众。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8i4IJ2gvDkINmacIzHEeBn8A73edSrRrpwSNNZ7EeUTj0XmS3Py19Q_H6xMVkbylMPbKs-M98uD6ilYDbKICU4m1X3ZnSeB0APlrcRGfsTxJvK4uVY9GkmAuquJh-mPSM8GAWRd4iB_FSaZlDjNW5OKuUtoNvP_E27ggZQcv1268Q%2Fvnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-chu-tri-cuoc-hop-ve-hoan-thien-khung-kien-truc-so-cua-quoc-hoi-9250407.jpg.webp&q=75"></div>
 
-胡志明市昆岛特区人民委员会副主席阮文孟表示，这里的遗产不仅留存在记忆和历史书籍中，也体现在保护自然环境的责任之中，通过艺术和真挚情感得以传播，并通过一个个绿色、人文、可持续的旅游产品延续和弘扬下去。
+越通社河内——12月28日下午，越南国会主席陈青敏在国会大厦主持会议，就以下文件草案提出意见：关于修改、补充关于批准《2025—2030年国会数字化转型方案》的第1637/NQ-UBTVQH15号决议部分条款的决议草案，关于批准国会数字架构框架（2.0版）的决议草案以及建设和发展服务于国会工作的人工智能（AI）应用研究中心的计划。 越南国会秘书长、国会办公厅主任黎光孟在会上汇报时表示，第1637/NQ-UBTVQH15号决议实施19个月以来，国会数字化转型有力支撑了立法工作，逐步将数据引入监督及国家重大问题决策中，同时显著改变了服务代表及组织会议的方式。 关于数字架构框架2.0版，该版本在继承现有成果基础上构建，确保与国家数字总体架构框架相衔接，以国会业务为中心，采用4层统一架构，明确数据为核心资源，并从架构设计与业务流程阶段即融入人工智能。在此基础上，国会办公厅提议建设国会集中式人工智能应用平台（Q-AI）。 国会主席陈青敏在对所取得成果给予认可的同时，也指出了一些存在和不足。具体为，在属于架构框架内需升级至2.0版的34个系统中，截至2026年10月底仅10个投入运行，仍有13个尚未启动实施。 国会主席强调，评估数字化转型成效不能仅以软件数量为依据，更重要的是立法质量是否得到提升、监督活动是否落实到位以及答复选民是否更加及时。他要求梳理、合并或重新设计业务流程，并明确尚未实现共享的数据；确定2027年各项任务的优先顺序，确保投入经费与具体成效和成果挂钩；同时明确交由人工智能处理的工作内容、核查责任主体以及国会自主掌握技术的程度。 国会主席陈青敏提议研究设立国会人工智能中心，按照用户、人工智能与法律专家团队以及基础设施运营单位三方协同的“三方联动”模式，建设专属人工智能系统。他还建议将人工智能融入立法、监督、决定国家重大问题、对外工作、代表工作和民愿工作等6大重点领域；其中注重实现起草机构与审查机构之间的联动，分析政策执行趋势，对需优先监督的领域发出早期预警，并为对外工作提供翻译和材料筹备支持。 此外，国会主席要求构建国内外人工智能培训与研究合作生态系统，加强与全球数字议会以及国内科技企业界的对接。培训工作必须符合各组业务、工作岗位实际需求，确保干部有能力将人工智能应用于实践中。（完）
 
-为让这座海上前哨岛屿的独特风貌更加贴近胡志明市公众和游客，2026年12月，昆岛特区人民委员会在胡志明市西贡坊阮文平书街展出80幅画作，介绍昆岛的历史遗迹、自然风光和传统节庆。
-
-阮文孟补充说，2026年最后几个月，许多将文化、遗产与旅游相结合的活动留下了鲜明印记。其中较为突出的是书籍展览空间、昆岛历史知识介绍活动；被列为国家级非物质文化遗产的菲燕夫人忌辰节；七家旅游经营单位获评“2026年友好旅游目的地”，以及“情感讲述者”比赛。这些活动有助于提升旅游目的地导游队伍的服务质量。
-
-在胡志明市旅游业发展方向中，昆岛是一个具有鲜明特色的旅游目的地，其历史、文化和自然价值共同构成了独特的吸引力。胡志明市旅游业致力于将昆岛发展成为高品质、可持续和负责任的旅游目的地，以遗产保护为基础，以提升游客体验质量为目标，并将旅游发展与当地社区利益相结合。
-
-此外，昆岛拥有一批与革命斗争历史相关的国家级特别遗迹，以及包括昆岛国家公园和拉姆萨尔湿地在内的自然保护区。这些资源为开发融合传统教育与自然体验的旅游项目创造了优势。
-
-通过此次考察，旅游企业有机会与昆岛当地有关单位就旅游线路、各景点停留时间及团队组织方式进行交流，从而根据不同游客群体的特点，制定结合生态体验的寻根之旅项目。
-
-同样在2026年12月，头顿坊举办了一系列活动，包括艺术表演、文化体验、传统手工艺村体验、地方美食展示和旅游产品推介。胡志明市旅游部门与当地政府组织这一系列活动，旨在为民众和游客提供丰富多样的休闲、娱乐和体验空间，同时宣传头顿坊乃至胡志明市的形象和旅游产品。
-
-2026年，胡志明市旅游业取得令人瞩目的成绩，接待国际游客1130万人次、国内游客5250万人次，旅游总收入达365万亿越盾，均超过既定目标，尤其是同比增长30%以上。
-
-胡志明市旅游局局长范辉平指出，在旅游发展空间不断扩大的背景下，发掘和推广具有代表性的模式、产品和服务，对于连接资源、拓展市场以及提升旅游经济价值具有切实意义。此外，胡志明市拥有突出的优势，具备多元化的旅游生态体系，涵盖现代化都市、文化遗产、特色美食、自然风光和海岛资源。这为该市扩大旅游产品种类、提升竞争力以及开拓高价值国际游客市场奠定了基础。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbatbPnZdRPVwUbHUXxMuMaVDDQwH67KjntpXf9WKYSbDK%2Fvnanet-vung-tau.jpg.avif&q=75"></div>
-
-在胡志明市头顿坊三胜塔广场区域，水上体育活动精彩纷呈。图：越通社发
-
-除了文化旅游、历史旅游、美食旅游和都市生活方式体验等优势外，占湖（Hồ Tràm）的高端度假设施，包括Angsana、Dhawa、InterContinental、Holiday Inn等品牌，以及The Bluffs高尔夫球场等，也为开发综合旅游项目创造了机遇，以服务消费能力较强、需要长期停留的游客群体。
-
-范辉平强调，通过将旅游目的地考察、商务对接与重点旅游活动系列相结合，胡志明市旅游局致力于构建协调统一、内容深入的旅游推广模式，以市场拓展成效和经济价值为导向。这是该市旅游推广方式的一项创新，旨在同时挖掘活动的传播价值和商业价值，有效发挥组织资源的作用，扩大企业经营机会，助力活动经济、夜间经济发展以及胡志明市经济增长。（完）
-
-標籤：胡志明市旅游业、昆岛、头顿、范辉平、旅游总收入
-
-
----
-### 胡志明市水上木偶戏在国际舞台留下印记
-
-*2026-12-24 13:36*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUCiXQZd2OLQ%2Fhqdefault.jpg&q=75"></div>
-
-刚刚在2026年国际木偶节上斩获3枚金牌及多项荣誉奖项，胡志明市艺术中心的水上木偶剧《浪前》正展现传统遗产在当代舞台上的新生命力。
-
-在水上木偶舞台波光粼粼的水面间，一个关于海岛与战士的故事以质朴而富有感染力的语言被讲述出来。《浪前》带领观众跟随阿越——一个渔村男孩，他的父亲在执行保卫海岛任务时牺牲，而他长大后继承父亲理想，穿上海军军装，日夜守护主权、支援渔民并保护海洋生态环境。
-
-梅深硕士 《浪前》木偶剧编剧：“每10年我都会去一次长沙，那个梦反复出现。我梦见自己躺在那里，见到那些战士。他们与我相遇，我仿佛真的能和他们说话。直到我晕船太厉害猛然醒来，才说‘哦，这里是长沙而不是我在跟战士们说话’。因缘具足，才有了今天的作品。”
-
-从这份真挚的情感出发，经过创作团队的编排打磨，该剧既保留了越南传统水上木偶艺术的灵魂，又充满南方文化气息。
-
-陈得硕士 《浪前》木偶剧导演：“这是关于海军的主题，所以我们特别注重战士形象的呈现，要让木偶具有战士的鲜明特征。这部作品在音乐、木偶造型上都带有南方的气息。水上木偶艺术只有越南才有。我们希望把传统水上木偶的形象和语言融入当代故事中。”
-
-在富国岛举办的2026年国际木偶节上，《浪前》在来自13个国家16个艺术团的众多精彩作品中脱颖而出，斩获3枚金牌、2枚银牌，以及最佳印象演员奖和最佳灯光设计奖。这一成功不仅停留在艺术节的聚光灯下，更开启了作品走近观众，尤其是年轻一代的新旅程。
-
-黎鸿山 胡志明市艺术中心主任：“对于《浪前》这部剧，我们将加大力度将其带入学校，主要对象是学生。我们的观点是剧作要有生命力，要走近公众。我们将推动这部剧进入校园，从而为教育年轻一代的爱国精神贡献力量。”
-
-《浪前》的成功表明，当传统艺术被创意和时代气息注入灵魂，它完全能够超越表演空间的局限，触动观众心灵，延续民族文化的血脉。（完）
-
-標籤：2026年国际木偶节、胡志明市艺术中心、水上木偶剧《浪前》
-
-
----
-### 苏林总书记、国家主席：坚守目标、不断适应，建设国家自主战略
-
-*2026-12-28 18:48｜更新：2026-12-28 18:57*
-
-越通社河内 ——12月28日，越共中央总书记、国家主席苏林在河内主持与中央政策与战略部及有关机构的工作会议，讨论制定“国家自主战略”方案。 苏林总书记、国家主席在会议总结讲话中，对中央政策与战略部及有关机构在短时间内积极主动制定提纲并完成综合报告草案给予充分肯定和表彰。 关于需贯彻的重大观点和方向，苏林总书记、国家主席强调，要正确确定战略层级，以国家—民族利益为选择依据。方案必须达到中央关于到2035年、展望至2045年国家自主战略决议的层级，与面向2130年目标相结合，并与关于革新越南发展模式的决议同步。必须把国家—民族利益置于最高、最前，服务维护独立、主权、统一、领土完整、社会主义制度、维护和平环境和提高人民生活水平的目标。 在马克思列宁主义、胡志明思想和党的路线基础上，需明确当今条件下将民族力量与时代力量相结合这一经验教训的价值。战略必须实现现有各项决议、规划、计划之间的联通。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1X9am-OU3c4fz3MbAnCsG7f_ZfJoBPCXD6VzYBWsxxionxfbze7KQuv0aDh5aCBQVZ8KhonyMXpqWrFljLmFtpA_o_PVCoNJOkWjEeTELxdjVaRXgW5SHLEJS3oTXbKGx4S2uEU8I7MjZGessuuGpC-%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-2.jpg.avif&q=75"></div>
-
-会议现场。图自越通社
-
-苏林总书记、国家主席建议，分层确定自主要求，治理关键依赖，集中于一些优先事项。各支柱必须涵盖国家自主基础，从政治、体制、人、文化到经济、科学技术、国防、安全和对外工作。在全面评估基础上，必须有重点地选择。起草委员会提交2027—2030年短清单优先事项。每项提议必须解释如果迟缓处理损失如何、建设能力需要多少时间、动员资源能力以及选择该方案的理由。 苏林总书记、国家主席要求，深思远虑，制定替代方案以降低成本和压力；提出备用方案、促进共同投资、自主发展产能；明确到2030年优先事项及2045年愿景和更远的资金、外汇、人力、基础设施平衡。组织实施要精简，有权限并负责到底。严格执行“六明确”精神。 苏林总书记、国家主席明确指出，战略自主通过多代建设，依靠坚守目标的胆识和适应时局变化的能力。到2030年，危险依赖点必须显著减少，必要职能得到更好保护。到2035年，必须有更多越南人能够掌握、开发并将其进入国际价值链的环节、技术和产品。这是国家稳步迈向2045年及更远的基础。（完）
-
-標籤：越共中央总书记、国家主席苏林、中央政策与战略部、国家自主战略、新纪元
+標籤：越南国会主席陈青敏、数字化转型、具体成效、人工智能、Nghị quyết 57、NQ 57
 
 
 ---
@@ -678,27 +642,11 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-28 16:04｜更新：2026-12-28 16:41*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jmi2B_UxzYz9JoA10GQsII2JJAbaHdF_Dk9n2i10_h9JruEcQD9xzAOne4as1WEBTbHxCrzmny0sI7u_vixDGi5vB3jeNx8GH11qpQbH9r3JJ9cE9RzkbdPlH4ZnLjbuqk%2Fvnanet_potal-lao-cai-hop-long-cay-cau-thu-tu-noi-viet-nam-trung-quoc-9250246.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jmi2B_UxzYz9JoA10GQsII2JJAbaHdF_Dk9n2i10_h9JruEcQD9xzAOne4as1WEBTbHxCrzmny0sI7u_vixDGi5vB3jeNx8GH11qpQbH9r3JJ9cE9RzkbdPlH4ZnLjbuqk/vnanet_potal-lao-cai-hop-long-cay-cau-thu-tu-noi-viet-nam-trung-quoc-9250246.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社老街——12月28日，越南巴刹—中国坝洒红河界河公路大桥合龙仪式在越南老街省巴刹乡隆重举行。该大桥项目由越南和中国政府于2023年12月12日签署相关协定和议定书，上述协定和议定书自2024年4月29日起生效。 两国于2025年3月31日正式启动该工程建设。越南巴刹—中国坝洒红河界河公路大桥全长330米，宽35.3米，采用矮塔斜拉桥设计。其中，跨越红河的主桥由三跨组成，跨径布置为60米+110米+60米；越中双方各负责建设165米桥梁。越南一侧引桥接线道路长232.5米，按规划与BV20道路相连接。 这座大桥合龙具有特殊重要意义，标志着自红河两岸相向施工的两段桥体正式贯通，连为一体。这一重要的技术里程碑充分彰显了双方施工单位的辛勤付出、组织施工水平以及密切协作精神。从这一里程碑开始，该工程正式转入剩余施工、质量检测与验收阶段，确保满足各项技术要求及未来通车运营条件。 越南巴刹—中国坝洒红河界河公路大桥合龙仪式是具有重要意义的里程碑，体现了双方在推动基础设施互联互通、深化合作与发展边贸经济方面的坚定决心；标志着连接越南老街省与中国云南省的交通工程建设过程迈出新步伐，有助于拓展经贸发展空间，加强越中两国的友好合作关系。 该工程与口岸基础设施系统和交通路线投入使用后，将进一步提升货物流通能力，缩短运输时间，降低物流成本，为两国企业扩大进出口活动、发展商贸服务业及吸引投资创造便利条件。 特别是，该工程对于加强公路、铁路交通基础设施与国际口岸系统的互联互通具有重要意义，有助于提升老街省在国际贸易往来中的地位，有力推动边境地区的经济社会发展。（完）
 
 標籤：越南巴刹—中国坝洒红河界河公路大桥、合龙仪式、越中、云南省、边境地区、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-
----
-### 越南政府总理黎明兴会见中国两大集团领导人
-
-*2026-12-28 16:34｜更新：2026-12-28 16:39*
-
-越通社河内——据越通社驻中国记者报道，12月28日下午，在中国广西壮族自治区桂林市出席湄公河—澜沧江合作第五次领导人会议期间，越南政府总理黎明兴会见了中国从事交通运输、物流和发动机制造领域两家大型企业的领导人。 会见时，玉柴集团党委书记、董事长李汉阳表示，玉柴是中国最大的发动机制造企业之一，自1997年进入越南市场以来，该集团为越南市场提供19万多台发动机，应用于卡车、客车、工程机械、农业机械、船舶和发电设备等领域。特别是玉柴与金龙汽车在顺化合作建设的汽车发动机生产制造厂，已达到世界领先的高度自动化水平。 李汉阳感谢越南政府及有关部门长期以来给予的支持和有效协助，并强调，玉柴将继续扩大与越南的合作，实施绿色、智能、现代化、先进的工业项目，同时分享经验、转让技术并开展人才培养合作等。 越南政府总理黎明兴高度评价玉柴在越南的经营和合作成果，认为这些成果为推动越南与广西在工业生产领域开展务实合作作出了贡献。黎明兴表示，近年来，越中两国经贸、投资合作持续强劲发展，已成为两国关系的重要支柱之一，其中广西发挥着十分重要的作用。 越南正在大力转变发展模式，以科技、创新和数字化转型作为基础动力，提高经济的生产率、质量、效益和竞争力；优先吸引高质量投资，将技术转让、绿色转型、数字化转型与国内企业合作相结合。越南政府欢迎具有实力、信誉良好、代表中国技术发展水平的中国企业扩大在越南的投资和经营活动。 越南政府总理黎明兴建议玉柴集团充分发挥与越南企业合作取得的成果，扩大在越南的生产制造和产品研发活动，并与技术转让相结合，尤其是在交通运输、工程机械、农业机械、船舶发动机和发电设备等领域；研究在越南投资生产新一代发动机、传动系统、零部件和配件，服务包括东盟在内的市场；开展绿色技术、节能和减排合作；提高本土化率，支持越南企业更深入地参与供应链，提升制造能力、质量标准、管理能力和生产水平；推动拥有适用技术的合作伙伴赴越南投资。 越南政府总理黎明兴强调，越南有关部门将继续关注并为玉柴扩大经营、合作和投资活动创造便利条件，随时听取并解决项目实施过程中出现的困难和障碍。 *同日，越南政府总理黎明兴还会见了北部湾国际港务集团党委书记、董事长胡华平。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbapYZa1EpsHNjeZ7uAXBOuLmnojHcENOrb7j_eEPQrJ2ERCwdtOgns7Q1Z1vL8UzBr--RsD-G033WMgcy2tZUmAc2YwdiOidsOWxslHZJPMxM0kCa4K_wUK4Mm_Al6VyqgUf4Sxp9P2VU49l6ntEM-lqC3ag_KCP178ca_zBoByh9390MCtOnCxHjjqykZNhFIp9cE9RzkbdPlH4ZnLjbuqk%2Fvnanet-thu-tuong-le-minh-hung-tiep-ong-ho-hoa-binh-chu-tich-hoi-dong-quan-tri-tap-doan-cang-vu-quoc-te-vinh-bac-bo-quang-tay-anh-ttxvn.jpg.avif&q=75"></div>
-
-越南政府总理黎明兴还会见了北部湾国际港务集团党委书记、董事长胡华平。图：越通社
-
-胡华平表示，该集团在中国企业500强中排名第253位，在港口投资、运营以及多式联运组织方面具有优势；在广西新近投入运营的平陆运河开发和运营中发挥主力作用，并参与发展新国际陆海贸易通道，连接北部湾港口体系与东盟，运输速度大幅提升，成本较以往降低约10%。 该集团与越南海事总公司（VIMC）建立了战略合作关系；已开通39条通往越南的集装箱运输航线，在东盟国家中数量最多。2026年前11个月，通往越南航线的重箱运输量达到18.4万标准箱（TEU），同比增长52%；同时运营前往下龙、岘港的邮轮旅游航线，在2025—2026年邮轮季共执行18个航次，接待游客约3.8万人次。 胡华平强调，越南是广西最重要的合作伙伴，也是该集团最大的合作伙伴，是集团开展东盟合作的“重中之重”。他建议越南支持该集团在越南投资、建设和运营海港、仓储及物流设施；发展运输航线，组织双向货源；在港口、物流和电子商务领域应用人工智能（AI）等。 黎明兴总理高度评价该集团近期与越南海事总公司的合作成果，认为这为促进两国贸易往来作出了贡献。中国继续保持越南最大贸易伙伴地位；越南是中国在东盟的最大贸易伙伴，并首次成为中国全球第三大贸易伙伴。越南连续27年成为广西最大的贸易伙伴，双方各项合作活动也取得了显著成效。 黎明兴总理表示，越南正集中发展配套、现代化的战略基础设施，提高竞争力并降低物流成本——这是越南政府2027年的重点优先事项之一。 黎明兴总理认为，广西与越南各地方的合作潜力巨大，并欢迎具有实力和良好信誉的中国企业扩大在越南的投资和经营活动，特别是在符合越南可持续发展需求和中国优势的领域开展合作，实现互利共赢，为按照两国高层领导人达成的共识推动越中合作关系发展作出贡献。 黎明兴总理建议北部湾国际港务集团继续与越南合作伙伴和企业协调配合，务实、高效地开展多式联运和现代物流项目，发挥平陆运河的优势，加强越南港口体系与广西及中国西南地区的连接，发展江海联运网络，拓展经济合作空间，降低物流成本；为越南商品，特别是农产品以最便利的方式和最合理的成本进入中国内地市场创造条件；推动人工智能（AI）、自动化和数字技术应用合作，发展智慧港口、绿色港口，开展人才培训和技术转让。 黎明兴总理强调，越南政府将不断改善投资营商环境，保障外国企业和投资者，包括中国投资者的合法、正当权益。（完）
-
-標籤：中国广西、湄公河—澜沧江合作第五次领导人会议、越南政府总理黎明兴、玉柴集团、李汉阳、北部湾国际港务集团、胡华平、CPTPP、NQ 59、HNNG 33_2
 
 
 ---
@@ -774,32 +722,6 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 
 ---
-### 活力胡志明市——Vibrant Ho Chi Minh City 助力胡志明市品牌走向世界
-
-*2026-12-26 10:00*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8ih2aJfyLQmSEHWUIGObmxapQcEWTevYNEfO3lOVExjWw%2Fat9-1-ok20261207001136.jpg.webp&q=75"></div>
-
-越通社河内——从美国纽约、澳大利亚墨尔本到德国柏林，胡志明市的形象亮相全球各大城市的LED大屏。“活力胡志明市”（Vibrant Ho Chi Minh City）宣传活动旨在推广旅游，传播一座现代、富有特色且融入国际的大都市形象。
-
-胡志明市文化与体育局代表在介绍自2026年11月20日起正式启动的该项宣传活动的意义时强调：“让胡志明市形象在纽约、墨尔本、柏林等国际大都市以及本市核心空间同步亮相，不仅是年底促进旅游消费的活动，更是胡志明市对外宣传与文化品牌推广战略中的具体举措。通过现代视觉语言和多触点传播方式，我们希望向国际友人介绍一个历史底蕴深厚、文化特色鲜明，同时又充满青春活力、富有创新精神和融入国际的胡志明市。”
-
-该活动通过户外数字广告（DOOH）及程序化户外数字广告（Programmatic DOOH）系统，在美国、澳大利亚和德国三大重点市场展开。
-
-在纽约，胡志明市形象在时报广场区域的百老汇广场（Broadway Plaza）LED大屏上展播。活动自2026年11月20日起持续6周，直至跨年夜，面向往来曼哈顿中心的庞大人流，包括国际游客以及在美生活、学习的越南侨胞和留学生。
-
-在澳大利亚墨尔本，活动自2026年11月20日起持续4周，在中央商务区（CBD）及通往墨尔本机场沿线的三个重点位置的LED屏幕上投放，同步触达市中心游客、航空口岸旅客以及计划返乡迎接2027年丁未春节的旅澳越南侨胞。
-
-在德国柏林，活动在波茨坦广场和亚历山大广场两大旅游中心半径2公里范围内的公交车站共布设99块LED屏幕，自2026年11月20日起持续投放4周。
-
-据胡志明市文化与体育局介绍，除海外宣传外，该活动还在市内新山一国际机场、阮惠步行街等重要地点的LED屏幕系统上同步播出，旨在建立起国际传播与游客实际体验之间的联系。
-
-下一阶段，胡志明市文化与体育局将继续将该宣传活动与年底一系列特色文化、艺术、体育和节庆活动相结合，把LED屏幕上的视觉印象转化为游客到访胡志明市的真实、难忘体验，助力本市文化旅游品牌进一步走近国际公众，为年底旅游旺季及今后几年进一步提升目的地吸引力注入新动力。 （完）
-
-標籤：活力、胡志明市、Vibrant Ho Chi Minh City、品牌、走向世界
-
-
----
 ### 挖掘海洋潜力 打造经济增长新动力
 
 *2026-12-26 12:00*
@@ -832,7 +754,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-23 15:05｜更新：2026-12-23 15:56*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0P_1MJsl4dVuJf4XxUGmV_Ee1w9sbozfTFt3g9osXsuQ%2Fu17-nu-chau-a.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0P_1MJsl4dVuJf4XxUGmV_Ee1w9sbozfTFt3g9osXsuQ/u17-nu-chau-a.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——据越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。 在C组中，日本队属于第一档种子队，也是上届赛事的亚军。该队在2026年决赛中以1比5负于朝鲜队。澳大利亚队属于第二档种子队，是上一届赛事并列第三名的两支球队之一。印度尼西亚队则位列第四档种子队，在预选赛中获得B组第一名，从而取得参加2027年亚足联U17女足亚洲杯决赛阶段的资格。
 
@@ -848,7 +770,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 越通社河内——12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。 老街省文化、体育与旅游厅领导代表在闭幕式上表示，本届赛事留下的不仅是成绩、奖牌和名次，更是越南老街与中国红河两地运动员、体育代表团及人民之间结下的深厚情谊与互助精神。赛事有助于促进老街省与红河州在体育、文化和旅游领域的交流，进一步深化双方友好合作，为建设和平、友好、稳定与发展的边境地区作出积极贡献。 本届国际自行车赛于12月18日至20日在老街省举行，为期三天。该赛事创办于2017年，今年是第七届。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI%2Fvnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI/vnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 颁奖典礼。图自越通社
 
@@ -862,7 +784,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-14 16:30｜更新：2026-12-14 16:37*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEY1pLCjnb5MGMuCD_6yfCsCZ_cu9w8Au5YcrqtqYgRuEHidgF7ZVyZhtvQBWqxWvA%2F214214-phan-hien-thu-huong.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEY1pLCjnb5MGMuCD_6yfCsCZ_cu9w8Au5YcrqtqYgRuEHidgF7ZVyZhtvQBWqxWvA/214214-phan-hien-thu-huong.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社宁平——12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。 系列赛事包括世界体育舞蹈联合会（WDSF）拉丁秀舞世界锦标赛、WDSF拉丁舞和标准舞青年亚洲锦标赛、WDSF拉丁舞中年组II亚洲锦标赛，以及2026年宁平国际排名赛。各项比赛将在华闾坊丁先皇路宁平省体育馆举行。 组委会表示，潘显—邓秋香、玉安—黎素鸳等知名选手将代表越南体育舞蹈队参加WDSF拉丁秀舞世界锦标赛。体育舞蹈爱好者将有机会在本土赛场上，现场为参加国际赛事的越南选手加油助威。 本次活动的一大亮点是两位体育舞蹈名将志英和庆诗共同参与赛事专业组织工作。凭借丰富的比赛和执教经验，以及对国际体育舞蹈的深入了解，两人致力于在越南打造高水平竞技平台，为国内选手拓展参赛机会，并让国内观众有机会近距离欣赏高水平表演。 WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参赛。越南的两对选手潘显—邓秋香、玉安—黎素鸳将与来自美国、意大利、法国、奥地利、捷克等国家的选手展开角逐。潘显和邓秋香曾凭借融合舞蹈技巧与越南历史文化元素的参赛作品，在2025年美国举行的WDSF拉丁秀舞世界锦标赛上获得铜牌。这是越南在该项目世界锦标赛上获得的首枚铜牌。 本次活动以“舞动巅峰，汇聚遗产”为主题，秉持“把世界带到越南，让越南连接世界”的理念。除赛事活动外，国际代表团还将有机会探访华闾古都，体验当地文化，游览被联合国教科文组织列入《世界遗产名录》的长安名胜群世界文化与自然遗产。通过分享体验和故事，宁平形象和越南文化特色将进一步传播给国际友人。（完）
 
@@ -874,7 +796,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-11 15:40｜更新：2026-12-11 15:46*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8_qdXNqzuab3MS6T_ZlzpLEkG7edbxx5iIdQO-ePDJKevunv9SPKj57VerAgIZnVnvZDgdo7yOL_Kxuh6Q3ax2PwrD7KB7e2mBACF78IowgAeZMB0ojiwYRtTunB9uz4B8Kjc9ipeUcO4zv-PwuHDa28_RsgsAQ8--1Z8KaGxos%2Fvnanet_potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8_qdXNqzuab3MS6T_ZlzpLEkG7edbxx5iIdQO-ePDJKevunv9SPKj57VerAgIZnVnvZDgdo7yOL_Kxuh6Q3ax2PwrD7KB7e2mBACF78IowgAeZMB0ojiwYRtTunB9uz4B8Kjc9ipeUcO4zv-PwuHDa28_RsgsAQ8--1Z8KaGxos/vnanet_potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社老街 ——老街省文化、体育和旅游厅10日表示，截至目前，已有400多名越南和中国运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛。其中，越方有来自全国多个省市的23个代表团200多名运动员报名参赛。 比赛预计于2026年12月18日至20日举行，为期3天，由老街省与中国云南省红河州教育体育局联合举办。这是两地每年轮流主办的国际体育交流活动，有助于促进交流、合作并增进越中两国友谊。 各名运动员将在山地自行车（Mountain Bike）和公路自行车（Road Bike）两个项目中，按男女年龄组展开角逐。比赛将在越南老街省老街坊、甘塘坊和中国云南省红河州河口县举行。 比赛特别之处是越中友谊团体项目。两国俱乐部、协会或单位联合组成参赛队，每队6名运动员，其中3名越南运动员和3名中国运动员。由此，比赛成为运动员在跨境赛道上交流、分享经验和增进团结的机会。 目前，老街省文化、体育和旅游厅正与各部门、地方和中方配合完善相关工作，如审查路线、基础设施、安全保障、交通秩序、医疗和搜救方案、运动员出入境手续等。（完）
 
@@ -886,7 +808,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-07 11:25｜更新：2026-12-07 11:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hVZE-h9_5vOWb4iofj0LRFfm81VynFBpnEKwRPErcQVg%2Faaaaaaaaaaaaaa.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hVZE-h9_5vOWb4iofj0LRFfm81VynFBpnEKwRPErcQVg/aaaaaaaaaaaaaa.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社广治省——12月6日晚，2026年越南长山国际越野拉力短道赛（Petrolimex XCR Sprint Cup Vietnam 2026 - Trường Sơn Rally）组委会在广治省举行闭幕式暨颁奖典礼，表彰取得优异成绩的车队和运动员。 在这项首次在越南举办的国际标准拉力短道赛上，泰国车队包揽汽车组前三名，展现出强劲实力；越南车手吴登科及其搭档表现亮眼，最终获得总成绩第八名。 在汽车组方面，泰国Isuzu Suphan Trane Titanium Yokohama Nexter Racing Team车队以37分44秒的总成绩夺得总冠军，亚军和季军同样由泰国车队摘得。由车手吴登科和领航员阮怀南组成的越南Redline 108 Racing车队以42分43秒的总成绩位列第八，并顺利完成全部9个特殊赛段，未出现任何受罚情况。 这一成绩标志着越南车手在逐步适应国际赛事标准、参与国际赛事方面迈出了令人鼓舞的一步。 在摩托车组方面，越南车手阮春添和阮光容分别夺得ADV组和Big ADV组冠军。 车手吴登科表示，希望长山国际越野拉力赛能够在越南每年定期举办，为国内运动员提供切磋交流、提升专业水平的平台，为越南车手进一步征战国际赛事创造条件。 赛事组委会副主任阮青海表示，按照国际标准举办该项赛事有助于越南车手熟悉通用竞赛规则，逐步融入世界赛车运动体系。 2026年越南长山国际越野拉力短道赛于12月2日至6日在广治省举行，隶属日本创办并拥有版权的XCR系列赛事，共吸引包括11支国际车队和5支越南车队在内的16支汽车车队以及34名摩托车手同场竞技。 国际拉力短道赛首次在越南成功举办，不仅为推动越南赛车运动向专业化方向发展奠定基础，还为吸引体育领域投资创造契机，同时向国际友人推介广治省的形象与旅游潜力，助力迎接2027年广治国家旅游年。（完）
 
@@ -898,7 +820,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-28 15:56｜更新：2026-12-28 16:10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn2x54pPQczGli1MJtzGDY59GqCfJTfal7hsZebsGmS0HGJAHPkFak3EuPdRtricIujHChp6VVgoW3VriFo_Lz4mob0izAv8_ZJI-TPfp7qKwqFwXBnJYLgzc2pvtOMH7yc%2Fgian-hang-truyen-tranh-viet-nam-tai-hoi-sach-frankfurt-2026-anh-sggporgvn.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn2x54pPQczGli1MJtzGDY59GqCfJTfal7hsZebsGmS0HGJAHPkFak3EuPdRtricIujHChp6VVgoW3VriFo_Lz4mob0izAv8_ZJI-TPfp7qKwqFwXBnJYLgzc2pvtOMH7yc/gian-hang-truyen-tranh-viet-nam-tai-hoi-sach-frankfurt-2026-anh-sggporgvn.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——从2026年接连获得国际奖项提名和大奖，到在意大利博洛尼亚、中国上海等大型国际书展上的身影日益活跃，越南绘本正步入一个备受瞩目的转型发展新阶段。 每年10月举办的德国法兰克福书展（Frankfurter Buchmesse）汇聚了全球众多大型出版机构。2026年，越南出版业在“亚洲舞台”（Asian Stage）参与了多场重要专业研讨会。 其中尤以“亚洲漫画-图像小说”研讨会备受关注，该活动为来自日本、菲律宾、新加坡和越南的多家漫画机构搭建了交流平台。 应主办方邀请，专注于出版越南本土作者漫画的游笔图书公司（Du Bút Books）联合创始人申仲清琼出席了2026年法兰克福书展，分享了越南国内漫画及图像小说的创作与发展现状。 这是越南漫画首次以独立展位形式亮相法兰克福书展，现场展出了20部作品，并附有介绍精选自国内多家出版机构的50余种越南漫画书目的图录。 在该展位上，游笔图书公司进行了30多场国际版权洽谈，致力于将富有越南特色的原创新作进一步推向全球出版合作伙伴。 通过游笔图书公司的牵线搭桥，专注于漫画、日漫、网漫及亚洲流行文化版权管理与活动策划的法国国际代理机构PLeaSe Comics Rights & Events已同意担任3部越南代表性漫画作品的国际版权代理，分别是：画家谢辉龙创作的《耶尔森——鲸鱼之歌》（金童出版社）、由阮庆阳、成风、美英创作团队打造的《龙神将》（Comicola）以及灵石创作的《万人记——暖》（游笔图书公司）。 清琼表示：“我们的漫画在世界出版版图上几乎寂寂无名，因此能有一家国际机构愿意担任版权代理，可谓迈出了成功的第一步。截至目前，从法兰克福回国近两个月后，通过PLeaSe Comics Rights & Events的推动，《万人记——暖》已成功向土耳其售出版权，预计将于2027年6月出版”。 越南绘本界迎来的另一则喜讯是，多个创作团队在国际权威奖项中获得表彰或提名。国际儿童读物联盟越南分会（VBBY）推选作家阮友琼香和画家谢辉龙作为2028年国际安徒生奖的越南候选人。 这是该国际儿童文学大奖设立70多年来，越南首次有候选人入选。此外，作家阮友琼香还获得了2027年阿斯特丽德·林格伦纪念奖提名。 与此同时，在去年11月举行的中国上海国际童书展上，越南插画家黄江凭借为金童出版社作品《爸爸的宝藏》创作的出色插画，荣获2026年金风车国际青年插画家大赛国际组大奖（Grand Award - International）。黄江也成为首位斩获该奖项的越南插画家。 专注于越南本土原创绘本的Slowbooks创始人阮友琼香认为，在深耕国内市场20年后，近5年来越南各大出版机构才更清晰地意识到，发展本土图书不仅是为了服务国内读者，更应树立达到国际标准的雄心。正是这两大因素的叠加，为近期的一系列可喜成果注入了强劲动力。 2026年迎来了一座重要里程碑——由Slowbooks联合越南出版协会、胡志明市综合科学图书馆、胡志明市书街及越南Room to Read组织共同主办的首届越南绘本节（VCPF）顺利举行。该绘本节在越南打造了一个专门面向绘本的文化教育空间。此外，活动还吸引了来自韩国、泰国、印度尼西亚、新加坡、斯里兰卡等多个国家的众多绘本领域专家参与。（完）
 
@@ -922,7 +844,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-28 09:55｜更新：2026-12-28 10:09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jmi2B_UxzYz9JoA10GQsII2UGIzncr1ub94qK0ZVIqHm8u9xYhCvLOv8gaHTjLdIQifXBPUc5G3T5R-GZy427qp%2Fvnanet_potal-10-su-kien-noi-bat-cua-viet-nam.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jmi2B_UxzYz9JoA10GQsII2UGIzncr1ub94qK0ZVIqHm8u9xYhCvLOv8gaHTjLdIQifXBPUc5G3T5R-GZy427qp/vnanet_potal-10-su-kien-noi-bat-cua-viet-nam.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——2026年，尽管面临全球供应链波动、投入成本增加、绿色标准日益严格和技术障碍多样等挑战，越南农业仍保持生产稳定，促进出口增长。值得关注的是，数据数字化进程得到大力推进，逐步革新管理与生产方式，为农业开辟发展空间。 筑牢数据根基 越南农业与环境部副部长邓玉碟表示，2026年，全行业国内生产总值（GDP）增长超过4%，创8年来新高；稻谷产量预计达4367万吨。农林水产品出口额约达750亿美元，贸易顺差超过210亿美元，为保护国家粮食安全，确保农村居民生计作出贡献。 另外，数据数字化正在推动农业管理发生深刻变革。截至2026年12月14日，全国已完成约7500万块土地数据的同步工作，其中6718万块土地数据已接入国家数据中心。 在农产品生产领域，农业与环境部的农产品溯源系统自2026年6月30日起正式运行。截至12月中旬，该系统已记录252家企业、3059户农户登记超过130万种产品，其中超过16.5万种产品具备实际溯源数据。 全国累计发放种植区代码10252个、包装厂代码1841个。值得关注的是，中国批准了1577个榴莲种植区代码和247个榴莲包装厂代码。农业与环境部已针对输华15个集装箱的榴莲开展全流程电子溯源试点，缩短了通关时间，提升产品竞争力。 打通数据堵点 为2027年增长注入新动能
 
@@ -938,7 +860,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-27 10:00｜更新：2026-12-27 10:35*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JmHAe0PZ1xoBwiegdOwxo24RASYq5ZyeokFWQ4y41ScArkWDBOnAAPGZ_2Xx8V5q6JFS61ShM7bjlKxpQFCqtTXENHCTh9d5LSlO_EnkzqHt6MfWBAyfXryd_5NkRmvaFE%2Fvnanet_potal-khoi-cong-nha-may-dien-gio-dau-tien-cua-mien-bac-tai-quang-ninh-8720391.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JmHAe0PZ1xoBwiegdOwxo24RASYq5ZyeokFWQ4y41ScArkWDBOnAAPGZ_2Xx8V5q6JFS61ShM7bjlKxpQFCqtTXENHCTh9d5LSlO_EnkzqHt6MfWBAyfXryd_5NkRmvaFE/vnanet_potal-khoi-cong-nha-may-dien-gio-dau-tien-cua-mien-bac-tai-quang-ninh-8720391.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——随着《电力法》（修正案）将于2027年6月1日起正式生效，越南海上风电发展的法律框架已逐步完善，有助于破解初期发展瓶颈。
 
@@ -971,3 +893,71 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 秉持与越南长期合作的承诺，CIP的目标不仅是在越南开发海上风电场，更希望助力越南既成为具备大规模海上风电生产能力的国家，又成为区域海上风电工业及技术服务供应链中心。（完）
 
 標籤：海上风电、购电协议、能源安全、第70号决议、清洁电力、an ninh năng lượng
+
+
+---
+### 同奈自然—文化保护区获颁“东盟遗产公园”称号
+
+*2026-12-26 15:58｜更新：2026-12-26 16:21*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn2PX3Pewjj-bBMx8j2D0b06n1wT1HORt0-UfhmcuNu6qQ%2F8-12143825.jpg.webp&q=75"></div>
+
+越通社同奈——12月25日，同奈市人民委员会举行仪式，正式公布同奈自然—文化保护区荣获“东盟遗产公园”称号。 据同奈自然—文化保护区介绍，该保护区于2011年被联合国教科文组织（UNESCO）认定为同奈世界生物圈保护区。“东盟遗产公园”称号既是对保护区突出自然价值与生物多样性的高度认可，也彰显了当地在自然保护、生态环境保护及可持续发展方面所肩负的责任。 同奈省人民委员会副主席阮俊英强调，当地始终坚持经济发展与环境保护、自然生态和生物多样性保护并重，不断提升保护区的价值，并争取将其申报为世界自然遗产。他指出，获得这一新称号既是对当地长期森林保护工作的肯定，也意味着今后将承担更大的保护责任。特别是在城市化、工业化加快和人口不断增长的背景下，保护工作面临更大压力。 今后，同奈市将加大基础设施投入，积极应用科学技术和数字化转型手段，全面提升森林管理与保护效能。 越南自然与生物多样性保护局副局长黎文友博士表示，越南目前已拥有15个东盟遗产公园，提前完成了《至2030年国家生物多样性战略》既定目标，数量位居东盟首位。这一称号充分肯定了越南各自然保护区对本地区乃至全球的重要价值与意义。 同奈自然—文化保护区被誉为越南东南部地区的“绿肺”，也是同奈世界生物圈保护区的核心区之一。这里将森林及湖泊生物多样性保护与历史、文化遗产保护有机结合。越南农业与环境部代表建议同奈市及保护区进一步加强宣传教育、提升社区环保意识，并充分发挥缓冲区在农村发展及应对气候变化中的积极作用。 该保护区目前管理着超过10万公顷的森林和水域，其中包括逾6.3万公顷天然林、逾4700公顷生产林用地以及逾3.25万公顷的治安湖。这里的森林与湿地生态系统在保护生物多样性、涵养水源、调节气候及维持生态平衡方面发挥着至关重要的作用。 此外，同奈自然—文化保护区还保存着珍贵的历史价值、革命传统及各民族社群的文化特色，拥有3处国家级历史遗迹、3处省级遗迹以及众多文化设施。（完）
+
+標籤：同奈自然—文化保护区、东盟遗产公园、同奈、Chuyển đổi xanh - Kinh tế tuần hoàn、CDX
+
+
+---
+### 河内市自2027年起扩大低排放区 燃油网约车不得在适用区域内通行
+
+*2026-12-23 09:33｜更新：2026-12-23 10:22*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt50b0okSoBdS1LA06cZo2GyLl6yBu69sIKhSSmJ5vEluOHUdpisKRK_swbV-Af-p4J04tZ-Jj8uYXUuoh2nsU2guCFLl-aSryRS80pvUxrV6p8dbGUMdd2V8v1WJeIPQp-ZCdSPIQrSLanFMr0BqDEQ%2Fvnanet_vna-potal-thanh-pho-ha-noi-thi-diem-vung-phat-thai-thap-tai-pho-co-tu-17-8865549.jpg.webp&q=70"></div>
+
+越通社河内 ——自2027年1月1日起，河内市将在还剑坊和南门坊扩大低排放区。燃油摩托车从事网约车运输经营的，不得在适用区域内通行。 河内市农业与环境局日前举行“一环路低排放区——从试点结果到扩大路线图”会议，评估初期阶段成果，并讨论扩大试点范围时的交通组织和基础设施建设。 落实2026年第3273/QĐ-UBND号决定，自2026年7月1日起，河内市在还剑坊第1区和第2区试点低排放区，按车辆组别、时段和具体区域适用通行限制措施。 据农业与环境局报告，试点区域内电动小汽车比例已增加。6条柴油公交线路已替换为电动车，使试点区域内运营的全部公交线路使用绿色能源车辆。 与此同时，许多车辆也转移到外围道路或改在其他时段通行。 到2027年6月底，河内预计对45条公交线路在一环路范围内的行程免票。 农业与环境局在试点区域内及周边运营7个监测点，以继续评估对空气质量的影响。 在此期间，该市投入运营220个停车场、停车点和4个客运中转点，并计划在外围地区设置10个中转停车场。 在各试点区域，管理单位已完善标志系统，组织78个巡逻组并结合摄像头监控。 根据第一阶段低排放区实施结果，2027年河内将在还剑坊和南门坊第1、2、3区实施项目二期阶段。2028年和2029年，低排放区在一环路全部区域实施。 从2030年起，该市继续维持、评估效果并根据实际情况考虑调整。
+
+值得注意的是，在二期阶段，燃油摩托车从事网约车运输经营的，不得在适用区域内通行。应用程序提供单位有责任引导车辆。
+
+属于管控范围的燃油汽车必须满足4级以上排放标准。（完）
+
+標籤：低排放区、燃油、网约车、摩托车、低排放、Chuyển đổi xanh - Kinh tế tuần hoàn、CDX
+
+
+---
+### 泰国加强外国劳工管理，打击人口贩运
+
+*2026-12-25 11:14｜更新：2026-12-25 11:23*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt4Zj-2rO5g9RKCTFSWl-bBL2l_2Ln_FiNDtIJz7pkFjp%2Flogo.jpg.webp&q=75"></div>
+
+越通社河内 ——泰国正在推进防止和打击人口贩运、管理外国劳工的措施。该国刚在南部甲米府发现250多名非法移民，同时收紧对外国人工作许可证的规定，其中包括从事产品推广的有影响力人士。 越通社驻曼谷记者报道，泰国总理阿努廷·查恩维拉军尔12月24日表示，政府不容忍非法劳工、人口贩运、童工和各种剥削形式。管理部门正在配合，将在甲米府发现的一批人员送回本国或转往愿意接收的第三国，前提是确保人道主义原则。 阿努廷表示，警方正朝着有组织犯罪网络迹象方向调查案件。他强调，防止这类犯罪的努力体现政府承诺，同时认为该事件不应影响泰国加入经济合作与发展组织（OECD）的进程。 此前，共有254名被确认为孟加拉国公民和罗兴亚人的人员在甲米府多个地点被发现。当局已对3名涉嫌与跨国人口贩运网络有关的嫌疑人发出逮捕令。孟加拉国驻曼谷大使馆代表团已前往甲米协助核实国籍和识别受害者。 泰国第四军区司令查克里·乌贾拉塔纳中将表示，筛查和调查过程仍在进行，因此尚不能对该移民群体作出全面结论。 同日，泰国政府也明确要求有影响力外国人在该国开展有偿广告活动前必须持有工作许可证，即使已获发非移民商务、工作签证（Non-Immigrant B）。 根据2017年《外国劳工管理皇家法令》及修正案，外国人无证工作或超出许可范围工作，可能被罚款5000至5万泰铢（147至1474美元）、驱逐出境并禁止在2年内申请新工作许可证。使用非法外国劳工的个人、企业也面临每名违规劳工1万至10万泰铢罚款。（完）
+
+標籤：外国劳工.外劳、人口贩运、认可贩卖、ASEAN
+
+
+---
+### 马来西亚提高网络安全警戒级别
+
+*2026-12-25 08:54｜更新：2026-12-25 09:42*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8ijh-vN5exviS-ld33Sb37V4GmIpCM_1YsIhn7Iy0jwog%2Fanh-an-ninh-mang.jpg.webp&q=75"></div>
+
+越通社河内——12月24日，在马来西亚将国家网络安全警戒级别从“中等”上调至“警戒”的背景下，马来西亚个人数据保护委员会呼吁各机构和民众加强个人数据保护措施。 越通社驻马来西亚记者援引主管部门通报称，此举旨在应对日益复杂的网络安全风险，包括人工智能（AI）滥用等风险。马来西亚个人数据保护委员会强调，各机构和企业必须审查安全系统的有效性，严格遵守《2010年个人数据保护法》（第709号法案）规定，特别是个人数据保护原则（第9条）和数据泄露事件通报义务（第12B条）。该机构重申将加强监管并查处违规行为。 有关方面警告称，个人数据泄露可能导致身份盗用、冒名顶替和金融欺诈等严重后果。 此前，12月22日，马来西亚通信及多媒体委员会（MCMC）与国家网络安全局（NACSA）发布联合建议，指导民众和机构提升网络防御能力。建议措施包括使用强密码、启用多因素身份验证（MFA）、不共享OTP/TAC验证码、警惕可疑链接，以及为数据和支付交易准备备份方案。 针对国家安全担忧，部分马来西亚议员呼吁政府制定专门的数据主权法案，并核查公共数据在云计算平台上的存储情况。（完）
+
+標籤：马来西亚、网络安全、警戒级别、个人数据、Nghị quyết 57、NQ 57
+
+
+---
+### 2027 APEC“越南年”：越南旅游业迎来突破发展新机遇
+
+*2026-12-26 17:10｜更新：2026-12-26 17:23*
+
+越通社河内——2026年，越南旅游业继续保持积极增长态势。2027年，全行业设定了接待2800万至2900万人次国际游客的目标，同时将迎来借助越南主办2027 APEC“越南年”宣传国家形象、提升旅游目的地地位的宝贵机遇。 越南旅游在世界旅游版图上留下鲜明印记 据越南国家旅游局统计，2026年越南共接待国际游客约2400万人次，同比增长13.2%；国内游客达1.52亿人次，同比增长9.4%。旅游总收入估计达1125万亿越盾，同比增长12.5%，而同期全球旅游业增幅预计仅为1%至2%。根据联合国旅游组织（UN Tourism）的评估，越南位居全球国际游客增长最快的国家行列。 在2026年全球旅游业发展指数（TTDI）排行榜上，越南跃升7位，排名第52位。各项国际殊荣继续助力巩固越南国家旅游品牌，其中越南第7次荣膺“世界领先遗产目的地”称号，第8次获评“亚洲领先目的地”，并连续第10年蝉联“亚洲最佳高尔夫目的地”称号。 越南国家旅游局局长阮重庆表示，2026年是越南通过党、政府和国会的一系列决议，持续完善旅游业发展体制和政策的重要一年。 2027年，越南旅游业力争接待国内游客1.55亿人次，实现旅游总收入1250万亿越盾。 越南文化体育与旅游部部长林氏芳青要求全行业紧扣第26-NQ/TW号决议，创新思维与工作方法，严格按增长情景开展调控管理；重新优化旅游空间布局，充分发挥河内、岘港、胡志明市三大增长极的作用，并将富国岛打造成为新的增长极。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D2wPB82lwXOIVPf90ZGTuzv1k-om4fCwFn0q9TMCS9r87xHvsZHNuV0K0lLje6H9S2noAwh92fQ9boTp4ruDnchfcqcdk-NertnTpM3hxtLwtRB-Ja3LvqLj4Aqgyvk7zV0HidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-tay-ninh-diem-den-van-hoa-tam-linh-an-tuong-danh-cho-du-khach-8511476.jpg.avif&q=75"></div>
+
+黑婆山国家旅游区是西宁极具特色的文化与信仰旅游亮点。图自越通社
+
+林氏芳青部长强调，要充分利用2027 APEC“越南年”大力推广国家旅游品牌；推动韩国客源市场恢复增长；深度挖掘2026—2027年越中旅游合作年及2027—2028年越日旅游合作年潜能。全行业需将旅游与文化、文化产业紧密结合，不断提升人力资源素质，并推进基于数据的治理模式创新。 2027 APEC“越南年”——提升越南旅游品牌影响力的契机 BestPrice旅游公司营销总监裴清秀认为，接待2800万至2900万人次国际游客的目标具备现实基础，但要求在2026年预计2400万人次的基础上保持约17%至21%的增速。越南在签证政策、航线网络及APEC辐射效应方面拥有明显优势。为实现这一目标，越南仍需加大重点客源市场推广力度，拓展客源市场，完善基础设施，开发更具竞争力的旅游产品。同时，应着力提高游客人均消费水平，延长游客停留时间，提升回头客比例。 裴清秀指出，2027 APEC“越南年”既是机遇，也是对国际游客接待能力的全面检验。企业需要推进服务标准化，提升外语水平和跨文化沟通能力，并加大技术投入。越南旅游业必须推动竞争优势从“拼价格”转向“重品质、求差异、深文化体验”。 Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委员会副主任范海鹏认为，APEC为接触占全球GDP总量62%的21个成员经济体开辟了广阔空间。其中，中国、韩国、日本、美国、澳大利亚、加拿大和新加坡均是越南重要的客源市场。 范海鹏将2027 APEC“越南年”比作一场超大规模的营销策略，能够在会前、会中及会后持续吸引客流。目前，Bluetour正着力打造高端度假及结合文化体验的邮轮旅游产品；积极对接国际合作伙伴，储备熟悉市场的专业人才及西班牙语导游。同时，企业大力推进运营流程数字化，目前数字化率已达约85%。 主办2027 APEC“越南年”为越南宣传国家形象、拓展国际市场创造了难得契机。最终成效取决于能否将盛会的辐射效应切实转化为具竞争力的产品与服务，从而推动越南旅游业迈上新台阶。（完）
+
+標籤：APEC“越南年”、越南旅游业、发展新机遇、Chuyển đổi xanh - Kinh tế tuần hoàn、CDX
