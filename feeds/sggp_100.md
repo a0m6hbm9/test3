@@ -212,7 +212,7 @@
 
 当地时间12月28日上午（美国东海岸时间），联合国秘书长安东尼奥·古特雷斯在纽约联合国总部发表声明，对美国针对古巴发动的袭击表示反对，同时呼吁各方保持最大限度克制，并立即采取措施缓和紧张局势。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_29/1000045419-6474.png?w=800&ssl=1&quality=75"></div><p align="center"><em>联合国秘书长安东尼奥·古特雷斯在美国纽约联合国总部举行的新闻发布会上发言。图片：共同社/越通社。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_29%2F1000045419-6474.png&q=75"></div><p align="center"><em>联合国秘书长安东尼奥·古特雷斯在美国纽约联合国总部举行的新闻发布会上发言。图片：共同社/越通社。</em></p>
 
 据越通社驻纽约记者报道，联合国秘书长安东尼奥·古特雷斯在接受媒体采访时强调，美国对古巴发动军事袭击的行为违反国际法。他呼吁华盛顿和哈瓦那通过外交途径解决所有分歧，同时避免冲突进一步升级。
 
@@ -278,7 +278,7 @@
 
 *2026-12-29 06:45*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_28/potal-10-su-kien-noi-bat-cua-viet-nam-7771.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>无人机在农业生产区域监测中的应用有助于提高管理效率和数据利用效率，更好地服务于生产活动。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_28%2Fpotal-10-su-kien-noi-bat-cua-viet-nam-7771.jpg&q=75"></div><p align="center"><em>无人机在农业生产区域监测中的应用有助于提高管理效率和数据利用效率，更好地服务于生产活动。图自越通社</em></p>
 
 据越通社报道，2026年，尽管面临全球供应链波动、投入成本增加、绿色标准日益严格和技术障碍多样等挑战，越南农业仍保持生产稳定，促进出口增长。值得关注的是，数据数字化进程得到大力推进，逐步革新管理与生产方式，为农业开辟发展空间。
 
@@ -312,7 +312,7 @@
 
 据越通社报道，2026年，越南开展了多项重要外交活动，为提升越南在国际舞台上的地位和威望作出了贡献。对于海外越南人社群而言，国家取得的外交成就不仅激发了民族自豪感，也进一步增强了他们的信心，拓展了融入国际社会的机遇，并更好地发挥连接越南与所在国的桥梁作用。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075302-525.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月26日，韩国越南人总会主席陶俊雄在旅居蔚山越南人协会执行委员会成立仪式上发表讲话。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075302-525.jpg&q=75"></div><p align="center"><em>2026年12月26日，韩国越南人总会主席陶俊雄在旅居蔚山越南人协会执行委员会成立仪式上发表讲话。图：越通社</em></p>
 
 接受越通社驻首尔记者采访时，韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄表示，2026年，越南充满活力、保持稳定、展现自信的国家形象日益鲜明，成为全球价值链中负责任、值得信赖的合作伙伴，并在地区和国际事务中拥有越来越大的发言权。他对过去一年越南发生的三大变化印象尤为深刻，包括高科技合作和绿色经济实现突破、坚定推进体制改革，以及海外越南人群体的地位日益提升。
 
@@ -338,7 +338,7 @@
 
 *2026-12-28 22:00*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/potal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-1-2703.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>苏林总书记、国家主席：坚守目标、不断适应，建设国家自主战略 。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fpotal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-1-2703.jpg&q=75"></div><p align="center"><em>苏林总书记、国家主席：坚守目标、不断适应，建设国家自主战略 。图自越通社</em></p>
 
 据越通社报道，12月28日，越南党中央总书记、国家主席苏林在河内主持与中央政策与战略部及有关机构的工作会议，讨论制定“国家自主战略”方案。
 
@@ -348,7 +348,7 @@
 
 在马克思列宁主义、胡志明思想和党的路线基础上，须明确当今条件下将民族力量与时代力量相结合这一经验教训的价值。战略必须实现现有各项决议、规划、计划之间的联通。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/potal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-2-5131.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fpotal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-2-5131.jpg&q=75"></div>
 
 会议现场。图自越通社
 
@@ -508,7 +508,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-28 21:22*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/san-bay-long-thanh-2558.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>隆城机场航站楼3D行李安检机试运行。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fsan-bay-long-thanh-2558.jpg&q=75"></div><p align="center"><em>隆城机场航站楼3D行李安检机试运行。图自越通社</em></p>
 
 据越通社报道，在加快推进各项工程建设的同时，近3个月来，越南机场总公司（ACV）围绕隆城国际机场运营准备与移交计划（ORAT）开展了数十套演练方案。
 
@@ -558,25 +558,25 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 12月28日下午, 胡志明市人委会副主席黄原营率领工作团前往胡志明市环市四路项目途经的平阳区域各地方开展实地考察并召开工作会议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/anh-pho-chu-tich-ubnd-tphcm-hoang-nguyen-dinh-cung-doan-cong-tac-khao-sat-du-an-duong-vanh-dai-4-tphcm-chieu-28-12-3908.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日下午，胡志明市人委会副主席黄原营在工作会议上作总结讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fanh-pho-chu-tich-ubnd-tphcm-hoang-nguyen-dinh-cung-doan-cong-tac-khao-sat-du-an-duong-vanh-dai-4-tphcm-chieu-28-12-3908.jpg&q=75"></div><p align="center"><em>12月28日下午，胡志明市人委会副主席黄原营在工作会议上作总结讲话。</em></p>
 
 胡志明市环市四路项目（从守边桥至西贡河路段）采用政府和社会资本合作（PPP）模式及建设-经营-移交（BOT）合同方式投资兴建，此前已由原平阳省人民议会批准投资主张，项目投资总额超过11万7430亿元。
 
 该项目投资方为工业投资与发展总公司（Becamex IDC）、技术基础设施发展股份公司（Becamex IJC）以及贾岭集团股份公司组成的联合体。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/1-nha-dau-tu-dang-trien-khai-thi-cong-8888.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Nhà đầu tư đang triển khai thi công.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F1-nha-dau-tu-dang-trien-khai-thi-cong-8888.jpg&q=75"></div><p align="center"><em>1-Nhà đầu tư đang triển khai thi công.jpg</em></p>
 
 ﻿投资方正在组织开展施工工作。
 
 该项目途经平阳区域的常新乡以及新渊、平基、永新、平阳、和利、泰和、龙原、西南等坊，全长逾47公里，须征收土地面积超过290公顷，共涉及1824个受影响组织及个人。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/2-pho-chu-tich-ubnd-tphcm-hoang-nguyen-dinh-ket-luan-buoi-lam-viec-chieu-28-12-6655.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2-Phó Chủ tịch UBND TPHCM Hoàng Nguyên Dinh kết luận buổi làm việc, chiều 28-12.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F2-pho-chu-tich-ubnd-tphcm-hoang-nguyen-dinh-ket-luan-buoi-lam-viec-chieu-28-12-6655.jpg&q=75"></div><p align="center"><em>2-Phó Chủ tịch UBND TPHCM Hoàng Nguyên Dinh kết luận buổi làm việc, chiều 28-12.jpg</em></p>
 
 ﻿12月28日下午，胡志明市人委会副主席黄原营在工作会议上作总结讲话。
 
 在工作会议作总结讲话时，黄原营副主席要求各地方在严格遵循法律规定精神的前提下，更加积极主动地加快推进场地清拆进度，同时扎实做好群众宣传与动员工作。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/3-dai-dien-phuong-tay-nam-bao-cao-tien-do-giai-phong-mat-bang-2714.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3-Đại diện phường Tây Nam báo cáo tiến độ giải phóng mặt bằng.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F3-dai-dien-phuong-tay-nam-bao-cao-tien-do-giai-phong-mat-bang-2714.jpg&q=75"></div><p align="center"><em>3-Đại diện phường Tây Nam báo cáo tiến độ giải phóng mặt bằng.jpg</em></p>
 
 胡志明市人委会副主席黄原营指导：“各方一致同意，最迟至2027年3月15日，各地方必须全面完成场地清拆工作。”
 
@@ -588,7 +588,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-28 20:39*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/potal-tp-ho-chi-minh-dat-muc-tieu-suat-dau-tu-binh-quan-den-10-trieu-usdha-vao-khu-cong-nghiep-nam-2027-9250280-5998.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>位于胡志明市龙山乡龙山油气工业园规划内的龙山石化项目。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fpotal-tp-ho-chi-minh-dat-muc-tieu-suat-dau-tu-binh-quan-den-10-trieu-usdha-vao-khu-cong-nghiep-nam-2027-9250280-5998.jpg&q=75"></div><p align="center"><em>位于胡志明市龙山乡龙山油气工业园规划内的龙山石化项目。图自越通社</em></p>
 
 据越通社报道，12月28日，胡志明市各出口加工区与工业园区管理委员会（HEPZA）表示，本市设定了2027年各出口加工区和工业园区吸引投资约45亿美元、平均投资强度达每公顷800万至1000万美元的目标。胡志明市将优先吸引高科技项目，推动工业产业向绿色、智能和可持续方向重组升级。
 
@@ -612,7 +612,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 据越通社报道，值出席湄公河—澜沧江合作第五次领导人会议之际，12月28日下午，越南政府总理黎明兴在中国广西壮族自治区桂林市，与中国国务院总理李强举行会谈。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-1-2778.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴与中国国务院总理李强。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-1-2778.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴与中国国务院总理李强。图自越通社</em></p>
 
 会谈中，政府总理黎明兴表示，很高兴以政府总理身份首次访问中国，并与中国总理李强举行首次直接会谈。黎明兴总理祝贺中国成功举办湄澜合作第五次领导人会议，高度评价中国在落实第十五个五年社经发展规划开局之年取得的全面成就，肯定中国继续对全球发展、安全、文明和治理问题作出日益重要的贡献。
 
@@ -620,7 +620,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 在友好、真诚和开放气氛中，双方一致高度评价两国关系2026年取得的积极而全面的进展。其中最突出的是政治互信增强，高层战略交流密切；务实合作更加深入，亮点众多，越南首次成为中国的第三大贸易伙伴。两国民意基础得到巩固，2026—2027年越中旅游合作年深入广泛开展，多边协调日益紧密。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-2-6280.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-2-6280.jpg&q=75"></div>
 
 越南政府总理黎明兴与中国国务院总理李强举行会谈。图自越通社
 
@@ -638,7 +638,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 会谈中，双方还就共同关心的地区和国际问题交换了意见；一致同意密切配合，确保2027 APEC“越南年”成功举办；推动湄公河—澜沧江框架内合作。双方一致同意共同更好管控和处理分歧，为维护地区和平稳定、为各自国家发展创造有利环境作出贡献。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-3-2999.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-3-2999.jpg&q=75"></div>
 
 同日傍晚，黎明兴总理和越南高级代表团离开两江机场启程回国，圆满结束赴中国出席湄公河—澜沧江合作第五次领导人会议之行。图自越通社
 
@@ -650,13 +650,13 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 ---
 ### 西贡河沿岸多条道路因潮汛积水
 
-*2026-12-28 14:04｜更新：2026-12-28 17:28｜维陈*
+*2026-12-28 14:04｜维陈*
 
 2026年底，西贡河出现高潮水位，超过三级警戒线，导致沿河及河涌旁多条道路持续受到淹水影响。
 
-12月28日上午，南部地区各河流、河涌的潮汐水位仍然居高不下，其中西贡河水位尤其高涨。富安、芽皮及土龙木等水文监测站的水位均超过三级警戒线。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075314-1341.jpg&q=75"></div><p align="center"><em>2026年底的高潮水位导致西贡河沿岸多个地区发生淹水。图：维陈</em></p>
+
+12月28日上午，南部地区各河流、河涌的潮汐水位仍然居高不下，其中西贡河水位尤其高涨。富安、芽皮及土龙木等水文监测站的水位均超过三级警戒线。
 
 据预测，从12月28日下午至傍晚，西贡河水位仍将维持在三级警戒线。
 
@@ -970,7 +970,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 12月28日下午，受国际市场下行趋势影响，越南国内黄金价格随之走低。其中，SJC金条的跌幅明显大于9999金戒指。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/vang-sjc-9049jpg-442.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日下午国内金价大幅下跌。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fvang-sjc-9049jpg-442.jpg&q=75"></div><p align="center"><em>12月28日下午国内金价大幅下跌。</em></p>
 
 具体是，截至同日下午5时，富润金银珠宝公司（PNJ）和DOJI金银珠宝集团挂牌的每两SJC金条买入价与卖出价较前一交易日收盘均同步下跌110万元，买入价为1亿3040万元、卖出价1亿3440万元。
 
@@ -994,7 +994,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 据越通社报道，各职能部门必须持续开展打击走私、商业欺诈、制售假冒伪劣商品及侵犯知识产权行为的专项行动，做到不留禁区、不搞例外。政府常务副总理范家足于12月28日在国家打击走私、商业欺诈和假冒伪劣商品指委会2026年工作总结暨2027年任务部署全国视频会议上提出上述要求。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/potal-hoi-nghi-truc-tuyen-toan-quoc-tong-ket-cong-tac-phong-chong-buon-lau-gian-lan-thuong-mai-va-hang-gia-9250057-1-1884.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>政府常务副总理范家足在会上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-hoi-nghi-truc-tuyen-toan-quoc-tong-ket-cong-tac-phong-chong-buon-lau-gian-lan-thuong-mai-va-hang-gia-9250057-1-1884.jpg&q=75"></div><p align="center"><em>政府常务副总理范家足在会上发表讲话。图自越通社</em></p>
 
 据指委会统计，2026年，各职能部门共查处走私、商业欺诈和假冒伪劣商品问题15万2019起，同比增长23.08%；上缴国库金额超过24.87万亿元，同比增长61.60%；立案调查2631起，涉案人员4603名。
 
@@ -1022,7 +1022,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 大多数从河内证券交易所（HNX）转至胡志明市证券交易所（HOSE）上市交易的股票同步下跌，其中多只股票跌停。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/co-phieu-7046.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>多个行业大批股票跌停。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fco-phieu-7046.jpg&q=75"></div><p align="center"><em>多个行业大批股票跌停。</em></p>
 
 12月28日，越南股市交易日遭遇大范围抛售压力。尽管部分大型市值股票上涨，但支撑力度不足以帮助VN-Index避免大幅下跌。多个行业的大批股票跌停。
 
@@ -1036,7 +1036,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 在当天交易中，外资在HOSE市场的净买入金额接近485亿元。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/co-phieu-1-6816.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fco-phieu-1-6816.jpg&q=75"></div>
 
 股市大幅下跌当日外资在HOSE市场净买入额排名。
 
@@ -1052,13 +1052,13 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 据越通社报道，越南奠边省边防部队阿巴寨（A Pa Chải）边防哨所、莲尚（Sen Thượng）边防哨所与中国江城边境管理大队、龙富分站结对共建仪式暨2026年下半年实地会谈12月28日在越中边界线上3号界碑地区举行。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/potal-tang-cuong-hop-tac-xay-dung-bien-gioi-viet-nam-trung-quoc-hoa-binh-cung-phat-trien-2-2027.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越中边防力量加强协调与合作。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-tang-cuong-hop-tac-xay-dung-bien-gioi-viet-nam-trung-quoc-hoa-binh-cung-phat-trien-2-2027.jpg&q=75"></div><p align="center"><em>越中边防力量加强协调与合作。图自越通社</em></p>
 
 这是落实《越南国防部与中国公安部关于建立口岸地区边防和陆地边境管理三级执法协调机制的合作协议》的举动；同时落实越南奠边、莱州、老街、宣光四省边防部队与中国云南省出入境边防检查总站第二十次会谈纪要的各项内容。
 
 在达成建设和平、稳定与发展边境线共同目标的基础上，双方确立了常态化协作机制，每年轮流举行两次定期业务会谈；按季度开展双边联合巡逻及法律宣传普及活动；通过热线电话保持常态化联系，并在发生紧急事件时互派联络员。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/potal-tang-cuong-hop-tac-xay-dung-bien-gioi-viet-nam-trung-quoc-hoa-binh-cung-phat-trien-1-7807.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-tang-cuong-hop-tac-xay-dung-bien-gioi-viet-nam-trung-quoc-hoa-binh-cung-phat-trien-1-7807.jpg&q=75"></div>
 
 会谈现场。图自越通社
 
@@ -1156,7 +1156,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 喜迎缤纷节庆季，"The Leading Hotels of the World" 成员酒店 The Reverie Saigon 隆重推出高端礼品系列"精华荟萃"，包含两款设计：宝玉吉祥与尚宝荣华。每一款礼盒皆经匠心打造，承载着平安、富足与兴旺的美好祝愿。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_28/67696376-3413.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>The Reverie Saigon 以 "精华荟萃" 礼盒敬献团圆佳节与富贵新春祝福</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_28%2F67696376-3413.jpg&q=75"></div><p align="center"><em>The Reverie Saigon 以 "精华荟萃" 礼盒敬献团圆佳节与富贵新春祝福</em></p>
 
 "精华荟萃"的灵感源自珍藏贵重物品与美好祝福的经典皮匣。它不仅见证馈赠的温馨瞬间，更是一件典雅的纪念珍藏，让节日团聚的喜悦历久弥存。
 
@@ -1164,13 +1164,13 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 宝玉吉祥礼盒尽显高贵华美，外覆绿色高级丝绒，衬托出以孔雀傲然尾羽为灵感的金色纹样。点睛之处在于中央绚丽的节庆画作，可随每个特别时节的主题灵活更换。盒内盛有精心甄选的佳品，如越南咖啡、饼干、蜂蜜、果干或坚果。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_28/bao-ngoc-cat-tuong-the-jade-jewel-3441.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Bảo Ngọc Cát Tường - The Jade Jewel.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_28%2Fbao-ngoc-cat-tuong-the-jade-jewel-3441.jpg&q=75"></div><p align="center"><em>Bảo Ngọc Cát Tường - The Jade Jewel.jpg</em></p>
 
 尚宝荣华礼盒：每盒 3,288,000 越盾+ 起
 
 尚宝荣华礼盒以经典复古皮箱为造型，温暖的琥珀棕底色上饰以精致的压纹图案，并缀以优雅的皮质吊牌。礼盒分为 Deluxe 尊贵版与Grandeur 臻享两款，汇聚高端产品与精选佳酿。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_28/thuong-bao-vinh-hoa-the-heirloom-case-9343.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Thượng Bảo Vinh Hoa - The Heirloom Case.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_28%2Fthuong-bao-vinh-hoa-the-heirloom-case-9343.jpg&q=75"></div><p align="center"><em>Thượng Bảo Vinh Hoa - The Heirloom Case.jpg</em></p>
 
 • Deluxe 尊贵版 ： 内含越南咖啡套装、蜂蜜、蜂蜜渍姜、果干或坚果，另有三款顶级特色与健康美味可选。
 
@@ -1192,17 +1192,17 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 2026年岁末，迎来节庆与年终聚餐的旺季，胡志明市西贡银庭餐厅以丰富多样的美食体系和私密典雅的VIP包间，成为值得考虑的用餐之选亦是年终聚餐一站式解决方案。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084555-4304-5909.png?w=800&ssl=1&quality=75"></div><p align="center"><em>西贡银庭——打造难忘的年终聚餐空间</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084555-4304-5909.png&q=75"></div><p align="center"><em>西贡银庭——打造难忘的年终聚餐空间</em></p>
 
 岁末之际，市中心的年终聚餐、家庭聚会及旅游接待需求持续攀升。企业客户与三代同堂的家庭，往往希望寻觅交通便利、私密性好，且菜式丰富、老少皆宜的用餐空间。 西贡银庭座落于繁华的崛起街，空间层次分明。除融合古典与现代中式建筑风格的大堂外，餐厅还设有温馨雅致、隔音良好的 VIP包间，可灵活满足家庭聚会、中型公司宴请乃至隆重商务接待的不同需求。
 
 餐厅的亮点，在于同时兼具两大菜系：传统粤菜与潮州鲜牛肉火锅。粤菜方面，宴席菜单汇聚脆皮烧鸭、蚝油焖鲍鱼、手工点心及锅气十足的热炒等名菜。今年节庆季更推出"三味精华"系列，包括鸡油菌炒凤尾大虾、川味蒜泥火箭鱿鱼及黑松露荔浦香芋扣肉，为宴席增添新意。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084600-6745-8251.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084600-6745-8251.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
 
 二楼现代风格的用餐空间，则是潮州鲜牛肉火锅爱好者的聚会之地，设有可为每位宾客提供独立锅具的 VIP包间。潮州火锅讲究食材的原味鲜美，牛肉按单现切，搭配以牛骨、甘蔗、白萝卜、胡萝卜及香草慢火熬煮八小时的清甜汤底。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084604-597-6556.png?w=800&ssl=1&quality=70"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084604-597-6556.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
 
 预订生日宴专享优惠: 通过热线或线上渠道预订生日宴，且人数达2位及以上，每位宾客均可获赠寿包寓意吉祥，祝愿健康平安。
 
@@ -1210,7 +1210,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 凭借空间、食材与服务的全面用心，西贡银庭将继续作为胡志明市中心中华美食的代表之选，陪伴宾客度过岁末佳节。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084558-8247-4909.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084558-8247-4909.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
 
 西贡银庭是胡志明市中心历史悠久的中华餐厅，以传统粤菜、手工点心及潮州手切鲜牛肉火锅闻名。
 
@@ -1226,7 +1226,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 越捷航空（Vietjet）近日获全球权威品牌价值评估机构 Brand Finance 授予 “2026年全球增长最快的航空公司品牌”（Fastest-growing Airline Brand Globally 2026）称号。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvv2-8940-1190.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvv2-8940-1190.jpg&q=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
 
 根据Brand Finance发布的《2026年全球航空品牌50强》（Airlines 50 2026）报告，越捷航空的品牌价值较去年同期实现翻倍以上增长，增幅高达117%，达到9.06亿美元。这一亮眼成绩使越捷航空跻身全球增速最快的航空品牌行列，并成功入围全球最具价值航空品牌50强。Brand Finance指出，越捷航空的强劲突破得益于其国际航线网络的持续拓展、旺盛的客运需求、多元化的辅助收入来源以及卓越的运营效率。此前在2025年，越捷航空也曾入选Brand Finance东盟最具价值航空品牌榜单，并蝉联越南最具价值航空品牌。
 
@@ -1234,13 +1234,13 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 目前，越捷航空正持续拓展国际航线版图，不断加大在运营能力、技术创新及多元化服务方面的投入。公司接连斩获多项国际权威大奖，包括世界旅游大奖（World Travel Awards）颁发的“2026年亚洲领先航空品牌”、亚太航空中心（CAPA）授予的“亚洲年度低成本/混合型航空公司”，以及《世界商业展望》（World Business Outlook）颁发的2026年投资者关系与企业财务战略双料全球大奖。此外，越捷航空还连续多年获评“全球最安全航空公司”之一。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv3-9401-1900.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv3-9401-1900.jpg&q=75"></div>
 
 越捷航空的可持续发展战略再次获得国际认可，在台湾地区举办的 “ESG交通可持续发展奖” 评选中荣膺金奖
 
 谈及越捷航空在国际市场的发展战略及品牌价值提升路径，越捷航空首席执行官阮青山表示：“越捷航空正致力于转型成为一家全球化的混合型航空公司（Hybrid Airline），将高性价比优势与多元化、高品质的飞行体验有机结合。我们坚定推进国际航线网络拓展、现代化机队投资及数字化转型战略，并持续提升服务品质。这不仅是推动业务增长的坚实基础，更有助于构建可持续的品牌价值，赢得全球旅客及合作伙伴的信赖。凭借累计服务逾3亿人次旅客所积累的信任，越捷航空将继续在世界范围内连接各地目的地，承载机遇、梦想与未来。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv1-3921-9566.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv1-3921-9566.jpg&q=75"></div>
 
 越捷航空现代化机队
 
@@ -1256,7 +1256,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 12月28日上午，胡志明市教育与培训厅正式公布2027年十年级招生考试试卷结构，考试科目共三科，分别为数学、语文和英语。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075320-4629.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>附图。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075320-4629.jpg&q=75"></div><p align="center"><em>附图。</em></p>
 
 据胡志明市教育与培训厅公布，2027-2028学年十年级招生考试的组织方案及第三科考试科目具体如下：
 
@@ -1276,7 +1276,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 据越通社报道， 越南教育与培训部12月25日公布教育部门2026年十大重要成果，集中于完善体制、革新治理、保障教育公平、发展人才队伍和推进数字化转型。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/potal-ha-noi-chia-se-kinh-nghiem-dua-tieng-anh-tro-thanh-ngon-ngu-thu-hai-trong-truong-hoc-2563.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>附图。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fpotal-ha-noi-chia-se-kinh-nghiem-dua-tieng-anh-tro-thanh-ngon-ngu-thu-hai-trong-truong-hoc-2563.jpg&q=75"></div><p align="center"><em>附图。图自越通社</em></p>
 
 2026年，与教育培训领域有关的4部法律和1项《决议》同步生效，包括《教师法》、《教育法》若干条款修改补充法、《高等教育法》、《职业教育法》和2025年第十五届国会关于促进教育培训突破性发展的若干特殊机制和政策的第248号《决议》。
 
@@ -1556,7 +1556,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 自2027年1月1日起，守德区域全科医院将在接收濠庄区域医疗中心全部资源的基础上，正式按照“一机构、两院区”模式运营。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/trung-tam-y-te-khu-vuc-ho-tram-1299.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>濠庄区域医疗中心。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Ftrung-tam-y-te-khu-vuc-ho-tram-1299.jpg&q=75"></div><p align="center"><em>濠庄区域医疗中心。</em></p>
 
 胡志明市人委会近日颁布《决定》，将濠庄区域医疗中心并入隶属于胡志明市卫生厅的守德区域全科医院。
 
@@ -1600,13 +1600,13 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 12月26日，富寿省全科医院表示，12月24日晚，越南国家航空公司（Vietnam Airlines）的编号VN267航班已推迟30分钟起飞，全力等候医护团队将一例脑死亡捐献者的心脏从该院跨省运往胡志明市，用于救治胡志明市第二儿童医院的一名患儿。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/anh-luc-luong-an-ninh-san-bay-ho-tro-e-kip-bac-si-van-chuyen-trai-tim-len-may-bay-5409.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>机场安检力量协助医护团队护送心脏登机。图：院方提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fanh-luc-luong-an-ninh-san-bay-ho-tro-e-kip-bac-si-van-chuyen-trai-tim-len-may-bay-5409.jpg&q=75"></div><p align="center"><em>机场安检力量协助医护团队护送心脏登机。图：院方提供</em></p>
 
 此次器官捐献者为一名61岁男性患者，籍贯富寿省，因意外跌倒导致多发伤及重型颅脑外伤，经临床医学判定已处于脑死亡状态。患者家属大爱无私，一致同意捐献其器官及组织以挽救他人生命。富寿省全科医院立即与国家人体器官移植协调中心及多家医院配合，紧急开展器官获取与分配协调工作。
 
 其中，心脏获紧急空运至胡志明市，为第二儿童医院的一名患儿进行移植；两枚肾脏留在该院，成功移植给两名肾功能衰竭患者；肝脏转运至108军队中央医院；两枚眼角膜送往中央眼科医院；肌腱及人体组织则运抵越德友谊医院。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/1-luc-luong-canh-sat-giao-thong-ho-tro-mo-duong-van-chuyen-mo-tang-den-san-bay-va-cac-benh-vien-6405.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Lực lượng cảnh sát giao thông hỗ trợ mở đường vận chuyển mô, tạng đến sân bay và các bệnh viện.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2F1-luc-luong-canh-sat-giao-thong-ho-tro-mo-duong-van-chuyen-mo-tang-den-san-bay-va-cac-benh-vien-6405.jpg&q=75"></div><p align="center"><em>1-Lực lượng cảnh sát giao thông hỗ trợ mở đường vận chuyển mô, tạng đến sân bay và các bệnh viện.jpg</em></p>
 
 ﻿交警力量全力开辟绿色通道，护送器官及人体组织前往机场和各家医院。图：院方提供
 
@@ -1624,7 +1624,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 据越通社报道，富国岛APEC多功能演艺中心紧邻APEC会议中心。这是一项位居亚洲前列的大型文化基础设施项目，建成后预计将成为2027年APEC领导人会议开幕式和闭幕式的举办地，并承办各类文化活动、电影节、超级音乐会（Mega Concert）及大型文艺演出。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-vietnam-icontent-awards-2026-ton-vinh-nhung-gia-tri-tich-cuc-trong-sang-tao-noi-dung-so-4999-2181.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>埃莫拉·范（Emora Pham）和律师陈曰河共同获得“社会公益个人奖”。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-vietnam-icontent-awards-2026-ton-vinh-nhung-gia-tri-tich-cuc-trong-sang-tao-noi-dung-so-4999-2181.jpg&q=75"></div><p align="center"><em>埃莫拉·范（Emora Pham）和律师陈曰河共同获得“社会公益个人奖”。图自越通社</em></p>
 
 2026年越南数字内容创作奖：弘扬数字内容创作中的正向价值
 
@@ -1668,7 +1668,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 阮氏波（证件姓名：Nguyễn Thị Ba），77岁，现与丈夫居住在西宁省（原隆安省）美禄乡顺南邑。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_22/img-6309-6486-2914.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>女儿阮氏波照料阮氏鸾。求助者供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_22%2Fimg-6309-6486-2914.jpeg&q=75"></div><p align="center"><em>女儿阮氏波照料阮氏鸾。求助者供图</em></p>
 
 阮氏波患有高血压20多年，疫情期间开始出现肾病，当时仅靠服药控制病情。两年多前，肾病逐渐恶化，必须接受洗肾治疗，至今一直在7A军医医院洗肾，每周3次。由于病情严重，也引发其他并发症，包括高血压、甲状腺肿及心脏衰竭等。每月医疗费用约需600万元，对家庭而言是一笔沉重的负担。
 
@@ -1698,7 +1698,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 自2026年12月14日至2026年12月18日，本报社会慈善工作组收到以下热心读者捐赠给各单位与个人的善款如下 (恕不称呼):
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bwvvopqi/2026_03_02/trai-tim-tu-thien-3981-6970-894-8760-2532-3342-2627-7199-8218-6078.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>捐赠善款传递爱心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_03_02%2Ftrai-tim-tu-thien-3981-6970-894-8760-2532-3342-2627-7199-8218-6078.jpg&q=75"></div><p align="center"><em>捐赠善款传递爱心</em></p>
 
 捐给陈美珍 : 许福麟 200万元；诗敏-诗意、宝珊、Chen Shu Hui 各 100万元；伟成合家-福名氏、 全兴隆 各50万元；滴水、声电发 各40万元；Công ty Tân Vĩnh Lợi 、李文丽、Thái Minh Hưng、Kitty-定慧(回向已故先姐) 各30万元；陈坚强、宗惠琼、戚海欣、张汝慧-傅振兴、陈玉桂、陈彩虹、为善乐 各20万元；迥向已故父母、福名氏 (编号997) 各15万元；标哥、福名氏 (编号981)、梁宅、刘进喜、朱荣利、郑馨振、朱德志、洪婉霞、仲玲、大梅姐、锺秀娴、曹胜智 各10万元；合共1070万元。
 
@@ -1770,7 +1770,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 *2026-12-27 07:00*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/potal-pho-co-hoi-an-tap-nap-du-khach-ngay-dau-nam-2026-8507419-1-7179.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>菲律宾国际游客团在会安古镇受到热烈欢迎。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fpotal-pho-co-hoi-an-tap-nap-du-khach-ngay-dau-nam-2026-8507419-1-7179.jpg&q=75"></div><p align="center"><em>菲律宾国际游客团在会安古镇受到热烈欢迎。图自越通社</em></p>
 
 据越通社报道，2026年，越南旅游业继续保持积极增长态势。2027年，全行业设定了接待2800万至2900万人次国际游客的目标，同时将迎来借助越南主办2027 APEC“越南年”宣传国家形象、提升旅游目的地地位的宝贵机遇。
 
@@ -1784,7 +1784,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 文体与旅游部部长林氏芳青要求全部门紧扣第26号《决议》，创新思维与工作方法，严格按增长情景开展调控管理；重新优化旅游空间布局，充分发挥河内、岘港、胡志明市三大增长极的作用，并将富国岛打造成为新的增长极。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D2wPB82lwXOIVPf90ZGTuzv1k-om4fCwFn0q9TMCS9r87xHvsZHNuV0K0lLje6H9S2noAwh92fQ9boTp4ruDnchfcqcdk-NertnTpM3hxtLwtRB-Ja3LvqLj4Aqgyvk7zV0HidgF7ZVyZhtvQBWqxWvA/vnanet_potal-tay-ninh-diem-den-van-hoa-tam-linh-an-tuong-danh-cho-du-khach-8511476.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>黑婆山国家旅游区是西宁极具特色的文化与信仰旅游亮点。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D2wPB82lwXOIVPf90ZGTuzv1k-om4fCwFn0q9TMCS9r87xHvsZHNuV0K0lLje6H9S2noAwh92fQ9boTp4ruDnchfcqcdk-NertnTpM3hxtLwtRB-Ja3LvqLj4Aqgyvk7zV0HidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-tay-ninh-diem-den-van-hoa-tam-linh-an-tuong-danh-cho-du-khach-8511476.jpg.avif&q=75"></div><p align="center"><em>黑婆山国家旅游区是西宁极具特色的文化与信仰旅游亮点。图自越通社</em></p>
 
 林氏芳青部长强调，要充分利用2027 APEC“越南年”大力推广国家旅游品牌；推动韩国客源市场恢复增长；深度挖掘2026—2027年越中旅游合作年及2027—2028年越日旅游合作年潜能。全部门须将旅游与文化、文化产业紧密结合，不断提升人力资源素质，并推进基于数据的治理模式创新。
 
@@ -1828,15 +1828,15 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 党中央总书记、国家主席苏林：聚焦解决人民群众切身利益问题
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
@@ -1880,15 +1880,15 @@ quangcaohoavan09@gmail.com;
 
 党中央总书记、国家主席苏林：聚焦解决人民群众切身利益问题
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
@@ -1932,15 +1932,15 @@ quangcaohoavan09@gmail.com;
 
 党中央总书记、国家主席苏林：聚焦解决人民群众切身利益问题
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
@@ -2070,7 +2070,7 @@ quangcaohoavan09@gmail.com;
 
 据中新社报道，以色列国防军于12月26日晚间发表声明。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_28/thu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fthu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
 
 標籤：以军、以色列、黎巴嫩、真主党、代希耶、比拉尔、阿布伊萨、军事袭击、武装组织、总参谋长
 
@@ -2082,7 +2082,7 @@ quangcaohoavan09@gmail.com;
 
 伊拉克政府当地时间12月26日指示全国安全部队和军队将警戒级别提升至最高，随时做好战斗准备。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/bajokv/2026_12_27/img-9738-4820.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9738-4820.png&q=75"></div>
 
 此前，武装组织真主旅（Kataib Hezbollah）威胁居住在首都巴格达美国大使馆附近的民众，并向与伊拉克总理阿里·扎伊迪有关联的企业施压。伊拉克政府随后发布上述通告。
 
@@ -2102,7 +2102,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社消息，据日本媒体26日报道，日本北部和西部地区当天遭遇大雪天气，已导致117个航班取消，400多趟列车停运，位于日本北海道的新千岁机场暂时停止航班进港。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_26/1129229224-16718041934301n-8638.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_26%2F1129229224-16718041934301n-8638.jpg&q=75"></div>
 
 据日本广播协会报道，截至当地时间26日18时，日本鸟取县大山地区的24小时降雪量达到77厘米，北海道罗臼町和大树町均为52厘米，广岛县庄原市高野地区为51厘米。
 
@@ -2122,13 +2122,13 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，12月18日至25日，泰国东北部沙功那空府举行一年一度的圣诞星灯巡游系列庆祝活动。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/d8a66b6c-d024-4e72-aa79-395e4bb06fd3-zsite-9564.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>活动现场。赵婧楠 摄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fd8a66b6c-d024-4e72-aa79-395e4bb06fd3-zsite-9564.jpg&q=75"></div><p align="center"><em>活动现场。赵婧楠 摄</em></p>
 
 本届活动以“星光璀璨：圣诞之夜”为主题，将传统民俗文化与现代灯光艺术相结合，融入无人机表演、人工智能摄影体验等元素，丰富当地夜间旅游体验。
 
 12月23日晚，圣诞星灯巡游系列庆祝活动开幕式在沙功那空府塔雷社区举行。傍晚，华灯初上，一辆辆装饰着各式星灯的花车沿社区主要街道缓缓行进。色彩斑斓的星灯与街道两旁的灯饰交相辉映，古朴的街区洋溢着浓郁的节日气息。笔者在现场看到，花车上的人们不时向沿街民众挥手致意，抛撒糖果和节日小礼物，沿途欢呼声此起彼伏。沿街的传统民居和历史建筑在各式星灯的映衬下流光溢彩。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/32491ceb-0efc-4696-be0e-bed8b7e3e8c1-zsite-480.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2F32491ceb-0efc-4696-be0e-bed8b7e3e8c1-zsite-480.jpg&q=75"></div>
 
 步行街上，特色美食、传统靛蓝染织品及各式手工艺品琳琅满目。游客还可亲手用竹条扎制星灯，体验当地传统手工技艺。
 
@@ -2136,7 +2136,7 @@ quangcaohoavan09@gmail.com;
 
 泰国国家旅游局局长塔佩妮表示，沙功那空府圣诞星灯巡游展现了当地居民的传统文化、手工技艺和生活方式，为游客了解泰国提供了独特视角。泰方希望在保护和传承地方文化的同时，通过丰富旅游体验，增进游客与当地居民之间的交流，吸引游客延长停留时间，为当地社区带来持续的经济效益。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/433c148e-c21c-42a3-a855-1f0f27bab966-zsite-1052.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2F433c148e-c21c-42a3-a855-1f0f27bab966-zsite-1052.jpg&q=75"></div>
 
 据介绍，圣诞星灯巡游是沙功那空府颇具代表性的传统民俗活动。早年，每逢圣诞前夜，当地居民便用竹条扎成五角星形骨架，内置蜡烛，手持星灯，边走边唱，绕村巡游。随着时代变迁，这一传统逐渐演变为集手工技艺、花车巡游和灯光艺术于一体的地方特色节庆活动。
 
@@ -2152,7 +2152,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，尼日利亚克罗斯河州警方12月25日说，该州当天发生一起踩踏事故，造成19人死亡、12人受伤。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_28/thu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fthu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
 
 標籤：奥约州、圣诞游园会、踩踏事件、尼日利亚、克罗斯河州
 
@@ -2164,7 +2164,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，12月25日从公安部获悉，在国际打击电信网络诈骗联盟框架下，中国和缅甸、泰国警方近日密切开展执法合作，持续打击清剿缅甸妙瓦底地区电诈园区，成功抓获478名涉诈犯罪嫌疑人。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_26/bat-giu-9408jpg-3740.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fbat-giu-9408jpg-3740.jpg&q=75"></div>
 
 2025年以来，中缅泰三国警方协力对缅甸妙瓦底地区电诈园区开展多轮次集中打击行动，抓获一大批犯罪嫌疑人，KK园区、亚太新城数百栋涉诈建筑被拆除。但受不法利益驱动，近期妙瓦底地区电诈犯罪有所抬头。
 
@@ -2182,7 +2182,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社援引巴西媒体报道，巴西南部圣卡塔琳娜州贝卢港市一家养老院12月25日晚发生火灾，目前已造成13人死亡、多人受伤。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_28/thu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fthu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
 
 標籤：巴西、圣卡塔琳娜州、贝卢港市、火灾、养老院
 
@@ -2194,7 +2194,7 @@ quangcaohoavan09@gmail.com;
 
 韩国首尔国立大学研究人员与Korea Science公司合作，成功研发出利用废塑料批量生产建筑材料的技术。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9692-4902.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>完全由废塑料制成的各类砖块。图片：首尔国立大学/NEWSWIRE</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9692-4902.jpeg&q=75"></div><p align="center"><em>完全由废塑料制成的各类砖块。图片：首尔国立大学/NEWSWIRE</em></p>
 
 以往采用模压方式逐件生产，如今研究团队改用连续挤压技术，将塑料加热后挤入模具成型。
 
@@ -2214,7 +2214,7 @@ quangcaohoavan09@gmail.com;
 
 *2026-12-25 13:38*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/anh-an-ninh-mang-564.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>附图。图自Vietnam+</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fanh-an-ninh-mang-564.jpg&q=75"></div><p align="center"><em>附图。图自Vietnam+</em></p>
 
 据越通社报道，12月24日，在马来西亚将国家网络安全警戒级别从“中等”上调至“警戒”的背景下，马来西亚个人数据保护委员会呼吁各机构和民众加强个人数据保护措施。
 
@@ -2236,7 +2236,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，美国总统特朗普12月24日说，美国将通过北约向乌克兰提供一批“爱国者”导弹防御系统的拦截弹，相关费用由北约承担。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_28/thu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fthu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
 
 標籤：美国、特朗普、总統、佛罗里达州、海湖庄园、北约、乌克兰、导弹、泽连斯基、爱国者
 
@@ -2248,7 +2248,7 @@ quangcaohoavan09@gmail.com;
 
 12月24日，俄罗斯宣布禁止146名欧洲人入境，以回应欧盟（EU）对俄实施的第22轮制裁。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/nga-9957jpg-6309.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部发言人玛丽亚·扎哈罗娃7月6日在莫斯科一场活动上发表讲话。图：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fnga-9957jpg-6309.jpg&q=75"></div><p align="center"><em>俄罗斯外交部发言人玛丽亚·扎哈罗娃7月6日在莫斯科一场活动上发表讲话。图：新华社</em></p>
 
 据俄罗斯塔斯社报道，俄罗斯外交部发言人玛丽亚·扎哈罗娃表示，禁止入境名单已扩大，涵盖欧盟机构、欧盟成员国以及其他一些支持布鲁塞尔对俄制裁政策的欧洲国家的代表。
 
@@ -2272,7 +2272,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，美国总统特朗普12月24日在接受美国全国广播公司电话采访时表示，美国将评估是否对古巴采取军事行动，并将在未来几周内作出决定。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/sggp-donald-trump-fglqjpg-8065.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fsggp-donald-trump-fglqjpg-8065.jpg&q=75"></div><p align="center"><em>美国总统特朗普</em></p>
 
 据报道，当被问及美国军事介入古巴的可能性时，特朗普总统说，“我们目前还不清楚，但在接下来的几周内我们会弄清楚的”。
 
@@ -2296,7 +2296,7 @@ quangcaohoavan09@gmail.com;
 
 *2026-12-25 08:38*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/qt1-7098.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年3月29日，以色列袭击黎巴嫩首都贝鲁特南部哈雷特赫赖克地区后，建筑物冒出浓烟。图：新华社/越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fqt1-7098.jpg&q=75"></div><p align="center"><em>2026年3月29日，以色列袭击黎巴嫩首都贝鲁特南部哈雷特赫赖克地区后，建筑物冒出浓烟。图：新华社/越通社</em></p>
 
 据越通社报道，岁序更替，2026年即将落下帷幕，2027年的新篇章即将开启。值此辞旧迎新之际，越通社盘点并推出2026年十大国际新闻。
 
@@ -2304,33 +2304,33 @@ quangcaohoavan09@gmail.com;
 
 自2月28日起，美国和以色列对伊朗发动军事袭击，导致伊朗最高精神领袖阿里·哈梅内伊及多名伊朗高级领导人身亡，加之地区国家之间相互开展军事报复行动；美国对委内瑞拉进行军事干预并于1月3日抓捕总统尼古拉斯·马杜罗。这些事件加剧了中东和拉美地区的地缘政治紧张局势。上述事态进一步加剧全球动荡，扰乱石油运输，特别是经由霍尔木兹海峡的石油运输，推高能源价格，威胁全球能源安全，同时造成供应链中断，给世界贸易和经济增长带来巨大压力。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN3fVlGQIsW_Iz732DqGNEND/vnanet_qt2.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月10日，俄罗斯、乌克兰和美国在阿联酋首都阿布扎比举行三方谈判。图：新华社/越通社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN3fVlGQIsW_Iz732DqGNEND%2Fvnanet_qt2.jpg.avif&q=75"></div><p align="center"><em>2026年11月10日，俄罗斯、乌克兰和美国在阿联酋首都阿布扎比举行三方谈判。图：新华社/越通社发</em></p>
 
 在俄乌双方继续加大实地军事行动力度的背景下，各方加强外交努力，寻求解决俄乌冲突的办法。在美俄乌三方于瑞士日内瓦以及阿联酋阿布扎比举行的各场会谈，以及美中俄三方在于中国深圳举行的2026年APEC领导人会议周期间召开的领导人会晤之后，俄罗斯和乌克兰在大规模交换战俘以及围绕圣诞节和2027年新年分三个阶段实施停火等方面取得了一些进展。然而，双方在核心问题上的分歧仍未缩小，和平前景依然面临诸多障碍。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN1O4H1SIoMMiho9_8l9LYz3/vnanet_qt3.jpg.avif?w=800&ssl=1&quality=70"></div><p align="center"><em>韩国位于首都首尔以南60公里处的平泽货运港全景。图：韩联社/越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN1O4H1SIoMMiho9_8l9LYz3%2Fvnanet_qt3.jpg.avif&q=60"></div><p align="center"><em>韩国位于首都首尔以南60公里处的平泽货运港全景。图：韩联社/越通社</em></p>
 
 得益于人工智能（AI）投资浪潮为增长创造新动力，国际货币基金组织（IMF）认为全球经济增长3.1%，而经济合作与发展组织（OECD）预测增长3.2%。尽管如此，全球经济增长仍较2025年的3.5%放缓，原因是中东地缘政治动荡引发能源“冲击”，美国新税收政策扰乱贸易活动。黄金价格升至每盎司5595美元（1月29日）；通胀预计为4.7%，迫使各国央行长期维持高利率水平。增长分化明显，优势属于能源出口国和AI供应链领先国家，而燃料进口国承受更大压力。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN1hSQzFlEH8SyVcHMiu1dez/vnanet_qt4.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月3日，美国伊利诺伊州芝加哥中期选举中的选民正在投票。图：美国联合通讯社/越通社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN1hSQzFlEH8SyVcHMiu1dez%2Fvnanet_qt4.jpg.avif&q=75"></div><p align="center"><em>2026年11月3日，美国伊利诺伊州芝加哥中期选举中的选民正在投票。图：美国联合通讯社/越通社发</em></p>
 
 11月3日的中期选举使美国政坛出现转折，民主党夺得众议院和参议院控制权，终结共和党的多数地位，改变国会权力格局，影响法案、预算的通过以及现任政府的立法优先事项。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN21N2XTn7rUu-3AG6hHENWh/vnanet_qt5.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>澳大利亚遭遇大规模网络攻击浪潮。图中：伍尔沃斯集团正应对网络攻击造成的后果，该攻击导致1400万客户记录泄露。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN21N2XTn7rUu-3AG6hHENWh%2Fvnanet_qt5.jpg.avif&q=75"></div><p align="center"><em>澳大利亚遭遇大规模网络攻击浪潮。图中：伍尔沃斯集团正应对网络攻击造成的后果，该攻击导致1400万客户记录泄露。图：越通社</em></p>
 
 人工智能（AI）的爆发推动各国战略竞争，同时加剧对安全、网络安全的担忧以及AI失控的风险。针对美国机场、欧洲和澳大利亚超市系统以及科技集团等关键基础设施的一系列事件和网络攻击，提出治理挑战。在11月巴黎和平论坛上，法国提出AI安全国际合作倡议，旨在建立共同治理原则和机制，确保AI安全、负责任发展。在美国举行的G20峰会也警告AI带来的经济风险，并呼吁制定国际规则以有效管控AI。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN1FDNAOvUht7zPySKnRoQLP/vnanet_qt6.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月11日，西班牙巴塞罗那民众参加游行，要求改善生活条件和住房可及性。图：新华社/越通社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN1FDNAOvUht7zPySKnRoQLP%2Fvnanet_qt6.jpg.avif&q=75"></div><p align="center"><em>2026年11月11日，西班牙巴塞罗那民众参加游行，要求改善生活条件和住房可及性。图：新华社/越通社发</em></p>
 
 欧洲经历了充满挑战的一年，经济增长停滞不前，生活成本和能源价格居高不下，加剧了社会动荡，并在多个国家引发抗议和罢工浪潮；俄乌冲突带来的成本增加了安全和国防压力，与此同时，极右翼势力不断扩大影响力，影响政治格局，并进一步加剧了地区分裂。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN0NMWsfkeyXOGvevKhmLKjR/vnanet_anh-bia.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年1月3日，阿根廷圣克鲁斯省冰川国家公园内的佩里托莫雷诺冰川全景。图：新华社/越通社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN0NMWsfkeyXOGvevKhmLKjR%2Fvnanet_anh-bia.jpg.avif&q=75"></div><p align="center"><em>2026年1月3日，阿根廷圣克鲁斯省冰川国家公园内的佩里托莫雷诺冰川全景。图：新华社/越通社发</em></p>
 
 气候变化形势日趋复杂，全球气温较工业化前水平首次超过升高2摄氏度的门槛。厄尔尼诺现象增强，加剧了热浪、干旱、森林火灾、山洪暴发、山体滑坡等极端天气事件，造成严重损失。其中，委内瑞拉6月发生的地震造成6500多人死亡、近1.7万人受伤；尼泊尔8月发生的冰雪崩塌并引发山洪，造成4568人死亡（截至12月24日）。《联合国气候变化框架公约》第三十一次缔约方大会（COP31）期间，各方在气候资金、化石燃料和减排路线图等问题上存在分歧，表明全球应对气候变化合作仍面临诸多障碍。
 
 八、 “阿耳忒弥斯二号”任务标志着人类探索月球取得新进展
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN25CtZtAreuB8kibARm7cVH/vnanet_qt8.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>阿尔忒弥斯二号乘组于2026年4月6日从猎户座飞船上拍摄的“地落”照片。图：共同社/越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN25CtZtAreuB8kibARm7cVH%2Fvnanet_qt8.jpg.avif&q=75"></div><p align="center"><em>阿尔忒弥斯二号乘组于2026年4月6日从猎户座飞船上拍摄的“地落”照片。图：共同社/越通社</em></p>
 
 美国国家航空航天局（NASA）的“阿耳忒弥斯二号”任务于4月将4名宇航员送往月球轨道飞行，标志着半个多世纪以来，人类首次执行飞往月球方向、飞越地球低轨道范围的载人飞行任务。这是对“猎户座”飞船及发射系统的一次重要测试，同时也为人类重返月球、实现长期驻留以及拓展深空探索活动奠定了基础。
 
@@ -2340,7 +2340,7 @@ quangcaohoavan09@gmail.com;
 
 十、2026年世界杯以空前规模创下历史性里程碑
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN0goG9hOeLJpnUMOE-0C5kV/vnanet_qt10.jpg.avif?w=800&ssl=1&quality=50"></div><p align="center"><em>西班牙队夺得2026年世界杯冠军的时刻，距该队2010年首次登上世界之巅已过去16年。图：新华社/越通社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN0goG9hOeLJpnUMOE-0C5kV%2Fvnanet_qt10.jpg.avif&q=35"></div><p align="center"><em>西班牙队夺得2026年世界杯冠军的时刻，距该队2010年首次登上世界之巅已过去16年。图：新华社/越通社发</em></p>
 
 2026年世界杯决赛阶段比赛于6月11日至7月19日在美国、加拿大和墨西哥的16座城市举行，标志着世界足球史上的一个重大转折点：参赛球队首次从32支增加至48支，比赛场次也从64场增至104场。西班牙队第二次夺得冠军。传奇球星莱昂内尔·梅西于8月底宣布退出国家队，时年39岁，因此这可能是他的最后一届世界杯。
 
@@ -2354,7 +2354,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网援引综合外媒报道，当地时间12月24日，巴基斯坦西北部一村庄发生爆炸，造成至少10人死亡、多人受伤。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_28/thu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fthu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
 
 標籤：枪击、爆炸袭击、巴基斯坦、开伯尔-普什图省。、葬礼
 
@@ -2366,7 +2366,7 @@ quangcaohoavan09@gmail.com;
 
 据中新社报道，新加坡警方12月24日凌晨发布消息称，一名40岁的印度籍巴士司机23日晚在多条高速公路上危险驾驶，并连续撞击其他车辆。警方在多次警告无效后开枪制止，该司机随后因伤势过重死亡。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_24/screenshot-2026-08-27-142833-9605-876-4166.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2Fscreenshot-2026-08-27-142833-9605-876-4166.png&q=75"></div>
 
 新加坡警方在一份声明中表示，警方于23日18时50分左右接到求助电话，随后展开追踪，并疏导周边交通。初步调查显示，该男子有精神疾病史，事发时有精神状态异常的迹象。
 
@@ -2388,7 +2388,7 @@ quangcaohoavan09@gmail.com;
 
 *2026-12-24 14:10*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9630-2004-3537.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平于2026年12月15日在美国迈阿密出席美国总统唐纳德·特朗普主持的晚宴。图片：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9630-2004-3537.jpg&q=75"></div><p align="center"><em>中国国家主席习近平于2026年12月15日在美国迈阿密出席美国总统唐纳德·特朗普主持的晚宴。图片：新华社</em></p>
 
 据新华社报道，中国商务部12月24日对外发布，在中美两国元首迈阿密会晤重要共识的战略引领下，双方经贸团队经磋商达成共识，同意延长双方元首2025年10月釜山会晤所确认的《中美吉隆坡经贸磋商联合安排》相关安排，由2027年1月10日延长至2027年7月10日。双方将根据各自国内程序，适时公布落实延期的相关公告。
 
@@ -2404,7 +2404,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报导，新绛县应急管理局24日通报称，当地时间12月23日22时10分左右，中国山西省新绛经济技术开发区德鑫化工有限公司发生爆炸，目前至少造成2人死亡，5名工人失联、1名工人轻伤。现场救援、医疗救治正在进行，事故原因正在进一步调查中。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_28/thu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fthu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
 
 標籤：山西新绛、化工厂爆炸
 
@@ -2606,115 +2606,147 @@ quangcaohoavan09@gmail.com;
 
 
 ---
-### 胡志明市人委会主席黎国峰期望西贡坊成为模范坊
+### 越南巴刹—中国坝洒红河界河公路大桥合龙
 
-*2026-12-25 15:06｜意玲*
+*2026-12-28 17:04*
 
-胡志明市人委会主席黎国峰希望西贡坊努力建设成为本市模范坊，打造绿色、清洁、美观、友善、文明、安全的环境，发挥引领和示范作用，带动其他地方共同进步。
+据越通社报导，12月28日，越南巴刹—中国坝洒红河界河公路大桥合龙仪式在越南老街省巴刹乡隆重举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9678-7876.jpeg&q=75"></div><p align="center"><em>西贡坊党委执委会第十二次（扩大）会议。越勇摄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2Fpotal-lao-cai-hop-long-cay-cau-thu-tu-noi-viet-nam-trung-quoc-9250246-2425.png&q=75"></div><p align="center"><em>越南巴刹—中国坝洒红河界河公路大桥合龙仪式。图自越通社</em></p>
 
-12月25日上午，胡志明市西贡坊党委执委会召开第十二次（扩大）会议，总结2026年党建、政府建设和民运工作，并部署2027年工作方向和任务。
+该大桥项目由越南和中国政府于2023年12月12日签署相关协定和议定书，上述协定和议定书自2024年4月29日起生效。两国于2025年3月31日正式启动该工程建设。
 
-党中央委员、胡志明市委副书记、市人委会主席黎国峰出席会议并发表指导讲话。
+越南巴刹—中国坝洒红河界河公路大桥全长330米，宽35.3米，采用矮塔斜拉桥设计。其中，跨越红河的主桥由三跨组成，跨径布置为60米+110米+60米；越中双方各负责建设165米桥梁。越南一侧引桥接线道路长232.5米，按规划与BV20道路相连接。
 
-会上，黎国峰主席肯定，西贡坊在落实党中央“十四大”和胡志明市党部代表大会决议的首年，为本市整体发展作出了积极贡献。
+这座大桥合龙具有特殊重要意义，标志着自红河两岸相向施工的两段桥体正式贯通，连为一体。这一重要的技术里程碑充分彰显了双方施工单位的辛勤付出、组织施工水平以及密切协作精神。从这一里程碑开始，该工程正式转入剩余施工、质量检测与验收阶段，确保满足各项技术要求及未来通车运营条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9679-2121.jpeg&q=75"></div><p align="center"><em>Ctri</em></p>
+越南巴刹—中国坝洒红河界河公路大桥合龙仪式是具有重要意义的里程碑，体现了双方在推动基础设施互联互通、深化合作与发展边贸经济方面的坚定决心；标志着连接越南老街省与中国云南省的交通工程建设过程迈出新步伐，有助于拓展经贸发展空间，加强越中两国的友好合作关系。
 
-党中央委员、胡志明市委副书记、市人委会主席黎国峰在会上发表指导讲话。越勇摄
+该工程与口岸基础设施系统和交通路线投入使用后，将进一步提升货物流通能力，缩短运输时间，降低物流成本，为两国企业扩大进出口活动、发展商贸服务业及吸引投资创造便利条件。特别是，该工程对于加强公路、铁路交通基础设施与国际口岸系统的互联互通具有重要意义，有助于提升老街省在国际贸易往来中的地位，有力推动边境地区的经济社会发展。
 
-黎国峰主席高度评价坊党委在党建、健全组织架构及推动经济社会发展方面的主动作为。该坊全面完成30项经济社会指标，财政收入超出预算，并基本完成全民健康检查工作。
-
-黎国峰主席指出，西贡坊辖区内汇集多个重要机关、国际组织、领事馆及大量游客，在维护治安秩序方面表现突出，是本市的亮点。
-
-谈及2027年工作方向，黎国峰主席建议西贡坊党委紧扣本市年度主题，着力提升管理和行政能力，推动创新及数字化转型。该坊应认真研究《都市发展法》及胡志明市人民议会各项决议，充分发挥体制优势。
-
-市人委会主席黎国峰建议该坊力争完成并超额完成2027年财政收入指标，为本市实现财政收入超过100万亿元的目标作出贡献。同时，该坊应大胆建议市级下放权限，将其有能力承担的基础设施管理和城市运行等工作交由坊级负责。
-
-黎国峰主席希望西贡坊努力建设成为本市绿色、清洁、美观、友善、文明、安全环境的模范坊，发挥引领和示范作用，带动市内其他地方共同发展。
-
-在党建工作方面，黎国峰主席提醒该坊革新决议学习和研究方式，在决议颁布后立即主动制定行动计划，明确进度、执行人员和具体成果。
-
-关于干部工作，黎国峰主席表示，胡志明市委将根据各地实际特点分配编制，不搞“一刀切”。
-
-黎国峰主席建议西贡坊党委于2027年1月内主动制定科学、合理的人员安排方案，注重数字化转型和辅助工具的应用，提高干部队伍的工作效率。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9680-8420.jpeg&q=75"></div>
-
-西贡坊党委书记裴春强在会上发言。越勇摄
-
-西贡坊党委书记裴春强表示，将认真落实指导意见，并建议市级安排人员时，除考虑人口规模和自然面积外，还应考量经济规模、政治安全保障要求，以及中心区域多层次、多层级城市发展的特点。
-
-標籤：胡志明市、西贡坊、黎国峰、裴春强、市人委会、西贡坊党委、党建工作、经济社会、财政收入、城市管理
+標籤：越南巴刹、中国坝洒、红河界河公路大桥、越中
 
 
 ---
-### 2026年越南外交：巩固越南作为地区和国际舞台上积极、负责任的战略伙伴地位
+### 公布22名2026年“胡志明市模范年轻公民”名单
 
-*2026-12-25 12:20*
+*2026-12-28 16:40｜更新：2026-12-28 16:43｜锦雪*
 
-据越通社报道，巴西—越南友好协会（ABRAVIET）秘书长佩德罗·奥利维拉（Pedro de Olivieria）评价称，2026年越南外交活动亮点纷呈，进一步巩固了其作为地区和国际舞台上具有战略意义、积极且负责任伙伴的地位。
+12月28日，共青年胡志明市市委公布了2026年22名“胡志明市模范年轻公民”名单。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_25%2Fpotal-tu-thuong-cang-sai-gon-den-sieu-cang-can-gio-8841086-2-4336.jpg&q=75"></div><p align="center"><em>党中央总书记、国家主席苏林与美国总统唐纳德·特朗普签署关于完成《互惠、公平与平衡贸易协定》谈判的联合声明。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Flanh-dao-tphcm-chup-hinh-cung-cac-cong-dan-tre-tieu-bieu-tphcm-nam-2025-chuong-trinh-vinh-danh-cong-dan-tre-tieu-bieu-tphcm-duoc-to-chuc-vao-ngay-1-1-hang-nam-8020.jpg&q=75"></div><p align="center"><em>胡志明市领导与2025年“胡志明市模范年轻公民”合影留念。“胡志明市模范年轻公民”表彰活动于每年1月1日举行。示意图：越勇</em></p>
 
-ABRAVIET秘书长德奥利维拉在接受越通社驻南美记者采访时强调，越南的外交成就体现在日益主动、突出地参与多边论坛，同时推动和深化重要的双边伙伴关系。这些成果表明越南的国际作用和影响力持续提升，契合越南独立、自主、国际关系多样化多边化的对外路线。
+根据公布的名单，获表彰的22名模范年轻公民涵盖科学研究、创新、学习、国防安全、文化、体育及医疗卫生等多个领域。表彰大会预计将于2027年1月1日举行。上述杰出代表是由评委会从全市78个单位推荐的167份正式申报材料中层层遴选、严格评议产生。
 
-ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人注目的亮点之一。越南经济在今年前9个月保持良好增长势头，国际贸易和吸引外资持续取得显著进展。特别是进出口总额首次突破1万亿美元大关，标志着越南融入国际经济进程迈上新台阶。他还高度评价越南在保持宏观经济稳定、控制通货膨胀和推进基础设施建设投资方面所作的努力。
+此外，评委会还从符合条件的申报卷宗中评选出5名2026年“胡志明市模范青年”。
 
-此外，ABRAVIET秘书长德奥利维拉指出，2026年9月富时罗素（FTSE Russell）上调越南股市评级是一个积极信号，有助于增强越南资本市场对国际机构投资者的吸引力。在评价越南发展前景时，他表示，越南未来雄心勃勃的增长目标体现了其力争到2045年成为高收入发达国家的决心。
+“胡志明市模范年轻公民”称号自2006年起由共青团胡志明市市委组织开展评选，是旨在表彰生活积极向上、怀揣远大理想抱负，并为社会公益与城市发展作出切实贡献的杰出青年榜样的崇高荣誉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_25%2Fpotal-tu-thuong-cang-sai-gon-den-sieu-cang-can-gio-8841086-1-2813.jpg&q=75"></div>
-
-胡志明市胡志明市新港-吉莱港。图自越通社
-
-谈及越南对东盟的贡献，ABRAVIET秘书长德奥利维拉强调，在第49届东盟峰会上，越南通过提出获得各成员国广泛支持的战略方向和倡议展现了积极作用，并推动通过了大量合作文件。这位巴西专家认为，《东盟数字经济框架协议》（DEFA）的签署有望为数字经济发展、扩大贸易以及加强各成员经济体间的互联互通注入新动力。越南还积极推动落实升级版《东盟货物贸易协定》（ATIGA），致力于简化手续，进一步便利区域内贸易。
-
-在东盟框架之外，ABRAVIET秘书长德奥利维拉评价称，越南于2026年担任《全面与进步跨太平洋伙伴关系协定》（CPTPP）轮值主席国，继续彰显了越南在推动亚太地区贸易治理和经济合作方面的作用。他还提及越南出席第20届法语国家组织峰会，借此持续推动科技与可持续发展领域的国际合作。ABRAVIET秘书长德奥利维拉认为，上述贡献表明，越南不仅是东盟的积极成员，而且在推动区域联动、扩大经济合作以及增强发展中国家在多边论坛上的话语权方面发挥着日益重要的作用。
-
-標籤：越南、《东盟数字经济框架协议》（DEFA）、巴西—越南友好协会（ABRAVIET）、佩德罗·奥利维拉（Pedro de Olivieria）、富时罗素（FTSE Russell）、巴西、《东盟货物贸易协定》（ATIGA）、《全面与进步跨太平洋伙伴关系协定》（CPTPP）、第20届法语国家组织峰会、第49届东盟峰会
+標籤：胡志明市、共青团胡志明市市委、“胡志明市模范年轻公民”称号、杰出青年榜样、科学研究、革新创新、勤奋学习、国防安全、文化、体育
 
 
 ---
-### 党中央总书记、国家主席苏林：彻底解决长期积压问题，主动防范新的浪费现象
+### 林同省发生剧烈爆炸致1死2伤
 
-*2026-12-24 18:50*
+*2026-12-28 16:25｜段坚*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2Fpotal-hoi-nghi-toan-quoc-tong-ket-cong-tac-phong-chong-tham-nhung-lang-phi-tieu-cuc-nam-2026-9243266-6734.jpg&q=75"></div><p align="center"><em>党中央总书记、国家主席苏林在会议上发表讲话。图自越通社</em></p>
+12月28日下午，林同省职能力量正在加紧调查发生在该省绥德乡的爆炸事故原因。
 
-据越通社报道，12月24日上午，中央反腐败、反浪费、反消极指导委员会在河内召开全国会议，总结2026年反腐败、反浪费、反消极工作，部署2027年任务。党中央总书记、国家主席、中央指导委员会主任苏林主持会议。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fanh-hien-truong-xay-ra-vu-viec-2613.jpg&q=75"></div><p align="center"><em>事发现场画面。图：通讯员</em></p>
 
-2026年，反腐败、反浪费、反消极工作取得了一些突出成果：参谋制定并颁布了多项主张、观点、任务以及突破性、战略性措施，推动反腐败、反浪费、反消极工作进入新阶段，既坚决、坚持不懈地开展反腐败、反浪费、反消极斗争，又保持稳定，实现快速、可持续发展，为促进经济社会发展，保障国防安全，增强干部、党员和人民群众的信心作出贡献。
+据初步消息，同日上午9时左右，绥德乡布姆布兰-亚卢村一间民宅突发剧烈爆炸，导致从事挖掘机驾驶员的33岁男子H.V.Đ.（籍贯北宁市，暂住林同省广新乡1村）当场死亡。
 
-加强反浪费工作，特别是指导彻底处理长期积压的工程、项目以及机构调整后多余的房屋和土地设施，以盘活资源、服务经济社会发展，同时查明并追究相关集体和个人的责任。
+斯次爆炸还导致42岁房主Y.L以及43岁男子T.Đ.T.（寓居广新乡1村）受伤。目前，两名伤者已被紧急送往医院救治。
 
-党中央总书记、国家主席苏林强调，初步取得的这些成果值得肯定，但绝不能因此产生麻痹思想或满足情绪；必须继续采取更加坚决有力的措施，因为腐败、浪费和消极现象仍然发生在多个领域，特别是在土地管理、建设投资、银行、能源等资源高度集中的领域以及国家重点工程项目中。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F1-no-lam-dong-7996-9453.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN0tfQtndtNKWqglliTIUTEKqlW92VtYEmeB9gQiEwlXuLL0Y7HnlGoRL-GT5hDAphyYEMwJjeRmsV5UjZovN7u2pXLiTrGD2q0UXvzgSuuXKVEG39C8XKYFLzl0lOKg8CyON_ifvPdVe5Y8xfm6qPbC%2Fvnanet_potal-hoi-nghi-toan-quoc-tong-ket-cong-tac-phong-chong-tham-nhung-lang-phi-tieu-cuc-nam-2026-9243270.jpg.avif&q=75"></div><p align="center"><em>会议现场。图自越通社</em></p>
+﻿职能机关封锁爆炸事故现场。图：通讯员
 
-关于2027年的方向和任务，党中央总书记、国家主席要求建设廉洁、坚强的党组织，打造廉洁奉公、有担当、有能力、敢于为共同利益承担责任的干部队伍。党支部必须成为党员畅所欲言、相互提醒、帮助彼此改正缺点的地方。评价一个党组织，不能只看发现了多少案件和问题，还要看是谁发现的，党委和主要负责人如何处理；鼓励和保护主动发现问题、如实报告的人员，同时严肃处理隐瞒、包庇违规行为的人员。
+在事故现场，剧烈的爆炸冲击波将庭院内大量物品震飞，其中包括一辆摩托车。
 
-党中央总书记、国家主席苏林要求，从源头主动预防腐败、浪费和消极现象，以权力监督制约为核心。中央内政部牵头提出相关机制，防止在法律制定过程中出现利益集团行为以及在法律实施过程中谋取私利的行为；建设和管理国家反腐败、反浪费、反消极现象数据库。
+事发后，当地政府第一时间组团前往慰问，并初步向遇难者家属发放300万元抚恤慰问金和向每名伤者发放200万元慰问金。
 
-党中央总书记、国家主席苏林要求厉行节约，彻底解决长期积压问题，主动防范新的浪费现象。政府党委指导彻底处理长期积压的项目以及机构调整后多余的房屋和土地设施。这项工作必须在2027年内完成。符合条件的项目要加快进度，尽早投入使用；无法继续实施的项目则依法终止。绝不能使违规行为合法化。
+目前，有关方面正在对该起事件作进一步调查。
 
-党中央总书记、国家主席苏林提醒，要以严肃、人道、依法的方式处理腐败、浪费和消极现象案件及事件，最大限度追回资产，防止违规行为再次发生。有关职能部门要主动发现重点领域和新兴领域中的违规行为；集中力量彻底解决社会舆论关注的严重、复杂案件及事件；确保不发生冤假错案、不遗漏犯罪分子，并坚决惩治腐败行为。
-
-国会、各级人民议会、祖国阵线、政治社会组织和新闻媒体继续发挥监督作用；保障人民获取信息的权利，使人民能够直接监督和评估工作成效。
-
-標籤：苏林、中央反腐败、反浪费、反消极指导委员会、2026年总结、2027年任务、越南共产党中央总书记、国家主席、西贡解放日报
+標籤：林同省、绥德乡、爆炸事故、遇难者家属、抚恤慰问金、伤者、慰问金
 
 
 ---
-### 越南政府总理黎明兴将赴中国出席湄公河—澜沧江合作第五次领导人会议
+### 胡志明市环市三路主线17公里路段正式通车
 
-*2026-12-24 08:03*
+*2026-12-28 11:58｜坚强、黄朝*
 
-应中华人民共和国国务院总理李强的邀请，越南社会主义共和国政府总理黎明兴将于2026年12月27日至28日率领越南高级代表团赴中国出席湄公河—澜沧江合作第五次领导人会议。
+12月28日上午，胡志明市人委会与胡志明市交通工程投建项目管委会（简称交通工程管委会）为环市三路胡志明市段项目的胡志明市环市三路主线17公里路段（从胡志明市—隆城—油曳高速公路交汇处到新万交汇处路段）举行通车仪式。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_28/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-toan-quoc-tong-ket-cong-tac-to-chuc-xay-dung-dang-nam-2026-9249995-1-5166.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林出席会议并发表指导讲话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075304-5015.jpg&q=75"></div><p align="center"><em>12月28日上午，代表们为环市三路17公里路段通车举行剪彩仪式。图片：黄朝</em></p>
 
-標籤：黎明兴、李强、越南总理、中国、领导人会议、第五次会议、高级代表团、越南政府、中国国务院、越中关系
+出席仪式的有：党中央委员、胡志明市委副书记、胡志明市人委会主席黎国锋；党中央委员、胡志明市人民议会主席武文明；胡志明市委副书记阮生日新、邓明通；市委常委、胡志明市人委会副主席黄原营；市委常委、胡志明市委宣教处主任裴青仁，以及胡志明市和同奈市各厅、部门领导代表。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075305-799.jpg&q=75"></div>
+
+胡志明市人委会主席黎国锋与胡志明市委副书记邓明通出席通车仪式。图片：黄朝
+
+在通车仪式上，胡志明市人委会副主席黄原营表示，环市三路主线17公里路段正式通车，将有助于实现从仁泽桥至胡志明市—隆城—油曳高速公路，连接美福—新万干道的交通顺畅衔接，对胡志明市东面门户地区具有重要意义。
+
+该路段投入运营后，将有助于分担现有超负荷道路的交通流量，形成连接胡志明市与隆城国际机场及东北面工业区的快速便捷交通走廊；同时扩大城市发展空间，加强区域互联互通，为胡志明市未来几年继续保持地区生产总值（GRDP）10%以上的增长速度注入新动力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075306-2694.jpg&q=75"></div>
+
+环市三路主线17公里路段建成通车，有助于缓解区域交通压力。图片：黄朝
+
+胡志明市环市三路项目全长约76公里，途经胡志明市、同奈市和西宁省，其中胡志明市路段长58公里。
+
+除美福—新万公路路段及仁泽桥是独立项目投资建设外，由各地方负责实施的其余76公里以上路段，总投资额近75.4万亿元。整个项目预计于2027年竣工。
+
+经过3年多施工，此次正式通车的胡志明市环市三路主线长约17公里，采用高架道路设计，设有4车道，通行时速为80公里。该路段途经隆长坊、隆福坊、隆平坊及东和坊，起点连接仁泽桥，终点连接美福—新万公路。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075307-387.jpg&q=75"></div>
+
+从高空俯瞰环市三路全线。图片：黄雄
+
+根据胡志明市建设厅批准的交通组织方案，自12月28日12时起，上述路段正式投入第一阶段运营，仅允许16座以下客车及1.5吨以下货车通行。
+
+除主线道路外，隆长交汇处还设有6条匝道，连接环市三高架公路与胡志明市—隆城—油曳高速公路及仁泽桥引道。目前，该工程已投入使用。
+
+交汇处全面建成后，车辆可从环市三路经仁泽桥，再沿25B号、25C号省道前往同奈隆城机场。车辆也可转入胡志明市—隆城—油曳高速公路，前往市中心或同奈市，并连接51号国道及边和—头顿高速公路。
+
+在另一端，新万交汇处也正在加快施工进度，以便与高架道路路段同步建成。
+
+在第一阶段，环市三路主线将从现有位于1号国道的新万立交桥上方通过，形成三层立体交汇枢纽。部分匝道桥也将陆续兴建，以连接下方道路系统，方便车辆转换行驶方向。
+
+標籤：仁泽桥、胡志明市东部门户地区、胡志明市人委会主席黎国锋、胡志明市委副书记阮生日新、胡志明市人民议会主席武文明、城市发展、隆城国际机场、环市三路、环市三路主线17公里路段、胡志明市—隆城—油曳高速公路
+
+
+---
+### SAWACO领导：以民众满意度作为数字化转型的衡量标准
+
+*2026-12-28 11:24｜红桃—花荔—艳媚*
+
+12月28日，《西贡解放报》与西贡供水总公司（SAWACO）联合举办“供水行业数字化转型：触达便民服务，开启数字未来”座谈会。此次活动彰显了双方携手将科技带入每一户居民、共同建设智能、安全及可持续供水系统的承诺。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_28%2F2aobormal3emu91epwswchjg7oeuvqyst1z0b14y-1-8955jpg-8765.jpg&q=75"></div><p align="center"><em>各位代表在《西贡解放报》大楼出席“供水行业数字化转型：触达便民服务，开启数字未来”座谈会。图：黄雄</em></p>
+
+在座谈会开幕致辞中，《西贡解放报》副总编辑范文长表示，此次座谈会对于具体落实SAWACO 2025—2030年任期党部大会决议，以及“2025—2030年提升客户服务质量”计划具有切实意义。
+
+这也是一个连接管理机构、企业、科技专家和新闻媒体的平台，旨在将数字化目标转化为贴近日常生活的便利服务。
+
+SAWACO副总经理阮文登认为，在胡志明市大力推进智慧城市、数字政府和数字经济建设的背景下，数字化转型已成为必然要求。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbcgmbliv%2F2026_12_28%2F2aoborma9hnvhwymc6npfkuosnnpqzweqdn1vw2q-5449.jpg.webp&q=75"></div><p align="center"><em>SAWACO副总经理阮文登在“供水行业数字化转型：触达便民服务，开启数字未来”座谈会上发言。图：黄雄</em></p>
+
+﻿SAWACO副总经理阮文登在“供水行业数字化转型：触达便民服务，开启数字未来”座谈会上发言。图：黄雄
+
+阮文登副总经理表示，对SAWACO而言，数字化转型不仅限于技术投资或流程数字化，更是管理思维、运营方式和服务文化的一场变革。秉持“以人为本、以科技为动力”的方针，该单位确定以民众为中心，以客户满意度作为各项工作的最高衡量标准。
+
+SAWACO不仅推进内部流程数字化，还对服务处理时限作出具体承诺。例如，力争在2小时内解决水表故障，让居民尽早恢复正常生活。
+
+该单位还定期检查并优化繁琐手续。特别是，将各项服务整合到客户服务应用程式后，民众无需前往分支机构，即可轻松办理登记、提交申请并在线查询办理进度，从而节省时间和费用，提高办事透明度。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbcgmbliv%2F2026_12_28%2F2aoborma6iggzbtzbuusm2761xftyqsrsdtlura8-368.jpg.webp&q=75"></div><p align="center"><em>《西贡解放报》副总编辑范文长和副总编辑范氏云英向出席座谈会的嘉宾赠花致谢。图：黄雄</em></p>
+
+﻿《西贡解放报》副总编辑范文长和副总编辑范氏云英向出席座谈会的嘉宾赠花致谢。图：黄雄
+
+標籤：SAWACO、西贡供水总公司、数字化转型、民众满意度、西贡解放报、供水行业数字化转型：触达便民服务、开启数字未来、范文长、阮文邓、范氏云英
 
 
 ---
@@ -2724,7 +2756,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 据工资与社保局称，目前全国有350万人领取退休金，人均每月的退休金为746万元。2026年，退休金、社保津贴和社会退休津贴均上调8%。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_28/chuyen-doi-so-trong-chi-tra-luong-huu-tro-cap-bhxh-kinh-nghiem-tu-bhxh-co-so-chi-lang-20260811143723-5160-4788jpg-7877.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>指引领取者通过个人账户领取退休金和津贴。图：越南社保机构</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_28%2Fchuyen-doi-so-trong-chi-tra-luong-huu-tro-cap-bhxh-kinh-nghiem-tu-bhxh-co-so-chi-lang-20260811143723-5160-4788jpg-7877.jpg&q=75"></div><p align="center"><em>指引领取者通过个人账户领取退休金和津贴。图：越南社保机构</em></p>
 
 目前，超过退休年龄的人群中，有42.57%享有社会民生政策。截至2026年底，社保参保人数达2300万人，占适龄劳动人口的48.1%，完成既定指标。
 
@@ -2746,7 +2778,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 *2026-12-27 20:50*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-hai-phong-cuu-nan-thanh-cong-10-thuyen-vien-gap-nan-o-khu-vuc-bien-bach-long-vi-9248768-390.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>白龙尾边防哨所派出人员和船只接应，将渔船及10名船员安全拖带进岛。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-hai-phong-cuu-nan-thanh-cong-10-thuyen-vien-gap-nan-o-khu-vuc-bien-bach-long-vi-9248768-390.jpg&q=75"></div><p align="center"><em>白龙尾边防哨所派出人员和船只接应，将渔船及10名船员安全拖带进岛。图自越通社</em></p>
 
 据越通社报道，据海防市边防部队指挥部消息，白龙尾边防哨所近日同有关职能部门配合，在白龙尾岛海域及时营救了一艘遇险渔船上的10名船员。
 
@@ -2772,7 +2804,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 气象部门预测，明天（12月28日），南部地区大范围天气晴朗，最高气温普遍为31至34摄氏度。然而，受增强冷空气向南深入扩散影响，晚间及明日清晨气温仍将维持在较低水平。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/du-bao-thoi-tiet-6747.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fdu-bao-thoi-tiet-6747.jpeg&q=75"></div>
 
 胡志明市市民清晨穿上外套。图：黄朝
 
@@ -2784,7 +2816,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 国家气象水文预报中心预测，下周初北部地区大范围寒冷天气仍将持续。在河内，清晨最低气温普遍为11至13摄氏度，中午最高气温为18至19摄氏度。下周，北部多日天气晴朗、干燥。从12月30日前后起，北部地区气温将有所回升，但升温趋势较为缓慢。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/du-bao-thoi-tiet-1-1430.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fdu-bao-thoi-tiet-1-1430.jpg&q=75"></div>
 
 12月27日上午，河内天空出现奇特的云带。图：阮清春
 
@@ -2802,7 +2834,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 越南税务局212月5日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026号决议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-9247432-1-9541.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>乘客在机场办理手续。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-9247432-1-9541.jpg&q=75"></div><p align="center"><em>乘客在机场办理手续。图自越通社</em></p>
 
 据越通社报道，越南税务局25日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026号决议。
 
@@ -2832,7 +2864,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 *2026-12-27 18:15*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-4685.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>乘客办理登机手续。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-4685.jpg&q=75"></div><p align="center"><em>乘客办理登机手续。图自越通社</em></p>
 
 据越通社报道，据越南外交部消息，2026年12月25日，越南政府颁布了关于在执行税收管理法过程中实施特殊政策的第51号决议，旨在解决包括海外定居越南人在内的纳税人在未履行纳税义务导致的暂缓出境及税号办理手续方面面临的困难和障碍。
 
@@ -2845,37 +2877,3 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 越南外交部海外越南人国家委员会将继续与财政部税务局及相关部门密切配合，及时更新信息，协助侨胞解决新出现的困难和障碍。
 
 標籤：越南政府第51号决议、税收管理特殊政策、越南外交部、海外越南人国家委员会、海外越南人税收义务、暂缓出境问题、税号办理手续、侨胞回国探亲、春节返乡、越南驻外代表机构
-
-
----
-### 2027年“志愿春节”活动：携手为人民送上新春温暖
-
-*2026-12-27 17:15｜意玲*
-
-2027年“志愿春节”活动计划动员至少12万名志愿者，在胡志明市168个坊、乡及特区开展多项春节关怀活动，重点照顾生活困难民众，为家家户户送上新春温暖。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9770-5451.jpeg&q=75"></div><p align="center"><em>Xa_hoi</em></p>
-
-胡志明市青年2027年“志愿春节”活动出征仪式于12月27日上午举行。图片：意玲
-
-12月27日上午，胡志明市共青团市委、市青年联合会及市学生会在苡安坊广场举行2027年“志愿春节”活动出征仪式，逾3000名团员、会员及青少年参加。出席仪式的有市委常务处委员、市越南祖国阵线委员会常务副主席张氏碧幸。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9771-7317.jpeg&q=75"></div>
-
-张氏碧幸同志在出征仪式上向青年赠送礼物。图片：意玲
-
-张氏碧幸副主席在仪式上致辞时，表扬各级团组织、市青联会及学生会18年来坚持举办并不断发展“志愿春节”活动。张氏碧幸副主席强调，这是本市青年每逢春节期间的一项特色活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9772-323.jpeg&q=75"></div>
-
-出席仪式的代表与“志愿春节”活动志愿者一同捞起粽子和方粽，赠送给贫困者。图片：意玲
-
-活动计划向生活困难的中小学生、大学生及青年工人赠送至少2万份礼物，每份价值50万元；关怀至少15所学生宿舍、95个文化住宿区及工人出租屋；为至少6000人提供健康检查、健康咨询及免费施药；向至少4000名儿童病患及贫困患者赠送礼物；赠送至少2万个粽子和方粽，并动员民众捐献至少2000单位血液。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9773-4710.jpeg&q=75"></div>
-
-2027年“志愿春节”活动将开展多项丁未年春节关怀项目，特别关注贫困者。图片：意玲
-
-此外，活动还将在盛安乡及昆岛特区开展多项环境保护、数字化转型及生计扶持项目。
-
-標籤：志愿春节、胡志明市、苡安坊、昆岛特区、盛安乡、共青团、市青联会、学生会、志愿者、春节慰问

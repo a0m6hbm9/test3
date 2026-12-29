@@ -606,7 +606,7 @@
 
 *2026-12-26｜馮紹夫*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261226173906_92.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261226173906_92.jpg&q=75"></div>
 
 【本報訊】為疏運滯留南竿往臺北旅客，馬祖航空站今(26)天申請一架次軍機疏運，預定13:10屏東機場起飛。13:30南竿機場現場唱名，請有搭乘意願之民眾，前往南竿機場。 【記者馮紹夫報導】受天候及海象不佳影響，馬祖南、北竿機場25日共有7班航班取消，新臺馬輪也因海象不佳停航，造成約100至150名旅客滯留。為協助旅客返台，連江縣交通旅遊局及馬祖航空站向國防部申請軍機支援疏運，軍機今天下午抵達南竿後，載運34名民眾及36名軍人前往台灣，協助紓解滯留旅客。
 
@@ -618,9 +618,9 @@
 
 *2026-12-25*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261225094532_29.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261225094532_29.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261225094533_15.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261225094533_15.jpeg&q=75"></div>
 
 【本報訊】連江縣第九屆縣長王忠銘今（25）日上午舉行就職典禮，在國家發展委員會主任委員葉俊顯擔任監交人見證下，正式宣誓就職，展開第二任期。王忠銘致詞感謝鄉親再次託付重任，並以「世代接力、幸福永續」為施政核心，強調未來四年將持續推動交通、產業、公共建設及社會福利，為年輕世代創造返鄉發展機會，打造更宜居、具國際視野的馬祖。 王忠銘表示，從基層一路走來，47年公職生涯見證馬祖從戰地政務走向民主自治，也參與家鄉各階段建設。過去四年，縣府團隊持續突破離島發展限制，推動公托零排隊、離島特考、開通馬祖高雄航線，以及住宅政策、國際藝術島、國際慢城等計畫，逐步改善生活環境並拓展地方發展空間，感謝議會、各鄉公所及縣府團隊共同努力。 談及未來施政方向，王忠銘指出，過去馬祖人常因求學、就業及家庭因素離開家鄉，未來希望透過產業發展創造在地就業機會，完善居住、教育及托育環境，讓年輕人不僅能走向世界，也有機會選擇返鄉發展、成家立業，讓長者獲得妥善照顧。 他強調，交通建設要打開島嶼發展可能，產業政策要創造就業機會，公共建設與社會福利則要照顧不同世代需求，每項政策都應放眼未來十年、二十年，為下一代奠定更好的發展基礎。 在地方發展方面，王忠銘表示，馬祖擁有獨特的歷史文化與自然環境，未來將持續透過國際藝術島、國際慢城等計畫，提升地方能見度，朝文化島嶼及永續家園方向發展。此外，隨著第七期離島綜合建設即將展開，未來四年也是重要建設階段，縣府將積極整合資源、提升行政效率，加速重大建設推動。 王忠銘最後表示，選舉已經結束，未來將與議會、鄉公所、民意代表及社會各界攜手合作，凝聚地方共識，持續解決長期發展問題，為年輕世代創造更多機會。他期許四年後能為馬祖留下更完善的建設與永續發展基礎，讓下一代在前人的努力上走得更遠，實現「世代接力、幸福永續」的施政願景。
 
@@ -632,9 +632,9 @@
 
 *2026-12-25｜馮紹夫*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261225120334_71.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261225120334_71.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261225131003_25.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261225131003_25.jpg&q=75"></div>
 
 【記者馮紹夫報導】連江縣議會今（25）日上午舉行第9屆縣議員宣誓就職暨正、副議長選舉，9位議員當選人完成宣誓後，隨即進行正、副議長投票選舉，林明揚獲得全體議員支持，以9票當選議長，副議長由陳貽斌當選，正式組成新一屆議會領導團隊。
 
@@ -708,6 +708,16 @@
 
 
 ---
+### 天候因素關場　新臺馬輪延至10:30南竿福澳港開航
+
+*2026-12-24*
+
+【本報訊】因天候影響致南北竿機場目前班機取消，今(24)日新臺馬輪延至10:30南竿福澳港開航。
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+
+---
 ### 介壽附幼報佳音　縣長王忠銘縣府迎接傳祝福
 
 *2026-12-24*
@@ -732,21 +742,11 @@
 
 
 ---
-### 天候因素關場　新臺馬輪延至10:30南竿福澳港開航
-
-*2026-12-24*
-
-【本報訊】因天候影響致南北竿機場目前班機取消，今(24)日新臺馬輪延至10:30南竿福澳港開航。
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-
----
 ### 感謝泰山企業三年攜手推廣馬祖酒品 王忠銘致贈奔馬琉璃紀念合作情誼
 
 *2026-12-23*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261223123442_21.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261223123442_21.jpg&q=75"></div>
 
 【本報訊】馬祖酒廠與泰山企業三年經銷合作即將告一段落，為感謝泰山企業過去三年來協助推廣馬祖酒品、拓展台灣市場的努力，縣長王忠銘利用赴台機會特別前往泰山企業拜會董事長劉偉龍，雙方回顧合作歷程，王忠銘致贈以「偉業龍騰．忠誼永銘」為題的奔馬琉璃，象徵對這段合作情誼的珍惜與感謝。
 
@@ -774,7 +774,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261222133511_11.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261222133511_11.png&q=75"></div>
 
 【本報訊】國家發展委員會主委葉俊顯今（22）日率國土區域離島發展處處長黃文彥等人前往馬祖酒廠南竿二廠新建工程現場視察，了解工程規劃及未來營運方向，並就智慧化生產、製程自動化及觀光工廠等面向提出建議，期盼結合科技應用與產業轉型，提升馬祖高粱酒產業競爭力。
 
@@ -794,7 +794,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261221132015_71.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261221132015_71.jpg&q=75"></div>
 
 【本報訊】為維護民眾飲食安全，連江縣衛生局持續辦理市售食品例行抽驗及專案稽查，於115年11月份針對市售蔬果、加工食品、肉品及各類食品等辦理抽樣檢驗，檢驗項目包含農藥殘留、黃麴毒素及塑化劑等，共計抽驗27件，檢驗結果全數符合相關食品安全衛生標準，合格率達100%。 連江縣衛生局表示，食品安全需要政府、業者及民眾共同維護，除了持續辦理市售食品抽驗及食品業者稽查，也呼籲業者落實食品良好衛生規範，做好食材來源管理、環境清潔及食品保存；民眾則應建立正確的食品選購與保存觀念。 衛生局將持續推動食品安全監測與源頭管理，守護縣民及來馬旅遊遊客的飲食安全，也祝福大家在年節期間都能吃得安心、健康過好年。
 
@@ -830,9 +830,9 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261220215545_86.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220215545_86.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261220215545_58.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220215545_58.jpg&q=75"></div>
 
 【本報訊】今（20日）晚，北竿衛禮堂教會舉辦一年一度的聖誕節鋼琴成果發表會！現場充滿溫馨與歡樂，孩子們與家長齊聚一堂，共同分享這份美好的聖誕喜悅。 每位上台演出的孩子都展現出極佳的狀態，從容自信地演奏，將平日練習的成果完美呈現。 看見孩子們在舞台上閃閃發光，不僅展現了努力與堅持，也讓大家感受到音樂帶來的美好與感動。 讓美妙的琴聲，為今年的聖誕節留下最動人的回憶！
 
@@ -870,7 +870,7 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219104527_89.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219104527_89.JPG&q=75"></div>
 
 【本報訊】即將告別25年從政歲月，連江縣議長張永江今（19）日上午再以實際行動回饋家鄉，捐贈新台幣100萬元，作為白馬尊王廟修繕經費，表達對地方信仰及鄉親的關懷。張永江表示，感謝東引鄉親多年來的厚愛與支持，這份情誼始終銘記在心。
 
@@ -886,7 +886,7 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219102745_80.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219102745_80.JPG&q=75"></div>
 
 【本報訊】連江縣長兼縣選舉委員會主任委員王忠銘今（19）日偕同議長張永江到東引鄉，逐一致送當選證書，向新當選的縣議員林德建、鄉民代表劉昌宏、張雪華、陳子驎，以及中柳村長陳昌龍表達祝賀，肯定大家獲得選民支持與信任，順利當選。鄉民代表王維德、王禮翼，以及樂華村長陳志忠因不在島上，由家人代表接受當選證書。鄉長當選人馮印樂的當選證書，預定於21日在縣政府另行致送。
 
@@ -900,9 +900,9 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219170559_12.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219170559_12.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219170618_27.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219170618_27.jpg&q=75"></div>
 
 【本報訊】連江縣政府教育處今(19)日在中正國中小舉辦「115學年度科技教育創意實作—生活科技組競賽」，共有來自介壽、中正、東引及中山4校共6隊、18名國中學生參加競賽，以「災後安全巡檢與緊急救援挑戰」為主題，打造遙控運輸裝置，考驗設計、實作與團隊合作能力。比賽結果第一名由東引國中林芷琦、鄭琇芸、林靖雅奪得。
 

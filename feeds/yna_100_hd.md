@@ -1,3 +1,15 @@
+### 韩片《可能的爱》斩获美国佐治亚影评人协会奖
+
+*2026-12-29 09:30｜刘羽安*
+
+韩联社洛杉矶12月28日电 据美国佐治亚影评人协会当地时间28日在官网公布的2026年度评选结果，韩国电影《可能的爱》荣获佐治亚影评人协会奖最佳国际影片奖项。
+
+该片主演全度妍入围最佳女主角奖，但最终不敌恐怖片《痴迷》的印达·纳瓦雷特，与奖项失之交臂。
+
+本月初，《可能的爱》荣膺纽约影评人协会奖双冠王和洛杉矶影评人协会奖三冠王，此后又接连获得美国多家影评人协会奖项，受到业内持续关注。值得一提的是，该片还入围美国评论家选择奖电影类最佳影片、最佳外语片和最佳女主角奖（全度妍），颁奖典礼将于明年1月3日在美国加利福尼亚州圣莫尼卡的‌巴克汉格举行。（完）
+
+
+---
 ### 股市开盘：KOSPI▲42.09
 
 *2026-12-29 09:01｜中文新闻组*
@@ -42,7 +54,7 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 2026年12月21日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/28/MYH20261228021600038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩外交部：确认在古巴20余名韩公民安全</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F28%2FMYH20261228021600038_P1.jpg&q=75"></div><p align="center"><em>韩外交部：确认在古巴20余名韩公民安全</em></p>
 
 2026年12月29日韩国主要报纸头条新闻
 
@@ -58,7 +70,7 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 外交部长任雄淳在前一天获悉美国空袭古巴后第一时间主持召开会议研讨对策，并启动海外公民保护工作组。当晚8时起，外交部上调赴古巴旅行警告级别至第三级（建议撤离）。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229000500881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229000500881_01_i_P4.jpg&q=75"></div>
 
 12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
 
@@ -325,24 +337,6 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 XTNS由9人组成，其中8名成员曾作为练习生团队SMTR25，在去年举行的“SMTOWN LIVE 2025”演唱会上登台献唱。XTNS寓意着怀揣炽热的能量与坚定的决心（eXtreme），保持珍视梦想、友谊、好奇心与冒险精神的少年之心（TeeNage），并以同心同德的精神（Spirit）凝聚在一起。
 
 继NCT WISH之后，这将是SM娱乐时隔近三年再推新男团。XTNS当天开通TikTok官方账号，发布了成员们齐声喊出口号并展现组合特色的视频。（完）
-
-
----
-### 韩国26所高校学生通过决议谴责弹劾最高院院长
-
-*2026-12-28 10:53｜尹洪京*
-
-韩联社首尔12月28日电 截至28日，韩国已有26所高校通过学生大会表决通过谴责国会弹劾大法院（最高法院）院长曹喜大的决议。
-
-据消息，继高丽大学世宗校区、东亚大学、韩东大学和韩国圣书大学27日通过决议后，国立韩国交通大学也于当天零时45分许通过决议。至此，通过相关决议的高校增至26所。另一方面，随着各高校学期结束和假期的到来，部分高校因未能达到学生大会应到人数而导致会议流产。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122700250001300_P4.jpg&q=75"></div>
-
-12月26日晚，在首尔中区的东国大学校园，学生们举行学生大会，就反对弹劾曹喜大的决议进行表决。 韩联社
-
-全国范围内，40多所高校及校区当天计划召开学生大会，讨论对国会弹劾大法院院长一事的立场，具体包括世宗大学、三育大学、汉城大学、光云大学、祥明大学、庆北大学、全北大学、韩国科学技术院（KAIST）等。
-
-本月23日，多所高校学生会组成的“维护民主宪政秩序全国高校学生会共同行动”在首尔新村举行大规模集会，并游行前往国会，谴责国会弹劾大法院院长。27日，来自各地的中学生也在国会前举行集会，之后经由最大在野党国民力量党部大楼游行至执政党共同民主党党部大楼，敦促驳回弹劾。（完）
 
 
 ---
@@ -744,7 +738,7 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 饮食方面，以“K-Tasting”为主题的丰富多彩的体验互动将在大田和釜山等地举行，积极吸引外国人游客；体验方面，将举行爬山、跑步和桑拿等展现韩国人日常生活的体验活动。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122312440001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122312440001300_P4.jpg&q=75"></div>
 
 12月23日，在首尔明洞，“2027韩国购物季”活动开幕式举行。图为韩国文化体育观光部长官姜由祯（左三）和韩国访韩年委员会委员长、新罗酒店社长李富真（右三）等人士合影留念。 韩联社
 
@@ -756,7 +750,7 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 韩联社首尔12月23日电 韩国食品公司三养食品23日表示，当天在中国浙江省嘉兴市经济技术开发区举行嘉兴工厂竣工仪式。这是三养食品首座海外工厂。工厂将于明年1月正式投产，生产的产品将全部供应中国市场。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223002400881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223002400881_01_i_P4.jpg&q=75"></div>
 
 三养食品嘉兴工厂竣工仪式 三养食品供图（图片严禁转载复制）
 
@@ -771,6 +765,24 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 *2026-12-23 15:32｜中文新闻组*
 
 KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
+
+
+---
+### 韩国26所高校学生通过决议谴责弹劾最高院院长
+
+*2026-12-28 10:53｜尹洪京*
+
+韩联社首尔12月28日电 截至28日，韩国已有26所高校通过学生大会表决通过谴责国会弹劾大法院（最高法院）院长曹喜大的决议。
+
+据消息，继高丽大学世宗校区、东亚大学、韩东大学和韩国圣书大学27日通过决议后，国立韩国交通大学也于当天零时45分许通过决议。至此，通过相关决议的高校增至26所。另一方面，随着各高校学期结束和假期的到来，部分高校因未能达到学生大会应到人数而导致会议流产。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122700250001300_P4.jpg&q=75"></div>
+
+12月26日晚，在首尔中区的东国大学校园，学生们举行学生大会，就反对弹劾曹喜大的决议进行表决。 韩联社
+
+全国范围内，40多所高校及校区当天计划召开学生大会，讨论对国会弹劾大法院院长一事的立场，具体包括世宗大学、三育大学、汉城大学、光云大学、祥明大学、庆北大学、全北大学、韩国科学技术院（KAIST）等。
+
+本月23日，多所高校学生会组成的“维护民主宪政秩序全国高校学生会共同行动”在首尔新村举行大规模集会，并游行前往国会，谴责国会弹劾大法院院长。27日，来自各地的中学生也在国会前举行集会，之后经由最大在野党国民力量党部大楼游行至执政党共同民主党党部大楼，敦促驳回弹劾。（完）
 
 
 ---
@@ -802,11 +814,11 @@ KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
 2026年12月18日韩国主要报纸头条新闻
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122902570088100_P2.jpg&q=75"></div><p align="center"><em>总理出席客机惨案悼念活动</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261228%2Fck_339_20261228165346_P2.jpg&q=75"></div><p align="center"><em>海军四艘新型巡逻艇下水</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122815030088100_P2.jpg&q=75"></div><p align="center"><em>国会就最高院长弹劾事态与青年对话</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122811560088100_P2.jpg&q=75"></div><p align="center"><em>牛奶盒明年起须分类处理</em></p>
 
 2026年12月28日韩国主要报纸头条新闻
 
@@ -858,19 +870,19 @@ KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
 韩联社首尔12月27日电 继韩国大学生举行集会游行后，来自各地的初中和高中生27日在首尔汝矣岛的国会前举行集会，并游行至朝野两大党总部大楼，谴责国会弹劾大法院（最高法院）院长曹喜大。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706610001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122706610001300_P4.jpg&q=75"></div>
 
 12月27日，在首尔汝矣岛的韩国国会前，来自各地的初中生和高中生举行集会，反对国会弹劾大法院院长曹喜大。 韩联社
 
 “12·27青少年校服行进”活动参加者于当天下午2时35分许从首尔地铁国会议事堂站出发，随后途经最大在野党国民力量党总部大楼，游行至执政党共同民主党总部大楼。据主办方估算，以当天下午2时为准，约2100余名学生参加集会，为预先报备人员（1000人）的两倍以上。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706630001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122706630001300_P4.jpg&q=75"></div>
 
 在游行途中，身穿校服的学生们一边挥舞国旗和标牌，一边高喊“立即驳回报复性的弹劾”“由青少年守护课本上的三权分立原则”等口号，并于3时50分许解散。
 
 另外，学生们在游行前发表联合声明称，我们身穿的校服不仅是学生身份的象征，更是作为将在这一国家的宪政秩序下生活下去的下一代国民的庄严证明。我们在学校学过“三权分立”原则，司法部门的独立是宪法第103条明确规定的最后防线。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000600881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000600881_03_i_P4.jpg&q=75"></div>
 
 截至当天，以高丽大学为起点，中央大学、釜山大学、延世大学、西江大学、首尔大学、梨花女子大学、庆熙大学和檀国大学等全国22所高校陆续举行学生大会，表决通过关于谴责国会弹劾大法院院长的决议。本月23日，多所高校学生会组成的“维护民主宪政秩序全国高校学生会共同行动”在首尔新村举行大规模集会，并游行前往国会。（完）
 
@@ -882,7 +894,7 @@ KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
 韩联社首尔12月27日电 在圣诞节假期和岁末年初，韩国人出境游需求明显集中在中国、日本等短途航线。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122308650001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122308650001300_P4.jpg&q=75"></div>
 
 12月23日，在仁川国际机场第一航站楼出境大厅，等待接受安检的游客排起长龙。 韩联社
 
@@ -890,7 +902,7 @@ KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
 另据“‌黄气球”旅行社发布的统计显示，日本跟团游产品预订量以30.6%的占比位居第一。对大中华地区‌的跟团游需求也扩大，中国大陆‌旅游产品‌预订量同比增加21.8%；台湾‌旅游产品‌预订量同比增加38%。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122308600001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122308600001300_P4.jpg&q=75"></div>
 
 业界预测，随着明年初燃油附加费下调、中国将免签政策延长至2028年底，韩国人出境游有望进一步呈现多元化趋势。一名业界人士表示，中国延长免签政策及旅游基础设施改善等将成为利好因素，韩国人对华旅游目的地正从上海、张家界等既有热门旅游地扩展至青岛、威海、烟台、大连等北部城市。（完）
 
@@ -906,11 +918,11 @@ KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
 另外，400多名初中生和高中生当天下午将在国会前集会，反对弹劾最高法院院长。全国其余各大高校也将举行学生大会，讨论就弹劾最高院长一事的立场。具体包括高丽大学世宗校区、韩国科学技术院、庆熙大学国际校区、国民大学、明知大学、顺天乡大学、大邱加图立大学等。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122700190001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122700190001300_P4.jpg&q=75"></div>
 
 12月26日晚，在首尔中区的东国大学，学生们举行学生大会就反对弹劾曹喜大的决议进行表决。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122700090001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122700090001300_P4.jpg&q=75"></div>
 
 12月26日晚，在首尔中区的东国大学，学生们举行学生大会就反对弹劾曹喜大的决议进行举手表决。 韩联社
 
@@ -1026,7 +1038,7 @@ KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
 疑似泄露的信息包括姓名、出生日期、护照号码前三位、部分海关申报记录、随行家属人数以及是否为机组或船舶乘务人员等。关税厅正在调查具体泄露规模及事发经过。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/25/PYH2026112506720001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F25%2FPYH2026112506720001300_P4.jpg&q=75"></div>
 
 12月25日，在仁川机场本部海关作业场，海外直购包裹等货物堆积如山。 韩联社
 

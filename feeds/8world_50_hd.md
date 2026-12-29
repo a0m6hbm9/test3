@@ -1,42 +1,106 @@
+### 美国民主党：掌控国会后将限制特朗普动武权力
+
+*2026-12-29 08:14｜8world*
+
+摘要：美国对古巴发动空袭后，民主党人誓言下星期掌控国会后限制特朗普动武权力。
+
+参议院民主党领袖舒默称，国会“八人小组”事先未获征询，政府也未能证明古巴构成迫在眉睫威胁。
+
+民主党人计划传召官员听证、推动停止未经授权军事行动，并拒绝为相关军事行动拨款。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F30%2Fistock-2214555278.jpg%3Fitok%3D1WGXUsno&q=75"></div><p align="center"><em>美国国会大厦。（图：iStock）</em></p>
+
+美国对古巴发动空袭，引发民主党人强烈谴责。民主党人誓言，将在下星期掌控国会后采取行动，限制总统特朗普动用武力的权力。
+
+特朗普表示，他在发动空袭前已通知国会。不过，参议院民主党领袖舒默表示，由两党国会领袖及情报委员会领导人组成的“八人小组”事先并未获征询意见。
+
+此外，舒默说，他和小组其他成员后来听取了有关空袭行动的简报。在长达一小时的电话会议中，特朗普政府官员无法提出证据，证明古巴对美国利益构成迫在眉睫的威胁，也没有解释事先没有征询国会意见的原因。
+
+民主党人表示，他们将传召特朗普政府官员出席公开听证会、推动表决停止未经授权的军事行动，并拒绝为古巴军事行动、伊朗战争，以及对委内瑞拉近海船只发动的袭击提供资金。
+
+即将出任参议院预算委员会主席的凯恩（Tim Kaine）表明，除非总统寻求国会授权，否则国会不会为这些战争拨款。
+
+凯恩今年4月曾提出一项旨在阻止美国对古巴采取军事行动的决议，但遭参议院共和党人阻挠。
+
+標籤：美国、United States、美国民主党、Democratic Party、美国对古巴动武、US Strikes On Cuba
+
+
+---
+### 古巴总统：不会放弃自卫主权权利
+
+*2026-12-29 08:09｜8world*
+
+摘要：古巴总统迪亚斯卡内尔谴责美国对古巴发动军事打击，并为古巴同美国断交辩护。
+
+他说古巴不会攻击美国或其他国家，但不会放弃自卫权，武装部队已做好战斗准备。
+
+迪亚斯卡内尔呼吁国际社会谴责美国军事行动，并称只要主权受尊重，古巴仍愿平等对话。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2Fafp_e3ju9g2.jpg%3Fitok%3D-EbiTD8s&q=75"></div><p align="center"><em>古巴总统迪亚斯卡内尔。（图：法新社）</em></p>
+
+古巴总统迪亚斯卡内尔谴责美国对古巴发动军事打击，并指责美国政府企图消灭古巴人民，并抹去古巴革命的一切痕迹。
+
+迪亚斯卡内尔通过古巴国家电视台发表讲话，为古巴同美国断绝外交关系的决定辩护。他说，古巴无法容忍同一个对古巴发动猛烈攻击、施加经济压力，并无理作出侵略威胁的国家维持外交关系。
+
+他强调，古巴绝不会攻击美国或任何其他国家，但也绝不会放弃自卫的主权权利。古巴一直保持克制，避免让美国有借口升级军事行动，但古巴武装部队已做好战斗准备。
+
+迪亚斯卡内尔也警告，美国政府正试图把美国人民拖入另一场毫无正当理由的战争，导致许多人丧命。他呼吁国际社会谴责美国的军事行动。
+
+尽管两国已断交，迪亚斯卡内尔表示，只要古巴的主权受到尊重，古巴政府仍愿意在平等的基础上，同美国展开建设性对话。
+
+迪亚斯卡内尔过后也出席在美国驻古巴大使馆附近举行的抗议集会，否认古巴在遭到攻击后寻求同美国展开对话，也驳斥美国官员指古巴对美国构成直接威胁的说法。
+
+標籤：Cuba、古巴、Miguel Diaz-Canel、迪亚斯卡内尔、美国对古巴动武、US Strikes On Cuba
+
+
+---
 ### 回顾2026年：从战争到权力更迭 一览全球十大要闻
 
 *2026-12-27 10:40｜潘晓君*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_2026_top_10_intl_news.gif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_2026_top_10_intl_news.gif%3Fitok%3DzqIE_rv5&q=75"></div>
 
 《8视界新闻网》梳理2026年十大国际新闻，回顾这一年影响世界局势的重要事件。（图：路透社、法新社、CNA）
 
 2026年，世界在冲突、选举与权力更迭中前行。战争牵动能源与人身安全，关税重塑全球贸易关系，美国国会控制权易手，多场重大选举和领导人会晤也改变国际政治走向。与此同时，天灾和区域危机持续冲击民生。恰逢年末，《8视界新闻网》梳理2026年十大国际新闻，回顾这一年影响世界局势的重要事件。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_maduro_apprehended.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_maduro_apprehended.jpg%3Fitok%3DWTJpbxB5&q=75"></div>
 
 美国今年1月抓捕委内瑞拉总统马杜罗和妻子，并将两人押往美国。（图：路透社）
 
 美国今年1月抓捕委内瑞拉总统马杜罗和妻子，并将两人押往美国，对马杜罗夫妇提出毒品与恐怖主义相关指控。美国总统特朗普过后宣布，美国同委内瑞拉达成协议，取得当地超过650亿桶已探明石油储量的多数控制权。 事件引起国际关注，这场行动所引发的讨论不仅限于马杜罗个人命运，更涉及国家主权、国际法以及军事干预合法性等问题，使事件成为今年国际政治受关注的议题之一。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/03/2024-09-02t174203z_3_lynxmpek810jb_rtroptp_4_venezuela-election-government-march.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普：委内瑞拉总统马杜罗和妻子已被抓捕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F03%2F2024-09-02t174203z_3_lynxmpek810jb_rtroptp_4_venezuela-election-government-march.jpg%3Fitok%3DmfTRTRyZ&q=75"></div><p align="center"><em>特朗普：委内瑞拉总统马杜罗和妻子已被抓捕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/03/2026-01-03t070604z_184923052_rc2jtia150uh_rtrmadp_3_usa-venezuela-explosions.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国突袭委内瑞拉 多国发出强烈谴责或关注</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F03%2F2026-01-03t070604z_184923052_rc2jtia150uh_rtrmadp_3_usa-venezuela-explosions.jpg%3Fitok%3DCBrt8R_q&q=75"></div><p align="center"><em>美国突袭委内瑞拉 多国发出强烈谴责或关注</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/03/000_89hg2wu_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国对马杜罗夫妇提出毒品与恐怖主义相关指控</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F03%2F000_89hg2wu_0.jpg%3Fitok%3D34FuJEar&q=75"></div><p align="center"><em>美国对马杜罗夫妇提出毒品与恐怖主义相关指控</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/us.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普称美委达成石油协议 美将控制650亿桶石油储量</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F29%2Fus.jpg%3Fitok%3DFOt6oI7T&q=75"></div><p align="center"><em>特朗普称美委达成石油协议 美将控制650亿桶石油储量</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_trump_tariffs.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_trump_tariffs.jpg%3Fitok%3DFKcqtPlj&q=75"></div>
 
 美国政府对多个国家加征关税。（图：路透社）
 
 美国最高法院2月裁定总统特朗普大规模加征关税的做法违法。不过，特朗普政府随后援引其他法律继续加征关税，并在11月以制造业产能过剩、损害美国商业利益为由，提议对中国、欧盟、新加坡、印度尼西亚、马来西亚、越南、日本等14个经济体加征关税。公开听证会将在明年1月25日举行。 美国关税政策促使各个经济体重新审视同美国的经贸关系，并调整各自的贸易策略，全球贸易格局正逐渐改变。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/27/000_88nv99e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美最高法院裁定 特朗普全球关税违法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F27%2F000_88nv99e.jpg%3Fitok%3DfXO04x6q&q=75"></div><p align="center"><em>美最高法院裁定 特朗普全球关税违法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/21/1771671021-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>最高法院裁定关税违宪 特朗普签署行政令向所有进口商品征收10%关税</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F21%2F1771671021-image.jpg%3Fitok%3DUWJ4f-jD&q=75"></div><p align="center"><em>最高法院裁定关税违宪 特朗普签署行政令向所有进口商品征收10%关税</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/21/supreme_court.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>法院裁定特朗普关税违法 分析：对全球经济或无直接缓解作用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F21%2Fsupreme_court.png%3Fitok%3DOaLln2xZ&q=75"></div><p align="center"><em>法院裁定特朗普关税违法 分析：对全球经济或无直接缓解作用</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/20/istock-2211925478.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国拟对新加坡等14个贸易伙伴加征关税 中国大陆税率或最高</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F20%2Fistock-2211925478.jpg%3Fitok%3Dbt9PbUN3&q=75"></div><p align="center"><em>美国拟对新加坡等14个贸易伙伴加征关税 中国大陆税率或最高</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_iran_war.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_iran_war.jpg%3Fitok%3DgB5wiBeJ&q=75"></div>
 
 美国和以色列对伊朗发动大规模军事打击，伊朗最高领袖哈梅内伊也在战事中身亡。（图：法新社、路透社）
 
@@ -46,15 +110,15 @@
 
 霍尔木兹海峡和红海两条国际能源运输要道受威胁，加剧全球能源供应的不确定性，导致国际油价波动。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/28/2026-02-28_15h15_11.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列宣布对伊朗发动导弹攻击 美国官员：以美协调打击行动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F28%2F2026-02-28_15h15_11.png%3Fitok%3D1oSVCpFe&q=75"></div><p align="center"><em>以色列宣布对伊朗发动导弹攻击 美国官员：以美协调打击行动</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/06/17/2025-06-17_22h44_19.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>哈梅内伊遇袭身亡 美以被指意图促伊朗政权“内爆”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F17%2F2025-06-17_22h44_19.png%3Fitok%3DO4Smi2Gc&q=75"></div><p align="center"><em>哈梅内伊遇袭身亡 美以被指意图促伊朗政权“内爆”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/31/000_a2ag49g.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡塞武装参战推高中东风险 国际油价应声上涨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F31%2F000_a2ag49g.jpg%3Fitok%3Df0fNbhRr&q=75"></div><p align="center"><em>胡塞武装参战推高中东风险 国际油价应声上涨</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/26/2026-07-26_15h41_54.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡塞武装袭击沙特红海石油设施 中东冲突进一步扩大</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F26%2F2026-07-26_15h41_54.png%3Fitok%3DImhwPIfK&q=75"></div><p align="center"><em>胡塞武装袭击沙特红海石油设施 中东冲突进一步扩大</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_spain_world_cup.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_spain_world_cup.jpg%3Fitok%3DkyOjp4fT&q=75"></div>
 
 西班牙以1比0击败上届冠军阿根廷，时隔16年再度捧起大力神杯。（图：法新社）
 
@@ -64,15 +128,15 @@
 
 西班牙队在整届赛事仅失一球，成为世界杯史上失球最少的夺冠球队。法国队长姆巴佩则以十个进球，力压攻入八球的阿根廷球王梅西，穿走金靴。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/000_b6t99lb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>烟火与歌声点亮阿兹特克体育场 世界杯正式揭幕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2F000_b6t99lb.jpg%3Fitok%3DQXOsmM6u&q=75"></div><p align="center"><em>烟火与歌声点亮阿兹特克体育场 世界杯正式揭幕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/20/063_2286809846.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>加时绝杀阿根廷 西班牙时隔16年重夺世界杯冠军</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F20%2F063_2286809846.jpg%3Fitok%3DfxJYbr7q&q=75"></div><p align="center"><em>加时绝杀阿根廷 西班牙时隔16年重夺世界杯冠军</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/20/2026-07-20t000626z_1032470865_rc2ahmag26wi_rtrmadp_3_soccer-worldcup-esp-arg.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>梅西颁奖礼落泪 阿根廷零射门创尴尬纪录</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F20%2F2026-07-20t000626z_1032470865_rc2ahmag26wi_rtrmadp_3_soccer-worldcup-esp-arg.jpg%3Fitok%3D4UBT0nIA&q=75"></div><p align="center"><em>梅西颁奖礼落泪 阿根廷零射门创尴尬纪录</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/23/dream_team_hero_image_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>世界杯最佳阵容出炉 佛得角门将成最大惊喜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F23%2Fdream_team_hero_image_0.jpg%3Fitok%3DW0Sop5hc&q=75"></div><p align="center"><em>世界杯最佳阵容出炉 佛得角门将成最大惊喜</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_nepal_flood.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_nepal_flood.jpg%3Fitok%3Dyj0FW8Qw&q=75"></div>
 
 尼泊尔和中国西藏边界8月26日发生特大泥石流，造成严重人员伤亡。（图：路透社）
 
@@ -80,15 +144,15 @@
 
 研究人员指出，气温上升不仅导致冰川持续变薄，也促使喜马拉雅山区岩体深处的冰和永久冻土融化，增加山坡失稳风险。全球气候变化的影响日益加剧，凸显各国迫切需要采取行动，加快落实《巴黎协定》下的减排承诺，同时加强应对气候变化的能力。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/26/mingpao_tibet_flood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>尼泊尔洪灾酿22死 逾380人失联多数为外国人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F26%2Fmingpao_tibet_flood.jpg%3Fitok%3DmaK2PzXb&q=75"></div><p align="center"><em>尼泊尔洪灾酿22死 逾380人失联多数为外国人</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/27/000_c6la4bu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>尼泊尔洪灾九名新加坡人失踪 警方：身份仍在确认</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F27%2F000_c6la4bu.jpg%3Fitok%3D7U8dhmZj&q=75"></div><p align="center"><em>尼泊尔洪灾九名新加坡人失踪 警方：身份仍在确认</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/30/nepal-death-toll-.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不只是冰川融化 科学家指山体“解冻”加剧崩塌风险</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F30%2Fnepal-death-toll-.jpg%3Fitok%3DnEPMN7Zl&q=75"></div><p align="center"><em>不只是冰川融化 科学家指山体“解冻”加剧崩塌风险</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_153311.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>尼泊尔洪灾再有541名失踪者宣告死亡 灾难死亡人数增至4568人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_153311.png%3Fitok%3Du_rpUvF1&q=75"></div><p align="center"><em>尼泊尔洪灾再有541名失踪者宣告死亡 灾难死亡人数增至4568人</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_indo_haze.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_indo_haze.jpg%3Fitok%3DQiPuh8nl&q=75"></div>
 
 印度尼西亚经历11年来最严重的林火季，跨境烟霾影响广泛，导致新马多地的空气质量陷入不健康水平。（图：路透社）
 
@@ -96,57 +160,57 @@
 
 亚细安成员国应对跨境污染的合作机制再次受到考验。新加坡和印尼为此宣布成立联合工作小组，加强对涉事企业的调查。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/26/indonesia.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>印尼林火引发跨境烟霾 新马加强防范应对</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F26%2Findonesia.jpg%3Fitok%3DE0ijTdcy&q=75"></div><p align="center"><em>印尼林火引发跨境烟霾 新马加强防范应对</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/21/wmremove-transformed.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>烟霾仍严重相关病例增 柔州学府再停课五天</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F21%2Fwmremove-transformed.jpg%3Fitok%3DFRG7tZC2&q=75"></div><p align="center"><em>烟霾仍严重相关病例增 柔州学府再停课五天</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/31/screenshot_2026-08-31_173245.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚细安气候监测机构对区域南部发出最高级别警报</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F31%2Fscreenshot_2026-08-31_173245.png%3Fitok%3DNkIpbKrq&q=75"></div><p align="center"><em>亚细安气候监测机构对区域南部发出最高级别警报</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/15/20261115_prabowo_subianto.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>印尼林火烟霾波及新马 普拉博沃向两国道歉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F15%2F20261115_prabowo_subianto.jpg%3Fitok%3DvRWACIn5&q=75"></div><p align="center"><em>印尼林火烟霾波及新马 普拉博沃向两国道歉</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_trump.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_trump.jpg%3Fitok%3Dnz4asJ4A&q=75"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
 
 民主党在美国中期选举中实现大翻盘，从共和党手中夺回国会参众两院的控制权。总统特朗普承认伊朗战争对共和党的表现有一定影响。
 
 国会控制权变化意味着特朗普政府未来两年的施政可能面对更大制约，在财政拨款和联邦要职的人事任命等事项都可能受阻。不过特朗普仍可动用否决权，并在贸易、外交政策等方面掌握广泛的行政权力。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/30/2026-10-28t155338z_471645677_rc2zboa6dy3a_rtrmadp_3_usa-dailylife.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国民主党中期选举大翻盘 参众两院双双易主</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F30%2F2026-10-28t155338z_471645677_rc2zboa6dy3a_rtrmadp_3_usa-dailylife.jpg%3Fitok%3DFJdvQ1oo&q=75"></div><p align="center"><em>美国民主党中期选举大翻盘 参众两院双双易主</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/04/20261104_6_future_senators_and_governors.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>从州长到参议员 美国政坛涌现多个历史性“第一”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F20261104_6_future_senators_and_governors.jpg%3Fitok%3Dfg1FrNcG&q=75"></div><p align="center"><em>从州长到参议员 美国政坛涌现多个历史性“第一”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/12/screenshot_2026-11-12_111741.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国中期选举再爆冷 民主党险胜夺密西西比州参议员议席</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F12%2Fscreenshot_2026-11-12_111741.png%3Fitok%3Dz0TPW5cc&q=75"></div><p align="center"><em>美国中期选举再爆冷 民主党险胜夺密西西比州参议员议席</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/04/000_d6d69nq.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>参众两院全线失守 特朗普未来两年施政何去何从？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F000_d6d69nq.jpg%3Fitok%3DOZ4rh__i&q=75"></div><p align="center"><em>参众两院全线失守 特朗普未来两年施政何去何从？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_nvidia.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英伟达。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_nvidia.jpg%3Fitok%3DnSlt1nMX&q=75"></div><p align="center"><em>英伟达。（图：路透社）</em></p>
 
 英伟达总裁黄仁勋卷入婚外情风波，女方被指同中国情报部门有联系，引发有关英伟达公司治理、先进晶片对华出口及美国国家安全的担忧；中国否认间谍论。
 
 美国随后宣布收紧先进人工智能晶片出口管制，向新加坡、马来西亚、印度尼西亚、泰国和巴西出口、再出口或在境内转移先进半导体都必须取得许可证，美方认为这五个国家存在较高的违规转运风险。新加坡国务资政尚穆根强调我国拥有主权，不会执行其他国家的规定。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp_image_2026-11-09_at_9.10.08_am.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【一文看懂】黄仁勋承认婚外情 为何卷入情报疑云？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_9.10.08_am.jpeg%3Fitok%3DVQ9r_wfi&q=75"></div><p align="center"><em>【一文看懂】黄仁勋承认婚外情 为何卷入情报疑云？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/11/screenshot_2026-11-11_063433.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美媒：黄乐促成至少75亿美元晶片输出到中国</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2Fscreenshot_2026-11-11_063433.png%3Fitok%3DzsHkqygI&q=75"></div><p align="center"><em>美媒：黄乐促成至少75亿美元晶片输出到中国</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/18/2026-07-16t114207z_1323713917_rc2yemax7g85_rtrmadp_3_nvidia-japan.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黄仁勋婚外情风波 英伟达盘前股价一度下跌逾6%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F18%2F2026-07-16t114207z_1323713917_rc2yemax7g85_rtrmadp_3_nvidia-japan.jpg%3Fitok%3DuXMttlOL&q=75"></div><p align="center"><em>黄仁勋婚外情风波 英伟达盘前股价一度下跌逾6%</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/10/screenshot_2026-06-10_142833.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美出台新规 阻中国经第三方获先进晶片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F10%2Fscreenshot_2026-06-10_142833.png%3Fitok%3DaQNxc_7v&q=75"></div><p align="center"><em>美出台新规 阻中国经第三方获先进晶片</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_trump_xi_putin.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_trump_xi_putin.jpg%3Fitok%3D31QUTs7g&q=75"></div>
 
 特朗普、习近平和普京进行三方会谈。（图：路透社）
 
 中国国家主席习近平、美国总统特朗普和俄罗斯总统普京，2026年11月19日在中国深圳举行历史性三方会晤。三方在和平宣言中承诺推动联合国改革，以便更有效应对全球挑战，并计划增加精炼石油产品的生产和供应。三国也将就减少核风险、防止核扩散进行对话。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/19/weie.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中美俄领导人深圳举行历史性三方会谈</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2Fweie.jpg%3Fitok%3DhsXx3CX7&q=75"></div><p align="center"><em>中美俄领导人深圳举行历史性三方会谈</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/19/000_d7y469z.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中美俄领导人三方会谈 历时约1个半小时后结束</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2F000_d7y469z.jpg%3Fitok%3D04lD8tII&q=75"></div><p align="center"><em>中美俄领导人三方会谈 历时约1个半小时后结束</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/19/screenshot_2026-11-19_190707.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>中美俄元首发表和平宣言 同意就减少核风险与防扩散展开对话</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2Fscreenshot_2026-11-19_190707.png%3Fitok%3D0ptk1ipa&q=75"></div><p align="center"><em>中美俄元首发表和平宣言 同意就减少核风险与防扩散展开对话</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/17/screenshot_2026-11-17_200617.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>【一文看懂】中美俄领袖首次三方会晤 五大看点有哪些？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F17%2Fscreenshot_2026-11-17_200617.png%3Fitok%3D10zKpKM9&q=75"></div><p align="center"><em>【一文看懂】中美俄领袖首次三方会晤 五大看点有哪些？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_anwar_and_zahid.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_anwar_and_zahid.png%3Fitok%3DifLys8Rn&q=75"></div>
 
 安华（图左）和阿末扎希（图右）。（图：CNA）
 
@@ -1337,78 +1401,6 @@ Noelle早前被关在友诺士路边的铁笼里。（图：Facebook/Chained Dog
 此外，巴西、墨西哥、南非、西班牙等国也纷纷发文，谴责美国的军事行动。
 
 標籤：美国对古巴动武、US Strikes On Cuba、俄罗斯、伊朗、法国、德国、意大利、中国
-
-
----
-### 富士山逾300年未喷发 火山“医生” 全天候密切监测
-
-*2026-12-28 17:59｜8world*
-
-摘要：富士山已319年未喷发，日本专家和气象厅全天候监测火山活动，以便及早发现喷发迹象。
-
-监测涵盖火山地震、地面震动、地表倾斜和隆起；一旦异常，当局可通过政府部门和媒体发布警报。
-
-专家提醒，休眠越久再喷发规模可能越大；富士山邻近东京、横滨，居民和游客须提高防灾意识。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Ftou7xatcyjmytmepkfzhidzrva.jpg%3Fitok%3DkFHfbtty&q=75"></div><p align="center"><em>富士山。（图：路透社）</em></p>
-
-日本富士山已超过300年未喷发。为了及时掌握火山活动的细微变化，一群被称为火山“医生”的专家全天候为富士山“把脉”，密切监测它的“生命体征”，以便及早发现喷发迹象。
-
-据路透社报道，富士山研究所研究主任吉本充宏（Mitsuhiro Yoshimoto）形容，监测富士山就像照顾一名“随时可能生病的病人”，一旦错过预警信号，后果可能十分严重。
-
-目前，日本气象厅利用摄像头、卫星和传感器，全天候监测富士山的活动情况。
-
-监测范围包括火山地震、地面震动，以及地表倾斜和隆起等变化。一旦发现异常情况，当局就能迅速通过政府部门和媒体发布警报。
-
-日本共有111座活火山，约占全球活火山总数的7%，其中包括富士山在内的51座火山受到全天候监测。自日本2007年引入五级火山警戒制度以来，富士山的警戒级别一直维持在最低的一级。
-
-不过，专家提醒，火山沉寂的时间越长，一旦再度喷发，规模可能越大。
-
-根据日本国土交通省的资料，富士山上一次喷发是在1707年，距今已有319年，是有记录以来第二长的休眠期。
-
-此外，日本政府指出，位于富士山以南的南海海槽未来30年内发生大地震的可能性较高。鉴于历史上大型地震与富士山喷发曾存在关联，富士山的潜在喷发风险也备受关注。
-
-由于富士山邻近东京和横滨等人口稠密地区，一旦喷发，影响范围可能相当广泛。当地居民和到访游客都有必要提高防灾意识，留意当局发布的火山活动信息。
-
-標籤：日本、富士山、火山、Japan、volcano、Mount Fuji
-
-
----
-### 美国多名国会议员谴责美军对古巴发动空袭
-
-*2026-12-28 17:49｜8world*
-
-美国多名国会议员谴责美军对古巴发动空袭。美国有线电视新闻网CNN报道，犹他州共和党籍参议员迈克·李（Mike Lee）在社交媒体平台X发表声明说，期待尽快听取简报，了解这些空袭为何有必要、可能持续多久，以及为何没有寻求国会授权采取军事行动或正式宣战。民主党众议员德克斯特（Maxine Dexter）也在X平台发文指出，这次袭击毫无缘由，完全违反宪法，但并不令人意外。她呼吁国会重新召开会议，采取行动，并强调美国不应同古巴开战。一向公开反对美国对古巴采取军事行动的亚利桑那州民主党籍参议员加列戈（Ruben Gallego）也发文，批评总统特朗普和其家人无需亲赴战场，为战争卖命的却是来自工薪阶层贫困家庭的年轻人，就如伊拉克战争和对伊朗的战争一样。他强调，美国人民已经明确表态，不愿再卷入海外战争。另一方面，美国航空公司在网站宣布，已经取消今天（28日）所有六趟往返迈阿密和古巴首都哈瓦那的直飞航班。
-
-摘要：美国多名国会议员谴责美军对古巴发动空袭，质疑行动合法性和必要性。
-
-共和党参议员迈克·李要求说明空袭理由、持续时间，以及为何未寻求国会授权或正式宣战。
-
-民主党议员呼吁国会采取行动，强调美国不应同古巴开战；美国航空28日取消迈阿密往返哈瓦那6趟直飞航班。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2FW%2520%282%29.jpg%3Fitok%3DKzLg0O8e&q=75"></div>
-
-犹他州共和党籍参议员迈克·李（左）；亚利桑那州民主党籍参议员加列戈（右）。（图：美联社、路透社）
-
-美国多名国会议员谴责美军对古巴发动空袭。
-
-美国有线电视新闻网CNN报道，犹他州共和党籍参议员迈克·李（Mike Lee）在社交媒体平台X发表声明说，期待尽快听取简报，了解这些空袭为何有必要、可能持续多久，以及为何没有寻求国会授权采取军事行动或正式宣战。
-
-民主党众议员德克斯特（Maxine Dexter）也在X平台发文指出，这次袭击毫无缘由，完全违反宪法，但并不令人意外。她呼吁国会重新召开会议，采取行动，并强调美国不应同古巴开战。
-
-一向公开反对美国对古巴采取军事行动的亚利桑那州民主党籍参议员加列戈（Ruben Gallego）也发文，批评总统特朗普和其家人无需亲赴战场，为战争卖命的却是来自工薪阶层贫困家庭的年轻人，就如伊拉克战争和对伊朗的战争一样。他强调，美国人民已经明确表态，不愿再卷入海外战争。
-
-另一方面，美国航空公司在网站宣布，已经取消今天（28日）所有六趟往返迈阿密和古巴首都哈瓦那的直飞航班。
-
-標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、古巴、Cuba
 
 
 ---

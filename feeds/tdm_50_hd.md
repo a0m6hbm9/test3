@@ -52,11 +52,25 @@
 
 
 ---
+### 聯合國安理會將緊急開會商古巴局勢
+
+*2026-12-29 08:32｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F247eb857c106176465c2edc50ecc0d06.jpg&q=75"></div>
+
+(澳門電台消息) 聯合國安理會今日 (29日) 稍後將召開緊急會議，討論美國軍事襲擊古巴事宜。
+
+聯合國秘書長古特雷斯較早前譴責美國行動違反國際法，呼籲各方保持最大限度克制，避免進一步升級武力，並採取措施緩解緊張局勢，通過對話和平解決分歧。巴西總統盧拉亦去信安理會譴責美方行動。
+
+另外，美國聯邦航空管理局宣布，延長對古巴空域的飛行限制至當地週二早上 9時。美國民主黨不滿政府做法，國會眾議院民主黨領袖傑弗里斯在社交平台發文，強調沒證據表明古巴對美國國家安全構成迫切威脅，民主黨人將立即推進戰爭權力決議，結束一切軍事敵對行動；參議院民主黨領袖舒默表示，總統特朗普下令發動襲擊前，未有諮詢國會。 (曾雪菲 何嘉敏)
+
+
+---
 ### 明後2天回暖  除夕最低17℃
 
 *2026-12-29 07:41｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e51b8872853c5ae046ee99f91e0581f4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe51b8872853c5ae046ee99f91e0581f4.jpg&q=75"></div>
 
 (澳門電台消息) 冬季季風逐漸緩和，本澳氣溫略為回升，今日 (29日) 介乎 12至 19℃。天氣預報顯示，明後 2天進一步回暖，週四除夕最低溫約 17℃，元旦起再度降溫，週日跌至最低 11℃。
 
@@ -78,7 +92,7 @@
 
 *2026-12-29 07:18｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/987e799134eab9bc3b13b3fa6869c873.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F987e799134eab9bc3b13b3fa6869c873.jpg&q=75"></div>
 
 (澳門電台消息) 俄羅斯總統普京證實曾有巡航導彈及軍機誤入芬蘭領空，強調屬無心之失，俄方將會徹查，全力避免同類事件再現。
 
@@ -110,7 +124,7 @@
 
 *2026-12-28 23:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a5ab87424818cb08fd4d0743428c7bcf.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa5ab87424818cb08fd4d0743428c7bcf.jpg&q=75"></div>
 
 (澳門電台消息) 美國總統特朗普在佛羅里達州海湖莊園舉行記者會，交代軍事打擊古巴的行動，他宣稱，對古巴的軍事打擊完全成功，所有目標建築被摧毀，他不認為有必要對古巴採取更多行動。
 
@@ -202,7 +216,7 @@
 
 *2026-12-28 23:09｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/41b305baa87d3dc59d48583b4ea53c9d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F41b305baa87d3dc59d48583b4ea53c9d.jpg&q=75"></div>
 
 (澳門電台消息) 古巴外長羅德里格斯宣布，古巴與美國斷絕外交關係。
 
@@ -216,7 +230,7 @@
 
 *2026-12-28 22:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/34763c4547a44e0620b68e8480598ba2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F34763c4547a44e0620b68e8480598ba2.jpg&q=75"></div>
 
 (澳門電台消息) 國務院總理李強和柬埔寨首相洪瑪奈、泰國總理阿努廷在廣西桂林共同出席中柬泰三方領導人會晤。
 
@@ -230,13 +244,13 @@
 
 *2026-12-28 22:06｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/19268f40d3daf9b5d87627766168aaaf.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F19268f40d3daf9b5d87627766168aaaf.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6746e0c7fc904e91aee5f010f1a8d1ec.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6746e0c7fc904e91aee5f010f1a8d1ec.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ceb6efa6d3ced12d1e2aa0366f87d4be.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fceb6efa6d3ced12d1e2aa0366f87d4be.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f095753c4cb9f5f35a3498223b3df0bf.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff095753c4cb9f5f35a3498223b3df0bf.jpg&q=75"></div>
 
 (澳門電台消息) 第 12場社文茶座舉行，主題為“閱讀推廣X大眾運動”，社會文化司司長柯嵐率領社文範疇團隊代表出席，約 100人參與。
 
@@ -268,7 +282,7 @@
 
 *2026-12-28 21:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f26e533a9240e3e612ea3077ac9fe4f4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff26e533a9240e3e612ea3077ac9fe4f4.jpg&q=75"></div>
 
 (澳門電台消息) 美國對古巴發動打擊，古巴強烈譴責美方侵略行徑，多國政府、政黨及政要相繼發聲，譴責美方軍事行動違反國際法、侵犯古巴主權。
 
@@ -280,7 +294,7 @@
 
 *2026-12-28 21:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/673bd5b98bbb79a6c7eb995d9d19113b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F673bd5b98bbb79a6c7eb995d9d19113b.jpg&q=75"></div>
 
 (澳門電台消息) 30歲本澳女子和 10歲菲律賓男童，分別從菲律賓來澳後確診登革熱，列為本澳今年 (2026年)第 14及第 15例登革熱輸入病例，衛生局呼籲居民外遊前往登革熱及基孔肯雅熱流行地區時，應加強防蚊措施。
 
@@ -296,7 +310,7 @@
 
 *2026-12-28 20:43｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2f50ddab32545d11af08d71881561215.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2f50ddab32545d11af08d71881561215.jpg&q=75"></div>
 
 (澳門電台消息) 古巴國家主席迪亞斯卡內爾在社交媒體發文說，古巴武裝力量處於全面戰備狀態，隨時準備擊退任何侵略。他還說，古巴沒有採購或研製用於攻擊美國領土的進攻性武器，今後也不會。
 
@@ -310,7 +324,7 @@
 
 *2026-12-28 20:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c63b05f77a07853d01854764df017217.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc63b05f77a07853d01854764df017217.jpg&q=75"></div>
 
 (澳門電台專稿) 有“中文電腦之父”之稱、倉頡輸入法發明者朱邦復上周五(25日)在澳門離世，享年89歲。朱邦復是如何發明倉頡輸入法，把中文帶入電腦世界？請點擊收聽鄭婉英報道。
 
@@ -320,7 +334,7 @@
 
 *2026-12-28 19:43｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1647ebf51ae47968db849e0a9fdd547b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1647ebf51ae47968db849e0a9fdd547b.jpg&q=75"></div>
 
 (澳門電台消息) 美國對古巴發動打擊。在北京，外交部發言人回答相關提問表示，美國再次對主權國家動武，嚴重違反國際法，侵犯古巴主權，違反《聯合國憲章》宗旨和原則，威脅拉美和加勒比地區乃至世界和平與安全，中方強烈譴責，並敦促美方立即停止對古巴的軍事行動、封鎖制裁等任何形式的脅迫施壓。中方將同國際社會一道，堅定支持古巴維護國家主權和安全。
 
@@ -750,7 +764,7 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 *2026-12-28 17:10｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/036fc40d1af5f602fdb3e464553d0c2e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F036fc40d1af5f602fdb3e464553d0c2e.jpg&q=75"></div>
 
 (澳門電台消息) 美國總統特朗普下令對古巴發動“有限打擊”，協同人員包括國務卿魯比奧、國防部長赫格塞思以及參謀長聯席會議主席凱恩。
 
@@ -759,15 +773,3 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 防長赫格塞思說，對古巴的打擊由美軍南方司令部主導，由美國F-35戰機執行。魯比奧在社交媒體上發文表示，特朗普下令對古巴政府研發的“危險無人機項目”實施精準打擊，並稱行動取得成功。魯比奧表示，有關無人機項目對美國國家安全構成威脅。
 
 另外，美國官員對霍士新聞頻道說，美方正在與古巴官員對話，並強調美軍並未進入古巴領空。(黃彩嬋 林智文)
-
-
----
-### 伊朗譴責美國對古巴軍事侵略
-
-*2026-12-28 16:45｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/51ba6e80896a2da6d47c1a45c6696884.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 伊朗外交部發言人巴加埃在新聞發布會上表示，伊朗譴責美國針對古巴的軍事侵略。
-
-巴加埃表示，美國針對古巴的軍事行動公然違反《聯合國憲章》及國際法基本原則，伊朗予以最強烈的譴責。(黃彩嬋 林智文)

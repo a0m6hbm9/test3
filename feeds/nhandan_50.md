@@ -72,7 +72,7 @@
 
 值此出席湄公河—澜沧江合作第五次领导人会议之际，12月28日下午，越南政府总理黎明兴在中国广西壮族自治区桂林市与中国国务院总理李强举行会谈。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/4yZlAlrMy2Gm6Qo2izIyx9kREVdR9JUWXkcP5chg7cxWuCwFr0yPE7M3z7jD99gC/01.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持全国2026年党建组织工作总结暨2027年核心任务部署会议。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F4yZlAlrMy2Gm6Qo2izIyx9kREVdR9JUWXkcP5chg7cxWuCwFr0yPE7M3z7jD99gC%2F01.jpg.avif&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持全国2026年党建组织工作总结暨2027年核心任务部署会议。</em></p>
 
 標籤：政府总理、黎明兴、李强、中国国务院总理、'政府总理、中国国务院总理'
 
@@ -84,51 +84,51 @@
 
 越共中央组织部12月28日上午在河内召开2026年全国党建组织工作总结暨2027年任务部署会议。越共中央总书记、国家主席苏林出席会议并发表指导性讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrBHqSNp1ZB-BtRkMhkjJzJBkpO7TDRR6PxT9F2Vf6fH0/02.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrBHqSNp1ZB-BtRkMhkjJzJBkpO7TDRR6PxT9F2Vf6fH0%2F02.jpg.avif&q=75"></div>
 
 全国2026年党建组织工作总结暨2027年核心任务部署会议现场。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrBHqSNp1ZB-BtRkMhkjJzJBsrt8-TLMTbAeDPYM-cMI-/03.jpg.avif"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrBHqSNp1ZB-BtRkMhkjJzJBsrt8-TLMTbAeDPYM-cMI-%2F03.jpg.avif&q=75"></div>
 
 越共中央委员、中央组织部常务副部长黄忠勇在会上作报告。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrBHqSNp1ZB-BtRkMhkjJzJBusMX3bwEXvvBiB3Pa6ytL/04.jpg.avif"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrBHqSNp1ZB-BtRkMhkjJzJBusMX3bwEXvvBiB3Pa6ytL%2F04.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林在会上发表指导性讲话。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrBHqSNp1ZB-BtRkMhkjJzJCx2FQK_DtZ-1ROPZ6611jV/05.jpg.avif"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrBHqSNp1ZB-BtRkMhkjJzJCx2FQK_DtZ-1ROPZ6611jV%2F05.jpg.avif&q=75"></div>
 
 越共中央政治局委员、中央书记处常务书记陈锦秀在会上发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrBHqSNp1ZB-BtRkMhkjJzJBhd1LK2UN6OalP0WdfKXe3/06.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrBHqSNp1ZB-BtRkMhkjJzJBhd1LK2UN6OalP0WdfKXe3%2F06.jpg.avif&q=75"></div>
 
 越共中央政治局委员、中央书记处书记、中央组织部部长阮维玉在会上发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrBHqSNp1ZB-BtRkMhkjJzJBnwqcPFn_BjXMwCowAGzrc/07.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrBHqSNp1ZB-BtRkMhkjJzJBnwqcPFn_BjXMwCowAGzrc%2F07.jpg.avif&q=75"></div>
 
 党和国家各领导以及各位代表出席会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrBHqSNp1ZB-BtRkMhkjJzJBgRW6XxgZLU7evsopCpqMK/08.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrBHqSNp1ZB-BtRkMhkjJzJBgRW6XxgZLU7evsopCpqMK%2F08.jpg.avif&q=75"></div>
 
 党和国家各领导以及各位代表出席会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrBHqSNp1ZB-BtRkMhkjJzJADtA8fUJSR4x6jt0xjMAwL/09.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrBHqSNp1ZB-BtRkMhkjJzJADtA8fUJSR4x6jt0xjMAwL%2F09.jpg.avif&q=75"></div>
 
 党和国家各领导以及各位代表出席会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrB10MOGbU3iiWY3Qa6vzci11ol5tXFHffP6QafuEkaQB/10.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrB10MOGbU3iiWY3Qa6vzci11ol5tXFHffP6QafuEkaQB%2F10.jpg.avif&q=75"></div>
 
 党和国家各领导以及各位代表出席会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrB10MOGbU3iiWY3Qa6vzci1cq6Pv3esbPzkxLvT8dBWs/11.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrB10MOGbU3iiWY3Qa6vzci1cq6Pv3esbPzkxLvT8dBWs%2F11.jpg.avif&q=75"></div>
 
 党和国家各领导以及各位代表出席会议。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrB10MOGbU3iiWY3Qa6vzci1kpO7TDRR6PxT9F2Vf6fH0/12.jpg.avif"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrB10MOGbU3iiWY3Qa6vzci1kpO7TDRR6PxT9F2Vf6fH0%2F12.jpg.avif&q=75"></div>
 
 党和国家各领导以及各位代表出席会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrB10MOGbU3iiWY3Qa6vzci1srt8-TLMTbAeDPYM-cMI-/13.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrB10MOGbU3iiWY3Qa6vzci1srt8-TLMTbAeDPYM-cMI-%2F13.jpg.avif&q=75"></div>
 
 標籤：越共中央组织部、党建组织工作、任务部署会议、苏林、'越共中央组织部、苏林'
 
@@ -140,7 +140,7 @@
 
 12月28日，越共中央总书记、国家主席苏林在河内主持与中央政策与战略部及有关机构的工作会议，讨论制定“国家自主战略”方案。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/4yZlAlrMy2Gm6Qo2izIyx9kREVdR9JUWXkcP5chg7cxWuCwFr0yPE7M3z7jD99gC/01.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持全国2026年党建组织工作总结暨2027年核心任务部署会议。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F4yZlAlrMy2Gm6Qo2izIyx9kREVdR9JUWXkcP5chg7cxWuCwFr0yPE7M3z7jD99gC%2F01.jpg.avif&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持全国2026年党建组织工作总结暨2027年核心任务部署会议。</em></p>
 
 標籤：越共中央总书记、国家主席苏林、中央政策与战略部、国家自主战略、苏林、'越共中央总书记、苏林'
 
@@ -152,7 +152,7 @@
 
 12月28日下午，由越南政府副总理胡国勇率领的党和国家代表团前往北宁市含龙祖庭，吊唁越南佛教教会证明理事会副法主释清勇长老和尚。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULiQsArRcb1UQte4BWjX3dCMz3S5xiKJKpLL4hwzDNmqvohRiIGqe5Qu9FxCv2xnWUeQ7eLTZ5qgOcH71XJjh1u/2aobormfu9d6yyp4latct17ebuvqbiuxdlfzpkb6.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULiQsArRcb1UQte4BWjX3dCMz3S5xiKJKpLL4hwzDNmqvohRiIGqe5Qu9FxCv2xnWUeQ7eLTZ5qgOcH71XJjh1u%2F2aobormfu9d6yyp4latct17ebuvqbiuxdlfzpkb6.jpg.webp&q=75"></div>
 
 越南政府总理黎明兴和越南祖国阵线中央委员会主席裴氏明怀送来花圈致哀。
 
@@ -174,7 +174,7 @@
 
 12月28日下午，越南国会主席陈青敏在国会大厦主持会议，就以下文件草案提出意见：关于修改、补充关于批准《2025—2030年国会数字化转型方案》的第1637/NQ-UBTVQH15号决议部分条款的决议草案，关于批准国会数字架构框架（2.0版）的决议草案以及建设和发展服务于国会工作的人工智能（AI）应用研究中心的计划。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUIIDdblIQ4OQdM9p5aODhU5k9JpK8FGQ7i6EElZ8qKcWvrEDznE3EA9ldFr1s-6GV2P3TKiZQMOIVXzLDgVZnCV7bbk7k1968l1q82pEj4HnveQFvxNHryCUVYDBg-18sRQdMv_f7-n_9zzt5RxFvfqgR7Tg0uoXG3nkWirlPzyvg/vnanet-potal-chu-tich-quoc-hoi-tran-thanh-man-chu-tri-cuoc-hop-ve-hoan-thien-khung-kien-truc-so-cua-quoc-hoi.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUIIDdblIQ4OQdM9p5aODhU5k9JpK8FGQ7i6EElZ8qKcWvrEDznE3EA9ldFr1s-6GV2P3TKiZQMOIVXzLDgVZnCV7bbk7k1968l1q82pEj4HnveQFvxNHryCUVYDBg-18sRQdMv_f7-n_9zzt5RxFvfqgR7Tg0uoXG3nkWirlPzyvg%2Fvnanet-potal-chu-tich-quoc-hoi-tran-thanh-man-chu-tri-cuoc-hop-ve-hoan-thien-khung-kien-truc-so-cua-quoc-hoi.jpg.webp&q=75"></div>
 
 据越通社报道，越南国会秘书长、国会办公厅主任黎光孟在会上汇报时表示，第1637/NQ-UBTVQH15号决议实施19个月以来，国会数字化转型有力支撑了立法工作，逐步将数据引入监督及国家重大问题决策中，同时显著改变了服务代表及组织会议的方式。
 
@@ -196,7 +196,7 @@
 
 *2026-12-28 21:30｜更新：2026-12-28 22:34｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUL-XpiaGZAOYjxDrSYQlRjJz9jAdmNauuIwT_H6lrVbKsWp5D4fTK-VWhNOaNPmLb7Whj8sB1IF79gbj-lV0yE3GWnl--EIN3RRnSiT2X5GdA/vna-potal-thu-tuong-le-minh-hung-tiep-doanh-nghiep-quang-tay-421.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUL-XpiaGZAOYjxDrSYQlRjJz9jAdmNauuIwT_H6lrVbKsWp5D4fTK-VWhNOaNPmLb7Whj8sB1IF79gbj-lV0yE3GWnl--EIN3RRnSiT2X5GdA%2Fvna-potal-thu-tuong-le-minh-hung-tiep-doanh-nghiep-quang-tay-421.jpg.webp&q=75"></div>
 
 2026年12月28日星期一 21:30
 
@@ -214,29 +214,29 @@
 
 越共中央政治局委员、中央书记处书记、中央内政部部长黎明智，以及越共中央委员、中央内政部领导和各中央部委、部门领导等一同出席会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfF_IsvbFlWHxEq0nA1NnLv0n-oJDRa8DENpxTrjPgc-6/2.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央书记处常务书记陈锦秀前来出席会议。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfF_IsvbFlWHxEq0nA1NnLv0n-oJDRa8DENpxTrjPgc-6%2F2.jpg.avif&q=75"></div><p align="center"><em>越共中央书记处常务书记陈锦秀前来出席会议。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfKmRudxEv7UQreqgaC_VjMAn-oJDRa8DENpxTrjPgc-6/3.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央书记处常务书记陈锦秀以及各位代表出席会议。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfKmRudxEv7UQreqgaC_VjMAn-oJDRa8DENpxTrjPgc-6%2F3.jpg.avif&q=75"></div><p align="center"><em>越共中央书记处常务书记陈锦秀以及各位代表出席会议。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfM0eAyOMnDW7uanMN0Ewo7kn-oJDRa8DENpxTrjPgc-6/4.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>各位代表出席会议。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfM0eAyOMnDW7uanMN0Ewo7kn-oJDRa8DENpxTrjPgc-6%2F4.jpg.avif&q=75"></div><p align="center"><em>各位代表出席会议。</em></p>
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfPe0tTM08ve7OO19NZQDJ78n-oJDRa8DENpxTrjPgc-6/5.jpg.avif"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfPe0tTM08ve7OO19NZQDJ78n-oJDRa8DENpxTrjPgc-6%2F5.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfNUQHsCILxqva5oS34TRw-gn-oJDRa8DENpxTrjPgc-6/6.jpg.avif?w=800&ssl=1&quality=70"></div><p align="center"><em>会议以现场和视频连线相结合的方式举行。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfNUQHsCILxqva5oS34TRw-gn-oJDRa8DENpxTrjPgc-6%2F6.jpg.avif&q=75"></div><p align="center"><em>会议以现场和视频连线相结合的方式举行。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfPmMDu38FbU_2eU4iy5m3MYn-oJDRa8DENpxTrjPgc-6/8.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央内政委员会副主任阮春长主持会议。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfPmMDu38FbU_2eU4iy5m3MYn-oJDRa8DENpxTrjPgc-6%2F8.jpg.avif&q=75"></div><p align="center"><em>越共中央内政委员会副主任阮春长主持会议。</em></p>
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfCUeBj0MWswZyvvVHYUIGjMn-oJDRa8DENpxTrjPgc-6/7.jpg.avif"></div><p align="center"><em>越共中央内政委员会副主任黎红光致开幕辞。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfCUeBj0MWswZyvvVHYUIGjMn-oJDRa8DENpxTrjPgc-6%2F7.jpg.avif&q=75"></div><p align="center"><em>越共中央内政委员会副主任黎红光致开幕辞。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfN_I0jWRj7ZKiaV8SfoJo9cn-oJDRa8DENpxTrjPgc-6/9.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>河内市委内政委员会主任阮成龙在会上发言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfN_I0jWRj7ZKiaV8SfoJo9cn-oJDRa8DENpxTrjPgc-6%2F9.jpg.avif&q=75"></div><p align="center"><em>河内市委内政委员会主任阮成龙在会上发言。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfEKajG4uCE8aKWBA5dzuwqYeQ7eLTZ5qgOcH71XJjh1u/10.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央书记处常务书记陈锦秀在会上发表指导性讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfEKajG4uCE8aKWBA5dzuwqYeQ7eLTZ5qgOcH71XJjh1u%2F10.jpg.avif&q=75"></div><p align="center"><em>越共中央书记处常务书记陈锦秀在会上发表指导性讲话。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfD8_zaduwW_DZUtmwLa5CQQeQ7eLTZ5qgOcH71XJjh1u/11.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfD8_zaduwW_DZUtmwLa5CQQeQ7eLTZ5qgOcH71XJjh1u%2F11.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfM1I4pNfLk3cXImaTOPAwK8eQ7eLTZ5qgOcH71XJjh1u/12.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>中央内政部部长黎明智在会上发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfM1I4pNfLk3cXImaTOPAwK8eQ7eLTZ5qgOcH71XJjh1u%2F12.jpg.avif&q=75"></div><p align="center"><em>中央内政部部长黎明智在会上发表讲话。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfL7tcxijE7Aaw9PJ6BhsEi8eQ7eLTZ5qgOcH71XJjh1u/13.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>会议场景。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfL7tcxijE7Aaw9PJ6BhsEi8eQ7eLTZ5qgOcH71XJjh1u%2F13.jpg.avif&q=75"></div><p align="center"><em>会议场景。</em></p>
 
 標籤：中央内政部部长黎明智、越共中央中央书记处常务书记陈锦秀、陈锦秀、中央内政部、内政部、'中央内政部部长黎明智、内政部'
 
@@ -248,7 +248,7 @@
 
 值此出席湄公河—澜沧江合作第五次领导人会议之际，12月28日下午，越南政府总理黎明兴在中国广西壮族自治区桂林市，与中国国务院总理李强举行会谈。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo36Dt7GpDCXlA_GG84ueuBAHkO3i02eaoDnB-9VyY4dbg/01-7055.jpg.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo36Dt7GpDCXlA_GG84ueuBAHkO3i02eaoDnB-9VyY4dbg%2F01-7055.jpg.webp&q=75"></div>
 
 越通社驻中国记者报道，会谈中，政府总理黎明兴表示，很高兴以政府总理身份首次访问中国，并与中国总理李强举行首次直接会谈。黎明兴总理祝贺中国成功举办湄澜合作第五次领导人会议，高度评价中国在落实第十五个五年经济社会发展规划开局之年取得的全面成就，肯定中国继续对全球发展、安全、文明和治理问题作出日益重要的贡献。
 
@@ -386,7 +386,7 @@
 
 12月28日，义安省那外（Na Ngoi）乡人民委员会主席夏伯泰确认，当天凌晨，布赛莱楞（Pu Xai Lai Leng）山和布木（Buộc Mú）口岸附近地区出现霜冻。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUIOz4mwN_dv201BCF5X1hegrOmALZ3DjD8Bf9YOb9humw/bang-tuyet.png.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUIOz4mwN_dv201BCF5X1hegrOmALZ3DjD8Bf9YOb9humw%2Fbang-tuyet.png.webp&q=75"></div>
 
 夏伯泰同志表示，近日那外乡气温大幅下降，普遍约5—6摄氏度，夜间和凌晨更低。低温使树枝、草尖、屋顶和植被上形成薄冰，一些山林区域覆白。霜冻最多出现在布赛莱楞山顶420号界碑区域。
 
@@ -646,25 +646,37 @@ IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物�
 
 
 ---
-### 越南政府总理黎明兴启程赴华出席湄澜合作第五次领导人会议
+### 社论：友谊、合作与共同繁荣的江河
 
-*2026-12-27 10:22｜Nhan Dan Online*
+*2026-12-27 21:42｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQFX2RDy2V3RZ3rXusQBnCGnISMkTVr9Du_pddyqdefhw%2Fleminhhung.jpg.webp&q=75"></div>
+应中华人民共和国国务院总理李强邀请，越南社会主义共和国政府总理黎明兴率领越南高级代表团，于12月27日至28日赴中国出席湄公河—澜沧江合作（以下简称“湄澜合作”）第五次领导人会议。这是黎明兴同志就任政府总理后首次出席湄澜合作领导人会议。借此机会，黎明兴总理将代表越南接任2027—2028年湄澜合作共同主席国，与中国共同主持这一机制。
 
-据越通社报道，12月27日上午，越南政府总理黎明兴率越南高级代表团离开河内，应中国国务院总理李强邀请启程赴中国出席于2026年12月27日至28日举行的湄澜合作第五次领导人会议。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTSKWI-0wFZ9x6hHgiZLp6Ubc8FJgvd_IVxFEAVAKAMTw%2Fthutuong.jpg.webp&q=75"></div>
 
-越共中央政治局委员、外交部长黎怀忠；越共中央委员、政府办公厅主任邓春峰；越共中央委员、建设部长陈会宏明；越共中央委员、农业与环境部长郑越雄；越共中央委员、中央检查委员会副主任段英勇；越共中央委员、中央内政部副部长裴文严；越共中央委员、中央政策与战略部副部长阮文方；越共中央委员、国防部副部长阮长胜上将；越共中央委员、公安部副部长黎文线上将；越共中央委员、外交部常务副部长阮明宇；越共中央委员、老街省委书记杨国辉；越共中央委员、河内市人民委员会主席武大胜；越共中央办公厅副主任武成兴、越南驻华大使范清平等领导代表陪同出访。
+柬埔寨、老挝、缅甸、泰国、中国和越南六个成员国领导人将出席湄澜合作第五次领导人会议。此次会议意义重大，是回顾湄澜合作机制建立和发展10年历程、评估《五年行动计划（2023-2027）》落实情况，并就下一阶段战略方向和合作重点达成一致的契机。
 
-这是黎明兴同志首次以政府总理身份出席湄澜合作领导人会议，体现了越南对湄公河次区域合作以及与各成员国友好合作关系的高度重视。
+会议预计将重点讨论加强经济和基础设施互联互通、促进贸易和投资、可持续管理和利用湄公河水资源、保护环境、数字化转型、绿色转型、预防和打击跨国犯罪以及民间交流等内容，从而提高湄澜合作机制的运作成效，发挥其在次区域和区域合作架构中的作用。
 
-作为湄澜合作机制的创始成员国，越南始终积极主动、负责任地参与机制建设，为制定和落实合作方向及合作计划作出务实贡献。过去10年来，越南积极参与确立合作原则、制定长期合作文件，确定符合各国发展需求、兼顾成员国共同利益的优先合作领域。
+作为湄澜合作机制的创始成员国，越南始终主动、积极、负责任地参与，并为制定和落实该机制的合作方向和合作计划作出实质性贡献。
 
-同时，越南积极发挥推动湄澜合作机制与其他区域合作框架相互衔接、优势互补的桥梁纽带作用；促进湄公河与印度、美国、日本、韩国等伙伴的各项合作机制协调推进，形成协同效应，更好地满足次区域发展需求。
+越南出席湄澜合作第五次领导人会议是落实独立、自主、自强，对外关系多边化、多样化，主动积极、全面深入、有效融入国际社会的外交路线的具体步骤，体现了越南对湄公河次区域合作以及同各成员国友好合作关系的重视。
 
-当前，湄公河次区域合作呈现积极发展势头。作为湄澜合作第二个十年的开局会议，本次会议将为各成员国提供契机，回顾过去十年的合作成果，评估《2023—2027年湄澜合作行动计划》落实情况，并就下一阶段的战略方向和合作重点达成共识。（完）
+这也是越南弘扬2026年11月在河内成功举行的第十二届柬老缅越合作峰会（CLMV-12）和第十一届伊洛瓦底江—湄南河—湄公河经济合作战略峰会（ACMECS-11）成果的契机，从而彰显越南在推动湄公河次区域合作中的作用、地位和贡献。
 
-標籤：黎明兴、李强、湄澜合作、第五次湄澜合作领导人会议、越南高级代表团、湄公河次区域合作、区域合作、越中关系、中国、越南
+在双边层面，此访是黎明兴总理与湄公河国家领导人就共同关心领域今后一段时间的合作重点交换意见的契机。
+
+这也是黎明兴就任政府总理后首次赴华，是两国关系中又一重要里程碑。近一段时间以来，越中关系沿着“六个更”方向继续取得积极、较为全面的发展。
+
+两国政治互信不断巩固，战略沟通和高层交往空前密切，交流合作机制日益全面、丰富，体现了高度互信。中国在最高层面明确体现对越中关系的重视，将越南视为周边外交的优先方向。
+
+双边贸易额快速增长，2026年前11个月达3300亿美元，较2025年同期增长43.2%。中国对越投资量质齐升，大型项目和高科技项目日益增多。2026年前10个月，中国对越注册投资总额近50.4亿美元，增长28.1%。中国新增投资项目849个，居各投资来源地首位，约占越南新批外国直接投资（FDI）项目总数的35%。
+
+此访期间，黎明兴总理预计将与中国国务院总理李强举行首次面对面会晤。这是两国总理共同回顾2026年合作成果，确定2027年及今后一段时间合作重点的契机，同时有助于巩固政治互信，为双方推动越中睦邻友好、全面战略合作伙伴关系和具有战略意义的越中命运共同体继续朝着稳定、健康、可持续和长期的方向发展奠定坚实基础。
+
+黎明兴总理赴中国出席湄澜合作第五次领导人会议，有助于有力传播越南作为积极、主动并为湄澜合作作出实质性贡献的成员国形象。越南愿与中国及其他成员国齐心协力，让湄公河—澜沧江继续成为友谊、合作与共同繁荣的江河。（完）
+
+標籤：越南政府总理黎明兴、中国、湄公河—澜沧江合作、第五次领导人会议、'越南政府总理黎明兴、第五次领导人会议'
 
 
 ---
@@ -672,7 +684,7 @@ IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物�
 
 *2026-12-28 21:12｜更新：2026-12-28 22:32｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2yxQHTYtSzAzgz623L7Umrgek5wlpjwrbgIPy1rX8-wA/003a-1359.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2yxQHTYtSzAzgz623L7Umrgek5wlpjwrbgIPy1rX8-wA%2F003a-1359.jpg.webp&q=75"></div>
 
 12月28日，胡志明市各出口加工区与工业园区管理委员会（HEPZA）表示，该市设定了2027年各出口加工区和工业园区吸引投资约45亿美元、平均投资强度达每公顷800万至1000万美元的目标。胡志明市将优先吸引高科技项目，推动工业产业向绿色、智能和可持续方向重组升级。
 
@@ -740,7 +752,7 @@ IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物�
 
 在达成建设和平、稳定与发展边境线共同目标的基础上，双方确立了常态化协作机制，每年轮流举行两次定期业务会谈；按季度开展双边联合巡逻及法律宣传普及活动；通过热线电话保持常态化联系，并在发生紧急事件时互派联络员。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfKF8F7wAQv0LYdzjlG00IfyHkw0fd33IUahTxE1r12ZzIcsPlSEGrSMlwUdcqMQZiyhkzFUHi-xUS8Ca_Xebwge1dbY090kpjDDSB1I0LYj6x8o9PdOL0cJzkUi0Y35_LApPKwG7eyxHd4VRjfeStJ_wn4SI-4PaSTj-p5hNLuuT/vnanet-potal-tang-cuong-hop-tac-xay-dung-bien-gioi-viet-nam-trung-quoc-hoa-binh-cung-phat-trien.jpg.avif"></div><p align="center"><em>会谈现场。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfKF8F7wAQv0LYdzjlG00IfyHkw0fd33IUahTxE1r12ZzIcsPlSEGrSMlwUdcqMQZiyhkzFUHi-xUS8Ca_Xebwge1dbY090kpjDDSB1I0LYj6x8o9PdOL0cJzkUi0Y35_LApPKwG7eyxHd4VRjfeStJ_wn4SI-4PaSTj-p5hNLuuT%2Fvnanet-potal-tang-cuong-hop-tac-xay-dung-bien-gioi-viet-nam-trung-quoc-hoa-binh-cung-phat-trien.jpg.avif&q=75"></div><p align="center"><em>会谈现场。（图片来源：越通社）</em></p>
 
 双方一致同意加强信息交流，配合打击各类跨境违法犯罪行为，特别是毒品犯罪、人口贩运、走私、非法出入境及恐怖主义犯罪；相互支持应对疫情、自然灾害及突发灾难；大力推动科技进步在边境及口岸管理中的应用；在重大节庆期间加强文体交流活动，培育两国边境管理与防卫力量的团结与友谊。
 
@@ -1268,7 +1280,7 @@ IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物�
 
 越南政府总理黎明兴刚签发2026年12月26日第43/CT-TTg号指示，其中要求组织好2027年丁未春节，确保节日欢乐、健康、安全、节俭。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3GbNv6IZ1gpp2VWktKCkkRbrDF928BF77wYgdz2usrSw/003a-474.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3GbNv6IZ1gpp2VWktKCkkRbrDF928BF77wYgdz2usrSw%2F003a-474.jpg.webp&q=75"></div>
 
 为做好各项准备工作，为人民群众欢度春节创造良好条件，政府总理要求各部部长、部级机关首长以及各省、市人民委员会主席集中落实以下主要任务。
 

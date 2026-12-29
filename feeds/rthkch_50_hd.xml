@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-29T07:52:00+08:00</updated>
+  <updated>2026-12-29T08:27:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,23 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883205-20261229.htm</id>
+    <title>日韓股市初段升近1%或以上</title>
+    <updated>2026-12-29T08:27:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883205_1_20261229082657.jpg&q=75"/>
+</p>
+<p>日經平均指數較早時報60460點，升512點，升幅0.86%。（交易所圖片）
+</p>
+<p>日本和韓國股市在開市初段升近1%或以上。 日經平均指數較早時報60460點，升512點，升幅0.86%。 首爾綜合指數報5198點，升59點，升幅1.16%。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883205-20261229.htm"/>
+    <summary>日本和韓國股市在開市初段升近1%或以上。 日經平均指數較早時報60460點，升512點，升幅0.86%。 首爾綜合指數報5198點，升59點，升幅1.16%。 編輯：張詩民</summary>
+    <published>2026-12-29T08:27:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883204-20261229.htm</id>
     <title>《環看天下》：美軍打擊古巴無人機設施　特朗普警告勿反擊</title>
-    <updated>2026-12-29T07:52:00+08:00</updated>
+    <updated>2026-12-28T23:52:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883204_1_20261229075235.jpg&q=75"/>
 </p>
 <p>美國向古巴發動精準軍事打擊，總統特朗普表示，行動摧毀位於哈瓦那港的軍事設施與海軍造船廠。（路透社）
@@ -27,7 +41,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883203-20261229.htm</id>
     <title>據報曼聯對下月出售阿麥迪亞路持開放態度</title>
-    <updated>2026-12-29T07:49:00+08:00</updated>
+    <updated>2026-12-28T23:49:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883203_1_20261229074915.jpg&q=75"/>
 </p>
 <p>據報曼聯對下個月出售翼鋒阿麥迪亞路持開放態度。（路透社資料圖片）
@@ -693,19 +707,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883135-20261228.htm"/>
     <summary>外電報道，內地多家銀行計劃明年增加網絡安全開支，防範黑客利用人工智能進行攻擊，又打算斥巨資全面升級保護敏感金融訊息的加密系統。 知情人士透露，工行、農行及建行計劃將網絡安全支出提升約10%至15%，用於升級電腦系統、加強安全控制，並擴大針對...</summary>
     <published>2026-12-28T18:22:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883143-20261228.htm</id>
-    <title>中電：葵涌一組132千伏輸電線路疑受干擾致短暫電壓驟降</title>
-    <updated>2026-12-28T10:20:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883143_1_20261228182241.jpg&q=75"/>
-</p>
-<p>中電表示，事件引致短暫電壓驟降，期間電力供應沒有中斷。（港台圖片）
-</p>
-<p>中電表示，下午約4時15分，位於葵涌區內一組132千伏輸電線路懷疑受第三方工程干擾，引致短暫電壓驟降，期間電力供應沒有中斷。 中電表示，電壓驟降期間，部分客戶可能會出現燈光轉暗或閃爍情況，一些對電壓改變較敏感的電力裝置或會因啟動保護裝置而暫停運作。中電正跟進事件。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883143-20261228.htm"/>
-    <summary>中電表示，下午約4時15分，位於葵涌區內一組132千伏輸電線路懷疑受第三方工程干擾，引致短暫電壓驟降，期間電力供應沒有中斷。 中電表示，電壓驟降期間，部分客戶可能會出現燈光轉暗或閃爍情況，一些對電壓改變較敏感的電力裝置或會因啟動保護裝置而暫...</summary>
-    <published>2026-12-28T18:20:00+08:00</published>
   </entry>
 </feed>

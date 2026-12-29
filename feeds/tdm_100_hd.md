@@ -52,11 +52,25 @@
 
 
 ---
+### 聯合國安理會將緊急開會商古巴局勢
+
+*2026-12-29 08:32｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F247eb857c106176465c2edc50ecc0d06.jpg&q=75"></div>
+
+(澳門電台消息) 聯合國安理會今日 (29日) 稍後將召開緊急會議，討論美國軍事襲擊古巴事宜。
+
+聯合國秘書長古特雷斯較早前譴責美國行動違反國際法，呼籲各方保持最大限度克制，避免進一步升級武力，並採取措施緩解緊張局勢，通過對話和平解決分歧。巴西總統盧拉亦去信安理會譴責美方行動。
+
+另外，美國聯邦航空管理局宣布，延長對古巴空域的飛行限制至當地週二早上 9時。美國民主黨不滿政府做法，國會眾議院民主黨領袖傑弗里斯在社交平台發文，強調沒證據表明古巴對美國國家安全構成迫切威脅，民主黨人將立即推進戰爭權力決議，結束一切軍事敵對行動；參議院民主黨領袖舒默表示，總統特朗普下令發動襲擊前，未有諮詢國會。 (曾雪菲 何嘉敏)
+
+
+---
 ### 明後2天回暖  除夕最低17℃
 
 *2026-12-29 07:41｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e51b8872853c5ae046ee99f91e0581f4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe51b8872853c5ae046ee99f91e0581f4.jpg&q=75"></div>
 
 (澳門電台消息) 冬季季風逐漸緩和，本澳氣溫略為回升，今日 (29日) 介乎 12至 19℃。天氣預報顯示，明後 2天進一步回暖，週四除夕最低溫約 17℃，元旦起再度降溫，週日跌至最低 11℃。
 
@@ -78,7 +92,7 @@
 
 *2026-12-29 07:18｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/987e799134eab9bc3b13b3fa6869c873.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F987e799134eab9bc3b13b3fa6869c873.jpg&q=75"></div>
 
 (澳門電台消息) 俄羅斯總統普京證實曾有巡航導彈及軍機誤入芬蘭領空，強調屬無心之失，俄方將會徹查，全力避免同類事件再現。
 
@@ -110,7 +124,7 @@
 
 *2026-12-28 23:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a5ab87424818cb08fd4d0743428c7bcf.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa5ab87424818cb08fd4d0743428c7bcf.jpg&q=75"></div>
 
 (澳門電台消息) 美國總統特朗普在佛羅里達州海湖莊園舉行記者會，交代軍事打擊古巴的行動，他宣稱，對古巴的軍事打擊完全成功，所有目標建築被摧毀，他不認為有必要對古巴採取更多行動。
 
@@ -202,7 +216,7 @@
 
 *2026-12-28 23:09｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/41b305baa87d3dc59d48583b4ea53c9d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F41b305baa87d3dc59d48583b4ea53c9d.jpg&q=75"></div>
 
 (澳門電台消息) 古巴外長羅德里格斯宣布，古巴與美國斷絕外交關係。
 
@@ -216,7 +230,7 @@
 
 *2026-12-28 22:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/34763c4547a44e0620b68e8480598ba2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F34763c4547a44e0620b68e8480598ba2.jpg&q=75"></div>
 
 (澳門電台消息) 國務院總理李強和柬埔寨首相洪瑪奈、泰國總理阿努廷在廣西桂林共同出席中柬泰三方領導人會晤。
 
@@ -230,13 +244,13 @@
 
 *2026-12-28 22:06｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/19268f40d3daf9b5d87627766168aaaf.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F19268f40d3daf9b5d87627766168aaaf.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6746e0c7fc904e91aee5f010f1a8d1ec.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6746e0c7fc904e91aee5f010f1a8d1ec.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ceb6efa6d3ced12d1e2aa0366f87d4be.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fceb6efa6d3ced12d1e2aa0366f87d4be.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f095753c4cb9f5f35a3498223b3df0bf.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff095753c4cb9f5f35a3498223b3df0bf.jpg&q=75"></div>
 
 (澳門電台消息) 第 12場社文茶座舉行，主題為“閱讀推廣X大眾運動”，社會文化司司長柯嵐率領社文範疇團隊代表出席，約 100人參與。
 
@@ -268,7 +282,7 @@
 
 *2026-12-28 21:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f26e533a9240e3e612ea3077ac9fe4f4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff26e533a9240e3e612ea3077ac9fe4f4.jpg&q=75"></div>
 
 (澳門電台消息) 美國對古巴發動打擊，古巴強烈譴責美方侵略行徑，多國政府、政黨及政要相繼發聲，譴責美方軍事行動違反國際法、侵犯古巴主權。
 
@@ -280,7 +294,7 @@
 
 *2026-12-28 21:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/673bd5b98bbb79a6c7eb995d9d19113b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F673bd5b98bbb79a6c7eb995d9d19113b.jpg&q=75"></div>
 
 (澳門電台消息) 30歲本澳女子和 10歲菲律賓男童，分別從菲律賓來澳後確診登革熱，列為本澳今年 (2026年)第 14及第 15例登革熱輸入病例，衛生局呼籲居民外遊前往登革熱及基孔肯雅熱流行地區時，應加強防蚊措施。
 
@@ -296,7 +310,7 @@
 
 *2026-12-28 20:43｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2f50ddab32545d11af08d71881561215.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2f50ddab32545d11af08d71881561215.jpg&q=75"></div>
 
 (澳門電台消息) 古巴國家主席迪亞斯卡內爾在社交媒體發文說，古巴武裝力量處於全面戰備狀態，隨時準備擊退任何侵略。他還說，古巴沒有採購或研製用於攻擊美國領土的進攻性武器，今後也不會。
 
@@ -310,7 +324,7 @@
 
 *2026-12-28 20:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c63b05f77a07853d01854764df017217.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc63b05f77a07853d01854764df017217.jpg&q=75"></div>
 
 (澳門電台專稿) 有“中文電腦之父”之稱、倉頡輸入法發明者朱邦復上周五(25日)在澳門離世，享年89歲。朱邦復是如何發明倉頡輸入法，把中文帶入電腦世界？請點擊收聽鄭婉英報道。
 
@@ -320,7 +334,7 @@
 
 *2026-12-28 19:43｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1647ebf51ae47968db849e0a9fdd547b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1647ebf51ae47968db849e0a9fdd547b.jpg&q=75"></div>
 
 (澳門電台消息) 美國對古巴發動打擊。在北京，外交部發言人回答相關提問表示，美國再次對主權國家動武，嚴重違反國際法，侵犯古巴主權，違反《聯合國憲章》宗旨和原則，威脅拉美和加勒比地區乃至世界和平與安全，中方強烈譴責，並敦促美方立即停止對古巴的軍事行動、封鎖制裁等任何形式的脅迫施壓。中方將同國際社會一道，堅定支持古巴維護國家主權和安全。
 
@@ -750,7 +764,7 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 *2026-12-28 17:10｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/036fc40d1af5f602fdb3e464553d0c2e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F036fc40d1af5f602fdb3e464553d0c2e.jpg&q=75"></div>
 
 (澳門電台消息) 美國總統特朗普下令對古巴發動“有限打擊”，協同人員包括國務卿魯比奧、國防部長赫格塞思以及參謀長聯席會議主席凱恩。
 
@@ -766,7 +780,7 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 *2026-12-28 16:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/51ba6e80896a2da6d47c1a45c6696884.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F51ba6e80896a2da6d47c1a45c6696884.jpg&q=75"></div>
 
 (澳門電台消息) 伊朗外交部發言人巴加埃在新聞發布會上表示，伊朗譴責美國針對古巴的軍事侵略。
 
@@ -778,7 +792,7 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 *2026-12-28 16:28｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/383d7cde6dd82588cb9782d6ed4b9ef3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F383d7cde6dd82588cb9782d6ed4b9ef3.jpg&q=75"></div>
 
 (澳門電台消息) 統計暨普查局公布， 2025年本地居民總收入 4,134.7億元，按年實質上升 5.7%，較同年以當年價格計算的本地生產總值少 12億元，對外要素收益淨流出較 2024年進一步收窄。全年人均本地居民總收入 600,618元，人均本地生產總值 602,362元。
 
@@ -792,7 +806,7 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 *2026-12-28 16:17｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ddb245eba977e814eb59969f20489794.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fddb245eba977e814eb59969f20489794.jpg&q=75"></div>
 
 (澳門電台消息) 司警調查路環 1間酒店的懷疑縱火案，拘捕 1名任職酒店房務員的內地男僱員，懷疑他貪圖方便，取貨時用打火機燒斷紙皮箱上的膠帶，引致火警，酒店報稱損失 150萬元。
 
@@ -804,7 +818,7 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 *2026-12-28 16:10｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6805aaacc712c33bc014453362578110.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6805aaacc712c33bc014453362578110.jpg&q=75"></div>
 
 (澳門電台消息) 警察總局金融情報辦公室協調跨部門反清洗黑錢及反恐怖融資工作小組，以“中國澳門”會員名義組團赴馬來西亞吉隆坡參與“亞太反洗錢組織”案件特徵工作坊，了解其他司法管轄區的實際執法及監管經驗，掌握打擊清洗黑錢、恐怖融資及擴散融資的國際標準與最新趨勢，完善風險評估及執法監管。
 
@@ -816,7 +830,7 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 *2026-12-28 16:09｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8d350b41eebf0a32c4c96f0712bc8687.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8d350b41eebf0a32c4c96f0712bc8687.jpg&q=75"></div>
 
 (澳門電台消息) 37歲娛樂場帳房男職員涉嫌在工作期間盜竊 1枚 10萬港元籌碼，被司警拘捕，案件移送檢察院偵辦。
 
@@ -830,7 +844,7 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 *2026-12-28 16:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6f56f9e81dd63b30f3c76b482a00cfc0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6f56f9e81dd63b30f3c76b482a00cfc0.jpg&q=75"></div>
 
 (澳門電台消息) 浙江杭州延安路有私家車衝撞正橫過斑馬線的行人，造成多人受傷。
 
@@ -844,7 +858,7 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 *2026-12-28 15:31｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/45a73c34ee3d0e44e1c681697651af40.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F45a73c34ee3d0e44e1c681697651af40.jpg&q=75"></div>
 
 (澳門電台消息) 財政局表示，就廉政公署今日( 28日)公佈財政局一名負責稅務稽查的工作人員涉嫌不法查閱居民的稅務及個人聯絡資料的個案，財政局高度重視並依法嚴肅跟進，全力配合司法機關的後續工作。
 
@@ -860,7 +874,7 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 *2026-12-28 15:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/98182944d5ec10a77c6521bcd3dc3b0c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F98182944d5ec10a77c6521bcd3dc3b0c.jpg&q=75"></div>
 
 (澳門電台消息) 美國總統特朗普稱對古巴無人機和導彈項目發動打擊。
 
@@ -884,11 +898,11 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 *2026-12-28 15:25｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/546b7d8a7058824f69ec96aa1df170c7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F546b7d8a7058824f69ec96aa1df170c7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a9ab2c9049007b0de5d73c01aa85dc37.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa9ab2c9049007b0de5d73c01aa85dc37.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1f1138902734e943c3dea4504b92c995.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1f1138902734e943c3dea4504b92c995.jpg&q=75"></div>
 
 (澳門電台消息) 衛生局將在“一戶通”的“我的健康”平台推出全新“就診易”功能，明日 (29日)上午 9時啟用，整合全澳主要醫療服務資訊，讓居民一站式掌握個人醫療服務預約、實時急診及門診輪候狀況，以及附近私營醫療機構資訊，合理分配及縮短候診時間。
 
@@ -900,7 +914,7 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 *2026-12-28 15:22｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/799f44979b48590274b4203ee04a9f69.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F799f44979b48590274b4203ee04a9f69.jpeg&q=75"></div>
 
 (澳門電台消息) 經濟財政司司長辦公室表示，就廉政公署揭發財政局一名工作人員涉嫌利用職務權限不法查閱居民個人資料的個案，經濟財政司司長吳惠嫻高度重視並要求財政局依法嚴肅跟進，並全力配合司法機關的後續工作。
 
@@ -948,7 +962,7 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 *2026-12-28 14:48｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7b616f3b046ea080e5003c2e71efb098.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7b616f3b046ea080e5003c2e71efb098.jpg&q=75"></div>
 
 (澳門電台消息) 橫琴粵澳深合區執委會官網顯示，廣東省橫琴辦主任陳小鋒已任深合區執委會副主任，同時兼任深合區管委會秘書長。(譚偉浩 黃翠婷)
 
@@ -958,15 +972,15 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 *2026-12-28 14:27｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7ece62924d53d098e8ae8a9073d5cf0e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7ece62924d53d098e8ae8a9073d5cf0e.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3049d58be064e9f5c8364a62e7443546.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3049d58be064e9f5c8364a62e7443546.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/717723837acd83839a6a5647bf2bcb57.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F717723837acd83839a6a5647bf2bcb57.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1f7887f5b586336228d3876334433eb6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1f7887f5b586336228d3876334433eb6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cb569fdf060cd6ac00f2d4c69398461e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcb569fdf060cd6ac00f2d4c69398461e.jpg&q=75"></div>
 
 (澳門電台消息) 英格蘭超級足球聯賽，曼聯主場 2:0擊敗諾定咸森林，拿到今季第 3場勝利後，暫時脫離降班區。榜首阿仙奴作客水晶宮遭逼和 1:1。車路士作客 3:1撃敗高雲地利，祖基拉上演帽子戲法。
 
@@ -1186,13 +1200,13 @@ NBA常規賽，聖安東尼奧馬刺在主將雲班亞馬缺陣下，主場 132:
 
 *2026-12-28 12:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/eca2249834a1350db31c9f74ed2b50dc.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feca2249834a1350db31c9f74ed2b50dc.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/45cb29b7b52a4f60a5adcf8962f6178e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F45cb29b7b52a4f60a5adcf8962f6178e.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/90fde76c6c03bb29bb94ba7bf6143baa.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F90fde76c6c03bb29bb94ba7bf6143baa.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4d6d5bdf7855cf71af9e0cb56f604959.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4d6d5bdf7855cf71af9e0cb56f604959.jpg&q=75"></div>
 
 (澳門電台消息) 保安司司長陳子勁在《新安全》雜誌澳門專刊發表題為“護國守澳 忠廉實幹 以高水平安全護航高質量發展”的署名文章，指出安全是發展的基石、平安是民生的福祉，今年 ( 2026年)是國家“十五五”規劃與澳門“三五”規劃開局之年，保安範疇在行政長官領導下全面貫徹總體國家安全觀，立足防範化解各類重大風險，推動實現高水平安全與高質量發展的良性互動，切實履行“護國守澳”使命。
 
@@ -1469,17 +1483,3 @@ NBA常規賽，聖安東尼奧馬刺在主將雲班亞馬缺陣下，主場 132:
 (澳門電台消息) 英國最大流動通訊商 Vodafone指，部分數碼業務遭到網絡攻擊，有客戶的“有限資料”遭洩露，公司的通訊服務沒有受到影響。據報涉及約 2.5萬名客戶資料外洩，包括部分銀行卡資訊。
 
 擁有約 2,800萬用戶的 Vodafone表示，於上週二 (22日)發現部分數碼系統，遭到未經授權的訪問，已將受影響的服務離線，其後未發現其他可疑活動。公司已通知受影響客戶，並通報英國當局及監管機構。 (鄭家賜 梁舒婷)
-
-
----
-### 清晨最低9.6℃  氣溫漸回升元旦再轉冷
-
-*2026-12-28 07:53｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb9a453f53c85b28937384c38bc052360.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2f78d8745f403485a52a436c2c67d3a3.jpg&q=75"></div>
-
-(澳門電台消息) 黃色低溫及火災風險提示仍生效。氣象局稱，今日 (28日)天氣持續寒冷及乾燥。截至早上 7時半，大潭山監測站錄得最低溫 9.6℃。當局呼籲市民適當添衣，注意保暖，並小心防火。
-
-氣象局預料，隨後數日季風將緩和，氣溫逐步回升，但早晚仍清涼，雲量增多及有微雨。展望另一股冬季季風會於元旦抵達華南，氣溫將再度下降，北風增強，週末至下週初天氣寒冷。(梁舒婷 鄭家賜) 音頻:氣象局氣象高級技術員張展超講述天氣。

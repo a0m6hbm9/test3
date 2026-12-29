@@ -1,4 +1,4 @@
-### Why has Trump attacked Cuba and what do we know about the strikes so far?
+### Why has the US attacked Cuba now?
 
 *2026-12-28 23:59｜Adelaide Miller*
 
@@ -10,7 +10,7 @@ The United States has attacked Cuba using military F-35 fighter jets to launch "
 ---
 ### Crossbow arrow 'narrowly missed' police officer after overnight ram raids
 
-*2026-12-28 23:50｜Kylie Stevenson*
+*2026-12-28 23:50｜Kylie Stevenson, Gemma Ferguson, and Matt Garrick*
 
 NT Police have arrested nine people, including six youths, after a cache of weapons including crossbows and arrows were allegedly stolen from a Darwin business following two ram raids.
 
@@ -78,11 +78,11 @@ Steve Smith adds another spectacular catch to his lengthy catalogue as Australia
 
 
 ---
-### Man dies from gunshot wound to chest in north Queensland
+### Murder charges as man dies from gunshot wound to chest in north Queensland
 
 *2026-12-28 21:29｜Vanessa Jarrett*
 
-The injured man was rushed to hospital by two women, but he later died.
+The injured man was rushed to hospital by two bystanders, but later died
 
 標籤：Police
 

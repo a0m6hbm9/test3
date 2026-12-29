@@ -212,7 +212,7 @@
 
 当地时间12月28日上午（美国东海岸时间），联合国秘书长安东尼奥·古特雷斯在纽约联合国总部发表声明，对美国针对古巴发动的袭击表示反对，同时呼吁各方保持最大限度克制，并立即采取措施缓和紧张局势。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_29/1000045419-6474.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国秘书长安东尼奥·古特雷斯在美国纽约联合国总部举行的新闻发布会上发言。图片：共同社/越通社。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_29%2F1000045419-6474.png&q=75"></div><p align="center"><em>联合国秘书长安东尼奥·古特雷斯在美国纽约联合国总部举行的新闻发布会上发言。图片：共同社/越通社。</em></p>
 
 据越通社驻纽约记者报道，联合国秘书长安东尼奥·古特雷斯在接受媒体采访时强调，美国对古巴发动军事袭击的行为违反国际法。他呼吁华盛顿和哈瓦那通过外交途径解决所有分歧，同时避免冲突进一步升级。
 
@@ -278,7 +278,7 @@
 
 *2026-12-29 06:45*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_28/potal-10-su-kien-noi-bat-cua-viet-nam-7771.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>无人机在农业生产区域监测中的应用有助于提高管理效率和数据利用效率，更好地服务于生产活动。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_28%2Fpotal-10-su-kien-noi-bat-cua-viet-nam-7771.jpg&q=75"></div><p align="center"><em>无人机在农业生产区域监测中的应用有助于提高管理效率和数据利用效率，更好地服务于生产活动。图自越通社</em></p>
 
 据越通社报道，2026年，尽管面临全球供应链波动、投入成本增加、绿色标准日益严格和技术障碍多样等挑战，越南农业仍保持生产稳定，促进出口增长。值得关注的是，数据数字化进程得到大力推进，逐步革新管理与生产方式，为农业开辟发展空间。
 
@@ -312,7 +312,7 @@
 
 据越通社报道，2026年，越南开展了多项重要外交活动，为提升越南在国际舞台上的地位和威望作出了贡献。对于海外越南人社群而言，国家取得的外交成就不仅激发了民族自豪感，也进一步增强了他们的信心，拓展了融入国际社会的机遇，并更好地发挥连接越南与所在国的桥梁作用。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075302-525.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月26日，韩国越南人总会主席陶俊雄在旅居蔚山越南人协会执行委员会成立仪式上发表讲话。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075302-525.jpg&q=75"></div><p align="center"><em>2026年12月26日，韩国越南人总会主席陶俊雄在旅居蔚山越南人协会执行委员会成立仪式上发表讲话。图：越通社</em></p>
 
 接受越通社驻首尔记者采访时，韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄表示，2026年，越南充满活力、保持稳定、展现自信的国家形象日益鲜明，成为全球价值链中负责任、值得信赖的合作伙伴，并在地区和国际事务中拥有越来越大的发言权。他对过去一年越南发生的三大变化印象尤为深刻，包括高科技合作和绿色经济实现突破、坚定推进体制改革，以及海外越南人群体的地位日益提升。
 
@@ -338,7 +338,7 @@
 
 *2026-12-28 22:00*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/potal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-1-2703.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>苏林总书记、国家主席：坚守目标、不断适应，建设国家自主战略 。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fpotal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-1-2703.jpg&q=75"></div><p align="center"><em>苏林总书记、国家主席：坚守目标、不断适应，建设国家自主战略 。图自越通社</em></p>
 
 据越通社报道，12月28日，越南党中央总书记、国家主席苏林在河内主持与中央政策与战略部及有关机构的工作会议，讨论制定“国家自主战略”方案。
 
@@ -348,7 +348,7 @@
 
 在马克思列宁主义、胡志明思想和党的路线基础上，须明确当今条件下将民族力量与时代力量相结合这一经验教训的价值。战略必须实现现有各项决议、规划、计划之间的联通。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/potal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-2-5131.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fpotal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-2-5131.jpg&q=75"></div>
 
 会议现场。图自越通社
 
@@ -508,7 +508,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-28 21:22*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/san-bay-long-thanh-2558.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>隆城机场航站楼3D行李安检机试运行。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fsan-bay-long-thanh-2558.jpg&q=75"></div><p align="center"><em>隆城机场航站楼3D行李安检机试运行。图自越通社</em></p>
 
 据越通社报道，在加快推进各项工程建设的同时，近3个月来，越南机场总公司（ACV）围绕隆城国际机场运营准备与移交计划（ORAT）开展了数十套演练方案。
 
@@ -558,25 +558,25 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 12月28日下午, 胡志明市人委会副主席黄原营率领工作团前往胡志明市环市四路项目途经的平阳区域各地方开展实地考察并召开工作会议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/anh-pho-chu-tich-ubnd-tphcm-hoang-nguyen-dinh-cung-doan-cong-tac-khao-sat-du-an-duong-vanh-dai-4-tphcm-chieu-28-12-3908.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日下午，胡志明市人委会副主席黄原营在工作会议上作总结讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fanh-pho-chu-tich-ubnd-tphcm-hoang-nguyen-dinh-cung-doan-cong-tac-khao-sat-du-an-duong-vanh-dai-4-tphcm-chieu-28-12-3908.jpg&q=75"></div><p align="center"><em>12月28日下午，胡志明市人委会副主席黄原营在工作会议上作总结讲话。</em></p>
 
 胡志明市环市四路项目（从守边桥至西贡河路段）采用政府和社会资本合作（PPP）模式及建设-经营-移交（BOT）合同方式投资兴建，此前已由原平阳省人民议会批准投资主张，项目投资总额超过11万7430亿元。
 
 该项目投资方为工业投资与发展总公司（Becamex IDC）、技术基础设施发展股份公司（Becamex IJC）以及贾岭集团股份公司组成的联合体。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/1-nha-dau-tu-dang-trien-khai-thi-cong-8888.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1-Nhà đầu tư đang triển khai thi công.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F1-nha-dau-tu-dang-trien-khai-thi-cong-8888.jpg&q=75"></div><p align="center"><em>1-Nhà đầu tư đang triển khai thi công.jpg</em></p>
 
 ﻿投资方正在组织开展施工工作。
 
 该项目途经平阳区域的常新乡以及新渊、平基、永新、平阳、和利、泰和、龙原、西南等坊，全长逾47公里，须征收土地面积超过290公顷，共涉及1824个受影响组织及个人。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/2-pho-chu-tich-ubnd-tphcm-hoang-nguyen-dinh-ket-luan-buoi-lam-viec-chieu-28-12-6655.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2-Phó Chủ tịch UBND TPHCM Hoàng Nguyên Dinh kết luận buổi làm việc, chiều 28-12.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F2-pho-chu-tich-ubnd-tphcm-hoang-nguyen-dinh-ket-luan-buoi-lam-viec-chieu-28-12-6655.jpg&q=75"></div><p align="center"><em>2-Phó Chủ tịch UBND TPHCM Hoàng Nguyên Dinh kết luận buổi làm việc, chiều 28-12.jpg</em></p>
 
 ﻿12月28日下午，胡志明市人委会副主席黄原营在工作会议上作总结讲话。
 
 在工作会议作总结讲话时，黄原营副主席要求各地方在严格遵循法律规定精神的前提下，更加积极主动地加快推进场地清拆进度，同时扎实做好群众宣传与动员工作。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/3-dai-dien-phuong-tay-nam-bao-cao-tien-do-giai-phong-mat-bang-2714.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>3-Đại diện phường Tây Nam báo cáo tiến độ giải phóng mặt bằng.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F3-dai-dien-phuong-tay-nam-bao-cao-tien-do-giai-phong-mat-bang-2714.jpg&q=75"></div><p align="center"><em>3-Đại diện phường Tây Nam báo cáo tiến độ giải phóng mặt bằng.jpg</em></p>
 
 胡志明市人委会副主席黄原营指导：“各方一致同意，最迟至2027年3月15日，各地方必须全面完成场地清拆工作。”
 
@@ -588,7 +588,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-28 20:39*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/potal-tp-ho-chi-minh-dat-muc-tieu-suat-dau-tu-binh-quan-den-10-trieu-usdha-vao-khu-cong-nghiep-nam-2027-9250280-5998.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>位于胡志明市龙山乡龙山油气工业园规划内的龙山石化项目。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fpotal-tp-ho-chi-minh-dat-muc-tieu-suat-dau-tu-binh-quan-den-10-trieu-usdha-vao-khu-cong-nghiep-nam-2027-9250280-5998.jpg&q=75"></div><p align="center"><em>位于胡志明市龙山乡龙山油气工业园规划内的龙山石化项目。图自越通社</em></p>
 
 据越通社报道，12月28日，胡志明市各出口加工区与工业园区管理委员会（HEPZA）表示，本市设定了2027年各出口加工区和工业园区吸引投资约45亿美元、平均投资强度达每公顷800万至1000万美元的目标。胡志明市将优先吸引高科技项目，推动工业产业向绿色、智能和可持续方向重组升级。
 
@@ -612,7 +612,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 据越通社报道，值出席湄公河—澜沧江合作第五次领导人会议之际，12月28日下午，越南政府总理黎明兴在中国广西壮族自治区桂林市，与中国国务院总理李强举行会谈。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-1-2778.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴与中国国务院总理李强。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-1-2778.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴与中国国务院总理李强。图自越通社</em></p>
 
 会谈中，政府总理黎明兴表示，很高兴以政府总理身份首次访问中国，并与中国总理李强举行首次直接会谈。黎明兴总理祝贺中国成功举办湄澜合作第五次领导人会议，高度评价中国在落实第十五个五年社经发展规划开局之年取得的全面成就，肯定中国继续对全球发展、安全、文明和治理问题作出日益重要的贡献。
 
@@ -620,7 +620,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 在友好、真诚和开放气氛中，双方一致高度评价两国关系2026年取得的积极而全面的进展。其中最突出的是政治互信增强，高层战略交流密切；务实合作更加深入，亮点众多，越南首次成为中国的第三大贸易伙伴。两国民意基础得到巩固，2026—2027年越中旅游合作年深入广泛开展，多边协调日益紧密。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-2-6280.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-2-6280.jpg&q=75"></div>
 
 越南政府总理黎明兴与中国国务院总理李强举行会谈。图自越通社
 
@@ -638,7 +638,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 会谈中，双方还就共同关心的地区和国际问题交换了意见；一致同意密切配合，确保2027 APEC“越南年”成功举办；推动湄公河—澜沧江框架内合作。双方一致同意共同更好管控和处理分歧，为维护地区和平稳定、为各自国家发展创造有利环境作出贡献。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-3-2999.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-3-2999.jpg&q=75"></div>
 
 同日傍晚，黎明兴总理和越南高级代表团离开两江机场启程回国，圆满结束赴中国出席湄公河—澜沧江合作第五次领导人会议之行。图自越通社
 
@@ -650,13 +650,13 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 ---
 ### 西贡河沿岸多条道路因潮汛积水
 
-*2026-12-28 14:04｜更新：2026-12-28 17:28｜维陈*
+*2026-12-28 14:04｜维陈*
 
 2026年底，西贡河出现高潮水位，超过三级警戒线，导致沿河及河涌旁多条道路持续受到淹水影响。
 
-12月28日上午，南部地区各河流、河涌的潮汐水位仍然居高不下，其中西贡河水位尤其高涨。富安、芽皮及土龙木等水文监测站的水位均超过三级警戒线。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075314-1341.jpg&q=75"></div><p align="center"><em>2026年底的高潮水位导致西贡河沿岸多个地区发生淹水。图：维陈</em></p>
+
+12月28日上午，南部地区各河流、河涌的潮汐水位仍然居高不下，其中西贡河水位尤其高涨。富安、芽皮及土龙木等水文监测站的水位均超过三级警戒线。
 
 据预测，从12月28日下午至傍晚，西贡河水位仍将维持在三级警戒线。
 
@@ -970,7 +970,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 12月28日下午，受国际市场下行趋势影响，越南国内黄金价格随之走低。其中，SJC金条的跌幅明显大于9999金戒指。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/vang-sjc-9049jpg-442.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日下午国内金价大幅下跌。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fvang-sjc-9049jpg-442.jpg&q=75"></div><p align="center"><em>12月28日下午国内金价大幅下跌。</em></p>
 
 具体是，截至同日下午5时，富润金银珠宝公司（PNJ）和DOJI金银珠宝集团挂牌的每两SJC金条买入价与卖出价较前一交易日收盘均同步下跌110万元，买入价为1亿3040万元、卖出价1亿3440万元。
 
@@ -994,7 +994,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 据越通社报道，各职能部门必须持续开展打击走私、商业欺诈、制售假冒伪劣商品及侵犯知识产权行为的专项行动，做到不留禁区、不搞例外。政府常务副总理范家足于12月28日在国家打击走私、商业欺诈和假冒伪劣商品指委会2026年工作总结暨2027年任务部署全国视频会议上提出上述要求。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/potal-hoi-nghi-truc-tuyen-toan-quoc-tong-ket-cong-tac-phong-chong-buon-lau-gian-lan-thuong-mai-va-hang-gia-9250057-1-1884.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>政府常务副总理范家足在会上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-hoi-nghi-truc-tuyen-toan-quoc-tong-ket-cong-tac-phong-chong-buon-lau-gian-lan-thuong-mai-va-hang-gia-9250057-1-1884.jpg&q=75"></div><p align="center"><em>政府常务副总理范家足在会上发表讲话。图自越通社</em></p>
 
 据指委会统计，2026年，各职能部门共查处走私、商业欺诈和假冒伪劣商品问题15万2019起，同比增长23.08%；上缴国库金额超过24.87万亿元，同比增长61.60%；立案调查2631起，涉案人员4603名。
 
@@ -1022,7 +1022,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 大多数从河内证券交易所（HNX）转至胡志明市证券交易所（HOSE）上市交易的股票同步下跌，其中多只股票跌停。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/co-phieu-7046.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多个行业大批股票跌停。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fco-phieu-7046.jpg&q=75"></div><p align="center"><em>多个行业大批股票跌停。</em></p>
 
 12月28日，越南股市交易日遭遇大范围抛售压力。尽管部分大型市值股票上涨，但支撑力度不足以帮助VN-Index避免大幅下跌。多个行业的大批股票跌停。
 
@@ -1036,7 +1036,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 在当天交易中，外资在HOSE市场的净买入金额接近485亿元。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/co-phieu-1-6816.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fco-phieu-1-6816.jpg&q=75"></div>
 
 股市大幅下跌当日外资在HOSE市场净买入额排名。
 
@@ -1052,13 +1052,13 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 据越通社报道，越南奠边省边防部队阿巴寨（A Pa Chải）边防哨所、莲尚（Sen Thượng）边防哨所与中国江城边境管理大队、龙富分站结对共建仪式暨2026年下半年实地会谈12月28日在越中边界线上3号界碑地区举行。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/potal-tang-cuong-hop-tac-xay-dung-bien-gioi-viet-nam-trung-quoc-hoa-binh-cung-phat-trien-2-2027.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越中边防力量加强协调与合作。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-tang-cuong-hop-tac-xay-dung-bien-gioi-viet-nam-trung-quoc-hoa-binh-cung-phat-trien-2-2027.jpg&q=75"></div><p align="center"><em>越中边防力量加强协调与合作。图自越通社</em></p>
 
 这是落实《越南国防部与中国公安部关于建立口岸地区边防和陆地边境管理三级执法协调机制的合作协议》的举动；同时落实越南奠边、莱州、老街、宣光四省边防部队与中国云南省出入境边防检查总站第二十次会谈纪要的各项内容。
 
 在达成建设和平、稳定与发展边境线共同目标的基础上，双方确立了常态化协作机制，每年轮流举行两次定期业务会谈；按季度开展双边联合巡逻及法律宣传普及活动；通过热线电话保持常态化联系，并在发生紧急事件时互派联络员。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/potal-tang-cuong-hop-tac-xay-dung-bien-gioi-viet-nam-trung-quoc-hoa-binh-cung-phat-trien-1-7807.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-tang-cuong-hop-tac-xay-dung-bien-gioi-viet-nam-trung-quoc-hoa-binh-cung-phat-trien-1-7807.jpg&q=75"></div>
 
 会谈现场。图自越通社
 
@@ -1156,7 +1156,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 喜迎缤纷节庆季，"The Leading Hotels of the World" 成员酒店 The Reverie Saigon 隆重推出高端礼品系列"精华荟萃"，包含两款设计：宝玉吉祥与尚宝荣华。每一款礼盒皆经匠心打造，承载着平安、富足与兴旺的美好祝愿。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_28/67696376-3413.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>The Reverie Saigon 以 "精华荟萃" 礼盒敬献团圆佳节与富贵新春祝福</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_28%2F67696376-3413.jpg&q=75"></div><p align="center"><em>The Reverie Saigon 以 "精华荟萃" 礼盒敬献团圆佳节与富贵新春祝福</em></p>
 
 "精华荟萃"的灵感源自珍藏贵重物品与美好祝福的经典皮匣。它不仅见证馈赠的温馨瞬间，更是一件典雅的纪念珍藏，让节日团聚的喜悦历久弥存。
 
@@ -1164,13 +1164,13 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 宝玉吉祥礼盒尽显高贵华美，外覆绿色高级丝绒，衬托出以孔雀傲然尾羽为灵感的金色纹样。点睛之处在于中央绚丽的节庆画作，可随每个特别时节的主题灵活更换。盒内盛有精心甄选的佳品，如越南咖啡、饼干、蜂蜜、果干或坚果。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_28/bao-ngoc-cat-tuong-the-jade-jewel-3441.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Bảo Ngọc Cát Tường - The Jade Jewel.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_28%2Fbao-ngoc-cat-tuong-the-jade-jewel-3441.jpg&q=75"></div><p align="center"><em>Bảo Ngọc Cát Tường - The Jade Jewel.jpg</em></p>
 
 尚宝荣华礼盒：每盒 3,288,000 越盾+ 起
 
 尚宝荣华礼盒以经典复古皮箱为造型，温暖的琥珀棕底色上饰以精致的压纹图案，并缀以优雅的皮质吊牌。礼盒分为 Deluxe 尊贵版与Grandeur 臻享两款，汇聚高端产品与精选佳酿。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_28/thuong-bao-vinh-hoa-the-heirloom-case-9343.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Thượng Bảo Vinh Hoa - The Heirloom Case.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_28%2Fthuong-bao-vinh-hoa-the-heirloom-case-9343.jpg&q=75"></div><p align="center"><em>Thượng Bảo Vinh Hoa - The Heirloom Case.jpg</em></p>
 
 • Deluxe 尊贵版 ： 内含越南咖啡套装、蜂蜜、蜂蜜渍姜、果干或坚果，另有三款顶级特色与健康美味可选。
 
@@ -1192,17 +1192,17 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 2026年岁末，迎来节庆与年终聚餐的旺季，胡志明市西贡银庭餐厅以丰富多样的美食体系和私密典雅的VIP包间，成为值得考虑的用餐之选亦是年终聚餐一站式解决方案。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084555-4304-5909.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>西贡银庭——打造难忘的年终聚餐空间</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084555-4304-5909.png&q=75"></div><p align="center"><em>西贡银庭——打造难忘的年终聚餐空间</em></p>
 
 岁末之际，市中心的年终聚餐、家庭聚会及旅游接待需求持续攀升。企业客户与三代同堂的家庭，往往希望寻觅交通便利、私密性好，且菜式丰富、老少皆宜的用餐空间。 西贡银庭座落于繁华的崛起街，空间层次分明。除融合古典与现代中式建筑风格的大堂外，餐厅还设有温馨雅致、隔音良好的 VIP包间，可灵活满足家庭聚会、中型公司宴请乃至隆重商务接待的不同需求。
 
 餐厅的亮点，在于同时兼具两大菜系：传统粤菜与潮州鲜牛肉火锅。粤菜方面，宴席菜单汇聚脆皮烧鸭、蚝油焖鲍鱼、手工点心及锅气十足的热炒等名菜。今年节庆季更推出"三味精华"系列，包括鸡油菌炒凤尾大虾、川味蒜泥火箭鱿鱼及黑松露荔浦香芋扣肉，为宴席增添新意。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084600-6745-8251.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084600-6745-8251.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
 
 二楼现代风格的用餐空间，则是潮州鲜牛肉火锅爱好者的聚会之地，设有可为每位宾客提供独立锅具的 VIP包间。潮州火锅讲究食材的原味鲜美，牛肉按单现切，搭配以牛骨、甘蔗、白萝卜、胡萝卜及香草慢火熬煮八小时的清甜汤底。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084604-597-6556.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084604-597-6556.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
 
 预订生日宴专享优惠: 通过热线或线上渠道预订生日宴，且人数达2位及以上，每位宾客均可获赠寿包寓意吉祥，祝愿健康平安。
 
@@ -1210,7 +1210,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 凭借空间、食材与服务的全面用心，西贡银庭将继续作为胡志明市中心中华美食的代表之选，陪伴宾客度过岁末佳节。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084558-8247-4909.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084558-8247-4909.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
 
 西贡银庭是胡志明市中心历史悠久的中华餐厅，以传统粤菜、手工点心及潮州手切鲜牛肉火锅闻名。
 
@@ -1226,7 +1226,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 越捷航空（Vietjet）近日获全球权威品牌价值评估机构 Brand Finance 授予 “2026年全球增长最快的航空公司品牌”（Fastest-growing Airline Brand Globally 2026）称号。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvv2-8940-1190.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvv2-8940-1190.jpg&q=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
 
 根据Brand Finance发布的《2026年全球航空品牌50强》（Airlines 50 2026）报告，越捷航空的品牌价值较去年同期实现翻倍以上增长，增幅高达117%，达到9.06亿美元。这一亮眼成绩使越捷航空跻身全球增速最快的航空品牌行列，并成功入围全球最具价值航空品牌50强。Brand Finance指出，越捷航空的强劲突破得益于其国际航线网络的持续拓展、旺盛的客运需求、多元化的辅助收入来源以及卓越的运营效率。此前在2025年，越捷航空也曾入选Brand Finance东盟最具价值航空品牌榜单，并蝉联越南最具价值航空品牌。
 
@@ -1234,13 +1234,13 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 目前，越捷航空正持续拓展国际航线版图，不断加大在运营能力、技术创新及多元化服务方面的投入。公司接连斩获多项国际权威大奖，包括世界旅游大奖（World Travel Awards）颁发的“2026年亚洲领先航空品牌”、亚太航空中心（CAPA）授予的“亚洲年度低成本/混合型航空公司”，以及《世界商业展望》（World Business Outlook）颁发的2026年投资者关系与企业财务战略双料全球大奖。此外，越捷航空还连续多年获评“全球最安全航空公司”之一。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv3-9401-1900.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv3-9401-1900.jpg&q=75"></div>
 
 越捷航空的可持续发展战略再次获得国际认可，在台湾地区举办的 “ESG交通可持续发展奖” 评选中荣膺金奖
 
 谈及越捷航空在国际市场的发展战略及品牌价值提升路径，越捷航空首席执行官阮青山表示：“越捷航空正致力于转型成为一家全球化的混合型航空公司（Hybrid Airline），将高性价比优势与多元化、高品质的飞行体验有机结合。我们坚定推进国际航线网络拓展、现代化机队投资及数字化转型战略，并持续提升服务品质。这不仅是推动业务增长的坚实基础，更有助于构建可持续的品牌价值，赢得全球旅客及合作伙伴的信赖。凭借累计服务逾3亿人次旅客所积累的信任，越捷航空将继续在世界范围内连接各地目的地，承载机遇、梦想与未来。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv1-3921-9566.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv1-3921-9566.jpg&q=75"></div>
 
 越捷航空现代化机队
 
@@ -1256,7 +1256,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 12月28日上午，胡志明市教育与培训厅正式公布2027年十年级招生考试试卷结构，考试科目共三科，分别为数学、语文和英语。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075320-4629.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>附图。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075320-4629.jpg&q=75"></div><p align="center"><em>附图。</em></p>
 
 据胡志明市教育与培训厅公布，2027-2028学年十年级招生考试的组织方案及第三科考试科目具体如下：
 
@@ -1276,7 +1276,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 据越通社报道， 越南教育与培训部12月25日公布教育部门2026年十大重要成果，集中于完善体制、革新治理、保障教育公平、发展人才队伍和推进数字化转型。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/potal-ha-noi-chia-se-kinh-nghiem-dua-tieng-anh-tro-thanh-ngon-ngu-thu-hai-trong-truong-hoc-2563.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>附图。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fpotal-ha-noi-chia-se-kinh-nghiem-dua-tieng-anh-tro-thanh-ngon-ngu-thu-hai-trong-truong-hoc-2563.jpg&q=75"></div><p align="center"><em>附图。图自越通社</em></p>
 
 2026年，与教育培训领域有关的4部法律和1项《决议》同步生效，包括《教师法》、《教育法》若干条款修改补充法、《高等教育法》、《职业教育法》和2025年第十五届国会关于促进教育培训突破性发展的若干特殊机制和政策的第248号《决议》。
 
@@ -1556,7 +1556,7 @@ SJC公司亦将9999金戒指买卖双向价格均下调60万元，挂牌报买�
 
 自2027年1月1日起，守德区域全科医院将在接收濠庄区域医疗中心全部资源的基础上，正式按照“一机构、两院区”模式运营。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/trung-tam-y-te-khu-vuc-ho-tram-1299.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>濠庄区域医疗中心。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Ftrung-tam-y-te-khu-vuc-ho-tram-1299.jpg&q=75"></div><p align="center"><em>濠庄区域医疗中心。</em></p>
 
 胡志明市人委会近日颁布《决定》，将濠庄区域医疗中心并入隶属于胡志明市卫生厅的守德区域全科医院。
 

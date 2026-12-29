@@ -1,3 +1,53 @@
+### 前自由黨候選人容思程涉非法捐獻 遭新州選委會起訴
+
+*2026-12-29 11:33*
+
+新州選舉委員會 (NSW Electoral Commission) 對前自由黨候選人容思程 (Scott Yung) 提出起訴，指控他於 2019 年州選舉期間，涉嫌非法收受間接競選捐獻，並隱瞞相關資料，導致在政治捐獻及選舉開支申報中，出現虛假陳述。
+
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/3f/a4/a5a95ada4e3da8234bf4fb00be23/scott-20250226176019186993-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>ELECTION25 SEAT OF BENNELONG</em></p>
+
+前自由黨候選人容思程 (Scott Yung) ，涉嫌於 2019 年新州選舉期間收取非法間接競選捐獻等，遭新州選舉委員會 (NSW Electoral Commission) 起訴。 Source: AAP / DAN HIMBRECHTS/AAPIMAGE
+
+Published 29 December 2026 11:33 am
+
+新州選舉委員會於平安夜發表聲明，證實已經於 12 月 14 日，向雪梨南區 Sutherland 地方法院提出訴訟。
+
+根據選舉委員會聲明，容思程涉嫌違反《2018 年選舉資助法》(Electoral Funding Act 2018) 第 142 條第 3 款及第 145 條第 1 款等相關條文。
+
+指控涉及 2018 年 7 月 1 日至 2019 年 6 月 30 日期間的競選財務活動。
+
+容思程於 2019 年新州大選，代表自由黨出戰雪梨南部高嘉華 (Kogarah) 選區，挑戰當時的工黨議員、現任新州州長柯民思 (Chris Minns)。
+
+當年柯民思第一輪點票中，只領先容思程 69 票，最終憑撥票，以 1.8% 優勢勝出。
+
+新州選舉委員會表示，調查及起訴違反選舉、選舉資助法例的行為，屬於委員會的主要職責之一。
+
+委員會在聲明強調，「所有檢控決定都按照檢控政策作出，包括考慮現有證據、案件是否有合理定罪機會，以及其他公眾利益因素。」
+
+由於案件已經進入司法程序，委員會認為，為免影響司法公正，現階段不適宜進一步評論。
+
+容思程發表聲明回應，強調自己一直秉持誠實同正直的原則。
+
+他表示，今次指控涉及 2019 年州選舉期間，部份廣告與宣傳開支的申報問題。
+
+他澄清，當年涉及所謂「實物捐贈」，是他母親透過微信 (WeChat) 刊登軟銷廣告，以及一名舊朋友於 Facebook 及 Instagram 刊登的廣告。
+
+容思程表示，據他了解，涉及金額相對有限，而且不涉及法律禁止的捐贈者。他「已指示律師團隊，積極與新州選舉委員會溝通，希望可以妥善解決事件。」
+
+由於案件已經進入司法程序，他不會進一步評論。
+
+容思程於 2025 年聯邦大選，曾經代表自由黨出戰雪梨 Bennelong 選區，但不敵工黨議員拉薩爾 (Jerome Laxale)。
+
+容思程曾被視為自由黨的政治新星，但他的競選活動多次引起爭議。
+
+他過去曾經承認，在自由黨內部文件中，錯誤聲稱 2019 年州選舉前，一場有前總理何華德 (John Howard) 出席的籌款晚宴，籌得 60,000 元。他其後解釋，自己記錯籌款金額，實際籌得款項較少。
+
+《雪梨晨鋒報》(Sydney Morning Herald) 今年 3 月亦曾報道，容思程因為 2025 年聯邦大選競選開支累積巨額債務，欠自由黨超過 400,000 元。
+
+案件定於 2027 年 2 月 4 日，於 Sutherland 地方法院提訊。
+
+
+---
 ### 中企告上國際調解中心 拒澳洲收回達爾文港
 
 *2026-12-28 18:00*
@@ -98,7 +148,7 @@ Cherrie 航空公司行政總裁梅伊 (David May) 今年 10 月表示，公司�
 
 Published 28 December 2026 11:36 am
 
-Updated 23 hrs ago, 11:39 am
+Updated 1 day ago, 11:39 am
 
 聯邦政府加強打擊國家殘障保險計劃詐騙。政府公布數據顯示，2026 年 10 宗 NDIS 欺詐定罪案件中，有 9 宗判處監禁，刑期合共超過 36 年，另有七名被告已認罪，預計 2027 年判刑。
 
@@ -256,7 +306,7 @@ Updated 25 December 2026 11:07 pm
 
 生活成本持續高企，但一年一度「拆禮物日」減價優惠依然吸引不少人趁機購物。預計全國消費額將達到 16.4 億元，反映面對經濟壓力，市民仍希望把握折扣優惠，節省購物開支。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/9b/d5/dc338c9b401788b402b8c259c6b9/20241226159431440207-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Dense crowds of pedestrians fill a tree-lined city shopping street, with a large digital advertising screen displaying a black-and-white portrait of a man.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F9b%2Fd5%2Fdc338c9b401788b402b8c259c6b9%2F20241226159431440207-original.jpg&q=75"></div><p align="center"><em>Dense crowds of pedestrians fill a tree-lined city shopping street, with a large digital advertising screen displaying a black-and-white portrait of a man.</em></p>
 
 隨著零售商在「拆禮物日」推出大減價優惠，預計數以百萬計的澳洲民眾趁機外出購物。 Source: AAP / Stephen Saphore
 
@@ -308,7 +358,7 @@ Updated 26 December 2026 5:20 pm
 
 生活成本壓力依然沉重，但有調查顯示，未有影響澳洲人 2027 年假期的外遊計劃。比較機票價格、住宿費用及匯率後，哪些旅遊目的地能在 2027 年脫穎而出？
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/7c/4f/6d0a4e124a02a3c0818b4c80f34d/gettyimages-550859205.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>An aerial shot of a small city among trees and the water.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F7c%2F4f%2F6d0a4e124a02a3c0818b4c80f34d%2Fgettyimages-550859205.jpg&q=65"></div><p align="center"><em>An aerial shot of a small city among trees and the water.</em></p>
 
 有旅遊公司指出，斯里蘭卡是其中一個性價比較高的旅遊目的地。 Source: Getty / Tuul & Bruno Morandi
 
@@ -326,7 +376,7 @@ Expedia Australia 高級總監卡沙根 (Darren Karshagen) 向 SBS 新聞表示�
 
 Skyscanner 根據經濟艙票價趨勢作出的分析，發現多個目的地機票價格較一年前有所回落。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/41/6e/a87b293f40a2b37462ef7dff1190/expedia-best-value-destinations.png?w=800&ssl=1&quality=75"></div><p align="center"><em>A graph showing the travel destinations that have dropped in flight cost.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F41%2F6e%2Fa87b293f40a2b37462ef7dff1190%2Fexpedia-best-value-destinations.png&q=75"></div><p align="center"><em>A graph showing the travel destinations that have dropped in flight cost.</em></p>
 
 機票跌幅較大十個目的地。 Source: SBS
 
@@ -366,7 +416,7 @@ Expedia 數據反映出類似行為轉變，使用「經濟型住宿」篩選器
 
 維州選舉創下歷史，一名年僅 19 歲大學生成功當選，成為澳洲聯邦或州議員中，歷來最年輕，亦標誌綠黨勢力進一步擴展至工薪階層聚居的地區。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/01/7b/395d40864e7d8f1778d729fff2a8/20261213186313748642-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A woman wearing a pink headscarf speaks to the media. There are two women in the background.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F01%2F7b%2F395d40864e7d8f1778d729fff2a8%2F20261213186313748642-original.jpg&q=75"></div><p align="center"><em>A woman wearing a pink headscarf speaks to the media. There are two women in the background.</em></p>
 
 綠黨的納西姆 (Maryam Nasim) 贏得 Broadmeadows 選區議席，成為澳洲聯邦或州議員中歷來最年輕。 Source: AAP / Jay Kogler
 
@@ -388,7 +438,7 @@ Published 14 December 2026 11:10 am
 
 在 Broadmeadows 長大的綠黨上議院議員格雷-巴貝里奧 (Anasina Gray-Barberio) 表示，納西姆創下的歷史勝利，反映多元文化社區的力量。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/aa/29/eba0442e4199a5b4f430f3becdd2/20261213181987408592-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A woman in a pink headscarf speaks to the media at a press conference on a suburban street.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Faa%2F29%2Feba0442e4199a5b4f430f3becdd2%2F20261213181987408592-original.jpg&q=75"></div><p align="center"><em>A woman in a pink headscarf speaks to the media at a press conference on a suburban street.</em></p>
 
 納西姆 (Maryam Nasim) 表示，今次勝選向與她背景相似的年輕人證明，他們「理應在政壇佔一席位」。 Source: AAP / Jay Kogler
 
@@ -420,7 +470,7 @@ Published 14 December 2026 11:10 am
 
 一名男子被指為中國政府從事間諜活動，包括監視澳洲官員和香港民主活動人士，因涉嫌外國干預罪行被捕。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/cb/2a/3722033a4825b3931cc1edaeb73d/spy-presser.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&q=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
 
 聯邦警察負責國家安全的副警務處長西雷克。 Source: AAP / Mick Tsikas
 
@@ -456,7 +506,7 @@ Published 8 December 2026 5:26 pm
 
 一名中國太陽能公司經理涉嫌將現金藏在茶葉禮盒內，企圖賄賂聯邦公職人員，被判囚 12 個月，刑期獲暫緩執行。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/74/d6/1a05218b497e921f1500b783a623/untitled.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F74%2Fd6%2F1a05218b497e921f1500b783a623%2Funtitled.jpg&q=75"></div>
 
 被告在雪梨國際機場準備離境時被捕，之後被引渡到昆州。 Credit: AFP/Queensland Police
 
@@ -1367,38 +1417,6 @@ Presented by Aaron Wan
 此外，新州緊急服務部預計，過去星期三 (12 月 23 日) 風暴造成的善後工作將持續至周六 (12 月 26日)。當局早前接獲數百宗求助電話，涉及供電電線受損，增加清理工作的難度。
 
 發言人 Andrew Edmunds 表示，Hornsby、雪梨市中心及 Parramatta 是受影響最嚴重地區，清理工作仍需時間。
-
-
----
-### 塔州近27年最嚴重船難五人死 包括三名兒童
-
-*2026-12-25 14:31*
-
-星期三在塔州 Launceston 附近海面遇上風浪後，失蹤的三名兒童及兩名成人遺體，相信已尋獲。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F23%2F71%2Fb66f0dc547b1bf2d8a14d9d79777%2F20241003187316574570-original.jpg&q=75"></div>
-
-塔州警方指揮官 Jason Elmer 負責與媒體溝通，更新案件進度。 Source: AAP / ETHAN JAMES
-
-Published 25 December 2026 2:31 pm
-
-Updated 25 December 2026 11:15 pm
-
-Presented by Aaron Wan
-
-這是塔州自 1999 年以來，最嚴重休閒船隻事故。
-
-塔州緊急服務部門昨日 (12 月 24 日) 發現三名兒童遺體，分別是 11、12 和 14 歲。今天 (12 月 25 日) 再找到兩名分別 57 及 62 歲男子，二人是兄弟關係。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F2a%2Fac%2F530c3a2e4298b8e05cdd2b739625%2F20230801001826578320-original.jpg&q=75"></div>
-
-圖為捕捉岩龍蝦概況。 Source: AAP / JAMES ROSS
-
-兩名男死者於星期三，帶同三名兒童由 Launceston 出發，前往塔州東面 Bicheno 鎮沿岸一帶檢查捕捉岩龍蝦的籠網 (cray pots)。
-
-警方表示，清早重新展開搜索行動，早上 6 時 15 分於 Bicheno 北面 Four Mile Creek，先找到其中一名男子遺體，再於 9 時在南面找到另一人。雖然遺體未被正式辨認，但相信這兩天尋獲的五具遺骸，屬於該五名失蹤者。
-
-據悉，三名兒童中，12 歲和 14 歲兩人為兄弟關係，而三名兒童均由兩名成年死者中，其中一人及其妻子照顧。這宗慘劇將交由死因庭調查。
 
 
 ---

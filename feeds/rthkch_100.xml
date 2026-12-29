@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-29T07:52:00+08:00</updated>
+  <updated>2026-12-29T08:27:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,23 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883205-20261229.htm</id>
+    <title>日韓股市初段升近1%或以上</title>
+    <updated>2026-12-29T08:27:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883205_1_20261229082657.jpg&q=75"/>
+</p>
+<p>日經平均指數較早時報60460點，升512點，升幅0.86%。（交易所圖片）
+</p>
+<p>日本和韓國股市在開市初段升近1%或以上。 日經平均指數較早時報60460點，升512點，升幅0.86%。 首爾綜合指數報5198點，升59點，升幅1.16%。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883205-20261229.htm"/>
+    <summary>日本和韓國股市在開市初段升近1%或以上。 日經平均指數較早時報60460點，升512點，升幅0.86%。 首爾綜合指數報5198點，升59點，升幅1.16%。 編輯：張詩民</summary>
+    <published>2026-12-29T08:27:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883204-20261229.htm</id>
     <title>《環看天下》：美軍打擊古巴無人機設施　特朗普警告勿反擊</title>
-    <updated>2026-12-29T07:52:00+08:00</updated>
+    <updated>2026-12-28T23:52:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883204_1_20261229075235.jpg&q=75"/>
 </p>
 <p>美國向古巴發動精準軍事打擊，總統特朗普表示，行動摧毀位於哈瓦那港的軍事設施與海軍造船廠。（路透社）
@@ -27,7 +41,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883203-20261229.htm</id>
     <title>據報曼聯對下月出售阿麥迪亞路持開放態度</title>
-    <updated>2026-12-29T07:49:00+08:00</updated>
+    <updated>2026-12-28T23:49:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883203_1_20261229074915.jpg&q=75"/>
 </p>
 <p>據報曼聯對下個月出售翼鋒阿麥迪亞路持開放態度。（路透社資料圖片）
@@ -1386,19 +1400,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883076-20261228.htm"/>
     <summary>天文台在早上11時45分，取消寒冷天氣警告。 編輯：盧曉珊</summary>
     <published>2026-12-28T11:48:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883074-20261228.htm</id>
-    <title>除夕煙花去年逾40萬人次觀賞警料今年相若　籲勿集中皇崗過關</title>
-    <updated>2026-12-28T10:18:05.513064+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883074_1_20261228124334.jpg&q=75"/>
-</p>
-<p>警方表示，參考去年有逾40萬人次在港九觀賞煙花匯演，相信今年規模相若，或有約數十萬人次。（郭志強攝）
-</p>
-<p>除夕夜維港兩岸將有跨年倒數煙花匯演。警方表示，參考去年有逾40萬人次在港九觀賞煙花匯演，相信今年規模相若，或有約數十萬人次。 運輸署特別提醒，除夕夜亦有兩個大型跨年演唱會分別於紅館及啟德體育園舉行，觀眾在演唱會完結後，如須隨即返回內地，可經羅湖口岸返回深圳，並留意開往羅湖的尾班車時間。 署方又表示，紅館及啟德體育園當晚設有特別散場巴士服務，包括城巴 SP12由啟德體育園開往皇崗口岸；九巴 270R將由紅館開往粉嶺，途中經新田，旅客可於新田轉乘九巴NB73往皇崗口岸。兩個演唱會如常設有散場跨境巴士服務，接載旅客經皇崗口岸或深圳灣口岸返回內地。 為疏導除夕跨年倒數後的跨境人流及車流，署方表示，其中因應羅湖口岸開放時間延長，往羅湖站尾班車將延至元旦日凌晨1時56分由金鐘站開出，相信可吸引部分乘坐跨境客車過關旅客改乘鐵路，紓緩陸路口岸壓力。另外，深圳灣口岸實施24小時通關，可為凌晨過關跨境客車提供選擇，避免車輛過分集中於皇崗口岸導致擠塞。 針對跨境白牌車問題，警方強調一直持續執法，並提醒有關人士非法載客取酬絕非輕微違法行為，違例者很大機會面臨監禁等。警方預期，跨年期間各口岸人多車多，再次呼籲善用公共交通服務。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883074-20261228.htm"/>
-    <summary>除夕夜維港兩岸將有跨年倒數煙花匯演。警方表示，參考去年有逾40萬人次在港九觀賞煙花匯演，相信今年規模相若，或有約數十萬人次。 運輸署特別提醒，除夕夜亦有兩個大型跨年演唱會分別於紅館及啟德體育園舉行，觀眾在演唱會完結後，如須隨即返回內地，可經...</summary>
-    <published>2026-12-28T11:42:00+08:00</published>
   </entry>
 </feed>
