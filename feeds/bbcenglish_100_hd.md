@@ -80,7 +80,7 @@ The pair have been held in Iran since January 2025, after being sentenced to 10 
 ---
 ### One of the few dogs in the world to wear contact lenses qualifies for Crufts
 
-*2026-12-28 21:34*
+*2026-12-29 07:13*
 
 Working bearded collie Shahla was facing retirement three years ago, now she's competing at Crufts.
 
@@ -102,7 +102,7 @@ The US president's rationale for the attack will be tested in the weeks ahead, w
 
 
 ---
-### What we know so far about US attack on Cuba
+### Why has the US struck Cuba and what do we know so far?
 
 *2026-12-29 05:18*
 
@@ -118,11 +118,11 @@ Top Democrats say they are unsatisfied with the Trump administration's justifica
 
 
 ---
-### Cross-party MPs urge Burnham to condemn US strike on Cuba
+### Samantha Morton says being in The Odyssey 'has changed my life'
 
-*2026-12-28 21:49*
+*2026-12-29 04:56*
 
-The group of MPs and peers say the US strike on Havana "bypasses the international rule of law".
+"I feel like the cat who's got the cream," says the actress, who's been nominated for a Golden Globe for her role.
 
 
 ---
@@ -134,14 +134,6 @@ Your guide to five gadgets set to launch next year, alongside some major expecte
 
 
 ---
-### Samantha Morton says being in The Odyssey 'has changed my life'
-
-*2026-12-29 04:56*
-
-"I feel like the cat who's got the cream," says the actress, who's been nominated for a Golden Globe for her role.
-
-
----
 ### How Canada is turning its cultural hits into a soft power play
 
 *2026-12-29 00:08*
@@ -150,9 +142,9 @@ From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026,
 
 
 ---
-### I travelled six hours a day to watch my husband die
+### I travelled six hours a day by bus to watch my husband die
 
-*2026-12-28 21:34*
+*2026-12-29 07:10*
 
 Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.
 
@@ -160,7 +152,7 @@ Lack of end-of-life rural hospital care cost Eileen Jones time with her husband,
 ---
 ### The Papers: Trump's 'Cuban missile crisis' condemned
 
-*2026-12-29 03:46*
+*2026-12-29 06:13*
 
 Tuesday's papers are dominated by Donald Trump's air strikes on Cuba, and his warnings that more action may come.
 
@@ -222,14 +214,6 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### Stokesian Sonny shows he can handle the heat
-
-*2026-12-28 19:06*
-
-As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.
-
-
----
 ### Second seed Van Veen out after superb Gurney comeback
 
 *2026-12-28 23:10*
@@ -238,27 +222,35 @@ Second seed Gian van Veen is out of the PDC World Championship after a stunning 
 
 
 ---
+### Smith keeps Australia afloat against New Zealand - third Test scorecard
+
+*2026-12-25*
+
+Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.
+
+
+---
+### The Welshman trying to improve world's second-worst team
+
+*2026-12-29 04:45*
+
+After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.
+
+
+---
+### Youth, exits and a left-side issue - Arsenal's transfer dilemmas
+
+*2026-12-29 06:53*
+
+BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.
+
+
+---
 ### Horner in the running to be Ferrari team boss
 
 *2026-12-28 16:25*
 
 Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.
-
-
----
-### Everton owners at heart of crisis - but Moyes must also take blame
-
-*2026-12-28 19:25*
-
-Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.
-
-
----
-### Sutton's predictions v superstar DJ Paul Oakenfold
-
-*2026-12-28 16:21*
-
-BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.
 
 
 ---

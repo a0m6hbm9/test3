@@ -1,3 +1,67 @@
+### 【内阁小改组】法迪拉续留任 成我国唯一副揆
+
+*2026-12-29 07:37｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FWATERMARK-TVS-DO-NOT-DELETE-2026-11-15T152210.118.jpg&q=75"></div>
+
+（怡保29日讯）首相拿督斯里安华今日宣布联邦内阁小幅改组，原任副首相拿督阿玛法迪拉尤索夫继续留任，成为我国目前唯一副首相。
+
+他指出，他昨日在柔佛新山巴西柏兰宜王宫觐见国家元首苏丹依布拉欣陛下时，有关人事安排已获得陛下御准。
+
+安华今日在怡保召开记者会，宣布联邦内阁小改组时，如是表示。
+
+同时，他透露，他已建议由早前辞去副首相职务的国阵兼巫统主席拿督斯里阿末扎希，出任首相署部长，负责由首相指定的特别事务。
+
+他说，若阿末扎希接受这项委任，就必须重新在国家元首面前宣誓就职，并以首相署部长身份重返内阁。
+
+安华指出，有关委任建议已获得国家元首御准，但截至目前，尚未收到阿末扎希是否接受新职的明确答复。
+
+
+---
+### 6国阵部长暂获留任 安华限年底前表态去留
+
+*2026-12-29 07:33｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-29T114033.975.png&q=75"></div>
+
+（怡保29日讯）首相拿督斯里安华宣布，目前仍在任的6名国阵部长暂时维持原职，但必须在12月31日之前明确表态是否继续留任，否则将被视为自动放弃部长职位。
+
+他指出，政府有必要为有关部长去留设下明确期限，以便完成后续内阁人事安排，确保新任部长能于明年1月初顺利宣誓就职。
+
+安华今日在怡保召开记者会，宣布联邦内阁小幅改组时，如是指出。
+
+他透露，他昨日觐见国家元首时，已就此事向陛下禀报，并表明有关问题不宜继续拖延，必须在明确的期限内作出决定。
+
+不过，他表示，据目前掌握的情况，多数仍在任的国阵部长似乎倾向继续留任。
+
+
+---
+### 安华感谢砂沙力挺 共保国家政局稳定
+
+*2026-12-29 07:28｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T210334.953.png&q=75"></div>
+
+（怡保29日讯）首相拿督斯里安华感谢沙巴和砂拉越盟党，在有人企图动摇政局时，依然选择与团结政府并肩同行。
+
+他强调，沙砂盟党的支持和信任，对维护政局稳定至关重要，让政府能安心施政，专注推动国家发展及改善人民福祉。
+
+安华表示，尽管政府本着团结与协商精神，给予各方充足发挥空间，但仍有人企图推翻政府，强行推动政权更迭。
+
+“这并没有阻止他们企图推翻政府、强行换政府的目的，我大概知道他们的盘算，他们以为获得支持，获得半岛政党，尤其包括沙巴和砂政党支持，所以我要在这里说，我向砂沙盟党的忠诚致敬，感谢他们与我们同在。”
+
+也是公正党主席的安华，昨晚与霹雳州公正党领袖及基层交流会上致词时，这么说。
+
+他强调，团结政府目前依然掌握多数支持，理应获准继续执政直到任期届满。
+
+针对提前举行大选的建议，安华透露，目前有各种日期提议，包括今年12月至明年4月。
+
+不过他重申，政府当下的首要任务，依然是持续推进发展议程、维护人民福祉，以及巩固国家经济。
+
+安华也补充，任何解散国会的建议，都必须由首相提呈国家元首御准。
+
+
+---
 ### 摩拉端基建逐步完善 阿邦佐促呈发展清单
 
 *2026-12-29 04:32｜Siaw Yan*
@@ -47,6 +111,164 @@
 阿邦佐哈里表示，扩大免费高等教育政策的受惠范围，是砂政府致力于培养更多具备高学历及专业技能的本地人才的举措之一。
 
 他强调，这项举措对于培育优质人力资本至关重要，不仅有助于提升砂拉越现有资源的附加价值，也能满足砂新经济发展对专业人才的需求。
+
+
+---
+### Tiong harap Henry bertenang, pertimbang semula peletakan jawatan
+
+*2026-12-28 09:27｜Madeline Dugat*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T171851.400.png&q=75"></div>
+
+KUCHING, 28 Dis: Presiden Parti Demokratik Progresif (PDP), Datuk Seri Tiong King Sing berharap Datuk Henry Harry Jinep bertenang dan mempertimbangkan semula keputusannya meletakkan jawatan sebagai timbalan presiden parti itu.
+
+Tiong berkata, beliau kesal dengan keputusan berkenaan, namun berharap Henry memberi ruang kepada parti untuk meneliti langkah seterusnya.
+
+“Saya kesal Henry meletakkan jawatan sebagai timbalan presiden. Saya berharap beliau dapat bertenang dan mempertimbangkan semula keputusannya.
+
+“Selepas itu, kita akan melihat langkah seterusnya yang boleh diambil,” katanya.
+
+Beliau berkata demikian kepada pemberita selepas Mesyuarat Majlis Kepimpinan Tertinggi Gabungan Parti Sarawak (GPS) di Ibu Pejabat Parti Pesaka Bumiputera Bersatu (PBB), hari ini.
+
+Menurut Tiong, pejabat PDP telah menerima surat peletakan jawatan berkenaan dan perkara itu akan dibawa ke mesyuarat majlis tertinggi parti untuk perbincangan lanjut.
+
+Mengulas kedudukan Henry dalam pembentukan Kabinet Sarawak, beliau menjelaskan bahawa PDP sebelum ini telah mencadangkan nama Henry untuk mengisi jawatan menteri penuh.
+
+Katanya, cadangan itu selaras dengan permintaan PDP untuk mendapatkan satu jawatan menteri penuh dan dua jawatan timbalan menteri dalam barisan pentadbiran negeri.
+
+Bagaimanapun, Tiong menegaskan bahawa pelantikan anggota kabinet merupakan hak prerogatif Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg.
+
+“Henry Jinep telah dicadangkan untuk mengisi jawatan menteri penuh. Namun, Premier mempunyai hak untuk memilih individu yang difikirkan sesuai bagi mengisi jawatan berkenaan dan kita perlu menghormati keputusan yang telah dibuat,” ujarnya.
+
+Dalam pada itu, Tiong berkata, PDP perlu mengambil kira kedudukan parti yang mempunyai enam kerusi Dewan Undangan Negeri (DUN), dengan lima wakil berada di peringkat negeri selepas beliau berkhidmat di peringkat Persekutuan.
+
+Menurutnya, parti itu menerima tiga jawatan dalam barisan Kabinet Sarawak, bersamaan kira-kira 50 peratus daripada jumlah wakil DUN PDP.
+
+Mengulas kemungkinan berlaku pergolakan dalaman susulan peletakan jawatan Henry, Tiong menafikan perkara itu dan menegaskan tiada konflik dalam parti.
+
+Beliau turut mengingatkan bahawa Henry masih memegang jawatan timbalan menteri dan boleh meneruskan tanggungjawab dalam pentadbiran kerajaan negeri.
+
+Terdahulu, Henry mengumumkan peletakan jawatannya sebagai Timbalan Presiden PDP susulan pengumuman barisan Kabinet Sarawak bagi penggal 2026–2030.-TVS
+
+
+---
+### Abang Johari mahu keperluan pembangunan Muara Tuang dikenal pasti
+
+*2026-12-28 14:45｜Ahmad Burhanuddin*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222926.559.png&q=75"></div>
+
+KOTA SAMARAHAN, 28 Dis: Ahli Dewan Undangan Negeri (ADUN) Muara Tuang, Dr Dayang Nurfizawati Abang Abdul Karim diminta mengemukakan senarai keperluan pembangunan di kawasan itu untuk diteliti dan diberi perhatian oleh Kerajaan Sarawak.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, Kerajaan Sarawak bersedia meneliti setiap keperluan yang dikenal pasti bagi memastikan kemudahan asas dan infrastruktur diperlukan penduduk dapat disediakan secara berperingkat.
+
+“Bagi Muara Tuang, perkara itu terpulang kepada wakil rakyat baharu. Beliau mengetahui perkara yang masih kurang di kawasannya. Senaraikan sahaja dan kita akan mengaturnya,” katanya.
+
+Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
+
+Menurut Abang Johari, antara keutamaan pembangunan yang boleh diberi perhatian termasuk menaik taraf jalan raya, membina dewan dan menyediakan kemudahan infrastruktur lain yang diperlukan penduduk.
+
+Katanya, Kerajaan Sarawak mempunyai peruntukan bagi melaksanakan projek pembangunan dan akan terus meningkatkan jumlah peruntukan berkenaan dari tahun ke tahun mengikut keperluan.
+
+“Kerajaan kita sememangnya mempunyai peruntukan dan kita akan meningkatkannya dari tahun ke tahun secara berperingkat,” ujarnya.
+
+Dalam pada itu, Abang Johari turut menyentuh latar belakang profesional Dr Dayang Nurfizawati atau lebih dikenali sebagai Dr Fifi yang mempunyai pengalaman dalam industri minyak dan gas antarabangsa.
+
+Beliau berharap pengalaman dan kepakaran yang dimiliki wakil rakyat berkenaan dapat dimanfaatkan untuk membawa pembangunan dan meningkatkan kesejahteraan masyarakat di kawasan Muara Tuang.-TVS
+
+
+---
+### Pendidikan percuma anak Sarawak di UNIMAS semakin hampir direalisasikan
+
+*2026-12-28 14:21｜Ahmad Burhanuddin*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222009.784.png&q=75"></div>
+
+KOTA SAMARAHAN, 28 Dis: Hasrat Kerajaan Sarawak untuk memperluaskan kemudahan pendidikan tinggi percuma kepada anak Sarawak yang melanjutkan pengajian di Universiti Malaysia Sarawak (UNIMAS) semakin hampir menjadi kenyataan.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, rundingan berhubung perkara itu sedang berlangsung dan menunjukkan perkembangan positif ke arah membolehkan Kerajaan Sarawak membiayai kos pengajian anak tempatan di universiti berkenaan.
+
+“Kita sedang mengadakan rundingan dan sekiranya berjalan lancar, kemungkinan pengajian anak Sarawak di UNIMAS juga akan dibiayai oleh Kerajaan Sarawak.
+
+“Perkara ini sudah semakin hampir dan itulah yang saya berani umumkan malam ini,” katanya.
+
+Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
+
+Menurutnya, Kerajaan Sarawak memperuntukkan RM250 juta tahun ini bagi membiayai pengajian anak Sarawak di peringkat universiti termasuk di Universiti Teknologi Swinburne dan Universiti Curtin.
+
+Katanya, inisiatif berkenaan terbuka kepada anak Sarawak tanpa mengira latar belakang, dengan Kerajaan Sarawak menanggung kos pengajian mereka di institusi terbabit.
+
+“Tanpa mengira latar belakang, apabila anak Sarawak memasuki universiti berkenaan, mereka dapat mengikuti pengajian secara percuma kerana kerajaan akan membiayai pengajian mereka,” ujarnya.
+
+Abang Johari berkata, peluasan kemudahan pendidikan percuma itu merupakan sebahagian daripada komitmen Kerajaan Sarawak untuk melahirkan lebih ramai tenaga kerja tempatan berpendidikan tinggi dan berkemahiran.
+
+Menurutnya, usaha berkenaan penting bagi membangunkan modal insan berkualiti yang mampu menambah nilai kepada sumber negeri, sekali gus memenuhi keperluan tenaga pakar dalam mendepani perkembangan ekonomi baharu Sarawak.-TVS
+
+
+---
+### 砂新内阁重塑经济布局 施政思维从守财转造财
+
+*2026-12-28 10:08｜更新：2026-12-28 10:15｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-28-181507.png&q=75"></div>
+
+（古晋28日讯）砂新内阁大幅重组，不仅涉及人事调整及部门职权重新分配，更释放出砂未来经济发展与治理模式转型的重要信号。
+
+时事评论员沈铂斯认为，这次内阁布局最核心的信号，在于砂政府正朝向企业化及项目导向的治理模式迈进，而砂总理拿督巴丁宜丹斯里阿邦佐哈里将财政事务交由砂副总理拿督阿玛道格拉斯掌管，自己则专注于能源及新经济领域，也反映其施政思维正从过去的“守财”，转向更积极的“造财”。
+
+沈铂斯今日接受本台记者访问时指出，过去砂总理兼任财政部长，主要着重于掌握整体财政大局及管理政府资源。然而，随着砂迈入新经济发展阶段，阿邦佐哈里此次重新调整职权分配，显然有意将更多精力投入具备长远经济潜力的领域。
+
+“现在阿邦佐把财政和基本建设事务交给道格拉斯，自己直接掌管能源、砂石油公司、绿色经济及砂未来主权财富基金。说白了，就是从‘守财’转向‘造财’。”
+
+沈铂斯指出，随着数码及通讯事务独立成为一个新部门，砂政府未来五年的经济发展方向也更加明确。
+
+他认为，砂未来将不再只是依赖传统基本设施建设及天然资源出口，而是进一步通过新能源、绿色经济及数码科技等领域，创造实际经济效益，加快落实《2030年后冠病疫情发展策略》。
+
+“这也意味着，砂政府的施政重点将不仅局限于传统发展建设，更着重于如何将现有资源及产业优势，转化为可持续的经济收益与长远发展动力。”
+
+内阁扩编考验行政效率 绩效评估确保政策落实
+
+不过，沈铂斯也提醒，随着内阁阵容扩大、部门分工日益细化，跨部门之间的行政协调及政策执行效率，将成为新内阁必须面对的挑战。
+
+他指出，更明确的部门分工有助于各部门专注于不同发展领域，但若缺乏有效协调机制，也可能增加行政成本，甚至影响政策落实速度。
+
+他认为，阿邦佐哈里宣布将在明年首季对新内阁成员进行关键绩效指标（KPI）评估，正是意识到内阁扩编后可能面对的行政效率问题。
+
+“部门越分越细，行政协调的难度也会跟着上升。提前进行绩效评估，就是为了防止团队扩大之后，效率反而变慢。”
+
+沈铂斯认为，新内阁能否发挥部门重组的预期效益，关键不仅在于人事布局及职权分配，更在于各部门能否有效协调、落实政策，并将砂经济发展蓝图转化为实际成果。
+
+
+---
+### Lepas jawatan demi menjaga imej dan reputasi parti
+
+*2026-12-28 11:55｜Izzah Kamilah Yunus*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T185155.790.png&q=75"></div>
+
+KUCHING, 28 Dis: Keputusan Datuk Henry Harry Jinep melepaskan jawatan sebagai Timbalan Presiden Parti Demokratik Progresif (PDP) dibuat bagi menjaga imej dan reputasi parti susulan pelantikan Datuk Dr Penguang Manggil sebagai menteri penuh dalam Kabinet Sarawak baharu.
+
+Henry berkata, keputusan itu juga bertujuan memberi ruang kepada Penguang mengambil alih kedudukan kepimpinan parti agar dapat bekerjasama dengan Presiden PDP, Datuk Seri Tiong King Sing dalam memperkukuh organisasi berkenaan.
+
+“Untuk menjaga imej dan reputasi parti, saya mengundur diri bagi memberi peluang kepada menteri penuh, Datuk Dr Penguang Manggil (Menteri Pelancongan, Seni dan Budaya) untuk mengambil alih pucuk pimpinan supaya beliau mempunyai platform yang kukuh sebagai menteri penuh, sekali gus boleh bekerjasama dengan presiden.
+
+“Ia akan nampak lebih pelik seolah-olah timbalan presiden akan mengangkat sumpah sebagai timbalan menteri, manakala naib presiden kanan akan mengangkat sumpah sebagai menteri penuh. Jadi, ia akan mengundang kekeliruan dan persepsi yang tidak baik terhadap parti,” katanya.
+
+Beliau berkata demikian ketika ditemui pemberita pada sidang media di sini, hari ini.
+
+Mengulas dakwaan bahawa peletakan jawatan itu berpunca daripada rasa kecewa kerana tidak dilantik sebagai menteri penuh, Henry menafikan perkara berkenaan.
+
+Sebaliknya, beliau menegaskan keputusan itu dibuat atas pertimbangan kepentingan parti dan telah disampaikan kepada Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg pada 26 Disember lalu.
+
+“Jadi, kita perlu memberi ruang dan menyesuaikan diri dengan keadaan semasa. Politik memerlukan fleksibiliti dan bukannya ketegaran.
+
+“Politik perlu bersifat dinamik dan kita tidak boleh terlalu kaku serta tidak fleksibel kerana keadaan sentiasa berubah. Kita harus menyesuaikan diri dengan situasi. Jika terlalu kaku dan tidak fleksibel, ia boleh menyebabkan perpecahan dalam perpaduan parti,” ujarnya.
+
+Henry turut memaklumkan bahawa beliau telah menyampaikan sendiri hasratnya kepada Penguang dan menyarankan supaya beliau meneruskan peranan kepimpinan bersama Presiden PDP bagi memperkukuh parti serta jentera menjelang pilihan raya akan datang.
+
+Semalam, Henry mengumumkan peletakan jawatannya sebagai Timbalan Presiden PDP berkuat kuasa serta-merta.
+
+Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepada Presiden PDP, Datuk Seri Tiong King Sing.-TVS
 
 
 ---
@@ -134,164 +356,6 @@
 
 
 ---
-### Tiong harap Henry bertenang, pertimbang semula peletakan jawatan
-
-*2026-12-28 09:27｜Madeline Dugat*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T171851.400.png&q=75"></div>
-
-KUCHING, 28 Dis: Presiden Parti Demokratik Progresif (PDP), Datuk Seri Tiong King Sing berharap Datuk Henry Harry Jinep bertenang dan mempertimbangkan semula keputusannya meletakkan jawatan sebagai timbalan presiden parti itu.
-
-Tiong berkata, beliau kesal dengan keputusan berkenaan, namun berharap Henry memberi ruang kepada parti untuk meneliti langkah seterusnya.
-
-“Saya kesal Henry meletakkan jawatan sebagai timbalan presiden. Saya berharap beliau dapat bertenang dan mempertimbangkan semula keputusannya.
-
-“Selepas itu, kita akan melihat langkah seterusnya yang boleh diambil,” katanya.
-
-Beliau berkata demikian kepada pemberita selepas Mesyuarat Majlis Kepimpinan Tertinggi Gabungan Parti Sarawak (GPS) di Ibu Pejabat Parti Pesaka Bumiputera Bersatu (PBB), hari ini.
-
-Menurut Tiong, pejabat PDP telah menerima surat peletakan jawatan berkenaan dan perkara itu akan dibawa ke mesyuarat majlis tertinggi parti untuk perbincangan lanjut.
-
-Mengulas kedudukan Henry dalam pembentukan Kabinet Sarawak, beliau menjelaskan bahawa PDP sebelum ini telah mencadangkan nama Henry untuk mengisi jawatan menteri penuh.
-
-Katanya, cadangan itu selaras dengan permintaan PDP untuk mendapatkan satu jawatan menteri penuh dan dua jawatan timbalan menteri dalam barisan pentadbiran negeri.
-
-Bagaimanapun, Tiong menegaskan bahawa pelantikan anggota kabinet merupakan hak prerogatif Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg.
-
-“Henry Jinep telah dicadangkan untuk mengisi jawatan menteri penuh. Namun, Premier mempunyai hak untuk memilih individu yang difikirkan sesuai bagi mengisi jawatan berkenaan dan kita perlu menghormati keputusan yang telah dibuat,” ujarnya.
-
-Dalam pada itu, Tiong berkata, PDP perlu mengambil kira kedudukan parti yang mempunyai enam kerusi Dewan Undangan Negeri (DUN), dengan lima wakil berada di peringkat negeri selepas beliau berkhidmat di peringkat Persekutuan.
-
-Menurutnya, parti itu menerima tiga jawatan dalam barisan Kabinet Sarawak, bersamaan kira-kira 50 peratus daripada jumlah wakil DUN PDP.
-
-Mengulas kemungkinan berlaku pergolakan dalaman susulan peletakan jawatan Henry, Tiong menafikan perkara itu dan menegaskan tiada konflik dalam parti.
-
-Beliau turut mengingatkan bahawa Henry masih memegang jawatan timbalan menteri dan boleh meneruskan tanggungjawab dalam pentadbiran kerajaan negeri.
-
-Terdahulu, Henry mengumumkan peletakan jawatannya sebagai Timbalan Presiden PDP susulan pengumuman barisan Kabinet Sarawak bagi penggal 2026–2030.-TVS
-
-
----
-### Abang Johari mahu keperluan pembangunan Muara Tuang dikenal pasti
-
-*2026-12-28 14:45｜Ahmad Burhanuddin*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222926.559.png&q=75"></div>
-
-KOTA SAMARAHAN, 28 Dis: Ahli Dewan Undangan Negeri (ADUN) Muara Tuang, Dr Dayang Nurfizawati Abang Abdul Karim diminta mengemukakan senarai keperluan pembangunan di kawasan itu untuk diteliti dan diberi perhatian oleh Kerajaan Sarawak.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, Kerajaan Sarawak bersedia meneliti setiap keperluan yang dikenal pasti bagi memastikan kemudahan asas dan infrastruktur diperlukan penduduk dapat disediakan secara berperingkat.
-
-“Bagi Muara Tuang, perkara itu terpulang kepada wakil rakyat baharu. Beliau mengetahui perkara yang masih kurang di kawasannya. Senaraikan sahaja dan kita akan mengaturnya,” katanya.
-
-Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
-
-Menurut Abang Johari, antara keutamaan pembangunan yang boleh diberi perhatian termasuk menaik taraf jalan raya, membina dewan dan menyediakan kemudahan infrastruktur lain yang diperlukan penduduk.
-
-Katanya, Kerajaan Sarawak mempunyai peruntukan bagi melaksanakan projek pembangunan dan akan terus meningkatkan jumlah peruntukan berkenaan dari tahun ke tahun mengikut keperluan.
-
-“Kerajaan kita sememangnya mempunyai peruntukan dan kita akan meningkatkannya dari tahun ke tahun secara berperingkat,” ujarnya.
-
-Dalam pada itu, Abang Johari turut menyentuh latar belakang profesional Dr Dayang Nurfizawati atau lebih dikenali sebagai Dr Fifi yang mempunyai pengalaman dalam industri minyak dan gas antarabangsa.
-
-Beliau berharap pengalaman dan kepakaran yang dimiliki wakil rakyat berkenaan dapat dimanfaatkan untuk membawa pembangunan dan meningkatkan kesejahteraan masyarakat di kawasan Muara Tuang.-TVS
-
-
----
-### 砂新内阁重塑经济布局 施政思维从守财转造财
-
-*2026-12-28 10:08｜更新：2026-12-28 10:15｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-28-181507.png&q=75"></div>
-
-（古晋28日讯）砂新内阁大幅重组，不仅涉及人事调整及部门职权重新分配，更释放出砂未来经济发展与治理模式转型的重要信号。
-
-时事评论员沈铂斯认为，这次内阁布局最核心的信号，在于砂政府正朝向企业化及项目导向的治理模式迈进，而砂总理拿督巴丁宜丹斯里阿邦佐哈里将财政事务交由砂副总理拿督阿玛道格拉斯掌管，自己则专注于能源及新经济领域，也反映其施政思维正从过去的“守财”，转向更积极的“造财”。
-
-沈铂斯今日接受本台记者访问时指出，过去砂总理兼任财政部长，主要着重于掌握整体财政大局及管理政府资源。然而，随着砂迈入新经济发展阶段，阿邦佐哈里此次重新调整职权分配，显然有意将更多精力投入具备长远经济潜力的领域。
-
-“现在阿邦佐把财政和基本建设事务交给道格拉斯，自己直接掌管能源、砂石油公司、绿色经济及砂未来主权财富基金。说白了，就是从‘守财’转向‘造财’。”
-
-沈铂斯指出，随着数码及通讯事务独立成为一个新部门，砂政府未来五年的经济发展方向也更加明确。
-
-他认为，砂未来将不再只是依赖传统基本设施建设及天然资源出口，而是进一步通过新能源、绿色经济及数码科技等领域，创造实际经济效益，加快落实《2030年后冠病疫情发展策略》。
-
-“这也意味着，砂政府的施政重点将不仅局限于传统发展建设，更着重于如何将现有资源及产业优势，转化为可持续的经济收益与长远发展动力。”
-
-内阁扩编考验行政效率 绩效评估确保政策落实
-
-不过，沈铂斯也提醒，随着内阁阵容扩大、部门分工日益细化，跨部门之间的行政协调及政策执行效率，将成为新内阁必须面对的挑战。
-
-他指出，更明确的部门分工有助于各部门专注于不同发展领域，但若缺乏有效协调机制，也可能增加行政成本，甚至影响政策落实速度。
-
-他认为，阿邦佐哈里宣布将在明年首季对新内阁成员进行关键绩效指标（KPI）评估，正是意识到内阁扩编后可能面对的行政效率问题。
-
-“部门越分越细，行政协调的难度也会跟着上升。提前进行绩效评估，就是为了防止团队扩大之后，效率反而变慢。”
-
-沈铂斯认为，新内阁能否发挥部门重组的预期效益，关键不仅在于人事布局及职权分配，更在于各部门能否有效协调、落实政策，并将砂经济发展蓝图转化为实际成果。
-
-
----
-### Lepas jawatan demi menjaga imej dan reputasi parti
-
-*2026-12-28 11:55｜Izzah Kamilah Yunus*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T185155.790.png&q=75"></div>
-
-KUCHING, 28 Dis: Keputusan Datuk Henry Harry Jinep melepaskan jawatan sebagai Timbalan Presiden Parti Demokratik Progresif (PDP) dibuat bagi menjaga imej dan reputasi parti susulan pelantikan Datuk Dr Penguang Manggil sebagai menteri penuh dalam Kabinet Sarawak baharu.
-
-Henry berkata, keputusan itu juga bertujuan memberi ruang kepada Penguang mengambil alih kedudukan kepimpinan parti agar dapat bekerjasama dengan Presiden PDP, Datuk Seri Tiong King Sing dalam memperkukuh organisasi berkenaan.
-
-“Untuk menjaga imej dan reputasi parti, saya mengundur diri bagi memberi peluang kepada menteri penuh, Datuk Dr Penguang Manggil (Menteri Pelancongan, Seni dan Budaya) untuk mengambil alih pucuk pimpinan supaya beliau mempunyai platform yang kukuh sebagai menteri penuh, sekali gus boleh bekerjasama dengan presiden.
-
-“Ia akan nampak lebih pelik seolah-olah timbalan presiden akan mengangkat sumpah sebagai timbalan menteri, manakala naib presiden kanan akan mengangkat sumpah sebagai menteri penuh. Jadi, ia akan mengundang kekeliruan dan persepsi yang tidak baik terhadap parti,” katanya.
-
-Beliau berkata demikian ketika ditemui pemberita pada sidang media di sini, hari ini.
-
-Mengulas dakwaan bahawa peletakan jawatan itu berpunca daripada rasa kecewa kerana tidak dilantik sebagai menteri penuh, Henry menafikan perkara berkenaan.
-
-Sebaliknya, beliau menegaskan keputusan itu dibuat atas pertimbangan kepentingan parti dan telah disampaikan kepada Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg pada 26 Disember lalu.
-
-“Jadi, kita perlu memberi ruang dan menyesuaikan diri dengan keadaan semasa. Politik memerlukan fleksibiliti dan bukannya ketegaran.
-
-“Politik perlu bersifat dinamik dan kita tidak boleh terlalu kaku serta tidak fleksibel kerana keadaan sentiasa berubah. Kita harus menyesuaikan diri dengan situasi. Jika terlalu kaku dan tidak fleksibel, ia boleh menyebabkan perpecahan dalam perpaduan parti,” ujarnya.
-
-Henry turut memaklumkan bahawa beliau telah menyampaikan sendiri hasratnya kepada Penguang dan menyarankan supaya beliau meneruskan peranan kepimpinan bersama Presiden PDP bagi memperkukuh parti serta jentera menjelang pilihan raya akan datang.
-
-Semalam, Henry mengumumkan peletakan jawatannya sebagai Timbalan Presiden PDP berkuat kuasa serta-merta.
-
-Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepada Presiden PDP, Datuk Seri Tiong King Sing.-TVS
-
-
----
-### Pendidikan percuma anak Sarawak di UNIMAS semakin hampir direalisasikan
-
-*2026-12-28 14:21｜Ahmad Burhanuddin*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222009.784.png&q=75"></div>
-
-KOTA SAMARAHAN, 28 Dis: Hasrat Kerajaan Sarawak untuk memperluaskan kemudahan pendidikan tinggi percuma kepada anak Sarawak yang melanjutkan pengajian di Universiti Malaysia Sarawak (UNIMAS) semakin hampir menjadi kenyataan.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, rundingan berhubung perkara itu sedang berlangsung dan menunjukkan perkembangan positif ke arah membolehkan Kerajaan Sarawak membiayai kos pengajian anak tempatan di universiti berkenaan.
-
-“Kita sedang mengadakan rundingan dan sekiranya berjalan lancar, kemungkinan pengajian anak Sarawak di UNIMAS juga akan dibiayai oleh Kerajaan Sarawak.
-
-“Perkara ini sudah semakin hampir dan itulah yang saya berani umumkan malam ini,” katanya.
-
-Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
-
-Menurutnya, Kerajaan Sarawak memperuntukkan RM250 juta tahun ini bagi membiayai pengajian anak Sarawak di peringkat universiti termasuk di Universiti Teknologi Swinburne dan Universiti Curtin.
-
-Katanya, inisiatif berkenaan terbuka kepada anak Sarawak tanpa mengira latar belakang, dengan Kerajaan Sarawak menanggung kos pengajian mereka di institusi terbabit.
-
-“Tanpa mengira latar belakang, apabila anak Sarawak memasuki universiti berkenaan, mereka dapat mengikuti pengajian secara percuma kerana kerajaan akan membiayai pengajian mereka,” ujarnya.
-
-Abang Johari berkata, peluasan kemudahan pendidikan percuma itu merupakan sebahagian daripada komitmen Kerajaan Sarawak untuk melahirkan lebih ramai tenaga kerja tempatan berpendidikan tinggi dan berkemahiran.
-
-Menurutnya, usaha berkenaan penting bagi membangunkan modal insan berkualiti yang mampu menambah nilai kepada sumber negeri, sekali gus memenuhi keperluan tenaga pakar dalam mendepani perkembangan ekonomi baharu Sarawak.-TVS
-
-
----
 ### 对亨利吉纳辞职表遗憾 张庆信冀冷静重新考虑
 
 *2026-12-28 11:43｜Jeeridyne*
@@ -349,34 +413,6 @@ Menurutnya, usaha berkenaan penting bagi membangunkan modal insan berkualiti yan
 较早前，国家王宫发表文告指出，国家元首已御准首相提出的内阁小幅改组建议，并同意在首相提呈国会解散建议之前，维持联邦政府现有阵容。
 
 陛下也强调，不会接受任何涉及政党政治事务游说。
-
-
----
-### 元首御准内阁小改组 安华明日怡保宣布
-
-*2026-12-28 11:29｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T171421.708.png&q=75"></div>
-
-（吉隆坡28日讯）首相拿督斯里安华宣布，在获得国家元首苏丹依布拉欣陛下御准后，他将在明日于怡保宣布内阁小改组。
-
-安华指出，此次改组旨在让政府更专注于落实各项发展计划，同时随着近期政治局势变化，进一步明确联邦政府行政团队的职务安排。
-
-安华今日在和丰出席人民社区聚会上致词时表示，内阁部长及副部长委任或职务调动，都是首相职权范围，并需提呈国家元首寻求御准。
-
-他说，他今天在柔佛新山巴西柏兰宜王宫觐见苏丹依布拉欣陛下时，已正式提呈有关内阁小改组建议。
-
-“作为打门的人民代议士，我予以尊重，我要在怡保作出重要宣布。”
-
-“建议已提呈，国家元首也已御准我关于小改组提议，这正如陛下刚才在谕令中所提到那样。”
-
-另一方面，安华重申，尽管近期政局出现各种变化，团结政府依然拥有稳固的多数议席支持。
-
-他也提到，苏丹依布拉欣陛下在会面中，同样对政府稳定、经济发展以及解决民生问题的努力表示关切。
-
-安华同时劝请各方，包括政治人物在内，切勿对国家王宫发出的声明自行作出诠释。
-
-早前，安华在今天觐见苏丹依布拉欣陛下，就当前政治局势演变，特别是涉及内阁成员地位及国会解散问题，向陛下呈献建议并聆听谕令。
 
 
 ---
@@ -559,23 +595,3 @@ Menurutnya, usaha berkenaan penting bagi membangunkan modal insan berkualiti yan
 沈铂斯强调，政治委任既是肯定，也是一份责任，而人民最终关注的并非一个政党拥有多少官职，而是这些职位能否为社会带来实质改变。
 
 他指出，未来五年，砂人联党能否将政治参与及行政资源转化为实际施政成果，并有效回应基层民意与选民期待，将是衡量该党执政表现的重要依据。
-
-
----
-### 莎丽花：推动砂法律现代化 契合时代发展需求
-
-*2026-12-28 09:46｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T144514.217.png&q=75"></div>
-
-（古晋28日讯）砂法律及社会发展部长拿督莎丽花哈茜达表示，其部门将全面检讨并评估更新及现代化砂法律需求，以确保相关法令能与时并进，贴合砂未来发展方向。
-
-她指出，更新及现代化砂法律，有助于确保法律制度与时并进，并配合砂总理拿督巴丁宜丹斯里阿邦佐哈里放眼2030年，让砂迈向进步与繁荣发展愿景。
-
-莎丽花哈茜达今日在砂元首府出席内阁部长及副部长委任状颁发暨宣誓仪式后，受访时，这么表示。
-
-同时，她透露，部门将会延续现有社会发展计划，同时探讨更有效方案，进一步加强社会发展工作。
-
-针对她与受委为顾问的前砂妇女、儿童及社区和谐发展部长拿督斯里花蒂玛阿都拉的合作，莎丽花表示，她将会借重花蒂玛丰富的经验，向对方寻求意见与指导。
-
-莎丽花在部门内将获得三名副部长协助，分别是负责法律事务的拿督程明智、负责福利事务的拿督亨利吉纳，以及负责社区福祉事务的拿督陈冠勋。

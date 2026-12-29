@@ -1,3 +1,11 @@
+### 【醫家等你Call】長者遇醫生要求購買禮品卡 十居其九遇上騙徒不可就範
+
+*2026-12-29 17:57*
+
+家庭醫生來電，本來是關心病人健康的事情，但如果對方突然要求病人到超級市場購買數千元禮品卡，再把密碼交給他，這可能是一場精心策劃的騙局。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【2027年元旦新措施】收緊政治捐獻及博彩廣告 福利金上調護照加價
 
 *2026-12-29 15:00*
@@ -6,7 +14,7 @@
 
 
 ---
-### 【100元的購買力】短短一年 同樣預算在超市買到的商品越來越少
+### 【100元購買力】短短一年 同樣預算超市買到的卻越來越少
 
 *2026-12-29 14:52*
 
@@ -787,11 +795,3 @@ Koveve and her daughter narrowly missed the moment gunfire shattered so many liv
 *2026-12-16 11:11*
 
 Shika Raju became the first Fiji born person to climb to the top of Mount Everest. However, her story doesn’t start in the Himalayas. It starts with her family’s history in India and Fiji. - Shika Raju 成為首位在斐濟出生，成功登上珠穆朗瑪峰峰頂的人。她的人生故事要追溯至其家族在印度及斐濟的歷史。 #sbsaudiopodcast - #sbsaudiopodcast #cantonese #sbscantonese #sbsexamines
-
-
----
-### SBS廣東話新聞 (2026 年 12 月 16 日)
-
-*2026-12-16 10:53*
-
-2026 年 12 月 16 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

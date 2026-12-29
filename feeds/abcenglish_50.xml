@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-29T05:37:33+00:00</updated>
+  <updated>2026-12-29T07:37:59+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,35 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/australia-new-zealand-boxing-day-test-day-four-analysis/107542982</id>
+    <title>Gritty Smith leads Australia's riposte to make a game of MCG Test</title>
+    <updated>2026-12-29T07:37:59+00:00</updated>
+    <author>
+      <name>Dean Bilton</name>
+    </author>
+    <content type="html"><![CDATA[<p>Down in the series and on the ropes in the match, Australia showed real fighting spirit to drag the MCG Test back on day four, with Steve Smith's dogged innings at the forefront.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/australia-new-zealand-boxing-day-test-day-four-analysis/107542982"/>
+    <summary>Down in the series and on the ropes in the match, Australia showed real fighting spirit to drag the MCG Test back on day four, with Steve Smith's dogged innings at the forefront.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-29T07:37:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/murray-bridge-jet-ski-crash-charges-woman-teen-injured/107543282</id>
+    <title>Jet ski driver arrested after crash seriously injures two people</title>
+    <updated>2026-12-29T06:03:53+00:00</updated>
+    <author>
+      <name>Thomas Kelsall</name>
+    </author>
+    <content type="html"><![CDATA[<p>A jet ski operator has been arrested and charged with causing harm by dangerous driving after allegedly crashing into a boat on Monday night and injuring two people at Murray Bridge.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/murray-bridge-jet-ski-crash-charges-woman-teen-injured/107543282"/>
+    <summary>A jet ski operator has been arrested and charged with causing harm by dangerous driving after allegedly crashing into a boat on Monday night and injuring two people at Murray Bridge.</summary>
+    <category term="Marine Incidents"/>
+    <published>2026-12-29T06:03:53+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/families-gather-after-canberra-childcare-centre-destroyed/107542600</id>
     <title>Families left in lurch after suspicious fire destroys childcare centre</title>
@@ -62,19 +91,17 @@
     <author>
       <name>Marnie Vinall</name>
     </author>
-    <content type="html"><![CDATA[<p>Aboriginal and Torres Strait Islander readers are advised that this article contains the name and image of a person who is believed to have died.
-The Hawthorn and wider AFL community mourns Jarman Impey, a beloved player to many who will be remembered as a great human.
+    <content type="html"><![CDATA[<p>The Hawthorn and wider AFL community mourns Jarman Impey, a beloved player to many who will be remembered as a great human.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-29/jarman-impey-beloved-by-teammates-and-wider-afl-community/107542510"/>
-    <summary>Aboriginal and Torres Strait Islander readers are advised that this article contains the name and image of a person who is believed to have died.
-The Hawthorn and wider AFL community mourns Jarman Impey, a beloved player to many who will be remembered as a great human.</summary>
+    <summary>The Hawthorn and wider AFL community mourns Jarman Impey, a beloved player to many who will be remembered as a great human.</summary>
     <category term="Sport"/>
     <category term="AFL"/>
     <published>2026-12-29T04:38:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/kevin-bernard-caton-charged-si-paradiso-one-punch-assault/107543170</id>
-    <title>Former footballer charged over alleged one-punch attack</title>
+    <title>Man in coma after alleged one-punch assault by former West Coast Eagle</title>
     <updated>2026-12-29T04:17:30+00:00</updated>
     <content type="html"><![CDATA[<p>A man in his 50s remains in a critical condition in hospital, two days after an alleged one-punch assault outside Si Paradiso along Perth's Beaufort Street entertainment strip.
 </p>]]></content>
@@ -271,19 +298,19 @@ The Hawthorn and wider AFL community mourns Jarman Impey, a beloved player to ma
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346</id>
-    <title>Live: Firefighters respond to fires in Victoria and SA as conditions worsen</title>
+    <title>Live: Near misses in Victoria and SA as fire warnings downgraded</title>
     <updated>2026-12-28T23:48:14+00:00</updated>
-    <content type="html"><![CDATA[<p>Soaring temperatures are forecast across Victoria and South Australia today, with residents in several districts of both states warned of catastrophic fire conditions.
+    <content type="html"><![CDATA[<p>A cool change looms after soaring temperatures and catastrophic fire warnings across much of Victoria and South Australia today.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346"/>
-    <summary>Soaring temperatures are forecast across Victoria and South Australia today, with residents in several districts of both states warned of catastrophic fire conditions.</summary>
+    <summary>A cool change looms after soaring temperatures and catastrophic fire warnings across much of Victoria and South Australia today.</summary>
     <category term="Heatwaves"/>
     <category term="Bushfires"/>
     <published>2026-12-28T23:48:14+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/jarman-impey-named-afl-player-missing-murray-river/107542428</id>
-    <title>Breaking: AFL star Jarman Impey confirmed dead after Murray River boat crash</title>
+    <title>AFL star Jarman Impey confirmed dead after Murray River boat crash</title>
     <updated>2026-12-28T23:00:20+00:00</updated>
     <author>
       <name>Evan Young and Tyrone Dalton</name>
@@ -340,34 +367,5 @@ The Hawthorn and wider AFL community mourns Jarman Impey, a beloved player to ma
     <category term="Sailing"/>
     <category term="Sport"/>
     <published>2026-12-28T22:49:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/australia-vs-new-zealand-boxing-day-test-live-updates-day-four/107542326</id>
-    <title>Live: Green bounced out after tea break as Smith brings up half-century</title>
-    <updated>2026-12-28T22:45:29+00:00</updated>
-    <author>
-      <name>Chris De Silva and Henry Hanson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Cam Green freezes while trying to play a short delivery and pays the ultimate price in the final session of day four. Follow live.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/australia-vs-new-zealand-boxing-day-test-live-updates-day-four/107542326"/>
-    <summary>Cam Green freezes while trying to play a short delivery and pays the ultimate price in the final session of day four. Follow live.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-28T22:45:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/man-arrested-after-man-dies-from-gunshot-wound-in-mt-surround/107542146</id>
-    <title>Murder charge laid after man dies from gunshot wound in north Queensland</title>
-    <updated>2026-12-28T21:29:46+00:00</updated>
-    <author>
-      <name>Vanessa Jarrett, Chloe Chomicki, and Baz Ruddick</name>
-    </author>
-    <content type="html"><![CDATA[<p>The injured man was rushed to hospital by two women, but later died.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/man-arrested-after-man-dies-from-gunshot-wound-in-mt-surround/107542146"/>
-    <summary>The injured man was rushed to hospital by two women, but later died.</summary>
-    <category term="Police"/>
-    <published>2026-12-28T21:29:46+00:00</published>
   </entry>
 </feed>

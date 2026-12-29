@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-29T15:00:00+11:00</updated>
+  <updated>2026-12-29T17:57:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/gift-card-requests-from-doctors-a-major-red-flag-for-scams/7ww4zrt2h</id>
+    <title>【醫家等你Call】長者遇醫生要求購買禮品卡 十居其九遇上騙徒不可就範</title>
+    <updated>2026-12-29T17:57:00+11:00</updated>
+    <content type="html"><![CDATA[<p>家庭醫生來電，本來是關心病人健康的事情，但如果對方突然要求病人到超級市場購買數千元禮品卡，再把密碼交給他，這可能是一場精心策劃的騙局。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/gift-card-requests-from-doctors-a-major-red-flag-for-scams/7ww4zrt2h"/>
+    <summary><![CDATA[家庭醫生來電，本來是關心病人健康的事情，但如果對方突然要求病人到超級市場購買數千元禮品卡，再把密碼交給他，這可能是一場精心策劃的騙局。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-29T17:57:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/gambling-ads-housing-rules-and-sheep-tracking-whats-changing-on-1-january/1w3mahxt4</id>
     <title>【2027年元旦新措施】收緊政治捐獻及博彩廣告 福利金上調護照加價</title>
@@ -22,7 +32,7 @@
   </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/what-100-bought-australians-at-the-start-of-2026-and-what-it-buys-now/mt6crjx2r</id>
-    <title>【100元的購買力】短短一年 同樣預算在超市買到的商品越來越少</title>
+    <title>【100元購買力】短短一年 同樣預算超市買到的卻越來越少</title>
     <updated>2026-12-29T14:52:00+11:00</updated>
     <content type="html"><![CDATA[<p>一些商品價格較 2026 年初有所上漲，專家認為，部份食品價格在 2027 年可能繼續攀升。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
 </p>]]></content>
@@ -999,15 +1009,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/on-top-of-the-world/4klx41s7j"/>
     <summary><![CDATA[Shika Raju became the first Fiji born person to climb to the top of Mount Everest. However, her story doesn’t start in the Himalayas. It starts with her family’s history in India and Fiji. - Shika Raju 成為首位在斐濟出生，成功登上珠穆朗瑪峰峰頂的人。她的人生故事要追溯至其家族在印度及斐濟的歷史。<br /><br />#sbsaudiopodcast - #sbsaudiopodcast #cantonese #sbscantonese #sbsexamines]]></summary>
     <published>2026-12-16T11:11:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-16122026/of4i3d79a</id>
-    <title>SBS廣東話新聞 (2026 年 12 月 16 日)</title>
-    <updated>2026-12-16T10:53:00+11:00</updated>
-    <content type="html"><![CDATA[<p>2026 年 12 月 16 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-16122026/of4i3d79a"/>
-    <summary><![CDATA[2026 年 12 月 16 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-16T10:53:00+11:00</published>
   </entry>
 </feed>

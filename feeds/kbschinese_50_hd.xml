@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://world.kbs.co.kr/chinese/index.htm</id>
   <title>KBS World 韓國廣播公司中文新聞</title>
-  <updated>2026-12-29T13:50:20+00:00</updated>
+  <updated>2026-12-29T15:40:06+00:00</updated>
   <author>
     <name>KBS World 韓國廣播公司中文新聞</name>
   </author>
@@ -11,13 +11,43 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fworld.kbs.co.kr.ico</icon>
   <subtitle>KBS World 韓國廣播公司中文新聞 自動轉載 ─ 授權：版權屬韓國廣播公司（KBS）及公眾</subtitle>
   <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91695]]></id>
+    <title>今年韩国人使用最多的应用是KakaoTalk ChatGPT首次跻身前十名</title>
+    <updated>2026-12-29T15:40:06+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：KakaoTalk继去年之后，今年再次成为韩国人使用最多的应用程序。此外，OpenAI的生成型人工智能（AI）服务ChatGPT首次跻身前十名。 根据WiseAppRetail29日发布的《2026年韩国人使用最多、使用时间最长、使用频率最高的应用程序》调查 ...
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91695"/>
+    <summary>韩国国际广播电台报道：KakaoTalk继去年之后，今年再次成为韩国人使用最多的应用程序。此外，OpenAI的生成型人工智能（AI）服务ChatGPT首次跻身前十名。 根据WiseAppRetail29日发布的《2026年韩国人使用最多、使用时间最长、使用频率最高的应用程序》调查 ...</summary>
+    <published>2026-12-29T15:40:06+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91694]]></id>
+    <title>韩国国防部：国防政策虚假信息传播增加 已开设在线举报中心</title>
+    <updated>2026-12-29T14:50:27+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：鉴于国防政策虚假信息的传播日益增加，韩国国防部开设了在线举报窗口。 国防部29日通过其官网和Kakao频道表示，已运营名为“国防事实核查雷达”的在线举报中心。民众如发现与事实不符或未经证实却被当作事实传播的信息，以及歪曲事实或恶意编辑、容易引发误解的内容等疑 ...
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91694"/>
+    <summary>韩国国际广播电台报道：鉴于国防政策虚假信息的传播日益增加，韩国国防部开设了在线举报窗口。 国防部29日通过其官网和Kakao频道表示，已运营名为“国防事实核查雷达”的在线举报中心。民众如发现与事实不符或未经证实却被当作事实传播的信息，以及歪曲事实或恶意编辑、容易引发误解的内容等疑 ...</summary>
+    <published>2026-12-29T14:50:27+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91693]]></id>
+    <title>韩酱油和食用油也将标注GMO 31日起实施“完全标注制度”</title>
+    <updated>2026-12-29T14:14:09+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：从本月31日开始，韩国使用转基因原料生产的酱油、糖类和食用油脂类产品，即使最终产品中不含转基因DNA或蛋白质，也要标注“转基因食品”（GMO）。 韩国食品医药品安全处29日表示，将从31日开始实施包含上述内容的“GMO完全标注制度”。 该制度适用于3 ...
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91693"/>
+    <summary>韩国国际广播电台报道：从本月31日开始，韩国使用转基因原料生产的酱油、糖类和食用油脂类产品，即使最终产品中不含转基因DNA或蛋白质，也要标注“转基因食品”（GMO）。 韩国食品医药品安全处29日表示，将从31日开始实施包含上述内容的“GMO完全标注制度”。 该制度适用于3 ...</summary>
+    <published>2026-12-29T14:14:09+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91692]]></id>
     <title>韩济州航空空难两周年 遇难者家属举行悼念仪式</title>
     <updated>2026-12-29T13:50:20+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：在12·29务安机场济州航空空难发生两周年之际，缅怀遇难者的悼念仪式29日在务安机场。 12·29务安机场济州航空客机空难遗属协议会和市民对策委员会于上午9时3分（空难发生的时间）在务安机场客运航站楼二楼举行了悼念仪式。 遗属协议会表示，空难发生两年 ...
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：在12·29务安机场济州航空空难发生两周年之际，12·29务安机场济州航空客机空难遗属协议会和市民对策委员会于上午9时3分（空难发生的时间）在务安机场客运航站楼二楼举行了悼念仪式。 遗属协议会表示，空难发生两年后，事故真相仍未查明，也没有任何责任人受到处罚。 ...
 </p>]]></content>
     <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91692"/>
-    <summary>韩国国际广播电台报道：在12·29务安机场济州航空空难发生两周年之际，缅怀遇难者的悼念仪式29日在务安机场。 12·29务安机场济州航空客机空难遗属协议会和市民对策委员会于上午9时3分（空难发生的时间）在务安机场客运航站楼二楼举行了悼念仪式。 遗属协议会表示，空难发生两年 ...</summary>
+    <summary>韩国国际广播电台报道：在12·29务安机场济州航空空难发生两周年之际，12·29务安机场济州航空客机空难遗属协议会和市民对策委员会于上午9时3分（空难发生的时间）在务安机场客运航站楼二楼举行了悼念仪式。 遗属协议会表示，空难发生两年后，事故真相仍未查明，也没有任何责任人受到处罚。 ...</summary>
     <published>2026-12-29T13:50:20+00:00</published>
   </entry>
   <entry>
@@ -72,43 +102,13 @@
   </entry>
   <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91686]]></id>
-    <title>韩外交部：已确认在古巴的20余名韩国公民均安然无恙</title>
+    <title>韩产业部称美国空袭古巴对韩企影响有限 外交部确认20余名在古韩国公民安全</title>
     <updated>2026-12-29T09:33:17+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：美国对古巴发动空袭后，韩国外交部已确认在古巴的20余名韩国公民均安然无恙。韩国外交部29日表示，28日晚10时，在领事安全局局长柳秉锡的主持下，外交部与韩国驻古巴大使馆召开联合形势评估会议，了解古巴当地局势和韩国公民的安全状况。韩国驻古巴大使李昊烈表 ...
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：针对美国空袭古巴一事，韩国产业通商部预计，此次事件对韩国企业的影响有限。目前，韩国外交部已确认在古巴的20余名韩国公民均安然无恙。产业通商部28日表示，韩国与古巴去年的贸易额约为2800万美元，且没有韩国企业在当地直接投资经营，因此预计此次事件对韩国企业的影 ...
 </p>]]></content>
     <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91686"/>
-    <summary>韩国国际广播电台报道：美国对古巴发动空袭后，韩国外交部已确认在古巴的20余名韩国公民均安然无恙。韩国外交部29日表示，28日晚10时，在领事安全局局长柳秉锡的主持下，外交部与韩国驻古巴大使馆召开联合形势评估会议，了解古巴当地局势和韩国公民的安全状况。韩国驻古巴大使李昊烈表 ...</summary>
+    <summary>韩国国际广播电台报道：针对美国空袭古巴一事，韩国产业通商部预计，此次事件对韩国企业的影响有限。目前，韩国外交部已确认在古巴的20余名韩国公民均安然无恙。产业通商部28日表示，韩国与古巴去年的贸易额约为2800万美元，且没有韩国企业在当地直接投资经营，因此预计此次事件对韩国企业的影 ...</summary>
     <published>2026-12-29T09:33:17+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91685]]></id>
-    <title>李在明：通过公共机构迁移缓解首尔办公楼和住宅供需压力</title>
-    <updated>2026-12-29T09:25:03+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国总统李在明29日通过社交媒体表示，将坚定不移地推进公共机构迁往地方的工作。李在明表示，为缓解首尔过度集中引发的房地产投机现象、实现地区均衡发展，即使需要承受相关机构员工的反对，也将继续推进公共机构和行政机构迁移。他还指出，随着机构迁出，首尔市中心的办公楼 ...
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91685"/>
-    <summary>韩国国际广播电台报道：韩国总统李在明29日通过社交媒体表示，将坚定不移地推进公共机构迁往地方的工作。李在明表示，为缓解首尔过度集中引发的房地产投机现象、实现地区均衡发展，即使需要承受相关机构员工的反对，也将继续推进公共机构和行政机构迁移。他还指出，随着机构迁出，首尔市中心的办公楼 ...</summary>
-    <published>2026-12-29T09:25:03+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91684]]></id>
-    <title>12月28日主要外汇牌价和韩国综合股价指数</title>
-    <updated>2026-12-28T17:05:32+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：顾客现钞买入价，1美元兑韩币的汇率是1比1363.24, 1元人民币兑韩币的汇率是1比210.38；顾客现钞卖出价，1美元兑韩币的汇率是1比1316.36，1元人民币兑韩币的汇率是1比190.36。12月28日韩国综合股价指数（KOSPI）以5139.09点 ...
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91684"/>
-    <summary>韩国国际广播电台报道：顾客现钞买入价，1美元兑韩币的汇率是1比1363.24, 1元人民币兑韩币的汇率是1比210.38；顾客现钞卖出价，1美元兑韩币的汇率是1比1316.36，1元人民币兑韩币的汇率是1比190.36。12月28日韩国综合股价指数（KOSPI）以5139.09点 ...</summary>
-    <published>2026-12-28T17:05:32+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91683]]></id>
-    <title>韩国高校学生与执政党议员会面 批评曹喜大弹劾案缺乏充分协商</title>
-    <updated>2026-12-28T16:44:41+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国高校学生会谴责大法院院长曹喜大弹劾案的浪潮不断扩散。28日，部分大学生与共同民主党议员会面，指出了弹劾案推进过程中缺乏充分协商的问题，并敦促政界切实改变行事态度。当天，国会副议长、共同民主党议员南仁顺与政治智库“VALID”在国会议员会馆共同主办研讨会。 ...
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91683"/>
-    <summary>韩国国际广播电台报道：韩国高校学生会谴责大法院院长曹喜大弹劾案的浪潮不断扩散。28日，部分大学生与共同民主党议员会面，指出了弹劾案推进过程中缺乏充分协商的问题，并敦促政界切实改变行事态度。当天，国会副议长、共同民主党议员南仁顺与政治智库“VALID”在国会议员会馆共同主办研讨会。 ...</summary>
-    <published>2026-12-28T16:44:41+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91652]]></id>
@@ -141,53 +141,13 @@
     <published>2026-12-22T16:16:23+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91676]]></id>
-    <title>韩国统一部：北韩料于本周召开最高人民会议 讨论预算、修法等议题</title>
-    <updated>2026-12-28T13:39:15+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国统一部28日表示，预计北韩将于本周召开最高人民会议，讨论明年度预算、法律修订及人事等问题。统一部发言人尹敏灏当天在例行记者会上表示，北韩于27日举行了宪法节纪念活动，韩方据此判断，最高人民会议将于本周内召开，正密切关注有关动向。尹敏灏表示，北韩方 ...
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91685]]></id>
+    <title>李在明：通过公共机构迁移缓解首尔办公楼和住宅供需压力</title>
+    <updated>2026-12-29T09:25:03+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国总统李在明29日通过社交媒体表示，将坚定不移地推进公共机构迁往地方的工作。李在明表示，为缓解首尔过度集中引发的房地产投机现象、实现地区均衡发展，即使需要承受相关机构员工的反对，也将继续推进公共机构和行政机构迁移。他还指出，随着机构迁出，首尔市中心的办公楼 ...
 </p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91676"/>
-    <summary>韩国国际广播电台报道：韩国统一部28日表示，预计北韩将于本周召开最高人民会议，讨论明年度预算、法律修订及人事等问题。统一部发言人尹敏灏当天在例行记者会上表示，北韩于27日举行了宪法节纪念活动，韩方据此判断，最高人民会议将于本周内召开，正密切关注有关动向。尹敏灏表示，北韩方 ...</summary>
-    <published>2026-12-28T13:39:15+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91674]]></id>
-    <title>李在明： 国民力量党在谈论“独裁”之前应先反省非法戒严</title>
-    <updated>2026-12-28T11:31:12+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国总统李在明28日针对最大在野党国民力量党表示，在将正当、合理的施政行为指责为“独裁”之前，国民力量党应先反省试图通过非法戒严实行独裁，甚至包庇、美化和颂扬独裁的行为。李在明当天在社交平台X上发表题为《国民力量党在谈论独裁之前先进行反省》的文章称，对于公职 ...
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91674"/>
-    <summary>韩国国际广播电台报道：韩国总统李在明28日针对最大在野党国民力量党表示，在将正当、合理的施政行为指责为“独裁”之前，国民力量党应先反省试图通过非法戒严实行独裁，甚至包庇、美化和颂扬独裁的行为。李在明当天在社交平台X上发表题为《国民力量党在谈论独裁之前先进行反省》的文章称，对于公职 ...</summary>
-    <published>2026-12-28T11:31:12+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91682]]></id>
-    <title>韩国推出在线订票服务 明年起参观景福宫等古迹可凭二维码入场</title>
-    <updated>2026-12-28T16:25:27+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：自明年起，游客在参观景福宫、德寿宫等古迹时，可通过在线提前购票享受更加便捷的入场体验。韩国国家遗产厅宫陵遗迹本部28日表示，古宫及朝鲜王陵在线订票专用网站将于明年1月1日正式上线。 目前，游客在参观景福宫、德寿宫等主要宫殿及王陵时，需在现场售票处或自 ...
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91682"/>
-    <summary>韩国国际广播电台报道：自明年起，游客在参观景福宫、德寿宫等古迹时，可通过在线提前购票享受更加便捷的入场体验。韩国国家遗产厅宫陵遗迹本部28日表示，古宫及朝鲜王陵在线订票专用网站将于明年1月1日正式上线。 目前，游客在参观景福宫、德寿宫等主要宫殿及王陵时，需在现场售票处或自 ...</summary>
-    <published>2026-12-28T16:25:27+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91681]]></id>
-    <title>韩国强化消费者权益保障 住宿业毁约涨价须双倍赔偿</title>
-    <updated>2026-12-28T16:12:16+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：今后，在大型演出或庆典活动举办前，若住宿经营者出于涨价等原因单方面取消预订，除退还定金外，还须按全部住宿费用的两倍向消费者进行赔偿。韩国公正交易委员会28日表示，已敲定包含上述内容、涉及住宿业等四个领域的《消费者纠纷解决标准》公告修订案，将于本月31日起正式 ...
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91681"/>
-    <summary>韩国国际广播电台报道：今后，在大型演出或庆典活动举办前，若住宿经营者出于涨价等原因单方面取消预订，除退还定金外，还须按全部住宿费用的两倍向消费者进行赔偿。韩国公正交易委员会28日表示，已敲定包含上述内容、涉及住宿业等四个领域的《消费者纠纷解决标准》公告修订案，将于本月31日起正式 ...</summary>
-    <published>2026-12-28T16:12:16+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91680]]></id>
-    <title>韩国住宿及餐饮经营单位数量5年间减少近3万家 炸鸡披萨店减势明显</title>
-    <updated>2026-12-28T15:39:45+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：随着炸鸡店、披萨店、酒馆及韩餐厅数量的减少，去年韩国住宿及餐饮经营单位数量较新冠疫情开始蔓延的2020年减少了近3万家。另外，经营单位总数在5年间增加了近35万家，但是制造业却在半导体行业繁荣的情况下，仍以小微企业为主减少了7万余家，各行业呈现出“冰火两重天 ...
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91680"/>
-    <summary>韩国国际广播电台报道：随着炸鸡店、披萨店、酒馆及韩餐厅数量的减少，去年韩国住宿及餐饮经营单位数量较新冠疫情开始蔓延的2020年减少了近3万家。另外，经营单位总数在5年间增加了近35万家，但是制造业却在半导体行业繁荣的情况下，仍以小微企业为主减少了7万余家，各行业呈现出“冰火两重天 ...</summary>
-    <published>2026-12-28T15:39:45+00:00</published>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91685"/>
+    <summary>韩国国际广播电台报道：韩国总统李在明29日通过社交媒体表示，将坚定不移地推进公共机构迁往地方的工作。李在明表示，为缓解首尔过度集中引发的房地产投机现象、实现地区均衡发展，即使需要承受相关机构员工的反对，也将继续推进公共机构和行政机构迁移。他还指出，随着机构迁出，首尔市中心的办公楼 ...</summary>
+    <published>2026-12-29T09:25:03+00:00</published>
   </entry>
 </feed>

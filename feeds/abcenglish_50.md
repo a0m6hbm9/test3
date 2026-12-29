@@ -1,3 +1,23 @@
+### Gritty Smith leads Australia's riposte to make a game of MCG Test
+
+*2026-12-29 07:37｜Dean Bilton*
+
+Down in the series and on the ropes in the match, Australia showed real fighting spirit to drag the MCG Test back on day four, with Steve Smith's dogged innings at the forefront.
+
+標籤：Cricket、Sport
+
+
+---
+### Jet ski driver arrested after crash seriously injures two people
+
+*2026-12-29 06:03｜Thomas Kelsall*
+
+A jet ski operator has been arrested and charged with causing harm by dangerous driving after allegedly crashing into a boat on Monday night and injuring two people at Murray Bridge.
+
+標籤：Marine Incidents
+
+
+---
 ### Families left in lurch after suspicious fire destroys childcare centre
 
 *2026-12-29 05:37｜Madeleine Rojahn*
@@ -32,13 +52,13 @@ People who deliberately light fires could be forced to repay the cost of fightin
 
 *2026-12-29 04:38｜Marnie Vinall*
 
-Aboriginal and Torres Strait Islander readers are advised that this article contains the name and image of a person who is believed to have died. The Hawthorn and wider AFL community mourns Jarman Impey, a beloved player to many who will be remembered as a great human.
+The Hawthorn and wider AFL community mourns Jarman Impey, a beloved player to many who will be remembered as a great human.
 
 標籤：Sport、AFL
 
 
 ---
-### Former footballer charged over alleged one-punch attack
+### Man in coma after alleged one-punch assault by former West Coast Eagle
 
 *2026-12-29 04:17*
 
@@ -178,17 +198,17 @@ NT Police have arrested nine people, including six youths, after a cache of weap
 
 
 ---
-### Live: Firefighters respond to fires in Victoria and SA as conditions worsen
+### Live: Near misses in Victoria and SA as fire warnings downgraded
 
 *2026-12-28 23:48*
 
-Soaring temperatures are forecast across Victoria and South Australia today, with residents in several districts of both states warned of catastrophic fire conditions.
+A cool change looms after soaring temperatures and catastrophic fire warnings across much of Victoria and South Australia today.
 
 標籤：Heatwaves、Bushfires
 
 
 ---
-### Breaking: AFL star Jarman Impey confirmed dead after Murray River boat crash
+### AFL star Jarman Impey confirmed dead after Murray River boat crash
 
 *2026-12-28 23:00｜Evan Young and Tyrone Dalton*
 
@@ -225,23 +245,3 @@ Sixty years after the closure of the deadly Wittenoom asbestos mine, families ar
 After days involving teams searching for wind, conditions for yachts still competing in the Sydney Hobart Yacht Race have flipped, with boats now "flying down the Tasmanian coast".
 
 標籤：Sailing、Sport
-
-
----
-### Live: Green bounced out after tea break as Smith brings up half-century
-
-*2026-12-28 22:45｜Chris De Silva and Henry Hanson*
-
-Cam Green freezes while trying to play a short delivery and pays the ultimate price in the final session of day four. Follow live.
-
-標籤：Cricket、Sport
-
-
----
-### Murder charge laid after man dies from gunshot wound in north Queensland
-
-*2026-12-28 21:29｜Vanessa Jarrett, Chloe Chomicki, and Baz Ruddick*
-
-The injured man was rushed to hospital by two women, but later died.
-
-標籤：Police

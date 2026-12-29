@@ -1,3 +1,23 @@
+### India news: Seven Naga men shot dead in Manipur
+
+*2026-12-29 06:44*
+
+The Tangkhul Naga community in Manipur has alleged that the Naga men's vehicles were shot at by Kuki militants. DW has more.
+
+標籤：News
+
+
+---
+### Germany news: Several still missing after Leverkusen building collapse
+
+*2026-12-29 06:24*
+
+Rescuers are searching for several missing after an an apartment building in Leverkusen collapsed, killing at least two. The armed forces commissioner says Germany's military is still too weak. DW has more.
+
+標籤：News
+
+
+---
 ### US: Powerful storm kills several people on East Coast
 
 *2026-12-29 03:53*
@@ -173,26 +193,6 @@ Former Bangladeshi Prime Minister Sheikh Hasina arrived at the border but was tu
 *2026-12-27 20:31*
 
 Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.
-
-標籤：News
-
-
----
-### Are plastic-free coffee pods better for the planet or just marketing?
-
-*2026-12-27 19:25*
-
-Coffee companies are swapping out plastic pods for biodegradable ones. But research shows that packaging accounts for only about 10% of coffee's climate footprint. The bigger impact comes long before the brew.
-
-標籤：Climate
-
-
----
-### Ukraine strikes Russia with domestic ballistic missiles for first time
-
-*2026-12-27 17:38*
-
-Ukrainian President Volodymyr Zelenskyy said Sunday's attack was the first time Ukraine had struck Russia using only domestically-built missile and ballistic technologies.
 
 標籤：News
 
@@ -748,16 +748,6 @@ Walt Disney died 65 years later. An urban legend claims he was cryogenically pre
 
 
 ---
-### Saxony-Anhalt: AfD premier to establish 'remigration office'
-
-*2026-12-15 09:11*
-
-Ulrich Siegmund, the first state premier from the far-right AfD, has presented his government's agenda in Saxony-Anhalt. DW followed events in Magdeburg as they unfolded.
-
-標籤：News
-
-
----
 ### Why earthlings want new rules to keep companies from cluttering space
 
 *2026-12-14 05:38*
@@ -995,3 +985,13 @@ The World Economic Forum says employers expect 217 million jobs to be created an
 Ghanaian President John Mahama signed a number of memoranda of understanding to move toward a financially healthier Africa that's less reliant on foreign capital.
 
 標籤：News
+
+
+---
+### How Monet invites us to slow down and enjoy the moment
+
+*2026-12-03 14:05*
+
+A century after the death of the "Father of Impressionism," Monet's work still has plenty to teach us. He, too, lived in changing times.
+
+標籤：Culture

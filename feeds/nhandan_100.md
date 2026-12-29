@@ -428,6 +428,10 @@
 
 *2026-12-29 11:25｜Nhan Dan Online*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1k8qeGs5Szug67ElRsxu5Bwh0aR6obOaKP0u5yqzijBkbIgAbaWnIYj4eRfdwWSzw%2Fthuong-mai-dien-tu-ava.png.webp&q=75"></div>
+
+2026年12月29日星期二 11:25
+
 根据2026年工作总结和2027年任务部署的报告，工贸部已将4500多万条工商业经济数据记录与国家数据中心实现同步；并在所有34个地方部署了电子商务管理数据系统。
 
 標籤：数据、电子商务、'数据、电子商务'
@@ -674,6 +678,80 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 
 ---
+### 2026年社区行动奖颁奖仪式在河内举行【组图】
+
+*2026-12-29 09:05｜更新：2026-12-29 14:37｜Nhan Dan Online*
+
+12月28日晚，《人民报》社与VCCorp股份公司在河内剑湖剧院联合举办2026年社区行动奖（Human Act Prize 2026）颁奖仪式。本届活动以“社区协力”为主题，是该奖项举办的第四届，共有21个项目、产品和服务，2名终身奉献者以及2项特别行动获得表彰。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2REW2NZmjtkKxWAcrbLIFceQ7eLTZ5qgOcH71XJjh1u%2F2.jpg.avif&q=75"></div>
+
+出席活动的各位代表。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW9V0cf4cziphvgWDQNvETIIeQ7eLTZ5qgOcH71XJjh1u%2F3.jpg.avif&q=75"></div>
+
+出席活动的各位代表。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW4HRFn2r0X5LnujwdTj90PIeQ7eLTZ5qgOcH71XJjh1u%2F4.jpg.avif&q=75"></div>
+
+越共中央书记处书记、国家副主席武氏映春在颁奖仪式上致辞。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWxi13nQ3-UmDIjDtHHv6MiMeQ7eLTZ5qgOcH71XJjh1u%2F5.jpg.avif&q=75"></div>
+
+荣获“持之以恒的社区项目”奖项的三个项目代表：视障儿童英语课堂（Vietnam and Friends）、为残疾儿童播撒希望之旅（第二中心与JMB越南）以及珍爱生命（The VinaCapital Foundation）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW-sLJJshcE5hkBSmbXgqOK4eQ7eLTZ5qgOcH71XJjh1u%2F6.jpg.avif&q=75"></div>
+
+“促进幼儿全面发展”和“责任与关爱同行的坚守之旅”两项倡议荣获“社区协作项目”奖项。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW1UsPsApeDvdyMSlSEn-GUMeQ7eLTZ5qgOcH71XJjh1u%2F7.jpg.avif&q=75"></div>
+
+荣获“可持续建设项目”奖项的五个项目代表：增强应对气候变化的能力（Plan International越南）、共筑梦想，助你上学（“筑梦”志愿团）、传递关爱与分享（越南邮政总公司）、老年人明亮视界（越南老年人协会z执委会）以及携手创业，助力湄公河可持续生计（永隆省企业孵化园、茶荣大学）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW-OjD4fqk9T8OY09qNMJ0gQeQ7eLTZ5qgOcH71XJjh1u%2F8.jpg.avif&q=75"></div>
+
+歌手东雄与舞蹈团在2026年社区行动奖颁奖仪式上演唱歌曲《我们将重获新生》。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWxqhjhjvowkMWdCKl9hZr9IeQ7eLTZ5qgOcH71XJjh1u%2F9.jpg.avif&q=75"></div>
+
+荣获“鼓舞人心项目”奖项的五个项目代表：边境地区“光明村”示范模式、陪伴越南传统手工艺村20年之旅、“把春节带回家”、胡志明市河道清理行动以及“月婆包容老人村”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBt1ol5tXFHffP6QafuEkaQB%2F10.jpg.avif&q=75"></div>
+
+荣获“以人为本的产品/服务”奖项的两项倡议代表：利用无人机（UAV）开展医疗运输服务（德江综合医院）和MoMo“爱心储蓄罐”（MoMo）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBtcq6Pv3esbPzkxLvT8dBWs%2F11.jpg.avif&q=75"></div>
+
+越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席、2026年“社区而行动”奖组委会主任黎国明发表讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBtkpO7TDRR6PxT9F2Vf6fH0%2F12.jpg.avif&q=75"></div>
+
+教师阮春康和教授、医生阮氏玉凤获颁“终身奉献奖”，以表彰他们为越南教育和医学事业作出的长期贡献。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBtusMX3bwEXvvBiB3Pa6ytL%2F14.jpg.avif&q=75"></div>
+
+荣获“年度社区行动”奖项的四个项目代表：服务社区的岘港智慧城市生态系统、Vision Bus之旅——点亮视界，照亮信念、“金心”慈善社会基金会以及越南减塑城市项目。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBux2FQK_DtZ-1ROPZ6611jV%2F15.jpg.avif&q=75"></div>
+
+活动中的文艺节目营造了充满情感的音乐氛围，将历史价值、感恩精神与关于关爱和社区互助的人文理念融为一体。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBthd1LK2UN6OalP0WdfKXe3%2F16.jpg.avif&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBtnwqcPFn_BjXMwCowAGzrc%2F17.jpg.avif&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBtgRW6XxgZLU7evsopCpqMK%2F18.jpg.avif&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBsDtA8fUJSR4x6jt0xjMAwL%2F19.jpg.avif&q=75"></div>
+
+越共中央书记处书记、国家副主席武氏映春为两项行动颁发特别表彰奖，分别是“加快推进烈士遗骸搜寻、归集和身份确认工作500昼夜行动”和“光忠行动”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2REW2NZmjtkKxWAcrbLIFd1ol5tXFHffP6QafuEkaQB%2F20.jpg.avif&q=75"></div>
+
+標籤：人民报、社区行动奖、颁奖仪式、Human Act Prize、'人民报、Human Act Prize'
+
+
+---
 ### 越南颁发首张加密资产交易平台许可证
 
 *2026-12-29 09:36｜更新：2026-12-29 11:49｜Nhan Dan Online*
@@ -853,30 +931,6 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 结对共建和实地会谈机制为双方提升边境管理与防卫协作效能、巩固团结友谊与互信奠定了坚实基础，同时也为促进边境贸易往来及经济社会发展营造了有利环境，助力建设和平、稳定、友好、合作、共同发展的越中边界线。（完）
 
 標籤：越南、奠边省、边防部队、阿巴寨、边防屯、莲上、中国、江城边境管理大队、龙富分站、结对共建仪式
-
-
----
-### 越南巴刹—中国坝洒红河界河公路大桥合龙
-
-*2026-12-28 18:34｜更新：2026-12-28 20:39｜Nhan Dan Online*
-
-越南巴刹—中国坝洒红河界河公路大桥合龙仪式12月28日在越南老街省巴刹乡隆重举行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKJFvJwqYadx1JRvjDbPbfGiUXX_O_H2hCEXNU_xWzM8NK49MV6ss9dUJuCl0GcWbLdorsijH-yS2XSKRNo6MigDuGN-j96wOUUOKxiUgkiVTfxxVn-FHWy3d47FrS9cjDxcbx8JKZUqCEow_0szO7N%2F1798275848325-7585297570131467427-7585297570131467427-2c88f40f23d5a42b06108c5257b67fb9.jpg.webp&q=75"></div>
-
-该大桥项目由越南和中国政府于2023年12月12日签署相关协定和议定书，上述协定和议定书自2024年4月29日起生效。
-
-两国于2025年3月31日正式启动该工程建设。越南巴刹—中国坝洒红河界河公路大桥全长330米，宽35.3米，采用矮塔斜拉桥设计。其中，跨越红河的主桥由三跨组成，跨径布置为60米+110米+60米；越中双方各负责建设165米桥梁。越南一侧引桥接线道路长232.5米，按规划与BV20道路相连接。
-
-这座大桥合龙具有特殊重要意义，标志着自红河两岸相向施工的两段桥体正式贯通，连为一体。这一重要的技术里程碑充分彰显了双方施工单位的辛勤付出、组织施工水平以及密切协作精神。从这一里程碑开始，该工程正式转入剩余施工、质量检测与验收阶段，确保满足各项技术要求及未来通车运营条件。
-
-越南巴刹—中国坝洒红河界河公路大桥合龙仪式是具有重要意义的里程碑，体现了双方在推动基础设施互联互通、深化合作与发展边贸经济方面的坚定决心；标志着连接越南老街省与中国云南省的交通工程建设过程迈出新步伐，有助于拓展经贸发展空间，加强越中两国的友好合作关系。
-
-该工程与口岸基础设施系统和交通路线投入使用后，将进一步提升货物流通能力，缩短运输时间，降低物流成本，为两国企业扩大进出口活动、发展商贸服务业及吸引投资创造便利条件。
-
-特别是，该工程对于加强公路、铁路交通基础设施与国际口岸系统的互联互通具有重要意义，有助于提升老街省在国际贸易往来中的地位，有力推动边境地区的经济社会发展。（完）
-
-標籤：越南巴刹—中国坝洒红河界河公路大桥、合龙仪式、越中、云南省、边境地区、'越南巴刹—中国坝洒红河界河公路大桥、边境地区'
 
 
 ---
@@ -1377,6 +1431,30 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 闭幕式上，组委会向在山地赛和公路赛中取得优异成绩的运动员及代表团颁发了10套个人奖项和5套友谊团体奖项。（完）
 
 標籤：越南、中国、老街、红河、自行车赛、'越南、自行车赛'
+
+
+---
+### 越南巴刹—中国坝洒红河界河公路大桥合龙
+
+*2026-12-28 18:34｜更新：2026-12-28 20:39｜Nhan Dan Online*
+
+越南巴刹—中国坝洒红河界河公路大桥合龙仪式12月28日在越南老街省巴刹乡隆重举行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKJFvJwqYadx1JRvjDbPbfGiUXX_O_H2hCEXNU_xWzM8NK49MV6ss9dUJuCl0GcWbLdorsijH-yS2XSKRNo6MigDuGN-j96wOUUOKxiUgkiVTfxxVn-FHWy3d47FrS9cjDxcbx8JKZUqCEow_0szO7N%2F1798275848325-7585297570131467427-7585297570131467427-2c88f40f23d5a42b06108c5257b67fb9.jpg.webp&q=75"></div>
+
+该大桥项目由越南和中国政府于2023年12月12日签署相关协定和议定书，上述协定和议定书自2024年4月29日起生效。
+
+两国于2025年3月31日正式启动该工程建设。越南巴刹—中国坝洒红河界河公路大桥全长330米，宽35.3米，采用矮塔斜拉桥设计。其中，跨越红河的主桥由三跨组成，跨径布置为60米+110米+60米；越中双方各负责建设165米桥梁。越南一侧引桥接线道路长232.5米，按规划与BV20道路相连接。
+
+这座大桥合龙具有特殊重要意义，标志着自红河两岸相向施工的两段桥体正式贯通，连为一体。这一重要的技术里程碑充分彰显了双方施工单位的辛勤付出、组织施工水平以及密切协作精神。从这一里程碑开始，该工程正式转入剩余施工、质量检测与验收阶段，确保满足各项技术要求及未来通车运营条件。
+
+越南巴刹—中国坝洒红河界河公路大桥合龙仪式是具有重要意义的里程碑，体现了双方在推动基础设施互联互通、深化合作与发展边贸经济方面的坚定决心；标志着连接越南老街省与中国云南省的交通工程建设过程迈出新步伐，有助于拓展经贸发展空间，加强越中两国的友好合作关系。
+
+该工程与口岸基础设施系统和交通路线投入使用后，将进一步提升货物流通能力，缩短运输时间，降低物流成本，为两国企业扩大进出口活动、发展商贸服务业及吸引投资创造便利条件。
+
+特别是，该工程对于加强公路、铁路交通基础设施与国际口岸系统的互联互通具有重要意义，有助于提升老街省在国际贸易往来中的地位，有力推动边境地区的经济社会发展。（完）
+
+標籤：越南巴刹—中国坝洒红河界河公路大桥、合龙仪式、越中、云南省、边境地区、'越南巴刹—中国坝洒红河界河公路大桥、边境地区'
 
 
 ---
@@ -3403,35 +3481,3 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 随着“全球越侨文化产业创新网络”的组建，进一步完善对接机制与政策措施，将有助于最大限度凝聚侨界力量，传播民族文化价值，并在新时代提升国家地位。（完）
 
 標籤：海外侨胞文化大使、国家软实力、越南语传承、2027年APEC、北宁官贺、奥黛、侨界文化创新网络、文化与经济融合、'海外侨胞文化大使、文化与经济融合'
-
-
----
-### 3D Mapping技术再现越南全民抗战历史
-
-*2026-12-16 18:46｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH89Thnwt0uVdjHodS82bz1TCDFCt-vVVioSxNA6M6gSA%2Ftaihiensua.jpg.webp&q=75"></div>
-
-12月15日下午，“山河檄文·独立渴望——胡志明主席与《全民抗战号召书》”专题展览在河内胡志明博物馆开幕。
-
-展览由越共中央宣教部和文化、体育与旅游部联合指导，政治理论司与胡志明博物馆共同主办，旨在纪念越南全国抗战80周年（1946年12月19日—2026年12月19日）。
-
-展览展出150多件文献、实物和图片，其中包括多份首次公开的珍贵史料，带领观众重温越南全民抗战的历史，了解胡志明主席在抗战建国初期展现的战略远见和卓越领导作用以及全民族团结一心、共赴国难的伟大力量。“决死为祖国决生”的英雄气概，历经岁月依然熠熠生辉，成为激励全党、全民、全军团结奋斗的精神力量，鼓舞越南人民在民族奋发图强的新时代建设繁荣富强的国家。
-
-开幕式上，中央宣教部副部长、教授裴怀山指出，1945年八月革命胜利后，越南虽然赢得独立，但新生政权面临严峻考验：国内饥饿和文盲问题亟待解决，国家还面临再次遭受侵略的危险。面对复杂局势，胡志明主席、党中央和政府始终努力争取和平，珍惜每一次对话机会，力求为国家争取更多和平发展的时间。然而，当国家独立受到威胁时，胡志明主席毅然发出《全民抗战号召书》。1946年12月19日晚，河内军民本着 “决死为祖国决生”精神打响保卫首都的战斗，展开了持续60个昼夜的英勇斗争。与此同时，全国各地军民纷纷响应，奋起抗击侵略者。
-
-裴怀山表示，此次展览通过珍贵的图片、文献和实物，让观众更加全面地了解胡志明主席为维护和平所作的外交努力以及他老人家与人民、战士一道克服艰难险阻的革命历程。特别是互动式3D Mapping展映空间“20时03分——山河号令”，借助影像、声音和灯光，将观众带回那个决定民族命运的历史时刻，带来更加直观、深刻的观展体验。
-
-他建议文化、体育与旅游部指导胡志明博物馆加强与学校合作，针对不同年龄段学生组织参观、讲解和交流活动，同时推进历史资料数字化，让教师能够将相关资料用于课堂教学，让更多家庭和国际友人了解越南人民珍视和平与独立的历史缘由。他还希望年轻一代继承先辈的责任与担当，做好本职工作，维护团结，为建设富强、文明、幸福的国家贡献力量。
-
-第一部分以“以不变应万变（1945年9月—1946年12月）”为主题，回顾越南民主共和国成立初期面临的内忧外患以及胡志明主席和党中央领导全国人民巩固政权、开展灭饥和扫盲运动、坚决支持南方抗战，同时灵活争取和平、积极备战的历史进程。
-
-第二部分以“决死为祖国决生（1946年12月—1947年初）”为主题，再现党中央和胡志明主席决定发动全国抗战的历史时刻。《全民抗战号召书》一经发出，便激励全国军民同仇敌忾、奋起抵抗，拉开了越南长期抗战的序幕。
-
-第三部分以“抗战建国（1947—1954年）”为主题，展现全国人民在越南共产党的领导和胡志明主席的指引下，坚持抗战与建国并举，团结抗击法国殖民侵略者，逐步巩固后方、壮大抗战力量的历程。越北战役、边界战役等一系列胜利，特别是1954年奠边府大捷，最终迫使法国签署《日内瓦协定》，结束其在印度支那的战争。
-
-此次展览首次采用3D Mapping技术，将3D影像、声音、灯光和动态效果融为一体，生动再现胡志明主席忧思民族命运以及在万福村那个寒冬之夜作出发动全国抗战历史性决定的情景。通过创新的展示方式，展览让观众真切感受到《全民抗战号召书》凝聚和鼓舞人心的力量，也让昔日的民族英雄气概与新时代越南奋发图强的愿景交相辉映。
-
-展览将开放至2027年4月15日。(完)
-
-標籤：3D Mapping、抗战历史、独立渴望、山河檄文、'3D Mapping、山河檄文'

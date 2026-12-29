@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-29T03:53:00+00:00</updated>
+  <updated>2026-12-29T06:44:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/india-news-seven-naga-men-shot-dead-in-manipur/live-80311455?maca=en-rss-en-all-1573-rdf</id>
+    <title>India news: Seven Naga men shot dead in Manipur</title>
+    <updated>2026-12-29T06:44:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The Tangkhul Naga community in Manipur has alleged that the Naga men's vehicles were shot at by Kuki militants. DW has more.
+</p>]]></content>
+    <link href="https://www.dw.com/en/india-news-seven-naga-men-shot-dead-in-manipur/live-80311455?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The Tangkhul Naga community in Manipur has alleged that the Naga men's vehicles were shot at by Kuki militants. DW has more.</summary>
+    <category term="News"/>
+    <published>2026-12-29T06:44:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/germany-news-several-still-missing-after-leverkusen-building-collapse/live-80311444?maca=en-rss-en-all-1573-rdf</id>
+    <title>Germany news: Several still missing after Leverkusen building collapse</title>
+    <updated>2026-12-29T06:24:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Rescuers are searching for several missing after an an apartment building in Leverkusen collapsed, killing at least two. The armed forces commissioner says Germany's military is still too weak. DW has more.
+</p>]]></content>
+    <link href="https://www.dw.com/en/germany-news-several-still-missing-after-leverkusen-building-collapse/live-80311444?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Rescuers are searching for several missing after an an apartment building in Leverkusen collapsed, killing at least two. The armed forces commissioner says Germany's military is still too weak. DW has more.</summary>
+    <category term="News"/>
+    <published>2026-12-29T06:24:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-rdf</id>
     <title>US: Powerful storm kills several people on East Coast</title>
@@ -207,28 +229,6 @@
     <summary>Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.</summary>
     <category term="News"/>
     <published>2026-12-27T20:31:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/are-plastic-free-coffee-pods-better-for-the-planet-or-just-marketing/a-79983624?maca=en-rss-en-all-1573-rdf</id>
-    <title>Are plastic-free coffee pods better for the planet or just marketing?</title>
-    <updated>2026-12-27T19:25:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Coffee companies are swapping out plastic pods for biodegradable ones. But research shows that packaging accounts for only about 10% of coffee's climate footprint. The bigger impact comes long before the brew.
-</p>]]></content>
-    <link href="https://www.dw.com/en/are-plastic-free-coffee-pods-better-for-the-planet-or-just-marketing/a-79983624?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Coffee companies are swapping out plastic pods for biodegradable ones. But research shows that packaging accounts for only about 10% of coffee's climate footprint. The bigger impact comes long before the brew.</summary>
-    <category term="Climate"/>
-    <published>2026-12-27T19:25:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf</id>
-    <title>Ukraine strikes Russia with domestic ballistic missiles for first time</title>
-    <updated>2026-12-27T17:38:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Ukrainian President Volodymyr Zelenskyy said Sunday's attack was the first time Ukraine had struck Russia using only domestically-built missile and ballistic technologies.
-</p>]]></content>
-    <link href="https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Ukrainian President Volodymyr Zelenskyy said Sunday's attack was the first time Ukraine had struck Russia using only domestically-built missile and ballistic technologies.</summary>
-    <category term="News"/>
-    <published>2026-12-27T17:38:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf</id>
