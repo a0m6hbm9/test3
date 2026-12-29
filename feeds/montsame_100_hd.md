@@ -112,7 +112,7 @@
 
 *2026-12-29 02:13｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F5Rx4r5KdZ7nmAaXuD&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FCKAaGetbbG2Ymd6Y3&q=75"></div>
 
 蒙通社乌兰巴托2026年12月29日电， 今天迎来了恢复民族自由与独立这一历史性纪念日。
 
@@ -162,7 +162,7 @@
 
 蒙通社乌兰巴托12月28日电，蒙古国“成吉思汗”国家博物馆与阿拉伯埃及共和国大埃及博物馆于本月17日启动合作，双方通过线上方式举行了首次会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FFYCLxD5zTRQm2v4EZ&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FEfHHx6XFT2X6QgagT&q=75"></div>
 
 蒙古国“成吉思汗”国家博物馆与阿拉伯埃及共和国大埃及博物馆于本月17日启动合作，双方通过线上方式举行了首次会议。
 
@@ -178,7 +178,7 @@
 
 蒙通社乌兰巴托12月28日电，蒙通社评出2026年全球要闻。 军事突袭：马杜罗因涉毒指控遭“被绑架” 2026年伊始，在1月3日凌晨，美军特种部队“三角洲部队”在委内瑞拉首都加拉加斯实施了一项名为“绝...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FFYCLxD5zTRQm2v4EZ&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FokSuLiFwLBNA4usR6&q=75"></div>
 
 蒙通社乌兰巴托12月28日电， 蒙通社评出2026年度全球要闻。
 

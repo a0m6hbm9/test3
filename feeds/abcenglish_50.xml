@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-29T21:01:40+00:00</updated>
+  <updated>2026-12-29T21:32:04+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,29 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/tas-syd-to-hob-day-five-wednesday/107544492</id>
+    <title>Sydney Hobart overall winner expected today</title>
+    <updated>2026-12-29T21:32:04+00:00</updated>
+    <content type="html"><![CDATA[<p>The top contenders for handicap winner of the 2026 Sydney Hobart Yacht race are due In Hobart today.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/tas-syd-to-hob-day-five-wednesday/107544492"/>
+    <summary>The top contenders for handicap winner of the 2026 Sydney Hobart Yacht race are due In Hobart today.</summary>
+    <category term="Sailing"/>
+    <published>2026-12-29T21:32:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/south-africa-england-cricket-test-aiden-markram-fined/107544470</id>
+    <title>Proteas star fined after bat hits spectator during Test win over England</title>
+    <updated>2026-12-29T21:12:42+00:00</updated>
+    <content type="html"><![CDATA[<p>South Africa opener Aiden Markram is sanctioned after throwing a bat that hit a spectator during the Proteas' 191-run victory over England.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/south-africa-england-cricket-test-aiden-markram-fined/107544470"/>
+    <summary>South Africa opener Aiden Markram is sanctioned after throwing a bat that hit a spectator during the Proteas' 191-run victory over England.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-29T21:12:42+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/offshore-oil-infrastructure-fish-ecology-findings/107372066</id>
     <title>Sharks make oil rigs home, complicating infrastructure removal plans</title>
@@ -28,7 +51,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/ultrasound-waits-alice-springs-nt-sonographer-shortage/107540084</id>
-    <title>Alice Springs patients waiting months for urgently needed ultrasounds</title>
+    <title>Alice Springs patient referred for urgent ultrasound left waiting for months</title>
     <updated>2026-12-29T20:53:39+00:00</updated>
     <author>
       <name>Elsie Lange</name>
@@ -76,7 +99,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330</id>
-    <title>US and Cuba clash at UN as Britain says it 'can't support' strike</title>
+    <title>US allies criticise Cuba strike as America points finger at Iran</title>
     <updated>2026-12-29T20:31:36+00:00</updated>
     <author>
       <name>Brad Ryan</name>
@@ -220,7 +243,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/how-a-campaign-was-built-for-us-action-in-cuba/107542806</id>
-    <title>How a campaign for US action against Cuba was built in 12 months</title>
+    <title>Minutes after Trump gave the order, US planes descended on Cuba</title>
     <updated>2026-12-29T18:51:54+00:00</updated>
     <author>
       <name>Lachlan Bennett and Lucia Stein</name>
@@ -355,31 +378,5 @@
     <category term="Donation Based Crowd Funding"/>
     <category term="Public Health"/>
     <published>2026-12-29T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344</id>
-    <title>Russia and Ukraine to hold prisoner swap as New Year truce approaches</title>
-    <updated>2026-12-29T18:24:11+00:00</updated>
-    <content type="html"><![CDATA[<p>Ukraine fears an intense missile attack before the two-day ceasefire, as both countries preparing to complete the largest prisoner-of-war exchange of the war so far.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"/>
-    <summary>Ukraine fears an intense missile attack before the two-day ceasefire, as both countries preparing to complete the largest prisoner-of-war exchange of the war so far.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <category term="Territorial Disputes"/>
-    <category term="World Politics"/>
-    <published>2026-12-29T18:24:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256</id>
-    <title>Taipei alarmed after Trump describes Taiwan as part of China</title>
-    <updated>2026-12-29T14:05:21+00:00</updated>
-    <content type="html"><![CDATA[<p>The comments, made by the US president on his Truth Social platform, raise concerns about Washington DC's commitment to the longstanding One China policy.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256"/>
-    <summary>The comments, made by the US president on his Truth Social platform, raise concerns about Washington DC's commitment to the longstanding One China policy.</summary>
-    <category term="World Politics"/>
-    <category term="Government and Politics"/>
-    <category term="Territorial Disputes"/>
-    <published>2026-12-29T14:05:21+00:00</published>
   </entry>
 </feed>

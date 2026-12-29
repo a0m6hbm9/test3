@@ -446,7 +446,7 @@
 
 *2026-12-30 05:00｜吕爱丽*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd27b5e4adeafdb8a308161695dc438ced02799bd2040337050a7c29c0f0fc5c?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd27b5e4adeafdb8a308161695dc438ced02799bd2040337050a7c29c0f0fc5c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 台湾艺人陶晶莹本月接下台北上海双城论坛的主持工作，被部分网民批评“假中立”，甚至被质疑有意赚中国大陆市场的钱。 （香港中通社）
 
@@ -478,7 +478,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36068ae61f97a2735c990a48cd8c02370cc00e1d95ec721df0be4a2cca235c84&q=75"></div><p align="center"><em>古巴国家主席誓不投降 美议员专家质疑动武理由</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ded649d17e9cd5630c03a6e4dd542b14758aea6cda637cb03259767a8fd98c2?w=800&ssl=1&quality=75"></div><p align="center"><em>美袭古巴意图信号矛盾 特朗普言辞摇摆后续行动不明</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ded649d17e9cd5630c03a6e4dd542b14758aea6cda637cb03259767a8fd98c2&q=75"></div><p align="center"><em>美袭古巴意图信号矛盾 特朗普言辞摇摆后续行动不明</em></p>
 
 王毅认为，发展中美关系，元首外交是“定盘星”，相互尊重是“稳定锚”，实际行动是“推进器”。“只要摒弃成见、正视现实，拿出诚意、排除干扰，就可以在务实合作中互利共赢，在良性竞争中彼此成就，在求同存异中妥处分歧，在累积互信中共筑和平。”
 
@@ -512,7 +512,7 @@
 
 *2026-12-29 22:49｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0279da3cb1dd61869db79b17eebd08a28a84f269c9651039ea953fa86564e4f7?w=800&ssl=1&quality=75"></div><p align="center"><em>黑客借助人工智能（AI）对中国银企直联业务开展攻击，造成巨额损失，官方促银企加强网络安全防护。 （路透社档案照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0279da3cb1dd61869db79b17eebd08a28a84f269c9651039ea953fa86564e4f7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>黑客借助人工智能（AI）对中国银企直联业务开展攻击，造成巨额损失，官方促银企加强网络安全防护。 （路透社档案照）</em></p>
 
 黑客借助人工智能（AI）对中国银企直联业务端口开展攻击，造成巨额损失，官方促银企加强网络安全防护，其中包括及时修复办公自动化系统（OA）、资源计划系统（ERP）。
 
@@ -544,7 +544,7 @@
 
 *2026-12-29 22:01｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6dc5ff1de4ceb4295308b045a04109ff31dcd4e93a61a8b1fc3e24810b3d4f1f?w=800&ssl=1&quality=75"></div><p align="center"><em>中国商业航天的发展近年提速，图为今年8月19日朱雀三号遥二运载火箭在东风商业航天创新试验区发射升空，火箭一子级按预定程序成功完成陆地回收。此次任务是中国首次成功实施重复使用运载火箭一子级着陆腿方式回收，标志着中国重复使用火箭技术取得重大突破。 （新华社发（蓝箭航天供图））</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6dc5ff1de4ceb4295308b045a04109ff31dcd4e93a61a8b1fc3e24810b3d4f1f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国商业航天的发展近年提速，图为今年8月19日朱雀三号遥二运载火箭在东风商业航天创新试验区发射升空，火箭一子级按预定程序成功完成陆地回收。此次任务是中国首次成功实施重复使用运载火箭一子级着陆腿方式回收，标志着中国重复使用火箭技术取得重大突破。 （新华社发（蓝箭航天供图））</em></p>
 
 （北京综合讯）中国国家航天局称，中国2026年航天发射次数达99次，写下历史新高。
 
@@ -556,9 +556,9 @@
 
 单忠德说，中国将加快重复使用运载火箭复用飞行和重型运载火箭研制攻关，完善发射、回收、测控保障体系，预计2027年全年航天发射次数将突破100次，有效提升中国进出太空的能力。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/216d27c9c336b41ee2cdfbeb33ae124b52db4bd1237cd7487ee99966d699d236?w=800&ssl=1&quality=75"></div><p align="center"><em>下午察：长征七号改时隔六年发射再失利</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F216d27c9c336b41ee2cdfbeb33ae124b52db4bd1237cd7487ee99966d699d236&q=75"></div><p align="center"><em>下午察：长征七号改时隔六年发射再失利</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf82bc2c1083a7fb2099dbdf4a65861e3483ef744c746a7b706be5e0ae3adab0?w=800&ssl=1&quality=75"></div><p align="center"><em>中国航天局：推动商业航天健康有序发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf82bc2c1083a7fb2099dbdf4a65861e3483ef744c746a7b706be5e0ae3adab0&q=75"></div><p align="center"><em>中国航天局：推动商业航天健康有序发展</em></p>
 
 中国商业航天的发展近年提速，据中国国家航天局数据，截至11月底，中国入轨的商业卫星有410余颗，产业链企业超650家。
 
@@ -572,7 +572,7 @@
 
 *2026-12-29 21:23｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a1981edfae0f5e05f7ccb5f713367459e0b7fd19394d4e2d49b4ca6060323ec1?w=800&ssl=1&quality=75"></div><p align="center"><em>中国科技巨企字节跳动今年第三季辞退86名违规员工。图为字节跳动上海办公室外的公司标志，摄于2023年7月。 （路透社档案照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa1981edfae0f5e05f7ccb5f713367459e0b7fd19394d4e2d49b4ca6060323ec1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国科技巨企字节跳动今年第三季辞退86名违规员工。图为字节跳动上海办公室外的公司标志，摄于2023年7月。 （路透社档案照）</em></p>
 
 中国科技巨企字节跳动今年第三季辞退86名违规员工。
 
@@ -594,7 +594,7 @@
 
 *2026-12-29 21:18｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d859dc998a65916fbd4987b33c6ece2869a10f07b34de5f273fc3768563e2d1e?w=800&ssl=1&quality=75"></div><p align="center"><em>蒙古星期二（12月29日）举行坐床仪式，正式册立这名11岁男孩为该国藏传佛教最高精神领袖。男孩身着鲜红色僧袍，在乌兰巴托甘丹寺的传统狮子宝座上就座，成为第十世哲布尊丹巴。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd859dc998a65916fbd4987b33c6ece2869a10f07b34de5f273fc3768563e2d1e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>蒙古星期二（12月29日）举行坐床仪式，正式册立这名11岁男孩为该国藏传佛教最高精神领袖。男孩身着鲜红色僧袍，在乌兰巴托甘丹寺的传统狮子宝座上就座，成为第十世哲布尊丹巴。 （法新社）</em></p>
 
 蒙古星期二（12月29日）册立11岁男孩为该国藏传佛教的最高精神领袖。中国外交部对此回应时敦促，蒙方要抵御外部势力干预。
 
@@ -622,7 +622,7 @@
 
 *2026-12-29 20:31｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
 台湾在野的国民党新竹市党部星期二（12月29日）开会决议，开除在新竹市副议长选举中跑票的四届议员林慈爱党籍。
 
@@ -646,7 +646,7 @@
 
 *2026-12-29 20:17｜察客*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/526286984f9b43495a39d04453ec1405cbac9c0947abcd5253843e3f18b7487e?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F526286984f9b43495a39d04453ec1405cbac9c0947abcd5253843e3f18b7487e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 一名中国游客赴俄罗斯远东城市符拉迪沃斯托克（中国原称海参崴）旅游期间，因在微信发布涉及俄远东领土归属的视频，被当地法院以煽动仇恨为由罚款1万卢布。图为符拉迪沃斯托克的中央广场。 （互联网）
 
@@ -664,7 +664,7 @@
 
 *2026-12-29 20:04｜缪宗翰*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c6b8e0443760118f314f47d057f3ae3073a930d8228ccb984ac2c58f2eced61e?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾总统赖清德（右）星期二（12月29日）在台北会见美国众议院外交委员会亚太小组主席金映玉（左）时握手合影。赖清德在授勋仪式上，以“台湾就是台湾”隔空回应美国总统特朗普的涉台言论；金映玉则强调，美台关系不会因任何发言而改变。 （取自台湾总统府网站）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc6b8e0443760118f314f47d057f3ae3073a930d8228ccb984ac2c58f2eced61e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾总统赖清德（右）星期二（12月29日）在台北会见美国众议院外交委员会亚太小组主席金映玉（左）时握手合影。赖清德在授勋仪式上，以“台湾就是台湾”隔空回应美国总统特朗普的涉台言论；金映玉则强调，美台关系不会因任何发言而改变。 （取自台湾总统府网站）</em></p>
 
 美国总统特朗普称台湾是中国的一部分，引发台湾朝野震动。台湾总统赖清德星期二（12月29日）以“台湾就是台湾”隔空回应。受访学者认为，特朗普的说法不代表美国要弃台，但台北不能因美国国会挺台就轻忽总统的表态，尤其须防范北京误以为华府对台支持减弱，进而冒险动武。
 
@@ -710,7 +710,7 @@
 
 *2026-12-29 19:54｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0ea4ba96a9d0acf61982f6519157d1c85660b5581fb3926079082f18ddc6ccc4?w=800&ssl=1&quality=75"></div><p align="center"><em>星期二（12月29日）在北京举行的摩尔线程2026MUSA开发者大会上，设有近100项应用成果展示和3000平方米互动展区，集中呈现大模型训练与推理、AI+图形、AI基础设施、物理AI、太空算力、AI4S、量智融合等领域的合作进展。图为机器人调酒吸引参观者。 （中新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ea4ba96a9d0acf61982f6519157d1c85660b5581fb3926079082f18ddc6ccc4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>星期二（12月29日）在北京举行的摩尔线程2026MUSA开发者大会上，设有近100项应用成果展示和3000平方米互动展区，集中呈现大模型训练与推理、AI+图形、AI基础设施、物理AI、太空算力、AI4S、量智融合等领域的合作进展。图为机器人调酒吸引参观者。 （中新社）</em></p>
 
 （上海／北京综合讯）中国人工智能（AI）晶片制造商摩尔线程创始人兼首席执行官张建中称，中国与美国的AI算力比例大约是1:7，中国要填补这个巨大差距，必须通过晶片来实现。
 
@@ -722,7 +722,7 @@
 
 这次大会上，摩尔线程发布旗舰级GPU MTT S6000，以及基于它打造的服务器MTT SGX6000H与超节点MTT C256，其中S6000的AI算力是上一代S5000的三倍。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/39fabbed47c552c274e30cb3c139e5b9c8338e5d799f20491b81549aa4860090?w=800&ssl=1&quality=75"></div><p align="center"><em>腾讯阿里据报考虑租用美国数据中心 绕过AI算力管制</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F39fabbed47c552c274e30cb3c139e5b9c8338e5d799f20491b81549aa4860090&q=75"></div><p align="center"><em>腾讯阿里据报考虑租用美国数据中心 绕过AI算力管制</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F83a4df271a51192163eaf54c82f1ff6ea8ad3eaa487b1286e07daa94c37a8d46&q=75"></div><p align="center"><em>中国晶片企业另辟技术路径 应对美国出口管制</em></p>
 

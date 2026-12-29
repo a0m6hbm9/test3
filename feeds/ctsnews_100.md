@@ -174,11 +174,11 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 雖然目前看來比較像是一場網路玩笑，但也反映出房價高漲，讓買房這件事有了更多天馬行空的想像，甚至連旅館都能成為，網友揪團合資的目標。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117174.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117174.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117173.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117171.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117171.jpg&q=75"></div>
 
 標籤：汽車旅館、集資、出售
 
@@ -284,7 +284,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612293117088.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611153101407.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611153101407.jpg&q=1"></div>
 
 標籤：文化部、文化幣
 
@@ -308,7 +308,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 身為天字團長的爸爸陳進興，得知愛女排完戲回家出車禍，既震驚又不捨，好在目前已經脫離險境，而台灣戲曲學院也在第一時間派人探視，女大生頭部腰部和雙腿都有擦挫傷，已經回屏東休養，好在被撞當下，她頭上的安全帽還沒脫掉，減緩頭部撞擊，目前已能起身走路，盼傷勢盡快恢復，重返熱愛的舞台。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117199.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117199.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117198.jpg&q=75"></div>
 
@@ -424,7 +424,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117213.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117213.jpg&q=75"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -452,7 +452,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117171.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117171.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-30T03:55:00+08:00</updated>
+  <updated>2026-12-30T05:29:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -10,6 +10,42 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883321-20261230.htm</id>
+    <title>谷歌稱遭黑客竊取AI模型代碼副本　正與執法部門調查</title>
+    <updated>2026-12-30T05:29:00+08:00</updated>
+    <content type="html"><![CDATA[
+<p>谷歌表示，有黑客竊取公司兩款廣泛開放使用的人工智能模型的代碼副本。報道指，今次是矽谷大型科技公司首次披露的AI技術失竊事件之一。 Alphabet旗下的谷歌在網誌透露，一名惡意行為者利用涉及員工憑證的安全漏洞，在聖誕節假期期間入侵托管有關AI模型的雲端測試環境，並獲取相關代碼。 谷歌未有詳細說明今次代碼失竊的範圍，但指在今次網絡保安事故發生之際，外界曾多次試圖存取、竊取或透過其他方式，推斷谷歌及其他AI公司旗下AI模型所使用的代碼。谷歌說正與執法部門調查事件及確定攻擊者的身份。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883321-20261230.htm"/>
+    <summary>谷歌表示，有黑客竊取公司兩款廣泛開放使用的人工智能模型的代碼副本。報道指，今次是矽谷大型科技公司首次披露的AI技術失竊事件之一。 Alphabet旗下的谷歌在網誌透露，一名惡意行為者利用涉及員工憑證的安全漏洞，在聖誕節假期期間入侵托管有關A...</summary>
+    <published>2026-12-30T05:29:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883320-20261230.htm</id>
+    <title>美國AI高層明年到國會作證　或反映民主黨所控制國會監管程度</title>
+    <updated>2026-12-30T05:19:00+08:00</updated>
+    <content type="html"><![CDATA[
+<p>路透社報道，美國頂尖人工智能企業的高層，將於明年2月9日到國會作證，是新一屆國會舉行的首批聽證會之一，將考驗之前在中期選舉力壓共和黨、奪回參眾兩院控制權的民主黨，會在幾大程度上加強AI行業監管。 即將出任美國眾議院能源與商業委員會主席的帕隆透露，將出席聽證會的包括SpaceX創辦人馬斯克、谷歌母公司Alphabet行政總裁皮查伊、Meta行政總裁朱克伯格，以及OpenAI行政總裁阿爾特曼等。 來自新澤西州的民主黨人帕隆說，美國人民希望國會為AI制定明確規則，已準備好建立強而有力、而且可執行的監管護欄。 報道指美國國會至今基本上未對快速發展的AI行業實施監管，加上美國總統特朗普一直傾向採取寬鬆的監管方式，反對州級AI法律，令業界目前在美國聯邦層面所受到的監管相對有限。 在上月的中期選舉大勝的民主黨，競選期間大力主張加強AI監管，為加強行業審查力度鋪平道路。 報道又引述華盛頓郵報及民調機構益普索在本月較早時進行的一項民調，顯示公眾對AI公司的看法急劇惡化，七成美國人認為AI將來可能引發重大危機。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883320-20261230.htm"/>
+    <summary>路透社報道，美國頂尖人工智能企業的高層，將於明年2月9日到國會作證，是新一屆國會舉行的首批聽證會之一，將考驗之前在中期選舉力壓共和黨、奪回參眾兩院控制權的民主黨，會在幾大程度上加強AI行業監管。 即將出任美國眾議院能源與商業委員會主席的帕隆...</summary>
+    <published>2026-12-30T05:19:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883319-20261230.htm</id>
+    <title>歐股收市變動不大</title>
+    <updated>2026-12-30T05:16:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883319_1_20261230051058.jpg&q=75"/>
+</p>
+<p>德國DAX指數收市報26493點，升39點，升幅逾0.1%。（法新社資料圖片）
+</p>
+<p>歐洲主要股市收市變動不大。 德國DAX指數報26493點，升39點，升幅逾0.1%。 法國CAC指數報8396點，跌5點，跌幅近0.1%。 英國富時100指數報10945點，升7點，升幅近0.1%。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883319-20261230.htm"/>
+    <summary>歐洲主要股市收市變動不大。 德國DAX指數報26493點，升39點，升幅逾0.1%。 法國CAC指數報8396點，跌5點，跌幅近0.1%。 英國富時100指數報10945點，升7點，升幅近0.1%。 編輯：張詩民</summary>
+    <published>2026-12-30T05:16:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883318-20261230.htm</id>
     <title>俄羅斯稱俄烏雙方將按7百對7百人方式交換共1400名俘虜</title>
@@ -647,47 +683,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883258-20261229.htm"/>
     <summary>瑪麗醫院新臨床大樓的升降機早前因工程問題未能運作。香港島醫院聯網總監李德麗表示，所有升降機均完成執修，已在本月初陸續投入服務，運作大致暢順。 聯網代理總行政經理(規劃及發展)陳金海指，升降機分判商會派技術團隊24小時駐院以應對突發情況，若出...</summary>
     <published>2026-12-29T15:49:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883257-20261229.htm</id>
-    <title>警方聯同多個部門舉行記者會　交代芙蓉泌村私人斜坡倒塌調查進展</title>
-    <updated>2026-12-29T07:47:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883257_1_20261229155056.jpg&q=75"/>
-</p>
-<p>飛鵝山芙蓉泌村一幅私人斜坡昨日倒塌，導致一名50歲工人死亡。（彭冠中攝）
-</p>
-<p>飛鵝山芙蓉泌村一幅私人斜坡昨日倒塌，導致一名50歲工人死亡。警方聯同勞工處、入境處及屋宇署下午5時將舉行記者會交代調查進度。 涉事斜坡大約8米高，有關工地今日繼續圍封受調查，土力工程處人員早上到場。屋宇署說，涉事斜坡屬違例斜坡工程，會作調查並向相關人士作檢控。 警方昨日拘捕5名工人，由47至56歲，涉嫌違反逗留條件，正被扣查。 建造業總工會理事長周思傑強烈譴責事件，指出非法勞工未必具備斜坡維護知識，現場亦沒有專業人士監督，工程亦無得到屋宇署批准，批評僱主做法尤如「收買人命」。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883257-20261229.htm"/>
-    <summary>飛鵝山芙蓉泌村一幅私人斜坡昨日倒塌，導致一名50歲工人死亡。警方聯同勞工處、入境處及屋宇署下午5時將舉行記者會交代調查進度。 涉事斜坡大約8米高，有關工地今日繼續圍封受調查，土力工程處人員早上到場。屋宇署說，涉事斜坡屬違例斜坡工程，會作調查...</summary>
-    <published>2026-12-29T15:47:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883255-20261229.htm</id>
-    <title>金管局：渣打短期內再出現多個市場服務受阻　要求徹查事故原因</title>
-    <updated>2026-12-29T07:43:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883255_1_20261229153528.jpg&q=75"/>
-</p>
-<p>金管局：渣打短期內再出現多個市場服務受阻，正要求徹查並盡快提交報告。（港台圖片）
-</p>
-<p>渣打銀行昨日由於技術問題，在個別市場部分網上及手機銀行服務曾短暫受阻。 金管局表示，非常關注事件，指出事故影響廣泛，短期內因集團系統問題再出現多個市場服務受阻。金管局正與銀行密切跟進，要求徹查事故原因，盡快提交報告，並採取有效措施加強系統穩定性。 金管局強調，已要求銀行加強與客戶溝通，確保客戶利益得到保障。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883255-20261229.htm"/>
-    <summary>渣打銀行昨日由於技術問題，在個別市場部分網上及手機銀行服務曾短暫受阻。 金管局表示，非常關注事件，指出事故影響廣泛，短期內因集團系統問題再出現多個市場服務受阻。金管局正與銀行密切跟進，要求徹查事故原因，盡快提交報告，並採取有效措施加強系統穩...</summary>
-    <published>2026-12-29T15:43:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883254-20261229.htm</id>
-    <title>滬深股市收市上升</title>
-    <updated>2026-12-29T07:40:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883254_1_20261229152627.jpg&q=75"/>
-</p>
-<p>上證綜合指數收市報3562點，升8點，升幅0.25%。（港台圖片）
-</p>
-<p>滬深股市收市上升，但升幅有限。網絡安全、數據安全、軟件開發等股份上升；電池、機場航運、房地產、光伏設備等股份下跌。 上證綜合指數收市報3562點，升8點，升幅0.25%。 深證成份指數報10317點，升42點，升幅0.42%。 創業板指數報2199點，升5點，升幅0.23%。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883254-20261229.htm"/>
-    <summary>滬深股市收市上升，但升幅有限。網絡安全、數據安全、軟件開發等股份上升；電池、機場航運、房地產、光伏設備等股份下跌。 上證綜合指數收市報3562點，升8點，升幅0.25%。 深證成份指數報10317點，升42點，升幅0.42%。 創業板指數報...</summary>
-    <published>2026-12-29T15:40:00+08:00</published>
   </entry>
 </feed>

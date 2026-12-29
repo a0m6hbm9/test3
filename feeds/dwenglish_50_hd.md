@@ -1,3 +1,23 @@
+### Nigeria: ADC appeals ruling against presidential candidate
+
+*2026-12-29 21:22*
+
+A leading Nigerian opposition party has urged the country's Supreme Court to ignore a ruling threatening its candidate for the 2027 presidential election.
+
+標籤：News
+
+
+---
+### By attacking Cuba, what is Trump trying to achieve?
+
+*2026-12-29 21:04*
+
+The US attack on Cuba has opened up a new phase in the ongoing conflict between Washington and Havana. DW analyzes Donald Trump's objectives, and considers the likelihood of a negotiated solution.
+
+標籤：World
+
+
+---
 ### After sweeping victories, Serbia's Student List must now get to work
 
 *2026-12-29 20:04*
@@ -175,16 +195,6 @@ Donald Trump's airstrikes on Cuba have drawn international condemnation and thre
 ​​​​​​​The 75th edition of the Four Hills Tournament is the first to feature women competing parallel to the men, but their prize money is a fraction of what the men can earn.
 
 標籤：Sports
-
-
----
-### Can Africa build its own humanoid robots?
-
-*2026-12-28 14:09*
-
-From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own?
-
-標籤：Technology
 
 
 ---
@@ -485,13 +495,3 @@ In spite of power outages and the biting winter winds, Ukrainians are doing thei
 A Swiss referendum in favor of banning firecrackers is driving calls for a ban on private fireworks displays in Germany. But some Germans, along with the pyrotechnics industry association, remain firmly opposed.
 
 標籤：Germany
-
-
----
-### Viktor Orban weaved a repressive web of state surveillance in Hungary
-
-*2026-12-19 07:24*
-
-According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on the opposition and Peter Magyar, who unseated him to become prime minister.
-
-標籤：World

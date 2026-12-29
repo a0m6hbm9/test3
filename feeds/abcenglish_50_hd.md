@@ -1,3 +1,23 @@
+### Sydney Hobart overall winner expected today
+
+*2026-12-29 21:32*
+
+The top contenders for handicap winner of the 2026 Sydney Hobart Yacht race are due In Hobart today.
+
+標籤：Sailing
+
+
+---
+### Proteas star fined after bat hits spectator during Test win over England
+
+*2026-12-29 21:12*
+
+South Africa opener Aiden Markram is sanctioned after throwing a bat that hit a spectator during the Proteas' 191-run victory over England.
+
+標籤：Cricket、Sport
+
+
+---
 ### Sharks make oil rigs home, complicating infrastructure removal plans
 
 *2026-12-29 21:01｜Danielle Pope*
@@ -8,7 +28,7 @@ Scientists find evidence that offshore energy infrastructure could be providing 
 
 
 ---
-### Alice Springs patients waiting months for urgently needed ultrasounds
+### Alice Springs patient referred for urgent ultrasound left waiting for months
 
 *2026-12-29 20:53｜Elsie Lange*
 
@@ -38,7 +58,7 @@ Experts say the hack marks the first publicly known occurrence of code theft fro
 
 
 ---
-### US and Cuba clash at UN as Britain says it 'can't support' strike
+### US allies criticise Cuba strike as America points finger at Iran
 
 *2026-12-29 20:31｜Brad Ryan*
 
@@ -136,7 +156,7 @@ A mine operator repeatedly ignored warnings about hazardous conditions before a 
 
 
 ---
-### How a campaign for US action against Cuba was built in 12 months
+### Minutes after Trump gave the order, US planes descended on Cuba
 
 *2026-12-29 18:51｜Lachlan Bennett and Lucia Stein*
 
@@ -223,23 +243,3 @@ Which state is home to the Adventure World roller coaster? And which Indian city
 When Tash Tile started working as a doctor in Darwin, she was shocked to learn how many patients were contracting a largely preventable disease. When experts didn't have the answer, she decided to start running.
 
 標籤：Running、Donation Based Crowd Funding、Public Health
-
-
----
-### Russia and Ukraine to hold prisoner swap as New Year truce approaches
-
-*2026-12-29 18:24*
-
-Ukraine fears an intense missile attack before the two-day ceasefire, as both countries preparing to complete the largest prisoner-of-war exchange of the war so far.
-
-標籤：Unrest, Conflict and War、Territorial Disputes、World Politics
-
-
----
-### Taipei alarmed after Trump describes Taiwan as part of China
-
-*2026-12-29 14:05*
-
-The comments, made by the US president on his Truth Social platform, raise concerns about Washington DC's commitment to the longstanding One China policy.
-
-標籤：World Politics、Government and Politics、Territorial Disputes

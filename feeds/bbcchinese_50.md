@@ -20,7 +20,7 @@
 
 、繼委內瑞拉和伊朗之後，這已是他今年發動的第三次重大軍事攻擊。他似乎深信，再次攻擊另一個國家，將進一步鞏固他作為一名強勢、能夠影響世界局勢的美國總統的政治遺產，讓全球事務留下他的印記。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F14f8%2Flive%2F27d23180-038f-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>貝安德在英格蘭白金漢郡米爾頓凱恩斯市視察一所養老院時發言（18/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdfba%2Flive%2Fdd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>一架放置在發射架上的無人機（28/12/2026發放照片）</em></p>
 
 特朗普週一發表講話時，沒有顯示自己擔心攻擊古巴會損害其在美國國內的政治地位。此前，選民對伊朗戰爭感到不滿已歷史性重挫共和黨在中期選舉的成績。
 
@@ -110,6 +110,8 @@
 
 他表示，英國事前並未獲通知有關打擊行動。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdfba%2Flive%2Fdd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>一架放置在發射架上的無人機（28/12/2026發放照片）</em></p>
+
 文立彬說：「我們沒有參與這次打擊行動，也不會參與針對古巴的軍事行動。」
 
 他補充說：「長期以來，我們與美國對如何處理古巴問題一直存在分歧。」他指出，英國並不支持美國對這個加勒比海國家實施的經濟制裁。
@@ -184,9 +186,9 @@
 
 特朗普說：「一個敵對政權竟然在距離美國領土僅咫尺之遙、可以立即發動打擊的範圍內研發和部署這些武器，這是完全不能容忍的。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F14f8%2Flive%2F27d23180-038f-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>貝安德在英格蘭白金漢郡米爾頓凱恩斯市視察一所養老院時發言（18/12/2026）</em></p>
-
 然而，一些專家質疑特朗普政府聲稱這些武器「先進」並對美國構成危險的說法。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdfba%2Flive%2Fdd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>一架放置在發射架上的無人機（28/12/2026發放照片）</em></p>
 
 圖像加註文字， 一些專家質疑，照片中展示的古巴無人機是否具備對美國本土構成威脅的技術能力。
 
@@ -264,7 +266,7 @@
 
 特朗普最新發言強調，中國原本準備大幅增加對美國農產品的採購，卻因為這項「充滿敵意」的立法而猶豫。這種說法把焦點從國家安全拉回經濟與農民利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F14f8%2Flive%2F27d23180-038f-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>貝安德在英格蘭白金漢郡米爾頓凱恩斯市視察一所養老院時發言（18/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdfba%2Flive%2Fdd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>一架放置在發射架上的無人機（28/12/2026發放照片）</em></p>
 
 許多評論認為，特朗普選擇「不簽也不否決」，既避開與國會正面衝突，又向北京釋出「這不是我的主張」的訊號。
 
@@ -666,7 +668,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 賽事主辦方表示，儘管兩個版本的措辭不同，但原意都是要求跑手配備能夠在緊急情況下提供電力的行動電源。他們認為，陳霖的裝置不支援無線充電，因此在沒有充電線的情況下，便無法發揮這項功能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F14f8%2Flive%2F27d23180-038f-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>貝安德在英格蘭白金漢郡米爾頓凱恩斯市視察一所養老院時發言（18/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdfba%2Flive%2Fdd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>一架放置在發射架上的無人機（28/12/2026發放照片）</em></p>
 
 然而，陳霖質疑，為何賽事人員沒有在比賽較早階段指出這個問題。
 

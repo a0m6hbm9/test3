@@ -122,7 +122,7 @@
 
 *2026-12-29 10:37｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-5.36.06-PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-5.36.06-PM.jpeg&q=75"></div>
 
 KUCHING, 29 Dis: Jabatan Pengangkutan Jalan (JPJ) Sarawak menjelaskan tiada pemilik berdaftar tampil menuntut sebuah kereta yang disita, susulan isu berhubung kenderaan berkenaan yang tular di media sosial baru-baru ini.
 

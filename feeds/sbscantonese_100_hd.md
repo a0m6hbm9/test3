@@ -1,3 +1,11 @@
+### Summer English: Everyday moments | Verbs about walking - 夏日英語《生活日常篇》 | 行路動詞識多啲
+
+*2026-12-30 08:35*
+
+Learn the meaning of hiking, strolling, power-walking, climbing, trudging, strutting, toddling and more. - 今集會帶你認識不同形容走路方式的英語動詞。 Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE . #sbsaudiopodcast #sbslearnenglish - 練習今集學到的實用英語，透過我們的 測驗 ，測試你的學習成果。 #sbsaudiopodcast #sbslearnenglish
+
+
+---
 ### SBS 晚間新聞 (2026 年 12 月 29 日)
 
 *2026-12-29 19:09*
@@ -787,11 +795,3 @@ Koveve and her daughter narrowly missed the moment gunfire shattered so many liv
 *2026-12-16 11:46*
 
 今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「韓式海鮮韭菜煎餅」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 全澳建築業缺14萬工人 專家質疑技術移民改革成效
-
-*2026-12-16 11:32*
-
-聯邦政府計劃改革技術移民計分制度，以吸引更多海外建築技工來澳洲，紓緩住屋短缺問題。有移民專家認為，單靠調整計分制度，未必能夠有效增加建築工人數目，海外技工的專業資格認證才是主要障礙。 #sbsaudiopodcast #sbscantonese #cantonese

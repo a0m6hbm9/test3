@@ -1,3 +1,23 @@
+### Nigeria: ADC appeals ruling against presidential candidate
+
+*2026-12-29 21:22*
+
+A leading Nigerian opposition party has urged the country's Supreme Court to ignore a ruling threatening its candidate for the 2027 presidential election.
+
+標籤：News
+
+
+---
+### By attacking Cuba, what is Trump trying to achieve?
+
+*2026-12-29 21:04*
+
+The US attack on Cuba has opened up a new phase in the ongoing conflict between Washington and Havana. DW analyzes Donald Trump's objectives, and considers the likelihood of a negotiated solution.
+
+標籤：World
+
+
+---
 ### After sweeping victories, Serbia's Student List must now get to work
 
 *2026-12-29 20:04*
@@ -175,16 +195,6 @@ Donald Trump's airstrikes on Cuba have drawn international condemnation and thre
 ​​​​​​​The 75th edition of the Four Hills Tournament is the first to feature women competing parallel to the men, but their prize money is a fraction of what the men can earn.
 
 標籤：Sports
-
-
----
-### Can Africa build its own humanoid robots?
-
-*2026-12-28 14:09*
-
-From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own?
-
-標籤：Technology
 
 
 ---
@@ -985,13 +995,3 @@ The 2026 World Chess Championship is held in a Geneva library — but chess has 
 To reach its renewable energy goals, Germany needs to transfer green electricity from the windy north to the industrial south. The country's first electricity highway aims to energize that energy transition.
 
 標籤：Environment
-
-
----
-### AI to create and destroy millions of jobs by 2032, says WEF
-
-*2026-12-03 17:16*
-
-The World Economic Forum says employers expect 217 million jobs to be created and 128 million displaced by 2032, with AI driving much of the change and increasing demand for new skills.
-
-標籤：Business

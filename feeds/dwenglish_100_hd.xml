@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-29T20:04:00+00:00</updated>
+  <updated>2026-12-29T21:22:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/nigeria-adc-appeals-ruling-against-presidential-candidate/a-80317544?maca=en-rss-en-all-1573-rdf</id>
+    <title>Nigeria: ADC appeals ruling against presidential candidate</title>
+    <updated>2026-12-29T21:22:00+00:00</updated>
+    <content type="html"><![CDATA[<p>A leading Nigerian opposition party has urged the country's Supreme Court to ignore a ruling threatening its candidate for the 2027 presidential election.
+</p>]]></content>
+    <link href="https://www.dw.com/en/nigeria-adc-appeals-ruling-against-presidential-candidate/a-80317544?maca=en-rss-en-all-1573-rdf"/>
+    <summary>A leading Nigerian opposition party has urged the country's Supreme Court to ignore a ruling threatening its candidate for the 2027 presidential election.</summary>
+    <category term="News"/>
+    <published>2026-12-29T21:22:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf</id>
+    <title>By attacking Cuba, what is Trump trying to achieve?</title>
+    <updated>2026-12-29T21:04:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The US attack on Cuba has opened up a new phase in the ongoing conflict between Washington and Havana. DW analyzes Donald Trump's objectives, and considers the likelihood of a negotiated solution.
+</p>]]></content>
+    <link href="https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The US attack on Cuba has opened up a new phase in the ongoing conflict between Washington and Havana. DW analyzes Donald Trump's objectives, and considers the likelihood of a negotiated solution.</summary>
+    <category term="World"/>
+    <published>2026-12-29T21:04:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-all-1573-rdf</id>
     <title>After sweeping victories, Serbia's Student List must now get to work</title>
@@ -207,17 +229,6 @@
     <summary>​​​​​​​The 75th edition of the Four Hills Tournament is the first to feature women competing parallel to the men, but their prize money is a fraction of what the men can earn.</summary>
     <category term="Sports"/>
     <published>2026-12-28T15:25:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161?maca=en-rss-en-all-1573-rdf</id>
-    <title>Can Africa build its own humanoid robots?</title>
-    <updated>2026-12-28T14:09:00+00:00</updated>
-    <content type="html"><![CDATA[<p>From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own?
-</p>]]></content>
-    <link href="https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161?maca=en-rss-en-all-1573-rdf"/>
-    <summary>From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own?</summary>
-    <category term="Technology"/>
-    <published>2026-12-28T14:09:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/beau-greaves-history-making-darts-player-aiming-for-world-title/a-80304458?maca=en-rss-en-all-1573-rdf</id>
@@ -1098,16 +1109,5 @@
     <summary>To reach its renewable energy goals, Germany needs to transfer green electricity from the windy north to the industrial south. The country's first electricity highway aims to energize that energy transition.</summary>
     <category term="Environment"/>
     <published>2026-12-04T12:43:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-all-1573-rdf</id>
-    <title>AI to create and destroy millions of jobs by 2032, says WEF</title>
-    <updated>2026-12-03T17:16:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The World Economic Forum says employers expect 217 million jobs to be created and 128 million displaced by 2032, with AI driving much of the change and increasing demand for new skills.
-</p>]]></content>
-    <link href="https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The World Economic Forum says employers expect 217 million jobs to be created and 128 million displaced by 2032, with AI driving much of the change and increasing demand for new skills.</summary>
-    <category term="Business"/>
-    <published>2026-12-03T17:16:00+00:00</published>
   </entry>
 </feed>

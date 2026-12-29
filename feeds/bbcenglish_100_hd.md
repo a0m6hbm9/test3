@@ -259,11 +259,3 @@ There is an inescapable feeling that England’s Test batting is Root, Harry Bro
 *2026-12-29 21:04*
 
 Michael van Gerwen suffers a shock early exit at the World Darts Championship against Ryan Joyce, while Stephen Bunting beats Raymond van Barneveld.
-
-
----
-### Pogba urges legends to stop 'killing' Man Utd in media
-
-*2026-12-29 11:39*
-
-Former Manchester United midfielder Paul Pogba urges ex-players to stop "killing" the current squad in the media amid the club's struggles this season.

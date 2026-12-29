@@ -572,7 +572,7 @@ Skip to article content
 
 夏日英語《生活日常篇》是特別推出的夏日英語系列，透過輕鬆有趣的內容，讓你享受在假日用英語交流。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/b6/86/5c40e8204796b7f5db2e651ccdf0/gettyimages-1331541560.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Chasing a good time</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb6%2F86%2F5c40e8204796b7f5db2e651ccdf0%2Fgettyimages-1331541560.jpg&q=75"></div><p align="center"><em>Chasing a good time</em></p>
 
 兩位女士沿着海灘散步，開懷大笑。 Credit: mihailomilovanovic/Getty Images
 

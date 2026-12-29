@@ -174,7 +174,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 雖然目前看來比較像是一場網路玩笑，但也反映出房價高漲，讓買房這件事有了更多天馬行空的想像，甚至連旅館都能成為，網友揪團合資的目標。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117174.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117174.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117173.jpg&q=75"></div>
 
@@ -268,7 +268,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 116年文化幣元旦開領 指定地區加發1200點文化平權點數
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fea%2F11%2Fce%2Fba%2Fea11ceba0706c962652b2d9022935dbe.webp&q=1"></div><p align="center"><em>圖 / 文化部</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fea%2F11%2Fce%2Fba%2Fea11ceba0706c962652b2d9022935dbe.webp&q=75"></div><p align="center"><em>圖 / 文化部</em></p>
 
 文化部今（115）年發給13-22歲青年每人1200點文化幣，整體領用率近78%，消費金額逾17.7億元。為鼓勵青少年擴大藝文參與，進一步落實文化平權，文化部今（29）日辦理「文化幣世代—青春無界 幣with you」記者會宣布，明年針對全國80個指定地區青少年加發1200點文化平權點數，合計可領文化幣2400點，116年度文化幣也將於1月1日上午8點正式開放領用。
 
@@ -281,8 +281,6 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 116年加發文化平權點數地區，涵蓋澎湖、金門、馬祖、綠島、蘭嶼、小琉球等離島，以及山地原住民鄉及交通可及性相對不足地區，共計80個鄉鎮市區、約6.6萬名青少年。設籍於指定加碼地區者，除原有1200點文化幣外，於領取116年文化幣時，將於帳戶中同時獲得1200點文化平權點數，合計領取2400點。
 
 此外，116年文化幣將延續遊戲化消費體驗機制，攜手4位角色IP代言人「想你熊」、「麻吉貓」、「鸚鵡人」、「章魚熊」，依4季主題「光影新章・國片開映」、「青春入席・表藝相遇」、「走讀在地・文化發現」、「翻閱日常・閱讀相伴」，推出任務徽章及聯名商品。青少年透過「達成消費金額」、「蒐集IP徽章數量」及「累計週簽到數」，達成指定會員等級，即有機會獲得聯名商品及文化幣點數。同時，IP代言人將從線上延伸至實體場域，更多角色互動活動及限定小贈品，將讓角色IP走進青少年日常生活，陪伴青少年探索藝文場域。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xQalyBEdUIc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612293117088.jpg"></div>
 
@@ -314,7 +312,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117198.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117186.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117186.jpg&q=75"></div>
 
 標籤：台北、明華園、文山區、木柵、嚴重車禍
 
@@ -421,8 +419,6 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 南美洲總主持妙佑法師說：「我們來自巴西，這是我們第三次參加神明聯誼會，從2017年，我們帶了巴西國家聖母院的黑聖母來參加，第二次，我們帶了耶穌像來參加，第三次，我們帶聖方濟各，以及聖母瑪利亞。」
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xQalyBEdUIc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116886.jpg&q=75"></div>
 
