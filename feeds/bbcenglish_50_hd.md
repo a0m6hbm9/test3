@@ -1,6 +1,6 @@
 ### UK 'can't support' US strikes on Cuba, says Burnham
 
-*2026-12-29 12:51*
+*2026-12-29 15:51*
 
 The prime minister says the UK government has not seen evidence that would justify the US's military action.
 
@@ -16,9 +16,17 @@ The BBC's Tom Bateman explains what happens next after the US hit a Cuban milita
 ---
 ### Discount retailer Poundstretcher on brink of administration
 
-*2026-12-29 15:27*
+*2026-12-29 16:18*
 
 The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
+
+
+---
+### Snow and ice warnings for parts of UK as colder weather set to arrive
+
+*2026-12-29 16:09*
+
+Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
 
 
 ---
@@ -27,14 +35,6 @@ The firm now has 10 business days of breathing room from its creditors as effort
 *2026-12-29 05:48*
 
 The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".
-
-
----
-### Be vigilant for end-of-year heart attack spike, NHS warns
-
-*2026-12-29 03:21*
-
-NHS warns festive period seems to increase risk - and sets out the signs to look out for.
 
 
 ---
@@ -50,7 +50,15 @@ The TV show has broken HBO's previous record, held by Game of Thrones spin-off H
 
 *2026-12-29 13:15*
 
-England surrender to a chastening defeat in the second Test after their top-order is steamrollered by South Africa at Centurion Park.
+England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.
+
+
+---
+### Be vigilant for end-of-year heart attack spike, NHS warns
+
+*2026-12-29 03:21*
+
+NHS warns festive period seems to increase risk - and sets out the signs to look out for.
 
 
 ---
@@ -67,14 +75,6 @@ A man, 43, is arrested on suspicion of murder after a woman in her 60s is found 
 *2026-12-29 13:57*
 
 Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.
-
-
----
-### One dead and five injured after California Sikh temple shooting
-
-*2026-12-29 14:27*
-
-Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.
 
 
 ---
@@ -190,6 +190,14 @@ More than £50,000 was stolen from different stores between January and March 20
 
 
 ---
+### Appeal for women sexually assaulted in Canary Wharf
+
+*2026-12-29 12:49*
+
+Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.
+
+
+---
 ### Special educational needs reform rollout 'patchy', minister says
 
 *2026-12-29 03:11*
@@ -198,27 +206,19 @@ Councils say a "chronic short supply" of speech and language therapists could un
 
 
 ---
+### One dead and five injured after California Sikh temple shooting
+
+*2026-12-29 14:27*
+
+Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.
+
+
+---
 ### BBC faces probe over claims £9m cuts could breach Welsh language standards
 
 *2026-12-29 11:00*
 
 The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.
-
-
----
-### UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict
-
-*2026-12-29 11:22*
-
-UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.
-
-
----
-### Appeal for women sexually assaulted in Canary Wharf
-
-*2026-12-29 12:49*
-
-Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.
 
 
 ---

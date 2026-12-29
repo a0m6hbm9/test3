@@ -704,7 +704,7 @@ VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-fbc73b13-1391-426e-8f70-4c6d6454596e.webp&q=75"></div><p align="center"><em>大貓熊「圓寶」大展身手爬樹摘果 台灣獼猴也來湊一腳</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-file-1798078601.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>巨大魟魚游入台東美術館！「潮脊之嶼」地景藝術吸晶亮相</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-file-1798078601.webp&q=75"></div><p align="center"><em>巨大魟魚游入台東美術館！「潮脊之嶼」地景藝術吸晶亮相</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-202712.webp&q=75"></div><p align="center"><em>2027年屏東追星季首場天文活動將於1月2日登場。屏東縣政府提供(資料照)</em></p>
 
@@ -1200,7 +1200,7 @@ TikTok – sohaghossain18 Instagram – hare_krishna_taipei 、 壇車節活動�
 
 因為它從來不是人口統計，而是一聲警鐘。蕭老師也把客家經驗的起點放在1988年；那年冬天走上街頭的鄉親，喊的不是「還我認同」，而是「還我母語」。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796984924.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796984924.webp&q=75"></div><p align="center"><em>客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F05%2F2048x1366_569538387325-jpeg.webp&q=75"></div><p align="center"><em>「台灣文學之母」鍾肇政辭世兩週年，客庄一家書店舉辦座談會介紹鍾肇政的客家之路。翻攝台灣鍾肇政文學推廣協會粉絲團</em></p>
 
@@ -1558,7 +1558,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 *2026-12-24 19:29｜廖文琪*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-file-1798078601.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-file-1798078601.webp&q=75"></div>
 
 【生活中心／台東報導】 台東 美術館 推出「潮脊之嶼」裝置藝術近日正式亮相，以深海鬼蝠魟為靈感，結合光影與環保打造城市景觀新亮點，藝術作品重現 南島 古老的跳島遷徙，領航者隨優雅魟魚穿越暗礁水道的傳說，邀請觀眾到現場體驗日夜變幻的獨特藝術氛圍。
 
@@ -1642,7 +1642,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 *2026-12-11 18:47｜更新：2026-12-28 17:06｜莊勝鴻*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796984924.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796984924.webp&q=75"></div>
 
 【莊勝鴻／屏東報導】總統府資政、中央研究院社會學研究所特聘研究員蕭新煌今天發表專題演講時指出，許多人憂心客語消失、客家就會消失，但他經過30年的研究，發現雖然客語逐年流失，但客家認同卻逐年上升，主因就是客委會的客家政策促成、誘發並持續了客家認同；蕭新煌表示，客家文學大老鍾肇政生前說「客家話沒了，客家人就沒了」，他認為要做一些修正：「客語慢慢消失了，但客家還是存在。」
 

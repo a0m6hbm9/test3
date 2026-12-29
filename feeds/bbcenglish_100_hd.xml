@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T15:27:43+00:00</updated>
+  <updated>2026-12-29T16:18:28+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o</id>
     <title>UK 'can't support' US strikes on Cuba, says Burnham</title>
-    <updated>2026-12-29T12:51:37+00:00</updated>
+    <updated>2026-12-29T15:51:58+00:00</updated>
     <content type="html"><![CDATA[<p>The prime minister says the UK government has not seen evidence that would justify the US's military action.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o"/>
     <summary>The prime minister says the UK government has not seen evidence that would justify the US's military action.</summary>
-    <published>2026-12-29T12:51:37+00:00</published>
+    <published>2026-12-29T15:51:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/c6n88rgk1e30o</id>
@@ -33,12 +33,22 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq999y8ezkxxo</id>
     <title>Discount retailer Poundstretcher on brink of administration</title>
-    <updated>2026-12-29T15:27:43+00:00</updated>
+    <updated>2026-12-29T16:18:28+00:00</updated>
     <content type="html"><![CDATA[<p>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cq999y8ezkxxo"/>
     <summary>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.</summary>
-    <published>2026-12-29T15:27:43+00:00</published>
+    <published>2026-12-29T16:18:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o</id>
+    <title>Snow and ice warnings for parts of UK as colder weather set to arrive</title>
+    <updated>2026-12-29T16:09:29+00:00</updated>
+    <content type="html"><![CDATA[<p>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o"/>
+    <summary>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.</summary>
+    <published>2026-12-29T16:09:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c64gg5nzdd15o</id>
@@ -49,16 +59,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c64gg5nzdd15o"/>
     <summary>The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".</summary>
     <published>2026-12-29T05:48:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo</id>
-    <title>Be vigilant for end-of-year heart attack spike, NHS warns</title>
-    <updated>2026-12-29T03:21:17+00:00</updated>
-    <content type="html"><![CDATA[<p>NHS warns festive period seems to increase risk - and sets out the signs to look out for.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo"/>
-    <summary>NHS warns festive period seems to increase risk - and sets out the signs to look out for.</summary>
-    <published>2026-12-29T03:21:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo</id>
@@ -74,11 +74,21 @@
     <id>https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o</id>
     <title>England crumble to huge defeat in second Test</title>
     <updated>2026-12-29T13:15:53+00:00</updated>
-    <content type="html"><![CDATA[<p>England surrender to a chastening defeat in the second Test after their top-order is steamrollered by South Africa at Centurion Park.
+    <content type="html"><![CDATA[<p>England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o"/>
-    <summary>England surrender to a chastening defeat in the second Test after their top-order is steamrollered by South Africa at Centurion Park.</summary>
+    <summary>England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.</summary>
     <published>2026-12-29T13:15:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo</id>
+    <title>Be vigilant for end-of-year heart attack spike, NHS warns</title>
+    <updated>2026-12-29T03:21:17+00:00</updated>
+    <content type="html"><![CDATA[<p>NHS warns festive period seems to increase risk - and sets out the signs to look out for.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo"/>
+    <summary>NHS warns festive period seems to increase risk - and sets out the signs to look out for.</summary>
+    <published>2026-12-29T03:21:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6ewwkd04rq4o</id>
@@ -99,16 +109,6 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo"/>
     <summary>Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.</summary>
     <published>2026-12-29T13:57:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo</id>
-    <title>One dead and five injured after California Sikh temple shooting</title>
-    <updated>2026-12-29T14:27:41+00:00</updated>
-    <content type="html"><![CDATA[<p>Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo"/>
-    <summary>Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.</summary>
-    <published>2026-12-29T14:27:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq7778nxlre4o</id>
@@ -251,6 +251,16 @@
     <published>2026-12-29T15:14:44+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmx22epywlv9o</id>
+    <title>Appeal for women sexually assaulted in Canary Wharf</title>
+    <updated>2026-12-29T12:49:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmx22epywlv9o"/>
+    <summary>Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.</summary>
+    <published>2026-12-29T12:49:24+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqn00l7z008zo</id>
     <title>Special educational needs reform rollout 'patchy', minister says</title>
     <updated>2026-12-29T03:11:34+00:00</updated>
@@ -261,6 +271,16 @@
     <published>2026-12-29T03:11:34+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo</id>
+    <title>One dead and five injured after California Sikh temple shooting</title>
+    <updated>2026-12-29T14:27:41+00:00</updated>
+    <content type="html"><![CDATA[<p>Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo"/>
+    <summary>Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.</summary>
+    <published>2026-12-29T14:27:41+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cxg55y535y61o</id>
     <title>BBC faces probe over claims £9m cuts could breach Welsh language standards</title>
     <updated>2026-12-29T11:00:35+00:00</updated>
@@ -269,26 +289,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cxg55y535y61o"/>
     <summary>The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.</summary>
     <published>2026-12-29T11:00:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqkggny12j9ro</id>
-    <title>UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict</title>
-    <updated>2026-12-29T11:22:35+00:00</updated>
-    <content type="html"><![CDATA[<p>UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqkggny12j9ro"/>
-    <summary>UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.</summary>
-    <published>2026-12-29T11:22:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmx22epywlv9o</id>
-    <title>Appeal for women sexually assaulted in Canary Wharf</title>
-    <updated>2026-12-29T12:49:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmx22epywlv9o"/>
-    <summary>Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.</summary>
-    <published>2026-12-29T12:49:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqrllxj2xd71o</id>

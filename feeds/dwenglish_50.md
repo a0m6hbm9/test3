@@ -1,3 +1,23 @@
+### What did Hasina achieve by trying to enter Bangladesh?
+
+*2026-12-29 15:51*
+
+Former Prime Minister Sheikh Hasina's attempt to return to Bangladesh from India has galvanized her supporters. But it is yet to be seen whether it will shake up Bangladeshi politics.
+
+標籤：World
+
+
+---
+### Who decides which African stories gain global visibility?
+
+*2026-12-29 15:25*
+
+As African literature reaches international audiences, a question remains: are African writers free to tell their stories on their own terms, or must they adapt them to meet foreign expectations?
+
+標籤：World
+
+
+---
 ### Spain's King Felipe asks conservative leader Feijoo to form government
 
 *2026-12-29 15:07*
@@ -183,16 +203,6 @@ From companionship and sensory satisfaction to sexual arousal, DW looks at the s
 *2026-12-28 08:53*
 
 Rescue workers are still searching for survivors after the building collapse in the western German city of Leverkusen that has left at least two people dead.
-
-標籤：News
-
-
----
-### World leaders condemn US strike on Cuba
-
-*2026-12-28 08:42*
-
-The US strike on a Havana naval yard has met with almost universal condemnation. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.
 
 標籤：News
 
@@ -485,13 +495,3 @@ According to a recently declassified national security report, Hungary's domesti
 German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb Strait.
 
 標籤：News
-
-
----
-### Berlin Christmas market attack reshaped how Germany confronts terror
-
-*2026-12-18 14:59*
-
-How has Germany's security situation evolved in the decade since the terror attack on Berlin's Breitscheidplatz Christmas market on December 19, 2016?
-
-標籤：Germany

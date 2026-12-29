@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-29T15:07:00+00:00</updated>
+  <updated>2026-12-29T15:51:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-all-1573-rdf</id>
+    <title>What did Hasina achieve by trying to enter Bangladesh?</title>
+    <updated>2026-12-29T15:51:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Former Prime Minister Sheikh Hasina's attempt to return to Bangladesh from India has galvanized her supporters. But it is yet to be seen whether it will shake up Bangladeshi politics.
+</p>]]></content>
+    <link href="https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Former Prime Minister Sheikh Hasina's attempt to return to Bangladesh from India has galvanized her supporters. But it is yet to be seen whether it will shake up Bangladeshi politics.</summary>
+    <category term="World"/>
+    <published>2026-12-29T15:51:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/who-decides-which-african-stories-gain-global-visibility/a-80313074?maca=en-rss-en-all-1573-rdf</id>
+    <title>Who decides which African stories gain global visibility?</title>
+    <updated>2026-12-29T15:25:00+00:00</updated>
+    <content type="html"><![CDATA[<p>As African literature reaches international audiences, a question remains: are African writers free to tell their stories on their own terms, or must they adapt them to meet foreign expectations?
+</p>]]></content>
+    <link href="https://www.dw.com/en/who-decides-which-african-stories-gain-global-visibility/a-80313074?maca=en-rss-en-all-1573-rdf"/>
+    <summary>As African literature reaches international audiences, a question remains: are African writers free to tell their stories on their own terms, or must they adapt them to meet foreign expectations?</summary>
+    <category term="World"/>
+    <published>2026-12-29T15:25:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf</id>
     <title>Spain's King Felipe asks conservative leader Feijoo to form government</title>
@@ -218,17 +240,6 @@
     <summary>Rescue workers are still searching for survivors after the building collapse in the western German city of Leverkusen that has left at least two people dead.</summary>
     <category term="News"/>
     <published>2026-12-28T08:53:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/world-leaders-condemn-us-strike-on-cuba/live-80303551?maca=en-rss-en-all-1573-rdf</id>
-    <title>World leaders condemn US strike on Cuba</title>
-    <updated>2026-12-28T08:42:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The US strike on a Havana naval yard has met with almost universal condemnation. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.
-</p>]]></content>
-    <link href="https://www.dw.com/en/world-leaders-condemn-us-strike-on-cuba/live-80303551?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The US strike on a Havana naval yard has met with almost universal condemnation. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.</summary>
-    <category term="News"/>
-    <published>2026-12-28T08:42:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf</id>
@@ -548,16 +559,5 @@
     <summary>German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb Strait.</summary>
     <category term="News"/>
     <published>2026-12-18T17:33:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-confronts-terror/a-80261988?maca=en-rss-en-all-1573-rdf</id>
-    <title>Berlin Christmas market attack reshaped how Germany confronts terror</title>
-    <updated>2026-12-18T14:59:00+00:00</updated>
-    <content type="html"><![CDATA[<p>How has Germany's security situation evolved in the decade since the terror attack on Berlin's Breitscheidplatz Christmas market on December 19, 2016?
-</p>]]></content>
-    <link href="https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-confronts-terror/a-80261988?maca=en-rss-en-all-1573-rdf"/>
-    <summary>How has Germany's security situation evolved in the decade since the terror attack on Berlin's Breitscheidplatz Christmas market on December 19, 2016?</summary>
-    <category term="Germany"/>
-    <published>2026-12-18T14:59:00+00:00</published>
   </entry>
 </feed>

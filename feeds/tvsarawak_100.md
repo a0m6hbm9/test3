@@ -104,7 +104,7 @@
 
 *2026-12-29 10:28｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-11.40.54-AM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-11.40.54-AM.jpeg&q=75"></div>
 
 （泗里街29日讯）砂陆路交通局昨日在泗里街市区及泛婆大道泗里街至诗巫路段展开“2026年圣诞节执法行动”（Ops Krismas 2026），共检查64辆各类车辆，并查获多项交通违规行为。
 
@@ -198,30 +198,6 @@ JPJ Sarawak akan meneruskan rondaan, pemantauan dan aktiviti penguatkuasaan sepa
 
 
 ---
-### Kedudukan enam Menteri BN perlu dimuktamadkan sebelum 31 Dis - PM Anwar
-
-*2026-12-29 02:56｜更新：2026-12-29 05:45｜Azib Zikry Abdul Halim*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-29T105241.222.png?w=800&ssl=1&quality=75"></div>
-
-IPOH, 31 Dis: Enam menteri daripada Barisan Nasional (BN) diberi tempoh hingga 31 Disember ini untuk memuktamadkan keputusan sama ada mahu kekal atau menamatkan khidmat dalam Kabinet Kerajaan Persekutuan.
-
-Perdana menteri, Datuk Seri Anwar Ibrahim berkata, kesemua mereka dikekalkan buat masa ini selaras dengan titah Yang di-Pertuan Agong, Sultan Ibrahim ketika beliau menghadap Seri Paduka Baginda semalam.
-
-“Kita bagi garis masa sehingga 31 Disember untuk membuat keputusan muktamad. Berdasarkan maklumat yang saya terima setakat 28 Disember, sebahagian besar menteri berkenaan masih kekal dalam Kabinet.
-
-“Awal Januari menteri-menteri baharu akan angkat sumpah maka kalau tidak berlaku apa-apa kenyataan tegas 31 Disember tentunya tergugur dengan sendirinya,” katanya pada sidang media di Jabatan Pendidikan Negeri Perak, hari ini.
-
-Enam menteri berkenaan ialah Menteri Luar, Datuk Seri Mohamad Hasan; Menteri Pertahanan, Datuk Seri Mohamed Khaled Nordin; Menteri di Jabatan Perdana Menteri (Undang-Undang dan Reformasi Institusi), Datuk Seri Azalina Othman Said; Menteri Pelaburan, Perdagangan dan Industri, Datuk Seri Johari Abdul Ghani; Menteri Perladangan dan Komoditi, Datuk Seri Dr Noraini Ahmad; serta Menteri Sumber Asli dan Kelestarian Alam, Datuk Seri Arthur Joseph Kurup.
-
-Sementara itu, rombakan kecil Kabinet yang diumumkan oleh Anwar harii menyaksikan Presiden UMNO, Datuk Seri Dr Ahmad Zahid Hamidi ditawarkan sebagai Menteri di Jabatan Perdana Menteri, manakala Datuk Seri Dr Zambry Abd Kadir digugurkan daripada portfolio Menteri Pendidikan Tinggi.
-
-Portfolio berkenaan akan disandang oleh Ahli Parlimen Sibuti, Datuk Lukanisman Awang Sauni.
-
-Anwar juga mengumumkan pelantikan Ahli Parlimen Labuan, Datuk Dr Suhaili Abdul Rahman sebagai Timbalan Menteri di Jabatan Perdana Menteri (Wilayah Persekutuan) dan Datuk Lo Su Fui sebagai Timbalan Menteri Luar. – TVS
-
-
----
 ### Rombakan Kabinet: Fadillah kekal TPM tunggal
 
 *2026-12-29 03:18｜更新：2026-12-29 04:34｜Azib Zikry Abdul Halim*
@@ -245,6 +221,30 @@ Anwar berkata, tawaran itu dibuat bagi meredakan ketegangan politik serta mengek
 Mengulas lanjut, Anwar berkata, walaupun kerajaan mempunyai sokongan mencukupi di Parlimen, beliau tetap mengutamakan keharmonian dan persefahaman antara parti yang membentuk kerajaan.
 
 “Kita mahu keadaan tenang dan nampak ada persefahaman memulihkan keadaan begitu kukuh,” katanya. – TVS
+
+
+---
+### Kedudukan enam Menteri BN perlu dimuktamadkan sebelum 31 Dis - PM Anwar
+
+*2026-12-29 02:56｜更新：2026-12-29 05:45｜Azib Zikry Abdul Halim*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-29T105241.222.png&q=75"></div>
+
+IPOH, 31 Dis: Enam menteri daripada Barisan Nasional (BN) diberi tempoh hingga 31 Disember ini untuk memuktamadkan keputusan sama ada mahu kekal atau menamatkan khidmat dalam Kabinet Kerajaan Persekutuan.
+
+Perdana menteri, Datuk Seri Anwar Ibrahim berkata, kesemua mereka dikekalkan buat masa ini selaras dengan titah Yang di-Pertuan Agong, Sultan Ibrahim ketika beliau menghadap Seri Paduka Baginda semalam.
+
+“Kita bagi garis masa sehingga 31 Disember untuk membuat keputusan muktamad. Berdasarkan maklumat yang saya terima setakat 28 Disember, sebahagian besar menteri berkenaan masih kekal dalam Kabinet.
+
+“Awal Januari menteri-menteri baharu akan angkat sumpah maka kalau tidak berlaku apa-apa kenyataan tegas 31 Disember tentunya tergugur dengan sendirinya,” katanya pada sidang media di Jabatan Pendidikan Negeri Perak, hari ini.
+
+Enam menteri berkenaan ialah Menteri Luar, Datuk Seri Mohamad Hasan; Menteri Pertahanan, Datuk Seri Mohamed Khaled Nordin; Menteri di Jabatan Perdana Menteri (Undang-Undang dan Reformasi Institusi), Datuk Seri Azalina Othman Said; Menteri Pelaburan, Perdagangan dan Industri, Datuk Seri Johari Abdul Ghani; Menteri Perladangan dan Komoditi, Datuk Seri Dr Noraini Ahmad; serta Menteri Sumber Asli dan Kelestarian Alam, Datuk Seri Arthur Joseph Kurup.
+
+Sementara itu, rombakan kecil Kabinet yang diumumkan oleh Anwar harii menyaksikan Presiden UMNO, Datuk Seri Dr Ahmad Zahid Hamidi ditawarkan sebagai Menteri di Jabatan Perdana Menteri, manakala Datuk Seri Dr Zambry Abd Kadir digugurkan daripada portfolio Menteri Pendidikan Tinggi.
+
+Portfolio berkenaan akan disandang oleh Ahli Parlimen Sibuti, Datuk Lukanisman Awang Sauni.
+
+Anwar juga mengumumkan pelantikan Ahli Parlimen Labuan, Datuk Dr Suhaili Abdul Rahman sebagai Timbalan Menteri di Jabatan Perdana Menteri (Wilayah Persekutuan) dan Datuk Lo Su Fui sebagai Timbalan Menteri Luar. – TVS
 
 
 ---

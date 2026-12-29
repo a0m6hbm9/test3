@@ -726,7 +726,7 @@ VGC v1.0专用安全芯片。图自Vietnam+
 
 *2026-12-26 10:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8ih2aJfyLQmSEHWUIGObmxapQcEWTevYNEfO3lOVExjWw%2Fat9-1-ok20261207001136.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8ih2aJfyLQmSEHWUIGObmxapQcEWTevYNEfO3lOVExjWw/at9-1-ok20261207001136.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——从美国纽约、澳大利亚墨尔本到德国柏林，胡志明市的形象亮相全球各大城市的LED大屏。“活力胡志明市”（Vibrant Ho Chi Minh City）宣传活动旨在推广旅游，传播一座现代、富有特色且融入国际的大都市形象。
 
@@ -974,7 +974,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-28 22:08｜更新：2026-12-28 22:38*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_xiWAD_Ayoog_fKdr144Dv2l_2Ln_FiNDtIJz7pkFjp%2Flogo.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_xiWAD_Ayoog_fKdr144Dv2l_2Ln_FiNDtIJz7pkFjp/logo.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社曼谷——受美国加征关税风险、竞争加剧以及对进口依赖度较高等因素影响，泰国2027年贸易前景预计趋于严峻，出口增速可能放缓至6%~8%。 据泰国商业部数据，2026年前11个月，泰国出口额同比增长21.3%，达3773.4亿美元，主要得益于电子设备、计算机、网络基础设施及人工智能投资需求。然而，同期进口额激增41.5%，表明该国仍高度依赖外部原材料、能源和机械设备。泰国国家托运人理事会认为，2026年的高基数也将导致明年出口增速放缓。 除运输成本、汇率波动、能源价格及环保标准外，美国关税问题仍未降温。双方目前正对《对等贸易协定》草案进行审查，随后将进入国内审批程序。与此同时，曼谷还须准备法律论据，以应对美方依据美国《1974年贸易法》第301条开展的相关评估。 面对这一压力，泰国商业部正推进“5D”框架，以降低对单一市场的依赖并保持出口渠道畅通；充分利用预计于2027年1月1日生效的与欧洲自由贸易联盟签署的协定，以及与欧盟和阿联酋开展的谈判；同时大力推进数字化转型、人工智能应用和绿色转型。 尽管如此，相关举措在落地过程中仍面临诸多瓶颈。泰国拥有超过328万家中小企业（占企业总数的99.5%、约占GDP的35%），但不少企业在资金和技术方面仍较薄弱，难以满足原产地规则以及劳工和环境标准。（完）
 

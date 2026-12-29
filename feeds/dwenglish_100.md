@@ -1,3 +1,23 @@
+### What did Hasina achieve by trying to enter Bangladesh?
+
+*2026-12-29 15:51*
+
+Former Prime Minister Sheikh Hasina's attempt to return to Bangladesh from India has galvanized her supporters. But it is yet to be seen whether it will shake up Bangladeshi politics.
+
+標籤：World
+
+
+---
+### Who decides which African stories gain global visibility?
+
+*2026-12-29 15:25*
+
+As African literature reaches international audiences, a question remains: are African writers free to tell their stories on their own terms, or must they adapt them to meet foreign expectations?
+
+標籤：World
+
+
+---
 ### Spain's King Felipe asks conservative leader Feijoo to form government
 
 *2026-12-29 15:07*
@@ -183,16 +203,6 @@ From companionship and sensory satisfaction to sexual arousal, DW looks at the s
 *2026-12-28 08:53*
 
 Rescue workers are still searching for survivors after the building collapse in the western German city of Leverkusen that has left at least two people dead.
-
-標籤：News
-
-
----
-### World leaders condemn US strike on Cuba
-
-*2026-12-28 08:42*
-
-The US strike on a Havana naval yard has met with almost universal condemnation. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.
 
 標籤：News
 
@@ -985,13 +995,3 @@ The World Economic Forum says employers expect 217 million jobs to be created an
 Ghanaian President John Mahama signed a number of memoranda of understanding to move toward a financially healthier Africa that's less reliant on foreign capital.
 
 標籤：News
-
-
----
-### How Monet invites us to slow down and enjoy the moment
-
-*2026-12-03 14:05*
-
-A century after the death of the "Father of Impressionism," Monet's work still has plenty to teach us. He, too, lived in changing times.
-
-標籤：Culture

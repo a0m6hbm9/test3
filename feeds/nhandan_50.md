@@ -1,3 +1,69 @@
+### 越南外交部长黎怀忠：黎明兴总理出席湄澜合作第五次领导人会议之行取得圆满成功
+
+*2026-12-29 22:54｜Nhan Dan Online*
+
+湄公河—澜沧江合作第五次领导人会议于2026年12月27日至28日在中国广西桂林举行。应中国国务院总理李强邀请，越南政府总理黎明兴率越南高级代表团出席。越共中央政治局委员、外交部部长黎怀忠就此次会议的突出成果以及越南在会议上的印记与贡献接受媒体采访。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD2GLxECks7OLH4fgYJCtjt-HDrTctFjvbkqufvjbTOb2w/2-2150.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+黎怀忠外长表示，湄公河—澜沧江合作第五次领导人会议具有十分重要的意义，是各国领导人回顾该机制运行10年来取得的成果、确定今后合作方向，特别是未来10年发展方向的重要契机。各成员国领导人一致认为，过去10年来，湄澜合作为促进地区国家间友好关系、推动可持续发展作出了重要贡献，其中包括可持续管理水资源、应对环境问题以及促进地区国家间民间交流。
+
+会议通过了9份文件，包括《桂林宣言》、《湄公河—澜沧江合作2.0概念文件》以及7项合作倡议和计划。上述文件为经济互联互通、社会发展、环境保护、民间交流及应对非传统安全问题指明了方向。会议不仅作出了各项承诺，还通过具体项目就涵盖人力与物力在内的资源配置方案、计划及方向达成一致。
+
+由越南政府总理黎明兴率领的越南高级代表团出席会议充分体现了越南对该合作机制及本地区的高度重视，以及对中方所发挥的作用和努力贡献的支持。借此，越南积极争取外部资源服务经济社会发展，并为解决区域共同问题贡献力量。
+
+黎明兴总理在会议上分享了对湄澜合作过去一段时期发展情况的评估，总结了经验教训，并提出了未来发展的大方向建议，具体包括：一是依托科学技术，湄澜合作机制有助于推动湄澜地区各国经济实现更加蓬勃的发展；二是推动湄澜各国建设文明、和谐、安全的社会，其中至关重要的一环是为各国共同利益切实管好并可持续利用水资源；三是促进本地区各国民间交流。
+
+黎明兴总理还提出了两项倡议，其中，“湄澜优质农产品供应链”倡议旨在加强优质农产品供应链衔接，促进农业紧密相连的各经济体间的互补优势，提升农产品附加值和民众生活水平；面向六国青年的“湄澜互联互通之旅”倡议旨在分享发展经验，培养年轻一代对全流域共同未来的责任意识。
+
+黎怀忠外长表示，黎明兴总理及越南代表团提出的各项建议受到高度评价，展现了越南对会议共同成果的积极贡献。在文件起草准备过程中，越南与联合主席国中国和泰国保持密切沟通。各成员国充分认可越南代表团和黎明兴总理在文件制定及参会过程中所作出的贡献。
+
+谈及越中关系，黎怀忠外长指出，这是黎明兴总理履新后首次赴华工作访问。此前，他曾与中国国务院总理李强通电话，并在中国领导人访越期间进行接触，最近一次是在中国全国政协主席王沪宁访越期间。
+
+访问期间，黎明兴总理与东道国中国开展的双边活动取得了丰硕成果。在与国务院总理李强举行会谈时，两国总理就落实高层共识、特别是越中两党总书记、两国国家主席达成的重要协议与共识所取得的成果深入交换了意见；全面评估了各具体合作领域以及涉及各行业、各地方的具体项目进展，其中包括聚焦推动贸易和进出口朝着增长且更加平衡的方向发展的重点领域，例如为中方扩大进口越南农产品创造便利条件、鼓励中国企业加大对越投资、为越南生产活动保障要素供给等。两国总理还就未来一段时期的发展方向和举措进行了探讨，特别是针对2027年的重点项目，这一年既是越南加速发展的一年，也是中国召开党代会的一年，双方将继续切实落实此前达成的高层共识。
+
+此外，黎明兴总理还会见了广西壮族自治区党委书记陈刚，就广西与越南各地方在贸易、教育以及农业生产科技等领域的合作进行交流。河内市与广西代表签署了数字合作谅解备忘录，重点聚焦数字经济、数字社会和数字政府建设。
+
+黎怀忠外长评价，黎明兴总理此访广西并出席湄澜合作第五次领导人会议取得圆满成功。今后在会议通过的《联合宣言》及各项计划基础上，越南各部委、行业和地方需制定具体行动方案，既有效利用合作机遇服务经济社会发展，又积极参与共同事务，推动解决地区共同关切的问题。（完）
+
+標籤：越南外交部长、黎怀忠、黎明兴总理、湄澜合作第五次领导人会议、'越南外交部长、湄澜合作第五次领导人会议'
+
+
+---
+### 越共中央总书记、国家主席苏林主持有关提高经济生产率、质量和竞争力的会议
+
+*2026-12-29 22:43｜Nhan Dan Online*
+
+12月29日下午，越共中央总书记、国家主席苏林在河内主持会议，与中央政策与战略部及有关机构就制定《提高经济生产率、质量和竞争力的国家战略提案》进行讨论。
+
+在发展体制和国家生产率治理机制方面实现突破
+
+在听取工作汇报和与会代表的意见后，苏林总书记、国家主席明确指出，该提案必须与国家自主战略以及越共中央委员会、中央政治局的各项战略决议紧密衔接，明确其在国家发展总体战略中的作用和附加价值，确保各项战略协调统一、相互衔接，避免相互重叠。
+
+关于制定该提案的指导思想，苏林总书记、国家主席认为，应将提高生产率、质量和竞争力视为核心且贯穿始终的任务，因为这决定着增长模式的革新以及国家两个百年战略目标的实现。提高生产率取得的成果必须转化为人民收入、就业、生活水平和福利的改善。
+
+关于重点解决方案，苏林总书记、国家主席指出，必须在发展体制和国家生产率治理机制方面实现突破。体制突破不能仅停留在改善营商环境层面，而必须创造新的生产能力，推动新兴经济产业和商业模式发展。要主动完善新兴经济领域和新技术领域的体制机制，实施受控试点机制，保护经营自由权、财产权和知识产权。
+
+国家资源配置必须以经济社会效益、创造附加值的能力、形成新生产能力的潜力以及辐射带动效应为依据。要坚决重组或终止低效项目和计划，释放被低生产率活动占用的资源。优先安排公共投资，解决基础设施瓶颈问题，连接各增长极，降低物流成本，畅通私人投资渠道。
+
+制定国家计划，发展具有引领作用的企业和基础工业企业。发挥国有企业在战略领域的作用，发展大型私营集团，鼓励企业对外投资，以引进并掌握核心技术和战略性知识产权。优先考虑能够转让技术、培训人才、扶持本土供应商研发的外商直接投资（FDI）项目，将优惠政策与承诺履行情况挂钩，并确保符合相关法律和国际承诺。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_c-PaDdYCWfXx9JpLIC8Tvp/1-2932.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+苏林总书记、国家主席在会上发表讲话。
+
+苏林总书记、国家主席建议，在按照产业生态系统和战略价值链重新组织国家生产体系方面实现突破。国家发挥引领、协调和破解瓶颈的作用。大型企业发挥带头作用，连接中小企业、配套工业企业、大学和研究机构。要选择重点发展能够带动生产率提升、夯实能力基础并对国家自主具有重要意义的产业和战略价值链。
+
+贯彻标准和技术规范先行一步的原则。主动预测、适应并协调国际标准，积极参与塑造国际标准，特别是在绿色转型、数字化转型、人工智能、排放和供应链责任等领域。统筹发展国家质量基础设施，提高计量、试验、检验、认可和符合国际标准的认证能力。
+
+推动知识、技术和先进管理方式的传播，将缩小不同企业、地区和经济部门之间的生产率差距，与培育先行企业置于同等重要的位置。公共部门必须在提高生产率和质量方面走在前列。
+
+为确保该提案的质量和进度，苏林总书记、国家主席要求中央政策与战略部及有关机构充分集中智慧、政治定力和责任担当，制定一份具有战略深度、科学依据扎实、政策举措有突破性、实施切实可行的提案，推动生产率、质量和竞争力实现根本性转变，为实现国家繁荣、强盛的发展愿景作出贡献。（完）
+
+標籤：越共中央总书记、国家主席、苏林、中央政策与战略部、经济生产率、质量、竞争力国家战略、'越共中央总书记、竞争力国家战略'
+
+
+---
 ### 越共中央总书记、国家主席苏林主持有关提高经济生产率、质量和竞争力的会议【组图】
 
 *2026-12-29 22:43｜Nhan Dan Online*
@@ -334,17 +400,17 @@
 
 越共中央政治局委员、中央书记处常务书记陈锦秀，以及多位中央政治局委员、中央委员和各部委、行业、地方领导等一同出席会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cn8sd_SJotxBoQFvFZxzPR/2.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cn8sd_SJotxBoQFvFZxzPR%2F2.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林与各位领导共同主持会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_dz6uuUYD5XvPktXCF2SEjD/3.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_dz6uuUYD5XvPktXCF2SEjD%2F3.jpg.avif&q=75"></div>
 
 各位中央政治局委员与代表出席会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_eMY2GBaQrnh0wgRrPb62ER/4.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_eMY2GBaQrnh0wgRrPb62ER%2F4.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_dDbX1peOjjnSbG1gqqlQqV/5.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_dDbX1peOjjnSbG1gqqlQqV%2F5.jpg.avif&q=75"></div>
 
 越共中央办公厅主任阮海宁在会上发言。
 
@@ -371,60 +437,6 @@
 2026年党的检查、监督和纪律工作总结暨2027年任务部署全国会议全景。
 
 標籤：苏林、党的检查、监督和纪律工作、总结会议、陈锦秀、'苏林、陈锦秀'
-
-
----
-### 越共中央总书记、国家主席苏林：检查、监督工作要更加主动，助力推动发展
-
-*2026-12-29 19:13｜Nhan Dan Online*
-
-越共中央书记处12月29日上午在河内召开全国2026年党的检查、监督和纪律工作总结和2027年任务部署会议。越共中央总书记、国家主席苏林主持会议并发表指导性讲话。会议以线下与线上相结合的方式举行，各分会场共吸引近8300名代表出席。
-
-越共中央政治局委员、中央书记处常务书记陈锦秀在会议开幕式上发表讲话时强调，2026年，检查、监督工作逐步实现从“检查、处理”向“监督、预防”转变，为建党整党和经济社会发展事业作出了积极贡献。
-
-在听取会议报告和代表意见后，越共中央总书记、国家主席苏林对2026年各级党委、党组织、各级检查委员会以及党的全体检查干部队伍所付出的努力、所展现的责任精神及所取得的工作成果予以肯定和表彰；同时坦诚指出了工作中尚存的不足，要求各地、各机关、各单位及基层党支部立即开展自查自纠，切实克服自身存在的局限。
-
-苏林总书记、国家主席强调，2027年是贯彻落实越共十四大决议的第二年，是必须加速突破以实现整个任期各项目标的关键之年。检查、监督工作必须更加主动、更加深入、更加有效，既要严明纪律规矩，又要助力推动发展。越共中央已较为同步地出台了关于党的检查、监督和纪律工作的新方针和新规定。2027年的工作重点是抓好组织落实，将思维、体制和工作方式上的创新转化为具体成效。
-
-苏林总书记、国家主席要求各级党委、党组织和各级检查委员会大力推进党的建设和发挥党的自我整顿、自我革新、自我完善、自我提升能力，且从每一个党支部、每一个党组织、每一名干部和党员做起。党本身必须具备自我检查、自我监督、自我发现和自我纠正自身局限与缺点的能力。这种能力必须在每一个党组织中建立起来，成为每一名干部、党员的自觉意识，以及党内的一种文化。
-
-苏林总书记、国家主席要求将检查、监督同严格、全面、严明的党内管理紧密结合起来，绝不允许任何党组织、任何党员处于党的管理、检查和监督之外。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fTc1cGF22_VThSEw3ziGsj/1-9967.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-苏林总书记、国家主席在会上发表讲话。
-
-苏林总书记、国家主席要求将检查、监督工作同贯彻落实党的大政方针和国家发展任务紧密结合，强调检查、监督计划必须紧贴各级党委的工作议程；坚持关口前移、靠前监督，突出重点开展检查。
-
-每一项重大方针政策都要细化为可检查的任务、可量化的成果。要坚决克服学习贯彻全面、报告写得精美、但实际成效仍显有限的现象。要通过检查、监督，发掘好模式、好经验和创新做法，进而予以推广、鼓励和激励。
-
-苏林总书记、国家主席强调，要继续大力创新检查、监督方式，注重预防、早发现和检查后的实际成效。本着务实高效的原则创新检查、监督开展方式，减少不必要的会议、汇报和繁琐程序。加强检查、监察、审计、侦查机关及有关部门之间的协调配合；切实克服结论下得多、但落实不到位的现象，绝不能把出具结论等同于完成检查任务。
-
-苏林总书记、国家主席要求严明党的纪律规矩，保护正确做法，鼓励干部为了共同利益勇于创新。要加强实践总结，持续完善体制机制，推进检查、监督工作现代化；中央检查委员会需同各有关机关配合，深刻总结党的检查、监督和纪律工作实践，为党的总结工作作出贡献。
-
-苏林总书记、国家主席指出，要建设坚强有力的检查机关，打造一支政治过硬、能力突出、品行廉洁的检查干部队伍。要特别重视提升乡级检查委员会的能力；上级必须经常对基层处理新情况、棘手案件予以指导和支持。各级党委要关心爱护检查干部，加强教育培训，为其圆满完成任务创造良好条件。（完）
-
-標籤：党的检查监督、任务部署、苏林总书记、监督预防、十四大决议、可量化成效、乡级检查能力、'党的检查监督、乡级检查能力'
-
-
----
-### 越南友好组织联合会呼吁停止对古巴的军事行动
-
-*2026-12-29 22:41｜Nhan Dan Online*
-
-12月28日，越南友好组织联合会与越南—古巴友好协会发表声明，对有关美国袭击古巴首都哈瓦那附近多处军事设施和海军造船厂的消息表示深切关切。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3uDOIhWGW_5CsOnVJgmQR_1FyGIjyncgvc5jg7KifjfQ/1-9066.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-“越南友好组织联合会与越南—古巴友好协会对有关美国于2026年12月28日对古巴首都哈瓦那附近多处军事设施和海军造船厂发动军事袭击的消息表示深切关切。
-
-本着越古两国人民之间的传统友谊与特殊团结，越南友好组织联合会与越古友好协会重申对古巴人民始终如一的团结情谊，坚定支持古巴人民的自决权，以及享有和平、独立、自由和发展的权利。
-
-本着热爱和平、尊重国际法的精神，我们反对任何使用武力或威胁使用武力侵犯国家独立、主权和领土完整，威胁地区和世界和平、安全与稳定的行为。
-
-我们呼吁停止军事行动，避免紧张局势升级，在尊重国际法和《联合国宪章》的基础上，通过对话与谈判以和平方式解决一切分歧。”（完）
-
-標籤：越南友好组织联合会、古巴、军事行动、'越南友好组织联合会、军事行动'
 
 
 ---
@@ -525,58 +537,6 @@
 ART谈判取得的成果表明，关键不仅在于拓展贸易机遇，更重要的是提升越南经济把握和利用机遇的能力。当越南企业主动完善商品原产地管理和证明体系，提高产品国内增加值比重，推动技术创新，并进一步加强与外商投资企业的合作时，融入国际经济一体化带来的优势才能真正转化为生产率、竞争力和可持续发展价值。（完）
 
 標籤：ART协定、竞争力、供应链、美国、'ART协定、美国'
-
-
----
-### 越中携手共进 深化革新和改革 奋力实现百年目标
-
-*2026-12-29 19:16｜Nhan Dan Online*
-
-越南和中国都是共产党领导的社会主义国家，也都在实行革新、改革事业。两国在推进革新、改革事业中始终相互支持、相互借鉴。展望未来，两党两国加强合作交流，对于各自国家到本世纪中叶的战略目标的实现发挥着至关重要的作用。
-
-在纪念越南实行革新40周年之际，越南《人民报》驻华记者对中国马克思主义、中越关系和越南问题研究的权威专家、中国社会科学院大学教授潘金娥进行了专访，以下是采访内容：
-
-记者： 40年前的1986年，越南共产党决定发起革新事业。40年来，越南经济社会各方面发生了巨大变化。您如何评价越共这一创举？它对越南国家发展以及世界社会主义事业都产生了哪些影响、作出了怎样的贡献？
-
-潘金娥教授： 1986年越共六大开启的革新是越南社会主义发展史上的创举。同时也是世界社会主义运动的重要组成部分。革新40年来，越南坚持党的领导，坚持社会主义方向，坚持革新开放，取得了举世瞩目的成就。
-
-第一，理论上形成系统的“越南革新路线理论”。​ 它以马克思列宁主义、胡志明思想为指导，形成了关于越南社会主义过渡时期、越南社会主义定向市场经济、越南社会主义法权国家、越南民族文化与越南人的发展，独立自主、多边化多样化的外交以及关于党的自我革新自我整顿等方面的系列认识，全方位覆盖政治、经济、文化、外交和党的建设和整顿各领域，回答“什么是越南的社会主义、怎样建设越南的社会主义”，以“变革而不变色、融入而不溶化”守住方向，是越南共产党将马克思主义本国化、时代化的重要成果，丰富了马克思主义的时代内涵。
-
-第二，实践中取得巨大成果。​ 一方面，40年革新使越南从战后贫困、落后、通胀率飞涨的国家，发展为2025年GDP约5140亿美元、人均约5026美元的中等偏上收入经济体，年均增长逾6%，多维贫困率约1.3%，预期寿命约74.7岁，成为全球重要制造和出口基地。民生福祉持续改善，尤其是2026年，越南GDP增长率再创新高，体现出民族崛起新时代经济发展的强大新动力。
-
-革新40年来，越南始终将人民置于发展的中心位置，从普及义务教育到全民医保覆盖率的稳步提升，从解决就业到完善社会保障体系，一系列惠民政策落地见效，人民群众的获得感、幸福感、安全感不断增强。城乡面貌焕然一新，基础设施互联互通水平大幅提升，从偏远山区到沿海城市，公路、铁路、港口、机场等交通网络日趋完善，为区域协调发展注入强劲动力。尤其值得注意的是，越南成为世界上幸福指数排名前茅的国家之一，而正在建设的社会主义“乡”、社会主义“坊”，更是将人民幸福指数、人民满意度作为重要标准，体现了越南共产党始终坚持“以民为本”的执政理念。
-
-另一方面，越南的国际地位显著提升。目前越南与195个国家建交，与30多个伙伴建立战略伙伴或全面伙伴关系，签署18项自由贸易协定，成功举办APEC、东盟等重大国际会议，积极参与联合国维和行动，越南还将在2027年再次承办APEC会议，体现了越南成为国际社会中日益活跃和负责任的一员。今后，越南将进一步提升国家战略自主、自力更生、自强不息的能力。
-
-第三，对世界社会主义运动发展提供经验和动力。 ​ 越南40年革新的成功经验证明，经济文化较落后国家能在共产党领导下坚持社会主义方向、通过不断革新发展，就可以走向现代化，社会主义没有单一模式。越南的经验丰富了21世纪世界社会主义内涵，为发展中国家现代化提供新路径，表明世界社会主义发展道路的多样性。越南革新的成功实践，与中国特色社会主义建设交相辉映，共同印证了马克思主义基本原理与各国具体实际相结合的生命力，彰显了社会主义制度的优越性，为21世纪世界社会主义运动的发展注入了新的活力与信心。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaHdZHyZ7K4Kfw4kXTNZ2K73WrjSecWv3pxyXoqvCkbYpNTCn7PC0hrhsWhjFQbmi8XG8fCSmVKghKMP9LMzuzQ%2Fgs-phan-kim-nga-01.jpg.avif&q=75"></div>
-
-2026年1月，潘金娥教授就越共十四大结果接受本报驻华记者采访。
-
-记者：中越两国都是共产党领导的社会主义国家，也都在实行革新、改革事业，您认为两党、两国合作交流对于国家革新、改革事业起到了怎样的作用，未来有哪些合作空间需要深入挖掘？
-
-潘金娥教授： 中越两党两国在推进改革、革新事业中始终相互支持、相互借鉴。越南革新进程中，中国改革开放的成功经验提供了重要参考，而越南在革新实践中的探索也为中国深化改革提供了有益启示。
-
-首先，两党两国合作交流发挥政治引领、经验互鉴和物质支撑作用。 双方通过领导人互访、党际交往、理论研讨、干部培训等多种形式，不断深化治国理政经验交流，推动社会主义事业在两国落地生根、开花结果。
-
-其次，在推动构建更高水平具有战略意义的中越命运共同体背景下，两国应按照“六个更”方向深化两国关系 。重点领域可在数字经济、绿色转型、科技创新、减贫经验、社会治理和党员干部培养等领域进一步深化合作。双方还应继续围绕社会主义市场经济与社会主义定向市场经济、党的自我革命、法权国家与法治建设、新质生产力与“新型生产力”开展理论对话；对接中国“十五五”与越共十四大行动计划，聚焦人工智能、数字政府、绿色能源、关键矿产和高技术制造领域；加强干部、青年、智库和地方交流；坚持通过友好协商管控海上分歧，在东盟中心地位、RCEP、澜湄合作和全球南方事务中协调配合等。
-
-与此同时，两党两国还要总结两党交流的经验，进一步就如何应对新一轮科技革命和世界百年未有之变局带来的机遇和挑战进行深入研究，以理论共识强化政治互信，以领导人之间的互访和政治共识为两国关系和深化合作领航把舵。
-
-记者：越南共产党提出了到本世纪中叶的发展愿景，在您看来，为了实现这一宏伟蓝图，越南应朝着哪些方向去推动革新事业走深走实？
-
-潘金娥教授： 越共十四大提出民族崛起新时代发展的战略目标，2026—2030年GDP年均增长10%以上、2030年人均GDP约8500美元、2045年建成高收入发达国家。
-
-我认为，实现蓝图的根本在于坚持社会主义制度和越南共产党的领导，要坚持以“变革而不变色、融入而不溶化”推进三大革新方向，与此同时通过经济发展、凝聚社会共识，不断化解“四大危机”，实现越南民族崛起新时代目标。
-
-第一，以理论创新和党建守正把稳方向。 系统总结越南共产党成立100年的治党治国经验，完善“越南社会主义模式”理论，把马克思列宁主义、胡志明思想与越南新时代的国情党情相结合；继续推进党的自我革新，把党的领导落实到行动计划、加强检查监督和干部工作的考核和评价，确保社会主义不偏离方向。
-
-第二，充分调动内力外力，提升经济增长动力。​ 经济增长是实现目标的硬杠杠。针对资本效率偏低、劳动生产率不足、外资技术外溢有限，推动从要素驱动转向效率与创新驱动，形成知识、数字、绿色、循环经济。要充分挖掘和调动经济增长动力，在内力方面，落实第57号决议，把科技创新、数字化转型作为首要突破，发展人工智能、半导体、数据和战略人才；在外力方面，要继续以积极态度加强地区和国际合作，借助国际资本和技术来为本国发展提供外力。
-
-第三，坚持以人民中心并推行相关行动计划落地。 十四大政治报告首次配套行动计划，明确主体、时限、资源和评估，要把机构精简转化为治理效能，把教育、医疗、住房、社保和民族地区发展作为获得感来源。我很期待正在试点的社会主义乡、坊建设能够落地并取得成功，这不但能让越南老百姓实实在在感受到社会主义制度的优越性，提升幸福感，而且对于中国和其他社会主义国家来说，也具有很好的借鉴意义。
-
-標籤：中国、潘金娥、革新40周年、'中国、革新40周年'
 
 
 ---
@@ -690,7 +650,7 @@ ART谈判取得的成果表明，关键不仅在于拓展贸易机遇，更重�
 
 *2026-12-27 21:43｜更新：2026-12-27 21:43｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV2FWQwNl34sedVX6hWu8HM5OsGs27mfHUiICoorYNBZpA/261227-tham-thi-vi.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV2FWQwNl34sedVX6hWu8HM5OsGs27mfHUiICoorYNBZpA%2F261227-tham-thi-vi.jpg.webp&q=75"></div>
 
 这是《中国简报》新闻信创办人兼主笔人、国际关系问题青年学者沈诗伟在接受越南《人民报》驻华记者专访，谈及澜湄合作机制建立10年来取得的成果以及越南在这一机制中的角色和作用时所强调的。
 
@@ -1118,7 +1078,7 @@ ART谈判取得的成果表明，关键不仅在于拓展贸易机遇，更重�
 
 *2026-05-08 09:22｜更新：2026-05-08 10:35｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna/vnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75"></div>
 
 据越通社报道，实施一年多来，越共中央政治局关于发展私营经济的第68号决议已在政策以及企业界的认知和行动方面产生了显著变化。在政府推动体制改革、削减行政手续和合规成本的背景下，这些影响正逐步显现，开辟了新的增长空间。
 
@@ -1150,7 +1110,7 @@ ART谈判取得的成果表明，关键不仅在于拓展贸易机遇，更重�
 
 *2026-06-04 18:55｜更新：2026-06-04 19:19｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o/viet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75"></div>
 
 6月4日下午，越南外交部发言人范秋姮在外交部例行记者会上回答记者关于中国与荷兰近期就荷兰海军护卫舰德- 鲁伊特（De Ruyter）号在越南黄沙群岛附近海域活动发表的声明提出的提问时表示：
 
@@ -1174,7 +1134,7 @@ ART谈判取得的成果表明，关键不仅在于拓展贸易机遇，更重�
 
 *2026-12-26 22:14｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlqesEc27nI7DN-fk7MBnMxgjqqwhd7LsZRDNqmNcoyNDbqFLztHyMxcOqJxQBPh0wT7CjLKdR7l1T6ee0g24acOErxqS47gV08fF9pivZmIk/vnanet-potal-phat-huy-gia-tri-van-hoa-muong-tao-suc-hut-du-lich-o-ninh-binh.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlqesEc27nI7DN-fk7MBnMxgjqqwhd7LsZRDNqmNcoyNDbqFLztHyMxcOqJxQBPh0wT7CjLKdR7l1T6ee0g24acOErxqS47gV08fF9pivZmIk%2Fvnanet-potal-phat-huy-gia-tri-van-hoa-muong-tao-suc-hut-du-lich-o-ninh-binh.jpg.webp&q=75"></div>
 
 依托芒族文化价值优势，宁平省各地正逐步将文化转化为旅游发展资源。通过保护和传承民间艺术形式、传统习俗与特色饮食，并将其与体验活动有机结合，当地成功打造了独具魅力的旅游目的地，为民众开辟了可持续的生计发展新路径。
 
@@ -1212,7 +1172,7 @@ ART谈判取得的成果表明，关键不仅在于拓展贸易机遇，更重�
 
 在广宁市平溪坊仙游山的清静空间中，琼林寺庙会成为一项独具特色的精神文化活动，每逢初春吸引众多僧尼、佛教信徒及四方游客前来参加。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zJrWne0tRwrHfyjpb6VDtjVT7rejrsDlbH-Qv4OWOKSYaBzkBNK7_iWgvHGApiGF_g/720.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zJrWne0tRwrHfyjpb6VDtjVT7rejrsDlbH-Qv4OWOKSYaBzkBNK7_iWgvHGApiGF_g%2F720.jpg.avif&q=75"></div>
 
 这座古寺坐落在东潮陈区域朝历史遗迹群里，与竹林禅派的辉煌印记紧密相连。曾被誉为“第一名胜古迹”的琼林寺在煤炭之乡民众的精神生活中有着特殊地位。琼林寺庙会不仅是弘扬历史价值、缅怀先烈丰功伟绩的一系列庄严信仰仪式，而且成为一个生动的文化交流空间，充分展现东潮区域的浓厚传统文化。
 
@@ -1398,7 +1358,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 在纪念活动上，与会代表共同回顾了65年前胡志明主席视察中央体育中专（即北宁体育大学前身）这一历史性时刻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zHAjFolDkHzXXFxMZAkaOn7LDhH7VjMHGlJPLQvAXBOh%2F261227a02.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zHAjFolDkHzXXFxMZAkaOn7LDhH7VjMHGlJPLQvAXBOh/261227a02.png.avif?w=800&ssl=1&quality=1"></div>
 
 与会代表在北宁体育大学校史馆合影。（图片来源：NH）
 
@@ -1410,7 +1370,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 近年来，学校不断提高体育人才培养质量，注重人才培养，加大科学研究力度，推动科技成果应用与转让。学校干部、教师、学生和运动员积极参与各项政治任务和社会活动，服务国家举办的多项重大活动，留下了美好的印记。凭借优异成绩，学校以及众多集体和个人荣获党和国家授予的多项崇高奖励和荣誉称号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zHAjFolDkHzXXFxMZAkaOn73wpv7zgbrd6tu1GZkC80I%2F261227a03.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zHAjFolDkHzXXFxMZAkaOn73wpv7zgbrd6tu1GZkC80I/261227a03.png.avif?w=800&ssl=1&quality=1"></div>
 
 文化体育与旅游部领导向2025年竞赛运动先进单位——北宁体育大学赠送竞赛锦旗。（图片来源：NH）
 
@@ -1430,7 +1390,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 据越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2sobXIDLqHZQJrbqGI1It-HkO3i02eaoDnB-9VyY4dbg%2F01-6660.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2sobXIDLqHZQJrbqGI1It-HkO3i02eaoDnB-9VyY4dbg/01-6660.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。
 
@@ -1448,7 +1408,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-21 21:06｜更新：2026-12-21 22:18｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjkJz5FsdEFe7pPhwS4I7TZ2bNgmFKmNHBn7uJQdsTWag%2Fdua-xe-dap.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjkJz5FsdEFe7pPhwS4I7TZ2bNgmFKmNHBn7uJQdsTWag/dua-xe-dap.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
 
@@ -1461,6 +1421,26 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 闭幕式上，组委会向在山地赛和公路赛中取得优异成绩的运动员及代表团颁发了10套个人奖项和5套友谊团体奖项。（完）
 
 標籤：越南、中国、老街、红河、自行车赛、'越南、自行车赛'
+
+
+---
+### 越南友好组织联合会呼吁停止对古巴的军事行动
+
+*2026-12-29 22:41｜Nhan Dan Online*
+
+12月28日，越南友好组织联合会与越南—古巴友好协会发表声明，对有关美国袭击古巴首都哈瓦那附近多处军事设施和海军造船厂的消息表示深切关切。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3uDOIhWGW_5CsOnVJgmQR_1FyGIjyncgvc5jg7KifjfQ/1-9066.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+“越南友好组织联合会与越南—古巴友好协会对有关美国于2026年12月28日对古巴首都哈瓦那附近多处军事设施和海军造船厂发动军事袭击的消息表示深切关切。
+
+本着越古两国人民之间的传统友谊与特殊团结，越南友好组织联合会与越古友好协会重申对古巴人民始终如一的团结情谊，坚定支持古巴人民的自决权，以及享有和平、独立、自由和发展的权利。
+
+本着热爱和平、尊重国际法的精神，我们反对任何使用武力或威胁使用武力侵犯国家独立、主权和领土完整，威胁地区和世界和平、安全与稳定的行为。
+
+我们呼吁停止军事行动，避免紧张局势升级，在尊重国际法和《联合国宪章》的基础上，通过对话与谈判以和平方式解决一切分歧。”（完）
+
+標籤：越南友好组织联合会、古巴、军事行动、'越南友好组织联合会、军事行动'
 
 
 ---

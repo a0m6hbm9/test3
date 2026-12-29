@@ -1014,7 +1014,7 @@ Tuesday, 29 December 2026
 
 *2026-12-29 09:54*
 
-<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1798533712_50649_big.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798533712_50649_big.jpg?w=1200&ssl=1&quality=75"></div>
 
 白通社明斯克12月29日电 白通社从政府新闻处获悉。白俄罗斯完善了高校和中专实习组织程序。总理亚历山大·图尔钦签署了相应决议。
 
