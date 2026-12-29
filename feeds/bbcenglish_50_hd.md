@@ -62,14 +62,6 @@ David Edwards, known as Eddie, was trying to intervene in a disturbance outside 
 
 
 ---
-### Be vigilant for end-of-year heart attack spike, NHS warns
-
-*2026-12-29 03:21*
-
-NHS warns festive period seems to increase risk - and sets out the signs to look out for.
-
-
----
 ### Eleven-year-old becomes Mongolia's top Buddhist leader
 
 *2026-12-29 17:54*
@@ -182,11 +174,11 @@ Lack of end-of-life rural hospital care cost Eileen Jones time with her husband,
 
 
 ---
-### Mum killed at Christmas was kind friend, say family
+### Be vigilant for end-of-year heart attack spike, NHS warns
 
-*2026-12-29 16:19*
+*2026-12-29 03:21*
 
-Claire Harvey's family say they are "heartbroken" following her death on Christmas Day.
+NHS warns festive period seems to increase risk - and sets out the signs to look out for.
 
 
 ---
@@ -198,19 +190,11 @@ After already being hit by severe storms last week, parts of the eastern US are 
 
 
 ---
-### Appeal for women sexually assaulted in Canary Wharf
+### Mum killed at Christmas was kind friend, say family
 
-*2026-12-29 12:49*
+*2026-12-29 16:19*
 
-Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.
-
-
----
-### England crumble to huge defeat in second Test
-
-*2026-12-29 13:15*
-
-England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.
+Claire Harvey's family say they are "heartbroken" following her death on Christmas Day.
 
 
 ---
@@ -227,6 +211,14 @@ More than £50,000 was stolen from different stores between January and March 20
 *2026-12-29 03:11*
 
 Councils say a "chronic short supply" of speech and language therapists could undermine the plans.
+
+
+---
+### Appeal for women sexually assaulted in Canary Wharf
+
+*2026-12-29 12:49*
+
+Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.
 
 
 ---

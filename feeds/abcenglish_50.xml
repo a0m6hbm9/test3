@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-29T19:11:47+00:00</updated>
+  <updated>2026-12-29T19:40:36+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,43 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/how-schools-can-support-accessible-pathways-to-employment/107508140</id>
+    <title>School graduation marks milestone in Canberra family's fight for inclusion</title>
+    <updated>2026-12-29T19:40:36+00:00</updated>
+    <content type="html"><![CDATA[<p>Nineteen-year-old Sethmi Lekamarachchi is working towards award-wage employment through her microbusiness and support from her Canberra school.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/how-schools-can-support-accessible-pathways-to-employment/107508140"/>
+    <summary>Nineteen-year-old Sethmi Lekamarachchi is working towards award-wage employment through her microbusiness and support from her Canberra school.</summary>
+    <published>2026-12-29T19:40:36+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/nsw-rental-homes-energy-efficiency-dilemma-amid-hot-summer/107533860</id>
+    <title>Renter says her Sydney home heats up 'like a pizza oven' in summer</title>
+    <updated>2026-12-29T19:40:07+00:00</updated>
+    <author>
+      <name>Rhiannon  Soliman-Marron</name>
+    </author>
+    <content type="html"><![CDATA[<p>Like all rental properties in NSW, Mirabel Somers's unit is not legally required to have an energy-efficient means of temperature control. But the state government is currently weighing up whether to change that.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/nsw-rental-homes-energy-efficiency-dilemma-amid-hot-summer/107533860"/>
+    <summary>Like all rental properties in NSW, Mirabel Somers's unit is not legally required to have an energy-efficient means of temperature control. But the state government is currently weighing up whether to change that.</summary>
+    <category term="Rental Housing"/>
+    <category term="Environment"/>
+    <category term="Housing Policy"/>
+    <published>2026-12-29T19:40:07+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/woman-killed-by-ute-towing-caravan-at-cranbourne-residence/107544382</id>
+    <title>Woman killed by ute towing caravan at Cranbourne home</title>
+    <updated>2026-12-29T19:26:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Victoria Police says a man was moving a ute towing a caravan at a home when the woman was struck.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/woman-killed-by-ute-towing-caravan-at-cranbourne-residence/107544382"/>
+    <summary>Victoria Police says a man was moving a ute towing a caravan at a home when the woman was struck.</summary>
+    <category term="Accidents and Emergency Incidents"/>
+    <published>2026-12-29T19:26:59+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/scuttled-ship-off-adelaide-coast-shows-signs-of-life/107501200</id>
     <title>Scuttled ship showing signs of life months after sinking off SA coast</title>
@@ -330,49 +367,5 @@
     <summary>A 31-year-old is due to face court next month accused of assaulting an alleged shoplifter while restraining him outside a Far North Queensland cafe.</summary>
     <category term="Crime"/>
     <published>2026-12-29T08:11:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/quick-hits-australia-new-zealand-boxing-day-test-day-four/107542802</id>
-    <title>Quick hits: A graceful grab, a shelled sitter and a Green freeze</title>
-    <updated>2026-12-29T07:58:36+00:00</updated>
-    <author>
-      <name>Henry Hanson and Chris De Silva</name>
-    </author>
-    <content type="html"><![CDATA[<p>Two of the world's best fielders have contrasting fortunes in the cordon, Cam Green can't move and Steve Smith hurts himself while marking centre. Here are the quick hits from day four of the Boxing Day Test.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/quick-hits-australia-new-zealand-boxing-day-test-day-four/107542802"/>
-    <summary>Two of the world's best fielders have contrasting fortunes in the cordon, Cam Green can't move and Steve Smith hurts himself while marking centre. Here are the quick hits from day four of the Boxing Day Test.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-29T07:58:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/australia-new-zealand-boxing-day-test-day-four-analysis/107542982</id>
-    <title>Gritty Smith leads Australia's riposte to make a game of MCG Test</title>
-    <updated>2026-12-29T07:37:59+00:00</updated>
-    <author>
-      <name>Dean Bilton</name>
-    </author>
-    <content type="html"><![CDATA[<p>Down in the series and on the ropes in the match, Australia showed real fighting spirit to drag the MCG Test back on day four, with Steve Smith's dogged innings at the forefront.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/australia-new-zealand-boxing-day-test-day-four-analysis/107542982"/>
-    <summary>Down in the series and on the ropes in the match, Australia showed real fighting spirit to drag the MCG Test back on day four, with Steve Smith's dogged innings at the forefront.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-29T07:37:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/murray-bridge-jet-ski-crash-charges-woman-teen-injured/107543282</id>
-    <title>Jet ski driver arrested after crash seriously injures two people</title>
-    <updated>2026-12-29T06:03:53+00:00</updated>
-    <author>
-      <name>Thomas Kelsall</name>
-    </author>
-    <content type="html"><![CDATA[<p>A jet ski operator has been arrested and charged with causing harm by dangerous driving after allegedly crashing into a boat on Monday night and injuring two people at Murray Bridge.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/murray-bridge-jet-ski-crash-charges-woman-teen-injured/107543282"/>
-    <summary>A jet ski operator has been arrested and charged with causing harm by dangerous driving after allegedly crashing into a boat on Monday night and injuring two people at Murray Bridge.</summary>
-    <category term="Marine Incidents"/>
-    <published>2026-12-29T06:03:53+00:00</published>
   </entry>
 </feed>

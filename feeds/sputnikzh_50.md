@@ -944,7 +944,7 @@ LiveInternet counter /LiveInternet
 
 此前，议会批准了由亚沙尔党领导人加迪·艾森科特领导的新政府，他正式成为以色列第15任总理。艾森科特目前正住在临时住所内，尽管内塔尼亚胡原本应在1月10日前搬离总理官邸。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/0a/08/1061945276_0:233:1018:640_1920x0_80_0_0_d84721426cdf33c49e9ec523a4f45f33.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>真主党战士 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F0a%2F08%2F1061945276_0%3A233%3A1018%3A640_1920x0_80_0_0_d84721426cdf33c49e9ec523a4f45f33.jpg&q=75"></div><p align="center"><em>真主党战士 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
 
 標籤：以色列、内塔尼亚胡、政治
 
@@ -978,7 +978,7 @@ LiveInternet counter /LiveInternet
 
 他补充说：“我们正在系统地提升有着俄罗斯北方之魂，俄罗斯世界的力量之源称号的沃洛格达州在俄罗斯乃至世界范围内的知名度。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/05/1a/1033769588_0:410:3072:1639_1920x0_80_0_0_612d831c5a1ccaff05d283be116696e0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄铁公司将于3月开通前往中国的客运列车 - 俄罗斯卫星通讯社, 1920, 28.02.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F05%2F1a%2F1033769588_0%3A410%3A3072%3A1639_1920x0_80_0_0_612d831c5a1ccaff05d283be116696e0.jpg&q=75"></div><p align="center"><em>俄铁公司将于3月开通前往中国的客运列车 - 俄罗斯卫星通讯社, 1920, 28.02.2026</em></p>
 
 標籤：俄中关系、国际、中国
 
@@ -1332,7 +1332,7 @@ LiveInternet counter /LiveInternet
 
 中国外交部发言人12月28日就美国对发动打击答记者问时表示，美国再次对一个主权国家动武，严重违反国际法，侵犯古巴主权，违反《联合国宪章》宗旨和原则，威胁拉美和加勒比地区乃至世界和平与安全，中方予以强烈谴责。中方敦促美方立即停止对古巴的军事行动、封锁制裁等任何形式的胁迫施压。中方将同国际社会一道，坚定支持古巴维护国家主权和安全。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1c/1074850204_0:419:3023:1628_1920x0_80_0_0_33d527c7a220d455267e860cfc256f3f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>США нанесли точечный удар по Кубе - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1c%2F1074850204_0%3A419%3A3023%3A1628_1920x0_80_0_0_33d527c7a220d455267e860cfc256f3f.jpg&q=75"></div><p align="center"><em>США нанесли точечный удар по Кубе - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 標籤：王毅、中国、古巴、美国、国际
 
@@ -1452,7 +1452,7 @@ LiveInternet counter /LiveInternet
 
 12月25日，俄罗斯农产品出口发展中心向卫星通讯社表示，今年前九个月，中国餐饮行业收入同比增长2.4%，规模约为5890亿美元。2025年，中国餐饮行业收入达到8120亿美元，同比增长3.2%。该中心指出，广东省的餐饮行业收入（约771亿美元）位居各省份之首。排名前十的省份餐饮行业收入总计达5457亿美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102302/96/1023029659_0:754:3100:1994_1920x0_80_0_0_84fbd99f7165cbe358bf6406a6fe14a2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯迎来首批面向中国客群咖啡店与餐厅 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102302%2F96%2F1023029659_0%3A754%3A3100%3A1994_1920x0_80_0_0_84fbd99f7165cbe358bf6406a6fe14a2.jpg&q=75"></div><p align="center"><em>俄罗斯迎来首批面向中国客群咖啡店与餐厅 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 標籤：餐厅、中餐厅、中国、经济
 
@@ -1516,21 +1516,21 @@ Ministry of Foreign Affairs, Beijing (сropped image)
 
 
 ---
-### 完整视频：联合国安理会就古巴问题召开紧急会议
+### 俄罗斯常驻联合国代表：美国始终未能证明古巴境内存在进攻性武器
 
-*2026-12-29 23:03｜更新：2026-12-30 02:59｜俄罗斯卫星通讯社*
+*2026-12-30 04:00｜更新：2026-12-30 04:01｜俄罗斯卫星通讯社*
 
-12月28日，应中国和俄罗斯要求，联合国安理会定于29日上午召开紧急会议，讨论美国对古巴使用武力一事。
+俄罗斯卫星通讯社联合国电 俄罗斯常驻联合国代表瓦西里·涅边贾表示，美国始终未能证明古巴境内存在进攻性武器。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1d/1074881014_0:0:0:0_600x0_80_0_0_57ff809ee416628670da64dab8a32d87.jpg?w=800&ssl=1&quality=75"></div>
+涅边贾在俄罗斯和中国要求召开的一场联合国安理会会议上说：“这没有任何理由，也不可能有任何理由。古巴从未为攻击而研制或购买进攻性武器。值得注意的是，白宫始终未能证实此类计划的存在。自由岛过去没有、现在也没有对其北方邻国构成威胁。”
 
-美国总统特朗普12月28日表示，美军对哈瓦那港的一处军事设施（含一处造船厂）发动了空袭。据他称，这些设施用于组装和测试攻击无人机。他还威胁称，若古巴采取报复行动，美方将发动更猛烈的打击。
+涅边贾强调，多年来，哈瓦那始终坚持主张在相互尊重的基础上开展建设性对话。
 
-古巴领导层表示，美国的侵略行径违反国际法准则。古巴外交部宣布，古巴决定中断与美国的外交关系。
+涅边贾在安理会会议上表示：“然而，华盛顿追求的是另一个公开宣称的目标：实现古巴共和国的政权更迭。古巴拒绝屈服于（华盛顿的）武力胁迫和霸权。”
 
-俄罗斯外交部坚决谴责美国对古巴使用武力，称其完全没有理由且非法。俄外交部指出，俄方愿在国际法的基础上，协助寻求和平解决局势的途径‌。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102994%2F27%2F1029942793_0%3A328%3A2482%3A1321_1920x0_80_0_0_dbd88559c63259677c3de1561f405da7.jpg.webp&q=75"></div><p align="center"><em>普京与古巴总统通电话 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
-標籤：联合国、美国、古巴、联合国安理会、видео、视频、Видео
+標籤：国际、俄罗斯、美国、古巴、联合国安理会
 
 
 ---
@@ -1548,13 +1548,13 @@ LiveInternet counter /LiveInternet
 
 俄罗斯, 乌克兰, 乌克兰冲突, 国际, 无人机
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/04/10/1070810532_0:66:1281:786_1920x0_80_0_0_0cb5438fb47b8c2825831244e8bab57e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄国防部：俄军防空部队12月29日白天击落10架乌克兰无人机 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F04%2F10%2F1070810532_0%3A66%3A1281%3A786_1920x0_80_0_0_0cb5438fb47b8c2825831244e8bab57e.jpg&q=75"></div><p align="center"><em>俄国防部：俄军防空部队12月29日白天击落10架乌克兰无人机 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月29日电 俄罗斯国防部表示，莫斯科时间12月29日8点至20点，担任值班任务的防空部队在别尔哥罗德州、克里米亚共和国和亚速海水域上空拦截、摧毁了10架乌克兰无人机。
 
 俄罗斯国防部发布通报说：“莫斯科时间今天8点至20点，担任值班任务的防空部队在别尔哥罗德州、克里米亚共和国和亚速海水域上空拦截、摧毁了10架乌克兰固定翼“。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/14/1074269380_0:238:3069:1465_1920x0_80_0_0_9a6c2bd6300bf391339d7827b64df13b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：期待俄罗斯和乌克兰遵守新年停火 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F14%2F1074269380_0%3A238%3A3069%3A1465_1920x0_80_0_0_9a6c2bd6300bf391339d7827b64df13b.jpg&q=75"></div><p align="center"><em>特朗普：期待俄罗斯和乌克兰遵守新年停火 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 標籤：俄罗斯、乌克兰、乌克兰冲突、国际、无人机
 

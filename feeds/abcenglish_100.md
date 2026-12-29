@@ -1,3 +1,31 @@
+### School graduation marks milestone in Canberra family's fight for inclusion
+
+*2026-12-29 19:40*
+
+Nineteen-year-old Sethmi Lekamarachchi is working towards award-wage employment through her microbusiness and support from her Canberra school.
+
+
+---
+### Renter says her Sydney home heats up 'like a pizza oven' in summer
+
+*2026-12-29 19:40｜Rhiannon  Soliman-Marron*
+
+Like all rental properties in NSW, Mirabel Somers's unit is not legally required to have an energy-efficient means of temperature control. But the state government is currently weighing up whether to change that.
+
+標籤：Rental Housing、Environment、Housing Policy
+
+
+---
+### Woman killed by ute towing caravan at Cranbourne home
+
+*2026-12-29 19:26*
+
+Victoria Police says a man was moving a ute towing a caravan at a home when the woman was struck.
+
+標籤：Accidents and Emergency Incidents
+
+
+---
 ### Scuttled ship showing signs of life months after sinking off SA coast
 
 *2026-12-29 19:11｜Sarah Maunder*
@@ -213,33 +241,3 @@ Thousands of Victorians are without power but have avoided the worst of forecast
 A 31-year-old is due to face court next month accused of assaulting an alleged shoplifter while restraining him outside a Far North Queensland cafe.
 
 標籤：Crime
-
-
----
-### Quick hits: A graceful grab, a shelled sitter and a Green freeze
-
-*2026-12-29 07:58｜Henry Hanson and Chris De Silva*
-
-Two of the world's best fielders have contrasting fortunes in the cordon, Cam Green can't move and Steve Smith hurts himself while marking centre. Here are the quick hits from day four of the Boxing Day Test.
-
-標籤：Cricket、Sport
-
-
----
-### Gritty Smith leads Australia's riposte to make a game of MCG Test
-
-*2026-12-29 07:37｜Dean Bilton*
-
-Down in the series and on the ropes in the match, Australia showed real fighting spirit to drag the MCG Test back on day four, with Steve Smith's dogged innings at the forefront.
-
-標籤：Cricket、Sport
-
-
----
-### Jet ski driver arrested after crash seriously injures two people
-
-*2026-12-29 06:03｜Thomas Kelsall*
-
-A jet ski operator has been arrested and charged with causing harm by dangerous driving after allegedly crashing into a boat on Monday night and injuring two people at Murray Bridge.
-
-標籤：Marine Incidents
