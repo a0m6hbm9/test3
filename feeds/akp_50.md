@@ -262,6 +262,8 @@
 
 *2026-04-12｜Agence Kampuchea Presse - AKP*
 
+<div align="center"><img src="https://cloud.vdootech.com/cn/2026/Aprial/12/i4.jpg"></div>
+
 中国驻柬埔寨大使汪文斌于4月12日前往卜迭棉芷省与奥多棉芷省临时安置点，慰问当地流离失所民众，并向共计2108户家庭提供人道主义援助物资。其中，卜迭棉芷省共计1700户，奥多棉芷省408户。
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
@@ -416,7 +418,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv9.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v10.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cloud.vdootech.com/cn/February/18/v10.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv3.jpg&q=75"></div>
 

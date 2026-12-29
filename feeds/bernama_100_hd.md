@@ -906,9 +906,15 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 ---
 ### 石油收入占比降至15% · 财政逐步摆脱油价牵动
 
-*2026-12-21 12:53｜BERNAMA*
+*2026-12-21 12:53*
 
-石油收入占比降至15% · 财政逐步摆脱
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+21/12/2026 12:53 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb6929ff9a104545b5db4318e625bf6bd67d111a265e9b&q=75"></div>
 
@@ -944,13 +950,51 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 政府也将加强债务管理，以及对负债和财政风险的监督，以提升国家财政韧性。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d5b0a4d2bccbd3025ee908311ffb4a315ea955566e8cd-medium?w=1200&ssl=1&quality=75"></div>
+KEYWORDS
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/861a5c27b261182eda3b842639583f4f6b337bb01cf6c-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f4b510b508b1f5cc29f559047ef6d2cd6b336ce831a53-medium?w=1200&ssl=1&quality=75"></div>
+6h ago
 
-標籤：石油收入占比降至15% · 财政逐步摆脱油价牵动、news malaysia
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[\[click here\]](https://bernama.com/man/news.php?id=2650376#) helpdesk\[at\]bernama.com
 
 
 ---
@@ -1100,7 +1144,17 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 ---
 ### 印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒
 
-*2026-12-14 19:57｜BERNAMA*
+*2026-12-14 19:57*
+
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+国际
+
+14/12/2026 07:57 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F34f769992580158f3ad060b9673e83436b1fd9900384f&q=75"></div>
 
@@ -1142,13 +1196,55 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
+KEYWORDS
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d5b0a4d2bccbd3025ee908311ffb4a315ea955566e8cd-medium?w=1200&ssl=1&quality=75"></div>
+
+35m ago
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/861a5c27b261182eda3b842639583f4f6b337bb01cf6c-medium?w=1200&ssl=1&quality=75"></div>
 
+1h ago
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f4b510b508b1f5cc29f559047ef6d2cd6b336ce831a53-medium?w=1200&ssl=1&quality=75"></div>
 
-標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
+59m ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[\[click here\]](https://bernama.com/man/news.php?id=2648068#) helpdesk\[at\]bernama.com
 
 
 ---
@@ -1226,7 +1322,17 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 ---
 ### 安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽
 
-*2026-12-11 18:07｜BERNAMA*
+*2026-12-11 18:07*
+
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+国际
+
+11/12/2026 06:07 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
 
@@ -1260,13 +1366,55 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
+KEYWORDS
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d5b0a4d2bccbd3025ee908311ffb4a315ea955566e8cd-medium?w=1200&ssl=1&quality=75"></div>
+
+35m ago
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/861a5c27b261182eda3b842639583f4f6b337bb01cf6c-medium?w=1200&ssl=1&quality=75"></div>
 
+1h ago
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f4b510b508b1f5cc29f559047ef6d2cd6b336ce831a53-medium?w=1200&ssl=1&quality=75"></div>
 
-標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
+59m ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[\[click here\]](https://bernama.com/man/news.php?id=2646783#) helpdesk\[at\]bernama.com
 
 
 ---

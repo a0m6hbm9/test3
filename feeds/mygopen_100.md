@@ -180,6 +180,40 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「時事懶
 
 
 ---
+### 【錯誤】世衛組織X平台發布最新警告？全球新冠疫情急遽升溫？非官方帳號！近期並無相關疫情警示
+
+*2026-12-29*
+
+原始謠傳版本：查證解釋：資料來源：X - 衛福部疾病管制署 - WHO - 延伸閱讀：
+
+（1）網傳訊息並非出自世界衛生組織 X 帳號，世衛組織近期並未發布新冠疫情警報。（2）目前流行的新冠變異株為 PJ.2.1， 世衛組織評估該變異株對全球公共衛生造成的額外風險為「低」。
+
+網傳「世衛組織發出警告」的訊息，內容聲稱世界衛生組織（WHO）近期發出警告，表示新冠病毒正往歐洲擴散，法國、義大利、德國等地的新冠疫情皆急遽上升。經查證，傳言出自 X 平台，該帳號並非世衛組織官方帳號，世衛組織近期並無發布新冠疫情警報。目前流行的新冠變異株為 PJ.2.1，衛福部疾病管制署與世衛組織皆表示，該變異株對於全球公共衛生造成的額外風險為「低」，也沒有證據顯示 PJ.2.1 與疾病嚴重度增加有關，網傳訊息與實際情況不符。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgpH7pWMQH-BxrL7Jc7FEIvnPdOdaWyKgPKGPiT4As8F51USDd-jXTJc12HFlZQH2D0dgWA49KPlrgeAUepoW76f3abbDsmBQA9pUrBnLoN2dkMdV0jlVrT7hoe9E1Z6mgF_E7RHhbSuuAyvxRVMk_YtUb6hED8WsUT4Co4QJr43fBCbZZnUak0J7Tj_jc%2Fs1600%2Fsocial-cover-1798539997049.png&q=75"></div>
+
+⚠️⚠️⚠️【緊急通知】⚠️⚠️⚠️ 就在剛剛世衛組織警告新型冠狀病毒正在往歐洲擴散……大家密切做好準備，保持個人衛生！留意最新新型冠狀病毒變化！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgDKAcBLH4Pru3ignaFlBGemxk80-uhUgbGQ7iCWjEG3IVXwsFrirBKpIZ8o2BefHHrpsyT3-OXJJzHlA2lYZp5EHYCfpFVTfGUNpRIw_gJetyzQynEnI8ybQPUWhQYcA7ofonHhnadcEtYjmZimfigHER49T70dsAS6KQso0fLKkNQNv2BLJs3kd1GitQ%2Fs1101%2Fimage2.jpg&q=75"></div><p align="center"><em>社群流傳的緊急通知截圖，引用非世衛官方帳號 World Affairs 的貼文</em></p>
+
+MyGoPen 檢視網傳訊息所附圖片，得知該訊息是由 X 平台用戶「World Affairs」所發布，以此進行搜索，可以找到同名帳號「」於 2026 年 12 月 23 日發布的貼文，經檢視後，確認即為網傳訊息原始出處。「@World_Affairs11」經常發布與新冠肺炎有關的貼文，且內容大致雷同，如 12 月 28 日的，聲稱世界衛生組織（WHO）證實，巴西、阿根廷、德國等地的新冠疫情急遽升溫；12 月 26 日的，也稱全球一周內新增 76,983 例，且有 380 起死亡案例。不過，「@World_Affairs11」與世衛組織並無任何關聯，。檢視世衛組織官網的「」，會發現最新的通報數據只到 2026 年 12 月 6 日，全球單周新增約 77,638 例，死亡約 380 例。不過，從數據來看會發現，東地中海地區於 2024 年開始就已不再統計病例，非洲在 2025 年 7 月以後也不統計病例，顯示各國對於新冠疫情，已不如 2020 年全盛時期重視。根據世衛組織統計，截至 11 月 22 日為止，目前流行的新冠病毒株為 PJ.2.1，MyGoPen 於 12 月 21 日的，與皆表示，。總結來說，傳言並非出自世衛組織官方帳號，世衛組織近期並沒有宣布全球進入新冠疫情緊急狀態，目前流行的 PJ.2.1 變異株，並未對公衛造成重大威脅，網傳訊息過於誇大，與實際情況不符。
+
+檢視世衛組織官方 X 帳號「」，會發現近期並沒有任何與新冠疫情升溫有關的貼文，大部分仍聚焦在非洲伊波拉疫情的防治通報
+
+PJ.2.1 變異株對全球公共衛生造成的額外風險為「低」，目前並沒有證據顯示 PJ.2.1 與疾病嚴重度增加有關
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhjU493fkhXdfoxgf4bhH7HQSzSOj-g8Bz2MnYgHe0FFY3x2mDLxWFdoUl7fu4Y8cCVMwHwJXgk5ZGUyhLEri7ZTVbS31kHPQueNfcvMQ70YB987LfrQ4D1QHXOUokAMcgAFy23ZPWc_UQLD3aTUXIB1Hn5NXF9pDnA0TLHVRVcQqYMWyve3rAAcnO428o%2Fs1703%2Fimage1.jpg&q=75"></div><p align="center"><em>世衛組織變異株監測圖表：2026 年 10 月 25 日至 11 月 22 日</em></p>
+
+World Health Organization (WHO)
+
+網傳「感染新病毒」 疾管署澄清未偵測到新病毒 目前為多種呼吸道病原體同時流行 請民眾勿過度恐慌
+
+WHO COVID-19 dashboard
+
+WHO TAG-VE Risk Evaluation for SARS-CoV-2 Variant Under Monitoring: PJ.2.1
+
+
+---
 ### 【資安】親友在LINE傳「2027年最新稅務審查通告」壓縮檔給你？當心惡意程式！別下載或用電腦開啟
 
 *2026-12-28*
@@ -3367,29 +3401,3 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳圖�
 即使同樣是褐蛋也存在差異、同樣是白蛋也存在差異，蛋殼的顏色和營養價值沒有比較的意義
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh3Gjgxt71n8e2KRKZfSdqKdLBvlyQo_bJYQrqtGv8N_rJiqnMwKyfI5d3L1D5-qTxhgacHWC_seLCrEm904iRTP7vdEHhZ4E0QOpeyM7dZuXS6ynEfwO5i10XPs3xDeDyUeSX9CI402JVRrU2qlZEBfO1BB_MBUKLRT15w63tYDuZgp6QRTMl1BrG5l0c%2Fs1600%2Fimage.jpeg&q=75"></div>
-
-
----
-### 【錯誤】社群流傳小女孩在電梯遭迷昏監視器畫面？戲劇演繹！實為慎防人口拐賣宣導片
-
-*2026-10-23*
-
-原始謠傳版本： 主要流傳這段影片 並在社群平台流傳： 查證解釋： 資料來源：
-
-網傳影片是戲劇橋段，目的在於提醒民眾慎防人口拐騙，並非真實監視器畫面。
-
-網傳「中國監視器恐怖影像」的影片及訊息，畫面顯示一名男子跟在小女孩身後進電梯，趁女孩不注意將其麻醉，三天後發現她的遺體，器官都被摘除。經查證，一般電梯監視器應該是固定不動，但影片中的鏡頭卻會不斷移動，與常理不符；且網傳影片至少於 2025 年 2 月即在網路上出現，原始影片中有顯示「劇情演繹再現 切勿模仿」等字樣，可以得知該片段並非真實畫面，而是戲劇演出，網傳訊息不正確。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjNIWKc4su9OiFpydTVWkY2GUacIsE7eXBUXEh8Lev6DkU4EIx_uulzyo2VQ_jHrEgTmhlNNz6Yf9hEuOqP991-xRWFsdf4bvuIG1hTWcWXKvIqbQja1iBwNR_WGqwCMNfzE_SJIXJsbsLMWQAY6kGKDTlN__ohtkDZFs1uqMMyx8b7t4HwleXeZ745BU8%2Fs1600%2Fsocial-cover-1792717508362.png&q=75"></div>
-
-恐怖！在中国，一部电梯摄像头记录了一名男子对独自在电梯内的小女孩进行麻醉的瞬间，然后绑架了她。 在绑架三天后，女孩被发现时已离世，她的所有器官都被摘除
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiGnnXbKav2v0O7fSYY9rww8XqV-4rr_7mscl4pTQSvbt6mmenS_cO0gDXAQ_ZHZ2PvyS4Xqr84MfylXtj7NmL-lUcPtX4blar7fVkzyrHUss93LH-Zgb0XTx4N-D43TWHOGUoO5yjAkeKB3krDl7K56df-AhzjYI0w1lxbCa4xgl-G91z-9de8MOQiw7U%2Fs1600%2Fimage.jpeg&q=75"></div>
-
-MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到 Facebook 粉專「」於 2026 年 5 月 13 日曾發布過寬版的網傳影片，文字描述與傳言大致相同。以寬版影片進行反搜，發現X 平台用戶「MR.486」、「德潤傳媒」等皆於 5 月中旬轉發過相同的短片，不過當時社群備註提到影片有幾處不合理的地方，例如電梯內的監視器應為固定不動，網傳影片卻是移動式攝影機；影片中出現的錄影標示，還有左下角不斷冒出愛心，都顯示畫面有經過人為後製，並非監視器影像。以 X 平台上的版本進一步反搜，可以找到中國影音平台 Bilibili 用戶「」於 2025 年 2 月 21 日發布的影片，標題為《看好孩子，默认单独出行》，經檢視後，確認與網傳畫面相同。。 總結來說，網傳影片至少於 2025 年 2 月即在網路上出現，演繹內容是事先設定好的劇情橋段，並非真實擄走女孩的監視器畫面，網傳訊息容易造成民眾誤解。
-
-原始影片左側有註明「劇情演繹再現 警示題材 切勿模仿」，可以得知網傳影片是表演橋段，並非真實事件
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhO4S-cDfM-klU8v5yuY7dUSs73YNmShqlfE7yEnpHQZW-WOGzQqnxtc1K-6XyPIXn3KTWqaaw4aVo-VbpH7ced3Y1GB9Z0M1Xl6umj0dn8AkspyFLBRoxVEh6vmY2mw7D2h9W1-0jzlSABUBStD9oRqCYdQYH4XQVX_pE3Qdq9MHOW_GR_4AXcXYA9U4I%2Fs1600%2Fimage.jpeg&q=75"></div>
-
-看好孩子，默认单独出行 #防拐防骗 #严厉打击违法行为 #家长必看 #安全教育

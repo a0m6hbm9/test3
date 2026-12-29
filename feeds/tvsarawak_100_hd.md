@@ -1,3 +1,51 @@
+### 泗省展开交通执法 64各类车辆受检
+
+*2026-12-29 10:28｜Jeeridyne*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-11.40.54-AM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+（泗里街29日讯）砂陆路交通局昨日在泗里街市区及泛婆大道泗里街至诗巫路段展开“2026年圣诞节执法行动”（Ops Krismas 2026），共检查64辆各类车辆，并查获多项交通违规行为。
+
+此次行动由泗里街陆路交通局执法组展开，通过加强道路巡逻及监督，确保道路使用者在圣诞佳节期间遵守交通法规，保障道路安全。
+
+砂陆路交通局发文告指出，执法人员在检查过程中发现多项违规行为，包括无有效驾驶执照驾驶、车辆路税逾期，以及车辆未投保等。
+
+“执法人员也发现其他涉及车辆技术规格的违规问题，所有查获的违规行为均已依据现行法律及条例采取相应行动。”
+
+砂陆路交通局表示，在“2026年圣诞节执法行动”期间，该局将持续展开道路巡逻、监督及执法工作，确保道路使用者时刻遵守交通法规，并在驾驶时将安全放在首位。
+
+
+---
+### 紫辉阁新春布施送暖 500份礼盒惠及弱势
+
+*2026-12-29 10:24｜Jeeridyne*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-5.30.44-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+（古晋29日讯）晋汉省德教会紫辉阁2027丁未年新春布施大会，将于本周五（1月1日）前往十哩巴达旺镇、七哩圣淘沙镇及马当地​​区展开第三、第四及第五站布施活动，共有186名受惠者或家庭获赠新春物资礼盒及红包。
+
+这是该阁继上周日前往吻龙及雅沙再也派发布施物资后，再度深入乡镇社区，为贫困及弱势群体送上新春关怀。
+
+十哩巴达旺镇站将于当天上午8时30分，在十哩中公体育中心举行，共有63名受惠者；七哩圣淘沙镇站则于上午11时，在圣淘沙镇有盖广场（丰隆银行对面）举行，共有45名受惠者。
+
+上述两站活动将分别邀请砂基本建设及港口发展部副部长兼峇都吉当区议员拿督罗克强，以及砂议会副议长兼哥打圣淘沙区议员叶耀星担任主宾，并与当地社区领袖及社团代表共同主持移交仪式。
+
+随后，该阁将于下午1时30分前往马当八哩双溪丁雅民众会堂，为当地78名受惠者或家庭派发布施礼盒及红包。
+
+该阁吁请已完成登记的受惠者携带身份证正本，准时抵达指定会场办理报到手续。
+
+最终站1月3日举行 近250人或家庭受惠
+
+新春布施大会最后一站将于1月3日（星期日）上午9时，在古晋中华小学第三校友礼堂举行，预计惠及近250名受惠者或家庭。
+
+届时，砂副总理拿督阿玛沈桂贤将受邀担任主宾，并与古晋南市市长拿督黄鸿圣、晋汉连省华总会长拿督斯里黄良杰、紫辉阁领导层及各界社区领袖共同主持移交仪式。
+
+紫辉阁今年的新春布施大会共设六站，计划派发500份布施礼盒，不分种族、宗教信仰及教育源流，为有需要人士提供物资援助，让他们欢度农历新年。
+
+该阁也感谢各界善长、社区领袖及热心人士踊跃捐献食品、生活物资及善款，同时感谢高登纸品商每年赞助印制布施礼盒，共同传递社会温情。
+
+
+---
 ### 晋南市考察镇江数码科技 探索AI应用推动智慧城市
 
 *2026-12-29 09:29｜Jeeridyne*
@@ -82,70 +130,6 @@
 
 
 ---
-### 安华：搁置政治纷争 专注民生发展
-
-*2026-12-29 08:34｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-29T102646.722.png?w=1200&ssl=1&quality=75"></div>
-
-（怡保29日讯）首相拿督斯里安华表示，政府将善用剩余约一年的任期，专注解决教育、贪污、罪案及民生福利等问题，不因政治纷争和选举课题而分心。
-
-他说，政府必须把握这段时间，回应人民的需求，同时巩固国家经济，维护社会和平与和谐。
-
-安华指出，政府当前的首要任务之一，是确保受水灾影响地区的灾民获得适当援助。
-
-“我已下达指示，要求各方尽最大努力协助受到水灾影响的登嘉楼、吉兰丹、柔佛及彭亨。”
-
-他于周二在内阁改组新闻发布会上，如是表示。
-
-安华说，他已指示所有相关机构，包括执行协调单位（ICU），确保惠民援助及发展计划按期落实，并在必要时加快执行进度。
-
-此外，目前也兼任内政部长的安华，要求大马皇家警察及相关执法机构加强执法力度，进一步打击罪案及毒品走私活动。
-
-他说，尽管自己尚未正式到内政部履职，但已要求相关机构立即采取行动，无须等待。
-
-“我现在要搁置这些政治纷争，并采取实际行动。”
-
-
----
-### 厄尔尼诺逼近峰值 全球天灾风险加剧
-
-*2026-12-29 08:10｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/03/pixx-202403-elnino-envato.jpg?w=1200&ssl=1&quality=75"></div>
-
-（法新社29日讯）厄尔尼诺现象正逐步逼近强度峰值，对全球气候的影响也日益显著。从严重洪灾、土崩到极端高温及干旱，多个国家正面临日益严峻的自然灾害威胁。
-
-科学家警告，这一波厄尔尼诺现象所带来的影响，预计将持续至2027年上半年，甚至可能导致明年全球气温再创新高。
-
-在巴拉圭，与厄尔尼诺现象有关的洪灾及风暴已造成至少28人死亡，另有16万名居民受灾。
-
-巴拉圭总统佩德罗·阿利亚纳于12月23日宣布全国进入为期120天的气候灾害紧急状态，以加强救援行动及紧急援助工作。与此同时，流经首都亚松森的巴拉圭河水位也创下历史新高。
-
-在厄瓜多尔，埃斯梅拉达斯省发生土崩，造成18人死亡，另有6人在一起沉船事故中丧生。
-
-自今年8月29日以来，厄瓜多尔因与厄尔尼诺现象有关的极端天气事件，累计已有至少89人死亡。
-
-玻利维亚则遭遇热浪袭击，部分地区气温飙升至摄氏42度，短短3天内造成13人死亡。
-
-此外，秘鲁圣加班于12月21日发生土崩，造成73人死亡，另有约60人至今仍下落不明。
-
-在非洲莫桑比克，持续3个月的干旱导致农作物大面积受损，粮食安全也受到威胁。
-
-联合国人道主义事务协调厅（OCHA）估计，该国约有370万名居民面临粮食短缺的风险。
-
-气候科学家埃里克·吉利亚迪指出，厄尔尼诺现象目前正接近强度峰值，而这一峰值通常出现在12月或翌年1月。
-
-不过，厄尔尼诺现象对全球天气的影响，预计将持续至2027年上半年。
-
-世界气象组织（WMO）此前指出，2027年3月至5月期间，厄尔尼诺现象持续的概率高达80%。
-
-更令人担忧的是，厄尔尼诺现象可在一年内使全球平均气温上升摄氏0.1至0.3度，因此可能促使2027年全球气温再创新高。
-
-这一情况再次凸显，自然气候现象与人类活动所造成的全球暖化相互叠加，可能进一步加剧全球各地发生极端天气的风险。
-
-
----
 ### Pendidikan percuma anak Sarawak di UNIMAS semakin hampir direalisasikan
 
 *2026-12-28 14:21｜Ahmad Burhanuddin*
@@ -197,40 +181,6 @@ Katanya, Kerajaan Sarawak mempunyai peruntukan bagi melaksanakan projek pembangu
 Dalam pada itu, Abang Johari turut menyentuh latar belakang profesional Dr Dayang Nurfizawati atau lebih dikenali sebagai Dr Fifi yang mempunyai pengalaman dalam industri minyak dan gas antarabangsa.
 
 Beliau berharap pengalaman dan kepakaran yang dimiliki wakil rakyat berkenaan dapat dimanfaatkan untuk membawa pembangunan dan meningkatkan kesejahteraan masyarakat di kawasan Muara Tuang.-TVS
-
-
----
-### 砂新内阁重塑经济布局 施政思维从守财转造财
-
-*2026-12-28 10:08｜更新：2026-12-28 10:15｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-28-181507.png&q=75"></div>
-
-（古晋28日讯）砂新内阁大幅重组，不仅涉及人事调整及部门职权重新分配，更释放出砂未来经济发展与治理模式转型的重要信号。
-
-时事评论员沈铂斯认为，这次内阁布局最核心的信号，在于砂政府正朝向企业化及项目导向的治理模式迈进，而砂总理拿督巴丁宜丹斯里阿邦佐哈里将财政事务交由砂副总理拿督阿玛道格拉斯掌管，自己则专注于能源及新经济领域，也反映其施政思维正从过去的“守财”，转向更积极的“造财”。
-
-沈铂斯今日接受本台记者访问时指出，过去砂总理兼任财政部长，主要着重于掌握整体财政大局及管理政府资源。然而，随着砂迈入新经济发展阶段，阿邦佐哈里此次重新调整职权分配，显然有意将更多精力投入具备长远经济潜力的领域。
-
-“现在阿邦佐把财政和基本建设事务交给道格拉斯，自己直接掌管能源、砂石油公司、绿色经济及砂未来主权财富基金。说白了，就是从‘守财’转向‘造财’。”
-
-沈铂斯指出，随着数码及通讯事务独立成为一个新部门，砂政府未来五年的经济发展方向也更加明确。
-
-他认为，砂未来将不再只是依赖传统基本设施建设及天然资源出口，而是进一步通过新能源、绿色经济及数码科技等领域，创造实际经济效益，加快落实《2030年后冠病疫情发展策略》。
-
-“这也意味着，砂政府的施政重点将不仅局限于传统发展建设，更着重于如何将现有资源及产业优势，转化为可持续的经济收益与长远发展动力。”
-
-内阁扩编考验行政效率 绩效评估确保政策落实
-
-不过，沈铂斯也提醒，随着内阁阵容扩大、部门分工日益细化，跨部门之间的行政协调及政策执行效率，将成为新内阁必须面对的挑战。
-
-他指出，更明确的部门分工有助于各部门专注于不同发展领域，但若缺乏有效协调机制，也可能增加行政成本，甚至影响政策落实速度。
-
-他认为，阿邦佐哈里宣布将在明年首季对新内阁成员进行关键绩效指标（KPI）评估，正是意识到内阁扩编后可能面对的行政效率问题。
-
-“部门越分越细，行政协调的难度也会跟着上升。提前进行绩效评估，就是为了防止团队扩大之后，效率反而变慢。”
-
-沈铂斯认为，新内阁能否发挥部门重组的预期效益，关键不仅在于人事布局及职权分配，更在于各部门能否有效协调、落实政策，并将砂经济发展蓝图转化为实际成果。
 
 
 ---
@@ -301,6 +251,96 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 较早前，随着2026年至2030年任期的砂新内阁阵容公布，亨利吉纳宣布辞去民进党署理主席职务。
 
 亨利吉纳随后在记者会上解释，辞职是为了维护党形象、声誉及内部团结，同时为获擢升为正部长的民进党高级副主席拿督朋光曼吉让路，让后者与党主席携手推动党发展。
+
+
+---
+### ART Samarahan hingga Northbank disasar mula beroperasi April 2027
+
+*2026-12-28 14:27｜Ahmad Burhanuddin*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T222645.895.png?w=1200&ssl=1&quality=75"></div>
+
+KOTA SAMARAHAN, 28 Dis: Perkhidmatan Transit Aliran Autonomi (ART) dari Rembus, Samarahan hingga Northbank di Tabuan disasarkan mula beroperasi pada April 2027, sekali gus memperkukuh sistem pengangkutan awam dan mengurangkan kesesakan lalu lintas.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, rangkaian pengangkutan moden itu akan diperluaskan secara berperingkat ke Kuching sebelum disambungkan hingga ke Damai.
+
+“Insya-Allah, pada April tahun hadapan, ART akan bermula dari Samarahan hingga ke Northbank di Tabuan, sebelum disambungkan ke Kuching dan seterusnya ke Damai,” katanya.
+
+Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
+
+Abang Johari turut berkongsi pengalamannya menaiki ART ketika sesi pengujian sistem pengangkutan berkenaan dari Rembus hingga ke Summer Mall, Samarahan sebelum ini.
+
+Menurutnya, keseluruhan rangkaian ART dijangka dapat dihubungkan dalam tempoh empat tahun, sekali gus menyediakan alternatif pengangkutan lebih cekap kepada masyarakat.
+
+“Saya menjangkakan dalam tempoh empat tahun, rangkaian ini akan dihubungkan. Selepas itu, penduduk tidak perlu lagi terperangkap dalam kesesakan lalu lintas kerana boleh menggunakan ART,” ujarnya.
+
+Beliau berkata, penggunaan sistem pengangkutan berkenaan yang dilengkapi teknologi moden bukan sahaja meningkatkan kemudahan perjalanan penumpang, malah berpotensi merangsang pembangunan kawasan Samarahan dan kawasan sekitarnya.
+
+Inisiatif itu dijangka memberi pilihan perjalanan yang lebih selesa dan efisien kepada penduduk, khususnya mereka yang berulang-alik antara Samarahan dan Kuching.-TVS
+
+
+---
+### 安华：搁置政治纷争 专注民生发展
+
+*2026-12-29 08:34｜Siaw Yan*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-29T102646.722.png?w=1200&ssl=1&quality=75"></div>
+
+（怡保29日讯）首相拿督斯里安华表示，政府将善用剩余约一年的任期，专注解决教育、贪污、罪案及民生福利等问题，不因政治纷争和选举课题而分心。
+
+他说，政府必须把握这段时间，回应人民的需求，同时巩固国家经济，维护社会和平与和谐。
+
+安华指出，政府当前的首要任务之一，是确保受水灾影响地区的灾民获得适当援助。
+
+“我已下达指示，要求各方尽最大努力协助受到水灾影响的登嘉楼、吉兰丹、柔佛及彭亨。”
+
+他于周二在内阁改组新闻发布会上，如是表示。
+
+安华说，他已指示所有相关机构，包括执行协调单位（ICU），确保惠民援助及发展计划按期落实，并在必要时加快执行进度。
+
+此外，目前也兼任内政部长的安华，要求大马皇家警察及相关执法机构加强执法力度，进一步打击罪案及毒品走私活动。
+
+他说，尽管自己尚未正式到内政部履职，但已要求相关机构立即采取行动，无须等待。
+
+“我现在要搁置这些政治纷争，并采取实际行动。”
+
+
+---
+### 厄尔尼诺逼近峰值 全球天灾风险加剧
+
+*2026-12-29 08:10｜Siaw Yan*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/03/pixx-202403-elnino-envato.jpg?w=1200&ssl=1&quality=75"></div>
+
+（法新社29日讯）厄尔尼诺现象正逐步逼近强度峰值，对全球气候的影响也日益显著。从严重洪灾、土崩到极端高温及干旱，多个国家正面临日益严峻的自然灾害威胁。
+
+科学家警告，这一波厄尔尼诺现象所带来的影响，预计将持续至2027年上半年，甚至可能导致明年全球气温再创新高。
+
+在巴拉圭，与厄尔尼诺现象有关的洪灾及风暴已造成至少28人死亡，另有16万名居民受灾。
+
+巴拉圭总统佩德罗·阿利亚纳于12月23日宣布全国进入为期120天的气候灾害紧急状态，以加强救援行动及紧急援助工作。与此同时，流经首都亚松森的巴拉圭河水位也创下历史新高。
+
+在厄瓜多尔，埃斯梅拉达斯省发生土崩，造成18人死亡，另有6人在一起沉船事故中丧生。
+
+自今年8月29日以来，厄瓜多尔因与厄尔尼诺现象有关的极端天气事件，累计已有至少89人死亡。
+
+玻利维亚则遭遇热浪袭击，部分地区气温飙升至摄氏42度，短短3天内造成13人死亡。
+
+此外，秘鲁圣加班于12月21日发生土崩，造成73人死亡，另有约60人至今仍下落不明。
+
+在非洲莫桑比克，持续3个月的干旱导致农作物大面积受损，粮食安全也受到威胁。
+
+联合国人道主义事务协调厅（OCHA）估计，该国约有370万名居民面临粮食短缺的风险。
+
+气候科学家埃里克·吉利亚迪指出，厄尔尼诺现象目前正接近强度峰值，而这一峰值通常出现在12月或翌年1月。
+
+不过，厄尔尼诺现象对全球天气的影响，预计将持续至2027年上半年。
+
+世界气象组织（WMO）此前指出，2027年3月至5月期间，厄尔尼诺现象持续的概率高达80%。
+
+更令人担忧的是，厄尔尼诺现象可在一年内使全球平均气温上升摄氏0.1至0.3度，因此可能促使2027年全球气温再创新高。
+
+这一情况再次凸显，自然气候现象与人类活动所造成的全球暖化相互叠加，可能进一步加剧全球各地发生极端天气的风险。
 
 
 ---
@@ -464,7 +504,7 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 
 *2026-12-29 04:20｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-29T105241.222.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-29T105241.222.png&q=75"></div>
 
 （怡保29日讯）备受瞩目的联邦内阁人事安排终于揭晓！首相拿督斯里安华今日宣布内阁小改组，证实国阵兼巫统主席拿督斯里阿末扎希将不再担任副首相，但获安排出任首相署部长，负责由首相指定的特别事务。
 
@@ -496,7 +536,7 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 
 *2026-12-29 04:03｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T164331.767.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T164331.767.png&q=75"></div>
 
 （古晋29日讯）砂盟重申，将继续支持现有联邦政府，以确保国家政局稳定及政府行政运作顺畅，并让国家能专注于经济发展。
 
@@ -515,29 +555,3 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 至于来届全国大选的备战工作，亚历山大证实，此次会议并未触及相关议题，并认为现阶段讨论大选部署仍为时过早。
 
 此次会议也再次明确砂盟在当前政局下的政治方向，即继续支持现有联邦政府，并将维护国家政治稳定、确保行政运作顺畅及推动经济发展列为重要考量。
-
-
----
-### 汉省至Northbank智轨列车 预计明年4月投入运作
-
-*2026-12-29 03:52｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-11T170912.248.jpg?w=1200&ssl=1&quality=75"></div>
-
-（哥打三马拉汉28日讯）从三马拉汉冷布斯（Rembus）至达万区Northbank的智轨列车服务，预计将于2027年4月投入运作，进一步完善公共交通系统，并缓解道路交通拥堵问题。
-
-砂总理拿督巴丁宜丹斯里阿邦佐哈里表示，这套现代化公共交通系统将分阶段延伸至古晋，并最终连接至达迈。
-
-“如果一切顺利，明年4月，智轨列车将率先从三马拉汉运行至达万区的Northbank，随后延伸至古晋，并进一步连接至达迈。”
-
-他于周一晚在哥打三马拉汉民众会堂出席摩拉端选区联谊晚宴并致词时，如是表示。
-
-阿邦佐哈里也分享了早前参与智轨列车测试时，从冷布斯乘搭智轨列车前往三马拉汉Summer Mall购物广场的体验。
-
-他说，整个智轨列车交通网络预计将在4年内实现全面连接，为民众提供更高效的公共交通选择。
-
-“我预计整个交通网络将在4年内完成连接。届时，居民可以选择乘搭智轨列车，无须再受交通堵塞之苦。”
-
-他指出，采用现代化科技的智轨列车系统，不仅能为乘客提供更便利的出行体验，也有望带动三马拉汉及周边地区的发展。
-
-这项交通计划预计将为居民提供更舒适、高效的出行选择，尤其是经常往返三马拉汉与古晋两地的民众。

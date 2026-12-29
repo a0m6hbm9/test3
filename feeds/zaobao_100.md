@@ -1,3 +1,165 @@
+### 鹰阁伊丽莎白等医院网站下线 IHH澄清未遇袭属预防措施
+
+*2026-12-29 18:24｜郭培贤*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/548d7a65a90f01739fa6ee4fdc929aa1988ba8b0097abf5d7031ac4df437676d?w=800&ssl=1&quality=75"></div><p align="center"><em>根据IHH医疗集团网站通告，相关额外预防措施自上星期五（12月25日）起生效，其间部分网上和手机应用服务，包括预约挂号、询问及反馈表格暂时无法使用，目前尚未确定何时全面恢复服务。 （白艳琳摄）</em></p>
+
+IHH医疗集团进行 网络安全 检测时，发现集团及旗下医疗机构的部分网站遭未经授权访问，但集团在本地经营的鹰阁医院、伊丽莎白医院和百汇东岸医院不受影响。集团已采取额外预防措施，暂时限制特定网站和互动功能的访问权限；集团同时强调此举并非因为相关网站遭入侵。
+
+根据IHH医疗集团网站通告，相关措施自上星期五（12月25日）起生效，其间部分网上和手机应用服务，包括预约挂号、询问及反馈表格暂时无法使用，目前尚未确定何时全面恢复服务。
+
+IHH医疗集团首席资讯官谭维忠星期二（29日）答复《联合早报》询问时强调，限制访问属于预防举措，鹰阁医院、伊丽莎白医院和百汇东岸医院的网站均未发生 资料外泄 ，将网站下线纯粹为了进行安全升级。所有医院和诊所的临床运作与医疗服务均维持正常，病患照常获得所需的治疗与护理。
+
+他说，因应全球网络安全警报升级，集团主动加强网上和数码平台的安全。集团及旗下机构遭未经授权访问的网站，涉及通过网站联系与反馈表格提交的部分资料，以及公开的企业和医生信息。
+
+谭维忠说，集团已通知相关当局和可能受影响的个人。他也强调，保护病患资料是集团高度重视的责任，集团将继续致力于维持高标准的网络安全防护。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15e8c462e4df3a9a9afb9a582ea256dcd16647f8389ee179bd0fd7ac0bd78cb1&q=75"></div><p align="center"><em>安微尼亚山医院网安事件 约1万2300笔病人资料遭未授权访问</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aefd974f1fcd71f544d97a99da9284ada5c7586329aced16850674e32877dfa1?w=800&ssl=1&quality=75"></div><p align="center"><em>国立健保集团系统遭未经授权访问 约110万人个人资料恐外泄</em></p>
+
+“调查和安全加强工作持续进行之际，我们呼吁公众对任何索取个人资料的可疑通讯保持警惕。IHH绝不会向公众索取密码、一次性密码（OTP）或银行账户登录资料。”
+
+这起事件发生前，本地医疗领域已在一周内接连通报两起网安事件。
+
+私立医院 安微尼亚山医院 星期一（28日）答复媒体询问时说，院方上星期四（24日）发现存有个人资料的网上服务平台遭未经授权访问，初步独立调查显示，约1万2300笔病患资料可能外泄。院方表示，目前没有证据显示病人的病历或财务资料遭入侵，病患护理服务和医院主要运作未受影响。
+
+上星期四，国立健保集团和全国医疗科技机构新联科技披露， 国立健保集团的客户关系管理系统今年8月和9月间遭入侵 ，约110万人的个人资料恐外泄，包括姓名、联系方式、身份证号码、年龄和慢性病的行政编码。两机构强调，病患的病历、信用卡和银行资料存放在不同系统，未受影响。
+
+標籤：网络攻击、网络安全、资料外泄、医院
+
+
+---
+### 人力部：居家帮佣转当钟点帮佣仅占1% 不影响居家帮佣供应
+
+*2026-12-29 18:19｜黄佳琪*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a5654644c29f3291a98bf4e56f10e98717021af0e7ce1180bbe3b61e5c3f2670?w=800&ssl=1&quality=75"></div><p align="center"><em>帮佣中介公司United Channel的客户当中，六七成是聘请居家帮佣以照护年长者。这家公司在加东购物中心设有培训设施，专训练帮佣如何照顾年长者。 （林明顺摄）</em></p>
+
+在本地，居家 帮佣 通过家政服务计划转当钟点帮佣的情况并不多，只占这些钟点帮佣的1%，因此不影响居家帮佣的供应。
+
+人力部 发言人答复《联合早报》的询问时指出这点。
+
+拉尔（Lal Ring Parthi，36岁）是这类极少数的帮佣之一。她受访时说，她2013年从缅甸到新加坡当居家帮佣，四五年里服务过三个家庭，最后一个雇主聘用她本是为了照顾孩子，但让她更费精力的是服侍女主人。
+
+她忆述，女雇主生活作息颠倒，到晚上才起床，导致她夜间无法获得充分睡眠。她在服务期满后到外国工作。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/834880913567883a645ddc05d9b3ee3acfef6c7eb8ae3ffe55e067589f1b9cb9?w=800&ssl=1&quality=75"></div><p align="center"><em>曾是居家帮佣的拉尔（左）说，她2021年转当钟点帮佣后，可更好地安排自己的时间，但个人开销也较大。（林明顺摄）</em></p>
+
+2021年，拉尔得知新加坡推出家政服务计划（Household Services Scheme），即让外籍帮佣直接受雇于中介公司，到客户家中提供打扫和采购等钟点或临时服务，于是在这项计划下获得 工作准证 。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/10ccc765050ccf0af5559efb30a8615e2e945f5c398b1c400527a6b2fcd93176?w=800&ssl=1&quality=75"></div><p align="center"><em>慈善机构拓宽女佣职业技能 邀新航前空姐培训美容课</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a69d8bda72c2fd9cd794961ecea72c6691b7eb0c2e4fee152a034234c59f03c?w=800&ssl=1&quality=60"></div><p align="center"><em>帮佣陪伴当义工参与社区活动 退休生活更充实</em></p>
+
+拉尔当了钟点帮佣后，每个工作日有两三单任务，上门抹地、洗车、洗厕所、为宠物冲凉等。工作时间按客户而定，但不超过晚上10时。
+
+“不管雇主多好，他们毕竟是雇主。全天候同住一个屋檐下，如果他们不顺心，我们也会感受到。当钟点帮佣就不同了，你完工回家后就可以享有个人时间。”
+
+她说，和居家帮佣相比，她现在有更多外出时间，个人开销因此也更多，衣食住行也须自行解决，所以要存钱可能较难。不过，幸好公司每月提供补贴，帮助钟点帮佣应付房租、交通费、电信费等，也会给予“表现花红”。
+
+根据人力部，居家帮佣如果有意转换工作领域，可在完成现有雇佣合约并回国后，通过潜在雇主申请新的工作准证。参与家政服务计划的中介公司等雇主，须符合现行工作准证条件才能为这类员工申请新准证；这些条件包括对外籍员工来源地和人数限额等规定。
+
+发言人说：“这些限制旨在保护居家女佣与现任雇主的关系，减少对家庭的影响。”
+
+居家与钟点帮佣中介公司United Channel的创办人黄添发（61岁）透露，公司目前有大约80名钟点帮佣，包括拉尔，都曾经是居家帮佣。
+
+黄添发受访时说，本地年轻家庭更倾向于聘用钟点清洁工，而不是居家帮佣，原因包括不喜欢家中住着陌生人、房子太小，居住空间有限等。公司每天接到大约100份钟点订单，九成左右的客户在40岁以下。
+
+在本地，家庭为照护年长者而聘用帮佣的需求越来越大。
+
+黄添发透露，公司处理的居家帮佣聘雇中，照顾年长者的需求从五年前占五成，增至目前占六七成，其中又以照顾患癌或失智者居多。
+
+同样参与家政服务计划的钟点帮佣服务平台Helpling也留意到，聘用钟点帮佣以照护年长者的需求日益增多。
+
+公司的亚太区董事经理梅塔（Bhavin Mehta）说，平台每月通过人力部批准的伙伴公司，执行约1200次到1500次照护年长者的任务，包括为老人冲凉、喂食、陪同看诊等。公司每月还接获五六百个新询问。
+
+全国职工总会外籍员工事务处处长林泽秋受询时说，随着我国人口持续老龄化、家庭需求改变，预料需要更多居家帮佣协助照顾老人或幼儿。
+
+职总这个事务处2025年7月至2026年5月间，试行了四项护理培训课程，惠及377名居家帮佣。其中的“失智症照护计划”和“年长者护理及看护者自我照顾计划”，分别为88名和139名帮佣提供了相关训练。
+
+標籤：女佣中介、女佣、人力部、全国职工总会、工作准证、帮佣
+
+
+---
+### 炖汤生意转让起纠纷 “老火汤”创办人向好友追讨10万元胜诉
+
+*2026-12-29 18:13｜姚可嘉*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c50176b44a67ddcdd440ec380674c63cf5cd6dfa7e3e0f597b2dd7b741b73094?w=800&ssl=1&quality=75"></div><p align="center"><em>沈希和女儿入禀高庭向相识多年的好友追讨10万元胜诉。 （档案照片）</em></p>
+
+老火汤品牌创办人因另一个药材炖汤生意转让纠纷，入禀高庭起诉相识逾10年的好友，追讨10万元转让尾款胜诉。
+
+根据高庭日前发出的判词，起诉人是厨师沈希和女儿沈慧婷，答辩人则是经营小蛮牛、汤王和品汤居（Soup Lodge）等餐饮生意的陈金发和李望玉夫妇。
+
+审理本案的上诉庭法官苏西尔·耐尔指出，诉辩双方显然对生意抱有截然不同的构想，李望玉曾视沈希为师父和干爹，但昔日的亲密关系因生意分歧恶化至此，令人惋惜。
+
+判词显示，沈希早年创立以广式炖汤闻名的“老火汤”，他将品牌出售后，研习中医并创立主打药材炖汤的“补·沈希”（Bu by Shen Xi）。截至2022年底，他与家人已在本地开设多个档口。
+
+由于沈希年事渐高，起诉人在2022年11月左右提议由答辩人接手八个档口。当时，虽然有其他业者愿意以80万元接手，但沈希念及双方交情，最终以64万元转让给答辩人。他此前曾协助答辩人创办小蛮牛，也曾把双方合办的两个档口卖给李望玉。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef5ce2f51397071c16470b0ad489d0dc4d41f2c7d3cffa572fd0353a0b69a038?w=800&ssl=1&quality=75"></div><p align="center"><em>霸王茶姬新加坡前主要特许经营商 陷次级许可协议纠纷</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a12c93e18ea04a7560b1461997f541c1d500a26410b89ff5e016622bf7262ec1?w=800&ssl=1&quality=75"></div><p align="center"><em>为省执照费私酿韩国米酒 两餐饮业者逃税共罚逾19万元</em></p>
+
+2022年12月28日，双方成立新公司Bu Shen Xi (S)私人有限公司接手经营，并在2023年1月1日签署转让协议。根据协议，答辩人出资6万元，夫妻俩各持股三成；起诉人一方出资4万元，其余四成股份由沈希的另一名女儿沈惠芬持有。
+
+然而，答辩人接手生意后，公司陷入财务困境，并于2024年清盘。
+
+由于答辩人尚未支付10万元尾款，沈希父女入禀高庭追讨。沈慧婷也指，李望玉在2023年2月向她借了4万元，用于支付鱼鳔货款和水电费，欲讨回这笔借款。
+
+答辩人则提出反诉，指起诉人违反共同出资设立和经营中央厨房的协议，索赔约39万7754元的损失。两人也指起诉人就中央厨房安排、另有买家愿出80万元及档口盈利情况作出虚假陈述，误导他们签约，为此索赔28万4000元。
+
+法官指出，答辩人的律师在2023年10月9日发出的两封信中，明确承认尚欠10万元，但主张以反诉赔偿抵消。由于反诉不成立，法官裁定两人必须支付这笔款项。
+
+至于4万元借款，沈慧婷原本称，李望玉以支付货款和水电费为由借钱。不过，她却在审讯中改口说，在同年1月就已支付部分费用。
+
+法官在庭审中驳回沈慧婷修改起诉书的申请，并指出先前的付款不能作为日后借款的依据。两人的聊天记录等证据显示，双方此前已有共识，起诉人一方需支付4万元取得公司四成股权。因此，法官裁定这笔钱并非贷款，而是投入公司的营运资金。
+
+针对中央厨房的反诉，法官指出，书面协议并未提及设立中央厨房的安排，双方讨论仅停留在构想阶段。沈希也表明自己一贯反对这一做法，认为他成功的秘诀在于“现煮现卖”。辩方虽然出示员工会议的演示文稿和沈希的手写笔记作为证据，但演示文稿由答辩人所制，手写笔记仅模糊提及“盆菜生意”等，不足以证明双方已达成协议。
+
+法官也指出，答辩人未能证明当时不存在有意以80万元接手的潜在买家。沈希供证时也说，在他决定把档口出售给答辩人时，另一方明显感到失望。
+
+至于有关档口盈利的说法，答辩人无法证明起诉人当时出示的损益汇总表中的数字失实，且当时盈利并不等同于承诺转让后仍会持续盈利。
+
+因此，法官驳回答辩人的所有反诉。（部分人名译音）
+
+標籤：法庭新闻、餐饮业
+
+
+---
+### 怡丰城会员应用平安夜起下线 积分与停车优惠暂停
+
+*2026-12-29 18:03｜何家炜*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ffb6619544fdaee043709531fc5b8093b0fcefa7d44207ee1d564a6105c5f9ba?w=800&ssl=1&quality=75"></div><p align="center"><em>商场内摆放起粉红色告示牌，列明所有VivoRewards应用服务目前均无法使用，包括累积VR积分（VRPoints）、使用Parking$抵扣停车费，以及贵宾停车（VIP Parking）礼遇。 （曾坤顺摄）</em></p>
+
+佳节期间到怡丰城购物，会员暂时无法通过应用累积积分，相关停车优惠也用不上。怡丰城会员应用VivoRewards自12月24日起暂停服务，进行独立安全评估。管理方称，至今未发现会员个人资料遭未经授权存取或外泄的证据。
+
+《联合早报》近日接获读者反馈，指怡丰城VivoRewards应用内的通知以醒目字样显示服务“暂时无法使用”，并说明商场为保障会员，采取预防措施将应用下线，以进行安全检查。
+
+根据摄影记者在商场拍摄的照片，商场内摆放起粉红色告示牌，列明所有VivoRewards应用服务目前均无法使用，包括累积VR积分（VRPoints）、使用Parking$抵扣停车费，以及贵宾停车（VIP Parking）礼遇。
+
+应用内及商场告示均提醒购物者保留符合条件的购物收据，以便服务恢复后核实及记入积分。应用通知也对造成的不便致歉，并呼吁会员通过怡丰城网站留意最新消息。
+
+MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网络安全威胁加剧，怡丰城自12月24日起暂时停止VivoRewards服务，作为开展独立安全评估期间的预防措施。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/18b0cf9032af198e36e12d6ef164ad97c3da8340fafeaf8cfdbcd02101b0705c?w=800&ssl=1&quality=75"></div><p align="center"><em>加强系统安全 新翔旗下学校订餐平台明年首学期暂停服务</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ae75def42f02336d4ccd885f24a63d4522a74516f4c49662712dbcd4019dee4?w=800&ssl=1&quality=75"></div><p align="center"><em>Instarem证实月初中断涉网安事故 明年1月底停办个人业务</em></p>
+
+发言人强调：“截至目前，我们没有发现任何会员个人资料遭未经授权存取或外泄的证据。会员现有的VR积分和奖励仍然安全。”
+
+发言人说，会员在这段期间仍可照常购物，但应保留符合条件的购物原始收据。服务恢复后，相关消费将经过核实，并记入符合条件的VR积分。收据提交方式及会员奖励延期的具体安排，将另行公布。
+
+至于VivoRewards何时恢复服务，发言人说，相关消息及后续进展将通过怡丰城官方渠道发布。
+
+发言人也说，管理方理解服务暂停适逢佳节期间，对购物者造成不便，并为此致歉，感谢会员耐心等候与谅解。
+
+標籤：民生民声、怡丰城、手机应用、故障
+
+
+---
 ### 云吞面老摊主摸女童头遭推倒致骨折 40岁男子周三被控蓄意伤人
 
 *2026-12-29 17:31｜何家炜*
@@ -68,7 +230,7 @@
 
 *2026-12-29 17:04｜何家炜*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/73f5c5f45ebf431c0a3f1b95330307148b6a11e0fbd8643a74669d9a6c974e65?w=800&ssl=1&quality=75"></div><p align="center"><em>去年得知必须搬迁后，魏月华曾因租金高涨、人手难请等问题一度想结束营业，但最终因食客们的挽留决定坚持做下去。 （关俊威摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3881d060ecd65a29a10407bb7ab4a9ba69b114d8d9fc1471fbd19087ce88d986?w=800&ssl=1&quality=75"></div><p align="center"><em>去年得知必须搬迁后，魏月华曾因租金高涨、人手难请等问题一度想结束营业，但最终因食客们的挽留决定坚持做下去。 （关俊威摄）</em></p>
 
 “安娣，你不做了，我们怎么办？”欧南园亚华肉骨茶的老顾客一句句不舍的挽留，让经营肉骨茶数十年的魏月华打消退休念头，决定继续守住这锅陪伴几代人的熟悉滋味。
 
@@ -214,135 +376,27 @@
 
 
 ---
-### 阿叔不堪噪音困扰 自制“时间表”记下27次
+### 肺癌连续四年位居台湾十大癌症之首
 
-*2026-12-29 14:51｜曾薪机*
+*2026-12-29 18:18｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/da418d6133766deef18f30ee3475d9b06aebdc54683fe92a39cca7b61c5de95d?w=800&ssl=1&quality=75"></div><p align="center"><em>许先生和太太称因不堪噪音困扰，萌生搬家的想法。 （纪允贤摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c8c04a3098ed8a809bb1cda8f4dbf0458800e367de17395e1e2b0274e935c73?w=800&ssl=1&quality=75"></div><p align="center"><em>官方数据显示，肺癌连续四年位居台湾十大癌症之首。图为台北地标建筑台北101，摄于2026年11月。 （路透社）</em></p>
 
-六旬叔申诉，过去两年来，深夜常在住家单位听到楼上有人丢哑铃、拖拉椅子和捶打等噪音，严重影响睡眠，甚至自行列下事发“时间表”给当局求助。
+官方数据显示，肺癌连续四年位居台湾十大癌症之首。
 
-住在实龙岗一带的许先生（60岁）和太太苏女士（59岁）受访时说，他们住在该处约18年，楼上邻居数年前搬来，起初相安无事，但近两年来，入夜后常听到噪音。
+台湾卫福部官网公布，台湾卫福部国健署星期二（12月29日）发布的2024年癌症登记报告显示，新发生癌症人数为13万9113人，较2023年增加1062人，但全癌症标准化发生率为每10万人口327.4人，较2023年减少3.9人，下降1.2%，为近三年首度出现下降。
 
-许先生说，常听到有人丢哑铃、拖动椅子、甚至是捶打物品的声音，而且几乎从晚上开始一直持续到早上，严重影响夫妻睡眠。
+国健署统计，2024年十大癌症新发生人数依序为：肺癌、大肠癌、女性乳癌、摄护腺癌、肝癌、口腔癌（含口咽、下咽）、甲状腺癌、皮肤癌、胃癌及子宫体癌。与前一年相比，仅摄护腺癌与肝癌排名互换，其中摄护腺癌新增个案突破万人，超越肝癌，跃居第四名。肺癌连续四年位居十大癌症之首。
 
-“我们每晚提心吊胆，担心入睡后突然有噪音传来而被吓醒。”
+数据也显示，全癌症发生年龄中位数为65岁。进一步分析各主要癌症发生年龄中位数，肺癌、女性乳癌及肝癌较2023年延后1岁，其余与2023年相同。
 
-许先生说，曾数次上楼和邻居沟通，但仍无法解决问题。从去年开始，他与太太只要听到噪音，就会仔细记录，再发给One Service反馈。
+早于全癌症发生年龄中位数（65岁）发生的癌症，包括口腔癌60岁、女性乳癌58岁、子宫体癌57岁、甲状腺癌50岁。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/6479aaf051f079601db80f9340d07b8704ab2d8e627b88a1026f4e1bcb6f2d2e?w=800&ssl=1&quality=75"></div><p align="center"><em>芽笼居民：酒客深夜后巷喧闹扰眠</em></p>
+以性别区分，2024年男性新发生癌症人数为7万1719人，高于2023年7万1244人，癌症标准化发生率为每10万人口344.8人、较2023年降低6.0人，下降1.7%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/504d1aa59a7d53053e6409e24c2d2f1bb74d4e0e31511945313edfd5d71faad7?w=800&ssl=1&quality=75"></div><p align="center"><em>妇深夜高歌呐喊扰邻 居民诉崩溃</em></p>
+2024年女性新发生癌症人数为6万7394人，高于2023年6万6807人，癌症标准化发生率每10万人口317.2人、较2023年降低1.8人，下降0.5%。
 
-根据他提供的“时间表”，他们从去年9月开始，至少有27次记录，包括楼上多次发出噪音及晾衣服时水滴到楼下等，而记录精准到几点几分，以及噪音发出的形式等。
-
-许先生说，多次向当局求助但仍无法解决，于今年9月萌生卖屋的念头。其间，他们也看中一间转售组屋，并给了1000元订金，但自己的房子无人问津，结果搬家不成，还亏了订金。
-
-“每天被噪音困扰，我们工作也无精打采，希望当局可以采取行动，包括安装测量噪音的设备，一旦证实有问题，就可以采取行动。”
-
-邻居喊冤，称每晚9时许就休息，不曾制造噪音，也欢迎对方上门检查。
-
-楼上邻居莫先生（52岁）受访时说，楼下邻居每隔几个月就投诉，之前当局也派人上门检查，但没有发现问题。“噪音不是我们制造的。”
-
-他说，自己与太太平日都需要工作，每晚9时许就睡觉，不会三更半夜起来玩哑铃或拖动东西。“对方说噪音来自书房的位置，但房间并没有人住。”
-
-莫先生说，太太之前曾在书房做瑜伽，被投诉后，就改到客厅运动。“我们也欢迎当局派人，或是让邻居晚上过来检测。”
-
-完整报道，请翻阅2026年12月29日的《新明日报》。
-
-標籤：噪音、实龙岗、民生民声
-
-
----
-### 新达城戏院假天花板脱落 三人受伤送院
-
-*2026-12-29 14:41｜管雅凡*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/fc47cc02f628b87c3ebe7f5f412740da72abb74f67575e1cec10a402a701b4d2?w=800&ssl=1&quality=75"></div><p align="center"><em>周围座椅及地面散落着大量石灰碎片。 （取自网络）</em></p>
-
-新达城嘉华影院假天花板因漏水问题突然坠落，导致三人受伤送院，现场一片狼藉。
-
-这起事件发生在上星期六（12月26日）傍晚约7时45分，地点是新达城嘉华影院的一个影厅。
-
-根据网上流传的照片，事发影厅的假天花板破了一个洞，周围座椅及地面散落着大量石灰碎片。
-
-一名男子事后在社交媒体发文称，事发时自己正与家人在影厅内，坠落的假天花板差几寸就砸中他的脸部。
-
-“我脑海中不断回放事发经过，假天花板砸中了我的背部和脖子，所幸没有打到眼睛和头部。”
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/00aeef4e2299fee8d0c77ba0de21333d88a7ced3faf2e973cd72455491838963?w=800&ssl=1&quality=75"></div><p align="center"><em>珍珠大厦食阁天花板漏水 摊贩：生意未受影响</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e63933c9f5800995969a314f9a109176814ac0b35f1e65dcd9f88bbc56de4ad?w=800&ssl=1&quality=75"></div><p align="center"><em>约会途中遇女子昏迷 护士情侣戏院与死神赛跑抢命</em></p>
-
-新加坡民防部队受询时证实接获通报，并将其中两名伤者送往陈笃生医院，另一人则被送往竹脚妇幼医院。
-
-嘉华影院回复《新明日报》询问时指出，事故是因屋顶漏水，导致其中一个影厅的部分假天花板脱落。三名伤者在送院后均已出院，无需住院。
-
-“我们正与新达城管理层保持联系，跟进受影响顾客的后续安排。涉事影厅现已关闭，所有场次均取消，直至另行通知。”
-
-嘉华影院也正与新达城管理层及相关部门配合，对事件展开调查。影院强调，顾客的安全是首要考量，当务之急是关注受影响顾客的健康状况。
-
-《新明日报》已向新达城询问此事，至截稿前未有回复。
-
-標籤：新达城、电影、天花板、民生民声
-
-
----
-### 30年里三度结婚又离婚 男子还犯两次重婚罪
-
-*2026-12-29 14:21｜杨量而*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/335b445a940a0a27733b9e8adc8b32ac19624a5a6865545d62f6e0b45b8b158d?w=800&ssl=1&quality=75"></div><p align="center"><em>男子在近30年里结婚和离婚三次，其间两次重婚。 （iStock示意图）</em></p>
-
-男子在近30年里三度结婚和离婚，其间两次重婚，为免被揭发还到马来西亚注册结婚生子，最终为两名马国儿子申请狮城公民权时落网。
-
-根据《新明日报》报道，被告是一名现年52岁的男子，他共面对六项包括重婚、蓄意伤人和为孩子申请公民时提交虚假陈述的罪行，他承认其中三项，被判坐牢五个月又10周。
-
-由于被告育有未成年孩子，为保护他们，法官令媒体不得报道任何会泄露他们身份的资料，包括被告姓名。
-
-案情显示，被告于1996年1月27日与第一任妻子（现年50岁）在新加坡注册结婚，两人婚后育有两名儿子，2004年2月分居，2005年9月21日完成离婚手续。
-
-不过，在尚未办妥离婚手续期间，被告结识一名马国女子（现年48岁）并发展婚外情，2004年12月28日在马国新山注册结婚。当时他为免重婚罪行败露，特意选在马国与第二任妻子成婚，两人之后也在新山生下两名儿子。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/8590b277ce192a553c8667f74331bc4ac854696c084ce129772392df432009d9?w=800&ssl=1&quality=75"></div><p align="center"><em>狮城男争抚养权指前妻抑郁又虐孩 法官指证词不可信</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/313e1a588d686038d01a9a65ba77a8273f2fe5004aa16b251c02097d4fd1cebb?w=800&ssl=1&quality=75"></div><p align="center"><em>早前因虐儿判监 男子与妻离婚后为逾1472万元资产对簿公堂</em></p>
-
-第一任妻子对此毫不知情，一直以为被告是与她离婚多年后才再婚，直至今年2月接获调查人员联系，才知悉被告重婚。
-
-被告与第二任妻子结婚约20年后，于2025年3月18日离婚。然而，在这期间的九年内，被告其实早已在新加坡与第三任妻子完成结婚、生子与离婚。案情揭露，两人2012年注册、育有两名儿子，2021年离婚。
-
-2025年11月，被告为与第二任妻子所生的两名马国儿子申请入籍新加坡时，提交虚假申报，声称只结过一次婚，并称除申请入籍的两名儿子外，仅与第一任妻子育有两名儿子。
-
-实际上，被告结过三次婚，除共育有六名儿子外，还与一名女友育有一名女儿。
-
-完整报道，请翻阅2026年12月29日的《新明日报》。
-
-標籤：结婚、离婚、民生民声
-
-
----
-### 建屋局过去五年半 强制收回275组屋单位
-
-*2026-12-29 14:15｜管雅凡*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/743739cb1295f3c366116e630a95cbd48ffb482d90df509f623e6a68b01f6820?w=800&ssl=1&quality=65"></div><p align="center"><em>2021年至2026年上半年期间，建屋局强制收回275套组屋。 （示意图）</em></p>
-
-2021年至2026年上半年期间，建屋发展局强制收回275个组屋单位，其中158起涉及严重违反租约条款，其余117起则是因为屋主拖欠房贷。
-
-根据《新明日报》报道，建屋局受询时提供以上的数据并指出，这些被收回的单位翻新后，会通过“剩余组屋销售活动”（Sale of Balance Flats）重新卖给其他买家。
-
-建屋局指出，若屋主严重违规或拖欠房贷，当局有权以此为由收回组屋。“收回屋子是很严厉的做法，我们不会轻易这么做。我们会先仔细了解每起案件的情况，尽量找屋主沟通，让他们有机会整改，才会决定最终的处理方式。”
-
-常见的严重违规行为包括：屋主在最低居住年限（MOP）期间，未经授权出租整个单位、没有入住或购买私人房产，以及屋主在影响其购买或转让组屋资格的关键信息上作出虚假陈述或虚报（例如未能申报婚姻状况的变化）。
-
-面对这些违规屋主，当局可能会发警告信、罚款或强制收回组屋。
-
-“如果屋子因为违规被收回，屋主接下来五年内都不能购买津贴组屋，也不能向建屋局租用租赁组屋。另外，这五年里，他们也不能在任何组屋申请中被列为居住者。”
-
-完整报道，请翻阅2026年12月29日的《新明日报》。
-
-標籤：民生民声、建屋局、组屋
+標籤：台湾、癌症
 
 
 ---
@@ -608,27 +662,101 @@
 
 
 ---
-### 李强吁缅甸加大力度打击电诈 中缅加强地区及国际事务协调
+### 古巴暂停接收美国遣返移民
 
-*2026-12-29 15:27｜联合早报*
+*2026-12-29 18:24｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3670d20841edd4c6e317e96784f9e5baf7ec3f86116933ffdbaf5b9dd23d9588?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国务院总理李强（右）星期二（12月29日）在广西桂林与赴华出席澜沧江—湄公河合作第五次领导人会议的缅甸总统敏昂莱会面。 （中新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4f651c8fb34f8eb4a191006219a4d0adb808927ddb7c4badd84c4ccb56dc317?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日，在古巴哈瓦那美国大使馆前的“反帝国主义广场”，一名身着制服的警务人员在示威活动开始前执勤警戒。 （法新社）</em></p>
 
-中国国务院总理李强与缅甸总统敏昂莱会面时，呼吁缅方加大力度打击网赌电诈，并表示中方愿与缅方加强地区和国际事务协调，捍卫两国共同利益。
+古巴 宣布与美国断交的同时， 也暂停接收美国遣返古巴移民的航班 。美国国务院则证实，美方正与古巴当局沟通，商讨美国驻古巴外交人员的离境安排。
 
-新华社消息，李强星期二（12月29日）在广西桂林与赴华出席澜沧江—湄公河合作第五次领导人会议的缅甸总统敏昂莱会面时说，中缅是山水相连的友好邻邦，中方将发展对缅关系置于周边外交重要位置，愿同缅方进一步巩固政治互信、拓展务实合作，推动中缅命运共同体建设不断走深走实。
+据美国《迈阿密先驱报》报道，古巴外长罗德里格斯星期一（12月28日）在哈瓦那召开记者会， 宣布古巴政府决定与美国断绝外交关系 ，并将限令美国外交人员离境。
 
-李强指出，中方愿同缅方高质量共建“一带一路”，发挥中缅经济走廊联委会机制作用，推进重点项目建设，释放双边贸易潜力，并拓展能源、电动汽车等领域合作。
+他也宣布暂停接收从美国遣返古巴移民的航班。
 
-他也呼吁缅方为中国人员、机构和项目安全提供更有力保障，加大力度打击网赌电诈。李强也表示，中方愿继续支持缅甸推进地震灾后重建，提升防灾减灾能力。
+此举可能影响数千名在美国面临遣返的古巴公民，尤其是居住在佛罗里达州南部的古巴人。
 
-谈及国际局势，李强说，当前国际关系中不公正、不平等的现象依然突出，中方愿与缅方加强在地区和国际事务中的沟通协调，捍卫两国共同利益。
+美国负责全球公共事务的助理国务卿约翰逊随后在社媒平台X发文说，保障美方人员的安全是国务院的首要任务。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/38d1e681e76f557891b425f43f7c680f146fdcefbd6bfbda7dedbe2e20272466?w=800&ssl=1&quality=75"></div><p align="center"><em>澜湄六国通过九文件 联手打击电诈与治理污染</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf74e5bdf90bcc525ce42499da809178c05a5275cd8ffa35aa36632f29bc2fcf&q=75"></div><p align="center"><em>美军夜袭哈瓦那 五道问题看懂古巴危机走向</em></p>
 
-中国国务委员兼国务院秘书长吴政隆参加会见。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/459845fb2d4fcfadc5a27c4fead75a49cd1550e4f94ad260a442496b49283c16?w=800&ssl=1&quality=75"></div><p align="center"><em>美国航空暂停飞往古巴航班至2027年1月1日</em></p>
 
-標籤：李强、中缅关系、敏昂莱
+“我们与驻哈瓦那大使馆的人员保持密切联系，他们目前安然无恙。我们正与古巴当局沟通，确保我方人员在必要时能够有序离境。”
+
+美国福克斯新闻引述不具名美国官员报道，美国外交人员可能只有72至96小时关闭大使馆并撤离古巴。古巴政府尚未正式公布离境期限。
+
+另据路透社报道，美军空袭古巴前，五角大楼已为古巴可能发动报复性袭击，以及紧急撤离美国驻哈瓦那大使馆人员做好准备。
+
+美军也加强了位于古巴东南部的关塔那摩湾海军基地的防御，以应对古巴可能发动的反击。不过，美军预想中的报复性袭击并未发生。
+
+美国和古巴1961年断交 ，直至2015年美国前总统奥巴马执政期间才恢复外交关系，结束长达54年的外交僵局。
+
+標籤：美国、古巴、移民
+
+
+---
+### 美国官员：情报未显示古巴有能力以无人机袭美
+
+*2026-12-29 18:21｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc5a5ce5df0187b611255c9f91a8a303cbc1970ab7291f2473fb12e981a7c7ba?w=800&ssl=1&quality=75"></div><p align="center"><em>这组由Planet Labs PBC公司于12月28日提供的卫星影像展示了军工综合体“哈瓦那造船厂”遭美军袭击后的对比。 （法新社）</em></p>
+
+美国 总统 特朗普 以 古巴 的 无人机和导弹计划对美国构成直接威胁 为由，下令空袭古巴。不过，两名美国官员透露，美方掌握的情报并未显示古巴有能力使用无人机袭击美国。
+
+路透社星期二（12月29日）引述两名熟悉相关情报的美国官员报道，美国情报部门过去几个月一直密切关注古巴军方的无人机计划，以及古巴从海外采购零部件的情况。
+
+不过，两名官员说，美方掌握的情报并未显示古巴具备以无人机袭击美国的能力，反而显示古巴的无人机技术已经过时。
+
+特朗普星期一（12月28日）在佛罗里达州海湖庄园召开记者会，称古巴的武器计划对美国构成“新的致命威胁”，美军空袭哈瓦那的军事设施，旨在摧毁古巴的无人机和其他武器。
+
+不过，特朗普承认，美国并没有掌握显示古巴即将发动袭击的情报。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bf74e5bdf90bcc525ce42499da809178c05a5275cd8ffa35aa36632f29bc2fcf?w=800&ssl=1&quality=75"></div><p align="center"><em>美军夜袭哈瓦那 五道问题看懂古巴危机走向</em></p>
+
+美国哈佛大学古巴研究项目主任德拉富恩特说：“古巴对美国构成军事威胁的说法，很难令人信服。”
+
+“任何对古巴有所了解的人都知道，古巴正经历一场极其深重、涉及多个层面的危机。古巴经济已濒临崩溃。”
+
+不过，美国常驻联合国代表沃尔茨为美军的行动辩护，称美国有必要发动空袭，以“保卫国土、消除威胁”。
+
+他接受福克斯新闻访问时也暗示，美国可能再次对古巴发动袭击。
+
+“正如总统今天所说，所有选项都在考虑之中。但他决心以某种方式，在任内见证一个自由的古巴。”
+
+標籤：古巴、美国、空袭
+
+
+---
+### 【东谈西论】美国“史上最严”晶片管制法案威力有多大？
+
+*2026-12-29 18:12｜联合早报*
+
+美国参众两院赶在2026年底前，通过了一项号称 “史上最严”的晶片出口管制法案 。
+
+这份《2026年出口管制现代化法案》将此前五项法案合并，全面收紧先进晶片的出口管制。措施包括：将部分出口管制决策权交由国会行使，要求企业为每颗晶片设置追踪机制，以及要求盟友与美国的管制标准保持一致。
+
+中国商务部发言人随即回应，指责美方泛化国家安全概念， 严重破坏国际经贸秩序 ；违背市场规律，严重冲击全球产业链和供应链的稳定；滥施单边霸权，严重阻碍科技普惠发展与良性竞争。中方警告，如美方一意孤行，中方必将坚决采取措施予以反制。
+
+中国会打出什么牌？中美竞争加剧，又将如何影响全球科技走势？
+
+这期的早报播客《 东谈西论 》，听主持人 韩咏红 与新加坡优势研究咨询公司创始人兼CEO张帆为你深度解析。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/27c2576ca5c5b4eb83d04c6897fc5fcff6eba2ad916e2011e50c567354c8fa9b?w=800&ssl=1&quality=75"></div><p align="center"><em>美加码对华AI晶片管制 学者：第三方恐陷两难</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f42f304603e8fe0c28e7b4eb3514272a9ec78d51c4f6b1852a27a3741ee7ef3&q=75"></div><p align="center"><em>特朗普改口拒签晶片管制法案 警告恐掀第三次世界大战</em></p>
+
+主持人韩咏红： 你认为中国会采取怎样的反制措施？ 新加坡优势研究咨询公司创始人兼CEO张帆： 最终的话，可能要在差不多五、六个月之后，才会真正知道整个法案的执行力度。这意味着，中国如果要考虑如何反制，不会马上就采取全面反制。所以，中方的表述是，美方一意孤行，但没有明确说，法案一旦惩罚中国，就要坚决采取反制，对吧？他所说的“一意孤行”，是一个比较略带模糊的讲法……目前我们看到一些媒体报道的话，它里面有提到说，肯定是稀土，那一定是最大的一个反制的一个方向。
+
+10:25 特朗普不签也不否决，打什么算盘？
+
+14:53 中国有什么牌？稀土、农产品与荷日企业
+
+21:30 展望2027：AI全产业链之争
+
+纵观天下，监测中国心跳， 国际时事播客《东谈西论》 ，探讨国际热点话题，分析国际时政动态。每周二更新。
+
+標籤：东谈西论、早报播客、Podcast、晶片、芯片、中美关系、科技
 
 
 ---
@@ -698,9 +826,9 @@
 
 印度则说，孟加拉提出的引渡请求仍在接受法律审查，并强调哈西娜自愿回国与引渡程序是两回事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F519e6b5d12555ff3b5371271b74371b86b92f932e69997fb8aa85460ecbb7029&q=75"></div><p align="center"><em>孟加拉前总理哈西娜试图经印度边境回国受阻</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/519e6b5d12555ff3b5371271b74371b86b92f932e69997fb8aa85460ecbb7029?w=800&ssl=1&quality=75"></div><p align="center"><em>孟加拉前总理哈西娜试图经印度边境回国受阻</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d88347a822dde54faf5ea713d2b649bddf9b51905f2b7d11bfd13d8ec583ec4&q=75"></div><p align="center"><em>孟加拉流亡前总理动身前往印孟边境 数百支持者集结</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d88347a822dde54faf5ea713d2b649bddf9b51905f2b7d11bfd13d8ec583ec4?w=800&ssl=1&quality=75"></div><p align="center"><em>孟加拉流亡前总理动身前往印孟边境 数百支持者集结</em></p>
 
 孟加拉外交部说：“若继续拖延依法引渡哈西娜，恐将动摇人们对现有双边机制和承诺能否发挥实际作用的信心。”孟方敦促印度尽快采取行动。
 
@@ -762,7 +890,7 @@
 
 *2026-12-29 15:03｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F157e52606e3fedee6494dabf8d49816a4b7982292e84e25670eab6a8ceac89e9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国联邦调查局指朝鲜2026年10月从加密货币交易所币安窃取价值超过60亿美元（约78亿新元）的加密资产。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/157e52606e3fedee6494dabf8d49816a4b7982292e84e25670eab6a8ceac89e9?w=800&ssl=1&quality=75"></div><p align="center"><em>美国联邦调查局指朝鲜2026年10月从加密货币交易所币安窃取价值超过60亿美元（约78亿新元）的加密资产。 （路透社档案照片）</em></p>
 
 韩国国家情报院估计， 朝鲜 2026年从海外企业窃取总值9.3万亿韩元（约91亿新元）的虚拟资产，金额创历来新高。
 
@@ -774,9 +902,9 @@
 
 2026年，黑客的攻击目标包括韩国政府机构和关键设施，以及制造业和国防领域的民营企业。他们利用软件或安全设备的漏洞发动攻击，或通过供应商防护较弱的网络入侵目标系统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a410602e5f536d83e0d1e913eab9634b6adeb42f12ee21104255dfc4361c2fd&q=75"></div><p align="center"><em>美媒揭朝鲜黑客借助AI行窃 逾1400人受害</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a410602e5f536d83e0d1e913eab9634b6adeb42f12ee21104255dfc4361c2fd?w=800&ssl=1&quality=75"></div><p align="center"><em>美媒揭朝鲜黑客借助AI行窃 逾1400人受害</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ebecddbefbb6fed5fb83e19d95d2206fb36d5d8ac08ac39c09959d78686b993&q=75"></div><p align="center"><em>2026年加密货币失窃额达100亿美元 创历年最高纪录</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ebecddbefbb6fed5fb83e19d95d2206fb36d5d8ac08ac39c09959d78686b993?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年加密货币失窃额达100亿美元 创历年最高纪录</em></p>
 
 国情院说，黑客更多地利用恶意代码或未经授权的访问方式发动攻击，对电邮攻击的依赖则有所减少。
 
@@ -792,7 +920,7 @@
 
 *2026-12-29 14:34｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa0dea744243d5d8bf640e4817b08e5f9f696a184f41869672ef5e3f4cb358d8b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>霍尔木兹海峡水域 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a0dea744243d5d8bf640e4817b08e5f9f696a184f41869672ef5e3f4cb358d8b?w=800&ssl=1&quality=75"></div><p align="center"><em>霍尔木兹海峡水域 （路透社）</em></p>
 
 韩国国会批准延长海军清海部队的派驻期限至2027年底，并将行动范围扩大至更靠近霍尔木兹海峡的阿曼以南海域。
 
@@ -804,11 +932,11 @@
 
 韩国政府在动议中指出，伊朗封锁霍尔木兹海峡，导致联军从索马里附近海域的反海盗行动中抽调兵力，造成海盗活动激增，因此有必要加强监视和应对水雷的能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa93976093695ce7f804eaa1d99189486f642a92918dcc7bc782f566ae4cc5e9&q=75"></div><p align="center"><em>伊朗警告韩国扩大海军行动恐加剧中东紧张</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa93976093695ce7f804eaa1d99189486f642a92918dcc7bc782f566ae4cc5e9?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗警告韩国扩大海军行动恐加剧中东紧张</em></p>
 
 海运受阻迫使卡塔尔转型中间商 向美国采购天然气转售
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F209086dabedad180cad506849a4c0b5f5838aefb2766ac800546af4ed7441681&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/209086dabedad180cad506849a4c0b5f5838aefb2766ac800546af4ed7441681?w=800&ssl=1&quality=75"></div>
 
 清海部队自2009年起驻扎在亚丁湾，接下来将增配一架海上巡逻机和无人反水雷装备，兵力上限为395人。
 
@@ -824,7 +952,7 @@
 
 *2026-12-29 14:29｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9194e61df5df6ebcf99b5cbbc799d08875b7970aca682a3b03be540621e4b5a5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>BBC报道，数码地面电视服务系统存在两个类似“千年虫”的软件缺陷，导致非通过互联网收看电视节目的电视机在2038年停止运作。受影响者料多数是低收入和年长者。 （欧新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9194e61df5df6ebcf99b5cbbc799d08875b7970aca682a3b03be540621e4b5a5?w=800&ssl=1&quality=75"></div><p align="center"><em>BBC报道，数码地面电视服务系统存在两个类似“千年虫”的软件缺陷，导致非通过互联网收看电视节目的电视机在2038年停止运作。受影响者料多数是低收入和年长者。 （欧新社）</em></p>
 
 由于两个类似“千年虫”（Y2K bugs）的软件缺陷，英国数以百万计的电视机可能在2038年无法正常运作。
 
@@ -838,7 +966,7 @@ DTT信号通过天线和机顶盒传送至家庭，而BBC iPlayer、Netflix和Fr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5b954189119795a5eac665c2fa80b22f363b65ab539ad356017b077ac844d6d4&q=75"></div><p align="center"><em>DeepSeek研究员：AI明年底将强大到难以想象</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F439d8e472e5706da019c96a900058c3061b5b4f6a3e56b34af42af3ce86096e0&q=75"></div><p align="center"><em>当电脑把2000年认作1900年 千年虫惊魂一夜</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/439d8e472e5706da019c96a900058c3061b5b4f6a3e56b34af42af3ce86096e0?w=800&ssl=1&quality=75"></div><p align="center"><em>当电脑把2000年认作1900年 千年虫惊魂一夜</em></p>
 
 近期发布、关于BBC未来的白皮书曾间接提及这一问题。随着宽带和卫星覆盖不断改善，DTT信号预计将在下个十年的某个时点关闭。观众将分阶段迁移至互联网电视（即IPTV），如同2007年首次从模拟电视（analog TV）大规模转向数码电视。
 
@@ -864,103 +992,119 @@ BBC认为，既然部分DTT电视机反正都得更换，那么在2034年关闭D
 
 
 ---
-### 疑涉军事机密 美空袭古巴前预测平台现大量新户押注
+### 2027首私宅项目Chencharu Central Residences料1月16日开放预览
 
-*2026-12-29 13:48｜联合早报*
+*2026-12-29 18:25｜罗美琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa596cb15858059c5ae5b0eab053d5ead9861ca21543274bb21ed80ff5487fd9a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>Polymarket称，公司一直致力于侦测和遏制内幕交易，并向执法和监管机构举报可疑账户。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0d990be30a14b3f9a2049077dfe83f4a74752fff5fb66094cd62a33e33b29830?w=800&ssl=1&quality=75"></div><p align="center"><em>875个单位的Chencharu Central Residences将是卡迪一带首个综合项目。 （毅雅地产提供构想图）</em></p>
 
-数据分析公司BETINT的一份报告显示，美军空袭古巴前，预测市场平台Polymarket的61个新注册账户押注美国将袭击古巴，引发有人利用军事机密下注的疑虑。
+位于卡迪的新私宅项目Chencharu Central Residences预计于1月16日开放预览，率先为2027年非有地新私宅市场掀开推盘序幕。
 
-路透社报道，BETINT指出，美军星期一（12月28日）凌晨空袭古巴前，这61个账户在Polymarket的离岸平台合计下注约1万7000美元（约2万2100新元）。截至星期一清晨，这些账户预计可获约14万3000美元的赔付。
+根据项目发展商提供给《联合早报》的信息，875个单位的Chencharu Central Residences是卡迪（Khatib）一带首个综合项目，提供二卧房至五卧房房型供买家选择。
 
-其中许多账户在注册后一小时内就下了第一笔，也是唯一一笔赌注。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd0fbcf0411225641cc7c5c01a1590d6d5cd99308ebc53141e200e4779246202?w=800&ssl=1&quality=75"></div><p align="center"><em>卡迪区首个综合项目除了有住宅，还有超过100个零售空间、40个摊位的小贩中心和冷气巴士转换站。（毅雅地产提供构想图）</em></p>
 
-其中一个账户在美军发动袭击前不到两小时注册，并在美国总统特朗普宣布空袭消息前仅70分钟，下注1127美元。
+项目下方建有约119个零售单位的购物商场，另有一个设有40个摊位的小贩中心和巴士转换站；步行约五分钟即可抵达卡迪地铁站。
 
-BETINT说，许多用户未等Polymarket结算就已套现。
+这个由金务大置地（Gamuda Land）、毅雅地产（Evia Real Estate）、Master Contract Services，以及和利集团（Ho Lee Group）共同发展的项目，计划1月16日开始预览，1月30日开售。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf74e5bdf90bcc525ce42499da809178c05a5275cd8ffa35aa36632f29bc2fcf&q=75"></div><p align="center"><em>美军夜袭哈瓦那 五道问题看懂古巴危机走向</em></p>
+发展商尚未正式公布售价，但市场预期项目尺价将在2400元左右。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06f77e0dde497107e3b99dd91ad492d67c41e8a4683f62a9581c975ffa4cb581&q=75"></div><p align="center"><em>美国打击哈瓦那港军事设施 古巴宣布与美断交</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b7d133d771d55790c37e6de52f6cbe165475e9fb891c628cc2f87d6895e5874?w=800&ssl=1&quality=75"></div><p align="center"><em>五旧制EC项目2027年料掀购买热潮 尺价可见1950元</em></p>
 
-BETINT在博客文章中说：“根据我们的初步判断，调查所分析的投注行为符合利用国家安全机密进行交易的特征，应对此展开彻底调查。”
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4758fd9e7020403347f3d1aedf421c2a32ee7a6fcacc211820385f262dde1264?w=800&ssl=1&quality=75"></div><p align="center"><em>今年乌节私宅转售两极分化：雅茂园三卖家赚逾700万元 凯林豪庭净亏304万元</em></p>
 
-如果这些可疑交易获得证实，这将是近期又一起预测市场用户疑似利用军事机密下注的案例。批评人士担心，预测市场行业可能危害国家安全。
+毅雅地产董事王维昇指出，公司希望打造一个生活配套齐全的社区，让居民在项目内就能满足日常通勤、购物和用餐需求。
 
-Polymarket回应路透社询问时，没有直接回应BETINT指出的具体交易，但强调公司遵守法律，旗下预测市场提供准确、及时的信息。
+“我们希望Chencharu Central能成为人们选择长期安家的地方。在这里扎根、建立友谊，并与社区共同成长。”
 
-一名发言人说：“我们致力于依法运营。我们不对地缘政治相关的预测市场交易收取费用，限制这类市场既无法阻止冲突，也无法消除冲突造成的经济波动。”
+根据 真查鲁 （Chencharu）的发展蓝图，建屋发展局将分阶段发展卡迪地铁站附近约70公顷的义顺地段。计划2040年建成约1万个住宅单位，其中至少80%是组屋。
 
-美国一个陪审团近日裁定，特种部队士兵范·戴克（Gannon Van Dyke）电汇欺诈罪成，但与内幕交易相关的控罪不成立。他此前在Polymarket押注美军会在2026年1月抓捕委内瑞拉时任总统马杜罗。
+届时，真查鲁将提供新住宅、设施和绿色空间，通过卡迪现有的交通网络便能到达。这个新的综合发展项目将坐落于一条规划中的社区大道沿线，而这条大道也将连接一座新公园和现有的社区公园。
 
-Polymarket此前说，公司致力于侦测和遏制内幕交易，并与执法和监管机构合作，包括向当局举报可疑账户。公司也称，已阻止美国用户访问此次涉事、不受监管的离岸平台。
+市区重建局的数据显示，2026年新盘数量比上一年大幅减少，前11个月仅推出约6848个单位，较2025年同期的1万1383个减少近40%。展望2027年，预计推出的新私宅单位将大幅回升至至少1万4000个，另有约2000个执行共管公寓单位也将开售。
 
-標籤：美国、古巴、美军、空袭
+除了Chencharu Central Residences，明年第一季预计开售的主要项目包括伦多中路的Lentor Signature、泉林路的One Chuan Grove、里峇峇利路的河景湾（The River Opus）、勿洛坡的Bedok Rise Residences和多实路的Dorset Gardens。
 
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/767039e61ef78349edf80c8fa546564d86a5eb4113c934df356a043e8d43a726?w=800&ssl=1&quality=75"></div><p align="center"><em>兀兰17通道丰木嘉园（Wynwood Grand）目前正在进行预览，2027年1月16日开售。（城市发展提供）</em></p>
 
----
-### 韩国上调所得税门槛缓解生活费高涨民怨
+此外，第一季预计推出的旧制执行共管公寓项目中，除了已宣布于1月16日开售的兀兰17通道丰木嘉园（Wynwood Grand），信佳弄的Solano Grand也预计于1月8日开放预览，三巴旺的Fablewoode Residences则预计在第一季推出。
 
-*2026-12-29 13:44｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe192c58e77589805fa6d83a0b701b2737eb3a9456978881780181c48ea9aab5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-韩国通胀居高不下，首尔政府宣布，计划每两年根据通胀情况调整一次税级区间，将所得税与物价挂钩，以回应民间对实际收入停滞，税负却被加重的抱怨。 （法新社）
-
-韩国总统府星期二（12月29日）宣布，计划调高个人所得税的最低门槛，同时提高餐费补贴的免税额度，以协助民众缓解生活费压力。
-
-根据税务改革方案，最低的6%税率区间的应缴税收入上限将从1400万韩元提高至1500万韩元（约1万4677新元），15%税率区间的上限将从5000万韩元提高至5300万韩元。
-
-首尔政府还宣布，计划每两年根据通胀情况调整一次税级区间，这实际上等于将所得税与物价挂钩，以回应民众关于实际收入停滞、税负却被暗中加重的抱怨。
-
-此外，对于工作场所不提供餐食的劳动者，他们的餐费补贴的每月免税额度将从20万韩元提高至25万韩元，以反映外食价格上涨。
-
-总统府表示，自2023年上次调整所得税门槛以来，消费者物价平均上涨了7.3%。韩国官方的年度所得税收入预算，预计将从2023年的59.1万亿韩元增至2027年的102.4万亿韩元。
-
-生活费上涨推动消费转变 韩国二手时尚走向主流
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1f3220561c6fb220f57a1803fb1f9c6d20f3e85cf4e8fc3686c69227700aa34&q=75"></div>
-
-韩国高龄就业人数首破1000万 近七成希望工作至74岁
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84b5dbd1cf9cda0b85db108604289dc89aeb839ab434257557a60492ca33aa1c&q=75"></div>
-
-拟议的税改须经国会批准，并将从2027年起生效。
-
-標籤：通货膨胀、所得税
+標籤：房地产、房产、非有地住宅、私宅、真查鲁、执行共管公寓
 
 
 ---
-### 消息：俄乌预计本周再交换逾千名战俘
+### 评股论经：积极把握数据中心商机 星展对胜科工业维持买入评级
 
-*2026-12-29 13:41｜联合早报*
+*2026-12-29 18:24｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc14c3d183843067469c09c4ce52b224b7c98224e02c33e7c6389300677bcb05%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b06a815ef1a8c9fb25c9e12d5a750230600b1613c4ac4f62d716af7c98dc7ed?w=800&ssl=1&quality=75"></div>
 
-俄乌在圣诞节短暂的停火后恢复交火。在乌克兰首都基辅，一名消防员为被俄方击中燃烧的车辆灭火。 （法新社）
+胜科工业（Sembcorp Industries）
 
-俄方消息指，俄罗斯与乌克兰将于本周三和周四各交换700名战俘。
+胜科工业 独资子公司胜科发展（Sembcorp Development）持股49%的合资公司Starmason，正在越南胡志明市开发一座超大规模 数据中心 园区。项目已获投资批准，园区发展蓝图已敲定，首阶段预计在2029年上半年投入运营。
 
-法新社星期二（12月29日）报道，俄罗斯议员萨拉利耶夫（Shamsail Saraliev）前一天在Telegram上写道：“俄方谈判代表已就战俘名单达成一致，并同意按‘700换700’的方式进行交换。交换定于12月30日至31日进行。”
+此外，胜科工业已同意以最高4亿4100万元现金，收购B.Grimm Power控股、B.Grimm LNG各33%股权。资金来自内部资金和外部借贷。
 
-本月早前，在美国斡旋的战俘交换安排下，双方已交换了数百名战俘。根据安排，交战双方最终将共释放数千名战俘，而最新一次交换正值两国在圣诞节和新年期间达成一系列停火之际。
+胜科工业可通过上述收购，扩大天然气发电业务组合，相关组合涵盖六个工业园区内的天然气发电厂，其中69%的电力会供应给泰国电力局，其余31%则向工业客户提供。这项收购交易预计在明年上半年完成，随后会立即对盈利带来贡献。
 
-美国特使、特朗普总统女婿库什纳此前曾表示，华盛顿希望在“假期前”促成3400名战俘获释，这将成为持续近五年的俄乌战争中规模最大的一次战俘交换。
+现阶段，胜科工业主要通过出售土地和供应电力，来把握数据中心商机。公司预计在明年至2028年启动土地销售，电力供应协议则会在数据中心建成后才陆续落实，建设时间约为三年。
 
-自2022年俄罗斯出兵乌克兰以来，交换战俘及阵亡士兵遗体一直是双方为数不多的合作领域之一。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2eb89ebcf70a56c81f419cccd58dc0ac3612586bfe543863e9c82ceb5b4807c0?w=800&ssl=1&quality=75"></div><p align="center"><em>评股论经：FSM Global首次覆盖伟合控股 给予“买入”评级</em></p>
 
-普京承认俄导弹侵犯芬兰领空 称技术故障所致
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f5cc79917544e64026dc315b490328c801fa0b8f2407a5ab4b53f05bd198abb&q=75"></div><p align="center"><em>评股论经：星展对富旺朝维持买入评级 但下调目标价近27%</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bb76445113efb0898f23264a5a7dd5d769a5da6a793e3750111e90585b2b61d6?w=800&ssl=1&quality=75"></div>
+另一方面，胜科工业正逐步提高股息派发率，长期目标为70%。
 
-斯洛伐克总理会晤普京 吁俄乌增加停火次数
+维持“买入”评级，目标价7.30元。（星展集团研究）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec991216f73602d1ba06ea38ea729b54769dfb3b2a6ea3d712b7939d7c50fb3e&q=75"></div>
+更多新加坡股市信息，请 点击这里 前往。
 
-面对外交僵局和战事持续，华盛顿选择将重点放在战俘交换，以及计划在年末假期实施的三次短暂停火上。
+標籤：评股论经、胜科工业、数据中心
 
-標籤：俄乌战争
+
+---
+### 所有成份股均受追捧 海指星期二涨1.28%至4889.53点
+
+*2026-12-29 18:04｜萧维旸*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cb8cfe29c3736746413abcef1d8fa950ff96f2a197a7a756d9518a10a5572a9c?w=800&ssl=1&quality=75"></div><p align="center"><em>在星期二（12月29日），所有海峡时报指数成份股均交出不俗成绩，其中海庭（Seatrium）领先全场，上涨2.14%至1.43元；丰益国际（Wilmar International）排名第二，涨2.11%至2.91元。 （档案照片）</em></p>
+
+美国与古巴的紧张局势 未进一步升温，缓解市场担忧，加上所有新加坡 海峡时报指数 成份股均受到追捧，推动海指星期二（12月29日）上扬1.28%或61.72点，报4889.53点。
+
+星期二本地股市交易量9亿1063万股，交易额9亿2933万元；有377只股上扬，162只股下跌。
+
+所有海指成份股均交出不俗成绩，其中 海庭 （Seatrium）领先全场，上涨2.14%至1.43元； 丰益国际 （Wilmar International）排名第二，涨2.11%至2.91元。
+
+FSM Global研究及投资组合管理部研究分析师陈秋伊，接受《联合早报》访问时指出，美国对古巴发动袭击后，并未如市场担忧般引发更大规模的冲突，让市场松了一口气。此外，三大本地 银行股 经历一波抛售后已趋于稳定，为海指带来支撑。
+
+三大本地银行股星期二的涨幅介于1.20%至1.40%之间。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4259672a4da7a9b19789192f3ff9a4cad739ec80b88224761bbf34fce9cafbe7?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡股市星期二开盘涨0.23% 三大银行股齐涨</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a&q=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
+
+展望本星期剩余交易日，陈秋伊估计交易活动会较为平静，而偏低的交易量可能会扩大股价波动幅度。
+
+她提醒投资者关注一些国外政治经济事件，包括 美国联邦储备局 动态。据芝加哥商品交易所（CME）的FedWatch工具，美联储在1月27日 加息 25个基点的概率为82.7%。
+
+陈秋伊说，目前市场普遍预计，明年至少升息两次。
+
+此外，陈秋伊提及，有关 美国对中国收紧晶片出口管制的法案 ，会在星期五（1月1日）生效。若中国对此采取报复措施，可能会影响市场情绪。
+
+问及新加坡股市会否受美国与古巴冲突的影响，陈秋伊认为，冲击程度相当有限，因我国经济与古巴关联甚少。“主要风险为 油价 可能走高，但至今仍处于可控范围。美国发动袭击后，油价一度上涨1美元，但随后回吐了涨幅。”
+
+截至星期二下午5时，布伦特原油报每桶88.32美元，微涨0.11%；近五天内则已下滑0.09%。
+
+谈到投资策略，陈秋伊认为有三大板块值得关注。首先是工业股，相关公司的盈利较不容易受到利率上升影响；其次是银行股。她指出，经过一轮抛售后，银行股估值已更具吸引力，其中最看好星展集团控股。
+
+第三则是半导体股，陈秋伊认为 人工智能 （AI）需求坚挺可为估值和业绩带来支撑，首选 永科控股 （AEM Holdings）与 UMS控股 （UMS Integration）
+
+另一方面，陈秋伊对 房地产投资信托 （REITs）持较谨慎态度，认为利率居高不下可能推高信托的借贷成本，进而影响派息能力。不过，她也点名 凯德综合商业信托 （CapitaLand Integrated Commercial Trust）和 吉宝数据中心房地产投资信托 （Keppel DC REIT），认为两者负债比率较低，较有能力抵御利率上升带来的压力。
+
+更多新加坡股市信息，请 点击这里 前往。
+
+標籤：股市、海峡时报指数、亚太股市
 
 
 ---
@@ -1142,7 +1286,7 @@ ERA产业总裁朱泳强受访时指出，由于剩余地契很短，屋主不�
 
 *2026-12-29 15:37｜黄丽芳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F953b2d3de011ab16b798f89fc2c63f86dc79b58ba5a9086c37409b5a95be0dcf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>随着美元走强及美联储重启加息，国际金价自年初高位显著回落，理财专家指出，投资者不应苦等美联储明确暂停加息才进场，而应分批建仓并把黄金定位为组合分散风险工具。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/953b2d3de011ab16b798f89fc2c63f86dc79b58ba5a9086c37409b5a95be0dcf?w=800&ssl=1&quality=75"></div><p align="center"><em>随着美元走强及美联储重启加息，国际金价自年初高位显著回落，理财专家指出，投资者不应苦等美联储明确暂停加息才进场，而应分批建仓并把黄金定位为组合分散风险工具。 （档案照片）</em></p>
 
 随着美元走强及美国联邦储备局重启加息， 黄金 失去避险光芒， 金价 自年初高位显著回落至4000美元（5200新元）以下水平，四年来首度录得年度跌幅。多名受访分析师预计金价明年回升，年底最高可达5000美元。
 
@@ -1154,9 +1298,9 @@ ERA产业总裁朱泳强受访时指出，由于剩余地契很短，屋主不�
 
 东方汇理财富管理亚洲首席策略师陈达德维持加码黄金立场，2027年目标价为每安士5000美元。华侨银行集团研究预测明年底金价为4500美元，大华银行则预计金价明年逐季回升，年底达到4800美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff759f8aa363ffd844cde056e0099ddcb5c9ea1dabab69f54cd07de23ba36a62f&q=75"></div><p align="center"><em>新加坡金条需求逐年增 大华：今年迄今销量已增两倍</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f759f8aa363ffd844cde056e0099ddcb5c9ea1dabab69f54cd07de23ba36a62f?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡金条需求逐年增 大华：今年迄今销量已增两倍</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0eeebe1036390ea0b2d693854978b176b29e3352effe39a0da3a19b78b22a83d&q=75"></div><p align="center"><em>美联储加息虽挫金价 分析师大多预计来临一周金价回弹</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0eeebe1036390ea0b2d693854978b176b29e3352effe39a0da3a19b78b22a83d?w=800&ssl=1&quality=75"></div><p align="center"><em>美联储加息虽挫金价 分析师大多预计来临一周金价回弹</em></p>
 
 辉立资本财富经理廖德华预计，金价明年底将回升至4300美元至4600美元。星展银行明年第二季金价目标为4500美元。FSM Global持中性立场，预计金价大致横盘。
 
@@ -1166,7 +1310,7 @@ FSM Global研究及投资组合管理部研究分析员陈秋伊指出，截至1
 
 她预计，各国央行的年购金量有望维持在过去10年平均约700公吨的水平之上。不过，央行购金只能缓冲金价跌势，并不能确保金价不跌，今年央行大举购金，金价仍下跌约16%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F096c893c395cb57621dadae2ec005e9e25a2399599c01e7f685564aef1e6f0f5&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/096c893c395cb57621dadae2ec005e9e25a2399599c01e7f685564aef1e6f0f5?w=800&ssl=1&quality=75"></div>
 
 陈达德认为，除了央行购金，市场对主权债务的担忧可能成为明年推动金价上涨的另一重要因素。
 
@@ -1278,95 +1422,31 @@ MSCI亚太指数上涨0.8%，亚太科技股指数涨逾1%，其中台湾和韩�
 
 
 ---
-### 又一起网安事故 线上财富管理平台智安投客户部分资料外泄
+### 马国新网络罪案法1月1日生效 涵盖深伪盗窃身份等罪行
 
-*2026-12-29 11:34｜萧梓卉*
+*2026-12-29 18:10｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd286a1fc6a4fa0a10a8aacac7e2769bbca853498b1346c8d0a44f9338bb954e4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>财富管理平台智安投客户部分资料外泄，起因是第三方供应商遭遇网安事故。智安投已撤销供应商对公司所有系统的其他访问权限。 （取自智安投脸书）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e7e0b95070ed0eb7c8b12f5334202ac36b1fbc6c14b68c29269f6ad2e679f3a?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚2026年网络罪案法令将于2027年1月1日起正式生效，旨在强化国家法律框架，以全面且有效地打击网络犯罪。 （路透社档案照片）</em></p>
 
-新加坡财富管理平台智安投（Endowus）的第三方供应商Nightfall发生 网络安全 事故，导致客户部分个人资料外泄。
+（吉隆坡讯） 马来西亚 网络罪案法令将于2027年1月1日正式生效，全面涵盖盗用身份、深度伪造及散播私密照等罪行。违者一旦罪成，最高可面对五年监禁、30万令吉（约9万新元）罚款，或两者兼施。
 
-智安投星期二（12月29日）发电邮给受影响的客户，告知协助平台侦测及保护内部系统敏感资料的供应商Nightfall遭遇网络安全事故。除了智安投，本区域使用Nightfall服务的其他数个客户也受影响。
+马国首相兼内政部长安华星期一（12月28日）说，《2026年网络罪案法令》旨在加强国家法律框架，以全面且有效地打击网络犯罪。
 
-调查发现，未经授权的第三方在上星期四（24日）利用Nightfall系统访问权限，从智安投的内部文件储存系统下载部分资料，包括客户的电邮地址、法定姓名、证券经纪账户号码、居留身份、曾通过哪些资金来源在平台投资，以及账户状态。
+安华指出，这项新法取代现有的《1997年电脑犯罪法令》，确保国家法律与时并进，能够应对快速发展的数码科技，并具备更强的适应性及科技中立性。
 
-事发当天，Nightfall发现系统遭入侵后，迅速停用下载智安投文件的访问密钥。智安投随后也撤销Nightfall对公司所有系统的其他访问权限。
+法令涵盖多项新兴及 常见网络犯罪 ，包括涉及国家数码身份（MyDigital ID）、深伪、网络诈骗、勒索软件、身份盗窃及散布私密影像等网络犯罪。
 
-目前确认外泄的文件，全都存在公司内部文件储存系统中。智安投指出，这些资料不足以让他人访问客户的账户、进行交易或提取资金。
+任何人在没有合法理由的情况下，通过电脑系统传送、散布、发布、出售、提供出售或以其他方式提供他人的私密影像，均属违法，一旦罪成可被判处最长五年监禁、最高30万令吉罚款，或两者兼施。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/629657bd905f9dc548c9cedeb0df75df09830dcad1d5fbc0e3de1db21d22f995?w=800&ssl=1&quality=75"></div><p align="center"><em>网络攻击规模扩大 金管局：我国支付系统依然稳健</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f13e44f9c2a0c814efd959887faf882bc2f9200b08d5a6f370b72f46c3c50a1c?w=800&ssl=1&quality=75"></div><p align="center"><em>马国上调网络安全威胁级别 多家银行限制海外登入</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feba5998f101e6afb51561687f57d514b1f4ff00096cc8722394108b4b3a62939&q=75"></div><p align="center"><em>MyRepublic网安事件也波及逾1.8万名宽带用户 四人身份证号码外泄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>应对网络威胁 马来亚银行与联昌银行调低海外转账限额</em></p>
 
-智安投也透露，这些资料与客户登录及管理投资的平台应用程序和网站相互独立。截至目前，没有发现任何人未经授权访问平台应用程序或网站，包括账户信息、投资组合或现金资产。
+法令也阐明，任何人若泄露、非法获取、储存、提供或传输他人或国家数码身份系统的资料，皆属刑事罪行。
 
-公司提醒客户，这些泄露的信息可能会被利用，诈骗者可能会冒充智安投、证券行大华继显（UOB Kay Hian）、银行或官方机构进行诈骗。
+这项法令已于12月1日获国家元首御准，并于12月11日刊登宪报。
 
-公司强调，客户账户仍受多层安全措施保护，每笔交易都必须通过发送至客户手机的一次性密码进行验证。
-
-此外，提款只能转入以本人法定姓名开设、此前曾用来注资的银行账户。至于退休辅助计划（Supplementary Retirement Scheme，简称SRS）资金，则只能退回本人的SRS账户。
-
-智安投已向 新加坡金融管理局 和 个人资料保护委员会 通报事故，并且正与Nightfall合作展开全面审查。
-
-调查仍在进行中，若有任何进一步消息，公司将直接与客户联系。
-
-不久前，大华继显和私募股权投资公司Azalea 相继遭遇 网络安全攻击 ，两家公司分别有约8万5000名和8万7000名用户的个人资料可能外泄。
-
-標籤：网络安全、网络攻击、资料外泄、投资、理财、新加坡金融管理局、个人资料保护委员会、个人资料
-
-
----
-### 美国商品贸易逆差11月再创新高 达到1627亿美元
-
-*2026-12-29 11:31｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41c1e5fabcb36e18641008499e29f6384908f5700fe18b69d90b78b69e2fad50%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国人口普查局星期一（12月28日）发布的数据显示，美国上个月商品进口总额创下3736亿美元的新高，导致商品贸易逆差扩大8.7%，逆差规模也超过了此前的1615亿美元纪录。 （法新社）</em></p>
-
-由于 人工智能 （AI）基础设施建设仍需要大量进口相关材料与设备，美国商品贸易逆差在2026年11月份激增至1627亿美元（约2117亿新元），打破了去年3月创下的历史纪录。
-
-美国商务部旗下的美国人口普查局（US Census Bureau）星期一（12月28日）发布的数据显示，美国上个月商品进口总额创下3736亿美元的新高，导致商品贸易逆差扩大8.7%，逆差规模也超过了此前的1615亿美元纪录。
-
-去年3月，进口商纷纷赶在美国总统特朗普实施关税政策前抢先将商品运进美国，将商品贸易逆差推向历史高点。
-
-不过，路透社报道指出，此次贸易逆差扩大是因为AI领域仍在积极投资于基础设施建设，推高了所需要的高科技材料与设备的进口；资本货物（capital goods）进口因此大增5.2%，这与此前赶在关税生效前提前进口的情况有所不同。此外，机动车和消费品的进口额11月也有上升。
-
-同时，美国商品出口额从10月份的历史高位回落，到11月环比下降3%至2109亿美元。路透社称，其中以工业用品、食品和饮料产品的出口降幅尤为显著。
-
-报道还称，贸易逆差的扩大可能会拖累美国2026年最后三个月的经济增幅。事实上，贸易因素也已经连续四个季度对美国经济增长带来负面影响。
-
-標籤：美国、贸易、贸易逆差、美国商务部
-
-
----
-### 市场料美国空袭古巴短期影响有限 现货金价小幅上涨
-
-*2026-12-29 10:53｜林娉莹*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F894eb7a542aa5b9cf23378dc25d9cb37c21981c40a65fcd75cbce980b14ef5fe%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>继星期一（12月28日）跌逾1%后，现货金价星期二早间一度上涨0.6%，收复部分跌幅。截至10时23分左右，黄金报每安士3600.52美元（约4684.02新元），涨幅略回落至0.2%。 （档案照片）</em></p>
-
-市场预计美国空袭古巴的事态短期影响或有限，加上美国联邦储备局利率政策前景仍有待观察，均对美元构成压力，现货 黄金 价格星期二（12月29日）因此小幅回涨。
-
-继星期一（28日）跌逾1%后，现货金价星期二早间一度上涨0.6%，收复部分跌幅。截至10时23分，黄金报每安士3600.52美元（约4684.02新元），涨幅略回落至0.2%。
-
-美国在星期一对古巴突然发起军事打击， 袭击了哈瓦那港的军事设施和海军造船厂 。美国总统特朗普称，古巴政权一直在此建造、组装和测试各类可能直接威胁美国的攻击型无人机，但暂不打算发动更多袭击。古巴方面则以断交作为回应。
-
-彭博新闻援引华侨银行外汇策略师黄经隆的分析指出，尽管古巴局势的发展导致地缘政治不确定性上升，但除非局势出现升级或进一步蔓延至其他地区，目前“对更广泛的市场影响可能有限”。
-
-黄经隆进一步说，黄金价格仍处于盘整状态，市场情绪依然脆弱。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Facad76d49c86f9712e446beb89ca7f31e783b5b2548c0a85223209d6a9621730&q=75"></div><p align="center"><em>中东战火继续抬高加息预期 国际金价小幅走低</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F40db8cc0101c7f2bd2ee2ab3f94d1c88a289b426fa7c7469578070437b9320d2&q=75"></div><p align="center"><em>金价连续三周走低 分析师看好明年下半年重拾涨势</em></p>
-
-现货 金价 在2026年持续走低，迄今已下跌16.49%，或创下自2013年以来最差的年度走势。这是由于美国与伊朗之间军事冲突导致国际油价上涨，通胀压力随之上升，各国央行因此调升政策利率，对贵金属价格构成下行压力。
-
-黄金作为一种无息资产，在利率上升时期，对投资者吸引力会相对下降。
-
-与此同时，衡量美元兑一篮子六种货币汇率走势的美元指数星期二小幅走低，截至早上10时27分已跌0.01%，报106.39。
-
-路透社报道说，投资者也正等待美联储发布最新会议纪要，以寻找利率政策走向的线索，观望情绪下美元也稍有走弱。
-
-標籤：黄金、金价、古巴、美国联邦储备局、利率
+標籤：马来西亚、网络犯罪、安华、网络攻击、网络安全
 
 
 ---
@@ -1416,9 +1496,9 @@ MSCI亚太指数上涨0.8%，亚太科技股指数涨逾1%，其中台湾和韩�
 
 不过，国民阵线及巫统主席阿末扎希星期天（27日） 觐见国家元首苏丹依布拉欣 后，所有国阵正副部长重返联邦政府，履行原有职务。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a8f4d7630e7f41b3abe0e1c9984e9767bd7a9e638308f0cb5d9467a8f61ec6d6?w=800&ssl=1&quality=75"></div><p align="center"><em>马国元首批准小幅内阁改组 安华延迟一天公布名单留悬念</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa8f4d7630e7f41b3abe0e1c9984e9767bd7a9e638308f0cb5d9467a8f61ec6d6&q=75"></div><p align="center"><em>马国元首批准小幅内阁改组 安华延迟一天公布名单留悬念</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/29b8f6ff2e97515d6358146785551e14ee0505edb8a1bf392f0b1d0214c17d83?w=800&ssl=1&quality=75"></div><p align="center"><em>阿末扎希不再任副首相 安华：将委以首相署部长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29b8f6ff2e97515d6358146785551e14ee0505edb8a1bf392f0b1d0214c17d83&q=75"></div><p align="center"><em>阿末扎希不再任副首相 安华：将委以首相署部长</em></p>
 
 安华星期一（28日）获国家元首批准小幅改组内阁后，于星期二（29日）宣布新内阁阵容，不再委任国民阵线及巫统主席阿末扎希为副首相， 而是让他出任首相署部长 。安华也发出最后通牒，限巫统正副部长在两天内表明是否留任，否则将视为放弃职位。
 
@@ -1458,7 +1538,7 @@ MSCI亚太指数上涨0.8%，亚太科技股指数涨逾1%，其中台湾和韩�
 
 *2026-12-29 15:10｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/958cdadca013caf463f82bd67a6c463401afd4043f6b629e50eda032a3d845eb?w=800&ssl=1&quality=65"></div><p align="center"><em>马来西亚万字票诈骗集团肆虐，先对受害者谎称中奖，过后以各种理由诱使对方持续转账，骗取巨额现金。最新中招的是吉隆坡一名70岁的叶姓妇人。 （彭博社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/958cdadca013caf463f82bd67a6c463401afd4043f6b629e50eda032a3d845eb?w=800&ssl=1&quality=70"></div><p align="center"><em>马来西亚万字票诈骗集团肆虐，先对受害者谎称中奖，过后以各种理由诱使对方持续转账，骗取巨额现金。最新中招的是吉隆坡一名70岁的叶姓妇人。 （彭博社）</em></p>
 
 马来西亚一名70岁女子落入诈骗集团圈套，误信自己中了万字票（4D）次奖22万5000令吉（约7万零300新元），多次转账给对方，最终损失3万6050令吉。
 
@@ -1518,9 +1598,9 @@ MSCI亚太指数上涨0.8%，亚太科技股指数涨逾1%，其中台湾和韩�
 
 国家元首苏丹依布拉欣星期一（28日）接见首相安华后发文告，御准所有正副部长重返内阁履职，直至首相在任期届满前提呈解散国会的建议。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/29b8f6ff2e97515d6358146785551e14ee0505edb8a1bf392f0b1d0214c17d83?w=800&ssl=1&quality=75"></div><p align="center"><em>阿末扎希不再任副首相 安华：将委以首相署部长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29b8f6ff2e97515d6358146785551e14ee0505edb8a1bf392f0b1d0214c17d83&q=75"></div><p align="center"><em>阿末扎希不再任副首相 安华：将委以首相署部长</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a8f4d7630e7f41b3abe0e1c9984e9767bd7a9e638308f0cb5d9467a8f61ec6d6?w=800&ssl=1&quality=75"></div><p align="center"><em>马国元首批准小幅内阁改组 安华延迟一天公布名单留悬念</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa8f4d7630e7f41b3abe0e1c9984e9767bd7a9e638308f0cb5d9467a8f61ec6d6&q=75"></div><p align="center"><em>马国元首批准小幅内阁改组 安华延迟一天公布名单留悬念</em></p>
 
 阿斯拉夫随后发文告称，巫统感谢国家元首劝谕联邦政府维持“现状”，让所有巫统代表继续保留在政府中的所有职位。
 
@@ -1663,48 +1743,6 @@ MSCI亚太指数上涨0.8%，亚太科技股指数涨逾1%，其中台湾和韩�
 坤提拉对《日经亚洲》说：“如果政府希望介入并加以管控，以平衡外国平台与泰国商家之间的利益，这没有问题。不过，行使管控的方式应当公平。”
 
 標籤：电商、关税
-
-
----
-### 阿末扎希不再任副首相 安华：将委以首相署部长
-
-*2026-12-29 10:32｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c7bf82bc3165d7ad9554a8e37d2e53a45065ef72921611e3602a9b384ac6f38?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚首相安华（左）星期二（12月29日）公布内阁名单，不重新委任国民阵线及巫统主席阿末扎希（右）为副首相，而是委任他为首相署部长。 （档案照片）</em></p>
-
-马来西亚首相安华公布新内阁阵容，不再委任国民阵线及巫统主席阿末扎希为副首相，而是让他出任首相署部长。
-
-安华星期二（12月29日）在脸书直播公布新内阁时说，如果阿末扎希同意新任命，他可以出任首相署部长，执行首相指示的相关职务。阿末扎希必须在12月31日决定是否接受这个职务。
-
-由于阿末扎希递交的辞呈已被接受，若重新出任部长，他必须重新宣誓就职。
-
-安华重申，国家元首已御准无须两名副首相，因此目前只保留一名副首相，即砂拉越政党联盟的法迪拉。
-
-他说，阿末扎希在内阁改组前已辞职，而他此前的举动也导致局势动荡。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8baae766a76565bd27a4e0d26cc38d38e7019c3b840eee5840bea34419890611?w=800&ssl=1&quality=75"></div><p align="center"><em>网传七名巫统领袖要求撤换阿末扎希 柔佛州巫统驳斥传闻</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0291bdf0c93818233aaebac8580df06abc62054d9a249d21e024c6222f339e19&q=75"></div><p align="center"><em>阿末扎希：遵令返内阁最迟明年6月大选 安华周一觐见元首</em></p>
-
-安华强调，他选择以中庸的方式处理此事，并指出自己与其他国阵正副部长关系和谐，过去四年来合作无间，证明这是一支有能力的团队。
-
-至于其他巫统部长是否留任，安华说，政府给予有关人士至12月31日作最终决定。
-
-据他掌握的情况，多数人仍愿意留任，但若届时未明确表态，便视为不再留任。
-
-至于来全国大选日期，安华指出，可能落在2028年2月，或者更早举行。“到时我会向元首提呈解散国会的日期建议，并寻求御准。”
-
-来自砂拉越政党联盟、原任外交部副部长鲁卡尼斯曼将接任高等教育部长，原任高教部长赞比里则遭撤换。
-
-另外，沙巴纳闽国会议员苏海里获委为首相署副部长（联邦直辖区），现任首相署副部长罗思辉则调任外交部副部长，填补鲁卡尼斯曼留下的空缺。
-
-安华解释，考虑到砂拉越和沙巴有必要增加在联邦政府的代表，因此调整内阁安排，增加一名砂拉越部长及一名来自纳闽的副部长。
-
-这是苏海里首次出任联邦政府行政职务。苏海里原为土团党国会议员，曾于2023年宣布支持安华，结果遭党冻结党籍六年及终止党籍，但保住国会议席，以独立身分留在国会。
-
-他曾于1999年至2008年担任纳闽区国会议员，并在2022年第15届全国大选中以土团党候选人身分重夺该议席。
-
-標籤：马来西亚、安华、内阁改组
 
 
 ---
@@ -2140,6 +2178,138 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 
 
 ---
+### 阿叔不堪噪音困扰 自制“时间表”记下27次
+
+*2026-12-29 14:51｜曾薪机*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/da418d6133766deef18f30ee3475d9b06aebdc54683fe92a39cca7b61c5de95d?w=800&ssl=1&quality=75"></div><p align="center"><em>许先生和太太称因不堪噪音困扰，萌生搬家的想法。 （纪允贤摄）</em></p>
+
+六旬叔申诉，过去两年来，深夜常在住家单位听到楼上有人丢哑铃、拖拉椅子和捶打等噪音，严重影响睡眠，甚至自行列下事发“时间表”给当局求助。
+
+住在实龙岗一带的许先生（60岁）和太太苏女士（59岁）受访时说，他们住在该处约18年，楼上邻居数年前搬来，起初相安无事，但近两年来，入夜后常听到噪音。
+
+许先生说，常听到有人丢哑铃、拖动椅子、甚至是捶打物品的声音，而且几乎从晚上开始一直持续到早上，严重影响夫妻睡眠。
+
+“我们每晚提心吊胆，担心入睡后突然有噪音传来而被吓醒。”
+
+许先生说，曾数次上楼和邻居沟通，但仍无法解决问题。从去年开始，他与太太只要听到噪音，就会仔细记录，再发给One Service反馈。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/6479aaf051f079601db80f9340d07b8704ab2d8e627b88a1026f4e1bcb6f2d2e?w=800&ssl=1&quality=75"></div><p align="center"><em>芽笼居民：酒客深夜后巷喧闹扰眠</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/504d1aa59a7d53053e6409e24c2d2f1bb74d4e0e31511945313edfd5d71faad7?w=800&ssl=1&quality=75"></div><p align="center"><em>妇深夜高歌呐喊扰邻 居民诉崩溃</em></p>
+
+根据他提供的“时间表”，他们从去年9月开始，至少有27次记录，包括楼上多次发出噪音及晾衣服时水滴到楼下等，而记录精准到几点几分，以及噪音发出的形式等。
+
+许先生说，多次向当局求助但仍无法解决，于今年9月萌生卖屋的念头。其间，他们也看中一间转售组屋，并给了1000元订金，但自己的房子无人问津，结果搬家不成，还亏了订金。
+
+“每天被噪音困扰，我们工作也无精打采，希望当局可以采取行动，包括安装测量噪音的设备，一旦证实有问题，就可以采取行动。”
+
+邻居喊冤，称每晚9时许就休息，不曾制造噪音，也欢迎对方上门检查。
+
+楼上邻居莫先生（52岁）受访时说，楼下邻居每隔几个月就投诉，之前当局也派人上门检查，但没有发现问题。“噪音不是我们制造的。”
+
+他说，自己与太太平日都需要工作，每晚9时许就睡觉，不会三更半夜起来玩哑铃或拖动东西。“对方说噪音来自书房的位置，但房间并没有人住。”
+
+莫先生说，太太之前曾在书房做瑜伽，被投诉后，就改到客厅运动。“我们也欢迎当局派人，或是让邻居晚上过来检测。”
+
+完整报道，请翻阅2026年12月29日的《新明日报》。
+
+標籤：噪音、实龙岗、民生民声
+
+
+---
+### 新达城戏院假天花板脱落 三人受伤送院
+
+*2026-12-29 14:41｜管雅凡*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/fc47cc02f628b87c3ebe7f5f412740da72abb74f67575e1cec10a402a701b4d2?w=800&ssl=1&quality=75"></div><p align="center"><em>周围座椅及地面散落着大量石灰碎片。 （取自网络）</em></p>
+
+新达城嘉华影院假天花板因漏水问题突然坠落，导致三人受伤送院，现场一片狼藉。
+
+这起事件发生在上星期六（12月26日）傍晚约7时45分，地点是新达城嘉华影院的一个影厅。
+
+根据网上流传的照片，事发影厅的假天花板破了一个洞，周围座椅及地面散落着大量石灰碎片。
+
+一名男子事后在社交媒体发文称，事发时自己正与家人在影厅内，坠落的假天花板差几寸就砸中他的脸部。
+
+“我脑海中不断回放事发经过，假天花板砸中了我的背部和脖子，所幸没有打到眼睛和头部。”
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/00aeef4e2299fee8d0c77ba0de21333d88a7ced3faf2e973cd72455491838963?w=800&ssl=1&quality=75"></div><p align="center"><em>珍珠大厦食阁天花板漏水 摊贩：生意未受影响</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e63933c9f5800995969a314f9a109176814ac0b35f1e65dcd9f88bbc56de4ad?w=800&ssl=1&quality=75"></div><p align="center"><em>约会途中遇女子昏迷 护士情侣戏院与死神赛跑抢命</em></p>
+
+新加坡民防部队受询时证实接获通报，并将其中两名伤者送往陈笃生医院，另一人则被送往竹脚妇幼医院。
+
+嘉华影院回复《新明日报》询问时指出，事故是因屋顶漏水，导致其中一个影厅的部分假天花板脱落。三名伤者在送院后均已出院，无需住院。
+
+“我们正与新达城管理层保持联系，跟进受影响顾客的后续安排。涉事影厅现已关闭，所有场次均取消，直至另行通知。”
+
+嘉华影院也正与新达城管理层及相关部门配合，对事件展开调查。影院强调，顾客的安全是首要考量，当务之急是关注受影响顾客的健康状况。
+
+《新明日报》已向新达城询问此事，至截稿前未有回复。
+
+標籤：新达城、电影、天花板、民生民声
+
+
+---
+### 30年里三度结婚又离婚 男子还犯两次重婚罪
+
+*2026-12-29 14:21｜杨量而*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/335b445a940a0a27733b9e8adc8b32ac19624a5a6865545d62f6e0b45b8b158d?w=800&ssl=1&quality=75"></div><p align="center"><em>男子在近30年里结婚和离婚三次，其间两次重婚。 （iStock示意图）</em></p>
+
+男子在近30年里三度结婚和离婚，其间两次重婚，为免被揭发还到马来西亚注册结婚生子，最终为两名马国儿子申请狮城公民权时落网。
+
+根据《新明日报》报道，被告是一名现年52岁的男子，他共面对六项包括重婚、蓄意伤人和为孩子申请公民时提交虚假陈述的罪行，他承认其中三项，被判坐牢五个月又10周。
+
+由于被告育有未成年孩子，为保护他们，法官令媒体不得报道任何会泄露他们身份的资料，包括被告姓名。
+
+案情显示，被告于1996年1月27日与第一任妻子（现年50岁）在新加坡注册结婚，两人婚后育有两名儿子，2004年2月分居，2005年9月21日完成离婚手续。
+
+不过，在尚未办妥离婚手续期间，被告结识一名马国女子（现年48岁）并发展婚外情，2004年12月28日在马国新山注册结婚。当时他为免重婚罪行败露，特意选在马国与第二任妻子成婚，两人之后也在新山生下两名儿子。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/8590b277ce192a553c8667f74331bc4ac854696c084ce129772392df432009d9?w=800&ssl=1&quality=75"></div><p align="center"><em>狮城男争抚养权指前妻抑郁又虐孩 法官指证词不可信</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/313e1a588d686038d01a9a65ba77a8273f2fe5004aa16b251c02097d4fd1cebb?w=800&ssl=1&quality=75"></div><p align="center"><em>早前因虐儿判监 男子与妻离婚后为逾1472万元资产对簿公堂</em></p>
+
+第一任妻子对此毫不知情，一直以为被告是与她离婚多年后才再婚，直至今年2月接获调查人员联系，才知悉被告重婚。
+
+被告与第二任妻子结婚约20年后，于2025年3月18日离婚。然而，在这期间的九年内，被告其实早已在新加坡与第三任妻子完成结婚、生子与离婚。案情揭露，两人2012年注册、育有两名儿子，2021年离婚。
+
+2025年11月，被告为与第二任妻子所生的两名马国儿子申请入籍新加坡时，提交虚假申报，声称只结过一次婚，并称除申请入籍的两名儿子外，仅与第一任妻子育有两名儿子。
+
+实际上，被告结过三次婚，除共育有六名儿子外，还与一名女友育有一名女儿。
+
+完整报道，请翻阅2026年12月29日的《新明日报》。
+
+標籤：结婚、离婚、民生民声
+
+
+---
+### 建屋局过去五年半 强制收回275组屋单位
+
+*2026-12-29 14:15｜管雅凡*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/743739cb1295f3c366116e630a95cbd48ffb482d90df509f623e6a68b01f6820?w=800&ssl=1&quality=65"></div><p align="center"><em>2021年至2026年上半年期间，建屋局强制收回275套组屋。 （示意图）</em></p>
+
+2021年至2026年上半年期间，建屋发展局强制收回275个组屋单位，其中158起涉及严重违反租约条款，其余117起则是因为屋主拖欠房贷。
+
+根据《新明日报》报道，建屋局受询时提供以上的数据并指出，这些被收回的单位翻新后，会通过“剩余组屋销售活动”（Sale of Balance Flats）重新卖给其他买家。
+
+建屋局指出，若屋主严重违规或拖欠房贷，当局有权以此为由收回组屋。“收回屋子是很严厉的做法，我们不会轻易这么做。我们会先仔细了解每起案件的情况，尽量找屋主沟通，让他们有机会整改，才会决定最终的处理方式。”
+
+常见的严重违规行为包括：屋主在最低居住年限（MOP）期间，未经授权出租整个单位、没有入住或购买私人房产，以及屋主在影响其购买或转让组屋资格的关键信息上作出虚假陈述或虚报（例如未能申报婚姻状况的变化）。
+
+面对这些违规屋主，当局可能会发警告信、罚款或强制收回组屋。
+
+“如果屋子因为违规被收回，屋主接下来五年内都不能购买津贴组屋，也不能向建屋局租用租赁组屋。另外，这五年里，他们也不能在任何组屋申请中被列为居住者。”
+
+完整报道，请翻阅2026年12月29日的《新明日报》。
+
+標籤：民生民声、建屋局、组屋
+
+
+---
 ### 跨年倒数迎接2027年 全岛多处放烟花庆新年
 
 *2026-12-29 14:05｜陆佳丽*
@@ -2252,23 +2422,29 @@ RTSO当时指出，公司通过客流研究和财务模型分析，综合考虑�
 
 
 ---
-### 财政部第二部长萧振祥 明年2月12日发表新财政预算案
+### 萧振祥明年2月12日发表新财政预算案
 
 *2026-12-29 10:00｜陈可扬*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b82376dffc2eb5a6a052b9b591036bc1016dd9fdd8080c122d8e5229aa77189b?w=800&ssl=1&quality=75"></div><p align="center"><em>交通部长兼财政部第二部长萧振祥（图）将在明年2月12日，于国会发表2027财政年的预算案声明。这是黄循财总理掌管财政部以来，首次由其他部长发表预算案声明。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b82376dffc2eb5a6a052b9b591036bc1016dd9fdd8080c122d8e5229aa77189b?w=800&ssl=1&quality=75"></div><p align="center"><em>交通部长兼财政部第二部长萧振祥（图）将于明年2月12日在国会发表2027财政年的预算案声明。这是黄循财总理掌管财政部以来，首次由其他部长发表预算案声明。 （档案照片）</em></p>
 
-交通部长兼财政部第二部长 萧振祥 将在明年2月12日（星期五），于国会发表2027财政年的 预算案 声明。
+交通部长兼财政部第二部长 萧振祥 将于明年2月12日（星期五）在国会发表2027财政年的 预算案 声明，成为20年来首次担此重任的财政部第二部长。受访学者认为，这项安排预示萧振祥在下一次内阁改组时，或将受委为财长。
 
-财政部 星期二（12月29日）发文告宣布这个消息。这是 黄循财 总理掌管财政部以来，首次由其他部长发表预算案声明。
+财政部 星期二（12月29日）发文告宣布上述安排。
 
-黄循财2021年5月出任财政部长，隔年首次发表预算案声明，2024年5月接任总理后继续兼任财长，并亲自发表预算案声明。
+预算案声明概述新财年（4月1日至隔年3月31日）政策与财政措施，一般由财长发表，但过去也有例外。2007年，时任教育部长兼财政部第二部长 尚达曼 在发表预算案声明的同一年12月，接掌财政部。1979年至1983年，先后出任贸工部长的 吴作栋 和 陈庆炎 博士，也曾代表时任财长韩瑞生发表预算案声明。
+
+黄循财 2021年5月出任财政部长，隔年首次发表预算案声明；他2024年5月接任总理后继续兼任财长，并亲自发表预算案声明。
+
+新加坡管理大学杨邦孝法学院副教授陈庆文受访时指出，黄总理今年7月改组内阁时曾说，在理想情况下应该由其他人接掌财政部。陈庆文说：“由萧振祥发表预算案声明，可能预示他会在下一次内阁改组时出任财长。”
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f25f9ec2acc293224ae94774692fb5602073ab1bce9e3f8ce0621d4e54bebb27?w=800&ssl=1&quality=75"></div><p align="center"><em>财政部就2027年财政预算案 收集公众意见</em></p>
+
+新加坡政策研究所高级研究员许林珠博士则说，萧振祥受委发表预算案声明，大大增加他从黄总理手中接过财长重担的可能性。她也认为，萧振祥最近刚获增补为执政的 人民行动党 中委，显示他在党内和政府中的地位正获提升。
 
 萧振祥是在2025年全国大选中当选蔡厝港集选区议员，并在选后受委为交通部代部长和财政部高级政务部长。黄总理2026年7月改组内阁时，擢升萧振祥为交通部长兼财政部第二部长。
 
 萧振祥从政前是人力部和贸工部第二常任秘书，也曾是前总理 李显龙 的首席私人秘书。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f25f9ec2acc293224ae94774692fb5602073ab1bce9e3f8ce0621d4e54bebb27?w=800&ssl=1&quality=75"></div><p align="center"><em>财政部就2027年财政预算案 收集公众意见</em></p>
 
 财政部已在11月邀请个人、机构和商家，针对预算案的三大主题提出意见和建议。这三个主题是“强化经济韧性与竞争力”“投资于员工”和“予以新加坡人更多保障”。
 
@@ -2544,147 +2720,27 @@ RTSO当时指出，公司通过客流研究和财务模型分析，综合考虑�
 
 
 ---
-### 圣诞节从柔佛河大桥坠海后失踪 21岁马国男子浮尸德光岛外海
+### 李强吁缅甸加大力度打击电诈 中缅加强地区及国际事务协调
 
-*2026-12-28 20:41｜何家炜*
+*2026-12-29 15:27｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fda9097ac58afb4cb357ba83aadc114abc1d7551d89e053f7e17f67d835950aaa%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>警员到场后，从水中捞起男子的遗体，男子随后在现场被宣告死亡。 （星洲日报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3670d20841edd4c6e317e96784f9e5baf7ec3f86116933ffdbaf5b9dd23d9588%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国务院总理李强（右）星期二（12月29日）在广西桂林与赴华出席澜沧江—湄公河合作第五次领导人会议的缅甸总统敏昂莱会面。 （中新社）</em></p>
 
-一名21岁马来西亚籍男子被发现浮尸 德光岛 外海，新加坡警方已联系马国警方，进一步查明事件详情。
+中国国务院总理李强与缅甸总统敏昂莱会面时，呼吁缅方加大力度打击网赌电诈，并表示中方愿与缅方加强地区和国际事务协调，捍卫两国共同利益。
 
-新加坡警察部队 答复《联合早报》询问时说，警方于上星期六（12月26日）下午约3时接获求助通报，指德光岛外海发现一具浮尸。警员到场后，从水中捞起男子的遗体，男子随后在现场被宣告死亡。
+新华社消息，李强星期二（12月29日）在广西桂林与赴华出席澜沧江—湄公河合作第五次领导人会议的缅甸总统敏昂莱会面时说，中缅是山水相连的友好邻邦，中方将发展对缅关系置于周边外交重要位置，愿同缅方进一步巩固政治互信、拓展务实合作，推动中缅命运共同体建设不断走深走实。
 
-警方相信已经掌握男子身份。根据出入境记录，男子于上星期三（23日）离开我国，过后便没有入境记录。
+李强指出，中方愿同缅方高质量共建“一带一路”，发挥中缅经济走廊联委会机制作用，推进重点项目建设，释放双边贸易潜力，并拓展能源、电动汽车等领域合作。
 
-警方已联系马来西亚皇家警察，进一步了解事件的相关情况。
+他也呼吁缅方为中国人员、机构和项目安全提供更有力保障，加大力度打击网赌电诈。李强也表示，中方愿继续支持缅甸推进地震灾后重建，提升防灾减灾能力。
 
-据马国媒体《中国报》报道，柔佛河大桥于上星期五圣诞节（25日）凌晨发生一名男子疑跳河事故。柔佛州消拯局行动中心在凌晨约1时20分接获投报，巴西古当消拯局队伍随后赶赴现场。
+谈及国际局势，李强说，当前国际关系中不公正、不平等的现象依然突出，中方愿与缅方加强在地区和国际事务中的沟通协调，捍卫两国共同利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F81a0e99ab7469d5249dacde1261bd041d6e34b19b24d3f37107f00f2949ec3db&q=75"></div><p align="center"><em>义顺水坝惊现男子遗体 初步调查排除他杀</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/38d1e681e76f557891b425f43f7c680f146fdcefbd6bfbda7dedbe2e20272466?w=800&ssl=1&quality=75"></div><p align="center"><em>澜湄六国通过九文件 联手打击电诈与治理污染</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fbdcacdbeaae4348aa457cabf81ba085a7d94bb171a10270a2cbd6a1eb66ea33b&q=75"></div><p align="center"><em>东海岸拍夕阳 两少女惊见男尸冲上岸</em></p>
+中国国务委员兼国务院秘书长吴政隆参加会见。
 
-大桥运营商向到场人员透露，闭路电视画面显示，一名相信是男子的公众被拍到从桥上跳进河中。
-
-搜救人员随后以事发地点为中心，在周围300公尺范围展开水面搜索。水上拯救队、警方及水警参与行动，当地渔船也协助寻人，士姑来及柔佛再也消拯局则调派船只支援，但一无所获。
-
-从马国消拯局上星期五凌晨接获失踪通报，到新加坡警方26日下午接获浮尸通报，两次接报相隔约38小时。新马警方至今没有公布死者姓名，但一般相信，跳桥男子和浮尸德光岛外海的是同一人。
-
-根据公开地理资料粗略估算，柔佛河大桥至德光岛北岸的直线距离大约14公里。尸体相信在海里漂移了超过14公里之后才被发现。
-
-標籤：民生民声、柔佛、失踪、新加坡警察部队
-
-
----
-### MyRepublic网安事件也波及逾1.8万名宽带用户 四人身份证号码外泄
-
-*2026-12-28 19:57｜林伟杰*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc291c9f0e730355e571f4355df98f5dbe89de7cbd526322f454243e87fba689a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>MyRepublic星期一答复《联合早报》询问时证实，公司后来接获第三方服务供应商的通知，才得知这起网安事件也波及宽带服务用户。 （档案照片）</em></p>
-
-本地电信公司 MyRepublic 日前发生的 网络安全 事件，不只影响手机服务用户，也波及1万8000多名宽带服务用户，其中四人的身份证号码外泄。
-
-《联合早报》日前报道， MyRepublic的客户支持系统于12月14日被入侵 ，部分用户的姓名、电邮地址和电话号码可能外泄，但住址、银行卡信息、银行交易信息及用户密码未受影响。
-
-《海峡时报》当时也报道，受影响的包括旧用户和现有用户，有少于20名用户上传的文件遭外泄。
-
-有网民星期一（12月28日）在社交媒体上载接获的通知信截图。信中提到，MyRepublic上星期三（23日）得知，同一起网安事件也影响部分宽带服务用户，他们的个人资料可能已经外泄。
-
-MyRepublic星期一答复《联合早报》询问时证实，公司后来接获第三方服务供应商的通知，才得知这起网安事件也波及宽带服务用户。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15e8c462e4df3a9a9afb9a582ea256dcd16647f8389ee179bd0fd7ac0bd78cb1&q=75"></div><p align="center"><em>安微尼亚山医院网安事件 约1万2300笔病人资料遭未授权访问</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F39e0cec85e859d43035b28e30fe4372ea6204ac08c727332c0cde42ac3751b35&q=75"></div><p align="center"><em>电信公司MyRepublic遭未经授权访问 部分用户信息受影响</em></p>
-
-公司发言人解释，MyRepublic原先并不知道第三方服务供应商的数据库仍存有仅使用宽带服务的用户的旧资料。供应商在针对这起网安事件展开取证调查时，才发现这些用户也受影响。
-
-共有1万8450名仅使用宽带服务的用户受影响，绝大多数人可能外泄的个人资料包括姓名、电邮地址和手机号码，另有四人的身份证号码外泄。
-
-发言人说，第三方服务供应商已着手处理这起网安事件，并将清除系统内与宽带服务用户有关的资料。
-
-標籤：网络安全、网络袭击、电信公司、资料外泄、MyRepublic
-
-
----
-### 大通旅游WhatsApp账户疑遭盗用 旅行社已报警
-
-*2026-12-28 19:47｜陆佳丽*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F11c818f0ccf6ce2f3973b50fbeab360fdd6b3976957cc3f4d391428dea4ff16f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>大通旅游12月27日下午在脸书发布安全通告，提醒顾客若收到来自公司或员工WhatsApp号码、以“旅行社最新优惠”为题的短信，切勿回复、打开附件或点击链接。 （取自大通旅游脸书）</em></p>
-
-本地旅行社 大通旅游 的WhatsApp账户疑似遭盗用，有顾客收到以旅游优惠为幌子的可疑短信。旅行社已报警，并提醒公众切勿打开相关附件或点击链接。目前没有迹象显示客户资料外泄，公司也未接获任何财务损失的报告。
-
-大通旅游（CTC Travel）星期天（12月27日）在脸书发布通告，提醒公众若收到来自大通旅游或公司员工WhatsApp号码、以“旅行社最新优惠”（Travel Agency Latest Deals）为题的短信，切勿打开附件或点击任何链接，并立即删除可疑信息。
-
-公司也提醒公众立即退出电脑版WhatsApp（WhatsApp Web），并在WhatsApp设置中查看已连接设备（linked devices），解除与所有陌生设备的连接。
-
-大通旅游公关部主管陈莉春接受《联合早报》询问时说，公司星期天发现异常后，立即采取一系列应对措施，包括启用WhatsApp双重验证功能、排查与WhatsApp账户关联的设备、提醒员工和客户提高警惕，以及通过官方脸书发布通告。公司也已向警方报案。警方星期二（29日）证实已接获报案，正在展开调查。
-
-据《联合早报》了解，这起事件是由收到可疑短信的公司员工揭发的，管理层随后立即采取防范和资料保护措施。可疑短信附带的是ISO格式文件。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F50a4f43b3839e20e5bfee1b577b8eabc1b3b8cc5ac8fcd7ebc12b839a3bc7481&q=75"></div><p align="center"><em>用脸书“暗广告”精准推送 骗子冒旅行社之名引诱年长者</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd24bb45682d806f106e1d816b7d0abbc2c7b8dc13d9854e6c20a8f32ad2a47f8&q=75"></div><p align="center"><em>误信脸书乐龄活动广告 63岁妇女被骗4000元</em></p>
-
-至少两名公众在大通旅游的脸书通告下留言，指自己收到相关短信，其中一人说已将短信删除。
-
-陈莉春指出，截至目前，公司尚未接获任何财务损失的报告，也未发现公司或客户资料遭未经授权访问或外泄的迹象。公司也持续监测数据和网络系统，以保障营运系统及客户资料的安全。
-
-她说：“我们将继续密切关注事件进展，加强安全防护，并采取一切必要措施，保障公司及客户资料的安全与保密。”
-
-这已是大通旅游近两个月来，第二次提醒公众提防以公司名义发布的可疑旅游优惠。
-
-今年11月3日，大通旅游也曾在脸书澄清， 有人冒用公司名义发布虚假贴文 ，声称以优惠价为年长者推出20份“全包式”旅游配套。公司当时强调并未推出这类配套，提醒公众切勿点击可疑链接、回复相关信息，或透露个人资料及付款信息。
-
-標籤：旅行社、诈骗、网络安全、WhatsApp、大通旅游
-
-
----
-### 【红蚂蚁】过去谈紧急求生 今天防网络袭击 关键始终没变
-
-*2026-12-28 19:36｜许耀泉*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68203f746019497ad6d13427f6f70cb2e104346b4df7ef645a60813a67ee108b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>今年11月初，欧洲好些超市遭遇网络袭击，导致冷柜温度飙升。图为一家遭遇网袭的超市清空的冷柜。 （路透社）</em></p>
-
-人工智能 （AI）发展迅速，使 网络袭击 变得愈加频繁和复杂。
-
-结果是，本地近期 接连发生个人资料外泄事件 ，其他国家的有关当局也提醒民众储备至少三天的 粮食 和现金，以防网络袭击导致银行服务中断。
-
-此前已有报道显示， 网络袭击甚至可以瘫痪超市的冷藏系统 。一旦相关系统失灵，食品储存和供应都会受到波及。过去人们担心战争、天灾导致粮食短缺，如今，网络攻击已经带来类似的粮食供应困境。
-
-一些人可能从未考虑过储备粮食和现金，但这些提醒，其实早已存在于新加坡民防部队的紧急应对手册。
-
-1990年4月18日，《联合早报》报道，联合民防队当时已经印制8万本民防手册，准备分发给参与民防课程的中学生和志愿人士。手册涵盖求生、保护和急救三大课题，其中求生指南涵盖食物、食水和燃油配给，也教导民众家庭应该储备哪些物品和粮食，以备不时之需。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d9cb17276fedb85c69f29983038b38ee081adf2b57d6d45876e5d8ad264de3c&q=75"></div><p align="center"><em>【红蚂蚁】享受数码生活便利 不应以个资外泄为代价</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e86fa23a1286cf5aa5c710cbab03f7bbabae8d5be7eda9ebf9e1da428ba0447&q=75"></div><p align="center"><em>【红蚂蚁】AI“不用休息” 网安事故成“家常便饭”？</em></p>
-
-当年的手册，还介绍公众警报系统和如何躲进防空壕等知识。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F779a1dcabdf1d7799c25125ab5c4976df5f7ef3047a3e876ab43484495ce7c94&q=75"></div><p align="center"><em>（NewspaperSG截图）</em></p>
-
-30多年过去，民防手册已经更新至第十版，其内容也随着时代变化而调整，但储备基本生活物资的观念依然保留。
-
-过去，人们想到战争、空袭和天灾，可能会担心食物、食水和电力供应中断。今天，除了这些传统威胁，还得提防网络袭击造成的连锁反应。
-
-威胁的形式虽变，背后的道理却没变。正如民防部队用过的一句标语所言：“做好准备，是您唯一保障（Readiness is your only protection）”，平时做好准备，意外来临时才不会手足无措。
-
-这也反映出现代生活一个容易被忽略的弱点。科技让生活越来越便利，银行业务可以通过手机处理，食物也能随时从超市或外卖平台取得。我们家里不必储存大量物资，甚至只要一机在手，出门时“身无分文”也无所谓，许多事情只要动动手指便能解决。
-
-问题是，我们习惯依赖让资源唾手可得的系统，却未必想过，系统一旦失灵，日常生活会受到多大的影响。比方说，银行服务一旦中断，户头里的钱再多也未必有用；供应链受阻，超市便不能如常补货。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ae3206551047102ad8dfcf27422f1012c85988996e726310735969a70bfd43f&q=75"></div><p align="center"><em>手机应用一旦服务中断，用户是否懂得如何应对？（王彦燕摄）</em></p>
-
-这不是说科技发展让社会变得不安全，也不是要人们因为担心网络袭击而囤积物资。相反地，现代社会需要的是在追求效率之余，同时保留应付突发事故的能力。
-
-毕竟，储备物资不等于杞人忧天，它更像是一份保险，平时未必用得上，却能让人在紧急事故发生时，多一份从容。
-
-30多年前，民防手册教人应对战争与紧急事故；如今，我们面对的是网络袭击等新型威胁。时代变了，应对方式也必须与时俱进，但居安思危、有备无患，始终是不变的硬道理。
-
-科技可以让生活更便利，却不能保证系统永远正常运作。真正有韧性的社会，不只是平时运作顺畅，也应该在意外发生时，仍有能力维持基本生活。民防手册里那些看似老派的提醒，或许正是我们不该遗忘的生活常识。
-
-標籤：民生民声、红蚂蚁、网络袭击、粮食、人工智能、网络安全、资料外泄
+標籤：李强、中缅关系、敏昂莱
 
 
 ---
@@ -2692,7 +2748,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 15:26｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c2ae7b1b52467d3f8467339eda7f4e66be736bd3b8e608d370bccd37c47b1138?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc2ae7b1b52467d3f8467339eda7f4e66be736bd3b8e608d370bccd37c47b1138&q=75"></div>
 
 中国全国跳绳锦标赛在浙江登场，裁判们在开幕式上呈现花式跳绳表演，嗨翻全场。
 
@@ -2706,7 +2762,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 14:51｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ed86013e4a0714baa04120d9422d560f4b59e1edb7562441e7c2285428a4dc4b?w=800&ssl=1&quality=75"></div><p align="center"><em>针对美国总统特朗普近期有关台湾的言论，台湾总统赖清德强调“台湾就是台湾”，并称台海和平稳定攸关全球繁荣与安全。图为11月28日，台湾地方选举结束后，赖清德在台北的民进党总部举行的记者会上发言。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fed86013e4a0714baa04120d9422d560f4b59e1edb7562441e7c2285428a4dc4b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>针对美国总统特朗普近期有关台湾的言论，台湾总统赖清德强调“台湾就是台湾”，并称台海和平稳定攸关全球繁荣与安全。图为11月28日，台湾地方选举结束后，赖清德在台北的民进党总部举行的记者会上发言。 （路透社）</em></p>
 
 美国总统特朗普日前称“台湾是中国的一部分”，台湾总统赖清德回应时强调，“台湾就是台湾”，并称台湾的民主与自由是全球高科技及人工智能（AI）产业稳健发展的重要前提，台海和平稳定更攸关全球繁荣与安全。
 
@@ -2728,7 +2784,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 14:50｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
 针对美国总统特朗普称台湾是中国的一部分，台湾在野的民众党向美国在台协会（AIT）发出公开信，要求美国澄清是否改变长期奉行的对台政策，并强调台湾的安全不应成为美中谈判的筹码。
 
@@ -2762,7 +2818,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 14:29｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d5dde7975378c05d89c16b383f08de01a2cfbfb5e70bc3cad0e950e30299eb76?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾海巡署计划增建大型巡防舰，研发更多低致命性武器，以应对中国大陆海上民兵的灰色地带行动。图为台湾海巡署“高雄舰”2016年11月29日在南海太平岛附近海域参加救援演习。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd5dde7975378c05d89c16b383f08de01a2cfbfb5e70bc3cad0e950e30299eb76%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾海巡署计划增建大型巡防舰，研发更多低致命性武器，以应对中国大陆海上民兵的灰色地带行动。图为台湾海巡署“高雄舰”2016年11月29日在南海太平岛附近海域参加救援演习。 （路透社档案照片）</em></p>
 
 台湾海巡署已将具有党政背景的中国大陆船舶列入监控名单，并计划增建大型巡防舰、研发更多低致命性武器和配备舰载无人机，以应对大陆海上民兵的灰色地带行动。
 
@@ -2774,7 +2830,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 报告指出，近期大陆渔船在东海及台湾周边海域出现大规模集结、编队航行、长时间滞留及异常排列等情况，明显有别于一般捕鱼作业。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/533232e1c774af7f7ef7bdcb38a6c33b7acbaabb516a57e15eb01009231c4060?w=800&ssl=1&quality=75"></div><p align="center"><em>中国大陆再赴台湾以东海域执法 陆委会指大陆船只半年来“有换班没离开”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F533232e1c774af7f7ef7bdcb38a6c33b7acbaabb516a57e15eb01009231c4060&q=75"></div><p align="center"><em>中国大陆再赴台湾以东海域执法 陆委会指大陆船只半年来“有换班没离开”</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0356abe25a78b8f52698855964fe23fb11989c73977bc59b7a724df123a0b922&q=75"></div><p align="center"><em>大陆科考船在吕宋海峡海缆附近作业时间两年增近五倍</em></p>
 
@@ -2802,7 +2858,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 14:24｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/68bda45a2c71b184e75badbc2916a6e297123ca86cbb52e78a9dc48fe4755aff?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾前台中市长卢秀燕星期二（12月29日）在社媒发文，敦促台湾政府与美国沟通，确保美国对台政策保持不变。 （自由时报档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68bda45a2c71b184e75badbc2916a6e297123ca86cbb52e78a9dc48fe4755aff%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾前台中市长卢秀燕星期二（12月29日）在社媒发文，敦促台湾政府与美国沟通，确保美国对台政策保持不变。 （自由时报档案照片）</em></p>
 
 美国总统特朗普在社媒发文再称“台湾是中国一部分”后，台湾前台中市长卢秀燕敦促台湾政府与美国沟通，确保美国对台政策保持不变。
 
@@ -2852,7 +2908,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 13:43｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/422e576681cb6d6e957f101d53193c4e4b3a03b1162a2bd3b6dea84fde291eb9?w=800&ssl=1&quality=75"></div><p align="center"><em>蚂蚁集团旗下具身智能企业蚂蚁灵波完成60亿元人民币A轮融资。图为2021年7月8日，参观者走过上海世界人工智能大会上的蚂蚁集团标志。 （彭博社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F422e576681cb6d6e957f101d53193c4e4b3a03b1162a2bd3b6dea84fde291eb9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>蚂蚁集团旗下具身智能企业蚂蚁灵波完成60亿元人民币A轮融资。图为2021年7月8日，参观者走过上海世界人工智能大会上的蚂蚁集团标志。 （彭博社档案照片）</em></p>
 
 中国金融科技巨头蚂蚁集团旗下的具身智能企业蚂蚁灵波完成60亿元人民币（11亿5600万新元）A轮融资，资金将主要用于具身原生基础模型研发及加快商业化进程。
 
@@ -2864,7 +2920,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 与其他侧重硬件研发的企业不同，蚂蚁集团着重开发机器人的“大脑”，并将人形机器人视为普及人工智能（AI）聊天机器人和助手的重要途径，押注AI大模型将重塑人机互动方式。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f29612cee6b836b3e24a416334fa7c1698bbcaba98702330aa2335bff149a4cc?w=800&ssl=1&quality=75"></div><p align="center"><em>英媒：中国考虑收紧AI模型和晶片出口管制</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff29612cee6b836b3e24a416334fa7c1698bbcaba98702330aa2335bff149a4cc&q=75"></div><p align="center"><em>英媒：中国考虑收紧AI模型和晶片出口管制</em></p>
 
 成立于2024年12月的蚂蚁灵波已陆续推出多款具身原生基础模型，让机器人具备感知环境、预测变化和执行动作的能力。
 
@@ -2954,7 +3010,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 另一项是健全平台经济治理机制，构建“政府管平台、平台管商家、商家管秩序、秩序靠大家、监管优生态”格局，促进平台经济各方主体共赢发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b67489ca51128bd7a24c1c8a30c92d6b824f793ce6a5865ea4832b3738d54d4&q=75"></div><p align="center"><em>下午察：习近平在年度经济会议上“加重语气”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b67489ca51128bd7a24c1c8a30c92d6b824f793ce6a5865ea4832b3738d54d4?w=800&ssl=1&quality=75"></div><p align="center"><em>下午察：习近平在年度经济会议上“加重语气”</em></p>
 
 会议也说，元旦、春节将至，各级市场监管部门要始终绷紧安全这根弦，强化风险隐患排查和应急处置，严格落实值班值守等制度。要做好重要民生商品稳价保质等工作，维护好节日期间市场秩序和消费环境。
 
@@ -2980,9 +3036,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 上海也将建设面向AI代理的词元工厂，培育“结果即服务”（RaaS）等新型商业模式，推动AI服务向以实际交付成果衡量价值的方向发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F83159aec70de8f98fab920fa80f3d32fd22abc412cbbfcb52e17f6bb772b7739&q=75"></div><p align="center"><em>上海出台“沪十条”扶持AI初创企业 发放词元补贴</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/83159aec70de8f98fab920fa80f3d32fd22abc412cbbfcb52e17f6bb772b7739?w=800&ssl=1&quality=75"></div><p align="center"><em>上海出台“沪十条”扶持AI初创企业 发放词元补贴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb49df1a902aae55716fd62168c8af60cf3b03f118981c2740f61408d8f44b54&q=75"></div><p align="center"><em>浙江打造首个“词元自由岛” 创业者每年可申领10亿词元</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/db49df1a902aae55716fd62168c8af60cf3b03f118981c2740f61408d8f44b54?w=800&ssl=1&quality=75"></div><p align="center"><em>浙江打造首个“词元自由岛” 创业者每年可申领10亿词元</em></p>
 
 词元（Token）是AI大模型处理和生成信息的基本单位，也是目前大模型服务商向用户收费的主要计量单位之一。词元工厂则通过整合算力、模型和软件等资源，将计算能力转化为可供用户调用的AI服务。
 
@@ -3066,33 +3122,103 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 
 ---
-### 王毅：元首外交是中美关系定盘星 相互尊重是稳定锚
+### 疑涉军事机密 美空袭古巴前预测平台现大量新户押注
 
-*2026-12-29 11:18｜联合早报*
+*2026-12-29 13:48｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3a0aeb7779b0f78f6afe72157c90de51f7c02d85a9471fb48a4855b362c3809f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国外长王毅星期二（12月29日）在北京出席2026年国际形势与中国外交研讨会开幕式并发表演讲。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa596cb15858059c5ae5b0eab053d5ead9861ca21543274bb21ed80ff5487fd9a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>Polymarket称，公司一直致力于侦测和遏制内幕交易，并向执法和监管机构举报可疑账户。 （路透社档案照片）</em></p>
 
-中国外长王毅回顾中美元首今年四次会晤时说，发展中美关系，元首外交是“定盘星”，相互尊重是“稳定锚”，实际行动是“推进器”。
+数据分析公司BETINT的一份报告显示，美军空袭古巴前，预测市场平台Polymarket的61个新注册账户押注美国将袭击古巴，引发有人利用军事机密下注的疑虑。
 
-中共政治局委员、外交部长王毅星期二（12月29日）在北京出席2026年国际形势与中国外交研讨会开幕式并发表演讲时，作出上述表述。
+路透社报道，BETINT指出，美军星期一（12月28日）凌晨空袭古巴前，这61个账户在Polymarket的离岸平台合计下注约1万7000美元（约2万2100新元）。截至星期一清晨，这些账户预计可获约14万3000美元的赔付。
 
-王毅说，过去一年的实践和进展表明，只要中美两国摒弃成见、正视现实、拿出诚意、排除干扰，就可以在务实合作中互利共赢，在良性竞争中彼此成就。
+其中许多账户在注册后一小时内就下了第一笔，也是唯一一笔赌注。
 
-他也说，中美两国可以“在求同存异中妥处分歧，在累积互信中构筑和平”，从而为两国人民带来更多福祉，为世界带来正面预期。
+其中一个账户在美军发动袭击前不到两小时注册，并在美国总统特朗普宣布空袭消息前仅70分钟，下注1127美元。
 
-中国国家主席习近平与美国总统特朗普今年罕见地在一年内举行四次面对面会晤。特朗普今年5月访华，习近平9月回访美国，两人随后于11月在深圳亚太经济合作组织（APEC）峰会期间再度会面。
+BETINT说，许多用户未等Polymarket结算就已套现。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc359ba3f437afa9ec103bb7c9a00edcaa6f3681500796f4674867b81cd73d30&q=75"></div><p align="center"><em>习特“一年四会”：2026年中美元首外交盘点</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bf74e5bdf90bcc525ce42499da809178c05a5275cd8ffa35aa36632f29bc2fcf?w=800&ssl=1&quality=75"></div><p align="center"><em>美军夜袭哈瓦那 五道问题看懂古巴危机走向</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e2ba867d7c00c473258b2a6cf3be86f62da6eb04e0bcfd05abb0bc3e7cf4e9d&q=75"></div><p align="center"><em>谢锋撰文回顾习特四次会晤 盼明年以“钉钉子”精神落实共识</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06f77e0dde497107e3b99dd91ad492d67c41e8a4683f62a9581c975ffa4cb581&q=75"></div><p align="center"><em>美国打击哈瓦那港军事设施 古巴宣布与美断交</em></p>
 
-本月15日，习近平与特朗普在二十国集团（G20）迈阿密峰会闭幕后，通过双边晚宴举行今年第四次会晤。
+BETINT在博客文章中说：“根据我们的初步判断，调查所分析的投注行为符合利用国家安全机密进行交易的特征，应对此展开彻底调查。”
 
-迈阿密会晤后，中美两国同意将贸易休战期再延长半年至明年7月10日。这是双方自去年10月中美元首釜山会晤确认贸易休战安排以来，第二度延长休战期。
+如果这些可疑交易获得证实，这将是近期又一起预测市场用户疑似利用军事机密下注的案例。批评人士担心，预测市场行业可能危害国家安全。
 
-不过，中美在先进技术出口管制等问题上仍存分歧。特朗普星期天（27日）表明，他不会签署一项旨在限制中国获取先进人工智能（AI）晶片的法案，但会让法案自动成为法律。他警告，这项立法可能损害美中关系。
+Polymarket回应路透社询问时，没有直接回应BETINT指出的具体交易，但强调公司遵守法律，旗下预测市场提供准确、及时的信息。
 
-標籤：王毅、中国、美国、中美关系、中国外交
+一名发言人说：“我们致力于依法运营。我们不对地缘政治相关的预测市场交易收取费用，限制这类市场既无法阻止冲突，也无法消除冲突造成的经济波动。”
+
+美国一个陪审团近日裁定，特种部队士兵范·戴克（Gannon Van Dyke）电汇欺诈罪成，但与内幕交易相关的控罪不成立。他此前在Polymarket押注美军会在2026年1月抓捕委内瑞拉时任总统马杜罗。
+
+Polymarket此前说，公司致力于侦测和遏制内幕交易，并与执法和监管机构合作，包括向当局举报可疑账户。公司也称，已阻止美国用户访问此次涉事、不受监管的离岸平台。
+
+標籤：美国、古巴、美军、空袭
+
+
+---
+### 韩国上调所得税门槛缓解生活费高涨民怨
+
+*2026-12-29 13:44｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe192c58e77589805fa6d83a0b701b2737eb3a9456978881780181c48ea9aab5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+韩国通胀居高不下，首尔政府宣布，计划每两年根据通胀情况调整一次税级区间，将所得税与物价挂钩，以回应民间对实际收入停滞，税负却被加重的抱怨。 （法新社）
+
+韩国总统府星期二（12月29日）宣布，计划调高个人所得税的最低门槛，同时提高餐费补贴的免税额度，以协助民众缓解生活费压力。
+
+根据税务改革方案，最低的6%税率区间的应缴税收入上限将从1400万韩元提高至1500万韩元（约1万4677新元），15%税率区间的上限将从5000万韩元提高至5300万韩元。
+
+首尔政府还宣布，计划每两年根据通胀情况调整一次税级区间，这实际上等于将所得税与物价挂钩，以回应民众关于实际收入停滞、税负却被暗中加重的抱怨。
+
+此外，对于工作场所不提供餐食的劳动者，他们的餐费补贴的每月免税额度将从20万韩元提高至25万韩元，以反映外食价格上涨。
+
+总统府表示，自2023年上次调整所得税门槛以来，消费者物价平均上涨了7.3%。韩国官方的年度所得税收入预算，预计将从2023年的59.1万亿韩元增至2027年的102.4万亿韩元。
+
+生活费上涨推动消费转变 韩国二手时尚走向主流
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1f3220561c6fb220f57a1803fb1f9c6d20f3e85cf4e8fc3686c69227700aa34&q=75"></div>
+
+韩国高龄就业人数首破1000万 近七成希望工作至74岁
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84b5dbd1cf9cda0b85db108604289dc89aeb839ab434257557a60492ca33aa1c&q=75"></div>
+
+拟议的税改须经国会批准，并将从2027年起生效。
+
+標籤：通货膨胀、所得税
+
+
+---
+### 消息：俄乌预计本周再交换逾千名战俘
+
+*2026-12-29 13:41｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc14c3d183843067469c09c4ce52b224b7c98224e02c33e7c6389300677bcb05%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+俄乌在圣诞节短暂的停火后恢复交火。在乌克兰首都基辅，一名消防员为被俄方击中燃烧的车辆灭火。 （法新社）
+
+俄方消息指，俄罗斯与乌克兰将于本周三和周四各交换700名战俘。
+
+法新社星期二（12月29日）报道，俄罗斯议员萨拉利耶夫（Shamsail Saraliev）前一天在Telegram上写道：“俄方谈判代表已就战俘名单达成一致，并同意按‘700换700’的方式进行交换。交换定于12月30日至31日进行。”
+
+本月早前，在美国斡旋的战俘交换安排下，双方已交换了数百名战俘。根据安排，交战双方最终将共释放数千名战俘，而最新一次交换正值两国在圣诞节和新年期间达成一系列停火之际。
+
+美国特使、特朗普总统女婿库什纳此前曾表示，华盛顿希望在“假期前”促成3400名战俘获释，这将成为持续近五年的俄乌战争中规模最大的一次战俘交换。
+
+自2022年俄罗斯出兵乌克兰以来，交换战俘及阵亡士兵遗体一直是双方为数不多的合作领域之一。
+
+普京承认俄导弹侵犯芬兰领空 称技术故障所致
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bb76445113efb0898f23264a5a7dd5d769a5da6a793e3750111e90585b2b61d6?w=800&ssl=1&quality=75"></div>
+
+斯洛伐克总理会晤普京 吁俄乌增加停火次数
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec991216f73602d1ba06ea38ea729b54769dfb3b2a6ea3d712b7939d7c50fb3e&q=75"></div>
+
+面对外交僵局和战事持续，华盛顿选择将重点放在战俘交换，以及计划在年末假期实施的三次短暂停火上。
+
+標籤：俄乌战争
 
 
 ---
@@ -3465,111 +3591,3 @@ OpenAI否认这一说法，称这名研究员已于10月1日升职。
 Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力监管，法律也应规定最先进的模型须接受独立评估。但我们不认同这起诉讼中的指控。”
 
 標籤：AI、人工智能、OpenAI、Anthropic、监管
-
-
----
-### 美国航空暂停飞往古巴航班至2027年1月1日
-
-*2026-12-29 08:28｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd4baccaa3a2baf676a878e305af65d771b4827183d0d430720050a85577aa03d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国联邦航空管理局和欧盟航空安全局已指示旗下监管的航空公司不得飞入哈瓦那飞行情报区。 （彭博社）</em></p>
-
-美军空袭古巴首都哈瓦那后，美国航空公司（American Airlines）宣布，取消截至2027年1月1日所有飞往古巴的航班。多家航空公司也调整航线，避开古巴领空。
-
-路透社报道，美国航空星期一（12月28日）说，公司将安排部分航班绕飞，同时继续评估能否在受影响的空域安全飞行。
-
-美国航空每天有22至24趟航班往返迈阿密和古巴。公司早前说，古巴领空关闭也影响飞往和途经委内瑞拉、牙买加和墨西哥的航班。
-
-美国联邦航空管理局发布飞行通告，禁止美国航空公司和飞行员飞入哈瓦那飞行情报区。当局说，禁令已延长至美国东部时间星期二（29日）上午9时（新加坡时间晚上10时）。
-
-欧盟航空安全局则建议欧洲航空公司避开古巴领空，直至2027年1月4日。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8582a072d6be828c64e84f9a2be8e2b89865ac1b4c8559a2842cf3c7b1c0bb1c&q=75"></div><p align="center"><em>安理会将开紧急会议讨论美军空袭古巴</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35fc753613a1d8e5594411e03d821c99b8d0d24deeba18a98da36b06a4668715&q=75"></div><p align="center"><em>数千古巴人走上哈瓦那街头抗议美军空袭</em></p>
-
-德国汉莎航空集团说，旗下包括汉莎航空、瑞士国际航空和奥地利航空在内的航空公司，已暂停飞越古巴领空至少24小时。
-
-加拿大航空也调整部分飞往加勒比海和拉丁美洲的航线，预计飞行时间将比平时稍长。美国西南航空和加拿大西捷航空则警告，部分航班可能延误或取消。
-
-西班牙欧罗巴航空（Air Europa）已取消原定星期一和星期二从马德里飞往哈瓦那的航班。
-
-中国国际航空公司在美军空袭前已完成最近一趟北京经马德里往返哈瓦那的航班。下一趟航班定于12月30日起飞，目前尚不清楚能否如期执飞。
-
-加勒比海地区的航空业人士和官员认为，事件至今对航空交通的影响有限，但一些人担忧美国若持续对古巴采取军事行动，可能波及这个依赖旅游业的地区，导致航班和邮轮行程延误。
-
-牙买加旅游部长巴特利特（Edmund Bartlett）说，飞往牙买加的航班中，92%须飞越古巴领空。
-
-他说：“如果古巴领空持续关闭，航班调度以及抵达和起飞时间都将受到影响。”
-
-古巴2026年已因航空燃油严重短缺，迫使包括西捷航空、法航荷航集团和西班牙国家航空在内的多家国际航空公司暂停飞往古巴的航班。
-
-標籤：美国、古巴、航班、美国航空公司、美军、空袭
-
-
----
-### 数千古巴人走上哈瓦那街头抗议美军空袭
-
-*2026-12-29 08:06｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F711490ddcf68b64988aeb614113025a6b0e7389f921fd2070f0f3e73512ebfee%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，古巴民众挥舞国旗，沿着哈瓦那的滨海大道游行。古巴总统迪亚斯-卡内尔此前呼吁民众保持冷静，做好抵抗入侵的准备。 （路透社）</em></p>
-
-美军战机轰炸古巴首都哈瓦那的军事设施后，数千名古巴人走上街头，谴责美军的袭击，并誓言抵抗美国任何进一步的军事行动。
-
-路透社报道，66岁的古巴总统迪亚斯-卡内尔星期一（12月28日）身穿军装发表讲话，呼吁民众保持冷静，并做好准备，一旦遭入侵就奋起抵抗。
-
-游行在迪亚斯-卡内尔发表讲话后展开。民众挥舞旗帜，沿着哈瓦那历史悠久的滨海大道游行，有的牵着年幼的孩子，有的推着脚踏车，还有的拄着拐杖。
-
-美国总统特朗普称，美军的空袭“彻底摧毁”了古巴准备用来袭击美国的无人机和其他武器。古巴政府斥这一说法是诽谤，指美方以此为借口袭击古巴。
-
-52岁的哈瓦那居民古斯曼（Lisette Guzman）说：“如果他们日后入侵，我不知道我们能否获胜，但我们绝不会让他们轻易得逞。我们知道如何自卫。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F422ed389a792a5371c58d065cf40bd69b1f9dd86679d3aba99de4e1ce2997ba3&q=75"></div><p align="center"><em>古巴要求联合国召开紧急会议讨论美军空袭</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06f77e0dde497107e3b99dd91ad492d67c41e8a4683f62a9581c975ffa4cb581&q=75"></div><p align="center"><em>美国打击哈瓦那港军事设施 古巴宣布与美断交</em></p>
-
-古巴官员说，美军凌晨的空袭造成一人受伤。
-
-33岁的哈瓦那居民加西亚（Alejandro Garcia）认为，尽管古巴人各有不同看法，但如果美国再次发动袭击，造成更多伤亡，民众将团结起来。
-
-他说：“政府的回应恰到好处，既展现我们是一个坚定不移、坚韧不拔的民族，也证明我们不是委内瑞拉，我们不会屈服。”
-
-近一年前，美军夜袭委内瑞拉，抓走时任总统马杜罗。马杜罗目前因贩毒指控被关押在美国，他否认有关指控。
-
-自卡斯特罗1959年领导古巴革命以来，古巴一直由共产党执政。当地鲜少出现反政府示威，2021年参与示威的民众因扰乱公共秩序、煽动叛乱等罪名迅速被判监。
-
-在美国迈阿密的“小哈瓦那”，一些古巴侨民则庆祝美军发动空袭，希望古巴迎来积极改变。
-
-法国巴黎和西班牙马德里也爆发抗议活动。巴黎示威者在共和国广场焚烧美国国旗，马德里则有数百人手持古巴国旗集会，部分示威者呼吁欧盟采取更强硬的立场，另一些则要求美国结束对古巴长期实施的贸易禁运。
-
-標籤：美国、古巴、抗议、美军、空袭、游行、袭击
-
-
----
-### 安理会将开紧急会议讨论美军空袭古巴
-
-*2026-12-29 07:41｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9b6ac7390e7b3b24ce6a14fcf6537b5d2e28a4d7e8fd31f025db966b908fb98b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-联合国秘书长古特雷斯谴责美军空袭古巴，指此举违反国际法。 （路透社）
-
-联合国安全理事会将应俄罗斯和中国的要求，召开紧急会议讨论美军空袭古巴一事。
-
-法新社报道，安理会轮值主席国利比里亚宣布，紧急会议将于星期二（12月29日）格林尼治时间下午3时（新加坡时间晚上11时）举行，证实俄罗斯此前公布的消息。
-
-美国总统特朗普下令美军星期一（28日）凌晨空袭古巴首都哈瓦那的一座海军造船厂，引起国际社会广泛谴责。
-
-联合国秘书长古特雷斯指美军的袭击违反国际法。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F422ed389a792a5371c58d065cf40bd69b1f9dd86679d3aba99de4e1ce2997ba3&q=75"></div><p align="center"><em>古巴要求联合国召开紧急会议讨论美军空袭</em></p>
-
-美国打击哈瓦那港军事设施 古巴宣布与美断交
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06f77e0dde497107e3b99dd91ad492d67c41e8a4683f62a9581c975ffa4cb581&q=75"></div>
-
-特朗普称，古巴对美国构成直接军事威胁，是他下令发动袭击的原因。古巴否认这一说法。
-
-普京承认俄导弹侵犯芬兰领空 称技术故障所致
-
-標籤：美国、古巴、安理会、美军、空袭

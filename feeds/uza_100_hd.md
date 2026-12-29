@@ -50,6 +50,14 @@
 
 
 ---
+### 阿塞拜疆信用评级达到历史里程碑
+
+*2026-12-29 12:40｜Sherzod Isayev*
+
+阿塞拜疆的外汇储备几乎是国家外债的20倍。对该国金融稳定性的国际评价也升至历史纪录水平：“穆迪”国际评级机构将主权信用评级上调至Baa2。
+
+
+---
 ### 我国年轻棋手将在世界锦标赛决赛中与俄罗斯队较量
 
 *2026-12-29 11:18｜Sherzod Isayev*
@@ -64,7 +72,7 @@
 
 在国际舞台上，对美国打击的反应各不相同。一些国家谴责这一举措，另一些则表示支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F26%2F9464834c0dceb309efcf823ad661cd30_low.webp&q=75"></div><p align="center"><em>美国：委内瑞拉之后轮到古巴了吗？</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/26/9464834c0dceb309efcf823ad661cd30_low.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国：委内瑞拉之后轮到古巴了吗？</em></p>
 
 
 ---
@@ -90,7 +98,7 @@
 
 伊朗外交部发言人伊斯梅尔·巴加伊在周度新闻发布会上表示，在制裁解除和美国海上封锁结束之前，德黑兰不会与华盛顿谈判。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F05%2F19%2F14%2F42%2FaZ1hKSvoNcRkOFug8M7WPODHlGxy7gcU_low.jpg&q=75"></div><p align="center"><em>特朗普暂停了对伊朗的打击计划，但是……</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/05/19/14/42/aZ1hKSvoNcRkOFug8M7WPODHlGxy7gcU_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普暂停了对伊朗的打击计划，但是……</em></p>
 
 
 ---
@@ -108,7 +116,7 @@
 
 学生运动候选人拉多米尔·萨伊奇奇在总统选举中以84.75%的得票率获胜。他将接替担任总统九年的亚历山大·武契奇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F10%2F12%2F22%2FifcUlUGOQQaWUfhBksHL3nfBjryS0g49_low.png&q=75"></div><p align="center"><em>塞尔维亚总统：欧洲正处于一场大战的边缘</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/10/12/22/ifcUlUGOQQaWUfhBksHL3nfBjryS0g49_low.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚总统：欧洲正处于一场大战的边缘</em></p>
 
 
 ---
@@ -179,14 +187,6 @@
 在阿曼苏丹国举行的第四届市政委员会选举中，有效利用了数字技术潜力来提高选民积极性、确保投票过程透明度。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F18%2F19%2F18%2FM1vYTaiw5sahCZCnsOh1qnBbzpJK400c_low.jpg&q=75"></div><p align="center"><em>人工智能的未来将在塔什干峰会上进行讨论</em></p>
-
-
----
-### 举重：74枚奖牌、68项纪录、1504名运动员的激情
-
-*2026-12-28 10:15｜Sherzod Isayev*
-
-在即将过去的2026年，我国举重运动员在国内举办的锦标赛和国际赛事中刷新了乌兹别克斯坦的68项纪录。
 
 
 ---

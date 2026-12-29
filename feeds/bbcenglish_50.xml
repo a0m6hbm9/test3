@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T09:13:04+00:00</updated>
+  <updated>2026-12-29T09:59:28+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -82,7 +82,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c68jj8vmkvpko</id>
-    <title>Hasina's foiled homecoming tests India's gamble on Bangladesh</title>
+    <title>Sheikh Hasina's foiled homecoming tests India's gamble on Bangladesh</title>
     <updated>2026-12-29T00:02:30+00:00</updated>
     <content type="html"><![CDATA[<p>Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
 </p>]]></content>
@@ -241,6 +241,26 @@
     <published>2026-12-28T14:16:14+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmzxxkwnzdxro</id>
+    <title>Man charged with Christmas Day stabbing murder</title>
+    <updated>2026-12-29T08:19:48+00:00</updated>
+    <content type="html"><![CDATA[<p>Police are investigating after a man in his 40s died in Newton Aycliffe on Friday.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmzxxkwnzdxro"/>
+    <summary>Police are investigating after a man in his 40s died in Newton Aycliffe on Friday.</summary>
+    <published>2026-12-29T08:19:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqrllxj2xd71o</id>
+    <title>James McClean announces retirement</title>
+    <updated>2026-12-29T09:59:28+00:00</updated>
+    <content type="html"><![CDATA[<p>McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqrllxj2xd71o"/>
+    <summary>McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.</summary>
+    <published>2026-12-29T09:59:28+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckvgg58j8rxqo</id>
     <title>Chinese trail runner stripped of 100km title over missing cable</title>
     <updated>2026-12-29T06:36:14+00:00</updated>
@@ -301,6 +321,16 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo</id>
+    <title>Australian rules player Impey dies in boat accident</title>
+    <updated>2026-12-29T09:48:37+00:00</updated>
+    <content type="html"><![CDATA[<p>Australian Football League star Jarman Impey dies at the age of 31 after a boating accident in northern Victoria.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo"/>
+    <summary>Australian Football League star Jarman Impey dies at the age of 31 after a boating accident in northern Victoria.</summary>
+    <published>2026-12-29T09:48:37+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo</id>
     <title>The potential striker signings that could save a club's season</title>
     <updated>2026-12-29T08:21:46+00:00</updated>
@@ -339,15 +369,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo"/>
     <summary>After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.</summary>
     <published>2026-12-29T04:45:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo</id>
-    <title>From dream debut to Vegas heartbreak - Lindblad's first F1 season</title>
-    <updated>2026-12-29T08:59:30+00:00</updated>
-    <content type="html"><![CDATA[<p>Arvid Lindblad reflects on the highs and lows of his debut Formula 1 season, from an emotional first race in Melbourne to a painful mistake in Las Vegas.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo"/>
-    <summary>Arvid Lindblad reflects on the highs and lows of his debut Formula 1 season, from an emotional first race in Melbourne to a painful mistake in Las Vegas.</summary>
-    <published>2026-12-29T08:59:30+00:00</published>
   </entry>
 </feed>

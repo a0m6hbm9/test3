@@ -414,7 +414,7 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 「福衛八號」是台灣首個自製光學遙測衛星星系，由6顆1公尺解析度光學遙測衛星及2顆超高解析度光學遙測衛星組成，目標2031年完成布建。首顆齊柏林衛星（FS-8A）於2025年底升空，在軌運行一年，取像品質優於設計，原始解析度1公尺，經後處理可達0.7公尺。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/07/2025-07-24-202510spacex1.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>福衛八號首顆衛星測試完成 10月將搭SpaceX火箭升空</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/07/2025-07-24-202510spacex1.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>福衛八號首顆衛星測試完成 10月將搭SpaceX火箭升空</em></p>
 
 TASA說明，FS-8B於11月24日通過運送前審查（PSR），確認符合運送條件，團隊隨即展開衛星最終整備作業，12月11日開始進行裝箱作業，12月21日先行運送相關地面設備，經過一系列整備、檢查與運送前確認，FS-8B今天上午正式自TASA起運至桃園國際機場，12月29日凌晨將搭乘中華航空貨運班機起飛，前往美國太空軍基地進行發射前相關準備作業。
 
@@ -496,7 +496,7 @@ TASA指出，FS-8B預計最早於2027年2月搭乘SpaceX Transporter-19共乘發
 
 <div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-5144542e050fdc936273ec78d75f633am.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生福利部專家傳授「抗寒護肺4招」，提醒外出採取洋蔥式穿法。中央社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-980714993-1513176114088483-8651120238046258986-n.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>中央氣象署表示，這週稍回暖、元旦連假漸轉冷。中央氣象署提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-980714993-1513176114088483-8651120238046258986-n.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>中央氣象署表示，這週稍回暖、元旦連假漸轉冷。中央氣象署提供</em></p>
 
 <div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-file-1797993495.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>聖誕元旦連假掀返鄉跨年潮 高鐵尖峰自由座恐等逾1小時</em></p>
 

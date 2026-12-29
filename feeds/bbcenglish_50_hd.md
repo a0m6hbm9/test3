@@ -54,7 +54,7 @@ UN humanitarian chief raises alarm over casualties and thousands of people fleei
 
 
 ---
-### Hasina's foiled homecoming tests India's gamble on Bangladesh
+### Sheikh Hasina's foiled homecoming tests India's gamble on Bangladesh
 
 *2026-12-29 00:02*
 
@@ -182,6 +182,22 @@ The Quadrantid meteor shower is active until 12 January 2027 with peak viewing e
 
 
 ---
+### Man charged with Christmas Day stabbing murder
+
+*2026-12-29 08:19*
+
+Police are investigating after a man in his 40s died in Newton Aycliffe on Friday.
+
+
+---
+### James McClean announces retirement
+
+*2026-12-29 09:59*
+
+McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.
+
+
+---
 ### Chinese trail runner stripped of 100km title over missing cable
 
 *2026-12-29 06:36*
@@ -230,6 +246,14 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
+### Australian rules player Impey dies in boat accident
+
+*2026-12-29 09:48*
+
+Australian Football League star Jarman Impey dies at the age of 31 after a boating accident in northern Victoria.
+
+
+---
 ### The potential striker signings that could save a club's season
 
 *2026-12-29 08:21*
@@ -259,11 +283,3 @@ Second seed Gian van Veen is out of the PDC World Championship after a stunning 
 *2026-12-29 04:45*
 
 After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.
-
-
----
-### From dream debut to Vegas heartbreak - Lindblad's first F1 season
-
-*2026-12-29 08:59*
-
-Arvid Lindblad reflects on the highs and lows of his debut Formula 1 season, from an emotional first race in Melbourne to a painful mistake in Las Vegas.

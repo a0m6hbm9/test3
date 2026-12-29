@@ -176,7 +176,7 @@
 
 据越通社报道，党中央书记处12月29日上午在河内举行全国2026年党的检查、监督和纪律工作总结和2027年任务开展会议。党中央总书记、国家主席苏林主持会议并发表指导性讲话。会议以线下与线上相结合的方式举行，各分会场共吸引近8300名代表出席。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/hoi-nghi-968.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>会议现场。</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/hoi-nghi-968.jpeg"></div><p align="center"><em>会议现场。</em></p>
 
 党中央政治局委员、党中央书记处常务书记陈锦秀在会议开幕式上发表讲话时强调，2026年，检查、监督工作逐步实现从“检查、处理”向“监督、预防”转变，为建党整党和经济社会发展事业作出积极贡献。
 
@@ -192,7 +192,7 @@
 
 每一项重大方针政策都要细化为可检查的任务、可量化的成果。要坚决克服学习贯彻全面、报告写得精美、但实际成效仍显有限的现象。要通过检查、监督，同时发掘好模式、好经验和创新做法，进而予以推广、鼓励和激励。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/to-lam8-3251.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/to-lam8-3251.jpeg"></div>
 
 党中央总书记、国家主席苏林发表讲话。
 
@@ -206,13 +206,43 @@
 
 
 ---
+### 古巴驻越大使高度赞赏越南的支持与团结
+
+*2026-12-29 17:17*
+
+12月29日，古巴驻越南大使罗赫略·波兰科·富恩特斯在河内举行的新闻发布会上通报了美国12月28日发动袭击后古巴的局势。他谴责美国的袭击行为，认为这是违反国际法和《联合国宪章》的行径，同时驳斥华盛顿方面的指控，强调古巴从未购买或研发旨在攻击美国领土的武器。
+
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/potal-dai-su-cuba-bay-to-tran-trong-su-ung-ho-va-tinh-doan-ket-cua-viet-nam-9252139-7428.jpg"></div><p align="center"><em>越南驻古巴大使罗赫略·波兰科·富恩特斯在新闻发布会上发言。图自越通社</em></p>
+
+据越通社报道，12月29日，古巴驻越南大使罗赫略·波兰科·富恩特斯（Rogelio Polanco Fuentes）在河内举行的新闻发布会上通报了美国12月28日发动袭击后古巴的局势。他谴责美国的袭击行为，认为这是违反国际法和《联合国宪章》的行径，同时驳斥华盛顿方面的指控，强调古巴从未购买或研发旨在攻击美国领土的武器。
+
+罗赫略·波兰科·富恩特斯大使强调，古巴是一个热爱和平的国家。古巴政府一直以负责任、谨慎的态度采取行动，并将努力防止军事局势升级，同时坚决捍卫国家独立、主权和领土完整，行使国际法所承认的正当自卫权。
+
+罗赫略·波兰科·富恩特斯大使表示，古巴已宣布断绝与美国的外交关系，将确定美国外交人员离开古巴领土的期限，同时暂停根据两国协议安排的古巴移民遣返航班。
+
+援引古巴共产党中央委员会第一书记、古巴国家主席米格尔·迪亚斯-卡内尔（Miguel Díaz-Canel）的讲话，罗赫略·波兰科·富恩特斯大使重申，古巴不会在受到施压、胁迫或威胁的情况下进行对话。然而，这并不改变古巴愿在相互尊重、不干涉彼此内政的基础上，与美国建立和平、互利关系的诚意。
+
+罗赫略·波兰科·富恩特斯大使强调，与美国政府断绝外交关系并不意味着与美国人民断绝关系。古巴仍希望与美国人民保持友好、团结关系，开展互利合作。
+
+罗赫略·波兰科·富恩特斯大使表示，古巴呼吁联合国履行维护国际和平与安全的责任，建议紧急召开联合国大会和安理会会议，同时呼吁国际社会携手维护和平，反对针对古巴的军事行动。
+
+谈及古巴当前局势，罗赫略·波兰科·富恩特斯大使表示，目前古巴局势稳定，民众保持冷静和团结。古巴革命武装力量已做好准备，击退任何针对该国领土的行动。12月28日，超过10万人聚集在首都哈瓦那，谴责美国的袭击，表达了应对国家面临的新风险的坚定决心。
+
+罗赫略·波兰科·富恩特斯大使对越南外交部发言人28日发表的声明表示感谢。该声明重申越南坚定支持古巴的独立、主权和领土完整。大使同时高度评价越南人民在古巴面临困难时期给予古巴人民的团结、支持与深切关怀。
+
+*此前，12月28日，越南外交部发言人范秋姮明确表示：“越南的一贯立场是反对一切侵犯各国独立、主权和领土完整的武力行为。越南重申坚定支持古巴共和国的独立、主权和领土完整。我们呼吁立即停止针对古巴的军事行动，避免紧张局势和冲突进一步升级，在尊重国际法和《联合国宪章》的基础上，通过和平方式解决分歧。”
+
+標籤：古巴驻越南大使、罗赫略·波兰科·富恩特斯、古巴、美国、军事打击、国际和平、国际法、联合国宪章、国际安全
+
+
+---
 ### 胡志明市市委副书记阮福禄：只有政策为人民创造受益机会，阵线才能不断完善
 
 *2026-12-29 16:38｜黎钗*
 
 12月29日中午，胡志明市市委为市领导与党和国家交付任务的协会原领导举行会晤。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/dong-chi-nguyen-phuoc-loc-pho-bi-thu-thanh-uy-tphcm-7-77jpg-9624.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市市委副书记阮福禄在会晤上致辞。图：越勇</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/dong-chi-nguyen-phuoc-loc-pho-bi-thu-thanh-uy-tphcm-7-77jpg-9624.jpg"></div><p align="center"><em>胡志明市市委副书记阮福禄在会晤上致辞。图：越勇</em></p>
 
 党中央委员、胡志明市市委副书记、市越南祖国阵线委员会主席阮福禄，胡志明市市委常务处委员、市越南祖国阵线委员会常务副主席张氏碧幸以及市委常务处委员、市委宣教处主任裴青仁出席。
 
@@ -222,7 +252,7 @@
 
 同时表示，胡志明市共有31个由党和国家交付任务的协会，活动涉及多个领域，是将本市主张、政策传达给团员、会员和民众的重要桥梁。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/dong-chi-nguyen-phuoc-loc-pho-bi-thu-thanh-uy-tphcm-9-2064jpg-7053.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/dong-chi-nguyen-phuoc-loc-pho-bi-thu-thanh-uy-tphcm-9-2064jpg-7053.jpg"></div>
 
 阮福禄副书记向市民运、阵线和团体党委常务处颁发胡志明市市委常务处奖状。图：越勇
 
@@ -232,7 +262,7 @@
 
 各协会还配合成功组织了第十六届国会代表及2026-2031年任期各级人民议会代表选举。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/dong-chi-nguyen-phuoc-loc-pho-bi-thu-thanh-uy-tphcm-2-9975jpg-7907.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/dong-chi-nguyen-phuoc-loc-pho-bi-thu-thanh-uy-tphcm-2-9975jpg-7907.jpg"></div>
 
 胡志明市领导向个人颁发市越南祖国阵线委员会奖状。图：越勇
 
@@ -242,7 +272,7 @@
 
 阮福禄副书记强调：“当政策建议为民众创造受益机会时，阵线和团体才能完善并提升代表和维护团员、会员及人民正当合法权益的职能。与此同时，动员各阶层人民齐心协力参与本市建设和发展，并共同享受这些成果。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/dong-chi-nguyen-phuoc-loc-pho-bi-thu-thanh-uy-tphcm-6-1262jpg-8394.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/dong-chi-nguyen-phuoc-loc-pho-bi-thu-thanh-uy-tphcm-6-1262jpg-8394.jpg"></div>
 
 胡志明市领导向各协会原领导赠送礼物。图：越勇
 
@@ -264,25 +294,25 @@
 
 12月29日上午，胡志明市监察署召开2026年党建工作、任务落实及行政改革总结暨2027年工作方向与任务部署会议。党中央委员、胡志明市市委副书记、市人委会主席黎国峰，以及市人委会副主席陈文柒等同志出席会议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/yqdxlbjwq/2026_12_29/chu-tich-ubnd-tphcm-le-quoc-phong-phat-bieu-chi-dao-8267-147.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市人委会主席黎国峰要求市监察署大力转向早期预警，以防范违法违规行为发生</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/yqdxlbjwq/2026_12_29/chu-tich-ubnd-tphcm-le-quoc-phong-phat-bieu-chi-dao-8267-147.jpg"></div><p align="center"><em>胡志明市人委会主席黎国峰要求市监察署大力转向早期预警，以防范违法违规行为发生</em></p>
 
 在会上发表指导讲话时，胡志明市人委会主席黎国峰评价指出，2026年，市监察署在指挥调度方面推出多项革新创新举措，切实保障各项工作按要求进度顺利推进。
 
 胡志明市人委会主席要求，2027年，市监察署要严格贯彻落实政府总理和政府监察总署长的指示精神，持续推动监察工作实现根本性创新。全行业必须从“发现违法违规后进行查处”向“早期预警、风险管控及源头预防”转变。为此，市监察署需加强信息汇总研判，对通过监察发现的苗头性问题及具体情况及时发出预警，促使各有关部门、单位及相关对象主动引起重视、及早整改纠正，坚决避免发生违法违规行为。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/yqdxlbjwq/2026_12_29/anh-dong-chi-le-quoc-phong-va-dong-chi-tran-van-bay-chuc-mung-tap-the-thanh-tra-tphcm-nhan-bang-khen-cua-chu-tich-ubnd-thanh-pho-7437-9613.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/yqdxlbjwq/2026_12_29/anh-dong-chi-le-quoc-phong-va-dong-chi-tran-van-bay-chuc-mung-tap-the-thanh-tra-tphcm-nhan-bang-khen-cua-chu-tich-ubnd-thanh-pho-7437-9613.jpg"></div>
 
 黎国峰同志与陈文柒同志向荣获市人委会主席奖状的胡志明市监察署集体表示祝贺。图：越勇
 
 与此同时，要进一步革新具体案件的监察视角与工作方法，明确界定是非曲直、执行依据及具体整改要求，特别是在参与疏通积压项目与难点堵点方面发挥积极作用；同时牵头跟踪、督促落实尚未办结的监察结论，并及时向市人委会领导汇报进度。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/2-chu-tich-ubnd-tphcm-le-quoc-phong-trao-huan-chuong-lao-dong-hang-ba-cua-chu-tich-nuoc-den-2-ca-nhan-4339.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2-Chủ tịch UBND TPHCM Lê Quốc Phong trao Huân chương Lao động hạng Ba của Chủ tịch nước đến 2 cá nhân.jpg</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/2-chu-tich-ubnd-tphcm-le-quoc-phong-trao-huan-chuong-lao-dong-hang-ba-cua-chu-tich-nuoc-den-2-ca-nhan-4339.jpg"></div><p align="center"><em>2-Chủ tịch UBND TPHCM Lê Quốc Phong trao Huân chương Lao động hạng Ba của Chủ tịch nước đến 2 cá nhân.jpg</em></p>
 
 胡志明市人委会主席黎国峰向2名个人颁授国家主席授予的三等劳动勋章。图：越勇
 
 本市监察署还必须集中精力提升信访接待和申诉、控告案件办理质量；扎实做好源头分类筛选与精准分流工作，切实减轻办理压力，加快符合受理条件信件的处理进度。黎国峰同志特别提示，100%信件的办结率必须真正转化为人民群众的实质性满意度。要确保群众的疑虑和诉求在基层一线得到彻底妥善解决，有效减少重复信访或越级上访现象。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/3-chu-tich-ubnd-tphcm-le-quoc-phong-chuc-mung-tap-the-thanh-tra-tphcm-nhan-bang-khen-cua-chu-tich-ubnd-thanh-pho-9894.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3-Chủ tịch UBND TPHCM Lê Quốc Phong chúc mừng tập thể Thanh tra TPHCM nhận Bằng khen của Chủ tịch UBND Thành phố.jpg</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/3-chu-tich-ubnd-tphcm-le-quoc-phong-chuc-mung-tap-the-thanh-tra-tphcm-nhan-bang-khen-cua-chu-tich-ubnd-thanh-pho-9894.jpg"></div><p align="center"><em>3-Chủ tịch UBND TPHCM Lê Quốc Phong chúc mừng tập thể Thanh tra TPHCM nhận Bằng khen của Chủ tịch UBND Thành phố.jpg</em></p>
 
 胡志明市人委会主席黎国峰祝贺本市监察署集体荣获市人委会主席奖状。图：越勇
 
@@ -304,7 +334,7 @@
 
 据越通社报道，12月27日至29日，湄公河—澜沧江合作第五次领导人会议在中国广西桂林举行。会议以“共启金色新十年，共绘合作新图景”为主题，适逢湄澜合作机制成立10周年。中国国务院总理李强和泰国总理阿努廷·参威拉军共同主持会议，越南政府总理黎明兴、柬埔寨首相洪玛奈、老挝政府总理宋赛·西潘敦和缅甸总统敏昂莱出席。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/lan-thuong2-1333.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>泰国总理阿努廷·参威拉军将湄公河—澜沧江合作（MLC）领导人会议联合主席一职移交给越南政府总理黎明兴。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Flan-thuong2-1333.jpg&q=75"></div><p align="center"><em>泰国总理阿努廷·参威拉军将湄公河—澜沧江合作（MLC）领导人会议联合主席一职移交给越南政府总理黎明兴。图：越通社</em></p>
 
 这是黎明兴同志首次以政府总理身份出席湄澜合作领导人会议，体现了越南对湄公河次区域合作的高度重视以及积极推动区域经济联通、共同应对地区挑战的意愿。越南此次还以2027—2028年湄澜合作共同主席国身份出席会议。
 
@@ -332,7 +362,7 @@
 
 中国国务院总理李强表示，中国始终高度重视对越关系，将越南视为周边外交的优先方向。中国愿同越南政府密切配合，落实两党两国最高领导人达成的重要共识，保持经常性高层交往，为双边合作提供战略指引。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/potal-giao-su-trung-quoc-viet-nam-co-vai-tro-quan-trong-trong-thuc-day-hop-tac-mekong-lan-thuong-9247082-2567.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fpotal-giao-su-trung-quoc-viet-nam-co-vai-tro-quan-trong-trong-thuc-day-hop-tac-mekong-lan-thuong-9247082-2567.jpg&q=75"></div>
 
 福建华侨大学国际关系学院黄日涵教授 。图自越通社
 
@@ -349,46 +379,6 @@
 中国专家学者期待，下一阶段越中两国进一步发挥共同主席国作用，携手其他成员国深化青年交流、科技创新和绿色经济等领域合作，推动湄澜合作走深走实，更好惠及各国人民，促进区域可持续发展。
 
 標籤：越南、政府总理、黎明兴、中国国务院总理、李强、中国、湄公河—澜沧江合作第五次领导人会议、广西桂林、泰国、阿努廷·参威拉军
-
-
----
-### 党中央总书记、国家主席苏林出席党检查、监督和纪律工作全国总结会议
-
-*2026-12-29 09:39｜《新闻与民族报》*
-
-2026年12月29日上午，党中央总书记、国家主席苏林在党中央总部出席党2026年检查、监督和纪律工作全国总结会议。会议以现场和线上相结合的形式举行，并部署2027年工作任务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9810-6831.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9811-1110.jpeg&q=75"></div><p align="center"><em>Ctri</em></p>
-
-党中央总书记、国家主席苏林出席党2026年检查、监督和纪律工作全国总结会议，并部署2027年工作任务。图片：统一/越通社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9812-7641.jpeg&q=75"></div>
-
-党中央政治局委员、党中央书记处常务书记陈锦秀在会议上致开幕词。图片：芳花/越通社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9813-9606.jpeg&q=75"></div>
-
-党中央委员、党中央检查委员会常务副主任陈进兴在会上作报告。图片：芳花/越通社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9814-2987.jpeg&q=75"></div>
-
-出席会议的代表。图片：芳花/越通社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9815-630.jpeg&q=75"></div>
-
-出席会议的代表。图片：统一/越通社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9816-798.jpeg&q=75"></div>
-
-出席会议的代表。图片：统一/越通社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9817-4649.jpeg&q=75"></div>
-
-会议现场。图片：芳花/越通社
-
-標籤：苏林、党中央、全国会议、党检查、党监督、党纪律、检查工作、监督工作、纪律处分、工作总结
 
 
 ---
@@ -413,6 +403,64 @@
 以上各界热心人士及团体对本庙的鼎力支持与慷慨襄助，本人谨代表古芝关帝庙理事会，致以最诚挚的谢意和崇高的敬意！承蒙各界关怀与支持，使本庙各项会务得以顺利推动，也为华人传统文化的传承与弘扬增添力量。如有遗漏或错漏之处，敬请海涵。
 
 標籤：古芝关帝庙、罗文志会长、古芝关帝庙罗文志会长、古芝关帝庙理事会、罗文志、穗城会馆、义安会馆、二府会馆、海南会馆、温陵会馆
+
+
+---
+### 核实凌晨酒馆混战事件
+
+*2026-12-29 17:33｜阮新*
+
+胡志明市盛美西坊公安12月29日表示，正与各业务单位配合，查明雍文谦街一家酒馆发生的斗殴事件。该事件导致整个区域陷入混乱。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/danh-nhau-nao-loan-do-mau-thuan-an-nhau-10-1260jpg-4104.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一群人打架，引发现场混乱。视频截图</em></p>
+
+据初步消息，同日凌晨，两名女子来到雍文谦街一家酒馆用餐饮酒时，与坐在邻桌的一名男青年发生矛盾。
+
+争吵过程中，该男青年突然冲上前殴打其中一名女子。尽管周围的人迅速劝阻，事态仍继续升级，演变为多人冲突。
+
+从记录现场的片段画面中可以看到，约5名男女不断叫喊，冲上前围殴一人。
+
+其中一人还手持椅子，企图攻击对方，但被民众及时制止。
+
+这场混战持续大约五分钟，随后涉事人员迅速上车离开现场。
+
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/danh-nhau-nao-loan-do-mau-thuan-an-nhau-0-8590jpg-9015.jpg"></div>
+
+事发地点位于一家酒馆门前。图：阮新
+
+標籤：业务单位、雍文谦街、酒馆、斗殴事件、矛盾、争吵、冲突
+
+
+---
+### VN-Index强劲反弹 多只从HNX转至HOSE上市的股票仍大幅下跌
+
+*2026-12-29 17:18｜绒阮*
+
+VN指数在12月29日早盘大跌逾30点后反转回升，盘中较低点回升近45点，收盘上涨近15点。
+
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/img-4225-9865png-3306.jpg"></div><p align="center"><em>市场反弹势头积极，绿色和紫色涨幅股票遍布市场。图：HOSE</em></p>
+
+12月29日，越南股市出现引人注目的反转。VN-Index开盘后继续下跌逾30点，但随后强劲反弹，盘中较低点回升近45点，最终以红盘报收。
+
+金融板块（包括银行和证券）积极回升，涨势扩散至多个行业板块。其中，VBB和FTS涨停；BID上涨4.3%、TCB上涨3.13%、VCB上涨3.85%、VCI上涨3.7%、SSI上涨3.1%及TCX上涨3.85%等。
+
+此外，房地产、油气、钢铁和消费板块也一律回升。PNJ、NKG、DAH等部分股票涨停。
+
+相反，部分股票仍面临较大抛压并走低。值得注意的是，多只由河内证券交易所（HNX）转至胡志明市证券交易所（HOSE）上市的股票继续大幅下跌，其中THD和BAB跌停，KSV下跌4.2%。此外，VHM下跌2.1%及SHB下跌1.4%等。
+
+另一积极信号是，外国投资者在HOSE连续第二个交易日净买入，金额超过755亿元。然而，VIC仍遭外资大幅净卖出，金额近3240亿元。
+
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/khoi-ngoai-29-12-9035jpeg-6238.jpg"></div>
+
+外资在HOSE小幅净买入，但大举卖出VIC股票。
+
+收盘时，VN-Index上涨14.72点（0.95%），至1571.66点。全市场共有282只股票上涨，212只下跌，70只持平。成交总额超过14万2000亿元，较前一交易日增加约4000亿元。
+
+分析专家在评价市场时指出，年初至今，VN指数下跌11.8%，而跌幅超过20%的股票占比高达54%。这一走势在一定程度上为反弹创造了条件，尤其是在指数已回落至较低支撑区域的情况下。
+
+在2026年最后几个交易日，MB证券公司（MBS）提出，VN-Index失守1580至1600点区间是一个警示信号，因为下一支撑位距离较远。MBS确定，1556至1560点是下一个重要支撑区域。若指数反弹，则将面临1600至1620点的阻力区。
+
+標籤：VN-Index、越南股市、股票、金融板块、银行、证券、房地产、油气、钢铁、消费板块
 
 
 ---
@@ -480,7 +528,7 @@
 
 两项工程总投资近2400亿元，经费来自胡志明市财政预算。两所学校都将配套建设图书馆、游泳池、多功能室、体育活动区，以及配置教学所需设备。工程建成后，将新增58间教室，可满足2030名学生的就学需求，有助于缓解当地学校及教室超负荷的压力，并为开展全天两个时段教学创造条件。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/truong-tan-thoi-hiep-1-6703.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/truong-tan-thoi-hiep-1-6703.jpg"></div>
 
 裴明盛副主席在开工仪式上发表讲话。图：吴平
 
@@ -490,7 +538,7 @@
 
 裴明盛副主席要求新泰协坊与教育部门配合，根据各学年、学段及居民区的情况，盘点并预测学校和教室需求，主动安排土地储备、制定投资项目清单，优先考虑人口增长较快、学校及教室仍然不足的地区。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/truong-tan-thoi-hiep-2-6650.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/truong-tan-thoi-hiep-2-6650.jpg"></div>
 
 代表们举行奠基仪式，正式启动学校建设工程。图：吴平
 
@@ -508,7 +556,7 @@
 
 据越通社报道，在2027年元旦假期到来前，位于广宁省下龙市的Paradise Suites酒店已提前20天订满，较去年同期更早。该企业过夜游轮的入住率也达到90%，其中国际游客约占65%。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/ha-long-bay-anh-ttxvn-4766.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>下龙湾。图自越通社</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/ha-long-bay-anh-ttxvn-4766.jpg"></div><p align="center"><em>下龙湾。图自越通社</em></p>
 
 越南天堂（Paradise Vietnam）集团销售总监阮国维介绍，2026年底至2027年初国际游客数量同比增长约8%至10%，人均消费水平增长约10%至15%。这反映出国际游客倾向于优先选择高端住宿设施和豪华游轮的趋势。
 
@@ -538,7 +586,7 @@ Paradise Vietnam集团销售总监阮国维表示，企业不再局限于单纯�
 
 2026年初至今，岘港高科技园区及各工业区管委会所属功能区新批引进24个项目，其中包括8个外商直接投资（FDI）项目、注册资本总额5亿多美元，以及16个内资项目、注册资本总额20.703712万亿元。截至目前，各功能区共有665个在营项目，其中FDI项目183个、投资总额27.72892亿美元，内资项目482个、投资总额45.996679万亿元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fda-nang-4068.jpg&q=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/da-nang-4068.jpg"></div>
 
 党中央委员、岘港市委常务副书记阮克全强调，全市经济保持高增长态势；2026年全年地区生产总值（GRDP）预计增长11.29%，在全国34个省市中排名第8；其中2026年第四季度预计增长13.93%，在全国34个地方中排名第2。其中，工业—建筑业和服务业继续对2026年增长作出重大贡献，增速分别为12.6%和11.86%。服务业和旅游业持续活跃发展，多项国家级、国际级活动得以举办，助力丰富产品供给、提升目的地吸引力。
 
@@ -562,7 +610,7 @@ Paradise Vietnam集团销售总监阮国维表示，企业不再局限于单纯�
 
 据越通社报道，免费乘坐公交车政策是胡志明市实现建设文明都市、绿色发展以及将公共交通确立为长期城市发展战略支柱目标的重要举措。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fpotal-ngay-dau-mien-ve-xe-buyt-tai-tp-ho-chi-minh-8860022-1106.jpg&q=75"></div><p align="center"><em>免费乘坐公交车有助于培养市民使用公共交通的习惯。图自越通社</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/potal-ngay-dau-mien-ve-xe-buyt-tai-tp-ho-chi-minh-8860022-1106.jpg"></div><p align="center"><em>免费乘坐公交车有助于培养市民使用公共交通的习惯。图自越通社</em></p>
 
 免费乘坐公交车政策是胡志明市实现建设文明都市、绿色发展以及将公共交通确立为长期城市发展战略支柱目标的重要举措。公交车还发挥着连接地铁网络及其他交通方式的“大动脉”作用，使市民出行更加便捷、安全。
 
@@ -584,60 +632,6 @@ Paradise Vietnam集团销售总监阮国维表示，企业不再局限于单纯�
 
 
 ---
-### 中国人大常委会丨人工智能法草案提请全国人大常委会会议初次审议
-
-*2026-12-29 13:35*
-
-据新华社报道，《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9809-6303.jpeg&q=75"></div><p align="center"><em>2026年11月11日，中国湖北省武汉市一处人形机器人创新中心内，人工智能训练师操作机器人收集数据。图片：新华社</em></p>
-
-人工智能法是中国人工智能领域的基础性、综合性立法，立足人工智能发展形势、国内治理需求和全球治理能力建设，全面阐释自主创新、应用牵引、生态协同、开放共赢、安全可控的中国特色人工智能发展之路，保障人工智能以人为本、向上向善、造福人类，向全球贡献人工智能治理中国方案。
-
-草案从人工智能发展、治理和国际合作等方面作出规定，同时为人工智能在各行业应用发展预留制度空间，共6章81条，主要规定了以下内容：
-
-一是明确总体要求。强调人工智能发展和治理工作坚持统筹发展和安全，明确国家建立人工智能协调机制，完善高效协同的人工智能创新体系，构建覆盖人工智能全生命周期的安全风险防治体系。
-
-二是促进人工智能发展。加强全链条创新能力建设和全要素生态培育，科学评估并积极应对人工智能对社会的影响，促进人工智能技术研发、应用推广和产业发展。
-
-三是加强人工智能治理。建立分级分类治理机制以及科学有效、动态适应的监管体系，提出人工智能伦理准则和安全治理的一般规定，对关键人工智能的治理作出特别规定。
-
-四是推动人工智能国际合作。提出构建各国广泛参与、公正合理的人工智能全球规则体系，加强国际交流与合作，并明确必要措施。
-
-五是明确法律责任。对不履行安全义务、导致安全风险或者严重后果以及从事危害人工智能自身安全等行为，明确法律责任。
-
-標籤：人工智能、人工智能法、法律草案、全国人大、人大常委会、初次审议、人工智能治理、科技创新、自主创新、安全监管
-
-
----
-### 越南颁发首张加密资产交易平台许可证
-
-*2026-12-29 13:23*
-
-据越通社报道，越南财政部已向Sacom加密资产交易平台股份公司（SCEX）颁发加密资产交易市场组织服务许可证，标志着越南加密资产市场试点工作迈出实质性一步。SCEX注册资本为10万亿元，获准开展涉及加密资产交易、自营、托管及发行的四大类业务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fgiao-dich-ma-hoa-5093.jpg&q=75"></div><p align="center"><em>SCEX领导班子。图自SCEX.png</em></p>
-
-2026年12月24日，受财政部长委托，越南国家证券委员会主席武氏真芳根据政府2025年第05号《决议》确立的试点框架，向SCEX签发第01号加密资产交易市场组织服务许可证。
-
-根据许可证，SCEX总部设在胡志明市，获准开展四项业务，包括组织加密资产交易市场、加密资产自营交易、加密资产托管以及提供加密资产发行平台。该许可证自2026年12月24日起生效。
-
-在财务实力方面，该企业拥有10万亿元注册资本，符合政府2025年第05号《决议》的相关要求。值得注意的是，2026年10月22日，SCEX提交的四级信息安全等级保护申报方案已获越南公安部网络安全局批准。大部分投资者资产预计将存放于冷钱包中，交易系统与托管系统实行独立分设，并采用多重身份验证及全天候（24/7）监控机制。
-
-在获得许可证前，SCEX已在胡志明市越南国际金融中心（VIFC-HCM）举办的活动框架下推出了模拟交易应用SCEX Simulator。上线三个多月来，该平台吸引超过6万名投资者参与体验。
-
-据SCEX援引区块链分析公司Chainalysis发布的2025年报告，越南位列全球数字资产普及率最高的五大国家之列，约有1700万人关注或持有数字资产。
-
-获许可证后，SCEX将面向国内外投资者开发产品，重点布局全球市值排名前列的代币（token）；同时在面向外国投资者的产品组合中，重点关注与现实世界资产挂钩的代币化资产（RWA）。
-
-面向机构和企业，SCEX计划为有资产代币化需求的现实世界资产持有者、希望将在海外上市代币迁回国内交易的越南企业，以及有意将客户接入加密资产服务的银行、证券公司和金融平台提供解决方案。
-
-正式上线提供服务的日期及拟纳入交易的加密资产清单，将由SCEX按规定另行公布。
-
-標籤：越南、财政部、国家证券委员会、武氏真芳、政府2025年第05号《决议》、Sacom加密资产交易平台股份公司（SCEX）、加密资产交易市场组织服务许可证、胡志明市越南国际金融中心（VIFC-HCM）、胡志明市
-
-
----
 ### 胡志明市打通全渠道购物网络 积极迎接春节消费热潮
 
 *2026-12-29 12:18｜更新：2026-12-29 16:00｜黄雪、天长 / 《新闻与民族报》*
@@ -650,7 +644,7 @@ Paradise Vietnam集团销售总监阮国维表示，企业不再局限于单纯�
 
 胡志明市工商厅贸易管理科副科长阮明雄表示，当前消费市场持续增长，主要得益于年终集中采购需求的释放、稳价调控措施的切实成效，以及电子商务和非现金支付的迅猛发展。胡志明市正逐步构建刺激消费生态系统，将商贸活动与旅游、文化及娱乐产业有机融合，从而进一步增加市民与游客的消费契机。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/anh-samtetsom-4594.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>顾客在滨城地铁区域选购化妆品并查看价格。</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/anh-samtetsom-4594.jpg"></div><p align="center"><em>顾客在滨城地铁区域选购化妆品并查看价格。</em></p>
 
 其中，“活力胡志明市——2026购物季”（Vibrant HCMC - Shopping Season 2026）活动成功联动了超过1万2000家企业、5000个销售网点及93场专题活动，力争实现交易额突破30万亿元的目标。消费者在购物享受价格优惠的同时，还有机会参与丰富多彩的文化与娱乐体验活动。
 
@@ -674,7 +668,7 @@ Haravan市场营销总监、越南电子商务协会数字平台与人工智能�
 
 Lazada平台数据同时显示，民众置办年货的时间明显提前，普遍在春节前4至5周便已启动采购。消费者并非全盘削减开支，而是主动科学分配预算，优先选购食品、生活必需品以及满足新年居家生活需求的各类商品。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/2-baotintucmo-9073.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/2-baotintucmo-9073.jpg"></div>
 
 市民在胡志明市年终促消费活动时尚展位选购服装。
 
@@ -850,13 +844,67 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 
 ---
+### 中国人大常委会丨人工智能法草案提请全国人大常委会会议初次审议
+
+*2026-12-29 13:35*
+
+据新华社报道，《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9809-6303.jpeg&q=75"></div><p align="center"><em>2026年11月11日，中国湖北省武汉市一处人形机器人创新中心内，人工智能训练师操作机器人收集数据。图片：新华社</em></p>
+
+人工智能法是中国人工智能领域的基础性、综合性立法，立足人工智能发展形势、国内治理需求和全球治理能力建设，全面阐释自主创新、应用牵引、生态协同、开放共赢、安全可控的中国特色人工智能发展之路，保障人工智能以人为本、向上向善、造福人类，向全球贡献人工智能治理中国方案。
+
+草案从人工智能发展、治理和国际合作等方面作出规定，同时为人工智能在各行业应用发展预留制度空间，共6章81条，主要规定了以下内容：
+
+一是明确总体要求。强调人工智能发展和治理工作坚持统筹发展和安全，明确国家建立人工智能协调机制，完善高效协同的人工智能创新体系，构建覆盖人工智能全生命周期的安全风险防治体系。
+
+二是促进人工智能发展。加强全链条创新能力建设和全要素生态培育，科学评估并积极应对人工智能对社会的影响，促进人工智能技术研发、应用推广和产业发展。
+
+三是加强人工智能治理。建立分级分类治理机制以及科学有效、动态适应的监管体系，提出人工智能伦理准则和安全治理的一般规定，对关键人工智能的治理作出特别规定。
+
+四是推动人工智能国际合作。提出构建各国广泛参与、公正合理的人工智能全球规则体系，加强国际交流与合作，并明确必要措施。
+
+五是明确法律责任。对不履行安全义务、导致安全风险或者严重后果以及从事危害人工智能自身安全等行为，明确法律责任。
+
+標籤：人工智能、人工智能法、法律草案、全国人大、人大常委会、初次审议、人工智能治理、科技创新、自主创新、安全监管
+
+
+---
+### 越南颁发首张加密资产交易平台许可证
+
+*2026-12-29 13:23*
+
+据越通社报道，越南财政部已向Sacom加密资产交易平台股份公司（SCEX）颁发加密资产交易市场组织服务许可证，标志着越南加密资产市场试点工作迈出实质性一步。SCEX注册资本为10万亿元，获准开展涉及加密资产交易、自营、托管及发行的四大类业务。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fgiao-dich-ma-hoa-5093.jpg&q=75"></div><p align="center"><em>SCEX领导班子。图自SCEX.png</em></p>
+
+2026年12月24日，受财政部长委托，越南国家证券委员会主席武氏真芳根据政府2025年第05号《决议》确立的试点框架，向SCEX签发第01号加密资产交易市场组织服务许可证。
+
+根据许可证，SCEX总部设在胡志明市，获准开展四项业务，包括组织加密资产交易市场、加密资产自营交易、加密资产托管以及提供加密资产发行平台。该许可证自2026年12月24日起生效。
+
+在财务实力方面，该企业拥有10万亿元注册资本，符合政府2025年第05号《决议》的相关要求。值得注意的是，2026年10月22日，SCEX提交的四级信息安全等级保护申报方案已获越南公安部网络安全局批准。大部分投资者资产预计将存放于冷钱包中，交易系统与托管系统实行独立分设，并采用多重身份验证及全天候（24/7）监控机制。
+
+在获得许可证前，SCEX已在胡志明市越南国际金融中心（VIFC-HCM）举办的活动框架下推出了模拟交易应用SCEX Simulator。上线三个多月来，该平台吸引超过6万名投资者参与体验。
+
+据SCEX援引区块链分析公司Chainalysis发布的2025年报告，越南位列全球数字资产普及率最高的五大国家之列，约有1700万人关注或持有数字资产。
+
+获许可证后，SCEX将面向国内外投资者开发产品，重点布局全球市值排名前列的代币（token）；同时在面向外国投资者的产品组合中，重点关注与现实世界资产挂钩的代币化资产（RWA）。
+
+面向机构和企业，SCEX计划为有资产代币化需求的现实世界资产持有者、希望将在海外上市代币迁回国内交易的越南企业，以及有意将客户接入加密资产服务的银行、证券公司和金融平台提供解决方案。
+
+正式上线提供服务的日期及拟纳入交易的加密资产清单，将由SCEX按规定另行公布。
+
+標籤：越南、财政部、国家证券委员会、武氏真芳、政府2025年第05号《决议》、Sacom加密资产交易平台股份公司（SCEX）、加密资产交易市场组织服务许可证、胡志明市越南国际金融中心（VIFC-HCM）、胡志明市
+
+
+---
 ### 一夜之间，近20万人获解除暂缓出境令
 
 *2026-12-29 12:40｜刘水、梅花*
 
 在实施为纳税人纾困解难特殊政策仅一夜之后，税务机关已自动对近20万个场合解除暂缓出境措施，并预计于12月26日当天继续处理近10万个场合。在胡志明市，税务部门安排公务员在周末休息日加班加点，全力加快办理进度。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/can-bo-thue-tiep-nhan-ho-so-giai-dap-vuong-mac-cho-nguoi-nop-thue-tai-tru-so-thue-tphcm-6910.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>税务干部在胡志明市税务局总部受理申报材料并为纳税人解答疑难问题。（图：黄雄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fcan-bo-thue-tiep-nhan-ho-so-giai-dap-vuong-mac-cho-nguoi-nop-thue-tai-tru-so-thue-tphcm-6910.jpg&q=75"></div><p align="center"><em>税务干部在胡志明市税务局总部受理申报材料并为纳税人解答疑难问题。（图：黄雄）</em></p>
 
 12月26日，财政部税务局在河内举行了专题新闻发布会，公布政府于2026年12月25日颁行的关于实施税收征管法特殊政策为纳税人纾困解难的第51号《决议》落实计划。税务局副局长梅山表示，经全面排查梳理，税务部门已明确符合享受政策条件的对象范围。其中包括本金欠税额低于规定门槛的场合、在豁免门牌费（营业执照税）及滞纳金后已无欠税的场合，或已补缴税款使本金欠税额降至门槛以下的场合。系统已于12月25日当晚自动处理并签发了撤销暂缓出境通知书。
 
@@ -886,7 +934,7 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 越南航空公司将新增近200个航班，并开通四条连接荣市和海防市与中部以南地区、西原地区以及九龙江平原的国内新航线。此外，该公司还在元旦假期期间恢复胡志明市至奠边的航线。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_29/img-9822-5078.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>2027年春节越航增开200班航班 恢复胡志明市—奠边航线。图自越通社</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_29/img-9822-5078.jpeg"></div><p align="center"><em>2027年春节越航增开200班航班 恢复胡志明市—奠边航线。图自越通社</em></p>
 
 据越通社报道，为迎接2027年丁未春节假期高峰，越南航空公司（Vietnam Airlines，以下简称“越航”）将新增近200个航班，并开通四条连接荣市和海防市与中部以南地区、西原地区以及九龙江平原的国内新航线。此外，该公司还在元旦假期期间恢复胡志明市至奠边的航线。
 
@@ -916,7 +964,7 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 12月29日上午，越南国内金价继续持平，国际金价则因美元走强及美国利率前景变化而面临下行压力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9821-3711.jpeg&q=75"></div><p align="center"><em>12月29日上午：越南国内金价持稳 美元全线上涨</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_29/img-9821-3711.jpeg"></div><p align="center"><em>12月29日上午：越南国内金价持稳 美元全线上涨</em></p>
 
 12月29日上午开盘，SJC金片价格维持上一交易日水平，每两买入价为1亿3040万元，卖出价为1亿3440万元。
 
@@ -947,90 +995,6 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 古巴总统米格尔·迪亚斯-卡内尔（Miguel Díaz-Canel）驳斥了有关古巴研发用于攻击美国领土武器的指控。
 
 標籤：美国民主党、古巴、美国国会、众议院、参议院、哈基姆杰弗里斯、马克沃纳、查克舒默、唐纳德特朗普、马可鲁比奥
-
-
----
-### 越南2026年12月28日经济要闻
-
-*2026-12-29 10:05｜《新闻与民族报》*
-
-一起来回顾2026年12月28日越南经济要闻。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9804-6066.jpeg&q=75"></div><p align="center"><em>政府常务副总理范嘉足向越南国家化工集团颁发政府总理奖状。图片：黄孝/越通社</em></p>
-
-一、政府常务副总理范嘉足向越南国家化工集团部署2027年5项重点任务 ：12月28日，政府常务副总理范嘉足向越南国家化工集团（Vinachem）部署2027年5项重点任务，包括完成更名、提升管理水平、推动科技创新及数字化、绿色转型，投资老挝钾盐矿项目和扩大出口。2026年，该集团合并营业收入预计达69万零120亿元，同比增长12%。
-
-二、越南向首家加密资产交易所颁发许可证 ：财政部根据第05号《决议》的试点方案，向Sacom加密资产交易股份公司（SCEX，注册资本10万亿元）颁发首张许可证，允许其开展交易组织、自营交易、托管及提供加密资产发行平台等4项业务。
-
-三、HOSE正式接收HNX的299只股票，市值达8110万亿元 ：自2026年12月28日起，越南上市股票市场正式统一交易平台，HNX的299只股票转至胡志明市证券交易所（HOSE）交易，市场总市值达8110万亿元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9805-3323.jpeg&q=75"></div><p align="center"><em>Kte</em></p>
-
-胡志明市龙山石油工业区内的龙山石化有限责任公司（LSP）多条生产线实现自动化。图片：清武/越通社
-
-四、胡志明市力争工业区平均投资强度达到每公顷800万至1000万美元 ：12月28日，胡志明市出口加工区与工业区管委会（HEPZA）表示，2027年胡志明市力争吸引约45亿美元投资于出口加工区和工业区，平均投资强度达到每公顷800万至1000万美元，重点发展高科技、半导体、人工智能和清洁能源，并推动至少一个工业区转型为生态工业区。
-
-五、投资逾1万4000亿元升级岘港机场基础设施 ：12月28日，升龙项目管委会启动岘港国际机场跑道及滑行道改造项目，总投资1万4270亿元，预计于2027年1月至9月施工。施工期间机场仍照常运营，以满足宽体客机运行需求。
-
-六、越南巴刹—中国坝洒边境红河公路桥正式合龙 ：12月28日，位于老街省的越南巴刹—中国坝洒边境红河公路桥正式合龙。该桥全长330米、宽35.3米，于2025年3月31日动工，目前进入收尾阶段，将进一步加强交通连接，促进进出口贸易并降低物流成本。
-
-七、Vinachem正式更名为越南国家化工集团 ：12月28日下午，越南化工集团（Vinachem）在河内宣布更名为越南国家化工集团，标志着该集团历经57年发展后迈入新阶段。此举贯彻党中央政治局2026年1月6日关于发展国有经济的第79号《决议》精神。
-
-八、明确责任，彻底处理森林违规案件 ：12月28日，广义省人委会要求查明责任，彻底处理积压的46宗林业违规案件，其中45宗发生于2025年。同时，鉴于全省2026年发生91宗林业违规案件和17宗森林火灾，当地将加强巡查和森林防火灭火工作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9806-2898.jpeg&q=75"></div>
-
-越南航空VN1160航班安全降落奠边机场。图片：忠坚/越通社
-
-九、越南航空春节期间增加近200个航班，恢复胡志明市—奠边航线 ：越南航空将在2027年丁未年春节期间增加近200个航班，开通4条国内航线，连接荣市、海防与邦美蜀、芽庄和芹苴（2027年1月21日至2月20日），并于2027年1月1日和3日恢复胡志明市—奠边航线。越南航空集团预计共运营1万2000个国内航班，提供超过230万个座位。
-
-十、要求春节交通高峰期间收费站拥堵时开放栏杆放行车辆 ：越南道路局要求各道路管理区、BOT项目企业、越南高速公路投资发展总公司（VEC）、VETC及VDTC，在收费站前发生拥堵时开放栏杆放行车辆，确保2027年元旦、丁未年春节及春季节庆期间交通畅通。
-
-標籤：越南经济、越南化工、国家化工集团、Vinachem、加密资产、SCEX、HOSE、HNX、胡志明市、工业区
-
-
----
-### 2026年12月28日全球经济要闻
-
-*2026-12-29 09:40｜越通社 / 《新闻与民族报》*
-
-盘点2026年12月28日全球值得关注的经济资讯。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fpotal-trung-quoc-phan-doi-my-han-che-deepseek-trong-cac-co-quan-lien-bang-9101693-1577.jpg&q=75"></div><p align="center"><em>智能手机上安装的深度求索（DeepSeek）应用程序。图：新华社 / 越通社播发</em></p>
-
-1. 人工智能（AI）助推亚洲新一轮网络攻击浪潮
-
-2026年岁末，一场利用人工智能工具发动的大规模网络攻击浪潮正在亚洲多地集中爆发，重点瞄准支付系统、商业银行及政府机构。在中国，黑客利用AI技术挖掘系统漏洞，通过超过50家支付机构盗取资金；与此同时，日本、新加坡和韩国也接连录得数百万份个人数据档案在公共服务门户网站、银行及大型科技集团遭泄露的事件。
-
-2. 拥有188年历史的百货连锁店倒闭，澳大利亚零售业陷入困境
-
-受持续高通胀、高昂店面租金成本以及Shein、Temu等低价进口电商平台激烈价格战的多重冲击，拥有188年历史的百货连锁企业大卫琼斯（David Jones）正式倒闭，知名服饰连锁品牌General Pants亦于2026年11月进入破产托管程序。这波破产潮导致数万名从业人员失业，并对澳大利亚本土时尚产业生态构成严峻威胁。
-
-多家全球科技巨头与初创企业正在欧洲展开激烈角逐，竞相开发能够代替用户独立完成日程预约、商品采购及服务搜索的个人人工智能助理（如Meta旗下的Muse及OpenAI推出的Dots等）。尽管该模式有望在2030年前开启规模高达数万亿美元的电子商务新蓝海，但目前仍面临欧盟针对直接支付的严苛法规限制、高昂运营成本以及零售商持审慎态度等多重障碍。
-
-4. 美国总统特朗普改变对AI芯片出口管制法案的立场
-
-美国总统唐纳德·特朗普宣布，将不会签署颁布旨在收紧对中国AI芯片出口管制的法案，而是依据法定程序让该文本在10天后自动生效。这一推翻其此前承诺的决定，源于美方担忧过于严苛的限制措施将进一步恶化双边关系，并客观上倒逼中国加速实现科技自立自强。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fpotal-tong-thong-my-thay-doi-lap-truong-ve-viec-ky-du-luat-kiem-soat-xuat-khau-chip-9249366-8395.jpg&q=75"></div>
-
-美国总统特朗普在华盛顿白宫发表讲话。图：新华社 / 越通社播发
-
-5. 中国部署2027年系列重点 社 经政策
-
-中国多个部委同步启动2027年行动计划，旨在扩大内需、推动科技创新并筑牢社会民生底线。财政政策将保持积极扩张态势，重点加大对学前教育、医疗卫生及育儿补贴的投入力度；同时深入推进“人工智能+”（AI+）行动，加快拨付“十五五”规划下的109项重大基础设施项目资金，并全力促进房地产市场平稳健康发展。
-
-为应对美国出口管制收紧并降低对英伟达（Nvidia）的依赖，深度求索（DeepSeek）、月之暗面（Moonshot AI）等中国领军人工智能企业正加快将华为升腾（Ascend）芯片全面融入模型训练与推理全流程。目前，华为已占据中国AI数据中心半导体市场28%的份额，并设定了2027年出货量突破200万颗升腾芯片的目标。
-
-针对金融机构、零售商及支付系统的密集网络攻击，促使社会对实体现金的需求明显回升。英国、加拿大和新西兰政府均已向民众发出建议，呼吁储备至少可维持3天基本生活的现金与必需品，以防范数字系统突然中断带来的风险；而在澳大利亚，市面上流通的现金总量及来自企业的现金订单量均增长了10%以上。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fpotal-nhat-ban-va-my-phoi-hop-ho-tro-dong-yen-sau-15-nam-8929286-9891.jpg&q=75"></div>
-
-面值1万日元的日本纸币。图：新华社 / 越通社播发
-
-12月28日，在美国对古巴境内军事设施发动空袭后，日元兑美元汇率大幅贬值至1美元兑162.69日元，创下近5个月以来新低。这一突发地缘政治变故迅速点燃市场避险情绪，在年末市场流动性趋紧且美联储（Fed）预计将于2027年继续加息的背景下，投资者纷纷涌向美元寻求避险。
-
-標籤：日本、中国、美国、网络攻击、古巴、日元、华为芯片、特朗普、AI芯片、欧洲
 
 
 ---
@@ -1180,6 +1144,50 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 
 ---
+### 2026年12月28日全球经济要闻
+
+*2026-12-29 09:40｜越通社 / 《新闻与民族报》*
+
+盘点2026年12月28日全球值得关注的经济资讯。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fpotal-trung-quoc-phan-doi-my-han-che-deepseek-trong-cac-co-quan-lien-bang-9101693-1577.jpg&q=75"></div><p align="center"><em>智能手机上安装的深度求索（DeepSeek）应用程序。图：新华社 / 越通社播发</em></p>
+
+1. 人工智能（AI）助推亚洲新一轮网络攻击浪潮
+
+2026年岁末，一场利用人工智能工具发动的大规模网络攻击浪潮正在亚洲多地集中爆发，重点瞄准支付系统、商业银行及政府机构。在中国，黑客利用AI技术挖掘系统漏洞，通过超过50家支付机构盗取资金；与此同时，日本、新加坡和韩国也接连录得数百万份个人数据档案在公共服务门户网站、银行及大型科技集团遭泄露的事件。
+
+2. 拥有188年历史的百货连锁店倒闭，澳大利亚零售业陷入困境
+
+受持续高通胀、高昂店面租金成本以及Shein、Temu等低价进口电商平台激烈价格战的多重冲击，拥有188年历史的百货连锁企业大卫琼斯（David Jones）正式倒闭，知名服饰连锁品牌General Pants亦于2026年11月进入破产托管程序。这波破产潮导致数万名从业人员失业，并对澳大利亚本土时尚产业生态构成严峻威胁。
+
+多家全球科技巨头与初创企业正在欧洲展开激烈角逐，竞相开发能够代替用户独立完成日程预约、商品采购及服务搜索的个人人工智能助理（如Meta旗下的Muse及OpenAI推出的Dots等）。尽管该模式有望在2030年前开启规模高达数万亿美元的电子商务新蓝海，但目前仍面临欧盟针对直接支付的严苛法规限制、高昂运营成本以及零售商持审慎态度等多重障碍。
+
+4. 美国总统特朗普改变对AI芯片出口管制法案的立场
+
+美国总统唐纳德·特朗普宣布，将不会签署颁布旨在收紧对中国AI芯片出口管制的法案，而是依据法定程序让该文本在10天后自动生效。这一推翻其此前承诺的决定，源于美方担忧过于严苛的限制措施将进一步恶化双边关系，并客观上倒逼中国加速实现科技自立自强。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fpotal-tong-thong-my-thay-doi-lap-truong-ve-viec-ky-du-luat-kiem-soat-xuat-khau-chip-9249366-8395.jpg&q=75"></div>
+
+美国总统特朗普在华盛顿白宫发表讲话。图：新华社 / 越通社播发
+
+5. 中国部署2027年系列重点 社 经政策
+
+中国多个部委同步启动2027年行动计划，旨在扩大内需、推动科技创新并筑牢社会民生底线。财政政策将保持积极扩张态势，重点加大对学前教育、医疗卫生及育儿补贴的投入力度；同时深入推进“人工智能+”（AI+）行动，加快拨付“十五五”规划下的109项重大基础设施项目资金，并全力促进房地产市场平稳健康发展。
+
+为应对美国出口管制收紧并降低对英伟达（Nvidia）的依赖，深度求索（DeepSeek）、月之暗面（Moonshot AI）等中国领军人工智能企业正加快将华为升腾（Ascend）芯片全面融入模型训练与推理全流程。目前，华为已占据中国AI数据中心半导体市场28%的份额，并设定了2027年出货量突破200万颗升腾芯片的目标。
+
+针对金融机构、零售商及支付系统的密集网络攻击，促使社会对实体现金的需求明显回升。英国、加拿大和新西兰政府均已向民众发出建议，呼吁储备至少可维持3天基本生活的现金与必需品，以防范数字系统突然中断带来的风险；而在澳大利亚，市面上流通的现金总量及来自企业的现金订单量均增长了10%以上。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fpotal-nhat-ban-va-my-phoi-hop-ho-tro-dong-yen-sau-15-nam-8929286-9891.jpg&q=75"></div>
+
+面值1万日元的日本纸币。图：新华社 / 越通社播发
+
+12月28日，在美国对古巴境内军事设施发动空袭后，日元兑美元汇率大幅贬值至1美元兑162.69日元，创下近5个月以来新低。这一突发地缘政治变故迅速点燃市场避险情绪，在年末市场流动性趋紧且美联储（Fed）预计将于2027年继续加息的背景下，投资者纷纷涌向美元寻求避险。
+
+標籤：日本、中国、美国、网络攻击、古巴、日元、华为芯片、特朗普、AI芯片、欧洲
+
+
+---
 ### 胡志明市公布2027年十年级入学考试科目
 
 *2026-12-28 14:48｜邓贞*
@@ -1208,21 +1216,21 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 比赛先由各所学校自行举行初赛，并从中选出各名表现优秀的学生组成代表队，参加市级决赛。12月26日，市教育培训厅举行市级比赛轮，共有62支队伍报名参赛，其中小学组12队、初中组27队、高中组24队，每队由3名学生组成，参赛学校逾50所。一般情况下，每所学校派出一支队伍，若学校设有多个教育阶段，则可按不同学段派队参赛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_27%2F1000075285-6369.jpg&q=75"></div><p align="center"><em>市教育培训厅颁发奖状给参加市级中文演讲比赛的学生。图：心雨</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_27/1000075285-6369.jpg"></div><p align="center"><em>市教育培训厅颁发奖状给参加市级中文演讲比赛的学生。图：心雨</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_27%2F1000075281-8898.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_27/1000075281-8898.jpg?w=800&ssl=1&quality=75"></div>
 
 鸣凤学校（旧范文二学校）学生参加比赛。图：心雨
 
 此次比赛吸引麦剑雄、鸣凤（旧范文二）、陈佩姬及阮曰春、明德学校等多所设有华文增强班学校踊跃参加，充分展现各校对华文教育及学生语言能力培养的重视。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_27%2F1000075283-5475.jpg&q=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_27/1000075283-5475.jpg"></div>
 
 明德学校的学生参加市级中文演讲比赛中。图：心雨
 
 市教育培训厅专员王桂秋老师表示，斯次是市级首次举行中文演讲比赛，目前正积极整理及评审比赛成绩，争取于2027年1月公布比赛结果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_27%2F1000075288-9439.jpg&q=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_27/1000075288-9439.jpg"></div>
 
 麦剑雄学校学生参加中文演讲比赛。图心雨
 
@@ -1606,13 +1614,13 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 12月26日，富寿省全科医院表示，12月24日晚，越南国家航空公司（Vietnam Airlines）的编号VN267航班已推迟30分钟起飞，全力等候医护团队将一例脑死亡捐献者的心脏从该院跨省运往胡志明市，用于救治胡志明市第二儿童医院的一名患儿。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fanh-luc-luong-an-ninh-san-bay-ho-tro-e-kip-bac-si-van-chuyen-trai-tim-len-may-bay-5409.jpg&q=75"></div><p align="center"><em>机场安检力量协助医护团队护送心脏登机。图：院方提供</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/anh-luc-luong-an-ninh-san-bay-ho-tro-e-kip-bac-si-van-chuyen-trai-tim-len-may-bay-5409.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>机场安检力量协助医护团队护送心脏登机。图：院方提供</em></p>
 
 此次器官捐献者为一名61岁男性患者，籍贯富寿省，因意外跌倒导致多发伤及重型颅脑外伤，经临床医学判定已处于脑死亡状态。患者家属大爱无私，一致同意捐献其器官及组织以挽救他人生命。富寿省全科医院立即与国家人体器官移植协调中心及多家医院配合，紧急开展器官获取与分配协调工作。
 
 其中，心脏获紧急空运至胡志明市，为第二儿童医院的一名患儿进行移植；两枚肾脏留在该院，成功移植给两名肾功能衰竭患者；肝脏转运至108军队中央医院；两枚眼角膜送往中央眼科医院；肌腱及人体组织则运抵越德友谊医院。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2F1-luc-luong-canh-sat-giao-thong-ho-tro-mo-duong-van-chuyen-mo-tang-den-san-bay-va-cac-benh-vien-6405.jpg&q=75"></div><p align="center"><em>1-Lực lượng cảnh sát giao thông hỗ trợ mở đường vận chuyển mô, tạng đến sân bay và các bệnh viện.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/1-luc-luong-canh-sat-giao-thong-ho-tro-mo-duong-van-chuyen-mo-tang-den-san-bay-va-cac-benh-vien-6405.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Lực lượng cảnh sát giao thông hỗ trợ mở đường vận chuyển mô, tạng đến sân bay và các bệnh viện.jpg</em></p>
 
 ﻿交警力量全力开辟绿色通道，护送器官及人体组织前往机场和各家医院。图：院方提供
 
@@ -1621,39 +1629,3 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 由于心脏离体后的黄金保存时间最长仅为6小时，医护团队分秒必争、疾驰转运，抵达胡志明市后便连夜于12月24日晚顺利实施了心脏移植手术。
 
 標籤：富寿省、交警力量、心脏移植手术、胡志明市、越南国家航空公司、推迟航班起飞时间、第二儿童医院、肾脏、心脏、肝脏
-
-
----
-### 越南绘本在国际市场崭露头角
-
-*2026-12-28 19:16*
-
-据越通社报道，从2026年接连获得国际奖项提名和大奖，到在意大利博洛尼亚、中国上海等大型国际书展上的身影日益活跃，越南绘本正步入一个备受瞩目的转型发展新阶段。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fgian-hang-truyen-tranh-viet-nam-tai-hoi-sach-frankfurt-2026-anh-sggporgvn-9800.jpg&q=75"></div><p align="center"><em>2026年法兰克福书展上的越南漫画展台。图自《西贡解放报》</em></p>
-
-每年10月举办的德国法兰克福书展（Frankfurter Buchmesse）汇聚了全球众多大型出版机构。2026年，越南出版业在“亚洲舞台”（Asian Stage）参与了多场重要专业研讨会。
-
-其中尤以“亚洲漫画-图像小说”研讨会备受关注，该活动为来自日本、菲律宾、新加坡和越南的多家漫画机构搭建了交流平台。
-
-应主办方邀请，专注于出版越南本土作者漫画的游笔图书公司（Du Bút Books）联合创始人申仲清琼出席了2026年法兰克福书展，分享了越南国内漫画及图像小说的创作与发展现状。
-
-这是越南漫画首次以独立展位形式亮相法兰克福书展，现场展出了20部作品，并附有介绍精选自国内多家出版机构的50余种越南漫画书目的图录。
-
-在该展位上，游笔图书公司进行了30多场国际版权洽谈，致力于将富有越南特色的原创新作进一步推向全球出版合作伙伴。
-
-通过游笔图书公司的牵线搭桥，专注于漫画、日漫、网漫及亚洲流行文化版权管理与活动策划的法国国际代理机构PLeaSe Comics Rights & Events已同意担任3部越南代表性漫画作品的国际版权代理，分别是：画家谢辉龙创作的《耶尔森——鲸鱼之歌》（金童出版社）、由阮庆阳、成风、美英创作团队打造的《龙神将》（Comicola）以及灵石创作的《万人记——暖》（游笔图书公司）。
-
-创始人申仲清琼表示：“我们的漫画在世界出版版图上几乎寂寂无名，因此能有一家国际机构愿意担任版权代理，可谓迈出了成功的第一步。截至目前，从法兰克福回国近两个月后，通过PLeaSe Comics Rights & Events的推动，《万人记——暖》已成功向土耳其售出版权，预计将于2027年6月出版”。
-
-越南绘本界迎来的另一则喜讯是，多个创作团队在国际权威奖项中获得表彰或提名。国际儿童读物联盟越南分会（VBBY）推选作家阮友琼香和画家谢辉龙作为2028年国际安徒生奖的越南候选人。
-
-这是该国际儿童文学大奖设立70多年来，越南首次有候选人入选。此外，作家阮友琼香还获得了2027年阿斯特丽德·林格伦纪念奖提名。
-
-与此同时，在去年11月举行的中国上海国际童书展上，越南插画家黄江凭借为金童出版社作品《爸爸的宝藏》创作的出色插画，荣获2026年金风车国际青年插画家大赛国际组大奖（Grand Award - International）。黄江也成为首位斩获该奖项的越南插画家。
-
-专注于越南本土原创绘本的Slowbooks创始人阮友琼香认为，在深耕国内市场20年后，近5年来越南各大出版机构才更清晰地意识到，发展本土图书不仅是为了服务国内读者，更应树立达到国际标准的雄心。正是这两大因素的叠加，为近期的一系列可喜成果注入了强劲动力。
-
-2026年迎来了一座重要里程碑——由Slowbooks联合越南出版协会、胡志明市综合科学图书馆、胡志明市书街及越南Room to Read组织共同主办的首届越南绘本节（VCPF）顺利举行。该绘本节在越南打造了一个专门面向绘本的文化教育空间。此外，活动还吸引了来自韩国、泰国、印度尼西亚、新加坡、斯里兰卡等多个国家的众多绘本领域专家参与。
-
-標籤：越南、国际奖项、意大利、博洛尼亚、中国、上海、大型国际书展、越南绘本、德国法兰克福书展（Frankfurter Buchmesse）、“亚洲漫画-图像小说”研讨会

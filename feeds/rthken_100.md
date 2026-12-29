@@ -1,3 +1,15 @@
+### Mainland expects 7pc more cross-border New Year trips
+
+*2026-12-29 18:09｜Robert Yeap*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883276_1_20261229175521.jpg&q=75"></div>
+
+Hong Kong is set to see an influx of tourists from the mainland for a number of events during the New Year break. File photo: RTHK
+
+China is expected to see an average of 2.36 million cross-border passenger trips per day during the upcoming New Year holiday, up seven percent year on year, according to a forecast released by the National Immigration Administration on Tuesday. Peak flows are expected in the evening of New Year's Eve and on New Year's Day, it said. Passenger traffic at major international airports is forecast to grow steadily, with Shanghai Pudong, Guangzhou Baiyun, Beijing Capital and Beijing Daxing airports projected to handle daily averages of 96,000, 60,000, 46,000 and 18,000 inbound and outbound passenger trips, respectively. The administration also expects a marked increase in passenger traffic at land ports bordering Hong Kong and Macao during the upcoming holiday period as a number of events, including concerts and fireworks shows, will be held across the two SARs and in Guangdong. China has continued to ease its visa policies to facilitate cross-border personnel exchanges. On December 1, China announced it would extend its unilateral visa-free policy for 49 countries through the end of 2028. China currently has unilateral visa-free policies or mutual visa exemption agreements with more than 70 countries. In the third quarter of this year, foreign nationals made 11.6 million inbound trips to China, up 15.6 percent year on year. Nearly nine million of those trips were made under visa-free policies, an increase of 24.1 percent from a year earlier, according to data from the administration. Alongside expanded visa-free access, China has introduced measures to make travel more convenient for international visitors. These include expanding multilingual signage at airports, railway stations and tourist attractions, improving payment services and encouraging navigation and ride-hailing apps to offer multilingual versions. (Xinhua)
+
+
+---
 ### Queen Mary Hospital set to fly high in patient care
 
 *2026-12-29 17:26*
@@ -1219,15 +1231,3 @@ Chinese mainland blue chips fell on Friday and lost 2.2 percent for the week –
 John Lee hosts a Christmas party for families from a childcare centre at Government House. Photo courtesy of the Chief Executive’s Facebook
 
 To mark Christmas, Chief Executive John Lee said on Friday that the government will continue to work with all sectors of society to build a better childcare and youth support network. In a Facebook post, Lee mentioned that he had earlier invited families from a childcare centre, alongside Strive and Rise Alumni Club mentees and mentors, to celebrate the holiday at Government House. As they made decorations together, parents told Lee that the government-funded daycare centre helps to look after their children during work hours, giving them peace of mind. Lee said that as chief executive, a father and grandfather, he understands the challenges of balancing work and parenting. He pledged stronger childcare and youth support, citing Policy Address plans to expand childcare places, regularise after-school care, and to launch a global youth talent exchange base. Lee encouraged people to take a break from their busy schedules to enjoy the holiday with family. “It’s Christmas – everyone wants to have a warm and happy holiday, and it’s wonderful seeing the children,” he said. “Children are our future, and I’m glad to see they are all so energetic.”
-
-
----
-### China urges US to cease threats of force against Cuba
-
-*2026-12-25 16:15｜Robert Yeap*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882833_2_20261225161538.jpg&q=75"></div>
-
-Guo Jiakun says the United States should cease all forms of blockades and sanctions against Cuba. File photo: AFP
-
-Beijing said on Friday that Washington should cease all threats of force against Cuba, after US President Donald Trump said he would decide in the "next couple of weeks" whether launching military operations was necessary. "The US side should heed the calls of the international community and immediately cease its threats of force against Cuba, as well as all forms of blockades and sanctions," Ministry of Foreign Affairs spokesman Guo Jiakun said in a regular briefing. "China will continue to firmly support Cuba in safeguarding its national sovereignty and opposing external interference." Trump's remarks suggested he did not expect an intervention against the island before the end of the year, a timeline media reports had said his administration might be considering. Washington has launched devastating new sanctions and an oil blockade against Cuba since January, crippling its economy and leading to widespread blackouts and shortages of necessities. A new wave of US sanctions on Cuba in November included for the first time Chinese companies accused of supplying the island's military with electronics and other security equipment. China at the time called the sanctions illegal and accused Washington of seeking to "sabotage" its relations with Havana. (AFP)
