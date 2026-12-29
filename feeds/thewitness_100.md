@@ -1,3 +1,23 @@
+### 醫生戴港盛涉超市盜竊　押後待索認知障礙報告　早前另涉濫發免針紙被判罪成
+
+*2026-12-29 03:43｜The Witness*
+
+醫生戴港盛涉在超市內兩度偷竊，涉案貨品總值逾 4,700 元。其同行友人早前認罪被判罰款，戴周二（29 日）在觀塘裁判法院提堂，暫毋須答辯。署理主任裁判官李志豪應辯方申請，押後案件至 2027 年 2 月 24 日，待索取精神科醫生關於認知障礙的報告。 戴港盛早前因被指濫發「免針紙」，被裁定不誠實取用電腦及 3 項洗黑錢罪成（ 報道 ），需還押候判，今被押解到庭。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F07%2F0198_05_content_01-copy.jpg&q=75"></div><p align="center"><em>被告 戴港盛</em></p>
+
+被告戴港盛（80 歲，退休人士）獨自被控一項盜竊罪，涉於今年 3 月 2 日，在將軍澳欣景路 8 號新都城中心二期 UG 樓 UG036 號舖生活創庫偷竊 1 架橙色購物車、2 盒士多啤梨、2 盒金柑、1 盒三文魚刺身、1 盒海膽刺身、1 盒壽司、2 盒鰻魚、1 盒鯪魚肉，總值港幣 1,868.5 元，而上述物品為生活創庫有限公司的財產。
+
+第四年，我們仍在現場。 支持《法庭線》 ，讓我們走得更遠。
+
+戴與同案被告李娟（64 歲，無業）同被控一項盜竊罪，涉於今年 3 月 4 日，在同一地點偷竊 4 枝電動牙刷、9 盒魚、1 個南瓜、1 包能量穀物、1 盒朱古力、1 個蜜瓜、1 罐泡菜、4 盒乳酪、3 枝牛奶、2 盒雞蛋、2 盒雞肉、1 罐罐頭食品、2 盒雪糕、1 盒扇貝、3 個牛油果，總值港幣 2,894.9 元。
+
+李娟早前認罪判罰 4,000 元，當時裁判官劉淑嫻表示：「警告你唔好再犯呀，同埋帶眼識人。」
+
+標籤：法庭、焦點、免針紙、戴港盛、盜竊、盜竊罪、社會
+
+
+---
 ### 年度案件回顧　2026法生了哪些事？
 
 *2026-12-29 01:04｜The Witness*
@@ -76,7 +96,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fout-15.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fout-16.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fout-16.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fout.png&q=75"></div>
 
@@ -511,13 +531,3 @@ Search
 由一群前法庭記者創立。在瞬息萬變的時代，我們身在香港和法庭現場，見證記錄。
 
 標籤：影像、宏福苑、專題影片、記宏福
-
-
----
-### 【一周法庭線報】2026.12.20-12.26　47人案上訴；膳心小館被票控；何俊仁被吊銷執業資格一年
-
-*2026-12-26 13:32｜The Witness*
-
-焦點報道：
-
-標籤：podcast、47人案、一周法庭線報、何俊仁、吹哨者、外傭、外賣員、強迫勞動、戶戶送、林卓廷

@@ -1,3 +1,11 @@
+### 【100元的購買力】經歷2026年前後起了幾大變化
+
+*2026-12-29 14:52*
+
+一些商品的價格較年初有所上漲，專家更認為，部分食品價格在2027年可能會繼續攀升。 #sbsaudiopodcast
+
+
+---
 ### 美國空襲古巴軍事設施 特朗普警告切勿報復
 
 *2026-12-29 12:32*
@@ -787,11 +795,3 @@ Shika Raju became the first Fiji born person to climb to the top of Mount Everes
 *2026-12-16 10:02*
 
 房地產研究機構 Cotality 最新數據顯示，澳洲房地產市場過去一年的價值蒸發約 5,000 億元。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 12 月 16 日)
-
-*2026-12-16 09:33*
-
-2026 年 12 月 16 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

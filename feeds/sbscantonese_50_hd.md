@@ -1,3 +1,11 @@
+### 【100元的購買力】經歷2026年前後起了幾大變化
+
+*2026-12-29 14:52*
+
+一些商品的價格較年初有所上漲，專家更認為，部分食品價格在2027年可能會繼續攀升。 #sbsaudiopodcast
+
+
+---
 ### 美國空襲古巴軍事設施 特朗普警告切勿報復
 
 *2026-12-29 12:32*
@@ -387,11 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-22 11:02*
 
 2026 年 12 月 22 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【一筆一刻】移居澳洲重新出發 Winsome以書法及雕刻開創事業
-
-*2026-12-22 10:30*
-
-現居墨爾本的西洋書法及現場雕刻藝術家盧蔚琛 (Winsome)，十多年前因籌備婚禮而接觸西洋書法，從個人興趣逐步發展成事業。移居澳洲後，憑藉沾水筆及雕刻機，在品牌活動與婚禮現場展現手藝。 #sbsaudiopodcast #sbscantonese #cantonese

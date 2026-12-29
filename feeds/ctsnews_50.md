@@ -1,3 +1,35 @@
+### 北市動物園馬來貘只能黑白找？　園方曝馬來貘參觀指南 - 生活
+
+*2026-12-29 11:58｜華視新聞網*
+
+北市動物園馬來貘只能黑白找？ 園方曝馬來貘參觀指南
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9a%2F75%2F8a%2F6b%2F9a758a6b59f0e66c0082227f4aa53d32.webp&q=1"></div><p align="center"><em>圖 / 北市動物園</em></p>
+
+台北市立動物園今（29）日表示，於熱帶雨林區穿山甲館旁馬來貘活動場裡照養的是今(2026)年8月17日出生，已經4個月大的雌性馬來貘寶寶「Treepeva」和馬來貘「Putri」母女，以及馬來貘「貘花豆」。馬來貘「Treepeva」至今體型增長了不少，而且剛出生時西瓜般的棕黑色和白色條紋已經幾乎消失，開始轉變成前黑後白的毛色。在下午時分，經常會有機會看見馬來貘「Putri」和「Treepeva」親子互動、一起下水游泳，幸運的遊客或許還能觀察到馬來貘「Treepeva」正在喝奶！ 圖 / 北市動物園
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/64/5d/18/33/645d1833f08e68c32d875b523534798d.webp"></div>
+
+動物園提到， 為配合熱帶雨林區局部場地及動物照養設施更新，工程範圍周遭的動物大多已陸續搬遷完成，台北市立動物園熱帶雨林區步道後半段，目前已暫停開放參觀 ，從雨林區吊橋旁的馬來貘、笑翠鳥、貄貓、雙角犀鳥到原本亞洲象、馬來虎的活動場、水鳥觀察區木棧台、老虎店賣店及廁所皆暫停開放，遊客參觀至雨林吊橋前即須原路折返。原本生活在雨林區吊橋旁的馬來貘「貘芳」和今年來自新加坡雄性馬來貘「Bintang」也一起暫停對外開放。因此，想要一睹馬來貘風采的遊客，可以前往熱帶雨林區穿山館旁的馬來貘混展區拜訪。
+
+動物園指出，溫帶動物區原本的灰狼場地空出後，由於植被遮蔭和水池很適合馬來貘居住，因此園方調度年輕的雄性馬來貘「Treeda」入住。今(2026)年也是2021年馬來貘「Putri」從新加坡來到台灣，前後生下馬來貘「Treeda」、「Treepeva」後，母子3「貘」首度在遊客可及的參觀區域和大家見面。 Treepeva。圖 / 北市動物園 Treeda 圖 / 北市動物園
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F77%2F93%2F0a%2Fb8%2F77930ab81267e4599831a4815cd71769.webp&q=1"></div><p align="center"><em>Treepeva。圖 / 北市動物園</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7a%2F46%2F83%2Fb0%2F7a4683b01234250af1eb30766dade11d.webp&q=1"></div><p align="center"><em>Treeda 圖 / 北市動物園</em></p>
+
+動物園表示，因應熱帶雨林區局部更新工程，目前台北市立動物園的馬來貘家族居住在園區熱帶雨林區（穿山甲館前）、溫帶動物區，以及不對外開放的保育區等多個位置，原本雨林區吊橋旁的馬來貘活動場已暫停開放，請遊客不要跑錯地方。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd2%2F16%2Fb6%2F1b%2Fd216b61ba89bf009cb95ef2385966dc1.webp&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe2%2F20%2F5e%2F7b%2Fe2205e7bc837dd62b6a12d5198f30d6b.webp&q=1"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/d4/7d/60/3b/d47d603bb1ede9bd07a3ee29dc4e4888.webp"></div>
+
+標籤：動物園、北市動物園、馬看貘
+
+
+---
 ### LINE瘋傳「稅務審查」檔案！點開「帳號中毒」恐被盜　官方教4招自救 - 生活
 
 *2026-12-29 11:45｜華視新聞網*
@@ -24,134 +56,6 @@ LINE瘋傳「稅務審查」檔案！點開「帳號中毒」恐被盜 官方教
 
 
 ---
-### 台日搖滾天團首度同台！　FLOW×TRASH高雄跨年限定合作 - 生活
-
-*2026-12-29 11:24｜華視新聞網*
-
-台日搖滾天團首度同台！ FLOW×TRASH高雄跨年限定合作
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/f9/4b/ea/d7/f94bead754b5af5bb0d28e5e442b5c02.webp"></div><p align="center"><em>圖 / 高雄市政府提供</em></p>
-
-日本動漫神曲將在高雄跨年夜熱血搖滾！「2027雄嗨趴」高雄跨年晚會特別邀請成軍超過 20 年、素有「動漫神曲製造機」之稱的日本搖滾天團 FLOW 獻出台灣跨年首秀，更攜手金曲獎最佳樂團 TRASH 帶來限定合作演出！高雄市長賴瑞隆表示，音樂是能跨越語言並串聯世代的共同記憶，此次跨年促成台日兩大搖滾樂團首次同台，明年 2 月有 IU、BIGBANG 和 5 月有火星人 Bruno Mars 來世運主場館舉辦演唱會，代表演唱會經濟 3.0 正式啟動。
-
-高雄市政府表示，FLOW 的音樂魅力早已跨越國界，巡演版圖逾 35 個國家，2026 年初更踏上西非象牙海岸開唱，成為日本樂團史上首支「征服世界五大洲」的樂團。FLOW 2024 年首度登上「Takao Rock 打狗祭」舞台，此次從音樂祭重返高雄跨年，將帶領全場化身為無畏的追夢者，在亞灣夜空下用純粹的搖滾樂重溫青春悸動。
-
-高雄市政府指出，對各世代動漫迷而言，FLOW 的歌聲就是青春記憶的主題曲。FLOW 樂團由雙主唱 KOHSHI、KEIGO、吉他手 TAKE、貝斯手 GOT'S 及鼓手 IWASAKI 組成，誕生源於兄弟檔 KOHSHI 與 TAKE 對傳奇搖滾樂團 X JAPAN 的崇拜，1998 年成軍，2003 年以單曲〈ブラスター〉正式進軍主流樂壇。
-
-高雄市政府說，憑藉少見的雙主唱五人編制、多元曲風與爆發力十足的現場演出，至今已演唱超過 50 首動畫主題曲，只要《火影忍者》的〈GO!!!〉、〈Re:member〉與〈Sign〉的前奏一響，或是《Code Geass反叛的魯路修》〈COLORS〉、《交響詩篇》〈DAYS〉的旋律揚起，熱血魂便瞬間沸騰。FLOW 不僅是演唱《火影忍者》系列主題曲次數最多的歌手，還重新詮釋《七龍珠》人氣神曲〈CHA-LA HEAD-CHA-LA〉，更於 2023 年推出翻唱專輯致敬諸多動漫名作。
-
-高雄市政府提到，除了令人期待的經典動漫神曲，今年高雄跨年更促成台日搖滾樂團的跨國音樂合作，FLOW 將與金曲最佳樂團 TRASH 攜手打造跨年限定演出。
-
-高雄市政府表示，成立於2009年的 TRASH，擅長汲取西洋、日本及台灣本土文化的音樂養分，融合出獨樹一幟的搖滾風格，曾以《歸零》、《Never Die》及《Holy Trip!》三度入圍金曲獎最佳樂團，並於2025年勇奪第36屆金曲獎最佳樂團獎，近年更創下北高雙蛋演唱會秒殺佳績，憑藉直擊人心的音樂創作與張力十足的現場演出圈粉無數。當台灣金曲搖滾樂團遇上日本動漫搖滾王者，雙方將如何跨越語言與曲風界線、聯手演繹哪些歌曲，精彩內容留待跨年夜正式揭曉。
-
-高雄市政府說，除了台日搖滾天團同台飆樂，「2027雄嗨趴」更集結跨世代豪華卡司，讓夢時代化身萬人大型 KTV 。包括今年出道 30 週年、10 月與 11 月接連攻蛋開唱的鐵肺歌后彭佳慧；以〈一起去跑步〉與〈沒有人像我一樣〉等歌曲掀起廣大共鳴的金曲樂團宇宙人；情歌男神 Bii 畢書盡、率性歌姬 Janice 閻奕格、也會帶來經典歌曲，陪大家唱到燒聲。
-
-高雄市政府表示，此外，女團 HUR+ 將首唱新歌，並帶來現有陣容的最後一次合體表演；台鋼雄鷹 Wing Stars 啦啦隊的安芝儇、MINGO 朴旻曙與ET等，則把球場熱血應援舞步搬上夢時代舞台，邀請全場一起齊聲吶喊；近期以凍齡魅力引發網友熱烈討論的金曲歌后孫淑媚、金曲歌王許富凱以及男團 Ozone 也將輪番演出，一同點燃歲末的歡慶氛圍。
-
-高雄市政府說，在主持人木木 林葦妮與黃偉晉的活力帶動下，全場將一路高歌至倒數時刻，迎接亞灣夜空綻放演唱會應援花火「亞灣跨年花火」，在 BTS 經典歌曲〈Dynamite〉的協奏下，點亮港都的跨年夜。邀請全國民眾規劃一趟港都小旅行，白天漫步街巷品嘗在地美食，入夜後走進夢時代，感受萬人同樂的熱烈氣氛，在歌聲、歡呼與絢爛花火中，迎向嶄新的2027！ 圖 / 高雄市政府提供
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/20/9b/48/86/209b4886449ee66d143634720aa11a3b.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/f8/3a/f2/02/f83af202e7f51b8fa64989cc9602737a.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/15/35/46/ff/153546ff70a720c65da344a3371af9cf.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/a6/6b/9c/6d/a66b9c6d8d9f13ffa49c86050ff74778.webp"></div>
-
-標籤：日本、台灣、高雄、跨年、TRASH、FLOW
-
-
----
-### 麥當勞案外案！網友造謠「白衣男道歉」刪文　這店家慘遭牽連急發聲 - 生活
-
-*2026-12-29 11:19｜華視新聞網*
-
-麥當勞案外案！網友造謠「白衣男道歉」刪文 這店家慘遭牽連急發聲
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/f8/3a/f2/02/f83af202e7f51b8fa64989cc9602737a.webp"></div><p align="center"><em>圖／華視新聞</em></p>
-
-麥當勞土城金城店日前發生一名余姓男子因不滿店員在座位旁收拾垃圾桶，竟當場朝對方潑飲料還大聲咆哮，如今也被該名店員提告公然侮辱、強制等罪。怎料事件還爆出案外案，竟是有人在網上假冒余男身分發表道歉文，因此牽連到一間皮拉提斯場館，慘遭網友灌爆，對此，業者也緊急發聲明澄清，並怒斥對於惡意散布者，將保留法律追訴權利。
-
-事發就是一位名為「顏小銘」的網友，突然發文自稱是余男，除了解釋事發經過，還嗆聲試圖肉搜的網友「合理批評指教我接受，但要肉搜公審我家人的話，試試看沒關係，老子不是吃素的」。貼文一出，迅速引發熱議，但隨即又被刪除。如今余男證實並非自己發文，根本不認識該名網友，也就是說這位「顏小銘」涉嫌造謠，而目前其個人社群已全部關閉為私人帳號。
-
-由於「顏小銘」曾發文分享一間台北皮拉提斯場館「Core Balance Pilates Lab」，並宣稱是老婆所創立，因此這回也害到業者，慘遭網友灌爆。對此，業者發布聲明鄭重澄清，本教室與該事件及涉事男子並無任何關聯，亦非該男子配偶所創立或經營，該男子及其配偶從未參與本教室之創辦、經營或投資，相關指控純屬捏造。
-
-業者強調，散布不實訊息已嚴重影響本教室商譽及學員、老師的安寧，目前已截圖存證，請相關帳號立即刪除不實貼文與留言，停止轉傳；對於惡意散布者，本教室將保留法律追訴權利，也請大家不要肉搜或騷擾無關的人員與學員，讓事件回歸事件本身。
-
-業者也說，尊重每一位服務業從業人員，亦不認同任何形式的暴力及不尊重他人之行為。對於遭到無端影射、散布不實資訊，品牌要求相關發文者立即刪除不實內容並公開更正，同時呼籲社會大眾停止轉傳未經查證之資訊，避免對無辜第三方造成進一步傷害。針對任何涉及本品牌之不實指控、惡意影射及商譽侵害行為，本品牌將蒐集並保全相關事證，保留依法追究民、刑事法律責任之權利。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/18/b6/98/ec/18b698ec064c3eed9ca768014d6240e7.webp"></div><p align="center"><em>圖／翻攝threads</em></p>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/44/2a/05/bf/442a05bfe79268b97b748e1efec044ec.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116863.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116543.jpg"></div>
-
-標籤：麥當勞、網友、飲料、聲明、店員、造謠、皮拉提斯教室
-
-
----
-### 涉貪汙收賄降保28萬交保！　鄭正鈐首發聲喊：絕無任何不法情事 - 政治
-
-*2026-12-29 11:18｜華視新聞網*
-
-涉貪汙收賄降保28萬交保！ 鄭正鈐首發聲喊：絕無任何不法情事
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/15/35/46/ff/153546ff70a720c65da344a3371af9cf.webp"></div><p align="center"><em>圖/資料照</em></p>
-
-國民黨立委鄭正鈐疑涉貪汙案，昨（28）日遭檢調兵分6路搜索，並且被檢調搜索約談，直到今天凌晨被移送新北檢複訊，訊後檢方認為鄭正鈐違反《貪污治罪條例》第5條第1項第3款對於職務上之行為收受賄賂、不正利益罪嫌，諭知鄭正鈐100萬交保，後因未能籌足交保金，改以28萬元交保。鄭正鈐稍早透過臉書發聲，強調絕無任何不法情事，尊重司法，完全配合調查，捍衛自身清白。
-
-鄭正鈐發文表示，「我一向依法行使職權，謹守民意代表應有的分際，絕無任何不法情事。我尊重司法，完全配合調查，希望儘速釐清事實，捍衛自身清白。謝謝大家的關心與支持。我和團隊會一如既往，堅守崗位，持續為民眾服務。
-
-標籤：立委、國民黨、鄭正鈐、涉貪
-
-
----
-### 7-8月統一發票「4張千萬獎」未領！買10元飲料就中獎　消費地點曝 - 生活
-
-*2026-12-29 11:10｜華視新聞網*
-
-4張千萬發票未領！ 領獎期限、消費地點曝
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/a6/6b/9c/6d/a66b9c6d8d9f13ffa49c86050ff74778.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
-
-今年7-8月期統一發票領獎期限至明(2027)年1月5日止，財政部指出，目前4張1000萬元特別獎未領，分布在台北市、桃園市及台南市，其中2名幸運兒僅花10元就中千萬，提醒民眾逾期未領獎金將全數充公。另外，9、10月期統一發票千萬元特別獎共開出20張中獎發票，目前仍有8張尚未兌領，領獎期限至明年3月5日止。
-
-2026年7、8月期統一發票千萬元特別獎號碼為「89996565」，共開出17張中獎發票。財政部提醒，目前仍有4張未兌領，獎金合計4000萬元，分別是Uber處理費10元、桃園市八德區豐德路大和五金消費1004元、桃園市桃園區安慶街安慶藥局購買感冒液100元、台南市鹽水區金和路全家便利商店購買鋁箔包飲料10元。
-
-另外，今年9-10月期統一發票千萬元特別獎號碼「97606522」共開出20張中獎發票，財政部表示，目前仍有8張千萬元特別獎尚未兌領，領獎期限至明年3月5日止，逾期未領獎金將全數充公。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611193102818.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/3a/58/46/df/3a5846df04c1381181a435b2a6eef3ff.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610063086640.jpg"></div>
-
-標籤：獎金、發票、中獎
-
-
----
-### 川普又稱「台灣是中國一部分」 卓榮泰：沒必要用地理位置決定台灣命運 - 政治
-
-*2026-12-29 11:06｜華視新聞網*
-
-川普又稱「台灣是中國一部分」 卓榮泰：沒必要用地理位置決定台灣命運
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/f2/91/5d/2d/f2915d2dceb079263cd808d2c626ce25.webp"></div><p align="center"><em>圖/資料照</em></p>
-
-傳出美國總統川普日前發訊息給國會議員稱「台灣是中國的一部分」，並警告美國參眾兩院通過的《2026年出口管制現代化法案》恐導致中國攻打台灣「無可避免」，可能引發第三次世界大戰。對此，行政院長卓榮泰今（29）日受訪時強調「台灣就是台灣」，沒有必要用地理位置來決定台灣的命運，因為我們正在用我們國家的實力，向全世界發出台灣人民的聲音。希望國際社會正視中華民國台灣在這個地方為全球的科技、經濟以及區域的和平穩定做出的努力。
-
-卓榮泰表示，「台灣就是台灣」，台灣製造更是獨一無二的，代表我們製造的品質跟先進的科技實力。中華民國台灣絕對能跟合作夥伴共享經濟發展，也絕對可以跟民主友盟建立非紅的民主供應鏈，「沒有必要用地理位置來決定台灣的命運，因為我們正在用我們國家的實力，向全世界發出台灣人民的聲音。」
-
-卓榮泰也直言，希望國際社會正視中華民國台灣在這個地方，為全球科技、經濟以及區域和平穩定，做出的努力這一份全世界皆知的事實，來肯認台灣在全世界所做的努力。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/10/7a/26/f1/107a26f11f1bf4199c806bdbdbd544d0.webp"></div>
-
-標籤：台灣、中國、卓榮泰、川普
-
-
----
 ### 嘉義綠營聯合請命徵召翁章梁補選　翁：尊重中央 - 政治
 
 *2026-12-28 19:55｜華視新聞網*
@@ -173,6 +77,10 @@ LINE瘋傳「稅務審查」檔案！點開「帳號中毒」恐被盜 官方教
 國民黨黨員陳冠諭說：「投入這場立委的補選，不是為了蹭熱度或者為了，個人的政治利益來參與這場選舉。」陳冠諭落選台南第九選區市議員，如今投入第三選區立委補選再戰，希望獲得黨中央徵召，另一邊，民進黨傳出可能由不分區立委王義川應戰。
 
 立委(民)王義川說：「現在中央就是禮拜三黨才會公布名單啊，後續的想法，這個都是黨在決定的。」立委補選戰鼓未響，地方已經先行布局，最後由誰出線，就等黨中央最後拍板。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FZxg1BP3BPhg%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPe0yZcGNVIg%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612083109655.jpg&q=75"></div>
 
@@ -204,7 +112,7 @@ LINE瘋傳「稅務審查」檔案！點開「帳號中毒」恐被盜 官方教
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116588.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115887.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115887.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114539.jpg&q=75"></div>
 
@@ -286,7 +194,11 @@ LINE瘋傳「稅務審查」檔案！點開「帳號中毒」恐被盜 官方教
 
 南崁五福宮說明，目前宮內有 41 名顧問，包含 35 名里長顧問與 6 名廟務顧問，名單中並無「林吟謚」此人。全體幹部皆不認識林吟謚，外界傳聞其擔任本宮顧問一職實屬誤會。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612023107585.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FZxg1BP3BPhg%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPe0yZcGNVIg%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612023107585.jpg&q=75"></div>
 
 標籤：統戰、宮廟、統促黨、南崁五福宮
 
@@ -312,13 +224,29 @@ LINE瘋傳「稅務審查」檔案！點開「帳號中毒」恐被盜 官方教
 
 頭份市斗煥里長謝喜松說：「拍到他(屋主)電力公司的表，他以為說拍他的狗，拿著一支疑似鐮刀的追著他出來。」里長透露這名屋主並非當地人，搬來才一年多，平時很少與人打交道，過去就曾傳出有脫序行為，這回又鬧出縱火風波，不只耗費大量警消人力，對附近住戶來說，生活也因此變得緊繃，時時刻刻都得擔心自身安危。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115598.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115598.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116731.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116730.jpg&q=75"></div>
 
 標籤：救災、縱火、鬧事
+
+
+---
+### 涉貪汙收賄降保28萬交保！　鄭正鈐首發聲喊：絕無任何不法情事 - 政治
+
+*2026-12-29 11:18｜華視新聞網*
+
+涉貪汙收賄降保28萬交保！ 鄭正鈐首發聲喊：絕無任何不法情事
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F15%2F35%2F46%2Fff%2F153546ff70a720c65da344a3371af9cf.webp&q=75"></div><p align="center"><em>圖/資料照</em></p>
+
+國民黨立委鄭正鈐疑涉貪汙案，昨（28）日遭檢調兵分6路搜索，並且被檢調搜索約談，直到今天凌晨被移送新北檢複訊，訊後檢方認為鄭正鈐違反《貪污治罪條例》第5條第1項第3款對於職務上之行為收受賄賂、不正利益罪嫌，諭知鄭正鈐100萬交保，後因未能籌足交保金，改以28萬元交保。鄭正鈐稍早透過臉書發聲，強調絕無任何不法情事，尊重司法，完全配合調查，捍衛自身清白。
+
+鄭正鈐發文表示，「我一向依法行使職權，謹守民意代表應有的分際，絕無任何不法情事。我尊重司法，完全配合調查，希望儘速釐清事實，捍衛自身清白。謝謝大家的關心與支持。我和團隊會一如既往，堅守崗位，持續為民眾服務。
+
+標籤：立委、國民黨、鄭正鈐、涉貪
 
 
 ---
@@ -352,11 +280,11 @@ LINE瘋傳「稅務審查」檔案！點開「帳號中毒」恐被盜 官方教
 
 意外發生當下，適逢下班下課的尖峰時間，婦人從路邊停車格起步後，就突然失控暴衝，前進了110公尺後，與外送員發生碰撞，接著再一路逆向，撞倒一名行人，及路邊12輛機車，北市文山第一分局交通組組長蔡再璧說：「目前我們審核她的車籍狀況，是可以到119年的，是屬於正常狀況。」肇事的7旬婦人自稱，是因為機械故障才會釀禍，但無論如何，這一撞已經使的好幾個家庭因此破碎。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116886.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116886.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116887.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116887.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116889.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116889.jpg&q=75"></div>
 
 標籤：肇事、事故、車禍
 
@@ -380,7 +308,7 @@ LINE瘋傳「稅務審查」檔案！點開「帳號中毒」恐被盜 官方教
 
 饅化危機！「饅化」疑慮升溫，玻尿酸怎麼選？
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/69/8f/2e/7e/698f2e7ee9a7d0cd90229bf5e87c1cf0.webp"></div><p align="center"><em>圖一：「饅化」每月討論量與負面聲量占比</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F69%2F8f%2F2e%2F7e%2F698f2e7ee9a7d0cd90229bf5e87c1cf0.webp&q=1"></div><p align="center"><em>圖一：「饅化」每月討論量與負面聲量占比</em></p>
 
 打玻尿酸改善凹陷、修飾輪廓，卻怕臉變太澎、失去自然感？「饅化」疑慮持續在社群引發討論，也讓「打哪牌、打多少」成為網友評估療程的重點。QuickseeK 觀察發現，部分網友偏好少量微調，品牌評價則聚焦術後自然度與使用感受。其中，瑞絲朗(Restylane)在三大玻尿酸品牌中網路好感度居首，網友正面分享涵蓋維持度、質地觸感與不同部位的劑型選擇。
 
@@ -390,13 +318,13 @@ LINE瘋傳「稅務審查」檔案！點開「帳號中毒」恐被盜 官方教
 
 市場上玻尿酸品牌主要以瑞絲朗(Restylane)、保柔緹(Belotero)與喬雅登(Juvederm)為主，不少網友會把三大品牌拿來相互比較。而從品牌好感度觀察，瑞絲朗(Restylane)好感度達 4.59，居三大品牌之首，高於保柔緹與喬雅登，在追求自然變美的討論中，呈現相對突出的網路口碑。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/41/c3/4a/95/41c34a95e26bfdfb43dd82f2a5018413.webp"></div><p align="center"><em>圖二：三大玻尿酸品牌好感度</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F41%2Fc3%2F4a%2F95%2F41c34a95e26bfdfb43dd82f2a5018413.webp&q=75"></div><p align="center"><em>圖二：三大玻尿酸品牌好感度</em></p>
 
 *好感度＝正面聲量／負面聲量，數值越高，代表網友討論中的好評度越高。
 
 進一步觀察瑞絲朗(Restylane)正面討論，「使用後感受與維持度」及「質地與觸感」最常被提及，各約占三成多，其次為「劑型與部位選擇」，占近三成。也有網友分享施打經驗，表示「 要選對品牌～瑞絲朗Lyft高支撐力、低吸水性，不會位移！很自然～ 」，從術後是否自然、觸感如何，到不同部位的劑型選擇，成網友選擇瑞絲朗的原因。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/ed/cf/eb/d9/edcfebd91f0551142a6d4dc4ef136ebc.webp"></div><p align="center"><em>圖三：瑞絲朗正面討論提及面向占比</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2Fcf%2Feb%2Fd9%2Fedcfebd91f0551142a6d4dc4ef136ebc.webp&q=1"></div><p align="center"><em>圖三：瑞絲朗正面討論提及面向占比</em></p>
 
 整體而言，饅化疑慮升溫，反映網友對術後自然感與填充用量的重視。在此次觀察的三大玻尿酸品牌中，瑞絲朗(Restylane)網路好感度居首，正面討論「使用後感受與維持度」及「質地與觸感」最常被提及，多元劑型也受網友肯定。實際施打仍需由合格醫師依個人條件評估，充分溝通預期變化、用量規劃與可能風險。
 
@@ -406,11 +334,11 @@ LINE瘋傳「稅務審查」檔案！點開「帳號中毒」恐被盜 官方教
 
 玻尿酸屬於醫療器材，相關療程具醫療風險，須由合格醫師親自診斷與評估後施作。本文係依公開網路社群之討論數據與情緒聲量進行統計分析，數據反映網路討論輿情，不代表產品療效、安全性或品質，亦不構成任何品牌、產品或療程之推薦。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116864.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116864.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116861.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116861.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116862.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116862.jpg&q=1"></div>
 
 標籤：玻尿酸、醫美
 
@@ -422,7 +350,7 @@ LINE瘋傳「稅務審查」檔案！點開「帳號中毒」恐被盜 官方教
 
 跨年天氣出爐！2波強冷氣團將接力報到 低溫下探12度、水氣偏多
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/c8/b0/f2/c5/c8b0f2c5ded6fda7672542be71dcf179.webp"></div><p align="center"><em>示意圖／資料照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc8%2Fb0%2Ff2%2Fc5%2Fc8b0f2c5ded6fda7672542be71dcf179.webp&q=1"></div><p align="center"><em>示意圖／資料照</em></p>
 
 才剛送走聖誕節首波寒流，又要準備迎接冷氣團了！氣象專家賈新興指出，跨年期間整體天氣狀況尚可，但跨年後將有2波強冷氣團接力，預計1/1至3、1/5至7，北部低溫可下探12至13度，另外水氣也將會偏多。
 
@@ -436,9 +364,9 @@ LINE瘋傳「稅務審查」檔案！點開「帳號中毒」恐被盜 官方教
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F01%2F18%2F80%2F9b%2F0118809b851f6f9f44f1352f779e75b6.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116891.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116891.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116887.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116887.jpg&q=75"></div>
 
 標籤：元旦、跨年、天氣、冷氣團、氣象、假期
 
@@ -492,7 +420,7 @@ LINE瘋傳「稅務審查」檔案！點開「帳號中毒」恐被盜 官方教
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0d%2F16%2F50%2F15%2F0d165015a7b5f8be0e8ed7069fc02556.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0d%2F16%2F50%2F15%2F0d165015a7b5f8be0e8ed7069fc02556.webp&q=1"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -568,9 +496,9 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116833.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116833.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612283116828.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116828.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -582,7 +510,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 美國晶片管制法案將生效上路！ 龔明鑫：對台灣影響是中性的、訂單不減
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/51/f2/3d/b9/51f23db9ef702d9e7220729b37586b51.webp"></div><p align="center"><em>圖/資料照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F51%2Ff2%2F3d%2Fb9%2F51f23db9ef702d9e7220729b37586b51.webp&q=75"></div><p align="center"><em>圖/資料照</em></p>
 
 美國參眾兩院日前通過《2026年出口管制現代化法案》，儘管美國總統川普表明不會簽署，但該法案即使沒有總統簽署也會在10天後自動生效。而川普稱該法案沒有必要，還說台灣就是中國、晶片在中國生產。對此，經濟部長龔明鑫今（29）日接受媒體人黃暐瀚專訪時表示，法案對台灣產業的影響屬於中性，主要在於強化違規轉運查核，雖然將增加業者的查證責任及行政成本，但AI發展已是不可逆的趨勢，預期相關訂單仍會持續。
 
@@ -596,7 +524,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/97/17/7d/4d/97177d4d1184e798e8d49e0a7aaf3958.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114777.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114777.jpg&q=1"></div>
 
 標籤：美國、台積電、晶片、龔明鑫、AI、川普、晶片管制法案
 

@@ -424,7 +424,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 11:37｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0f002d9506f2b143360d1f21b196a5c8115b22297e3b4b20066d29ad8f52a5b1?w=800&ssl=1&quality=75"></div><p align="center"><em>中国房地产开发商万科正考虑重组约130亿元（人民币，下同，约25.2亿新元）的境内债务。图为一名建筑工人离开位于中国北京房山的万科住宅小区工地。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0f002d9506f2b143360d1f21b196a5c8115b22297e3b4b20066d29ad8f52a5b1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国房地产开发商万科正考虑重组约130亿元（人民币，下同，约25.2亿新元）的境内债务。图为一名建筑工人离开位于中国北京房山的万科住宅小区工地。 （彭博社）</em></p>
 
 中国房地产开发商万科正考虑重组约130亿元（人民币，下同，约25.2亿新元）的境内债务。此前，万科多次提出延长个别债券的还款期限，但相关方案接连遭债权人否决。公司如今考虑采取更全面的债务重组措施。
 
@@ -436,7 +436,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 这显示，万科应对流动性危机的方式可能出现转变。过去几周，公司针对多笔人民币债券分别提出展期申请，如今则考虑整合相关债务，寻求更全面的处理方案。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8eefbd6803aad4e5ebef27cc88837c3b1cd8481621aca1594e87f1205ed960a1?w=800&ssl=1&quality=75"></div><p align="center"><em>万科拟将债券再展期三年 财务压力加剧</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8eefbd6803aad4e5ebef27cc88837c3b1cd8481621aca1594e87f1205ed960a1&q=75"></div><p align="center"><em>万科拟将债券再展期三年 财务压力加剧</em></p>
 
 彭博社报道，中国房地产市场持续低迷，万科一直被视为观察中国政府支持房地产行业力度的重要指标。作为少数尚未出现债务违约的大型房企之一，万科近年来主要依靠最大股东深圳市地铁集团提供的贷款偿还债务。
 
@@ -452,7 +452,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 11:18｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3a0aeb7779b0f78f6afe72157c90de51f7c02d85a9471fb48a4855b362c3809f?w=800&ssl=1&quality=75"></div><p align="center"><em>中国外长王毅星期二（12月29日）在北京出席2026年国际形势与中国外交研讨会开幕式并发表演讲。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3a0aeb7779b0f78f6afe72157c90de51f7c02d85a9471fb48a4855b362c3809f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国外长王毅星期二（12月29日）在北京出席2026年国际形势与中国外交研讨会开幕式并发表演讲。 （路透社）</em></p>
 
 中国外长王毅回顾中美元首今年四次会晤时说，发展中美关系，元首外交是“定盘星”，相互尊重是“稳定锚”，实际行动是“推进器”。
 
@@ -464,9 +464,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 中国国家主席习近平与美国总统特朗普今年罕见地在一年内举行四次面对面会晤。特朗普今年5月访华，习近平9月回访美国，两人随后于11月在深圳亚太经济合作组织（APEC）峰会期间再度会面。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc359ba3f437afa9ec103bb7c9a00edcaa6f3681500796f4674867b81cd73d30?w=800&ssl=1&quality=75"></div><p align="center"><em>习特“一年四会”：2026年中美元首外交盘点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc359ba3f437afa9ec103bb7c9a00edcaa6f3681500796f4674867b81cd73d30&q=75"></div><p align="center"><em>习特“一年四会”：2026年中美元首外交盘点</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e2ba867d7c00c473258b2a6cf3be86f62da6eb04e0bcfd05abb0bc3e7cf4e9d?w=800&ssl=1&quality=75"></div><p align="center"><em>谢锋撰文回顾习特四次会晤 盼明年以“钉钉子”精神落实共识</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e2ba867d7c00c473258b2a6cf3be86f62da6eb04e0bcfd05abb0bc3e7cf4e9d&q=75"></div><p align="center"><em>谢锋撰文回顾习特四次会晤 盼明年以“钉钉子”精神落实共识</em></p>
 
 本月15日，习近平与特朗普在二十国集团（G20）迈阿密峰会闭幕后，通过双边晚宴举行今年第四次会晤。
 
@@ -482,7 +482,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 10:57｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e7043070df30509b3feabd894b7b4fad8f24bc10047612fc7a6b40d1859d2f2?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e7043070df30509b3feabd894b7b4fad8f24bc10047612fc7a6b40d1859d2f2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 中国外长王毅星期二（12月29日）在中国北京出席2026年国际形势与中国外交研讨会开幕式并发表演讲。 （路透社）
 
@@ -504,7 +504,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 10:50｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/75e78827a920a76fa4592fa4c8c06163ee0efba87144f23cbaf9c0ace5114688?w=800&ssl=1&quality=75"></div><p align="center"><em>中国人工智能企业深度求索（DeepSeek）研究员刘胜与预计，人工智能到明年底将强大到难以想象的程度。图为今年10月19日拍摄的DeepSeek标志和电脑键盘。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F75e78827a920a76fa4592fa4c8c06163ee0efba87144f23cbaf9c0ace5114688%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国人工智能企业深度求索（DeepSeek）研究员刘胜与预计，人工智能到明年底将强大到难以想象的程度。图为今年10月19日拍摄的DeepSeek标志和电脑键盘。 （路透社档案照片）</em></p>
 
 中国人工智能（AI）企业深度求索（DeepSeek）研究员刘胜与预计，AI明年将继续重塑多个行业，并在自我改进的过程中逐渐摆脱对人类的依赖，到明年底将强大到“一个我们难以想象的程度”。
 
@@ -516,9 +516,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 他感慨，“Agent（代理）一天，地上一年”，“有谁记得DeepSeek-V3.2居然只是一年前的东西呢？”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5b954189119795a5eac665c2fa80b22f363b65ab539ad356017b077ac844d6d4?w=800&ssl=1&quality=75"></div><p align="center"><em>DeepSeek据报将首次向普通用户收费 采按量计费模式</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5b954189119795a5eac665c2fa80b22f363b65ab539ad356017b077ac844d6d4&q=75"></div><p align="center"><em>DeepSeek据报将首次向普通用户收费 采按量计费模式</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/502d6e14614e7ef9091b2115ca6f6ea49fbbb8574750ad0883ccbea8bc96bacc?w=800&ssl=1&quality=75"></div><p align="center"><em>中国工农建行据报拟增加网络安全开支 防AI辅助黑客攻击</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F502d6e14614e7ef9091b2115ca6f6ea49fbbb8574750ad0883ccbea8bc96bacc&q=75"></div><p align="center"><em>中国工农建行据报拟增加网络安全开支 防AI辅助黑客攻击</em></p>
 
 刘胜与预计，随着具身智能的发展，AI明年将逐步进入物理世界。与此同时，AI利用自身能力不断改进下一代AI的过程，即递归自我改进（Recursive Self-Improvement，简称RSI），也将持续推进。
 
@@ -574,7 +574,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 10:22｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8dbf86a9d7b62d2cb3843c8deb6153862330bff0984361e7539d20a521d27231?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国家发改委原秘书长伍浩涉嫌受贿被提起公诉。图为伍浩在首届数字中国建设峰会上发言。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8dbf86a9d7b62d2cb3843c8deb6153862330bff0984361e7539d20a521d27231%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国家发改委原秘书长伍浩涉嫌受贿被提起公诉。图为伍浩在首届数字中国建设峰会上发言。 （互联网）</em></p>
 
 曾被指在投资项目审批、上市项目审核等方面大搞权钱交易的中国国家发改委原秘书长伍浩，涉嫌受贿被提起公诉。
 
@@ -586,9 +586,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 公开资料显示，现年55岁的伍浩是四川泸州人，1993年7月毕业于电子科技大学，拥有工学学士学位。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/16756e903461eec11a20f7766905e0fa2fd7c7bed03890e584c5a824e1895a94?w=800&ssl=1&quality=75"></div><p align="center"><em>伍浩被双开 曾任中国发改委秘书长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16756e903461eec11a20f7766905e0fa2fd7c7bed03890e584c5a824e1895a94&q=75"></div><p align="center"><em>伍浩被双开 曾任中国发改委秘书长</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a1bd658670a1c1e28a002f8bbd77e9a7cc9715cb84d33c916913dc97ca690198?w=800&ssl=1&quality=75"></div><p align="center"><em>中科院科技创新发展中心主任伍浩被查</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa1bd658670a1c1e28a002f8bbd77e9a7cc9715cb84d33c916913dc97ca690198&q=75"></div><p align="center"><em>中科院科技创新发展中心主任伍浩被查</em></p>
 
 伍浩长期在国家发改委任职，2018年9月出任高技术产业司、创新和高技术发展司司长，2020年6月升任国家发改委副秘书长，兼任创新和高技术发展司司长。2023年2月，国家发改委官网更新的资料显示，伍浩已升任秘书长。
 
@@ -632,7 +632,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 09:30｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc7ce5b016fb534d3e4eca85ec5dbf05629c83b2e19e8f8e92c53286b0477b9d?w=800&ssl=1&quality=75"></div><p align="center"><em>中国三家大型国有银行据报计划明年将网络安全开支提高10%至15%，以防范人工智能辅助的黑客攻击。图为去年5月7日，一名行人走过位于北京的中国人民银行总部。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc7ce5b016fb534d3e4eca85ec5dbf05629c83b2e19e8f8e92c53286b0477b9d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国三家大型国有银行据报计划明年将网络安全开支提高10%至15%，以防范人工智能辅助的黑客攻击。图为去年5月7日，一名行人走过位于北京的中国人民银行总部。 （路透社档案照片）</em></p>
 
 随着人工智能（AI）技术进步加剧黑客攻击风险，中国三家大型国有银行据报计划明年将网络安全开支提高约10%至15%，并着手升级加密系统，为防范未来量子计算机攻击做准备。
 
@@ -644,7 +644,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 上述三家国有银行、中国人民银行和中国国家金融监督管理总局均未立即回应路透社的置评请求。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7?w=800&ssl=1&quality=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7&q=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3224f14e94d00dbe2308331907bca8f318f22f759a28f9eb1d69d9843db8a9c2&q=75"></div><p align="center"><em>AI网袭激增将网安应急能力推向极限 2027年全球网安威胁料更严峻</em></p>
 
@@ -680,7 +680,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 08:58｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/15001f50db46bab659cd704ff9b9b2cda6ac54facff7fa1d62c5bc5e0c0f6599?w=800&ssl=1&quality=75"></div><p align="center"><em>中国电动车巨头比亚迪计划明年在匈牙利投产，以规避欧盟对进口电动车征收的高额关税。图为今年5月8日在英国哈罗盖特一场车展上展出的比亚迪海豹（Seal）电动车。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15001f50db46bab659cd704ff9b9b2cda6ac54facff7fa1d62c5bc5e0c0f6599%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国电动车巨头比亚迪计划明年在匈牙利投产，以规避欧盟对进口电动车征收的高额关税。图为今年5月8日在英国哈罗盖特一场车展上展出的比亚迪海豹（Seal）电动车。 （路透社档案照片）</em></p>
 
 中国电动车巨头比亚迪计划明年在匈牙利投产，以规避欧盟对中国进口电动车征收的高额关税。但随着欧盟拟将部分电动车补贴与零部件本地化率挂钩，比亚迪赖以维持低成本优势的自产自供模式将面临考验。
 
@@ -692,9 +692,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 位于匈牙利南部塞格德的工厂是比亚迪欧洲扩张计划的核心。比亚迪执行副总裁李柯透露，公司也考虑在欧洲增建两座乘用车工厂，法国是候选地点之一，并计划在2030年将欧洲员工人数增至4万多人。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/88e744471ad6ec891f4e3fc75a59344d29061885e2bdbc751315dd975eefa6c7?w=800&ssl=1&quality=75"></div><p align="center"><em>欧盟混动车进口限制生效前 中国品牌汽车在欧销量翻倍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88e744471ad6ec891f4e3fc75a59344d29061885e2bdbc751315dd975eefa6c7&q=75"></div><p align="center"><em>欧盟混动车进口限制生效前 中国品牌汽车在欧销量翻倍</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b94c4a82f50be99d36e5916b6bd184c4065bc7a1e4e874f712a4b8982cab5ba8?w=800&ssl=1&quality=75"></div><p align="center"><em>消息：比亚迪收购法国英力士车厂最快明年1月达成交易</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb94c4a82f50be99d36e5916b6bd184c4065bc7a1e4e874f712a4b8982cab5ba8&q=75"></div><p align="center"><em>消息：比亚迪收购法国英力士车厂最快明年1月达成交易</em></p>
 
 比亚迪为匈牙利工厂提交的环境许可申请文件显示，公司将在当地生产保险杠、仪表板和车内饰件等，旗下子公司弗迪也将在当地生产制动和空调系统。电池组则在中国完成组装后运往匈牙利。
 
@@ -715,6 +715,44 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 汽车咨询公司Automobility创办人兼首席执行官鲁索说：“比亚迪不必在每个地方都复制深圳的模式。它需要做的是，将自身的运营体系融入各地区的供应链。”
 
 標籤：比亚迪、欧洲、财经看点、电动车
+
+
+---
+### 澳洲南部多地发布灾难级林火预警
+
+*2026-12-29 12:05｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e99ce21bd4a241ea7c89404aef78b82107dc1a5c6cec83a1438bf5d1ae40ea8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月29日，维多利亚州多地的气温预计超过40摄氏度，西南部地区的阵风时速可达100公里。 （彭博社）</em></p>
+
+澳大利亚南部多地发布灾难级林火预警，气温飙升和强风加剧两个州的火灾风险，当局敦促火险最高地区的居民撤离家园。
+
+法新社报道，维多利亚州和南澳大利亚州部分地区星期二（12月29日）实施全面禁火令。澳洲第二大城市墨尔本的火险也达到“极端”级别。
+
+根据两州消防部门发布的通告，维州三个地区和南澳州四个地区的火险达到最高的“灾难”级别。维州多地气温预计超过40摄氏度，西南部地区的阵风时速可达100公里。
+
+维州乡村消防局局长库克（Garry Cook）接受澳大利亚广播公司（ABC）访问时说：“今天的天气状况极不稳定，一旦发生火灾，火势将非常难以控制。”
+
+“我们首先呼吁民众对周围的环境变化保持高度警惕。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a316dfec955f41be0aa8ab369a2b8d09abf24b384d20f68aa0d2096ef9aab55&q=75"></div><p align="center"><em>强厄尔尼诺加剧高温 澳洲入夏两周迎第二波热浪</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff49ed11ab0e8f0fd8a60f254f852fb1205079ebeb7ba76b8027ff3a26a05a3d6&q=75"></div><p align="center"><em>严防今夏林火 澳洲以可控方式清除易燃植被</em></p>
+
+他警告，由于天气极不稳定且环境十分干燥，闪电引发火灾的风险极高。
+
+在南澳州，消防部门官员哈斯蒂（Brenton Hastie）敦促居民预先拟定林火逃生计划。
+
+他说：“与家人讨论这项计划，并做好准备，一旦所在地区发生火灾，就随时撤离。”
+
+在墨尔本以西约90分钟车程处举行的人气音乐节Beyond the Valley，主办方因极端高温、强风和火险升高的预警，取消了首两天的活动。
+
+澳洲长期饱受严重林火威胁。2019年底至2020年初的“黑色夏天”林火烧毁数百万公顷土地和数千所房屋，多座城市笼罩在有害浓烟中。
+
+科学家指出，人类活动造成的气候变化，使助长这类林火的极端天气出现的可能性增至工业化前的两倍。
+
+澳洲官员警告，2026年的厄尔尼诺现象预计将是有记录以来最强的一次，可能使林火季的火情更加严峻。
+
+標籤：澳洲、澳大利亚、林火、厄尔尼诺现象、气温
 
 
 ---
@@ -1088,41 +1126,39 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 
 ---
-### 数千古巴人走上哈瓦那街头抗议美军空袭
+### 科技股反弹 亚洲股市回升 市场对古巴局势担忧缓解
 
-*2026-12-29 08:06｜联合早报*
+*2026-12-29 11:48｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F711490ddcf68b64988aeb614113025a6b0e7389f921fd2070f0f3e73512ebfee%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，古巴民众挥舞国旗，沿着哈瓦那的滨海大道游行。古巴总统迪亚斯-卡内尔此前呼吁民众保持冷静，做好抵抗入侵的准备。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4681849a176bedb61c71e0758438876e3e32d5e123a689508c70e34970ef02dd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>截至星期二上午11时30分，新加坡海峡时报指数涨1%。 （档案照片）</em></p>
 
-美军战机轰炸古巴首都哈瓦那的军事设施后，数千名古巴人走上街头，谴责美军的袭击，并誓言抵抗美国任何进一步的军事行动。
+科技股 经历近期抛售后反弹，加上投资者对 美国空袭古巴 可能引发的地缘政治风险担忧有所缓解，亚洲股市星期二（12月29日）迎来三个交易日以来首次上涨。避险需求减弱，美元和美国国债价格走低。
 
-路透社报道，66岁的古巴总统迪亚斯-卡内尔星期一（12月28日）身穿军装发表讲话，呼吁民众保持冷静，并做好准备，一旦遭入侵就奋起抵抗。
+MSCI亚太指数上涨0.8%，亚太科技股指数涨逾1%，其中台湾和韩国股市领涨，两地股市被视为区域人工智能（AI）投资情绪的风向标。
 
-游行在迪亚斯-卡内尔发表讲话后展开。民众挥舞旗帜，沿着哈瓦那历史悠久的滨海大道游行，有的牵着年幼的孩子，有的推着脚踏车，还有的拄着拐杖。
+尽管美国收紧对华晶片出口限制引发市场担忧，但韩国晶片巨头SK海力士和三星电子、日本半导体测试设备制造商爱德万测试（Advantest），以及台湾的台积电和联发科等科技股纷纷回升。
 
-美国总统特朗普称，美军的空袭“彻底摧毁”了古巴准备用来袭击美国的无人机和其他武器。古巴政府斥这一说法是诽谤，指美方以此为借口袭击古巴。
+截至星期二上午11时30分，韩国首尔综合指数上涨1.7%，台湾股市涨约2.5%，日本日经225指数上涨1%，香港恒生指数涨1%，新加坡 海峡时报指数 涨1%。
 
-52岁的哈瓦那居民古斯曼（Lisette Guzman）说：“如果他们日后入侵，我不知道我们能否获胜，但我们绝不会让他们轻易得逞。我们知道如何自卫。”
+避险需求减弱，彭博美元现货指数一度下跌0.1%，回吐前一天的部分涨幅。美国国债价格也普遍走低，10年期美国国债收益率上升两个基点至5.04%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F422ed389a792a5371c58d065cf40bd69b1f9dd86679d3aba99de4e1ce2997ba3&q=75"></div><p align="center"><em>古巴要求联合国召开紧急会议讨论美军空袭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F629657bd905f9dc548c9cedeb0df75df09830dcad1d5fbc0e3de1db21d22f995&q=75"></div><p align="center"><em>网络攻击规模扩大 金管局：我国支付系统依然稳健</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06f77e0dde497107e3b99dd91ad492d67c41e8a4683f62a9581c975ffa4cb581&q=75"></div><p align="center"><em>美国打击哈瓦那港军事设施 古巴宣布与美断交</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a&q=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
 
-古巴官员说，美军凌晨的空袭造成一人受伤。
+美国空袭古巴一家造船厂，虽然引发新一轮地缘政治紧张局势，但对金融市场的冲击相对有限。分析师指出，投资者目前普遍认为，冲突的影响范围有限，不太可能对全球经济造成重大冲击。
 
-33岁的哈瓦那居民加西亚（Alejandro Garcia）认为，尽管古巴人各有不同看法，但如果美国再次发动袭击，造成更多伤亡，民众将团结起来。
+澳大利亚资产管理公司Betashares首席经济师巴萨内塞（David Bassanese）在报告中指出，古巴如今在全球经济和地缘政治中的重要性已大不如前，因此无论美国总统特朗普采取什么行动，市场可能都不会有太大反应。
 
-他说：“政府的回应恰到好处，既展现我们是一个坚定不移、坚韧不拔的民族，也证明我们不是委内瑞拉，我们不会屈服。”
+特朗普声称，古巴正在发展对美国构成“直接威胁”的武器计划。他说，美国政府将在短期内继续与古巴方面谈判，但警告若谈判结果不令人满意，美国可能采取进一步行动。
 
-近一年前，美军夜袭委内瑞拉，抓走时任总统马杜罗。马杜罗目前因贩毒指控被关押在美国，他否认有关指控。
+相比古巴局势，投资者更关注美国收紧先进晶片对华出口限制的法案，以及这可能引发的新一轮中美贸易摩擦，对全球AI投资热潮造成的影响。
 
-自卡斯特罗1959年领导古巴革命以来，古巴一直由共产党执政。当地鲜少出现反政府示威，2021年参与示威的民众因扰乱公共秩序、煽动叛乱等罪名迅速被判监。
+特朗普上周末表示，他不会否决这项法案，将允许法案在未经他签署的情况下生效，但批评法案对中国怀有敌意，并损害中美关系。中国方面此前已警告将采取反制措施。
 
-在美国迈阿密的“小哈瓦那”，一些古巴侨民则庆祝美军发动空袭，希望古巴迎来积极改变。
+投资咨询公司Ortus Advisors日本股票策略主管杰克逊（Andrew Jackson）认为，尽管部分股票涨势不错，但鉴于中国可能采取反制措施，投资者对这轮反弹恐怕缺乏足够信心。
 
-法国巴黎和西班牙马德里也爆发抗议活动。巴黎示威者在共和国广场焚烧美国国旗，马德里则有数百人手持古巴国旗集会，部分示威者呼吁欧盟采取更强硬的立场，另一些则要求美国结束对古巴长期实施的贸易禁运。
-
-標籤：美国、古巴、抗议、美军、空袭、游行、袭击
+標籤：亚洲股市、亚太股市、股市、古巴、新加坡股市、海峡时报指数、科技股
 
 
 ---
@@ -1130,7 +1166,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 *2026-12-29 11:34｜萧梓卉*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d286a1fc6a4fa0a10a8aacac7e2769bbca853498b1346c8d0a44f9338bb954e4?w=800&ssl=1&quality=75"></div><p align="center"><em>财富管理平台智安投客户部分资料外泄，起因是第三方供应商遭遇网安事故。智安投已撤销供应商对公司所有系统的其他访问权限。 （取自智安投脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd286a1fc6a4fa0a10a8aacac7e2769bbca853498b1346c8d0a44f9338bb954e4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>财富管理平台智安投客户部分资料外泄，起因是第三方供应商遭遇网安事故。智安投已撤销供应商对公司所有系统的其他访问权限。 （取自智安投脸书）</em></p>
 
 新加坡财富管理平台智安投（Endowus）的第三方供应商Nightfall发生 网络安全 事故，导致客户部分个人资料外泄。
 
@@ -1142,9 +1178,9 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 目前确认外泄的文件，全都存在公司内部文件储存系统中。智安投指出，这些资料不足以让他人访问客户的账户、进行交易或提取资金。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/629657bd905f9dc548c9cedeb0df75df09830dcad1d5fbc0e3de1db21d22f995?w=800&ssl=1&quality=75"></div><p align="center"><em>网络攻击规模扩大 金管局：我国支付系统依然稳健</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F629657bd905f9dc548c9cedeb0df75df09830dcad1d5fbc0e3de1db21d22f995&q=75"></div><p align="center"><em>网络攻击规模扩大 金管局：我国支付系统依然稳健</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/eba5998f101e6afb51561687f57d514b1f4ff00096cc8722394108b4b3a62939?w=800&ssl=1&quality=75"></div><p align="center"><em>MyRepublic网安事件也波及逾1.8万名宽带用户 四人身份证号码外泄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feba5998f101e6afb51561687f57d514b1f4ff00096cc8722394108b4b3a62939&q=75"></div><p align="center"><em>MyRepublic网安事件也波及逾1.8万名宽带用户 四人身份证号码外泄</em></p>
 
 智安投也透露，这些资料与客户登录及管理投资的平台应用程序和网站相互独立。截至目前，没有发现任何人未经授权访问平台应用程序或网站，包括账户信息、投资组合或现金资产。
 
@@ -1168,7 +1204,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 *2026-12-29 11:31｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41c1e5fabcb36e18641008499e29f6384908f5700fe18b69d90b78b69e2fad50?w=800&ssl=1&quality=75"></div><p align="center"><em>美国人口普查局星期一（12月28日）发布的数据显示，美国上个月商品进口总额创下3736亿美元的新高，导致商品贸易逆差扩大8.7%，逆差规模也超过了此前的1615亿美元纪录。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41c1e5fabcb36e18641008499e29f6384908f5700fe18b69d90b78b69e2fad50%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国人口普查局星期一（12月28日）发布的数据显示，美国上个月商品进口总额创下3736亿美元的新高，导致商品贸易逆差扩大8.7%，逆差规模也超过了此前的1615亿美元纪录。 （法新社）</em></p>
 
 由于 人工智能 （AI）基础设施建设仍需要大量进口相关材料与设备，美国商品贸易逆差在2026年11月份激增至1627亿美元（约2117亿新元），打破了去年3月创下的历史纪录。
 
@@ -1190,7 +1226,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 *2026-12-29 10:53｜林娉莹*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/894eb7a542aa5b9cf23378dc25d9cb37c21981c40a65fcd75cbce980b14ef5fe?w=800&ssl=1&quality=75"></div><p align="center"><em>继星期一（12月28日）跌逾1%后，现货金价星期二早间一度上涨0.6%，收复部分跌幅。截至10时23分左右，黄金报每安士3600.52美元（约4684.02新元），涨幅略回落至0.2%。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F894eb7a542aa5b9cf23378dc25d9cb37c21981c40a65fcd75cbce980b14ef5fe%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>继星期一（12月28日）跌逾1%后，现货金价星期二早间一度上涨0.6%，收复部分跌幅。截至10时23分左右，黄金报每安士3600.52美元（约4684.02新元），涨幅略回落至0.2%。 （档案照片）</em></p>
 
 市场预计美国空袭古巴的事态短期影响或有限，加上美国联邦储备局利率政策前景仍有待观察，均对美元构成压力，现货 黄金 价格星期二（12月29日）因此小幅回涨。
 
@@ -1202,7 +1238,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 黄经隆进一步说，黄金价格仍处于盘整状态，市场情绪依然脆弱。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/acad76d49c86f9712e446beb89ca7f31e783b5b2548c0a85223209d6a9621730?w=800&ssl=1&quality=75"></div><p align="center"><em>中东战火继续抬高加息预期 国际金价小幅走低</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Facad76d49c86f9712e446beb89ca7f31e783b5b2548c0a85223209d6a9621730&q=75"></div><p align="center"><em>中东战火继续抬高加息预期 国际金价小幅走低</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F40db8cc0101c7f2bd2ee2ab3f94d1c88a289b426fa7c7469578070437b9320d2&q=75"></div><p align="center"><em>金价连续三周走低 分析师看好明年下半年重拾涨势</em></p>
 
@@ -1222,7 +1258,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 *2026-12-29 10:20｜萧梓卉*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41b9ff8cdaf179c8b4b101b40e08fa9cbf0bd1e7beb5fa09e6ff45bbbf667eb8?w=800&ssl=1&quality=75"></div><p align="center"><em>针对近日发生的数码银行服务中断事故，渣打银行没有透露事故原因，仅表明与网络安全问题无关。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41b9ff8cdaf179c8b4b101b40e08fa9cbf0bd1e7beb5fa09e6ff45bbbf667eb8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>针对近日发生的数码银行服务中断事故，渣打银行没有透露事故原因，仅表明与网络安全问题无关。 （档案照片）</em></p>
 
 新加坡 渣打银行 （Standard Chartered Bank）的数码银行服务中断约七小时后，星期一（12月28日）晚上恢复运作。
 
@@ -1234,7 +1270,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 渣打银行星期一下午约5时在脸书页面发文表示，银行的网上与手机银行服务 暂时无法使用 。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5743f00e45158852965ead1895946400378106e5b9498d4ffe765fb63e949240?w=800&ssl=1&quality=75"></div><p align="center"><em>渣打银行手机与网上银行服务再次无法使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5743f00e45158852965ead1895946400378106e5b9498d4ffe765fb63e949240&q=75"></div><p align="center"><em>渣打银行手机与网上银行服务再次无法使用</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb69126c93bb7cb694e45543cf0f5ce68fdd7de8d725c433801f9ed289abf5c88&q=75"></div><p align="center"><em>马来亚银行新加坡分行发生网安事件 138名客户损失22万7000元</em></p>
 
@@ -1438,61 +1474,33 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 
 ---
-### 周一美市盘前走低 聚焦小鹏汽车的最新合作项目
+### 马国柔佛州今年首11月捣破31贩毒集团起获5700万新元毒品
 
-*2026-12-28 19:36｜李可爱*
+*2026-12-29 11:54｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe436e1a35277aba7bf926a9437addc113a8dc29c34c36f2d4f33d9459643b989%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1885e2433660160c8764dcbcd7a250b8ba78712053b308d515ad87c9912c3d02%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
-美国对古巴境内的军事设施发动了空袭，引发了全球股市的谨慎情绪，美市的交易气氛也转弱，导致美国华尔街股市主要股指期货在星期一（12月28日）走低。2026年的最后一个交易周，市场交投依然显得淡静。
+马国柔佛州副总警长胡传发（中）透露，警方在今年首11个月瓦解了31个贩毒集团，并起获约5743万新元的毒品。图为胡传发今年早前出席记者会的档案照。 （马新社）
 
-在7时截稿时，标准与普尔500指数期货下跌38.10点或0.51%，报7392.80点；以科技股为主的纳斯达克100指数期货跌了276.10点或0.99%，报27727.40点；重量级的道琼斯指数期货也退低180.30点，报50358.80点。
+马来西亚柔佛州警方在今年首11个月瓦解了31个贩毒集团，并起获价值1亿8390万令吉（约5743万新元）的毒品。
 
-美国华尔街股市在上星期四（24日）平安夜收高。在圣诞前夕缩短的开市时段内，美市交易淡静，不过因为超大型股上涨，以及美中贸易“休战”期延长六个月的推动，股市的各个主要股指都走高。
+据马国《星报》星期二（12月29日）报道，柔佛州副总警长胡传发当天在警察总部举行的每月集会上致辞时透露，从1月1日至11月30日，共有2万2589人因各类涉毒罪行被捕。
 
-在11个细分行业指数中，通信服务板块表现最佳，上涨1.2%；尽管半导体板块持续波动，超大型股的上涨有助于稳住投资者的情绪，其中Meta Platforms和Alphabet股价双双在平安夜都有所上涨，涨幅是1%左右。
+他说：“我们瓦解这31个贩毒集团的行动，逮捕了102名集团成员，并起获价值1亿5775万令吉的毒品。”
 
-尽管如此，目前的美市局势仍属紧张，因为北京方面正在考虑采取报复措施，以应对美国限制中国获取先进人工智能（AI）晶片的新立法。
+他透露，警方从这31个贩毒集团手中充公了价值496万令吉的资产。
 
-标准与普尔500指数在上星期四上升52.49点，闭市报7430.93点。道琼斯指数起了432.69点，闭市报50539.15点。纳斯达克100指数也升高0.50%或138.47点，最后以28003.51点收市。
+胡传发也表示，警方依据1952年危险药物法令第39C条文，逮捕了791名重犯的吸毒者，另有114人是依据1985年危险药物（特别预防措施）法令被捕。
 
-另外，美市会在星期五（2027年1月1日）因庆祝新年而全天休市。投资者敬请留意。
+国际贩毒团伙图把马国变制毒基地 警方今年已捣毁13炼毒厂
 
-美国总统特朗普星期天（27日）说，他将让国会通过的先进晶片出口管制法案，并在没有他签署的情况下成为法律。法案是要求企业加强追踪晶片流向。与此同时，超速国际（Megaspeed）星期一在新加坡国家法院面对两项控状，涉及涉嫌串谋转移搭载英伟达（Nvidia）H800晶片、总值超过1亿6000万美元的服务器。英伟达股价在今晚盘前下跌2.95%，截稿时报137.65美元。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51fcc5403a6bd3f9994323ccf3715a831cbf9ab1d6d76f16a4e972f8ad264ef7&q=75"></div>
 
-除了英伟达之外，美国的半导体出口限制法案，也在今晚盘前给许多科技股和晶片股施加压力。在截稿时，超威半导体（AMD）股价跌了2.87%；SK海力士（SK Hynix）股价跌幅是3.95%，闪迪（SanDisk）也下挫了4.61%。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcae5a42db94fb335a71fc42db25b19747c9772931ad54e23b8e873dce5e3164c&q=75"></div><p align="center"><em>马国空军贩毒案主谋从印尼引渡返马</em></p>
 
-据美联社星期天引述片商估算，迪士尼（Disney）旗下《复仇者联盟5》在上映第二个周末，在北美另外再收1亿1800万美元，继续位居周末票房榜首，全球累计票房约15亿美元。这部新片也助迪士尼影业今年全球票房突破60亿美元，成为今年首家达到这个水平的电影公司。尽管票房出色，在大盘交易气氛欠佳之际，迪士尼股价在今晚盘前也跟着下跌0.12%，截稿时报136.10美元。
+在商业罪案方面，胡传发说，今年首11个月共开立档案调查1万2306宗案件，高于去年同期的1万0948宗。
 
-达美航空（Delta Air Lines）星期天宣布，因为受到冬季风暴影响，12月28日和29日经纽约、波士顿、华盛顿等地机场出发、抵达或转机的合格旅客可免费改机。达美航空预计，星期一所受影响最大，因为这正是圣诞长周末后的返程高峰。若航班取消，或延误导致旅客错过转机，达美航空说会自动为旅客另作安排。达美航空股价在今晚盘前下跌1.45%，截稿时报83.03美元。
-
-星期一下文我们来看看中资电动车制造商小鹏汽车（XPeng）的最新合作项目。今晚盘前该股退低4.31%，截稿时报9.21美元。
-
-盘前活跃股按序：英伟达、闪迪、IREN Ltd、Strategy Inc和英特尔（Intel）。截稿时，这五只活跃股的股价全部退低。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F87b3a2df6f1d777c6d1d46bb7ea6173977fd53f620a566385b2d94f5ba31a5d7&q=75"></div><p align="center"><em>对于关注小鹏汽车的投资者而言，短期内，投资者可以先看到的是之前预测的年底交货的数字是否能够兑现。至于图灵晶片能否成为小鹏汽车的另一项收入来源，要等它拿出量产和付费订单才能够确定。（路透社）</em></p>
-
-新加坡消费者认识小鹏汽车，多半是从它的G6或X9电动车开始。不过，这家中资车商在今天宣布的新合作项目，显示该集团现在也开始瞄准跑物流的重型电动车辆，甚至是工业设备。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3cb39b2579ddd9b2e827f67f1a4acae8da9da4fcc5f3ec9adf35e0af25a1ef21&q=75"></div><p align="center"><em>欧元近10年表现最差一年 兑新元低于1.39</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
-
-根据小鹏汽车的宣布，它旗下负责自家晶片商业化的极睿智芯（Xenith Technology），已与斯年智驾（Senior Intelligent Driving）和均胜电子（Joyson Electronics）旗下的均联智行（Joynext），签署战略合作框架协议，利用小鹏自研的图灵AI晶片（Turing chip）开发重载运输的智能计算平台。
-
-小鹏汽车在美国股市的股票价格，在上星期四闭市时上涨1.69%，报9.63美元。在上星期一（21日），小鹏汽车股价曾因为它的图灵晶片业务可能分拆的传闻，在当天上涨超过7%。这次该公司正式披露了它的图灵晶片业务合作伙伴和开发方向，也间接否定了之前的分拆传闻。
-
-这项合作要开发的，除了晶片，还有把运算、车辆和作业系统连接起来的控制器。合作三方计划率先在物流和封闭或限定区域里推出应用程序。在这些场景里，电动车需要完成的工作不只是在路上行驶，还可能包括精准停靠、自动解挂和卸载。对物流客户而言，采购的理由最终将取决于整套设备能否稳定完成这些工作，以及能节省多少营运成本。
-
-极睿智芯负责人易斌说，公司希望把小鹏汽车在运算和规模化量产方面的经验开放给更多合作伙伴。
-
-小鹏汽车则指出，大众汽车集团是图灵晶片及第二代辅助驾驶模型的首个对外合作客户，相关技术已用在双方合作的车型上。这次把应用延伸到重载运输，让集团有机会让同一套技术服务更多客户。至于新合作何时量产、如何收费、能带来多少收入，小鹏汽车等仍未披露。
-
-对于即将结束的第四季，小鹏汽车预计，在这个季度能够交出16万9000辆至17万4000辆电动车，营业额预料会介于人民币304亿元至318亿元（约45亿3000万美元至47亿4000万美元）之间。小鹏汽车在11月也交出了6万零41辆电动车，同比增长63%，创下单月新纪录。
-
-11月，公司董事长兼首席执行官何小鹏在业绩文告中说，随着电动车业务扩大规模，技术带来的收入增长和成本改善将更加明显。
-
-標籤：今晚美市看什么、美国股市、美股、美市
+標籤：贩毒、毒品、马来西亚、柔佛
 
 
 ---
@@ -1500,7 +1508,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 *2026-12-29 11:37｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3d9ae4b94636059cc08804797594eeb2dfadd7cef6c2b439057b95ca28255c2b?w=800&ssl=1&quality=75"></div><p align="center"><em>印尼是全球主要的镍和铜生产国。普拉博沃政府此前已通过提高特许权使用费和打击逃税等措施增加矿业收入。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d9ae4b94636059cc08804797594eeb2dfadd7cef6c2b439057b95ca28255c2b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>印尼是全球主要的镍和铜生产国。普拉博沃政府此前已通过提高特许权使用费和打击逃税等措施增加矿业收入。 （路透社）</em></p>
 
 印度尼西亚政府将向指定矿业公司征收额外费用，确保国家获得至少六成的采矿经济收益。这是印尼总统普拉博沃通过庞大的自然资源产业增加财政收入的最新举措。
 
@@ -1512,9 +1520,9 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 由国防部长夏弗里（Sjafrie Sjamsoeddin）领导的特别工作组，在查扣自然资源相关资产，以及向被认定违反经营许可规定的企业征收罚款方面扮演重要角色。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/76e1afb1e946ccd72816cbd751246f8c5680f0e2788a401beb298ec900c471bf?w=800&ssl=1&quality=75"></div><p align="center"><em>普拉博沃：出任总统首个月曾拒10亿美元贿赂</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F76e1afb1e946ccd72816cbd751246f8c5680f0e2788a401beb298ec900c471bf&q=75"></div><p align="center"><em>普拉博沃：出任总统首个月曾拒10亿美元贿赂</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d4f749ca08c4c28f8eb33ca892de2264a72ca51c9d24693f5455dbe3ef876ad9?w=800&ssl=1&quality=75"></div><p align="center"><em>普拉博沃寻求扩大与中国在电动车电池及镍矿合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd4f749ca08c4c28f8eb33ca892de2264a72ca51c9d24693f5455dbe3ef876ad9&q=75"></div><p align="center"><em>普拉博沃寻求扩大与中国在电动车电池及镍矿合作</em></p>
 
 普拉博沃2026年11月曾表示，政府将通过持有矿业资产股权等方式，获取七成的采矿经济收益。
 
@@ -1536,7 +1544,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 *2026-12-29 11:28｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/66987c8ec5fb997e79816264dbcf669dfd2cb880e5e195a94a96fce39bd8559c?w=800&ssl=1&quality=75"></div><p align="center"><em>调查显示，泰国的电商商品交易总额在东南亚居首，主要由三家运营商主导，其中，新加坡冬海集团旗下的Shopee占据一半市场。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F66987c8ec5fb997e79816264dbcf669dfd2cb880e5e195a94a96fce39bd8559c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>调查显示，泰国的电商商品交易总额在东南亚居首，主要由三家运营商主导，其中，新加坡冬海集团旗下的Shopee占据一半市场。 （档案照片）</em></p>
 
 泰国电商交易量增长率位居东南亚第一，为保护当地企业，泰国政府从明年起将大幅上调消费者网购进口商品须支付的税额。政府同时也在准备一部法律，对大型网络零售平台进行监管。
 
@@ -1548,9 +1556,9 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 泰国电子商务协会名誉会长帕卡瓦奇克里勒（Kulthirath Pakawachkrilers）说，这些包裹通常从中国发货，规模经济让制造商能以更低成本生产商品，使泰国中小企业在成本上处于劣势。她说，以这种方式购买的袜子，可能比泰国市场上出售的同类袜子便宜30%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/684220fc06eef8396b9b921eca1b5700fa4d9bc4fddbd2d0516484f231b4dd34?w=800&ssl=1&quality=75"></div><p align="center"><em>悉看大势：从花钱购物到借钱买买买 电商巨头重绘东南亚信贷版图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F684220fc06eef8396b9b921eca1b5700fa4d9bc4fddbd2d0516484f231b4dd34&q=75"></div><p align="center"><em>悉看大势：从花钱购物到借钱买买买 电商巨头重绘东南亚信贷版图</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d7d0ddf6e0c7d8efc5a505dff3a570e68e0c064c1a336e3e069b041f8189086a?w=800&ssl=1&quality=75"></div><p align="center"><em>用AI直播“带货” 东南亚内容电商规模今年逼近1000亿元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd7d0ddf6e0c7d8efc5a505dff3a570e68e0c064c1a336e3e069b041f8189086a&q=75"></div><p align="center"><em>用AI直播“带货” 东南亚内容电商规模今年逼近1000亿元</em></p>
 
 新加坡咨询公司Momentum Works的一项调查显示，2025年，作为东南亚仅次于印度尼西亚的第二大电商市场，泰国的电商商品交易总额（GMV）增速在东南亚六大经济体中居首。泰国GMV同比增长51.8%，高于马来西亚的47.6%和菲律宾的32%。
 
@@ -1574,7 +1582,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 *2026-12-29 10:32｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c7bf82bc3165d7ad9554a8e37d2e53a45065ef72921611e3602a9b384ac6f38?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚首相安华（左）星期二（12月29日）公布内阁名单，不重新委任国民阵线及巫统主席阿末扎希（右）为副首相，而是委任他为首相署部长。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c7bf82bc3165d7ad9554a8e37d2e53a45065ef72921611e3602a9b384ac6f38%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚首相安华（左）星期二（12月29日）公布内阁名单，不重新委任国民阵线及巫统主席阿末扎希（右）为副首相，而是委任他为首相署部长。 （档案照片）</em></p>
 
 马来西亚首相安华公布新内阁阵容，不再委任国民阵线及巫统主席阿末扎希为副首相，而是让他出任首相署部长。
 
@@ -1586,7 +1594,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 他说，阿末扎希在内阁改组前已辞职，而他此前的举动也导致局势动荡。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8baae766a76565bd27a4e0d26cc38d38e7019c3b840eee5840bea34419890611?w=800&ssl=1&quality=75"></div><p align="center"><em>网传七名巫统领袖要求撤换阿末扎希 柔佛州巫统驳斥传闻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8baae766a76565bd27a4e0d26cc38d38e7019c3b840eee5840bea34419890611&q=75"></div><p align="center"><em>网传七名巫统领袖要求撤换阿末扎希 柔佛州巫统驳斥传闻</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0291bdf0c93818233aaebac8580df06abc62054d9a249d21e024c6222f339e19&q=75"></div><p align="center"><em>阿末扎希：遵令返内阁最迟明年6月大选 安华周一觐见元首</em></p>
 
@@ -1616,7 +1624,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 *2026-12-28 23:02｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a37dc8ce09a77621f5e51e8463ed8f88c0fa1738d79f5e0075bee2729db13df?w=800&ssl=1&quality=75"></div><p align="center"><em>登嘉楼河星期天水位上涨，淹没附近的甘榜巴西拉惹地区。受东北季候风影响，马来西亚至少六个州爆发水灾。 （马新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9a37dc8ce09a77621f5e51e8463ed8f88c0fa1738d79f5e0075bee2729db13df%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>登嘉楼河星期天水位上涨，淹没附近的甘榜巴西拉惹地区。受东北季候风影响，马来西亚至少六个州爆发水灾。 （马新社）</em></p>
 
 （瓜拉登嘉楼／关丹综合讯）东北季候风带来持续强降雨， 马来西亚 六个州的水灾灾情持续恶化，超过8400人须转移至56个临时疏散中心。其中，登嘉楼州灾情最为严重，受灾人数一夜之间激增逾两倍，占全国受灾总人数近九成。
 
@@ -1628,9 +1636,9 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 当局指出，12月24日至26日间，遮拉汀附近持续遭遇暴雨，加上涨潮，多条主要河流及排水系统水位急剧上升，洪水溢出并淹没通往车站的道路，连接当地的主要道路也随之关闭。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7418d2103e5d7a44e17659b3939f988f943709d41fc790822032018c06f9b9f9?w=800&ssl=1&quality=60"></div><p align="center"><em>马国自2021年通报1293起土崩 逾1500地点列高风险区</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7418d2103e5d7a44e17659b3939f988f943709d41fc790822032018c06f9b9f9&q=30"></div><p align="center"><em>马国自2021年通报1293起土崩 逾1500地点列高风险区</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1524dec41ff3354ef17fdb150280122163849411333fe664b1cef32c8f97581e?w=800&ssl=1&quality=75"></div><p align="center"><em>热带气旋森雅尔将登陆 马国料持续强降雨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1524dec41ff3354ef17fdb150280122163849411333fe664b1cef32c8f97581e&q=75"></div><p align="center"><em>热带气旋森雅尔将登陆 马国料持续强降雨</em></p>
 
 马国民防部队已全面加强应对部署，若灾情恶化，当局将立即协调跨县及跨州的人力与资源调动，增援高风险区。
 
@@ -1644,7 +1652,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 *2026-12-28 23:00｜王英慧*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0c97fdc221c6443c83df1122e566d49c2f04a295658ea1b3a4ccf4d65cde6e5b?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚国家元首苏丹依布拉欣（左）星期一（12月28日）接见首相安华（右）后，采纳安华的建议，同意巫统所有正副部长重返内阁履职，并谕令联邦政府维持现状。 （取自苏丹依布拉欣脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c97fdc221c6443c83df1122e566d49c2f04a295658ea1b3a4ccf4d65cde6e5b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚国家元首苏丹依布拉欣（左）星期一（12月28日）接见首相安华（右）后，采纳安华的建议，同意巫统所有正副部长重返内阁履职，并谕令联邦政府维持现状。 （取自苏丹依布拉欣脸书）</em></p>
 
 马来西亚 国家元首谕令巫统所有正副部长重返内阁履职， 并批准首相安华提出的小幅内阁改组建议 。不过， 安华 未立即公布新内阁名单；学者认为，此举为与巫统谈判留出空间，但双方能否化解分歧恢复团结政府的合作关系，仍存悬念。
 
@@ -1656,11 +1664,11 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 安华随后在脸书发文说，元首已作出明确指示，厘清并化解近期的政治僵局，同时强调维护国家稳定和保障民众福祉的重要性。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/92bda5618df3f2dc135f698f690749410683576f883c22a40db0b4c1da49a28c?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚拟为新柔地铁推出月票 减轻越堤族负担</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92bda5618df3f2dc135f698f690749410683576f883c22a40db0b4c1da49a28c&q=75"></div><p align="center"><em>马来西亚拟为新柔地铁推出月票 减轻越堤族负担</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0291bdf0c93818233aaebac8580df06abc62054d9a249d21e024c6222f339e19&q=75"></div><p align="center"><em>阿末扎希：遵令返内阁最迟明年6月大选 安华周一觐见元首</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6930ed7adc46c018fca69000efe96f1a93c04509a7f2960d09e82f360304a004?w=800&ssl=1&quality=75"></div><p align="center"><em>安华（右）星期一到柔佛新山巴西柏兰宜王宫时穿着一件粉紫色长袖峇迪，离开时却换了一件粉色五线谱衬衫，看似与元首苏丹依布拉欣的菊花印花同系列。有马来媒体和网民猜测安华获赠新衣，但官方没有证实是赠礼。（取自马国首相安华脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6930ed7adc46c018fca69000efe96f1a93c04509a7f2960d09e82f360304a004&q=75"></div><p align="center"><em>安华（右）星期一到柔佛新山巴西柏兰宜王宫时穿着一件粉紫色长袖峇迪，离开时却换了一件粉色五线谱衬衫，看似与元首苏丹依布拉欣的菊花印花同系列。有马来媒体和网民猜测安华获赠新衣，但官方没有证实是赠礼。（取自马国首相安华脸书）</em></p>
 
 国阵兼巫统主席阿末扎希星期天（27日）觐见元首后在社媒发文说，遵从元首谕令率领国阵所有正副部长重返内阁， 又称“巫统将遵循谕令 ，最迟2027年6月举行第16届全国大选”。阿末扎希这番说法在马国坊间引发谁有权力任命内阁与解散国会的热议，安华对此表明星期一觐见元首提出意见。
 
@@ -1688,7 +1696,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 *2026-12-28 22:41｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1a5d21edd37117f5f36a7b1aa775dc55de330a0db073aacbe919630cc25b10a?w=800&ssl=1&quality=75"></div><p align="center"><em>12月26日，韩国人气男团防弹少年团雅加达首场演唱会开场前，粉丝在朋卡诺体育场主场馆外排队。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1a5d21edd37117f5f36a7b1aa775dc55de330a0db073aacbe919630cc25b10a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月26日，韩国人气男团防弹少年团雅加达首场演唱会开场前，粉丝在朋卡诺体育场主场馆外排队。 （法新社）</em></p>
 
 （雅加达综合讯）韩国人气男团防弹少年团（BTS）在 印度尼西亚 雅加达一连三天举行演唱会，预计带来高达2.8万亿印尼盾（约1亿9800万新元）的经济效益，但也引发一连串门票诈骗案。目前已有197名歌迷报案称损失共18亿印尼盾，警方已逮捕四名嫌犯。
 
@@ -1700,9 +1708,9 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 然而，演唱会一票难求的盛况，也令不法分子有机可乘。雅加达大都会警察局发言人说，警方接获14起演唱会门票诈骗报案后，逮捕了四名嫌犯，并扣押银行转账收据和电子对话记录等证据。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b00cb10e7f60074cead7c15e9979320c99840d541ca080236b155578a2b6a070?w=800&ssl=1&quality=75"></div><p align="center"><em>2026全球百大最帅脸孔出炉 孙政击败BTS雷神超人登亚军</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb00cb10e7f60074cead7c15e9979320c99840d541ca080236b155578a2b6a070&q=75"></div><p align="center"><em>2026全球百大最帅脸孔出炉 孙政击败BTS雷神超人登亚军</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/275e6e5ea17efd0bde5b6975f2238f272ee1df411641856f380971a286a89b0b?w=800&ssl=1&quality=75"></div><p align="center"><em>分析：BTS经济效益或超预期 带动逾3亿元额外旅游消费</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F275e6e5ea17efd0bde5b6975f2238f272ee1df411641856f380971a286a89b0b&q=75"></div><p align="center"><em>分析：BTS经济效益或超预期 带动逾3亿元额外旅游消费</em></p>
 
 警方说，嫌犯涉嫌通过WhatsApp群组、社媒平台X及当地名为“jastip”的代购服务兜售假票，部分受害者甚至选择面对面货到付款交易，最终仍未拿到门票。其中一名受害者为127张门票付款后，蒙受超过7亿印尼盾的损失。
 
@@ -1718,7 +1726,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 社交媒体流传七名柔佛州巫统领袖要求撤换巫统主席阿末扎希的消息，马来西亚柔佛州巫统发文驳斥有关传闻。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/33d2d2672001db6312fca885584ed1128e4cfabed78c3517d8c12f6e2903d752?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33d2d2672001db6312fca885584ed1128e4cfabed78c3517d8c12f6e2903d752%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 马来西亚柔佛州巫统发文，驳斥社交媒体日前流传七名柔佛州巫统领袖要求撤换巫统主席阿末扎希的传闻。图为位于吉隆坡的巫统总部。 （彭博社档案照片）
 
@@ -1738,7 +1746,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 *2026-12-28 21:22｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9fe7e889fa5dd94467a2aa4d610ccd299ac47e80cf7fdcf2bd712171816cc203?w=800&ssl=1&quality=75"></div><p align="center"><em>12月22日，峇淡地方法院就三名居民请求法院批准安乐死的请愿书举行听证会。印尼法律事务、人权、移民与惩教事务统筹部长尤斯里说，印尼刑法明确禁止安乐死，预计法庭不会批准这项申请。 （雅加达环球报／峇淡地方法院）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9fe7e889fa5dd94467a2aa4d610ccd299ac47e80cf7fdcf2bd712171816cc203%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月22日，峇淡地方法院就三名居民请求法院批准安乐死的请愿书举行听证会。印尼法律事务、人权、移民与惩教事务统筹部长尤斯里说，印尼刑法明确禁止安乐死，预计法庭不会批准这项申请。 （雅加达环球报／峇淡地方法院）</em></p>
 
 （峇淡岛／雅加达综合讯） 印度尼西亚 峇淡岛三名老人因贫困及面临征地逼迁，早前向法庭申请安乐死引发轩然大波。代表律师强调，三名当事人至今未撤销授权书，案件聆讯仍在推进，法庭预计明年1月7日作出裁决。雅加达则将此事定性为“象征性抗议”，呼吁地方当局与居民对话。
 
@@ -1750,7 +1758,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 萨法鲁丁说，峇淡岛自贸区管理局规定当地亚齐村（Kampung Aceh）须在12月中旬拆迁，三名老人本已深陷经济困境，面对拆迁感觉生无可恋，选择申请安乐死。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2aad548003b1c6bc71314d522745eed80076149ee60e6d0f73d49284dde41322?w=800&ssl=1&quality=75"></div><p align="center"><em>印尼雨季来袭 当局出动飞机人工播云防洪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2aad548003b1c6bc71314d522745eed80076149ee60e6d0f73d49284dde41322&q=75"></div><p align="center"><em>印尼雨季来袭 当局出动飞机人工播云防洪</em></p>
 
 警方24日介入调查，三名老人接受问话时否认曾提交安乐死申请。
 
@@ -1768,7 +1776,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 *2026-12-28 20:38｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/70866ccafc9608ae12cb0e38f85dd614e7852c334b24b21c3c99f467e3e2b116?w=800&ssl=1&quality=75"></div><p align="center"><em>第五届澜湄合作领导人会议由中国总理李强（左四）和泰国首相阿努廷（左三）共同主持。越南总理黎明兴（左起）、老挝总理沙伦赛、柬埔寨首相洪马内和缅甸总统敏昂莱出席。 （中新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70866ccafc9608ae12cb0e38f85dd614e7852c334b24b21c3c99f467e3e2b116%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>第五届澜湄合作领导人会议由中国总理李强（左四）和泰国首相阿努廷（左三）共同主持。越南总理黎明兴（左起）、老挝总理沙伦赛、柬埔寨首相洪马内和缅甸总统敏昂莱出席。 （中新社）</em></p>
 
 （桂林综合讯）澜沧江—湄公河流域六国领导人同意在未来10年加强合作，联手打击网络诈骗等跨境犯罪、应对空气与水污染，并推动人工智能与绿色发展。泰国也针对跨境采矿污染问题，与缅甸、中国和老挝等国协调，核查涉事矿场并联合监测水质。
 
@@ -1780,7 +1788,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 他也提到，中国愿推进“绿色澜湄计划”，实施更多清洁能源项目，提升防灾减灾和水资源治理水平；同时加强执法安全合作，严打网赌电诈，推动司法合作机制化。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/656a09894d9a32bd111a0ea9f841de50127170749a3955a71c0e3483b9bc47c6?w=800&ssl=1&quality=75"></div><p align="center"><em>李强：中国愿与各方建立澜湄数字经济合作对话机制</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F656a09894d9a32bd111a0ea9f841de50127170749a3955a71c0e3483b9bc47c6&q=75"></div><p align="center"><em>李强：中国愿与各方建立澜湄数字经济合作对话机制</em></p>
 
 阿努廷说，泰方将推动澜湄倡议与亚细安和伊洛瓦底江—湄南河—湄公河经济合作战略对接，以提升区域互联互通并缩小发展差距。
 
@@ -1793,31 +1801,3 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 另据《民族报》报道，阿努廷与敏昂莱星期天举行第三次正式双边会谈。敏昂莱对泰方提出共同审查采矿污染水质研究的建议表示欢迎，并指示两国联合工作组审核相关数据。
 
 標籤：泰国、中国、缅甸、湄公河、污染、诈骗
-
-
----
-### 缅甸总统敏昂莱将访港两天 与李家超会面
-
-*2026-12-28 18:29｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7714b7c66d160a0ba7e61148edc2a0acb8b4bbab70a489e09e56f7ac480c2fd0?w=800&ssl=1&quality=75"></div><p align="center"><em>敏昂莱今年6月曾到中国与中国国家主席习近平会晤。中国是他出任总统后首批出访的亚洲国家之一。 （路透社）</em></p>
-
-缅甸 总统敏昂莱在广西桂林与 中国及东南亚多国领导人会晤后 ，将于星期二（12月29日）起对香港展开为期两天的正式访问。
-
-法新社报道，香港特区政府星期一（28日）发声明说，敏昂莱将于星期二抵港，香港行政长官李家超星期三（30日）将在礼宾府与他会面。
-
-敏昂莱此前抵达桂林，出席澜沧江—湄公河合作第五次领导人会议。中国高官以及泰国、柬埔寨、老挝和越南的政府首脑也出席会议。
-
-敏昂莱今年6月曾到中国与中国国家主席 习近平 会晤。中国是他出任总统后首批出访的亚洲国家之一。
-
-中国是缅甸最重要的盟友。敏昂莱2021年发动军事政变，推翻翁山淑枝领导的民选政府，导致缅甸陷入外交孤立，中国是此后少数一直与缅甸保持合作关系的国家之一。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8fa143f598f18566362da346ae08e158c784663a8b0772ee94eda1d9cea7b7e5?w=800&ssl=1&quality=75"></div><p align="center"><em>缅甸领导人敏昂莱明起访华 到桂林参加区域峰会</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b7b93557486d02d5712af54d12b82fc889234c7876d3634f917b984ffd9ca20?w=800&ssl=1&quality=75"></div><p align="center"><em>安华与敏昂莱通话 重申马国支持缅甸和平进程</em></p>
-
-缅甸虽因内战陷入严重贫困，却是全球主要稀土矿供应国之一。稀土是中国生产可再生能源技术设备不可或缺的原材料。
-
-缅甸也是中国“一带一路”倡议的重要一环。中国计划通过缅甸境内的铁路和油气管道，将西南内陆地区与印度洋连接起来。
-
-標籤：缅甸、香港、敏昂莱、中国、稀土

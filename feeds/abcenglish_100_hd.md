@@ -1,3 +1,33 @@
+### Nathan Tinkler returns to coal industry, takes over mine with $315m debt
+
+*2026-12-29 03:58｜Alex Turner-Cohen*
+
+Former Newcastle mining magnate Nathan Tinkler is back in the coal bushiness following his shock takeover of an insolvent Hunter Valley mine.
+
+標籤：Coal、Mining and Metals Industry
+
+
+---
+### ACT government makes exemption to cat containment laws
+
+*2026-12-29 03:57｜Emmy Groves*
+
+Stray cats from a Richardson street cat colony can now be desexed and returned to the site, after an exemption from ACT cat containment laws.
+
+標籤：Cats、Environmental Management
+
+
+---
+### Union boss calls for Queensland Labor renewal
+
+*2026-12-29 03:49｜Alex Brewster*
+
+Queensland Council of Unions secretary Jacqueline King says Victorian Labor's November wipe-out should be a wake-up call.
+
+標籤：Political Leadership、Unions
+
+
+---
 ### Rising star Gibson just getting started after breakout year
 
 *2026-12-29 03:16*
@@ -88,7 +118,7 @@ NT Police have arrested nine people, including six youths, after a cache of weap
 
 
 ---
-### Live: Victoria and South Australia brace for catastrophic fire danger
+### Live: Firefighters respond to fires in Victoria and SA as conditions worsen
 
 *2026-12-28 23:48*
 
@@ -102,7 +132,7 @@ Soaring temperatures are forecast across Victoria and South Australia today, wit
 
 *2026-12-28 23:00｜Evan Young and Tyrone Dalton*
 
-Hawthorn released a statement this morning confirming their player was involved in "a serious boating accident" and said the club was supporting his family.
+Hawthorn released a statement this morning confirming its player had been involved in "a serious boating accident" and said the club was supporting the family.
 
 標籤：Accidents and Emergency Incidents、AFL
 
@@ -138,11 +168,11 @@ Several yachts finished overnight and early this morning, with the majority of t
 
 
 ---
-### Live: Australia rocked by double-strike as Head and Clayton fall after lunch
+### Live: Smith and Green rebuilding after double strike rocks Australia
 
 *2026-12-28 22:45｜Chris De Silva and Henry Hanson*
 
-New Zealand removes both set batters in the space of two overs with Australia still in a deficit after lunch on day four. Follow live.
+Steve Smith and Cam Green have batted Australia into a second-innings lead after the hosts lost both Travis Head and Jack Clayton in a destructive two-over spell. Follow live.
 
 標籤：Cricket、Sport
 
@@ -215,33 +245,3 @@ More rain is on the way for Far North Queensland as a tropical low tracks inland
 Catholic Education says it removed the teacher from Woodycupaldiya over flooding concerns, as community members warn the move could negatively impact children's education.
 
 標籤：Teachers、Rural and Remote Communities、Indigenous Australians、Educational Institutions
-
-
----
-### Heat beat Strikers in last-ball BBL thriller at Gabba
-
-*2026-12-28 20:38*
-
-The Brisbane Heat record a three-run victory over the Adelaide Strikers, with the match coming down to the final delivery.
-
-標籤：Twenty20、Cricket、Sport
-
-
----
-### Police to question why suspicious death initially reported as dog attack
-
-*2026-12-28 20:36｜Vanessa Jarrett and Chloe Chomicki*
-
-Brisbane homicide detectives are being deployed to Townsville as police probe the suspicious death of a man.
-
-標籤：Police、Crime
-
-
----
-### Rangers act on feral pigs, buffalo transforming Arnhem Land flood plains
-
-*2026-12-28 20:33｜Tilda Colling*
-
-Arnhem Land rangers say feral animals are "wrecking our country" and climate change is making it worse — so they've teamed up with Macquarie University to tackle the problem.
-
-標籤：Environmental Management、Indigenous Australians、Land Management、Pests、Climate Change

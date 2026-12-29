@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T03:21:17+00:00</updated>
+  <updated>2026-12-29T03:46:53+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -171,14 +171,14 @@
     <published>2026-12-28T21:34:45+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o</id>
-    <title>The athlete who made history 11 seconds too late</title>
-    <updated>2026-12-28T11:14:28+00:00</updated>
-    <content type="html"><![CDATA[<p>Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.
+    <id>https://www.bbc.co.uk/news/articles/c62334k5g27yo</id>
+    <title>The Papers: Trump's 'Cuban missile crisis' condemned</title>
+    <updated>2026-12-29T03:46:53+00:00</updated>
+    <content type="html"><![CDATA[<p>Tuesday's papers are dominated by Donald Trump's air strikes on Cuba, and his warnings that more action may come.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o"/>
-    <summary>Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.</summary>
-    <published>2026-12-28T11:14:28+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c62334k5g27yo"/>
+    <summary>Tuesday's papers are dominated by Donald Trump's air strikes on Cuba, and his warnings that more action may come.</summary>
+    <published>2026-12-29T03:46:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm755z9y31plo</id>

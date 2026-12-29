@@ -1,3 +1,13 @@
+### US: Powerful storm kills several people on East Coast
+
+*2026-12-29 03:53*
+
+More than 1,750 flights were canceled and nearly 700,000 homes and businesses were left without power as a powerful storm engulfed the US East Coast.
+
+標籤：News
+
+
+---
 ### Putin 'apologizes' to Finland for Russian missile incursion
 
 *2026-12-28 19:26*
@@ -183,16 +193,6 @@ Coffee companies are swapping out plastic pods for biodegradable ones. But resea
 *2026-12-27 17:38*
 
 Ukrainian President Volodymyr Zelenskyy said Sunday's attack was the first time Ukraine had struck Russia using only domestically-built missile and ballistic technologies.
-
-標籤：News
-
-
----
-### Cameroon: Many killed in Tiakola concert crush
-
-*2026-12-27 17:10*
-
-Over 20 people lost their lives in a crowd crush at a military stadium in the Cameroon's capital of Yaounde, where thousands had gathered to attend a concert by the French-Congolese rap artist Tiakola.
 
 標籤：News
 

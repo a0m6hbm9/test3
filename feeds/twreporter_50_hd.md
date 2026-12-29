@@ -262,7 +262,7 @@
 
 「添發財38號」承辦檢察官賴帝安補充，如果漁工真的覺得有問題，可以用手機替自己留下紀錄，甚至報警，「這個紀錄至少能證明，他不是抱著參與犯罪的意思。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261223192743-1460488ee0799b0982ba0b16ccc0319c-mobile.jpg&q=75"></div><p align="center"><em>「添發財38號」承辦檢察官賴帝安。（攝影／楊子磊）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261223192743-1460488ee0799b0982ba0b16ccc0319c-mobile.jpg&q=75"></div><p align="center"><em>「添發財38號」承辦檢察官賴帝安說，檢察官不是上帝，司法只能透過程序，讓一審、二審、三審去辯證正義是什麼。（攝影／楊子磊）</em></p>
 
 在賴帝安看來，船員的行為符合客觀構成要件，主觀上具備犯意，犯後又否認知情，在船上也沒有以更積極的行為中斷航程。至於船員能不能拒絕，他並不認為漁工是漁船上權力位置弱勢的一方，7名船員人數足以聯合拒絕船長一個人。
 
@@ -284,7 +284,7 @@
 
 高雄地檢署檢察官簡婉如辦過兩種不同的案件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261223193124-70145cd962312c89211764c771d4b928-mobile.jpg&q=75"></div><p align="center"><em>高雄地檢署檢察官簡婉如。（攝影／楊子磊）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261223193124-70145cd962312c89211764c771d4b928-mobile.jpg&q=75"></div><p align="center"><em>高雄地檢署檢察官簡婉如認為，外籍船員既是被犯罪鏈利用的人，也是犯罪者：「我覺得兩個都是，所以我才覺得很痛。」（攝影／楊子磊）</em></p>
 
 「銀龍號」 載著將近900公斤愷他命進入高雄港。毒品以不透明的麻布袋密封，藏在油孔蓋下的暗艙裡。船員曾經搬運那些袋子，但簡婉如在船長和輪機長的手機裡找到運毒群組，裡頭沒有船員，毒品用不透明麻布袋包裝，從外觀上難以判斷裡面裝的是什麼。
 

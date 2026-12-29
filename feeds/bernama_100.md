@@ -1,8 +1,8 @@
 ### 安华：邀阿末扎希重返内阁·出任首相署部长掌特别事务
 
-*2026-12-29 11:07｜BERNAMA*
+*2026-12-29 12:04｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9c60b90a65676cc0f68c208de1c2473069feb2e977d9e&q=75"></div>
 
 （怡保29日马新社讯）首相拿督斯里安华指出，前副首相拿督斯里阿末扎希博士将受邀重返内阁，出任掌管特别事务的首相署部长。
 
@@ -14,6 +14,28 @@
 
 “这是我们所提出的邀请，以遵奉陛下严正的谕示，也就是保留现有部长的职位，仅进行小改组。”
 
+针对提出这项邀请的考量，安华说，尽管联邦政府目前在缺少巫统的情况下仍获支持，但他要维持政局平稳，并缓和紧张局势。
+
+他说，此举也符合元首的英明谕示，即巩固行政地位，以维护国家和谐。
+
+他指出，陛下认同无需委任两名副首相的意见，因此政府目前仅有一名副首相，即拿督斯里法迪拉。
+
+谈及关于阿末扎希内阁职务的各种看法，以及全国大选落在何时的建议，安华说，他今日已就这些事项作出说明。
+
+“我尊重各方的诸多意见，但已有决定，而且这是最终决定。”
+
+安华也驳斥指控，否认为撤换阿末扎希而进行内阁改组，以致引发这场风波，并强调对方早在内阁改组前就已辞职。
+
+他指出，所有仍在考虑的部长，须在今年12月31日的期限前作出最终决定，而新任部长宣誓就职仪式将在明年1月初举行。
+
+安华昨日在新山巴西柏兰宜王宫觐见国家元首近两小时，以向陛下汇报时局发展及涉及国家利益的事务。
+
+国家王宫随后发文告指出，联邦政府维持现状，直至首相在本届国会任期届满前，向陛下提呈解散国会的建议。
+
+文告说，陛下也御准所有正副部长重返内阁履职，并同意首相进行内阁小改组的建议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium&q=75"></div>
+
 標籤：安华：邀阿末扎希重返内阁·出任首相署部长掌特别事务、news malaysia
 
 
@@ -22,7 +44,7 @@
 
 *2026-12-29 10:50｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1095076e939cc3ab7167982d157dbb606b331fc9b3321&q=75"></div>
 
 （怡保29日马新社讯）首相拿督斯里安华今日宣布，随着拿督斯里阿末扎希哈末博士辞去副首相职，拿督斯里法迪拉目前成为昌明政府内阁中唯一的副首相。
 
@@ -44,7 +66,7 @@
 
 *2026-12-28 17:58｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/39ee5495a5cbfc7e4abf36b1be9ec0246b32259659e2a?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F39ee5495a5cbfc7e4abf36b1be9ec0246b32259659e2a&q=75"></div>
 
 （和丰28日马新社讯）首相拿督斯里安华明日将在怡保针对内阁小改组作出重要宣布。
 
@@ -86,7 +108,7 @@
 
 *2026-12-28 15:31｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03&q=50"></div>
 
 （布城28日马新社讯）交通部长陆兆福指出，该部正准备一份内阁文件，建议为每日往返新山与新加坡且使用柔新捷运系统（RTS）通勤的马来西亚人推出月票。
 
@@ -110,7 +132,7 @@
 
 *2026-12-29 11:44｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef342cf6252d2a33183fce5fe56a3c79606010da5cc56?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fef342cf6252d2a33183fce5fe56a3c79606010da5cc56&q=75"></div>
 
 （怡保29日马新社讯）首相拿督斯里安华指出，昌明政府决定继续执政至本届任期届满，将为投资者规划商业策略提供所需的明确性。
 
@@ -136,7 +158,7 @@
 
 *2026-12-29 11:05｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F788c59edd6b565d478e5038a1bde16506b33236219a5e&q=75"></div>
 
 （布城29日马新社讯）新任乡村及区域发展部长拿督斯里赛夫丁纳苏申的工作重点是将乡村发展规划，转化为直接惠及人民的成果，尤其是要改善乡区的生活水平及拓展经济机会。
 
@@ -158,7 +180,7 @@
 
 “还有许多工作等着我们。若真主应允，我们将为了人民，尽力履行这项委托。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium&q=75"></div>
 
 標籤：提升乡区生活水平拓展经济机会·赛夫丁：落实发展规划直接惠民、news malaysia
 
@@ -168,7 +190,7 @@
 
 *2026-12-29 09:49｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d3aba5cacc6f14d9c6ea9a8423b044656a5348d82d738?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd3aba5cacc6f14d9c6ea9a8423b044656a5348d82d738&q=75"></div>
 
 （吉隆坡29日马新社讯）房屋及地方政府部长倪可敏指出，该部已鉴定4个地点，用于实施垂直学校试点计划，以满足高密度住宅区对教育设施的需求，并确保城市发展与充足的社会设施配套同步推进。
 
@@ -202,7 +224,7 @@
 
 和丰获350万额外拨款 · 安华：修复维
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa94d0a1c7d0a1df9ba141a8652a6d476b32320216ffc?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa94d0a1c7d0a1df9ba141a8652a6d476b32320216ffc&q=75"></div>
 
 （和丰28日马新社讯）首相拿督斯里安华宣布发放350万令吉额外拨款予和丰国会选区，以修复及维护当地的人民设施。
 
@@ -228,7 +250,7 @@
 
 *2026-12-28 17:28｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/60211d19cc1622de4f1dd726ff574f956b223b7914ff7?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F60211d19cc1622de4f1dd726ff574f956b223b7914ff7&q=75"></div>
 
 （吉隆坡28日马新社讯）随着中国执法当局上周五在一艘私人游艇上查获230公斤疑似可卡因的毒品，并扣留4名马来西亚公民，大马警方已立案调查，以鉴定涉及此案的贩毒集团。
 
@@ -262,7 +284,7 @@ APMM总监拿督莫哈末罗斯里说，该游艇和所有涉案人士目前均�
 
 *2026-12-28 18:54｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/088882d6ca4e91b19f0a168cc825691d6b321b1ee89c7?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F088882d6ca4e91b19f0a168cc825691d6b321b1ee89c7&q=75"></div>
 
 （古晋28日马新社讯）石隆门州议员拿督亨利吉聂强调，他昨日宣布辞去砂拉越民进党（PDP）署理主席职并非由于未受委州部长而闹情绪，而是在砂拉越2026至2030年新届内阁阵容公布后，为维护党的形象而作出该决定。
 
@@ -306,7 +328,7 @@ APMM总监拿督莫哈末罗斯里说，该游艇和所有涉案人士目前均�
 
 空军基地运毒案：大卫乌丁今起在SOSMA
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d11b43d8da4833308426694e6914e0496b31ef31e8493?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd11b43d8da4833308426694e6914e0496b31ef31e8493&q=75"></div>
 
 （吉隆坡28日马新社讯）涉嫌利用空军资产走私毒品的犯罪集团主嫌大卫乌丁，从今日起在2012年国家安全罪行（特别措施）法令（SOSMA）下被扣留。
 
@@ -332,7 +354,7 @@ APMM总监拿督莫哈末罗斯里说，该游艇和所有涉案人士目前均�
 
 APM加强备灾应对东北季风 · 必要时调
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0bae5182a74b4cc131b0963eecc367de6947ccf341cca?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0bae5182a74b4cc131b0963eecc367de6947ccf341cca&q=75"></div>
 
 （吉隆坡28日马新社讯）随着多个地区尤其是半岛东海岸州属发生水灾，马来西亚民防部队（APM）加强行动准备工作应对东北季候风。
 
@@ -358,7 +380,7 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 *2026-12-28 11:42｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7bedb3f244d3bb987fe19e4b5ee8e4e06b31da72e9dcb?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F7bedb3f244d3bb987fe19e4b5ee8e4e06b31da72e9dcb&q=75"></div>
 
 （布城28日马新社讯）乡村及区域发展部长拿督斯里赛夫丁纳苏申指出，他将致力延续部门的政策与计划，并与2026至2030年乡村及区域发展部策略计划保持一致。
 
@@ -582,7 +604,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 *2026-12-28 15:12｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f4d47abc9af3f880c2a2eb87d4b9746c6b32029a5d410?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4d47abc9af3f880c2a2eb87d4b9746c6b32029a5d410&q=75"></div>
 
 （吉隆坡28日马新社讯）联邦政府将维持现状，直至首相拿督斯里安华向国家元首苏丹依布拉欣陛下提出有关国会在任期届满前解散事宜的劝告。
 
@@ -636,7 +658,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 *2026-12-26 12:13｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0b7253be856a3384ba1dfae586de066e5e736337314ac?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0b7253be856a3384ba1dfae586de066e5e736337314ac&q=75"></div>
 
 （吉隆坡26日马新社讯）国家银行强调，国内银行体系依然稳健，存放在各银行机构中的存款安全无虞。
 
@@ -668,7 +690,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 *2026-12-22 18:00｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360&q=75"></div>
 
 （北根22日马新社讯）彭亨州务大臣拿督斯里旺罗斯迪宣布辞去全国企业家与中小微型企业发展理事会（MPUPK）特别顾问职，即日起生效。
 
@@ -690,13 +712,13 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 *2026-12-21 20:52｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/efcd81347d7b3453b50032adfc70fa0c6b292161edf2d?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bf76074d376405401f693cd57c3a7a456b291f39eb9ad?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbf76074d376405401f693cd57c3a7a456b291f39eb9ad&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/819e2c3053fdc9a802916bcbba1c92036b292063bff75?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F819e2c3053fdc9a802916bcbba1c92036b292063bff75&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d2499d54f1257731e0c8b375c89c906d6b29211532b24?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd2499d54f1257731e0c8b375c89c906d6b29211532b24&q=75"></div>
 
 （吉隆坡21日马新社讯）ASG Advanced私人有限公司获委为特百惠（Tupperware）在马来西亚的唯一授权经销商，并于2027年1月8日起生效。
 
@@ -746,7 +768,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 逾213亿令吉多缴税款已退还 · 允商家
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ad45d2e20a1416518da817e713455bf1671099ccbef20?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20&q=75"></div>
 
 （吉隆坡21日马新社讯）国会上议院今日通过2026年税务征收、管理及执法措施法案，法案重点包括规定自明年1月1日起，境外电子商务平台须向内陆税收局注册，并开具电子发票（e-Invois）。
 
@@ -790,7 +812,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 石油收入占比降至15% · 财政逐步摆脱
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b6929ff9a104545b5db4318e625bf6bd67d111a265e9b?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb6929ff9a104545b5db4318e625bf6bd67d111a265e9b&q=75"></div>
 
 （吉隆坡21日马新社讯）财政部副部长刘镇东指出，联邦政府2026年的石油相关收入总额预计将从去年的580亿令吉，降至540亿令吉。
 
@@ -832,7 +854,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-20 14:00｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2&q=75"></div>
 
 （吉隆坡20日马新社讯）企业发展及合作社部今年推行多项举措，以强化中小微型企业生态系统，包括扩大融资渠道、提升企业家能力，以及开拓国内外市场商机。
 
@@ -886,7 +908,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 推槟城港口私人5G试点计划 · 张念群
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991&q=75"></div>
 
 （北海18日马新社讯）槟城港口通过推行专属频谱的私人5G网络，将网络可用率提升至99.95%，为未来迈向基于人工智能（AI）和自主运行技术的智能港口营运做好准备。
 
@@ -918,7 +940,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-16 18:53｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2000c529cc57fbaa88d7762a474ca0746b226da51743a?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2000c529cc57fbaa88d7762a474ca0746b226da51743a&q=75"></div>
 
 （拿笃16日马新社讯）上周在丹绒巴都海岸落网的7名持械菲律宾籍男子，今日在地庭和推事庭面对各项控罪。
 
@@ -958,7 +980,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-14 19:57｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/34f769992580158f3ad060b9673e83436b1fd9900384f?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F34f769992580158f3ad060b9673e83436b1fd9900384f&q=75"></div>
 
 （雅加达14日马新社讯）印尼警方捣破两个大型毒品贩运集团，涉及的资金交易额高达4兆5200亿印尼盾（约10亿2000万令吉）。
 
@@ -1006,7 +1028,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-14 16:23｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
 
 （吉隆坡14日马新社讯）首相拿督斯里安华悼念享年88岁的加拿大前总理保罗马丁，缅怀这名坚守原则的政治家，以及在自己身陷囹圄期间一直给予支持的挚友。
 
@@ -1026,7 +1048,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-14 16:24｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4f12369e444e0c33b14c923623e28b315ea143b30066c?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
 
 （伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
 
@@ -1042,7 +1064,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-12 12:13｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
@@ -1072,7 +1094,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-11 18:07｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 

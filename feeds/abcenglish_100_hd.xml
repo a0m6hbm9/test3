@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-29T03:16:09+00:00</updated>
+  <updated>2026-12-29T03:58:43+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,51 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/tinkler-buys-debt-of-dartbrook-coal-mine-locals-concerned/106408356</id>
+    <title>Nathan Tinkler returns to coal industry, takes over mine with $315m debt</title>
+    <updated>2026-12-29T03:58:43+00:00</updated>
+    <author>
+      <name>Alex Turner-Cohen</name>
+    </author>
+    <content type="html"><![CDATA[<p>Former Newcastle mining magnate Nathan Tinkler is back in the coal bushiness following his shock takeover of an insolvent Hunter Valley mine.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/tinkler-buys-debt-of-dartbrook-coal-mine-locals-concerned/106408356"/>
+    <summary>Former Newcastle mining magnate Nathan Tinkler is back in the coal bushiness following his shock takeover of an insolvent Hunter Valley mine.</summary>
+    <category term="Coal"/>
+    <category term="Mining and Metals Industry"/>
+    <published>2026-12-29T03:58:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/canberra-street-cat-colony-granted-exemption/107520010</id>
+    <title>ACT government makes exemption to cat containment laws</title>
+    <updated>2026-12-29T03:57:02+00:00</updated>
+    <author>
+      <name>Emmy Groves</name>
+    </author>
+    <content type="html"><![CDATA[<p>Stray cats from a Richardson street cat colony can now be desexed and returned to the site, after an exemption from ACT cat containment laws.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/canberra-street-cat-colony-granted-exemption/107520010"/>
+    <summary>Stray cats from a Richardson street cat colony can now be desexed and returned to the site, after an exemption from ACT cat containment laws.</summary>
+    <category term="Cats"/>
+    <category term="Environmental Management"/>
+    <published>2026-12-29T03:57:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/union-boss-calls-for-labor-opposition-renewal/107542828</id>
+    <title>Union boss calls for Queensland Labor renewal</title>
+    <updated>2026-12-29T03:49:44+00:00</updated>
+    <author>
+      <name>Alex Brewster</name>
+    </author>
+    <content type="html"><![CDATA[<p>Queensland Council of Unions secretary Jacqueline King says Victorian Labor's November wipe-out should be a wake-up call.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/union-boss-calls-for-labor-opposition-renewal/107542828"/>
+    <summary>Queensland Council of Unions secretary Jacqueline King says Victorian Labor's November wipe-out should be a wake-up call.</summary>
+    <category term="Political Leadership"/>
+    <category term="Unions"/>
+    <published>2026-12-29T03:49:44+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/tahlia-gibson-tennis-ranking-rises-australias-womens-number-one/107542950</id>
     <title>Rising star Gibson just getting started after breakout year</title>
@@ -137,7 +182,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346</id>
-    <title>Live: Victoria and South Australia brace for catastrophic fire danger</title>
+    <title>Live: Firefighters respond to fires in Victoria and SA as conditions worsen</title>
     <updated>2026-12-28T23:48:14+00:00</updated>
     <content type="html"><![CDATA[<p>Soaring temperatures are forecast across Victoria and South Australia today, with residents in several districts of both states warned of catastrophic fire conditions.
 </p>]]></content>
@@ -154,10 +199,10 @@
     <author>
       <name>Evan Young and Tyrone Dalton</name>
     </author>
-    <content type="html"><![CDATA[<p>Hawthorn released a statement this morning confirming their player was involved in "a serious boating accident" and said the club was supporting his family.
+    <content type="html"><![CDATA[<p>Hawthorn released a statement this morning confirming its player had been involved in "a serious boating accident" and said the club was supporting the family.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-29/jarman-impey-named-afl-player-missing-murray-river/107542428"/>
-    <summary>Hawthorn released a statement this morning confirming their player was involved in "a serious boating accident" and said the club was supporting his family.</summary>
+    <summary>Hawthorn released a statement this morning confirming its player had been involved in "a serious boating accident" and said the club was supporting the family.</summary>
     <category term="Accidents and Emergency Incidents"/>
     <category term="AFL"/>
     <published>2026-12-28T23:00:20+00:00</published>
@@ -206,15 +251,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/australia-vs-new-zealand-boxing-day-test-live-updates-day-four/107542326</id>
-    <title>Live: Australia rocked by double-strike as Head and Clayton fall after lunch</title>
+    <title>Live: Smith and Green rebuilding after double strike rocks Australia</title>
     <updated>2026-12-28T22:45:29+00:00</updated>
     <author>
       <name>Chris De Silva and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>New Zealand removes both set batters in the space of two overs with Australia still in a deficit after lunch on day four. Follow live.
+    <content type="html"><![CDATA[<p>Steve Smith and Cam Green have batted Australia into a second-innings lead after the hosts lost both Travis Head and Jack Clayton in a destructive two-over spell. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-29/australia-vs-new-zealand-boxing-day-test-live-updates-day-four/107542326"/>
-    <summary>New Zealand removes both set batters in the space of two overs with Australia still in a deficit after lunch on day four. Follow live.</summary>
+    <summary>Steve Smith and Cam Green have batted Australia into a second-innings lead after the hosts lost both Travis Head and Jack Clayton in a destructive two-over spell. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-28T22:45:29+00:00</published>
@@ -333,51 +378,5 @@
     <category term="Indigenous Australians"/>
     <category term="Educational Institutions"/>
     <published>2026-12-28T20:40:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/bbl-brisbane-heat-adelaide-strikers-three-run-win-gabba/107542122</id>
-    <title>Heat beat Strikers in last-ball BBL thriller at Gabba</title>
-    <updated>2026-12-28T20:38:03+00:00</updated>
-    <content type="html"><![CDATA[<p>The Brisbane Heat record a three-run victory over the Adelaide Strikers, with the match coming down to the final delivery.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/bbl-brisbane-heat-adelaide-strikers-three-run-win-gabba/107542122"/>
-    <summary>The Brisbane Heat record a three-run victory over the Adelaide Strikers, with the match coming down to the final delivery.</summary>
-    <category term="Twenty20"/>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-28T20:38:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/man-dies-from-neck-wound-at-townsville-home/107542138</id>
-    <title>Police to question why suspicious death initially reported as dog attack</title>
-    <updated>2026-12-28T20:36:49+00:00</updated>
-    <author>
-      <name>Vanessa Jarrett and Chloe Chomicki</name>
-    </author>
-    <content type="html"><![CDATA[<p>Brisbane homicide detectives are being deployed to Townsville as police probe the suspicious death of a man.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/man-dies-from-neck-wound-at-townsville-home/107542138"/>
-    <summary>Brisbane homicide detectives are being deployed to Townsville as police probe the suspicious death of a man.</summary>
-    <category term="Police"/>
-    <category term="Crime"/>
-    <published>2026-12-28T20:36:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/feral-pigs-buffalo-arnhem-land-climate-change-rangers-research/107513482</id>
-    <title>Rangers act on feral pigs, buffalo transforming Arnhem Land flood plains</title>
-    <updated>2026-12-28T20:33:48+00:00</updated>
-    <author>
-      <name>Tilda Colling</name>
-    </author>
-    <content type="html"><![CDATA[<p>Arnhem Land rangers say feral animals are "wrecking our country" and climate change is making it worse — so they've teamed up with Macquarie University to tackle the problem.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/feral-pigs-buffalo-arnhem-land-climate-change-rangers-research/107513482"/>
-    <summary>Arnhem Land rangers say feral animals are "wrecking our country" and climate change is making it worse — so they've teamed up with Macquarie University to tackle the problem.</summary>
-    <category term="Environmental Management"/>
-    <category term="Indigenous Australians"/>
-    <category term="Land Management"/>
-    <category term="Pests"/>
-    <category term="Climate Change"/>
-    <published>2026-12-28T20:33:48+00:00</published>
   </entry>
 </feed>

@@ -176,33 +176,33 @@
 
 2026年12月29日上午，党中央总书记、国家主席苏林在党中央总部出席党2026年检查、监督和纪律工作全国总结会议。会议以现场和线上相结合的形式举行，并部署2027年工作任务。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_29/img-9810-6831.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9810-6831.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_29/img-9811-1110.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Ctri</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9811-1110.jpeg&q=75"></div><p align="center"><em>Ctri</em></p>
 
 党中央总书记、国家主席苏林出席党2026年检查、监督和纪律工作全国总结会议，并部署2027年工作任务。图片：统一/越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_29/img-9812-7641.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9812-7641.jpeg&q=75"></div>
 
 党中央政治局委员、党中央书记处常务书记陈锦秀在会议上致开幕词。图片：芳花/越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_29/img-9813-9606.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9813-9606.jpeg&q=75"></div>
 
 党中央委员、党中央检查委员会常务副主任陈进兴在会上作报告。图片：芳花/越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_29/img-9814-2987.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9814-2987.jpeg&q=75"></div>
 
 出席会议的代表。图片：芳花/越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_29/img-9815-630.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9815-630.jpeg&q=75"></div>
 
 出席会议的代表。图片：统一/越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_29/img-9816-798.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9816-798.jpeg&q=75"></div>
 
 出席会议的代表。图片：统一/越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_29/img-9817-4649.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9817-4649.jpeg&q=75"></div>
 
 会议现场。图片：芳花/越通社
 
@@ -216,7 +216,7 @@
 
 12月28日下午，数十万哈瓦那市民聚集在反帝广场，抗议美国当天凌晨袭击一处基础设施，并表达对革命的忠诚和誓死捍卫祖国的决心。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_29/img-9803-3457.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴主席米格尔·迪亚斯-卡内尔在哈瓦那发表讲话。图片：新华社/越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9803-3457.jpeg&q=75"></div><p align="center"><em>古巴主席米格尔·迪亚斯-卡内尔在哈瓦那发表讲话。图片：新华社/越通社</em></p>
 
 据越通社驻哈瓦那记者报道，古巴主席米格尔·迪亚斯-卡内尔（Miguel Díaz-Canel）在活动上表示：“任何侵略行径都无法分裂我们，每一次侵略只会让我们更加团结。”他谴责美国袭击人口稠密地区的一处设施，造成1人受伤，并重申，正如教皇方济各所说，哈瓦那是一座和平之都。2014年，该市曾主办宣布拉丁美洲和加勒比地区为和平区的活动。
 
@@ -238,7 +238,7 @@
 
 当地时间12月28日上午（美国东海岸时间），联合国秘书长安东尼奥·古特雷斯在纽约联合国总部发表声明，对美国针对古巴发动的袭击表示反对，同时呼吁各方保持最大限度克制，并立即采取措施缓和紧张局势。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_29/1000045419-6474.png?w=800&ssl=1&quality=75"></div><p align="center"><em>联合国秘书长安东尼奥·古特雷斯在美国纽约联合国总部举行的新闻发布会上发言。图片：共同社/越通社。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_29%2F1000045419-6474.png&q=75"></div><p align="center"><em>联合国秘书长安东尼奥·古特雷斯在美国纽约联合国总部举行的新闻发布会上发言。图片：共同社/越通社。</em></p>
 
 据越通社驻纽约记者报道，联合国秘书长安东尼奥·古特雷斯在接受媒体采访时强调，美国对古巴发动军事袭击的行为违反国际法。他呼吁华盛顿和哈瓦那通过外交途径解决所有分歧，同时避免冲突进一步升级。
 
@@ -268,7 +268,7 @@
 
 据越通社报道，12月28日下午，党内政部门2026年工作总结暨2027年任务部署会议在河内举行，会议以视频形势召开，在34个省委、市委总部设分会场。党中央书记处常务书记陈锦秀主持会议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/potal-thuong-truc-ban-bi-thu-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-noi-chinh-dang-9250639-8122.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>会议现场。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fpotal-thuong-truc-ban-bi-thu-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-noi-chinh-dang-9250639-8122.jpg&q=75"></div><p align="center"><em>会议现场。图自越通社</em></p>
 
 据汇报，2026年是贯彻落实党"十四大"《决议》的第一年，党内政部门在战略参谋方面取得了诸多突出成效，包括总结党十届三中全会《决议》实施20年情况，在此基础上向中央建言颁布关于在新阶段进一步加强党对反腐败、反浪费、反消极工作领导的第04号《决议》；协调参与建言制定国会三项专项《决议》，涉及处理土地违法行为、国有经济与民营经济、科学技术应用、创新及数字化转型，以及试点未经有罪判决追缴和处置涉及犯罪财产。
 
@@ -290,7 +290,7 @@
 
 *2026-12-29 07:42*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/img-9886-6062.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>岘港市文化艺术活动吸引众多游客。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fimg-9886-6062.jpeg&q=75"></div><p align="center"><em>岘港市文化艺术活动吸引众多游客。图自越通社</em></p>
 
 据越通社报道，2026年，越南旅游业以显著增长业绩和历史性体制机制突破圆满收官，迎来强力突破的重大机遇，在新一轮发展周期中实现可持续发展并提升竞争力。
 
@@ -304,7 +304,7 @@
 
 这是越南第7次、也是连续第5年荣膺“世界领先遗产目的地”称号，充分展现出越南旅游业深厚的历史文化底蕴与独特魅力。这些国际荣誉具有重要意义，有助于巩固传播优势，提升国家品牌信誉，为吸引高质量客源注入强劲动力。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tBqixE9UMMpHw3Yk1JOFIZ7F6gA201a0By-Gaea1aZV1KsUh97KTFpmNVuBaD2nGpjk7IgS1Dk7-e88Hlr3f4h5xJh0DmcSQHf6QDtNjAUyA_NYdH-kKKhn3ICWa1QN3KfA3CiiCkKBCIBLsAydEMIW0h7YF_-jDEcWDzKuSzEva0hQKiMPRS-oMAj1yHpAg5JEx0_MJNAhgtUR7HHNSK_ufXBPUc5G3T5R-GZy427qp/vnanet_du-khach-tham-quan-khong-gian-trung-bay-va-trai-nghiem-van-hoa-truyen-thong-cac-dan-toc-mien-trung-tay-nguyen-sang-2212-tinh-lam-dong-anh-ttxvn.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tBqixE9UMMpHw3Yk1JOFIZ7F6gA201a0By-Gaea1aZV1KsUh97KTFpmNVuBaD2nGpjk7IgS1Dk7-e88Hlr3f4h5xJh0DmcSQHf6QDtNjAUyA_NYdH-kKKhn3ICWa1QN3KfA3CiiCkKBCIBLsAydEMIW0h7YF_-jDEcWDzKuSzEva0hQKiMPRS-oMAj1yHpAg5JEx0_MJNAhgtUR7HHNSK_ufXBPUc5G3T5R-GZy427qp%2Fvnanet_du-khach-tham-quan-khong-gian-trung-bay-va-trai-nghiem-van-hoa-truyen-thong-cac-dan-toc-mien-trung-tay-nguyen-sang-2212-tinh-lam-dong-anh-ttxvn.jpg.avif&q=75"></div>
 
 游客参观中部和西原少数民族文化产品展位。图自越通社
 
@@ -350,13 +350,31 @@
 
 
 ---
+### 12月29日上午：越南国内金价持稳 美元全线上涨
+
+*2026-12-29 10:58*
+
+12月29日上午，越南国内金价继续持平，国际金价则因美元走强及美国利率前景变化而面临下行压力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9821-3711.jpeg&q=75"></div><p align="center"><em>12月29日上午：越南国内金价持稳 美元全线上涨</em></p>
+
+12月29日上午开盘，SJC金片价格维持上一交易日水平，每两买入价为1亿3040万元，卖出价为1亿3440万元。
+
+河内和西贡DOJI系统的金价同样与12月28日持平，每两交易价为1亿3040万元至1亿3440万元。宝新孟海每两买入价和卖出价分别为1亿3010万元和1亿3410万元；升龙金龙每两交易价为1亿3010万元至1亿3410万元。
+
+与国内金价持平的走势相反，国际金价在12月28日交易中下跌逾1%，受到美元走强及市场担忧美国联邦储备委员会（Fed）可能于2027年继续加息的影响。
+
+標籤：黄金价格、SJC金片、越南金价、国际金价、黄金交易、每两金价、DOJI、升龙金龙、美元走强、美国利率
+
+
+---
 ### 美国民主党推动通过阻止针对古巴军事行动的决议
 
 *2026-12-29 10:31｜霞庄*
 
 当地时间12月28日，美国众议院民主党领袖哈基姆·杰弗里斯（Hakeem Jeffries）表示，新一届国会于2027年1月3日开始履职后，该党议员将推动通过一项决议，要求结束针对古巴的军事行动。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/bajokv/2026_12_29/img-9808-8834.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9808-8834.png&q=75"></div>
 
 这一声明是在美国当天对古巴发动军事袭击后作出的。据美国媒体报道，民主党还计划举行听证会，并设法阻止向未经国会授权的军事行动拨款。
 
@@ -378,7 +396,7 @@
 
 胡志明市环市三路项目中，全长17公里的主线（胡志明市—隆城—油曳高速公路互通至新万立交路段）于12月28日上午正式通车。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_29/img-9819-731.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日上午，车辆行驶在胡志明市环市三路主线上。图片：黄朝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9819-731.jpeg&q=75"></div><p align="center"><em>12月28日上午，车辆行驶在胡志明市环市三路主线上。图片：黄朝</em></p>
 
 *胡志明市交通工程投建项目管委会主任阮英明：
 
@@ -404,7 +422,7 @@
 
 一起来回顾2026年12月28日越南经济要闻。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_29/img-9804-6066.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>政府常务副总理范嘉足向越南国家化工集团颁发政府总理奖状。图片：黄孝/越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9804-6066.jpeg&q=75"></div><p align="center"><em>政府常务副总理范嘉足向越南国家化工集团颁发政府总理奖状。图片：黄孝/越通社</em></p>
 
 一、政府常务副总理范嘉足向越南国家化工集团部署2027年5项重点任务 ：12月28日，政府常务副总理范嘉足向越南国家化工集团（Vinachem）部署2027年5项重点任务，包括完成更名、提升管理水平、推动科技创新及数字化、绿色转型，投资老挝钾盐矿项目和扩大出口。2026年，该集团合并营业收入预计达69万零120亿元，同比增长12%。
 
@@ -412,7 +430,7 @@
 
 三、HOSE正式接收HNX的299只股票，市值达8110万亿元 ：自2026年12月28日起，越南上市股票市场正式统一交易平台，HNX的299只股票转至胡志明市证券交易所（HOSE）交易，市场总市值达8110万亿元。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_29/img-9805-3323.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Kte</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9805-3323.jpeg&q=75"></div><p align="center"><em>Kte</em></p>
 
 胡志明市龙山石油工业区内的龙山石化有限责任公司（LSP）多条生产线实现自动化。图片：清武/越通社
 
@@ -426,7 +444,7 @@
 
 八、明确责任，彻底处理森林违规案件 ：12月28日，广义省人委会要求查明责任，彻底处理积压的46宗林业违规案件，其中45宗发生于2025年。同时，鉴于全省2026年发生91宗林业违规案件和17宗森林火灾，当地将加强巡查和森林防火灭火工作。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_29/img-9806-2898.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9806-2898.jpeg&q=75"></div>
 
 越南航空VN1160航班安全降落奠边机场。图片：忠坚/越通社
 
@@ -444,7 +462,7 @@
 
 盘点2026年12月28日全球值得关注的经济资讯。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/potal-trung-quoc-phan-doi-my-han-che-deepseek-trong-cac-co-quan-lien-bang-9101693-1577.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>智能手机上安装的深度求索（DeepSeek）应用程序。图：新华社 / 越通社播发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fpotal-trung-quoc-phan-doi-my-han-che-deepseek-trong-cac-co-quan-lien-bang-9101693-1577.jpg&q=75"></div><p align="center"><em>智能手机上安装的深度求索（DeepSeek）应用程序。图：新华社 / 越通社播发</em></p>
 
 1. 人工智能（AI）助推亚洲新一轮网络攻击浪潮
 
@@ -460,7 +478,7 @@
 
 美国总统唐纳德·特朗普宣布，将不会签署颁布旨在收紧对中国AI芯片出口管制的法案，而是依据法定程序让该文本在10天后自动生效。这一推翻其此前承诺的决定，源于美方担忧过于严苛的限制措施将进一步恶化双边关系，并客观上倒逼中国加速实现科技自立自强。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/potal-tong-thong-my-thay-doi-lap-truong-ve-viec-ky-du-luat-kiem-soat-xuat-khau-chip-9249366-8395.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fpotal-tong-thong-my-thay-doi-lap-truong-ve-viec-ky-du-luat-kiem-soat-xuat-khau-chip-9249366-8395.jpg&q=75"></div>
 
 美国总统特朗普在华盛顿白宫发表讲话。图：新华社 / 越通社播发
 
@@ -472,7 +490,7 @@
 
 针对金融机构、零售商及支付系统的密集网络攻击，促使社会对实体现金的需求明显回升。英国、加拿大和新西兰政府均已向民众发出建议，呼吁储备至少可维持3天基本生活的现金与必需品，以防范数字系统突然中断带来的风险；而在澳大利亚，市面上流通的现金总量及来自企业的现金订单量均增长了10%以上。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/potal-nhat-ban-va-my-phoi-hop-ho-tro-dong-yen-sau-15-nam-8929286-9891.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fpotal-nhat-ban-va-my-phoi-hop-ho-tro-dong-yen-sau-15-nam-8929286-9891.jpg&q=75"></div>
 
 面值1万日元的日本纸币。图：新华社 / 越通社播发
 
@@ -484,19 +502,19 @@
 ---
 ### 胡志明市华人佛教执委举行新一届任期就职仪式
 
-*2026-12-29 09:28｜仁建*
+*2026-12-29 09:28｜更新：2026-12-29 10:57｜仁建*
 
 12月28日下午，胡志明市华人佛教执委举行2026至2031年任期就职仪式。市越南佛教理事会、市越南祖国阵线委员会、安东坊领导代表，以及各单位代表、各寺院和精舍的诸山长老、僧尼法师等出席。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_29/a1079592-09a1-46e5-ae35-be9186ef30b7-7057.jpeg?w=800&ssl=1&quality=65"></div><p align="center"><em>市越南佛教证明释日喜和尚向市华人佛教执委成员办法证书。曾原健/摄</em></p>
-
 开幕仪式上，释传强上座致欢迎词，并介绍胡志明市华人佛教的发展历程。目前，全市华人寺院、精舍共有54座，僧尼约90位。华人佛教于1973年5月20日正式成立，先后由超尘长老、福光长老、德本长老、宗实长老等领导。2010年，释慧功和尚接任，2012年起实行5年一届任期规制，并先后担任3届华人佛教正代表。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_29%2Fa1079592-09a1-46e5-ae35-be9186ef30b7-7057.jpeg&q=70"></div><p align="center"><em>市越南佛教证明释日喜和尚向市华人佛教执委成员办法证书。曾原健/摄</em></p>
 
 大会同时总结上一届的工作活动成果。华人佛教与义安会馆曾联合举办多次“万人缘祈安普度大法会”；2026年4月21日至24日，承办世界华僧佛教会第十二届第三次会议，促进各国华人法师交流与弘法经验分享。此外，该单位积极推动僧众及居士佛学教育，鼓励学习佛法、建立正信。各寺院及精舍也积极参与慈善福利工作，通过扶助贫困家庭、赈济风灾水灾灾民、兴建爱心房屋等善举，发扬佛教慈悲济世精神。
 
 在2026至2031年任期，新一届代表委员会共有24名成员。释慧功和尚荣任僧长，释传强上座荣任正代表，副代表有释惟镇和尚、释了明上座及释明通上座；越文文书由释忠义法师担任，中文文书由陈健安居士担任，总务由释心德、释振宝法师负责，另有多位僧尼担任各职责。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_29/2dad2571-babc-457c-b978-bb5e5b95c176-9081.png?w=800&ssl=1&quality=70"></div><p align="center"><em>2DAD2571-BABC-457C-B978-BB5E5B95C176.png-nguoi-hoa</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_29%2F2dad2571-babc-457c-b978-bb5e5b95c176-9081.png&q=70"></div><p align="center"><em>2DAD2571-BABC-457C-B978-BB5E5B95C176.png-nguoi-hoa</em></p>
 
 市越南佛教理事会证明释日喜和尚向市华人佛教执委成员颁发证书。曾原健/摄
 
@@ -504,11 +522,11 @@
 
 释传强上座表示，承蒙佛教会的信任与推举，出任新一届正代表，深感荣幸与责任重大。未来将竭尽所能，团结华人僧尼及信众，推动华人佛教持续发展，并配合佛教教会宪章及《宗教信仰法》的相关规定，开创佛教事业新局面。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_29/img-6859-2774.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_29%2Fimg-6859-2774.jpeg&q=75"></div>
 
 市华人佛教正代表释传强上座（右）向释慧功和尚赠送礼物祝贺荣获二等劳动勋章。曾原健/摄
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_29/img-6860-5486.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>IMG_6860.jpeg- nguoi-hoa</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_29%2Fimg-6860-5486.jpeg&q=75"></div><p align="center"><em>IMG_6860.jpeg- nguoi-hoa</em></p>
 
 市华人佛教向释传强（左二）赠送礼物祝贺荣任正代表。曾原健/摄
 
@@ -516,11 +534,11 @@
 
 仪式上，多个单位向新一届执委赠送鲜花祝贺。华人佛教也分别向释慧功和尚及释传强上座赠送纪念品，祝贺前者荣获二等劳动勋章，后者荣任正代表。此外，华人佛教向市越南祖国阵线委员会捐助6000万元，支持兴建一间大团结屋。市越南祖国阵线委员会也向华人佛教颁发奖状，以表彰其积极参与社会公益及慈善工作的贡献。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_29/img-6861-964.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_29%2Fimg-6861-964.jpeg&q=75"></div>
 
 市华人佛教赞助捐建一间“大团结”屋6000万元。曾原健/摄
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_29/img-6862-9061.jpeg?w=800&ssl=1&quality=70"></div><p align="center"><em>IMG_6862.jpeg-nguoi-hoa</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_29%2Fimg-6862-9061.jpeg&q=75"></div><p align="center"><em>IMG_6862.jpeg-nguoi-hoa</em></p>
 
 市越南祖国阵线委员会向市华人佛教颁发奖状。曾原健/摄
 
@@ -534,7 +552,7 @@
 
 气象机构预报，南部地区天气将逐渐转为闷热干燥，民众在日常生活和生产经营过程中需严防火灾、爆炸及电气短路风险。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/nhiet-do-tphcm-sang-29-12-la-23-do-c-khi-do-nhiet-ke-gia-dinh-9730.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>12月29日上午，家用温度计测得胡志明市气温为23摄氏度。图：国英</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fnhiet-do-tphcm-sang-29-12-la-23-do-c-khi-do-nhiet-ke-gia-dinh-9730.jpeg&q=75"></div><p align="center"><em>12月29日上午，家用温度计测得胡志明市气温为23摄氏度。图：国英</em></p>
 
 据南部气象水文台消息稱，12月29日至31日期间，陆地冷高压维持稳定后趋于减弱。受北部冷空气减弱影响，南面海域的东北季候风逐渐减缓，仅维持中等强度。
 
@@ -560,7 +578,7 @@
 
 *2026-12-29 08:46*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_29/img-9807-4316.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴哈瓦那一处军事设施遇袭现场。图片：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9807-4316.jpeg&q=75"></div><p align="center"><em>古巴哈瓦那一处军事设施遇袭现场。图片：新华社</em></p>
 
 据新华社报道，美国12月28日军事打击古巴后，联合国安理会定于12月29日就古巴局势举行紧急会议。
 
@@ -574,26 +592,6 @@
 
 
 ---
-### 美股走低 国际油价与金价同步下跌
-
-*2026-12-29 08:22｜更新：2026-12-29 08:22｜方南*
-
-在12月29日的交易时段内，全球金融市场呈现分化走势，投资者正密切评估美国针对古巴发动军事打击带来的影响，以及华盛顿与德黑兰之间开展对话的前景。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/gia-dau-29-12-2130-6398.png?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月29日交易时段国际油价走势。图：OIL PRICE</em></p>
-
-据能源资讯网站《油价网》（Oil Price）报道，国际油价在短线快速冲高后再度回落。其中，布伦特原油期货报每桶90.15美元，下跌0.72%；美国西德克萨斯轻质原油（WTI）期货小幅反弹0.28%，升至每桶80.13美元，此前该品种一度下跌1.3%。
-
-今年以来，美国在海外开展的多起军事行动屡次引发全球能源市场剧烈震荡。不过，市场分析人士认为，此次针对古巴的军事打击对原油市场的实质影响相对有限，原因在于这个加勒比岛国并非主要石油供应国。
-
-股市方面，美国三大主要股指全线收跌。道琼斯工业平均指数(Dow Jones)下跌0.1%，标普(S&P )500指数下跌0.2%，纳斯达克综合指数(Nasdaq )下跌0.4%。亚洲市场方面，日本日经225指数、中国香港恒生指数以及韩国综合股价指数（Kospi）均悉数走低。与之相反，欧洲股市表现坚挺，欧洲斯托克600指数（STOXX 600）上涨0.4%；而明晟全球指数（MSCI）则微跌0.21%。
-
-贵金属市场方面，在12月29日的交易时段中，国际现货黄金价格盘中一度下跌1.1%，回落至每盎司3601.24美元水平。
-
-標籤：美国、股市、日本日经、中国香港恒生指数、韩国综合股价指数（Kospi）、道琼斯工业平均指数(Dow Jones)、标普(S&P )500指数、纳斯达克综合指数(Nasdaq )、贵金属市场、布伦特原油
-
-
----
 ### 西贡河沿岸多条道路因潮汛积水
 
 *2026-12-28 14:04｜更新：2026-12-28 17:28｜维陈*
@@ -602,25 +600,25 @@
 
 12月28日上午，南部地区各河流、河涌的潮汐水位仍然居高不下，其中西贡河水位尤其高涨。富安、芽皮及土龙木等水文监测站的水位均超过三级警戒线。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075314-1341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年底的高潮水位导致西贡河沿岸多个地区发生淹水。图：维陈</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075314-1341.jpg&q=75"></div><p align="center"><em>2026年底的高潮水位导致西贡河沿岸多个地区发生淹水。图：维陈</em></p>
 
 据预测，从12月28日下午至傍晚，西贡河水位仍将维持在三级警戒线。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075315-8528.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075315-8528.jpg&q=75"></div>
 
 据土龙木市场商贩表示，这是今年以来淹水情况最严重的一次。图：维陈
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075316-5750.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075316-5750.jpg&q=75"></div>
 
 土龙木坊吴权街积水20至30厘米。图：维陈
 
 在土龙木坊沿涌的道路区域，潮水从排水口倒灌，导致阮泰学街、八月革命街、李常杰街、陈子平街、吴权街等多条道路部分路段积水20至40厘米。一些地势低洼的道路积水深度甚至达到50厘米，严重影响沿涌居民的出行及日常生活。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075317-3252.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075317-3252.jpg&q=75"></div>
 
 高潮水位导致沿河及河涌旁多个低洼地区发生淹水。图：
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075318-250.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075318-250.jpg&q=75"></div>
 
 高潮水位导致土龙木坊八月革命街淹水。图：维陈
 
@@ -760,43 +758,23 @@
 
 
 ---
-### 胡志明市文学艺术界祝贺统一粤潮剧团成立50周年
+### 美股走低 国际油价与金价同步下跌
 
-*2026-12-27 16:13｜更新：2026-12-27 17:25｜仁建*
+*2026-12-29 08:22｜更新：2026-12-29 08:22｜方南*
 
-值胡志明市统一粤潮剧团成立50周年之际，胡志明市各少数民族文学艺术协会于12月27日举行专题联欢活动，向剧团致以祝贺。市各少数民族文学艺术协会原主席刘金华、主席张四妹，以及该协会旗下各分会正、副会长代表和两个剧团全体成员出席。
+在12月29日的交易时段内，全球金融市场呈现分化走势，投资者正密切评估美国针对古巴发动军事打击带来的影响，以及华盛顿与德黑兰之间开展对话的前景。
 
-活动当天，各分会代表先后向两个剧团送上诚挚祝福，部分分会还赠送礼物，以表达祝贺之意，并勉励剧团继续发扬优良传统，积极开展演出活动，为群众带来更多精彩节目。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fgia-dau-29-12-2130-6398.png&q=75"></div><p align="center"><em>2026年12月29日交易时段国际油价走势。图：OIL PRICE</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_27%2Fimg-6613-7187.jpeg&q=75"></div><p align="center"><em>市各少数民族文学艺术协会领导、代表和统一粤潮剧团负责人一起切生日蛋糕。曾原健/摄</em></p>
+据能源资讯网站《油价网》（Oil Price）报道，国际油价在短线快速冲高后再度回落。其中，布伦特原油期货报每桶90.15美元，下跌0.72%；美国西德克萨斯轻质原油（WTI）期货小幅反弹0.28%，升至每桶80.13美元，此前该品种一度下跌1.3%。
 
-会上，市各少数民族文学艺术协会主席张四妹表示，统一粤潮剧团走过50年历程，经历了不少起伏与挑战，至今仍坚持传承和推广传统戏曲艺术，精神值得肯定。随着科技发展和网络娱乐日益普及，传统戏曲面对观众逐渐减少、年轻一代兴趣不足等问题，如何吸引观众、提升演出质量，已成为两个剧团共同面对的问题。
+今年以来，美国在海外开展的多起军事行动屡次引发全球能源市场剧烈震荡。不过，市场分析人士认为，此次针对古巴的军事打击对原油市场的实质影响相对有限，原因在于这个加勒比岛国并非主要石油供应国。
 
-她指出，值得欣慰的是，两个剧团的负责人和全体艺人、团员始终团结一心，坚守岗位，认真对待每一场演出，积极为群众服务，其敬业精神令人敬佩，也获得市级多个单位的表扬与肯定。她希望两个剧团在继续做好演出的同时，更加重视年轻人才的培养，积极发掘和栽培新秀，为传统民族艺术注入新活力，确保优秀文化得以薪火相传。
+股市方面，美国三大主要股指全线收跌。道琼斯工业平均指数(Dow Jones)下跌0.1%，标普(S&P )500指数下跌0.2%，纳斯达克综合指数(Nasdaq )下跌0.4%。亚洲市场方面，日本日经225指数、中国香港恒生指数以及韩国综合股价指数（Kospi）均悉数走低。与之相反，欧洲股市表现坚挺，欧洲斯托克600指数（STOXX 600）上涨0.4%；而明晟全球指数（MSCI）则微跌0.21%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_27%2Fimg-6616-8408.jpeg&q=75"></div>
+贵金属市场方面，在12月29日的交易时段中，国际现货黄金价格盘中一度下跌1.1%，回落至每盎司3601.24美元水平。
 
-张四妹主席向统一粤剧团全体成员赠送红包祝贺。曾原健/摄
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_27%2Fimg-6617-2704.jpeg&q=75"></div><p align="center"><em>IMG_6617.jpeg-người-hoa</em></p>
-
-张四妹主席向统一潮剧团赠送红包祝贺。曾原健/摄
-
-张四妹还表示，两个剧团多年来一直获得穗城会馆、义安会馆等单位的热心赞助与支持。为此，两个剧团分别于12月15日和16日晚举行聚会庆祝成立周年，并借此机会向长期以来给予支持的各会馆、社团、顾问及热心人士、观众表达谢意。
-
-统一粤潮剧团联团长陈映诗致辞时，衷心感谢市各级领导，尤其是市各少数民族文学艺术协会长期以来的关怀、指导与支持，使剧团各项工作及演出得以顺利开展。她表示，剧团将继续团结全体团员，秉持传承传统艺术的初心，不断提升演出水平，以更认真、更出色的表现回馈社会各界的关爱，继续为群众带来精彩的文艺节目。
-
-活动期间，张四妹还以个人名义向两个剧团全体团员赠送红包，表达祝贺与鼓励。现场并安排抽奖活动，多位与会者也登台献唱，欢声笑语不断，洋溢着热烈欢快的气氛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_27%2Fimg-6614-5631.jpeg&q=75"></div>
-
-统一粤剧团与各位领导、各分会正副会长合照留念。曾原健/摄
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_27%2Fimg-6615-5339.jpeg&q=75"></div><p align="center"><em>IMG_6615.jpeg-quang-kien</em></p>
-
-统一潮剧团与各位领导、各分会正副会长合照留念。曾原健/摄
-
-標籤：市各少数民族文学艺术协会、张四妹、统一粤潮剧团、统一粤剧团、统一潮剧团、穗城会馆、义安会馆、仁建、成立50周年、培养新秀
+標籤：美国、股市、日本日经、中国香港恒生指数、韩国综合股价指数（Kospi）、道琼斯工业平均指数(Dow Jones)、标普(S&P )500指数、纳斯达克综合指数(Nasdaq )、贵金属市场、布伦特原油
 
 
 ---
@@ -804,7 +782,7 @@
 
 *2026-12-29 06:45*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_28/potal-10-su-kien-noi-bat-cua-viet-nam-7771.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>无人机在农业生产区域监测中的应用有助于提高管理效率和数据利用效率，更好地服务于生产活动。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_28%2Fpotal-10-su-kien-noi-bat-cua-viet-nam-7771.jpg&q=75"></div><p align="center"><em>无人机在农业生产区域监测中的应用有助于提高管理效率和数据利用效率，更好地服务于生产活动。图自越通社</em></p>
 
 据越通社报道，2026年，尽管面临全球供应链波动、投入成本增加、绿色标准日益严格和技术障碍多样等挑战，越南农业仍保持生产稳定，促进出口增长。值得关注的是，数据数字化进程得到大力推进，逐步革新管理与生产方式，为农业开辟发展空间。
 
@@ -838,7 +816,7 @@
 
 据越通社报道，2026年，越南开展了多项重要外交活动，为提升越南在国际舞台上的地位和威望作出了贡献。对于海外越南人社群而言，国家取得的外交成就不仅激发了民族自豪感，也进一步增强了他们的信心，拓展了融入国际社会的机遇，并更好地发挥连接越南与所在国的桥梁作用。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075302-525.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月26日，韩国越南人总会主席陶俊雄在旅居蔚山越南人协会执行委员会成立仪式上发表讲话。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075302-525.jpg&q=75"></div><p align="center"><em>2026年12月26日，韩国越南人总会主席陶俊雄在旅居蔚山越南人协会执行委员会成立仪式上发表讲话。图：越通社</em></p>
 
 接受越通社驻首尔记者采访时，韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄表示，2026年，越南充满活力、保持稳定、展现自信的国家形象日益鲜明，成为全球价值链中负责任、值得信赖的合作伙伴，并在地区和国际事务中拥有越来越大的发言权。他对过去一年越南发生的三大变化印象尤为深刻，包括高科技合作和绿色经济实现突破、坚定推进体制改革，以及海外越南人群体的地位日益提升。
 
@@ -866,13 +844,13 @@
 
 12月28日，古巴外交部长布鲁诺·罗德里格斯·帕里利亚（Bruno Rodríguez Parrilla）宣布，古巴决定与美国断交。此前，古巴首都哈瓦那雷格拉区卡萨布兰卡地区一处隶属于古巴军事企业体系的设施遭到袭击。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_28/1000045417-8820.png?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴外交部长布鲁诺·罗德里格斯·帕里利亚。（图片：越雄／越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2F1000045417-8820.png&q=75"></div><p align="center"><em>古巴外交部长布鲁诺·罗德里格斯·帕里利亚。（图片：越雄／越通社）</em></p>
 
 据越通社驻哈瓦那记者报道，罗德里格斯在接受媒体采访时表示，古巴将规定美国外交人员离境的期限，同时根据双方达成的移民协议，暂停遣返古巴移民的航班。
 
 同样在12月28日，多个国家纷纷发声，反对针对古巴的军事行动，同时呼吁有关各方保持克制，避免局势进一步紧张，并在尊重国际法和国家主权的基础上，通过对话解决分歧。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_28/1000045415-9512.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2F1000045415-9512.png&q=75"></div>
 
 2026年12月28日，古巴哈瓦那港附近一栋受损建筑。图片：新华社/越通社。
 
@@ -904,13 +882,13 @@
 
 据越通社报道，瞄准“东盟数据中心”定位，越南正加速吸引国际资本，逐步融入全球数字基础设施价值链。
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/anh-starmason-2026-5476.jpg"></div><p align="center"><em>新加坡永续发展与环境部长兼主管贸易关系部长傅海燕（Grace Fu）、胡志明市人委会主席黎国峰与越南科学技术部副部长范德龙参观STARMASON超大规模数据中心综合体模型。图： Vietnam+</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fanh-starmason-2026-5476.jpg&q=75"></div><p align="center"><em>新加坡永续发展与环境部长兼主管贸易关系部长傅海燕（Grace Fu）、胡志明市人委会主席黎国峰与越南科学技术部副部长范德龙参观STARMASON超大规模数据中心综合体模型。图： Vietnam+</em></p>
 
 随着人工智能（AI）、云计算和数字经济的爆发式增长，数据中心正成为关键的战略基础设施。锚定“到2030年建成东盟数据中心”的目标，越南迎来新一轮投资机遇，但也亟待补齐算力、能源保障、国际互联互通以及数据保护机制等短板。
 
 人工智能的发展不仅靠算法和模型，更离不开强大的算力、存储、传输及运维设施。从模型训练、大数据处理到应用落地，AI系统都离不开高性能服务器、存储设备、传输网络和稳定电力的支撑；云计算、电商与数字金融的扩张也进一步推高了需求。可以说，数据中心已成为企业开拓新业务、提升生产力的核心底座。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/1-sonr0321-2866jpg-125.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F1-sonr0321-2866jpg-125.jpg&q=75"></div>
 
 越南一座数据中心内部。图： Vietnam+
 
@@ -918,7 +896,7 @@
 
 届时，亚太地区数据中心容量有望翻至2.7倍，从目前的15135兆瓦（MW）增至在建及规划中的26455兆瓦。在众多市场中，越南潜力突出但供给明显偏紧——平均每140万人仅分摊到1兆瓦在运容量，供需缺口居区域前列。数字服务需求与现有基础设施之间的巨大落差，恰恰为新项目留出了广阔空间。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/2-starmason-7904.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F2-starmason-7904.jpg&q=75"></div>
 
 越南力争2030年建成东盟数据中心，到2045年在数据治理、连接、开发和保护领域跻身区域前列。图： Vietnam+
 
@@ -932,7 +910,7 @@
 
 本土企业已率先在各环节展开布局。2026年12月8日，越南军队电信集团（Viettel）在河内和胡志明市双城启用两座AI专用数据中心，新增容量60兆瓦，旗下数据中心增至17座，总电力容量攀升至141.5兆瓦。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/3-starmason-1693.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F3-starmason-1693.jpg&q=75"></div>
 
 STARMASON股份公司在胡志明市高科技园区举行最大容量达90兆瓦的超大规模数据中心综合体动工仪式。图： Vietnam+
 
@@ -942,7 +920,7 @@ CMC集团正在胡志明市高科技园区推进超大规模项目；VNG旗下�
 
 无论是交易处理、数据存储，还是提供数字服务和部署AI应用，都离不开这一坚实底座。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/4-starmason-7749.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F4-starmason-7749.jpg&q=75"></div>
 
 胡志明市人委会主席黎国峰强调，本市将科技、创新和数字经济确立为核心动力，把数据视为关键生产资料，而超大规模数据中心正是AI和云计算发展的核心支撑。图： Vietnam+
 
@@ -956,7 +934,7 @@ STARMASON项目代表指出，这里汇聚了电力、电信、科技生态和�
 
 一批新项目的落地，折射出资本流向正从传统电信基建转向面向AI的大规模算力基建。本土企业懂客户、熟法规，国际投资者则带来长期资本、开发经验、前沿技术和区域客户资源。如果能把各方串联成协同生态，还将进一步拉动设备制造、制冷散热、网络安全、软件及运维服务等上下游产业的共同增长。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/5-starmason-8881.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F5-starmason-8881.jpg&q=75"></div>
 
 位于胡志明市高科技园区的STARMASON超大规模数据中心综合体模型。图： Vietnam+
 
@@ -1004,7 +982,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-28 21:40*
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_28/potal-doi-thoai-ngoai-giao-va-quoc-phong-cap-thu-truong-viet-nam-nhat-ban-22-lan-thu-hai-9241988-5223.jpg"></div><p align="center"><em>第二次越日副部长级外交与防务对话（2+2）。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_28%2Fpotal-doi-thoai-ngoai-giao-va-quoc-phong-cap-thu-truong-viet-nam-nhat-ban-22-lan-thu-hai-9241988-5223.jpg&q=75"></div><p align="center"><em>第二次越日副部长级外交与防务对话（2+2）。图自越通社</em></p>
 
 据越通社驻东京记者报道，在日本笹川和平财团“国际与安全问题研究”（IINA）网站刊登的分析文章中，日本防卫研究所（NIDS）地区研究部主任庄司智隆（Shoji Tomotaka）认为，越南在对外交往中日益重视“战略自主”方针。这一导向旨在将外交、国防与安全事务同经济发展目标更紧密地结合起来，全面提升国家综合实力。
 
@@ -1026,7 +1004,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 12月28日，古巴国家主席米格尔·迪亚斯-卡内尔（Miguel Díaz-Canel）表示，古巴武装力量正处于最高战备状态，随时准备击退任何侵略行为。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_28/1000045413-7182.png?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴国家主席米格尔·迪亚斯-卡内尔在美国纽约举行的联合国安理会会议上发表讲话。图片：新华社/越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2F1000045413-7182.png&q=75"></div><p align="center"><em>古巴国家主席米格尔·迪亚斯-卡内尔在美国纽约举行的联合国安理会会议上发表讲话。图片：新华社/越通社</em></p>
 
 在社交媒体平台上，迪亚斯-卡内尔强调，古巴从未拥有或研发过针对其他国家领土的进攻性武器，未来也无意这样做。
 
@@ -1039,38 +1017,6 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 古巴外交部呼吁国际社会反对上述行为，并强调古巴人民有权在和平环境中生活，享有尊重并获得公正对待。
 
 標籤：古巴、米格尔·迪亚斯-卡内尔、最高战备状态、进攻性武器、哈瓦那
-
-
----
-### 隆城机场现代技术同步运行
-
-*2026-12-28 21:22*
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/san-bay-long-thanh-2558.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>隆城机场航站楼3D行李安检机试运行。图自越通社</em></p>
-
-据越通社报道，在加快推进各项工程建设的同时，近3个月来，越南机场总公司（ACV）围绕隆城国际机场运营准备与移交计划（ORAT）开展了数十套演练方案。
-
-12月25日，隆城机场首次在真实飞机参与运行下成功实施ORAT演练。期间，机场多项现代技术实现同步、顺畅运行，朝着无缝、无纸化、通关更便利、安保更严密的出行体验迈进。
-
-据ORAT项目咨询联合体——仁川机场咨询联合体（IAC）代理首席代表林东民（Lim Dongmin）介绍，隆城机场配置了现代化、智能化的技术链条，具备高度自动化与集成化水平，满足大型国际航空港的运营要求。
-
-亮点在于旅客服务前沿技术的落地应用，包括自助值机亭、自助行李托运柜台、用于随身行李查验的智能安检通道以及全身安检设备。结合生物识别与人脸识别技术，这些系统正推动出行活动朝着无缝、无纸化、通关更便利、安保更严密的出行体验迈进。
-
-林东民表示，IAC特别高度评价MSI系统（全面硬件生态系统）与AODB、FIDS、BHS、HBMS、CCTV、FAS等各大核心系统的集成能力均已完成互联与数据交互，助力机场运行控制中心在统一数据平台上实现协同、高效运作。在监控方面，机场部署了人工智能（AI）摄像头、电子安防围栏及飞行区摄像头网络，以支持全港区的早期探测与预警。
-
-据越南机场总公司介绍，隆城机场按照“绿色与智慧机场”模式建设，其中“无纸化边界出行”模式将全面落地，并与VNeID电子身份系统及国家人口数据库实现同步对接；科技与数字化转型贯穿整个运营链条，发挥基础性作用。
-
-在旅客服务方面，机场在全流程部署了自动化与生物识别解决方案，涵盖自助值机系统、自助行李托运设备、智能安检通道直至生物识别登机口。其中，自动闸机系统可在数秒内完成面部（或虹膜）扫描与数据比对，彻底免除多次人工出示机票与证件的繁琐步骤。
-
-据越南机场总公司介绍，隆城机场ORAT计划共包含62套演练方案，涵盖6大领域：衔接交通、旅客服务、行李处理、飞行区运行、安保与安全以及信息技术。截至目前，各单位已完成32套方案的演练；其中，依托真实航空器开展ORAT演练，有助于验证流程、评估协同能力并发现仍需完善之处。
-
-开展集成化规模的ORAT飞行演练，是隆城机场迈向投入运营的重要里程碑，表明基础设施、设备、技术、流程及人力资源等各项要素正接受规范、系统的检视、演练与评估。凭借现代化的基础设施底座以及同步落地的自动化与前沿技术方案——从智能机场运行系统、生物识别到旅客服务、行李处理及飞行区运行系统——隆城机场正朝着高效、安全、便捷的智慧航空港模式稳步推进。
-
-通过ORAT演练，越南机场总公司与各相关单位得以识别业务流程、协同方式及运营组织中需要调整的环节，并在实际场景中持续验证就绪水平，确保各系统、流程及参与力量在机场正式投运前能够默契配合。
-
-据仁川机场咨询联合体代理首席代表林东民介绍，依托真实飞机参与的ORAT演练方案，IAC与各方正逐步检验人员、流程与技术之间的协同配合，同时持续完善并优化各项系统，以确保机场正式投入运营时实现稳定、协同、安保严密且安全顺畅的运行，力争打造成为区域现代化智慧航空港。
-
-標籤：隆城国际机场运营准备与移交计划（ORAT）、隆城机场、现代技术系统、越南机场总公司、ACV、真实飞机参与ORAT演练、航站楼智能行李安检、自助值机、智能安检、生物识别登机口
 
 
 ---
@@ -1098,35 +1044,25 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 
 ---
-### 加快推进胡志明市环市四路项目场地清拆工作
+### 政府副总理胡国勇吊唁释清勇长老和尚
 
-*2026-12-28 20:50｜草阮*
+*2026-12-29 11:06*
 
-12月28日下午, 胡志明市人委会副主席黄原营率领工作团前往胡志明市环市四路项目途经的平阳区域各地方开展实地考察并召开工作会议。
+据越通社报道，12月28日下午，由政府副总理胡国勇率领的党和国家代表团前往北宁市含龙祖庭，吊唁越南佛教教会证明理事会副法主释清勇长老和尚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fanh-pho-chu-tich-ubnd-tphcm-hoang-nguyen-dinh-cung-doan-cong-tac-khao-sat-du-an-duong-vanh-dai-4-tphcm-chieu-28-12-3908.jpg&q=75"></div><p align="center"><em>12月28日下午，胡志明市人委会副主席黄原营在工作会议上作总结讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fpotal-pho-thu-tuong-ho-quoc-dung-vieng-truong-lao-hoa-thuong-thich-thanh-dung-7080.jpg&q=75"></div><p align="center"><em>政府副总理胡国勇在吊唁簿上题词。图自越通社</em></p>
 
-胡志明市环市四路项目（从守边桥至西贡河路段）采用政府和社会资本合作（PPP）模式及建设-经营-移交（BOT）合同方式投资兴建，此前已由原平阳省人民议会批准投资主张，项目投资总额超过11万7430亿元。
+政府总理黎明兴和越南祖国阵线中央委员会主席裴氏明怀送来花圈致哀。
 
-该项目投资方为工业投资与发展总公司（Becamex IDC）、技术基础设施发展股份公司（Becamex IJC）以及贾岭集团股份公司组成的联合体。
+在吊唁仪式上，代表团虔诚上香、献花并默哀，深切缅怀为越南佛教教会作出诸多贡献的释清勇长老和尚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F1-nha-dau-tu-dang-trien-khai-thi-cong-8888.jpg&q=75"></div><p align="center"><em>1-Nhà đầu tư đang triển khai thi công.jpg</em></p>
+胡国勇副总理在吊唁簿上题词表示，越南政府对为道法与民族作出诸多奉献的高僧释清勇长老和尚圆寂深感悲痛。老和尚一生的修行是潜心护持道法、关切世务和热爱祖国的典范，凝聚和动员广大僧尼与佛教信徒积极参与公益活动，为践行“道法—民族—社会主义”方针作出贡献。释清勇长老和尚的圆寂是越南佛教教会、海内外僧尼及佛教信徒乃至越南社会和国家的重大损失。
 
-﻿投资方正在组织开展施工工作。
+释清勇长老和尚俗名阮文勇，1932年生于北宁，1945年出家修行，自1976年起担任含龙祖庭住持。他曾历任教会多项重任，包括北江省越南佛教教会治事委员会原主任、证明理事会秘书长、北宁市越南佛教教会治事委员会最高证明长老以及越南佛教教会证明理事会副法主。
 
-该项目途经平阳区域的常新乡以及新渊、平基、永新、平阳、和利、泰和、龙原、西南等坊，全长逾47公里，须征收土地面积超过290公顷，共涉及1824个受影响组织及个人。
+历经80余载修行与弘法，释清勇长老和尚在越南佛教发展历程中留下了深刻印记，为弘扬慈悲、团结精神以及道法与民族的优良价值作出了积极贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F2-pho-chu-tich-ubnd-tphcm-hoang-nguyen-dinh-ket-luan-buoi-lam-viec-chieu-28-12-6655.jpg&q=75"></div><p align="center"><em>2-Phó Chủ tịch UBND TPHCM Hoàng Nguyên Dinh kết luận buổi làm việc, chiều 28-12.jpg</em></p>
-
-﻿12月28日下午，胡志明市人委会副主席黄原营在工作会议上作总结讲话。
-
-在工作会议作总结讲话时，黄原营副主席要求各地方在严格遵循法律规定精神的前提下，更加积极主动地加快推进场地清拆进度，同时扎实做好群众宣传与动员工作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F3-dai-dien-phuong-tay-nam-bao-cao-tien-do-giai-phong-mat-bang-2714.jpg&q=75"></div><p align="center"><em>3-Đại diện phường Tây Nam báo cáo tiến độ giải phóng mặt bằng.jpg</em></p>
-
-胡志明市人委会副主席黄原营指导：“各方一致同意，最迟至2027年3月15日，各地方必须全面完成场地清拆工作。”
-
-標籤：胡志明市、胡志明市环市四路、市人委会副主席、黄原营、场地清拆工作、常新乡、新渊、平基、永新、平阳
+標籤：越南、政府副总理、胡国勇、释清勇、含龙祖庭、北宁、越南佛教、黎明兴、裴氏明怀、越南佛教教会
 
 
 ---
@@ -1136,15 +1072,15 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 12月26日，胡志明市公安表示，在2027年丁未年春节期间开展的打击和镇压犯罪高峰行动中，胡志明市公安已逮捕并传唤455名嫌疑人，其中包括多名外国人；查获的毒品估计价值逾100亿元。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/cong-an-tphcm-bat-nhieu-nguoi-nuoc-ngoai-lien-quan-ma-tuy-5821jpg-5735.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市公安逮捕并传唤数百名涉毒人员。图：胡志明市公安</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fcong-an-tphcm-bat-nhieu-nguoi-nuoc-ngoai-lien-quan-ma-tuy-5821jpg-5735.jpg&q=75"></div><p align="center"><em>胡志明市公安逮捕并传唤数百名涉毒人员。图：胡志明市公安</em></p>
 
 在被逮捕、传唤的嫌疑人中，有3名为国内通缉犯，12名为境外通缉犯。查获的物证包括约37公斤大麻、3.5公斤合成毒品、3300个含有依托咪酯（Etomidate）及疑似含有大麻精油的烟弹、16片摇头丸。此外，还查获8升含有“Pod Chill”精油的液体、1支带有击针的枪支、6辆摩托车及其他相关物证。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/squycgmv/2026_12_26/cong-an-tphcm-bat-nhieu-nguoi-nuoc-ngoai-lien-quan-ma-tuy-0-4998.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>公安查获的涉毒物证及两名嫌疑人。图：胡志明市公安</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsquycgmv%2F2026_12_26%2Fcong-an-tphcm-bat-nhieu-nguoi-nuoc-ngoai-lien-quan-ma-tuy-0-4998.jpg.webp&q=75"></div><p align="center"><em>公安查获的涉毒物证及两名嫌疑人。图：胡志明市公安</em></p>
 
 据胡志明市公安称，毒品犯罪分子使用的作案方式和手段日益隐蔽、复杂。许多人利用网络空间发布毒品销售信息、进行毒品交易；使用境外通讯应用程式隐藏身份，躲避职能机关的侦查。部分嫌疑人持有枪支等武器，一旦被发现或逮捕，便会拒捕。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/squycgmv/2026_12_26/cong-an-tphcm-bat-nhieu-nguoi-nuoc-ngoai-lien-quan-ma-tuy-33-2235.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名涉毒外国人被捕。图：胡志明市公安</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsquycgmv%2F2026_12_26%2Fcong-an-tphcm-bat-nhieu-nguoi-nuoc-ngoai-lien-quan-ma-tuy-33-2235.jpg.webp&q=75"></div><p align="center"><em>一名涉毒外国人被捕。图：胡志明市公安</em></p>
 
 面对上述情况，毒品犯罪调查警察科网络侦查与实地侦查相结合，并与各单位、地方公安部门协作，打击和捣毁有组织、跨省活动及涉及外国因素的毒品非法买卖、运输网络。
 
@@ -1160,7 +1096,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 12月26日，同奈市春禄坊公安表示，经核实，社交网上流传的“女子在春禄工业区遭艾滋病毒感染者持刀袭击”的消息并不属实。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/image-1225-9873png-6054.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>同奈市驳斥“女子遭艾滋病毒感染者持刀袭击”传言</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fimage-1225-9873png-6054.jpg&q=75"></div><p align="center"><em>同奈市驳斥“女子遭艾滋病毒感染者持刀袭击”传言</em></p>
 
 此前，春禄坊公安在开展网络动态监测工作时，发现一个名为“T.A”的Facebook账号发布消息称，在春禄工业区风筝放飞道路区域，有艾滋病毒感染者持带血的刀具划伤自己的大腿，以此威胁并对女性实施性侵。
 
@@ -1182,7 +1118,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 财政部刚通报关于政府12月25日签发颁行的第51号《决议》，其中明确规定对若干欠税场合暂停适用限制出境措施。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/tam-hoan-xc-1946-8651jpg-1-711.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>民众在机场办理海关申报手续。图：L.T</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Ftam-hoan-xc-1946-8651jpg-1-711.jpg&q=75"></div><p align="center"><em>民众在机场办理海关申报手续。图：L.T</em></p>
 
 该《决议》针对纳税申报卷宗、发票通知与报告、行政违法处罚、终止已存续满10年以上的税号效力以及限制出境措施等制定了多项特殊政策规定。
 
@@ -1212,7 +1148,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 喜迎缤纷节庆季，"The Leading Hotels of the World" 成员酒店 The Reverie Saigon 隆重推出高端礼品系列"精华荟萃"，包含两款设计：宝玉吉祥与尚宝荣华。每一款礼盒皆经匠心打造，承载着平安、富足与兴旺的美好祝愿。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_28/67696376-3413.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>The Reverie Saigon 以 "精华荟萃" 礼盒敬献团圆佳节与富贵新春祝福</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_28%2F67696376-3413.jpg&q=75"></div><p align="center"><em>The Reverie Saigon 以 "精华荟萃" 礼盒敬献团圆佳节与富贵新春祝福</em></p>
 
 "精华荟萃"的灵感源自珍藏贵重物品与美好祝福的经典皮匣。它不仅见证馈赠的温馨瞬间，更是一件典雅的纪念珍藏，让节日团聚的喜悦历久弥存。
 
@@ -1220,13 +1156,13 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 宝玉吉祥礼盒尽显高贵华美，外覆绿色高级丝绒，衬托出以孔雀傲然尾羽为灵感的金色纹样。点睛之处在于中央绚丽的节庆画作，可随每个特别时节的主题灵活更换。盒内盛有精心甄选的佳品，如越南咖啡、饼干、蜂蜜、果干或坚果。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_28/bao-ngoc-cat-tuong-the-jade-jewel-3441.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Bảo Ngọc Cát Tường - The Jade Jewel.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_28%2Fbao-ngoc-cat-tuong-the-jade-jewel-3441.jpg&q=75"></div><p align="center"><em>Bảo Ngọc Cát Tường - The Jade Jewel.jpg</em></p>
 
 尚宝荣华礼盒：每盒 3,288,000 越盾+ 起
 
 尚宝荣华礼盒以经典复古皮箱为造型，温暖的琥珀棕底色上饰以精致的压纹图案，并缀以优雅的皮质吊牌。礼盒分为 Deluxe 尊贵版与Grandeur 臻享两款，汇聚高端产品与精选佳酿。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_28/thuong-bao-vinh-hoa-the-heirloom-case-9343.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Thượng Bảo Vinh Hoa - The Heirloom Case.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_28%2Fthuong-bao-vinh-hoa-the-heirloom-case-9343.jpg&q=75"></div><p align="center"><em>Thượng Bảo Vinh Hoa - The Heirloom Case.jpg</em></p>
 
 • Deluxe 尊贵版 ： 内含越南咖啡套装、蜂蜜、蜂蜜渍姜、果干或坚果，另有三款顶级特色与健康美味可选。
 
@@ -1248,17 +1184,17 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 2026年岁末，迎来节庆与年终聚餐的旺季，胡志明市西贡银庭餐厅以丰富多样的美食体系和私密典雅的VIP包间，成为值得考虑的用餐之选亦是年终聚餐一站式解决方案。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084555-4304-5909.png?w=800&ssl=1&quality=75"></div><p align="center"><em>西贡银庭——打造难忘的年终聚餐空间</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084555-4304-5909.png&q=75"></div><p align="center"><em>西贡银庭——打造难忘的年终聚餐空间</em></p>
 
 岁末之际，市中心的年终聚餐、家庭聚会及旅游接待需求持续攀升。企业客户与三代同堂的家庭，往往希望寻觅交通便利、私密性好，且菜式丰富、老少皆宜的用餐空间。 西贡银庭座落于繁华的崛起街，空间层次分明。除融合古典与现代中式建筑风格的大堂外，餐厅还设有温馨雅致、隔音良好的 VIP包间，可灵活满足家庭聚会、中型公司宴请乃至隆重商务接待的不同需求。
 
 餐厅的亮点，在于同时兼具两大菜系：传统粤菜与潮州鲜牛肉火锅。粤菜方面，宴席菜单汇聚脆皮烧鸭、蚝油焖鲍鱼、手工点心及锅气十足的热炒等名菜。今年节庆季更推出"三味精华"系列，包括鸡油菌炒凤尾大虾、川味蒜泥火箭鱿鱼及黑松露荔浦香芋扣肉，为宴席增添新意。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084600-6745-8251.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084600-6745-8251.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
 
 二楼现代风格的用餐空间，则是潮州鲜牛肉火锅爱好者的聚会之地，设有可为每位宾客提供独立锅具的 VIP包间。潮州火锅讲究食材的原味鲜美，牛肉按单现切，搭配以牛骨、甘蔗、白萝卜、胡萝卜及香草慢火熬煮八小时的清甜汤底。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084604-597-6556.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084604-597-6556.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
 
 预订生日宴专享优惠: 通过热线或线上渠道预订生日宴，且人数达2位及以上，每位宾客均可获赠寿包寓意吉祥，祝愿健康平安。
 
@@ -1266,7 +1202,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 凭借空间、食材与服务的全面用心，西贡银庭将继续作为胡志明市中心中华美食的代表之选，陪伴宾客度过岁末佳节。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084558-8247-4909.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084558-8247-4909.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
 
 西贡银庭是胡志明市中心历史悠久的中华餐厅，以传统粤菜、手工点心及潮州手切鲜牛肉火锅闻名。
 
@@ -1282,7 +1218,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 越捷航空（Vietjet）近日获全球权威品牌价值评估机构 Brand Finance 授予 “2026年全球增长最快的航空公司品牌”（Fastest-growing Airline Brand Globally 2026）称号。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvv2-8940-1190.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvv2-8940-1190.jpg&q=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
 
 根据Brand Finance发布的《2026年全球航空品牌50强》（Airlines 50 2026）报告，越捷航空的品牌价值较去年同期实现翻倍以上增长，增幅高达117%，达到9.06亿美元。这一亮眼成绩使越捷航空跻身全球增速最快的航空品牌行列，并成功入围全球最具价值航空品牌50强。Brand Finance指出，越捷航空的强劲突破得益于其国际航线网络的持续拓展、旺盛的客运需求、多元化的辅助收入来源以及卓越的运营效率。此前在2025年，越捷航空也曾入选Brand Finance东盟最具价值航空品牌榜单，并蝉联越南最具价值航空品牌。
 
@@ -1290,13 +1226,13 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 目前，越捷航空正持续拓展国际航线版图，不断加大在运营能力、技术创新及多元化服务方面的投入。公司接连斩获多项国际权威大奖，包括世界旅游大奖（World Travel Awards）颁发的“2026年亚洲领先航空品牌”、亚太航空中心（CAPA）授予的“亚洲年度低成本/混合型航空公司”，以及《世界商业展望》（World Business Outlook）颁发的2026年投资者关系与企业财务战略双料全球大奖。此外，越捷航空还连续多年获评“全球最安全航空公司”之一。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv3-9401-1900.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv3-9401-1900.jpg&q=75"></div>
 
 越捷航空的可持续发展战略再次获得国际认可，在台湾地区举办的 “ESG交通可持续发展奖” 评选中荣膺金奖
 
 谈及越捷航空在国际市场的发展战略及品牌价值提升路径，越捷航空首席执行官阮青山表示：“越捷航空正致力于转型成为一家全球化的混合型航空公司（Hybrid Airline），将高性价比优势与多元化、高品质的飞行体验有机结合。我们坚定推进国际航线网络拓展、现代化机队投资及数字化转型战略，并持续提升服务品质。这不仅是推动业务增长的坚实基础，更有助于构建可持续的品牌价值，赢得全球旅客及合作伙伴的信赖。凭借累计服务逾3亿人次旅客所积累的信任，越捷航空将继续在世界范围内连接各地目的地，承载机遇、梦想与未来。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv1-3921-9566.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv1-3921-9566.jpg&q=75"></div>
 
 越捷航空现代化机队
 
@@ -1312,7 +1248,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 12月28日上午，胡志明市教育与培训厅正式公布2027年十年级招生考试试卷结构，考试科目共三科，分别为数学、语文和英语。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075320-4629.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>附图。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075320-4629.jpg&q=75"></div><p align="center"><em>附图。</em></p>
 
 据胡志明市教育与培训厅公布，2027-2028学年十年级招生考试的组织方案及第三科考试科目具体如下：
 
@@ -1332,7 +1268,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 据越通社报道， 越南教育与培训部12月25日公布教育部门2026年十大重要成果，集中于完善体制、革新治理、保障教育公平、发展人才队伍和推进数字化转型。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/potal-ha-noi-chia-se-kinh-nghiem-dua-tieng-anh-tro-thanh-ngon-ngu-thu-hai-trong-truong-hoc-2563.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>附图。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fpotal-ha-noi-chia-se-kinh-nghiem-dua-tieng-anh-tro-thanh-ngon-ngu-thu-hai-trong-truong-hoc-2563.jpg&q=75"></div><p align="center"><em>附图。图自越通社</em></p>
 
 2026年，与教育培训领域有关的4部法律和1项《决议》同步生效，包括《教师法》、《教育法》若干条款修改补充法、《高等教育法》、《职业教育法》和2025年第十五届国会关于促进教育培训突破性发展的若干特殊机制和政策的第248号《决议》。
 
@@ -1656,13 +1592,13 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 12月26日，富寿省全科医院表示，12月24日晚，越南国家航空公司（Vietnam Airlines）的编号VN267航班已推迟30分钟起飞，全力等候医护团队将一例脑死亡捐献者的心脏从该院跨省运往胡志明市，用于救治胡志明市第二儿童医院的一名患儿。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/anh-luc-luong-an-ninh-san-bay-ho-tro-e-kip-bac-si-van-chuyen-trai-tim-len-may-bay-5409.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>机场安检力量协助医护团队护送心脏登机。图：院方提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fanh-luc-luong-an-ninh-san-bay-ho-tro-e-kip-bac-si-van-chuyen-trai-tim-len-may-bay-5409.jpg&q=75"></div><p align="center"><em>机场安检力量协助医护团队护送心脏登机。图：院方提供</em></p>
 
 此次器官捐献者为一名61岁男性患者，籍贯富寿省，因意外跌倒导致多发伤及重型颅脑外伤，经临床医学判定已处于脑死亡状态。患者家属大爱无私，一致同意捐献其器官及组织以挽救他人生命。富寿省全科医院立即与国家人体器官移植协调中心及多家医院配合，紧急开展器官获取与分配协调工作。
 
 其中，心脏获紧急空运至胡志明市，为第二儿童医院的一名患儿进行移植；两枚肾脏留在该院，成功移植给两名肾功能衰竭患者；肝脏转运至108军队中央医院；两枚眼角膜送往中央眼科医院；肌腱及人体组织则运抵越德友谊医院。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/1-luc-luong-canh-sat-giao-thong-ho-tro-mo-duong-van-chuyen-mo-tang-den-san-bay-va-cac-benh-vien-6405.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Lực lượng cảnh sát giao thông hỗ trợ mở đường vận chuyển mô, tạng đến sân bay và các bệnh viện.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2F1-luc-luong-canh-sat-giao-thong-ho-tro-mo-duong-van-chuyen-mo-tang-den-san-bay-va-cac-benh-vien-6405.jpg&q=75"></div><p align="center"><em>1-Lực lượng cảnh sát giao thông hỗ trợ mở đường vận chuyển mô, tạng đến sân bay và các bệnh viện.jpg</em></p>
 
 ﻿交警力量全力开辟绿色通道，护送器官及人体组织前往机场和各家医院。图：院方提供
 
@@ -1721,6 +1657,46 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 2026年越南数字内容创作奖：弘扬数字内容创作中的正向价值
 
 標籤：富国岛、APEC、演艺中心、APEC会议、开幕式、闭幕式、会议中心、文化设施、文化活动、电影节
+
+
+---
+### 胡志明市文学艺术界祝贺统一粤潮剧团成立50周年
+
+*2026-12-27 16:13｜更新：2026-12-27 17:25｜仁建*
+
+值胡志明市统一粤潮剧团成立50周年之际，胡志明市各少数民族文学艺术协会于12月27日举行专题联欢活动，向剧团致以祝贺。市各少数民族文学艺术协会原主席刘金华、主席张四妹，以及该协会旗下各分会正、副会长代表和两个剧团全体成员出席。
+
+活动当天，各分会代表先后向两个剧团送上诚挚祝福，部分分会还赠送礼物，以表达祝贺之意，并勉励剧团继续发扬优良传统，积极开展演出活动，为群众带来更多精彩节目。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_27%2Fimg-6613-7187.jpeg&q=75"></div><p align="center"><em>市各少数民族文学艺术协会领导、代表和统一粤潮剧团负责人一起切生日蛋糕。曾原健/摄</em></p>
+
+会上，市各少数民族文学艺术协会主席张四妹表示，统一粤潮剧团走过50年历程，经历了不少起伏与挑战，至今仍坚持传承和推广传统戏曲艺术，精神值得肯定。随着科技发展和网络娱乐日益普及，传统戏曲面对观众逐渐减少、年轻一代兴趣不足等问题，如何吸引观众、提升演出质量，已成为两个剧团共同面对的问题。
+
+她指出，值得欣慰的是，两个剧团的负责人和全体艺人、团员始终团结一心，坚守岗位，认真对待每一场演出，积极为群众服务，其敬业精神令人敬佩，也获得市级多个单位的表扬与肯定。她希望两个剧团在继续做好演出的同时，更加重视年轻人才的培养，积极发掘和栽培新秀，为传统民族艺术注入新活力，确保优秀文化得以薪火相传。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_27%2Fimg-6616-8408.jpeg&q=75"></div>
+
+张四妹主席向统一粤剧团全体成员赠送红包祝贺。曾原健/摄
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_27%2Fimg-6617-2704.jpeg&q=75"></div><p align="center"><em>IMG_6617.jpeg-người-hoa</em></p>
+
+张四妹主席向统一潮剧团赠送红包祝贺。曾原健/摄
+
+张四妹还表示，两个剧团多年来一直获得穗城会馆、义安会馆等单位的热心赞助与支持。为此，两个剧团分别于12月15日和16日晚举行聚会庆祝成立周年，并借此机会向长期以来给予支持的各会馆、社团、顾问及热心人士、观众表达谢意。
+
+统一粤潮剧团联团长陈映诗致辞时，衷心感谢市各级领导，尤其是市各少数民族文学艺术协会长期以来的关怀、指导与支持，使剧团各项工作及演出得以顺利开展。她表示，剧团将继续团结全体团员，秉持传承传统艺术的初心，不断提升演出水平，以更认真、更出色的表现回馈社会各界的关爱，继续为群众带来精彩的文艺节目。
+
+活动期间，张四妹还以个人名义向两个剧团全体团员赠送红包，表达祝贺与鼓励。现场并安排抽奖活动，多位与会者也登台献唱，欢声笑语不断，洋溢着热烈欢快的气氛。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_27%2Fimg-6614-5631.jpeg&q=75"></div>
+
+统一粤剧团与各位领导、各分会正副会长合照留念。曾原健/摄
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_27%2Fimg-6615-5339.jpeg&q=75"></div><p align="center"><em>IMG_6615.jpeg-quang-kien</em></p>
+
+统一潮剧团与各位领导、各分会正副会长合照留念。曾原健/摄
+
+標籤：市各少数民族文学艺术协会、张四妹、统一粤潮剧团、统一粤剧团、统一潮剧团、穗城会馆、义安会馆、仁建、成立50周年、培养新秀
 
 
 ---
@@ -2584,6 +2560,38 @@ quangcaohoavan09@gmail.com;
 
 
 ---
+### 加快推进胡志明市环市四路项目场地清拆工作
+
+*2026-12-28 20:50｜草阮*
+
+12月28日下午, 胡志明市人委会副主席黄原营率领工作团前往胡志明市环市四路项目途经的平阳区域各地方开展实地考察并召开工作会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fanh-pho-chu-tich-ubnd-tphcm-hoang-nguyen-dinh-cung-doan-cong-tac-khao-sat-du-an-duong-vanh-dai-4-tphcm-chieu-28-12-3908.jpg&q=75"></div><p align="center"><em>12月28日下午，胡志明市人委会副主席黄原营在工作会议上作总结讲话。</em></p>
+
+胡志明市环市四路项目（从守边桥至西贡河路段）采用政府和社会资本合作（PPP）模式及建设-经营-移交（BOT）合同方式投资兴建，此前已由原平阳省人民议会批准投资主张，项目投资总额超过11万7430亿元。
+
+该项目投资方为工业投资与发展总公司（Becamex IDC）、技术基础设施发展股份公司（Becamex IJC）以及贾岭集团股份公司组成的联合体。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F1-nha-dau-tu-dang-trien-khai-thi-cong-8888.jpg&q=75"></div><p align="center"><em>1-Nhà đầu tư đang triển khai thi công.jpg</em></p>
+
+﻿投资方正在组织开展施工工作。
+
+该项目途经平阳区域的常新乡以及新渊、平基、永新、平阳、和利、泰和、龙原、西南等坊，全长逾47公里，须征收土地面积超过290公顷，共涉及1824个受影响组织及个人。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F2-pho-chu-tich-ubnd-tphcm-hoang-nguyen-dinh-ket-luan-buoi-lam-viec-chieu-28-12-6655.jpg&q=75"></div><p align="center"><em>2-Phó Chủ tịch UBND TPHCM Hoàng Nguyên Dinh kết luận buổi làm việc, chiều 28-12.jpg</em></p>
+
+﻿12月28日下午，胡志明市人委会副主席黄原营在工作会议上作总结讲话。
+
+在工作会议作总结讲话时，黄原营副主席要求各地方在严格遵循法律规定精神的前提下，更加积极主动地加快推进场地清拆进度，同时扎实做好群众宣传与动员工作。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F3-dai-dien-phuong-tay-nam-bao-cao-tien-do-giai-phong-mat-bang-2714.jpg&q=75"></div><p align="center"><em>3-Đại diện phường Tây Nam báo cáo tiến độ giải phóng mặt bằng.jpg</em></p>
+
+胡志明市人委会副主席黄原营指导：“各方一致同意，最迟至2027年3月15日，各地方必须全面完成场地清拆工作。”
+
+標籤：胡志明市、胡志明市环市四路、市人委会副主席、黄原营、场地清拆工作、常新乡、新渊、平基、永新、平阳
+
+
+---
 ### 胡志明市自12月30日起将迎来新一轮酷热天气
 
 *2026-12-28 19:52｜福文*
@@ -2700,7 +2708,7 @@ quangcaohoavan09@gmail.com;
 
 12月28日，共青年胡志明市市委公布了2026年22名“胡志明市模范年轻公民”名单。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/lanh-dao-tphcm-chup-hinh-cung-cac-cong-dan-tre-tieu-bieu-tphcm-nam-2025-chuong-trinh-vinh-danh-cong-dan-tre-tieu-bieu-tphcm-duoc-to-chuc-vao-ngay-1-1-hang-nam-8020.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市领导与2025年“胡志明市模范年轻公民”合影留念。“胡志明市模范年轻公民”表彰活动于每年1月1日举行。示意图：越勇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Flanh-dao-tphcm-chup-hinh-cung-cac-cong-dan-tre-tieu-bieu-tphcm-nam-2025-chuong-trinh-vinh-danh-cong-dan-tre-tieu-bieu-tphcm-duoc-to-chuc-vao-ngay-1-1-hang-nam-8020.jpg&q=75"></div><p align="center"><em>胡志明市领导与2025年“胡志明市模范年轻公民”合影留念。“胡志明市模范年轻公民”表彰活动于每年1月1日举行。示意图：越勇</em></p>
 
 根据公布的名单，获表彰的22名模范年轻公民涵盖科学研究、创新、学习、国防安全、文化、体育及医疗卫生等多个领域。表彰大会预计将于2027年1月1日举行。上述杰出代表是由评委会从全市78个单位推荐的167份正式申报材料中层层遴选、严格评议产生。
 
@@ -2718,13 +2726,13 @@ quangcaohoavan09@gmail.com;
 
 12月28日下午，林同省职能力量正在加紧调查发生在该省绥德乡的爆炸事故原因。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/anh-hien-truong-xay-ra-vu-viec-2613.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>事发现场画面。图：通讯员</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fanh-hien-truong-xay-ra-vu-viec-2613.jpg&q=75"></div><p align="center"><em>事发现场画面。图：通讯员</em></p>
 
 据初步消息，同日上午9时左右，绥德乡布姆布兰-亚卢村一间民宅突发剧烈爆炸，导致从事挖掘机驾驶员的33岁男子H.V.Đ.（籍贯北宁市，暂住林同省广新乡1村）当场死亡。
 
 斯次爆炸还导致42岁房主Y.L以及43岁男子T.Đ.T.（寓居广新乡1村）受伤。目前，两名伤者已被紧急送往医院救治。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/1-no-lam-dong-7996-9453.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F1-no-lam-dong-7996-9453.jpg&q=75"></div>
 
 ﻿职能机关封锁爆炸事故现场。图：通讯员
 
@@ -2744,11 +2752,11 @@ quangcaohoavan09@gmail.com;
 
 12月28日上午，胡志明市人委会与胡志明市交通工程投建项目管委会（简称交通工程管委会）为环市三路胡志明市段项目的胡志明市环市三路主线17公里路段（从胡志明市—隆城—油曳高速公路交汇处到新万交汇处路段）举行通车仪式。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075304-5015.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日上午，代表们为环市三路17公里路段通车举行剪彩仪式。图片：黄朝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075304-5015.jpg&q=75"></div><p align="center"><em>12月28日上午，代表们为环市三路17公里路段通车举行剪彩仪式。图片：黄朝</em></p>
 
 出席仪式的有：党中央委员、胡志明市委副书记、胡志明市人委会主席黎国锋；党中央委员、胡志明市人民议会主席武文明；胡志明市委副书记阮生日新、邓明通；市委常委、胡志明市人委会副主席黄原营；市委常委、胡志明市委宣教处主任裴青仁，以及胡志明市和同奈市各厅、部门领导代表。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075305-799.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075305-799.jpg&q=75"></div>
 
 胡志明市人委会主席黎国锋与胡志明市委副书记邓明通出席通车仪式。图片：黄朝
 
@@ -2756,7 +2764,7 @@ quangcaohoavan09@gmail.com;
 
 该路段投入运营后，将有助于分担现有超负荷道路的交通流量，形成连接胡志明市与隆城国际机场及东北面工业区的快速便捷交通走廊；同时扩大城市发展空间，加强区域互联互通，为胡志明市未来几年继续保持地区生产总值（GRDP）10%以上的增长速度注入新动力。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075306-2694.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075306-2694.jpg&q=75"></div>
 
 环市三路主线17公里路段建成通车，有助于缓解区域交通压力。图片：黄朝
 
@@ -2766,7 +2774,7 @@ quangcaohoavan09@gmail.com;
 
 经过3年多施工，此次正式通车的胡志明市环市三路主线长约17公里，采用高架道路设计，设有4车道，通行时速为80公里。该路段途经隆长坊、隆福坊、隆平坊及东和坊，起点连接仁泽桥，终点连接美福—新万公路。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075307-387.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075307-387.jpg&q=75"></div>
 
 从高空俯瞰环市三路全线。图片：黄雄
 
@@ -2790,7 +2798,7 @@ quangcaohoavan09@gmail.com;
 
 12月28日，《西贡解放报》与西贡供水总公司（SAWACO）联合举办“供水行业数字化转型：触达便民服务，开启数字未来”座谈会。此次活动彰显了双方携手将科技带入每一户居民、共同建设智能、安全及可持续供水系统的承诺。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_28/2aobormal3emu91epwswchjg7oeuvqyst1z0b14y-1-8955jpg-8765.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>各位代表在《西贡解放报》大楼出席“供水行业数字化转型：触达便民服务，开启数字未来”座谈会。图：黄雄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_28%2F2aobormal3emu91epwswchjg7oeuvqyst1z0b14y-1-8955jpg-8765.jpg&q=75"></div><p align="center"><em>各位代表在《西贡解放报》大楼出席“供水行业数字化转型：触达便民服务，开启数字未来”座谈会。图：黄雄</em></p>
 
 在座谈会开幕致辞中，《西贡解放报》副总编辑范文长表示，此次座谈会对于具体落实SAWACO 2025—2030年任期党部大会决议，以及“2025—2030年提升客户服务质量”计划具有切实意义。
 
@@ -2798,7 +2806,7 @@ quangcaohoavan09@gmail.com;
 
 SAWACO副总经理阮文登认为，在胡志明市大力推进智慧城市、数字政府和数字经济建设的背景下，数字化转型已成为必然要求。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bcgmbliv/2026_12_28/2aoborma9hnvhwymc6npfkuosnnpqzweqdn1vw2q-5449.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>SAWACO副总经理阮文登在“供水行业数字化转型：触达便民服务，开启数字未来”座谈会上发言。图：黄雄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbcgmbliv%2F2026_12_28%2F2aoborma9hnvhwymc6npfkuosnnpqzweqdn1vw2q-5449.jpg.webp&q=75"></div><p align="center"><em>SAWACO副总经理阮文登在“供水行业数字化转型：触达便民服务，开启数字未来”座谈会上发言。图：黄雄</em></p>
 
 ﻿SAWACO副总经理阮文登在“供水行业数字化转型：触达便民服务，开启数字未来”座谈会上发言。图：黄雄
 
@@ -2808,7 +2816,7 @@ SAWACO不仅推进内部流程数字化，还对服务处理时限作出具体�
 
 该单位还定期检查并优化繁琐手续。特别是，将各项服务整合到客户服务应用程式后，民众无需前往分支机构，即可轻松办理登记、提交申请并在线查询办理进度，从而节省时间和费用，提高办事透明度。
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bcgmbliv/2026_12_28/2aoborma6iggzbtzbuusm2761xftyqsrsdtlura8-368.jpg.webp"></div><p align="center"><em>《西贡解放报》副总编辑范文长和副总编辑范氏云英向出席座谈会的嘉宾赠花致谢。图：黄雄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbcgmbliv%2F2026_12_28%2F2aoborma6iggzbtzbuusm2761xftyqsrsdtlura8-368.jpg.webp&q=75"></div><p align="center"><em>《西贡解放报》副总编辑范文长和副总编辑范氏云英向出席座谈会的嘉宾赠花致谢。图：黄雄</em></p>
 
 ﻿《西贡解放报》副总编辑范文长和副总编辑范氏云英向出席座谈会的嘉宾赠花致谢。图：黄雄
 
@@ -2844,7 +2852,7 @@ SAWACO不仅推进内部流程数字化，还对服务处理时限作出具体�
 
 *2026-12-27 20:50*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-hai-phong-cuu-nan-thanh-cong-10-thuyen-vien-gap-nan-o-khu-vuc-bien-bach-long-vi-9248768-390.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>白龙尾边防哨所派出人员和船只接应，将渔船及10名船员安全拖带进岛。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-hai-phong-cuu-nan-thanh-cong-10-thuyen-vien-gap-nan-o-khu-vuc-bien-bach-long-vi-9248768-390.jpg&q=75"></div><p align="center"><em>白龙尾边防哨所派出人员和船只接应，将渔船及10名船员安全拖带进岛。图自越通社</em></p>
 
 据越通社报道，据海防市边防部队指挥部消息，白龙尾边防哨所近日同有关职能部门配合，在白龙尾岛海域及时营救了一艘遇险渔船上的10名船员。
 
@@ -2870,7 +2878,7 @@ SAWACO不仅推进内部流程数字化，还对服务处理时限作出具体�
 
 气象部门预测，明天（12月28日），南部地区大范围天气晴朗，最高气温普遍为31至34摄氏度。然而，受增强冷空气向南深入扩散影响，晚间及明日清晨气温仍将维持在较低水平。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/du-bao-thoi-tiet-6747.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fdu-bao-thoi-tiet-6747.jpeg&q=75"></div>
 
 胡志明市市民清晨穿上外套。图：黄朝
 
@@ -2882,7 +2890,7 @@ SAWACO不仅推进内部流程数字化，还对服务处理时限作出具体�
 
 国家气象水文预报中心预测，下周初北部地区大范围寒冷天气仍将持续。在河内，清晨最低气温普遍为11至13摄氏度，中午最高气温为18至19摄氏度。下周，北部多日天气晴朗、干燥。从12月30日前后起，北部地区气温将有所回升，但升温趋势较为缓慢。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/du-bao-thoi-tiet-1-1430.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fdu-bao-thoi-tiet-1-1430.jpg&q=75"></div>
 
 12月27日上午，河内天空出现奇特的云带。图：阮清春
 
@@ -2891,35 +2899,3 @@ SAWACO不仅推进内部流程数字化，还对服务处理时限作出具体�
 国家气象水文预报中心还表示，12月27日，位于胡志明市的头顿海洋气象站记录到最高水位4.4米，出现在凌晨2时15分。从12月27日傍晚至12月28日，头顿站的水位可能升至4.3至4.35米（正常水位为3.5至3.7米）。
 
 標籤：胡志明市降温、南部冷空气、天气预报、胡志明市、清晨夜间防寒、东区北面、南部东区、国家气象水文预报中心、南部气象水文台、西区
-
-
----
-### 越南正式实施暂缓出境新政策
-
-*2026-12-27 19:56*
-
-越南税务局212月5日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026号决议。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-9247432-1-9541.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>乘客在机场办理手续。图自越通社</em></p>
-
-据越通社报道，越南税务局25日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026号决议。
-
-值得注意的是，该决议允许在满足规定条件的情况下终止留存满10年及以上的税号效力；同时对部分人员暂停或临时解除暂缓出境措施，其中包括个人信息被冒用用于注册经营的情况。
-
-关于纳税申报表、发票、行政处罚及终止留存满10年及以上税号效力的政策，适用于截至2026年10月23日经税务机关确认已停止经营但尚未办理税号注销手续，或未在注册地址开展经营的纳税人。
-
-据此，适用对象在未产生纳税义务的计税期间无需提交纳税申报表；同时，若在相应期间实际未使用发票，则无需针对2022年7月1日之前的报告期编制并提交发票报告。
-
-在行政处罚方面，对于自决议生效之日起至2028年6月30日止发生的违法行为，采取申报法缴税的个体工商户和经营个人按现行规定罚款金额的15%处罚；其余自决议生效至2027年6月30日按现行标准的30%处罚，2027年7月1日至2027年12月31日按50%处罚，2028年1月1日至2028年6月30日按70%处罚。减罚政策不适用于偷税、税收欺诈行为。
-
-在暂缓出境措施方面，该决议提出了以下两项重点政策。
-
-第一，个人如已向公安机关举报、报案称其个人信息被冒用或非法用于税务登记、设立个体工商户、企业或合作社，在税务管理机关收到公安机关受理通知后，将予以考虑暂停适用或临时解除暂缓出境措施。
-
-第二，至2028年6月30日止，税务管理机关对欠缴本金税款低于规定门槛的部分情形暂停适用暂缓出境措施：经营个人、个体工商户的门槛为低于5000万越盾；已被通知未在注册地址开展经营的企业、合作社及合作社联合会的门槛为低于5亿越盾。对于出境赴海外定居的越南公民，或从越南出境前的海外定居越南人，适用的欠缴本金税款门槛为低于5000万越盾。
-
-值得注意的是，自决议生效实施之日起180天内，税务管理机关将暂停适用暂缓出境措施，以便对尚未履行纳税义务的海外定居越南人个人纳税义务进行核查比对，其中也包括欠缴本金税款达5000万越盾及以上的情形（存在偷税、税收欺诈行为的除外）。
-
-第51/2026号决议自签署之日起生效。相关政策适用至2028年6月30日止，依据决议过渡性规定继续处理的情形除外。
-
-標籤：越南税务局、第51号决议、暂缓出境政策、税收管理、纳税人、税号、海外定居越南人纳税义务、欠税金额、税务行政违法、税收欺诈

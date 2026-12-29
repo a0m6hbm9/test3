@@ -178,7 +178,7 @@ Terdahulu, Henry mengumumkan peletakan jawatannya sebagai Timbalan Presiden PDP 
 
 *2026-12-28 14:45｜Ahmad Burhanuddin*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T222926.559.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222926.559.png&q=75"></div>
 
 KOTA SAMARAHAN, 28 Dis: Ahli Dewan Undangan Negeri (ADUN) Muara Tuang, Dr Dayang Nurfizawati Abang Abdul Karim diminta mengemukakan senarai keperluan pembangunan di kawasan itu untuk diteliti dan diberi perhatian oleh Kerajaan Sarawak.
 
@@ -204,7 +204,7 @@ Beliau berharap pengalaman dan kepakaran yang dimiliki wakil rakyat berkenaan da
 
 *2026-12-28 04:17｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-28T120926.652.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-28T120926.652.png&q=75"></div>
 
 PAKAN, 28 Dis: Polis sedang mengesan individu yang dipercayai melepaskan tembakan ke arah dua premis perniagaan berasingan di daerah ini dalam dua kejadian pada malam 26 Disember dan awal pagi 27 Disember lalu.
 
@@ -529,53 +529,3 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 他与砂人联党古晋支部也将继续扎根基层，聆听居民及商家心声，并通过适当渠道向砂政府反映民意，协助解决各项民生问题。
 
 黄笃荣期许新内阁秉持专业、效率及责任感，积极落实各项施政目标，让人民不仅看到砂经济版图的改变，更能在日常生活中切实感受到发展成果。
-
-
----
-### 【气象局警报】彭柔砂多地降雨持续至明日
-
-*2026-12-28 09:10｜Bong Yi Sien*
-
-大马气象局发布持续降雨警报，预计多个地区将持续降雨，直到12月29日（星期二）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F28122026-met-msia.jpg&q=75"></div>
-
-（古晋28日讯）大马气象局发布持续降雨警报，彭亨、柔佛和砂拉越预计多个地区将持续降雨，直到12月29日（星期二）。
-
-这项警报于今日下午4时发布，受影响地区包括三马拉汉省、实文然省、古晋，以及木中省的浮刹和甲望，另外也包括斯里阿曼省的笼芽和板督。
-
-彭亨方面，受影响地区则是北根及云冰；柔佛州受影响地区包括丰盛港及哥打丁宜。
-
-气象局提醒受影响地区的民众提高警惕，留意天气变化，并做好防范措施。
-
-
----
-### 登州沿海现橙色包裹 警起获逾111公斤大麻花
-
-*2026-12-28 09:07｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F35ecbc9af53069984a6d2b4906e38793.jpeg&q=75"></div>
-
-（瓜拉登嘉楼28日讯）登嘉楼5个县的沿海地区，在12月21日至26日期间，接连发现多包神秘包裹。警方随后展开搜查行动，成功起获重达111.74公斤、估计市值高达890万令吉大麻花。
-
-警方怀疑这批毒品，或涉及跨境海上走私而非供应本地市场。
-
-登嘉楼州总警长拿督莫哈末凯里指出，执法人员共发现9个橙色大型包裹，内含180个透明及黑色小型塑胶包裹，这些包裹分别在5个县的沿海水域被发现，即马江（38.17公斤）、瓜拉登嘉楼（26.36公斤）、士兆（25.20公斤）、勿述（12.31公斤）及龙运（9.70公斤）。
-
-所有包裹具有相似包装，均以三层透明或黑色塑料包装，再放入橙色包装袋内。
-
-“第一宗发现是在2026年12月21日，由甘榜斯拉丁的村民通报，他们在马江县墨江的斯拉丁海滩沿岸，发现一个呈邮包形状的包裹。”
-
-接获投报后，登嘉楼警方随即动员毒品罪案调查组、各县警区总部、水警，以及普通行动部队第9营，并联合大马海事执法机构，在州内沿海一带加强搜寻和巡逻。
-
-莫哈末凯里周日在登嘉楼警察总部召开记者会时表示，这批被起获的毒品数量庞大，足以供应超过22万名吸毒者。
-
-警方目前援引《1952年危险毒品法令》第39B条文展开调查，一旦罪成，涉案者将面临死刑，或终身监禁，外加至少12下鞭刑。
-
-警方也不排除，南中国海海域可能被跨国贩毒集团利用，作为毒品转运或运输路线。这些包裹可能是船只在海上发生事故时意外掉落，又或者是不法分子刻意投入海中，等待接应。
-
-警方同样不排除海上可能还有其他包裹，随时会被冲上岸，因此将继续与各相关机构配合，不时展开搜寻与监控。
-
-截至目前，警方还没有逮捕任何嫌犯，也没有接获任何关于船只在登嘉楼海域发生故障或沉没的投报。
-
-警方呼吁民众，如果掌握任何有关贩毒活动的情报，请立刻拨打武吉阿曼毒品罪案调查组热线（012-208 7222），或登嘉楼毒品罪案调查组热线（011-6735 1234）提供线索。

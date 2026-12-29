@@ -126,11 +126,11 @@ Lack of end-of-life rural hospital care cost Eileen Jones time with her husband,
 
 
 ---
-### The athlete who made history 11 seconds too late
+### The Papers: Trump's 'Cuban missile crisis' condemned
 
-*2026-12-28 11:14*
+*2026-12-29 03:46*
 
-Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.
+Tuesday's papers are dominated by Donald Trump's air strikes on Cuba, and his warnings that more action may come.
 
 
 ---
