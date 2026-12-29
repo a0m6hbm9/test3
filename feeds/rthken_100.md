@@ -1,3 +1,15 @@
+### Company director arrested over Sha Tin slope collapse
+
+*2026-12-29 19:49*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883284_1_20261229191126.jpg&q=75"></div>
+
+Police said the employer allegedly failed to take any safety measures at the site. Photo: RTHK
+
+Police on Tuesday said 17 people were arrested following a fatal industrial incident in Sha Tin the day before. A 50-year-old suspected illegal worker from the mainland died after mud and rocks collapsed on him at a works site on a slope at Fu Yung Pei village on Fei Ngo Shan Road on Monday. Speaking at a press conference, senior superintendent of Kowloon East Regional Crime Headquarters Hung Ngan said a director of the company in charge of the site concerned was among those taken into custody. The 49-year-old man was arrested on suspicion of manslaughter and hiring illegal workers. Police are looking for two other company shareholders. “Our on-site investigation also revealed that the employer failed to take any measures to ensure structural and construction safety of the site, did not engage any authorised persons or registered contractors to carry out the works, and failed to provide occupational safety and health measures for the workers,” Hung said. “That may be the cause resulting in this tragedy.” Hung said five other suspected illegal workers who were believed to have been engaged in the slope works along with the victim, as well as 10 other workers at the site, were also arrested. The remaining suspect worked as the driver and assistant of the employer, he added. Police said they have not ruled out making further arrests. Assistant Director of Buildings Ella Yeung said the works were not approved by the authorities, and the Buildings Department would take law enforcement actions. She added that the authorities believed the slope collapse was caused by human factors, rather than natural causes. Assistant Principal Immigration Officer Henry Ng, meanwhile, said the department attaches great importance to combating the employment of illegal workers. “The Immigration Department has all along been closely monitoring the trend of illegal worker-related offences and taking timely enforcement action against illegal workers across different sectors, with a will to protecting job opportunities for local workers,” he said.
+
+
+---
 ### Beijing urges firms to beef up cybersecurity
 
 *2026-12-29 18:37｜Robert Yeap*
@@ -1219,15 +1231,3 @@ Japan said on Friday that the personal data of around 300,000 people may have be
 Minimum temperatures over urban areas in the morning and at night on Saturday will be around 11 degrees. Photo: RTHK
 
 The observatory issued a cold-weather warning at 4.20pm on Friday as a strong winter monsoon held sway over the coast of Guangdong and temperatures dropped by eight to 10 degrees Celsius lower than the day before. People have been advised to brace for stronger winds from the north as the weather turns colder. Minimum temperatures over urban areas in the morning and at night on Saturday will be around 11 degrees with severe cold over parts of the New Territories and on high ground. On Sunday, the urban minimum is forecast to fall to about nine degrees. The warning marks the city's third cold-weather alert this winter with the weather agency urging the public to prepare for the chill ahead. "People are advised to put on warm clothes and ensure adequate indoor ventilation," the weather forecaster said. Temperatures are expected to rebound by the middle of next week, with highs forecast to reach 23 degrees.
-
-
----
-### Mainland markets, Nikkei retreat as chip hit looks set
-
-*2026-12-25 16:30*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882835_2_20261226151638.jpg&q=75"></div>
-
-The Shenzhen Component Index ended 168 points, or 1.6 percent, down at 10,310 on Friday. File photo: RTHK
-
-Chinese mainland blue chips fell on Friday and lost 2.2 percent for the week – their worst week in two months – as the prospect of tighter US curbs on China's access to advanced AI chips and chipmaking equipment dampened risk appetite. China's blue-chip CSI300 index finished down 0.7 percent, near an 18-month low. The Shanghai Composite Index also ended almost 26 points, or 0.7 percent lower, at 3,557. The Shenzhen Component Index was 168 points, or 1.6 percent, off the mark at 10,310 while the ChiNext was 48 points, or 2.18 percent, down at 2,189. US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's access to advanced American AI chips, prompting Beijing to warn of countermeasures and raising the prospect of renewed trade tensions between the world's two biggest economies. The target of the US curbs has extended from chips to chipmaking equipment, which could make the use of computing power more costly in China and hamper growth in the country's chipmaking capacity, Huatai Securities said in a note. "Although the curbs could create long-term opportunities for domestic makers of semiconductor equipments, we're cautious in the short term," the brokerage said, advising investors to closely watch for changes in local chipmaking capital spending and orders. An index tracking China's listed chipmaking material and equipment makers slumped five percent, while China's chip and AI stocks also tumbled. Bucking the trend, stocks in China's rare earth sector gained. Sources have said Beijing is considering broad new rare earth export restrictions in retaliation for sweeping US chip restrictions. China's media, IT and consumer electronics stocks were also among the biggest losers on Friday. In Tokyo, the Nikkei ended the day down 370 points, or 0.6 percent, at 60,245 while the broader Topix fell 14 points, or 0.4 percent, to 3,910.96. AI heavyweights Advantest, Tokyo Electron and SoftBank Group together shaved 265 points off the Nikkei, accounting for the bulk of the index's decline. Of the Nikkei's 225 components, 134 declined, 88 advanced and three were unchanged. For the week, the Nikkei declined 0.4 percent while the Topix added 1.7 percent. (Agencies)

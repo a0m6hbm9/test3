@@ -22,9 +22,7 @@
 
 特朗普說：「一個敵對政權竟然在距離美國領土僅咫尺之遙、可以立即發動打擊的範圍內研發和部署這些武器，這是完全不能容忍的。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F136c%2Flive%2F85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>拼接圖片顯示一個放在架子邊緣的地球儀，旁邊是BBC記者約翰·辛普森</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F54d7%2Flive%2F71efaf90-02e0-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>左側的迪亞斯—卡內爾身穿灰色西裝外套，內搭淺藍色V領上衣，面向這張合成照片的中央；另一側則是特朗普，他身穿藍色西裝，以藍色為背景，同樣面向照片中央。</em></p>
 
 然而，一些專家質疑特朗普政府聲稱這些武器「先進」並對美國構成危險的說法。
 
@@ -88,7 +86,7 @@
 
 美國總統發動此次攻擊的理由，將在未來幾週內受到檢驗。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/54d7/live/71efaf90-02e0-11f2-93fb-ad5532332e86.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>左側的迪亞斯—卡內爾身穿灰色西裝外套，內搭淺藍色V領上衣，面向這張合成照片的中央；另一側則是特朗普，他身穿藍色西裝，以藍色為背景，同樣面向照片中央。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F54d7%2Flive%2F71efaf90-02e0-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>左側的迪亞斯—卡內爾身穿灰色西裝外套，內搭淺藍色V領上衣，面向這張合成照片的中央；另一側則是特朗普，他身穿藍色西裝，以藍色為背景，同樣面向照片中央。</em></p>
 
 圖像加註文字， 古巴總統米格爾·迪亞斯—卡內爾與美國總統特朗普
 
@@ -105,8 +103,6 @@
 不過，自特朗普重返白宮以來，他一直樂於採取這種姿態：威脅對手，在海外展示美國實力，同時令敵友都無法確定他下一步會採取甚麼行動。
 
 、繼委內瑞拉和伊朗之後，這已是他今年發動的第三次重大軍事攻擊。他似乎深信，再次攻擊另一個國家，將進一步鞏固他作為一名強勢、能夠影響世界局勢的美國總統的政治遺產，讓全球事務留下他的印記。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 特朗普週一發表講話時，沒有顯示自己擔心攻擊古巴會損害其在美國國內的政治地位。此前，選民對伊朗戰爭感到不滿已歷史性重挫共和黨在中期選舉的成績。
 
@@ -126,7 +122,7 @@
 
 一名熟悉相關討論的消息人士表示，近幾星期美國官員內部討論古巴問題時，部分人認為試圖將古巴領導人趕下台最終可能適得其反。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b6f1/live/d7770ca0-02e0-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴哈瓦那國家議會大廈的景象，一面古巴國旗在風中飄揚；前景中，一輛紅色老爺車行駛在空蕩的街道上，正朝著鏡頭駛來。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb6f1%2Flive%2Fd7770ca0-02e0-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>古巴哈瓦那國家議會大廈的景象，一面古巴國旗在風中飄揚；前景中，一輛紅色老爺車行駛在空蕩的街道上，正朝著鏡頭駛來。</em></p>
 
 圖像加註文字， 特朗普聲稱，古巴正在研發無人機和導彈，對美國構成「全新而致命的威脅」。
 
@@ -174,8 +170,6 @@
 
 特朗普（Donald Trump；川普）表態拒絕簽署國會通過的晶片出口管制法案，卻又不願否決。他強調美中關係與農民利益優先，並把台灣晶片說成「中國（台灣！）製造」。他是否真正在意的是短期貿易成果與稀土槓桿？而台灣是否被當成美中談判的籌碼？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
 美國總統特朗普（Donald Trump；川普）27日在Truth Social發文，拒絕簽署國會幾乎全票通過的《2026年出口管制現代化法案》，卻又不願動用否決權，意圖讓法案自動成為法律。
 
 這種「不簽也不否決」的態度在全球金融科技圈及美國政壇引發爭議。
@@ -192,17 +186,17 @@
 
 特朗普最新發言強調，中國原本準備大幅增加對美國農產品的採購，卻因為這項「充滿敵意」的立法而猶豫。這種說法把焦點從國家安全拉回經濟與農民利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F136c%2Flive%2F85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>拼接圖片顯示一個放在架子邊緣的地球儀，旁邊是BBC記者約翰·辛普森</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F54d7%2Flive%2F71efaf90-02e0-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>左側的迪亞斯—卡內爾身穿灰色西裝外套，內搭淺藍色V領上衣，面向這張合成照片的中央；另一側則是特朗普，他身穿藍色西裝，以藍色為背景，同樣面向照片中央。</em></p>
 
 許多評論認為，特朗普選擇「不簽也不否決」，既避開與國會正面衝突，又向北京釋出「這不是我的主張」的訊號。
 
-據此，新加坡南洋理工大學助理教授駱明輝（Dylan Loh）向BBC中文指出，北京的警告與反制威脅「在一定程度上產生了影響」，但更強的驅動力是「保護更廣泛的美中關係，並讓它維持在更可預測、較正常的軌道上」。
+據此，新加坡南洋理工大學副教授駱明輝（Dylan Loh）向BBC中文指出，北京的警告與反制威脅「在一定程度上產生了影響」，但更強的驅動力是「保護更廣泛的美中關係，並讓它維持在更可預測、較正常的軌道上」。
 
 中國專家、日本東京國際基督教大學（ICU）教授史蒂芬·奈吉（Stephen R. Nagy）則告訴BBC中文說：「兩個因素都在起作用，但我會把經濟自身利益的權重看得更重。」
 
 奈吉分析，北京的警告給特朗普提供了掩護，但真正驅動他算計的，是美國國內農業遊說團體以及短期貿易方面的考量。國家安全對他而言，排在那些他能在國內推銷的『交付成果』之後。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f965/live/d542c590-e275-11f1-b639-73d1df360b76.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一個中國國旗和美國國旗，中間是英偉達晶片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff965%2Flive%2Fd542c590-e275-11f1-b639-73d1df360b76.jpg.webp&q=75"></div><p align="center"><em>一個中國國旗和美國國旗，中間是英偉達晶片</em></p>
 
 圖像加註文字， 輝達（Nvidia；英偉達）公司設計的晶片成為此次美中科技戰的核心。
 
@@ -260,7 +254,7 @@
 
 百老匯音樂劇《漢密爾頓》原計劃2027年赴中國北京、上海等地巡演，但劇組日前宣佈演出未獲批，香港檔期亦被取消。當局未有告知原因。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e215/live/cf7d7980-033a-11f2-b86e-07ac77ba2ecb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2016年6月12日，紐約市比肯劇院（The Beacon Theatre），《漢密爾頓》（Hamilton）林-曼努埃爾·米蘭達（Lin-Manuel Miranda）在第70屆東尼獎（Tony Awards）頒獎典禮上登台演出。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe215%2Flive%2Fcf7d7980-033a-11f2-b86e-07ac77ba2ecb.jpg.webp&q=75"></div><p align="center"><em>2016年6月12日，紐約市比肯劇院（The Beacon Theatre），《漢密爾頓》（Hamilton）林-曼努埃爾·米蘭達（Lin-Manuel Miranda）在第70屆東尼獎（Tony Awards）頒獎典禮上登台演出。</em></p>
 
 紐約百老匯（Broadway）知名音樂劇《漢密爾頓》（Hamilton；漢彌爾頓／咸美頓）正在全球巡演，原計劃明年赴中國北京、上海、香港等城市，但劇組日前宣佈中國大陸演出未獲批，香港檔期亦被取消。當局未有告知原因。
 
@@ -270,7 +264,7 @@
 
 有學者向BBC中文分析，音樂劇主題涉及美國獨立革命或是其中一個因素。而香港跟隨則或反映當局「顧忌」，「不敢違背內地的決定」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3c90/live/07663800-033b-11f2-b86e-07ac77ba2ecb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2016年6月12日，紐約市比肯劇院（The Beacon Theatre），《漢密爾頓》（Hamilton）林-曼努埃爾·米蘭達（Lin-Manuel Miranda）在第 70 屆東尼獎（Tony Awards）頒獎典禮上登台演出。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3c90%2Flive%2F07663800-033b-11f2-b86e-07ac77ba2ecb.jpg.webp&q=75"></div><p align="center"><em>2016年6月12日，紐約市比肯劇院（The Beacon Theatre），《漢密爾頓》（Hamilton）林-曼努埃爾·米蘭達（Lin-Manuel Miranda）在第 70 屆東尼獎（Tony Awards）頒獎典禮上登台演出。</em></p>
 
 圖像加註文字， 《漢密爾頓》（Hamilton）由主演林-曼努埃爾·米蘭達（Lin-Manuel Miranda）創作。
 
@@ -292,7 +286,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 現居英國的文化評論人鄧正健向BBC中文指出，國際巡演籌備時期以年計，當中涉及複雜的財務、物流和市場安排。突然取消的決定不只影響門票收入，亦對團隊製作成本、演出者和工作人員的生計造成打擊。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/44e7/live/30f21b30-0340-11f2-91ee-c9bb32642433.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F44e7%2Flive%2F30f21b30-0340-11f2-91ee-c9bb32642433.jpg.webp&q=75"></div>
 
 圖像加註文字， 《漢密爾頓》歌頌民主制度及美國成功。
 
@@ -310,7 +304,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 上海文廣演藝集團與上海廣播電視台也有參與運營該次《悲慘世界》在華演出。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3f69/live/03c78d70-033b-11f2-b86e-07ac77ba2ecb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>《悲慘世界（孤星淚）》劇照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3f69%2Flive%2F03c78d70-033b-11f2-b86e-07ac77ba2ecb.jpg.webp&q=75"></div><p align="center"><em>《悲慘世界（孤星淚）》劇照</em></p>
 
 圖像加註文字， 鄧正健認為，《悲慘世界（孤星淚）》雖然講及革命及人民抗爭，但主題更多呈現「大時代的個人道德命題」。
 
@@ -330,7 +324,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 2027年7月將是英國向中國移交香港主權30週年。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6d2b/live/ed667cd0-033a-11f2-b86e-07ac77ba2ecb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2021年5月16日，位於西九龍文化區的香港故宮文化博物館與 M+ 博物館（左）的鳥瞰景象。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6d2b%2Flive%2Fed667cd0-033a-11f2-b86e-07ac77ba2ecb.jpg.webp&q=75"></div><p align="center"><em>2021年5月16日，位於西九龍文化區的香港故宮文化博物館與 M+ 博物館（左）的鳥瞰景象。</em></p>
 
 圖像加註文字， BBC中文向西九文化區管理局查詢撤回檔期原因，獲回覆「不評論個別節目或個案」。
 
@@ -388,7 +382,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 賽事主辦方表示，儘管兩個版本的措辭不同，但原意都是要求跑手配備能夠在緊急情況下提供電力的行動電源。他們認為，陳霖的裝置不支援無線充電，因此在沒有充電線的情況下，便無法發揮這項功能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F136c%2Flive%2F85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>拼接圖片顯示一個放在架子邊緣的地球儀，旁邊是BBC記者約翰·辛普森</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F54d7%2Flive%2F71efaf90-02e0-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>左側的迪亞斯—卡內爾身穿灰色西裝外套，內搭淺藍色V領上衣，面向這張合成照片的中央；另一側則是特朗普，他身穿藍色西裝，以藍色為背景，同樣面向照片中央。</em></p>
 
 然而，陳霖質疑，為何賽事人員沒有在比賽較早階段指出這個問題。
 
@@ -434,7 +428,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 此外，今年台灣也舉行四年一度的九合一選舉，選舉結果牽動2028年各政黨總統大選佈局。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/96fe/live/122f85b0-c6c4-11f1-9b46-7b2f89ed4491.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>台灣總統賴清德（右二）與國防部長顧立雄（右三）於高雄左營軍港視察漢光演習。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F96fe%2Flive%2F122f85b0-c6c4-11f1-9b46-7b2f89ed4491.jpg.webp&q=75"></div><p align="center"><em>台灣總統賴清德（右二）與國防部長顧立雄（右三）於高雄左營軍港視察漢光演習。</em></p>
 
 圖像加註文字， 台灣政府近年持續關注中國海上力量的發展與活動。圖為台灣總統賴清德（右二）與國防部長顧立雄（右三）於高雄左營軍港視察漢光演習。
 
@@ -445,8 +439,6 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 5月底，日本與菲律賓啟動專屬經濟區（EEZ）及大陸礁層劃界談判後， 中國海警以「執法巡查」名義進入台灣東部海域 ，並宣稱相關行動將「常態化」。8月， 疑似中國海上民兵的漁船也首次被發現在當地活動 。
 
 台灣東部海域是連接西太平洋的重要戰略空間。軍事專家分析，北京試圖透過海上活動強化海洋權益主張，並測試台灣及周邊國家的反應。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 值得留意的是，11月前後，美方智庫與台灣國安單位曾指，中國解放軍在西太平洋及台灣周邊進行未對外預告的大規模海上兵力集結與演練。這場被外界稱為「無聲軍演」的軍事活動，中方並未否認，但反對「渲染操作」。
 
@@ -460,11 +452,11 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 隨著美國新一屆國會將於2027年1月上任，外界關注國會是否進一步施壓特朗普政府放行軍售。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwj1fj.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 2026年終回顧：兩岸四地走過的一年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwj1fj.jpg.webp&q=65"></div><p align="center"><em>音頻加註文字， 2026年終回顧：兩岸四地走過的一年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0p3vy7z.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 台灣城鎮韌性演習首次加入「斷網半小時」 模擬台海戰時通訊受限情境</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0p3vy7z.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 台灣城鎮韌性演習首次加入「斷網半小時」 模擬台海戰時通訊受限情境</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4db6/live/964f53c0-34a7-11f1-b260-d5e483232ace.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>「鄭習會」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4db6%2Flive%2F964f53c0-34a7-11f1-b260-d5e483232ace.jpg.webp&q=75"></div><p align="center"><em>「鄭習會」</em></p>
 
 圖像加註文字， 今年4月，中國國民黨主席鄭麗文訪問北京並與中國國家主席習近平會面。
 
@@ -486,7 +478,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 中國國台辦則否認相關指控，批評民進黨政府編造「跨境鎮壓」敘事，藉此製造寒蟬效應、煽動兩岸對立。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0p2k1rz.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 民進黨執政十年 兩岸官方如何溝通？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0p2k1rz.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 民進黨執政十年 兩岸官方如何溝通？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Feb18%2Flive%2F752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp&q=75"></div><p align="center"><em>沈伯洋參與選前造勢活動。</em></p>
 
@@ -506,7 +498,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 今年台灣政府收緊陸配參選資格認定，要求自繳交喪失中國大陸戶籍證明起算滿10年，才能登記參選，引發參政權與國家安全之間的爭論。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06bc/live/b968be70-df3b-11f1-b441-2b33b063138f.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>黃仁勳</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F06bc%2Flive%2Fb968be70-df3b-11f1-b441-2b33b063138f.jpg.webp&q=75"></div><p align="center"><em>黃仁勳</em></p>
 
 圖像加註文字， 黃仁勳在台北逛夜市，往往吸引大批媒體和民眾。
 
@@ -544,15 +536,13 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 這一年， 前總理朱鎔基逝世 、 尼泊爾—西藏發生嚴重泥石流 ，以及 北京「中國尊」遭小型飛機撞擊 等事件，亦引發社會關注。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwj1fj.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 2026年終回顧：兩岸四地走過的一年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwj1fj.jpg.webp&q=65"></div><p align="center"><em>音頻加註文字， 2026年終回顧：兩岸四地走過的一年</em></p>
 
 2026年，中國高層反腐風暴持續升級，軍方和地方政壇都有人物落馬。
 
 1月24日，中國國防部宣布，中央軍委副主席 張又俠及軍委聯合參謀部參謀長劉振立因涉嫌嚴重違紀違法受查 。11月下旬，原中共中央政治局委員、上海市委書記 陳吉寧亦落馬 。
 
 中共十八大以來，全國紀檢監察機關累計立案810.5萬件，處分792.2萬人，包括963名中管幹部。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 隨着2027年下半年中共二十一大臨近，反腐被放在下一輪最高層人事布局的背景下理解。習近平屆時預計將尋求第四個五年任期，如何在維持個人權力主導地位的同時安排下一代官員，將成為觀察中國政治走向的重要切入點。
 
@@ -660,7 +650,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 赫格塞斯其後發放了一輯三張照片，似乎顯示著一處儲物室和一些無人機，但他並未提供照片拍攝地點的任何資料，也沒有詳細說明照片中的內容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F136c%2Flive%2F85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>拼接圖片顯示一個放在架子邊緣的地球儀，旁邊是BBC記者約翰·辛普森</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F54d7%2Flive%2F71efaf90-02e0-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>左側的迪亞斯—卡內爾身穿灰色西裝外套，內搭淺藍色V領上衣，面向這張合成照片的中央；另一側則是特朗普，他身穿藍色西裝，以藍色為背景，同樣面向照片中央。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F87e0%2Flive%2F865db780-0298-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>赫格塞斯發佈的疑似無人機照片（28/12/2026發佈）</em></p>
 
@@ -960,7 +950,7 @@ BBC駐古巴記者威爾·格蘭特（Will Grant）報導，社交媒體上流�
 
 有專家警告，目前的資料外洩浪潮只屬第一波網絡攻擊，未來或會出現針對金融機構的第二波攻勢。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/39bb/live/94e80810-026a-11f2-a480-7960d0b593a5.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2024年11月15日，人們正在使用電腦參加香港網絡安全攻防演練。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F39bb%2Flive%2F94e80810-026a-11f2-a480-7960d0b593a5.jpg.webp&q=75"></div><p align="center"><em>2024年11月15日，人們正在使用電腦參加香港網絡安全攻防演練。</em></p>
 
 圖像來源， Vernon Yuen/Nexpher Images via Getty Images
 
@@ -976,7 +966,7 @@ BBC駐古巴記者威爾·格蘭特（Will Grant）報導，社交媒體上流�
 
 此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3456/live/067f71e0-01c4-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>手機螢幕上顯示AI應用程式Grok、Claude、Meta AI等。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3456%2Flive%2F067f71e0-01c4-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>手機螢幕上顯示AI應用程式Grok、Claude、Meta AI等。</em></p>
 
 圖像來源， Matteo Della Torre/NurPhoto via Getty Images
 
@@ -985,8 +975,6 @@ BBC駐古巴記者威爾·格蘭特（Will Grant）報導，社交媒體上流�
 當中，涉及黑客入侵的通報有171宗，按年增加一倍，亦佔整體近一半。
 
 數十個機構都受到波及，包括政府部門、公營機構、金融保險、大專院校、醫院、航空公司、網購平台、生活百貨等一一失守，涵蓋各個範疇。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 香港創新科技及工業局局長孫東上月在記者會上表示，「全球網絡安全形勢急劇惡化，」而香港與全球一樣，正遭受到前所未有的瘋狂網絡攻擊，並形容這波網絡攻擊「來勢洶洶」。
 
@@ -998,7 +986,7 @@ BBC駐古巴記者威爾·格蘭特（Will Grant）報導，社交媒體上流�
 
 賴灼東指，過去需要掌握較高技術才能進行網絡攻擊，但在AI發展成熟的情況下，只需要進行簡單的指令，便可以自動執行網絡攻擊的工作，除了傳統的黑客外，也讓一些對於黑客攻擊（hacking）有興趣但缺乏技術的人，「執行到他們的任務。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2dbf/live/9f8d1db0-01c4-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年2月23日，人們在恒生銀行前的馬路經過。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2dbf%2Flive%2F9f8d1db0-01c4-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年2月23日，人們在恒生銀行前的馬路經過。</em></p>
 
 圖像來源， Sawayasu Tsuji/Getty Images
 
@@ -1008,7 +996,7 @@ BBC駐古巴記者威爾·格蘭特（Will Grant）報導，社交媒體上流�
 
 賴灼東表示，在最壞的情況下，「可能是電力廠、運輸系統、銀行、甚至香港政府的『智方便』系統，如果遭到入侵了，後果會如何呢？」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/668f/live/f0eb58c0-01c4-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年1月11日，中國重慶的宜家家居，店外有一名男子和一名女子。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F668f%2Flive%2Ff0eb58c0-01c4-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2026年1月11日，中國重慶的宜家家居，店外有一名男子和一名女子。</em></p>
 
 圖像來源， Cheng Xin/Getty Images
 
@@ -1020,7 +1008,7 @@ BBC駐古巴記者威爾·格蘭特（Will Grant）報導，社交媒體上流�
 
 相比起傳統的廣發式詐騙，騙徒會利用外洩的個人資料，精準地掌握事主的姓名、地址、身份證、購買記錄、醫療記錄等資料，再冒充相關機構的職員及客戶服務人員，在來電或通訊聯絡中令事主誤以為真，從而進行轉帳、交出銀行資料。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0l1vcmm.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 身陷百萬騙局：新「港漂」、大陸學生為何成為電信詐騙目標？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0l1vcmm.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 身陷百萬騙局：新「港漂」、大陸學生為何成為電信詐騙目標？</em></p>
 
 方保僑指，目前香港處於幾乎每個人的資料都已外洩的狀態，「差別只是外洩的資料有多少，究竟是只有姓名、地址、電郵，還是有我的銀行記錄、股票記錄、購物記錄、護照？」
 
@@ -1028,7 +1016,7 @@ BBC駐古巴記者威爾·格蘭特（Will Grant）報導，社交媒體上流�
 
 賴灼東提醒市民，提供個人資料時應提高意識，「不應該是所有資料都提供」，不要低估詐騙的程度，「不要幫詐騙集團去拼湊了這幅拼圖出來。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0cc9/live/e8fa2780-01c5-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>香港立法會外</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0cc9%2Flive%2Fe8fa2780-01c5-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>香港立法會外</em></p>
 
 圖像加註文字， 香港政府向立法會提出修訂《私隱條例》，以加強規管網絡安全。
 
@@ -1064,9 +1052,9 @@ BBC駐古巴記者威爾·格蘭特（Will Grant）報導，社交媒體上流�
 
 BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會不會比任何人預想的還要更快到來？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6fb2/live/287d2020-fe00-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一張合成影像，顯示一個地球儀位於層架邊緣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6fb2%2Flive%2F287d2020-fe00-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，顯示一個地球儀位於層架邊緣</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ca1b/live/724a19b0-fe00-11f1-83aa-1be806eb3ef7.png.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fca1b%2Flive%2F724a19b0-fe00-11f1-83aa-1be806eb3ef7.png.webp&q=75"></div>
 
 過去60年我為BBC報導國際事務，如果說，這個經歷教會了我一件最重要的事，那就是不要以為明天必然會和昨天一樣。世界可能在毫無預警的情況下徹底改變。
 
@@ -1084,13 +1072,11 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 記者會由東德電視台現場直播，消息迅速傳遍東西德。當有人問他，民眾何時可以開始申請前往西德時，他翻查手上的文件，隨即脫口而出：「Unverzüglich」——「立即」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
 不久後，數以千計東德居民開始湧向邊境檢查站。
 
 沙波斯基那場措辭失當的宣布發表後短短數小時，柏林圍牆便不再是東西德之間的屏障。人們爬上圍牆，在牆頂跳舞慶祝。到了翌晚，我也成為他們的一員。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/669f/live/c0bfeff0-fe02-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>1989年11月9日，德國年輕人拿著鐵鎚與鑿子，敲打其中一段柏林圍牆。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F669f%2Flive%2Fc0bfeff0-fe02-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>1989年11月9日，德國年輕人拿著鐵鎚與鑿子，敲打其中一段柏林圍牆。</em></p>
 
 圖像加註文字， 柏林圍牆的倒塌讓許多人感到意外。
 
@@ -1138,7 +1124,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 按照薄熙來當年對我所說的話，這正是中國領導層缺乏安全感的原因。他們既擔心基層民眾的抗議，也對最高權力層內部的反對勢力感到不安。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p07bxm5f.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 一場學生運動，為何以武力鎮壓結尾？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp07bxm5f.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 一場學生運動，為何以武力鎮壓結尾？</em></p>
 
 1989年5月的天安門示威令中國陷入長達數星期的癱瘓。中國領導人鄧小平直到派遣軍隊在6月4日進行屠殺後，才重新掌握局勢。（如今，親中宣傳人士經常聲稱，這場屠殺是西方媒體捏造的。事實並非如此：那個可怕的晚上， 我就在天安門廣場和長安街 ，親眼目睹數十人在我面前被殺。）
 
@@ -1146,7 +1132,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 試想，如果普里戈津的部隊當時繼續向莫斯科進發，結果又會如何？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fafb/live/1d22a4d0-fe04-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>俄羅斯總統普京與中國國家主席習近平於2026年11月在亞太經濟合作會議（APEC）峰會上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffafb%2Flive%2F1d22a4d0-fe04-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>俄羅斯總統普京與中國國家主席習近平於2026年11月在亞太經濟合作會議（APEC）峰會上。</em></p>
 
 圖像加註文字， 普京與習近平皆未指定接班人。
 
@@ -1236,7 +1222,7 @@ BBC已聯絡 Megaspeed 及 Nvidia 尋求回應。
 
 警方表示：「涉及這些公司的案件複雜且具有跨國性，牽涉多個司法管轄區的多名個人及多家公司。」警方並補充說，調查仍在進行。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/18fc/live/74cef8a0-025a-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2024年6月2日，台灣台北，Nvidia行政總裁黃仁勳在2024年台北國際電腦展（COMPUTEX 2024）發表主題演講後，向一名支持者打招呼，中國女商人黃樂（Alice Huang）在旁觀看。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F18fc%2Flive%2F74cef8a0-025a-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2024年6月2日，台灣台北，Nvidia行政總裁黃仁勳在2024年台北國際電腦展（COMPUTEX 2024）發表主題演講後，向一名支持者打招呼，中國女商人黃樂（Alice Huang）在旁觀看。</em></p>
 
 圖像加註文字， Megaspeed的黃樂與Nvidia行政總裁黃仁勳。
 
@@ -1282,7 +1268,7 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 但這些技術簡單的玩具，究竟有甚麼魅力，令孩子、家長以至成年愛好者都如此渴望入手？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4a36/live/c5aa0910-029e-11f2-b462-6bbda1ac84cb.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>圖表顯示各類玩具銷售額的增長情況：軟膠玩具（Squishy toys）及貼紙增長 45%；積木套裝（Building sets）年初至今增長 32%；可動人偶及其配件增長 17%；傳統遊戲增長 17%；毛絨玩具增長 11%；戶外與運動玩具增長 9%；青少年電子產品增長 9%；車輛玩具增長 7%；遊戲及拼圖則下滑 1%。資料來源：Circana、Getty 與樂高（Lego）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a36%2Flive%2Fc5aa0910-029e-11f2-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>圖表顯示各類玩具銷售額的增長情況：軟膠玩具（Squishy toys）及貼紙增長 45%；積木套裝（Building sets）年初至今增長 32%；可動人偶及其配件增長 17%；傳統遊戲增長 17%；毛絨玩具增長 11%；戶外與運動玩具增長 9%；青少年電子產品增長 9%；車輛玩具增長 7%；遊戲及拼圖則下滑 1%。資料來源：Circana、Getty 與樂高（Lego）</em></p>
 
 來自唐卡斯特（Doncaster）、24歲的柯林斯表示，女兒喜歡軟膠玩具帶來的「感官體驗」，也喜歡它們「非常難獲得」這一點。
 
@@ -1304,7 +1290,7 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 黛比說：「我的兒子患有專注力不足及過度活躍症（ADHD），這些玩具真的有助他透過雙手活動。他的聖誕願望清單上只有這一樣東西，而且他相信聖誕老人真的存在。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2ca8/live/1034c3c0-fec2-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一個小男孩手裡拿著一個閃閃發光的綠色餃子造型玩具，他用手指輕輕捏著它，玩具柔軟的表層內，亮粉在光線下閃爍著光芒；男孩神情專注，流露好奇的神色。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2ca8%2Flive%2F1034c3c0-fec2-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一個小男孩手裡拿著一個閃閃發光的綠色餃子造型玩具，他用手指輕輕捏著它，玩具柔軟的表層內，亮粉在光線下閃爍著光芒；男孩神情專注，流露好奇的神色。</em></p>
 
 圖像加註文字， Crazy Fun的軟膠餃子玩具採用盲盒包裝，這意味著消費者在購買並拆開產品之前，無法預知會拿到什麼顏色。
 
@@ -1332,7 +1318,7 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 金表示：「人們通常會有節奏地反覆擠壓玩具，而這有助調節呼吸，令呼吸變得更有規律。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/377f/live/664707d0-ff00-11f1-9fa6-cf13276c3d88.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>夏洛特·貝茨手裡拿著幾個軟膠玩具，身旁的大塑膠盒裡也裝著其他玩具。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F377f%2Flive%2F664707d0-ff00-11f1-9fa6-cf13276c3d88.jpg.webp&q=75"></div><p align="center"><em>夏洛特·貝茨手裡拿著幾個軟膠玩具，身旁的大塑膠盒裡也裝著其他玩具。</em></p>
 
 圖像加註文字， 25 歲的夏洛特·貝茨發現，軟膠玩具有讓人平靜下來的效果。
 
@@ -1342,7 +1328,7 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 貝茨說：「擠壓這些玩具能讓我的注意力集中在這個動作上。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4632/live/00ebb4b0-febc-11f1-b629-6b90790b66f4.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一組色彩鮮豔的軟膠紓壓玩具，陳列在兩個透明藍色的層架上。這些玩具包括粉嫩色系的貓咪、冰淇淋甜筒、彩虹冰棒、多層蛋糕、帶有亮粉的藍色方塊，以及粉紅色、紫色和橘色的球體。左側堆疊著兩個黑色的 NeeDoh 盒裝，其中包含一個彩虹色的「Nice-Sicle」冰棒造型軟膠玩具。整個展示架靠著一面素淨的白牆。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4632%2Flive%2F00ebb4b0-febc-11f1-b629-6b90790b66f4.jpg.webp&q=75"></div><p align="center"><em>一組色彩鮮豔的軟膠紓壓玩具，陳列在兩個透明藍色的層架上。這些玩具包括粉嫩色系的貓咪、冰淇淋甜筒、彩虹冰棒、多層蛋糕、帶有亮粉的藍色方塊，以及粉紅色、紫色和橘色的球體。左側堆疊著兩個黑色的 NeeDoh 盒裝，其中包含一個彩虹色的「Nice-Sicle」冰棒造型軟膠玩具。整個展示架靠著一面素淨的白牆。</em></p>
 
 圖像加註文字， 夏洛特·貝茨的一些軟膠玩具——她收集了大約150個。
 
@@ -1382,7 +1368,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 2026年有哪些大事與瞬間讓你印象深刻？這一年，中美領導人前所未有地四度會面，中國軍政高層劇烈洗牌；港澳法庭寫下多個關鍵國安案判決；宏福苑大火後的這一年，人們在傷痕中持續尋找公義。與此同時，也有一些令人振奮的時刻。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0pwj1fj.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0pwj1fj.jpg&q=75"></div>
 
 2026年的中國大陸、台灣、香港、澳門，有哪些大事與瞬間讓你印象深刻？
 
@@ -1420,7 +1406,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 一種誕生於20年前、名為「殺馬特」的文化正在重新流行。這是中國南方工廠青年在城市邊緣創造出的流行文化——「殺馬特」取自英文單詞「Smart」的諧音，意為追求時髦、有型。身處不同的時代，今天的年輕人又重新豎起頭髮。通過成為「殺馬特」，他們在表達什麼？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0ptx6my.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ptx6my.jpg&q=75"></div>
 
 戴上顏色鮮豔、造型誇張的假髮，年輕人們湧入城市的俱樂部，跟隨世紀初的歌曲唱跳。一種誕生於20年前、名為「殺馬特」的文化正在中國重新流行。
 
@@ -1481,8 +1467,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 *2026-12-24 00:19｜凱蒂·西爾弗（Katie Silver）*
 
 專家警告，現有的漏洞和海關執法面臨的挑戰，將削弱美國限制向中國銷售晶片的努力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 世界各國紛紛譴責美國進一步限制向海外銷售最強大人工智能（artificial intelligence, AI；人工智慧）芯片（晶片）的計劃。
 
@@ -1606,7 +1590,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa59a%2Flive%2F8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp&q=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
 
 中美科技競爭持續升溫，美國國會一致通過一項收緊先進晶片出口管制的法案。眾議院當地時間週一（12月21日）以331票贊成、零票反對通過法案，參議院前一天已一致表決通過。
 
@@ -1620,7 +1604,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 美國克里斯多福紐波特大學（Christopher Newport University）政治學副教授孫太一向BBC中文表示，華盛頓的最新措施如果得到嚴格落實，短期內可能增加中國先進製程晶片的生產成本，延緩產能擴張；但中長期也會進一步強化中國半導體產業自主研發和國產替代的動力。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac24/live/ff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>一顆晶片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fac24%2Flive%2Fff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一顆晶片</em></p>
 
 國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
 
@@ -1644,7 +1628,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 他解釋，過去兩年，中美逐漸形成一種相互制衡的局面：雙方都掌握足以對對方經濟造成重大打擊的籌碼，因此不敢輕易全面升級衝突。但這種戰略層面的相互穩定，並不代表局勢穩定，反而可能令雙方在戰術層面上採取更具冒險性的做法。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0a76/live/0b2c7d90-fd42-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美國和中國國旗，中間是AI插圖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0a76%2Flive%2F0b2c7d90-fd42-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>美國和中國國旗，中間是AI插圖</em></p>
 
 如果這些措施正式立法，北京可能會尋求新的方式向美國作出報復。
 
@@ -1674,7 +1658,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 美國國會通過法案，禁止中國汽車進口與銷售至2042年，以保護本土車廠。法案送交給特朗普決定是否簽署生效。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 圖像加註文字， 中國汽車製造商給西方競爭對手施加了巨大壓力。
 
@@ -1694,7 +1678,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 發言人表示，這項禁令「違反市場經濟與公平競爭原則，是典型的保護主義與經濟脅迫」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0lk4lmz.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 中國電動車產業為何崛起？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0lk4lmz.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國電動車產業為何崛起？</em></p>
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
 
@@ -1720,7 +1704,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 美中元首在G20峰會期間展現友好姿態，但並未實現重大突破。分析指出，雙方結構性分歧難解，關係前景仍充滿不確定性。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7c79/live/d9647400-f938-11f1-a11e-7d1d67700488.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>習近平和特朗普在G20上對話</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7c79%2Flive%2Fd9647400-f938-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>習近平和特朗普在G20上對話</em></p>
 
 美國總統特朗普（Donald Trump，川普）與中國國家主席習近平在邁阿密舉行的二十國集團（G20）峰會期間再次會面。從特朗普公開表達對習近平的尊重，到兩人舉行私人晚宴，雙方在峰會期間展現友好姿態。
 
@@ -1744,7 +1728,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 貿易休戰安排涉及美國對華關稅、中國稀土出口限制，以及部分農產品貿易等問題。儘管雙方此前透過談判緩和部分經貿摩擦，但在先進半導體出口、關鍵礦產供應及貿易限制等領域，分歧依然存在。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6a4/live/ce3439d0-f938-11f1-a6e4-e9bb739c70df.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>習近平和特朗普對視</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc6a4%2Flive%2Fce3439d0-f938-11f1-a6e4-e9bb739c70df.jpg.webp&q=75"></div><p align="center"><em>習近平和特朗普對視</em></p>
 
 據美聯社報道，習近平是這次峰會唯一獲特朗普安排單獨晚宴的外國領導人。
 
@@ -1764,7 +1748,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 習近平則強調，人工智能及超級智能都應以人為本，成為人類可控、可信的工具，並呼籲加強國際科技合作。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3a33/live/b90826c0-f938-11f1-a6e4-e9bb739c70df.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>習近平和特朗普面對鏡頭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3a33%2Flive%2Fb90826c0-f938-11f1-a6e4-e9bb739c70df.jpg.webp&q=75"></div><p align="center"><em>習近平和特朗普面對鏡頭</em></p>
 
 中方稱，特朗普表示美國願意向中國出口更多晶片，雙方同意在晶片領域開展合作，實現互利共贏。
 
@@ -1780,7 +1764,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 他還說：「如果不處理核心的結構性問題，單靠最高領導人之間的私人交情，長遠而言將難以維持。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c9f1/live/161038d0-f939-11f1-a6e4-e9bb739c70df.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>G20會場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc9f1%2Flive%2F161038d0-f939-11f1-a6e4-e9bb739c70df.jpg.webp&q=75"></div><p align="center"><em>G20會場</em></p>
 
 新加坡國立大學政治學副教授莊嘉穎認為，這次會晤雖然沒有取得重大突破，但兩國領導人願意繼續接觸，本身仍具有一定意義。
 

@@ -1,8 +1,18 @@
+### Fact check: Old videos falsely linked to US attack on Cuba
+
+*2026-12-29 11:51*
+
+Viral social media posts claim to show US strike on Cuba, featuring footage of explosions and burning streets. But the videos were filmed elsewhere.
+
+標籤：World
+
+
+---
 ### 5 global economic risks in 2027
 
 *2026-12-29 11:42*
 
-2026 exposed major cracks in energy, trade, inflation, AI and government debt. Will the new year bring the turnaround the world needs, or the moment something finally gives?
+Major cracks in energy, trade, inflation, AI and government debt were exposed in 2026. Will the new year bring the turnaround the world needs, or will something finally give?
 
 標籤：Business
 
@@ -183,16 +193,6 @@ The US president said he had authorized a 'precision' strike on a key Cuban nava
 *2026-12-28 05:02*
 
 India's banking sector is facing mounting cybersecurity concerns. Saraswat Bank has suspended its digital services following a cyber incident, while Axis Bank has also reported a security breach.
-
-標籤：News
-
-
----
-### US: Trump rejects export controls bill on AI chips, but allows passage
-
-*2026-12-28 04:52*
-
-Trump said the new legislation aimed at restricting China's access to advanced microchips was "bad and dangerous" for the US and its national security.
 
 標籤：News
 

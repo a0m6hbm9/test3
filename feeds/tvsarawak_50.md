@@ -172,38 +172,6 @@ Menurutnya, usaha berkenaan penting bagi membangunkan modal insan berkualiti yan
 
 
 ---
-### Lepas jawatan demi menjaga imej dan reputasi parti
-
-*2026-12-28 11:55｜Izzah Kamilah Yunus*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T185155.790.png&q=75"></div>
-
-KUCHING, 28 Dis: Keputusan Datuk Henry Harry Jinep melepaskan jawatan sebagai Timbalan Presiden Parti Demokratik Progresif (PDP) dibuat bagi menjaga imej dan reputasi parti susulan pelantikan Datuk Dr Penguang Manggil sebagai menteri penuh dalam Kabinet Sarawak baharu.
-
-Henry berkata, keputusan itu juga bertujuan memberi ruang kepada Penguang mengambil alih kedudukan kepimpinan parti agar dapat bekerjasama dengan Presiden PDP, Datuk Seri Tiong King Sing dalam memperkukuh organisasi berkenaan.
-
-“Untuk menjaga imej dan reputasi parti, saya mengundur diri bagi memberi peluang kepada menteri penuh, Datuk Dr Penguang Manggil (Menteri Pelancongan, Seni dan Budaya) untuk mengambil alih pucuk pimpinan supaya beliau mempunyai platform yang kukuh sebagai menteri penuh, sekali gus boleh bekerjasama dengan presiden.
-
-“Ia akan nampak lebih pelik seolah-olah timbalan presiden akan mengangkat sumpah sebagai timbalan menteri, manakala naib presiden kanan akan mengangkat sumpah sebagai menteri penuh. Jadi, ia akan mengundang kekeliruan dan persepsi yang tidak baik terhadap parti,” katanya.
-
-Beliau berkata demikian ketika ditemui pemberita pada sidang media di sini, hari ini.
-
-Mengulas dakwaan bahawa peletakan jawatan itu berpunca daripada rasa kecewa kerana tidak dilantik sebagai menteri penuh, Henry menafikan perkara berkenaan.
-
-Sebaliknya, beliau menegaskan keputusan itu dibuat atas pertimbangan kepentingan parti dan telah disampaikan kepada Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg pada 26 Disember lalu.
-
-“Jadi, kita perlu memberi ruang dan menyesuaikan diri dengan keadaan semasa. Politik memerlukan fleksibiliti dan bukannya ketegaran.
-
-“Politik perlu bersifat dinamik dan kita tidak boleh terlalu kaku serta tidak fleksibel kerana keadaan sentiasa berubah. Kita harus menyesuaikan diri dengan situasi. Jika terlalu kaku dan tidak fleksibel, ia boleh menyebabkan perpecahan dalam perpaduan parti,” ujarnya.
-
-Henry turut memaklumkan bahawa beliau telah menyampaikan sendiri hasratnya kepada Penguang dan menyarankan supaya beliau meneruskan peranan kepimpinan bersama Presiden PDP bagi memperkukuh parti serta jentera menjelang pilihan raya akan datang.
-
-Semalam, Henry mengumumkan peletakan jawatannya sebagai Timbalan Presiden PDP berkuat kuasa serta-merta.
-
-Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepada Presiden PDP, Datuk Seri Tiong King Sing.-TVS
-
-
----
 ### ART Samarahan hingga Northbank disasar mula beroperasi April 2027
 
 *2026-12-28 14:27｜Ahmad Burhanuddin*
@@ -230,29 +198,67 @@ Inisiatif itu dijangka memberi pilihan perjalanan yang lebih selesa dan efisien 
 
 
 ---
-### Tolak peluang Borneo Rising, Fadhil rangkul kejuaraan nyanyian MAF26
+### Waspada terhadap penyalahgunaan teknologi AI
 
-*2026-12-28 12:00｜Muqri Aziz*
+*2026-12-28 14:32｜Ahmad Burhanuddin*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T200023.231.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T222935.313.png?w=800&ssl=1&quality=75"></div>
 
-MIRI, 28 Dis: Selepas 15 tahun mengharungi perjalanan dalam bidang nyanyian tanpa pernah bergelar juara, Mohamad Fadhil Hipni akhirnya mengecapi kejayaan sulung apabila dinobatkan sebagai juara Pertandingan Nyanyian Miri Arts Festival 2026 (MAF26).
+KOTA SAMARAHAN, 28 Dis: Masyarakat diingatkan supaya sentiasa berwaspada terhadap penyalahgunaan teknologi kecerdasan buatan (AI) khususnya dalam menghasilkan kandungan palsu yang boleh dimanipulasi untuk menyebarkan fitnah dan maklumat tidak benar.
 
-Lebih bermakna, kejayaan itu hadir selepas beliau sebelum ini terpaksa melepaskan peluang menyertai pertandingan Borneo Rising anjuran Astro meskipun berjaya melepasi peringkat saringan, berikutan kekangan masa.
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, meskipun AI menawarkan pelbagai manfaat dalam kehidupan seharian, masyarakat perlu memahami teknologi itu serta mempunyai keupayaan menilai kesahihan kandungan yang dihasilkan.
 
-Fadhil berkata kemenangan tersebut cukup bermakna dalam perjalanan seninya, memandangkan pencapaian terbaik sebelum ini hanya sekadar meraih tempat ketiga dalam pertandingan nyanyian.
+“AI perlu dipelajari kerana teknologi ini mempunyai kebaikan dan keburukan. Antara keburukannya ialah apabila AI digunakan untuk menyebarkan fitnah. Gambar saya, wajah saya, suara saya, tetapi itu bukan saya,” katanya.
 
-Beliau yang juga vokalis Cornbeef Band, kumpulan lima anggota yang ditubuhkan pada 2015, menegaskan tidak pernah berputus asa untuk memburu kejayaan meskipun mengambil masa 15 tahun untuk meraih gelaran juara.
+Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
 
-Kemenangan itu melayakkan Fadhil membawa pulang wang tunai RM1,000 berserta sijil penghargaan dan cenderamata.
+Berkongsi pengalaman, Abang Johari menjelaskan, beliau pernah melihat kandungan yang dihasilkan menggunakan teknologi AI sehingga memaparkan dirinya sebagai seorang juruterbang, sedangkan perkara itu tidak pernah berlaku.
 
-Sementara itu, Claudius Clayton Weson @ Desit menduduki tempat kedua dan turut memenangi anugerah Persembahan Terbaik dengan membawa pulang wang tunai RM500, sijil serta cenderamata.
+“Pernah sekali terdapat gambar saya sebagai juruterbang. Bilakah saya menjadi juruterbang? Semua itu dihasilkan menggunakan AI.
 
-Tempat ketiga pula menjadi milik Jecinta Olivia Malina yang menerima sijil penghargaan dan cenderamata.
+“Oleh itu, kita perlu mampu menilai teknologi ini dan menggunakannya dengan cara yang betul,” ujarnya.
 
-Pertandingan yang berlangsung pada 22 Disember itu menyaksikan keputusan rasmi diumumkan pada 26 Disember sempena Malam Kemuncak MAF26 di Boulevard Shopping Mall, Miri.
+Dalam pada itu, beliau berkata, penubuhan kementerian khusus berkaitan digital mencerminkan komitmen Kerajaan Sarawak dalam memperkukuh penguasaan teknologi serta mempercepat pembangunan sektor digital.
 
-Penganjuran pertandingan berkenaan merupakan antara usaha Miri Arts Festival mengetengahkan bakat dan potensi penggiat seni tempatan, sekali gus memperkaya landskap seni dan budaya bandar raya Miri. – TVS
+Menurutnya, usaha itu selaras dengan hala tuju ekonomi baharu Sarawak yang memberi penekanan kepada penggunaan teknologi moden sebagai pemacu pembangunan dan kemajuan negeri.-TVS
+
+
+---
+### Anwar hargai kesetiaan Sabah, Sarawak kekal bersama-sama Kerajaan Perpaduan
+
+*2026-12-28 13:04｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T210334.953.png?w=800&ssl=1&quality=75"></div>
+
+IPOH, 28 Dis: Perdana Menteri Datuk Seri Anwar Ibrahim menzahirkan penghargaan terhadap kesetiaan rakan-rakan dari Sabah dan Sarawak yang terus bersama-sama Kerajaan Perpaduan, meskipun berdepan percubaan menggugat kestabilan pentadbiran kerajaan.
+
+Beliau berkata sokongan dan kesetiaan parti dari kedua-dua negeri itu penting dalam memastikan kerajaan dapat meneruskan pentadbiran serta memberikan tumpuan kepada agenda pembangunan dan kebajikan rakyat.
+
+Anwar berkata meskipun kerajaan telah memberikan ruang secukupnya kepada semua rakan dalam semangat perpaduan dan rundingan, masih terdapat usaha untuk menggagalkan kerajaan dan memaksa peralihan kuasa.
+
+“Saya tidak tahu apa perkiraan mereka, tetapi mereka rasa mereka boleh sokong, dapat sokongan parti-parti dan pimpinan pembangkang termasuk terutamanya Sabah dan Sarawak.
+
+“Jadi saya nak sebut di sini, saya salute kesetiaan rakan-rakan Sarawak dan Sabah bersama-sama dengan kita dalam perpaduan,” kata beliau ketika berucap pada Majlis Rapat Umum PMX Bersama Pimpinan dan Akar Umbi Keadilan Negeri Perak di sini hari ini.
+
+Yang turut hadir ialah Pengerusi Jawatankuasa Perumahan dan Kerajaan Tempatan negeri Datuk Sandrea Ng Shy Ching, Pengerusi Jawatankuasa Komunikasi, Multimedia dan NGO negeri Mohd Azlan Helmi, Pengerusi Majlis Pimpinan Negeri Perak Mohamad Hairul Amir Sabri dan Timbalan Pengerusi PKR Perak Tan Kar Hing.
+
+Anwar yang juga Presiden PKR berkata perkembangan politik kebelakangan ini menjadi pengajaran bahawa setiap perjuangan perlu berlandaskan keikhlasan, istiqamah dan kesabaran, khususnya dalam melaksanakan perubahan tanpa tergesa-gesa atau memaksa.
+
+Beliau berkata walaupun mempunyai kuasa sebagai Perdana Menteri, pelaksanaan sesuatu perubahan memerlukan pertimbangan serta proses yang sewajarnya, seperti yang ditunjukkan menerusi ketidaktentuan politik yang berlaku sejak beberapa minggu lepas.
+
+“Betul kita ada kuasa, saya Perdana Menteri sekarang, tetapi minggu-minggu yang lalu itu membawa satu keadaan yang simpang-siur yang tidak ada kepastian,” kata beliau.
+
+Perdana Menteri berkata situasi berkenaan memerlukan masa untuk mendapatkan penjelasan daripada pelbagai pihak, termasuk rakan-rakan politik, dengan ada yang berterus terang, manakala sebahagian lagi memilih untuk mengelak.
+
+Beliau berkata sokongan ahli Parlimen daripada Pakatan Harapan (PH), Gabungan Parti Sarawak (GPS), Gagasan Rakyat Sabah (GRS), Bersatu serta beberapa pemimpin dari Barisan Nasional (BN) dan UMNO yang memilih untuk terus menyokong Kerajaan Perpaduan membolehkan pentadbiran negara diteruskan.
+
+Anwar berkata beliau tidak berhasrat untuk memanjangkan polemik politik berkenaan, sebaliknya mahu memastikan kerajaan mempunyai ruang dan masa untuk melaksanakan tanggungjawab kepada rakyat.
+
+Mengulas perkembangan itu, beliau berkata pelbagai spekulasi mengenai kemungkinan pilihan raya umum diadakan dalam tempoh terdekat turut timbul, namun sesi menghadap Yang di-Pertuan Agong Sultan Ibrahim hari ini membuka ruang kepada penyelesaian, termasuk menerusi rombakan kecil Kabinet.
+
+Terdahulu, Perdana Menteri memaklumkan akan membuat pengumuman penting berhubung rombakan kecil Kabinet di Ipoh, esok selepas usul berkenaan dipersembahkan dan mendapat perkenan Seri Paduka Baginda dalam sesi menghadap di Istana Pasir Pelangi, Johor Bahru pagi tadi.
+
+Anwar berkata rombakan itu perlu dilaksanakan bagi membolehkan kerajaan memberikan tumpuan sepenuhnya kepada projek pembangunan negara, selain merungkai kekeliruan yang timbul berhubung kedudukan Jemaah Menteri. – TVS
 
 
 ---
@@ -393,44 +399,6 @@ Penganjuran pertandingan berkenaan merupakan antara usaha Miri Arts Festival men
 他说，尽管自己尚未正式到内政部履职，但已要求相关机构立即采取行动，无须等待。
 
 “我现在要搁置这些政治纷争，并采取实际行动。”
-
-
----
-### 对亨利吉纳辞职表遗憾 张庆信冀冷静重新考虑
-
-*2026-12-28 11:43｜Jeeridyne*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T171851.400.png?w=800&ssl=1&quality=75"></div>
-
-（古晋28日讯）民进党主席拿督斯里张庆信对拿督亨利吉纳辞去该党署理主席职务深表遗憾，并希望对方能冷静下来，重新考虑辞职决定，同时给予党一些空间，以研究接下来的应对方案。
-
-“我对亨利吉纳辞去署理主席职务感到遗憾，希望他能冷静下来，重新考虑有关决定。之后，我们再研究下一步可采取的行动。”
-
-张庆信今日在砂土保党总部出席砂盟最高理事会会议后，接受媒体访问时，如是表示。
-
-他说，民进党总部已接获亨利吉纳的辞职信，有关事项将提呈该党最高理事会会议，以作进一步讨论。
-
-谈及亨利吉纳在砂新内阁中的职务安排，张庆信透露，民进党早前确实曾推荐亨利吉纳出任砂内阁正部长。
-
-他说，这项推荐符合民进党早前向砂政府提出的要求，即争取一个正部长及两个副部长职务。
-
-不过，他强调，内阁成员的遴选及委任，属于砂总理拿督巴丁宜丹斯里阿邦佐哈里的特权，各方必须尊重砂总理所作出的决定。
-
-“我们确实曾推荐亨利吉纳出任正部长，但砂总理有权遴选他认为适合的人选担任有关职务，而我们必须尊重已作出的决定。”
-
-另一方面，张庆信指出，民进党也必须从整体角度审视该党目前在砂政府中的代表性。
-
-他说，民进党目前拥有6个议席，随着他在联邦政府任职，其余5名议员则留在砂层级服务。
-
-此次民进党在砂新内阁中获得3个职务，相等于该党议员总人数的约50%。
-
-针对亨利吉纳辞职是否会引发党内动荡，张庆信予以否认，并强调民进党内部并不存在任何纷争。
-
-“亨利吉纳目前仍担任砂副部长，可继续在砂政府行政体系中履行职责。”
-
-较早前，随着2026年至2030年任期的砂新内阁阵容公布，亨利吉纳宣布辞去民进党署理主席职务。
-
-亨利吉纳随后在记者会上解释，辞职是为了维护党形象、声誉及内部团结，同时为获擢升为正部长的民进党高级副主席拿督朋光曼吉让路，让后者与党主席携手推动党发展。
 
 
 ---

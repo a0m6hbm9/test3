@@ -410,6 +410,26 @@
 
 
 ---
+### 新加坡：线上平台客户财务资料外泄
+
+*2026-12-29 19:16｜荣庄*
+
+12月29日，新加坡财富管理平台智安投（Endowus）通报称，因其安全服务供应商发生网络安全事故，部分客户的个人及财务资料外泄。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/singapore-lo-du-lieu-truc-tuyen-9944.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新加坡金融中心区。图：DUDVA/WIKIMEDIA COMMONS</em></p>
+
+据CNA报道，12月24日，入侵者利用为Endowus提供数据保护服务的Nightfall公司所拥有的访问权限，非法下载该平台内部资料库中的文件。外泄资料包括客户姓名、电子邮件地址、证券交易账户号码、居留身份、投资或存款金额，以及投资资金来源。
+
+Endowus警告，不法分子可能利用上述资料，冒充公司、银行或职能机关诈骗客户。
+
+Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站运行。经检查，相关文件不含登录密码或一次性验证码（OTP），目前也没有迹象显示客户账户遭非法访问。
+
+事故发生后，Nightfall已立即停用入侵者所使用的访问密钥。Endowus则撤销Nightfall的全部访问权限，并向新加坡金融管理局及个人数据保护委员会报告此事。
+
+標籤：新加坡、Endowus平台、客户资料外泄、网络安全事故、Nightfall公司、证券交易账户、新加坡金融管理局、新加坡个人数据保护委员会
+
+
+---
 ### 岘港市公布特别级坊分类决定
 
 *2026-12-29 18:54｜阮强*
@@ -474,7 +494,7 @@
 
 在分享农产品市场组织经验时，阮原方副厅长表示，胡志明市正在运行生猪交易平台的技术系统，预计将于2027年1月正式公布。开展过程表明，生产商在技术和货源方面具有优势，但并非任何时候都具备组织产品分销和销售的充分能力。因此，供应链各主体之间的对接十分必要。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/caphetinh-3705.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/caphetinh-3705.jpeg"></div>
 
 胡志明市工商厅副厅长阮原方建议加强对接，充分开发国内咖啡消费市场。
 
@@ -621,40 +641,6 @@ VN指数在12月29日早盘大跌逾30点后反转回升，盘中较低点回升
 工程预计将于2027年1月至9月实施，期间机场仍将维持正常运行。施工期恰逢丁未年春节、国际游客接待旺季和夏季旅游旺季，同时还涉及机场区域内军事单位的正常活动，施工组织和协调工作面临不小挑战。
 
 標籤：岘港国际机场、升龙项目管理委员会、跑道、滑行道、波音747、空客A350、航空运输、旅客吞吐量、货物吞吐量、保障能力
-
-
----
-### 新泰协坊兴建两所小学 增加逾2000个学位
-
-*2026-12-29 15:47｜吴平*
-
-建成后，新泰协坊第一小学和第二小学将新增58间教室，可容纳2030名学生就读。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/truong-tan-thoi-hiep-8814.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市人委会副主席裴明盛在动工仪式上献花祝贺。图：吴平</em></p>
-
-12月29日上午，新泰协坊人委会举行第一小学和第二小学工程动工仪式。胡志明市人委会副主席裴明盛出席仪式。
-
-两项工程总投资近2400亿元，经费来自胡志明市财政预算。两所学校都将配套建设图书馆、游泳池、多功能室、体育活动区，以及配置教学所需设备。工程建成后，将新增58间教室，可满足2030名学生的就学需求，有助于缓解当地学校及教室超负荷的压力，并为开展全天两个时段教学创造条件。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/truong-tan-thoi-hiep-1-6703.jpg?w=1200&ssl=1&quality=75"></div>
-
-裴明盛副主席在开工仪式上发表讲话。图：吴平
-
-胡志明市人委会副主席裴明盛强调，新建两所小学将让学生能够就近入学，在安全、现代化的环境中学习，使家长更加安心，也为教师创造更好的教学条件。
-
-胡志明市人委会副主席要求新泰协坊明确各个项目的责任分工和施工进度，并以迎接学生入学的时间节点为依据组织实施。项目投资商、咨询单位、监察单位和承包商必须确保工程质量、劳动安全及环境保护，注重规划绿化空间和游乐场，以及确保学生能够方便使用各项设施。
-
-裴明盛副主席要求新泰协坊与教育部门配合，根据各学年、学段及居民区的情况，盘点并预测学校和教室需求，主动安排土地储备、制定投资项目清单，优先考虑人口增长较快、学校及教室仍然不足的地区。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/truong-tan-thoi-hiep-2-6650.jpg?w=1200&ssl=1&quality=75"></div>
-
-代表们举行奠基仪式，正式启动学校建设工程。图：吴平
-
-新泰协坊第一小学建于面积为7200平方米的土地上，投资总额为1470亿元。工程包括4层楼及一层设备机房顶层，设有34间普通教室、11间学科及实习教室，可满足约1190名学生的就学需求。工程施工时间预计从2026年12月至2028年3月。
-
-第二小学建于协成居民区第16街区，占地面积逾4860平方米，投资总额近930亿元。工程包括5层楼及屋顶设备层，设有24间普通教室、9间学科及实习教室，按照达国家级学校标准投建。
-
-標籤：胡志明市、新泰协坊、新建学校、学校基础设施、教育投资、学校超负荷、教室新增、胡志明市人委会副主席、裴明盛、国家级学校标准
 
 
 ---
@@ -808,15 +794,15 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 ---
 ### 北部多地气温跌破10摄氏度 南部天气转为干热
 
-*2026-12-29 09:07｜福厚*
+*2026-12-29 09:07｜更新：2026-12-29 14:53｜福厚*
 
 气象机构预报，南部地区天气将逐渐转为闷热干燥，民众在日常生活和生产经营过程中需严防火灾、爆炸及电气短路风险。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/nhiet-do-tphcm-sang-29-12-la-23-do-c-khi-do-nhiet-ke-gia-dinh-9730.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月29日上午，家用温度计测得胡志明市气温为23摄氏度。图：国英</em></p>
 
 据南部气象水文台消息稱，12月29日至31日期间，陆地冷高压维持稳定后趋于减弱。受北部冷空气减弱影响，南面海域的东北季候风逐渐减缓，仅维持中等强度。
 
 预计未来2至3天，南部地区天气相对平稳，主要以白天晴朗、夜间无雨为主。阳光再度增强，但尚未出现酷热天气。气温略有回升，就此结束此前夜间及清晨微凉的降温过程。预计高温天气将于12月30日前后重新出现。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/nhiet-do-tphcm-sang-29-12-la-23-do-c-khi-do-nhiet-ke-gia-dinh-9730.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月29日上午，家用温度计测得胡志明市气温为23摄氏度。图：国英</em></p>
 
 目前，各河流、河涌水位正随潮汛退潮期逐步回落，由东北季候风引发的增水现象也有所减弱。因此，胡志明市及南部各地方由潮汛引发内涝的风险已明显降低。
 
@@ -896,6 +882,40 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 
 ---
+### 新泰协坊兴建两所小学 增加逾2000个学位
+
+*2026-12-29 15:47｜吴平*
+
+建成后，新泰协坊第一小学和第二小学将新增58间教室，可容纳2030名学生就读。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/truong-tan-thoi-hiep-8814.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市人委会副主席裴明盛在动工仪式上献花祝贺。图：吴平</em></p>
+
+12月29日上午，新泰协坊人委会举行第一小学和第二小学工程动工仪式。胡志明市人委会副主席裴明盛出席仪式。
+
+两项工程总投资近2400亿元，经费来自胡志明市财政预算。两所学校都将配套建设图书馆、游泳池、多功能室、体育活动区，以及配置教学所需设备。工程建成后，将新增58间教室，可满足2030名学生的就学需求，有助于缓解当地学校及教室超负荷的压力，并为开展全天两个时段教学创造条件。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/truong-tan-thoi-hiep-1-6703.jpg?w=1200&ssl=1&quality=75"></div>
+
+裴明盛副主席在开工仪式上发表讲话。图：吴平
+
+胡志明市人委会副主席裴明盛强调，新建两所小学将让学生能够就近入学，在安全、现代化的环境中学习，使家长更加安心，也为教师创造更好的教学条件。
+
+胡志明市人委会副主席要求新泰协坊明确各个项目的责任分工和施工进度，并以迎接学生入学的时间节点为依据组织实施。项目投资商、咨询单位、监察单位和承包商必须确保工程质量、劳动安全及环境保护，注重规划绿化空间和游乐场，以及确保学生能够方便使用各项设施。
+
+裴明盛副主席要求新泰协坊与教育部门配合，根据各学年、学段及居民区的情况，盘点并预测学校和教室需求，主动安排土地储备、制定投资项目清单，优先考虑人口增长较快、学校及教室仍然不足的地区。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/truong-tan-thoi-hiep-2-6650.jpg?w=1200&ssl=1&quality=75"></div>
+
+代表们举行奠基仪式，正式启动学校建设工程。图：吴平
+
+新泰协坊第一小学建于面积为7200平方米的土地上，投资总额为1470亿元。工程包括4层楼及一层设备机房顶层，设有34间普通教室、11间学科及实习教室，可满足约1190名学生的就学需求。工程施工时间预计从2026年12月至2028年3月。
+
+第二小学建于协成居民区第16街区，占地面积逾4860平方米，投资总额近930亿元。工程包括5层楼及屋顶设备层，设有24间普通教室、9间学科及实习教室，按照达国家级学校标准投建。
+
+標籤：胡志明市、新泰协坊、新建学校、学校基础设施、教育投资、学校超负荷、教室新增、胡志明市人委会副主席、裴明盛、国家级学校标准
+
+
+---
 ### 国际游客助力越南新年旅游旺季
 
 *2026-12-29 15:10*
@@ -930,7 +950,7 @@ Paradise Vietnam集团销售总监阮国维表示，企业不再局限于单纯�
 
 据越通社报道，免费乘坐公交车政策是胡志明市实现建设文明都市、绿色发展以及将公共交通确立为长期城市发展战略支柱目标的重要举措。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/potal-ngay-dau-mien-ve-xe-buyt-tai-tp-ho-chi-minh-8860022-1106.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>免费乘坐公交车有助于培养市民使用公共交通的习惯。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fpotal-ngay-dau-mien-ve-xe-buyt-tai-tp-ho-chi-minh-8860022-1106.jpg&q=75"></div><p align="center"><em>免费乘坐公交车有助于培养市民使用公共交通的习惯。图自越通社</em></p>
 
 免费乘坐公交车政策是胡志明市实现建设文明都市、绿色发展以及将公共交通确立为长期城市发展战略支柱目标的重要举措。公交车还发挥着连接地铁网络及其他交通方式的“大动脉”作用，使市民出行更加便捷、安全。
 
@@ -958,7 +978,7 @@ Paradise Vietnam集团销售总监阮国维表示，企业不再局限于单纯�
 
 据新华社报道，《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_29/img-9809-6303.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月11日，中国湖北省武汉市一处人形机器人创新中心内，人工智能训练师操作机器人收集数据。图片：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9809-6303.jpeg&q=75"></div><p align="center"><em>2026年11月11日，中国湖北省武汉市一处人形机器人创新中心内，人工智能训练师操作机器人收集数据。图片：新华社</em></p>
 
 人工智能法是中国人工智能领域的基础性、综合性立法，立足人工智能发展形势、国内治理需求和全球治理能力建设，全面阐释自主创新、应用牵引、生态协同、开放共赢、安全可控的中国特色人工智能发展之路，保障人工智能以人为本、向上向善、造福人类，向全球贡献人工智能治理中国方案。
 
@@ -984,7 +1004,7 @@ Paradise Vietnam集团销售总监阮国维表示，企业不再局限于单纯�
 
 据越通社报道，越南财政部已向Sacom加密资产交易平台股份公司（SCEX）颁发加密资产交易市场组织服务许可证，标志着越南加密资产市场试点工作迈出实质性一步。SCEX注册资本为10万亿元，获准开展涉及加密资产交易、自营、托管及发行的四大类业务。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/giao-dich-ma-hoa-5093.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SCEX领导班子。图自SCEX.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fgiao-dich-ma-hoa-5093.jpg&q=75"></div><p align="center"><em>SCEX领导班子。图自SCEX.png</em></p>
 
 2026年12月24日，受财政部长委托，越南国家证券委员会主席武氏真芳根据政府2025年第05号《决议》确立的试点框架，向SCEX签发第01号加密资产交易市场组织服务许可证。
 
@@ -1012,7 +1032,7 @@ Paradise Vietnam集团销售总监阮国维表示，企业不再局限于单纯�
 
 在实施为纳税人纾困解难特殊政策仅一夜之后，税务机关已自动对近20万个场合解除暂缓出境措施，并预计于12月26日当天继续处理近10万个场合。在胡志明市，税务部门安排公务员在周末休息日加班加点，全力加快办理进度。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/can-bo-thue-tiep-nhan-ho-so-giai-dap-vuong-mac-cho-nguoi-nop-thue-tai-tru-so-thue-tphcm-6910.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>税务干部在胡志明市税务局总部受理申报材料并为纳税人解答疑难问题。（图：黄雄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fcan-bo-thue-tiep-nhan-ho-so-giai-dap-vuong-mac-cho-nguoi-nop-thue-tai-tru-so-thue-tphcm-6910.jpg&q=75"></div><p align="center"><em>税务干部在胡志明市税务局总部受理申报材料并为纳税人解答疑难问题。（图：黄雄）</em></p>
 
 12月26日，财政部税务局在河内举行了专题新闻发布会，公布政府于2026年12月25日颁行的关于实施税收征管法特殊政策为纳税人纾困解难的第51号《决议》落实计划。税务局副局长梅山表示，经全面排查梳理，税务部门已明确符合享受政策条件的对象范围。其中包括本金欠税额低于规定门槛的场合、在豁免门牌费（营业执照税）及滞纳金后已无欠税的场合，或已补缴税款使本金欠税额降至门槛以下的场合。系统已于12月25日当晚自动处理并签发了撤销暂缓出境通知书。
 
@@ -1033,36 +1053,6 @@ Paradise Vietnam集团销售总监阮国维表示，企业不再局限于单纯�
 出境赴海外定居的越南公民以及在越南出境前的海外定居越南人，若本金欠税额低于5000万元，同样适用该项政策。此外，对于尚未履行完毕纳税义务的海外定居越南人，自《决议》生效之日起180天内暂缓适用暂缓出境措施，以便核查、对账相关纳税义务，即便是本金欠税额在5000万元及以上的场合亦同样适用此项宽限规定。
 
 標籤：政府2026年的第51号《决议》、胡志明市、市税务局、税务机关、暂缓出境、财政部、纳税人、撤销暂缓出境通知书、海外定居越南人、越南公民
-
-
----
-### 2027年春节越航增开近200班航班 元旦恢复胡志明市—奠边航线
-
-*2026-12-29 11:29*
-
-越南航空公司将新增近200个航班，并开通四条连接荣市和海防市与中部以南地区、西原地区以及九龙江平原的国内新航线。此外，该公司还在元旦假期期间恢复胡志明市至奠边的航线。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9822-5078.jpeg&q=75"></div><p align="center"><em>2027年春节越航增开200班航班 恢复胡志明市—奠边航线。图自越通社</em></p>
-
-据越通社报道，为迎接2027年丁未春节假期高峰，越南航空公司（Vietnam Airlines，以下简称“越航”）将新增近200个航班，并开通四条连接荣市和海防市与中部以南地区、西原地区以及九龙江平原的国内新航线。此外，该公司还在元旦假期期间恢复胡志明市至奠边的航线。
-
-自2027年1月21日至2月20日，越航将开通荣市—邦美蜀航线，每周执行四个往返航班（周二、周四、周五和周日）；荣市—芽庄航线每周执行三个往返航班（周一、周三和周六）；荣市—芹苴及海防—芹苴两条航线均每天执行一个往返航班。上述四条航线全部使用空客A321客机执飞。
-
-此外，越航将于2027年1月1日和1月3日开通“胡志明市—奠边—河内—胡志明市”航线，以满足民众元旦出行需求，并服务于参加1月1日至4日在奠边省芒峰乡举行的2027年奠边省樱花节的游客。
-
-越航副总经理阮光忠表示：“除增加胡志明市至河内、岘港的航班外，越航还注重加强各地方之间的连接，为民众提供更多选择，节省返乡过年及节后返岗复工的出行时间。越航将继续统筹运力资源，根据旅客实际需求灵活调整执飞计划。”
-
-在2027年1月22日至2月20日（即农历腊月十五至正月十五）的春节高峰期内，越南航空集团（包括越航、太平洋航空和VASCO航空公司）预计将执行1.2万个国内航班，提供超过230万个座位。
-
-此前，越航宣布湿租两架客机（即连同机组人员一起租赁），新增近450班航班和约9万个座位。
-
-在获得主管部门批准的前提下，越南航空集团随时准备在需求旺盛的市场进一步加密航班，特别是临近春节及假期结束后的出行高峰日。
-
-越航建议旅客主动制定飞行计划，灵活选择航班时刻，并通过越航官网、手机应用程序或官方售票处及授权代理商提前购票，以保障自身合法权益，避免误购假票或无效机票。
-
-旅客可通过官网www.vietnamairlines.com、Zalo、Facebook主页留言，或拨打客服热线1900 1100以及联系官方售票处和授权代理商获取直接咨询与协助。
-
-標籤：越南航空、春节航班、增开航班、奠边航线、胡志明市、荣市、海防市、邦美蜀、芽庄、芹苴
 
 
 ---
@@ -1234,50 +1224,6 @@ Paradise Vietnam集团销售总监阮国维表示，企业不再局限于单纯�
 
 
 ---
-### 2026年12月28日全球经济要闻
-
-*2026-12-29 09:40｜越通社 / 《新闻与民族报》*
-
-盘点2026年12月28日全球值得关注的经济资讯。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fpotal-trung-quoc-phan-doi-my-han-che-deepseek-trong-cac-co-quan-lien-bang-9101693-1577.jpg&q=75"></div><p align="center"><em>智能手机上安装的深度求索（DeepSeek）应用程序。图：新华社 / 越通社播发</em></p>
-
-1. 人工智能（AI）助推亚洲新一轮网络攻击浪潮
-
-2026年岁末，一场利用人工智能工具发动的大规模网络攻击浪潮正在亚洲多地集中爆发，重点瞄准支付系统、商业银行及政府机构。在中国，黑客利用AI技术挖掘系统漏洞，通过超过50家支付机构盗取资金；与此同时，日本、新加坡和韩国也接连录得数百万份个人数据档案在公共服务门户网站、银行及大型科技集团遭泄露的事件。
-
-2. 拥有188年历史的百货连锁店倒闭，澳大利亚零售业陷入困境
-
-受持续高通胀、高昂店面租金成本以及Shein、Temu等低价进口电商平台激烈价格战的多重冲击，拥有188年历史的百货连锁企业大卫琼斯（David Jones）正式倒闭，知名服饰连锁品牌General Pants亦于2026年11月进入破产托管程序。这波破产潮导致数万名从业人员失业，并对澳大利亚本土时尚产业生态构成严峻威胁。
-
-多家全球科技巨头与初创企业正在欧洲展开激烈角逐，竞相开发能够代替用户独立完成日程预约、商品采购及服务搜索的个人人工智能助理（如Meta旗下的Muse及OpenAI推出的Dots等）。尽管该模式有望在2030年前开启规模高达数万亿美元的电子商务新蓝海，但目前仍面临欧盟针对直接支付的严苛法规限制、高昂运营成本以及零售商持审慎态度等多重障碍。
-
-4. 美国总统特朗普改变对AI芯片出口管制法案的立场
-
-美国总统唐纳德·特朗普宣布，将不会签署颁布旨在收紧对中国AI芯片出口管制的法案，而是依据法定程序让该文本在10天后自动生效。这一推翻其此前承诺的决定，源于美方担忧过于严苛的限制措施将进一步恶化双边关系，并客观上倒逼中国加速实现科技自立自强。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fpotal-tong-thong-my-thay-doi-lap-truong-ve-viec-ky-du-luat-kiem-soat-xuat-khau-chip-9249366-8395.jpg&q=75"></div>
-
-美国总统特朗普在华盛顿白宫发表讲话。图：新华社 / 越通社播发
-
-5. 中国部署2027年系列重点 社 经政策
-
-中国多个部委同步启动2027年行动计划，旨在扩大内需、推动科技创新并筑牢社会民生底线。财政政策将保持积极扩张态势，重点加大对学前教育、医疗卫生及育儿补贴的投入力度；同时深入推进“人工智能+”（AI+）行动，加快拨付“十五五”规划下的109项重大基础设施项目资金，并全力促进房地产市场平稳健康发展。
-
-为应对美国出口管制收紧并降低对英伟达（Nvidia）的依赖，深度求索（DeepSeek）、月之暗面（Moonshot AI）等中国领军人工智能企业正加快将华为升腾（Ascend）芯片全面融入模型训练与推理全流程。目前，华为已占据中国AI数据中心半导体市场28%的份额，并设定了2027年出货量突破200万颗升腾芯片的目标。
-
-针对金融机构、零售商及支付系统的密集网络攻击，促使社会对实体现金的需求明显回升。英国、加拿大和新西兰政府均已向民众发出建议，呼吁储备至少可维持3天基本生活的现金与必需品，以防范数字系统突然中断带来的风险；而在澳大利亚，市面上流通的现金总量及来自企业的现金订单量均增长了10%以上。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fpotal-nhat-ban-va-my-phoi-hop-ho-tro-dong-yen-sau-15-nam-8929286-9891.jpg&q=75"></div>
-
-面值1万日元的日本纸币。图：新华社 / 越通社播发
-
-12月28日，在美国对古巴境内军事设施发动空袭后，日元兑美元汇率大幅贬值至1美元兑162.69日元，创下近5个月以来新低。这一突发地缘政治变故迅速点燃市场避险情绪，在年末市场流动性趋紧且美联储（Fed）预计将于2027年继续加息的背景下，投资者纷纷涌向美元寻求避险。
-
-標籤：日本、中国、美国、网络攻击、古巴、日元、华为芯片、特朗普、AI芯片、欧洲
-
-
----
 ### 胡志明市公布2027年十年级入学考试科目
 
 *2026-12-28 14:48｜邓贞*
@@ -1334,7 +1280,7 @@ Paradise Vietnam集团销售总监阮国维表示，企业不再局限于单纯�
 
 据越通社援引越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fu17-nu-chau-a-248-689.jpg&q=75"></div><p align="center"><em>越南与日本、澳大利亚和印度尼西亚同组。图自AFC</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/u17-nu-chau-a-248-689.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南与日本、澳大利亚和印度尼西亚同组。图自AFC</em></p>
 
 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。
 
@@ -1356,17 +1302,17 @@ Paradise Vietnam集团销售总监阮国维表示，企业不再局限于单纯�
 
 组委会表示初赛将于2027年1月2日至3日，在胡志明市体育师范大学体育馆（堤岸坊阮廌街639号）举行。应届赛事吸引来自全国各地的26支龙狮队伍参赛。除了胡志明市的龙狮队伍外，还有来自安江、林同、德乐、同塔等省市的队伍报名角逐，充分展现各地龙狮艺术的精湛技艺与独特魅力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_22%2F1000074862-2493-9679.jpg&q=75"></div><p align="center"><em>2027年堤岸HTV国际龙狮锦标赛——堤岸杯梅花桩赛初赛抽签仪式。图：心雨</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_22/1000074862-2493-9679.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年堤岸HTV国际龙狮锦标赛——堤岸杯梅花桩赛初赛抽签仪式。图：心雨</em></p>
 
 堤岸HTV国际龙狮锦标赛已逐渐发展成为规模较大、影响广泛的传统体育文化活动。赛事旨在迎接新春佳节，同时为各地龙狮队伍提供交流经验、切磋技艺的平台。今年赛事竞争预计更加激烈，经过两天的初赛角逐后，将选出表现优秀的队伍晋级决赛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_22%2F1000074863-4661-7709.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_22/1000074863-4661-7709.jpg?w=1200&ssl=1&quality=75"></div>
 
 市龙狮协会主席、穗城会馆理事长卢耀南鼓励各队。图：心雨
 
 据悉，决赛阶段还将邀请3支外国龙狮队伍前来参赛，与国内优秀队伍同场竞技，为观众呈现一场精彩纷呈的国际龙狮文化盛会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_22%2F1000074864-7365-9768.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_22/1000074864-7365-9768.jpg?w=1200&ssl=1&quality=75"></div>
 
 各队参加初赛抽签。图：心雨
 
@@ -1380,13 +1326,13 @@ Paradise Vietnam集团销售总监阮国维表示，企业不再局限于单纯�
 
 据越通社报道，12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Fpotal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-2-4984-7772.jpg&q=75"></div><p align="center"><em>参赛运动员。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-2-4984-7772.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>参赛运动员。图自越通社</em></p>
 
 老街省文体与旅游厅领导代表在闭幕式上表示，本届赛事留下的不仅是成绩、奖牌和名次，更是越南老街与中国红河两地运动员、体育代表团及人民之间结下的深厚情谊与互助精神。赛事有助于促进老街省与红河州在体育、文化和旅游领域的交流，进一步深化双方友好合作，为建设和平、友好、稳定与发展的边境地区作出积极贡献。
 
 本届国际自行车赛于12月18日至20日在老街省举行，为期三天。该赛事创办于2017年，今年是第七届。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI%2Fvnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif&q=75"></div><p align="center"><em>颁奖典礼。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI/vnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>颁奖典礼。图自越通社</em></p>
 
 本届赛事吸引了来自两国的近600名运动员参赛，其中包括254名越南运动员和339名中国运动员，共设两个竞赛项目。其中，山地越野自行车赛在老街坊和甘塘坊举行，设男、女个人赛及越中友谊团体赛，赛程25公里；公路自行车赛设男、女个人赛及越中友谊团体赛，总赛程80公里，其中越南老街赛段45公里，中国河口赛段35公里。
 
@@ -1402,41 +1348,41 @@ Paradise Vietnam集团销售总监阮国维表示，企业不再局限于单纯�
 
 值越南荣军烈士节79周年（1947.7.27－2026.7.27）之际，全国人民共同缅怀和深切追思为捍卫革命成果、建设和平、独立、民主、繁荣、文明、幸福的越南而奉献青春、英勇战斗、壮烈牺牲的优秀儿女。当前，全国正如火如荼地开展“500昼夜加快推进烈士遗骸搜寻、归集和身份确认行动”。这是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”、“报恩答义”优良传统的延续。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F1-7675-3629.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/1-7675-3629.jpg?w=1200&ssl=1&quality=75"></div>
 
 在胡志明市黎氏莲文化公园开展烈士遗骸搜寻、发掘和迁葬工作。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F2-3016-388.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/2-3016-388.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年7月17日，党中央总书记、国家主席苏林前往胡志明市黎氏莲文化公园，看望并检查执行烈士遗骸搜寻、迁葬任务的有关力量。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F3-8604-6031.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/3-8604-6031.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南政府总理黎明兴与各有关力量在胡志明市和兴坊黎氏莲文化公园参加烈士遗骸迁葬工作。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F4-5493-6719.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/4-5493-6719.jpg?w=1200&ssl=1&quality=75"></div>
 
 党中央书记处书记，政府副总理，国家烈士遗骸搜寻、归集和身份确认指委会主任范氏青茶查看现场初步发现的烈士遗物。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F5-4403-4380.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/5-4403-4380.jpg?w=1200&ssl=1&quality=75"></div>
 
 香溪乡烈士陵园安葬逾750位烈士，其中84座烈士墓尚未确认身份信息。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F6-6894-3655.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/6-6894-3655.jpg?w=1200&ssl=1&quality=75"></div>
 
 使用探测设备对烈士遗骸搜寻、归集区域内遗留的地雷、爆炸物等危险物进行探测和清除。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F7-3600-4569.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/7-3600-4569.jpg?w=1200&ssl=1&quality=75"></div>
 
 协助年迈、身体虚弱的烈士亲属前往DNA生物样本采集点采集样本。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F8-800-9508.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/8-800-9508.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F9-348-6610.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/9-348-6610.jpg?w=1200&ssl=1&quality=75"></div>
 
 广治古城是越南重要的历史遗迹，也是缅怀为祖国英勇牺牲的英雄烈士的重要红色教育基地。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F10-1106-6906.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/10-1106-6906.jpg?w=1200&ssl=1&quality=75"></div>
 
 “500昼夜行动”是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”“报恩答义”优良传统的延续。图：越通社
 
@@ -1452,27 +1398,27 @@ Paradise Vietnam集团销售总监阮国维表示，企业不再局限于单纯�
 
 这是都市发展战略中的核心任务，有助实现中央和党中央政治局关于建设文明、现代、情义城市的导向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong2-7798-6928.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song2-7798-6928.jpg?w=1200&ssl=1&quality=75"></div>
 
 在政兴坊阮维街沿线的双涌进行打桩、筑护堤（属于双涌北岸疏浚、基础设施建设、环境整饬项目，总投资超过7万3000亿元）。
 
 从曾经严重污染的河涌，至今穿心涌、双涌、环术河等整饬项目正加快进度，延续饶禄-氏艺涌的“重生”历程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong3-930-6748.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song3-930-6748.jpg?w=1200&ssl=1&quality=75"></div>
 
 阮维街支线上的协恩桥正在完善中，连接政兴坊和富定坊（属于双涌北岸疏浚、基础设施建设及环境整饬项目）。
 
 未来，这些河涌将成为绿色空间、景观亮点，服务水路旅游、体育和社群活动。这些天工地上紧张的施工氛围，反映了政府的决心和民众在恢复河涌系统活力、迈向绿色、清洁、现代的胡志明市进程中的同行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong4-511-2188.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song4-511-2188.jpg?w=1200&ssl=1&quality=75"></div>
 
 在安仁坊穿心涌整饬项目中的桩基连接焊接。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong5-3597-3033.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song5-3597-3033.jpg?w=1200&ssl=1&quality=75"></div>
 
 穿心涌改造项目投资总额约17万2290亿元，有望改善生活环境和胡志明市的容貌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong6-8674-9893.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song6-8674-9893.jpg?w=1200&ssl=1&quality=75"></div>
 
 整饬后，饶禄-氏艺涌不仅有助改善环境，还成为胡志明市文化、体育与旅游空间。
 
@@ -1490,7 +1436,7 @@ Paradise Vietnam集团销售总监阮国维表示，企业不再局限于单纯�
 
 由于当地气温超过30摄氏度、灾区全面停电且通信受限，救援工作面临诸多困难。此外，现场存在较高的二次坍塌风险，救援人员必须周密制定救援方案，谨慎实施救援行动，以确保被困人员和执行任务人员的安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994849360553-264eff5b0697d7f9d7bf18fedb58cd12-6180-9989.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994849360553-264eff5b0697d7f9d7bf18fedb58cd12-6180-9989.jpg?w=1200&ssl=1&quality=75"></div>
 
 搜救人员进入倒塌楼房展开搜救。
 
@@ -1498,13 +1444,13 @@ Paradise Vietnam集团销售总监阮国维表示，企业不再局限于单纯�
 
 越南公安部干部、战士在委内瑞拉拉瓜伊拉州一栋倒塌居民楼现场展开搜救行动。图片由越南公安部提供。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994848771513-803f5bb380906742a9cbb7983423a986-7060-4498.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994848771513-803f5bb380906742a9cbb7983423a986-7060-4498.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994847565464-1ad20b8e5f9d1b801cd9e29dd531b669-3156-4813.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994847565464-1ad20b8e5f9d1b801cd9e29dd531b669-3156-4813.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994846980062-b2e0b51b6487dbea7a28c957eb06a141-4534-2606.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994846980062-b2e0b51b6487dbea7a28c957eb06a141-4534-2606.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994846361584-9e25cbc05969aa874a090fbfb9f74e50-2484-5393.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994846361584-9e25cbc05969aa874a090fbfb9f74e50-2484-5393.jpg?w=1200&ssl=1&quality=75"></div>
 
 参与搜救行动的干部战士在工作间隙短暂休息、用餐。
 
@@ -1590,7 +1536,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-26 17:44*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2F8-12143825-3953.jpg&q=75"></div><p align="center"><em>同奈自然—文化保护区获颁“东盟遗产公园”称号。图自同奈报</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/8-12143825-3953.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>同奈自然—文化保护区获颁“东盟遗产公园”称号。图自同奈报</em></p>
 
 据越通社报道，12月25日，同奈市人委会举行仪式，正式公布同奈自然—文化保护区荣获“东盟遗产公园”称号。
 
@@ -1618,7 +1564,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 自2027年1月1日起，守德区域全科医院将在接收濠庄区域医疗中心全部资源的基础上，正式按照“一机构、两院区”模式运营。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Ftrung-tam-y-te-khu-vuc-ho-tram-1299.jpg&q=75"></div><p align="center"><em>濠庄区域医疗中心。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/trung-tam-y-te-khu-vuc-ho-tram-1299.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>濠庄区域医疗中心。</em></p>
 
 胡志明市人委会近日颁布《决定》，将濠庄区域医疗中心并入隶属于胡志明市卫生厅的守德区域全科医院。
 
@@ -1640,7 +1586,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 目前，登革热、手足口病及多种传染病仍在社区传播，而中国出现中东呼吸综合征冠状病毒（MERS-CoV）感染病例，使加强对输入性传染病的监测工作成为当前一项重要任务。面对节假日期间人群聚集的情况，卫生部门呼吁民众主动采取各项疾病预防措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075298-2229.jpg&q=75"></div><p align="center"><em>胡志明市第一儿童医院医护人员为流感患儿进行检查。图：成安</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075298-2229.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市第一儿童医院医护人员为流感患儿进行检查。图：成安</em></p>
 
 据卫生部疾病预防局消息，中国近日确认3例感染中东呼吸综合征冠状病毒（MERS-CoV）的病例，其中1例死亡。3名患者均超过50岁，并患有基础疾病。
 
@@ -1653,3 +1599,27 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 卫生部副部长阮氏莲香表示，在提高民众疾病预防意识的同时，各地方也须加强流行病学监测，主动确保防疫工作所需的人力物力；及早发现疫情，及时划定疫区范围并采取处理措施，防止疫情暴发及大范围传播，为民众在2027年农历新年期间的健康提供保障。
 
 標籤：疾病预防、年底疫情、传染病防控、登革热、手足口病、中东呼吸综合症、MERS-CoV-2、冠状病毒、胡志明市疾病控制中心、卫生部
+
+
+---
+### 航班延后30分钟起飞，为患儿运送移植心脏
+
+*2026-12-26 11:58｜玉蓉*
+
+12月26日，富寿省全科医院表示，12月24日晚，越南国家航空公司（Vietnam Airlines）的编号VN267航班已推迟30分钟起飞，全力等候医护团队将一例脑死亡捐献者的心脏从该院跨省运往胡志明市，用于救治胡志明市第二儿童医院的一名患儿。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/anh-luc-luong-an-ninh-san-bay-ho-tro-e-kip-bac-si-van-chuyen-trai-tim-len-may-bay-5409.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>机场安检力量协助医护团队护送心脏登机。图：院方提供</em></p>
+
+此次器官捐献者为一名61岁男性患者，籍贯富寿省，因意外跌倒导致多发伤及重型颅脑外伤，经临床医学判定已处于脑死亡状态。患者家属大爱无私，一致同意捐献其器官及组织以挽救他人生命。富寿省全科医院立即与国家人体器官移植协调中心及多家医院配合，紧急开展器官获取与分配协调工作。
+
+其中，心脏获紧急空运至胡志明市，为第二儿童医院的一名患儿进行移植；两枚肾脏留在该院，成功移植给两名肾功能衰竭患者；肝脏转运至108军队中央医院；两枚眼角膜送往中央眼科医院；肌腱及人体组织则运抵越德友谊医院。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/1-luc-luong-canh-sat-giao-thong-ho-tro-mo-duong-van-chuyen-mo-tang-den-san-bay-va-cac-benh-vien-6405.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1-Lực lượng cảnh sát giao thông hỗ trợ mở đường vận chuyển mô, tạng đến sân bay và các bệnh viện.jpg</em></p>
+
+﻿交警力量全力开辟绿色通道，护送器官及人体组织前往机场和各家医院。图：院方提供
+
+转运过程中，富寿省交警力量全力开辟绿色通道，护送载有器官及组织的医疗车辆快速抵达机场及各接收医院；越南国家航空公司亦特事特办，推迟航班起飞时间30分钟，保障医护团队顺利携心脏飞赴胡志明市。
+
+由于心脏离体后的黄金保存时间最长仅为6小时，医护团队分秒必争、疾驰转运，抵达胡志明市后便连夜于12月24日晚顺利实施了心脏移植手术。
+
+標籤：富寿省、交警力量、心脏移植手术、胡志明市、越南国家航空公司、推迟航班起飞时间、第二儿童医院、肾脏、心脏、肝脏

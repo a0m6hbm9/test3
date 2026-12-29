@@ -2,7 +2,7 @@
 
 *2026-12-29 17:47｜廖文琪*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-29-1-1.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-29-1-1.webp&q=75"></div>
 
 【客庄中心／新竹報導】近期備受新竹縣民眾、網友關注的香氛洗沐露，一路從氣味 圖書 室紅到 竹北 公廁洗手台，隨著新科縣長 鄭朝方 就任迎來首個元旦，新竹縣政府以「美好新竹・星耀未來」為題推出限量紀念品，預計元旦上午6時20分起於縣府前廣場發號碼牌，每人限領1張，並於上午6時40分至8時30分開放兌換，邀請13鄉鎮市民眾共迎新年第一道曙光與美好未來。
 
@@ -10,7 +10,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-file-1798449112.webp&q=75"></div><p align="center"><em>生一胎至少領9萬！台東鹿野加碼生育補助 每年生日再領2萬</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-29-2027.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>新竹縣政府推出2027年元旦升旗紀念禮，包含鄉親喜愛「竹縣氣味旅行用洗沐露」及娃包等於元旦當日供民眾排隊領取，數量有限送完為止。新竹縣政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-29-2027.webp&q=75"></div><p align="center"><em>新竹縣政府推出2027年元旦升旗紀念禮，包含鄉親喜愛「竹縣氣味旅行用洗沐露」及娃包等於元旦當日供民眾排隊領取，數量有限送完為止。新竹縣政府提供</em></p>
 
 <div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-29-13-2027.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>新竹縣長鄭朝方就任後迎來首個元旦升旗典禮，邀請13鄉鎮市民眾共同參與，現場準備「竹縣氣味旅行用洗沐露」、星耀加油棒及質感娃包 組成的2027份限量紀念品。新竹縣政府提供</em></p>
 
@@ -32,7 +32,7 @@
 
 新北捷運跨年不打烊 12/31連續營運42小時 【宋涵葳／臺中東勢大埔腔】為因應2027年雙北各地跨年活動及散場人潮，新北捷運公司今天表示，環狀線、三鶯線、淡海及安坑輕軌將自12月31日上午6時起至116年1月1日深夜12時止，連續營運42小時不打烊。 台北捷運公司也表示，配合台北市政府前廣場跨年晚會，自12月31日6...
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-29-5d0fbacd5950e24f732df0d36e1cbd37.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-29-5d0fbacd5950e24f732df0d36e1cbd37.webp&q=75"></div>
 
 【宋涵葳／臺中東勢大埔腔】為因應2027年雙北各地跨年活動及散場人潮，新北捷運公司今天表示，環狀線、三鶯線、淡海及安坑輕軌將自12月31日上午6時起至116年1月1日深夜12時止，連續營運42小時不打烊。 台北捷運公司也表示，配合台北市政府前廣場跨年晚會，自12月31日6時至116年1月1日晚間12時，連續42小時不收班，小碧潭支線及新北投支線除外。 新北捷運公司指出，各路線通宵營運服務班距調整，環狀線為12月31日晚間11時至元旦凌晨1時，班距約12分鐘，凌晨1時至上午6時，班距約15分鐘；另元旦凌晨零時至上午6時， 三鶯線班距約10到25分鐘、淡海及安坑輕軌班距約30分鐘。 (中央社)
 
@@ -52,7 +52,7 @@
 
 卓榮泰：明年經濟成長率估6.51% 有望逾全球平均1倍 【黃盛源／新竹關西四縣腔】全國商業總會今天舉辦「2026行政院長與商業領袖座談會」，卓榮泰致詞時表示，世界局勢持續詭譎變化，從俄烏戰爭、中東戰爭，到近日美國與古巴的衝突，都牽動國際經濟環境，但台灣仍交出亮眼成績。2026年第3季經濟成長率達14.39%，全年預估為...
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-29-47cef3db91e4ba558f42b0b016984e72.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-29-47cef3db91e4ba558f42b0b016984e72.webp&q=75"></div>
 
 【黃盛源／新竹關西四縣腔】全國商業總會今天舉辦「2026行政院長與商業領袖座談會」，卓榮泰致詞時表示，世界局勢持續詭譎變化，從俄烏戰爭、中東戰爭，到近日美國與古巴的衝突，都牽動國際經濟環境，但台灣仍交出亮眼成績。2026年第3季經濟成長率達14.39%，全年預估為13.28%，是48年來最佳成績；上一次全年經濟成長率超過13%，是在1978年，當時為13.56%。 行政院長卓榮泰指出，政府預估明年經濟成長率可達6.51%，雖然較今年減半，但全球明年平均經濟成長率預估約3%，台灣仍有望超越全球平均1倍以上。卓榮泰今天表示，今年全年經濟成長率預估達13.28%，是48年來最佳成績，明年經濟成長率則預估為6.51%，可望超越全球平均成長率1倍以上。卓榮泰說，這也是他上任時，與總統賴清德提出的「2上、1下、1平穩」目標，包括總統第一任期平均經濟成長率達3%以上、國民所得達4萬美元以上，失業率壓在3.5%以下，以及CPI穩定在2%左右。目前國民所得有機會達到5萬美元以上，失業率約3.3%，各項目標正逐步穩定前進。（中央社）
 
@@ -114,11 +114,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-1-0.webp&q=75"></div><p align="center"><em>楊國鑫／芎林樵坪做戲：戲棚下的童年與人生</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1.webp&q=75"></div><p align="center"><em>楊國鑫／《家在九芎林》：徐仁修筆下的童年與故鄉</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>楊國鑫／《家在九芎林》：徐仁修筆下的童年與故鄉</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-19881988.webp&q=75"></div><p align="center"><em>1988年南投縣客家調查，第二天出發前，在住宿的九龍飯店前與野馬合影。1988，日月潭。楊國鑫提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-19881988.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>1988年南投縣客家調查，第二天出發前，在住宿的九龍飯店前與野馬合影。1988，日月潭。楊國鑫提供</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2026-4-e1797993763361.webp&q=50"></div><p align="center"><em>神木村的高山茶園(上方)與番茄園(下方)。2026，信義鄉神木村。楊國鑫攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-2026-4-e1797993763361.webp?w=800&ssl=1&quality=60"></div><p align="center"><em>神木村的高山茶園(上方)與番茄園(下方)。2026，信義鄉神木村。楊國鑫攝</em></p>
 
 神木村海拔約1260公尺。車子經過兩座橋，來到已廢校的神木國小，我遇見年輕農夫謝先生；他是神木村的女婿，不太會講客家話，但他的妻子與家人的上一輩是來自新竹，都講客家話。
 
@@ -174,7 +174,7 @@
 
 此外，育嬰留職停薪津貼請領條件也同步放寬，《就業保險法》將育嬰留職停薪津貼適用子女年齡延長至8歲以下，請領期間至子女滿9歲止，且也有條件延長育兒留職停薪津貼給付期間，只要雙親都領滿6個月育兒留職停薪津貼，得各再請領3個月，每人最長可領9個月津貼、雙親合計最長18個月。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-20-dsc05750.webp&q=75"></div><p align="center"><em>育嬰留職停薪津貼請領條件也同步放寬，《就業保險法》將育嬰留職停薪津貼適用子女年齡延長至8歲以下。示意圖，李台源攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-20-dsc05750.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>育嬰留職停薪津貼請領條件也同步放寬，《就業保險法》將育嬰留職停薪津貼適用子女年齡延長至8歲以下。示意圖，李台源攝</em></p>
 
 為了不讓新育兒措施造成雇主負擔，包含明年起新增的產假第9週至第14週、陪產假第8日至第14日等新增的薪資成本都將由政府負擔，勞動部也有友善職場育兒措施獎勵，企業若推動育兒減少工時、職代津貼及新聘替代人力招募將給予補助。
 
@@ -324,7 +324,7 @@ VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或
 
 【客庄中心／綜合報導】鹿野鄉公所修訂相關條例，近日對外公布，自明年元旦起，婦女金額，從3萬元調高至5萬元，加上縣府第一胎補助4萬元，新生兒至少可領9萬元，鼓勵符合規定的女性能生兒育女，為在地增加人口。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-file-1797839828-e1797840196602.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-file-1797839828-e1797840196602.webp?w=800&ssl=1&quality=75"></div>
 
 台東培育托育生力軍 祭出最高6000元考照、就業雙重獎勵
 
@@ -434,21 +434,21 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 *2026-12-28 17:54｜更新：2026-12-28 17:54｜洪藝晅*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-2.webp?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-2.webp&q=75"></div>
 
 【生活中心／綜合報導】台灣的太空佈建逐步推進！國家太空中心（TASA）今天表示，福衛八號第2顆衛星（FS-8B）正式起運赴美，目標2027年2月搭乘SpaceX的Transporter-19共乘發射任務升空。TASA主任吳宗信表示，FS-8B升空有兩個主要目的，第一是驗證一年內複製衛星能力，第二是增加再訪率，透過軌道安排，提升星系重複取像的能力。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-980993503-1149614167902449-7084330446670590736-n.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>福衛八號第2顆衛星起運赴美。國家太空中心提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-980993503-1149614167902449-7084330446670590736-n.webp&q=75"></div><p align="center"><em>福衛八號第2顆衛星起運赴美。國家太空中心提供</em></p>
 
 「福衛八號」是台灣首個自製光學遙測衛星星系，由6顆1公尺解析度光學遙測衛星及2顆超高解析度光學遙測衛星組成，目標2031年完成布建。首顆齊柏林衛星（FS-8A）於2025年底升空，在軌運行一年，取像品質優於設計，原始解析度1公尺，經後處理可達0.7公尺。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/07/2025-07-24-202510spacex1.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>福衛八號首顆衛星測試完成 10月將搭SpaceX火箭升空</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F07%2F2025-07-24-202510spacex1.webp&q=75"></div><p align="center"><em>福衛八號首顆衛星測試完成 10月將搭SpaceX火箭升空</em></p>
 
 TASA說明，FS-8B於11月24日通過運送前審查（PSR），確認符合運送條件，團隊隨即展開衛星最終整備作業，12月11日開始進行裝箱作業，12月21日先行運送相關地面設備，經過一系列整備、檢查與運送前確認，FS-8B今天上午正式自TASA起運至桃園國際機場，12月29日凌晨將搭乘中華航空貨運班機起飛，前往美國太空軍基地進行發射前相關準備作業。
 
 TASA指出，FS-8B預計最早於2027年2月搭乘SpaceX Transporter-19共乘發射任務升空，預定部署於561公里的太陽同步軌道，可每日再訪同一地點，攜手福衛五號與FS-8A，再次提升對地取像能力。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-981122041-1164686946466083-911373577915278662-n.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>TASA指出，FS-8B預計最早於2027年2月搭乘SpaceX Transporter-19共乘發射任務升空。國家太空中心提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-981122041-1164686946466083-911373577915278662-n.webp&q=75"></div><p align="center"><em>TASA指出，FS-8B預計最早於2027年2月搭乘SpaceX Transporter-19共乘發射任務升空。國家太空中心提供</em></p>
 
 吳宗信說，相較於福衛五號只有一顆衛星，福衛八號規劃為星系逐年布建，台灣光學遙測衛星的取像能力不但更清晰且更頻繁，透過多顆衛星協同運作，將提升台灣及周邊區域的影像取得頻率，達成同一地點每日最多3次取像，可應用於國土規劃、環境監測、災害應變、農業及海岸管理等領域，為國家安全、民生應用及產業發展提供更穩定的太空科技支援。
 
@@ -470,7 +470,7 @@ TASA指出，FS-8B預計最早於2027年2月搭乘SpaceX Transporter-19共乘發
 
 *2026-12-28 14:47｜更新：2026-12-28 18:49｜簡琬真*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-202638.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-202638.webp&q=75"></div>
 
 【簡琬真／綜合報導】今（28）天是全國客家日，也是還我母語運動38周年，剛結束縣市長選戰的客家子弟黃世杰、温世政，紛紛在社群上喊話講客的重要，並邀請大家一起關心客家文化。温世政表示，38年後的今天，我們有了說母語的自由，但如何讓母語繼續留在生活裡，仍是值得我們努力的事；黃世杰則用客語錄製短影音，呼籲大家一起講客語。
 
@@ -1134,7 +1134,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 文／徐彩雲 曾任客語主播與主持人、文學獎得主。擅長以筆、鏡頭與食物設計書寫農村故事；現正為北部客家八音留下音樂備忘錄。 在田野調查的路上，老地名會自己找人。 頭份下街和平路與中山路老街之間，藏著一間「渡船頭伯公」。平時在地方走動，雖然知道有這座伯公，卻始終摸不清來龍去脈。 2023年9月，我在臉書社團看見一則「尋伯公啟...
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-1-5.webp?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-1-5.webp?w=800&ssl=1&quality=75"></div>
 
 曾任客語主播與主持人、文學獎得主。擅長以筆、鏡頭與食物設計書寫農村故事；現正為北部客家八音留下音樂備忘錄。
 

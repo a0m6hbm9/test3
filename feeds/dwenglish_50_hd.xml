@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-29T11:42:00+00:00</updated>
+  <updated>2026-12-29T11:51:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -11,13 +11,24 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
   <entry>
+    <id>https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-all-1573-rdf</id>
+    <title>Fact check: Old videos falsely linked to US attack on Cuba</title>
+    <updated>2026-12-29T11:51:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Viral social media posts claim to show US strike on Cuba, featuring footage of explosions and burning streets. But the videos were filmed elsewhere.
+</p>]]></content>
+    <link href="https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Viral social media posts claim to show US strike on Cuba, featuring footage of explosions and burning streets. But the videos were filmed elsewhere.</summary>
+    <category term="World"/>
+    <published>2026-12-29T11:51:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-all-1573-rdf</id>
     <title>5 global economic risks in 2027</title>
     <updated>2026-12-29T11:42:00+00:00</updated>
-    <content type="html"><![CDATA[<p>2026 exposed major cracks in energy, trade, inflation, AI and government debt. Will the new year bring the turnaround the world needs, or the moment something finally gives?
+    <content type="html"><![CDATA[<p>Major cracks in energy, trade, inflation, AI and government debt were exposed in 2026. Will the new year bring the turnaround the world needs, or will something finally give?
 </p>]]></content>
     <link href="https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-all-1573-rdf"/>
-    <summary>2026 exposed major cracks in energy, trade, inflation, AI and government debt. Will the new year bring the turnaround the world needs, or the moment something finally gives?</summary>
+    <summary>Major cracks in energy, trade, inflation, AI and government debt were exposed in 2026. Will the new year bring the turnaround the world needs, or will something finally give?</summary>
     <category term="Business"/>
     <published>2026-12-29T11:42:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary>India's banking sector is facing mounting cybersecurity concerns. Saraswat Bank has suspended its digital services following a cyber incident, while Axis Bank has also reported a security breach.</summary>
     <category term="News"/>
     <published>2026-12-28T05:02:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf</id>
-    <title>US: Trump rejects export controls bill on AI chips, but allows passage</title>
-    <updated>2026-12-28T04:52:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Trump said the new legislation aimed at restricting China's access to advanced microchips was "bad and dangerous" for the US and its national security.
-</p>]]></content>
-    <link href="https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Trump said the new legislation aimed at restricting China's access to advanced microchips was "bad and dangerous" for the US and its national security.</summary>
-    <category term="News"/>
-    <published>2026-12-28T04:52:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf</id>

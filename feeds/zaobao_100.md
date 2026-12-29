@@ -1,3 +1,61 @@
+### ERP 2下周一开始收费 约3400辆车未安装智能行车器
+
+*2026-12-29 20:10｜黄佳琪*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5cf91a94e48709da2da379bb9980312ab46596e8d0525890293645fc77ebc00c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>本地车主须在元旦前安装智能行车器。截至12月23日，剩约3400辆车（0.35%）尚未完成安装。车主可上陆路交通管理局官网查询受权的安装车坊，若打算直接上门，应先确认营业时间。 （林明顺摄）</em></p>
+
+新加坡明年1月1日（星期五）正式过渡到新一代 公路电子收费 系统（ERP 2），但由于元旦公共假日和接下来的周末都不征收路费，新系统下星期一（1月4日）起才开始收费。
+
+陆路交通管理局发言人星期一（12月28日）答复《联合早报》询问时指出，截至上星期三（23日），约3400辆汽车（约占0.35%）尚未安装 智能行车器 （On-board Unit，简称OBU）。
+
+发言人说，当局已多次提醒仍未安装OBU的车主。车主若未能在星期五前完成安装，即属违法，一旦罪成，可被判罚款最高2万元、监禁最长12个月，或两者兼施。
+
+受权安装OBU的修车厂Indeco Engineers受访时说，过去几个月的安装需求相当平稳，预约数量并未在年末明显增加。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f94aee15d11b400e95a771e5d0795b6d5c8e26f28d274ad157b3bc16702b35e&q=75"></div><p align="center"><em>据记者观察，有好几辆汽车和电单车在星期二下午到修车厂Indeco Engineers拆除原有的阅卡器（图），并安装智能行车器。（林明顺摄）</em></p>
+
+《联合早报》记者星期二（29日）下午1时许走访Indeco Engineers修车厂时，有两三辆汽车和四五辆电单车前去安装OBU，电单车多数是在马来西亚注册的。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6ce67fcc590d5081fdff1f1c5852a72968ee35b07681e6326246b3759f5a8272&q=75"></div><p align="center"><em>ERP 2明年1月启用 本地8000辆车仍未装智能行车器</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F53a1106247f556322228354409da08cf9ae51ae759ba15b6e970cafdb3f48d6e&q=75"></div><p align="center"><em>全岛95个ERP闸门已拆除12个 明年6月完成拆除改装工程</em></p>
+
+根据规定，外国车无须安装OBU，但从星期五起，未安装OBU的外国车入境新加坡后，无论是否驶经收费路段，都须按公路电子收费系统运作的天数缴付固定路费，电单车每天3元，其他车辆每天10元。
+
+ERP 2采用全球导航卫星系统（Global Navigation Satellite System，简称GNSS）技术，通过定位车辆所在位置收费，无须依赖实体闸门。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3bcf41c1d17bb95c6ba65f3a947b8038e22bb5f90ca568c8120ae35751dd1d7f?w=800&ssl=1&quality=75"></div><p align="center"><em>全岛原有95个实体ERP闸门，其中62个已停用。陆交局在其余33个仍收费的地点，漆上蓝底白字的椭圆形“ERP”路面标志，其他地点日后也将陆续增设这类标志。当局计划在明年6月前拆除所有闸门。（林明顺摄）</em></p>
+
+目前，全岛共有33个收费路段，陆交局已在这些路段的路面漆上蓝底白字的椭圆形“ ERP ”标志，方便驾车者辨识收费区。
+
+OBU显示屏也会在车子进入收费区前发出收费提示，具体距离因路段而异。例如，在快速公路上，OBU一般会在距离收费区约200米时发出提示；在主干道路上，则会提前约60米发出提示。
+
+健身房业者李芝慧（50岁）今年中曾参与陆交局的ERP 2测试。她受访时说，OBU显示屏提前告知前方路段的收费金额，可让驾车者“做好心理准备”。
+
+她认为，有了OBU的提示，开车经过没有闸门的收费路段，与过去驶过闸门的体验其实没太大差别。
+
+另一名驾车者莫冉（43岁，会计师）则指出，即使没有实体闸门提醒，驾车者也不太可能忘记插储值卡。
+
+OBU由显示屏、传输器和处理器组成。驾车者须在处理器内插入符合免接触式电子钱包应用标准（CEPAS）的储值卡，以支付路费和停车费。
+
+莫冉说，相较于旧式阅卡器，OBU处理器装在副驾驶座下方，位置较隐蔽，可降低窃贼破窗盗卡的风险。多数车主也习惯将储值卡留在处理器内，无须等到驶入收费区才匆忙插卡。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/746cb16b13740b5988f8a9cf18b1a453101f59a4faee78d18ac5e761f93dd389?w=800&ssl=1&quality=75"></div><p align="center"><em>智能行车器的处理器装在副驾驶座下方，可降低破车盗卡的风险，方便驾车者把储值卡插定在内，无须在经过收费路段时匆忙插卡。（林明顺摄）</em></p>
+
+配合新系统启用，陆交局将简化追讨拖欠公路电子收费的程序。从星期五起，拖欠公路电子收费将当作行政事项处理，不再视为违法行为，补缴费用的责任将从驾车者转移至车主。
+
+车主只要在收到陆交局的手机短信通知后五天内补缴费用，就无须支付10元行政费。若未在宽限期内补缴费用，车主将无法办理更新路税、申请退还剩余路税等陆交局相关事务，直到付清拖欠的公路电子收费和10元行政费为止。
+
+车主也须留意，NETS现金卡将从星期五起停用，届时将无法再用这类卡支付公路电子收费、停车费或关卡过路费。
+
+星网电子付款公司（NETS）提醒车主改用NETS万捷通（FlashPay）卡或Motoring卡，并在明年3月31日或之前，到大华银行、华侨银行、星展银行或邮政储蓄银行的分行办理现金卡余额退款手续。明年4月1日起，公众只能到NETS客服中心办理退款。
+
+驾车者若对OBU或公路电子收费有任何疑问，可拨打陆交局热线63772255。
+
+標籤：ERP、公路电子收费、陆路交通管理局、智能行车器
+
+
+---
 ### 松鱼牌黄瓜虾仁水饺被召回 疑含未申报鱼类及牛奶过敏原
 
 *2026-12-29 19:37｜邝瑜慧*
@@ -30,7 +88,7 @@
 
 *2026-12-29 18:55｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a709dd2919e39c48045f929422fab9a890f34ee49be7644725cae8c6a83a0c82?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa709dd2919e39c48045f929422fab9a890f34ee49be7644725cae8c6a83a0c82%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 美国总统特朗普星期一宣布，美国已对古巴发动精确打击，旨在摧毁古巴的进攻性无人机和导弹项目。图为古巴哈瓦那一家工业军事公司的建筑在遭袭后留下的残骸。 （路透社）
 
@@ -46,7 +104,7 @@
 
 特朗普为何此时向古巴出手？67年宿怨再升级
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e814090b1763c3944e009a6d66aee6a01b2613ce67f5887e96ba2ba924b473e?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3e814090b1763c3944e009a6d66aee6a01b2613ce67f5887e96ba2ba924b473e&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8582a072d6be828c64e84f9a2be8e2b89865ac1b4c8559a2842cf3c7b1c0bb1c&q=75"></div><p align="center"><em>安理会将开紧急会议讨论美军空袭古巴</em></p>
 
@@ -72,9 +130,9 @@ IHH医疗集团首席资讯官谭维忠星期二（29日）答复《联合早报
 
 谭维忠说，集团已通知相关当局和可能受影响的个人。他也强调，保护病患资料是集团高度重视的责任，集团将继续致力于维持高标准的网络安全防护。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/15e8c462e4df3a9a9afb9a582ea256dcd16647f8389ee179bd0fd7ac0bd78cb1?w=800&ssl=1&quality=75"></div><p align="center"><em>安微尼亚山医院网安事件 约1万2300笔病人资料遭未授权访问</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15e8c462e4df3a9a9afb9a582ea256dcd16647f8389ee179bd0fd7ac0bd78cb1&q=75"></div><p align="center"><em>安微尼亚山医院网安事件 约1万2300笔病人资料遭未授权访问</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aefd974f1fcd71f544d97a99da9284ada5c7586329aced16850674e32877dfa1?w=800&ssl=1&quality=75"></div><p align="center"><em>国立健保集团系统遭未经授权访问 约110万人个人资料恐外泄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faefd974f1fcd71f544d97a99da9284ada5c7586329aced16850674e32877dfa1&q=75"></div><p align="center"><em>国立健保集团系统遭未经授权访问 约110万人个人资料恐外泄</em></p>
 
 “调查和安全加强工作持续进行之际，我们呼吁公众对任何索取个人资料的可疑通讯保持警惕。IHH绝不会向公众索取密码、一次性密码（OTP）或银行账户登录资料。”
 
@@ -204,7 +262,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/18b0cf9032af198e36e12d6ef164ad97c3da8340fafeaf8cfdbcd02101b0705c?w=800&ssl=1&quality=75"></div><p align="center"><em>加强系统安全 新翔旗下学校订餐平台明年首学期暂停服务</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ae75def42f02336d4ccd885f24a63d4522a74516f4c49662712dbcd4019dee4?w=800&ssl=1&quality=75"></div><p align="center"><em>Instarem证实月初中断涉网安事故 明年1月底停办个人业务</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ae75def42f02336d4ccd885f24a63d4522a74516f4c49662712dbcd4019dee4&q=1"></div><p align="center"><em>Instarem证实月初中断涉网安事故 明年1月底停办个人业务</em></p>
 
 发言人强调：“截至目前，我们没有发现任何会员个人资料遭未经授权存取或外泄的证据。会员现有的VR积分和奖励仍然安全。”
 
@@ -222,7 +280,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 17:31｜何家炜*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f84ccc58738128a0328f0ab190edd9d1968deac3dfaf7118322562fb66c22c32?w=800&ssl=1&quality=75"></div><p align="center"><em>杨松坤身形明显消瘦，走起路来也仍显吃力，需要扶着柜台稳住身子。 （邝启聪摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff84ccc58738128a0328f0ab190edd9d1968deac3dfaf7118322562fb66c22c32%3Fo%3Dzbimg%26oloc%3Dse&q=1"></div><p align="center"><em>杨松坤身形明显消瘦，走起路来也仍显吃力，需要扶着柜台稳住身子。 （邝启聪摄）</em></p>
 
 因摸女童头引起家长不满， 被男顾客推倒导致背部骨折 ，“美樱云吞面”73岁老摊主事隔四个多月明显消瘦，背部至今仍隐隐作痛，走路也颇为吃力，唯独喊取餐号码时依旧中气十足。涉事40岁男子在事隔近四个半月后被捕，将于星期三（12月30日）在 蓄意伤人 的罪名下被控。
 
@@ -234,7 +292,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 这起事件发生于8月15日下午4时37分，地点是马林百列乐斯广场（Roxy Square）购物中心的一家咖啡店，伤者是本地老字号“美樱云吞面”摊主杨松坤。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/19f6d3848938b1f81ab7f4db0dea673b95b5c1f79e6fb203cca02be3f1c0ee78?w=800&ssl=1&quality=75"></div><p align="center"><em>被推倒背部骨折后复工 老摊主坦言不敢再摸小孩头</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19f6d3848938b1f81ab7f4db0dea673b95b5c1f79e6fb203cca02be3f1c0ee78&q=1"></div><p align="center"><em>被推倒背部骨折后复工 老摊主坦言不敢再摸小孩头</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/17becedd07e3313556715683fde64c108e07c669ccf27f25a83e80f7169aa86b?w=800&ssl=1&quality=75"></div><p align="center"><em>路过时轻拍女童头引家长不满 七旬伯遭男子推倒受伤</em></p>
 
@@ -272,7 +330,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 17:06｜黎康*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b63ad982ce5526f8e77a4a24b06919e653dc9035377a66e05b282a597bec93dc?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb63ad982ce5526f8e77a4a24b06919e653dc9035377a66e05b282a597bec93dc&q=75"></div>
 
 说到假信息，你第一个想到的是什么？我们走上新加坡街头，发现许多人不约而同地提到了诈骗。但如果一条假消息既不骗钱，也不骗取个人资料，它还会带来什么危害？
 
@@ -344,25 +402,101 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 
 ---
-### 及时阻寿司遭人偷 眼尖女职员获表扬
+### 下午察：中俄走近，海参崴为何仍敏感？
 
-*2026-12-29 15:56｜管雅凡*
+*2026-12-29 20:17｜察客*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0de6c1e46f556ffa45eb7bb9148e6562463af950e05bb3402f5cafb6ed924f46?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/526286984f9b43495a39d04453ec1405cbac9c0947abcd5253843e3f18b7487e?w=800&ssl=1&quality=75"></div>
 
-眼尖女职员避免了潜在窃案的发生，获警表扬。 （取自榜鹅邻里警局脸书）
+一名中国游客赴俄罗斯远东城市符拉迪沃斯托克（中国原称海参崴）旅游期间，因在微信发布涉及俄远东领土归属的视频，被当地法院以煽动仇恨为由罚款1万卢布。图为符拉迪沃斯托克的中央广场。 （互联网）
 
-男子将寿司放入袋子后试图离开，寿司店职员眼尖发现，获警方表扬。
+一名中国游客到俄罗斯远东城市符拉迪沃斯托克（中国原称海参崴）旅游期间，在微信上发布一段视频，称俄罗斯远东地区是“历史上的中国领土”，并把当地俄罗斯居民称为“中国土地的占领者”。这段视频让他吃了一张1万卢布（158新元）的罚单，也让这座城市再次成为中国舆论的焦点。
 
-榜鹅邻里警局星期一（12月28日）在脸书发文，称赞一名在榜鹅绿洲台（Oasis Terraces）争鲜GOGO寿司店工作的年轻女收银员。
+根据符拉迪沃斯托克列宁区法院12月10日公开的裁决书，这名游客来自黑龙江，在俄没有办理住宿登记，也没有正式工作。据俄罗斯媒体PrimaMedia报道，俄方在网络监测中发现这段可供公众观看的视频，边防部门调查后将材料移交检察机关。
 
-贴文指出，这名女收银员当时发现一名举止可疑的顾客，对方将寿司放入塑料袋后，未付款便准备离开。女收银员见状，礼貌地提醒对方还有未付款的寿司，该名顾客随后付了钱。
+受邀鉴定视频的专家认为，视频借俄罗斯远东地区的领土归属问题激发中国人的“民族羞耻感”，并通过对当地居民的描述，煽动对俄罗斯公民的仇恨或敌意。鉴定意见称，视频言论“明显带有以仇恨俄罗斯为基础塑造中国人身份认同的迹象”，还把一段历史描述成迫切的国际问题，“在受众中唤起虚幻的伪历史记忆”。
 
-警方表示，凭借她的高度警惕和及时介入，成功制止了一起潜在的商店偷窃案。
+標籤：下午察、中国、俄罗斯、中俄关系
 
-据了解，寿司店随后也就此事报案。记者走访该店时，发现店面外装有至少三个电眼，但值班员工表示不便多谈。警方也在贴文中鼓励零售商牢记“A.S.K.”守则：A即“询问”（Ask），礼貌询问顾客是否需要协助；S是“安全第一”（Safety First），若不确定情况，应向同事寻求协助；K则是“保持关注”（Keep Close），在安全距离内保持关注，以震慑偷窃行为。
 
-標籤：民生民声、零售、偷窃
+---
+### 隔空回应特朗普 赖清德：台湾就是台湾
+
+*2026-12-29 20:04｜缪宗翰*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc6b8e0443760118f314f47d057f3ae3073a930d8228ccb984ac2c58f2eced61e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾总统赖清德（右）星期二（12月29日）在台北会见美国众议院外交委员会亚太小组主席金映玉（左）时握手合影。赖清德在授勋仪式上，以“台湾就是台湾”隔空回应美国总统特朗普的涉台言论；金映玉则强调，美台关系不会因任何发言而改变。 （取自台湾总统府网站）</em></p>
+
+美国总统特朗普称台湾是中国的一部分，引发台湾朝野震动。台湾总统赖清德星期二（12月29日）以“台湾就是台湾”隔空回应。受访学者认为，特朗普的说法不代表美国要弃台，但台北不能因美国国会挺台就轻忽总统的表态，尤其须防范北京误以为华府对台支持减弱，进而冒险动武。
+
+综合美国媒体报道，白宫在圣诞假期以特朗普名义向共和党籍议员发简讯， 称台湾是中国的一部分 ，质疑限制先进人工智能（AI）晶片出口到中国大陆有何意义。特朗普上星期天（12月27日）又在社媒发文，将台湾生产的晶片称为中国制造。
+
+赖清德星期二在台北总统府向美国众议院外交委员会亚太小组主席金映玉（Young Kim）颁授大绶景星勋章。
+
+谈到台美科技合作， 赖清德以不点名的方式回应说 ：“台湾就是台湾，我们都清楚台湾的民主与自由是全球高科技及AI产业稳健发展的重要前提，台海的和平稳定更攸关全球的繁荣与安全。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68bae9693d8ebb6564e40c317c37fbb5e87ab2fbd1bc7cd5418b094d08a4e5eb&q=75"></div><p align="center"><em>特朗普再称台湾属于中国 学者：或为晶片案安抚北京</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1&q=75"></div><p align="center"><em>缪宗翰：当特朗普说出“台湾是中国的一部分”</em></p>
+
+即将卸任的金映玉则说：“台湾与美国之间的关系不是任何发言或说法可以改变的，我们之间的强健关系植基于《台湾关系法》、三个公报以及六项保证。”
+
+台湾外交部发言人萧光伟当天上午在例行新闻说明会上应询时则说，特朗普的说法有误，并重申“中华民国台湾和中华人民共和国互不隶属”。
+
+萧光伟也提到，台湾外交部和驻美代表处都在与美方沟通，但未透露交涉详情。
+
+在野的国民党文传会主委陈以信 当天上午仍要求赖清德和外交部长林佳龙交代，台方进行了哪些交涉，取得什么保证。
+
+曾任国民党国际事务部主任的淡江大学国际事务与战略研究所教授李大中接受《联合早报》采访时，也形容台湾外交部的回应“云淡风轻”。他说，台北若认为特朗普的说法有误，应直接向美方反映。
+
+同样在野的 民众党当天则发布致美国在台协会（AIT）处长谷立言的公开信 ，强调特朗普的言论恐“动摇台湾人民对美国长期承诺的信任”。
+
+信中敦促AIT澄清美国对台湾主权地位的立场，向白宫和国务院转达台方疑虑，并重申对《台湾关系法》和六项保证的承诺。
+
+谈及美国对台政策，李大中指出，美国总统在外交决策上仍有很大空间。若台湾因美国国务院和五角大楼照常执行对台政策，就忽视美国总统的言行，未免“失之于草率”。
+
+与绿营互动密切的中华亚太菁英交流协会秘书长王智盛受访时则对本报分析，白宫或国务院出面纠正特朗普说法的可能性不高，但美国对台政策不至于因此发生根本变化。“我觉得既有的《台湾关系法》、六项保证的框架还是不会变的。”
+
+他强调，民进党政府当前要处理的核心问题，是不要让北京误判。北京一旦认定美国对台支持减弱，可能更愿意冒险动武。
+
+王智盛认为，台北应推动对美军购，争取美国国会通过友台法案，以台美合作的实质进展化解疑美论。
+
+他观察，特朗普这番话短期内并未明显助长台湾社会的疑美论。但随着2028年总统选举临近，蓝营可能把“谁会获得美国的支持”与两岸“和战论”挂钩，质疑赖清德的两岸政策加剧台海紧张，进而削弱华府对他的支持。攻防焦点可能从“疑美”转向“疑赖”。
+
+標籤：台美关系、赖清德、特朗普、美国众议院、晶片、一个中国
+
+
+---
+### 摩尔线程创始人：中美AI算力1:7 差距要靠晶片填补
+
+*2026-12-29 19:54｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0ea4ba96a9d0acf61982f6519157d1c85660b5581fb3926079082f18ddc6ccc4?w=800&ssl=1&quality=75"></div><p align="center"><em>星期二（12月29日）在北京举行的摩尔线程2026MUSA开发者大会上，设有近100项应用成果展示和3000平方米互动展区，集中呈现大模型训练与推理、AI+图形、AI基础设施、物理AI、太空算力、AI4S、量智融合等领域的合作进展。图为机器人调酒吸引参观者。 （中新社）</em></p>
+
+（上海／北京综合讯）中国人工智能（AI）晶片制造商摩尔线程创始人兼首席执行官张建中称，中国与美国的AI算力比例大约是1:7，中国要填补这个巨大差距，必须通过晶片来实现。
+
+综合第一财经网与《中国基金报》报道，张建中星期二（12月29日）在北京举行的摩尔线程MUSA开发者大会上预计，明年5万亿以上参数的模型才能参与市场竞争，10万亿以上参数的模型才可能跻身全球前三。
+
+他说，在AI时代，算力自主权决定产业主动权。中国要在全球智算产业实现领先，关键在于坚持自主研发、实现全产业链自主，推动生态共建，同时加快算力在千行百业的应用落地。
+
+摩尔线程是中国图形处理器（GPU）领域的头部企业，在中国晶片产业面对供应链挑战的背景下，公司星期二宣布全国产化“庐山”工程，贯穿晶片设计、晶圆制造、封装测试、模组与加速卡、整机服务器、超节点及智算集群，将打通先进算力的全链条国产化。
+
+这次大会上，摩尔线程发布旗舰级GPU MTT S6000，以及基于它打造的服务器MTT SGX6000H与超节点MTT C256，其中S6000的AI算力是上一代S5000的三倍。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/39fabbed47c552c274e30cb3c139e5b9c8338e5d799f20491b81549aa4860090?w=800&ssl=1&quality=75"></div><p align="center"><em>腾讯阿里据报考虑租用美国数据中心 绕过AI算力管制</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F83a4df271a51192163eaf54c82f1ff6ea8ad3eaa487b1286e07daa94c37a8d46&q=75"></div><p align="center"><em>中国晶片企业另辟技术路径 应对美国出口管制</em></p>
+
+受消息提振，摩尔线程A股股价星期二一度上涨逾12%，但午后涨幅逐渐收窄，收盘涨0.22%。
+
+谈及晶片制造的竞争力，中国大陆晶圆代工巨头中芯国际联合创始人谢志峰12月初在腾讯科技《翎听theSignal》专访栏目中指出，受半导体设备进出口限制等因素影响，中国大陆的晶片制造与台积电的差距并没有逐渐缩小，而是在扩大。
+
+他说：“原来我们最鼎盛的时候，离台积电的距离就差一年。今天这个距离已经到五六年了。”
+
+谢志峰指出，半导体产业链涵盖设计、制造、封装测试、材料、设备和工业软件等多个环节，每个环节背后又有一条庞大的产业链。光刻机只是其中一环，即使解决光刻机的问题，还会面临其他难题。
+
+他认为，台积电的优势还在加强，规模与市场份额仍在上升。如果中国大陆举全国之力转向存算一体与三维集成，五年后还有机会领先，但若继续跟随台积电、英伟达的现有方案，五年后仍会落后。
+
+標籤：晶片、中美科技战、人工智能、中国科技企业、财经看点
 
 
 ---
@@ -390,7 +524,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 18:18｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c8c04a3098ed8a809bb1cda8f4dbf0458800e367de17395e1e2b0274e935c73?w=800&ssl=1&quality=75"></div><p align="center"><em>官方数据显示，肺癌连续四年位居台湾十大癌症之首。图为台北地标建筑台北101，摄于2026年11月。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c8c04a3098ed8a809bb1cda8f4dbf0458800e367de17395e1e2b0274e935c73%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>官方数据显示，肺癌连续四年位居台湾十大癌症之首。图为台北地标建筑台北101，摄于2026年11月。 （路透社）</em></p>
 
 官方数据显示，肺癌连续四年位居台湾十大癌症之首。
 
@@ -414,7 +548,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 17:37｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/276f5deb9e577b3e32115582923689a47a978a03d1bd837ade46f04d63f61af7?w=800&ssl=1&quality=75"></div><p align="center"><em>中国官方通报，中共海南省委原常委、秘书长倪强受贿近2亿人民币，一审被判死缓。 （中国最高人民法院微信公号）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F276f5deb9e577b3e32115582923689a47a978a03d1bd837ade46f04d63f61af7%3Fo%3Dzbimg%26oloc%3Dse&q=1"></div><p align="center"><em>中国官方通报，中共海南省委原常委、秘书长倪强受贿近2亿人民币，一审被判死缓。 （中国最高人民法院微信公号）</em></p>
 
 中国官方通报，中共海南省委原常委、秘书长倪强受贿近2亿人民币（3800万新元），一审被判死缓。
 
@@ -543,96 +677,6 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 彭博社汇编的数据显示，港铁计划在北部都会区建设地下铁轨及七座新车站，而且自2025年初以来，公司已通过发行债券和贷款，筹集了超过1300亿港元（215亿新元）的资金。
 
 標籤：港铁、债券
-
-
----
-### 大陆官媒称2026年是“台独”遭遇全方位挫败的一年
-
-*2026-12-29 16:52｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/76ad3c86a4d0d07b1c8a76fcb8afff39662c5649eab0aac2c9b0ec5e4d0cd9ce?w=800&ssl=1&quality=75"></div><p align="center"><em>圣诞节前夕，台北街头的球形公共艺术装置映照出台北101大楼和骑脚踏车的民众。图摄于12月22日。 （法新社）</em></p>
-
-中国大陆官媒发文盘点今年台海局势，指民进党政府的“反中抗中牌”失灵、“以武谋独”受阻、“倚外谋独”叙事全面崩塌，称2026年是“台独”遭遇全方位挫败的一年。
-
-中国大陆央视旗下微信公众号“日月谭天”星期二（12月29日）发表题为《为何说2026年是“台独”被挫败的一年？》的文章，并作出上述表态。
-
-文章以两岸经贸和人员往来数据为例，称两岸交流日益密切，反映民进党政府推动两岸“脱钩断链”、阻挠两岸交流的企图受挫。
-
-文章也指，民进党在今年的“九合一”地方选举中一反常态，策略性搁置“抗中牌”，显示民进党已察觉台湾民意的变化。
-
-文章引述中国社会科学院台湾研究所研究员谢楠说，民进党为了政治利益开始躲着“抗中”走，恰恰说明被民进党视为谋求台独核心手段的“反中抗中牌”已不再奏效。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1&q=75"></div><p align="center"><em>缪宗翰：当特朗普说出“台湾是中国的一部分”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68bae9693d8ebb6564e40c317c37fbb5e87ab2fbd1bc7cd5418b094d08a4e5eb&q=75"></div><p align="center"><em>特朗普再称台湾属于中国 学者：或为晶片案安抚北京</em></p>
-
-在军事方面，文章称，台湾今年编列近9500亿元新台币（约374亿新元）的国防预算，但在对美军购、武器装备自主研发和兵员招募方面均面临困境。
-
-文章指出，总额约140亿美元的新一批美国对台军售案自今年5月起一再被搁置，至今仍处于“冻结”状态。原定今年全部交付的66架F-16V战机，目前也仅交付11架。
-
-台湾首艘自制潜艇“海鲲号”则因工程技术和测试问题，交舰时间已延后一年，至今仍无法确定交舰日期。
-
-文章也称，民进党政府“倚外”的最大靠山美国，今年展现出越来越清晰的“弃台”姿态。
-
-文章将美国总统特朗普接连表态不支持台独、点名敲打台湾总统赖清德，以及近日在社交媒体发文使用“中国（台湾）”的表述，视为最明显的“风向标”。
-
-特朗普星期天（12月27日）在社交平台Truth Social发文，谈及限制中国大陆获取先进人工智能（AI）晶片的法案时写道：“记住，几乎所有晶片都是在中国（台湾！）制造的。”
-
-“日月谭天”也列举赖清德今年出访斯威士兰一度受阻、台湾驻巴布亚新几内亚代表处关闭，以及台湾驻立陶宛代表处面临更名压力等事例，指民进党政府拓展国际空间的努力屡屡受挫。
-
-標籤：央视、台独、台海局势、两岸关系
-
-
----
-### 曾因发文质疑鸿茅药酒被跨省抓捕 47岁谭秦东去世
-
-*2026-12-29 16:37｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/58bf767badc60d1d164e254c1e55c07a3b984e22c29b162eb41cb5f4e055c9ea?w=800&ssl=1&quality=75"></div><p align="center"><em>曾因发文质疑中国知名药品鸿茅药酒夸大药效而遭跨省抓捕的谭秦东去世，终年47岁。 （互联网）</em></p>
-
-曾因发文质疑中国知名药品鸿茅药酒夸大药效而遭跨省抓捕的谭秦东去世，终年47岁。他的妻子刘璇发布讣告说，谭秦东因心力衰竭引发全身多器官衰竭，经抢救无效，于星期一（12月28日）离世。
-
-刘璇星期二（29日）在社交平台发布讣告说，谭秦东12月上旬因心力衰竭引发全身多器官衰竭，在加护病房治疗半个多月。他星期一凌晨1时30分突发心脏骤停，经医院全力抢救八小时，仍不治身亡。
-
-刘璇说，谭秦东与尿毒症、冠心病抗争近三年。家属决定不举行追悼会，丧事从简，遗体星期二下午火化，安葬于湖南益阳老家。
-
-她也透露，谭秦东的母亲因悲痛引发严重高血压，目前已住院；她将与婆婆共同抚养13岁的女儿。
-
-谭秦东曾是一名医生。2017年12月，他在网络上发表题为《中国神酒鸿毛药酒，来自天堂的毒药》的文章，质疑鸿茅药酒的宣传及其对老年人的健康影响。鸿茅药酒生产企业随后向内蒙古凉城县公安局报案。2018年1月，凉城警方以涉嫌损害商品声誉罪将谭秦东跨省抓捕，并于同月对他执行逮捕。
-
-在被关押97天后，谭秦东取保候审。事件最终以谭秦东发布道歉声明，药酒公司接受道歉，并撤回报案及侵权诉讼收场。
-
-
----
-### 中国促美国立即停止对古巴动武和胁迫施压
-
-*2026-12-29 16:11｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0636fda9d9413aa4105698081148c2dec78b8fde1d481783f70ebaf1424e8985?w=800&ssl=1&quality=75"></div><p align="center"><em>一名示威者星期二（12月29日）在日本东京的美国驻日大使馆附近，高举写有“别插手古巴事务”的标语牌，抗议美军空袭古巴。 （彭博社）</em></p>
-
-美国空袭古巴、古巴宣布与美国断交后，中国外交部敦促美国立即停止对古巴的军事行动和一切形式的胁迫施压，避免将局势推向更加危险的境地。
-
-中国外交部发言人毛宁星期二（12月29日）在例行记者会上应询时说，针对美国对古巴发动打击，中国已在前一天第一时间阐明严正立场。
-
-毛宁说，中国外长王毅当天上午出席2026年国际形势与中国外交研讨会开幕式时也表明，中国反对美国任意对古巴使用武力，谴责一切公然违反国际法的行径，支持古巴捍卫国家主权和尊严。
-
-毛宁指出，包括拉美国家在内的许多国家都已公开谴责美国动武。“美方应当立即停止对古巴的军事行动，停止一切形式的胁迫施压，避免将局势推向更加危险的境地，损害拉美和加勒比的和平区地位。”
-
-美军当地时间星期一（12月28日）凌晨出动F-35战斗机，空袭古巴首都哈瓦那。美国总统特朗普宣布，美军已摧毁哈瓦那港的军事设施和海军造船厂，行动旨在消除古巴的进攻性无人机和导弹项目。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dba91509b71618038bc6fcd1996e9d75b881e358238f7c61ea9359cf87c6e5e0?w=800&ssl=1&quality=75"></div><p align="center"><em>王毅：反对美国任意对古巴使用武力</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc83ff673d292bfdd4970ab4760e7cbd25c8d21dd09ff03b14b8628f3acbaf18&q=75"></div><p align="center"><em>美对古巴动武惹众怒 欧洲盟友与中俄齐斥违国际法</em></p>
-
-古巴国家主席迪亚斯-卡内尔指美国为军事打击古巴找的借口“完全是诽谤”，并称古巴武装力量已处于全面战备状态，随时准备击退任何侵略。
-
-古巴外长罗德里格斯同日宣布，古巴与美国断绝外交关系，要求美国外交人员立即撤离古巴。
-
-中国外交部发言人星期一在答记者问时，强烈谴责美国再次对一个主权国家动武，批评美国严重违反国际法，侵犯古巴主权，违反《联合国宪章》宗旨和原则，威胁拉美和加勒比地区乃至世界和平与安全。
-
-中国外交部和中国驻古巴大使馆同日也提醒中国公民近期暂勿前往古巴，呼吁已在当地的中国公民和机构密切关注安全形势，加强安全防范，避免接近敏感设施，做好各项应急准备。
-
-標籤：美国、古巴、中国、拉丁美洲、中国外交、中国外交部
 
 
 ---
@@ -796,7 +840,7 @@ SPH事实核查组“非查不可”梳理了四组网传视频发现，有的�
 
 美军夜袭哈瓦那 五道问题看懂古巴危机走向
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf74e5bdf90bcc525ce42499da809178c05a5275cd8ffa35aa36632f29bc2fcf&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bf74e5bdf90bcc525ce42499da809178c05a5275cd8ffa35aa36632f29bc2fcf?w=800&ssl=1&quality=75"></div>
 
 克里姆林宫发言人佩斯科夫在电话记者会上说，俄方认为，美古两国应通过对话解决争端。
 
@@ -906,7 +950,7 @@ SPH事实核查组“非查不可”梳理了四组网传视频发现，有的�
 
 美国负责全球公共事务的助理国务卿约翰逊随后在社媒平台X发文说，保障美方人员的安全是国务院的首要任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf74e5bdf90bcc525ce42499da809178c05a5275cd8ffa35aa36632f29bc2fcf&q=75"></div><p align="center"><em>美军夜袭哈瓦那 五道问题看懂古巴危机走向</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bf74e5bdf90bcc525ce42499da809178c05a5275cd8ffa35aa36632f29bc2fcf?w=800&ssl=1&quality=75"></div><p align="center"><em>美军夜袭哈瓦那 五道问题看懂古巴危机走向</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/459845fb2d4fcfadc5a27c4fead75a49cd1550e4f94ad260a442496b49283c16?w=800&ssl=1&quality=75"></div><p align="center"><em>美国航空暂停飞往古巴航班至2027年1月1日</em></p>
 
@@ -940,7 +984,7 @@ SPH事实核查组“非查不可”梳理了四组网传视频发现，有的�
 
 不过，特朗普承认，美国并没有掌握显示古巴即将发动袭击的情报。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf74e5bdf90bcc525ce42499da809178c05a5275cd8ffa35aa36632f29bc2fcf&q=75"></div><p align="center"><em>美军夜袭哈瓦那 五道问题看懂古巴危机走向</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bf74e5bdf90bcc525ce42499da809178c05a5275cd8ffa35aa36632f29bc2fcf?w=800&ssl=1&quality=75"></div><p align="center"><em>美军夜袭哈瓦那 五道问题看懂古巴危机走向</em></p>
 
 美国哈佛大学古巴研究项目主任德拉富恩特说：“古巴对美国构成军事威胁的说法，很难令人信服。”
 
@@ -1588,9 +1632,9 @@ FSM Global研究及投资组合管理部研究分析员陈秋伊指出，截至1
 
 国家元首苏丹依布拉欣星期一（28日）接见首相安华后发文告，御准所有正副部长重返内阁履职，直至首相在任期届满前提呈解散国会的建议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29b8f6ff2e97515d6358146785551e14ee0505edb8a1bf392f0b1d0214c17d83&q=75"></div><p align="center"><em>阿末扎希不再任副首相 安华：将委以首相署部长</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/29b8f6ff2e97515d6358146785551e14ee0505edb8a1bf392f0b1d0214c17d83?w=800&ssl=1&quality=75"></div><p align="center"><em>阿末扎希不再任副首相 安华：将委以首相署部长</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa8f4d7630e7f41b3abe0e1c9984e9767bd7a9e638308f0cb5d9467a8f61ec6d6&q=75"></div><p align="center"><em>马国元首批准小幅内阁改组 安华延迟一天公布名单留悬念</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a8f4d7630e7f41b3abe0e1c9984e9767bd7a9e638308f0cb5d9467a8f61ec6d6?w=800&ssl=1&quality=75"></div><p align="center"><em>马国元首批准小幅内阁改组 安华延迟一天公布名单留悬念</em></p>
 
 阿斯拉夫随后发文告称，巫统感谢国家元首劝谕联邦政府维持“现状”，让所有巫统代表继续保留在政府中的所有职位。
 
@@ -2168,11 +2212,33 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 
 
 ---
+### 及时阻寿司遭人偷 眼尖女职员获表扬
+
+*2026-12-29 15:56｜管雅凡*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0de6c1e46f556ffa45eb7bb9148e6562463af950e05bb3402f5cafb6ed924f46%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+眼尖女职员避免了潜在窃案的发生，获警表扬。 （取自榜鹅邻里警局脸书）
+
+男子将寿司放入袋子后试图离开，寿司店职员眼尖发现，获警方表扬。
+
+榜鹅邻里警局星期一（12月28日）在脸书发文，称赞一名在榜鹅绿洲台（Oasis Terraces）争鲜GOGO寿司店工作的年轻女收银员。
+
+贴文指出，这名女收银员当时发现一名举止可疑的顾客，对方将寿司放入塑料袋后，未付款便准备离开。女收银员见状，礼貌地提醒对方还有未付款的寿司，该名顾客随后付了钱。
+
+警方表示，凭借她的高度警惕和及时介入，成功制止了一起潜在的商店偷窃案。
+
+据了解，寿司店随后也就此事报案。记者走访该店时，发现店面外装有至少三个电眼，但值班员工表示不便多谈。警方也在贴文中鼓励零售商牢记“A.S.K.”守则：A即“询问”（Ask），礼貌询问顾客是否需要协助；S是“安全第一”（Safety First），若不确定情况，应向同事寻求协助；K则是“保持关注”（Keep Close），在安全距离内保持关注，以震慑偷窃行为。
+
+標籤：民生民声、零售、偷窃
+
+
+---
 ### 59岁男挑衅70岁老邻居 打掉三颗牙判监九天
 
 *2026-12-29 15:52｜杨量而*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d01b53bacfa665963cef6efe13de38bd1768344a8796e61d3979c740ab05dd40?w=800&ssl=1&quality=75"></div><p align="center"><em>两人挥拳打架，一人牙齿脱落，一人被测电笔刺伤。 （示意图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd01b53bacfa665963cef6efe13de38bd1768344a8796e61d3979c740ab05dd40%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>两人挥拳打架，一人牙齿脱落，一人被测电笔刺伤。 （示意图）</em></p>
 
 两名邻居长期不和，一天在停车场相遇起口角，59岁男子挑衅70岁老伯，双方随后互殴，老伯更掏出测电笔刺向对方腹部及手臂，自己则被打掉三颗牙。
 
@@ -2184,9 +2250,9 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 
 被告与郑春杰起口角，还挑衅对方说“如果要打架，等我先停好车”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/cc402663d8dcd98c776d2b87eea9fcf3df8af997dc94f28e2f465233d958993a?w=800&ssl=1&quality=75"></div><p align="center"><em>疑酒后爆争执 七男芽笼当街混战</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fcc402663d8dcd98c776d2b87eea9fcf3df8af997dc94f28e2f465233d958993a&q=75"></div><p align="center"><em>疑酒后爆争执 七男芽笼当街混战</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c76e3ae426f079a8962ee921c4796998305cfa6023302d4bb5d423989f57f20?w=800&ssl=1&quality=75"></div><p align="center"><em>阿叔与邻居爆冲突 亮刀被夺 持串签追人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c76e3ae426f079a8962ee921c4796998305cfa6023302d4bb5d423989f57f20&q=75"></div><p align="center"><em>阿叔与邻居爆冲突 亮刀被夺 持串签追人</em></p>
 
 被告停车时，看到郑春杰走向货车，他于是下车向前，两人又吵了起来，随后还上升到肢体冲突。
 
@@ -2208,7 +2274,7 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 
 *2026-12-29 15:48｜陈秋静*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f4e50e58223d83c30fb1030499f8fb4ddf51b53266e26ccaa259334e1daebbb9?w=800&ssl=1&quality=75"></div><p align="center"><em>警方接获通报后到场展开调查。 （曾美玲摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff4e50e58223d83c30fb1030499f8fb4ddf51b53266e26ccaa259334e1daebbb9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>警方接获通报后到场展开调查。 （曾美玲摄）</em></p>
 
 生前深居简出，邻居甚至不知单位有人住，六旬妇魂断社区关爱组屋。
 
@@ -2220,9 +2286,9 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 
 罗女士说，女死者平日鲜少出门，邻居们也甚少见到她，有邻居甚至曾质疑说：“那间有人住吗？”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/31ab96f881b861869984f0d8b4717dea2e1b767a80cb88b1b78932ad1b26e5f9?w=800&ssl=1&quality=75"></div><p align="center"><em>因病痛离职 收碗嫂被发现倒毙家中成腐尸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F31ab96f881b861869984f0d8b4717dea2e1b767a80cb88b1b78932ad1b26e5f9&q=75"></div><p align="center"><em>因病痛离职 收碗嫂被发现倒毙家中成腐尸</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5065740a293a59cd53b854ca120cdad4bb2b2cc2a694483d0ff99c5e8253b465?w=800&ssl=1&quality=75"></div><p align="center"><em>生前称身体不适 24岁独居女成腐尸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5065740a293a59cd53b854ca120cdad4bb2b2cc2a694483d0ff99c5e8253b465&q=75"></div><p align="center"><em>生前称身体不适 24岁独居女成腐尸</em></p>
 
 另一名同层邻居梁女士（80岁）也说，很少见到女死者，对方看似60多岁，身材较为瘦削。
 
@@ -2240,7 +2306,7 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 
 *2026-12-29 14:51｜曾薪机*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/da418d6133766deef18f30ee3475d9b06aebdc54683fe92a39cca7b61c5de95d?w=800&ssl=1&quality=75"></div><p align="center"><em>许先生和太太称因不堪噪音困扰，萌生搬家的想法。 （纪允贤摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fda418d6133766deef18f30ee3475d9b06aebdc54683fe92a39cca7b61c5de95d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>许先生和太太称因不堪噪音困扰，萌生搬家的想法。 （纪允贤摄）</em></p>
 
 六旬叔申诉，过去两年来，深夜常在住家单位听到楼上有人丢哑铃、拖拉椅子和捶打等噪音，严重影响睡眠，甚至自行列下事发“时间表”给当局求助。
 
@@ -2252,9 +2318,9 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 
 许先生说，曾数次上楼和邻居沟通，但仍无法解决问题。从去年开始，他与太太只要听到噪音，就会仔细记录，再发给One Service反馈。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/6479aaf051f079601db80f9340d07b8704ab2d8e627b88a1026f4e1bcb6f2d2e?w=800&ssl=1&quality=75"></div><p align="center"><em>芽笼居民：酒客深夜后巷喧闹扰眠</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F6479aaf051f079601db80f9340d07b8704ab2d8e627b88a1026f4e1bcb6f2d2e&q=75"></div><p align="center"><em>芽笼居民：酒客深夜后巷喧闹扰眠</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/504d1aa59a7d53053e6409e24c2d2f1bb74d4e0e31511945313edfd5d71faad7?w=800&ssl=1&quality=75"></div><p align="center"><em>妇深夜高歌呐喊扰邻 居民诉崩溃</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F504d1aa59a7d53053e6409e24c2d2f1bb74d4e0e31511945313edfd5d71faad7&q=75"></div><p align="center"><em>妇深夜高歌呐喊扰邻 居民诉崩溃</em></p>
 
 根据他提供的“时间表”，他们从去年9月开始，至少有27次记录，包括楼上多次发出噪音及晾衣服时水滴到楼下等，而记录精准到几点几分，以及噪音发出的形式等。
 
@@ -2280,7 +2346,7 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 
 *2026-12-29 14:41｜管雅凡*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/fc47cc02f628b87c3ebe7f5f412740da72abb74f67575e1cec10a402a701b4d2?w=800&ssl=1&quality=75"></div><p align="center"><em>周围座椅及地面散落着大量石灰碎片。 （取自网络）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Ffc47cc02f628b87c3ebe7f5f412740da72abb74f67575e1cec10a402a701b4d2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>周围座椅及地面散落着大量石灰碎片。 （取自网络）</em></p>
 
 新达城嘉华影院假天花板因漏水问题突然坠落，导致三人受伤送院，现场一片狼藉。
 
@@ -2292,9 +2358,9 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 
 “我脑海中不断回放事发经过，假天花板砸中了我的背部和脖子，所幸没有打到眼睛和头部。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/00aeef4e2299fee8d0c77ba0de21333d88a7ced3faf2e973cd72455491838963?w=800&ssl=1&quality=75"></div><p align="center"><em>珍珠大厦食阁天花板漏水 摊贩：生意未受影响</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00aeef4e2299fee8d0c77ba0de21333d88a7ced3faf2e973cd72455491838963&q=75"></div><p align="center"><em>珍珠大厦食阁天花板漏水 摊贩：生意未受影响</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e63933c9f5800995969a314f9a109176814ac0b35f1e65dcd9f88bbc56de4ad?w=800&ssl=1&quality=75"></div><p align="center"><em>约会途中遇女子昏迷 护士情侣戏院与死神赛跑抢命</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e63933c9f5800995969a314f9a109176814ac0b35f1e65dcd9f88bbc56de4ad&q=75"></div><p align="center"><em>约会途中遇女子昏迷 护士情侣戏院与死神赛跑抢命</em></p>
 
 新加坡民防部队受询时证实接获通报，并将其中两名伤者送往陈笃生医院，另一人则被送往竹脚妇幼医院。
 
@@ -2314,7 +2380,7 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 
 *2026-12-29 14:21｜杨量而*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/335b445a940a0a27733b9e8adc8b32ac19624a5a6865545d62f6e0b45b8b158d?w=800&ssl=1&quality=75"></div><p align="center"><em>男子在近30年里结婚和离婚三次，其间两次重婚。 （iStock示意图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F335b445a940a0a27733b9e8adc8b32ac19624a5a6865545d62f6e0b45b8b158d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>男子在近30年里结婚和离婚三次，其间两次重婚。 （iStock示意图）</em></p>
 
 男子在近30年里三度结婚和离婚，其间两次重婚，为免被揭发还到马来西亚注册结婚生子，最终为两名马国儿子申请狮城公民权时落网。
 
@@ -2326,9 +2392,9 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 
 不过，在尚未办妥离婚手续期间，被告结识一名马国女子（现年48岁）并发展婚外情，2004年12月28日在马国新山注册结婚。当时他为免重婚罪行败露，特意选在马国与第二任妻子成婚，两人之后也在新山生下两名儿子。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/8590b277ce192a553c8667f74331bc4ac854696c084ce129772392df432009d9?w=800&ssl=1&quality=75"></div><p align="center"><em>狮城男争抚养权指前妻抑郁又虐孩 法官指证词不可信</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F8590b277ce192a553c8667f74331bc4ac854696c084ce129772392df432009d9&q=75"></div><p align="center"><em>狮城男争抚养权指前妻抑郁又虐孩 法官指证词不可信</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/313e1a588d686038d01a9a65ba77a8273f2fe5004aa16b251c02097d4fd1cebb?w=800&ssl=1&quality=75"></div><p align="center"><em>早前因虐儿判监 男子与妻离婚后为逾1472万元资产对簿公堂</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F313e1a588d686038d01a9a65ba77a8273f2fe5004aa16b251c02097d4fd1cebb&q=75"></div><p align="center"><em>早前因虐儿判监 男子与妻离婚后为逾1472万元资产对簿公堂</em></p>
 
 第一任妻子对此毫不知情，一直以为被告是与她离婚多年后才再婚，直至今年2月接获调查人员联系，才知悉被告重婚。
 
@@ -2348,7 +2414,7 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 
 *2026-12-29 14:15｜管雅凡*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/743739cb1295f3c366116e630a95cbd48ffb482d90df509f623e6a68b01f6820?w=800&ssl=1&quality=65"></div><p align="center"><em>2021年至2026年上半年期间，建屋局强制收回275套组屋。 （示意图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F743739cb1295f3c366116e630a95cbd48ffb482d90df509f623e6a68b01f6820%3Fo%3Dzbimg%26oloc%3Dse&q=70"></div><p align="center"><em>2021年至2026年上半年期间，建屋局强制收回275套组屋。 （示意图）</em></p>
 
 2021年至2026年上半年期间，建屋发展局强制收回275个组屋单位，其中158起涉及严重违反租约条款，其余117起则是因为屋主拖欠房贷。
 
@@ -2372,7 +2438,7 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 
 *2026-12-29 14:05｜陆佳丽*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ba4fae3f0d11c48709d87e96bba005cff354d49136af40bab2814025ee564332?w=800&ssl=1&quality=75"></div><p align="center"><em>加冷汇的烟花秀总时长35分钟，预定晚上9时、11时、11时17分及午夜燃放。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fba4fae3f0d11c48709d87e96bba005cff354d49136af40bab2814025ee564332%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>加冷汇的烟花秀总时长35分钟，预定晚上9时、11时、11时17分及午夜燃放。 （档案照片）</em></p>
 
 2027年的脚步逼近，全岛多处已做好准备以多场大型 跨年倒数 活动迎接新的一年。其中，滨海湾、加冷汇、圣淘沙及六个邻里将燃放烟花，让公众无论是身在市区还是邻里，都能在璀璨烟火下倒数迎新。
 
@@ -2384,9 +2450,9 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 
 文礼、蔡厝港、义顺、榜鹅、淡滨尼及兀兰六个邻里举行的跨年庆祝会，也将燃放烟花。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab93bb4ae26c1036855b36874b627bbec9e3722b43b45e5321719169b7bcab6f?w=800&ssl=1&quality=75"></div><p align="center"><em>滨海湾倒数迎接2027即将登场 残障艺术家创作点亮酒店外墙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab93bb4ae26c1036855b36874b627bbec9e3722b43b45e5321719169b7bcab6f&q=75"></div><p align="center"><em>滨海湾倒数迎接2027即将登场 残障艺术家创作点亮酒店外墙</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ae728464e13ac402fc8f3a205fb982c6f0c73ade45cad4bcb86bf07cd0b36c06?w=800&ssl=1&quality=75"></div><p align="center"><em>六邻里举办跨年晚会 居民区内观赏节目与烟花汇演迎新年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fae728464e13ac402fc8f3a205fb982c6f0c73ade45cad4bcb86bf07cd0b36c06&q=75"></div><p align="center"><em>六邻里举办跨年晚会 居民区内观赏节目与烟花汇演迎新年</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c957cea129d74a5ec2ea06af052f1c69d4e61b250252de3ee3c962f57f32a786?w=800&ssl=1&quality=65"></div><p align="center"><em>跨年倒数 哪里看烟花？（Lianhe Zaobao）</em></p>
 
@@ -2404,7 +2470,7 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 
 *2026-12-29 12:55｜黄诗雨*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/38b87a9a6a1d2988ddf0f874be18eaac022107a5f47c36b3bd2ba074efc4de95?w=800&ssl=1&quality=75"></div><p align="center"><em>48岁的韩莉玲七年前确诊乳腺癌，治疗后借助钢管舞逐步恢复体力，重拾对身体的信心。如今每半年复查一次的她，更懂得珍惜当下，善待自己。 （受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F38b87a9a6a1d2988ddf0f874be18eaac022107a5f47c36b3bd2ba074efc4de95%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>48岁的韩莉玲七年前确诊乳腺癌，治疗后借助钢管舞逐步恢复体力，重拾对身体的信心。如今每半年复查一次的她，更懂得珍惜当下，善待自己。 （受访者提供）</em></p>
 
 48岁的韩莉玲因有家族病史，2019年1月主动接受身体检查，结果确诊一期乳腺癌。医生也告诉她，化疗可能影响她日后的生育能力。面对突如其来的打击，她在诊室外哭，用掉了一整盒纸巾。
 
@@ -2416,9 +2482,9 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 
 陪伴韩莉玲走过康复之路的，还有她热爱的钢管舞。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8ba3171b2c5255e7c57f648570e83f03a293ecf3bd1aaa6217553e5ab42a2e4?w=800&ssl=1&quality=75"></div><p align="center"><em>魔鬼鱼见证幸福时刻 动物专家海洋馆迎梦幻婚礼</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8ba3171b2c5255e7c57f648570e83f03a293ecf3bd1aaa6217553e5ab42a2e4&q=75"></div><p align="center"><em>魔鬼鱼见证幸福时刻 动物专家海洋馆迎梦幻婚礼</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/90aa70f0532aa2e649a45a5bd29a0b7c42cc84e182ff85aa80b2a47876e945ea?w=800&ssl=1&quality=75"></div><p align="center"><em>放下教鞭 六宝爸从零学编程</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90aa70f0532aa2e649a45a5bd29a0b7c42cc84e182ff85aa80b2a47876e945ea&q=75"></div><p align="center"><em>放下教鞭 六宝爸从零学编程</em></p>
 
 韩莉玲早年赴美国修读生物学，回国后一次偶然陪朋友上钢管舞体验课，从此爱上这项运动。她后来赴澳大利亚受训，回国推广钢管舞，并创办舞蹈工作室，至今已与钢管舞结缘约20年。
 
@@ -2462,7 +2528,7 @@ RTSO当时指出，公司通过客流研究和财务模型分析，综合考虑�
 
 新加坡社科大学商学院副教授黎华德（Walter Theseira）接受《联合早报》访问时说，鉴于坊间有不少声音反映新柔地铁票价偏高，他对马国政府有意推出月票并不感到意外。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b67bc0c578841286a889b755936d8e446d5ea1abed4eb6eabb4a6bbcb1d036bd?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡社科大学商学院副教授黎华德认为，更多新加坡人或宁愿政府把纳税人的钱用来改善国内的公共交通服务，而不是补贴国人过长堤，毕竟新加坡人到新山，多数并不是为了工作或上学。（档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb67bc0c578841286a889b755936d8e446d5ea1abed4eb6eabb4a6bbcb1d036bd&q=75"></div><p align="center"><em>新加坡社科大学商学院副教授黎华德认为，更多新加坡人或宁愿政府把纳税人的钱用来改善国内的公共交通服务，而不是补贴国人过长堤，毕竟新加坡人到新山，多数并不是为了工作或上学。（档案照片）</em></p>
 
 他指出，要让票价更亲民，政府可通过立法压低票价，但这么做可能使新柔地铁难以维持财务上的可持续性，进而影响服务水平，例如缩减维修保养开支、减少列车班次等。
 
@@ -2660,39 +2726,93 @@ RTSO当时指出，公司通过客流研究和财务模型分析，综合考虑�
 
 
 ---
-### 中区社理会与YMCA合作 资助本地青年赴亚细安学习之旅
+### 大陆官媒称2026年是“台独”遭遇全方位挫败的一年
 
-*2026-12-28 22:04｜安诗一*
+*2026-12-29 16:52｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33db3379e94fecc7c14ac119cc8ea6be7b109e2bb8827421f41c6f3fe7757f6d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>参加老挝学习之旅的青年代表在合作推介仪式上，与中区市长潘丽萍（左三）、新加坡基督教青年会总干事兼首席执行官胡美玲（左一）等人分享此行的体验与收获。 （李冠卫摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/76ad3c86a4d0d07b1c8a76fcb8afff39662c5649eab0aac2c9b0ec5e4d0cd9ce?w=800&ssl=1&quality=75"></div><p align="center"><em>圣诞节前夕，台北街头的球形公共艺术装置映照出台北101大楼和骑脚踏车的民众。图摄于12月22日。 （法新社）</em></p>
 
-24名本地 青年 日前获全额资助，到 老挝 展开为期八天的学习之旅，为当地约600名中小学生授课、协助搭建学校围栏，并通过文艺表演和制作甜点介绍新加坡文化。
+中国大陆官媒发文盘点今年台海局势，指民进党政府的“反中抗中牌”失灵、“以武谋独”受阻、“倚外谋独”叙事全面崩塌，称2026年是“台独”遭遇全方位挫败的一年。
 
-这是中区 社区发展理事会 与 新加坡基督教青年会（YMCA） 合作推出的 亚细安 学习之旅的首趟行程。计划由中区社理会资助，优先考虑21岁至35岁的新加坡公民和永久居民，包括较少有机会出国的青年，旨在让不同教育、社会及职业背景的青年接触多元文化，通过海外体验培养领导力、应变能力和团队合作精神。
+中国大陆央视旗下微信公众号“日月谭天”星期二（12月29日）发表题为《为何说2026年是“台独”被挫败的一年？》的文章，并作出上述表态。
 
-首趟老挝之旅于12月12日至19日举行，24个名额吸引近80人申请。中区社理会和基督教青年会星期一（12月28日）举行合作推介仪式，首批参与的青年也分享了此行的体验与收获。
+文章以两岸经贸和人员往来数据为例，称两岸交流日益密切，反映民进党政府推动两岸“脱钩断链”、阻挠两岸交流的企图受挫。
 
-青年们在老挝乌多姆赛省（Oudomxay）的一所学校授课时，由于学生人数超出预期，须临场应变，重新分工和调整教学计划。他们也走访当地社会企业，了解企业如何协助居民维持生计，并通过参观博物馆等活动认识老挝的历史和文化。
+文章也指，民进党在今年的“九合一”地方选举中一反常态，策略性搁置“抗中牌”，显示民进党已察觉台湾民意的变化。
 
-中区市长 潘丽萍 致辞时说，这样的经历能丰富青年的阅历，帮助他们培养兴趣、掌握技能、拓宽视野，发掘新的可能。
+文章引述中国社会科学院台湾研究所研究员谢楠说，民进党为了政治利益开始躲着“抗中”走，恰恰说明被民进党视为谋求台独核心手段的“反中抗中牌”已不再奏效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8087e97686143b7461fafa3161e8badd9fb936cf608eadbbdd302abdab57f96&q=75"></div><p align="center"><em>从科技发展到国际局势 本地组织推免费丛书助年轻人认识世界</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1&q=75"></div><p align="center"><em>缪宗翰：当特朗普说出“台湾是中国的一部分”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c54877a7e4e7c40fa9ed48c4ab39c921009800debf3c9a451109da2974f58c6&q=75"></div><p align="center"><em>国大生善用空间 牛车水大厦天台成社区交流场所</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68bae9693d8ebb6564e40c317c37fbb5e87ab2fbd1bc7cd5418b094d08a4e5eb&q=75"></div><p align="center"><em>特朗普再称台湾属于中国 学者：或为晶片案安抚北京</em></p>
 
-“我们希望他们能更深入地认识自己、了解彼此，也认识我们的亚细安邻居，并找到自己的方式来回馈社区。”
+在军事方面，文章称，台湾今年编列近9500亿元新台币（约374亿新元）的国防预算，但在对美军购、武器装备自主研发和兵员招募方面均面临困境。
 
-新加坡国立大学 医学院二年级学生陈思洁（21岁）是此行最年轻的参与者之一。她说，校园里接触的大多是年龄相仿、背景相似的同学，这趟旅程让她有机会结识不同年龄和背景的青年，从不同角度看待事物。
+文章指出，总额约140亿美元的新一批美国对台军售案自今年5月起一再被搁置，至今仍处于“冻结”状态。原定今年全部交付的66架F-16V战机，目前也仅交付11架。
 
-从小较少有机会出国的陈思洁，格外珍惜这次获全额资助的机会。备考O水准会考期间，陈思洁家里一度面对困难，她通过中区社理会的计划获赠书桌和书架。这段受助经历让她萌生回馈社区的念头，后来积极投身 义工 服务。
+台湾首艘自制潜艇“海鲲号”则因工程技术和测试问题，交舰时间已延后一年，至今仍无法确定交舰日期。
 
-这次到老挝，最令她印象深刻的是与当地学生畅谈梦想。一名14岁女生和她一样立志当医生，却不确定自己能否如愿。
+文章也称，民进党政府“倚外”的最大靠山美国，今年展现出越来越清晰的“弃台”姿态。
 
-陈思洁说：“我在她身上看到了自己年少时的影子。不同的是，我很幸运，一路上有机会，也有人支持，让我能继续朝这个梦想迈进。”
+文章将美国总统特朗普接连表态不支持台独、点名敲打台湾总统赖清德，以及近日在社交媒体发文使用“中国（台湾）”的表述，视为最明显的“风向标”。
 
-主办方接下来将把学习之旅拓展至其他亚细安国家，下一趟预计明年6月举行。
+特朗普星期天（12月27日）在社交平台Truth Social发文，谈及限制中国大陆获取先进人工智能（AI）晶片的法案时写道：“记住，几乎所有晶片都是在中国（台湾！）制造的。”
 
-標籤：YMCA、社区发展理事会、老挝、义工、青年、潘丽萍、新加坡国立大学、亚细安
+“日月谭天”也列举赖清德今年出访斯威士兰一度受阻、台湾驻巴布亚新几内亚代表处关闭，以及台湾驻立陶宛代表处面临更名压力等事例，指民进党政府拓展国际空间的努力屡屡受挫。
+
+標籤：央视、台独、台海局势、两岸关系
+
+
+---
+### 曾因发文质疑鸿茅药酒被跨省抓捕 47岁谭秦东去世
+
+*2026-12-29 16:37｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/58bf767badc60d1d164e254c1e55c07a3b984e22c29b162eb41cb5f4e055c9ea?w=800&ssl=1&quality=75"></div><p align="center"><em>曾因发文质疑中国知名药品鸿茅药酒夸大药效而遭跨省抓捕的谭秦东去世，终年47岁。 （互联网）</em></p>
+
+曾因发文质疑中国知名药品鸿茅药酒夸大药效而遭跨省抓捕的谭秦东去世，终年47岁。他的妻子刘璇发布讣告说，谭秦东因心力衰竭引发全身多器官衰竭，经抢救无效，于星期一（12月28日）离世。
+
+刘璇星期二（29日）在社交平台发布讣告说，谭秦东12月上旬因心力衰竭引发全身多器官衰竭，在加护病房治疗半个多月。他星期一凌晨1时30分突发心脏骤停，经医院全力抢救八小时，仍不治身亡。
+
+刘璇说，谭秦东与尿毒症、冠心病抗争近三年。家属决定不举行追悼会，丧事从简，遗体星期二下午火化，安葬于湖南益阳老家。
+
+她也透露，谭秦东的母亲因悲痛引发严重高血压，目前已住院；她将与婆婆共同抚养13岁的女儿。
+
+谭秦东曾是一名医生。2017年12月，他在网络上发表题为《中国神酒鸿毛药酒，来自天堂的毒药》的文章，质疑鸿茅药酒的宣传及其对老年人的健康影响。鸿茅药酒生产企业随后向内蒙古凉城县公安局报案。2018年1月，凉城警方以涉嫌损害商品声誉罪将谭秦东跨省抓捕，并于同月对他执行逮捕。
+
+在被关押97天后，谭秦东取保候审。事件最终以谭秦东发布道歉声明，药酒公司接受道歉，并撤回报案及侵权诉讼收场。
+
+
+---
+### 中国促美国立即停止对古巴动武和胁迫施压
+
+*2026-12-29 16:11｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0636fda9d9413aa4105698081148c2dec78b8fde1d481783f70ebaf1424e8985?w=800&ssl=1&quality=75"></div><p align="center"><em>一名示威者星期二（12月29日）在日本东京的美国驻日大使馆附近，高举写有“别插手古巴事务”的标语牌，抗议美军空袭古巴。 （彭博社）</em></p>
+
+美国空袭古巴、古巴宣布与美国断交后，中国外交部敦促美国立即停止对古巴的军事行动和一切形式的胁迫施压，避免将局势推向更加危险的境地。
+
+中国外交部发言人毛宁星期二（12月29日）在例行记者会上应询时说，针对美国对古巴发动打击，中国已在前一天第一时间阐明严正立场。
+
+毛宁说，中国外长王毅当天上午出席2026年国际形势与中国外交研讨会开幕式时也表明，中国反对美国任意对古巴使用武力，谴责一切公然违反国际法的行径，支持古巴捍卫国家主权和尊严。
+
+毛宁指出，包括拉美国家在内的许多国家都已公开谴责美国动武。“美方应当立即停止对古巴的军事行动，停止一切形式的胁迫施压，避免将局势推向更加危险的境地，损害拉美和加勒比的和平区地位。”
+
+美军当地时间星期一（12月28日）凌晨出动F-35战斗机，空袭古巴首都哈瓦那。美国总统特朗普宣布，美军已摧毁哈瓦那港的军事设施和海军造船厂，行动旨在消除古巴的进攻性无人机和导弹项目。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dba91509b71618038bc6fcd1996e9d75b881e358238f7c61ea9359cf87c6e5e0?w=800&ssl=1&quality=75"></div><p align="center"><em>王毅：反对美国任意对古巴使用武力</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc83ff673d292bfdd4970ab4760e7cbd25c8d21dd09ff03b14b8628f3acbaf18&q=75"></div><p align="center"><em>美对古巴动武惹众怒 欧洲盟友与中俄齐斥违国际法</em></p>
+
+古巴国家主席迪亚斯-卡内尔指美国为军事打击古巴找的借口“完全是诽谤”，并称古巴武装力量已处于全面战备状态，随时准备击退任何侵略。
+
+古巴外长罗德里格斯同日宣布，古巴与美国断绝外交关系，要求美国外交人员立即撤离古巴。
+
+中国外交部发言人星期一在答记者问时，强烈谴责美国再次对一个主权国家动武，批评美国严重违反国际法，侵犯古巴主权，违反《联合国宪章》宗旨和原则，威胁拉美和加勒比地区乃至世界和平与安全。
+
+中国外交部和中国驻古巴大使馆同日也提醒中国公民近期暂勿前往古巴，呼吁已在当地的中国公民和机构密切关注安全形势，加强安全防范，避免接近敏感设施，做好各项应急准备。
+
+標籤：美国、古巴、中国、拉丁美洲、中国外交、中国外交部
 
 
 ---
@@ -2736,7 +2856,7 @@ RTSO当时指出，公司通过客流研究和财务模型分析，综合考虑�
 
 *2026-12-29 15:27｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3670d20841edd4c6e317e96784f9e5baf7ec3f86116933ffdbaf5b9dd23d9588?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国务院总理李强（右）星期二（12月29日）在广西桂林与赴华出席澜沧江—湄公河合作第五次领导人会议的缅甸总统敏昂莱会面。 （中新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3670d20841edd4c6e317e96784f9e5baf7ec3f86116933ffdbaf5b9dd23d9588%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国务院总理李强（右）星期二（12月29日）在广西桂林与赴华出席澜沧江—湄公河合作第五次领导人会议的缅甸总统敏昂莱会面。 （中新社）</em></p>
 
 中国国务院总理李强与缅甸总统敏昂莱会面时，呼吁缅方加大力度打击网赌电诈，并表示中方愿与缅方加强地区和国际事务协调，捍卫两国共同利益。
 
@@ -2760,7 +2880,7 @@ RTSO当时指出，公司通过客流研究和财务模型分析，综合考虑�
 
 *2026-12-29 15:26｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c2ae7b1b52467d3f8467339eda7f4e66be736bd3b8e608d370bccd37c47b1138?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc2ae7b1b52467d3f8467339eda7f4e66be736bd3b8e608d370bccd37c47b1138&q=75"></div>
 
 中国全国跳绳锦标赛在浙江登场，裁判们在开幕式上呈现花式跳绳表演，嗨翻全场。
 
@@ -2774,7 +2894,7 @@ RTSO当时指出，公司通过客流研究和财务模型分析，综合考虑�
 
 *2026-12-29 14:51｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ed86013e4a0714baa04120d9422d560f4b59e1edb7562441e7c2285428a4dc4b?w=800&ssl=1&quality=75"></div><p align="center"><em>针对美国总统特朗普近期有关台湾的言论，台湾总统赖清德强调“台湾就是台湾”，并称台海和平稳定攸关全球繁荣与安全。图为11月28日，台湾地方选举结束后，赖清德在台北的民进党总部举行的记者会上发言。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fed86013e4a0714baa04120d9422d560f4b59e1edb7562441e7c2285428a4dc4b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>针对美国总统特朗普近期有关台湾的言论，台湾总统赖清德强调“台湾就是台湾”，并称台海和平稳定攸关全球繁荣与安全。图为11月28日，台湾地方选举结束后，赖清德在台北的民进党总部举行的记者会上发言。 （路透社）</em></p>
 
 美国总统特朗普日前称“台湾是中国的一部分”，台湾总统赖清德回应时强调，“台湾就是台湾”，并称台湾的民主与自由是全球高科技及人工智能（AI）产业稳健发展的重要前提，台海和平稳定更攸关全球繁荣与安全。
 
@@ -2830,7 +2950,7 @@ RTSO当时指出，公司通过客流研究和财务模型分析，综合考虑�
 
 *2026-12-29 14:29｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d5dde7975378c05d89c16b383f08de01a2cfbfb5e70bc3cad0e950e30299eb76?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾海巡署计划增建大型巡防舰，研发更多低致命性武器，以应对中国大陆海上民兵的灰色地带行动。图为台湾海巡署“高雄舰”2016年11月29日在南中国海太平岛附近海域参加救援演习。 （路透社档案照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd5dde7975378c05d89c16b383f08de01a2cfbfb5e70bc3cad0e950e30299eb76%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾海巡署计划增建大型巡防舰，研发更多低致命性武器，以应对中国大陆海上民兵的灰色地带行动。图为台湾海巡署“高雄舰”2016年11月29日在南中国海太平岛附近海域参加救援演习。 （路透社档案照）</em></p>
 
 （台北综合讯）台湾海巡署已将具有党政背景的中国大陆船舶列入监控名单，并计划增建大型巡防舰、研发更多低致命性武器和配备舰载无人机，以应对大陆海上民兵的灰色地带行动。
 
@@ -2842,7 +2962,7 @@ RTSO当时指出，公司通过客流研究和财务模型分析，综合考虑�
 
 报告指出，近期大陆渔船在东海及台湾周边海域出现大规模集结、编队航行、长时间滞留及异常排列等情况，明显有别于一般捕鱼作业。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/533232e1c774af7f7ef7bdcb38a6c33b7acbaabb516a57e15eb01009231c4060?w=800&ssl=1&quality=75"></div><p align="center"><em>中国大陆再赴台湾以东海域执法 陆委会指大陆船只半年来“有换班没离开”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F533232e1c774af7f7ef7bdcb38a6c33b7acbaabb516a57e15eb01009231c4060&q=75"></div><p align="center"><em>中国大陆再赴台湾以东海域执法 陆委会指大陆船只半年来“有换班没离开”</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0356abe25a78b8f52698855964fe23fb11989c73977bc59b7a724df123a0b922&q=75"></div><p align="center"><em>大陆科考船在吕宋海峡海缆附近作业时间两年增近五倍</em></p>
 
@@ -2870,7 +2990,7 @@ RTSO当时指出，公司通过客流研究和财务模型分析，综合考虑�
 
 *2026-12-29 14:24｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/68bda45a2c71b184e75badbc2916a6e297123ca86cbb52e78a9dc48fe4755aff?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾前台中市长卢秀燕星期二（12月29日）在社媒发文，敦促台湾政府与美国沟通，确保美国对台政策保持不变。 （自由时报档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68bda45a2c71b184e75badbc2916a6e297123ca86cbb52e78a9dc48fe4755aff%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾前台中市长卢秀燕星期二（12月29日）在社媒发文，敦促台湾政府与美国沟通，确保美国对台政策保持不变。 （自由时报档案照片）</em></p>
 
 美国总统特朗普在社媒发文再称“台湾是中国一部分”后，台湾前台中市长卢秀燕敦促台湾政府与美国沟通，确保美国对台政策保持不变。
 
@@ -3005,104 +3125,6 @@ RTSO当时指出，公司通过客流研究和财务模型分析，综合考虑�
 公开资料显示，谢志峰1983年毕业于上海交通大学后赴美，曾任职于美国英特尔，2001年5月加入创办初期的中芯国际，2011年离职。他于2017年与长江存储首任首席执行官杨士宁联合创办芯盟科技。
 
 標籤：中芯国际、台积电、晶片、人工智能、中国
-
-
----
-### 中国市场监管工作会议部署明年重点工作：深入整治内卷式竞争
-
-*2026-12-29 12:33｜联合早报*
-
-中共中央经济工作会议再次部署“反内卷”后，不久前召开的全国市场监管工作会议部署了明年重点工作，其中包括深入整治内卷式竞争。
-
-中国国家市场监督管理总局在官网公布，全国市场监管工作会议12月27日至28日上午在北京召开。会议总结2026年工作，分析当前形势，部署2027年重点任务。市场监管总局党组书记、局长刘桂平作工作报告。
-
-会议形容2027年是党和国家政治生活中十分重要的一年，并强调要贯通实施法治监管、信用监管、智慧监管、穿透式监管、全链条全领域监管，加快推进市场监管体系和能力现代化，更好激发市场活力、规范市场秩序、提升质量水平、守牢安全底线，以服务经济社会高质量发展的实干实绩迎接党的二十一大胜利召开。
-
-会议要求扎实有序推进2027年重点工作。会议部署的其中一项重点工作，是提高公平竞争治理效能，强化竞争政策基础地位，深入整治内卷式竞争，加强竞争政策国际应对，促进全国统一大市场建设和双循环顺畅运行。
-
-另一项是健全平台经济治理机制，构建“政府管平台、平台管商家、商家管秩序、秩序靠大家、监管优生态”格局，促进平台经济各方主体共赢发展。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b67489ca51128bd7a24c1c8a30c92d6b824f793ce6a5865ea4832b3738d54d4&q=75"></div><p align="center"><em>下午察：习近平在年度经济会议上“加重语气”</em></p>
-
-会议也说，元旦、春节将至，各级市场监管部门要始终绷紧安全这根弦，强化风险隐患排查和应急处置，严格落实值班值守等制度。要做好重要民生商品稳价保质等工作，维护好节日期间市场秩序和消费环境。
-
-另一方面，国家市场监督管理总局党组成员、副局长潘晓东星期一（12月28日）在2026央视财经论坛上说，持续深入整治内卷式竞争，依法查处链主企业、平台企业、公用事业经营者等实施的排除、限制竞争行为。
-
-据央视财经报道，潘晓东也在论坛上提到，整治违法干预市场竞争行为，推动消除要素获取、资质认定、招标投标等方面壁垒，促进商品要素资源在更大范围畅通流动；全链条治理涉企乱收费，常态化开展执法检查。
-
-標籤：内卷
-
-
----
-### 上海将建词元工厂 争取2028年AI产业规模突破8500亿人民币
-
-*2026-12-29 12:19｜联合早报*
-
-上海将建设面向人工智能（AI）代理（中国称智能体）的词元工厂，加大算力券、模型券等政策支持力度，并推广以算力和语料作价入股的模式，力争到2028年将AI产业规模扩大至8500亿元人民币（1649亿新元）以上。
-
-上海市政府官网星期二（12月29日）公布《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》，提出实施“一区一策”，推动AI赋能产业转型，加快打造具有全球影响力的世界级AI产业集群。
-
-根据方案，到2028年，上海重点领域的AI代理应用普及率将达到85%，推动2万台具身智能机器人投入实际应用，培育100个以上标志性智能原生产品和服务，孵化至少3000家AI相关创新企业，并实现多款新型智能终端出货量突破千万台。
-
-在算力基础设施方面，上海将打造自主可控的智能算力云服务技术体系，加强不同类型算力资源的整合，提升软硬件协同运作和灵活调度计算任务的能力。
-
-上海也将建设面向AI代理的词元工厂，培育“结果即服务”（RaaS）等新型商业模式，推动AI服务向以实际交付成果衡量价值的方向发展。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F83159aec70de8f98fab920fa80f3d32fd22abc412cbbfcb52e17f6bb772b7739&q=75"></div><p align="center"><em>上海出台“沪十条”扶持AI初创企业 发放词元补贴</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb49df1a902aae55716fd62168c8af60cf3b03f118981c2740f61408d8f44b54&q=75"></div><p align="center"><em>浙江打造首个“词元自由岛” 创业者每年可申领10亿词元</em></p>
-
-词元（Token）是AI大模型处理和生成信息的基本单位，也是目前大模型服务商向用户收费的主要计量单位之一。词元工厂则通过整合算力、模型和软件等资源，将计算能力转化为可供用户调用的AI服务。
-
-在技术研发方面，上海将支持智能算力晶片研发，探索存算一体、光计算等前沿技术，并实施前沿模型“攀峰”计划，攻关10万亿参数级基础模型，探索持续学习、递归自我改进等新型训练方式。
-
-上海也将建设AI代理开发平台、应用商店和技能市场，遴选具备条件的创新机构，推动AI代理深度参与企业规划、管理和运营等各个环节。
-
-在扶持AI创业方面，上海将发挥市人工智能先导产业母基金的引导作用，鼓励区级投资平台和更多社会资本“投早、投小”，即投资早期项目和小型企业，并推动重点企业设立风险投资基金，推广算力和语料作价入股模式。
-
-上海还将建设一批“一人公司”（OPC）社区，为创业者提供弹性算力、专业孵化和创业辅导等服务，降低创业成本，并鼓励各区开放应用场景，支持一人公司在实际应用中验证和改进产品。
-
-在推动AI产品商业化方面，上海将加强具身智能晶片、高性能电池、关节模组和灵巧手等软硬件研发，推动具身智能机器人在智能制造、医疗康养和商业零售等领域大规模应用。
-
-在安全监管方面，上海提出对AI新兴业态实行包容审慎监管，探索对AI代理实施分级治理，加强从开发、部署到应用各环节的安全防护。
-
-上海还将支持世界人工智能合作组织建设，筹建中国—金砖国家人工智能应用合作中心，扩大中国开源社区的国际影响力。
-
-標籤：中国、上海、人工智能
-
-
----
-### 特朗普称台湾属中国 卓荣泰：没必要用地理位置决定台湾命运
-
-*2026-12-29 11:44｜联合早报*
-
-针对美国总统特朗普谈及晶片制造时将台湾归为中国的一部分，台湾行政院长卓荣泰强调，台湾就是台湾，没有必要用地理位置决定台湾的命运。
-
-综合台湾《联合报》和ETtoday新闻云报道，卓荣泰星期二（12月29日）受访时说，台湾就是台湾，台湾制造更是独一无二的，代表台湾的制造品质和先进科技实力。
-
-卓荣泰说，台湾绝对有能力与合作伙伴共享经济发展成果，也能与民主盟友建立“非红民主供应链”，“没有必要用地理位置来决定台湾的命运”。
-
-他说，台湾正以自身实力向全世界发声，希望国际社会正视“中华民国台湾”为全球科技、经济发展及区域和平稳定所做的努力。
-
-特朗普星期天（12月27日）在社交平台Truth Social发文，表明不会签署一项旨在限制中国大陆获取先进人工智能（AI）晶片的法案，但会让法案自动成为法律。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68bae9693d8ebb6564e40c317c37fbb5e87ab2fbd1bc7cd5418b094d08a4e5eb&q=75"></div><p align="center"><em>特朗普再称台湾属于中国 学者：或为晶片案安抚北京</em></p>
-
-他警告，这项立法将严重损害美中关系，并写道：“记住，几乎所有晶片都是在中国（台湾！）制造的。”
-
-美国新闻网站Axios同日披露，白宫在圣诞假期期间以特朗普的名义向国会共和党议员发出讯息，警告限制晶片出口的立法将使中国大陆进攻台湾变得“不可避免”，甚至可能引发第三次世界大战。
-
-特朗普在讯息中还称，全球几乎所有晶片都在台湾制造，并称“不管你喜不喜欢，所有人都认为台湾是中国的一部分”。
-
-台湾外交部星期一（12月28日）发声明，批评相关错误言论无助于台美共同确保超智能（Super Intelligence，简称SI）民主供应链的全球领先地位。
-
-台湾外交部重申，“中华民国台湾与中华人民共和国不仅互不隶属，中华人民共和国也从未统治过台湾”，并强调“台湾就是台湾”“Made in Taiwan就是在台湾制造”。
-
-中国大陆外交部发言人毛宁同日在例行记者会上应询时则重申，世界上只有一个中国，台湾是中国的一部分，一个中国原则也是中美三个联合公报确立的两国关系的政治基础。
-
-毛宁敦促美国恪守一个中国原则，慎重处理台湾问题。
-
-標籤：特朗普、卓荣泰、台湾、台海局势、台美关系
 
 
 ---

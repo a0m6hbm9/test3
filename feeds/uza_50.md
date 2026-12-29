@@ -50,6 +50,22 @@
 
 
 ---
+### 乌兹别克斯坦机场历史上首次在一年内服务1700万名旅客
+
+*2026-12-29 17:20｜Sherzod Isayev*
+
+近年来，我国在航空业发展、机场基础设施现代化、开通新航线和提高旅客服务质量方面开展了大规模工作。这也体现在航空运输需求和客流量的增长上。
+
+
+---
+### 五角大楼为何打击古巴？
+
+*2026-12-29 16:55｜Sherzod Isayev*
+
+美国武装力量对哈瓦那军舰修理企业的打击在国际层面引发强烈反应。古巴政府将华盛顿的行动评价为无端侵略。欧洲城市爆发示威。
+
+
+---
 ### 一杯咖啡中凝聚的新疆精神
 
 *2026-12-29 16:04｜Sherzod Isayev*
@@ -80,7 +96,7 @@
 
 在国际舞台上，对美国打击的反应各不相同。一些国家谴责这一举措，另一些则表示支持。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/26/9464834c0dceb309efcf823ad661cd30_low.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美国：委内瑞拉之后轮到古巴了吗？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F26%2F9464834c0dceb309efcf823ad661cd30_low.webp&q=75"></div><p align="center"><em>美国：委内瑞拉之后轮到古巴了吗？</em></p>
 
 
 ---
@@ -106,7 +122,7 @@
 
 伊朗外交部发言人伊斯梅尔·巴加伊在周度新闻发布会上表示，在制裁解除和美国海上封锁结束之前，德黑兰不会与华盛顿谈判。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/05/19/14/42/aZ1hKSvoNcRkOFug8M7WPODHlGxy7gcU_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普暂停了对伊朗的打击计划，但是……</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F05%2F19%2F14%2F42%2FaZ1hKSvoNcRkOFug8M7WPODHlGxy7gcU_low.jpg&q=75"></div><p align="center"><em>特朗普暂停了对伊朗的打击计划，但是……</em></p>
 
 
 ---
@@ -124,7 +140,7 @@
 
 学生运动候选人拉多米尔·萨伊奇奇在总统选举中以84.75%的得票率获胜。他将接替担任总统九年的亚历山大·武契奇。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/10/12/22/ifcUlUGOQQaWUfhBksHL3nfBjryS0g49_low.png?w=800&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚总统：欧洲正处于一场大战的边缘</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F10%2F12%2F22%2FifcUlUGOQQaWUfhBksHL3nfBjryS0g49_low.png&q=75"></div><p align="center"><em>塞尔维亚总统：欧洲正处于一场大战的边缘</em></p>
 
 
 ---
@@ -150,7 +166,7 @@
 
 12月23日，移民局为在鞑靼斯坦共和国拉伊舍沃区“叶戈里耶夫斯基温室”有限责任公司工作的近100名乌兹别克斯坦公民组织了新年节日活动。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/09/21/12/44/2HFsEd9wLBpaETDzgr2bjmqefEWvw6iB_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这个节日是友谊、和平和艺术团结的盛会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F09%2F21%2F12%2F44%2F2HFsEd9wLBpaETDzgr2bjmqefEWvw6iB_low.jpg&q=75"></div><p align="center"><em>这个节日是友谊、和平和艺术团结的盛会</em></p>
 
 
 ---
@@ -159,22 +175,6 @@
 *2026-12-28 16:35｜Sherzod Isayev*
 
 自今年12月26日起，塔什干与毛里求斯之间首次开通直航。航班由“Uzbekistan Airways”航空公司现代波音787梦想客机执飞。
-
-
----
-### 国际象棋：战胜哈萨克斯坦队的我国青年将在半决赛与白俄罗斯同龄人较量
-
-*2026-12-28 16:15｜Sherzod Isayev*
-
-在土耳其伊斯坦布尔市举行的国际象棋中小学生“FIDE ISCF World Schools Team Championship 2026”团体世界锦标赛四分之一决赛已结束。
-
-
----
-### 哈萨克斯坦将为外国投资者和高技能专家引入“黄金签证”
-
-*2026-12-28 15:56｜Sherzod Isayev*
-
-据哈萨克斯坦共和国议会新闻处消息，“黄金签证”（Altyn Visa）获得权将授予外国投资者和商业移民、高技能专家、为在国家和国有部门工作而吸引的董事会成员和官员，以及在国际或国家层面取得成就的人士。
 
 
 ---

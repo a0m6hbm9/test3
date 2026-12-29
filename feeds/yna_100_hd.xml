@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cn.yna.co.kr/news</id>
   <title>韓聯社中文網 Yonhap News（韓國國家通訊社）</title>
-  <updated>2026-12-29T20:19:51+09:00</updated>
+  <updated>2026-12-29T21:05:31+09:00</updated>
   <author>
     <name>韓聯社中文網 Yonhap News（韓國國家通訊社）</name>
   </author>
@@ -11,9 +11,40 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcn.yna.co.kr.ico</icon>
   <subtitle>韓聯社中文網 Yonhap News（韓國國家通訊社） 自動轉載 ─ 授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有</subtitle>
   <entry>
+    <id>https://cn.yna.co.kr/view/ACK20261229004300881</id>
+    <title>详讯：韩最高院长曹喜大弹劾审判首次庭前会议举行</title>
+    <updated>2026-12-29T21:05:31+09:00</updated>
+    <author>
+      <name>朴慧润</name>
+    </author>
+    <content type="html"><![CDATA[<p>韩联社首尔12月29日电 韩国大法院（最高法院）院长曹喜大弹劾审判首次庭前会议29日举行。
+</p>
+<p>国会弹劾检控团和曹喜大的代理律师团当天3时出席在宪法裁判所（宪法法院）举行的庭前会议。这是控辩双方自弹劾审判程序启动以来首次碰面。检控团和律师团全部成员均出庭，检控委员和曹喜大本人则缺席。
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229004300881_02_i_P4.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p>12月29日，在首尔钟路区的宪法裁判所，曹喜大弹劾审判首次庭前会议举行。图为国会弹劾检控团（上）和曹喜大的法律代理人团出庭。 韩联社
+</p>
+<p>负责梳理弹劾案审理争点的两名“受命法官”郑亨植和郑桂先主持庭前会议。郑桂先逐一列举了六项弹劾理由，并要求国会弹劾检控团对其中理由阐述不够明确或可能遭到反驳的部分作出补充说明。郑桂先要求曹喜大方面整理并提交有关紧急戒严当天法院行政处召开的紧急干部会议的具体情况，包括会议召开目的、经过、与会人员名单以及是否留有会议记录等。
+</p>
+<p>在庭前会议上，控辩双方围绕国会是否滥用弹劾权针锋相对。曹喜大方面谴责称，国会因对特定判决产生不满而弹劾曹喜大，无疑是对司法部门的攻击。曹喜大辩护人李悰锡提及了执政党共同民主党议员卢宗勉的发言，即民主党内部有人近期主张，应弹劾负责重审总统李在明涉嫌违反《公职选举法》案的法官。李悰锡指出，这明确暴露了国会发起弹劾的真正目的。
+</p>
+<p>国会弹劾检控团方面就此反驳称，曹喜大弹劾案与司法独立无关。被请求人（曹喜大）屡次超越司法行政权和审判权权限范围，国会发起弹劾的六项理由中有两项就与此相关，故此案旨在维护宪法秩序。
+</p>
+<p>宪法法院将于下月12日下午再次举行庭前会议，就证据采纳和证人选定等进行讨论。（完）
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122915900001300_P4.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p>12月29日，在首尔钟路区的宪法裁判所，曹喜大弹劾审判首次庭前会议举行。 韩联社/联合采访团
+</p>]]></content>
+    <link href="https://cn.yna.co.kr/view/ACK20261229004300881"/>
+    <summary>韩联社首尔12月29日电 韩国大法院（最高法院）院长曹喜大弹劾审判首次庭前会议29日举行。国会弹劾检控团和曹喜大的代理律师团当天3时出席在宪法裁判所（宪法法院）举行的庭前会议。这是...</summary>
+    <published>2026-12-29T21:05:31+09:00</published>
+  </entry>
+  <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229004200881</id>
     <title>韩法务部出入境网页遭袭 39.8万条外国人信息被泄</title>
-    <updated>2026-12-29T20:19:51+09:00</updated>
+    <updated>2026-12-29T12:26:25.322995+00:00</updated>
     <author>
       <name>张黎莉</name>
     </author>
@@ -36,7 +67,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229004100881</id>
     <title>韩政府12·29济州航空空难中期调查报告出炉</title>
-    <updated>2026-12-29T11:53:36.894963+00:00</updated>
+    <updated>2026-12-29T12:26:25.322995+00:00</updated>
     <author>
       <name>张黎莉</name>
     </author>
@@ -61,7 +92,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229004000881</id>
     <title>韩政府密切关注美国空袭古巴 暂不予评价</title>
-    <updated>2026-12-29T09:37:41+00:00</updated>
+    <updated>2026-12-29T12:26:25.322995+00:00</updated>
     <author>
       <name>张黎莉</name>
     </author>
@@ -86,7 +117,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229003900881</id>
     <title>韩国国会通过驻外维和部队派遣期限延长案</title>
-    <updated>2026-12-29T08:25:12+00:00</updated>
+    <updated>2026-12-29T12:26:25.322995+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -159,13 +190,13 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229003000881</id>
     <title>古巴驻韩大使：望国际社会谴责美国打击古巴</title>
-    <updated>2026-12-29T11:53:36.894963+00:00</updated>
+    <updated>2026-12-29T12:26:25.322995+00:00</updated>
     <author>
       <name>张黎莉</name>
     </author>
     <content type="html"><![CDATA[<p>韩联社首尔12月29日电 古巴驻韩国大使克劳迪奥·蒙松29日在接受韩联社书面采访时就美国打击古巴一事表示，期待国际社会各成员依照国际法和《联合国宪章》，对美国实施的非法且毫无正当理由的军事侵略行为予以谴责。
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/19/PYH2026101918190001300_P4.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F19%2FPYH2026101918190001300_P4.jpg&q=75"/>
 </p>
 <p>资料图片：古巴驻韩国大使克劳迪奥·蒙松 韩联社
 </p>
@@ -259,7 +290,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229002300881</id>
     <title>韩济州航空空难两周年 遗属举办悼念活动</title>
-    <updated>2026-12-29T11:53:36.894963+00:00</updated>
+    <updated>2026-12-29T12:26:25.322995+00:00</updated>
     <author>
       <name>张黎莉</name>
     </author>
@@ -271,7 +302,7 @@
 </p>
 <p>韩圣淑在致悼词时表示，政府在遇难者遗体收敛和给予应有礼遇方面的工作不到位，她代表政府再次致歉。她强调，将彻查事故原因，并明确追究事故善后过程中出现问题所涉及的责任。
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122905980001300_P4.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905980001300_P4.jpg&q=75"/>
 </p>
 <p>12月29日，在务安机场，韩圣淑在12·29空难两周年悼念活动上向遗属鞠躬致歉。 韩联社
 </p>
@@ -309,13 +340,13 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229002100881</id>
     <title>韩航司PARATA邀请中国旅行社代表来韩考察交流</title>
-    <updated>2026-12-29T11:53:36.894963+00:00</updated>
+    <updated>2026-12-29T12:26:25.322995+00:00</updated>
     <author>
       <name>刘羽安</name>
     </author>
     <content type="html"><![CDATA[<p>韩联社襄阳12月29日电 韩国航司PARATA航空（前身为江原航空）29日表示，公司本月26日至28日邀请十余名中国旅行社代表来韩开展旅游考察交流活动，向其介绍江原道的旅游资源。
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229002100881_01_i_P4.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229002100881_01_i_P4.jpg&q=75"/>
 </p>
 <p>PARATA航空邀请中国旅游业人士来韩开展旅游考察交流活动。 PARATA航空供图（图片严禁转载复制）
 </p>
@@ -330,7 +361,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229001500881</id>
     <title>韩企农心在上海虹桥祥源希尔顿打造辛拉面体验区</title>
-    <updated>2026-12-29T11:53:36.894963+00:00</updated>
+    <updated>2026-12-29T12:26:25.322995+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -340,7 +371,7 @@
 </p>
 <p>农心正在国内外开展丰富多彩的活动，庆祝辛拉面上市40周年。（完）
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229001500881_01_i_P4.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229001500881_01_i_P4.jpg&q=75"/>
 </p>
 <p>农心在上海虹桥祥源希尔顿酒店打造辛拉面体验区。 农心供图（图片严禁转载复制）
 </p>]]></content>
@@ -351,7 +382,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229001400881</id>
     <title>韩国49所高校学生通过决议谴责弹劾最高院长</title>
-    <updated>2026-12-29T11:53:36.894963+00:00</updated>
+    <updated>2026-12-29T12:26:25.322995+00:00</updated>
     <author>
       <name>李政芸</name>
     </author>
@@ -365,7 +396,7 @@
 </p>
 <p>据介绍，全国高校学生会联合组织“共同行动”将于31日召开代表会议，商讨后续应对方案。该组织曾于23日在首尔新村举行集会，后行进至汝矣岛国会前。据主办方估算，约8500人参加国会前的集会。（完）
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122902030006200_P4.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122902030006200_P4.jpg&q=75"/>
 </p>
 <p>12月29日凌晨，江原大学学生大会在该校春川校区举行。 韩联社/江原大学供图（图片严禁转载复制）
 </p>]]></content>
@@ -395,13 +426,13 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229001200881</id>
     <title>韩国第一代国产护卫舰全部退役</title>
-    <updated>2026-12-29T11:53:36.894963+00:00</updated>
+    <updated>2026-12-29T12:26:25.322995+00:00</updated>
     <author>
       <name>李政芸</name>
     </author>
     <content type="html"><![CDATA[<p>韩联社首尔12月29日电 韩国海军29日在庆尚南道镇海海军基地为第一代国产护卫舰“釜山”号和“清州”号举行退役仪式。至此，韩国海军9艘蔚山级护卫舰全部退役，负责东、西、南部海域防务的各舰队主力舰均已换装新型护卫舰。
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229001200881_03_i_P4.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229001200881_03_i_P4.jpg&q=75"/>
 </p>
 <p>“釜山”号护卫舰 海军供图（图片严禁转载复制）
 </p>
@@ -416,26 +447,9 @@
     <published>2026-12-29T10:18:42+09:00</published>
   </entry>
   <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261229001100881</id>
-    <title>韩片《可能的爱》斩获美国佐治亚影评人协会奖</title>
-    <updated>2026-12-29T00:30:26+00:00</updated>
-    <author>
-      <name>刘羽安</name>
-    </author>
-    <content type="html"><![CDATA[<p>韩联社洛杉矶12月28日电 据美国佐治亚影评人协会当地时间28日在官网公布的2026年度评选结果，韩国电影《可能的爱》荣获佐治亚影评人协会奖最佳国际影片奖项。
-</p>
-<p>该片主演全度妍入围最佳女主角奖，但最终不敌恐怖片《痴迷》的印达·纳瓦雷特，与奖项失之交臂。
-</p>
-<p>本月初，《可能的爱》荣膺纽约影评人协会奖双冠王和洛杉矶影评人协会奖三冠王，此后又接连获得美国多家影评人协会奖项，受到业内持续关注。值得一提的是，该片还入围美国评论家选择奖电影类最佳影片、最佳外语片和最佳女主角奖（全度妍），颁奖典礼将于明年1月3日在美国加利福尼亚州圣莫尼卡的‌巴克汉格举行。（完）
-</p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261229001100881"/>
-    <summary>韩联社洛杉矶12月28日电 据美国佐治亚影评人协会当地时间28日在官网公布的2026年度评选结果，韩国电影《可能的爱》荣获佐治亚影评人协会奖最佳国际影片奖项。该片主演全度妍入围最佳...</summary>
-    <published>2026-12-29T09:30:26+09:00</published>
-  </entry>
-  <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229000500881?section=politics/index</id>
     <title>韩外交部：确认在古巴20余名韩公民安全</title>
-    <updated>2026-12-29T11:24:49.054097+00:00</updated>
+    <updated>2026-12-29T12:26:25.322995+00:00</updated>
     <author>
       <name>李政芸</name>
     </author>
@@ -449,15 +463,15 @@
 </p>
 <p>12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -468,7 +482,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261228003300881?section=politics/index</id>
     <title>韩宪院现有审判庭将审理最高院长弹劾案 无法官回避</title>
-    <updated>2026-12-28T11:52:25+00:00</updated>
+    <updated>2026-12-29T12:26:25.322995+00:00</updated>
     <author>
       <name>张黎莉</name>
     </author>
@@ -482,15 +496,15 @@
 </p>
 <p>12月28日，在宪法法院前，警力正在执勤。 韩联社
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -519,15 +533,15 @@
 </p>
 <p>12月28日，在中央政府果川办公楼，检察总长人选推荐委员会委员长文武一发言。 韩联社
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -538,7 +552,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261228003000881?section=politics/index</id>
     <title>韩国外长任雄淳会见美国驻韩大使斯蒂尔</title>
-    <updated>2026-12-29T11:24:49.054097+00:00</updated>
+    <updated>2026-12-29T12:26:25.322995+00:00</updated>
     <author>
       <name>张黎莉</name>
     </author>
@@ -560,15 +574,15 @@
 </p>
 <p>12月28日，任雄淳（右）发文介绍与美国驻韩大使米歇尔·斯蒂尔会见情况。 任雄淳社交平台X账号截图（图片严禁转载复制）
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -600,7 +614,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261228001500881?section=politics/index</id>
     <title>韩总统府：将严肃应对涉总统与记者座谈不实信息</title>
-    <updated>2026-12-29T11:24:49.054097+00:00</updated>
+    <updated>2026-12-29T12:26:25.322995+00:00</updated>
     <author>
       <name>尹洪京</name>
     </author>
@@ -614,15 +628,15 @@
 </p>
 <p>资料图片：当地时间12月19日，在美国佛罗里达州瓦科达哈契湿地公园，韩国总统李在明与随行记者团座谈。 韩联社
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -651,15 +665,15 @@
 </p>
 <p>12月28日，在青瓦台，韩国总统李在明（左）向国情院院长康锦实颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -751,15 +765,15 @@
 </p>
 <p>当地时间12月24日，美国国务院发布新闻稿称，韩美外长日前通电话。 美国国务院资料截图（图片严禁转载复制）
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -786,15 +800,15 @@
 </p>
 <p>资料图片：12月24日，在青瓦台，李在明举行首席秘书和辅佐官会议。 韩联社
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -805,7 +819,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224002500881?section=politics/index</id>
     <title>李在明呼吁公共机构配合地方迁移计划</title>
-    <updated>2026-12-29T11:24:49.054097+00:00</updated>
+    <updated>2026-12-29T12:26:25.322995+00:00</updated>
     <author>
       <name>边龙珠</name>
     </author>
@@ -821,15 +835,15 @@
 </p>
 <p>12月24日，李在明在青瓦台主持召开首席秘书和辅佐官会议。 韩联社
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -873,15 +887,15 @@
 </p>
 <p>据朝中社12月28日报道，纪念朝鲜民主主义人民共和国宪法节升国旗仪式暨中央宣誓大会前一日在平壤议事堂举行，国务委员会委员长金正恩出席。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -912,15 +926,15 @@
 </p>
 <p>分析认为，此举主要反映了朝鲜摒弃统一路线，将韩朝关系定性为“敌对的两个国家”关系的政策基调。朝鲜国务委员会委员长金正恩于2023年底宣布“朝韩是正在交战的两个国家”后，朝鲜在宪法和党章党规中都删除“统一”“民族团结”“南朝鲜”相关内容。本月17日，金正恩为金正日去世15周年中央追悼大会上致掉词时也未提及“韩朝统一”。（完）
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -931,7 +945,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261222001700881?section=nk/index</id>
     <title>朝鲜去年经济增速保三 韩朝GDP相差56倍</title>
-    <updated>2026-12-29T05:54:12.620696+00:00</updated>
+    <updated>2026-12-29T12:26:25.322995+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -951,15 +965,15 @@
 </p>
 <p>人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -987,21 +1001,21 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229001000881?section=economy/index</id>
     <title>股市开盘：KOSPI▲42.09</title>
-    <updated>2026-12-29T09:01:26+09:00</updated>
+    <updated>2026-12-29T00:01:26+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -1012,21 +1026,21 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229000900881?section=economy/index</id>
     <title>股市开盘：KOSDAQ▲3.83</title>
-    <updated>2026-12-29T00:01:14+00:00</updated>
+    <updated>2026-12-29T12:26:25.322995+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -1037,21 +1051,21 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261228002000881?section=economy/index</id>
     <title>股市收盘：KOSDAQ▲0.47</title>
-    <updated>2026-12-28T06:33:21+00:00</updated>
+    <updated>2026-12-29T12:26:25.322995+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -1068,15 +1082,15 @@
     </author>
     <content type="html"><![CDATA[<p>KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -1106,15 +1120,15 @@
     </author>
     <content type="html"><![CDATA[<p>KOSPI开盘报5173.20点，较前一交易日下跌73.23点。
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -1131,15 +1145,15 @@
     </author>
     <content type="html"><![CDATA[<p>KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -1205,15 +1219,15 @@
     </author>
     <content type="html"><![CDATA[<p>KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -1230,15 +1244,15 @@
     </author>
     <content type="html"><![CDATA[<p>KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -1287,15 +1301,15 @@
     </author>
     <content type="html"><![CDATA[<p>KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -1334,15 +1348,15 @@
 </p>
 <p>2026年12月21日韩国主要报纸头条新闻
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>
@@ -1401,15 +1415,15 @@
 </p>
 <p>2024年 一架从泰国曼谷出发的济州航空7C2216航班在全罗南道务安国际机场着陆时脱离跑道并撞向机场围墙，造成179人遇难，仅2人幸存。
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -1442,15 +1456,15 @@
 </p>
 <p>12月26日晚，在首尔中区的东国大学校园，学生们举行学生大会，就反对弹劾曹喜大的决议进行表决。 韩联社
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -1502,15 +1516,15 @@
 </p>
 <p>本月23日，多所高校学生会组成的“维护民主宪政秩序全国高校学生会共同行动”在首尔新村举行大规模集会，并游行前往国会，谴责国会弹劾大法院院长。27日，来自各地的中学生也在国会前举行集会，之后经由最大在野党国民力量党部大楼游行至执政党共同民主党党部大楼，敦促驳回弹劾。（完）
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -1549,15 +1563,15 @@
 </p>
 <p>2026年12月18日韩国主要报纸头条新闻
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>
@@ -1608,15 +1622,15 @@
 </p>
 <p>2023年 韩国与海湾阿拉伯国家合作委员会签署自由贸易协定（FTA）。
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -1627,7 +1641,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261227000600881?section=society/index</id>
     <title>韩国青少年集会游行谴责国会弹劾最高院院长</title>
-    <updated>2026-12-29T09:07:38.741157+00:00</updated>
+    <updated>2026-12-29T12:26:25.322995+00:00</updated>
     <author>
       <name>尹洪京</name>
     </author>
@@ -1649,17 +1663,17 @@
 </p>
 <p>截至当天，以高丽大学为起点，中央大学、釜山大学、延世大学、西江大学、首尔大学、梨花女子大学、庆熙大学和檀国大学等全国22所高校陆续举行学生大会，表决通过关于谴责国会弹劾大法院院长的决议。本月23日，多所高校学生会组成的“维护民主宪政秩序全国高校学生会共同行动”在首尔新村举行大规模集会，并游行前往国会。（完）
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000600881_01_i_P4.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000600881_01_i_P4.jpg&q=75"/>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -1688,15 +1702,15 @@
 </p>
 <p>业界预测，随着明年初燃油附加费下调、中国将免签政策延长至2028年底，韩国人出境游有望进一步呈现多元化趋势。一名业界人士表示，中国延长免签政策及旅游基础设施改善等将成为利好因素，韩国人对华旅游目的地正从上海、张家界等既有热门旅游地扩展至青岛、威海、烟台、大连等北部城市。（完）
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -1725,15 +1739,15 @@
 </p>
 <p>12月26日晚，在首尔中区的东国大学，学生们举行学生大会就反对弹劾曹喜大的决议进行举手表决。 韩联社
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -1782,15 +1796,15 @@
 </p>
 <p>2024年 韩国国会表决通过代理总统韩悳洙弹劾案。这是韩国宪政史上首次有代总统遭到弹劾。
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>最高院长弹劾审判庭前会议</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>大天鹅越冬</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>第一代国产护卫舰退役</em>
 </p>]]></content>
@@ -1799,63 +1813,21 @@
     <published>2026-12-27T00:00:01+09:00</published>
   </entry>
   <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261118004500881?section=society/index</id>
-    <title>2026年12月26日韩国历史上的今天</title>
-    <updated>2026-12-29T07:59:47.743601+00:00</updated>
+    <id>https://cn.yna.co.kr/view/ACK20261229001100881?section=culture-sports/index</id>
+    <title>韩片《可能的爱》斩获美国佐治亚影评人协会奖</title>
+    <updated>2026-12-29T09:30:26+09:00</updated>
     <author>
-      <name>尹洪京</name>
+      <name>刘羽安</name>
     </author>
-    <content type="html"><![CDATA[<p>1962年 华克山庄酒店在汉城（现首尔）广津区广场洞竣工。华克山庄取名自在韩国战争中阵亡的美军8军司令沃尔顿·沃克（Walton H. Walker）将军。
+    <content type="html"><![CDATA[<p>韩联社洛杉矶12月28日电 据美国佐治亚影评人协会当地时间28日在官网公布的2026年度评选结果，韩国电影《可能的爱》荣获佐治亚影评人协会奖最佳国际影片奖项。
 </p>
-<p>1962年 韩国政府公布第五个修宪案。其核心内容是实施总统中心制和国会一院制。
+<p>该片主演全度妍入围最佳女主角奖，但最终不敌恐怖片《痴迷》的印达·纳瓦雷特，与奖项失之交臂。
 </p>
-<p>1969年 第三汉江大桥（现汉南大桥）竣工。
-</p>
-<p>1974年 迫于朴正熙政权压力，各家企业纷纷与反对独裁政权的《东亚日报》解除广告合约，这次解约一直持续到1975年7月16日。
-</p>
-<p>1980年 国家保卫立法会议通过《媒体基本法》。新军事政权通过国家保卫立法会议整顿法律制度，奠定政治权力正当性的基础。
-</p>
-<p>1990年 韩国最高法院公布《户籍法修订案执行令》，规定用于取名的2731个汉字。
-</p>
-<p>1990年 韩国政府决定将国军保安司令部改称为“国军机务司令部”，自1991年1月1日起使用新名称。
-</p>
-<p>1996年 执政党新韩国党单独表决通过《劳动关系法修订案》等11项法案。
-</p>
-<p>2003年 韩国海洋水产部指定全罗南道顺天湾、釜山五六岛周边五处海域和滩涂为湿地保护区及生态系统保存地区。
-</p>
-<p>2007年 韩国型高速列车项目完成落地。韩国型高速列车于2002年试运行，并在2004年12月突破国内最高纪录每小时352.4公里。
-</p>
-<p>2008年 韩国宪法法院全员法庭驳回公民团体民主社会律师会就“美国牛肉进口告示”提起的申诉。民主社会律师会提交9.6万人联名的申诉书，创下单一事件最多申请人纪录。
-</p>
-<p>2011年 包括前总统金大中的夫人李姬镐在内的韩方代表团启程前往朝鲜，吊唁朝鲜前国防委员长金正日，并会见朝鲜劳动党中央军事委员会副委员长金正恩。
-</p>
-<p>2014年 韩国新古里核电站3号机组建设现场发生疑似氮气的气体泄漏事故，造成3人死亡。
-</p>
-<p>2014年 朝鲜通过韩朝边界板门店将非法进入朝鲜的一名韩国公民送还韩方。
-</p>
-<p>2014年 韩国新指定属于领海基点的8个无人岛为“外国人土地交易限制区”。
-</p>
-<p>2018年 韩朝在朝鲜开城板门站举行铁路公路对接项目开工仪式。
-</p>
-<p>2022年 朝鲜无人机越界侵犯韩国领空，在首尔、仁川江华、京畿道坡州上空飞行约7小时。韩军虽实施了射击等应对作战，但未能命中目标。
-</p>
-<p>2023年 韩国“江南毒饮料案”主犯李某被从中国引渡回国。李某涉嫌教唆在韩国等地的共犯制造和分发将冰毒混入牛奶的所谓“毒品饮料”。同年4月，共犯们根据李某指示在首尔江南区的补习街面向中学生进行品尝活动，骗称问题饮料有助于增强注意力，并向13名未成年人提供饮料。
-</p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916160088100_P2.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>最高院长弹劾审判庭前会议</em>
-</p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916330088100_P2.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>大天鹅越冬</em>
-</p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914570088100_P2.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>第一代国产护卫舰退役</em>
+<p>本月初，《可能的爱》荣膺纽约影评人协会奖双冠王和洛杉矶影评人协会奖三冠王，此后又接连获得美国多家影评人协会奖项，受到业内持续关注。值得一提的是，该片还入围美国评论家选择奖电影类最佳影片、最佳外语片和最佳女主角奖（全度妍），颁奖典礼将于明年1月3日在美国加利福尼亚州圣莫尼卡的‌巴克汉格举行。（完）
 </p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261118004500881?section=society/index"/>
-    <summary>1962年 华克山庄酒店在汉城（现首尔）广津区广场洞竣工。华克山庄取名自在韩国战争中阵亡的美军8军司令沃尔顿·沃克（Walton H. Walker）将军。1962年 韩国政府公布...</summary>
-    <published>2026-12-26T00:00:00+09:00</published>
+    <link href="https://cn.yna.co.kr/view/ACK20261229001100881?section=culture-sports/index"/>
+    <summary>韩联社洛杉矶12月28日电 据美国佐治亚影评人协会当地时间28日在官网公布的2026年度评选结果，韩国电影《可能的爱》荣获佐治亚影评人协会奖最佳国际影片奖项。该片主演全度妍入围最佳...</summary>
+    <published>2026-12-29T09:30:26+09:00</published>
   </entry>
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261228002900881?section=culture-sports/index</id>

@@ -1,3 +1,35 @@
+### 男子企图偷窃雪州水供电缆 逃跑时遭辅助警逮捕
+
+*2026-12-29 12:22｜雪兰莪媒体团队*
+
+雪兰莪水供管理公司辅助警察成功挫败一起电缆偷窃企图，并于12月20日在冷岳县绿野山庄水泵房逮捕一名男子。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2c71d76c18b8b1b1e37e8d08163ae9bf.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>男子企图偷窃雪州水供电缆 逃跑时遭辅助警逮捕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ba0d53efa1edad7f52b263d265d47a1f.jpg?w=1200&ssl=1&quality=75"></div>
+
+（莎阿南29日讯）雪兰莪水供管理公司（Air Selangor）辅助警察成功挫败一起电缆偷窃企图，并于12月20日在冷岳县绿野山庄（Country Heights）水泵房逮捕一名男子。
+
+雪州水供公司通过脸书发文指出，当局通过持续进行的保安监控发现有关事件，随后派遣辅助警察的监视、情报及应对小组（SIRT）赶往现场。
+
+“一名相信擅自闯入公司设施，并企图偷走雪州水供公司电缆的男子，在试图逃跑时被成功逮捕。”
+
+当局指出，执法人员在现场检查时，也发现剪切电缆的工具，以及已经被装入麻袋的雪州水供公司电缆。
+
+嫌犯及起获物品随后交由大马皇家警察，以展开进一步调查。
+
+雪州水供公司强调，将继续加强与警方的合作，确保水供资产及基础设施获得妥善保护。
+
+“这项工作至关重要，以确保输水服务持续顺畅运作，不受到干扰。”
+
+当局呼吁，任何掌握相关事件情报，或发现雪州水供公司设施周边有可疑活动的公众，可拨打雪州水供辅助警察指挥中心热线03-2088 3407或03-2088 3408提供资料。
+
+公众也可直接向大马皇家警察提供情报，以采取进一步行动。
+
+標籤：电缆、Air Selangor、水泵
+
+
+---
 ### 从戏剧到艺术疗愈 RUSPA为本查阿南居民打开创意之门
 
 *2026-12-29 12:00｜Fatihah Nizam*
@@ -522,7 +554,7 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b0cef736d3051b76e1ee99bc0218b55f.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>各校自行敲定何时发开学援金 教育部：RM200禁止从中扣款</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/2bdbebf84a01e98ecef476e9ffb2f951.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F2bdbebf84a01e98ecef476e9ffb2f951.jpg&q=75"></div>
 
 （布城29日讯）各校将自行敲定向家长发放2027年 开学援助金（BAP） 的日期，以确保发放过程顺利。
 
@@ -620,7 +652,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 她也指出，学校同样扮演重要角色，应提供包容且适合儿童的学习环境，并充分考虑每名学生在成熟程度及发展阶段上的差异。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/2bdbebf84a01e98ecef476e9ffb2f951.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F2bdbebf84a01e98ecef476e9ffb2f951.jpg&q=75"></div>
 
 英丹进一步指出，每名儿童的准备程度各不相同，家长及学校必须理解这一点，避免孩子在入学初期因被要求达到特定标准而承受压力。
 
@@ -768,7 +800,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 *2026-12-29 05:23｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F65780f4972a1c7b98545dbee1109d36a.jpg&q=75"></div><p align="center"><em>安华促各造善用任期 专注造福人民与经济发展</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/65780f4972a1c7b98545dbee1109d36a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华促各造善用任期 专注造福人民与经济发展</em></p>
 
 （怡保29日讯） 首相拿督斯里安华 强调，各方须充分利用本届政府任期所剩的一年时间，专注于行政事务、人民福祉及国家经济发展。
 
@@ -794,9 +826,9 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 *2026-12-29 04:59｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F04%2F380b86eeb3b3fb396ab054b0a1b57dd2.jpg&q=75"></div><p align="center"><em>大马谴责美国袭击古巴事件 吁国际社会介入免局势升级</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/04/380b86eeb3b3fb396ab054b0a1b57dd2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大马谴责美国袭击古巴事件 吁国际社会介入免局势升级</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F46be63c72b1aeff7b73dbd416b090351.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/46be63c72b1aeff7b73dbd416b090351.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡29日讯）马来西亚谴责周一发生的古巴遇袭事件，有关行动严重违反《联合国宪章》，并呼吁国际社会紧急介入，以防止该区域局势进一步动荡。
 
@@ -824,7 +856,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 首相拿督斯里安华驳斥指控，否认曾为撤换副首相拿督斯里阿末扎希而进行内阁改组，并强调阿末扎希早在内阁改组前就已辞职。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F089a0985cad3d8e8fd7ec5938da4c83f.jpg&q=75"></div><p align="center"><em>否认为撤换扎希而改组内阁 安华：对方早已辞职</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/089a0985cad3d8e8fd7ec5938da4c83f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>否认为撤换扎希而改组内阁 安华：对方早已辞职</em></p>
 
 （吉隆坡29日讯）首相拿督斯里安华驳斥指控，否认为撤换副首相拿督斯里阿末扎希而进行内阁改组，并强调阿末扎希早在内阁改组前就已辞职。
 
@@ -982,11 +1014,11 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 *2026-12-29 06:00｜Nur Aishah Mohd Amin*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fd7ae57a06c64da3f0290c414565da7f1.jpg&q=75"></div><p align="center"><em>LRT3带动雪州交通转型 完善首末公里接驳才能发挥效益</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/d7ae57a06c64da3f0290c414565da7f1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LRT3带动雪州交通转型 完善首末公里接驳才能发挥效益</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8b0f797ac5e24641dbe4c137753902bd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8b0f797ac5e24641dbe4c137753902bd.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F25adcf44d172f7f6feedbbf762dde78d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/25adcf44d172f7f6feedbbf762dde78d.jpg?w=1200&ssl=1&quality=75"></div>
 
 莎阿南轻快铁第三路线（LRT3），又称莎阿南线（Laluan Shah Alam），于去年 6月29日通车 ，进一步扩大雪州公共交通网络，尤其加强巴生谷西部地区的交通衔接。
 
@@ -996,7 +1028,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 目前，当局也将关注重点延伸至车站周边设施的改善，确保更多民众能在日常生活中善用公共交通服务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fbd8e9be0596c63c51f34624d939b536b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/bd8e9be0596c63c51f34624d939b536b.jpg?w=1200&ssl=1&quality=75"></div>
 
 LRT3自2015年获批以来，历经逾10年发展，期间面对成本调整、建设范围变更、工程延误及技术问题等挑战，最终才正式投入运作。
 
@@ -1016,7 +1048,7 @@ LRT3自2015年获批以来，历经逾10年发展，期间面对成本调整、�
 
 2026年8月15日： 为期6周的免费乘搭期结束，列车正式开始收费。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F247b4c629f8de317331526f3713e8c1b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/247b4c629f8de317331526f3713e8c1b.jpg?w=1200&ssl=1&quality=75"></div>
 
 民众使用公共交通的旅程，并非从踏上列车那一刻才开始，而是从离开住家时便已展开。
 
@@ -1040,7 +1072,7 @@ LRT3投入运作后，莎阿南大臣站（Stesen Dato’ Menteri）周边行人
 
 对此，雪州地方政府及旅游行政议员黄瑞林指示马来西亚国家基建公司（Prasarana）及发展商加快相关基础设施建设。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fc42bbe1bf867f27919119e6bb3fd54c2.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/c42bbe1bf867f27919119e6bb3fd54c2.png?w=1200&ssl=1&quality=75"></div>
 
 雪州交通事务行政议员黄思汉与地方政府及相关机构展开 人行道审查 ，以鉴定公共交通使用者面对的问题。
 
@@ -1050,7 +1082,7 @@ LRT3投入运作后，莎阿南大臣站（Stesen Dato’ Menteri）周边行人
 
 雪州所有地方政府也接获指示，针对公共交通枢纽及学校周边的行人道进行通行便利性与安全审查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff4d2d9093c0802a5e77ceae9016e040f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f4d2d9093c0802a5e77ceae9016e040f.jpg?w=1200&ssl=1&quality=75"></div>
 
 雪州政府在2027年雪州财政预算案中宣布，将在全州增建总长35公里的行人道，方便居民前往各主要地点，包括公共交通车站。
 
@@ -1062,7 +1094,7 @@ LRT3投入运作后，莎阿南大臣站（Stesen Dato’ Menteri）周边行人
 
 不过，厢型车数量有限，以及等候时间过长，尤其在交通高峰时段，仍是乘客面对的挑战。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3be6c35cb9fe5956f0535dfc7a39fbf7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3be6c35cb9fe5956f0535dfc7a39fbf7.jpg?w=1200&ssl=1&quality=75"></div>
 
 LRT3通车时，也获得40辆接驳巴士支援，涵盖13条路线及323个停靠站；另外还有44辆电召客货车，服务范围覆盖20个地区。
 
@@ -1072,7 +1104,7 @@ LRT3通车时，也获得40辆接驳巴士支援，涵盖13条路线及323个停
 
 这些措施旨在配合《第二雪兰莪计划》（RS-2）所制定的目标，将公共交通使用率提高至60%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F5b47fa8f33b4b4f85a5c982394f6a569.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/5b47fa8f33b4b4f85a5c982394f6a569.png?w=1200&ssl=1&quality=75"></div>
 
 LRT3通车为沿线地区带来变化，不仅缩短日常通勤时间，也为当地商家及旅游业开拓新机会。
 
@@ -1096,7 +1128,7 @@ LRT3的启用，也配合雪州发展机构（PKNS）主导、总值30亿令吉�
 
 这项以公共交通为导向的发展计划（TOD），整合商业区、住宅区、公共设施及交通网络，旨在重新带动莎阿南市中心的发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F819370c9079138824c91869afd50db4e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/819370c9079138824c91869afd50db4e.jpg?w=1200&ssl=1&quality=75"></div>
 
 LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯。
 
@@ -1116,11 +1148,11 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 市议员普遍认同雪州政府为商家提供两年营业执照的新措施有助减轻商家行政负担，但认为当局仍须厘清评估标准、简化申请程序，并确保新旧商家公平受惠。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/e0585c70ac1af9ece85a77f89adc604d.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>两年营业执照减商家负担 市议员吁评估标准公平落实</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe0585c70ac1af9ece85a77f89adc604d.png&q=75"></div><p align="center"><em>两年营业执照减商家负担 市议员吁评估标准公平落实</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/419c92806c8fe4fd0cbc1dede055c3a5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F419c92806c8fe4fd0cbc1dede055c3a5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/3cd73758e831e240235b56e53c6a6b52.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F3cd73758e831e240235b56e53c6a6b52.jpg&q=75"></div>
 
 （莎阿南29日讯）雪兰莪州政府明年起为合规纪录良好的商家提供两年营业执照，受访雪州地方政府市议员普遍认同新措施有助减轻商家行政负担，但认为当局仍须厘清评估标准、简化申请程序，并确保新旧商家公平受惠。
 
@@ -1134,7 +1166,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 他们也指出，政策成效不应只以审批速度作为衡量标准，还应考量商家满意度、行政程序是否真正简化，以及地方政府是否定期收集业者反馈，确保两年营业执照制度切实回应商家的经营需求。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/af47dac7f85b79f40809bb0f20ac9925.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Faf47dac7f85b79f40809bb0f20ac9925.jpg&q=75"></div>
 
 据《雪兰莪媒体》此前报道，雪州地方政府、旅游及新村事务行政议员拿督黄瑞林指出，这项 “雪州人民速度”的政策 （Dasar Speed Rakyat）旨在减少官僚程序、节省时间，并简化商家与地方政府之间的事务。
 
@@ -1148,7 +1180,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 不过，他指出，梳邦再也市政厅（MBSJ）目前尚未深入讨论合规纪录的具体评估标准，但他认为，有关条件必须公开透明，并制定具体及可量化的准则，同时通过官方网站公布，让商家清楚了解申请资格。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/3d2768676e09b91ad61701c308df5d1e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F3d2768676e09b91ad61701c308df5d1e.jpg&q=75"></div>
 
 针对新商家可能因缺乏过往经营纪录而无法申请两年执照的问题，他建议地方政府也应让新业者享有同样待遇，惟一旦出现违规行为，营业执照仍可依法吊销。
 
@@ -1168,7 +1200,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 谈及政策成效，他认为不能单以审批速度作为衡量标准，还应检视繁文缛节是否减少，以及市政厅是否定期收集商家意见，并根据反馈持续改善执行方式。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/a6717b3cedc8b52c4fd3f2a7bc497452.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fa6717b3cedc8b52c4fd3f2a7bc497452.jpg&q=75"></div>
 
 加影市议员陈狄源指出，地方政府若要加快审批速度，除了简化程序也必须增加执照组及建筑管制组的人手。
 
@@ -1292,7 +1324,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 龙邦新村民众会堂急需撥款提升，以便為村民提供舒適的活动場所。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ad73523ba4cd78a3f0f01746eba83ba0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>盼获拨款提升民众会堂 邓月嫦：多项设施损坏</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fad73523ba4cd78a3f0f01746eba83ba0.jpg&q=75"></div><p align="center"><em>盼获拨款提升民众会堂 邓月嫦：多项设施损坏</em></p>
 
 （龙邦29日讯）龙邦新村民众会堂急需拨款提升，以便为村民提供舒适的活动场所。
 
@@ -1314,7 +1346,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 龙邦新村今年获拨17万令吉新村拨款，以提升沟渠、篮球场与局部路段。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/9c0fabd5f0ee55a4922d4d5d01a629ac.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州拨15万提升李金狮新村民众会堂 蔡伟杰：打造舒适社区活动空间</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F9c0fabd5f0ee55a4922d4d5d01a629ac.jpg&q=75"></div><p align="center"><em>雪州拨15万提升李金狮新村民众会堂 蔡伟杰：打造舒适社区活动空间</em></p>
 
 標籤：龙邦新村、邓月嫦、民众会堂
 
@@ -1531,50 +1563,6 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 他说，当局不应等到更多人命伤亡后，才采取应有的行动。
 
 標籤：八丁燕带、道路损坏、路洞
-
-
----
-### 雪州道路蓝图以交通效率为基础 助力经济区发展
-
-*2026-12-28 11:30｜Siti Rohaizah Zainal*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F03%2F30c3c6b163eb6a6823fbf3f1a680cb86.jpg&q=75"></div><p align="center"><em>雪州道路蓝图以交通效率为基础 助力经济区发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ffa00ffb3dc44367ebbe960e61307c828.jpg&q=75"></div>
-
-（莎阿南28日讯）2026至2035年雪兰莪州道路及大道策略蓝图（JALUR Selangor）不仅着眼于缓解交通拥堵，也将通过提升道路基础设施效率，进一步带动州内经济发展。
-
-雪州基础设施行政议员依兹汉哈欣指出，更高效且衔接完善的道路网络，将改善工业区、商业中心及经济发展枢纽的交通可达性。
-
-他说，JALUR Selangor也将让未来道路基础设施发展更具系统性、整合性，并以数据作为规划依据。
-
-“新道路兴建及现有道路提升工程，将根据实际交通需求和未来预测进行规划，以避免道路发展缺乏协调。
-
-“这项蓝图也将支持策略性经济区的发展，同时加强雪州的经济竞争力。”
-
-依兹汉接受《雪兰莪媒体》访问时，这么指出。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F214318912b821cb325e7896af5255d5c.jpg&q=75"></div>
-
-雪州政府于9月30日推介雪兰莪州道路及大道策略蓝图， 拨款总额达770亿令吉 ，旨在配合州内持续发展，确保交通管理更加顺畅。
-
-这项为期10年的策略蓝图由雪州大臣拿督斯里阿米鲁丁沙里主持推介，共规划115项建议工程，包括兴建35条新道路、将64条双车道道路提升为四车道，以及提升16个交通路口，以改善交通流量。
-
-依兹汉指出，各项工程的优先次序将根据当前交通分析结果决定，评估因素包括交通需求、拥堵程度、道路容量及功能、道路使用者安全，以及工程落实成本。
-
-他说，评估也将考量道路网络效率，包括缩短行程时间、改善道路衔接，以及提高通往经济发展区的交通可达性。
-
-“这旨在确保优先落实的工程，能够为道路使用者及州内发展带来最大效益。”
-
-他指出，这项蓝图也将人口增长、经济发展及车辆数量增加等因素纳入考量，确保雪州道路网络能够应付截至2035年的交通需求。
-
-他说，通过交通模拟分析，当局可规划拓宽道路、兴建替代路线、连接尚未衔接的道路路段，以及改善交通路口，以协助缓解交通拥堵，并确保早晚交通高峰时段的行程更加顺畅。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F0655ab8de18eedc90cd0fef8308077f6.jpg&q=75"></div><p align="center"><em>雪州扩大青年发展议程 加强辩论等知识型活动</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fafbf2922a85c3eb59e334ed0895df7b2.jpg&q=75"></div><p align="center"><em>直落昂新建桥梁与衔接道路 料缓解当地交通拥堵</em></p>
-
-標籤：JALUR Selangor、交通、依兹汉
 
 
 ---

@@ -4,7 +4,7 @@
 
 從「2026語言復振展」看見族語的重生。過去國語政策與禁說方言，曾讓原住民族語面臨嚴重的世代斷層；直到解嚴與「原住民族語言發展法」通過，族語才正式成為國家語言。如今政府也透過多元復振計畫，全力找回流失的母語。詳細情形，請Aitan說明。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YPnF2LsEAxI/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FYPnF2LsEAxI%2Fhqdefault.jpg&q=75"></div>
 
 是的，主播。各位觀眾晚安，族語是一個文化的根，但族語的傳承目前正面臨嚴重的斷層。現在帶大家透過歷史脈絡了解族語流失的由來，也看看這些年政府為了復振語言做了哪些努力。
 
@@ -24,7 +24,7 @@
 
 「台北最High新年城」跨年晚會31日晚間登場，台北市警方今年將投入超過千名警民力，並增加防踩踏小組及防車輛衝撞部署。晚會周邊道路也將從晚間7點起，分三階段實施交通管制。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/luZGQTug6BQ/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FluZGQTug6BQ%2Fhqdefault.jpg&q=75"></div>
 
 低著頭仔細嗅聞，偵爆犬在市府大廳來回搜尋，示範如何找出爆裂物。為了迎接31號晚間的跨年盛會，警方也提前展示各項維安裝備。
 
@@ -48,7 +48,7 @@
 
 臺灣後天、也就是2027年元旦開始全面禁止廚餘養豬，非洲豬瘟應變中心今天召開會議，宣布元旦連假期間，檢警、環保和農業單位將啟動聯合稽查，首波直接鎖定57家高風險養豬場。未來只要被抓到偷運或偷餵廚餘，初犯最高就重罰100萬元。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0ytsBa9zzpY/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F0ytsBa9zzpY%2Fhqdefault.jpg&q=75"></div>
 
 距離全面禁止廚餘養豬只剩3天，非洲豬瘟中央災害應變中心12/29邀集各縣市政府盤點最後整備工作。農業部長陳駿季也重申，明年元旦起政策將全面落實。
 
@@ -74,7 +74,7 @@
 
 歷經4年重建，花蓮南區重要交通橋梁崙天大橋，終於恢復通行！自2022年0918強震受損封閉後，居民長期仰賴河床便道往返，遇上豪雨、溪水暴漲更添不便。如今新橋完工正式通車，讓地方居民通勤、農產運輸有了更安全便利的道路。
 
-<div align="center"><img src="https://i0.wp.com/titv-images.tellustek.com/2026/12/%E5%BC%B7%E9%9C%87%E9%9C%87%E6%AF%80%E9%87%8D%E5%BB%BA4%E5%B9%B4-%E8%8A%B1%E8%93%AE%E5%B4%99%E5%A4%A9%E5%A4%A7%E6%A9%8B%E6%81%A2%E5%BE%A9%E9%80%9A%E8%A1%8C.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E5%BC%B7%E9%9C%87%E9%9C%87%E6%AF%80%E9%87%8D%E5%BB%BA4%E5%B9%B4-%E8%8A%B1%E8%93%AE%E5%B4%99%E5%A4%A9%E5%A4%A7%E6%A9%8B%E6%81%A2%E5%BE%A9%E9%80%9A%E8%A1%8C.jpg&q=75"></div>
 
 崙天大橋位於花78鄉道，是串聯卓溪、富里兩鄉的重要交通路線。2022年0918強震造成橋墩受損、結構毀壞，封橋歷經4年重建，花蓮南區重要交通橋梁「崙天大橋」終於恢復通行！23日花蓮縣政府特別隆重舉行通車典禮。
 
@@ -98,7 +98,7 @@
 
 馬太鞍溪流跨部落域青年聯盟舉辦重建論壇，邀請關心堰塞湖重建延伸議題的各界人士一同討論、對話，後續也會把相關內容彙整記錄，並且提供政府機關作為參考資料，跨部落聯盟強調未來也會召開其他場次，探討更多部落迫切的議題。
 
-<div align="center"><img src="https://i0.wp.com/titv-images.tellustek.com/2026/12/%E9%A6%AC%E5%A4%AA%E9%9E%8D%E6%BA%AA%E9%9D%92%E5%B9%B4%E8%88%89%E8%BE%A6%E8%AB%96%E5%A3%87-%E5%87%9D%E8%81%9A%E9%83%A8%E8%90%BD%E9%87%8D%E5%BB%BA%E5%85%B1%E8%AD%98.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E9%A6%AC%E5%A4%AA%E9%9E%8D%E6%BA%AA%E9%9D%92%E5%B9%B4%E8%88%89%E8%BE%A6%E8%AB%96%E5%A3%87-%E5%87%9D%E8%81%9A%E9%83%A8%E8%90%BD%E9%87%8D%E5%BB%BA%E5%85%B1%E8%AD%98.jpg&q=75"></div>
 
 回顧今年9月21日，來自馬太鞍溪流域各部落族人來到行政院陳情，要求政府重視在地心聲，讓部落能夠參與討論。青年也提到，災後一年過去了，中央與地方依然各做各的，因此希望政府也要整合分工，別讓族人在不同機關之間疲於奔命。
 
@@ -118,13 +118,35 @@
 
 
 ---
+### 狩獵接軌現代管理 太魯閣族獵協推行政契約
+
+*2026-12-29 11:03｜更新：2026-12-29 11:25｜王景涵/數位編輯*
+
+為了讓原住民族傳統狩獵文化與現代管理制度接軌，花蓮縣太魯閣族獵人協會推動行政契約，從民國110年開始籌備，歷經多年協商，相關條文在今年10月完成協商，預計116年與中央主管機關及花蓮縣政府簽訂行政契約，建立傳統狩獵文化與山林管理的新合作機制。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FZ_mLNtMYKQ8%2Fhqdefault.jpg&q=75"></div>
+
+太魯閣族獵人協會目前已有452位成員取得獵人證，透過理監事會議討論契約推動及配套措施，未來也將把傳統狩獵知識、狩獵倫理及安全教育納入培訓，從法規認識、安全操作到風險辨識與緊急應變，強化獵人的專業知識與安全觀念。
+
+太魯閣族獵人協會理事長 Teyra Yudaw（帖喇．尤道）：「這個行政契約條文是經過，大概5年的時間，我們逐條的去討論過，這個條文在今年的10月7日，就已經協商完成了，這個裡面就涉及到，很重要的就是狩獵文化，在尊重太魯閣族的狩獵文化的，前提之下，怎麼樣去維護這個獵人，跟我們維護我們的文化，這個是一個重點在這裡，也就是說希望我們的傳統的生態智慧，跟政府現代化的科學的管理技術，結合在一起才能夠達到永續發展的，這樣的一個方向走，除了這個之外我們也希望政府在這個，一般的這個行政的管理這個部分，能夠提供一個必要的一個協助。」
+
+協會也強調，在地獵人熟悉山林環境與野生動物生態，是推動在地野生動物管理的重要力量，而在地的生態管理也充滿著許多老祖宗的智慧。
+
+太魯閣族獵人協會顧問 裴家騏：「現在政府為什麼會想要跟，原住民的團體在地團體合作，做野生動物的管理、很簡單，因為在地的人，才認識在地的野生動物，所以在地的人，才有辦法去好好的管理，在地的野生動物，它這裡面充滿了知識，充滿了資訊。」
+
+協會預計明年1月2日召開會員大會，安排法律課程並凝聚會員共識，為行政契約簽訂做準備。期待透過政府與部落團體合作，讓傳統狩獵文化不僅獲得制度上的支持，也讓原住民族長久累積的生態智慧，成為守護山林與永續管理的重要力量。
+
+標籤：環境
+
+
+---
 ### 原民獵槍實彈訓練 45人全數通過安全考核
 
 *2026-12-29 11:02｜更新：2026-12-29 11:21｜Nxy/數位編輯*
 
 原住民自製獵槍安全使用訓練今天進入實彈射擊課程，經過兩天總共16小時的訓練，這次參訓的45名學員全數通過考核。原民會也表示，未來將依照實際訓練情況適時調整課程內容。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/_9addpM0dA4/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_9addpM0dA4%2Fhqdefault.jpg&q=75"></div>
 
 槍聲接連響起，原住民自製獵槍安全使用訓練12/29進入第二天實彈課程，而對於有狩獵經驗的族人來說，甲式獵槍的使用手感也大不相同。
 
@@ -156,7 +178,7 @@
 
 阿美族導演阿洛．卡力亭．巴奇辣再傳捷報。她所執導的節目《你的島嶼我的家－大航海：紐西蘭篇》，在美國洛杉磯原住民影展一舉抱回《最佳長片》與《最佳導演》雙料大獎。面對國際肯定，阿洛表示這份榮耀給了她莫大信心，未來也將持續用鏡頭，把更多台灣原住民族的故事推向國際。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/ngKMiUV0tHY/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FngKMiUV0tHY%2Fhqdefault.jpg&q=75"></div>
 
 由導演阿洛執導的《你的島嶼我的家－大航海：紐西蘭篇》在今年不只入圍金鐘獎，更在致力於推廣全球原住民影像創作的美國洛杉磯原住民影展獲得《最佳長片》及《最佳導演獎》雙料肯定 。
 
@@ -178,7 +200,7 @@
 
 115學年度高中木棒聯賽將在明年1月2日正式開打，運動部12/28舉行開賽記者會，全國40支高中勁旅蓄勢待發。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Cohv0wvQ7gA/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FCohv0wvQ7gA%2Fhqdefault.jpg&q=75"></div>
 
 115學年度高中棒球硬式木棒組聯賽即將登場，第一階段將在高雄與屏東8座球場率先開戰，今年以《勇往直球》為年度口號，各校球員也喊出奪勝決心 。
 
@@ -482,7 +504,7 @@ isuz原住民文創 Isuztanapima（田益芸）：「它有集合就是12位比�
 
 原住民族傳統狩獵文化如何延續，獵槍安全使用也是重要的一環。族人等待已久的《原住民自製獵槍安全使用訓練》，今天（28）終於在宜蘭開辦第一場東部課程，透過兩天的訓練，讓族人學習獵槍安全操作、認識相關法令，也有機會與不同族群交流狩獵經驗。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/32OcGCoPI3A/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F32OcGCoPI3A%2Fhqdefault.jpg&q=75"></div>
 
 用振奮、有朝氣的聲音帶出課程正式開辦的氣氛 。睽違近一年，族人等待已久的《原住民自製獵槍安全使用訓練》終於再次開辦，12月28日第一波東部場次率先在宜蘭登場，學員陸續報到，展開為期兩天的訓練 。對族人來說，這不只是學習獵槍安全使用及相關法令的機會，也讓不同族群的狩獵經驗有機會彼此交流，傳承部落累積的狩獵知識 。
 
@@ -828,7 +850,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 116年元旦將有20項勞動新制上路。勞動部近日公布新制內容，除了最低工資連續11年調漲外，也推出多項育兒友善措施，讓勞工能更兼顧家庭及工作。另外，在促進就業及職災預防方面，也有多項新措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPcheKVxRBoA%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PcheKVxRBoA/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 再過幾天就要迎接新的一年，不過勞工的薪資、休假，到就業及工作安全，明年（116）都將有新的規定。勞動部公布明年（116）元旦即將上路的20項勞動新制，其中最低工資將突破3萬元，時薪也首度突破200元，勞動部預估將有220萬名勞工因此受惠。
 
@@ -856,7 +878,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 臺中市議員古秀英遭檢方指控涉嫌以2千元現金向選民買票，臺中地檢署偵查終結後，依違反《公職人員選舉罷免法》投票行賄罪提起公訴，並另外向法院提起當選無效之訴。針對指控，古秀英在就職時喊冤，檢方也發布新聞稿說明。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FhztkArZHZZg%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hztkArZHZZg/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 檢方指出，古秀英涉嫌在今年5月22日晚間拜票時，將2千元現金塞入選民褲子口袋，要求對方投票支持，選民事後也將鈔票拍照傳至家人群組。檢方依相關事證提起公訴及當選無效之訴，對於檢方26日發布的聲明，至於古秀英對相關指控的說法，以及是否涉及賄選，仍待法院審理釐清。
 
@@ -872,7 +894,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 各地方政府近期陸續完成新一屆首長及議會交接，花蓮縣議會也完成新任議員就職與正副議長選舉，由林宗昆以24票當選議長，順利完成議會龍頭交接。不過，鳳林鎮長當選人蕭文龍因羈押禁見，無法出席25日的就職典禮，後續鎮政將暫由代理鎮長接手。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FnI5zl7goQoU%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nI5zl7goQoU/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 這次議會正副議長選舉，國民黨成功整合多數無黨籍議員，林宗昆、徐子芳分別以24票取得正副議長職務。卸任議長張峻也將議長印信交給林宗昆，完成新舊任交接。
 
@@ -892,7 +914,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 連假進入最後一天，國道北向出現收假車潮，高公局表示，整體交通量與今年國慶日連假同期大致相同，提醒民眾善用1968APP查詢路況，並注意匝道封閉等疏導措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FQ8RH2GFkc2U%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q8RH2GFkc2U/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 連假最後一天，國道車流逐漸湧現。截至12/27下午3點高公局觀測，北部國道新竹系統及國三大溪路段與中部霧峰系統交流道、國一北向造橋及員林路段車流較多，南部整體路況大致正常。另外，國五北向宜蘭至頭城路段，以及頭城至坪林，也都有車多情形。
 
@@ -938,7 +960,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 這幾天出門天氣冷颼颼，厚外套幾乎少不了，不過12/28白天終於有機會回暖，各地大多是多雲到晴的好天氣，只有花東及恆春半島有零星降雨機會。白天雖然暖和一些，但早晚還是偏冷，也提醒民眾出門記得做好保暖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FmzE8bamGx18%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/mzE8bamGx18/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 氣象署預報員 張承傳：「明天（28）白天之後，隨著這個強烈大陸冷氣團的減弱，整個氣溫就會有比較明顯地回升，預計明天（28）白天的話，在北部跟東半部的高溫，可以回升到大概19度到20度左右，中南部也可以來到大概22到23（度），所以跟（28日）清晨相比，回溫的幅度是滿大的。」
 
@@ -966,7 +988,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 頂著寒流低溫，台日青棒交流賽在新莊棒球場熱血開戰。台灣青棒強權穀保家商，對上日本明治神宮大賽冠軍神奈川聯隊，兩隊上演一場精彩絕倫的投手戰，雙方比數一路僵持到九局上半才分出勝負。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FzghQar7yWkU%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/zghQar7yWkU/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 儘管碰上強烈寒流來襲、氣溫驟降，台日青棒交流賽依舊熱血開戰。台灣傳統強權穀保家商，頂著低溫對決涵蓋日本青棒冠軍班底及名校菁英組成的神奈川聯隊。雙方前三局投手戰互不相讓，穀保打線連三局遭到三上三下。
 
@@ -994,7 +1016,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 桃園台啤永豐雲豹於聖誕節主場迎戰新北中信特攻，終場以84比99吞敗，不過雲豹替補上陣的泰雅族球員徐宏瑋表現亮眼，連續兩場得分上雙，成為這場比賽的另一大亮點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F3CE3Nb79Ro4%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3CE3Nb79Ro4/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 聖誕節當天，桃園台啤永豐雲豹在主場迎戰新北中信特攻，不少球迷也特別換上聖誕裝扮到場觀賽。比賽上半場雙方比分緊咬，不過中信特攻全場靠著洋將猛士及強斯合砍50分的挹注，加上本土球員謝亞軒貢獻11分、6助攻，讓台啤永豐雲豹最終以84比99不敵特攻。
 
@@ -1018,7 +1040,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 台中市第五屆市長何欣純，12/25正式宣誓就職，並完成新任一級機關首長布達，新任原民會主委由泰雅族Ciwas Tapas（高馨寧）接任，過去具有22年教育工作經驗，未來希望深入部落了解族人需求，持續推動原住民族教育及相關服務。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FHSqaCaI6R-4%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/HSqaCaI6R-4/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 由交通部長陳世凱擔任監交人，將印信交給新任市長，台中市第五屆新任市府團隊正式交接。曾擔任台中市議員的他，從地方民意代表到中央行政首長，對城市治理有不同體會，也期許新任市長帶領台中持續進步。
 
@@ -1048,7 +1070,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 嘉義縣阿里山鄉特富野部落，12/25發生嚴重火警，造成5戶建築受損，其中包含傳統祭屋，也讓原定明年1月舉行的小米播種祭受到影響。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F87CbeQvFRIU%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/87CbeQvFRIU/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 火災過後，現場殘骸仍不時冒出白煙。嘉義阿里山鄉特富野部落，12/25發生火警，火勢延燒數戶民宅，其中更包含傳統祭屋，這場火災也牽動明年1月1號，各家族原定舉行的小米播種祭，高家耆老表示，希望高家祭儀如期舉行，但因祭屋遭到燒毀，恐怕影響後續準備工作。
 
@@ -1076,7 +1098,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 近期花蓮受氣溫驟降與降雨影響，路面濕滑導致意外頻傳，除了台9線發生天雨路滑的連環推撞車禍外，12/25在台11丙線更發生一起離奇事故，一隻野生台灣水鹿突然從分隔島竄出，與轎車發生擦撞，雖然駕駛沒有受傷，但水鹿疑似右前肢骨折，受傷逃入草叢後失蹤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FoRB6DmJ6XHM%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oRB6DmJ6XHM/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 一輛黑色轎車由北往南，在經過台9線嘉里路口循道路方向左彎時，疑似天雨路滑而失控，不慎撞上對向正在停等紅燈的白色轎車。由於撞擊力道太大造成推撞，共有3台車輛損壞，警方獲報到場後立即展開處理。
 
@@ -1102,7 +1124,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 為歡度聖誕佳節，台東達仁鄉台坂村25日晚間熱鬧舉辦歲末聯歡活動，現場不僅有卡拉OK飆唱、摸彩送紅包，更首度開打兒童戰鬥陀螺賽，吸引老中青三代與旅外族人同樂，在歌聲與歡笑中溫暖迎新年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fy5r03sFBPWQ%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/y5r03sFBPWQ/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 3、2、1，發射！兩顆戰鬥陀螺在盤內高速旋轉、激烈碰撞，小小選手個個架式十足，比拚技術，裝備也非常講究！
 
@@ -1138,7 +1160,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 新竹市國際城市拳擊邀請賽熱血登場，阿美族拳擊好手陳念琴、泰雅族選手郭怡萱，分別迎戰泰國、日本選手。這次在家鄉出賽，兩人都有親朋好友到場加油，連陳念琴的好友職棒明星古林睿煬也到場觀賽，也讓她們在擂臺上打得更有自信。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E6%96%B0%E7%AB%B9%E6%8B%B3%E6%93%8A%E8%B3%BD%E7%99%BB%E5%A0%B4-%E5%8F%A4%E6%9E%97%E7%9D%BF%E7%85%AC%E7%8F%BE%E8%BA%AB%E6%8C%BA%E9%99%B3%E5%BF%B5%E7%90%B4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/titv-images.tellustek.com/2026/12/%E6%96%B0%E7%AB%B9%E6%8B%B3%E6%93%8A%E8%B3%BD%E7%99%BB%E5%A0%B4-%E5%8F%A4%E6%9E%97%E7%9D%BF%E7%85%AC%E7%8F%BE%E8%BA%AB%E6%8C%BA%E9%99%B3%E5%BF%B5%E7%90%B4.jpg?w=800&ssl=1&quality=75"></div>
 
 頭戴聖誕帽的陳念琴一出場，在鏡頭前秀了段舞蹈，高人氣的她在歡呼聲中，走上拳擊擂臺。
 
@@ -1174,7 +1196,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 都市原住民族人口增加，族人在生活保障、文化傳承及就業發展上的需求也跟著改變。台北市原民會主委巴干．巴萬在蔣萬安第二任期獲得留任，除了延續現有政策，也提出新任期施政方向，從福利服務、族語傳承到平埔族群權益保障，都將是接下來的工作重點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FHGz7XBoHMOY%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/HGz7XBoHMOY/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 站在台北市長蔣萬安身後，與市府團隊合影，台北市原民會主委巴干．巴萬確定續任，這也是主委自民國108年接任以來，再次獲得市府肯定。
 
@@ -1196,7 +1218,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 轉換到另一個賽場，同樣是爭奪最後的八強席次，新竹高商與南湖高中正面交鋒。新竹高商展現團隊韌性，在學姊鼓勵下打出好表現，最終以67比51擊敗南湖，拿下勝利；南湖球員則難掩失落，賽後落下眼淚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fi7MytazlrNM%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/i7MytazlrNM/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 比賽過程中，新竹高商逐漸掌握節奏，球員彼此鼓勵、互相補位，場上場下都展現團隊凝聚力。115學年度HBL女子組外卡賽，新竹高商再度對戰南湖高中，球員表示，這次雙方的比賽強度與先前交手時有明顯不同。
 
@@ -1226,7 +1248,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力拚八強門票。金甌靠著外線火力掌握比賽節奏，淡商張雨瞳則攻下全場最高33分，雖然一度追近比分，最終仍由金甌以22分差距收下勝利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FIUiARN0YccY%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/IUiARN0YccY/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 115學年度HBL女子組外卡賽由淡水商工對上金甌女中，淡水商工張雨瞳率先開張，接連透過轉身拋投、切入上籃及外線出手取分 。但金甌女中也馬上反擊，先是郭瑩瑩連續命中兩記三分球，接著團隊靠著多點開花的外線火力，持續擴大領先 。
 
@@ -1250,7 +1272,7 @@ HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力�
 
 聖誕節除了感受濃厚的過節氣氛，也能品嚐在地特色美食。台東縣達仁鄉公所在鄉立圖書館前舉辦「幸福達仁、聖誕傳愛」活動，集結超過10家特色攤商，從風味烤肉、手作麵包到水果飲品，提供民眾多元的美食選擇，也期盼透過節慶市集，提升在地商家能見度，帶動地方產業發展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUpNj9jcCqkk%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/UpNj9jcCqkk/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 烤肉在烤爐上滋滋作響，散發陣陣香氣，一旁還有各式手作麵包及水果飲品。為了迎接聖誕佳節，台東縣達仁鄉公所特別在鄉立圖書館前舉辦聖誕市集，集結超過10家特色攤商，讓民眾在歡度佳節的同時，也能品嚐不同的在地特色美食。
 
@@ -1274,7 +1296,7 @@ HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力�
 
 嘉義縣阿里山鄉特富野部落今天（25）下午發生住宅大火，由於現場多是相連的木造房屋，火勢迅速延燒，造成5戶民宅受損，另外還有3個家族的傳統祭屋遭到燒毀，所幸無人傷亡。不過，特富野全村目前仍停電，鄉公所也將協助受災族人處理後續事宜。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FzZcGBZ1P7bo%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/zZcGBZ1P7bo/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 猛烈火勢不斷竄出，大片黑煙直衝天際，整棟木造房屋陷入火海，火勢也迅速延燒到隔壁民宅。
 
@@ -1293,31 +1315,3 @@ HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力�
 至於遭到燒毀的3座傳統祭屋，是否原地重建，還得由各家族開會協調。此外，這場大火也造成特富野全村停電，台電人員已經趕抵現場，待消防人員完成最後處置後，就會進一步檢查供電設備，鄉長預估當天傍晚5點多可以恢復供電，讓族人能儘快恢復正常生活。
 
 標籤：原鄉、環境
-
-
----
-### 從警38年！ 退休刑警施俊雄正式任烏來區長
-
-*2026-12-25 11:16｜更新：2026-12-25 11:25｜Nxy/數位編輯*
-
-曾在2003年人肉炸彈案中，喬裝成電視臺記者與嫌犯談判的退休刑警施俊雄，今天正式接任新北市烏來區長。從警近38年的施俊雄表示，上任後將優先振興烏來觀光，以及爭取增設第2停車場，改善遊客停車不易的問題。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FULC1GtiWD5o%2Fhqdefault.jpg&q=75"></div>
-
-舉起右手宣誓，施俊雄12/25正式接下印信，成為新北市第4屆烏來區長。在擔任區長前，施俊雄曾在警界服務近38年；2003年震驚全臺的人肉炸彈案，當時正是施俊雄喬裝成電視臺記者，冒著生命危險與嫌犯談判。如今接任區長，對施俊雄來說，服務鄉親的心依舊不變。
-
-新北市烏來區長 施俊雄：「因為我們在警察的工作也是24小時待命，區長的工作也是一樣，所以我是一樣會用24小時的時間來服務烏來區區民。」
-
-至於在地居民對新任區長有什麼期待？不少人不約而同提到了觀光發展 。
-
-烏來區民眾 Amuy：「我們要把烏來區的整個環境要美化，而且要把一些觀光的產業慢慢地提升、要活絡起來。」
-
-烏來區民眾 Meilu：「希望能夠看到大概20年前的烏來，就是有櫻花樹、有杜鵑花、有桂花之類的，讓烏來的話就是更多彩多姿。」
-
-而振興觀光也正是施俊雄上任後優先要推動的工作之一 。
-
-新北市烏來區長 施俊雄：「因為烏來已經沉寂很久，都沒有新亮點，我希望我一上任以後，來規劃烏來溫泉公園步道跟商圈結合，來活化商圈，讓它成為我們的新亮點。」
-
-不過，要吸引更多遊客，烏來停車空間不足的問題也得一併解決 。施俊雄表示，未來將向新北市府及中央爭取增設第二停車場，要為在地商圈帶來更多人潮 。
-
-標籤：政經

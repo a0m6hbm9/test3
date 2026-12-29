@@ -22,7 +22,7 @@
 
 特朗普說：「一個敵對政權竟然在距離美國領土僅咫尺之遙、可以立即發動打擊的範圍內研發和部署這些武器，這是完全不能容忍的。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa3b7%2Flive%2F1f153980-0348-11f2-88f8-159a9d36a6f5.png.webp&q=75"></div><p align="center"><em>陳霖今年較早前參加環繞阿爾卑斯山勃朗峰（Mont Blanc）舉行的一場賽事</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F54d7%2Flive%2F71efaf90-02e0-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>左側的迪亞斯—卡內爾身穿灰色西裝外套，內搭淺藍色V領上衣，面向這張合成照片的中央；另一側則是特朗普，他身穿藍色西裝，以藍色為背景，同樣面向照片中央。</em></p>
 
 然而，一些專家質疑特朗普政府聲稱這些武器「先進」並對美國構成危險的說法。
 
@@ -190,7 +190,7 @@
 
 許多評論認為，特朗普選擇「不簽也不否決」，既避開與國會正面衝突，又向北京釋出「這不是我的主張」的訊號。
 
-據此，新加坡南洋理工大學助理教授駱明輝（Dylan Loh）向BBC中文指出，北京的警告與反制威脅「在一定程度上產生了影響」，但更強的驅動力是「保護更廣泛的美中關係，並讓它維持在更可預測、較正常的軌道上」。
+據此，新加坡南洋理工大學副教授駱明輝（Dylan Loh）向BBC中文指出，北京的警告與反制威脅「在一定程度上產生了影響」，但更強的驅動力是「保護更廣泛的美中關係，並讓它維持在更可預測、較正常的軌道上」。
 
 中國專家、日本東京國際基督教大學（ICU）教授史蒂芬·奈吉（Stephen R. Nagy）則告訴BBC中文說：「兩個因素都在起作用，但我會把經濟自身利益的權重看得更重。」
 
@@ -362,8 +362,6 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 陳霖對取消其比賽資格的決定提出異議，稱她已通過比賽期間所有裝備檢查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa3b7%2Flive%2F1f153980-0348-11f2-88f8-159a9d36a6f5.png.webp&q=75"></div><p align="center"><em>陳霖今年較早前參加環繞阿爾卑斯山勃朗峰（Mont Blanc）舉行的一場賽事</em></p>
-
 圖像加註文字， 陳霖今年較早前參加環繞阿爾卑斯山勃朗峰（Mont Blanc）舉行的一場賽事。
 
 圖像來源， Chen Lin/Instagram
@@ -383,6 +381,8 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 陳霖參加的 Torx Chn100 賽事，其英文版強制裝備清單列明必須攜帶「充滿電的行動電源及充電線」，但中文版則只列出「可正常使用的行動電源」。
 
 賽事主辦方表示，儘管兩個版本的措辭不同，但原意都是要求跑手配備能夠在緊急情況下提供電力的行動電源。他們認為，陳霖的裝置不支援無線充電，因此在沒有充電線的情況下，便無法發揮這項功能。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F54d7%2Flive%2F71efaf90-02e0-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>左側的迪亞斯—卡內爾身穿灰色西裝外套，內搭淺藍色V領上衣，面向這張合成照片的中央；另一側則是特朗普，他身穿藍色西裝，以藍色為背景，同樣面向照片中央。</em></p>
 
 然而，陳霖質疑，為何賽事人員沒有在比賽較早階段指出這個問題。
 
@@ -543,8 +543,6 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 1月24日，中國國防部宣布，中央軍委副主席 張又俠及軍委聯合參謀部參謀長劉振立因涉嫌嚴重違紀違法受查 。11月下旬，原中共中央政治局委員、上海市委書記 陳吉寧亦落馬 。
 
 中共十八大以來，全國紀檢監察機關累計立案810.5萬件，處分792.2萬人，包括963名中管幹部。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa3b7%2Flive%2F1f153980-0348-11f2-88f8-159a9d36a6f5.png.webp&q=75"></div><p align="center"><em>陳霖今年較早前參加環繞阿爾卑斯山勃朗峰（Mont Blanc）舉行的一場賽事</em></p>
 
 隨着2027年下半年中共二十一大臨近，反腐被放在下一輪最高層人事布局的背景下理解。習近平屆時預計將尋求第四個五年任期，如何在維持個人權力主導地位的同時安排下一代官員，將成為觀察中國政治走向的重要切入點。
 
@@ -1073,8 +1071,6 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 有人把新規定的文件交給沙波斯基，但在記者會開始前，他根本沒有時間仔細閱讀。
 
 記者會由東德電視台現場直播，消息迅速傳遍東西德。當有人問他，民眾何時可以開始申請前往西德時，他翻查手上的文件，隨即脫口而出：「Unverzüglich」——「立即」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F54d7%2Flive%2F71efaf90-02e0-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>左側的迪亞斯—卡內爾身穿灰色西裝外套，內搭淺藍色V領上衣，面向這張合成照片的中央；另一側則是特朗普，他身穿藍色西裝，以藍色為背景，同樣面向照片中央。</em></p>
 
 不久後，數以千計東德居民開始湧向邊境檢查站。
 

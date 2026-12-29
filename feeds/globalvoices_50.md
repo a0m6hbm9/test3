@@ -2574,7 +2574,7 @@ Betcha didn't know Taiwan has many indigenous tribes. Here is one, the Seediq �
 
 這個小女孩覺得，男生跳起舞來就是這個樣子。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2FHow-do-Girls-Dance.gif&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2FHow-do-Girls-Dance.gif&q=15"></div>
 
 這個男孩認為，女生〔跳舞的時候〕會像這樣扭動屁股。
 

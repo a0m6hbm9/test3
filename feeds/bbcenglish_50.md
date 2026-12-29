@@ -24,7 +24,7 @@ The government says its strategy of going after people smugglers is working - op
 ---
 ### Discounter retailer Poundstretcher on brink of administration
 
-*2026-12-29 11:34*
+*2026-12-29 11:59*
 
 The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
 
@@ -70,11 +70,11 @@ UN humanitarian chief raises alarm over casualties and thousands of people fleei
 
 
 ---
-### One of the few dogs in the world to wear contact lenses qualifies for Crufts
+### Pope welcomes Chow Chow puppy Max to Vatican
 
-*2026-12-29 07:13*
+*2026-12-29 11:19*
 
-Working bearded collie Shahla was facing retirement three years ago, now she's competing at Crufts.
+The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.
 
 
 ---
@@ -174,11 +174,11 @@ Lack of end-of-life rural hospital care cost Eileen Jones time with her husband,
 
 
 ---
-### Pope welcomes Chow Chow puppy Max to Vatican
+### BBC faces probe over claims £9m cuts could breach Welsh language standards
 
-*2026-12-29 11:19*
+*2026-12-29 11:00*
 
-The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.
+The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.
 
 
 ---
@@ -190,9 +190,9 @@ McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athl
 
 
 ---
-### Man charged with Christmas Day stabbing murder
+### Man in court charged with Christmas Day murder
 
-*2026-12-29 08:19*
+*2026-12-29 11:53*
 
 Police are investigating after a man in his 40s died in Newton Aycliffe on Friday.
 
@@ -246,11 +246,11 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### Australian rules player Impey dies in boat accident
+### Pogba urges legends to stop 'killing' Man Utd in media
 
-*2026-12-29 09:48*
+*2026-12-29 11:39*
 
-Australian Football League star Jarman Impey dies at the age of 31 after a boating accident in northern Victoria.
+Former Manchester United midfielder Paul Pogba urges ex-players to stop "killing" the current squad in the media amid the club's struggles this season.
 
 
 ---
@@ -270,11 +270,11 @@ BBC Sport looks at some of the strikers who could be available this January.
 
 
 ---
-### Pogba urges legends to stop 'killing' Man Utd in media
+### Australian rules player Impey dies in boat accident
 
-*2026-12-29 11:39*
+*2026-12-29 09:48*
 
-Former Manchester United midfielder Paul Pogba urges ex-players to stop "killing" the current squad in the media amid the club's struggles this season.
+Australian Football League star Jarman Impey dies at the age of 31 after a boating accident in northern Victoria.
 
 
 ---

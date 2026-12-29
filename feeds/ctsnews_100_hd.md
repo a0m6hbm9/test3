@@ -230,122 +230,6 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 
 ---
-### 自衛隊員遭虐死　小泉接3次報告稱「未獲充分資訊」 - 國際
-
-*2026-12-29 19:35｜華視新聞網*
-
-自衛隊員遭虐死 小泉接3次報告稱「未獲充分資訊」
-
-日本自衛隊在今年12月初，爆發一起重大醜聞，日本媒體報導，有一名自衛隊少尉在9月下旬，參加一場外部籌辦的私人訓練，結果卻被虐待身亡，防衛大臣小泉進次郎在事發後不久，曾先後接獲3次電子郵件報告，但疑似沒有提供充分資訊，整件事直到媒體曝光後，才讓小泉以及首相高市早苗知道，其中高市早苗更是對報告晚了超過2個月，感到非常不滿，要求防衛省改善，小泉也趕緊啟動獨立調查，並且承諾在跨年後，親自造訪全日本的自衛隊。
-
-自衛隊員全副武裝，但靠的不是槍械，而是要試著徒手，扳倒眼前的對手，訓練場上的隊員，都穿戴齊全護具，精實也要兼顧安全，但換成外部籌辦的訓練，就怕出現安全風險，陸上自衛隊一名，25歲男性少尉，9月下旬在長野縣山區，參加一場私人訓練，卻遭虐待身亡。
-
-全案12月初被日媒披露，涉嫌施暴的5名嫌犯全數被捕，包括主嫌阿部亮，和4名現役自衛隊員，根據防衛省內部郵件，死者身上大面積瘀傷，日媒報導嫌犯們用竹刀，鞭子和電擊棒等物品，輪流對死者施暴。
-
-死者家屬 (2026.12.10)說：「在那樣的深山裡，無論怎麼叫都不會有人聽見，光是想像就非常受不了。」死者家屬在記者會聲淚俱下，他們向日本防衛省透露，死者去年就曾在，類似的私訓中受傷，還因為透露訓練內容，遭勒索上百萬日圓。
-
-這次的事件爆發後，更有其他參加，同場私訓的自衛隊員，證實遭嫌犯威脅。日本新聞報導說：「北海道東千歲駐屯地的隊員，指控在私人訓練後遭嫌犯威脅，敢講出去下場就跟他(死者)一樣。」
-
-而整起事件另一大爭議，就是防衛省內部，通報機制疑似失靈，根據日媒報導，防衛大臣小泉進次郎，曾透過電子郵件，接獲3次相關報告，但他親自閱讀後，卻無法掌握實際情況，直到媒體報導後，才知道事態嚴重。
-
-立憲民主黨參議員田島麻衣子(2026.12.22)說：「(報告)雖然並未寫到竹刀，但有寫『全身有無數瘀傷』，這怎麼想都很可疑吧。」日本防衛大臣小泉進次郎 (2026.12.22)說：「在沒看見媒體報導下，只靠這3封電子郵件，真的能想像整起事件，是現在說的這樣嗎。」
-
-小泉強調這3次報告，並未提供足以推斷，實際情況的資訊，而首相高市早苗，更是在新聞曝光後，才接獲陸上幕僚長報告，形同慢了超過2個月，讓她相當不滿，要求防衛省改善。
-
-日本首相高市早苗 (2026.12.23)說：「如果早一點向我報告就好了，這就是我最真實的想法。」事件衝擊自衛隊形象，更讓自衛隊內部監督，與管理問題受到檢視。
-
-小泉除了啟動「特別防衛監察」，對自衛隊展開獨立調查，昨(28)日也以預錄影片，承諾跨年後將造訪，日本全國的部隊，直接會晤隊員及家屬，試圖在緊要關頭，盡速為自衛隊止血。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/MVpXmIqzGaU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/BIoO79uZ_zA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tbtNWUK_uyo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xQalyBEdUIc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117207.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117201.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117200.jpg"></div>
-
-標籤：日本、死亡、意外、自衛隊、打開世界之門
-
-
----
-### 陳學聖稱「2028願意禮讓」　盧秀燕：不代表我意見 - 政治
-
-*2026-12-29 19:25｜華視新聞網*
-
-陳學聖稱「2028願意禮讓」 盧秀燕：不代表我意見
-
-國民黨布局2028總統大選，即便目前看來以前台中市長盧秀燕呼聲最高，但依舊充滿變數。前國民黨立委陳學聖先前看似力挺盧秀燕，但近期又在節目中說，盧秀燕可能會推最適當的人選，認為她有禮讓的心。對此，盧秀燕表示，兩人是好朋友，但陳學聖的意見不代表她的意見。
-
-熱情向民眾發放光榮台灣明信片，前台中市長盧秀燕，回到自己執政八年的台中看起來還是有一定支持度，耕耘地方看似在為2028總統大選鋪路，但隨著前國民黨立委陳學聖的這一席話，似乎在說藍營人選並非定於一尊。
-
-前立委(國)陳學聖VS.節目主持人黃光芹說：「她是把局做大的人，做大以後會不會選，她會推最適當的人選，(她還會推最適當人選)，比如說你剛剛講那幾個人，(不就他嗎)，如果侯友宜強，韓國瑜強，我覺得她有禮讓的心。」
-
-前台中市長盧秀燕說：「陳學聖是我的好朋友，不過他有他的意見，不過他的意見不代表我的意見。」先前陳學聖才看似力挺盧秀燕但隨著盧秀燕卸任後，他的發言卻大不同，另外再看看盧秀燕身旁都是國民黨立委，尤其台中區域立委都跟緊緊，不過六位台中立委唯獨缺了立法院副院長江啟臣，立法院副院長江啟臣。
-
-立法院副院長江啟臣說：「通知我的時間我已經決定，昨天晚上和家人行程答應陪家人，所以就這個沒有辦法能夠出席，(不挺盧市長這樣算是挺韓院長嗎)，你們想太多了。」
-
-看來總統大選要挺誰，江啟臣的答案依舊撲朔迷離，進一步來看國民黨，目前檯面上被討論的總統人選，除了盧秀燕還有立法院長韓國瑜，以及前新北市長侯友宜，前立法院長王金平先前還說，侯友宜輔選李四川有功近期聲量大漲，稱讚侯友宜是國民黨的大太陽，黨內如果呈現多個太陽，是否又為後續整合增添困難？
-
-立委(國)許宇甄說：「為什麼希望黨團要能夠盡快的提出，相關的總統選舉的提名辦法，就是希望能夠讓有機會贏得勝選，我們的黨內有這個人士，大家可以盡快的表態。」
-
-許宇甄的話，多少也道出目前藍營基層對2028的焦慮，但在誰也沒鬆口的情況下，藍營要角的一舉一動，難免被放大解讀就怕也隨之埋下變數。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/MVpXmIqzGaU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/BIoO79uZ_zA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tbtNWUK_uyo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xQalyBEdUIc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612283116808.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114730.jpg"></div>
-
-標籤：台中、國民黨、盧秀燕、陳學聖、選戰
-
-
----
-### 昔被封「國會地產王」　鄭正鈐籌不出百萬交保金 - 政治
-
-*2026-12-29 19:20｜華視新聞網*
-
-昔被封「國會地產王」 鄭正鈐籌不出百萬交保金
-
-持續帶您來關注，國民黨立委鄭正鈐是在被降保後才順利交保，這也讓外界好奇他的財務狀況。其實鄭正鈐過去財力雄厚，不只在台北內湖擁有房產，2021年時，他名下更有多達48筆不動產，還被封為「國會地產王」，但到了今年，不動產卻大幅減少到只剩13筆，還背負超過5515萬元的債務。
-
-記者陳思璇說：「我現在所在位置在台北市內湖區的行善路上，可以看到附近有不少新建的大樓，而日前被搜索的國民黨立委鄭正鈐，在這邊也有一處房產。」
-
-遭新建案林立，根據鄭正鈐的財產申報資料，他在台北市內湖區這裡擁有一筆面積約42坪的建物，這只是他名下不動產的其中之一。來看2021年監察院公布的財產申報資料，鄭正鈐名下的不動產數量滿滿三頁還列不完。
-
-當時他名下擁有28筆土地及20筆建物，分別在新竹縣市以及台北內湖，合計多達48筆的不動產，讓他有了國會地產王的封號。不過到了今年鄭正鈐名下只剩7筆土地6筆建物，不動產數目從48筆大幅縮水至13筆，另外他的債務也高達5515萬元，但其中購置不動產的貸款就超過4586萬元。
-
-但這回卻疑似涉貪原先被諭知100萬元交保，卻無法籌足保金最後由檢方降保至28萬元才順利交保離開，只是這降保的門檻是依據什麼標準。
-
-律師李育昇說：「法院在決定是否降保時，確實會考量被告實際能夠籌到多少錢，但籌款能力只是其中的一項，還要綜合考量案情的輕重，逃亡的風險，以及降低保金後搭配限制出境，出海等措施，來確保被告日後會到案。」昔日的國會地產王如今卻籌不出百萬交保金，鄭正鈐這幾年的財產變化被攤在陽光下檢視。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/MVpXmIqzGaU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/BIoO79uZ_zA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tbtNWUK_uyo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xQalyBEdUIc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117163.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/66/01/40/c0/660140c0901920bf6dd3040414c98434.webp"></div>
-
-標籤：國民黨、貪污、交保、涉嫌、鄭正鈐
-
-
----
 ### 木柵暴衝車撞1死1傷　「明華園第四代」遭波及重傷 - 社會
 
 *2026-12-29 19:15｜華視新聞網*
@@ -742,7 +626,7 @@ CNN記者說：「像是這款防空砲，在今年稍早軍演中還由牛隻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611103099300.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610073087057.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610073087057.jpg&q=75"></div>
 
 標籤：車禍、暴衝、木柵、外送員
 
@@ -778,7 +662,7 @@ CNN記者說：「像是這款防空砲，在今年稍早軍演中還由牛隻�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xQalyBEdUIc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116956.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116956.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116953.jpg"></div>
 
@@ -794,7 +678,7 @@ CNN記者說：「像是這款防空砲，在今年稍早軍演中還由牛隻�
 
 台中榮總名醫爆收回扣！ 醫材每支抽35%「涉貪665萬」遭起訴
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/80/0c/50/e7/800c50e7a011196e538e4f7e7a9a6b09.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F80%2F0c%2F50%2Fe7%2F800c50e7a011196e538e4f7e7a9a6b09.webp&q=1"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 台中榮總神經醫學中心副主任鄒錫凱日前遭指控在辦公室收賄，檢方介入調查發現，鄒錫凱涉嫌與醫材廠商約定提取回扣，自2024年7月至今共收賄665萬元。台中地檢署近日偵結，依貪污治罪條例對於職務上之行為收受賄賂罪將他起訴。不過檢方考量鄒錫凱坦承犯行，並繳回全部犯罪所得，建請法院減刑並從輕量刑。
 
@@ -826,7 +710,7 @@ CNN記者說：「像是這款防空砲，在今年稍早軍演中還由牛隻�
 
 4張千萬發票未領！ 領獎期限、消費地點曝
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa6%2F6b%2F9c%2F6d%2Fa66b9c6d8d9f13ffa49c86050ff74778.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/a6/6b/9c/6d/a66b9c6d8d9f13ffa49c86050ff74778.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 今年7-8月期統一發票領獎期限至明(2027)年1月5日止，財政部指出，目前4張1000萬元特別獎未領，分布在台北市、桃園市及台南市，其中2名幸運兒僅花10元就中千萬，提醒民眾逾期未領獎金將全數充公。另外，9、10月期統一發票千萬元特別獎共開出20張中獎發票，目前仍有8張尚未兌領，領獎期限至明年3月5日止。
 
@@ -885,6 +769,50 @@ CNN記者說：「像是這款防空砲，在今年稍早軍演中還由牛隻�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116887.jpg&q=75"></div>
 
 標籤：元旦、跨年、天氣、冷氣團、氣象、假期
+
+
+---
+### 自衛隊員遭虐死　小泉接3次報告稱「未獲充分資訊」 - 國際
+
+*2026-12-29 19:35｜華視新聞網*
+
+自衛隊員遭虐死 小泉接3次報告稱「未獲充分資訊」
+
+日本自衛隊在今年12月初，爆發一起重大醜聞，日本媒體報導，有一名自衛隊少尉在9月下旬，參加一場外部籌辦的私人訓練，結果卻被虐待身亡，防衛大臣小泉進次郎在事發後不久，曾先後接獲3次電子郵件報告，但疑似沒有提供充分資訊，整件事直到媒體曝光後，才讓小泉以及首相高市早苗知道，其中高市早苗更是對報告晚了超過2個月，感到非常不滿，要求防衛省改善，小泉也趕緊啟動獨立調查，並且承諾在跨年後，親自造訪全日本的自衛隊。
+
+自衛隊員全副武裝，但靠的不是槍械，而是要試著徒手，扳倒眼前的對手，訓練場上的隊員，都穿戴齊全護具，精實也要兼顧安全，但換成外部籌辦的訓練，就怕出現安全風險，陸上自衛隊一名，25歲男性少尉，9月下旬在長野縣山區，參加一場私人訓練，卻遭虐待身亡。
+
+全案12月初被日媒披露，涉嫌施暴的5名嫌犯全數被捕，包括主嫌阿部亮，和4名現役自衛隊員，根據防衛省內部郵件，死者身上大面積瘀傷，日媒報導嫌犯們用竹刀，鞭子和電擊棒等物品，輪流對死者施暴。
+
+死者家屬 (2026.12.10)說：「在那樣的深山裡，無論怎麼叫都不會有人聽見，光是想像就非常受不了。」死者家屬在記者會聲淚俱下，他們向日本防衛省透露，死者去年就曾在，類似的私訓中受傷，還因為透露訓練內容，遭勒索上百萬日圓。
+
+這次的事件爆發後，更有其他參加，同場私訓的自衛隊員，證實遭嫌犯威脅。日本新聞報導說：「北海道東千歲駐屯地的隊員，指控在私人訓練後遭嫌犯威脅，敢講出去下場就跟他(死者)一樣。」
+
+而整起事件另一大爭議，就是防衛省內部，通報機制疑似失靈，根據日媒報導，防衛大臣小泉進次郎，曾透過電子郵件，接獲3次相關報告，但他親自閱讀後，卻無法掌握實際情況，直到媒體報導後，才知道事態嚴重。
+
+立憲民主黨參議員田島麻衣子(2026.12.22)說：「(報告)雖然並未寫到竹刀，但有寫『全身有無數瘀傷』，這怎麼想都很可疑吧。」日本防衛大臣小泉進次郎 (2026.12.22)說：「在沒看見媒體報導下，只靠這3封電子郵件，真的能想像整起事件，是現在說的這樣嗎。」
+
+小泉強調這3次報告，並未提供足以推斷，實際情況的資訊，而首相高市早苗，更是在新聞曝光後，才接獲陸上幕僚長報告，形同慢了超過2個月，讓她相當不滿，要求防衛省改善。
+
+日本首相高市早苗 (2026.12.23)說：「如果早一點向我報告就好了，這就是我最真實的想法。」事件衝擊自衛隊形象，更讓自衛隊內部監督，與管理問題受到檢視。
+
+小泉除了啟動「特別防衛監察」，對自衛隊展開獨立調查，昨(28)日也以預錄影片，承諾跨年後將造訪，日本全國的部隊，直接會晤隊員及家屬，試圖在緊要關頭，盡速為自衛隊止血。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/MVpXmIqzGaU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/BIoO79uZ_zA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tbtNWUK_uyo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xQalyBEdUIc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117207.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117201.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117200.jpg"></div>
+
+標籤：日本、死亡、意外、自衛隊、打開世界之門
 
 
 ---
@@ -948,7 +876,7 @@ CNN記者說：「像是這款防空砲，在今年稍早軍演中還由牛隻�
 
 進一步觀察瑞絲朗(Restylane)正面討論，「使用後感受與維持度」及「質地與觸感」最常被提及，各約占三成多，其次為「劑型與部位選擇」，占近三成。也有網友分享施打經驗，表示「 要選對品牌～瑞絲朗Lyft高支撐力、低吸水性，不會位移！很自然～ 」，從術後是否自然、觸感如何，到不同部位的劑型選擇，成網友選擇瑞絲朗的原因。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2Fcf%2Feb%2Fd9%2Fedcfebd91f0551142a6d4dc4ef136ebc.webp&q=75"></div><p align="center"><em>圖三：瑞絲朗正面討論提及面向占比</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2Fcf%2Feb%2Fd9%2Fedcfebd91f0551142a6d4dc4ef136ebc.webp&q=75"></div><p align="center"><em>圖三：瑞絲朗正面討論提及面向占比</em></p>
 
 整體而言，饅化疑慮升溫，反映網友對術後自然感與填充用量的重視。在此次觀察的三大玻尿酸品牌中，瑞絲朗(Restylane)網路好感度居首，正面討論「使用後感受與維持度」及「質地與觸感」最常被提及，多元劑型也受網友肯定。實際施打仍需由合格醫師依個人條件評估，充分溝通預期變化、用量規劃與可能風險。
 
@@ -976,13 +904,15 @@ CNN記者說：「像是這款防空砲，在今年稍早軍演中還由牛隻�
 
 
 ---
-### 今回溫偶陣雨！北部12-23度　中南部14-27度 - 氣象
+### 降雨趨緩　北宜花偶雨　夜晚清晨留意低雲霧 - 氣象
 
-*2026-12-29 13:15｜華視新聞網*
+*2026-12-29 18:59｜華視新聞網*
 
-今回溫偶陣雨！北部12-23度 中南部14-27度
+降雨趨緩 北宜花偶雨 夜晚清晨留意低雲霧
 
-今(29)日水氣增多，各地降雨機率提高，中部以北、東半部及恆春半島有局部短暫雨，其他地區也有零星降雨，外出請記得攜帶雨具備用；溫度方面，清晨天氣仍偏涼，各地低溫普遍在15至17度，白天高溫和昨天大致類似，臺南以北及東半部約20至24度，高屏可以來到25、26度。
+明(30)日環境水氣減少，降雨趨緩，北部、宜蘭及花蓮地區仍有零星短暫雨，建議攜帶雨具備用，中南部及臺東地區為多雲到晴；溫度方面，各地清晨低溫約17至21度，稍有涼意，建議適時調整衣物，而白天高溫普遍在24至28度，感受較為舒適，中部以北沿海局部地區雲量較多，高溫稍低約22至23度。
+
+離島天氣：澎湖多雲時陰，19至21度；金門多雲時晴，15至19度；馬祖陰短暫雨，13至16度。
 
 標籤：天氣、氣象、華視生活氣象
 
@@ -1150,13 +1080,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 黃傲天被朋友當成「真人版免費AI」 最常被問股票明牌
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/22/59/84/c3/225984c3a96bee44c9731e6ff5fdcb6e.webp"></div><p align="center"><em>主播黃傲天1月1日起接棒《52政經點》運用AI助攻帶領觀眾秒懂新聞</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F22%2F59%2F84%2Fc3%2F225984c3a96bee44c9731e6ff5fdcb6e.webp&q=1"></div><p align="center"><em>主播黃傲天1月1日起接棒《52政經點》運用AI助攻帶領觀眾秒懂新聞</em></p>
 
 迎接 2027 年，華視新聞 52 台晚間十點《 52 政經點》將以全新風貌登場！科技財經主播黃傲天將於 1 月 1 日起正式接棒。長期深耕科技財經與國際新聞領域的黃傲天，擁有豐富的新聞播報及第一線採訪經驗，將以專業視角帶領觀眾深入解讀國內外重要政經議題，掌握全球局勢與產業脈動。節目中也特別推出全新單元《秒懂頭條》，透過 AI 輔助製作 60 秒新聞解說動畫，讓複雜的新聞議題更容易理解，展現新聞專業與科技創新的結合。 談及接下新的挑戰，黃傲天表示：「現在觀眾滑滑手機，就能掌握當天發生了哪些大事，但新聞可不是看完標題就能全部搞懂！」他期盼透過《 52 政經點》，將看似各自獨立的政治、經濟與國際新聞串連起來，帶領觀眾不只看熱鬧，更要看門道，理解事件背後的關聯與影響。他也將新聞解讀比喻為拼圖：「新聞就像拼拼圖，不能只看手上的一小塊，得把線索一塊塊拼起來，才能看見事情的全貌！」
 
 《52政經點》特別設計全新單元《秒懂頭條》結合了 AI 技術，以60秒動畫解說新聞。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/6d/d6/31/bb/6dd631bb96016e8c10ac92c31a5e8534.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F6d%2Fd6%2F31%2Fbb%2F6dd631bb96016e8c10ac92c31a5e8534.webp&q=75"></div>
 
 《 52 政經點》全新單元《秒懂頭條》特别結合了 AI 技術，以 60 秒動畫解說新聞，讓觀眾用更輕鬆的方式掌握複雜議題。談到單元名稱，黃傲天大方分享：「希望做到泡麵還沒泡好，新聞已經看懂！」面對資訊爆炸，黃傲天坦言，如何讓觀眾願意停下來看新聞是一大挑戰。他笑說：「不只是把新聞變短，更要讓觀眾看完有收穫！」單元除了濃縮新聞，也要「回答你最想知道的問題，提供你從沒想過的觀點」。
 
@@ -1164,13 +1094,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 黃傲天自建AI情蒐觀測站，每天起床就有專屬晨間報告
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/75/14/11/26/75141126ffa0b0961194affcc5169279.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F75%2F14%2F11%2F26%2F75141126ffa0b0961194affcc5169279.webp&q=1"></div>
 
 面對來勢洶洶的 AI ，黃傲天笑說：「 AI 確實很方便，整理資料、轉錄談話，甚至搜尋官方文件、企業財報都難不倒它！」他也分享，自己平時會建立 AI 情蒐觀測站，每天自動彙整國內外新聞與評論，一起床就能收到客製化晨間報告，彷彿有個 AI 助理幫忙「上早班」！不過，他強調：「 AI 可以幫我整理數據跟資訊，但新聞最重要的洞察，還是要靠自己的採訪經歷和思考。」資料整理可以交給 AI ，但追問真相、挖掘故事，仍得親自出馬！
 
 黃傲天認為AI 可以整理數據跟資訊，但新聞最重要的洞察，還是要靠自己的採訪經歷和思考。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/bf/15/c9/17/bf15c917095d0ad0d6a8f20bc984e892.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbf%2F15%2Fc9%2F17%2Fbf15c917095d0ad0d6a8f20bc984e892.webp&q=1"></div>
 
 聊起國際採訪經驗，黃傲天分享不少意想不到的收穫。曾專訪輝達高階主管 Rev Lebaredian ，原以為會聚焦科技與 AI ，沒想到對方曾任職迪士尼視覺特效公司，讓話題從電影特效一路聊到 AI ；另一次專訪輝達副總裁 Chris Marriott ，則意外發現對方太太是台灣人，瞬間拉近距離。黃傲天笑說：「採訪有趣的地方，就是永遠不知道下一個話題會把你帶去哪裡！」他認為，除了事前做足功課，也要保持好奇心，才能發掘訪綱之外的精彩故事。
 
@@ -1178,7 +1108,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 黃傲天認為採訪有趣的地方，就是永遠不知道下一個話題會把你帶去哪裡！
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/22/a8/80/43/22a8804355c5b563b4058847a220620f.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F22%2Fa8%2F80%2F43%2F22a8804355c5b563b4058847a220620f.webp&q=75"></div>
 
 從科技產業、國際局勢到第一線新聞採訪，黃傲天希望透過《 52 政經點》，讓觀眾不只是接收新聞，更能理解事件背後的因果與影響。他也透露，未來很希望能有機會專訪台積電董事長魏哲家，深入了解台積電如何在地緣政治變化中維持競爭優勢，以及這座「護國神山」如何牽動全球政經局勢。全新主持陣容即將登場， 2027 年 1 月 1 日起，每週一至週五晚間 22:00 ，鎖定華視新聞 52 台《 52 政經點》，跟著黃傲天一起看懂新聞、掌握世界脈動！
 
@@ -1190,9 +1120,9 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xQalyBEdUIc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612083109980.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612083109980.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610253093788.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610253093788.jpg&q=75"></div>
 
 標籤：科技、國際局勢、財經、AI、52政經點、黃傲天
 
