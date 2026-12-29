@@ -30,11 +30,11 @@ Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apol
 
 
 ---
-### Discount retailer Poundstretcher on brink of administration
+### Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion
 
-*2026-12-29 16:18*
+*2026-12-29 22:29*
 
-The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
+Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Michael van Gerwen suffers a shock early exit.
 
 
 ---
@@ -43,6 +43,14 @@ The firm now has 10 business days of breathing room from its creditors as effort
 *2026-12-29 11:27*
 
 The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.
+
+
+---
+### 'Giant of Northern Soul' DJ Russ Winstanley dies
+
+*2026-12-29 22:12*
+
+Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.
 
 
 ---
@@ -62,11 +70,11 @@ After already being hit by severe storms last week, parts of the eastern US are 
 
 
 ---
-### Well-known English cricket figure linked to spiking and sexual assault allegations
+### Discount retailer Poundstretcher on brink of administration
 
-*2026-12-29 13:57*
+*2026-12-29 16:18*
 
-Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.
+The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
 
 
 ---
@@ -174,19 +182,27 @@ Lack of end-of-life rural hospital care cost Eileen Jones time with her husband,
 
 
 ---
+### Billionaire's staff cottages plans branded 'feudal'
+
+*2026-12-29 17:03*
+
+The plans for Chris Rokos' estate are said to be required for staff who "need to be available 24/7".
+
+
+---
+### Well-known English cricket figure linked to spiking and sexual assault allegations
+
+*2026-12-29 13:57*
+
+Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.
+
+
+---
 ### Mum killed at Christmas was kind friend, say family
 
 *2026-12-29 16:19*
 
 Claire Harvey's family say they are "heartbroken" following her death on Christmas Day.
-
-
----
-### Be vigilant for end-of-year heart attack spike, NHS warns
-
-*2026-12-29 03:21*
-
-NHS warns festive period seems to increase risk - and sets out the signs to look out for.
 
 
 ---
@@ -211,14 +227,6 @@ The six-month-old puppy has been spotted travelling with Pope Leo after being gi
 *2026-12-29 15:14*
 
 More than £50,000 was stolen from different stores between January and March 2025, a court hears.
-
-
----
-### Special educational needs reform rollout 'patchy', minister says
-
-*2026-12-29 03:11*
-
-Councils say a "chronic short supply" of speech and language therapists could undermine the plans.
 
 
 ---

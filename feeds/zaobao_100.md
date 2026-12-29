@@ -446,6 +446,8 @@
 
 *2026-12-30 05:00｜吕爱丽*
 
+同一个人，在不同的政治环境下，可能被贴上截然不同的政治标签。外界在将公众人物划入特定政治阵营时，却未必在意当事人如何看待自己的政治立场。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd27b5e4adeafdb8a308161695dc438ced02799bd2040337050a7c29c0f0fc5c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 台湾艺人陶晶莹本月接下台北上海双城论坛的主持工作，被部分网民批评“假中立”，甚至被质疑有意赚中国大陆市场的钱。 （香港中通社）

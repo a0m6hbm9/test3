@@ -1,3 +1,27 @@
+### 識加數又懂概率？長頸鹿的數學天份或超乎想像
+
+*2026-12-30 09:33*
+
+識加數又懂概率？長頸鹿的數學能力究竟有多強？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS九點半新聞 (2026 年 12 月 30 日)
+
+*2026-12-30 09:30*
+
+2026 年 12 月 30 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### Summer English: Everyday moments | Verbs about breathing - 夏日英語《生活日常篇》 | 吸呼用語都有意思 ?
+
+*2026-12-30 09:12*
+
+Learn the meaning of panting, sniffing, snorting, yawning, snoring and more. - 今集會帶你認識不同形容身體動作及聲音的英語詞彙。 Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE #sbsaudiopodcast #sbslearnenglish - 練習今集學到的實用英語，透過我們的 測驗 ，測試你的學習成果。 #sbsaudiopodcast #sbslearnenglish
+
+
+---
 ### 【今日偷資料 將來才解密？】量子電腦萬億商機與網絡安全危機
 
 *2026-12-30 09:00*
@@ -371,27 +395,3 @@ Pantone 公布 2027 年代表色「水漾藍 (Aqua Splash)」，象徵科技、�
 *2026-12-23 07:00*
 
 Practise speaking the dialogue from episode #125 Returning or exchanging an item. - 讓我們一同練習上星期在第 125 集學會的詞彙。 Find the full episode, learning notes and more free resources at SBS Learn English . #sbsaudiopodcast #sbslearnenglish - #sbsaudiopodcast #sbscantonese #cantonese # #sbslearnenglish
-
-
----
-### SBS 晚間新聞 (2026 年 12 月 22 日)
-
-*2026-12-22 18:29*
-
-首先祝大家冬至愉快平安，請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 村上隆最大型展覽登陸雪梨 帶你看懂花花世界背後深意
-
-*2026-12-22 16:49*
-
-一朵朵色彩鮮艷、帶著笑臉的花朵，是日本當代藝術家村上隆 (Takashi Murakami) 為人熟悉的標誌。看起來可愛、充滿童趣的圖案，不但出現在美術館，也經常走進時尚品牌和流行文化。不過村上隆的作品價值遠超「可愛」和「適合打卡」。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【醫家等你Call】素食也會高血脂？飲食清淡不代表血脂一定正常
-
-*2026-12-22 16:08*
-
-不少人以為飲食清淡、不吃肉，可以保持身體健康，但原來素食者同樣有可能患上高血脂。一名年輕人吃素 3 年，平時亦有做健身運動，最近體檢卻發現血脂嚴重超標，三酸甘油脂高達 6.1，壞膽固醇亦偏高。 #sbsaudiopodcast #sbscantonese #cantonese

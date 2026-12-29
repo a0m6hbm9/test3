@@ -1,3 +1,23 @@
+### Sophisticated hacking tool found on Grazia website
+
+*2026-12-29 22:33｜Lin Lin*
+
+By simply visiting fashion magazine website Grazia, iPhone users with old software may have unwittingly exposed themselves to malicious code allowing hackers to steal their private information.
+
+標籤：Cyber Security、Data Privacy、Businesses
+
+
+---
+### Live: Black Caps seeking early wickets to set up MCG chase
+
+*2026-12-29 22:31｜Andrew McGarry and Henry Hanson*
+
+It is day five at the MCG and all three results are possible as New Zealand seeks early Australian wickets to set up a chase. Follow live.
+
+標籤：Cricket、Sport
+
+
+---
 ### Fatal car fire on Sydney Harbour Bridge, motorists warned of delays
 
 *2026-12-29 21:49*
@@ -48,7 +68,7 @@ People across the Northern Territory are waiting long periods for ultrasounds ev
 
 
 ---
-### Fires in SA regions contained by CFS crews
+### Two major SA fires and 14 small outbreaks contained by CFS crews
 
 *2026-12-29 20:52｜Matthew Ward Agius*
 
@@ -146,7 +166,7 @@ Victoria Police says a man was moving a ute towing a caravan at a home when the 
 
 
 ---
-### Scuttled ship shows signs of life months after sinking, as fish return
+### Scuttled ship shows signs of life months after sinking as fish return
 
 *2026-12-29 19:11｜Sarah Maunder*
 
@@ -223,23 +243,3 @@ National data shows domestic violence spikes on the public holidays of Christmas
 These Tasmanian farmers are using AI as a virtual consultant to tackle paperwork, reduce costs and boost productivity.
 
 標籤：Agricultural and Farming Practice、AI
-
-
----
-### ABC book lovers reveal the word-of-mouth hit they're reading this summer
-
-*2026-12-29 18:30｜Zan Rowe, Geraldine Doogue, Rudi Bremer, Kate Evans, and Bhakthi Puvanenthiran*
-
-Find out what bestseller caught the attention of both Zan Rowe and Geraldine Doogue and which book was the year's most undeservedly overlooked.
-
-標籤：Books、Arts, Culture and Entertainment、Authors、Fiction、Novels、Romance Books
-
-
----
-### Quiz: Join our magical mystery tour around the world
-
-*2026-12-29 18:30*
-
-Which state is home to the Adventure World roller coaster? And which Indian city is known as the Pink City?
-
-標籤：Travel and Tourism

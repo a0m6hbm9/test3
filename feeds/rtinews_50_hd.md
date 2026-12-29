@@ -36,6 +36,8 @@
 
 2026-12-30 06:05(12-30 06:06更新)
 
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/d909dc35-d5be-49f5-b9d7-826087643030.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國際油價29日收低。示意圖。</em></p>
+
 儘管荷莫茲海峽（Strait of Hormuz）近來頻傳船隻遇襲，但航經該水道的能源運輸動依然強勁，國際油價29日收低。紐約商品交易所西德州中級原油2月交割價下跌96美分或1.2%，收報每桶78.93美元。倫敦北海布倫特原油2月交割價滑落78美分或0.87%，收在每桶89.37美元。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
@@ -47,6 +49,8 @@
 *2026-12-30 06:01｜吳寧康*
 
 [Rti央廣新聞] 在43名英國國會議員要求政府譴責美國對古巴的打擊行動後，英國首相柏南（Andy Burnham）29日表示，英國...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/163d006a-95a3-49cf-988b-8a755504fc96.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英國首相柏南表示，英國未看到任何足以證明美國對古巴採取軍事行動具有正當性的證據，因此無法支持這次攻擊。 (圖:英國首相府)</em></p>
 
 在43名英國國會議員要求政府譴責美國對古巴的打擊行動後，英國首相柏南（Andy Burnham）29日表示，英國未看到任何足以證明美國對古巴採取軍事行動具有正當性的證據，因此無法支持這次攻擊。 與柏南的說法相比，法國總統馬克宏（Emmanuel Macron）的措辭更為強烈，他28日譴責這些攻擊違反國際法。 柏南29日在社群平台X發文表示：「我們未看到足以證明美國對古巴採取行動具有正當性的證據，因此無法支持。」 「我們正聚焦於緩和局勢和推動外交，並與美國及夥伴保持聯繫。」
 
@@ -61,6 +65,8 @@
 *2026-12-30 05:56｜吳寧康*
 
 [Rti央廣新聞] 對於美國總統川普下令攻擊古巴，曾是「讓美國再次偉大」（MAGA）陣營忠實支持者的前共和黨籍聯邦眾議員...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0ed3b010-3444-487d-b9cd-3a7dccf2a066.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>川普下令攻擊古巴，前共和黨籍聯邦眾議員葛林(圖)表示，川普破壞了共和黨在2028年大選的勝選前景。(FB@MarjorieTaylorGreene)</em></p>
 
 對於美國總統川普下令攻擊古巴，曾是「讓美國再次偉大」（MAGA）陣營忠實支持者的前共和黨籍聯邦眾議員葛林（Marjorie Taylor Greene）表示，川普破壞了共和黨在2028年大選的勝選前景。 英國「獨立報」（Independent）報導，葛林去年因呼籲公開已故性犯罪者艾普斯坦（Jeffrey Epstein）檔案而與川普決裂。 葛林接受美國有線電視新聞網（CNN）節目「消息來源」（The Source）訪問時聲稱，川普只在乎讓自己的家人變得更加富有。 她表示：「事實上，我不太認為他在乎共和黨的未來，因為這個人已證明自己完全是個自戀者，他唯一在乎的就是自己，以及如何讓家人繼續賺錢。」
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-30T06:02:00+00:00</updated>
+  <updated>2026-12-30T06:52:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -127,6 +127,24 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277898"/>
     <published>2026-12-29T19:01:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1278027</id>
+    <title>關閘水客點檢百件舊電子產品1人受查</title>
+    <updated>2026-12-30T06:52:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6bdd3bb18f0394879739a7182860d080.jpg&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F826c488a91d663855f77d98375b411f5.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 關閘有地鋪被發現是水客散貨點，海關查獲 118件舊電子產品，市值約 3萬元，32歲本澳女負責人涉嫌違法被查。
+</p>
+<p>海關昨日 (29日) 採取行動，現場負責人涉嫌組織水客透過“螞蟻搬家”方式將貨物偷運到內地，她未能出示貨物進口申報或來源證明文件，被海關根據對外貿易法起訴。 (何嘉敏 曾雪菲)<br/>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1278027"/>
+    <published>2026-12-30T06:52:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1278024</id>
@@ -1037,21 +1055,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277838"/>
     <published>2026-12-29T17:18:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277841</id>
-    <title>下週2場零售配對會提供89職缺</title>
-    <updated>2026-12-29T17:09:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F366dad5a7993053953140b41dfec004a.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 勞工事務局與工聯下週舉辦 2場零售業專場配對會，合共提供 89個職位空缺，明日(30日)起接受網上報名。
-</p>
-<p>其中，下週四(2027年 1月 7日)的配對會由百貨公司提供 69個職缺，涵蓋銷售主任、出納主任、美容顧問、銷售員、收銀員及陳列員等；下週五的配對會則由文化娛樂公司提供 20個店務員空缺。2場配對會均於沙梨頭工聯大廈舉行。 (李芬艷  雷翠雲)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277841"/>
-    <published>2026-12-29T17:09:00+00:00</published>
   </entry>
 </feed>

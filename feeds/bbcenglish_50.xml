@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T22:06:58+00:00</updated>
+  <updated>2026-12-29T22:29:51+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -51,14 +51,14 @@
     <published>2026-12-29T16:44:33+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq999y8ezkxxo</id>
-    <title>Discount retailer Poundstretcher on brink of administration</title>
-    <updated>2026-12-29T16:18:28+00:00</updated>
-    <content type="html"><![CDATA[<p>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
+    <id>https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo</id>
+    <title>Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion</title>
+    <updated>2026-12-29T22:29:51+00:00</updated>
+    <content type="html"><![CDATA[<p>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Michael van Gerwen suffers a shock early exit.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq999y8ezkxxo"/>
-    <summary>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.</summary>
-    <published>2026-12-29T16:18:28+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo"/>
+    <summary>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Michael van Gerwen suffers a shock early exit.</summary>
+    <published>2026-12-29T22:29:51+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo</id>
@@ -69,6 +69,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo"/>
     <summary>The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.</summary>
     <published>2026-12-29T11:27:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm1dd4z990keo</id>
+    <title>'Giant of Northern Soul' DJ Russ Winstanley dies</title>
+    <updated>2026-12-29T22:12:18+00:00</updated>
+    <content type="html"><![CDATA[<p>Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm1dd4z990keo"/>
+    <summary>Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.</summary>
+    <published>2026-12-29T22:12:18+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crd6653ew5eno</id>
@@ -91,14 +101,14 @@
     <published>2026-12-29T22:06:58+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo</id>
-    <title>Well-known English cricket figure linked to spiking and sexual assault allegations</title>
-    <updated>2026-12-29T13:57:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.
+    <id>https://www.bbc.co.uk/news/articles/cq999y8ezkxxo</id>
+    <title>Discount retailer Poundstretcher on brink of administration</title>
+    <updated>2026-12-29T16:18:28+00:00</updated>
+    <content type="html"><![CDATA[<p>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo"/>
-    <summary>Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.</summary>
-    <published>2026-12-29T13:57:24+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq999y8ezkxxo"/>
+    <summary>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.</summary>
+    <published>2026-12-29T16:18:28+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o</id>
@@ -231,6 +241,26 @@
     <published>2026-12-29T07:10:25+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cr2kkgql1k2do</id>
+    <title>Billionaire's staff cottages plans branded 'feudal'</title>
+    <updated>2026-12-29T17:03:23+00:00</updated>
+    <content type="html"><![CDATA[<p>The plans for Chris Rokos' estate are said to be required for staff who "need to be available 24/7".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cr2kkgql1k2do"/>
+    <summary>The plans for Chris Rokos' estate are said to be required for staff who "need to be available 24/7".</summary>
+    <published>2026-12-29T17:03:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo</id>
+    <title>Well-known English cricket figure linked to spiking and sexual assault allegations</title>
+    <updated>2026-12-29T13:57:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo"/>
+    <summary>Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.</summary>
+    <published>2026-12-29T13:57:24+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cv8ee76r02g9o</id>
     <title>Mum killed at Christmas was kind friend, say family</title>
     <updated>2026-12-29T16:19:05+00:00</updated>
@@ -239,16 +269,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cv8ee76r02g9o"/>
     <summary>Claire Harvey's family say they are "heartbroken" following her death on Christmas Day.</summary>
     <published>2026-12-29T16:19:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo</id>
-    <title>Be vigilant for end-of-year heart attack spike, NHS warns</title>
-    <updated>2026-12-29T03:21:17+00:00</updated>
-    <content type="html"><![CDATA[<p>NHS warns festive period seems to increase risk - and sets out the signs to look out for.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo"/>
-    <summary>NHS warns festive period seems to increase risk - and sets out the signs to look out for.</summary>
-    <published>2026-12-29T03:21:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmx22epywlv9o</id>
@@ -279,16 +299,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o"/>
     <summary>More than £50,000 was stolen from different stores between January and March 2025, a court hears.</summary>
     <published>2026-12-29T15:14:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqn00l7z008zo</id>
-    <title>Special educational needs reform rollout 'patchy', minister says</title>
-    <updated>2026-12-29T03:11:34+00:00</updated>
-    <content type="html"><![CDATA[<p>Councils say a "chronic short supply" of speech and language therapists could undermine the plans.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqn00l7z008zo"/>
-    <summary>Councils say a "chronic short supply" of speech and language therapists could undermine the plans.</summary>
-    <published>2026-12-29T03:11:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckvgg58j8rxqo</id>

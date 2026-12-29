@@ -2084,6 +2084,26 @@ LiveInternet counter /LiveInternet
 
 
 ---
+### 俄外长宣布里海沿岸国家一致反对外部干预
+
+*2026-12-30 07:01｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科12月30日电 俄罗斯外交部长谢尔盖·拉夫罗夫向卫星通讯社表示，俄罗斯和里海沿岸其他国家认为外部对地区事务的干预不可接受。
+
+美军中央司令部司令布拉德·库珀11月下令建立“铁门”（Iron Gate）特遣队，以防止伊朗通过本国陆路边界和里海运输武器。
+
+俄外长在接受卫星通讯社采访时指出，莫斯科认为的这些计划无疑是轻率地企图对里海地区国家事务进行粗暴的武力干预。
+
+拉夫罗夫对卫星通讯社说：“我们与阿塞拜疆、伊朗、哈萨克斯坦和土库曼斯坦等伙伴国一致认为，不允许外部擅自干预里海地区事务的共同立场不可改变。”
+
+拉夫罗夫指出，华盛顿的计划是武力干涉的轻率尝试，强调相应的公约规定里海地区的安全是5个沿岸国家的专属特权。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/04/11/1065032974_0:119:801:439_1920x0_80_0_0_029598593625451e0775e39291f32dcf.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗外交部副部长卡泽姆•加里巴巴迪 - 俄罗斯卫星通讯社, 1920, 16.11.2026</em></p>
+
+標籤：国际、军事、里海、俄罗斯、干预
+
+
+---
 ### 古巴外长：联合国安理会的会议表明美国针对古巴的侵略行径遭到广泛谴责
 
 *2026-12-30 05:40｜俄罗斯卫星通讯社*
@@ -2094,7 +2114,7 @@ LiveInternet counter /LiveInternet
 
 罗德里格斯表示，会议再次表达了对使用武力行为的反对，因为此类行为违反国际法、《联合国宪章》以及拉丁美洲和加勒比地区作为和平区的地位。他指出，古巴坚决驳斥了“美国代表及其跟班的谎言”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1e%2F1074882701_0%3A156%3A1920%3A924_1920x0_80_0_0_9e38ab8b810bc91ad8361a8fdfa68079.jpg&q=75"></div><p align="center"><em>中方在安理会强烈谴责美对古巴动武 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1e/1074882701_0:156:1920:924_1920x0_80_0_0_62977802d77bf2ffae8975cc2aac9117.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>中方在安理会强烈谴责美对古巴动武 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
 
 標籤：国际、古巴、美国、联合国
 
@@ -2114,7 +2134,7 @@ LiveInternet counter /LiveInternet
 
 © AP Photo / Manu Fernandez
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102339%2F82%2F1023398234_0%3A617%3A4692%3A3256_1920x0_80_0_0_c0ac3f8bcb768e800f4e7666bad4a9b2.jpg&q=75"></div><p align="center"><em>西班牙警察 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102339/82/1023398234_0:617:4692:3256_1920x0_80_0_0_c0ac3f8bcb768e800f4e7666bad4a9b2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>西班牙警察 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
 
 俄罗斯卫星通讯社马德里电 西班牙执法部门表示，西班牙警方在加强监管休达与西班牙本土间旅客出行情况期间，共拘捕了198人，他们涉嫌证件造假、协助非法移民及其他犯罪活动。
 
@@ -2160,7 +2180,7 @@ LiveInternet counter /LiveInternet
 
 今年12月，总理加迪·艾森科特在政府会议上表示，以色列国防军目前兵员缺口达1.2万至1.5万人，主要缺少作战人员。为缓解兵员短缺问题，以色列政府正在制定新的征兵计划，其中征召包括宗教院校学生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0b%2F03%2F1054678417_0%3A137%3A1023%3A546_1920x0_80_0_0_e7fe1a3fc725325316217db045038f62.jpg.webp&q=75"></div><p align="center"><em>以色列国防军宣布设立“机器人”军种 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/0b/03/1054678417_0:137:1023:546_1920x0_80_0_0_e81937600000d5fd002ff82dc2c3d70c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列国防军宣布设立“机器人”军种 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 標籤：以色列、国际、军事
 
@@ -2200,7 +2220,7 @@ The White House / Public Domain
 
 President Donald J. Trump speaks with members of the media before boarding Marine One on South Lawn of the White House
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F10%2F1074675684_0%3A66%3A1280%3A787_1920x0_80_0_0_473d78480b5ca9160b9c8f8a753726db.jpg&q=75"></div><p align="center"><em>特朗普：如果民主党和共和党团结一致伊朗冲突将会终结 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/10/1074675684_0:66:1280:787_1920x0_80_0_0_473d78480b5ca9160b9c8f8a753726db.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：如果民主党和共和党团结一致伊朗冲突将会终结 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
 
 俄罗斯卫星通讯社华盛顿12月29日电 美国总统特朗普表示，如果民主党和共和党团结一致伊朗冲突将会终结。
 
@@ -2210,26 +2230,6 @@ President Donald J. Trump speaks with members of the media before boarding Marin
 
 与此同时，特朗普表示，伊朗希望达成一项交易，他指出，这项交易将成为美国乃至全世界的传奇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F14%2F1074269654_0%3A305%3A3069%3A1533_1920x0_80_0_0_071aa22d4492b00aeadd218418f7a48b.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/14/1074269654_0:305:3069:1533_1920x0_80_0_0_071aa22d4492b00aeadd218418f7a48b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 標籤：美国、特朗普、伊朗、国际
-
-
----
-### 媒体：美国目前无意效仿针对委内瑞拉的行动 无意夺取古巴领导权
-
-*2026-12-29 23:20｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社华盛顿12月29日电 CNN电视台援引消息人士的话报道，美国目前无意效仿此前针对委内瑞拉的行动，无意抓捕古巴领导层成员。
-
-1月3日，美国对委内瑞拉发动了打击行动，抓获了委内瑞拉总统马杜罗及其夫人弗洛雷斯，并将他们带往纽约，在那里，他们被控犯有与毒品相关的罪行。3月，华盛顿与加拉加斯恢复了外交关系，美国与委内瑞拉此前曾于2019年断交。此后，双方围绕解冻委内瑞拉资产、石油销售以及能源领域的合同等议题展开了谈判。
-
-消息表示：“目前美国无意试图抓捕古巴领导人，这与一年前在委内瑞拉采取的行动不同。”
-
-美国总统特朗普12月28日表示，美军对哈瓦那港的一处军事设施和一处造船厂实施了打击。据他介绍，这些设施用于组装和测试攻击无人机。他还威胁称，如果古巴采取报复行动，将发动更猛烈的攻击。
-
-古巴领导层表示，美国的侵略行为违反国际法。古巴外交部宣布，古巴与美国断绝外交关系。
-
-俄罗斯外交部坚决谴责对古巴使用武力，称其完全没有理由且非法。俄外交部指出，俄方愿在国际法的基础上，协助寻求局势的和平解决。
-
-標籤：美国、国际、国际关系、军事、军事行动、委内瑞拉、古巴

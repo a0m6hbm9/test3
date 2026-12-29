@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-30T06:02:00+00:00</updated>
+  <updated>2026-12-30T06:52:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -127,6 +127,24 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277898"/>
     <published>2026-12-29T19:01:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1278027</id>
+    <title>關閘水客點檢百件舊電子產品1人受查</title>
+    <updated>2026-12-30T06:52:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6bdd3bb18f0394879739a7182860d080.jpg&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F826c488a91d663855f77d98375b411f5.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 關閘有地鋪被發現是水客散貨點，海關查獲 118件舊電子產品，市值約 3萬元，32歲本澳女負責人涉嫌違法被查。
+</p>
+<p>海關昨日 (29日) 採取行動，現場負責人涉嫌組織水客透過“螞蟻搬家”方式將貨物偷運到內地，她未能出示貨物進口申報或來源證明文件，被海關根據對外貿易法起訴。 (何嘉敏 曾雪菲)<br/>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1278027"/>
+    <published>2026-12-30T06:52:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1278024</id>
@@ -2048,27 +2066,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277637"/>
     <published>2026-12-29T07:18:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277634</id>
-    <title>古巴稱不會在脅迫下與美國對話</title>
-    <updated>2026-12-29T06:53:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd7d4717bd2fcd8591b2e561d759ca7bc.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F46280059895dccedc4662edf5b46ed02.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F62125c812300aac0dec9e174010f91c2.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 古巴遭美軍襲擊，國家主席迪亞斯卡內爾發表電視講話，批評美國政府企圖消滅古巴，行為構成種族滅絕，政府將堅決捍衛國家。
-</p>
-<p>迪亞斯卡內爾週一 (28日) 並參加首都哈瓦那的遊行集會。他稱，古巴長期受美國軍事侵略威脅，美方今次施襲真正目的是控制古巴、掠奪資源並掌控經濟，古巴已準備好行使合法自衛權，包括使用武力，絕不在受壓或脅迫下與美國對話。他呼籲國民團結，共同捍衛國家主權獨立。
-</p>
-<p>美國總統特朗普早前表示，美方軍事行動已達成目標，警告古巴不要試圖報復，否則將遭受毀滅性打擊。他又稱可能與古巴領導層溝通，若事態發展不符合美方預期，將採取進一步行動。 (曾雪菲  何嘉敏)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277634"/>
-    <published>2026-12-29T06:53:00+00:00</published>
   </entry>
 </feed>

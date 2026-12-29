@@ -1,3 +1,27 @@
+### 識加數又懂概率？長頸鹿的數學天份或超乎想像
+
+*2026-12-30 09:33*
+
+識加數又懂概率？長頸鹿的數學能力究竟有多強？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS九點半新聞 (2026 年 12 月 30 日)
+
+*2026-12-30 09:30*
+
+2026 年 12 月 30 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### Summer English: Everyday moments | Verbs about breathing - 夏日英語《生活日常篇》 | 吸呼用語都有意思 ?
+
+*2026-12-30 09:12*
+
+Learn the meaning of panting, sniffing, snorting, yawning, snoring and more. - 今集會帶你認識不同形容身體動作及聲音的英語詞彙。 Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE #sbsaudiopodcast #sbslearnenglish - 練習今集學到的實用英語，透過我們的 測驗 ，測試你的學習成果。 #sbsaudiopodcast #sbslearnenglish
+
+
+---
 ### 【今日偷資料 將來才解密？】量子電腦萬億商機與網絡安全危機
 
 *2026-12-30 09:00*
@@ -771,27 +795,3 @@ Koveve and her daughter narrowly missed the moment gunfire shattered so many liv
 *2026-12-16 16:35*
 
 黑椒紐約牛扒以肉味濃郁的紐約客牛扒為主角，煎至表面焦香，鎖住肉汁，再配上香濃微辣的黑椒醬汁。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 聖誕節暗藏危機 一不小心變寵物「受難日」
-
-*2026-12-16 15:45*
-
-聖誕節普天同慶，但對家中寵物而言，背後可能暗藏危機。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【物業全攻略】預製樓能否成為解決澳洲住房問題的新方向？
-
-*2026-12-16 14:06*
-
-房屋供應不足，一直被視為推高澳洲房價的重要因素之一。澳洲近年逐漸出現更多「預製房屋」(Prefab Homes)，即是將大部份建築工序移至室內受控環境進行，再運往施工現場組裝。這種建屋方式能否加快供應，紓緩住房短缺及高房價問題？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 燒烤食材哪間超市最低？調查：差距近20元
-
-*2026-12-16 13:38*
-
-澳洲消費者組織 CHOICE 公布最新季度超市價格調查，ALDI 再次成為四大超市中，價格最低的選擇。 #sbsaudiopodcast #sbscantonese #cantonese

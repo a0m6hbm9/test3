@@ -652,7 +652,7 @@ _2026年进入最后几天。再过不久，它将成为历史的又一页。然
 
 *2026-12-29 15:30*
 
-<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1798541601_50662_big.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798541601_50662_big.jpg?w=1200&ssl=1&quality=75"></div>
 
 白通社明斯克12月29日电 白通社报道，德国公民、德国选择党前成员德特勒夫·鲍尔在白通社《诚实讲述》项目中分享了他如何认识白俄罗斯、为何爱上它以及为何决定在这里生活。
 
@@ -1029,6 +1029,26 @@ _2026年底，白俄罗斯、俄罗斯和哈萨克斯坦总统签署《欧亚经
 <div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/ANSN7147_result.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/ANSK3083_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+卢卡申科听取库哈列夫关于明斯克新年节日期间局势的汇报
+
+2026年白俄罗斯十大外交事件：从全球南方方向到欧亚宪章倡议
+
+* 1 * 2 * 3
+
+住房公用事业部修改住房基金日常维修规划、实施和融资程序
+
+卢卡申科要就白俄罗斯硕士研究生教育未来作出最终决定
+
+深圳“三巨头”、欧洲秋季抗议与上合组织四分之一世纪：2026年留下了什么记忆？
+
+白俄罗斯议员就美国动武声援古巴人民，表达团结与支持
+
+“把未来掌握在自己手中”：卢卡申科在新年庆祝活动上给出建议
+
+接受
+
+拒绝
 
 
 ---
