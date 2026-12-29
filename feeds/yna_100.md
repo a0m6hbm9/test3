@@ -18,7 +18,7 @@
 
 宪法法院将于下月12日下午再次举行庭前会议，就证据采纳和证人选定等进行讨论。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122915900001300_P4.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122915900001300_P4.jpg&q=75"></div>
 
 12月29日，在首尔钟路区的宪法裁判所，曹喜大弹劾审判首次庭前会议举行。 韩联社/联合采访团
 
@@ -30,7 +30,7 @@
 
 韩联社首尔12月29日电 韩国法务部出入境相关网页遭遇外部攻击，约39.8万条外国人个人信息外泄。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122407610001300_P4.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122407610001300_P4.jpg&q=75"></div>
 
 资料图片：首尔景福宫附近，大批外国人前来旅游。 韩联社
 
@@ -56,7 +56,7 @@
 
 航铁委计划综合委托研究结果和事故原因分析结果，并听取包括遇难者家属在内的利害关系人和专家等各方意见，于明年上半年编制最终报告草案。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122911540005400_P4.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122911540005400_P4.jpg&q=75"></div>
 
 12月29日，在全南光州务安机场，济州航空空难遇难者遗属举行追悼活动，要求严惩责任人员。 韩联社/全南光州摄影记者团
 
@@ -76,7 +76,7 @@
 
 另外，外交部在美国空袭古巴之后，已确认当地20余名韩国公民（不含外交官及其家属）均安全，且无一人有意离境。外交部向侨民告知可利用的航班和航班运营的具体信息。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229004000881_01_i_P4.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229004000881_01_i_P4.jpg&q=75"></div>
 
 12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
 
@@ -120,7 +120,7 @@
 
 韩国国防部一名负责人29日表示，将与美方就尽早签署关于韩方出于军事目的使用核燃料的协议进行磋商。该负责人称，韩方需将核燃料用于核动力潜艇这一军事装备，因此韩美需要就此另行签署协议。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229003100881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229003100881_01_i_P4.jpg&q=75"></div>
 
 12月29日，在位于首尔市钟路区的宪法裁判所，韩国大法院院长曹喜大弹劾审判首次庭前会议举行。图为负责梳理弹劾案审理争点的“受命法官”郑亨植（右）和郑桂先出席会议。 韩联社/联合采访团
 
@@ -436,7 +436,7 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 李在明当地时间19日在结束访美启程回国前，曾在美国佛罗里达州瓦科达哈奇湿地公园与随行记者团座谈，具体谈话内容未对外公开。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122002440088100_P4.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122002440088100_P4.jpg&q=70"></div>
 
 资料图片：当地时间12月19日，在美国佛罗里达州瓦科达哈契湿地公园，韩国总统李在明与随行记者团座谈。 韩联社
 
@@ -448,7 +448,7 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 韩联社首尔12月28日电 韩国总统李在明28日在总统府青瓦台向新任国务委员及情报机构负责人颁发任命书。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122806320001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122806320001300_P4.jpg&q=75"></div>
 
 12月28日，在青瓦台，韩国总统李在明（左）向行政安全部长官韩俊镐颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
 
@@ -456,7 +456,7 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 近日，韩俊镐获任行安部长官持续引发争议，多所高校学生纷纷反对弹劾大法院（最高法院）院长曹喜大，韩国政局陷入混乱。分析认为，李在明在此情况下颁发任命书，或意在扭转当前局面，摆脱施政困局。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122806350001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122806350001300_P4.jpg&q=75"></div>
 
 12月28日，在青瓦台，韩国总统李在明（左）向国情院院长康锦实颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
 
@@ -522,7 +522,7 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 据韩国外交部介绍，两国外长重申就维护坚如磐石的韩美同盟关系的意志。任雄淳将于下月访问美国华盛顿，同鲁比奥举行会谈，并就落实韩美元首共识、推进韩半岛无核化等事宜进行讨论。任雄淳还解释，韩国对美贸易顺差并非源自不公正贸易等贸易惯性。在18日举行的韩美首脑会谈上，特朗普就韩国对美贸易顺差提出质疑，并谈及驻韩美军撤离可能性。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/25/ACK20261225001000881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F25%2FACK20261225001000881_01_i_P4.jpg&q=75"></div>
 
 当地时间12月24日，美国国务院发布新闻稿称，韩美外长日前通电话。 美国国务院资料截图（图片严禁转载复制）
 
@@ -540,7 +540,7 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 在韩美元首会谈上，特朗普不仅就美国对美贸易逆差达900亿美元表示不满，还以此为由提出驻韩美军撤离的可能性。当天会议可能就特朗普发言的真实意图进行分析，并就防止经贸问题影响到国家安全方面的方案进行讨论。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122411010001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122411010001300_P4.jpg&q=75"></div>
 
 资料图片：12月24日，在青瓦台，李在明举行首席秘书和辅佐官会议。 韩联社
 
@@ -558,7 +558,7 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 李在明表示，由首都圈一极体制向全国各地共同发展的多级体制转型，是不可抗拒的时代使命，也是国家级课题。第二轮公共机构地方迁移计划将进一步扩充各地区发展据点、推动各地区发展走深走实，成为国家均衡发展的里程碑。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122410810001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122410810001300_P4.jpg&q=75"></div>
 
 12月24日，李在明在青瓦台主持召开首席秘书和辅佐官会议。 韩联社
 

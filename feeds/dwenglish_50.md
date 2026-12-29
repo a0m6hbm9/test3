@@ -1,3 +1,13 @@
+### An 11-year-old takes Mongolia's highest Buddhist throne
+
+*2026-12-29 14:14*
+
+Publicly identified only as A. Altannar, the boy was born in the United States. His recognition by the Dalai Lama carries diplomatic sensitivities for neighboring China.
+
+標籤：News
+
+
+---
 ### Hasina's failed return poses a dilemma for India
 
 *2026-12-29 12:24*
@@ -183,16 +193,6 @@ The US strike on a Havana naval yard has met with almost universal condemnation.
 *2026-12-28 07:41*
 
 Preliminary government data suggests 2026 saw a massive 55% increase on the previous record for arms exports. Meanwhile, an apartment collapse in Leverkusen has turned deadly.
-
-標籤：News
-
-
----
-### Trump says US military launched strike on Cuba
-
-*2026-12-28 07:36*
-
-The US president said he had authorized a 'precision' strike on a key Cuban naval yard. He has threatened further military action if Cuba retaliates.
 
 標籤：News
 

@@ -1,3 +1,23 @@
+### Taipei alarmed after Trump describes Taiwan as part of China
+
+*2026-12-29 14:05*
+
+The comments, made by the US president on his Truth Social platform, raise concerns about Washington DC's commitment to the longstanding One China policy.
+
+標籤：World Politics、Government and Politics、Territorial Disputes
+
+
+---
+### Pope Leo welcomes Chow Chow puppy Max to Vatican
+
+*2026-12-29 13:37｜Georgie Hewson*
+
+The official news page of the Vatican published a post confirming the new resident's arrival after photographs of Max riding in the papal vehicle circulated in Italian media.
+
+標籤：Religion
+
+
+---
 ### Mongolia appoints 11yo boy as new spiritual leader
 
 *2026-12-29 10:44*
@@ -223,23 +243,3 @@ An alarming number of boaties are failing to comply with marine safety rules wit
 The author says someone tried to take out a $1,000 loan using her ID details, but was blocked as she had a credit report ban in place.
 
 標籤：Cyber Security
-
-
----
-### Police blame 'antisocial jet ski behaviour' for deaths as victim remembered
-
-*2026-12-29 01:58｜Costa Haritos, Kate Ashton, and Olivia Sanders*
-
-A 66-year-old man who died after being hit by a jet ski while swimming at Melbourne's Altona Beach has been identified as Walid Akoumi.
-
-標籤：Accidents and Emergency Incidents
-
-
----
-### Trump's actions show rules-based order replaced by law of the jungle
-
-*2026-12-29 01:55｜John Lyons*
-
-If anyone needed evidence that the rules-based order is over and that Australia's major ally now lives by the law of the jungle, Donald Trump has provided it.
-
-標籤：Foreign Affairs

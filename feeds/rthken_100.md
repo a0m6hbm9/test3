@@ -1,3 +1,29 @@
+### UK can't support US strike on Cuba: Burnham
+
+*2026-12-29 22:26*
+
+Britain cannot support the United States' strike on Cuba because it has not seen any evidence that would have justi...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883301_1_20261229221240.jpg&q=75"></div>
+
+Andy Burnham says the focus is on "de-escalation and diplomacy" after the strike on Cuba. File photo: Reuters
+
+Britain cannot support the United States' strike on Cuba because it has not seen any evidence that would have justified the military action, Prime Minister Andy Burnham said on Tuesday. His comments stopped short of those of French President Emmanuel Macron, who on Monday condemned the strikes as a violation of international law. "We haven't seen evidence to justify US action in Cuba and can't support it," Burnham posted on X. "We are focusing on de-escalation and diplomacy and are in touch with the US and partners." Earlier, Foreign Secretary Ed Miliband declined to say if the US strike was a breach of international law, stating only that Britain had seen no evidence to justify the action. US President Donald Trump said Monday's strike targeted Cuba's drone and missile programme, which he said could directly threaten the United States. Britain's position echoes its stance at the start of the US-Israeli war with Iran in February, when then-prime minister Keir Starmer initially blocked US planes from using British bases for the attacks. It later allowed their use for strikes on Iranian missile sites. Trump at the time told the Sun newspaper that the relationship with Britain was "obviously not what it was". Miliband said Britain had not been informed in advance of the US strike on Cuba but that the "very close" UK-US relationship endured. A spokeswoman for Burnham said the foreign ministry had received only two calls for support from British holidaymakers in Cuba. (Reuters)
+
+
+---
+### DH probes Matilda hospital data breach
+
+*2026-12-29 21:40*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883298_1_20261229211705.jpg&q=75"></div>
+
+Personal data on the hospital's website was accessed without authorisation on Sunday. Photo courtesy of Matilda International Hospital's website
+
+The Department of Health on Tuesday said Matilda International Hospital has reported unauthorised access to some of its patients' personal data on its website. An investigation conducted by the private hospital on Mount Kellett Road showed the incident occurred on Sunday, with affected data covering patients' names, identity card numbers and phone numbers. The hospital said it had notified affected patients, as well as relevant law enforcement and regulatory authorities. The department said it is highly concerned and has launched an investigation, while asking the hospital to submit a detailed report within four weeks. It will also assess whether the hospital has contravened the Private Healthcare Facilities Ordinance or the Code of Practice for Private Hospitals and take actions if necessary. The department called on all private healthcare facilities to enhance their information security to protect patients' privacy.
+
+
+---
 ### Evening News on TV32 - Dec 29
 
 *2026-12-29 20:32*
@@ -1205,27 +1231,3 @@ South Korea's customs agency said on Friday that a suspected AI-powered hack had
 Experts have warned that AI agents capable of carrying out multi-stage cyberattacks with minimal human intervention are allowing hackers to strike faster and on a larger scale. Photo illustration: AFP
 
 South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers, exposing the personal data of an estimated 860,000 people. The suspected hack comes amid a wave of cyberattacks in South Korea in recent months, targeting banks and other financial firms, the state utility and the justice ministry. The Korea Customs Service said it detected abnormal access on Tuesday and immediately took emergency security measures to block it. It is still investigating the exact scale of the breach and how it occurred. The potentially exposed data includes names, dates of birth, the first three characters of passport numbers, customs declaration details, the number of accompanying family members and crew member status. The agency plans to notify everyone suspected to have been affected by the leak and seek a joint security inspection by South Korea's spy agency and cybersecurity agency. It did not identify any suspects or explain why it believed AI had been used in the attack. Experts have warned that AI agents capable of carrying out multi-stage cyberattacks with minimal human intervention are allowing hackers to strike faster and on a larger scale. (Reuters)
-
-
----
-### China launches deep-sea expedition in Indian Ocean
-
-*2026-12-25 18:32｜Aaron Tam*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882847_1_20261225183228.jpg&q=75"></div>
-
-The Jiaolong is the nation's first manned submersible capable of operating at depths exceeding 7,000 metres. File photo: Xinhua
-
-A Chinese research vessel carrying an international team of scientists set sail from Shenzhen on Friday to explore little-studied deep-sea habitats in a central Indian Ocean region, where marine species from different regions meet. Organised by the Ministry of Natural Resources, the expedition is made up of around 20 scientists from seven countries and regions, and is expected to last about 50 days. The research vessel, Deep Sea No 1, is carrying Jiaolong, China's first manned submersible capable of operating at depths exceeding 7,000 metres. The area stretching from the Central Indian Ridge to the Saya de Malha Bank is a biogeographical crossroads. Previous research, however, has focused largely on a handful of hydrothermal zones, leaving virtually no data on habitats beyond these sites. "This expedition focuses on this data-scarce region, broadening the scope of investigation from hydrothermal zones alone to include seamounts and fracture zones," Zhou Yadong, chief scientist of the expedition said. "This will help us gain a more systematic understanding of how different seafloor habitats shape biodiversity." Seamounts are underwater mountains, while fracture zones are long, narrow features on the ocean floor formed by the movement of tectonic plates. Scientists will collect environmental data, water and seabed samples, and high-resolution imagery across these habitats. Zhou said the expedition also aims to help strengthen the deep-sea research capabilities of Indian Ocean coastal states and developing countries. Jiaolong, the manned submersible, has so far explored waters in the Pacific Ocean, Indian Ocean and Atlantic Ocean. (Xinhua)
-
-
----
-### Data risk looms for 300k Japanese after hack
-
-*2026-12-25 18:01*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882841_2_20261225180134.jpg&q=75"></div>
-
-The Mynaportal service has been offline for nearly a week. Photo illustration: AFP
-
-Japan said on Friday that the personal data of around 300,000 people may have been exposed following a cyberattack on an online portal for government services. The latest global wave of cyberattacks has hit Japan hard, fuelling concerns that artificial intelligence tools are making hacks quicker and easier to execute. The "Mynaportal" service – used by millions to file taxes and other official paperwork – was taken offline after abnormalities linked to unauthorised access, according to Japan's digital agency. Most of the leaked data consists of people's names and addresses, the agency said. However, 9,000 unique identification numbers as well as 11,000 bank account numbers may have also been compromised, it added. Those affected represent a fraction of the roughly 87 million people registered on the system, according to Digital Transformation Minister Toshiharu Furukawa. "We sincerely apologise to the public for the considerable inconvenience and concern we have caused," Furukawa said. Mynaportal has been offline for nearly a week, with the agency aiming to restore service next month. Tokyo has heavily invested in promoting the use of online public services to reduce administrative costs and boost efficiency. Japan has struggled in recent months with a wave of cyber incidents, as a range of entities – from banks to supermarkets to municipal governments – reported system breaches. (AFP)

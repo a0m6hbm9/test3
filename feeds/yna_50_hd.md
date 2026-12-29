@@ -6,7 +6,7 @@
 
 国会弹劾检控团和曹喜大的代理律师团当天3时出席在宪法裁判所（宪法法院）举行的庭前会议。这是控辩双方自弹劾审判程序启动以来首次碰面。检控团和律师团全部成员均出庭，检控委员和曹喜大本人则缺席。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229004300881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229004300881_02_i_P4.jpg&q=75"></div>
 
 12月29日，在首尔钟路区的宪法裁判所，曹喜大弹劾审判首次庭前会议举行。图为国会弹劾检控团（上）和曹喜大的法律代理人团出庭。 韩联社
 
@@ -18,7 +18,7 @@
 
 宪法法院将于下月12日下午再次举行庭前会议，就证据采纳和证人选定等进行讨论。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122915900001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122915900001300_P4.jpg&q=75"></div>
 
 12月29日，在首尔钟路区的宪法裁判所，曹喜大弹劾审判首次庭前会议举行。 韩联社/联合采访团
 
@@ -30,7 +30,7 @@
 
 韩联社首尔12月29日电 韩国法务部出入境相关网页遭遇外部攻击，约39.8万条外国人个人信息外泄。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122407610001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122407610001300_P4.jpg&q=75"></div>
 
 资料图片：首尔景福宫附近，大批外国人前来旅游。 韩联社
 
@@ -76,7 +76,7 @@
 
 另外，外交部在美国空袭古巴之后，已确认当地20余名韩国公民（不含外交官及其家属）均安全，且无一人有意离境。外交部向侨民告知可利用的航班和航班运营的具体信息。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229004000881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229004000881_01_i_P4.jpg&q=75"></div>
 
 12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
 
@@ -92,7 +92,7 @@
 
 其中，清海部队派驻期限延长同意案还包括将部队任务执行范围扩大至阿曼南部海域，以及增派1架海上巡逻机、无人扫雷设备、排爆小组（EOD）等战力的内容。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122914610001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914610001300_P4.jpg&q=75"></div>
 
 12月29日，在首尔汝矣岛，韩国国会召开全体会议。 韩联社
 
@@ -120,7 +120,7 @@
 
 韩国国防部一名负责人29日表示，将与美方就尽早签署关于韩方出于军事目的使用核燃料的协议进行磋商。该负责人称，韩方需将核燃料用于核动力潜艇这一军事装备，因此韩美需要就此另行签署协议。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229003100881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229003100881_01_i_P4.jpg&q=75"></div>
 
 12月29日，在位于首尔市钟路区的宪法裁判所，韩国大法院院长曹喜大弹劾审判首次庭前会议举行。图为负责梳理弹劾案审理争点的“受命法官”郑亨植（右）和郑桂先出席会议。 韩联社/联合采访团
 
@@ -392,7 +392,7 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 韩联社首尔12月28日电 韩国外交部长官任雄淳28日下午会见美国驻韩国大使米歇尔·斯蒂尔，双方就“联合情况说明”（韩美领导人2025年会谈成果文件）落实方案等交换了意见。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228003000881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003000881_03_i_P4.jpg&q=75"></div>
 
 12月28日，任雄淳（右）会见美国驻韩大使米歇尔·斯蒂尔。 任雄淳社交平台X账号截图（图片严禁转载复制）
 
@@ -400,11 +400,11 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 斯蒂尔当天下午1时53分许抵达位于首尔钟路区的外交部大楼，面对记者提问，其未作答。这是任雄淳就任外长之后，两人首次会面。任雄淳将于明年1月访问美国。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122809940001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122809940001300_P4.jpg&q=75"></div>
 
 12月28日，米歇尔·斯蒂尔步入外交部大楼。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228003000881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003000881_01_i_P4.jpg&q=75"></div>
 
 12月28日，任雄淳（右）发文介绍与美国驻韩大使米歇尔·斯蒂尔会见情况。 任雄淳社交平台X账号截图（图片严禁转载复制）
 
@@ -420,7 +420,7 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 据海军介绍，“茶山丁若镛”号长170米、宽21米，8200吨级，配备最新宙斯盾战斗系统、韩国型垂直发射系统和尖端综合声纳探测系统。相较既有的“世宗大王”级宙斯盾驱逐舰，其战斗能力、机动性和生命力均实现跨越式提升。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228001600881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228001600881_01_i_P4.jpg&q=75"></div>
 
 12月28日，在釜山海军作战基地，“茶山丁若镛”号舰员们在舰艇前合影留念。 韩联社/海军作战司令部供图（图片严禁转载复制）
 
@@ -436,7 +436,7 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 李在明当地时间19日在结束访美启程回国前，曾在美国佛罗里达州瓦科达哈奇湿地公园与随行记者团座谈，具体谈话内容未对外公开。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122002440088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122002440088100_P4.jpg&q=75"></div>
 
 资料图片：当地时间12月19日，在美国佛罗里达州瓦科达哈契湿地公园，韩国总统李在明与随行记者团座谈。 韩联社
 
@@ -448,7 +448,7 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 韩联社首尔12月28日电 韩国总统李在明28日在总统府青瓦台向新任国务委员及情报机构负责人颁发任命书。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122806320001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122806320001300_P4.jpg&q=75"></div>
 
 12月28日，在青瓦台，韩国总统李在明（左）向行政安全部长官韩俊镐颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
 
@@ -456,7 +456,7 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 近日，韩俊镐获任行安部长官持续引发争议，多所高校学生纷纷反对弹劾大法院（最高法院）院长曹喜大，韩国政局陷入混乱。分析认为，李在明在此情况下颁发任命书，或意在扭转当前局面，摆脱施政困局。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122806350001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122806350001300_P4.jpg&q=75"></div>
 
 12月28日，在青瓦台，韩国总统李在明（左）向国情院院长康锦实颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
 
@@ -540,7 +540,7 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 在韩美元首会谈上，特朗普不仅就美国对美贸易逆差达900亿美元表示不满，还以此为由提出驻韩美军撤离的可能性。当天会议可能就特朗普发言的真实意图进行分析，并就防止经贸问题影响到国家安全方面的方案进行讨论。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122411010001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122411010001300_P4.jpg&q=75"></div>
 
 资料图片：12月24日，在青瓦台，李在明举行首席秘书和辅佐官会议。 韩联社
 
@@ -558,7 +558,7 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 李在明表示，由首都圈一极体制向全国各地共同发展的多级体制转型，是不可抗拒的时代使命，也是国家级课题。第二轮公共机构地方迁移计划将进一步扩充各地区发展据点、推动各地区发展走深走实，成为国家均衡发展的里程碑。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122410810001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122410810001300_P4.jpg&q=75"></div>
 
 12月24日，李在明在青瓦台主持召开首席秘书和辅佐官会议。 韩联社
 

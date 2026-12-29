@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-29T10:44:55+00:00</updated>
+  <updated>2026-12-29T14:05:21+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,33 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256</id>
+    <title>Taipei alarmed after Trump describes Taiwan as part of China</title>
+    <updated>2026-12-29T14:05:21+00:00</updated>
+    <content type="html"><![CDATA[<p>The comments, made by the US president on his Truth Social platform, raise concerns about Washington DC's commitment to the longstanding One China policy.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256"/>
+    <summary>The comments, made by the US president on his Truth Social platform, raise concerns about Washington DC's commitment to the longstanding One China policy.</summary>
+    <category term="World Politics"/>
+    <category term="Government and Politics"/>
+    <category term="Territorial Disputes"/>
+    <published>2026-12-29T14:05:21+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/pope-leo-welcomes-new-puppy-to-the-vatican/107544158</id>
+    <title>Pope Leo welcomes Chow Chow puppy Max to Vatican</title>
+    <updated>2026-12-29T13:37:38+00:00</updated>
+    <author>
+      <name>Georgie Hewson</name>
+    </author>
+    <content type="html"><![CDATA[<p>The official news page of the Vatican published a post confirming the new resident's arrival after photographs of Max riding in the papal vehicle circulated in Italian media.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/pope-leo-welcomes-new-puppy-to-the-vatican/107544158"/>
+    <summary>The official news page of the Vatican published a post confirming the new resident's arrival after photographs of Max riding in the papal vehicle circulated in Italian media.</summary>
+    <category term="Religion"/>
+    <published>2026-12-29T13:37:38+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/mongolia-appoints-11yo-boy-as-new-spiritual-leader/107544070</id>
     <title>Mongolia appoints 11yo boy as new spiritual leader</title>
@@ -342,33 +369,5 @@
     <summary>The author says someone tried to take out a $1,000 loan using her ID details, but was blocked as she had a credit report ban in place.</summary>
     <category term="Cyber Security"/>
     <published>2026-12-29T02:23:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/vic-altona-beach-pier-fatal-jetski-crash-police/107542622</id>
-    <title>Police blame 'antisocial jet ski behaviour' for deaths as victim remembered</title>
-    <updated>2026-12-29T01:58:06+00:00</updated>
-    <author>
-      <name>Costa Haritos, Kate Ashton, and Olivia Sanders</name>
-    </author>
-    <content type="html"><![CDATA[<p>A 66-year-old man who died after being hit by a jet ski while swimming at Melbourne's Altona Beach has been identified as Walid Akoumi.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/vic-altona-beach-pier-fatal-jetski-crash-police/107542622"/>
-    <summary>A 66-year-old man who died after being hit by a jet ski while swimming at Melbourne's Altona Beach has been identified as Walid Akoumi.</summary>
-    <category term="Accidents and Emergency Incidents"/>
-    <published>2026-12-29T01:58:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/donald-trumps-cuba-strikes-give-autocrats-a-playbook/107542446</id>
-    <title>Trump's actions show rules-based order replaced by law of the jungle</title>
-    <updated>2026-12-29T01:55:04+00:00</updated>
-    <author>
-      <name>John Lyons</name>
-    </author>
-    <content type="html"><![CDATA[<p>If anyone needed evidence that the rules-based order is over and that Australia's major ally now lives by the law of the jungle, Donald Trump has provided it.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/donald-trumps-cuba-strikes-give-autocrats-a-playbook/107542446"/>
-    <summary>If anyone needed evidence that the rules-based order is over and that Australia's major ally now lives by the law of the jungle, Donald Trump has provided it.</summary>
-    <category term="Foreign Affairs"/>
-    <published>2026-12-29T01:55:04+00:00</published>
   </entry>
 </feed>

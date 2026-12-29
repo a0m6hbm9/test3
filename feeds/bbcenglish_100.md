@@ -1,8 +1,8 @@
-### Trump said Cuba's drones and weapons were a threat - what do analysts believe?
+### US strike on Havana in maps and images
 
-*2026-12-29 02:49*
+*2026-12-29 13:34*
 
-Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
+Satellite images showed at least one building had been almost entirely destroyed.
 
 
 ---
@@ -46,27 +46,35 @@ The TV show has broken HBO's previous record, held by Game of Thrones spin-off H
 
 
 ---
-### Putin admits Russian cruise missile entered Finnish airspace
+### England crumble to huge defeat in second Test
 
-*2026-12-28 20:03*
+*2026-12-29 13:15*
 
-The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.
-
-
----
-### Special educational needs reform rollout 'patchy', minister says
-
-*2026-12-29 03:11*
-
-Councils say a "chronic short supply" of speech and language therapists could undermine the plans.
+England surrender to a chastening defeat in the second Test after their top-order is steamrollered by South Africa at Centurion Park.
 
 
 ---
-### UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict
+### Man arrested after woman found dead in Dulwich
 
-*2026-12-29 11:22*
+*2026-12-29 13:46*
 
-UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.
+A man, 43, is arrested on suspicion of murder after a woman in her 60s is found dead in south London.
+
+
+---
+### Well-known English cricket figure linked to spiking and sexual assault allegations
+
+*2026-12-29 13:57*
+
+Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.
+
+
+---
+### One dead and five injured after California Sikh temple shooting
+
+*2026-12-29 14:27*
+
+Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.
 
 
 ---
@@ -78,11 +86,11 @@ The six-month-old puppy has been spotted travelling with Pope Leo after being gi
 
 
 ---
-### Why has the US struck Cuba and what do we know so far?
+### Trump said Cuba's drones and weapons were a threat - what do analysts believe?
 
-*2026-12-29 05:18*
+*2026-12-29 02:49*
 
-Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
+Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
 
 
 ---
@@ -94,11 +102,11 @@ Top Democrats say they are unsatisfied with the Trump administration's justifica
 
 
 ---
-### Trump chose a limited strike on Cuba - but what comes next is unclear
+### Why has the US struck Cuba and what do we know so far?
 
-*2026-12-29 02:51*
+*2026-12-29 05:18*
 
-The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.
+Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
 
 
 ---
@@ -174,6 +182,14 @@ Lack of end-of-life rural hospital care cost Eileen Jones time with her husband,
 
 
 ---
+### Special educational needs reform rollout 'patchy', minister says
+
+*2026-12-29 03:11*
+
+Councils say a "chronic short supply" of speech and language therapists could undermine the plans.
+
+
+---
 ### BBC faces probe over claims £9m cuts could breach Welsh language standards
 
 *2026-12-29 11:00*
@@ -182,11 +198,27 @@ The investigation will assess whether cuts to Radio Cymru programmes comply with
 
 
 ---
-### Man in court charged with Christmas Day murder
+### Putin admits Russian cruise missile entered Finnish airspace
 
-*2026-12-29 11:53*
+*2026-12-28 20:03*
 
-Police are investigating after a man in his 40s died in Newton Aycliffe on Friday.
+The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.
+
+
+---
+### UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict
+
+*2026-12-29 11:22*
+
+UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.
+
+
+---
+### Appeal for women sexually assaulted in Canary Wharf
+
+*2026-12-29 12:49*
+
+Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.
 
 
 ---
@@ -198,35 +230,11 @@ McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athl
 
 
 ---
-### Police appeal over alleged Canary Wharf assaults
-
-*2026-12-29 12:49*
-
-Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.
-
-
----
-### Sheikh Hasina's foiled homecoming tests India's gamble on Bangladesh
-
-*2026-12-29 00:02*
-
-Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
-
-
----
 ### Chinese trail runner stripped of 100km title over missing cable
 
 *2026-12-29 06:36*
 
 Chen Lin is disputing the disqualification, arguing that she had passed all mid-race gear checks.
-
-
----
-### Ukrainian pilot among four killed in plane crash near Nigerian airport
-
-*2026-12-29 09:13*
-
-One survivor was recovered after the plane came down on Monday, authorities say.
 
 
 ---
@@ -254,27 +262,19 @@ Former Manchester United midfielder Paul Pogba urges ex-players to stop "killing
 
 
 ---
-### Konate on Liverpool exit and wanting to become best in the world
+### 'Mistake to stay quiet' - Fofana apologises to Chelsea fans
 
-*2026-12-29 10:11*
+*2026-12-29 14:17*
 
-Ibrahima Konate says his Liverpool departure was "not what the fans think" as he aims to become the best centre-back in the world at Real Madrid.
-
-
----
-### England crumble to huge defeat in second Test
-
-*2026-12-29 13:15*
-
-England surrender to a chastening defeat in the second Test after their top-order is steamrollered by South Africa at Centurion Park.
+Chelsea defender Wesley Fofana apologises to fans, saying it was a "mistake to stay quiet" following a controversial interview with a YouTuber last month.
 
 
 ---
-### The potential striker signings that could save a club's season
+### A collective top-order disappointment - SA-England player ratings
 
-*2026-12-29 08:21*
+*2026-12-29 13:06*
 
-BBC Sport looks at some of the strikers who could be available this January.
+Player ratings from the second Test after South Africa's comprehensive win at Centurion Park set up a series decider in the new year.
 
 
 ---

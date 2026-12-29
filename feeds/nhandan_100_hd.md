@@ -2,7 +2,7 @@
 
 *2026-12-29 19:17｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAE0o-QXvwQ1DI-Zw6l_YKNE/img.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAE0o-QXvwQ1DI-Zw6l_YKNE%2Fimg.jpg.webp&q=75"></div>
 
 越南与美国已结束《互惠、公平和平衡贸易协定》（ART）谈判，为两国贸易和投资合作开启了新前景。然而，要将机遇转化为切实利益，越南企业需要提升生产能力，主动更深入地参与全球供应链。
 
@@ -102,7 +102,7 @@ ART谈判取得的成果表明，关键不仅在于拓展贸易机遇，更重�
 
 12月28日下午，越南教育与培训部在河内举行“致力于教育事业”纪念章颁授仪式，向政府副总理黎进珠和政府原副总理黎成龙颁授纪念章，以肯定和表彰两位领导同志为教育培训事业作出的巨大而宝贵的贡献。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnR6CdXpVLYKLJRf_Bql2INswkLL48DnR2RKQl2fsxl1Zw/kiniemchuong.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnR6CdXpVLYKLJRf_Bql2INswkLL48DnR2RKQl2fsxl1Zw%2Fkiniemchuong.jpg.webp&q=75"></div>
 
 原副总理黎成龙在仪式上发言时，对教育部门付出的努力和取得的成果予以肯定，并希望教育与培训部继续引领教育事业发展，为国家在新阶段日益发展壮大作出贡献。
 
@@ -146,7 +146,7 @@ ART谈判取得的成果表明，关键不仅在于拓展贸易机遇，更重�
 
 李强总理表示，中国始终高度重视对越关系，将越南视为周边外交的优先方向。中方愿同越南政府密切配合，落实两党两国最高领导人达成的重要共识，保持经常性高层交往，为双边合作提供战略指引。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_eG9k5T6xWGwzZMBPmgSQGUz0Wbup4wWz6mD-o2Og-AUGi-_zvpeVh-TcWKC7puqwtyr8VfTotpTSMXBTaOfI_sAZShdp955S_4wJQBDtHDdyWuVMpjRKQRdjuFxniHQmUHjOeZb0e8UOlgrcMododk/vnanet-potal-giao-su-trung-quoc-viet-nam-co-vai-tro-quan-trong-trong-thuc-day-hop-tac-mekong-lan-thuong.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>福建华侨大学国际关系学院黄日涵教授。（图片来源： 越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_eG9k5T6xWGwzZMBPmgSQGUz0Wbup4wWz6mD-o2Og-AUGi-_zvpeVh-TcWKC7puqwtyr8VfTotpTSMXBTaOfI_sAZShdp955S_4wJQBDtHDdyWuVMpjRKQRdjuFxniHQmUHjOeZb0e8UOlgrcMododk%2Fvnanet-potal-giao-su-trung-quoc-viet-nam-co-vai-tro-quan-trong-trong-thuc-day-hop-tac-mekong-lan-thuong.jpg.avif&q=75"></div><p align="center"><em>福建华侨大学国际关系学院黄日涵教授。（图片来源： 越通社）</em></p>
 
 中国专家学者接受越通社驻华记者采访时表示，越南是湄澜合作机制的共同发起国之一，始终积极参与合作进程并作出重要贡献。
 
@@ -170,7 +170,7 @@ ART谈判取得的成果表明，关键不仅在于拓展贸易机遇，更重�
 
 秘鲁愿与越南分享举办APEC会议的经验，特别是在凝聚共识、确定优先事项和落实各项承诺方面的做法，为越南成功举办2027 APEC “越南年”贡献力量。这是秘鲁驻越南大使帕特里西亚·拉埃斯·波尔托卡雷罗（Patricia Ráez Portocarrero）在接受越南通讯社采访时作出的表述。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD0lZxEF3w0j0NM_iKLNqRa4HTz00Wq_7T28Y58y1TOH4A/vnanet-dai-su.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD0lZxEF3w0j0NM_iKLNqRa4HTz00Wq_7T28Y58y1TOH4A%2Fvnanet-dai-su.jpg.webp&q=75"></div>
 
 1998年，秘鲁与越南同年加入亚太经合组织（APEC）。此后，APEC在推动秘鲁融入国际经济体系的进程中发挥了重要作用。
 
@@ -264,7 +264,7 @@ ART谈判取得的成果表明，关键不仅在于拓展贸易机遇，更重�
 
 苏林总书记、国家主席要求将检查、监督同严格、全面、严明的党内管理紧密结合起来，绝不允许任何党组织、任何党员处于党的管理、检查和监督之外。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fTc1cGF22_VThSEw3ziGsj/1-9967.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fTc1cGF22_VThSEw3ziGsj%2F1-9967.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席在会上发表讲话。
 
@@ -286,7 +286,7 @@ ART谈判取得的成果表明，关键不仅在于拓展贸易机遇，更重�
 
 *2026-12-29 19:13｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEZS1-Y--OJMsmx1NCpicgPTCDFCt-vVVioSxNA6M6gSA/anhxuansua.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEZS1-Y--OJMsmx1NCpicgPTCDFCt-vVVioSxNA6M6gSA%2Fanhxuansua.jpg.webp&q=75"></div>
 
 12月28日晚，越南《人民报》社与VCCorp股份公司在河内剑湖剧院联合举办2026年社区行动奖（Human Act Prize 2026）颁奖仪式，旨在表彰为社区作出卓越贡献的优秀项目、创意及务实行动，弘扬奉献与持之以恒服务社会的精神，共同迈向更加美好的未来。
 
@@ -314,7 +314,7 @@ ART谈判取得的成果表明，关键不仅在于拓展贸易机遇，更重�
 
 *2026-12-29 11:48｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD2lYX82PxKrtbcBHflLRtMF8XG8fCSmVKghKMP9LMzuzQ/cb.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD2lYX82PxKrtbcBHflLRtMF8XG8fCSmVKghKMP9LMzuzQ%2Fcb.jpg.webp&q=75"></div>
 
 高平省公安厅刑事警察处党委书记、处长马永龙大校（1980年出生）指挥果断、思维敏锐，在侦破重大复杂案件中表现突出。他始终坚持以身作则、敢于担当，创新指挥方式，将侦查与刑事调查、专业预防与社会预防紧密结合，主动部署、严格督促，防止案件积压久拖不决。
 
@@ -524,7 +524,7 @@ ART谈判取得的成果表明，关键不仅在于拓展贸易机遇，更重�
 
 *2026-12-29 12:40｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1JPv0pDpvzsLIq-cG0GTYSXgiAC9yWwj0TfoZY4mSzvy1v6VCo99TTERTL-KSLc84Tb4ftPVIdrzr6GA04R4IXBUMy0CftZPXFqPHSTL8lpw/vnanet-potal-ngay-dau-mien-ve-xe-buyt-tai-tp-ho-chi-minh.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1JPv0pDpvzsLIq-cG0GTYSXgiAC9yWwj0TfoZY4mSzvy1v6VCo99TTERTL-KSLc84Tb4ftPVIdrzr6GA04R4IXBUMy0CftZPXFqPHSTL8lpw%2Fvnanet-potal-ngay-dau-mien-ve-xe-buyt-tai-tp-ho-chi-minh.jpg.webp&q=75"></div>
 
 免费乘坐公交车政策是胡志明市实现建设文明都市、绿色发展以及将公共交通确立为长期城市发展战略支柱目标的重要举措。
 
@@ -554,7 +554,7 @@ ART谈判取得的成果表明，关键不仅在于拓展贸易机遇，更重�
 
 应中国国务院总理李强的邀请，越南政府总理黎明兴即将来华出席澜湄合作第五次领导人会议，是其就任后首次访华，时机特殊、意义多重。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV0SOU4jxwyfiChxZboEGzRPAfAs546VNZBa0sRkecswDOU44HDQ0mFQW7f-qUrGm_8/261225-dai-su-truong-kien-quoc.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV0SOU4jxwyfiChxZboEGzRPAfAs546VNZBa0sRkecswDOU44HDQ0mFQW7f-qUrGm_8%2F261225-dai-su-truong-kien-quoc.jpg.webp&q=75"></div>
 
 这是中国察哈尔学会秘书长张建国大使在越南政府总理黎明兴即将来华出席澜湄合作第五次领导人会议前夕接受越南《人民报》驻华记者专访时所强调的。
 
@@ -696,7 +696,7 @@ ART谈判取得的成果表明，关键不仅在于拓展贸易机遇，更重�
 
 应中华人民共和国国务院总理李强邀请，越南社会主义共和国政府总理黎明兴率领越南高级代表团，于12月27日至28日赴中国出席湄公河—澜沧江合作（以下简称“湄澜合作”）第五次领导人会议。这是黎明兴同志就任政府总理后首次出席湄澜合作领导人会议。借此机会，黎明兴总理将代表越南接任2027—2028年湄澜合作共同主席国，与中国共同主持这一机制。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTSKWI-0wFZ9x6hHgiZLp6Ubc8FJgvd_IVxFEAVAKAMTw/thutuong.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTSKWI-0wFZ9x6hHgiZLp6Ubc8FJgvd_IVxFEAVAKAMTw%2Fthutuong.jpg.webp&q=75"></div>
 
 柬埔寨、老挝、缅甸、泰国、中国和越南六个成员国领导人将出席湄澜合作第五次领导人会议。此次会议意义重大，是回顾湄澜合作机制建立和发展10年历程、评估《五年行动计划（2023-2027）》落实情况，并就下一阶段战略方向和合作重点达成一致的契机。
 
@@ -754,7 +754,7 @@ ART谈判取得的成果表明，关键不仅在于拓展贸易机遇，更重�
 
 *2026-12-29 19:13｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFsEgM01MNttBViOfGYvhUI8XG8fCSmVKghKMP9LMzuzQ/vietuc.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFsEgM01MNttBViOfGYvhUI8XG8fCSmVKghKMP9LMzuzQ%2Fvietuc.jpg.webp&q=75"></div>
 
 越南与澳大利亚经贸关系在2026年继续取得积极进展，双边贸易额预计达约170亿美元。然而，为在2027年更有效开发澳大利亚市场潜力，越南企业需提高产品质量、满足严格技术标准并主动应对贸易防卫措施。这是越南驻澳大利亚商务处负责人陈氏清美在接受越通社驻当地记者采访时提出的意见。
 
@@ -814,69 +814,69 @@ ART谈判取得的成果表明，关键不仅在于拓展贸易机遇，更重�
 
 12月28日晚，《人民报》社与VCCorp股份公司在河内剑湖剧院联合举办2026年社区行动奖（Human Act Prize 2026）颁奖仪式。本届活动以“社区协力”为主题，是该奖项举办的第四届，共有21个项目、产品和服务，2名终身奉献者以及2项特别行动获得表彰。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW2REW2NZmjtkKxWAcrbLIFceQ7eLTZ5qgOcH71XJjh1u/2.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2REW2NZmjtkKxWAcrbLIFceQ7eLTZ5qgOcH71XJjh1u%2F2.jpg.avif&q=75"></div>
 
 出席活动的各位代表。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW9V0cf4cziphvgWDQNvETIIeQ7eLTZ5qgOcH71XJjh1u/3.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW9V0cf4cziphvgWDQNvETIIeQ7eLTZ5qgOcH71XJjh1u%2F3.jpg.avif&q=75"></div>
 
 出席活动的各位代表。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW4HRFn2r0X5LnujwdTj90PIeQ7eLTZ5qgOcH71XJjh1u/4.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW4HRFn2r0X5LnujwdTj90PIeQ7eLTZ5qgOcH71XJjh1u%2F4.jpg.avif&q=75"></div>
 
 越共中央书记处书记、国家副主席武氏映春在颁奖仪式上致辞。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWxi13nQ3-UmDIjDtHHv6MiMeQ7eLTZ5qgOcH71XJjh1u/5.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWxi13nQ3-UmDIjDtHHv6MiMeQ7eLTZ5qgOcH71XJjh1u%2F5.jpg.avif&q=75"></div>
 
 荣获“持之以恒的社区项目”奖项的三个项目代表：视障儿童英语课堂（Vietnam and Friends）、为残疾儿童播撒希望之旅（第二中心与JMB越南）以及珍爱生命（The VinaCapital Foundation）。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW-sLJJshcE5hkBSmbXgqOK4eQ7eLTZ5qgOcH71XJjh1u/6.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW-sLJJshcE5hkBSmbXgqOK4eQ7eLTZ5qgOcH71XJjh1u%2F6.jpg.avif&q=75"></div>
 
 “促进幼儿全面发展”和“责任与关爱同行的坚守之旅”两项倡议荣获“社区协作项目”奖项。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW1UsPsApeDvdyMSlSEn-GUMeQ7eLTZ5qgOcH71XJjh1u/7.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW1UsPsApeDvdyMSlSEn-GUMeQ7eLTZ5qgOcH71XJjh1u%2F7.jpg.avif&q=75"></div>
 
 荣获“可持续建设项目”奖项的五个项目代表：增强应对气候变化的能力（Plan International越南）、共筑梦想，助你上学（“筑梦”志愿团）、传递关爱与分享（越南邮政总公司）、老年人明亮视界（越南老年人协会z执委会）以及携手创业，助力湄公河可持续生计（永隆省企业孵化园、茶荣大学）。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW-OjD4fqk9T8OY09qNMJ0gQeQ7eLTZ5qgOcH71XJjh1u/8.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW-OjD4fqk9T8OY09qNMJ0gQeQ7eLTZ5qgOcH71XJjh1u%2F8.jpg.avif&q=75"></div>
 
 歌手东雄与舞蹈团在2026年社区行动奖颁奖仪式上演唱歌曲《我们将重获新生》。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWxqhjhjvowkMWdCKl9hZr9IeQ7eLTZ5qgOcH71XJjh1u/9.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWxqhjhjvowkMWdCKl9hZr9IeQ7eLTZ5qgOcH71XJjh1u%2F9.jpg.avif&q=75"></div>
 
 荣获“鼓舞人心项目”奖项的五个项目代表：边境地区“光明村”示范模式、陪伴越南传统手工艺村20年之旅、“把春节带回家”、胡志明市河道清理行动以及“月婆包容老人村”。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBt1ol5tXFHffP6QafuEkaQB/10.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBt1ol5tXFHffP6QafuEkaQB%2F10.jpg.avif&q=75"></div>
 
 荣获“以人为本的产品/服务”奖项的两项倡议代表：利用无人机（UAV）开展医疗运输服务（德江综合医院）和MoMo“爱心储蓄罐”（MoMo）。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBtcq6Pv3esbPzkxLvT8dBWs/11.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBtcq6Pv3esbPzkxLvT8dBWs%2F11.jpg.avif&q=75"></div>
 
 越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席、2026年“社区而行动”奖组委会主任黎国明发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBtkpO7TDRR6PxT9F2Vf6fH0/12.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBtkpO7TDRR6PxT9F2Vf6fH0%2F12.jpg.avif&q=75"></div>
 
 教师阮春康和教授、医生阮氏玉凤获颁“终身奉献奖”，以表彰他们为越南教育和医学事业作出的长期贡献。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBtusMX3bwEXvvBiB3Pa6ytL/14.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBtusMX3bwEXvvBiB3Pa6ytL%2F14.jpg.avif&q=75"></div>
 
 荣获“年度社区行动”奖项的四个项目代表：服务社区的岘港智慧城市生态系统、Vision Bus之旅——点亮视界，照亮信念、“金心”慈善社会基金会以及越南减塑城市项目。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBux2FQK_DtZ-1ROPZ6611jV/15.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBux2FQK_DtZ-1ROPZ6611jV%2F15.jpg.avif&q=75"></div>
 
 活动中的文艺节目营造了充满情感的音乐氛围，将历史价值、感恩精神与关于关爱和社区互助的人文理念融为一体。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBthd1LK2UN6OalP0WdfKXe3/16.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBthd1LK2UN6OalP0WdfKXe3%2F16.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBtnwqcPFn_BjXMwCowAGzrc/17.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBtnwqcPFn_BjXMwCowAGzrc%2F17.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBtgRW6XxgZLU7evsopCpqMK/18.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBtgRW6XxgZLU7evsopCpqMK%2F18.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBsDtA8fUJSR4x6jt0xjMAwL/19.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWyEUZHiddxZjrVDyo05wcBsDtA8fUJSR4x6jt0xjMAwL%2F19.jpg.avif&q=75"></div>
 
 越共中央书记处书记、国家副主席武氏映春为两项行动颁发特别表彰奖，分别是“加快推进烈士遗骸搜寻、归集和身份确认工作500昼夜行动”和“光忠行动”。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW2REW2NZmjtkKxWAcrbLIFd1ol5tXFHffP6QafuEkaQB/20.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2REW2NZmjtkKxWAcrbLIFd1ol5tXFHffP6QafuEkaQB%2F20.jpg.avif&q=75"></div>
 
 標籤：人民报、社区行动奖、颁奖仪式、Human Act Prize、'人民报、Human Act Prize'
 
@@ -888,7 +888,7 @@ ART谈判取得的成果表明，关键不仅在于拓展贸易机遇，更重�
 
 越南财政部已向Sacom加密资产交易平台股份公司（SCEX）颁发加密资产交易市场组织服务许可证，标志着越南加密资产市场试点工作迈出实质性一步。SCEX注册资本为10万亿越盾，获准开展涉及加密资产交易、自营、托管及发行的四大类业务。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3-n-4Bo1EUdOkqvbeTtTYTHkO3i02eaoDnB-9VyY4dbg/01-1747.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3-n-4Bo1EUdOkqvbeTtTYTHkO3i02eaoDnB-9VyY4dbg%2F01-1747.jpg.webp&q=75"></div>
 
 2026年12月24日，受财政部长委托，越南国家证券委员会主席武氏真芳根据第05/2025/NQ-CP号决议确立的试点框架，向SCEX签发第01/GP-BTC号加密资产交易市场组织服务许可证。
 
@@ -1310,7 +1310,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 越南政府总理黎明兴刚签发2026年12月26日第43/CT-TTg号指示，其中要求组织好2027年丁未春节，确保节日欢乐、健康、安全、节俭。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3GbNv6IZ1gpp2VWktKCkkRbrDF928BF77wYgdz2usrSw/003a-474.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3GbNv6IZ1gpp2VWktKCkkRbrDF928BF77wYgdz2usrSw%2F003a-474.jpg.webp&q=75"></div>
 
 为做好各项准备工作，为人民群众欢度春节创造良好条件，政府总理要求各部部长、部级机关首长以及各省、市人民委员会主席集中落实以下主要任务。
 
@@ -2054,6 +2054,10 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-29 11:25｜Nhan Dan Online*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1k8qeGs5Szug67ElRsxu5Bwh0aR6obOaKP0u5yqzijBkbIgAbaWnIYj4eRfdwWSzw%2Fthuong-mai-dien-tu-ava.png.webp&q=75"></div>
+
+2026年12月29日星期二 11:25
+
 根据2026年工作总结和2027年任务部署的报告，工贸部已将4500多万条工商业经济数据记录与国家数据中心实现同步；并在所有34个地方部署了电子商务管理数据系统。
 
 標籤：数据、电子商务、'数据、电子商务'
@@ -2284,7 +2288,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 本月28日，湄公河—澜沧江合作第五次领导人会议在中国广西桂林举行。越南政府总理黎明兴应邀出席会议并发表重要讲话。会上，越南正式接任湄澜合作共同主席国。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV3sTxldS0z3ObHsybUfDPx4N6pSv0-KV9J62BFLnm9W-A/261228-thanh-han-binh.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV3sTxldS0z3ObHsybUfDPx4N6pSv0-KV9J62BFLnm9W-A%2F261228-thanh-han-binh.jpg.webp&q=75"></div>
 
 接受越南《人民报》驻华记者的专访时，中国浙江工业大学区域国别研究院执行院长、海南省社会科学院特聘研究员成汉平博士、教授对黎明兴总理在讲话中提出的三个战略方向给予高度评价。
 
@@ -2384,7 +2388,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-28 18:25｜更新：2026-12-28 20:39｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKsyBjCKPjU9TMy9iKOpCz-xdboUgFidewPBmvb8qZLvQ/120261228124540.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKsyBjCKPjU9TMy9iKOpCz-xdboUgFidewPBmvb8qZLvQ%2F120261228124540.jpg.webp&q=75"></div>
 
 据越通社报道，各职能部门必须持续开展打击走私、商业欺诈、制售假冒伪劣商品及侵犯知识产权行为的专项行动，做到不留禁区、不搞例外。越南常务副总理范嘉足于12月28日在国家打击走私、商业欺诈和假冒伪劣商品指导委员会2026年工作总结暨2027年任务部署全国视频会议上提出上述要求。
 
@@ -2418,7 +2422,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 据越通社驻中国记者报道，会见时，玉柴集团党委书记、董事长李汉阳表示，玉柴是中国最大的发动机制造企业之一，自1997年进入越南市场以来，该集团为越南市场提供19万多台发动机，应用于卡车、客车、工程机械、农业机械、船舶和发电设备等领域。特别是玉柴与金龙汽车在顺化合作建设的汽车发动机生产制造厂，已达到世界领先的高度自动化水平。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfC1t3WLXjqDOsr5uC_aOx94olFkMIDmsnnUBgDffcyk71AK2-9j3Pujrf78B386rHHft4RfNeFzr9iLIMYGuhEk/bfce19d3-16fa-421a-b900-d922440012b1-1-201-a.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴会见玉柴集团党委书记、董事长李汉阳。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfC1t3WLXjqDOsr5uC_aOx94olFkMIDmsnnUBgDffcyk71AK2-9j3Pujrf78B386rHHft4RfNeFzr9iLIMYGuhEk%2Fbfce19d3-16fa-421a-b900-d922440012b1-1-201-a.jpg.avif&q=75"></div><p align="center"><em>越南政府总理黎明兴会见玉柴集团党委书记、董事长李汉阳。</em></p>
 
 李汉阳先生感谢越南政府及有关部门长期以来给予的支持和有效协助，并强调，玉柴将继续扩大与越南的合作，实施绿色、智能、现代化、先进的工业项目，同时分享经验、转让技术并开展人才培养合作等。
 
@@ -2434,7 +2438,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 胡华平先生表示，该集团在中国企业500强中排名第253位，在港口投资、运营以及多式联运组织方面具有优势；在广西新近投入运营的平陆运河开发和运营中发挥主力作用，并参与发展新国际陆海贸易通道，连接北部湾港口体系与东盟，运输速度大幅提升，成本较以往降低约10%。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfHQllVrH09stl7jHBI60ymzyDu3mnInq--63u8y4j3-T/anh4.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴会见北部湾国际港务集团党委书记、董事长胡华平。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfHQllVrH09stl7jHBI60ymzyDu3mnInq--63u8y4j3-T%2Fanh4.jpg.avif&q=75"></div><p align="center"><em>越南政府总理黎明兴会见北部湾国际港务集团党委书记、董事长胡华平。</em></p>
 
 该集团与越南海事总公司（VIMC）建立了战略合作关系；已开通39条通往越南的集装箱运输航线，在东盟国家中数量最多。2026年前11个月，通往越南航线的重箱运输量达到18.4万标准箱（TEU），同比增长52%；同时运营前往下龙、岘港的邮轮旅游航线，在2025—2026年邮轮季共执行18个航次，接待游客约3.8万人次。
 
@@ -2508,7 +2512,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 第一，共同打造以科学、技术和创新为基础，充满活力、联动发展且具有较强竞争力的经济发展空间，重点加强互联互通、掌握核心技术、实现生产能力现代化和提高劳动生产率，建设具有较强韧性的供应链，并打造与东盟各项互联互通计划相衔接的MLC经济发展带。黎明兴总理提出“湄澜优质农产品供应链”倡议，旨在推动从生产到加工各环节按照高标准实现联动，提高农产品附加值和人民收入。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfKF8F7wAQv0LYdzjlG00Ify1DLObTAA_oYUfmE7F2jiBIcl_em1VEQ4Lasjw3vQCeBTz3VFBD10rx3n3kdU5ov8XXgizddHDElSpOLW1Em3S65sdBLcee4tw5n0XBNLcdttqf4sFEyqNV_NmOlO5zqp_3Tc7NBhFIZ2Z75hJ0r2zbeUj3P8izstTamvUzTEi-I-8T6TPyY0CO7dVoQccoLwwswa943RCQJRxMnNtvAW33kYX4Z-jZJ0r3hk5D0bbQQ%2Fvnanet-thu-tuong-trung-quoc-ly-cuong-cung-thu-tuong-le-minh-hung-va-cac-truong-doan-tham-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-chup-anh-chung-anh-ttxvn.jpg.avif&q=75"></div><p align="center"><em>越南政府总理黎明兴同与会的各国领导人合影。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfKF8F7wAQv0LYdzjlG00Ify1DLObTAA_oYUfmE7F2jiBIcl_em1VEQ4Lasjw3vQCeBTz3VFBD10rx3n3kdU5ov8XXgizddHDElSpOLW1Em3S65sdBLcee4tw5n0XBNLcdttqf4sFEyqNV_NmOlO5zqp_3Tc7NBhFIZ2Z75hJ0r2zbeUj3P8izstTamvUzTEi-I-8T6TPyY0CO7dVoQccoLwwswa943RCQJRxMnNtvAW33kYX4Z-jZJ0r3hk5D0bbQQ/vnanet-thu-tuong-trung-quoc-ly-cuong-cung-thu-tuong-le-minh-hung-va-cac-truong-doan-tham-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-chup-anh-chung-anh-ttxvn.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴同与会的各国领导人合影。（图片来源：越通社）</em></p>
 
 第二，共同建设安全、文明、和谐、紧密相连的社会，坚持以人民为中心，将人民作为合作的主体和目标，通过发展人力资源，加强教育、医疗卫生、文化、旅游领域合作，打击跨国犯罪，推动地方合作、民间交流和青年一代之间的联系。为推动这一努力，越南提出“湄澜互联互通之旅”倡议，为六国青年分享发展经验、培育年轻一代对整个流域共同未来的责任意识创造平台。
 

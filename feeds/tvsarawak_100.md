@@ -2,7 +2,7 @@
 
 *2026-12-29 11:04｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-28T085050.396.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-28T085050.396.png&q=75"></div>
 
 （诗巫29日讯）砂法律及社会发展部副部长（法律）拿督程明智表示，再次获委入阁，不仅是一份莫大荣誉，更意味着肩负更重大使命与责任。他将致力通过法律及宪制途径，维护砂特殊地位及宪制权益，进一步推动砂自主权落实。
 
@@ -30,7 +30,7 @@
 
 *2026-12-29 10:54｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/980986674_2268907473666520_3626360004640084110_n.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F980986674_2268907473666520_3626360004640084110_n.jpg&q=75"></div>
 
 （新山29日讯）今年1月1日至11月30日，柔佛警方成功捣破31个贩毒集团，并逮捕102名集团成员。
 
@@ -50,7 +50,7 @@
 
 *2026-12-29 10:51｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/938191347_1189067570538280_6555517997860420705_n.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F938191347_1189067570538280_6555517997860420705_n.jpg&q=75"></div>
 
 （浮罗交怡29日讯）大马第一区水警部队于本月23日，在浮罗交怡海域截查一艘可疑纤维船，起获重达306.7公斤、市值约1533万5000令吉疑似冰毒。
 
@@ -80,7 +80,7 @@
 
 *2026-12-29 10:47｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-29T102149.884.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-29T102149.884.png&q=75"></div>
 
 （美里29日讯）砂青年及体育部长拿督陈超耀强调，为年轻一代创造更多发展机会，并给予适当指导与支持，将是该部门优先任务，以确保青年能充分发挥潜能，积极参与塑造砂未来。
 
@@ -104,7 +104,7 @@
 
 *2026-12-29 10:28｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-11.40.54-AM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-11.40.54-AM.jpeg&q=75"></div>
 
 （泗里街29日讯）砂陆路交通局昨日在泗里街市区及泛婆大道泗里街至诗巫路段展开“2026年圣诞节执法行动”（Ops Krismas 2026），共检查64辆各类车辆，并查获多项交通违规行为。
 
@@ -115,34 +115,6 @@
 “执法人员也发现其他涉及车辆技术规格的违规问题，所有查获的违规行为均已依据现行法律及条例采取相应行动。”
 
 砂陆路交通局表示，在“2026年圣诞节执法行动”期间，该局将持续展开道路巡逻、监督及执法工作，确保道路使用者时刻遵守交通法规，并在驾驶时将安全放在首位。
-
-
----
-### Pendidikan percuma anak Sarawak di UNIMAS semakin hampir direalisasikan
-
-*2026-12-28 14:21｜Ahmad Burhanuddin*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222009.784.png&q=75"></div>
-
-KOTA SAMARAHAN, 28 Dis: Hasrat Kerajaan Sarawak untuk memperluaskan kemudahan pendidikan tinggi percuma kepada anak Sarawak yang melanjutkan pengajian di Universiti Malaysia Sarawak (UNIMAS) semakin hampir menjadi kenyataan.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, rundingan berhubung perkara itu sedang berlangsung dan menunjukkan perkembangan positif ke arah membolehkan Kerajaan Sarawak membiayai kos pengajian anak tempatan di universiti berkenaan.
-
-“Kita sedang mengadakan rundingan dan sekiranya berjalan lancar, kemungkinan pengajian anak Sarawak di UNIMAS juga akan dibiayai oleh Kerajaan Sarawak.
-
-“Perkara ini sudah semakin hampir dan itulah yang saya berani umumkan malam ini,” katanya.
-
-Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
-
-Menurutnya, Kerajaan Sarawak memperuntukkan RM250 juta tahun ini bagi membiayai pengajian anak Sarawak di peringkat universiti termasuk di Universiti Teknologi Swinburne dan Universiti Curtin.
-
-Katanya, inisiatif berkenaan terbuka kepada anak Sarawak tanpa mengira latar belakang, dengan Kerajaan Sarawak menanggung kos pengajian mereka di institusi terbabit.
-
-“Tanpa mengira latar belakang, apabila anak Sarawak memasuki universiti berkenaan, mereka dapat mengikuti pengajian secara percuma kerana kerajaan akan membiayai pengajian mereka,” ujarnya.
-
-Abang Johari berkata, peluasan kemudahan pendidikan percuma itu merupakan sebahagian daripada komitmen Kerajaan Sarawak untuk melahirkan lebih ramai tenaga kerja tempatan berpendidikan tinggi dan berkemahiran.
-
-Menurutnya, usaha berkenaan penting bagi membangunkan modal insan berkualiti yang mampu menambah nilai kepada sumber negeri, sekali gus memenuhi keperluan tenaga pakar dalam mendepani perkembangan ekonomi baharu Sarawak.-TVS
 
 
 ---
@@ -172,55 +144,31 @@ Beliau berharap pengalaman dan kepakaran yang dimiliki wakil rakyat berkenaan da
 
 
 ---
-### ART Samarahan hingga Northbank disasar mula beroperasi April 2027
+### Ahmad Zahid bukan lagi TPM, ditawar Menteri di Jabatan Perdana Menteri- Anwar
 
-*2026-12-28 14:27｜Ahmad Burhanuddin*
+*2026-12-29 03:07｜更新：2026-12-29 04:46｜Azib Zikry Abdul Halim*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222645.895.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-29T110711.545.png&q=75"></div>
 
-KOTA SAMARAHAN, 28 Dis: Perkhidmatan Transit Aliran Autonomi (ART) dari Rembus, Samarahan hingga Northbank di Tabuan disasarkan mula beroperasi pada April 2027, sekali gus memperkukuh sistem pengangkutan awam dan mengurangkan kesesakan lalu lintas.
+IPOH, 29 Dis: Perdana Menteri, Datuk Seri Anwar Ibrahim mengesahkan, Presiden UMNO, Datuk Seri Dr Ahmad Zahid Hamidi tidak lagi memegang jawatan Timbalan Perdana Menteri.
 
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, rangkaian pengangkutan moden itu akan diperluaskan secara berperingkat ke Kuching sebelum disambungkan hingga ke Damai.
+Bagaimanapun, Anwar berkata Ahmad Zahid ditawarkan jawatan Menteri di Jabatan Perdana Menteri (JPM) dengan tugas-tugas khas yang akan ditentukan oleh beliau, sekiranya Presiden UMNO itu bersetuju menerima tawaran berkenaan.
 
-“Insya-Allah, pada April tahun hadapan, ART akan bermula dari Samarahan hingga ke Northbank di Tabuan, sebelum disambungkan ke Kuching dan seterusnya ke Damai,” katanya.
+“Bagi memastikan keadaan kekal tenang dan persefahaman dalam kerajaan terus diperkukuh, kita berpandangan pendekatan lebih sederhana wajar diambil, termasuk dengan menawarkan jawatan lain,” katanya pada sidang media behubung rombakan Kabinet di Jabatan Pendidikan Perak di sini, hari ini.
 
-Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
+Beliau berkata, tawaran jawatan baharu kepada Ahmad Zahid itu dibuat selepas mendapat perkenan Yang di-Pertuan Agong, Sultan Ibrahim semalam.
 
-Abang Johari turut berkongsi pengalamannya menaiki ART ketika sesi pengujian sistem pengangkutan berkenaan dari Rembus hingga ke Summer Mall, Samarahan sebelum ini.
+Menurut Anwar, Ahmad Zahid perlu mengangkat sumpah bagi jawatan baharu itu sekiranya bersetuju menerima tawaran berkenaan kerana peletakan jawatannya daripada Kabinet sebelum ini telah pun diterima.
 
-Menurutnya, keseluruhan rangkaian ART dijangka dapat dihubungkan dalam tempoh empat tahun, sekali gus menyediakan alternatif pengangkutan lebih cekap kepada masyarakat.
+Sementara itu, mengulas peletakan jawatan beberapa Menteri daripada UMNO, beliau berkata kebanyakan mereka mengemukakan surat dengan nada sopan dan sederhana dengan memberi penjelasan peletakan jawatan masing-masing.
 
-“Saya menjangkakan dalam tempoh empat tahun, rangkaian ini akan dihubungkan. Selepas itu, penduduk tidak perlu lagi terperangkap dalam kesesakan lalu lintas kerana boleh menggunakan ART,” ujarnya.
+“Hampir semua menteri mengemukakan surat dengan nada yang baik, mengekalkan semangat persahabatan serta menjelaskan sebab mereka memilih untuk berundur.
 
-Beliau berkata, penggunaan sistem pengangkutan berkenaan yang dilengkapi teknologi moden bukan sahaja meningkatkan kemudahan perjalanan penumpang, malah berpotensi merangsang pembangunan kawasan Samarahan dan kawasan sekitarnya.
+“Namun, keadaan itu berbeza dengan kenyataan Ahmad Zahid. Biasanya, jika terdapat ketidaksetujuan terhadap dasar tertentu atau perbezaan pendirian politik, perkara itu lebih mudah diterima,” katanya.
 
-Inisiatif itu dijangka memberi pilihan perjalanan yang lebih selesa dan efisien kepada penduduk, khususnya mereka yang berulang-alik antara Samarahan dan Kuching.-TVS
+Pada 21 Disember lalu, Ahmad Zahid mengumumkan peletakan jawatan sebagai Timbalan Perdana Menteri, selain memaklumkan keputusan BN menarik balik sokongan terhadap Kerajaan Perpaduan atas alasan hilang kepercayaan terhadap kepimpinan Anwar.
 
-
----
-### Waspada terhadap penyalahgunaan teknologi AI
-
-*2026-12-28 14:32｜Ahmad Burhanuddin*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T222935.313.png?w=800&ssl=1&quality=75"></div>
-
-KOTA SAMARAHAN, 28 Dis: Masyarakat diingatkan supaya sentiasa berwaspada terhadap penyalahgunaan teknologi kecerdasan buatan (AI) khususnya dalam menghasilkan kandungan palsu yang boleh dimanipulasi untuk menyebarkan fitnah dan maklumat tidak benar.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, meskipun AI menawarkan pelbagai manfaat dalam kehidupan seharian, masyarakat perlu memahami teknologi itu serta mempunyai keupayaan menilai kesahihan kandungan yang dihasilkan.
-
-“AI perlu dipelajari kerana teknologi ini mempunyai kebaikan dan keburukan. Antara keburukannya ialah apabila AI digunakan untuk menyebarkan fitnah. Gambar saya, wajah saya, suara saya, tetapi itu bukan saya,” katanya.
-
-Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
-
-Berkongsi pengalaman, Abang Johari menjelaskan, beliau pernah melihat kandungan yang dihasilkan menggunakan teknologi AI sehingga memaparkan dirinya sebagai seorang juruterbang, sedangkan perkara itu tidak pernah berlaku.
-
-“Pernah sekali terdapat gambar saya sebagai juruterbang. Bilakah saya menjadi juruterbang? Semua itu dihasilkan menggunakan AI.
-
-“Oleh itu, kita perlu mampu menilai teknologi ini dan menggunakannya dengan cara yang betul,” ujarnya.
-
-Dalam pada itu, beliau berkata, penubuhan kementerian khusus berkaitan digital mencerminkan komitmen Kerajaan Sarawak dalam memperkukuh penguasaan teknologi serta mempercepat pembangunan sektor digital.
-
-Menurutnya, usaha itu selaras dengan hala tuju ekonomi baharu Sarawak yang memberi penekanan kepada penggunaan teknologi moden sebagai pemacu pembangunan dan kemajuan negeri.-TVS
+Susulan keputusan itu, Ahmad Zahid turut mengumumkan bahawa semua Menteri dan Timbalan Menteri UMNO serta BN bersetuju meletakkan jawatan masing-masing dalam Kabinet. – TVS
 
 
 ---
@@ -228,7 +176,7 @@ Menurutnya, usaha itu selaras dengan hala tuju ekonomi baharu Sarawak yang membe
 
 *2026-12-28 23:39｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/AFP__20261228__E3JU9G2__v1__MidRes__CubaUsConflictAttackProtest.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FAFP__20261228__E3JU9G2__v1__MidRes__CubaUsConflictAttackProtest.jpg&q=75"></div>
 
 HAVANA, 29 Dis: Presiden Cuba Miguel Diaz-Canel berkata pada Isnin serangan Amerika Syarikat (AS) tidak akan sekali-kali melemahkan keazaman rakyat Cuba untuk mempertahankan tanah air mereka, lapor Xinhua.
 
@@ -256,11 +204,55 @@ Terdahulu pada Isnin, Presiden AS Donald Trump mengumumkan bahawa Amerika Syarik
 
 
 ---
+### JPJ periksa 64 kenderaan menerusi Ops Krismas di Sarikei
+
+*2026-12-29 04:09｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-11.40.54-AM.jpeg&q=75"></div>
+
+SARIKEI, 29 Dis: Sebanyak 64 kenderaan pelbagai jenis diperiksa Jabatan Pengangkutan Jalan (JPJ) Sarawak menerusi Ops Krismas 2026 yang dijalankan di sekitar Bandar Sarikei dan Lebuhraya Pan Borneo Sarikei-Sibu, semalam.
+
+Operasi yang dilaksanakan Unit Operasi JPJ Sarikei itu melibatkan rondaan dan pemantauan bagi memastikan pengguna jalan raya mematuhi peraturan lalu lintas sepanjang musim perayaan Krismas.
+
+Menurut kenyataan JPJ Sarawak, hasil pemeriksaan mendapati beberapa kesalahan dikesan, antaranya memandu tanpa lesen yang sah, Lesen Kenderaan Motor (LKM) tamat tempoh serta tidak mempunyai perlindungan insurans kenderaan.
+
+“Pemeriksaan turut mengenal pasti kesalahan lain berkaitan aspek teknikal kenderaan.
+
+“Semua kesalahan yang dikesan telah diambil tindakan sewajarnya mengikut peruntukan undang-undang dan peraturan yang sedang berkuat kuasa,” menurut kenyataan itu.
+
+JPJ Sarawak akan meneruskan rondaan, pemantauan dan aktiviti penguatkuasaan sepanjang Ops Krismas 2026 bagi memastikan pengguna jalan raya sentiasa mematuhi peraturan serta mengutamakan keselamatan ketika memandu.-TVS
+
+
+---
+### Kedudukan enam Menteri BN perlu dimuktamadkan sebelum 31 Dis - PM Anwar
+
+*2026-12-29 02:56｜更新：2026-12-29 05:45｜Azib Zikry Abdul Halim*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-29T105241.222.png&q=75"></div>
+
+IPOH, 31 Dis: Enam menteri daripada Barisan Nasional (BN) diberi tempoh hingga 31 Disember ini untuk memuktamadkan keputusan sama ada mahu kekal atau menamatkan khidmat dalam Kabinet Kerajaan Persekutuan.
+
+Perdana menteri, Datuk Seri Anwar Ibrahim berkata, kesemua mereka dikekalkan buat masa ini selaras dengan titah Yang di-Pertuan Agong, Sultan Ibrahim ketika beliau menghadap Seri Paduka Baginda semalam.
+
+“Kita bagi garis masa sehingga 31 Disember untuk membuat keputusan muktamad. Berdasarkan maklumat yang saya terima setakat 28 Disember, sebahagian besar menteri berkenaan masih kekal dalam Kabinet.
+
+“Awal Januari menteri-menteri baharu akan angkat sumpah maka kalau tidak berlaku apa-apa kenyataan tegas 31 Disember tentunya tergugur dengan sendirinya,” katanya pada sidang media di Jabatan Pendidikan Negeri Perak, hari ini.
+
+Enam menteri berkenaan ialah Menteri Luar, Datuk Seri Mohamad Hasan; Menteri Pertahanan, Datuk Seri Mohamed Khaled Nordin; Menteri di Jabatan Perdana Menteri (Undang-Undang dan Reformasi Institusi), Datuk Seri Azalina Othman Said; Menteri Pelaburan, Perdagangan dan Industri, Datuk Seri Johari Abdul Ghani; Menteri Perladangan dan Komoditi, Datuk Seri Dr Noraini Ahmad; serta Menteri Sumber Asli dan Kelestarian Alam, Datuk Seri Arthur Joseph Kurup.
+
+Sementara itu, rombakan kecil Kabinet yang diumumkan oleh Anwar harii menyaksikan Presiden UMNO, Datuk Seri Dr Ahmad Zahid Hamidi ditawarkan sebagai Menteri di Jabatan Perdana Menteri, manakala Datuk Seri Dr Zambry Abd Kadir digugurkan daripada portfolio Menteri Pendidikan Tinggi.
+
+Portfolio berkenaan akan disandang oleh Ahli Parlimen Sibuti, Datuk Lukanisman Awang Sauni.
+
+Anwar juga mengumumkan pelantikan Ahli Parlimen Labuan, Datuk Dr Suhaili Abdul Rahman sebagai Timbalan Menteri di Jabatan Perdana Menteri (Wilayah Persekutuan) dan Datuk Lo Su Fui sebagai Timbalan Menteri Luar. – TVS
+
+
+---
 ### 紫辉阁新春布施送暖 500份礼盒惠及弱势
 
 *2026-12-29 10:24｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-5.30.44-PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-5.30.44-PM.jpeg&q=75"></div>
 
 （古晋29日讯）晋汉省德教会紫辉阁2027丁未年新春布施大会，将于本周五（1月1日）前往十哩巴达旺镇、七哩圣淘沙镇及马当地​​区展开第三、第四及第五站布施活动，共有186名受惠者或家庭获赠新春物资礼盒及红包。
 
@@ -290,7 +282,7 @@ Terdahulu pada Isnin, Presiden AS Donald Trump mengumumkan bahawa Amerika Syarik
 
 *2026-12-29 09:29｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-1.42.07-PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-1.42.07-PM.jpeg&q=75"></div>
 
 （镇江市29日讯）为加快智慧城市发展步伐，古晋南市市长拿督黄鸿圣日前率团参访中国江苏省镇江市数据要素创新中心，深入了解人工智能、数据管理及数码科技在智慧城市建设与城市治理方面的实际应用，探索提升市政服务效率的新途径。
 
@@ -314,7 +306,7 @@ Terdahulu pada Isnin, Presiden AS Donald Trump mengumumkan bahawa Amerika Syarik
 
 *2026-12-29 08:41｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/10/luk.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F10%2Fluk.jpg&q=75"></div>
 
 （怡保29日讯）来自砂拉越的原任外交部副部长拿督鲁卡尼斯曼获擢升为高等教育部长，接替在此次联邦内阁改组中遭撤换的拿督斯里赞比里。
 
@@ -342,7 +334,7 @@ Terdahulu pada Isnin, Presiden AS Donald Trump mengumumkan bahawa Amerika Syarik
 
 *2026-12-29 08:34｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-3.43.12-PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-3.43.12-PM.jpeg&q=75"></div>
 
 （古晋29日讯）古晋东岳观三阶段提升工程进展顺利，其中首两个阶段工程已顺利完成，第三阶段工程目前正稳步推进，预计赶在农历新年前全面竣工，进一步完善道观设施，为推动文化传承及慈善公益活动创造更有利条件。
 
@@ -374,7 +366,7 @@ Terdahulu pada Isnin, Presiden AS Donald Trump mengumumkan bahawa Amerika Syarik
 
 *2026-12-29 08:34｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-29T102646.722.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-29T102646.722.png&q=75"></div>
 
 （怡保29日讯）首相拿督斯里安华表示，政府将善用剩余约一年的任期，专注解决教育、贪污、罪案及民生福利等问题，不因政治纷争和选举课题而分心。
 
@@ -396,11 +388,37 @@ Terdahulu pada Isnin, Presiden AS Donald Trump mengumumkan bahawa Amerika Syarik
 
 
 ---
+### Rombakan Kabinet: Fadillah kekal TPM tunggal
+
+*2026-12-29 03:18｜更新：2026-12-29 04:34｜Azib Zikry Abdul Halim*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2FWatermark-2026-07-06T111204.481.jpg&q=75"></div>
+
+IPOH, 29 Dis: Datuk Amar Fadillah Yusof kekal sebagai satu-satunya Timbalan Perdana Menteri selepas Perdana Menteri, Datuk Seri Anwar Ibrahim mengumumkan rombakan kecil Kabinet hari ini.
+
+Anwar berkata cadangan untuk tidak lagi mempunyai dua Timbalan Perdana Menteri itu dibuat selepas mengambil kira keadaan politik semasa serta keperluan mengelakkan ketegangan berpanjangan.
+
+“Saya telah persembahkan kepada Tuanku semalam, sekarang hanya ada satu Timbalan Perdana Menteri iaitu Datuk Amar Fadillah Yusof. Tuanku perkenan pandangan saya bahawa tidak perlu lagi dua Timbalan Perdana Menteri,” katanya pada sidang media berhubung rombakan Kabinet di Jabatan Pendidikan Negeri Perak, hari ini.
+
+Sementara itu, mengulas kedudukan Datuk Seri Ahmad Zahid Hamidi, Anwar berkata, Presiden UMNO itu tidak lagi memegang jawatan Timbalan Perdana Menteri, sebaliknya dipelawa menyertai semula Kabinet sebagai Menteri di Jabatan Perdana Menteri.
+
+Anwar berkata, tawaran itu dibuat bagi meredakan ketegangan politik serta mengekalkan hubungan baik antara parti dalam Kerajaan Perpaduan.
+
+“Jika bersetuju, beliau terpaksa mengangkat sumpah baharu kerana beliau sudah meletakkan jawatan (Timbalan Perdana Menteri) dan peletakan jawatan itu diterima.
+
+“Ini diterima sejak dua minggu yang lalu, yang sudah saya persembahkan kepada Tuanku Yang di-Pertuan Agong, Sultan Ibraim. Jadi, jika beliau (Ahmad Zahid) bersetuju, beliau hanya akan menjadi Menteri di JPM dengan tugas-tugas khas yang akan ditentukan oleh Perdana Menteri,” katanya.
+
+Mengulas lanjut, Anwar berkata, walaupun kerajaan mempunyai sokongan mencukupi di Parlimen, beliau tetap mengutamakan keharmonian dan persefahaman antara parti yang membentuk kerajaan.
+
+“Kita mahu keadaan tenang dan nampak ada persefahaman memulihkan keadaan begitu kukuh,” katanya. – TVS
+
+
+---
 ### 厄尔尼诺逼近峰值 全球天灾风险加剧
 
 *2026-12-29 08:10｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/03/pixx-202403-elnino-envato.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F03%2Fpixx-202403-elnino-envato.jpg&q=75"></div>
 
 （法新社29日讯）厄尔尼诺现象正逐步逼近强度峰值，对全球气候的影响也日益显著。从严重洪灾、土崩到极端高温及干旱，多个国家正面临日益严峻的自然灾害威胁。
 
@@ -438,7 +456,7 @@ Terdahulu pada Isnin, Presiden AS Donald Trump mengumumkan bahawa Amerika Syarik
 
 *2026-12-29 08:06｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-65-4.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-65-4.png&q=75"></div>
 
 （布城29日讯）全国共有10万8195名中六学生将从2027年1月25日起，陆续获得总额2500令吉的生活津贴，涉及拨款达1亿2000万令吉。
 
@@ -478,7 +496,7 @@ Terdahulu pada Isnin, Presiden AS Donald Trump mengumumkan bahawa Amerika Syarik
 
 *2026-12-29 07:37｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/WATERMARK-TVS-DO-NOT-DELETE-2026-11-15T152210.118.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FWATERMARK-TVS-DO-NOT-DELETE-2026-11-15T152210.118.jpg&q=75"></div>
 
 （怡保29日讯）首相拿督斯里安华今日宣布联邦内阁小幅改组，原任副首相拿督阿玛法迪拉尤索夫继续留任，成为我国目前唯一副首相。
 
@@ -498,7 +516,7 @@ Terdahulu pada Isnin, Presiden AS Donald Trump mengumumkan bahawa Amerika Syarik
 
 *2026-12-29 07:33｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-29T114033.975.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-29T114033.975.png&q=75"></div>
 
 （怡保29日讯）首相拿督斯里安华宣布，目前仍在任的6名国阵部长暂时维持原职，但必须在12月31日之前明确表态是否继续留任，否则将被视为自动放弃部长职位。
 
@@ -516,7 +534,7 @@ Terdahulu pada Isnin, Presiden AS Donald Trump mengumumkan bahawa Amerika Syarik
 
 *2026-12-29 07:28｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T210334.953.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T210334.953.png&q=75"></div>
 
 （怡保29日讯）首相拿督斯里安华感谢沙巴和砂拉越盟党，在有人企图动摇政局时，依然选择与团结政府并肩同行。
 

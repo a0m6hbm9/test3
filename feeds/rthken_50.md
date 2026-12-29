@@ -1,3 +1,29 @@
+### UK can't support US strike on Cuba: Burnham
+
+*2026-12-29 22:26*
+
+Britain cannot support the United States' strike on Cuba because it has not seen any evidence that would have justi...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883301_1_20261229221240.jpg&q=75"></div>
+
+Andy Burnham says the focus is on "de-escalation and diplomacy" after the strike on Cuba. File photo: Reuters
+
+Britain cannot support the United States' strike on Cuba because it has not seen any evidence that would have justified the military action, Prime Minister Andy Burnham said on Tuesday. His comments stopped short of those of French President Emmanuel Macron, who on Monday condemned the strikes as a violation of international law. "We haven't seen evidence to justify US action in Cuba and can't support it," Burnham posted on X. "We are focusing on de-escalation and diplomacy and are in touch with the US and partners." Earlier, Foreign Secretary Ed Miliband declined to say if the US strike was a breach of international law, stating only that Britain had seen no evidence to justify the action. US President Donald Trump said Monday's strike targeted Cuba's drone and missile programme, which he said could directly threaten the United States. Britain's position echoes its stance at the start of the US-Israeli war with Iran in February, when then-prime minister Keir Starmer initially blocked US planes from using British bases for the attacks. It later allowed their use for strikes on Iranian missile sites. Trump at the time told the Sun newspaper that the relationship with Britain was "obviously not what it was". Miliband said Britain had not been informed in advance of the US strike on Cuba but that the "very close" UK-US relationship endured. A spokeswoman for Burnham said the foreign ministry had received only two calls for support from British holidaymakers in Cuba. (Reuters)
+
+
+---
+### DH probes Matilda hospital data breach
+
+*2026-12-29 21:40*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883298_1_20261229211705.jpg&q=75"></div>
+
+Personal data on the hospital's website was accessed without authorisation on Sunday. Photo courtesy of Matilda International Hospital's website
+
+The Department of Health on Tuesday said Matilda International Hospital has reported unauthorised access to some of its patients' personal data on its website. An investigation conducted by the private hospital on Mount Kellett Road showed the incident occurred on Sunday, with affected data covering patients' names, identity card numbers and phone numbers. The hospital said it had notified affected patients, as well as relevant law enforcement and regulatory authorities. The department said it is highly concerned and has launched an investigation, while asking the hospital to submit a detailed report within four weeks. It will also assess whether the hospital has contravened the Private Healthcare Facilities Ordinance or the Code of Practice for Private Hospitals and take actions if necessary. The department called on all private healthcare facilities to enhance their information security to protect patients' privacy.
+
+
+---
 ### Evening News on TV32 - Dec 29
 
 *2026-12-29 20:32*
@@ -591,23 +617,3 @@ Bangladesh's ousted prime minister Sheikh Hasina landed in India's Kolkata on Mo
 *2026-12-28 11:58*
 
 A country parks officer said on Monday there were "significantly" fewer no-shows for reserved slots to hike along Sai Kung's Po Pin Chau trail, after rules were changed to ban these people from making further reservations for six months. It was the first sign that the Agriculture, Fisheries and Conservation Department's new mechanism to prevent people from hoarding the free slots was having the desired impact. A senior country parks officer of ranger services Aidia Chan told RTHK that the situation at Po Pin Chau was smooth after the arrangement took effect on Friday. She said the trail recorded an average of 1,400 daily visits from Friday to Sunday, with Sunday being the busiest day with 1,570 hikers turning up. "We have seen a significant drop in no-show figures," Chan said. "In the first phase of the reservation arrangement, the no-show rate was around 50 to 60 percent. "But over the past three days, the rate has clearly fallen to around 30 to 40 percent." Chan said authorities would continue to monitor the situation, adding that some people might not have shown up over the past weekend because of the cold weather. However, she said that people who decide not to visit the trail due to weather concerns would not be subject to the ban. The department attaches great importance to visitors' safety, Chan added, noting that officers would also be on site to remind visitors to be aware of weather conditions. Chan stressed the six-month ban was only levied to have a deterrent effect to prevent people from not showing up for no obvious reason. Looking ahead, she said reservations for New Year's Day and a day after that were full, she added. Meanwhile, New Territories South East lawmaker Christine Fong said the authorities could consider charging a booking fee of HK$100 to further prevent no-shows.
-
-
----
-### Three unis to be eligible under top-talent scheme
-
-*2026-12-28 11:25*
-
-Three universities will be added to the aggregate list of eligible institutions under the Top Talent Pass Scheme (TTPS), while six are to be removed, as the government announced updates on Monday to reflect changes in university rankings. The new list takes effect on January 1, 2027. Xiamen University, University College Dublin and Pratt Institute are the newly added institutions. Six others will be removed from the list: Nagoya University, University of Montreal, Technical University of Denmark, University of California, Santa Cruz, Dartmouth College and Hotelschool The Hague. From January 1, 2027, bachelor's degree graduates of these six institutions will no longer be eligible to apply under two of the three categories of the TTPS. The government said the removals reflect changes in the relevant 2026 university rankings. The number of eligible universities and institutions on the updated list will be 197, down from the current 200. The TTPS aims to attract high-earning professionals and graduates from top global universities. At present, the aggregate list comprises the top 100 universities or institutions in four world university rankings, the government said. They are the Times Higher Education World University Rankings, the Quacquarelli Symonds (QS) World University Rankings, the US News and World Report's Best Global Universities Rankings and the ShanghaiRanking's Academic Ranking of World Universities.
-
-
----
-### HK slips as Trump makes his stance known on chip curbs
-
-*2026-12-28 11:10*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883064_2_20261228111053.jpg&q=75"></div>
-
-The Hang Seng Index started 43 points, or 0.19 percent, lower at 22,653 in Hong Kong on Monday. File photo: RTHK
-
-Asian stocks made a tentative start to the final week of the year on Monday as investor sentiment remained fragile after US President Donald Trump said he would allow a bill meant to curb China's access to advanced AI chips to become law but without his signature. In Hong Kong, the Hang Seng Index started trading for the day 43 points, or 0.19 percent, lower at 22,653, and its losses deepened to put the benchmark 210 points down at one stage in early trading. The tech index was 13 points, or 0.37 percent, down at 3,608 while the China Enterprises Index slipped 16 points, or 0.21 percent, to 7,732. Across the border, the Shanghai Composite Index opened down nine points or 0.26 percent, at 3,548. The Shenzhen Component Index was 47 points or 0.46 percent, lower at 10,262 while the ChiNext Index fell 12 points or 0.56 percent, to 2,177. The opening losses came after Trump had, in a post on his Truth Social network, called the export-control legislation an unnecessary measure that would harm ties with China and reduce Chinese dependence on US technology. "I will allow this misguided legislation to move forward, but will not sign it, because it is so bad and dangerous for our country, and its national security," he said. Tech stocks have been hammered in the past few weeks as the bill, which passed Congress last week with no opposition, raise the prospect of tit-for-tat measures with China just as the two countries agreed a six-month extension of their tariff-capping Busan trade agreement. After Trump initially indicated he would sign the bill, China reacted sharply, vowing "resolute countermeasures". In Tokyo, the Nikkei started 143 points, or 0.24 percent, lower at 60,102 and was 248 points down at one stage before noon on losses for the tech counters. In Seoul, the Kospi fell 73 points, or 1.4 percent, to 5,173 and was 65 points lower at one stage before lunch. "The market has taken this [legislation] as a full step up in China chip curbs and a major policy bottleneck for chipmakers," said Anna Wu, founder of Floodlines Research. "The bill is a lump of coal in the stocking of wishful thinkers who hope to bring the AI trade back with no lag." The developments have added to further doubts about the AI trade, which has been volatile for weeks as the market has questioned the amounts invested in AI and whether the stocks' valuations are justified. Investor focus during the holiday-shortened week will be on Wednesday's minutes covering the Federal Reserve's latest meeting, when the US central bank raised rates and suggested more hikes in 2027. Investors will examine the minutes for hints about the US central bank's plans for further interest rate hikes next year. The Fed is seeking to bring down inflation that has persistently run above its two percent annual target. Traders are pricing in at least two more hikes next year. (Agencies)

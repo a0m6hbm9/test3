@@ -766,7 +766,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 為鼓勵企業重視員工家庭照顧需求以及友善環境，勞動部跨部會合作，推動《友善家庭照顧職場標章》，以這項制度獎勵企業完善家庭支持制度，營造友善家庭組織文化。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/jZxagKU3PzA/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjZxagKU3PzA%2Fhqdefault.jpg&q=75"></div>
 
 勞動部啟動《友善家庭照顧職場標章》，針對企業彈性工作安排、優於法令給假、留職停薪制度，以及家庭照顧津貼等六大面向，明年一月開始申請 。
 
@@ -822,7 +822,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 學生籃球聯賽HBL的最新戰況。12/27登場的女子組外卡賽最終決戰，不僅決定最後一張八強門票，更看見來自宜蘭南澳的籃球小將在最高殿堂拚戰。金甌隊長郭瑩瑩對上南湖新秀林宜臻，學姊學妹場上正面交鋒、火力全開，最終金甌以67比60力克南湖晉級。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rJxCjIeYEzM/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrJxCjIeYEzM%2Fhqdefault.jpg&q=75"></div>
 
 終場哨響前再補上一顆三分球！金甌女中最終以 67比60力克南湖高中，全隊激動相擁慶祝。HBL外卡生死戰落幕，金甌女中成功突圍，搶下珍貴的8強門票。隨著外卡賽結果出爐，本屆女子組八強席次也正式底定。
 
@@ -850,7 +850,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 116年元旦將有20項勞動新制上路。勞動部近日公布新制內容，除了最低工資連續11年調漲外，也推出多項育兒友善措施，讓勞工能更兼顧家庭及工作。另外，在促進就業及職災預防方面，也有多項新措施。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PcheKVxRBoA/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPcheKVxRBoA%2Fhqdefault.jpg&q=75"></div>
 
 再過幾天就要迎接新的一年，不過勞工的薪資、休假，到就業及工作安全，明年（116）都將有新的規定。勞動部公布明年（116）元旦即將上路的20項勞動新制，其中最低工資將突破3萬元，時薪也首度突破200元，勞動部預估將有220萬名勞工因此受惠。
 
@@ -878,7 +878,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 臺中市議員古秀英遭檢方指控涉嫌以2千元現金向選民買票，臺中地檢署偵查終結後，依違反《公職人員選舉罷免法》投票行賄罪提起公訴，並另外向法院提起當選無效之訴。針對指控，古秀英在就職時喊冤，檢方也發布新聞稿說明。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hztkArZHZZg/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FhztkArZHZZg%2Fhqdefault.jpg&q=75"></div>
 
 檢方指出，古秀英涉嫌在今年5月22日晚間拜票時，將2千元現金塞入選民褲子口袋，要求對方投票支持，選民事後也將鈔票拍照傳至家人群組。檢方依相關事證提起公訴及當選無效之訴，對於檢方26日發布的聲明，至於古秀英對相關指控的說法，以及是否涉及賄選，仍待法院審理釐清。
 
@@ -894,7 +894,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 各地方政府近期陸續完成新一屆首長及議會交接，花蓮縣議會也完成新任議員就職與正副議長選舉，由林宗昆以24票當選議長，順利完成議會龍頭交接。不過，鳳林鎮長當選人蕭文龍因羈押禁見，無法出席25日的就職典禮，後續鎮政將暫由代理鎮長接手。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nI5zl7goQoU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FnI5zl7goQoU%2Fhqdefault.jpg&q=75"></div>
 
 這次議會正副議長選舉，國民黨成功整合多數無黨籍議員，林宗昆、徐子芳分別以24票取得正副議長職務。卸任議長張峻也將議長印信交給林宗昆，完成新舊任交接。
 
@@ -914,7 +914,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 連假進入最後一天，國道北向出現收假車潮，高公局表示，整體交通量與今年國慶日連假同期大致相同，提醒民眾善用1968APP查詢路況，並注意匝道封閉等疏導措施。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q8RH2GFkc2U/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FQ8RH2GFkc2U%2Fhqdefault.jpg&q=75"></div>
 
 連假最後一天，國道車流逐漸湧現。截至12/27下午3點高公局觀測，北部國道新竹系統及國三大溪路段與中部霧峰系統交流道、國一北向造橋及員林路段車流較多，南部整體路況大致正常。另外，國五北向宜蘭至頭城路段，以及頭城至坪林，也都有車多情形。
 
@@ -936,7 +936,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 連續假期碰上入冬首波寒流，全臺氣溫明顯下降，不過越冷也越適合泡湯，在臺東延平鄉的紅葉野溪溫泉，今天（27）就湧現不少遊客，許多人利用石頭堆疊或挖道引水，讓冰涼溪水跟溫泉水混合，調節最適合自己的水溫，在山林美景中享受泡湯樂趣。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/jyB9ov272NI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjyB9ov272NI%2Fhqdefault.jpg&q=75"></div>
 
 清澈溪水在石頭間緩緩流動，發出潺潺聲響，一旁群山環繞、環境優美，民眾泡在暖呼呼的溫泉裡享受放鬆時光 。這裡是臺東延平鄉紅葉溪，也是著名的野溪溫泉勝地，隨著聖誕連假加上這兩天寒流報到，不少民眾趁著假期安排泡湯行程 。
 
@@ -960,7 +960,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 這幾天出門天氣冷颼颼，厚外套幾乎少不了，不過12/28白天終於有機會回暖，各地大多是多雲到晴的好天氣，只有花東及恆春半島有零星降雨機會。白天雖然暖和一些，但早晚還是偏冷，也提醒民眾出門記得做好保暖。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/mzE8bamGx18/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FmzE8bamGx18%2Fhqdefault.jpg&q=75"></div>
 
 氣象署預報員 張承傳：「明天（28）白天之後，隨著這個強烈大陸冷氣團的減弱，整個氣溫就會有比較明顯地回升，預計明天（28）白天的話，在北部跟東半部的高溫，可以回升到大概19度到20度左右，中南部也可以來到大概22到23（度），所以跟（28日）清晨相比，回溫的幅度是滿大的。」
 
@@ -988,7 +988,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 頂著寒流低溫，台日青棒交流賽在新莊棒球場熱血開戰。台灣青棒強權穀保家商，對上日本明治神宮大賽冠軍神奈川聯隊，兩隊上演一場精彩絕倫的投手戰，雙方比數一路僵持到九局上半才分出勝負。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/zghQar7yWkU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FzghQar7yWkU%2Fhqdefault.jpg&q=75"></div>
 
 儘管碰上強烈寒流來襲、氣溫驟降，台日青棒交流賽依舊熱血開戰。台灣傳統強權穀保家商，頂著低溫對決涵蓋日本青棒冠軍班底及名校菁英組成的神奈川聯隊。雙方前三局投手戰互不相讓，穀保打線連三局遭到三上三下。
 
@@ -1016,7 +1016,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 桃園台啤永豐雲豹於聖誕節主場迎戰新北中信特攻，終場以84比99吞敗，不過雲豹替補上陣的泰雅族球員徐宏瑋表現亮眼，連續兩場得分上雙，成為這場比賽的另一大亮點。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3CE3Nb79Ro4/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F3CE3Nb79Ro4%2Fhqdefault.jpg&q=75"></div>
 
 聖誕節當天，桃園台啤永豐雲豹在主場迎戰新北中信特攻，不少球迷也特別換上聖誕裝扮到場觀賽。比賽上半場雙方比分緊咬，不過中信特攻全場靠著洋將猛士及強斯合砍50分的挹注，加上本土球員謝亞軒貢獻11分、6助攻，讓台啤永豐雲豹最終以84比99不敵特攻。
 
@@ -1040,7 +1040,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 台中市第五屆市長何欣純，12/25正式宣誓就職，並完成新任一級機關首長布達，新任原民會主委由泰雅族Ciwas Tapas（高馨寧）接任，過去具有22年教育工作經驗，未來希望深入部落了解族人需求，持續推動原住民族教育及相關服務。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/HSqaCaI6R-4/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FHSqaCaI6R-4%2Fhqdefault.jpg&q=75"></div>
 
 由交通部長陳世凱擔任監交人，將印信交給新任市長，台中市第五屆新任市府團隊正式交接。曾擔任台中市議員的他，從地方民意代表到中央行政首長，對城市治理有不同體會，也期許新任市長帶領台中持續進步。
 
@@ -1070,7 +1070,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 嘉義縣阿里山鄉特富野部落，12/25發生嚴重火警，造成5戶建築受損，其中包含傳統祭屋，也讓原定明年1月舉行的小米播種祭受到影響。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/87CbeQvFRIU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F87CbeQvFRIU%2Fhqdefault.jpg&q=75"></div>
 
 火災過後，現場殘骸仍不時冒出白煙。嘉義阿里山鄉特富野部落，12/25發生火警，火勢延燒數戶民宅，其中更包含傳統祭屋，這場火災也牽動明年1月1號，各家族原定舉行的小米播種祭，高家耆老表示，希望高家祭儀如期舉行，但因祭屋遭到燒毀，恐怕影響後續準備工作。
 
@@ -1098,7 +1098,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 近期花蓮受氣溫驟降與降雨影響，路面濕滑導致意外頻傳，除了台9線發生天雨路滑的連環推撞車禍外，12/25在台11丙線更發生一起離奇事故，一隻野生台灣水鹿突然從分隔島竄出，與轎車發生擦撞，雖然駕駛沒有受傷，但水鹿疑似右前肢骨折，受傷逃入草叢後失蹤。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oRB6DmJ6XHM/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FoRB6DmJ6XHM%2Fhqdefault.jpg&q=75"></div>
 
 一輛黑色轎車由北往南，在經過台9線嘉里路口循道路方向左彎時，疑似天雨路滑而失控，不慎撞上對向正在停等紅燈的白色轎車。由於撞擊力道太大造成推撞，共有3台車輛損壞，警方獲報到場後立即展開處理。
 
@@ -1124,7 +1124,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 為歡度聖誕佳節，台東達仁鄉台坂村25日晚間熱鬧舉辦歲末聯歡活動，現場不僅有卡拉OK飆唱、摸彩送紅包，更首度開打兒童戰鬥陀螺賽，吸引老中青三代與旅外族人同樂，在歌聲與歡笑中溫暖迎新年。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/y5r03sFBPWQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fy5r03sFBPWQ%2Fhqdefault.jpg&q=75"></div>
 
 3、2、1，發射！兩顆戰鬥陀螺在盤內高速旋轉、激烈碰撞，小小選手個個架式十足，比拚技術，裝備也非常講究！
 
@@ -1160,7 +1160,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 新竹市國際城市拳擊邀請賽熱血登場，阿美族拳擊好手陳念琴、泰雅族選手郭怡萱，分別迎戰泰國、日本選手。這次在家鄉出賽，兩人都有親朋好友到場加油，連陳念琴的好友職棒明星古林睿煬也到場觀賽，也讓她們在擂臺上打得更有自信。
 
-<div align="center"><img src="https://i0.wp.com/titv-images.tellustek.com/2026/12/%E6%96%B0%E7%AB%B9%E6%8B%B3%E6%93%8A%E8%B3%BD%E7%99%BB%E5%A0%B4-%E5%8F%A4%E6%9E%97%E7%9D%BF%E7%85%AC%E7%8F%BE%E8%BA%AB%E6%8C%BA%E9%99%B3%E5%BF%B5%E7%90%B4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E6%96%B0%E7%AB%B9%E6%8B%B3%E6%93%8A%E8%B3%BD%E7%99%BB%E5%A0%B4-%E5%8F%A4%E6%9E%97%E7%9D%BF%E7%85%AC%E7%8F%BE%E8%BA%AB%E6%8C%BA%E9%99%B3%E5%BF%B5%E7%90%B4.jpg&q=75"></div>
 
 頭戴聖誕帽的陳念琴一出場，在鏡頭前秀了段舞蹈，高人氣的她在歡呼聲中，走上拳擊擂臺。
 
@@ -1196,7 +1196,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 都市原住民族人口增加，族人在生活保障、文化傳承及就業發展上的需求也跟著改變。台北市原民會主委巴干．巴萬在蔣萬安第二任期獲得留任，除了延續現有政策，也提出新任期施政方向，從福利服務、族語傳承到平埔族群權益保障，都將是接下來的工作重點。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/HGz7XBoHMOY/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FHGz7XBoHMOY%2Fhqdefault.jpg&q=75"></div>
 
 站在台北市長蔣萬安身後，與市府團隊合影，台北市原民會主委巴干．巴萬確定續任，這也是主委自民國108年接任以來，再次獲得市府肯定。
 
@@ -1218,7 +1218,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 轉換到另一個賽場，同樣是爭奪最後的八強席次，新竹高商與南湖高中正面交鋒。新竹高商展現團隊韌性，在學姊鼓勵下打出好表現，最終以67比51擊敗南湖，拿下勝利；南湖球員則難掩失落，賽後落下眼淚。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/i7MytazlrNM/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fi7MytazlrNM%2Fhqdefault.jpg&q=75"></div>
 
 比賽過程中，新竹高商逐漸掌握節奏，球員彼此鼓勵、互相補位，場上場下都展現團隊凝聚力。115學年度HBL女子組外卡賽，新竹高商再度對戰南湖高中，球員表示，這次雙方的比賽強度與先前交手時有明顯不同。
 
@@ -1248,7 +1248,7 @@ Lafowak階層成員 Mayaw（楊金財）：「這不是我們Lafowak階層的辛
 
 HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力拚八強門票。金甌靠著外線火力掌握比賽節奏，淡商張雨瞳則攻下全場最高33分，雖然一度追近比分，最終仍由金甌以22分差距收下勝利。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/IUiARN0YccY/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FIUiARN0YccY%2Fhqdefault.jpg&q=75"></div>
 
 115學年度HBL女子組外卡賽由淡水商工對上金甌女中，淡水商工張雨瞳率先開張，接連透過轉身拋投、切入上籃及外線出手取分 。但金甌女中也馬上反擊，先是郭瑩瑩連續命中兩記三分球，接著團隊靠著多點開花的外線火力，持續擴大領先 。
 
@@ -1272,7 +1272,7 @@ HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力�
 
 聖誕節除了感受濃厚的過節氣氛，也能品嚐在地特色美食。台東縣達仁鄉公所在鄉立圖書館前舉辦「幸福達仁、聖誕傳愛」活動，集結超過10家特色攤商，從風味烤肉、手作麵包到水果飲品，提供民眾多元的美食選擇，也期盼透過節慶市集，提升在地商家能見度，帶動地方產業發展。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/UpNj9jcCqkk/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUpNj9jcCqkk%2Fhqdefault.jpg&q=75"></div>
 
 烤肉在烤爐上滋滋作響，散發陣陣香氣，一旁還有各式手作麵包及水果飲品。為了迎接聖誕佳節，台東縣達仁鄉公所特別在鄉立圖書館前舉辦聖誕市集，集結超過10家特色攤商，讓民眾在歡度佳節的同時，也能品嚐不同的在地特色美食。
 
@@ -1296,7 +1296,7 @@ HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力�
 
 嘉義縣阿里山鄉特富野部落今天（25）下午發生住宅大火，由於現場多是相連的木造房屋，火勢迅速延燒，造成5戶民宅受損，另外還有3個家族的傳統祭屋遭到燒毀，所幸無人傷亡。不過，特富野全村目前仍停電，鄉公所也將協助受災族人處理後續事宜。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/zZcGBZ1P7bo/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FzZcGBZ1P7bo%2Fhqdefault.jpg&q=75"></div>
 
 猛烈火勢不斷竄出，大片黑煙直衝天際，整棟木造房屋陷入火海，火勢也迅速延燒到隔壁民宅。
 
