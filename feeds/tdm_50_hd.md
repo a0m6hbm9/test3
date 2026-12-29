@@ -124,11 +124,19 @@
 
 
 ---
+### 柯嵐︰促進社會中華文化認同和國家認同
+
+*2026-12-29 11:13｜澳廣視 TDM（澳門廣播電視）*
+
+社會文化司司長柯嵐在《新安全》澳門專刊發表署名文章表示，社會文化範疇以教育築基、文化鑄魂，將促進全社會尤其是青少年的中華文化認同和國家認同作為維護國家安全的核心目標，持續在實踐中探索前行。
+
+
+---
 ### 尼日利亞村莊受襲18死
 
 *2026-12-29 11:10｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F96c8aa6755d3a742d7fedcce844174aa.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/96c8aa6755d3a742d7fedcce844174aa.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 尼日利亞西北部扎姆法拉州有村莊遭武裝分子襲擊，造成至少 18人死亡，多人受傷送院。
 
@@ -198,11 +206,11 @@
 
 *2026-12-29 10:26｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F76f6505e3ea547365a1040691484ba43.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/76f6505e3ea547365a1040691484ba43.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F28c48d698fb47ac53307d0f92e0af53c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/28c48d698fb47ac53307d0f92e0af53c.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F78cb8976ee88221caf620cbfad8896e7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/78cb8976ee88221caf620cbfad8896e7.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 人才培養考證激勵計劃即日起至明年(2027年) 3月 31日接受申請，合資格申請人為今年期間考獲證照的澳門居民。總獎勵名額增至 1,210個，獎勵目錄包括外語能力測試、行業導向認證考試、現代金融人才專業認證及資訊技術人才專業認證，其中現代金融人才獎勵金最高升至 1萬元，資訊技術人才獎勵金最高升至 6,000元。
 
@@ -214,7 +222,7 @@
 
 *2026-12-29 09:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8eeceac45f947e50d51635a373175184.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8eeceac45f947e50d51635a373175184.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美軍中央司令部表示已摧毀 1艘伊朗無人艇，懷疑試圖在霍爾木茲海峽布設水雷。軍方稱，伊朗革命衛隊週一 (28日) 在中部沿海投放無人艇後，被美軍精確制導彈藥擊毀；伊朗未有回應。
 
@@ -228,7 +236,7 @@
 
 *2026-12-29 09:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fca6507b54d1e18990cf644402f21568c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ca6507b54d1e18990cf644402f21568c.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美國政府將中國晶片製造商長鑫存儲剔出“中國軍事企業名單”，不再認定為涉軍企業。
 
@@ -242,7 +250,7 @@
 
 *2026-12-29 08:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F247eb857c106176465c2edc50ecc0d06.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/247eb857c106176465c2edc50ecc0d06.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 聯合國安理會今日 (29日) 稍後將召開緊急會議，討論美國軍事襲擊古巴事宜。
 
@@ -769,19 +777,3 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 2026年粵港澳大灣區養老服務消費需求調查報告顯示，約三分一受訪長者在養老服務過程中曾發生消費糾紛。
 
 調查報告由粵港澳三地聯合發布，於今年7至8月期間展開，對象涵蓋大灣區內60周歲及以上的常住老年人及家屬，收回有效問卷共4,936份，澳門佔379份。報告顯示，約三分一受訪長者在服務過程中曾發生消費糾紛，其中澳門受訪者佔約4%，主要反映“貨不對辦”，包括服務質素及數量未達約定標準。受訪的澳門長者最希望使用的適老化設備，依次為緊急呼叫器、健康監測手環及跌倒監測設備。澳門經科局稱，繼續透過粵港澳消費者權益保障合作機制，加強與大灣區相關部門及消費者組織的交流協作。
-
-
----
-### 2025年人均本地居民總收入逾60萬元
-
-*2026-12-28 19:00｜澳廣視 TDM（澳門廣播電視）*
-
-統計暨普查局公布2025年全年人均本地居民總收入逾60萬元。
-
-統計暨普查局資料顯示2025年本地居民總收入，包括個人及機構，按年實質上升5.7%至4,134.7億元，全年人均本地居民總收入為600,618元，同年的人均本地生產總值為602,362元。
-
-隨著本地居民持續優化境外資產配置，2025年有價證券投資收益370億元，按年上升4.1%，而本地企業及投資者在境外的其他投資收益558.1億元，則隨外圍市場變化按年下跌13.2%。
-
-另一方面，非本地居民在境內賺取的收益，按年減少15.7%至995.1億元，由於總流出減幅高於總流入，對外要素收益淨流出規模顯著收窄至12億元。
-
-2025年本地居民在橫琴粵澳深度合作區就業取得的僱員報酬錄得1.3億元淨流入，受個別投資項目仍處於前期投入及業務調整影響，直接投資收益錄得5.2億元淨流出。

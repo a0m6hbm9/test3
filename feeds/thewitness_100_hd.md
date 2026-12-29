@@ -64,7 +64,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-05-121.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-04.png&q=75"></div><p align="center"><em>譚方駿 張燕花</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-04-1024x682.png&q=75"></div><p align="center"><em>譚方駿 張燕花</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-01.png&q=75"></div><p align="center"><em>郭莎樂</em></p>
 
@@ -474,17 +474,43 @@ X 曾在手機打下備忘稱，「細佬我希望你可以最起碼講聲 sorry
 
 
 ---
-### 【影片】記宏福——回不去的家
+### 【影片】記宏福—回不去的家
 
-*2026-12-26 21:38｜更新：2026-12-28 12:40｜The Witness*
+*2026-12-26 21:38*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2022%2F04%2Fcropped-1.png&q=75"></div>
+
+身在現場 見證記錄
+
+Search
+
+* 2026.12.26 * 21:38
 
 宏福苑大火一年一個月，法庭線運用 118 位宏福街坊提供的珍貴相片及林家謙的作品《記得》製作紀念影片，獻給所有宏福苑居民。這一年很不容易，願大家安好；前路艱難，但有很多人同行，「請記得 還有一份愛 不怕什麼」。
 
-特別鳴謝：118 位街坊提供相片、林家謙先生
+特別鳴謝： 118 位街坊提供相片、林家謙先生
 
-歌曲：記得作曲：林家謙作詞：馮松興 / 林家謙OP: Terence Lam Production & Co / Wyman LimitedSP: Warner Chappell Music, Hong Kong Limited
+歌曲：記得 作曲：林家謙 作詞：馮松興 / 林家謙 OP: Terence Lam Production & Co / Wyman Limited SP: Warner Chappell Music, Hong Kong Limited
 
-標籤：宏福苑、專題影片、記宏福
+焦點
+
+2026.12.28
+
+2026.12.27
+
+2026.12.24
+
+最新文章
+
+2026.12.26
+
+報道全部免費向公眾開放 有賴讀者付費月訂或年訂支持營運
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2022%2F04%2Fcropped-2.png&q=75"></div>
+
+由一群前法庭記者創立。在瞬息萬變的時代，我們身在香港和法庭現場，見證記錄。
+
+標籤：影像、宏福苑、專題影片、記宏福
 
 
 ---

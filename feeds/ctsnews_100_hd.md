@@ -1,3 +1,115 @@
+### LINE瘋傳「稅務審查」檔案！點開「帳號中毒」恐被盜　官方教4招自救 - 生活
+
+*2026-12-29 11:45｜華視新聞網*
+
+LINE瘋傳「稅務審查」檔案！點開「帳號中毒」恐被盜 官方教4招自救
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/d4/7d/60/3b/d47d603bb1ede9bd07a3ee29dc4e4888.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
+
+近日有網友分享在LINE收到名為「2027年最新稅務審查通告」的ZIP壓縮檔，點開後竟發現LINE帳號不受控制，開始大量傳送同一個檔案，疑似被盜帳號。貼文曝光後引發熱議，不少人也表示收到類似檔案。而財政部日前曾提醒，只要收到任何「稅務通知」郵件，務必提高警覺，牢記「不點擊連結、不下載附件、不提供資料」3不原則。LINE官方也提出，若帳號出現擅自發送訊息的情況，可採取4招自救方法。
+
+有網友近日在Threads上發文表示，在LINE上收到一個檔案名稱為「2027年最新稅務審查通告，請電腦查閱.zip」，誤以為是真的稅務資訊便用電腦點開來看，但點開檔案後什麼都沒出現，沒想到到了下午才發現自己的LINE竟不受控制，開始大量私訊好友並傳送相同檔案。
+
+原PO分享，發現帳號異狀後，立即切斷網路、登出LINE，並對電腦進行掃毒，目前暫時沒有發現其他問題。他也提醒大家，若收到類似檔案，務必提高警覺，千萬不要隨意點開。相關貼文引發熱議，不少人也表示收到類似檔案，懷疑檔案內藏有木馬程式。
+
+事實上，財政部11日曾發文提醒，只要收到任何「稅務通知」郵件，舉凡查稅、補稅、補件、核定通知等，務必提高警覺，牢記三不原則：「 不點擊連結、不下載附件、不提供資料」，並立即撥打 165 反詐騙專線或稅務免付費專線 0800-000-321 查證，也可直接向所轄國稅局確認。
+
+而若發現自己的LINE帳號可能遭到盜用，或出現擅自發送訊息的情況，根據LINE官方支援中心，可採取以下4項措施：
+
+●變更密碼：進入LINE「設定」→「我的帳號」→「密碼」，重新設定密碼。 ●關閉其他裝置登入：進入「我的帳號」，關閉「允許自其他裝置登入」。 ●登出可疑裝置：點選「我的帳號」→「登入中的裝置」，檢查並登出不明裝置。 ●收回異常訊息：儘速收回非本人傳送的檔案，並提醒親友千萬別開啟，以免更多人受害。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/-h7SPmHUNnQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EyKm6KYqr_A/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zxg1BP3BPhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/b7/aa/97/f2/b7aa97f2cac42d60856d1d5d4fcd570b.webp"></div>
+
+標籤：詐騙、盜用、檔案、帳號、line
+
+
+---
+### 台日搖滾天團首度同台！　FLOW×TRASH高雄跨年限定合作 - 生活
+
+*2026-12-29 11:24｜華視新聞網*
+
+台日搖滾天團首度同台！ FLOW×TRASH高雄跨年限定合作
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/f9/4b/ea/d7/f94bead754b5af5bb0d28e5e442b5c02.webp"></div><p align="center"><em>圖 / 高雄市政府提供</em></p>
+
+日本動漫神曲將在高雄跨年夜熱血搖滾！「2027雄嗨趴」高雄跨年晚會特別邀請成軍超過 20 年、素有「動漫神曲製造機」之稱的日本搖滾天團 FLOW 獻出台灣跨年首秀，更攜手金曲獎最佳樂團 TRASH 帶來限定合作演出！高雄市長賴瑞隆表示，音樂是能跨越語言並串聯世代的共同記憶，此次跨年促成台日兩大搖滾樂團首次同台，明年 2 月有 IU、BIGBANG 和 5 月有火星人 Bruno Mars 來世運主場館舉辦演唱會，代表演唱會經濟 3.0 正式啟動。
+
+高雄市政府表示，FLOW 的音樂魅力早已跨越國界，巡演版圖逾 35 個國家，2026 年初更踏上西非象牙海岸開唱，成為日本樂團史上首支「征服世界五大洲」的樂團。FLOW 2024 年首度登上「Takao Rock 打狗祭」舞台，此次從音樂祭重返高雄跨年，將帶領全場化身為無畏的追夢者，在亞灣夜空下用純粹的搖滾樂重溫青春悸動。
+
+高雄市政府指出，對各世代動漫迷而言，FLOW 的歌聲就是青春記憶的主題曲。FLOW 樂團由雙主唱 KOHSHI、KEIGO、吉他手 TAKE、貝斯手 GOT'S 及鼓手 IWASAKI 組成，誕生源於兄弟檔 KOHSHI 與 TAKE 對傳奇搖滾樂團 X JAPAN 的崇拜，1998 年成軍，2003 年以單曲〈ブラスター〉正式進軍主流樂壇。
+
+高雄市政府說，憑藉少見的雙主唱五人編制、多元曲風與爆發力十足的現場演出，至今已演唱超過 50 首動畫主題曲，只要《火影忍者》的〈GO!!!〉、〈Re:member〉與〈Sign〉的前奏一響，或是《Code Geass反叛的魯路修》〈COLORS〉、《交響詩篇》〈DAYS〉的旋律揚起，熱血魂便瞬間沸騰。FLOW 不僅是演唱《火影忍者》系列主題曲次數最多的歌手，還重新詮釋《七龍珠》人氣神曲〈CHA-LA HEAD-CHA-LA〉，更於 2023 年推出翻唱專輯致敬諸多動漫名作。
+
+高雄市政府提到，除了令人期待的經典動漫神曲，今年高雄跨年更促成台日搖滾樂團的跨國音樂合作，FLOW 將與金曲最佳樂團 TRASH 攜手打造跨年限定演出。
+
+高雄市政府表示，成立於2009年的 TRASH，擅長汲取西洋、日本及台灣本土文化的音樂養分，融合出獨樹一幟的搖滾風格，曾以《歸零》、《Never Die》及《Holy Trip!》三度入圍金曲獎最佳樂團，並於2025年勇奪第36屆金曲獎最佳樂團獎，近年更創下北高雙蛋演唱會秒殺佳績，憑藉直擊人心的音樂創作與張力十足的現場演出圈粉無數。當台灣金曲搖滾樂團遇上日本動漫搖滾王者，雙方將如何跨越語言與曲風界線、聯手演繹哪些歌曲，精彩內容留待跨年夜正式揭曉。
+
+高雄市政府說，除了台日搖滾天團同台飆樂，「2027雄嗨趴」更集結跨世代豪華卡司，讓夢時代化身萬人大型 KTV 。包括今年出道 30 週年、10 月與 11 月接連攻蛋開唱的鐵肺歌后彭佳慧；以〈一起去跑步〉與〈沒有人像我一樣〉等歌曲掀起廣大共鳴的金曲樂團宇宙人；情歌男神 Bii 畢書盡、率性歌姬 Janice 閻奕格、也會帶來經典歌曲，陪大家唱到燒聲。
+
+高雄市政府表示，此外，女團 HUR+ 將首唱新歌，並帶來現有陣容的最後一次合體表演；台鋼雄鷹 Wing Stars 啦啦隊的安芝儇、MINGO 朴旻曙與ET等，則把球場熱血應援舞步搬上夢時代舞台，邀請全場一起齊聲吶喊；近期以凍齡魅力引發網友熱烈討論的金曲歌后孫淑媚、金曲歌王許富凱以及男團 Ozone 也將輪番演出，一同點燃歲末的歡慶氛圍。
+
+高雄市政府說，在主持人木木 林葦妮與黃偉晉的活力帶動下，全場將一路高歌至倒數時刻，迎接亞灣夜空綻放演唱會應援花火「亞灣跨年花火」，在 BTS 經典歌曲〈Dynamite〉的協奏下，點亮港都的跨年夜。邀請全國民眾規劃一趟港都小旅行，白天漫步街巷品嘗在地美食，入夜後走進夢時代，感受萬人同樂的熱烈氣氛，在歌聲、歡呼與絢爛花火中，迎向嶄新的2027！ 圖 / 高雄市政府提供
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/20/9b/48/86/209b4886449ee66d143634720aa11a3b.webp"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/-h7SPmHUNnQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EyKm6KYqr_A/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zxg1BP3BPhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/f8/3a/f2/02/f83af202e7f51b8fa64989cc9602737a.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/15/35/46/ff/153546ff70a720c65da344a3371af9cf.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/a6/6b/9c/6d/a66b9c6d8d9f13ffa49c86050ff74778.webp"></div>
+
+標籤：日本、台灣、高雄、跨年、TRASH、FLOW
+
+
+---
+### 麥當勞案外案！網友造謠「白衣男道歉」刪文　這店家慘遭牽連急發聲 - 生活
+
+*2026-12-29 11:19｜華視新聞網*
+
+麥當勞案外案！網友造謠「白衣男道歉」刪文 這店家慘遭牽連急發聲
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/f8/3a/f2/02/f83af202e7f51b8fa64989cc9602737a.webp"></div><p align="center"><em>圖／華視新聞</em></p>
+
+麥當勞土城金城店日前發生一名余姓男子因不滿店員在座位旁收拾垃圾桶，竟當場朝對方潑飲料還大聲咆哮，如今也被該名店員提告公然侮辱、強制等罪。怎料事件還爆出案外案，竟是有人在網上假冒余男身分發表道歉文，因此牽連到一間皮拉提斯場館，慘遭網友灌爆，對此，業者也緊急發聲明澄清，並怒斥對於惡意散布者，將保留法律追訴權利。
+
+事發就是一位名為「顏小銘」的網友，突然發文自稱是余男，除了解釋事發經過，還嗆聲試圖肉搜的網友「合理批評指教我接受，但要肉搜公審我家人的話，試試看沒關係，老子不是吃素的」。貼文一出，迅速引發熱議，但隨即又被刪除。如今余男證實並非自己發文，根本不認識該名網友，也就是說這位「顏小銘」涉嫌造謠，而目前其個人社群已全部關閉為私人帳號。
+
+由於「顏小銘」曾發文分享一間台北皮拉提斯場館「Core Balance Pilates Lab」，並宣稱是老婆所創立，因此這回也害到業者，慘遭網友灌爆。對此，業者發布聲明鄭重澄清，本教室與該事件及涉事男子並無任何關聯，亦非該男子配偶所創立或經營，該男子及其配偶從未參與本教室之創辦、經營或投資，相關指控純屬捏造。
+
+業者強調，散布不實訊息已嚴重影響本教室商譽及學員、老師的安寧，目前已截圖存證，請相關帳號立即刪除不實貼文與留言，停止轉傳；對於惡意散布者，本教室將保留法律追訴權利，也請大家不要肉搜或騷擾無關的人員與學員，讓事件回歸事件本身。
+
+業者也說，尊重每一位服務業從業人員，亦不認同任何形式的暴力及不尊重他人之行為。對於遭到無端影射、散布不實資訊，品牌要求相關發文者立即刪除不實內容並公開更正，同時呼籲社會大眾停止轉傳未經查證之資訊，避免對無辜第三方造成進一步傷害。針對任何涉及本品牌之不實指控、惡意影射及商譽侵害行為，本品牌將蒐集並保全相關事證，保留依法追究民、刑事法律責任之權利。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/18/b6/98/ec/18b698ec064c3eed9ca768014d6240e7.webp"></div><p align="center"><em>圖／翻攝threads</em></p>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/-h7SPmHUNnQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EyKm6KYqr_A/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zxg1BP3BPhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/44/2a/05/bf/442a05bfe79268b97b748e1efec044ec.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116863.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116543.jpg"></div>
+
+標籤：麥當勞、網友、飲料、聲明、店員、造謠、皮拉提斯教室
+
+
+---
 ### 涉貪汙收賄降保28萬交保！　鄭正鈐首發聲喊：絕無任何不法情事 - 政治
 
 *2026-12-29 11:18｜華視新聞網*
@@ -64,57 +176,9 @@
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zxg1BP3BPhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F10%2F7a%2F26%2Ff1%2F107a26f11f1bf4199c806bdbdbd544d0.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/10/7a/26/f1/107a26f11f1bf4199c806bdbdbd544d0.webp"></div>
 
 標籤：台灣、中國、卓榮泰、川普
-
-
----
-### 承認俄羅斯飛彈入侵芬蘭領空　普丁：不是有意 - 國際
-
-*2026-12-29 10:55｜華視新聞網*
-
-承認俄羅斯飛彈入侵芬蘭領空 普丁：不是有意
-
-1枚俄羅斯飛彈23日闖入芬蘭領空被擊落，俄羅斯總統「普丁」28日表示，對飛彈侵犯表示遺憾，並跟芬蘭總統「史塔布」通電話，指出這次事件不是有意為之。
-
-普丁表示俄羅斯承認事件的嚴重性，正在進行調查，防止類似事件再次發生。芬蘭調查人員27號則指出，已確認被擊落的是俄羅斯KH-101飛彈，將調查飛彈入侵事件是蓄意還是失誤。
-
-俄羅斯總統普丁說：「就在一個多小時前，我與芬蘭總統史塔布通電話，我們談話的主題是12月23日發生的事件，當時一枚俄羅斯軍用飛彈，不幸侵犯芬蘭領空，並落入芬蘭領土，我告知史塔布總統，這起事件當然是無意的，事故發生是由於技術故障，導致飛彈偏離預定飛行路線。」
-
-標籤：飛彈、芬蘭、入侵、領空
-
-
----
-### 美國晶片管制法案將生效上路！　龔明鑫：對台灣影響是中性的、訂單不減 - 政治
-
-*2026-12-29 10:53｜華視新聞網*
-
-美國晶片管制法案將生效上路！ 龔明鑫：對台灣影響是中性的、訂單不減
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/51/f2/3d/b9/51f23db9ef702d9e7220729b37586b51.webp"></div><p align="center"><em>圖/資料照</em></p>
-
-美國參眾兩院日前通過《2026年出口管制現代化法案》，儘管美國總統川普表明不會簽署，但該法案即使沒有總統簽署也會在10天後自動生效。而川普稱該法案沒有必要，還說台灣就是中國、晶片在中國生產。對此，經濟部長龔明鑫今（29）日接受媒體人黃暐瀚專訪時表示，法案對台灣產業的影響屬於中性，主要在於強化違規轉運查核，雖然將增加業者的查證責任及行政成本，但AI發展已是不可逆的趨勢，預期相關訂單仍會持續。
-
-龔明鑫表示，該議題可分為兩部分。一是加強違規轉運查核與銷售空間，他指出，過去H200曾有部分豁免但中國並未購買，H200以上原則上不得販售，如今不僅加強管制，也涉及讓晶片加入定位等做法；二是行政部門在法規下的裁量與執行空間，包括可銷售至中國或特殊國家的晶片範圍，而台美針對違規轉運一直有固定與不固定的溝通機制並分享資訊，部分案件已由台美聯手查獲並由檢調偵辦，台灣對合規與查緝態度相當積極。
-
-至於外界擔憂晶片出口管制法案上路，可能會迫使台灣業者都去美國設廠。龔明鑫認為，兩者並無直接因果關係。台積電等業者赴美投資，主要是考量客戶需求及訂單，加上在美承接的訂單價格相對較高，企業必須審慎評估投資效益，確保能夠獲利並符合股東利益，否則不僅難以推動，甚至可能面臨股東提告背信的風險。
-
-談及法案對台灣產業的實質影響，龔明鑫表示，法案對於台灣的影響是中性的，並解釋過去少數違規轉運案件多是透過東南亞等第三地轉手，新制上路後，業者不僅須取得下游客戶的承諾，也必須進一步確認產品最終流向，從事前核准延伸至事後查證，相關責任及查核程序確實將有所增加。不過，AI趨勢不變，預期市場需求及訂單仍會延續。
-
-此外，針對川普日前聲稱幾乎所有晶片都在「中國（台灣）」製造，此說法是否會讓國際誤解晶片是「中國製造」。龔明鑫指出，如今台灣的國際能見度已大幅提升，台灣就是台灣，沒有人會把Taiwan跟Thailand（泰國）混淆，也沒有會誤解台灣是屬於中國的，大家都知道台灣是一個主權獨立的國家，因為這幾年台灣在供應鏈扮演重要的角色大家已經非常清楚、認識台灣。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/-h7SPmHUNnQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EyKm6KYqr_A/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zxg1BP3BPhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/97/17/7d/4d/97177d4d1184e798e8d49e0a7aaf3958.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114777.jpg"></div>
-
-標籤：美國、台積電、晶片、龔明鑫、AI、川普、晶片管制法案
 
 
 ---
@@ -146,9 +210,9 @@
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zxg1BP3BPhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612083109655.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612083109655.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612283116630.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116630.jpg&q=75"></div>
 
 標籤：嘉義、補選、徵召、蔡易餘、翁章梁
 
@@ -180,11 +244,11 @@
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zxg1BP3BPhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116588.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116588.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253115887.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115887.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114539.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114539.jpg&q=75"></div>
 
 標籤：台中、內閣、何欣純、財政局長、普發現金
 
@@ -208,7 +272,7 @@
 
 考量活動周邊停車空間有限，建議民眾搭乘大眾運輸前往會場，捷運淡水信義線至「淡水站」，出站後步行約3分鐘即可抵達活動會場，因應煙火結束後的大量散場人潮，捷運淡水站將自晚間8點20分起至活動結束實施出口分流管制，1號出口開放進、出站，2號出口僅供出站，3號出口僅供進站，散場民眾請依現場指標及工作人員引導。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/1c/79/3c/1d/1c793c1d5ee8ea9c281e889ea89db46e.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F79%2F3c%2F1d%2F1c793c1d5ee8ea9c281e889ea89db46e.webp&q=75"></div>
 
 公車部分，配合當日交通管制，593路公車於下午4點至晚間11點將取消單邊停靠「電力公司（滬尾漁港）」、「郵局（滬尾偕醫館）」、「馬偕花園（客船碼頭）」、「福佑宮（渡船頭）」、「金色水岸口」及「淡水區農會」等6處站位，實際管制時間將視現場狀況調整，請搭乘民眾留意公車改道及站位異動資訊。
 
@@ -236,7 +300,7 @@
 
 金門縣衛生局長「中國學歷」不被承認 陳玉珍反擊：唐鳳也沒念大學
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4c/0e/26/f6/4c0e26f684faaac5bab08e54a02a3a7a.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4c%2F0e%2F26%2Ff6%2F4c0e26f684faaac5bab08e54a02a3a7a.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 金門縣政府今(28)日舉行地政局及衛生局新卸任局長交接典禮，其中新任衛生局長由37歲的張陽揚接任，不過張陽揚高中畢業後赴中國讀書，他的醫學學歷、醫師資格都來自中國，引發外界質疑。對此，金門縣長陳玉珍表示，學歷並非擔任政務官必要資格，「唐鳳國中肄業，沒念大學，但無損大家對他的評價」。陳玉珍也強調，兩岸交流本來就是正面的事情，不要用意識形態看待。
 
@@ -254,7 +318,7 @@
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zxg1BP3BPhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115971.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115971.jpg&q=75"></div>
 
 標籤：金門、中醫、中國、陳玉珍、張陽揚
 
@@ -282,7 +346,7 @@
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zxg1BP3BPhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612023107585.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612023107585.jpg&q=75"></div>
 
 標籤：統戰、宮廟、統促黨、南崁五福宮
 
@@ -314,13 +378,29 @@
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zxg1BP3BPhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115598.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115598.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116731.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116731.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116730.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116730.jpg&q=75"></div>
 
 標籤：救災、縱火、鬧事
+
+
+---
+### 承認俄羅斯飛彈入侵芬蘭領空　普丁：不是有意 - 國際
+
+*2026-12-29 10:55｜華視新聞網*
+
+承認俄羅斯飛彈入侵芬蘭領空 普丁：不是有意
+
+1枚俄羅斯飛彈23日闖入芬蘭領空被擊落，俄羅斯總統「普丁」28日表示，對飛彈侵犯表示遺憾，並跟芬蘭總統「史塔布」通電話，指出這次事件不是有意為之。
+
+普丁表示俄羅斯承認事件的嚴重性，正在進行調查，防止類似事件再次發生。芬蘭調查人員27號則指出，已確認被擊落的是俄羅斯KH-101飛彈，將調查飛彈入侵事件是蓄意還是失誤。
+
+俄羅斯總統普丁說：「就在一個多小時前，我與芬蘭總統史塔布通電話，我們談話的主題是12月23日發生的事件，當時一枚俄羅斯軍用飛彈，不幸侵犯芬蘭領空，並落入芬蘭領土，我告知史塔布總統，這起事件當然是無意的，事故發生是由於技術故障，導致飛彈偏離預定飛行路線。」
+
+標籤：飛彈、芬蘭、入侵、領空
 
 
 ---
@@ -346,7 +426,7 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116886.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116887.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116887.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116889.jpg"></div>
 
@@ -372,7 +452,7 @@
 
 饅化危機！「饅化」疑慮升溫，玻尿酸怎麼選？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F69%2F8f%2F2e%2F7e%2F698f2e7ee9a7d0cd90229bf5e87c1cf0.webp&q=75"></div><p align="center"><em>圖一：「饅化」每月討論量與負面聲量占比</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/69/8f/2e/7e/698f2e7ee9a7d0cd90229bf5e87c1cf0.webp"></div><p align="center"><em>圖一：「饅化」每月討論量與負面聲量占比</em></p>
 
 打玻尿酸改善凹陷、修飾輪廓，卻怕臉變太澎、失去自然感？「饅化」疑慮持續在社群引發討論，也讓「打哪牌、打多少」成為網友評估療程的重點。QuickseeK 觀察發現，部分網友偏好少量微調，品牌評價則聚焦術後自然度與使用感受。其中，瑞絲朗(Restylane)在三大玻尿酸品牌中網路好感度居首，網友正面分享涵蓋維持度、質地觸感與不同部位的劑型選擇。
 
@@ -382,13 +462,13 @@
 
 市場上玻尿酸品牌主要以瑞絲朗(Restylane)、保柔緹(Belotero)與喬雅登(Juvederm)為主，不少網友會把三大品牌拿來相互比較。而從品牌好感度觀察，瑞絲朗(Restylane)好感度達 4.59，居三大品牌之首，高於保柔緹與喬雅登，在追求自然變美的討論中，呈現相對突出的網路口碑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F41%2Fc3%2F4a%2F95%2F41c34a95e26bfdfb43dd82f2a5018413.webp&q=75"></div><p align="center"><em>圖二：三大玻尿酸品牌好感度</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/41/c3/4a/95/41c34a95e26bfdfb43dd82f2a5018413.webp"></div><p align="center"><em>圖二：三大玻尿酸品牌好感度</em></p>
 
 *好感度＝正面聲量／負面聲量，數值越高，代表網友討論中的好評度越高。
 
 進一步觀察瑞絲朗(Restylane)正面討論，「使用後感受與維持度」及「質地與觸感」最常被提及，各約占三成多，其次為「劑型與部位選擇」，占近三成。也有網友分享施打經驗，表示「 要選對品牌～瑞絲朗Lyft高支撐力、低吸水性，不會位移！很自然～ 」，從術後是否自然、觸感如何，到不同部位的劑型選擇，成網友選擇瑞絲朗的原因。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2Fcf%2Feb%2Fd9%2Fedcfebd91f0551142a6d4dc4ef136ebc.webp&q=75"></div><p align="center"><em>圖三：瑞絲朗正面討論提及面向占比</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ed/cf/eb/d9/edcfebd91f0551142a6d4dc4ef136ebc.webp"></div><p align="center"><em>圖三：瑞絲朗正面討論提及面向占比</em></p>
 
 整體而言，饅化疑慮升溫，反映網友對術後自然感與填充用量的重視。在此次觀察的三大玻尿酸品牌中，瑞絲朗(Restylane)網路好感度居首，正面討論「使用後感受與維持度」及「質地與觸感」最常被提及，多元劑型也受網友肯定。實際施打仍需由合格醫師依個人條件評估，充分溝通預期變化、用量規劃與可能風險。
 
@@ -404,11 +484,11 @@
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zxg1BP3BPhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116864.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116864.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116861.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116861.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116862.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116862.jpg"></div>
 
 標籤：玻尿酸、醫美
 
@@ -438,11 +518,11 @@
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zxg1BP3BPhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/01/18/80/9b/0118809b851f6f9f44f1352f779e75b6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F01%2F18%2F80%2F9b%2F0118809b851f6f9f44f1352f779e75b6.webp&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116891.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116887.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116887.jpg&q=75"></div>
 
 標籤：元旦、跨年、天氣、冷氣團、氣象、假期
 
@@ -472,9 +552,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116694.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116694.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116689.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116689.jpg&q=75"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -590,11 +670,43 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612283116833.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116833.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116828.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
+
+
+---
+### 美國晶片管制法案將生效上路！　龔明鑫：對台灣影響是中性的、訂單不減 - 政治
+
+*2026-12-29 10:53｜華視新聞網*
+
+美國晶片管制法案將生效上路！ 龔明鑫：對台灣影響是中性的、訂單不減
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/51/f2/3d/b9/51f23db9ef702d9e7220729b37586b51.webp"></div><p align="center"><em>圖/資料照</em></p>
+
+美國參眾兩院日前通過《2026年出口管制現代化法案》，儘管美國總統川普表明不會簽署，但該法案即使沒有總統簽署也會在10天後自動生效。而川普稱該法案沒有必要，還說台灣就是中國、晶片在中國生產。對此，經濟部長龔明鑫今（29）日接受媒體人黃暐瀚專訪時表示，法案對台灣產業的影響屬於中性，主要在於強化違規轉運查核，雖然將增加業者的查證責任及行政成本，但AI發展已是不可逆的趨勢，預期相關訂單仍會持續。
+
+龔明鑫表示，該議題可分為兩部分。一是加強違規轉運查核與銷售空間，他指出，過去H200曾有部分豁免但中國並未購買，H200以上原則上不得販售，如今不僅加強管制，也涉及讓晶片加入定位等做法；二是行政部門在法規下的裁量與執行空間，包括可銷售至中國或特殊國家的晶片範圍，而台美針對違規轉運一直有固定與不固定的溝通機制並分享資訊，部分案件已由台美聯手查獲並由檢調偵辦，台灣對合規與查緝態度相當積極。
+
+至於外界擔憂晶片出口管制法案上路，可能會迫使台灣業者都去美國設廠。龔明鑫認為，兩者並無直接因果關係。台積電等業者赴美投資，主要是考量客戶需求及訂單，加上在美承接的訂單價格相對較高，企業必須審慎評估投資效益，確保能夠獲利並符合股東利益，否則不僅難以推動，甚至可能面臨股東提告背信的風險。
+
+談及法案對台灣產業的實質影響，龔明鑫表示，法案對於台灣的影響是中性的，並解釋過去少數違規轉運案件多是透過東南亞等第三地轉手，新制上路後，業者不僅須取得下游客戶的承諾，也必須進一步確認產品最終流向，從事前核准延伸至事後查證，相關責任及查核程序確實將有所增加。不過，AI趨勢不變，預期市場需求及訂單仍會延續。
+
+此外，針對川普日前聲稱幾乎所有晶片都在「中國（台灣）」製造，此說法是否會讓國際誤解晶片是「中國製造」。龔明鑫指出，如今台灣的國際能見度已大幅提升，台灣就是台灣，沒有人會把Taiwan跟Thailand（泰國）混淆，也沒有會誤解台灣是屬於中國的，大家都知道台灣是一個主權獨立的國家，因為這幾年台灣在供應鏈扮演重要的角色大家已經非常清楚、認識台灣。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/-h7SPmHUNnQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EyKm6KYqr_A/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zxg1BP3BPhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/97/17/7d/4d/97177d4d1184e798e8d49e0a7aaf3958.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114777.jpg"></div>
+
+標籤：美國、台積電、晶片、龔明鑫、AI、川普、晶片管制法案
 
 
 ---
@@ -632,10 +744,10 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zxg1BP3BPhg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116613.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116613.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612283116621.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116621.jpg&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

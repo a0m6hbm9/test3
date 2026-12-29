@@ -350,6 +350,28 @@
 
 
 ---
+### 美国民主党推动通过阻止针对古巴军事行动的决议
+
+*2026-12-29 10:31｜霞庄*
+
+当地时间12月28日，美国众议院民主党领袖哈基姆·杰弗里斯（Hakeem Jeffries）表示，新一届国会于2027年1月3日开始履职后，该党议员将推动通过一项决议，要求结束针对古巴的军事行动。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/bajokv/2026_12_29/img-9808-8834.png?w=800&ssl=1&quality=75"></div>
+
+这一声明是在美国当天对古巴发动军事袭击后作出的。据美国媒体报道，民主党还计划举行听证会，并设法阻止向未经国会授权的军事行动拨款。
+
+12月28日，预计将出任参议院情报委员会主席的参议员马克·沃纳（Mark Warner）表示，国家情报总监杰伊·克莱顿（Jay Clayton）和中央情报局（CIA）局长约翰·拉特克利夫（John Ratcliffe）已同意于下周出席该委员会的闭门听证会。议员们还呼吁国务卿马可·鲁比奥和国防部长皮特·赫格塞思到国会接受质询。
+
+据美国全国广播公司（NBC）报道，在接到美国国务卿马可·鲁比奥（Marco Rubio）通过电话通报对古巴发动袭击的消息后，参议院民主党领袖查克·舒默表示，政府方面未能提出证据，证明古巴对美国及其利益构成直接或迫在眉睫的威胁。他还指出，国会领导人在袭击发生前并未得到征询。
+
+与此同时，美国总统唐纳德·特朗普（Donald Trump）坚称古巴对美国构成直接威胁，但承认华盛顿方面并未发现任何表明古巴有意发动袭击的声明。
+
+古巴总统米格尔·迪亚斯-卡内尔（Miguel Díaz-Canel）驳斥了有关古巴研发用于攻击美国领土武器的指控。
+
+標籤：美国民主党、古巴、美国国会、众议院、参议院、哈基姆杰弗里斯、马克沃纳、查克舒默、唐纳德特朗普、马可鲁比奥
+
+
+---
 ### 胡志明市环市三路17公里主线通车 缓解市区交通拥堵
 
 *2026-12-29 10:17｜辉武记录*
@@ -572,38 +594,6 @@
 
 
 ---
-### 数据数字化为农业增长注入新动能
-
-*2026-12-29 06:45*
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_28/potal-10-su-kien-noi-bat-cua-viet-nam-7771.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>无人机在农业生产区域监测中的应用有助于提高管理效率和数据利用效率，更好地服务于生产活动。图自越通社</em></p>
-
-据越通社报道，2026年，尽管面临全球供应链波动、投入成本增加、绿色标准日益严格和技术障碍多样等挑战，越南农业仍保持生产稳定，促进出口增长。值得关注的是，数据数字化进程得到大力推进，逐步革新管理与生产方式，为农业开辟发展空间。
-
-越南农业与环境部副部长邓玉碟表示，2026年，全行业国内生产总值（GDP）增长超过4%，创8年来新高；稻谷产量预计达4367万吨。农林水产品出口额约达750亿美元，贸易顺差超过210亿美元，为保护国家粮食安全，确保农村居民生计作出贡献。
-
-另外，数据数字化正在推动农业管理发生深刻变革。截至2026年12月14日，全国已完成约7500万块土地数据的同步工作，其中6718万块土地数据已接入国家数据中心。
-
-在农产品生产领域，农业与环境部的农产品溯源系统自2026年6月30日起正式运行。截至12月中旬，该系统已记录252家企业、3059户农户登记超过130万种产品，其中超过16.5万种产品具备实际溯源数据。
-
-全国累计发放种植区代码10252个、包装厂代码1841个。值得关注的是，中国批准了1577个榴莲种植区代码和247个榴莲包装厂代码。农业与环境部已针对输华15个集装箱的榴莲开展全流程电子溯源试点，缩短了通关时间，提升产品竞争力。
-
-打通数据堵点 为2027年增长注入新动能
-
-2027年，越南农业与环境部门设定了GDP增长3.8%至4%、出口额达772亿至780亿美元的目标；同时完善国家土地数据库，实现100%专业数据与国家数据中心互联互通，推动农产品交易所投入运营，并提高溯源效果。
-
-为实现上述目标，农业部门需要解决与科技、数据共享相关的财务障碍，并优先发展战略基础设施，为协会和企业参与研究、投资绿色生产创造便利条件，实现数据无缝对接。
-
-事实上，不少企业科技解决方案有利于破除现有的“瓶颈”。金种子科技有限责任公司（GST）研发了TrustID解决方案，通过电子日志、语音及定位数据对每批农产品进行识别与溯源。当出现质量问题时，该技术有助于精准定位种植区及生产资料使用过程。
-
-2027—2030年阶段，农业与环境部将为主力出口产业链扩大全流程电子溯源，优先覆盖高风险品类及要求逐批核验的出口市场，将数据与国家数据中心联通。
-
-推进土地、种植区、耕作档案、产品数据数字化进程正逐步形成农业同步透明的管理方式，助力提高价值链透明度，提升生产效果和农产品竞争力，为越南农业可持续发展注入强劲动力。
-
-標籤：数据数字化、农业增长、越南农业与环境部、农林水产品出口、农产品溯源系统、种植区代码、包装厂代码、榴莲、金种子科技有限责任公司（GST）、TrustID
-
-
----
 ### 西贡河沿岸多条道路因潮汛积水
 
 *2026-12-28 14:04｜更新：2026-12-28 17:28｜维陈*
@@ -810,13 +800,45 @@
 
 
 ---
+### 数据数字化为农业增长注入新动能
+
+*2026-12-29 06:45*
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_28/potal-10-su-kien-noi-bat-cua-viet-nam-7771.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>无人机在农业生产区域监测中的应用有助于提高管理效率和数据利用效率，更好地服务于生产活动。图自越通社</em></p>
+
+据越通社报道，2026年，尽管面临全球供应链波动、投入成本增加、绿色标准日益严格和技术障碍多样等挑战，越南农业仍保持生产稳定，促进出口增长。值得关注的是，数据数字化进程得到大力推进，逐步革新管理与生产方式，为农业开辟发展空间。
+
+越南农业与环境部副部长邓玉碟表示，2026年，全行业国内生产总值（GDP）增长超过4%，创8年来新高；稻谷产量预计达4367万吨。农林水产品出口额约达750亿美元，贸易顺差超过210亿美元，为保护国家粮食安全，确保农村居民生计作出贡献。
+
+另外，数据数字化正在推动农业管理发生深刻变革。截至2026年12月14日，全国已完成约7500万块土地数据的同步工作，其中6718万块土地数据已接入国家数据中心。
+
+在农产品生产领域，农业与环境部的农产品溯源系统自2026年6月30日起正式运行。截至12月中旬，该系统已记录252家企业、3059户农户登记超过130万种产品，其中超过16.5万种产品具备实际溯源数据。
+
+全国累计发放种植区代码10252个、包装厂代码1841个。值得关注的是，中国批准了1577个榴莲种植区代码和247个榴莲包装厂代码。农业与环境部已针对输华15个集装箱的榴莲开展全流程电子溯源试点，缩短了通关时间，提升产品竞争力。
+
+打通数据堵点 为2027年增长注入新动能
+
+2027年，越南农业与环境部门设定了GDP增长3.8%至4%、出口额达772亿至780亿美元的目标；同时完善国家土地数据库，实现100%专业数据与国家数据中心互联互通，推动农产品交易所投入运营，并提高溯源效果。
+
+为实现上述目标，农业部门需要解决与科技、数据共享相关的财务障碍，并优先发展战略基础设施，为协会和企业参与研究、投资绿色生产创造便利条件，实现数据无缝对接。
+
+事实上，不少企业科技解决方案有利于破除现有的“瓶颈”。金种子科技有限责任公司（GST）研发了TrustID解决方案，通过电子日志、语音及定位数据对每批农产品进行识别与溯源。当出现质量问题时，该技术有助于精准定位种植区及生产资料使用过程。
+
+2027—2030年阶段，农业与环境部将为主力出口产业链扩大全流程电子溯源，优先覆盖高风险品类及要求逐批核验的出口市场，将数据与国家数据中心联通。
+
+推进土地、种植区、耕作档案、产品数据数字化进程正逐步形成农业同步透明的管理方式，助力提高价值链透明度，提升生产效果和农产品竞争力，为越南农业可持续发展注入强劲动力。
+
+標籤：数据数字化、农业增长、越南农业与环境部、农林水产品出口、农产品溯源系统、种植区代码、包装厂代码、榴莲、金种子科技有限责任公司（GST）、TrustID
+
+
+---
 ### 2026年越南外交活动成果彰显国家地位 增强海外侨胞信心
 
 *2026-12-29 06:00*
 
 据越通社报道，2026年，越南开展了多项重要外交活动，为提升越南在国际舞台上的地位和威望作出了贡献。对于海外越南人社群而言，国家取得的外交成就不仅激发了民族自豪感，也进一步增强了他们的信心，拓展了融入国际社会的机遇，并更好地发挥连接越南与所在国的桥梁作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075302-525.jpg&q=75"></div><p align="center"><em>2026年12月26日，韩国越南人总会主席陶俊雄在旅居蔚山越南人协会执行委员会成立仪式上发表讲话。图：越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075302-525.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月26日，韩国越南人总会主席陶俊雄在旅居蔚山越南人协会执行委员会成立仪式上发表讲话。图：越通社</em></p>
 
 接受越通社驻首尔记者采访时，韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄表示，2026年，越南充满活力、保持稳定、展现自信的国家形象日益鲜明，成为全球价值链中负责任、值得信赖的合作伙伴，并在地区和国际事务中拥有越来越大的发言权。他对过去一年越南发生的三大变化印象尤为深刻，包括高科技合作和绿色经济实现突破、坚定推进体制改革，以及海外越南人群体的地位日益提升。
 
@@ -844,13 +866,13 @@
 
 12月28日，古巴外交部长布鲁诺·罗德里格斯·帕里利亚（Bruno Rodríguez Parrilla）宣布，古巴决定与美国断交。此前，古巴首都哈瓦那雷格拉区卡萨布兰卡地区一处隶属于古巴军事企业体系的设施遭到袭击。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2F1000045417-8820.png&q=75"></div><p align="center"><em>古巴外交部长布鲁诺·罗德里格斯·帕里利亚。（图片：越雄／越通社）</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_28/1000045417-8820.png?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴外交部长布鲁诺·罗德里格斯·帕里利亚。（图片：越雄／越通社）</em></p>
 
 据越通社驻哈瓦那记者报道，罗德里格斯在接受媒体采访时表示，古巴将规定美国外交人员离境的期限，同时根据双方达成的移民协议，暂停遣返古巴移民的航班。
 
 同样在12月28日，多个国家纷纷发声，反对针对古巴的军事行动，同时呼吁有关各方保持克制，避免局势进一步紧张，并在尊重国际法和国家主权的基础上，通过对话解决分歧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2F1000045415-9512.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_28/1000045415-9512.png?w=800&ssl=1&quality=75"></div>
 
 2026年12月28日，古巴哈瓦那港附近一栋受损建筑。图片：新华社/越通社。
 
@@ -882,13 +904,13 @@
 
 据越通社报道，瞄准“东盟数据中心”定位，越南正加速吸引国际资本，逐步融入全球数字基础设施价值链。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fanh-starmason-2026-5476.jpg&q=75"></div><p align="center"><em>新加坡永续发展与环境部长兼主管贸易关系部长傅海燕（Grace Fu）、胡志明市人委会主席黎国峰与越南科学技术部副部长范德龙参观STARMASON超大规模数据中心综合体模型。图： Vietnam+</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/anh-starmason-2026-5476.jpg"></div><p align="center"><em>新加坡永续发展与环境部长兼主管贸易关系部长傅海燕（Grace Fu）、胡志明市人委会主席黎国峰与越南科学技术部副部长范德龙参观STARMASON超大规模数据中心综合体模型。图： Vietnam+</em></p>
 
 随着人工智能（AI）、云计算和数字经济的爆发式增长，数据中心正成为关键的战略基础设施。锚定“到2030年建成东盟数据中心”的目标，越南迎来新一轮投资机遇，但也亟待补齐算力、能源保障、国际互联互通以及数据保护机制等短板。
 
 人工智能的发展不仅靠算法和模型，更离不开强大的算力、存储、传输及运维设施。从模型训练、大数据处理到应用落地，AI系统都离不开高性能服务器、存储设备、传输网络和稳定电力的支撑；云计算、电商与数字金融的扩张也进一步推高了需求。可以说，数据中心已成为企业开拓新业务、提升生产力的核心底座。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F1-sonr0321-2866jpg-125.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/1-sonr0321-2866jpg-125.jpg?w=800&ssl=1&quality=75"></div>
 
 越南一座数据中心内部。图： Vietnam+
 
@@ -896,7 +918,7 @@
 
 届时，亚太地区数据中心容量有望翻至2.7倍，从目前的15135兆瓦（MW）增至在建及规划中的26455兆瓦。在众多市场中，越南潜力突出但供给明显偏紧——平均每140万人仅分摊到1兆瓦在运容量，供需缺口居区域前列。数字服务需求与现有基础设施之间的巨大落差，恰恰为新项目留出了广阔空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F2-starmason-7904.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/2-starmason-7904.jpg?w=800&ssl=1&quality=75"></div>
 
 越南力争2030年建成东盟数据中心，到2045年在数据治理、连接、开发和保护领域跻身区域前列。图： Vietnam+
 
@@ -910,7 +932,7 @@
 
 本土企业已率先在各环节展开布局。2026年12月8日，越南军队电信集团（Viettel）在河内和胡志明市双城启用两座AI专用数据中心，新增容量60兆瓦，旗下数据中心增至17座，总电力容量攀升至141.5兆瓦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F3-starmason-1693.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/3-starmason-1693.jpg?w=800&ssl=1&quality=75"></div>
 
 STARMASON股份公司在胡志明市高科技园区举行最大容量达90兆瓦的超大规模数据中心综合体动工仪式。图： Vietnam+
 
@@ -920,7 +942,7 @@ CMC集团正在胡志明市高科技园区推进超大规模项目；VNG旗下�
 
 无论是交易处理、数据存储，还是提供数字服务和部署AI应用，都离不开这一坚实底座。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F4-starmason-7749.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/4-starmason-7749.jpg?w=800&ssl=1&quality=75"></div>
 
 胡志明市人委会主席黎国峰强调，本市将科技、创新和数字经济确立为核心动力，把数据视为关键生产资料，而超大规模数据中心正是AI和云计算发展的核心支撑。图： Vietnam+
 
@@ -934,7 +956,7 @@ STARMASON项目代表指出，这里汇聚了电力、电信、科技生态和�
 
 一批新项目的落地，折射出资本流向正从传统电信基建转向面向AI的大规模算力基建。本土企业懂客户、熟法规，国际投资者则带来长期资本、开发经验、前沿技术和区域客户资源。如果能把各方串联成协同生态，还将进一步拉动设备制造、制冷散热、网络安全、软件及运维服务等上下游产业的共同增长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F5-starmason-8881.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/5-starmason-8881.jpg?w=800&ssl=1&quality=75"></div>
 
 位于胡志明市高科技园区的STARMASON超大规模数据中心综合体模型。图： Vietnam+
 
@@ -954,7 +976,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-28 22:00*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/potal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-1-2703.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>苏林总书记、国家主席：坚守目标、不断适应，建设国家自主战略 。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fpotal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-1-2703.jpg&q=75"></div><p align="center"><em>苏林总书记、国家主席：坚守目标、不断适应，建设国家自主战略 。图自越通社</em></p>
 
 据越通社报道，12月28日，越南党中央总书记、国家主席苏林在河内主持与中央政策与战略部及有关机构的工作会议，讨论制定“国家自主战略”方案。
 
@@ -964,7 +986,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 在马克思列宁主义、胡志明思想和党的路线基础上，须明确当今条件下将民族力量与时代力量相结合这一经验教训的价值。战略必须实现现有各项决议、规划、计划之间的联通。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/potal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-2-5131.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fpotal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-2-5131.jpg&q=75"></div>
 
 会议现场。图自越通社
 
@@ -982,7 +1004,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-28 21:40*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_28/potal-doi-thoai-ngoai-giao-va-quoc-phong-cap-thu-truong-viet-nam-nhat-ban-22-lan-thu-hai-9241988-5223.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>第二次越日副部长级外交与防务对话（2+2）。图自越通社</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_28/potal-doi-thoai-ngoai-giao-va-quoc-phong-cap-thu-truong-viet-nam-nhat-ban-22-lan-thu-hai-9241988-5223.jpg"></div><p align="center"><em>第二次越日副部长级外交与防务对话（2+2）。图自越通社</em></p>
 
 据越通社驻东京记者报道，在日本笹川和平财团“国际与安全问题研究”（IINA）网站刊登的分析文章中，日本防卫研究所（NIDS）地区研究部主任庄司智隆（Shoji Tomotaka）认为，越南在对外交往中日益重视“战略自主”方针。这一导向旨在将外交、国防与安全事务同经济发展目标更紧密地结合起来，全面提升国家综合实力。
 
@@ -1004,7 +1026,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 12月28日，古巴国家主席米格尔·迪亚斯-卡内尔（Miguel Díaz-Canel）表示，古巴武装力量正处于最高战备状态，随时准备击退任何侵略行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2F1000045413-7182.png&q=75"></div><p align="center"><em>古巴国家主席米格尔·迪亚斯-卡内尔在美国纽约举行的联合国安理会会议上发表讲话。图片：新华社/越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_28/1000045413-7182.png?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴国家主席米格尔·迪亚斯-卡内尔在美国纽约举行的联合国安理会会议上发表讲话。图片：新华社/越通社</em></p>
 
 在社交媒体平台上，迪亚斯-卡内尔强调，古巴从未拥有或研发过针对其他国家领土的进攻性武器，未来也无意这样做。
 
@@ -1024,7 +1046,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-28 21:22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fsan-bay-long-thanh-2558.jpg&q=75"></div><p align="center"><em>隆城机场航站楼3D行李安检机试运行。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/san-bay-long-thanh-2558.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>隆城机场航站楼3D行李安检机试运行。图自越通社</em></p>
 
 据越通社报道，在加快推进各项工程建设的同时，近3个月来，越南机场总公司（ACV）围绕隆城国际机场运营准备与移交计划（ORAT）开展了数十套演练方案。
 
@@ -1049,22 +1071,6 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 据仁川机场咨询联合体代理首席代表林东民介绍，依托真实飞机参与的ORAT演练方案，IAC与各方正逐步检验人员、流程与技术之间的协同配合，同时持续完善并优化各项系统，以确保机场正式投入运营时实现稳定、协同、安保严密且安全顺畅的运行，力争打造成为区域现代化智慧航空港。
 
 標籤：隆城国际机场运营准备与移交计划（ORAT）、隆城机场、现代技术系统、越南机场总公司、ACV、真实飞机参与ORAT演练、航站楼智能行李安检、自助值机、智能安检、生物识别登机口
-
-
----
-### 越南呼吁立即停止针对古巴的军事行动
-
-*2026-12-28 21:03*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fanh-phat-ngay-2812-5890.jpg&q=75"></div><p align="center"><em>越南外交部发言人范秋姮。图自外交部</em></p>
-
-针对美国对古巴哈瓦那港军事设施和海军造船厂发动袭击，12月28日，越南外交部发言人范秋姮明确表示：
-
-越南的一贯立场是反对一切侵犯各国独立、主权和领土完整的武力行为。越南坚定支持古巴共和国的独立、主权和领土完整。我们呼吁立即停止针对古巴的军事活动，避免紧张和冲突升级，在国际法和《联合国宪章》基础上以和平方式解决分歧。
-
-据越南驻古巴大使馆信息，目前尚未记录到越南公民受到影响。大使馆将密切跟踪形势，与当地越南人社群保持联系。
-
-標籤：越南外交部、外交部发言人、范秋姮、美国对古巴军事行动、古巴哈瓦那港、越南支持古巴独立主权、越南回应美国袭击古巴、反对侵犯主权的武力行为、和平解决国际争端、国际法
 
 
 ---
@@ -1876,15 +1882,15 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 党中央总书记、国家主席苏林：创造条件，让人民更加广泛、切实地参与国家事务
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
@@ -2382,69 +2388,13 @@ quangcaohoavan09@gmail.com;
 
 
 ---
-### 越通社评出2026年十大国际新闻
-
-*2026-12-25 08:38*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fqt1-7098.jpg&q=75"></div><p align="center"><em>2026年3月29日，以色列袭击黎巴嫩首都贝鲁特南部哈雷特赫赖克地区后，建筑物冒出浓烟。图：新华社/越通社</em></p>
-
-据越通社报道，岁序更替，2026年即将落下帷幕，2027年的新篇章即将开启。值此辞旧迎新之际，越通社盘点并推出2026年十大国际新闻。
-
-一、中东和拉美地缘政治紧张局势加剧全球经济动荡
-
-自2月28日起，美国和以色列对伊朗发动军事袭击，导致伊朗最高精神领袖阿里·哈梅内伊及多名伊朗高级领导人身亡，加之地区国家之间相互开展军事报复行动；美国对委内瑞拉进行军事干预并于1月3日抓捕总统尼古拉斯·马杜罗。这些事件加剧了中东和拉美地区的地缘政治紧张局势。上述事态进一步加剧全球动荡，扰乱石油运输，特别是经由霍尔木兹海峡的石油运输，推高能源价格，威胁全球能源安全，同时造成供应链中断，给世界贸易和经济增长带来巨大压力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN3fVlGQIsW_Iz732DqGNEND%2Fvnanet_qt2.jpg.avif&q=75"></div><p align="center"><em>2026年11月10日，俄罗斯、乌克兰和美国在阿联酋首都阿布扎比举行三方谈判。图：新华社/越通社发</em></p>
-
-在俄乌双方继续加大实地军事行动力度的背景下，各方加强外交努力，寻求解决俄乌冲突的办法。在美俄乌三方于瑞士日内瓦以及阿联酋阿布扎比举行的各场会谈，以及美中俄三方在于中国深圳举行的2026年APEC领导人会议周期间召开的领导人会晤之后，俄罗斯和乌克兰在大规模交换战俘以及围绕圣诞节和2027年新年分三个阶段实施停火等方面取得了一些进展。然而，双方在核心问题上的分歧仍未缩小，和平前景依然面临诸多障碍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN1O4H1SIoMMiho9_8l9LYz3%2Fvnanet_qt3.jpg.avif&q=60"></div><p align="center"><em>韩国位于首都首尔以南60公里处的平泽货运港全景。图：韩联社/越通社</em></p>
-
-得益于人工智能（AI）投资浪潮为增长创造新动力，国际货币基金组织（IMF）认为全球经济增长3.1%，而经济合作与发展组织（OECD）预测增长3.2%。尽管如此，全球经济增长仍较2025年的3.5%放缓，原因是中东地缘政治动荡引发能源“冲击”，美国新税收政策扰乱贸易活动。黄金价格升至每盎司5595美元（1月29日）；通胀预计为4.7%，迫使各国央行长期维持高利率水平。增长分化明显，优势属于能源出口国和AI供应链领先国家，而燃料进口国承受更大压力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN1hSQzFlEH8SyVcHMiu1dez%2Fvnanet_qt4.jpg.avif&q=75"></div><p align="center"><em>2026年11月3日，美国伊利诺伊州芝加哥中期选举中的选民正在投票。图：美国联合通讯社/越通社发</em></p>
-
-11月3日的中期选举使美国政坛出现转折，民主党夺得众议院和参议院控制权，终结共和党的多数地位，改变国会权力格局，影响法案、预算的通过以及现任政府的立法优先事项。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN21N2XTn7rUu-3AG6hHENWh%2Fvnanet_qt5.jpg.avif&q=75"></div><p align="center"><em>澳大利亚遭遇大规模网络攻击浪潮。图中：伍尔沃斯集团正应对网络攻击造成的后果，该攻击导致1400万客户记录泄露。图：越通社</em></p>
-
-人工智能（AI）的爆发推动各国战略竞争，同时加剧对安全、网络安全的担忧以及AI失控的风险。针对美国机场、欧洲和澳大利亚超市系统以及科技集团等关键基础设施的一系列事件和网络攻击，提出治理挑战。在11月巴黎和平论坛上，法国提出AI安全国际合作倡议，旨在建立共同治理原则和机制，确保AI安全、负责任发展。在美国举行的G20峰会也警告AI带来的经济风险，并呼吁制定国际规则以有效管控AI。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN1FDNAOvUht7zPySKnRoQLP%2Fvnanet_qt6.jpg.avif&q=75"></div><p align="center"><em>2026年11月11日，西班牙巴塞罗那民众参加游行，要求改善生活条件和住房可及性。图：新华社/越通社发</em></p>
-
-欧洲经历了充满挑战的一年，经济增长停滞不前，生活成本和能源价格居高不下，加剧了社会动荡，并在多个国家引发抗议和罢工浪潮；俄乌冲突带来的成本增加了安全和国防压力，与此同时，极右翼势力不断扩大影响力，影响政治格局，并进一步加剧了地区分裂。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN0NMWsfkeyXOGvevKhmLKjR%2Fvnanet_anh-bia.jpg.avif&q=75"></div><p align="center"><em>2026年1月3日，阿根廷圣克鲁斯省冰川国家公园内的佩里托莫雷诺冰川全景。图：新华社/越通社发</em></p>
-
-气候变化形势日趋复杂，全球气温较工业化前水平首次超过升高2摄氏度的门槛。厄尔尼诺现象增强，加剧了热浪、干旱、森林火灾、山洪暴发、山体滑坡等极端天气事件，造成严重损失。其中，委内瑞拉6月发生的地震造成6500多人死亡、近1.7万人受伤；尼泊尔8月发生的冰雪崩塌并引发山洪，造成4568人死亡（截至12月24日）。《联合国气候变化框架公约》第三十一次缔约方大会（COP31）期间，各方在气候资金、化石燃料和减排路线图等问题上存在分歧，表明全球应对气候变化合作仍面临诸多障碍。
-
-八、 “阿耳忒弥斯二号”任务标志着人类探索月球取得新进展
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN25CtZtAreuB8kibARm7cVH%2Fvnanet_qt8.jpg.avif&q=75"></div><p align="center"><em>阿尔忒弥斯二号乘组于2026年4月6日从猎户座飞船上拍摄的“地落”照片。图：共同社/越通社</em></p>
-
-美国国家航空航天局（NASA）的“阿耳忒弥斯二号”任务于4月将4名宇航员送往月球轨道飞行，标志着半个多世纪以来，人类首次执行飞往月球方向、飞越地球低轨道范围的载人飞行任务。这是对“猎户座”飞船及发射系统的一次重要测试，同时也为人类重返月球、实现长期驻留以及拓展深空探索活动奠定了基础。
-
-九、利用猪肾“桥接”实现人体肾移植取得突破
-
-2026年1月，美国病人蒂姆·安德鲁斯（Tim Andrews）接受供体肾脏移植手术，在此前依靠基因改造猪肾维持生命271天后，手术取得成功，创下人类接受此类治疗时间最长的纪录。这一成果证明，异种移植可作为一种临时性“桥接”方案，帮助患者在等待人体器官捐献来源期间度过危急阶段，为移植医学带来重要进展。
-
-十、2026年世界杯以空前规模创下历史性里程碑
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN0goG9hOeLJpnUMOE-0C5kV%2Fvnanet_qt10.jpg.avif&q=35"></div><p align="center"><em>西班牙队夺得2026年世界杯冠军的时刻，距该队2010年首次登上世界之巅已过去16年。图：新华社/越通社发</em></p>
-
-2026年世界杯决赛阶段比赛于6月11日至7月19日在美国、加拿大和墨西哥的16座城市举行，标志着世界足球史上的一个重大转折点：参赛球队首次从32支增加至48支，比赛场次也从64场增至104场。西班牙队第二次夺得冠军。传奇球星莱昂内尔·梅西于8月底宣布退出国家队，时年39岁，因此这可能是他的最后一届世界杯。
-
-標籤：2026年十大国际新闻、中东和拉美地缘政治、俄乌冲突、全球经济增长放缓、美国中期选举、人工智能（AI）、欧洲、全球气温、阿耳忒弥斯二号、猪肾“桥接”
-
-
----
 ### 俄罗斯南部大型炼油厂发生火灾 疑似遭无人机袭击
 
 *2026-12-19 16:45*
 
 乌克兰媒体12月18日报道，位于俄罗斯南部克拉斯诺达尔边疆区的伊利斯基炼油厂发生火灾，疑似遭到无人机袭击。该事件是在俄罗斯能源基础设施接连被报道为袭击目标的背景下发生的。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/19122026locdau-7470-4936.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年6月28日，俄罗斯克拉斯诺达尔边疆区斯拉维扬斯克纳库班镇的斯拉维扬斯克炼油厂遭无人机（UAV）袭击后发生火灾。图：Exilenova+/Telegram。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2F19122026locdau-7470-4936.jpeg&q=75"></div><p align="center"><em>2026年6月28日，俄罗斯克拉斯诺达尔边疆区斯拉维扬斯克纳库班镇的斯拉维扬斯克炼油厂遭无人机（UAV）袭击后发生火灾。图：Exilenova+/Telegram。</em></p>
 
 据乌克兰通讯社Ukrinform报道，乌克兰监测频道Exilenova+发布了据称记录伊利斯基炼油厂发生火灾的视频片段。
 
@@ -2468,7 +2418,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，新加坡樟宜机场集团12月10日表示，该集团发生网络安全事件，大量与航班预订相关的个人资料被外泄，包括约170万名乘客的护照信息。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_10/2025010223af3d345d964839abda037f45356e60-2025010218551cea28f44edabf4025a4c3e111b7-6723-9642.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>游客在新加坡樟宜机场值机柜台前排队。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_10%2F2025010223af3d345d964839abda037f45356e60-2025010218551cea28f44edabf4025a4c3e111b7-6723-9642.jpg&q=75"></div><p align="center"><em>游客在新加坡樟宜机场值机柜台前排队。</em></p>
 
 樟宜机场集团告知，事件于12月6日被发现，集团一个云端计算环境遭未经授权访问。该环境用于运行辅助系统，机场关键系统未受影响。初步调查显示，此次事件未涉及信用卡或银行账户资料。
 
@@ -2488,7 +2438,7 @@ quangcaohoavan09@gmail.com;
 
 12月9日上午，在也门胡塞武装威胁袭击沙特阿拉伯首都利雅得的王国中心大厦后，该大厦区域发生剧烈爆炸。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_09/kingdom-centre-6663-2670-7520-3873.png?w=800&ssl=1&quality=75"></div><p align="center"><em>沙特阿拉伯首都利雅得的王国中心大厦。图：王国中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2Fkingdom-centre-6663-2670-7520-3873.png&q=75"></div><p align="center"><em>沙特阿拉伯首都利雅得的王国中心大厦。图：王国中心</em></p>
 
 据一些通讯社报道，一个疑似导弹的飞行物击中了大厦，导致浓烟升起，但工程外部照明系统似乎仍在正常运行。目前，尚无关于人员伤亡和损失程度的确认消息。
 
@@ -2510,13 +2460,13 @@ quangcaohoavan09@gmail.com;
 
 在11月3日举行的美国中期选举中，民主党在参议院和众议院均赢得多数席位，并在共和党多个传统大本营取得压倒性胜利。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_11_04/1-5091-9629.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F1-5091-9629.jpg&q=75"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
 
 据美国媒体报道，民主党浪潮的规模和范围仍在继续更新，但该党已在一些曾被认为难以争取的州获胜，其中包括南卡罗来纳州、得克萨斯州和艾奥瓦州等共和党传统据点。
 
 这一结果标志着华盛顿权力格局发生重大变化，民主党终结了共和党在国会的多数地位。这将使民主党在唐纳德·特朗普总统任期最后两年，对白宫议程施加更大监督压力。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_11_04/2-6356-6313.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F2-6356-6313.jpg&q=75"></div>
 
 美国有线电视新闻网（CNN）确认民主党赢得参议院。
 
@@ -2524,7 +2474,7 @@ quangcaohoavan09@gmail.com;
 
 在得克萨斯州，州议员詹姆斯·塔拉里科击败共和党州总检察长肯·帕克斯顿。在俄亥俄州，民主党原参议员谢罗德·布朗击败共和党籍参议员乔恩·赫斯特德，重新夺回此前曾属于副总统JD·万斯的席位——赫斯特德此前被任命完成该任期。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_11_04/3-7207-6402.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F3-7207-6402.jpg&q=75"></div>
 
 牧师亚当·汉密尔顿。图：Getty Images
 
@@ -2534,7 +2484,7 @@ quangcaohoavan09@gmail.com;
 
 在众议院，民主党重新夺回多数，获得207席，共和党为124席，其中包括北卡罗来纳州、肯塔基州、新泽西州、宾夕法尼亚州和科罗拉多州的选区。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_11_04/4-1376-7667.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F4-1376-7667.jpg&q=75"></div>
 
 亚特兰大原市长基莎·兰斯·博顿斯成为美国历史上首位当选州长的有色人种女性。图：AA
 
@@ -2556,7 +2506,7 @@ quangcaohoavan09@gmail.com;
 
 10月28日上午，国际时事出现美国中期选举的最新动态。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_10_28/trump-8819-3006jpg-4817-8325.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普于10月24日在佛罗里达州西棕榈滩投票。图：白宫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_10_28%2Ftrump-8819-3006jpg-4817-8325.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普于10月24日在佛罗里达州西棕榈滩投票。图：白宫</em></p>
 
 美国总统唐纳德·特朗普宣布，如果11月3日举行的中期选举是一场“诚实”的选举，他将尊重选举结果。上述讲话是在安德鲁斯联合基地发表的。
 
@@ -2574,7 +2524,7 @@ quangcaohoavan09@gmail.com;
 
 据俄罗斯国际新闻通讯社（RIA Novosti）当地时间10月20日报道，俄罗斯外长谢尔盖·拉夫罗夫宣布，俄罗斯愿意与美国谈判，但不会作出政治让步。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_10_21/nga-6951-8563-7773-3896.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外长谢尔盖·拉夫罗夫。图：RIA NOVOSTI</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_10_21%2Fnga-6951-8563-7773-3896.jpg&q=75"></div><p align="center"><em>俄罗斯外长谢尔盖·拉夫罗夫。图：RIA NOVOSTI</em></p>
 
 拉夫罗夫的表态是在美国总统特使史蒂夫·威特科夫和贾里德·库什纳正在乌克兰和俄罗斯之间进行穿梭外交背景下作出的。
 
@@ -2592,7 +2542,7 @@ quangcaohoavan09@gmail.com;
 
 美国白宫刚公布中国国家主席习近平访美日程，包括在军事基地举行迎接仪式、峰会会谈、国宴以及茶叙等一系列外交活动。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_09_19/tap-can-binh-trump-3720-437jpeg-3397-8303.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年10月，美国总统特朗普与中国国家主席习近平在韩国釜山会晤。图:新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_09_19%2Ftap-can-binh-trump-3720-437jpeg-3397-8303.jpg&q=75"></div><p align="center"><em>2025年10月，美国总统特朗普与中国国家主席习近平在韩国釜山会晤。图:新华社</em></p>
 
 预计9月23日，美国总统唐纳德·特朗普将前往安德鲁斯空军基地，以迎接中国国家主席习近平乘专机抵达美国。
 
@@ -2614,7 +2564,7 @@ quangcaohoavan09@gmail.com;
 
 当地时间9月8日晚上，俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普通电话，商讨解决乌克兰冲突的措施和恢复双边关系的前景。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_09_09/trumpputin-2025-9731-3765jpeg-9444-3305.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普出席2025年在阿拉斯加举行的俄美峰会。图：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_09_09%2Ftrumpputin-2025-9731-3765jpeg-9444-3305.jpg&q=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普出席2025年在阿拉斯加举行的俄美峰会。图：新华社</em></p>
 
 据俄罗斯总统官方网站消息，俄罗斯总统助理尤里·乌沙科夫表示，此次通话本着积极、建设性和坦诚的精神进行。
 
@@ -2634,49 +2584,13 @@ quangcaohoavan09@gmail.com;
 
 
 ---
-### 党中央总书记、国家主席苏林：聚焦解决人民群众切身利益问题
-
-*2026-12-25 16:00*
-
-据越通社报道， 12月25日上午，党中央政治局、党中央书记处同祖国阵线和中央各群众团体党委常委会在河内举行工作会议，总结2026年民情及群众工作情况。党中央总书记、国家主席苏林主持会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_25%2Fpotal-bo-chinh-tri-ban-bi-thu-lam-viec-voi-ban-thuong-vu-dang-uy-dan-van-mat-tran-va-cac-doan-the-trung-uong-9245741-1-4383-5228.jpeg&q=75"></div><p align="center"><em>会议现场。</em></p>
-
-党中央总书记、国家主席苏林代表党中央政治局、党中央书记处在会议总结讲话中强调，2026年，随着国家经济保持高增长，人民的物质和精神生活持续改善；人民对党、国家以及国家发展前景的信心不断增强；爱国精神与奋发向上的渴望得到充分彰显。
-
-然而，各级党委、党组织和国家机关必须经常反躬自省，检视自身各项方针政策及组织实施情况；同时，切实做好政策宣传与解读工作，使人民群众充分理解、认同并支持政策的落地执行。
-
-关于群众工作，苏林总书记、国家主席表示，党中央政治局、党中央书记处高度评价2026年整个政治体系在群众工作中付出的努力和取得的成效，其中包括民运、祖国阵线及各群众团体系统发挥的重要作用。上述机关在健全组织架构、创新工作方式、凝聚人民群众、关爱民生、帮扶困难群体等方面作出了不懈努力，为国家整体成就作出了积极贡献。
-
-苏林总书记、国家主席指出，面对民情发生的深刻变化，整个政治体系尤其是民运、祖国阵线及各群众团体机关的群众工作必须作出与之相适应的革新；必须切实克服形式主义、行政化、脱离实际、脱离群众等弊端；绝不能让工作内容和方式滞后于社会的快速变革。
-
-关于2027年及今后工作任务，党中央政治局、党中央书记处明确指出，必须大力革新群众工作思维。不仅要切实做好将方针政策送到人民群众身边的工作，还要切实将生活实践、人民群众的智慧、心声和愿望融入方针政策的制定过程；要更加深入地了解群众、更多地倾听群众、更好地关爱群众，并充分发挥人民当家作主的权利。
-
-要不断提升民情研究、评估和预测能力；必须及早发现新出现的问题、政策中的不足以及人民生活中的困难，及时提出参谋意见并予以解决，切忌等到问题变得复杂化才予以重视。
-
-苏林总书记、国家主席强调，要推动群众工作深入基层，聚焦解决人民群众切身利益问题。要特别关心困难群体、弱势群体和易受伤害群体，在国家发展进程中不让任何人掉队；必须从根本上解决消极的思想问题和社会情绪。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_25%2Fpotal-bo-chinh-tri-ban-bi-thu-lam-viec-voi-ban-thuong-vu-dang-uy-dan-van-mat-tran-va-cac-doan-the-trung-uong-9245741-2-800.jpeg&q=75"></div>
-
-苏林总书记、国家主席致辞。
-
-党中央政治局、党中央书记处要求，切实革新民运、祖国阵线及各群众团体机关的工作内容和方式；履行好代表和维护人民群众正当、合法权益的职能；创造有利条件，让人民群众更加广泛、更加切实地参与国家及社会共同事务。
-
-关于当前急需开展的工作，党中央政治局、党中央书记处要求中央民运、祖国阵线及各群众团体党委领导指导革新民情掌握、评估与报告机制；梳理并确定2027年需集中解决的人民群众最重大、最紧迫问题；全面梳理祖国阵线及各群众团体的工作内容、活动方式、竞赛运动及各项号召活动；同步完善与民运、祖国阵线工作相关的体制和组织机构，确保从中央到基层的高度统一。
-
-党中央政治局、党中央书记处责成中央民运、祖国阵线及各群众团体党委同各有关机关协调，将上述任务细化至实践中，并切实有效开展实施。
-
-標籤：苏林、党中央政治局、党中央书记处、祖国阵线、群众工作、国家经济、人民生活、政策宣传、民运、民生
-
-
----
 ### 胡志明市自12月30日起将迎来新一轮酷热天气
 
 *2026-12-28 19:52｜福文*
 
 胡志明市及南部东区即将迎来新一轮高温酷热天气，最高气温可达35至36摄氏度，并持续多日。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_28/nang-8578-1077jpeg-3531jpeg-8534.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fnang-8578-1077jpeg-3531jpeg-8534.jpg&q=75"></div>
 
 12月28日下午，南部气象水文台发出预报称，自12月30日起，胡志明市及南部东区可能步入下一轮高温天气。预计即将到来的这轮高温最高气温将维持在35至36度之间。
 
@@ -2696,7 +2610,7 @@ quangcaohoavan09@gmail.com;
 
 据越通社报道，2026年，越南职能部门共查处走私、商业欺诈及假冒伪劣商品违法案件152019起，同比增长23.08%。其中，假冒商品及侵犯知识产权案件大幅增加，同比增长111.32%。与此同时，利用数字平台实施违法活动的手段日趋隐蔽，给监管和执法工作带来新的挑战。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075322-7839.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>金瓯省职能部门加强对当地药品、化妆品及保健食品的检查。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075322-7839.jpg&q=75"></div><p align="center"><em>金瓯省职能部门加强对当地药品、化妆品及保健食品的检查。图自越通社</em></p>
 
 上述数据是在越南国家打击走私、商业欺诈及假冒伪劣商品指导委员会12月28日举行的2026年工作总结暨2027年任务部署全国视频会议上公布的。
 
@@ -2786,7 +2700,7 @@ quangcaohoavan09@gmail.com;
 
 12月28日，共青年胡志明市市委公布了2026年22名“胡志明市模范年轻公民”名单。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Flanh-dao-tphcm-chup-hinh-cung-cac-cong-dan-tre-tieu-bieu-tphcm-nam-2025-chuong-trinh-vinh-danh-cong-dan-tre-tieu-bieu-tphcm-duoc-to-chuc-vao-ngay-1-1-hang-nam-8020.jpg&q=75"></div><p align="center"><em>胡志明市领导与2025年“胡志明市模范年轻公民”合影留念。“胡志明市模范年轻公民”表彰活动于每年1月1日举行。示意图：越勇</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/lanh-dao-tphcm-chup-hinh-cung-cac-cong-dan-tre-tieu-bieu-tphcm-nam-2025-chuong-trinh-vinh-danh-cong-dan-tre-tieu-bieu-tphcm-duoc-to-chuc-vao-ngay-1-1-hang-nam-8020.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市领导与2025年“胡志明市模范年轻公民”合影留念。“胡志明市模范年轻公民”表彰活动于每年1月1日举行。示意图：越勇</em></p>
 
 根据公布的名单，获表彰的22名模范年轻公民涵盖科学研究、创新、学习、国防安全、文化、体育及医疗卫生等多个领域。表彰大会预计将于2027年1月1日举行。上述杰出代表是由评委会从全市78个单位推荐的167份正式申报材料中层层遴选、严格评议产生。
 
@@ -2804,13 +2718,13 @@ quangcaohoavan09@gmail.com;
 
 12月28日下午，林同省职能力量正在加紧调查发生在该省绥德乡的爆炸事故原因。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fanh-hien-truong-xay-ra-vu-viec-2613.jpg&q=75"></div><p align="center"><em>事发现场画面。图：通讯员</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/anh-hien-truong-xay-ra-vu-viec-2613.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>事发现场画面。图：通讯员</em></p>
 
 据初步消息，同日上午9时左右，绥德乡布姆布兰-亚卢村一间民宅突发剧烈爆炸，导致从事挖掘机驾驶员的33岁男子H.V.Đ.（籍贯北宁市，暂住林同省广新乡1村）当场死亡。
 
 斯次爆炸还导致42岁房主Y.L以及43岁男子T.Đ.T.（寓居广新乡1村）受伤。目前，两名伤者已被紧急送往医院救治。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F1-no-lam-dong-7996-9453.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/1-no-lam-dong-7996-9453.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿职能机关封锁爆炸事故现场。图：通讯员
 
@@ -2830,11 +2744,11 @@ quangcaohoavan09@gmail.com;
 
 12月28日上午，胡志明市人委会与胡志明市交通工程投建项目管委会（简称交通工程管委会）为环市三路胡志明市段项目的胡志明市环市三路主线17公里路段（从胡志明市—隆城—油曳高速公路交汇处到新万交汇处路段）举行通车仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075304-5015.jpg&q=75"></div><p align="center"><em>12月28日上午，代表们为环市三路17公里路段通车举行剪彩仪式。图片：黄朝</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075304-5015.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日上午，代表们为环市三路17公里路段通车举行剪彩仪式。图片：黄朝</em></p>
 
 出席仪式的有：党中央委员、胡志明市委副书记、胡志明市人委会主席黎国锋；党中央委员、胡志明市人民议会主席武文明；胡志明市委副书记阮生日新、邓明通；市委常委、胡志明市人委会副主席黄原营；市委常委、胡志明市委宣教处主任裴青仁，以及胡志明市和同奈市各厅、部门领导代表。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075305-799.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075305-799.jpg?w=800&ssl=1&quality=75"></div>
 
 胡志明市人委会主席黎国锋与胡志明市委副书记邓明通出席通车仪式。图片：黄朝
 
@@ -2842,7 +2756,7 @@ quangcaohoavan09@gmail.com;
 
 该路段投入运营后，将有助于分担现有超负荷道路的交通流量，形成连接胡志明市与隆城国际机场及东北面工业区的快速便捷交通走廊；同时扩大城市发展空间，加强区域互联互通，为胡志明市未来几年继续保持地区生产总值（GRDP）10%以上的增长速度注入新动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075306-2694.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075306-2694.jpg?w=800&ssl=1&quality=75"></div>
 
 环市三路主线17公里路段建成通车，有助于缓解区域交通压力。图片：黄朝
 
@@ -2852,7 +2766,7 @@ quangcaohoavan09@gmail.com;
 
 经过3年多施工，此次正式通车的胡志明市环市三路主线长约17公里，采用高架道路设计，设有4车道，通行时速为80公里。该路段途经隆长坊、隆福坊、隆平坊及东和坊，起点连接仁泽桥，终点连接美福—新万公路。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075307-387.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075307-387.jpg?w=800&ssl=1&quality=75"></div>
 
 从高空俯瞰环市三路全线。图片：黄雄
 
@@ -2876,7 +2790,7 @@ quangcaohoavan09@gmail.com;
 
 12月28日，《西贡解放报》与西贡供水总公司（SAWACO）联合举办“供水行业数字化转型：触达便民服务，开启数字未来”座谈会。此次活动彰显了双方携手将科技带入每一户居民、共同建设智能、安全及可持续供水系统的承诺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_28%2F2aobormal3emu91epwswchjg7oeuvqyst1z0b14y-1-8955jpg-8765.jpg&q=75"></div><p align="center"><em>各位代表在《西贡解放报》大楼出席“供水行业数字化转型：触达便民服务，开启数字未来”座谈会。图：黄雄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_28/2aobormal3emu91epwswchjg7oeuvqyst1z0b14y-1-8955jpg-8765.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>各位代表在《西贡解放报》大楼出席“供水行业数字化转型：触达便民服务，开启数字未来”座谈会。图：黄雄</em></p>
 
 在座谈会开幕致辞中，《西贡解放报》副总编辑范文长表示，此次座谈会对于具体落实SAWACO 2025—2030年任期党部大会决议，以及“2025—2030年提升客户服务质量”计划具有切实意义。
 
@@ -2884,7 +2798,7 @@ quangcaohoavan09@gmail.com;
 
 SAWACO副总经理阮文登认为，在胡志明市大力推进智慧城市、数字政府和数字经济建设的背景下，数字化转型已成为必然要求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbcgmbliv%2F2026_12_28%2F2aoborma9hnvhwymc6npfkuosnnpqzweqdn1vw2q-5449.jpg.webp&q=75"></div><p align="center"><em>SAWACO副总经理阮文登在“供水行业数字化转型：触达便民服务，开启数字未来”座谈会上发言。图：黄雄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bcgmbliv/2026_12_28/2aoborma9hnvhwymc6npfkuosnnpqzweqdn1vw2q-5449.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>SAWACO副总经理阮文登在“供水行业数字化转型：触达便民服务，开启数字未来”座谈会上发言。图：黄雄</em></p>
 
 ﻿SAWACO副总经理阮文登在“供水行业数字化转型：触达便民服务，开启数字未来”座谈会上发言。图：黄雄
 
@@ -2894,7 +2808,7 @@ SAWACO不仅推进内部流程数字化，还对服务处理时限作出具体�
 
 该单位还定期检查并优化繁琐手续。特别是，将各项服务整合到客户服务应用程式后，民众无需前往分支机构，即可轻松办理登记、提交申请并在线查询办理进度，从而节省时间和费用，提高办事透明度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbcgmbliv%2F2026_12_28%2F2aoborma6iggzbtzbuusm2761xftyqsrsdtlura8-368.jpg.webp&q=75"></div><p align="center"><em>《西贡解放报》副总编辑范文长和副总编辑范氏云英向出席座谈会的嘉宾赠花致谢。图：黄雄</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bcgmbliv/2026_12_28/2aoborma6iggzbtzbuusm2761xftyqsrsdtlura8-368.jpg.webp"></div><p align="center"><em>《西贡解放报》副总编辑范文长和副总编辑范氏云英向出席座谈会的嘉宾赠花致谢。图：黄雄</em></p>
 
 ﻿《西贡解放报》副总编辑范文长和副总编辑范氏云英向出席座谈会的嘉宾赠花致谢。图：黄雄
 
@@ -2930,7 +2844,7 @@ SAWACO不仅推进内部流程数字化，还对服务处理时限作出具体�
 
 *2026-12-27 20:50*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-hai-phong-cuu-nan-thanh-cong-10-thuyen-vien-gap-nan-o-khu-vuc-bien-bach-long-vi-9248768-390.jpg&q=75"></div><p align="center"><em>白龙尾边防哨所派出人员和船只接应，将渔船及10名船员安全拖带进岛。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-hai-phong-cuu-nan-thanh-cong-10-thuyen-vien-gap-nan-o-khu-vuc-bien-bach-long-vi-9248768-390.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>白龙尾边防哨所派出人员和船只接应，将渔船及10名船员安全拖带进岛。图自越通社</em></p>
 
 据越通社报道，据海防市边防部队指挥部消息，白龙尾边防哨所近日同有关职能部门配合，在白龙尾岛海域及时营救了一艘遇险渔船上的10名船员。
 
@@ -2945,3 +2859,67 @@ SAWACO不仅推进内部流程数字化，还对服务处理时限作出具体�
 随后，白龙尾边防哨所派出人员和船只接应，将渔船及10名船员安全拖带进岛。抵达后，有关职能部门协助开展抽水排涝、安全锚泊、核查受损情况以制定修复方案，并对船员提供协助。
 
 標籤：白龙尾岛、渔船遇险、船员获救、海防市边防部队、白龙尾边防哨所、海上事故、海上风浪达7至8级、海上紧急求救、越南海军第一区、海警第一区
+
+
+---
+### 12月28日上午 胡志明市继续降温，天气微凉
+
+*2026-12-27 20:08｜福文*
+
+据南部气象水文台称，冷空气已经并正在向南方深入扩散，导致南部地区最低气温较前数天下降1至2摄氏度。
+
+气象部门预测，明天（12月28日），南部地区大范围天气晴朗，最高气温普遍为31至34摄氏度。然而，受增强冷空气向南深入扩散影响，晚间及明日清晨气温仍将维持在较低水平。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/du-bao-thoi-tiet-6747.jpeg?w=800&ssl=1&quality=75"></div>
+
+胡志明市市民清晨穿上外套。图：黄朝
+
+气象部门认为，12月28日清晨，胡志明市及东区气温可能较12月27日清晨再下降1摄氏度，凉意将更加明显。白天虽然天气晴朗，但最高气温较前数天下降，天气将更加舒适。
+
+预测12月28日清晨，胡志明市及东区最低气温为20至24摄氏度，东区北面局部地区低于20摄氏度；西区普遍为22至25摄氏度。
+
+气象部门提醒民众，尤其是南部东区居民，清晨和夜间外出时应主动做好保暖措施，特别是高龄人和儿童。民众外出时宜准备薄外套，避免身体受寒。
+
+国家气象水文预报中心预测，下周初北部地区大范围寒冷天气仍将持续。在河内，清晨最低气温普遍为11至13摄氏度，中午最高气温为18至19摄氏度。下周，北部多日天气晴朗、干燥。从12月30日前后起，北部地区气温将有所回升，但升温趋势较为缓慢。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/du-bao-thoi-tiet-1-1430.jpg?w=800&ssl=1&quality=75"></div>
+
+12月27日上午，河内天空出现奇特的云带。图：阮清春
+
+南部气象水文台警示，12月28日，南部地区各河流及涌渠的潮汛仍处于较高水平，可能导致低洼地区受淹。
+
+国家气象水文预报中心还表示，12月27日，位于胡志明市的头顿海洋气象站记录到最高水位4.4米，出现在凌晨2时15分。从12月27日傍晚至12月28日，头顿站的水位可能升至4.3至4.35米（正常水位为3.5至3.7米）。
+
+標籤：胡志明市降温、南部冷空气、天气预报、胡志明市、清晨夜间防寒、东区北面、南部东区、国家气象水文预报中心、南部气象水文台、西区
+
+
+---
+### 越南正式实施暂缓出境新政策
+
+*2026-12-27 19:56*
+
+越南税务局212月5日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026号决议。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-9247432-1-9541.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>乘客在机场办理手续。图自越通社</em></p>
+
+据越通社报道，越南税务局25日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026号决议。
+
+值得注意的是，该决议允许在满足规定条件的情况下终止留存满10年及以上的税号效力；同时对部分人员暂停或临时解除暂缓出境措施，其中包括个人信息被冒用用于注册经营的情况。
+
+关于纳税申报表、发票、行政处罚及终止留存满10年及以上税号效力的政策，适用于截至2026年10月23日经税务机关确认已停止经营但尚未办理税号注销手续，或未在注册地址开展经营的纳税人。
+
+据此，适用对象在未产生纳税义务的计税期间无需提交纳税申报表；同时，若在相应期间实际未使用发票，则无需针对2022年7月1日之前的报告期编制并提交发票报告。
+
+在行政处罚方面，对于自决议生效之日起至2028年6月30日止发生的违法行为，采取申报法缴税的个体工商户和经营个人按现行规定罚款金额的15%处罚；其余自决议生效至2027年6月30日按现行标准的30%处罚，2027年7月1日至2027年12月31日按50%处罚，2028年1月1日至2028年6月30日按70%处罚。减罚政策不适用于偷税、税收欺诈行为。
+
+在暂缓出境措施方面，该决议提出了以下两项重点政策。
+
+第一，个人如已向公安机关举报、报案称其个人信息被冒用或非法用于税务登记、设立个体工商户、企业或合作社，在税务管理机关收到公安机关受理通知后，将予以考虑暂停适用或临时解除暂缓出境措施。
+
+第二，至2028年6月30日止，税务管理机关对欠缴本金税款低于规定门槛的部分情形暂停适用暂缓出境措施：经营个人、个体工商户的门槛为低于5000万越盾；已被通知未在注册地址开展经营的企业、合作社及合作社联合会的门槛为低于5亿越盾。对于出境赴海外定居的越南公民，或从越南出境前的海外定居越南人，适用的欠缴本金税款门槛为低于5000万越盾。
+
+值得注意的是，自决议生效实施之日起180天内，税务管理机关将暂停适用暂缓出境措施，以便对尚未履行纳税义务的海外定居越南人个人纳税义务进行核查比对，其中也包括欠缴本金税款达5000万越盾及以上的情形（存在偷税、税收欺诈行为的除外）。
+
+第51/2026号决议自签署之日起生效。相关政策适用至2028年6月30日止，依据决议过渡性规定继续处理的情形除外。
+
+標籤：越南税务局、第51号决议、暂缓出境政策、税收管理、纳税人、税号、海外定居越南人纳税义务、欠税金额、税务行政违法、税收欺诈

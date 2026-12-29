@@ -30,7 +30,7 @@ The author says someone tried to take out a $1,000 loan using her ID details, bu
 ---
 ### Police blame 'antisocial jet ski behaviour' for deaths as victim remembered
 
-*2026-12-29 01:58｜Costa Haritos and Kate Ashton*
+*2026-12-29 01:58｜Costa Haritos, Kate Ashton, and Olivia Sanders*
 
 A 66-year-old man who died after being hit by a jet ski while swimming at Melbourne's Altona Beach has been identified as Walid Akoumi.
 

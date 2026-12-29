@@ -46,19 +46,27 @@ The Russian president claimed a technical error was responsible for the incursio
 
 
 ---
+### Special educational needs reform rollout 'patchy', minister says
+
+*2026-12-29 03:11*
+
+Councils say a "chronic short supply" of speech and language therapists could undermine the plans.
+
+
+---
+### Be vigilant for end-of-year heart attack spike, NHS warns
+
+*2026-12-29 03:21*
+
+NHS warns festive period seems to increase risk - and sets out the signs to look out for.
+
+
+---
 ### British couple in Iran sign letter appealing for help
 
 *2026-12-28 18:24*
 
 The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.
-
-
----
-### Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh
-
-*2026-12-28 10:58*
-
-Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.
 
 
 ---
@@ -86,14 +94,6 @@ England will need to make history to win the second Test against South Africa af
 
 
 ---
-### Man accused of teen's murder appears in court
-
-*2026-12-28 12:02*
-
-Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.
-
-
----
 ### VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027
 
 *2026-12-29 01:44*
@@ -110,11 +110,11 @@ Hasina’s failed homecoming exposes India’s risky bet on the Awami League and
 
 
 ---
-### Why the pressure on Burnham to deliver will ratchet up in 2027
+### How Canada is turning its cultural hits into a soft power play
 
-*2026-12-28 14:56*
+*2026-12-29 00:08*
 
-The prime minister has announced his plans for the next 10 years - but what about the next 12 months?
+From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.
 
 
 ---
@@ -131,6 +131,22 @@ Lack of end-of-life rural hospital care cost Eileen Jones time with her husband,
 *2026-12-28 11:14*
 
 Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.
+
+
+---
+### Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh
+
+*2026-12-28 10:58*
+
+Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.
+
+
+---
+### Man accused of teen's murder appears in court
+
+*2026-12-28 12:02*
+
+Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.
 
 
 ---
@@ -171,22 +187,6 @@ Dare To closed down in January 2026 after safety concerns were aired to Bristol 
 *2026-12-28 16:05*
 
 Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.
-
-
----
-### Colder air to return to UK this week with chances for snow
-
-*2026-12-28 03:12*
-
-After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.
-
-
----
-### Public sector workers can't afford pay cuts, TUC leader warns
-
-*2026-12-28 04:29*
-
-Paul Nowak told the BBC that the PM would fail to give employees promised "breathing space", unless he "put more money on the pockets of working people".
 
 
 ---

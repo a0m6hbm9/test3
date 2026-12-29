@@ -124,11 +124,19 @@
 
 
 ---
+### 柯嵐︰促進社會中華文化認同和國家認同
+
+*2026-12-29 11:13｜澳廣視 TDM（澳門廣播電視）*
+
+社會文化司司長柯嵐在《新安全》澳門專刊發表署名文章表示，社會文化範疇以教育築基、文化鑄魂，將促進全社會尤其是青少年的中華文化認同和國家認同作為維護國家安全的核心目標，持續在實踐中探索前行。
+
+
+---
 ### 尼日利亞村莊受襲18死
 
 *2026-12-29 11:10｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F96c8aa6755d3a742d7fedcce844174aa.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/96c8aa6755d3a742d7fedcce844174aa.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 尼日利亞西北部扎姆法拉州有村莊遭武裝分子襲擊，造成至少 18人死亡，多人受傷送院。
 
@@ -198,11 +206,11 @@
 
 *2026-12-29 10:26｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F76f6505e3ea547365a1040691484ba43.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/76f6505e3ea547365a1040691484ba43.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F28c48d698fb47ac53307d0f92e0af53c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/28c48d698fb47ac53307d0f92e0af53c.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F78cb8976ee88221caf620cbfad8896e7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/78cb8976ee88221caf620cbfad8896e7.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 人才培養考證激勵計劃即日起至明年(2027年) 3月 31日接受申請，合資格申請人為今年期間考獲證照的澳門居民。總獎勵名額增至 1,210個，獎勵目錄包括外語能力測試、行業導向認證考試、現代金融人才專業認證及資訊技術人才專業認證，其中現代金融人才獎勵金最高升至 1萬元，資訊技術人才獎勵金最高升至 6,000元。
 
@@ -214,7 +222,7 @@
 
 *2026-12-29 09:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8eeceac45f947e50d51635a373175184.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8eeceac45f947e50d51635a373175184.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美軍中央司令部表示已摧毀 1艘伊朗無人艇，懷疑試圖在霍爾木茲海峽布設水雷。軍方稱，伊朗革命衛隊週一 (28日) 在中部沿海投放無人艇後，被美軍精確制導彈藥擊毀；伊朗未有回應。
 
@@ -228,7 +236,7 @@
 
 *2026-12-29 09:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fca6507b54d1e18990cf644402f21568c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ca6507b54d1e18990cf644402f21568c.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美國政府將中國晶片製造商長鑫存儲剔出“中國軍事企業名單”，不再認定為涉軍企業。
 
@@ -242,7 +250,7 @@
 
 *2026-12-29 08:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F247eb857c106176465c2edc50ecc0d06.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/247eb857c106176465c2edc50ecc0d06.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 聯合國安理會今日 (29日) 稍後將召開緊急會議，討論美國軍事襲擊古巴事宜。
 
@@ -992,7 +1000,7 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 *2026-12-28 16:10｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6805aaacc712c33bc014453362578110.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6805aaacc712c33bc014453362578110.jpg&q=75"></div>
 
 (澳門電台消息) 警察總局金融情報辦公室協調跨部門反清洗黑錢及反恐怖融資工作小組，以“中國澳門”會員名義組團赴馬來西亞吉隆坡參與“亞太反洗錢組織”案件特徵工作坊，了解其他司法管轄區的實際執法及監管經驗，掌握打擊清洗黑錢、恐怖融資及擴散融資的國際標準與最新趨勢，完善風險評估及執法監管。
 
@@ -1032,7 +1040,7 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 *2026-12-28 15:31｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/45a73c34ee3d0e44e1c681697651af40.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F45a73c34ee3d0e44e1c681697651af40.jpg&q=75"></div>
 
 (澳門電台消息) 財政局表示，就廉政公署今日( 28日)公佈財政局一名負責稅務稽查的工作人員涉嫌不法查閱居民的稅務及個人聯絡資料的個案，財政局高度重視並依法嚴肅跟進，全力配合司法機關的後續工作。
 
@@ -1048,7 +1056,7 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 *2026-12-28 15:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/98182944d5ec10a77c6521bcd3dc3b0c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F98182944d5ec10a77c6521bcd3dc3b0c.jpg&q=75"></div>
 
 (澳門電台消息) 美國總統特朗普稱對古巴無人機和導彈項目發動打擊。
 
@@ -1136,7 +1144,7 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 *2026-12-28 14:48｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7b616f3b046ea080e5003c2e71efb098.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7b616f3b046ea080e5003c2e71efb098.jpg&q=75"></div>
 
 (澳門電台消息) 橫琴粵澳深合區執委會官網顯示，廣東省橫琴辦主任陳小鋒已任深合區執委會副主任，同時兼任深合區管委會秘書長。(譚偉浩 黃翠婷)
 
@@ -1154,7 +1162,7 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1f7887f5b586336228d3876334433eb6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cb569fdf060cd6ac00f2d4c69398461e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcb569fdf060cd6ac00f2d4c69398461e.jpg&q=75"></div>
 
 (澳門電台消息) 英格蘭超級足球聯賽，曼聯主場 2:0擊敗諾定咸森林，拿到今季第 3場勝利後，暫時脫離降班區。榜首阿仙奴作客水晶宮遭逼和 1:1。車路士作客 3:1撃敗高雲地利，祖基拉上演帽子戲法。
 
@@ -1374,13 +1382,13 @@ NBA常規賽，聖安東尼奧馬刺在主將雲班亞馬缺陣下，主場 132:
 
 *2026-12-28 12:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/eca2249834a1350db31c9f74ed2b50dc.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feca2249834a1350db31c9f74ed2b50dc.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/45cb29b7b52a4f60a5adcf8962f6178e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F45cb29b7b52a4f60a5adcf8962f6178e.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/90fde76c6c03bb29bb94ba7bf6143baa.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F90fde76c6c03bb29bb94ba7bf6143baa.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4d6d5bdf7855cf71af9e0cb56f604959.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4d6d5bdf7855cf71af9e0cb56f604959.jpg&q=75"></div>
 
 (澳門電台消息) 保安司司長陳子勁在《新安全》雜誌澳門專刊發表題為“護國守澳 忠廉實幹 以高水平安全護航高質量發展”的署名文章，指出安全是發展的基石、平安是民生的福祉，今年 ( 2026年)是國家“十五五”規劃與澳門“三五”規劃開局之年，保安範疇在行政長官領導下全面貫徹總體國家安全觀，立足防範化解各類重大風險，推動實現高水平安全與高質量發展的良性互動，切實履行“護國守澳”使命。
 
@@ -1505,19 +1513,3 @@ NBA常規賽，聖安東尼奧馬刺在主將雲班亞馬缺陣下，主場 132:
 特朗普接受霍士新聞電話訪問時稱，不滿古巴製造導彈和無人機，但拒絶談論可能對古巴採取軍事行動的具體細節。
 
 另外，特朗普在訪問中亦談及以色列和伊朗問題。對於以色列上週六 (26日)夜間空襲黎巴嫩貝魯等，擊斃真主黨參謀長伊薩，特朗普表示支持。(鄭婉英 鄭家賜)
-
-
----
-### 塞爾維亞總統選舉大學教授薩伊契奇獲勝
-
-*2026-12-28 11:26｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0f56754cd279d0c955420209879defea.jpg&q=75"></div>
-
-(澳門電台消息) 塞爾維亞總統選舉，學生運動陣營推舉的大學教授薩伊契奇獲勝。
-
-塞爾維亞選委會網站顯示，點票接近完成，由“學生再次獲勝”公民團體推舉的貝爾格萊德大學化學教授薩伊契奇得票率逾 84%，大幅拋離 2名對手、社會黨主席達契奇及塞爾維亞力量運動領導人卡里奇。外電報道，選舉投票率約 33.2%，遠低於 10月國會大選。
-
-薩伊契奇向支持者發表講話，強調與周邊國家保持良好關係的重要性，又稱塞爾維亞願與全球主要國家坦誠對話合作。
-
-塞爾維亞前總統武契奇 9月辭職，在10月的國會選舉中落敗，由反腐學生運動發起的“學生名單”在國會佔絕對多數，相關政治力量組成“學生再次獲勝”公民團體，提名薩伊契奇參選總統，武契奇所屬的前進黨抵制選舉。 (梁舒婷 鄭婉英)

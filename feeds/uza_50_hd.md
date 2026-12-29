@@ -260,21 +260,21 @@
 
 
 ---
-### 乌兹别克斯坦正从原料销售国转变为成品和民族品牌出口国
-
-*2026-12-25 13:25｜Sherzod Isayev*
-
-沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表的咨文继续进行。
-
-
----
 ### 金融时报: 欧元可能创下十年来的最大跌幅
 
 *2026-12-23 12:58｜Sherzod Isayev*
 
 伊朗战争和法国债券抛售引发的通胀恐慌，使欧元区经济前景受到质疑。就这样，欧元兑美元正经历十多年来最大的年度跌幅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F29%2F18%2F44%2F3S92wVqFEAWjxW7Z51Pnb8GhaqDFgpC2_low.jpg&q=75"></div><p align="center"><em>德国和其他五个国家赞成削减欧盟预算</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/29/18/44/3S92wVqFEAWjxW7Z51Pnb8GhaqDFgpC2_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>德国和其他五个国家赞成削减欧盟预算</em></p>
+
+
+---
+### 乌兹别克斯坦正从原料销售国转变为成品和民族品牌出口国
+
+*2026-12-25 13:25｜Sherzod Isayev*
+
+沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表的咨文继续进行。
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T02:58:07+00:00</updated>
+  <updated>2026-12-29T03:21:17+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -71,6 +71,26 @@
     <published>2026-12-28T20:03:17+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqn00l7z008zo</id>
+    <title>Special educational needs reform rollout 'patchy', minister says</title>
+    <updated>2026-12-29T03:11:34+00:00</updated>
+    <content type="html"><![CDATA[<p>Councils say a "chronic short supply" of speech and language therapists could undermine the plans.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqn00l7z008zo"/>
+    <summary>Councils say a "chronic short supply" of speech and language therapists could undermine the plans.</summary>
+    <published>2026-12-29T03:11:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo</id>
+    <title>Be vigilant for end-of-year heart attack spike, NHS warns</title>
+    <updated>2026-12-29T03:21:17+00:00</updated>
+    <content type="html"><![CDATA[<p>NHS warns festive period seems to increase risk - and sets out the signs to look out for.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo"/>
+    <summary>NHS warns festive period seems to increase risk - and sets out the signs to look out for.</summary>
+    <published>2026-12-29T03:21:17+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o</id>
     <title>British couple in Iran sign letter appealing for help</title>
     <updated>2026-12-28T18:24:06+00:00</updated>
@@ -79,16 +99,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o"/>
     <summary>The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.</summary>
     <published>2026-12-28T18:24:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm755z9y31plo</id>
-    <title>Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh</title>
-    <updated>2026-12-28T10:58:53+00:00</updated>
-    <content type="html"><![CDATA[<p>Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm755z9y31plo"/>
-    <summary>Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.</summary>
-    <published>2026-12-28T10:58:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c65yyv74y2vqo</id>
@@ -121,16 +131,6 @@
     <published>2026-12-28T16:06:35+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c94gg365ge5eo</id>
-    <title>Man accused of teen's murder appears in court</title>
-    <updated>2026-12-28T12:02:11+00:00</updated>
-    <content type="html"><![CDATA[<p>Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c94gg365ge5eo"/>
-    <summary>Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.</summary>
-    <published>2026-12-28T12:02:11+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm8e00xw37lno</id>
     <title>VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027</title>
     <updated>2026-12-29T01:44:59+00:00</updated>
@@ -151,14 +151,14 @@
     <published>2026-12-29T00:02:30+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6702ldj0r45o</id>
-    <title>Why the pressure on Burnham to deliver will ratchet up in 2027</title>
-    <updated>2026-12-28T14:56:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The prime minister has announced his plans for the next 10 years - but what about the next 12 months?
+    <id>https://www.bbc.co.uk/news/articles/ckwy99w40rrjo</id>
+    <title>How Canada is turning its cultural hits into a soft power play</title>
+    <updated>2026-12-29T00:08:40+00:00</updated>
+    <content type="html"><![CDATA[<p>From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6702ldj0r45o"/>
-    <summary>The prime minister has announced his plans for the next 10 years - but what about the next 12 months?</summary>
-    <published>2026-12-28T14:56:00+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckwy99w40rrjo"/>
+    <summary>From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.</summary>
+    <published>2026-12-29T00:08:40+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvze72gk09n2o</id>
@@ -179,6 +179,26 @@
     <link href="https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o"/>
     <summary>Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.</summary>
     <published>2026-12-28T11:14:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm755z9y31plo</id>
+    <title>Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh</title>
+    <updated>2026-12-28T10:58:53+00:00</updated>
+    <content type="html"><![CDATA[<p>Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm755z9y31plo"/>
+    <summary>Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.</summary>
+    <published>2026-12-28T10:58:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c94gg365ge5eo</id>
+    <title>Man accused of teen's murder appears in court</title>
+    <updated>2026-12-28T12:02:11+00:00</updated>
+    <content type="html"><![CDATA[<p>Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c94gg365ge5eo"/>
+    <summary>Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.</summary>
+    <published>2026-12-28T12:02:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o</id>
@@ -229,26 +249,6 @@
     <link href="https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o"/>
     <summary>Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.</summary>
     <published>2026-12-28T16:05:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/weather/articles/cm788w68y0vdo</id>
-    <title>Colder air to return to UK this week with chances for snow</title>
-    <updated>2026-12-28T03:12:53+00:00</updated>
-    <content type="html"><![CDATA[<p>After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cm788w68y0vdo"/>
-    <summary>After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.</summary>
-    <published>2026-12-28T03:12:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9n77mk86jr7o</id>
-    <title>Public sector workers can't afford pay cuts, TUC leader warns</title>
-    <updated>2026-12-28T04:29:56+00:00</updated>
-    <content type="html"><![CDATA[<p>Paul Nowak told the BBC that the PM would fail to give employees promised "breathing space", unless he "put more money on the pockets of working people".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9n77mk86jr7o"/>
-    <summary>Paul Nowak told the BBC that the PM would fail to give employees promised "breathing space", unless he "put more money on the pockets of working people".</summary>
-    <published>2026-12-28T04:29:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>

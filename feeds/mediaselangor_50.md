@@ -1,3 +1,43 @@
+### 特朗普突转态 称台湾是”中国一部分“
+
+*2026-12-29 03:45｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/5f44f2386020600005252598be19b3c0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普突转态 称台湾是”中国一部分“</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7bde1e248160aff2cba62a0acbe4c64a.jpg?w=800&ssl=1&quality=75"></div>
+
+（华盛顿29日讯）美国总统特朗普周日（27日）将台湾称为“中国的一部分”，而这一表态与美国长期以来，在台湾问题及对华政策上的立场相悖。
+
+特朗普在其社交平台“真相社交”（Truth Social）上，发表上述言论，当时他正批评一项旨在阻止中国获取先进人工智能（AI）芯片的法案，并表示自己不打算签署该法案。
+
+据路透社报道，他在帖文中写道：“记住，几乎所有的芯片都是在中国（台湾！）制造的。”
+
+他认为，该法案（即便总统不签署，10天后也会自动生效成为法律）将对美中关系，造成“严重损害”。
+
+此外，美国新闻网站Axios和《华尔街日报》周日报道，特朗普近日曾向一些共和党议员发出警告，称若切断中国所需的AI芯片供应，这项新法律将使中国“不可避免地”对台湾发动入侵。
+
+台湾最知名的企业——台积电（TSMC），为全球最大的芯片代工制造商。
+
+对此，台湾外事部门昨日发声明称，相关错误言论对于台美双方共同确保AI民主供应链中的全球领导地位，毫无助益。
+
+声明强调，台湾与中国互不隶属，中国从未统治过台湾。
+
+台北与华盛顿之间长期且密切的伙伴关系，是抵御北京方面威胁，即北京通过“威权扩张主义”破坏区域和平与全球繁荣的“最关键威慑力量”。
+
+该部表示，台湾已扩大在美国的投资，并有能力，也有意愿维护这种共生关系。
+
+中国外交部发言人毛宁则表示，台湾问题属于中国内政，她重申“一个中国原则”，称这是中国与美国发展双边关系的基础。
+
+毛宁在例行记者会上表示：“美方应当恪守一个中国原则和中美三个联合公报，慎重处理台湾问题。”
+
+白宫和美国国务院未立即回应置评请求，自1979年与中国恢复外交关系以来，美国政府一直奉行所谓的“一个中国”政策，但对于台湾的主权问题，美方并未采取明确的官方立场。
+
+美国与这一处于独立治理状态的岛屿，保持着密切的非官方关系，并多次重申反对任何改变两岸现状的行为，如今年初亦是如此；此外，华盛顿更是台湾主要的武器供应方。
+
+標籤：特朗普、台湾、中国
+
+
+---
 ### 雪州垃圾处理空间有限 废料转能源厂成可行方案
 
 *2026-12-29 03:31｜Dewi Abdul Rahman*
@@ -6,7 +46,7 @@
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0c103964203a47e8171ed293c9082841.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州垃圾处理空间有限 废料转能源厂成可行方案</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F16deb8f39cb8411e35705a4e560e2d2d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/16deb8f39cb8411e35705a4e560e2d2d.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南29日讯）随着雪兰莪州发展步伐加快，城市地区兴建废料再生能源厂（WTE）有望缓解垃圾填埋场空间不足的问题。
 
@@ -286,7 +326,7 @@
 
 *2026-12-29 01:46｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/420d949456963ebc4cf0cad59000cc21.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>消拯局：女子倒毙上锁车内 遗体移交警方</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F420d949456963ebc4cf0cad59000cc21.webp&q=75"></div><p align="center"><em>消拯局：女子倒毙上锁车内 遗体移交警方</em></p>
 
 （莎阿南29日讯）一名女子昨晚被发现死在一辆上锁的轿车内，地点位于布城第2区停车场。
 
@@ -374,7 +414,7 @@
 
 *2026-12-29 00:52｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/07/adfd09e3ee582df9544808aa5f749bf4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>槟州政府行政系统 发生数据泄露事件</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F07%2Fadfd09e3ee582df9544808aa5f749bf4.jpg&q=75"></div><p align="center"><em>槟州政府行政系统 发生数据泄露事件</em></p>
 
 （乔治市29日讯）槟城基础设施、交通及数码事务委员会主席再里尔证实，槟州政府的行政系统发生数据泄露事件。
 
@@ -396,9 +436,9 @@
 
 *2026-12-29 00:00｜刘淑美*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/8635e7e19a91ff11071226d82b422863.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>两年营业执照应保留弹性 陈芳心促提供费用优惠</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F8635e7e19a91ff11071226d82b422863.jpg&q=75"></div><p align="center"><em>两年营业执照应保留弹性 陈芳心促提供费用优惠</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/9b9563cb1ab96634d911f925175c3b36.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F9b9563cb1ab96634d911f925175c3b36.jpg&q=75"></div>
 
 （莎阿南29日讯）马来西亚食品厂商联合会总会长陈芳心赞成将营业执照改为 每两年更新一次 ，但建议政府为第二年的执照费用提供特别折扣，以减轻商家的现金流负担。
 
@@ -412,7 +452,7 @@
 
 “我并不反对两年更新执照的构想，但希望政府赋予商家选择权，同时提供适当折扣和伸缩性。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2016/02/ac5576ae524cb98cfe8fd858fc6f66a0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2016%2F02%2Fac5576ae524cb98cfe8fd858fc6f66a0.jpg&q=75"></div>
 
 据《雪兰莪媒体》此前报道，雪州地方政府、旅游及新村事务行政议员拿督黄瑞林在2026年11月期间指出，这项“雪州人民速度”的政策（Dasar Speed Rakyat）旨在减少官僚程序、节省时间，并 简化商家与地方政府 之间的事务。
 
@@ -424,7 +464,7 @@
 
 至于无法更新营业执照的厂家，他指出，主要是因为拖欠罚款，只要清还相关款项，便可继续办理更新手续。
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/wp-content/uploads/2025/07/mb-new.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fwp-content%2Fuploads%2F2025%2F07%2Fmb-new.jpg&q=75"></div>
 
 陈芳心也透露，目前雪州新设立工厂的营业执照须每6个月更新一次，但商家仍需一次过缴付全年的执照费用，增加业者的资金负担。
 
@@ -440,7 +480,7 @@
 
 *2026-12-28 12:08｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/a7bff69cb9cb8ab48c0a97aac8e37777.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>青年撞路洞车祸命危 迪班：不应等出人命才行动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fa7bff69cb9cb8ab48c0a97aac8e37777.jpg&q=75"></div><p align="center"><em>青年撞路洞车祸命危 迪班：不应等出人命才行动</em></p>
 
 （莎阿南28日讯） 八丁燕带 至依约路段接连发生涉及道路损坏的交通事故，武吉美拉华蒂州选区协调员迪班促请工程部展开独立调查及道路安全审计，彻底检视有关路段的安全问题。
 
@@ -480,7 +520,7 @@
 
 *2026-12-28 11:41｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/420d949456963ebc4cf0cad59000cc21.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>泗里街接连发生枪击案 警方追查涉案嫌犯</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F420d949456963ebc4cf0cad59000cc21.webp&q=75"></div><p align="center"><em>泗里街接连发生枪击案 警方追查涉案嫌犯</em></p>
 
 （诗巫28日讯）警方正积极追查一名涉嫌涉及两起枪击案的嫌犯，两起案件于上周末分别发生在泗里街巴干的不同商业场所，所幸无人伤亡。
 
@@ -504,9 +544,9 @@
 
 *2026-12-28 11:30｜Siti Rohaizah Zainal*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/03/30c3c6b163eb6a6823fbf3f1a680cb86.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>雪州道路蓝图以交通效率为基础 助力经济区发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F03%2F30c3c6b163eb6a6823fbf3f1a680cb86.jpg&q=50"></div><p align="center"><em>雪州道路蓝图以交通效率为基础 助力经济区发展</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fa00ffb3dc44367ebbe960e61307c828.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ffa00ffb3dc44367ebbe960e61307c828.jpg&q=75"></div>
 
 （莎阿南28日讯）2026至2035年雪兰莪州道路及大道策略蓝图（JALUR Selangor）不仅着眼于缓解交通拥堵，也将通过提升道路基础设施效率，进一步带动州内经济发展。
 
@@ -520,7 +560,7 @@
 
 依兹汉接受《雪兰莪媒体》访问时，这么指出。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/214318912b821cb325e7896af5255d5c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F214318912b821cb325e7896af5255d5c.jpg&q=75"></div>
 
 雪州政府于9月30日推介雪兰莪州道路及大道策略蓝图， 拨款总额达770亿令吉 ，旨在配合州内持续发展，确保交通管理更加顺畅。
 
@@ -536,9 +576,9 @@
 
 他说，通过交通模拟分析，当局可规划拓宽道路、兴建替代路线、连接尚未衔接的道路路段，以及改善交通路口，以协助缓解交通拥堵，并确保早晚交通高峰时段的行程更加顺畅。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/0655ab8de18eedc90cd0fef8308077f6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州扩大青年发展议程 加强辩论等知识型活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F0655ab8de18eedc90cd0fef8308077f6.jpg&q=75"></div><p align="center"><em>雪州扩大青年发展议程 加强辩论等知识型活动</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/afbf2922a85c3eb59e334ed0895df7b2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>直落昂新建桥梁与衔接道路 料缓解当地交通拥堵</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fafbf2922a85c3eb59e334ed0895df7b2.jpg&q=75"></div><p align="center"><em>直落昂新建桥梁与衔接道路 料缓解当地交通拥堵</em></p>
 
 標籤：JALUR Selangor、交通、依兹汉
 
@@ -550,7 +590,7 @@
 
 砂拉越民主进步党主席拿督斯里张庆信今日在砂拉越土保党总部出席砂拉越政党联盟（GPS）最高理事会会议后，向媒体证实该党已接获石隆门州议员拿督亨利吉聂的辞职信。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/09/5e73064f162103769fa4b53159492aeb.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>张庆信证实接获亨利辞职信 交由民进党最高理事会议决</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F09%2F5e73064f162103769fa4b53159492aeb.jpg&q=75"></div><p align="center"><em>张庆信证实接获亨利辞职信 交由民进党最高理事会议决</em></p>
 
 张庆信今日在砂拉越土保党总部出席砂拉越政党联盟（GPS）最高理事会会议后，向媒体证实该党已接获的辞职信。
 
@@ -570,7 +610,7 @@
 
 *2026-12-28 11:12｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/5792875bd73eaab6a7aad5bbaf3fb2e5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>ECRL列车厕所内吸烟 69岁男子遭警方逮捕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5792875bd73eaab6a7aad5bbaf3fb2e5.jpg&q=75"></div><p align="center"><em>ECRL列车厕所内吸烟 69岁男子遭警方逮捕</em></p>
 
 （关丹28日讯）一名69岁男子因涉嫌在东海岸铁路（ECRL）列车厕所内吸烟，遭警方逮捕。
 
@@ -592,15 +632,15 @@
 
 *2026-12-28 10:52｜Aida Nyan*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b3d30b5ec7b6512ea041f627e441bf55.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>ECRL延伸路线获乘客欢迎 盼加强公共交通接驳</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb3d30b5ec7b6512ea041f627e441bf55.jpg&q=75"></div><p align="center"><em>ECRL延伸路线获乘客欢迎 盼加强公共交通接驳</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a0cf0da6b9e85ca3c22c092004a8fe3b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa0cf0da6b9e85ca3c22c092004a8fe3b.jpg&q=75"></div>
 
 （鹅唛28日讯） 东海岸铁路 （ECRL）第二阶段工程将从鹅唛延伸至巴生港口，预计让更多巴生谷居民有机会享用这项铁路服务，进一步提升公共交通便利。
 
 《雪兰莪媒体》记者昨日走访鹅唛综合交通终站（TBG）时发现，受访乘客普遍欢迎这项延伸计划，认为新路线有望方便更多居民出行，尤其是居住在现有车站较远地区的民众。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2590722ad1050206a4edf0184d01e1c1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2590722ad1050206a4edf0184d01e1c1.jpg&q=75"></div>
 
 英迪国际大学学院讲师拉丽达（47岁）指出，路线延伸后，更多居住在鹅唛以外地区的居民将有机会搭乘东海岸铁路，无须长途跋涉前往鹅唛车站。
 
@@ -608,13 +648,13 @@
 
 她说，购票程序简便，加上整体乘车体验顺畅，让她愿意向公众推荐这项服务。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/202ae9e55628cbb4e942047b4d65754a.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F202ae9e55628cbb4e942047b4d65754a.jpg&q=75"></div>
 
 来自本查阿南的玛拉工艺大学学生艾曼（18岁）则期待第二阶段路线落实，因为这将让他日后往返住家更加方便。
 
 “我很期待，因为车站会更靠近住家。现在要来这里，回程也需要一个小时。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4bc785056978dd5fdd1edfa126cc60a4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4bc785056978dd5fdd1edfa126cc60a4.jpg&q=75"></div>
 
 市场营销员彭恩琪（译音Enji Phang，29岁）指出，东海岸铁路让她有机会首次前往吉兰丹，无须亲自驾车。
 
@@ -624,7 +664,7 @@
 
 “如果有捷运连接这里，我会选择搭捷运，就不必支付停车费。我曾到中国旅游，发现当地公共交通的衔接及准时程度都非常好。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/baf467ae1de7e34cc0f489869ed60152.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fbaf467ae1de7e34cc0f489869ed60152.jpg&q=75"></div>
 
 来自吉兰丹的莫哈末纳比（31岁）则认为，东海岸铁路提供更舒适的乘车体验，尤其适合与家人同行的乘客。
 
@@ -632,7 +672,7 @@
 
 “东海岸铁路对儿童相当友善，也为儿童及特定群体提供票价折扣，有助于吸引更多人乘搭。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8fed690d7bda7e6b3b93c7be8e4b484d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8fed690d7bda7e6b3b93c7be8e4b484d.jpg&q=75"></div>
 
 60岁的商贩马兹兰则表示，东海岸铁路已成为他前往巴生谷探访家人的交通选择。
 
@@ -654,7 +694,7 @@
 
 *2026-12-28 10:39｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/06/2d29c5c266fd3b0b71c950f1e0b44723.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>疑知名传教士陈尸DUKE休息区 警方待剖验确认死因</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F06%2F2d29c5c266fd3b0b71c950f1e0b44723.jpg&q=75"></div><p align="center"><em>疑知名传教士陈尸DUKE休息区 警方待剖验确认死因</em></p>
 
 （吉隆坡28日讯）一名相信是知名宗教传教士的59岁男子，今日被发现陈尸在大使路－淡江大道（DUKE）热水湖收费站附近休息区的一辆轿车内。
 
@@ -674,7 +714,7 @@
 
 *2026-12-28 10:25｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/924dd65f9376e09ac65a64869d724225.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>青年勇救两儿童不幸溺毙 遗体下午寻获</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F924dd65f9376e09ac65a64869d724225.webp&q=75"></div><p align="center"><em>青年勇救两儿童不幸溺毙 遗体下午寻获</em></p>
 
 （亚庇28日讯）一名青年为拯救两名险些溺水的儿童，不幸在山打根马基奥瀑布（Air Terjun Makiau）溺水身亡，遗体于今日下午寻获。
 
@@ -696,7 +736,7 @@
 
 *2026-12-28 10:03｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/41a57a30e759e02a5e9abe913862278c.png?w=800&ssl=1&quality=75"></div><p align="center"><em>和丰获350万额外拨款 安华：修复维护人民设施</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F41a57a30e759e02a5e9abe913862278c.png&q=75"></div><p align="center"><em>和丰获350万额外拨款 安华：修复维护人民设施</em></p>
 
 （和丰28日讯）首相拿督斯里安华宣布发放350万令吉额外拨款予和丰国会选区，以修复及维护当地的人民设施。
 
@@ -722,7 +762,7 @@
 
 *2026-12-28 09:49｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>4大马人游艇藏毒品在中国落网 武吉阿曼立案调查涉案贩毒集团</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div><p align="center"><em>4大马人游艇藏毒品在中国落网 武吉阿曼立案调查涉案贩毒集团</em></p>
 
 （吉隆坡28日讯）随着中国执法当局上周五在一艘私人游艇上查获230公斤疑似可卡因的毒品，并扣留4名马来西亚公民，大马警方已立案调查，以鉴定涉及此案的贩毒集团。
 
@@ -756,7 +796,7 @@ APMM总监拿督莫哈末罗斯里说，该游艇和所有涉案人士目前均�
 
 *2026-12-28 09:38｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/03/be586240b42cc438b475bb04893e6dc5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>陆兆福：解散国会须由首相建议 他人不应越权宣布</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fbe586240b42cc438b475bb04893e6dc5.jpg&q=75"></div><p align="center"><em>陆兆福：解散国会须由首相建议 他人不应越权宣布</em></p>
 
 （吉隆坡28日讯）民主行动党秘书长陆兆福强调，根据联邦宪法，只有首相有权向国家元首建议解散国会，其他人无权擅自提出提前解散国会的时间，更不应自行宣布全国大选日期，以免引起公众混淆。
 
@@ -879,40 +919,6 @@ APMM总监拿督莫哈末罗斯里说，该游艇和所有涉案人士目前均�
 他说，“Wira和Manja巡回活动”预计于2027年1月在吉隆坡正式推介，随后将继续前往雪州展开活动。
 
 標籤：旅游、国内游客、消费
-
-
----
-### 一心想维护民进党形象 亨利否认闹情绪辞署理职
-
-*2026-12-28 08:35｜马新社*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F868d638a09e707eee03a2c97909e21cf.jpg&q=75"></div><p align="center"><em>一心想维护民进党形象 亨利否认闹情绪辞署理职</em></p>
-
-（古晋28日讯）石隆门州议员拿督亨利吉聂强调，他昨日宣布辞去砂拉越民进党（PDP）署理主席职并非由于未受委州部长而闹情绪，而是在砂拉越2026至2030年新届内阁阵容公布后，为维护党的形象而作出该决定。
-
-亨利解释，上述决定旨在避免因民进党高级副主席拿督朋光玛吉受委为砂旅游、艺术及文化部长，而引发外界对民进党的混淆和负面观感。
-
-他今日召开记者会说：“这就是为什么我在宣誓就职前宣布辞职的原因，以使整个安排更为妥当。如果我以署理主席的身份宣誓出任副部长，而党的高级副主席却出任部长，对党而言，观感并不好。
-
-“这会引起混淆，也会让外界对党产生负面观感。因此，为维护党的声誉，我选择退位，以普通党员的身份宣誓出任副部长……这样看起来才更得体、更有条理。”
-
-亨利也驳斥因未获委任为部长而闹情绪，以及他与朋光玛吉之间或党领导层内部，因这项任命而出现任何摩擦的说法。
-
-他强调，遴选州政府行政团队成员属于砂拉越总理丹斯里阿邦佐哈里的特权，因此，鉴于政治的弹性和动态变化性质，他作出辞职的最终决定，以避免党内出现分裂。
-
-询及民进党主席兼旅游、艺术及文化部长拿督斯里张庆信对他辞职的反应，亨利说，两人尚未会面讨论此事。
-
-亨利指出，他担任民进党署理主席两届共6年已值了，期间成功完善党的组织架构，并加强党员和各区部的凝聚力，如今是时候让路给新领导层。
-
-“我建议党召开特别代表大会，继而委任拿督朋光玛吉为署理主席，或暂时出任代署理主席。”
-
-此外，亨利感谢阿邦佐对他的信任，委任他为法律及社会发展部副部长（福利），并接受这项新职责，并形容新职务所肩负的责任，远比之前担任交通（河运与海运）副部长时更为重大。
-
-“福利事务涉及社会各阶层，无论老少、贫富、男女、子女、父亲或母亲，都会受到影响。这是一项重大挑战。”
-
-较早前，共有44名州议员，即11名部长和33名副部长，在砂拉越州元首府礼堂举行的仪式上接获委任状，并宣誓就职。
-
-標籤：亨利吉聂、砂拉越、民进党
 
 
 ---

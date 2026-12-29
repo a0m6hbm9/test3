@@ -22,15 +22,25 @@ Endowus称未发现客户账户、投资或资金遭未经授权访问，也未�
 
 “我们的调查发现，有未经授权的一方在12月24日利用Nightfall的访问权限，从Endowus的内部文件储存系统下载文件。”
 
+Endowus表示，客户电邮地址、姓名、居留身份、投资或存入的金额、资金来源、账户状态以及经纪账户号码等资料遭到未经授权的访问。
+
 平台表示，这起网安事故也波及了Nightfall在区域内的多家客户。
 
 平台说，目前没有证据显示其应用程序、网站、客户账户、投资或资金因这起事故遭到未经授权的访问。
+
+“我们没有发现任何迹象显示，这起事件导致有人能够访问您的Endowus账户。这些文件中的资料本身不足以让任何人进入您的账户、进行交易或从账户提款。”
 
 平台也没有在已审查的文件中发现客户的密码或一次性密码（OTP）。
 
 Nightfall已在12月24日停用遭盗用的访问密钥。作为预防措施，Endowus也已撤销Nightfall访问公司系统的所有其他权限。
 
 调查仍在进行中。公司提醒客户保持警惕，提防骗子利用外泄的资料冒充Endowus、银行或有关当局行骗。
+
+公司提醒客户保持警惕，提防骗子利用外泄的资料冒充Endowus、银行或有关当局行骗。
+
+Endowus已向新加坡金融管理局和个人资料保护委员会（PDPC）通报这起事件。
+
+公司也正同Nightfall合作，展开全面审查和调查。如果有进一步消息，将直接联系客户。
 
 標籤：Endowus、网络安全事故、data breach、资料外泄、cybersecurity
 
@@ -1492,6 +1502,34 @@ Noelle早前被关在友诺士路边的铁笼里。（图：Facebook/Chained Dog
 
 
 ---
+### 中国外交部：中方反对美国任意对古巴使用武力
+
+*2026-12-29 10:56｜8world*
+
+中国外交部长王毅表示，中方反对美国任意对古巴使用武力。王毅在北京一项活动上发表演讲时，谴责一切公然违反国际法的行径，并支持古巴捍卫国家的主权和尊严。较早前，中国外交部发言人在例行记者会上，答复相关询问时表示，中方敦促美方立即停止对古巴的军事行动、封锁制裁等任何形式的胁迫施压。中方将同国际社会一道，坚定支持古巴维护国家主权和安全。
+
+摘要：中国外长王毅表示，中方反对美国任意对古巴使用武力。
+
+王毅谴责公然违反国际法的行径，支持古巴捍卫国家主权和尊严。
+
+中国外交部敦促美国停止对古巴军事行动、封锁制裁等胁迫施压。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F27%2F000_a2dv6kg.jpg%3Fitok%3DBEYB4xG_&q=75"></div><p align="center"><em>中国外交部长王毅。（图：法新社）</em></p>
+
+中国外交部长王毅表示，中方反对美国任意对古巴使用武力。
+
+王毅在北京一项活动上发表演讲时，谴责一切公然违反国际法的行径，并支持古巴捍卫国家的主权和尊严。
+
+较早前，中国外交部发言人在例行记者会上，答复相关询问时表示，中方敦促美方立即停止对古巴的军事行动、封锁制裁等任何形式的胁迫施压。中方将同国际社会一道，坚定支持古巴维护国家主权和安全。
+
+標籤：中国、China、美国对古巴动武、US Strikes On Cuba
+
+
+---
 ### 杭州闹市区汽车冲撞人群 多人受伤两人伤势较重
 
 *2026-12-28 17:28｜8world*
@@ -1889,42 +1927,6 @@ Noelle早前被关在友诺士路边的铁笼里。（图：Facebook/Chained Dog
 从救援人员发现男童到母子团聚，整个过程仅用了半小时。
 
 標籤：中国、旅游、儿童、走失、China、travel、tourist
-
-
----
-### 中国战国珍贵文物“子弹库帛书”三卷全部回归中国
-
-*2026-12-27 09:28｜8world*
-
-摘要：流失海外80年的战国时期“子弹库帛书”三卷已全部回归中国。
-
-美国阿瑟·赛克勒基金会11月捐赠第一卷《四时令》，上月11日运抵北京，现藏湖南博物院。
-
-子弹库帛书是已发现最早中国帛书；专家认为全部回归对古文字、古文献和思想史研究具里程碑意义。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-流失海外80年、拥有2300年历史的中国战国时期珍贵文物“子弹库帛书”，三卷已全部回归中国。
-
-中国国家文物局宣布，总部设在美国纽约的阿瑟·赛克勒基金会今年11月向中方捐赠子弹库帛书第一卷《四时令》。
-
-这卷帛书上个月11日运抵北京，目前收藏在湖南长沙的湖南博物院。
-
-子弹库帛书是至今发现年代最早的中国帛书，也是目前出土的唯一一批战国时期帛书。这批帛书1942年在湖南长沙子弹库楚墓出土，1946年被非法运往美国。
-
-美国精神科医生阿瑟·赛克勒1966年购得帛书第一卷。这卷帛书在回归中国前，一直收藏在美国的博物馆。
-
-子弹库帛书记载了丰富的神话和数术内容，为研究中国古人的宇宙观，以及祭祀和军事活动中的禁忌与习俗，提供了重要资料。其中，第一卷有900多个文字和大量图画，是三卷帛书中保存最完整的一卷。
-
-另外两卷帛书《五行令》和《攻守占》主要以残片形式保存，去年5月已回归中国。
-
-随着三卷帛书全部回归，研究人员得以对这批战国时期的珍贵文献展开全面研究。
-
-专家认为，这对中国古文字、古文献和思想史研究具有里程碑意义。
-
-標籤：子弹库帛书、中国国家文物局、中国帛书、博物馆
 
 
 ---
@@ -2536,119 +2538,63 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 
 ---
-### TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全网泪崩
+### 旗下艺人郭鑫被指涉及爱情诈骗，午言媒体发声明驳斥指控并报警
 
-*2026-12-28 14:45｜陈诗雨*
+*2026-12-29 08:58｜vibes by 8world*
 
-摘要：TC Candler公布2026年“全球百大帅哥”榜单，孙政连续4年上榜，今年升上第2名，创下个人最佳成绩。
+摘要：午言媒体28日再次声明，否认郭鑫涉及爱情诈骗，强调相关指控失实且毫无根据，并证实已向警方报案。
 
-容启航第5度入榜，排名第49，虽较去年下滑，仍稳居全球50强。
+郭鑫曾以“郭奕鑫”之名参加《才华横溢出新秀2019》；他早前已澄清，有人冒充自己开设假账号发信息。
 
-已故中国男星于朦胧由去年的第5名跃升冠军，主办方特别致哀，这份荣誉也引发粉丝追思。
+对于匿名者称遭“郭鑫”诱导购买价值200元游戏点卡一事，午言媒体表示案件仍在调查，暂不回应细节。
 
-其他前列包括首次入榜即排第3的Jude Bellingham、第4名张哲瀚和第5名Jacob Elordi。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_ayden-sng-cover.jpg%3Fitok%3DNfAalEfW&q=75"></div><p align="center"><em>TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全网泪崩</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_chasetan_cynthiakoh_marcuschin.jpg%3Fitok%3D4gqJdsJW&q=75"></div><p align="center"><em>父母漂洋过海谋生、当小贩早出晚归 陈建彬、许美珍、陈锦宏传承刻苦耐劳精神</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
-
-新加坡男神再创佳绩！美国知名电影网站TC Candler昨天（27日）公布2026年“全球百大帅哥”（The 100 Most Handsome Faces）排行榜，本地男星 孙政 继去年打入三甲后，今年再下一城，跃升全球第2名，刷新个人最佳成绩！
-
-另一名本地男星 容启航 也再次入榜，位居第49名。
-
-不过，今年榜单最令人动容的，莫过于冠军由去年离世的中国男星 于朦胧 夺下，让这场年度颜值盛事多了一份思念与感伤。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_yu-menglong.png%3Fitok%3Dr-3VIiq3&q=75"></div><p align="center"><em>（图：YouTube截图）</em></p>
-
-时隔一年， 于朦胧 从第5名跃升榜首，主办方也特别在公布榜单的视频中献上悼念文字。不少粉丝纷纷留言表达思念与致敬。对喜爱他的粉丝而言，这份迟来的冠军荣誉，不仅是对他颜值的肯定，更寄托着大家对他的深深怀念。
-
-英格兰足球明星Jude Bellingham则首次入榜便拿下第3名，中国男星张哲瀚今年排名第4，澳大利亚男星Jacob Elordi位居第5名。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_tc-candler-ayden-sng.png%3Fitok%3DBavcKH4U&q=75"></div>
-
-孙政 的排名可说是年年攀升！他于2023年首度登榜便拿下第14名，2024年成功杀入10强，排名第9，2025年更一举冲上第3名。今年第4度入榜，再晋升一个名次，荣登亚军宝座，距离冠军仅一步之遥！
-
-容启航 今年也榜上有名，第5度入榜的他虽然从去年的第20名滑落至第49名，但依然稳守全球50强。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_glenn-yong.png%3Fitok%3DI8Qipf0W&q=75"></div>
-
-韩流男神方面，曾于2017年夺冠的BTS成员V（金泰亨），今年以第6名成为排名最高的韩国男星，队友Jungkook（田柾国）则位居第11名，BIGBANG前成员T.O.P排名第14，被誉为“脸蛋天才”的车银优则排在第40名。
-
-香港男团MIRROR成员江𤒹生（Anson Kong）继11月拿下金马奖最佳男配角奖后，如今又在颜值榜上交出亮眼成绩，排名第16，队友姜涛则位居第35名。
-
-其他中国人气男神方面，王一博排名第44、王星越第51、白敬亭第62、张凌赫第82、丁禹兮第95。
-
-標籤：全球百大帅哥、TC Candler、孙政、Ayden Sng、Glenn Yong、容启航、BTS V、于朦胧、Yu Meng Long
-
-
----
-### 父母漂洋过海谋生、当小贩早出晚归 陈建彬、许美珍、陈锦宏传承刻苦耐劳精神
-
-*2026-12-28 08:16｜陈祎婷*
-
-摘要：Viu与金刚媒体推出30集华语短剧《遗产》（The Inheritance），结合家族恩怨、悬疑与超自然元素，讲述“智恩”因继承遗产而一步步揭开家族秘密。
-
-陈建彬饰演已故家族掌权人“林震天”，以灵魂身份影响孙女“智恩”；许美珍饰演掌握林家内幕的继母“淑玲”，陈锦宏则出演卷入命案的律师“泰宇”。
-
-受访时，许美珍称自己戏里戏外都能守住秘密，也获陈锦宏认同；3人同时提到，自己深受父母勤俭持家、刻苦耐劳精神影响。
+午言媒体呼吁公众勿散播未经证实消息，并表示将视情况对散布不实或诽谤言论者采取法律行动。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_ayden-sng-cover.jpg%3Fitok%3DNfAalEfW&q=75"></div><p align="center"><em>TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全网泪崩</em></p>
+午言媒体艺人郭鑫近日 卷入疑似爱情诈骗风波 ，经纪公司昨天（28日）再度发表声明，强调有关指控失实且毫无根据，并证实已向警方报案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_chasetan_cynthiakoh_marcuschin.jpg%3Fitok%3D4gqJdsJW&q=75"></div><p align="center"><em>父母漂洋过海谋生、当小贩早出晚归 陈建彬、许美珍、陈锦宏传承刻苦耐劳精神</em></p>
+曾以“郭奕鑫”之名参加《才华横溢出新秀2019》并跻身24强的郭鑫，早前被指涉及爱情诈骗。 他随后发声澄清 ，指有人开设假账号冒充自己，并呼吁公众提高警惕，切勿轻信有关账号发出的信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
+据早前报道，一名匿名人士爆料，声称一名自称郭鑫的人以发展恋爱及亲密关系为承诺，说服其购买价值200元的游戏点卡，却未兑现承诺。爆料者声称已就此事报警。
 
-Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（ The Inheritance ），剧情融合家族恩怨、悬疑与超自然元素，讲述女主角 “ 智恩 ” 因意外获得一笔遗产，逐步揭开家族深埋多年的秘密。
+午言媒体继23日回应后，昨天再度发表官方声明，强调有关郭鑫涉及爱情诈骗的指控失实且毫无根据。公司已向警方报案，并正全力配合有关当局的调查工作。
 
-陈建彬是剧中的 “ 灵魂人物 ” ，饰演林氏商业帝国的创办人 “ 林震天 ” 。他死后以灵魂的形式重返人间，不时出现在被他指定为继承人的孙女 “ 智恩 ” 面前，试图左右她的决定，希望她能挽救家族声誉。
+由于案件仍在调查中，午言媒体表示暂不对事件细节作进一步回应，同时呼吁公众切勿妄加揣测或传播未经证实的信息。
 
-陈建彬笑称，自己在剧中说了不少 “ 鬼话 ” 。谈及与荧幕孙女 Rurusama 的戏外互动，他透露对方一口 “Ang Moh” 式的华语让他印象深刻，笑言她 “ 讲华语好像讲英语 ” ，让他忍俊不禁。
+午言媒体也强调，公司高度重视旗下艺人的身心福祉及声誉，并保留对任何散布不实或诽谤性言论者采取法律行动的权利。公司感谢公众一直以来的支持与耐心，并表示将在适当时候公布最新进展。
 
-许美珍饰演 郑斌辉 的妻子 “ 淑玲 ” ，也是女主角的继母。多年来，她在林家委曲求全、息事宁人，却是掌握最多家族秘密的人，尤其对陈建彬和郑斌辉这对父子俩干过的伤天害理之事了如指掌。
+標籤：郭鑫、Bryan Kok
 
-现实生活中，许美珍也自认是个守得住秘密的人。她透露，身边的朋友有心事都会向她倾诉： “ 我也不喜欢闲言闲语，可能他们觉得我在这方面很可靠，很放心跟我说秘密吧。 ”
 
-一同受访的陈锦宏也深表认同： “ 我有事情也是问她、找她。 ”
+---
+### 嘻哈团体台上演出，台下观众打起来了！
 
-陈锦宏在剧中饰演林家精英律师 “ 泰宇 ” ，和其他人一样都卷入家族谋杀案。 他表示，现实中对于理财没有信心，若要从《遗产》卡士中选出一位值得托付财产的人，许美珍绝对是他的首选。
+*2026-12-29 09:39｜vibes by 8world*
 
-那么，许美珍和陈建彬又最信任谁来打理自己的财产？观看访问视频。
+摘要：台中嘻哈团体JTM举办“JENTLEMEN PARTY VOL.4”时，台下观众突发冲突并大打出手，演出一度被迫暂停。
 
-《遗产》剧情围绕遗产继承展开，问及从父母身上继承或遗传了哪些特质？陈建彬、许美珍和陈锦宏不约而同地提到父母勤俭节约、刻苦耐劳的美德。
+HIGHCHEN说，团员当下并未察觉异状，获工作人员通知后，立即请人将涉事观众带到店外，现场恢复秩序后活动继续。
 
-陈建彬透露，父母从中国来到新加坡，是第一代南洋华侨。 “ 他们非常节俭，小时候爸爸月薪才百多块，要养活一家五口，让我学到了父母节俭的美德。 ”
+JTM由HIGHCHEN、B-Alan、VDO及TomD组成，今年10月已推出《办桌 BANDO》；2027年计划把派对带到台北、高雄，并发布团体与个人新作。
 
-许美珍和陈锦宏的成长背景相似，父母都是靠餐饮业维生。
+本摘要由AI辅助生成，仅供参考
 
-陈锦宏的父母是卖肉脞面的小贩： “ 我从小看他们从早做到晚，看他们这么辛苦，也学到了这份刻苦耐劳的精神。 ”
+---
 
-许美珍则分享，小时候家境并不富裕，但父母总能想方设法赚钱养家。 “ 没有钱的时候，父母很有创意，一下做餐饮外烩，一下卖沙爹，很多花样，总会想办法找东西做，这方面我也学到了一点。 ”
+旗下艺人郭鑫被指涉及爱情诈骗，午言媒体发声明驳斥指控并报警
 
-不过，她认为自己从父母身上学到最宝贵的，还是刻苦耐劳的精神。 “ 爸妈觉得，有手有脚，就不怕饿死。 ”
+谈女性经济独立被指暗酸新加坡前夫，徐若瑄发声澄清！
 
-身为公众人物，许美珍希望以身作则，将坚持不懈的精神传承下去。回顾自己 18 岁踏入演艺圈至今，事业经历过高低起伏，她庆幸自己一路坚持到了今天。
+（综合讯）台中嘻哈团体JTM（Jentlemen）日前举办派对活动“JENTLEMEN PARTY VOL.4”，演出期间台下观众突然发生冲突，甚至大打出手，表演一度中断。
 
-陈建彬则希望大家记得他待人处事圆融的一面。他认为，无论与什么人相处，不必过于卑微，而是要在一定的原则和框架下，与人和谐相处，圆融地处理人际关系。
+团员HIGHCHEN透露，当时他们在台上并不知道发生什么事，直到工作人员告知有人打架，才立即请工作人员将涉事观众带到店外冷静，待现场恢复秩序后，活动才继续进行。
 
-陈锦宏则想起王嘉尔近日对一路跟随他的粉丝所说的一番话，表示艺人也是普通人，只是从事不同的工作，希望大家能够一视同仁。
+JTM由HIGHCHEN、B-Alan、VDO及TomD组成，4人平日各有正职，因共同热爱音乐而重新组团。今年10月，他们推出首张专辑《办桌 BANDO》，融合UK音乐与台湾办桌、夜店文化。2027年，JTM计划将派对活动带到台北、高雄，并推出团体新作及成员个人作品。
 
-他对此深表认同，也希望大家无论面对的是大明星还是普通人，都能以礼相待。
-
-那么， 3 人在各自的家庭中，又扮演着什么样的角色？是经济支柱、和事佬、捣蛋鬼，还是决策者？观看访问视频揭晓！
-
-《遗产》（ The Inheritance ）已经在 viu 及金刚媒体平台上线。
-
-標籤：许美珍、Cynthia Koh、Marcus Chin、陈建彬、Chase Tan、陈锦宏
+標籤：JTM、Jentlemen、嘻哈团体
 
 
 ---
@@ -2670,10 +2616,6 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（ The Inheritanc
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_bryankok_noontalk_media.jpg%3Fitok%3DR-PXheQc&q=75"></div><p align="center"><em>旗下艺人郭鑫被指涉及爱情诈骗，午言媒体发声明驳斥指控并报警</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_audience-fight-interrupts-hip-hop-performance.jpeg%3Fitok%3DP9U8OLFD&q=75"></div><p align="center"><em>嘻哈团体台上演出，台下观众打起来了！</em></p>
-
 （综合讯）一番人生感悟被解读为婚变内幕， 徐若瑄 亲自发声为新加坡前夫李云峰澄清！
 
 台湾女星徐若瑄日前接受网络节目"Peggy Fo Show"专访，畅谈人生观，强调女性经济独立的重要性，更 直言反感“付钱的那个人说话很大声” ，一番言论引发外界联想，被解读为暗指过去的婚姻经历。
@@ -2692,57 +2634,43 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（ The Inheritanc
 
 
 ---
-### 吴君如携20岁爱女首拍Tory Burch时尚大片！母女同框优雅迎羊年
+### 牛车水71年老字号“二姑糖水”将结业
 
-*2026-12-28 18:51｜陈诗雨*
+*2026-12-29 10:42｜vibes by 8world*
 
-摘要：吴君如与20岁女儿陈是知首次合作，为Tory Burch拍摄2027羊年特别系列形象大片及微电影，母女分别展现优雅与青春风格。
+又一家老字号即将走入历史！位于牛车水大厦、拥有71年历史的“二姑糖水”，昨天（28日）于社媒公布，将于2027年1月20日结束营业，为逾半世纪的经营岁月画上句点。“二姑糖水”发文宣布结业消息，字里行间流露不舍，并感谢顾客多年来的支持与陪伴。从熟悉的街坊面孔，到一家大小几代人的光顾，每一份支持、每一次问候，以及每一碗甜品背后的回忆，对摊主而言都弥足珍贵。“二姑糖水”目前由65岁的第二代摊主李锦发与太太共同经营。摊位最早由李锦发的干妈于1955年在牛车水夜市以路边摊起家，因街坊邻居都称呼她为“二姑”，摊位便以此命名，并于1983年迁入牛车水大厦。据李锦发透露，他近年来健康状况每况愈下，不仅心脏功能衰弱，膝盖和双脚也使不上力，没有办法长时间工作，因此决定结束营业，好好休养。谈及手艺传承，李锦发表示，两个女儿各有事业与家庭，自己对继承衣钵并无执念，也无意出售招牌。随着结业日临近，“二姑糖水”邀请顾客在正式道别前，再来坐坐、吃一碗糖水，为这段甜蜜岁月留下美好回忆。“天下无不散之筵席，虽然这段旅程即将结束，但我们希望留下的，是满满的温暖与美好回忆。”摊主最后感性写道：“因为有您，这一路才如此甜蜜。”
 
-陈是知近年逐渐受关注，继17岁拍广告、2025年亮相巴黎名媛舞会Le Bal des Débutantes后，这次再度以时尚造型吸睛。
+摘要：拥有71年历史的牛车水大厦老字号“二姑糖水”宣布，将于2027年1月20日结束营业，正式为多年经营画下句点。
 
-微电影取材母女真实相处，讲述新年前夕妈妈赴海外探望女儿送惊喜；吴君如称，能借镜头记录温馨日常，格外有意义。
+“二姑糖水”1955年由李锦发干妈在牛车水夜市创立，1983年迁入牛车水大厦，现由65岁的第二代摊主李锦发与太太经营。
 
-Tory Burch 2027羊年系列融入羊剪绒、红色服饰与包款，并推出羊形钥匙扣、红包封等应景设计，增添新春趣味。
+李锦发因心脏、膝盖和双脚健康转差，难以长时间工作，决定休养；女儿们无意接手，他也不会出售招牌。
+
+摊主感谢街坊与顾客多年支持，并邀请大家在结业前再来吃一碗糖水，为老字号留下最后回忆。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_ayden-sng-cover.jpg%3Fitok%3DNfAalEfW&q=75"></div><p align="center"><em>TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全网泪崩</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_food_ergutangshui_chinatown.jpg%3Fitok%3Da5Hm_Ybj&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_chasetan_cynthiakoh_marcuschin.jpg%3Fitok%3D4gqJdsJW&q=75"></div><p align="center"><em>父母漂洋过海谋生、当小贩早出晚归 陈建彬、许美珍、陈锦宏传承刻苦耐劳精神</em></p>
+（图：Bill Chen/Google）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
+位于牛车水大厦、拥有71年历史的“二姑糖水”，昨天（28日）于社媒公布，将于2027年1月20日结束营业，为逾半世纪的经营岁月画上句点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_sandra-ng.jpg%3Fitok%3D59ysoF82&q=75"></div><p align="center"><em>（图：Tory Burch）</em></p>
+“二姑糖水”发文宣布结业消息，字里行间流露不舍，并感谢顾客多年来的支持与陪伴。从熟悉的街坊面孔，到一家大小几代人的光顾，每一份支持、每一次问候，以及每一碗甜品背后的回忆，对摊主而言都弥足珍贵。
 
-影后妈妈遇上时尚新星女儿，会擦出怎样的火花？61岁香港影后 吴君如 与导演陈可辛的20岁爱女Jillian 陈是知 ，近日首度携手为纽约时尚品牌Tory Burch拍摄2027羊年特别系列形象大片及微电影。
+“二姑糖水”目前由65岁的第二代摊主李锦发与太太共同经营。摊位最早由李锦发的干妈于1955年在牛车水夜市以路边摊起家，因街坊邻居都称呼她为“二姑”，摊位便以此命名，并于1983年迁入牛车水大厦。
 
-首次挑战时尚形象广告的陈是知，面对镜头丝毫不见生涩，举手投足颇有妈妈的明星气场。平日搞笑亲民的吴君如，这回也展现优雅贵气的一面，母女同框格外吸睛！
+据李锦发透露，他近年来健康状况每况愈下，不仅心脏功能衰弱，膝盖和双脚也使不上力，没有办法长时间工作，因此决定结束营业，好好休养。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_sandra-ng_0.jpg%3Fitok%3DjhXSZSpX&q=75"></div>
+谈及手艺传承，李锦发表示，两个女儿各有事业与家庭，自己对继承衣钵并无执念，也无意出售招牌。
 
-陈是知过去鲜少公开露面，直到17岁那年与爸妈合拍银行广告，之后也不时陪同父母出席电影首映礼及影展。
+随着结业日临近，“二姑糖水”邀请顾客在正式道别前，再来坐坐、吃一碗糖水，为这段甜蜜岁月留下美好回忆。
 
-2025年11月，19岁的 陈是知获邀出席采用严格邀请制的巴黎名媛舞会Le Bal des Débutantes ，以一袭蓝色高级定制礼服惊艳亮相，成为华人圈热议的焦点。如今携手影后妈妈拍摄时尚大片，越来越有明星架势！
+“天下无不散之筵席，虽然这段旅程即将结束，但我们希望留下的，是满满的温暖与美好回忆。”摊主最后感性写道：“因为有您，这一路才如此甜蜜。”
 
-这回，吴君如和陈是知各自展现不同世代的时尚魅力。吴君如穿上2027早春系列长版大衣，手拎红色Romy鳄鱼纹水桶包，优雅大气又不失新春喜气。陈是知则以动物纹短夹克搭配紫色排扣长裙，配上点缀小花刺绣的Romy T Monogram水桶包，复古中带点年轻俏皮感。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_jillian-chan.jpg%3Fitok%3DWaZBRyHA&q=75"></div>
-
-母女俩也与模特儿华依澜携手演出微电影，剧情取材自真实的母女日常，讲述农历新年前夕，妈妈飞往国外探望女儿，为她和同学送上过节惊喜。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_sandra-ng2.jpg%3Fitok%3Dd322IO0_&q=70"></div>
-
-吴君如也分享，能在新春通过镜头呈现母女俩真实又温馨的相处点滴，对她而言特别有意义。
-
-迎接2027羊年，Tory Burch将毛茸茸的羊剪绒元素融入外套及包款，Field运动鞋及针织毛衣也换上喜气洋洋的红色。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_tory-burch-bags.jpg%3Fitok%3DPpg_M-wN&q=75"></div>
-
-在四季如夏的新加坡，想为新春造型增添生肖趣味，也可从配饰下手！俏皮的羊形钥匙扣、融入花卉刺绣的经典T Monogram包款，既应景又不失时髦感。
-
-標籤：2027新春攻略、Tory Burch、吴君如、Sandra Ng、陈是知、Jillian Chan
+標籤：二姑糖水
 
 
 ---
@@ -2761,10 +2689,6 @@ Tory Burch 2027羊年系列融入羊剪绒、红色服饰与包款，并推出�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_ayden-sng-cover.jpg%3Fitok%3DNfAalEfW&q=75"></div><p align="center"><em>TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全网泪崩</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_chasetan_cynthiakoh_marcuschin.jpg%3Fitok%3D4gqJdsJW&q=75"></div><p align="center"><em>父母漂洋过海谋生、当小贩早出晚归 陈建彬、许美珍、陈锦宏传承刻苦耐劳精神</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_thesoundsfromculturalrelics_01.jpeg%3Fitok%3DNMlTI74O&q=75"></div><p align="center"><em>（图：香港天籁敦煌乐团）</em></p>
 
@@ -2807,10 +2731,6 @@ Eric现阶段一人打理摊位，从早忙到深夜，初期开档投入约3万
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_ayden-sng-cover.jpg%3Fitok%3DNfAalEfW&q=75"></div><p align="center"><em>TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全网泪崩</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_chasetan_cynthiakoh_marcuschin.jpg%3Fitok%3D4gqJdsJW&q=75"></div><p align="center"><em>父母漂洋过海谋生、当小贩早出晚归 陈建彬、许美珍、陈锦宏传承刻苦耐劳精神</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75"></div>
 
@@ -2882,10 +2802,6 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 
 材料：糯米/300g清水/200ml麻油/1汤匙食用油/3汤匙红葱头（切片）/70g蒜末/35g虾米（泡软）/40g香菇（泡软切丁）/3朵腊肠（切丁）/1条鸡肉（切小丁）/300g白糖/1茶匙胡椒粉/1茶匙五香粉/半茶匙生抽/2茶匙*盐/半茶匙甜酱油/半茶匙芹菜适量（切碎）/适量腐竹皮/适量炸粉浆：糯米粉/40g粘米粉/25g泡打粉/半茶匙清水/100ml将糯米粉、粘米粉和泡打粉放入碗中，慢慢加入清水，搅拌至没有粉粒，形成均匀、略带流动性的粉浆。做法：1. 糯米洗净，用清水浸泡约3小时，沥干水分。2. 加入清水和麻油，放入电饭锅煮熟。煮好后轻轻翻松，让糯米饭稍微散热备用。3. 锅中加入食用油，先放入红葱片和蒜末，以小火炒至香气释放。加入虾米、香菇丁和腊肠丁，继续翻炒，让虾米的鲜香、香菇的菌香和腊肠的油脂香充分融合。最后加入鸡肉丁，炒至表面变色、基本熟透。4. 加入白糖、胡椒粉、五香粉、生抽、盐和甜酱油，充分翻炒，让所有调味料均匀包裹食材。加入芹菜碎，快速拌匀即可。5. 将炒好的馅料倒入糯米饭中，用饭勺轻轻翻拌，让糯米均匀吸收香菇、虾米、腊肠和鸡肉的香味。拌匀后放凉备用。6. 腐竹皮剪成适合的大小，放在干净的工作台上。如果使用干腐竹皮，可稍微喷湿或用湿布轻轻覆盖，使它变得柔软，方便包裹。7. 取适量糯米馅放在腐竹皮上，整理成长条形，将两侧向内折，再慢慢卷起，收口处压紧。8. 锅中倒入适量食用油，加热至170°C。将糯米卷均匀裹上一层薄薄粉浆，轻轻放入油锅。保持中小火，炸至外皮呈现金黄色、表面酥脆即可捞起。放在沥油架上沥干多余油分，即成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_ayden-sng-cover.jpg%3Fitok%3DNfAalEfW&q=75"></div><p align="center"><em>TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全网泪崩</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_chasetan_cynthiakoh_marcuschin.jpg%3Fitok%3D4gqJdsJW&q=75"></div><p align="center"><em>父母漂洋过海谋生、当小贩早出晚归 陈建彬、许美珍、陈锦宏传承刻苦耐劳精神</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_food_crispy-glutinous-rice-rolls-recipe.jpeg%3Fitok%3DqiTZkoNs&q=75"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
@@ -2899,50 +2815,6 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 1. 糯米洗净，用清水浸泡约3小时，沥干水分。 2. 加入清水和麻油，放入电饭锅煮熟。煮好后轻轻翻松，让糯米饭稍微散热备用。 3. 锅中加入食用油，先放入红葱片和蒜末，以小火炒至香气释放。加入虾米、香菇丁和腊肠丁，继续翻炒，让虾米的鲜香、香菇的菌香和腊肠的油脂香充分融合。最后加入鸡肉丁，炒至表面变色、基本熟透。 4. 加入白糖、胡椒粉、五香粉、生抽、盐和甜酱油，充分翻炒，让所有调味料均匀包裹食材。加入芹菜碎，快速拌匀即可。 5. 将炒好的馅料倒入糯米饭中，用饭勺轻轻翻拌，让糯米均匀吸收香菇、虾米、腊肠和鸡肉的香味。拌匀后放凉备用。 6. 腐竹皮剪成适合的大小，放在干净的工作台上。如果使用干腐竹皮，可稍微喷湿或用湿布轻轻覆盖，使它变得柔软，方便包裹。 7. 取适量糯米馅放在腐竹皮上，整理成长条形，将两侧向内折，再慢慢卷起，收口处压紧。 8. 锅中倒入适量食用油，加热至170°C。将糯米卷均匀裹上一层薄薄粉浆，轻轻放入油锅。保持中小火，炸至外皮呈现金黄色、表面酥脆即可捞起。放在沥油架上沥干多余油分，即成。
 
 標籤：食谱大全、食谱、糯米
-
-
----
-### 牛车水71年老字号“二姑糖水”将结业
-
-*2026-12-29 10:42｜vibes by 8world*
-
-又一家老字号即将走入历史！位于牛车水大厦、拥有71年历史的“二姑糖水”，昨天（28日）于社媒公布，将于2027年1月20日结束营业，为逾半世纪的经营岁月画上句点。“二姑糖水”发文宣布结业消息，字里行间流露不舍，并感谢顾客多年来的支持与陪伴。从熟悉的街坊面孔，到一家大小几代人的光顾，每一份支持、每一次问候，以及每一碗甜品背后的回忆，对摊主而言都弥足珍贵。“二姑糖水”目前由65岁的第二代摊主李锦发与太太共同经营。摊位最早由李锦发的干妈于1955年在牛车水夜市以路边摊起家，因街坊邻居都称呼她为“二姑”，摊位便以此命名，并于1983年迁入牛车水大厦。据李锦发透露，他近年来健康状况每况愈下，不仅心脏功能衰弱，膝盖和双脚也使不上力，没有办法长时间工作，因此决定结束营业，好好休养。谈及手艺传承，李锦发表示，两个女儿各有事业与家庭，自己对继承衣钵并无执念，也无意出售招牌。随着结业日临近，“二姑糖水”邀请顾客在正式道别前，再来坐坐、吃一碗糖水，为这段甜蜜岁月留下美好回忆。“天下无不散之筵席，虽然这段旅程即将结束，但我们希望留下的，是满满的温暖与美好回忆。”摊主最后感性写道：“因为有您，这一路才如此甜蜜。”
-
-摘要：拥有71年历史的牛车水大厦老字号“二姑糖水”宣布，将于2027年1月20日结束营业，正式为多年经营画下句点。
-
-“二姑糖水”1955年由李锦发干妈在牛车水夜市创立，1983年迁入牛车水大厦，现由65岁的第二代摊主李锦发与太太经营。
-
-李锦发因心脏、膝盖和双脚健康转差，难以长时间工作，决定休养；女儿们无意接手，他也不会出售招牌。
-
-摊主感谢街坊与顾客多年支持，并邀请大家在结业前再来吃一碗糖水，为老字号留下最后回忆。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_bryankok_noontalk_media.jpg%3Fitok%3DR-PXheQc&q=75"></div><p align="center"><em>旗下艺人郭鑫被指涉及爱情诈骗，午言媒体发声明驳斥指控并报警</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_audience-fight-interrupts-hip-hop-performance.jpeg%3Fitok%3DP9U8OLFD&q=75"></div><p align="center"><em>嘻哈团体台上演出，台下观众打起来了！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_food_ergutangshui_chinatown.jpg%3Fitok%3Da5Hm_Ybj&q=75"></div>
-
-（图：Bill Chen/Google）
-
-位于牛车水大厦、拥有71年历史的“二姑糖水”，昨天（28日）于社媒公布，将于2027年1月20日结束营业，为逾半世纪的经营岁月画上句点。
-
-“二姑糖水”发文宣布结业消息，字里行间流露不舍，并感谢顾客多年来的支持与陪伴。从熟悉的街坊面孔，到一家大小几代人的光顾，每一份支持、每一次问候，以及每一碗甜品背后的回忆，对摊主而言都弥足珍贵。
-
-“二姑糖水”目前由65岁的第二代摊主李锦发与太太共同经营。摊位最早由李锦发的干妈于1955年在牛车水夜市以路边摊起家，因街坊邻居都称呼她为“二姑”，摊位便以此命名，并于1983年迁入牛车水大厦。
-
-据李锦发透露，他近年来健康状况每况愈下，不仅心脏功能衰弱，膝盖和双脚也使不上力，没有办法长时间工作，因此决定结束营业，好好休养。
-
-谈及手艺传承，李锦发表示，两个女儿各有事业与家庭，自己对继承衣钵并无执念，也无意出售招牌。
-
-随着结业日临近，“二姑糖水”邀请顾客在正式道别前，再来坐坐、吃一碗糖水，为这段甜蜜岁月留下美好回忆。
-
-“天下无不散之筵席，虽然这段旅程即将结束，但我们希望留下的，是满满的温暖与美好回忆。”摊主最后感性写道：“因为有您，这一路才如此甜蜜。”
-
-標籤：二姑糖水
 
 
 ---
@@ -2962,10 +2834,6 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 
 旗下艺人郭鑫被指涉及爱情诈骗，午言媒体发声明驳斥指控并报警
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_bryankok_noontalk_media.jpg%3Fitok%3DR-PXheQc&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_audience-fight-interrupts-hip-hop-performance.jpeg%3Fitok%3DP9U8OLFD&q=75"></div><p align="center"><em>嘻哈团体台上演出，台下观众打起来了！</em></p>
-
 谈女性经济独立被指暗酸新加坡前夫，徐若瑄发声澄清！
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_celebrity-couples-forced-to-keep-their-divorces-secret_02.jpeg%3Fitok%3DqbaTw5ZW&q=75"></div><p align="center"><em>小刀离婚两年后才松口。（图：互联网）</em></p>
@@ -2982,38 +2850,6 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 
 
 ---
-### 嘻哈团体台上演出，台下观众打起来了！
-
-*2026-12-29 09:39｜vibes by 8world*
-
-摘要：台中嘻哈团体JTM举办“JENTLEMEN PARTY VOL.4”时，台下观众突发冲突并大打出手，演出一度被迫暂停。
-
-HIGHCHEN说，团员当下并未察觉异状，获工作人员通知后，立即请人将涉事观众带到店外，现场恢复秩序后活动继续。
-
-JTM由HIGHCHEN、B-Alan、VDO及TomD组成，今年10月已推出《办桌 BANDO》；2027年计划把派对带到台北、高雄，并发布团体与个人新作。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-旗下艺人郭鑫被指涉及爱情诈骗，午言媒体发声明驳斥指控并报警
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_bryankok_noontalk_media.jpg%3Fitok%3DR-PXheQc&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_audience-fight-interrupts-hip-hop-performance.jpeg%3Fitok%3DP9U8OLFD&q=75"></div><p align="center"><em>嘻哈团体台上演出，台下观众打起来了！</em></p>
-
-谈女性经济独立被指暗酸新加坡前夫，徐若瑄发声澄清！
-
-（综合讯）台中嘻哈团体JTM（Jentlemen）日前举办派对活动“JENTLEMEN PARTY VOL.4”，演出期间台下观众突然发生冲突，甚至大打出手，表演一度中断。
-
-团员HIGHCHEN透露，当时他们在台上并不知道发生什么事，直到工作人员告知有人打架，才立即请工作人员将涉事观众带到店外冷静，待现场恢复秩序后，活动才继续进行。
-
-JTM由HIGHCHEN、B-Alan、VDO及TomD组成，4人平日各有正职，因共同热爱音乐而重新组团。今年10月，他们推出首张专辑《办桌 BANDO》，融合UK音乐与台湾办桌、夜店文化。2027年，JTM计划将派对活动带到台北、高雄，并推出团体新作及成员个人作品。
-
-標籤：JTM、Jentlemen、嘻哈团体
-
-
----
 ### 王治平揭与陈淑桦合作往事：她私下温柔又幽默
 
 *2026-12-29 09:14｜vibes by 8world*
@@ -3027,10 +2863,6 @@ JTM由HIGHCHEN、B-Alan、VDO及TomD组成，4人平日各有正职，因共同�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_ayden-sng-cover.jpg%3Fitok%3DNfAalEfW&q=75"></div><p align="center"><em>TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全网泪崩</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_chasetan_cynthiakoh_marcuschin.jpg%3Fitok%3D4gqJdsJW&q=75"></div><p align="center"><em>父母漂洋过海谋生、当小贩早出晚归 陈建彬、许美珍、陈锦宏传承刻苦耐劳精神</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_bing-wang-on-sarah-chen.jpeg%3Fitok%3D22s0z8D8&q=75"></div>
 
@@ -3054,42 +2886,6 @@ JTM由HIGHCHEN、B-Alan、VDO及TomD组成，4人平日各有正职，因共同�
 
 
 ---
-### 旗下艺人郭鑫被指涉及爱情诈骗，午言媒体发声明驳斥指控并报警
-
-*2026-12-29 08:58｜vibes by 8world*
-
-摘要：午言媒体28日再次声明，否认郭鑫涉及爱情诈骗，强调相关指控失实且毫无根据，并证实已向警方报案。
-
-郭鑫曾以“郭奕鑫”之名参加《才华横溢出新秀2019》；他早前已澄清，有人冒充自己开设假账号发信息。
-
-对于匿名者称遭“郭鑫”诱导购买价值200元游戏点卡一事，午言媒体表示案件仍在调查，暂不回应细节。
-
-午言媒体呼吁公众勿散播未经证实消息，并表示将视情况对散布不实或诽谤言论者采取法律行动。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_bryankok_noontalk_media.jpg%3Fitok%3DR-PXheQc&q=75"></div><p align="center"><em>旗下艺人郭鑫被指涉及爱情诈骗，午言媒体发声明驳斥指控并报警</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_audience-fight-interrupts-hip-hop-performance.jpeg%3Fitok%3DP9U8OLFD&q=75"></div><p align="center"><em>嘻哈团体台上演出，台下观众打起来了！</em></p>
-
-午言媒体艺人郭鑫近日 卷入疑似爱情诈骗风波 ，经纪公司昨天（28日）再度发表声明，强调有关指控失实且毫无根据，并证实已向警方报案。
-
-曾以“郭奕鑫”之名参加《才华横溢出新秀2019》并跻身24强的郭鑫，早前被指涉及爱情诈骗。 他随后发声澄清 ，指有人开设假账号冒充自己，并呼吁公众提高警惕，切勿轻信有关账号发出的信息。
-
-据早前报道，一名匿名人士爆料，声称一名自称郭鑫的人以发展恋爱及亲密关系为承诺，说服其购买价值200元的游戏点卡，却未兑现承诺。爆料者声称已就此事报警。
-
-午言媒体继23日回应后，昨天再度发表官方声明，强调有关郭鑫涉及爱情诈骗的指控失实且毫无根据。公司已向警方报案，并正全力配合有关当局的调查工作。
-
-由于案件仍在调查中，午言媒体表示暂不对事件细节作进一步回应，同时呼吁公众切勿妄加揣测或传播未经证实的信息。
-
-午言媒体也强调，公司高度重视旗下艺人的身心福祉及声誉，并保留对任何散布不实或诽谤性言论者采取法律行动的权利。公司感谢公众一直以来的支持与耐心，并表示将在适当时候公布最新进展。
-
-標籤：郭鑫、Bryan Kok
-
-
----
 ### 2年前发文“我的人生已经很足够” 林玉书一语成谶？
 
 *2026-12-29 08:55｜vibes by 8world*
@@ -3103,10 +2899,6 @@ JTM由HIGHCHEN、B-Alan、VDO及TomD组成，4人平日各有正职，因共同�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_bryankok_noontalk_media.jpg%3Fitok%3DR-PXheQc&q=75"></div><p align="center"><em>旗下艺人郭鑫被指涉及爱情诈骗，午言媒体发声明驳斥指控并报警</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_audience-fight-interrupts-hip-hop-performance.jpeg%3Fitok%3DP9U8OLFD&q=75"></div><p align="center"><em>嘻哈团体台上演出，台下观众打起来了！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_yuto-lin-said-her-life-was-enough.jpeg%3Fitok%3DRcmX4ZNx&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
@@ -3137,10 +2929,6 @@ JTM由HIGHCHEN、B-Alan、VDO及TomD组成，4人平日各有正职，因共同�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_ayden-sng-cover.jpg%3Fitok%3DNfAalEfW&q=75"></div><p align="center"><em>TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全网泪崩</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_chasetan_cynthiakoh_marcuschin.jpg%3Fitok%3D4gqJdsJW&q=75"></div><p align="center"><em>父母漂洋过海谋生、当小贩早出晚归 陈建彬、许美珍、陈锦宏传承刻苦耐劳精神</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3202,10 +2990,6 @@ JTM由HIGHCHEN、B-Alan、VDO及TomD组成，4人平日各有正职，因共同�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_ayden-sng-cover.jpg%3Fitok%3DNfAalEfW&q=75"></div><p align="center"><em>TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全网泪崩</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_chasetan_cynthiakoh_marcuschin.jpg%3Fitok%3D4gqJdsJW&q=75"></div><p align="center"><em>父母漂洋过海谋生、当小贩早出晚归 陈建彬、许美珍、陈锦宏传承刻苦耐劳精神</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_choi-siwon.jpg%3Fitok%3D29nVDFEG&q=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
 
 （综合讯）始源终于脱单了？韩国男团Super Junior成员 崔始源 今天（28日）在个人社媒账号分享冬日生活照，原本只是想记录悠闲的散步时光，没想到一张与短发女子并肩而行的照片，竟意外掀起恋爱联想！面对粉丝好奇追问，始源火速现身留言区，还亲自用中文揭晓神秘女子的身份，笑翻一众网民。
@@ -3224,6 +3008,56 @@ JTM由HIGHCHEN、B-Alan、VDO及TomD组成，4人平日各有正职，因共同�
 
 
 ---
+### 吴君如携20岁爱女首拍Tory Burch时尚大片！母女同框优雅迎羊年
+
+*2026-12-28 18:51｜陈诗雨*
+
+摘要：吴君如与20岁女儿陈是知首次合作，为Tory Burch拍摄2027羊年特别系列形象大片及微电影，母女分别展现优雅与青春风格。
+
+陈是知近年逐渐受关注，继17岁拍广告、2025年亮相巴黎名媛舞会Le Bal des Débutantes后，这次再度以时尚造型吸睛。
+
+微电影取材母女真实相处，讲述新年前夕妈妈赴海外探望女儿送惊喜；吴君如称，能借镜头记录温馨日常，格外有意义。
+
+Tory Burch 2027羊年系列融入羊剪绒、红色服饰与包款，并推出羊形钥匙扣、红包封等应景设计，增添新春趣味。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_sandra-ng.jpg%3Fitok%3D59ysoF82&q=75"></div><p align="center"><em>（图：Tory Burch）</em></p>
+
+影后妈妈遇上时尚新星女儿，会擦出怎样的火花？61岁香港影后 吴君如 与导演陈可辛的20岁爱女Jillian 陈是知 ，近日首度携手为纽约时尚品牌Tory Burch拍摄2027羊年特别系列形象大片及微电影。
+
+首次挑战时尚形象广告的陈是知，面对镜头丝毫不见生涩，举手投足颇有妈妈的明星气场。平日搞笑亲民的吴君如，这回也展现优雅贵气的一面，母女同框格外吸睛！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_sandra-ng_0.jpg%3Fitok%3DjhXSZSpX&q=75"></div>
+
+陈是知过去鲜少公开露面，直到17岁那年与爸妈合拍银行广告，之后也不时陪同父母出席电影首映礼及影展。
+
+2025年11月，19岁的 陈是知获邀出席采用严格邀请制的巴黎名媛舞会Le Bal des Débutantes ，以一袭蓝色高级定制礼服惊艳亮相，成为华人圈热议的焦点。如今携手影后妈妈拍摄时尚大片，越来越有明星架势！
+
+这回，吴君如和陈是知各自展现不同世代的时尚魅力。吴君如穿上2027早春系列长版大衣，手拎红色Romy鳄鱼纹水桶包，优雅大气又不失新春喜气。陈是知则以动物纹短夹克搭配紫色排扣长裙，配上点缀小花刺绣的Romy T Monogram水桶包，复古中带点年轻俏皮感。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_jillian-chan.jpg%3Fitok%3DWaZBRyHA&q=75"></div>
+
+母女俩也与模特儿华依澜携手演出微电影，剧情取材自真实的母女日常，讲述农历新年前夕，妈妈飞往国外探望女儿，为她和同学送上过节惊喜。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_sandra-ng2.jpg%3Fitok%3Dd322IO0_&q=70"></div>
+
+吴君如也分享，能在新春通过镜头呈现母女俩真实又温馨的相处点滴，对她而言特别有意义。
+
+迎接2027羊年，Tory Burch将毛茸茸的羊剪绒元素融入外套及包款，Field运动鞋及针织毛衣也换上喜气洋洋的红色。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_tory-burch-bags.jpg%3Fitok%3DPpg_M-wN&q=75"></div>
+
+在四季如夏的新加坡，想为新春造型增添生肖趣味，也可从配饰下手！俏皮的羊形钥匙扣、融入花卉刺绣的经典T Monogram包款，既应景又不失时髦感。
+
+標籤：2027新春攻略、Tory Burch、吴君如、Sandra Ng、陈是知、Jillian Chan
+
+
+---
 ### Onitsuka Tiger变身“软萌小绵羊”！2027羊年限定MEXICO 66换上毛绒虎爪纹
 
 *2026-12-27 22:56｜陈诗雨*
@@ -3237,10 +3071,6 @@ JTM由HIGHCHEN、B-Alan、VDO及TomD组成，4人平日各有正职，因共同�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_bryankok_noontalk_media.jpg%3Fitok%3DR-PXheQc&q=75"></div><p align="center"><em>旗下艺人郭鑫被指涉及爱情诈骗，午言媒体发声明驳斥指控并报警</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_audience-fight-interrupts-hip-hop-performance.jpeg%3Fitok%3DP9U8OLFD&q=75"></div><p align="center"><em>嘻哈团体台上演出，台下观众打起来了！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
@@ -3294,10 +3124,6 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_ayden-sng-cover.jpg%3Fitok%3DNfAalEfW&q=75"></div><p align="center"><em>TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全网泪崩</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_chasetan_cynthiakoh_marcuschin.jpg%3Fitok%3D4gqJdsJW&q=75"></div><p align="center"><em>父母漂洋过海谋生、当小贩早出晚归 陈建彬、许美珍、陈锦宏传承刻苦耐劳精神</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_myboyfriendisablackcat.jpg%3Fitok%3DbtsSAzzD&q=75"></div><p align="center"><em>（图：堂堂映画）</em></p>
 
 新加坡原创故事以韩语走向国际！本地制作公司堂堂映画推出首部AI短剧《我的男友是黑猫》（My Boyfriend Is a Black Cat），全剧共40集，将于2027年1月在短剧平台NetShort全球首播。
@@ -3326,13 +3152,7 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 
 *2026-12-28 11:15｜vibes by 8world*
 
-TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全网泪崩
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_ayden-sng-cover.jpg%3Fitok%3DNfAalEfW&q=75"></div>
-
-父母漂洋过海谋生、当小贩早出晚归 陈建彬、许美珍、陈锦宏传承刻苦耐劳精神
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_chasetan_cynthiakoh_marcuschin.jpg%3Fitok%3D4gqJdsJW&q=75"></div>
+旗下艺人郭鑫被指涉及爱情诈骗，午言媒体发声明驳斥指控并报警
 
 谈女性经济独立被指暗酸新加坡前夫，徐若瑄发声澄清！
 
@@ -3357,10 +3177,6 @@ TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全�
 *2026-12-28 11:01｜vibes by 8world*
 
 旗下艺人郭鑫被指涉及爱情诈骗，午言媒体发声明驳斥指控并报警
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_bryankok_noontalk_media.jpg%3Fitok%3DR-PXheQc&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_audience-fight-interrupts-hip-hop-performance.jpeg%3Fitok%3DP9U8OLFD&q=75"></div><p align="center"><em>嘻哈团体台上演出，台下观众打起来了！</em></p>
 
 谈女性经济独立被指暗酸新加坡前夫，徐若瑄发声澄清！
 
@@ -3396,10 +3212,6 @@ TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_bryankok_noontalk_media.jpg%3Fitok%3DR-PXheQc&q=75"></div><p align="center"><em>旗下艺人郭鑫被指涉及爱情诈骗，午言媒体发声明驳斥指控并报警</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_audience-fight-interrupts-hip-hop-performance.jpeg%3Fitok%3DP9U8OLFD&q=75"></div><p align="center"><em>嘻哈团体台上演出，台下观众打起来了！</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_music_mariah-carey-christmas_song-wins-copyright-lawsuit.jpeg%3Fitok%3DwafvEhQU&q=75"></div>
 
 （综合讯）每逢圣诞节，Mariah Carey的经典歌曲“All I Want For Christmas Is You”几乎无处不在。这首发行超过30年的圣诞神曲，不仅让她稳坐“圣诞女王”宝座，近日更传来胜诉消息。
@@ -3429,10 +3241,6 @@ TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_bryankok_noontalk_media.jpg%3Fitok%3DR-PXheQc&q=75"></div><p align="center"><em>旗下艺人郭鑫被指涉及爱情诈骗，午言媒体发声明驳斥指控并报警</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_audience-fight-interrupts-hip-hop-performance.jpeg%3Fitok%3DP9U8OLFD&q=75"></div><p align="center"><em>嘻哈团体台上演出，台下观众打起来了！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3464,13 +3272,7 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 材料：鸡蛋/2个隔夜白饭/1碗（约300g）食用油/适量蒜末/1茶匙虾仁、午餐肉（切块）/各50g盐/半茶匙白胡椒粉/少许生抽/半茶匙葱花/少许做法：1. 将1个鸡蛋打散，倒入隔夜白饭中，充分拌匀，让每粒米饭均匀裹上一层薄薄的蛋液。2. 将锅烧热，加入少许油，将另一个鸡蛋炒至蓬松、约七成熟，盛出备用。3. 锅中加入适量食用油，放入蒜末爆香，再加入虾仁和午餐肉块，炒至熟透并散发香气。4. 倒入黄金蛋液米饭，转中大火，不断用锅铲推、压、翻炒，将米饭炒散。炒至饭粒松散、蛋香浓郁，颜色呈现漂亮的金黄色。5. 加入盐、白胡椒粉及少许生抽，翻炒均匀，再放入之前炒好的鸡蛋。6. 撒上葱花，快速翻炒几下，即可出锅。
 
-TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全网泪崩
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_ayden-sng-cover.jpg%3Fitok%3DNfAalEfW&q=75"></div>
-
-父母漂洋过海谋生、当小贩早出晚归 陈建彬、许美珍、陈锦宏传承刻苦耐劳精神
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_chasetan_cynthiakoh_marcuschin.jpg%3Fitok%3D4gqJdsJW&q=75"></div>
+旗下艺人郭鑫被指涉及爱情诈骗，午言媒体发声明驳斥指控并报警
 
 谈女性经济独立被指暗酸新加坡前夫，徐若瑄发声澄清！
 
@@ -3486,13 +3288,53 @@ TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全�
 
 
 ---
+### Penang Place将提前结业，夫妻感恩顾客支持供6名子女念完大学
+
+*2026-12-26 16:28｜陈祎婷*
+
+摘要：经营23年的Penang Place宣布，结业时间由原定2027年3月底提前至2027年2月底，3月将用于拆除设备、清空装潢，并在3月31日前把新达城店面交还业主。
+
+Penang Place今年11月已说明，餐厅因租约届满结束营业；业者Paul Ooi与妻子Hannah透露，仍在探讨品牌未来延续的可能。
+
+Paul Ooi分享，自己2003年48岁遭裁员后与妻子创业，在顾客多年支持下，成功供6名子女完成大学学业，并感谢食客一路陪伴。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ls_food_penang_place.jpg%3Fitok%3DkhQhWz1i&q=75"></div><p align="center"><em>（图：商家社交媒体）</em></p>
+
+本地知名槟城美食自助餐餐厅Penang Place 早前宣布将于2027年3月底结束营业 ，业者黄吉合（Paul Ooi）与妻子Hannah近日更新消息，透露餐厅将提前至明年2月底结业，以腾出一个月的时间拆除设备及装潢，并将店面归还业主。夫妻俩也感性回顾创业历程，感谢顾客多年来的支持，让他们得以供6名子女完成大学学业。
+
+经营23年的Penang Place今年11月在社交媒体发文宣布，由于位于新达城（Suntec City）的店面租约将在2027年3月31日届满，餐厅将结束营业，不过业者仍在探讨延续品牌的可能性。
+
+Paul稍早再度发文，宣布餐厅将营业至2027年2月底，因为需要整个3月拆除设备及装潢，并在3月31日前将店面恢复至空置状态，交还业主。
+
+Paul在贴文中也分享了夫妻俩一路走来的创业故事。
+
+他透露，自己在马来西亚太平长大，从小就喜欢看母亲及祖母下厨。2003年，时年48岁的他遭公司裁员，于是与妻子凭着信念踏上创业之路，创立Penang Place。
+
+当时，夫妻俩的6名子女年龄介于7岁至16岁。在顾客多年来的支持下，夫妻俩得以供6名子女完成大学学业。
+
+如今，6名子女中有两人继承父母衣钵，投身餐饮业，一人在非洲担任传教士，一人是医生，另外两人则是教师。6名子女均已成家，夫妻俩目前也迎来了8名孙辈。
+
+夫妻俩感谢顾客多年来的厚爱，尤其是过去数周收到的热烈支持，让他们深受感动，也让他们能以更好的条件迈向人生下一阶段。
+
+Paul也邀请顾客在餐厅结业前，携同亲友前来品尝喜爱的槟城美食，包括无限量供应的辣椒螃蟹及榴梿甜品（Durian Pengat）。
+
+夫妻俩更亲切地表示，若顾客到店时见到他们，不妨挥手打招呼，他们希望能与大家叙旧，并亲自道谢。
+
+尽管新达城店面即将结束营业，夫妻俩仍对未来抱有期待，希望在人生的新篇章中，能有机会继续为顾客及家人服务。
+
+標籤：penang place
+
+
+---
 ### 新年要旺！慧戒师傅分析2027羊年运程
 
 *2026-12-14 15:23｜vibes by 8world*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_ayden-sng-cover.jpg%3Fitok%3DNfAalEfW&q=75"></div><p align="center"><em>TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全网泪崩</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_chasetan_cynthiakoh_marcuschin.jpg%3Fitok%3D4gqJdsJW&q=75"></div><p align="center"><em>父母漂洋过海谋生、当小贩早出晚归 陈建彬、许美珍、陈锦宏传承刻苦耐劳精神</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F01%2F06%2Flogo_huimaster_2_0.png%3Fitok%3DhiD6NrqL&q=75"></div>
 
@@ -3712,10 +3554,6 @@ TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_ayden-sng-cover.jpg%3Fitok%3DNfAalEfW&q=75"></div><p align="center"><em>TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全网泪崩</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_chasetan_cynthiakoh_marcuschin.jpg%3Fitok%3D4gqJdsJW&q=75"></div><p align="center"><em>父母漂洋过海谋生、当小贩早出晚归 陈建彬、许美珍、陈锦宏传承刻苦耐劳精神</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20270101_ls_horoscope-forecast_01.jpg%3Fitok%3D8lpSPZW2&q=75"></div><p align="center"><em>（图：韩剧《我的出走日记》剧照）</em></p>
 
 新的一年，有人准备升职加薪，有人蠢蠢欲动想跳槽，也有人只求老板少画几个饼。2027年，你的事业运是一路绿灯，还是需要踩踩刹车？收好这份星座职场攻略，绿灯加速，黄灯观望，红灯避雷，找对节奏照样有机会逆风翻盘！
@@ -3770,10 +3608,6 @@ Roanne受访时也不忘为幕后同事发声，反映她在个人走红之余�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_bryankok_noontalk_media.jpg%3Fitok%3DR-PXheQc&q=75"></div><p align="center"><em>旗下艺人郭鑫被指涉及爱情诈骗，午言媒体发声明驳斥指控并报警</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_audience-fight-interrupts-hip-hop-performance.jpeg%3Fitok%3DP9U8OLFD&q=75"></div><p align="center"><em>嘻哈团体台上演出，台下观众打起来了！</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ls_career-bts_01.png%3Fitok%3D2vdqUubN&q=75"></div>
 
 （图：taemellhv@IG、翻拍The Kallang视频）
@@ -3813,10 +3647,6 @@ Roanne受访时也不忘为幕后同事发声，反映她在个人走红之余�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_bryankok_noontalk_media.jpg%3Fitok%3DR-PXheQc&q=75"></div><p align="center"><em>旗下艺人郭鑫被指涉及爱情诈骗，午言媒体发声明驳斥指控并报警</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_audience-fight-interrupts-hip-hop-performance.jpeg%3Fitok%3DP9U8OLFD&q=75"></div><p align="center"><em>嘻哈团体台上演出，台下观众打起来了！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming1a.jpg%3Fitok%3Dt9M7ZWFM&q=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
 
@@ -3879,10 +3709,6 @@ Sunway Puteri Hills主打户外体验，可看海边灯饰、扭蛋屋，集齐3
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_bryankok_noontalk_media.jpg%3Fitok%3DR-PXheQc&q=75"></div><p align="center"><em>旗下艺人郭鑫被指涉及爱情诈骗，午言媒体发声明驳斥指控并报警</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_audience-fight-interrupts-hip-hop-performance.jpeg%3Fitok%3DP9U8OLFD&q=75"></div><p align="center"><em>嘻哈团体台上演出，台下观众打起来了！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox03.jpg%3Fitok%3DNeGeNRwS&q=35"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
 
@@ -3964,10 +3790,6 @@ RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可
 
 旗下艺人郭鑫被指涉及爱情诈骗，午言媒体发声明驳斥指控并报警
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_bryankok_noontalk_media.jpg%3Fitok%3DR-PXheQc&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_audience-fight-interrupts-hip-hop-performance.jpeg%3Fitok%3DP9U8OLFD&q=75"></div><p align="center"><em>嘻哈团体台上演出，台下观众打起来了！</em></p>
-
 谈女性经济独立被指暗酸新加坡前夫，徐若瑄发声澄清！
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
@@ -3981,3 +3803,61 @@ RTS Operations今天（22日）发文告说，票价按出发国家的货币收�
 RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5分钟，不需要提前订票或划位。你可以选择在自动闸门直接付费，或通过RTS Link应用程式和网站购票，也可以在车站的售票机买票。
 
 標籤：新柔地铁、RTS Link
+
+
+---
+### 歌手艾薇想当打女，霸气喊话：钱少没关系，我一定接！
+
+*2026-12-18 10:46｜林家豪*
+
+摘要：艾薇在音乐上已尝试多种风格，现阶段想跨界拍戏，尤其想挑战卧底、杀手或警察等动作角色，直言即使片酬不高也愿意接演。
+
+艾薇希望有机会与王识贤合作，饰演对方女儿，连台语剧也愿意尝试，继续朝武打女星梦迈进。
+
+艾薇与小3岁的吳霏感情稳定，并组成“iF”一起发展音乐；两人经历磨合后合作更顺，也暂时不急着结婚。
+
+谈到老板邱锋泽，艾薇形容对方私下比荧幕上更放得开，像哥哥般没有距离感，也很愿意支持和倾听旗下艺人。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_01.jpg%3Fitok%3D1pqCqEQu&q=75"></div><p align="center"><em>（图：艾薇IG）</em></p>
+
+在台湾发展演艺事业的马来西亚女歌手艾薇，不只拥有爆发力十足的唱功，还有一个武打女星梦！她自认身手不凡，渴望跨界挑战动作戏。
+
+艾薇接受vibes专访时透露，从R&B、抒情歌曲到摇滚及唱跳，她已尝试过多种音乐风格，现阶段更希望在音乐之外寻求突破，尤其钟情动作戏，想挑战卧底、杀手或警察等角色。
+
+艾薇对自己的身手相当有信心，更迫不及待想一圆武打女星梦，直言只要有机会出演动作戏，即使片酬不高也愿意接演。她更主动向影视圈喊话：“钱少没关系，我一定接！有人要找我拍戏吗？我很厉害打的哦！”
+
+艾薇还有一个演戏心愿，就是与台湾演员王识贤合作，饰演对方的女儿，甚至不介意挑战台语剧。王识贤早前担任她的演唱会嘉宾，两人曾在台上演出一小段戏，让她过足戏瘾。
+
+“这样就圆了我自己的梦，也圆了我爸爸的梦。但我相信吸引力法则，我一直想、一直想，我觉得有一天一定会成功的。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_02.jpg%3Fitok%3DZQAEkbyW&q=75"></div>
+
+艾薇与小3岁的男友吳霏交往多年，感情始终甜蜜，两人更从情侣变成音乐搭档，组成双人组合“iF”，携手在音乐路上探索更多可能性。
+
+艾薇透露，他和吳霏都是射手座，性格直接又有主见，早在组成组合之前，平时就难免发生争执。
+
+两人没有固定由谁先让步，而是视情况而定。“看那个事情谁错，如果我错的话，我就说对不起；他错的话，他就说对不起。但我比较少错，哈哈！”
+
+虽然交往多年，但艾薇笑称两人还没有“老夫老妻”的感觉，成为工作伙伴后，反而发现彼此还有不少需要磨合的地方。
+
+艾薇坦言，两人在组合成立初期经历了一个月的磨合期，尤其在工作节奏和沟通方式上有所不同。
+
+她自认个性较急，想到什么就会立即提出，希望对方尽快执行，吳霏则需要一些时间消化和思考。为了让合作更加顺利，两人都愿意为对方作出调整，而这段磨合过程也让彼此的感情进一步升温。
+
+尽管感情稳定，两人现阶段并不急于步入人生的下一阶段。艾薇透露，成家可能还需要等上几年，笑言：“因为吳霏小我3岁啦，他还很年轻，是千禧年出生的。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_03.jpg%3Fitok%3D7JLpgcQK&q=75"></div>
+
+艾薇与身为老板的本地歌手邱锋泽私交甚笃。她形容，尽管对方是乐坛大前辈，却从未让她感到有距离感。“其实我们跟锋泽哥的相处不像跟老板的相处，比较像是一个哥哥。”
+
+她更爆料：“他私底下比在荧幕上疯很多，是一个很疯狂的人，但可能一般人看不出来。他要跟你非常熟悉、关系很亲近，才会展现自己幼稚的一面。”
+
+艾薇也大赞邱锋泽是个十分支持旗下艺人的老板，不仅给予艺人支持，也愿意认真聆听大家的想法和需求。
+
+標籤：艾薇、Ivy Lee

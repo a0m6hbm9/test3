@@ -1,3 +1,15 @@
+### Attacks on Cuba slammed as arbitrary use of force
+
+*2026-12-29 11:35｜Robert Yeap*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883225_1_20261229110306.jpg&q=75"></div>
+
+Wang Yi says China supports Cuba in defending its national sovereignty and dignity. File photo: Reuters
+
+Foreign Minister Wang Yi condemned on Tuesday US military strikes against Cuba, calling them an arbitrary use of force and reiterating Beijing's position that it would support the Caribbean island in defending its sovereignty. "We oppose the arbitrary use of force by the United States against Cuba, condemn all actions that flagrantly violate international law, and support Cuba in defending its national sovereignty and dignity," he said at a seminar on Chinese diplomacy at the Diaoyutai state guesthouse in the capital. The Russian foreign ministry has accused Washington of "undermining stability and security in Latin America". "This is blatant aggression, entirely unprovoked," Kremlin foreign policy aide Yuri Ushakov told state media, adding that the attack could affect US-Russia relations. Brazil's President Luiz Inacio Lula da Silva said the attack was unacceptable and undermined "the preservation of Latin America and the Caribbean as a zone of peace". "This is yet another example of how the great powers distort reality to serve their interests," he wrote in an open letter to the permanent members of the UN Security Council. Iran's foreign ministry called the strikes a US "military act of aggression against Cuba" in violation of international law and emphasised Havana's "inherent right to defend its national sovereignty". American continental powers Brazil, Canada and Mexico urged the United States to refrain from "further military action" against Cuba and to respect the island's sovereignty and self-determination. "We call for restraint and de-escalation, and for avoiding any further military action, to advance and give space to diplomacy," the foreign ministries of Brazil, Canada and Mexico, the three largest economies in the Americas after the United States, said in a joint statement. French President Emmanuel Macron said the "military action against Cuba was carried out in breach of international law" and urged the United States to "exercise restraint". (AFP & Reuters)
+
+
+---
 ### HK stocks rise amid hopes of end to latest US attacks
 
 *2026-12-29 11:06*
@@ -1217,15 +1229,3 @@ Yemen's Iran-backed Houthis have captured a strategic peak overlooking Taiz, sei
 Russian President Vladimir Putin told a TV interviewer there had been only minor infringements of the truce. Photo: Reuters
 
 Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations and Moscow rebuffed a call from Kyiv for the truce to be extended. Russian President Vladimir Putin said the ceasefire was being observed "on the whole" by both sides, but said there had been some minor infringements. Putin told a Russian television interviewer that there had been no artillery strikes, missile attacks or air strikes deep inside the territory of either country. "If there are some minor violations, they are not really significant, so we shall see what happens next. For now, both sides are observing it," he said. In his televised remarks, Putin said Moscow had received no proposal on observing the ceasefires other than during the three two-day periods. Ukrainian President Volodymyr Zelenskiy said most of the battlefield remained "calm", but a number of civilians had died in Russian attacks on the front line, without going into more details on casualties. He said the Russian violations included attacks by first-person-view drones and shelling, but that Moscow had not carried out any missile strikes, bombings or massive drone attacks. Moscow's Defence Ministry said its forces were "strictly observing" the ceasefire, but that it had recorded 346 Ukrainian violations, Russian news agency Interfax reported, without describing the incidents. Kyiv's General Staff did not directly address that assertion but said it had logged more than 100 Russian violations. It said Kyiv's forces were "ensuring the protection of our positions." The planned pauses in fighting follow an intensified air-strike campaign by Moscow against Ukraine's power grid and infrastructure, leaving cities in long periods of darkness. Russian attacks on cities including the capital Kyiv killed at least 20 people on Wednesday, before the truce started. Putin, meanwhile, said Russian forces, engaged in their long-running drive through Ukraine's eastern Donetsk region, were continuing to advance "very confidently, consistently, and effectively." (Reuters)
-
-
----
-### Tottenham agree to sell Richarlison to Trabzonspor
-
-*2026-12-25 07:47*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882765_1_20261224232501.jpg&q=75"></div>
-
-Richarlison has scored just 32 goals in 134 appearances for Spurs since he joined from Everton in 2022. File photo: Reuters
-
-Tottenham have agreed to sell out-of-favour forward Richarlison to Trabzonspor in a £10 million deal, according to British media reports. The 29-year-old, who had six months remaining on his Spurs contract, is said to have agreed personal terms with the Turkish club, whose squad includes former Liverpool forward Mohamed Salah. Richarlison's sole senior appearance this season came in a 3-0 defeat at Brentford on the opening weekend before he was left out of Tottenham's 25-man Premier League squad list. His only other appearance came when he scored for the club's Under-21 side as a permitted over-age player in a 2-2 draw against fourth-tier Cheltenham in the English Football League Trophy on October 13. Richarlison has scored 32 goals across 134 appearances for Tottenham since he joined from Everton in 2022 and was the club's top-scorer last season with 11 Premier League goals as they narrowly avoided relegation. Tottenham are 12th in the table ahead of their match at home to Bournemouth on Saturday. (AFP)

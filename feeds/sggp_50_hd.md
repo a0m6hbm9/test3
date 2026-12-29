@@ -350,6 +350,28 @@
 
 
 ---
+### 美国民主党推动通过阻止针对古巴军事行动的决议
+
+*2026-12-29 10:31｜霞庄*
+
+当地时间12月28日，美国众议院民主党领袖哈基姆·杰弗里斯（Hakeem Jeffries）表示，新一届国会于2027年1月3日开始履职后，该党议员将推动通过一项决议，要求结束针对古巴的军事行动。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/bajokv/2026_12_29/img-9808-8834.png?w=1200&ssl=1&quality=75"></div>
+
+这一声明是在美国当天对古巴发动军事袭击后作出的。据美国媒体报道，民主党还计划举行听证会，并设法阻止向未经国会授权的军事行动拨款。
+
+12月28日，预计将出任参议院情报委员会主席的参议员马克·沃纳（Mark Warner）表示，国家情报总监杰伊·克莱顿（Jay Clayton）和中央情报局（CIA）局长约翰·拉特克利夫（John Ratcliffe）已同意于下周出席该委员会的闭门听证会。议员们还呼吁国务卿马可·鲁比奥和国防部长皮特·赫格塞思到国会接受质询。
+
+据美国全国广播公司（NBC）报道，在接到美国国务卿马可·鲁比奥（Marco Rubio）通过电话通报对古巴发动袭击的消息后，参议院民主党领袖查克·舒默表示，政府方面未能提出证据，证明古巴对美国及其利益构成直接或迫在眉睫的威胁。他还指出，国会领导人在袭击发生前并未得到征询。
+
+与此同时，美国总统唐纳德·特朗普（Donald Trump）坚称古巴对美国构成直接威胁，但承认华盛顿方面并未发现任何表明古巴有意发动袭击的声明。
+
+古巴总统米格尔·迪亚斯-卡内尔（Miguel Díaz-Canel）驳斥了有关古巴研发用于攻击美国领土武器的指控。
+
+標籤：美国民主党、古巴、美国国会、众议院、参议院、哈基姆杰弗里斯、马克沃纳、查克舒默、唐纳德特朗普、马可鲁比奥
+
+
+---
 ### 胡志明市环市三路17公里主线通车 缓解市区交通拥堵
 
 *2026-12-29 10:17｜辉武记录*
@@ -572,38 +594,6 @@
 
 
 ---
-### 数据数字化为农业增长注入新动能
-
-*2026-12-29 06:45*
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_28/potal-10-su-kien-noi-bat-cua-viet-nam-7771.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>无人机在农业生产区域监测中的应用有助于提高管理效率和数据利用效率，更好地服务于生产活动。图自越通社</em></p>
-
-据越通社报道，2026年，尽管面临全球供应链波动、投入成本增加、绿色标准日益严格和技术障碍多样等挑战，越南农业仍保持生产稳定，促进出口增长。值得关注的是，数据数字化进程得到大力推进，逐步革新管理与生产方式，为农业开辟发展空间。
-
-越南农业与环境部副部长邓玉碟表示，2026年，全行业国内生产总值（GDP）增长超过4%，创8年来新高；稻谷产量预计达4367万吨。农林水产品出口额约达750亿美元，贸易顺差超过210亿美元，为保护国家粮食安全，确保农村居民生计作出贡献。
-
-另外，数据数字化正在推动农业管理发生深刻变革。截至2026年12月14日，全国已完成约7500万块土地数据的同步工作，其中6718万块土地数据已接入国家数据中心。
-
-在农产品生产领域，农业与环境部的农产品溯源系统自2026年6月30日起正式运行。截至12月中旬，该系统已记录252家企业、3059户农户登记超过130万种产品，其中超过16.5万种产品具备实际溯源数据。
-
-全国累计发放种植区代码10252个、包装厂代码1841个。值得关注的是，中国批准了1577个榴莲种植区代码和247个榴莲包装厂代码。农业与环境部已针对输华15个集装箱的榴莲开展全流程电子溯源试点，缩短了通关时间，提升产品竞争力。
-
-打通数据堵点 为2027年增长注入新动能
-
-2027年，越南农业与环境部门设定了GDP增长3.8%至4%、出口额达772亿至780亿美元的目标；同时完善国家土地数据库，实现100%专业数据与国家数据中心互联互通，推动农产品交易所投入运营，并提高溯源效果。
-
-为实现上述目标，农业部门需要解决与科技、数据共享相关的财务障碍，并优先发展战略基础设施，为协会和企业参与研究、投资绿色生产创造便利条件，实现数据无缝对接。
-
-事实上，不少企业科技解决方案有利于破除现有的“瓶颈”。金种子科技有限责任公司（GST）研发了TrustID解决方案，通过电子日志、语音及定位数据对每批农产品进行识别与溯源。当出现质量问题时，该技术有助于精准定位种植区及生产资料使用过程。
-
-2027—2030年阶段，农业与环境部将为主力出口产业链扩大全流程电子溯源，优先覆盖高风险品类及要求逐批核验的出口市场，将数据与国家数据中心联通。
-
-推进土地、种植区、耕作档案、产品数据数字化进程正逐步形成农业同步透明的管理方式，助力提高价值链透明度，提升生产效果和农产品竞争力，为越南农业可持续发展注入强劲动力。
-
-標籤：数据数字化、农业增长、越南农业与环境部、农林水产品出口、农产品溯源系统、种植区代码、包装厂代码、榴莲、金种子科技有限责任公司（GST）、TrustID
-
-
----
 ### 西贡河沿岸多条道路因潮汛积水
 
 *2026-12-28 14:04｜更新：2026-12-28 17:28｜维陈*
@@ -810,13 +800,45 @@
 
 
 ---
+### 数据数字化为农业增长注入新动能
+
+*2026-12-29 06:45*
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_28/potal-10-su-kien-noi-bat-cua-viet-nam-7771.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>无人机在农业生产区域监测中的应用有助于提高管理效率和数据利用效率，更好地服务于生产活动。图自越通社</em></p>
+
+据越通社报道，2026年，尽管面临全球供应链波动、投入成本增加、绿色标准日益严格和技术障碍多样等挑战，越南农业仍保持生产稳定，促进出口增长。值得关注的是，数据数字化进程得到大力推进，逐步革新管理与生产方式，为农业开辟发展空间。
+
+越南农业与环境部副部长邓玉碟表示，2026年，全行业国内生产总值（GDP）增长超过4%，创8年来新高；稻谷产量预计达4367万吨。农林水产品出口额约达750亿美元，贸易顺差超过210亿美元，为保护国家粮食安全，确保农村居民生计作出贡献。
+
+另外，数据数字化正在推动农业管理发生深刻变革。截至2026年12月14日，全国已完成约7500万块土地数据的同步工作，其中6718万块土地数据已接入国家数据中心。
+
+在农产品生产领域，农业与环境部的农产品溯源系统自2026年6月30日起正式运行。截至12月中旬，该系统已记录252家企业、3059户农户登记超过130万种产品，其中超过16.5万种产品具备实际溯源数据。
+
+全国累计发放种植区代码10252个、包装厂代码1841个。值得关注的是，中国批准了1577个榴莲种植区代码和247个榴莲包装厂代码。农业与环境部已针对输华15个集装箱的榴莲开展全流程电子溯源试点，缩短了通关时间，提升产品竞争力。
+
+打通数据堵点 为2027年增长注入新动能
+
+2027年，越南农业与环境部门设定了GDP增长3.8%至4%、出口额达772亿至780亿美元的目标；同时完善国家土地数据库，实现100%专业数据与国家数据中心互联互通，推动农产品交易所投入运营，并提高溯源效果。
+
+为实现上述目标，农业部门需要解决与科技、数据共享相关的财务障碍，并优先发展战略基础设施，为协会和企业参与研究、投资绿色生产创造便利条件，实现数据无缝对接。
+
+事实上，不少企业科技解决方案有利于破除现有的“瓶颈”。金种子科技有限责任公司（GST）研发了TrustID解决方案，通过电子日志、语音及定位数据对每批农产品进行识别与溯源。当出现质量问题时，该技术有助于精准定位种植区及生产资料使用过程。
+
+2027—2030年阶段，农业与环境部将为主力出口产业链扩大全流程电子溯源，优先覆盖高风险品类及要求逐批核验的出口市场，将数据与国家数据中心联通。
+
+推进土地、种植区、耕作档案、产品数据数字化进程正逐步形成农业同步透明的管理方式，助力提高价值链透明度，提升生产效果和农产品竞争力，为越南农业可持续发展注入强劲动力。
+
+標籤：数据数字化、农业增长、越南农业与环境部、农林水产品出口、农产品溯源系统、种植区代码、包装厂代码、榴莲、金种子科技有限责任公司（GST）、TrustID
+
+
+---
 ### 2026年越南外交活动成果彰显国家地位 增强海外侨胞信心
 
 *2026-12-29 06:00*
 
 据越通社报道，2026年，越南开展了多项重要外交活动，为提升越南在国际舞台上的地位和威望作出了贡献。对于海外越南人社群而言，国家取得的外交成就不仅激发了民族自豪感，也进一步增强了他们的信心，拓展了融入国际社会的机遇，并更好地发挥连接越南与所在国的桥梁作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075302-525.jpg&q=75"></div><p align="center"><em>2026年12月26日，韩国越南人总会主席陶俊雄在旅居蔚山越南人协会执行委员会成立仪式上发表讲话。图：越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075302-525.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月26日，韩国越南人总会主席陶俊雄在旅居蔚山越南人协会执行委员会成立仪式上发表讲话。图：越通社</em></p>
 
 接受越通社驻首尔记者采访时，韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄表示，2026年，越南充满活力、保持稳定、展现自信的国家形象日益鲜明，成为全球价值链中负责任、值得信赖的合作伙伴，并在地区和国际事务中拥有越来越大的发言权。他对过去一年越南发生的三大变化印象尤为深刻，包括高科技合作和绿色经济实现突破、坚定推进体制改革，以及海外越南人群体的地位日益提升。
 
@@ -844,13 +866,13 @@
 
 12月28日，古巴外交部长布鲁诺·罗德里格斯·帕里利亚（Bruno Rodríguez Parrilla）宣布，古巴决定与美国断交。此前，古巴首都哈瓦那雷格拉区卡萨布兰卡地区一处隶属于古巴军事企业体系的设施遭到袭击。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2F1000045417-8820.png&q=75"></div><p align="center"><em>古巴外交部长布鲁诺·罗德里格斯·帕里利亚。（图片：越雄／越通社）</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_28/1000045417-8820.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴外交部长布鲁诺·罗德里格斯·帕里利亚。（图片：越雄／越通社）</em></p>
 
 据越通社驻哈瓦那记者报道，罗德里格斯在接受媒体采访时表示，古巴将规定美国外交人员离境的期限，同时根据双方达成的移民协议，暂停遣返古巴移民的航班。
 
 同样在12月28日，多个国家纷纷发声，反对针对古巴的军事行动，同时呼吁有关各方保持克制，避免局势进一步紧张，并在尊重国际法和国家主权的基础上，通过对话解决分歧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2F1000045415-9512.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_28/1000045415-9512.png?w=1200&ssl=1&quality=75"></div>
 
 2026年12月28日，古巴哈瓦那港附近一栋受损建筑。图片：新华社/越通社。
 
@@ -882,13 +904,13 @@
 
 据越通社报道，瞄准“东盟数据中心”定位，越南正加速吸引国际资本，逐步融入全球数字基础设施价值链。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fanh-starmason-2026-5476.jpg&q=75"></div><p align="center"><em>新加坡永续发展与环境部长兼主管贸易关系部长傅海燕（Grace Fu）、胡志明市人委会主席黎国峰与越南科学技术部副部长范德龙参观STARMASON超大规模数据中心综合体模型。图： Vietnam+</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/anh-starmason-2026-5476.jpg"></div><p align="center"><em>新加坡永续发展与环境部长兼主管贸易关系部长傅海燕（Grace Fu）、胡志明市人委会主席黎国峰与越南科学技术部副部长范德龙参观STARMASON超大规模数据中心综合体模型。图： Vietnam+</em></p>
 
 随着人工智能（AI）、云计算和数字经济的爆发式增长，数据中心正成为关键的战略基础设施。锚定“到2030年建成东盟数据中心”的目标，越南迎来新一轮投资机遇，但也亟待补齐算力、能源保障、国际互联互通以及数据保护机制等短板。
 
 人工智能的发展不仅靠算法和模型，更离不开强大的算力、存储、传输及运维设施。从模型训练、大数据处理到应用落地，AI系统都离不开高性能服务器、存储设备、传输网络和稳定电力的支撑；云计算、电商与数字金融的扩张也进一步推高了需求。可以说，数据中心已成为企业开拓新业务、提升生产力的核心底座。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F1-sonr0321-2866jpg-125.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/1-sonr0321-2866jpg-125.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南一座数据中心内部。图： Vietnam+
 
@@ -896,7 +918,7 @@
 
 届时，亚太地区数据中心容量有望翻至2.7倍，从目前的15135兆瓦（MW）增至在建及规划中的26455兆瓦。在众多市场中，越南潜力突出但供给明显偏紧——平均每140万人仅分摊到1兆瓦在运容量，供需缺口居区域前列。数字服务需求与现有基础设施之间的巨大落差，恰恰为新项目留出了广阔空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F2-starmason-7904.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/2-starmason-7904.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南力争2030年建成东盟数据中心，到2045年在数据治理、连接、开发和保护领域跻身区域前列。图： Vietnam+
 
@@ -910,7 +932,7 @@
 
 本土企业已率先在各环节展开布局。2026年12月8日，越南军队电信集团（Viettel）在河内和胡志明市双城启用两座AI专用数据中心，新增容量60兆瓦，旗下数据中心增至17座，总电力容量攀升至141.5兆瓦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F3-starmason-1693.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/3-starmason-1693.jpg?w=1200&ssl=1&quality=75"></div>
 
 STARMASON股份公司在胡志明市高科技园区举行最大容量达90兆瓦的超大规模数据中心综合体动工仪式。图： Vietnam+
 
@@ -920,7 +942,7 @@ CMC集团正在胡志明市高科技园区推进超大规模项目；VNG旗下�
 
 无论是交易处理、数据存储，还是提供数字服务和部署AI应用，都离不开这一坚实底座。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F4-starmason-7749.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/4-starmason-7749.jpg?w=1200&ssl=1&quality=75"></div>
 
 胡志明市人委会主席黎国峰强调，本市将科技、创新和数字经济确立为核心动力，把数据视为关键生产资料，而超大规模数据中心正是AI和云计算发展的核心支撑。图： Vietnam+
 
@@ -934,7 +956,7 @@ STARMASON项目代表指出，这里汇聚了电力、电信、科技生态和�
 
 一批新项目的落地，折射出资本流向正从传统电信基建转向面向AI的大规模算力基建。本土企业懂客户、熟法规，国际投资者则带来长期资本、开发经验、前沿技术和区域客户资源。如果能把各方串联成协同生态，还将进一步拉动设备制造、制冷散热、网络安全、软件及运维服务等上下游产业的共同增长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F5-starmason-8881.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/5-starmason-8881.jpg?w=1200&ssl=1&quality=75"></div>
 
 位于胡志明市高科技园区的STARMASON超大规模数据中心综合体模型。图： Vietnam+
 
@@ -954,7 +976,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-28 22:00*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/potal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-1-2703.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>苏林总书记、国家主席：坚守目标、不断适应，建设国家自主战略 。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fpotal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-1-2703.jpg&q=75"></div><p align="center"><em>苏林总书记、国家主席：坚守目标、不断适应，建设国家自主战略 。图自越通社</em></p>
 
 据越通社报道，12月28日，越南党中央总书记、国家主席苏林在河内主持与中央政策与战略部及有关机构的工作会议，讨论制定“国家自主战略”方案。
 
@@ -964,7 +986,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 在马克思列宁主义、胡志明思想和党的路线基础上，须明确当今条件下将民族力量与时代力量相结合这一经验教训的价值。战略必须实现现有各项决议、规划、计划之间的联通。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/potal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-2-5131.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fpotal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-2-5131.jpg&q=75"></div>
 
 会议现场。图自越通社
 
@@ -982,7 +1004,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-28 21:40*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_28/potal-doi-thoai-ngoai-giao-va-quoc-phong-cap-thu-truong-viet-nam-nhat-ban-22-lan-thu-hai-9241988-5223.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>第二次越日副部长级外交与防务对话（2+2）。图自越通社</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_28/potal-doi-thoai-ngoai-giao-va-quoc-phong-cap-thu-truong-viet-nam-nhat-ban-22-lan-thu-hai-9241988-5223.jpg"></div><p align="center"><em>第二次越日副部长级外交与防务对话（2+2）。图自越通社</em></p>
 
 据越通社驻东京记者报道，在日本笹川和平财团“国际与安全问题研究”（IINA）网站刊登的分析文章中，日本防卫研究所（NIDS）地区研究部主任庄司智隆（Shoji Tomotaka）认为，越南在对外交往中日益重视“战略自主”方针。这一导向旨在将外交、国防与安全事务同经济发展目标更紧密地结合起来，全面提升国家综合实力。
 
@@ -1004,7 +1026,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 12月28日，古巴国家主席米格尔·迪亚斯-卡内尔（Miguel Díaz-Canel）表示，古巴武装力量正处于最高战备状态，随时准备击退任何侵略行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2F1000045413-7182.png&q=75"></div><p align="center"><em>古巴国家主席米格尔·迪亚斯-卡内尔在美国纽约举行的联合国安理会会议上发表讲话。图片：新华社/越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_28/1000045413-7182.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴国家主席米格尔·迪亚斯-卡内尔在美国纽约举行的联合国安理会会议上发表讲话。图片：新华社/越通社</em></p>
 
 在社交媒体平台上，迪亚斯-卡内尔强调，古巴从未拥有或研发过针对其他国家领土的进攻性武器，未来也无意这样做。
 
@@ -1024,7 +1046,7 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 
 *2026-12-28 21:22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fsan-bay-long-thanh-2558.jpg&q=75"></div><p align="center"><em>隆城机场航站楼3D行李安检机试运行。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_28/san-bay-long-thanh-2558.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>隆城机场航站楼3D行李安检机试运行。图自越通社</em></p>
 
 据越通社报道，在加快推进各项工程建设的同时，近3个月来，越南机场总公司（ACV）围绕隆城国际机场运营准备与移交计划（ORAT）开展了数十套演练方案。
 
@@ -1049,22 +1071,6 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 据仁川机场咨询联合体代理首席代表林东民介绍，依托真实飞机参与的ORAT演练方案，IAC与各方正逐步检验人员、流程与技术之间的协同配合，同时持续完善并优化各项系统，以确保机场正式投入运营时实现稳定、协同、安保严密且安全顺畅的运行，力争打造成为区域现代化智慧航空港。
 
 標籤：隆城国际机场运营准备与移交计划（ORAT）、隆城机场、现代技术系统、越南机场总公司、ACV、真实飞机参与ORAT演练、航站楼智能行李安检、自助值机、智能安检、生物识别登机口
-
-
----
-### 越南呼吁立即停止针对古巴的军事行动
-
-*2026-12-28 21:03*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fanh-phat-ngay-2812-5890.jpg&q=75"></div><p align="center"><em>越南外交部发言人范秋姮。图自外交部</em></p>
-
-针对美国对古巴哈瓦那港军事设施和海军造船厂发动袭击，12月28日，越南外交部发言人范秋姮明确表示：
-
-越南的一贯立场是反对一切侵犯各国独立、主权和领土完整的武力行为。越南坚定支持古巴共和国的独立、主权和领土完整。我们呼吁立即停止针对古巴的军事活动，避免紧张和冲突升级，在国际法和《联合国宪章》基础上以和平方式解决分歧。
-
-据越南驻古巴大使馆信息，目前尚未记录到越南公民受到影响。大使馆将密切跟踪形势，与当地越南人社群保持联系。
-
-標籤：越南外交部、外交部发言人、范秋姮、美国对古巴军事行动、古巴哈瓦那港、越南支持古巴独立主权、越南回应美国袭击古巴、反对侵犯主权的武力行为、和平解决国际争端、国际法
 
 
 ---
