@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-29T09:37:50+00:00</updated>
+  <updated>2026-12-29T10:44:55+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/mongolia-appoints-11yo-boy-as-new-spiritual-leader/107544070</id>
+    <title>Mongolia appoints 11yo boy as new spiritual leader</title>
+    <updated>2026-12-29T10:44:55+00:00</updated>
+    <content type="html"><![CDATA[<p>In a ceremony at the Gandantegchenling Monastery, the child is recognised as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu, or Bogd Gegeen.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/mongolia-appoints-11yo-boy-as-new-spiritual-leader/107544070"/>
+    <summary>In a ceremony at the Gandantegchenling Monastery, the child is recognised as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu, or Bogd Gegeen.</summary>
+    <category term="Buddhism"/>
+    <category term="Religion"/>
+    <published>2026-12-29T10:44:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/woman-killed-by-falling-tree-branch-at-campsite-gippsland/107544124</id>
+    <title>Woman killed by falling tree branch at Gippsland campsite</title>
+    <updated>2026-12-29T10:34:34+00:00</updated>
+    <content type="html"><![CDATA[<p>Police say the 56-year-old was struck while camping at Narracan.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/woman-killed-by-falling-tree-branch-at-campsite-gippsland/107544124"/>
+    <summary>Police say the 56-year-old was struck while camping at Narracan.</summary>
+    <published>2026-12-29T10:34:34+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/calls-for-change-after-boxing-day-crash-denmark/107543230</id>
     <title>Fatal crash 'a matter of time' as locals say road safety concerns ignored</title>
@@ -83,10 +105,10 @@
     <author>
       <name>Madeleine Stuchbery and Keira Proust</name>
     </author>
-    <content type="html"><![CDATA[<p>Thousands of Victorians remain without power having avoided the worst of forecast catastrophic conditions as soaring temperatures and strong winds battered the state.
+    <content type="html"><![CDATA[<p>Thousands of Victorians are without power but have avoided the worst of forecast catastrophic conditions as soaring temperatures and strong winds have battered the state.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-29/close-call-for-victorian-bushfires/107521584"/>
-    <summary>Thousands of Victorians remain without power having avoided the worst of forecast catastrophic conditions as soaring temperatures and strong winds battered the state.</summary>
+    <summary>Thousands of Victorians are without power but have avoided the worst of forecast catastrophic conditions as soaring temperatures and strong winds have battered the state.</summary>
     <category term="Fires"/>
     <category term="Emergency Services"/>
     <published>2026-12-29T08:13:29+00:00</published>
@@ -348,31 +370,5 @@
     <summary>If anyone needed evidence that the rules-based order is over and that Australia's major ally now lives by the law of the jungle, Donald Trump has provided it.</summary>
     <category term="Foreign Affairs"/>
     <published>2026-12-29T01:55:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/wires-volunteers-responded-to-magpie-deaths-umina-beach/107540132</id>
-    <title>Mystery illness causes death of magpies in the bush</title>
-    <updated>2026-12-29T01:49:39+00:00</updated>
-    <author>
-      <name>Piper Duffy</name>
-    </author>
-    <content type="html"><![CDATA[<p>A wildlife carer on the NSW Central Coast has raised the alarm after a spate of mysterious magpie deaths.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/wires-volunteers-responded-to-magpie-deaths-umina-beach/107540132"/>
-    <summary>A wildlife carer on the NSW Central Coast has raised the alarm after a spate of mysterious magpie deaths.</summary>
-    <category term="Birds"/>
-    <published>2026-12-29T01:49:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/abc-sport-jim-maxwell-announces-cricket-broadcasting-retirement/107542524</id>
-    <title>Veteran ABC Sport broadcaster Jim Maxwell to retire from cricket commentary</title>
-    <updated>2026-12-29T01:18:55+00:00</updated>
-    <content type="html"><![CDATA[<p>Long-time ABC Sport broadcaster Jim Maxwell announces his retirement from the cricket commentary box, having called Test matches for the last 53 years.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/abc-sport-jim-maxwell-announces-cricket-broadcasting-retirement/107542524"/>
-    <summary>Long-time ABC Sport broadcaster Jim Maxwell announces his retirement from the cricket commentary box, having called Test matches for the last 53 years.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-29T01:18:55+00:00</published>
   </entry>
 </feed>

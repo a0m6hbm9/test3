@@ -1,3 +1,105 @@
+### 程明智再获委任入阁 致力维护砂宪制权益
+
+*2026-12-29 11:04｜Jeeridyne*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-28T085050.396.png?w=1200&ssl=1&quality=75"></div>
+
+（诗巫29日讯）砂法律及社会发展部副部长（法律）拿督程明智表示，再次获委入阁，不仅是一份莫大荣誉，更意味着肩负更重大使命与责任。他将致力通过法律及宪制途径，维护砂特殊地位及宪制权益，进一步推动砂自主权落实。
+
+他衷心感谢砂总理拿督巴丁宜丹斯里阿邦佐哈里，以及砂副总理拿督阿玛沈桂贤给予信任与肯定。
+
+程明智发文指出，在新岗位上，涉及《1963年大马建国契约》的砂特殊地位、宪制权益及自主权等重要课题，将是他履行职责的重要工作方向，而这些课题对砂未来发展具有深远意义。
+
+“争取及落实砂应有权益，不仅是为了兑现历史承诺，更关乎砂未来发展空间、经济实力、治理能力，以及下一代砂子民福祉。”
+
+程明智指出，如何通过法律及宪制途径，进一步维护砂特殊地位，加快推动自主权落实，并将相关权益转化为真正惠及人民的实际成果，将是他在新岗位上的努力方向。
+
+他承诺，将秉持谦卑、务实及严谨态度履行职责，在砂政府领导下，认真落实各项工作。
+
+“职位可以改变，服务人民的初心不变；使命更加重大，肩负的责任也更加深远。”
+
+同时，程明智也感谢社会各界送上的祝贺与鼓励，并重申在竞选期间对选民作出的承诺。
+
+“我在未来五年一定会全力以赴，坚持做事，绝不会浪费大家投下支持我的选票！”
+
+他承诺将以实际行动履行承诺，不负人民信任与托付，继续为砂发展及人民福祉贡献力量。
+
+
+---
+### 柔警捣破31贩毒集团 起获逾1.57亿令吉毒品
+
+*2026-12-29 10:54｜Bong Yi Sien*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/980986674_2268907473666520_3626360004640084110_n.jpg?w=1200&ssl=1&quality=75"></div>
+
+（新山29日讯）今年1月1日至11月30日，柔佛警方成功捣破31个贩毒集团，并逮捕102名集团成员。
+
+柔州副总警长何泉发指出，警方在一连串行动中，共起获总值1亿5775万令吉毒品，并充公贩毒集团总值496万令吉各类资产。
+
+他表示，在上述期间，柔佛毒品罪案调查组共针对各项毒品罪行逮捕2万2589人，并起获3296公斤及1万4130公升毒品。
+
+何泉发今日代表柔州总警长拿督拉哈曼主持柔州警方常月集会时，这么表示。
+
+另一方面，他指出，柔州警方今年首11个月在商业罪案方面，共开档调查1万2306宗案件，相较去年同期的1万零948宗有所增加。
+
+至于提控方面，今年共有2932宗商业罪案成功在法庭提控，相比2025年的736宗，增加2196宗，增幅达298.4%。
+
+
+---
+### 浮罗交怡海域破毒案 警起逾306公斤冰毒
+
+*2026-12-29 10:51｜Bong Yi Sien*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/938191347_1189067570538280_6555517997860420705_n.jpg?w=1200&ssl=1&quality=75"></div>
+
+（浮罗交怡29日讯）大马第一区水警部队于本月23日，在浮罗交怡海域截查一艘可疑纤维船，起获重达306.7公斤、市值约1533万5000令吉疑似冰毒。
+
+武吉阿曼内部安全及公共秩序局总监拿督斯里莫哈末尤斯里表示，警方根据公众情报，并在海事情报单位配合下展开行动。
+
+他指出，警方发现该艘纤维船从大洋湾（Dayang Bay）码头开往浮罗交怡，当舵手发现警方后，随即加速并以危险方式操控船只，企图逃避追捕。
+
+在追逐过程中，警方巡逻艇与该艘纤维船发生碰撞，但行动队伍即刻采取迅速行动及相互配合下，成功在丹绒蒂莱截停有关船只。
+
+“警方随后对船只展开彻底检查，发现了12个白色麻袋，里面装着299个印有‘1616铁观音茶’字样的绿色塑料包装，内含压实结晶体，怀疑是冰毒，总重量达306.7公斤，估计价值约1533万5000令吉。”
+
+莫哈末尤斯里今日在浮罗交怡第一区水警行动基地召开记者会时，这么表示。
+
+他透露，连同纤维船、两台舷外引擎、两部手机，以及马币和泰铢现款在内，整起案件的起获物品总值超过1543万8000令吉。
+
+“这批毒品相信是通过水路从邻国运入，准备供应本地市场。”
+
+他说，警方已逮捕一名51岁本地男子，相信是涉案船只舵手。嫌犯目前已被延扣至12月29日，以协助警方调查。
+
+同时，莫哈末尤斯里指出，从今年1月至12月25日，浮罗交怡第一区水警通过各项行动共展开652次取缔。
+
+期间，水警共检查了5822艘渔船、客船、货船及帆船，并录得563宗逮捕案件，整体起获总值高达2156万令吉。
+
+
+---
+### 陈超耀矢言培育人才 拓宽砂青年发展空间
+
+*2026-12-29 10:47｜Jeeridyne*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-29T102149.884.png?w=1200&ssl=1&quality=75"></div>
+
+（美里29日讯）砂青年及体育部长拿督陈超耀强调，为年轻一代创造更多发展机会，并给予适当指导与支持，将是该部门优先任务，以确保青年能充分发挥潜能，积极参与塑造砂未来。
+
+他指出，推动青年发展必须从多方面着手，包括发掘及培育青年人才、加强基层体育发展，以及为城乡青年拓展更多发展空间与机遇。
+
+“青年是砂未来，让我们携手为他们创造机会，给予适当指导与支持，让他们有能力塑造砂未来。”
+
+“我也将更加努力履行肩负的使命，不辜负各方给予的信任与托付。”
+
+他说，接下来，他将与两名副部长拿督丹尼斯奥及拿督法兹鲁丁，以及部门全体人员携手合作，着重推动青年发展、发掘潜在人才，并进一步加强基层体育建设。
+
+同时，陈超耀也感谢砂总理拿督巴丁宜丹斯里阿邦佐哈里给予信任，并向砂副总理兼砂人联党主席拿督阿玛沈桂贤表达谢意，感谢其提名与支持。
+
+他坦言，获委为砂青年及体育部长，不仅是一份莫大荣誉，更意味着肩负更大责任与使命。
+
+“让我们携手努力，共同建设一个更强大、更健康及更具活力的砂拉越。”
+
+
+---
 ### 泗省展开交通执法 64各类车辆受检
 
 *2026-12-29 10:28｜Jeeridyne*
@@ -13,6 +115,156 @@
 “执法人员也发现其他涉及车辆技术规格的违规问题，所有查获的违规行为均已依据现行法律及条例采取相应行动。”
 
 砂陆路交通局表示，在“2026年圣诞节执法行动”期间，该局将持续展开道路巡逻、监督及执法工作，确保道路使用者时刻遵守交通法规，并在驾驶时将安全放在首位。
+
+
+---
+### Abang Johari mahu keperluan pembangunan Muara Tuang dikenal pasti
+
+*2026-12-28 14:45｜Ahmad Burhanuddin*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T222926.559.png?w=1200&ssl=1&quality=75"></div>
+
+KOTA SAMARAHAN, 28 Dis: Ahli Dewan Undangan Negeri (ADUN) Muara Tuang, Dr Dayang Nurfizawati Abang Abdul Karim diminta mengemukakan senarai keperluan pembangunan di kawasan itu untuk diteliti dan diberi perhatian oleh Kerajaan Sarawak.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, Kerajaan Sarawak bersedia meneliti setiap keperluan yang dikenal pasti bagi memastikan kemudahan asas dan infrastruktur diperlukan penduduk dapat disediakan secara berperingkat.
+
+“Bagi Muara Tuang, perkara itu terpulang kepada wakil rakyat baharu. Beliau mengetahui perkara yang masih kurang di kawasannya. Senaraikan sahaja dan kita akan mengaturnya,” katanya.
+
+Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
+
+Menurut Abang Johari, antara keutamaan pembangunan yang boleh diberi perhatian termasuk menaik taraf jalan raya, membina dewan dan menyediakan kemudahan infrastruktur lain yang diperlukan penduduk.
+
+Katanya, Kerajaan Sarawak mempunyai peruntukan bagi melaksanakan projek pembangunan dan akan terus meningkatkan jumlah peruntukan berkenaan dari tahun ke tahun mengikut keperluan.
+
+“Kerajaan kita sememangnya mempunyai peruntukan dan kita akan meningkatkannya dari tahun ke tahun secara berperingkat,” ujarnya.
+
+Dalam pada itu, Abang Johari turut menyentuh latar belakang profesional Dr Dayang Nurfizawati atau lebih dikenali sebagai Dr Fifi yang mempunyai pengalaman dalam industri minyak dan gas antarabangsa.
+
+Beliau berharap pengalaman dan kepakaran yang dimiliki wakil rakyat berkenaan dapat dimanfaatkan untuk membawa pembangunan dan meningkatkan kesejahteraan masyarakat di kawasan Muara Tuang.-TVS
+
+
+---
+### Pendidikan percuma anak Sarawak di UNIMAS semakin hampir direalisasikan
+
+*2026-12-28 14:21｜Ahmad Burhanuddin*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T222009.784.png?w=1200&ssl=1&quality=75"></div>
+
+KOTA SAMARAHAN, 28 Dis: Hasrat Kerajaan Sarawak untuk memperluaskan kemudahan pendidikan tinggi percuma kepada anak Sarawak yang melanjutkan pengajian di Universiti Malaysia Sarawak (UNIMAS) semakin hampir menjadi kenyataan.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, rundingan berhubung perkara itu sedang berlangsung dan menunjukkan perkembangan positif ke arah membolehkan Kerajaan Sarawak membiayai kos pengajian anak tempatan di universiti berkenaan.
+
+“Kita sedang mengadakan rundingan dan sekiranya berjalan lancar, kemungkinan pengajian anak Sarawak di UNIMAS juga akan dibiayai oleh Kerajaan Sarawak.
+
+“Perkara ini sudah semakin hampir dan itulah yang saya berani umumkan malam ini,” katanya.
+
+Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
+
+Menurutnya, Kerajaan Sarawak memperuntukkan RM250 juta tahun ini bagi membiayai pengajian anak Sarawak di peringkat universiti termasuk di Universiti Teknologi Swinburne dan Universiti Curtin.
+
+Katanya, inisiatif berkenaan terbuka kepada anak Sarawak tanpa mengira latar belakang, dengan Kerajaan Sarawak menanggung kos pengajian mereka di institusi terbabit.
+
+“Tanpa mengira latar belakang, apabila anak Sarawak memasuki universiti berkenaan, mereka dapat mengikuti pengajian secara percuma kerana kerajaan akan membiayai pengajian mereka,” ujarnya.
+
+Abang Johari berkata, peluasan kemudahan pendidikan percuma itu merupakan sebahagian daripada komitmen Kerajaan Sarawak untuk melahirkan lebih ramai tenaga kerja tempatan berpendidikan tinggi dan berkemahiran.
+
+Menurutnya, usaha berkenaan penting bagi membangunkan modal insan berkualiti yang mampu menambah nilai kepada sumber negeri, sekali gus memenuhi keperluan tenaga pakar dalam mendepani perkembangan ekonomi baharu Sarawak.-TVS
+
+
+---
+### Lepas jawatan demi menjaga imej dan reputasi parti
+
+*2026-12-28 11:55｜Izzah Kamilah Yunus*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T185155.790.png&q=75"></div>
+
+KUCHING, 28 Dis: Keputusan Datuk Henry Harry Jinep melepaskan jawatan sebagai Timbalan Presiden Parti Demokratik Progresif (PDP) dibuat bagi menjaga imej dan reputasi parti susulan pelantikan Datuk Dr Penguang Manggil sebagai menteri penuh dalam Kabinet Sarawak baharu.
+
+Henry berkata, keputusan itu juga bertujuan memberi ruang kepada Penguang mengambil alih kedudukan kepimpinan parti agar dapat bekerjasama dengan Presiden PDP, Datuk Seri Tiong King Sing dalam memperkukuh organisasi berkenaan.
+
+“Untuk menjaga imej dan reputasi parti, saya mengundur diri bagi memberi peluang kepada menteri penuh, Datuk Dr Penguang Manggil (Menteri Pelancongan, Seni dan Budaya) untuk mengambil alih pucuk pimpinan supaya beliau mempunyai platform yang kukuh sebagai menteri penuh, sekali gus boleh bekerjasama dengan presiden.
+
+“Ia akan nampak lebih pelik seolah-olah timbalan presiden akan mengangkat sumpah sebagai timbalan menteri, manakala naib presiden kanan akan mengangkat sumpah sebagai menteri penuh. Jadi, ia akan mengundang kekeliruan dan persepsi yang tidak baik terhadap parti,” katanya.
+
+Beliau berkata demikian ketika ditemui pemberita pada sidang media di sini, hari ini.
+
+Mengulas dakwaan bahawa peletakan jawatan itu berpunca daripada rasa kecewa kerana tidak dilantik sebagai menteri penuh, Henry menafikan perkara berkenaan.
+
+Sebaliknya, beliau menegaskan keputusan itu dibuat atas pertimbangan kepentingan parti dan telah disampaikan kepada Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg pada 26 Disember lalu.
+
+“Jadi, kita perlu memberi ruang dan menyesuaikan diri dengan keadaan semasa. Politik memerlukan fleksibiliti dan bukannya ketegaran.
+
+“Politik perlu bersifat dinamik dan kita tidak boleh terlalu kaku serta tidak fleksibel kerana keadaan sentiasa berubah. Kita harus menyesuaikan diri dengan situasi. Jika terlalu kaku dan tidak fleksibel, ia boleh menyebabkan perpecahan dalam perpaduan parti,” ujarnya.
+
+Henry turut memaklumkan bahawa beliau telah menyampaikan sendiri hasratnya kepada Penguang dan menyarankan supaya beliau meneruskan peranan kepimpinan bersama Presiden PDP bagi memperkukuh parti serta jentera menjelang pilihan raya akan datang.
+
+Semalam, Henry mengumumkan peletakan jawatannya sebagai Timbalan Presiden PDP berkuat kuasa serta-merta.
+
+Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepada Presiden PDP, Datuk Seri Tiong King Sing.-TVS
+
+
+---
+### 对亨利吉纳辞职表遗憾 张庆信冀冷静重新考虑
+
+*2026-12-28 11:43｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T171851.400.png&q=75"></div>
+
+（古晋28日讯）民进党主席拿督斯里张庆信对拿督亨利吉纳辞去该党署理主席职务深表遗憾，并希望对方能冷静下来，重新考虑辞职决定，同时给予党一些空间，以研究接下来的应对方案。
+
+“我对亨利吉纳辞去署理主席职务感到遗憾，希望他能冷静下来，重新考虑有关决定。之后，我们再研究下一步可采取的行动。”
+
+张庆信今日在砂土保党总部出席砂盟最高理事会会议后，接受媒体访问时，如是表示。
+
+他说，民进党总部已接获亨利吉纳的辞职信，有关事项将提呈该党最高理事会会议，以作进一步讨论。
+
+谈及亨利吉纳在砂新内阁中的职务安排，张庆信透露，民进党早前确实曾推荐亨利吉纳出任砂内阁正部长。
+
+他说，这项推荐符合民进党早前向砂政府提出的要求，即争取一个正部长及两个副部长职务。
+
+不过，他强调，内阁成员的遴选及委任，属于砂总理拿督巴丁宜丹斯里阿邦佐哈里的特权，各方必须尊重砂总理所作出的决定。
+
+“我们确实曾推荐亨利吉纳出任正部长，但砂总理有权遴选他认为适合的人选担任有关职务，而我们必须尊重已作出的决定。”
+
+另一方面，张庆信指出，民进党也必须从整体角度审视该党目前在砂政府中的代表性。
+
+他说，民进党目前拥有6个议席，随着他在联邦政府任职，其余5名议员则留在砂层级服务。
+
+此次民进党在砂新内阁中获得3个职务，相等于该党议员总人数的约50%。
+
+针对亨利吉纳辞职是否会引发党内动荡，张庆信予以否认，并强调民进党内部并不存在任何纷争。
+
+“亨利吉纳目前仍担任砂副部长，可继续在砂政府行政体系中履行职责。”
+
+较早前，随着2026年至2030年任期的砂新内阁阵容公布，亨利吉纳宣布辞去民进党署理主席职务。
+
+亨利吉纳随后在记者会上解释，辞职是为了维护党形象、声誉及内部团结，同时为获擢升为正部长的民进党高级副主席拿督朋光曼吉让路，让后者与党主席携手推动党发展。
+
+
+---
+### ART Samarahan hingga Northbank disasar mula beroperasi April 2027
+
+*2026-12-28 14:27｜Ahmad Burhanuddin*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T222645.895.png?w=1200&ssl=1&quality=75"></div>
+
+KOTA SAMARAHAN, 28 Dis: Perkhidmatan Transit Aliran Autonomi (ART) dari Rembus, Samarahan hingga Northbank di Tabuan disasarkan mula beroperasi pada April 2027, sekali gus memperkukuh sistem pengangkutan awam dan mengurangkan kesesakan lalu lintas.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, rangkaian pengangkutan moden itu akan diperluaskan secara berperingkat ke Kuching sebelum disambungkan hingga ke Damai.
+
+“Insya-Allah, pada April tahun hadapan, ART akan bermula dari Samarahan hingga ke Northbank di Tabuan, sebelum disambungkan ke Kuching dan seterusnya ke Damai,” katanya.
+
+Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
+
+Abang Johari turut berkongsi pengalamannya menaiki ART ketika sesi pengujian sistem pengangkutan berkenaan dari Rembus hingga ke Summer Mall, Samarahan sebelum ini.
+
+Menurutnya, keseluruhan rangkaian ART dijangka dapat dihubungkan dalam tempoh empat tahun, sekali gus menyediakan alternatif pengangkutan lebih cekap kepada masyarakat.
+
+“Saya menjangkakan dalam tempoh empat tahun, rangkaian ini akan dihubungkan. Selepas itu, penduduk tidak perlu lagi terperangkap dalam kesesakan lalu lintas kerana boleh menggunakan ART,” ujarnya.
+
+Beliau berkata, penggunaan sistem pengangkutan berkenaan yang dilengkapi teknologi moden bukan sahaja meningkatkan kemudahan perjalanan penumpang, malah berpotensi merangsang pembangunan kawasan Samarahan dan kawasan sekitarnya.
+
+Inisiatif itu dijangka memberi pilihan perjalanan yang lebih selesa dan efisien kepada penduduk, khususnya mereka yang berulang-alik antara Samarahan dan Kuching.-TVS
 
 
 ---
@@ -127,156 +379,6 @@
 同时，他强调，道观也将积极开展慈善公益活动，履行回馈社会、济世利人使命，将善信支持与护持转化为实际社区关怀及公益行动，不负各界信任与期望。
 
 名誉顾问：郭德瑞、郑天明、方林燕珠、陈亚兴、郑顺安、方文义、甲必丹刘天金
-
-
----
-### Pendidikan percuma anak Sarawak di UNIMAS semakin hampir direalisasikan
-
-*2026-12-28 14:21｜Ahmad Burhanuddin*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222009.784.png&q=75"></div>
-
-KOTA SAMARAHAN, 28 Dis: Hasrat Kerajaan Sarawak untuk memperluaskan kemudahan pendidikan tinggi percuma kepada anak Sarawak yang melanjutkan pengajian di Universiti Malaysia Sarawak (UNIMAS) semakin hampir menjadi kenyataan.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, rundingan berhubung perkara itu sedang berlangsung dan menunjukkan perkembangan positif ke arah membolehkan Kerajaan Sarawak membiayai kos pengajian anak tempatan di universiti berkenaan.
-
-“Kita sedang mengadakan rundingan dan sekiranya berjalan lancar, kemungkinan pengajian anak Sarawak di UNIMAS juga akan dibiayai oleh Kerajaan Sarawak.
-
-“Perkara ini sudah semakin hampir dan itulah yang saya berani umumkan malam ini,” katanya.
-
-Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
-
-Menurutnya, Kerajaan Sarawak memperuntukkan RM250 juta tahun ini bagi membiayai pengajian anak Sarawak di peringkat universiti termasuk di Universiti Teknologi Swinburne dan Universiti Curtin.
-
-Katanya, inisiatif berkenaan terbuka kepada anak Sarawak tanpa mengira latar belakang, dengan Kerajaan Sarawak menanggung kos pengajian mereka di institusi terbabit.
-
-“Tanpa mengira latar belakang, apabila anak Sarawak memasuki universiti berkenaan, mereka dapat mengikuti pengajian secara percuma kerana kerajaan akan membiayai pengajian mereka,” ujarnya.
-
-Abang Johari berkata, peluasan kemudahan pendidikan percuma itu merupakan sebahagian daripada komitmen Kerajaan Sarawak untuk melahirkan lebih ramai tenaga kerja tempatan berpendidikan tinggi dan berkemahiran.
-
-Menurutnya, usaha berkenaan penting bagi membangunkan modal insan berkualiti yang mampu menambah nilai kepada sumber negeri, sekali gus memenuhi keperluan tenaga pakar dalam mendepani perkembangan ekonomi baharu Sarawak.-TVS
-
-
----
-### Abang Johari mahu keperluan pembangunan Muara Tuang dikenal pasti
-
-*2026-12-28 14:45｜Ahmad Burhanuddin*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222926.559.png&q=75"></div>
-
-KOTA SAMARAHAN, 28 Dis: Ahli Dewan Undangan Negeri (ADUN) Muara Tuang, Dr Dayang Nurfizawati Abang Abdul Karim diminta mengemukakan senarai keperluan pembangunan di kawasan itu untuk diteliti dan diberi perhatian oleh Kerajaan Sarawak.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, Kerajaan Sarawak bersedia meneliti setiap keperluan yang dikenal pasti bagi memastikan kemudahan asas dan infrastruktur diperlukan penduduk dapat disediakan secara berperingkat.
-
-“Bagi Muara Tuang, perkara itu terpulang kepada wakil rakyat baharu. Beliau mengetahui perkara yang masih kurang di kawasannya. Senaraikan sahaja dan kita akan mengaturnya,” katanya.
-
-Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
-
-Menurut Abang Johari, antara keutamaan pembangunan yang boleh diberi perhatian termasuk menaik taraf jalan raya, membina dewan dan menyediakan kemudahan infrastruktur lain yang diperlukan penduduk.
-
-Katanya, Kerajaan Sarawak mempunyai peruntukan bagi melaksanakan projek pembangunan dan akan terus meningkatkan jumlah peruntukan berkenaan dari tahun ke tahun mengikut keperluan.
-
-“Kerajaan kita sememangnya mempunyai peruntukan dan kita akan meningkatkannya dari tahun ke tahun secara berperingkat,” ujarnya.
-
-Dalam pada itu, Abang Johari turut menyentuh latar belakang profesional Dr Dayang Nurfizawati atau lebih dikenali sebagai Dr Fifi yang mempunyai pengalaman dalam industri minyak dan gas antarabangsa.
-
-Beliau berharap pengalaman dan kepakaran yang dimiliki wakil rakyat berkenaan dapat dimanfaatkan untuk membawa pembangunan dan meningkatkan kesejahteraan masyarakat di kawasan Muara Tuang.-TVS
-
-
----
-### Lepas jawatan demi menjaga imej dan reputasi parti
-
-*2026-12-28 11:55｜Izzah Kamilah Yunus*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T185155.790.png&q=75"></div>
-
-KUCHING, 28 Dis: Keputusan Datuk Henry Harry Jinep melepaskan jawatan sebagai Timbalan Presiden Parti Demokratik Progresif (PDP) dibuat bagi menjaga imej dan reputasi parti susulan pelantikan Datuk Dr Penguang Manggil sebagai menteri penuh dalam Kabinet Sarawak baharu.
-
-Henry berkata, keputusan itu juga bertujuan memberi ruang kepada Penguang mengambil alih kedudukan kepimpinan parti agar dapat bekerjasama dengan Presiden PDP, Datuk Seri Tiong King Sing dalam memperkukuh organisasi berkenaan.
-
-“Untuk menjaga imej dan reputasi parti, saya mengundur diri bagi memberi peluang kepada menteri penuh, Datuk Dr Penguang Manggil (Menteri Pelancongan, Seni dan Budaya) untuk mengambil alih pucuk pimpinan supaya beliau mempunyai platform yang kukuh sebagai menteri penuh, sekali gus boleh bekerjasama dengan presiden.
-
-“Ia akan nampak lebih pelik seolah-olah timbalan presiden akan mengangkat sumpah sebagai timbalan menteri, manakala naib presiden kanan akan mengangkat sumpah sebagai menteri penuh. Jadi, ia akan mengundang kekeliruan dan persepsi yang tidak baik terhadap parti,” katanya.
-
-Beliau berkata demikian ketika ditemui pemberita pada sidang media di sini, hari ini.
-
-Mengulas dakwaan bahawa peletakan jawatan itu berpunca daripada rasa kecewa kerana tidak dilantik sebagai menteri penuh, Henry menafikan perkara berkenaan.
-
-Sebaliknya, beliau menegaskan keputusan itu dibuat atas pertimbangan kepentingan parti dan telah disampaikan kepada Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg pada 26 Disember lalu.
-
-“Jadi, kita perlu memberi ruang dan menyesuaikan diri dengan keadaan semasa. Politik memerlukan fleksibiliti dan bukannya ketegaran.
-
-“Politik perlu bersifat dinamik dan kita tidak boleh terlalu kaku serta tidak fleksibel kerana keadaan sentiasa berubah. Kita harus menyesuaikan diri dengan situasi. Jika terlalu kaku dan tidak fleksibel, ia boleh menyebabkan perpecahan dalam perpaduan parti,” ujarnya.
-
-Henry turut memaklumkan bahawa beliau telah menyampaikan sendiri hasratnya kepada Penguang dan menyarankan supaya beliau meneruskan peranan kepimpinan bersama Presiden PDP bagi memperkukuh parti serta jentera menjelang pilihan raya akan datang.
-
-Semalam, Henry mengumumkan peletakan jawatannya sebagai Timbalan Presiden PDP berkuat kuasa serta-merta.
-
-Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepada Presiden PDP, Datuk Seri Tiong King Sing.-TVS
-
-
----
-### 对亨利吉纳辞职表遗憾 张庆信冀冷静重新考虑
-
-*2026-12-28 11:43｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T171851.400.png&q=75"></div>
-
-（古晋28日讯）民进党主席拿督斯里张庆信对拿督亨利吉纳辞去该党署理主席职务深表遗憾，并希望对方能冷静下来，重新考虑辞职决定，同时给予党一些空间，以研究接下来的应对方案。
-
-“我对亨利吉纳辞去署理主席职务感到遗憾，希望他能冷静下来，重新考虑有关决定。之后，我们再研究下一步可采取的行动。”
-
-张庆信今日在砂土保党总部出席砂盟最高理事会会议后，接受媒体访问时，如是表示。
-
-他说，民进党总部已接获亨利吉纳的辞职信，有关事项将提呈该党最高理事会会议，以作进一步讨论。
-
-谈及亨利吉纳在砂新内阁中的职务安排，张庆信透露，民进党早前确实曾推荐亨利吉纳出任砂内阁正部长。
-
-他说，这项推荐符合民进党早前向砂政府提出的要求，即争取一个正部长及两个副部长职务。
-
-不过，他强调，内阁成员的遴选及委任，属于砂总理拿督巴丁宜丹斯里阿邦佐哈里的特权，各方必须尊重砂总理所作出的决定。
-
-“我们确实曾推荐亨利吉纳出任正部长，但砂总理有权遴选他认为适合的人选担任有关职务，而我们必须尊重已作出的决定。”
-
-另一方面，张庆信指出，民进党也必须从整体角度审视该党目前在砂政府中的代表性。
-
-他说，民进党目前拥有6个议席，随着他在联邦政府任职，其余5名议员则留在砂层级服务。
-
-此次民进党在砂新内阁中获得3个职务，相等于该党议员总人数的约50%。
-
-针对亨利吉纳辞职是否会引发党内动荡，张庆信予以否认，并强调民进党内部并不存在任何纷争。
-
-“亨利吉纳目前仍担任砂副部长，可继续在砂政府行政体系中履行职责。”
-
-较早前，随着2026年至2030年任期的砂新内阁阵容公布，亨利吉纳宣布辞去民进党署理主席职务。
-
-亨利吉纳随后在记者会上解释，辞职是为了维护党形象、声誉及内部团结，同时为获擢升为正部长的民进党高级副主席拿督朋光曼吉让路，让后者与党主席携手推动党发展。
-
-
----
-### ART Samarahan hingga Northbank disasar mula beroperasi April 2027
-
-*2026-12-28 14:27｜Ahmad Burhanuddin*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T222645.895.png?w=1200&ssl=1&quality=75"></div>
-
-KOTA SAMARAHAN, 28 Dis: Perkhidmatan Transit Aliran Autonomi (ART) dari Rembus, Samarahan hingga Northbank di Tabuan disasarkan mula beroperasi pada April 2027, sekali gus memperkukuh sistem pengangkutan awam dan mengurangkan kesesakan lalu lintas.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, rangkaian pengangkutan moden itu akan diperluaskan secara berperingkat ke Kuching sebelum disambungkan hingga ke Damai.
-
-“Insya-Allah, pada April tahun hadapan, ART akan bermula dari Samarahan hingga ke Northbank di Tabuan, sebelum disambungkan ke Kuching dan seterusnya ke Damai,” katanya.
-
-Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
-
-Abang Johari turut berkongsi pengalamannya menaiki ART ketika sesi pengujian sistem pengangkutan berkenaan dari Rembus hingga ke Summer Mall, Samarahan sebelum ini.
-
-Menurutnya, keseluruhan rangkaian ART dijangka dapat dihubungkan dalam tempoh empat tahun, sekali gus menyediakan alternatif pengangkutan lebih cekap kepada masyarakat.
-
-“Saya menjangkakan dalam tempoh empat tahun, rangkaian ini akan dihubungkan. Selepas itu, penduduk tidak perlu lagi terperangkap dalam kesesakan lalu lintas kerana boleh menggunakan ART,” ujarnya.
-
-Beliau berkata, penggunaan sistem pengangkutan berkenaan yang dilengkapi teknologi moden bukan sahaja meningkatkan kemudahan perjalanan penumpang, malah berpotensi merangsang pembangunan kawasan Samarahan dan kawasan sekitarnya.
-
-Inisiatif itu dijangka memberi pilihan perjalanan yang lebih selesa dan efisien kepada penduduk, khususnya mereka yang berulang-alik antara Samarahan dan Kuching.-TVS
 
 
 ---
@@ -445,113 +547,3 @@ Inisiatif itu dijangka memberi pilihan perjalanan yang lebih selesa dan efisien 
 不过他重申，政府当下的首要任务，依然是持续推进发展议程、维护人民福祉，以及巩固国家经济。
 
 安华也补充，任何解散国会的建议，都必须由首相提呈国家元首御准。
-
-
----
-### 摩拉端基建逐步完善 阿邦佐促呈发展清单
-
-*2026-12-29 04:32｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T222645.895.png?w=1200&ssl=1&quality=75"></div>
-
-（哥打三马拉汉29日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里促请摩拉端区议员达央诺菲扎瓦蒂整理并提呈选区发展需求清单，以便砂政府作出评估及跟进。
-
-他说，砂政府将逐一研究有关需求，并分阶段落实各项基础建设项目，进一步改善当地居民的生活条件。
-
-“至于摩拉端，就交由新任议员负责。她了解当地哪些方面有所欠缺，只管列出清单，之后我们会作出安排，包括提升道路及其他设施。”
-
-“政府已有相关拨款，并将逐年增加拨款，逐步改善当地的基础设施。”
-
-阿邦佐哈里于周一晚在哥打三马拉汉民众会堂出席摩拉端选区联谊晚宴并致词时，如是表示。
-
-与此同时，他也提及达央诺菲扎瓦蒂的专业背景，指她拥有国际石油与天然气行业的工作经验。
-
-他希望这名人民代议士能够善用自身的经验与专业知识，推动摩拉端区的发展，进一步提升当地居民的生活水平及福祉。
-
-
----
-### 砂大免费高教有望落实 阿邦佐：磋商进展良好
-
-*2026-12-29 04:25｜更新：2026-12-29 04:35｜Siaw Yan*
-
-（哥打三马拉汉28日讯）砂政府有意扩大免费高等教育政策，让就读于砂拉越大学的砂子民也能受惠，而这一愿景正逐步迈向落实。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222009.784.png&q=75"></div>
-
-（哥打三马拉汉29日讯）砂政府有意扩大免费高等教育政策，让就读于砂拉越大学的砂子民也能受惠，而这一愿景正逐步迈向落实。
-
-砂总理拿督巴丁宜丹斯里阿邦佐哈里表示，有关磋商目前仍在进行中，并取得积极进展，若磋商顺利，砂政府有望承担砂子民在该大学就读的学费。
-
-“目前，我们也正在就砂子民在砂大就读的事宜进行磋商。如果磋商顺利，今后在砂大就读的砂子民，其学费也可能由砂政府承担。”
-
-“这件事已接近落实阶段，所以我今晚才敢在这里宣布，因为距离落实已不远。”
-
-他于周一晚在哥打三马拉汉民众会堂出席摩拉端选区联谊晚宴并致词时，如是表示。
-
-阿邦佐哈里指出，砂政府今年拨款2亿5000万令吉，以资助砂子民修读大学课程。
-
-他说，免费高等教育政策不分家庭背景，符合相关条件并进入指定高等教育机构深造的砂子民，均可享有由砂政府承担学费的待遇。
-
-有关高等教育机构包括斯威本科技大学、科廷大学、位于诗巫的砂科技大学，以及位于古晋的砂卓越技术中心。
-
-阿邦佐哈里表示，扩大免费高等教育政策的受惠范围，是砂政府致力于培养更多具备高学历及专业技能的本地人才的举措之一。
-
-他强调，这项举措对于培育优质人力资本至关重要，不仅有助于提升砂拉越现有资源的附加价值，也能满足砂新经济发展对专业人才的需求。
-
-
----
-### 安华宣布内阁小改组 扎希卸任副揆另获安排
-
-*2026-12-29 04:20｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-29T105241.222.png&q=75"></div>
-
-（怡保29日讯）备受瞩目的联邦内阁人事安排终于揭晓！首相拿督斯里安华今日宣布内阁小改组，证实国阵兼巫统主席拿督斯里阿末扎希将不再担任副首相，但获安排出任首相署部长，负责由首相指定的特别事务。
-
-安华今日在怡保召开记者会时指出，由于阿末扎希的辞呈早前已获接纳，因此，若他接受新委任，就必须重新宣誓就职，并以首相署部长身份重返内阁，而非恢复副首相职务。
-
-“如果他（阿末扎希）同意接受委任，就必须重新宣誓就职，因为他已辞职，而有关辞呈早在一两周前便已获得接纳，我也已就此向国家元首禀报。”
-
-安华透露，他目前尚未正式通知阿末扎希有关安排，但已获得国家元首御准，给予阿末扎希重新入阁机会。
-
-他说，国家元首劝谕维持现有内阁阵容，同时给予首相适度调整内阁人事空间，而有关改组建议也已获得御准。
-
-安华也感谢国家元首以睿智处理此次政治风波，并强调，政府的任何决定都必须遵循我国自独立以来所奉行的君主立宪制度框架。
-
-在其他内阁人事调整方面，来自砂的原任外交部副部长拿督鲁卡尼斯曼获擢升为高等教育部长，接替遭撤换的拿督斯里赞比里。
-
-原任首相署（联邦直辖区事务）副部长拿督罗思辉则调任外交部副部长，填补鲁卡尼斯曼升任部长后留下的空缺。
-
-同时，纳闽区国会议员拿督苏海里将受委为首相署（联邦直辖区事务）副部长。
-
-新获委任的正副部长预计将于2027年初宣誓就职，正式履新。
-
-回顾此次政治风波，国阵于本月21日宣布撤回对团结政府的支持，随后引发巫统正副部长集体请辞，掀起联邦内阁人事变动的连锁反应。
-
-随着安华公布新一轮内阁人事安排，持续逾一周的内阁人事风波暂告一段落，而阿末扎希是否接受新职，将成为接下来政坛关注的焦点。
-
-
----
-### 砂盟重申挺联邦政府 维护政局稳定促发展
-
-*2026-12-29 04:03｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T164331.767.png&q=75"></div>
-
-（古晋29日讯）砂盟重申，将继续支持现有联邦政府，以确保国家政局稳定及政府行政运作顺畅，并让国家能专注于经济发展。
-
-这项立场是在砂总理兼砂盟主席拿督巴丁宜丹斯里阿邦佐哈里昨日主持召开的砂盟最高理事会会议上，再次获得确认，进一步厘清外界对砂盟早前发表支持声明的疑虑。
-
-砂盟秘书长拿督斯里亚历山大指出，此次会议旨在确保各成员党主席明确了解，早前发表支持现有联邦政府的声明，代表的是砂盟官方立场，而非其个人意见。
-
-他说，鉴于有关声明早前引起外界揣测，甚至被解读为个人或非官方言论，因此有必要通过此次会议，再次确认砂盟正式立场。
-
-“这并不是我个人声明，而是砂盟所发表的正式声明。我们就是要再次确认这一点，让所有出席会议的人都清楚了解。”
-
-亚历山大昨日在砂土保党总部出席砂盟最高理事会会议后，接受媒体访问时如是表示。
-
-他进一步指出，除了尊重国家元首御谕，砂盟也充分考量当前国家集中精力推动经济发展的重要性。
-
-至于来届全国大选的备战工作，亚历山大证实，此次会议并未触及相关议题，并认为现阶段讨论大选部署仍为时过早。
-
-此次会议也再次明确砂盟在当前政局下的政治方向，即继续支持现有联邦政府，并将维护国家政治稳定、确保行政运作顺畅及推动经济发展列为重要考量。

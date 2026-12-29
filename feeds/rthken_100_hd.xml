@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-29T18:09:00+08:00</updated>
+  <updated>2026-12-29T18:37:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -11,9 +11,26 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1883278-20261229.htm</id>
+    <title>Beijing urges firms to beef up cybersecurity</title>
+    <updated>2026-12-29T18:37:00+08:00</updated>
+    <author>
+      <name>Robert Yeap</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883278_1_20261229181626.jpg&q=75"/>
+</p>
+<p>The Ministry of Public Security says criminals often strike during weekends, holidays or at night. Image: Reuters
+</p>
+<p>China urged companies on Tuesday to step up cybersecurity measures, following a spate of hacking incidents powered by artificial intelligence that has resulted in significant financial losses. "Recently, internet hackers have been leveraging AI to attack global financial systems," the Ministry of Public Security's criminal investigations department said in an online statement. It also listed seven measures to "mitigate system risks", including patches to vulnerabilities in online systems, payment limits and dual-verification requirements for online banking. The plea adds to growing concern globally about the security of financial institutions in the face of new AI threats. With such tools, hackers can scan corporate information to identify weak spots, gaining control of their systems to steal funds, the ministry warned. "Any firm – large or small – that utilises automated direct bank-enterprise transfer systems is potentially at risk," it said. The criminals often strike during the weekend, holidays or at night as a strategy to avoid detection, it added. In these cases, "recovering the stolen funds becomes extremely difficult", it warned. The cybersecurity recommendations follow a series of risk notices by local mainland authorities and financial institutions in recent days. In one hacking case, a company in the northwestern city of Urumqi reported to police that "hundreds of abnormal transactions" had been made during a 17-hour period on December 22 and 23, authorities said. "This is not an isolated incident," the statement by the Urumqi public security bureau said, noting that at least one company in China had suffered "losses in the tens of millions" of yuan. Meanwhile, Chinese financial news outlet Caixin reported on Saturday that hackers using AI tools had breached settlement accounts tied to more than 50 nonbank payment providers in the mainland. Some of the attacks occurred on Thursday night, Caixin said, with industry sources telling the outlet at least one company lost several million yuan. (AFP)
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1883278-20261229.htm"/>
+    <summary>China urged companies on Tuesday to step up cybersecurity measures, following a spate of hacking incidents powered by ar...</summary>
+    <published>2026-12-29T18:37:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1883276-20261229.htm</id>
     <title>Mainland expects 7pc more cross-border New Year trips</title>
-    <updated>2026-12-29T18:09:00+08:00</updated>
+    <updated>2026-12-29T10:09:00+00:00</updated>
     <author>
       <name>Robert Yeap</name>
     </author>
@@ -1469,19 +1486,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1882835-20261225.htm"/>
     <summary><![CDATA[Chinese mainland blue chips fell on Friday and lost 2.2 percent for the week – their worst week in two months &nda...]]></summary>
     <published>2026-12-25T16:30:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1882834-20261225.htm</id>
-    <title>CE pledges stronger childcare and youth support</title>
-    <updated>2026-12-26T07:23:46.921055+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882834_1_20261225161539.jpg&q=75"/>
-</p>
-<p>John Lee hosts a Christmas party for families from a childcare centre at Government House. Photo courtesy of the Chief Executive’s Facebook
-</p>
-<p>To mark Christmas, Chief Executive John Lee said on Friday that the government will continue to work with all sectors of society to build a better childcare and youth support network. In a Facebook post, Lee mentioned that he had earlier invited families from a childcare centre, alongside Strive and Rise Alumni Club mentees and mentors, to celebrate the holiday at Government House. As they made decorations together, parents told Lee that the government-funded daycare centre helps to look after their children during work hours, giving them peace of mind. Lee said that as chief executive, a father and grandfather, he understands the challenges of balancing work and parenting. He pledged stronger childcare and youth support, citing Policy Address plans to expand childcare places, regularise after-school care, and to launch a global youth talent exchange base. Lee encouraged people to take a break from their busy schedules to enjoy the holiday with family. “It’s Christmas – everyone wants to have a warm and happy holiday, and it’s wonderful seeing the children,” he said. “Children are our future, and I’m glad to see they are all so energetic.”
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1882834-20261225.htm"/>
-    <summary>To mark Christmas, Chief Executive John Lee said on Friday that the government will continue to work with all sectors of...</summary>
-    <published>2026-12-25T16:25:00+08:00</published>
   </entry>
 </feed>

@@ -48,7 +48,7 @@ Councils say a "chronic short supply" of speech and language therapists could un
 ---
 ### UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict
 
-*2026-12-29 05:11*
+*2026-12-29 11:22*
 
 UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.
 
@@ -78,11 +78,19 @@ Working bearded collie Shahla was facing retirement three years ago, now she's c
 
 
 ---
-### 'It's bombs, not thunder': Cubans at home and abroad react
+### Why has the US struck Cuba and what do we know so far?
 
-*2026-12-28 20:14*
+*2026-12-29 05:18*
 
-The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.
+Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
+
+
+---
+### Democrats push war powers measure after Trump's strikes on Cuba
+
+*2026-12-29 01:41*
+
+Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.
 
 
 ---
@@ -94,11 +102,11 @@ The US president's rationale for the attack will be tested in the weeks ahead, w
 
 
 ---
-### Why has the US struck Cuba and what do we know so far?
+### 'It's bombs, not thunder': Cubans at home and abroad react
 
-*2026-12-29 05:18*
+*2026-12-28 20:14*
 
-Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
+The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.
 
 
 ---
@@ -107,14 +115,6 @@ Trump says the US struck a naval facility in Havana after days of speculation th
 *2026-12-29 01:11*
 
 Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.
-
-
----
-### Democrats push war powers measure after Trump's strikes on Cuba
-
-*2026-12-29 01:41*
-
-Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.
 
 
 ---
@@ -142,6 +142,14 @@ Three young Britons explain why they are happy to have moved overseas.
 
 
 ---
+### Beau Greaves buzz inspiring new darts players, clubs say
+
+*2026-12-29 07:21*
+
+The Doncaster star is the first woman to reach the last 16 of the World Darts Championship.
+
+
+---
 ### How Canada is turning its cultural hits into a soft power play
 
 *2026-12-29 00:08*
@@ -166,14 +174,6 @@ Lack of end-of-life rural hospital care cost Eileen Jones time with her husband,
 
 
 ---
-### The Papers: Trump's 'Cuban missile crisis' condemned
-
-*2026-12-29 06:13*
-
-Tuesday's papers are dominated by Donald Trump's air strikes on Cuba, and his warnings that more action may come.
-
-
----
 ### 'Fireball' meteor shower to end the year and start 2027
 
 *2026-12-28 14:16*
@@ -190,9 +190,9 @@ Police are investigating after a man in his 40s died in Newton Aycliffe on Frida
 
 
 ---
-### James McClean announces retirement
+### James McClean announces retirement from professional football
 
-*2026-12-29 09:59*
+*2026-12-29 11:09*
 
 McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.
 
@@ -262,6 +262,14 @@ BBC Sport looks at some of the strikers who could be available this January.
 
 
 ---
+### Konate on Liverpool exit and wanting to become best in the world
+
+*2026-12-29 10:11*
+
+Ibrahima Konate says his Liverpool departure was "not what the fans think" as he aims to become the best centre-back in the world at Real Madrid.
+
+
+---
 ### Smith keeps Australia afloat against New Zealand - third Test scorecard
 
 *2026-12-25*
@@ -275,11 +283,3 @@ Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cr
 *2026-12-28 23:10*
 
 Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.
-
-
----
-### The Welshman trying to improve world's second-worst team
-
-*2026-12-29 04:45*
-
-After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.

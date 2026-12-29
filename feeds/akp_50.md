@@ -262,8 +262,6 @@
 
 *2026-04-12｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/2026/Aprial/12/i4.jpg"></div>
-
 中国驻柬埔寨大使汪文斌于4月12日前往卜迭棉芷省与奥多棉芷省临时安置点，慰问当地流离失所民众，并向共计2108户家庭提供人道主义援助物资。其中，卜迭棉芷省共计1700户，奥多棉芷省408户。
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
@@ -314,7 +312,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_8.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_9.jpg?w=800&ssl=1&quality=75"></div>
 
 驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
 
@@ -325,6 +323,8 @@
 ### 碧占莫妮夫人向磅清扬省烈士家属移交新居
 
 *2026-03-09｜Agence Kampuchea Presse - AKP*
+
+<div align="center"><img src="https://cloud.vdootech.com/cn/2026/March/9/M_28.jpg"></div>
 
 柬埔寨第一夫人碧占莫妮前往磅清扬省，向为保卫国家领土而牺牲的烈士家属移交新居。此次移交的新居是由洪玛奈首相与碧占莫妮夫人共同捐赠，同时移交的物资包括慰问金、生活用品和食品等物资。
 
@@ -418,7 +418,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv9.jpg&q=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/18/v10.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v10.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv3.jpg&q=75"></div>
 

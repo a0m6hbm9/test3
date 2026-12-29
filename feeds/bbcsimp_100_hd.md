@@ -1,3 +1,87 @@
+### 特朗普稱古巴的無人機與武器構成威脅，分析人士怎說？
+
+*2026-12-29 04:43｜更新：2026-12-29 05:23｜小伯恩德·德布斯曼（Bernd Debusmann Jr）*
+
+一些專家質疑，古巴軍方是否具備對美國本土構成威脅的技術能力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwfhqg.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 分析人士：特朗普分享的古巴無人機照片「乏善可陳」。（英語影片）</em></p>
+
+特朗普政府指控古巴推行一項「先進」且危險的無人機計劃，並表示這足以成為美國星期一（12月28日）凌晨發動軍事打擊的理由。
+
+據美國總統特朗普（Donald Trump；川普）表示，該計劃涉及空中無人機、「具威脅性」的導彈、無人船、魚雷及其他潛水載具，可能對美軍、航運路線及美國本土構成威脅。
+
+這些武器系統的具體型號、來源及性能目前仍不清楚。
+
+然而，一些分析人士質疑，古巴軍方是否有能力對美國目標發動攻擊，以及古巴政權是否曾表現出採取此類行動的意圖。
+
+特朗普總統在打擊行動後於「真相社交」（TRUTH Social）分享的一系列圖片，似乎顯示不同類型的攻擊型無人機，包括分析人士所稱的單程攻擊型（one-way）及「遊蕩型」（loitering）無人機，以及較大型的無人機和一個放置在拖車上、外形類似大型魚雷的圓柱形物體。
+
+美國國家情報總監傑伊·克萊頓（Jay Clayton）在海湖莊園（Mar-a-Lago）向記者表示，這種能力意味着該地區的「威脅形勢出現了變化」。
+
+古巴距離佛羅里達州的基韋斯特（Key West；西嶼）約90英里（145公里），而另外三處重要的美國軍事設施，包括美軍南方司令部（Southern Command）總部，均位於距離古巴島325英里以內的範圍。
+
+特朗普說：「一個敵對政權竟然在距離美國領土僅咫尺之遙、可以立即發動打擊的範圍內研發和部署這些武器，這是完全不能容忍的。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
+
+然而，一些專家質疑特朗普政府聲稱這些武器「先進」並對美國構成危險的說法。
+
+圖像加註文字， 一些專家質疑，照片中展示的古巴無人機是否具備對美國本土構成威脅的技術能力。
+
+圖像來源， https://truthsocial.com/@realdonaldtrump
+
+美國國防威脅降低局（Defense Threat Reduction Agency, DTRA）前戰略主管鮑勃·彼得斯（Bob Peters）向BBC表示，部分無人機看起來類似伊朗「見證者」（Shahed；沙赫德）單程攻擊型無人機的簡陋版本。
+
+俄羅斯在烏克蘭廣泛使用「見證者」無人機，伊朗亦在今年與美國的衝突中大量使用這類無人機，但目前尚不清楚古巴是否擁有與這些戰爭中投入實戰的無人機同樣先進的導航系統及航空電子設備。
+
+目前擔任大西洋理事會斯考克羅夫特中心（Scowcroft Center, Atlantic Council）主管的彼得斯補充說：「這些無人機本身相對簡陋，構成的威脅非常有限。它們和古巴軍方對美國構成的威脅都非常有限。」
+
+此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
+
+今年5月，Axios 報導，美國情報部門認為，古巴自2023年以來已取得超過300架軍用無人機。目前尚不清楚古巴此後又取得或製造了多少架無人機。
+
+華盛頓拉丁美洲事務辦公室（Washington Office on Latin America）的安全專家亞當·艾薩克森（Adam Isacson）說：「這足以發動兩至三波無人機群攻擊，但之後就用完了。」
+
+艾薩克森補充說，古巴有限的軍事能力更適合用於防禦，目的是在美國對古巴島發動更大規模軍事行動時，令美方「付出一些代價」。
+
+他說：「這意味着美國將付出一定代價。」不過，美軍的傷亡人數可能仍然很少。「而現在，這種能力已被削弱。」
+
+艾薩克森表示，古巴政府非常清楚，在更大規模的軍事對抗中，自己可能「輕易被擊潰」，因此有「強烈動機」避免使用這些武器發動攻擊。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F229f%2Flive%2F1c298ce0-02e8-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>倉庫內的無人船零部件（28/12/2026發放照片）</em></p>
+
+圖像加註文字， 特朗普分享的影像亦包括一些看似是無人船和潛水載具的設備。
+
+圖像來源， https://truthsocial.com/@realDonaldTrump
+
+位於華盛頓的新美國安全中心（Center for a New American Security, CNAS）國防項目主管斯泰西·佩蒂約翰（Stacie Pettyjohn）表示，美國聲稱這些武器能夠打擊美國本土的說法「值得懷疑」。
+
+佩蒂約翰表示，雖然圖片中的空中無人機可以攜帶爆炸物，但它們不太可能飛抵美國本土。
+
+不過，她補充說：「它們可能對關塔那摩灣構成威脅。」她所指的是美國自1903年起透過租約在古巴營運的一座大型軍事基地，當時距離古巴革命仍有數十年。
+
+此外，佩蒂約翰表示，特朗普政府認定構成威脅的無人水面載具，外形似乎類似烏克蘭早期的無人艇，其「航程及在惡劣海況下航行的能力均有限」。
+
+她補充說：「它們需要 星鏈（Starlink） 或某種形式的衛星通訊，才能在視線範圍以外運作。」
+
+佩蒂約翰說：「這些無人機似乎是利用市面上廣泛供應的商用零部件製造的，這意味着要阻止它們擴散，即使不是不可能，也會非常困難。」特朗普政府官員亦表示，他們相信部分無人機或其零部件來自國外，但沒有指出任何可能的來源國。
+
+美國中央情報局（CIA）前準軍事行動人員、特朗普首個總統任期內的前副助理國防部長米克·穆爾羅伊（Mick Mulroy）認為，單是擁有這些武器，無論其先進程度如何，都未必足以成為美國採取軍事行動的理由。
+
+他向BBC表示：「構成威脅必須同時具備能力和意圖。單純擁有這些武器並不足夠。」
+
+馬爾羅伊補充說：「國會將要求當局回答這些問題，包括相關能力和意圖，以及發動這些打擊行動所依據的法律授權。」
+
+特朗普在宣布打擊行動的講話中承認，雖然美國沒有任何跡象顯示古巴計劃在短期內使用這些武器，但他相信「某個時候總會發生一些事情」。古巴政府已多次否認這項指控。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwgplf.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 空襲與斷交：美國打擊古巴後，局勢將如何發展？（英語影片）</em></p>
+
+標籤：古巴、唐納德·川普（唐納德·特朗普）、美國、拉丁美洲、軍事、軍事設施、無人機、軍火工業、假消息、國際衝突
+
+
+---
 ### 特朗普選擇有限度空襲古巴，但下一步行動仍不明朗
 
 *2026-12-29 08:16｜丹尼爾·布殊（Daniel Bush）*
@@ -108,7 +192,7 @@
 
 特朗普最新發言強調，中國原本準備大幅增加對美國農產品的採購，卻因為這項「充滿敵意」的立法而猶豫。這種說法把焦點從國家安全拉回經濟與農民利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Faff3%2Flive%2F5a3e9360-02a0-11f2-842d-97e6dbca8917.jpg.webp&q=75"></div><p align="center"><em>2026年12月28日，美國國防部長皮特·赫格塞斯表示，美軍F-35隱形戰機對古巴發動打擊後，位於哈瓦那的一座古巴海軍基地內，一個倉庫冒出滾滾濃煙。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
 
 許多評論認為，特朗普選擇「不簽也不否決」，既避開與國會正面衝突，又向北京釋出「這不是我的主張」的訊號。
 
@@ -118,7 +202,7 @@
 
 奈吉分析，北京的警告給特朗普提供了掩護，但真正驅動他算計的，是美國國內農業遊說團體以及短期貿易方面的考量。國家安全對他而言，排在那些他能在國內推銷的『交付成果』之後。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff965%2Flive%2Fd542c590-e275-11f1-b639-73d1df360b76.jpg.webp&q=75"></div><p align="center"><em>一個中國國旗和美國國旗，中間是英偉達晶片</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f965/live/d542c590-e275-11f1-b639-73d1df360b76.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一個中國國旗和美國國旗，中間是英偉達晶片</em></p>
 
 圖像加註文字， 輝達（Nvidia；英偉達）公司設計的晶片成為此次美中科技戰的核心。
 
@@ -176,7 +260,7 @@
 
 百老匯音樂劇《漢密爾頓》原計劃2027年赴中國北京、上海等地巡演，但劇組日前宣佈演出未獲批，香港檔期亦被取消。當局未有告知原因。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe215%2Flive%2Fcf7d7980-033a-11f2-b86e-07ac77ba2ecb.jpg.webp&q=75"></div><p align="center"><em>2016年6月12日，紐約市比肯劇院（The Beacon Theatre），《漢密爾頓》（Hamilton）林-曼努埃爾·米蘭達（Lin-Manuel Miranda）在第70屆東尼獎（Tony Awards）頒獎典禮上登台演出。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e215/live/cf7d7980-033a-11f2-b86e-07ac77ba2ecb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2016年6月12日，紐約市比肯劇院（The Beacon Theatre），《漢密爾頓》（Hamilton）林-曼努埃爾·米蘭達（Lin-Manuel Miranda）在第70屆東尼獎（Tony Awards）頒獎典禮上登台演出。</em></p>
 
 紐約百老匯（Broadway）知名音樂劇《漢密爾頓》（Hamilton；漢彌爾頓／咸美頓）正在全球巡演，原計劃明年赴中國北京、上海、香港等城市，但劇組日前宣佈中國大陸演出未獲批，香港檔期亦被取消。當局未有告知原因。
 
@@ -186,7 +270,7 @@
 
 有學者向BBC中文分析，音樂劇主題涉及美國獨立革命或是其中一個因素。而香港跟隨則或反映當局「顧忌」，「不敢違背內地的決定」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3c90%2Flive%2F07663800-033b-11f2-b86e-07ac77ba2ecb.jpg.webp&q=75"></div><p align="center"><em>2016年6月12日，紐約市比肯劇院（The Beacon Theatre），《漢密爾頓》（Hamilton）林-曼努埃爾·米蘭達（Lin-Manuel Miranda）在第 70 屆東尼獎（Tony Awards）頒獎典禮上登台演出。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3c90/live/07663800-033b-11f2-b86e-07ac77ba2ecb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2016年6月12日，紐約市比肯劇院（The Beacon Theatre），《漢密爾頓》（Hamilton）林-曼努埃爾·米蘭達（Lin-Manuel Miranda）在第 70 屆東尼獎（Tony Awards）頒獎典禮上登台演出。</em></p>
 
 圖像加註文字， 《漢密爾頓》（Hamilton）由主演林-曼努埃爾·米蘭達（Lin-Manuel Miranda）創作。
 
@@ -210,7 +294,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 現居英國的文化評論人鄧正健向BBC中文指出，國際巡演籌備時期以年計，當中涉及複雜的財務、物流和市場安排。突然取消的決定不只影響門票收入，亦對團隊製作成本、演出者和工作人員的生計造成打擊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F44e7%2Flive%2F30f21b30-0340-11f2-91ee-c9bb32642433.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/44e7/live/30f21b30-0340-11f2-91ee-c9bb32642433.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 圖像加註文字， 《漢密爾頓》歌頌民主制度及美國成功。
 
@@ -228,7 +312,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 上海文廣演藝集團與上海廣播電視台也有參與運營該次《悲慘世界》在華演出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3f69%2Flive%2F03c78d70-033b-11f2-b86e-07ac77ba2ecb.jpg.webp&q=75"></div><p align="center"><em>《悲慘世界（孤星淚）》劇照</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3f69/live/03c78d70-033b-11f2-b86e-07ac77ba2ecb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>《悲慘世界（孤星淚）》劇照</em></p>
 
 圖像加註文字， 鄧正健認為，《悲慘世界（孤星淚）》雖然講及革命及人民抗爭，但主題更多呈現「大時代的個人道德命題」。
 
@@ -248,7 +332,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 2027年7月將是英國向中國移交香港主權30週年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6d2b%2Flive%2Fed667cd0-033a-11f2-b86e-07ac77ba2ecb.jpg.webp&q=75"></div><p align="center"><em>2021年5月16日，位於西九龍文化區的香港故宮文化博物館與 M+ 博物館（左）的鳥瞰景象。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6d2b/live/ed667cd0-033a-11f2-b86e-07ac77ba2ecb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2021年5月16日，位於西九龍文化區的香港故宮文化博物館與 M+ 博物館（左）的鳥瞰景象。</em></p>
 
 圖像加註文字， BBC中文向西九文化區管理局查詢撤回檔期原因，獲回覆「不評論個別節目或個案」。
 
@@ -277,90 +361,6 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 中國香港特區行政長官李家超 曾在媒體專訪中稱 ，要防範有資金透過藝術、戲劇領域進行「軟性滲透」，宣揚危害中國國家安全訊息； 保安局局長鄧炳強曾形容 ，透過藝術創作危害國家安全是「常見伎倆」； 警務處處長周一鳴稱 ，藝術創作者「清楚知道」何謂「紅線」，維護中國國家安全不會妨礙藝術創作。
 
 標籤：中國、香港、言論自由、美國、政治、娛樂、文化、劇院、音樂、藝術
-
-
----
-### 特朗普稱古巴的無人機與武器構成威脅，分析人士怎說？
-
-*2026-12-29 04:43｜更新：2026-12-29 05:23｜小伯恩德·德布斯曼（Bernd Debusmann Jr）*
-
-一些專家質疑，古巴軍方是否具備對美國本土構成威脅的技術能力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwfhqg.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 分析人士：特朗普分享的古巴無人機照片「乏善可陳」。（英語影片）</em></p>
-
-特朗普政府指控古巴推行一項「先進」且危險的無人機計劃，並表示這足以成為美國星期一（12月28日）凌晨發動軍事打擊的理由。
-
-據美國總統特朗普（Donald Trump；川普）表示，該計劃涉及空中無人機、「具威脅性」的導彈、無人船、魚雷及其他潛水載具，可能對美軍、航運路線及美國本土構成威脅。
-
-這些武器系統的具體型號、來源及性能目前仍不清楚。
-
-然而，一些分析人士質疑，古巴軍方是否有能力對美國目標發動攻擊，以及古巴政權是否曾表現出採取此類行動的意圖。
-
-特朗普總統在打擊行動後於「真相社交」（TRUTH Social）分享的一系列圖片，似乎顯示不同類型的攻擊型無人機，包括分析人士所稱的單程攻擊型（one-way）及「遊蕩型」（loitering）無人機，以及較大型的無人機和一個放置在拖車上、外形類似大型魚雷的圓柱形物體。
-
-美國國家情報總監傑伊·克萊頓（Jay Clayton）在海湖莊園（Mar-a-Lago）向記者表示，這種能力意味着該地區的「威脅形勢出現了變化」。
-
-古巴距離佛羅里達州的基韋斯特（Key West；西嶼）約90英里（145公里），而另外三處重要的美國軍事設施，包括美軍南方司令部（Southern Command）總部，均位於距離古巴島325英里以內的範圍。
-
-特朗普說：「一個敵對政權竟然在距離美國領土僅咫尺之遙、可以立即發動打擊的範圍內研發和部署這些武器，這是完全不能容忍的。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Faff3%2Flive%2F5a3e9360-02a0-11f2-842d-97e6dbca8917.jpg.webp&q=75"></div><p align="center"><em>2026年12月28日，美國國防部長皮特·赫格塞斯表示，美軍F-35隱形戰機對古巴發動打擊後，位於哈瓦那的一座古巴海軍基地內，一個倉庫冒出滾滾濃煙。</em></p>
-
-然而，一些專家質疑特朗普政府聲稱這些武器「先進」並對美國構成危險的說法。
-
-圖像加註文字， 一些專家質疑，照片中展示的古巴無人機是否具備對美國本土構成威脅的技術能力。
-
-圖像來源， https://truthsocial.com/@realdonaldtrump
-
-美國國防威脅降低局（Defense Threat Reduction Agency, DTRA）前戰略主管鮑勃·彼得斯（Bob Peters）向BBC表示，部分無人機看起來類似伊朗「見證者」（Shahed；沙赫德）單程攻擊型無人機的簡陋版本。
-
-俄羅斯在烏克蘭廣泛使用「見證者」無人機，伊朗亦在今年與美國的衝突中大量使用這類無人機，但目前尚不清楚古巴是否擁有與這些戰爭中投入實戰的無人機同樣先進的導航系統及航空電子設備。
-
-目前擔任大西洋理事會斯考克羅夫特中心（Scowcroft Center, Atlantic Council）主管的彼得斯補充說：「這些無人機本身相對簡陋，構成的威脅非常有限。它們和古巴軍方對美國構成的威脅都非常有限。」
-
-此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
-
-今年5月，Axios 報導，美國情報部門認為，古巴自2023年以來已取得超過300架軍用無人機。目前尚不清楚古巴此後又取得或製造了多少架無人機。
-
-華盛頓拉丁美洲事務辦公室（Washington Office on Latin America）的安全專家亞當·艾薩克森（Adam Isacson）說：「這足以發動兩至三波無人機群攻擊，但之後就用完了。」
-
-艾薩克森補充說，古巴有限的軍事能力更適合用於防禦，目的是在美國對古巴島發動更大規模軍事行動時，令美方「付出一些代價」。
-
-他說：「這意味着美國將付出一定代價。」不過，美軍的傷亡人數可能仍然很少。「而現在，這種能力已被削弱。」
-
-艾薩克森表示，古巴政府非常清楚，在更大規模的軍事對抗中，自己可能「輕易被擊潰」，因此有「強烈動機」避免使用這些武器發動攻擊。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F229f%2Flive%2F1c298ce0-02e8-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>倉庫內的無人船零部件（28/12/2026發放照片）</em></p>
-
-圖像加註文字， 特朗普分享的影像亦包括一些看似是無人船和潛水載具的設備。
-
-圖像來源， https://truthsocial.com/@realDonaldTrump
-
-位於華盛頓的新美國安全中心（Center for a New American Security, CNAS）國防項目主管斯泰西·佩蒂約翰（Stacie Pettyjohn）表示，美國聲稱這些武器能夠打擊美國本土的說法「值得懷疑」。
-
-佩蒂約翰表示，雖然圖片中的空中無人機可以攜帶爆炸物，但它們不太可能飛抵美國本土。
-
-不過，她補充說：「它們可能對關塔那摩灣構成威脅。」她所指的是美國自1903年起透過租約在古巴營運的一座大型軍事基地，當時距離古巴革命仍有數十年。
-
-此外，佩蒂約翰表示，特朗普政府認定構成威脅的無人水面載具，外形似乎類似烏克蘭早期的無人艇，其「航程及在惡劣海況下航行的能力均有限」。
-
-她補充說：「它們需要 星鏈（Starlink） 或某種形式的衛星通訊，才能在視線範圍以外運作。」
-
-佩蒂約翰說：「這些無人機似乎是利用市面上廣泛供應的商用零部件製造的，這意味着要阻止它們擴散，即使不是不可能，也會非常困難。」特朗普政府官員亦表示，他們相信部分無人機或其零部件來自國外，但沒有指出任何可能的來源國。
-
-美國中央情報局（CIA）前準軍事行動人員、特朗普首個總統任期內的前副助理國防部長米克·穆爾羅伊（Mick Mulroy）認為，單是擁有這些武器，無論其先進程度如何，都未必足以成為美國採取軍事行動的理由。
-
-他向BBC表示：「構成威脅必須同時具備能力和意圖。單純擁有這些武器並不足夠。」
-
-馬爾羅伊補充說：「國會將要求當局回答這些問題，包括相關能力和意圖，以及發動這些打擊行動所依據的法律授權。」
-
-特朗普在宣布打擊行動的講話中承認，雖然美國沒有任何跡象顯示古巴計劃在短期內使用這些武器，但他相信「某個時候總會發生一些事情」。古巴政府已多次否認這項指控。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwgplf.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 空襲與斷交：美國打擊古巴後，局勢將如何發展？（英語影片）</em></p>
-
-標籤：古巴、唐納德·川普（唐納德·特朗普）、美國、拉丁美洲、軍事、軍事設施、無人機、軍火工業、假消息、國際衝突
 
 
 ---
@@ -424,7 +424,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 ---
 ### 2026台灣年終回顧：安全壓力持續、AI熱潮帶動經濟、九合一選舉
 
-*2026-12-29 00:27｜蔣宜婷*
+*2026-12-29 00:27｜更新：2026-12-29 11:13｜蔣宜婷*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3f5f%2Flive%2F1e4b9a50-ff4a-11f1-8040-bf175cbc456c.jpg.webp&q=75"></div><p align="center"><em>一名支持者在競選活動。</em></p>
 
@@ -463,6 +463,8 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 但美國總統特朗普今年5月在北京會晤中國國家主席習近平後，表示暫緩推進約140億美元的對台軍售案，並形容軍售是美中談判的「良好籌碼」。台灣對應相關軍售的國防特別預算，也因美方尚未正式知會而暫難動支。
 
 隨著美國新一屆國會將於2027年1月上任，外界關注國會是否進一步施壓特朗普政府放行軍售。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwj1fj.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 2026年終回顧：兩岸四地走過的一年</em></p>
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0p3vy7z.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 台灣城鎮韌性演習首次加入「斷網半小時」 模擬台海戰時通訊受限情境</em></p>
 
@@ -530,7 +532,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 ---
 ### 2026中國年終回顧：高層反腐、習特會晤、經濟與就業
 
-*2026-12-28 00:24*
+*2026-12-28 00:24｜更新：2026-12-29 11:13*
 
 2026年，中國政壇掀起高層反腐風暴，中美關係在緩和與科技競爭之間拉鋸，經濟轉型面臨考驗。回顧中國這一年的重大事件，梳理政治、經濟與社會的關鍵變化。
 
@@ -544,9 +546,9 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 2026年是 「十五五」 規劃開局之年，北京加快推動科技自主及產業升級，尋找新的經濟增長動力。
 
-這一年， 前總理朱鎔基逝世 、 尼泊爾-西藏發生嚴重泥石流 ，以及 北京「中國尊」遭小型飛機撞擊 等事件，亦引發社會關注。
+這一年， 前總理朱鎔基逝世 、 尼泊爾—西藏發生嚴重泥石流 ，以及 北京「中國尊」遭小型飛機撞擊 等事件，亦引發社會關注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1255%2Flive%2Fd8466720-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>全國人大五次全體會議</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwj1fj.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 2026年終回顧：兩岸四地走過的一年</em></p>
 
 2026年，中國高層反腐風暴持續升級，軍方和地方政壇都有人物落馬。
 
@@ -664,7 +666,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Faff3%2Flive%2F5a3e9360-02a0-11f2-842d-97e6dbca8917.jpg.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F87e0%2Flive%2F865db780-0298-11f2-8bae-f330ea4b322a.jpg.webp&q=75"></div><p align="center"><em>赫格塞斯發佈的疑似無人機照片（28/12/2026發佈）</em></p>
 
@@ -892,7 +894,7 @@ BBC駐古巴記者威爾·格蘭特（Will Grant）報導，社交媒體上流�
 
 此次「精確打擊」發生前，外界已猜測數個星期，認為美國將對這個共產主義國家發動自1961年「豬灣事件」（Bay of Pigs Invasion）失敗以來最直接的攻勢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 在美國發動打擊的數小時前，古巴外交部長布魯諾·羅德里格斯·帕里利亞（Bruno Rodríguez Parrilla）指責美國「居心叵測且危險地」將古巴描繪成一種軍事威脅。
 
@@ -1092,7 +1094,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Faff3%2Flive%2F5a3e9360-02a0-11f2-842d-97e6dbca8917.jpg.webp&q=75"></div><p align="center"><em>2026年12月28日，美國國防部長皮特·赫格塞斯表示，美軍F-35隱形戰機對古巴發動打擊後，位於哈瓦那的一座古巴海軍基地內，一個倉庫冒出滾滾濃煙。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
 
 不久後，數以千計東德居民開始湧向邊境檢查站。
 
@@ -1294,7 +1296,7 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 但這些技術簡單的玩具，究竟有甚麼魅力，令孩子、家長以至成年愛好者都如此渴望入手？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a36%2Flive%2Fc5aa0910-029e-11f2-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>圖表顯示各類玩具銷售額的增長情況：軟膠玩具（Squishy toys）及貼紙增長 45%；積木套裝（Building sets）年初至今增長 32%；可動人偶及其配件增長 17%；傳統遊戲增長 17%；毛絨玩具增長 11%；戶外與運動玩具增長 9%；青少年電子產品增長 9%；車輛玩具增長 7%；遊戲及拼圖則下滑 1%。資料來源：Circana、Getty 與樂高（Lego）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4a36/live/c5aa0910-029e-11f2-b462-6bbda1ac84cb.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖表顯示各類玩具銷售額的增長情況：軟膠玩具（Squishy toys）及貼紙增長 45%；積木套裝（Building sets）年初至今增長 32%；可動人偶及其配件增長 17%；傳統遊戲增長 17%；毛絨玩具增長 11%；戶外與運動玩具增長 9%；青少年電子產品增長 9%；車輛玩具增長 7%；遊戲及拼圖則下滑 1%。資料來源：Circana、Getty 與樂高（Lego）</em></p>
 
 來自唐卡斯特（Doncaster）、24歲的柯林斯表示，女兒喜歡軟膠玩具帶來的「感官體驗」，也喜歡它們「非常難獲得」這一點。
 
@@ -1316,7 +1318,7 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 黛比說：「我的兒子患有專注力不足及過度活躍症（ADHD），這些玩具真的有助他透過雙手活動。他的聖誕願望清單上只有這一樣東西，而且他相信聖誕老人真的存在。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2ca8%2Flive%2F1034c3c0-fec2-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一個小男孩手裡拿著一個閃閃發光的綠色餃子造型玩具，他用手指輕輕捏著它，玩具柔軟的表層內，亮粉在光線下閃爍著光芒；男孩神情專注，流露好奇的神色。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2ca8/live/1034c3c0-fec2-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一個小男孩手裡拿著一個閃閃發光的綠色餃子造型玩具，他用手指輕輕捏著它，玩具柔軟的表層內，亮粉在光線下閃爍著光芒；男孩神情專注，流露好奇的神色。</em></p>
 
 圖像加註文字， Crazy Fun的軟膠餃子玩具採用盲盒包裝，這意味著消費者在購買並拆開產品之前，無法預知會拿到什麼顏色。
 
@@ -1344,7 +1346,7 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 金表示：「人們通常會有節奏地反覆擠壓玩具，而這有助調節呼吸，令呼吸變得更有規律。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F377f%2Flive%2F664707d0-ff00-11f1-9fa6-cf13276c3d88.jpg.webp&q=75"></div><p align="center"><em>夏洛特·貝茨手裡拿著幾個軟膠玩具，身旁的大塑膠盒裡也裝著其他玩具。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/377f/live/664707d0-ff00-11f1-9fa6-cf13276c3d88.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>夏洛特·貝茨手裡拿著幾個軟膠玩具，身旁的大塑膠盒裡也裝著其他玩具。</em></p>
 
 圖像加註文字， 25 歲的夏洛特·貝茨發現，軟膠玩具有讓人平靜下來的效果。
 
@@ -1354,7 +1356,7 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 貝茨說：「擠壓這些玩具能讓我的注意力集中在這個動作上。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4632%2Flive%2F00ebb4b0-febc-11f1-b629-6b90790b66f4.jpg.webp&q=75"></div><p align="center"><em>一組色彩鮮豔的軟膠紓壓玩具，陳列在兩個透明藍色的層架上。這些玩具包括粉嫩色系的貓咪、冰淇淋甜筒、彩虹冰棒、多層蛋糕、帶有亮粉的藍色方塊，以及粉紅色、紫色和橘色的球體。左側堆疊著兩個黑色的 NeeDoh 盒裝，其中包含一個彩虹色的「Nice-Sicle」冰棒造型軟膠玩具。整個展示架靠著一面素淨的白牆。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4632/live/00ebb4b0-febc-11f1-b629-6b90790b66f4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一組色彩鮮豔的軟膠紓壓玩具，陳列在兩個透明藍色的層架上。這些玩具包括粉嫩色系的貓咪、冰淇淋甜筒、彩虹冰棒、多層蛋糕、帶有亮粉的藍色方塊，以及粉紅色、紫色和橘色的球體。左側堆疊著兩個黑色的 NeeDoh 盒裝，其中包含一個彩虹色的「Nice-Sicle」冰棒造型軟膠玩具。整個展示架靠著一面素淨的白牆。</em></p>
 
 圖像加註文字， 夏洛特·貝茨的一些軟膠玩具——她收集了大約150個。
 
@@ -1388,13 +1390,29 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 
 ---
+### 2026兩岸四地回顧：習特四度會晤、軍方高層整肅、重大國安判刑、九合一選舉
+
+*2026-12-29 11:05*
+
+2026年有哪些大事與瞬間讓你印象深刻？這一年，中美領導人前所未有地四度會面，中國軍政高層劇烈洗牌；港澳法庭寫下多個關鍵國安案判決；宏福苑大火後的這一年，人們在傷痕中持續尋找公義。與此同時，也有一些令人振奮的時刻。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0pwj1fj.jpg?w=1200&ssl=1&quality=75"></div>
+
+2026年的中國大陸、台灣、香港、澳門，有哪些大事與瞬間讓你印象深刻？
+
+這一年，中美領導人前所未有地四度會面，中國軍政高層劇烈洗牌；港澳法庭寫下多個關鍵的國安案判決；宏福苑大火過後，人們在傷痕中持續尋找公義。與此同時，也有台股創新高、港產太空人專家升空與中國動畫《牛來》意外爆紅的振奮時刻。
+
+標籤：中國、香港、台灣、澳門、中美關係、經濟、災難反應、政治
+
+
+---
 ### 韓國最高法院院長遭彈劾掀學運 五千名學生遊行至國會
 
 *2026-12-25 08:59*
 
 約五千名韓國大學生周三（23日）走上首爾街頭，抗議國會彈劾最高法院院長曹喜大。執政的共同民主黨指曹喜大在前總統尹錫悅戒嚴案中，未能維護司法權威為由提出彈劾。學生們批評彈劾威脅民主與法治。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0pw2xbv.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0pw2xbv.jpg?w=1200&ssl=1&quality=75"></div>
 
 「二、三十歲的人並非不關心政治」，參加遊行的大學生說道。
 
@@ -1416,7 +1434,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 一種誕生於20年前、名為「殺馬特」的文化正在重新流行。這是中國南方工廠青年在城市邊緣創造出的流行文化——「殺馬特」取自英文單詞「Smart」的諧音，意為追求時髦、有型。身處不同的時代，今天的年輕人又重新豎起頭髮。通過成為「殺馬特」，他們在表達什麼？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ptx6my.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0ptx6my.jpg?w=1200&ssl=1&quality=75"></div>
 
 戴上顏色鮮豔、造型誇張的假髮，年輕人們湧入城市的俱樂部，跟隨世紀初的歌曲唱跳。一種誕生於20年前、名為「殺馬特」的文化正在中國重新流行。
 
@@ -1434,7 +1452,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 *2026-12-10 15:02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0psgp6d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0psgp6d.jpg?w=1200&ssl=1&quality=75"></div>
 
 「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局
 
@@ -1447,22 +1465,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 當一代中國年輕人按照社會的期望努力，卻無法擁有被許諾的未來，他們將何去何從？
 
 標籤：中國、就業、年輕人、經濟、失業
-
-
----
-### G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓
-
-*2026-12-15 15:02*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ptczfv.jpg&q=75"></div>
-
-G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國國家主席習近平在多個場合並肩站立。這是他們一年來的第四次會見。
-
-與此同時，G20領袖與俄羅斯總統普京展開了交鋒。普京應特朗普之邀，透過視訊連線向G20峰會發表演說。
-
-普京聲稱，俄羅斯對烏克蘭發動的戰爭「並非入侵」，他抨擊歐洲國家對俄實施制裁。他的言論隨即遭到歐洲及其他G20領袖的駁斥。英國首相貝安德稱，俄羅斯對烏克蘭進行了「非法入侵」，並強調：「現在只有一個人能終結這場殺戮並實現永久停火，那個人就是普京總統。」
-
-標籤：俄烏戰爭、弗拉基米爾·澤倫斯基、弗拉迪米爾·普丁（弗拉迪米爾·普京）、唐納德·川普（唐納德·特朗普）、習近平、俄羅斯、中國
 
 
 ---

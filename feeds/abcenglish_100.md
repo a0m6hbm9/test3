@@ -1,3 +1,21 @@
+### Mongolia appoints 11yo boy as new spiritual leader
+
+*2026-12-29 10:44*
+
+In a ceremony at the Gandantegchenling Monastery, the child is recognised as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu, or Bogd Gegeen.
+
+標籤：Buddhism、Religion
+
+
+---
+### Woman killed by falling tree branch at Gippsland campsite
+
+*2026-12-29 10:34*
+
+Police say the 56-year-old was struck while camping at Narracan.
+
+
+---
 ### Fatal crash 'a matter of time' as locals say road safety concerns ignored
 
 *2026-12-29 09:37｜Andrew Chounding*
@@ -42,7 +60,7 @@ The Australian dollar has been in decline over the past 12 months and that has r
 
 *2026-12-29 08:13｜Madeleine Stuchbery and Keira Proust*
 
-Thousands of Victorians remain without power having avoided the worst of forecast catastrophic conditions as soaring temperatures and strong winds battered the state.
+Thousands of Victorians are without power but have avoided the worst of forecast catastrophic conditions as soaring temperatures and strong winds have battered the state.
 
 標籤：Fires、Emergency Services
 
@@ -225,23 +243,3 @@ A 66-year-old man who died after being hit by a jet ski while swimming at Melbou
 If anyone needed evidence that the rules-based order is over and that Australia's major ally now lives by the law of the jungle, Donald Trump has provided it.
 
 標籤：Foreign Affairs
-
-
----
-### Mystery illness causes death of magpies in the bush
-
-*2026-12-29 01:49｜Piper Duffy*
-
-A wildlife carer on the NSW Central Coast has raised the alarm after a spate of mysterious magpie deaths.
-
-標籤：Birds
-
-
----
-### Veteran ABC Sport broadcaster Jim Maxwell to retire from cricket commentary
-
-*2026-12-29 01:18*
-
-Long-time ABC Sport broadcaster Jim Maxwell announces his retirement from the cricket commentary box, having called Test matches for the last 53 years.
-
-標籤：Cricket、Sport

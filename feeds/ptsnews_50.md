@@ -1,3 +1,81 @@
+### 數發部MyData平台遭入侵 全台逾45萬戶個資疑似外洩
+
+*2026-12-29 17:44｜更新：2026-12-29 17:46｜吳仲安*
+
+數發部今（29）日表示，「MyData」平台16日出現服務量異常升高，經分析異常連線紀錄後，確認約有45萬8986戶的戶籍資料可能遭不當下載或讀取，外洩資料涉及身分證字號等戶籍謄本欄位，但不包含銀行帳戶、手機號碼等資訊，數發部將從30日起，提供民眾查詢自身資料是否受影響。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306331%2Fconversions%2F3eRSmkYsbGrd8GKllOyssbNi2aH1lZpWkbLQg1pv-cover_lg.webp&q=75"></div>
+
+數發部 今日表示，「MyData」平台16日出現系統服務量異常升高情形，研判發生疑似個資外洩情形，數發部除依規於1小時內通報資安署及行政院第3級資通安全事件外，也立即採取措施，阻斷駭客攻擊。
+
+在分析異常連線紀錄後，數發部確認共有45萬8986戶的戶籍資料可能遭不當下載或讀取，約占全國940多萬戶戶籍資料的4.6%。本次疑似外流的資料為戶籍謄本所包含的欄位資料，例如身分證字號等，但不包含信用卡或銀行帳戶、手機號碼、email帳號及社群媒體帳號等相關資料。
+
+數發部除為本次事件造成民眾的疑慮與不安表示歉意外，也將自30日上午10時起，提供個人資料查詢服務，以利民眾確認自身資料是否受到本次事件影響。數發部也重申，不會以手機簡訊、email等任何其他形式通知當事人，提醒民眾留意詐騙。
+
+根據數發部研判，駭客是以位在美國的IP作為跳板，以AI工具繞過MyData的身分驗證程式，再透過內政部戶籍資料庫與MyData系統的API，取得內政部戶籍與國民身分證資料，並未直接駭入MyData系統或是內政部戶政資料系統。數發部指出，入侵的駭客疑似為避免被發現，自11月初開始便採取每日多次少量讀取方式竊取資料，直到數發部發現異常時，疑似已被駭客下載超過4.6%的戶籍資料。
+
+數發部強調，駭客未經授權入侵資訊系統及取得個人資料，已涉違反《刑法》及《個人資料保護法》等規定，目前已報請調查局立案調查中。本次事件若委外廠商有未依契約履行資安防護義務或其他可歸責情事，也將依法追究責任並求償。
+
+
+---
+### 俄軍飛彈「技術故障」誤入領空 蒲亭罕見致電芬蘭總統道歉
+
+*2026-12-29 17:29｜許庭瑋*
+
+俄羅斯總統蒲亭28日致電芬蘭總統史塔布，主動表態為俄軍巡弋飛彈入侵芬蘭領空一事負責致歉，並稱這是一起「技術故障」事件。史塔布發文證實雙方進行談話，並稱蒲亭道歉的舉動對於俄羅斯而言「非常罕見」。史塔布並提及，包括烏克蘭在內的芬蘭盟友，在雙方進行通話前均已獲得告知。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306330%2Fconversions%2FHdESIsCl3jfgm1LkFXkmhiY4KrFXmfabsae1XqCD-cover_lg.webp&q=75"></div><p align="center"><em>俄羅斯總統蒲亭在克林姆林宮向記者發表談話。（圖／美聯社）</em></p>
+
+BBC報導，俄羅斯總統蒲亭（Vladimir Putin）為俄軍巡弋飛彈日前入侵芬蘭領空一事，週一主動致電芬蘭總統史塔布（Alexander Stubb）致歉，並於通話中承認這是一起「技術故障」事件。
+
+史塔布在社群平台X上發文證實雙方談話，並強調是蒲亭主動要求的，在雙方約45分鐘的通話過程中，他總共向蒲亭傳達三點立場。第一，上週的（飛彈入侵）事件非常危險。第二，俄羅斯必須為此負責。第三，芬蘭將盡速與歐盟、北約盟友決定進一步的措施。
+
+Today, I had a telephone conversation with President Putin at his initiative. My message to President Putin was clear: 1. Last week's incident was dangerous. 2. Russia bears responsibility for what happened. 3. Finland will soon decide on further measures, both nationally and together with its EU and NATO allies. President Putin acknowledged that a Russian missile had entered Finnish airspace due to a technical malfunction. As our investigation progresses, we will gain a clearer picture of what happened. Finland will continue to resolutely defend its borders and territory.
+
+這起飛彈入侵事件發生在23日，芬蘭空軍當時出動F/A-18「大黃蜂」戰鬥機，在中部的哈武卡邁基（Havukkamäki）附近，成功攔截俄軍的Kh-101巡弋飛彈，是2022年俄烏戰爭開打以來，首次有北約成員國在領土內擊落俄羅斯巡弋飛彈，也是芬蘭自二戰以來，首度領空擊落不明飛行物體。
+
+芬蘭當局指出，史塔布「要求俄羅斯全面說明事件經過，並要求俄羅斯當局與芬蘭合作」。史塔布也提到蒲亭為此事致歉，並稱這對於俄羅斯而言「非常罕見」；此外，芬蘭的盟友在雙方進行通話前就已經獲得告知，其中也包含烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）。
+
+蒲亭則是在接受俄國國營媒體「俄羅斯24」（Russia-24）採訪時表示，自己在通話中告訴史塔布，對於巡弋飛彈入侵芬蘭領空一事感到遺憾，以及理解事件的嚴重性。他也向史塔布保證俄方會承擔責任，除了正在徹底進行調查外，也會盡一切努力確保類似事件不再發生。
+
+蒲亭也在通話中證實，俄軍一架「安托諾夫」（AN-124）運輸機，曾在芬蘭灣上空進入芬蘭領空約3分鐘。不過在芬蘭航空管制人員告知後，機長便調整航向，飛往原定目的地加里寧格勒。
+
+
+---
+### 最低薪資調升、產假延長至14週 2027年重點勞動新制一次看
+
+*2026-12-29 17:06｜更新：2026-12-29 17:06｜謝承恩*
+
+2027年元旦起多項勞動新制將同步上路，主要包括最低工資調升至3萬900元、產假由8週延長為14週、刪除65歲投保年齡上限，以及擴大勞工法律扶助範圍至刑事審判程序等4大重點。另外，行政院也宣布通過軍公教通案調薪4%，待立法院審議通過年度總預算案即可實施。2027年起還有哪些勞動新制即將上路？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306329%2Fconversions%2FgQT4p7npyDQsvcTN4R4BPNQKCLQkd0RHMUi2qxvn-cover_lg.webp&q=75"></div><p align="center"><em>勞動部新制將最低工資調升至3萬900元，並刪除65歲投保年齡上限。（圖／資料照）</em></p>
+
+勞動部23日公告，2027年元旦起上路的勞動新制，重點內容包含「最低工資調升」、「育兒友善職場新制」、「促進就業及緩解缺工」，以及「預防職災與擴大勞工法律扶助範圍」等4大面向。
+
+勞工薪資方面，2027年起每月最低工資將調升為3萬900元，最低時薪也同步調升為205元，約220萬名本國勞工受惠。此外，外送員每筆訂單基本報酬保障金額，也將由現行45元調升至47.1元。
+
+勞動部也同步增列違反最低工資按次累加裁罰金額，其中針對上市櫃、資本額逾1億元或是醫學中心等特定對象，若違反最低工資等重要規定，每次至少罰5萬元罰鍰，且3年內若再犯者，得按次累加裁罰。
+
+而在軍公教待遇方面，行政院宣布通過2027年通案調薪4%，若加計7月起實施的專業加給及主管職務加給，估計一般行政人員整體調幅約為6.4%至11.3%；另外初考、普考及高考三級的起薪，也分別提高至3萬8820元、4萬7370元及6萬50元，待立法院審議總預算通過後，即可於明年元旦起實施，預計全台共21.9萬名軍公教人員受惠。
+
+根據《性別平等工作法》修正案三讀內容，明年元旦起陪產檢及陪產假延長為14日，產假則由8週延長為14週，未休完的產檢假，則可於分娩後合併產假繼續請休。
+
+至於申請育兒留職停薪門檻，將從現行規定之子女未滿3歲，提高至「8歲以下、滿9 歲前」，可以日為單位申請的彈性育嬰留停額度，則會從30日增加為60日。育兒留職停薪津貼給付期間也同步放寬，當雙親均請領滿6個月後，可各自再額外請領3個月，最高合計可請領18個月津貼。
+
+此外在《就業保險法》方面，元旦起保投保薪資級距將與勞保脫鉤，投保薪資上限提高為5萬600元，保險年資條件則由滿1年以上下修為滿6個月以上。
+
+而在軍公教人員方面，相關辦法、規則均比照《性平法》修法內容進行修正，內容包含軍公教人員產假由42天延長為72天、陪產檢及陪產假由7天增為14天等。
+
+根據《就業保險法》新制，明年元旦起將刪除65歲投保年齡上限，並將失業給付等待期由14日縮短為7日。而提早就業獎助津貼給付標準，也由尚未請領失業給付金額的50%，提高至60%。
+
+此外，勞動部也同步增訂違法公布機制，若業者違反《就業保險法》遭處以罰鍰者，將由勞動部公布投保單位名稱、負責人姓名、違反事實以及處分金額。
+
+「勞資爭議法律及生活費用扶助辦法」修正新制規定，律師代理及必要費用的扶助範圍，將從明年起擴大至刑事審判程序，讓職災勞工及其家屬能從刑事偵查階段至審判程序終結期間，都能獲得專業律師協助；律師代理扶助的資力限制門檻上限則從6萬5千元調高至7萬元。
+
+另外，為保障高風險作業勞工的健康，明年元旦起也會擴大職場有害物監測範圍，將1-溴丙烷、甲醛、環氧乙烷等13種有害化學物質納入定期監測，並將人造石材、玻璃、陶瓷及鑄造等產業指定作業場所，納入結晶型游離二氧化矽監測對象，要求雇主應每6個月至少監測1次。
+
+
+---
 ### 中研院上調今年經濟成長率至13.62% 估明年收斂至7.16%
 
 *2026-12-29 15:23｜更新：2026-12-29 15:23｜姜筑*
@@ -1075,53 +1153,3 @@ Ngoài ra, toa tàu bị hỏng đã xảy ra tình trạng hai lần bị trư�
 ==Tổng Thư ký Chu Trí Vũ // Công đoàn Ngành Đường sắt Đài Loan== Các chính sách về quản lý và an toàn do Công ty Đường sắt thiết lập liệu có đi sai hướng hay không?
 
 Công đoàn ngành Đường sắt Đài Loan không chỉ kêu gọi công ty hãy điều tra kỹ vụ việc, mà cũng đề xuất phải rà soát toàn diện các biện pháp quản lý và an toàn hiện hành, để duy trì an toàn vận chuyển cho các tuyến đường sắt.
-
-
----
-### Đạo luật chip Mỹ: Cảnh báo nguy cơ Trung Quốc tấn công Đài Loan
-
-*2026-12-28 18:47｜Minh Hà*
-
-Tổng thống Mỹ Donald Trump tuyên bố sẽ không ký ban hành Đạo luật kiểm soát Xuất khẩu chip bán dẫn, mà để Đạo luật tự động có hiệu lực. Theo truyền thông Mỹ, ông Trump đã cảnh báo riêng với các nghị viên quốc hội về khả năng Trung Quốc tấn công Đài Loan do tác động của Đạo luật này, thậm chí dẫn đến thế chiến thứ 3. Trong khi đó, một số học giả lại cho rằng, việc siết chặt kiểm soát xuất khẩu chip có thể ảnh hưởng tiêu cực đến kinh tế Đài Loan trong năm tới.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306239%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Tổng thống Mỹ Donald Trump đã thay đổi lập trường về Đạo luật Hiện đại hóa Kiểm soát Xuất khẩu Chip năm 2026 , từ việc ký ban hành sang không ký nhưng sẽ cho phép dự luật này tự động có hiệu lực mà không cần có chữ ký của mình. Các học giả nhận định rằng, việc kiểm soát xuất khẩu nghiêm ngặt hơn có thể ảnh hưởng đến Đài Loan.
-
-==Trưởng Điều hành Ngô Đại Nhiệm // Trung tâm Nghiên cứu Kinh tế Đài Loan, Đại học Quốc gia Trung ương== Về mức xuất khẩu tăng trưởng nhanh nhất của chúng ta năm nay là thuộc mảng xuất khẩu sang Đông Nam Á. Nếu Mỹ áp đặt biện pháp kiểm soát nghiêm ngặt đối với phân khúc này, chắc chắn sẽ ảnh hưởng tới xuất khẩu. Trường hợp nghiêm trọng, tăng trưởng có thể tụt về 0. Một khi giảm về 0, điều đó không chỉ tăng trưởng bằng 0 mà sẽ xảy ra suy thoái kinh tế.
-
-Truyền thông Mỹ tiết lộ rằng, ông Trump đã cảnh báo riêng các thành viên Quốc hội, cho biết đạo luật kiểm soát xuất khẩu chip có thể gây ra một cuộc tấn công của Trung Quốc vào Đài Loan, với tuyên bố Đài Loan là một phần của Trung Quốc. Đáp lại, Bộ Ngoại giao Đài Loan đã bác bỏ điều này, nhấn mạnh rằng: "Đài Loan là Đài Loan", và những phát ngôn sai lệch như vậy không có lợi cho hợp tác công nghệ Đài-Mỹ. Nhà sáng lập Acer, ông Thi Chấn Vinh cho rằng, Đài Loan đóng vai trò quan trọng trong ngành công nghiệp AI toàn cầu, và thế giới sẽ thiếu một phần quan trọng nếu không có Đài Loan.
-
-==Ông Thi Chấn Vinh // Người sáng lập Tập đoàn Công nghệ Acer== Đài Loan sẽ không bị ảnh hưởng, Đài Loan vẫn sẽ đóng góp vào AI trong tương lai, bao gồm cả chip AI, máy chủ cho cơ sở hạ tầng, và lớp trí tuệ thứ sáu hiện đang được đề xuất, vẫn sẽ có nhiều đóng góp cụ thể vào công cuộc phát triển AI của toàn thế giới.
-
-Các học giả tiếp tục cảnh báo rằng, sự tăng trưởng kinh tế của Đài Loan trong hai năm qua chủ yếu dựa vào xuất khẩu. Nếu xuất khẩu của Đài Loan đảo chiều vào năm tới, sẽ gây tác động đáng kể đến Đài Loan, vì vậy cần tiếp tục quan sát mức độ thực thi Đạo luật kiểm soát xuất khẩu chip của Mỹ.
-
-
----
-### Thảm họa giẫm đạp ở Cameroon: 21 người chết, 31 người bị thương
-
-*2026-12-28 18:46｜Quốc Đạt*
-
-Nam rapper nổi tiếng người Pháp Tiakola tổ chức buổi biểu diễn tại thủ đô của Cameroon vào ngày 26/12. Do lượng khán giả vượt dự kiến, lối vào chật hẹp và quá trình kiểm soát vé chậm trễ, đám đông xảy ra tình trạng chen lấn, giẫm đạp, khiến ít nhất 21 người thiệt mạng và 31 người bị thương.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306238%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Sân vận động Quân sự tại thủ đô Yaoundé, Cameroon vô cùng hỗn loạn sau thảm kịch giẫm đạp xảy ra tại buổi hòa nhạc thuộc chuyến lưu diễn châu Phi của nam rapper người Pháp, Tiakola, 27 tuổi. Tại hiện trường, giày dép, quần áo và ba lô của các nạn nhân nằm vương vãi khắp nơi. Thảm kịch này xảy ra vào tối 26/12, buổi hòa nhạc dự kiến đón 15.000 khán giả, nhưng do lượng người thực tế vượt xa sức chứa. Cùng với tình trạng kiểm soát vé chậm trễ và nhiệt độ lên tới 37 độ C, đã khiến đám đông chen lấn, xô đẩy dẫn đến thảm kịch giẫm đạp. Trong số 21 người thiệt mạng có 19 nữ và 2 nam, đều là người trẻ tuổi. Ngày 27/12, Chính phủ Cameroon đã tổ chức cuộc họp khẩn cấp, triển khai công tác ứng phó y tế và mở cuộc điều tra nguyên nhân tai nạn.
-
-
----
-### ฤทธิ์มวลอากาศเย็น พบผู้ป่วยหัวใจหยุดเต้นนอก รพ. 228 รายใน 5 วัน
-
-*2026-12-28 18:22｜จารุวรรณ สุทธิธนกูล*
-
-ช่วงหลายวันที่ผ่านมา มวลอากาศเย็นกำลังแรงแผ่ลงมาปกคลุมไต้หวัน ส่งผลให้ระหว่างวันที่ 23 ถึง 26 ธ.ค. มีผู้ป่วยเกิดภาวะหัวใจหยุดเต้น 228 ราย แพทย์เตือนให้ระวังการเปลี่ยนแปลงของอุณหภูมิอย่างฉับพลัน ซึ่งอาจส่งผลกระทบต่อร่างกาย โดยเฉพาะช่วงตื่นนอนและช่วงก่อนหรือหลังอาบน้ำ พร้อมย้ำว่าควรรักษาร่างกายให้อบอุ่นอยู่เสมอ
-
-มวลอากาศเย็นแผ่ปกคลุม พร้อมกับมีรายงานผู้ป่วยภาวะหัวใจหยุดเต้นนอกโรงพยาบาล (OHCA) ในหลายพื้นที่ อย่างไรก็ตาม กองป้องกันและบรรเทาสาธารณภัยระบุว่า ภาวะดังกล่าวครอบคลุมโรคทางอายุรกรรมหลายชนิด ไม่ได้เกิดจากอากาศหนาวอย่างเดียว ขณะเดียวกัน แพทย์เตือนผู้ที่มีความดันโลหิตสูง ไขมันและน้ำตาลในเลือดสูง รวมถึงผู้สูงอายุ ให้ระวังอากาศแปรปรวน ซึ่งอาจกระตุ้นให้เกิดปัญหาสุขภาพได้
-
-==นพ.หลินเวยเหวิน // อายุรแพทย์โรคหัวใจ รพ.Taiwan Adventist== เมื่อระบบประสาทอัตโนมัติถูกกระตุ้นอย่างฉับพลัน จะส่งผลให้หลอดเลือดหดตัว ความดันโลหิตสูงขึ้น และหัวใจเต้นเร็วขึ้น ซึ่งอาจนำไปสู่ภาวะความดันโลหิตแปรปรวน จนเกิดเหตุกับหัวใจหรือเส้นเลือดในสมองอย่างฉับพลันได้
-
-นอกจากอุณหภูมิภายนอกอาคารแล้ว เจ้าหน้าที่ยังแนะนำว่า ช่วงตื่นนอน รวมถึงก่อนและหลังอาบน้ำ ควรให้ร่างกายปรับตัวกับอากาศก่อน เพื่อลดการกระตุ้นหลอดเลือดอย่างฉับพลัน
-
-==มู่หาวเจี๋ย // ผบ. หน่วยที่ 4 เขตซื่อหลิน กองป้องกันและบรรเทาสาธารณภัยกรุงไทเป== ช่วงที่เพิ่งตื่นนอน ให้สังเกตความอบอุ่นของร่างกาย สวมเสื้อผ้าเพิ่มตามความเหมาะสม แล้วค่อยๆ ลุกขึ้นอย่างช้าๆ สำหรับการอาบน้ำ ขอเตือนว่าเมื่อกลับถึงบ้านให้นั่งพักสักครู่ รอให้ร่างกายอุ่นขึ้น ค่อยอาบน้ำ
-
-นอกจากนี้ กองป้องกันและบรรเทาสาธารณภัยยังเตือนให้สวมเสื้อผ้าหลายชั้นเมื่อออกนอกบ้าน และไม่ควรอยู่ใกล้ฮีตเตอร์จนเกินไป ควรเว้นระยะห่างอย่างน้อย 1–2 เมตร และห้ามนำเสื้อผ้าไปตากบนเครื่องโดยเด็ดขาด เพื่อป้องกันอันตราย ทั้งนี้ หากพบอาการผิดปกติ อาทิ แน่นหน้าอก หายใจถี่ หรือวิงเวียนศีรษะ ควรรีบไปพบแพทย์ทันที

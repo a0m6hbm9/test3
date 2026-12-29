@@ -1,3 +1,77 @@
+### 前总警长起诉部落客诽谤案 高庭择定明年3月29日下判
+
+*2026-12-29 11:31｜马新社*
+
+高庭今天择定于明年3月29日，针对前全国警察总长丹斯里拉扎鲁丁起诉原名旺莫哈末阿兹里的部落客Papagomo诽谤一案，作出裁决。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/09/59243834a3c0c7fc9bcb18d8d917fa1d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>前总警长起诉部落客诽谤案 高庭择定明年3月29日下判</em></p>
+
+（吉隆坡29日马新社讯）高庭今天择定于明年3月29日，针对前全国总警长丹斯里拉扎鲁丁起诉原名旺莫哈末阿兹里的部落客Papagomo诽谤一案，作出裁决。
+
+随着拉扎鲁丁和旺莫哈末阿兹里在昨天起展开为期两天的审讯完成供证，法官颜德壮择定上述下判日期。
+
+颜德壮说：“双方必须在2月18日入禀书面陈词，并在3月11日提呈答复陈词。判决在3月29日早上9时出炉。”
+
+律师拉安古马今天代表拉扎鲁丁出庭，旺莫哈末阿兹里的辩护律师则是慕哈末阿米鲁。
+
+拉扎鲁丁在2024年12月27日起诉旺莫哈末阿兹里诽谤，索偿300万令吉，并要求后者道歉及撤回在所有社交媒体和网路媒体帐户的诽谤性言论。
+
+高庭在2025年1月10日发出禁令，禁止及阻止答辩人或其代理人，在所有社交媒体平台发布或播放含诽谤起诉人意味的声明。
+
+法庭也发出禁令，禁止及阻止答辩人或其代理人发布或导致重新发布涉及起诉人的声明、视频、动态、留言或任何形式内容。
+
+有关声明、视频、状态及留言是针对拉扎鲁丁作为全国警察总长身份，并通过社交媒体平台以书面形式、口头形式发布，以及通过Telegram和WhatsApp等短讯应用程序。
+
+法庭也谕令旺莫哈末撤回、下架及删除在2024年12月14日、15日、20日及22日在YouTube、TikTok、面子书、Telegram以及X平台发布的视频，这些视频含有诽谤拉扎鲁丁内容。
+
+標籤：法庭、诽谤、Papagomo、拉扎鲁丁
+
+
+---
+### 峇冬加里新设建筑垃圾场 有望遏制非法倾倒垃圾
+
+*2026-12-29 11:11｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/bc84fc7049a8517209abc2796770a261.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>峇冬加里新设建筑垃圾场 有望遏制非法倾倒垃圾</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/cd6adc452ec4d39d232ea96056c6c606.jpg?w=800&ssl=1&quality=70"></div>
+
+（莎阿南29日讯）峇冬加里新设立的Beyond Go Tradin g建筑垃圾处理场 ，有望协助遏制当地非法倾倒垃圾的活动。
+
+乌鲁雪兰莪市议会（MPHS）今日透过脸书发文指出，有关设施位于MIEL工业区千柏莱6A路（Jalan Cemperai 6A）第2440号地段，为当地提供合法且系统化的建筑垃圾处理中心。
+
+“作为乌雪市议会的策略合作伙伴，Beyond Go Trading扮演者重要角色，以便在当地提供合法且系统化的建筑垃圾处理中心。”
+
+贴文表示，有关设施不仅方便承包商及公众有序地处理建筑垃圾，也有助于解决乌雪一带非法倾倒垃圾的问题。
+
+此前，乌雪市议会主席祖莱哈嘉玛鲁丁已于本月26日，为有关建筑垃圾处理场主持开幕仪式，出席者还包括乌雪市议员、垃圾管理及公共清洁局主任莫哈末沙里尔，以及Beyond Go Trading代表。
+
+对此，乌雪市议会呼吁所有承包商、发展商及公众，善用有关设施，将建筑垃圾送往获认可的处理场，以维护乌雪的环境清洁及可持续发展。
+
+標籤：MPHS、建筑垃圾
+
+
+---
+### 特殊孩童学前教育支援中心 开放4至6岁童职能治疗计划
+
+*2026-12-29 11:00｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/103d9f461cd09a80b8bf74115dc46c3f.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>特殊孩童学前教育支援中心 开放4至6岁童职能治疗计划</em></p>
+
+（莎阿南29日讯）雪兰莪特殊孩童人文基金（YANIS）旗下的雪州特殊孩童学前教育支援中心（Pusat Anis），现已开放供4至6岁儿童申请参与职能治疗计划（Program Terapi Cara Kerja）。
+
+有关计划着重于培养儿童的动作技能、自理能力及感官处理能力，以帮助他们在日常生活中建立自信，并提高独立自主的能力。
+
+YANIS今日透过脸书发文指出，有兴趣的家长及监护人，可通过提交申请。
+
+如有任何疑问，可通过WhatsApp联系ANIS中心，电话号码为011-5562 6381。
+
+有关计划的录取须视申请者是否符合资格条件、初步评估结果及剩余名额而定。
+
+標籤：YANIS、职能、治疗
+
+
+---
 ### 指阿斯拉夫言论误导民众 公正党哥打拉惹区部报案
 
 *2026-12-29 10:42｜Zaki Rahim*
@@ -56,7 +130,7 @@
 
 相关画面也显示，诊所环境卫生恶劣、缺乏妥善管理，笼子损坏，场内堆积垃圾，地面散落动物粪便。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F7c7641dfa6f38dff5073873ac0c54843.jpg&q=75"></div><p align="center"><em>猫狗遗弃案接1920宗投诉 兽医局澄清适用法律条文</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/7c7641dfa6f38dff5073873ac0c54843.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>猫狗遗弃案接1920宗投诉 兽医局澄清适用法律条文</em></p>
 
 標籤：兽医诊所、表罪成立、自辩
 
@@ -96,7 +170,7 @@
 
 *2026-12-29 09:15｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/106860ad38a56abdeb683fb551d47ff0.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>教部推行一年级过渡计划 助6·7岁童适应小学环境</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F106860ad38a56abdeb683fb551d47ff0.webp&q=75"></div><p align="center"><em>教部推行一年级过渡计划 助6·7岁童适应小学环境</em></p>
 
 （布城29日讯）教育部学前教育处课程发展组副主任哈丽娜指出，政府将推行为期4周的2027年一年级过渡计划（PTTS），以 协助6岁 及7岁的学生适应小学环境。
 
@@ -122,11 +196,11 @@
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/f21e6c53ae28829b14d62b42848a3cc7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>SIDEC助雪州初创企业 开拓国际市场</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Faf3a38f772032527285ee75244a4733b.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/af3a38f772032527285ee75244a4733b.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ffc36245c124137950258d99741519f99.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fc36245c124137950258d99741519f99.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd2aa5c5be3f62cd07240cb6fab1959b8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d2aa5c5be3f62cd07240cb6fab1959b8.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南29日讯）雪兰莪州持续通过各项商业考察团及策略合作，加强国际贸易网络，为本地企业创造更多进军全球市场的机会。
 
@@ -190,7 +264,7 @@ SIDEC的努力，也与雪州政府通过举办雪州国际商务峰会（SIBS�
 
 *2026-12-29 08:47｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>纵火收700·泼漆收400 男女受雇于大耳窿被捕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75"></div><p align="center"><em>纵火收700·泼漆收400 男女受雇于大耳窿被捕</em></p>
 
 （吉隆坡29日讯）一对男女涉嫌受雇于非法放贷集团（大耳窿），以每次纵火收取700令吉、泼漆收取400令吉的酬劳，犯下多宗刑事毁坏案而遭警方逮捕。
 
@@ -268,7 +342,7 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 *2026-12-29 08:00｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F92c65de876b235118f8d18d393ecd779.jpg&q=75"></div><p align="center"><em>男子冒充王储保镖行骗认罪 判2年监禁·鞭笞一下</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/92c65de876b235118f8d18d393ecd779.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>男子冒充王储保镖行骗认罪 判2年监禁·鞭笞一下</em></p>
 
 （瓜拉雪兰莪29日讯）一名男子冒充雪兰莪王储 私人保镖 ，涉及手机及可负担房屋买卖交易、总额达3万5136万令吉的两项诈骗控状，并于今日俯首认罪后，被判处监禁2年及鞭笞一下。
 
@@ -294,9 +368,9 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 *2026-12-29 07:44｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe7cfe4f5733cff14615ab9037c2dfa33.jpg&q=55"></div><p align="center"><em>网传实达阿南现非法聚居地 移民局：已被执法和拆除</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e7cfe4f5733cff14615ab9037c2dfa33.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>网传实达阿南现非法聚居地 移民局：已被执法和拆除</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff276e629b160b18a64cd0af2e6184edb.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f276e629b160b18a64cd0af2e6184edb.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南29日讯）社交媒体流传实达阿南（Setia Alam）出现外籍人士非法聚居地，移民局接报后即率队到场视察，发现有关的聚居地已被拆除。
 
@@ -326,7 +400,7 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 *2026-12-29 07:31｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F11483084c58c75478c8d168f691c40e1.jpg&q=75"></div><p align="center"><em>【黄金投资案】警方再捕5人包括2推销员</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/11483084c58c75478c8d168f691c40e1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【黄金投资案】警方再捕5人包括2推销员</em></p>
 
 （吉隆坡29日讯）警方昨日再逮捕5名人士，包括两名推销员，以协助调查涉及一家连锁金店的投资诈骗案。
 
@@ -352,9 +426,9 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 *2026-12-29 07:10｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb0cef736d3051b76e1ee99bc0218b55f.png&q=75"></div><p align="center"><em>各校自行敲定何时发开学援金 教育部：RM200禁止从中扣款</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b0cef736d3051b76e1ee99bc0218b55f.png?w=800&ssl=1&quality=75"></div><p align="center"><em>各校自行敲定何时发开学援金 教育部：RM200禁止从中扣款</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F2bdbebf84a01e98ecef476e9ffb2f951.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/2bdbebf84a01e98ecef476e9ffb2f951.jpg?w=800&ssl=1&quality=75"></div>
 
 （布城29日讯）各校将自行敲定向家长发放2027年 开学援助金（BAP） 的日期，以确保发放过程顺利。
 
@@ -392,7 +466,7 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 *2026-12-29 07:07｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F74a4dd39b4fdf8166efa2b5085423e67.png&q=75"></div><p align="center"><em>公正党报警举报阿斯拉夫 曲解元首谕令</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/74a4dd39b4fdf8166efa2b5085423e67.png?w=800&ssl=1&quality=75"></div><p align="center"><em>公正党报警举报阿斯拉夫 曲解元首谕令</em></p>
 
 （吉隆坡29日讯）人民公正党今日针对巫统总秘书拿督阿斯拉夫昨日（28日）发表的声明，向八打灵再也警区总部报案，指后者曲解国家元首谕令的真实含义。
 
@@ -434,7 +508,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 *2026-12-29 07:00｜Sofia Nasir*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F9490191ea440d1fdde75d710b73fe3fc.jpg&q=75"></div><p align="center"><em>六岁儿童提早入学 专家：有助社交情绪及认知发展</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/9490191ea440d1fdde75d710b73fe3fc.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>六岁儿童提早入学 专家：有助社交情绪及认知发展</em></p>
 
 （莎阿南28日讯）六岁儿童进入小学一年级，不仅能提早接触正规教育，也有助于促进他们在社交、情绪、身体及认知等方面的全面发展。
 
@@ -452,7 +526,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 她也指出，学校同样扮演重要角色，应提供包容且适合儿童的学习环境，并充分考虑每名学生在成熟程度及发展阶段上的差异。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F2bdbebf84a01e98ecef476e9ffb2f951.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/2bdbebf84a01e98ecef476e9ffb2f951.jpg?w=800&ssl=1&quality=75"></div>
 
 英丹进一步指出，每名儿童的准备程度各不相同，家长及学校必须理解这一点，避免孩子在入学初期因被要求达到特定标准而承受压力。
 
@@ -472,7 +546,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 *2026-12-29 06:47｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75"></div><p align="center"><em>水泥桶绑腰女浮尸案 警方仍追查主嫌下落</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8554de01ca4b5b36708a1b0377c884a5.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>水泥桶绑腰女浮尸案 警方仍追查主嫌下落</em></p>
 
 （哥打峇鲁29日讯）针对道北甘榜直落仁祖那发现 女浮尸案 ，警方证实目前正积极追捕主要嫌犯的下落。
 
@@ -506,7 +580,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 *2026-12-29 06:31｜Amirahwani Rahimi*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9e98fd1818a53ae356cd32054fb5ac42.webp&q=75"></div><p align="center"><em>农业不再是“日晒雨淋” 智能科技吸引年轻世代投身</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9e98fd1818a53ae356cd32054fb5ac42.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>农业不再是“日晒雨淋” 智能科技吸引年轻世代投身</em></p>
 
 （莎阿南讯）穿着整齐衬衫、打着领带，只需一部智能手机便能管理农作物——这样的工作画面，或许颠覆了人们过去对农业工作的传统印象。
 
@@ -530,7 +604,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 “只有自信，却缺乏知识，也无法帮助他们在这条道路上走得更远。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa3956b957a05263ed225d41f02381401.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a3956b957a05263ed225d41f02381401.jpg?w=800&ssl=1&quality=75"></div>
 
 尽管现代农业科技日新月异，但确保农作物健康生长的基本条件并没有太大改变。
 
@@ -560,7 +634,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 *2026-12-29 06:16｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F6c97d8a4f1bd99d95ab5dde25faf90ed.jpg&q=75"></div><p align="center"><em>警方截船破毒品走私 铁观音包装内藏306公斤冰毒</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/6c97d8a4f1bd99d95ab5dde25faf90ed.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>警方截船破毒品走私 铁观音包装内藏306公斤冰毒</em></p>
 
 （浮罗交怡29日讯）大马海事警察第一分区（浮罗交怡）于12月23日在浮罗交怡海域截获一艘涉嫌用于毒品走私的船只，起获306.70公斤疑似冰毒，估计市值达1533万5000令吉。
 
@@ -593,138 +667,6 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 他指出，这些成果反映海事警察持续加强情报搜集、海上巡逻及执法工作的决心，以打击走私活动及跨境罪案，尤其是半岛西北部沿海水域的相关犯罪活动。
 
 標籤：毒品、警方、冰毒、浮罗交怡
-
-
----
-### LRT3带动雪州交通转型 完善首末公里接驳才能发挥效益
-
-*2026-12-29 06:00｜Nur Aishah Mohd Amin*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fd7ae57a06c64da3f0290c414565da7f1.jpg&q=75"></div><p align="center"><em>LRT3带动雪州交通转型 完善首末公里接驳才能发挥效益</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8b0f797ac5e24641dbe4c137753902bd.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F25adcf44d172f7f6feedbbf762dde78d.jpg&q=75"></div>
-
-莎阿南轻快铁第三路线（LRT3），又称莎阿南线（Laluan Shah Alam），于去年 6月29日通车 ，进一步扩大雪州公共交通网络，尤其加强巴生谷西部地区的交通衔接。
-
-这条全长37.8公里的路线连接八打灵再也万达镇（Bandar Utama）与巴生约佐汉迪亚（Johan Setia），为长期依赖私人交通工具的民众提供另一种出行选择。
-
-投入运作近半年后，LRT3带来的便利逐渐显现，受惠者不仅包括上班族及学生，也涵盖沿线社区居民和商家。
-
-目前，当局也将关注重点延伸至车站周边设施的改善，确保更多民众能在日常生活中善用公共交通服务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fbd8e9be0596c63c51f34624d939b536b.jpg&q=75"></div>
-
-LRT3自2015年获批以来，历经逾10年发展，期间面对成本调整、建设范围变更、工程延误及技术问题等挑战，最终才正式投入运作。
-
-2015年： LRT3计划获批准，原定工程成本为316亿5000万令吉。
-
-2018年： 政府落实计划合理化措施，将工程成本削减至166亿3000万令吉，其中包括取消兴建5个车站。
-
-2023年： 联邦政府通过2024年财政预算案宣布，重新兴建上述5个车站。
-
-2025年2月： 工程进度达到98.16%，原定于2025年9月30日投入运作。
-
-2025年12月： 由于测试期间发现系统及软件稳定性问题，通车计划展延。
-
-2026年3月： 主要承包商据报截至2025年12月31日，面对总额4亿7480万令吉的预定赔偿金（LAD）。
-
-2026年6月28日及29日： 首相拿督斯里安华主持LRT3开幕仪式，列车于隔日开放予公众使用。
-
-2026年8月15日： 为期6周的免费乘搭期结束，列车正式开始收费。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F247b4c629f8de317331526f3713e8c1b.jpg&q=75"></div>
-
-民众使用公共交通的旅程，并非从踏上列车那一刻才开始，而是从离开住家时便已展开。
-
-连接住家与车站，以及车站与最终目的地的交通设施，被称为首末公里接驳。
-
-如果前往车站的路线不方便、不安全，或必须承担高昂的额外交通费用，民众可能仍会选择使用私人交通工具。
-
-要确保乘客享有更顺畅的出行体验，以下5个方面必须受到关注：
-
-行人道： 车站与周边地区之间的行人道不完整，或路线未能衔接。
-
-指示牌与停车设施： 提供足够设施，方便民众前往车站。
-
-实体障碍： 狭窄通道、不平坦路面，以及影响通行的公用设施箱。
-
-残障人士及年长者友善设施： 设置斜坡通道及安全的道路过街设施。
-
-接驳交通： 巴士及厢型车的班次、服务覆盖范围，以及乘客等候时间。
-
-LRT3投入运作后，莎阿南大臣站（Stesen Dato’ Menteri）周边行人道尚未完善的问题，随即受到关注。
-
-对此，雪州地方政府及旅游行政议员黄瑞林指示马来西亚国家基建公司（Prasarana）及发展商加快相关基础设施建设。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fc42bbe1bf867f27919119e6bb3fd54c2.png&q=75"></div>
-
-雪州交通事务行政议员黄思汉与地方政府及相关机构展开 人行道审查 ，以鉴定公共交通使用者面对的问题。
-
-以巴生新镇车站周边地区为例，审查结果发现，当地有必要拓宽行人道、迁移公用设施箱，以及修复不平坦的路面。
-
-当局也建议重新评估交通灯时长，让残障人士及年长者有足够时间过马路。
-
-雪州所有地方政府也接获指示，针对公共交通枢纽及学校周边的行人道进行通行便利性与安全审查。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff4d2d9093c0802a5e77ceae9016e040f.jpg&q=75"></div>
-
-雪州政府在2027年雪州财政预算案中宣布，将在全州增建总长35公里的行人道，方便居民前往各主要地点，包括公共交通车站。
-
-行人道审查结果也将作为地方政府制定改善措施及工程优先次序的参考。
-
-雪州政府 拨款500万令吉 ，在2026年继续推行 电召客货车 服务（DRT），并根据以LRT3路线为重点的规划，鉴定13个服务区。
-
-这项共乘厢型车服务为居民提供前往公共交通车站的另一种选择，尤其方便传统巴士难以覆盖的地区。
-
-不过，厢型车数量有限，以及等候时间过长，尤其在交通高峰时段，仍是乘客面对的挑战。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3be6c35cb9fe5956f0535dfc7a39fbf7.jpg&q=75"></div>
-
-LRT3通车时，也获得40辆接驳巴士支援，涵盖13条路线及323个停靠站；另外还有44辆电召客货车，服务范围覆盖20个地区。
-
-这些服务配合行人道及微型交通设施，为民众从住家前往最终目的地提供更完整的交通衔接。
-
-雪州政府也在2027年雪州财政预算案中拨款2400万令吉，以加强公共交通生态系统，措施包括改善 雪州精明巴士 （Bas Kita Selangor）服务、兴建行人道，以及通过SEL 30计划提供每月30令吉车资补贴。
-
-这些措施旨在配合《第二雪兰莪计划》（RS-2）所制定的目标，将公共交通使用率提高至60%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F5b47fa8f33b4b4f85a5c982394f6a569.png&q=75"></div>
-
-LRT3通车为沿线地区带来变化，不仅缩短日常通勤时间，也为当地商家及旅游业开拓新机会。
-
-Kika Cafe业主英丹旺妮莎阿都华哈（Intan Wanniza Abdul Wahab）指出，LRT3投入运作后，咖啡馆开始迎来更多来自巴生以外地区的顾客，包括莎阿南、梳邦及白沙罗。
-
-由于咖啡馆靠近车站，访客可在探索巴生皇城历史景点时顺道到访，为当地商家创造更多商机。
-
-根据《雪兰莪媒体》2026年 12月27日的报道 ，万达广场（1 Utama）自LRT3投入运作以来，平均访客量增加超过15%。
-
-莎阿南i-City也报告访客人数增加，为当地商业场所经营者吸引新顾客创造机会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fc14d52c264a313c83615e0a46ce5ca4f.jpg&q=65"></div>
-
-莎阿南玛拉工艺大学（UiTM）校园附近设有LRT3车站，方便大学生往返校园，尤其是没有私人交通工具的学生，同时也有助于节省交通费用。
-
-一名接受《雪兰莪媒体》访问的大专生表示，使用LRT3后，前往位于吉隆坡砖厂（Brickfields）的学院，车程从原本约2小时缩短至1小时30分钟。
-
-另一名银行行政人员则表示，往返格林玛丽（Glenmarie）与斯里安达拉斯（Seri Andalas）约需40分钟，而且无需面对道路拥堵。
-
-LRT3的启用，也配合雪州发展机构（PKNS）主导、总值30亿令吉的莎阿南中环（SA Sentral）发展计划。
-
-这项以公共交通为导向的发展计划（TOD），整合商业区、住宅区、公共设施及交通网络，旨在重新带动莎阿南市中心的发展。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F819370c9079138824c91869afd50db4e.jpg&q=75"></div>
-
-LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯。
-
-对乘客而言，是否放弃私人交通工具，仍取决于前往车站的距离、交通费用、等候时间及安全性等因素。
-
-因此，铁路网络的建设必须与周边设施改善同步推进，才能让不同群体都能享有公共交通带来的便利，包括居住在远离车站地区的居民。
-
-随着交通接驳网络进一步完善，雪州提高公共交通使用率的目标，也将具备更稳固的落实基础。
-
-標籤：LRT3、人行道、DRT、雪州精明巴士
 
 
 ---
@@ -818,7 +760,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 *2026-12-29 04:34｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F745f6ec0e9b7a66d7087d36616fb53e8.jpg&q=75"></div><p align="center"><em>政府重组合法稻米种子分配机制 确保透明公平·惠及稻农</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/745f6ec0e9b7a66d7087d36616fb53e8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>政府重组合法稻米种子分配机制 确保透明公平·惠及稻农</em></p>
 
 （吉隆坡29日讯）农业及粮食安全部将重组合法稻米种子（BPS）补贴配额的分配机制，确保有关机制更透明、公平及奏效。
 
@@ -964,23 +906,135 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 
 ---
-### 安华：法迪拉成唯一副揆 卢卡尼斯曼受委高教部长
+### LRT3带动雪州交通转型 完善首末公里接驳才能发挥效益
 
-*2026-12-29 03:00｜马新社*
+*2026-12-29 06:00｜Nur Aishah Mohd Amin*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/476a0310c39763916ed5eabf6b19cf67.png?w=800&ssl=1&quality=75"></div><p align="center"><em>安华：法迪拉成唯一副揆 卢卡尼斯曼受委高教部长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fd7ae57a06c64da3f0290c414565da7f1.jpg&q=75"></div><p align="center"><em>LRT3带动雪州交通转型 完善首末公里接驳才能发挥效益</em></p>
 
-（怡保29日讯）首相拿督斯里安华今日宣布，随着拿督斯里阿末扎希哈末辞去副首相职，拿督斯里法迪拉目前成为昌明政府内阁中唯一的副首相。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8b0f797ac5e24641dbe4c137753902bd.jpg&q=75"></div>
 
-他宣布内阁小改组阵容时指出，原任外交部副部长拿督卢卡尼斯曼受委为高等教育部长，取代拿督斯里赞比里。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F25adcf44d172f7f6feedbbf762dde78d.jpg&q=75"></div>
 
-他今日在霹雳州教育局召开新闻发布会时说，原任首相署（联邦直辖区）副部长拿督罗思辉则调任外交部副部长，取代卢卡尼斯曼；至于纳闽国会议员拿督苏海里，则受委为首相署（联邦直辖区）副部长。
+莎阿南轻快铁第三路线（LRT3），又称莎阿南线（Laluan Shah Alam），于去年 6月29日通车 ，进一步扩大雪州公共交通网络，尤其加强巴生谷西部地区的交通衔接。
 
-他表示，此次内阁改组建议已获得国家元首苏丹依布拉欣御准，调整仅涉及部长及副部长职务，不涉及其他职位。
+这条全长37.8公里的路线连接八打灵再也万达镇（Bandar Utama）与巴生约佐汉迪亚（Johan Setia），为长期依赖私人交通工具的民众提供另一种出行选择。
 
-“我谨向陛下的英明与智慧致以崇高敬意，感谢陛下理解并确定，任何决策都必须在我国自独立以来所奉行的君主立宪框架内进行。”
+投入运作近半年后，LRT3带来的便利逐渐显现，受惠者不仅包括上班族及学生，也涵盖沿线社区居民和商家。
 
-標籤：首相、安华、法迪拉、内阁改组
+目前，当局也将关注重点延伸至车站周边设施的改善，确保更多民众能在日常生活中善用公共交通服务。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fbd8e9be0596c63c51f34624d939b536b.jpg&q=75"></div>
+
+LRT3自2015年获批以来，历经逾10年发展，期间面对成本调整、建设范围变更、工程延误及技术问题等挑战，最终才正式投入运作。
+
+2015年： LRT3计划获批准，原定工程成本为316亿5000万令吉。
+
+2018年： 政府落实计划合理化措施，将工程成本削减至166亿3000万令吉，其中包括取消兴建5个车站。
+
+2023年： 联邦政府通过2024年财政预算案宣布，重新兴建上述5个车站。
+
+2025年2月： 工程进度达到98.16%，原定于2025年9月30日投入运作。
+
+2025年12月： 由于测试期间发现系统及软件稳定性问题，通车计划展延。
+
+2026年3月： 主要承包商据报截至2025年12月31日，面对总额4亿7480万令吉的预定赔偿金（LAD）。
+
+2026年6月28日及29日： 首相拿督斯里安华主持LRT3开幕仪式，列车于隔日开放予公众使用。
+
+2026年8月15日： 为期6周的免费乘搭期结束，列车正式开始收费。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F247b4c629f8de317331526f3713e8c1b.jpg&q=75"></div>
+
+民众使用公共交通的旅程，并非从踏上列车那一刻才开始，而是从离开住家时便已展开。
+
+连接住家与车站，以及车站与最终目的地的交通设施，被称为首末公里接驳。
+
+如果前往车站的路线不方便、不安全，或必须承担高昂的额外交通费用，民众可能仍会选择使用私人交通工具。
+
+要确保乘客享有更顺畅的出行体验，以下5个方面必须受到关注：
+
+行人道： 车站与周边地区之间的行人道不完整，或路线未能衔接。
+
+指示牌与停车设施： 提供足够设施，方便民众前往车站。
+
+实体障碍： 狭窄通道、不平坦路面，以及影响通行的公用设施箱。
+
+残障人士及年长者友善设施： 设置斜坡通道及安全的道路过街设施。
+
+接驳交通： 巴士及厢型车的班次、服务覆盖范围，以及乘客等候时间。
+
+LRT3投入运作后，莎阿南大臣站（Stesen Dato’ Menteri）周边行人道尚未完善的问题，随即受到关注。
+
+对此，雪州地方政府及旅游行政议员黄瑞林指示马来西亚国家基建公司（Prasarana）及发展商加快相关基础设施建设。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fc42bbe1bf867f27919119e6bb3fd54c2.png&q=75"></div>
+
+雪州交通事务行政议员黄思汉与地方政府及相关机构展开 人行道审查 ，以鉴定公共交通使用者面对的问题。
+
+以巴生新镇车站周边地区为例，审查结果发现，当地有必要拓宽行人道、迁移公用设施箱，以及修复不平坦的路面。
+
+当局也建议重新评估交通灯时长，让残障人士及年长者有足够时间过马路。
+
+雪州所有地方政府也接获指示，针对公共交通枢纽及学校周边的行人道进行通行便利性与安全审查。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff4d2d9093c0802a5e77ceae9016e040f.jpg&q=75"></div>
+
+雪州政府在2027年雪州财政预算案中宣布，将在全州增建总长35公里的行人道，方便居民前往各主要地点，包括公共交通车站。
+
+行人道审查结果也将作为地方政府制定改善措施及工程优先次序的参考。
+
+雪州政府 拨款500万令吉 ，在2026年继续推行 电召客货车 服务（DRT），并根据以LRT3路线为重点的规划，鉴定13个服务区。
+
+这项共乘厢型车服务为居民提供前往公共交通车站的另一种选择，尤其方便传统巴士难以覆盖的地区。
+
+不过，厢型车数量有限，以及等候时间过长，尤其在交通高峰时段，仍是乘客面对的挑战。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3be6c35cb9fe5956f0535dfc7a39fbf7.jpg&q=75"></div>
+
+LRT3通车时，也获得40辆接驳巴士支援，涵盖13条路线及323个停靠站；另外还有44辆电召客货车，服务范围覆盖20个地区。
+
+这些服务配合行人道及微型交通设施，为民众从住家前往最终目的地提供更完整的交通衔接。
+
+雪州政府也在2027年雪州财政预算案中拨款2400万令吉，以加强公共交通生态系统，措施包括改善 雪州精明巴士 （Bas Kita Selangor）服务、兴建行人道，以及通过SEL 30计划提供每月30令吉车资补贴。
+
+这些措施旨在配合《第二雪兰莪计划》（RS-2）所制定的目标，将公共交通使用率提高至60%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F5b47fa8f33b4b4f85a5c982394f6a569.png&q=75"></div>
+
+LRT3通车为沿线地区带来变化，不仅缩短日常通勤时间，也为当地商家及旅游业开拓新机会。
+
+Kika Cafe业主英丹旺妮莎阿都华哈（Intan Wanniza Abdul Wahab）指出，LRT3投入运作后，咖啡馆开始迎来更多来自巴生以外地区的顾客，包括莎阿南、梳邦及白沙罗。
+
+由于咖啡馆靠近车站，访客可在探索巴生皇城历史景点时顺道到访，为当地商家创造更多商机。
+
+根据《雪兰莪媒体》2026年 12月27日的报道 ，万达广场（1 Utama）自LRT3投入运作以来，平均访客量增加超过15%。
+
+莎阿南i-City也报告访客人数增加，为当地商业场所经营者吸引新顾客创造机会。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fc14d52c264a313c83615e0a46ce5ca4f.jpg&q=65"></div>
+
+莎阿南玛拉工艺大学（UiTM）校园附近设有LRT3车站，方便大学生往返校园，尤其是没有私人交通工具的学生，同时也有助于节省交通费用。
+
+一名接受《雪兰莪媒体》访问的大专生表示，使用LRT3后，前往位于吉隆坡砖厂（Brickfields）的学院，车程从原本约2小时缩短至1小时30分钟。
+
+另一名银行行政人员则表示，往返格林玛丽（Glenmarie）与斯里安达拉斯（Seri Andalas）约需40分钟，而且无需面对道路拥堵。
+
+LRT3的启用，也配合雪州发展机构（PKNS）主导、总值30亿令吉的莎阿南中环（SA Sentral）发展计划。
+
+这项以公共交通为导向的发展计划（TOD），整合商业区、住宅区、公共设施及交通网络，旨在重新带动莎阿南市中心的发展。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F819370c9079138824c91869afd50db4e.jpg&q=75"></div>
+
+LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯。
+
+对乘客而言，是否放弃私人交通工具，仍取决于前往车站的距离、交通费用、等候时间及安全性等因素。
+
+因此，铁路网络的建设必须与周边设施改善同步推进，才能让不同群体都能享有公共交通带来的便利，包括居住在远离车站地区的居民。
+
+随着交通接驳网络进一步完善，雪州提高公共交通使用率的目标，也将具备更稳固的落实基础。
+
+標籤：LRT3、人行道、DRT、雪州精明巴士
 
 
 ---
@@ -1469,68 +1523,6 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 此外，他也感谢所有协助推动这项计划的单位，尤其是积极促成这项倡议的莎阿南市议员麦占阿都马吉。
 
 標籤：阿兹里、开学援助金、莎阿南国会议员
-
-
----
-### SMUE申请需求殷切 王诗棋促增额至10万
-
-*2026-12-28 09:27｜刘淑美*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F8667c93a1571f18ff6ecfef840940932.jpg&q=75"></div><p align="center"><em>SMUE申请需求殷切 王诗棋促增额至10万</em></p>
-
-（沙登28日讯）史里肯邦安区州议员王诗棋促请雪州政府明年重新开放 雪州乐龄亲善基金（SMUE） 及残障人士亲善计划（SMIS）的申请，并建议将申请名额增加至至少10万个，让更多符合资格的乐龄人士及残障人士受惠。
-
-王诗棋今日出席派发保健品及鸡精予200名沙登年长村民的活动后指出，雪州乐龄亲善基金及残障人士亲善计划于今年9月17日重新开放申请，但原定的5万个名额在短短 两三周内便已额满 ，反映申请需求殷切。
-
-“在刚结束的雪州议会中，许多州议员都反映现有的5万个名额不足以应付需求，因此希望州政府能够再次开放申请，甚至有议员建议不设名额限制。”
-
-她说，若州政府仍决定限制申请人数，希望至少能将名额增加至10万个，以让更多符合资格者获得相关福利。
-
-“我们也希望明年第一季度举行的雪州议会，能够为这项计划带来好消息。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F09%2F5e1b4d6249ece906ee3527b67aeee8c1.jpg&q=75"></div>
-
-她指出，雪州目前已逐步迈入银发社会，因此州政府有必要进一步完善乐龄人士福利，同时推动更多乐龄友善政策，以照顾人口老龄化所带来的需求。
-
-雪州政府体恤长者对国家与社会做出的贡献，凡年满60岁及以上的雪州人民，皆可登记成为雪州乐龄亲善基金（SMUE）会员；持有残疾卡（OKU）的特殊人士则可登记雪州特殊人士亲善基金（SMIS）。
-
-据早前报道，雪州政府为乐龄人士与残疾人士推出的2026年亲善计划（Skim Mesra）而重新开放5万个名额，申请者必须确保符合资格，一旦申请获批，将从2027年享有150令吉的生日购物券福利。
-
-王诗棋指出，史里肯邦安区州选区的雪州乐龄亲善基金（SMUE）领取率高居全雪州首位。
-
-她说，为确保符合资格的乐龄人士都能领取相关福利，一旦发现有人尚未领取，村委会及村长便会主动逐一联系，甚至亲自上门派送购物券。
-
-“只要掌握他们的联络电话及住址，我们都会亲力亲为，确保他们领取福利，因此选区每个季度的领取率都位居雪州前列。”
-
-標籤：SMUE、王诗棋、名额
-
-
----
-### 【甘榜布迪曼土崩】已移除坠落巨石 料今午重开路段
-
-*2026-12-28 08:15｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=75"></div><p align="center"><em>【甘榜布迪曼土崩】已移除坠落巨石 料今午重开路段</em></p>
-
-（莎阿南28日讯）雪兰莪州巴生县中路甘榜布迪曼（Kampung Budiman）于本月25日发生 土崩事故 后，当局已完成现场的巨石移除工作。
-
-雪州大臣机构（MBI）今日发文告指出，随着道路修复工程已完成，预计该路段将于今日下午重新开放，以供当地村民使用。
-
-不过，该机构表示，有关道路能否重新开放，仍需取决于现场情况，以及是否获得合格专业人员的安全确认。
-
-“与此同时，MBI正协调相关单位展开技术评估，以确定斜坡的稳定程度，并制定长期措施以舒缓土崩风险。”
-
-MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关当局确认安全之前，远离斜坡地区。
-
-“道路重开后，MBI将继续监督现场情况，以保障居民的安全与便利。”
-
-该机构指出，米斯甘路（Jalan Miskam）一带的居民上周五（25日）声称，当地三度发生土崩事故，一块巨石于当天上午约9时30分坠落，阻挡居民进出住家的通道。
-
-事故发生后，雪州大臣机构集团总执行长拿督赛波雅占表示，该机构已立即展开清理土崩残骸及移除巨石的工作。
-
-他说，雪州大臣机构的代表也与巴生县土地局官员前往现场视察，以了解当地情况，并确定需要采取的紧急应对措施。
-
-標籤：土崩、MBI、中路
 
 
 ---
@@ -2320,7 +2312,7 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 *2025-10-17 01:00｜蔡琦淮*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F7c7641dfa6f38dff5073873ac0c54843.jpg&q=75"></div><p align="center"><em>【街头，不该是它唯一的家5/5】当收容所不再堪重负 市议员：制度与公众意识为关键</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/7c7641dfa6f38dff5073873ac0c54843.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【街头，不该是它唯一的家5/5】当收容所不再堪重负 市议员：制度与公众意识为关键</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F06%2Ffea6ea90a4afd512c8b9bd50424dee33.jpg&q=75"></div>
 

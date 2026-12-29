@@ -1,3 +1,23 @@
+### 美国军事打击古巴　英外交大臣：无法支持
+
+*2026-12-29 10:05｜更新：2026-12-29 10:40｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92609634.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社伦敦29日电） 英国外交大臣米勒班（Ed Miliband）今天表示，英国政府「无法支持」美国对古巴发动军事打击，并呼吁缓和局势、透过外交途径解决问题及展开对话。
+
+米勒班向英国媒体表示：「我们尚未看到证据，足以证明这项军事行动符合国际法，因此我国政府无法支持。」
+
+「我们确实认为，古巴需要经济与政治改革，包括停止镇压人民，同时经济制裁也应解除。」
+
+米勒班表示，他昨晚与美国国务卿卢比欧（Marco Rubio）通话，讨论「不会升高美国与古巴间军事局势的」外交途径。
+
+他说，应该找到「一条能减轻古巴人民苦难、促成我们期盼在古巴看到的政治与经济改革，又不会为世界增添另一场冲突或战争的道路」。
+
+英国昨天发表声明，对这场军事打击表达关切，表示未参与行动，并强调必须维护国际法。
+
+
+---
 ### 瑞士无宗教信仰人口持续增长
 
 *2026-12-29 08:30｜SWI swissinfo.ch*
@@ -464,7 +484,7 @@
 
 *2026-12-29 02:20｜更新：2026-12-29 02:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608174.jpg%3Fver%3D74d9a224&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608174.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社墨尔本29日电） 澳洲南部大片地区今天接获可能发生「灾难性」野火的警报，气温飙升与强风助长在两个州造成危险的火灾条件。 维多利亚州（Victoria）与南澳州（South Australia）部分地区已实施全面禁火令，当局敦促位于高风险地区的民众撤离家园。
 
@@ -484,7 +504,7 @@
 
 *2026-12-29 00:05｜更新：2026-12-29 00:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92608114.jpg%3Fver%3Deecd6b76&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92608114.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约联合国总部28日电） 联合国安全理事会轮值主席表示，针对美国总统川普下令攻击古巴一事，安理会将于美东时间29日召开紧急会议。
 
@@ -500,7 +520,7 @@
 
 *2026-12-28 20:05｜更新：2026-12-28 20:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92607850.jpg%3Fver%3D9d57c2c5&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92607850.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那28日电） 美国政府主张，稍早空袭哈瓦那是因为古巴对美国构成「威胁」。古巴总统狄亚士－卡奈今天就此反驳，并在同天偕妻子上街抗议美国的空袭。
 
@@ -514,7 +534,7 @@
 
 *2026-12-28 20:05｜更新：2026-12-28 20:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92607864.jpg%3Fver%3D1846482b&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92607864.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那28日电） 美国政府稍早以古巴对美国构成「威胁」为由，空袭哈瓦那。古巴总统狄亚士－卡奈今天就此反驳美国的威胁论，强调古巴「绝对不会攻击美国」。
 
@@ -526,7 +546,7 @@
 
 *2026-12-28 15:35｜更新：2026-12-28 16:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606966.jpg%3Fver%3Df03fe24f&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92606966.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约28日电） 在美国对古巴发动军事攻击后，联合国秘书长古特瑞斯（Antonio Guterres）今天谴责此举「违反国际法」，并呼吁有关各方「保持最大限度的克制」。
 
@@ -538,7 +558,7 @@
 
 *2026-12-28 15:20｜更新：2026-12-28 15:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606832.jpg%3Fver%3D71c650c8&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92606832.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州棕榈滩28日电） 在美军对古巴首都哈瓦那的军事设施发动空袭后，美国总统川普今天在记者会上表示，古巴正遭「外国势力」利用作为基地。
 
@@ -554,7 +574,7 @@
 
 *2026-12-28 15:20｜更新：2026-12-28 15:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606850.jpg%3Fver%3Db13c41ac&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92606850.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那28日电） 美国今天凌晨对古巴首都哈瓦那发动军事打击后，古巴政府号召民众到美国驻哈瓦那大使馆外抗议。大使馆则对在古巴的美国人发出警告，呼吁避免暴露在外界视线范围内。
 
@@ -1030,7 +1050,7 @@
 
 *2026-12-28 04:05｜更新：2026-12-28 04:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92603112.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92603112.jpg%3Fver%3De9f38af3&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝鲁特28日电） 黎巴嫩真主党（Hezbollah）表示，贝鲁特（Beirut）一家鞋厂今天因化学反应引发多起爆炸，爆炸发生后，居民纷纷逃离现场，并传出以色列发动空袭的消息。
 
@@ -1052,7 +1072,7 @@
 
 *2026-12-28 03:20｜更新：2026-12-28 03:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92603024.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92603024.jpg%3Fver%3D6522f3ff&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社渥太华27日电） 有报导指出，美国正准备对共产党执政的岛国古巴发动攻击，加拿大外交部长安南德今天呼吁美国与古巴遵守国际法、尊重国家主权。
 
@@ -1066,7 +1086,7 @@
 
 *2026-12-28 02:05｜更新：2026-12-28 02:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92602896.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92602896.jpg%3Fver%3D0ff50cac&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿27日电） 美国总统川普今天表示，基于对美中关系构成风险，他不会签署一项加强晶片出口规定的法案，但仍会让这项法案成为法律。
 
@@ -1086,7 +1106,7 @@
 
 *2026-12-28 02:05｜更新：2026-12-28 02:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92602910.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92602910.jpg%3Fver%3D573864de&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝尔格勒27日电） 温文儒雅的化学教授赛契奇（Radomir Saicic）代表塞尔维亚声势日益壮大、由学生主导的运动参选，今天当选塞尔维亚总统，他承诺要「改变国家的价值观」。
 
@@ -1161,17 +1181,3 @@
 将任众院情报委员会主席的民主籍联邦众议员海姆斯（Jim Himes）在X写道「古巴政权糟透了，但对美国没有安全威胁。国会未授权对古巴采取军事行动，在国安威胁与现状上也未接获通知出现变化，此刻采取任何行动都是非法及不智的」。
 
 共和党籍联邦参议员施密特（Eric Schmitt）在福斯新闻（Fox News）节目表示，对古巴的经济制裁已经奏效，古巴在国际渐趋孤立，过去来自委内瑞拉的石油供应也被切断，古巴政权来日无多。他强调，美国应持续制裁。
-
-
----
-### 塞尔维亚学运宣布　推派人选赛契奇教授当选总统
-
-*2026-12-27 21:20｜更新：2026-12-27 21:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92602604.jpg%3Fver%3Ddf1ba3c2&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社贝尔格勒27日电） 塞尔维亚学生运动今天表示，他们推派的候选人已赢得总统大选。
-
-「学生名单」（Student List）在公布初步结果时说：「这场选举的赢家、也就是我们的候选人─学者赛契奇（Radomir Saicic）获得86.6%的选票。」
-
-赛契奇随后说：「我真诚地相信，今天每一位出来投票的人，无论是投给我还是其他候选人，都希望看到一个更好、更美丽的塞尔维亚。」

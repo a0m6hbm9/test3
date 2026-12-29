@@ -24,7 +24,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F05%2FCW_8897-Large.jpeg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F04%2F0099_sq_04-copy-4.png&q=30"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F04%2F0099_sq_04-copy-4.png&q=1"></div>
 
 同月，業主透過紙本方式聯署，再次要求合安召開業主大會， 前管委江祥發親身到合安辦事處遞交 。
 

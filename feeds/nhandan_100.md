@@ -428,10 +428,6 @@
 
 *2026-12-29 11:25｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1k8qeGs5Szug67ElRsxu5Bwh0aR6obOaKP0u5yqzijBkbIgAbaWnIYj4eRfdwWSzw%2Fthuong-mai-dien-tu-ava.png.webp&q=75"></div>
-
-2026年12月29日星期二 11:25
-
 根据2026年工作总结和2027年任务部署的报告，工贸部已将4500多万条工商业经济数据记录与国家数据中心实现同步；并在所有34个地方部署了电子商务管理数据系统。
 
 標籤：数据、电子商务、'数据、电子商务'

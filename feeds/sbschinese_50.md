@@ -206,7 +206,7 @@ Updated 1 day ago, 11:39 am
 
 Published 28 December 2026 6:00 pm
 
-Updated 23 hrs ago, 10:18 pm
+Updated 1 day ago, 10:18 pm
 
 澳洲廣播公司 (ABC) 報道，中國企業嵐橋集團 (Landbridge) 已向設於美國華盛頓的國際投資爭端解決中心 (ICSID) 提出仲裁申請，指控澳洲政府違反國際規則。
 
@@ -236,7 +236,7 @@ ABC 取得文件顯示，國際投資爭端解決中心已正式受理案件，�
 
 Published 27 December 2026 11:27 am
 
-Updated 1 day ago, 10:08 am
+Updated 2 days ago, 10:08 am
 
 芬蘭周五表示，兩日前在該國領空擊落的飛行物，「極有可能」是俄羅斯巡航導彈。這是俄烏戰事爆發以來，北歐及波羅的海地區首宗有報告同類攔截事件。
 
@@ -1204,7 +1204,7 @@ By Niv Sadrolodabaee
 
 Published 27 December 2026 1:10 pm
 
-Updated 1 day ago, 9:59 am
+Updated 2 days ago, 9:59 am
 
 澳洲今個風季首個熱帶氣旋即將形成，預料將登陸沿岸地區，當局呼籲居民做好防範措施。
 
@@ -1244,7 +1244,7 @@ Updated 1 day ago, 9:59 am
 
 Published 27 December 2026 12:31 pm
 
-Updated 1 day ago, 10:13 am
+Updated 2 days ago, 10:13 am
 
 澳洲一名博士研究生可能發現至今最有力的暗星系 (Dark Galaxy) 候選天體之一。暗星系是一種神秘星系，據推測幾乎不含任何恆星。
 

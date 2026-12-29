@@ -1,3 +1,11 @@
+### 态度反应
+
+*2026-12-29 12:55｜Sherzod Isayev*
+
+银行体系新时代——经济增长和人民福祉的新机遇。
+
+
+---
 ### 吉扎克州2027年发展规划已审议
 
 *2026-12-28 20:47｜Sherzod Isayev*
@@ -20,7 +28,7 @@
 
 国家元首强调，供水在实施发展经济、建设新企业的计划中具有决定性意义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F05%2F25%2F18%2F41%2FC92aF1pEtywApS6asifWrtNXX6vTtqsq_low.jpg&q=75"></div><p align="center"><em>考虑了有效利用水利用地和洪水资源的措施</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/05/25/18/41/C92aF1pEtywApS6asifWrtNXX6vTtqsq_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>考虑了有效利用水利用地和洪水资源的措施</em></p>
 
 
 ---
@@ -30,7 +38,7 @@
 
 沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表的咨文继续进行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F22%2F15%2F00%2F9nJJG4SET5HfbJTDstNybqHqJDAKxcO7_low.jpg&q=75"></div><p align="center"><em>到2027年将实施200个人工智能项目</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/04/22/15/00/9nJJG4SET5HfbJTDstNybqHqJDAKxcO7_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>到2027年将实施200个人工智能项目</em></p>
 
 
 ---
@@ -42,11 +50,11 @@
 
 
 ---
-### 沙夫卡特·米尔济约耶夫强调，必须建立从幼儿园到高校的统一教育和培养链条
+### 一杯咖啡中凝聚的新疆精神
 
-*2026-12-25 12:45｜Sherzod Isayev*
+*2026-12-29 16:04｜Sherzod Isayev*
 
-我国总统强调，伟大百科全书式学者优素福·哈斯·哈吉卜一千年前所说的“学习带来福气，知识带来荣耀，人因这两者而伟大”这句话，今天仍未失去意义。
+当咖啡的浓郁香气与杏子的柔和味道、薄荷的提神清爽融为一体时，它就不只是饮品，而成为讲述某一地区独特文化和传统的载体。中国新疆维吾尔自治区首府乌鲁木齐市的一家新咖啡馆正是基于这一理念创办的。在这里，现代咖啡文化与民族手工艺、地方风味和数百年形成的习俗相融合。
 
 
 ---
@@ -142,7 +150,7 @@
 
 12月23日，移民局为在鞑靼斯坦共和国拉伊舍沃区“叶戈里耶夫斯基温室”有限责任公司工作的近100名乌兹别克斯坦公民组织了新年节日活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F09%2F21%2F12%2F44%2F2HFsEd9wLBpaETDzgr2bjmqefEWvw6iB_low.jpg&q=75"></div><p align="center"><em>这个节日是友谊、和平和艺术团结的盛会</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/09/21/12/44/2HFsEd9wLBpaETDzgr2bjmqefEWvw6iB_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>这个节日是友谊、和平和艺术团结的盛会</em></p>
 
 
 ---
@@ -167,26 +175,6 @@
 *2026-12-28 15:56｜Sherzod Isayev*
 
 据哈萨克斯坦共和国议会新闻处消息，“黄金签证”（Altyn Visa）获得权将授予外国投资者和商业移民、高技能专家、为在国家和国有部门工作而吸引的董事会成员和官员，以及在国际或国家层面取得成就的人士。
-
-
----
-### 学院以515枚奖牌、科学增长和新任务总结年度
-
-*2026-12-28 15:04｜Sherzod Isayev*
-
-过去一年，乌兹别克斯坦国立体育学院的学生运动员共获得515枚奖牌，其中222枚来自国际比赛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F21%2F09%2F31%2F195PtjG6qZDRmS4pXvisLCDwavDZZYLH_low.jpg&q=75"></div><p align="center"><em>体育：讨论新学年和独立日的准备工作</em></p>
-
-
----
-### 人工智能不会干预选民的选择
-
-*2026-12-28 15:04｜Sherzod Isayev*
-
-在阿曼苏丹国举行的第四届市政委员会选举中，有效利用了数字技术潜力来提高选民积极性、确保投票过程透明度。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F18%2F19%2F18%2FM1vYTaiw5sahCZCnsOh1qnBbzpJK400c_low.jpg&q=75"></div><p align="center"><em>人工智能的未来将在塔什干峰会上进行讨论</em></p>
 
 
 ---
@@ -228,7 +216,7 @@
 
 印度煤矿爆炸后失踪矿工中陷入绝望的家属12月21日因对因洪水而中断的搜寻工作表示不满，冲破封锁救援地点的障碍物，并与警方发生冲突。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F08%2Ff5a234dad893d12bbb07f1462c50bb93_low.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/08/f5a234dad893d12bbb07f1462c50bb93_low.png?w=1200&ssl=1&quality=75"></div>
 
 巴基斯坦指责印度情报部门对俾路支省金矿和铜矿的袭击负责。
 
@@ -280,7 +268,7 @@
 
 伊朗战争和法国债券抛售引发的通胀恐慌，使欧元区经济前景受到质疑。就这样，欧元兑美元正经历十多年来最大的年度跌幅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F29%2F18%2F44%2F3S92wVqFEAWjxW7Z51Pnb8GhaqDFgpC2_low.jpg&q=75"></div><p align="center"><em>德国和其他五个国家赞成削减欧盟预算</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/29/18/44/3S92wVqFEAWjxW7Z51Pnb8GhaqDFgpC2_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>德国和其他五个国家赞成削减欧盟预算</em></p>
 
 
 ---
@@ -306,7 +294,7 @@
 
 *2026-09-06*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F25%2Fb53180aec22b9c3541b8cd29c77273be_low.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/25/54780cbd3aa19b009a35ff7c1faa30e0_low.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -363,6 +351,14 @@
 *2026-12-25 13:00｜Sherzod Isayev*
 
 沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表的咨文继续进行。
+
+
+---
+### 沙夫卡特·米尔济约耶夫强调，必须建立从幼儿园到高校的统一教育和培养链条
+
+*2026-12-25 12:45｜Sherzod Isayev*
+
+我国总统强调，伟大百科全书式学者优素福·哈斯·哈吉卜一千年前所说的“学习带来福气，知识带来荣耀，人因这两者而伟大”这句话，今天仍未失去意义。
 
 
 ---
