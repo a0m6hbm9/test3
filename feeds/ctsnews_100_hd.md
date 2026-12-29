@@ -428,8 +428,6 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tbtNWUK_uyo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116886.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div>

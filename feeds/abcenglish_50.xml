@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-29T20:01:12+00:00</updated>
+  <updated>2026-12-29T20:31:36+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,38 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330</id>
+    <title>US and Cuba clash at UN as Britain says it 'can't support' strike</title>
+    <updated>2026-12-29T20:31:36+00:00</updated>
+    <author>
+      <name>Brad Ryan</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Trump administration is under pressure to produce evidence of the "direct threat" it claims Cuba posed to the US, as condemnation of Monday's bombing in Havana mounts within America and abroad.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330"/>
+    <summary>The Trump administration is under pressure to produce evidence of the "direct threat" it claims Cuba posed to the US, as condemnation of Monday's bombing in Havana mounts within America and abroad.</summary>
+    <category term="World Politics"/>
+    <category term="War"/>
+    <category term="International Law"/>
+    <published>2026-12-29T20:31:36+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/severe-weather-warning-for-large-parts-of-queensland-wednesday/107543864</id>
+    <title>Queenslanders end 2026 sweltering through severe heatwave</title>
+    <updated>2026-12-29T20:19:57+00:00</updated>
+    <author>
+      <name>Aisling Brennan, Dan McCray, and Bella Munro</name>
+    </author>
+    <content type="html"><![CDATA[<p>Temperatures are forecast to reach the mid- to high-30s across affected areas, with some inland towns expected to exceed 40 degrees Celsius.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/severe-weather-warning-for-large-parts-of-queensland-wednesday/107543864"/>
+    <summary>Temperatures are forecast to reach the mid- to high-30s across affected areas, with some inland towns expected to exceed 40 degrees Celsius.</summary>
+    <category term="Heatwaves"/>
+    <category term="Weather"/>
+    <category term="Public Emergencies"/>
+    <published>2026-12-29T20:19:57+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/eden-ponders-future-without-native-forest-logging/107505194</id>
     <title>Timber town ponders future as logging ban looms</title>
@@ -336,35 +368,5 @@
     <category term="Roads"/>
     <category term="Road Accidents and Incidents"/>
     <published>2026-12-29T09:37:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/sa-fire-day-wrap/107543640</id>
-    <title>'Superhero efforts' from firefighters as SA survives another day of catastrophic danger</title>
-    <updated>2026-12-29T09:26:31+00:00</updated>
-    <author>
-      <name>Thomas Kelsall</name>
-    </author>
-    <content type="html"><![CDATA[<p>South Australia appears to have emerged from another day of catastrophic fire danger largely unscathed despite two significant grassfires.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/sa-fire-day-wrap/107543640"/>
-    <summary>South Australia appears to have emerged from another day of catastrophic fire danger largely unscathed despite two significant grassfires.</summary>
-    <category term="Bushfires"/>
-    <category term="Public Emergencies"/>
-    <published>2026-12-29T09:26:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470</id>
-    <title>Facial recognition paused in ACT Woolworths stores after cyber attacks</title>
-    <updated>2026-12-29T08:46:24+00:00</updated>
-    <author>
-      <name>Annabel Whitehouse</name>
-    </author>
-    <content type="html"><![CDATA[<p>Woolworths has paused its trial of facial recognition technology in two of its supermarkets in the national capital following the recent cyber attacks.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470"/>
-    <summary>Woolworths has paused its trial of facial recognition technology in two of its supermarkets in the national capital following the recent cyber attacks.</summary>
-    <category term="Supermarkets"/>
-    <category term="Technology"/>
-    <published>2026-12-29T08:46:24+00:00</published>
   </entry>
 </feed>

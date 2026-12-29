@@ -1694,7 +1694,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 *2026-12-10 15:31｜蔡依璇*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-117923.webp?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75"></div>
 
 【生活中心／綜合報導】內政部統計，截至今年11月底，台灣人口數為2319萬7511人，總人口數較10月減少6489人，人口連續35個月負成長；11月新生兒為7923人，較10月減少112人，今年1至11月的新生兒共8萬5404人。
 
@@ -2014,7 +2014,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 *2025-03-20 10:47｜更新：2025-03-20 11:00｜章倩萍*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/03/2025-03-19-1.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F03%2F2025-03-19-1.webp&q=75"></div>
 
 【洪藝晅、蔡依璇、章倩萍／美濃報導】「花生豆腐」是台灣高屏地區客庄六堆相當知名的一道菜，但「花生豆腐」其實不是豆腐，是一種粄。
 
@@ -2024,23 +2024,23 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 詢問美濃在地人、左營高鐵站司機，哪裡可以買到道地的「花生豆腐」？所有人的答案都一樣，饕客遙指美濃國中校門口斜對面，店門口掛著一塊寫著「花生豆腐」帆布的店家。
 
-<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/02/2025-02-19-errrrr-1116.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>高雄美濃 花生豆腐 高雄美濃一店面，就是專賣花生豆腐。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1116.webp&q=75"></div><p align="center"><em>高雄美濃 花生豆腐 高雄美濃一店面，就是專賣花生豆腐。洪藝晅攝</em></p>
 
 高雄美濃一店面，就是專賣花生豆腐。洪藝晅攝
 
 《客新聞》記者這天約早上11點左右抵達這家「花生豆腐」，店門口放著一疊製作「花生豆腐」的木棧板，這些木棧板就和一般傳統豆腐店製作擺放豆腐的棧板一樣。
 
-<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/02/2025-02-19-errrrr-1120.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>花生豆腐 花生豆腐的原料雖然簡單，但製作過程相當繁瑣。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1120.webp&q=75"></div><p align="center"><em>花生豆腐 花生豆腐的原料雖然簡單，但製作過程相當繁瑣。洪藝晅攝</em></p>
 
 花生豆腐的原料雖然簡單，但製作過程相當繁瑣。洪藝晅攝
 
 走進店裡的左手邊，有兩個深約1.5公尺的大鍋，其中一個鍋子裡面裝滿濃稠的花生米漿，有個機械攪拌棒正不停地攪拌，鍋底的瓦斯不斷加熱中。店裡面謙稱不是老闆的一位工作人員表示，「花生豆腐」是用花生和在來米磨成漿，再添加一些地瓜粉、糖、鹽，調和再一起煮，鍋子在大火煮開的狀況下，必須不停地攪拌，小火慢滾5、6個小時。
 
-<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/02/2025-02-19-errrrr-1117.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>花生豆腐 米漿 花生豆腐流傳超過90年，主要集中在屏東縣六堆客家庄地區。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1117.webp&q=75"></div><p align="center"><em>花生豆腐 米漿 花生豆腐流傳超過90年，主要集中在屏東縣六堆客家庄地區。洪藝晅攝</em></p>
 
 花生豆腐流傳超過90年，主要集中在屏東縣六堆客家庄地區。洪藝晅攝
 
-<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/02/2025-02-19-errrrr-1119.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>花生豆腐 店員表示，花生豆腐都是每天現做現賣，賣完為止。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1119.webp&q=75"></div><p align="center"><em>花生豆腐 店員表示，花生豆腐都是每天現做現賣，賣完為止。洪藝晅攝</em></p>
 
 店員表示，花生豆腐都是每天現做現賣，賣完為止。洪藝晅攝
 
@@ -2058,11 +2058,11 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 營養師則提醒，花生豆腐不是豆腐而是「粄」、「粿」，吃了就不能吃麵飯類，以免醣類和熱量過量！
 
-<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-10-a0000786.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>花生豆腐 屏東內埔阿英麵店的花生豆腐相當有彈性。李台源攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-10-a0000786.webp&q=75"></div><p align="center"><em>花生豆腐 屏東內埔阿英麵店的花生豆腐相當有彈性。李台源攝</em></p>
 
 屏東內埔阿英麵店的花生豆腐相當有彈性。李台源攝
 
-<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-10-a0000691.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>花生豆腐 屏東內埔阿英麵店的花生豆腐。李台源攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-10-a0000691.webp&q=75"></div><p align="center"><em>花生豆腐 屏東內埔阿英麵店的花生豆腐。李台源攝</em></p>
 
 帶皮生花生仁2米杯、地瓜粉1米杯、在來米粉1米杯、水850c.c.
 
@@ -2698,7 +2698,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2026-1-1.webp&q=75"></div><p align="center"><em>北埔圖書館煥新增設客家藏書區 古秀妃：盼學子讀龍瑛宗認識家鄉</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-isle-of-the-pelagic-ridge222027322.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>「潮脊之嶼」（Isle of the Pelagic Ridge），22日於台東美術館戶外展區正式亮相，將展2027年3月22日。台東縣政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-isle-of-the-pelagic-ridge222027322.webp&q=75"></div><p align="center"><em>「潮脊之嶼」（Isle of the Pelagic Ridge），22日於台東美術館戶外展區正式亮相，將展2027年3月22日。台東縣政府提供</em></p>
 
 台東縣政府文化處推出藝術裝置「潮脊之嶼」（Isle of the Pelagic Ridge），22日傍晚於美術館戶外展區正式亮相，將深海中的鬼蝠魟（Manta）轉化為起伏的地質板塊，打造出一座兼具「生態綠化」與「節慶點燈」雙重面貌的移動森林，預計展至2027年3月22日。
 
@@ -3990,11 +3990,11 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 *2026-11-12 10:50｜更新：2026-11-12 10:50｜客庄中心*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-12-file-1794451784.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-12-file-1794451784.webp&q=75"></div>
 
 【黃詩涵／新竹報導】新竹曾是台灣玻璃工業重鎮，雖上世紀末產業轉型，但當地仍有人傳承玻璃工藝並提升至藝術層次；非科班出身的玻璃藝術家張雅婷，2011年跨入玻璃領域後，在短短五年就拿下新竹當地賽事首獎，並在校園推動玻璃工藝；她說，兒時上學途中，經常能看見師傅在屋簷下燒製玻璃藝品，那是她記憶中熟悉的家鄉風景，她希望透過創作與教育，讓這門承載新竹地方記憶的傳統技藝得以延續。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-12-img-1857.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>新竹玻璃藝術家張雅婷，致力於結合多元媒材進行玻璃創作，並透過校園教學推動傳統玻璃工藝傳承。張雅婷提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-12-img-1857.webp&q=75"></div><p align="center"><em>新竹玻璃藝術家張雅婷，致力於結合多元媒材進行玻璃創作，並透過校園教學推動傳統玻璃工藝傳承。張雅婷提供</em></p>
 
 新竹地區擁有製造玻璃的重要原料矽砂，以及燒製玻璃所需的天然氣；1925年，新竹士紳廖啟明在頂竹圍設立合成玻璃廠，開啟地方玻璃產業的發展：1954年，新竹玻璃製造廠在竹東成立，隨後逐漸發展工藝玻璃製作，帶動地方玻璃技術與人才培育。1960至1980年代，新竹的玻璃產業蓬勃發展，玻璃師傅利用吹製、熱塑與加工等技法，製作生活用品、動物造型藝品及聖誕裝飾。當時，玻璃不僅是一項地方特色，更是許多人賴以維生的工作，直到1990年代產業外移等因素，新竹玻璃製造業才逐漸式微。
 
@@ -4008,7 +4008,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 學習玻璃工藝短短五年，張雅婷便在2016年獲得新竹美展綜合媒材創作類竹塹首獎，並陸續參與各項玻璃藝術展覽，持續探索玻璃與不同藝術媒材結合的可能性。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-12-ying-mu-xie-qu-hua-mian-20261027153828.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>藍白交織的玻璃飾品，展現玻璃工藝在色彩搭配與造型設計上的多元變化。黃詩涵攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-12-ying-mu-xie-qu-hua-mian-20261027153828.webp&q=75"></div><p align="center"><em>藍白交織的玻璃飾品，展現玻璃工藝在色彩搭配與造型設計上的多元變化。黃詩涵攝</em></p>
 
 除了藝術創作，張雅婷也曾擔任新竹市富禮國中技藝中心及玻璃社團指導老師，將玻璃工藝帶進校園，她指出，傳統玻璃工藝多透過師徒制度傳承，由經驗豐富的師傅手把手指導，學徒則在長時間的觀察、模仿與實作中逐漸掌握技術；但隨著傳統玻璃產業規模縮減，原本依附工廠與師徒關係的學習環境也逐漸改變。
 
@@ -4032,7 +4032,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 *2026-10-16 16:29｜更新：2026-10-16 17:15｜廖文琪*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-16-0-1.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-16-0-1.webp&q=75"></div>
 
 【廖文琪／桃園報導】資深廣播人 張美鳳 與導演李嘉元搭檔主持《異鄉个天光日》，關懷新住民、移工議題，今年甫獲第五屆 客聲獎 廣播類最佳社會關懷節目獎，她上台領獎時激動落淚；而與桃園後生劉醇遠主持的《庄頭世代》，也在9月入圍第61屆 廣播金鐘 「社區節目主持人獎」，兩個不同世代生活對話，將近年熱門的 地方創生 帶進節目，透過訪談讓更多聽眾深入了解客庄的風土與生命故事。
 
@@ -4040,7 +4040,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 談起做廣播的機緣，張美鳳回憶起大學聯考完，等放榜、開學的暑假空檔跑去打工，姊姊同事稱讚她說話的聲音很好聽，「天生是吃廣播這行飯」，18歲的她，對未來何去何從仍懵懂未知，倒也喜孜孜地收下開心很久的讚美；然而大姊姊溫暖的肯定，卻悄悄地在她心中埋下了日後生涯轉進之路。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/05/2025-05-09-errrrr-1487.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>「講客號」開進台北信義區街頭，張美鳳帶領主持群透過現場行動錄音室製作節目。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F05%2F2025-05-09-errrrr-1487.webp&q=75"></div><p align="center"><em>「講客號」開進台北信義區街頭，張美鳳帶領主持群透過現場行動錄音室製作節目。洪藝晅攝</em></p>
 
 大學畢業後，美鳳選擇在幼稚園教小朋友的穩定工作。有一天，阿爸看到教育部國民中小學鄉土客語支援教師檢定消息，希望她去考看看，沒想到一試順利通過；正式取得支援教師資格後，開始穿梭在中壢地區的國小教室，教學童客語、四處征戰大大小小的演講、客語朗讀比賽，逐漸獲邀帶隊演出客語歌謠、短劇等節目。
 
@@ -4048,7 +4048,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 美鳳眼睛裡閃著光，以樂此不疲地神情娓娓道來二、三十年前的記憶，彷彿剛剛才比完一場賽事，孩子們剛剛從舞台上謝幕，一顆顆動個不停的小腦袋瓜仰起頭踮起腳尖，嘰嘰喳喳地拉著阿公阿婆、阿爸阿姆衣腳，語氣驚嘆、華客語交雜地講著沒有句點的心底話。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-16-file-1792118230.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>張美鳳在2009年正式播出的第一個廣播節目《好客一生情》，與錄節目的學生家長合影。張美鳳提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-16-file-1792118230.webp&q=75"></div><p align="center"><em>張美鳳在2009年正式播出的第一個廣播節目《好客一生情》，與錄節目的學生家長合影。張美鳳提供</em></p>
 
 一群會說客語、唱童謠、台風穩健的孩童，加上願意勞心勞力付出的先生兼團長，美鳳的努力迎來了意外的轉機，新客家電台正在籌畫新的客語節目，於是越走越勇的美鳳帶著初生不畏虎的膽量，在2009年開播了《好客一生情》節目；「好」係hau（四縣腔），是喜愛之意，一輩子喜愛客家的感情，她希望聽眾也能感受到這份衷情於客家的心意。
 
@@ -4058,9 +4058,9 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-12-28.webp&q=75"></div><p align="center"><em>最佳社會關懷節目獎由《異鄉个天光日》張美鳳、李嘉元獲獎。張美鳳致詞時激動舉起獎座。廖晟文攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/04/2025-04-11-a0007302.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>講客號在ATT 4 Fun，現場節目主持人張美鳳與李彥鋒熱情地朝民眾揮手。范修語攝(客新聞資料照)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F04%2F2025-04-11-a0007302.webp&q=75"></div><p align="center"><em>講客號在ATT 4 Fun，現場節目主持人張美鳳與李彥鋒熱情地朝民眾揮手。范修語攝(客新聞資料照)</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/04/D004-1-jpg-e1792118398933.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>張美鳳在講客廣播電臺主持《美麗鳳凰城》的節目現場。宋佩遙攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F04%2FD004-1-jpg-e1792118398933.webp&q=75"></div><p align="center"><em>張美鳳在講客廣播電臺主持《美麗鳳凰城》的節目現場。宋佩遙攝</em></p>
 
 對於做東南亞新住民、移工議題節目的起心動念，美鳳表示，起因不是來自生活遭逢的任何一位新住民，她在小學教書二十幾年，每四位學生就有一位新住民二代，在接觸到他們的媽媽們後，發現他們被社會邊緣化的處境，加上長年以社會關懷的角度生活、主持及製作節目，從訪談開始、一個拉一個變成了一系列的廣播報導。
 

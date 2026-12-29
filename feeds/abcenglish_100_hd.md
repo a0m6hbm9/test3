@@ -1,3 +1,23 @@
+### US and Cuba clash at UN as Britain says it 'can't support' strike
+
+*2026-12-29 20:31｜Brad Ryan*
+
+The Trump administration is under pressure to produce evidence of the "direct threat" it claims Cuba posed to the US, as condemnation of Monday's bombing in Havana mounts within America and abroad.
+
+標籤：World Politics、War、International Law
+
+
+---
+### Queenslanders end 2026 sweltering through severe heatwave
+
+*2026-12-29 20:19｜Aisling Brennan, Dan McCray, and Bella Munro*
+
+Temperatures are forecast to reach the mid- to high-30s across affected areas, with some inland towns expected to exceed 40 degrees Celsius.
+
+標籤：Heatwaves、Weather、Public Emergencies
+
+
+---
 ### Timber town ponders future as logging ban looms
 
 *2026-12-29 20:01｜Isla Evans and Joshua Becker*
@@ -221,23 +241,3 @@ Police say the 56-year-old was struck while camping at Narracan.
 One spot on a popular highway in southern Western Australia has seen two crashes within a month, prompting renewed calls to improve the safety of the road.
 
 標籤：Roads、Road Accidents and Incidents
-
-
----
-### 'Superhero efforts' from firefighters as SA survives another day of catastrophic danger
-
-*2026-12-29 09:26｜Thomas Kelsall*
-
-South Australia appears to have emerged from another day of catastrophic fire danger largely unscathed despite two significant grassfires.
-
-標籤：Bushfires、Public Emergencies
-
-
----
-### Facial recognition paused in ACT Woolworths stores after cyber attacks
-
-*2026-12-29 08:46｜Annabel Whitehouse*
-
-Woolworths has paused its trial of facial recognition technology in two of its supermarkets in the national capital following the recent cyber attacks.
-
-標籤：Supermarkets、Technology

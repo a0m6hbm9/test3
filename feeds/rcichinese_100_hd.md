@@ -1,8 +1,98 @@
+### 聯合國安理會緊急會議上多國批評美國打擊古巴
+
+*2026-12-29 20:32*
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+
+在美國于前一天空襲古巴軍事設施后，聯合國安理會成員國召開會議，討論古巴局勢。 照片：Reuters / Eduardo Munoz
+
+在美國于前一天空襲古巴軍事設施后，聯合國安理會成員國召開會議，討論古巴局勢。
+
+照片：Reuters / Eduardo Munoz
+
+聯合國安理會就昨日凌晨美國對古巴發動的空襲舉行了緊急會議。美國常駐聯合國代表沃爾茨（Mike Waltz）在安理會上表示，總統特朗普打擊古巴是“履行職責”；而古巴常駐聯合國代表則要求安理會“堅定果斷地采取行動”，追究美方責任。
+
+美軍昨天摧毀了古巴哈瓦那（亦稱夏灣拿，Havana）港的一處古巴軍事設施和一座海軍造船廠，特朗普辯稱古巴對美國構成威脅，但古巴方面予以否認。
+
+襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁 所有有關方面 停止進一步采取軍事行動，并強調古巴民眾一直承受著 深重的經濟和人道主義困難 。
+
+聯合國助理秘書長希亞里（Khaled Khiari）提及古巴當前的局勢，指由于長期結構性經濟挑戰以及基本資源的持續短缺，古巴民眾正面臨尤為艱難的時期，目前醫療保健、供水、食品分配和其他基本服務已受到影響，進一步軍事行動可能會造成 嚴重后果 。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/ernesto-soberon-guzman-onu-conseil-securite-cuba-frappes-etats-unis.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴常駐聯合國代表古斯曼（Ernesto Soberón Guzmán）</em></p>
+
+古巴常駐聯合國代表古斯曼（Ernesto Soberón Guzmán）呼吁安理會堅定果斷地采取行動，追究美方的責任。。 照片：afp via getty images / LEONARDO MUNOZ
+
+古巴常駐聯合國代表古斯曼（Ernesto Soberón Guzmán）呼吁安理會堅定果斷地采取行動，追究美方的責任。。
+
+照片：afp via getty images / LEONARDO MUNOZ
+
+古巴常駐聯合國代表古斯曼（Ernesto Soberón Guzmán）表示古巴不對美國或任何其他國家構成威脅。他指出，除美國的燃料封鎖和已在這個島國造成巨大苦難與死亡的 集體懲罰 之外，美方還實施了這一 懦弱 的侵略行徑。他呼吁安理會 堅定果斷地采取行動 ，追究美方的責任。
+
+惟安理會最后在持續三個多小時的特別會議后，未有通過決議或表決，因為美國是安理會五個常任理事國之一，可以否決任何決議。而擁有193個成員國的聯合國大會，雖可以通過譴責決議，但聯大決議不具法律約束力，權威性遠不及安理會決議。
+
+在三小時的會議中，多國均作出譴責，俄羅斯代表涅邊賈（Vassily Nebenzia）表示，俄方譴責針對古巴的軍事行動，稱其是有預謀的、完全無端的非法武力使用。
+
+中國代表傅聰也譴責此次襲擊，稱其侵犯了古巴的主權，不僅對加勒比和拉美地區，也對全世界的和平與安全構成了嚴重威脅。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/fu-cong-antonio-guterres-onu-conseil-securite.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國常駐聯合國代表傅聰向聯合國秘書長古特雷斯（António Guterres）致意。</em></p>
+
+中國常駐聯合國代表傅聰在會議前向聯合國秘書長古特雷斯（António Guterres）致意。 照片：Reuters / Eduardo Munoz
+
+中國常駐聯合國代表傅聰在會議前向聯合國秘書長古特雷斯（António Guterres）致意。
+
+照片：Reuters / Eduardo Munoz
+
+巴拿馬代表德阿爾瓦（Eloy Alfaro de Alba）指出，拉丁美洲和加勒比地區在全球糧食生產與供應，以及能源和原材料生產中發揮著重要作用。他說，是次軍事行動在加勒比地區引發的動蕩，可能會影響貿易流動，并對該地區乃至更廣泛地區的糧食安全造成嚴重影響。
+
+美國即將卸任的常駐聯合國代表沃爾茨為美國辯護，稱特朗普下令發動精確打擊是 履行職責 ， 旨在保護美國本土免受日益增長的進攻性軍事威脅 。
+
+他下達這個命令絕對沒錯，美國人民——尤其是古巴裔美國人——都為此向他鼓掌 ，他說。
+
+他表示，古巴政權的無人機威脅日增，且已曾 多次 收到要求其停止研發的警告。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mike-waltz-ambadassadeur-etats-unis-onu-conseil-securite-cuba-47588.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國常駐聯合國代表沃爾茨（Mike Waltz）舉起一張他所稱的古巴海軍水面無人艇照片。</em></p>
+
+美國常駐聯合國代表沃爾茨（Mike Waltz）在聯合國安理會緊急會議上發言時，舉起一張他所稱的古巴海軍水面無人艇照片。 照片：afp via getty images / LEONARDO MUNOZ
+
+美國常駐聯合國代表沃爾茨（Mike Waltz）在聯合國安理會緊急會議上發言時，舉起一張他所稱的古巴海軍水面無人艇照片。
+
+期間，他展示了古巴擁有的精密水下無人潛航器照片，直指這些并非為自衛而制造。
+
+盡管沃爾茨大肆警告古巴無人機對美國及佛羅里達州以南航道構成的威脅，但他卻無法拿出任何證據，證明古巴有意將其用于進攻性用途。
+
+相反，他在發言中羅列的是過去六十年以來的威脅，而且過去30年，更沒有任何具體事例可舉。沃爾茨只在會上舉起一份美國國務院近期的報告，指古巴七十年來一直針對美國開展 持續的轉移視線行動 。惟這份百頁報告中，關于古巴所謂攻擊型無人機威脅的篇幅，僅只一句話。
+
+沃爾茨又表示，美國嚴厲的制裁措施中，設有出于人道主義的豁免條款，而且美國剛向古巴提供了一億美元的援助。
+
+沃爾茨在接受美國有線電視新聞網（CNN）采訪時表示，中國和俄羅斯在古巴擁有多個情報站點。
+
+他聲稱： 這些設施屬于軍民兩用性質，其中許多也可用于民用目的，情況極其復雜。中國和俄羅斯在古巴各自擁有18個站點，這些是規模最大的情報收集中心之一。
+
+2023年，美國媒體曾報道稱，中國自2019年以來一直在古巴運營情報站點。
+
+今晚美國總統特朗普將會見他在西半球最親密的一批盟友。他將為 美洲之盾 （Shield of the Americas）的領導人設宴——這是他組建的新型安全聯盟，由19個西半球國家組成。加拿大未參與該聯盟。
+
+而據特朗普透露，美國國務卿盧比奧（Marco Rubio）今天也將在某個時候與古巴高級官員通話。
+
+有專家質疑此次軍事行動能否促使古巴實現政權更迭。多倫多智庫 21世紀問題研究所 （Institute for 21st Century Questions）所長斯圖丁（Irvin Studin）提醒，不要輕信美國 解放受壓迫民眾 的說辭： 在接下來的幾周，美方會發出明確的威脅，會對資源提出要求，然后這場戲就會繼續演下去。
+
+他直言： 這不會是一場解放古巴民眾的行動。
+
+他認為，這次襲擊更多是為了在海外彰顯美國的主導地位。特朗普是在向整個西半球、包括加拿大在內傳遞一個信號。他又指，特朗普很可能是想在民主黨新年接管國會控制權之前采取這次軍事行動。
+
+在加拿大的古巴裔人士，對此次軍事行動表達了復雜的看法：有人認為這是實現這個社會主義國家政權更迭的必要之舉，也有人稱其毫無正當性。
+
+渥太華周一有兩場對立的示威活動，一場由 古巴裔加拿大人聯盟 （Cuban Canadians Coalition）組織，表示支持美國的行動；另一場由 渥太華古巴聯誼會 （Ottawa Cuban Connections）發起的示威，則譴責空襲。
+
+多倫多古巴外賣餐廳 Cubano Kings 的老板 Felix King 表示，感受十分復雜。全家人目前仍住在古巴的他說，家人正抱著 期待新事物到來 的希望。雖然擔心空襲會升級為戰爭，但古巴人民同時渴望自由。
+
+
+---
 ### 昔日阿姨輩的打麻將嗜好，成新一代的最強桌游
 
 *2026-12-29 19:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 每周三，安省黃江夏云山公所都座無虛席，數十名麻將玩家都在此渡過輕松桌游時光。 照片：Radio-Canada / Hugo Levesque
 
@@ -14,7 +104,7 @@
 
 麻將牌清脆的碰撞聲，與歡笑和熱烈交談聲交織在一起。新手與老手們圍坐一桌，摸牌、做牌，偶然一聲 碰 或 食糊 ，各出奇謀努力湊出糊牌組合。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois-77972.jpg&q=75"></div><p align="center"><em>麻將活動。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mahjong-toronto-quartier-chinois-77972.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>麻將活動。</em></p>
 
 All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，但也有不少家庭成員和長輩阿姨。 照片：Radio-Canada / Jessica Chen
 
@@ -26,7 +116,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 我想找辦法和不太愛說話的爸爸拉近距離 ，賈斯汀笑著說， 我們是華裔菲律賓人；這也是我們進一步了解自己身份中‘華裔’那一面的方式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois-48640.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mahjong-toronto-quartier-chinois-48640.png?w=1200&ssl=1&quality=75"></div>
 
 賈斯汀·阿比蓋爾·余（Justine Abigail Yu）和父親丹尼（Danny）。 照片：Radio-Canada / Hugo Levesque
 
@@ -34,7 +124,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 伯西（Adam Bursey）則是平生第一次打麻將： 我以前最接近摸到麻將牌的經歷，是小時候在網頁游戲 Webkinz 上玩的電子版。這游戲非常有趣，很有策略性，不過我還在努力跟上節奏。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois-48645.jpg&q=75"></div><p align="center"><em>打麻將的伯西（Adam Bursey）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mahjong-toronto-quartier-chinois-48645.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的伯西（Adam Bursey）。</em></p>
 
 第一次來打麻將的伯西（Adam Bursey）。 照片：Radio-Canada / Hugo Levesque
 
@@ -50,7 +140,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 2019年，她發起一個讓東亞和東南亞酷兒群體及DIY愛好者連接文化根源的藝術空間。當時她把打麻將加入成為活動，主要只是為了吸引自己的父母到場。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fall-flowers-mahjong-club-toronto.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/all-flowers-mahjong-club-toronto.jpg?w=1200&ssl=1&quality=75"></div>
 
 韓妮亞·鄭（Hannia Cheng）聯合創辦了 All Flowers Mahjong 俱樂部，每周在多倫多唐人街聚集數十名麻將愛好者。 照片：Radio-Canada / Hugo Levesque
 
@@ -64,7 +154,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 約克大學社會學系副教授顧伊達·文（Guida Man）指出，新冠疫情期間，因為無法外出的封控措施，令麻將在許多家庭中的地位得到提升。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois-320.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mahjong-toronto-quartier-chinois-320.jpg?w=1200&ssl=1&quality=75"></div>
 
 顧伊達·文（Guida Man）是約克大學亞洲研究中心副研究員。 照片：Radio-Canada / Hugo Levesque
 
@@ -76,7 +166,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 這種跨代際的拉近，每周三晚上都在安省黃江夏云山公所里上演。成立過百年的公所，理事黃亨利（Henry Wong）坦言，宗親會最初主要是幫助新移民立足，提供翻譯、醫療照護或經濟援助。但幾十年過去，宗親會已失去了很大一部分原本存在的意義。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fassociation-wong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>安省黃江夏云山公所董事會成員黃亨利（Henry Wong）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/association-wong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安省黃江夏云山公所董事會成員黃亨利（Henry Wong）。</em></p>
 
 黃亨利（Henry Wong）是安省黃江夏云山公所董事會成員，該協會擁有約600名同姓成員。 照片：Radio-Canada / Hugo Levesque
 
@@ -90,7 +180,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 目前，All Flowers Mahjong 俱樂部正值冬季休息，他們將在明年三月回歸。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois-22832.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mahjong-toronto-quartier-chinois-22832.jpg?w=1200&ssl=1&quality=75"></div>
 
 All Flowers Mahjong 將于3月重啟麻將活動。 照片：Radio-Canada / Hugo Levesque
 
@@ -104,7 +194,7 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 
 *2026-12-29 17:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Faltannar-reincarnation-jebtsundamba-khutuktu-bogd-gegeen-mongolia-buddhism-tibetan-dalai-lama.jpg&q=75"></div><p align="center"><em>A·阿爾坦納爾（A. Altannar)。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/altannar-reincarnation-jebtsundamba-khutuktu-bogd-gegeen-mongolia-buddhism-tibetan-dalai-lama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A·阿爾坦納爾（A. Altannar)。</em></p>
 
 現年11歲的A·阿爾坦納爾（A. Altannar），成為蒙古國藏傳佛教的新任精神領袖哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu, 又稱博克多格根 , Bogd Gegeen）的第十世轉世靈童。 照片：ap photo/
 
@@ -126,7 +216,7 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 
 達賴喇嘛早在2016年已宣布找到第十世哲布尊丹巴，并于2023年3月公開介紹這名男童。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmongolie-oulanbator-dalai-lama.jpg&q=75"></div><p align="center"><em>達賴喇嘛。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mongolie-oulanbator-dalai-lama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>達賴喇嘛。</em></p>
 
 達賴喇嘛2016年在蒙古烏蘭巴托宣布，找到第十世哲布尊丹巴。 照片：Reuters
 
@@ -156,7 +246,7 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 
 *2026-12-28 21:59*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fwestjet-air-canada.png&q=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/westjet-air-canada.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
 
 加航、波特航空（Porter）、西捷和越洋周一均表示，由于需要繞飛古巴，往返加勒比海及拉丁美洲鄰國的航班可能會受到影響。 照片：CBC
 
@@ -172,7 +262,7 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 
 美國往返古巴的主要航空樞紐邁阿密國際機場表示，除受空域限制影響導致其他航班延誤外，周一上午飛往古巴的航班已全部取消。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fvoyageurs-aeroport-31820.jpg&q=75"></div><p align="center"><em>美國邁阿密國際機場。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/voyageurs-aeroport-31820.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國邁阿密國際機場。</em></p>
 
 美國邁阿密國際機場周一上午飛往古巴的航班已全部取消。 照片：Getty Images / CHANDAN KHANNA
 
@@ -184,7 +274,7 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 
 自年初委內瑞拉總統馬杜羅（Nicolás Maduro）被美國逮捕、古巴被切斷委內瑞拉石油供應并陷入燃料短缺后，加拿大航空、西捷航空和越洋航空（Air Transat）此前已無限期取消飛往古巴的航線。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcuba-frappe-etats-unis-militaires-trump-havane-92161.jpg&q=75"></div><p align="center"><em>美國空襲古巴造成的破壞。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/cuba-frappe-etats-unis-militaires-trump-havane-92161.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國空襲古巴造成的破壞。</em></p>
 
 美國空襲古巴造成的破壞。 照片：Associated Press / Ramon Espinosa
 
@@ -404,190 +494,6 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 
 
 ---
-### 2026年值得記住的加拿大名字
-
-*2026-12-26 13:00*
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/fete-canada-vancouver-24295.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>身著愛國海盜裝扮的男子舉著加拿大國旗，一手喝著摩森加拿大（Molson Canadian）啤酒。</em></p>
-
-2026年獲加拿大人記住的名字之中，有人成就輝煌，也有人悻悻然離場。 照片：La Presse canadienne / Darryl Duck
-
-2026年獲加拿大人記住的名字之中，有人成就輝煌，也有人悻悻然離場。
-
-照片：La Presse canadienne / Darryl Duck
-
-面對來勢洶洶的貿易戰，2026年加拿大社會上下不無擔憂；在槍口對外的心態下，國民每聽到為國爭光的好消息，又特別感到喝彩。與此同時，國內政局亦如過山車，峰回路轉。
-
-2026來到尾聲，加廣中文整理了這一年值得被記住名字的加拿大人，與讀者一同重溫。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fanne-carson-prix-nobel-litterature-suede-roi.jpg&q=75"></div>
-
-詩人卡森（Anne Carson）獲諾貝爾文學獎。 照片：Associated Press / Christine Olsson
-
-詩人卡森（Anne Carson）獲諾貝爾文學獎。
-
-照片：Associated Press / Christine Olsson
-
-這位76歲的詩人、散文家、古典學者及翻譯家，今年 榮獲諾貝爾文學獎 。卡森的作品把古典與當代文學精致結合，看來惟有博學富創意如她，才能把希臘神話，改編成一個同性戀少年公路旅行的故事。
-
-樂隊 Angine de Poitrine
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-tele%2F16x9%2Fadisq-2026-angine-poitrine-rayonnement-international.jpg&q=75"></div>
-
-樂隊 Angine de Poitrine。 照片：Radio-Canada
-
-樂隊 Angine de Poitrine。
-
-來自魁北克的數學搖滾樂隊 Angine de Poitrine ，以微分音結構、奇數拍編曲，以及戴著巨大紙漿面具、黑白圓點服裝的匿名荒誕舞臺形象，在 2026 年席卷全球樂壇。
-
-滑雪運動員 金斯伯里（Mikaël Kingsbury）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Fsports%2F16x9%2Fmikael-kingsbury-retraite-saint-sauveur.JPG&q=75"></div>
-
-滑雪運動員金斯伯里（Mikaël Kingsbury）。 照片：The Canadian Press / Sean Kilpatrick
-
-滑雪運動員金斯伯里（Mikaël Kingsbury）。
-
-照片：The Canadian Press / Sean Kilpatrick
-
-這位自由式滑雪雪上技巧（Moguls）名將今年可說是人生高光之年。除了在四屆冬奧取得共兩金三銀共五枚奧運獎牌外，金斯伯里更 創造了驚人的100場世界賽事冠軍記錄 。這位加國體壇的中流砥柱，今年在家鄉魁北克雪場完成職業生涯的最后一滑后，光榮退休。
-
-宇航員 漢森（Jeremy Hansen）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fessentiels-info%2F16x9%2Fjeremy-hansen-astronaute-agence-spatiale-canadienne-artemis-ii.jpg&q=75"></div><p align="center"><em>宇航員 漢森（Jeremy Hansen）。</em></p>
-
-宇航員漢森（Jeremy Hansen）。 照片：afp via getty images / MIGUEL J. RODRIGUEZ CARRILLO
-
-宇航員漢森（Jeremy Hansen）。
-
-照片：afp via getty images / MIGUEL J. RODRIGUEZ CARRILLO
-
-首位繞過月球往返地球的加拿大太空人 。來自安大略省倫敦市、今年50歲的漢森，今年三月與三名美國宇航員乘坐阿提米絲2號（Artemis II）執行繞月往返任務，成為加拿大人心目中的英雄。
-
-安省 Marineland 的30頭白鯨與4頭海豚
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcyprus-seaworld-sandiego.jpg&q=75"></div><p align="center"><em>白鯨Cyprus。</em></p>
-
-其中一頭運送到去美國后去世的白鯨Cyprus。 照片：SeaWorld San Diego
-
-其中一頭運送到去美國后去世的白鯨Cyprus。
-
-照片：SeaWorld San Diego
-
-由于安大略省主題樂園 Marineland 結業，在一番擾攘后，漁業與海洋部 終批準公園將旗下一共34頭海洋哺乳類動物運 到美國、西班牙等地的五家水族館，希望免過動物要安樂死的命運。
-
-惟經過多番努力后， 最后六頭白鯨與一頭海豚在 轉運后不久死亡 ，令保護動物組織質疑，轉運是否對動物們最好的決定，過程中是否有不足之處。
-
-加拿大第31任總督 阿爾伯（Louise Arbour）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Farbour-presse-parlementaire-carney.JPG&q=75"></div>
-
-加拿大第31任總督阿爾伯（Louise Arbour）。 照片：La Presse canadienne / Keito Newman
-
-加拿大第31任總督阿爾伯（Louise Arbour）。
-
-照片：La Presse canadienne / Keito Newman
-
-于今年6月8日宣誓就任加拿大第31任總督的阿爾伯，擁有深厚的學術、司法、國際刑法與全球人權領導資歷，曾任加拿大最高法院大法官及聯合國相關重要職務。她履新后直言， 自己不是象征式存在 ，會在加拿大民主體制中發揮作用，同時凝聚國家共識。
-
-保守黨黨領 博勵治（Pierre Poilievre）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpierre-poilievre-discours-toronto-economie.JPG&q=75"></div><p align="center"><em>保守黨黨領 博勵治（Pierre Poilievre）。</em></p>
-
-保守黨黨領博勵治（Pierre Poilievre）。 照片：La Presse canadienne / Chris Young
-
-保守黨黨領博勵治（Pierre Poilievre）。
-
-照片：La Presse canadienne / Chris Young
-
-雖然在大選中敗予自由黨的卡尼，與總理一職擦身而過，但這并無阻博勵治在黨內的地位；一月底他在卡爾加里舉行的黨領審查投票中，仍然贏得黨代表的壓倒性支持，輕松保住黨魁一職。及后多場補選中，即使 保守黨表現不佳 ，其地位仍是屹立不倒。
-
-艾伯塔省省長 戴思敏（Danielle Smith）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falberta-premier-danielle-smith.png&q=75"></div>
-
-艾伯塔省省長戴思敏（Danielle Smith）。 照片：(Jeff McIntosh/The Canadian Press)
-
-艾伯塔省省長戴思敏（Danielle Smith）。
-
-照片：(Jeff McIntosh/The Canadian Press)
-
-戴思敏憑借一系列涉及聯邦與省權關系的議題占據全國頭條。她主導推動艾省全民公投，議題涵蓋強化省內主權、保護公共服務以及該省在加拿大聯邦內的未來定位，引發全國廣泛關注與激辯。
-
-盡管 公投結果指向留在加拿大 ，戴思敏亦表示支持艾省繼續成為加拿大一員，但她仍強調在統一的加拿大框架內爭取更強的省自主權。同時間，在加美貿易緊張關系下，她亦與聯邦政府達成共識， 為艾省爭取輸油管 等便利該省能源發展的協議。
-
-加拿大總理 卡尼（Mark Carney）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fentrevue-de-daniel-thibault-avec-le-premier-ministre-du-canada-mark-carney-pour-le-telejournal-18h00-sur-la-photo-mark-carney-en-entrevue-avec-daniel-thibault-photo-prise-dans-ses-bureaux-a-otta-85707.jpg&q=75"></div>
-
-加拿大總理卡尼（Mark Carney）。 照片：Radio-Canada / Ivanoh Demers
-
-加拿大總理卡尼（Mark Carney）。
-
-照片：Radio-Canada / Ivanoh Demers
-
-他年初 在瑞士達沃斯（Davos）世界經濟論壇（World Econimic Forum）上發表的演講 獲國際注目，贏得不少掌聲。 在處理美國貿易戰前，表現亦普遍獲認可。
-
-但在去年大選僅贏得少數政府后，卡尼的自由黨憑借五名 反對黨議員 的 跨黨倒戈 ，并在今年一舉 贏下三場聯邦補選 ，將議席推高至174席，成功翻盤組建多數政府。這是加拿大歷史上首次有聯邦政府在大選之間通過議員倒戈與補選從少數變為多數的事例，此舉雖引發反對黨批評，但確為卡尼推進后續重大立法提供了穩固授權。
-
-曼尼托巴省省長 基紐（Wab Kinew）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fab-kinew-congres-npd-2026.png&q=75"></div>
-
-曼尼托巴省省長基紐（Wab Kinew）。 照片：La Presse canadienne / Darren Calabrese
-
-曼尼托巴省省長基紐（Wab Kinew）。
-
-照片：La Presse canadienne / Darren Calabrese
-
-基紐在2026年繼續保持極高的民意支持率。民調機構 Angus Reid 本月發表民調結果，在眾多省長中，只有基紐獲過半數支持（69%）。
-
-年內他聚焦醫療系統改革、丘吉爾港等重大基建項目，又勇于就加拿大全國政治發聲，如 呼吁聯邦政府廢除《印第安人法》 ，又 批評魁北克的世俗化法案是立法種族主義 ，與魁省省長圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon） 爆發激烈交鋒。
-
-卑詩省前省長 尹大衛（David Eby）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdavid-eby-demission-depute-npd.jpg&q=75"></div>
-
-卑詩省前省長尹大衛（David Eby）。 照片：Radio-Canada / Mike McArthur/CBC
-
-卑詩省前省長尹大衛（David Eby）。
-
-照片：Radio-Canada / Mike McArthur/CBC
-
-尹大衛2026年遭遇 政治生涯的重大滑鐵盧 。由于此前執政僅具一席微弱多數，他突然宣布提前兩年舉行省選，企圖借對手內訌擴大執政優勢。
-
-豈料這政治豪賭適得其反，讓新民主黨賠了夫人，被卑詩省保守黨臨時黨領杜朗恩 （Lorne Doerkson）贏得歷史性多數席位上臺執政，尹大衛領導的新民主黨慘敗下臺，上周他宣布索性辭去省議員一職。
-
-魁北克省前省長 弗雷謝特（Christine Fréchette）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fchristine-frechette-caq-coalition-avenir-quebec-29310.JPG&q=75"></div>
-
-魁北克省前省長弗雷謝特（Christine Fréchette）。 照片：La Presse canadienne / Jacques Boissinot
-
-魁北克省前省長弗雷謝特（Christine Fréchette）。
-
-照片：La Presse canadienne / Jacques Boissinot
-
-在前省長勒戈民調低迷辭職后，弗雷謝特今年四月才披甲上陣接任省長一職，帶領魁北克未來聯盟黨（CAQ）競選。
-
-雖然外界早知CAQ已屬強弩之末 ，不期望弗雷謝特能在短短數月內扭轉頹勢，惟十月魁省大選中，CAQ慘遭史無前例的 毀門 ， 原有79個議席竟落得全軍覆沒的慘敗下場 。雖說弗雷謝特是倒楣執上爛攤子，但連省長本人亦無法留下，一個不留，可說是政治生涯中難以磨滅的污點。
-
-魁北克新任省長 圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fassemblee-nationale-assermentations-conseil-des-ministres-pq-sur-la-photo-paul-st-pierre-plamondon-le-21-octobre-2026_21102026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat0129.jpg&q=75"></div><p align="center"><em>魁北克新任省長圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon）。</em></p>
-
-魁北克新任省長圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon）。 Sur la photo: Paul St-Pierre Plamondon Le 21 octobre 2026_21102026 Photo Sylvain Roy Roussel CBC Radio-Canada assnat0129 照片：Radio-Canada / Sylvain Roy Roussel
-
-魁北克新任省長圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon）。 Sur la photo: Paul St-Pierre Plamondon Le 21 octobre 2026_21102026 Photo Sylvain Roy Roussel CBC Radio-Canada assnat0129
-
-照片：Radio-Canada / Sylvain Roy Roussel
-
-有人歡喜有人愁，在送走CAQ后，魁人黨（（Parti Québécois, PQ）的圣皮埃爾·普拉蒙東在2026年成為魁北克政壇的最大贏家。在生活成本、醫療、法語文化保護及魁北克主權等議題上，他 率領魁人黨異軍突起 ，在省選中贏得多數席位，成為自1998年以來，主權派政黨首次在魁北克國民議會掌握多數席位。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
-
-
----
 ### 2026年加拿大大事回顧
 
 *2024-12-27 18:29*
@@ -632,7 +538,7 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 
 歷史性原住民峰會、《印第安人法》修訂討論、抵制大型經濟項目的浪潮，以及省級政治轉向——第一民族（First Nations）在各個戰線上捍衛自身權利，并爭取更大自治權。以下是2026年五個重大事件的回顧。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 
 ---
@@ -776,7 +682,7 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 
 ---
@@ -1090,7 +996,7 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 
 ---
@@ -2460,7 +2366,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 
 ---
@@ -2882,7 +2788,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 
 ---
@@ -2974,7 +2880,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 照片：La Presse canadienne / Adrian Wyld
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 
 ---
@@ -3092,7 +2998,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 
 ---
@@ -3194,7 +3100,9 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+
+襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁所有有關方面停止進一步采取軍事行動，并強調古巴民眾一直承受著深重的經濟和人道主義困難。
 
 
 ---
@@ -3282,7 +3190,9 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+
+襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁所有有關方面停止進一步采取軍事行動，并強調古巴民眾一直承受著深重的經濟和人道主義困難。
 
 
 ---
@@ -3372,7 +3282,9 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 照片：Radio-Canada / WeChat
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+
+襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁所有有關方面停止進一步采取軍事行動，并強調古巴民眾一直承受著深重的經濟和人道主義困難。
 
 
 ---
@@ -3480,7 +3392,9 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 Radio Canada International.
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+
+襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁所有有關方面停止進一步采取軍事行動，并強調古巴民眾一直承受著深重的經濟和人道主義困難。
 
 
 ---
@@ -3600,35 +3514,189 @@ Radio Canada International.
 
 
 ---
-### 卡尼圣誕致辭：頌揚加拿大團結
+### 2026年值得記住的加拿大名字
 
-*2026-12-25 15:27*
+*2026-12-26 13:00*
 
-卡尼沒有提及一年來加拿大應對的國際局面，只強調加拿大人在有需要時會互助的韌性。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Ffete-canada-vancouver-24295.JPG&q=75"></div><p align="center"><em>身著愛國海盜裝扮的男子舉著加拿大國旗，一手喝著摩森加拿大（Molson Canadian）啤酒。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmark-carney-noel-canada-voeux.jpg&q=75"></div><p align="center"><em>總理卡尼。</em></p>
+2026年獲加拿大人記住的名字之中，有人成就輝煌，也有人悻悻然離場。 照片：La Presse canadienne / Darryl Duck
 
-總理卡尼圣誕致辭。 照片：Radio-Canada
+2026年獲加拿大人記住的名字之中，有人成就輝煌，也有人悻悻然離場。
 
-總理卡尼在圣誕節致辭中提醒加拿大人，國家在團結一致時最為強大。
+照片：La Presse canadienne / Darryl Duck
 
-卡尼表示，加拿大人每天都在實踐同情、謙遜與為人服務的價值觀——無論是迎接逃離野火的家庭、幫助無家可歸者，還是投入時間和精力照顧所愛之人。
+面對來勢洶洶的貿易戰，2026年加拿大社會上下不無擔憂；在槍口對外的心態下，國民每聽到為國爭光的好消息，又特別感到喝彩。與此同時，國內政局亦如過山車，峰回路轉。
 
-他說，加拿大人珍視彼此肩負的責任，并深知 團結更強 的道理。
+2026來到尾聲，加廣中文整理了這一年值得被記住名字的加拿大人，與讀者一同重溫。
 
-過去一年，加拿大與美國陷入持續的貿易戰，卡尼政府則致力于推動出口多元化，并與歐盟建立更緊密的聯系。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fanne-carson-prix-nobel-litterature-suede-roi.jpg&q=75"></div>
 
-卡尼表示，節假日提供了一個放慢腳步、享受與親人相伴，以及銘記 最重要之事 的機會。
+詩人卡森（Anne Carson）獲諾貝爾文學獎。 照片：Associated Press / Christine Olsson
 
-他說，當加拿大人心懷善意時，善意便會增長；當加拿大人團結一致時，團結便會增強。
+詩人卡森（Anne Carson）獲諾貝爾文學獎。
 
-至於英國國王查爾斯三世周五發表了他的第五次圣誕致辭。
+照片：Associated Press / Christine Olsson
 
-查爾斯在致辭中回顧了曾祖父喬治五世1932年在英國廣播公司首次發表的圣誕廣播講話，以此引出核心主題：在瞬息萬變的時代，珍惜讓我們之所以為人的本質。
+這位76歲的詩人、散文家、古典學者及翻譯家，今年 榮獲諾貝爾文學獎 。卡森的作品把古典與當代文學精致結合，看來惟有博學富創意如她，才能把希臘神話，改編成一個同性戀少年公路旅行的故事。
 
-盡管全文沒有直接點名人工智能，但他提醒人們，新科技發展日益迅速，既有帶來巨大福祉的潛力，也可能造成嚴重危害。
+樂隊 Angine de Poitrine
 
-他說，今年在各地訪問中最打動他的，不是寫進電腦代碼或嵌入芯片的東西，而是人們無私的人性。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-tele%2F16x9%2Fadisq-2026-angine-poitrine-rayonnement-international.jpg&q=75"></div>
+
+樂隊 Angine de Poitrine。 照片：Radio-Canada
+
+樂隊 Angine de Poitrine。
+
+來自魁北克的數學搖滾樂隊 Angine de Poitrine ，以微分音結構、奇數拍編曲，以及戴著巨大紙漿面具、黑白圓點服裝的匿名荒誕舞臺形象，在 2026 年席卷全球樂壇。
+
+滑雪運動員 金斯伯里（Mikaël Kingsbury）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Fsports%2F16x9%2Fmikael-kingsbury-retraite-saint-sauveur.JPG&q=75"></div>
+
+滑雪運動員金斯伯里（Mikaël Kingsbury）。 照片：The Canadian Press / Sean Kilpatrick
+
+滑雪運動員金斯伯里（Mikaël Kingsbury）。
+
+照片：The Canadian Press / Sean Kilpatrick
+
+這位自由式滑雪雪上技巧（Moguls）名將今年可說是人生高光之年。除了在四屆冬奧取得共兩金三銀共五枚奧運獎牌外，金斯伯里更 創造了驚人的100場世界賽事冠軍記錄 。這位加國體壇的中流砥柱，今年在家鄉魁北克雪場完成職業生涯的最后一滑后，光榮退休。
+
+宇航員 漢森（Jeremy Hansen）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fessentiels-info%2F16x9%2Fjeremy-hansen-astronaute-agence-spatiale-canadienne-artemis-ii.jpg&q=75"></div><p align="center"><em>宇航員 漢森（Jeremy Hansen）。</em></p>
+
+宇航員漢森（Jeremy Hansen）。 照片：afp via getty images / MIGUEL J. RODRIGUEZ CARRILLO
+
+宇航員漢森（Jeremy Hansen）。
+
+照片：afp via getty images / MIGUEL J. RODRIGUEZ CARRILLO
+
+首位繞過月球往返地球的加拿大太空人 。來自安大略省倫敦市、今年50歲的漢森，今年三月與三名美國宇航員乘坐阿提米絲2號（Artemis II）執行繞月往返任務，成為加拿大人心目中的英雄。
+
+安省 Marineland 的30頭白鯨與4頭海豚
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcyprus-seaworld-sandiego.jpg&q=75"></div><p align="center"><em>白鯨Cyprus。</em></p>
+
+其中一頭運送到去美國后去世的白鯨Cyprus。 照片：SeaWorld San Diego
+
+其中一頭運送到去美國后去世的白鯨Cyprus。
+
+照片：SeaWorld San Diego
+
+由于安大略省主題樂園 Marineland 結業，在一番擾攘后，漁業與海洋部 終批準公園將旗下一共34頭海洋哺乳類動物運 到美國、西班牙等地的五家水族館，希望免過動物要安樂死的命運。
+
+惟經過多番努力后， 最后六頭白鯨與一頭海豚在 轉運后不久死亡 ，令保護動物組織質疑，轉運是否對動物們最好的決定，過程中是否有不足之處。
+
+加拿大第31任總督 阿爾伯（Louise Arbour）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Farbour-presse-parlementaire-carney.JPG&q=75"></div>
+
+加拿大第31任總督阿爾伯（Louise Arbour）。 照片：La Presse canadienne / Keito Newman
+
+加拿大第31任總督阿爾伯（Louise Arbour）。
+
+照片：La Presse canadienne / Keito Newman
+
+于今年6月8日宣誓就任加拿大第31任總督的阿爾伯，擁有深厚的學術、司法、國際刑法與全球人權領導資歷，曾任加拿大最高法院大法官及聯合國相關重要職務。她履新后直言， 自己不是象征式存在 ，會在加拿大民主體制中發揮作用，同時凝聚國家共識。
+
+保守黨黨領 博勵治（Pierre Poilievre）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpierre-poilievre-discours-toronto-economie.JPG&q=75"></div><p align="center"><em>保守黨黨領 博勵治（Pierre Poilievre）。</em></p>
+
+保守黨黨領博勵治（Pierre Poilievre）。 照片：La Presse canadienne / Chris Young
+
+保守黨黨領博勵治（Pierre Poilievre）。
+
+照片：La Presse canadienne / Chris Young
+
+雖然在大選中敗予自由黨的卡尼，與總理一職擦身而過，但這并無阻博勵治在黨內的地位；一月底他在卡爾加里舉行的黨領審查投票中，仍然贏得黨代表的壓倒性支持，輕松保住黨魁一職。及后多場補選中，即使 保守黨表現不佳 ，其地位仍是屹立不倒。
+
+艾伯塔省省長 戴思敏（Danielle Smith）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falberta-premier-danielle-smith.png&q=75"></div>
+
+艾伯塔省省長戴思敏（Danielle Smith）。 照片：(Jeff McIntosh/The Canadian Press)
+
+艾伯塔省省長戴思敏（Danielle Smith）。
+
+照片：(Jeff McIntosh/The Canadian Press)
+
+戴思敏憑借一系列涉及聯邦與省權關系的議題占據全國頭條。她主導推動艾省全民公投，議題涵蓋強化省內主權、保護公共服務以及該省在加拿大聯邦內的未來定位，引發全國廣泛關注與激辯。
+
+盡管 公投結果指向留在加拿大 ，戴思敏亦表示支持艾省繼續成為加拿大一員，但她仍強調在統一的加拿大框架內爭取更強的省自主權。同時間，在加美貿易緊張關系下，她亦與聯邦政府達成共識， 為艾省爭取輸油管 等便利該省能源發展的協議。
+
+加拿大總理 卡尼（Mark Carney）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fentrevue-de-daniel-thibault-avec-le-premier-ministre-du-canada-mark-carney-pour-le-telejournal-18h00-sur-la-photo-mark-carney-en-entrevue-avec-daniel-thibault-photo-prise-dans-ses-bureaux-a-otta-85707.jpg&q=75"></div>
+
+加拿大總理卡尼（Mark Carney）。 照片：Radio-Canada / Ivanoh Demers
+
+加拿大總理卡尼（Mark Carney）。
+
+照片：Radio-Canada / Ivanoh Demers
+
+他年初 在瑞士達沃斯（Davos）世界經濟論壇（World Econimic Forum）上發表的演講 獲國際注目，贏得不少掌聲。 在處理美國貿易戰前，表現亦普遍獲認可。
+
+但在去年大選僅贏得少數政府后，卡尼的自由黨憑借五名 反對黨議員 的 跨黨倒戈 ，并在今年一舉 贏下三場聯邦補選 ，將議席推高至174席，成功翻盤組建多數政府。這是加拿大歷史上首次有聯邦政府在大選之間通過議員倒戈與補選從少數變為多數的事例，此舉雖引發反對黨批評，但確為卡尼推進后續重大立法提供了穩固授權。
+
+曼尼托巴省省長 基紐（Wab Kinew）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fab-kinew-congres-npd-2026.png&q=75"></div>
+
+曼尼托巴省省長基紐（Wab Kinew）。 照片：La Presse canadienne / Darren Calabrese
+
+曼尼托巴省省長基紐（Wab Kinew）。
+
+照片：La Presse canadienne / Darren Calabrese
+
+基紐在2026年繼續保持極高的民意支持率。民調機構 Angus Reid 本月發表民調結果，在眾多省長中，只有基紐獲過半數支持（69%）。
+
+年內他聚焦醫療系統改革、丘吉爾港等重大基建項目，又勇于就加拿大全國政治發聲，如 呼吁聯邦政府廢除《印第安人法》 ，又 批評魁北克的世俗化法案是立法種族主義 ，與魁省省長圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon） 爆發激烈交鋒。
+
+卑詩省前省長 尹大衛（David Eby）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdavid-eby-demission-depute-npd.jpg&q=75"></div>
+
+卑詩省前省長尹大衛（David Eby）。 照片：Radio-Canada / Mike McArthur/CBC
+
+卑詩省前省長尹大衛（David Eby）。
+
+照片：Radio-Canada / Mike McArthur/CBC
+
+尹大衛2026年遭遇 政治生涯的重大滑鐵盧 。由于此前執政僅具一席微弱多數，他突然宣布提前兩年舉行省選，企圖借對手內訌擴大執政優勢。
+
+豈料這政治豪賭適得其反，讓新民主黨賠了夫人，被卑詩省保守黨臨時黨領杜朗恩 （Lorne Doerkson）贏得歷史性多數席位上臺執政，尹大衛領導的新民主黨慘敗下臺，上周他宣布索性辭去省議員一職。
+
+魁北克省前省長 弗雷謝特（Christine Fréchette）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fchristine-frechette-caq-coalition-avenir-quebec-29310.JPG&q=75"></div>
+
+魁北克省前省長弗雷謝特（Christine Fréchette）。 照片：La Presse canadienne / Jacques Boissinot
+
+魁北克省前省長弗雷謝特（Christine Fréchette）。
+
+照片：La Presse canadienne / Jacques Boissinot
+
+在前省長勒戈民調低迷辭職后，弗雷謝特今年四月才披甲上陣接任省長一職，帶領魁北克未來聯盟黨（CAQ）競選。
+
+雖然外界早知CAQ已屬強弩之末 ，不期望弗雷謝特能在短短數月內扭轉頹勢，惟十月魁省大選中，CAQ慘遭史無前例的 毀門 ， 原有79個議席竟落得全軍覆沒的慘敗下場 。雖說弗雷謝特是倒楣執上爛攤子，但連省長本人亦無法留下，一個不留，可說是政治生涯中難以磨滅的污點。
+
+魁北克新任省長 圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fassemblee-nationale-assermentations-conseil-des-ministres-pq-sur-la-photo-paul-st-pierre-plamondon-le-21-octobre-2026_21102026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat0129.jpg&q=75"></div><p align="center"><em>魁北克新任省長圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon）。</em></p>
+
+魁北克新任省長圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon）。 Sur la photo: Paul St-Pierre Plamondon Le 21 octobre 2026_21102026 Photo Sylvain Roy Roussel CBC Radio-Canada assnat0129 照片：Radio-Canada / Sylvain Roy Roussel
+
+魁北克新任省長圣皮埃爾·普拉蒙東（Paul St-Pierre Plamondon）。 Sur la photo: Paul St-Pierre Plamondon Le 21 octobre 2026_21102026 Photo Sylvain Roy Roussel CBC Radio-Canada assnat0129
+
+照片：Radio-Canada / Sylvain Roy Roussel
+
+有人歡喜有人愁，在送走CAQ后，魁人黨（（Parti Québécois, PQ）的圣皮埃爾·普拉蒙東在2026年成為魁北克政壇的最大贏家。在生活成本、醫療、法語文化保護及魁北克主權等議題上，他 率領魁人黨異軍突起 ，在省選中贏得多數席位，成為自1998年以來，主權派政黨首次在魁北克國民議會掌握多數席位。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+
+襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁所有有關方面停止進一步采取軍事行動，并強調古巴民眾一直承受著深重的經濟和人道主義困難。
 
 
 ---
@@ -3708,7 +3776,7 @@ Radio Canada International.
 
 我們失去了一位無所畏懼的人。他不遠萬里來到地球的另一端，來到這里追尋機會——這是我們每個人每天都在爭取的機會，去實現一個我們中有許多人有幸活在其中的夢想。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 
 ---
@@ -4624,11 +4692,43 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 
 ---
+### 卡尼圣誕致辭：頌揚加拿大團結
+
+*2026-12-25 15:27*
+
+卡尼沒有提及一年來加拿大應對的國際局面，只強調加拿大人在有需要時會互助的韌性。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mark-carney-noel-canada-voeux.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼。</em></p>
+
+總理卡尼圣誕致辭。 照片：Radio-Canada
+
+總理卡尼在圣誕節致辭中提醒加拿大人，國家在團結一致時最為強大。
+
+卡尼表示，加拿大人每天都在實踐同情、謙遜與為人服務的價值觀——無論是迎接逃離野火的家庭、幫助無家可歸者，還是投入時間和精力照顧所愛之人。
+
+他說，加拿大人珍視彼此肩負的責任，并深知 團結更強 的道理。
+
+過去一年，加拿大與美國陷入持續的貿易戰，卡尼政府則致力于推動出口多元化，并與歐盟建立更緊密的聯系。
+
+卡尼表示，節假日提供了一個放慢腳步、享受與親人相伴，以及銘記 最重要之事 的機會。
+
+他說，當加拿大人心懷善意時，善意便會增長；當加拿大人團結一致時，團結便會增強。
+
+至於英國國王查爾斯三世周五發表了他的第五次圣誕致辭。
+
+查爾斯在致辭中回顧了曾祖父喬治五世1932年在英國廣播公司首次發表的圣誕廣播講話，以此引出核心主題：在瞬息萬變的時代，珍惜讓我們之所以為人的本質。
+
+盡管全文沒有直接點名人工智能，但他提醒人們，新科技發展日益迅速，既有帶來巨大福祉的潛力，也可能造成嚴重危害。
+
+他說，今年在各地訪問中最打動他的，不是寫進電腦代碼或嵌入芯片的東西，而是人們無私的人性。
+
+
+---
 ### 加拿大及英美兩國敦促以人道理由釋放黎智英
 
 *2026-12-24 16:05*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjimmy-lai-magnat-presse-hong-kong.jpg&q=75"></div><p align="center"><em>《蘋果日報》創辦人黎智英。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jimmy-lai-magnat-presse-hong-kong.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《蘋果日報》創辦人黎智英。</em></p>
 
 因國安法罪名在香港被判刑20年的《蘋果日報》創辦人黎智英，目前正留院治療。 照片：Getty Images / Anthony Kwan
 
@@ -4678,7 +4778,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 *2026-12-23 21:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-trump.png&q=75"></div><p align="center"><em>美國總統特朗普和英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jensen-huang-trump.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國總統特朗普和英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛。</em></p>
 
 美國國會日前一致通過芯片出口管制法案，令總統特朗普被夾在中國與兩院議員之間。 照片：(Evan Vucci/Reuters)
 
@@ -4696,7 +4796,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 此前有報道稱，特朗普及其內閣官員除了為黃仁勛辯護外，更表示愿意向中國出口更多芯片。上周在佛羅里達州舉行的二十國集團（G20）峰會上，特朗普亦被指向中國再次傳達了這一信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-dirigeants-miami-photo-groupe.JPG&q=75"></div><p align="center"><em>二十國集團（G20）峰會。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/g20-dirigeants-miami-photo-groupe.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>二十國集團（G20）峰會。</em></p>
 
 此前有報道稱，美國總統特朗普在上周的二十國集團（G20）峰會上，曾向中國表示愿意出口更多芯片。 照片：Reuters / Jonathan Ernst
 
@@ -4714,7 +4814,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 據中國官方通訊社新華社報道，中國商務部發言人表示，如果美國一意孤行推行出口機制，中方 將堅決采取反制措施，維護自身主權、安全和發展利益 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnvidia-chine-puces-electroniques-contre-mesures.JPG&q=75"></div><p align="center"><em>芯片和中國國旗。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/nvidia-chine-puces-electroniques-contre-mesures.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>芯片和中國國旗。</em></p>
 
 對于美國或收緊芯片出口，中國沒有具體說明將采取甚么報復措施，但外界普遍猜測的一個選項是收緊稀土元素出口。 照片：Reuters / Dado Ruvic
 
@@ -4756,7 +4856,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 *2026-12-23 17:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fguerre-ukraine-frappe-drone.jpg&q=75"></div><p align="center"><em>烏克蘭基輔（Kyiv）遭俄軍空襲后的受損車輛和一棟居民樓。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/guerre-ukraine-frappe-drone.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>烏克蘭基輔（Kyiv）遭俄軍空襲后的受損車輛和一棟居民樓。</em></p>
 
 俄羅斯向烏克蘭發動襲擊，損壞了一棟加拿大政府工作人員居住的大樓，幸所有人員安全。圖為基輔市內受損情況。 照片：afp via getty images / SERHII DILIN
 
@@ -4776,7 +4876,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 在靠近戰爭前線、近幾周遭遇愈發猛烈襲擊的烏克蘭東南部城市扎波羅熱（Zaporizhzhia），襲擊已造成9人死亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Frussian-drone-strike-hit-canadian-diplomatic-housing-in-kyiv.png&q=75"></div><p align="center"><em>工作人員正在清理瓦礫。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/russian-drone-strike-hit-canadian-diplomatic-housing-in-kyiv.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>工作人員正在清理瓦礫。</em></p>
 
 烏克蘭基輔（Kyiv）周三遭俄方打擊，一所幼兒園受損，一名工作人員正在清理幼兒園內的瓦礫。 照片：(Thomas Peter/Reuters)
 
@@ -4792,7 +4892,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 數千名基輔居民在地下地鐵站過夜，躲避俄羅斯的空襲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Frussian-drone-strike-hit-canadian-diplomatic-housing.png&q=75"></div><p align="center"><em>男人從受損房屋旁走過。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/russian-drone-strike-hit-canadian-diplomatic-housing.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>男人從受損房屋旁走過。</em></p>
 
 在俄羅斯對烏克蘭發動襲擊期間，基輔（Kyiv）附近的維什霍羅德（Vyshhorod）鎮一處居民區遭到俄方導彈打擊。 照片： (Valentyn Ogirenko/Reuters)
 
@@ -4813,44 +4913,6 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 俄羅斯國防部周三表示，已在俄羅斯西部多個地區以及克里米亞上空攔截了852架烏克蘭無人機。
 
 烏克蘭和俄羅斯雙方均否認在軍事行動中以平民為目標。
-
-
----
-### 統計局：每五個加拿大人就有一個曾遭歧視
-
-*2026-12-22 21:43*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fimmigration-ceremonie-citoyennete-nouveaux-canadiens-immigrants.JPG&q=75"></div><p align="center"><em>不同族裔的人手持加拿大國旗。</em></p>
-
-加拿大統計局今日發表報告，指2025年約五分之一的15歲及以上加拿大人經歷過歧視或不公平對待。 照片：La Presse canadienne / Sean Kilpatrick
-
-加拿大統計局今日發表報告，指2025年約五分之一的15歲及以上加拿大人經歷過歧視或不公平對待。
-
-照片：La Presse canadienne / Sean Kilpatrick
-
-加拿大統計局今日發表報告，指2025年約五分之一的15歲及以上加拿大人經歷過歧視或不公平對待。除了族裔及膚色外，也有因宗教信仰而受不公平對待。
-
-統計局進行的《加拿大人安全調查》（Survey on Canadians' Safety），揭示了大眾自述的歧視經歷，當中涵蓋了可能未有向當局報告或未構成刑事犯罪的事件。
-
-調查顯示約五分之一的加拿大人（18.9%）在過去12個月內經歷過歧視或不公平對待。當中最主要原因是種族或膚色（40.2%），其次是族裔或文化（24.2%）。
-
-族裔少數群體、原住民和非族裔少數群體且非原住民人士表示遭受歧視和不公平對待的比例，分別為31.4%，為22.8%，為18.6%。
-
-【評論】最高法就世俗法案裁決 律師：但書條款解讀引發侵蝕少數族裔權利擔憂
-
-除了種族、膚色和文化，性別（22.7%）、外表（21.8%）、年齡（15.7%）、宗教（14.6%）甚至是口音（14%）及語言（13.5%）也是被歧視的原因之一。
-
-加拿大女性感到被歧視或遭不公平對待的人輕微較男性為高，分別為20.7%的17.1%。
-
-在性取向上，同性戀和雙性戀人士亦較異性戀人士表達出更常遭歧視的情況（40.3%和17.5%）。
-
-宗教雖然在調查中并非首要被歧視原因，但卻是警方接到仇恨犯罪的重要動機。出于宗教動機的仇恨犯罪數量，已從2019年的613起增至2025年的1115起。
-
-2025年，近半數（45.9%）加拿大猶太人稱遭受過歧視或不公平對待，其中35.6%是出于宗教原因。其他宗教群體如錫克教徒（31.1%）、印度教徒（28.0%）、佛教徒（27.5%）和穆斯林（25.9%）也有錄得遭歧視的情況，較一般人口被歧視的比率為高（18.9%）。
-
-根據2021年人口普查，基督教是加拿大最普遍的宗教信仰，占總人口的53.3%，但基督教徒報告因宗教受歧視的比例較低（2.3%）。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 
 ---
@@ -4928,7 +4990,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 
 ---
@@ -5134,7 +5196,7 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 
 ---
@@ -5248,7 +5310,7 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 
 ---
@@ -5330,7 +5392,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Radio Canada International / Samir Bendjafer
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 
 ---
@@ -5422,7 +5484,9 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+
+襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁所有有關方面停止進一步采取軍事行動，并強調古巴民眾一直承受著深重的經濟和人道主義困難。
 
 
 ---
@@ -5512,7 +5576,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 
 ---
@@ -5626,7 +5690,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 
 ---
@@ -5722,7 +5786,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 照片：Radio-Canada / Statistics Canada/CBC
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 
 ---
@@ -5960,7 +6024,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 
 ---
@@ -6044,7 +6108,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 
 ---
@@ -6121,6 +6185,16 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 他分析說，25%投票希望舉行獨立公投的選民中，有些人是希望能給聯邦政府發出明確的不滿信號 — 估計這個可能占到其中的一半。然后，也有一部分藏著一個心思，就是希望艾省獨立，并且加入美國。所以，從公投數字可以看出來，艾省獨立是不可能的。
 
 他還認為，75%的艾省人投了留在加拿大，很大一部分人有很直覺的愛國主義，對加拿大人身份的認同和自豪，理性的成分真可能比那25%的人少。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fbook.png&q=75"></div>
+
+2008年，老牛出版作品《印第安悲歌》（本人提供） 照片：Radio-Canada
+
+2008年，老牛出版作品《印第安悲歌》（本人提供）
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+
+襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁所有有關方面停止進一步采取軍事行動，并強調古巴民眾一直承受著深重的經濟和人道主義困難。
 
 
 ---
@@ -6244,4 +6318,4 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：Radio-Canada / 本人提供
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>

@@ -150,7 +150,7 @@ Susulan keputusan itu, Ahmad Zahid turut mengumumkan bahawa semua Menteri dan Ti
 
 *2026-12-29 10:37｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-5.36.06-PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-5.36.06-PM.jpeg&q=75"></div>
 
 KUCHING, 29 Dis: Jabatan Pengangkutan Jalan (JPJ) Sarawak menjelaskan tiada pemilik berdaftar tampil menuntut sebuah kereta yang disita, susulan isu berhubung kenderaan berkenaan yang tular di media sosial baru-baru ini.
 
@@ -176,7 +176,7 @@ JPJ Sarawak turut menasihatkan orang ramai supaya tidak membuat spekulasi atau m
 
 *2026-12-29 08:34｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-3.43.12-PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-3.43.12-PM.jpeg&q=75"></div>
 
 （古晋29日讯）古晋东岳观三阶段提升工程进展顺利，其中首两个阶段工程已顺利完成，第三阶段工程目前正稳步推进，预计赶在农历新年前全面竣工，进一步完善道观设施，为推动文化传承及慈善公益活动创造更有利条件。
 
