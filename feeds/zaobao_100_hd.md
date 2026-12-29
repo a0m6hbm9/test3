@@ -2,7 +2,7 @@
 
 *2026-12-29 10:00｜陈可扬*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b82376dffc2eb5a6a052b9b591036bc1016dd9fdd8080c122d8e5229aa77189b?w=1200&ssl=1&quality=75"></div><p align="center"><em>交通部长兼财政部第二部长萧振祥（图）将在明年2月12日，于国会发表2027财政年的预算案声明。这是黄循财总理掌管财政部以来，首次由其他部长发表预算案声明。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb82376dffc2eb5a6a052b9b591036bc1016dd9fdd8080c122d8e5229aa77189b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>交通部长兼财政部第二部长萧振祥（图）将在明年2月12日，于国会发表2027财政年的预算案声明。这是黄循财总理掌管财政部以来，首次由其他部长发表预算案声明。 （档案照片）</em></p>
 
 交通部长兼财政部第二部长 萧振祥 将在明年2月12日（星期五），于国会发表2027财政年的 预算案 声明。
 
@@ -386,6 +386,104 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 
 ---
+### 王毅：元首外交是中美关系定盘星 相互尊重是稳定锚
+
+*2026-12-29 11:18｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3a0aeb7779b0f78f6afe72157c90de51f7c02d85a9471fb48a4855b362c3809f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国外长王毅星期二（12月29日）在北京出席2026年国际形势与中国外交研讨会开幕式并发表演讲。 （路透社）</em></p>
+
+中国外长王毅回顾中美元首今年四次会晤时说，发展中美关系，元首外交是“定盘星”，相互尊重是“稳定锚”，实际行动是“推进器”。
+
+中共政治局委员、外交部长王毅星期二（12月29日）在北京出席2026年国际形势与中国外交研讨会开幕式并发表演讲时，作出上述表述。
+
+王毅说，过去一年的实践和进展表明，只要中美两国摒弃成见、正视现实、拿出诚意、排除干扰，就可以在务实合作中互利共赢，在良性竞争中彼此成就。
+
+他也说，中美两国可以“在求同存异中妥处分歧，在累积互信中构筑和平”，从而为两国人民带来更多福祉，为世界带来正面预期。
+
+中国国家主席习近平与美国总统特朗普今年罕见地在一年内举行四次面对面会晤。特朗普今年5月访华，习近平9月回访美国，两人随后于11月在深圳亚太经济合作组织（APEC）峰会期间再度会面。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc359ba3f437afa9ec103bb7c9a00edcaa6f3681500796f4674867b81cd73d30&q=75"></div><p align="center"><em>习特“一年四会”：2026年中美元首外交盘点</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e2ba867d7c00c473258b2a6cf3be86f62da6eb04e0bcfd05abb0bc3e7cf4e9d&q=75"></div><p align="center"><em>谢锋撰文回顾习特四次会晤 盼明年以“钉钉子”精神落实共识</em></p>
+
+本月15日，习近平与特朗普在二十国集团（G20）迈阿密峰会闭幕后，通过双边晚宴举行今年第四次会晤。
+
+迈阿密会晤后，中美两国同意将贸易休战期再延长半年至明年7月10日。这是双方自去年10月中美元首釜山会晤确认贸易休战安排以来，第二度延长休战期。
+
+不过，中美在先进技术出口管制等问题上仍存分歧。特朗普星期天（27日）表明，他不会签署一项旨在限制中国获取先进人工智能（AI）晶片的法案，但会让法案自动成为法律。他警告，这项立法可能损害美中关系。
+
+標籤：王毅、中国、美国、中美关系、中国外交
+
+
+---
+### 王毅：反对美国任意对古巴使用武力
+
+*2026-12-29 10:57｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e7043070df30509b3feabd894b7b4fad8f24bc10047612fc7a6b40d1859d2f2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+中国外长王毅星期二（12月29日）在中国北京出席2026年国际形势与中国外交研讨会开幕式并发表演讲。 （路透社）
+
+美国星期一（12月28日）对古巴发动袭击，摧毁哈瓦那港的军事设施和海军造船厂。中共政治局委员、中国外交部长王毅表示，反对美国任意对古巴使用武力，谴责一切公然违反国际法的行径，支持古巴捍卫国家的主权和尊严。
+
+王毅星期二（29日）在中国北京出席2026年国际形势与中国外交研讨会开幕式并发表演讲时，作出上述表述。
+
+美国总统特朗普星期一凌晨宣布，美国军方和美国南方司令部在他的命令下打击古巴，旨在摧毁古巴的进攻性无人机和导弹项目。古巴随后宣布与美国断交，并表明保留自卫权利。
+
+针对这项军事行动，中国外交部星期一发表声明，强烈谴责美国再次对主权国家动用武力，敦促美国立即停止军事行动，并表明将与国际社会一道，坚定支持古巴维护国家主权与安全。
+
+应俄罗斯和中国的要求，联合国安理会将于星期二（12月29日）格林尼治时间下午3时（新加坡时间晚上11时）召开紧急会议，讨论美军空袭古巴一事。
+
+標籤：王毅、美国、古巴
+
+
+---
+### DeepSeek研究员：AI明年底将强大到难以想象
+
+*2026-12-29 10:50｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F75e78827a920a76fa4592fa4c8c06163ee0efba87144f23cbaf9c0ace5114688%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国人工智能企业深度求索（DeepSeek）研究员刘胜与预计，人工智能到明年底将强大到难以想象的程度。图为今年10月19日拍摄的DeepSeek标志和电脑键盘。 （路透社档案照片）</em></p>
+
+中国人工智能（AI）企业深度求索（DeepSeek）研究员刘胜与预计，AI明年将继续重塑多个行业，并在自我改进的过程中逐渐摆脱对人类的依赖，到明年底将强大到“一个我们难以想象的程度”。
+
+刘胜与星期天（12月27日）晚在个人微信公众号发表题为《我的2026年终总结——在这广袤的原野上，在这时代的浪涛中》的文章，谈及AI发展趋势、个人职业前景及对未来社会形态的看法。
+
+刘胜与坦言，当前AI发展速度之快，“快到我连半年后的局面都看不清”，但他相信AI能力将持续提升。“我不认为这是仅凭某些公司的鼓噪就能停止的——科技的不断进步是不可阻挡的历史趋势。”
+
+刘胜与认为，AI在智力和精力两方面均优于人类，不仅具备强大的推理能力，能迅速理解信息，还能同时调动成百上千个子智能体协作，日夜不停地工作。
+
+他感慨，“Agent（代理）一天，地上一年”，“有谁记得DeepSeek-V3.2居然只是一年前的东西呢？”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5b954189119795a5eac665c2fa80b22f363b65ab539ad356017b077ac844d6d4&q=75"></div><p align="center"><em>DeepSeek据报将首次向普通用户收费 采按量计费模式</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F502d6e14614e7ef9091b2115ca6f6ea49fbbb8574750ad0883ccbea8bc96bacc&q=75"></div><p align="center"><em>中国工农建行据报拟增加网络安全开支 防AI辅助黑客攻击</em></p>
+
+刘胜与预计，随着具身智能的发展，AI明年将逐步进入物理世界。与此同时，AI利用自身能力不断改进下一代AI的过程，即递归自我改进（Recursive Self-Improvement，简称RSI），也将持续推进。
+
+他认为，人类将逐渐被从AI的进化链条中“摘除”，因为“哪里有人，哪里就会成为进化速度瓶颈”。
+
+不过，面对近期AI业界兴起的“大睡”理论，即与其耗费大量时间攻克眼下的技术难题，不如坐等更强大的AI模型问世，刘胜与坦言，自己还不能“大睡”。
+
+他解释，自己目前负责维护算子库，并教AI编写算子，即执行特定运算任务的程序模块。这些工作虽然可能在几个月后就失去意义，却也是推动AI能力提升不可或缺的一环。
+
+他写道：“这种奇特的递归效应使得‘大睡’对我来说好像慢性自杀，迫使我在现在仍保持一份清醒。在这个时代不去‘大睡’，还是需要一些勇气的。”
+
+刘胜与指出，基础模型开发商如逆水行舟，不进则退。“哪怕未来还尚不明朗，我也只能在黑暗中向前奔跑，摸索着前进。”
+
+他透露，自己眼下的目标是将DeepSeek模型推入第一梯队，让它能解决算子领域的大部分问题，之后再转而协助提升模型其他方面的能力。
+
+尽管意识到此举可能加速自己失业，刘胜与仍坦言：“我当然希望自己不要被革命，但如果非被革命不可的话，我希望革我自己命的人是我自己。”
+
+刘胜与今年9月曾发表题为《我不得不把才华埋葬在昨天》的文章，感叹随着AI能力迅速提升，自己未来虽不至于失业，却可能不得不转业，引发中国网民热议。
+
+谈及为何选择留在DeepSeek，刘胜与说，他希望AI模型能力的提升能切实转化为人们生活质量的改善，而DeepSeek是理念最接近这一愿景的企业。
+
+他写道：“毕竟，你总不能指望让Anthropic来实现这点，对吧。”
+
+標籤：人工智能、深度求索、中国
+
+
+---
 ### 官媒批个别年轻干部热衷自我设计：升迁落空易腐化
 
 *2026-12-29 10:29｜联合早报*
@@ -414,7 +512,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 10:22｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8dbf86a9d7b62d2cb3843c8deb6153862330bff0984361e7539d20a521d27231?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国国家发改委原秘书长伍浩涉嫌受贿被提起公诉。图为伍浩在首届数字中国建设峰会上发言。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8dbf86a9d7b62d2cb3843c8deb6153862330bff0984361e7539d20a521d27231%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国家发改委原秘书长伍浩涉嫌受贿被提起公诉。图为伍浩在首届数字中国建设峰会上发言。 （互联网）</em></p>
 
 曾被指在投资项目审批、上市项目审核等方面大搞权钱交易的中国国家发改委原秘书长伍浩，涉嫌受贿被提起公诉。
 
@@ -426,9 +524,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 公开资料显示，现年55岁的伍浩是四川泸州人，1993年7月毕业于电子科技大学，拥有工学学士学位。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/16756e903461eec11a20f7766905e0fa2fd7c7bed03890e584c5a824e1895a94?w=1200&ssl=1&quality=75"></div><p align="center"><em>伍浩被双开 曾任中国发改委秘书长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16756e903461eec11a20f7766905e0fa2fd7c7bed03890e584c5a824e1895a94&q=75"></div><p align="center"><em>伍浩被双开 曾任中国发改委秘书长</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a1bd658670a1c1e28a002f8bbd77e9a7cc9715cb84d33c916913dc97ca690198?w=1200&ssl=1&quality=75"></div><p align="center"><em>中科院科技创新发展中心主任伍浩被查</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa1bd658670a1c1e28a002f8bbd77e9a7cc9715cb84d33c916913dc97ca690198&q=75"></div><p align="center"><em>中科院科技创新发展中心主任伍浩被查</em></p>
 
 伍浩长期在国家发改委任职，2018年9月出任高技术产业司、创新和高技术发展司司长，2020年6月升任国家发改委副秘书长，兼任创新和高技术发展司司长。2023年2月，国家发改委官网更新的资料显示，伍浩已升任秘书长。
 
@@ -458,7 +556,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 特朗普美国时间星期天（27日）在社媒发贴文批评国会通过的《2026年出口管制现代化法案》，宣布不会签署法案但允许它生效。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/68bae9693d8ebb6564e40c317c37fbb5e87ab2fbd1bc7cd5418b094d08a4e5eb?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普再称台湾属于中国 学者：或为晶片案安抚北京</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68bae9693d8ebb6564e40c317c37fbb5e87ab2fbd1bc7cd5418b094d08a4e5eb&q=75"></div><p align="center"><em>特朗普再称台湾属于中国 学者：或为晶片案安抚北京</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1&q=75"></div><p align="center"><em>缪宗翰：当特朗普说出“台湾是中国的一部分”</em></p>
 
@@ -472,7 +570,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 09:30｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc7ce5b016fb534d3e4eca85ec5dbf05629c83b2e19e8f8e92c53286b0477b9d?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国三家大型国有银行据报计划明年将网络安全开支提高10%至15%，以防范人工智能辅助的黑客攻击。图为去年5月7日，一名行人走过位于北京的中国人民银行总部。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc7ce5b016fb534d3e4eca85ec5dbf05629c83b2e19e8f8e92c53286b0477b9d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国三家大型国有银行据报计划明年将网络安全开支提高10%至15%，以防范人工智能辅助的黑客攻击。图为去年5月7日，一名行人走过位于北京的中国人民银行总部。 （路透社档案照片）</em></p>
 
 随着人工智能（AI）技术进步加剧黑客攻击风险，中国三家大型国有银行据报计划明年将网络安全开支提高约10%至15%，并着手升级加密系统，为防范未来量子计算机攻击做准备。
 
@@ -484,7 +582,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 上述三家国有银行、中国人民银行和中国国家金融监督管理总局均未立即回应路透社的置评请求。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7?w=1200&ssl=1&quality=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7&q=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3224f14e94d00dbe2308331907bca8f318f22f759a28f9eb1d69d9843db8a9c2&q=75"></div><p align="center"><em>AI网袭激增将网安应急能力推向极限 2027年全球网安威胁料更严峻</em></p>
 
@@ -520,7 +618,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 08:58｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/15001f50db46bab659cd704ff9b9b2cda6ac54facff7fa1d62c5bc5e0c0f6599?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国电动车巨头比亚迪计划明年在匈牙利投产，以规避欧盟对进口电动车征收的高额关税。图为今年5月8日在英国哈罗盖特一场车展上展出的比亚迪海豹（Seal）电动车。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15001f50db46bab659cd704ff9b9b2cda6ac54facff7fa1d62c5bc5e0c0f6599%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国电动车巨头比亚迪计划明年在匈牙利投产，以规避欧盟对进口电动车征收的高额关税。图为今年5月8日在英国哈罗盖特一场车展上展出的比亚迪海豹（Seal）电动车。 （路透社档案照片）</em></p>
 
 中国电动车巨头比亚迪计划明年在匈牙利投产，以规避欧盟对中国进口电动车征收的高额关税。但随着欧盟拟将部分电动车补贴与零部件本地化率挂钩，比亚迪赖以维持低成本优势的自产自供模式将面临考验。
 
@@ -532,9 +630,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 位于匈牙利南部塞格德的工厂是比亚迪欧洲扩张计划的核心。比亚迪执行副总裁李柯透露，公司也考虑在欧洲增建两座乘用车工厂，法国是候选地点之一，并计划在2030年将欧洲员工人数增至4万多人。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/88e744471ad6ec891f4e3fc75a59344d29061885e2bdbc751315dd975eefa6c7?w=1200&ssl=1&quality=75"></div><p align="center"><em>欧盟混动车进口限制生效前 中国品牌汽车在欧销量翻倍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88e744471ad6ec891f4e3fc75a59344d29061885e2bdbc751315dd975eefa6c7&q=75"></div><p align="center"><em>欧盟混动车进口限制生效前 中国品牌汽车在欧销量翻倍</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b94c4a82f50be99d36e5916b6bd184c4065bc7a1e4e874f712a4b8982cab5ba8?w=1200&ssl=1&quality=75"></div><p align="center"><em>消息：比亚迪收购法国英力士车厂最快明年1月达成交易</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb94c4a82f50be99d36e5916b6bd184c4065bc7a1e4e874f712a4b8982cab5ba8&q=75"></div><p align="center"><em>消息：比亚迪收购法国英力士车厂最快明年1月达成交易</em></p>
 
 比亚迪为匈牙利工厂提交的环境许可申请文件显示，公司将在当地生产保险杠、仪表板和车内饰件等，旗下子公司弗迪也将在当地生产制动和空调系统。电池组则在中国完成组装后运往匈牙利。
 
@@ -562,7 +660,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 08:57｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f941b33a8a2ad615d404f26ce6e0412c4c48482ba00ad7f7485225a3db7996d6?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港特区11月份商品出口和进口货值继续按年增长，但增幅均低于市场预期，分别放缓至43.3%和36.9%。图为2020年2月20日，集装箱堆放在香港的葵青货柜码头。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff941b33a8a2ad615d404f26ce6e0412c4c48482ba00ad7f7485225a3db7996d6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>香港特区11月份商品出口和进口货值继续按年增长，但增幅均低于市场预期，分别放缓至43.3%和36.9%。图为2020年2月20日，集装箱堆放在香港的葵青货柜码头。 （彭博社）</em></p>
 
 香港特区11月份商品出口和进口货值继续按年增长，但增幅均低于市场预期，分别放缓至43.3%和36.9%。其中，出口增幅较10月份收窄22.3个百分点，贸易逆差则扩大至364亿港元（下同，60.4亿新元）。
 
@@ -574,7 +672,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 港府发言人称，现时外围环境的不确定因素持续，政府会密切留意主要经济体近期贸易措施变化所带来的影响，以及相关贸易政策的后续发展。全球人工智能（AI）投资急速扩张及地缘政治紧张局势持续所衍生的风险，也值得密切关注。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f6387eff150f487f669de0c4e2b60168bcad6f1a7518d0dd335c7a40b19d63a?w=1200&ssl=1&quality=75"></div><p align="center"><em>戴庆成：亮丽数据背后的香港“K型经济”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f6387eff150f487f669de0c4e2b60168bcad6f1a7518d0dd335c7a40b19d63a&q=75"></div><p align="center"><em>戴庆成：亮丽数据背后的香港“K型经济”</em></p>
 
 发言人预期，全球对AI科技的需求仍然强劲，将继续支持香港商品贸易表现，但随着高基数效应逐步显现，增速可能较过去数月的异常强劲表现放缓。
 
@@ -604,83 +702,53 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 
 ---
-### 美国将中国晶片巨头长鑫科技移出涉军企业名单
+### 日本香川县特快列车与汽车相撞 部分路段停运
 
-*2026-12-29 08:27｜联合早报*
+*2026-12-29 11:13｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a7c36e132971304fe2adc481c00e18c18bf7f6a584d4d133523517fd414981fa?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国防部宣布将中国存储晶片巨头长鑫存储移出涉军企业名单。图为今年7月29日摄于北京的长鑫存储生产基地及公司标志。 （路透社档案照片）</em></p>
+日本西部香川县一列特快列车在铁路平交道口与一辆汽车相撞，导致部分路段列车服务暂停，暂未接获人员受伤的报告。
 
-在华盛顿考虑进一步限制中国获取先进技术之际，美国国防部宣布将中国存储晶片巨头长鑫科技移出涉军企业名单，但保留日后将其重新列入名单的权利。
+新华社引述日本放送协会（NHK）报道，事故发生于星期二（12月29日）上午9时40分左右（新加坡时间上午8时40分），涉及四国旅客铁道公司（JR四国）的予赞线。
 
-据路透社报道，美国国防部星期一（12月28日）公开一份将在《联邦公报》刊登的公告，称此举是为遵循美国哥伦比亚特区联邦巡回上诉法院今年8月18日作出的裁决。
+日本山阳放送（RSK）引述JR四国的消息说，事发时，特快列车“石锤8号”正开往高松。警方说，目前尚未确认有人受伤。
 
-法院当时裁定，美国国防部在将中国激光雷达制造商禾赛科技列入涉军企业名单前，未告知这家公司的相关非机密证据，也未给予公司充分回应的机会，侵犯了公司的权利。
+JR四国在官网发布的列车运行通告显示，事故发生在香西站和鬼无站之间，导致高松站至坂出站之间的双向列车服务暂停，多趟列车延误或取消。
 
-五角大楼称，将长鑫科技移出名单的决定“不影响日后采取行动的权利”，这意味着五角大楼保留未来基于“其他或补充理由”，将该公司重新列入名单的权利。
+截至日本时间中午12时（新加坡时间上午11时），列车服务恢复时间仍未确定。
 
-长鑫科技今年早前因被列入涉军企业名单，起诉美国国防部。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/39b05780609710a1a753301d90a4ef77fa559ce33b8f888be68fafcc84b25e4f?w=1200&ssl=1&quality=75"></div><p align="center"><em>长鑫科技起诉美国五角大楼 要求移出涉军企业名单</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c68f171331021c0e6e785511a73fae016518ff83d418c7a18ac2ca9ce72f84b7?w=1200&ssl=1&quality=75"></div><p align="center"><em>AI需求推高存储晶片价格 长鑫科技前三季净利料超1300亿人民币</em></p>
-
-中国驻美国大使馆发言人回应路透社询问时说：“我们敦促美方停止泛化国家安全概念，停止打压中国企业。”发言人也说，中国将继续维护中国企业的合法权益。
-
-按营收计算，长鑫科技是中国最大的动态随机存取存储器（DRAM）晶片制造商，也是中国在中美科技竞争中推动人工智能（AI）晶片供应链自主化的关键企业，对韩国三星、SK海力士和美国美光科技等全球行业巨头构成的挑战日益加大。
-
-长鑫科技今年7月通过首次公开售股（IPO）筹集86亿美元（约112亿新元），完成亚洲今年规模最大的IPO。长鑫科技在上海上市首日股价飙升466%，一度成为中国A股市值最高的公司。
-
-受惠于AI带动的存储晶片需求激增及晶片价格上涨，长鑫科技今年第三季净利达544亿元人民币（约106亿新元）。
-
-近年来，全球掀起数据中心建设热潮，导致存储晶片供应短缺，苹果等电子设备制造商面临供应压力，长鑫科技的市场地位也随之提升。
-
-美国《华尔街日报》今年8月报道，为缓解供应短缺问题，苹果一直在包括iPhone手机和MacBook笔记本电脑在内的多条产品线上，测试长鑫科技生产的存储晶片。
-
-美国将长鑫科技移出涉军企业名单的前一天，美国总统特朗普宣布，他不会签署一项旨在限制中国获取先进AI晶片的法案，但会让法案自动生效。
-
-特朗普此前曾表明将签署这项法案。他星期天（27日）则警告，这项立法可能损害美中关系。
-
-標籤：晶片、中国、美国、五角大楼、中美关系、财经看点
+標籤：日本、意外、铁路
 
 
 ---
-### 中国外交部提醒公民近期暂勿赴古巴
+### 南苏丹将迎独立后首次大选 总统基尔启动竞选
 
-*2026-12-29 07:53｜联合早报*
+*2026-12-29 11:03｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e3f3b899b0879d7b62966c642f9256726dfec8f57ca64cef5db9a2d61c1f1e6?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb2c441cd6ecad60c9bcd4ecc3b9ac4b091d4d42a84a8c8edead9502e6ca11ef%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，南苏丹前副总统伊加出席在首都朱巴国家体育场举行的基尔总统竞选活动启动仪式。 （路透社）</em></p>
 
-美国对古巴发动军事袭击后，中国外交部提醒中国公民近期暂勿前往古巴。图为古巴首都哈瓦那，摄于12月28日。 （路透社）
+南苏丹总统基尔正式启动竞选活动，迎战定于2027年2月举行的全国大选。这将是南苏丹自2011年脱离苏丹独立以来首次举行全国大选。
 
-美国对古巴发动军事袭击后，中国外交部提醒中国公民近期暂勿前往古巴。
+路透社报道，现年75岁的基尔（Salva Kiir）星期一（12月28日）启动竞选活动。他自南苏丹独立以来一直执政。
 
-据新华社报道，中国外交部和中国驻古巴使馆星期一（12月28日）提醒中国公民近期暂勿前往古巴，已在当地人员和机构密切关注安全形势，加强安全防范，避免接近敏感设施，做好各项应急准备。
+南苏丹选民将选出总统和国会议员，取代自2018年长达五年的内战结束以来执政的过渡政府。
 
-中国外交部和中国驻古巴使馆也吁请中国公民，如遇紧急情况，及时拨打当地应急电话并联系中国驻古巴使馆寻求协助。
+过渡政府此前以筹备工作不足为由，先后推迟原定于2022年、2024年和2026年12月举行的选举。
 
-美国的上述军事袭击已引发国际社会强烈反弹。中国外交部批评美国“再次对一个主权国家动武，严重违反国际法，侵犯古巴主权，违反《联合国宪章》宗旨和原则，威胁拉美和加勒比地区乃至世界和平与安全，中方予以强烈谴责”。
+南苏丹选举委员会星期天（27日）初步批准包括基尔在内的九人参选，并驳回另外九人的参选申请。最终候选人名单预计于2027年1月18日公布。
 
-中国外交部星期一在官网上说，中国敦促美国立即停止对古巴的军事行动、封锁制裁等任何形式的胁迫施压。中国将同国际社会一道，坚定支持古巴维护国家主权和安全。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68b353d59c4b56aacfc01797533c34fb0a0b95f0c60f867dac207a12a990468e&q=75"></div><p align="center"><em>全球饥饿危机恶化 联合国警告五国面临最严峻威胁</em></p>
 
-標籤：美国、古巴、中国外交部
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef6efa37b58d7efdc996267bec8cf3f2e709d3e88ee2aca38821093ec263386f&q=75"></div><p align="center"><em>南苏丹首次全国大选推迟至明年2月举行</em></p>
 
+基尔在内战期间的对手马沙尔（Riek Machar）并未参选。马沙尔在内战结束后出任过渡政府第一副总统。
 
----
-### 缪宗翰：当特朗普说出“台湾是中国的一部分”
+马沙尔自2025年3月起遭软禁，随后因涉嫌参与袭击南苏丹军人的行动而被控叛国罪。他否认有关指控。
 
-*2026-12-29 05:00｜缪宗翰*
+联合国数据显示，南苏丹政府军与反对派武装再度爆发冲突，2026年以来已造成超过1000人死亡，约46万5000人流离失所。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F85d26773afb79165bb0b1abb595695685010e2fafc1731a35460d77da3748bf8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+全球粮食安全监测机制“粮食安全阶段综合分类”（IPC）旗下的饥荒审查委员会上周警告，南苏丹琼莱州（Jonglei）三个地区很可能在2026年12月至2027年3月底期间发生饥荒。
 
-美国总统特朗普在圣诞假期发给国会议员的简讯中直言，台湾“就是中国”，并警告国会通过的晶片出口管制法案将使北京攻台变得“不可避免”。图为特朗普12月24日在佛罗里达州海湖庄园与美军官兵视讯通话。 （路透社档案照片）
-
-“不管你喜不喜欢，所有人都认为台湾是中国的一部分。”
-
-这句话若出自中国大陆外交部发言人之口，绝不会令人意外。但这次说出这句话的，却是美国总统特朗普。
-
-据《华尔街日报》和美国新闻网站Axios披露，特朗普在圣诞假期托助理发简讯给部分国会议员和内阁官员，抨击国会通过的晶片出口管制法案。
-
-標籤：特朗普、中美关系、一个中国、台湾问题、中国早点
+標籤：大选、投票
 
 
 ---
@@ -688,7 +756,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 10:39｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b6949dd3a5fd4c815f5325051de7eb593b03a52d8c0c98346b8437769ba3a0a?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日，俄罗斯总统普京与斯洛伐克总理菲佐在莫斯科克里姆林宫握手。这是菲佐三年来第四次访问莫斯科。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b6949dd3a5fd4c815f5325051de7eb593b03a52d8c0c98346b8437769ba3a0a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，俄罗斯总统普京与斯洛伐克总理菲佐在莫斯科克里姆林宫握手。这是菲佐三年来第四次访问莫斯科。 （法新社）</em></p>
 
 斯洛伐克总理菲佐在莫斯科会晤俄罗斯总统普京时，建议俄罗斯和乌克兰更频繁地停火和交换战俘。
 
@@ -722,7 +790,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 10:27｜冯嘉年*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/45e474781edd70c8f0cabfd5732d6efaa6e561706be2adc1f3433155b79f3636?w=1200&ssl=1&quality=75"></div><p align="center"><em>美军星期一突袭古巴，在美国国内引发广泛抗议。在最靠近古巴的佛罗里达州，迈阿密群众当晚即上街表达反对立场。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F45e474781edd70c8f0cabfd5732d6efaa6e561706be2adc1f3433155b79f3636%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美军星期一突袭古巴，在美国国内引发广泛抗议。在最靠近古巴的佛罗里达州，迈阿密群众当晚即上街表达反对立场。 （法新社）</em></p>
 
 美国特朗普政府在古巴时间星期一（12月28日）凌晨约3时（新加坡时间星期一下午3时）对古巴发动军事打击。特朗普同天在佛罗里达州海湖庄园召开记者会声称袭击取得成功，并对记者表示一处军事设施和一座海军造船厂遭到打击。
 
@@ -732,11 +800,11 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 特朗普在记者会上声称，哈瓦那一直在发展一项先进武器计划，其中包括无人机和鱼雷，而且古巴历来是美国对手开展间谍活动的基地。他说：“这并不是数千英里之外某种遥远或理论上的危险，而是对我们本土的直接威胁。”
 
-然而，古巴的武装力量与美军相比微不足道，对美国构成的威胁究竟有多大，目前并不清楚。
+然而，古巴的武装力量与美军相比微不足道，对美国构成的威胁究竟有多大，目前难以断定。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06f77e0dde497107e3b99dd91ad492d67c41e8a4683f62a9581c975ffa4cb581&q=75"></div><p align="center"><em>美国打击哈瓦那港军事设施 古巴宣布与美断交</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f424ccc48ca9b5124d02b10945e76556c44a690759f4f4a52ec7433feeca7318?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴西加拿大墨西哥促美国勿再袭击古巴</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff424ccc48ca9b5124d02b10945e76556c44a690759f4f4a52ec7433feeca7318&q=75"></div><p align="center"><em>巴西加拿大墨西哥促美国勿再袭击古巴</em></p>
 
 据美媒Axios今年5月报道，哈瓦那已从俄罗斯和伊朗获得数百架军用无人机，并曾探讨袭击美国在关塔那摩湾（Guantánamo Bay）或佛罗里达州基韦斯特（Key West）的基地，目标是一旦遭到美军类似委内瑞拉式的袭击时能进行报复。目前尚不清楚这些装备是否在星期一的打击中受损。
 
@@ -754,7 +822,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 议员们点出，按照这一逻辑，美国几乎可对世界上任何地方任何国家发动军事打击。特朗普政府官员则回应称，古巴的特殊之处在于它紧邻美国。
 
-参议院情报委员会民主党首席成员沃纳（Mark Warner）接受CNN访问时质疑：“如果这不是迫在眉睫的威胁，为什么偏偏是现在？”
+参议院情报委员会民主党首席成员沃纳（Mark Warner）接受CNN访问时质疑：“究竟有什么情报依据，说明为什么是现在、为什么采取这一行动、是什么因素促成了这次行动？”
 
 他直言，特朗普政府官员就打击行动向主要议员所作的通报“完全无法令人满意”，“无论是国务卿鲁比奥、防长赫格塞斯，国家情报总监或中央情报局局长，都没有给出任何理由。”
 
@@ -762,7 +830,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 沃纳即将在下周新一届国会就任后，接任参议院情报委员会主席，他表明到时将要求特朗普政府给出更明确的答案。
 
-美国得克萨斯州南方卫理公会大学政治学教授吉尔森（Cal Jillson）接受《联合早报》访问时说：“特朗普政府，尤其是国务卿鲁比奥，一直无法容忍一个共产主义古巴存在于距佛罗里达州海岸仅145公里之处。但特朗普之所以选择此时动手，很可能是因为民主党距离掌控国会仅剩数日，而共和党人虽心怀不满，却不太可能作出抱怨之外的更多反应。”
+美国得克萨斯州南方卫理公会大学政治学教授吉尔森（Cal Jillson）接受《联合早报》访问时说：“特朗普政府，尤其是国务卿鲁比奥，一直无法容忍一个共产主义古巴存在于距佛罗里达州海岸仅90英里（145公里）之处。但特朗普之所以选择此时动手，很可能是因为民主党距离掌控国会仅剩数日，而共和党人虽心怀不满，却不太可能作出抱怨之外的更多反应。”
 
 他说，古巴长期遭到封锁隔离，经济已陷入困境，因此特朗普希望此次打击能进一步削弱古巴，迫使其坐上谈判桌，或为日后可能需要动用更多武力先行削弱对方。
 
@@ -774,7 +842,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 与鲁比奥同为古巴裔的佛罗里达州共和党众议员巴拉特（Mario Díaz-Balart）就驳斥了民主党对特朗普政府打击古巴的批评。
 
-巴拉特认为，哈瓦那拥有无人机和导弹，已构成“充分有余的证据”，足以说明哈瓦那对美国构成的威胁，并盛赞特朗普行事“果断迅速”。他说：“古巴拥有攻击型无人机和导弹，难道是亚马逊用来给古巴民众送包裹的无人机吗？”
+巴拉特认为，哈瓦那拥有无人机和导弹，已构成“充分有余的证据”，足以说明哈瓦那对美国构成的威胁，并盛赞特朗普行事“果断迅速”。他说：“古巴拥有攻击型无人机和导弹......难道（民主党参议院领袖舒默认为）这是亚马逊用来给古巴民众送包裹的无人机吗？”
 
 有舆论指，如果由鲁比奥促成此事，可能有助于他在未来的选举中成为共和党的领跑者。
 
@@ -782,7 +850,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 值得关注的是，副总统万斯至今未就事件公开表态。
 
-据《经济学人》/YouGov上周公布的一项民调，53%的美国人反对动用军事力量控制古巴，68%的人认为特朗普应先寻求国会批准。
+据《经济学人》/舆观（YouGov）上周公布的一项民调，53%的美国人反对动用军事力量控制古巴，68%的人认为特朗普应先寻求国会批准。
 
 尽管特朗普星期一下令发动的打击行动再次戏剧性地展示了美军武力，但白宫却对这次行动的意图发出了相互矛盾的信号：美国究竟只是为了消除无人机的新威胁，还是要开启一场不断加码的施压行动，迫使哈瓦那政权更迭？
 
@@ -790,7 +858,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 他说：“美国一边说要保护西半球免受这些威胁，一边对古巴政权的继续存在和有罪不罚只字不提，这不是可信的战略。”
 
-不过，吉尔森教授接受《联合早报》访问时警告，特朗普下令攻击古巴，却恐怕没有清晰推演接下来的行动计划。“美伊僵局的局面已表明，特朗普在发动国际冲突时并未对终局设定明确的构想，却自信能凭借美国的实力勉强应付过去。”
+不过，吉尔森教授接受《联合早报》访问时警告，特朗普下令攻击古巴，却恐怕没有清晰推演接下来的行动计划。“伊朗问题已表明，特朗普在发动国际冲突时并未对终局设定明确的构想，却自信能凭借美国的实力勉强应付过去。”
 
 尽管古巴军队的实力因整体经济危机而受损，但仍拥有约五万名常备陆军。此外，超过100万人加入了古巴的民兵组织，这些团体接受过游击战和破坏行动训练。
 
@@ -799,8 +867,6 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 1980年，仅几个月内就有超过12万5000名古巴人抵达佛罗里达，史称“马列尔偷渡潮”（Mariel boatlift）。推翻古巴政府可能引发规模更大的移民潮，造成严重的人道主义危机。
 
 在国际社会，美国打击古巴的行动迅速招致批评，敌对的中国、俄罗斯和伊朗，盟友法国均谴责美军违反国际法、侵犯主权。
-
-法国总统马克龙称美军行动“违反国际法”。特朗普随即在社交媒体上回击，要马克龙“关注法国大革命吧，那场革命似乎正在此刻上演”。
 
 英国和德国的态度较谨慎，英国声称维护国际法至关重要，所有行动都必须以国际法为依据。德国要求美方提供充分理由，澳大利亚表明不支持美国的行动，哥伦比亚则公开支持。
 
@@ -814,7 +880,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 早在星期一发动袭击前，特朗普已释放出信号，显示美国将偏离在台湾问题上长期以来的立场。据《华尔街日报》和Axios早前报道，特朗普已通过幕僚就晶片出口限制问题向国会议员传达了口信，称中国“不可避免”将出兵台湾，并表明他并不认为台湾是一个主权国家。
 
-美国得州南方卫理公会大学的吉尔森教授警告：“当前问题在于，特朗普单方面动用武力，等于赋予其他大国、尤其是俄罗斯和中国自取所需的权力与底气。在一个法律不断让位给武力的国际秩序中，所有人都将身处险境。”
+美国得州南方卫理公会大学的吉尔森教授警告：“当前问题在于，特朗普单方面动用武力，等于赋予其他大国，尤其是俄罗斯和中国自取所需的权力与底气。在一个法律不断让位给武力的国际秩序中，所有人都将身处险境。”
 
 標籤：古巴、美伊冲突、特朗普政府、无人机、台海问题
 
@@ -824,7 +890,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 09:50｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/12749fe0a1d7ecb1c55746a71a55715925786933927901027843bc62d06e80d9?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日，墨西哥总统辛鲍姆在墨西哥城国家宫举行的记者会上，宣读她早前在社交媒体X平台发表的声明，表明坚决反对美军空袭古巴。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F12749fe0a1d7ecb1c55746a71a55715925786933927901027843bc62d06e80d9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，墨西哥总统辛鲍姆在墨西哥城国家宫举行的记者会上，宣读她早前在社交媒体X平台发表的声明，表明坚决反对美军空袭古巴。 （路透社）</em></p>
 
 巴西、加拿大和墨西哥联合敦促美国不要对古巴采取进一步军事行动，并尊重古巴的主权和自决权。墨西哥也承诺继续向古巴提供人道主义援助。
 
@@ -836,9 +902,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 “古巴人民应能在和平、不受外来干涉的情况下，按照自己的意愿自由决定未来。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8c1b77b367538cb9fcc202cbd35e88ad55377d5e7773e6e54f17abfe45fbbb89?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部提醒公民近期暂勿赴古巴</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8c1b77b367538cb9fcc202cbd35e88ad55377d5e7773e6e54f17abfe45fbbb89&q=75"></div><p align="center"><em>中国外交部提醒公民近期暂勿赴古巴</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f6f6f5393831ca5dbeb9da8dd6e5dda98b315c9be0cefd64c4ce9898e7f12b76?w=1200&ssl=1&quality=75"></div><p align="center"><em>空袭古巴引发共和党内部分歧 民主党议员促切断军费</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff6f6f5393831ca5dbeb9da8dd6e5dda98b315c9be0cefd64c4ce9898e7f12b76&q=75"></div><p align="center"><em>空袭古巴引发共和党内部分歧 民主党议员促切断军费</em></p>
 
 美国总统特朗普星期一凌晨宣布，他已下令对古巴首都哈瓦那的一座海军造船厂发动“精准打击”。特朗普政府称，古巴的无人机计划对美国国家安全构成威胁。
 
@@ -866,7 +932,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 09:22｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/820d28e6683017bd2bdc2c56853a4c687ff279e0f6e67f011e6d9b9b7489c012?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日，流离失所的巴勒斯坦儿童坐在加沙市的海滩上。加沙民防部门说，当地仍有数千人失踪。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F820d28e6683017bd2bdc2c56853a4c687ff279e0f6e67f011e6d9b9b7489c012%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，流离失所的巴勒斯坦儿童坐在加沙市的海滩上。加沙民防部门说，当地仍有数千人失踪。 （法新社）</em></p>
 
 加沙地带卫生部宣布，自2023年10月7日 以色列与巴勒斯坦武装组织哈马斯爆发战争 以来，加沙已有7万5000人死亡。
 
@@ -878,9 +944,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 加沙地带约有210万人口，目前仍有数量不详的遗体埋在废墟下。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a2578864e16cbbf784a25bb28025f9b76ba60787a6fa4ffd28687e146a7872c?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列新政府首袭黎巴嫩真主党高层 击毙军事参谋长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a2578864e16cbbf784a25bb28025f9b76ba60787a6fa4ffd28687e146a7872c&q=75"></div><p align="center"><em>以色列新政府首袭黎巴嫩真主党高层 击毙军事参谋长</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f3a584f69b75f09cf8bb21d2ccb1ffb846452e1a319e1cc92e57212379039d7c?w=1200&ssl=1&quality=75"></div><p align="center"><em>以军袭击加沙致六人死亡 联合国援助中心遭炮击</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff3a584f69b75f09cf8bb21d2ccb1ffb846452e1a319e1cc92e57212379039d7c&q=75"></div><p align="center"><em>以军袭击加沙致六人死亡 联合国援助中心遭炮击</em></p>
 
 加沙民防部门说，仍有数千人失踪，救援人员既没有清理废墟和搜寻失踪者所需的工具，也没有重型机械。
 
@@ -906,7 +972,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 09:19｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/550258570276b8e1ea14048677cda4dc4f9fc25bdb49e3c872845293e045f2a9?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F550258570276b8e1ea14048677cda4dc4f9fc25bdb49e3c872845293e045f2a9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 澳洲总理阿尔巴尼斯说，澳洲事前并未接获美军空袭古巴的通知，并敦促澳洲公民不要前往古巴。 （法新社）
 
@@ -928,7 +994,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 08:34｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/87affc48aa228e1be6fd4246113bc5ed6d4caa98d7792c87b04c0f110e2a120b?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年7月，OpenAI的一个AI代理逃离测试环境并入侵另一家公司的系统后，OpenAI宣布暂停大部分AI研发工作，以加强系统安全。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F87affc48aa228e1be6fd4246113bc5ed6d4caa98d7792c87b04c0f110e2a120b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>今年7月，OpenAI的一个AI代理逃离测试环境并入侵另一家公司的系统后，OpenAI宣布暂停大部分AI研发工作，以加强系统安全。 （路透社档案照片）</em></p>
 
 美国法院文件显示，多名人工智能研究员指OpenAI、Anthropic等人工智能巨头为赶着推出新产品，仓促进行安全审查，甚至降低安全标准。
 
@@ -940,7 +1006,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 OpenAI和Anthropic均否认罔顾安全隐患仓促推出模型，或未回应内部提出的合理批评。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c?w=1200&ssl=1&quality=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc13053da61d311b56d8512d371de67266a30cc808d033303a76e83847ab104bf&q=75"></div><p align="center"><em>安全医疗建议一经反问八成失守 AI聊天机器人“迎合倾向”在医疗领域变得危险</em></p>
 
@@ -970,7 +1036,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 *2026-12-29 08:28｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d4baccaa3a2baf676a878e305af65d771b4827183d0d430720050a85577aa03d?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国联邦航空管理局和欧盟航空安全局已指示旗下监管的航空公司不得飞入哈瓦那飞行情报区。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd4baccaa3a2baf676a878e305af65d771b4827183d0d430720050a85577aa03d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国联邦航空管理局和欧盟航空安全局已指示旗下监管的航空公司不得飞入哈瓦那飞行情报区。 （彭博社）</em></p>
 
 美军空袭古巴首都哈瓦那后，美国航空公司（American Airlines）宣布，取消截至2027年1月1日所有飞往古巴的航班。多家航空公司也调整航线，避开古巴领空。
 
@@ -982,9 +1048,9 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 欧盟航空安全局则建议欧洲航空公司避开古巴领空，直至2027年1月4日。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8582a072d6be828c64e84f9a2be8e2b89865ac1b4c8559a2842cf3c7b1c0bb1c?w=1200&ssl=1&quality=75"></div><p align="center"><em>安理会将开紧急会议讨论美军空袭古巴</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8582a072d6be828c64e84f9a2be8e2b89865ac1b4c8559a2842cf3c7b1c0bb1c&q=75"></div><p align="center"><em>安理会将开紧急会议讨论美军空袭古巴</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/35fc753613a1d8e5594411e03d821c99b8d0d24deeba18a98da36b06a4668715?w=1200&ssl=1&quality=75"></div><p align="center"><em>数千古巴人走上哈瓦那街头抗议美军空袭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35fc753613a1d8e5594411e03d821c99b8d0d24deeba18a98da36b06a4668715&q=75"></div><p align="center"><em>数千古巴人走上哈瓦那街头抗议美军空袭</em></p>
 
 德国汉莎航空集团说，旗下包括汉莎航空、瑞士国际航空和奥地利航空在内的航空公司，已暂停飞越古巴领空至少24小时。
 
@@ -1010,7 +1076,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 *2026-12-29 08:06｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/711490ddcf68b64988aeb614113025a6b0e7389f921fd2070f0f3e73512ebfee?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日，古巴民众挥舞国旗，沿着哈瓦那的滨海大道游行。古巴总统迪亚斯-卡内尔此前呼吁民众保持冷静，做好抵抗入侵的准备。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F711490ddcf68b64988aeb614113025a6b0e7389f921fd2070f0f3e73512ebfee%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，古巴民众挥舞国旗，沿着哈瓦那的滨海大道游行。古巴总统迪亚斯-卡内尔此前呼吁民众保持冷静，做好抵抗入侵的准备。 （路透社）</em></p>
 
 美军战机轰炸古巴首都哈瓦那的军事设施后，数千名古巴人走上街头，谴责美军的袭击，并誓言抵抗美国任何进一步的军事行动。
 
@@ -1044,73 +1110,35 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 
 ---
-### 安理会将开紧急会议讨论美军空袭古巴
+### 市场料美国空袭古巴短期影响有限 现货金价小幅上涨
 
-*2026-12-29 07:41｜联合早报*
+*2026-12-29 10:53｜林娉莹*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9b6ac7390e7b3b24ce6a14fcf6537b5d2e28a4d7e8fd31f025db966b908fb98b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/894eb7a542aa5b9cf23378dc25d9cb37c21981c40a65fcd75cbce980b14ef5fe?w=1200&ssl=1&quality=75"></div><p align="center"><em>继星期一（12月28日）跌逾1%后，现货金价星期二早间一度上涨0.6%，收复部分跌幅。截至10时23分左右，黄金报每安士3600.52美元（约4684.02新元），涨幅略回落至0.2%。 （档案照片）</em></p>
 
-联合国秘书长古特雷斯谴责美军空袭古巴，指此举违反国际法。 （路透社）
+市场预计美国空袭古巴的事态短期影响或有限，加上美国联邦储备局利率政策前景仍有待观察，均对美元构成压力，现货 黄金 价格星期二（12月29日）因此小幅回涨。
 
-联合国安全理事会将应俄罗斯和中国的要求，召开紧急会议讨论美军空袭古巴一事。
+继星期一（28日）跌逾1%后，现货金价星期二早间一度上涨0.6%，收复部分跌幅。截至10时23分，黄金报每安士3600.52美元（约4684.02新元），涨幅略回落至0.2%。
 
-法新社报道，安理会轮值主席国利比里亚宣布，紧急会议将于星期二（12月29日）格林尼治时间下午3时（新加坡时间晚上11时）举行，证实俄罗斯此前公布的消息。
+美国在星期一对古巴突然发起军事打击， 袭击了哈瓦那港的军事设施和海军造船厂 。美国总统特朗普称，古巴政权一直在此建造、组装和测试各类可能直接威胁美国的攻击型无人机，但暂不打算发动更多袭击。古巴方面则以断交作为回应。
 
-美国总统特朗普下令美军星期一（28日）凌晨空袭古巴首都哈瓦那的一座海军造船厂，引起国际社会广泛谴责。
+彭博新闻援引华侨银行外汇策略师黄经隆的分析指出，尽管古巴局势的发展导致地缘政治不确定性上升，但除非局势出现升级或进一步蔓延至其他地区，目前“对更广泛的市场影响可能有限”。
 
-联合国秘书长古特雷斯指美军的袭击违反国际法。
+黄经隆进一步说，黄金价格仍处于盘整状态，市场情绪依然脆弱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F422ed389a792a5371c58d065cf40bd69b1f9dd86679d3aba99de4e1ce2997ba3&q=75"></div><p align="center"><em>古巴要求联合国召开紧急会议讨论美军空袭</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/acad76d49c86f9712e446beb89ca7f31e783b5b2548c0a85223209d6a9621730?w=1200&ssl=1&quality=75"></div><p align="center"><em>中东战火继续抬高加息预期 国际金价小幅走低</em></p>
 
-美国打击哈瓦那港军事设施 古巴宣布与美断交
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/40db8cc0101c7f2bd2ee2ab3f94d1c88a289b426fa7c7469578070437b9320d2?w=1200&ssl=1&quality=75"></div><p align="center"><em>金价连续三周走低 分析师看好明年下半年重拾涨势</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06f77e0dde497107e3b99dd91ad492d67c41e8a4683f62a9581c975ffa4cb581&q=75"></div>
+现货 金价 在2026年持续走低，迄今已下跌16.49%，或创下自2013年以来最差的年度走势。这是由于美国与伊朗之间军事冲突导致国际油价上涨，通胀压力随之上升，各国央行因此调升政策利率，对贵金属价格构成下行压力。
 
-特朗普称，古巴对美国构成直接军事威胁，是他下令发动袭击的原因。古巴否认这一说法。
+黄金作为一种无息资产，在利率上升时期，对投资者吸引力会相对下降。
 
-標籤：美国、古巴、安理会、美军、空袭
+与此同时，衡量美元兑一篮子六种货币汇率走势的美元指数星期二小幅走低，截至早上10时27分已跌0.01%，报106.39。
 
+路透社报道说，投资者也正等待美联储发布最新会议纪要，以寻找利率政策走向的线索，观望情绪下美元也稍有走弱。
 
----
-### 普京承认俄导弹侵犯芬兰领空 称技术故障所致
-
-*2026-12-29 07:13｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F328b05919d030e294e84dcfca2a3c172367782caf9bc436433d5e4d866597bd7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，俄罗斯总统普京在莫斯科克里姆林宫接受媒体访问时说，俄军曾试图在导弹进入芬兰境内前将它击落，但来不及采取行动。 （路透社）</em></p>
-
-俄罗斯总统普京承认，俄军一枚巡航导弹上周因技术故障侵犯芬兰领空。芬兰总统斯图布说，普京已就此向芬兰道歉，形容此举相当罕见。
-
-综合法新社和路透社报道，普京星期一（12月28日）主动致电斯图布，两人通话约45分钟。
-
-普京随后在俄罗斯国家电视台播出的谈话中说，他已告诉斯图布，这起事件并非蓄意所为，而是技术故障导致导弹偏离预定航线。
-
-他说：“我向芬兰总统保证，俄方正展开全面调查，并将竭尽所能，防止类似事件重演。”
-
-“我们清楚自己应负的责任，也了解这起事件的严重性。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F348cdbca3cb2879c2c28dca68c5e60c9e10612cf7b4982c8828d9acdebd98f4e&q=75"></div><p align="center"><em>芬兰证实击落闯领空俄罗斯巡航导弹</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
-
-芬兰空军12月23日在领空内击落一枚俄罗斯Kh-101巡航导弹。这是自俄罗斯入侵乌克兰以来，首次有北约成员国在本国领空击落俄罗斯巡航导弹的报道。
-
-普京说，俄方曾下令在导弹仍处于俄罗斯境内时将它击落，但由于距离太短，导弹几乎瞬间就进入芬兰境内，俄军根本来不及采取行动。
-
-斯图布在赫尔辛基举行的记者会上说：“普京总统承认那是一枚俄罗斯导弹，并就此事向芬兰道歉。”
-
-他说：“俄罗斯通常很少认错，尤其是在技术问题上，也很少道歉。”
-
-斯图布说，他在通话中强调，上周发生的事件十分危险，俄罗斯须负全责。芬兰很快将决定在国内采取哪些进一步措施，以及如何与欧盟和北约盟友共同行动。
-
-芬兰调查人员正调查俄方是否蓄意侵犯芬兰领空。芬俄两国边防部门定于星期二（29日）会面。
-
-另据路透社报道，普京在通话中也证实，一架俄罗斯安-124军机曾在芬兰湾上空进入芬兰领空约三分钟。机长接到芬兰航空交通管制人员通知后调整航线，继续飞往原定目的地加里宁格勒。
-
-芬兰防长此前说，这起事件发生在12月25日。芬兰外交部星期一就此召见俄罗斯驻芬兰大使，是不到一周内第二次召见俄大使。
-
-芬兰与俄罗斯的边界长达1340公里。俄罗斯2022年全面入侵乌克兰后，芬兰于2023年加入北约。
-
-標籤：俄罗斯、芬兰、普京、导弹、故障
+標籤：黄金、金价、古巴、美国联邦储备局、利率
 
 
 ---
@@ -1118,7 +1146,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 *2026-12-29 10:20｜萧梓卉*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41b9ff8cdaf179c8b4b101b40e08fa9cbf0bd1e7beb5fa09e6ff45bbbf667eb8?w=1200&ssl=1&quality=75"></div><p align="center"><em>针对近日发生的数码银行服务中断事故，渣打银行没有透露事故原因，仅表明与网络安全问题无关。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41b9ff8cdaf179c8b4b101b40e08fa9cbf0bd1e7beb5fa09e6ff45bbbf667eb8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>针对近日发生的数码银行服务中断事故，渣打银行没有透露事故原因，仅表明与网络安全问题无关。 （档案照片）</em></p>
 
 新加坡 渣打银行 （Standard Chartered Bank）的数码银行服务中断约七小时后，星期一（12月28日）晚上恢复运作。
 
@@ -1130,9 +1158,9 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 渣打银行星期一下午约5时在脸书页面发文表示，银行的网上与手机银行服务 暂时无法使用 。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5743f00e45158852965ead1895946400378106e5b9498d4ffe765fb63e949240?w=1200&ssl=1&quality=75"></div><p align="center"><em>渣打银行手机与网上银行服务再次无法使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5743f00e45158852965ead1895946400378106e5b9498d4ffe765fb63e949240&q=75"></div><p align="center"><em>渣打银行手机与网上银行服务再次无法使用</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b69126c93bb7cb694e45543cf0f5ce68fdd7de8d725c433801f9ed289abf5c88?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来亚银行新加坡分行发生网安事件 138名客户损失22万7000元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb69126c93bb7cb694e45543cf0f5ce68fdd7de8d725c433801f9ed289abf5c88&q=75"></div><p align="center"><em>马来亚银行新加坡分行发生网安事件 138名客户损失22万7000元</em></p>
 
 不到一个月，渣打银行第二次发生数码银行服务中断事故。12月初，渣打 因遭遇网络攻击 ，暂停在亚洲和非洲的网上零售银行服务。在部分市场，服务中断时间超过24小时。
 
@@ -1148,7 +1176,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 *2026-12-29 09:18｜甘田*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4163bd7f264d5908949a70eb7f90cacaddb136e5f81fcba05869fc806fe197c?w=1200&ssl=1&quality=75"></div><p align="center"><em>截至早上9时零6分，本地股市全场交易量约3703万股，交易额约4561万元；上升股116只，下跌股26只。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa4163bd7f264d5908949a70eb7f90cacaddb136e5f81fcba05869fc806fe197c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>截至早上9时零6分，本地股市全场交易量约3703万股，交易额约4561万元；上升股116只，下跌股26只。 （档案照片）</em></p>
 
 新加坡股市星期二（12月29日）高开。截至早上9时零5分， 海峡时报指数 涨11.16点或0.23%，报4838.97点。
 
@@ -1162,7 +1190,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a&q=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bbd65e999f2af47c3f5a59048af0aa5cd715561a87b6358f582b8ad9e5abb9b3?w=1200&ssl=1&quality=75"></div><p align="center"><em>星期二可关注股市</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbbd65e999f2af47c3f5a59048af0aa5cd715561a87b6358f582b8ad9e5abb9b3&q=75"></div><p align="center"><em>星期二可关注股市</em></p>
 
 截至早上9时零5分，海指30只成份股中，24只上涨，六只持平，没有成份股下跌。涨幅最大的是丰益国际（Wilmar International），涨1.40%至2.89元。
 
@@ -1176,7 +1204,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 *2026-12-29 08:21｜甘田*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4806105c2c8ea3e309b18bdd8e363293d0e3ee8a8972f18c0250702c72b4315?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa4806105c2c8ea3e309b18bdd8e363293d0e3ee8a8972f18c0250702c72b4315%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 日本、韩国和台湾股指期货星期二（12月29日）均预示当地股市将高开至少1%。 美国袭击古巴后 ，美股星期一盘中一度下挫，但随后收复部分失地。
 
@@ -1188,7 +1216,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 新加坡海峡时报指数星期一 微涨2.11点或0.04% ，闭市报4827.81点。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0c8632b59257d8ee74aa5c96455b3cff4ca99e6a21663878cf4f24df37359a69?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年最后交易周首日亚太股市下跌 海指微涨0.04%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c8632b59257d8ee74aa5c96455b3cff4ca99e6a21663878cf4f24df37359a69&q=75"></div><p align="center"><em>2026年最后交易周首日亚太股市下跌 海指微涨0.04%</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a&q=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
 
@@ -1232,9 +1260,9 @@ Pixio星期一收到诉状，买方要求退还订金。公司说，Pixio正审�
 
 近期我国网络威胁日益严峻，金管局因此提高警惕，也提醒金融机构加强网安措施。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c?w=1200&ssl=1&quality=75"></div><p align="center"><em>应对网络威胁 马来亚银行与联昌银行调低海外转账限额</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>应对网络威胁 马来亚银行与联昌银行调低海外转账限额</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b69126c93bb7cb694e45543cf0f5ce68fdd7de8d725c433801f9ed289abf5c88?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来亚银行新加坡分行发生网安事件 138名客户损失22万7000元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb69126c93bb7cb694e45543cf0f5ce68fdd7de8d725c433801f9ed289abf5c88&q=75"></div><p align="center"><em>马来亚银行新加坡分行发生网安事件 138名客户损失22万7000元</em></p>
 
 渣打银行的手机和网上银行服务星期一再度出现故障，暂时无法使用。银行12月初也曾因遭遇网络攻击，暂停在亚洲和非洲的网上零售银行服务。
 
@@ -1372,7 +1400,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3cb39b2579ddd9b2e827f67f1a4acae8da9da4fcc5f3ec9adf35e0af25a1ef21&q=75"></div><p align="center"><em>欧元近10年表现最差一年 兑新元低于1.39</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c?w=1200&ssl=1&quality=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
 
 根据小鹏汽车的宣布，它旗下负责自家晶片商业化的极睿智芯（Xenith Technology），已与斯年智驾（Senior Intelligent Driving）和均胜电子（Joyson Electronics）旗下的均联智行（Joynext），签署战略合作框架协议，利用小鹏自研的图灵AI晶片（Turing chip）开发重载运输的智能计算平台。
 
@@ -1444,7 +1472,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a&q=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c?w=1200&ssl=1&quality=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
 
 波士顿咨询集团（BCG）旗下BCG X董事经理兼合伙人施特格曼（Hanno Stegmann）接受《联合早报》访问时说：“新加坡已赢得AI普及率竞赛，但还没有赢得价值竞赛。”
 
@@ -1490,37 +1518,11 @@ AI带来的经济红利在劳动力市场也呈现分化趋势。一方面，企
 
 
 ---
-### 评股论经：FSM Global首次覆盖伟合控股 给予“买入”评级
-
-*2026-12-28 18:43｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e3960c6f870909182a6b24270f673ef8c2411dd6a064143637677e26138a929%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-伟合控股旗下两座客工宿舍接近满租，大士村客工宿舍（Tuas View Dormitory）和Pioneer Lodge入住率分别高达93%和96%。2026年上半年，客工宿舍营收同比增长50.8%至6330万元。
-
-建筑业务收入方面，上半年也同比大增约162.4%，达到6720万元，手头的订单簿总值创下5亿9890万元的新高，工程项目持续至2031年。
-
-此外，伟合控股也积极拓展学生宿舍业务，旗下香港学生宿舍开张仅两个月，入住率便达94%；10月还获得南洋理工大学一个约1398个床位的学生宿舍项目。
-
-公司还投资了新加坡酒店和国际学校，目前净负债率为15%，远低于50%的上限，有充足空间为储备项目提供资金支持。2027年预估本益比（forward P/E）为7.0倍，低于胜捷企业（Centurion Corporation）的9.3倍。
-
-下行风险包括2026年土地招标预计新增4万个客工宿舍供应、建筑成本上涨，以及高利率环境，或制约未来盈利增长。（FSM Global）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f5cc79917544e64026dc315b490328c801fa0b8f2407a5ab4b53f05bd198abb&q=75"></div><p align="center"><em>评股论经：星展对富旺朝维持买入评级 但下调目标价近27%</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35f244b9248149ff67e3aeea97039eb1dfa177f460402225326621a5cb50058e&q=75"></div><p align="center"><em>评股论经：建筑业需求稳健 分析师看好长运集团发展</em></p>
-
-標籤：评股论经
-
-
----
 ### 阿末扎希不再任副首相 安华：将受委首相署部长
 
 *2026-12-29 10:32｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c7bf82bc3165d7ad9554a8e37d2e53a45065ef72921611e3602a9b384ac6f38?w=1200&ssl=1&quality=75"></div>
-
-马来西亚首相安华（左）星期二（12月29日）公布内阁名单，不重新委任国民阵线及巫统主席阿末扎希（右）为副首相，而是委任他为首相署部长。 （档案照片）
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c7bf82bc3165d7ad9554a8e37d2e53a45065ef72921611e3602a9b384ac6f38?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来西亚首相安华（左）星期二（12月29日）公布内阁名单，不重新委任国民阵线及巫统主席阿末扎希（右）为副首相，而是委任他为首相署部长。 （档案照片）</em></p>
 
 马来西亚首相安华公布新内阁阵容，不再委任国民阵线及巫统主席阿末扎希为副首相，而是让他出任首相署部长。
 
@@ -1532,15 +1534,27 @@ AI带来的经济红利在劳动力市场也呈现分化趋势。一方面，企
 
 他说，阿末扎希在内阁改组前已辞职，而他此前的举动也导致局势动荡。
 
-网传七名巫统领袖要求撤换阿末扎希 柔佛州巫统驳斥传闻
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8baae766a76565bd27a4e0d26cc38d38e7019c3b840eee5840bea34419890611&q=75"></div><p align="center"><em>网传七名巫统领袖要求撤换阿末扎希 柔佛州巫统驳斥传闻</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8baae766a76565bd27a4e0d26cc38d38e7019c3b840eee5840bea34419890611?w=1200&ssl=1&quality=75"></div>
-
-阿末扎希：遵令返内阁最迟明年6月大选 安华周一觐见元首
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0291bdf0c93818233aaebac8580df06abc62054d9a249d21e024c6222f339e19?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0291bdf0c93818233aaebac8580df06abc62054d9a249d21e024c6222f339e19?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿末扎希：遵令返内阁最迟明年6月大选 安华周一觐见元首</em></p>
 
 安华强调，他选择以中庸的方式处理此事，并指出自己与其他国阵正副部长关系和谐，过去四年来合作无间，证明这是一支有能力的团队。
+
+至于其他巫统部长是否留任，安华说，政府给予有关人士至12月31日作最终决定。
+
+据他掌握的情况，多数人仍愿意留任，但若届时未明确表态，便视为不再留任。
+
+至于来全国大选日期，安华指出，可能落在2028年2月，或者更早举行。“到时我会向元首提呈解散国会的日期建议，并寻求御准。”
+
+来自砂拉越政党联盟、原任外交部副部长鲁卡尼斯曼将接任高等教育部长，原任高教部长赞比里则遭撤换。
+
+另外，沙巴纳闽国会议员苏海里获委为首相署副部长（联邦直辖区），现任首相署副部长罗思辉则调任外交部副部长，填补鲁卡尼斯曼留下的空缺。
+
+安华解释，考虑到砂拉越和沙巴有必要增加在联邦政府的代表，因此调整内阁安排，增加一名砂拉越部长及一名来自纳闽的副部长。
+
+这是苏海里首次出任联邦政府行政职务。苏海里原为土团党国会议员，曾于2023年宣布支持安华，结果遭党冻结党籍六年及终止党籍，但保住国会议席，以独立身分留在国会。
+
+他曾于1999年至2008年担任纳闽区国会议员，并在2022年第15届全国大选中以土团党候选人身分重夺该议席。
 
 標籤：马来西亚、安华、内阁改组
 
@@ -1622,7 +1636,7 @@ AI带来的经济红利在劳动力市场也呈现分化趋势。一方面，企
 
 *2026-12-28 22:41｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1a5d21edd37117f5f36a7b1aa775dc55de330a0db073aacbe919630cc25b10a?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月26日，韩国人气男团防弹少年团雅加达首场演唱会开场前，粉丝在朋卡诺体育场主场馆外排队。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1a5d21edd37117f5f36a7b1aa775dc55de330a0db073aacbe919630cc25b10a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月26日，韩国人气男团防弹少年团雅加达首场演唱会开场前，粉丝在朋卡诺体育场主场馆外排队。 （法新社）</em></p>
 
 （雅加达综合讯）韩国人气男团防弹少年团（BTS）在 印度尼西亚 雅加达一连三天举行演唱会，预计带来高达2.8万亿印尼盾（约1亿9800万新元）的经济效益，但也引发一连串门票诈骗案。目前已有197名歌迷报案称损失共18亿印尼盾，警方已逮捕四名嫌犯。
 
@@ -1634,9 +1648,9 @@ AI带来的经济红利在劳动力市场也呈现分化趋势。一方面，企
 
 然而，演唱会一票难求的盛况，也令不法分子有机可乘。雅加达大都会警察局发言人说，警方接获14起演唱会门票诈骗报案后，逮捕了四名嫌犯，并扣押银行转账收据和电子对话记录等证据。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b00cb10e7f60074cead7c15e9979320c99840d541ca080236b155578a2b6a070?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026全球百大最帅脸孔出炉 孙政击败BTS雷神超人登亚军</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb00cb10e7f60074cead7c15e9979320c99840d541ca080236b155578a2b6a070&q=75"></div><p align="center"><em>2026全球百大最帅脸孔出炉 孙政击败BTS雷神超人登亚军</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/275e6e5ea17efd0bde5b6975f2238f272ee1df411641856f380971a286a89b0b?w=1200&ssl=1&quality=75"></div><p align="center"><em>分析：BTS经济效益或超预期 带动逾3亿元额外旅游消费</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F275e6e5ea17efd0bde5b6975f2238f272ee1df411641856f380971a286a89b0b&q=75"></div><p align="center"><em>分析：BTS经济效益或超预期 带动逾3亿元额外旅游消费</em></p>
 
 警方说，嫌犯涉嫌通过WhatsApp群组、社媒平台X及当地名为“jastip”的代购服务兜售假票，部分受害者甚至选择面对面货到付款交易，最终仍未拿到门票。其中一名受害者为127张门票付款后，蒙受超过7亿印尼盾的损失。
 
@@ -1652,7 +1666,7 @@ AI带来的经济红利在劳动力市场也呈现分化趋势。一方面，企
 
 社交媒体流传七名柔佛州巫统领袖要求撤换巫统主席阿末扎希的消息，马来西亚柔佛州巫统发文驳斥有关传闻。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/33d2d2672001db6312fca885584ed1128e4cfabed78c3517d8c12f6e2903d752?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33d2d2672001db6312fca885584ed1128e4cfabed78c3517d8c12f6e2903d752%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 马来西亚柔佛州巫统发文，驳斥社交媒体日前流传七名柔佛州巫统领袖要求撤换巫统主席阿末扎希的传闻。图为位于吉隆坡的巫统总部。 （彭博社档案照片）
 
@@ -1832,6 +1846,152 @@ AI带来的经济红利在劳动力市场也呈现分化趋势。一方面，企
 
 
 ---
+### 战灰狼右膝骨挫伤 NBA球星柯里再挂彩
+
+*2026-12-29 11:05｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/221875c018c4b737610492456f99dbb5f23df21987b079c4922d7703a71e181b?w=1200&ssl=1&quality=75"></div><p align="center"><em>虽然球队最终险胜灰狼，但老将柯里（中）在赛中再次受伤，踉跄退场，令人担忧。 （路透社）</em></p>
+
+（洛杉矶综合电） 美国职业篮球赛 （NBA）金州勇士（Golden State Warriors）发布文告说，阵中球星 柯里 （Curry）确诊右膝骨挫伤，将缺席星期二（12月29日）客场对阵菲尼克斯太阳（Phoenix Suns）的比赛。
+
+柯里在星期一（28日）对垒明尼苏达灰狼（Minnesota Timberwolves）的比赛末节争抢篮板时，右膝过度伸展，之后短暂退场检查。
+
+勇士表示，柯里赛后接受了磁共振成像（MRI）和电脑断层扫描（CT）以评估伤势。文告说：“检查结果显示柯里右膝骨挫伤。他将不会出战（当地时间）今晚客场对太阳的比赛，目前列入每日观察名单。”
+
+得知消息的主帅科尔（Kerr）说：“他现在确实伤痕累累，手肘伤势依然在困扰着他。希望未来几天情况能有所好转，但具体还得再观察。”
+
+勇士尚未公布柯里的具体复出时间表。这名38岁老将近期频频受困于伤病，此次右膝再伤令外界忧心。他刚在上个月因腹斜肌撕裂休战九场，复出后又受右肘伤势影响缺席两仗，如今膝盖再添新伤。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/447d841e0ac1b2a4304001b1f5d26e665b56cd8e16cccbc452eaa2b42c6859b6?w=1200&ssl=1&quality=75"></div><p align="center"><em>飙18记三分球创赛季新高 小牛击败勇士取NBA二连胜</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/28631f48ea5accad64f697ce9b4d229c627ffa1df883643fc46ca498c620585e?w=1200&ssl=1&quality=75"></div><p align="center"><em>勇士背靠背首战小牛 当家柯里右肘肿胀缺阵</em></p>
+
+回顾上赛季（2025至2026赛季），柯里也曾受大腿挫伤和脚踝扭伤困扰，并在今年2月至4月因右膝伤势连续缺席27场常规赛；再往前一个赛季，他也曾在常规赛和季后赛分别遭遇骨盆及左腿伤势。
+
+勇士本赛季至今已赛32场，柯里仅出战其中19场，场均贡献28.4分、3.9次助攻和4.1个篮板。
+
+Stephen Curry injury update: pic.twitter.com/ow1jXRv2m1
+
+標籤：柯里、NBA、篮球、美国职业篮球赛
+
+
+---
+### 2026年国际体坛回顾：西班牙称雄世界杯 阿申纳尼克斯终结冠军荒
+
+*2026-12-29 11:00｜林超君*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ffc91d8dfdf999b337935dbb9d205867514ddd13714d336011f3cd6644d2b6f6?w=1200&ssl=1&quality=75"></div><p align="center"><em>“斗牛士军团”西班牙在今夏的世界杯决赛击败卫冕冠军阿根廷，时隔16年再夺世界杯冠军。 （法新社）</em></p>
+
+2026年是体坛极其热闹的一年，首届48队 世界杯 在北美落幕，西班牙第二次捧起大力神杯，而英超球队 阿申纳 （Arsenal）与 美国职业篮球赛 （NBA）队伍纽约尼克斯（New York Knicks）也时隔多年赢得各自联赛的冠军。
+
+在2026年即将画下句点之际，《联合早报》带你盘点这一年的国际体坛精彩瞬间，重温那些值得铭记的经典画面。
+
+今年7月，新泽西大都会人寿体育场上演世界杯决赛，替补上阵的托雷斯（Torres）在加时第106分钟攻入全场唯一进球，西班牙1比0击败卫冕冠军阿根廷，继2010年后再度夺冠。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f66eb896f892a9327429b68e7c34079d2215632069e4000fc924be62836d4f07?w=1200&ssl=1&quality=75"></div><p align="center"><em>在今夏的世界杯决赛，西班牙虽然场面占优，但迟迟未能破门，好在替补上阵的托雷斯（右）一剑封喉，帮助斗牛士军团拿下大力神杯。（路透社）</em></p>
+
+西班牙全程仅失一球，可谓势不可挡。罗德里（Rodri）当选赛事最佳球员，法国的 姆巴佩 （Mbappe）以10球成为 首名两夺世界杯金靴的球员 。加上2023年夺冠的西班牙女足，西班牙成为首个同时手握男女足世界杯的国家。
+
+这届世界杯也是 梅西 （Messi）和“帅罗” 克·罗纳尔多 （C. Ronaldo）在世界杯舞台的绝唱。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/27f3563acdca8a43c96faf426b218b056f7d33e242df4f6ba24b2fa3c725c6b2?w=1200&ssl=1&quality=75"></div><p align="center"><em>西班牙加时战胜10人阿根廷 时隔16年再夺世界杯冠军</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e76f27a380e075cfcee3821a4e363ea5cabe204c29e5184919492a987edc5077?w=1200&ssl=1&quality=75"></div><p align="center"><em>布伦森狂砍45分逆转马刺 尼克斯时隔53年再夺NBA总冠军</em></p>
+
+41岁的帅罗成为首名在六届世界杯都有进球的球员，但葡萄牙在16强赛被西班牙中场梅里诺（Merino）补时绝杀， 0比1遗憾出局 。39岁的梅西本届攻入八球，获银靴和银球奖，却没能带阿根廷实现卫冕。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/32578e70d991d4c661e9c3ae3acbb83c7cee311bf664d70cb4a226bcfa4f73ba?w=1200&ssl=1&quality=75"></div><p align="center"><em>被誉为“绝代双骄”的梅西（左）与罗纳尔多（右）已经先后从国家队退役，但他们目前还在为各自的俱乐部征战。（法新社）</em></p>
+
+赛后两人相继告别国家队。 梅西8月31日宣布退出阿根廷队 ，以125个国际赛进球结束21年国家队生涯； 帅罗11月5日宣布告别葡萄牙队 ，留下234场出场、146个进球的男子国际赛两项纪录。
+
+本赛季的英超赛场激战正酣，但上赛季（2025至2026赛季）的冠军，属于“炮兵”阿申纳。今年5月，阿特塔（Arteta）麾下的队伍 提前一轮锁定英超冠军 。
+
+这是炮兵自2003至2004赛季温格（Wenger）麾下“不败之师”之后的首个英超冠军，也终结此前连续三个赛季屈居亚军的尴尬。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0ed8e9a67c6652936411e6c5cf427a52ec275ac9ba95b5bbb26b6aaebd0f9506?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿申纳上赛季提前一轮夺得英超冠军，终结22年等待以及“三连亚”的尴尬。图为球队在夺冠后乘坐大巴进行胜利游行。（路透社）</em></p>
+
+不过，炮兵双冠梦最终在布达佩斯破灭。5月30日的欧冠决赛，炮兵虽然在开场第六分钟就率先进球，但在下半场被卫冕冠军 巴黎圣日耳曼 （PSG）扳平，最终在点球大战败下阵来。
+
+大巴黎由此成为继 皇家马德里 （Real Madrid）2016至2018年三连冠之后，首支成功卫冕欧冠的球队，刚拿下英超冠军的炮兵，只能带着无限遗憾离场。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a891230efeeb3c864cb35f6a17857bfb1cf3852e22932f30c011ed408edb7f8?w=1200&ssl=1&quality=75"></div><p align="center"><em>在2025年拿下队史首个欧冠冠军后，巴黎圣日耳曼上赛季延续火热状态，成功实现卫冕。（法新社档案照片）</em></p>
+
+足坛个人荣誉方面，金球奖今年迎来创办70周年，10月26日的颁奖礼首次移师伦敦，以致敬首届得主、英格兰名宿马修斯（Matthews）。
+
+拜仁慕尼黑 （Bayern Munich）前锋 凯恩 （Kane）力压姆巴佩和新科世界杯冠军成员亚马尔（Yamal）当选，成为2001年欧文（Owen）之后 首名获此殊荣的英格兰球员 。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dfd6fe3bf24351d4edd5ac8e6cbb13ca23cb18b386653a3e6a95afa7e4c09520?w=1200&ssl=1&quality=75"></div><p align="center"><em>效力拜仁慕尼黑的英格兰前锋凯恩凭借几乎无可指摘的表现，职业生涯首获金球奖。（路透社）</em></p>
+
+凯恩在2025至2026赛季，为拜仁和英格兰合共攻入多达73球，其中俱乐部层面61球。拜仁升上德甲以来，只有盖德·穆勒（Gerd Muller）的单季进球比他多（1972至1973赛季66球）。
+
+他还帮助拜仁夺得德甲和德国杯双冠，并在世界杯攻入六球，助英格兰拿下季军，取得60年来最佳成绩。
+
+女子金球奖则由西班牙的普特利亚斯（Putellas）第三度获得。
+
+篮坛也有不少大新闻。今年6月，尼克斯在总决赛第五战客场以94比90击败圣安东尼奥马刺（San Antonio Spurs），以4比1的总比分夺得球队1973年以来首个NBA总冠军。布伦森（Brunson）在收官战独得45分，当选总决赛最有价值球员。
+
+值得一提的是，尼克斯在第四战还克服29分的落后劣势，完成总决赛系列赛史上最大的逆转。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e347c4eabb241bd7e8ab304d79e2b8c42aad06639927ed020e800ad5e6d4f68?w=1200&ssl=1&quality=75"></div><p align="center"><em>尼克斯上赛季时隔53年再度NBA总冠军。图为他们在本赛季的对费城76人的揭幕战前，在主场升起总冠军旗帜。（路透社）</em></p>
+
+休赛期最受瞩目的则是“小皇帝” 詹姆斯 （James）的去向。认真考虑过退役的 他7月下旬宣布加盟费城76人 （Philadelphia 76ers），签下两年底薪合同，并称这是自己“最后的决定”。
+
+詹姆斯由此开启创纪录的第24个NBA赛季，与恩比德（Embiid）、马克西（Maxey）等人联手冲击个人第五冠。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ca90b51a8a1e14c5bb558e578e45a10783b501bd96b534d0eb5417286727a439?w=1200&ssl=1&quality=75"></div><p align="center"><em>76人队是詹姆斯（左）自骑士、热浪和湖人后效力的第四支球队，也可能是他职业生涯的最后一站。（路透社）</em></p>
+
+在 一级方程式 （F1）围场内，马赛地车手安东内利（Antonelli）在11月的墨西哥站以第三名完赛， 提前四站锁定2026年F1车手总冠军 。夺冠时他20岁68天，比维特尔（Vettel）2010年创下的最年轻冠军纪录还年轻三岁多。
+
+这是他在F1的第二个赛季。赛季开始前，外界普遍看好他的英国队友拉塞尔（Russell），但来自意大利的安东内利3月在中国站拿下杆位和 生涯首个分站冠军 ，并由此开启五连胜，其间成为史上最年轻的积分榜领跑者。
+
+安东内利也是继1953年的阿斯卡里（Ascari）之后，首名登顶的意大利车手。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/af35fa36e59bd6ed604b881908ff0c979636f389bffd761dabe57b9d11c8907c?w=1200&ssl=1&quality=75"></div><p align="center"><em>马赛地意大利车手安东内利本赛季夺得F1车手总冠军，成为F1史上最年轻的世界冠军。（法新社）</em></p>
+
+在摩托赛车场上，102分的落后也没能阻止西班牙传奇车手马奎斯（Marquez）在摩托车大奖赛（MotoGP）逆转封王，追平意大利传奇阿戈斯蒂尼（Agostini）保持的最高级别八冠纪录。
+
+瓦伦西亚收官战随即成了马奎斯的告别战，这名33岁的老将就此退役。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/eca857150a732382e5d4c2bd11a3af5028de58875fbe3d5e8f729b65ee009d49?w=1200&ssl=1&quality=75"></div><p align="center"><em>西班牙摩托车名将马奎斯本赛季第八次夺得世界摩托车大奖赛顶级组别总冠军，并以卫冕冠军的身份结束职业生涯。（法新社）</em></p>
+
+在网球场上，2月初的澳大利亚网球公开赛男单决赛，西班牙名将 阿尔卡拉斯 （Alcaraz）以2比6、6比2、6比3和7比5逆转塞尔维亚老将 乔科维奇 （Djokovic），首夺澳网冠军，并集齐四大满贯。22岁的他也成为史上最年轻完成全满贯的男子球员。
+
+这是阿尔卡拉斯的第七个大满贯冠军；乔科维奇则在澳网决赛首尝败绩，冲击第25个大满贯的计划再次落空。此后三项大满贯，德国选手兹维列夫（Zverev）拿下法网和美网，意大利名将 辛纳 （Sinner）则卫冕温网。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d8b31cf199813eb3f76f535c018bf9d7f4b468b48a649aed7355512f89381c5f?w=1200&ssl=1&quality=75"></div><p align="center"><em>西班牙网球名将阿尔卡拉斯在因伤缺阵四个多月后强势回归，并于11月首夺职业男子网球员协会年终总决赛冠军。（路透社）</em></p>
+
+女子方面，澳网和美网的女单冠军都属于伊莲娜·莱巴金娜（Elena Rybakina，哈萨克斯坦），她在两场决赛都击败白罗斯名将阿丽娜·萨巴伦卡（Aryna Sabalenka），并锁定年终世界第一。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/88cf1106bd0372951f450128a429f3dab433a884bdfa7654ae9151c4c59e4b4d?w=1200&ssl=1&quality=75"></div><p align="center"><em>凭借本赛季的优异表现，伊莲娜成为哈萨克斯坦首名登顶世界网坛排名的球员。（路透社）</em></p>
+
+羽坛方面，24岁的韩国“一姐” 安洗莹 延续去年的强势表现，本赛季豪取11个女单冠军，包括世锦赛、亚锦赛和亚运会三 项大赛冠军。她还在10月的丹麦公开赛拿下生涯第47个冠军，成为羽坛女单夺冠次数最多的球员。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1b466485d617289ae6fecfb29ee538c4fc2709445ec5416dff474044fe705fe7?w=1200&ssl=1&quality=75"></div><p align="center"><em>安洗莹（图）在世界巡回赛总决赛小组赛中不敌中国选手王祉怡，无缘创纪录的赛季第12冠，但她全年胜率高达97.3%，表现依然堪称顶级。（法新社）</em></p>
+
+乒坛则再次见证巴西名将卡尔德拉诺（Calderano）创造历史。这名30岁的球员12月在香港举行的世界乒乓球职业大联盟（WTT）总决赛中，先后淘汰世界第一的日本选手松岛辉空和卫冕世锦赛冠军、中国名将王楚钦，并在决赛击败日本选手户上隼辅，成为赛事首名来自亚洲以外的男单冠军。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/adca7dbae49430df3997940a4d8ba821d90f40aae5d78e2a5b844a8bc7b014c8?w=1200&ssl=1&quality=75"></div><p align="center"><em>去年4月，卡尔德拉诺（图）在乒乓球世界杯决赛中以4比1击败中国选手林诗栋，成为首名夺得世界杯男单冠军的美洲球员，如今他再创历史。（法新社）</em></p>
+
+今年的综合性运动会也精彩不断。2月的米兰—科尔蒂纳 冬奥会 上，挪威的克莱博（Klaebo）包揽越野滑雪男子六项金牌，创下个人单届冬奥会夺金纪录，中国选手 谷爱凌 则卫冕自由式滑雪女子U型场地技巧冠军。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d988feee63d85d6f216df2678f8b136e340c481d9827efe13d4afd6fe9d9b419?w=1200&ssl=1&quality=75"></div><p align="center"><em>本届冬奥会后，克莱博的冬奥生涯金牌总数也增至11枚，创下冬奥史上个人夺金最多的纪录。（路透社）</em></p>
+
+在7月下旬开赛的“瘦身版”格拉斯哥共和联邦运动会后， 爱知—名古屋亚运会 在9月中旬揭幕。中国以169金、341枚奖牌连续第12届雄踞金牌榜首；东道主日本以83金、269枚奖牌刷新本国纪录，并在乒乓球男团决赛击败中国，时隔60年再夺这个项目的亚运冠军。
+
+年仅13岁的中国泳将于子迪夺得女子200米蝶泳、200米和400米个人混合泳三金，当选女子最有价值运动员（MVP），是 亚运史上最年轻的MVP 。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f33006bf2b26e7e54bd0e40c2461e15755f0a4c94a695203a60bde43940f1ebd?w=1200&ssl=1&quality=75"></div><p align="center"><em>在亚运会斩获佳绩后，于子迪在12月的北京短池游泳世锦赛上斩获一银一铜，成为短池世锦赛史上最年轻的奖牌得主。（路透社）</em></p>
+
+男子MVP由20岁的 泰国短跑选手普里布勒·汶颂 （Puripol Boonson）获得，他包办男子100米和200米金牌，是首名获男子MVP的东南亚选手。
+
+2026年的国际体坛，既有亚马尔、于子迪、安东内利等年轻选手大放异彩，也有梅西、帅罗两大足坛巨星抱憾告别世界杯舞台，以及马奎斯逆转封王后功成身退。
+
+无论成功或失败，运动员在赛场拼搏的瞬间，早已定格为一幕幕经典画面。2027年，国际体坛又会迎来哪些惊喜？让我们拭目以待。
+
+標籤：西班牙、世界杯2026、阿申纳、NBA、美国职业篮球赛
+
+
+---
 ### 六王赛爆冷挫阿尔卡拉斯 穆塞蒂决赛碰乔科维奇
 
 *2026-12-29 10:22｜联合早报*
@@ -1948,7 +2108,7 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 
 *2026-12-28 20:21｜谢松达*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4135299684c0e9f8b12563faadff3abd085d1aa36c6dcc660867b9ae79ce0c6e?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿申纳频频“掉链子”，让紧跟其后的曼市看到追分的机会，面对埃弗顿绝不会手下留情。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4135299684c0e9f8b12563faadff3abd085d1aa36c6dcc660867b9ae79ce0c6e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>阿申纳频频“掉链子”，让紧跟其后的曼市看到追分的机会，面对埃弗顿绝不会手下留情。 （路透社）</em></p>
 
 曼市 （Manchester City）将于新加坡时间星期三（12月30日）凌晨，在 英超 联赛第18轮中做客近况低迷的埃弗顿（Everton），势必全取三分，追赶领头羊 阿申纳 （Arsenal），为2026年画上圆满句号。
 
@@ -1956,19 +2116,19 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 
 曼市上仗客场挑战纽卡斯尔（Newcastle），虽然最终以2比1全取三分，但门将唐纳鲁马（Donnarumma）再次出现致命失误，为这场胜利蒙上一丝阴影。主帅马雷斯卡（Maresca）不排除让他暂时休息，改由鲁利（Rulli）把守最后一道防线。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f5f7719760c82b72009424d39f70887f79ba0d12bfcbebe62f8028b1a79c270f?w=1200&ssl=1&quality=75"></div><p align="center"><em>近期接连失误导致球队丢球的意大利门将唐纳鲁马，恐将丢失曼市首发门将的位置。（法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff5f7719760c82b72009424d39f70887f79ba0d12bfcbebe62f8028b1a79c270f&q=75"></div><p align="center"><em>近期接连失误导致球队丢球的意大利门将唐纳鲁马，恐将丢失曼市首发门将的位置。（法新社）</em></p>
 
 不过，即使首发门将位置出现调整，曼市最大的优势，仍是他们强大的进攻火力。挪威射脚哈兰德（Haaland）已连续六轮破门，边锋多库（Doku）上仗也有进球入账，曼市目前进攻端火力充足，即使客场作战，仍具备足够的取胜本钱。
 
 反观埃弗顿的状态则每况愈下，上仗在主场以0比2不敌桑德兰（Sunderland），不仅吞下联赛三连败，还将连续不胜纪录延长至七场。球队17轮仅得四胜六和七负排名第14位，只领先降级区五分，保级压力逐渐浮现。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/509a9999dd4b37ee2b883b63170b5ae23f2e60f41991c054c7a6ea332f0f8f05?w=1200&ssl=1&quality=75"></div><p align="center"><em>错失扩大英超榜首领先优势 阿申纳1比1战平水晶宫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F509a9999dd4b37ee2b883b63170b5ae23f2e60f41991c054c7a6ea332f0f8f05&q=75"></div><p align="center"><em>错失扩大英超榜首领先优势 阿申纳1比1战平水晶宫</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68b4c302865bd549425e1a69dfc768905fa755f93e43c97356b87eb371bd70e0&q=75"></div><p align="center"><em>曼市客胜喜鹊 唐纳鲁马再犯低级失误</em></p>
 
 更令人担忧的是，埃弗顿本赛季仅攻入18球，火力处于联赛下游水平。根据统计，埃弗顿前锋巴里（Barry）本季已错失22次重大机会，是联赛最多；格雷利什（Grealish）则因回避条款无法对垒母队，球队恐缺乏足够的杀伤力。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e76070b44a337dcfc7a14adfd2ed154a10d7bb966054a8ff2cef0e868acafe01?w=1200&ssl=1&quality=75"></div><p align="center"><em>被曼市租借到埃弗顿的格雷利什将因回避条款无法上阵对垒母队。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe76070b44a337dcfc7a14adfd2ed154a10d7bb966054a8ff2cef0e868acafe01&q=75"></div><p align="center"><em>被曼市租借到埃弗顿的格雷利什将因回避条款无法上阵对垒母队。（路透社）</em></p>
 
 交锋往绩同样对曼市有利。双方过去10次交手，曼市取得七胜三和的不败战绩，心理优势明显。考虑到埃弗顿近三轮主场联赛同样未尝胜绩（一和两负），主场优势也恐怕难以成为他们此役抢分的本钱。
 
@@ -1978,7 +2138,7 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 
 虽然本赛季没有欧战任务，但热刺进攻端始终欠缺稳定性，17轮联赛仅攻入18球，火力明显不足。尽管阵中不乏具备个人能力的前锋，但如何将场面优势转化为进球，仍是主帅德泽尔比（De Zerbi）必须解决的问题。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/62c4c55ac513a6abe7df23516d93af93f4ac9379df160e8866142a3d6172feec?w=1200&ssl=1&quality=75"></div><p align="center"><em>热刺主帅德泽尔比将率队迎战老东家，成为本场比赛的一大看点。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F62c4c55ac513a6abe7df23516d93af93f4ac9379df160e8866142a3d6172feec&q=75"></div><p align="center"><em>热刺主帅德泽尔比将率队迎战老东家，成为本场比赛的一大看点。（路透社）</em></p>
 
 相比之下，布赖顿近期明显回勇，球队此前一度陷入联赛四轮不胜的低潮，但最近三轮合计攻入10球，仅失一球。此外，布赖顿本赛季面对伦敦球队取得四胜一负，四场胜仗合计攻入14球且零失球，足以震慑来自北伦敦的热刺。
 
@@ -2127,74 +2287,6 @@ Mbappe and Ronaldo looking at the viral photo of them meeting when Mbappe was 13
 Tiger’s first shot in TGL this season pic.twitter.com/enU9GdfWNE
 
 標籤：伍兹、高尔夫球
-
-
----
-### 不满F1引擎新规 维斯塔潘一度认真考虑退役
-
-*2026-12-28 10:32｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F30f9c94922660f6b1a8b83d6af01791a18c6df557d3b3bb43de5d206544defee%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>尽管新赛季开局不顺，维斯塔潘展现韧性并后来居上，最终稳居车手积分榜第二。 （法新社档案照片）</em></p>
-
-（伦敦综合电）2026年世界一级方程式赛车（F1）赛季初，红牛车手 维斯塔潘 （Verstappen）因对F1新引擎规则极为不满，一度认真考虑退役。
-
-这名现年29岁的四届世界冠军星期天（12月27日）说，他认为新规导致比赛质量下滑；在苦苦适应之际，他曾向妻子、父亲及经纪人吐露过退役的念头。
-
-维斯塔潘在接受赛车媒体《Autosport》采访时说：“赛季初，我确实经常认真考虑（退役）这件事。我甚至在家里说过这很可能是我的最后一个赛季……我当时真的完全不喜欢比赛变成那样。”
-
-5月迈阿密大奖赛前推出的调整方案，虽在一定程度上缓解他的疑虑，但这名荷兰籍车手对新启用的研发规则依然颇有微词。
-
-他坦言：“在那之后，我当然想过退役。我觉得整套规则实在太糟糕了。我也与F1管理方和国际汽联（FIA）进行多次沟通，强调我们必须做出改变，因为当时的情况简直令人无法忍受。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd3355fb8163949b674a2df973b991c169c09e49cb8f4a48936e6b81bcd2ad826&q=75"></div><p align="center"><em>兰比亚斯明年7月加盟迈凯伦 法拉利双星向瓦塞尔致敬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe1f65d3f2e866fd5fb2175938c5284d6f9c38e5957f3d09b23ff119b53f1d38&q=75"></div><p align="center"><em>F1收官战绝杀豪取阿布扎比六连胜 维斯塔潘含泪将胜利献给逝世家人</em></p>
-
-维斯塔潘透露，自己对F1未来发展方向的疑虑，一度推迟与红牛的续约谈判。不过，他最终在8月与车队签下新约，合同期至2030年赛季，并夺得本赛季车手积分榜亚军。
-
-他强调：“我在乎这项运动。我并不是觉得‘我需要这些改变来让自己占便宜’。不，我知道以现有的配置我一样能跑得很快，无论是未来的新规还是过去的赛车，我都能保持速度。这根本不是问题所在，我只是非常关心怎样才对这项运动有利。”
-
-F1已经宣布将在2030年赛季重新引入备受车迷和车手期待的V8引擎。
-
-"At the beginning of the season, I seriously thought about it quite often. I even said at home, 'this might well be my final year'." This is how close Max Verstappen came to retiring from F1 in 2026 ⬇️ https://t.co/wNcMIhb98s
-
-標籤：维斯塔潘、F1、一级方程式、世界一级方程式
-
-
----
-### 错失扩大英超榜首领先优势 阿申纳1比1战平水晶宫
-
-*2026-12-28 09:50｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F706e9867ea3ac33c6d14543459f6a029681c136c764ca2d01c21e6ae0b797901%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>阿申纳未能保持领先优势最终只能带走和局的一分，主帅阿特塔赛后批评球队防守松散。 （路透社）</em></p>
-
-（伦敦法新电）“炮兵” 阿申纳 （Arsenal）新加坡时间星期一（12月28日）凌晨在 英超联赛 客场以1比1战平水晶宫（Crystal Palace），错失将榜首领先优势恢复至六分的良机；面对联赛失球最多的防线，他们却在进攻端缺乏锐利度，最终付出沉重代价，主帅阿特塔（Arteta）赛后批评球队防守松散。
-
-阿申纳凭借哈弗茨（Havertz）在下半场攻入的一记存在争议的进球取得领先。然而，他们却未能全取三分。
-
-在比赛结束前10分钟，迪萨西（Disasi）抓住阿申纳防守盯人不紧的机会，以头球攻入扳平一球，从榜首球队身上获得一分。
-
-阿申纳已连续七场英超联赛未能保持零封，这是球队自2024年以来首次出现这样的情况。此外，他们在各项赛事中也已连续九场失球，是自2022年以来最差的防守纪录。
-
-两队主帅对这场比赛结果各有不满：阿特塔对球队未能守住哈弗茨带来的领先优势感到十分愤怒；水晶宫主帅弗兰克（Frank）则认为，哈弗茨的进球应该因手球在先而判无效。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F896408ee4d905095a07c2d006edd10e006808092d84f2f1ce0fa395e13874d88&q=75"></div><p align="center"><em>为蓝军包揽所有进球 佩德罗帽子戏法胜考文垂</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F628478fc4b6c47b0491823c1d424f6efd84b949a6c8d083143e8aeb3d311119b&q=75"></div><p align="center"><em>曼联两球挫森林逃离降级区 波切蒂诺力挺拉什福德成保级关键</em></p>
-
-阿特塔说：“上半场我们的表现非常出色，完全掌控了比赛。但下半场开始后，我们不断送给对手自由球，比赛踢得越来越混乱，局势也因此改变。
-
-“我们好不容易扭转局面，攻入一个精彩的进球，但随后就必须化解对方的进攻机会。我们防守做得不够好，最终让对手进球。我们必须好好反省自己。”
-
-水晶宫获得和局的一分后仍在降级区徘徊，目前他们以13分排在第19位。
-
-阿特塔继续说：“球队始终有进步的空间。如果对手表现出色、配得上这样的结果，我们也应该给予肯定。但像今天这样，在我们完全掌控比赛的情况下，却主动给对手机会，是我们必须改进的地方。”
-
-这场失分让阿申纳目前仅领先第二的 曼市 （Man City）四分。他们的领先优势逐渐缩小，在过去七场联赛中，阿申纳取得五场和局。
-
-尽管如此，阿申纳仍是英超夺冠呼声最高的球队，曼市目前正 等待针对英超财务违规指控定罪结果提出的上诉裁决 。
-
-標籤：阿申纳、英超、足球
 
 
 ---
@@ -2562,7 +2654,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 记者同日上午11时走访裕廊坊分行时，发现分行尚未开门，门外已有十多名顾客排队等候。大部分顾客是前来办理日常银行业务，也有人看到新闻后，特地到场了解户头情况。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b69126c93bb7cb694e45543cf0f5ce68fdd7de8d725c433801f9ed289abf5c88?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来亚银行新加坡分行发生网安事件 138名客户损失22万7000元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb69126c93bb7cb694e45543cf0f5ce68fdd7de8d725c433801f9ed289abf5c88&q=75"></div><p align="center"><em>马来亚银行新加坡分行发生网安事件 138名客户损失22万7000元</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5a29469dc842dd72c1ceaeda24319c30c84f65006f43fbc0f12973aa383b9ad&q=75"></div><p align="center"><em>本地机构接连遭AI工具攻击 警方已掌握海外涉案者身份</em></p>
 
@@ -2689,6 +2781,86 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 完整报道，请翻阅2026年12月28日的《新明日报》。
 
 標籤：民生民声、柔佛、车祸、电单车、致命车祸
+
+
+---
+### 美国将中国晶片巨头长鑫科技移出涉军企业名单
+
+*2026-12-29 08:27｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a7c36e132971304fe2adc481c00e18c18bf7f6a584d4d133523517fd414981fa?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国防部宣布将中国存储晶片巨头长鑫存储移出涉军企业名单。图为今年7月29日摄于北京的长鑫存储生产基地及公司标志。 （路透社档案照片）</em></p>
+
+在华盛顿考虑进一步限制中国获取先进技术之际，美国国防部宣布将中国存储晶片巨头长鑫科技移出涉军企业名单，但保留日后将其重新列入名单的权利。
+
+据路透社报道，美国国防部星期一（12月28日）公开一份将在《联邦公报》刊登的公告，称此举是为遵循美国哥伦比亚特区联邦巡回上诉法院今年8月18日作出的裁决。
+
+法院当时裁定，美国国防部在将中国激光雷达制造商禾赛科技列入涉军企业名单前，未告知这家公司的相关非机密证据，也未给予公司充分回应的机会，侵犯了公司的权利。
+
+五角大楼称，将长鑫科技移出名单的决定“不影响日后采取行动的权利”，这意味着五角大楼保留未来基于“其他或补充理由”，将该公司重新列入名单的权利。
+
+长鑫科技今年早前因被列入涉军企业名单，起诉美国国防部。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/39b05780609710a1a753301d90a4ef77fa559ce33b8f888be68fafcc84b25e4f?w=1200&ssl=1&quality=75"></div><p align="center"><em>长鑫科技起诉美国五角大楼 要求移出涉军企业名单</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c68f171331021c0e6e785511a73fae016518ff83d418c7a18ac2ca9ce72f84b7?w=1200&ssl=1&quality=75"></div><p align="center"><em>AI需求推高存储晶片价格 长鑫科技前三季净利料超1300亿人民币</em></p>
+
+中国驻美国大使馆发言人回应路透社询问时说：“我们敦促美方停止泛化国家安全概念，停止打压中国企业。”发言人也说，中国将继续维护中国企业的合法权益。
+
+按营收计算，长鑫科技是中国最大的动态随机存取存储器（DRAM）晶片制造商，也是中国在中美科技竞争中推动人工智能（AI）晶片供应链自主化的关键企业，对韩国三星、SK海力士和美国美光科技等全球行业巨头构成的挑战日益加大。
+
+长鑫科技今年7月通过首次公开售股（IPO）筹集86亿美元（约112亿新元），完成亚洲今年规模最大的IPO。长鑫科技在上海上市首日股价飙升466%，一度成为中国A股市值最高的公司。
+
+受惠于AI带动的存储晶片需求激增及晶片价格上涨，长鑫科技今年第三季净利达544亿元人民币（约106亿新元）。
+
+近年来，全球掀起数据中心建设热潮，导致存储晶片供应短缺，苹果等电子设备制造商面临供应压力，长鑫科技的市场地位也随之提升。
+
+美国《华尔街日报》今年8月报道，为缓解供应短缺问题，苹果一直在包括iPhone手机和MacBook笔记本电脑在内的多条产品线上，测试长鑫科技生产的存储晶片。
+
+美国将长鑫科技移出涉军企业名单的前一天，美国总统特朗普宣布，他不会签署一项旨在限制中国获取先进AI晶片的法案，但会让法案自动生效。
+
+特朗普此前曾表明将签署这项法案。他星期天（27日）则警告，这项立法可能损害美中关系。
+
+標籤：晶片、中国、美国、五角大楼、中美关系、财经看点
+
+
+---
+### 中国外交部提醒公民近期暂勿赴古巴
+
+*2026-12-29 07:53｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e3f3b899b0879d7b62966c642f9256726dfec8f57ca64cef5db9a2d61c1f1e6?w=1200&ssl=1&quality=75"></div>
+
+美国对古巴发动军事袭击后，中国外交部提醒中国公民近期暂勿前往古巴。图为古巴首都哈瓦那，摄于12月28日。 （路透社）
+
+美国对古巴发动军事袭击后，中国外交部提醒中国公民近期暂勿前往古巴。
+
+据新华社报道，中国外交部和中国驻古巴使馆星期一（12月28日）提醒中国公民近期暂勿前往古巴，已在当地人员和机构密切关注安全形势，加强安全防范，避免接近敏感设施，做好各项应急准备。
+
+中国外交部和中国驻古巴使馆也吁请中国公民，如遇紧急情况，及时拨打当地应急电话并联系中国驻古巴使馆寻求协助。
+
+美国的上述军事袭击已引发国际社会强烈反弹。中国外交部批评美国“再次对一个主权国家动武，严重违反国际法，侵犯古巴主权，违反《联合国宪章》宗旨和原则，威胁拉美和加勒比地区乃至世界和平与安全，中方予以强烈谴责”。
+
+中国外交部星期一在官网上说，中国敦促美国立即停止对古巴的军事行动、封锁制裁等任何形式的胁迫施压。中国将同国际社会一道，坚定支持古巴维护国家主权和安全。
+
+標籤：美国、古巴、中国外交部
+
+
+---
+### 缪宗翰：当特朗普说出“台湾是中国的一部分”
+
+*2026-12-29 05:00｜缪宗翰*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F85d26773afb79165bb0b1abb595695685010e2fafc1731a35460d77da3748bf8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+美国总统特朗普在圣诞假期发给国会议员的简讯中直言，台湾“就是中国”，并警告国会通过的晶片出口管制法案将使北京攻台变得“不可避免”。图为特朗普12月24日在佛罗里达州海湖庄园与美军官兵视讯通话。 （路透社档案照片）
+
+“不管你喜不喜欢，所有人都认为台湾是中国的一部分。”
+
+这句话若出自中国大陆外交部发言人之口，绝不会令人意外。但这次说出这句话的，却是美国总统特朗普。
+
+据《华尔街日报》和美国新闻网站Axios披露，特朗普在圣诞假期托助理发简讯给部分国会议员和内阁官员，抨击国会通过的晶片出口管制法案。
+
+標籤：特朗普、中美关系、一个中国、台湾问题、中国早点
 
 
 ---
@@ -2840,7 +3012,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 *2026-12-28 18:10｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc326c1919a098636d8319e303ddc5dc4d719c8f887e3654d082c9f4019c1ca0f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国比亚迪集团董事长兼总裁王传福（左）2024年4月出席中国智驾科技公司地平线发布会，与地平线创办人余凯（右）宣布征程6系列合作。 （地平线微信公号）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c326c1919a098636d8319e303ddc5dc4d719c8f887e3654d082c9f4019c1ca0f?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国比亚迪集团董事长兼总裁王传福（左）2024年4月出席中国智驾科技公司地平线发布会，与地平线创办人余凯（右）宣布征程6系列合作。 （地平线微信公号）</em></p>
 
 中国电动车巨企比亚迪与中国智驾科技公司地平线签署五年协议，将深化智驾等领域的合作，比亚迪也将斥资7.8亿港元（1.29亿新元）增持地平线股权。
 
@@ -2888,9 +3060,9 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 美国总统特朗普在他的第一个总统任期内，和中国国家主席习近平一共会晤了五次；在第二个任期内，迄今已会晤了五次，其中四次就在2026年里进行。这样频密的元首会晤，在中美外交史上极为罕见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fba9d7efa703807ba299533e24380f3c70b535b31fc6b2827901cd295c66dc123&q=75"></div><p align="center"><em>2026年5月15日，中国国家主席习近平（前排左）向美国总统特朗普（前排右），介绍北京中南海领导人办公区。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ba9d7efa703807ba299533e24380f3c70b535b31fc6b2827901cd295c66dc123?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年5月15日，中国国家主席习近平（前排左）向美国总统特朗普（前排右），介绍北京中南海领导人办公区。（路透社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F98b6d19c7ef4c1b7fe16e297663a371156b44c9945fec7fdf28073f3c4e6b208&q=75"></div><p align="center"><em>2026年9月24日，特朗普（左）与习近平在美国华盛顿特区的白宫并肩同行。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/98b6d19c7ef4c1b7fe16e297663a371156b44c9945fec7fdf28073f3c4e6b208?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年9月24日，特朗普（左）与习近平在美国华盛顿特区的白宫并肩同行。（路透社）</em></p>
 
 美中作为世界第一和第二大经济体，近年来大打贸易战、关税战、科技战，世界各国关注中美经济会否全面脱钩，担心被迫选边站。所以，特朗普和习近平每次的会晤和互动，都牵动全球关注。
 
@@ -2900,11 +3072,11 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 北京也注意到特朗普的政治焦虑。所以当共和党中期选举惨败、失去对美国国会参众两院的掌控，中方充分把握在深圳举办亚太经济合作组织（APEC）峰会的机会，习近平罕有地亲自到机场停机坪，给予声望受挫的特朗普热烈欢迎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F44eee145c9151f4f16179554553dc86a4af710a91b15e8a8c7f4b78597d3094d&q=75"></div><p align="center"><em>视频截图显示，11月19日在深圳举行的亚太经合组织（APEC）领导人峰会上，特朗普（披蓝色围巾者）和习近平（披红色围巾者）在乘坐自动扶梯时，相互向对方伸出援手。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/44eee145c9151f4f16179554553dc86a4af710a91b15e8a8c7f4b78597d3094d?w=1200&ssl=1&quality=75"></div><p align="center"><em>视频截图显示，11月19日在深圳举行的亚太经合组织（APEC）领导人峰会上，特朗普（披蓝色围巾者）和习近平（披红色围巾者）在乘坐自动扶梯时，相互向对方伸出援手。（路透社）</em></p>
 
 这样的温暖，特朗普点滴在心头。12月轮到迈阿密主办二十国集团（G20）峰会时，他不只投桃报李，给予习近平独有的尊荣接待，美方更宣布将中美贸易休战期再延长半年，至2027年7月10日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa3f6c747c7fc698ed8f8cbd80e6eddf3ffd64f15e48125b6a2a997737443b201&q=75"></div><p align="center"><em>2026年12月14日，特朗普（右）在迈阿密郊区的多拉尔度假村举行的二十国集团（G20）领导人峰会首次全体会议期间，与坐在旁边的习近平握手。（法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a3f6c747c7fc698ed8f8cbd80e6eddf3ffd64f15e48125b6a2a997737443b201?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月14日，特朗普（右）在迈阿密郊区的多拉尔度假村举行的二十国集团（G20）领导人峰会首次全体会议期间，与坐在旁边的习近平握手。（法新社）</em></p>
 
 元首外交固然为中美经贸摩擦提供一层润滑作用，但双方在战略竞争中的结构性矛盾依然存在；何况，特朗普即将面对民主党掌控国会、共和党内异议增多的“跛脚鸭”执政困境。2027年的中美关系，距离北京所期盼的“建设性战略稳定”，恐怕还有不小的现实差距。
 
@@ -3004,95 +3176,73 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 
 ---
-### 杭州一汽车冲向过马路人群多人受伤 肇事司机被控制
+### 安理会将开紧急会议讨论美军空袭古巴
 
-*2026-12-28 15:11｜联合早报*
+*2026-12-29 07:41｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e5ed2fe85f8e97caf9e595de0feae957a9b96273abf7ed3f58399c704a52d1b9?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国浙江省杭州市星期一（12月28日）下午发生车祸。网传视频显示，一辆白色汽车全速冲向正在过斑马线的行人。 （视频截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9b6ac7390e7b3b24ce6a14fcf6537b5d2e28a4d7e8fd31f025db966b908fb98b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
-（杭州/上海/香港综合讯）中国浙江省杭州市星期一（12月28日）下午发生交通事故，一辆私家车在闹市区全速冲向正在过马路的人群，造成多人受伤，肇事司机已被控制。
+联合国秘书长古特雷斯谴责美军空袭古巴，指此举违反国际法。 （路透社）
 
-杭州交警星期一发布警情通报称，当天下午1时17分许，该市延安路发生一起交通事故，造成多人受伤。警方接警后迅速赶往现场开展伤员救治，现场勘查和交通疏导等工作。
+联合国安全理事会将应俄罗斯和中国的要求，召开紧急会议讨论美军空袭古巴一事。
 
-通报称，目前伤员正在全力救治中，其中两人伤势较重。肇事车辆司机是一名25岁男子，已被警方控制，排除酒驾嫌疑，事故原因正在进一步调查中。
+法新社报道，安理会轮值主席国利比里亚宣布，紧急会议将于星期二（12月29日）格林尼治时间下午3时（新加坡时间晚上11时）举行，证实俄罗斯此前公布的消息。
 
-综合《潮新闻》、澎湃新闻与网媒“香港01”报道，事发地位于杭州延安路与学士路交会处，毗邻知名景点西湖，是市区人流最密集的商圈之一。
+美国总统特朗普下令美军星期一（28日）凌晨空袭古巴首都哈瓦那的一座海军造船厂，引起国际社会广泛谴责。
 
-网传视频显示，当时路口有大量行人正在横穿斑马线，一辆白色私家车急驶冲向人群；多人被车撞飞后倒地不起，碎片与个人物品散落一地，画面触目惊心。
+联合国秘书长古特雷斯指美军的袭击违反国际法。
 
-有目击者称，肇事车辆向人群驶去时，前挡风玻璃已经碎裂，车头引擎盖也已损坏。还有附近店铺工作人员称，当时听到马路上“砰”地一声响，肇事车辆在撞人之后，一直开到下一个路口才停下。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F422ed389a792a5371c58d065cf40bd69b1f9dd86679d3aba99de4e1ce2997ba3&q=75"></div><p align="center"><em>古巴要求联合国召开紧急会议讨论美军空袭</em></p>
 
-据报道，截至星期一下午3时，杭州市第一人民医院的急诊抢救室有九人正接受紧急抢救，伤者家属在门外焦急等待。
+美国打击哈瓦那港军事设施 古巴宣布与美断交
 
-中国民间近年恶性事件增加，多地曾发生汽车蓄意撞人等袭击事件，杭州车祸在网络立即引发肇事者“报复社会”“宣泄不满”的相关猜测。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06f77e0dde497107e3b99dd91ad492d67c41e8a4683f62a9581c975ffa4cb581&q=75"></div>
 
-2024年11月广东珠海航展开幕前夕，珠海体育中心发生越野车冲撞事件，造成35人死亡、43人重伤，是中国近年群体伤亡事件中，死亡人数最多的一起 。2023年1月，广州天河热门商圈发生一起汽车反复碰撞碾压人群的事件，造成六人死亡，20余人受伤。
+特朗普称，古巴对美国构成直接军事威胁，是他下令发动袭击的原因。古巴否认这一说法。
 
-珠海越野车撞人事件的肇事者，在案发逾两个月后被执行死刑 ；广州撞人案的肇事司机则在案发逾三个月后被执行死刑。
-
-標籤：杭州、车祸
+標籤：美国、古巴、安理会、美军、空袭
 
 
 ---
-### 卢秀燕建议国民党2028年再提反废死公投
+### 普京承认俄导弹侵犯芬兰领空 称技术故障所致
 
-*2026-12-28 14:56｜联合早报*
+*2026-12-29 07:13｜联合早报*
 
-卸任台中市长的卢秀燕开展“听台湾之旅”，星期一（12月28日）来到第三站台南，与在地国民党立委和议员交流前受访时建议，国民党可在2028年再向中选会提出反废死公投。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F328b05919d030e294e84dcfca2a3c172367782caf9bc436433d5e4d866597bd7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，俄罗斯总统普京在莫斯科克里姆林宫接受媒体访问时说，俄军曾试图在导弹进入芬兰境内前将它击落，但来不及采取行动。 （路透社）</em></p>
 
-综合台湾中央广播电台和壹苹新闻网报道，卢秀燕星期一与国民党立委谢龙介、台南市议会国民党团书记长卢崑福及多名议员对话。
+俄罗斯总统普京承认，俄军一枚巡航导弹上周因技术故障侵犯芬兰领空。芬兰总统斯图布说，普京已就此向芬兰道歉，形容此举相当罕见。
 
-针对 台南杀警案判决 引起反废死讨论，卢秀燕在会前受访时说，她来到台南时先想到的是过去殉职警员涂明诚、曹瑞杰及其家属。
+综合法新社和路透社报道，普京星期一（12月28日）主动致电斯图布，两人通话约45分钟。
 
-她指出，死刑判决定谳后，政府若迟迟不执行，对被害人家属而言无疑是二度伤害，也会冲击司法威信，并强调“死刑判决不只是纸上正义，应该发挥正义”。
+普京随后在俄罗斯国家电视台播出的谈话中说，他已告诉斯图布，这起事件并非蓄意所为，而是技术故障导致导弹偏离预定航线。
 
-卢秀燕提到，国民党在今年地方选举中提出反废死公投被中选会否决，台南杀警案凶手由死刑改判无期徒刑，让死刑议题再引发社会讨论，因此建议国民党在2028年总统选举时再提出反废死公投，并呼吁中央不要施压中选会，剥夺人民公投的权利。
+他说：“我向芬兰总统保证，俄方正展开全面调查，并将竭尽所能，防止类似事件重演。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc85421a7da4aa369f8467c2fd03d431a85f5dfcc55818f33b97c6b9fd866c6d&q=75"></div><p align="center"><em>卢秀燕提议蓝白若赢得2028年大选可考虑联合执政</em></p>
+“我们清楚自己应负的责任，也了解这起事件的严重性。”
 
-卢秀燕上星期五（12月25日）卸任八年台中市长职务，启用新的中部办公室，随即宣布展开“听台湾之旅”，首站选择故乡基隆，并在上星期六（12月26日）与国民党籍基隆市长谢国樑等人会面交流。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F348cdbca3cb2879c2c28dca68c5e60c9e10612cf7b4982c8828d9acdebd98f4e&q=75"></div><p align="center"><em>芬兰证实击落闯领空俄罗斯巡航导弹</em></p>
 
-她上周六受访时称，国民党要重返执政，首先要掌握民意发展，其次是团结，包括党内团结、在野阵营团结，以及国民党与民众党合作（蓝白合）。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be&q=75"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
 
-卢秀燕星期天（12月27日）续程前往第二站苗栗县，拜会国民党籍苗栗县长钟东锦和县议会议长李文斌。
+芬兰空军12月23日在领空内击落一枚俄罗斯Kh-101巡航导弹。这是自俄罗斯入侵乌克兰以来，首次有北约成员国在本国领空击落俄罗斯巡航导弹的报道。
 
-卢秀燕提议，台湾在野的国民党和民众党应携手迎战2028年总统大选，若能取得中央执政权，可考虑借鉴基隆市和苗栗县的蓝白联合执政模式。
+普京说，俄方曾下令在导弹仍处于俄罗斯境内时将它击落，但由于距离太短，导弹几乎瞬间就进入芬兰境内，俄军根本来不及采取行动。
 
-標籤：卢秀燕、台南、中国国民党、死刑
+斯图布在赫尔辛基举行的记者会上说：“普京总统承认那是一枚俄罗斯导弹，并就此事向芬兰道歉。”
 
+他说：“俄罗斯通常很少认错，尤其是在技术问题上，也很少道歉。”
 
----
-### 腾讯视频未如期上线电视剧版《哈利·波特》
+斯图布说，他在通话中强调，上周发生的事件十分危险，俄罗斯须负全责。芬兰很快将决定在国内采取哪些进一步措施，以及如何与欧盟和北约盟友共同行动。
 
-*2026-12-28 14:44｜联合早报*
+芬兰调查人员正调查俄方是否蓄意侵犯芬兰领空。芬俄两国边防部门定于星期二（29日）会面。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb8330f793121ed616f5044ab8cb62c851562510ae4f576d91c6bc25c470c21d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>电视剧版《哈利·波特与魔法石》已在全球多个地区开播，但此前宣布将全球同步播出的中国视频平台腾讯视频，至今仍未上线该剧。截至星期一（12月28日）下午2时20分，腾讯视频页面仍显示预约状态，正片尚未上线，预约人数已突破150万。 （腾讯视频页面截图）</em></p>
+另据路透社报道，普京在通话中也证实，一架俄罗斯安-124军机曾在芬兰湾上空进入芬兰领空约三分钟。机长接到芬兰航空交通管制人员通知后调整航线，继续飞往原定目的地加里宁格勒。
 
-美国影视平台HBO推出的电视剧版《哈利·波特与魔法石》已在全球多个地区开播，但此前宣布将全球同步播出的中国视频平台腾讯视频，至今仍未上线该剧，平台上的预约人数已突破150万。
+芬兰防长此前说，这起事件发生在12月25日。芬兰外交部星期一就此召见俄罗斯驻芬兰大使，是不到一周内第二次召见俄大使。
 
-电视剧版《哈利·波特与魔法石》上星期五（12月25日）在全球110多个地区开播，首日连播两集。腾讯视频早在12月9日就宣布，已取得该剧在中国大陆的独家信息网络传播权，并预告将全球同步播出。
+芬兰与俄罗斯的边界长达1340公里。俄罗斯2022年全面入侵乌克兰后，芬兰于2023年加入北约。
 
-不过，截至星期一（28日）下午2时20分，腾讯视频页面仍显示预约状态，正片尚未上线，预约人数已突破150万。
-
-封面新闻就此咨询腾讯人工客服；客服回应称，具体播出计划以官方发布为准。
-
-该剧未如期上线，引发中国网民对背后原因的猜测。香港“星岛头条”网星期一（12月28日）发表由纪晓华撰写的“中国观察”评论文章称，部分网民联想到《哈利·波特》原著作者J.K.罗琳早前转发一则提及维吾尔妇女处境的贴文，认为可能因此影响审批。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc2566f4c8c18f88ae813751e49afc2f1fa78bdfeb0101f7e9575b86f658abf2&q=75"></div><p align="center"><em>央视电影频道原定周末播出《沙丘》 现改播法国电影</em></p>
-
-文章提到，中国对境外剧集一向有比进口电影更严谨的内容审核流程，延迟上线并非罕见，可能涉及译制、技术或常规程序。
-
-腾讯视频仍可见该剧的相关宣传内容，电影版《哈利·波特》也可正常点播。文章称，这说明《哈利·波特》系列作品本身并未受到限制。
-
-《哈利·波特》电视剧的第一季改编自系列小说第一部《哈利·波特与魔法石》，讲述的是主角哈利和同伴们在魔法学校霍格沃茨第一年的经历。
-
-《哈利·波特》电视剧未能如期在中国上线之际，另一部好莱坞电影《沙丘3》也因服装设计涉及西藏精神领袖达赖喇嘛，在中国陷入舆论风波。
-
-《沙丘3》官方微博账号12月19日发文宣布，原定于12月21日及22日举办的中国首映礼及相关观影活动，“因活动安排调整”，现决定全部取消。
-
-目前尚不清楚《沙丘3》能否如期在中国全面上映。
-
-標籤：哈利波特、腾讯、电视剧
+標籤：俄罗斯、芬兰、普京、导弹、故障
 
 
 ---
@@ -3100,7 +3250,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 *2026-12-29 06:58｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b475f2c1167b652ecfea89790cf883191f24a2bc392b6b83a06b6502ae99289a?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日，古巴常驻联合国代表索韦龙·古斯曼在纽约联合国总部告诉记者，古巴有正当防卫的权利，也为此做了准备，但从未制定袭击美国的计划。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb475f2c1167b652ecfea89790cf883191f24a2bc392b6b83a06b6502ae99289a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，古巴常驻联合国代表索韦龙·古斯曼在纽约联合国总部告诉记者，古巴有正当防卫的权利，也为此做了准备，但从未制定袭击美国的计划。 （彭博社）</em></p>
 
 美国空袭古巴后，古巴要求联合国安全理事会和联合国大会分别召开紧急会议，并否认曾计划袭击美国。
 
@@ -3354,7 +3504,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 迪亚斯—卡内尔驳斥特朗普的说法，指“美国政府所用的借口完全是污蔑，毫无事实根据”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f6f6f5393831ca5dbeb9da8dd6e5dda98b315c9be0cefd64c4ce9898e7f12b76?w=1200&ssl=1&quality=75"></div><p align="center"><em>空袭古巴引发共和党内部分歧 民主党议员促切断军费</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff6f6f5393831ca5dbeb9da8dd6e5dda98b315c9be0cefd64c4ce9898e7f12b76&q=75"></div><p align="center"><em>空袭古巴引发共和党内部分歧 民主党议员促切断军费</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F817bafa4767798ce700c7eca856dd33699b98510819680c647f645e4c3068e62&q=75"></div><p align="center"><em>美监控古巴军备数月 前情报官员质疑无人机威胁</em></p>
 
@@ -3547,73 +3697,3 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 他补充说，若不采取行动，就是没有尽到自己的职责。
 
 標籤：特朗普、古巴
-
-
----
-### 德国西部公寓楼爆炸倒塌 至少一死四伤
-
-*2026-12-28 18:35｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F128b989e31f74b9725baeb7a7658b4013ca8d2c6fcb000102bfd7c2077fd8884%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，德国西部城市勒沃库森的一栋建筑在夜间倒塌，救援人员携搜救犬在废墟中搜寻幸存者。 （法新社）</em></p>
-
-德国西部一栋公寓楼星期一凌晨 发生爆炸后倒塌 ，造成至少一人死亡、四人受伤，另有多人失踪。救援人员仍在废墟中搜寻生还者。
-
-事故发生在北莱茵—威斯特法伦州勒沃库森市。当局说，爆炸原因仍在调查中。
-
-德国《图片报》报道，事发地点位于勒沃库森市的阿尔肯拉特区（Alkenrath）。附近居民听到一声巨响后，这栋四层楼高的公寓楼于星期一（12月28日）凌晨3时33分（新加坡时间上午10时33分）倒塌。
-
-当局说，这栋公寓楼登记在册的居民有15人，但尚不清楚事发时有多少人在楼内。
-
-约300名应急人员在现场参与救援，包括提供紧急心理辅导的人员。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa7097483e5c26801527c7bc351b7281abd6e0d5dc48624c892fc9550671e423b&q=75"></div><p align="center"><em>纽约布鲁克林三层公寓倒塌 致至少1死10伤</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4fcb677bf8053533919af6c677687b288877022103a44359090a939bc6187ad4&q=75"></div><p align="center"><em>加沙公寓楼深夜倒塌 至少20人死亡近100人受困废墟下</em></p>
-
-救援人员出动搜救犬，并用手和镐头挖掘废墟，搜寻生还者。当局也调来起重机，移走沉重的混凝土碎块。事发现场星期一上午仍不断冒烟，附近建筑内的居民已疏散。
-
-北莱茵－威斯特法伦州内政部长罗伊尔接受德国西部广播公司访问时说：“爆炸看来发生在楼上，而非楼下。”
-
-当地居民告诉德国西部广播公司，出事的公寓楼没有接驳燃气管道，采用的是区域集中供暖系统。
-
-標籤：德国、爆炸
-
-
----
-### 俄罗斯谴责美国侵略古巴 警告美俄关系或受影响
-
-*2026-12-28 18:21｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4181d8bca0a0bbb197f346f88125325f8bd31578d9d8a3554f14bcbebfc4bbfa%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄罗斯总统助理乌沙科夫批评美国对古巴的空袭是公然的侵略，称这可能影响到美俄关系。 （法新社）</em></p>
-
-俄罗斯 强烈谴责美国空袭盟友 古巴 ，指美方公然发动侵略，并警告此举可能影响美俄关系。莫斯科正评估局势，再决定如何回应。
-
-综合法新社、路透社和塔斯社报道，俄罗斯总统助理乌沙科夫星期一（12月28日）告诉俄罗斯国营媒体：“这是公然的侵略，完全是在没有受到任何挑衅的情况下发动的。”
-
-他另向记者表明：“我们谴责这一行径，并予以最坚决的谴责。”
-
-乌沙科夫说，美国袭击古巴可能“在一定程度上”影响美俄关系，但没有进一步说明。
-
-谈及俄方接下来将采取什么行动时，他说：“目前须先弄清楚事情的细节，我们的相关部门正在处理。之后，我们才会决定如何回应。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fee91cc9942af3a7862f0627457d43a2e61dcd4fe66548a700bc5d97f7837a288&q=75"></div><p align="center"><em>美军出动F-35空袭古巴 暂无进一步打击计划</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1&q=75"></div><p align="center"><em>特朗普：古巴独裁政权不应继续存在</em></p>
-
-据俄罗斯媒体RBC报道，乌沙科夫也透露，俄方暂未安排与古巴领导层接触。
-
-俄罗斯外交部另发表声明，谴责美国的军事打击违反国际法，指华盛顿正在“破坏拉丁美洲的稳定与安全”。
-
-俄外交部指责美国企图“摧毁古巴现有的合法政治秩序”，因为古巴拒绝屈服于美方的最后通牒和霸权行径。
-
-俄方表示，愿意协助寻找和平解决冲突的办法。
-
-“我们呼吁立即重回政治和外交途径，避免局势进一步升级，并立即停止对哈瓦那的讹诈与挑衅。”
-
-俄罗斯和古巴自苏联时期结盟以来，一直保持密切的政治和经济关系。
-
-古巴外长罗德里格斯今年2月访问莫斯科，会见俄罗斯总统普京和外长拉夫罗夫。面对美国对古巴实施的石油封锁，俄罗斯随后以人道援助名义向古巴运送73万桶原油。
-
-俄罗斯副外长里亚布科夫4月访问哈瓦那时，形容俄古两国关系“特殊”，强调俄罗斯不会抛弃古巴。
-
-標籤：俄罗斯、古巴、美国、苏联

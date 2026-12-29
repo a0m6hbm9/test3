@@ -292,17 +292,17 @@
 
 洪玛奈亲王还针对翁森安有关边境问题的言论提出质疑，询问对方为何不愿返回柬埔寨，就这一问题展开直接、面对面的辩论。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F22%2F5zhtd6lEDUTcwpRy6tDi1fsIjchT5vXIKdkWkcoH.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/22/5zhtd6lEDUTcwpRy6tDi1fsIjchT5vXIKdkWkcoH.jpg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F22%2Fzsao6VGfz8I3CchjSEwozft1d4LNarBEShkklsS6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/22/zsao6VGfz8I3CchjSEwozft1d4LNarBEShkklsS6.jpg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F21%2FqUzV7TZgtLSZTz0AEsqx0t90yqEQw5MPzFvD1Zya.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/21/qUzV7TZgtLSZTz0AEsqx0t90yqEQw5MPzFvD1Zya.jpg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F21%2FMWlF3OakbWsMLqjaG4RRQVKPC6LUbr4h2rzIenoC.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/21/MWlF3OakbWsMLqjaG4RRQVKPC6LUbr4h2rzIenoC.jpg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/20/siqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F20%2Fsiqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -346,7 +346,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F20%2Fsiqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -384,9 +384,9 @@
 
 <div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/21/MWlF3OakbWsMLqjaG4RRQVKPC6LUbr4h2rzIenoC.jpg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/20/siqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F20%2Fsiqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 

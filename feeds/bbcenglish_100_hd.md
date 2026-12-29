@@ -1,6 +1,6 @@
 ### Trump said Cuba's drones and weapons were a threat - what do analysts believe?
 
-*2026-12-28 21:15*
+*2026-12-29 02:49*
 
 Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
 
@@ -16,7 +16,7 @@ The Cuban government told its citizens to prepare for a possible US attack for y
 ---
 ### Trump chose a limited strike on Cuba - but what comes next is unclear
 
-*2026-12-28 20:12*
+*2026-12-29 02:51*
 
 The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.
 
@@ -24,7 +24,7 @@ The US president's rationale for the attack will be tested in the weeks ahead, w
 ---
 ### What we know so far about US attack on Cuba
 
-*2026-12-28 20:28*
+*2026-12-29 02:58*
 
 Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
 

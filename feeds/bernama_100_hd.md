@@ -1,8 +1,50 @@
+### 安华：邀阿末扎希重返内阁·出任首相署部长掌特别事务
+
+*2026-12-29 11:07｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e?w=1200&ssl=1&quality=75"></div>
+
+（怡保29日马新社讯）首相拿督斯里安华指出，前副首相拿督斯里阿末扎希博士将受邀重返内阁，出任掌管特别事务的首相署部长。
+
+他说，这项邀请已获国家元首苏丹依布拉欣陛下御准，惟最终仍取决于兼任巫统主席的阿末扎希是否同意。
+
+他在霹雳州教育局宣布内阁小改组时说：“若他同意，他就必须重新宣誓就职，因为他已辞职，而辞呈也已获接纳（国家元首御准）。
+
+“……这（辞呈）早在两周前就已获接纳，我当时已向陛下呈禀此事。因此，若他同意，他将仅出任首相署部长，掌管由首相指定的特别事务。
+
+“这是我们所提出的邀请，以遵奉陛下严正的谕示，也就是保留现有部长的职位，仅进行小改组。”
+
+標籤：安华：邀阿末扎希重返内阁·出任首相署部长掌特别事务、news malaysia
+
+
+---
+### 安华：法迪拉成唯一副揆·卢卡尼斯曼受委高教部长
+
+*2026-12-29 10:50｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321?w=1200&ssl=1&quality=75"></div>
+
+（怡保29日马新社讯）首相拿督斯里安华今日宣布，随着拿督斯里阿末扎希哈末博士辞去副首相职，拿督斯里法迪拉目前成为昌明政府内阁中唯一的副首相。
+
+他宣布内阁小改组阵容时说，原任外交部副部长拿督卢卡尼斯曼受委为高等教育部长，取代拿督斯里赞比里博士。
+
+他说，原任首相署（联邦直辖区）副部长拿督罗思辉则调任外交部副部长，取代卢卡尼斯曼；至于纳闽国会议员拿督苏海里，则受委为首相署（联邦直辖区）副部长。
+
+他指出，此次内阁改组建议已获得国家元首苏丹依布拉欣御准，调整仅涉及部长及副部长职务，不涉及其他职位。
+
+“我谨向陛下的英明与智慧致以崇高敬意，感谢陛下理解并确定，任何决策都必须在我国自独立以来所奉行的君主立宪框架内进行。”
+
+安华今日在霹雳州教育局召开新闻发布会时，这么说。
+
+標籤：安华：法迪拉成唯一副揆·卢卡尼斯曼受委高教部长、news malaysia
+
+
+---
 ### 安华明日在怡保宣布内阁小改组
 
 *2026-12-28 17:58｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F39ee5495a5cbfc7e4abf36b1be9ec0246b32259659e2a&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/39ee5495a5cbfc7e4abf36b1be9ec0246b32259659e2a?w=1200&ssl=1&quality=75"></div>
 
 （和丰28日马新社讯）首相拿督斯里安华明日将在怡保针对内阁小改组作出重要宣布。
 
@@ -36,6 +78,12 @@
 
 也是交通部长的陆兆福说，该党所有正副部长将继续全力履行各自的职责，确保联邦政府行政工作顺畅，并为国家及人民生活带来正面影响。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：安华明日在怡保宣布内阁小改组、news malaysia
 
 
@@ -44,7 +92,7 @@
 
 *2026-12-28 15:31｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03&q=75"></div>
+<div align="center"><img src="https://web14.bernama.com/storage/photos/b8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03"></div>
 
 （布城28日马新社讯）交通部长陆兆福指出，该部正准备一份内阁文件，建议为每日往返新山与新加坡且使用柔新捷运系统（RTS）通勤的马来西亚人推出月票。
 
@@ -60,61 +108,49 @@
 
 新柔捷运预计于2027年2月投入客运服务。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：交通部拟推出柔新捷运月票·陆兆福：便利新马往返国人、news malaysia
 
 
 ---
-### 国家元首：联邦政府维持现状·今后面圣仅限国家行政事务
+### 提升乡区生活水平拓展经济机会·赛夫丁：落实发展规划直接惠民
 
-*2026-12-28 15:12｜BERNAMA*
+*2026-12-29 11:05｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4d47abc9af3f880c2a2eb87d4b9746c6b32029a5d410&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e?w=1200&ssl=1&quality=75"></div>
 
-（吉隆坡28日马新社讯）联邦政府将维持现状，直至首相拿督斯里安华向国家元首苏丹依布拉欣陛下提出有关国会在任期届满前解散事宜的劝告。
+（布城29日马新社讯）新任乡村及区域发展部长拿督斯里赛夫丁纳苏申的工作重点是将乡村发展规划，转化为直接惠及人民的成果，尤其是要改善乡区的生活水平及拓展经济机会。
 
-国家王宫发文告说，陛下也御准所有正副部长重返内阁履职，并同意首相提出对内阁进行小幅改组的劝告。
+他说，乡区部已通过2026至2030年乡区部策略计划，立定明确方向，并以此为基础，继续推动已拟定的发展议程。
 
-同时，苏丹依布拉欣发出严厉警告，表明陛下对涉及政党政治事务的任何游说，一概不予理会。
+他今日在面子书发文说：“本届政府任期仅剩逾一年，昌明政府致力于充分利用剩余时间，专注在发展议程及解决人民面对的问题。”
 
-陛下也强调，今后任何面圣安排，仅限于国家行政事务。
+赛夫丁纳苏申指出，他受委托掌管该部，也肩负发挥领导作用及协助落实既定发展议程的责任。
 
-“我希望各方继续做好本身的工作，以维护人民利益及国家稳定。这理应是政府在任期初期宣誓就职后所着重的首要事项。”
+“无论我受托在哪个岗位服务，我的首要任务始终如一，那就是为人民办事。”
 
-根据文告，苏丹依布拉欣在新山巴西柏兰宜王宫接见安华近两小时后，作出上述谕令。
+他说，发展工作能否取得成功，也取决于该部及旗下机构的团队能否加强廉正及提升传递系统的成效。
 
-安华乘坐的轿车在早上约11时8分抵达王宫，并在中午约12时55分离开。
+“我们将以团队方式合作，互相提醒及改进，加强廉正、提升传递系统的成效，并确保以负责任的态度管理政府的每一笔开销。”
 
-较早前，陛下的座驾在早上10时25分驶入宫。
+赛夫丁纳苏申说，衡量该部发展议程的成效，在于所落实的措施能在多大程度上改善乡民的生活水平、拓展经济机会及增进福祉。
 
-另一方面，巫统总秘书拿督阿斯拉夫说，巫统感谢苏丹依布拉欣陛下谕令联邦政府维持现状，以及该党代表在政府中的所有职位得以保留。
+他也深信，乡区部团队及旗下机构能够履行所赋予的委托。
 
-他今天发文告说，陛下作出维持现状的谕令也明确指出，联邦政府将保持不变，直至首相拿督斯里安华向陛下提出有关国会在任期届满前解散事宜的劝告。
+“还有许多工作等着我们。若真主应允，我们将为了人民，尽力履行这项委托。”
 
-標籤：国家元首：联邦政府维持现状·今后面圣仅限国家行政事务、news malaysia
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
 
----
-### 砂拉越新内阁今正式组成·11部长33副部长宣誓就职
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F07e614d0d310ed4a49f42bb736d62c216288c146ab0eb-medium&q=75"></div>
 
-*2026-12-28 12:31｜BERNAMA*
-
-砂拉越新内阁今正式组成·11部长33副
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1c78f262fb68a94e4e6555adcf0dcb1d6b31e62021c45&q=75"></div>
-
-（古晋28日马新社讯）砂拉越新届州政府今日展开新篇章，11名部长及33名副部长在砂拉越元首敦旺祖乃迪面前宣誓就职。
-
-州内阁委任状移交及宣誓就职仪式于今早10时在砂拉越州元首府礼仪厅举行，并由砂拉越总理丹斯里阿邦佐哈里见证。
-
-阿邦佐哈里及3名副总理，即拿督阿玛道格拉斯、拿督阿玛阿旺登雅及拿督阿玛沈桂贤，早前已率先宣誓就职。
-
-随着今日举行宣誓仪式，砂拉越新届州内阁正式组成，共有48名成员，包括总理、14名部长包括3名副总理，以及33名副部长。
-
-阿邦佐哈里昨日宣布砂拉越新内阁阵容，部长人数从10人增至14人，同时有13名新面孔，全部受委为副部长。
-
-他昨日强调，新内阁的表现和施政成效将在2027年首季接受检讨，重点评估各项既定优先事项、目标和预期成果的落实进度。
-
-標籤：砂拉越新内阁今正式组成·11部长33副部长宣誓就职、news malaysia
+標籤：提升乡区生活水平拓展经济机会·赛夫丁：落实发展规划直接惠民、news malaysia
 
 
 ---
@@ -122,7 +158,7 @@
 
 *2026-12-29 09:49｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd3aba5cacc6f14d9c6ea9a8423b044656a5348d82d738&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d3aba5cacc6f14d9c6ea9a8423b044656a5348d82d738?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡29日马新社讯）房屋及地方政府部长倪可敏指出，该部已鉴定4个地点，用于实施垂直学校试点计划，以满足高密度住宅区对教育设施的需求，并确保城市发展与充足的社会设施配套同步推进。
 
@@ -146,7 +182,11 @@
 
 他说，政府也关注低价及中价分层住宅的维修保养问题，其中拨出6500万令吉予大马房屋维修基金，以及4725万令吉予房屋维修计划，确保住宅建筑物及设施保持良好、安全及舒适的居住状况。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F60211d19cc1622de4f1dd726ff574f956b223b7914ff7-medium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：垂直学校试点计划锁定4地点·倪可敏：满足高密度住宅需求、news malaysia
 
@@ -158,7 +198,7 @@
 
 和丰获350万额外拨款 · 安华：修复维
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa94d0a1c7d0a1df9ba141a8652a6d476b32320216ffc&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa94d0a1c7d0a1df9ba141a8652a6d476b32320216ffc?w=1200&ssl=1&quality=75"></div>
 
 （和丰28日马新社讯）首相拿督斯里安华宣布发放350万令吉额外拨款予和丰国会选区，以修复及维护当地的人民设施。
 
@@ -176,7 +216,11 @@
 
 安华也在会上向5名受惠者分发开学援助金，并移交昌明设备予5名大专生，以及通过昌明社区繁荣计划@B40企业家扶持计划（SejaTI MADANI@Usahawan B40），向5名从事食品及缝纫业的本地企业家发放援助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F60211d19cc1622de4f1dd726ff574f956b223b7914ff7-medium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：和丰获350万额外拨款 · 安华：修复维护人民设施、news malaysia
 
@@ -186,7 +230,7 @@
 
 *2026-12-28 17:28｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F60211d19cc1622de4f1dd726ff574f956b223b7914ff7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/60211d19cc1622de4f1dd726ff574f956b223b7914ff7?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡28日马新社讯）随着中国执法当局上周五在一艘私人游艇上查获230公斤疑似可卡因的毒品，并扣留4名马来西亚公民，大马警方已立案调查，以鉴定涉及此案的贩毒集团。
 
@@ -212,6 +256,12 @@
 
 APMM总监拿督莫哈末罗斯里说，该游艇和所有涉案人士目前均被中国执法当局扣留，以根据该国法律展开进一步调查。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：4大马人游艇藏毒品在中国落网·武吉阿曼立案调查涉案贩毒集团、news malaysia
 
 
@@ -220,7 +270,7 @@ APMM总监拿督莫哈末罗斯里说，该游艇和所有涉案人士目前均�
 
 *2026-12-28 18:54｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F088882d6ca4e91b19f0a168cc825691d6b321b1ee89c7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/088882d6ca4e91b19f0a168cc825691d6b321b1ee89c7?w=1200&ssl=1&quality=75"></div>
 
 （古晋28日马新社讯）石隆门州议员拿督亨利吉聂强调，他昨日宣布辞去砂拉越民进党（PDP）署理主席职并非由于未受委州部长而闹情绪，而是在砂拉越2026至2030年新届内阁阵容公布后，为维护党的形象而作出该决定。
 
@@ -254,6 +304,12 @@ APMM总监拿督莫哈末罗斯里说，该游艇和所有涉案人士目前均�
 
 针对亨利建议直接委任朋光填补有关职务空缺，张庆信指出，此举不可行，必须获得党代表的同意，或通过下一届党选程序决定。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：为免引发混淆负面观感维护党形象·亨利否认闹情绪辞民进党署理主席、news malaysia
 
 
@@ -264,7 +320,7 @@ APMM总监拿督莫哈末罗斯里说，该游艇和所有涉案人士目前均�
 
 空军基地运毒案：大卫乌丁今起在SOSMA
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd11b43d8da4833308426694e6914e0496b31ef31e8493&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d11b43d8da4833308426694e6914e0496b31ef31e8493?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡28日马新社讯）涉嫌利用空军资产走私毒品的犯罪集团主嫌大卫乌丁，从今日起在2012年国家安全罪行（特别措施）法令（SOSMA）下被扣留。
 
@@ -280,6 +336,12 @@ APMM总监拿督莫哈末罗斯里说，该游艇和所有涉案人士目前均�
 
 截至目前，共有29人被捕，包括9名空军军人、2名监狱局人员、1名关税局官员、15名平民及1名外籍人士。此案起获的毒品估计重达1136公斤，价值5688万令吉，另有总值77万8700令吉的资产遭扣押。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：空军基地运毒案：大卫乌丁今起在SOSMA下被扣、news malaysia
 
 
@@ -290,7 +352,7 @@ APMM总监拿督莫哈末罗斯里说，该游艇和所有涉案人士目前均�
 
 APM加强备灾应对东北季风 · 必要时调
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0bae5182a74b4cc131b0963eecc367de6947ccf341cca&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0bae5182a74b4cc131b0963eecc367de6947ccf341cca?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡28日马新社讯）随着多个地区尤其是半岛东海岸州属发生水灾，马来西亚民防部队（APM）加强行动准备工作应对东北季候风。
 
@@ -308,6 +370,12 @@ APM也劝请住在低洼地区、靠近河流及水灾高风险区的居民，�
 
 APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害的准备工作，以保障社区的安全及福祉。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：APM加强备灾应对东北季风 · 必要时调动各县州人力资产、news malaysia
 
 
@@ -316,7 +384,7 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 *2026-12-28 11:42｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F7bedb3f244d3bb987fe19e4b5ee8e4e06b31da72e9dcb&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7bedb3f244d3bb987fe19e4b5ee8e4e06b31da72e9dcb?w=1200&ssl=1&quality=75"></div>
 
 （布城28日马新社讯）乡村及区域发展部长拿督斯里赛夫丁纳苏申指出，他将致力延续部门的政策与计划，并与2026至2030年乡村及区域发展部策略计划保持一致。
 
@@ -346,6 +414,12 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 “我昨天也与首相会面。他还问我什么时候打卡上班？有关委任已经宣布好几天了。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：赛夫丁走马上任掌管乡村部·延续部门政策与计划以惠民、news malaysia
 
 
@@ -354,7 +428,7 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 *2026-12-27 17:31｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F170bacfb971eb58568651cf78c5595b46b30dad2f3048&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/170bacfb971eb58568651cf78c5595b46b30dad2f3048?w=1200&ssl=1&quality=75"></div>
 
 （古晋27日马新社讯）石隆门区州议员拿督亨利吉聂今日宣布辞去砂拉越民主进步党（PDP）署理主席职，即日起生效。
 
@@ -376,43 +450,13 @@ APM也呼吁民众通过合作及采取审慎行动，共同加强应对灾害�
 
 除了亨利吉聂，砂民进党两名资深领袖拿督斯里黄顺舸及佐尼戈拉容也在11月23日宣布退党。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：亨利吉聂辞砂民进党署理主席职、news malaysia
-
-
----
-### 帆船藏230公斤疑似可卡因 · 4大马人遭中国执法当局扣留
-
-*2026-12-27 17:16｜BERNAMA*
-
-帆船藏230公斤疑似可卡因 · 4大马人遭
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc77b074fd313ca8d3f341c5caae8922f5f2670459b269&q=75"></div>
-
-（布城27日马新社讯）大马海事执法机构（APMM）证实，中国执法当局于本月25日在一艘在浮罗交怡注册的私人帆船，发现230公斤疑似可卡因的毒品，并扣留4名大马公民。
-
-APMM总监拿督莫哈末罗斯里说，被逮捕的人士年龄介于20至28岁，分别为1名船长和3名船员。
-
-他今天发文告说，该艘帆船于本月24日通报引擎故障，中国海警局随后对该艘帆船展开紧急救援行动后发现上述毒品。
-
-他指出，布城海事搜救协调中心（MRCC）在早上8时25分接获紧急通报，由于事发地点位于香港海上搜救区（MSRR），该中心即向香港海上救援协调中心和中国海警局寻求援助。
-
-“中国海警局于同一天下午5时17分成功寻获该艘船，接着提供技术援助。
-
-“然而，布城海事搜救协调中心于12月25日下午6时05分接获中国海警局行动中心正式通知，有关执法人员在彻查该艘船时，发现7包疑似可卡因的毒品。”
-
-莫哈末罗斯里说，该4名大马公民和帆船已被中国执法当局扣押，以根据中国法律展开深入调查。
-
-他提到，布城海事搜救协调中心已在昨天早上10时，向中国海警局提出正式的后续要求，以获取扣留详情，如今等待回复。
-
-他指出，APMM将继续密切关注案件进展，并确保与相关执法当局保持协调和沟通，以维护国家利益，以及遵守我国在国际层面打击海事罪案的承诺。
-
-他强调，APMM严正看待任何毒品走私和跨境犯罪活动，尤其是对国家安全、利益和国家声誉构成影响的活动。
-
-“APMM不妥协于任何滥用大马船只注册，进行犯罪活动的行为。
-
-“在处理这类受到高度关注的案件时，我们的首要任务是确保每一项行动以专业及协调一致的方式展开，并遵循法律和国际合作框架。”
-
-標籤：帆船藏230公斤疑似可卡因 · 4大马人遭中国执法当局扣留、news malaysia
 
 
 ---
@@ -468,6 +512,12 @@ APMM总监拿督莫哈末罗斯里说，被逮捕的人士年龄介于20至28岁
 
 “我们理解此次服务中断为客户带来的不便与担忧，并向客户致歉。保障客户资金及资料安全，始终是银行的首要任务。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：马银行新加坡网络安全事故·138客户22.7万新元被转走、news malaysia
 
 
@@ -497,6 +547,12 @@ APMM总监拿督莫哈末罗斯里说，被逮捕的人士年龄介于20至28岁
 同时，视频也展现我国与邻国的友好关系，包括黑木山至沙道的新道路通车仪式、第27届马汶年度领袖磋商会、第13届马新领导人非正式峰会，以及我国在国际层面致力于维护和平及人道精神的坚定立场，包括与缅甸总统敏昂莱展开的外交举措。
 
 安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华回顾2026年外交成果 · 大马在国际舞台发挥作用、news malaysia
 
@@ -538,7 +594,33 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 “完善数据整合的目的是让发展商能够根据实际市场需求作出更明智的决定，而非主要依赖假设或个别市场评估。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：未售房产库存非等同供应过剩·成熟区仍吸引发展商开发住宅、news malaysia
+
+
+---
+### 税局调整预先裁决缴费方式·今起须用虚拟账号付申请费
+
+*2026-12-24 18:22｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2&q=75"></div>
+
+（赛城24日马新社讯）税务预先裁决（Ketetapan Awal）申请费从今日起须通过虚拟账号（VA）缴付，以取代原有使用银行汇票及支票的人工缴费方式。
+
+内陆税收局今日发文告指出，此举符合该局通过MyTax网站推动服务数码化的议程，旨在让缴费更简便、快捷及高效。
+
+预先裁决是税收局提供的一项服务，旨在让纳税人明确了解并确认适用的税务处理方式，并确保1967年所得税法令各项条文对纳税人的适用标准一致。
+
+税收局指出，纳税人须提供税务识别号码（TIN）、付款人姓名及缴付金额等资料，以申请及生成虚拟账号。
+
+“税收局将向申请人通报所生成的虚拟账号，申请人须使用该账号，以通过网上银行、银行柜台或自动提款机缴费。”
+
+標籤：税局调整预先裁决缴费方式·今起须用虚拟账号付申请费、news malaysia
 
 
 ---
@@ -577,6 +659,12 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 “保诚希望鼓励年轻人及早建立理财基础，让他们更有信心地管理当下的财务，同时为自己和所爱的人逐步实现理想的未来。”
 
 本次嘉年华由保诚保险与砂拉越马来西亚大学（UNIMAS）联办，并获得瀚亚投资、国民信托基金公司（ASNB）、艾芬银行、砂拉越进步阵线（AZAM），及砂拉越经济发展机构（SEDC）的支持。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力、news malaysia
 
@@ -626,6 +714,50 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 
 ---
+### 飞行医生服务暂停启动替代方案·4机构助卫生部提供内陆空中医疗
+
+*2026-09-13 15:21｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff32c74b09156c1db9d6d5ba0b3d2b6506aa64b68249d7&q=75"></div>
+
+（哥打峇鲁13日马新社讯）随着砂拉越内陆地区“飞行医生服务”（FDS）暂停以进行直升机事故调查，卫生部启动替代方案，通过4家执法机构协助展开空中医疗任务，为有医疗需求的居民提供援助。
+
+这4家机构分别是大马皇家警察、大马皇家空军、大马海事执法机构，以及大马消拯局。
+
+卫生部长拿督斯里祖基菲里阿末博士说，在涉及飞行医生服务直升机事故的调查完成之前，将暂时采用上述服务。
+
+“目前启动的替代方案之一，是寻求消拯局通过空中紧急医疗救援服务（EMARS）提供协助。
+
+“我之前已在文告提到，我们已经启动相关措施，并采取其他可行方案或替代方式。”
+
+他今日在彭加兰仄巴的阿尔卡罗马清真寺，陪同护送“飞行医生”直升机事故罹难者之一艾努医生的遗体后，对记者这么说。
+
+他说，卫生部不能让有关服务中断太久，也会进一步加强安全措施。
+
+“卫生部目前正等待有关当局的调查结果，之后才决定下一步行动，以进一步强化安全措施，并恢复飞行医生服务的营运。
+
+“旗下共有7支飞行医生服务团队，为约1万4000至1万5000名一般交通路线难以到达的内陆地区居民提供服务。”
+
+另一方面，卫生总监拿督马哈达说，卫生部将按照卫生部长的指示，评估并重新检讨飞行医生服务所有相关合约。
+
+不过，他拒绝置评涉事直升机被指机龄已高的说法，并表明应交由负责调查事故的民航管理局（CAAM）处理。
+
+他今日为2026年马来西亚创伤大会（MTC）主持开幕式后对记者说，飞行医生服务医护人员目前每趟任务可获得30令吉津贴，也将纳入本次检讨范围。
+
+卫生部在该直升机事故发生后，随即宣布暂缓飞行医生服务，以便全面评估该服务的安全与营运机制。
+
+有关评估将涵盖飞行医生服务的整体服务框架，包括合约、治理、运作安全、服务覆盖需求，以及现有服务模式的成效。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：飞行医生服务暂停启动替代方案·4机构助卫生部提供内陆空中医疗、news malaysia
+
+
+---
 ### 房地部拨642万推环境卫生运动 · 艾曼阿蒂拉：提升环境卫生标准
 
 *2026-09-13 13:27｜BERNAMA*
@@ -651,6 +783,12 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 她也说，今年房地部环境卫生运动从原有的6个次计划扩大至8个，新增“苍蝇滋生管控运动”和“清洁夜市运动”。
 
 另外6个运动分别是预防骨痛热症运动、灭鼠运动、清洁食肆运动、清洁巴刹运动、“BMW”地方政府清洁公厕运动，以及流浪动物管理运动。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：房地部拨642万推环境卫生运动 · 艾曼阿蒂拉：提升环境卫生标准、news malaysia
 
@@ -682,6 +820,12 @@ Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保�
 
 “至于保险等事务，主要涉及其他负责监管保费等方面的机构。因此，正如我刚才一开始所说，这类问题涉及其他机构，而我们也已经与相关机构展开合作，以处理相关事项。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：医保涨或致政府医院病患增·卫生部持续规划和预测应对、news malaysia
 
 
@@ -706,7 +850,49 @@ Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保�
 
 环境局指出，任何人士若对使用环境局名义发出的信函或文件的真实性存有疑问，受促通过官方渠道直接向环境局求证。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：环境局名义信函文件·非官方渠道发出无效、news malaysia
+
+
+---
+### 飞医直升机事故：5罹难者遗体今早移交家属
+
+*2026-09-13 11:03｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0ea8ab8646771d9ffe066d19d885a4016aa61270b03b7&q=75"></div>
+
+（吉隆坡13日马新社讯）卫生部长拿督斯里祖基菲里阿末博士说，弄勒浪飞行医生服务（FDS）直升机事故5名罹难者的遗体通过脱氧核糖核酸（DNA）分析鉴定身份之后，已于今早在美里医院法医部移交予家属。
+
+他今天发文告说，卫生部在警方和大马化学局正式鉴定罹难者身份后，协调把遗体运往各个安葬地点。
+
+他指出，艾努医生遗体将通过大马皇家空军专机从美里运往吉兰丹哥打峇鲁，并安葬在彭加兰芝柏里格德柏穆斯林墓园。
+
+他说，护士黛布拉遗体则将通过飞机从美里运往古晋，于周一（14日）在甘榜瑟玛当下葬；护士洁西巴雅遗体也将于今天从美里医院运回家，葬礼将于周一在蓝卑尔婆罗洲福音墓园。
+
+他也说，助理医疗官亚历克森遗体将于今天从美里医院运回家，并在周二（15日）葬于蓝卑尔圣公会墓园。
+
+“机师再诺遗体将通过马航的航班从美里运往吉隆坡国际机场第一航厦，下葬于森美兰新那旺Forest Height墓园。”
+
+祖基菲里感谢大马武装部队提供大马皇家空军后勤设备，把罹难者遗体运回半岛。
+
+他也向警方、大马化学局、消拯局、砂拉越伊斯兰宗教局（JAIS）、美里医院管理层，以及所有参与搜救行动至处理遗体事务的相关机构致以谢意。
+
+他强调，随着飞行医生服务暂时停止，以展开调查、审查及全面评估，卫生部继续加强与消拯局的战略合作，以支持紧急医疗后送（MEDEVAC）行动顺利进行。
+
+他也感谢人民在这起不幸事件，对医护人员及罹难者家属给予关怀、祈祷与支持。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：飞医直升机事故：5罹难者遗体今早移交家属、news malaysia
 
 
 ---
@@ -764,6 +950,12 @@ Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保�
 
 “我们相信接替人力计划非常重要，因此会寻找培训新人的方式。我相信，如果我们走进玲珑芝宁垦殖区等甘榜，就能找到有意加入这项服务的青年。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：公开面试直接登门方式招募·公服委会填补逾千护士空缺、news malaysia
 
 
@@ -808,6 +1000,12 @@ Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保�
 
 “对大马而言，战略自主意味着拥有选择自身道路的自由，并在关键时刻有勇气坚持自己的选择。作为金砖国家伙伴国，大马希望本着这个精神做出贡献。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：安华：国家不应为还债牺牲民祉、news malaysia
 
 
@@ -816,7 +1014,7 @@ Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保�
 
 *2026-09-13 17:06｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260913215305/https:/web14.bernama.com/storage/photos/714e8bc9ba76b5867bc099fc4637055d6aa6676fcce1e?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F714e8bc9ba76b5867bc099fc4637055d6aa6676fcce1e&q=75"></div>
 
 （新德里13日马新社讯）首相兼财长拿督斯里安华在第18届金砖国家领导人峰会结束后，启程前往印度南部的喀拉拉邦，展开其印度工作访问的第二站。
 
@@ -854,6 +1052,12 @@ Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保�
 
 根据媒体报道，印尼有关当局称载有243名乘客的“Virgo Transport 8”号客船于星期天凌晨在爪哇海域失联，其中103人获救，1人死亡，其余人士仍失联。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：“Virgo Transport 8”客船失联 · 外交部：没信息显示大马人涉及、news malaysia
 
 
@@ -885,6 +1089,12 @@ Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保�
 “与此同时，国行将继续采取适当措施，加强国家金融体系的安全与韧性。”
 
 国行也劝请民众通过其官方渠道、政府机构、金融机构或支付服务供应商获取最新及可靠资讯，并时刻提防任何诈骗企图。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：国行：银行体系稳健存款安全·民众可通过多种渠道办理交易、news malaysia
 
@@ -962,6 +1172,12 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “凭借25年的特百惠业务经验，以及连续13年创下大马最高销售额的纪录，我有信心，这项新商业模式将为各方创造更多机会。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：特百惠委任唯一经销商续留大马市场、news malaysia
 
 
@@ -1006,6 +1222,12 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 他说，有关法案的修正本质上属于行政与执法层面的调整，并非推介新税或提高税率。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚、news malaysia
 
 
@@ -1049,6 +1271,12 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 他说，政府继续致力于根据2023年公共财政及财政责任法令，循序渐进推进财政整顿，同时巩固收入、通过目标式补贴优化开销，以及优先落实高影响力的发展计划。
 
 政府也将加强债务管理，以及对负债和财政风险的监督，以提升国家财政韧性。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：石油收入占比降至15% · 财政逐步摆脱油价牵动、news malaysia
 
@@ -1102,6 +1330,12 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 其他重点包括本地成分要求，确保更多中小微企业参与大型计划；简化中小微企业融资、放宽融资条件和提供更多元化的融资选项，以及增强本地经济韧性，提高国内生产能力并减少对外国企业的依赖。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：强化中小微企业生态系统·企合部扩大融资市场准入、news malaysia
 
 
@@ -1135,6 +1369,12 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 此外，张念群指出，国家数码公司（DNB）所建设的5G网络，目前在全国拥有7468个基站，人口密集区覆盖率达82.4%；至于由U Mobile开发的第二5G网络，已有8049个基站完成升级，以支持5G服务，人口密集区覆盖率达90.5%。
 
 “在槟城，DNB已设立447个5G基站，人口密集区覆盖率达91.9%；U Mobile则已完成411个基站的升级，覆盖率达99.6%。”
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】、news malaysia
 
@@ -1175,6 +1415,12 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 本案主控官为沙巴州检控主任娜兹雅、副检察司沙里尔艾扎及莫哈末沙里尔，所有被告皆无律师代表。
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
@@ -1223,6 +1469,12 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 调查也显示，警方人员可能涉及泄露执法行动计划、协助毒品运送，以及在监狱内进行毒品分销活动。
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
@@ -1290,6 +1542,12 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：拉赫蒙结束访问离马、news malaysia
 
 
@@ -1330,6 +1588,12 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
 
 
@@ -1364,6 +1628,12 @@ HKC 是一家显示技术公司，专注于显示器及其他显示产品的研�
 
 SOURCE: HKC Corporation Limited
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：HKC、news malaysia
 
 
@@ -1397,6 +1667,12 @@ PU Prime 成立于 2015 年，是全球领先的金融科技公司，也是值�
 SOURCE: Pacific Union Seychelles Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”、树立移动交易新标杆、news malaysia
 
@@ -1435,6 +1711,12 @@ YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合
 此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/b24cf63e-c7e2-45c5-8a42-897775291e33
 
 SOURCE: YYForce Inc.
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：全面加速集团 AI 转型、news malaysia
 
@@ -1490,27 +1772,11 @@ Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致
 
 SOURCE: Parabilis Medicines, Inc.
 
-標籤：news malaysia
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
 
----
-### YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无人机外立面清洗服务
-
-*2026-12-18 17:53｜BERNAMA*
-
-YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
-
-旗下子公司 FacadeVision AI 完成首个商业项目落地，无需屋顶锚点即可将作业时间缩短 33%–50%
-
-新加坡, Dec 18 (Bernama) -- YYForce Inc. (NASDAQ：YFOR，以下简称“YYForce”或“公司”) 是一家总部位于新加坡的 AI 赋能型一线劳动力、机器人及设施解决方案提供商。公司今日宣布，其于新加坡注册成立的子公司 FacadeVision AI Pte. Ltd. (以下简称“FacadeVision AI”) 已成功完成在新加坡的首个商业无人机清洗项目——为一处有地住宅物业清洗太阳能电池板。
-
-依托传统绳索作业领域约六年的运营经验，FacadeVision AI 合资团队 (由 YYForce 与 Integral Cleaning 按 70:30 比例组建) 部署了专业高空清洗无人机，以解决传统建筑外墙维护在安全性、基础设施及效率方面的局限。
-
-在首个有地住宅太阳能电池板清洗项目中，FacadeVision AI 无人机系统在 1 小时内完成了全部实际清洗工作。包含运输、进场调动与设备架设在内的全流程端到端作业，耗时约 2 小时。相比之下，同类范围的传统绳索作业通常需要 3 至 4 小时 (其中绳索架设约 1 小时、清洗 1 至 2 小时、撤收约 1 小时)，总作业时间缩短了 33% 至 50%。
-
-当拓展至规模更大的商业物业时，FacadeVision AI 预估，传统绳索作业需要 10 个工作日的幕墙或太阳能清洗项目，采用无人机技术有望在 4 至 5 个工作日内完成（含进场调动及雨天等天气缓冲），项目工期预计可缩短 50% 至 60%。
-
-FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能源运维的结构性需求不断增长之际：
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：news malaysia
 
@@ -1568,6 +1834,12 @@ SOURCE: GTC Global Trade Capital Co. Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：表彰年度成就、news malaysia
 
 
@@ -1586,34 +1858,10 @@ AWING 深耕越南十年后战略焕新，推出
 
 AWING 的生态体系由四大商业解决方案构成：
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c60b90a65676cc0f68c208de1c2473069feb2e977d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/788c59edd6b565d478e5038a1bde16506b33236219a5e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1095076e939cc3ab7167982d157dbb606b331fc9b3321-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：AWING 深耕越南十年后战略焕新、推出六大解决方案生态体系、驱动业务增长、news malaysia
-
-
----
-### 国际关注度大幅攀升，昭示阿根廷新机遇
-
-*2026-12-17 11:26｜BERNAMA*
-
-伦敦, Dec 17 (Bernama) -- 国际居留与公民身份咨询机构 Henley & Partners 已在布宜诺斯艾利斯开设新办事处；2026 年 1 月至 11 月， 阿根廷 在该机构全球咨询量中位列第三，仅次于 葡萄牙 和 澳大利亚 。新办事处将帮助具有跨境流动能力的投资者和企业家对接当地专业资源、发掘当地机遇，同时协助阿根廷家庭了解已有的国际 居留 与 公民身份 选项。
-
-该机构自有数据显示，10 月有关阿根廷的咨询量较 9 月激增 131%，凸显国际投资者对该国关注度的大幅上升。这一数字反映的是对一项尚未开放的公民身份选项的初步兴趣，而非正式申请、经核实的迁居计划或资金承诺。
-
-Henley 在全球设有 70 多家办事处 ，已为逾 3 万名客户提供服务，并为这些交流带来全球视角。其 政府咨询业务 涵盖 20 多项委托，已在全球协助吸引逾 150 亿美元外国直接投资。就该机构提供咨询的各国居留与公民身份 选项 而言，2026 年 1 月至 11 月，该机构收到来自 115 个以上不同国籍人士的申请，涉及 50 多个项目，其中美国籍申请人的数量最多。
-
-更宏观的背景是，各国政府正加紧争取私人资本背后的企业家和企业。在地缘政治局势紧张、经济前景不明朗的背景下，该机构发现，寻求备选方案的家庭对阿根廷及其邻国乌拉圭、智利和巴拉圭的兴趣日益浓厚；这些家庭希望拥有第二居所，或在形势变化时能够灵活迁居。
-
-根据 UBS Billionaire Ambitions Report 2026 ，全球亿万富豪财富达 19.7 万亿美元，同比增长近 25%，其中逾三分之二由白手起家的亿万富豪持有。与此同时， Cerulli Associates 预计，到 2048 年，美国将有 124 万亿美元财富转移给继承人和慈善机构，预示着私人财富的归属与管理方式将发生深刻的代际变化。
-
-Henley & Partners 管理合伙人兼政府咨询业务主管 Philippe Amarante 认为，这一机遇远不止于任何单一投资途径。“阿根廷的机遇不只是吸引投资，而是吸引投资者——以及可能随之而来的企业、人脉和机遇。真正的竞争在于争取投资者更长期的投入，而这有赖于可预期的规则、可信的机构，以及能让企业家创办并发展壮大企业的环境。”他指出。
-
-阿根廷在农业、能源、关键矿产、科技和创业人才方面具备优势。Henley 的 Global Wealth Mobility Framework 从 12 个维度评估目的地吸引力，也说明了税收与监管的可预期性、资本流动性、可信赖的本地合作伙伴以及对落实执行的信心为何与任何单项投资激励同样重要。
-
-国际先例可供参考。据 葡萄牙移民与边境事务局 (SEF) 统计，2012 年 10 月至 2023 年 9 月，该国投资者居留项目录得 73.2 亿欧元投资。与此同时， 新西兰移民局 (Immigration New Zealand) 报告称，2025 年 4 月至 2026 年 11 月，其 Active Investor Plus Visa 项下承诺投资额达 32.3 亿新西兰元。
-
-Henley & Partners 拉丁美洲董事总经理 Michel Soler 提到，布宜诺斯艾利斯办事处的设立，是该机构为加强在拉美主要市场布局而作出的深思熟虑的战略决策。他表示：“资本可以迅速跨境流动；信任的建立则需要更长时间。国际客户需要在当地找到可以信赖的人，阿根廷家庭也理应拥有同等机会，获取海外发展机遇。我们相信，未来几年，对第二居所以及在区域内灵活迁居的需求将持续增长。我们来这里不只是开设一个办事处，更是为了打开大门——而且是双向的。”
-
-布宜诺斯艾利斯办事处由 Belén Gutiérrez Eguía 领导，于 12 月 15 日举行一场不对外开放的合作伙伴招待会，庆祝办事处启用，并将与阿根廷银行、法律、税务和商业领域的专业人士密切合作。“国际网络的实力，取决于它在本地建立的关系。阿根廷拥有专业能力、创业活力和机遇；我们的角色是把这些优势与国际关注衔接起来。但牵线搭桥只是起点——真正的价值在于我们携手共创的成果。”
-
-SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
-
-標籤：国际关注度大幅攀升、昭示阿根廷新机遇、news malaysia

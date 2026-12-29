@@ -172,7 +172,7 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 桃園機場優先通道增3類別 12/31起試辦、估每日服務6百人次 【洪藝晅／雲林崙背詔安腔】桃園國際機場公司今年12月31日起至明年1月31日，試辦擴大第一、第二航廈出境優先通道適用對象，新增頭等艙、商務艙及航空公司認定貴賓3類旅客，每日上午6時至10時部分指定航班適用。 桃園國際機場公司今天發布新聞稿表示，現行優先通道...
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-29-e7075c24bf76603cdd0ff9de7511c176.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-29-e7075c24bf76603cdd0ff9de7511c176.webp&q=75"></div>
 
 【洪藝晅／雲林崙背詔安腔】桃園國際機場公司今年12月31日起至明年1月31日，試辦擴大第一、第二航廈出境優先通道適用對象，新增頭等艙、商務艙及航空公司認定貴賓3類旅客，每日上午6時至10時部分指定航班適用。
 
@@ -266,7 +266,7 @@ TASA指出，FS-8B預計最早於2027年2月搭乘SpaceX Transporter-19共乘發
 
 男大生撞警車亡 交通部：聽到鳴笛速度務必放慢 【黃盛源／新竹關西四縣腔】新北三重警分局警車日前詹姓員警深夜開警車執行支援勤務途中，鳴笛穿越光復路一段與興德路口時，與騎機車的21歲江姓大學生發生車禍，江男傷重不治，責任歸屬引發議論；交通部路政及道安司長吳東凌今天在115年12月份道路交通安全說明記者會表示，呼籲駕駛聽到鳴...
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-29-a861184e27b53b0061ce52e3763c7e58.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-29-a861184e27b53b0061ce52e3763c7e58.webp&q=75"></div>
 
 【黃盛源／新竹關西四縣腔】新北三重警分局警車日前詹姓員警深夜開警車執行支援勤務途中，鳴笛穿越光復路一段與興德路口時，與騎機車的21歲江姓大學生發生車禍，江男傷重不治，責任歸屬引發議論；交通部路政及道安司長吳東凌今天在115年12月份道路交通安全說明記者會表示，呼籲駕駛聽到鳴笛聲時速度務必要放慢，因為有鳴笛聲，代表有警車、救護車或消防車有緊急狀況才會鳴笛閃光，但駕駛的確第一時間恐無法判斷在什麼方向，放慢速度才能爭取容錯空間。內政部警政署國道公路警察局科長婁自強表示，警車鳴笛跟開警示燈代表有緊急狀況要處理，這時警車有優先權，若車前方有狀況，一定會特別留意，但若是通過路口後，又從後方或側邊的追撞，就屬於無法注意的範圍，至於男大生的個案還要看現場調查到底是怎麼撞的。（中央社）
 
@@ -286,7 +286,7 @@ TASA指出，FS-8B預計最早於2027年2月搭乘SpaceX Transporter-19共乘發
 
 新加坡航空、酷航2027年起禁止逾100Wh行動電源上機 【宋涵葳／臺中東勢大埔腔】根據新加坡航空公告，新航與酷航2027年起禁止旅客攜帶超過100瓦時（Wh）行動電源登機。 新加坡航空（Singapore Airlines）今天在臉書發文表示，新航與酷航（Scoot）將於2027年1月1日起，依循國際航空運輸協會（I...
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-909adb167e4a804a9e2667adc5bf0804.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-909adb167e4a804a9e2667adc5bf0804.webp&q=75"></div>
 
 【宋涵葳／臺中東勢大埔腔】根據新加坡航空公告，新航與酷航2027年起禁止旅客攜帶超過100瓦時（Wh）行動電源登機。 新加坡航空（Singapore Airlines）今天在臉書發文表示，新航與酷航（Scoot）將於2027年1月1日起，依循國際航空運輸協會（IATA）更新的行動電源攜帶準則。 新航指出，旅客最多可攜帶2個行動電源登機，並且有責任在登機前自行處理任何超出數量的行動電源；同時禁止旅客帶超過100瓦時（Wh）行動電源登機。 根據規定，行動電源必須置於隨身行李中，不得託運，並應放置於容易取用的位置。 2025年4月1日起，新加坡航空即禁止旅客在航班途中使用行動電源，或透過機上USB為行動電源充電。(中央社)
 
@@ -306,7 +306,7 @@ TASA指出，FS-8B預計最早於2027年2月搭乘SpaceX Transporter-19共乘發
 
 116年元旦連假3天 北市垃圾正常收運 【戴君儒／新竹竹北海陸腔】元旦起3天連假，台北市環保局今天表示，清潔隊於元旦逢週五、2日均照常收運垃圾，3日適逢週日，依慣例停收垃圾。台北市環保局提醒無法配合垃圾收運時間者，可利用北市30處垃圾限時收受點丟垃圾，詳細地點可參閱官網的「台北市政府環境保護局回收限時收受點」表列資訊。...
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-6dab1cddf13d6ec35f86a141d8c9f270.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-6dab1cddf13d6ec35f86a141d8c9f270.webp&q=75"></div>
 
 【戴君儒／新竹竹北海陸腔】元旦起3天連假，台北市環保局今天表示，清潔隊於元旦逢週五、2日均照常收運垃圾，3日適逢週日，依慣例停收垃圾。台北市環保局提醒無法配合垃圾收運時間者，可利用北市30處垃圾限時收受點丟垃圾，詳細地點可參閱官網的「台北市政府環境保護局回收限時收受點」表列資訊。（中央社）
 
@@ -826,7 +826,7 @@ TikTok – sohaghossain18 Instagram – hare_krishna_taipei 、 壇車節活動�
 
 *2026-12-24 15:18｜李台源*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-2027-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-2027-1.webp&q=75"></div>
 
 【李台源／綜合報導】2027年元旦起多項新制上路，包括最低工資調升至月薪30900元、時薪205元；產假延長至14週、育兒假放寬至子女未滿9歲；調高每人基本生活費金額、綜所稅免稅額、標準扣除額等。另外，家長關注的「0至18歲兒童及少年成長津貼」也將在明年上路，預估約有306.6萬人受惠。
 
@@ -834,33 +834,33 @@ TikTok – sohaghossain18 Instagram – hare_krishna_taipei 、 壇車節活動�
 
 「調升薪資」方面，勞工最低工資連續第11年調漲，明年起月薪由2萬9500元調整至3萬900元、時薪由196元調整至205元，約261萬餘名勞工受惠，其中台灣本國籍勞工占84%。軍公教員工待遇通案調增4%，是自2018年起第5次調薪，實質薪資調幅達22.1%至27.7%，約73萬人受惠。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-afc87766-c56b-4e6c-a5c4-084ad0779f55-675d4507-d9b4-44a4-872a-2daa78e261f9-encrypted-0-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>行政院公布2027年元旦新制。行政院提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-afc87766-c56b-4e6c-a5c4-084ad0779f55-675d4507-d9b4-44a4-872a-2daa78e261f9-encrypted-0-0.webp&q=75"></div><p align="center"><em>行政院公布2027年元旦新制。行政院提供</em></p>
 
 「減輕負擔」方面，推動全民普發現金1萬元，共享AI紅利，現金普發將採登記入帳、ATM領現、郵局領現、特定對象直接入帳及造冊發放等多元管道。
 
 推動「0至18歲兒童及少年成長津貼」，0至未滿6歲國人，每人每月發放5,000元現金，滿6歲至18歲國人除每月發放2500元現金外，另由政府提撥2500元至專戶存儲投資，約306.6萬人受惠。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-3.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年元旦新制基本工資調漲。行政院提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-3.webp&q=75"></div><p align="center"><em>2027年元旦新制基本工資調漲。行政院提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-4.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年元旦新制軍公教加薪4%。行政院提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-4.webp&q=75"></div><p align="center"><em>2027年元旦新制軍公教加薪4%。行政院提供</em></p>
 
 友善生養與職場育兒新制上路，包含勞工產假由8週延長為14週、陪產（檢）假由7日增加為14日，新增日數薪資由政府全薪補助；育兒留職停薪子女年齡由未滿3歲延長至8歲以下，原30日以日申請之育嬰留職停薪升級加倍為60日之育兒假；放寬育兒留停津貼條件並推動6+3個月給付，增訂雙親均領滿6個月後，得再各領3個月津貼。
 
 另推動三大補助措施，包括育兒減時不扣薪、職務代理津貼最高1日800元、新聘替代人力2萬元等，鼓勵企業打造友善育兒環境。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-6.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年元旦新制0到18歲成長津貼。行政院提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-6.webp&q=75"></div><p align="center"><em>2027年元旦新制0到18歲成長津貼。行政院提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-7.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年元旦新制友善職場。行政院提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-7.webp&q=75"></div><p align="center"><em>2027年元旦新制友善職場。行政院提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-8.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年元旦新制友善育兒環境。行政院提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-8.webp&q=75"></div><p align="center"><em>2027年元旦新制友善育兒環境。行政院提供</em></p>
 
 減輕稅負，調高2026年度每人基本生活費金額，以及2026年度綜所稅免稅額、標準扣除額、薪資所得及身心障礙特別扣除額，約711萬戶受惠、減稅利益約215億元，於明年5月申報綜所稅時適用。針對受國際情勢影響之服務業與製造業，自明年1月1日至6月30日辦理最低工資補貼，全職員工每人每月1400元、部分工時720元。
 
 此外，規劃延長汽機車輛汰舊換新補助期限至2030年底，並延長大型柴油車汰舊換新減徵貨物稅最高40萬元至2030年底，且納入車齡10年以上車輛。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-9.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年元旦新制調增扣除額。行政院提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-9.webp&q=75"></div><p align="center"><em>2027年元旦新制調增扣除額。行政院提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-12.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年元旦新制強化勞工就業保障。行政院提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-12.webp&q=75"></div><p align="center"><em>2027年元旦新制強化勞工就業保障。行政院提供</em></p>
 
 「多元照顧」方面，強化勞工就業保障，刪除65歲就業投保年齡上限，鼓勵高齡就業；將失業給付等待期由14日縮短為7日，減輕失業期間經濟壓力；提高提早就業獎助津貼至60%，鼓勵失業被保險人積極求職。
 
@@ -876,11 +876,11 @@ TikTok – sohaghossain18 Instagram – hare_krishna_taipei 、 壇車節活動�
 
 *2026-12-24 11:28｜更新：2026-12-24 11:29｜李台源*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-20261-120-126-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-20261-120-126-1.webp&q=75"></div>
 
 【李台源／綜合報導】行政院「AI紅利全民共享」 普發1萬元現金 ，規劃從2027年1月20日至24日開放「登記入帳」網路預登記，並依身分證字號及居留證號尾數分流，最快1月26日入帳。其餘領取方式還包括「直接入帳」、「造冊發放」。「ATM領現」及「郵局領現」則將於農曆春節後，分別於2月15日及2月22日陸續開放，民眾可依個人意願選擇領取方式。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-file-1798082176.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>普發現金1萬元五大領取管道。財政部提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-file-1798082176.webp&q=75"></div><p align="center"><em>普發現金1萬元五大領取管道。財政部提供</em></p>
 
 立法院於12月18日通過決議，同意116年度中央政府總預算案中「普發現金預算先行動支」，行政院23日接獲立法院同意函，各相關部會已提前進行前置作業，民眾可順利於農曆春節前開始領取普發現金。
 
@@ -988,15 +988,15 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-s-20308018-0-0.webp&q=75"></div><p align="center"><em>台北市客委會20日在台北表演藝術中心球劇場舉辦「我們在一起了，說自家的故事」音樂會，結合後生文學與音樂創作，吸引600名觀眾到場。台北市客委會提供</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-s-20308012-0-0.webp&q=75"></div><p align="center"><em>歌手透過音樂演繹後生創作者筆下的生命故事，唱出家庭記憶、世代情感與客家文化。台北市客委會提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-s-20308012-0-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>歌手透過音樂演繹後生創作者筆下的生命故事，唱出家庭記憶、世代情感與客家文化。台北市客委會提供</em></p>
 
 來自屏東左堆客庄的陳凱琳透過狗狗視角，描繪客家女子從童年到出嫁的歷程，呈現傳統客庄女性的情感與處境，歌手吉那（楊淑喻）汲取靈感，寫下〈細妹仔〉送上祝福。
 
 桃園客家創作者徐滋妤觀察外婆對家庭的傳統付出、母親對自我價值的追尋，到自身對愛情與婚姻的選擇，引起樂團一虎一虎iWhoiWhoo的好奇與想像，創作〈參詳戀愛惱〉這首獨特的歌曲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-20251220-a7v5326-0-0.webp&q=75"></div><p align="center"><em>歌手透過現場演唱，呈現客家文學作品中的情感與故事，為觀眾帶來一場結合文字與旋律的音樂饗宴。台北市客委會提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-20251220-a7v5326-0-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>歌手透過現場演唱，呈現客家文學作品中的情感與故事，為觀眾帶來一場結合文字與旋律的音樂饗宴。台北市客委會提供</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-s-20308013-0-0.webp&q=75"></div><p align="center"><em>音樂人登上舞台演唱，以歌聲詮釋客家文學作品，帶領觀眾感受文字與音樂交織的魅力。台北市客委會提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-s-20308013-0-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音樂人登上舞台演唱，以歌聲詮釋客家文學作品，帶領觀眾感受文字與音樂交織的魅力。台北市客委會提供</em></p>
 
 苗栗頭份作家黃硯鋼分享與父母一同行經台三線的趣味兒時回憶，以及對客家話傳承的深刻體悟，成為米莎創作〈三號公路〉的靈感來源；在後生張弘政的故事裡，米莎又走進海風中的桃園客家小鎮，透過吉普賽爵士樂風格的編曲，譜寫充滿生命力的〈海風起〉。
 
@@ -1032,13 +1032,13 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 *2026-12-16 18:21｜李台源*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-1-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-1-1.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】加拿大華語音樂節Jade Music Fest（JMF）今年帶著台灣與加拿大音樂人走進新竹客庄，延續去年跨國共創計畫，催生兩首跨語言新作：金曲客語歌王黃子軒、加拿大遊牧民謠歌手 Tennyson King 百城、台日混血電音創作者AIKO TOMI富愛子合作的〈flow流〉，以及金音獎得主邱舒與溫哥華爵士歌手Kristin Fung欣欣共同創作的〈Guest in My Family Home〉。有趣的是，其中兩位加拿大音樂人都有客家血統，卻都是近年才真正認識這個身分，「這趟新竹之旅，成了兩人重新認識家族文化的起點」。
 
 Tennyson King百城的父親是香港客家人，Kristin Fung欣欣的外公外婆都是客家人，但她從小只聽媽媽提過「我們的族人叫客家人」。這次認識客家的機會，源於今年4月加拿大華語音樂節Jade Music Fest in Asia結束後，主辦單位帶著音樂人走訪新竹，認識稻農、文史工作者、食農教育者與廚師等四位客家返鄉青年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-1.webp&q=75"></div><p align="center"><em>台灣金曲、金音得主，與加拿大民謠、爵士、電音強勢創作人新竹尋根共譜新歌。Jade Music Fest提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣金曲、金音得主，與加拿大民謠、爵士、電音強勢創作人新竹尋根共譜新歌。Jade Music Fest提供</em></p>
 
 其中最令他們難忘的片段之一，是跟著無負擔農場的劉奕，穿上雨鞋走峨眉山上的灌溉水圳「獅山圳」，一側是山坡，一側是直落河床的陡壁。
 
@@ -1048,7 +1048,7 @@ Tennyson King百城的父親是香港客家人，Kristin Fung欣欣的外公外�
 
 峨眉青年守護水資源的付出，讓他們深受感動，也成為新歌〈flow流〉的起點。三人首度嘗試雷鬼元素，以客語、粵語、華語與英語交織，各自以生命經驗詮釋「流」：黃子軒唱客家人的遷徙，「我想像客家祖先像是冒險的航海王，為了生活流向世界」；長年四處巡演的Tennyson King百城唱遊牧的流浪；高能量電子創作者AIKO TOMI富愛子則唱創作與演出時的心流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-2tennyson-kingaiko-tomiflow.webp&q=75"></div><p align="center"><em>左起Tennyson King、AIKO TOMI、黃子軒首挑雷鬼〈flow 流〉，四種語言唱出三種「流」。Jade Music Fest提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-2tennyson-kingaiko-tomiflow.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>左起Tennyson King、AIKO TOMI、黃子軒首挑雷鬼〈flow 流〉，四種語言唱出三種「流」。Jade Music Fest提供</em></p>
 
 對Tennyson King百城來說，這首歌也連結了他的客家身分，他說：「子軒跟我分享水對客家人的重要性，這讓我很有共鳴，因為水和海洋一直是我最自在的地方。」他坦言父親那邊的親人大多已過世，很難再和家人聊起客家背景，「但客家人不斷遷徙、尋找新家園的歷史，跟我現在四處旅居的生活其實很像」。
 
@@ -1058,7 +1058,7 @@ Tennyson King百城的父親是香港客家人，Kristin Fung欣欣的外公外�
 
 歌詞中穿插大量長輩口吻的客語對白，邱舒說，即使用客語創作、演唱，她也不一定都能在客家文化中找到真正的歸屬感，「完成這首歌之後，我反而覺得，語言隔閡或許不是最重要的。即使在自己的家族裡，我們也不見得認識每一位親戚，但這不妨礙我們成為家人」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-6guest-in-my-family-homemv-kristin-fung.webp&q=75"></div><p align="center"><em>「客家」拆開是「在家裡當客人」！〈Guest in My Family Home〉MV邱舒與Kristin Fung搞笑分飾多角。Jade Music Fest提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-6guest-in-my-family-homemv-kristin-fung.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>「客家」拆開是「在家裡當客人」！〈Guest in My Family Home〉MV邱舒與Kristin Fung搞笑分飾多角。Jade Music Fest提供</em></p>
 
 Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡的舞台車四處演出，車子一展開就是一座舞台，「這一直是我的夢想，不過我的會是一台冰淇淋車！」兩人都有劇場背景，MV中更一人分飾多角，Kristin透露邱舒一換上戲服就開始即興，「可惜MV沒收錄現場原音，她真的超搞笑！我最喜歡她演的阿嬤和書呆子表親」。
 
@@ -1260,13 +1260,13 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 【客庄中心／綜合報導】冬天迎接草莓季，除了苗栗大湖，桃園也有不少草莓農場值得走訪！桃園市政府農業局與桃園市草莓推廣協會推出「 桃園市草莓農場地圖 」，集結全市35家草莓農場，並結合AI智慧導覽，民眾出發前就能查看果園即時畫面、草莓成熟程度及人潮資訊；此外桃園草莓農場多採溫室栽培不擔心風吹雨淋，成為冬季親子出遊的新選擇。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-ab2e3add-9af6-4fa0-bf7b-02709c936d9c.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>桃園草莓農場多採溫室栽培，讓民眾不受天候影響，也能享受親手採摘草莓的樂趣。圖取自桃園好農網站</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-ab2e3add-9af6-4fa0-bf7b-02709c936d9c.webp&q=75"></div><p align="center"><em>桃園草莓農場多採溫室栽培，讓民眾不受天候影響，也能享受親手採摘草莓的樂趣。圖取自桃園好農網站</em></p>
 
 「桃園市草莓農場地圖」收錄的35家農場分布於桃園各行政區，其中以中壢區11家最多，新屋、大溪區各有6家，觀音區3家，楊梅、平鎮及八德區各2家，大園、蘆竹及龍潭區則各有1家；農場型態分為觀光採果型、生產型及體驗型，分別提供親手採果、認識在地草莓產業及多元農場體驗等不同選擇，民眾可依出遊需求安排行程。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-17-1-3.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>大湖草莓季甜蜜登場 推果凍、米香新品搶攻冬季觀光商機</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-1-3.webp&q=75"></div><p align="center"><em>大湖草莓季甜蜜登場 推果凍、米香新品搶攻冬季觀光商機</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-936173156-1642586410483647-7504234969844070608-n.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>桃園農業局與桃園市草莓推廣協會推出「桃園市草莓農場地圖」，集結全市35家草莓農場，便民眾規劃冬季採果行程。圖取自桃園好農臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-936173156-1642586410483647-7504234969844070608-n.webp&q=75"></div><p align="center"><em>桃園農業局與桃園市草莓推廣協會推出「桃園市草莓農場地圖」，集結全市35家草莓農場，便民眾規劃冬季採果行程。圖取自桃園好農臉書</em></p>
 
 地圖整合桃園市各區草莓農場資料，包括農場分布、特色介紹、營業時間、參考費用、草莓品種、停車資訊、付款方式及聯絡電話等，並串接Google導航，方便民眾查詢農場資訊及規劃交通路線。
 
@@ -1630,7 +1630,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 *2024-01-16 18:39｜更新：2024-01-17 17:07｜蘇佑昇*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/01/%E5%AE%A2%E5%B0%81%E9%9D%A2-%E8%97%8D%E7%B6%A0%E7%99%BD%E5%9B%8A%E6%8B%AC34%E5%B8%AD%E6%AC%A1-jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F01%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2-%25E8%2597%258D%25E7%25B6%25A0%25E7%2599%25BD%25E5%259B%258A%25E6%258B%25AC34%25E5%25B8%25AD%25E6%25AC%25A1-jpg.webp&q=75"></div>
 
 【蘇佑昇／綜合報導】第十六任總統副總統與第十一屆立法委員選舉結果於1月13日晚間出爐，中央選舉委員會公布，本次共選出113立委席次，分別是79位區域立委，以及34位不分區立委，其中政黨票34席不分區立委席次，分別由國民黨拿下13席、民進黨13席、台灣民眾黨8席；本次政黨票三足鼎立，其他小黨全因政黨票未過5％門檻，全軍覆沒，未取得任何席次。
 
@@ -1680,13 +1680,13 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 *2026-12-21 17:32｜更新：2026-12-22 10:35｜簡琬真*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-1126-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-1126-1.webp&q=75"></div>
 
 【生活中心／綜合報導】行政院力拚春節前普發現金1萬元，當心紅包錢還沒領到，詐騙先來攪局！財政部示警，普發1萬的官方網站尚未公布，也還沒開始發放，已有詐騙集團已蠢蠢欲動設下陷阱，提醒民眾提高警覺，政府不會發簡訊或電子郵件通知領錢及登錄，也不會用電話通知到ATM或網銀操作轉帳。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-twqr-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客家幣導入TWQR數位支付 串聯客語生活與地方經濟</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-twqr-1.webp&q=75"></div><p align="center"><em>客家幣導入TWQR數位支付 串聯客語生活與地方經濟</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-2026-1-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客傳會年會首度南下六堆舉辦 宋廷棟：公共媒體需要公民參與</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2026-1-1.webp&q=75"></div><p align="center"><em>客傳會年會首度南下六堆舉辦 宋廷棟：公共媒體需要公民參與</em></p>
 
 立法院上週表決通過普發現金預算提前動支案，同意將明年度中央政府總預算編列的2357億1727萬元先行撥用，代表全民普發1萬元的經費可提前動支。行政院說明，財政部已依相關程序積極進行準備作業，並加速行政效率，讓民眾能在農曆年前領取1萬元。
 

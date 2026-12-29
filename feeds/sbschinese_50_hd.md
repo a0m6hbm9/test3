@@ -60,7 +60,7 @@ Published 29 December 2026 11:33 pm
 
 Published 28 December 2026 6:00 pm
 
-Updated 15 hrs ago, 10:18 pm
+Updated 16 hrs ago, 10:18 pm
 
 澳洲廣播公司 (ABC) 報道，中國企業嵐橋集團 (Landbridge) 已向設於美國華盛頓的國際投資爭端解決中心 (ICSID) 提出仲裁申請，指控澳洲政府違反國際規則。
 
@@ -1088,7 +1088,7 @@ SBS 原住民事務總監、Guugu Yimithirr 及 Birri Gubba 女性 Tanya Denning
 
 羅伯茨經常提及 Lois，既回憶兩人深厚的情誼，亦述說失去她所帶來的長久傷痛。她在近期一次訪問中表示：「自她離開那天起，每晚睡前我都會想起她；每天醒來第一件事亦是想起她。所以，她將永遠保持年輕。」
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/50/80/ecc87aca4845b050754cd803e853/rhoda-lois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A photograph featuring two people smiling.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F50%2F80%2Fecc87aca4845b050754cd803e853%2Frhoda-lois.jpg&q=75"></div><p align="center"><em>A photograph featuring two people smiling.</em></p>
 
 羅伯茨和她的雙胞胎姊妹 Lois (右)。 Source: Supplied
 

@@ -1,3 +1,133 @@
+### 雪州垃圾处理空间有限 废料转能源厂成可行方案
+
+*2026-12-29 03:31｜Dewi Abdul Rahman*
+
+随着雪兰莪州发展步伐加快，城市地区兴建废料转能源厂（WTE）有望缓解垃圾填埋场空间不足的问题。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0c103964203a47e8171ed293c9082841.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州垃圾处理空间有限 废料转能源厂成可行方案</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F16deb8f39cb8411e35705a4e560e2d2d.jpg&q=75"></div>
+
+（莎阿南29日讯）随着雪兰莪州发展步伐加快，城市地区兴建废料再生能源厂（WTE）有望缓解垃圾填埋场空间不足的问题。
+
+八打灵再也市政厅（MBPJ）发展规划局局长再因阿兹里阿都拉曼指出，工业区及已关闭的垃圾填埋场，均具备发展废料转能源厂的潜力。
+
+他说，雪州可用于固体废料管理的土地相当有限，周边发展密集，相关设施的选址也可能引起当地社区的敏感反应。
+
+“不过，根据我们出国考察的经验，一些小型城市也有能力自行建设废料转能源厂，甚至为当地社区带来实际利益。”
+
+他日前在莎阿南市政厅会议中心出席2026年雪州地方政府大会期间，接受《雪兰莪媒体》访问时，这么指出。当天举行的论坛主题为“城市化进程中的固体废料赋能”。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/89f24a37c788c5e14e7870cb46526b11.jpg?w=800&ssl=1&quality=75"></div>
+
+再因阿兹里认为，德国落实的固体废料管理模式，可作为雪州发展废料转能源设施的参考，尤其是如何让当地居民直接受惠。
+
+他回忆，2024年随国际固体废料协会（ISWA）代表团前往德国慕尼黑考察时，了解到当地通过提供天然气配额，回馈主动交付废弃物的居民。
+
+“他们并非以现金作为回报，而是提供可用于煮食及住宅取暖的天然气。
+
+“这是一种回馈社区的方式，也间接鼓励居民参与维护当地环境。”
+
+他说，雪州经济策划单位（UPEN）可进一步研究这项模式，评估是否适合在城市地区落实。
+
+他也认为，州政府在计划初期有必要提供财政支持，因为兴建废料再生能源厂所需的成本相当高。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/cd166442aa413f69773d31a66fadca01.jpg?w=800&ssl=1&quality=75"></div>
+
+不过，他相信，这项投资从长远来看可为州政府带来回报，同时推动更具永续性的固体废料管理方式。
+
+“从长远来看，这不仅有助于环境永续发展，也能为州政府带来良好的财务回报。”
+
+谈及未经回收的固体废料持续增加所带来的影响，再因阿兹里指出，这将导致垃圾填埋场更快达到容量上限。
+
+他说，若缺乏废料再生能源设施，垃圾填埋场将更快填满，进一步加剧废料处理压力。
+
+“这也是州政府最初推动在杰拉姆（Jeram）发展废料转能源厂的目标之一，即引入新的处理方式，将废弃物分类，并重新转化为能源。”
+
+另一方面，他指出，雪州《固体废料管理总蓝图》设定的回收率目标约为35%，但目前估计仅达到约15%。
+
+他说，州内目前的回收率约为15%，但实际数据仍取决于相关统计资料如何整合。
+
+“我们正努力向从事回收活动的私人企业收集完整数据，以掌握雪州整体真正达到的回收率。”
+
+標籤：WTE、MBPJ、废料再生能源厂
+
+
+---
+### 安华邀扎希重返内阁 出任首相署部长掌特别事务
+
+*2026-12-29 03:07｜马新社*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/ba520bf7c635f79f8febbf6127125de0.png?w=800&ssl=1&quality=75"></div><p align="center"><em>安华邀扎希重返内阁 出任首相署部长掌特别事务</em></p>
+
+（怡保29日讯）首相拿督斯里安华指出，前副首相拿督斯里阿末扎希博士将受邀重返内阁，出任掌管特别事务的首相署部长。
+
+他说，这项邀请已获国家元首，惟最终仍取决于兼任巫统主席的阿末扎希是否同意。
+
+他在霹雳州教育局宣布内阁小改组时说：“若他同意，他就必须重新宣誓就职，因为他已辞职，而辞呈也已获接纳（国家元首御准）。
+
+“……这（辞呈）早在两周前就已获接纳，我当时已向陛下呈禀此事。因此，若他同意，他将仅出任首相署部长，掌管由首相指定的特别事务。
+
+“这是我们所提出的邀请，以遵奉陛下严正的谕示，也就是保留现有部长的职位，仅进行小改组。”
+
+標籤：国阵总辞、安华、阿末扎希
+
+
+---
+### 盼获拨款提升民众会堂 邓月嫦：多项设施损坏
+
+*2026-12-29 03:04｜蔡琦淮*
+
+龙邦新村民众会堂急需撥款提升，以便為村民提供舒適的活动場所。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ad73523ba4cd78a3f0f01746eba83ba0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>盼获拨款提升民众会堂 邓月嫦：多项设施损坏</em></p>
+
+（龙邦29日讯）龙邦新村民众会堂急需拨款提升，以便为村民提供舒适的活动场所。
+
+龙邦新村村长邓月嫦指出，该村今年除了维修沟渠、篮球场与局部路段外，也则获得更多的拨款，维修民众会堂。
+
+她表示，该新村的民众会堂急需提升，包括厕所、电箱、锌板等，皆”状况连连“而需申请拨款进行维修。
+
+她日前接受《雪兰莪媒体》访问时，这么说。
+
+邓月嫦说，较早前，用于举办各项社区活动的民众会堂，曾获管辖该区域的市议员拨款维修，包括安装4架冷气以提升新村的公共空间。
+
+”然而，会堂的电箱并未同步更新，由于电力不足，每当开启超过一台冷气时，都会出现跳电情况，令冷气设备‘可看不可用’。 ”
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fd3159aa18c7c7c0dfefeebfec4a53b5.jpg?w=800&ssl=1&quality=75"></div>
+
+同时，邓月嫦说，民众会堂的厕所和锌板都已非常老旧，如厕所马桶经常阻塞，多次请人疏通却仍无法根治问题，锌板也因破损而出现漏水情况。
+
+“对此，我们希望能获得更多拨款以提升民众会堂，让村民享有更舒适且安全的社区公共空间。”
+
+龙邦新村今年获拨17万令吉新村拨款，以提升沟渠、篮球场与局部路段。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/9c0fabd5f0ee55a4922d4d5d01a629ac.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州拨15万提升李金狮新村民众会堂 蔡伟杰：打造舒适社区活动空间</em></p>
+
+標籤：龙邦新村、邓月嫦、民众会堂
+
+
+---
+### 安华：法迪拉成唯一副揆 卢卡尼斯曼受委高教部长
+
+*2026-12-29 03:00｜马新社*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/476a0310c39763916ed5eabf6b19cf67.png?w=800&ssl=1&quality=75"></div><p align="center"><em>安华：法迪拉成唯一副揆 卢卡尼斯曼受委高教部长</em></p>
+
+（怡保29日讯）首相拿督斯里安华今日宣布，随着拿督斯里阿末扎希哈末辞去副首相职，拿督斯里法迪拉目前成为昌明政府内阁中唯一的副首相。
+
+他宣布内阁小改组阵容时指出，原任外交部副部长拿督卢卡尼斯曼受委为高等教育部长，取代拿督斯里赞比里。
+
+他今日在霹雳州教育局召开新闻发布会时说，原任首相署（联邦直辖区）副部长拿督罗思辉则调任外交部副部长，取代卢卡尼斯曼；至于纳闽国会议员拿督苏海里，则受委为首相署（联邦直辖区）副部长。
+
+他表示，此次内阁改组建议已获得国家元首苏丹依布拉欣御准，调整仅涉及部长及副部长职务，不涉及其他职位。
+
+“我谨向陛下的英明与智慧致以崇高敬意，感谢陛下理解并确定，任何决策都必须在我国自独立以来所奉行的君主立宪框架内进行。”
+
+標籤：首相、安华、法迪拉、内阁改组
+
+
+---
 ### 垂直学校试点计划锁定4地点 倪可敏：满足高密度住宅需求
 
 *2026-12-29 02:43｜马新社*
@@ -592,7 +722,7 @@
 
 *2026-12-28 09:49｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div><p align="center"><em>4大马人游艇藏毒品在中国落网 武吉阿曼立案调查涉案贩毒集团</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>4大马人游艇藏毒品在中国落网 武吉阿曼立案调查涉案贩毒集团</em></p>
 
 （吉隆坡28日讯）随着中国执法当局上周五在一艘私人游艇上查获230公斤疑似可卡因的毒品，并扣留4名马来西亚公民，大马警方已立案调查，以鉴定涉及此案的贩毒集团。
 
@@ -786,62 +916,6 @@ APMM总监拿督莫哈末罗斯里说，该游艇和所有涉案人士目前均�
 
 
 ---
-### 交通部拟推柔新捷运月票 陆兆福：便利新马往返国人
-
-*2026-12-28 08:24｜马新社*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fb48ff86f143e1a430f9e028633628569.png&q=75"></div><p align="center"><em>交通部拟推柔新捷运月票 陆兆福：便利新马往返国人</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F19724e8901dd1190040c6aa1fc88487f.jpg&q=75"></div>
-
-（布城28日讯）交通部长陆兆福指出，该部正准备一份内阁文件，建议为每日往返新山与新加坡且使用柔新捷运系统（RTS）通勤的马来西亚人，推出月票。
-
-他发文告表示，此举是回应公众对近期公布的柔新捷运票价，所提出的反馈，特别是关注在新加坡工作的大马人所承担的交通成本问题。
-
-他说，票价结构由马来西亚和新加坡企业合资成立的RTS营运公司（RTSO），根据该项目所依据的双边协议确定，同时考量其长期营运及财务可持续性。
-
-“尽管如此，交通部意识到确保这项服务对大马人而言，既经济实惠又便捷的重要性。为此，交通部目前正在起草一份内阁文件，提议建立一套机制，为每天从新山通勤至新加坡的大马公民推出月票。
-
-“更多详情将在适当时候公布，惟须经内阁审议及批准。”
-
-12月22日，RTSO宣布柔新捷运单程标准票价，即从新山武吉查卡站前往新加坡兀兰北站收费9令吉；从兀兰北站前往武吉查卡站则为9新元（约29令吉）。
-
-新柔捷运预计于2027年2月投入客运服务。
-
-標籤：交通部、陆兆福、柔新捷运系统、月票
-
-
----
-### 流浪狗加影某公寓被虐至死 动保协会促执法单位采行动
-
-*2026-12-28 07:49｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F181a8219d482c437f38690c31539a3e8.jpg&q=75"></div><p align="center"><em>流浪狗加影某公寓被虐至死 动保协会促执法单位采行动</em></p>
-
-（莎阿南28日讯）针对加影一只流浪狗疑遭砍断腿后死亡的事件，马来西亚流浪动物协会（SAFM）敦促警方及兽医局，立即采取对付行动。
-
-据《自由今日大马》（FMT）报道，该协会主席卡莱瓦南指出，居民在斯里马瓦公寓发现该只重伤的流浪狗后，已向警方报案。
-
-他表示，有关居民于昨日凌晨3时左右，听闻狗只的吠叫声和哀鸣声，随后目睹一名男子殴打狗只，导致其流血不止。
-
-“有关男子的虐狗过程，已被附近的闭路电视（CCTV）的摄像头拍下。”
-
-日前，一张流浪狗受重伤的在社交媒体上广泛流传，照片可见，有关该犬只严重出血，且前腿疑似被砍断。
-
-据报道，虽然该犬只随后已被送往兽医诊所接受救治，惟最终仍不治身亡。
-
-对此，卡莱瓦南怒斥：“这只狗究竟做了什么，竟要遭受如此残忍的对待？试想一下，当它躺在住宅区的走廊里流血时，承受了怎样的痛苦与恐惧！任何动物都不应遭受这样的折磨。”
-
-他表示，纵使动物流落街头、没有主人，并不意味着任何人有权伤害它们。
-
-“在马来西亚的法律下，流浪动物是受到保护的。”
-
-根据2015年动物福利法令（772法令）第29条文，任何被裁定虐待动物罪名成立者，可被处以2万至10万令吉的罚款，或最高三年的监禁，抑或两者兼施。
-
-標籤：虐待动物、加影、流浪动物
-
-
----
 ### 40名学生获返校现金援助 阿兹里助家庭减轻开销
 
 *2026-12-28 09:37｜雪兰莪媒体团队*
@@ -866,7 +940,7 @@ APMM总监拿督莫哈末罗斯里说，该游艇和所有涉案人士目前均�
 
 *2026-12-28 09:27｜刘淑美*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F8667c93a1571f18ff6ecfef840940932.jpg&q=75"></div><p align="center"><em>SMUE申请需求殷切 王诗棋促增额至10万</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/8667c93a1571f18ff6ecfef840940932.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>SMUE申请需求殷切 王诗棋促增额至10万</em></p>
 
 （沙登28日讯）史里肯邦安区州议员王诗棋促请雪州政府明年重新开放 雪州乐龄亲善基金（SMUE） 及残障人士亲善计划（SMIS）的申请，并建议将申请名额增加至至少10万个，让更多符合资格的乐龄人士及残障人士受惠。
 
@@ -878,7 +952,7 @@ APMM总监拿督莫哈末罗斯里说，该游艇和所有涉案人士目前均�
 
 “我们也希望明年第一季度举行的雪州议会，能够为这项计划带来好消息。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F09%2F5e1b4d6249ece906ee3527b67aeee8c1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/09/5e1b4d6249ece906ee3527b67aeee8c1.jpg?w=800&ssl=1&quality=75"></div>
 
 她指出，雪州目前已逐步迈入银发社会，因此州政府有必要进一步完善乐龄人士福利，同时推动更多乐龄友善政策，以照顾人口老龄化所带来的需求。
 
@@ -900,7 +974,7 @@ APMM总监拿督莫哈末罗斯里说，该游艇和所有涉案人士目前均�
 
 *2026-12-28 08:15｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=75"></div><p align="center"><em>【甘榜布迪曼土崩】已移除坠落巨石 料今午重开路段</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=70"></div><p align="center"><em>【甘榜布迪曼土崩】已移除坠落巨石 料今午重开路段</em></p>
 
 （莎阿南28日讯）雪兰莪州巴生县中路甘榜布迪曼（Kampung Budiman）于本月25日发生 土崩事故 后，当局已完成现场的巨石移除工作。
 
@@ -958,7 +1032,7 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 
 *2026-12-28 07:36｜刘淑美*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F0d7d00eeeb7b42a6e8ddba8c666b77a6.png&q=75"></div><p align="center"><em>勿等大选才思考投票 王诗棋吁选民从现起评估打分</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/0d7d00eeeb7b42a6e8ddba8c666b77a6.png?w=800&ssl=1&quality=75"></div><p align="center"><em>勿等大选才思考投票 王诗棋吁选民从现起评估打分</em></p>
 
 随着2027年及2028年分别可能迎来全国大选及雪州选举，史里肯邦安区州议员王诗棋呼吁选民善用选前这段时间，审视及评估各人民代议士的服务表现，以便在大选来临时作出明智选择。
 
@@ -980,7 +1054,7 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 
 *2026-12-28 07:05｜刘淑美*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FWhatsApp-Image-2025-01-19-at-10.46.17-1-1.jpeg&q=75"></div><p align="center"><em>新春生鲜礼盒增至1000份 王诗棋：惠及更多乐龄人士</em></p>
+<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-19-at-10.46.17-1-1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>新春生鲜礼盒增至1000份 王诗棋：惠及更多乐龄人士</em></p>
 
 （沙登28日讯）史里肯邦安州选区明年将增加新春生鲜礼盒派发数量至1000份，供选区内70岁及以上乐龄人士申请，让更多长者共享新春佳节的喜悦。
 
@@ -1004,9 +1078,9 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 
 *2026-12-28 06:52｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa69fffacca1573682db9f740286fa3bb.jpg&q=75"></div><p align="center"><em>住宅经营餐饮未装隔油器 MPKL揭业者排废油入沟</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a69fffacca1573682db9f740286fa3bb.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>住宅经营餐饮未装隔油器 MPKL揭业者排废油入沟</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9cb92a0f3f48b3db0a4f3658476ea6e2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9cb92a0f3f48b3db0a4f3658476ea6e2.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南28日讯）瓜拉冷岳市议会（MPKL）日前对丹绒士拔一间住宅单位展开执法行动，发现业者在经营餐饮业务期间，直接将烹饪废油排入沟渠，且未安装隔油器。
 
@@ -1030,11 +1104,11 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 
 *2026-12-28 05:04｜Rafiqah Rauf*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd2aa5c5be3f62cd07240cb6fab1959b8.jpg&q=75"></div><p align="center"><em>SIDEC强化人工智能生态圈 遴选10初创企业参与孵化计划</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d2aa5c5be3f62cd07240cb6fab1959b8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>SIDEC强化人工智能生态圈 遴选10初创企业参与孵化计划</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ffc36245c124137950258d99741519f99.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fc36245c124137950258d99741519f99.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Faf3a38f772032527285ee75244a4733b.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/af3a38f772032527285ee75244a4733b.png?w=800&ssl=1&quality=75"></div>
 
 （莎阿南28日讯）雪兰莪资讯科技及数码经济机构（Sidec）将通过2027年启动的“AI Factory”计划，遴选10家人工智能（AI）初创企业，参与为期一年的孵化计划，以推动本地科技产品商业化。
 
@@ -1048,7 +1122,7 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 
 他接受《雪兰莪媒体》时事访谈（Bicara Semasa）节目采访时，如是指出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4d61c6f65feb85a7f57435810bee6c2b.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4d61c6f65feb85a7f57435810bee6c2b.png?w=800&ssl=1&quality=75"></div>
 
 阿末沙曼表示，发展人工智能生态圈，也是推动马来西亚从传统贸易型国家转型为科技型国家的努力之一。
 
@@ -1082,11 +1156,11 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 
 *2026-12-28 03:30｜Norrasyidah Arshad*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fa1a4977bc13dcdeb1ae55ef8bfb5f947.jpg&q=75"></div><p align="center"><em>雪州公务员获两个月特别援金 减轻开学及生活负担</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/a1a4977bc13dcdeb1ae55ef8bfb5f947.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州公务员获两个月特别援金 减轻开学及生活负担</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F8dba8c8952934c78c754d1ab6bdbc044.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/8dba8c8952934c78c754d1ab6bdbc044.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fcfbfa8144c853eacafd9b280679dae22.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/cfbfa8144c853eacafd9b280679dae22.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南28日讯）雪兰莪州公务员获得相等于两个月薪资的 “2026年我们雪州特别援助金” （BKK Kita Selangor 2026），有助减轻人民的生活成本负担，包括应付子女新学年的开学开销。
 
@@ -1096,7 +1170,7 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 
 他接受《雪兰莪媒体》访问时表示，他将会充分利用该笔援金以支付孩子的开学费用，并为即将出生的孩子准备所需用品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F249f9472619006c527ec30b158840c0b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/249f9472619006c527ec30b158840c0b.jpg?w=800&ssl=1&quality=75"></div>
 
 雪州政府大厦（SUK）行政助理阿迪阿兹说，除了为孩子添购开学用品外，他也会利用这笔援金带家人出游及休闲放松。
 
@@ -1104,7 +1178,7 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 
 “有了这笔援助金，公务员肯定会更有动力，为雪州提供最优质的服务。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc2aa4115e9e5aac5c040dd004f031e3f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c2aa4115e9e5aac5c040dd004f031e3f.jpg?w=800&ssl=1&quality=75"></div>
 
 另一方面，雪州伊斯兰宗教局（JAIS）公关努莎米拉则说，她计划利用这笔援助金增加朝圣基金局（Tabung Haji）的储蓄，同时购买家中所需的电器用品。
 
@@ -1118,7 +1192,7 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 
 “部分援金也会用来带家人度假，希望在新的一年到来前，让孩子和妻子开心，非常感谢州政府，养育孩子需要相当高的开销，因此我会把部分援金储蓄起来。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F42e190d4f182517079c335b5db9f1ecd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/42e190d4f182517079c335b5db9f1ecd.jpg?w=800&ssl=1&quality=75"></div>
 
 他认为，这笔援助金将进一步激励公务员履行职责，并祝愿雪州继续取得卓越成就。
 
@@ -1128,13 +1202,13 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 
 “感谢真主，BKK确实帮了大忙，除了孩子的开学费用，也能应付佳节的需求与开销。感谢州政府。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb5bda3c993391a38d2db93982b9278d1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b5bda3c993391a38d2db93982b9278d1.jpg?w=800&ssl=1&quality=75"></div>
 
 与此同时，雪州政府大厦助理行政官诺艾妮说，随着新学年将于明年1月4日开课，因此家长必须承担一笔不小的开学开销。
 
 “我会利用特别援助金缴付孩子的学费和采买开学用品，这笔援助金非常有帮助，开学确实需要一笔费用，包括购买校服、文具及缴付学费等。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F96890bb0b5a074ae79b756e5c0799c44.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/96890bb0b5a074ae79b756e5c0799c44.jpg?w=800&ssl=1&quality=75"></div>
 
 雪州所有公务员已于本月21日获得相等于两个月薪资或津贴的特别援助金， 涉及总额达1亿零31万令吉， 最低发放额为1000令吉，以表彰公务员致力为人民提供服务及援助的贡献。
 
@@ -1150,13 +1224,13 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 
 *2026-12-28 02:00｜Nurdini Rosliza*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fea36db0df0ab5e19e7213362d78208bb.webp&q=75"></div><p align="center"><em>专家：轨道交通效益不限交通领域 提升人民整体福祉</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ea36db0df0ab5e19e7213362d78208bb.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>专家：轨道交通效益不限交通领域 提升人民整体福祉</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7f1a0ff35558e5857e811bd5343ed115.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7f1a0ff35558e5857e811bd5343ed115.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F3fc7d372367fa534919d14fce19cf677.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/3fc7d372367fa534919d14fce19cf677.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fd6dea63cda248d12d9aa948c48495661.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/d6dea63cda248d12d9aa948c48495661.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南28日讯）发展轨道交通基础设施不仅能提升公共交通的便利性，也有望通过提高劳动力生产力、增强民众购买力，以及带动车站周边商业活动，进一步推动雪兰莪州经济增长。
 
@@ -1174,7 +1248,7 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 
 他说，这将间接提高民众的购买力及生活素质。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F754137cd3048d9a025cbef63a3d6bd4b.jpg&q=75"></div><p align="center"><em>Pakar cadang perkenal sistem tram di bandar</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/754137cd3048d9a025cbef63a3d6bd4b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Pakar cadang perkenal sistem tram di bandar</em></p>
 
 另一方面，阿末拉兹曼表示，轨道交通建设也可通过公交导向型发展（TOD）模式，创造新的经济增长机会，使车站周边地区成为商业及经济活动中心。
 
@@ -1204,7 +1278,7 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 
 *2026-12-28 01:15｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F139b93a484d8b0d8baa87e5ac39d3d34.jpg&q=75"></div><p align="center"><em>“重返校园”市集今2地点举办 所有开学用品折扣30%</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/139b93a484d8b0d8baa87e5ac39d3d34.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>“重返校园”市集今2地点举办 所有开学用品折扣30%</em></p>
 
 （莎阿南28日讯）由受惠群体经济发展公司（TERAS）主办的“昌明慈悯促销：重返校园”活动，将于今日举办，让家长有机会以更实惠的价格，购买各类开学用品。
 
@@ -1228,9 +1302,9 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 
 *2026-12-28 00:00｜刘淑美*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F06%2F18fa805ac41385a0e52eb20d8631e7b1.jpg&q=75"></div><p align="center"><em>加影精明巴士载客量达320万人次 KJ01路线以146万人次居冠</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/06/18fa805ac41385a0e52eb20d8631e7b1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加影精明巴士载客量达320万人次 KJ01路线以146万人次居冠</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F11%2F2d91c73df46dab4469aa1f7dc6ed264d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/11/2d91c73df46dab4469aa1f7dc6ed264d.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南2日讯）加影市议会（MPKJ）管辖区内共有4条精明巴士路线，从2020年至2026年6月累计载客量达320万零21人次，其中KJ01路线的载客量最高，达146万1279人次。
 
@@ -1238,7 +1312,7 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 
 除了KJ01路线载客量居首，KJ02路线也累计载客83万8509人次，其次为KJ03路线，载客量达68万5885人次，以及KJ04路线的19万8348人次。4条路线各有10辆巴士投入运作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fb6b80a418444e876631d9002fc856f65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/b6b80a418444e876631d9002fc856f65.jpg?w=800&ssl=1&quality=75"></div>
 
 加影市议员陈狄源向《雪兰莪媒体》指出，目前尚无精明巴士路线途经双溪龙，当地居民主要依赖快捷通（Rapid KL）巴士服务。
 
@@ -1253,62 +1327,6 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 雪州政府2026年为有关计划拨出31万5324令吉，其余281万4132令吉80仙则由地方政府承担。
 
 標籤：MPKj、精明巴士、载客量
-
-
----
-### 购物中心访客投诉遭索钱 武吉美拉华蒂协调官走访了解事件
-
-*2026-12-27 10:23｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0f135fc031c04a7614ac5d4431707263.jpg&q=75"></div><p align="center"><em>购物中心访客投诉遭索钱 武吉美拉华蒂协调官走访了解事件</em></p>
-
-（莎阿南27日讯）针对瓜拉雪兰莪一间购物中心传出有人向访客索取金钱，引发公众关注安全问题，武吉美拉华蒂州选区协调官迪班已亲自前往现场介入了解情况。
-
-他说，已走访有关购物中心，寻找涉及社交媒体投诉的相关人士，以进一步查明事件经过。
-
-迪班在脸书发文指出，他严正看待此事，并强调政府已推出多项援助计划，包括慈悯基本援助金（SARA），以确保人民的基本生活需求获得照顾。
-
-“不过，我们也不能否认，仍有部分群体可能未能受惠于现有援助体系，因此需要给予适当关注。”
-
-他指出，走访期间会见了涉及投诉的一对夫妻，了解事件实际情况，以便采取适当的后续行动；此外，当局也发现另有两名相信曾在该购物中心干扰访客的人士，目前正努力确认他们的身份。
-
-“我们希望协助有需要的群体，但与此同时，也必须保障公众的安全与舒适。”
-
-迪班承诺，将继续监督事件进展，并适时向公众汇报后续行动。
-
-標籤：购物中心、金钱、武吉美拉华蒂
-
-
----
-### 金銮今年拨24万令吉 助非穆斯林宗教团体
-
-*2026-12-27 09:01｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2F367c01e0387aca9ddbc4d71e111ceaad.jpg&q=75"></div><p align="center"><em>金銮今年拨24万令吉 助非穆斯林宗教团体</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2F4892844fcc569cb59f67e98b239ff5b3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F340bdcb73aaba2366f18cac6ad45207e.jpg&q=75"></div>
-
-（莎阿南27日讯）金銮州选区今年共拨出24万令吉予非穆斯林社群的，作为支持宗教场所、宗教组织及社区活动的经费。
-
-金銮区州议员黄思汉指出，这笔拨款体现持续推动包容共融的努力，旨在加强不同种族及宗教背景居民之间的联系。
-
-“一个和谐的社会，始于彼此尊重、理解与体谅，不论种族或宗教信仰，都应该如此。
-
-“在金銮，每一个群体都肩负着维系共同和谐的责任。 ”
-
-黄思汉也是雪州投资、贸易及公共交通行政议员及雪州佛教、基督教、兴都教、锡克教与道教委员会（LIMAS）联合主席，今日在脸书发文时，如是指出。
-
-他说，在这笔拨款中，雪州政府非穆斯林拨款占11万2000令吉，惠及6个宗教场所及宗教组织。
-
-其余12万8000令吉则由金銮服务中心拨出，用于支持社区活动、维修工程及特别一次性拨款。
-
-他也强调，必须确保各项援助能够惠及选区内不同群体，包括宗教组织及宗教场所。
-
-“身为人民代议士，我有责任确保所有群体的需求都获得应有的关注，包括协助宗教场所及宗教组织。 ”
-
-標籤：黄思汉、非穆斯林宗教场所
 
 
 ---

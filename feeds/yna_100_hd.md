@@ -8,7 +8,7 @@
 
 农心正在国内外开展丰富多彩的活动，庆祝辛拉面上市40周年。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229001500881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229001500881_01_i_P4.jpg&q=75"></div>
 
 农心在上海虹桥祥源希尔顿酒店打造辛拉面体验区。 农心供图（图片严禁转载复制）
 

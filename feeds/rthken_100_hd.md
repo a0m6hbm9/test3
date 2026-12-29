@@ -1,3 +1,27 @@
+### HK stocks rise amid hopes of end to latest US attacks
+
+*2026-12-29 11:06*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883223_1_20261229104347.jpg&q=75"></div>
+
+The Hang Seng Index started trading 168 points, or 0.75 percent, higher at 22,552 in Hong Kong on Tuesday. File photo: RTHK
+
+Asian share markets edged higher on Tuesday on relief a US military strike on Cuba had not drawn any retaliation, holding out the hope the incident would be contained. In Hong Kong, the benchmark Hang Seng Index started trading for the day 168 points, or 0.75 percent, higher at 22,552 and was 236 points up at one stage in early trading. The tech index was 36 points, or 1.03 percent, up at 3,531 while the China Enterprises Index was 59 points, or 0.78 percent, up at 7,669. Up north, the Shanghai Composite Index inched up less than one point to open at 3,554. The Shenzhen Component Index was 15 points, or 0.15 percent, higher at 10,290 while the ChiNext Index was six points, or 0.3 percent, up at 2,201. In Tokyo, the Nikkei started close to 348 points, or 0.58 percent, higher at 60,295 and was 532 points up at one stage before noon, with all of the 223 benchmark's top five performers being tech shares and the sector being by far the best performer with a 0.9 percent advance. In Seoul, the Kospi started 42 points, or 0.82 percent, up at 5,181and was 59 points higher at one stage before lunch as Samsung Electronics rose 1.18 percent while SK Hynix gained 2.91 percent. The gains came as sentiment in the tech sector was cautious after US President Donald Trump said he would allow a bill intended to restrict China's access to advanced AI chips to become law, even while warning that it would harm relations with Beijing. Traders were encouraged that Cuba had not retaliated as yet. "If it stays at one strike and a diplomatic rupture, I think attention will return quickly to earnings, inflation and growth," said Nigel Green, CEO of deVere Group. "Cruise lines are the most exposed because the region is central to their winter season, and passengers get nervous when they see military action near their route." The biggest US cruise operators were down between two percent and four percent on Monday, while airline stocks also slipped. Investors' focus during the holiday-shortened week will be on Wednesday's minutes of the US Federal Reserve's last meeting, when it raised rates and signalled more hikes in 2027. Money markets have priced in at least two more Fed hikes next year and this outlook has helped to drive the dollar's eight percent gain in 2026, its largest annual increase since 2022. In bond markets, Treasuries got only a slight safety bid after a couple of debt auctions drew disappointing demand on Monday. Yields on 10-year notes were a fraction lower at 5.0256 percent, having risen over the past week or so as equities rebounded. (Agencies)
+
+
+---
+### Five arrested after worker killed in slope collapse
+
+*2026-12-29 11:04*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883221_1_20261229103347.jpg&q=75"></div>
+
+Police received reports of a landslide at Fu Yung Pei village on Fei Ngo Shan Road at around 5pm on Monday. File photo: RTHK
+
+Police on Tuesday said they arrested five construction workers who are suspected of breaching conditions of stay, after their work status came to light following a fatal industrial incident. Their colleague, a 50-year-old man, died after mud and rocks collapsed on him at a works site on a slope in Sha Tin on Monday afternoon. Officers received reports of a landslide at Fu Yung Pei village on Fei Ngo Shan Road at around 5pm. The man was working near a retaining wall on a private slope that was about eight metres tall when the mud and rocks suddenly gave way and struck him. His fellow workers at the site pulled him out, but he was confirmed dead at the scene. The five arrested workers are mainland residents aged between 47 and 56. They were arrested on suspicion of breaching conditions of stay, and the case has been referred to the regional crime unit in Wong Tai Sin. The Buildings Department said the Geotechnical Engineering Office initially considered the slope dangerous after its staff carried out a site investigation. The department said police had evacuated residents from two nearby village houses and cordoned off the affected area. A preliminary investigation found that works were being carried out on the slope when the incident happened. However, the works had not received prior approval or consent from the Buildings Department under the Buildings Ordinance, making them unauthorised. The department said it would thoroughly investigate the cause of the incident, including who ordered and arranged the unauthorised works, and would take serious action against any breaches of the ordinance, including prosecution.
+
+
+---
 ### CAF boss 'confident' in success of 2027 Afcon
 
 *2026-12-29 07:45*
@@ -1205,27 +1229,3 @@ Ukraine and Russia began the first of three holiday ceasefires with no major ass
 Richarlison has scored just 32 goals in 134 appearances for Spurs since he joined from Everton in 2022. File photo: Reuters
 
 Tottenham have agreed to sell out-of-favour forward Richarlison to Trabzonspor in a £10 million deal, according to British media reports. The 29-year-old, who had six months remaining on his Spurs contract, is said to have agreed personal terms with the Turkish club, whose squad includes former Liverpool forward Mohamed Salah. Richarlison's sole senior appearance this season came in a 3-0 defeat at Brentford on the opening weekend before he was left out of Tottenham's 25-man Premier League squad list. His only other appearance came when he scored for the club's Under-21 side as a permitted over-age player in a 2-2 draw against fourth-tier Cheltenham in the English Football League Trophy on October 13. Richarlison has scored 32 goals across 134 appearances for Tottenham since he joined from Everton in 2022 and was the club's top-scorer last season with 11 Premier League goals as they narrowly avoided relegation. Tottenham are 12th in the table ahead of their match at home to Bournemouth on Saturday. (AFP)
-
-
----
-### Stocks rise on US-China trade truce in light trading
-
-*2026-12-25 06:48*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882777_1_20261225030747.jpg&q=75"></div>
-
-The six-month extension of the US-China trade truce lifted spirits on Wall Street. File photo: Reuters
-
-Global stocks rose on Thursday in thin Christmas Eve trading, buoyed by the extension of the trade truce between the United States and China despite tensions over chip exports. "Investors have been unwrapping a little more good news, with the extension of the US-China trade truce lifting spirits," which could help underpin global growth next year, said Susannah Streeter, chief investment strategist at Wealth Club. Wall Street opened higher and stayed in positive territory throughout a sleepy holiday-shortened session. The Dow led the major indices with a 0.9 percent gain. In Europe, London and Paris closed higher after a half-day of holiday eve trading. Frankfurt was closed. That followed a largely positive day in Asia, where tech-heavy indices in Tokyo and Seoul climbed, along with Hong Kong, while Shanghai dipped. China said on Thursday it will maintain "constructive communication" with the United States, as the world's top two economies stave off an all-out trade war. While a six-month extension to the truce was largely expected, it had been thrown into doubt after US lawmakers passed legislation this week to tighten export controls on chips crucial to artificial intelligence. Beijing and the European Union both hit out at the proposed curbs, which come after a scandal at AI giant Nvidia involving its CEO Jensen Huang. US President Donald Trump told NBC on Thursday that he had misgivings about the bill but would not veto it. Sentiment was also helped by a drop in oil prices, which came after the US president said in a news conference with Israel's new Prime Minister Gadi Eisenkot that he had no "immediate" plans to resume attacks on Iran. Still, strikes in the Middle East continue, with tankers and other transport ships in the region targeted on a regular basis. Analysts have also pointed to seasonal dynamics, with late December historically a strong period for equities. "Markets are well positioned for further upside into year-end, as the tape is likely to be dull amidst minimal hurdles in the next few sessions in light of a lack of economic data and corporate earnings reports," said Jose Torres of Interactive Brokers. In company news, Japanese car giant Nissan Motor soared more than 14 percent after reports it had begun talks with Toyota over cooperation on engines for hybrid vehicles. And Carlsberg India surged more than 20 percent on its market debut in Mumbai, after raising nearly US$400 million in its initial public offering. The S&P 500 rose 0.7 percent, to 7,431, the Dow rose 0.9 percent to 50,539, while the Nasdaq rose 0.6 percent, to 25,187. (AFP)
-
-
----
-### Trump says he will not veto chip export control bill
-
-*2026-12-25 06:10*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882782_1_20261225054045.jpg&q=75"></div>
-
-US President Donald Trump told NBC News he would sign the bill. File photo: Reuters
-
-US President Donald Trump on Thursday said he would not veto a bill passed by Congress imposing strict new export controls on semiconductor chips, despite having reservations about a measure that could invite retaliation from Beijing. "I think it's a bill that can cause lots of problems but I'm going to sign it," Trump told US broadcaster NBC News. "I'm not going to do a veto." Congress this week passed the comprehensive bill, which tightens export controls for semiconductor chips that are vital to the development of artificial intelligence technology. The bill passed with broad bipartisan support in both the House and the Senate, and any veto by Trump – which he had earlier hinted he might use – would likely not have stood for long. China has strongly opposed the new curbs, with Foreign Ministry spokesman Guo Jiakun saying on Thursday that the new bill "severely damages" relations. (AFP)

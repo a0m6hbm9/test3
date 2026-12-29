@@ -154,7 +154,7 @@
 
 香港的建築工程，在 2026 年施工醜聞不斷。由公營房屋到逾億豪宅、由組裝合成到鐵路基建、由石屎到鋼筋、由升降機組件都醫院𨋢槽都頻頻出事。最轟動要數赤柱 One Stanley 獨立屋，鋼筋數量少75%、最「浪費」是安達臣首置盤，因鋼筋偏離圖，三幢樓要拆卸重建、最「土炮」有港鐵東涌西站，支柱「未到頂」，工人以發泡膠充石屎「補柱」。 （ 點擊回到回顧 2026 新聞時間線 ）
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228192423im_/https:/thecollectivehk.com/wp-content/uploads/2025/11/20251014-YIK_4970-e1762780572600.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261228192423im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F11%2F20251014-YIK_4970-e1762780572600.jpeg&q=75"></div>
 
 去年小欖樂安排、屯門欣寶路、柴灣常安街三個簡約公屋地盤，爆出工人組裝時強行剪螺絲等結構裝置問題，政府今年一月進行「懲處」，承建商 「安保工程有限公司」 、結構工程師「黃志明建築工程師有限公司」被罰「停賽」一年，暫失投標資格、項目顧問「王董建築師事務有限公司」被罰「停賽」半年。
 
@@ -164,7 +164,7 @@
 
 一輪「整風」運動，未令業界痛定思痛，今年第三、四季，施工醜聞連環引爆。剛才提及的「 安保工程 」，負責興建的瑪麗醫院新臨床大樓，在八月被揭 𨋢槽傾斜 ，發展局長甯漢豪起初以要索償等理由，對事件 諱莫如深 ，期間以「 揸𨋢員 」代搭客撳𨋢，及後在 11 月發表的 調查報告 終披露，大樓 28 部升降機，𨋢槽垂直度全部有偏差，最嚴重差 0.07˚度，令原本「長方形」的𨋢槽，變得斜如「平行四邊形」。發展局在報告指安保「責無旁貸 」，也批升降機承辦商安力，擅自打鑿井道混凝土，遷就升降機安裝，並指建築署人員巡查時已揭發問題，但監管「不到位」，沒向署長報告，要求建築署長考慮對涉事人員執行紀律處分。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228192423im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/20260914-YIK_2383.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261228192423im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F20260914-YIK_2383.jpeg&q=75"></div>
 
 九月中，又是 「安保工程」 再現，其負責的 東涌 42 區公營房屋項目 ，有石屎樣本的硬度被驗出不達標。時任房屋局長何永賢以 「開奶粉唔勻循」 形容事件，指已落了在樓宇的石屎，強度達標。「奶粉論」備受工程界質疑。約一個月後，她因宏福苑大火事件 下台 。
 

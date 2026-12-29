@@ -1,3 +1,29 @@
+### 科技園E1-3地段大樓基礎地庫工程料明年次季動工
+
+*2026-12-29 10:48｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4e4c45025df8a84ed1ec2f5e31786ac9.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb6080099605e8cac2e7a320b77b7c948.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa8cdc6390195417c460df0c0983babae.jpg&q=75"></div>
+
+(澳門電台消息) 澳門科技研發產業園第 1期 E1-3地段大樓基礎及地庫建造工程公開開標，共收到 9份標書，最長總施工期為 400個日曆天，預計明年(2027年)第 2季動工。
+
+項目位於新城 E1區 E1-3地段，佔地面積約為 14,780平方米，計劃興建 1幢綜合性大樓，主要涵蓋研發辦公空間、公共交通換乘中心、商業配套設施、變電站及地庫停車場，同時預留車用綜合能源服務站用地。今次開標工程包括大樓的樁基礎及兩層地庫建造工程，並預留分別連接北安 ES6輕軌站及第 2期 E1-4地段之行人及行車隧道接口。
+
+公共建設局建築工程處處長許海岐稱，今次項目的上蓋工程目前仍處於設計階段，預料於明年上半年會有初步預算，而明年亦會就 E1-1地段建築的基礎及地庫建造工程公開招標，他又稱，產業園主要分為 2期，首期包括 E1區 3個地段和偉龍馬路西側 1個地段，預計每個地段約有 1至 3個塔樓，計劃整個首期項目將於 2029年第3季落成並陸續開放企業進駐。 (譚偉浩 雷翠雲)
+
+
+---
+### 科技園E1區首期大樓基礎地庫工程預計明年第二季動工
+
+*2026-12-29 11:14｜澳廣視 TDM（澳門廣播電視）*
+
+澳門科技研發產業園E1區第一期大樓基礎及地庫建造工程公開開標，公共建設局共收到9份標書，工程預計明年第二季動工，在2029年第三季落成。
+
+
+---
 ### 明後2天回暖  除夕最低17℃
 
 *2026-12-29 07:41｜澳廣視 TDM（澳門廣播電視）*
@@ -7,6 +33,24 @@
 (澳門電台消息) 冬季季風逐漸緩和，本澳氣溫略為回升，今日 (29日) 介乎 12至 19℃。天氣預報顯示，明後 2天進一步回暖，週四除夕最低溫約 17℃，元旦起再度降溫，週日跌至最低 11℃。
 
 氣象局預測本週中期氣溫逐步回升，多雲及有微雨，早晚仍然清涼。展望另一股冬季季風將於週五元旦抵達華南沿岸，本澳氣溫再度下降，北風增強，週末至下週初天氣寒冷。 (何嘉敏 曾雪菲)
+
+
+---
+### 柯嵐: 以促青少年國家認同為維護國安核心目標
+
+*2026-12-29 11:05｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff26180a3509983dc2d8d4be7f9db472a.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe8fe1c0c0c8e415707288e4ff251836a.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F82c67811fef523e1e9731d33de9a5027.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbed2a4950544a603aeceaee70bfe4aa0.jpg&q=75"></div>
+
+(澳門電台消息) 社會文化司司長柯嵐在《新安全》雜誌澳門專刊發表題為“教育築基 文化鑄魂——促進澳門社會尤其是青少年的中華文化認同和國家認同”的署名文章，強調青年是澳門的希望和未來，社文範疇將促進全社會尤其青少年的中華文化認同和國家認同作為維護國家安全的核心目標，持續在實踐中探索前行。
+
+文章提到，面對百年未有的大變局加速演進，澳門須時刻居安思危，增強國家安全意識。目前特區政府正著手制訂 《全民國家安全教育總體規劃(2027—2032)》，社文範疇將重點加强教育界和面向青年的國安教育，推進教育和文化領域相關修法，從制度層面更好落實“愛國者治澳”原則；深化青少年赴內地交流的規範化機制，把各教育階段學生參與愛國主義內地研學的表現納入學生多元評核體系；推進澳門“國博文化館”建設，進一步優化抗戰紀念設施的軟硬件建設；引導澳門青少年堅定文化自信，自覺向世界講好具有澳門特色的“一國兩制”成功故事，展現當代澳門青少年的愛國愛澳精神風貌。 (李惠珊 黃翠婷)
 
 
 ---
@@ -21,6 +65,26 @@
 (澳門電台消息) 有三盞燈小販區的檔主在《澳門講場》反映，每晚都有人於攤檔附近便溺，搞到臭氣熏天，造成衛生問題，希望政府關注。特派員去現場睇過......
 
 請點擊連結收看：
+
+
+---
+### 有團體料車流感應交通燈助緩交通壓力
+
+*2026-12-29 10:43｜澳廣視 TDM（澳門廣播電視）*
+
+望德聖母灣大馬路增設掉頭車道以及可按車流自動調節的交通燈，有團體相信有助紓緩附近兩個圓形地的交通壓力。
+
+望德聖母灣大馬路平日不少重型客車行駛，車流量大之餘，主幹道車速較快。隨著近軍營路口具備車流感應控制的交通燈正式投入運作，奧林匹克游泳館圓形地亦增設掉頭車道，司機有何睇法？
+
+旅遊巴司機：“有交通燈應該好點，至少從彎位（讓先位）出來的車會較易出路口好走一點。”
+
+旅遊巴司機：“車少燈號就短一點，車多時間就長一點，至少交通壓力不會太大，其實這是進步來的。”
+
+有團體期望車流感應交通燈配合附近兩個掉頭車道，能夠紓緩望德聖母灣大馬路兩個圓形地的交通壓力。
+
+氹仔社區發展促進會副理事長余致力：“這條主幹道在繁忙時段兩邊都會多車，如果配合這個智能系統，我見到開設兩個新掉頭位，配合兩個新掉頭位，看看能否減輕頭尾，兩個圓形地的交通壓力，令到左右兩條主幹道車流量能夠暢通一點。”
+
+他又建議當局收集新交通燈的運作數據，再評估日後能否普及至其他有條件的主幹道。
 
 
 ---
@@ -46,23 +110,31 @@
 
 
 ---
-### 有團體料車流感應交通燈助緩交通壓力
+### 衛星圖像顯示美襲古巴致8棟建築損毀
 
-*2026-12-29 10:43｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-29 11:16｜澳廣視 TDM（澳門廣播電視）*
 
-望德聖母灣大馬路增設掉頭車道以及可按車流自動調節的交通燈，有團體相信有助紓緩附近兩個圓形地的交通壓力。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F10a982aff44e27634c86b5ebca524a22.jpg&q=75"></div>
 
-望德聖母灣大馬路平日不少重型客車行駛，車流量大之餘，主幹道車速較快。隨著近軍營路口具備車流感應控制的交通燈正式投入運作，奧林匹克游泳館圓形地亦增設掉頭車道，司機有何睇法？
+(澳門電台消息) 美國傳媒報道，衛星圖像顯示，美軍週一 (28日)凌晨空襲古巴哈瓦那港海軍設施，造成至少8棟建築受損或被摧毀。
 
-旅遊巴司機：“有交通燈應該好點，至少從彎位（讓先位）出來的車會較易出路口好走一點。”
+對比空襲前後圖像，至少 4棟建築被直接擊中，其中 2棟徹底摧毀，其餘建築在爆炸衝擊中受損；受損建築看似倉庫、辦公室或維修設施，部分建築的損毀特徵與小型精確制導武器打擊相符。
 
-旅遊巴司機：“車少燈號就短一點，車多時間就長一點，至少交通壓力不會太大，其實這是進步來的。”
+另一方面，巴西、加拿大和墨西哥外長發表聯合聲明，呼籲各方保持克制，緩和局勢，並承諾向古巴提供緊急人道主義援助。加拿大軍方表示，加方沒有在古巴部署人員，也未參與策劃或執行美軍對古巴軍事行動。(曾雪菲 鄭婉英 )
 
-有團體期望車流感應交通燈配合附近兩個掉頭車道，能夠紓緩望德聖母灣大馬路兩個圓形地的交通壓力。
 
-氹仔社區發展促進會副理事長余致力：“這條主幹道在繁忙時段兩邊都會多車，如果配合這個智能系統，我見到開設兩個新掉頭位，配合兩個新掉頭位，看看能否減輕頭尾，兩個圓形地的交通壓力，令到左右兩條主幹道車流量能夠暢通一點。”
+---
+### 尼日利亞村莊受襲18死
 
-他又建議當局收集新交通燈的運作數據，再評估日後能否普及至其他有條件的主幹道。
+*2026-12-29 11:10｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F96c8aa6755d3a742d7fedcce844174aa.jpg&q=75"></div>
+
+(澳門電台消息) 尼日利亞西北部扎姆法拉州有村莊遭武裝分子襲擊，造成至少 18人死亡，多人受傷送院。
+
+外電引述當地村民表示，武裝分子週日 (27日) 亂槍掃射及焚燒房屋，射殺逃亡的村民，襲擊歷時約 5小時，政府軍介入才結束，遇難者已於昨日下葬。官方至今未就事件作出回應，有當地議員稱，局勢已恢復平靜。
+
+尼日利亞西北部受匪患、綁架和武裝襲擊困擾。扎姆法拉州上週有居民遭伏擊，造成 24人喪生，50多人遭綁架。 (何嘉敏 鄭婉英)
 
 
 ---
@@ -100,19 +172,19 @@
 
 *2026-12-29 10:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0c4e1c780da0d135d0ca17678144d326.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0c4e1c780da0d135d0ca17678144d326.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e7b22cce6ba26906382cd573b88c500a.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe7b22cce6ba26906382cd573b88c500a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cfd1391e55175bd41ed82367e1876a17.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcfd1391e55175bd41ed82367e1876a17.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/faff9475e748ff7f2be14938167364b0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffaff9475e748ff7f2be14938167364b0.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/84ad1dd79c4a327e7e321375c64bb135.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F84ad1dd79c4a327e7e321375c64bb135.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1eea6ff7569d5ab2861d4fca905ca9ea.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1eea6ff7569d5ab2861d4fca905ca9ea.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4e1e8d884789bd5aaada321c5b5037e8.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4e1e8d884789bd5aaada321c5b5037e8.jpeg&q=75"></div>
 
 (澳門電台消息) 望德聖母灣大馬路近奧林匹克游泳館圓形地增設掉頭車道，近軍營路口亦增設具備車流感應控制的交通燈。
 
@@ -126,11 +198,11 @@
 
 *2026-12-29 10:26｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/76f6505e3ea547365a1040691484ba43.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F76f6505e3ea547365a1040691484ba43.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/28c48d698fb47ac53307d0f92e0af53c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F28c48d698fb47ac53307d0f92e0af53c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/78cb8976ee88221caf620cbfad8896e7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F78cb8976ee88221caf620cbfad8896e7.jpg&q=75"></div>
 
 (澳門電台消息) 人才培養考證激勵計劃即日起至明年(2027年) 3月 31日接受申請，合資格申請人為今年期間考獲證照的澳門居民。總獎勵名額增至 1,210個，獎勵目錄包括外語能力測試、行業導向認證考試、現代金融人才專業認證及資訊技術人才專業認證，其中現代金融人才獎勵金最高升至 1萬元，資訊技術人才獎勵金最高升至 6,000元。
 
@@ -142,7 +214,7 @@
 
 *2026-12-29 09:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8eeceac45f947e50d51635a373175184.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8eeceac45f947e50d51635a373175184.jpg&q=75"></div>
 
 (澳門電台消息) 美軍中央司令部表示已摧毀 1艘伊朗無人艇，懷疑試圖在霍爾木茲海峽布設水雷。軍方稱，伊朗革命衛隊週一 (28日) 在中部沿海投放無人艇後，被美軍精確制導彈藥擊毀；伊朗未有回應。
 
@@ -156,7 +228,7 @@
 
 *2026-12-29 09:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ca6507b54d1e18990cf644402f21568c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fca6507b54d1e18990cf644402f21568c.jpg&q=75"></div>
 
 (澳門電台消息) 美國政府將中國晶片製造商長鑫存儲剔出“中國軍事企業名單”，不再認定為涉軍企業。
 
@@ -170,7 +242,7 @@
 
 *2026-12-29 08:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/247eb857c106176465c2edc50ecc0d06.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F247eb857c106176465c2edc50ecc0d06.jpg&q=75"></div>
 
 (澳門電台消息) 聯合國安理會今日 (29日) 稍後將召開緊急會議，討論美國軍事襲擊古巴事宜。
 
@@ -713,77 +785,3 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 另一方面，非本地居民在境內賺取的收益，按年減少15.7%至995.1億元，由於總流出減幅高於總流入，對外要素收益淨流出規模顯著收窄至12億元。
 
 2025年本地居民在橫琴粵澳深度合作區就業取得的僱員報酬錄得1.3億元淨流入，受個別投資項目仍處於前期投入及業務調整影響，直接投資收益錄得5.2億元淨流出。
-
-
----
-### 北海道暴雪交通受阻 旅遊局:暫沒澳人求助
-
-*2026-12-28 19:00｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2c3f2213b519900a9db73e725325cdcf.jpg&q=55"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdb24b34ae3d0977b7c9c787085bee3ad.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F84cdb807d76d48c5d63a0aa69d72f51b.jpg&q=60"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F70abb3db97a70b407d7fcd5ee7661c17.jpg&q=75"></div>
-
-(澳門電台消息) 日本多地出現嚴寒及大雪天氣，陸空交通嚴重受阻，其中北海道一度有大批旅客在機場滯留。旅遊局回覆本台查詢時表示，旅遊熱線目前暫沒收到相關的澳門居民查詢或求助。
-
-市民孫先生一家大細昨日( 27日)隨團抵達北海道旅遊，他透過電話受訪稱，近 2日當地天氣穩定，沒有較大的風雪，雖然有少少擔心元旦返程航班受影響，但相信旅行社會做好相關安排。
-
-旅行社總經理翁月容指出，截至昨日，約有 20名澳門團客在北海道，其中約 6人今日(28日)飛抵香港並回澳；另有 7名團客今日經香港出發前往北海道。她稱，北海道冬季出現大雪並不罕見，當地機場具處理經驗，暫時未有收到涉團航班取消，繼續行程的旅行團亦大致安全。(譚偉浩 黃翠婷)
-
-
----
-### 古巴大使和俄總統助理譴責美襲擊古巴
-
-*2026-12-28 18:45｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa6e9d96eaa387ebdd6c10f48e391cc53.jpg&q=75"></div>
-
-(澳門電台消息) 古巴駐西班牙大使梅迪納在接受採訪時，譴責美國總統特朗普宣佈對古巴發動軍事襲擊的行為，違反國際法。
-
-梅迪納表示，古巴奉行防禦性政策，是自由、主權和獨立的國家，有權自衛。他同時表示，尚未收到古巴國內關於襲擊的正式確認消息。古巴通訊部亦在社交媒體上發文，譴責美國發動侵略，要求尊重古巴主權，指這種侵略行徑違反國際法。
-
-另外，俄羅斯總統助理烏沙科夫表示，美國對古巴軍事設施的打擊是蓄意挑起的侵略，俄方強烈譴責，並將進一步瞭解情況。烏沙科夫還說，俄方尚未計劃與古巴領導層接觸。(黃彩嬋 林智文)
-
-
----
-### 特區政府感謝中央進一步支持內地人才往來澳門
-
-*2026-12-28 18:43｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7329d95e109f65506d5928652e21ed1d.jpg&q=75"></div>
-
-(澳門電台消息) 新聞局表示，為便利內地與港澳間人員往來，支持港澳經濟社會發展、更好融入和服務國家發展大局，助力港澳打造國際高端人才集聚高地，國家移民管理局（中華人民共和國出入境管理局）今（28）日發出公告，即日起將往來港澳人才簽注政策實施範圍擴大至全國。行政長官岑浩輝代表澳門特區政府，對中央進一步支持內地人才便利來澳政策致以衷心感謝。
-
-岑浩輝表示，中央此舉是支持特區“人才建澳”、 “人才興澳”策略的重要體現，充分彰顯國家對澳門推進經濟適度多元發展和提升綜合競爭力的高度重視。有關措施將有利於澳門持續推進教育、科技、人才一體化發展佈局，為助力澳門打造為國際高端人才集聚高地提供有力支撐。
-
-岑浩輝指出，2027年是澳門“三五”規劃由藍圖邁向實踐的關鍵之年。特區政府從“優化引才實務工作”與“推進法律制度檢視”兩方面開展相關工作。2027年將首次全面檢視《人才引進法律制度》，構思創設更靈活的逗留制度，吸引具潛力的國際及灣區人才來澳發展商業活動和尋找機遇，促進高質量人才流動與集聚。
-
-特區政府將帶領澳門各行各業，積極發揮中央惠澳的人才往來政策優勢，制定更“開放、精準、高效”的人才引進政策，構建靈活多樣的人才聚集形態，提升澳門招攬國際人才的競爭力，以答謝中央的關愛和支持。
-
-公告提及，在前期試點基礎上，自 12月 28日起將往來港澳人才簽注政策實施範圍擴大至全國。內地居民中的傑出、科研、文教、衛健、法律和其他 6類人才往來港澳開展交流活動，憑有關部門認定材料或符合要求的證明材料，可向工作地縣級以上公安機關出入境管理機構申請有效期為5年、3年或1年的多次往來港澳人才簽注，在簽注有效期內可以不限次數往來港澳，在港澳每次停留不超過 30天。
-
-
----
-### 李良汪促按機制調升養老金殘疾金
-
-*2026-12-28 18:38｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8a060a86280440112f6f0b4b0ed6028f.jpg&q=75"></div>
-
-(澳門電台消息) 議員李良汪提出書面質詢，促請政府盡快檢視社保調整機制，調升養老金及殘疾金，減輕居民生活負擔。
-
-李良汪表示，經計算，累積綜合消費物價指數變動率已達 2%，他引述政府曾表示當變動達2%便會啟動社保調整機制，調升幅度不低於2%，金額追溯至達標當月。他促請政府說明何時落實調升養老金及殘疾金，同時質詢當局如何進一步鼓勵僱主及居民參與非強制央積金制度，完善雙層式社保。(李芬艷 黃翠婷)
-
-
----
-### 除夕夜增公交服務及散場專線疏導人流
-
-*2026-12-28 18:16｜澳廣視 TDM（澳門廣播電視）*
-
-除夕夜本澳各區將舉辦多項晚會及倒數活動，多處道路將實施臨時交通安排，交通事務局建議公眾盡量使用公共交通工具往返活動場地。
-
-公共巴士22條日間路線延長服務時間至元旦日凌晨1時至3時開出尾班車，部分夜間路線加密班次，25B特班車（25BS）路線除夕夜晚上9時至11時30分增開特別班次。輕軌服務時間延長至元旦日凌晨3時開出各路線尾班車，並因應情況加密班次。12月31晚上8時至元旦日凌晨時段，西灣湖廣場一帶、氹仔嘉模周邊道路及路氹連貫公路均會實施道路通行限制，區域內部分巴士站點和的士站臨時調整，途經的多條巴士路線改道行駛及調整停靠站點。金光大道倒數活動離場時段，周邊設置3條散場專車路線，各綜合旅遊休閒企業延長轄下穿梭巴士服務時間及加密班次。

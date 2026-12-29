@@ -336,6 +336,26 @@ Cubans gather outside Miami's Cafe Versailles after US attack on Havana REUTERS 
 
 
 ---
+### 川普下令攻击古巴 安理会29日将召开紧急会议
+
+*2026-12-29 00:34｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社纽约联合国总部28日电） 联合国安全理事会轮值主席表示，针对美国总统川普下令攻击古巴一事，安理会将于美东时间29日召开紧急会议。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+安理会现任轮值主席国赖比瑞亚宣布，这场由俄罗斯与中国要求召开的会议，将于美东时间29日早上10时（台湾时间晚间11时）开始，这也证实了俄罗斯稍早发布的会议召开消息。
+
+国际社会大多谴责美国于今天凌晨对哈瓦那一座海军造船厂发动的攻击。联合国秘书长古特瑞斯（Antonio Guterres）称此举违反国际法。
+
+古巴也要求安理会召开紧急会议，并否认川普所谓古巴对美国构成直接军事威胁的说法。川普以此作为下令发动攻击的理由。
+
+
+---
 ### 古巴被空袭加剧地缘政治不确定性　美股多小幅收低
 
 *2026-12-28 22:32｜RFI - 法国国际广播电台*
@@ -409,22 +429,6 @@ Cubans gather outside Miami's Cafe Versailles after US attack on Havana REUTERS 
 以便在搜索结果中优先显示 RFI 的内容。
 
 古巴外交部长罗德里格斯（Bruno Rodriguez）在哈瓦那举行的记者会上表示：「我谨代表古巴共和国政府，宣布与美国断绝外交关系。」
-
-
----
-### 美参院民主党领袖：打击古巴未徵询国会意见
-
-*2026-12-28 14:34｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社华盛顿28日电） 美国联邦参议院民主党领袖舒默今天谴责川普政府对古巴发动军事打击。他表示，政府事前并未徵询他本人或美国国会的意见，并批评当局缺乏足以正当化这场攻击行动的证据。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-舒默（Chuck Schumer）在社群平台X发文指出：「川普（Donald Trump）鲁莽的军事冒险主义，如今竟让我们在未事先提出任何证据、证明攻击行动有其正当性的情况下，就对邻国动武。政府事前并未徵询我本人或国会的意见。」
 
 
 ---

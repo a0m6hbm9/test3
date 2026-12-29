@@ -82,7 +82,7 @@
 
 社工註冊局於 2024 年改組，主席由以往的成員互選改成委任成員擔任主席，隨即出現是次修例，鄭鈺鈿認為亦有所影響，「當一個唔係民選嘅註冊社工，作為一個主導、主流嘅情況下，一啲社工重視嘅價值取向，就會好容易畀另一啲考慮抹殺咗」。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228102134im_/https:/thecollectivehk.com/wp-content/uploads/2025/10/DSC06604.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261228102134im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F10%2FDSC06604.jpeg&q=75"></div>
 
 增「倡導及維護守法的責任」：我哋唔係執法人員
 

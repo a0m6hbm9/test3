@@ -1,3 +1,23 @@
+### Rising star Gibson just getting started after breakout year
+
+*2026-12-29 03:16*
+
+Australian Talia Gibson rockets to number 36 in the world by the end of 2026 and the young gun is just getting started.
+
+標籤：Tennis、Sport
+
+
+---
+### Dolphin safety blitz extended as 'concerning' behaviour persists on SA waters
+
+*2026-12-29 02:58｜Olivia Mason*
+
+An alarming number of boaties are failing to comply with marine safety rules within the Adelaide Dolphin Sanctuary, prompting South Australian authorities to extend its dolphin safety blitz.
+
+標籤：Marine Parks、Safety Education、Rivers、Oceans
+
+
+---
 ### Alone Australia winner Gina Chick is ready for the 'hackapocalypse'
 
 *2026-12-29 02:23｜Rachel Jewell*
@@ -8,7 +28,7 @@ The author says someone tried to take out a $1,000 loan using her ID details, bu
 
 
 ---
-### Melbourne jet ski incident victim Walid Akoumi 'loved by everyone'
+### Police blame 'antisocial jet ski behaviour' for deaths as victim remembered
 
 *2026-12-29 01:58｜Costa Haritos and Kate Ashton*
 
@@ -18,7 +38,7 @@ A 66-year-old man who died after being hit by a jet ski while swimming at Melbou
 
 
 ---
-### Trump's Cuba strikes give autocrats a playbook to act against neighbours
+### Trump's actions show rules-based order replaced by law of the jungle
 
 *2026-12-29 01:55｜John Lyons*
 
@@ -108,7 +128,7 @@ Sixty years after the closure of the deadly Wittenoom asbestos mine, families ar
 
 
 ---
-### Fastest Sydney Hobart yachts cross the finish line after 'long race'
+### Overall prize up in the air as Sydney Hobart yachts trickle over finish line
 
 *2026-12-28 22:49*
 
@@ -118,11 +138,11 @@ Several yachts finished overnight and early this morning, with the majority of t
 
 
 ---
-### Live: Phillips spills sitter after lunch as Head cops awful bounce
+### Live: Australia rocked by double-strike as Head and Clayton fall after lunch
 
 *2026-12-28 22:45｜Chris De Silva and Henry Hanson*
 
-Glenn Phillips gives Jack Clayton a life after lunch but Travis Head falls to give New Zealand a much-needed boost. Follow live.
+New Zealand removes both set batters in the space of two overs with Australia still in a deficit after lunch on day four. Follow live.
 
 標籤：Cricket、Sport
 
@@ -225,23 +245,3 @@ Brisbane homicide detectives are being deployed to Townsville as police probe th
 Arnhem Land rangers say feral animals are "wrecking our country" and climate change is making it worse — so they've teamed up with Macquarie University to tackle the problem.
 
 標籤：Environmental Management、Indigenous Australians、Land Management、Pests、Climate Change
-
-
----
-### Socceroos door may still be open for Muscat following Popovic exit
-
-*2026-12-28 20:00*
-
-Football Australia may appoint a short-term Socceroos coach to replace Tony Popovic, allowing Kevin Muscat to potentially take up the role when available.
-
-標籤：Soccer、Socceroos、Australia Soccer、Sport
-
-
----
-### The South American bug keeping Queensland waterways weed-free
-
-*2026-12-28 19:44｜Joshua McIntosh*
-
-In large water tanks on an empty lot in Brisbane's north, scientists are breeding weevils to keep an invasive weed from spreading.
-
-標籤：Invasive Species、Aquatic Weeds
