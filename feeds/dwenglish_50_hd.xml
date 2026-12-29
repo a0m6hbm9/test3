@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-29T17:33:00+00:00</updated>
+  <updated>2026-12-29T20:04:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-all-1573-rdf</id>
+    <title>After sweeping victories, Serbia's Student List must now get to work</title>
+    <updated>2026-12-29T20:04:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Chemistry academic Radomir Saicic was the clear winner of Serbia's presidential election. Now, the student-led protest movement faces its first real test: government.
+</p>]]></content>
+    <link href="https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Chemistry academic Radomir Saicic was the clear winner of Serbia's presidential election. Now, the student-led protest movement faces its first real test: government.</summary>
+    <category term="World"/>
+    <published>2026-12-29T20:04:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf</id>
     <title>Can Iraq's crackdown on Kataib Hezbollah help Lebanon?</title>
@@ -548,16 +559,5 @@
     <summary>According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on the opposition and Peter Magyar, who unseated him to become prime minister.</summary>
     <category term="World"/>
     <published>2026-12-19T07:24:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf</id>
-    <title>Germany calls for 'safe sea routes' amid Ukraine, Iran wars</title>
-    <updated>2026-12-18T17:33:00+00:00</updated>
-    <content type="html"><![CDATA[<p>German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb Strait.
-</p>]]></content>
-    <link href="https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf"/>
-    <summary>German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb Strait.</summary>
-    <category term="News"/>
-    <published>2026-12-18T17:33:00+00:00</published>
   </entry>
 </feed>

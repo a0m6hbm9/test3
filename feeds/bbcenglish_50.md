@@ -1,3 +1,11 @@
+### US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting
+
+*2026-12-29 19:53*
+
+UN Secretary General António Guterres accused the US of breaching international law with the strike.
+
+
+---
 ### UK 'can't support' US strikes on Cuba, says Burnham
 
 *2026-12-29 15:51*
@@ -126,14 +134,6 @@ Last year, we spoke to three young people who were starting a new life abroad. W
 
 
 ---
-### Samantha Morton says being in The Odyssey 'has changed my life'
-
-*2026-12-29 04:56*
-
-"I feel like the cat who's got the cream," says the actress, who's been nominated for a Golden Globe for her role.
-
-
----
 ### The amateur goalkeepers with millions of online fans
 
 *2026-12-29 07:32*
@@ -155,14 +155,6 @@ Volunteers sitting in judgement are drawing on their experience growing up, from
 *2026-12-29 01:44*
 
 Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.
-
-
----
-### Beau Greaves buzz inspiring new darts players, clubs say
-
-*2026-12-29 18:11*
-
-The Doncaster star is the first woman to reach the last 16 of the World Darts Championship.
 
 
 ---

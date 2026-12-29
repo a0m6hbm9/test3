@@ -1,3 +1,13 @@
+### After sweeping victories, Serbia's Student List must now get to work
+
+*2026-12-29 20:04*
+
+Chemistry academic Radomir Saicic was the clear winner of Serbia's presidential election. Now, the student-led protest movement faces its first real test: government.
+
+標籤：World
+
+
+---
 ### Can Iraq's crackdown on Kataib Hezbollah help Lebanon?
 
 *2026-12-29 17:33*
@@ -485,13 +495,3 @@ A Swiss referendum in favor of banning firecrackers is driving calls for a ban o
 According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on the opposition and Peter Magyar, who unseated him to become prime minister.
 
 標籤：World
-
-
----
-### Germany calls for 'safe sea routes' amid Ukraine, Iran wars
-
-*2026-12-18 17:33*
-
-German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb Strait.
-
-標籤：News

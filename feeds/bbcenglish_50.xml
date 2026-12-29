@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T19:13:29+00:00</updated>
+  <updated>2026-12-29T19:53:33+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo</id>
+    <title>US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting</title>
+    <updated>2026-12-29T19:53:33+00:00</updated>
+    <content type="html"><![CDATA[<p>UN Secretary General António Guterres accused the US of breaching international law with the strike.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"/>
+    <summary>UN Secretary General António Guterres accused the US of breaching international law with the strike.</summary>
+    <published>2026-12-29T19:53:33+00:00</published>
+  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o</id>
     <title>UK 'can't support' US strikes on Cuba, says Burnham</title>
@@ -171,16 +181,6 @@
     <published>2026-12-29T06:43:38+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo</id>
-    <title>Samantha Morton says being in The Odyssey 'has changed my life'</title>
-    <updated>2026-12-29T04:56:34+00:00</updated>
-    <content type="html"><![CDATA[<p>"I feel like the cat who's got the cream," says the actress, who's been nominated for a Golden Globe for her role.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo"/>
-    <summary>"I feel like the cat who's got the cream," says the actress, who's been nominated for a Golden Globe for her role.</summary>
-    <published>2026-12-29T04:56:34+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o</id>
     <title>The amateur goalkeepers with millions of online fans</title>
     <updated>2026-12-29T07:32:00+00:00</updated>
@@ -209,16 +209,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm8e00xw37lno"/>
     <summary>Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.</summary>
     <published>2026-12-29T01:44:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3n001v128ero</id>
-    <title>Beau Greaves buzz inspiring new darts players, clubs say</title>
-    <updated>2026-12-29T18:11:48+00:00</updated>
-    <content type="html"><![CDATA[<p>The Doncaster star is the first woman to reach the last 16 of the World Darts Championship.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3n001v128ero"/>
-    <summary>The Doncaster star is the first woman to reach the last 16 of the World Darts Championship.</summary>
-    <published>2026-12-29T18:11:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvze72gk09n2o</id>

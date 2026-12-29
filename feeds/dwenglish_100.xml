@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-29T17:33:00+00:00</updated>
+  <updated>2026-12-29T20:04:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-all-1573-rdf</id>
+    <title>After sweeping victories, Serbia's Student List must now get to work</title>
+    <updated>2026-12-29T20:04:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Chemistry academic Radomir Saicic was the clear winner of Serbia's presidential election. Now, the student-led protest movement faces its first real test: government.
+</p>]]></content>
+    <link href="https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Chemistry academic Radomir Saicic was the clear winner of Serbia's presidential election. Now, the student-led protest movement faces its first real test: government.</summary>
+    <category term="World"/>
+    <published>2026-12-29T20:04:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf</id>
     <title>Can Iraq's crackdown on Kataib Hezbollah help Lebanon?</title>
@@ -1098,16 +1109,5 @@
     <summary>The World Economic Forum says employers expect 217 million jobs to be created and 128 million displaced by 2032, with AI driving much of the change and increasing demand for new skills.</summary>
     <category term="Business"/>
     <published>2026-12-03T17:16:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/african-leaders-push-to-end-reliance-on-outside-money/a-80132106?maca=en-rss-en-all-1573-rdf</id>
-    <title>African leaders push to end reliance on outside money</title>
-    <updated>2026-12-03T16:08:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Ghanaian President John Mahama signed a number of memoranda of understanding to move toward a financially healthier Africa that's less reliant on foreign capital.
-</p>]]></content>
-    <link href="https://www.dw.com/en/african-leaders-push-to-end-reliance-on-outside-money/a-80132106?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Ghanaian President John Mahama signed a number of memoranda of understanding to move toward a financially healthier Africa that's less reliant on foreign capital.</summary>
-    <category term="News"/>
-    <published>2026-12-03T16:08:00+00:00</published>
   </entry>
 </feed>

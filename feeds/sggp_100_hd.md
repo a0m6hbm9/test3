@@ -376,13 +376,45 @@
 
 
 ---
+### 适应人工智能发展 避免“掉队”
+
+*2026-12-30 03:14*
+
+越南内务部副部长武战胜指出，人工智能、自动化和数字化转型正在改变技能需求、劳动生产率以及经济体竞争力。这要求创新人力资源开发政策，提升技能水平，促进可持续就业；同时确保各类劳动群体都有机会参与并享受发展成果。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_29/img-9820-9917.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>附图 图自Vietnam+</em></p>
+
+据越通社报道，在劳动与人力资源开发领域，提升就业质量、劳动生产率、专业技能以及劳动者的适应能力，正变得比以往任何时候都更为紧迫。
+
+在12月16日举行的2026年越南内务部与国际伙伴政策对话会上，越南内务部副部长武战胜表示，科学、技术、人工智能及数字化转型的快速发展，正深刻改变治理方式与就业结构。
+
+武战胜副部长指出，人工智能、自动化和数字化转型正在改变技能需求、劳动生产率以及经济体竞争力。这要求创新人力资源开发政策，提升技能水平，促进可持续就业；同时确保各类劳动群体都有机会参与并享受发展成果。
+
+在CareerViet针对82484名劳动者开展的“2026年最受青睐企业”调查中，70%的受访者已在工作中应用人工智能。人工智能正成为帮助企业弥补劳动力短缺的重要解决方案之一。
+
+针对342家企业的调查结果显示，27%的企业选择应用人工智能和自动化，以解决劳动力短缺问题。尽管69%的企业计划明年扩大招聘，仅4%的企业预计缩减或冻结招聘，但招聘趋势日益趋于审慎。
+
+然而，Anphabe发布的“2026年职场人与工作”调查结果显示，58%的劳动者自学并经常使用人工智能，但仅有13%的企业制定了正式的人工智能应用计划，仅4%的企业建立了规范的人机协同工作流程。Anphabe首席执行官阮清表示，未来的人才不再仅仅是人本身，而是人与机器的结合。
+
+从管理与品牌战略经验出发，Stamford Global Leadership Center创始人兼首席执行官陈慧芝认为，国际合作是越南走捷径的最佳途径。与科技集团合作时，需要同步推进师资培训、实习项目、在越南设立研发与应用中心，并承诺招聘越南人才。
+
+为形成实质性能力，所有合作项目都必须贴合越南实际情况。学员需要为企业、机构和地方开展实际项目，并通过成果进行评估。此外，还必须衡量培训后的实际成效。
+
+从品牌视角看，陈慧芝认为，人力资源也是国家品牌的一部分。长期以来，越南劳动力以勤奋和具有成本竞争力著称，但在人工智能时代，成本优势将逐渐减弱。越南需要重新定位：越南劳动者应是聪明、适应力强、精通人工智能且值得信赖的。
+
+除了教授使用方法外，相关培训项目还必须帮助民众了解如何负责任地使用人工智能，并识别其带来的潜在风险。
+
+標籤：人工智能、自动化、数字转型、人力资源、技能培训、劳动生产率、就业质量、越南内务部、国际合作、人才培养
+
+
+---
 ### 在数字平台上建立国家与民众之间的通信系统
 
 *2026-12-30 01:11*
 
 据越通社报道，越南政府总理于2026年12月28日签发第2616号《决定》，批准《通过数字平台和征求民众意见工具建立并有效运行国家与民众双向通信系统》提案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9818-7803.jpeg&q=75"></div><p align="center"><em>附图。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_29/img-9818-7803.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>附图。图自越通社</em></p>
 
 该提案旨在凭借现有平台，构建互联互通的机制与基础设施，用于提供权威信息、受理、分类、转办、跟踪和反馈民众意见；推动交互数据标准化，助力汇总民众与社会关切的问题，从而提升政策质量、公共服务水平及政策传播效能。
 
@@ -418,29 +450,29 @@
 
 12月29日下午，胡志明市司令部主持召开会议，与同奈市、西宁省、林同省、同塔省军事指挥部签署协作计划，确保政治安全、社会治安秩序并落实国防任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2Fdsc-1629-8577jpg-5645.jpg&q=75"></div><p align="center"><em>胡志明市与4个地方加强协作 确保接壤地区国防与安全</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/dsc-1629-8577jpg-5645.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市与4个地方加强协作 确保接壤地区国防与安全</em></p>
 
 第七军区、第九军区司令部领导，各省人委会领导，以及各省、市军事指挥部领导代表出席会议。胡志明市市委常务处委员、市司令部司令武文田中将主持会议。
 
 胡志明市人委会副主席陈文柒在会上发表讲话时高度评价胡志明市司令部在参谋、组织与接壤地区开展协作签约工作中的角色、责任感和主动性。他强调，这是一个新模式、好做法，对于增强防区军事和安全潜力、维护政治稳定具有切实意义，为胡志明市和区域内各地方经济社会发展创造有利条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2F1-2777.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/1-2777.jpg?w=1200&ssl=1&quality=75"></div>
 
 出席会议的代表。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2F2-6409.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/2-6409.jpg?w=1200&ssl=1&quality=75"></div>
 
 各省、市领导出席会议。
 
 胡志明市人委会副主席指出，加强协作对于主动防范、及早从远处防范制止具有重要作用；提高地方武装力量执行防御区作战、防空作战、民事防守以及各项经常性国防任务的效果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2F3-7794.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/3-7794.jpg?w=1200&ssl=1&quality=75"></div>
 
 胡志明市人委会副主席陈文柒在会上发表讲话。
 
 陈文柒副主席也建议第七军区、第九军区司令部以及各省、市领导继续关心指导，为各地方武装力量出色完成军事、国防和边防任务创造条件；在地方提出请求时，随时支援力量、交通工具及装备，为及时、有效处置各类突发情况作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2F4-6557.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/4-6557.jpg?w=1200&ssl=1&quality=75"></div>
 
 武文田中将在会议上致辞。
 
@@ -454,7 +486,7 @@
 
 据越通社报道，越南与澳大利亚经贸关系在2026年继续取得积极进展，双边贸易额预计达约170亿美元。然而，为在2027年更有效开发澳大利亚市场潜力，越南企业需提高产品质量、满足严格技术标准并主动应对贸易防卫措施。这是越南驻澳大利亚商务处负责人陈氏清美在接受越通社驻当地记者采访时提出的意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2Fpotal-mo-rong-du-dia-tang-truong-thuong-mai-viet-nam-australia-nam-2027-9251555-531.jpeg&q=75"></div><p align="center"><em>越南驻澳大利亚商务处负责人陈氏清美。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/potal-mo-rong-du-dia-tang-truong-thuong-mai-viet-nam-australia-nam-2027-9251555-531.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南驻澳大利亚商务处负责人陈氏清美。</em></p>
 
 陈氏清美表示，过去一年，两国继续巩固经济合作机制，努力实现双边贸易额200亿美元、今后5年双向投资翻倍，并将合作扩大到半导体、人工智能、清洁能源和矿产深加工等新领域的目标。
 
@@ -484,7 +516,7 @@
 
 根据戴德梁行（Cushman & Wakefield，总部位于美国的全球商业地产服务集团）发布的《2027年亚太展望》（Asia Pacific Outlook 2027）报告，到2030年，越南数据中心总容量有望达到约202兆瓦（MW），约为现有容量的近2.7倍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_29%2Ftrung-tam-du-lieu-8684.jpg&q=75"></div><p align="center"><em>戴德梁行：越南到2030年数据中心容量有望增长近2.7倍</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/trung-tam-du-lieu-8684.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>戴德梁行：越南到2030年数据中心容量有望增长近2.7倍</em></p>
 
 据越通报道，随着人工智能（AI）、云计算和数字经济发展需求的日益增长，越南数据中心市场正迎来强劲的增长机遇。根据戴德梁行（Cushman & Wakefield，总部位于美国的全球商业地产服务集团）发布的《2027年亚太展望》（Asia Pacific Outlook 2027）报告，到2030年，越南数据中心总容量有望达到约202兆瓦（MW），约为现有容量的近2.7倍。
 
@@ -540,7 +572,7 @@
 
 胡志明市确定2027年为突破之年，力争实现10.5%至11%的经济增长，高于中央下达的10.4%目标。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2F2-265.jpg&q=75"></div><p align="center"><em>地铁1号线途径福隆坊区域，连接胡志明市东面的交通基础设施和都市空间。图：黄雄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/2-265.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>地铁1号线途径福隆坊区域，连接胡志明市东面的交通基础设施和都市空间。图：黄雄</em></p>
 
 12月29日下午，财政部举行全国视像会议，旨在总结2026年财政预算、投资和经济社会发展任务执行情况，并开展2027年任务。政府总理黎明兴出席会议。
 
@@ -558,7 +590,7 @@
 
 此外，受世界地缘政治和保护主义趋势影响，加之部分地方预测能力和负责人责任心仍有欠缺，一些项目的资金拨付进度仍然缓慢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2F1-8040.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/1-8040.jpg?w=1200&ssl=1&quality=75"></div>
 
 胡志明市人委会副主席阮功荣在胡志明市直播点发表讲话。图：黄雄
 
@@ -601,26 +633,6 @@
 在托管基础设施方面，系统采用交易与资产托管相分离的设计架构。投资者的大部分资产拟存放于冷钱包中，并结合密钥安全方案与多重签名审批机制。账户采用多重身份验证，同时系统实行全天候不间断监控。SCEX表示，正式提供服务的时间以及上线交易的加密资产具体清单将按规定另行公布。
 
 標籤：越南财政部、加密资产交易所、上线交易资产、SCEX交易所、国家证券委员会、第87/2026号文件、第05/2025号决议、加密资产、公安部网络安全局
-
-
----
-### 新加坡：线上平台客户财务资料外泄
-
-*2026-12-29 19:16｜荣庄*
-
-12月29日，新加坡财富管理平台智安投（Endowus）通报称，因其安全服务供应商发生网络安全事故，部分客户的个人及财务资料外泄。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_29%2Fsingapore-lo-du-lieu-truc-tuyen-9944.jpg&q=75"></div><p align="center"><em>新加坡金融中心区。图：DUDVA/WIKIMEDIA COMMONS</em></p>
-
-据CNA报道，12月24日，入侵者利用为Endowus提供数据保护服务的Nightfall公司所拥有的访问权限，非法下载该平台内部资料库中的文件。外泄资料包括客户姓名、电子邮件地址、证券交易账户号码、居留身份、投资或存款金额，以及投资资金来源。
-
-Endowus警告，不法分子可能利用上述资料，冒充公司、银行或职能机关诈骗客户。
-
-Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站运行。经检查，相关文件不含登录密码或一次性验证码（OTP），目前也没有迹象显示客户账户遭非法访问。
-
-事故发生后，Nightfall已立即停用入侵者所使用的访问密钥。Endowus则撤销Nightfall的全部访问权限，并向新加坡金融管理局及个人数据保护委员会报告此事。
-
-標籤：新加坡、Endowus平台、客户资料外泄、网络安全事故、Nightfall公司、证券交易账户、新加坡金融管理局、新加坡个人数据保护委员会
 
 
 ---
@@ -702,11 +714,9 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 ---
 ### 胡志明市环市三路17公里主线通车 缓解市区交通拥堵
 
-*2026-12-29 10:17｜辉武记录*
+*2026-12-29 10:17｜更新：2026-12-29 14:21｜辉武记录*
 
 胡志明市环市三路项目中，全长17公里的主线（胡志明市—隆城—油曳高速公路互通至新万立交路段）于12月28日上午正式通车。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9819-731.jpeg&q=75"></div><p align="center"><em>12月28日上午，车辆行驶在胡志明市环市三路主线上。图片：黄朝</em></p>
 
 *胡志明市交通工程投建项目管委会主任阮英明：
 
@@ -715,6 +725,8 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 这段高架路通车意义重大，有助于缓解市区交通拥堵、完善基础设施，连接胡志明市与隆城机场及各条放射状高速公路，减轻胡志明市各出入口交通枢纽的压力，促进区域经济社会发展。
 
 17公里主线通车后，项目投资方将继续督促咨询单位和承包商加快其余工程施工，力争于2027年完成胡志明市境内环市三路全线工程，充分发挥投资效益，加强区域互联互通，推动胡志明市及周边地方经济社会发展。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9819-731.jpeg&q=75"></div><p align="center"><em>12月28日上午，车辆行驶在胡志明市环市三路主线上。图片：黄朝</em></p>
 
 胡志明市环市三路17公里主线在元旦和2027年丁未年春节前投入使用，新增一条通行路线，满足民众日益增长的出行需求，有助于缓解交通拥堵，保障节日期间交通安全。值得注意的是，该路段允许载重量低于1.5吨的货车通行，有助于分担现有主干道的货运压力，尤其是在年末贸易往来和货运需求不断增长的情况下。
 
@@ -862,6 +874,26 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 
 ---
+### 新加坡：线上平台客户财务资料外泄
+
+*2026-12-29 19:16｜荣庄*
+
+12月29日，新加坡财富管理平台智安投（Endowus）通报称，因其安全服务供应商发生网络安全事故，部分客户的个人及财务资料外泄。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_29%2Fsingapore-lo-du-lieu-truc-tuyen-9944.jpg&q=75"></div><p align="center"><em>新加坡金融中心区。图：DUDVA/WIKIMEDIA COMMONS</em></p>
+
+据CNA报道，12月24日，入侵者利用为Endowus提供数据保护服务的Nightfall公司所拥有的访问权限，非法下载该平台内部资料库中的文件。外泄资料包括客户姓名、电子邮件地址、证券交易账户号码、居留身份、投资或存款金额，以及投资资金来源。
+
+Endowus警告，不法分子可能利用上述资料，冒充公司、银行或职能机关诈骗客户。
+
+Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站运行。经检查，相关文件不含登录密码或一次性验证码（OTP），目前也没有迹象显示客户账户遭非法访问。
+
+事故发生后，Nightfall已立即停用入侵者所使用的访问密钥。Endowus则撤销Nightfall的全部访问权限，并向新加坡金融管理局及个人数据保护委员会报告此事。
+
+標籤：新加坡、Endowus平台、客户资料外泄、网络安全事故、Nightfall公司、证券交易账户、新加坡金融管理局、新加坡个人数据保护委员会
+
+
+---
 ### 岘港市公布特别级坊分类决定
 
 *2026-12-29 18:54｜阮强*
@@ -872,19 +904,19 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 2026年，岘港市地区生产总值（GRDP）预计增长11.29%，在全国34个省市中排名第8。全市经济规模预计达370万8600亿元，排名第13；人均GRDP约4985美元，国家财政总收入预计完成预算的137.1%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_29%2Fda-nang-5871.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/da-nang-5871.jpg?w=1200&ssl=1&quality=75"></div>
 
 在岘港市的生产经营活动。图：阮强
 
 公共投资方面，截至2026年12月24日，各坊、乡人委会已拨付获分配资金计划的逾83%资金。若干地方资金拨付比例较高，其中海洲坊达99.62%、山锦河乡达98.72%、福政乡达98.68%、和强坊达98.13%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_29%2Fda-nang-yeu-cau-cac-don-vi-tao-ra-ket-qua-cu-the-ngay-tu-quy-i-2027-1-8104.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/da-nang-yeu-cau-cac-don-vi-tao-ra-ket-qua-cu-the-ngay-tu-quy-i-2027-1-8104.jpg?w=1200&ssl=1&quality=75"></div>
 
 岘港市人委会主席阮孟雄在会议上发表讲话。图：阮强
 
 会上，岘港市人委会主席阮孟雄表示，2027年，全市力争实现GRDP增长超过11.5%，经济规模超过420万亿元，社会投资总额相当于GRDP的27%至28%。这是一个较高的目标，要求全市务必同时发挥现有增长动力和新增长动力的作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_29%2Fda-nang-yeu-cau-cac-don-vi-tao-ra-ket-qua-cu-the-ngay-tu-quy-i-2027-2-388.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/da-nang-yeu-cau-cac-don-vi-tao-ra-ket-qua-cu-the-ngay-tu-quy-i-2027-2-388.jpg?w=1200&ssl=1&quality=75"></div>
 
 各地方代表领取岘港市特别级坊的决定。图：阮强
 
@@ -902,7 +934,7 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 越南罗布斯塔咖啡出口居世界首位，但仍深受国际价格波动影响。为实现可持续发展，咖啡行业需加强生产连接、投资深加工、打造品牌，并有效开发国内消费市场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2Fcafemoi-4895.jpeg&q=75"></div><p align="center"><em>与会代表在研讨会场外的咖啡体验区品尝罗布斯塔咖啡。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/cafemoi-4895.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>与会代表在研讨会场外的咖啡体验区品尝罗布斯塔咖啡。</em></p>
 
 12月29日上午，《年轻人报》电子版同农业与环境部在胡志明市配合举行 “价格持续波动——越南罗布斯塔的可持续之路在何方？”的研讨会，旨在寻求提升咖啡豆价值、稳定农民收入和增强企业竞争力的措施。
 
@@ -910,7 +942,7 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 胡志明市新闻与广播电视机关副总经理、《年轻人报》电子版总编辑陈春全表示，产量大是越南的优势，但这并不意味着越南在全球咖啡供应链中掌握着最大的价值份额。如果继续依赖原材料出口和国际市场价格，咖啡产业将难以主动应对市场波动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2Fcaphebien-612.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/caphebien-612.jpeg?w=1200&ssl=1&quality=75"></div>
 
 《年轻人报》电子版总编辑陈春全分享提升越南罗布斯塔咖啡价值和地位的措施。
 
@@ -918,7 +950,7 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 此外，从原料产区投资、技术支持到收购、加工和市场开发，企业也需与咖啡种植者同行。各方应建立利益共享、责任共担、风险共担的机制，以维持长期联结。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2Fcaphethuhoach-3085.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/caphethuhoach-3085.jpeg?w=1200&ssl=1&quality=75"></div>
 
 采摘红熟的罗布斯塔咖啡，迈向提升产品质量和价值。（人工智能生成示意图）
 
@@ -926,7 +958,7 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 在分享农产品市场组织经验时，阮原方副厅长表示，胡志明市正在运行生猪交易平台的技术系统，预计将于2027年1月正式公布。开展过程表明，生产商在技术和货源方面具有优势，但并非任何时候都具备组织产品分销和销售的充分能力。因此，供应链各主体之间的对接十分必要。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2Fcaphetinh-3705.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/caphetinh-3705.jpeg?w=1200&ssl=1&quality=75"></div>
 
 胡志明市工商厅副厅长阮原方建议加强对接，充分开发国内咖啡消费市场。
 
@@ -944,7 +976,7 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 *2026-12-29 17:53*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_29%2Fkhi-hau-thuy-van-9910.jpg&q=75"></div><p align="center"><em>调节水资源，防止海水入侵，储存淡水，防止潮汐涌浪。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/khi-hau-thuy-van-9910.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>调节水资源，防止海水入侵，储存淡水，防止潮汐涌浪。图自越通社</em></p>
 
 据越通社报道，面对确保水文气象信息，以服务于在安江省富国举行的2027年亚太经合组织（APEC）系列活动的要求，越南水文气象部门正集中提升预报质量、推动观测网络现代化并增强提供专题信息的能力。
 
@@ -972,7 +1004,7 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 胡志明市盛美西坊公安12月29日表示，正与各业务单位配合，查明雍文谦街一家酒馆发生的斗殴事件。该事件导致整个区域陷入混乱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2Fdanh-nhau-nao-loan-do-mau-thuan-an-nhau-10-1260jpg-4104.jpg&q=75"></div><p align="center"><em>一群人打架，引发现场混乱。视频截图</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/danh-nhau-nao-loan-do-mau-thuan-an-nhau-10-1260jpg-4104.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一群人打架，引发现场混乱。视频截图</em></p>
 
 据初步消息，同日凌晨，两名女子来到雍文谦街一家酒馆用餐饮酒时，与坐在邻桌的一名男青年发生矛盾。
 
@@ -984,7 +1016,7 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 这场混战持续大约五分钟，随后涉事人员迅速上车离开现场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2Fdanh-nhau-nao-loan-do-mau-thuan-an-nhau-0-8590jpg-9015.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/danh-nhau-nao-loan-do-mau-thuan-an-nhau-0-8590jpg-9015.jpg?w=1200&ssl=1&quality=75"></div>
 
 事发地点位于一家酒馆门前。图：阮新
 
@@ -998,7 +1030,7 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 VN指数在12月29日早盘大跌逾30点后反转回升，盘中较低点回升近45点，收盘上涨近15点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2Fimg-4225-9865png-3306.jpg&q=75"></div><p align="center"><em>市场反弹势头积极，绿色和紫色涨幅股票遍布市场。图：HOSE</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/img-4225-9865png-3306.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>市场反弹势头积极，绿色和紫色涨幅股票遍布市场。图：HOSE</em></p>
 
 12月29日，越南股市出现引人注目的反转。VN-Index开盘后继续下跌逾30点，但随后强劲反弹，盘中较低点回升近45点，最终以红盘报收。
 
@@ -1010,7 +1042,7 @@ VN指数在12月29日早盘大跌逾30点后反转回升，盘中较低点回升
 
 另一积极信号是，外国投资者在HOSE连续第二个交易日净买入，金额超过755亿元。然而，VIC仍遭外资大幅净卖出，金额近3240亿元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2Fkhoi-ngoai-29-12-9035jpeg-6238.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/khoi-ngoai-29-12-9035jpeg-6238.jpg?w=1200&ssl=1&quality=75"></div>
 
 外资在HOSE小幅净买入，但大举卖出VIC股票。
 
@@ -1030,7 +1062,7 @@ VN指数在12月29日早盘大跌逾30点后反转回升，盘中较低点回升
 
 据越通社报道，面对毁灭性捕捞导致水产资源面临枯竭的风险，越南宁平省同步实施多项措施，加强捕捞活动管控、严厉打击违法行为并提高民众遵法守法意识，以实现保护水产资源、维护生态平衡及推动可持续渔业发展的目标。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2Fca-1261.jpeg&q=75"></div><p align="center"><em>附图。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/ca-1261.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>附图。</em></p>
 
 宁平省拥有近90公里海岸线及5条大河流经的水系。针对部分人员采取毁灭性捕捞方式的现状，宁平省将加强巡逻、检查、监控和违法查处确定为重点措施。
 
@@ -1056,7 +1088,7 @@ VN指数在12月29日早盘大跌逾30点后反转回升，盘中较低点回升
 
 据越通社报道，12月28日，升龙项目管理委员会正式启动岘港国际机场跑道及滑行道改造项目，工程投资总额1.427万亿元，预计将于2027年1月至9月施工。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2Fsan-bay-da-nang-511.jpeg&q=75"></div><p align="center"><em>岘港国际机场航站楼。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/san-bay-da-nang-511.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>岘港国际机场航站楼。</em></p>
 
 项目由越南建设部批准实施，主要对机场跑道和滑行道进行改造升级，以满足波音747、787、空客A350等E类大型飞机的运行需求，提高机场保障能力，更好地满足航空运输需求。
 
@@ -1073,40 +1105,6 @@ VN指数在12月29日早盘大跌逾30点后反转回升，盘中较低点回升
 工程预计将于2027年1月至9月实施，期间机场仍将维持正常运行。施工期恰逢丁未年春节、国际游客接待旺季和夏季旅游旺季，同时还涉及机场区域内军事单位的正常活动，施工组织和协调工作面临不小挑战。
 
 標籤：岘港国际机场、升龙项目管理委员会、跑道、滑行道、波音747、空客A350、航空运输、旅客吞吐量、货物吞吐量、保障能力
-
-
----
-### 新泰协坊兴建两所小学 增加逾2000个学位
-
-*2026-12-29 15:47｜吴平*
-
-建成后，新泰协坊第一小学和第二小学将新增58间教室，可容纳2030名学生就读。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_29%2Ftruong-tan-thoi-hiep-8814.jpg&q=75"></div><p align="center"><em>胡志明市人委会副主席裴明盛在动工仪式上献花祝贺。图：吴平</em></p>
-
-12月29日上午，新泰协坊人委会举行第一小学和第二小学工程动工仪式。胡志明市人委会副主席裴明盛出席仪式。
-
-两项工程总投资近2400亿元，经费来自胡志明市财政预算。两所学校都将配套建设图书馆、游泳池、多功能室、体育活动区，以及配置教学所需设备。工程建成后，将新增58间教室，可满足2030名学生的就学需求，有助于缓解当地学校及教室超负荷的压力，并为开展全天两个时段教学创造条件。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_29%2Ftruong-tan-thoi-hiep-1-6703.jpg&q=75"></div>
-
-裴明盛副主席在开工仪式上发表讲话。图：吴平
-
-胡志明市人委会副主席裴明盛强调，新建两所小学将让学生能够就近入学，在安全、现代化的环境中学习，使家长更加安心，也为教师创造更好的教学条件。
-
-胡志明市人委会副主席要求新泰协坊明确各个项目的责任分工和施工进度，并以迎接学生入学的时间节点为依据组织实施。项目投资商、咨询单位、监察单位和承包商必须确保工程质量、劳动安全及环境保护，注重规划绿化空间和游乐场，以及确保学生能够方便使用各项设施。
-
-裴明盛副主席要求新泰协坊与教育部门配合，根据各学年、学段及居民区的情况，盘点并预测学校和教室需求，主动安排土地储备、制定投资项目清单，优先考虑人口增长较快、学校及教室仍然不足的地区。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_29%2Ftruong-tan-thoi-hiep-2-6650.jpg&q=75"></div>
-
-代表们举行奠基仪式，正式启动学校建设工程。图：吴平
-
-新泰协坊第一小学建于面积为7200平方米的土地上，投资总额为1470亿元。工程包括4层楼及一层设备机房顶层，设有34间普通教室、11间学科及实习教室，可满足约1190名学生的就学需求。工程施工时间预计从2026年12月至2028年3月。
-
-第二小学建于协成居民区第16街区，占地面积逾4860平方米，投资总额近930亿元。工程包括5层楼及屋顶设备层，设有24间普通教室、9间学科及实习教室，按照达国家级学校标准投建。
-
-標籤：胡志明市、新泰协坊、新建学校、学校基础设施、教育投资、学校超负荷、教室新增、胡志明市人委会副主席、裴明盛、国家级学校标准
 
 
 ---
@@ -1334,13 +1332,47 @@ VN指数在12月29日早盘大跌逾30点后反转回升，盘中较低点回升
 
 
 ---
+### 新泰协坊兴建两所小学 增加逾2000个学位
+
+*2026-12-29 15:47｜吴平*
+
+建成后，新泰协坊第一小学和第二小学将新增58间教室，可容纳2030名学生就读。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/truong-tan-thoi-hiep-8814.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市人委会副主席裴明盛在动工仪式上献花祝贺。图：吴平</em></p>
+
+12月29日上午，新泰协坊人委会举行第一小学和第二小学工程动工仪式。胡志明市人委会副主席裴明盛出席仪式。
+
+两项工程总投资近2400亿元，经费来自胡志明市财政预算。两所学校都将配套建设图书馆、游泳池、多功能室、体育活动区，以及配置教学所需设备。工程建成后，将新增58间教室，可满足2030名学生的就学需求，有助于缓解当地学校及教室超负荷的压力，并为开展全天两个时段教学创造条件。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/truong-tan-thoi-hiep-1-6703.jpg?w=1200&ssl=1&quality=75"></div>
+
+裴明盛副主席在开工仪式上发表讲话。图：吴平
+
+胡志明市人委会副主席裴明盛强调，新建两所小学将让学生能够就近入学，在安全、现代化的环境中学习，使家长更加安心，也为教师创造更好的教学条件。
+
+胡志明市人委会副主席要求新泰协坊明确各个项目的责任分工和施工进度，并以迎接学生入学的时间节点为依据组织实施。项目投资商、咨询单位、监察单位和承包商必须确保工程质量、劳动安全及环境保护，注重规划绿化空间和游乐场，以及确保学生能够方便使用各项设施。
+
+裴明盛副主席要求新泰协坊与教育部门配合，根据各学年、学段及居民区的情况，盘点并预测学校和教室需求，主动安排土地储备、制定投资项目清单，优先考虑人口增长较快、学校及教室仍然不足的地区。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_29/truong-tan-thoi-hiep-2-6650.jpg?w=1200&ssl=1&quality=75"></div>
+
+代表们举行奠基仪式，正式启动学校建设工程。图：吴平
+
+新泰协坊第一小学建于面积为7200平方米的土地上，投资总额为1470亿元。工程包括4层楼及一层设备机房顶层，设有34间普通教室、11间学科及实习教室，可满足约1190名学生的就学需求。工程施工时间预计从2026年12月至2028年3月。
+
+第二小学建于协成居民区第16街区，占地面积逾4860平方米，投资总额近930亿元。工程包括5层楼及屋顶设备层，设有24间普通教室、9间学科及实习教室，按照达国家级学校标准投建。
+
+標籤：胡志明市、新泰协坊、新建学校、学校基础设施、教育投资、学校超负荷、教室新增、胡志明市人委会副主席、裴明盛、国家级学校标准
+
+
+---
 ### 胡志明市公布2027年十年级入学考试科目
 
 *2026-12-28 14:48｜邓贞*
 
 12月28日上午，胡志明市教育与培训厅正式公布2027年十年级招生考试试卷结构，考试科目共三科，分别为数学、语文和英语。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075320-4629.jpg&q=75"></div><p align="center"><em>附图。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075320-4629.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>附图。</em></p>
 
 据胡志明市教育与培训厅公布，2027-2028学年十年级招生考试的组织方案及第三科考试科目具体如下：
 
@@ -1565,80 +1597,6 @@ VN指数在12月29日早盘大跌逾30点后反转回升，盘中较低点回升
 参与搜救行动的干部战士在工作间隙短暂休息、用餐。
 
 標籤：公安部救援队、15名被困人员、所在区域、灾区、救援工作、执行任务人员、越南公安部、一栋倒塌居民楼、委内瑞拉拉瓜伊拉州
-
-
----
-### 越南有望成为数字基础设施投资新热土
-
-*2026-12-28 22:23*
-
-据越通社报道，瞄准“东盟数据中心”定位，越南正加速吸引国际资本，逐步融入全球数字基础设施价值链。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fanh-starmason-2026-5476.jpg&q=75"></div><p align="center"><em>新加坡永续发展与环境部长兼主管贸易关系部长傅海燕（Grace Fu）、胡志明市人委会主席黎国峰与越南科学技术部副部长范德龙参观STARMASON超大规模数据中心综合体模型。图： Vietnam+</em></p>
-
-随着人工智能（AI）、云计算和数字经济的爆发式增长，数据中心正成为关键的战略基础设施。锚定“到2030年建成东盟数据中心”的目标，越南迎来新一轮投资机遇，但也亟待补齐算力、能源保障、国际互联互通以及数据保护机制等短板。
-
-人工智能的发展不仅靠算法和模型，更离不开强大的算力、存储、传输及运维设施。从模型训练、大数据处理到应用落地，AI系统都离不开高性能服务器、存储设备、传输网络和稳定电力的支撑；云计算、电商与数字金融的扩张也进一步推高了需求。可以说，数据中心已成为企业开拓新业务、提升生产力的核心底座。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F1-sonr0321-2866jpg-125.jpg&q=75"></div>
-
-越南一座数据中心内部。图： Vietnam+
-
-高纬物业（Cushman & Wakefield）《2026年亚太地区数据中心投资格局报告》显示，到本十年末，亚太地区的数据中心投资需求超过2800亿美元；预计到2030年，区域内在运营资产总值将突破9500亿美元。
-
-届时，亚太地区数据中心容量有望翻至2.7倍，从目前的15135兆瓦（MW）增至在建及规划中的26455兆瓦。在众多市场中，越南潜力突出但供给明显偏紧——平均每140万人仅分摊到1兆瓦在运容量，供需缺口居区域前列。数字服务需求与现有基础设施之间的巨大落差，恰恰为新项目留出了广阔空间。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F2-starmason-7904.jpg&q=75"></div>
-
-越南力争2030年建成东盟数据中心，到2045年在数据治理、连接、开发和保护领域跻身区域前列。图： Vietnam+
-
-政策层面也已明确发展方向。党中央政治局于2026年11月25日颁布第129号《结论》，提出到2030年建立数据驱动型国家治理模式，发展数据生态、数据经济、数据产业和数据市场，逐步实现核心技术与数据平台自主可控。
-
-按照规划，越南力争2030年建成东盟数据中心，到2045年在数据治理、连接、开发和保护领域跻身区域前列。文件同时要求加快布局高性能计算基础设施、国家级AI基础设施以及服务于大规模AI研发、测试和部署的数据仓库。
-
-越南在积极吸引全球科技巨头赴越建设区域数据中心的同时，也明确划定了数据主权红线：核心数据和重要数据必须留存在越南境内，并由本土自主可控的设施负责存储和处理。这既为越南引进国际资本、技术和经验创造了机遇，也对本土数据基础设施的可靠性和安全性提出了更高要求。
-
-越南的另一张王牌是成本优势。高纬物业2026年的研究显示，越南数据中心平均建设成本约为720万美元/兆瓦，显著低于马来西亚（960万美元/兆瓦）和泰国（880万美元/兆瓦）。
-
-本土企业已率先在各环节展开布局。2026年12月8日，越南军队电信集团（Viettel）在河内和胡志明市双城启用两座AI专用数据中心，新增容量60兆瓦，旗下数据中心增至17座，总电力容量攀升至141.5兆瓦。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F3-starmason-1693.jpg&q=75"></div>
-
-STARMASON股份公司在胡志明市高科技园区举行最大容量达90兆瓦的超大规模数据中心综合体动工仪式。图： Vietnam+
-
-CMC集团正在胡志明市高科技园区推进超大规模项目；VNG旗下的GreenNode则发力AI云平台与GPU算力服务。从物理基建到算力与云服务，本土力量正与国际资本一道，拼出完整的数字生态版图。
-
-作为越南最大的经济中心，胡志明市集聚了大批科技企业、银行、金融机构、电商平台和电信运营商。随着城市向全球化大都市以及金融、科技、创新与数字经济中心迈进，当地对安全可靠、可扩展且具备国际连接能力的数据基础设施需求持续攀升。
-
-无论是交易处理、数据存储，还是提供数字服务和部署AI应用，都离不开这一坚实底座。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F4-starmason-7749.jpg&q=75"></div>
-
-胡志明市人委会主席黎国峰强调，本市将科技、创新和数字经济确立为核心动力，把数据视为关键生产资料，而超大规模数据中心正是AI和云计算发展的核心支撑。图： Vietnam+
-
-在12月3日STARMASON大型数据中心综合体的动工仪式上，胡志明市人委会主席黎国峰强调，本市将科技、创新和数字经济确立为核心动力，把数据视为关键生产资料，而超大规模数据中心正是AI和云计算发展的核心支撑。
-
-胡志明市的吸金能力在高科技园区的成绩单上体现得尤为直观。2026年前9个月，该园区新批注册外资约12.3亿美元，是去年同期的3.9倍。其中，Evolution数据中心和STARMASON超大规模数据中心综合体两大项目就贡献了9.8905亿美元，占园区新批外资的八成以上，正在该市创新高地加速成型大规模数据基建集群。
-
-胡志明市的吸引力，还源于市场需求与落地条件的高度契合。金融、电商、物流、高科技制造和数字平台等行业，都需要稳定、安全且能扛住海量流量的基础设施。成熟的科技、电信与数字企业生态便于对接客户与伙伴，高科技园区的土地储备与规划条件则能承接大规模集群式开发。
-
-STARMASON项目代表指出，这里汇聚了电力、电信、科技生态和人才等多重优势。胡志明市方面也承诺全力护航，优先保障技术基建、交通、宽带电信、稳定电力以及绿色能源接入。
-
-一批新项目的落地，折射出资本流向正从传统电信基建转向面向AI的大规模算力基建。本土企业懂客户、熟法规，国际投资者则带来长期资本、开发经验、前沿技术和区域客户资源。如果能把各方串联成协同生态，还将进一步拉动设备制造、制冷散热、网络安全、软件及运维服务等上下游产业的共同增长。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F5-starmason-8881.jpg&q=75"></div>
-
-位于胡志明市高科技园区的STARMASON超大规模数据中心综合体模型。图： Vietnam+
-
-在这一轮国际资本涌入中，越新合作尤为亮眼。2025年，两国关系升级为全面战略伙伴关系；截至2025年底，新加坡在越有效投资项目达约4400个，总注册资本超900亿美元，稳居越南第二大外资来源地。
-
-STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科发展（Sembcorp Development）与越南BB Holding合资打造，位于胡志明市高科技园区，占地约4.5公顷，总投资超4.8亿美元，设计IT负载容量60兆瓦（可扩展至90兆瓦），一期工程预计2029年上半年投运。
-
-越南科学技术部副部长范德龙在评价该项目时指出，越南期待的不只是多建几座现代化机房，更重要的是将这些基础设施真正转化为本土的算力、技术能力、产业生态和人才优势。因此，衡量这波投资热潮的成效，不能只看注册资本额或兆瓦数，还要看它能否带动高附加值服务、高质量就业以及知识与技术转移。
-
-范德龙副部长表示：“这个项目在越新关系中也意义非凡。如果说过去三十年，越新工业园（VSIP）是两国工业合作的标志，那么STARMASON则为双方在数字基础设施、人工智能和高科技领域的合作翻开了新篇章，让两国全面战略伙伴关系落到实处。越南要的不只是几座现代化数据中心，而是把这些设施转化为自身的算力、技术、企业生态与人才优势，将数字基础设施锻造成国家新的竞争力和增长引擎。”
-
-標籤：越南、新加坡、东盟数据中心、科学技术部、越新工业园（VSIP）、数字基础设施、越新全面战略伙伴关系、STARMASON大型数据中心综合体、市人委会主席、黎国峰
 
 
 ---

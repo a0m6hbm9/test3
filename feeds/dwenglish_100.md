@@ -1,3 +1,13 @@
+### After sweeping victories, Serbia's Student List must now get to work
+
+*2026-12-29 20:04*
+
+Chemistry academic Radomir Saicic was the clear winner of Serbia's presidential election. Now, the student-led protest movement faces its first real test: government.
+
+標籤：World
+
+
+---
 ### Can Iraq's crackdown on Kataib Hezbollah help Lebanon?
 
 *2026-12-29 17:33*
@@ -985,13 +995,3 @@ To reach its renewable energy goals, Germany needs to transfer green electricity
 The World Economic Forum says employers expect 217 million jobs to be created and 128 million displaced by 2032, with AI driving much of the change and increasing demand for new skills.
 
 標籤：Business
-
-
----
-### African leaders push to end reliance on outside money
-
-*2026-12-03 16:08*
-
-Ghanaian President John Mahama signed a number of memoranda of understanding to move toward a financially healthier Africa that's less reliant on foreign capital.
-
-標籤：News

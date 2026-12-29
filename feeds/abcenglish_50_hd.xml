@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-29T19:40:36+00:00</updated>
+  <updated>2026-12-29T20:01:12+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,49 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/eden-ponders-future-without-native-forest-logging/107505194</id>
+    <title>Timber town ponders future as logging ban looms</title>
+    <updated>2026-12-29T20:01:12+00:00</updated>
+    <author>
+      <name>Isla Evans and Joshua Becker</name>
+    </author>
+    <content type="html"><![CDATA[<p>Eden was once best known for its woodchip mill and tuna fishing industry, but with the fishing industry reduced and a ban on native forest logging looming, the community is facing an uncertain future.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/eden-ponders-future-without-native-forest-logging/107505194"/>
+    <summary>Eden was once best known for its woodchip mill and tuna fishing industry, but with the fishing industry reduced and a ban on native forest logging looming, the community is facing an uncertain future.</summary>
+    <category term="Forestry, Logging and Timber Industry"/>
+    <category term="Environmentally Sustainable Business"/>
+    <category term="Environmental Policy"/>
+    <category term="Regional Communities"/>
+    <published>2026-12-29T20:01:12+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/cricket-australia-new-zealand-boxing-day-test-cameron-green/107544404</id>
+    <title>Green hints at reason for failure to convert Test starts</title>
+    <updated>2026-12-29T19:51:28+00:00</updated>
+    <content type="html"><![CDATA[<p>After wasting another promising start with the bat, Cameron Green suggests why he has missed out on posting a big score in the Test series against New Zealand.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/cricket-australia-new-zealand-boxing-day-test-cameron-green/107544404"/>
+    <summary>After wasting another promising start with the bat, Cameron Green suggests why he has missed out on posting a big score in the Test series against New Zealand.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-29T19:51:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/wildlife-hospital-wacol-demand-rise-injured-animals/107474822</id>
+    <title>Wildlife hospital treating up to 300 animals a day as demand surges</title>
+    <updated>2026-12-29T19:47:50+00:00</updated>
+    <author>
+      <name>Liz Gwynn</name>
+    </author>
+    <content type="html"><![CDATA[<p>A frog with a fractured femur is among the unique cases treated at this wildlife hospital, where the influx of animals needing care is putting pressure on frontline workers.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/wildlife-hospital-wacol-demand-rise-injured-animals/107474822"/>
+    <summary>A frog with a fractured femur is among the unique cases treated at this wildlife hospital, where the influx of animals needing care is putting pressure on frontline workers.</summary>
+    <category term="Animals"/>
+    <published>2026-12-29T19:47:50+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/how-schools-can-support-accessible-pathways-to-employment/107508140</id>
     <title>School graduation marks milestone in Canberra family's fight for inclusion</title>
@@ -49,7 +92,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/scuttled-ship-off-adelaide-coast-shows-signs-of-life/107501200</id>
-    <title>Scuttled ship showing signs of life months after sinking off SA coast</title>
+    <title>Scuttled ship shows signs of life months after sinking, as fish return</title>
     <updated>2026-12-29T19:11:47+00:00</updated>
     <author>
       <name>Sarah Maunder</name>
@@ -125,7 +168,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/2027-new-laws-regulations-changes-come-into-effect/107529830</id>
-    <title>Student prac payment increase among January 1 changes</title>
+    <title>New rules in 2027: Here's what's changing from January 1</title>
     <updated>2026-12-29T18:44:58+00:00</updated>
     <author>
       <name>Ewa Staszewska</name>
@@ -158,8 +201,11 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/tasmanian-farmers-using-ai-to-save-money-time/107543648</id>
-    <title>Farmers saving money, time by feeding business data to AI</title>
+    <title>'Like the Jetsons': Inside the farms using AI to count berries and slash power bills</title>
     <updated>2026-12-29T18:31:56+00:00</updated>
+    <author>
+      <name>Toby McGee</name>
+    </author>
     <content type="html"><![CDATA[<p>These Tasmanian farmers are using AI as a virtual consultant to tackle paperwork, reduce costs and boost productivity.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-30/tasmanian-farmers-using-ai-to-save-money-time/107543648"/>
@@ -320,52 +366,5 @@
     <category term="Supermarkets"/>
     <category term="Technology"/>
     <published>2026-12-29T08:46:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/weaker-aussie-dollar-travellers-reserve-bank/107468776</id>
-    <title>'Perfect storm' for Aussie dollar hits travellers' pockets</title>
-    <updated>2026-12-29T08:31:45+00:00</updated>
-    <author>
-      <name>David Taylor</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Australian dollar has been in decline over the past 12 months and that has real consequences for those headed overseas.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/weaker-aussie-dollar-travellers-reserve-bank/107468776"/>
-    <summary>The Australian dollar has been in decline over the past 12 months and that has real consequences for those headed overseas.</summary>
-    <category term="Currency"/>
-    <category term="Budget Travel"/>
-    <category term="Travel Preparation"/>
-    <category term="Cost of Living"/>
-    <category term="Personal Finance"/>
-    <category term="Travel and Tourism"/>
-    <category term="Economic Trends and Indicators"/>
-    <category term="Tourism and Leisure Industry"/>
-    <published>2026-12-29T08:31:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/close-call-for-victorian-bushfires/107521584</id>
-    <title>Victoria 'got lucky' in catastrophic conditions with minimal fire damage</title>
-    <updated>2026-12-29T08:13:29+00:00</updated>
-    <author>
-      <name>Madeleine Stuchbery and Keira Proust</name>
-    </author>
-    <content type="html"><![CDATA[<p>Thousands of Victorians are without power but have avoided the worst of forecast catastrophic conditions as soaring temperatures and strong winds have battered the state.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/close-call-for-victorian-bushfires/107521584"/>
-    <summary>Thousands of Victorians are without power but have avoided the worst of forecast catastrophic conditions as soaring temperatures and strong winds have battered the state.</summary>
-    <category term="Fires"/>
-    <category term="Emergency Services"/>
-    <published>2026-12-29T08:13:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/video-shows-citizens-arrest-far-north-queensland/107543528</id>
-    <title>Man charged with assault arising from citizen's arrest of alleged shoplifter</title>
-    <updated>2026-12-29T08:11:24+00:00</updated>
-    <content type="html"><![CDATA[<p>A 31-year-old is due to face court next month accused of assaulting an alleged shoplifter while restraining him outside a Far North Queensland cafe.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/video-shows-citizens-arrest-far-north-queensland/107543528"/>
-    <summary>A 31-year-old is due to face court next month accused of assaulting an alleged shoplifter while restraining him outside a Far North Queensland cafe.</summary>
-    <category term="Crime"/>
-    <published>2026-12-29T08:11:24+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,33 @@
+### Timber town ponders future as logging ban looms
+
+*2026-12-29 20:01｜Isla Evans and Joshua Becker*
+
+Eden was once best known for its woodchip mill and tuna fishing industry, but with the fishing industry reduced and a ban on native forest logging looming, the community is facing an uncertain future.
+
+標籤：Forestry, Logging and Timber Industry、Environmentally Sustainable Business、Environmental Policy、Regional Communities
+
+
+---
+### Green hints at reason for failure to convert Test starts
+
+*2026-12-29 19:51*
+
+After wasting another promising start with the bat, Cameron Green suggests why he has missed out on posting a big score in the Test series against New Zealand.
+
+標籤：Cricket、Sport
+
+
+---
+### Wildlife hospital treating up to 300 animals a day as demand surges
+
+*2026-12-29 19:47｜Liz Gwynn*
+
+A frog with a fractured femur is among the unique cases treated at this wildlife hospital, where the influx of animals needing care is putting pressure on frontline workers.
+
+標籤：Animals
+
+
+---
 ### School graduation marks milestone in Canberra family's fight for inclusion
 
 *2026-12-29 19:40*
@@ -26,7 +56,7 @@ Victoria Police says a man was moving a ute towing a caravan at a home when the 
 
 
 ---
-### Scuttled ship showing signs of life months after sinking off SA coast
+### Scuttled ship shows signs of life months after sinking, as fish return
 
 *2026-12-29 19:11｜Sarah Maunder*
 
@@ -76,7 +106,7 @@ Glaciers collapsed, fuel prices surged and the world was set to overshoot 1.5 de
 
 
 ---
-### Student prac payment increase among January 1 changes
+### New rules in 2027: Here's what's changing from January 1
 
 *2026-12-29 18:44｜Ewa Staszewska*
 
@@ -96,9 +126,9 @@ National data shows domestic violence spikes on the public holidays of Christmas
 
 
 ---
-### Farmers saving money, time by feeding business data to AI
+### 'Like the Jetsons': Inside the farms using AI to count berries and slash power bills
 
-*2026-12-29 18:31*
+*2026-12-29 18:31｜Toby McGee*
 
 These Tasmanian farmers are using AI as a virtual consultant to tackle paperwork, reduce costs and boost productivity.
 
@@ -211,33 +241,3 @@ South Australia appears to have emerged from another day of catastrophic fire da
 Woolworths has paused its trial of facial recognition technology in two of its supermarkets in the national capital following the recent cyber attacks.
 
 標籤：Supermarkets、Technology
-
-
----
-### 'Perfect storm' for Aussie dollar hits travellers' pockets
-
-*2026-12-29 08:31｜David Taylor*
-
-The Australian dollar has been in decline over the past 12 months and that has real consequences for those headed overseas.
-
-標籤：Currency、Budget Travel、Travel Preparation、Cost of Living、Personal Finance、Travel and Tourism、Economic Trends and Indicators、Tourism and Leisure Industry
-
-
----
-### Victoria 'got lucky' in catastrophic conditions with minimal fire damage
-
-*2026-12-29 08:13｜Madeleine Stuchbery and Keira Proust*
-
-Thousands of Victorians are without power but have avoided the worst of forecast catastrophic conditions as soaring temperatures and strong winds have battered the state.
-
-標籤：Fires、Emergency Services
-
-
----
-### Man charged with assault arising from citizen's arrest of alleged shoplifter
-
-*2026-12-29 08:11*
-
-A 31-year-old is due to face court next month accused of assaulting an alleged shoplifter while restraining him outside a Far North Queensland cafe.
-
-標籤：Crime
