@@ -336,6 +336,28 @@ Cubans gather outside Miami's Cafe Versailles after US attack on Havana REUTERS 
 
 
 ---
+### 澳洲南部野火警报升高 音乐节取消前两天活动
+
+*2026-12-29 02:32｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社墨尔本29日电） 澳洲南部大片地区今天接获可能发生「灾难性」野火的警报，气温飙升与强风助长在两个州造成危险的火灾条件。 维多利亚州（Victoria）与南澳州（South Australia）部分地区已实施全面禁火令，当局敦促位于高风险地区的民众撤离家园。
+
+发表时间： 29/12/2026 - 03:32
+
+官员警告，澳洲第2大城墨尔本面临「极高」火灾危险。
+
+在墨尔本以西约90分钟车程举行的知名音乐节Beyond the Valley表示，由于当接获极端高温、强风及火灾风险增加的警报，已取消前两天的活动。
+
+维多利亚州乡村消防局局长库克（Garry Cook）告诉澳洲广播公司新闻网（ABC）：「今天的情况极不稳定，一旦起火，将会非常难以控制。我们呼吁民众首先务必对周遭环境保持高度警觉。」
+
+澳洲长期饱受严重野火威胁。2019年底至2020年初的「黑色夏季」野火烧毁数百万公顷土地、摧毁数千栋房屋，并使多座城市笼罩在有害烟雾中。
+
+科学家表示，人为造成的气候变迁，使助长这类野火的极端条件发生机率，较工业化前的气候增加一倍。
+
+
+---
 ### 川普下令攻击古巴 安理会29日将召开紧急会议
 
 *2026-12-29 00:34｜RFI - 法国国际广播电台*
@@ -413,22 +435,6 @@ Cubans gather outside Miami's Cafe Versailles after US attack on Havana REUTERS 
 美国袭击哈瓦那港口的1处军事设施后，古巴政府透过国营电视台号召民众示威。
 
 美国驻哈瓦那大使馆则透过社群媒体发布声明表示：「鉴于古巴紧张情势升高，所有在古巴的美国公民应就地躲避室内，继续待在外界视线范围外。」
-
-
----
-### 川普下令攻击哈瓦那军事设施　古巴宣布与美断交
-
-*2026-12-28 15:04｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社哈瓦那28日电） 在美国攻击古巴首都哈瓦那一处军事设施后，古巴今天宣布与美国断交。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-古巴外交部长罗德里格斯（Bruno Rodriguez）在哈瓦那举行的记者会上表示：「我谨代表古巴共和国政府，宣布与美国断绝外交关系。」
 
 
 ---

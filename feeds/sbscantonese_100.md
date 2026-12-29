@@ -1,3 +1,11 @@
+### 【2027年元旦新措施】收緊政治捐獻及博彩廣告 福利金上調護照加價
+
+*2026-12-29 15:00*
+
+踏入 2027 年，澳洲多項新法例及政府政策，將會由 1 月 1 日起陸續生效，涵蓋博彩廣告、政治捐款、房屋、福利津貼、學徒培訓及護老服務等範疇。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【100元的購買力】經歷2026年前後起了幾大變化
 
 *2026-12-29 14:52*
@@ -787,11 +795,3 @@ Shika Raju became the first Fiji born person to climb to the top of Mount Everes
 *2026-12-16 10:53*
 
 2026 年 12 月 16 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 澳洲房地產市場一年蒸發約5,000億元
-
-*2026-12-16 10:02*
-
-房地產研究機構 Cotality 最新數據顯示，澳洲房地產市場過去一年的價值蒸發約 5,000 億元。 #sbsaudiopodcast #sbscantonese #cantonese

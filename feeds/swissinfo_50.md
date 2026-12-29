@@ -568,7 +568,7 @@
 
 *2026-12-28 04:05｜更新：2026-12-28 04:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92603112.jpg%3Fver%3De9f38af3&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92603112.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝鲁特28日电） 黎巴嫩真主党（Hezbollah）表示，贝鲁特（Beirut）一家鞋厂今天因化学反应引发多起爆炸，爆炸发生后，居民纷纷逃离现场，并传出以色列发动空袭的消息。
 
@@ -590,7 +590,7 @@
 
 *2026-12-28 03:20｜更新：2026-12-28 03:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92603024.jpg%3Fver%3D6522f3ff&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92603024.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社渥太华27日电） 有报导指出，美国正准备对共产党执政的岛国古巴发动攻击，加拿大外交部长安南德今天呼吁美国与古巴遵守国际法、尊重国家主权。
 
@@ -604,7 +604,7 @@
 
 *2026-12-28 02:05｜更新：2026-12-28 02:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92602896.jpg%3Fver%3D0ff50cac&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92602896.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿27日电） 美国总统川普今天表示，基于对美中关系构成风险，他不会签署一项加强晶片出口规定的法案，但仍会让这项法案成为法律。
 
@@ -624,7 +624,7 @@
 
 *2026-12-28 02:05｜更新：2026-12-28 02:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92602910.jpg%3Fver%3D573864de&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92602910.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝尔格勒27日电） 温文儒雅的化学教授赛契奇（Radomir Saicic）代表塞尔维亚声势日益壮大、由学生主导的运动参选，今天当选塞尔维亚总统，他承诺要「改变国家的价值观」。
 

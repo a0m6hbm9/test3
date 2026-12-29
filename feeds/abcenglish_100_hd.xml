@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-29T03:58:43+00:00</updated>
+  <updated>2026-12-29T04:38:13+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,16 +11,60 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/jarman-impey-beloved-by-teammates-and-wider-afl-community/107542510</id>
+    <title>'Loved by everyone': Jarman Impey to be remembered as one of the best</title>
+    <updated>2026-12-29T04:38:13+00:00</updated>
+    <author>
+      <name>Marnie Vinall</name>
+    </author>
+    <content type="html"><![CDATA[<p>Aboriginal and Torres Strait Islander readers are advised that this article contains the name and image of a person who is believed to have died.
+The Hawthorn and wider AFL community mourns Jarman Impey, a beloved player to many who will be remembered as a great human.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/jarman-impey-beloved-by-teammates-and-wider-afl-community/107542510"/>
+    <summary>Aboriginal and Torres Strait Islander readers are advised that this article contains the name and image of a person who is believed to have died.
+The Hawthorn and wider AFL community mourns Jarman Impey, a beloved player to many who will be remembered as a great human.</summary>
+    <category term="Sport"/>
+    <category term="AFL"/>
+    <published>2026-12-29T04:38:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/kevin-bernard-caton-charged-si-paradiso-one-punch-assault/107543170</id>
+    <title>Former footballer charged over alleged one-punch attack</title>
+    <updated>2026-12-29T04:17:30+00:00</updated>
+    <content type="html"><![CDATA[<p>A man in his 50s remains in a critical condition in hospital, two days after an alleged one-punch assault outside Si Paradiso along Perth's Beaufort Street entertainment strip.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/kevin-bernard-caton-charged-si-paradiso-one-punch-assault/107543170"/>
+    <summary>A man in his 50s remains in a critical condition in hospital, two days after an alleged one-punch assault outside Si Paradiso along Perth's Beaufort Street entertainment strip.</summary>
+    <category term="Assault"/>
+    <category term="Crime"/>
+    <category term="Accidents and Emergency Incidents"/>
+    <published>2026-12-29T04:17:30+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/did-cubas-weapons-pose-threat-to-us-drone-missile-capabilities/107542212</id>
+    <title>Experts say US photos of Cuba weapons looked like a 'garage experiment'</title>
+    <updated>2026-12-29T04:13:27+00:00</updated>
+    <author>
+      <name>Annika Burgess</name>
+    </author>
+    <content type="html"><![CDATA[<p>Defence experts say the Cuban drones, shown in images shared by the White House, appear rudimentary and short-range.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/did-cubas-weapons-pose-threat-to-us-drone-missile-capabilities/107542212"/>
+    <summary>Defence experts say the Cuban drones, shown in images shared by the White House, appear rudimentary and short-range.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <published>2026-12-29T04:13:27+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-29/tinkler-buys-debt-of-dartbrook-coal-mine-locals-concerned/106408356</id>
     <title>Nathan Tinkler returns to coal industry, takes over mine with $315m debt</title>
     <updated>2026-12-29T03:58:43+00:00</updated>
     <author>
       <name>Alex Turner-Cohen</name>
     </author>
-    <content type="html"><![CDATA[<p>Former Newcastle mining magnate Nathan Tinkler is back in the coal bushiness following his shock takeover of an insolvent Hunter Valley mine.
+    <content type="html"><![CDATA[<p>The former Newcastle mining magnate is back in the coal business following his shock takeover of an insolvent Hunter Valley mine.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-29/tinkler-buys-debt-of-dartbrook-coal-mine-locals-concerned/106408356"/>
-    <summary>Former Newcastle mining magnate Nathan Tinkler is back in the coal bushiness following his shock takeover of an insolvent Hunter Valley mine.</summary>
+    <summary>The former Newcastle mining magnate is back in the coal business following his shock takeover of an insolvent Hunter Valley mine.</summary>
     <category term="Coal"/>
     <category term="Mining and Metals Industry"/>
     <published>2026-12-29T03:58:43+00:00</published>
@@ -325,58 +369,5 @@
     <category term="Domestic Violence"/>
     <category term="State and Territory Government"/>
     <published>2026-12-28T21:10:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/scientists-protect-tiny-rare-mountain-top-nursery-frogs/107474574</id>
-    <title>Scientists rush to protect endangered frogs isolated on mountains</title>
-    <updated>2026-12-28T21:06:10+00:00</updated>
-    <author>
-      <name>Rosanne Maloney</name>
-    </author>
-    <content type="html"><![CDATA[<p>Scattered across the tips of Far North Queensland's tallest mountains live rare frog species that scientists are hoping to protect.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/scientists-protect-tiny-rare-mountain-top-nursery-frogs/107474574"/>
-    <summary>Scattered across the tips of Far North Queensland's tallest mountains live rare frog species that scientists are hoping to protect.</summary>
-    <category term="Conservation"/>
-    <category term="Amphibians"/>
-    <category term="Endangered and Protected Species"/>
-    <category term="Scientific Research"/>
-    <category term="Environmental Management"/>
-    <category term="Environmental Impacts"/>
-    <category term="Climate Change"/>
-    <category term="Mountains"/>
-    <published>2026-12-28T21:06:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/tropical-low-drenches-north-qld-heatwave-grips-rest-of-state/107540550</id>
-    <title>Heatwave warning for Queensland as more rain on way for far north</title>
-    <updated>2026-12-28T20:52:04+00:00</updated>
-    <author>
-      <name>Hannah Walsh and Dan McCray</name>
-    </author>
-    <content type="html"><![CDATA[<p>More rain is on the way for Far North Queensland as a tropical low tracks inland, while the bureau issues a severe heatwave poses a potential health risk for the rest of the state.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/tropical-low-drenches-north-qld-heatwave-grips-rest-of-state/107540550"/>
-    <summary>More rain is on the way for Far North Queensland as a tropical low tracks inland, while the bureau issues a severe heatwave poses a potential health risk for the rest of the state.</summary>
-    <category term="Weather"/>
-    <category term="Public Emergencies"/>
-    <published>2026-12-28T20:52:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/remote-nt-school-closes-early-after-teacher-leaves-community/107494188</id>
-    <title>Remote school withdraws only teacher before end of term, forcing early closure</title>
-    <updated>2026-12-28T20:40:49+00:00</updated>
-    <author>
-      <name>Jane Bardon</name>
-    </author>
-    <content type="html"><![CDATA[<p>Catholic Education says it removed the teacher from Woodycupaldiya over flooding concerns, as community members warn the move could negatively impact children's education.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/remote-nt-school-closes-early-after-teacher-leaves-community/107494188"/>
-    <summary>Catholic Education says it removed the teacher from Woodycupaldiya over flooding concerns, as community members warn the move could negatively impact children's education.</summary>
-    <category term="Teachers"/>
-    <category term="Rural and Remote Communities"/>
-    <category term="Indigenous Australians"/>
-    <category term="Educational Institutions"/>
-    <published>2026-12-28T20:40:49+00:00</published>
   </entry>
 </feed>

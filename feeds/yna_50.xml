@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cn.yna.co.kr/news</id>
   <title>韓聯社中文網 Yonhap News（韓國國家通訊社）</title>
-  <updated>2026-12-29T11:33:08+09:00</updated>
+  <updated>2026-12-29T13:30:14+09:00</updated>
   <author>
     <name>韓聯社中文網 Yonhap News（韓國國家通訊社）</name>
   </author>
@@ -10,6 +10,27 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcn.yna.co.kr.ico</icon>
   <subtitle>韓聯社中文網 Yonhap News（韓國國家通訊社） 自動轉載 ─ 授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有</subtitle>
+  <entry>
+    <id>https://cn.yna.co.kr/view/ACK20261229002100881</id>
+    <title>韩航司PARATA邀请中国旅行社代表来韩考察交流</title>
+    <updated>2026-12-29T13:30:14+09:00</updated>
+    <author>
+      <name>刘羽安</name>
+    </author>
+    <content type="html"><![CDATA[<p>韩联社襄阳12月29日电 韩国航司PARATA航空（前身为江原航空）29日表示，公司本月26日至28日邀请十余名中国旅行社代表来韩开展旅游考察交流活动，向其介绍江原道的旅游资源。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229002100881_01_i_P4.jpg&q=75"/>
+</p>
+<p>PARATA航空邀请中国旅游业人士来韩开展旅游考察交流活动。 PARATA航空供图（图片严禁转载复制）
+</p>
+<p>此次活动旨在向中国旅游业界推介江原道旅游资源，推动当地旅行社开发相关旅游产品。来自上海万国国际旅行社等中国旅行社的12名代表参加活动。中方人士从襄阳机场入境后，先后走访襄阳洛山、平昌、江陵等江原道主要旅游目的地，并参观当地代表性景点、体验特色旅游项目，考察面向中国游客开发旅游产品的可行性。
+</p>
+<p>PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初期，中国出发航班的预订率已达90%，乘客中中国籍旅客占比较高。（完）
+</p>]]></content>
+    <link href="https://cn.yna.co.kr/view/ACK20261229002100881"/>
+    <summary>韩联社襄阳12月29日电 韩国航司PARATA航空（前身为江原航空）29日表示，公司本月26日至28日邀请十余名中国旅行社代表来韩开展旅游考察交流活动，向其介绍江原道的旅游资源。此...</summary>
+    <published>2026-12-29T13:30:14+09:00</published>
+  </entry>
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229001500881</id>
     <title>韩企农心在上海虹桥祥源希尔顿打造辛拉面体验区</title>
@@ -442,19 +463,6 @@
     <published>2026-12-28T15:33:02+09:00</published>
   </entry>
   <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261228001800881</id>
-    <title>15：30外汇汇率：1美元=1335.8韩元</title>
-    <updated>2026-12-28T06:31:55+00:00</updated>
-    <author>
-      <name>中文新闻组</name>
-    </author>
-    <content type="html"><![CDATA[<p>韩元对美元汇率报1335.8，较前一交易日下跌1.7韩元。
-</p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261228001800881"/>
-    <summary>韩元对美元汇率报1335.8，较前一交易日下跌1.7韩元。</summary>
-    <published>2026-12-28T15:31:55+09:00</published>
-  </entry>
-  <entry>
     <id>https://cn.yna.co.kr/view/ACK20261228001500881?section=politics/index</id>
     <title>韩总统府：将严肃应对涉总统与记者座谈不实信息</title>
     <updated>2026-12-28T06:24:41+00:00</updated>
@@ -845,6 +853,19 @@
     <published>2026-12-23T21:13:37+09:00</published>
   </entry>
   <entry>
+    <id>https://cn.yna.co.kr/view/ACK20261228001800881?section=economy/index</id>
+    <title>15：30外汇汇率：1美元=1335.8韩元</title>
+    <updated>2026-12-28T15:31:55+09:00</updated>
+    <author>
+      <name>中文新闻组</name>
+    </author>
+    <content type="html"><![CDATA[<p>韩元对美元汇率报1335.8，较前一交易日下跌1.7韩元。
+</p>]]></content>
+    <link href="https://cn.yna.co.kr/view/ACK20261228001800881?section=economy/index"/>
+    <summary>韩元对美元汇率报1335.8，较前一交易日下跌1.7韩元。</summary>
+    <published>2026-12-28T15:31:55+09:00</published>
+  </entry>
+  <entry>
     <id>https://cn.yna.co.kr/view/ACK20261228000500881?section=economy/index</id>
     <title>股市开盘：KOSPI▼73.23</title>
     <updated>2026-12-28T00:01:29+00:00</updated>
@@ -1002,28 +1023,5 @@
     <link href="https://cn.yna.co.kr/view/ACK20261224000400881?section=economy/index"/>
     <summary>KOSDAQ开盘报746.56点，较前一交易日上升6.03点。</summary>
     <published>2026-12-24T09:01:17+09:00</published>
-  </entry>
-  <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261223003400881?section=economy/index</id>
-    <title>2027韩国购物季开幕 1800多家企业参加</title>
-    <updated>2026-12-29T04:08:49.333681+00:00</updated>
-    <author>
-      <name>朴慧润</name>
-    </author>
-    <content type="html"><![CDATA[<p>韩联社首尔12月23日电 韩国最大规模购物庆典——“2027韩国购物季”（KOREA GRAND SALE）活动将于23日至明年2月13日举行，为期53天。
-</p>
-<p>韩国购物季始于2011年，是韩国最具代表性的促销活动。今年活动反映旅游和消费的个人化趋势，以“Come Get Your Own K”（探索属于自己的K）为标语举行，1800多家航空、住宿、购物、饮食、体验等民间企业将参加。
-</p>
-<p>具体来看，航空方面，大韩航空等韩国8家航司将针对221条从海外至韩国的航线进行打折，消费者最高可享受97%优惠；住宿行业将提供最高直降24%；购物方面，全国主要百货商店、免税店、大卖场、大型超市和便利店等将按照购物额提供赠品和优惠卷等。
-</p>
-<p>饮食方面，以“K-Tasting”为主题的丰富多彩的体验互动将在大田和釜山等地举行，积极吸引外国人游客；体验方面，将举行爬山、跑步和桑拿等展现韩国人日常生活的体验活动。（完）
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122312440001300_P4.jpg&q=75"/>
-</p>
-<p>12月23日，在首尔明洞，“2027韩国购物季”活动开幕式举行。图为韩国文化体育观光部长官姜由祯（左三）和韩国访韩年委员会委员长、新罗酒店社长李富真（右三）等人士合影留念。 韩联社
-</p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261223003400881?section=economy/index"/>
-    <summary>韩联社首尔12月23日电 韩国最大规模购物庆典——“2027韩国购物季”（KOREA GRAND SALE）活动将于23日至明年2月13日举行，为期53天。韩国购物季始于2011年...</summary>
-    <published>2026-12-23T17:23:30+09:00</published>
   </entry>
 </feed>

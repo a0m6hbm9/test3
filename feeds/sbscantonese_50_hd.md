@@ -1,3 +1,11 @@
+### 【2027年元旦新措施】收緊政治捐獻及博彩廣告 福利金上調護照加價
+
+*2026-12-29 15:00*
+
+踏入 2027 年，澳洲多項新法例及政府政策，將會由 1 月 1 日起陸續生效，涵蓋博彩廣告、政治捐款、房屋、福利津貼、學徒培訓及護老服務等範疇。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【100元的購買力】經歷2026年前後起了幾大變化
 
 *2026-12-29 14:52*
@@ -387,11 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-22 12:17*
 
 隨著澳洲文化日趨多元，本地最新嬰兒名字研究報告顯示，具有伊斯蘭文化背景及阿拉伯語來源的名字日益受歡迎，部份傳統英文名字逐漸退出流行榜。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞（2026 年 12 月 22 日）
-
-*2026-12-22 11:02*
-
-2026 年 12 月 22 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

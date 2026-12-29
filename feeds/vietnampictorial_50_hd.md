@@ -440,69 +440,63 @@
 
 
 ---
-### 时评：莫让网络空间沦为散布恐惧与谎言之地
+### APEC 2027：创新——开拓新发展空间的动力
 
-*2026-12-22 07:49｜vietnam.vnanet.vn*
+*2026-12-29 11:23｜vietnam.vnanet.vn*
 
-关于拐卖儿童的杜撰故事、摆拍的暴力视频、歪曲政策的虚假信息、行政区划调整假地图、金价暴跌谣言以及有关劳动者权益的不实信息等均可能迅速传播，引发社会恐慌，对民众生活造成负面影响。
+创新正日益成为塑造各经济体竞争力与增长前景的重要动力之一。在此背景下，科学、技术与创新合作越来越受到亚太经合组织（APEC）各经济体的关注。这也是越南提出的2027 APEC年主题——“共建自立自强、创新创意与共同繁荣的新纪元”中的突出内容。
 
-网络空间为人们沟通交流、共享知识、获取信息以及传播美好价值提供了巨大机遇。然而，数字平台传播速度快、覆盖范围广、互动性强等特点也正被部分用户利用来散布虚假信息。
+创新——区域发展的动力 数十年来，亚太地区的经济增长一直与扩大贸易、投资、生产以及深度融入全球供应链紧密相连。步入新的发展阶段，科学技术的飞速进步，特别是数字技术和人工智能，正在深刻改变生产、经营和竞争方式。创新日益成为提高生产率、创造新产品与新服务、拓展各经济体发展空间的重要动力。 这一导向已由APEC领导人在2020年11月APEC领导人会议上通过的《2040年APEC布特拉加亚愿景》中确定。该愿景确定了三大经济动力，其中包括“创新与数字化”。据此，APEC致力于为数字经济和创新营造有利环境；推进结构性改革，提升经济生产率与活力；发展数字基础设施，加快数字化转型，弥合数字鸿沟，促进数据流动，并增强消费者和企业在数字交易中的信任。 在这一长期导向基础上，APEC创新合作越来越紧密地围绕数字化转型与技术应用中的具体问题展开。在2026年7月23日于中国成都举行的APEC数字与人工智能部长级会议上，各位部长通过了主题为“数字技术与人工智能促进亚太共同体发展”的《成都宣言》。宣言强调推动负责任地应用数字技术和人工智能，以提高各经济体的生产率、效率和韧性；鼓励制造业、农业和服务业推进数字化转型；支持中小企业获取适宜的数字解决方案。该文件同时提出提升民众的数字与人工智能素养及技能，并加强在互联互通基础设施、数据安全及可靠的数字环境方面的合作。
 
-如今的虚假新闻不再必然以赤裸裸的歪曲文章形式出现，而是可能伪装成耸人听闻的标题、令人震惊的画面、煽情的悲惨故事，或是看似言之凿凿的断言。仅仅一段断章取义的视频，就可能让观众对事件本质产生误解。人工智能（AI），特别是深度伪造（deepfake）技术的发展使真假辨别变得更加困难。借助日益普及的工具，一个人的图像、面孔和声音都可能被用来伪造从未存在过的视频、言论或场景。当博取眼球和追求互动率被置于真相之上，虚假信息便获得了更易滋生蔓延的土壤，甚至可能引发难以预料的严重后果。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F28%2F328-7-47-24.png&q=75"></div>
 
-多地实践表明，社交媒体上散布不良、有害及虚假信息的情况日益复杂，手段花样翻新。
+至2026年11月19日在中国深圳举行的APEC第37届部长级会议及11月18日至19日举行的APEC领导人 会议上，创新继续被确认为实现长期增长与经济转型的重要动力之一。APEC各项文件强调，要利用技术进步推动基于创新与生产率的增长；扩大数字技术和新兴技术在各经济部门及公共服务领域的应用；发展数字基础设施，提升劳动力技能，支持中小企业。与此同时，还提出了数据保护权、隐私权、知识产权以及防范数字环境衍生风险的要求。 从这一进程可以看出，APEC创新合作正在从关于数字经济和提高生产率的长期导向，转向越来越具体、紧密贴合生产、经营和生活中技术应用的内容。重点不仅在于开发新技术，还在于扩大技术的可及性与利用能力，提高人力资源素质，保障安全的数字环境，使各经济体和企业能够共同参与并共享数字化转型成果。 越南推动APEC科学技术与创新合作 对越南而言，推动科学技术、创新和数字化转型是革新增长模式、提高经济生产率与竞争力的重要导向。越共中央政治局2024年12月22日颁布的第57-NQ/TW号决议明确指出，发展国家科学技术、创新和数字化转型是至关重要的突破口，是快速发展现代生产力、完善生产关系、革新国家治理方式和推动经济社会发展的主要动力。 在APEC合作进程中，越南在科学技术与创新领域作出了诸多贡献，重点集中在发展数字人力资源、促进创新创业以及在生产中应用新技术。 2017年担任APEC东道主期间，越南提出并推动制定了《APEC数字时代人力资源开发框架》。该框架于2017年APEC部长级会议上获得通过，确立了帮助劳动者适应新技术影响、发展数字技能、推进教育、职业培训和终身学习的合作导向。 同样在2017年，越南牵头提出了“促进创新创业企业倡议”，旨在为初创企业营造有利环境，加强与大型企业对接并推动公私合作。该倡议体现了越南对中小企业及初创企业在开发新产品、新服务和新商业模式方面所发挥作用的重视，为提升区域竞争力作出贡献。
 
-不少不法分子利用社交媒体歪曲党的主张路线和国家政策法律；蓄意曲解重大决策，夸大局限与不足，甚至凭空捏造故事，以此制造怀疑情绪、引发舆论不安。这些信息一旦广泛传播，不仅会扰乱信息环境，还可能侵蚀社会信任根基，给舆论引导和捍卫党的思想基础工作带来困难。
+2019年7月18日，越南外交部、劳动荣军与社会部同APEC秘书处联合举办了主题为“为数字时代的包容性就业未来开展创新技能培训”的APEC研讨会。这是越南提出的倡议，旨在继续落实2017 APEC年关于数字时代人力资源开发和促进数字经济的重要成果，受到了APEC成员的高度评价。 2025年，在韩国举行的APEC粮食安全部长级会议上，越南提出了人工智能在农业领域应用的合作方向，包括：构建开放数据库；制定农业人工智能使用原则；连接创新生态系统；推动支持性机制与资源建设。这些建议旨在将新技术引入解决生产与粮食安全方面的实际问题。
 
-值得注意的是，网络上的捏造信息往往依托现实生活中真实存在的问题，或精准迎合民众的焦虑与好奇心理。2026年11月，广宁市公安机关通报称，发现部分账号发布帖文，呼吁网民转发信息，为一名约6岁的男童寻找亲属，并声称该男童是公安力量近期在跨境人口贩卖案件中解救的。
+担任2027年APEC东道主，为越南在区域经济合作议程中进一步推进上述议题创造了更多有利条件。在2026年11月27日举行的2027 APEC年国际新闻发布会上，越南外交部常务副部长阮明羽表示，越南提出了三项合作优先事项，其中包括优先提高经济生产率以创造新的增长动力，加快向基于科学技术、创新、数字化转型和绿色经济的增长模式转型。 在2026年12月7日于嘉莱省归仁举行的2027年APEC年优先事项国际会议上，越南政府常务副总理范家足强调，越南下定决心推动增长模式转型，以科学技术、创新和数字化转型作为关键动力。会议重点讨论了提高生产率、挖掘新增长动力以及加强各经济体互联互通的解决方案。 值得注意的是，在2027年APEC领导人会议周框架内，除了APEC工商领导人峰会（APEC CEO Summit）外，越南还计划举办科学技术与创新高级别会议。越南同时推进“APEC挑战赛”（APEC Challenge）倡议——一项面向亚太地区青年的技术与创新竞赛。如果说高级别会议为交流合作导向与政策搭建了论坛，那么“APEC挑战赛”则旨在鼓励青年发挥创意、提出创新解决方案，从而扩大区域内各主体对创新活动的参与度。 作为2027 APEC年东道主，越南正主动推动科学技术、创新和数字化转型方面的合作优先事项，加强互联互通与知识共享，有效挖掘区域技术潜力。借此，越南继续彰显自身作用，为建设一个自强、充满活力和繁荣的亚太地区作出负责任的贡献。（完）
 
-帖文配有一名身上带有伤痕的男童照片，并附带极具冲击力的情节描述，令不少网友动容并纷纷转发。然而，经核查确认，公安机关认定该照片实为从国外一起案件中拼凑剪辑而成，所谓“男童在广宁获救并急需寻亲”的消息纯属捏造。
+標籤：APEC 2027：创新——开拓新发展空间的动力
 
-除了利用人们的焦虑与同情心，虚假新闻还将矛头指向金融市场，黄金价格便是典型例证。
 
-近几周来，网络空间涌现出大量声称金价可能暴跌、甚至跌破每两1亿越盾（约合人民币2.56万元）的预测与论断。这些信息迅速吸引民众关注，直接影响民众心理及买卖决策。
+---
+### 第10号决议：以投资优惠政策吸引外商直接投资
 
-将缺乏依据的猜测包装成确定无疑的“跌价剧本”并当作事实扩散，极易误导民众对市场走势的判断，导致其草率做出决定，甚至蒙受财产损失。
+*2026-12-29 11:23｜vietnam.vnanet.vn*
 
-另一起直接涉及劳动者权益的事件同样凸显了传播未经核实信息的危害。在Zalo、脸书（Facebook）及部分粉丝专页上曾出现消息称，2027年丁未年春节之际，同奈市所有工人和劳动者都将获得该市劳动联合会发放的春节慰问金。
+谅山省凭借国际贸易门户的区位优势、日益完善的交通基础设施、不断扩大的工业用地规模以及投资扶持政策，正逐步从进出口货物中转地向生产、加工制造和物流业发展转型，增强对外国直接投资（FDI）的吸引力。
 
-但事实上，预计仅向符合特定标准的工会会员和劳动者发放一定数额的礼品或慰问金，其中优先关照生活困难群体。关于覆盖范围和受助对象的不实信息极易催生不切实际的预期，引发误解，甚至导致不必要的攀比与不满情绪。
+谅山与中国接壤边境线长231多公里，是越南、东盟与中国市场之间的重要陆路贸易门户。凭借友谊国际口岸、同登国际铁路站以及面积达3.94万公顷的同登-谅山口岸经济区，该省具备发展贸易、服务业和物流业的诸多有利条件。
 
-从上述案例不难看出，每一条捏造信息的背后，都潜藏着损害个人名誉、机构声誉、公众心理、经济权益乃至民众信任的风险。
+2026年，经谅山省各类口岸通道进出口的货物总额预计达1320亿美元，比2025年增长40%，约占全国进出口总额的11%。进出口活动带来的财政收入预计达22.3万亿越盾，增长83%。
 
-面对日益复杂的形势，提升对网络虚假、不实及有害信息的识别、分析、研判与处置能力已成为当务之急。
+根据政府总理于2026年9月25日签发关于批准《同登-谅山口岸经济区至2045年总体规划调整方案》的第1855/QĐ-TTg号决定，该经济区将被建设成为越南北部山区与丘陵地区的贸易、服务、旅游和工业中心，同时成为连接越南、东盟与中国的战略枢纽。
 
-12月9日下午，越南政府党委35号指导委员会举行2026年业务培训暨演练会议，旨在更新相关知识，全面提升对网络虚假、不实及有害信息的识别、分析、研判与处置能力。
+在发展口岸经济的同时，谅山省注重扩大工业用地规模。根据规划，到2030年，该省计划发展8个工业园区，总面积约2,253公顷；建设28个产业集群，总面积超过2283公顷。其中，同彭工业园区和VSIP谅山工业园区已获批成立，为吸引入园投资者奠定了基础。
 
-政府党委副书记、35号指导委员会常务副主任赖春林在会上发表讲话时要求，政府直属机关党委35号指导委员会、指导委员会常设机构以及直接参与捍卫党的思想基础工作的参谋与执行干部队伍要就新形势下任务要求的认识达成一致，更加主动地掌握、识别和研判形势。
+在各工业园区中，VSIP谅山工业园区有望成为吸引外商直接投资的亮点。该工业园区占地近600公顷，重点吸引电子、机械制造、配套工业以及高附加值加工制造等行业。目前，已有9家企业登记投资，总用地面积约43公顷，其中4个项目已获颁投资登记证书。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tKGL6htotdVRhVPMl6ZrQRlneO1rDXCUSZzuVZpK09JiiDhKsHp980GXQwRKBdvEcTzO3t0Ij1JBRpG31jMqg4cREzi_MwVg0mb04RNHM_7AULiz2xdXR2en_DPjgVRacztgPYmY7PbdcFGDryvlRGDK7MnBmv3Nr31vDLMkZA43%2Fvnanet_potal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc-9210385.jpg.avif&q=75"></div>
+新加坡胜科发展有限公司总经理兼VSIP Group理事会主席李沃文（Lee Ark Boon）表示，VSIP(谅山)项目是该集团在越南北部山区和丘陵地区投资开发的首个项目。该项目具有门户区位优势，能够连接越南北部与中国南部的供应链生态体系，有望吸引高科技投资者，创造就业机会，培养当地技能型人才。
 
-政府党委副书记、35号指导委员会常务副主任赖春林在会上发表讲话。图自越通社
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/thxHeyXF0d0SHGLmA0ewc-o2uBtfaUhmwiw_pR2Byh3c7WWESuSw26kYmj-r-Zboxt3VDUv71B8MrCeaIPTKy8ffv-omZe1BIzbEZYJ_LPX_iidJeoOFzj1hvRBOBieJ/vnanet_potal-lang-son-xay-dung-ha-tang-logistics-hien-dai-8803785.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-网络空间中的各类问题与政治、经济、社会生活和国家治理的联系日益密切。新出台的政策、涉及群众和企业切身利益的热点问题，以及政策落实过程中存在的不足，如果得不到及时回应、解释和妥善解决，很容易引发社会关注和舆论争议。
+位于同登-谅山口岸经济区内Viettel谅山物流园区物流基础设施实现同步投资建设。图片：越通社
 
-这表明，各职能部门在主动驳斥错误观点的同时，也要及时发布准确、透明的信息，回应民众关切。对于客观存在的问题和不足，应当正视并认真听取意见，采取切实措施加以解决，不能以打击虚假信息为由，回避本应回应和解决的现实问题。
+目前，谅山省有18个外商直接投资项目正在运营，注册资本总额超过4.1亿美元，投资者主要来自中国、韩国和新加坡。这为该省进一步扩大外资规模、提升外资质量奠定了基础。
 
-越南新闻工作者协会常务副主席阮德利表示，近年来，社交媒体平台上的不良、有害信息问题复杂严峻，严重扰乱信息环境，对民众认知与思想产生负面影响，削弱了公众信任。
+凭借区位和基础设施优势，谅山省注重落实投资、税收、土地和土地租金等方面的法律优惠政策；同时大力推进行政手续改革，实行“一站式”联动服务机制，缩短审批时间，并在项目实施过程中为投资者提供支持。
 
-面对这一现状，每一位新闻工作者、每一家新闻机构都要切实发挥自身作用和责任，勇于同错误、歪曲信息作斗争；同时主动提供准确、客观、及时的信息，以正能量信息抵制负面信息，用主流、人文、有益于社会的信息持续净化和覆盖网络空间。
+劳动力资源也是谅山的一项优势。目前，全省劳动力约54.7万人，受过培训的劳动者占67%。值得注意的是，约有12万名谅山籍劳动者正在省外工业园区和工业集群就业。这些劳动者拥有一定工作经验，在当地出现合适就业机会时，有望返乡就业。
 
-打击虚假、不良和有害信息不能仅寄望于职能部门或新闻媒体，而必须成为科技平台、监管机构、相关组织及每一位网民的共同责任。
+WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山一号产业集群投资者吴文德表示，企业在项目实施过程中得到了地方政府和有关职能部门的指导与支持。企业希望该省继续完善基础设施，支持招聘和劳动力供应，为企业稳定、长期开展生产经营创造条件。
 
-数字平台须提高在对违规内容的发现、管控与处置，严厉遏制假冒账号、恶意诽谤以及为牟利而蓄意散布虚假信行为等方面的责任。
+据谅山省人民委员会介绍，目前该省正重点招商引资，推动一批重点项目建设，包括占地1650公顷的谅山保税区-内陆港-城市-国际货物仓储中心综合体，以及新清、那阳、同登等工业园区和内陆港。优先招商领域包括物流、口岸服务、加工制造业、配套工业、农林产品深加工和可再生能源。
 
-主流媒体须充分发挥信息可信度和真实性“支撑”的作用。面对热点、敏感问题，媒体机构要主动核实、及时反映、厘清事实真相，为公众提供可靠依据，引导理性判断。
+谅山省人民委员会副主席段青山表示，该省将继续改善投资环境，缩短行政手续办理时间，做好基础设施、土地资源和人力资源准备，同时积极与企业同行，及时解决企业在项目实施过程中遇到的困难和问题。
 
-对于每一位社交媒体用户而言，其责任首先始于看似微小的举动：不因一条信息拥有成千上万次互动就轻信盲从；不凭一段短视频就草率点击转发或妄下结论。
+谅山省本着发挥口岸优势，推动工业和物流业发展，并持续改善投资环境的方向，有望吸引更多拥有先进技术、现代化管理能力和高附加值的外商直接投资项目，为推动当地经济结构转型作出贡献。（完）
 
-绝不能将杜撰事实、伪造画面、歪曲言论、侮辱他人名誉或散布引发恐慌的消息视作社交媒体上的寻常行为。
-
-如果信任不断被虚假信息侵蚀，谎言得以肆意传播而无需承担责任，社会便无法实现健康发展。因此，绝不能为了博取流量或追逐一时名气，而牺牲真相、名誉和公共利益。
-
-在网络空间里，真正值得传播的不是耸人听闻、煽动对立或弄虚作假的内容，而是真相、仁爱与责任担当。切莫让谎言淹没真相，令美好价值在夹缝中艰难求存。（完）
-
-標籤：时评：莫让网络空间沦为散布恐惧与谎言之地
+標籤：第10号决议：以投资优惠政策吸引外商直接投资
 
 
 ---
@@ -578,7 +572,7 @@
 
 苏林总书记、国家主席在会议总结讲话中，对中央政策与战略部及有关机构在短时间内积极主动制定提纲并完成综合报告草案给予充分肯定和表彰。 关于需贯彻的重大观点和方向，苏林总书记、国家主席强调，要正确确定战略层级，以国家—民族利益为选择依据。方案必须达到中央关于到2035年、展望至2045年国家自主战略决议的层级，与面向2130年目标相结合，并与关于革新越南发展模式的决议同步。必须把国家—民族利益置于最高、最前，服务维护独立、主权、统一、领土完整、社会主义制度、维护和平环境和提高人民生活水平的目标。 在马克思列宁主义、胡志明思想和党的路线基础上，需明确当今条件下将民族力量与时代力量相结合这一经验教训的价值。战略必须实现现有各项决议、规划、计划之间的联通。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1X9am-OU3c4fz3MbAnCsG7f_ZfJoBPCXD6VzYBWsxxionxfbze7KQuv0aDh5aCBQVZ8KhonyMXpqWrFljLmFtpA_o_PVCoNJOkWjEeTELxdjVaRXgW5SHLEJS3oTXbKGx4S2uEU8I7MjZGessuuGpC-%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1X9am-OU3c4fz3MbAnCsG7f_ZfJoBPCXD6VzYBWsxxionxfbze7KQuv0aDh5aCBQVZ8KhonyMXpqWrFljLmFtpA_o_PVCoNJOkWjEeTELxdjVaRXgW5SHLEJS3oTXbKGx4S2uEU8I7MjZGessuuGpC-/vnanet_potal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-2.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 会议现场。图自越通社
 
@@ -614,13 +608,13 @@
 
 会谈中，政府总理黎明兴表示，很高兴以政府总理身份首次访问中国，并与中国总理李强举行首次直接会谈。黎明兴总理祝贺中国成功举办湄澜合作第五次领导人会议，高度评价中国在落实第十五个五年经济社会发展规划开局之年取得的全面成就，肯定中国继续对全球发展、安全、文明和治理问题作出日益重要的贡献。 中国总理李强热烈欢迎黎明兴总理出席湄澜合作领导人会议并以越南政府首脑重任首次访问中国，同时高度评价越南对此次领导人会议成功举办的重要贡献，祝贺越南的发展成就。 在友好、真诚和开放气氛中，双方一致高度评价两国关系2026年取得的积极而全面的进展。其中最突出的是政治互信增强，高层战略交流密切；务实合作更加深入，亮点众多，越南首次成为中国的第三大贸易伙伴。两国民意基础得到巩固，2026—2027年越中旅游合作年深入广泛开展，多边协调日益紧密。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1WvBs1ulzcsN8KYwtvQkF3KOpRcNGlh5Jt-60K0fd2XBX-Pb2Xttt05NZWQa1ilEg0E0R-Fnsm5fQ2jrpgNE7ddioZEa5cjRx5T2REoTnvHdaFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1WvBs1ulzcsN8KYwtvQkF3KOpRcNGlh5Jt-60K0fd2XBX-Pb2Xttt05NZWQa1ilEg0E0R-Fnsm5fQ2jrpgNE7ddioZEa5cjRx5T2REoTnvHdaFwXBnJYLgzc2pvtOMH7yc/vnanet_potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-2.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 越南政府总理黎明兴与中国国务院总理李强举行会谈
 
 为继续将两党、两国高层共识具体化，黎明兴总理建议双方进一步巩固战略互信，保持高层战略对接，加强宏观经济调控、发展战略规划、提高政策执行效果经验交流，充分发挥越中双边合作指导委员会机制作用。黎明兴总理希望加强两个经济体对接，建议中国在2027年“共享大市场·出口中国”计划中优先考虑越南，为越南农水产品出口中国创造便利条件，推动检验检疫合作；深化战略基础设施对接，优先加快连接两国的标准轨铁路建设，尽早投运智慧口岸，试点建设跨境经济合作区，推动多式联运合作。 黎明兴总理建议双方进一步扩大高质量投资合作，加快援助项目实施进度；深化科学技术合作，特别是在高科技、数字化转型、绿色低碳发展、农业和智能制造、低空经济、电力、新能源领域。 黎明兴总理建议双方早日启动教育培养联合委员会机制，在高素质人力资源培训合作中实现实质转变；推进2026—2027年越中旅游合作年计划和项目，尽早恢复、新开连接两国航线；增进民间交流，其中包括两国青年红色之旅系列活动。 中国国务院总理李强高度评价黎明兴总理的合作建议，并肯定，中国始终重视并确定对越关系为睦邻外交政策优先方向，愿与越南政府密切配合，紧跟两位总书记、国家主席共识，保持高层互动常态化，为双边合作提供战略定向。 李强希望进一步加强两国战略基础设施对接，重点是铁路合作，推动多式联运连接，加强电力对接合作，双方尽早开展智慧口岸、跨境经济合作区项目；推进供应链、贸易合作朝着更平衡方向发展，中方愿扩大进口越方优质商品，并将在越南担任2027年“共享大市场·出口中国”活动主题国期间创造便利条件；中方支持有实力的中国企业加强对越投资，扩大科学技术、数字经济、绿色转型、人工智能在农业和制造业应用合作。 李强赞同黎明兴关于有效开展旅游合作的提议，建议双方发挥地理相近优势，打造跨境旅游产品；推动教育培训领域合作；加强文化合作、民间交流，特别是两国年轻一代之间的交流，一致同意与越南共同办好两国青年红色之旅计划。 会谈中，双方还就共同关心的地区和国际问题交换了意见；一致同意密切配合，确保2027 APEC“越南年”成功举办；推动湄公河—澜沧江框架内合作。双方一致同意共同更好管控和处理分歧，为维护地区和平稳定、为各自国家发展创造有利环境作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1WvBs1ulzcsN8KYwtvQkF3KOpRcNGlh5Jt-60K0fd2XBX-Pb2Xttt05NZWQa1ilEg0E0R-Fnsm5fQ2jrpgNE7dd_l-vtDLOa5hhrNBOY8cRGaFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-3.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1WvBs1ulzcsN8KYwtvQkF3KOpRcNGlh5Jt-60K0fd2XBX-Pb2Xttt05NZWQa1ilEg0E0R-Fnsm5fQ2jrpgNE7dd_l-vtDLOa5hhrNBOY8cRGaFwXBnJYLgzc2pvtOMH7yc/vnanet_potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-3.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 当天傍晚，黎明兴总理和越南高级代表团离开两江机场启程回国，圆满结束赴中国出席湄公河—澜沧江合作第五次领导人会议之行。图自越通社
 
@@ -636,7 +630,7 @@
 
 越南的一贯立场是反对一切侵犯各国独立、主权和领土完整的武力行为。越南坚定支持古巴共和国的独立、主权和领土完整。我们呼吁立即停止针对古巴的军事活动，避免紧张和冲突升级，在国际法和《联合国宪章》基础上以和平方式解决分歧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F28%2Fanh-phat-ngay-281228-22-14-14.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/28/anh-phat-ngay-281228-22-14-14.png?w=1200&ssl=1&quality=75"></div>
 
 针对美国对古巴哈瓦那港军事设施和海军造船厂发动袭击，12月28日，越南外交部发言人范秋姮明确表示：
 
@@ -784,11 +778,89 @@
 
 对于出境前检测结果未呈阴性的人员：从入境口岸到居住地的过程中，尽可能减少沿途停车；避免与周围的人密切接触。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F29%2F529-7-44-35.png&q=75"></div><p align="center"><em>越南颁发首张加密资产交易平台许可证</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/29/529-7-44-35.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南颁发首张加密资产交易平台许可证</em></p>
 
 越南财政部已向Sacom加密资产交易平台股份公司（SCEX）颁发加密资产交易市场组织服务许可证，标志着越南加密资产市场试点工作迈出实质性一步。SCEX注册资本为10万亿越盾，获准开展涉及加密资产交易、自营、托管及发行的四大类业务。
 
 標籤：越南入境人员防疫规定
+
+
+---
+### 胡志明市塑造百年愿景多极多中心超大城市
+
+*2026-12-29 11:23｜vietnam.vnanet.vn*
+
+《2025—2050年胡志明市总体规划及百年愿景》确立了多极多中心超大城市的发展方向，将胡志明市建设成为现代、智慧、宜居的全球城市。该规划重新塑造了城市空间、增长模式与治理体系，挖掘行政区划调整后的优势并加强区域联通。
+
+2026年11月23日，胡志明市人民委员会公布了《2025—2050年胡志明市总体规划及百年愿景》。该规划基于胡志明市与平阳省、巴地头顿省合并后的全部行政区划范围编制，总面积约6772.59平方公里，包括168个乡级行政单位（含113个坊、54个乡及昆岛特区）。该规划还兼顾了区域联通和海洋空间，为在更大范围内统筹发展奠定了基础。
+
+根据第123/NQ-HĐND号决议，胡志明市将发展成为现代、智慧、充满活力与创造力的全球城市，坚持以人为本，不断提升居民生活质量。该规划注重打造连接科研、培训、生产及商业化的创新生态系统，依托科技与生产率实现发展。同时，胡志明市将完善体制机制，推进治理现代化，统筹空间与基础设施布局，加强陆海空互联互通，优先发展数字基础设施和数据资源；将经济增长与文化、社会保障、国防安全及环境保护相结合。
+
+到2030年，胡志明市力争建设成为一座文明、现代、充满活力与创新精神的大都市，跻身东南亚领先的经济、金融、文化、科技、物流和国际交流中心行列。到2045年，胡志明市力争发展成为亚洲具有国际影响力的经济、金融和创新中心，成为绿色、可持续、气候适应能力强、宜居宜业的城市。到2075年及更远的未来，胡志明市将以建设现代化、智慧化全球城市为目标，跻身世界发达城市行列。
+
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/28/ok-2026-0526-vn-hcm-kn-moi-muctieu-v2-b1-h84-b1-h84.jpg?w=1200&ssl=1&quality=75"></div>
+
+具体经济指标包括：到2030年，地区生产总值（GRDP）年均增长至少10.5%，经济总量达2000亿至2250亿美元，人均GRDP至少1.45万美元；到2035年，经济总量达4000亿至4500亿美元，人均GRDP达2.5万美元；到2045年，经济总量达1.3万亿至1.7万亿美元，人均GRDP至少7.5万美元。2046—2075年阶段，GRDP年均增长至少6%，人均GRDP至少达10万美元。
+
+该规划的核心内容之一是构建“多极多中心超大城市”模式，将空间布局划分为5个增长极、5个卫星中心、5个战略联通系统和10个发展治理区。
+
+城市空间采用地面、地下及高空三维立体布局，以铁路和大运量公共交通为连接主轴，注重推行公共交通导向型开发（TOD）模式，以增强互联互通并提高土地利用效率。
+
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/36.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/35.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Đến năm 2045, Thành phố hướng tới trung tâm kinh tế, tài chính quốc tế và đổi mới sáng tạo của châu Á, xanh, bền vững, thích ứng biến đổi khí hậu, chất lượng sống cao.. TTXVN</em></p>
+
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/23.jpg?w=1200&ssl=1&quality=75"></div>
+
+铁路和大运量公共交通成为城市连接主轴。图自越通社
+
+胡志明市将从依赖资本、土地和劳动力的增长模式转向依靠生产率、科技、创新及高附加值服务的发展模式；优先发展先进制造业、国际金融、数字服务、人工智能（AI）、物流、海洋经济、绿色经济和循环经济。同步推动交通、城市、能源、供排水、数字化等基础设施以及教育、医疗、文化、体育和旅游发展，并统筹解决内涝、拥堵、污染及气候适应等问题。
+
+在2026年11月23日举行的《2025—2050年胡志明市总体规划及百年愿景》公布会议上，越南国会主席陈青敏评价称，该规划为胡志明市开辟了新的发展空间与动能，同时为东南部地区、南部重点经济区及全国注入了强劲动力。他强调，胡志明市具有特别重要的地位，是全国经济、文化、教育培训、科技中心以及国际交流与融入枢纽，同时也是本地区和全国具有强大辐射带动作用的“火车头”和增长引擎。
+
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/12/chu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173279.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/12/chu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173284.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/12/chu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173380.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/12/chu-tich-quoc-hoi-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173417.jpg?w=1200&ssl=1&quality=75"></div>
+
+2026年11月23日上午，越南国会主席陈青敏在胡志明市出席《2025—2050年胡志明市总体规划及百年愿景》公布会议。图自越通社
+
+该规划将越共中央政治局的各项决议，特别是2026年5月19日颁布的第09-NQ/TW号决议具体化，旨在将胡志明市建设成为现代服务业与工业城市、数字经济“火车头”以及全国经济、金融、贸易、文化、教育和科技中心，在东南亚地区地位突出。胡志明市须坚持推动绿色、循环发展，促进增长与社会公平及生活质量相协调。
+
+胡志明市人民委员会主席黎国峰认为，行政区划调整后，胡志明市拥有广阔而多元的空间，兼具城市、工业、海港、物流、旅游、海洋经济及生态系统等多重优势。这既带来了发展机遇，也要求具备统一的战略眼光。该规划是具有战略意义的法律文件，将引领未来数十年的重大决策，推动城市实现质的突破，发展成为全球特大城市。
+
+规划实施需发扬革新事业的宝贵经验，为民众参与创造有利条件。胡志明市不仅要作为经济增长的“火车头”，更需成为展现国家发展愿景的示范样板。
+
+国会主席陈青敏在会上强调，组织实施工作是决定规划成败的关键因素。他要求胡志明市明确具体任务、责任单位、完成时限及具体成果，向各级各部门、企业和民众广泛宣传规划内容；充分发挥人民议会和人民群众的监督作用；梳理、调整或新编制分区规划、详细规划和专项规划，确保与总体规划及东南部地区规划保持一致。
+
+胡志明市需充分利用特殊政策机制调动资源，吸引投资者参与国际金融中心、芹耶国际中转港、高科技与创新园区等引领项目；破解跨区域交通瓶颈，积极应对气候变化、内涝及环境污染等问题。
+
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/3.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/21.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/29.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/38.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/10/40.jpg?w=1200&ssl=1&quality=75"></div>
+
+到2045年，胡志明市力争成为亚洲绿色、可持续、适应气候变化且生活质量高的国际经济、金融与创新中心。图自越通社
+
+同时，胡志明市还需提升国家治理效能和人力资源质量，推进行政审批制度改革、数字化转型及人工智能应用，建设现代、廉洁、服务型政府，严格落实土地、投资、招投标及公共资产领域的反腐败、反浪费工作。
+
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/11/chu-tich-quoc-hoi-tran-thanh-man-du-hoi-nghi-cong-bo-quy-hoach-tong-the-thanh-pho-ho-chi-minh-9173122.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Chủ tịch UBND Thành phố Lê Quốc Phong__ TTXVN</em></p>
+
+胡志明市人民委员会主席黎国峰。图自越通社
+
+黎国峰表示，胡志明市将制定具体实施计划，更新城市、农村及专项规划，确保同步推进，并向社会公开，以便民众和企业了解与参与。
+
+《2025—2050年胡志明市总体规划及百年愿景》开辟了新的发展空间与动能，也对组织实施工作提出了更高要求。凭借坚定的政治决心、各级各部门的协同配合以及广大民众的共识，胡志明市将通过切实可行的行动计划逐步把规划蓝图变为现实，朝着现代、智慧的全球城市目标稳步迈进。（完）
+
+標籤：胡志明市塑造百年愿景多极多中心超大城市
 
 
 ---
@@ -1056,65 +1128,39 @@
 
 
 ---
-### 芒族“芒巫”：越南第18项列入联合国教科文组织名录的文化遗产
+### 胡志明市旅游业挖掘遗产和海洋景观的经济价值
 
-*2026-12-10 11:13｜vietnam.vnanet.vn*
+*2026-12-29 11:23｜vietnam.vnanet.vn*
 
-2026年12月1日，芒族“芒巫”仪式正式被联合国教科文组织列入《急需保护的非物质文化遗产名录》，成为越南第18项列入该组织名录的文化遗产。
+年末阶段，胡志明市旅游业致力于将活动的吸引力转化为切实的经济价值，通过延长游客停留时间、增加游客消费、拓展企业经营机会，并让旅游业带来的收益惠及各地方和民众。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fvna-potal-unesco-chinh-thuc-cong-nhan-mo-muong-la-di-san-van-hoa-phi-vat-the-can-bao-ve-khan-cap-91915102-10-3-5.jpg&q=75"></div>
+胡志明市昆岛特区人民委员会副主席阮文孟表示，这里的遗产不仅留存在记忆和历史书籍中，也体现在保护自然环境的责任之中，通过艺术和真挚情感得以传播，并通过一个个绿色、人文、可持续的旅游产品延续和弘扬下去。
 
-在2026年11月30日至12月5日于中国厦门市举行的联合国教科文组织2003年《保护非物质文化遗产公约》政府间委员会第21届常会期间，12月1日的会议通过了第21.COM 7.a.4号决定，正式将越南芒族芒巫列入《急需保护的非物质文化遗产名录》。
+为让这座海上前哨岛屿的独特风貌更加贴近胡志明市公众和游客，2026年12月，昆岛特区人民委员会在胡志明市西贡坊阮文平书街展出80幅画作，介绍昆岛的历史遗迹、自然风光和传统节庆。
 
-这是越南第18项被联合国教科文组织列入非物质文化遗产名录的遗产。在此前入选的17项遗产中，东湖民间画制作技艺已于2025年12月列入《急需保护的非物质文化遗产名录》；其余16项被列入《人类非物质文化遗产代表作名录》。
+阮文孟补充说，2026年最后几个月，许多将文化、遗产与旅游相结合的活动留下了鲜明印记。其中较为突出的是书籍展览空间、昆岛历史知识介绍活动；被列为国家级非物质文化遗产的菲燕夫人忌辰节；七家旅游经营单位获评“2026年友好旅游目的地”，以及“情感讲述者”比赛。这些活动有助于提升旅游目的地导游队伍的服务质量。
 
-据越南文化体育旅游部文化遗产局介绍，芒巫仪式是由芒族社区世代实践与传承的一整套习俗与信仰礼仪体系。
+在胡志明市旅游业发展方向中，昆岛是一个具有鲜明特色的旅游目的地，其历史、文化和自然价值共同构成了独特的吸引力。胡志明市旅游业致力于将昆岛发展成为高品质、可持续和负责任的旅游目的地，以遗产保护为基础，以提升游客体验质量为目标，并将旅游发展与当地社区利益相结合。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmo-muong-12-10-8-54.jpg&q=75"></div>
+此外，昆岛拥有一批与革命斗争历史相关的国家级特别遗迹，以及包括昆岛国家公园和拉姆萨尔湿地在内的自然保护区。这些资源为开发融合传统教育与自然体验的旅游项目创造了优势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm-22-10-9-31.jpg&q=75"></div>
+通过此次考察，旅游企业有机会与昆岛当地有关单位就旅游线路、各景点停留时间及团队组织方式进行交流，从而根据不同游客群体的特点，制定结合生态体验的寻根之旅项目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm32-10-10-20.jpg&q=75"></div>
+同样在2026年12月，头顿坊举办了一系列活动，包括艺术表演、文化体验、传统手工艺村体验、地方美食展示和旅游产品推介。胡志明市旅游部门与当地政府组织这一系列活动，旨在为民众和游客提供丰富多样的休闲、娱乐和体验空间，同时宣传头顿坊乃至胡志明市的形象和旅游产品。
 
-芒巫仪式在祝寿、解厄和丧葬等多种礼仪中实践。其中，丧葬集中展现了芒族文化的诸多面向，涵盖民间信仰、口头文学、表演艺术、民间知识以及风俗习惯等。
+2026年，胡志明市旅游业取得令人瞩目的成绩，接待国际游客1130万人次、国内游客5250万人次，旅游总收入达365万亿越盾，均超过既定目标，尤其是同比增长30%以上。
 
-借助芒词和传统仪式，巫师依照芒族观念护送逝者灵魂归返“芒马”亡灵世界，同时表达生者对逝者的敬意、感恩与孝道伦理。
+胡志明市旅游局局长范辉平指出，在旅游发展空间不断扩大的背景下，发掘和推广具有代表性的模式、产品和服务，对于连接资源、拓展市场以及提升旅游经济价值具有切实意义。此外，胡志明市拥有突出的优势，具备多元化的旅游生态体系，涵盖现代化都市、文化遗产、特色美食、自然风光和海岛资源。这为该市扩大旅游产品种类、提升竞争力以及开拓高价值国际游客市场奠定了基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm62-10-14-24.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbatbPnZdRPVwUbHUXxMuMaVDDQwH67KjntpXf9WKYSbDK%2Fvnanet-vung-tau.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm72-10-15-6.jpg&q=75"></div>
+在胡志明市头顿坊三胜塔广场区域，水上体育活动精彩纷呈。图：越通社发
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm82-10-15-54.jpg&q=75"></div>
+除了文化旅游、历史旅游、美食旅游和都市生活方式体验等优势外，占湖（Hồ Tràm）的高端度假设施，包括Angsana、Dhawa、InterContinental、Holiday Inn等品牌，以及The Bluffs高尔夫球场等，也为开发综合旅游项目创造了机遇，以服务消费能力较强、需要长期停留的游客群体。
 
-芒词蕴含丰富的民间故事、知识与经验，典型代表为《生土生水》史诗中的相关内容，讲述天地形成、万物起源、生存抗争以及人与自然、社会的相处之道。
+范辉平强调，通过将旅游目的地考察、商务对接与重点旅游活动系列相结合，胡志明市旅游局致力于构建协调统一、内容深入的旅游推广模式，以市场拓展成效和经济价值为导向。这是该市旅游推广方式的一项创新，旨在同时挖掘活动的传播价值和商业价值，有效发挥组织资源的作用，扩大企业经营机会，助力活动经济、夜间经济发展以及胡志明市经济增长。（完）
 
-芒巫仪式主要以芒语通过口传方式演唱。巫师是掌握、实践并向下一代传承芒巫知识、技艺的主体。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm122-10-19-30.jpg&q=75"></div>
-
-据联合国教科文组织评估，芒巫的生命力正面临严重威胁。传统丧葬仪式的举办时长已从9至12个昼夜缩减至约2天，致使许多芒词、史诗故事和礼仪知识被删减或省略。
-
-目前仅存约18名年长巫师完整掌握该遗产的全部知识，而愿意继承的年轻人寥寥无几。此外，年轻一代使用芒语的频率日益减少，也直接影响古老芒词的接受与传承。
-
-联合国教科文组织评价称，越南制定的四年期芒巫保护计划构建系统，设有明确的目标与具体活动，重点聚焦于清查建档、资料化记录、传授教学、复原濒临失传的芒词、保护芒语以及提升社区意识。借此，该计划在地方政府、研究者和文化机构的支持下，将巫师和芒族社区置于保护工作的核心位置。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm112-10-19-9.jpg&q=75"></div>
-
-联合国教科文组织还肯定了社区的广泛参与，并指出，在申报档案编制过程中，有充分证据表明社区是在自愿且充分知情的基础上达成共识的。
-
-这种共识体现在1635份自愿保护遗产及支持申报档案的承诺书中。社区还贡献了大量音视频资料，为建档申报与遗产保护工作提供支持。
-
-芒巫已被纳入各地方非物质文化遗产清查名录，并将在遗产主体社区和地方管理机构等相关各方的参与下定期更新。
-
-芒巫成功入选，体现了联合国教科文组织对社区长期守护、实践与传承的文化价值的认可，同时凸显出保护该遗产生命力的迫切要求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm102-10-18-36.jpg&q=75"></div>
-
-今后，越南及各地方将继续同社区密切配合落实保护计划，为巫师实践并向下一代传授知识与技艺创造条件，助力遗产在社区生活中延续传承。
-
-代表越南政府及芒巫实践社区，文化体育旅游部副部长黄道纲和富寿省人民委员会副主席冯氏金娥发表讲话，向政府间委员会、2003年公约秘书处及国际社会致谢；同时重申越南及各地方致力于同社区携手保护并将芒巫代代相传的承诺。
-
-標籤：芒族“芒巫”：越南第18项列入联合国教科文组织名录的文化遗产
+標籤：胡志明市旅游业挖掘遗产和海洋景观的经济价值
 
 
 ---
@@ -1222,34 +1268,6 @@
 
 
 ---
-### 美奈渔村的黄昏
-
-*2026-12-21 06:14｜vietnam.vnanet.vn*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2Fvna-potal-lang-chai-mui-ne-lam-dong-binh-yen-trong-anh-hoang-hon-92090039-13-3-51.jpg&q=75"></div>
-
-位于林同省美奈坊的美奈渔村，长期以来与海产捕捞业和当地世代渔民的生计紧密相连。每逢日暮，这片海域披上一层金橙色光辉，景致迷人，吸引众多游客慕名而来。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2Fvna-potal-lang-chai-mui-ne-lam-dong-binh-yen-trong-anh-hoang-hon-92090349-13-3-6.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2Fvna-potal-lang-chai-mui-ne-lam-dong-binh-yen-trong-anh-hoang-hon-92090329-13-3-4.jpg&q=75"></div>
-
-林同省美奈坊美奈渔村的黄昏瞬间。越通社记者 鸿孝 摄
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2Fvna-potal-lang-chai-mui-ne-lam-dong-binh-yen-trong-anh-hoang-hon-92090409-13-3-3.jpg&q=75"></div>
-
-渔船与簸箕船停泊在岸边，勾勒出一幅色彩斑斓的海滨画卷。越通社记者 鸿孝 摄
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2Fvna-potal-lang-chai-mui-ne-lam-dong-binh-yen-trong-anh-hoang-hon-92090439-13-3-2.jpg&q=75"></div>
-
-美奈渔村成为游客观赏日落的打卡地。越通社记者 鸿孝 摄
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F09%2Fvna-potal-lang-chai-mui-ne-lam-dong-binh-yen-trong-anh-hoang-hon-92090279-13-3-9.jpg&q=75"></div>
-
-標籤：美奈渔村的黄昏
-
-
----
 ### 满载新春祝福的舰船启航赴长沙特区
 
 *2026-12-27 11:07｜vietnam.vnanet.vn*
@@ -1304,7 +1322,7 @@
 
 色彩绚丽，传递欢乐 临近圣诞节，河内仿佛披上新衣，色彩绚丽。圣诞树、圣诞老人模型、驯鹿、雪屋以及装饰灯光系统出现在多条街道、建筑工程和公共空间，吸引众多民众和游客参观拍照。 在河内乐天中心区域，约15米高的圣诞树以科技风格设计引人注目。与此同时，西湖乐天购物中心以冬季为主题装饰，设有雪屋模型和松树。场钱广场的圣诞树、灯光系统和多彩礼盒为中心区域增添亮点。 各教堂的节庆空间也热闹非凡。河内大教堂、咸龙圣安多尼教堂及许多其他教堂装饰圣诞树、马槽、灯系统和重现耶稣诞生故事的小景。这不仅是天主教社群的宗教活动场所，也是众多民众和游客参观、体验之地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaejTUhrNPTgEeRqoSGpUu47e9YOzblZWr6gTnodLjtsiesQ_EwLFw6zguaINxU9ubt_6mqN7cpf1t_Zks7wKTvMMV0lDA6_Bu_gaQd86iAcC%2Fvnanet_potal-ron-rang-khong-khi-don-giang-sinh-tai-ha-noi-9236980.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaejTUhrNPTgEeRqoSGpUu47e9YOzblZWr6gTnodLjtsiesQ_EwLFw6zguaINxU9ubt_6mqN7cpf1t_Zks7wKTvMMV0lDA6_Bu_gaQd86iAcC/vnanet_potal-ron-rang-khong-khi-don-giang-sinh-tai-ha-noi-9236980.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 河内行马街（还剑坊）充满圣诞和新年色彩。这是每个节庆季众多民众和游客选择购物和拍照的重点目的地。图自越通社
 
@@ -1348,11 +1366,11 @@
 
 该礼品套装的一大亮点是溪山咖啡遗产网站（网址：https://disancaphekhesanh.vn），该网站上线后即吸引了众多关注者的目光。 12月22日，溪山乡人民委员会主席蔡氏娥表示，建设咖啡遗产网站被视为一种新做法，旨在保护、促进数字化并传播与溪山土地上的咖啡树紧密相连的历史与文化价值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F24%2F924-8-0-30.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/24/924-8-0-30.png?w=1200&ssl=1&quality=75"></div>
 
 据历史资料记载，1926年，法国植物学家欧仁·普瓦兰（Eugène Poilane）将利比里卡（Liberica）咖啡品种引入溪山种植，逐步在这片土地上形成了最早的咖啡种植园。历经整整100年的形成与发展，咖啡树已成为当地居民经济和文化生活的重要组成部分，同时也造就了带有溪山品牌的特色产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5ppAc-bXM2acVHKVziQdjrUWiW5-7pTyl-gxhzo1yZDY%2Fca-phe-3047.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5ppAc-bXM2acVHKVziQdjrUWiW5-7pTyl-gxhzo1yZDY/ca-phe-3047.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 广治省通过数字平台推广溪山百年咖啡遗产。图自人民报
 
@@ -1368,59 +1386,59 @@
 
 坐落于底江之畔的河内市青威乡钟村，素以传统制笠技艺闻名遐迩。经过工匠们的精心制作，一顶顶斗笠不仅承载着越南文化之美，还在款式设计上不断推陈出新，为这一手工艺村在现代生活中开辟了新的发展空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F113-11-26-59.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/113-11-26-59.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F213-11-27-30.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/213-11-27-30.jpg?w=1200&ssl=1&quality=75"></div>
 
 每逢农历初四、初十、十四、二十、二十四和二十八的集市日，来到钟村的游客都能感受到村亭广场上的热闹非凡的氛围。清晨5时，一担担洁白光亮的棕榈叶、一摞摞削制光滑的竹圈，以及数千顶成品斗笠便陆续摆满集市，构成传统手工艺村的熟悉景象。
 
 钟村制笠技艺已有数百年历史。据当地长者讲述，早在公元8世纪，村民便开始制作各式各样的斗笠，如扁平顶斗笠、凸顶笠、锥形斗笠等。钟村斗笠以结实耐用、造型轻巧和做工精致而闻名。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F0313-11-29-52.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/0313-11-29-52.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F613-11-31-23.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/613-11-31-23.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F913-11-31-25.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/913-11-31-25.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F413-11-31-20.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/413-11-31-20.jpg?w=1200&ssl=1&quality=75"></div>
 
 制作一顶斗笠，工匠需经过多道繁复工序，包括挑选棕榈叶、揉搓、晾晒、将叶片熨平、削制竹圈、缝制笠面和装上笠带等。为了保证斗笠的品质，通常会挑选老叶。尤为讲究的是，斗笠由16道竹篾精心削制、均匀排列并巧妙衔接而成的笠圈支撑，使成品既坚固耐用，又不失柔美轻盈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F813-11-32-37.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/813-11-32-37.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F1013-11-35-10.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/1013-11-35-10.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F713-11-35-7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/713-11-35-7.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F1113-11-35-13.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/1113-11-35-13.jpg?w=1200&ssl=1&quality=75"></div>
 
 多年来一直坚守传统制笠技艺的黎文绥艺人，至今仍孜孜不倦地制作竹圈、加工叶片。他家是当地率先将斗笠生产与体验旅游相结合的家庭之一。目前，他个人已有5款产品获得河内市四星级“OCOP”（一乡一品）认证。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F1413-11-37-5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/1413-11-37-5.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F1313-11-37-2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/1313-11-37-2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F1513-11-37-8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/1513-11-37-8.jpg?w=1200&ssl=1&quality=75"></div>
 
 在传承传统斗笠款式的同时，钟村村民还不断创新设计，推出融入花草图案及根据客户要求定制装饰图案的多种款式，进一步提升产品价值。因此，一顶手工斗笠既满足日常使用需求，也成为承载越南文化特色的纪念品。
 
 如今，钟村斗笠不仅畅销河内、会安、顺化等国内知名旅游目的地，还通过国际游客走进日本、韩国、法国和美国等市场。这些产品的广泛传播，进一步推动越南传统手工艺品走近世界各地的消费者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F1213-11-39-15.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/1213-11-39-15.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F1713-11-39-18.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/1713-11-39-18.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F1913-11-39-21.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/1913-11-39-21.jpg?w=1200&ssl=1&quality=75"></div>
 
 在不断拓展市场的同时，钟村也逐渐成为深受国内外游客和摄影师青睐的体验旅游目的地。在这里，游客不仅可以了解手工艺村的悠久历史，还能近距离观看斗笠制作的各道工序，聆听手工艺人讲述传统技艺背后的故事，并亲手尝试部分制作环节，完成属于自己的手工作品。
 
 黎文绥艺人介绍，年初至今，他家已接待逾1万人次国内外游客前来参观、了解和体验斗笠制作。每人只需5万越盾即可了解斗制作流程，并亲自参与部分制笠工序。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F2013-11-40-35.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/2013-11-40-35.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F2213-11-40-40.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/2213-11-40-40.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F13%2F2113-11-40-37.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/2113-11-40-37.jpg?w=1200&ssl=1&quality=75"></div>
 
 据竹藤斗笠合作社董事会主席谢秋香艺人介绍，当地制笠户正积极与各旅游机构对接，吸引游客来到村里，亲身体验斗笠制作过程。这一举措既有助于弘扬传统手工艺，也为村民创造了额外收入。
 
@@ -1624,7 +1642,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F24%2F624-7-53-37.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F29%2F529-7-44-35.png&q=75"></div><p align="center"><em>越南颁发首张加密资产交易平台许可证</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/29/529-7-44-35.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南颁发首张加密资产交易平台许可证</em></p>
 
 越南财政部已向Sacom加密资产交易平台股份公司（SCEX）颁发加密资产交易市场组织服务许可证，标志着越南加密资产市场试点工作迈出实质性一步。SCEX注册资本为10万亿越盾，获准开展涉及加密资产交易、自营、托管及发行的四大类业务。
 
@@ -1681,25 +1699,3 @@
 除数据保护要求外，关键基础设施运营机构还可能需要满足特定条件，以确保在云服务提供商发生故障时能够维持运营。这要求企业具备独立运行系统的能力，其中，本地基础设施可能发挥重要作用。（完）
 
 標籤：越南数字经济发展“令人惊叹”
-
-
----
-### 越南跻身数字竞争力和人工智能领域全球前50大经济体行列
-
-*2026-11-12 07:33｜vietnam.vnanet.vn*
-
-11月11日下午，越南科学技术部在河内举行越南在由瑞士的国际管理发展学院(IMD)发布的2026年《2026年世界数字竞争力及人工智能排名》（WDAIR 2026）中成绩公布仪式。
-
-越南政府副总理胡国勇出席仪式并发表指导性讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F11%2F111-21-56-6.jpg&q=75"></div>
-
-越南科学技术部科学技术战略学院副院长陈明新表示，在首次正式参加《2026年世界数字竞争力及人工智能排名》评估中，越南在70个经济体中排名第37位，得分78.09分，跻身全球前50大经济体之列。在东南亚地区，在接受评估的6个经济体（新加坡、马来西亚、泰国、越南、印度尼西亚和菲律宾）中，越南排名第3。这一积极成果体现了越南在落实越共中央政治局关于推进科技、创新和国家数字化转型突破发展的第57-NQ/TW号决议过程中取得的进展，尤其是在推进数字基础设施建设发展、数字化转型、技术成果转化以及治理方式转变等方面所作出的努力。 除综合排名外，越南在各分项指标中也取得了值得关注的成绩，其中，人工智能应用排名第13位，数字与人工智能治理排名第15位，效能排名第21位。这些成果表明，与其他参评经济体相比，越南在数字技术、人工智能应用和数字治理方面具有一定优势。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCFC6k9u4sUWlUS47M5adf8-mJs8xl986tqYwOzrqiD8kIbsCL8sunD1PCa1m-t2C%2Fvnanet_dpm-dung.jpg.avif&q=75"></div>
-
-越南政府副总理胡国勇出席仪式。图自越通社
-
-IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，该排名涵盖从世界各地区收集的数据和信息。据评价，与其他参评经济体相比，越南在数字技术、人工智能应用和数字治理方面具有一定优势。 越南政府副总理胡国勇在仪式上发表指导性讲话时强调，科技与创新已成为经济增长的关键动力；数字化转型正在改变治理、生产和服务提供方式；人工智能正为生产力、知识和创新能力的发展开辟新的空间。数字竞争力和人工智能能力是衡量各经济体把握机遇、适应变化和打造发展优势能力的重要参考依据。对越南而言，这既是重大发展机遇，也是亟待采取行动的紧迫要求。 胡国勇指出，充分认识这一发展趋势，越共中央政治局第57-NQ/TW号决议已将科技、创新和数字化转型确定为首要突破重点，提出到2030年越南数字竞争力和电子政府发展指数进入东南亚前三名、全球前50名，在人工智能研究与发展方面进入东南亚前三名的目标。这些目标要求越南坚持推进革新事业，切实提升自身能力和国家在全球价值链中的地位等。（完）
-
-標籤：越南跻身数字竞争力和人工智能领域全球前50大经济体行列

@@ -1,3 +1,67 @@
+### 适应人工智能发展 避免'掉队'
+
+*2026-12-29 11:32｜Nhan Dan Online*
+
+越南内务部副部长武战胜指出，人工智能、自动化和数字化转型正在改变技能需求、劳动生产率以及经济体竞争力。这要求创新人力资源开发政策，提升技能水平，促进可持续就业；同时确保各类劳动群体都有机会参与并享受发展成果。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD2WTqkiZ9usHVnqPiaNr0W2dVvx99LJmibsqv_Z0DDEiw/image.png.webp?w=1200&ssl=1&quality=75"></div>
+
+在劳动与人力资源开发领域，提升就业质量、劳动生产率、专业技能以及劳动者的适应能力正变得比以往任何时候都更为紧迫。
+
+在12月16日举行的2026年越南内务部与国际伙伴政策对话会上，越南内务部副部长武战胜表示，科学、技术、人工智能及数字化转型的快速发展正深刻改变着治理方式与就业结构。
+
+自动化重塑就业岗位 武战胜副部长指出，人工智能、自动化和数字化转型正在改变技能需求、劳动生产率以及经济体竞争力。这要求创新人力资源开发政策，提升技能水平，促进可持续就业；同时确保各类劳动群体都有机会参与并享受发展成果。
+
+在CareerViet针对82484名劳动者开展的“2026年最受青睐企业”调查中，70%的受访者已在工作中应用人工智能。人工智能正成为帮助企业弥补劳动力短缺的重要解决方案之一。
+
+针对342家企业的调查结果显示，27%的企业选择应用人工智能和自动化，以解决劳动力短缺问题。尽管69%的企业计划明年扩大招聘，仅4%的企业预计缩减或冻结招聘，但招聘趋势日趋审慎。
+
+然而，Anphabe发布的“2026年职场人与工作”调查结果显示，58%的劳动者自学并经常使用人工智能，但仅有13%的企业制定了正式的人工智能应用计划，仅4%的企业建立了规范的人机协同工作流程。Anphabe首席执行官阮清表示，未来的人才不再仅仅是人本身，而是人与机器的结合。 加强国际合作 从管理与品牌战略经验出发，Stamford Global Leadership Center创始人兼首席执行官陈慧芝认为，国际合作是越南走捷径的最好途径。与科技集团合作时需要同步推进师资培训、实习项目、在越设立研发与应用中心并承诺招聘越南人才。
+
+为形成实质性能力，所有合作项目都必须贴合越南实际情况。学员需要为企业、机构和地方开展实际项目，并通过产出结果进行评估。此外，还必须衡量培训后的实际成效。
+
+从品牌视角看，陈慧芝女士认为，人力资源也是国家品牌的一部分。长期以来，越南劳动力以勤奋和具有成本竞争力著称，但在人工智能时代，成本优势将逐渐减弱。越南需要重新定位：越南劳动者是聪明、适应力强、精通人工智能且值得信赖的。
+
+除了教授使用方法外，相关培训项目还必须帮助民众了解如何负责任地使用人工智能，并识别其带来的潜在风险。（完）
+
+標籤：人工智能、就业、数字化转型、自动化、第57号决议、劳动生产率、'人工智能、劳动生产率'
+
+
+---
+### 2026年越南全国34个地方已经部署电子商务管理数据系统【图表新闻】
+
+*2026-12-29 11:25｜Nhan Dan Online*
+
+根据2026年工作总结和2027年任务部署的报告，工贸部已将4500多万条工商业经济数据记录与国家数据中心实现同步；并在所有34个地方部署了电子商务管理数据系统。
+
+標籤：数据、电子商务、'数据、电子商务'
+
+
+---
+### 越南杂技节目赢得印度观众热烈欢迎
+
+*2026-12-29 09:24｜更新：2026-12-29 11:25｜Nhan Dan Online*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0gn6PMmCCjTs7oppOVQQA7HkO3i02eaoDnB-9VyY4dbg%2F01-6747.jpg.webp&q=75"></div>
+
+越南杂技艺术家首次参加2026年Rambo国际马戏节，并留下深刻印象。马戏节由印度最著名杂技团Rambo Circus在该国巡演期间于新德里及其他大城市举办。
+
+在Talkatora体育馆活动间隙接受越通社记者采访时，Rambo Circus第二代所有者苏吉特·迪利普肯定，越南代表出席是从未有过的事件。印度观众对来自越南的杂技节目给予特别热烈的感情，最明显的证明是，在海得拉巴、浦那、班加罗尔和新德里等大城市所有停靠点，通过观众在线调查和投票系统，越南艺术家组合均出色夺得第一名。
+
+印度观众确实非常喜爱越南艺术家。我们组织了扫码投票比赛，越南杂技艺术家组合在所有地点获得最高票数。在班加罗尔St John剧场，他们甚至获颁纪念奖杯。
+
+Rambo Circus第二代所有者苏吉特·迪利普
+
+越南艺术家黄德胜分享说：“这是我们第一次到印度演出并参加国际马戏节。真的非常意外，因为规模和观众数量如此之多。感谢印度人民给予越南艺术家很多感情”。
+
+从这一初步成功出发，苏吉特·迪利普表示希望与越方开展更紧密的合作，让印度艺术家赴越南与越南杂技艺术家交流、培训、锻炼技能，从而为参加更大国际杂技赛场做准备。
+
+Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个越南杂技团赴印度重点城市进行大规模巡演，推动这一特色艺术领域交流。（完）
+
+標籤：杂技、印度观众、Rambo国际马戏节、马戏节、'杂技、马戏节'
+
+
+---
 ### 2027年泰国出口增速或将放缓至6%~8%
 
 *2026-12-29 08:11｜更新：2026-12-29 08:40｜Nhan Dan Online*
@@ -41,58 +105,6 @@
 此外，党内政部门需提高研判预测能力，深思远虑，主动识别和防范各类不稳定风险，保障政治安全和人的安全，营造稳定、安全、廉洁且有利于发展的环境；同时加大科学技术应用和数字化转型力度，高效推进国家反腐败、反浪费、反消极现象数据库建设与运行。（完）
 
 標籤：越共中央书记处常务书记陈锦秀、党内政部门、2027年任务部署会议、越共十四大决议、'越共中央书记处常务书记陈锦秀、越共十四大决议'
-
-
----
-### 越南政府总理黎明兴结束出席湄公河—澜沧江合作第五次领导人会议之行【组图】
-
-*2026-12-28 22:53｜更新：2026-12-29 06:44｜Nhan Dan Online*
-
-12月28日下午，越南政府总理黎明兴离开中国广西壮族自治区桂林市，结束出席湄公河—澜沧江合作第五次领导人会议之行。
-
-標籤：政府总理、黎明兴、湄公河—澜沧江合作第五次领导人会议、中国广西、'政府总理、中国广西'
-
-
----
-### 中国专家高度评价越南政府总理黎明兴在湄澜合作领导人会议上的讲话
-
-*2026-12-28 22:34｜Nhan Dan Online*
-
-本月28日，湄公河—澜沧江合作第五次领导人会议在中国广西桂林举行。越南政府总理黎明兴应邀出席会议并发表重要讲话。会上，越南正式接任湄澜合作共同主席国。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV3sTxldS0z3ObHsybUfDPx4N6pSv0-KV9J62BFLnm9W-A%2F261228-thanh-han-binh.jpg.webp&q=75"></div>
-
-接受越南《人民报》驻华记者的专访时，中国浙江工业大学区域国别研究院执行院长、海南省社会科学院特聘研究员成汉平博士、教授对黎明兴总理在讲话中提出的三个战略方向给予高度评价。
-
-他表示，在第一个战略方向中，黎明兴总理提到了以科技创新为基础的发展新空间，这与中国和东盟共同确立的2027年为中国东盟人工智能年完全吻合。首先，在人工智能主导的新时代，只有科技创新才能带来新的增长点和发展空间。其次，在一个充满不确定的世界中，湄澜合作成员之间以及中国与东盟的合作比任何时候都显得重要，双方要确保产业链与供应链的安全与稳定，共同反对单边主义。
-
-成汉平认为，在第二个战略方向中提到了“以人民为中心、促进地方交流与合作”，这正是湄澜合作机制的底色。以人为本、民间交流，既可以突出这一机制的核心价值，也能使这一机制形成可持续的吸引力。越南提出邀请六国青年共同分享经验，培养他们的责任感，更是表明了越南从中扮演的重要作用以及为该机制所作出的重要贡献。第三个战略方向强调的是维护湄澜各国共同的家园，包括粮食安全、水资源安全以及预防自然灾害等，形成合力，有效应对气候变化，加强对资源的共同利用。
-
-有关本次会议的成果，成汉平谈到，首先，本次会议发表了《桂林宣言》以及七项倡议与合作计划，涵盖了许多当前面临挑战的领域。它表明，湄澜各成员国高度一致、高度团结，同时意识到面临的诸多严峻挑战，愿意在气候问题、清洁能源、人工智能、产供链安全等领域携手合作。
-
-第二，会议宣言中特别提到了打击跨境犯罪、打击电诈以及保护营商环境，这是这一地区面临的十分迫切的问题，它给无数家庭带来了巨大的经济损失，也给地区国家带来了国家形象上的负面冲击，现在必须由各国相互配合来共同有效应对，以挽回影响。
-
-第三，宣言中提到了产业链和供应链的合作以及碳减排努力，在世界单边主义日益盛行的背景下，发出了湄澜合作成员将会进一步加强合作的重要信号，是向世界发出的具有正能量的信号，必将成为一个合作的示范区域。
-
-对于越南正式接任湄澜合作共同主席国，成汉平表示，在2025年4月的越中联合声明中，双方同意“加强湄公河－澜沧江合作，支持办好湄澜合作第五次领导人会议，配合发挥好湄澜合作共同主席作用”。这次会议上，越方正式接任共同主席职务，发出了将会共同发挥好“主席”角色的重要政治信号。
-
-成汉平强调，越南和中国正值“湄澜合作2.0”起步，重点转向数字经济、绿色转型、AI、跨境执法等新领域之际担任共同主席，而中国和越南在产供链以及数字化转型方面都有着较大的优势，一定会发挥其各自优势，为各成员国带来更多的合作机会，真正做到普惠共荣。‌‌（完）
-
-標籤：中国、澜湄合作、越南接任澜湄合作共同主席国、成汉平教授、'中国、成汉平教授'
-
-
----
-### 2026年12月28日越南证券市场数据一览 【图表新闻】
-
-*2026-12-28 22:33｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4F5Sgk7fs7iikIealgYM84OnkxZ_19Con53bKXJHRoE_FxvHwkplSoISjD_SzM7s0%2Fchung-khoan28-12-26.jpg.webp&q=75"></div>
-
-2026年12月28日星期一 22:33
-
-根据越南证券交易所12月22日的第122/QĐ-SGDCKVN号决定，自2026年12月28日起，在河内证券交易所上交易的所有股票转移至胡志明市证券交易所。12月28日，胡志明市证券交易所的越南指数（VN-Index）收报1556.94点。
-
-標籤：越南证券市场、越南指数、'越南证券市场、越南指数'
 
 
 ---
@@ -161,6 +173,16 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F4yZlAlrMy2Gm6Qo2izIyx9kREVdR9JUWXkcP5chg7cxWuCwFr0yPE7M3z7jD99gC%2F01.jpg.avif&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持全国2026年党建组织工作总结暨2027年核心任务部署会议。</em></p>
 
 標籤：越共中央总书记、国家主席苏林、中央政策与战略部、国家自主战略、苏林、'越共中央总书记、苏林'
+
+
+---
+### 越南政府总理黎明兴结束出席湄公河—澜沧江合作第五次领导人会议之行【组图】
+
+*2026-12-28 22:53｜更新：2026-12-29 06:44｜Nhan Dan Online*
+
+12月28日下午，越南政府总理黎明兴离开中国广西壮族自治区桂林市，结束出席湄公河—澜沧江合作第五次领导人会议之行。
+
+標籤：政府总理、黎明兴、湄公河—澜沧江合作第五次领导人会议、中国广西、'政府总理、中国广西'
 
 
 ---
@@ -370,7 +392,7 @@
 
 *2026-12-28 22:32｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0Q45S1r3UUuFtD1YJk5vaeHkO3i02eaoDnB-9VyY4dbg%2F01-1060.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0Q45S1r3UUuFtD1YJk5vaeHkO3i02eaoDnB-9VyY4dbg/01-1060.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 针对美国对古巴哈瓦那港军事设施和海军造船厂发动袭击，12月28日，越南外交部发言人范秋姮明确表示：
 
@@ -459,30 +481,6 @@ IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物�
 谅山省在推进智慧口岸试点建设方案过程中采取的具体举措，是贯彻落实越共中央政治局2024年12月22日关于推动科技发展、创新和国家数字化转型实现突破的第57-NQ/TW号决议精神的生动体现。同时，这一新模式将为谅山省提升其在跨境物流与贸易网络中的地位奠定基础，为国家经济发展作出切实贡献。（完）
 
 標籤：''
-
-
----
-### 以色列友人高度评价胡志明主席的和平思想与历史遗产
-
-*2026-12-28 16:57｜更新：2026-12-28 17:55｜Nhan Dan Online*
-
-越南驻以色列大使馆12月27日举行纪录片《胡志明——构建和平文化之旅》展映活动并举办胡志明主席专题研讨会，旨在向以色列友人更广泛、深入地介绍越南人民敬爱的领袖胡志明主席的生平、革命事业、思想与文化遗产。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUIIDdblIQ4OQdM9p5aODhU5fTCobensoT1T62QOLpJvAf3a5DrTBbqXpCd19HMz4mF82gKRGwKB4Hg56Ot2W8qYwwyK3ZxBKHcvZp9WJUfdXOgp7dGgzDgtHy_743toWsUFQzLQJ-1k9cWo8dJMvyWn%2Fvnanet-potal-ban-be-israel-danh-gia-cao-tu-tuong-hoa-binh-va-di-san-cua-chu-tich-ho-chi-minh.jpg.webp&q=75"></div>
-
-据越通社驻特拉维夫记者报道，越南驻以色列大使阮奇山强调，胡志明主席不仅是越南民族的领袖，也是在世界争取民族独立、自由与和平斗争运动中具有深远影响的人物。他的一生与事业充分体现了渴望独立、人文精神、热爱和平以及尊重各民族的崇高情怀。本次活动有助于进一步增进越南与以色列两国人民之间的相互了解与友好情谊。
-
-该纪录片运用珍贵历史影像资料，生动刻画了越南争取民族独立的奋斗历程，突出展现了胡志明主席的和平思想、和睦精神与仁爱之心。影片强调，和平与民族独立、自决权以及相互尊重紧密相连。
-
-以色列共产党对外委员会主席丽姆·哈赞（Reem Hazan）高度评价胡志明主席是杰出的革命家、越南共产党和越南国家的缔造者，同时也是民族解放运动的导师。她强调，胡志明思想将民族解放与社会解放有机结合，创造性地将理论运用于越南革命实践。她认为，越南的历史充分证明，一个目标坚定、团结一心并获得国际支持的民族，完全能够化解力量对比上的不利条件，最终赢得胜利。
-
-以色列—越南友好协会主席埃亚尔·布维尔斯基（Eyal Buvilski）回顾了1946年夏天胡志明主席与以色列国父大卫·本-古里安在巴黎的历史性会晤。他由衷敬仰胡志明主席的人格风范和思想遗产，尤其钦佩他对和平的执着追求、友好宽容的精神以及“越南人的生命与法国人的生命同样宝贵”这一充满人道主义精神的深刻理念。
-
-在由阮奇山大使主持的研讨交流环节中，与会代表围绕和平、独立自主、国际团结思想以及胡志明遗产的时代价值展开深入探讨，一致强调对话、尊重差异以及各民族间合作的重要意义。
-
-此次活动是一次富有意义的文化外交实践，有助于向以色列友人宣传推广越南的国家形象、风土人情与历史文化，进一步密切两国间的友好联系。（完）
-
-標籤：以色列友人、胡志明主席、和平思想、历史遗产、'以色列友人、历史遗产'
 
 
 ---
@@ -682,11 +680,39 @@ IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物�
 
 
 ---
+### 中国专家高度评价越南政府总理黎明兴在湄澜合作领导人会议上的讲话
+
+*2026-12-28 22:34｜Nhan Dan Online*
+
+本月28日，湄公河—澜沧江合作第五次领导人会议在中国广西桂林举行。越南政府总理黎明兴应邀出席会议并发表重要讲话。会上，越南正式接任湄澜合作共同主席国。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV3sTxldS0z3ObHsybUfDPx4N6pSv0-KV9J62BFLnm9W-A%2F261228-thanh-han-binh.jpg.webp&q=75"></div>
+
+接受越南《人民报》驻华记者的专访时，中国浙江工业大学区域国别研究院执行院长、海南省社会科学院特聘研究员成汉平博士、教授对黎明兴总理在讲话中提出的三个战略方向给予高度评价。
+
+他表示，在第一个战略方向中，黎明兴总理提到了以科技创新为基础的发展新空间，这与中国和东盟共同确立的2027年为中国东盟人工智能年完全吻合。首先，在人工智能主导的新时代，只有科技创新才能带来新的增长点和发展空间。其次，在一个充满不确定的世界中，湄澜合作成员之间以及中国与东盟的合作比任何时候都显得重要，双方要确保产业链与供应链的安全与稳定，共同反对单边主义。
+
+成汉平认为，在第二个战略方向中提到了“以人民为中心、促进地方交流与合作”，这正是湄澜合作机制的底色。以人为本、民间交流，既可以突出这一机制的核心价值，也能使这一机制形成可持续的吸引力。越南提出邀请六国青年共同分享经验，培养他们的责任感，更是表明了越南从中扮演的重要作用以及为该机制所作出的重要贡献。第三个战略方向强调的是维护湄澜各国共同的家园，包括粮食安全、水资源安全以及预防自然灾害等，形成合力，有效应对气候变化，加强对资源的共同利用。
+
+有关本次会议的成果，成汉平谈到，首先，本次会议发表了《桂林宣言》以及七项倡议与合作计划，涵盖了许多当前面临挑战的领域。它表明，湄澜各成员国高度一致、高度团结，同时意识到面临的诸多严峻挑战，愿意在气候问题、清洁能源、人工智能、产供链安全等领域携手合作。
+
+第二，会议宣言中特别提到了打击跨境犯罪、打击电诈以及保护营商环境，这是这一地区面临的十分迫切的问题，它给无数家庭带来了巨大的经济损失，也给地区国家带来了国家形象上的负面冲击，现在必须由各国相互配合来共同有效应对，以挽回影响。
+
+第三，宣言中提到了产业链和供应链的合作以及碳减排努力，在世界单边主义日益盛行的背景下，发出了湄澜合作成员将会进一步加强合作的重要信号，是向世界发出的具有正能量的信号，必将成为一个合作的示范区域。
+
+对于越南正式接任湄澜合作共同主席国，成汉平表示，在2025年4月的越中联合声明中，双方同意“加强湄公河－澜沧江合作，支持办好湄澜合作第五次领导人会议，配合发挥好湄澜合作共同主席作用”。这次会议上，越方正式接任共同主席职务，发出了将会共同发挥好“主席”角色的重要政治信号。
+
+成汉平强调，越南和中国正值“湄澜合作2.0”起步，重点转向数字经济、绿色转型、AI、跨境执法等新领域之际担任共同主席，而中国和越南在产供链以及数字化转型方面都有着较大的优势，一定会发挥其各自优势，为各成员国带来更多的合作机会，真正做到普惠共荣。‌‌（完）
+
+標籤：中国、澜湄合作、越南接任澜湄合作共同主席国、成汉平教授、'中国、成汉平教授'
+
+
+---
 ### 2027年胡志明市力争引资45亿美元
 
 *2026-12-28 21:12｜更新：2026-12-28 22:32｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2yxQHTYtSzAzgz623L7Umrgek5wlpjwrbgIPy1rX8-wA%2F003a-1359.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2yxQHTYtSzAzgz623L7Umrgek5wlpjwrbgIPy1rX8-wA/003a-1359.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 12月28日，胡志明市各出口加工区与工业园区管理委员会（HEPZA）表示，该市设定了2027年各出口加工区和工业园区吸引投资约45亿美元、平均投资强度达每公顷800万至1000万美元的目标。胡志明市将优先吸引高科技项目，推动工业产业向绿色、智能和可持续方向重组升级。
 
@@ -708,7 +734,7 @@ IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物�
 
 *2026-12-28 19:21｜更新：2026-12-28 20:41｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi0KTDKTFDxsppYKJjlzYv369IJdjUHHmlQYVKCddkUNw%2Fnha-trang.jpg.webp&q=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi0KTDKTFDxsppYKJjlzYv369IJdjUHHmlQYVKCddkUNw/nha-trang.jpg.webp"></div>
 
 2026年即将收官，庆和省旅游业在游客接待量和旅游收入方面均取得令人瞩目的增长。旅游业不仅恢复了原有规模，还正朝着专业化方向转型，通过加快数字化转型、丰富旅游产品、提升目的地质量，进一步彰显其作为该省经济增长引擎的重要作用。
 
@@ -754,7 +780,7 @@ IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物�
 
 在达成建设和平、稳定与发展边境线共同目标的基础上，双方确立了常态化协作机制，每年轮流举行两次定期业务会谈；按季度开展双边联合巡逻及法律宣传普及活动；通过热线电话保持常态化联系，并在发生紧急事件时互派联络员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfKF8F7wAQv0LYdzjlG00IfyHkw0fd33IUahTxE1r12ZzIcsPlSEGrSMlwUdcqMQZiyhkzFUHi-xUS8Ca_Xebwge1dbY090kpjDDSB1I0LYj6x8o9PdOL0cJzkUi0Y35_LApPKwG7eyxHd4VRjfeStJ_wn4SI-4PaSTj-p5hNLuuT%2Fvnanet-potal-tang-cuong-hop-tac-xay-dung-bien-gioi-viet-nam-trung-quoc-hoa-binh-cung-phat-trien.jpg.avif&q=75"></div><p align="center"><em>会谈现场。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfKF8F7wAQv0LYdzjlG00IfyHkw0fd33IUahTxE1r12ZzIcsPlSEGrSMlwUdcqMQZiyhkzFUHi-xUS8Ca_Xebwge1dbY090kpjDDSB1I0LYj6x8o9PdOL0cJzkUi0Y35_LApPKwG7eyxHd4VRjfeStJ_wn4SI-4PaSTj-p5hNLuuT/vnanet-potal-tang-cuong-hop-tac-xay-dung-bien-gioi-viet-nam-trung-quoc-hoa-binh-cung-phat-trien.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>会谈现场。（图片来源：越通社）</em></p>
 
 双方一致同意加强信息交流，配合打击各类跨境违法犯罪行为，特别是毒品犯罪、人口贩运、走私、非法出入境及恐怖主义犯罪；相互支持应对疫情、自然灾害及突发灾难；大力推动科技进步在边境及口岸管理中的应用；在重大节庆期间加强文体交流活动，培育两国边境管理与防卫力量的团结与友谊。
 
@@ -774,7 +800,7 @@ IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物�
 
 越南巴刹—中国坝洒红河界河公路大桥合龙仪式12月28日在越南老街省巴刹乡隆重举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKJFvJwqYadx1JRvjDbPbfGiUXX_O_H2hCEXNU_xWzM8NK49MV6ss9dUJuCl0GcWbLdorsijH-yS2XSKRNo6MigDuGN-j96wOUUOKxiUgkiVTfxxVn-FHWy3d47FrS9cjDxcbx8JKZUqCEow_0szO7N%2F1798275848325-7585297570131467427-7585297570131467427-2c88f40f23d5a42b06108c5257b67fb9.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKJFvJwqYadx1JRvjDbPbfGiUXX_O_H2hCEXNU_xWzM8NK49MV6ss9dUJuCl0GcWbLdorsijH-yS2XSKRNo6MigDuGN-j96wOUUOKxiUgkiVTfxxVn-FHWy3d47FrS9cjDxcbx8JKZUqCEow_0szO7N/1798275848325-7585297570131467427-7585297570131467427-2c88f40f23d5a42b06108c5257b67fb9.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 该大桥项目由越南和中国政府于2023年12月12日签署相关协定和议定书，上述协定和议定书自2024年4月29日起生效。
 
@@ -798,7 +824,7 @@ IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物�
 
 以色列农业科技企业耐特菲姆（Netafim）正加快在越南转让现代耕作解决方案，应用数字技术和人工智能（AI），助力提高农产品产量和质量，增强越南农业应对日益复杂气候变化影响的能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUIIDdblIQ4OQdM9p5aODhU5ENo7XqJqHnqccF1KeGBJaxG5MP2HIEoGcbDLyHlULKk_p45pZeQ0e9J6E5ZwwUmqiWTU4CRK6ElpbxgrlceF-Q%2Fvnanet-potal-nong-dan-da-lat-nho-ung-dung-nong-nghiep-thong-minh.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUIIDdblIQ4OQdM9p5aODhU5ENo7XqJqHnqccF1KeGBJaxG5MP2HIEoGcbDLyHlULKk_p45pZeQ0e9J6E5ZwwUmqiWTU4CRK6ElpbxgrlceF-Q/vnanet-potal-nong-dan-da-lat-nho-ung-dung-nong-nghiep-thong-minh.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 据越通社报道，耐特菲姆公司亚太区（APAC）副总裁加尔·亚登（Gal Yarden）在接受越通社驻特拉维夫记者采访时表示，该公司自2001年起通过与康盛灌溉技术股份公司（KT-Irritech）的合作，开始向越南转让以色列农业技术。历经25年的发展，双方已逐步在全国范围内构建合作网络，将以色列的技术和农学经验与越南知识及实际耕作条件相结合。
 
@@ -826,131 +852,103 @@ IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物�
 
 在2026年第十一届大叻花节期间，环绕春香湖漫步一周，我更加真切地感受到这座“万花之城”的蓬勃生机。这里是大自然赋予秀丽风光和温和气候的土地，也是艺术创意的空间，更是一座天然的“大型影视拍摄基地”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW_S0Uajg76LqjHEsXV9owYkeQ7eLTZ5qgOcH71XJjh1u%2F2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW_S0Uajg76LqjHEsXV9owYkeQ7eLTZ5qgOcH71XJjh1u/2.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 2026年第十一届大叻花节期间，春香湖畔的文化艺术体验空间。（宝文 摄）
 
 大叻是鲜花之城、松林之城、雾霭之城，也是爱情的天堂。大叻人温和、优雅、热情好客。今天，漫步在花节期间的街头，往昔花季的记忆不禁涌上心头。从前，花农们在寒冷的晨雾中披星戴月、早起晚睡，精心守候，只为让一朵朵承载生计的鲜花恰逢节庆和春节如期绽放。渐渐地，河东、万成、泰番、多成、多善等传统花村相继形成，高科技花卉种植区也不断发展。“大叻花卉”品牌获得保护，声名远播，为美化从乡村到城市居民的生活增添了亮色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWyIRGbLxKaRQcmI7ktKmgw0eQ7eLTZ5qgOcH71XJjh1u%2F3.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWyIRGbLxKaRQcmI7ktKmgw0eQ7eLTZ5qgOcH71XJjh1u/3.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 大叻林园坊泰番花村的农户在收获季节绽放笑容。（宝文 摄）
 
 如今的大叻，花既是风景，也是生计，更是城市特色和文化标识。花卉所承载的非物质文化内涵，融入有形文化之中，成为音乐与诗歌的灵感源泉。有些地方让人铭记的是巍峨的山峦、奔流的河川、著名的旅游景点，或是某个历史里程碑、历史事件。而大叻似乎是因花而被人们铭记。因此，人们称它为“万花之城”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW_qVJ4GFwGpCISCPqFEnqvIeQ7eLTZ5qgOcH71XJjh1u%2F4.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW_qVJ4GFwGpCISCPqFEnqvIeQ7eLTZ5qgOcH71XJjh1u/4.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 大叻，往昔的樱花季。（宝文 摄）
 
 在大叻，岁月以花季为刻度。新春伊始，便是樱花季，粉中透紫的花朵魅力十足，吸引着八方游客纷至沓来。三四月间，蓝花楹为古老的街道换上新颜。深秋时节，肿柄菊染黄山坡和丘陵。初冬，珍珠相思依偎在飞瀑旁，粉红草铺展于草原和山坡之间······这些花卉是大自然的馈赠，无须人工栽培，也总会如期绽放。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2mMvB9Z2ihQ3u78sxEGBGgeQ7eLTZ5qgOcH71XJjh1u%2F5.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW2mMvB9Z2ihQ3u78sxEGBGgeQ7eLTZ5qgOcH71XJjh1u/5.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 一双双勤劳的双手，精心凝聚“土地之精华、天地之芬芳”，共同打造“万花之城大叻”品牌。（宝文 摄）
 
 还有另一类花，并非随着大自然的时令如期绽放，而是由人们亲手培育，在山坡上绵延的花园和一座座温室里常年盛开：玫瑰、菊花、康乃馨、百合、非洲菊、蝴蝶兰以及数百种其他花卉。大叻之所以被称为“万花之城”，正是因为如此：其中，“非物质”部分源自大自然，“物质”部分则凝聚着一代又一代高原花农的辛勤耕耘。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW3VkctZbdgNpE_qjYH63ZSoeQ7eLTZ5qgOcH71XJjh1u%2F6.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW3VkctZbdgNpE_qjYH63ZSoeQ7eLTZ5qgOcH71XJjh1u/6.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 花节期间的大叻高原城市韵律。（宝文 摄）
 
 往昔的花季绵延不绝。春香湖畔，不知从何处忽然传来一段旋律：“聆听暮色降临梦幻之城······”歌声悠扬，饱含深情。松树荫下，伴着大叻那令人怀念的缤纷花色，一位外国游客在石凳旁驻足休憩；湖畔的绿草坪上，一位年轻姑娘静静地坐着读书······
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWxDfKzfNGBRpvln2i68Ma3seQ7eLTZ5qgOcH71XJjh1u%2F7.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWxDfKzfNGBRpvln2i68Ma3seQ7eLTZ5qgOcH71XJjh1u/7.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 大叻花节期间，春香湖畔的傍晚。（宝文 摄）
 
 我依然缓步前行。这里是格贺族、占族的文化空间，回荡着竹筒琴T’rưng的悠扬旋律、锣铮声、笛声、鼓声和扇舞。这里也是小提琴、吉他等乐器交织的艺术空间。在高原清冷的阳光下，还能听到来自京北地区的连兄、连姐在这片绿色高原安家创业后带来的官贺民歌。正因如此，音乐家武铁才创作出《在高原聆听官贺曲》这首乐曲，以悠扬旋律抒发对这片红土地的深深眷恋。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW3yZvP_ndJ6ubP4cpSpaIvYeQ7eLTZ5qgOcH71XJjh1u%2F8.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW3yZvP_ndJ6ubP4cpSpaIvYeQ7eLTZ5qgOcH71XJjh1u/8.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 大叻花节期间，春香湖畔的文化艺术体验空间。（宝文 摄）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW8C3JqubmY_MXetSVvsLb9keQ7eLTZ5qgOcH71XJjh1u%2F9.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW8C3JqubmY_MXetSVvsLb9keQ7eLTZ5qgOcH71XJjh1u/9.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 大叻花节期间，春香湖畔响起官贺民歌。（宝文 摄）
 
 12月下旬，春香湖畔披上了花节的绚丽盛装。精心布置的花卉景观和微缩艺术景观，在青翠的松林、草木和高原城市特色建筑的映衬下竞相绽放。夕阳西斜，鸟儿在湖面上空翩翩飞翔，女士们身着缤纷花衣，盛装参加花节······高原城市车水马龙，游人如织。然而，这里也有宁静悠远、令人怀旧的空间。或许，正是大自然与文化的“美妙联姻”造就了大叻独特的城市风貌！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2V1ol5tXFHffP6QafuEkaQB%2F10.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2V1ol5tXFHffP6QafuEkaQB/10.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 花节期间的春香湖畔。（宝文 摄）
 
 20世纪初来到大叻的法国人曾赠予这座城市一句寓意深远的格言：“为一些人带来欢乐，为另一些人带来清凉”（Dat Aliis Laetitiam Aliis Temperiem）。来到大叻，似乎每个人都会不知不觉融入这里的生活方式。从漫步者的脚步节奏，到言谈举止，再到咖啡馆里的坐姿、招呼结账的方式，一切都显得从容而缓慢。慢，却不拖沓，这正是大叻人的独特之处。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2Vcq6Pv3esbPzkxLvT8dBWs%2F11.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2Vcq6Pv3esbPzkxLvT8dBWs/11.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 花节期间的高原城市之夜。（宝文 摄）
 
 游人依然络绎不绝地前往春香湖畔各处艺术花卉景观打卡。今年，花卉景观和微缩艺术景观分布在多个地点，串联成一条供市民和游客观赏的游览路线。每处景观都独具特色，将色彩、造型、材质与高原地区特色花卉品种巧妙结合。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2VkpO7TDRR6PxT9F2Vf6fH0%2F12.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2VkpO7TDRR6PxT9F2Vf6fH0/12.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 第十一届大叻花节期间，春香湖畔的微缩艺术景观。（宝文 摄）
 
 与往届花节不同的是，第十一届大叻花节的微缩艺术景观中增添了帆船、火龙果以及来自林同省蔚蓝海滨地区的各种“元素”；既有以花蜜精心酿制的蜂蜜罐，也有飞机腾空起飞的象征图案······这展现了这片汇聚高原、中游和沿海三大生态区域的土地充满希望的发展新征程，也体现了从莽莽群山、万花之城到蔚蓝海洋的无缝连接，共同奏响新发展征程上的“林同——绿色交响曲”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2Vsrt8-TLMTbAeDPYM-cMI-%2F13.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2Vsrt8-TLMTbAeDPYM-cMI-/13.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 春香湖畔展示的林同省特色产品象征元素。（宝文 摄）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2VusMX3bwEXvvBiB3Pa6ytL%2F14.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2VusMX3bwEXvvBiB3Pa6ytL/14.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 与往届花节不同的是，第十一届大叻花节的微缩艺术景观中增添了帆船、火龙果以及来自林同省蔚蓝海滨地区的各种“元素”（宝文 摄）
 
 在各个展区，鲜花被精心布置成层次丰富、造型柔美、优雅绚丽且令人印象深刻的艺术作品。粉、黄、紫、白等色彩交相辉映，营造出一个个引人入胜的观赏空间。每一处景观的背后，都凝聚着花农、花卉艺术家和生产单位的精心打造。从常见花卉到新品种，各类鲜花共同讲述着这片土地悠久的花卉种植传统，展现了鲜花如何成为当地生活、文化和城市特色的重要组成部分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2Vhd1LK2UN6OalP0WdfKXe3%2F16.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2Vhd1LK2UN6OalP0WdfKXe3/16.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 凝聚着大叻一个个花季精华的蜂蜜罐。（宝文 摄）
 
 大叻自古以来便是一座花园城市，花园与街巷交融相映。蜿蜒起伏的道路、环绕城区的片片花园，簇拥着一幢幢宁静安详的民居。加之清新宜人的气候，大叻农民的形象为这座高原山城增添了独特的色彩。同样是常年与草木田园为伴的农耕生活，但他们身上始终透着一份自在与从容，仿佛从未经历过辛劳。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2VnwqcPFn_BjXMwCowAGzrc%2F17.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2VnwqcPFn_BjXMwCowAGzrc/17.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 春香湖畔的艺术花卉空间。（宝文 摄）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2VgRW6XxgZLU7evsopCpqMK%2F18.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2VgRW6XxgZLU7evsopCpqMK/18.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 外国游客体验大叻花节。（宝文 摄）
 
 对许多人而言，只有在微凉的天气里品尝一杯咖啡，了解当地特色产品，聆听花卉种植业的故事，并与那些打造大叻—林同农产品品牌的人们交流，才能让大叻之行更加圆满。这些体验让旅游行程从欣赏自然风光延伸至探寻当地生活、文化和社区生计。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2UDtA8fUJSR4x6jt0xjMAwL%2F19.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2UDtA8fUJSR4x6jt0xjMAwL/19.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 2026年第十一届大叻花节以“大叻——花色与音乐的交响”为主题。或许，这一主题将“万花之城大叻”的品牌形象与联合国教科文组织创意音乐之城的主题相结合，同时将花节的“辐射范围”拓展至三大区域——莽莽群山、万花之城和蔚蓝海滨，共同奏响新发展征程上的“林同——绿色交响曲”。
 
 夕阳西下，春香湖呈现出温婉柔美的景致。花节期间，环湖漫步，邂逅缤纷花色与艺术情怀。花节落幕后，花卉景观或许会陆续撤去，但这座山城的“心脏”、松涛阵阵的林荫道路，以及漫步万花之城的悠然步履或许将永远留存在每个人的记忆中。（完）
 
 標籤：越南、大叻、大叻花节、春香湖、旅游目的地、'越南、旅游目的地'
-
-
----
-### 越南航空在2027年元旦假期增加胡志明市—奠边航线航班
-
-*2026-12-28 13:05｜Nhan Dan Online*
-
-为配合奠边省招商引资、发展旅游，特别是在该省举办迎接2027年新年樱花节系列活动期间，越南国家航空（Vietnam Airlines）决定于2027年1月1日增加胡志明市—奠边航线航班。
-
-此前，12月25日，越南国家航空驻奠边办事处代表通报，该航司将于2027年1月3日恢复胡志明市—奠边—河内—胡志明市环线航班，具体时刻如下：8时从新山一国际机场起飞，预计10时20分抵达奠边机场；
-
-随后，奠边—河内航段于11时起飞，12时抵达内排国际机场；12时40分从内排国际机场起飞，预计14时55分抵达新山一国际机场。
-
-12月26日，越航决定于2027年1月1日增开一班胡志明市—奠边航班，具体时刻为：预计8时从胡志明市起飞，10时20分抵达奠边机场。
-
-越南国家航空于2027年1月1日增开胡志明市—奠边航线航班是一项务实举措，体现了该航司与奠边省携手招商引资、吸引游客、发展旅游业的积极行动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fyIcV7yJyD9W5FV48hupAX%2F1-9741.jpg.avif&q=75"></div>
-
-奠边省已做好各项准备，迎接游客前来参观、体验樱花节。（黎兰 摄）
-
-据《人民报》此前报道，2027年1月1日至4日，奠边省将在花岛举办樱花节，推出多项丰富多彩的文化、体育和旅游体验活动。
-
-其中亮点包括2027年迎新系列活动、《前锋报》奠边探索马拉松赛，以及在奠边省芒丰社花岛举办的日本文化与美食体验活动。
-
-为欢迎游客到访奠边，1月1日，奠边省将举行迎接新年首个航班和首批新年游客的仪式。（完）
-
-標籤：奠边省、越南航空、樱花节、航班、新年游客、'奠边省、新年游客'
 
 
 ---
@@ -1280,27 +1278,69 @@ IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物�
 
 
 ---
-### 广治省加快山区风电开发 完善电力输送网络
+### 吸引外商直接投资流入边境地区
 
-*2026-12-28 16:41｜更新：2026-12-28 17:55｜Nhan Dan Online*
+*2026-12-13 11:10｜更新：2026-12-29 11:21｜Nhan Dan Online*
 
-广治省正加大能源项目招商引资力度，重点推动风电项目及配套输电基础设施向西南部山区布局，发挥当地风能资源优势。
+谅山省地处连接中国市场的战略要地。近年来该省致力于发展日益完善的物流基础设施和扩大工业发展空间，旨在吸引外商直接投资，成为有吸引力的投资目的地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUIIDdblIQ4OQdM9p5aODhU5Fh9lgqGblZWsXAWBZuGdPFjOU52T600jMKbYH1V1cVIbagaYrh6Hnm16osEFa4_xATVGR19Qpk6X6FsvKRhw8g%2Fvnanet-potal-tuyen-duong-ven-bien-tinh-quang-tri-tang-toc-ve-dich.jpg.webp&q=75"></div>
+为加强互联互通，为吸引外商直接投资企业创造机会，第六区海关分局将于11月25日举办2026年谅山省海关与外商直接投资企业对话及促进外商投资活动会议。这是宣传谅山省的潜力、优势，并拓展本省投资合作机遇的论坛。
 
-截至2026年底，全省已有24个风电项目投入商业运行，总装机容量超过1100兆瓦。另有12个项目获批投资主张，总装机容量979兆瓦；14个项目正在办理投资主张审批手续，总装机容量1203兆瓦。仅2026年12月，西南部山区向逢乡就有3个风电项目开工建设，总装机容量122兆瓦，投资总额逾4.66万亿越盾。
+根据政府总理于2026年9月25日签署的第1855/QD-TTg号决定，调整至2045年同登-谅山口岸经济区总体规划，旨在将该经济区发展成为越南北部中游地区和山区贸易、服务、旅游和工业中心，同时发挥着连接越南、东盟和中国的战略纽带作用。
 
-广治省力争到2030年实现风电规划装机容量4614兆瓦。根据调整后的《第八个电力发展规划》，该省已有30个风电项目、总装机容量2609兆瓦纳入规划，全省规划风电项目增至77个。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/VlLceSiARdqLReGx6aAaTRHqSNp1ZB-BtRkMhkjJzJAwrDC4Mohvvj7XpQFOYUUc/02-8471.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-在加快风电项目建设的同时，广治省正着力破解电力输送瓶颈，加快推进由越南电力集团（EVN）投资的老保—广治2号500千伏输变电工程群。该工程包括老保500千伏变电站及220千伏接入线路、老保至广治2号500千伏开关站输电线路，以及广治2号500千伏开关站及其接入线路。其中，老保变电站规模为2×900兆伏安，老保至广治2号开关站的500千伏输电线路全长约36公里。
+位于VSIP谅山工业园的劳保手套生产厂奠基仪式。（国达 摄）
 
-广治省人民委员会表示，该工程群属于国家重点工程和能源行业重点项目，对完善电力输送网络、提高全省电源项目的电力外送能力具有重要意义，计划于2027年第四季度建成投运。
+根据规划指南，工业园区和产业集群体系为投资者创造了巨大机遇。目前，VSIP谅山工业园已吸引9家企业登记投资，总面积约43公顷，其中4个项目已获得投资登记证书。
 
-广治省人民委员会副主席黎德进要求各厅局、地方政府、投资方及有关单位加快项目实施，主动协调解决投资手续、土地、补偿安置和征地拆迁等问题，及时排除困难，确保工程按期推进。
+9月25日，Fanya Safety （越南）公司举行了劳保手套工厂的奠基仪式，这是谅山省招商引资工作的重要里程碑。
 
-此前，向新220千伏变电站及其接入老保变电站的输电线路已于2021年9月投入运行，为丰辽、丰辉和丰源等风电项目输送电力提供了重要支撑。根据调整后的第八个电力发展规划，另有9个风电项目规划接入向新220千伏变电站。（完）
+此外，同彭工业区、那阳工业区、和乐工业区，以及确定开发友垄工业城市服务区，将继续扩大投资者的选择范围。
 
-標籤：广治省、越南风电、风电项目、长山山脉、向逢乡、老保500千伏输变电工程、第八个电力发展规划、'广治省、第八个电力发展规划'
+特别，确定在友宜和新清地区发展智慧口岸，以及新清内陆港项目的投资主张，为物流服务、仓储和货物转运的发展创造了条件。
+
+当工业用地、边境口岸和物流无缝连接时，谅山省就具备了吸引不仅服务于进出口活动，而且直接参与地区供应链的生产、加工和更深层次的环节等项目的有利条件。
+
+据谅山省委常委会委员、省人民委员会常务副主席丁友学介绍，此次会议是谅山省进一步介绍正在形成的新发展空间的机会。
+
+“区位和规划优势只有在转化为有利的投资环境、透明的手续和最大限度支持企业时才能真正发挥吸引力。我们认为本次会议是长期对接进程中的第一步，其中，海关部门将继续发挥其在手续改革、实现管理现代化、缩短通关时间和降低合规成本方面的作用；各厅局、部门和机构也协调合作，在项目实施过程中提供信息、指导政策、解决建议并为投资者提供支持”，谅山省人民委员会常务副主席表示。
+
+越共中央政治局于2026年6月8日颁布第10-NQ/TW号决议（由越共中央总书记、国家主席苏林签署），有望推动越南外商直接投资吸引理念实现根本转变，从“无条件引资”转向“有选择地引资”，以技术、创新、绿色发展以及与国内企业的联动能力为核心。对于谅山这类具有边境口岸经济优势的地方而言，这一方向意义重大，有助于推动当地从货物中转优势向工业、物流及高附加值服务业转型。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/VlLceSiARdqLReGx6aAaTRHqSNp1ZB-BtRkMhkjJzJDq9YxAmWNzp5xeEWpNMgN7/03-1301.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+谅山省领导会见中国企业代表团。（国达 摄）
+
+近年来，除了履行海关国家管理职能外，第六区域海关分局还积极协助企业办理进出口手续、促进贸易便利化、解决实际困难，为营造透明、稳定的投资环境作出贡献。主动组织面向外资企业的专题对话会，体现了该单位从管理思维向服务企业、携手发展理念的积极转变。
+
+为确保对话会取得务实成效，第六区域海关分局在接到省人民委员会领导的指示后，立即主动开展筹备工作。在分局领导直接指导下，各项组织工作按照不同任务组进行分工，明确具体职责和工作细节，并定期汇报进展。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/VlLceSiARdqLReGx6aAaTRHqSNp1ZB-BtRkMhkjJzJB4vqpmLzSVImWnZL9F9gaq/04-9388.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+2026年海关与企业对话会。（国达 摄）
+
+谅山省委委员、第六区域海关分局局长阮文环表示：“我们重点建立信息介绍体系，向参会企业全面介绍本省的发展潜力、优势和投资环境，力求内容通俗易懂、便于企业了解。同时，分局主动与省财政厅、省工贸厅以及同登—谅山口岸经济区管理委员会协调，根据当地投资环境、优惠政策、行政手续和外资项目目录，共同制定会议议程。”
+
+阮文环局长还指出，对话会的最大价值不仅在于介绍当地现有优势，更在于创造合作机会，为投资活动提供具体解决方案。通过面对面交流，企业能够反映在办理海关手续、开展进出口业务以及实施投资项目过程中遇到的困难；职能部门则可以进一步了解企业需求，及时提供指导，并在权限范围内解决相关问题。
+
+作为越南重要的陆路贸易门户，谅山正逐步建设口岸服务中心、物流中心和工业生产基地，开辟新的发展空间。此次对话会有望成为重要交流平台，进一步增强投资者信心，为边境贸易经济发展注入动力，助力当地实现稳定、长期的两位数增长目标。（完）
+
+標籤：外商直接投资、边境地区、谅山省、'外商直接投资、谅山省'
+
+
+---
+### 2026年12月28日越南证券市场数据一览 【图表新闻】
+
+*2026-12-28 22:33｜Nhan Dan Online*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4F5Sgk7fs7iikIealgYM84OnkxZ_19Con53bKXJHRoE_FxvHwkplSoISjD_SzM7s0%2Fchung-khoan28-12-26.jpg.webp&q=75"></div>
+
+2026年12月28日星期一 22:33
+
+根据越南证券交易所12月22日的第122/QĐ-SGDCKVN号决定，自2026年12月28日起，在河内证券交易所上交易的所有股票转移至胡志明市证券交易所。12月28日，胡志明市证券交易所的越南指数（VN-Index）收报1556.94点。
+
+標籤：越南证券市场、越南指数、'越南证券市场、越南指数'
 
 
 ---
@@ -1314,13 +1354,13 @@ IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物�
 
 谅山省科学技术厅厅长阮光辉在开幕致辞中表示，谅山省在农业、林业、药材、文化、旅游及特色产品等方面具有优势。推动创新创业是该省发挥内生动力、提升产品价值、创造更多就业机会并积极促进经济社会发展的务实举措。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FVlLceSiARdqLReGx6aAaTRHqSNp1ZB-BtRkMhkjJzJATnYI5jpe2qFdmSWzGCSSo%2F02-5476.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/VlLceSiARdqLReGx6aAaTRHqSNp1ZB-BtRkMhkjJzJATnYI5jpe2qFdmSWzGCSSo/02-5476.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 谅山省委委员、谅山省科技厅厅长阮光辉致开幕辞。（鸾黄 摄）
 
 经过一段时间的宣传发动和组织实施，大赛得到积极响应，共收到来自7个领域的50个项目和创意。参赛项目领域多样，紧贴实际生活和市场需求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FVlLceSiARdqLReGx6aAaTRHqSNp1ZB-BtRkMhkjJzJB3TBqruRwdWNmhunVtl3CD%2F03-934.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/VlLceSiARdqLReGx6aAaTRHqSNp1ZB-BtRkMhkjJzJB3TBqruRwdWNmhunVtl3CD/03-934.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 学生们参加大赛。（鸾黄 摄）
 
@@ -1328,7 +1368,7 @@ IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物�
 
 谅山省人民委员会副主席段青山在活动上发表指导性讲话向获奖作者和作者团队表示热烈祝贺，同时对科技厅成功组织此次比赛表示感谢和赞扬。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FVlLceSiARdqLReGx6aAaTRHqSNp1ZB-BtRkMhkjJzJC-EzG_XHVDememW4heWh4T%2F04-3615.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/VlLceSiARdqLReGx6aAaTRHqSNp1ZB-BtRkMhkjJzJC-EzG_XHVDememW4heWh4T/04-3615.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 谅山省委常委会委员、省人民委员会副主席段青山发表指导性讲话。（鸾黄 摄）
 
@@ -1336,7 +1376,7 @@ IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物�
 
 谅山省科学技术厅继续发挥其作为牵头机构的作用，领导和协调各项活动的实施，以支持创新型创业生态系统；研究和建议完善适当的支持机制和政策；加强创业咨询、项目孵化，促进创业项目与专家、市场及资金来源的对接，帮助项目逐步完善和发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FVlLceSiARdqLReGx6aAaTRHqSNp1ZB-BtRkMhkjJzJCJ3U16VldGoyUDaEKkB86i%2F05-8482.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/VlLceSiARdqLReGx6aAaTRHqSNp1ZB-BtRkMhkjJzJCJ3U16VldGoyUDaEKkB86i/05-8482.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 谅山省领导在总结仪式上颁发了一等奖。（鸾黄 摄）
 
@@ -1358,7 +1398,7 @@ IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物�
 
 会上，与会代表交流分享了天主教同胞开展爱国竞赛运动的经验，如开展“全民团结共建新农村和文明城市”运动；在天主教社区中发展新党员；以及发挥天主教党员在嘉平国际机场建设中的作用等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HCK5ifXJi5eCcmZRm8kl1zOukMfaQE6vaBsWsB8xm95S%2Fdsc6113.jpg.avif&q=75"></div><p align="center"><em>与会代表。（AT 摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HCK5ifXJi5eCcmZRm8kl1zOukMfaQE6vaBsWsB8xm95S/dsc6113.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>与会代表。（AT 摄）</em></p>
 
 在会议上，越南天主教团结中央委员会副主席阮文全对北宁市天主教同胞在党建和爱国竞赛运动中取得的积极成果给予肯定。他希望北宁市天主教社区中的优秀干部和党员继续树立榜样，积极鼓励天主教同胞遵守党的主张路线和国家的法律和政策，并积极参与党、政府和全民族团结的建设。
 
@@ -1401,32 +1441,6 @@ IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物�
 关心和保障各阶层人民的物质和精神生活；掌握生产经营、就业和人民生活情况；加强市场管理，稳定物价，确保商品和服务供求平衡；对辖区内交通秩序和交通安全工作负全面责任，确保春节期间不发生局部交通拥堵。（完）
 
 標籤：2027丁未春节、政府总理、黎明兴、第43/CT-TTg号指示、'2027丁未春节、第43/CT-TTg号指示'
-
-
----
-### 活力胡志明市——Vibrant Ho Chi Minh City 助力胡志明市品牌走向世界
-
-*2026-12-26 12:28｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFCX_N3S-NO2_rur0bLS0OzsNXwk0rqrrSiMpKMs_zgcfFxvHwkplSoISjD_SzM7s0%2Fat9-1-ok20261207001136.jpg.webp&q=75"></div>
-
-从美国纽约、澳大利亚墨尔本到德国柏林，胡志明市的形象亮相全球各大城市的LED大屏。“活力胡志明市”（Vibrant Ho Chi Minh City）宣传活动旨在推广旅游，传播一座现代、富有特色且融入国际的大都市形象。
-
-胡志明市文化与体育局代表在介绍自2026年11月20日起正式启动的该项宣传活动的意义时强调：“让胡志明市形象在纽约、墨尔本、柏林等国际大都市以及本市核心空间同步亮相，不仅是年底促进旅游消费的活动，更是胡志明市对外宣传与文化品牌推广战略中的具体举措。通过现代视觉语言和多触点传播方式，我们希望向国际友人介绍一个历史底蕴深厚、文化特色鲜明，同时又充满青春活力、富有创新精神和融入国际的胡志明市。”
-
-该活动通过户外数字广告（DOOH）及程序化户外数字广告（Programmatic DOOH）系统，在美国、澳大利亚和德国三大重点市场展开。
-
-在纽约，胡志明市形象在时报广场区域的百老汇广场（Broadway Plaza）LED大屏上展播。活动自2026年11月20日起持续6周，直至跨年夜，面向往来曼哈顿中心的庞大人流，包括国际游客以及在美生活、学习的越南侨胞和留学生。
-
-在澳大利亚墨尔本，活动自2026年11月20日起持续4周，在中央商务区（CBD）及通往墨尔本机场沿线的三个重点位置的LED屏幕上投放，同步触达市中心游客、航空口岸旅客以及计划返乡迎接2027年丁未春节的旅澳越南侨胞。
-
-在德国柏林，活动在波茨坦广场和亚历山大广场两大旅游中心半径2公里范围内的公交车站共布设99块LED屏幕，自2026年11月20日起持续投放4周。
-
-据胡志明市文化与体育局介绍，除海外宣传外，该活动还在市内新山一国际机场、阮惠步行街等重要地点的LED屏幕系统上同步播出，旨在建立起国际传播与游客实际体验之间的联系。
-
-下一阶段，胡志明市文化与体育局将继续将该宣传活动与年底一系列特色文化、艺术、体育和节庆活动相结合，把LED屏幕上的视觉印象转化为游客到访胡志明市的真实、难忘体验，助力本市文化旅游品牌进一步走近国际公众，为年底旅游旺季及今后几年进一步提升目的地吸引力注入新动力。
-
-標籤：胡志明市、旅游、时报广场、澳大利亚、'胡志明市、澳大利亚'
 
 
 ---

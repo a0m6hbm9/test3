@@ -1,8 +1,38 @@
+### 'Loved by everyone': Jarman Impey to be remembered as one of the best
+
+*2026-12-29 04:38｜Marnie Vinall*
+
+Aboriginal and Torres Strait Islander readers are advised that this article contains the name and image of a person who is believed to have died. The Hawthorn and wider AFL community mourns Jarman Impey, a beloved player to many who will be remembered as a great human.
+
+標籤：Sport、AFL
+
+
+---
+### Former footballer charged over alleged one-punch attack
+
+*2026-12-29 04:17*
+
+A man in his 50s remains in a critical condition in hospital, two days after an alleged one-punch assault outside Si Paradiso along Perth's Beaufort Street entertainment strip.
+
+標籤：Assault、Crime、Accidents and Emergency Incidents
+
+
+---
+### Experts say US photos of Cuba weapons looked like a 'garage experiment'
+
+*2026-12-29 04:13｜Annika Burgess*
+
+Defence experts say the Cuban drones, shown in images shared by the White House, appear rudimentary and short-range.
+
+標籤：Unrest, Conflict and War
+
+
+---
 ### Nathan Tinkler returns to coal industry, takes over mine with $315m debt
 
 *2026-12-29 03:58｜Alex Turner-Cohen*
 
-Former Newcastle mining magnate Nathan Tinkler is back in the coal bushiness following his shock takeover of an insolvent Hunter Valley mine.
+The former Newcastle mining magnate is back in the coal business following his shock takeover of an insolvent Hunter Valley mine.
 
 標籤：Coal、Mining and Metals Industry
 
@@ -215,33 +245,3 @@ At a remote cattle station in WA's Kimberley region, William Upchurch stumbled u
 A woman who left her "coercive and controlling" partner has lifted the lid on what it is like to access NSW's overwhelmed domestic violence services.
 
 標籤：Domestic Violence、State and Territory Government
-
-
----
-### Scientists rush to protect endangered frogs isolated on mountains
-
-*2026-12-28 21:06｜Rosanne Maloney*
-
-Scattered across the tips of Far North Queensland's tallest mountains live rare frog species that scientists are hoping to protect.
-
-標籤：Conservation、Amphibians、Endangered and Protected Species、Scientific Research、Environmental Management、Environmental Impacts、Climate Change、Mountains
-
-
----
-### Heatwave warning for Queensland as more rain on way for far north
-
-*2026-12-28 20:52｜Hannah Walsh and Dan McCray*
-
-More rain is on the way for Far North Queensland as a tropical low tracks inland, while the bureau issues a severe heatwave poses a potential health risk for the rest of the state.
-
-標籤：Weather、Public Emergencies
-
-
----
-### Remote school withdraws only teacher before end of term, forcing early closure
-
-*2026-12-28 20:40｜Jane Bardon*
-
-Catholic Education says it removed the teacher from Woodycupaldiya over flooding concerns, as community members warn the move could negatively impact children's education.
-
-標籤：Teachers、Rural and Remote Communities、Indigenous Australians、Educational Institutions
