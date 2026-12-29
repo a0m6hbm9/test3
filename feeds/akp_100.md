@@ -248,11 +248,11 @@
 
 汪文斌大使祝贺柬埔寨排雷事业取得显著成效。他强调，排雷合作是柬中务实合作的重要优先领域。中方将继续支持柬埔寨排雷事业，助力拯救生命、改善人民生活条件。双方并计划于2026年开展联合实地考察，推进相关项目落实。
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/12/1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cloud.vdootech.com/cn/February/12/1.jpg"></div>
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/12/2.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/12/3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cloud.vdootech.com/cn/February/12/3.jpg"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -272,19 +272,19 @@
 
 *2026-04-01｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_21.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cloud.vdootech.com/cn/2026/Aprial/1/M_21.jpg"></div>
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_22.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_23.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cloud.vdootech.com/cn/2026/Aprial/1/M_23.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_24.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cloud.vdootech.com/cn/2026/Aprial/1/M_24.jpg"></div>
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_25.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_26.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_27.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cloud.vdootech.com/cn/2026/Aprial/1/M_27.jpg"></div>
 
 柬埔寨首相于年4月1日上午在和平大厦会见亚洲基础设施投资银行（AIIB）行长兼董事会主席邹加怡，双方进行了礼节性拜会并就相关工作交换意见。
 
@@ -304,7 +304,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_4.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cloud.vdootech.com/cn/February/27/f_5_5.jpg"></div>
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_6.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -344,7 +344,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_8.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_9.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cloud.vdootech.com/cn/2026/March/2/M_9.jpg"></div>
 
 今日上午，柬埔寨代国家元首洪森亲王在金边团结大楼会见法语国家国际组织（OIF）秘书长路易丝·穆希基瓦博（Louise Mushikiwabo）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
@@ -356,17 +356,17 @@
 
 *2026-03-02｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_10.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cloud.vdootech.com/cn/2026/March/2/M_10.jpg"></div>
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_11.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_12.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cloud.vdootech.com/cn/2026/March/2/M_12.jpg"></div>
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_13.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_14.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cloud.vdootech.com/cn/2026/March/2/M_14.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_15.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cloud.vdootech.com/cn/2026/March/2/M_15.jpg"></div>
 
 今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
@@ -404,17 +404,17 @@
 
 *2026-02-18｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cloud.vdootech.com/cn/February/18/v2.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cloud.vdootech.com/cn/February/18/v4.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v6.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cloud.vdootech.com/cn/February/18/v6.jpg"></div>
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v7.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v8.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v9.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cloud.vdootech.com/cn/February/18/v9.jpg"></div>
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v10.jpg?w=800&ssl=1&quality=75"></div>
 

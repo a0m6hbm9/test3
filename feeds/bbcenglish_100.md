@@ -222,11 +222,11 @@ The six-month-old puppy has been spotted travelling with Pope Leo after being gi
 
 
 ---
-### Co-op ram-raid gang sentenced for shop attacks
+### Childhood neighbours from Fife reunite by 'sheer chance' as England shinty captains
 
-*2026-12-29 15:14*
+*2026-12-29 22:49*
 
-More than £50,000 was stolen from different stores between January and March 2025, a court hears.
+Rosie Mulligan and Alistair Abbott played the traditional Scottish sport as children - now they're helping to grow the game down south.
 
 
 ---
@@ -254,8 +254,24 @@ RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collec
 
 
 ---
+### Leeds in dreamland as Farke 'inspired' by 'massive club'
+
+*2026-12-29 23:12*
+
+Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.
+
+
+---
 ### Fleming is a coach, not a magician - he needs time to fix England's top seven
 
 *2026-12-29 19:13*
 
 There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.
+
+
+---
+### Five star Leeds thrash Hull to move into top four
+
+*2026-12-29 22:29*
+
+Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.

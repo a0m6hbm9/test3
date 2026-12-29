@@ -142,7 +142,7 @@ The Tangkhul Naga community in Manipur has alleged that the Naga men's vehicles 
 
 *2026-12-29 06:24*
 
-Rescuers are searching for several missing after an an apartment building in Leverkusen collapsed, killing at least two. The armed forces commissioner says Germany's military is still too weak. DW has more.
+Rescuers are searching for several missing after an an apartment building in Leverkusen collapsed, killing at least two. The armed forces commissioner says Germany's military is still too weak.
 
 標籤：News
 

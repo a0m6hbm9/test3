@@ -1,3 +1,11 @@
+### Woolworths 受網絡攻擊導致人面識別系統試行計劃受阻
+
+*2026-12-30 10:07*
+
+超市巨頭Woolworths 近期遭受網絡襲擊, 除了影響不少客戶之外，該公司剛剛開始試行的人面識別系統的計劃，亦要被逼暫停，直到該公司的電腦中央系統恢復為止。 #sbsaudiopodcast
+
+
+---
 ### 識加數又懂概率？長頸鹿的數學天份或超乎想像
 
 *2026-12-30 09:33*
@@ -387,11 +395,3 @@ Pantone 公布 2027 年代表色「水漾藍 (Aqua Splash)」，象徵科技、�
 *2026-12-23 09:00*
 
 近日澳元兌美元一度跌穿 64 美仙。澳美息差、本地樓市，以及中國經濟和鐵礦石需求，如何影響澳元？未來半年，匯價可能在哪個區間上落？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### Bonus Practice: #125 Returning or exchanging an item (Med) - 【SBS學英語】重溫 125 集：點樣退款、換貨
-
-*2026-12-23 07:00*
-
-Practise speaking the dialogue from episode #125 Returning or exchanging an item. - 讓我們一同練習上星期在第 125 集學會的詞彙。 Find the full episode, learning notes and more free resources at SBS Learn English . #sbsaudiopodcast #sbslearnenglish - #sbsaudiopodcast #sbscantonese #cantonese # #sbslearnenglish

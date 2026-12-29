@@ -1,3 +1,11 @@
+### Woolworths 受網絡攻擊導致人面識別系統試行計劃受阻
+
+*2026-12-30 10:07*
+
+超市巨頭Woolworths 近期遭受網絡襲擊, 除了影響不少客戶之外，該公司剛剛開始試行的人面識別系統的計劃，亦要被逼暫停，直到該公司的電腦中央系統恢復為止。 #sbsaudiopodcast
+
+
+---
 ### 識加數又懂概率？長頸鹿的數學天份或超乎想像
 
 *2026-12-30 09:33*
@@ -787,11 +795,3 @@ Woolworths 上周遭網絡攻擊後，網購及送貨服務預計延至 2027 年
 *2026-12-16 16:37*
 
 Koveve and her daughter narrowly missed the moment gunfire shattered so many lives in the 2025 Bondi terror attack. Still haunted by the horror of that day, she draws strength and hope from her Jewish faith and Cook Islands heritage. - 2025 年邦迪恐襲中，Koveve 與女兒幸運地避過那場摧毀無數人生命的槍擊悲劇。當日的恐怖經歷，至今仍揮之不去，但她從猶太教信仰及庫克群島文化根源中汲取力量，尋找希望。 #sbsaudiopodcast, #sbsexamines, #ourpacific - #sbsaudiopodcast #cantonese #sbscantonese #sbsexamines
-
-
----
-### 【簡單煎出餐廳風味】黑椒紐約牛扒
-
-*2026-12-16 16:35*
-
-黑椒紐約牛扒以肉味濃郁的紐約客牛扒為主角，煎至表面焦香，鎖住肉汁，再配上香濃微辣的黑椒醬汁。 #sbsaudiopodcast #sbscantonese #cantonese

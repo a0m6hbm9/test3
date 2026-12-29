@@ -8,11 +8,11 @@ By simply visiting fashion magazine website Grazia, iPhone users with old softwa
 
 
 ---
-### Live: Black Caps seeking early wickets to set up MCG chase
+### Live: Horror start for Aussies as Black Caps strike immediately with new ball
 
 *2026-12-29 22:31｜Andrew McGarry and Henry Hanson*
 
-It is day five at the MCG and all three results are possible as New Zealand seeks early Australian wickets to set up a chase. Follow live.
+Josh Inglis is out LBW in the third over of the day as the Black Caps look to set up a chase on day five at the MCG. Follow live.
 
 標籤：Cricket、Sport
 
@@ -68,7 +68,7 @@ People across the Northern Territory are waiting long periods for ultrasounds ev
 
 
 ---
-### Two major SA fires and 14 small outbreaks contained by CFS crews
+### Two major SA fires and a dozen small outbreaks contained by CFS crews
 
 *2026-12-29 20:52｜Matthew Ward Agius*
 

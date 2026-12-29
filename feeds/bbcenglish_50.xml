@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T22:29:51+00:00</updated>
+  <updated>2026-12-29T23:12:26+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -291,14 +291,14 @@
     <published>2026-12-29T11:19:52+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o</id>
-    <title>Co-op ram-raid gang sentenced for shop attacks</title>
-    <updated>2026-12-29T15:14:44+00:00</updated>
-    <content type="html"><![CDATA[<p>More than £50,000 was stolen from different stores between January and March 2025, a court hears.
+    <id>https://www.bbc.co.uk/news/articles/cjx2rvxr6969o</id>
+    <title>Childhood neighbours from Fife reunite by 'sheer chance' as England shinty captains</title>
+    <updated>2026-12-29T22:49:40+00:00</updated>
+    <content type="html"><![CDATA[<p>Rosie Mulligan and Alistair Abbott played the traditional Scottish sport as children - now they're helping to grow the game down south.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o"/>
-    <summary>More than £50,000 was stolen from different stores between January and March 2025, a court hears.</summary>
-    <published>2026-12-29T15:14:44+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cjx2rvxr6969o"/>
+    <summary>Rosie Mulligan and Alistair Abbott played the traditional Scottish sport as children - now they're helping to grow the game down south.</summary>
+    <published>2026-12-29T22:49:40+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckvgg58j8rxqo</id>
@@ -331,6 +331,16 @@
     <published>2026-12-23T00:52:55+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo</id>
+    <title>Leeds in dreamland as Farke 'inspired' by 'massive club'</title>
+    <updated>2026-12-29T23:12:26+00:00</updated>
+    <content type="html"><![CDATA[<p>Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo"/>
+    <summary>Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.</summary>
+    <published>2026-12-29T23:12:26+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo</id>
     <title>Fleming is a coach, not a magician - he needs time to fix England's top seven</title>
     <updated>2026-12-29T19:13:29+00:00</updated>
@@ -339,5 +349,15 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo"/>
     <summary>There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.</summary>
     <published>2026-12-29T19:13:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo</id>
+    <title>Five star Leeds thrash Hull to move into top four</title>
+    <updated>2026-12-29T22:29:08+00:00</updated>
+    <content type="html"><![CDATA[<p>Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo"/>
+    <summary>Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.</summary>
+    <published>2026-12-29T22:29:08+00:00</published>
   </entry>
 </feed>

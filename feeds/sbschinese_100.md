@@ -172,7 +172,7 @@ Cherrie 航空公司行政總裁梅伊 (David May) 今年 10 月表示，公司�
 
 Published 28 December 2026 6:00 pm
 
-Updated 1 day ago, 10:18 pm
+Updated 2 days ago, 10:18 pm
 
 澳洲廣播公司 (ABC) 報道，中國企業嵐橋集團 (Landbridge) 已向設於美國華盛頓的國際投資爭端解決中心 (ICSID) 提出仲裁申請，指控澳洲政府違反國際規則。
 
@@ -202,7 +202,7 @@ ABC 取得文件顯示，國際投資爭端解決中心已正式受理案件，�
 
 Published 27 December 2026 11:27 am
 
-Updated 2 days ago, 10:08 am
+Updated 28 December 2026 10:08 am
 
 芬蘭周五表示，兩日前在該國領空擊落的飛行物，「極有可能」是俄羅斯巡航導彈。這是俄烏戰事爆發以來，北歐及波羅的海地區首宗有報告同類攔截事件。
 
@@ -249,34 +249,6 @@ Updated 2 days ago, 10:08 am
 芬蘭東部與俄羅斯接壤，兩國邊境長達 1,340 公里。為應對俄羅斯全面入侵烏克蘭，芬蘭於 2023 年加入北大西洋公約組織 (NATO)，結束維持數十年、歷經冷戰時期的中立政策。
 
 呂特表示，北約與成員國芬蘭堅定團結一致，並將繼續加強北約東翼的防禦能力。
-
-
----
-### 新加坡保健系統遭非法登入 三度受襲料110萬人資料被存取
-
-*2026-12-25 16:03*
-
-新加坡國立保健集團 (NHG Health) 客戶關係管理系統，發現於今年 8 月及 9 月遭未經授權登入，約 110 萬名居民的個人資料被未經授權存取。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F05%2F68%2Febbabaf4434d800d80ff4b12d5cf%2Fpexels-shkrabaanthony-5475779.jpg&q=75"></div>
-
-新加坡國立保健集團 (NHG Health) 客戶關係管理系統遭黑客三度非法入侵。 Credit: Pexels/Antoni Shkraba
-
-Published 25 December 2026 4:03 pm
-
-Updated 25 December 2026 11:07 pm
-
-2026 年 12 月 22 日進行例行檢查時，發現異常，追查後確認系統於 8 月及 9 月期間，三度遭非法登入。
-
-保健衛生部長王乙康在社交媒體上發文，訊息技術機構過去星期二 (12 月 22 日) 發現事件，相信是黑客利用外部廠商提供的顧客滿意度調查程式漏洞，入侵託管於外部雲端的客戶關係管理系統 (CRM)。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F8d%2F4c%2Fbf136cfe456790732f232213ef4b%2F20180612001349257843-original.jpg&q=75"></div><p align="center"><em>SINGAPORE USA NORTH KOREA SUMMIT</em></p>
-
-2018 年新加坡時任外長維文 (左) 在新加坡濱海藝術中心附近，與北韓領袖金正恩 (中) 及新加坡時任教育部長王乙康 (右) 合照。 Source: AAP / EPA
-
-王乙康指出，可能是一宗運用 AI 工具尋找漏洞的「機會主義網絡攻擊」。估計洩露的個人資料，包括：姓名、聯絡方式、身份證號碼、年齡及疾病等相關資料。藥物使用記錄、住院記錄、詳細診斷資料等，以及財務資料相信未有受影響。
-
-而截至目前為止，有關方面未收到任何勒索要求。
 
 
 ---
@@ -545,6 +517,34 @@ Updated 2 days ago, 11:39 am
 目前國家殘疾保險署已對每宗付款申請，進行風險評估，每日審查超過 70 萬宗申索，以識別及阻止涉嫌詐騙或不符合規定的申請。
 
 政府表示，加強監管及打擊詐騙目的，是防止不法人士利用國家殘障保險計劃牟利，確保計劃資金能夠用於真正有需要的殘疾人士，保障他們獲得日常生活及必要支援的權利。
+
+
+---
+### 新加坡保健系統遭非法登入 三度受襲料110萬人資料被存取
+
+*2026-12-25 16:03*
+
+新加坡國立保健集團 (NHG Health) 客戶關係管理系統，發現於今年 8 月及 9 月遭未經授權登入，約 110 萬名居民的個人資料被未經授權存取。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F05%2F68%2Febbabaf4434d800d80ff4b12d5cf%2Fpexels-shkrabaanthony-5475779.jpg&q=75"></div>
+
+新加坡國立保健集團 (NHG Health) 客戶關係管理系統遭黑客三度非法入侵。 Credit: Pexels/Antoni Shkraba
+
+Published 25 December 2026 4:03 pm
+
+Updated 25 December 2026 11:07 pm
+
+2026 年 12 月 22 日進行例行檢查時，發現異常，追查後確認系統於 8 月及 9 月期間，三度遭非法登入。
+
+保健衛生部長王乙康在社交媒體上發文，訊息技術機構過去星期二 (12 月 22 日) 發現事件，相信是黑客利用外部廠商提供的顧客滿意度調查程式漏洞，入侵託管於外部雲端的客戶關係管理系統 (CRM)。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F8d%2F4c%2Fbf136cfe456790732f232213ef4b%2F20180612001349257843-original.jpg&q=75"></div><p align="center"><em>SINGAPORE USA NORTH KOREA SUMMIT</em></p>
+
+2018 年新加坡時任外長維文 (左) 在新加坡濱海藝術中心附近，與北韓領袖金正恩 (中) 及新加坡時任教育部長王乙康 (右) 合照。 Source: AAP / EPA
+
+王乙康指出，可能是一宗運用 AI 工具尋找漏洞的「機會主義網絡攻擊」。估計洩露的個人資料，包括：姓名、聯絡方式、身份證號碼、年齡及疾病等相關資料。藥物使用記錄、住院記錄、詳細診斷資料等，以及財務資料相信未有受影響。
+
+而截至目前為止，有關方面未收到任何勒索要求。
 
 
 ---
@@ -1102,7 +1102,7 @@ By Niv Sadrolodabaee
 
 Published 27 December 2026 1:10 pm
 
-Updated 2 days ago, 9:59 am
+Updated 28 December 2026 9:59 am
 
 澳洲今個風季首個熱帶氣旋即將形成，預料將登陸沿岸地區，當局呼籲居民做好防範措施。
 
@@ -1142,7 +1142,7 @@ Updated 2 days ago, 9:59 am
 
 Published 27 December 2026 12:31 pm
 
-Updated 2 days ago, 10:13 am
+Updated 28 December 2026 10:13 am
 
 澳洲一名博士研究生可能發現至今最有力的暗星系 (Dark Galaxy) 候選天體之一。暗星系是一種神秘星系，據推測幾乎不含任何恆星。
 
@@ -1255,48 +1255,6 @@ Supré 已將這次黑客入侵事件通報澳洲資訊專員辦公室 (Office o
 Supré 於 1984 年在雪梨創立，澳洲全國各地設有數十間門市。品牌於 2013 年被 Cotton On 集團收購。
 
 兩宗事件是自 12 月以來，澳洲多個知名品牌接連遭受網絡攻擊的其中兩宗，反映近期針對企業的網絡攻擊事件持續增加。
-
-
----
-### 天氣變幻莫測 雪梨至荷巴特帆船大賽熱門船隊面臨考驗
-
-*2026-12-26 12:54*
-
-「雪梨至荷巴特帆船大賽」(Sydney to Hobart Yacht Race) 今日舉行，風向轉變可能為賽事增添變數，令部份奪冠熱門船隊面臨嚴峻考驗。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F50%2F88%2F20997ecf4d04b3acd5f59bc4bafe%2F20261225114814648666-original.jpg&q=75"></div><p align="center"><em>A person wearing a transparent rain poncho holds a purple umbrella while photographing rough seas from a waterfront lookout under dark, stormy skies.</em></p>
-
-雪梨剛經歷有紀錄以來，風勢最強勁的聖誕節。 Source: AAP / Christian Gillies
-
-Published 26 December 2026 12:54 pm
-
-Updated 26 December 2026 5:40 pm
-
-在雪梨經歷有紀錄以來風勢最強的聖誕節後，參加「雪梨至荷巴特帆船大賽」(Sydney to Hobart Yacht Race) 船隊嚴陣以待，準備應對難以預測的天氣。
-
-聖誕節當天，雪梨不但受強風吹襲，雨量亦創下 1887 年以來最高的聖誕節紀錄。雪梨港錄得 48 海里的陣風，機場風速達 51 海里。
-
-雖然聖誕節當天，大賽起點一帶受惡劣天氣影響，但主辦單位已向參賽的 92 艘船隊表示，最惡劣的天氣已過去。不過南下航程的天氣預報顯示，船隊將面對嚴峻考驗。
-
-預計強風吹襲過後，海面波濤洶湧。賽事初期，東北風將逐漸減弱，其後風勢進一步放緩，可能拖慢船隊駛向終點的速度。
-
-對於四艘角逐冠軍的「超級大帆船」(supermaxis)，多變的天氣可能徹底改變競爭形勢。
-
-奪冠熱門船隊「Tribeca Loyal」及「InfoTrack」可能因強風及海面狀況而處於劣勢，反而對手「Palm Beach XI」及被視為黑馬的「Wild Thing 100」有機會佔據上風。
-
-「Tribeca Loyal」船長貝爾 (Anthony Bell) 表示，天氣不穩將令賽事結果充滿變數。他說：「這場比賽沒有絕對的熱門船隊。」
-
-「所有駕駛超級大帆船隊伍，曾被視為奪冠熱門，但亦有失利經歷。天氣因素影響很大，而各支隊伍都有競爭實力。」
-
-貝爾又表示：「這就像一場頂尖對決，你希望所有對手都發揮最佳水平，而這場比賽確實有這種感覺。」
-
-天氣變化多端，將令船上領航員 (navigator) 角色變得格外重要。貝爾對於奧運金牌得主斯林斯比 (Tom Slingsby) 回歸，擔任船隊領航員，感到高興。貝爾形容斯林斯比是「帆船界碧咸」，讚揚他擁有「神奇天賦」。他指出，斯林斯比不但擅長操控帆船、掌舵及提升船速，領導能力亦相當出色。
-
-若風勢如預期般減弱，規模較小的大型帆船或會因此佔優。其中，URM Group 船隊希望重現 2023 年佳績，再次成為最先衝線船隊，贏得讓賽冠軍。
-
-URM Group 強斯頓 (Anthony Johnston) 接受澳洲聯合新聞社 (AAP) 訪問時表示：「接下來會有一段順風航段，但之後的天氣似乎變得難以預測。這對我們這類船隻來說，是爭取突圍的機會。」
-
-又說：「我們最終取得甚麼成績，取決於能否妥善應對瞬息萬變的天氣。我們會密切留意機會，一旦時機出現，會全力衝刺。」
 
 
 ---

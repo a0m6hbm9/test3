@@ -504,6 +504,8 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 
 歷史性原住民峰會、《印第安人法》修訂討論、抵制大型經濟項目的浪潮，以及省級政治轉向——第一民族（First Nations）在各個戰線上捍衛自身權利，并爭取更大自治權。以下是2026年五個重大事件的回顧。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+
 
 ---
 ### 歡迎來到加拿大！
@@ -645,6 +647,8 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 加拿大首都渥太華的議會山莊。 照片：FB/Rechie Valdez
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -957,6 +961,8 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 伊朗發生因通貨膨脹經濟惡化而引發的民眾抗議，已造成6人死亡。
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -2326,6 +2332,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+
 
 ---
 ### 俄羅斯入侵烏克蘭
@@ -2746,6 +2754,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+
 
 ---
 ### 【分析】加拿大安全專家建議：如何應對可能的網絡攻擊？
@@ -2835,6 +2845,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 公共安全部長阿南達桑加里（Gary Anandasangaree）
 
 照片：La Presse canadienne / Adrian Wyld
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -2951,6 +2963,8 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。 照片：Radio-Canada / Thai Tran / Silent Voice Team
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -3138,6 +3152,8 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+
 
 ---
 ### 【報道】聲援梁杰財：加拿大多個城市本周六舉行悼念集會
@@ -3225,6 +3241,8 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 社交媒體上發布的加拿大城市悼念信息，請以組織者宣布為準。
 
 照片：Radio-Canada / WeChat
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -3331,6 +3349,8 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 面對批評，卡尼本月表示，視中國為戰略伙伴而非停止對話， 可令加拿大對中國擁有一定”談判籌碼” 。
 
 Radio Canada International.
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -3630,6 +3650,8 @@ Radio Canada International.
 
 有人歡喜有人愁，在送走CAQ后，魁人黨（（Parti Québécois, PQ）的圣皮埃爾·普拉蒙東在2026年成為魁北克政壇的最大贏家。在生活成本、醫療、法語文化保護及魁北克主權等議題上，他 率領魁人黨異軍突起 ，在省選中贏得多數席位，成為自1998年以來，主權派政黨首次在魁北克國民議會掌握多數席位。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+
 
 ---
 ### 梁杰財今天舉殯
@@ -3707,6 +3729,8 @@ Radio Canada International.
 康涅狄格州總檢察長湯偉麟（William Tong）亦到場發表講話。作為一名父母在唐人街餐館打工的華裔移民之子，童年就在中國餐館長大的他指，自己的父親如同梁杰財，而他就如同梁杰財的兒子。
 
 我們失去了一位無所畏懼的人。他不遠萬里來到地球的另一端，來到這里追尋機會——這是我們每個人每天都在爭取的機會，去實現一個我們中有許多人有幸活在其中的夢想。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -5008,6 +5032,8 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+
 
 ---
 ### 【報道】加拿大生活成本上漲，華人亦無法獨善其身
@@ -5212,6 +5238,8 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+
 
 ---
 ### 【評論】最高法就世俗法案裁決 律師：但書條款解讀引發侵蝕少數族裔權利擔憂
@@ -5324,6 +5352,8 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+
 
 ---
 ### 【報道】魁北克PEQ移民項目第二輪申請遙遙無期：倡議組織下周抗議
@@ -5403,6 +5433,8 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada International / Samir Bendjafer
 
 照片：Radio Canada International / Samir Bendjafer
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -5494,6 +5526,8 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+
 
 ---
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
@@ -5581,6 +5615,8 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 夏明教授認為，希望華裔在社交媒體上留意一下，是否有人刻意帶風向，動用水軍把一個國家安全，全球AI競爭的嚴肅問題，變成一個私人道德，甚至歸咎于種族的討論。
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -5694,6 +5730,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+
 
 ---
 ### 【評論】加拿大正試圖在美中之間尋找平衡，成效如何？
@@ -5787,6 +5825,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 加拿大第三季度對華出口，2026年（紅色）與2025年（灰色）對比，從上至下：菜籽粕、油菜籽、干豌豆、牛肉、以及龍蝦。
 
 照片：Radio-Canada / Statistics Canada/CBC
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -6023,3 +6063,5 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 照片：The Canadian Press / Tom Hanson
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>

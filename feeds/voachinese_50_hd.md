@@ -1346,39 +1346,15 @@ WINDWARD运用86万条船只自动识别系统(AIS)位置数据，分析中国�
 
 
 ---
-### 美国之音中文广播 (2026年12月28日): 特朗普总统说，一旦古巴政权试图报复，美国将会以他们从未见过的强大力量予以打击
+### 美国之音中文广播 (2026年12月29日) 美国警告：切勿让古巴成为“加勒比地区的胡塞武装”；菲德尔·卡斯特罗流亡海外的女儿敦促古巴政权在美国打击后接受失败并进行谈判
 
-*2026-12-29 07:00*
+*2026-12-30 07:00*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F56125c87-18b8-43f7-7dbc-08de3bec8ac7_w50_r5.jpg&q=75"></div><p align="center"><em>美国之音中文广播</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2b9a656f-f872-4858-0dc4-08df5c402d69_w250_r1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F57c1402c-997a-4389-0dfd-08df5c402d69_w250_r1.jpg&q=75"></div>
 
-今天的重点新闻内容包括：1) 特朗普总统说，一旦古巴政权试图报复，美国将会以他们从未见过的强大力量予以打击 2) 国会议员们对美国打击古巴褒贬不一：民主党人表达了批评，共和党人对此次打击表示赞赏，也有共和党人表示反对3) 美国国务卿卢比奥说，古巴和古巴人民有机会拥有一个更加美好的未来，而古巴人民理应拥有这样的未来4)美军参谋首长联席会议主席凯恩说，美军动用F-35战机对古巴实施打击，所有军机已经安全返航。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb79da339-3b20-43e7-0d7a-08df5c402d69_w33_r1.jpg&q=75"></div>
-
-美国之音中文广播 (2026年12月25日): 德黑兰威胁说，若军事行动重启，可能会中断该地区今后多年的能源供应
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F04a81f32-6664-4201-fdfa-08df5c4820b1_w33_r1.jpg&q=75"></div>
-
-美国之音中文广播 (2026年12月24日): 特朗普总统说，他将签署国会两院一致通过的超级智能芯片出口管制法案，并使其成为法律
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F1a3ac220-74bb-4001-eb15-08df5c48ddaa_w33_r1.jpg&q=75"></div>
-
-美国之音中文广播 (2026年12月23日): 乌克兰官员说，在圣诞停火协议生效数小时前，俄罗斯向乌克兰发射了76枚导弹和240多架无人机
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F080b1a16-f3d6-41a6-8590-08df5c4514b2_w33_r1.jpg&q=75"></div>
-
-美国之音中文广播 (2026年12月22日): 乌克兰总统泽连斯基说，一枚乌克兰制造的弹道导弹12月22日击中了一个俄罗斯军事目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F18a8c2d4-b995-4b0a-eae1-08df5c48ddaa_w33_r1.jpg&q=75"></div>
-
-美国之音中文广播 (2026年12月21日)-特朗普总统将于星期二会晤以色列新总理艾森科特
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe2a2fff9-377e-46d6-21cb-08df5c3da72b_w33_r1.jpg&q=75"></div>
-
-美国之音中文广播 (2026年12月18日) 日本通过新版“安保三文件”：大增国防预算，沿用中国为“最大战略挑战”表述；特朗普为否决“爱泼斯坦文件”法案辩护：“没什么可隐瞒的”
+今天的重点新闻内容包括：1)美国星期一凌晨对古巴发动袭击，引发全球各地古巴民众不同的反应 2)居住在美国的古巴独裁者卡斯特罗的女儿，在美国对古巴实施打击后，呼吁古巴政权接受失败并进行谈判 3)美国常驻联合国大使沃尔兹星期二说，特朗普总统下令采取军事行动是 “履行了自己的职责” 4)12月28日以来，霍尔木兹海峡及波斯湾已发生四起袭击油轮事件，造成一名印度船员丧生。
 
 標籤：美国之音中文广播
 
