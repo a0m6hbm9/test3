@@ -80,7 +80,7 @@
 
 *2026-12-29 10:47｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-29T102149.884.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-29T102149.884.png&q=75"></div>
 
 （美里29日讯）砂青年及体育部长拿督陈超耀强调，为年轻一代创造更多发展机会，并给予适当指导与支持，将是该部门优先任务，以确保青年能充分发挥潜能，积极参与塑造砂未来。
 
@@ -104,7 +104,7 @@
 
 *2026-12-29 10:28｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-11.40.54-AM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-11.40.54-AM.jpeg&q=75"></div>
 
 （泗里街29日讯）砂陆路交通局昨日在泗里街市区及泛婆大道泗里街至诗巫路段展开“2026年圣诞节执法行动”（Ops Krismas 2026），共检查64辆各类车辆，并查获多项交通违规行为。
 
@@ -122,7 +122,7 @@
 
 *2026-12-29 03:07｜更新：2026-12-29 04:46｜Azib Zikry Abdul Halim*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-29T110711.545.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-29T110711.545.png&q=75"></div>
 
 IPOH, 29 Dis: Perdana Menteri, Datuk Seri Anwar Ibrahim mengesahkan, Presiden UMNO, Datuk Seri Dr Ahmad Zahid Hamidi tidak lagi memegang jawatan Timbalan Perdana Menteri.
 
@@ -146,11 +146,31 @@ Susulan keputusan itu, Ahmad Zahid turut mengumumkan bahawa semua Menteri dan Ti
 
 
 ---
+### JPJ periksa 64 kenderaan menerusi Ops Krismas di Sarikei
+
+*2026-12-29 04:09｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-11.40.54-AM.jpeg&q=75"></div>
+
+SARIKEI, 29 Dis: Sebanyak 64 kenderaan pelbagai jenis diperiksa Jabatan Pengangkutan Jalan (JPJ) Sarawak menerusi Ops Krismas 2026 yang dijalankan di sekitar Bandar Sarikei dan Lebuhraya Pan Borneo Sarikei-Sibu, semalam.
+
+Operasi yang dilaksanakan Unit Operasi JPJ Sarikei itu melibatkan rondaan dan pemantauan bagi memastikan pengguna jalan raya mematuhi peraturan lalu lintas sepanjang musim perayaan Krismas.
+
+Menurut kenyataan JPJ Sarawak, hasil pemeriksaan mendapati beberapa kesalahan dikesan, antaranya memandu tanpa lesen yang sah, Lesen Kenderaan Motor (LKM) tamat tempoh serta tidak mempunyai perlindungan insurans kenderaan.
+
+“Pemeriksaan turut mengenal pasti kesalahan lain berkaitan aspek teknikal kenderaan.
+
+“Semua kesalahan yang dikesan telah diambil tindakan sewajarnya mengikut peruntukan undang-undang dan peraturan yang sedang berkuat kuasa,” menurut kenyataan itu.
+
+JPJ Sarawak akan meneruskan rondaan, pemantauan dan aktiviti penguatkuasaan sepanjang Ops Krismas 2026 bagi memastikan pengguna jalan raya sentiasa mematuhi peraturan serta mengutamakan keselamatan ketika memandu.-TVS
+
+
+---
 ### Serangan AS tidak lunturkan keazaman rakyat Cuba pertahankan tanah air - Presiden Cuba
 
 *2026-12-28 23:39｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/AFP__20261228__E3JU9G2__v1__MidRes__CubaUsConflictAttackProtest.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FAFP__20261228__E3JU9G2__v1__MidRes__CubaUsConflictAttackProtest.jpg&q=75"></div>
 
 HAVANA, 29 Dis: Presiden Cuba Miguel Diaz-Canel berkata pada Isnin serangan Amerika Syarikat (AS) tidak akan sekali-kali melemahkan keazaman rakyat Cuba untuk mempertahankan tanah air mereka, lapor Xinhua.
 
@@ -178,23 +198,35 @@ Terdahulu pada Isnin, Presiden AS Donald Trump mengumumkan bahawa Amerika Syarik
 
 
 ---
-### JPJ periksa 64 kenderaan menerusi Ops Krismas di Sarikei
+### 东岳观两期工程告竣 第三期工程稳步推进
 
-*2026-12-29 04:09｜TVS*
+*2026-12-29 08:34｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-11.40.54-AM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-3.43.12-PM.jpeg&q=75"></div>
 
-SARIKEI, 29 Dis: Sebanyak 64 kenderaan pelbagai jenis diperiksa Jabatan Pengangkutan Jalan (JPJ) Sarawak menerusi Ops Krismas 2026 yang dijalankan di sekitar Bandar Sarikei dan Lebuhraya Pan Borneo Sarikei-Sibu, semalam.
+（古晋29日讯）古晋东岳观三阶段提升工程进展顺利，其中首两个阶段工程已顺利完成，第三阶段工程目前正稳步推进，预计赶在农历新年前全面竣工，进一步完善道观设施，为推动文化传承及慈善公益活动创造更有利条件。
 
-Operasi yang dilaksanakan Unit Operasi JPJ Sarikei itu melibatkan rondaan dan pemantauan bagi memastikan pengguna jalan raya mematuhi peraturan lalu lintas sepanjang musim perayaan Krismas.
+古晋东岳观主席方文祥指出，有关提升工程得以顺利落实，有赖于社会各界及广大善信慷慨解囊、出钱出力，同时也离不开砂政府及砂其他宗教事务单位（UNIFOR）拨款支持。
 
-Menurut kenyataan JPJ Sarawak, hasil pemeriksaan mendapati beberapa kesalahan dikesan, antaranya memandu tanpa lesen yang sah, Lesen Kenderaan Motor (LKM) tamat tempoh serta tidak mempunyai perlindungan insurans kenderaan.
+他也特别感谢砂副总理兼公共卫生及地方政府部长拿督阿玛沈桂贤给予大力协助，以及理事会成员群策群力，共同推动各项工程顺利展开。
 
-“Pemeriksaan turut mengenal pasti kesalahan lain berkaitan aspek teknikal kenderaan.
+他透露，首阶段扩建感恩堂及焚化炉工程，以及第二阶段屋顶翻新工程均已完成；第三阶段涉及阳台扩建、兴建多用途礼堂及增设壁画等工程，目前正按计划稳步推进，预计于农历新年前全面竣工。
 
-“Semua kesalahan yang dikesan telah diambil tindakan sewajarnya mengikut peruntukan undang-undang dan peraturan yang sedang berkuat kuasa,” menurut kenyataan itu.
+方文祥前晚在古晋东岳观新届理事会复选会议上致词时强调，新届理事会的产生，不仅象征会务传承与延续，更意味着新一轮责任与使命的开始。
 
-JPJ Sarawak akan meneruskan rondaan, pemantauan dan aktiviti penguatkuasaan sepanjang Ops Krismas 2026 bagi memastikan pengguna jalan raya sentiasa mematuhi peraturan serta mengutamakan keselamatan ketika memandu.-TVS
+他指出，古晋东岳观供奉主神东岳大帝，于上世纪50年代由先贤从中国福建莆田迎请至古晋，香火传承至今已逾70载，而现有道观建筑则于2002年5月10日正式落成启用。
+
+他说，回顾东岳观多年来发展历程，道观能一路稳健发展、香火鼎盛，离不开历届理事会无私奉献，以及十方善信长期以来的鼎力支持。
+
+“随着道观提升工程陆续完成，硬体设施逐步完善，接下来更重要的是善用现有空间，让东岳观不仅是善信膜拜祈福场所，更成为传承中华文化、弘扬孝道精神及推动慈善公益的重要平台。”
+
+展望新届理事会未来三年任期，方文祥希望全体理事秉持守正创新、传承文化理念，在延续传统仪轨及节庆活动的同时，积极吸引年轻一代参与，促进老、中、青三代携手接力，让传统文化薪火相传。
+
+他也勉励新届理事凝聚团队力量，加强与妇女组、青年团及神事组之间的协调与合作，以务实、高效态度推动各项观务发展。
+
+同时，他强调，道观也将积极开展慈善公益活动，履行回馈社会、济世利人使命，将善信支持与护持转化为实际社区关怀及公益行动，不负各界信任与期望。
+
+名誉顾问：郭德瑞、郑天明、方林燕珠、陈亚兴、郑顺安、方文义、甲必丹刘天金
 
 
 ---
@@ -202,7 +234,7 @@ JPJ Sarawak akan meneruskan rondaan, pemantauan dan aktiviti penguatkuasaan sepa
 
 *2026-12-29 03:18｜更新：2026-12-29 04:34｜Azib Zikry Abdul Halim*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/07/Watermark-2026-07-06T111204.481.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2FWatermark-2026-07-06T111204.481.jpg&q=75"></div>
 
 IPOH, 29 Dis: Datuk Amar Fadillah Yusof kekal sebagai satu-satunya Timbalan Perdana Menteri selepas Perdana Menteri, Datuk Seri Anwar Ibrahim mengumumkan rombakan kecil Kabinet hari ini.
 
@@ -221,30 +253,6 @@ Anwar berkata, tawaran itu dibuat bagi meredakan ketegangan politik serta mengek
 Mengulas lanjut, Anwar berkata, walaupun kerajaan mempunyai sokongan mencukupi di Parlimen, beliau tetap mengutamakan keharmonian dan persefahaman antara parti yang membentuk kerajaan.
 
 “Kita mahu keadaan tenang dan nampak ada persefahaman memulihkan keadaan begitu kukuh,” katanya. – TVS
-
-
----
-### Kedudukan enam Menteri BN perlu dimuktamadkan sebelum 31 Dis - PM Anwar
-
-*2026-12-29 02:56｜更新：2026-12-29 05:45｜Azib Zikry Abdul Halim*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-29T105241.222.png&q=75"></div>
-
-IPOH, 31 Dis: Enam menteri daripada Barisan Nasional (BN) diberi tempoh hingga 31 Disember ini untuk memuktamadkan keputusan sama ada mahu kekal atau menamatkan khidmat dalam Kabinet Kerajaan Persekutuan.
-
-Perdana menteri, Datuk Seri Anwar Ibrahim berkata, kesemua mereka dikekalkan buat masa ini selaras dengan titah Yang di-Pertuan Agong, Sultan Ibrahim ketika beliau menghadap Seri Paduka Baginda semalam.
-
-“Kita bagi garis masa sehingga 31 Disember untuk membuat keputusan muktamad. Berdasarkan maklumat yang saya terima setakat 28 Disember, sebahagian besar menteri berkenaan masih kekal dalam Kabinet.
-
-“Awal Januari menteri-menteri baharu akan angkat sumpah maka kalau tidak berlaku apa-apa kenyataan tegas 31 Disember tentunya tergugur dengan sendirinya,” katanya pada sidang media di Jabatan Pendidikan Negeri Perak, hari ini.
-
-Enam menteri berkenaan ialah Menteri Luar, Datuk Seri Mohamad Hasan; Menteri Pertahanan, Datuk Seri Mohamed Khaled Nordin; Menteri di Jabatan Perdana Menteri (Undang-Undang dan Reformasi Institusi), Datuk Seri Azalina Othman Said; Menteri Pelaburan, Perdagangan dan Industri, Datuk Seri Johari Abdul Ghani; Menteri Perladangan dan Komoditi, Datuk Seri Dr Noraini Ahmad; serta Menteri Sumber Asli dan Kelestarian Alam, Datuk Seri Arthur Joseph Kurup.
-
-Sementara itu, rombakan kecil Kabinet yang diumumkan oleh Anwar harii menyaksikan Presiden UMNO, Datuk Seri Dr Ahmad Zahid Hamidi ditawarkan sebagai Menteri di Jabatan Perdana Menteri, manakala Datuk Seri Dr Zambry Abd Kadir digugurkan daripada portfolio Menteri Pendidikan Tinggi.
-
-Portfolio berkenaan akan disandang oleh Ahli Parlimen Sibuti, Datuk Lukanisman Awang Sauni.
-
-Anwar juga mengumumkan pelantikan Ahli Parlimen Labuan, Datuk Dr Suhaili Abdul Rahman sebagai Timbalan Menteri di Jabatan Perdana Menteri (Wilayah Persekutuan) dan Datuk Lo Su Fui sebagai Timbalan Menteri Luar. – TVS
 
 
 ---
@@ -330,38 +338,6 @@ Anwar juga mengumumkan pelantikan Ahli Parlimen Labuan, Datuk Dr Suhaili Abdul R
 
 
 ---
-### 东岳观两期工程告竣 第三期工程稳步推进
-
-*2026-12-29 08:34｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-3.43.12-PM.jpeg&q=75"></div>
-
-（古晋29日讯）古晋东岳观三阶段提升工程进展顺利，其中首两个阶段工程已顺利完成，第三阶段工程目前正稳步推进，预计赶在农历新年前全面竣工，进一步完善道观设施，为推动文化传承及慈善公益活动创造更有利条件。
-
-古晋东岳观主席方文祥指出，有关提升工程得以顺利落实，有赖于社会各界及广大善信慷慨解囊、出钱出力，同时也离不开砂政府及砂其他宗教事务单位（UNIFOR）拨款支持。
-
-他也特别感谢砂副总理兼公共卫生及地方政府部长拿督阿玛沈桂贤给予大力协助，以及理事会成员群策群力，共同推动各项工程顺利展开。
-
-他透露，首阶段扩建感恩堂及焚化炉工程，以及第二阶段屋顶翻新工程均已完成；第三阶段涉及阳台扩建、兴建多用途礼堂及增设壁画等工程，目前正按计划稳步推进，预计于农历新年前全面竣工。
-
-方文祥前晚在古晋东岳观新届理事会复选会议上致词时强调，新届理事会的产生，不仅象征会务传承与延续，更意味着新一轮责任与使命的开始。
-
-他指出，古晋东岳观供奉主神东岳大帝，于上世纪50年代由先贤从中国福建莆田迎请至古晋，香火传承至今已逾70载，而现有道观建筑则于2002年5月10日正式落成启用。
-
-他说，回顾东岳观多年来发展历程，道观能一路稳健发展、香火鼎盛，离不开历届理事会无私奉献，以及十方善信长期以来的鼎力支持。
-
-“随着道观提升工程陆续完成，硬体设施逐步完善，接下来更重要的是善用现有空间，让东岳观不仅是善信膜拜祈福场所，更成为传承中华文化、弘扬孝道精神及推动慈善公益的重要平台。”
-
-展望新届理事会未来三年任期，方文祥希望全体理事秉持守正创新、传承文化理念，在延续传统仪轨及节庆活动的同时，积极吸引年轻一代参与，促进老、中、青三代携手接力，让传统文化薪火相传。
-
-他也勉励新届理事凝聚团队力量，加强与妇女组、青年团及神事组之间的协调与合作，以务实、高效态度推动各项观务发展。
-
-同时，他强调，道观也将积极开展慈善公益活动，履行回馈社会、济世利人使命，将善信支持与护持转化为实际社区关怀及公益行动，不负各界信任与期望。
-
-名誉顾问：郭德瑞、郑天明、方林燕珠、陈亚兴、郑顺安、方文义、甲必丹刘天金
-
-
----
 ### 安华：搁置政治纷争 专注民生发展
 
 *2026-12-29 08:34｜Siaw Yan*
@@ -392,7 +368,7 @@ Anwar juga mengumumkan pelantikan Ahli Parlimen Labuan, Datuk Dr Suhaili Abdul R
 
 *2026-12-29 08:10｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/03/pixx-202403-elnino-envato.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F03%2Fpixx-202403-elnino-envato.jpg&q=75"></div>
 
 （法新社29日讯）厄尔尼诺现象正逐步逼近强度峰值，对全球气候的影响也日益显著。从严重洪灾、土崩到极端高温及干旱，多个国家正面临日益严峻的自然灾害威胁。
 
@@ -430,7 +406,7 @@ Anwar juga mengumumkan pelantikan Ahli Parlimen Labuan, Datuk Dr Suhaili Abdul R
 
 *2026-12-29 08:06｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-65-4.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-65-4.png&q=75"></div>
 
 （布城29日讯）全国共有10万8195名中六学生将从2027年1月25日起，陆续获得总额2500令吉的生活津贴，涉及拨款达1亿2000万令吉。
 
@@ -470,7 +446,7 @@ Anwar juga mengumumkan pelantikan Ahli Parlimen Labuan, Datuk Dr Suhaili Abdul R
 
 *2026-12-29 07:37｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/WATERMARK-TVS-DO-NOT-DELETE-2026-11-15T152210.118.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FWATERMARK-TVS-DO-NOT-DELETE-2026-11-15T152210.118.jpg&q=75"></div>
 
 （怡保29日讯）首相拿督斯里安华今日宣布联邦内阁小幅改组，原任副首相拿督阿玛法迪拉尤索夫继续留任，成为我国目前唯一副首相。
 
@@ -490,7 +466,7 @@ Anwar juga mengumumkan pelantikan Ahli Parlimen Labuan, Datuk Dr Suhaili Abdul R
 
 *2026-12-29 07:33｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-29T114033.975.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-29T114033.975.png&q=75"></div>
 
 （怡保29日讯）首相拿督斯里安华宣布，目前仍在任的6名国阵部长暂时维持原职，但必须在12月31日之前明确表态是否继续留任，否则将被视为自动放弃部长职位。
 
@@ -508,7 +484,7 @@ Anwar juga mengumumkan pelantikan Ahli Parlimen Labuan, Datuk Dr Suhaili Abdul R
 
 *2026-12-29 07:28｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T210334.953.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T210334.953.png&q=75"></div>
 
 （怡保29日讯）首相拿督斯里安华感谢沙巴和砂拉越盟党，在有人企图动摇政局时，依然选择与团结政府并肩同行。
 

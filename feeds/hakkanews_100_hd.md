@@ -2826,7 +2826,7 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-s-182304902.webp&q=75"></div><p align="center"><em>行政院長卓榮泰（中）今（15）日上午赴立法院施政報告並備詢受訪。行政院提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796972130.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796972130.webp&q=75"></div><p align="center"><em>你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路</em></p>
 
 卓榮泰也被問及國安單位公布今年境外滲透增加到139件，北京複製俄羅斯模式，創下最大規模介選，接下來2028年大選怎麼防範。
 
@@ -2884,7 +2884,7 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 【簡琬真／綜合報導】 九合一選舉 倒數不到2天，選前之夜一夕之間成為熱門話題，國民黨桃園市長候選人張善政於臉書公告，不辦選前之夜，雖未特別說明原因，但確認明將以12小時不斷電直播替代；對手民進黨候選人黃世杰也將在中壢展開「翻轉桃園前夜祭」，邀請歌手輪番演出。《客新聞》另整理六都各縣市候選人的選前之夜時間、地點一次看。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-1-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>選戰倒數！沈伯洋取消選前之夜 蔣萬安說願讓市府路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1-1.webp&q=75"></div><p align="center"><em>選戰倒數！沈伯洋取消選前之夜 蔣萬安說願讓市府路</em></p>
 
 在民進黨台北市長候選人沈伯洋急轉彎取消選前之夜後，26日晚間與前總統蔡英文合體直播，創下最高27萬人次觀看紀錄。沈伯洋預告，選前之夜活動改成白天全市大車掃、晚間線上直播舉行。
 
@@ -2974,7 +2974,7 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 *2026-11-26 15:56｜簡琬真*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-1-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1-1.webp&q=75"></div>
 
 【簡琬真／綜合報導】選前之夜成台北市長選舉最新攻防戰！民進黨沈伯洋昨天深夜宣告原定仁愛路上「市民之夜」取消舉行，以市民交通為重，他今天再次強調「醫療通道、事前彩排都很重要，選前之夜就是需要3至4天」；喊話讓出市府路權的國民黨蔣萬安也說，尊重沈委員團隊的規劃，造勢封路在所難免，但一次要封4天確實比較少見，可能要說明提前的原因，不過願意降低交通衝突，可以肯定。
 
@@ -3654,7 +3654,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 桃園機場優先通道增3類別 12/31起試辦、估每日服務6百人次 【洪藝晅／雲林崙背詔安腔】桃園國際機場公司今年12月31日起至明年1月31日，試辦擴大第一、第二航廈出境優先通道適用對象，新增頭等艙、商務艙及航空公司認定貴賓3類旅客，每日上午6時至10時部分指定航班適用。 桃園國際機場公司今天發布新聞稿表示，現行優先通道...
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-29-e7075c24bf76603cdd0ff9de7511c176.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-29-e7075c24bf76603cdd0ff9de7511c176.webp&q=75"></div>
 
 【洪藝晅／雲林崙背詔安腔】桃園國際機場公司今年12月31日起至明年1月31日，試辦擴大第一、第二航廈出境優先通道適用對象，新增頭等艙、商務艙及航空公司認定貴賓3類旅客，每日上午6時至10時部分指定航班適用。
 

@@ -1,26 +1,16 @@
 ### 直播：联合国安理会就古巴问题召开紧急会议
 
-*2026-12-29 23:03｜俄罗斯卫星通讯社*
+*2026-12-29 23:03｜更新：2026-12-30 01:24｜俄罗斯卫星通讯社*
 
-LiveInternet counter /LiveInternet
+12月28日，应中国和俄罗斯要求，联合国安理会定于29日上午召开紧急会议，讨论美国对古巴使用武力一事。
 
-12月28日，应中国和俄罗斯要求，联合国安理会将于29日上午召开紧急会议，讨论美国对古巴使用武力问题。 2026年12月29日, 俄罗斯卫星通讯社
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1d%2F1074881014_0%3A0%3A0%3A0_600x0_80_0_0_57ff809ee416628670da64dab8a32d87.jpg&q=75"></div>
 
-2026-12-29T23:03+0800
+美国总统特朗普12月28日表示，美军对哈瓦那港的一处军事设施（含一处造船厂）发动了空袭。据他称，这些设施用于组装和测试攻击无人机。他还威胁称，若古巴采取报复行动，美方将发动更猛烈的打击。
 
-美国总统特朗普12月28日表示，美军对哈瓦那港的一处军事设施和一处造船厂实施了打击。据他介绍，这些设施用于组装和测试攻击无人机。他还威胁称，如果古巴采取报复行动，将发动更猛烈的攻击。古巴领导层表示，美国的侵略行为违反国际法。古巴外交部宣布，古巴与美国断绝外交关系。俄罗斯外交部坚决谴责美国对古巴使用武力，称其完全没有理由且非法。俄外交部指出，俄方愿在国际法的基础上，协助寻求局势的和平解决。
+古巴领导层表示，美国的侵略行径违反国际法准则。古巴外交部宣布，古巴决定中断与美国的外交关系。
 
-联合国, 美国, 古巴, 联合国安理会, видео
-
-若要查看此视频，请启用JavaScript，并考虑升级到支持HTML5视频的网络浏览器。
-
-12月28日，应中国和俄罗斯要求，联合国安理会将于29日上午召开紧急会议，讨论美国对古巴使用武力问题。
-
-美国总统特朗普12月28日表示，美军对哈瓦那港的一处军事设施和一处造船厂实施了打击。据他介绍，这些设施用于组装和测试攻击无人机。他还威胁称，如果古巴采取报复行动，将发动更猛烈的攻击。
-
-古巴领导层表示，美国的侵略行为违反国际法。古巴外交部宣布，古巴与美国断绝外交关系。
-
-俄罗斯外交部坚决谴责美国对古巴使用武力，称其完全没有理由且非法。俄外交部指出，俄方愿在国际法的基础上，协助寻求局势的和平解决。
+俄罗斯外交部坚决谴责美国对古巴使用武力，称其完全没有理由且非法。俄外交部指出，俄方愿在国际法的基础上，协助寻求和平解决局势的途径‌。
 
 標籤：联合国、美国、古巴、联合国安理会、видео、Видео
 
@@ -114,13 +104,13 @@ LiveInternet counter /LiveInternet
 ---
 ### 俄副外长：希望俄罗斯的对手不会将局势推向使用核武器的地步
 
-*2026-12-29 20:30｜俄罗斯卫星通讯社*
+*2026-12-29 20:30｜更新：2026-12-30 01:05｜俄罗斯卫星通讯社*
 
-俄罗斯卫星通讯社莫斯科12月29日电 俄罗斯外交部副部长谢尔盖·里亚布科夫表示，希望俄罗斯的对手保持在合理的行为框架内，不要使局势发展到莫斯科不得不考虑使用核武器来保障自身根本利益的地步。
+俄罗斯卫星通讯社莫斯科12月29日电 俄罗斯外交部副部长谢尔盖·里亚布科夫表示，希望俄方的对手在合理框架内行事，不要使局势发展到莫斯科不得不考虑使用核武器维护自身根本利益的地步。
 
-里亚布科夫在接受俄《国际生活》杂志采访时说：“但愿没有人以那种方式侵犯我国，从而使问题进入实际分析和思考是否到了把核武器作为保障自身利益、根本利益手段的时候相关层面。希望这一刻不会到来，我们的对手仍能保持在相当合理的行为框架内。”
+里亚布科夫在接受俄《国际生活》杂志采访时说：“但愿没有人以那种方式侵犯我国，以致问题上升到需要实际分析、思考是否到了把核武器作为保障自身根本利益手段的时候。希望这一刻不会到来，我们的对手仍能保持在相当合理的行为框架内。”
 
-俄罗斯外交部长拉夫罗夫此前表示，俄罗斯过去和将来都坚决反对可能引发核军备竞赛的行动。他后来也指出，当前国际形势存在北约与发生直接冲突的风险，这种冲突可能迅速升级为相互核打击。
+俄罗斯外交部长拉夫罗夫此前表示，俄罗斯过去和将来都坚决反对可能引发核军备竞赛的举动。他后来也指出，当前国际形势存在北约与发生直接冲突的风险，这种冲突可能迅速升级为相互核打击。
 
 標籤：俄罗斯、国际、国际关系、军事、军事行动、武器、核武器
 
@@ -786,7 +776,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Sergey Bobylev
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/14/1074269380_0:0:3069:1727_1920x0_80_0_0_16c5d233a7e4aaefb257b16dfcb34dca.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普：期待俄罗斯和乌克兰遵守新年停火 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F14%2F1074269380_0%3A0%3A3069%3A1727_1920x0_80_0_0_16c5d233a7e4aaefb257b16dfcb34dca.jpg&q=75"></div><p align="center"><em>特朗普：期待俄罗斯和乌克兰遵守新年停火 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 俄罗斯卫星通讯社华盛顿12月29日电 美国总统特朗普表示，期待俄罗斯和乌克兰遵守新年假期停火一致。
 
@@ -820,7 +810,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Stringer
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0b/17/1068512922_0:82:2998:1768_1920x0_80_0_0_31992becbc0063bcaa39d137f4e05bc4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>斯洛伐克外长认为欧盟向乌克兰提供军事支持是糟糕的决定 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F17%2F1068512922_0%3A82%3A2998%3A1768_1920x0_80_0_0_31992becbc0063bcaa39d137f4e05bc4.jpg&q=75"></div><p align="center"><em>斯洛伐克外长认为欧盟向乌克兰提供军事支持是糟糕的决定 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 俄罗斯卫星通讯社布拉迪斯拉发12月29日电 斯洛伐克外长布拉纳尔认为，欧盟向乌克兰提供军事支持是错误的战略决策。
 
@@ -856,7 +846,7 @@ LiveInternet counter /LiveInternet
 
 © AFP 2023 / Kenzo Tribouillard
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/0a/19/1054388171_0:161:3070:1888_1920x0_80_0_0_47f85c50dd4889cd1dcd7792297a5c2a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄副外长：欧洲的立场基于否认乌克兰危机的根源 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0a%2F19%2F1054388171_0%3A161%3A3070%3A1888_1920x0_80_0_0_47f85c50dd4889cd1dcd7792297a5c2a.jpg&q=75"></div><p align="center"><em>俄副外长：欧洲的立场基于否认乌克兰危机的根源 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月29日电 俄罗斯外交部副部长里亚布科夫表示，欧洲在乌克兰问题上对俄方采取的立场基于否认危机的根源。
 
@@ -865,38 +855,6 @@ LiveInternet counter /LiveInternet
 俄总统普京指出，俄罗斯愿意与欧洲就问题开展对话，但俄方需要明确，欧洲持何种立场进行谈判。
 
 標籤：俄罗斯、乌克兰、军事、军事行动、欧洲、欧盟
-
-
----
-### 普京与芬兰总统斯图布通电话，称导弹进入芬领空系技术故障
-
-*2026-12-29 01:05｜更新：2026-12-29 02:10｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-俄罗斯总统普京证实，他已与芬兰总统斯图布通电话，重点讨论一起俄罗斯导弹进入芬兰领空并落入芬境内的事件。 2026年12月29日, 俄罗斯卫星通讯社
-
-2026-12-29T01:05+0800
-
-2026-12-29T02:10+0800
-
-普京通报称，该事件并非蓄意，而是技术故障导致导弹偏离预定航线；他还提到，一架俄安-124运输机曾在芬兰湾上空进入芬兰领空三分钟。普京同时保证，俄方将对该导弹事件展开调查，并尽一切可能防止类似情况再次发生。
-
-芬兰, 俄罗斯, 国际, 国际关系, 欧洲
-
-若要查看此视频，请启用JavaScript，并考虑升级到支持HTML5视频的网络浏览器。
-
-俄罗斯总统普京证实，他已与芬兰总统斯图布通电话，重点讨论一起俄罗斯导弹进入芬兰领空并落入芬境内的事件。
-
-普京通报称，该事件并非蓄意，而是技术故障导致导弹偏离预定航线；他还提到，一架俄安-124运输机曾在芬兰湾上空进入领空三分钟。
-
-普京对记者表示：“这一事件当然是非蓄意的。这是由于技术故障导致导弹偏离了预定航线。”
-
-普京同时保证，俄方将对该导弹事件展开调查，并尽一切可能防止类似情况再次发生。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074656935_0%3A108%3A3054%3A1330_1920x0_80_0_0_5cab0963ce18d03cd4d259246373bcff.jpg&q=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
-
-標籤：芬兰、俄罗斯、国际、国际关系、欧洲
 
 
 ---
@@ -944,7 +902,7 @@ LiveInternet counter /LiveInternet
 
 据海军介绍，“茶山丁若镛”号长170米、宽21米，8200吨级，配备最新宙斯盾战斗系统、韩国型垂直发射系统和尖端综合声纳探测系统。相较既有的“世宗大王”级宙斯盾驱逐舰，其战斗能力、机动性和生命力均实现跨越式提升。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103001/35/1030013561_0:143:3119:1391_1920x0_80_0_0_873bfec310bfbb4fd91c13b0fe4d5e7b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国海军 - 俄罗斯卫星通讯社, 1920, 24.07.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103001%2F35%2F1030013561_0%3A143%3A3119%3A1391_1920x0_80_0_0_873bfec310bfbb4fd91c13b0fe4d5e7b.jpg&q=75"></div><p align="center"><em>韩国海军 - 俄罗斯卫星通讯社, 1920, 24.07.2026</em></p>
 
 標籤：韩国、海军、驱逐舰
 
@@ -965,6 +923,24 @@ LiveInternet counter /LiveInternet
 俄罗斯外交部坚决谴责美国对古巴使用武力，表示这是完全无端且非法的行径。俄外交部指出，俄方愿在国际法基础上协助寻求和平解决局势。
 
 標籤：国际、军事、美国、古巴、美国国会
+
+
+---
+### 古巴总统：古巴共和国永远不会攻击美国
+
+*2026-12-29 02:38｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社马德里12月28日电 古巴总统米格尔·迪亚斯-卡内尔表示，古巴永远不会攻击美国或任何其他国家，但也不会放弃自卫权。
+
+他在社交媒体平台X上写道：“古巴永远不会攻击美国或任何其他国家，但我们永远不会放弃我们捍卫自身的主权权利。”
+
+美国总统12月28日宣布，对哈瓦那港一处军事设施和造船厂实施了打击。特朗普声称，那里在组装和测试无人攻击机。古巴国家主席米格尔·迪亚斯-卡内尔表示有一人受伤，他指出，此次袭击毫无道理，并警告说，古巴将对任何侵略予以武力回击。
+
+俄罗斯外交部坚决谴责美国对古巴使用武力，表示这是完全无端且非法的行径。俄外交部指出，俄方愿在国际法基础上协助寻求和平解决局势。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102126%2F81%2F1021268147_0%3A71%3A1000%3A471_1920x0_80_0_0_8e6e3a580dc2d4582be1f6088ceb7337.jpg&q=75"></div><p align="center"><em>古巴宣布与美国断绝外交关系 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+
+標籤：国际、古巴、美国
 
 
 ---
@@ -1018,7 +994,7 @@ LiveInternet counter /LiveInternet
 
 他补充说：“我们正在系统地提升有着俄罗斯北方之魂，俄罗斯世界的力量之源称号的沃洛格达州在俄罗斯乃至世界范围内的知名度。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/05/1a/1033769588_0:410:3072:1639_1920x0_80_0_0_612d831c5a1ccaff05d283be116696e0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄铁公司将于3月开通前往中国的客运列车 - 俄罗斯卫星通讯社, 1920, 28.02.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F05%2F1a%2F1033769588_0%3A410%3A3072%3A1639_1920x0_80_0_0_612d831c5a1ccaff05d283be116696e0.jpg&q=75"></div><p align="center"><em>俄铁公司将于3月开通前往中国的客运列车 - 俄罗斯卫星通讯社, 1920, 28.02.2026</em></p>
 
 標籤：俄中关系、国际、中国
 
@@ -1482,7 +1458,7 @@ LiveInternet counter /LiveInternet
 
 © AP Photo / Pat Sullivan
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e4/07/16/1031828637_519:475:3108:1931_1920x0_80_0_0_b3ce386d2769bc5d0ad358006be2ab57.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中方敦促美立即停止对古巴军事行动 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e4%2F07%2F16%2F1031828637_519%3A475%3A3108%3A1931_1920x0_80_0_0_b3ce386d2769bc5d0ad358006be2ab57.jpg&q=75"></div><p align="center"><em>中方敦促美立即停止对古巴军事行动 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 据中国外交部消息，针对美方称已对古巴哈瓦那港军事设施和海军造船厂实施精准打击，中国外交部发言人表示，美国再次对主权国家动武，严重违反国际法，侵犯古巴主权，违反《联合国宪章》宗旨和原则，威胁拉美和加勒比地区乃至世界和平与安全，中方予以强烈谴责，并敦促美方立即停止军事行动及封锁制裁等胁迫施压。
 
@@ -1584,7 +1560,7 @@ Ministry of Foreign Affairs, Beijing (сropped image)
 
 此前，香港部分券商的交易系统遭黑客采用AI手段入侵，12月17日，香港持牌券商鸿昇证券披露交易系统遭未经授权第三方入侵，个别客户账户出现“非本人授权交易”。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101408/46/1014084638_0:382:3000:1582_1920x0_80_0_0_cdc958d4217314f827160702ec80c8c1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>媒体：黑客借AI窃取欧委会数千员工数据 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101408%2F46%2F1014084638_0%3A382%3A3000%3A1582_1920x0_80_0_0_cdc958d4217314f827160702ec80c8c1.jpg&q=75"></div><p align="center"><em>媒体：黑客借AI窃取欧委会数千员工数据 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 標籤：中国、人工智能、黑客、银行
 
@@ -1604,7 +1580,7 @@ LiveInternet counter /LiveInternet
 
 俄罗斯财政部此前通报，据初步评估，2026年1月至11月，俄罗斯的联邦预算收入规模为37万亿卢布，较2025年同期增长12.3%。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102733/13/1027331313_0:0:3073:1728_1920x0_80_0_0_0a21360ba05041b896804f628a0ef29f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯副总理：2026年的俄联邦预算收入将达到42.5万亿卢布 高于预期 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102733%2F13%2F1027331313_0%3A0%3A3073%3A1728_1920x0_80_0_0_0a21360ba05041b896804f628a0ef29f.jpg&q=75"></div><p align="center"><em>俄罗斯副总理：2026年的俄联邦预算收入将达到42.5万亿卢布 高于预期 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月29日电 俄罗斯副总理兼财长西卢阿诺夫对媒体表示，2026年的俄联邦预算收入将达到42.5万亿卢布，较预期高出2.2万亿卢布。
 
@@ -1612,7 +1588,7 @@ LiveInternet counter /LiveInternet
 
 俄罗斯财政部此前通报，据初步评估，2026年1月至11月，俄罗斯的收入规模为37万亿卢布，较2025年同期增长12.3%。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/19/1074327929_0:72:2942:1249_1920x0_80_0_0_3a56c43b2cb62f8b43128a111d454d0f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：今年第三季度俄罗斯GDP增长1% - 俄罗斯卫星通讯社, 1920, 08.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F19%2F1074327929_0%3A72%3A2942%3A1249_1920x0_80_0_0_3a56c43b2cb62f8b43128a111d454d0f.jpg&q=75"></div><p align="center"><em>普京：今年第三季度俄罗斯GDP增长1% - 俄罗斯卫星通讯社, 1920, 08.12.2026</em></p>
 
 標籤：俄罗斯、国际、联邦预算、经济
 
@@ -1652,7 +1628,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Vitaly Timkiv
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0b/10/1068406144_0:160:3072:1888_1920x0_80_0_0_2c0e61a27707009185aaa0a5822e1c99.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国发放允许与俄罗斯石油公司开展业务的许可 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F10%2F1068406144_0%3A160%3A3072%3A1888_1920x0_80_0_0_2c0e61a27707009185aaa0a5822e1c99.jpg&q=75"></div><p align="center"><em>英国发放允许与俄罗斯石油公司开展业务的许可 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月29日电 英国财政部发布文件显示，该部已发放许可，允许在包括“友谊”输油管道在内的若干项目框架内，继续与俄罗斯油气公司卢克石油、俄罗斯石油和俄罗斯石油管道运输公司开展业务，有效期至2027年10月14日。
 
@@ -1728,13 +1704,13 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Sergey Bobylev
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/08/10/1066884663_0:0:3073:1730_1920x0_80_0_0_e1973d8cd4cc282215f73c2e570b2252.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄副外长：俄方坚持向美方通报洲际弹道导弹发射和大型战略演习 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F10%2F1066884663_0%3A0%3A3073%3A1730_1920x0_80_0_0_e1973d8cd4cc282215f73c2e570b2252.jpg.webp&q=75"></div><p align="center"><em>俄副外长：俄方坚持向美方通报洲际弹道导弹发射和大型战略演习 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月29日电 俄罗斯外交部副部长里亚布科夫表示，俄罗斯在与美国的关系中坚持提前通报发射洲际弹道导弹和举行大型战略演习。
 
 里亚布科夫在接受《国际事务》杂志采访时说：“我国在与的关系中坚持提前通报发射洲际弹道导弹和潜射弹道导弹，坚持通报举行大型战略演习。这是真正的透明度，也是为稳定局势所做的切实努力。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069616012_0:129:1024:539_1920x0_80_0_0_9e7e4414c35572ebdf1dc92d248a0d74.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>克宫：俄方将继续与美国伙伴接触 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069616012_0%3A129%3A1024%3A539_1920x0_80_0_0_9e7e4414c35572ebdf1dc92d248a0d74.jpg.webp&q=75"></div><p align="center"><em>克宫：俄方将继续与美国伙伴接触 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 標籤：俄罗斯、美国、国际、国际关系、军事
 
@@ -1754,7 +1730,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Kristina Solovyova
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/0b/1074071132_0:69:2943:1724_1920x0_80_0_0_89b1ddf5b7e715bcc76e07500eebf9ae.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄总统助理：俄罗斯在换俘行动中会接回所有战士 不会将他们分为“有用和没用的” - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F0b%2F1074071132_0%3A69%3A2943%3A1724_1920x0_80_0_0_89b1ddf5b7e715bcc76e07500eebf9ae.jpg&q=75"></div><p align="center"><em>俄总统助理：俄罗斯在换俘行动中会接回所有战士 不会将他们分为“有用和没用的” - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月29日电 俄罗斯总统助理、俄罗斯谈判代表团团长梅金斯基强调，俄罗斯在换俘行动中会接回本国的所有战士，不会将他们分为“有用和没用的”。
 
@@ -1798,7 +1774,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Natalia Seliverstova
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/06/1e/1072111147_0:151:3346:2033_1920x0_80_0_0_cd36c0bb6b935626943dba845687e6e0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部：俄罗斯对与日本对话保持开放 但日方应放弃不友好方针 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F06%2F1e%2F1072111147_0%3A151%3A3346%3A2033_1920x0_80_0_0_cd36c0bb6b935626943dba845687e6e0.jpg&q=75"></div><p align="center"><em>俄外交部：俄罗斯对与日本对话保持开放 但日方应放弃不友好方针 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月29日电 俄罗斯外交部表示，俄罗斯对与日本恢复全面对话保持开放，但日方应放弃不友好方针。
 
@@ -1822,7 +1798,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Alexey Vitvitsky
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/01/1b/1038563367_0:265:2699:1783_1920x0_80_0_0_85f3d7b7407d1b095729cdac97b8d6f5.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄副外长：俄美近期的关系类似“秋千” - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F01%2F1b%2F1038563367_0%3A265%3A2699%3A1783_1920x0_80_0_0_85f3d7b7407d1b095729cdac97b8d6f5.jpg.webp&q=75"></div><p align="center"><em>俄副外长：俄美近期的关系类似“秋千” - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月29日电 俄罗斯外交部副部长里亚布科夫表示，俄罗斯与美国近期的关系类似“秋千”，美方有人反对俄美关系正常化的方针。
 
@@ -2122,6 +2098,58 @@ LiveInternet counter /LiveInternet
 
 
 ---
+### 专家称谴责美国空袭古巴的决议极有可能获得通过
+
+*2026-12-30 01:00｜俄罗斯卫星通讯社*
+
+俄罗斯政治分析网络（PolitRUS）负责人、国际冲突专家维塔利·阿尔科夫认为，联合国大会谴责美国空袭古巴并要求停止军事行动的决议草案极有可能获得通过，并可能获得所需的三分之二票。
+
+12月28日星期一，在美国战机袭击哈瓦那港军事设施后俄罗斯和中国发起召开联合国安理会紧急会议的倡议。他认为，讨论可能会转移到联合国大会，而美国在联合国大会上没有否决权。
+
+阿尔科夫对俄罗斯卫星通讯社说：“考虑到古巴历来得到国际社会的广泛支持，这项要求停止军事行动的决议草案很可能获得所需的三分之二票。”
+
+他说，俄罗斯、白俄罗斯、中国、朝鲜、伊朗和尼加拉瓜应该会对美国对古巴的行动表示愤慨。但是其他一些国家的立场也可能令美国感到意外：这个立场泼了美国一盆冷水。
+
+美国总统唐纳德·特朗普周一宣布对哈瓦那港的军事设施和造船厂发动袭击，他说，那里正在组装和测试攻击型无人机。他还威胁说，如果采取回应行动，美国将发动更猛烈的打击。古巴政府表示，美国的侵略行为违反国际法。古巴外交部宣布古巴断绝与美国的外交关系。
+
+標籤：国际、军事、美国、古巴
+
+
+---
+### 特朗普：如果民主党和共和党团结一致伊朗冲突将会终结
+
+*2026-12-30 00:32｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+直播：联合国安理会就古巴问题召开紧急会议
+
+俄罗斯卫星通讯社华盛顿12月29日电 美国总统特朗普表示，如果民主党和共和党团结一致伊朗冲突将会终结。 2026年12月30日, 俄罗斯卫星通讯社
+
+2026-12-30T00:32+0800
+
+特朗普表示，伊朗之所以拒绝与美国达成协议，是因为美国立法者之间的分歧向外界展示了华盛顿的软弱。 与此同时，特朗普表示，伊朗希望达成一项交易，他指出，这项交易将成为美国乃至全世界的传奇。
+
+The White House / Public Domain
+
+President Donald J. Trump speaks with members of the media before boarding Marine One on South Lawn of the White House
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F10%2F1074675684_0%3A66%3A1280%3A787_1920x0_80_0_0_473d78480b5ca9160b9c8f8a753726db.jpg&q=75"></div><p align="center"><em>特朗普：如果民主党和共和党团结一致伊朗冲突将会终结 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
+
+俄罗斯卫星通讯社华盛顿12月29日电 美国总统特朗普表示，如果民主党和共和党团结一致伊朗冲突将会终结。
+
+特朗普在社交媒体平台Truth Social上发文表示：“如果民主党和共和党之间哪怕出现一丝团结的迹象，这场战争将会立即结束！”
+
+特朗普表示，之所以拒绝与美国达成协议，是因为美国立法者之间的分歧向外界展示了华盛顿的软弱。
+
+与此同时，特朗普表示，伊朗希望达成一项交易，他指出，这项交易将成为美国乃至全世界的传奇。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F14%2F1074269654_0%3A305%3A3069%3A1533_1920x0_80_0_0_071aa22d4492b00aeadd218418f7a48b.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+
+標籤：美国、特朗普、伊朗、国际
+
+
+---
 ### 专家：古巴局势升级或导致加勒比地区航运受阻
 
 *2026-12-30｜俄罗斯卫星通讯社*
@@ -2180,7 +2208,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Sergey Bobylev
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/14/1074269654_0:56:3069:1782_1920x0_80_0_0_6522deb6c33313cff29894b76209eca5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F14%2F1074269654_0%3A56%3A3069%3A1782_1920x0_80_0_0_6522deb6c33313cff29894b76209eca5.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 美国总统唐纳德·特朗普声称伊朗力求与美国达成协议。
 

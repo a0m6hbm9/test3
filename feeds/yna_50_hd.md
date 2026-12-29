@@ -48,7 +48,7 @@
 
 国会弹劾检控团和曹喜大的代理律师团当天3时出席在宪法裁判所（宪法法院）举行的庭前会议。这是控辩双方自弹劾审判程序启动以来首次碰面。检控团和律师团全部成员均出庭，检控委员和曹喜大本人则缺席。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229004300881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229004300881_02_i_P4.jpg&q=75"></div>
 
 12月29日，在首尔钟路区的宪法裁判所，曹喜大弹劾审判首次庭前会议举行。图为国会弹劾检控团（上）和曹喜大的法律代理人团出庭。 韩联社
 
@@ -60,7 +60,7 @@
 
 宪法法院将于下月12日下午再次举行庭前会议，就证据采纳和证人选定等进行讨论。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122915900001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122915900001300_P4.jpg&q=75"></div>
 
 12月29日，在首尔钟路区的宪法裁判所，曹喜大弹劾审判首次庭前会议举行。 韩联社/联合采访团
 
@@ -72,7 +72,7 @@
 
 韩联社首尔12月29日电 韩国法务部出入境相关网页遭遇外部攻击，约39.8万条外国人个人信息外泄。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122407610001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122407610001300_P4.jpg&q=75"></div>
 
 资料图片：首尔景福宫附近，大批外国人前来旅游。 韩联社
 
@@ -98,7 +98,7 @@
 
 航铁委计划综合委托研究结果和事故原因分析结果，并听取包括遇难者家属在内的利害关系人和专家等各方意见，于明年上半年编制最终报告草案。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122911540005400_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122911540005400_P4.jpg&q=75"></div>
 
 12月29日，在全南光州务安机场，济州航空空难遇难者遗属举行追悼活动，要求严惩责任人员。 韩联社/全南光州摄影记者团
 
@@ -162,7 +162,7 @@
 
 韩国国防部一名负责人29日表示，将与美方就尽早签署关于韩方出于军事目的使用核燃料的协议进行磋商。该负责人称，韩方需将核燃料用于核动力潜艇这一军事装备，因此韩美需要就此另行签署协议。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229003100881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229003100881_01_i_P4.jpg&q=75"></div>
 
 12月29日，在位于首尔市钟路区的宪法裁判所，韩国大法院院长曹喜大弹劾审判首次庭前会议举行。图为负责梳理弹劾案审理争点的“受命法官”郑亨植（右）和郑桂先出席会议。 韩联社/联合采访团
 
@@ -264,7 +264,7 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 韩圣淑在致悼词时表示，政府在遇难者遗体收敛和给予应有礼遇方面的工作不到位，她代表政府再次致歉。她强调，将彻查事故原因，并明确追究事故善后过程中出现问题所涉及的责任。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122905980001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905980001300_P4.jpg&q=75"></div>
 
 12月29日，在务安机场，韩圣淑在12·29空难两周年悼念活动上向遗属鞠躬致歉。 韩联社
 
@@ -286,7 +286,7 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 据悉，韩美已就另行签署相关协议形成了共识。政府初步计划，在国内自主研制核反应堆，从美方仅获得铀锭，并自主研制燃料棒。国防部负责人表示，韩方将获得的燃料形态从技术上不宜用于研发武器，美方也已十分清楚韩方并无将燃料用于研发核武器的意图。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/05/26/PYH2026052614110001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F05%2F26%2FPYH2026052614110001300_P4.jpg&q=75"></div>
 
 资料图片：5月26日，在庆尚南道昌原市，韩国总统李在明出席未来国防战略委员会第一次会议，并听取有关核动力潜艇研发计划的报告。 韩联社
 
@@ -390,12 +390,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
-
 
 ---
 ### 韩宪院现有审判庭将审理最高院长弹劾案 无法官回避
@@ -411,12 +405,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003300881_01_i_P4.jpg&q=75"></div>
 
 12月28日，在宪法法院前，警力正在执勤。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
 
 
 ---
@@ -437,12 +425,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122813620001300_P4.jpg&q=75"></div>
 
 12月28日，在中央政府果川办公楼，检察总长人选推荐委员会委员长文武一发言。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
 
 
 ---
@@ -467,12 +449,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003000881_01_i_P4.jpg&q=75"></div>
 
 12月28日，任雄淳（右）发文介绍与美国驻韩大使米歇尔·斯蒂尔会见情况。 任雄淳社交平台X账号截图（图片严禁转载复制）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
 
 
 ---
@@ -506,12 +482,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 资料图片：当地时间12月19日，在美国佛罗里达州瓦科达哈契湿地公园，韩国总统李在明与随行记者团座谈。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
-
 
 ---
 ### 李在明向外长等新任部长颁发任命书
@@ -531,12 +501,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122806350001300_P4.jpg&q=75"></div>
 
 12月28日，在青瓦台，韩国总统李在明（左）向国情院院长康锦实颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
 
 
 ---
@@ -604,12 +568,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 当地时间12月24日，美国国务院发布新闻稿称，韩美外长日前通电话。 美国国务院资料截图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
-
 
 ---
 ### 李在明召开对美事宜会议 或商讨李特会后续措施
@@ -628,12 +586,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 资料图片：12月24日，在青瓦台，李在明举行首席秘书和辅佐官会议。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
-
 
 ---
 ### 李在明呼吁公共机构配合地方迁移计划
@@ -651,12 +603,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122410810001300_P4.jpg&q=75"></div>
 
 12月24日，李在明在青瓦台主持召开首席秘书和辅佐官会议。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
 
 
 ---
@@ -688,12 +634,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 据朝中社12月28日报道，纪念朝鲜民主主义人民共和国宪法节升国旗仪式暨中央宣誓大会前一日在平壤议事堂举行，国务委员会委员长金正恩出席。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
-
 
 ---
 ### 朝媒在金正日纪录片中删除“统一”表述
@@ -715,12 +655,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 图为朝媒近期播放的金正日纪录片中出现的《劳动新闻》版面对“南朝鲜““韩朝”等表述进行马赛克处理。 朝鲜央视画面截图（图片仅限韩国国内使用，严禁转载复制）
 
 分析认为，此举主要反映了朝鲜摒弃统一路线，将韩朝关系定性为“敌对的两个国家”关系的政策基调。朝鲜国务委员会委员长金正恩于2023年底宣布“朝韩是正在交战的两个国家”后，朝鲜在宪法和党章党规中都删除“统一”“民族团结”“南朝鲜”相关内容。本月17日，金正恩为金正日去世15周年中央追悼大会上致掉词时也未提及“韩朝统一”。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
 
 
 ---
@@ -744,12 +678,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
-
 
 ---
 ### 惠誉维持韩国主权信用评级AA-不变
@@ -770,12 +698,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
-
 
 ---
 ### 股市开盘：KOSDAQ▲3.83
@@ -783,12 +705,6 @@ KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 *2026-12-29 09:01｜中文新闻组*
 
 KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
 
 
 ---
@@ -798,12 +714,6 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
-
 
 ---
 ### 股市收盘：KOSPI▼107.34
@@ -811,12 +721,6 @@ KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 *2026-12-28 15:33｜中文新闻组*
 
 KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
 
 
 ---
@@ -834,12 +738,6 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 KOSPI开盘报5173.20点，较前一交易日下跌73.23点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
-
 
 ---
 ### 股市开盘：KOSDAQ▼6.82
@@ -847,12 +745,6 @@ KOSPI开盘报5173.20点，较前一交易日下跌73.23点。
 *2026-12-28 09:01｜中文新闻组*
 
 KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
 
 
 ---
@@ -895,9 +787,3 @@ SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（�
 *2026-12-24 15:33｜中文新闻组*
 
 KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>

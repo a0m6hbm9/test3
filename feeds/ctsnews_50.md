@@ -52,11 +52,11 @@
 
 雖然立委補選的剩餘任期，只有不到一年，但事關藍綠政黨國會席次比例，更是2028大選前哨戰，各陣營都不敢鬆懈，全力衝刺。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116331.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116331.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/f4/60/36/9b/f460369b826fe2ab4a5c2edd9cfbd00c.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff4%2F60%2F36%2F9b%2Ff460369b826fe2ab4a5c2edd9cfbd00c.webp&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111929.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111929.jpg&q=75"></div>
 
 標籤：台中、立委、補選、何欣純、劉方慈
 
@@ -86,9 +86,9 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611243104597.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610273094360.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610273094360.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116070.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116070.jpg&q=75"></div>
 
 標籤：台北市、國民黨、蔣萬安、市政、詹為元
 
@@ -112,9 +112,9 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 葡萄牙足球員C羅說：「如果我現在有他(姆巴佩)的速度，我再踢10年都沒問題，我一定能進2000球。」已經41歲的C羅，也提到自己和梅西，離退休愈來愈近，期待姆巴佩這一代，接下世界足壇的棒子。而追求生涯第1000球的過程，難免感到焦慮，但他相信只要保持耐心，千球總有一天會到來。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115358.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115358.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112957.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112957.jpg&q=75"></div>
 
 標籤：阿拉伯聯合大公國、足球、杜拜、C羅、姆巴佩
 
@@ -142,13 +142,45 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 本來想到挪威，開心過耶誕節，體驗北歐風情，卻意外碰上租車烏龍，所幸後續處理成功，這旅途意外插曲有驚無險。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117210.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117210.jpg&q=1"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117211.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117209.jpg"></div>
 
 標籤：旅遊、遊客、挪威、出國、租車
+
+
+---
+### 汽旅開價2.8億出售　「脆友首購村」網招56人集資 - 綜合
+
+*2026-12-28 18:35｜華視新聞網*
+
+汽旅開價2.8億出售 「脆友首購村」網招56人集資
+
+沒想到現在連買旅館都能糾團集資！台南新營一間汽車旅館，傳出開價2.8億元出售，總共57間房，有網友提議找56個人合資，一人出資500萬元，甚至連名稱都想好，叫做「脆友首購村」，逗趣提議在網路上引發熱烈討論。不過，56個人共同持有一間旅館，真的能實現嗎？除了產權分配，還有貸款及管理等問題，房仲分析，這類旅館其實更適合建商或土地開發業者接手。
+
+外觀一扇扇的小窗戶，鏡頭再往裡面帶，一整排門牌號碼，這其實是一間汽車旅館，而這間旅館近期傳出要出售，沒想到竟然有網友突發奇想，提議找人合資買下來。
+
+旅館開價2.8億元，總共57間房，網友笑稱可以找56個人一起出資，一人500萬元，還點出，房間不但有獨立車庫，還配有按摩浴缸，設備相當齊全，讓不少人越看越心動，甚至連社區名稱都想好了，叫做「脆友首購村」，逗趣提議引發討論。
+
+民眾說：「網友們其實都滿有才的，就是可以建議政府把它買下來，然後當成社宅來使用。」民眾說：「我不會想要購買，因為它畢竟是套房。」這地點就在台南新營區，網友集資買旅館，在網路上討論得沸沸揚揚，不過內部員工對老闆要出售的消息，似乎還不知情。
+
+當事旅館員工說：「我沒有接收到這個(消息)。」當事旅館業者說：「我們就是想賣而已，因為沒有人要接手，所以我們就，好價錢就賣。」
+
+網友的玩笑歸玩笑，但如果要找這麼多人合資買下一間旅館，恐怕還有不少現實問題要克服，除了產權如何分配，銀行也未必願意貸款給這麼多互不認識的共有人，意味著每個人都得準備500萬元現金，另外，旅館原本是一房一車庫的設計，未來如果要作為社區使用，後續公共空間以及管委會運作，也都是需要考量的問題。
+
+房仲業者蔣貹賢說：「這是一個很成功的，引起注意的一個銷售策略啦，有興趣的應該是類似像建商，去做一個開發，這樣的一個目的，會是比較適合。」
+
+雖然目前看來比較像是一場網路玩笑，但也反映出房價高漲，讓買房這件事有了更多天馬行空的想像，甚至連旅館都能成為，網友揪團合資的目標。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117174.jpg&q=1"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117173.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117171.jpg&q=1"></div>
+
+標籤：汽車旅館、集資、出售
 
 
 ---
@@ -176,93 +208,13 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 
 ---
-### 陸軍女中尉營區墜亡　家屬控生前遭男軍官霸凌 - 綜合
-
-*2026-12-29 12:20｜華視新聞網*
-
-陸軍女中尉營區墜亡 家屬控生前遭男軍官霸凌
-
-陸軍第六軍團步兵206旅的一名王姓女中尉，今年中秋連假結束返營後，10月1日在營區墜樓，送醫不治！女中尉的母親今(29)日出面控訴，女兒生前在軍中擔任旅部文書官時遭受霸凌，軍中一名交接業務的男軍官，時常對女兒辱罵咆哮，更因此前往身心科就診，向軍隊反映希望能調回部隊，沒想到還是發生憾事。軍方回應，相關人員言行不當，都已經完成懲處。
-
-王姓女中尉母親說：「我趕往的時候，我只看見我女兒一身軍服的躺在急診台上。」悲痛萬分指證歷歷，陸軍六軍團206旅王姓女中尉的母親，指控女兒在軍中遭到霸凌後墜樓身亡。
-
-女兒手機內有兩段錄音，家屬發現軍中一名交接業務的男軍官，常常對女兒痛罵咆哮。男軍官VS.王姓女中尉說：「那他那個要怎麼函文給她呀，妳再問我一次，妳再問我一次，他X的妳上次還跟我在那邊做，是什麼(是怎樣，是怎樣)。」
-
-音檔內男軍官口氣明顯不耐煩，大罵王姓女中尉，為什麼都教不會，男軍官VS.王姓女中尉說：「啊妳又跟別人講說我沒有教，學長我沒有，你很認真教我，妳的話我相信嗎，上次就跑去跟那個講了，害我又被念一下(學長妳被誰念)，不然咧，被副旅念啊，就是說對妳很兇啊，對妳怎麼樣。」
-
-這名女中尉原本擔任連部排長，曾向上反映帶兵壓力大，7月底前往身心科就診，8月調任旅部文書官疑似遭到霸凌，9月25日再向軍隊反映希望能調回部隊，結果10月1日被發現，在營區著軍裝墜樓死亡。
-
-王姓女中尉母親說：「在中秋連假的時候，女兒還一起跟我們到南部開心出遊，怎麼會走上這條絕路。」女中尉母親指控，部隊曾幫忙女兒接受關懷輔導和就醫，但她返營後藥品卻遭管制，沒辦法定期服用。
-
-另外家屬不滿軍方在告別式後，催促辦理除戶以便申請撫卹，但申請名目竟為「因病撫卹」，家屬覺得軍方根本想甩鍋，王姓女中尉母親說：「不得已只好接受軍方的，說是女兒輕生的事。」
-
-對此陸軍六軍團回應，針對部隊相關管理人員，言行不當等疏失，都已依權責完成行政懲處，當時的旅長記大過1次並調任諮議官，旅政戰主任記過兩次並調離現職，而針對撫卹事宜，已向家屬說明相關規定，家屬則表示，等司法調查明確後再研議，現在只想釐清女兒生前究竟遭遇什麼，想討回一個公道。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116956.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116953.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116950.jpg"></div>
-
-標籤：陸軍、霸凌、中尉、女中尉、墜亡
-
-
----
-### 台中榮總名醫爆收回扣！　醫材每支抽35%「涉貪665萬」遭起訴 - 社會
-
-*2026-12-29 10:35｜華視新聞網*
-
-台中榮總名醫爆收回扣！ 醫材每支抽35%「涉貪665萬」遭起訴
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/80/0c/50/e7/800c50e7a011196e538e4f7e7a9a6b09.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
-
-台中榮總神經醫學中心副主任鄒錫凱日前遭指控在辦公室收賄，檢方介入調查發現，鄒錫凱涉嫌與醫材廠商約定提取回扣，自2024年7月至今共收賄665萬元。台中地檢署近日偵結，依貪污治罪條例對於職務上之行為收受賄賂罪將他起訴。不過檢方考量鄒錫凱坦承犯行，並繳回全部犯罪所得，建請法院減刑並從輕量刑。
-
-檢方調查，鄒錫凱於2004年起任職台中榮總，2024年起擔任神經醫學中心代理科主任，今年3月陞兼副主任，負責神經外科醫材採購。而某醫材公司黃姓負責人在10多年前就拜訪鄒錫凱，並與其約定提取回扣。而鄒錫凱在辦理「腰椎軟骨止血氣化槍」採購案時，與統包商魏男議定，每支決標價5萬元的氣化槍抽成35%，即1萬7500元。
-
-檢方表示，魏男按照每月購入數量計算，回報給醫材公司黃姓負責人，黃妻計算金額領現交給魏男，再裝入牛皮紙袋後送到鄒錫凱手上。檢方查出，鄒錫凱收受獻金地點，包含醫院外、補習班外、住處後門以及醫院停車場，也會指示助理林男協助。
-
-檢方統計，2024年7月至2026年9月間，台中榮總因鄒錫凱手術購入380支氣化槍，鄒共收賄665萬元；另今年10月26支的45.5萬元賄款已期約，但因檢方再11月20日發動搜索未及收受。
-
-鄒錫凱與代收的林姓研究助理，還有黃姓廠商夫妻與魏姓業者等5人於偵查中均坦承犯行，鄒錫凱也於偵查中自動繳交全部犯罪所得。檢方依貪污收受賄賂罪嫌起訴鄒錫凱與林姓助理，另依行賄罪起訴黃姓廠商夫妻與魏姓業者，建請法院依法減刑並從輕量刑。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/c8/b0/f2/c5/c8b0f2c5ded6fda7672542be71dcf179.webp"></div>
-
-標籤：貪污、起訴、賄賂、台中榮總、回扣、醫材
-
-
----
-### 7-8月統一發票「4張千萬獎」未領！買10元飲料就中獎　消費地點曝 - 生活
-
-*2026-12-29 11:10｜華視新聞網*
-
-4張千萬發票未領！ 領獎期限、消費地點曝
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/a6/6b/9c/6d/a66b9c6d8d9f13ffa49c86050ff74778.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
-
-今年7-8月期統一發票領獎期限至明(2027)年1月5日止，財政部指出，目前4張1000萬元特別獎未領，分布在台北市、桃園市及台南市，其中2名幸運兒僅花10元就中千萬，提醒民眾逾期未領獎金將全數充公。另外，9、10月期統一發票千萬元特別獎共開出20張中獎發票，目前仍有8張尚未兌領，領獎期限至明年3月5日止。
-
-2026年7、8月期統一發票千萬元特別獎號碼為「89996565」，共開出17張中獎發票。財政部提醒，目前仍有4張未兌領，獎金合計4000萬元，分別是Uber處理費10元、桃園市八德區豐德路大和五金消費1004元、桃園市桃園區安慶街安慶藥局購買感冒液100元、台南市鹽水區金和路全家便利商店購買鋁箔包飲料10元。
-
-另外，今年9-10月期統一發票千萬元特別獎號碼「97606522」共開出20張中獎發票，財政部表示，目前仍有8張千萬元特別獎尚未兌領，領獎期限至明年3月5日止，逾期未領獎金將全數充公。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611193102818.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3a%2F58%2F46%2Fdf%2F3a5846df04c1381181a435b2a6eef3ff.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610063086640.jpg&q=1"></div>
-
-標籤：獎金、發票、中獎
-
-
----
 ### 台中育兒租金補貼1/1開放申請！　0-12歲子女補助4000元、人數無上限 - 生活
 
 *2026-12-29 12:35｜華視新聞網*
 
 台中育兒租金補貼1/1開放申請！ 0-12歲子女補助4000元、人數無上限
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/22/56/56/9f/2256569fc31dc1252645c9022ee3ce26.webp"></div><p align="center"><em>(圖/台中市政府 提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F22%2F56%2F56%2F9f%2F2256569fc31dc1252645c9022ee3ce26.webp&q=75"></div><p align="center"><em>(圖/台中市政府 提供)</em></p>
 
 為減輕租屋家庭育兒負擔，台中市政府運用囤房稅稅收辦理「台中市育兒租金補貼」，自明（116）年1月1日起至12月31日受理申請。台中市政府住宅發展工程處表示，凡在台中租屋且符合財稅規定的市民，每名0至12歲子女可獲4,000元補助，補助子女數不設上限，承租社會住宅的家庭也可申請，預計補貼約1萬6,930戶，若經費提前用罄，將提前停止受理。
 
@@ -272,11 +224,69 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 住宅處提醒，採紙本申請的民眾，請於受理期間填妥申請書及備妥相關文件，於上班時間親送至住宅處住宅服務科（台中市西屯區文心路二段588號行政1館），或以郵寄方式提出申請，申請日期以寄出時郵戳為憑。相關補貼資訊及申辦疑問，可洽諮詢服務專線04-2293-6001。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116957.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116957.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116956.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116956.jpg&q=75"></div>
 
 標籤：台中、補助、租金、育兒
+
+
+---
+### 高雄小吃店「湯不單賣」引議　店家：製作程序繁複 - 綜合
+
+*2026-12-28 18:55｜華視新聞網*
+
+高雄小吃店「湯不單賣」引議 店家：製作程序繁複
+
+高雄三民區一間小吃店，因為不單獨販售湯品，引發網友熱議。有人認為，想喝碗湯卻得搭配其他餐點，實在不方便；但也有人認為，店家有自己的經營考量。小吃店老闆表示，湯品從備料到製作過程相當繁瑣，加上年紀大了，實在無法負荷，這家店主要是賣米粉和炒麵，湯品只是搭配餐點，如果只單買湯，對店家來說，負擔也會增加。
+
+老闆站在熱鍋前，快手翻炒米粉，熱騰騰的米粉起鍋後，接著搭配豆芽菜，淋上香氣四溢的肉燥，最後再來上一碗豬血湯，是不少饕客心中的經典組合。
+
+這地點就在高雄三民區，不過近期，有民眾無奈發文表示，想買豬血湯但沒有單賣，點開評論，也有好多民眾遇到同樣困擾，店家門口也直接貼出公告，寫著「不單賣湯」，意外引發討論。
+
+民眾說：「這樣我沒有辦法接受，因為有時候就真的說，我們有一個便當，當然我們的需求就只是要湯而已，如果要的話，就一個東西(主食)，一個湯，有主食有湯，吃起來也比較合口味。」
+
+有些民眾無法接受，但也有人認為，店家有自己的經營考量，仔細看看價目表，店內總共販售6種湯品，最貴的綜合湯要價70元，單價也不便宜，但為什麼不願意單獨販售，老闆也親自說明。
+
+米粉店業者說：「年紀大了，做不出來，做工複雜，整理比較複雜，所以做不出來。」店家湯品之所以這麼受歡迎，關鍵就在食材處理很講究，像是豬大腸得經過多次清洗，烹煮才能分裝備用。
+
+民眾說：「它的湯是一些內臟下去熬，湯喝起來會比較濃郁，而且他們把那些處理得很乾淨。」而這家店主要是販售米粉和炒麵，湯品只是搭配餐點，如果只單買湯，對店家來說也會增加負擔，民眾有自身消費需求，店家也有經營上的考量，一碗湯能不能單獨販售，意外成為網友討論焦點。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117187.jpg&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117186.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117175.jpg&q=1"></div>
+
+標籤：小吃店、高雄、湯品
+
+
+---
+### 吃燒肉「換烤網」要收錢？　連鎖品牌陸續祭新制 - 生活
+
+*2026-12-28 18:55｜華視新聞網*
+
+吃燒肉「換烤網」要收錢？ 連鎖品牌陸續祭新制
+
+過去到餐廳吃燒肉，換烤網常常是免費，不過往後可能也得多掏錢了！陸續有燒肉品牌宣布，換烤網要加收費用，業者無奈的說，原物料與人力成本攀升，比起漲價、或是加收服務費，收取換烤網的金額，已經算是最折衷的辦法，但還是有部分消費者難以接受。
+
+無論精品和牛，還是平價燒烤，無肉不歡的老饕，就愛烤網上這一味，只是片片燒肉色香味俱全，片片烤網恐怕得多掏錢，從2027年1月6日開始，這家連鎖燒肉品牌，換一次烤網得花5塊錢，業者解釋原物料和人力成本，持續高漲真的扛不住。
+
+連鎖個人燒肉行銷總監楊惠珍說：「第一個(方案)是要不要去調商品的價格，那第二個的部分，要不要去收10%的服務費，後續選擇是，換烤網去做收費，評估下來講的話，這個的方案，是對消費者來講是最友善的。」
+
+其實不只這家，主打個人餐的日式燒肉，牛排老店跨足燒肉品牌，開幕初期換一片烤網，酌收8元後來調降到5元，超過200克肉品套餐，能免費換網一次，還有全台第一家的，迴轉燒肉店菜單加購區，換烤網一樣加價5塊錢。
+
+消費者說：「太貴了啦，很貴欸，3元吧，1、2元差不多，我覺得他們(店家)，本來就應該算在(價格)裡面。」像是這間「吃到飽」的燒肉店，每桌顧客平均換10次烤網，重複性使用每次刷洗都是成本，因此不依賴人工而是交給機器。
+
+非當事燒肉餐廳業者程小姐說：「人工的話其實就更，更麻煩一些，因為現在很多餐飲，包含我們，有時候也都是長期都會缺人，那這個的話，就要自己去手刷然後泡東西，這個時間上面，其實是很浪費時間的。」餐飲業人力荒未解，原物料成本節節攀升，業者想方設法在保持營運，與兼顧實惠中取得平衡。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117175.jpg&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117174.jpg&q=1"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117173.jpg"></div>
+
+標籤：收費、燒肉、烤網
 
 
 ---
@@ -302,7 +312,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117198.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117186.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117186.jpg&q=75"></div>
 
 標籤：台北、明華園、文山區、木柵、嚴重車禍
 
@@ -328,11 +338,11 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 除了跨年活動之外，高雄也提前為明年「冬日遊樂園」暖身，以小小兵作為活動主題IP，設計動漫行人號誌，兩種燈號不同表情，呆萌模樣也成為街頭限定彩蛋。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116967.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116967.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff9%2F4b%2Fea%2Fd7%2Ff94bead754b5af5bb0d28e5e442b5c02.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107348.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107348.jpg&q=75"></div>
 
 標籤：卡位、人潮、跨年
 
@@ -360,7 +370,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 進一步觀察瑞絲朗(Restylane)正面討論，「使用後感受與維持度」及「質地與觸感」最常被提及，各約占三成多，其次為「劑型與部位選擇」，占近三成。也有網友分享施打經驗，表示「 要選對品牌～瑞絲朗Lyft高支撐力、低吸水性，不會位移！很自然～ 」，從術後是否自然、觸感如何，到不同部位的劑型選擇，成網友選擇瑞絲朗的原因。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2Fcf%2Feb%2Fd9%2Fedcfebd91f0551142a6d4dc4ef136ebc.webp&q=1"></div><p align="center"><em>圖三：瑞絲朗正面討論提及面向占比</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2Fcf%2Feb%2Fd9%2Fedcfebd91f0551142a6d4dc4ef136ebc.webp&q=75"></div><p align="center"><em>圖三：瑞絲朗正面討論提及面向占比</em></p>
 
 整體而言，饅化疑慮升溫，反映網友對術後自然感與填充用量的重視。在此次觀察的三大玻尿酸品牌中，瑞絲朗(Restylane)網路好感度居首，正面討論「使用後感受與維持度」及「質地與觸感」最常被提及，多元劑型也受網友肯定。實際施打仍需由合格醫師依個人條件評估，充分溝通預期變化、用量規劃與可能風險。
 
@@ -410,11 +420,11 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116886.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116886.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117213.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117213.jpg&q=1"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -442,7 +452,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117171.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117171.jpg&q=1"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -518,9 +528,9 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612293117264.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293117264.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117245.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117245.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -556,8 +566,8 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116997.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116997.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116995.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116995.jpg&q=1"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T16:18:28+00:00</updated>
+  <updated>2026-12-29T16:44:33+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,26 +21,6 @@
     <published>2026-12-29T15:51:58+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c6n88rgk1e30o</id>
-    <title>Bombs and severed ties: What's next after US strikes on Cuba?</title>
-    <updated>2026-12-29T01:01:47+00:00</updated>
-    <content type="html"><![CDATA[<p>The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c6n88rgk1e30o"/>
-    <summary>The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.</summary>
-    <published>2026-12-29T01:01:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq999y8ezkxxo</id>
-    <title>Discount retailer Poundstretcher on brink of administration</title>
-    <updated>2026-12-29T16:18:28+00:00</updated>
-    <content type="html"><![CDATA[<p>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq999y8ezkxxo"/>
-    <summary>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.</summary>
-    <published>2026-12-29T16:18:28+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o</id>
     <title>Snow and ice warnings for parts of UK as colder weather set to arrive</title>
     <updated>2026-12-29T16:09:29+00:00</updated>
@@ -49,6 +29,16 @@
     <link href="https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o"/>
     <summary>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.</summary>
     <published>2026-12-29T16:09:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o</id>
+    <title>Finland's president tells BBC how Putin apologised for downed Russian missile</title>
+    <updated>2026-12-29T16:44:33+00:00</updated>
+    <content type="html"><![CDATA[<p>Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o"/>
+    <summary>Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.</summary>
+    <published>2026-12-29T16:44:33+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c64gg5nzdd15o</id>
@@ -61,6 +51,16 @@
     <published>2026-12-29T05:48:49+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq999y8ezkxxo</id>
+    <title>Discount retailer Poundstretcher on brink of administration</title>
+    <updated>2026-12-29T16:18:28+00:00</updated>
+    <content type="html"><![CDATA[<p>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq999y8ezkxxo"/>
+    <summary>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.</summary>
+    <published>2026-12-29T16:18:28+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo</id>
     <title>Harry Potter series reaches 46.8m global viewers, HBO owners say</title>
     <updated>2026-12-29T11:27:13+00:00</updated>
@@ -71,14 +71,14 @@
     <published>2026-12-29T11:27:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o</id>
-    <title>England crumble to huge defeat in second Test</title>
-    <updated>2026-12-29T13:15:53+00:00</updated>
-    <content type="html"><![CDATA[<p>England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo</id>
+    <title>Well-known English cricket figure linked to spiking and sexual assault allegations</title>
+    <updated>2026-12-29T13:57:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o"/>
-    <summary>England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.</summary>
-    <published>2026-12-29T13:15:53+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo"/>
+    <summary>Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.</summary>
+    <published>2026-12-29T13:57:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo</id>
@@ -91,24 +91,24 @@
     <published>2026-12-29T03:21:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6ewwkd04rq4o</id>
-    <title>Man arrested after woman found dead in Dulwich</title>
-    <updated>2026-12-29T13:46:13+00:00</updated>
-    <content type="html"><![CDATA[<p>A man, 43, is arrested on suspicion of murder after a woman in her 60s is found dead in south London.
+    <id>https://www.bbc.co.uk/news/articles/crd6653ew5eno</id>
+    <title>Tribute to dad stabbed outside home on Christmas Day</title>
+    <updated>2026-12-29T16:06:35+00:00</updated>
+    <content type="html"><![CDATA[<p>David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6ewwkd04rq4o"/>
-    <summary>A man, 43, is arrested on suspicion of murder after a woman in her 60s is found dead in south London.</summary>
-    <published>2026-12-29T13:46:13+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/crd6653ew5eno"/>
+    <summary>David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.</summary>
+    <published>2026-12-29T16:06:35+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo</id>
-    <title>Well-known English cricket figure linked to spiking and sexual assault allegations</title>
-    <updated>2026-12-29T13:57:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o</id>
+    <title>England crumble to huge defeat in second Test</title>
+    <updated>2026-12-29T13:15:53+00:00</updated>
+    <content type="html"><![CDATA[<p>England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo"/>
-    <summary>Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.</summary>
-    <published>2026-12-29T13:57:24+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o"/>
+    <summary>England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.</summary>
+    <published>2026-12-29T13:15:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq7778nxlre4o</id>
@@ -141,6 +141,16 @@
     <published>2026-12-29T15:03:20+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/c6n88rgk1e30o</id>
+    <title>Bombs and severed ties: What's next after US strikes on Cuba?</title>
+    <updated>2026-12-29T01:01:47+00:00</updated>
+    <content type="html"><![CDATA[<p>The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c6n88rgk1e30o"/>
+    <summary>The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.</summary>
+    <published>2026-12-29T01:01:47+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o</id>
     <title>How the rivalry between the US and Cuba began</title>
     <updated>2026-12-29T15:02:48+00:00</updated>
@@ -159,16 +169,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6d99q3lgje4o"/>
     <summary>Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.</summary>
     <published>2026-12-29T02:49:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwe99ne5gngdo</id>
-    <title>Democrats push war powers measure after Trump's strikes</title>
-    <updated>2026-12-29T01:41:10+00:00</updated>
-    <content type="html"><![CDATA[<p>Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwe99ne5gngdo"/>
-    <summary>Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.</summary>
-    <published>2026-12-29T01:41:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3vg2d0d59pwo</id>
@@ -241,6 +241,16 @@
     <published>2026-12-29T07:10:25+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cv8ee76r02g9o</id>
+    <title>Mum killed at Christmas was kind friend, say family</title>
+    <updated>2026-12-29T16:19:05+00:00</updated>
+    <content type="html"><![CDATA[<p>Claire Harvey's family say they are "heartbroken" following her death on Christmas Day.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cv8ee76r02g9o"/>
+    <summary>Claire Harvey's family say they are "heartbroken" following her death on Christmas Day.</summary>
+    <published>2026-12-29T16:19:05+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o</id>
     <title>Co-op ram-raid gang sentenced for shop attacks</title>
     <updated>2026-12-29T15:14:44+00:00</updated>
@@ -269,16 +279,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqn00l7z008zo"/>
     <summary>Councils say a "chronic short supply" of speech and language therapists could undermine the plans.</summary>
     <published>2026-12-29T03:11:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo</id>
-    <title>One dead and five injured after California Sikh temple shooting</title>
-    <updated>2026-12-29T14:27:41+00:00</updated>
-    <content type="html"><![CDATA[<p>Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo"/>
-    <summary>Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.</summary>
-    <published>2026-12-29T14:27:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cxg55y535y61o</id>

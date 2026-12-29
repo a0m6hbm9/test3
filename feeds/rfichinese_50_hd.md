@@ -1,3 +1,59 @@
+### 世界上最后几个共产主义国家
+
+*2026-12-29 17:12｜古莉*
+
+法新社12月28日巴黎讯：除古巴外（美国周一对该国发动了袭击），全球尚有四个共产主义国家：中国、老挝、越南和朝鲜。
+
+发表时间： 29/12/2026 - 18:12
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fef8817b0-03aa-11f2-9799-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-09T034001Z-152152480-RC204PAVDAT3-RTRMADP-3-CHINA-AIRSHOW.jpg&q=75"></div><p align="center"><em>A flag of Chinese Communist Party (CCP) flies next to a mobile missile launcher seen in the background at the China International Aviation and Aerospace Exhibition, or Airshow China, in Zhuhai, Guangdong Province, China, December 9, 2026. REUTERS/Maxim Shemetov</em></p>
+
+A flag of Chinese Communist Party (CCP) flies next to a mobile missile launcher seen in the background at the China International Aviation and Aerospace Exhibition, or Airshow China, in Zhuhai, Guangdong Province, China, December 9, 2026. REUTERS/Maxim Shemetov REUTERS - Maxim Shemetov
+
+这些实行一党制、奉行马克思主义-列宁主义、镇压一切反对派且没有言论自由的国家，总人口超过15亿。目前除朝鲜外，其余国家均已向市场经济开放。
+
+1949年10月1日，毛泽东宣布成立中华人民共和国。
+
+现任最高领导人习近平于2012年当选中国共产党中央委员会总书记，次年当选国家主席；在修改了宪法后，他可以无限期担任该职。
+
+北京当局被西方指责侵犯人权，特别是在新疆地区针对穆斯林维吾尔族少数民族的所作所为。
+
+中国于2001年加入世界贸易组织（WTO），已成为世界第二大经济体，并宣称于2020年底消除了“绝对贫困”。
+
+然而，其经济增长率——官方预测2025年为5%——已降至数十年来最低水平之一（疫情因素除外）。
+
+中国于2016年终止了独生子女政策。可是，近年来其出生率持续下降，据联合国预测，中国人口可能从目前的14亿减少到2100年的6.33亿。
+
+1975年底，在革命者推翻君主制后，这个前法国殖民地转为共产主义国家。
+
+1986年，老挝人民革命党（PRPL）决定推行经济自由化。万象证券交易所于2011年正式成立，该国于2013年加入世贸组织。
+
+老挝欠中国的债务数额巨大：中国为其第一条铁路（连接老挝首都万象与中国昆明市）提供了大部分资金。该国仍是亚洲最贫穷的国家之一。
+
+在1964年至1973年越南战火蔓延至其境内期间，老挝人均承受炸弹数量居各国之首；该国也是最早批准《奥斯陆集束弹药公约》的国家之一。这个公约自2010年起生效。
+
+越南战争结束时，1975年4月30日，北方共产主义者攻占了南方的西贡。次年，国家实现统一，首都定为河内。
+
+越南共产党（VCP）于20世纪80年代末转向市场经济。
+
+这个目前拥有1亿人口的国家，在1994年美国解除禁运后吸引了众多外国投资者。2000年，胡志明市（原西贡）证券交易所成立，2007年越南加入了世贸组织（WTO）。2025年，其国内生产总值（GDP）增长了8%，成为亚洲经济体中的成功典范。
+
+据世界银行称，过去几十年间“快速且持续”的经济增长，加上贫困的减少，为“人们的生活带来了具体的改善”。
+
+自1948年建国以来，这个“与世隔绝的国家”一直由金氏王朝铁腕统治，现任领导人金正恩作为朝鲜劳动党（WPK）总书记，代表着金氏王朝第三代。
+
+自2011年掌权以来，他最初曾容许非常有限放松国家对经济的控制。多年来，该国经济一直处于奄奄一息状态，并长期面临粮食短缺。在20世纪90年代中期至后期——该国称之为“艰苦跋涉”的时期——有数十万人因饥饿而死亡。
+
+朝鲜在2006年至2017年间进行过六次核试验，并于2023年将拥核国家地位写入宪法。该国声称，鉴于其认为美国及其盟国构成的军事威胁，朝鲜需要具备威慑力量，因此频繁进行弹道导弹试验。
+
+朝鲜与俄罗斯显著拉近了彼此的关系，朝鲜还通过提供部队和装备支持俄罗斯在乌克兰的战争行动。
+
+联合国谴责平壤当局的侵犯人权行为，特别提到强迫劳动以及利用新技术收紧对公民的监控。
+
+標籤：国际、政治
+
+
+---
 ### 首尔：2026年朝鲜窃取了价值69亿美元的虚拟资产
 
 *2026-12-29 14:46｜古莉*
@@ -6,7 +62,7 @@
 
 发表时间： 29/12/2026 - 15:46
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/999aa82e-d43c-11f1-8551-a575454bc579/w:1024/p:16x9/2026-10-30T080034Z-1706611026-RC2JDOA5UY82-RTRMADP-3-FINTECH-CRYPTO-BINANCE-HACK.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>全球最大的加密货币交易所币安（Binance）遭遇了黑客攻击。2026年10月</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F999aa82e-d43c-11f1-8551-a575454bc579%2Fw%3A1024%2Fp%3A16x9%2F2026-10-30T080034Z-1706611026-RC2JDOA5UY82-RTRMADP-3-FINTECH-CRYPTO-BINANCE-HACK.jpg&q=75"></div><p align="center"><em>全球最大的加密货币交易所币安（Binance）遭遇了黑客攻击。2026年10月</em></p>
 
 全球最大的加密货币交易所币安（Binance）遭遇了黑客攻击。2026年10月 © Dado Ruvic / Reuters
 
@@ -38,7 +94,7 @@
 
 发表时间： 29/12/2026 - 15:59
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f24208ca-0397-11f2-81f3-c96e65c7c051/w:1024/p:16x9/2026-12-28T071950Z-289758623-RC2TGPAJZ3P0-RTRMADP-3-BANGLADESH-POLITICS-HASINA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月28日，被罢免的孟加拉国总理谢赫·哈西娜在安保措施加强的情况下，抵达位于印度与孟加拉边界的佩特拉波尔陆路口岸，准备返回孟加拉国。路透社/阿德南·阿比迪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff24208ca-0397-11f2-81f3-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-28T071950Z-289758623-RC2TGPAJZ3P0-RTRMADP-3-BANGLADESH-POLITICS-HASINA.jpg&q=75"></div><p align="center"><em>2026年12月28日，被罢免的孟加拉国总理谢赫·哈西娜在安保措施加强的情况下，抵达位于印度与孟加拉边界的佩特拉波尔陆路口岸，准备返回孟加拉国。路透社/阿德南·阿比迪</em></p>
 
 2026年12月28日，被罢免的孟加拉国总理谢赫·哈西娜在安保措施加强的情况下，抵达位于印度与孟加拉边界的佩特拉波尔陆路口岸，准备返回孟加拉国。路透社/阿德南·阿比迪 REUTERS - Adnan Abidi
 
@@ -70,7 +126,7 @@
 
 发表时间： 29/12/2026 - 15:21
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f33581bc-14d9-11ea-80b2-005056a99247/w:1024/p:16x9/901c4ac198d228fe0bb7007fcd8c7ab7d3204589_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片 2013年4月8日，中国外交部发言人洪磊在北京举行的记者会上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff33581bc-14d9-11ea-80b2-005056a99247%2Fw%3A1024%2Fp%3A16x9%2F901c4ac198d228fe0bb7007fcd8c7ab7d3204589_0.jpg&q=75"></div><p align="center"><em>资料图片 2013年4月8日，中国外交部发言人洪磊在北京举行的记者会上。</em></p>
 
 资料图片 2013年4月8日，中国外交部发言人洪磊在北京举行的记者会上。 AFP/Archivos
 
@@ -100,7 +156,7 @@
 
 发表时间： 29/12/2026 - 14:24
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2a843ad2-ddff-11f1-ab65-3f371022a770/w:1024/p:16x9/AP25132076082143.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年5月12日星期一，中国外交部长王毅（右）与古巴外交部长布鲁诺·罗德里格斯·帕里利亚在中国北京钓鱼台国宾馆会晤前握手。（弗洛伦斯·罗/美联社供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2a843ad2-ddff-11f1-ab65-3f371022a770%2Fw%3A1024%2Fp%3A16x9%2FAP25132076082143.jpg&q=75"></div><p align="center"><em>2025年5月12日星期一，中国外交部长王毅（右）与古巴外交部长布鲁诺·罗德里格斯·帕里利亚在中国北京钓鱼台国宾馆会晤前握手。（弗洛伦斯·罗/美联社供图）</em></p>
 
 2025年5月12日星期一，中国外交部长王毅（右）与古巴外交部长布鲁诺·罗德里格斯·帕里利亚在中国北京钓鱼台国宾馆会晤前握手。（弗洛伦斯·罗/美联社供图） AP - FLORENCE LO
 
@@ -126,7 +182,7 @@
 
 发表时间： 29/12/2026 - 14:10
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/99cfd73c-0386-11f2-a9fd-dda51d11c6f2/w:1024/p:16x9/2026-12-29T114200Z-2146333762-RC2MHPA51GKJ-RTRMADP-3-CUBA-CRISIS-SATELLITE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月28日，古巴哈瓦那——在美国总统唐纳德·特朗普表示美国已对古巴首都哈瓦那的军事设施实施打击并摧毁了进攻性无人机后，一张卫星图像显示了哈瓦那港建筑受损的情况。Pléiades Neo © Airbus DS 2026/路透社供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F99cfd73c-0386-11f2-a9fd-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-29T114200Z-2146333762-RC2MHPA51GKJ-RTRMADP-3-CUBA-CRISIS-SATELLITE.jpg&q=75"></div><p align="center"><em>2026年12月28日，古巴哈瓦那——在美国总统唐纳德·特朗普表示美国已对古巴首都哈瓦那的军事设施实施打击并摧毁了进攻性无人机后，一张卫星图像显示了哈瓦那港建筑受损的情况。Pléiades Neo © Airbus DS 2026/路透社供图</em></p>
 
 2026年12月28日，古巴哈瓦那——在美国总统唐纳德·特朗普表示美国已对古巴首都哈瓦那的军事设施实施打击并摧毁了进攻性无人机后，一张卫星图像显示了哈瓦那港建筑受损的情况。Pléiades Neo © Airbus DS 2026/路透社供图 via REUTERS - PlÃ©iades Neo Â© Airbus DS 2026
 
@@ -166,7 +222,7 @@
 
 发表时间： 29/12/2026 - 10:23 更改时间： 29/12/2026 - 10:27
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e90f3f0a-f8ae-11f1-8081-216aed18483f/w:1024/p:16x9/2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe90f3f0a-f8ae-11f1-8081-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg&q=75"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
 
 12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。 © 路透社图片
 
@@ -202,33 +258,27 @@
 
 
 ---
-### 遭多国制裁的缅甸总统敏昂莱首度正式访港　香港接连迎迓人权争议政要惹关注
+### 美军加油机仍在古巴附近　空袭后军事行动威胁未歇
 
-*2026-12-29 09:02｜更新：2026-12-29 09:14｜香港特约记者 麦燕庭*
+*2026-12-29 15:02｜RFI - 法国国际广播电台*
 
-发动军事政变推翻缅甸民选政府丶将昂山素姬拘禁多年的缅甸总统敏昂莱，今(29日)天首度正式访港，期间会与特首李家超和商界人士会面。在国际法院裁定缅甸须对罗兴亚人实施种族灭绝负责的情况下，港府正式接待敏昂莱，令人关注香港是否要加强与缅甸军政府的合作，与及近年香港接连接待涉及严重人权争议的外国政要到访的情况。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
-发表时间： 29/12/2026 - 10:02 更改时间： 29/12/2026 - 10:14
+（法新社哈瓦那29日电） 美军空袭哈瓦那港后，美国总统川普扬言要让古巴共产党领导人屈从于他的意志。美军飞机今天仍部署在古巴附近，古巴持续笼罩在美国可能再度采取军事行动的威胁下。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/4c59c6d6-0366-11f2-a1d3-595a5dbdf734/w:1024/p:16x9/29-12-%E5%B1%A1%E9%81%AD%E5%9B%BD%E9%99%85%E8%A3%81%E5%88%B6%E7%9A%84%E7%BC%85%E7%94%B8%E6%80%BB%E7%BB%9F%E6%95%8F%E6%98%82%E8%8E%B1-%E5%B7%A6-%E8%AE%BF%E6%B8%AF%E6%9C%9F%E9%97%B4-%E5%B0%86%E4%B8%8E%E7%89%B9%E9%A6%96%E6%9D%8E%E5%AE%B6%E8%B6%85-%E5%8F%B3-%E4%BC%9A%E6%99%A4-%E4%BB%A4%E4%BA%BA%E5%85%B3%E6%B3%A8%E8%BF%91%E5%B9%B4%E6%8E%A5%E8%BF%9E%E6%9C%89%E6%B6%89%E5%8F%8A%E4%B8%A5%E9%87%8D%E4%BA%BA%E6%9D%83%E4%BA%89%E8%AE%AE%E7%9A%84%E5%A4%96%E5%9B%BD%E6%94%BF%E6%B2%BB%E4%BA%BA%E7%89%A9%E5%88%B0%E8%AE%BF%E9%A6%99%E6%B8%AF%E7%9A%84%E6%83%85%E5%86%B5-Britanica%E5%92%8C%E7%89%B9%E9%A6%96%E8%84%B8%E4%B9%A6%E8%B5%84%E6%96%99%E5%9B%BE%E7%89%87-2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>屡遭国际裁制的缅甸总统敏昂莱(左)访港期间，将与特首李家超(右)会晤，令人关注近年接连有涉及严重人权争议的外国政治人物到访香港的情况。</em></p>
+发表时间： 29/12/2026 - 16:02
 
-屡遭国际裁制的缅甸总统敏昂莱(左)访港期间，将与特首李家超(右)会晤，令人关注近年接连有涉及严重人权争议的外国政治人物到访香港的情况。 © Britanica和特首脸书资料图片
+根据航班追踪网站Flightradar24.com，今天清晨至少有6架美军空中加油机在古巴附近飞行。
 
-港府昨(28日)午公布，敏昂莱将于今日抵港进行两日正式访问，并于明天在礼宾府与李家超会面。有关公告只有短短 61字，但未有披露他在港期间的其他行程及会谈议题。
+川普（Donald Trump）下令于昨天黎明前空袭古巴首都哈瓦那一座海军造船厂。在那之前数个月，美国政府持续加大对这个冷战时期对手的施压力道。
 
-根据缅甸外交部于圣诞日发布的公告，敏昂莱访港是其访华行程的一部分。他于12月27日抵达广西桂林，翌日出席由国务院总理李强及泰国总理阿努廷共同主持的第五次「澜沧江—湄公河合作」领导人会议。据缅甸官媒报道，敏昂莱于会议后参观中国红旗汽车的专题展览，与中国企业代表接触。缅甸外交部亦表示，敏昂莱访港期间将与香港商界人士会晤。
+根据官员的说法，这次攻击只造成1人受伤，但夜间空袭的轰隆巨响，仍让当地居民惊恐不已，而他们早已因古巴经济在美国压力下持续崩解而疲惫不堪。
 
-敏昂莱在国际上是一名备受争议的政治人物。他原任缅甸国防军总司令，于2021年2月发动军事政变，推翻由诺贝尔和平奖得主昂山素姬领导的民选政府，并拘捕昂山素姬等多名政治人物。在其领导下，缅甸军方大举镇压反对政变的民众及民主派人士。
+昨天入夜后，哈瓦那局势平静，并未明显看到当局特别部署军警。但一个异议团体通报，其领袖奎斯塔（Manuel Cuesta）遭到拘留。
 
-现年81岁的昂山素姬自被捕后，一直遭缅甸当局拘禁，并先后被裁定多项罪名成立。虽然缅甸当局今年先后为她减刑，并于4月将她由监狱转为软禁，但她至今仍未恢复自由。
+这是自1961年美国中央情报局（CIA）支持的猪猡湾（Bay of Pigs）入侵行动失败以来，古巴首次遭到直接军事攻击。
 
-除了发动军事政变及镇压民主运动，敏昂莱亦因缅甸军方迫害罗兴亚人等问题受到国际社会谴责，先后遭美国丶英国丶加拿大及欧盟制裁。国际法院于上月19日裁定，缅甸曾于2017年对罗兴亚人实施种族灭绝，当时敏昂莱正担任缅甸国防军总司令。这是该法院首次裁定一个国家须为种族灭绝负责。裁决公布后，英国政府宣布驱逐缅甸驻英国使馆武官，其后再对五名缅甸军方高层实施制裁。英国丶加拿大丶澳洲等十四国外长亦发表联合声明，要求缅甸全面履行法院裁决。但敏昂莱在裁决后表明，缅甸不会全面执行法院的裁决。港府在此背景下正式接待敏昂莱，令人关注香港会否进一步加强与缅甸军方支持的政府的合作关系。
-
-翻查资料，敏昂莱并非近年首名涉及重大人权争议而到访香港的外国政治人物。去年3月，菲律宾前总统杜特尔特曾以私人身分访港，并出席当地菲律宾人举办的政治集会，他在访问后返回菲律宾时，因涉嫌在推行扫毒政策期间干犯危害人类罪而被捕，并被移交国际刑事法院。
-
-李家超于2023年5月29日亦曾在礼宾府接见访港的刚果民主共和国总统齐塞克迪，商讨加强经贸及「一带一路」合作。国际人权组织「人权观察」就在齐塞克迪访港当日发表报告，批评该国警方暴力镇压和平示威者，并质疑齐塞克迪公开赞扬涉事警队主管的做法，可能影响调查的公正性。
-
-標籤：缅甸、政治
+在多国谴责这次攻击行动后，联合国安全理事会（UNSC）应俄罗斯与中国要求，将于今天稍晚召开紧急会议。
 
 
 ---
@@ -324,27 +374,33 @@
 
 
 ---
-### 数千古巴人美国大使馆外抗议　总统狄亚士-卡奈：绝不投降
+### 遭多国制裁的缅甸总统敏昂莱首度正式访港　香港接连迎迓人权争议政要惹关注
 
-*2026-12-29 11:34｜RFI - 法国国际广播电台*
+*2026-12-29 09:02｜更新：2026-12-29 09:14｜香港特约记者 麦燕庭*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+发动军事政变推翻缅甸民选政府丶将昂山素姬拘禁多年的缅甸总统敏昂莱，今(29日)天首度正式访港，期间会与特首李家超和商界人士会面。在国际法院裁定缅甸须对罗兴亚人实施种族灭绝负责的情况下，港府正式接待敏昂莱，令人关注香港是否要加强与缅甸军政府的合作，与及近年香港接连接待涉及严重人权争议的外国政要到访的情况。
 
-（法新社哈瓦那28日电） 美军今天空袭古巴首都哈瓦那后，古巴总统狄亚士-卡奈（Miguel Diaz-Canel）在美国驻古巴大使馆外向数千名示威者喊话，誓言古巴人民绝不投降。
+发表时间： 29/12/2026 - 10:02 更改时间： 29/12/2026 - 10:14
 
-发表时间： 29/12/2026 - 12:34
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4c59c6d6-0366-11f2-a1d3-595a5dbdf734%2Fw%3A1024%2Fp%3A16x9%2F29-12-%25E5%25B1%25A1%25E9%2581%25AD%25E5%259B%25BD%25E9%2599%2585%25E8%25A3%2581%25E5%2588%25B6%25E7%259A%2584%25E7%25BC%2585%25E7%2594%25B8%25E6%2580%25BB%25E7%25BB%259F%25E6%2595%258F%25E6%2598%2582%25E8%258E%25B1-%25E5%25B7%25A6-%25E8%25AE%25BF%25E6%25B8%25AF%25E6%259C%259F%25E9%2597%25B4-%25E5%25B0%2586%25E4%25B8%258E%25E7%2589%25B9%25E9%25A6%2596%25E6%259D%258E%25E5%25AE%25B6%25E8%25B6%2585-%25E5%258F%25B3-%25E4%25BC%259A%25E6%2599%25A4-%25E4%25BB%25A4%25E4%25BA%25BA%25E5%2585%25B3%25E6%25B3%25A8%25E8%25BF%2591%25E5%25B9%25B4%25E6%258E%25A5%25E8%25BF%259E%25E6%259C%2589%25E6%25B6%2589%25E5%258F%258A%25E4%25B8%25A5%25E9%2587%258D%25E4%25BA%25BA%25E6%259D%2583%25E4%25BA%2589%25E8%25AE%25AE%25E7%259A%2584%25E5%25A4%2596%25E5%259B%25BD%25E6%2594%25BF%25E6%25B2%25BB%25E4%25BA%25BA%25E7%2589%25A9%25E5%2588%25B0%25E8%25AE%25BF%25E9%25A6%2599%25E6%25B8%25AF%25E7%259A%2584%25E6%2583%2585%25E5%2586%25B5-Britanica%25E5%2592%258C%25E7%2589%25B9%25E9%25A6%2596%25E8%2584%25B8%25E4%25B9%25A6%25E8%25B5%2584%25E6%2596%2599%25E5%259B%25BE%25E7%2589%2587-2.jpg&q=75"></div><p align="center"><em>屡遭国际裁制的缅甸总统敏昂莱(左)访港期间，将与特首李家超(右)会晤，令人关注近年接连有涉及严重人权争议的外国政治人物到访香港的情况。</em></p>
 
-法新社报导，身穿橄榄绿军服的狄亚士-卡奈对群众高喊：「这里没有人会投降，该死的！」他强调古巴「从未」对美国「构成威胁」，驳斥美国总统川普（Donald Trump）的指控。
+屡遭国际裁制的缅甸总统敏昂莱(左)访港期间，将与特首李家超(右)会晤，令人关注近年接连有涉及严重人权争议的外国政治人物到访香港的情况。 © Britanica和特首脸书资料图片
 
-在美国大使馆所在的哈瓦那着名马雷贡（Malecon）滨海步道上，大量示威群众沿着大道前进，许多人挥舞古巴国旗或高举「古巴人民必胜」等不屈标语。
+港府昨(28日)午公布，敏昂莱将于今日抵港进行两日正式访问，并于明天在礼宾府与李家超会面。有关公告只有短短 61字，但未有披露他在港期间的其他行程及会谈议题。
 
-狄亚士-卡奈还强调，他的政府不会屈服于武力施压而与美国谈判。
+根据缅甸外交部于圣诞日发布的公告，敏昂莱访港是其访华行程的一部分。他于12月27日抵达广西桂林，翌日出席由国务院总理李强及泰国总理阿努廷共同主持的第五次「澜沧江—湄公河合作」领导人会议。据缅甸官媒报道，敏昂莱于会议后参观中国红旗汽车的专题展览，与中国企业代表接触。缅甸外交部亦表示，敏昂莱访港期间将与香港商界人士会晤。
 
-他说：「我们不会在承受压力、胁迫或恐吓的情况下进行对话。」这是否认川普所称美国国务卿卢比欧（Marco Rubio）将于「今天和明天」与古巴领导人进行会谈的说法。
+敏昂莱在国际上是一名备受争议的政治人物。他原任缅甸国防军总司令，于2021年2月发动军事政变，推翻由诺贝尔和平奖得主昂山素姬领导的民选政府，并拘捕昂山素姬等多名政治人物。在其领导下，缅甸军方大举镇压反对政变的民众及民主派人士。
 
-美军空袭哈瓦那造成1人受伤，并将1座海军造船厂部分设施炸成废墟。狄亚士-卡奈对此虽努力展现坚定意志，但也表明希望避免紧张情势升高。
+现年81岁的昂山素姬自被捕后，一直遭缅甸当局拘禁，并先后被裁定多项罪名成立。虽然缅甸当局今年先后为她减刑，并于4月将她由监狱转为软禁，但她至今仍未恢复自由。
 
-他稍早发表电视谈话时强调，古巴「绝不会攻击美国」。在美国大使馆外的集会上，狄亚士-卡奈也重申古巴政府正在「审慎」应对。
+除了发动军事政变及镇压民主运动，敏昂莱亦因缅甸军方迫害罗兴亚人等问题受到国际社会谴责，先后遭美国丶英国丶加拿大及欧盟制裁。国际法院于上月19日裁定，缅甸曾于2017年对罗兴亚人实施种族灭绝，当时敏昂莱正担任缅甸国防军总司令。这是该法院首次裁定一个国家须为种族灭绝负责。裁决公布后，英国政府宣布驱逐缅甸驻英国使馆武官，其后再对五名缅甸军方高层实施制裁。英国丶加拿大丶澳洲等十四国外长亦发表联合声明，要求缅甸全面履行法院裁决。但敏昂莱在裁决后表明，缅甸不会全面执行法院的裁决。港府在此背景下正式接待敏昂莱，令人关注香港会否进一步加强与缅甸军方支持的政府的合作关系。
+
+翻查资料，敏昂莱并非近年首名涉及重大人权争议而到访香港的外国政治人物。去年3月，菲律宾前总统杜特尔特曾以私人身分访港，并出席当地菲律宾人举办的政治集会，他在访问后返回菲律宾时，因涉嫌在推行扫毒政策期间干犯危害人类罪而被捕，并被移交国际刑事法院。
+
+李家超于2023年5月29日亦曾在礼宾府接见访港的刚果民主共和国总统齐塞克迪，商讨加强经贸及「一带一路」合作。国际人权组织「人权观察」就在齐塞克迪访港当日发表报告，批评该国警方暴力镇压和平示威者，并质疑齐塞克迪公开赞扬涉事警队主管的做法，可能影响调查的公正性。
+
+標籤：缅甸、政治
 
 
 ---
@@ -356,7 +412,7 @@
 
 发表时间： 29/12/2026 - 09:58
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ce4eea32-0365-11f2-99df-595a5dbdf734/w:1024/p:16x9/29-12-%E7%BE%8E%E5%9B%BD%E6%94%B6%E7%B4%A7%E5%AF%B9%E5%8D%8E%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6-%E7%96%91%E5%BD%B1%E5%93%8D%E6%B8%AF%E5%BA%9C%E5%80%9A%E9%87%8DAI%E6%92%91%E7%BB%8F%E6%B5%8E%E8%AE%A1%E5%88%92-%E9%A6%99%E6%B8%AF11%E6%9C%88%E5%87%BA%E5%8F%A3%E5%A2%9E%E5%B9%85%E5%B7%B2%E5%91%88%E6%80%A5%E9%80%9F%E6%94%BE%E7%BC%93%E7%8A%B6%E5%86%B5-%E6%B0%91%E6%94%BF%E4%BA%8B%E5%8A%A1%E5%B1%80%E5%9B%BE%E7%89%87.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国收紧对华晶片管制，疑影响港府倚重AI撑经济计划，香港11月出口增幅已呈急速放缓状况。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fce4eea32-0365-11f2-99df-595a5dbdf734%2Fw%3A1024%2Fp%3A16x9%2F29-12-%25E7%25BE%258E%25E5%259B%25BD%25E6%2594%25B6%25E7%25B4%25A7%25E5%25AF%25B9%25E5%258D%258E%25E6%2599%25B6%25E7%2589%2587%25E7%25AE%25A1%25E5%2588%25B6-%25E7%2596%2591%25E5%25BD%25B1%25E5%2593%258D%25E6%25B8%25AF%25E5%25BA%259C%25E5%2580%259A%25E9%2587%258DAI%25E6%2592%2591%25E7%25BB%258F%25E6%25B5%258E%25E8%25AE%25A1%25E5%2588%2592-%25E9%25A6%2599%25E6%25B8%25AF11%25E6%259C%2588%25E5%2587%25BA%25E5%258F%25A3%25E5%25A2%259E%25E5%25B9%2585%25E5%25B7%25B2%25E5%2591%2588%25E6%2580%25A5%25E9%2580%259F%25E6%2594%25BE%25E7%25BC%2593%25E7%258A%25B6%25E5%2586%25B5-%25E6%25B0%2591%25E6%2594%25BF%25E4%25BA%258B%25E5%258A%25A1%25E5%25B1%2580%25E5%259B%25BE%25E7%2589%2587.jpg&q=75"></div><p align="center"><em>美国收紧对华晶片管制，疑影响港府倚重AI撑经济计划，香港11月出口增幅已呈急速放缓状况。</em></p>
 
 美国收紧对华晶片管制，疑影响港府倚重AI撑经济计划，香港11月出口增幅已呈急速放缓状况。 © 民政事务局图片
 
@@ -422,7 +478,7 @@
 
 发表时间： 29/12/2026 - 09:51
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6969a38c-0356-11f2-88c0-c96e65c7c051/w:1024/p:16x9/Le-pr%C3%A9sident-Donald-Trump-participe-%C3%A0-une-visioconf%C3%A9rence-avec-des-militaires-depuis-le-domaine-de-Mar-a-Lago-%C3%A0-Palm-Beach-en-Floride-ce-jeudi-24-d%C3%A9cembre-2026.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普于日本时间下午4时，命令对古巴发动攻击。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6969a38c-0356-11f2-88c0-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FLe-pr%25C3%25A9sident-Donald-Trump-participe-%25C3%25A0-une-visioconf%25C3%25A9rence-avec-des-militaires-depuis-le-domaine-de-Mar-a-Lago-%25C3%25A0-Palm-Beach-en-Floride-ce-jeudi-24-d%25C3%25A9cembre-2026.jpg&q=75"></div><p align="center"><em>美国总统特朗普于日本时间下午4时，命令对古巴发动攻击。</em></p>
 
 美国总统特朗普于日本时间下午4时，命令对古巴发动攻击。 AP Photo/Jacquelyn Martin - Jacquelyn Martin
 
@@ -456,13 +512,13 @@
 
 *2026-12-29 08:12｜东京特约记者 楚良一*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2c48bb24-6fe8-11ed-8e84-005056bfb2b6/w:480/p:1x1/carre-3000-%E4%B8%9C%E4%BA%AC%E4%B8%93%E6%A0%8F-relationssinojaponaises.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2c48bb24-6fe8-11ed-8e84-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25B8%259C%25E4%25BA%25AC%25E4%25B8%2593%25E6%25A0%258F-relationssinojaponaises.jpg&q=75"></div>
 
 发表时间： 29/12/2026 - 09:12
 
 2026年的日中关系，可以说是1972年日中关系正常化以来最糟糕的一年。去年11月7日，在日本众议院预算委员会上，高市早苗就“存立危机事态”所作的答辩，引发日中关系的持续恶化。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/4a018e38-0ec6-11ea-8ff4-005056a9aa4d/w:1024/p:16x9/dong_jing_zhuan_lan_wb15402-rfi-cn-20100304_cartouche.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>东京专栏</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4a018e38-0ec6-11ea-8ff4-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Fdong_jing_zhuan_lan_wb15402-rfi-cn-20100304_cartouche.jpg&q=75"></div><p align="center"><em>东京专栏</em></p>
 
 东京专栏 RFI
 
@@ -810,49 +866,49 @@ Cubans gather outside Miami's Cafe Versailles after US attack on Havana REUTERS 
 
 
 ---
-### 俄导弹被芬兰击落：普京承认有责，并称是“技术故障”
+### 要闻解说 - 袭击古巴 特朗普再次试图确立其对西半球的主导地位
 
-*2026-12-28 20:49｜阿曼亭*
+*2026-12-29 16:04｜艾米*
 
-就12月23日俄罗斯导弹被芬兰击落一事，俄罗斯总统普京周一承认，俄罗斯对此事件负有责任。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
 
-发表时间： 28/12/2026 - 21:49
+发表时间： 29/12/2026 - 17:04
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9dc80508-0061-11f2-973d-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261225-E3E62Y4-v1-HighRes-FinlandRussiaPoliticsDefence.jpg&q=75"></div><p align="center"><em>2026年12月25日，芬兰总统亚历山大·斯图布（右）和芬兰总理佩特里·奥尔波（左）在赫尔辛基总统官邸举行新闻发布会。</em></p>
+2026年年伊始，美国特种部队推翻了委内瑞拉领导人；岁末之际，美国又对古巴发动了空袭。特朗普总统将军事力量聚焦于美国的“后院”，目的之一是试图重塑西半球的格局吗？
 
-2026年12月25日，芬兰总统亚历山大·斯图布（右）和芬兰总理佩特里·奥尔波（左）在赫尔辛基总统官邸举行新闻发布会。 AFP - HEIKKI SAUKKOMAA
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe3607674-02d5-11f2-8726-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-28T153945Z-1941424303-RC23HPA2NDYR-RTRMADP-3-USA-TRUMP.jpg&q=75"></div><p align="center"><em>328 2026年12月28日，美国佛罗里达州棕榈滩海湖庄园，美国国务卿马可·卢比奥（Marco Rubio）在新闻发布会上聆听唐纳德·特朗普（Donald Trump）总统的讲话。此前，美国对古巴首都哈瓦那的军事设施实施了打击，并摧毁了那里的攻击型无人机。</em></p>
 
-俄罗斯总统普京周一就俄罗斯导弹被芬兰击落一事与芬兰总统通了话。普京表示，一枚俄罗斯巡航导弹因“技术故障”偏离预定航线，进入芬兰领空，随后被芬兰击落。
+328 2026年12月28日，美国佛罗里达州棕榈滩海湖庄园，美国国务卿马可·卢比奥（Marco Rubio）在新闻发布会上聆听唐纳德·特朗普（Donald Trump）总统的讲话。此前，美国对古巴首都哈瓦那的军事设施实施了打击，并摧毁了那里的攻击型无人机。 © Eric Lee / Reuters
 
-普京向记者表示：“我已向对方说明，这起事件显然不是有意发生。由于技术故障，导弹偏离了原定飞行路线。”普京还表示：“我们完全意识到这一事件的严重性。”
+这是美联社周二对特朗普发动对古巴军事行动后的分析评论。指出， 2026年1月3日，委内瑞拉总统尼古拉斯·马杜罗被捕。随后，特朗普援引了“门罗主义”这个源自19世纪，最初旨在抵御欧洲在西半球的殖民主义的原则。他打趣说，这一原则已被重新命名，将自己的名字融入其中，称之为“唐罗主义”。在周一宣布对哈瓦那发动空袭时，他又重拾了这种强硬手段。
 
-在通话结束后，芬兰总统斯图布在新闻发布会上表示，普京“已向芬兰道歉”。他指出，俄罗斯官方作出这样的举动“非常罕见”。
+特朗普说：“根据经过更新和强化的‘门罗主义’原则，美国将确保在自己的半球内绝不会受到任何威胁。”。他随后补充道：“我们绝不会让威胁临近。这不仅针对古巴，也涵盖其他地区。”
 
-12月23日，这枚来自俄罗斯、装载有炸药的Kh-101巡航导弹进入芬兰领空。芬兰空军出动F/A-18“大黄蜂”战斗机，对其进行了35分钟的跟踪，最终在芬兰中部的皮海耶尔维（Pyhäjärvi）将巡航导弹击落。
+据美联社，这种理念并非特朗普所独有。在发动此次袭击之前，他已邀请由美国主导的“美洲之盾”集团的领导人于周二前往海湖庄园（Mar-a-Lago）会晤。他组建这一联盟的初衷，是为了打击该地区的毒品走私活动。
 
-芬兰政府随后召见了俄罗斯驻芬兰大使。此次事件也引起了芬兰欧洲盟友、北约以及欧盟的强烈不满。
+长期以来，美国一直利用其军事实力来塑造拉丁美洲的政策——在冷战时期，这往往被用作对抗莫斯科的手段。然而，特朗普在2024年的总统竞选中曾承诺，不会让美国卷入长期的海外冲突。如今，这一承诺已被其政府在该地区施加主导地位的做法所取代。这导致他所倡导的“让美国再次伟大”运动内部出现分歧：主张干预者与孤立主义者产生了对立。这种分歧可能会对2028年共和党总统初选产生深远影响。
 
-据芬兰总统府发布的声明，此次普京与斯图布的通话是由克里姆林宫方面主动提出的。芬兰总统府还表示：“芬兰已提前将此次通话告知了主要盟友和合作伙伴。”
+在为周一的打击行动辩护时，特朗普声称，古巴的社会主义政府利用无人机、导弹和鱼雷，对美国构成了“直接威胁”。中国、俄罗斯甚至伊朗都曾试图利用古巴距离美国较近的地理优势，但他已经消除了这些威胁。特朗普还提到了巴拿马运河，称其政府已经削弱了北京对这一贸易航线的影响力，但也警告称，中国的势力“随时可能卷土重来”。
 
-斯图布再次强调，此次导弹侵入芬兰领空的事件性质严重。他警告普京：“这样的情况绝不能再次发生。”
+白宫发布事实清单警告：北京正在美国家门口扩大间谍活动，古巴境内已知有18处讯号情报设施，其中3处由中国运作、2处由俄罗斯运作；2023年以来，派驻古巴设施的中俄情报人员据报增为3倍。北京并利用日益扩大的情报据点，监控美国东南部的敏感军事通讯与活动。“美国国务院7月的报告也列出相同的中国据点数字与情报人员增幅。
 
-周一上午，芬兰总统还表示，他已与乌克兰总统泽连斯基进行沟通，并向对方介绍了正在进行的调查情况。
+美国国务院7月的报告指出，俄罗斯在古巴设有2处讯号情报设施，并详述莫斯科如何提供军事装备、先进监控科技与专业技术。白宫周二表示，俄罗斯规模最大的海外讯号情报设施就设在古巴，凸显这座岛屿对莫斯科的战略重要性。白宫也提到，俄罗斯军舰曾在2024年6月造访哈瓦那；另有报导指出，数以千计的古巴人被招募到乌克兰为俄罗斯作战。
 
-12月25日，在一场新闻发布会上，斯图布首次确认涉事飞行物是一枚俄罗斯导弹。他将此次事件称为“极其严重且非同寻常的事件”。
+除了中俄，伊朗也与古巴往来多年，并扩大情报、科技与贸易合作。美国新闻网站Axios今年5月引述机密情报与美国官员报导指出，古巴2023年以来取得逾300架军用无人机，包括来自俄罗斯与伊朗的攻击无人机，哈瓦那也有伊朗军事顾问进驻。白宫特别指控德黑兰利用古巴邻近美国的地理位置，早在2003年就曾利用古巴领土干扰美国电视广播。
 
-不过，他同时强调，目前没有任何迹象表明，这是一场“针对芬兰的蓄意行动”。他还特别强调：“芬兰目前没有面临任何直接的军事威胁。”
+《纽约时报》报导，美国对古巴境内采取直接军事行动，长期推动更替古巴政权的国务卿卢比奥正是幕后核心推手和关键人物。
 
-乌克兰总统泽连斯基表示，乌克兰愿意提供一切必要的帮助。
+尽管卢比奥将针对古巴的打击行动辩解为“维护国家安全”，但这背后也有着深刻的个人因素。他出生于古巴移民家庭，来自南佛罗里达州这个古巴裔流亡群体运动的中心，该群体强烈反对菲德尔·卡斯特罗及其在古巴留下的政治遗产。
 
-泽连斯基在社交平台X上表示：“我们拥有自卫能力，也积累了保护人民生命安全的经验。这些都可以为我们的共同安全努力作出贡献。”
+特朗普周一还透露，卢比奥在今明两天安排了“重要的会晤——或许称之为会晤，至少也是通话”——对象是古巴领导人。
 
-芬兰一直坚定支持乌克兰。芬兰与俄罗斯接壤，边境线长达1340公里，并于2023年正式加入北约。
+作为特朗普麾下的首席外交官，卢比奥已至少五次访问拉丁美洲；值得一提的是，他的首次正式海外出访目的地也正是该地区。他致力于达成多项协议，尤其是在中美洲，促使相关国家接收从美国被遣返的人员；他还极力推动这些国家限制古巴与之开展贸易及其他商业活动的能力。
 
-芬兰这个北欧国家直到1917年才摆脱俄罗斯的统治。在第二次世界大战期间，芬兰曾与苏联展开激烈战斗。
+不过，他在委内瑞拉和古巴政策方面的影响力最为显著。卢比奥在主张针对马杜罗采取行动时，其主要目标之一就是迫使委内瑞拉停止向古巴输送石油。卢比奥常被视为2028年总统大选的潜在竞争者，他或许会与副总统J.D.万斯角逐，争夺特朗普“让美国再次伟大”（MAGA）运动的领导权。而万斯则对海外干预持保留态度。
 
-今年，芬兰境内多次发生无人机侵入事件。这些事件再次引发了人们对芬兰边境安全的担忧。
+美军这次攻击行动将对卢比奥的政治前途产生何种影响，目前尚不明朗。但根据最新民调，超过半数美国民众不赞成总统对古巴发动空袭；即将掌控联邦众议院的民主党也计划下周推动决议案，阻止美军进一步攻击古巴。
 
-標籤：芬兰、俄罗斯、国际
+標籤：美国、古巴、中国、俄罗斯、伊朗、美洲、要闻解说
 
 
 ---
@@ -862,7 +918,7 @@ Cubans gather outside Miami's Cafe Versailles after US attack on Havana REUTERS 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ace10f80-2170-11ea-a76b-005056a98db9/w:1024/p:16x9/micro_studio_issy_0_7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Studio phát thanh RFI.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Face10f80-2170-11ea-a76b-005056a98db9%2Fw%3A1024%2Fp%3A16x9%2Fmicro_studio_issy_0_7.jpg&q=75"></div><p align="center"><em>Studio phát thanh RFI.</em></p>
 
 Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
@@ -882,7 +938,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d7349262-4505-11ea-860f-005056a917b9/w:1024/p:16x9/di_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>第二次播音 北京时间 19:00-20:00</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7349262-4505-11ea-860f-005056a917b9%2Fw%3A1024%2Fp%3A16x9%2Fdi_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg&q=75"></div><p align="center"><em>第二次播音 北京时间 19:00-20:00</em></p>
 
 第二次播音 北京时间 19:00-20:00 RFI
 
@@ -908,7 +964,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 法国各报分别报道美国发动对古巴的袭击，《费加罗报》写道美国国务卿卢比奥是华盛顿拉美政策的主要制定者，他曾梦想成为古巴总统的拉丁美洲领事。《回声报》刊登美国塔夫茨大学拉丁美洲问题专家专访，分析为什么古巴和平过渡的可能性非常小。《解放报》头版分析特朗普公布的无人机照片的真伪，指出这是具有“威力强大”且“精密”的武器吗？关于中国方面的消息，《回声报》分析美国采取人工智能的新限制措施，中国发出的威胁。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/15e104d2-036d-11f2-8c85-dda51d11c6f2/w:1024/p:16x9/AP26362544665398.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国打击古巴 特朗普期望的胜利</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F15e104d2-036d-11f2-8c85-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26362544665398.jpg&q=75"></div><p align="center"><em>美国打击古巴 特朗普期望的胜利</em></p>
 
 美国打击古巴 特朗普期望的胜利 © Alex Brandon / AP
 
@@ -948,13 +1004,13 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 *2026-12-28 23:24｜安东尼*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div>
 
 发表时间： 29/12/2026 - 00:24
 
 美国总统特朗普表示，美军战机于周一凌晨轰炸了古巴首都哈瓦那的军事设施，旨在摧毁无人机及其他武器。特朗普说，这个由共产党领导、长期与美国为敌的国家，已对美国构成了“直接威胁”。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0c6066c4-4505-11ea-93b3-005056bf87d6/w:1024/p:16x9/yao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要闻分析</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0c6066c4-4505-11ea-93b3-005056bf87d6%2Fw%3A1024%2Fp%3A16x9%2Fyao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg&q=75"></div><p align="center"><em>要闻分析</em></p>
 
 要闻分析 RFI
 
@@ -1012,13 +1068,59 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 *2026-12-28 23:23*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/84a2951c-7471-11ea-b63e-005056bff430/w:1024/p:16x9/1e%20tranche.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F84a2951c-7471-11ea-b63e-005056bff430%2Fw%3A1024%2Fp%3A16x9%2F1e%2520tranche.JPG&q=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
 
 第一次播音 北京时间 06:00-07:00 © RFI
 
 標籤：第一次播音、首页、第一次播音 06:00 - 07:00（北京时间）
+
+
+---
+### 俄导弹被芬兰击落：普京承认有责，并称是“技术故障”
+
+*2026-12-28 20:49｜阿曼亭*
+
+就12月23日俄罗斯导弹被芬兰击落一事，俄罗斯总统普京周一承认，俄罗斯对此事件负有责任。
+
+发表时间： 28/12/2026 - 21:49
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9dc80508-0061-11f2-973d-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261225-E3E62Y4-v1-HighRes-FinlandRussiaPoliticsDefence.jpg&q=75"></div><p align="center"><em>2026年12月25日，芬兰总统亚历山大·斯图布（右）和芬兰总理佩特里·奥尔波（左）在赫尔辛基总统官邸举行新闻发布会。</em></p>
+
+2026年12月25日，芬兰总统亚历山大·斯图布（右）和芬兰总理佩特里·奥尔波（左）在赫尔辛基总统官邸举行新闻发布会。 AFP - HEIKKI SAUKKOMAA
+
+俄罗斯总统普京周一就俄罗斯导弹被芬兰击落一事与芬兰总统通了话。普京表示，一枚俄罗斯巡航导弹因“技术故障”偏离预定航线，进入芬兰领空，随后被芬兰击落。
+
+普京向记者表示：“我已向对方说明，这起事件显然不是有意发生。由于技术故障，导弹偏离了原定飞行路线。”普京还表示：“我们完全意识到这一事件的严重性。”
+
+在通话结束后，芬兰总统斯图布在新闻发布会上表示，普京“已向芬兰道歉”。他指出，俄罗斯官方作出这样的举动“非常罕见”。
+
+12月23日，这枚来自俄罗斯、装载有炸药的Kh-101巡航导弹进入芬兰领空。芬兰空军出动F/A-18“大黄蜂”战斗机，对其进行了35分钟的跟踪，最终在芬兰中部的皮海耶尔维（Pyhäjärvi）将巡航导弹击落。
+
+芬兰政府随后召见了俄罗斯驻芬兰大使。此次事件也引起了芬兰欧洲盟友、北约以及欧盟的强烈不满。
+
+据芬兰总统府发布的声明，此次普京与斯图布的通话是由克里姆林宫方面主动提出的。芬兰总统府还表示：“芬兰已提前将此次通话告知了主要盟友和合作伙伴。”
+
+斯图布再次强调，此次导弹侵入芬兰领空的事件性质严重。他警告普京：“这样的情况绝不能再次发生。”
+
+周一上午，芬兰总统还表示，他已与乌克兰总统泽连斯基进行沟通，并向对方介绍了正在进行的调查情况。
+
+12月25日，在一场新闻发布会上，斯图布首次确认涉事飞行物是一枚俄罗斯导弹。他将此次事件称为“极其严重且非同寻常的事件”。
+
+不过，他同时强调，目前没有任何迹象表明，这是一场“针对芬兰的蓄意行动”。他还特别强调：“芬兰目前没有面临任何直接的军事威胁。”
+
+乌克兰总统泽连斯基表示，乌克兰愿意提供一切必要的帮助。
+
+泽连斯基在社交平台X上表示：“我们拥有自卫能力，也积累了保护人民生命安全的经验。这些都可以为我们的共同安全努力作出贡献。”
+
+芬兰一直坚定支持乌克兰。芬兰与俄罗斯接壤，边境线长达1340公里，并于2023年正式加入北约。
+
+芬兰这个北欧国家直到1917年才摆脱俄罗斯的统治。在第二次世界大战期间，芬兰曾与苏联展开激烈战斗。
+
+今年，芬兰境内多次发生无人机侵入事件。这些事件再次引发了人们对芬兰边境安全的担忧。
+
+標籤：芬兰、俄罗斯、国际
 
 
 ---
@@ -1246,79 +1348,17 @@ L'entrée de la ville de Dakhla au Sahara occidental avec l'image du roi du Maro
 
 
 ---
-### 要闻解说 - 美国对古巴军事行动 猪湾事件以来最直接的对抗
-
-*2026-12-28 15:00｜艾米*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
-
-发表时间： 28/12/2026 - 16:00
-
-数周以来，美国媒体一直聚焦观察及讨论总统可能下令发动推翻古巴共产党政府的行动，在模棱两可的言论持续了一段时间后，特朗普周一（12月29号）宣布，已经对古巴发动了一次“精确打击”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0758b366-02bd-11f2-8788-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26362456620125.jpg&q=75"></div><p align="center"><em>2026年12月28日，在古巴哈瓦那的一个造船厂，军方人员正在检查美国空袭造成的损失。</em></p>
-
-2026年12月28日，在古巴哈瓦那的一个造船厂，军方人员正在检查美国空袭造成的损失。 AP Photo/Ramon Espinosa - Ramon Espinosa
-
-特朗普于美东时间凌晨2点08分在其“真相社交”（Truth Social）社交媒体平台上发帖宣布“摧毁了哈瓦那港的军事设施和造船厂，古巴政权在那里建造、组装和测试各种攻击型无人机。这些可能直接威胁美国的无人机只是古巴正在研发的众多威力强大的武器中的一部分，它们原本可能被用来攻击美国、美国的舰船和航道、飞机”......特朗普称对古巴的打击取得了彻底的成功，所有进攻性武器均已被摧毁。他同时威胁：“如果古巴胆敢对美国采取任何进攻行动，我们将对其发起更加强大和严厉的打击。”
-
-报道称，法新社周六对飞行数据的分析显示，至少有22架加油机近日在靠近古巴的佛罗里达州进行了重新部署。特朗普周一告诉福克斯新闻，战机对古巴使用了32枚制导炸弹。
-
-特朗普周一在接受《华尔街日报》电话采访时表示，美国“不打算”对古巴进行进一步的打击。他还表示，华盛顿在发动军事行动前已与古巴当局联系，并告知对方将摧毁他们所有的武器库存。
-
-古巴官方报纸《格拉玛报》周一证实了哈瓦那港口的设施在清晨遭到美国袭击，将此次袭击描述为“违反国际法和岛屿主权的行为，并已受到许多国际人士的谴责。古巴政府表示，古巴“对美国不构成威胁”。古巴通讯部的声明说：“要求尊重古巴主权“，称”这种侵略行为违反了国际法“。据古巴驻法国大使：美国空袭后，古巴国防委员会已召开会议。
-
-这次袭击是自六十多年前猪湾入侵失败以来，美古之间最直接的对抗。
-
-自1959年古巴爆发革命，卡斯特罗及其共产主义革命者推翻华盛顿的盟友、古巴总统富尔亨西奥·巴蒂斯塔以来，与古巴的关系问题一直困扰着美国政坛。也使两国政府陷入了世界上持续时间最长的敌对关系之一。
-
-1961年4月，约1400名由美国情报机构训练和支持的古巴流亡者在古巴南部海岸的猪湾登陆，其目标是推翻卡斯特罗政权，但行动以惨败告终。之后，美国曾采取了包括暗杀阴谋、经济制裁等在内的各种各样的策略，但始终未能推翻古巴政权。卡斯特罗革命近70年后，共产主义政权依然稳固。经受住了苏联解体、数十年的经济制裁以及来自世界头号军事强国的持续压力。特朗普的前任巴拉克·奥巴马曾开启与古巴的 历史性关系缓和 。2016年3月，他成为自1928年以来首位访问古巴的在任美国总统。但自特朗普于2025年1月重返白宫以来，美国的压力再次加大。
-
-2026年1月，在美军 抓获委内瑞拉总统尼古拉斯·马杜 罗后，特朗普对古巴的立场一直摇摆不定。今年2月，美国对伊朗开战前一天，特朗普提出“友好接管古巴”的可能性。5月，尽管特朗普扬言“下一个就是古巴”，美国官员却表明暂无动武计划。美国检方今年五月也已以谋杀等罪名 起诉95岁的古巴前领导人劳尔·卡斯特罗 ，指他涉嫌参与1996年击落两架民用飞机的事件。一些人认为，这可能是美方准备仿效抓捕马杜罗的做法，对劳尔采取类似行动的前奏。
-
-特朗普和其他对古巴持强硬态度的人士，特别是国务卿马可·卢比奥，最近的言论表明，在特朗普任期结束前，古巴局势将发生变化。
-
-特朗普试图通过在长期商业禁运的基础上增加制裁措施并实施石油封锁来向古巴政府施压，这加剧了古巴本已严峻的能源危机。曾经罕见的全国性停电如今已成为家常便饭。
-
-美国政府对古巴能源、金融和制造业的国有企业及其高管和相关古巴官员展开制裁。美国要求古巴——这个由卡斯特罗家族统治超过六十年的国家——必须朝着政治和经济自由化方向迈进，以此作为解除制裁的先决条件。
-
-在美国政坛赞扬和批评共存，古巴移民后代美国国务卿 卢比奥 周一表示，古巴的无人机项目遭到“精准而成功的打击”，这对美国国家安全构成“威胁”。卢比奥说 “古巴人民理应享有自由、繁荣与和平，而不是一个给他们带来68年压迫和贫困的制度的失败。”
-
-美国犹他州共和党参议员迈克·李认为：“期待尽快了解这些空袭的必要性、可能持续的时间，以及为何没有向国会申请使用武力授权或宣战。”
-
-美国华盛顿州民主党众议员普拉米拉·贾亚帕尔发表声明：“尽管国会两党都警告说，未经国会授权，特朗普无权对古巴发动打击，但这种非法、危险的升级行动还是发生了。”他认为，“古巴对美国绝对不构成任何威胁，但特朗普和卢比奥却执意要把我们拖入另一场非法战争，这可能会给古巴平民、我们的军队和美国人民带来巨大的后果。”
-
-在 国际上 ，克里姆林宫和南非均谴责美国对古巴的军事打击。俄罗斯称，这可能损害俄美关系。
-
-意大利外交部长安东尼奥·塔亚尼指出：“我们正密切关注事态发展，并对此感到担忧。“
-
-伊朗周一表示，强烈谴责美国对古巴的空袭，德黑兰称其为“军事侵略”。伊朗和古巴这两个几十年来一直遭受美国经济制裁的国家，仍然保持着友好关系。
-
-中国周一强烈谴责美国对古巴的空袭，并承诺坚定支持哈瓦那捍卫其主权。中国外交部还敦促美国“立即停止对古巴的军事行动以及一切其他形式的胁迫和施压，包括封锁和制裁”。与此同时，中国中央电视台援引外交部的声明，建议中国公民不要前往古巴。
-
-法国总统马克龙周一谴责美国对古巴的军事打击，称其为“违反国际法的军事行动”，并表示希望“美国保持克制”。
-
-西班牙极右翼政党Vox的领导人圣地亚哥·阿巴斯卡尔（Santiago Abascal）周一公开表示“支持”美国对哈瓦那“共产主义独裁政权”的空袭。
-
-据法新社报道，周一清晨，数十人聚集在迈阿密的凡尔赛餐厅外，庆祝特朗普宣布美国对古巴发动空袭。这家餐厅几十年来一直是古巴裔美国人社区的地标。他们高呼“自由！自由！”、“就是现在！”、“古巴万岁！”
-
-20岁的卡洛斯·吉伦告诉记者：“我很惊讶。这是我期待已久的事情。这个国家需要重建，因为一切都被掠夺一空。卡斯特罗家族和所有那些人从古巴人民手中夺走了一切。现在是时候重建这个国家了。”
-
-標籤：美国、古巴、美洲、要闻解说
-
-
----
 ### 北美来鸿 - 执政近两年仍稳守六成民望 卡尼如何改写加拿大政治宿命？
 
 *2026-12-29 10:14｜加拿大特约记者 温晓平*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/99d32f62-6fe8-11ed-9481-005056bfb2b6/w:480/p:1x1/carre-3000-%E5%8C%97%E7%BE%8E%E6%9D%A5%E9%B8%BF-ameriquedunordord.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F99d32f62-6fe8-11ed-9481-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E5%258C%2597%25E7%25BE%258E%25E6%259D%25A5%25E9%25B8%25BF-ameriquedunordord.jpg&q=75"></div>
 
 发表时间： 29/12/2026 - 11:14
 
 动荡不安的 2026 年快要结束，加拿大民众亦对他们的领袖总结施政成就。在西方民主国家领袖普遍陷入“不满高于满意”的政治寒冬之际，加拿大总理卡尼（Mark Carney）在执政 21 个月后，个人支持度仍维持在五成半至六成区间。当美加贸易摩擦加剧、国内经济面临转型压力，究竟是什么让加拿大选民持续支持他？而这份罕见的民意资本，又将如何转化为下一步与特朗普政府周旋的筹码？
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1659a6bc-0359-11f2-8bb1-c96e65c7c051/w:1024/p:16x9/AP26350685492834.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>执政近两年仍稳守六成民望 卡尼如何改写加拿大政治宿命？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1659a6bc-0359-11f2-8bb1-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26350685492834.jpg&q=75"></div><p align="center"><em>执政近两年仍稳守六成民望 卡尼如何改写加拿大政治宿命？</em></p>
 
 执政近两年仍稳守六成民望 卡尼如何改写加拿大政治宿命？ © Adrian Wyld/The Canadian Press via AP
 
@@ -1366,13 +1406,13 @@ Elbows Up 策略切合加拿大人运动精神
 
 *2026-12-26 12:17｜台北特约记者 陈筱涵*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1931358e-6ff2-11ed-95fe-005056bfb2b6/w:480/p:1x1/carre-3000-%E5%BE%AE%E8%A8%80%E5%BE%AE%E8%AF%AD-microconversations.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1931358e-6ff2-11ed-95fe-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E5%25BE%25AE%25E8%25A8%2580%25E5%25BE%25AE%25E8%25AF%25AD-microconversations.jpg&q=75"></div>
 
 发表时间： 26/12/2026 - 13:17
 
 好莱坞科幻史诗大片《沙丘3》原定于31日在中国上映，但近日传出多场试映会遭取消，能否如期上映仍不明朗。媒体指出，这是因为电影服装设计师韦斯特透露，片中的戏服灵感来自达赖喇嘛穿的一款服装。希望赋予主角保罗某种忧郁的气质，让他看起来像达赖喇嘛，是一位深具沉思气质、却又仿佛承担着整个世界重量的人。然而，这番言论疑似踩到北京当局政治红线。那么，中国网友们是如何看待此议题？
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b32d64ec-fbfc-11f1-b536-dda51d11c6f2/w:1024/p:16x9/2026-12-19T111841Z-1874920929-RC2YAPAN6PCY-RTRMADP-3-CHINA-FILM-REGULATION.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb32d64ec-fbfc-11f1-b536-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T111841Z-1874920929-RC2YAPAN6PCY-RTRMADP-3-CHINA-FILM-REGULATION.jpg&q=75"></div><p align="center"><em>2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。</em></p>
 
 2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。 REUTERS - Tingshu Wang
 
@@ -1422,13 +1462,13 @@ Elbows Up 策略切合加拿大人运动精神
 
 *2026-12-25 10:55｜华盛顿特约记者 陈米亚*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d1c43e8a-7000-11ed-9256-005056a97e36/w:480/p:1x1/carre-3000-%E7%BE%8E%E5%9B%BD%E4%B8%93%E6%A0%8F-actualiteamericaine.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd1c43e8a-7000-11ed-9256-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25BE%258E%25E5%259B%25BD%25E4%25B8%2593%25E6%25A0%258F-actualiteamericaine.jpg&q=75"></div>
 
 发表时间： 25/12/2026 - 11:55
 
 美国与中国同意将双边贸易休战延长6个月，至2027年7月10日，暂时避免全球两大经济体重新陷入大规模关税战。不过，协议延长之际，美国国会刚通过进一步限制中国取得先进人工智能芯片及半导体制造设备的法案，中国也警告可能采取反制措施，甚至考虑收紧稀土出口。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/efcb1a28-91e6-11f1-ae85-005056a97e36/w:1024/p:16x9/MEA2-Les-USA-torpillent-le-processeur-souverain-chinois-avec-leur-arme-fatale-les-logiciels-de-conception-de-puces.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Puces et solaire: les Etats-Unis taxent un matériau clé dominé par la Chine</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fefcb1a28-91e6-11f1-ae85-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FMEA2-Les-USA-torpillent-le-processeur-souverain-chinois-avec-leur-arme-fatale-les-logiciels-de-conception-de-puces.jpg&q=75"></div><p align="center"><em>Puces et solaire: les Etats-Unis taxent un matériau clé dominé par la Chine</em></p>
 
 Puces et solaire: les Etats-Unis taxent un matériau clé dominé par la Chine © 01net
 
@@ -1494,13 +1534,13 @@ Puces et solaire: les Etats-Unis taxent un matériau clé dominé par la Chine �
 
 *2026-12-24 09:28｜曼谷特约记者 江枫*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3c695e30-6ffe-11ed-adec-005056a97e36/w:480/p:1x1/carre-3000-%E6%9B%BC%E8%B0%B7%E4%B8%93%E6%A0%8F-bankok.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3c695e30-6ffe-11ed-adec-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%259B%25BC%25E8%25B0%25B7%25E4%25B8%2593%25E6%25A0%258F-bankok.jpg&q=75"></div>
 
 发表时间： 24/12/2026 - 10:28
 
 2026年岁末，东南亚多国政局动荡。从泰国总理民调骤跌、马来西亚执政联盟核心盟友突然退阁，到印尼高层权力重组伴随持续街头示威，以及菲律宾副总统遭参议院弹劾定罪。诸多报道显示2027年地区多国将迎来政治变革。在地区安全方面，随着美国盟友日菲联盟加速合作，震慑范围不止南海，分析担忧其安全布局将直接影响东南亚的权力平衡。另在大国地缘政治博弈制约地区经济发展的夹缝中，东盟正试图拉拢中东入局将区域格局推向新一轮洗牌。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/54ed6658-e2d8-11f1-9666-7908c4e1a3c7/w:1024/p:16x9/PHILIPPINES-ASEAN-MANILLE-MANIFESTATION-TRUMP.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des manifestants maltraitent une statue à l'effigie de Donald Trump, le 17 novembre à Manille, aux Philippines, en marge de la fin du sommet de l'Asean.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F54ed6658-e2d8-11f1-9666-7908c4e1a3c7%2Fw%3A1024%2Fp%3A16x9%2FPHILIPPINES-ASEAN-MANILLE-MANIFESTATION-TRUMP.jpg&q=75"></div><p align="center"><em>Des manifestants maltraitent une statue à l'effigie de Donald Trump, le 17 novembre à Manille, aux Philippines, en marge de la fin du sommet de l'Asean.</em></p>
 
 Des manifestants maltraitent une statue à l'effigie de Donald Trump, le 17 novembre à Manille, aux Philippines, en marge de la fin du sommet de l'Asean. AP Photo/Gerard Carreon - Gerard Carreon
 
@@ -1542,13 +1582,13 @@ Des manifestants maltraitent une statue à l'effigie de Donald Trump, le 17 nove
 
 *2026-12-23 14:23｜台北特约记者 陈筱涵*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/770a47dc-50c4-11ee-a73a-005056a90284/w:480/p:1x1/KINMEN-National-Park-Map-Taiwan-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>台湾海峡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F770a47dc-50c4-11ee-a73a-005056a90284%2Fw%3A480%2Fp%3A1x1%2FKINMEN-National-Park-Map-Taiwan-1.png&q=75"></div><p align="center"><em>台湾海峡</em></p>
 
 发表时间： 23/12/2026 - 15:23
 
 国民党立委罗智强12月19日列出多项质疑并指控民进党狭持司法作为清算武器。他以《我的罪名，叫「莫须有」》指控，并表示他已经做好坐牢的心理准备。他质疑，在大罢免期间，国民党从南到北的党部遭搜索，许多党职干部、志工遭约谈、羁押及起诉，但亲绿罢团也有瑕疵连署，检调却不查不办。但民进党中央新闻部副主任黄子一则反驳表示，涉案的民进党员，民进党不愿为其背书，所以不提名他们参选。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/dcb9aa1a-ebcf-11f1-b9d6-174dac1c1bf0/w:1024/p:16x9/2026-11-28T133939Z-465670415-RC2YWOAZA7FR-RTRMADP-3-TAIWAN-ELECTION.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月28日，在台湾台北，反对党国民党（KMT）台北市长候选人蒋万安的支持者们在其竞选总部等待地方选举计票结果，巨型屏幕上显示着计票数据。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdcb9aa1a-ebcf-11f1-b9d6-174dac1c1bf0%2Fw%3A1024%2Fp%3A16x9%2F2026-11-28T133939Z-465670415-RC2YWOAZA7FR-RTRMADP-3-TAIWAN-ELECTION.jpg&q=75"></div><p align="center"><em>2026年11月28日，在台湾台北，反对党国民党（KMT）台北市长候选人蒋万安的支持者们在其竞选总部等待地方选举计票结果，巨型屏幕上显示着计票数据。</em></p>
 
 2026年11月28日，在台湾台北，反对党国民党（KMT）台北市长候选人蒋万安的支持者们在其竞选总部等待地方选举计票结果，巨型屏幕上显示着计票数据。 © REUTERS
 
@@ -1569,6 +1609,68 @@ Des manifestants maltraitent une statue à l'effigie de Donald Trump, le 17 nove
 另外，在台湾学界与公共评论圈中，「司法武器化」通常被定义为当司法不再独立于行政与政治权力之外，而是背离无罪推定、比例原则与一致的执法标准，转而成为打击政敌、制造舆论定罪或进行跨境施压的工具时。因此，这几个标准值得注意，司法权与行政权失去分立、强制处分偏离比例原则、出现「执法温差」与选择性办案和打破侦查不公开与舆论定罪。
 
 標籤：台湾、司法、政治、港台、聚焦台海
+
+
+---
+### 要闻解说 - 美国对古巴军事行动 猪湾事件以来最直接的对抗
+
+*2026-12-28 15:00｜艾米*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
+
+发表时间： 28/12/2026 - 16:00
+
+数周以来，美国媒体一直聚焦观察及讨论总统可能下令发动推翻古巴共产党政府的行动，在模棱两可的言论持续了一段时间后，特朗普周一（12月29号）宣布，已经对古巴发动了一次“精确打击”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0758b366-02bd-11f2-8788-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26362456620125.jpg&q=75"></div><p align="center"><em>2026年12月28日，在古巴哈瓦那的一个造船厂，军方人员正在检查美国空袭造成的损失。</em></p>
+
+2026年12月28日，在古巴哈瓦那的一个造船厂，军方人员正在检查美国空袭造成的损失。 AP Photo/Ramon Espinosa - Ramon Espinosa
+
+特朗普于美东时间凌晨2点08分在其“真相社交”（Truth Social）社交媒体平台上发帖宣布“摧毁了哈瓦那港的军事设施和造船厂，古巴政权在那里建造、组装和测试各种攻击型无人机。这些可能直接威胁美国的无人机只是古巴正在研发的众多威力强大的武器中的一部分，它们原本可能被用来攻击美国、美国的舰船和航道、飞机”......特朗普称对古巴的打击取得了彻底的成功，所有进攻性武器均已被摧毁。他同时威胁：“如果古巴胆敢对美国采取任何进攻行动，我们将对其发起更加强大和严厉的打击。”
+
+报道称，法新社周六对飞行数据的分析显示，至少有22架加油机近日在靠近古巴的佛罗里达州进行了重新部署。特朗普周一告诉福克斯新闻，战机对古巴使用了32枚制导炸弹。
+
+特朗普周一在接受《华尔街日报》电话采访时表示，美国“不打算”对古巴进行进一步的打击。他还表示，华盛顿在发动军事行动前已与古巴当局联系，并告知对方将摧毁他们所有的武器库存。
+
+古巴官方报纸《格拉玛报》周一证实了哈瓦那港口的设施在清晨遭到美国袭击，将此次袭击描述为“违反国际法和岛屿主权的行为，并已受到许多国际人士的谴责。古巴政府表示，古巴“对美国不构成威胁”。古巴通讯部的声明说：“要求尊重古巴主权“，称”这种侵略行为违反了国际法“。据古巴驻法国大使：美国空袭后，古巴国防委员会已召开会议。
+
+这次袭击是自六十多年前猪湾入侵失败以来，美古之间最直接的对抗。
+
+自1959年古巴爆发革命，卡斯特罗及其共产主义革命者推翻华盛顿的盟友、古巴总统富尔亨西奥·巴蒂斯塔以来，与古巴的关系问题一直困扰着美国政坛。也使两国政府陷入了世界上持续时间最长的敌对关系之一。
+
+1961年4月，约1400名由美国情报机构训练和支持的古巴流亡者在古巴南部海岸的猪湾登陆，其目标是推翻卡斯特罗政权，但行动以惨败告终。之后，美国曾采取了包括暗杀阴谋、经济制裁等在内的各种各样的策略，但始终未能推翻古巴政权。卡斯特罗革命近70年后，共产主义政权依然稳固。经受住了苏联解体、数十年的经济制裁以及来自世界头号军事强国的持续压力。特朗普的前任巴拉克·奥巴马曾开启与古巴的 历史性关系缓和 。2016年3月，他成为自1928年以来首位访问古巴的在任美国总统。但自特朗普于2025年1月重返白宫以来，美国的压力再次加大。
+
+2026年1月，在美军 抓获委内瑞拉总统尼古拉斯·马杜 罗后，特朗普对古巴的立场一直摇摆不定。今年2月，美国对伊朗开战前一天，特朗普提出“友好接管古巴”的可能性。5月，尽管特朗普扬言“下一个就是古巴”，美国官员却表明暂无动武计划。美国检方今年五月也已以谋杀等罪名 起诉95岁的古巴前领导人劳尔·卡斯特罗 ，指他涉嫌参与1996年击落两架民用飞机的事件。一些人认为，这可能是美方准备仿效抓捕马杜罗的做法，对劳尔采取类似行动的前奏。
+
+特朗普和其他对古巴持强硬态度的人士，特别是国务卿马可·卢比奥，最近的言论表明，在特朗普任期结束前，古巴局势将发生变化。
+
+特朗普试图通过在长期商业禁运的基础上增加制裁措施并实施石油封锁来向古巴政府施压，这加剧了古巴本已严峻的能源危机。曾经罕见的全国性停电如今已成为家常便饭。
+
+美国政府对古巴能源、金融和制造业的国有企业及其高管和相关古巴官员展开制裁。美国要求古巴——这个由卡斯特罗家族统治超过六十年的国家——必须朝着政治和经济自由化方向迈进，以此作为解除制裁的先决条件。
+
+在美国政坛赞扬和批评共存，古巴移民后代美国国务卿 卢比奥 周一表示，古巴的无人机项目遭到“精准而成功的打击”，这对美国国家安全构成“威胁”。卢比奥说 “古巴人民理应享有自由、繁荣与和平，而不是一个给他们带来68年压迫和贫困的制度的失败。”
+
+美国犹他州共和党参议员迈克·李认为：“期待尽快了解这些空袭的必要性、可能持续的时间，以及为何没有向国会申请使用武力授权或宣战。”
+
+美国华盛顿州民主党众议员普拉米拉·贾亚帕尔发表声明：“尽管国会两党都警告说，未经国会授权，特朗普无权对古巴发动打击，但这种非法、危险的升级行动还是发生了。”他认为，“古巴对美国绝对不构成任何威胁，但特朗普和卢比奥却执意要把我们拖入另一场非法战争，这可能会给古巴平民、我们的军队和美国人民带来巨大的后果。”
+
+在 国际上 ，克里姆林宫和南非均谴责美国对古巴的军事打击。俄罗斯称，这可能损害俄美关系。
+
+意大利外交部长安东尼奥·塔亚尼指出：“我们正密切关注事态发展，并对此感到担忧。“
+
+伊朗周一表示，强烈谴责美国对古巴的空袭，德黑兰称其为“军事侵略”。伊朗和古巴这两个几十年来一直遭受美国经济制裁的国家，仍然保持着友好关系。
+
+中国周一强烈谴责美国对古巴的空袭，并承诺坚定支持哈瓦那捍卫其主权。中国外交部还敦促美国“立即停止对古巴的军事行动以及一切其他形式的胁迫和施压，包括封锁和制裁”。与此同时，中国中央电视台援引外交部的声明，建议中国公民不要前往古巴。
+
+法国总统马克龙周一谴责美国对古巴的军事打击，称其为“违反国际法的军事行动”，并表示希望“美国保持克制”。
+
+西班牙极右翼政党Vox的领导人圣地亚哥·阿巴斯卡尔（Santiago Abascal）周一公开表示“支持”美国对哈瓦那“共产主义独裁政权”的空袭。
+
+据法新社报道，周一清晨，数十人聚集在迈阿密的凡尔赛餐厅外，庆祝特朗普宣布美国对古巴发动空袭。这家餐厅几十年来一直是古巴裔美国人社区的地标。他们高呼“自由！自由！”、“就是现在！”、“古巴万岁！”
+
+20岁的卡洛斯·吉伦告诉记者：“我很惊讶。这是我期待已久的事情。这个国家需要重建，因为一切都被掠夺一空。卡斯特罗家族和所有那些人从古巴人民手中夺走了一切。现在是时候重建这个国家了。”
+
+標籤：美国、古巴、美洲、要闻解说
 
 
 ---
@@ -1732,7 +1834,7 @@ Des manifestants maltraitent une statue à l'effigie de Donald Trump, le 17 nove
 
 发表时间： 28/12/2026 - 10:31 更改时间： 28/12/2026 - 16:38
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5c508cb0-df9d-11f1-a485-695cb59fade5/w:1024/p:16x9/MEGASPEED.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>陷入芯片走私丑闻的新加坡公司Megaspeed</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5c508cb0-df9d-11f1-a485-695cb59fade5%2Fw%3A1024%2Fp%3A16x9%2FMEGASPEED.png&q=75"></div><p align="center"><em>陷入芯片走私丑闻的新加坡公司Megaspeed</em></p>
 
 陷入芯片走私丑闻的新加坡公司Megaspeed © RFI-AFP
 
@@ -1786,7 +1888,7 @@ Megaspeed在11月份表示，“极其认真地”履行其在美国出口管制
 
 发表时间： 28/12/2026 - 09:56 更改时间： 28/12/2026 - 13:44
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/cefec8f4-fb35-11f1-9821-93f4f5b28d02/w:1024/p:16x9/2026-12-18T105818Z-1509803840-RC2AAPAIQD6M-RTRMADP-3-JAPAN-DEFENCE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcefec8f4-fb35-11f1-9821-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T105818Z-1509803840-RC2AAPAIQD6M-RTRMADP-3-JAPAN-DEFENCE.jpg&q=75"></div><p align="center"><em>2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。</em></p>
 
 2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。 via REUTERS - RIE KIKUCHI
 
@@ -1816,7 +1918,7 @@ Megaspeed在11月份表示，“极其认真地”履行其在美国出口管制
 
 发表时间： 28/12/2026 - 10:11
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0e02ded4-b345-11f1-b302-2b7cd267a8ec/w:1024/p:16x9/000-B9AD7JJ.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：美国F-35隐形战斗机。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0e02ded4-b345-11f1-b302-2b7cd267a8ec%2Fw%3A1024%2Fp%3A16x9%2F000-B9AD7JJ.jpg&q=75"></div><p align="center"><em>资料图片：美国F-35隐形战斗机。</em></p>
 
 资料图片：美国F-35隐形战斗机。 AFP - MANDEL NGAN
 
@@ -1842,30 +1944,6 @@ Megaspeed在11月份表示，“极其认真地”履行其在美国出口管制
 
 
 ---
-### 泰国总理到香港车公庙拜神祈福
-
-*2026-12-28 08:21｜香港特约记者 麦燕庭*
-
-香火鼎盛的香港沙田车公庙，圣诞节迎来一位特别的香客：泰国总理阿努廷(Anutin Charnvirakul)。
-
-发表时间： 28/12/2026 - 09:21
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6d7aa116-0297-11f2-8646-216aed18483f/w:1024/p:16x9/28-12-%E6%B3%B0%E5%9B%BD%E6%80%BB%E7%90%86%E9%98%BF%E5%8A%AA%E5%BB%B7-Anutin-Charnvirakul-%E5%8F%B3%E4%B8%8A%E5%9B%BE-%E5%9C%A3%E8%AF%9E%E8%8A%82%E6%97%B6%E5%88%B0%E9%A6%99%E6%B8%AF%E6%B2%99%E7%94%B0%E8%BD%A6%E5%85%AC%E5%BA%99%E6%B1%82%E7%AD%BE-%E5%8F%B3%E4%B8%8B%E5%B0%8F%E5%9B%BE%E6%98%AF%E9%98%BF%E5%8A%AA%E5%BB%B7%E4%B8%8A%E8%BD%BD%E5%85%B6%E4%B8%AA%E4%BA%BA%E8%84%B8%E4%B9%A6%E7%9A%84%E8%BD%A6%E5%85%AC%E5%BA%99%E6%9C%A8%E7%89%8C-%E7%BD%91%E4%BC%A0%E7%89%87%E6%AE%B5%E6%88%AA%E5%9B%BE-%E9%BA%A6%E7%87%95%E5%BA%AD%E6%8F%90%E4%BE%9B.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国总理阿努廷(Anutin Charnvirakul)(右上图)圣诞节时到香港沙田车公庙求签，右下小图是阿努廷上载其个人脸书的车公庙木牌。(网传片段截图，麦燕庭提供)</em></p>
-
-泰国总理阿努廷(Anutin Charnvirakul)(右上图)圣诞节时到香港沙田车公庙求签，右下小图是阿努廷上载其个人脸书的车公庙木牌。(网传片段截图，麦燕庭提供) © 麥燕庭提供
-
-阿努廷本月25日在其脸书上载刻着「泰国总理 陈锡尧先生」的沙田车公庙木雕祈福牌照片，而木牌左上角则刻有数字「0032」，应是对应他作为泰国第32任总理；另外，网上流传一段阿努廷现身香港，举着香火诚心参拜车公的影片。据当地《泰华日报》引述消息指，阿努廷今次「拜车公」属私人行程。
-
-据公开资料，阿努廷在香港之後，已转道广西壮族自治区桂林市，出席昨(27日)至明天举行的第五届澜沧江 - 湄公河合作领导人会议。他今日中午亦有把与会领导人的合照上载社交平台，照片中，中国总理李强及柬埔寨丶老挝丶缅甸丶泰国丶越南等六个澜湄合作国家领导人并排。
-
-沙田车公庙以防疫避灾和转运着名，按习俗，高官会在年初二代表香港到沙田车公庙求签，但自2003年时任民政事务局局长何志平求得下签，而当年香港爆发沙士疫情丶推行《基本法》23条引发七一游行并有多名官员辞职後，港府自2004年起改由时任乡议局主席代香港求签，延续至今。而阿努廷上载的木牌面，亦刻有「车公庇佑 纳福祈祥」的字样。
-
-阿努廷祖籍广东江门新会一带，家里日常说粤语，在深圳APEC会议期间，他一度以粤语表示「好开心」回到广东，又叹息「无时间」返乡，在香港社群引发讨论。
-
-標籤：香港、泰国、港台
-
-
----
 ### 外交部发言人添耿爽新面孔 洪磊调任芝加哥总领事
 
 *2016-09-26 15:41｜更新：2016-09-26 15:42｜小山*
@@ -1874,7 +1952,7 @@ Megaspeed在11月份表示，“极其认真地”履行其在美国出口管制
 
 发表时间： 26/09/2016 - 17:41 更改时间： 26/09/2016 - 17:42
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/95683e88-1562-11ea-9e7c-005056a99247/w:1024/p:16x9/gs.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>图为中国外交部星期一推出新任发言人耿爽 网络照片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F95683e88-1562-11ea-9e7c-005056a99247%2Fw%3A1024%2Fp%3A16x9%2Fgs.jpg&q=75"></div><p align="center"><em>图为中国外交部星期一推出新任发言人耿爽 网络照片</em></p>
 
 图为中国外交部星期一推出新任发言人耿爽 网络照片 网络照片
 
@@ -1898,7 +1976,7 @@ Megaspeed在11月份表示，“极其认真地”履行其在美国出口管制
 
 以便在搜索结果中优先显示 RFI 的内容。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0af85c4c-f999-11f1-bc29-c96e65c7c051/w:1024/p:16x9/171678525665594.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Chine</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0af85c4c-f999-11f1-bc29-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F171678525665594.jpg&q=75"></div><p align="center"><em>Chine</em></p>
 
 Chine © 网络
 
@@ -1909,31 +1987,3 @@ Chine © 网络
 2026年中国外交部新闻发言人名单为新闻司司长毛宁、新闻司副司长林剑和郭嘉昆，中国国新办今天公布2027年名录，除了上述3人，新增华春莹。
 
 標籤：中国、外交、政治
-
-
----
-### 中国11月工业企业利润同比增长4.9% 增速大幅放缓
-
-*2026-12-27 21:33｜安娜*
-
-中国国家统计局周日（12月27日）公布的数据显示，11月中国规模以上工业企业利润同比增长4.9%，较10月的20.1%大幅放缓。今年前11个月，汽车制造业利润同比下降28.5%，而计算机、通信和其他电子设备制造业利润同比增长103.1%，显示不同行业的盈利表现明显分化。
-
-发表时间： 27/12/2026 - 22:33
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F212f9488-023d-11f2-be68-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T160818Z-1008792115-RC2GAPA9EK58-RTRMADP-3-GM-CHINA-SUPPLY-CHAIN.jpg&q=75"></div><p align="center"><em>Engines assembled are pictured as they make their way through the assembly line at the General Motors (GM) manufacturing plant in Spring Hill</em></p>
-
-Engines assembled are pictured as they make their way through the assembly line at the General Motors (GM) manufacturing plant in Spring Hill REUTERS - Harrison McClary
-
-中国国家统计局公布的数据显示，今年1至11月，全国规模以上工业企业实现利润总额7.45万亿元人民币，同比增长14.8%。
-
-分行业来看，今年前11个月，计算机、通信和其他电子设备制造业利润同比增长103.1%，煤炭开采和洗选业增长61%，通用设备制造业增长3.3%。相比之下，汽车制造业利润下降28.5%，农副食品加工业下降19%。
-
-今年7月至10月，中国规模以上工业企业利润同比增幅分别为11.2%、4.2%、14.4%和20.1%。11月利润增速较上月回落15.2个百分点。
-
-中国国家统计局工业司首席统计师于卫宁表示，今年前11个月，中国工业生产保持平稳，新兴产业加快发展。人工智能技术的快速发展，推动算力芯片、智能终端、自动化制造及基础材料等领域的需求持续增长，带动电子行业利润保持高速增长。
-
-不过，路透社周日报道指出，尽管人工智能热潮推动电子制造业利润增长，但中国经济部分领域的需求依然疲软，11月工业企业利润增速明显放缓。
-
-根据中国国家统计局的统计口径，规模以上工业企业是指年主营业务收入达到2000万元人民币及以上的工业法人单位。
-
-標籤：中国、经济

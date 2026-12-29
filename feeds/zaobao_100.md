@@ -628,7 +628,7 @@
 
 *2026-12-29 20:17｜察客*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/526286984f9b43495a39d04453ec1405cbac9c0947abcd5253843e3f18b7487e?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F526286984f9b43495a39d04453ec1405cbac9c0947abcd5253843e3f18b7487e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 一名中国游客赴俄罗斯远东城市符拉迪沃斯托克（中国原称海参崴）旅游期间，因在微信发布涉及俄远东领土归属的视频，被当地法院以煽动仇恨为由罚款1万卢布。图为符拉迪沃斯托克的中央广场。 （互联网）
 
@@ -746,7 +746,7 @@
 
 *2026-12-30 00:19｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2ec0d4351bf9d1762f9db7af02efdaa682ccb4c4e40f91f45895a60f6bf6fde3?w=800&ssl=1&quality=75"></div><p align="center"><em>12月29日，联合国秘书长古特雷斯在安理会紧急会议上说，美国和古巴的所有相关方都必须避免采取进一步军事行动。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2ec0d4351bf9d1762f9db7af02efdaa682ccb4c4e40f91f45895a60f6bf6fde3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月29日，联合国秘书长古特雷斯在安理会紧急会议上说，美国和古巴的所有相关方都必须避免采取进一步军事行动。 （路透社）</em></p>
 
 美国空袭古巴后， 联合国安全理事会召开紧急会议 。联合国秘书长古特雷斯呼吁各方保持最大限度克制，避免局势进一步升级。
 
@@ -758,7 +758,7 @@
 
 美国总统特朗普以古巴对美国构成直接军事威胁为由，下令美军星期一凌晨空袭古巴。古巴否认这一说法。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b953e7b6f960f86046a76eb4ffac0a02541aaeb723e505bbaa627f65317f3699?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴暂停接收美国遣返移民</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb953e7b6f960f86046a76eb4ffac0a02541aaeb723e505bbaa627f65317f3699&q=75"></div><p align="center"><em>古巴暂停接收美国遣返移民</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36068ae61f97a2735c990a48cd8c02370cc00e1d95ec721df0be4a2cca235c84&q=75"></div><p align="center"><em>古巴国家主席誓不投降 美议员专家质疑动武理由</em></p>
 
@@ -790,11 +790,11 @@
 
 在美国斡旋下，俄乌双方同意在圣诞节、新年和明年1月初的东正教圣诞节期间，分别停火48小时。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ae0f3fbfb80be8e7e9754edbe167b917db75ff400e4da99147d6aa4fc211689&q=1"></div><p align="center"><em>消息：俄乌预计本周再交换逾千名战俘</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ae0f3fbfb80be8e7e9754edbe167b917db75ff400e4da99147d6aa4fc211689&q=75"></div><p align="center"><em>消息：俄乌预计本周再交换逾千名战俘</em></p>
 
 疑似俄无人机侵入波兰领空坠毁 波军指或受乌军电子干扰
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/093fc29fd2c1d6449686e6d34afc43ac3780966ec338be9d8ed19af23a59fe7a?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F093fc29fd2c1d6449686e6d34afc43ac3780966ec338be9d8ed19af23a59fe7a&q=75"></div>
 
 新年停火将于星期三生效，直至星期五（1月1日）。
 
@@ -810,7 +810,7 @@
 
 孟加拉国政府指印度协助流亡当地的孟加拉前总理哈西娜“精心策划”回国行动，印度则为自身的做法辩护，强调有必要保障哈西娜的人身安全。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/250e4cf141ff81330a00b68ad7feb9966e987eb426b667e180f03a20b23d12b9?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F250e4cf141ff81330a00b68ad7feb9966e987eb426b667e180f03a20b23d12b9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 12月28日，哈西娜抵达印度西孟加拉邦的佩特拉波尔边境口岸，随后说孟加拉当局阻止她回国。 （法新社）
 
@@ -880,7 +880,7 @@ JTB的报告指出，2026年日本人均旅行花费达4.5万日元（约359新�
 
 *2026-12-29 22:18｜杨烨*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc6d5e0de98fd6a0ef1cf5e14093aff1a890c64b2a1e90a6adb6f71a1af6ae89?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴总理马雷罗（左二白胡子者）、国家主席迪亚斯·卡内尔（左三）及夫人奎斯塔（Lis Cuesta，左四）星期一（12月28日）在美国驻哈瓦那大使馆前的反帝广场，手持国旗出席集会。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc6d5e0de98fd6a0ef1cf5e14093aff1a890c64b2a1e90a6adb6f71a1af6ae89%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>古巴总理马雷罗（左二白胡子者）、国家主席迪亚斯·卡内尔（左三）及夫人奎斯塔（Lis Cuesta，左四）星期一（12月28日）在美国驻哈瓦那大使馆前的反帝广场，手持国旗出席集会。 （路透社）</em></p>
 
 （华盛顿综合电）尽管美国时隔65年对古巴首都发动的军事打击展现了强有力姿态，但总统特朗普事后对行动理由与后续打算却言辞摇摆、语焉不详，政府内部亦释放矛盾信号，引发外界对特朗普政府战略终局的广泛质疑与困扰：这究竟是只为消除古巴无人机的潜在威胁，还是为了促成哈瓦那政权更迭而开启的一连串层层加码的施压行动？
 
@@ -892,7 +892,7 @@ JTB的报告指出，2026年日本人均旅行花费达4.5万日元（约359新�
 
 多名民主党人则在星期一听取情况通报会后指出，政府并未提供确凿证据，证明古巴即将或很可能发动袭击。民主党籍不少资深议员及独立专家也认为， 政府展示的古巴无人机照片中的无人机颇为简陋 ，看不出具备特朗普所形容的威力。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b953e7b6f960f86046a76eb4ffac0a02541aaeb723e505bbaa627f65317f3699?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴暂停接收美国遣返移民</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb953e7b6f960f86046a76eb4ffac0a02541aaeb723e505bbaa627f65317f3699&q=75"></div><p align="center"><em>古巴暂停接收美国遣返移民</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36068ae61f97a2735c990a48cd8c02370cc00e1d95ec721df0be4a2cca235c84&q=75"></div><p align="center"><em>古巴国家主席誓不投降 美议员专家质疑动武理由</em></p>
 
@@ -918,7 +918,7 @@ JTB的报告指出，2026年日本人均旅行花费达4.5万日元（约359新�
 
 *2026-12-29 21:57｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/009cd9acd0e93b7aa91cfed8f1517c7f051e53a389faf20dd5851b0a135f035c?w=800&ssl=1&quality=75"></div><p align="center"><em>随着个人人工智能（AI）代理普及，越来越多消费者委托AI工具代为致电客服，处理退款、预订及议价等繁琐事务。图为美国纽约地铁站内的个人AI代理Meta Muse的广告。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F009cd9acd0e93b7aa91cfed8f1517c7f051e53a389faf20dd5851b0a135f035c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>随着个人人工智能（AI）代理普及，越来越多消费者委托AI工具代为致电客服，处理退款、预订及议价等繁琐事务。图为美国纽约地铁站内的个人AI代理Meta Muse的广告。 （路透社）</em></p>
 
 （费城彭博电）随着个人 人工智能 （AI）代理普及，越来越多消费者委托AI工具代为致电客服，处理退款、预订及议价等繁琐事务，但这也导致客服人员的工作变得更具挑战性。
 
@@ -930,9 +930,9 @@ JTB的报告指出，2026年日本人均旅行花费达4.5万日元（约359新�
 
 身份验证失败后，AI代理未必就此作罢。迪特里希多次翻查可疑账户的记录，发现对方还会反复发起对话，甚至同时与两名客服对话。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4a9b2f0833a77011f2441c1111dc1c35696465213c732d917b92140808455cb2?w=800&ssl=1&quality=75"></div><p align="center"><em>网袭激增银行业面对昂贵困境 网络安全预算“几乎无上限”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4a9b2f0833a77011f2441c1111dc1c35696465213c732d917b92140808455cb2&q=75"></div><p align="center"><em>网袭激增银行业面对昂贵困境 网络安全预算“几乎无上限”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f1d63cb11e11d0000fff9da6e6dafc5eea9f5d011063f479c600adfbc5761ae2?w=800&ssl=1&quality=75"></div><p align="center"><em>摩尔线程创始人：中美AI算力1:7 差距要靠晶片填补</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff1d63cb11e11d0000fff9da6e6dafc5eea9f5d011063f479c600adfbc5761ae2&q=75"></div><p align="center"><em>摩尔线程创始人：中美AI算力1:7 差距要靠晶片填补</em></p>
 
 TTEC产品及创新副总裁贝德纳指出，部分企业故意设置繁琐流程消磨客户耐心，使他们难以取消订阅或更改服务配套。也有企业以AI系统过滤客户提出的问题与投诉，令客户难以接触真人客服。
 
@@ -954,7 +954,7 @@ AI代理也 引发防诈骗隐忧 。旧金山一家电动脚踏车店的销售�
 
 法新社星期二（12月29日）分析卫星图像后发现，美军空袭古巴后，首都哈瓦那港至少两栋建筑部分或完全被毁，另有多栋建筑受损。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bb9f5db048f9574667abc23dc40288c4a24d1b4de0d8cabfe018b189b60a08cb?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbb9f5db048f9574667abc23dc40288c4a24d1b4de0d8cabfe018b189b60a08cb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 12月28日，美军发动空袭，摧毁了古巴哈瓦那一处军事设施和一座海军造船厂。 （AFP）
 
@@ -988,7 +988,7 @@ AI代理也 引发防诈骗隐忧 。旧金山一家电动脚踏车店的销售�
 
 *2026-12-29 21:13｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c1a162fbab3310fa08118541a577cc8f5113b1429203c4510a2608e319858d5%3Fo%3Dzbimg%26oloc%3Dse&q=1"></div><p align="center"><em>图为2026年12月8日，波兰总理图斯克在中国北京举行的记者会上发言。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c1a162fbab3310fa08118541a577cc8f5113b1429203c4510a2608e319858d5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为2026年12月8日，波兰总理图斯克在中国北京举行的记者会上发言。 （路透社）</em></p>
 
 俄罗斯总统普京就侵犯芬兰领空一事向芬兰表示遗憾 ，却否认有俄罗斯无人机坠落波兰境内。波兰总理图斯克警告，莫斯科正试图通过区别对待北约盟国来分化北约。
 
@@ -1016,7 +1016,7 @@ AI代理也 引发防诈骗隐忧 。旧金山一家电动脚踏车店的销售�
 
 *2026-12-29 20:56｜李秈霓*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/29bbb55f2f35df0117e33c517c63a2205ff50032192c949f108450b011b37a47?w=800&ssl=1&quality=75"></div><p align="center"><em>美国洛杉矶民众星期一（12月28日）在威尔希尔联邦大楼外举行集会，抗议美军空袭古巴，图为示威者手持“把你的手从古巴拿开”（Hands off Cuba）的标语，以及古巴革命领袖切·格瓦拉的画像。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29bbb55f2f35df0117e33c517c63a2205ff50032192c949f108450b011b37a47%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国洛杉矶民众星期一（12月28日）在威尔希尔联邦大楼外举行集会，抗议美军空袭古巴，图为示威者手持“把你的手从古巴拿开”（Hands off Cuba）的标语，以及古巴革命领袖切·格瓦拉的画像。 （法新社）</em></p>
 
 （哈瓦那/华盛顿综合电）美国对古巴首都哈瓦那发动军事打击后，古巴国家主席迪亚斯-卡内尔强硬表态，誓言古巴人民绝不会屈服。他强调，古巴从未对任何国家构成威胁，也不会在武力胁迫下与美国谈判。美国议员与专家也对特朗普指古巴拥有极先进的武器，威胁美国国家安全的说法提出质疑。
 
@@ -1042,7 +1042,7 @@ AI代理也 引发防诈骗隐忧 。旧金山一家电动脚踏车店的销售�
 
 美国政府公布的相关照片也未能支持特朗普的说法。独立专家指出，照片中的无人机看起来结构简陋，似乎是在古巴国内制造，由于使用电动机驱动，无人机的航程、飞行时长及携弹量都有限。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2e756b5911962c128489cc323a678a13c7d1796763c89ffe6309482f292bdcb0?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日，在美国对古巴发动打击后，美国总统特朗普在佛罗里达州棕榈滩的海湖庄园召开记者会。特朗普发表讲话前，现场屏幕上展示了据称属于古巴的无人机武器装备。（法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e756b5911962c128489cc323a678a13c7d1796763c89ffe6309482f292bdcb0&q=70"></div><p align="center"><em>12月28日，在美国对古巴发动打击后，美国总统特朗普在佛罗里达州棕榈滩的海湖庄园召开记者会。特朗普发表讲话前，现场屏幕上展示了据称属于古巴的无人机武器装备。（法新社）</em></p>
 
 至于特朗普声称是鱼雷的水下武器，分析人士认为，这可能只是一个原型，且可能用于沿岸防御。
 
@@ -1066,7 +1066,7 @@ AI代理也 引发防诈骗隐忧 。旧金山一家电动脚踏车店的销售�
 
 *2026-12-29 19:38｜黎康*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d4ab210ed12351d6d9243fe1fd7908e3bcd2f03fac1cc7061654530afe167c1c?w=800&ssl=1&quality=75"></div><p align="center"><em>美国对古巴发动军事袭击后，网传古巴民众走上街头欢呼的视频，实际上为AI生成。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd4ab210ed12351d6d9243fe1fd7908e3bcd2f03fac1cc7061654530afe167c1c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国对古巴发动军事袭击后，网传古巴民众走上街头欢呼的视频，实际上为AI生成。</em></p>
 
 美国星期一（12月28日）对古巴发动 军事袭击 后，社交媒体上迅速出现大量声称拍摄于古巴的现场画面，有民众涌上街头欢呼的场景，也有夜间爆炸、火光冲天的画面。
 
@@ -1076,9 +1076,9 @@ SPH事实核查组“非查不可”梳理了四组网传视频发现，有的�
 
 这段视频在X脸书、TikTok、抖音等多个平台流传。短短两天内，仅X上两则分别以英语和西班牙语发布的贴文，浏览量就超过110万。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5da6b3dfbccbcc1b23225bd62dc86d7bc816f37fd3ca4fc41b5c81b94d93da9?w=800&ssl=1&quality=75"></div><p align="center"><em>两个发布同一段视频的账号，对视频的说明截然不同。（X截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5da6b3dfbccbcc1b23225bd62dc86d7bc816f37fd3ca4fc41b5c81b94d93da9&q=75"></div><p align="center"><em>两个发布同一段视频的账号，对视频的说明截然不同。（X截图）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ec9bbd8bfef3927a0b5c287f67f7d239dcde1bc898379ade3979703f2b4b809?w=800&ssl=1&quality=75"></div><p align="center"><em>几秒之内，视频中人物衣服上文字有小写字母“i”变成大写的“I”。（视频截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ec9bbd8bfef3927a0b5c287f67f7d239dcde1bc898379ade3979703f2b4b809&q=75"></div><p align="center"><em>几秒之内，视频中人物衣服上文字有小写字母“i”变成大写的“I”。（视频截图）</em></p>
 
 值得注意的是，两个账号对同一段视频给出不同的说明。英语账号配文说，这是古巴民众欢迎美国介入；土耳其语账号则称，这是古巴民众上街抗议美国入侵。
 
@@ -1100,13 +1100,13 @@ SPH事实核查组“非查不可”梳理了四组网传视频发现，有的�
 
 路透社核查证实，这段视频实际上记录的是2025年1月31日美国费城发生的一起坠机事故。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc668ba15f14a5d9abfc767d494589ccbd9a766e0e86f51bb7f0086b79363cb3?w=800&ssl=1&quality=75"></div><p align="center"><em>网传夜间古巴被袭画面，实际为2025年1月美国费城发生的一起坠机事故。（X截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc668ba15f14a5d9abfc767d494589ccbd9a766e0e86f51bb7f0086b79363cb3&q=75"></div><p align="center"><em>网传夜间古巴被袭画面，实际为2025年1月美国费城发生的一起坠机事故。（X截图）</em></p>
 
 将视频中的画面截图，再通过搜索引擎进行反向搜图，就能找到事故发生当天发布的相同视频，比这次美国袭击古巴早了近两年。
 
 美国发动袭击后，确实有数百人涌上街头庆祝，但这是在美国佛罗里达州迈阿密的“小哈瓦那”（Little Havana），而非古巴首都哈瓦那。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7a088729cdfaaef44bb38dcdd3577992d3beafc320f8fb84deeafa6641cc6bc8?w=800&ssl=1&quality=75"></div><p align="center"><em>美联社星期一（12月28日）发布美国迈阿密“小哈瓦那”民众涌上街头庆祝的视频。（视频截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a088729cdfaaef44bb38dcdd3577992d3beafc320f8fb84deeafa6641cc6bc8&q=75"></div><p align="center"><em>美联社星期一（12月28日）发布美国迈阿密“小哈瓦那”民众涌上街头庆祝的视频。（视频截图）</em></p>
 
 小哈瓦那是美国古巴裔居民的聚居区。美联社和路透社发布的现场视频显示，部分当地居民挥舞古巴和美国国旗，高喊“自由古巴”等口号。
 
@@ -1122,7 +1122,7 @@ SPH事实核查组“非查不可”梳理了四组网传视频发现，有的�
 
 谢美丽控股（Mary Chia Holdings）首席独立非执行董事蔡耀铭，因个人事务及追求其他发展辞任，最后一天任职是12月31日。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/770939ca21ce3a3daa66e645d1f0b338d496acd422ed908a63e00fdf69b8af3f?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F770939ca21ce3a3daa66e645d1f0b338d496acd422ed908a63e00fdf69b8af3f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 谢美丽控股星期二股价收于0.015元，无涨跌。图为谢美丽创始人谢美丽的女儿何雯莉，现任谢美丽控股集团主席兼总裁及掌控股东。 （档案照片）
 
@@ -1136,9 +1136,9 @@ SPH事实核查组“非查不可”梳理了四组网传视频发现，有的�
 
 不过，蔡耀铭离任后，公司审计委员会成员将减至两人，低于上市规定的至少三人。公司正物色合适人选，争取在离任生效后的两个月内，最迟不超过三个月，填补空缺。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/990080bf79c693df1ef834ddc35cec38e0aae7fa232e1b4d73315bb7d24b68a3?w=800&ssl=1&quality=75"></div><p align="center"><em>谢美丽控股发行1亿新股 重新获准挂牌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F990080bf79c693df1ef834ddc35cec38e0aae7fa232e1b4d73315bb7d24b68a3&q=75"></div><p align="center"><em>谢美丽控股发行1亿新股 重新获准挂牌</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/61befec49b2803891481149a11eeaeebf71a5939f6876b857d59aaed22152f66?w=800&ssl=1&quality=75"></div><p align="center"><em>谢美丽控股持续保荐人辞任 明年2月生效</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F61befec49b2803891481149a11eeaeebf71a5939f6876b857d59aaed22152f66&q=75"></div><p align="center"><em>谢美丽控股持续保荐人辞任 明年2月生效</em></p>
 
 谢美丽控股星期二股价收于0.015元，无涨跌。
 
@@ -1150,7 +1150,7 @@ SPH事实核查组“非查不可”梳理了四组网传视频发现，有的�
 
 *2026-12-29 23:05｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0b1626ad46f1fb9123965b2a0cd08a3860050141041cd1bbda05e53c07a1ebe1?w=800&ssl=1&quality=75"></div><p align="center"><em>美元在兑主要货币汇率星期二（12月29日）触及近两周高点后走势趋稳。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0b1626ad46f1fb9123965b2a0cd08a3860050141041cd1bbda05e53c07a1ebe1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美元在兑主要货币汇率星期二（12月29日）触及近两周高点后走势趋稳。 （路透社）</em></p>
 
 美元 在兑主要货币汇率星期二（12月29日）触及近两周高点后走势趋稳。此前有迹象显示，美国对古巴发动的袭击并未升级为更大规模的冲突，这令投资者松了一口气。
 
@@ -1162,9 +1162,9 @@ SPH事实核查组“非查不可”梳理了四组网传视频发现，有的�
 
 不过，由于古巴方面并未采取报复行动，美元在星期二趋于稳定。目前，美元全年涨幅已达8.2%，有望创下自2022年以来的最大年度涨幅。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd2318021687e731059051d5071f30d747574930599448db89f6ec735d4277fe?w=800&ssl=1&quality=75"></div><p align="center"><em>受美联储加息预期推动 美元攀升至21个月高位</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd2318021687e731059051d5071f30d747574930599448db89f6ec735d4277fe&q=75"></div><p align="center"><em>受美联储加息预期推动 美元攀升至21个月高位</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f90e961fe30937bc73ebb8fb79020552b77d9e709151820e186cf9aa3058e47d?w=800&ssl=1&quality=75"></div><p align="center"><em>市场料美国空袭古巴短期影响有限 现货金价小幅上涨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff90e961fe30937bc73ebb8fb79020552b77d9e709151820e186cf9aa3058e47d&q=75"></div><p align="center"><em>市场料美国空袭古巴短期影响有限 现货金价小幅上涨</em></p>
 
 法国兴业银行（Societe Generale）策略师麦肯纳（Brendan McKenna）在一份报告中指出：“尽管局势仍不明朗，尤其是尚不清楚这些‘精确打击’究竟是旨在维护美国国家安全的单次行动，还是以实现类似委内瑞拉模式的政权更迭为最终目标，但美军对古巴的干预对于金融市场而言，应该算不上什么太大的意外。”
 
@@ -1178,7 +1178,7 @@ SPH事实核查组“非查不可”梳理了四组网传视频发现，有的�
 
 *2026-12-29 22:47｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9da30d3572d61f88427a25a9b4476cd4bb15a11ed4da7100c2a4734e00a72275?w=800&ssl=1&quality=75"></div><p align="center"><em>英国大型招聘机构Reed的首席执行官里德（James Reed）星期二（12月29日）在英国广播公司（BBC）节目中指出，AI快速发展及英国工党政府提高雇主国民保险缴费，是影响今年英国就业市场的两大因素。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9da30d3572d61f88427a25a9b4476cd4bb15a11ed4da7100c2a4734e00a72275%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>英国大型招聘机构Reed的首席执行官里德（James Reed）星期二（12月29日）在英国广播公司（BBC）节目中指出，AI快速发展及英国工党政府提高雇主国民保险缴费，是影响今年英国就业市场的两大因素。 （法新社）</em></p>
 
 人工智能 （AI）持续冲击 英国 就业市场 ，应届毕业生首当其冲。有调查显示，今年当地发布的毕业生招聘岗位仅4万个，比四年前的18万个锐减近八成。
 
@@ -1190,9 +1190,9 @@ SPH事实核查组“非查不可”梳理了四组网传视频发现，有的�
 
 然而，这也可能导致就业市场“严重两极分化”，传统行政、秘书及直接服务客户的岗位预计将大幅减少。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2d43fb34f76d0b390c908b1efa0c31f86d691e4c580a2c5299ad6f6dc97778f0?w=800&ssl=1&quality=75"></div><p align="center"><em>AI投资热潮带动制造建筑业招聘 美国就业市场回暖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2d43fb34f76d0b390c908b1efa0c31f86d691e4c580a2c5299ad6f6dc97778f0&q=75"></div><p align="center"><em>AI投资热潮带动制造建筑业招聘 美国就业市场回暖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ab80b9de23563658e29ad0374365cb56712696c689403344486f02b0a393ebe?w=800&ssl=1&quality=75"></div><p align="center"><em>英国近百万青年未就业未升学 拟削福利金鼓励就业</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ab80b9de23563658e29ad0374365cb56712696c689403344486f02b0a393ebe&q=75"></div><p align="center"><em>英国近百万青年未就业未升学 拟削福利金鼓励就业</em></p>
 
 里德警告：“这是一个危险的时刻。因为如果企业一味追求降低成本、提高效率，就可能导致更多人失业。我们即将经历一场重大调整，而这一进程很可能进一步加快。”
 
@@ -1204,7 +1204,7 @@ SPH事实核查组“非查不可”梳理了四组网传视频发现，有的�
 
 *2026-12-29 21:41｜王阳发*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/28b9cb0ea3eab971bad558ea15617ec774319839464c184779559d0c43136b5e?w=800&ssl=1&quality=75"></div><p align="center"><em>随着先进的人工智能工具使黑客能够更轻松地发现系统漏洞，并更精准地针对企业发动攻击，这种慌忙加紧防御的情况可能会进一步加剧。这也让人们愈发重视银行首席信息安全官的角色，以及他们为保护公司安全所需的预算。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F28b9cb0ea3eab971bad558ea15617ec774319839464c184779559d0c43136b5e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>随着先进的人工智能工具使黑客能够更轻松地发现系统漏洞，并更精准地针对企业发动攻击，这种慌忙加紧防御的情况可能会进一步加剧。这也让人们愈发重视银行首席信息安全官的角色，以及他们为保护公司安全所需的预算。 （路透社）</em></p>
 
 银行业 正面对 网络攻击 激增的挑战，这促使一些高管调整技术支出和资源配置，将重点转向保护各自的机构。
 
@@ -1216,9 +1216,9 @@ SPH事实核查组“非查不可”梳理了四组网传视频发现，有的�
 
 泽维贡补充道：“你正处于风险暴露的最核心地带。一旦发生安全漏洞，尤其是大规模漏洞，对任何一家银行来说都是灾难性的。”当首席信息安全官提出预算需求时，“恐怕没有哪位首席财务官会提出异议”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/35502775971fa7ee988156bab3aedf99e3564bdec14d99c70b574e2b9e1a5c6e?w=800&ssl=1&quality=75"></div><p align="center"><em>前进集团遭遇网络入侵 约8000员工或客户的资料被接触</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35502775971fa7ee988156bab3aedf99e3564bdec14d99c70b574e2b9e1a5c6e&q=75"></div><p align="center"><em>前进集团遭遇网络入侵 约8000员工或客户的资料被接触</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/efb00a516b67e2188cd8397d7af1d737872c5d9a4c64ad6e7d38cf3d571b6a6b?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国出入境网站遭攻击 近40万外国人资料恐泄露</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fefb00a516b67e2188cd8397d7af1d737872c5d9a4c64ad6e7d38cf3d571b6a6b&q=75"></div><p align="center"><em>韩国出入境网站遭攻击 近40万外国人资料恐泄露</em></p>
 
 银行在多个层面上面对网络风险。它们掌握着海量客户数据，一旦这些数据泄露，将严重损害客户信心。此外，银行还依赖加密技术来保护最敏感的信息，从支付数据到数码签名。随着人工智能技术的进步，这些加密手段正面对严峻威胁。
 
@@ -1254,7 +1254,7 @@ SPH事实核查组“非查不可”梳理了四组网传视频发现，有的�
 
 *2026-12-29 20:41｜李可爱*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ff4f085a501dc3e335d247f21b96d57274491db2212753a239dd6b6f2b638bc?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ff4f085a501dc3e335d247f21b96d57274491db2212753a239dd6b6f2b638bc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 美国华尔街股市主要股指期货在星期二（12月29日）小幅走低，整体市况显得谨慎且淡静。由于市场普遍预计美联储在2027年初还会进一步加息，因此投资者关注联邦公开市场委员会（FOMC）在本星期三（30日）公布的会议纪要，并希望从中能更精准的推测出利率今后的走势。
 
@@ -1280,7 +1280,7 @@ SPH事实核查组“非查不可”梳理了四组网传视频发现，有的�
 
 在新加坡注册、在美国上市的电子制造商伟创力有限公司，即将把增长最快的AI相关业务之一给分拆出来。被分拆出来的云端与电力基础设施公司名为Axiom Solutions International。它将在2027年1月4日开盘之前被纳入标准与普尔500指数，成为该指数的成员股，并在纳斯达克股票交易所挂牌，股票代码是XAM。 伟创力本身则已经是该指数的成份股；伟创力的股价在隔夜微起0.05%，闭市报85.35美元。 在AI驱动的新经济发展中，AI服务器越密集，机房就越需要稳定供电，并及时排走设备产生的热量。Axiom Solutions做的正是这门生意。它为数据中心提供电、散热和运算设备的整合方案。在独立上市后，投资者就可以看到这块业务的营业额、盈利和扩产支出。伟创力则可以把管理和投资重点放回它其他制造业务上。 伟创力首席执行官阿德瓦伊蒂（Revathi Advaithi）在文告中说，分拆将让两家公司各自制定增长策略和资金分配重点。按计划，伟创力将向股东分派Axiom约88%的股份，每持有一股伟创力普通股，可获派一股Axiom股票。集团则会保留约12%的股份，并计划在分拆后的两年内，将这部分持股变现。与分派有关的减资行动已经在已本月中，获新加坡高等法院的批准了。 对投资者而言，伟创力股票在本星期报价还有一个细节要注意。纳斯达克安排伟创力股份在分拆前，以两个不同的代码进行交易。伟创力正常交易代码FLEX现在会附带获派Axiom股份的权利，而另一个临时代码FLEXV的交易，则是不附带这项权利的。Axiom Solutions预计会在1月4日正式交易。到时，追踪标准与普尔500的基金也将按指数调整持仓。 伟创力在10月28日公布的第二财季业绩显示，净营业额同比增长25%至84亿9000万美元，调整后的每股盈利则是从0.79美元增至1.18美元，两个业绩指标都比FactSet收集到的81亿7000万美元和1.06美元平均预测高。 伟创力也把2027财年全年净营业额预测也调高至349亿美元至359亿美元，调整后的每股盈利预测也上调至4.84美元至5.16美元。不过，这组预测仍包括公司的所有云端与电力基础设施业务，因此在评估分拆后的伟创力时须特别留意。 Axiom Solutions则在11月间，也就是它的投资者日上估计，公司在2026年全年的营业额应该有97亿美元，2027年将增至200亿美元至210亿美元，部分收入预测已是有订单和客户承诺了。不过，营业额翻倍的目标能否兑现，还要看Axiom能否按时交货，以及扩产后能留下多少盈利。 对伟创力股东而言，分拆后的第一份业绩同样值得关注。到时投资者会更容易看清，剥离这块高速增长业务后，原有制造业务还能以多快的速度增长。这份业绩预料会在明年1月底至2月初发布。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2dda61787150b8e5f94d146e2c3df8877755fd5a5d69d88be9e63f11b9833cd4?w=800&ssl=1&quality=75"></div><p align="center"><em>周一美市盘前走低 聚焦小鹏汽车的最新合作项目</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2dda61787150b8e5f94d146e2c3df8877755fd5a5d69d88be9e63f11b9833cd4&q=75"></div><p align="center"><em>周一美市盘前走低 聚焦小鹏汽车的最新合作项目</em></p>
 
 標籤：今晚美市看什么、美国股市、美市、美股
 
@@ -1290,7 +1290,7 @@ SPH事实核查组“非查不可”梳理了四组网传视频发现，有的�
 
 *2026-12-29 20:30｜萧维旸*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/54091de69237d8fcfcccdccf8b5830e37892343be0e310fc7df27cd6b7002299?w=800&ssl=1&quality=75"></div><p align="center"><em>据目前掌握的资料，这起网络安全事件涉及前进集团多家子公司，旗下企业资源规划系统、设施管理仪表板、时间管理系统所保存的部分资料，包括员工和客户的个人资料均被接触。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F54091de69237d8fcfcccdccf8b5830e37892343be0e310fc7df27cd6b7002299%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>据目前掌握的资料，这起网络安全事件涉及前进集团多家子公司，旗下企业资源规划系统、设施管理仪表板、时间管理系统所保存的部分资料，包括员工和客户的个人资料均被接触。 （档案照片）</em></p>
 
 业务涵盖设施管理、人力资源服务及智能科技方案的前进集团（Advancer Global）遭遇 网络安全 事件，部分资料已被接触，约8000人受影响，范围涵盖姓名、个人身份证明资料、联系信息和银行信息。
 
@@ -1304,7 +1304,7 @@ SPH事实核查组“非查不可”梳理了四组网传视频发现，有的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F317f6b2640b5410e828cb8e047fc07e303c5c5aa2157974bfb9877e160ec2e35&q=75"></div><p align="center"><em>网上和数码银行服务中断数小时后恢复 渣打：事故与网络安全无关</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/77510d999c11780a1d365fa1be19b4019d62bd99d737d23893b54c644269d9e7?w=800&ssl=1&quality=75"></div><p align="center"><em>又一起网安事故 线上财富管理平台智安投客户部分资料外泄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F77510d999c11780a1d365fa1be19b4019d62bd99d737d23893b54c644269d9e7&q=75"></div><p align="center"><em>又一起网安事故 线上财富管理平台智安投客户部分资料外泄</em></p>
 
 同时，近两日集团已针对上述事件，向包括新加坡警察部队、个人资料保护委员会（Personal Data Protection Commission of Singapore）在内的机构通报。“集团将全面配合相关机构，并依据要求采取进一步行动。”
 
@@ -1322,7 +1322,7 @@ SPH事实核查组“非查不可”梳理了四组网传视频发现，有的�
 
 *2026-12-29 18:39｜王阳发*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cb00c3192b342b44651e5dca79e5b9e2b1e9a0464e92997c5abe03962bdec666?w=800&ssl=1&quality=75"></div><p align="center"><em>路透社报道说，印尼财政部星期一（28日）晚间发布的一项法令显示，印尼将对部分矿企征收相当于矿企总收益60%的额外税费，这可能会压缩这些企业的盈利空间。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcb00c3192b342b44651e5dca79e5b9e2b1e9a0464e92997c5abe03962bdec666%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>路透社报道说，印尼财政部星期一（28日）晚间发布的一项法令显示，印尼将对部分矿企征收相当于矿企总收益60%的额外税费，这可能会压缩这些企业的盈利空间。 （路透社档案照片）</em></p>
 
 印度尼西亚 股市 星期二（12月29日）跌至近两个星期低点。部分矿企被征收60%新税的消息，重挫矿业和能源股；与此同时， 印尼盾 汇率也跌至历史新低，逼近1美元兑1万8500印尼盾的关键关口。
 
@@ -1334,9 +1334,9 @@ SPH事实核查组“非查不可”梳理了四组网传视频发现，有的�
 
 这轮抛售潮使印尼股市2026年至今跌幅达到近41%，照此趋势，全年表现恐将写下2008年以来的最差纪录，这也使印尼成为全球表现最糟糕的股票市场之一。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a5b86a4a1eda0fd695c81b4cfcf1d22caf6bad233ba00cf1e8e4f53f56ef818a?w=800&ssl=1&quality=75"></div><p align="center"><em>印尼央行连续两个月加息 力挺疲弱印尼盾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa5b86a4a1eda0fd695c81b4cfcf1d22caf6bad233ba00cf1e8e4f53f56ef818a&q=75"></div><p align="center"><em>印尼央行连续两个月加息 力挺疲弱印尼盾</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e443743c6796f88d9f9d70afccd3387f960e8f8a2c986c7d4db324abefe4df7c?w=800&ssl=1&quality=75"></div><p align="center"><em>美元走强及晶片出口限制夹击 亚细安股市濒临熊市水平</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe443743c6796f88d9f9d70afccd3387f960e8f8a2c986c7d4db324abefe4df7c&q=75"></div><p align="center"><em>美元走强及晶片出口限制夹击 亚细安股市濒临熊市水平</em></p>
 
 LSEG公司的数据显示，今年来外国投资者从印尼股市撤资56亿3000万美元（约73亿1000万新元），写下历史新高。MSCI公司于10月间宣布，拟议将印尼股市从“新兴市场”直接下调两级至“独立市场”（Standalone Market）的消息，以及市场对印尼财政纪律和央行独立性的担忧，削弱了投资者的信心。
 
@@ -1356,7 +1356,7 @@ LSEG公司的数据显示，今年来外国投资者从印尼股市撤资56亿30
 
 *2026-12-29 18:36｜萧维旸*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a7d4f478deb87dd4547af38167e8a61c4c0b0b20aca308a8f6f4198048e05908?w=800&ssl=1&quality=75"></div><p align="center"><em>据合同，海庭将接手两艘新建驳船的EPCIC工程，这两艘船将构成Amigo LNG项目的核心液化天然气生产设施。相关设施的年产能为600万公吨，包括三条年产能各自为200万公吨的液化生产线，以及一艘天然气处理驳船。 （海庭提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa7d4f478deb87dd4547af38167e8a61c4c0b0b20aca308a8f6f4198048e05908%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>据合同，海庭将接手两艘新建驳船的EPCIC工程，这两艘船将构成Amigo LNG项目的核心液化天然气生产设施。相关设施的年产能为600万公吨，包括三条年产能各自为200万公吨的液化生产线，以及一艘天然气处理驳船。 （海庭提供）</em></p>
 
 海庭 （Seatrium）获得一份价值超过30亿元的工程、采购、建造、安装与调试（EPCIC）合同，负责在墨西哥瓜伊马斯（Guaymas）建设液化天然气项目。
 
@@ -1368,9 +1368,9 @@ Amigo LNG项目坐落在墨西哥太平洋沿岸，将处理来自美国二叠�
 
 文告指出，这是海庭首次与LNG Alliance签署合同，也标志着海庭在既有浮式液化天然气改装项目经验的基础上，进一步拓展液化天然气业务。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5760ed5eca64709a6c0692770e75ef13ef54d21f71865e5bdd780ec19ad46890?w=800&ssl=1&quality=75"></div><p align="center"><em>海庭今年获17亿元新合同 估计2026财年基本净利大增</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5760ed5eca64709a6c0692770e75ef13ef54d21f71865e5bdd780ec19ad46890&q=75"></div><p align="center"><em>海庭今年获17亿元新合同 估计2026财年基本净利大增</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1074d5889f7ac6b12190892bc464a0d31ce7c8809a21a973f03e63726646e123?w=800&ssl=1&quality=75"></div><p align="center"><em>岸外与海事集团海庭宣布裁员 220名新加坡员工受影响</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1074d5889f7ac6b12190892bc464a0d31ce7c8809a21a973f03e63726646e123&q=75"></div><p align="center"><em>岸外与海事集团海庭宣布裁员 220名新加坡员工受影响</em></p>
 
 “依托在浮式液化、储存及再气化解决方案方面的专业经验，海庭将整合全球船厂网络及制造设施的资源，提高项目执行效率，确保工程可靠交付。”
 
@@ -1384,7 +1384,7 @@ Amigo LNG项目坐落在墨西哥太平洋沿岸，将处理来自美国二叠�
 
 *2026-12-29 18:25｜罗美琪*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0d990be30a14b3f9a2049077dfe83f4a74752fff5fb66094cd62a33e33b29830?w=800&ssl=1&quality=75"></div><p align="center"><em>875个单位的Chencharu Central Residences将是卡迪一带首个综合项目。 （毅雅地产提供构想图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0d990be30a14b3f9a2049077dfe83f4a74752fff5fb66094cd62a33e33b29830%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>875个单位的Chencharu Central Residences将是卡迪一带首个综合项目。 （毅雅地产提供构想图）</em></p>
 
 位于卡迪的新私宅项目Chencharu Central Residences预计于1月16日开放预览，率先为2027年非有地新私宅市场掀开推盘序幕。
 
@@ -1398,9 +1398,9 @@ Amigo LNG项目坐落在墨西哥太平洋沿岸，将处理来自美国二叠�
 
 发展商尚未正式公布售价，但市场预期项目尺价将在2400元左右。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b7d133d771d55790c37e6de52f6cbe165475e9fb891c628cc2f87d6895e5874?w=800&ssl=1&quality=75"></div><p align="center"><em>五旧制EC项目2027年料掀购买热潮 尺价可见1950元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b7d133d771d55790c37e6de52f6cbe165475e9fb891c628cc2f87d6895e5874&q=75"></div><p align="center"><em>五旧制EC项目2027年料掀购买热潮 尺价可见1950元</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4758fd9e7020403347f3d1aedf421c2a32ee7a6fcacc211820385f262dde1264?w=800&ssl=1&quality=75"></div><p align="center"><em>今年乌节私宅转售两极分化：雅茂园三卖家赚逾700万元 凯林豪庭净亏304万元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4758fd9e7020403347f3d1aedf421c2a32ee7a6fcacc211820385f262dde1264&q=75"></div><p align="center"><em>今年乌节私宅转售两极分化：雅茂园三卖家赚逾700万元 凯林豪庭净亏304万元</em></p>
 
 毅雅地产董事王维昇指出，公司希望打造一个生活配套齐全的社区，让居民在项目内就能满足日常通勤、购物和用餐需求。
 
@@ -1414,7 +1414,7 @@ Amigo LNG项目坐落在墨西哥太平洋沿岸，将处理来自美国二叠�
 
 除了Chencharu Central Residences，明年第一季预计开售的主要项目包括伦多中路的玺悦伦庭（Lentor Signature)、泉林路的One Chuan Grove、里峇峇利路的河景湾（The River Opus）、勿洛坡的Bedok Rise Residences和多实路的Dorset Gardens。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/767039e61ef78349edf80c8fa546564d86a5eb4113c934df356a043e8d43a726?w=800&ssl=1&quality=75"></div><p align="center"><em>兀兰17通道丰木嘉园（Wynwood Grand）目前正在进行预览，2027年1月16日开售。（城市发展提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F767039e61ef78349edf80c8fa546564d86a5eb4113c934df356a043e8d43a726&q=75"></div><p align="center"><em>兀兰17通道丰木嘉园（Wynwood Grand）目前正在进行预览，2027年1月16日开售。（城市发展提供）</em></p>
 
 此外，第一季预计推出的旧制执行共管公寓项目中，除了已宣布于1月16日开售的兀兰17通道丰木嘉园（Wynwood Grand），信佳弄的Solano Grand也预计于1月8日开放预览，三巴旺的Fablewoode Residences则预计在第一季推出。
 
@@ -1426,7 +1426,7 @@ Amigo LNG项目坐落在墨西哥太平洋沿岸，将处理来自美国二叠�
 
 *2026-12-29 18:24｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b06a815ef1a8c9fb25c9e12d5a750230600b1613c4ac4f62d716af7c98dc7ed?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b06a815ef1a8c9fb25c9e12d5a750230600b1613c4ac4f62d716af7c98dc7ed%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 胜科工业（Sembcorp Industries）
 
@@ -1438,9 +1438,9 @@ Amigo LNG项目坐落在墨西哥太平洋沿岸，将处理来自美国二叠�
 
 现阶段，胜科工业主要通过出售土地和供应电力，来把握数据中心商机。公司预计在明年至2028年启动土地销售，电力供应协议则会在数据中心建成后才陆续落实，建设时间约为三年。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2eb89ebcf70a56c81f419cccd58dc0ac3612586bfe543863e9c82ceb5b4807c0?w=800&ssl=1&quality=75"></div><p align="center"><em>评股论经：FSM Global首次覆盖伟合控股 给予“买入”评级</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2eb89ebcf70a56c81f419cccd58dc0ac3612586bfe543863e9c82ceb5b4807c0&q=75"></div><p align="center"><em>评股论经：FSM Global首次覆盖伟合控股 给予“买入”评级</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f5cc79917544e64026dc315b490328c801fa0b8f2407a5ab4b53f05bd198abb?w=800&ssl=1&quality=75"></div><p align="center"><em>评股论经：星展对富旺朝维持买入评级 但下调目标价近27%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f5cc79917544e64026dc315b490328c801fa0b8f2407a5ab4b53f05bd198abb&q=75"></div><p align="center"><em>评股论经：星展对富旺朝维持买入评级 但下调目标价近27%</em></p>
 
 另一方面，胜科工业正逐步提高股息派发率，长期目标为70%。
 
@@ -2246,7 +2246,7 @@ Stephen Curry injury update: pic.twitter.com/ow1jXRv2m1
 
 ERP 2采用全球导航卫星系统（Global Navigation Satellite System，简称GNSS）技术，通过定位车辆所在位置收费，无须依赖实体闸门。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3bcf41c1d17bb95c6ba65f3a947b8038e22bb5f90ca568c8120ae35751dd1d7f?w=800&ssl=1&quality=75"></div><p align="center"><em>全岛原有95个实体ERP闸门，其中62个已停用。陆交局在其余33个仍收费的地点，漆上蓝底白字的椭圆形“ERP”路面标志，其他地点日后也将陆续增设这类标志。当局计划在明年6月前拆除所有闸门。（林明顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3bcf41c1d17bb95c6ba65f3a947b8038e22bb5f90ca568c8120ae35751dd1d7f&q=75"></div><p align="center"><em>全岛原有95个实体ERP闸门，其中62个已停用。陆交局在其余33个仍收费的地点，漆上蓝底白字的椭圆形“ERP”路面标志，其他地点日后也将陆续增设这类标志。当局计划在明年6月前拆除所有闸门。（林明顺摄）</em></p>
 
 目前，全岛共有33个收费路段，陆交局已在这些路段的路面漆上蓝底白字的椭圆形“ ERP ”标志，方便驾车者辨识收费区。
 
@@ -2262,7 +2262,7 @@ OBU由显示屏、传输器和处理器组成。驾车者须在处理器内插�
 
 莫冉说，相较于旧式阅卡器，OBU处理器装在副驾驶座下方，位置较隐蔽，可降低窃贼破窗盗卡的风险。多数车主也习惯将储值卡留在处理器内，无须等到驶入收费区才匆忙插卡。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/746cb16b13740b5988f8a9cf18b1a453101f59a4faee78d18ac5e761f93dd389?w=800&ssl=1&quality=75"></div><p align="center"><em>智能行车器的处理器装在副驾驶座下方，可降低破车盗卡的风险，方便驾车者把储值卡插定在内，无须在经过收费路段时匆忙插卡。（林明顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F746cb16b13740b5988f8a9cf18b1a453101f59a4faee78d18ac5e761f93dd389&q=75"></div><p align="center"><em>智能行车器的处理器装在副驾驶座下方，可降低破车盗卡的风险，方便驾车者把储值卡插定在内，无须在经过收费路段时匆忙插卡。（林明顺摄）</em></p>
 
 配合新系统启用，陆交局将简化追讨拖欠公路电子收费的程序。从星期五起，拖欠公路电子收费将当作行政事项处理，不再视为违法行为，补缴费用的责任将从驾车者转移至车主。
 
@@ -2282,7 +2282,7 @@ OBU由显示屏、传输器和处理器组成。驾车者须在处理器内插�
 
 *2026-12-29 19:37｜邝瑜慧*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9ef993032ac7cc28e9b339d4b3e74c41c5fe9ce6b626fcd1a5070338931c793b?w=800&ssl=1&quality=75"></div><p align="center"><em>由松鱼业私人有限公司分销的500克装黄瓜虾仁水饺，由于测出含有食物包装上未标明，且可能导致过敏的鱼类与牛奶成分，被新加坡食品局召回。 （新加坡食品局提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ef993032ac7cc28e9b339d4b3e74c41c5fe9ce6b626fcd1a5070338931c793b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>由松鱼业私人有限公司分销的500克装黄瓜虾仁水饺，由于测出含有食物包装上未标明，且可能导致过敏的鱼类与牛奶成分，被新加坡食品局召回。 （新加坡食品局提供）</em></p>
 
 一款本地产的黄瓜虾仁水饺因含有未申报的鱼类与牛奶过敏原，被 新加坡食品局 召回。
 
@@ -2294,9 +2294,9 @@ OBU由显示屏、传输器和处理器组成。驾车者须在处理器内插�
 
 此外，所有预先包装的食品所含成分，必须按重量比例依次在产品标签上列明。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cce76d5e1c34180e29b699dcf3f4ca7f59bf9e8fc3c114fd20dffb74c58e85ad?w=800&ssl=1&quality=75"></div><p align="center"><em>燕麦谷物棒混入金属丝 食品局令召回</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcce76d5e1c34180e29b699dcf3f4ca7f59bf9e8fc3c114fd20dffb74c58e85ad&q=75"></div><p align="center"><em>燕麦谷物棒混入金属丝 食品局令召回</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cfbbf12a7d7903c0ce98e5b8ee631a5e9081f97fa0a7b31bcd997e8c99a9a376?w=800&ssl=1&quality=75"></div><p align="center"><em>湿疹膏含强效类固醇等成分 卫科局吁勿购买已用者应尽快求医</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcfbbf12a7d7903c0ce98e5b8ee631a5e9081f97fa0a7b31bcd997e8c99a9a376&q=75"></div><p align="center"><em>湿疹膏含强效类固醇等成分 卫科局吁勿购买已用者应尽快求医</em></p>
 
 当局指出，对一般消费者而言，鱼类和牛奶不会带来食品安全风险，只有对鱼类或牛奶过敏或不耐受的人群会受影响。属于后一类情况的消费者，若已购买上述产品，应避免食用。万一已食用，且担心自己的健康状况，应尽早求医。
 
@@ -2340,7 +2340,7 @@ OBU由显示屏、传输器和处理器组成。驾车者须在处理器内插�
 
 *2026-12-29 18:24｜郭跃男*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/548d7a65a90f01739fa6ee4fdc929aa1988ba8b0097abf5d7031ac4df437676d?w=800&ssl=1&quality=75"></div><p align="center"><em>根据IHH医疗集团网站通告，相关额外预防措施自上星期五（12月25日）起生效，其间部分网上和手机应用服务，包括预约挂号、询问及反馈表格暂时无法使用，目前尚未确定何时全面恢复服务。 （白艳琳摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F548d7a65a90f01739fa6ee4fdc929aa1988ba8b0097abf5d7031ac4df437676d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>根据IHH医疗集团网站通告，相关额外预防措施自上星期五（12月25日）起生效，其间部分网上和手机应用服务，包括预约挂号、询问及反馈表格暂时无法使用，目前尚未确定何时全面恢复服务。 （白艳琳摄）</em></p>
 
 本地网络安全事件不断发生且更见密集，单是星期二（12月29日）一天，就再有至少四家机构通报涉及网安的事故，涉及医疗、金融、博彩与培训等领域。当中，新加坡博彩公司近50万人的个人资料受影响；爱之病行动小组更是收到勒索电邮，对方威胁小组若不支付款项，就公开取得的隐私资料。
 
@@ -2390,7 +2390,7 @@ IHH医疗集团首席资讯官谭维忠星期二答复《联合早报》询问�
 
 *2026-12-29 18:19｜黄佳琪*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a5654644c29f3291a98bf4e56f10e98717021af0e7ce1180bbe3b61e5c3f2670?w=800&ssl=1&quality=75"></div><p align="center"><em>帮佣中介公司United Channel的客户当中，六七成是聘请居家帮佣以照护年长者。这家公司在加东购物中心设有培训设施，专训练帮佣如何照顾年长者。 （林明顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa5654644c29f3291a98bf4e56f10e98717021af0e7ce1180bbe3b61e5c3f2670%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>帮佣中介公司United Channel的客户当中，六七成是聘请居家帮佣以照护年长者。这家公司在加东购物中心设有培训设施，专训练帮佣如何照顾年长者。 （林明顺摄）</em></p>
 
 在本地，居家 帮佣 通过家政服务计划转当钟点帮佣的情况并不多，只占这些钟点帮佣的1%，因此不影响居家帮佣的供应。
 
@@ -2400,13 +2400,13 @@ IHH医疗集团首席资讯官谭维忠星期二答复《联合早报》询问�
 
 她忆述，女雇主生活作息颠倒，到晚上才起床，导致她夜间无法获得充分睡眠。她在服务期满后到外国工作。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/834880913567883a645ddc05d9b3ee3acfef6c7eb8ae3ffe55e067589f1b9cb9?w=800&ssl=1&quality=75"></div><p align="center"><em>曾是居家帮佣的拉尔（左）说，她2021年转当钟点帮佣后，可更好地安排自己的时间，但个人开销也较大。（林明顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F834880913567883a645ddc05d9b3ee3acfef6c7eb8ae3ffe55e067589f1b9cb9&q=75"></div><p align="center"><em>曾是居家帮佣的拉尔（左）说，她2021年转当钟点帮佣后，可更好地安排自己的时间，但个人开销也较大。（林明顺摄）</em></p>
 
 2021年，拉尔得知新加坡推出家政服务计划（Household Services Scheme），即让外籍帮佣直接受雇于中介公司，到客户家中提供打扫和采购等钟点或临时服务，于是在这项计划下获得 工作准证 。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/10ccc765050ccf0af5559efb30a8615e2e945f5c398b1c400527a6b2fcd93176?w=800&ssl=1&quality=75"></div><p align="center"><em>慈善机构拓宽女佣职业技能 邀新航前空姐培训美容课</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10ccc765050ccf0af5559efb30a8615e2e945f5c398b1c400527a6b2fcd93176&q=75"></div><p align="center"><em>慈善机构拓宽女佣职业技能 邀新航前空姐培训美容课</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a69d8bda72c2fd9cd794961ecea72c6691b7eb0c2e4fee152a034234c59f03c?w=800&ssl=1&quality=60"></div><p align="center"><em>帮佣陪伴当义工参与社区活动 退休生活更充实</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9a69d8bda72c2fd9cd794961ecea72c6691b7eb0c2e4fee152a034234c59f03c&q=40"></div><p align="center"><em>帮佣陪伴当义工参与社区活动 退休生活更充实</em></p>
 
 拉尔当了钟点帮佣后，每个工作日有两三单任务，上门抹地、洗车、洗厕所、为宠物冲凉等。工作时间按客户而定，但不超过晚上10时。
 
@@ -2442,7 +2442,7 @@ IHH医疗集团首席资讯官谭维忠星期二答复《联合早报》询问�
 
 *2026-12-29 18:13｜姚可嘉*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c50176b44a67ddcdd440ec380674c63cf5cd6dfa7e3e0f597b2dd7b741b73094?w=800&ssl=1&quality=75"></div><p align="center"><em>沈希和女儿入禀高庭向相识多年的好友追讨10万元胜诉。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc50176b44a67ddcdd440ec380674c63cf5cd6dfa7e3e0f597b2dd7b741b73094%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>沈希和女儿入禀高庭向相识多年的好友追讨10万元胜诉。 （档案照片）</em></p>
 
 老火汤品牌创办人因另一个药材炖汤生意转让纠纷，入禀高庭起诉相识逾10年的好友，追讨10万元转让尾款胜诉。
 
@@ -2454,9 +2454,9 @@ IHH医疗集团首席资讯官谭维忠星期二答复《联合早报》询问�
 
 由于沈希年事渐高，起诉人在2022年11月左右提议由答辩人接手八个档口。当时，虽然有其他业者愿意以80万元接手，但沈希念及双方交情，最终以64万元转让给答辩人。他此前曾协助答辩人创办小蛮牛，也曾把双方合办的两个档口卖给李望玉。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef5ce2f51397071c16470b0ad489d0dc4d41f2c7d3cffa572fd0353a0b69a038?w=800&ssl=1&quality=75"></div><p align="center"><em>霸王茶姬新加坡前主要特许经营商 陷次级许可协议纠纷</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef5ce2f51397071c16470b0ad489d0dc4d41f2c7d3cffa572fd0353a0b69a038&q=75"></div><p align="center"><em>霸王茶姬新加坡前主要特许经营商 陷次级许可协议纠纷</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a12c93e18ea04a7560b1461997f541c1d500a26410b89ff5e016622bf7262ec1?w=800&ssl=1&quality=75"></div><p align="center"><em>为省执照费私酿韩国米酒 两餐饮业者逃税共罚逾19万元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa12c93e18ea04a7560b1461997f541c1d500a26410b89ff5e016622bf7262ec1&q=75"></div><p align="center"><em>为省执照费私酿韩国米酒 两餐饮业者逃税共罚逾19万元</em></p>
 
 2022年12月28日，双方成立新公司Bu Shen Xi (S)私人有限公司接手经营，并在2023年1月1日签署转让协议。根据协议，答辩人出资6万元，夫妻俩各持股三成；起诉人一方出资4万元，其余四成股份由沈希的另一名女儿沈惠芬持有。
 
@@ -2488,7 +2488,7 @@ IHH医疗集团首席资讯官谭维忠星期二答复《联合早报》询问�
 
 *2026-12-29 18:03｜何家炜*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ffb6619544fdaee043709531fc5b8093b0fcefa7d44207ee1d564a6105c5f9ba?w=800&ssl=1&quality=75"></div><p align="center"><em>商场内摆放起粉红色告示牌，列明所有VivoRewards应用服务目前均无法使用，包括累积VR积分（VRPoints）、使用Parking$抵扣停车费，以及贵宾停车（VIP Parking）礼遇。 （曾坤顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fffb6619544fdaee043709531fc5b8093b0fcefa7d44207ee1d564a6105c5f9ba%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>商场内摆放起粉红色告示牌，列明所有VivoRewards应用服务目前均无法使用，包括累积VR积分（VRPoints）、使用Parking$抵扣停车费，以及贵宾停车（VIP Parking）礼遇。 （曾坤顺摄）</em></p>
 
 佳节期间到怡丰城购物，会员暂时无法通过应用累积积分，相关停车优惠也用不上。怡丰城会员应用VivoRewards自12月24日起暂停服务，进行独立安全评估。管理方称，至今未发现会员个人资料遭未经授权存取或外泄的证据。
 
@@ -2500,9 +2500,9 @@ IHH医疗集团首席资讯官谭维忠星期二答复《联合早报》询问�
 
 MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网络安全威胁加剧，怡丰城自12月24日起暂时停止VivoRewards服务，作为开展独立安全评估期间的预防措施。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/18b0cf9032af198e36e12d6ef164ad97c3da8340fafeaf8cfdbcd02101b0705c?w=800&ssl=1&quality=75"></div><p align="center"><em>加强系统安全 新翔旗下学校订餐平台明年首学期暂停服务</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F18b0cf9032af198e36e12d6ef164ad97c3da8340fafeaf8cfdbcd02101b0705c&q=75"></div><p align="center"><em>加强系统安全 新翔旗下学校订餐平台明年首学期暂停服务</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ae75def42f02336d4ccd885f24a63d4522a74516f4c49662712dbcd4019dee4&q=1"></div><p align="center"><em>Instarem证实月初中断涉网安事故 明年1月底停办个人业务</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ae75def42f02336d4ccd885f24a63d4522a74516f4c49662712dbcd4019dee4&q=75"></div><p align="center"><em>Instarem证实月初中断涉网安事故 明年1月底停办个人业务</em></p>
 
 发言人强调：“截至目前，我们没有发现任何会员个人资料遭未经授权存取或外泄的证据。会员现有的VR积分和奖励仍然安全。”
 
@@ -2520,7 +2520,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 17:31｜何家炜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff84ccc58738128a0328f0ab190edd9d1968deac3dfaf7118322562fb66c22c32%3Fo%3Dzbimg%26oloc%3Dse&q=1"></div><p align="center"><em>杨松坤身形明显消瘦，走起路来仍显吃力，需要扶着柜台稳住身子。 （邝启聪摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff84ccc58738128a0328f0ab190edd9d1968deac3dfaf7118322562fb66c22c32%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>杨松坤身形明显消瘦，走起路来仍显吃力，需要扶着柜台稳住身子。 （邝启聪摄）</em></p>
 
 因摸女童头引起家长不满， 被男顾客推倒导致背部骨折 ，“美樱云吞面”73岁老摊主事隔四个多月明显消瘦，背部至今仍隐隐作痛，走路也颇为吃力，唯独喊取餐号码时依旧中气十足。涉事40岁男子在事隔近四个半月后被捕，将于星期三（12月30日）在 蓄意伤人 的罪名下被控。
 
@@ -2532,9 +2532,9 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 这起事件发生于8月15日下午4时37分，地点是马林百列乐斯广场（Roxy Square）购物中心的一家咖啡店，伤者是本地老字号“美樱云吞面”摊主杨松坤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19f6d3848938b1f81ab7f4db0dea673b95b5c1f79e6fb203cca02be3f1c0ee78&q=1"></div><p align="center"><em>被推倒背部骨折后复工 老摊主坦言不敢再摸小孩头</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19f6d3848938b1f81ab7f4db0dea673b95b5c1f79e6fb203cca02be3f1c0ee78&q=75"></div><p align="center"><em>被推倒背部骨折后复工 老摊主坦言不敢再摸小孩头</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/17becedd07e3313556715683fde64c108e07c669ccf27f25a83e80f7169aa86b?w=800&ssl=1&quality=75"></div><p align="center"><em>路过时轻拍女童头引家长不满 七旬伯遭男子推倒受伤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F17becedd07e3313556715683fde64c108e07c669ccf27f25a83e80f7169aa86b&q=75"></div><p align="center"><em>路过时轻拍女童头引家长不满 七旬伯遭男子推倒受伤</em></p>
 
 《联合早报》记者星期二走访摊位，杨松坤于上午11时40分左右来到店里。与四个月前记者走访时相比，他的身形明显消瘦，走起路来也仍显吃力。不过，当食客的云吞面准备好时，他依旧扯开嗓门喊出取餐号码，声量依旧中气十足。
 
@@ -2586,7 +2586,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 17:04｜何家炜*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3881d060ecd65a29a10407bb7ab4a9ba69b114d8d9fc1471fbd19087ce88d986?w=800&ssl=1&quality=75"></div><p align="center"><em>去年得知必须搬迁后，魏月华曾因租金高涨、人手难请等问题一度想结束营业，但最终因食客们的挽留决定坚持做下去。 （关俊威摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3881d060ecd65a29a10407bb7ab4a9ba69b114d8d9fc1471fbd19087ce88d986%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>去年得知必须搬迁后，魏月华曾因租金高涨、人手难请等问题一度想结束营业，但最终因食客们的挽留决定坚持做下去。 （关俊威摄）</em></p>
 
 欧南园亚华肉骨茶的老顾客一句句不舍的挽留，让经营肉骨茶数十年的魏月华打消退休念头，决定继续守住这锅陪伴几代人的熟悉滋味。
 
@@ -2596,7 +2596,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 没想到消息传开后，老顾客纷纷打电话询问，甚至特地上门挽留，希望她继续经营。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/405ca3acb82e1ef2486c291413c126ce2f6207f29d9d0570292cd6dccbfa6f5f?w=800&ssl=1&quality=75"></div><p align="center"><em>知名老店欧南园亚华肉骨茶年底搬家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F405ca3acb82e1ef2486c291413c126ce2f6207f29d9d0570292cd6dccbfa6f5f&q=75"></div><p align="center"><em>知名老店欧南园亚华肉骨茶年底搬家</em></p>
 
 “很多顾客说，‘安娣，你还可以做吗？你不做，我们就没有得吃。’他们这么支持我们，我们姐妹也改变主意，能做就继续做下去。”
 
@@ -2646,7 +2646,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 15:56｜管雅凡*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0de6c1e46f556ffa45eb7bb9148e6562463af950e05bb3402f5cafb6ed924f46?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0de6c1e46f556ffa45eb7bb9148e6562463af950e05bb3402f5cafb6ed924f46%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 眼尖女职员避免了潜在窃案的发生，获警表扬。 （取自榜鹅邻里警局脸书）
 
@@ -2668,7 +2668,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 15:52｜杨量而*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d01b53bacfa665963cef6efe13de38bd1768344a8796e61d3979c740ab05dd40?w=800&ssl=1&quality=75"></div><p align="center"><em>两人挥拳打架，一人牙齿脱落，一人被测电笔刺伤。 （示意图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd01b53bacfa665963cef6efe13de38bd1768344a8796e61d3979c740ab05dd40%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>两人挥拳打架，一人牙齿脱落，一人被测电笔刺伤。 （示意图）</em></p>
 
 两名邻居长期不和，一天在停车场相遇起口角，59岁男子挑衅70岁老伯，双方随后互殴，老伯更掏出测电笔刺向对方腹部及手臂，自己则被打掉三颗牙。
 
@@ -2680,9 +2680,9 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 被告与郑春杰起口角，还挑衅对方说“如果要打架，等我先停好车”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/cc402663d8dcd98c776d2b87eea9fcf3df8af997dc94f28e2f465233d958993a?w=800&ssl=1&quality=75"></div><p align="center"><em>疑酒后爆争执 七男芽笼当街混战</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fcc402663d8dcd98c776d2b87eea9fcf3df8af997dc94f28e2f465233d958993a&q=75"></div><p align="center"><em>疑酒后爆争执 七男芽笼当街混战</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c76e3ae426f079a8962ee921c4796998305cfa6023302d4bb5d423989f57f20?w=800&ssl=1&quality=75"></div><p align="center"><em>阿叔与邻居爆冲突 亮刀被夺 持串签追人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c76e3ae426f079a8962ee921c4796998305cfa6023302d4bb5d423989f57f20&q=75"></div><p align="center"><em>阿叔与邻居爆冲突 亮刀被夺 持串签追人</em></p>
 
 被告停车时，看到郑春杰走向货车，他于是下车向前，两人又吵了起来，随后还上升到肢体冲突。
 
@@ -2704,7 +2704,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 15:48｜陈秋静*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f4e50e58223d83c30fb1030499f8fb4ddf51b53266e26ccaa259334e1daebbb9?w=800&ssl=1&quality=75"></div><p align="center"><em>警方接获通报后到场展开调查。 （曾美玲摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff4e50e58223d83c30fb1030499f8fb4ddf51b53266e26ccaa259334e1daebbb9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>警方接获通报后到场展开调查。 （曾美玲摄）</em></p>
 
 生前深居简出，邻居甚至不知单位有人住，六旬妇魂断社区关爱组屋。
 
@@ -2716,9 +2716,9 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 罗女士说，女死者平日鲜少出门，邻居们也甚少见到她，有邻居甚至曾质疑说：“那间有人住吗？”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/31ab96f881b861869984f0d8b4717dea2e1b767a80cb88b1b78932ad1b26e5f9?w=800&ssl=1&quality=75"></div><p align="center"><em>因病痛离职 收碗嫂被发现倒毙家中成腐尸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F31ab96f881b861869984f0d8b4717dea2e1b767a80cb88b1b78932ad1b26e5f9&q=75"></div><p align="center"><em>因病痛离职 收碗嫂被发现倒毙家中成腐尸</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5065740a293a59cd53b854ca120cdad4bb2b2cc2a694483d0ff99c5e8253b465?w=800&ssl=1&quality=75"></div><p align="center"><em>生前称身体不适 24岁独居女成腐尸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5065740a293a59cd53b854ca120cdad4bb2b2cc2a694483d0ff99c5e8253b465&q=75"></div><p align="center"><em>生前称身体不适 24岁独居女成腐尸</em></p>
 
 另一名同层邻居梁女士（80岁）也说，很少见到女死者，对方看似60多岁，身材较为瘦削。
 
@@ -2736,7 +2736,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 14:51｜曾薪机*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/da418d6133766deef18f30ee3475d9b06aebdc54683fe92a39cca7b61c5de95d?w=800&ssl=1&quality=75"></div><p align="center"><em>许先生和太太称因不堪噪音困扰，萌生搬家的想法。 （纪允贤摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fda418d6133766deef18f30ee3475d9b06aebdc54683fe92a39cca7b61c5de95d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>许先生和太太称因不堪噪音困扰，萌生搬家的想法。 （纪允贤摄）</em></p>
 
 六旬叔申诉，过去两年来，深夜常在住家单位听到楼上有人丢哑铃、拖拉椅子和捶打等噪音，严重影响睡眠，甚至自行列下事发“时间表”给当局求助。
 
@@ -2748,9 +2748,9 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 许先生说，曾数次上楼和邻居沟通，但仍无法解决问题。从去年开始，他与太太只要听到噪音，就会仔细记录，再发给One Service反馈。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/6479aaf051f079601db80f9340d07b8704ab2d8e627b88a1026f4e1bcb6f2d2e?w=800&ssl=1&quality=75"></div><p align="center"><em>芽笼居民：酒客深夜后巷喧闹扰眠</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F6479aaf051f079601db80f9340d07b8704ab2d8e627b88a1026f4e1bcb6f2d2e&q=75"></div><p align="center"><em>芽笼居民：酒客深夜后巷喧闹扰眠</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/504d1aa59a7d53053e6409e24c2d2f1bb74d4e0e31511945313edfd5d71faad7?w=800&ssl=1&quality=75"></div><p align="center"><em>妇深夜高歌呐喊扰邻 居民诉崩溃</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F504d1aa59a7d53053e6409e24c2d2f1bb74d4e0e31511945313edfd5d71faad7&q=75"></div><p align="center"><em>妇深夜高歌呐喊扰邻 居民诉崩溃</em></p>
 
 根据他提供的“时间表”，他们从去年9月开始，至少有27次记录，包括楼上多次发出噪音及晾衣服时水滴到楼下等，而记录精准到几点几分，以及噪音发出的形式等。
 
@@ -2828,7 +2828,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 17:31｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/35966e1284ca61de99cbac83f5b0905ad3d865f026a57948b918d726a799a614?w=800&ssl=1&quality=75"></div><p align="center"><em>中国买家据报一夜之间采购了超过70万吨美国大豆。图为2021年10月7日，美国俄亥俄州马西隆市一处粮食仓储设施，在收割季节对大豆交付样本进行取样。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35966e1284ca61de99cbac83f5b0905ad3d865f026a57948b918d726a799a614%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国买家据报一夜之间采购了超过70万吨美国大豆。图为2021年10月7日，美国俄亥俄州马西隆市一处粮食仓储设施，在收割季节对大豆交付样本进行取样。 （路透社）</em></p>
 
 据三名贸易商透露，中国买家一夜之间采购超过70万吨美国大豆。这是中美两国领导人本月早些时候会谈后，中国首次大规模采购美国大豆，也使北京进一步接近履行每年采购2500万吨美国大豆的承诺。
 
@@ -2866,7 +2866,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 17:26｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2023dfb0bd021d2a80d1cec0f6d205ff87467acf79389dd71416fbc916cc6b74?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2023dfb0bd021d2a80d1cec0f6d205ff87467acf79389dd71416fbc916cc6b74%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 北京市发展和改革委员会主任杨秀玲升任北京市副市长。 （互联网）
 
@@ -2892,7 +2892,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 17:11｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/310b7c0ac6da091e215f961cd6eb82bdf059a207c7c20c52f2302cb16f91f775?w=800&ssl=1&quality=75"></div><p align="center"><em>中国财政部、国家发展改革委、工信部、商务部、中国人民银行、金融监管总局等六部门星期二（12月29日）联合发布通知，延续并优化实施财政金融协同促内需政策。图为位于北京的中国人民银行。 （中新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F310b7c0ac6da091e215f961cd6eb82bdf059a207c7c20c52f2302cb16f91f775%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国财政部、国家发展改革委、工信部、商务部、中国人民银行、金融监管总局等六部门星期二（12月29日）联合发布通知，延续并优化实施财政金融协同促内需政策。图为位于北京的中国人民银行。 （中新社）</em></p>
 
 为助力激发民间投资、促进居民消费，中国官方宣布，将中小微企业贷款、设备更新贷款、服务业经营主体贷款及个人消费贷款贴息政策延续至2027年12月31日。
 
@@ -2904,7 +2904,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 在增加经办机构方面，中小微企业贷款和服务业经营主体贷款贴息政策将扩大经办机构范围，开展相关信贷业务的银行均可按规定办理贴息业务。个人消费贷款贴息政策也将扩大经办机构范围，开展相关信贷业务的银行、消费金融公司和汽车金融公司均可按规定办理贴息业务。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dfe203b75107dd4a3c154d1bece2d9efc6ebd934398460aa15d940873f681baf?w=800&ssl=1&quality=75"></div><p align="center"><em>中国首度为商业房贷贴息 呼应稳经济“最强烈信号”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdfe203b75107dd4a3c154d1bece2d9efc6ebd934398460aa15d940873f681baf&q=75"></div><p align="center"><em>中国首度为商业房贷贴息 呼应稳经济“最强烈信号”</em></p>
 
 在拓展支持范围方面，服务业经营主体贷款贴息政策将在已支持的餐饮住宿、健康、养老、托育、家政、文化娱乐、旅游、体育、数字、绿色、零售等11类消费领域基础上，将居民出行、居民住房、教育培训和互联网销售服务等生活性服务业领域一并纳入支持范围。
 
@@ -2936,7 +2936,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 16:52｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/76ad3c86a4d0d07b1c8a76fcb8afff39662c5649eab0aac2c9b0ec5e4d0cd9ce?w=800&ssl=1&quality=75"></div><p align="center"><em>圣诞节前夕，台北街头的球形公共艺术装置映照出台北101大楼和骑脚踏车的民众。图摄于12月22日。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F76ad3c86a4d0d07b1c8a76fcb8afff39662c5649eab0aac2c9b0ec5e4d0cd9ce%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>圣诞节前夕，台北街头的球形公共艺术装置映照出台北101大楼和骑脚踏车的民众。图摄于12月22日。 （法新社）</em></p>
 
 中国大陆官媒发文盘点今年台海局势，指民进党政府的“反中抗中牌”失灵、“以武谋独”受阻、“倚外谋独”叙事全面崩塌，称2026年是“台独”遭遇全方位挫败的一年。
 
@@ -2974,7 +2974,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 16:37｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/58bf767badc60d1d164e254c1e55c07a3b984e22c29b162eb41cb5f4e055c9ea?w=800&ssl=1&quality=75"></div><p align="center"><em>曾因发文质疑中国知名药品鸿茅药酒夸大药效而遭跨省抓捕的谭秦东去世，终年47岁。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F58bf767badc60d1d164e254c1e55c07a3b984e22c29b162eb41cb5f4e055c9ea%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>曾因发文质疑中国知名药品鸿茅药酒夸大药效而遭跨省抓捕的谭秦东去世，终年47岁。 （互联网）</em></p>
 
 曾因发文质疑中国知名药品鸿茅药酒夸大药效而遭跨省抓捕的谭秦东去世，终年47岁。他的妻子刘璇发布讣告说，谭秦东因心力衰竭引发全身多器官衰竭，经抢救无效，于星期一（12月28日）离世。
 
@@ -2994,7 +2994,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 16:11｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0636fda9d9413aa4105698081148c2dec78b8fde1d481783f70ebaf1424e8985?w=800&ssl=1&quality=75"></div><p align="center"><em>一名示威者星期二（12月29日）在日本东京的美国驻日大使馆附近，高举写有“别插手古巴事务”的标语牌，抗议美军空袭古巴。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0636fda9d9413aa4105698081148c2dec78b8fde1d481783f70ebaf1424e8985%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>一名示威者星期二（12月29日）在日本东京的美国驻日大使馆附近，高举写有“别插手古巴事务”的标语牌，抗议美军空袭古巴。 （彭博社）</em></p>
 
 美国空袭古巴、古巴宣布与美国断交后，中国外交部敦促美国立即停止对古巴的军事行动和一切形式的胁迫施压，避免将局势推向更加危险的境地。
 
@@ -3006,7 +3006,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 美军当地时间星期一（12月28日）凌晨出动F-35战斗机，空袭古巴首都哈瓦那。美国总统特朗普宣布，美军已摧毁哈瓦那港的军事设施和海军造船厂，行动旨在消除古巴的进攻性无人机和导弹项目。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dba91509b71618038bc6fcd1996e9d75b881e358238f7c61ea9359cf87c6e5e0?w=800&ssl=1&quality=75"></div><p align="center"><em>王毅：反对美国任意对古巴使用武力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdba91509b71618038bc6fcd1996e9d75b881e358238f7c61ea9359cf87c6e5e0&q=75"></div><p align="center"><em>王毅：反对美国任意对古巴使用武力</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc83ff673d292bfdd4970ab4760e7cbd25c8d21dd09ff03b14b8628f3acbaf18&q=75"></div><p align="center"><em>美对古巴动武惹众怒 欧洲盟友与中俄齐斥违国际法</em></p>
 
@@ -3026,7 +3026,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 15:56｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec8fd05ced0dead613157d26c95829d442c632e11cc23e336b12b104d871f4c2?w=800&ssl=1&quality=75"></div><p align="center"><em>中共政治局委员、外交部长王毅星期二（12月29日）在北京出席2026年国际形势与中国外交研讨会开幕式并发表主旨演讲。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec8fd05ced0dead613157d26c95829d442c632e11cc23e336b12b104d871f4c2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中共政治局委员、外交部长王毅星期二（12月29日）在北京出席2026年国际形势与中国外交研讨会开幕式并发表主旨演讲。 （路透社）</em></p>
 
 中国外长王毅在回顾今年外交工作时说，中国的“大国强国外交”越来越展现出鲜明的中国特色、中国风格、中国风范，“进入一个可以更有作为的新阶段”。
 
@@ -3038,9 +3038,9 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 王毅盘点中国全年外交工作时，列举七大亮点，其中包括中美元首四度会晤，确立建设性战略稳定关系的新定位；亚太经济合作组织（APEC）深圳会议取得丰硕成果；以及中俄美元首会晤“史无前例，塑造大国关系的新范式”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dba91509b71618038bc6fcd1996e9d75b881e358238f7c61ea9359cf87c6e5e0?w=800&ssl=1&quality=75"></div><p align="center"><em>王毅：反对美国任意对古巴使用武力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdba91509b71618038bc6fcd1996e9d75b881e358238f7c61ea9359cf87c6e5e0&q=75"></div><p align="center"><em>王毅：反对美国任意对古巴使用武力</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ffbef526ea20afc2a868e3e8d1116c83398ac6842f4be74008344d217ddf2447?w=800&ssl=1&quality=75"></div><p align="center"><em>王毅称习特达成新合作共识 重申中国不追求“大国共治”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fffbef526ea20afc2a868e3e8d1116c83398ac6842f4be74008344d217ddf2447&q=75"></div><p align="center"><em>王毅称习特达成新合作共识 重申中国不追求“大国共治”</em></p>
 
 王毅指出，中国坚持推动大国良性互动，推动全球南方联合自强，并坚持劝和促谈，推动热点问题政治解决，同时“坚持敢斗善斗，坚定捍卫国家和人民利益”。
 
@@ -3062,7 +3062,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 15:27｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3670d20841edd4c6e317e96784f9e5baf7ec3f86116933ffdbaf5b9dd23d9588?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国务院总理李强（右）星期二（12月29日）在广西桂林与赴华出席澜沧江—湄公河合作第五次领导人会议的缅甸总统敏昂莱会面。 （中新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3670d20841edd4c6e317e96784f9e5baf7ec3f86116933ffdbaf5b9dd23d9588%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国务院总理李强（右）星期二（12月29日）在广西桂林与赴华出席澜沧江—湄公河合作第五次领导人会议的缅甸总统敏昂莱会面。 （中新社）</em></p>
 
 中国国务院总理李强与缅甸总统敏昂莱会面时，呼吁缅方加大力度打击网赌电诈，并表示中方愿与缅方加强地区和国际事务协调，捍卫两国共同利益。
 
@@ -3086,7 +3086,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 15:26｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c2ae7b1b52467d3f8467339eda7f4e66be736bd3b8e608d370bccd37c47b1138?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc2ae7b1b52467d3f8467339eda7f4e66be736bd3b8e608d370bccd37c47b1138&q=75"></div>
 
 中国全国跳绳锦标赛在浙江登场，裁判们在开幕式上呈现花式跳绳表演，嗨翻全场。
 
@@ -3100,7 +3100,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 14:51｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ed86013e4a0714baa04120d9422d560f4b59e1edb7562441e7c2285428a4dc4b?w=800&ssl=1&quality=75"></div><p align="center"><em>针对美国总统特朗普近期有关台湾的言论，台湾总统赖清德强调“台湾就是台湾”，并称台海和平稳定攸关全球繁荣与安全。图为11月28日，台湾地方选举结束后，赖清德在台北的民进党总部举行的记者会上发言。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fed86013e4a0714baa04120d9422d560f4b59e1edb7562441e7c2285428a4dc4b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>针对美国总统特朗普近期有关台湾的言论，台湾总统赖清德强调“台湾就是台湾”，并称台海和平稳定攸关全球繁荣与安全。图为11月28日，台湾地方选举结束后，赖清德在台北的民进党总部举行的记者会上发言。 （路透社）</em></p>
 
 美国总统特朗普日前称“台湾是中国的一部分”，台湾总统赖清德回应时强调，“台湾就是台湾”，并称台湾的民主与自由是全球高科技及人工智能（AI）产业稳健发展的重要前提，台海和平稳定更攸关全球繁荣与安全。
 
@@ -3156,7 +3156,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 19:26｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/21f56aa649d1989c9cf653488e4bd6dc398f98b4d5bfbe29334f70b15b712b57?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日，澳洲墨尔本天气炎热，一名观众躺在墨尔本板球场的一排座椅上，当时现场正在进行澳洲和新西兰的板球比赛。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F21f56aa649d1989c9cf653488e4bd6dc398f98b4d5bfbe29334f70b15b712b57%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，澳洲墨尔本天气炎热，一名观众躺在墨尔本板球场的一排座椅上，当时现场正在进行澳洲和新西兰的板球比赛。 （法新社）</em></p>
 
 （墨尔本综合电） 澳大利亚 多地遭遇极端高温和强风侵袭，林火风险急剧上升，部分地区发布最高级别的“灾难性”火险警报，电力供应也可能受到影响。
 
@@ -3168,7 +3168,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 极端高温也给电力供应带来压力。南澳州电力公司说，必要时可能切断部分地区的电力供应，以防输电线路引发林火。维州电力供应商则已启动应急预案，以应对电力设施受损及局部停电的风险。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/059ff744ac2853311f469f8d673e09df587bf4301959e2e8528f129f00868e26?w=800&ssl=1&quality=75"></div><p align="center"><em>气候变暖下的奢华转型：北美滑雪胜地引入再生水造雪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F059ff744ac2853311f469f8d673e09df587bf4301959e2e8528f129f00868e26&q=75"></div><p align="center"><em>气候变暖下的奢华转型：北美滑雪胜地引入再生水造雪</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7418d2103e5d7a44e17659b3939f988f943709d41fc790822032018c06f9b9f9&q=30"></div><p align="center"><em>马国自2021年通报1293起土崩 逾1500地点列高风险区</em></p>
 
@@ -3186,7 +3186,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 韩国法务部旗下三个出入境网站本月早些时候接连遭到网络攻击，估计约39万8000名外国人的个人资料外泄。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/74f0b2317260a31d94725da8f36c718596d8eef98d10c5624aa4ed4ed12b2e1c?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F74f0b2317260a31d94725da8f36c718596d8eef98d10c5624aa4ed4ed12b2e1c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 韩国法务部旗下三个出入境网站本月接连遭到网络攻击，估计约39万8000名外国人的个人资料外泄。 （路透社档案照片）
 
@@ -3208,7 +3208,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 18:58｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/50424cc3e382a29e36301ac0e5bc4a3b77b14f826ff07dffd756994bd32a3a1b?w=800&ssl=1&quality=75"></div><p align="center"><em>12月27日，也门萨那遭沙特领导的联军袭击后，升起滚滚浓烟。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F50424cc3e382a29e36301ac0e5bc4a3b77b14f826ff07dffd756994bd32a3a1b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月27日，也门萨那遭沙特领导的联军袭击后，升起滚滚浓烟。 （法新社）</em></p>
 
 也门胡塞武装控制的卫生部说，沙特阿拉伯空袭曼德海峡附近的红海港口城市摩卡（Mocha），造成的死亡人数已增至28人。
 
@@ -3220,9 +3220,9 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 沙特领导的联军一直与亲伊朗的胡塞武装交战。联军此前曾说，已采取一切必要措施避免平民伤亡。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c24984e75000e92dbfeae753e915e1eab4fca9772fde0ec1740f3313795baf53?w=800&ssl=1&quality=75"></div><p align="center"><em>美国批准对沙特120亿美元军售计划</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc24984e75000e92dbfeae753e915e1eab4fca9772fde0ec1740f3313795baf53&q=75"></div><p align="center"><em>美国批准对沙特120亿美元军售计划</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d5a1b826b1b842aaa4e3b8baa6fc5a19304aa570643072b34f32f101d246bcb?w=800&ssl=1&quality=75"></div><p align="center"><em>也门政府指胡塞无人机袭学校 致七死60伤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d5a1b826b1b842aaa4e3b8baa6fc5a19304aa570643072b34f32f101d246bcb&q=75"></div><p align="center"><em>也门政府指胡塞无人机袭学校 致七死60伤</em></p>
 
 另据也门政府军星期一在社媒X发布的消息，政府军在塔伊兹省发动36次空袭，打击胡塞武装人员、增援部队和车辆，摧毁了重型武器和制导导弹发射装置。
 
@@ -3238,7 +3238,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 英国外长米利班德说，英国政府尚未看到足以证明美国空袭古巴符合国际法的证据，因此无法支持这次军事行动。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a908a565e6359fd7f982bb828137d1e33108552bfdfe30349da0be3260c288d5?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa908a565e6359fd7f982bb828137d1e33108552bfdfe30349da0be3260c288d5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 12月28日，示威者在美国迈阿密抗议美军对古巴进行军事打击。 （法新社）
 
@@ -3254,7 +3254,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 特朗普袭古巴惹怒国会 民主党誓断军费反制
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d619f324402f8c21956175c28dd3d126471f62cafd4bd69e5499d13d70439e5f?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd619f324402f8c21956175c28dd3d126471f62cafd4bd69e5499d13d70439e5f&q=75"></div>
 
 美军夜袭哈瓦那 五道问题看懂古巴危机走向
 
@@ -3270,7 +3270,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 18:46｜陈婕洺*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d16520b23f382e1bcb08a24e991f154572814fa6fb174cb35c674caf65e3b82?w=800&ssl=1&quality=75"></div><p align="center"><em>民主党将于明年1月3日起接管美国国会参众两院，计划利用国会的立法权和拨款权，限制总统特朗普未经国会授权对外发动军事行动。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d16520b23f382e1bcb08a24e991f154572814fa6fb174cb35c674caf65e3b82%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>民主党将于明年1月3日起接管美国国会参众两院，计划利用国会的立法权和拨款权，限制总统特朗普未经国会授权对外发动军事行动。 （法新社）</em></p>
 
 （华盛顿综合电）美国总统特朗普下令空袭古巴， 引发国会民主党人强烈反弹 。民主党人誓言，下周起接管国会参众两院后，将通过切断军事行动经费、推动战争权力决议及展开调查等方式，遏制特朗普未经国会授权对外动武。
 
@@ -3284,7 +3284,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf74e5bdf90bcc525ce42499da809178c05a5275cd8ffa35aa36632f29bc2fcf&q=75"></div><p align="center"><em>美军夜袭哈瓦那 五道问题看懂古巴危机走向</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c9ad82b440ece559883f37f0df6adddefa52c97522379a8d702632f7be388a5a?w=800&ssl=1&quality=75"></div><p align="center"><em>美军空袭古巴 迈阿密小哈瓦那有人欢庆有人忧</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc9ad82b440ece559883f37f0df6adddefa52c97522379a8d702632f7be388a5a&q=75"></div><p align="center"><em>美军空袭古巴 迈阿密小哈瓦那有人欢庆有人忧</em></p>
 
 美国宪法规定，宣战权属于国会，而非总统。1973年通过的《战争权力法》也明确要求，总统派遣美军参与敌对行动后须在48小时内向国会通报，若未获国会授权，原则上须在60天内停止军事行动。不过，历届美国政府都曾质疑这项法律对总统职权的限制。
 
@@ -3312,7 +3312,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 18:39｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1dd8410236c89fa47eb15228a45ad67d5156004c864cf526f8a7a702b2c2f8dc?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日，古巴裔移民在美国迈阿密小哈瓦那的古巴餐厅“凡尔赛”外进行庆祝。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1dd8410236c89fa47eb15228a45ad67d5156004c864cf526f8a7a702b2c2f8dc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，古巴裔移民在美国迈阿密小哈瓦那的古巴餐厅“凡尔赛”外进行庆祝。 （法新社）</em></p>
 
 美军空袭古巴的消息 传到美国佛州迈阿密后，数百名古巴裔民众涌上街头欢庆，期盼此次军事行动能拉开古巴政权更迭的序幕。不过，也有人担忧家乡陷入战火，亲友的安全受到威胁。
 
@@ -3320,19 +3320,19 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 在小哈瓦那地标性餐馆凡尔赛餐厅外，民众开香槟、鸣车笛、敲打锅碗瓢盆，挥舞美国和古巴国旗，高喊“自由古巴”。一名男子还戴着印有“让古巴再次伟大”字样的红色棒球帽，呼应美国总统特朗普的政治口号。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c174a30cc822625bf6a6757ae6ae6494c9504dc05a8ecd678d10ea5549318c3f?w=800&ssl=1&quality=75"></div><p align="center"><em>在小哈瓦那，古巴裔移民开香槟、鸣车笛、敲打锅碗瓢盆，挥舞美国和古巴国旗，高喊“自由古巴”。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc174a30cc822625bf6a6757ae6ae6494c9504dc05a8ecd678d10ea5549318c3f&q=75"></div><p align="center"><em>在小哈瓦那，古巴裔移民开香槟、鸣车笛、敲打锅碗瓢盆，挥舞美国和古巴国旗，高喊“自由古巴”。（路透社）</em></p>
 
 古巴1959年革命后，大批古巴人流亡美国，其中许多人在迈阿密落脚。他们数十年来一直期盼古巴共产党政府倒台。
 
 现年91岁的萨亚斯-巴桑是迈阿密猪湾事件2506旅博物馆馆长。1961年，他年仅25岁，以水下爆破潜水员的身份参与了美国中央情报局策划的猪湾入侵行动，试图推翻卡斯特罗政府，但以失败告终。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b953e7b6f960f86046a76eb4ffac0a02541aaeb723e505bbaa627f65317f3699?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴暂停接收美国遣返移民</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb953e7b6f960f86046a76eb4ffac0a02541aaeb723e505bbaa627f65317f3699&q=75"></div><p align="center"><em>古巴暂停接收美国遣返移民</em></p>
 
 如今， 他认为推翻古巴共产党政府的“最佳时机”已经到来 。
 
 他告诉美联社：“古巴人民现在的处境如此艰难，如果当局不作出改变，就会爆发起义，到时古巴就会发生流血事件。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f9606bc5d8a91162202622c2f5581c8b40dc1ae261631d8fb8e5810bedbb00b3?w=800&ssl=1&quality=75"></div><p align="center"><em>一名古巴裔示威民众举着美国总统特朗普的照片。（法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff9606bc5d8a91162202622c2f5581c8b40dc1ae261631d8fb8e5810bedbb00b3&q=75"></div><p align="center"><em>一名古巴裔示威民众举着美国总统特朗普的照片。（法新社）</em></p>
 
 不过，对一些仍有亲人在古巴的民众来说，喜悦很快就被忧虑取代。
 
@@ -3342,7 +3342,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 “我们对他的情况一无所知，也不知道他们会对他做什么。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6abfca91bcd5072ed3857e026b6929f5a3947da48009435b00e9b3f699a523d2?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日，古巴裔移民在美国迈阿密小哈瓦那的古巴餐厅“凡尔赛”外进行庆祝。（法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6abfca91bcd5072ed3857e026b6929f5a3947da48009435b00e9b3f699a523d2&q=75"></div><p align="center"><em>12月28日，古巴裔移民在美国迈阿密小哈瓦那的古巴餐厅“凡尔赛”外进行庆祝。（法新社）</em></p>
 
 迈阿密大学历史学副教授兼古巴研究项目主任布斯塔曼特提醒，一些流亡团体宣称古巴共产党统治已经结束，言之过早。美军此次打击规模有限，古巴政府依然掌权。
 
@@ -3356,7 +3356,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 18:24｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4f651c8fb34f8eb4a191006219a4d0adb808927ddb7c4badd84c4ccb56dc317?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日，在古巴哈瓦那美国大使馆前的“反帝国主义广场”，一名身着制服的警务人员在示威活动开始前执勤警戒。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4f651c8fb34f8eb4a191006219a4d0adb808927ddb7c4badd84c4ccb56dc317%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，在古巴哈瓦那美国大使馆前的“反帝国主义广场”，一名身着制服的警务人员在示威活动开始前执勤警戒。 （法新社）</em></p>
 
 古巴 宣布与美国断交的同时， 也暂停接收美国遣返古巴移民的航班 。美国国务院则证实，美方正与古巴当局沟通，商讨美国驻古巴外交人员的离境安排。
 
@@ -3370,7 +3370,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf74e5bdf90bcc525ce42499da809178c05a5275cd8ffa35aa36632f29bc2fcf&q=75"></div><p align="center"><em>美军夜袭哈瓦那 五道问题看懂古巴危机走向</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/459845fb2d4fcfadc5a27c4fead75a49cd1550e4f94ad260a442496b49283c16?w=800&ssl=1&quality=75"></div><p align="center"><em>美国航空暂停飞往古巴航班至2027年1月1日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F459845fb2d4fcfadc5a27c4fead75a49cd1550e4f94ad260a442496b49283c16&q=75"></div><p align="center"><em>美国航空暂停飞往古巴航班至2027年1月1日</em></p>
 
 “我们与驻哈瓦那大使馆的人员保持密切联系，他们目前安然无恙。我们正与古巴当局沟通，确保我方人员在必要时能够有序离境。”
 
@@ -3390,7 +3390,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 18:21｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc5a5ce5df0187b611255c9f91a8a303cbc1970ab7291f2473fb12e981a7c7ba?w=800&ssl=1&quality=75"></div><p align="center"><em>这组由Planet Labs PBC公司于12月28日提供的卫星影像展示了军工综合体“哈瓦那造船厂”遭美军袭击后的对比。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc5a5ce5df0187b611255c9f91a8a303cbc1970ab7291f2473fb12e981a7c7ba%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>这组由Planet Labs PBC公司于12月28日提供的卫星影像展示了军工综合体“哈瓦那造船厂”遭美军袭击后的对比。 （法新社）</em></p>
 
 美国 总统 特朗普 以 古巴 的 无人机和导弹计划对美国构成直接威胁 为由，下令空袭古巴。不过，两名美国官员透露，美方掌握的情报并未显示古巴有能力使用无人机袭击美国。
 
@@ -3432,7 +3432,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 这期的早报播客《 东谈西论 》，听主持人 韩咏红 与新加坡优势研究咨询公司创始人兼CEO张帆为你深度解析。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/27c2576ca5c5b4eb83d04c6897fc5fcff6eba2ad916e2011e50c567354c8fa9b?w=800&ssl=1&quality=75"></div><p align="center"><em>美加码对华AI晶片管制 学者：第三方恐陷两难</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27c2576ca5c5b4eb83d04c6897fc5fcff6eba2ad916e2011e50c567354c8fa9b&q=75"></div><p align="center"><em>美加码对华AI晶片管制 学者：第三方恐陷两难</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f42f304603e8fe0c28e7b4eb3514272a9ec78d51c4f6b1852a27a3741ee7ef3&q=75"></div><p align="center"><em>特朗普改口拒签晶片管制法案 警告恐掀第三次世界大战</em></p>
 
@@ -3454,7 +3454,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 17:53｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e665073735a4978e2203c74c4ed8a1fac8d3c1c652c5f388eebd32c43364855e?w=800&ssl=1&quality=75"></div><p align="center"><em>美国近期推出的人工智能（AI）晶片出口限制措施，虽然恐影响中国采购美国农产品的意愿，但仍有中国国有企业仍趁大豆价格下跌购入。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe665073735a4978e2203c74c4ed8a1fac8d3c1c652c5f388eebd32c43364855e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国近期推出的人工智能（AI）晶片出口限制措施，虽然恐影响中国采购美国农产品的意愿，但仍有中国国有企业仍趁大豆价格下跌购入。 （路透社档案照片）</em></p>
 
 尽管市场担忧 美国 出台新的 人工智能 （AI）晶片出口限制措施，可能影响中国采购美国农产品的意愿，中国国有企业仍趁大豆价格下跌，隔夜买入多达11船、总计超过70万吨的美国大豆。
 
@@ -3468,7 +3468,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f42f304603e8fe0c28e7b4eb3514272a9ec78d51c4f6b1852a27a3741ee7ef3&q=75"></div><p align="center"><em>特朗普改口拒签晶片管制法案 警告恐掀第三次世界大战</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a0df429a2b72b12039d97a52387520bccc2315babbeb85c466f5e66499626db6?w=800&ssl=1&quality=75"></div><p align="center"><em>贸易商：中国一夜采购逾70万吨美国大豆 接近兑现年度承诺</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa0df429a2b72b12039d97a52387520bccc2315babbeb85c466f5e66499626db6&q=75"></div><p align="center"><em>贸易商：中国一夜采购逾70万吨美国大豆 接近兑现年度承诺</em></p>
 
 中国此前警告，若法案生效，中方可能采取反制措施。
 
@@ -3486,7 +3486,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 印度控制的克什米尔地区遭遇半个多世纪以来最严重的冬季风暴，当地星期一（12月28日）发生雪崩，导致四名印度士兵丧命。印度军方说，四名士兵是在库普瓦拉地区（Kupwara）执行作战任务时遇难。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/33b59b0ed8499b58990357bd963dc758f292315ed2f7e4d0709911fc3bd30c41?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33b59b0ed8499b58990357bd963dc758f292315ed2f7e4d0709911fc3bd30c41%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 控制的克什米尔地区遭遇半个多世纪以来最严重的冬季风暴，当地星期一（12月28日）发生雪崩，导致四名印度士兵丧命。印度军方说，四名士兵是在库普瓦拉地区（Kupwara）执行作战任务时遇难。
 
@@ -3504,7 +3504,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 17:13｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f783aec7938441cb7a1fdd3fa85e14fa0ad72c0ce02e0a1190f3bc575a9847b8?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日，孟加拉国前总理哈西娜（中）在印度的佩特拉波尔口岸向媒体发表讲话。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff783aec7938441cb7a1fdd3fa85e14fa0ad72c0ce02e0a1190f3bc575a9847b8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，孟加拉国前总理哈西娜（中）在印度的佩特拉波尔口岸向媒体发表讲话。 （法新社）</em></p>
 
 孟加拉国 政府指流亡 印度 的前总理哈西娜现身印孟边境是经过“精心策划”的，印度当局可能从中提供协助，并警告此事恐使原已紧张的双边关系进一步恶化。
 

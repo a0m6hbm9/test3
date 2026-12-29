@@ -4,7 +4,7 @@
 
 继菲律宾和尼日利亚之后，孟加拉国首都达卡将成为土耳其国产T129 ATAK武装直升机的第三个出口目的地，相关交付计划于2027年启动。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/29/6b33786cfe2c14b55e311335/original/85232271-04cb-482c-ae2f-797d9ef727ca-1798535276694.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F29%2F6b33786cfe2c14b55e311335%2Foriginal%2F85232271-04cb-482c-ae2f-797d9ef727ca-1798535276694.jpg&q=75"></div>
 
 土耳其已达成协议，向孟加拉国出口6架T129 ATAK攻击和战术侦察直升机。孟加拉国由此成为继菲律宾和尼日利亚之后，该机型的第三个出口目的地。
 
@@ -36,7 +36,7 @@ ATAK针对高温和高海拔环境下的行动进行了优化，具有声学和�
 
 美国情报机构的评估称，古巴本土生产的无人机是“原始的”“业余爱好者级别的”，这使人们质疑特朗普政府所称的、对哈瓦那涉嫌无人机设施实施打击的依据。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/28/6b3275f2e9b8cd144e86d205/original/e5c0b241-f743-42cc-b2a8-a9e0bc742fb5-1798469106028.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F28%2F6b3275f2e9b8cd144e86d205%2Foriginal%2Fe5c0b241-f743-42cc-b2a8-a9e0bc742fb5-1798469106028.jpg&q=75"></div>
 
 美国有线电视新闻网（CNN）周一援引四名熟悉美国最新情报评估的消息人士的话报道，古巴国产无人机技术简陋，属于业余爱好者使用的水平，似乎不会对美国构成严重威胁。
 
@@ -208,7 +208,7 @@ CNN还报道称，俄罗斯曾向古巴提供一些攻击型无人机，但尚�
 
 该男童被认定为第十世哲布尊丹巴呼图克图，其坐床仪式得到了达赖喇嘛的支持。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/29/6b336d151495101eeee4cc64/original/a95a43c9-f25d-416e-8209-a9909bb5cc3a-1798532373362.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F29%2F6b336d151495101eeee4cc64%2Foriginal%2Fa95a43c9-f25d-416e-8209-a9909bb5cc3a-1798532373362.jpg&q=75"></div>
 
 周二，蒙古国迎来一名11岁男孩担任该国精神领袖，并在一场延续数百年的仪式上认定他为哲布尊丹巴呼图克图（又称博格达·格根）的第十世转世灵童。此举可能引发与北京方面的紧张关系。
 
@@ -656,7 +656,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 伊斯坦布尔正准备在新年的第一个早晨,第四次在加拉塔大桥上集会,反对加沙的暴行。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/02/69ced2e9f1337afd1edd3233/original/75621027-ed5d-43be-9f87-a086647a25a1-1775162089395.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ced2e9f1337afd1edd3233%2Foriginal%2F75621027-ed5d-43be-9f87-a086647a25a1-1775162089395.jpg&q=75"></div>
 
 2027年1月1日星期五，民族意志平台将在土耳其青年基金会（TÜGVA）的倡导下，以“人类联盟”的名义，在加拉塔大桥举行声援加沙的游行，口号为：“即使所有人都沉默，我们也不会沉默；为了巴勒斯坦，我们相聚加拉塔！”
 
@@ -678,7 +678,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 在流感和新冠肺炎疫情肆虐的希腊，医院已强制要求佩戴口罩。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/23/6b2c3ef62c1de0904371c1b5/original/5972f726-8689-4689-8492-6a8088d21d63-1798061814892.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F23%2F6b2c3ef62c1de0904371c1b5%2Foriginal%2F5972f726-8689-4689-8492-6a8088d21d63-1798061814892.jpg&q=75"></div>
 
 由于希腊流感、新冠及其他上呼吸道疾病病例增加，希腊卫生部要求医院工作人员、患者和访客佩戴口罩。
 
@@ -706,7 +706,7 @@ CNN报道：古巴无人机能力简陋，对美国不构成严重威胁
 
 巴西总统路易斯·伊纳西奥·卢拉·达席尔瓦在谴责美国对古巴发动军事袭击后，要求联合国安全理事会紧急召开会议。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/10/6aca635b7d2daf4677547c19/original/20f9c144-46b1-432d-8788-d6629b41f215-1791648603346.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F10%2F6aca635b7d2daf4677547c19%2Foriginal%2F20f9c144-46b1-432d-8788-d6629b41f215-1791648603346.jpg&q=75"></div>
 
 据官方消息，卢拉·达席尔瓦在社交媒体账号上发布公开信，警告称，美国对古巴的袭击“威胁到拉丁美洲和加勒比地区作为和平区的地位”，并“再次挑战”联合国安理会。
 
@@ -734,7 +734,7 @@ CNN报道：古巴无人机能力简陋，对美国不构成严重威胁
 
 俄罗斯总统弗拉基米尔·普京表示，一枚俄罗斯导弹在侵犯芬兰领空后坠落在芬兰境内，原因是技术故障导致导弹偏离原定航线。目前，俄方正在对此事展开调查。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/06/17/6a326402c2de51fdb66c7643/original/125782cb-3f14-4653-b3fd-096a200e9232-1781687298897.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a326402c2de51fdb66c7643%2Foriginal%2F125782cb-3f14-4653-b3fd-096a200e9232-1781687298897.JPG&q=75"></div>
 
 普京与芬兰总统亚历山大·斯图布通电话后，向俄罗斯记者发表了讲话。
 
@@ -762,7 +762,7 @@ CNN报道：古巴无人机能力简陋，对美国不构成严重威胁
 
 鉴于该国当前的安全局势，土耳其驻哈瓦那大使馆向土耳其公民发布了重要警告。大使馆呼吁，除非必要，否则应避免前往古巴；同时，也呼吁目前身在古巴的公民“保持警惕”。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/28/6b32267af3da70e9db2fc76c/original/ee6ec37c-1d27-4c4e-8c57-2545ea8403a5-1798448762624.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F28%2F6b32267af3da70e9db2fc76c%2Foriginal%2Fee6ec37c-1d27-4c4e-8c57-2545ea8403a5-1798448762624.webp&q=75"></div>
 
 土耳其驻哈瓦那大使馆就古巴近期局势向土耳其公民发布安全与旅行提示。
 
@@ -780,7 +780,7 @@ CNN报道：古巴无人机能力简陋，对美国不构成严重威胁
 
 古巴外交部长布鲁诺·罗德里格斯宣布，在美军对古巴发动空袭后，古巴已与华盛顿断绝外交关系。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/28/6b326ff4e9b8cd144e86d000/original/e5928bb6-a05c-48fa-82ce-b3ba2f38085b-1798467572933.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F28%2F6b326ff4e9b8cd144e86d000%2Foriginal%2Fe5928bb6-a05c-48fa-82ce-b3ba2f38085b-1798467572933.jpg&q=75"></div>
 
 古巴外长罗德里格斯在新闻发布会上就美国对古巴发动空袭一事发表声明。
 
@@ -838,7 +838,7 @@ CNN报道：古巴无人机能力简陋，对美国不构成严重威胁
 
 马塞利诺·梅迪纳将华盛顿的指控斥为“借口”并予以驳斥：“古巴对美国不构成任何威胁，并保留正当防卫的权利。”
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/28/6b3225cdfe2c14b55e310dbf/original/8526c2c1-da68-4d4c-bdc8-fce36859e5d1-1798448589742.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F28%2F6b3225cdfe2c14b55e310dbf%2Foriginal%2F8526c2c1-da68-4d4c-bdc8-fce36859e5d1-1798448589742.JPG&q=75"></div>
 
 古巴驻西班牙大使周一谴责美国对古巴发动的军事打击是“完全没有任何正当理由的犯罪和非法行为”，并警告称，此举可能进一步破坏地区稳定。
 

@@ -6,27 +6,19 @@ The prime minister says the UK government has not seen evidence that would justi
 
 
 ---
-### Bombs and severed ties: What's next after US strikes on Cuba?
-
-*2026-12-29 01:01*
-
-The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.
-
-
----
-### Discount retailer Poundstretcher on brink of administration
-
-*2026-12-29 16:18*
-
-The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
-
-
----
 ### Snow and ice warnings for parts of UK as colder weather set to arrive
 
 *2026-12-29 16:09*
 
 Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
+
+
+---
+### Finland's president tells BBC how Putin apologised for downed Russian missile
+
+*2026-12-29 16:44*
+
+Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.
 
 
 ---
@@ -38,6 +30,14 @@ The government says its strategy of going after people smugglers is working - op
 
 
 ---
+### Discount retailer Poundstretcher on brink of administration
+
+*2026-12-29 16:18*
+
+The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
+
+
+---
 ### Harry Potter series reaches 46.8m global viewers, HBO owners say
 
 *2026-12-29 11:27*
@@ -46,11 +46,11 @@ The TV show has broken HBO's previous record, held by Game of Thrones spin-off H
 
 
 ---
-### England crumble to huge defeat in second Test
+### Well-known English cricket figure linked to spiking and sexual assault allegations
 
-*2026-12-29 13:15*
+*2026-12-29 13:57*
 
-England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.
+Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.
 
 
 ---
@@ -62,19 +62,19 @@ NHS warns festive period seems to increase risk - and sets out the signs to look
 
 
 ---
-### Man arrested after woman found dead in Dulwich
+### Tribute to dad stabbed outside home on Christmas Day
 
-*2026-12-29 13:46*
+*2026-12-29 16:06*
 
-A man, 43, is arrested on suspicion of murder after a woman in her 60s is found dead in south London.
+David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.
 
 
 ---
-### Well-known English cricket figure linked to spiking and sexual assault allegations
+### England crumble to huge defeat in second Test
 
-*2026-12-29 13:57*
+*2026-12-29 13:15*
 
-Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.
+England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.
 
 
 ---
@@ -102,6 +102,14 @@ While some Americans have welcomed the military action, others worry about the p
 
 
 ---
+### Bombs and severed ties: What's next after US strikes on Cuba?
+
+*2026-12-29 01:01*
+
+The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.
+
+
+---
 ### How the rivalry between the US and Cuba began
 
 *2026-12-29 15:02*
@@ -115,14 +123,6 @@ The US "precision strike" on Havana marks a new escalation in a rivalry that has
 *2026-12-29 02:49*
 
 Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
-
-
----
-### Democrats push war powers measure after Trump's strikes
-
-*2026-12-29 01:41*
-
-Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.
 
 
 ---
@@ -182,6 +182,14 @@ Lack of end-of-life rural hospital care cost Eileen Jones time with her husband,
 
 
 ---
+### Mum killed at Christmas was kind friend, say family
+
+*2026-12-29 16:19*
+
+Claire Harvey's family say they are "heartbroken" following her death on Christmas Day.
+
+
+---
 ### Co-op ram-raid gang sentenced for shop attacks
 
 *2026-12-29 15:14*
@@ -203,14 +211,6 @@ Police want to trace four women after incidents on 1 December, while a man has b
 *2026-12-29 03:11*
 
 Councils say a "chronic short supply" of speech and language therapists could undermine the plans.
-
-
----
-### One dead and five injured after California Sikh temple shooting
-
-*2026-12-29 14:27*
-
-Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.
 
 
 ---

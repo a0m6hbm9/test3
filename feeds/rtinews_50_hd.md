@@ -50,7 +50,7 @@
 
 [Rti央廣新聞] 針對網傳統促黨近日在台北舉辦「中國共產黨十一屆三中全會48週年」紀念活動暨「和平統一、一國兩制」論...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/2153dcc3-663e-48b3-8a53-a66d79f3751c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>針對網傳統促黨近日在台北舉辦「中國共產黨十一屆三中全會48週年」紀念活動暨「和平統一、一國兩制」論壇，陸委會今天(29日)表示，政府將依法了解是否有涉及違法情事。資料照。(黃凡甄 攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F2153dcc3-663e-48b3-8a53-a66d79f3751c.jpg&q=75"></div><p align="center"><em>針對網傳統促黨近日在台北舉辦「中國共產黨十一屆三中全會48週年」紀念活動暨「和平統一、一國兩制」論壇，陸委會今天(29日)表示，政府將依法了解是否有涉及違法情事。資料照。(黃凡甄 攝)</em></p>
 
 針對網傳統促黨近日在台北舉辦「中國共產黨十一屆三中全會48週年」紀念活動暨「和平統一、一國兩制」論壇，陸委會今天(29日)表示，政府將依法了解是否有涉及違法情事，並指內政部已向憲法法庭聲請解散統促黨，希望能早日有結果。 網傳統促黨近日在台北市第二果菜市場宴會館舉辦「中國共產黨十一屆三中全會48週年」紀念活動暨「和平統一、一國兩制」論壇，並倡導和平統一。 陸委會今天以書面形式回應，台灣是民主法治國家，人民依法享有言論及集會自由，但是中共所謂的「一國兩制」，意在消滅中華民國、併吞台灣，早已為台灣主流民意所堅決拒絕。 陸委會表示，依兩岸條例第33條之1規定，國人未經許可不得與中共黨政軍為合作行為。另依國安法第2條規定，任何人不得為中共發起、資助、主持、操縱、指揮或發展組織。有關統促黨舉辦相關活動，政府將依法瞭解是否有涉及違法情事。 陸委會最後稱，內政部已向憲法法庭聲請解散統促黨，希望能早日有結果。
 
@@ -64,7 +64,7 @@
 
 [Rti央廣新聞] 隨著全球監管機關日益嚴格審視隱藏式電子車門把手設計，因為這類設計可能導致車內人員受困，美國汽車安...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3001cc14-2041-456d-b31c-49342895be73.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國汽車安全監管機構已將特斯拉(Tesla)車門把手調查範圍擴大至370萬輛車，增加特斯拉召回車輛的可能性。示意圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3001cc14-2041-456d-b31c-49342895be73.jpg&q=75"></div><p align="center"><em>美國汽車安全監管機構已將特斯拉(Tesla)車門把手調查範圍擴大至370萬輛車，增加特斯拉召回車輛的可能性。示意圖。</em></p>
 
 隨著全球監管機關日益嚴格審視隱藏式電子車門把手設計，因為這類設計可能導致車內人員受困，美國汽車安全監管機構已將特斯拉(Tesla)車門把手調查範圍擴大至370萬輛車，增加特斯拉召回車輛的可能性。
 
@@ -242,7 +242,7 @@
 
 [Rti央廣新聞] 中國晶圓代工巨頭中芯國際聯合創辦人謝志峰近日指出，受半導體設備進出口限制等因素影響，中國晶片製造...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/25572bda-bc6d-4058-a18f-b50a8f255301.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國晶片製造大廠中芯國際(SMIC)聯合創辦人謝志峰近日指出，中國晶片製造水準與台積電的差距已從最接近時的1年擴大至5、6年。(路透社/達志影像)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F25572bda-bc6d-4058-a18f-b50a8f255301.jpg&q=75"></div><p align="center"><em>中國晶片製造大廠中芯國際(SMIC)聯合創辦人謝志峰近日指出，中國晶片製造水準與台積電的差距已從最接近時的1年擴大至5、6年。(路透社/達志影像)</em></p>
 
 中國晶圓代工巨頭中芯國際聯合創辦人謝志峰近日指出，受半導體設備進出口限制等因素影響，中國晶片製造水準與台積電的差距已從最接近時的1年擴大至5、6年，並判斷台積電的競爭優勢仍在增強。
 
@@ -276,7 +276,7 @@
 
 [Rti央廣新聞] 中國國務院關稅稅則委員會28日公布「2027年關稅調整方案」，從明年1月1日起，對936項商品實施低於最惠...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/1098ce2a-b89d-4800-a26f-893482775a78.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國國務院關稅稅則委員會公布「2027年關稅調整方案」，從明年1月1日起，對936項商品實施低於最惠國稅率的進口暫定稅率。示意圖。(Pixabay圖庫)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F1098ce2a-b89d-4800-a26f-893482775a78.jpg&q=75"></div><p align="center"><em>中國國務院關稅稅則委員會公布「2027年關稅調整方案」，從明年1月1日起，對936項商品實施低於最惠國稅率的進口暫定稅率。示意圖。(Pixabay圖庫)</em></p>
 
 中國國務院關稅稅則委員會28日公布「2027年關稅調整方案」，從明年1月1日起，對936項商品實施低於最惠國稅率的進口暫定稅率。海峽兩岸經濟合作架構協議（ECFA）仍列入協定稅率實施範圍，部分早收清單商品明年續享零關稅。 根據中國財政部28日訊息，為持續推進高水準對外開放，根據相關對外承諾，2027年繼續對205項自由貿易協定或優惠貿易安排下，原產於305個國家或地區的部分進口貨物實施協定稅率。查閱方案附件6「自由貿易協定和優惠貿易安排實施稅率表」，其中列有「中國台北」，附註則明列「海峽兩岸相關協議」。 2011年ECFA實施時，中國大陸對台降稅的貨品貿易早收清單共計539項。目前台灣出口至大陸的ECFA貨品貿易早收清單，仍享有零關稅優惠的項目約有393項。 陸委會在今年6月曾表示，根據統計，2025年ECFA早收貨品輸陸出口金額已降至131億美元，占台灣對陸總出口比重由2016年的26.3%降至2025年的13.1%，創ECFA生效後新低。 陸委會也說，政府基於「台灣優先」及「立足台灣、布局全球」的經貿戰略，持續推動台商回台投資方案，強化多元布局，對外積極推展雙邊及區域經貿相關合作等作為，以強化台灣產業及經貿安全韌性及競爭力，降低對中國大陸經貿依賴及政經風險。
 
@@ -320,7 +320,7 @@
 
 [Rti央廣新聞] 今年夏天，中國官方電視台播出中國軍隊演練兩棲突擊登陸的畫面。畫面中，一名士兵冒著機槍火力衝上海灘...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/72b172c1-ee04-4c55-87ac-25668447cbcb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國北方工業(Norinco)8日在珠海航展上展示的一款人形機器人士兵。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F72b172c1-ee04-4c55-87ac-25668447cbcb.jpg&q=75"></div><p align="center"><em>中國北方工業(Norinco)8日在珠海航展上展示的一款人形機器人士兵。</em></p>
 
 今年夏天，中國官方電視台播出中國軍隊演練兩棲突擊登陸的畫面。畫面中，一名士兵冒著機槍火力衝上海灘，伸手從口袋裡掏出一個遙控器。一台背負火箭發射器的四足機器人爬上沙堤，瞄準目標後開火。 「華爾街日報」中文網報導，中國的工業機器人處於世界領先水準。中國企業去年安裝了35.4萬台工業機器人，超過其他所有國家安裝量的總和。如今，中國政府正利用這一專長打造軍用機器人，布局之廣令人吃驚。目前，中國領導人習近平正力圖將中國人民解放軍打造成一支可與美軍比肩的作戰力量。 中國軍方正在多個領域測試軍用機器人，涵蓋水下、地面部隊以及太空。本月，國有控股軍工企業北方工業(Norinco)在中國珠海的一場航展上展示了一款人形機器人士兵。該公司表示，這款機器人最終將能夠執行巡邏等任務，但沒有提供研發時程表。 中國國防承包商已在素有「中國矽谷」之稱的杭州設立實驗室，以接觸機器人領域的頂尖人才。同時，這些企業還與民企聯手，攻克低延遲影像等棘手的技術難題。 美國機器人製造商波士頓動力(Boston Dynamics)負責政策與政府關係的副總裁舒爾曼(Brendan Schulman)本月稍早在國會聽證會上說：「顯然，先進機器人技術確實是AI軍備競賽的下一條戰線。」 另一方面，中國的機器人願景距離實現尚需時日。 要讓機器人發揮更佳性能，底層人工智慧(AI)技術仍需改進，此外，未來負責管理這些機器人的中國士兵也缺乏在戰場上部署機器人的經驗。 不過，中國政府正從烏克蘭戰爭中汲取經驗，探索目前可實際運用的項目。這包括試驗用機器人運送傷兵、承擔後勤任務和執行偵察任務。 喬治城大學(Georgetown University)安全與新興技術中心(Center for Security and Emerging Technology)研究員布雷斯尼克(Sam Bresnick)分析了2000多份中國軍用機器人相關採購紀錄。 他表示，中國所探索的應用範圍之廣令他感到震撼。根據11月發布的一份報告，這些應用從配備機械臂、可抓取並摧毀水下目標的海上機器人，到在核污染區域搜尋生命跡象的地面系統，不一而足。 布雷斯尼克說，美國若與中國開戰，將「在工業產能方面處於很大劣勢」。他說：「烏克蘭和俄羅斯每月要消耗的無人機和機器人系統數量達數萬，甚至可能數十萬。而在全世界所有國家中，最有底氣打這種戰爭的當然是中國。」
 
@@ -1008,7 +1008,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 渣打銀行日前公告修改《開戶總約定書》，將新增「帳戶管理費」，從2027年2月15日起生效。一般帳戶若月...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/957231f5-6e65-457a-a05a-82e42312842d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>渣打銀行擬新增分級帳戶管理費，一般帳戶月均資產未達50萬元者月收100元，引發討論後改口尚無收費時程。資料照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F957231f5-6e65-457a-a05a-82e42312842d.jpg&q=75"></div><p align="center"><em>渣打銀行擬新增分級帳戶管理費，一般帳戶月均資產未達50萬元者月收100元，引發討論後改口尚無收費時程。資料照</em></p>
 
 渣打銀行日前公告修改《開戶總約定書》，將新增「帳戶管理費」，從2027年2月15日起生效。一般帳戶若月均資產未達新台幣50萬元，擬每月收取100元，引發熱議。金管會今天(29日)在回覆媒體提問時表示，會設兩條件把關，避免渣打銀違反公平待客原則。
 
@@ -1120,7 +1120,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 勞動部今天(23日)公布2027年勞動新制，除了明年元旦起每月最低工資將調升至新台幣3萬900元，勞動部長洪...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e4772612-916b-4fa7-a17f-f7bb09b2a8f6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>勞動部預計在下週預告《就業服務法》修正草案，將現行徵才薪資揭露門檻從4萬元提高至5萬元以上。資料照片。(謝佳興 攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe4772612-916b-4fa7-a17f-f7bb09b2a8f6.jpg&q=75"></div><p align="center"><em>勞動部預計在下週預告《就業服務法》修正草案，將現行徵才薪資揭露門檻從4萬元提高至5萬元以上。資料照片。(謝佳興 攝)</em></p>
 
 勞動部今天(23日)公布2027年勞動新制，除了明年元旦起每月最低工資將調升至新台幣3萬900元，勞動部長洪申翰也透露，為進一步帶動整體薪資成長，勞動部預計在下週預告《就業服務法》修正草案，將現行徵才薪資揭露門檻從4萬元提高至5萬元以上。至於外界關注勞保及勞退制度改革，洪申翰表示仍需審慎評估。
 
@@ -1144,7 +1144,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 近期有民眾在通訊軟體LINE收到「2027年最新稅務審查通告，請電腦查閱.zip」的不明壓縮檔，數發部資安署...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9ddd418c-778e-491d-b822-11f09dc1328e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>近期LINE流傳「2027年最新稅務審查通告，請電腦查閱.zip」及「2026年違規違紀人員稽查名單公示，請在電腦端查閱.zip」等不明壓縮檔，資安署提醒民眾切勿任意下載或開啟。示意圖。(圖：翻攝LINE官網)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9ddd418c-778e-491d-b822-11f09dc1328e.jpg&q=75"></div><p align="center"><em>近期LINE流傳「2027年最新稅務審查通告，請電腦查閱.zip」及「2026年違規違紀人員稽查名單公示，請在電腦端查閱.zip」等不明壓縮檔，資安署提醒民眾切勿任意下載或開啟。示意圖。(圖：翻攝LINE官網)</em></p>
 
 近期有民眾在通訊軟體LINE收到「2027年最新稅務審查通告，請電腦查閱.zip」的不明壓縮檔，數發部資安署今天(29日)表示，這類檔案暗藏惡意程式，提醒民眾切勿任意下載或開啟陌生人透過LINE傳送的壓縮檔，即便是親友傳送的檔案，也應保持查證習慣，以免誤觸資安陷阱。
 
@@ -1168,7 +1168,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 美國對古巴發動精準攻擊，升高政治緊張情勢，雖然對股市干擾有限，但避險情緒推升美元指數走強，亞洲貨...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b3979a6d-e353-4efa-a22e-22a4eedfdcbd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新台幣兌美元今天(29日)收盤為33.025元，微升0.6分，匯價連4升。由於歐美聖誕假期效應持續，匯市量能持續低迷，創下今年新低量。示意圖。 (圖：中央社)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb3979a6d-e353-4efa-a22e-22a4eedfdcbd.jpg&q=75"></div><p align="center"><em>新台幣兌美元今天(29日)收盤為33.025元，微升0.6分，匯價連4升。由於歐美聖誕假期效應持續，匯市量能持續低迷，創下今年新低量。示意圖。 (圖：中央社)</em></p>
 
 美國對古巴發動精準攻擊，升高政治緊張情勢，雖然對股市干擾有限，但避險情緒推升美元指數走強，亞洲貨幣相對承壓。新台幣兌美元今天(29日)收盤為33.025元，微升0.6分，匯價連4升。由於歐美聖誕假期效應持續，匯市量能持續低迷，創下今年新低量。
 
@@ -1194,7 +1194,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 數發部今天(29日)指出，MyData系統服務在16日出現異常，超過45.8萬筆戶籍資料可能遭不當下載或讀取，疑...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ced2b7f1-6511-48e1-9dd8-216a588864ad.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>數發部在12月16日發現MyData系統服務量異常升高，經檢查研判疑有個資外洩情形，隨即依《資通安全管理法》規定，在1小時內向資安署及行政院通報第3級資通安全事件，並立即採取措施阻斷駭客攻擊。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fced2b7f1-6511-48e1-9dd8-216a588864ad.jpg&q=75"></div><p align="center"><em>數發部在12月16日發現MyData系統服務量異常升高，經檢查研判疑有個資外洩情形，隨即依《資通安全管理法》規定，在1小時內向資安署及行政院通報第3級資通安全事件，並立即採取措施阻斷駭客攻擊。</em></p>
 
 數發部今天(29日)指出，MyData系統服務在16日出現異常，超過45.8萬筆戶籍資料可能遭不當下載或讀取，疑似外洩資料涉及戶籍及身分證資訊。數發部研判駭客利用AI工具繞過身分驗證機制，目前已報請調查局立案調查，並將在30日上午10時起開放民眾查詢，確認個人資料是否受到影響。
 
@@ -1218,7 +1218,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 國內高資產財富管理市場持續擴大。金管會今天(29日)發布統計，截至2026年11月底，國銀高資產客戶管理資...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/8e6ed364-89c5-4caf-b119-1aa1121e30a6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金管會統計，截至2026年11月底，國銀高資產客戶管理資產規模(AUM)達新台幣3兆5,230億，單月增加1,722億；不過，資產配置中的存款占比持續下降，創有統計以來新低。示意圖。(圖：Pixabay)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F8e6ed364-89c5-4caf-b119-1aa1121e30a6.jpg&q=75"></div><p align="center"><em>金管會統計，截至2026年11月底，國銀高資產客戶管理資產規模(AUM)達新台幣3兆5,230億，單月增加1,722億；不過，資產配置中的存款占比持續下降，創有統計以來新低。示意圖。(圖：Pixabay)</em></p>
 
 國內高資產財富管理市場持續擴大。金管會今天(29日)發布統計，截至2026年11月底，國銀高資產客戶管理資產規模(AUM)達新台幣3兆5,230億，單月增加1,722億；不過，資產配置中的存款占比持續下降，創有統計以來新低。金管會分析，這顯示在投資市場氣氛轉好下，高資產客戶傾向將手中的存款資金挪移至高收益型商品，以追求較高的投資報酬。
 
