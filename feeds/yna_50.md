@@ -18,7 +18,7 @@
 
 韩联社首尔12月29日电 韩国海军29日在庆尚南道镇海海军基地为第一代国产护卫舰“釜山”号和“清州”号举行退役仪式。至此，韩国海军9艘蔚山级护卫舰全部退役，负责东、西、南部海域防务的各舰队主力舰均已换装新型护卫舰。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229001200881_03_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229001200881_03_i_P4.jpg&q=75"></div>
 
 “釜山”号护卫舰 海军供图（图片严禁转载复制）
 
@@ -86,7 +86,9 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 2026年12月21日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F28%2FMYH20261228021600038_P1.jpg&q=75"></div><p align="center"><em>韩外交部：确认在古巴20余名韩公民安全</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F29%2FMYH20261229007000038_P1.jpg&q=75"></div>
+
+韩宪院现有审判庭将审理最高院长弹劾案 无法官回避
 
 2026年12月29日韩国主要报纸头条新闻
 
@@ -102,7 +104,7 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 外交部长任雄淳在前一天获悉美国空袭古巴后第一时间主持召开会议研讨对策，并启动海外公民保护工作组。当晚8时起，外交部上调赴古巴旅行警告级别至第三级（建议撤离）。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229000500881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229000500881_01_i_P4.jpg&q=75"></div>
 
 12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
 

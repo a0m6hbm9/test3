@@ -20,7 +20,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F03%2F2026-03-19-12.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F05%2F2026-05-06-01.png&q=75"></div><p align="center"><em>古小平 ICU</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F05%2F2026-05-06-01.png&q=1"></div><p align="center"><em>古小平 ICU</em></p>
 
 4 月，「一拳書館」辦西班牙文興趣班，被指違《教育條例》罪成 罰款 3.2 萬元 ；5 月，記協前主席陳朗昇被裁定採訪期間阻差辦公罪成，判囚 5 天， 上訴失敗即時服刑 。6 月， 獵人書店遭國安警搜查 ，宏業、鴻毅董事等 7 人被控誤殺等 25 罪， 168 名宏福苑大火死者名單首度公開 。
 
@@ -64,7 +64,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-05-121.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-04.png&q=1"></div><p align="center"><em>譚方駿 張燕花</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-04.png&q=75"></div><p align="center"><em>譚方駿 張燕花</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-01.png&q=75"></div><p align="center"><em>郭莎樂</em></p>
 
@@ -84,19 +84,19 @@
 
 2026 年 1 月，民青局申請解散宏福苑法團管委會獲批， 委任合安為管理人 。2 月，政府公布長遠居住安排方案，以現金或「樓換樓」收購業權。3 月，遺屬羅曉琪、羅曉健、葉家駒等人， 成為聽證會涉事方 ；業主首度聯署致特首李家超， 要求召開業主大會 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F03%2F2026-03-19-13.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F03%2F2026-03-19-13.png&q=75"></div>
 
 4 月，政府安排居民首輪上樓執拾物品；業主透過紙本方式聯署，再次要求合安召開業主大會， 前管委江祥發親身到合安辦事處遞交 。5 月，第二輪上樓展開，不少居民在窗外張貼字句表達心聲，部分標語其後消失；政府向業主發出收購建議信；江祥發及妻子被指詐騙百分百擔保貸款被捕， 江表示不會再受訪 。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F04%2FCW_1610.jpg&q=75"></div><p align="center"><em>宏新 上樓 翁</em></p>
 
-<div align="center"><img src="https://i0.wp.com/thewitnesshk.com/wp-content/uploads/2026/04/2026-04-30-02.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F04%2F2026-04-30-02.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F05%2FCW_8897-Large.jpeg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F05%2F0122_content_01-copy-7.jpg&q=75"></div><p align="center"><em>江祥發</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F05%2F2026-05-23-04.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F05%2F2026-05-23-04.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F05%2F2026-05-29-16.png&q=75"></div>
 
@@ -124,7 +124,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0256_01_content_06-copy-5.jpg&q=75"></div><p align="center"><em>2026.9.2 宏福業主大會（攝：翁志偉）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F2026-09-29-02.png&q=75"></div><p align="center"><em>取得頭籌揀樓的宏盛閣居民李先生</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F2026-09-29-02-1024x682.png&q=75"></div><p align="center"><em>取得頭籌揀樓的宏盛閣居民李先生</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F2026-09-29-46.png&q=75"></div><p align="center"><em>宏福 業主 揀樓</em></p>
 
@@ -132,7 +132,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-29-29.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-29-27.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/thewitnesshk.com/wp-content/uploads/2026/10/2026-10-29-27.png?w=800&ssl=1&quality=75"></div>
 
 11 月，大火一周年，遺屬在追思彌撒上 讀出 168 亡者名字 ，居民、市民到廣福邨休憩處獻花， 遺屬默哀悼念 。12 月， 合安召開業主周年大會 ，共 37 人出席；多名居民未有在會上投票，批評合安沒於投票紙列出業權份數。
 
@@ -140,13 +140,13 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-25-12.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-26-16.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/thewitnesshk.com/wp-content/uploads/2026/11/2026-11-26-16.png?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F0339_01_content_04-copy.jpg&q=75"></div><p align="center"><em>李俊豪（Nasha Chan 攝）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F0339_05_content_06-copy-3.jpg&q=75"></div><p align="center"><em>（Nasha Chan攝）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-16.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-16.png&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-20.png&q=75"></div>
 
@@ -474,17 +474,43 @@ X 曾在手機打下備忘稱，「細佬我希望你可以最起碼講聲 sorry
 
 
 ---
-### 【影片】記宏福——回不去的家
+### 【影片】記宏福—回不去的家
 
-*2026-12-26 21:38｜更新：2026-12-28 12:40｜The Witness*
+*2026-12-26 21:38*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2022%2F04%2Fcropped-1.png&q=75"></div>
+
+身在現場 見證記錄
+
+Search
+
+* 2026.12.26 * 21:38
 
 宏福苑大火一年一個月，法庭線運用 118 位宏福街坊提供的珍貴相片及林家謙的作品《記得》製作紀念影片，獻給所有宏福苑居民。這一年很不容易，願大家安好；前路艱難，但有很多人同行，「請記得 還有一份愛 不怕什麼」。
 
-特別鳴謝：118 位街坊提供相片、林家謙先生
+特別鳴謝： 118 位街坊提供相片、林家謙先生
 
-歌曲：記得作曲：林家謙作詞：馮松興 / 林家謙OP: Terence Lam Production & Co / Wyman LimitedSP: Warner Chappell Music, Hong Kong Limited
+歌曲：記得 作曲：林家謙 作詞：馮松興 / 林家謙 OP: Terence Lam Production & Co / Wyman Limited SP: Warner Chappell Music, Hong Kong Limited
 
-標籤：宏福苑、專題影片、記宏福
+焦點
+
+2026.12.28
+
+2026.12.27
+
+2026.12.24
+
+最新文章
+
+2026.12.26
+
+報道全部免費向公眾開放 有賴讀者付費月訂或年訂支持營運
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2022%2F04%2Fcropped-2.png&q=75"></div>
+
+由一群前法庭記者創立。在瞬息萬變的時代，我們身在香港和法庭現場，見證記錄。
+
+標籤：影像、宏福苑、專題影片、記宏福
 
 
 ---

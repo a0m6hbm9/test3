@@ -118,7 +118,7 @@
 
 据海军介绍，“茶山丁若镛”号长170米、宽21米，8200吨级，配备最新宙斯盾战斗系统、韩国型垂直发射系统和尖端综合声纳探测系统。相较既有的“世宗大王”级宙斯盾驱逐舰，其战斗能力、机动性和生命力均实现跨越式提升。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103001/35/1030013561_0:143:3119:1391_1920x0_80_0_0_873bfec310bfbb4fd91c13b0fe4d5e7b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国海军 - 俄罗斯卫星通讯社, 1920, 24.07.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103001%2F35%2F1030013561_0%3A143%3A3119%3A1391_1920x0_80_0_0_873bfec310bfbb4fd91c13b0fe4d5e7b.jpg&q=75"></div><p align="center"><em>韩国海军 - 俄罗斯卫星通讯社, 1920, 24.07.2026</em></p>
 
 標籤：韩国、海军、驱逐舰
 
@@ -1394,7 +1394,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Kristina Solovyova
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F16%2F1074759241_446%3A288%3A3028%3A1740_1920x0_80_0_0_39a342d5c6ca762ba9bc04aeb705b124.jpg.webp&q=75"></div><p align="center"><em>普京：俄罗斯与盟友的关系在所有方向稳步发展 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F16%2F1074759241_446%3A288%3A3028%3A1740_1920x0_80_0_0_25dbad0e697d9a36f8a87e9361e9415f.jpg&q=75"></div><p align="center"><em>普京：俄罗斯与盟友的关系在所有方向稳步发展 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
 
 俄罗斯总统弗拉基米尔·普京表示，俄罗斯与盟友的关系在所有方向都在稳步发展。
 
@@ -1582,7 +1582,7 @@ LiveInternet counter /LiveInternet
 
 普京同时保证，俄方将对该导弹事件展开调查，并尽一切可能防止类似情况再次发生。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074656935_0:108:3054:1330_1920x0_80_0_0_5cab0963ce18d03cd4d259246373bcff.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074656935_0%3A108%3A3054%3A1330_1920x0_80_0_0_5cab0963ce18d03cd4d259246373bcff.jpg&q=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京 - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 標籤：芬兰、俄罗斯、国际、国际关系、欧洲
 
@@ -2072,7 +2072,7 @@ LiveInternet counter /LiveInternet
 
 中国考察队成员感谢俄罗斯考察人员及时给予帮助。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/08/09/1072697172_0:185:2275:1095_1920x0_80_0_0_4ca82ce4a61aa8d50f6b77660477808e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪龙2 - 俄罗斯卫星通讯社, 1920, 07.11.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F09%2F1072697172_0%3A185%3A2275%3A1095_1920x0_80_0_0_4ca82ce4a61aa8d50f6b77660477808e.jpg&q=75"></div><p align="center"><em>雪龙2 - 俄罗斯卫星通讯社, 1920, 07.11.2026</em></p>
 
 標籤：俄罗斯、中国、俄中关系、国际关系、南极
 
@@ -2280,7 +2280,7 @@ LiveInternet counter /LiveInternet
 
 俄罗斯外交部坚决谴责美国对古巴使用武力，表示这是完全无端且非法的行径。俄外交部指出，俄方愿在国际法基础上协助寻求和平解决局势。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102126/81/1021268147_0:71:1000:471_1920x0_80_0_0_8e6e3a580dc2d4582be1f6088ceb7337.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴宣布与美国断绝外交关系 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102126%2F81%2F1021268147_0%3A71%3A1000%3A471_1920x0_80_0_0_8e6e3a580dc2d4582be1f6088ceb7337.jpg&q=75"></div><p align="center"><em>古巴宣布与美国断绝外交关系 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 標籤：国际、古巴、美国
 

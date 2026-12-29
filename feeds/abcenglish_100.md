@@ -1,3 +1,33 @@
+### Melbourne jet ski incident victim Walid Akoumi 'loved by everyone'
+
+*2026-12-29 01:58｜Costa Haritos and Kate Ashton*
+
+A 66-year-old man who died in a collision with a jet ski at Altona Beach in Melbourne has been identified as Walid Akoumi.
+
+標籤：Accidents and Emergency Incidents
+
+
+---
+### Trump's Cuba strikes give autocrats a playbook to act against neighbours
+
+*2026-12-29 01:55｜John Lyons*
+
+If anyone needed evidence that the rules-based order is over and that Australia's major ally now lives by the law of the jungle, Donald Trump has provided it.
+
+標籤：Foreign Affairs
+
+
+---
+### Mystery illness causes death of magpies in the bush
+
+*2026-12-29 01:49｜Piper Duffy*
+
+A wildlife carer on the NSW Central Coast has raised the alarm after a spate of mysterious magpie deaths.
+
+標籤：Birds
+
+
+---
 ### Veteran ABC Sport broadcaster Jim Maxwell to retire from cricket commentary
 
 *2026-12-29 01:18*
@@ -38,7 +68,7 @@ Soaring temperatures are forecast across Victoria and South Australia today, wit
 
 
 ---
-### Breaking: Body found in Murray River amid search for missing Hawthorn AFL star Jarman Impey
+### Body found in Murray River amid search for missing Hawthorn AFL star Jarman Impey
 
 *2026-12-28 23:00｜Evan Young and Tyrone Dalton*
 
@@ -132,7 +162,7 @@ A woman who left her "coercive and controlling" partner has lifted the lid on wh
 
 *2026-12-28 21:06｜Rosanne Maloney*
 
-Scattered across the tips of Far North Queensland's tallest mountains live rare frog species which scientists are hoping to protect.
+Scattered across the tips of Far North Queensland's tallest mountains live rare frog species that scientists are hoping to protect.
 
 標籤：Conservation、Amphibians、Endangered and Protected Species、Scientific Research、Environmental Management、Environmental Impacts、Climate Change、Mountains
 
@@ -168,11 +198,11 @@ The Brisbane Heat record a three-run victory over the Adelaide Strikers, with th
 
 
 ---
-### Police probe man's death at north Queensland home
+### Police to question why suspicious death initially reported as dog attack
 
-*2026-12-28 20:36｜Vanessa Jarrett*
+*2026-12-28 20:36｜Vanessa Jarrett and Chloe Chomicki*
 
-A crime scene has been declared at the property and investigators are asking anyone with information to contact them.
+Brisbane homicide detectives are being deployed to Townsville as police probe the suspicious death of a man.
 
 標籤：Police、Crime
 
@@ -215,33 +245,3 @@ In large water tanks on an empty lot in Brisbane's north, scientists are breedin
 From 2027, Gumbaynggirr will be the dominant language spoken in kindergarten classes at the first indigenous school in New South Wales.
 
 標籤：Aboriginal Language、Indigenous Culture
-
-
----
-### More used EVs are for sale. But are they a good buy?
-
-*2026-12-28 19:18｜James Purtill*
-
-Used electric vehicle (EV) sales are accelerating after years in the slow lane. Here's what to consider to avoid buying a lemon.
-
-標籤：Electric Vehicles、Science and Technology、Automotive Industry
-
-
----
-### Britain is facing a cyber attack on critical systems. Is Australia prepared?
-
-*2026-12-28 19:15｜Bridget Rollason*
-
-Britain is racing to prepare for a growing threat of cyber attacks on its critical infrastructure. Experts warn Australia risks falling behind.
-
-標籤：Cyber Security、National Security
-
-
----
-### Man charged after body found in freezer
-
-*2026-12-28 19:14｜Lauren Pezet and Toby Hemmings*
-
-Police charge a man with domestic violence-related murder after a body was found in a chest freezer at a home in the New South Wales Snowy Mountains.
-
-標籤：Police

@@ -1,3 +1,235 @@
+### 伊朗：除非美国解除制裁 否则德黑兰不会展开谈判
+
+*2026-12-29 09:59｜8world*
+
+伊朗表示，除非美国解除制裁，并结束海上封锁，否则德黑兰不会同美国展开谈判。较早前，路透社引述一名伊朗高级官员的话说，美国副总统万斯本月较早时提出同伊朗直接谈判，以打破外交僵局，避免战事重燃。伊朗外交部发言人巴加埃昨天（28日）在每周例行记者会上，证实在三个星期前收到美国官员传递的相关信息。美方提出希望同伊朗举行直接会谈，但将解除制裁和海上封锁排除在议程之外。巴加埃说，要展开任何谈判，就必须先解除对伊朗的制裁、结束对伊朗的海上封锁，以及停止所有战线上的战争。他也表示，伊朗此前提出的方案仍然有效，并强调方案中没有任何不合理的要求。在这同时，伊朗国家电视台引述一名安全官员的话说，伊朗已回应美方，表明只要伊朗提出的条件获得满足，双方就可以开始谈判，霍尔木兹海峡也将重新开放。
+
+摘要：伊朗表示，美国若不先解除制裁并结束海上封锁，德黑兰不会同美国谈判。
+
+伊朗外交部证实，约3周前收到美国希望直接会谈的信息，但美方排除讨论解除制裁和海上封锁。
+
+伊朗称，只要其条件获满足，双方可开始谈判，霍尔木兹海峡也将重新开放。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F21%2F20260421_esmail_baghaei_iran_press.jpg%3Fitok%3DT06JxaP8&q=75"></div>
+
+伊朗外交部发言人伊斯梅尔·巴加埃。（图：Iran Press）
+
+伊朗表示，除非美国解除制裁，并结束海上封锁，否则德黑兰不会同美国展开谈判。
+
+较早前，路透社引述一名伊朗高级官员的话说，美国副总统万斯本月较早时，以打破外交僵局，避免战事重燃。
+
+伊朗外交部发言人巴加埃昨天（28日）在每周例行记者会上，证实在三个星期前收到美国官员传递的相关信息。美方提出希望同伊朗举行直接会谈，但将解除制裁和海上封锁排除在议程之外。
+
+巴加埃说，要展开任何谈判，就必须先解除对伊朗的制裁、结束对伊朗的海上封锁，以及停止所有战线上的战争。
+
+他也表示，伊朗此前提出的方案仍然有效，并强调方案中没有任何不合理的要求。
+
+在这同时，伊朗国家电视台引述一名安全官员的话说，伊朗已回应美方，表明只要伊朗提出的条件获得满足，双方就可以开始谈判，霍尔木兹海峡也将重新开放。
+
+標籤：伊朗、伊朗遇袭、Attack on Iran、Iran
+
+
+---
+### 狮城出发遭遇恶劣天气 载311个货柜驳船柔佛海边搁浅
+
+*2026-12-29 09:40｜8world*
+
+摘要：载有311个货柜的驳船从新加坡驶往马来西亚关丹途中遇恶劣天气，27日在柔佛丰盛港亚逸巴班海边搁浅。
+
+初步调查显示，船员因天气恶化解开拖缆，驳船随海浪漂流后搁浅。
+
+马来西亚海事局已发航行警告，要求船主补救，并评估航行安全和海洋环境风险。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2Fboat.jpg%3Fitok%3DmgrTmXFH&q=75"></div>
+
+载有311个货柜的驳船在马国柔佛州丰盛港海边搁浅。（图：中国报）
+
+一艘载有311个货柜的驳船从新加坡巴西班让港口驶往马来西亚彭亨州关丹港口途中，因遭遇恶劣天气，在柔佛州丰盛港亚逸巴班（Air Papan）海边搁浅。
+
+马国媒体《中国报》报道，马来西亚海事局昨天（28日）发文告称，当局于前天（27日）晚上10点18分接获此事故通报。
+
+当时，拖船VICTORY 2017正拖曳驳船MITRA 3007前往关丹港口。
+
+初步调查显示，均在印度尼西亚注册的两艘船只于上周三（23日）清晨5点45分启航，因恶劣天气于前天（27日）凌晨2点在彭加梦海域抛锚避风。
+
+而在当天早上9点左右，天气进一步恶化，船员出于安全考量被迫解开拖缆，导致驳船随海浪漂流，最终在亚逸巴班海边搁浅。
+
+马国海事局已向附近海域的船只发出航行警告，并要求船主尽快采取补救措施。
+
+当局昨天（28日）早上也派员到场视察，评估事故对航行安全及海洋环境构成的潜在风险，并将持续跟进驳船迁移工作及调查事故原因。
+
+当局也提醒船舶业者和航海人士，在东北季候风期间保持警惕，遵守航行安全指示。
+
+有关驳船搁浅的画面在网上流传后，引起不少网民关注。有网民打趣说，到海边围观的民众是否都是前来领取网购包裹的消费者。
+
+也有网民笑称，自己一个多月前网购的衣物至今仍未收到，怀疑包裹就在这艘驳船上。
+
+標籤：马来西亚、Mersing、驳船、搁浅、货柜
+
+
+---
+### 财政部第二部长萧振祥将在明年2月12日 发表2027年财政预算案声明
+
+*2026-12-29 09:42｜8world*
+
+财政部第二部长萧振祥将在明年2月12日，在国会发表2027年财政预算案声明。财政部今早（29日）发表文告说，新预算案声明将通过电视、电台以及财政预算案官方网站直播。完整声明也会在发表后上载到网站。公众可关注财政部各社交媒体平台，包括Facebook、Instagram、WhatsApp频道、领英和X平台，实时跟进预算案的主要公布。公众也可在明年1月6日之前，通过预算案官方网站、2027年财政预算案反馈表格、民情联系组的预算案网站、Facebook和Instagram，或人民协会相关网站，针对新预算案提出看法。民情联系组将举办一场实体的财政预算案发表前意见聆听活动，收集公众对2027财政预算案的意见和建议。人民协会及旗下基层组织也将在邻里地区设置实体意见收集站，让公众分享意见。
+
+摘要：财政部第二部长萧振祥将在明年2月12日，在国会发表2027年财政预算案声明。
+
+预算案声明将通过电视、电台和财政预算案官方网站直播，公众也可通过财政部社交媒体平台实时掌握重点内容。
+
+公众可在明年1月6日之前，通过多个官方平台以及实体活动，就新预算案提出意见。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F06%2Fgrab_20261006_135724_1917.jpg%3Fitok%3DlP9lilkw&q=75"></div><p align="center"><em>财政部第二部长萧振祥。</em></p>
+
+财政部第二部长萧振祥将在明年2月12日，在国会发表2027年财政预算案声明。
+
+财政部今早（29日）发表文告说，新预算案声明将通过电视、电台以及财政预算案官方网站直播。完整声明也会在发表后上载到网站。
+
+公众可关注财政部各社交媒体平台，包括Facebook、Instagram、WhatsApp频道、领英和X平台，实时跟进预算案的主要公布。
+
+公众也可在明年1月6日之前，通过预算案官方网站、2027年财政预算案反馈表格、民情联系组的预算案网站、Facebook和Instagram，或人民协会相关网站，针对新预算案提出看法。
+
+民情联系组将举办一场实体的财政预算案发表前意见聆听活动，收集公众对2027财政预算案的意见和建议。
+
+人民协会及旗下基层组织也将在邻里地区设置实体意见收集站，让公众分享意见。
+
+標籤：财政预算案声明、Budget Statement、财政部、Ministry of Finance、2027财政预算案
+
+
+---
+### 印尼峇厘岛今年共有173名外籍人士涉嫌犯罪
+
+*2026-12-29 09:51｜8world*
+
+摘要：峇厘岛今年共有173名外籍人士涉嫌犯罪，389名外籍人士成为罪案受害者。
+
+涉及外籍人士的罪案以毒品案居多；当地今年逮捕逾1460名毒贩，其中121人来自35个国家。
+
+警方称峇厘岛成为外国犯罪分子目标，将优化“Jagawasi”平台，并加强同移民部门和各国领事馆协作。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F10%2F2025-12-10_19h42_28.png%3Fitok%3DSh2RXg4z&q=75"></div><p align="center"><em>峇厘岛。（图：路透社）</em></p>
+
+印度尼西亚峇厘岛今年共有173名外籍人士涉嫌犯罪，另有389名外籍人士成为罪案受害者。
+
+峇厘岛总警长罗伊斯在记者会上指出，涉及外籍人士的罪案以毒品案居多。当地今年共逮捕1460多名毒贩，其中121人是来自35个国家的外籍人士。
+
+他说，这说明峇厘岛已成为外国犯罪分子的目标。他们利用当地的网络基础设施，在岛上从事非法活动。
+
+除了毒品，网络赌博问题也日益严重。今年2月，当地警方突击搜查由外国赌博团伙运营的两处别墅，逮捕了35人。
+
+另外，罗伊斯也提及当地发生的涉及外籍受害者的罪案，包括乌克兰公民被绑架谋杀、酒吧枪击事故导致中国游客受伤，以及一起马来西亚籍游客被抢劫的案件。
+
+他强调，虽然外国游客享有当地法律保护，但也必须遵守当地法律。为加强监管，警方计划优化“Jagawasi”监控外国人行踪与活动平台，并深化同移民部门及各国领事馆的协作。
+
+数据显示，2026年1月到11月期间，峇厘岛共接待了超过600万名外国游客。
+
+標籤：印度尼西亚、巴厘岛、Indonesia、Bali
+
+
+---
+### 古巴无人机是军事威胁还是空袭借口？专家质疑美方证据
+
+*2026-12-29 09:31｜8world*
+
+摘要：美国以古巴秘密研发可攻击美国的无人机和导弹为由发动空袭。
+
+多名武器专家认为，美方公布照片证据有限，难以证明古巴对美国构成直接军事威胁。
+
+古巴否认计划袭击美国；分析人士认为，空袭或旨在迫使古巴政治让步，古巴已宣布同美国断交。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2Fap26362618755223.jpg%3Fitok%3DRWotxCzQ&q=75"></div>
+
+2026年12月28日，美国总统特朗普在佛罗里达州海湖庄园召开有关美军对古巴发动军事打击的记者会前，现场屏幕显示一架无人机的画面。（图：美联社）
+
+美国以古巴秘密研发可攻击美国的无人机和导弹为由发动空袭。不过，多名武器专家认为，美方公布的证据不足以证明古巴对美国构成直接军事威胁。其中一名专家更形容，有关武器看起来像是“车库里的实验品”。也有分析人士认为，美方发动空袭或另有政治目的。
+
+据美联社报道，特朗普政府指控古巴秘密研发无人机和导弹，可能对美国本土构成威胁，并以此作为采取军事行动的理由。
+
+不过，美国政府迄今公布的证据有限，主要是几张据称显示古巴武器的照片，包括外形类似鱼雷的灰色长圆柱形物体，以及双体船式的船体结构。
+
+美国官员指出，近年来无人机在乌克兰和伊朗战场上的广泛应用，已从根本上改变军事力量平衡，即使军事实力较弱的国家，也有能力对强大得多的对手造成重大损失。
+
+美国国家情报总监克莱顿（Jay Clayton）昨天（28日）与特朗普共同出席记者会时也表示，过去一两年，无人机技术的杀伤能力已大幅提升。
+
+多名武器专家在检视美方公布的照片后，对有关装备的实际作战能力提出质疑。
+
+美国智库史汀生中心高级研究员兼无人机专家格里科（Kelly Grieco）指出，照片中的无人机电线外露、接缝不平整，商用零部件的安装也相当粗糙。
+
+她形容，这些装备更像是业余爱好者拼装的作品，难以证明古巴对美国本土构成直接威胁。
+
+“如果美方要证明美国本土面临直接威胁，理应拿出最有说服力的证据，但目前公布的证据完全无法令人信服。”
+
+瑞典国防大学教授利旺（Hans Liwång）也形容，有关武器看起来像是“车库里的实验品”。 他说，按理而言，即使是小国，也应该拥有比这更先进的武器研发计划。
+
+古巴政府一直坚决否认曾将美国列为攻击目标。
+
+报道指出，古巴长期面临严重经济困境。在美国实施石油封锁下，国内长时间停电，民众也不得不大排长龙获取食物。
+
+由于缺乏燃料、零部件及维修资源，古巴大量海空军装备已无法投入使用。
+
+曾在特朗普首个总统任期内担任美国委内瑞拉及伊朗问题特使的艾布拉姆斯（Elliott Abrams）表示，他对古巴是否具备发展美方所指武器的能力存有疑问。
+
+他说：“我不知道这件事是不是真的，实在很难相信，毕竟他们连饭都吃不饱。”
+
+他认为，美方的相关说法更像是一场针对古巴政权的心理战。
+
+美国国防部前官员、拜登政府时期美国驻美洲国家组织大使莫拉（Frank Mora）也指出，古巴已经很长时间没有构成军事威胁。
+
+过去几十年，美国国防部针对古巴制定的应急计划，主要着眼于人道主义危机可能引发的大规模难民潮，以及古巴情报网络可能向美国对手泄露情报等风险。
+
+不过，美国新闻网站Axios今年5月曾引述机密情报报道，古巴据称从俄罗斯和伊朗取得超过300架军用级无人机，可能威胁美国位于古巴关塔那摩湾的海军基地，甚至佛罗里达州的基韦斯特。
+
+美国国务院7月也声称，古巴军事官员曾就可能与美国发生冲突时的非对称无人机作战方式，向伊朗顾问请教。
+
+美国特拉华州参议员库恩斯（Chris Coons）表示，国务卿鲁比奥曾告诉他，美方已监控古巴无人机能力的发展数个月，并认为古巴在距离美国如此之近的地方拥有这种作战能力，是不可接受的。
+
+不过，库恩斯质疑，如果古巴真的构成迫在眉睫的致命威胁，美国为何没有提前撤离驻古巴大使馆人员，也没有事先发出更多预警或加强对关塔那摩湾美军部队及设施的保护。
+
+他也质疑，为何特朗普当时仍身处佛罗里达州的海湖庄园。
+
+部分分析人士认为，美方发动空袭可能是为了迫使古巴政府作出政治让步，甚至为推动政权更迭寻找借口，而非消除严重的军事威胁。
+
+特朗普也可能希望在伊朗战争陷入僵局之际，通过迫使古巴让步，取得一项重大外交成果。
+
+曾在奥巴马政府任职期间参与恢复美古外交关系谈判的苏尼加（Ricardo Zuniga）认为，这场军事行动主要是为了增加美国对古巴施压的筹码。
+
+不过，他预计，空袭反而可能促使古巴军方和政治领导层中的强硬派更加团结。
+
+古巴总统迪亚斯-卡内尔领导的政府已在空袭后宣布，与美国断绝外交关系。美古两国在经历数十年对抗后，于2015年恢复外交关系。
+
+苏尼加指出，美国发动空袭向古巴领导层传递的信息是“要么生存，要么灭亡”，也打破了古巴可通过内部改革避免成为特朗普政府打击目标的设想。
+
+艾布拉姆斯认为，目前尚难判断古巴军方是否会在幕后推动政治过渡，让老一代卡斯特罗追随者退出权力核心，同时保住自身的经济利益和政治影响力。
+
+不过，他指出，与美国目前在委内瑞拉推动的政治过渡相比，华盛顿若要与古巴现有领导层的剩余势力达成协议，将面临更复杂的政治挑战，也必须为古巴重建投入更多资源。
+
+他说：“如果接管古巴，美国眼下就必须承担一笔巨额人道主义援助开支。我认为美国没有这样的意愿。”
+
+標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、古巴、Cuba
+
+
+---
 ### 美国将中国晶片制造商长鑫存储从涉军企业名单移除
 
 *2026-12-29 09:27｜8world*
@@ -108,9 +340,9 @@
 
 美国对古巴首都哈瓦那发动军事打击后，多家航空公司取消飞往古巴的航班，其他航线也受到影响，引发外界对加勒比海地区航空和旅游业的担忧。
 
-美国联邦航空管理局同时延长美国航空公司和飞行员进入哈瓦那飞行情报区的禁令，到新加坡时间今晚((29日))10点。欧洲联盟航空安全局也建议欧洲航空公司避开古巴领空，直到明年1月4日。
+美国联邦航空管理局同时延长美国航空公司和飞行员进入哈瓦那飞行情报区的禁令，到新加坡时间今晚（29日）10点。欧洲联盟航空安全局也建议欧洲航空公司避开古巴领空，直到明年1月4日。
 
-美国航空（American Airlines）取消了昨天（28日）)所有往返古巴的航班，飞往或途经委内瑞拉、牙买加和墨西哥的航班也受到影响。
+美国航空（American Airlines）取消了昨天（28日）所有往返古巴的航班，飞往或途经委内瑞拉、牙买加和墨西哥的航班也受到影响。公司过后宣布暂停所有飞往古巴航班，直到这个星期五（1日）。
 
 加拿大航空（Air Canada）也调整部分加勒比海和拉丁美洲航线，预计飞行时间将延长。
 
@@ -254,202 +486,6 @@
 
 
 ---
-### 回顾2026年：从战争到权力更迭 一览全球十大要闻
-
-*2026-12-27 10:40｜潘晓君*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_2026_top_10_intl_news.gif%3Fitok%3DzqIE_rv5&q=5"></div>
-
-《8视界新闻网》梳理2026年十大国际新闻，回顾这一年影响世界局势的重要事件。（图：路透社、法新社、CNA）
-
-2026年，世界在冲突、选举与权力更迭中前行。战争牵动能源与人身安全，关税重塑全球贸易关系，美国国会控制权易手，多场重大选举和领导人会晤也改变国际政治走向。与此同时，天灾和区域危机持续冲击民生。恰逢年末，《8视界新闻网》梳理2026年十大国际新闻，回顾这一年影响世界局势的重要事件。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_maduro_apprehended.jpg%3Fitok%3DWTJpbxB5&q=75"></div>
-
-美国今年1月抓捕委内瑞拉总统马杜罗和妻子，并将两人押往美国。（图：路透社）
-
-美国今年1月抓捕委内瑞拉总统马杜罗和妻子，并将两人押往美国，对马杜罗夫妇提出毒品与恐怖主义相关指控。美国总统特朗普过后宣布，美国同委内瑞拉达成协议，取得当地超过650亿桶已探明石油储量的多数控制权。 事件引起国际关注，这场行动所引发的讨论不仅限于马杜罗个人命运，更涉及国家主权、国际法以及军事干预合法性等问题，使事件成为今年国际政治受关注的议题之一。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F03%2F2024-09-02t174203z_3_lynxmpek810jb_rtroptp_4_venezuela-election-government-march.jpg%3Fitok%3DmfTRTRyZ&q=75"></div><p align="center"><em>特朗普：委内瑞拉总统马杜罗和妻子已被抓捕</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F03%2F2026-01-03t070604z_184923052_rc2jtia150uh_rtrmadp_3_usa-venezuela-explosions.jpg%3Fitok%3DCBrt8R_q&q=75"></div><p align="center"><em>美国突袭委内瑞拉 多国发出强烈谴责或关注</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F03%2F000_89hg2wu_0.jpg%3Fitok%3D34FuJEar&q=70"></div><p align="center"><em>美国对马杜罗夫妇提出毒品与恐怖主义相关指控</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F29%2Fus.jpg%3Fitok%3DFOt6oI7T&q=75"></div><p align="center"><em>特朗普称美委达成石油协议 美将控制650亿桶石油储量</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_trump_tariffs.jpg%3Fitok%3DFKcqtPlj&q=75"></div>
-
-美国政府对多个国家加征关税。（图：路透社）
-
-美国最高法院2月裁定总统特朗普大规模加征关税的做法违法。不过，特朗普政府随后援引其他法律继续加征关税，并在11月以制造业产能过剩、损害美国商业利益为由，提议对中国、欧盟、新加坡、印度尼西亚、马来西亚、越南、日本等14个经济体加征关税。公开听证会将在明年1月25日举行。 美国关税政策促使各个经济体重新审视同美国的经贸关系，并调整各自的贸易策略，全球贸易格局正逐渐改变。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F27%2F000_88nv99e.jpg%3Fitok%3DfXO04x6q&q=75"></div><p align="center"><em>美最高法院裁定 特朗普全球关税违法</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F21%2F1771671021-image.jpg%3Fitok%3DUWJ4f-jD&q=75"></div><p align="center"><em>最高法院裁定关税违宪 特朗普签署行政令向所有进口商品征收10%关税</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F21%2Fsupreme_court.png%3Fitok%3DOaLln2xZ&q=75"></div><p align="center"><em>法院裁定特朗普关税违法 分析：对全球经济或无直接缓解作用</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F20%2Fistock-2211925478.jpg%3Fitok%3Dbt9PbUN3&q=75"></div><p align="center"><em>美国拟对新加坡等14个贸易伙伴加征关税 中国大陆税率或最高</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_iran_war.jpg%3Fitok%3DgB5wiBeJ&q=75"></div>
-
-美国和以色列对伊朗发动大规模军事打击，伊朗最高领袖哈梅内伊也在战事中身亡。（图：法新社、路透社）
-
-美国和以色列对伊朗发动大规模军事打击，伊朗随后展开反击，伊朗最高领袖哈梅内伊也在战事中身亡。
-
-美军封锁伊朗港口，伊朗则限制霍尔木兹海峡航运。战火蔓延到中东其他国家，亲伊朗的也门胡塞武装组织与沙特阿拉伯在红海沿岸爆发冲突。
-
-霍尔木兹海峡和红海两条国际能源运输要道受威胁，加剧全球能源供应的不确定性，导致国际油价波动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F28%2F2026-02-28_15h15_11.png%3Fitok%3D1oSVCpFe&q=75"></div><p align="center"><em>以色列宣布对伊朗发动导弹攻击 美国官员：以美协调打击行动</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F17%2F2025-06-17_22h44_19.png%3Fitok%3DO4Smi2Gc&q=75"></div><p align="center"><em>哈梅内伊遇袭身亡 美以被指意图促伊朗政权“内爆”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F31%2F000_a2ag49g.jpg%3Fitok%3Df0fNbhRr&q=75"></div><p align="center"><em>胡塞武装参战推高中东风险 国际油价应声上涨</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F26%2F2026-07-26_15h41_54.png%3Fitok%3DImhwPIfK&q=75"></div><p align="center"><em>胡塞武装袭击沙特红海石油设施 中东冲突进一步扩大</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_spain_world_cup.jpg%3Fitok%3DkyOjp4fT&q=75"></div>
-
-西班牙以1比0击败上届冠军阿根廷，时隔16年再度捧起大力神杯。（图：法新社）
-
-2026年 世界杯 首次由美国、加拿大和墨西哥三国联合主办，参赛球队也从32支增加到48支，让更多国家和地区有机会登上世界足坛的最高舞台。
-
-西班牙在决赛中经过加时赛，以1比0击败上届冠军阿根廷，时隔16年再度捧起大力神杯。
-
-西班牙队在整届赛事仅失一球，成为世界杯史上失球最少的夺冠球队。法国队长姆巴佩则以十个进球，力压攻入八球的阿根廷球王梅西，穿走金靴。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2F000_b6t99lb.jpg%3Fitok%3DQXOsmM6u&q=70"></div><p align="center"><em>烟火与歌声点亮阿兹特克体育场 世界杯正式揭幕</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F20%2F063_2286809846.jpg%3Fitok%3DfxJYbr7q&q=75"></div><p align="center"><em>加时绝杀阿根廷 西班牙时隔16年重夺世界杯冠军</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F20%2F2026-07-20t000626z_1032470865_rc2ahmag26wi_rtrmadp_3_soccer-worldcup-esp-arg.jpg%3Fitok%3D4UBT0nIA&q=75"></div><p align="center"><em>梅西颁奖礼落泪 阿根廷零射门创尴尬纪录</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F23%2Fdream_team_hero_image_0.jpg%3Fitok%3DW0Sop5hc&q=75"></div><p align="center"><em>世界杯最佳阵容出炉 佛得角门将成最大惊喜</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_nepal_flood.jpg%3Fitok%3Dyj0FW8Qw&q=75"></div>
-
-尼泊尔和中国西藏边界8月26日发生特大泥石流，造成严重人员伤亡。（图：路透社）
-
-尼泊尔和中国西藏边界8月26日发生特大泥石流，造成严重人员伤亡。尼泊尔政府过后在12月，宣告共4568人遇难。
-
-研究人员指出，气温上升不仅导致冰川持续变薄，也促使喜马拉雅山区岩体深处的冰和永久冻土融化，增加山坡失稳风险。全球气候变化的影响日益加剧，凸显各国迫切需要采取行动，加快落实《巴黎协定》下的减排承诺，同时加强应对气候变化的能力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F26%2Fmingpao_tibet_flood.jpg%3Fitok%3DmaK2PzXb&q=75"></div><p align="center"><em>尼泊尔洪灾酿22死 逾380人失联多数为外国人</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F27%2F000_c6la4bu.jpg%3Fitok%3D7U8dhmZj&q=75"></div><p align="center"><em>尼泊尔洪灾九名新加坡人失踪 警方：身份仍在确认</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F30%2Fnepal-death-toll-.jpg%3Fitok%3DnEPMN7Zl&q=75"></div><p align="center"><em>不只是冰川融化 科学家指山体“解冻”加剧崩塌风险</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_153311.png%3Fitok%3Du_rpUvF1&q=75"></div><p align="center"><em>尼泊尔洪灾再有541名失踪者宣告死亡 灾难死亡人数增至4568人</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_indo_haze.jpg%3Fitok%3DQiPuh8nl&q=75"></div>
-
-印度尼西亚经历11年来最严重的林火季，跨境烟霾影响广泛，导致新马多地的空气质量陷入不健康水平。（图：路透社）
-
-印度尼西亚经历11年来最严重的林火季，跨境烟霾影响广泛，导致新马多地的空气质量陷入不健康水平，呼吸道疾病病例也有所增加。区域多地学校停课，商业活动和出行受阻，造成经济损失。
-
-亚细安成员国应对跨境污染的合作机制再次受到考验。新加坡和印尼为此宣布成立联合工作小组，加强对涉事企业的调查。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F26%2Findonesia.jpg%3Fitok%3DE0ijTdcy&q=75"></div><p align="center"><em>印尼林火引发跨境烟霾 新马加强防范应对</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F21%2Fwmremove-transformed.jpg%3Fitok%3DFRG7tZC2&q=75"></div><p align="center"><em>烟霾仍严重相关病例增 柔州学府再停课五天</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F31%2Fscreenshot_2026-08-31_173245.png%3Fitok%3DNkIpbKrq&q=75"></div><p align="center"><em>亚细安气候监测机构对区域南部发出最高级别警报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F15%2F20261115_prabowo_subianto.jpg%3Fitok%3DvRWACIn5&q=75"></div><p align="center"><em>印尼林火烟霾波及新马 普拉博沃向两国道歉</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_trump.jpg%3Fitok%3Dnz4asJ4A&q=75"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
-
-民主党在美国中期选举中实现大翻盘，从共和党手中夺回国会参众两院的控制权。总统特朗普承认伊朗战争对共和党的表现有一定影响。
-
-国会控制权变化意味着特朗普政府未来两年的施政可能面对更大制约，在财政拨款和联邦要职的人事任命等事项都可能受阻。不过特朗普仍可动用否决权，并在贸易、外交政策等方面掌握广泛的行政权力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F30%2F2026-10-28t155338z_471645677_rc2zboa6dy3a_rtrmadp_3_usa-dailylife.jpg%3Fitok%3DFJdvQ1oo&q=75"></div><p align="center"><em>美国民主党中期选举大翻盘 参众两院双双易主</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F20261104_6_future_senators_and_governors.jpg%3Fitok%3Dfg1FrNcG&q=75"></div><p align="center"><em>从州长到参议员 美国政坛涌现多个历史性“第一”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F12%2Fscreenshot_2026-11-12_111741.png%3Fitok%3Dz0TPW5cc&q=75"></div><p align="center"><em>美国中期选举再爆冷 民主党险胜夺密西西比州参议员议席</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F000_d6d69nq.jpg%3Fitok%3DOZ4rh__i&q=75"></div><p align="center"><em>参众两院全线失守 特朗普未来两年施政何去何从？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_nvidia.jpg%3Fitok%3DnSlt1nMX&q=75"></div><p align="center"><em>英伟达。（图：路透社）</em></p>
-
-英伟达总裁黄仁勋卷入婚外情风波，女方被指同中国情报部门有联系，引发有关英伟达公司治理、先进晶片对华出口及美国国家安全的担忧；中国否认间谍论。
-
-美国随后宣布收紧先进人工智能晶片出口管制，向新加坡、马来西亚、印度尼西亚、泰国和巴西出口、再出口或在境内转移先进半导体都必须取得许可证，美方认为这五个国家存在较高的违规转运风险。新加坡国务资政尚穆根强调我国拥有主权，不会执行其他国家的规定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_9.10.08_am.jpeg%3Fitok%3DVQ9r_wfi&q=75"></div><p align="center"><em>【一文看懂】黄仁勋承认婚外情 为何卷入情报疑云？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2Fscreenshot_2026-11-11_063433.png%3Fitok%3DzsHkqygI&q=75"></div><p align="center"><em>美媒：黄乐促成至少75亿美元晶片输出到中国</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F18%2F2026-07-16t114207z_1323713917_rc2yemax7g85_rtrmadp_3_nvidia-japan.jpg%3Fitok%3DuXMttlOL&q=75"></div><p align="center"><em>黄仁勋婚外情风波 英伟达盘前股价一度下跌逾6%</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F10%2Fscreenshot_2026-06-10_142833.png%3Fitok%3DaQNxc_7v&q=75"></div><p align="center"><em>美出台新规 阻中国经第三方获先进晶片</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_trump_xi_putin.jpg%3Fitok%3D31QUTs7g&q=75"></div>
-
-特朗普、习近平和普京进行三方会谈。（图：路透社）
-
-中国国家主席习近平、美国总统特朗普和俄罗斯总统普京，2026年11月19日在中国深圳举行历史性三方会晤。三方在和平宣言中承诺推动联合国改革，以便更有效应对全球挑战，并计划增加精炼石油产品的生产和供应。三国也将就减少核风险、防止核扩散进行对话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2Fweie.jpg%3Fitok%3DhsXx3CX7&q=75"></div><p align="center"><em>中美俄领导人深圳举行历史性三方会谈</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2F000_d7y469z.jpg%3Fitok%3D04lD8tII&q=75"></div><p align="center"><em>中美俄领导人三方会谈 历时约1个半小时后结束</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2Fscreenshot_2026-11-19_190707.png%3Fitok%3D0ptk1ipa&q=75"></div><p align="center"><em>中美俄元首发表和平宣言 同意就减少核风险与防扩散展开对话</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F17%2Fscreenshot_2026-11-17_200617.png%3Fitok%3D10zKpKM9&q=75"></div><p align="center"><em>【一文看懂】中美俄领袖首次三方会晤 五大看点有哪些？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_anwar_and_zahid.png%3Fitok%3DifLys8Rn&q=75"></div>
-
-安华（图左）和阿末扎希（图右）。（图：CNA）
-
-马来西亚今年陆续举行多场州选，重塑各州政治版图，也牵动中央政局。国阵12月一度宣布退出团结政府，国家元首随后谕令正副部长留任，国阵主席阿末扎希也宣布继续担任副首相。阿末扎希透露，国家元首谕令最迟于明年6月举行全国大选，巫统将遵从谕令。
-
-標籤：2026年十大新闻、2026 Top Ten News、马杜罗、Nicolás Maduro、特朗普、加征关税、伊朗遇袭、2026世界杯、尼泊尔洪灾、烟霾卷土重来
-
-
----
-### 联合国安理会将召开紧急会议 商讨美国对古巴动武课题
-
-*2026-12-29 07:33｜8world*
-
-联合国安全理事会今天（29日）将召开紧急会议，商讨美国对古巴发动袭击的课题。联合国安理会轮值主席国利比亚宣布，安理会是应俄罗斯和中国的要求，定格林威治标准时间下午3点，也就是新加坡时间晚上11点举行。较早前，古巴常驻联合国代表古斯曼（Ernesto Soberon Guzman）也促请安理会和联合国大会就美国对古巴发动袭击召开紧急会议。古斯曼吁请联合国履行维护国际和平及安全的职责，不能任由美国袭击一个爱好和平、没有对任何国家构成威胁的小邻国，而不受惩罚。他也说，如果包括安理会常任和非常任理事国在馁的主权和独立国家，不采取鉴定果断的行动，捍卫一个会员国享有和平的权利，古巴人民目前所遭受的各层面侵略就会如美国所预期的，达到破坏性效果。另外，联合国秘书长古特雷斯也谴责美国的做法，指美国违反国际法。他指出，《联合国宪章》禁止以武力侵犯或武力威胁任何国家的领土完整或政治独立。他呼吁各方保持最大限度的克制，避免局势进一步升级，并敦促美国和古巴通过对话，以和平方式解决分歧。
-
-摘要：联合国安理会29日将召开紧急会议，商讨美国对古巴发动袭击。
-
-会议应俄罗斯和中国要求召开；古巴也促请安理会和联合国大会采取行动。
-
-联合国秘书长古特雷斯谴责美国违反国际法，呼吁各方克制并通过对话和平解决分歧。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F2026-12-28t222911z_1943140086_rc2ahpaf013h_rtrmadp_5_cuba-crisis-usa.jpg%3Fitok%3DBgYp38EJ&q=75"></div><p align="center"><em>古巴。（图：路透社）</em></p>
-
-联合国安全理事会今天（29日）将召开紧急会议，商讨美国对古巴发动袭击的课题。
-
-联合国安理会轮值主席国利比亚宣布，安理会是应俄罗斯和中国的要求，定格林威治标准时间下午3点，也就是新加坡时间晚上11点举行。
-
-较早前，古巴常驻联合国代表古斯曼（Ernesto Soberon Guzman）也促请安理会和联合国大会就美国对古巴发动袭击召开紧急会议。
-
-古斯曼吁请联合国履行维护国际和平及安全的职责，不能任由美国袭击一个爱好和平、没有对任何国家构成威胁的小邻国，而不受惩罚。
-
-他也说，如果包括安理会常任和非常任理事国在馁的主权和独立国家，不采取鉴定果断的行动，捍卫一个会员国享有和平的权利，古巴人民目前所遭受的各层面侵略就会如美国所预期的，达到破坏性效果。
-
-另外，联合国秘书长古特雷斯也谴责美国的做法，指美国违反国际法。
-
-他指出，《联合国宪章》禁止以武力侵犯或武力威胁任何国家的领土完整或政治独立。
-
-他呼吁各方保持最大限度的克制，避免局势进一步升级，并敦促美国和古巴通过对话，以和平方式解决分歧。
-
-標籤：联合国、United Nations、美国对古巴动武、US Strikes On Cuba
-
-
----
 ### 渣打银行数码服务一个月内第二次中断 金管局：正同银行紧密联系查明原因
 
 *2026-12-29 07:23｜8world*
@@ -481,78 +517,6 @@
 这是本地渣打银行不到一个月内第二次发生数码银行服务中断事故。
 
 標籤：新加坡渣打银行、数码服务中断、服务中断、新加坡金融管理局
-
-
----
-### 欧洲多国爆发抗议活动 反对美国对古巴发动军事行动
-
-*2026-12-29 07:15｜8world*
-
-欧洲多个国家爆发抗议活动，数以千计的民众走上街头，反对美国对古巴发动军事行动。在法国，数百人聚集在首都巴黎的共和国广场，有示威者焚烧美国国旗。雷恩（Rennes）和图卢兹（Toulouse）也有民众举行小规模示威活动。德国首都柏林则有示威者聚集在美国大使馆外。在意大利首都罗马，也有超过1000人在美国大使馆外示威。希腊首都雅典和第二大城市塞萨洛尼基（Thessaloniki）分别有大约1500人参与示威。西班牙首都马德里也有约400人聚集在外交部外。英国伦敦也有民众走上街头抗议。
-
-摘要：欧洲多国爆发抗议，数以千计民众反对美国对古巴发动军事行动。
-
-法国巴黎、雷恩和图卢兹有示威；巴黎有示威者焚烧美国国旗。
-
-德国、意大利、希腊、西班牙和英国也出现示威，多个地点集中在美国使馆或政府机构外。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F2026-12-28t192715z_362822945_rc25hpa3v69f_rtrmadp_5_cuba-crisis-usa-spain-protest.jpg%3Fitok%3DD-sYzMXu&q=75"></div>
-
-西班牙首都马德里民众抗议美国对古巴发动军事行动。（图：路透社）
-
-欧洲多个国家爆发抗议活动，数以千计的民众走上街头，反对美国对古巴发动军事行动。
-
-在法国，数百人聚集在首都巴黎的共和国广场，有示威者焚烧美国国旗。雷恩（Rennes）和图卢兹（Toulouse）也有民众举行小规模示威活动。
-
-德国首都柏林则有示威者聚集在美国大使馆外。
-
-在意大利首都罗马，也有超过1000人在美国大使馆外示威。
-
-希腊首都雅典和第二大城市塞萨洛尼基（Thessaloniki）分别有大约1500人参与示威。
-
-西班牙首都马德里也有约400人聚集在外交部外。
-
-標籤：美国对古巴动武、US Strikes On Cuba、古巴、Cuba
-
-
----
-### 普京承认俄军巡航导因技术故障弹闯入芬兰领空
-
-*2026-12-29 06:41｜8world*
-
-俄罗斯总统普京承认俄军一枚巡航导弹上星期闯入芬兰领空，并将事件归咎于技术故障。芬兰空军上星期三（24日）)出动战机，击落闯入领空的不明飞行物。芬兰当局过后证实，被击落的飞行物是一枚载有炸药的俄罗斯巡航导弹。普京昨天（28日）就此事同芬兰总统斯图布（Alexander Stubb）通电话，历时约45分钟。普京告诉记者，他已向斯图布解释这起事件纯属意外，并非蓄意。导弹因技术故障，偏离既定飞行路线。俄军曾下令在导弹仍处于俄罗斯领空时将它击落，但最终未能成功。普京表示，俄方正展开全面调查，并将竭尽所能，防止类似事件再次发生。斯图布则表示，普京已向芬兰道歉。他也告诉普京，芬兰将很快决定将采取哪些进一步的措施，包括本国的应对行动，以及同欧洲联盟和北大西洋公约组织盟友共同采取的措施。
-
-摘要：普京承认俄军一枚巡航导弹24日闯入芬兰领空，称事件由技术故障造成，并非蓄意。
-
-芬兰空军当天击落不明飞行物，过后证实是载有炸药的俄罗斯巡航导弹。
-
-普京已向芬兰总统斯图布道歉并称俄方将调查；芬兰将决定后续应对，并同欧盟和北约盟友协调。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F29%2Fw-1.jpg%3Fitok%3DKwEFti46&q=75"></div>
-
-俄罗斯总统普京。（图：路透社/Gavriil Grigorov）
-
-俄罗斯总统普京承认俄军一枚巡航导弹上星期闯入芬兰领空，并将事件归咎于技术故障。
-
-芬兰空军上星期三（24日）)出动战机，击落闯入领空的不明飞行物。，被击落的飞行物是一枚载有炸药的俄罗斯巡航导弹。
-
-普京昨天（28日）就此事同芬兰总统斯图布（Alexander Stubb）通电话，历时约45分钟。
-
-普京告诉记者，他已向斯图布解释这起事件纯属意外，并非蓄意。导弹因技术故障，偏离既定飞行路线。俄军曾下令在导弹仍处于俄罗斯领空时将它击落，但最终未能成功。
-
-普京表示，俄方正展开全面调查，并将竭尽所能，防止类似事件再次发生。
-
-斯图布则表示，普京已向芬兰道歉。他也告诉普京，芬兰将很快决定将采取哪些进一步的措施，包括本国的应对行动，以及同欧洲联盟和北大西洋公约组织盟友共同采取的措施。
-
-標籤：俄罗斯、普京、芬兰、Russia、Putin、Finland
 
 
 ---
@@ -950,38 +914,6 @@ Noelle早前被关在友诺士路边的铁笼里。（图：Facebook/Chained Dog
 
 
 ---
-### 开巴士连撞多车 男司机遗体预计明早运抵印度家乡
-
-*2026-12-28 19:16｜8world*
-
-摘要：巴士司机纳兰基利的遗体将空运至印度蒂鲁吉拉帕利机场，预计明天当地时间清晨6点左右运抵家乡。
-
-殡葬业者表示，遗体运返手续已全部办妥，预计在接下来的12到14个小时内将遗体送回家属身边。
-
-死者亲属昨天认领遗体，亲友也到殡仪馆作最后道别。遗体将按家属意愿运回家乡火化。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fb84d7c3a-e426-4601-bef5-89eb5ccb9507.jpg%3Fitok%3DY2IXjS6_&q=75"></div>
-
-在中央快速公路驾驶巴士连撞多辆车的40岁印度籍司机纳兰基利（Nalangilli Nagarajan），遗体预计明天（29日）早上运抵印度南部的家乡，并按照家属的意愿在当地火化。
-
-据了解，纳兰基利的遗体将空运至印度泰米尔纳德邦的蒂鲁吉拉帕利（Tiruchirappalli）机场，随后运往纳兰基利的家乡东蓬纳普尔村（Ponnapur East），预计当地时间清晨6点左右抵达。
-
-一名负责处理死者身后事的殡葬公司员工今天（28日）受访时说，正以最快、最有效率的方式处理遗体运返事宜。
-
-“所有手续都已办妥，他即将被送返。目前一切都已安排妥当，他正被送往机场，准备启程回国。”
-
-《8视界新闻网》 早前报道 ，纳兰基利的一名亲属昨天（27日）到卫生科学局停尸间认领遗体。死者的亲友当天下午也陆续到芽笼峇鲁的殡仪馆，向他作最后道别。
-
-纳兰基利上星期三（23日）晚上驾驶私人巴士 在中央快速公路连撞多辆车 ，随后被警方开枪击中，送院后不治。根据警方初步调查，事件造成45辆车受损、21人受伤送院
-
-標籤：CTE巴士撞多车、中央快速公路、巴士司机、遗体
-
-
----
 ### 穿短裤上课遭提醒 疑似外籍交换生反呛马国讲师
 
 *2026-12-28 23:29｜8world*
@@ -1268,59 +1200,271 @@ Noelle早前被关在友诺士路边的铁笼里。（图：Facebook/Chained Dog
 
 
 ---
-### 马国拟为每日往返新柔通勤的马国人 推出RTS月票
+### 回顾2026年：从战争到权力更迭 一览全球十大要闻
 
-*2026-12-28 14:54｜8world*
+*2026-12-27 10:40｜潘晓君*
 
-摘要：马来西亚政府考虑为每天搭新柔地铁往返新山和新加坡工作的马国民众推出月票，减轻交通费负担。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_2026_top_10_intl_news.gif%3Fitok%3DzqIE_rv5&q=5"></div>
 
-交通部将向内阁提呈建议，回应公众对新柔地铁近期公布票价的意见。
+《8视界新闻网》梳理2026年十大国际新闻，回顾这一年影响世界局势的重要事件。（图：路透社、法新社、CNA）
 
-月票详情须经内阁讨论批准；票价由马新合资营运公司制定，并须兼顾双边协议和长期财务可持续性。
+2026年，世界在冲突、选举与权力更迭中前行。战争牵动能源与人身安全，关税重塑全球贸易关系，美国国会控制权易手，多场重大选举和领导人会晤也改变国际政治走向。与此同时，天灾和区域危机持续冲击民生。恰逢年末，《8视界新闻网》梳理2026年十大国际新闻，回顾这一年影响世界局势的重要事件。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_maduro_apprehended.jpg%3Fitok%3DWTJpbxB5&q=75"></div>
+
+美国今年1月抓捕委内瑞拉总统马杜罗和妻子，并将两人押往美国。（图：路透社）
+
+美国今年1月抓捕委内瑞拉总统马杜罗和妻子，并将两人押往美国，对马杜罗夫妇提出毒品与恐怖主义相关指控。美国总统特朗普过后宣布，美国同委内瑞拉达成协议，取得当地超过650亿桶已探明石油储量的多数控制权。 事件引起国际关注，这场行动所引发的讨论不仅限于马杜罗个人命运，更涉及国家主权、国际法以及军事干预合法性等问题，使事件成为今年国际政治受关注的议题之一。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F03%2F2024-09-02t174203z_3_lynxmpek810jb_rtroptp_4_venezuela-election-government-march.jpg%3Fitok%3DmfTRTRyZ&q=75"></div><p align="center"><em>特朗普：委内瑞拉总统马杜罗和妻子已被抓捕</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F03%2F2026-01-03t070604z_184923052_rc2jtia150uh_rtrmadp_3_usa-venezuela-explosions.jpg%3Fitok%3DCBrt8R_q&q=75"></div><p align="center"><em>美国突袭委内瑞拉 多国发出强烈谴责或关注</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F03%2F000_89hg2wu_0.jpg%3Fitok%3D34FuJEar&q=70"></div><p align="center"><em>美国对马杜罗夫妇提出毒品与恐怖主义相关指控</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F29%2Fus.jpg%3Fitok%3DFOt6oI7T&q=75"></div><p align="center"><em>特朗普称美委达成石油协议 美将控制650亿桶石油储量</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_trump_tariffs.jpg%3Fitok%3DFKcqtPlj&q=75"></div>
+
+美国政府对多个国家加征关税。（图：路透社）
+
+美国最高法院2月裁定总统特朗普大规模加征关税的做法违法。不过，特朗普政府随后援引其他法律继续加征关税，并在11月以制造业产能过剩、损害美国商业利益为由，提议对中国、欧盟、新加坡、印度尼西亚、马来西亚、越南、日本等14个经济体加征关税。公开听证会将在明年1月25日举行。 美国关税政策促使各个经济体重新审视同美国的经贸关系，并调整各自的贸易策略，全球贸易格局正逐渐改变。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F27%2F000_88nv99e.jpg%3Fitok%3DfXO04x6q&q=75"></div><p align="center"><em>美最高法院裁定 特朗普全球关税违法</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F21%2F1771671021-image.jpg%3Fitok%3DUWJ4f-jD&q=75"></div><p align="center"><em>最高法院裁定关税违宪 特朗普签署行政令向所有进口商品征收10%关税</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F21%2Fsupreme_court.png%3Fitok%3DOaLln2xZ&q=75"></div><p align="center"><em>法院裁定特朗普关税违法 分析：对全球经济或无直接缓解作用</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F20%2Fistock-2211925478.jpg%3Fitok%3Dbt9PbUN3&q=75"></div><p align="center"><em>美国拟对新加坡等14个贸易伙伴加征关税 中国大陆税率或最高</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_iran_war.jpg%3Fitok%3DgB5wiBeJ&q=75"></div>
+
+美国和以色列对伊朗发动大规模军事打击，伊朗最高领袖哈梅内伊也在战事中身亡。（图：法新社、路透社）
+
+美国和以色列对伊朗发动大规模军事打击，伊朗随后展开反击，伊朗最高领袖哈梅内伊也在战事中身亡。
+
+美军封锁伊朗港口，伊朗则限制霍尔木兹海峡航运。战火蔓延到中东其他国家，亲伊朗的也门胡塞武装组织与沙特阿拉伯在红海沿岸爆发冲突。
+
+霍尔木兹海峡和红海两条国际能源运输要道受威胁，加剧全球能源供应的不确定性，导致国际油价波动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F28%2F2026-02-28_15h15_11.png%3Fitok%3D1oSVCpFe&q=75"></div><p align="center"><em>以色列宣布对伊朗发动导弹攻击 美国官员：以美协调打击行动</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F17%2F2025-06-17_22h44_19.png%3Fitok%3DO4Smi2Gc&q=75"></div><p align="center"><em>哈梅内伊遇袭身亡 美以被指意图促伊朗政权“内爆”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F31%2F000_a2ag49g.jpg%3Fitok%3Df0fNbhRr&q=75"></div><p align="center"><em>胡塞武装参战推高中东风险 国际油价应声上涨</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F26%2F2026-07-26_15h41_54.png%3Fitok%3DImhwPIfK&q=75"></div><p align="center"><em>胡塞武装袭击沙特红海石油设施 中东冲突进一步扩大</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_spain_world_cup.jpg%3Fitok%3DkyOjp4fT&q=75"></div>
+
+西班牙以1比0击败上届冠军阿根廷，时隔16年再度捧起大力神杯。（图：法新社）
+
+2026年 世界杯 首次由美国、加拿大和墨西哥三国联合主办，参赛球队也从32支增加到48支，让更多国家和地区有机会登上世界足坛的最高舞台。
+
+西班牙在决赛中经过加时赛，以1比0击败上届冠军阿根廷，时隔16年再度捧起大力神杯。
+
+西班牙队在整届赛事仅失一球，成为世界杯史上失球最少的夺冠球队。法国队长姆巴佩则以十个进球，力压攻入八球的阿根廷球王梅西，穿走金靴。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2F000_b6t99lb.jpg%3Fitok%3DQXOsmM6u&q=70"></div><p align="center"><em>烟火与歌声点亮阿兹特克体育场 世界杯正式揭幕</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F20%2F063_2286809846.jpg%3Fitok%3DfxJYbr7q&q=75"></div><p align="center"><em>加时绝杀阿根廷 西班牙时隔16年重夺世界杯冠军</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F20%2F2026-07-20t000626z_1032470865_rc2ahmag26wi_rtrmadp_3_soccer-worldcup-esp-arg.jpg%3Fitok%3D4UBT0nIA&q=75"></div><p align="center"><em>梅西颁奖礼落泪 阿根廷零射门创尴尬纪录</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F23%2Fdream_team_hero_image_0.jpg%3Fitok%3DW0Sop5hc&q=75"></div><p align="center"><em>世界杯最佳阵容出炉 佛得角门将成最大惊喜</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_nepal_flood.jpg%3Fitok%3Dyj0FW8Qw&q=75"></div>
+
+尼泊尔和中国西藏边界8月26日发生特大泥石流，造成严重人员伤亡。（图：路透社）
+
+尼泊尔和中国西藏边界8月26日发生特大泥石流，造成严重人员伤亡。尼泊尔政府过后在12月，宣告共4568人遇难。
+
+研究人员指出，气温上升不仅导致冰川持续变薄，也促使喜马拉雅山区岩体深处的冰和永久冻土融化，增加山坡失稳风险。全球气候变化的影响日益加剧，凸显各国迫切需要采取行动，加快落实《巴黎协定》下的减排承诺，同时加强应对气候变化的能力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F26%2Fmingpao_tibet_flood.jpg%3Fitok%3DmaK2PzXb&q=75"></div><p align="center"><em>尼泊尔洪灾酿22死 逾380人失联多数为外国人</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F27%2F000_c6la4bu.jpg%3Fitok%3D7U8dhmZj&q=75"></div><p align="center"><em>尼泊尔洪灾九名新加坡人失踪 警方：身份仍在确认</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F30%2Fnepal-death-toll-.jpg%3Fitok%3DnEPMN7Zl&q=75"></div><p align="center"><em>不只是冰川融化 科学家指山体“解冻”加剧崩塌风险</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_153311.png%3Fitok%3Du_rpUvF1&q=75"></div><p align="center"><em>尼泊尔洪灾再有541名失踪者宣告死亡 灾难死亡人数增至4568人</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_indo_haze.jpg%3Fitok%3DQiPuh8nl&q=75"></div>
+
+印度尼西亚经历11年来最严重的林火季，跨境烟霾影响广泛，导致新马多地的空气质量陷入不健康水平。（图：路透社）
+
+印度尼西亚经历11年来最严重的林火季，跨境烟霾影响广泛，导致新马多地的空气质量陷入不健康水平，呼吸道疾病病例也有所增加。区域多地学校停课，商业活动和出行受阻，造成经济损失。
+
+亚细安成员国应对跨境污染的合作机制再次受到考验。新加坡和印尼为此宣布成立联合工作小组，加强对涉事企业的调查。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F26%2Findonesia.jpg%3Fitok%3DE0ijTdcy&q=75"></div><p align="center"><em>印尼林火引发跨境烟霾 新马加强防范应对</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F21%2Fwmremove-transformed.jpg%3Fitok%3DFRG7tZC2&q=75"></div><p align="center"><em>烟霾仍严重相关病例增 柔州学府再停课五天</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F31%2Fscreenshot_2026-08-31_173245.png%3Fitok%3DNkIpbKrq&q=75"></div><p align="center"><em>亚细安气候监测机构对区域南部发出最高级别警报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F15%2F20261115_prabowo_subianto.jpg%3Fitok%3DvRWACIn5&q=75"></div><p align="center"><em>印尼林火烟霾波及新马 普拉博沃向两国道歉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_trump.jpg%3Fitok%3Dnz4asJ4A&q=75"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
+
+民主党在美国中期选举中实现大翻盘，从共和党手中夺回国会参众两院的控制权。总统特朗普承认伊朗战争对共和党的表现有一定影响。
+
+国会控制权变化意味着特朗普政府未来两年的施政可能面对更大制约，在财政拨款和联邦要职的人事任命等事项都可能受阻。不过特朗普仍可动用否决权，并在贸易、外交政策等方面掌握广泛的行政权力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F30%2F2026-10-28t155338z_471645677_rc2zboa6dy3a_rtrmadp_3_usa-dailylife.jpg%3Fitok%3DFJdvQ1oo&q=75"></div><p align="center"><em>美国民主党中期选举大翻盘 参众两院双双易主</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F20261104_6_future_senators_and_governors.jpg%3Fitok%3Dfg1FrNcG&q=75"></div><p align="center"><em>从州长到参议员 美国政坛涌现多个历史性“第一”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F12%2Fscreenshot_2026-11-12_111741.png%3Fitok%3Dz0TPW5cc&q=75"></div><p align="center"><em>美国中期选举再爆冷 民主党险胜夺密西西比州参议员议席</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F000_d6d69nq.jpg%3Fitok%3DOZ4rh__i&q=75"></div><p align="center"><em>参众两院全线失守 特朗普未来两年施政何去何从？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_nvidia.jpg%3Fitok%3DnSlt1nMX&q=75"></div><p align="center"><em>英伟达。（图：路透社）</em></p>
+
+英伟达总裁黄仁勋卷入婚外情风波，女方被指同中国情报部门有联系，引发有关英伟达公司治理、先进晶片对华出口及美国国家安全的担忧；中国否认间谍论。
+
+美国随后宣布收紧先进人工智能晶片出口管制，向新加坡、马来西亚、印度尼西亚、泰国和巴西出口、再出口或在境内转移先进半导体都必须取得许可证，美方认为这五个国家存在较高的违规转运风险。新加坡国务资政尚穆根强调我国拥有主权，不会执行其他国家的规定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_9.10.08_am.jpeg%3Fitok%3DVQ9r_wfi&q=75"></div><p align="center"><em>【一文看懂】黄仁勋承认婚外情 为何卷入情报疑云？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2Fscreenshot_2026-11-11_063433.png%3Fitok%3DzsHkqygI&q=75"></div><p align="center"><em>美媒：黄乐促成至少75亿美元晶片输出到中国</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F18%2F2026-07-16t114207z_1323713917_rc2yemax7g85_rtrmadp_3_nvidia-japan.jpg%3Fitok%3DuXMttlOL&q=75"></div><p align="center"><em>黄仁勋婚外情风波 英伟达盘前股价一度下跌逾6%</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F10%2Fscreenshot_2026-06-10_142833.png%3Fitok%3DaQNxc_7v&q=75"></div><p align="center"><em>美出台新规 阻中国经第三方获先进晶片</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_trump_xi_putin.jpg%3Fitok%3D31QUTs7g&q=75"></div>
+
+特朗普、习近平和普京进行三方会谈。（图：路透社）
+
+中国国家主席习近平、美国总统特朗普和俄罗斯总统普京，2026年11月19日在中国深圳举行历史性三方会晤。三方在和平宣言中承诺推动联合国改革，以便更有效应对全球挑战，并计划增加精炼石油产品的生产和供应。三国也将就减少核风险、防止核扩散进行对话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2Fweie.jpg%3Fitok%3DhsXx3CX7&q=75"></div><p align="center"><em>中美俄领导人深圳举行历史性三方会谈</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2F000_d7y469z.jpg%3Fitok%3D04lD8tII&q=75"></div><p align="center"><em>中美俄领导人三方会谈 历时约1个半小时后结束</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2Fscreenshot_2026-11-19_190707.png%3Fitok%3D0ptk1ipa&q=75"></div><p align="center"><em>中美俄元首发表和平宣言 同意就减少核风险与防扩散展开对话</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F17%2Fscreenshot_2026-11-17_200617.png%3Fitok%3D10zKpKM9&q=75"></div><p align="center"><em>【一文看懂】中美俄领袖首次三方会晤 五大看点有哪些？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_anwar_and_zahid.png%3Fitok%3DifLys8Rn&q=75"></div>
+
+安华（图左）和阿末扎希（图右）。（图：CNA）
+
+马来西亚今年陆续举行多场州选，重塑各州政治版图，也牵动中央政局。国阵12月一度宣布退出团结政府，国家元首随后谕令正副部长留任，国阵主席阿末扎希也宣布继续担任副首相。阿末扎希透露，国家元首谕令最迟于明年6月举行全国大选，巫统将遵从谕令。
+
+標籤：2026年十大新闻、2026 Top Ten News、马杜罗、Nicolás Maduro、特朗普、加征关税、伊朗遇袭、2026世界杯、尼泊尔洪灾、烟霾卷土重来
+
+
+---
+### 联合国安理会将召开紧急会议 商讨美国对古巴动武课题
+
+*2026-12-29 07:33｜8world*
+
+联合国安全理事会今天（29日）将召开紧急会议，商讨美国对古巴发动袭击的课题。联合国安理会轮值主席国利比亚宣布，安理会是应俄罗斯和中国的要求，定格林威治标准时间下午3点，也就是新加坡时间晚上11点举行。较早前，古巴常驻联合国代表古斯曼（Ernesto Soberon Guzman）也促请安理会和联合国大会就美国对古巴发动袭击召开紧急会议。古斯曼吁请联合国履行维护国际和平及安全的职责，不能任由美国袭击一个爱好和平、没有对任何国家构成威胁的小邻国，而不受惩罚。他也说，如果包括安理会常任和非常任理事国在馁的主权和独立国家，不采取鉴定果断的行动，捍卫一个会员国享有和平的权利，古巴人民目前所遭受的各层面侵略就会如美国所预期的，达到破坏性效果。另外，联合国秘书长古特雷斯也谴责美国的做法，指美国违反国际法。他指出，《联合国宪章》禁止以武力侵犯或武力威胁任何国家的领土完整或政治独立。他呼吁各方保持最大限度的克制，避免局势进一步升级，并敦促美国和古巴通过对话，以和平方式解决分歧。
+
+摘要：联合国安理会29日将召开紧急会议，商讨美国对古巴发动袭击。
+
+会议应俄罗斯和中国要求召开；古巴也促请安理会和联合国大会采取行动。
+
+联合国秘书长古特雷斯谴责美国违反国际法，呼吁各方克制并通过对话和平解决分歧。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2Frts11.jpeg%3Fitok%3DskKn81xM&q=75"></div><p align="center"><em>（图：CNA/Lim Li Ting）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F2026-12-28t222911z_1943140086_rc2ahpaf013h_rtrmadp_5_cuba-crisis-usa.jpg%3Fitok%3DBgYp38EJ&q=75"></div><p align="center"><em>古巴。（图：路透社）</em></p>
 
-马来西亚政府正考虑为每天乘搭新柔地铁系统（RTS Link）往返新山和新加坡工作的马国民众推出月票，以减轻他们的交通费用负担。
+联合国安全理事会今天（29日）将召开紧急会议，商讨美国对古巴发动袭击的课题。
 
-据马来西亚《马来邮报》报道，马国交通部长陆兆福今天（28日）发表文告说，交通部正准备向内阁提呈相关建议，以回应公众对新柔地铁近期公布的票价所提出的意见。
+联合国安理会轮值主席国利比亚宣布，安理会是应俄罗斯和中国的要求，定格林威治标准时间下午3点，也就是新加坡时间晚上11点举行。
 
-他说，政府了解每天往返新山和新加坡工作的马国民众，对交通费用的担忧。
+较早前，古巴常驻联合国代表古斯曼（Ernesto Soberon Guzman）也促请安理会和联合国大会就美国对古巴发动袭击召开紧急会议。
 
-“交通部认识到，确保这项服务的票价合理，并让马国民众负担得起，是非常重要的。”
+古斯曼吁请联合国履行维护国际和平及安全的职责，不能任由美国袭击一个爱好和平、没有对任何国家构成威胁的小邻国，而不受惩罚。
 
-陆兆福表示，月票计划的具体详情，仍须经过内阁讨论和批准，之后才会进一步公布。
+他也说，如果包括安理会常任和非常任理事国在馁的主权和独立国家，不采取鉴定果断的行动，捍卫一个会员国享有和平的权利，古巴人民目前所遭受的各层面侵略就会如美国所预期的，达到破坏性效果。
 
-他也解释，新柔地铁的票价结构由马新双方共同成立的合资营运公司RTS Operations制定，并须遵守两国就项目签署的双边协议。
+另外，联合国秘书长古特雷斯也谴责美国的做法，指美国违反国际法。
 
-他说，指定票价时也必须考虑项目长期营运及财务方面的可持续性。
+他指出，《联合国宪章》禁止以武力侵犯或武力威胁任何国家的领土完整或政治独立。
 
-標籤：马来西亚、Malaysia、RTS Link、新柔地铁、新柔地铁系统
+他呼吁各方保持最大限度的克制，避免局势进一步升级，并敦促美国和古巴通过对话，以和平方式解决分歧。
+
+標籤：联合国、United Nations、美国对古巴动武、US Strikes On Cuba
 
 
 ---
-### 马国元首御准所有正副部长重返内阁 同意小幅改组
+### 欧洲多国爆发抗议活动 反对美国对古巴发动军事行动
 
-*2026-12-28 13:48｜8world*
+*2026-12-29 07:15｜8world*
 
-摘要：马来西亚国家元首苏丹依布拉欣御准所有正副部长重返内阁，并同意首相安华小幅改组内阁。
+欧洲多个国家爆发抗议活动，数以千计的民众走上街头，反对美国对古巴发动军事行动。在法国，数百人聚集在首都巴黎的共和国广场，有示威者焚烧美国国旗。雷恩（Rennes）和图卢兹（Toulouse）也有民众举行小规模示威活动。德国首都柏林则有示威者聚集在美国大使馆外。在意大利首都罗马，也有超过1000人在美国大使馆外示威。希腊首都雅典和第二大城市塞萨洛尼基（Thessaloniki）分别有大约1500人参与示威。西班牙首都马德里也有约400人聚集在外交部外。英国伦敦也有民众走上街头抗议。
 
-国家元首谕令联邦政府维持现状，直到首相在国会任期届满前建议解散国会。
+摘要：欧洲多国爆发抗议，数以千计民众反对美国对古巴发动军事行动。
 
-苏丹依布拉欣警告，今后不会理会政党政治游说，觐见安排仅限国家行政事务。
+法国巴黎、雷恩和图卢兹有示威；巴黎有示威者焚烧美国国旗。
+
+德国、意大利、希腊、西班牙和英国也出现示威，多个地点集中在美国使馆或政府机构外。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-马来西亚国家元首苏丹依布拉欣御准所有正副部长重返内阁履行职务，并同意首相安华提出的小幅内阁改组建议。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F2026-12-28t192715z_362822945_rc25hpa3v69f_rtrmadp_5_cuba-crisis-usa-spain-protest.jpg%3Fitok%3DD-sYzMXu&q=75"></div>
 
-马国媒体报道，国家王宫发文告说，苏丹依布拉欣在新山接见安华后，作出这项决定。国家元首也谕令，联邦政府维持现状，直到首相在国会任期届满前，提出解散国会的建议。与此同时，苏丹依布拉欣严厉警告，今后不会理会任何涉及政党政治事务的游说，觐见国家元首的安排也仅限于国家行政事务。他强调，各方应继续履行职责，以维护人民利益和国家稳定。
+西班牙首都马德里民众抗议美国对古巴发动军事行动。（图：路透社）
 
-標籤：马国国阵退出团结政府、Malaysia、马来西亚、安华、Anwar
+欧洲多个国家爆发抗议活动，数以千计的民众走上街头，反对美国对古巴发动军事行动。
+
+在法国，数百人聚集在首都巴黎的共和国广场，有示威者焚烧美国国旗。雷恩（Rennes）和图卢兹（Toulouse）也有民众举行小规模示威活动。
+
+德国首都柏林则有示威者聚集在美国大使馆外。
+
+在意大利首都罗马，也有超过1000人在美国大使馆外示威。
+
+希腊首都雅典和第二大城市塞萨洛尼基（Thessaloniki）分别有大约1500人参与示威。
+
+西班牙首都马德里也有约400人聚集在外交部外。
+
+標籤：美国对古巴动武、US Strikes On Cuba、古巴、Cuba
+
+
+---
+### 普京承认俄军巡航导因技术故障弹闯入芬兰领空
+
+*2026-12-29 06:41｜8world*
+
+俄罗斯总统普京承认俄军一枚巡航导弹上星期闯入芬兰领空，并将事件归咎于技术故障。芬兰空军上星期三（24日）)出动战机，击落闯入领空的不明飞行物。芬兰当局过后证实，被击落的飞行物是一枚载有炸药的俄罗斯巡航导弹。普京昨天（28日）就此事同芬兰总统斯图布（Alexander Stubb）通电话，历时约45分钟。普京告诉记者，他已向斯图布解释这起事件纯属意外，并非蓄意。导弹因技术故障，偏离既定飞行路线。俄军曾下令在导弹仍处于俄罗斯领空时将它击落，但最终未能成功。普京表示，俄方正展开全面调查，并将竭尽所能，防止类似事件再次发生。斯图布则表示，普京已向芬兰道歉。他也告诉普京，芬兰将很快决定将采取哪些进一步的措施，包括本国的应对行动，以及同欧洲联盟和北大西洋公约组织盟友共同采取的措施。
+
+摘要：普京承认俄军一枚巡航导弹24日闯入芬兰领空，称事件由技术故障造成，并非蓄意。
+
+芬兰空军当天击落不明飞行物，过后证实是载有炸药的俄罗斯巡航导弹。
+
+普京已向芬兰总统斯图布道歉并称俄方将调查；芬兰将决定后续应对，并同欧盟和北约盟友协调。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F29%2Fw-1.jpg%3Fitok%3DKwEFti46&q=75"></div>
+
+俄罗斯总统普京。（图：路透社/Gavriil Grigorov）
+
+俄罗斯总统普京承认俄军一枚巡航导弹上星期闯入芬兰领空，并将事件归咎于技术故障。
+
+芬兰空军上星期三（24日）)出动战机，击落闯入领空的不明飞行物。，被击落的飞行物是一枚载有炸药的俄罗斯巡航导弹。
+
+普京昨天（28日）就此事同芬兰总统斯图布（Alexander Stubb）通电话，历时约45分钟。
+
+普京告诉记者，他已向斯图布解释这起事件纯属意外，并非蓄意。导弹因技术故障，偏离既定飞行路线。俄军曾下令在导弹仍处于俄罗斯领空时将它击落，但最终未能成功。
+
+普京表示，俄方正展开全面调查，并将竭尽所能，防止类似事件再次发生。
+
+斯图布则表示，普京已向芬兰道歉。他也告诉普京，芬兰将很快决定将采取哪些进一步的措施，包括本国的应对行动，以及同欧洲联盟和北大西洋公约组织盟友共同采取的措施。
+
+標籤：俄罗斯、普京、芬兰、Russia、Putin、Finland
 
 
 ---
@@ -1367,74 +1511,6 @@ Noelle早前被关在友诺士路边的铁笼里。（图：Facebook/Chained Dog
 特朗普强调，美国的耐心是有限的，美方希望古巴成为一个开放、自由的国家，并愿意在短期内继续同古巴领导人对话，但之后将采取行动。
 
 標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、古巴、Cuba
-
-
----
-### 古巴宣布和美国断交
-
-*2026-12-28 22:12｜8world*
-
-摘要：美国对古巴发动军事打击后，古巴宣布同美国断绝外交关系。
-
-古巴外交部长说，古巴将要求美国外交人员限期撤离，并指美国违反国际法。
-
-古巴称武装部队已准备击退侵略，但会尽力避免军事局势升级。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2FW.jpg%3Fitok%3DyF4KKicn&q=75"></div>
-
-古巴外交部长罗德里格斯向媒体正式宣布和美国断绝外交关系。（图：路透社）
-
-美国对古巴发动军事打击后，古巴宣布和美国断绝外交关系，并表示古巴武装部队已做好准备，击退任何形式的侵略。
-
-英国广播公司BBC报道，古巴外交部长罗德里格斯（Bruno Rodríguez）在记者会上表示，袭击导致古巴和美国的外交关系破裂。古巴将设定期限，要求美国外交人员撤离古巴领土。
-
-罗德里格斯说，美国必须为违反国际法的行为作出交代，并承担责任。
-
-他指出，美国发动的军事打击规模有限，但毫无正当理由，所使用的借口更是虚假和带有诽谤性质的。
-
-他强调，古巴从未为了攻击美国而购买或研发任何进攻性武器，也不会放弃自卫的主权权利。
-
-罗德里格斯也指责美国政府试图将美国民众卷入另一场战争，造成人员伤亡。不过，古巴将尽一切可能避免军事局势升级。
-
-他指出，美方袭击的是首都哈瓦那一个人口稠密的地区，当地约有6000名居民，其中超过1000人是儿童和青少年。美方的军事行动危及这些居民的安全。
-
-罗德里格斯也提醒美国政府，国际法规定平民享有受保护的基本权利。
-
-標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、古巴、Cuba
-
-
----
-### 美国和欧洲禁止航空公司飞越古巴领空
-
-*2026-12-28 21:05｜8world*
-
-美国总统特朗普下令对古巴发动空袭后，美国和欧洲禁止各大航空公司飞越古巴领空。《法新社》报道，美国联邦航空管理局以“军事行动仍在进行”为由颁布禁令，禁令将持续到格林尼治标准时间晚上7点，也就是新加坡时间明天（29日）凌晨三点。欧洲联盟航空安全局则指出，鉴于当地部署了多种武器和防空系统，且可能动用这些武器和系统，因此禁令将持续到明年1月4日，除非当局提前重新评估。
-
-摘要：特朗普下令对古巴发动空袭后，美国和欧洲禁止主要航空公司飞越古巴领空。
-
-美国联邦航空管理局称“军事行动仍在进行”，禁令至新加坡时间29日凌晨3点。
-
-欧洲联盟航空安全局指当地部署多种武器和防空系统，禁令持续至明年1月4日，除非提前重评。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_210554.png%3Fitok%3DgmJ_Xa2i&q=75"></div>
-
-古巴哈瓦那何塞·马蒂国际机场。（图：法新社）
-
-美国总统特朗普下令对古巴发动空袭后，美国和欧洲禁止各大航空公司飞越古巴领空。
-
-《法新社》报道，美国联邦航空管理局以“军事行动仍在进行”为由颁布禁令，禁令将持续到格林尼治标准时间晚上7点，也就是新加坡时间明天（29日）凌晨三点。
-
-欧洲联盟航空安全局则指出，鉴于当地部署了多种武器和防空系统，且可能动用这些武器和系统，因此禁令将持续到明年1月4日，除非当局提前重新评估。
-
-標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、古巴、Cuba、欧洲
 
 
 ---
@@ -2766,6 +2842,38 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 
 
 ---
+### 嘻哈团体台上演出，台下观众打起来了！
+
+*2026-12-29 09:39｜vibes by 8world*
+
+摘要：台中嘻哈团体JTM举办“JENTLEMEN PARTY VOL.4”时，台下观众突发冲突并大打出手，演出一度被迫暂停。
+
+HIGHCHEN说，团员当下并未察觉异状，获工作人员通知后，立即请人将涉事观众带到店外，现场恢复秩序后活动继续。
+
+JTM由HIGHCHEN、B-Alan、VDO及TomD组成，今年10月已推出《办桌 BANDO》；2027年计划把派对带到台北、高雄，并发布团体与个人新作。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+TC Candler 2026全球百大帅哥出炉，孙政跃升第2名！冠军竟让全网泪崩
+
+父母漂洋过海谋生、当小贩早出晚归 陈建彬、许美珍、陈锦宏传承刻苦耐劳精神
+
+谈女性经济独立被指暗酸新加坡前夫，徐若瑄发声澄清！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_audience-fight-interrupts-hip-hop-performance.jpeg%3Fitok%3D_MIAMU9G&q=75"></div>
+
+（综合讯）台中嘻哈团体JTM（Jentlemen）日前举办派对活动“JENTLEMEN PARTY VOL.4”，演出期间台下观众突然发生冲突，甚至大打出手，表演一度中断。
+
+团员HIGHCHEN透露，当时他们在台上并不知道发生什么事，直到工作人员告知有人打架，才立即请工作人员将涉事观众带到店外冷静，待现场恢复秩序后，活动才继续进行。
+
+JTM由HIGHCHEN、B-Alan、VDO及TomD组成，4人平日各有正职，因共同热爱音乐而重新组团。今年10月，他们推出首张专辑《办桌 BANDO》，融合UK音乐与台湾办桌、夜店文化。2027年，JTM计划将派对活动带到台北、高雄，并推出团体新作及成员个人作品。
+
+標籤：JTM、Jentlemen、嘻哈团体
+
+
+---
 ### 王治平揭与陈淑桦合作往事：她私下温柔又幽默
 
 *2026-12-29 09:14｜vibes by 8world*
@@ -3049,52 +3157,6 @@ Heaven沿用胎名为本名，“海”取自李多海，“븐”取自SE7EN，
 如今却突然传来离世消息，让好友及粉丝悲痛不已。
 
 標籤：林玉书、Yuto Lin
-
-
----
-### 前TVB艺人陈佩思住家失火，心痛叹“一夜间化为乌有”！
-
-*2026-12-28 17:51｜vibes by 8world*
-
-摘要：Pancy陈佩思28日在IG透露住家失火，屋内墙纸、木架和大批衣物被烧毁，现场一片狼藉，火势明显不小。
-
-陈佩思表示事发突然，心痛得彻夜未眠；目前未公布起火原因和损失金额，所幸家人全都平安。
-
-陈佩思早年遭TVB裁退，后获杜琪峰赏识，参演《三人行》、《七人乐队》、《命案》、《太阳星辰》和《三命》等作品。
-
-除了演戏，陈佩思也经营“榴梿皇后”及餐馆事业，正积极拓展生意之际，突遭火患打击。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_pancy-chan.jpg%3Fitok%3D2Wlwn_92&q=70"></div><p align="center"><em>（图：艺人社媒）</em></p>
-
-（综合讯）前TVB艺人Pancy陈佩思今天（28日）在IG限时动态透露住家失火，并晒出灾后惨况。眼见大批衣物及家当被烧毁，她心痛得彻夜难眠，所幸家人都平安无恙。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_pancy-chan_0.png%3Fitok%3D-LuAh_bu&q=60"></div>
-
-从陈佩思公开的照片可见，屋内一片狼藉，原本贴有米奇老鼠图案的墙纸被烧得焦黑脱落，墙角的水管及电线外露，木架也被烧毁变形。地上散落着大批牛仔裤、外套及杂物，部分衣物更被烧成焦炭，可见火势相当猛烈。
-
-突如其来的火患让陈佩思惊魂未定，她心痛写道：“So crazy，一夜间化为乌有，我家失火，现在都还没睡着，感恩家人平安，请为我们祈祷。”
-
-陈佩思暂未透露起火原因及具体损失金额，所幸一家人平安，已是不幸中的大幸。
-
-陈佩思毕业于TVB第18期艺员训练班，与胡定欣、黎诺懿是同期同学。她出道初期主要担任儿童节目主持人，也曾在多部剧集中饰演小角色，2012年遇上TVB裁员潮而被裁退。
-
-尽管演艺之路走得跌跌撞撞，她始终没有放弃演戏。2016年，她凭电影《三人行》中的护士一角获导演杜琪峰赏识，加盟银河映像，之后陆续参演《七人乐队》、《命案》及剧集《太阳星辰》等作品。
-
-早前，她在杜琪峰监制的剧集《三命》中饰演男主角的母亲“信妈”林宝燕，极具感染力的演出也收获不少好评。
-
-除了演戏，陈佩思也颇有生意头脑，曾经营服装店及零食店，后来因拍广告结识马来西亚出口商，更创立品牌“榴梿皇后”，进军榴梿零售及批发生意。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_pancy-chan3.jpg%3Fitok%3D1uEoYYdb&q=75"></div>
-
-热爱烹饪的她，近年还远赴泰国蓝带厨艺学校进修，完成为期9个月的法国料理文凭课程后，与朋友合资开餐馆。开业初期，她更亲力亲为准备食材，曾一天站足13小时，相当拼搏。
-
-没想到，正努力拓展事业版图的她，如今却遇上住家失火的打击，令人心疼。
-
-標籤：陈佩思、Pancy Chan
 
 
 ---

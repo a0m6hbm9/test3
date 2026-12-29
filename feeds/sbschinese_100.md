@@ -4,7 +4,7 @@
 
 新州選舉委員會 (NSW Electoral Commission) 對前自由黨候選人容思程 (Scott Yung) 提出起訴，指控他於 2019 年州選舉期間，涉嫌非法收受間接競選捐獻，並隱瞞相關資料，導致在政治捐獻及選舉開支申報中，出現虛假陳述。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/3f/a4/a5a95ada4e3da8234bf4fb00be23/scott-20250226176019186993-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>ELECTION25 SEAT OF BENNELONG</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F3f%2Fa4%2Fa5a95ada4e3da8234bf4fb00be23%2Fscott-20250226176019186993-original.jpg&q=75"></div><p align="center"><em>ELECTION25 SEAT OF BENNELONG</em></p>
 
 前自由黨候選人容思程 (Scott Yung) ，涉嫌於 2019 年新州選舉期間收取非法間接競選捐獻等，遭新州選舉委員會 (NSW Electoral Commission) 起訴。 Source: AAP / DAN HIMBRECHTS/AAPIMAGE
 
@@ -60,7 +60,7 @@ Published 29 December 2026 11:33 pm
 
 Published 28 December 2026 6:00 pm
 
-Updated 14 hrs ago, 10:18 pm
+Updated 15 hrs ago, 10:18 pm
 
 澳洲廣播公司 (ABC) 報道，中國企業嵐橋集團 (Landbridge) 已向設於美國華盛頓的國際投資爭端解決中心 (ICSID) 提出仲裁申請，指控澳洲政府違反國際規則。
 
@@ -176,7 +176,7 @@ Updated 1 day ago, 11:39 am
 
 芬蘭總統表示，烏克蘭戰事已波及鄰近地區，並引發魯莽及危險的情況。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/8d/b8/0a19b2dc4f69a72e22864d5eb209/20261224160546431544-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A bright orange glow and a thick plume of white smoke rise from a small fire among snow-covered evergreen trees on a steep mountainside.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F8d%2Fb8%2F0a19b2dc4f69a72e22864d5eb209%2F20261224160546431544-original.jpg&q=75"></div><p align="center"><em>A bright orange glow and a thick plume of white smoke rise from a small fire among snow-covered evergreen trees on a steep mountainside.</em></p>
 
 芬蘭國防部長表示，空軍軍機從邊境開始追蹤一個飛行物，其後在芬蘭中部 Pihtipudas 東北約 20 公里 Havukkamäki 地區將其擊落。 Source: AAP / Finland Air Force / EPA
 
@@ -238,7 +238,7 @@ Updated 1 day ago, 10:08 am
 
 新加坡國立保健集團 (NHG Health) 客戶關係管理系統，發現於今年 8 月及 9 月遭未經授權登入，約 110 萬名居民的個人資料被未經授權存取。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/05/68/ebbabaf4434d800d80ff4b12d5cf/pexels-shkrabaanthony-5475779.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F05%2F68%2Febbabaf4434d800d80ff4b12d5cf%2Fpexels-shkrabaanthony-5475779.jpg&q=75"></div>
 
 新加坡國立保健集團 (NHG Health) 客戶關係管理系統遭黑客三度非法入侵。 Credit: Pexels/Antoni Shkraba
 
@@ -250,7 +250,7 @@ Updated 25 December 2026 11:07 pm
 
 保健衛生部長王乙康在社交媒體上發文，訊息技術機構過去星期二 (12 月 22 日) 發現事件，相信是黑客利用外部廠商提供的顧客滿意度調查程式漏洞，入侵託管於外部雲端的客戶關係管理系統 (CRM)。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/8d/4c/bf136cfe456790732f232213ef4b/20180612001349257843-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>SINGAPORE USA NORTH KOREA SUMMIT</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F8d%2F4c%2Fbf136cfe456790732f232213ef4b%2F20180612001349257843-original.jpg&q=75"></div><p align="center"><em>SINGAPORE USA NORTH KOREA SUMMIT</em></p>
 
 2018 年新加坡時任外長維文 (左) 在新加坡濱海藝術中心附近，與北韓領袖金正恩 (中) 及新加坡時任教育部長王乙康 (右) 合照。 Source: AAP / EPA
 
@@ -266,7 +266,7 @@ Updated 25 December 2026 11:07 pm
 
 生活成本持續高企，但一年一度「拆禮物日」減價優惠依然吸引不少人趁機購物。預計全國消費額將達到 16.4 億元，反映面對經濟壓力，市民仍希望把握折扣優惠，節省購物開支。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/9b/d5/dc338c9b401788b402b8c259c6b9/20241226159431440207-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Dense crowds of pedestrians fill a tree-lined city shopping street, with a large digital advertising screen displaying a black-and-white portrait of a man.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F9b%2Fd5%2Fdc338c9b401788b402b8c259c6b9%2F20241226159431440207-original.jpg&q=75"></div><p align="center"><em>Dense crowds of pedestrians fill a tree-lined city shopping street, with a large digital advertising screen displaying a black-and-white portrait of a man.</em></p>
 
 隨著零售商在「拆禮物日」推出大減價優惠，預計數以百萬計的澳洲民眾趁機外出購物。 Source: AAP / Stephen Saphore
 
@@ -318,7 +318,7 @@ Updated 26 December 2026 5:20 pm
 
 生活成本壓力依然沉重，但有調查顯示，未有影響澳洲人 2027 年假期的外遊計劃。比較機票價格、住宿費用及匯率後，哪些旅遊目的地能在 2027 年脫穎而出？
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/7c/4f/6d0a4e124a02a3c0818b4c80f34d/gettyimages-550859205.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>An aerial shot of a small city among trees and the water.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F7c%2F4f%2F6d0a4e124a02a3c0818b4c80f34d%2Fgettyimages-550859205.jpg&q=65"></div><p align="center"><em>An aerial shot of a small city among trees and the water.</em></p>
 
 有旅遊公司指出，斯里蘭卡是其中一個性價比較高的旅遊目的地。 Source: Getty / Tuul & Bruno Morandi
 
@@ -336,7 +336,7 @@ Expedia Australia 高級總監卡沙根 (Darren Karshagen) 向 SBS 新聞表示�
 
 Skyscanner 根據經濟艙票價趨勢作出的分析，發現多個目的地機票價格較一年前有所回落。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/41/6e/a87b293f40a2b37462ef7dff1190/expedia-best-value-destinations.png?w=800&ssl=1&quality=75"></div><p align="center"><em>A graph showing the travel destinations that have dropped in flight cost.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F41%2F6e%2Fa87b293f40a2b37462ef7dff1190%2Fexpedia-best-value-destinations.png&q=75"></div><p align="center"><em>A graph showing the travel destinations that have dropped in flight cost.</em></p>
 
 機票跌幅較大十個目的地。 Source: SBS
 
@@ -376,7 +376,7 @@ Expedia 數據反映出類似行為轉變，使用「經濟型住宿」篩選器
 
 維州選舉創下歷史，一名年僅 19 歲大學生成功當選，成為澳洲聯邦或州議員中，歷來最年輕，亦標誌綠黨勢力進一步擴展至工薪階層聚居的地區。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/01/7b/395d40864e7d8f1778d729fff2a8/20261213186313748642-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A woman wearing a pink headscarf speaks to the media. There are two women in the background.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F01%2F7b%2F395d40864e7d8f1778d729fff2a8%2F20261213186313748642-original.jpg&q=75"></div><p align="center"><em>A woman wearing a pink headscarf speaks to the media. There are two women in the background.</em></p>
 
 綠黨的納西姆 (Maryam Nasim) 贏得 Broadmeadows 選區議席，成為澳洲聯邦或州議員中歷來最年輕。 Source: AAP / Jay Kogler
 
@@ -398,7 +398,7 @@ Published 14 December 2026 11:10 am
 
 在 Broadmeadows 長大的綠黨上議院議員格雷-巴貝里奧 (Anasina Gray-Barberio) 表示，納西姆創下的歷史勝利，反映多元文化社區的力量。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/aa/29/eba0442e4199a5b4f430f3becdd2/20261213181987408592-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A woman in a pink headscarf speaks to the media at a press conference on a suburban street.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Faa%2F29%2Feba0442e4199a5b4f430f3becdd2%2F20261213181987408592-original.jpg&q=75"></div><p align="center"><em>A woman in a pink headscarf speaks to the media at a press conference on a suburban street.</em></p>
 
 納西姆 (Maryam Nasim) 表示，今次勝選向與她背景相似的年輕人證明，他們「理應在政壇佔一席位」。 Source: AAP / Jay Kogler
 
@@ -430,7 +430,7 @@ Published 14 December 2026 11:10 am
 
 一名男子被指為中國政府從事間諜活動，包括監視澳洲官員和香港民主活動人士，因涉嫌外國干預罪行被捕。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/cb/2a/3722033a4825b3931cc1edaeb73d/spy-presser.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&q=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
 
 聯邦警察負責國家安全的副警務處長西雷克。 Source: AAP / Mick Tsikas
 
@@ -466,7 +466,7 @@ Published 8 December 2026 5:26 pm
 
 一名中國太陽能公司經理涉嫌將現金藏在茶葉禮盒內，企圖賄賂聯邦公職人員，被判囚 12 個月，刑期獲暫緩執行。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/74/d6/1a05218b497e921f1500b783a623/untitled.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F74%2Fd6%2F1a05218b497e921f1500b783a623%2Funtitled.jpg&q=75"></div>
 
 被告在雪梨國際機場準備離境時被捕，之後被引渡到昆州。 Credit: AFP/Queensland Police
 
@@ -500,7 +500,7 @@ Published 20 August 2026 3:04 pm
 
 新州道路事务部长卡特利表示，警方正在圣诞新年假期期间出动大批警力，以遏制危险驾驶行为。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/yourlanguage/public/drive.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>drink driving NSW</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fdrive.jpg&q=75"></div><p align="center"><em>drink driving NSW</em></p>
 
 Source: Pixabay
 
@@ -617,32 +617,6 @@ Updated 1 day ago, 10:13 am
 他說：「儘管這次探測結果相當可靠，我們仍需要更深度的可見光影像，以排除存在任何對應可見光天體的可能性。」
 
 這項研究已由英國皇家天文學會 (Royal Astronomical Society) 發表。
-
-
----
-### 【新西蘭山火】基督城宣布進入緊急狀態 聖誕節逾600人須撤離
-
-*2026-12-27 09:20*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F0a%2F43%2F62727efd4d4881660451a51c0943%2Fgettyimages-2009717153.jpg&q=75"></div><p align="center"><em>A helicopter drops water onto a bushfire burning across a steep hillside, with bright orange flames spreading through vegetation and thick smoke filling the sky.</em></p>
-
-這場山火令人想起新西蘭 Port Hills 於 2024 年發生山火，當時數百名當地居民被迫撤離。 Source: Getty / Joe Allison
-
-Published 27 December 2026 9:20 am
-
-新西蘭緊急服務部門周六表示，南島聖誕節發生山火，至少 19 間房屋被焚毀，數百人須撤離。暫時未有傷亡報告。
-
-新西蘭消防及緊急服務局 (Fire and Emergency New Zealand) 表示，距離基督城約 12 公里的 West Melton 附近，已有逾 2,900 公頃土地被燒毀。
-
-受強風及乾燥天氣影響，火勢加劇，大量濃煙升上半空。基督城市長莫格 (Phil Mauger) 周六早上宣布進入緊急狀態。
-
-逾 600 人在聖誕節當日被迫撤離，近 100 名消防員及多支直升機隊致力控制火勢。
-
-塞爾溫區 (Selwyn District) 市長格利登 (Lydia Gliddon) 表示：「聖誕節本應是與家人在家中團聚的日子，如今卻無法如願，對整個社區而言，實在令人心碎。」
-
-他說：「對於被迫離開家園的居民，你們的遭遇深感難過，我們的心與你們同在。」
-
-坎特伯雷區消防及緊急服務指揮官斯塔克豪斯 (Dave Stackhouse) 表示，情況已有所改善，防火控制線已有「七成穩固」，但警告風向一旦改變，附近房屋仍可能受到威脅。
 
 
 ---
@@ -1287,6 +1261,32 @@ By Niv Sadrolodabaee
 一则留言写道：“她是一位领袖，也是灵感的源泉。罗达长者智慧、慷慨、善良、充满关怀。她让这个世界变得更好。”
 
 罗伯茨的家人已授权SBS和国家原住民电视台（NITV）播出其影像资料，以纪念并致敬她的一生与不朽遗产。
+
+
+---
+### 【新西蘭山火】基督城宣布進入緊急狀態 聖誕節逾600人須撤離
+
+*2026-12-27 09:20*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F0a%2F43%2F62727efd4d4881660451a51c0943%2Fgettyimages-2009717153.jpg&q=75"></div><p align="center"><em>A helicopter drops water onto a bushfire burning across a steep hillside, with bright orange flames spreading through vegetation and thick smoke filling the sky.</em></p>
+
+這場山火令人想起新西蘭 Port Hills 於 2024 年發生山火，當時數百名當地居民被迫撤離。 Source: Getty / Joe Allison
+
+Published 27 December 2026 9:20 am
+
+新西蘭緊急服務部門周六表示，南島聖誕節發生山火，至少 19 間房屋被焚毀，數百人須撤離。暫時未有傷亡報告。
+
+新西蘭消防及緊急服務局 (Fire and Emergency New Zealand) 表示，距離基督城約 12 公里的 West Melton 附近，已有逾 2,900 公頃土地被燒毀。
+
+受強風及乾燥天氣影響，火勢加劇，大量濃煙升上半空。基督城市長莫格 (Phil Mauger) 周六早上宣布進入緊急狀態。
+
+逾 600 人在聖誕節當日被迫撤離，近 100 名消防員及多支直升機隊致力控制火勢。
+
+塞爾溫區 (Selwyn District) 市長格利登 (Lydia Gliddon) 表示：「聖誕節本應是與家人在家中團聚的日子，如今卻無法如願，對整個社區而言，實在令人心碎。」
+
+他說：「對於被迫離開家園的居民，你們的遭遇深感難過，我們的心與你們同在。」
+
+坎特伯雷區消防及緊急服務指揮官斯塔克豪斯 (Dave Stackhouse) 表示，情況已有所改善，防火控制線已有「七成穩固」，但警告風向一旦改變，附近房屋仍可能受到威脅。
 
 
 ---

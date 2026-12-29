@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id><![CDATA[https://www.rti.org.tw/newslist?uid=3&cid=1]]></id>
   <title>中央廣播電臺 Rti（國家對外廣播）</title>
-  <updated>2026-12-29T09:47:58+08:00</updated>
+  <updated>2026-12-29T10:30:00+08:00</updated>
   <author>
     <name>中央廣播電臺 Rti（國家對外廣播）</name>
   </author>
@@ -11,146 +11,128 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.rti.org.tw.ico</icon>
   <subtitle>中央廣播電臺 Rti（國家對外廣播） 自動轉載 ─ 授權：版權屬中央廣播電臺及公眾</subtitle>
   <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060212]]></id>
-    <title>台股早盤漲近600點 站上38000點</title>
-    <updated>2026-12-29T09:47:58+08:00</updated>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060198]]></id>
+    <title>Rti精選專題導讀／誤封亞馬遜雲端致網路服務停擺 專家籲立RPZ專法</title>
+    <updated>2026-12-29T10:30:00+08:00</updated>
     <author>
       <name>王育偉</name>
     </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 台股今天(29日)開高，加權指數以38230.33點開出，上漲359.99點，早盤最高來到38466.26點，上漲595.92點...
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 12月23日晚間6時許，不少民眾在Threads平台發文反映LINE Pay無法使用，連《公視新聞》也在臉書發文指出...
 </p>
-<p>2026-12-29 09:47(12-29 09:49更新)
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F8e1dc891-be6f-407b-b112-dd89353ae1b4.jpg&q=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261130000016.jpg&q=75"/>
+<p align="center"><em>示意圖，政府依法可要求電信業者配合進行DNS RPZ封鎖。(擷取自 小紅書網站)</em>
 </p>
-<p>台股29日開高，加權指數以38230.33點開出，上漲359.99點。(中央社)
+<p>12月23日晚間6時許，不少民眾在Threads平台發文反映LINE Pay無法使用，連《公視新聞》也在臉書發文指出：「疑似是台灣在封鎖特定網站時，連帶封鎖了許多網站共用的網路服務(AWS CloudFront)，公視新聞網也不幸成為受災戶。」
 </p>
-<p>台股今天(29日)開高，加權指數以38230.33點開出，上漲359.99點，早盤最高來到38466.26點，上漲595.92點，站上38000點關卡。
+<p>實際詢問台灣網路資訊中心TWNIC，他們證實23日在收到權責機關提出的行政處分後，即依來文要求停止解析或限制接取特定網域名稱，「其中也包括cloudfront.net」。後來TWNIC因為發現處置清單影響其它網路服務正常運作，緊急向刑事局回報後，才解除封鎖。
 </p>
-<p>主要權值股漲跌互見，台積電上漲新台幣15元，為2135元；鴻海上漲1.5元，為224.5元；台達電上漲45元，為1090元；聯發科上漲120元，為3595元。
-</p>
-<p>電子類股指數上漲1.56%，金融類股指數上漲0.72%；代表中小型股票的櫃買指數上漲2.66%。
-</p>
-<p>投顧表示，半導體股在晶片出口管制與地緣政治疑慮下回穩，台股觀察電子權值股表現，並關注成交量能、年底法人資金動向，以及美國晶片出口管制與古巴情勢發展。
+<p>事實上，去年刑事局即曾誤封整個微軟Azure雲端，先前亦有多次大規模網域誤封事件，像是清華大學校園網路誤封通訊軟體Telegram、警政署誤封架站平台WordPress。而「自由之家」也明確在報告中提到，「內政部下令封禁小紅書至少1年」是台灣2026年網路自由度評分下降原因。
 </p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1060212"/>
-    <summary>[Rti央廣新聞]  台股今天(29日)開高，加權指數以38230.33點開出，上漲359.99點，早盤最高來到38466.26點，上漲595.92點...</summary>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1060198"/>
+    <summary>[Rti央廣新聞]  12月23日晚間6時許，不少民眾在Threads平台發文反映LINE Pay無法使用，連《公視新聞》也在臉書發文指出...</summary>
     <category term="Rti"/>
     <category term="中央廣播電臺"/>
     <category term="Radio Taiwan International"/>
     <category term="央廣"/>
     <category term="中央電台"/>
-    <published>2026-12-29T09:47:58+08:00</published>
+    <published>2026-12-29T10:30:00+08:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060211]]></id>
-    <title>美國攻擊古巴升高雙邊緊張 衝突背景一次看</title>
-    <updated>2026-12-29T09:45:26+08:00</updated>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060215]]></id>
+    <title>台北跨年晚會將登場 北市動員千名警力確保活動安全</title>
+    <updated>2026-12-29T10:13:16+08:00</updated>
     <author>
-      <name>何宗龍</name>
+      <name>楊仁翔</name>
     </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國28日攻擊古巴一座海軍造船廠，華府將這次行動形容為「精準打擊」。美國總統川普（Donald Trump）表...
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 台北市在信義區舉辦的跨年晚會即將到來，台北市警局信義分局今天(29日)說明當晚將動員超過千名警力，並...
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F7340a612-7c20-4765-8df0-20c8c747870c.jpg&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fc3f40713-995c-448c-863b-a5cdaee579f7.jpg&q=75"/>
 </p>
-<p align="center"><em>在美國對古巴發動攻擊後，古巴軍方人員視察哈瓦那造船廠受損情形。</em>
+<p align="center"><em>台北信義區跨年活動即將到來，預估將吸引十萬名以上人潮，北市信義分局29日上午說明相關維安規畫。(記者楊仁翔採訪報導)</em>
 </p>
-<p>美國28日攻擊古巴一座海軍造船廠，華府將這次行動形容為「精準打擊」。美國總統川普（Donald Trump）表示，目的是摧毀這個島國的無人機與飛彈計畫。目前尚不清楚古巴是否有這類計畫，美軍在川普任內也未曾公開強調古巴構成任何軍事威脅。
+<p>台北市在信義區舉辦的跨年晚會即將到來，台北市警局信義分局今天(29日)說明當晚將動員超過千名警力，並編有27組機動打擊小組確保活動安全。另外，警方也提醒市府前主舞台區將設有三處多通道安檢點，民眾禁止攜帶尖銳物品、煙火、辣椒水等違禁品進入；必要時，警方將封街管制疏導，以確保民眾能安心跨年。
 </p>
-<p>這次攻擊使美國與古巴之間的緊張情勢大幅升高。
+<p>每年皆吸引數十萬民眾參與的「台北最High新年城」跨年晚會即將於31日晚間登場，為確保活動順利進行，台北市警局信義分局29日上午說明維安規劃，包括「安維五分區」、「安檢三條通」、「安全防車衝」、「安心多策略」及「安穩跨年夜」等五大方向。
 </p>
-<p>川普加碼的經濟制裁，已使古巴約1000萬居民的生活處境急遽惡化。
+<p>信義分局說明，本次晚會將劃分五大區、編有27組機動打擊小組，計1,000餘名警力，並配備槍彈、電擊槍、臂盾及長短鋼叉等裝備，以應對突發情形，維護民眾安全；同時，大安、松山、士林及南港分局也都將協同支援。信義分局長蕭惠珠說：『(原音)在大安分局的轄區因為人潮會延伸到頂好廣場；在大巨蛋的安打廣場部分，則是由松山分局來負責；至於在夜店區的部分，晚上9點之後，會有士林分局跟南港分局的夥伴一起來支援我們，進行夜間防踩踏、夜店區守望、加強巡邏等工作，來確保區域的萬全。』
 </p>
-<p>這也是美國自1961年古巴豬玀灣（Bay of Pigs）入侵失敗以來，雙方最直接的對抗。當年，1400名接受美國中央情報局（CIA）訓練的古巴流亡人士試圖推翻卡斯楚（Fidel Castro），但卡斯楚的部隊在3天內就擊潰入侵行動。
+<p>信義分局指出，本次活動針對市府前主舞台區共設置北、中、南三處多通道安檢點，民眾進入時須依規定實施安全檢查；另外也在會場外圍重要路口分階段部署大型警備車、巡邏車及照明車，強化安全指揮並有效引導人潮疏散。蕭惠珠說：『(原音)我們有公告禁帶的物品，有包括尖銳物品，或是爆竹煙火，甚至是噴霧的辣椒水，或是像是雷射的光束筆、行李箱等，我們也都提醒民眾這都是公告的禁帶物品。』
 </p>
-<p>古巴總統狄亞士-卡奈（Miguel Diaz-Canel）28日在社群平台X發文表示，這次攻擊造成1人受傷，基礎設施受損，古巴沒有用於攻擊美國領土的攻擊性武器，未來也不會擁有；古巴將避免軍事情勢升級，但軍方也已準備好作出回應。
-</p>
-<p>狄亞士-卡奈警告美國，面對任何侵略，都將依據國際法行使自衛權，予以強力回應。
-</p>
-<p>美國有線電視新聞網（CNN）報導，川普表示，這次攻擊用意是摧毀古巴的無人機與飛彈作戰能力，以保護美國。
-</p>
-<p>川普說：「我們已摧毀哈瓦那港（Port of Havana）的軍事設施與海軍造船廠，古巴政權一直在當地建造、組裝及測試各式水陸兩棲與空中攻擊無人載具，這些武器可能直接威脅美國。」哈瓦那港距離佛羅里達州海岸僅約145公里。
-</p>
-<p>為了增強攻擊的正當性，川普在自家社群媒體「真實社群」（Truth Social）發布一系列疑似為古巴無人機、水面及水下無人艇的照片，並附上標出水面及水下無人艇所在位置的黑白監控影像。
-</p>
-<p>不過，他也向「華爾街日報」（The Wall Street Journal）表示，不打算再發動攻擊。
-</p>
-<p>美聯社報導，川普政府宣稱古巴攻擊無人機可從陸上或海上對美國構成明確威脅，但幾乎未提出證據佐證。
-</p>
-<p>此外，川普政府直到過去幾天才開始強調這些無人機所謂的危險。美國政府兩份重要國防政策藍圖「國防戰略」（National Defense Strategy）與「國家安全戰略」（National Security Strategy），都未將古巴或其無人機計畫列為美國的主要威脅。
-</p>
-<p>國防部長赫格塞斯（Pete Hegseth）表示，這次攻擊由美軍F-35戰機執行。美國官員指出，戰機是從古巴領空外發動攻擊。
-</p>
-<p>狄亞士-卡奈譴責美國對哈瓦那發動攻擊，稱此舉「毫無正當理由」。
-</p>
-<p>他在社群媒體發文表示：「古巴從未取得或研發用於攻擊美國領土的攻擊性武器，未來也不會這麼做。」「革命武裝部隊已全面備戰，隨時準備擊退任何侵略。」
-</p>
-<p>古巴外交部副部長德科西奧（Carlos Fernandez de Cossio）是最早對這波攻擊作出回應的古巴官員之一。他在社群平台X展現不屈服立場，引用古巴革命口號寫道：「祖國或死亡，我們必勝！」
-</p>
-<p>古巴外交部長羅德里格斯（Bruno Rodriguez）28日在哈瓦那舉行記者會，宣布古巴與美國斷絕外交關係。
-</p>
-<p>美國已警告古巴不要採取任何報復行動，並告知古巴官員，現階段沒有進一步發動攻擊的計畫，除非古巴採取報復行動。川普警告：「如果古巴對美國採取任何攻擊行動，他們將遭到威力更強、更猛烈的攻擊。」
-</p>
-<p>白宮數月來持續加強施壓古巴共黨領導階層，川普則在過去幾天不斷提出理由，為對古巴動武鋪路。他曾多次指出，古巴的飛彈與無人機計畫可能對美國構成威脅。
-</p>
-<p>近日，超過15架空中加油機飛抵佛羅里達州的軍事基地，適逢先前已宣布的加勒比海訓練演習，演習範圍包括古巴附近海域及美軍關達那摩灣（Guantanamo Bay）海軍基地周邊地區。
-</p>
-<p>美國與古巴官員今年曾多次會談，最近一次是在10月。目前不清楚雙方此後是否還有接觸。
-</p>
-<p>CIA局長雷克里夫（John Ratcliffe）5月中旬率領美國代表團前往哈瓦那，當面向古巴官員下達最後通牒，要求推動政治變革，實屬罕見。雷克里夫說：「我們傳達的訊息是：『別讓委內瑞拉領導人馬杜洛（Nicolas Maduro）的遭遇發生在你們身上。』」
-</p>
-<p>川普任命的美國駐聯合國大使瓦爾茲（Mike Waltz）在26日發布於社群媒體的影片中表示：「這個政權正逐漸站不住腳，搖搖欲墜，在外交上陷入前所未有的孤立。」
-</p>
-<p>據官員表示，美國近幾週已增加在古巴附近的偵察飛行，並持續加強對與古巴政權有關的個人及實體實施經濟制裁。
-</p>
-<p>美國拘捕古巴重要盟友、委內瑞拉總統馬杜洛之後，迫使委內瑞拉臨時政府停止向古巴運送急需的石油，也揚言對其他供應石油給古巴的國家加徵關稅。
-</p>
-<p>這場形同石油封鎖的措施，加劇了古巴長期以來的能源危機，導致大規模停電、觀光客減少，醫療、交通和教育等重要服務也被迫限量提供。
-</p>
-<p>除了古巴的能源部門，美國也將矛頭指向古巴與鄰國的外交關係，向數個拉丁美洲國家施壓，要求終止或縮減一項由古巴醫師參與、廣為人知的醫療合作計畫。
-</p>
-<p>公開航空資料顯示，美軍於今年初加強在古巴外海的情報蒐集飛行。2月4日至5月10日期間，美國海軍與空軍出動有人駕駛飛機及無人機，執行至少25次這類任務，多數集中在古巴兩大城市附近。
-</p>
-<p>偵察飛行大幅增加之際，華府對古巴共黨領導階層的措辭也明顯轉趨強硬。美國5月起訴95歲的古巴前總統勞爾．卡斯楚（Raul Castro），指控他涉入參與1996年擊落邁阿密流亡人士駕駛民用飛機一事，造成包括3名美國人在內的4人死亡。此舉被視為可能是逮捕他的前奏。
+<p>信義分局呼籲，由於當天人潮眾多，若發生人群踩踏或推擠爭執事件，請配合現場維安人員指示疏散，警方必要時將封街管制人車，以確保活動安全；另外也提醒民眾，若遇身體不適或緊急狀況，可立即向現場人員尋求協助。
 </p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1060211"/>
-    <summary>[Rti央廣新聞]  美國28日攻擊古巴一座海軍造船廠，華府將這次行動形容為「精準打擊」。美國總統川普（Donald Trump）表...</summary>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1060215"/>
+    <summary>[Rti央廣新聞]  台北市在信義區舉辦的跨年晚會即將到來，台北市警局信義分局今天(29日)說明當晚將動員超過千名警力，並...</summary>
     <category term="Rti"/>
     <category term="中央廣播電臺"/>
     <category term="Radio Taiwan International"/>
     <category term="央廣"/>
     <category term="中央電台"/>
-    <published>2026-12-29T09:45:26+08:00</published>
+    <published>2026-12-29T10:13:16+08:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060209]]></id>
-    <title>晶片法案迫使台赴美設廠？龔明鑫：沒因果關係</title>
-    <updated>2026-12-29T09:34:57+08:00</updated>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060214]]></id>
+    <title>美空襲哈瓦那引反彈 歐洲多國民眾上街高喊「別碰古巴」</title>
+    <updated>2026-12-29T10:06:38+08:00</updated>
     <author>
-      <name>陳林幸虹</name>
+      <name>柳向華</name>
     </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國總統川普表態不簽署也不否決晶片管制法案，在此狀況下，法案預計於2027年1月2日自動生效。經濟部長...
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國空襲古巴首都哈瓦那軍事設施，引發歐洲多國民眾反彈，數以千計抗議人士28日手持標語走上街頭，譴責...
 </p>
-<p>美國總統川普表態不簽署也不否決晶片管制法案，在此狀況下，法案預計於2027年1月2日自動生效。經濟部長龔明鑫今天(29日)上午接受專訪時表示，台美雙方在防堵違規轉運早有溝通與情資分享機制，台灣會持續遵守，整體影響為「中性」；至於法案是否迫使台灣半導體廠商赴美設廠，龔明鑫則認為沒有因果關係。
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb535e57b-ff5c-44b3-a60b-ad456a782c3d.jpg&q=75"/>
 </p>
-<p>美國晶片管制法案若美國總統川普不簽署也不否決，預計於明年1月2日生效，是否對台灣企業甚至民眾產生影響，引發各界關注。經濟部長龔明鑫今天上午接受廣播專訪時，定調整體影響為「中性」。
+<p align="center"><em>數百名示威者28日晚間聚集法國巴黎市中心的共和國廣場，聲援古巴。</em>
 </p>
-<p>至於是否迫使台灣半導體廠商赴美設廠？龔明鑫表示，包括台積電及其他晶圓代工廠前往美國投資，最主要的動力還是來自於訂單與客戶的需求，因此沒有因果關係。龔明鑫說：『(原音)在那邊(美國)設廠，給的訂單價格，事實上是比台灣要好一點他才有辦法持續去營運。所以對企業來講，如果這個案子或是去那邊投資，沒有辦法賺錢，他是沒有辦法這樣做。因為他要為所有的股東交代，股東也沒有辦法允許他這樣做，甚至可能還會告他背信。所以他們對這個是有經過很緊密的估計，可以在商業行為上持續下去才會這樣做。』
+<p>美國空襲古巴首都哈瓦那軍事設施，引發歐洲多國民眾反彈，數以千計抗議人士28日手持標語走上街頭，譴責美軍行動並呼籲停止對古巴的攻擊。 巴黎民眾集會聲援古巴 川普與馬克宏隔空交鋒
 </p>
-<p>龔明鑫也強調，台灣對於不合規、不合法的違規轉運始終「積極處理」，且台灣與美國之間維持著固定與不固定的雙向溝通管道，雙方密切分享相關資訊，目前國內檢調單位正偵辦的部分案件，也是台美雙方聯手查獲的成果，未來台灣也會持續全力配合並強化相關防堵作為。
+<p>法新社報導，數百名示威者晚間聚集法國巴黎市中心的共和國廣場(Place de la Republique)，聲援古巴。共和國廣場是巴黎民眾經常舉行抗議活動的地點。 極左派政黨「不屈法國」(France Unbowed)領袖梅蘭雄(Jean-Luc Melenchon)對群眾說道：「聚集在這座廣場的你們，是古巴的堡壘，也是保護古巴最堅實的力量。」
 </p>
-<p>他指出，過去部分少數違規轉運案件，多發生於產品售予東南亞企業後的「第三手」轉賣，並非台灣廠商直接所為。過去台廠在執行KYC(認識你的客戶)，也就是對客戶再賣給哪些客戶，多為口頭詢問或客戶承諾，缺乏後續追蹤；新制上路後，台廠除了取得下游客戶承諾，還必須進一步確認是否有違規轉運，確實會增加企業在行政程序與合規審查的責任。
+<p>梅蘭雄還說：「如同加薩(Gaza)，遭受攻擊的古巴可以仰賴人民、仰賴世界各國人民支持；至於侵略者美國，能依靠的只有那些態度懦弱、袖手旁觀，任由一切發生的當權者。」
 </p>
-<p>不過，龔明鑫認為，雖然審查程序變得較為繁瑣，但受惠全球人工智慧(AI)發展，市場對高階晶片剛性需求不減，台廠訂單仍會持續成長。
+<p>巴黎示威活動開始後不久，古巴駐法國大使薩杜伊－馬蒂內茲(Yurielkys Sarduy-Martinez)譴責美國「非法攻擊一個和平國家的主權」，並表示這種行為「必須受到最強烈譴責」。 法國城市勒恩(Rennes)和土魯斯(Toulouse)也有規模較小的抗議活動。 法國總統馬克宏(Emmanuel Macron)稍早譴責美國空襲行動違反國際法，並呼籲美方保持克制。 美國總統川普(Donald Trump)反駁稱，法國跟古巴「毫無關係」，還說馬克宏「應該把心思放在法國大革命上，因為這場革命似乎正在上演」。 這番話疑似是在影射法國近期的抗議活動。美國對伊朗開戰及德黑蘭採取措施限制商船通行波斯灣航道，加劇生活成本危機，成為法國近期示威活動的導火線之一。 歐洲多國民眾上街抗議
+</p>
+<p>在德國柏林，示威者聚集在布蘭登堡大門(Brandenburg Gate)旁的美國大使館外，譴責這些攻擊行動。 許多示威者揮舞著古巴國旗和極左派政黨旗幟，高喊「國際團結」、「別碰古巴」和「古巴萬歲」等口號。 在義大利羅馬，也有上千人在美國大使館外示威，高舉「美國佬滾回家」和「帝國主義休想得逞」等標語。義大利擁有歐洲第2大古巴移民社群，僅次於西班牙。 警方指出，希臘雅典約有1500人在美國大使館附近示威，高喊「古巴並不孤單」；希臘第2大城第撒隆尼基(Thessaloniki)也有約1500人上街遊行。 在西班牙，約有400人聚集在馬德里市中心的外交部前，譴責美國空襲古巴；在英國倫敦，則有「古巴聲援運動」(Cuba Solidarity Campaign)等組織號召民眾示威，抗議美國空襲行動。
 </p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1060209"/>
-    <summary>[Rti央廣新聞]  美國總統川普表態不簽署也不否決晶片管制法案，在此狀況下，法案預計於2027年1月2日自動生效。經濟部長...</summary>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1060214"/>
+    <summary>[Rti央廣新聞]  美國空襲古巴首都哈瓦那軍事設施，引發歐洲多國民眾反彈，數以千計抗議人士28日手持標語走上街頭，譴責...</summary>
     <category term="Rti"/>
     <category term="中央廣播電臺"/>
     <category term="Radio Taiwan International"/>
     <category term="央廣"/>
     <category term="中央電台"/>
-    <published>2026-12-29T09:34:57+08:00</published>
+    <published>2026-12-29T10:06:38+08:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060213]]></id>
+    <title>鄭正鈐涉貪遭搜索約談 以100萬元交保限制出境出海</title>
+    <updated>2026-12-29T09:49:06+08:00</updated>
+    <author>
+      <name>劉玉秋</name>
+    </author>
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 新北地檢署偵辦國民黨立委鄭正鈐等人涉嫌違反貪污治罪條例案件，昨天(28日)上午指揮調查局搜索鄭正鈐住...
+</p>
+<p>2026-12-29 09:49(12-29 09:51更新)
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F16fb4734-a266-4ad9-945d-f3152f1b7539.jpg&q=75"/>
+</p>
+<p>新北地檢署29日發布新聞稿，檢察官邱舒婕指揮法務部調查局台北市調查處偵辦，前往鄭正鈐住處及辦公處所、鄭姓助理住處等6處執行搜索，通知鄭正鈐、鄭姓助理及相關證人共21人到案說明。 (圖：中央社)
+</p>
+<p>新北地檢署偵辦國民黨立委鄭正鈐等人涉嫌違反貪污治罪條例案件，昨天(28日)上午指揮調查局搜索鄭正鈐住處、國會辦公室及助理住處等6處，並約談鄭正鈐、助理及相關證人共21人到案。檢察官訊後認定，鄭正鈐涉嫌收受職務上的賄賂及不正利益，犯罪嫌疑重大，以新台幣100萬元交保，並限制出境、出海。
+</p>
+<p>新北地檢署今天(29日)發布新聞稿表示，本案由檢察官邱舒婕指揮法務部調查局台北市調查處偵辦，於12月28日持新北地方法院核發的搜索票，前往鄭正鈐住處及辦公處所、鄭姓助理住處等6處執行搜索，並通知鄭正鈐、鄭姓助理及相關證人共21人到案說明。
+</p>
+<p>檢方指出，經檢察官訊問後，認定鄭正鈐及鄭姓助理涉嫌違反貪污治罪條例第5條第1項第3款，涉及對於職務上的行為收受賄賂及不正利益罪嫌，犯罪嫌疑重大，因此分別諭知鄭正鈐以100萬元、鄭姓助理以20萬元交保，兩人均限制出境、出海。
+</p>
+<p>新北地檢署表示，全案仍將持續釐清相關事證，依法偵辦。
+</p>]]></content>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1060213"/>
+    <summary>[Rti央廣新聞]  新北地檢署偵辦國民黨立委鄭正鈐等人涉嫌違反貪污治罪條例案件，昨天(28日)上午指揮調查局搜索鄭正鈐住...</summary>
+    <category term="Rti"/>
+    <category term="中央廣播電臺"/>
+    <category term="Radio Taiwan International"/>
+    <category term="央廣"/>
+    <category term="中央電台"/>
+    <published>2026-12-29T09:49:06+08:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060208]]></id>
@@ -161,7 +143,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 從烏克蘭經驗看民主同盟 細節看法不同、戰略框架穩固 最近，美國政壇關於《2026年出口管制現代化法案...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/12311d5c-28f4-49fc-b0f2-9a042b79f3aa.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F12311d5c-28f4-49fc-b0f2-9a042b79f3aa.jpg&q=75"/>
 </p>
 <p align="center"><em>天助自助者 堅信二戰後的民主價值同盟共識(AI圖∕程寬厚)</em>
 </p>
@@ -189,7 +171,7 @@
 </p>
 <p>今天的台灣，擁有東亞蓬勃發展的民主制度、傲視全球的高科技產業，以及高度契合普世價值的公民社會，早已是全球民主陣營不可或缺的關鍵拼圖。台灣既不應妄自菲薄，更無須自亂陣腳。唯有堅定站在民主同盟的一方，持續強化自我防衛能力與社會韌性，壯大自身實力，就能在風雲變幻的國際局勢中，守住自由與和平。
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/4c525d60-7be4-4838-82c3-7361f0c494f5.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F4c525d60-7be4-4838-82c3-7361f0c494f5.jpg&q=75"/>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1060208"/>
     <summary>[Rti央廣新聞]  從烏克蘭經驗看民主同盟 細節看法不同、戰略框架穩固   最近，美國政壇關於《2026年出口管制現代化法案...</summary>
@@ -251,7 +233,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消，就連央視電影頻...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e32f4543-aade-4101-9c32-e78e6de88e00.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe32f4543-aade-4101-9c32-e78e6de88e00.jpg&q=75"/>
 </p>
 <p align="center"><em>「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，導致在中國接連遭禁。圖為沙丘第三部海報。(攝自影片官網)</em>
 </p>
@@ -283,7 +265,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 台北上海雙城論壇16日在台北舉行，台北市長蔣萬安致詞時表示，兩岸飛機、船艦呼嘯與對峙愈少，和平對話...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261217000153.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261217000153.jpg&q=75"/>
 </p>
 <p align="center"><em>陸委會發言人梁文傑17日在例行記者會上回應媒體提問。</em>
 </p>
@@ -1467,6 +1449,38 @@
     <published>2026-12-26T10:55:57+08:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060212]]></id>
+    <title>台股早盤漲近600點 站上38000點</title>
+    <updated>2026-12-29T09:47:58+08:00</updated>
+    <author>
+      <name>王育偉</name>
+    </author>
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 台股今天(29日)開高，加權指數以38230.33點開出，上漲359.99點，早盤最高來到38466.26點，上漲595.92點...
+</p>
+<p>2026-12-29 09:47(12-29 09:49更新)
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261130000016.jpg&q=75"/>
+</p>
+<p>台股29日開高，加權指數以38230.33點開出，上漲359.99點。(中央社)
+</p>
+<p>台股今天(29日)開高，加權指數以38230.33點開出，上漲359.99點，早盤最高來到38466.26點，上漲595.92點，站上38000點關卡。
+</p>
+<p>主要權值股漲跌互見，台積電上漲新台幣15元，為2135元；鴻海上漲1.5元，為224.5元；台達電上漲45元，為1090元；聯發科上漲120元，為3595元。
+</p>
+<p>電子類股指數上漲1.56%，金融類股指數上漲0.72%；代表中小型股票的櫃買指數上漲2.66%。
+</p>
+<p>投顧表示，半導體股在晶片出口管制與地緣政治疑慮下回穩，台股觀察電子權值股表現，並關注成交量能、年底法人資金動向，以及美國晶片出口管制與古巴情勢發展。
+</p>]]></content>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1060212"/>
+    <summary>[Rti央廣新聞]  台股今天(29日)開高，加權指數以38230.33點開出，上漲359.99點，早盤最高來到38466.26點，上漲595.92點...</summary>
+    <category term="Rti"/>
+    <category term="中央廣播電臺"/>
+    <category term="Radio Taiwan International"/>
+    <category term="央廣"/>
+    <category term="中央電台"/>
+    <published>2026-12-29T09:47:58+08:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1059285]]></id>
     <title>普發1萬時程出爐 5管道領取、1/20起分流登記</title>
     <updated>2026-12-23T19:05:22+08:00</updated>
@@ -1475,7 +1489,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 普發現金時程出爐，財政部今天(23日)表示，明年1月20日至1月24日開放登記網站預登記，依身分證字號及居...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/77207d3e-6c55-4b1d-8116-e2cf22a7d34f.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F77207d3e-6c55-4b1d-8116-e2cf22a7d34f.jpg&q=75"/>
 </p>
 <p align="center"><em>2027年度「AI紅利全民共享」普發現金新台幣1萬元時程，1月20日起預登記、1月26日首批入帳，ATM與郵局領現則於2月中旬後陸續開放。(財政部提供)</em>
 </p>
@@ -1513,7 +1527,7 @@
 </p>
 <p>2026-12-21 13:45(12-21 13:47更新)
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261130000015.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261130000015.jpg&q=75"/>
 </p>
 <p>台股21日終場上漲1083點，收在39520點，連續第4個交易日收紅。資料照片。
 </p>
@@ -1537,7 +1551,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 人工智慧(AI)逐漸取代部分人力，企業能否因此解僱員工？勞動部今天(15日)發布職場AI指引，強調雇主不能...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3f8f7fcb-78c2-4cfb-9c23-15e985c51a15.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3f8f7fcb-78c2-4cfb-9c23-15e985c51a15.jpg&q=75"/>
 </p>
 <p align="center"><em>勞動部次長李健鴻強調，即使AI改變了部分工作流程或工作內容，只要企業的業務性質沒有實質改變，就不能單憑引進AI裁員。資料照。</em>
 </p>
@@ -1575,7 +1589,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 為降低勞工從屋頂墜落、施工架倒塌等重大職災發生的風險，勞動部今天(22日)公告，明年元旦起，雇主在安...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/264c5ded-c0be-4c86-b332-ff55a19c5571.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F264c5ded-c0be-4c86-b332-ff55a19c5571.jpg&q=75"/>
 </p>
 <p align="center"><em>勞動部表示，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。</em>
 </p>
@@ -1611,7 +1625,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國總統川普24日表示，很快將簽署晶片出口管制法案。分析師指出，對台積電等以美系客戶為主的業者直接...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5f19ffba-460d-4b54-a030-3fc85712f17e.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5f19ffba-460d-4b54-a030-3fc85712f17e.jpg&q=75"/>
 </p>
 <p align="center"><em>川普將簽晶片管制法，分析師指出，對台積電等以美系客戶為主的業者直接影響有限。示意圖。</em>
 </p>
@@ -1631,6 +1645,40 @@
     <category term="央廣"/>
     <category term="中央電台"/>
     <published>2026-12-25T11:10:34+08:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060209]]></id>
+    <title>晶片法案迫使台赴美設廠？龔明鑫：沒因果關係</title>
+    <updated>2026-12-29T09:34:57+08:00</updated>
+    <author>
+      <name>陳林幸虹</name>
+    </author>
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國總統川普表態不簽署也不否決晶片管制法案，在此狀況下，法案預計於2027年1月2日自動生效。經濟部長...
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe23d2119-5d55-4905-9f52-f1592b50635d.jpg&q=75"/>
+</p>
+<p align="center"><em>經濟部長龔明鑫認為，美國新晶片管制法案生效，在台美雙方在防堵違規轉運早有溝通與情資分享機制下，整體影響為「中性」。(謝佳興 攝)</em>
+</p>
+<p>美國總統川普表態不簽署也不否決晶片管制法案，在此狀況下，法案預計於2027年1月2日自動生效。經濟部長龔明鑫今天(29日)上午接受專訪時表示，台美雙方在防堵違規轉運早有溝通與情資分享機制，台灣會持續遵守，整體影響為「中性」；至於法案是否迫使台灣半導體廠商赴美設廠，龔明鑫則認為沒有因果關係。
+</p>
+<p>美國晶片管制法案若美國總統川普不簽署也不否決，預計於明年1月2日生效，是否對台灣企業甚至民眾產生影響，引發各界關注。經濟部長龔明鑫今天上午接受廣播專訪時，定調整體影響為「中性」。
+</p>
+<p>至於是否迫使台灣半導體廠商赴美設廠？龔明鑫表示，包括台積電及其他晶圓代工廠前往美國投資，最主要的動力還是來自於訂單與客戶的需求，因此沒有因果關係。龔明鑫說：『(原音)在那邊(美國)設廠，給的訂單價格，事實上是比台灣要好一點他才有辦法持續去營運。所以對企業來講，如果這個案子或是去那邊投資，沒有辦法賺錢，他是沒有辦法這樣做。因為他要為所有的股東交代，股東也沒有辦法允許他這樣做，甚至可能還會告他背信。所以他們對這個是有經過很緊密的估計，可以在商業行為上持續下去才會這樣做。』
+</p>
+<p>龔明鑫也強調，台灣對於不合規、不合法的違規轉運始終「積極處理」，且台灣與美國之間維持著固定與不固定的雙向溝通管道，雙方密切分享相關資訊，目前國內檢調單位正偵辦的部分案件，也是台美雙方聯手查獲的成果，未來台灣也會持續全力配合並強化相關防堵作為。
+</p>
+<p>他指出，過去部分少數違規轉運案件，多發生於產品售予東南亞企業後的「第三手」轉賣，並非台灣廠商直接所為。過去台廠在執行KYC(認識你的客戶)，也就是對客戶再賣給哪些客戶，多為口頭詢問或客戶承諾，缺乏後續追蹤；新制上路後，台廠除了取得下游客戶承諾，還必須進一步確認是否有違規轉運，確實會增加企業在行政程序與合規審查的責任。
+</p>
+<p>不過，龔明鑫認為，雖然審查程序變得較為繁瑣，但受惠全球人工智慧(AI)發展，市場對高階晶片剛性需求不減，台廠訂單仍會持續成長。
+</p>]]></content>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1060209"/>
+    <summary>[Rti央廣新聞]  美國總統川普表態不簽署也不否決晶片管制法案，在此狀況下，法案預計於2027年1月2日自動生效。經濟部長...</summary>
+    <category term="Rti"/>
+    <category term="中央廣播電臺"/>
+    <category term="Radio Taiwan International"/>
+    <category term="央廣"/>
+    <category term="中央電台"/>
+    <published>2026-12-29T09:34:57+08:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060160]]></id>
@@ -2601,7 +2649,7 @@
 </p>
 <p>2026-12-23 11:41(12-23 11:54更新)
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/7fddec5d-55d7-43f2-b181-1c111cfdb532.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F7fddec5d-55d7-43f2-b181-1c111cfdb532.jpg&q=75"/>
 </p>
 <p>美國老牌影星與導演克林伊斯威特(Clint Eastwood)辭世，享耆壽96歲。
 </p>
@@ -2629,7 +2677,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 日經亞洲（Nikkei Asia）報導，台灣雖然國際處境受限，但與他國外交互動仍日益頻繁。隨著國際社會對...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/aaed1abb-dfc0-415f-b971-276902927704.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Faaed1abb-dfc0-415f-b971-276902927704.jpg&q=75"/>
 </p>
 <p align="center"><em>日經亞洲報導，台灣雖然國際處境受限，但與他國外交互動仍日益頻繁，隨著各國對中國疑慮升高，美國以外的國家也開始公開表達立場，共同因應安全挑戰。</em>
 </p>
@@ -2683,7 +2731,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 輝達(Nvidia)執行長黃仁勳的女兒黃敏珊(Madison Huang)月初在華府舉行的GTC大會上率領一行人巡視展場，...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/4978156e-0b12-4c62-ab2d-489c9c5449f3.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F4978156e-0b12-4c62-ab2d-489c9c5449f3.jpg&q=75"/>
 </p>
 <p align="center"><em>黃仁勳的女兒黃敏珊6年前加入輝達，如今已是公司內部舉足輕重的人物，影響力遠超過其活動策劃和行銷的正式職務。資料照。</em>
 </p>
@@ -2729,7 +2777,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國參議院今天（20日）拒絕推進明年度的國防政策立法。共和黨高層試圖趕在1月3日民主黨接掌國會前通過...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/efbccd8f-6a72-4551-a306-6e9c1172dcdc.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fefbccd8f-6a72-4551-a306-6e9c1172dcdc.jpg&q=75"/>
 </p>
 <p align="center"><em>美國參議院20日阻擋明年度國防政策法案推進。圖為夜間的美國國會大廈。</em>
 </p>
@@ -2771,7 +2819,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 公部門勞工聯合會與資安監測網站表示，瑞士西南部瓦萊邦（Wallis）遭遇網路攻擊，導致警察、法官及其他...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/7e80c59f-b370-499c-8ace-b64c3c2e5435.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F7e80c59f-b370-499c-8ace-b64c3c2e5435.jpg&q=75"/>
 </p>
 <p align="center"><em>瑞士西南部瓦萊邦（Wallis）遭遇網路攻擊，導致警察、法官及其他公務員的個資遭竊。示意圖。（AI生成）</em>
 </p>
@@ -2801,6 +2849,86 @@
     <published>2026-12-20T21:12:14+08:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060211]]></id>
+    <title>美國攻擊古巴升高雙邊緊張 衝突背景一次看</title>
+    <updated>2026-12-29T09:45:26+08:00</updated>
+    <author>
+      <name>何宗龍</name>
+    </author>
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國28日攻擊古巴一座海軍造船廠，華府將這次行動形容為「精準打擊」。美國總統川普（Donald Trump）表...
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F7340a612-7c20-4765-8df0-20c8c747870c.jpg&q=75"/>
+</p>
+<p align="center"><em>在美國對古巴發動攻擊後，古巴軍方人員視察哈瓦那造船廠受損情形。</em>
+</p>
+<p>美國28日攻擊古巴一座海軍造船廠，華府將這次行動形容為「精準打擊」。美國總統川普（Donald Trump）表示，目的是摧毀這個島國的無人機與飛彈計畫。目前尚不清楚古巴是否有這類計畫，美軍在川普任內也未曾公開強調古巴構成任何軍事威脅。
+</p>
+<p>這次攻擊使美國與古巴之間的緊張情勢大幅升高。
+</p>
+<p>川普加碼的經濟制裁，已使古巴約1000萬居民的生活處境急遽惡化。
+</p>
+<p>這也是美國自1961年古巴豬玀灣（Bay of Pigs）入侵失敗以來，雙方最直接的對抗。當年，1400名接受美國中央情報局（CIA）訓練的古巴流亡人士試圖推翻卡斯楚（Fidel Castro），但卡斯楚的部隊在3天內就擊潰入侵行動。
+</p>
+<p>古巴總統狄亞士-卡奈（Miguel Diaz-Canel）28日在社群平台X發文表示，這次攻擊造成1人受傷，基礎設施受損，古巴沒有用於攻擊美國領土的攻擊性武器，未來也不會擁有；古巴將避免軍事情勢升級，但軍方也已準備好作出回應。
+</p>
+<p>狄亞士-卡奈警告美國，面對任何侵略，都將依據國際法行使自衛權，予以強力回應。
+</p>
+<p>美國有線電視新聞網（CNN）報導，川普表示，這次攻擊用意是摧毀古巴的無人機與飛彈作戰能力，以保護美國。
+</p>
+<p>川普說：「我們已摧毀哈瓦那港（Port of Havana）的軍事設施與海軍造船廠，古巴政權一直在當地建造、組裝及測試各式水陸兩棲與空中攻擊無人載具，這些武器可能直接威脅美國。」哈瓦那港距離佛羅里達州海岸僅約145公里。
+</p>
+<p>為了增強攻擊的正當性，川普在自家社群媒體「真實社群」（Truth Social）發布一系列疑似為古巴無人機、水面及水下無人艇的照片，並附上標出水面及水下無人艇所在位置的黑白監控影像。
+</p>
+<p>不過，他也向「華爾街日報」（The Wall Street Journal）表示，不打算再發動攻擊。
+</p>
+<p>美聯社報導，川普政府宣稱古巴攻擊無人機可從陸上或海上對美國構成明確威脅，但幾乎未提出證據佐證。
+</p>
+<p>此外，川普政府直到過去幾天才開始強調這些無人機所謂的危險。美國政府兩份重要國防政策藍圖「國防戰略」（National Defense Strategy）與「國家安全戰略」（National Security Strategy），都未將古巴或其無人機計畫列為美國的主要威脅。
+</p>
+<p>國防部長赫格塞斯（Pete Hegseth）表示，這次攻擊由美軍F-35戰機執行。美國官員指出，戰機是從古巴領空外發動攻擊。
+</p>
+<p>狄亞士-卡奈譴責美國對哈瓦那發動攻擊，稱此舉「毫無正當理由」。
+</p>
+<p>他在社群媒體發文表示：「古巴從未取得或研發用於攻擊美國領土的攻擊性武器，未來也不會這麼做。」「革命武裝部隊已全面備戰，隨時準備擊退任何侵略。」
+</p>
+<p>古巴外交部副部長德科西奧（Carlos Fernandez de Cossio）是最早對這波攻擊作出回應的古巴官員之一。他在社群平台X展現不屈服立場，引用古巴革命口號寫道：「祖國或死亡，我們必勝！」
+</p>
+<p>古巴外交部長羅德里格斯（Bruno Rodriguez）28日在哈瓦那舉行記者會，宣布古巴與美國斷絕外交關係。
+</p>
+<p>美國已警告古巴不要採取任何報復行動，並告知古巴官員，現階段沒有進一步發動攻擊的計畫，除非古巴採取報復行動。川普警告：「如果古巴對美國採取任何攻擊行動，他們將遭到威力更強、更猛烈的攻擊。」
+</p>
+<p>白宮數月來持續加強施壓古巴共黨領導階層，川普則在過去幾天不斷提出理由，為對古巴動武鋪路。他曾多次指出，古巴的飛彈與無人機計畫可能對美國構成威脅。
+</p>
+<p>近日，超過15架空中加油機飛抵佛羅里達州的軍事基地，適逢先前已宣布的加勒比海訓練演習，演習範圍包括古巴附近海域及美軍關達那摩灣（Guantanamo Bay）海軍基地周邊地區。
+</p>
+<p>美國與古巴官員今年曾多次會談，最近一次是在10月。目前不清楚雙方此後是否還有接觸。
+</p>
+<p>CIA局長雷克里夫（John Ratcliffe）5月中旬率領美國代表團前往哈瓦那，當面向古巴官員下達最後通牒，要求推動政治變革，實屬罕見。雷克里夫說：「我們傳達的訊息是：『別讓委內瑞拉領導人馬杜洛（Nicolas Maduro）的遭遇發生在你們身上。』」
+</p>
+<p>川普任命的美國駐聯合國大使瓦爾茲（Mike Waltz）在26日發布於社群媒體的影片中表示：「這個政權正逐漸站不住腳，搖搖欲墜，在外交上陷入前所未有的孤立。」
+</p>
+<p>據官員表示，美國近幾週已增加在古巴附近的偵察飛行，並持續加強對與古巴政權有關的個人及實體實施經濟制裁。
+</p>
+<p>美國拘捕古巴重要盟友、委內瑞拉總統馬杜洛之後，迫使委內瑞拉臨時政府停止向古巴運送急需的石油，也揚言對其他供應石油給古巴的國家加徵關稅。
+</p>
+<p>這場形同石油封鎖的措施，加劇了古巴長期以來的能源危機，導致大規模停電、觀光客減少，醫療、交通和教育等重要服務也被迫限量提供。
+</p>
+<p>除了古巴的能源部門，美國也將矛頭指向古巴與鄰國的外交關係，向數個拉丁美洲國家施壓，要求終止或縮減一項由古巴醫師參與、廣為人知的醫療合作計畫。
+</p>
+<p>公開航空資料顯示，美軍於今年初加強在古巴外海的情報蒐集飛行。2月4日至5月10日期間，美國海軍與空軍出動有人駕駛飛機及無人機，執行至少25次這類任務，多數集中在古巴兩大城市附近。
+</p>
+<p>偵察飛行大幅增加之際，華府對古巴共黨領導階層的措辭也明顯轉趨強硬。美國5月起訴95歲的古巴前總統勞爾．卡斯楚（Raul Castro），指控他涉入參與1996年擊落邁阿密流亡人士駕駛民用飛機一事，造成包括3名美國人在內的4人死亡。此舉被視為可能是逮捕他的前奏。
+</p>]]></content>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1060211"/>
+    <summary>[Rti央廣新聞]  美國28日攻擊古巴一座海軍造船廠，華府將這次行動形容為「精準打擊」。美國總統川普（Donald Trump）表...</summary>
+    <category term="Rti"/>
+    <category term="中央廣播電臺"/>
+    <category term="Radio Taiwan International"/>
+    <category term="央廣"/>
+    <category term="中央電台"/>
+    <published>2026-12-29T09:45:26+08:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060205]]></id>
     <title>美投資移民門檻修法後首度調升 明年起一般投資須125萬美元</title>
     <updated>2026-12-29T09:18:15+08:00</updated>
@@ -2809,7 +2937,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國國土安全部(DHS)28日在聯邦公報正式刊登公告，明年元旦起，美國投資移民(EB-5)一般投資門檻將提高...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/c6c1539e-ba91-4ba7-92c5-a60c2a183b6b.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fc6c1539e-ba91-4ba7-92c5-a60c2a183b6b.jpg&q=75"/>
 </p>
 <p align="center"><em>美國國土安全部28日公告，明年元旦起，美國投資移民(EB-5)一般投資門檻將提高至125萬美元。</em>
 </p>
@@ -2833,7 +2961,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 位於美洲大陸的巴西、加拿大和墨西哥28日呼籲美國，避免對古巴採取「進一步的軍事行動」，並尊重這個島...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/499397c2-aab9-49ad-b9c7-460377faf49a.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F499397c2-aab9-49ad-b9c7-460377faf49a.jpg&q=75"/>
 </p>
 <p align="center"><em>巴西、加拿大和墨西哥28日呼籲美國，避免對古巴採取「進一步的軍事行動」。 (AI生成圖)</em>
 </p>
@@ -2867,7 +2995,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國28日空襲古巴，捷克參眾議長與在野黨均批評，強調美國應遵守國際法。外長馬欽卡(Petr Macinka)則表...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/396610b9-ba06-4031-8b22-7ff945f43edd.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F396610b9-ba06-4031-8b22-7ff945f43edd.jpg&q=75"/>
 </p>
 <p align="center"><em>美空襲古巴，捷克外交部長馬欽卡表示，美方須說明軍事行動的合法性，若古巴未來政權轉變，捷克可分享1989年後民主建設及經濟轉型經驗，協助古巴推動民主化。(資料照片)</em>
 </p>
@@ -2891,7 +3019,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國總統川普(Donald Trump)聲稱古巴的一項無人機與飛彈計畫對美國構成嚴重威脅，並以此作為28日黎明前...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/d650e70c-a22f-4e61-a61b-452f8f4b8cfc.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fd650e70c-a22f-4e61-a61b-452f8f4b8cfc.jpg&q=75"/>
 </p>
 <p align="center"><em>28日遭美空襲後，古巴軍方人員在現場檢視受損情況。</em>
 </p>
@@ -2945,7 +3073,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國對古巴發動軍事攻擊，引發拉丁美洲國家不同反應。巴西總統魯拉(Luiz Inacio Lula da Silva)憂心...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a743b2db-e7cd-419f-b3fd-27317f475bd4.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fa743b2db-e7cd-419f-b3fd-27317f475bd4.jpg&q=75"/>
 </p>
 <p align="center"><em>美襲古巴後，巴西總統魯拉憂心，美方行動可能開啟干預區域其他國家的先例，危及拉美和平與穩定。 (圖：魯拉臉書)</em>
 </p>
@@ -3013,7 +3141,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 加薩衛生部28日宣布，自從哈瑪斯(Hamas)2023年10月7日發動襲擊、引爆以色列與哈瑪斯的戰爭以來，在這處...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/73f2d96f-5020-42da-a0b3-ec1fe3d57738.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F73f2d96f-5020-42da-a0b3-ec1fe3d57738.jpg&q=75"/>
 </p>
 <p align="center"><em>加薩衛生部28日宣布，自2023年以哈戰爭爆發以來，加薩已有7萬5000人喪生。 (示意圖)</em>
 </p>
@@ -3053,7 +3181,7 @@
 </p>
 <p>2026-12-29 06:29(12-29 06:29更新)
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6293e987-9d81-4773-8ac7-ac1bd968fd6f.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6293e987-9d81-4773-8ac7-ac1bd968fd6f.jpg&q=75"/>
 </p>
 <p>華爾街股市主要指數28日收盤大多下滑，但跌幅不深。 (圖：中央社)
 </p>
@@ -3079,7 +3207,7 @@
 </p>
 <p>2026-12-29 06:23(12-29 06:27更新)
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/4a8f4d23-beb7-4f6e-9891-60f59671758d.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F4a8f4d23-beb7-4f6e-9891-60f59671758d.jpg&q=75"/>
 </p>
 <p>澳洲總理艾班尼斯表示，他的政府反對美國對古巴發動攻擊，並補充說「我們不希望看到另一場戰爭」。(資料照)
 </p>
@@ -3109,7 +3237,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 委內瑞拉反對派領袖、諾貝爾和平獎得主馬查多(Maria Corina Machado)28日發文支持美國攻擊哈瓦那的軍事...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/84079639-b092-48c4-8d96-c965fe483486.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F84079639-b092-48c4-8d96-c965fe483486.jpg&q=75"/>
 </p>
 <p align="center"><em>委內瑞拉反對派領袖馬查多28日發文支持美國攻擊哈瓦那的軍事設施。</em>
 </p>
@@ -3143,7 +3271,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 儘管美國空襲古巴軍事設施和中東地區持續發生油輪遇襲事件，美元走強仍削弱了地緣政治風險對於油價的支...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6a4f9eff-ac0a-4d83-a668-78f110666669.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6a4f9eff-ac0a-4d83-a668-78f110666669.jpg&q=75"/>
 </p>
 <p align="center"><em>國際油價28日在交投清淡情況之下走低。</em>
 </p>
@@ -3167,7 +3295,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 在華府加強限制中國取得先進科技之際，美國國防部決定把中國動態隨機存取記憶體（DRAM）晶片製造商長鑫...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/52aa6d97-c7c0-4fb4-b91c-de1cab1e4809.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F52aa6d97-c7c0-4fb4-b91c-de1cab1e4809.jpg&q=75"/>
 </p>
 <p align="center"><em>美國國防部決定把中國DRAM製造商長鑫存儲，從五角大廈認定協助中國軍方的企業清單中移除。</em>
 </p>
@@ -3193,7 +3321,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 紐約外匯市場日圓匯率於日本時間28日晚間10時30分過後，一度來到1美元兌162.60到162.70日圓區間，是日...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261224000177.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261224000177.jpg&q=75"/>
 </p>
 <p>紐約外匯市場日圓匯率於日本時間28日晚間10時30分過後，一度來到1美元兌162.60到162.70日圓區間。
 </p>
@@ -3217,7 +3345,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國總統川普28日舉行記者會指出，古巴擁有精密武器，威脅美國安全，在更新與強化版的「門羅主義」（M...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/aac65204-8a65-49fe-90c0-af88ce43f881.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Faac65204-8a65-49fe-90c0-af88ce43f881.jpg&q=75"/>
 </p>
 <p align="center"><em>美軍攻擊古巴後，美國總統川普28日舉行記者會。 (圖:X@WhiteHouse)</em>
 </p>
@@ -3241,7 +3369,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國總統川普在美軍28日凌晨攻擊古巴首都哈瓦那的軍事設施後表示，空襲是迫使古巴改變的「第一階段」，...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0e8d1bdc-4123-4b12-a4f7-396b787bb116.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0e8d1bdc-4123-4b12-a4f7-396b787bb116.jpg&q=75"/>
 </p>
 <p align="center"><em>美軍攻擊古巴後，美國總統川普28日舉行記者會。 (圖:X@WhiteHouse)</em>
 </p>
@@ -3265,7 +3393,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國總統川普（Donald Trump）在古巴軍事行動記者會前，接受華爾街日報和紐約時報電話訪問指出，攻擊前...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0764feba-a328-407e-a1a5-a41fe2d9fdcd.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0764feba-a328-407e-a1a5-a41fe2d9fdcd.jpg&q=75"/>
 </p>
 <p align="center"><em>美軍攻擊古巴後，美國總統川普28日舉行記者會。</em>
 </p>
@@ -3293,7 +3421,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國政府主張，稍早空襲哈瓦那是因為古巴對美國構成「威脅」。古巴總統狄亞士－卡奈28日就此反駁稱，古...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ec7a010a-cd34-47a9-801e-1578b933f8d8.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fec7a010a-cd34-47a9-801e-1578b933f8d8.jpg&q=75"/>
 </p>
 <p align="center"><em>古巴總統狄亞士－卡奈28日在哈瓦那舉行的集會上揮舞古巴國旗，抗議美國對該加勒比海島國發動的軍事打擊。</em>
 </p>
@@ -3319,7 +3447,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國軍隊於28日凌晨空襲古巴哈瓦那港一處軍事設施，古巴駐聯合國常駐代表古茲曼（Ernesto Soberon Gu...
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/25043a83-ab02-4567-8fc2-babf088a2aae.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F25043a83-ab02-4567-8fc2-babf088a2aae.jpg&q=75"/>
 </p>
 <p align="center"><em>美軍於28日凌晨空襲古巴後，古巴駐聯合國常駐代表古茲曼(Ernesto Soberon Guzman)呼籲聯合國安理會和聯合國大會召開緊急會議。</em>
 </p>
@@ -3347,7 +3475,7 @@
 </p>
 <p>2026-12-28 22:41(12-28 22:42更新)
 </p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/4df80997-7756-4f3b-806f-537f4086f8a5.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F4df80997-7756-4f3b-806f-537f4086f8a5.jpg&q=75"/>
 </p>
 <p>古巴外交部長羅德里格斯(Bruno Rodriguez)(圖)宣布與美國斷交。資料照片。
 </p>
@@ -3363,143 +3491,5 @@
     <category term="央廣"/>
     <category term="中央電台"/>
     <published>2026-12-28T22:41:19+08:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060174]]></id>
-    <title>美參院民主黨領袖譴責打擊古巴 不滿未徵詢國會意見</title>
-    <updated>2026-12-28T22:17:56+08:00</updated>
-    <author>
-      <name>鍾錦隆</name>
-    </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國聯邦參議院民主黨領袖舒默（Chuck Schumer）今天(28日)譴責川普政府對古巴發動軍事打擊。他表示...
-</p>
-<p>2026-12-28 22:17(12-28 22:22更新)
-</p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a57b4ca8-4b4f-4d59-ac4b-aa69abd57a66.jpg?w=800&ssl=1&quality=75"/>
-</p>
-<p>美國聯邦參議院民主黨領袖舒默（Chuck Schumer）(圖)譴責川普政府襲擊古巴的行動，表示事先並未徵詢國會的意見。資料照片。
-</p>
-<p>美國聯邦參議院民主黨領袖舒默（Chuck Schumer）今天(28日)譴責川普政府對古巴發動軍事打擊。他表示，政府事前並未徵詢他本人或美國國會的意見，並批評當局缺乏足以正當化這場攻擊行動的證據。
-</p>
-<p>法新社報導，舒默在社群平台X發文指出：「川普魯莽的軍事冒險主義，如今竟讓我們在未事先提出任何證據、證明攻擊行動有其正當性的情況下，就對鄰國動武。政府事前並未徵詢我本人或國會的意見。」
-</p>
-<p>另一方面，美國今天對古巴發動打擊後，白宮表示，美國總統川普將於美東時間上午9時30分（台灣時間晚間10時30分）在佛羅里達州的海湖莊園（Mar-a-Lago）召開記者會，向媒體發表談話。
-</p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1060174"/>
-    <summary>[Rti央廣新聞]  美國聯邦參議院民主黨領袖舒默（Chuck Schumer）今天(28日)譴責川普政府對古巴發動軍事打擊。他表示...</summary>
-    <category term="Rti"/>
-    <category term="中央廣播電臺"/>
-    <category term="Radio Taiwan International"/>
-    <category term="央廣"/>
-    <category term="中央電台"/>
-    <published>2026-12-28T22:17:56+08:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060171]]></id>
-    <title>川普下令襲古巴 哥倫比亞總統、西國極右派黨魁叫好</title>
-    <updated>2026-12-28T21:53:39+08:00</updated>
-    <author>
-      <name>余思瑩</name>
-    </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國總統川普(Donald Trump)今天(28日)下令襲擊古巴首都哈瓦那，國際社會從對手到盟友，均紛紛呼籲美國...
-</p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/c6369d7d-efc8-4d24-a8cf-01eed0ef4287.jpg?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>哥倫比亞總統艾思普雷雅(Abelardo de la Espriella) 。資料照。(FB@Abelardo de la Espriella)</em>
-</p>
-<p>美國總統川普(Donald Trump)今天(28日)下令襲擊古巴首都哈瓦那，國際社會從對手到盟友，均紛紛呼籲美國遵守國際法。不過哥倫比亞總統與西班牙極右派政黨「民聲黨」(Vox)黨魁阿巴斯卡爾(Santiago Abascal)卻逆風表態，支持川普對古巴的軍事行動。
-</p>
-<p>路透社報導，哥倫比亞總統艾思普雷雅(Abelardo de la Espriella)今天表示，支持美國對古巴哈瓦那的軍事基礎設施發動徹夜空襲，稱全球民主國家應當捍衛古巴人民的自由。
-</p>
-<p>艾思普雷雅在X上表示：「我對美國針對古巴政權採取的軍事行動表示讚揚。自由世界不能再容忍這個充滿殺戮的共產獨裁政權。」
-</p>
-<p>曾在今年稍早的競選活動中獲得川普支持的艾思普雷雅表示：「古巴重獲自由的時刻已經到來！」
-</p>
-<p>根據法新社，西班牙「民聲黨」黨魁阿巴斯卡爾今天也表示，他支持美國對他所謂的古巴「共產獨裁政權」發動打擊。
-</p>
-<p>曾公開表示自己是川普仰慕者的阿巴斯卡爾，在X發文表示：「我們必須支持任何限制(古巴)政權攻擊其他國家與其人民能力的行動。」
-</p>
-<p>阿巴斯卡爾在2025年1月出席了川普的就職典禮，今年1月也對美軍逮捕委內瑞拉領導人馬杜洛(Nicolas Maduro)一事表示歡迎。
-</p>
-<p>在西班牙上個月的大選後，阿巴斯卡爾的政黨目前正與中間偏右的人民黨(Popular Party)進行協商，試圖在馬德里籌組政府。
-</p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1060171"/>
-    <summary>[Rti央廣新聞]  美國總統川普(Donald Trump)今天(28日)下令襲擊古巴首都哈瓦那，國際社會從對手到盟友，均紛紛呼籲美國...</summary>
-    <category term="Rti"/>
-    <category term="中央廣播電臺"/>
-    <category term="Radio Taiwan International"/>
-    <category term="央廣"/>
-    <category term="中央電台"/>
-    <published>2026-12-28T21:53:39+08:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060172]]></id>
-    <title>美國打古巴 副總統范斯保持沉默引關注</title>
-    <updated>2026-12-28T21:53:22+08:00</updated>
-    <author>
-      <name>鍾錦隆</name>
-    </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 美軍今天(28日)對古巴展開「精準打擊」，總統川普、國防部長赫格塞斯（Pete Hegseth）與國務卿盧比歐（...
-</p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e5d73d20-45f0-439a-893f-a445fc7f0ea8.jpg?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>美軍襲擊古巴，美國副總統范斯(JD Vance)(圖)保持沉默引發外界關注。資料照片。</em>
-</p>
-<p>美軍今天(28日)對古巴展開「精準打擊」，總統川普、國防部長赫格塞斯（Pete Hegseth）與國務卿盧比歐（Marco Rubio)紛紛發文宣揚此事，並強調古巴對美國國安構成威脅，副總統范斯（JD Vance)則保持沉默，引起外界關注。
-</p>
-<p>「紐約郵報」（New York Post）報導，美國國務卿盧比歐與防長赫格塞斯都在社群媒體上大力宣揚這項任務，讓范斯的沉默格外引人注目。
-</p>
-<p>川普拒絕向「華爾街日報」（The Wall Street Journal）透露，范斯是否支持這些打擊行動。
-</p>
-<p>他說：「我現在不想談這件事，但總有一天我們會談到。」 美軍今天凌晨對古巴無人機展開打擊行動時，范斯並不在佛羅里達州海湖俱樂部（Mar-a-Lago），當時與川普在一起的是盧比歐、赫格塞斯及白宮幕僚長米勒（Stephen Miller）。
-</p>
-<p>美國「國際財經日報」（International Business Times）報導，范斯曾表示擔憂川普政府在世界各地發動軍事打擊的決定；他最近更聲稱，與伊朗的戰爭是共和黨在期中選舉失利的重要因素。
-</p>
-<p>范斯也試圖將自己塑造成與伊朗談判的協商者。據報，他曾向伊朗當局傳送書面訊息，提議直接對話以「避免局勢升級」。
-</p>
-<p>美國新聞網站Axios披露，范斯與美國財政部長貝森特（Scott Bessent）一同傳送這則訊息，這似乎是為避免美伊恢復全面敵對行動所做的最後努力。
-</p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1060172"/>
-    <summary>[Rti央廣新聞]  美軍今天(28日)對古巴展開「精準打擊」，總統川普、國防部長赫格塞斯（Pete Hegseth）與國務卿盧比歐（...</summary>
-    <category term="Rti"/>
-    <category term="中央廣播電臺"/>
-    <category term="Radio Taiwan International"/>
-    <category term="央廣"/>
-    <category term="中央電台"/>
-    <published>2026-12-28T21:53:22+08:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1060170]]></id>
-    <title>美軍襲擊哈瓦那 邁阿密古巴裔民眾街頭慶祝</title>
-    <updated>2026-12-28T21:43:47+08:00</updated>
-    <author>
-      <name>鍾錦隆</name>
-    </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國今天(28日)凌晨宣布已對古巴採取軍事行動後，在美國佛羅里達州邁阿密有大批古巴裔民眾聚集在當地...
-</p>
-<p>2026-12-28 21:43(12-28 21:44更新)
-</p>
-<p align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/218b78de-f6eb-4e5d-a0af-4f88f627ae26.jpg?w=800&ssl=1&quality=75"/>
-</p>
-<p>美軍襲擊古巴，大批古巴裔民眾聚集在邁阿密小哈瓦那社區街頭慶祝。
-</p>
-<p>美國今天(28日)凌晨宣布已對古巴採取軍事行動後，在美國佛羅里達州邁阿密有大批古巴裔民眾聚集在當地1家知名古巴餐廳外慶祝。
-</p>
-<p>美國總統川普（Donald Trump）今天表示，美國對古巴的無人機和飛彈計畫發動精準打擊，古巴首都哈瓦那的1處軍事設施及港口的海軍造船廠已遭摧毀。
-</p>
-<p>佛州媒體Wesh 2報導，在邁阿密小哈瓦那區（Little Havana）的凡爾賽餐廳（Versailles Restaurant）外，群眾揮舞古巴國旗、敲打鍋碗瓢盆歡慶。對當地許多跨世代古巴裔美國人而言，這場打擊意義非凡。
-</p>
-<p>美國前聯邦參議員馬蒂內茲（Mel Martinez）表示，古巴鄰近佛州，加上考量到其據報擁有的軍事能力，令人對美國安全感到擔憂。
-</p>
-<p>他說：「1個距離我國海岸如此近的國家，一旦擁有具攻擊能力的武器，例如航程達300至400英里（約480至640公里）的無人機，我認為就對我國的安全保障構成立即威脅。」
-</p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1060170"/>
-    <summary>[Rti央廣新聞]  美國今天(28日)凌晨宣布已對古巴採取軍事行動後，在美國佛羅里達州邁阿密有大批古巴裔民眾聚集在當地...</summary>
-    <category term="Rti"/>
-    <category term="中央廣播電臺"/>
-    <category term="Radio Taiwan International"/>
-    <category term="央廣"/>
-    <category term="中央電台"/>
-    <published>2026-12-28T21:43:47+08:00</published>
   </entry>
 </feed>

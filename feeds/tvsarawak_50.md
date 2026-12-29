@@ -204,6 +204,32 @@ Bagaimanapun, kedua-dua insiden disiasat secara berasingan dan polis belum membu
 
 
 ---
+### Abang Johari mahu keperluan pembangunan Muara Tuang dikenal pasti
+
+*2026-12-28 14:45｜Ahmad Burhanuddin*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222926.559.png&q=75"></div>
+
+KOTA SAMARAHAN, 28 Dis: Ahli Dewan Undangan Negeri (ADUN) Muara Tuang, Dr Dayang Nurfizawati Abang Abdul Karim diminta mengemukakan senarai keperluan pembangunan di kawasan itu untuk diteliti dan diberi perhatian oleh Kerajaan Sarawak.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, Kerajaan Sarawak bersedia meneliti setiap keperluan yang dikenal pasti bagi memastikan kemudahan asas dan infrastruktur diperlukan penduduk dapat disediakan secara berperingkat.
+
+“Bagi Muara Tuang, perkara itu terpulang kepada wakil rakyat baharu. Beliau mengetahui perkara yang masih kurang di kawasannya. Senaraikan sahaja dan kita akan mengaturnya,” katanya.
+
+Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
+
+Menurut Abang Johari, antara keutamaan pembangunan yang boleh diberi perhatian termasuk menaik taraf jalan raya, membina dewan dan menyediakan kemudahan infrastruktur lain yang diperlukan penduduk.
+
+Katanya, Kerajaan Sarawak mempunyai peruntukan bagi melaksanakan projek pembangunan dan akan terus meningkatkan jumlah peruntukan berkenaan dari tahun ke tahun mengikut keperluan.
+
+“Kerajaan kita sememangnya mempunyai peruntukan dan kita akan meningkatkannya dari tahun ke tahun secara berperingkat,” ujarnya.
+
+Dalam pada itu, Abang Johari turut menyentuh latar belakang profesional Dr Dayang Nurfizawati atau lebih dikenali sebagai Dr Fifi yang mempunyai pengalaman dalam industri minyak dan gas antarabangsa.
+
+Beliau berharap pengalaman dan kepakaran yang dimiliki wakil rakyat berkenaan dapat dimanfaatkan untuk membawa pembangunan dan meningkatkan kesejahteraan masyarakat di kawasan Muara Tuang.-TVS
+
+
+---
 ### Lepas jawatan demi menjaga imej dan reputasi parti
 
 *2026-12-28 11:55｜Izzah Kamilah Yunus*
@@ -236,29 +262,37 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 
 
 ---
-### Abang Johari mahu keperluan pembangunan Muara Tuang dikenal pasti
+### 砂新内阁重塑经济布局 施政思维从守财转造财
 
-*2026-12-28 14:45｜Ahmad Burhanuddin*
+*2026-12-28 10:08｜更新：2026-12-28 10:15｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222926.559.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-28-181507.png&q=75"></div>
 
-KOTA SAMARAHAN, 28 Dis: Ahli Dewan Undangan Negeri (ADUN) Muara Tuang, Dr Dayang Nurfizawati Abang Abdul Karim diminta mengemukakan senarai keperluan pembangunan di kawasan itu untuk diteliti dan diberi perhatian oleh Kerajaan Sarawak.
+（古晋28日讯）砂新内阁大幅重组，不仅涉及人事调整及部门职权重新分配，更释放出砂未来经济发展与治理模式转型的重要信号。
 
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, Kerajaan Sarawak bersedia meneliti setiap keperluan yang dikenal pasti bagi memastikan kemudahan asas dan infrastruktur diperlukan penduduk dapat disediakan secara berperingkat.
+时事评论员沈铂斯认为，这次内阁布局最核心的信号，在于砂政府正朝向企业化及项目导向的治理模式迈进，而砂总理拿督巴丁宜丹斯里阿邦佐哈里将财政事务交由砂副总理拿督阿玛道格拉斯掌管，自己则专注于能源及新经济领域，也反映其施政思维正从过去的“守财”，转向更积极的“造财”。
 
-“Bagi Muara Tuang, perkara itu terpulang kepada wakil rakyat baharu. Beliau mengetahui perkara yang masih kurang di kawasannya. Senaraikan sahaja dan kita akan mengaturnya,” katanya.
+沈铂斯今日接受本台记者访问时指出，过去砂总理兼任财政部长，主要着重于掌握整体财政大局及管理政府资源。然而，随着砂迈入新经济发展阶段，阿邦佐哈里此次重新调整职权分配，显然有意将更多精力投入具备长远经济潜力的领域。
 
-Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
+“现在阿邦佐把财政和基本建设事务交给道格拉斯，自己直接掌管能源、砂石油公司、绿色经济及砂未来主权财富基金。说白了，就是从‘守财’转向‘造财’。”
 
-Menurut Abang Johari, antara keutamaan pembangunan yang boleh diberi perhatian termasuk menaik taraf jalan raya, membina dewan dan menyediakan kemudahan infrastruktur lain yang diperlukan penduduk.
+沈铂斯指出，随着数码及通讯事务独立成为一个新部门，砂政府未来五年的经济发展方向也更加明确。
 
-Katanya, Kerajaan Sarawak mempunyai peruntukan bagi melaksanakan projek pembangunan dan akan terus meningkatkan jumlah peruntukan berkenaan dari tahun ke tahun mengikut keperluan.
+他认为，砂未来将不再只是依赖传统基本设施建设及天然资源出口，而是进一步通过新能源、绿色经济及数码科技等领域，创造实际经济效益，加快落实《2030年后冠病疫情发展策略》。
 
-“Kerajaan kita sememangnya mempunyai peruntukan dan kita akan meningkatkannya dari tahun ke tahun secara berperingkat,” ujarnya.
+“这也意味着，砂政府的施政重点将不仅局限于传统发展建设，更着重于如何将现有资源及产业优势，转化为可持续的经济收益与长远发展动力。”
 
-Dalam pada itu, Abang Johari turut menyentuh latar belakang profesional Dr Dayang Nurfizawati atau lebih dikenali sebagai Dr Fifi yang mempunyai pengalaman dalam industri minyak dan gas antarabangsa.
+内阁扩编考验行政效率 绩效评估确保政策落实
 
-Beliau berharap pengalaman dan kepakaran yang dimiliki wakil rakyat berkenaan dapat dimanfaatkan untuk membawa pembangunan dan meningkatkan kesejahteraan masyarakat di kawasan Muara Tuang.-TVS
+不过，沈铂斯也提醒，随着内阁阵容扩大、部门分工日益细化，跨部门之间的行政协调及政策执行效率，将成为新内阁必须面对的挑战。
+
+他指出，更明确的部门分工有助于各部门专注于不同发展领域，但若缺乏有效协调机制，也可能增加行政成本，甚至影响政策落实速度。
+
+他认为，阿邦佐哈里宣布将在明年首季对新内阁成员进行关键绩效指标（KPI）评估，正是意识到内阁扩编后可能面对的行政效率问题。
+
+“部门越分越细，行政协调的难度也会跟着上升。提前进行绩效评估，就是为了防止团队扩大之后，效率反而变慢。”
+
+沈铂斯认为，新内阁能否发挥部门重组的预期效益，关键不仅在于人事布局及职权分配，更在于各部门能否有效协调、落实政策，并将砂经济发展蓝图转化为实际成果。
 
 
 ---
@@ -391,40 +425,6 @@ Beliau berharap pengalaman dan kepakaran yang dimiliki wakil rakyat berkenaan da
 沈铂斯强调，政治委任既是肯定，也是一份责任，而人民最终关注的并非一个政党拥有多少官职，而是这些职位能否为社会带来实质改变。
 
 他指出，未来五年，砂人联党能否将政治参与及行政资源转化为实际施政成果，并有效回应基层民意与选民期待，将是衡量该党执政表现的重要依据。
-
-
----
-### 砂新内阁重塑经济布局 施政思维从守财转造财
-
-*2026-12-28 10:08｜更新：2026-12-28 10:15｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-28-181507.png&q=75"></div>
-
-（古晋28日讯）砂新内阁大幅重组，不仅涉及人事调整及部门职权重新分配，更释放出砂未来经济发展与治理模式转型的重要信号。
-
-时事评论员沈铂斯认为，这次内阁布局最核心的信号，在于砂政府正朝向企业化及项目导向的治理模式迈进，而砂总理拿督巴丁宜丹斯里阿邦佐哈里将财政事务交由砂副总理拿督阿玛道格拉斯掌管，自己则专注于能源及新经济领域，也反映其施政思维正从过去的“守财”，转向更积极的“造财”。
-
-沈铂斯今日接受本台记者访问时指出，过去砂总理兼任财政部长，主要着重于掌握整体财政大局及管理政府资源。然而，随着砂迈入新经济发展阶段，阿邦佐哈里此次重新调整职权分配，显然有意将更多精力投入具备长远经济潜力的领域。
-
-“现在阿邦佐把财政和基本建设事务交给道格拉斯，自己直接掌管能源、砂石油公司、绿色经济及砂未来主权财富基金。说白了，就是从‘守财’转向‘造财’。”
-
-沈铂斯指出，随着数码及通讯事务独立成为一个新部门，砂政府未来五年的经济发展方向也更加明确。
-
-他认为，砂未来将不再只是依赖传统基本设施建设及天然资源出口，而是进一步通过新能源、绿色经济及数码科技等领域，创造实际经济效益，加快落实《2030年后冠病疫情发展策略》。
-
-“这也意味着，砂政府的施政重点将不仅局限于传统发展建设，更着重于如何将现有资源及产业优势，转化为可持续的经济收益与长远发展动力。”
-
-内阁扩编考验行政效率 绩效评估确保政策落实
-
-不过，沈铂斯也提醒，随着内阁阵容扩大、部门分工日益细化，跨部门之间的行政协调及政策执行效率，将成为新内阁必须面对的挑战。
-
-他指出，更明确的部门分工有助于各部门专注于不同发展领域，但若缺乏有效协调机制，也可能增加行政成本，甚至影响政策落实速度。
-
-他认为，阿邦佐哈里宣布将在明年首季对新内阁成员进行关键绩效指标（KPI）评估，正是意识到内阁扩编后可能面对的行政效率问题。
-
-“部门越分越细，行政协调的难度也会跟着上升。提前进行绩效评估，就是为了防止团队扩大之后，效率反而变慢。”
-
-沈铂斯认为，新内阁能否发挥部门重组的预期效益，关键不仅在于人事布局及职权分配，更在于各部门能否有效协调、落实政策，并将砂经济发展蓝图转化为实际成果。
 
 
 ---

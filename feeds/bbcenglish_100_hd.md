@@ -94,6 +94,14 @@ Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie
 
 
 ---
+### VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027
+
+*2026-12-29 01:44*
+
+Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.
+
+
+---
 ### Hasina's foiled homecoming tests India's gamble on Bangladesh
 
 *2026-12-29 00:02*
@@ -123,14 +131,6 @@ Lack of end-of-life rural hospital care cost Eileen Jones time with her husband,
 *2026-12-28 11:14*
 
 Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.
-
-
----
-### I was love-bombed and stalked on Snapchat
-
-*2026-12-28 06:18*
-
-Gaia Rose Cawley says it took a conversation with university staff to realise she was experiencing abuse.
 
 
 ---

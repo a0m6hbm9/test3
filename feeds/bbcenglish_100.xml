@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T00:02:30+00:00</updated>
+  <updated>2026-12-29T01:44:59+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -131,6 +131,16 @@
     <published>2026-12-28T12:02:11+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm8e00xw37lno</id>
+    <title>VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027</title>
+    <updated>2026-12-29T01:44:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm8e00xw37lno"/>
+    <summary>Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.</summary>
+    <published>2026-12-29T01:44:59+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c68jj8vmkvpko</id>
     <title>Hasina's foiled homecoming tests India's gamble on Bangladesh</title>
     <updated>2026-12-29T00:02:30+00:00</updated>
@@ -169,16 +179,6 @@
     <link href="https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o"/>
     <summary>Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.</summary>
     <published>2026-12-28T11:14:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqd01k5xle15o</id>
-    <title>I was love-bombed and stalked on Snapchat</title>
-    <updated>2026-12-28T06:18:58+00:00</updated>
-    <content type="html"><![CDATA[<p>Gaia Rose Cawley says it took a conversation with university staff to realise she was experiencing abuse.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqd01k5xle15o"/>
-    <summary>Gaia Rose Cawley says it took a conversation with university staff to realise she was experiencing abuse.</summary>
-    <published>2026-12-28T06:18:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o</id>

@@ -118,7 +118,7 @@
 
 据海军介绍，“茶山丁若镛”号长170米、宽21米，8200吨级，配备最新宙斯盾战斗系统、韩国型垂直发射系统和尖端综合声纳探测系统。相较既有的“世宗大王”级宙斯盾驱逐舰，其战斗能力、机动性和生命力均实现跨越式提升。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103001/35/1030013561_0:143:3119:1391_1920x0_80_0_0_873bfec310bfbb4fd91c13b0fe4d5e7b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国海军 - 俄罗斯卫星通讯社, 1920, 24.07.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103001%2F35%2F1030013561_0%3A143%3A3119%3A1391_1920x0_80_0_0_873bfec310bfbb4fd91c13b0fe4d5e7b.jpg&q=75"></div><p align="center"><em>韩国海军 - 俄罗斯卫星通讯社, 1920, 24.07.2026</em></p>
 
 標籤：韩国、海军、驱逐舰
 
@@ -1394,7 +1394,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Kristina Solovyova
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F16%2F1074759241_446%3A288%3A3028%3A1740_1920x0_80_0_0_39a342d5c6ca762ba9bc04aeb705b124.jpg.webp&q=75"></div><p align="center"><em>普京：俄罗斯与盟友的关系在所有方向稳步发展 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F16%2F1074759241_446%3A288%3A3028%3A1740_1920x0_80_0_0_25dbad0e697d9a36f8a87e9361e9415f.jpg&q=75"></div><p align="center"><em>普京：俄罗斯与盟友的关系在所有方向稳步发展 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
 
 俄罗斯总统弗拉基米尔·普京表示，俄罗斯与盟友的关系在所有方向都在稳步发展。
 
