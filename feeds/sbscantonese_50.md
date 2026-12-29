@@ -1,3 +1,11 @@
+### SBS廣東話新聞（2026 年 12 月 29 日）
+
+*2026-12-29 11:06*
+
+2026 年 12 月 29 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【人物誌】超市「半價」未必最抵 ? 移澳科技總監寫App追蹤價格
 
 *2026-12-29 10:00*
@@ -387,11 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-22 09:32*
 
 2026 年 12 月 22 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS 晚間新聞 (2026 年 12 月 21 日)
-
-*2026-12-21 18:30*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese

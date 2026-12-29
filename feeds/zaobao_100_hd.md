@@ -404,6 +404,24 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 
 ---
+### 中国外交部提醒该国公民近期暂勿赴古巴
+
+*2026-12-29 07:53｜联合早报*
+
+美国对古巴发动军事袭击后，中国外交部提醒中国公民近期暂勿前往古巴。
+
+据新华社报道，中国外交部和中国驻古巴使馆星期一（12月28日）提醒中国公民近期暂勿前往古巴，已在当地人员和机构密切关注安全形势，加强安全防范，避免接近敏感设施，做好各项应急准备。
+
+中国外交部和中国驻古巴使馆也吁请中国公民，如遇紧急情况，及时拨打当地应急电话并联系中国驻古巴使馆寻求协助。
+
+美国的上述军事袭击已引发国际社会强烈反弹。中国外交部批评美国“再次对一个主权国家动武，严重违反国际法，侵犯古巴主权，违反《联合国宪章》宗旨和原则，威胁拉美和加勒比地区乃至世界和平与安全，中方予以强烈谴责”。
+
+中国外交部星期一在官网上说，中国敦促美国立即停止对古巴的军事行动、封锁制裁等任何形式的胁迫施压。中国将同国际社会一道，坚定支持古巴维护国家主权和安全。
+
+標籤：美国、古巴、中国外交部
+
+
+---
 ### 缪宗翰：当特朗普说出“台湾是中国的一部分”
 
 *2026-12-29 05:00｜缪宗翰*
@@ -426,7 +444,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 23:45｜庄慧良*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe54b3d1e7b18a484eb25c9b0ec4c370909e0e347a44b861625ff1c6a0b8977a4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>受惠于人工智能出口畅旺，台湾主计总处11月底上修2026年经济成长率至13.28%，创近半世纪高点。图为台北101大厦。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e54b3d1e7b18a484eb25c9b0ec4c370909e0e347a44b861625ff1c6a0b8977a4?w=1200&ssl=1&quality=75"></div><p align="center"><em>受惠于人工智能出口畅旺，台湾主计总处11月底上修2026年经济成长率至13.28%，创近半世纪高点。图为台北101大厦。 （路透社）</em></p>
 
 受惠于AI（人工智能）发展，台湾今年经济成长相当亮丽，但中央大学台湾经济发展研究中心执行长吴大任星期一（12月28日）指出，美国明年初对AI数据中心高碳排加强环境监管，并进一步加强对东南亚的科技出口管制，这两项变数将对台湾出口造成很大冲击。
 
@@ -438,9 +456,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 但姚睿指出，随着美国期中选举翻盘、英伟达首席执行长黄仁勋事件，以及美国12月通过的晶片出口管制法案纳管高阶晶片、云端运算，并联手盟国压制设备销往东南亚，市场对AI的叙事已经改变，估值也作下修。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F34defca788bfcef43732dce05769baf760f2563d216338e8af6390c7f775217b&q=75"></div><p align="center"><em>庄慧良：台湾近半世纪最热经济增长为何多数人无感？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/34defca788bfcef43732dce05769baf760f2563d216338e8af6390c7f775217b?w=1200&ssl=1&quality=75"></div><p align="center"><em>庄慧良：台湾近半世纪最热经济增长为何多数人无感？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbcdae1a07a9ee01a584735571736af672060240502b8eae60a375954128e32d8&q=75"></div><p align="center"><em>签或不签？对华AI晶片出口管制法案令特朗普陷两难</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bcdae1a07a9ee01a584735571736af672060240502b8eae60a375954128e32d8?w=1200&ssl=1&quality=75"></div><p align="center"><em>签或不签？对华AI晶片出口管制法案令特朗普陷两难</em></p>
 
 台湾经济部12月下旬评估称，台湾厂商主要客户为美国，美国的新措施对明年出口及经济成长冲击有限。
 
@@ -466,7 +484,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 23:18｜沈泽玮*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3506630d0e8651477406c150f533968a14fad6ae5afab95dba88c931a5053499%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普（右）12月15日在佛罗里达州多拉尔的高尔夫俱乐部，设晚宴款待中国国家主席习近平（左）。 （REUTERS）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3506630d0e8651477406c150f533968a14fad6ae5afab95dba88c931a5053499?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普（右）12月15日在佛罗里达州多拉尔的高尔夫俱乐部，设晚宴款待中国国家主席习近平（左）。 （REUTERS）</em></p>
 
 针对美国总统特朗普在社媒发文再称“台湾是中国一部分”， 台湾外交部回应，“相关错误言论无助于台美共同确保超智能（Super Intelligence，简称SI）民主供应链的全球领先地位” ； 中国大陆外交部则重申，一个中国原则是中美三个联合公报确立的政治基础 。
 
@@ -514,7 +532,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 23:00｜王纬温*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00311674b8f4b4ca64616062358d653ee32ffd950ad3360606e6a708d18997ad%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国海警永暑舰11月27日在中国与菲律宾存在争议的南中国海仙宾礁附近海域开展执法巡查。 （新华社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/00311674b8f4b4ca64616062358d653ee32ffd950ad3360606e6a708d18997ad?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海警永暑舰11月27日在中国与菲律宾存在争议的南中国海仙宾礁附近海域开展执法巡查。 （新华社）</em></p>
 
 长期研究南中国海问题的中国学者吴士存研判，2027年南中国海可能有三处暗礁—— 中国和菲律宾在仁爱礁（菲称阿云津礁）的对峙 、 中菲在黄岩岛（菲称斯卡伯勒浅滩）的碰撞风险 ，以及美国、日本、菲律宾与澳大利亚针对中国的四国机制。不过他认为，总体形势仍稳定可控。
 
@@ -526,9 +544,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 吴士存警告，2027年南中国海问题可能有三处暗礁，即中菲在仁爱礁的对峙、中菲在黄岩岛的碰撞风险，以及美日菲澳上月建立针对中国的新四国机制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0356abe25a78b8f52698855964fe23fb11989c73977bc59b7a724df123a0b922&q=75"></div><p align="center"><em>大陆科考船在吕宋海峡海缆附近作业时间两年增近五倍</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0356abe25a78b8f52698855964fe23fb11989c73977bc59b7a724df123a0b922?w=1200&ssl=1&quality=75"></div><p align="center"><em>大陆科考船在吕宋海峡海缆附近作业时间两年增近五倍</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4ff097a53a8b45fa33592036df5626e6e0a64e7edecef285402f5294097f24da&q=75"></div><p align="center"><em>中国海警强调仙宾礁常态化巡查 凸显在争议海域存在</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4ff097a53a8b45fa33592036df5626e6e0a64e7edecef285402f5294097f24da?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海警强调仙宾礁常态化巡查 凸显在争议海域存在</em></p>
 
 他认为，黄岩岛发生暴雷的风险可能大于仁爱礁，因为美澳日等域外国家不断在那片海域附近开展针对中国的军事演习和联合航巡。他说：“如果没有一个共同遵守的规则，那就可能发生意外碰撞的风险。意外碰撞如果处置不当，可能导致冲突升级。”
 
@@ -552,7 +570,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 21:51｜察客*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F323978b68615722b66d50a28f12e5e24551cf53a9b8cc705fff4a50c85bbf3d5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/323978b68615722b66d50a28f12e5e24551cf53a9b8cc705fff4a50c85bbf3d5?w=1200&ssl=1&quality=75"></div>
 
 一名市民平安夜（12月24日）在北京一座天主教堂前的圣诞树前自拍。 （法新社）
 
@@ -570,7 +588,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 18:10｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc326c1919a098636d8319e303ddc5dc4d719c8f887e3654d082c9f4019c1ca0f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国比亚迪集团董事长兼总裁王传福（左）2024年4月出席中国智驾科技公司地平线发布会，与地平线创办人余凯（右）宣布征程6系列合作。 （地平线微信公号）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c326c1919a098636d8319e303ddc5dc4d719c8f887e3654d082c9f4019c1ca0f?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国比亚迪集团董事长兼总裁王传福（左）2024年4月出席中国智驾科技公司地平线发布会，与地平线创办人余凯（右）宣布征程6系列合作。 （地平线微信公号）</em></p>
 
 中国电动车巨企比亚迪与中国智驾科技公司地平线签署五年协议，将深化智驾等领域的合作，比亚迪也将斥资7.8亿港元（1.29亿新元）增持地平线股权。
 
@@ -618,9 +636,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 美国总统特朗普在他的第一个总统任期内，和中国国家主席习近平一共会晤了五次；在第二个任期内，迄今已会晤了五次，其中四次就在2026年里进行。这样频密的元首会晤，在中美外交史上极为罕见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fba9d7efa703807ba299533e24380f3c70b535b31fc6b2827901cd295c66dc123&q=75"></div><p align="center"><em>2026年5月15日，中国国家主席习近平（前排左）向美国总统特朗普（前排右），介绍北京中南海领导人办公区。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ba9d7efa703807ba299533e24380f3c70b535b31fc6b2827901cd295c66dc123?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年5月15日，中国国家主席习近平（前排左）向美国总统特朗普（前排右），介绍北京中南海领导人办公区。（路透社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F98b6d19c7ef4c1b7fe16e297663a371156b44c9945fec7fdf28073f3c4e6b208&q=75"></div><p align="center"><em>2026年9月24日，特朗普（左）与习近平在美国华盛顿特区的白宫并肩同行。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/98b6d19c7ef4c1b7fe16e297663a371156b44c9945fec7fdf28073f3c4e6b208?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年9月24日，特朗普（左）与习近平在美国华盛顿特区的白宫并肩同行。（路透社）</em></p>
 
 美中作为世界第一和第二大经济体，近年来大打贸易战、关税战、科技战，世界各国关注中美经济会否全面脱钩，担心被迫选边站。所以，特朗普和习近平每次的会晤和互动，都牵动全球关注。
 
@@ -630,11 +648,11 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 北京也注意到特朗普的政治焦虑。所以当共和党中期选举惨败、失去对美国国会参众两院的掌控，中方充分把握在深圳举办亚太经济合作组织（APEC）峰会的机会，习近平罕有地亲自到机场停机坪，给予声望受挫的特朗普热烈欢迎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F44eee145c9151f4f16179554553dc86a4af710a91b15e8a8c7f4b78597d3094d&q=75"></div><p align="center"><em>视频截图显示，11月19日在深圳举行的亚太经合组织（APEC）领导人峰会上，特朗普（披蓝色围巾者）和习近平（披红色围巾者）在乘坐自动扶梯时，相互向对方伸出援手。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/44eee145c9151f4f16179554553dc86a4af710a91b15e8a8c7f4b78597d3094d?w=1200&ssl=1&quality=75"></div><p align="center"><em>视频截图显示，11月19日在深圳举行的亚太经合组织（APEC）领导人峰会上，特朗普（披蓝色围巾者）和习近平（披红色围巾者）在乘坐自动扶梯时，相互向对方伸出援手。（路透社）</em></p>
 
 这样的温暖，特朗普点滴在心头。12月轮到迈阿密主办二十国集团（G20）峰会时，他不只投桃报李，给予习近平独有的尊荣接待，美方更宣布将中美贸易休战期再延长半年，至2027年7月10日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa3f6c747c7fc698ed8f8cbd80e6eddf3ffd64f15e48125b6a2a997737443b201&q=75"></div><p align="center"><em>2026年12月14日，特朗普（右）在迈阿密郊区的多拉尔度假村举行的二十国集团（G20）领导人峰会首次全体会议期间，与坐在旁边的习近平握手。（法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a3f6c747c7fc698ed8f8cbd80e6eddf3ffd64f15e48125b6a2a997737443b201?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月14日，特朗普（右）在迈阿密郊区的多拉尔度假村举行的二十国集团（G20）领导人峰会首次全体会议期间，与坐在旁边的习近平握手。（法新社）</em></p>
 
 元首外交固然为中美经贸摩擦提供一层润滑作用，但双方在战略竞争中的结构性矛盾依然存在；何况，特朗普即将面对民主党掌控国会、共和党内异议增多的“跛脚鸭”执政困境。2027年的中美关系，距离北京所期盼的“建设性战略稳定”，恐怕还有不小的现实差距。
 
@@ -660,25 +678,41 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 
 ---
-### 新央企中国特种化工集团上月注册成立
+### 数千古巴人走上哈瓦那街头抗议美军空袭
 
-*2026-12-28 16:20｜联合早报*
+*2026-12-29 08:06｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/711490ddcf68b64988aeb614113025a6b0e7389f921fd2070f0f3e73512ebfee?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日，古巴民众挥舞国旗，沿着哈瓦那的滨海大道游行。古巴总统迪亚斯-卡内尔此前呼吁民众保持冷静，做好抵抗入侵的准备。 （路透社）</em></p>
 
-今年组建的第二家中国中央企业——中国特种化工集团有限公司，已于上月在北京注册成立，注册资本为100亿元人民币（19.31亿新元）。
+美军战机轰炸古巴首都哈瓦那的军事设施后，数千名古巴人走上街头，谴责美军的袭击，并誓言抵抗美国任何进一步的军事行动。
 
-《北京日报》旗下新媒体“长安街知事”星期一（12月28日）报道，中国国家企业信用信息公示系统显示，中国特种化工集团有限公司已于11月6日注册成立，企业住所位于北京市西城区，注册资本100亿元人民币。
+路透社报道，66岁的古巴总统迪亚斯-卡内尔星期一（12月28日）身穿军装发表讲话，呼吁民众保持冷静，并做好准备，一旦遭入侵就奋起抵抗。
 
-公司经营范围涉及军用火炸药、固体推进剂、军用防护器材及新材料等领域的研发、生产、销售和服务，以及军用火炸药的销毁处置和再生利用等。
+游行在迪亚斯-卡内尔发表讲话后展开。民众挥舞旗帜，沿着哈瓦那历史悠久的滨海大道游行，有的牵着年幼的孩子，有的推着脚踏车，还有的拄着拐杖。
 
-中国国务院国资委12月2日发布公告称，经国务院批准，组建中国特种化工集团有限公司，由国务院国资委代表国务院履行出资人职责，并列入其履行出资人职责的企业名单。
+美国总统特朗普称，美军的空袭“彻底摧毁”了古巴准备用来袭击美国的无人机和其他武器。古巴政府斥这一说法是诽谤，指美方以此为借口袭击古巴。
 
-企业信息显示，中国特种化工集团有限公司法定代表人为朱鹏。公司的登记机关为北京市市场监督管理局。
+52岁的哈瓦那居民古斯曼（Lisette Guzman）说：“如果他们日后入侵，我不知道我们能否获胜，但我们绝不会让他们轻易得逞。我们知道如何自卫。”
 
-中国特种化工集团是继今年10月成立的国家数据集团之后，中国今年组建的第二家央企。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F422ed389a792a5371c58d065cf40bd69b1f9dd86679d3aba99de4e1ce2997ba3&q=75"></div><p align="center"><em>古巴要求联合国召开紧急会议讨论美军空袭</em></p>
 
-標籤：中国、中国国务院
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/06f77e0dde497107e3b99dd91ad492d67c41e8a4683f62a9581c975ffa4cb581?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国打击哈瓦那港军事设施 古巴宣布与美断交</em></p>
+
+古巴官员说，美军凌晨的空袭造成一人受伤。
+
+33岁的哈瓦那居民加西亚（Alejandro Garcia）认为，尽管古巴人各有不同看法，但如果美国再次发动袭击，造成更多伤亡，民众将团结起来。
+
+他说：“政府的回应恰到好处，既展现我们是一个坚定不移、坚韧不拔的民族，也证明我们不是委内瑞拉，我们不会屈服。”
+
+近一年前，美军夜袭委内瑞拉，抓走时任总统马杜罗。马杜罗目前因贩毒指控被关押在美国，他否认有关指控。
+
+自卡斯特罗1959年领导古巴革命以来，古巴一直由共产党执政。当地鲜少出现反政府示威，2021年参与示威的民众因扰乱公共秩序、煽动叛乱等罪名迅速被判监。
+
+在美国迈阿密的“小哈瓦那”，一些古巴侨民则庆祝美军发动空袭，希望古巴迎来积极改变。
+
+法国巴黎和西班牙马德里也爆发抗议活动。巴黎示威者在共和国广场焚烧美国国旗，马德里则有数百人手持古巴国旗集会，部分示威者呼吁欧盟采取更强硬的立场，另一些则要求美国结束对古巴长期实施的贸易禁运。
+
+標籤：美国、古巴、抗议、美军、空袭、游行、袭击
 
 
 ---
@@ -686,7 +720,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 07:41｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9b6ac7390e7b3b24ce6a14fcf6537b5d2e28a4d7e8fd31f025db966b908fb98b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9b6ac7390e7b3b24ce6a14fcf6537b5d2e28a4d7e8fd31f025db966b908fb98b?w=1200&ssl=1&quality=75"></div>
 
 联合国秘书长古特雷斯谴责美军空袭古巴，指此举违反国际法。 （路透社）
 
@@ -698,11 +732,11 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 联合国秘书长古特雷斯指美军的袭击违反国际法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F422ed389a792a5371c58d065cf40bd69b1f9dd86679d3aba99de4e1ce2997ba3&q=75"></div><p align="center"><em>古巴要求联合国召开紧急会议讨论美军空袭</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/422ed389a792a5371c58d065cf40bd69b1f9dd86679d3aba99de4e1ce2997ba3?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴要求联合国召开紧急会议讨论美军空袭</em></p>
 
 美国打击哈瓦那港军事设施 古巴宣布与美断交
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06f77e0dde497107e3b99dd91ad492d67c41e8a4683f62a9581c975ffa4cb581&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/06f77e0dde497107e3b99dd91ad492d67c41e8a4683f62a9581c975ffa4cb581?w=1200&ssl=1&quality=75"></div>
 
 特朗普称，古巴对美国构成直接军事威胁，是他下令发动袭击的原因。古巴否认这一说法。
 
@@ -714,7 +748,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 07:13｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F328b05919d030e294e84dcfca2a3c172367782caf9bc436433d5e4d866597bd7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，俄罗斯总统普京在莫斯科克里姆林宫接受媒体访问时说，俄军曾试图在导弹进入芬兰境内前将它击落，但来不及采取行动。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/328b05919d030e294e84dcfca2a3c172367782caf9bc436433d5e4d866597bd7?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日，俄罗斯总统普京在莫斯科克里姆林宫接受媒体访问时说，俄军曾试图在导弹进入芬兰境内前将它击落，但来不及采取行动。 （路透社）</em></p>
 
 俄罗斯总统普京承认，俄军一枚巡航导弹上周因技术故障侵犯芬兰领空。芬兰总统斯图布说，普京已就此向芬兰道歉，形容此举相当罕见。
 
@@ -726,9 +760,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 “我们清楚自己应负的责任，也了解这起事件的严重性。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F348cdbca3cb2879c2c28dca68c5e60c9e10612cf7b4982c8828d9acdebd98f4e&q=75"></div><p align="center"><em>芬兰证实击落闯领空俄罗斯巡航导弹</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/348cdbca3cb2879c2c28dca68c5e60c9e10612cf7b4982c8828d9acdebd98f4e?w=1200&ssl=1&quality=75"></div><p align="center"><em>芬兰证实击落闯领空俄罗斯巡航导弹</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be&q=75"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
 
 芬兰空军12月23日在领空内击落一枚俄罗斯Kh-101巡航导弹。这是自俄罗斯入侵乌克兰以来，首次有北约成员国在本国领空击落俄罗斯巡航导弹的报道。
 
@@ -756,7 +790,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 06:58｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb475f2c1167b652ecfea89790cf883191f24a2bc392b6b83a06b6502ae99289a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，古巴常驻联合国代表索韦龙·古斯曼在纽约联合国总部告诉记者，古巴有正当防卫的权利，也为此做了准备，但从未制定袭击美国的计划。 （彭博社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b475f2c1167b652ecfea89790cf883191f24a2bc392b6b83a06b6502ae99289a?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日，古巴常驻联合国代表索韦龙·古斯曼在纽约联合国总部告诉记者，古巴有正当防卫的权利，也为此做了准备，但从未制定袭击美国的计划。 （彭博社）</em></p>
 
 美国空袭古巴后，古巴要求联合国安全理事会和联合国大会分别召开紧急会议，并否认曾计划袭击美国。
 
@@ -768,7 +802,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 美国总统 特朗普为这次军事打击提出多项理由 ，指古巴过去曾是美国对手从事间谍活动的基地，并称古巴一直在推进一项涵盖无人机和鱼雷的“先进”武器计划。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06f77e0dde497107e3b99dd91ad492d67c41e8a4683f62a9581c975ffa4cb581&q=75"></div><p align="center"><em>美国打击哈瓦那港军事设施 古巴宣布与美断交</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/06f77e0dde497107e3b99dd91ad492d67c41e8a4683f62a9581c975ffa4cb581?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国打击哈瓦那港军事设施 古巴宣布与美断交</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2&q=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
 
@@ -1032,46 +1066,6 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 
 ---
-### 美监控古巴军备数月 前情报官员质疑无人机威胁
-
-*2026-12-28 22:15｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3600d6bfba7552e549975ac1b27aa4f528b7a85ecff9fa11cc0b9fd8aac14edd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，美军对古巴发动袭击，军工综合体“哈瓦那造船厂”严重受损。 （法新社）</em></p>
-
-美国 一名白宫高级官员透露，美国情报部门已监控 古巴 扩充军备的情况长达数月，古巴武器的规模和先进程度最终达到总统特朗普无法容忍的地步。
-
-特朗普星期一（12月28日）凌晨接受《华尔街日报》电话采访时说，美方掌握了古巴遇袭海军基地内每栋建筑的内部影像。
-
-“我们知道那个海军基地那片区域的每一栋建筑里有什么。我们有基地内每栋建筑的照片。”
-
-不过，受询及古巴从哪里取得这些武器时，特朗普拒绝透露详情，只说：“这个我不能告诉你。”
-
-特朗普当天早些时候在社媒平台Truth Social 宣布美军空袭古巴 ，并发布多张无人机和导弹的照片，称这些是古巴扩充军备过程中积累的部分强大武器。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2&q=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49f84c0f90f19a8b1dab73b297fd28539198e3f2efb7419a8ad25865a64621b8&q=75"></div><p align="center"><em>美国冷战以来多次军事干预拉丁美洲</em></p>
-
-一名白宫高级官员告诉《华尔街日报》，古巴不大可能直接从其他国家大批采购无人机和导弹成品，更可能是分别采购制造这些武器所需的零部件。
-
-这名官员指出，古巴距离美国海岸仅约145公里，这些武器可能在短短几分钟内击中美国城市。
-
-不过，路透社核实特朗普发布的照片后，确认拍摄地点是哈瓦那的卡萨布兰卡造船厂，但无法核实照片中的物品究竟是什么。
-
-美国前情报官员、古巴问题专家阿姆斯特朗告诉路透社，美方发动袭击的理由并不充分，目前没有证据显示古巴拥有攻击型无人机。
-
-他说：“古巴一直处于守势，几乎把所有精力都放在外交和经济改革上。”
-
-他认为，美方此次袭击具有象征意义，意在从心理上动摇古巴政府。
-
-古巴国家主席迪亚斯—卡内尔星期一也否认美方的指控。
-
-他说：“古巴从未采购或研发用于攻击美国领土的进攻性武器，今后也不会这么做。”
-
-標籤：古巴、美国、军事行动、无人机
-
-
----
 ### 网络攻击规模扩大 金管局：我国支付系统依然稳健
 
 *2026-12-29 00:12｜黄丽芳*
@@ -1228,7 +1222,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3cb39b2579ddd9b2e827f67f1a4acae8da9da4fcc5f3ec9adf35e0af25a1ef21&q=75"></div><p align="center"><em>欧元近10年表现最差一年 兑新元低于1.39</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c?w=1200&ssl=1&quality=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
 
 根据小鹏汽车的宣布，它旗下负责自家晶片商业化的极睿智芯（Xenith Technology），已与斯年智驾（Senior Intelligent Driving）和均胜电子（Joyson Electronics）旗下的均联智行（Joynext），签署战略合作框架协议，利用小鹏自研的图灵AI晶片（Turing chip）开发重载运输的智能计算平台。
 
@@ -1300,7 +1294,7 @@ SCEX已于12月与西贡商银签署战略合作协议，旨在探索将加密�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a&q=75"></div><p align="center"><em>海指2027年能否再创新高？金融机构最高看至6200点</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c?w=1200&ssl=1&quality=75"></div><p align="center"><em>AI时代网安风暴席卷全球金融与关键基建</em></p>
 
 波士顿咨询集团（BCG）旗下BCG X董事经理兼合伙人施特格曼（Hanno Stegmann）接受《联合早报》访问时说：“新加坡已赢得AI普及率竞赛，但还没有赢得价值竞赛。”
 
@@ -1504,7 +1498,7 @@ Nagomi Capital投资管理主管村松一之说，中方任何反制措施，包
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5a29469dc842dd72c1ceaeda24319c30c84f65006f43fbc0f12973aa383b9ad&q=75"></div><p align="center"><em>本地机构接连遭AI工具攻击 警方已掌握海外涉案者身份</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc46b2131d04f85262fd49978f23858f9591f5abce026bc4d3ecbf394af89d6ef&q=75"></div><p align="center"><em>渣打银行因“异常活动”中断数码银行服务 分析：中断持续情况极不寻常</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c46b2131d04f85262fd49978f23858f9591f5abce026bc4d3ecbf394af89d6ef?w=1200&ssl=1&quality=75"></div><p align="center"><em>渣打银行因“异常活动”中断数码银行服务 分析：中断持续情况极不寻常</em></p>
 
 印度银行12月24日向交易所报备侦测到数据外泄企图，怀疑少数客户凭证受损，随即暂停转账与新增收款人。此前印度国家银行疑遭网攻，导致数千名客户资料外泄。
 
@@ -2746,6 +2740,28 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 
 ---
+### 新央企中国特种化工集团上月注册成立
+
+*2026-12-28 16:20｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+
+今年组建的第二家中国中央企业——中国特种化工集团有限公司，已于上月在北京注册成立，注册资本为100亿元人民币（19.31亿新元）。
+
+《北京日报》旗下新媒体“长安街知事”星期一（12月28日）报道，中国国家企业信用信息公示系统显示，中国特种化工集团有限公司已于11月6日注册成立，企业住所位于北京市西城区，注册资本100亿元人民币。
+
+公司经营范围涉及军用火炸药、固体推进剂、军用防护器材及新材料等领域的研发、生产、销售和服务，以及军用火炸药的销毁处置和再生利用等。
+
+中国国务院国资委12月2日发布公告称，经国务院批准，组建中国特种化工集团有限公司，由国务院国资委代表国务院履行出资人职责，并列入其履行出资人职责的企业名单。
+
+企业信息显示，中国特种化工集团有限公司法定代表人为朱鹏。公司的登记机关为北京市市场监督管理局。
+
+中国特种化工集团是继今年10月成立的国家数据集团之后，中国今年组建的第二家央企。
+
+標籤：中国、中国国务院
+
+
+---
 ### 台民调：逾四成希望2028政党轮替 绿营认同度仍高于蓝白
 
 *2026-12-28 16:12｜联合早报*
@@ -2802,7 +2818,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 *2026-12-28 15:11｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe5ed2fe85f8e97caf9e595de0feae957a9b96273abf7ed3f58399c704a52d1b9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国浙江省杭州市星期一（12月28日）下午发生车祸。网传视频显示，一辆白色汽车全速冲向正在过斑马线的行人。 （视频截图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e5ed2fe85f8e97caf9e595de0feae957a9b96273abf7ed3f58399c704a52d1b9?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国浙江省杭州市星期一（12月28日）下午发生车祸。网传视频显示，一辆白色汽车全速冲向正在过斑马线的行人。 （视频截图）</em></p>
 
 （杭州/上海/香港综合讯）中国浙江省杭州市星期一（12月28日）下午发生交通事故，一辆私家车在闹市区全速冲向正在过马路的人群，造成多人受伤，肇事司机已被控制。
 
@@ -2894,7 +2910,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 *2026-12-28 14:21｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa8072b74bb401f53470de2ad9562e3920adb134340e5c9780f69938e830db9cc&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a8072b74bb401f53470de2ad9562e3920adb134340e5c9780f69938e830db9cc?w=1200&ssl=1&quality=75"></div>
 
 隆冬时节，中国内蒙古根河市12月最低气温降至零下40摄氏度以下，一朵朵“冰莲花”也悄然在冷极不冻河上盛开。
 
@@ -2908,7 +2924,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 *2026-12-28 14:17｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4bd5cc8691d2dae6e67cec3dcc8e30b2343ba1a09c287efcc1e071237345840%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国务院总理李强星期一（12月28日）在广西桂林出席澜沧江－湄公河合作第五次领导人会议，并与泰国首相阿努廷共同主持会议。 （中新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4bd5cc8691d2dae6e67cec3dcc8e30b2343ba1a09c287efcc1e071237345840?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国国务院总理李强星期一（12月28日）在广西桂林出席澜沧江－湄公河合作第五次领导人会议，并与泰国首相阿努廷共同主持会议。 （中新社）</em></p>
 
 中国总理李强在主持澜沧江－湄公河合作领导人会议时说，中国愿与各方建立澜湄数字经济合作对话机制，推动人工智能等技术创新和产业应用，深化新能源汽车、航空航天、海洋科技等领域合作，维护产供链稳定安全。
 
@@ -2944,7 +2960,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 石谋军也称，当前大庆沃尔沃正处于生产线引进升级的关键时期，要全力帮助企业解决实际困难和问题，支持企业加快技术改造和产品创新、开拓国内外市场、扩大品牌覆盖范围，不断提升企业核心竞争力和市场占有率。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e1325625f0de956e1ac32106f6e232e7c11241c3894d81f3506089ae29fc46c&q=75"></div><p align="center"><em>石谋军跨省调任中共黑龙江省委副书记</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e1325625f0de956e1ac32106f6e232e7c11241c3894d81f3506089ae29fc46c?w=1200&ssl=1&quality=75"></div><p align="center"><em>石谋军跨省调任中共黑龙江省委副书记</em></p>
 
 石谋军还要求做好岁末年初重点工作，全力完成今年经济社会发展目标任务，为明年开好局、起好步奠定坚实基础。
 
@@ -2966,7 +2982,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 *2026-12-28 13:30｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f07413203c2a1b121dcfe0d79366f9a7428a4070ef6695d1b0e3ffdeb288ad9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国矿业大学校友企业家大会暨战略矿产资源前沿论坛上星期五（12月25日）在徐州举办，中国矿业大学太空采矿研究院、战略矿产资源学院、氢能与煤化工研究院会上揭牌成立。 （中国矿业大学官网）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2f07413203c2a1b121dcfe0d79366f9a7428a4070ef6695d1b0e3ffdeb288ad9?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国矿业大学校友企业家大会暨战略矿产资源前沿论坛上星期五（12月25日）在徐州举办，中国矿业大学太空采矿研究院、战略矿产资源学院、氢能与煤化工研究院会上揭牌成立。 （中国矿业大学官网）</em></p>
 
 中国矿业大学上周设立太空采矿研究院，引起网上讨论，有网民称“地球已经不能满足‘基建狂魔’了”。
 
@@ -3016,7 +3032,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 *2026-12-28 12:08｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fae550d1165468ca34c1d8f57c2d279116bfd9910f688d70fb7311f65bf925dc7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国大陆官方宣布，从星期一（12月28日）起，将往来港澳人才签注政策实施范围扩大至全国。图为今年10月1日，香港民众观赏维多利亚港上空绽放的烟花，庆祝中华人民共和国成立77周年。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ae550d1165468ca34c1d8f57c2d279116bfd9910f688d70fb7311f65bf925dc7?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国大陆官方宣布，从星期一（12月28日）起，将往来港澳人才签注政策实施范围扩大至全国。图为今年10月1日，香港民众观赏维多利亚港上空绽放的烟花，庆祝中华人民共和国成立77周年。 （路透社）</em></p>
 
 中国大陆官方宣布，从星期一（12月28日）起，将往来港澳人才签注政策实施范围扩大至全国。符合条件的大陆六类人才可申请最长五年有效期的多次往来港澳签注，在签注有效期内不限次数往来港澳，每次停留不超过30天。
 
@@ -3090,35 +3106,43 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 
 ---
-### 河南省科学院院长徐红星被查 今年来至少14名中国两院院士遭除名
+### 美监控古巴军备数月 前情报官员质疑无人机威胁
 
-*2026-12-28 11:41｜联合早报*
+*2026-12-28 22:15｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe45214f396f1721e75de673c803e6ce13938ea5489949360b4d2dd07fe4c7585%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>官方通报，中国河南省科学院院长徐红星涉嫌严重违纪违法，目前正接受武汉大学纪律检查委员会纪律审查和河南省监察委员会监察调查。 （互联网）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3600d6bfba7552e549975ac1b27aa4f528b7a85ecff9fa11cc0b9fd8aac14edd?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日，美军对古巴发动袭击，军工综合体“哈瓦那造船厂”严重受损。 （法新社）</em></p>
 
-（郑州/北京综合讯） 中国河南省科学院院长徐红星 本周被通报落马，此前他的个人信息已被从中国科学院官网撤下。据统计，合称“两院”的中国科学院与中国工程院，今年来已在官网撤下至少14名院士的个人信息。
+美国 一名白宫高级官员透露，美国情报部门已监控 古巴 扩充军备的情况长达数月，古巴武器的规模和先进程度最终达到总统特朗普无法容忍的地步。
 
-中共中央纪委国家监委网站星期一（12月28日）引述河南省纪委监委消息通报，徐红星涉嫌严重违纪违法，目前正接受武汉大学纪委纪律审查和河南省监委监察调查。
+特朗普星期一（12月28日）凌晨接受《华尔街日报》电话采访时说，美方掌握了古巴遇袭海军基地内每栋建筑的内部影像。
 
-根据公开资料，57岁的徐红星来自江苏连云港市灌云县，是一名物理学家，长期从事等离激元光子学、分子光谱、纳米光学及纳米光晶片等领域研究。他于2017年当选中科院数学物理学部院士。
+“我们知道那个海军基地那片区域的每一栋建筑里有什么。我们有基地内每栋建筑的照片。”
 
-徐红星1992年从北京大学技术物理系毕业，随后赴瑞典深造，先后获得瑞典查尔莫斯理工大学硕士和博士学位。2002年至2004年，他在瑞典隆德大学担任固体物理系助理教授。
+不过，受询及古巴从哪里取得这些武器时，特朗普拒绝透露详情，只说：“这个我不能告诉你。”
 
-2005年回国后，徐红星先后担任中科院物理研究所表面物理国家重点实验室副主任、中科院物理研究所纳米物理与器件实验室主任、武汉大学物理科学与技术学院院长等职务。2022年12月，徐红星受聘出任河南省科学院院长。
+特朗普当天早些时候在社媒平台Truth Social 宣布美军空袭古巴 ，并发布多张无人机和导弹的照片，称这些是古巴扩充军备过程中积累的部分强大武器。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4d21f909a42d306640f2372db1c7377e2e3f104ac5f3078d891c41a3bf904192&q=75"></div><p align="center"><em>中科院官网再撤下两名院士简历</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2&q=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20568f11530bd93b6a2fc55d6e209eab8576ca86e344dca3d5c511f8c68daa1d&q=75"></div><p align="center"><em>中国工程院三院士被撤简历 港媒：料与涉案受查有关</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49f84c0f90f19a8b1dab73b297fd28539198e3f2efb7419a8ad25865a64621b8?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国冷战以来多次军事干预拉丁美洲</em></p>
 
-中科院武汉分院官网显示，徐红星上月底仍出席公开活动。11月18日至20日，他以中科院院士、河南省科学院院长身份，出席中科院武汉分院、河南省科学院、焦作市政府等单位主办的科技成果发布对接会活动。此后不久，河南省科学院官网更新，显示徐红星不再担任院长一职。
+一名白宫高级官员告诉《华尔街日报》，古巴不大可能直接从其他国家大批采购无人机和导弹成品，更可能是分别采购制造这些武器所需的零部件。
 
-《光明日报》旗下微信公众号“光明科学+”12月13日引述消息报道，截至12月12日，中科院官网“全体院士名单”中已查询不到徐红星和高分子化学家陈学思的个人信息。
+这名官员指出，古巴距离美国海岸仅约145公里，这些武器可能在短短几分钟内击中美国城市。
 
-据“起点财经”统计，中科院与中国工程院今年来已在官网撤下至少14名院士的个人信息，其中七人来自中科院，另外七人来自工程院，涉及多个学科领域。
+不过，路透社核实特朗普发布的照片后，确认拍摄地点是哈瓦那的卡萨布兰卡造船厂，但无法核实照片中的物品究竟是什么。
 
-包括徐红星在内，上述14人中已有七人被官宣落马；尚未被官方通报的另外七人，则包括 曾任中央军委科技委主任的刘国治 、 歼-20战机总设计师杨伟 、 中国电子科技集团原总经理吴曼青，以及中国工程院原副院长赵宪庚 等，他们被认为涉及军方反腐。
+美国前情报官员、古巴问题专家阿姆斯特朗告诉路透社，美方发动袭击的理由并不充分，目前没有证据显示古巴拥有攻击型无人机。
 
-標籤：中科院、科学家、反腐、河南
+他说：“古巴一直处于守势，几乎把所有精力都放在外交和经济改革上。”
+
+他认为，美方此次袭击具有象征意义，意在从心理上动摇古巴政府。
+
+古巴国家主席迪亚斯—卡内尔星期一也否认美方的指控。
+
+他说：“古巴从未采购或研发用于攻击美国领土的进攻性武器，今后也不会这么做。”
+
+標籤：古巴、美国、军事行动、无人机
 
 
 ---
@@ -3126,7 +3150,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 *2026-12-28 22:08｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F66cb474688fa11b8b5b85f4f974a1671917dbd257f39a31abf59b6693d7b44ec%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>5月22日，古巴共和国主席迪亚斯—卡内尔在哈瓦那出席抗议美国的集会。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/66cb474688fa11b8b5b85f4f974a1671917dbd257f39a31abf59b6693d7b44ec?w=1200&ssl=1&quality=75"></div><p align="center"><em>5月22日，古巴共和国主席迪亚斯—卡内尔在哈瓦那出席抗议美国的集会。 （路透社）</em></p>
 
 美国总统 特朗普 星期一（12月28日）宣布， 美军对古巴首都哈瓦那的军事设施发动袭击 。这是美古两国自1959年古巴共产主义革命以来，长期紧张关系中的最新一起冲突。
 
@@ -3192,7 +3216,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 *2026-12-28 21:46｜符祝慧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f6f6d5f3be1e0161ed84e59fc1835f531a19048dca888e9128ce56bcb7f2884%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日本教育部长关芳弘（中）星期一（12月28日）在东京首相官邸会见首相高市早苗并提出辞职后，向记者发表讲话。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4f6f6d5f3be1e0161ed84e59fc1835f531a19048dca888e9128ce56bcb7f2884?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本教育部长关芳弘（中）星期一（12月28日）在东京首相官邸会见首相高市早苗并提出辞职后，向记者发表讲话。 （路透社）</em></p>
 
 日本 教育部长 关芳弘因卷入金钱丑闻而饱受抨击 ，他星期一（12月28日）终于自行辞职，成为日相 高市早苗 9月 组阁后第二位离职的阁僚 。此外，防长小泉进次郎也因疏于处理陆上自卫队员参加“私人训练”致死事件而被问责。分析指出，高市在新的一年将面临更大的执政压力。
 
@@ -3204,9 +3228,9 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 随后，她宣布由自民党籍前厚生劳动副部长高阶惠美子接任教育部长。“她此前负责过教育工作，接下新任务后将致力于完善教育环境，使每个人都能在终身发展中最大限度地发挥自身潜能，同时推动文化艺术振兴及促进科学技术创新等工作。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d71fff8e4815abfd590b956b1ce347055bad02b32d4fca0b78b9fc38b38feea&q=75"></div><p align="center"><em>日本防长小泉陷困局 “首相人选”光环褪色</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d71fff8e4815abfd590b956b1ce347055bad02b32d4fca0b78b9fc38b38feea?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本防长小泉陷困局 “首相人选”光环褪色</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec276128762d091248a784a24dfc7f1546e6f5a435135aff5c822d206641225c&q=75"></div><p align="center"><em>日本防卫预算逾13万亿日元 连15年创新高</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec276128762d091248a784a24dfc7f1546e6f5a435135aff5c822d206641225c?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本防卫预算逾13万亿日元 连15年创新高</em></p>
 
 对于高市内阁接连有两名部长因金钱丑闻辞官，自民党内流露出不安。一名匿名党高层说：“党内早有声音认为教育部长迟早要辞职，这一连串丑闻对政权打击不小。”此外，党内也担心小泉会成为反对党试图拉下马的下一个目标。
 
@@ -3224,7 +3248,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 *2026-12-28 18:49｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F383fe175ad8925e60926e133821a10a9c6dbc567481071dc44add8147e198d58%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月28日，古巴移民在美国佛州迈阿密“小哈瓦那”（Little Havana）街区庆祝美军空袭古巴。 （彭博社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/383fe175ad8925e60926e133821a10a9c6dbc567481071dc44add8147e198d58?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日，古巴移民在美国佛州迈阿密“小哈瓦那”（Little Havana）街区庆祝美军空袭古巴。 （彭博社）</em></p>
 
 美国总统特朗普暗示，美方心中已有人选可以接手治理古巴，但没有明确说明推动古巴政权更迭是不是此次军事行动的最终目标。
 
@@ -3236,7 +3260,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1&q=75"></div><p align="center"><em>特朗普：古巴独裁政权不应继续存在</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c7479af166f9cec6e23a2f3f77237afa3c607eefe6b2e8a0a99cfc309eae71a&q=75"></div><p align="center"><em>特朗普：空袭前数小时已通知古巴领导层</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7c7479af166f9cec6e23a2f3f77237afa3c607eefe6b2e8a0a99cfc309eae71a?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普：空袭前数小时已通知古巴领导层</em></p>
 
 记者问及推动政权更迭是否可能是美方的最终目标时，特朗普以伊朗为例作答。
 
@@ -3623,37 +3647,3 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 对古巴动武除了可能引起民主党议员反弹，也可能招致部分厌倦美国海外军事行动的共和党选民不满。
 
 標籤：古巴、美国、特朗普、军事行动、战争、美伊冲突、委内瑞拉、共和党
-
-
----
-### 特朗普：古巴独裁政权不应继续存在
-
-*2026-12-28 16:53｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F85d26773afb79165bb0b1abb595695685010e2fafc1731a35460d77da3748bf8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普说，古巴是一个不应继续存在的残暴政权。美国已做好准备，有意愿也有能力帮助古巴实现自由、幸福和繁荣。 （路透社）</em></p>
-
-美国总统 特朗普 宣布对 古巴发动军事打击后 ，直言古巴的独裁政权不应继续存在，美国已做好准备协助古巴重获自由。
-
-特朗普星期一（12月28日）在社媒平台Truth Social发表声明说：“我们对古巴的打击取得圆满成功，古巴为数众多的进攻性武器已悉数摧毁。”
-
-特朗普警告，若古巴对美国采取任何进攻性行动，美国将发动威力更大、更猛烈的袭击。
-
-“古巴不能以为制造和囤积强大武器，可以不受惩罚、不必承担后果。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F64c7f2b194e48c3ee886e394dc5a3d878bdef8b4f161a90988eadf2591f22fb4&q=75"></div><p align="center"><em>特朗普称美军精准打击古巴 摧毁军事设施</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fee91cc9942af3a7862f0627457d43a2e61dcd4fe66548a700bc5d97f7837a288&q=75"></div><p align="center"><em>美军出动F-35空袭古巴 暂无进一步打击计划</em></p>
-
-特朗普也抨击古巴政府，与其花钱购置武器，不如专注于帮助古巴人民。
-
-“这个政权过去是、现在依然是一个残暴的独裁政权，不应允许它继续存在。美国已做好准备，有意愿也有能力帮助古巴实现自由、幸福和繁荣。”
-
-在特朗普宣布空袭的几个小时前，古巴外长罗德里格斯在社媒平台X上发文，强调古巴拥有自卫的正当权利。
-
-他说：“古巴是一个爱好和平的国家，是美国人民的朋友。古巴永远不会攻击或威胁其他国家，但绝对有正当权利捍卫自己的人民、主权和独立。”
-
-“美国无疑是全球头号军事、经济和核大国，却把我们描绘成对他们构成军事威胁的国家，这种做法既虚伪又危险。”
-
-“一直扬言要袭击我们、暗杀我国领导人，给古巴人民造成更大伤害的，恰恰是他们。”
-
-標籤：美国、古巴、特朗普

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-28T23:10:35+00:00</updated>
+  <updated>2026-12-29T00:02:30+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -131,6 +131,16 @@
     <published>2026-12-28T12:02:11+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c68jj8vmkvpko</id>
+    <title>Hasina's foiled homecoming tests India's gamble on Bangladesh</title>
+    <updated>2026-12-29T00:02:30+00:00</updated>
+    <content type="html"><![CDATA[<p>Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c68jj8vmkvpko"/>
+    <summary>Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.</summary>
+    <published>2026-12-29T00:02:30+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6702ldj0r45o</id>
     <title>Why the pressure on Burnham to deliver will ratchet up in 2027</title>
     <updated>2026-12-28T14:56:00+00:00</updated>
@@ -139,16 +149,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6702ldj0r45o"/>
     <summary>The prime minister has announced his plans for the next 10 years - but what about the next 12 months?</summary>
     <published>2026-12-28T14:56:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo</id>
-    <title>Quiz of the Year 2026, Part 4: How much did Diana's revenge dress sell for?</title>
-    <updated>2026-12-28T01:01:56+00:00</updated>
-    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world over the last three months of 2026?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo"/>
-    <summary>How much attention did you pay to what happened in the world over the last three months of 2026?</summary>
-    <published>2026-12-28T01:01:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o</id>

@@ -10,7 +10,7 @@
 
 Published 28 December 2026 6:00 pm
 
-Updated 12 hrs ago, 10:18 pm
+Updated 13 hrs ago, 10:18 pm
 
 澳洲廣播公司 (ABC) 報道，中國企業嵐橋集團 (Landbridge) 已向設於美國華盛頓的國際投資爭端解決中心 (ICSID) 提出仲裁申請，指控澳洲政府違反國際規則。
 
@@ -160,60 +160,6 @@ Updated 1 day ago, 9:59 am
 
 
 ---
-### 【暗星系真的存在？】澳洲博士生有望解開困擾天文學界數十年謎團
-
-*2026-12-27 12:31*
-
-數十年來，科學家一直尋找暗星系存在的證據。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F31%2F8b%2F4a9aac8d4e9695d75556b85ca1b4%2F20260410190659116955-original.jpg&q=75"></div><p align="center"><em>Night sky filled with thousands of stars, with the Milky Way stretching diagonally across the image and dark clouds of interstellar dust visible among the stars.</em></p>
-
-澳洲研究人員相信，近日發現的天體可能是一個幾乎不含任何恆星的星系。 Source: AAP / NASA / PA
-
-Published 27 December 2026 12:31 pm
-
-Updated 1 day ago, 10:13 am
-
-澳洲一名博士研究生可能發現至今最有力的暗星系 (Dark Galaxy) 候選天體之一。暗星系是一種神秘星系，據推測幾乎不含任何恆星。
-
-暗物質 (Dark Matter) 概念最早由瑞士天文學家茲威基 (Fritz Zwicky) 於 1933 年提出，直至 1970 年代，透過美國天文學家魯賓 (Vera Rubin) 研究，這概念才獲得更廣泛認同。
-
-魯賓透過觀察星系的旋轉方式，為暗物質的存在提供證據。暗物質是一種無法直接看見的物質，據推測佔宇宙質量的相當大比重。
-
-2005 年，天文學家在距離地球 5,400 萬光年的室女座星系團 (Virgo Cluster) 發現一個巨大氣體雲，令人推測可能存在幾乎完全由暗物質組成的星系。
-
-天文學家已尋找數十年，至今仍未能證實暗星系存在。
-
-澳洲斯威本科技大學 (Swinburne University of Technology) 博士研究生莫納奇 (Marco Monaci) 與研究團隊，可能已找到至今最有力的暗星系候選天體之一。
-
-研究人員並非尋找恆星，而是尋找預料存在於暗星系中的氫氣。發現名為 AGC 322753 氣體雲，估計質量約為太陽 20 億倍，但確切大小仍有待確定。
-
-莫納奇表示：「暗星系與一般星系一樣，由暗物質暈 (Dark Matter Halo) 及氣體組成的複雜系統。」
-
-他指：「由於它們只有極少量恆星，甚至完全沒有恆星，因此在可見光波段幾乎或完全無法觀測。宇宙學模型預測這些星系的存在，但仍有待透過實際觀測證實。」
-
-這支位於墨爾本的研究團隊，比較波多黎各阿雷西博無線電望遠鏡 (Arecibo Radio Telescope) 與中國 500 米口徑球面無線電望遠鏡 (FAST) 的觀測數據。
-
-研究人員透過氫氣發出訊號，成功探測到 AGC 322753。
-
-無線電觀測數據顯示，訊號呈現雙峰特徵，與旋轉盤狀結構相符，這正是星系預期具有特徵之一。
-
-當研究人員查看同一區域的可見光影像時，卻未發現任何對應的可見光天體。
-
-莫納奇表示：「這些星系應該蘊藏大量氣體，可以透過無線電望遠鏡探測到。透過交叉比對阿雷西博及 FAST 望遠鏡數據，我們發現一個極具潛力的暗星系候選天體。」
-
-共同撰寫研究論文的斯威本科技大學教授福布斯 (Duncan Forbes) 表示，這項發現具有重要意義。
-
-他說：「這可能是至今最有力的暗星系候選天體，因為兩座無線電望遠鏡均獨立探測到它的存在。」
-
-莫納奇提醒，仍需要進一步觀測，才能確認這項發現。
-
-他說：「儘管這次探測結果相當可靠，我們仍需要更深度的可見光影像，以排除存在任何對應可見光天體的可能性。」
-
-這項研究已由英國皇家天文學會 (Royal Astronomical Society) 發表。
-
-
----
 ### 芬蘭擊落疑似俄羅斯巡航導彈 歐洲多國領袖譴責
 
 *2026-12-27 11:27*
@@ -310,7 +256,7 @@ Updated 25 December 2026 11:07 pm
 
 生活成本持續高企，但一年一度「拆禮物日」減價優惠依然吸引不少人趁機購物。預計全國消費額將達到 16.4 億元，反映面對經濟壓力，市民仍希望把握折扣優惠，節省購物開支。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F9b%2Fd5%2Fdc338c9b401788b402b8c259c6b9%2F20241226159431440207-original.jpg&q=75"></div><p align="center"><em>Dense crowds of pedestrians fill a tree-lined city shopping street, with a large digital advertising screen displaying a black-and-white portrait of a man.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/9b/d5/dc338c9b401788b402b8c259c6b9/20241226159431440207-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Dense crowds of pedestrians fill a tree-lined city shopping street, with a large digital advertising screen displaying a black-and-white portrait of a man.</em></p>
 
 隨著零售商在「拆禮物日」推出大減價優惠，預計數以百萬計的澳洲民眾趁機外出購物。 Source: AAP / Stephen Saphore
 
@@ -362,7 +308,7 @@ Updated 26 December 2026 5:20 pm
 
 生活成本壓力依然沉重，但有調查顯示，未有影響澳洲人 2027 年假期的外遊計劃。比較機票價格、住宿費用及匯率後，哪些旅遊目的地能在 2027 年脫穎而出？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F7c%2F4f%2F6d0a4e124a02a3c0818b4c80f34d%2Fgettyimages-550859205.jpg&q=75"></div><p align="center"><em>An aerial shot of a small city among trees and the water.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/7c/4f/6d0a4e124a02a3c0818b4c80f34d/gettyimages-550859205.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>An aerial shot of a small city among trees and the water.</em></p>
 
 有旅遊公司指出，斯里蘭卡是其中一個性價比較高的旅遊目的地。 Source: Getty / Tuul & Bruno Morandi
 
@@ -380,7 +326,7 @@ Expedia Australia 高級總監卡沙根 (Darren Karshagen) 向 SBS 新聞表示�
 
 Skyscanner 根據經濟艙票價趨勢作出的分析，發現多個目的地機票價格較一年前有所回落。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F41%2F6e%2Fa87b293f40a2b37462ef7dff1190%2Fexpedia-best-value-destinations.png&q=75"></div><p align="center"><em>A graph showing the travel destinations that have dropped in flight cost.</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/41/6e/a87b293f40a2b37462ef7dff1190/expedia-best-value-destinations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>A graph showing the travel destinations that have dropped in flight cost.</em></p>
 
 機票跌幅較大十個目的地。 Source: SBS
 
@@ -420,7 +366,7 @@ Expedia 數據反映出類似行為轉變，使用「經濟型住宿」篩選器
 
 維州選舉創下歷史，一名年僅 19 歲大學生成功當選，成為澳洲聯邦或州議員中，歷來最年輕，亦標誌綠黨勢力進一步擴展至工薪階層聚居的地區。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F01%2F7b%2F395d40864e7d8f1778d729fff2a8%2F20261213186313748642-original.jpg&q=75"></div><p align="center"><em>A woman wearing a pink headscarf speaks to the media. There are two women in the background.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/01/7b/395d40864e7d8f1778d729fff2a8/20261213186313748642-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman wearing a pink headscarf speaks to the media. There are two women in the background.</em></p>
 
 綠黨的納西姆 (Maryam Nasim) 贏得 Broadmeadows 選區議席，成為澳洲聯邦或州議員中歷來最年輕。 Source: AAP / Jay Kogler
 
@@ -442,7 +388,7 @@ Published 14 December 2026 11:10 am
 
 在 Broadmeadows 長大的綠黨上議院議員格雷-巴貝里奧 (Anasina Gray-Barberio) 表示，納西姆創下的歷史勝利，反映多元文化社區的力量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Faa%2F29%2Feba0442e4199a5b4f430f3becdd2%2F20261213181987408592-original.jpg&q=75"></div><p align="center"><em>A woman in a pink headscarf speaks to the media at a press conference on a suburban street.</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/aa/29/eba0442e4199a5b4f430f3becdd2/20261213181987408592-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman in a pink headscarf speaks to the media at a press conference on a suburban street.</em></p>
 
 納西姆 (Maryam Nasim) 表示，今次勝選向與她背景相似的年輕人證明，他們「理應在政壇佔一席位」。 Source: AAP / Jay Kogler
 
@@ -474,7 +420,7 @@ Published 14 December 2026 11:10 am
 
 一名男子被指為中國政府從事間諜活動，包括監視澳洲官員和香港民主活動人士，因涉嫌外國干預罪行被捕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&q=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/cb/2a/3722033a4825b3931cc1edaeb73d/spy-presser.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
 
 聯邦警察負責國家安全的副警務處長西雷克。 Source: AAP / Mick Tsikas
 
@@ -510,7 +456,7 @@ Published 8 December 2026 5:26 pm
 
 一名中國太陽能公司經理涉嫌將現金藏在茶葉禮盒內，企圖賄賂聯邦公職人員，被判囚 12 個月，刑期獲暫緩執行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F74%2Fd6%2F1a05218b497e921f1500b783a623%2Funtitled.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/74/d6/1a05218b497e921f1500b783a623/untitled.jpg?w=1200&ssl=1&quality=75"></div>
 
 被告在雪梨國際機場準備離境時被捕，之後被引渡到昆州。 Credit: AFP/Queensland Police
 
@@ -567,6 +513,60 @@ Published 26 December 2026 8:18 am
 除维州外，澳大利亚其他地区也在开展类似的道路安全专项执法行动。新州道路事务部长卡特利（Yasmin Catley）表示，警方正在圣诞新年假期期间出动大批警力，以遏制危险驾驶行为：
 
 “今年，我们允许大家迟到。我们宁愿你们迟到，也希望你们能够平安抵达目的地，与家人和朋友一起享受这个夏天。”
+
+
+---
+### 【暗星系真的存在？】澳洲博士生有望解開困擾天文學界數十年謎團
+
+*2026-12-27 12:31*
+
+數十年來，科學家一直尋找暗星系存在的證據。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F31%2F8b%2F4a9aac8d4e9695d75556b85ca1b4%2F20260410190659116955-original.jpg&q=75"></div><p align="center"><em>Night sky filled with thousands of stars, with the Milky Way stretching diagonally across the image and dark clouds of interstellar dust visible among the stars.</em></p>
+
+澳洲研究人員相信，近日發現的天體可能是一個幾乎不含任何恆星的星系。 Source: AAP / NASA / PA
+
+Published 27 December 2026 12:31 pm
+
+Updated 1 day ago, 10:13 am
+
+澳洲一名博士研究生可能發現至今最有力的暗星系 (Dark Galaxy) 候選天體之一。暗星系是一種神秘星系，據推測幾乎不含任何恆星。
+
+暗物質 (Dark Matter) 概念最早由瑞士天文學家茲威基 (Fritz Zwicky) 於 1933 年提出，直至 1970 年代，透過美國天文學家魯賓 (Vera Rubin) 研究，這概念才獲得更廣泛認同。
+
+魯賓透過觀察星系的旋轉方式，為暗物質的存在提供證據。暗物質是一種無法直接看見的物質，據推測佔宇宙質量的相當大比重。
+
+2005 年，天文學家在距離地球 5,400 萬光年的室女座星系團 (Virgo Cluster) 發現一個巨大氣體雲，令人推測可能存在幾乎完全由暗物質組成的星系。
+
+天文學家已尋找數十年，至今仍未能證實暗星系存在。
+
+澳洲斯威本科技大學 (Swinburne University of Technology) 博士研究生莫納奇 (Marco Monaci) 與研究團隊，可能已找到至今最有力的暗星系候選天體之一。
+
+研究人員並非尋找恆星，而是尋找預料存在於暗星系中的氫氣。發現名為 AGC 322753 氣體雲，估計質量約為太陽 20 億倍，但確切大小仍有待確定。
+
+莫納奇表示：「暗星系與一般星系一樣，由暗物質暈 (Dark Matter Halo) 及氣體組成的複雜系統。」
+
+他指：「由於它們只有極少量恆星，甚至完全沒有恆星，因此在可見光波段幾乎或完全無法觀測。宇宙學模型預測這些星系的存在，但仍有待透過實際觀測證實。」
+
+這支位於墨爾本的研究團隊，比較波多黎各阿雷西博無線電望遠鏡 (Arecibo Radio Telescope) 與中國 500 米口徑球面無線電望遠鏡 (FAST) 的觀測數據。
+
+研究人員透過氫氣發出訊號，成功探測到 AGC 322753。
+
+無線電觀測數據顯示，訊號呈現雙峰特徵，與旋轉盤狀結構相符，這正是星系預期具有特徵之一。
+
+當研究人員查看同一區域的可見光影像時，卻未發現任何對應的可見光天體。
+
+莫納奇表示：「這些星系應該蘊藏大量氣體，可以透過無線電望遠鏡探測到。透過交叉比對阿雷西博及 FAST 望遠鏡數據，我們發現一個極具潛力的暗星系候選天體。」
+
+共同撰寫研究論文的斯威本科技大學教授福布斯 (Duncan Forbes) 表示，這項發現具有重要意義。
+
+他說：「這可能是至今最有力的暗星系候選天體，因為兩座無線電望遠鏡均獨立探測到它的存在。」
+
+莫納奇提醒，仍需要進一步觀測，才能確認這項發現。
+
+他說：「儘管這次探測結果相當可靠，我們仍需要更深度的可見光影像，以排除存在任何對應可見光天體的可能性。」
+
+這項研究已由英國皇家天文學會 (Royal Astronomical Society) 發表。
 
 
 ---

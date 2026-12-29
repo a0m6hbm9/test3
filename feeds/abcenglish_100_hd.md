@@ -1,4 +1,34 @@
-### Breaking: Jarman Impey named as AFL player missing in Murray River boating accident
+### Why has Trump attacked Cuba and what do we know about the strikes so far?
+
+*2026-12-28 23:59｜Adelaide Miller*
+
+The United States has attacked Cuba using military F-35 fighter jets to launch "precision strikes" on a shipyard in the Cuban capital of Havana.
+
+標籤：War
+
+
+---
+### Crossbow arrow 'narrowly missed' police officer after overnight ram raids
+
+*2026-12-28 23:50｜Kylie Stevenson*
+
+NT Police have arrested nine people, including six youths, after a cache of weapons including crossbows and arrows were allegedly stolen from a Darwin business following two ram raids.
+
+標籤：Police
+
+
+---
+### Live: Victoria and South Australia brace for catastrophic fire danger
+
+*2026-12-28 23:48*
+
+Soaring temperatures are forecast across Victoria and South Australia today, with residents in several districts of both states warned of catastrophic fire conditions.
+
+標籤：Heatwaves、Bushfires
+
+
+---
+### Jarman Impey named as AFL player missing in Murray River boating accident
 
 *2026-12-28 23:00*
 
@@ -38,17 +68,17 @@ Several yachts finished overnight and early this morning, with the majority of t
 
 
 ---
-### Live: Smith takes another one-hander as Green's double-strike halts NZ
+### Live: NZ dismissed for 374 as Smith takes another brilliant one-handed catch
 
 *2026-12-28 22:45｜Chris De Silva and Henry Hanson*
 
-Steve Smith adds another spectacular catch to his lengthy catalogue as Cam Green gets some just rewards for hard work with the ball. Follow live.
+Steve Smith adds another spectacular catch to his lengthy catalogue as Australia's bowlers limit the first innings deficit to 146 runs. Follow live.
 
 標籤：Cricket、Sport
 
 
 ---
-### Man dies after being shot in chest in north Queensland
+### Man dies from gunshot wound to chest in north Queensland
 
 *2026-12-28 21:29｜Vanessa Jarrett*
 
@@ -215,33 +245,3 @@ Police charge a man with domestic violence-related murder after a body was found
 From Cuba's War for Independence to Donald Trump's actions, here are some of the defining events in more than a century of relations between Cuba and the US.
 
 標籤：World Politics、History、Unrest, Conflict and War
-
-
----
-### The 'fabulous group of women' behind Hobart's Sexual Assault Support Service
-
-*2026-12-28 18:58｜Loretta Lohberger and Bec Pridham*
-
-Five women spent 10 years lobbying for funding to set up a rape crisis centre in Hobart. It opened in 1986 and has continued to evolve to support victim-survivors and advocate for change.
-
-標籤：Support Services、Sexual Offences、Community Organisations
-
-
----
-### Aged care residents relocated just before Christmas despite $8m grant
-
-*2026-12-28 18:56｜Becc Bird and Sam Bradbrook*
-
-The families of residents at a regional SA aged care facility say it is deteriorating and no work to replace it has begun despite the government providing an $8 million grant two years ago.
-
-標籤：Aged Care、Older People、Healthcare Facilities
-
-
----
-### Power cut warning as South Australia braces for catastrophic fire day
-
-*2026-12-28 18:38｜Thomas Kelsall, Shannon Pearce, and Cassandra Hough*
-
-SA Power Networks says it is warning around 75,000 customers about the possibility of "last resort" power cuts as the state braces for another day of catastrophic fire danger.
-
-標籤：Bushfires、Public Emergencies、Weather Warnings

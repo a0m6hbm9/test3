@@ -452,7 +452,7 @@ Beliau berharap pengalaman dan kepakaran yang dimiliki wakil rakyat berkenaan da
 
 *2026-12-28 09:40｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20260627-KL-BERNAMA-AGONG-SULTANIBRAHIM-ATM.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20260627-KL-BERNAMA-AGONG-SULTANIBRAHIM-ATM.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡28日讯）国家元首苏丹依布拉欣陛下发出严正警告，今后将不再理会任何涉及政党政治事务的游说。任何觐见国家元首的安排，仅限于涉及国家行政工作事宜。
 

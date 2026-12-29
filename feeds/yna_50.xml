@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cn.yna.co.kr/news</id>
   <title>韓聯社中文網 Yonhap News（韓國國家通訊社）</title>
-  <updated>2026-12-29T08:30:17+09:00</updated>
+  <updated>2026-12-29T09:01:26+09:00</updated>
   <author>
     <name>韓聯社中文網 Yonhap News（韓國國家通訊社）</name>
   </author>
@@ -11,9 +11,76 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcn.yna.co.kr.ico</icon>
   <subtitle>韓聯社中文網 Yonhap News（韓國國家通訊社） 自動轉載 ─ 授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有</subtitle>
   <entry>
+    <id>https://cn.yna.co.kr/view/ACK20261229001000881</id>
+    <title>股市开盘：KOSPI▲42.09</title>
+    <updated>2026-12-29T09:01:26+09:00</updated>
+    <author>
+      <name>中文新闻组</name>
+    </author>
+    <content type="html"><![CDATA[<p>KOSPI开盘报5181.18点，较前一交易日上升42.09点。
+</p>]]></content>
+    <link href="https://cn.yna.co.kr/view/ACK20261229001000881"/>
+    <summary>KOSPI开盘报5181.18点，较前一交易日上升42.09点。</summary>
+    <published>2026-12-29T09:01:26+09:00</published>
+  </entry>
+  <entry>
+    <id>https://cn.yna.co.kr/view/ACK20261229000900881</id>
+    <title>股市开盘：KOSDAQ▲3.83</title>
+    <updated>2026-12-29T09:01:14+09:00</updated>
+    <author>
+      <name>中文新闻组</name>
+    </author>
+    <content type="html"><![CDATA[<p>KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
+</p>]]></content>
+    <link href="https://cn.yna.co.kr/view/ACK20261229000900881"/>
+    <summary>KOSDAQ开盘报741.53点，较前一交易日上升3.83点。</summary>
+    <published>2026-12-29T09:01:14+09:00</published>
+  </entry>
+  <entry>
+    <id>https://cn.yna.co.kr/view/ACK20261229000400881</id>
+    <title>2026年12月29日韩国主要报纸头条新闻</title>
+    <updated>2026-12-29T08:47:54+09:00</updated>
+    <author>
+      <name>刘羽安</name>
+    </author>
+    <content type="html"><![CDATA[<p>《朝鲜日报》美军突袭古巴 特朗普发起今年第三次军事行动《中央日报》特朗普对古巴发动军事打击 今年已对三国动武《东亚日报》特朗普下令空袭古巴 霸权野心再显《韩民族日报》特朗普空袭古巴...
+</p>
+<p>《朝鲜日报》美军突袭古巴 特朗普发起今年第三次军事行动
+</p>
+<p>《中央日报》特朗普对古巴发动军事打击 今年已对三国动武
+</p>
+<p>《东亚日报》特朗普下令空袭古巴 霸权野心再显
+</p>
+<p>《韩民族日报》特朗普空袭古巴 拉美局势紧张升级
+</p>
+<p>《京乡新闻》特朗普空袭古巴 第二任期已对八国动武
+</p>
+<p>《每日经济》台股总市值超越韩股 AI热潮与分红政策成推手
+</p>
+<p>2026年12月28日韩国主要报纸头条新闻
+</p>
+<p>2026年12月24日韩国主要报纸头条新闻
+</p>
+<p>2026年12月23日韩国主要报纸头条新闻
+</p>
+<p>2026年12月22日韩国主要报纸头条新闻
+</p>
+<p>2026年12月21日韩国主要报纸头条新闻
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/28/MYH20261228021600038_P1.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>韩外交部：确认在古巴20余名韩公民安全</em>
+</p>
+<p>2026年12月29日韩国主要报纸头条新闻
+</p>]]></content>
+    <link href="https://cn.yna.co.kr/view/ACK20261229000400881"/>
+    <summary>《朝鲜日报》美军突袭古巴 特朗普发起今年第三次军事行动《中央日报》特朗普对古巴发动军事打击 今年已对三国动武《东亚日报》特朗普下令空袭古巴 霸权野心再显《韩民族日报》特朗普空袭古巴...</summary>
+    <published>2026-12-29T08:47:54+09:00</published>
+  </entry>
+  <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229000500881</id>
     <title>韩外交部：确认在古巴20余名韩公民安全</title>
-    <updated>2026-12-29T08:30:17+09:00</updated>
+    <updated>2026-12-29T00:12:13.931137+00:00</updated>
     <author>
       <name>李政芸</name>
     </author>
@@ -23,7 +90,7 @@
 </p>
 <p>外交部长任雄淳在前一天获悉美国空袭古巴后第一时间主持召开会议研讨对策，并启动海外公民保护工作组。当晚8时起，外交部上调赴古巴旅行警告级别至第三级（建议撤离）。（完）
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229000500881_01_i_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229000500881_01_i_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
 </p>]]></content>
@@ -394,30 +461,9 @@
     <published>2026-12-28T10:53:56+09:00</published>
   </entry>
   <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261228000700881</id>
-    <title>韩国古宫及王陵票务网站即将上线</title>
-    <updated>2026-12-28T14:09:09.938770+00:00</updated>
-    <author>
-      <name>全寅庆</name>
-    </author>
-    <content type="html"><![CDATA[<p>韩联社首尔12月28日电 据韩国国家遗产厅宫陵遗迹本部28日消息，古宫及王陵票务网站（）将于明年1月1日正式上线。
-</p>
-<p>目前，景福宫、德寿宫、昌庆宫以及王陵门票只可现场购买，昌德宫则开放线上预约。票务网站上线后，游客无需再排队购票，在票务网站购票后扫码入场即可。
-</p>
-<p>另外，古宫及王陵自助售票机提供的语言服务将在目前的英、中、日三种语言基础上，新增阿拉伯语、法语、俄罗斯语、西班牙语四种语言。（完）
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102817120088100_P4.jpg&q=75"/>
-</p>
-<p>资料图片：10月28日，在首尔景福宫，外国游客穿韩服拍照打卡。 韩联社
-</p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261228000700881"/>
-    <summary>韩联社首尔12月28日电 据韩国国家遗产厅宫陵遗迹本部28日消息，古宫及王陵票务网站（https://ticket.khs.go.kr）将于明年1月1日正式上线。目前，景福宫、德寿...</summary>
-    <published>2026-12-28T10:18:38+09:00</published>
-  </entry>
-  <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261228000600881</id>
+    <id>https://cn.yna.co.kr/view/ACK20261228000600881?section=politics/index</id>
     <title>李在明发文驳斥在野党所谓“独裁宣言”指责</title>
-    <updated>2026-12-28T11:21:49.269596+00:00</updated>
+    <updated>2026-12-28T09:48:52+09:00</updated>
     <author>
       <name>尹洪京</name>
     </author>
@@ -433,22 +479,9 @@
 </p>
 <p>对于公共机构迁往地方的问题，李在明表示，充分理解相关机构员工反对迁址，但配合落实国家均衡发展政策，也是公职人员应尽的责任。（完）
 </p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261228000600881"/>
+    <link href="https://cn.yna.co.kr/view/ACK20261228000600881?section=politics/index"/>
     <summary>韩联社首尔12月28日电 韩国总统李在明28日在社交平台X（原推特）发文，就最大在野党国民力量批评其言论为“独裁宣言”一事予以反驳，称在‌把‌正当、合理的施政行为说成“独裁”之前，...</summary>
     <published>2026-12-28T09:48:52+09:00</published>
-  </entry>
-  <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261228000500881</id>
-    <title>股市开盘：KOSPI▼73.23</title>
-    <updated>2026-12-28T00:01:29+00:00</updated>
-    <author>
-      <name>中文新闻组</name>
-    </author>
-    <content type="html"><![CDATA[<p>KOSPI开盘报5173.20点，较前一交易日下跌73.23点。
-</p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261228000500881"/>
-    <summary>KOSPI开盘报5173.20点，较前一交易日下跌73.23点。</summary>
-    <published>2026-12-28T09:01:29+09:00</published>
   </entry>
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224003900881?section=politics/index</id>
@@ -791,9 +824,22 @@
     <published>2026-12-23T21:13:37+09:00</published>
   </entry>
   <entry>
+    <id>https://cn.yna.co.kr/view/ACK20261228000500881?section=economy/index</id>
+    <title>股市开盘：KOSPI▼73.23</title>
+    <updated>2026-12-28T09:01:29+09:00</updated>
+    <author>
+      <name>中文新闻组</name>
+    </author>
+    <content type="html"><![CDATA[<p>KOSPI开盘报5173.20点，较前一交易日下跌73.23点。
+</p>]]></content>
+    <link href="https://cn.yna.co.kr/view/ACK20261228000500881?section=economy/index"/>
+    <summary>KOSPI开盘报5173.20点，较前一交易日下跌73.23点。</summary>
+    <published>2026-12-28T09:01:29+09:00</published>
+  </entry>
+  <entry>
     <id>https://cn.yna.co.kr/view/ACK20261228000400881?section=economy/index</id>
     <title>股市开盘：KOSDAQ▼6.82</title>
-    <updated>2026-12-28T09:01:17+09:00</updated>
+    <updated>2026-12-28T00:01:17+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
@@ -939,7 +985,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223003400881?section=economy/index</id>
     <title>2027韩国购物季开幕 1800多家企业参加</title>
-    <updated>2026-12-28T11:21:49.269596+00:00</updated>
+    <updated>2026-12-29T00:12:13.931137+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -951,7 +997,7 @@
 </p>
 <p>饮食方面，以“K-Tasting”为主题的丰富多彩的体验互动将在大田和釜山等地举行，积极吸引外国人游客；体验方面，将举行爬山、跑步和桑拿等展现韩国人日常生活的体验活动。（完）
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122312440001300_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122312440001300_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>12月23日，在首尔明洞，“2027韩国购物季”活动开幕式举行。图为韩国文化体育观光部长官姜由祯（左三）和韩国访韩年委员会委员长、新罗酒店社长李富真（右三）等人士合影留念。 韩联社
 </p>]]></content>
@@ -962,13 +1008,13 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223002400881?section=economy/index</id>
     <title>韩国三养食品首座海外工厂在浙江嘉兴建成</title>
-    <updated>2026-12-28T11:21:49.269596+00:00</updated>
+    <updated>2026-12-29T00:12:13.931137+00:00</updated>
     <author>
       <name>刘羽安</name>
     </author>
     <content type="html"><![CDATA[<p>韩联社首尔12月23日电 韩国食品公司三养食品23日表示，当天在中国浙江省嘉兴市经济技术开发区举行嘉兴工厂竣工仪式。这是三养食品首座海外工厂。工厂将于明年1月正式投产，生产的产品将全部供应中国市场。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223002400881_01_i_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223002400881_01_i_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>三养食品嘉兴工厂竣工仪式 三养食品供图（图片严禁转载复制）
 </p>
@@ -979,31 +1025,5 @@
     <link href="https://cn.yna.co.kr/view/ACK20261223002400881?section=economy/index"/>
     <summary>韩联社首尔12月23日电 韩国食品公司三养食品23日表示，当天在中国浙江省嘉兴市经济技术开发区举行嘉兴工厂竣工仪式。这是三养食品首座海外工厂。工厂将于明年1月正式投产，生产的产品将...</summary>
     <published>2026-12-23T16:20:12+09:00</published>
-  </entry>
-  <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261223002200881?section=economy/index</id>
-    <title>股市收盘:KOSDAQ▼3.74</title>
-    <updated>2026-12-28T08:52:46.526063+00:00</updated>
-    <author>
-      <name>中文新闻组</name>
-    </author>
-    <content type="html"><![CDATA[<p>KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
-</p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261223002200881?section=economy/index"/>
-    <summary>KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。</summary>
-    <published>2026-12-23T15:32:47+09:00</published>
-  </entry>
-  <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261223002100881?section=economy/index</id>
-    <title>股市收盘:KOSPI▲50.03</title>
-    <updated>2026-12-28T08:52:46.526063+00:00</updated>
-    <author>
-      <name>中文新闻组</name>
-    </author>
-    <content type="html"><![CDATA[<p>KOSPI收盘报5223.44点，较前一交易日上升50.03点。
-</p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261223002100881?section=economy/index"/>
-    <summary>KOSPI收盘报5223.44点，较前一交易日上升50.03点。</summary>
-    <published>2026-12-23T15:32:38+09:00</published>
   </entry>
 </feed>

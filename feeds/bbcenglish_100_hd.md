@@ -94,19 +94,19 @@ Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie
 
 
 ---
+### Hasina's foiled homecoming tests India's gamble on Bangladesh
+
+*2026-12-29 00:02*
+
+Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
+
+
+---
 ### Why the pressure on Burnham to deliver will ratchet up in 2027
 
 *2026-12-28 14:56*
 
 The prime minister has announced his plans for the next 10 years - but what about the next 12 months?
-
-
----
-### Quiz of the Year 2026, Part 4: How much did Diana's revenge dress sell for?
-
-*2026-12-28 01:01*
-
-How much attention did you pay to what happened in the world over the last three months of 2026?
 
 
 ---
