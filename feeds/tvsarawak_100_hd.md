@@ -118,6 +118,32 @@
 
 
 ---
+### Tiada pemilik berdaftar tampil tuntut kereta disita – JPJ Sarawak
+
+*2026-12-29 10:37｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-5.36.06-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+KUCHING, 29 Dis: Jabatan Pengangkutan Jalan (JPJ) Sarawak menjelaskan tiada pemilik berdaftar tampil menuntut sebuah kereta yang disita, susulan isu berhubung kenderaan berkenaan yang tular di media sosial baru-baru ini.
+
+JPJ Sarawak dalam kenyataan hari ini memaklumkan, berdasarkan semakan rekod jabatan, surat pemakluman berkaitan proses lelongan kenderaan akan dihantar kepada pemilik berdaftar menggunakan alamat kediaman yang direkodkan dalam sistem JPJ.
+
+“Sehubungan itu, tuntutan terhadap kenderaan yang disita hanya boleh dibuat oleh pemilik berdaftar atau waris yang sah, tertakluk kepada prosedur serta dokumen sokongan yang ditetapkan.
+
+“JPJ Sarawak turut menegaskan bahawa tindakan pengurusan kenderaan sita dilaksanakan mengikut peruntukan undang-undang dan prosedur yang berkuat kuasa serta menafikan dakwaan berlaku ketidakpatuhan prosedur dalam menangani perkara berkenaan,” demikian menurut kenyataan itu.
+
+Dalam pada itu, JPJ Sarawak mengingatkan pemilik kenderaan berdaftar dan pemegang lesen memandu supaya memastikan maklumat peribadi serta alamat kediaman dalam rekod jabatan sentiasa tepat dan terkini.
+
+Ia selaras dengan Subseksyen 58A(1) Akta Pengangkutan Jalan 1987 (Akta 333) yang mewajibkan pemilik berdaftar kenderaan atau pemegang lesen memandu memaklumkan kepada JPJ mengenai sebarang pertukaran alamat kediaman dalam tempoh dua bulan.
+
+Kegagalan memaklumkan pertukaran alamat, termasuk memberikan alamat tidak lengkap atau palsu, merupakan satu kesalahan di bawah peruntukan berkenaan.
+
+Pengemaskinian maklumat dan alamat kediaman boleh dilakukan secara percuma di mana-mana pejabat JPJ atau Pusat Transformasi Bandar (UTC) di seluruh Sarawak bagi memastikan segala surat-menyurat dan notis rasmi dapat disampaikan kepada pemilik berdaftar.
+
+JPJ Sarawak turut menasihatkan orang ramai supaya tidak membuat spekulasi atau menyebarkan maklumat yang belum disahkan berhubung isu berkenaan, sebaliknya mendapatkan penjelasan menerusi saluran rasmi jabatan.
+
+
+---
 ### Ahmad Zahid bukan lagi TPM, ditawar Menteri di Jabatan Perdana Menteri- Anwar
 
 *2026-12-29 03:07｜更新：2026-12-29 04:46｜Azib Zikry Abdul Halim*
@@ -143,32 +169,6 @@ Sementara itu, mengulas peletakan jawatan beberapa Menteri daripada UMNO, beliau
 Pada 21 Disember lalu, Ahmad Zahid mengumumkan peletakan jawatan sebagai Timbalan Perdana Menteri, selain memaklumkan keputusan BN menarik balik sokongan terhadap Kerajaan Perpaduan atas alasan hilang kepercayaan terhadap kepimpinan Anwar.
 
 Susulan keputusan itu, Ahmad Zahid turut mengumumkan bahawa semua Menteri dan Timbalan Menteri UMNO serta BN bersetuju meletakkan jawatan masing-masing dalam Kabinet. – TVS
-
-
----
-### Tiada pemilik berdaftar tampil tuntut kereta disita – JPJ Sarawak
-
-*2026-12-29 10:37｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-5.36.06-PM.jpeg&q=75"></div>
-
-KUCHING, 29 Dis: Jabatan Pengangkutan Jalan (JPJ) Sarawak menjelaskan tiada pemilik berdaftar tampil menuntut sebuah kereta yang disita, susulan isu berhubung kenderaan berkenaan yang tular di media sosial baru-baru ini.
-
-JPJ Sarawak dalam kenyataan hari ini memaklumkan, berdasarkan semakan rekod jabatan, surat pemakluman berkaitan proses lelongan kenderaan akan dihantar kepada pemilik berdaftar menggunakan alamat kediaman yang direkodkan dalam sistem JPJ.
-
-“Sehubungan itu, tuntutan terhadap kenderaan yang disita hanya boleh dibuat oleh pemilik berdaftar atau waris yang sah, tertakluk kepada prosedur serta dokumen sokongan yang ditetapkan.
-
-“JPJ Sarawak turut menegaskan bahawa tindakan pengurusan kenderaan sita dilaksanakan mengikut peruntukan undang-undang dan prosedur yang berkuat kuasa serta menafikan dakwaan berlaku ketidakpatuhan prosedur dalam menangani perkara berkenaan,” demikian menurut kenyataan itu.
-
-Dalam pada itu, JPJ Sarawak mengingatkan pemilik kenderaan berdaftar dan pemegang lesen memandu supaya memastikan maklumat peribadi serta alamat kediaman dalam rekod jabatan sentiasa tepat dan terkini.
-
-Ia selaras dengan Subseksyen 58A(1) Akta Pengangkutan Jalan 1987 (Akta 333) yang mewajibkan pemilik berdaftar kenderaan atau pemegang lesen memandu memaklumkan kepada JPJ mengenai sebarang pertukaran alamat kediaman dalam tempoh dua bulan.
-
-Kegagalan memaklumkan pertukaran alamat, termasuk memberikan alamat tidak lengkap atau palsu, merupakan satu kesalahan di bawah peruntukan berkenaan.
-
-Pengemaskinian maklumat dan alamat kediaman boleh dilakukan secara percuma di mana-mana pejabat JPJ atau Pusat Transformasi Bandar (UTC) di seluruh Sarawak bagi memastikan segala surat-menyurat dan notis rasmi dapat disampaikan kepada pemilik berdaftar.
-
-JPJ Sarawak turut menasihatkan orang ramai supaya tidak membuat spekulasi atau menyebarkan maklumat yang belum disahkan berhubung isu berkenaan, sebaliknya mendapatkan penjelasan menerusi saluran rasmi jabatan.
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T19:53:33+00:00</updated>
+  <updated>2026-12-29T21:04:49+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo</id>
     <title>US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting</title>
-    <updated>2026-12-29T19:53:33+00:00</updated>
+    <updated>2026-12-29T20:40:58+00:00</updated>
     <content type="html"><![CDATA[<p>UN Secretary General António Guterres accused the US of breaching international law with the strike.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"/>
     <summary>UN Secretary General António Guterres accused the US of breaching international law with the strike.</summary>
-    <published>2026-12-29T19:53:33+00:00</published>
+    <published>2026-12-29T20:40:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o</id>
@@ -81,6 +81,16 @@
     <published>2026-12-29T16:06:35+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o</id>
+    <title>Three dead after storms in US northeast as West Coast braces for more severe weather</title>
+    <updated>2026-12-29T18:33:55+00:00</updated>
+    <content type="html"><![CDATA[<p>After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"/>
+    <summary>After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.</summary>
+    <published>2026-12-29T18:33:55+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo</id>
     <title>Well-known English cricket figure linked to spiking and sexual assault allegations</title>
     <updated>2026-12-29T13:57:24+00:00</updated>
@@ -89,16 +99,6 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo"/>
     <summary>Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.</summary>
     <published>2026-12-29T13:57:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq7778nxlre4o</id>
-    <title>Pope welcomes Chow Chow puppy Max to Vatican</title>
-    <updated>2026-12-29T11:19:52+00:00</updated>
-    <content type="html"><![CDATA[<p>The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq7778nxlre4o"/>
-    <summary>The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.</summary>
-    <published>2026-12-29T11:19:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o</id>
@@ -241,16 +241,6 @@
     <published>2026-12-29T16:19:05+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o</id>
-    <title>Three dead after storms in US northeast as West Coast braces for more severe weather</title>
-    <updated>2026-12-29T18:33:55+00:00</updated>
-    <content type="html"><![CDATA[<p>After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"/>
-    <summary>After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.</summary>
-    <published>2026-12-29T18:33:55+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo</id>
     <title>Be vigilant for end-of-year heart attack spike, NHS warns</title>
     <updated>2026-12-29T03:21:17+00:00</updated>
@@ -259,6 +249,26 @@
     <link href="https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo"/>
     <summary>NHS warns festive period seems to increase risk - and sets out the signs to look out for.</summary>
     <published>2026-12-29T03:21:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmx22epywlv9o</id>
+    <title>Appeal for women sexually assaulted in Canary Wharf</title>
+    <updated>2026-12-29T12:49:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmx22epywlv9o"/>
+    <summary>Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.</summary>
+    <published>2026-12-29T12:49:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq7778nxlre4o</id>
+    <title>Pope welcomes Chow Chow puppy Max to Vatican</title>
+    <updated>2026-12-29T11:19:52+00:00</updated>
+    <content type="html"><![CDATA[<p>The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq7778nxlre4o"/>
+    <summary>The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.</summary>
+    <published>2026-12-29T11:19:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o</id>
@@ -279,16 +289,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqn00l7z008zo"/>
     <summary>Councils say a "chronic short supply" of speech and language therapists could undermine the plans.</summary>
     <published>2026-12-29T03:11:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmx22epywlv9o</id>
-    <title>Appeal for women sexually assaulted in Canary Wharf</title>
-    <updated>2026-12-29T12:49:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmx22epywlv9o"/>
-    <summary>Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.</summary>
-    <published>2026-12-29T12:49:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckvgg58j8rxqo</id>
@@ -332,13 +332,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo</id>
-    <title>Bunting sends Barney packing as Chisnall wins again</title>
-    <updated>2026-12-29T17:03:54+00:00</updated>
-    <content type="html"><![CDATA[<p>Stephen Bunting beats Raymond van Barneveld in the World Darts Championship on Tuesday afternoon while Dave Chisnall's resurgence continues and youth champion Cam Crabtree wins again.
+    <title>Van Gerwen suffers shock early exit against Joyce</title>
+    <updated>2026-12-29T21:04:49+00:00</updated>
+    <content type="html"><![CDATA[<p>Michael van Gerwen suffers a shock early exit at the World Darts Championship against Ryan Joyce, while Stephen Bunting beats Raymond van Barneveld.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo"/>
-    <summary>Stephen Bunting beats Raymond van Barneveld in the World Darts Championship on Tuesday afternoon while Dave Chisnall's resurgence continues and youth champion Cam Crabtree wins again.</summary>
-    <published>2026-12-29T17:03:54+00:00</published>
+    <summary>Michael van Gerwen suffers a shock early exit at the World Darts Championship against Ryan Joyce, while Stephen Bunting beats Raymond van Barneveld.</summary>
+    <published>2026-12-29T21:04:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o</id>

@@ -1,3 +1,43 @@
+### Sharks make oil rigs home, complicating infrastructure removal plans
+
+*2026-12-29 21:01｜Danielle Pope*
+
+Scientists find evidence that offshore energy infrastructure could be providing important habitat for breeding and safety for marine life.
+
+標籤：Oil and Gas、Nature、Marine Biology
+
+
+---
+### Alice Springs patients waiting months for urgently needed ultrasounds
+
+*2026-12-29 20:53｜Elsie Lange*
+
+People across the Northern Territory are waiting long periods for ultrasounds even with urgent referrals, with health professionals accusing the NT government of being "asleep at the wheel".
+
+標籤：Public Health、Radiology、Doctors and Medical Professionals、Pregnancy and Childbirth
+
+
+---
+### Fires in SA regions contained by CFS crews
+
+*2026-12-29 20:52｜Matthew Ward Agius*
+
+Two blazes that burned through more than 1,000 hectares of South Australian grassland have been contained by Country Fire Service crews.
+
+標籤：Bushfires、Regional Communities、Emergency Services
+
+
+---
+### Gemini AI code stolen by hacker, Google says
+
+*2026-12-29 20:47*
+
+Experts say the hack marks the first publicly known occurrence of code theft from a leading AI company.
+
+標籤：Cyber Security、Cyber Crime、Computer Science、Information Technology Industry、AI
+
+
+---
 ### US and Cuba clash at UN as Britain says it 'can't support' strike
 
 *2026-12-29 20:31｜Brad Ryan*
@@ -56,7 +96,7 @@ Nineteen-year-old Sethmi Lekamarachchi is working towards award-wage employment 
 
 
 ---
-### Renter says her Sydney home heats up 'like a pizza oven' in summer
+### Renter's Sydney home too hot to sleep in her own bedroom
 
 *2026-12-29 19:40｜Rhiannon  Soliman-Marron*
 
@@ -203,41 +243,3 @@ Ukraine fears an intense missile attack before the two-day ceasefire, as both co
 The comments, made by the US president on his Truth Social platform, raise concerns about Washington DC's commitment to the longstanding One China policy.
 
 標籤：World Politics、Government and Politics、Territorial Disputes
-
-
----
-### Pope Leo welcomes Chow Chow puppy Max to Vatican
-
-*2026-12-29 13:37｜Georgie Hewson*
-
-The official news page of the Vatican published a post confirming the new resident's arrival after photographs of Max riding in the papal vehicle circulated in Italian media.
-
-標籤：Religion
-
-
----
-### Mongolia appoints 11yo boy as new spiritual leader
-
-*2026-12-29 10:44*
-
-In a ceremony at the Gandantegchenling Monastery, the child is recognised as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu, or Bogd Gegeen.
-
-標籤：Buddhism、Religion
-
-
----
-### Woman killed by falling tree branch at Gippsland campsite
-
-*2026-12-29 10:34*
-
-Police say the 56-year-old was struck while camping at Narracan.
-
-
----
-### Fatal crash 'a matter of time' as locals say road safety concerns ignored
-
-*2026-12-29 09:37｜Andrew Chounding*
-
-One spot on a popular highway in southern Western Australia has seen two crashes within a month, prompting renewed calls to improve the safety of the road.
-
-標籤：Roads、Road Accidents and Incidents

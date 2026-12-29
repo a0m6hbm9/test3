@@ -442,6 +442,24 @@
 
 
 ---
+### 吕爱丽：选边站还是“被选边”站？
+
+*2026-12-30 05:00｜吕爱丽*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd27b5e4adeafdb8a308161695dc438ced02799bd2040337050a7c29c0f0fc5c?w=800&ssl=1&quality=75"></div>
+
+台湾艺人陶晶莹本月接下台北上海双城论坛的主持工作，被部分网民批评“假中立”，甚至被质疑有意赚中国大陆市场的钱。 （香港中通社）
+
+台湾艺人陶晶莹本月接下台北上海双城论坛的主持工作后，近期数度遭网民“出征”。同样是艺人出身的台北101董事长贾永婕，自九合一选举投票前夕公开表态支持民进党籍台北市长候选人沈伯洋以来，也屡屡成为网民围攻的对象。
+
+在部分网民眼中，陶晶莹接下双城论坛的主持工作，就意味着她在政治上选了边。贾永婕的政治表态，则被政治光谱另一端的部分网民视为不妥，认为台北101有泛公股背景，身为董事长的她不宜公开为特定候选人站台。
+
+一个只是接下主持工作，却被认为已经选边站；另一个明确表态，被认为不应该选边站。两种看似矛盾的舆论，背后的主题都是蓝绿对立。
+
+標籤：中国早点、陶晶莹、沈伯洋、双城论坛
+
+
+---
 ### 王毅谴责美国空袭古巴 预告将让一切强权霸凌破产
 
 *2026-12-29 23:28｜王纬温*
@@ -460,7 +478,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36068ae61f97a2735c990a48cd8c02370cc00e1d95ec721df0be4a2cca235c84&q=75"></div><p align="center"><em>古巴国家主席誓不投降 美议员专家质疑动武理由</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ded649d17e9cd5630c03a6e4dd542b14758aea6cda637cb03259767a8fd98c2&q=75"></div><p align="center"><em>美袭古巴意图信号矛盾 特朗普言辞摇摆后续行动不明</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ded649d17e9cd5630c03a6e4dd542b14758aea6cda637cb03259767a8fd98c2?w=800&ssl=1&quality=75"></div><p align="center"><em>美袭古巴意图信号矛盾 特朗普言辞摇摆后续行动不明</em></p>
 
 王毅认为，发展中美关系，元首外交是“定盘星”，相互尊重是“稳定锚”，实际行动是“推进器”。“只要摒弃成见、正视现实，拿出诚意、排除干扰，就可以在务实合作中互利共赢，在良性竞争中彼此成就，在求同存异中妥处分歧，在累积互信中共筑和平。”
 
@@ -494,7 +512,7 @@
 
 *2026-12-29 22:49｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0279da3cb1dd61869db79b17eebd08a28a84f269c9651039ea953fa86564e4f7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>黑客借助人工智能（AI）对中国银企直联业务开展攻击，造成巨额损失，官方促银企加强网络安全防护。 （路透社档案照）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0279da3cb1dd61869db79b17eebd08a28a84f269c9651039ea953fa86564e4f7?w=800&ssl=1&quality=75"></div><p align="center"><em>黑客借助人工智能（AI）对中国银企直联业务开展攻击，造成巨额损失，官方促银企加强网络安全防护。 （路透社档案照）</em></p>
 
 黑客借助人工智能（AI）对中国银企直联业务端口开展攻击，造成巨额损失，官方促银企加强网络安全防护，其中包括及时修复办公自动化系统（OA）、资源计划系统（ERP）。
 
@@ -526,7 +544,7 @@
 
 *2026-12-29 22:01｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6dc5ff1de4ceb4295308b045a04109ff31dcd4e93a61a8b1fc3e24810b3d4f1f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国商业航天的发展近年提速，图为今年8月19日朱雀三号遥二运载火箭在东风商业航天创新试验区发射升空，火箭一子级按预定程序成功完成陆地回收。此次任务是中国首次成功实施重复使用运载火箭一子级着陆腿方式回收，标志着中国重复使用火箭技术取得重大突破。 （新华社发（蓝箭航天供图））</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6dc5ff1de4ceb4295308b045a04109ff31dcd4e93a61a8b1fc3e24810b3d4f1f?w=800&ssl=1&quality=75"></div><p align="center"><em>中国商业航天的发展近年提速，图为今年8月19日朱雀三号遥二运载火箭在东风商业航天创新试验区发射升空，火箭一子级按预定程序成功完成陆地回收。此次任务是中国首次成功实施重复使用运载火箭一子级着陆腿方式回收，标志着中国重复使用火箭技术取得重大突破。 （新华社发（蓝箭航天供图））</em></p>
 
 （北京综合讯）中国国家航天局称，中国2026年航天发射次数达99次，写下历史新高。
 
@@ -538,9 +556,9 @@
 
 单忠德说，中国将加快重复使用运载火箭复用飞行和重型运载火箭研制攻关，完善发射、回收、测控保障体系，预计2027年全年航天发射次数将突破100次，有效提升中国进出太空的能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F216d27c9c336b41ee2cdfbeb33ae124b52db4bd1237cd7487ee99966d699d236&q=75"></div><p align="center"><em>下午察：长征七号改时隔六年发射再失利</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/216d27c9c336b41ee2cdfbeb33ae124b52db4bd1237cd7487ee99966d699d236?w=800&ssl=1&quality=75"></div><p align="center"><em>下午察：长征七号改时隔六年发射再失利</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf82bc2c1083a7fb2099dbdf4a65861e3483ef744c746a7b706be5e0ae3adab0&q=75"></div><p align="center"><em>中国航天局：推动商业航天健康有序发展</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf82bc2c1083a7fb2099dbdf4a65861e3483ef744c746a7b706be5e0ae3adab0?w=800&ssl=1&quality=75"></div><p align="center"><em>中国航天局：推动商业航天健康有序发展</em></p>
 
 中国商业航天的发展近年提速，据中国国家航天局数据，截至11月底，中国入轨的商业卫星有410余颗，产业链企业超650家。
 
@@ -554,7 +572,7 @@
 
 *2026-12-29 21:23｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa1981edfae0f5e05f7ccb5f713367459e0b7fd19394d4e2d49b4ca6060323ec1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国科技巨企字节跳动今年第三季辞退86名违规员工。图为字节跳动上海办公室外的公司标志，摄于2023年7月。 （路透社档案照）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a1981edfae0f5e05f7ccb5f713367459e0b7fd19394d4e2d49b4ca6060323ec1?w=800&ssl=1&quality=75"></div><p align="center"><em>中国科技巨企字节跳动今年第三季辞退86名违规员工。图为字节跳动上海办公室外的公司标志，摄于2023年7月。 （路透社档案照）</em></p>
 
 中国科技巨企字节跳动今年第三季辞退86名违规员工。
 
@@ -576,7 +594,7 @@
 
 *2026-12-29 21:18｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd859dc998a65916fbd4987b33c6ece2869a10f07b34de5f273fc3768563e2d1e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>蒙古星期二（12月29日）举行坐床仪式，正式册立这名11岁男孩为该国藏传佛教最高精神领袖。男孩身着鲜红色僧袍，在乌兰巴托甘丹寺的传统狮子宝座上就座，成为第十世哲布尊丹巴。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d859dc998a65916fbd4987b33c6ece2869a10f07b34de5f273fc3768563e2d1e?w=800&ssl=1&quality=75"></div><p align="center"><em>蒙古星期二（12月29日）举行坐床仪式，正式册立这名11岁男孩为该国藏传佛教最高精神领袖。男孩身着鲜红色僧袍，在乌兰巴托甘丹寺的传统狮子宝座上就座，成为第十世哲布尊丹巴。 （法新社）</em></p>
 
 蒙古星期二（12月29日）册立11岁男孩为该国藏传佛教的最高精神领袖。中国外交部对此回应时敦促，蒙方要抵御外部势力干预。
 
@@ -604,7 +622,7 @@
 
 *2026-12-29 20:31｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
 
 台湾在野的国民党新竹市党部星期二（12月29日）开会决议，开除在新竹市副议长选举中跑票的四届议员林慈爱党籍。
 
@@ -628,7 +646,7 @@
 
 *2026-12-29 20:17｜察客*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F526286984f9b43495a39d04453ec1405cbac9c0947abcd5253843e3f18b7487e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/526286984f9b43495a39d04453ec1405cbac9c0947abcd5253843e3f18b7487e?w=800&ssl=1&quality=75"></div>
 
 一名中国游客赴俄罗斯远东城市符拉迪沃斯托克（中国原称海参崴）旅游期间，因在微信发布涉及俄远东领土归属的视频，被当地法院以煽动仇恨为由罚款1万卢布。图为符拉迪沃斯托克的中央广场。 （互联网）
 
@@ -646,7 +664,7 @@
 
 *2026-12-29 20:04｜缪宗翰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc6b8e0443760118f314f47d057f3ae3073a930d8228ccb984ac2c58f2eced61e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾总统赖清德（右）星期二（12月29日）在台北会见美国众议院外交委员会亚太小组主席金映玉（左）时握手合影。赖清德在授勋仪式上，以“台湾就是台湾”隔空回应美国总统特朗普的涉台言论；金映玉则强调，美台关系不会因任何发言而改变。 （取自台湾总统府网站）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c6b8e0443760118f314f47d057f3ae3073a930d8228ccb984ac2c58f2eced61e?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾总统赖清德（右）星期二（12月29日）在台北会见美国众议院外交委员会亚太小组主席金映玉（左）时握手合影。赖清德在授勋仪式上，以“台湾就是台湾”隔空回应美国总统特朗普的涉台言论；金映玉则强调，美台关系不会因任何发言而改变。 （取自台湾总统府网站）</em></p>
 
 美国总统特朗普称台湾是中国的一部分，引发台湾朝野震动。台湾总统赖清德星期二（12月29日）以“台湾就是台湾”隔空回应。受访学者认为，特朗普的说法不代表美国要弃台，但台北不能因美国国会挺台就轻忽总统的表态，尤其须防范北京误以为华府对台支持减弱，进而冒险动武。
 
@@ -692,7 +710,7 @@
 
 *2026-12-29 19:54｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ea4ba96a9d0acf61982f6519157d1c85660b5581fb3926079082f18ddc6ccc4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>星期二（12月29日）在北京举行的摩尔线程2026MUSA开发者大会上，设有近100项应用成果展示和3000平方米互动展区，集中呈现大模型训练与推理、AI+图形、AI基础设施、物理AI、太空算力、AI4S、量智融合等领域的合作进展。图为机器人调酒吸引参观者。 （中新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0ea4ba96a9d0acf61982f6519157d1c85660b5581fb3926079082f18ddc6ccc4?w=800&ssl=1&quality=75"></div><p align="center"><em>星期二（12月29日）在北京举行的摩尔线程2026MUSA开发者大会上，设有近100项应用成果展示和3000平方米互动展区，集中呈现大模型训练与推理、AI+图形、AI基础设施、物理AI、太空算力、AI4S、量智融合等领域的合作进展。图为机器人调酒吸引参观者。 （中新社）</em></p>
 
 （上海／北京综合讯）中国人工智能（AI）晶片制造商摩尔线程创始人兼首席执行官张建中称，中国与美国的AI算力比例大约是1:7，中国要填补这个巨大差距，必须通过晶片来实现。
 
@@ -704,7 +722,7 @@
 
 这次大会上，摩尔线程发布旗舰级GPU MTT S6000，以及基于它打造的服务器MTT SGX6000H与超节点MTT C256，其中S6000的AI算力是上一代S5000的三倍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F39fabbed47c552c274e30cb3c139e5b9c8338e5d799f20491b81549aa4860090&q=75"></div><p align="center"><em>腾讯阿里据报考虑租用美国数据中心 绕过AI算力管制</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/39fabbed47c552c274e30cb3c139e5b9c8338e5d799f20491b81549aa4860090?w=800&ssl=1&quality=75"></div><p align="center"><em>腾讯阿里据报考虑租用美国数据中心 绕过AI算力管制</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F83a4df271a51192163eaf54c82f1ff6ea8ad3eaa487b1286e07daa94c37a8d46&q=75"></div><p align="center"><em>中国晶片企业另辟技术路径 应对美国出口管制</em></p>
 
@@ -719,26 +737,6 @@
 他认为，台积电的优势还在加强，规模与市场份额仍在上升。如果中国大陆举全国之力转向存算一体与三维集成，五年后还有机会领先，但若继续跟随台积电、英伟达的现有方案，五年后仍会落后。
 
 標籤：晶片、中美科技战、人工智能、中国科技企业、财经看点
-
-
----
-### 护士获发10万人民币年终奖金被质疑 四川卫健委：不违规
-
-*2026-12-29 19:24｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
-
-有网民质疑中国四川省人民医院给部分护士发放10万元人民币（1万9482新元）年终奖金超出现有标准，请求官方核查。四川省卫生健康委员会回应称，未发现违规情况。
-
-综合上游新闻和南方都市报等报道，有网民12月10日在“四川群众呼声”平台发文反映四川省人民医院部分护理人员收入情况时指，据了解，部分护士年终奖达到10万元，并称自不否认医护人员劳动价值，但请求相关部门核查医院护理人员绩效工资、年终奖及其他津补贴的制定依据、资金来源和发放标准是否符合公立医院薪酬管理规定，是否存在超标准、超范围发放或其他违规情形。
-
-如存在违规发放情况，请依法核查并督促整改；如属于按规定发放的绩效收入，也请核实相关制度是否合规，并对核查结果予以反馈。
-
-四川省卫健委12月24日在同一平台回复称，该省人力资源和社会保障厅等五部门已印发《四川省深化公立医院薪酬制度改革实施方案》，明确在核定的薪酬总量内，公立医院可继续完善内部岗位绩效工资制度，也可结合本单位实际，自主确定其他更加有效的分配模式，搞活内部分配。鼓励采取年薪制、协议工资制、项目工资等灵活多样的分配形式，也可根据不同岗位职责要求，自主设立体现医疗行业特点、劳动特点、值班加班和岗位价值的薪酬项目，充分发挥各项目的保障和激励作用。
-
-四川卫健委经核查，四川省人民医院按照上述文件精神已制定内部绩效工资方案，按月发放月绩效工资，年终一次性发放年终综合绩效工资，未发现违规发放津补贴、绩效工资等情形。
-
-標籤：四川、护士
 
 
 ---
@@ -2772,11 +2770,31 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 
 ---
+### 护士获发10万人民币年终奖金被质疑 四川卫健委：不违规
+
+*2026-12-29 19:24｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
+
+有网民质疑中国四川省人民医院给部分护士发放10万元人民币（1万9482新元）年终奖金超出现有标准，请求官方核查。四川省卫生健康委员会回应称，未发现违规情况。
+
+综合上游新闻和南方都市报等报道，有网民12月10日在“四川群众呼声”平台发文反映四川省人民医院部分护理人员收入情况时指，据了解，部分护士年终奖达到10万元，并称自不否认医护人员劳动价值，但请求相关部门核查医院护理人员绩效工资、年终奖及其他津补贴的制定依据、资金来源和发放标准是否符合公立医院薪酬管理规定，是否存在超标准、超范围发放或其他违规情形。
+
+如存在违规发放情况，请依法核查并督促整改；如属于按规定发放的绩效收入，也请核实相关制度是否合规，并对核查结果予以反馈。
+
+四川省卫健委12月24日在同一平台回复称，该省人力资源和社会保障厅等五部门已印发《四川省深化公立医院薪酬制度改革实施方案》，明确在核定的薪酬总量内，公立医院可继续完善内部岗位绩效工资制度，也可结合本单位实际，自主确定其他更加有效的分配模式，搞活内部分配。鼓励采取年薪制、协议工资制、项目工资等灵活多样的分配形式，也可根据不同岗位职责要求，自主设立体现医疗行业特点、劳动特点、值班加班和岗位价值的薪酬项目，充分发挥各项目的保障和激励作用。
+
+四川卫健委经核查，四川省人民医院按照上述文件精神已制定内部绩效工资方案，按月发放月绩效工资，年终一次性发放年终综合绩效工资，未发现违规发放津补贴、绩效工资等情形。
+
+標籤：四川、护士
+
+
+---
 ### 肺癌连续四年位居台湾十大癌症之首
 
 *2026-12-29 18:18｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c8c04a3098ed8a809bb1cda8f4dbf0458800e367de17395e1e2b0274e935c73%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>官方数据显示，肺癌连续四年位居台湾十大癌症之首。图为台北地标建筑台北101，摄于2026年11月。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c8c04a3098ed8a809bb1cda8f4dbf0458800e367de17395e1e2b0274e935c73?w=800&ssl=1&quality=75"></div><p align="center"><em>官方数据显示，肺癌连续四年位居台湾十大癌症之首。图为台北地标建筑台北101，摄于2026年11月。 （路透社）</em></p>
 
 官方数据显示，肺癌连续四年位居台湾十大癌症之首。
 
@@ -2800,7 +2818,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 17:37｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F276f5deb9e577b3e32115582923689a47a978a03d1bd837ade46f04d63f61af7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国官方通报，中共海南省委原常委、秘书长倪强受贿近2亿人民币，一审被判死缓。 （中国最高人民法院微信公号）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/276f5deb9e577b3e32115582923689a47a978a03d1bd837ade46f04d63f61af7?w=800&ssl=1&quality=75"></div><p align="center"><em>中国官方通报，中共海南省委原常委、秘书长倪强受贿近2亿人民币，一审被判死缓。 （中国最高人民法院微信公号）</em></p>
 
 中国官方通报，中共海南省委原常委、秘书长倪强受贿近2亿人民币（3800万新元），一审被判死缓。
 
@@ -2812,7 +2830,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 公开资料显示，现年60岁的倪强是江苏扬中人，曾任海南中远博鳌有限公司总经理、洋浦经开区管委会主任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef6792fe9bc1bf7c7294bc71397632ee4ada215d754bedfab6124a43c6046fe9&q=75"></div><p align="center"><em>中纪委连发通报处分“四虎” 学者料“打包式”通报或成常态</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef6792fe9bc1bf7c7294bc71397632ee4ada215d754bedfab6124a43c6046fe9?w=800&ssl=1&quality=75"></div><p align="center"><em>中纪委连发通报处分“四虎” 学者料“打包式”通报或成常态</em></p>
 
 2013年，倪强任海口市市长，2018年任海南省政府秘书长，2021年3月任海南省副省长，后兼任省委自贸港工委办主任，2023年10月任海南省委常委，2023年11月任海南省委秘书长、省委办公厅主任，直至2025年6月官宣被查。
 
@@ -2828,7 +2846,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 17:31｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35966e1284ca61de99cbac83f5b0905ad3d865f026a57948b918d726a799a614%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国买家据报一夜之间采购了超过70万吨美国大豆。图为2021年10月7日，美国俄亥俄州马西隆市一处粮食仓储设施，在收割季节对大豆交付样本进行取样。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/35966e1284ca61de99cbac83f5b0905ad3d865f026a57948b918d726a799a614?w=800&ssl=1&quality=75"></div><p align="center"><em>中国买家据报一夜之间采购了超过70万吨美国大豆。图为2021年10月7日，美国俄亥俄州马西隆市一处粮食仓储设施，在收割季节对大豆交付样本进行取样。 （路透社）</em></p>
 
 据三名贸易商透露，中国买家一夜之间采购超过70万吨美国大豆。这是中美两国领导人本月早些时候会谈后，中国首次大规模采购美国大豆，也使北京进一步接近履行每年采购2500万吨美国大豆的承诺。
 
@@ -2866,7 +2884,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 17:26｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2023dfb0bd021d2a80d1cec0f6d205ff87467acf79389dd71416fbc916cc6b74%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2023dfb0bd021d2a80d1cec0f6d205ff87467acf79389dd71416fbc916cc6b74?w=800&ssl=1&quality=75"></div>
 
 北京市发展和改革委员会主任杨秀玲升任北京市副市长。 （互联网）
 
@@ -2892,7 +2910,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 17:11｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F310b7c0ac6da091e215f961cd6eb82bdf059a207c7c20c52f2302cb16f91f775%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国财政部、国家发展改革委、工信部、商务部、中国人民银行、金融监管总局等六部门星期二（12月29日）联合发布通知，延续并优化实施财政金融协同促内需政策。图为位于北京的中国人民银行。 （中新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/310b7c0ac6da091e215f961cd6eb82bdf059a207c7c20c52f2302cb16f91f775?w=800&ssl=1&quality=75"></div><p align="center"><em>中国财政部、国家发展改革委、工信部、商务部、中国人民银行、金融监管总局等六部门星期二（12月29日）联合发布通知，延续并优化实施财政金融协同促内需政策。图为位于北京的中国人民银行。 （中新社）</em></p>
 
 为助力激发民间投资、促进居民消费，中国官方宣布，将中小微企业贷款、设备更新贷款、服务业经营主体贷款及个人消费贷款贴息政策延续至2027年12月31日。
 
@@ -2904,7 +2922,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 在增加经办机构方面，中小微企业贷款和服务业经营主体贷款贴息政策将扩大经办机构范围，开展相关信贷业务的银行均可按规定办理贴息业务。个人消费贷款贴息政策也将扩大经办机构范围，开展相关信贷业务的银行、消费金融公司和汽车金融公司均可按规定办理贴息业务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdfe203b75107dd4a3c154d1bece2d9efc6ebd934398460aa15d940873f681baf&q=75"></div><p align="center"><em>中国首度为商业房贷贴息 呼应稳经济“最强烈信号”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dfe203b75107dd4a3c154d1bece2d9efc6ebd934398460aa15d940873f681baf?w=800&ssl=1&quality=75"></div><p align="center"><em>中国首度为商业房贷贴息 呼应稳经济“最强烈信号”</em></p>
 
 在拓展支持范围方面，服务业经营主体贷款贴息政策将在已支持的餐饮住宿、健康、养老、托育、家政、文化娱乐、旅游、体育、数字、绿色、零售等11类消费领域基础上，将居民出行、居民住房、教育培训和互联网销售服务等生活性服务业领域一并纳入支持范围。
 
@@ -2936,7 +2954,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 16:52｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F76ad3c86a4d0d07b1c8a76fcb8afff39662c5649eab0aac2c9b0ec5e4d0cd9ce%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>圣诞节前夕，台北街头的球形公共艺术装置映照出台北101大楼和骑脚踏车的民众。图摄于12月22日。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/76ad3c86a4d0d07b1c8a76fcb8afff39662c5649eab0aac2c9b0ec5e4d0cd9ce?w=800&ssl=1&quality=75"></div><p align="center"><em>圣诞节前夕，台北街头的球形公共艺术装置映照出台北101大楼和骑脚踏车的民众。图摄于12月22日。 （法新社）</em></p>
 
 中国大陆官媒发文盘点今年台海局势，指民进党政府的“反中抗中牌”失灵、“以武谋独”受阻、“倚外谋独”叙事全面崩塌，称2026年是“台独”遭遇全方位挫败的一年。
 
@@ -2974,7 +2992,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 16:37｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F58bf767badc60d1d164e254c1e55c07a3b984e22c29b162eb41cb5f4e055c9ea%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>曾因发文质疑中国知名药品鸿茅药酒夸大药效而遭跨省抓捕的谭秦东去世，终年47岁。 （互联网）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/58bf767badc60d1d164e254c1e55c07a3b984e22c29b162eb41cb5f4e055c9ea?w=800&ssl=1&quality=75"></div><p align="center"><em>曾因发文质疑中国知名药品鸿茅药酒夸大药效而遭跨省抓捕的谭秦东去世，终年47岁。 （互联网）</em></p>
 
 曾因发文质疑中国知名药品鸿茅药酒夸大药效而遭跨省抓捕的谭秦东去世，终年47岁。他的妻子刘璇发布讣告说，谭秦东因心力衰竭引发全身多器官衰竭，经抢救无效，于星期一（12月28日）离世。
 
@@ -2994,7 +3012,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 16:11｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0636fda9d9413aa4105698081148c2dec78b8fde1d481783f70ebaf1424e8985%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>一名示威者星期二（12月29日）在日本东京的美国驻日大使馆附近，高举写有“别插手古巴事务”的标语牌，抗议美军空袭古巴。 （彭博社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0636fda9d9413aa4105698081148c2dec78b8fde1d481783f70ebaf1424e8985?w=800&ssl=1&quality=75"></div><p align="center"><em>一名示威者星期二（12月29日）在日本东京的美国驻日大使馆附近，高举写有“别插手古巴事务”的标语牌，抗议美军空袭古巴。 （彭博社）</em></p>
 
 美国空袭古巴、古巴宣布与美国断交后，中国外交部敦促美国立即停止对古巴的军事行动和一切形式的胁迫施压，避免将局势推向更加危险的境地。
 
@@ -3026,7 +3044,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 15:56｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec8fd05ced0dead613157d26c95829d442c632e11cc23e336b12b104d871f4c2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中共政治局委员、外交部长王毅星期二（12月29日）在北京出席2026年国际形势与中国外交研讨会开幕式并发表主旨演讲。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec8fd05ced0dead613157d26c95829d442c632e11cc23e336b12b104d871f4c2?w=800&ssl=1&quality=75"></div><p align="center"><em>中共政治局委员、外交部长王毅星期二（12月29日）在北京出席2026年国际形势与中国外交研讨会开幕式并发表主旨演讲。 （路透社）</em></p>
 
 中国外长王毅在回顾今年外交工作时说，中国的“大国强国外交”越来越展现出鲜明的中国特色、中国风格、中国风范，“进入一个可以更有作为的新阶段”。
 
@@ -3040,7 +3058,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdba91509b71618038bc6fcd1996e9d75b881e358238f7c61ea9359cf87c6e5e0&q=75"></div><p align="center"><em>王毅：反对美国任意对古巴使用武力</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fffbef526ea20afc2a868e3e8d1116c83398ac6842f4be74008344d217ddf2447&q=75"></div><p align="center"><em>王毅称习特达成新合作共识 重申中国不追求“大国共治”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ffbef526ea20afc2a868e3e8d1116c83398ac6842f4be74008344d217ddf2447?w=800&ssl=1&quality=75"></div><p align="center"><em>王毅称习特达成新合作共识 重申中国不追求“大国共治”</em></p>
 
 王毅指出，中国坚持推动大国良性互动，推动全球南方联合自强，并坚持劝和促谈，推动热点问题政治解决，同时“坚持敢斗善斗，坚定捍卫国家和人民利益”。
 
@@ -3062,7 +3080,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 15:27｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3670d20841edd4c6e317e96784f9e5baf7ec3f86116933ffdbaf5b9dd23d9588%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国务院总理李强（右）星期二（12月29日）在广西桂林与赴华出席澜沧江—湄公河合作第五次领导人会议的缅甸总统敏昂莱会面。 （中新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3670d20841edd4c6e317e96784f9e5baf7ec3f86116933ffdbaf5b9dd23d9588?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国务院总理李强（右）星期二（12月29日）在广西桂林与赴华出席澜沧江—湄公河合作第五次领导人会议的缅甸总统敏昂莱会面。 （中新社）</em></p>
 
 中国国务院总理李强与缅甸总统敏昂莱会面时，呼吁缅方加大力度打击网赌电诈，并表示中方愿与缅方加强地区和国际事务协调，捍卫两国共同利益。
 
@@ -3086,7 +3104,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 15:26｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc2ae7b1b52467d3f8467339eda7f4e66be736bd3b8e608d370bccd37c47b1138&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c2ae7b1b52467d3f8467339eda7f4e66be736bd3b8e608d370bccd37c47b1138?w=800&ssl=1&quality=75"></div>
 
 中国全国跳绳锦标赛在浙江登场，裁判们在开幕式上呈现花式跳绳表演，嗨翻全场。
 
@@ -3100,7 +3118,7 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 *2026-12-29 14:51｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fed86013e4a0714baa04120d9422d560f4b59e1edb7562441e7c2285428a4dc4b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>针对美国总统特朗普近期有关台湾的言论，台湾总统赖清德强调“台湾就是台湾”，并称台海和平稳定攸关全球繁荣与安全。图为11月28日，台湾地方选举结束后，赖清德在台北的民进党总部举行的记者会上发言。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ed86013e4a0714baa04120d9422d560f4b59e1edb7562441e7c2285428a4dc4b?w=800&ssl=1&quality=75"></div><p align="center"><em>针对美国总统特朗普近期有关台湾的言论，台湾总统赖清德强调“台湾就是台湾”，并称台海和平稳定攸关全球繁荣与安全。图为11月28日，台湾地方选举结束后，赖清德在台北的民进党总部举行的记者会上发言。 （路透社）</em></p>
 
 美国总统特朗普日前称“台湾是中国的一部分”，台湾总统赖清德回应时强调，“台湾就是台湾”，并称台湾的民主与自由是全球高科技及人工智能（AI）产业稳健发展的重要前提，台海和平稳定更攸关全球繁荣与安全。
 
@@ -3115,40 +3133,6 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 赖清德最后说，面对威权主义扩张，台湾坚持“和平靠实力”，将继续增加国防预算、推动国防改革，并发挥科技优势强化全社会防卫韧性。他重申，台湾将致力维持台海现状，深化与民主伙伴的合作。
 
 標籤：特朗普、台美关系、赖清德
-
-
----
-### 民众党反对特朗普涉台言论 致函AIT促澄清对台立场
-
-*2026-12-29 14:50｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
-
-针对美国总统特朗普称台湾是中国的一部分，台湾在野的民众党向美国在台协会（AIT）发出公开信，要求美国澄清是否改变长期奉行的对台政策，并强调台湾的安全不应成为美中谈判的筹码。
-
-民众党星期二（12月29日）发表致美国在台协会处长谷立言的中英文公开信，标题为《台湾不是中华人民共和国的一部分，台湾的安全更不是美中谈判的筹码》，对特朗普的涉台言论表达严正关切与明确反对。
-
-民众党指出，美国长期奉行的“一个中国政策”，与北京主张的“一个中国原则”存在根本差异。美国虽承认中华人民共和国政府为中国唯一合法政府，但并未承认或背书中华人民共和国对台湾拥有主权。
-
-民众党批评，特朗普近日的言论再三偏离这一政策框架，不仅可能向北京传递错误信号，还可能危及台海和平与区域安全，动摇台湾民众对美国长期承诺的信任。
-
-民众党也强调，台湾在全球半导体产业取得的成就，“既非窃取自美国，更不是中华人民共和国的产业成果”，而是台湾民众数十年来辛勤耕耘、投入技术研发及产业发展的结晶。
-
-民众党在公开信中向美国在台协会提出三项诉求，包括公开澄清美国政府对台湾主权地位的正式立场，说明特朗普的言论是否意味着美国改变长期奉行的对台政策；向白宫和美国国务院如实反映台湾民众的疑虑与不满；以及公开重申美国对《台湾关系法》和对台“六项保证”的承诺。
-
-特朗普星期天（12月27日）在社交平台Truth Social发文，表明不会签署一项旨在限制中国大陆获取先进人工智能（AI）晶片的法案，并称：“记住，几乎所有晶片都是在中国（台湾！）制造的。”
-
-美国新闻网站Axios同日披露，白宫在圣诞假期期间以特朗普的名义向国会共和党议员发出讯息，警告限制晶片出口的立法将使中国大陆进攻台湾变得“不可避免”。特朗普还称：“不管你喜不喜欢，所有人都认为台湾是中国的一部分”。
-
-特朗普今年5月访华后，也曾将对台军售形容为与北京谈判的筹码。民众党主席黄国昌当时致函美国跨党派参众两院议员，倡议将美国对台“六项保证”正式写入法律。
-
-“六项保证”由美国前总统里根政府于1982年向台湾提出，内容包括未同意设定终止对台军售的日期、未同意事先就对台军售征询北京意见，以及未改变对台湾主权的立场等。
-
-民众党认为，特朗普再度发表涉及台湾主权地位的错误言论，更凸显将六项保证完整、明确地纳入美国法律的必要性与紧迫性。
-
-民众党强调：“台湾的民主、主权与安全，绝不能、也绝不应成为任何大国交易的筹码。”
-
-標籤：民众党、台湾、特朗普、台美关系、台海局势、两岸关系
 
 
 ---

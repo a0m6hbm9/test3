@@ -538,7 +538,7 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 
 歷史性原住民峰會、《印第安人法》修訂討論、抵制大型經濟項目的浪潮，以及省級政治轉向——第一民族（First Nations）在各個戰線上捍衛自身權利，并爭取更大自治權。以下是2026年五個重大事件的回顧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -682,7 +682,7 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -996,7 +996,7 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -2366,7 +2366,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -2790,6 +2790,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
+法案迅速引發北京不滿，中方曾警告將采取報復措施；周旋在國會及中國之間，特朗普選擇既不簽署也不否決。
+
 
 ---
 ### 【分析】加拿大安全專家建議：如何應對可能的網絡攻擊？
@@ -2880,7 +2882,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 照片：La Presse canadienne / Adrian Wyld
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -2998,7 +3000,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -3102,8 +3104,6 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
-襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁所有有關方面停止進一步采取軍事行動，并強調古巴民眾一直承受著深重的經濟和人道主義困難。
-
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
@@ -3191,8 +3191,6 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
-
-襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁所有有關方面停止進一步采取軍事行動，并強調古巴民眾一直承受著深重的經濟和人道主義困難。
 
 
 ---
@@ -3283,8 +3281,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 照片：Radio-Canada / WeChat
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
-
-襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁所有有關方面停止進一步采取軍事行動，并強調古巴民眾一直承受著深重的經濟和人道主義困難。
 
 
 ---
@@ -3393,8 +3389,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 Radio Canada International.
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
-
-襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁所有有關方面停止進一步采取軍事行動，并強調古巴民眾一直承受著深重的經濟和人道主義困難。
 
 
 ---
@@ -3696,8 +3690,6 @@ Radio Canada International.
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
-襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁所有有關方面停止進一步采取軍事行動，并強調古巴民眾一直承受著深重的經濟和人道主義困難。
-
 
 ---
 ### 梁杰財今天舉殯
@@ -3776,7 +3768,7 @@ Radio Canada International.
 
 我們失去了一位無所畏懼的人。他不遠萬里來到地球的另一端，來到這里追尋機會——這是我們每個人每天都在爭取的機會，去實現一個我們中有許多人有幸活在其中的夢想。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -4990,7 +4982,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -5196,7 +5188,7 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -5310,7 +5302,7 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -5392,7 +5384,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Radio Canada International / Samir Bendjafer
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -5486,8 +5478,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
-襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁所有有關方面停止進一步采取軍事行動，并強調古巴民眾一直承受著深重的經濟和人道主義困難。
-
 
 ---
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
@@ -5576,7 +5566,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -5690,7 +5680,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -5786,7 +5776,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 照片：Radio-Canada / Statistics Canada/CBC
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -6024,7 +6014,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -6108,4 +6098,4 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>

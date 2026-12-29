@@ -538,8 +538,6 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 
 歷史性原住民峰會、《印第安人法》修訂討論、抵制大型經濟項目的浪潮，以及省級政治轉向——第一民族（First Nations）在各個戰線上捍衛自身權利，并爭取更大自治權。以下是2026年五個重大事件的回顧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
-
 
 ---
 ### 歡迎來到加拿大！
@@ -2782,6 +2780,10 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+
+法案迅速引發北京不滿，中方曾警告將采取報復措施；周旋在國會及中國之間，特朗普選擇既不簽署也不否決。
+
 
 ---
 ### 【分析】加拿大安全專家建議：如何應對可能的網絡攻擊？
@@ -2871,8 +2873,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 公共安全部長阿南達桑加里（Gary Anandasangaree）
 
 照片：La Presse canadienne / Adrian Wyld
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 
 ---
@@ -3090,10 +3090,6 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
-
-襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁所有有關方面停止進一步采取軍事行動，并強調古巴民眾一直承受著深重的經濟和人道主義困難。
-
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
@@ -3179,10 +3175,6 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 集會人群中的Nancy告訴加廣記者，自己感到非常悲哀，所以，今天是為Jacky而來。
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
-
-襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁所有有關方面停止進一步采取軍事行動，并強調古巴民眾一直承受著深重的經濟和人道主義困難。
 
 
 ---
@@ -3271,10 +3263,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 社交媒體上發布的加拿大城市悼念信息，請以組織者宣布為準。
 
 照片：Radio-Canada / WeChat
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
-
-襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁所有有關方面停止進一步采取軍事行動，并強調古巴民眾一直承受著深重的經濟和人道主義困難。
 
 
 ---
@@ -3381,10 +3369,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 面對批評，卡尼本月表示，視中國為戰略伙伴而非停止對話， 可令加拿大對中國擁有一定”談判籌碼” 。
 
 Radio Canada International.
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
-
-襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁所有有關方面停止進一步采取軍事行動，并強調古巴民眾一直承受著深重的經濟和人道主義困難。
 
 
 ---
@@ -3683,10 +3667,6 @@ Radio Canada International.
 照片：Radio-Canada / Sylvain Roy Roussel
 
 有人歡喜有人愁，在送走CAQ后，魁人黨（（Parti Québécois, PQ）的圣皮埃爾·普拉蒙東在2026年成為魁北克政壇的最大贏家。在生活成本、醫療、法語文化保護及魁北克主權等議題上，他 率領魁人黨異軍突起 ，在省選中贏得多數席位，成為自1998年以來，主權派政黨首次在魁北克國民議會掌握多數席位。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
-
-襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁所有有關方面停止進一步采取軍事行動，并強調古巴民眾一直承受著深重的經濟和人道主義困難。
 
 
 ---
@@ -5464,10 +5444,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
-
-襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁所有有關方面停止進一步采取軍事行動，并強調古巴民眾一直承受著深重的經濟和人道主義困難。
-
 
 ---
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
@@ -6155,16 +6131,6 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 他分析說，25%投票希望舉行獨立公投的選民中，有些人是希望能給聯邦政府發出明確的不滿信號 — 估計這個可能占到其中的一半。然后，也有一部分藏著一個心思，就是希望艾省獨立，并且加入美國。所以，從公投數字可以看出來，艾省獨立是不可能的。
 
 他還認為，75%的艾省人投了留在加拿大，很大一部分人有很直覺的愛國主義，對加拿大人身份的認同和自豪，理性的成分真可能比那25%的人少。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fbook.png&q=75"></div>
-
-2008年，老牛出版作品《印第安悲歌》（本人提供） 照片：Radio-Canada
-
-2008年，老牛出版作品《印第安悲歌》（本人提供）
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
-
-襲擊引發國際廣泛批評，聯合國即將卸任的秘書長古特雷斯（António Guterres）譴責美國的打擊行動違反國際法，他呼吁所有有關方面停止進一步采取軍事行動，并強調古巴民眾一直承受著深重的經濟和人道主義困難。
 
 
 ---

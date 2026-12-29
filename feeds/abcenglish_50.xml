@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-29T20:31:36+00:00</updated>
+  <updated>2026-12-29T21:01:40+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,70 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/offshore-oil-infrastructure-fish-ecology-findings/107372066</id>
+    <title>Sharks make oil rigs home, complicating infrastructure removal plans</title>
+    <updated>2026-12-29T21:01:40+00:00</updated>
+    <author>
+      <name>Danielle Pope</name>
+    </author>
+    <content type="html"><![CDATA[<p>Scientists find evidence that offshore energy infrastructure could be providing important habitat for breeding and safety for marine life.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/offshore-oil-infrastructure-fish-ecology-findings/107372066"/>
+    <summary>Scientists find evidence that offshore energy infrastructure could be providing important habitat for breeding and safety for marine life.</summary>
+    <category term="Oil and Gas"/>
+    <category term="Nature"/>
+    <category term="Marine Biology"/>
+    <published>2026-12-29T21:01:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/ultrasound-waits-alice-springs-nt-sonographer-shortage/107540084</id>
+    <title>Alice Springs patients waiting months for urgently needed ultrasounds</title>
+    <updated>2026-12-29T20:53:39+00:00</updated>
+    <author>
+      <name>Elsie Lange</name>
+    </author>
+    <content type="html"><![CDATA[<p>People across the Northern Territory are waiting long periods for ultrasounds even with urgent referrals, with health professionals accusing the NT government of being "asleep at the wheel".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/ultrasound-waits-alice-springs-nt-sonographer-shortage/107540084"/>
+    <summary>People across the Northern Territory are waiting long periods for ultrasounds even with urgent referrals, with health professionals accusing the NT government of being "asleep at the wheel".</summary>
+    <category term="Public Health"/>
+    <category term="Radiology"/>
+    <category term="Doctors and Medical Professionals"/>
+    <category term="Pregnancy and Childbirth"/>
+    <published>2026-12-29T20:53:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/swan-reach-and-wirrina-cove-fires-contained/107544456</id>
+    <title>Fires in SA regions contained by CFS crews</title>
+    <updated>2026-12-29T20:52:03+00:00</updated>
+    <author>
+      <name>Matthew Ward Agius</name>
+    </author>
+    <content type="html"><![CDATA[<p>Two blazes that burned through more than 1,000 hectares of South Australian grassland have been contained by Country Fire Service crews.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/swan-reach-and-wirrina-cove-fires-contained/107544456"/>
+    <summary>Two blazes that burned through more than 1,000 hectares of South Australian grassland have been contained by Country Fire Service crews.</summary>
+    <category term="Bushfires"/>
+    <category term="Regional Communities"/>
+    <category term="Emergency Services"/>
+    <published>2026-12-29T20:52:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416</id>
+    <title>Gemini AI code stolen by hacker, Google says</title>
+    <updated>2026-12-29T20:47:01+00:00</updated>
+    <content type="html"><![CDATA[<p>Experts say the hack marks the first publicly known occurrence of code theft from a leading AI company.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"/>
+    <summary>Experts say the hack marks the first publicly known occurrence of code theft from a leading AI company.</summary>
+    <category term="Cyber Security"/>
+    <category term="Cyber Crime"/>
+    <category term="Computer Science"/>
+    <category term="Information Technology Industry"/>
+    <category term="AI"/>
+    <published>2026-12-29T20:47:01+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330</id>
     <title>US and Cuba clash at UN as Britain says it 'can't support' strike</title>
@@ -97,7 +161,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/nsw-rental-homes-energy-efficiency-dilemma-amid-hot-summer/107533860</id>
-    <title>Renter says her Sydney home heats up 'like a pizza oven' in summer</title>
+    <title>Renter's Sydney home too hot to sleep in her own bedroom</title>
     <updated>2026-12-29T19:40:07+00:00</updated>
     <author>
       <name>Rhiannon  Soliman-Marron</name>
@@ -317,56 +381,5 @@
     <category term="Government and Politics"/>
     <category term="Territorial Disputes"/>
     <published>2026-12-29T14:05:21+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/pope-leo-welcomes-new-puppy-to-the-vatican/107544158</id>
-    <title>Pope Leo welcomes Chow Chow puppy Max to Vatican</title>
-    <updated>2026-12-29T13:37:38+00:00</updated>
-    <author>
-      <name>Georgie Hewson</name>
-    </author>
-    <content type="html"><![CDATA[<p>The official news page of the Vatican published a post confirming the new resident's arrival after photographs of Max riding in the papal vehicle circulated in Italian media.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/pope-leo-welcomes-new-puppy-to-the-vatican/107544158"/>
-    <summary>The official news page of the Vatican published a post confirming the new resident's arrival after photographs of Max riding in the papal vehicle circulated in Italian media.</summary>
-    <category term="Religion"/>
-    <published>2026-12-29T13:37:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/mongolia-appoints-11yo-boy-as-new-spiritual-leader/107544070</id>
-    <title>Mongolia appoints 11yo boy as new spiritual leader</title>
-    <updated>2026-12-29T10:44:55+00:00</updated>
-    <content type="html"><![CDATA[<p>In a ceremony at the Gandantegchenling Monastery, the child is recognised as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu, or Bogd Gegeen.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/mongolia-appoints-11yo-boy-as-new-spiritual-leader/107544070"/>
-    <summary>In a ceremony at the Gandantegchenling Monastery, the child is recognised as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu, or Bogd Gegeen.</summary>
-    <category term="Buddhism"/>
-    <category term="Religion"/>
-    <published>2026-12-29T10:44:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/woman-killed-by-falling-tree-branch-at-campsite-gippsland/107544124</id>
-    <title>Woman killed by falling tree branch at Gippsland campsite</title>
-    <updated>2026-12-29T10:34:34+00:00</updated>
-    <content type="html"><![CDATA[<p>Police say the 56-year-old was struck while camping at Narracan.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/woman-killed-by-falling-tree-branch-at-campsite-gippsland/107544124"/>
-    <summary>Police say the 56-year-old was struck while camping at Narracan.</summary>
-    <published>2026-12-29T10:34:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/calls-for-change-after-boxing-day-crash-denmark/107543230</id>
-    <title>Fatal crash 'a matter of time' as locals say road safety concerns ignored</title>
-    <updated>2026-12-29T09:37:50+00:00</updated>
-    <author>
-      <name>Andrew Chounding</name>
-    </author>
-    <content type="html"><![CDATA[<p>One spot on a popular highway in southern Western Australia has seen two crashes within a month, prompting renewed calls to improve the safety of the road.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/calls-for-change-after-boxing-day-crash-denmark/107543230"/>
-    <summary>One spot on a popular highway in southern Western Australia has seen two crashes within a month, prompting renewed calls to improve the safety of the road.</summary>
-    <category term="Roads"/>
-    <category term="Road Accidents and Incidents"/>
-    <published>2026-12-29T09:37:50+00:00</published>
   </entry>
 </feed>

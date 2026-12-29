@@ -1,6 +1,6 @@
 ### US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting
 
-*2026-12-29 19:53*
+*2026-12-29 20:40*
 
 UN Secretary General António Guterres accused the US of breaching international law with the strike.
 
@@ -54,19 +54,19 @@ David Edwards, known as Eddie, was trying to intervene in a disturbance outside 
 
 
 ---
+### Three dead after storms in US northeast as West Coast braces for more severe weather
+
+*2026-12-29 18:33*
+
+After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.
+
+
+---
 ### Well-known English cricket figure linked to spiking and sexual assault allegations
 
 *2026-12-29 13:57*
 
 Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.
-
-
----
-### Pope welcomes Chow Chow puppy Max to Vatican
-
-*2026-12-29 11:19*
-
-The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.
 
 
 ---
@@ -182,19 +182,27 @@ Claire Harvey's family say they are "heartbroken" following her death on Christm
 
 
 ---
-### Three dead after storms in US northeast as West Coast braces for more severe weather
-
-*2026-12-29 18:33*
-
-After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.
-
-
----
 ### Be vigilant for end-of-year heart attack spike, NHS warns
 
 *2026-12-29 03:21*
 
 NHS warns festive period seems to increase risk - and sets out the signs to look out for.
+
+
+---
+### Appeal for women sexually assaulted in Canary Wharf
+
+*2026-12-29 12:49*
+
+Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.
+
+
+---
+### Pope welcomes Chow Chow puppy Max to Vatican
+
+*2026-12-29 11:19*
+
+The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.
 
 
 ---
@@ -211,14 +219,6 @@ More than £50,000 was stolen from different stores between January and March 20
 *2026-12-29 03:11*
 
 Councils say a "chronic short supply" of speech and language therapists could undermine the plans.
-
-
----
-### Appeal for women sexually assaulted in Canary Wharf
-
-*2026-12-29 12:49*
-
-Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.
 
 
 ---
@@ -254,11 +254,11 @@ There is an inescapable feeling that England’s Test batting is Root, Harry Bro
 
 
 ---
-### Bunting sends Barney packing as Chisnall wins again
+### Van Gerwen suffers shock early exit against Joyce
 
-*2026-12-29 17:03*
+*2026-12-29 21:04*
 
-Stephen Bunting beats Raymond van Barneveld in the World Darts Championship on Tuesday afternoon while Dave Chisnall's resurgence continues and youth champion Cam Crabtree wins again.
+Michael van Gerwen suffers a shock early exit at the World Darts Championship against Ryan Joyce, while Stephen Bunting beats Raymond van Barneveld.
 
 
 ---
