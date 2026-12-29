@@ -84,7 +84,7 @@
 
 以目前來說，跨年封路就會是市府評估人潮車流的壓力測試，等到具體的數據出爐後，交通局公園處等單位就會共同研議，再拍板最終動工日期，封路，畢竟縫合的是信義區黃金地段，牽動周遭未來交通狀況，每一步決策不可不慎。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611243104597.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611243104597.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610273094360.jpg&q=1"></div>
 
@@ -144,7 +144,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117210.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117211.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117211.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117209.jpg"></div>
 
@@ -308,9 +308,9 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 身為天字團長的爸爸陳進興，得知愛女排完戲回家出車禍，既震驚又不捨，好在目前已經脫離險境，而台灣戲曲學院也在第一時間派人探視，女大生頭部腰部和雙腿都有擦挫傷，已經回屏東休養，好在被撞當下，她頭上的安全帽還沒脫掉，減緩頭部撞擊，目前已能起身走路，盼傷勢盡快恢復，重返熱愛的舞台。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117199.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117199.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117198.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117198.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117186.jpg&q=75"></div>
 
@@ -568,6 +568,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116997.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116995.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116995.jpg&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

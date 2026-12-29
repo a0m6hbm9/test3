@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T16:44:33+00:00</updated>
+  <updated>2026-12-29T17:09:57+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -41,16 +41,6 @@
     <published>2026-12-29T16:44:33+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c64gg5nzdd15o</id>
-    <title>Small boat arrivals fell in 2026 - what might be behind the drop?</title>
-    <updated>2026-12-29T05:48:49+00:00</updated>
-    <content type="html"><![CDATA[<p>The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c64gg5nzdd15o"/>
-    <summary>The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".</summary>
-    <published>2026-12-29T05:48:49+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq999y8ezkxxo</id>
     <title>Discount retailer Poundstretcher on brink of administration</title>
     <updated>2026-12-29T16:18:28+00:00</updated>
@@ -59,6 +49,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cq999y8ezkxxo"/>
     <summary>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.</summary>
     <published>2026-12-29T16:18:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c64gg5nzdd15o</id>
+    <title>Small boat arrivals fell in 2026 - what might be behind the drop?</title>
+    <updated>2026-12-29T05:48:49+00:00</updated>
+    <content type="html"><![CDATA[<p>The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c64gg5nzdd15o"/>
+    <summary>The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".</summary>
+    <published>2026-12-29T05:48:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo</id>
@@ -81,16 +81,6 @@
     <published>2026-12-29T13:57:24+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo</id>
-    <title>Be vigilant for end-of-year heart attack spike, NHS warns</title>
-    <updated>2026-12-29T03:21:17+00:00</updated>
-    <content type="html"><![CDATA[<p>NHS warns festive period seems to increase risk - and sets out the signs to look out for.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo"/>
-    <summary>NHS warns festive period seems to increase risk - and sets out the signs to look out for.</summary>
-    <published>2026-12-29T03:21:17+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/crd6653ew5eno</id>
     <title>Tribute to dad stabbed outside home on Christmas Day</title>
     <updated>2026-12-29T16:06:35+00:00</updated>
@@ -99,6 +89,16 @@
     <link href="https://www.bbc.co.uk/news/articles/crd6653ew5eno"/>
     <summary>David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.</summary>
     <published>2026-12-29T16:06:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo</id>
+    <title>Be vigilant for end-of-year heart attack spike, NHS warns</title>
+    <updated>2026-12-29T03:21:17+00:00</updated>
+    <content type="html"><![CDATA[<p>NHS warns festive period seems to increase risk - and sets out the signs to look out for.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo"/>
+    <summary>NHS warns festive period seems to increase risk - and sets out the signs to look out for.</summary>
+    <published>2026-12-29T03:21:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o</id>
@@ -201,6 +201,16 @@
     <published>2026-12-29T07:32:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmx27q23v55eo</id>
+    <title>How my childhood inspired me to become a magistrate</title>
+    <updated>2026-12-29T06:18:36+00:00</updated>
+    <content type="html"><![CDATA[<p>Volunteers sitting in judgement are drawing on their experience growing up, from divorce to war.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmx27q23v55eo"/>
+    <summary>Volunteers sitting in judgement are drawing on their experience growing up, from divorce to war.</summary>
+    <published>2026-12-29T06:18:36+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm8e00xw37lno</id>
     <title>VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027</title>
     <updated>2026-12-29T01:44:59+00:00</updated>
@@ -219,16 +229,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c3n001v128ero"/>
     <summary>The Doncaster star is the first woman to reach the last 16 of the World Darts Championship.</summary>
     <published>2026-12-29T07:21:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckwy99w40rrjo</id>
-    <title>How Canada is turning its cultural hits into a soft power play</title>
-    <updated>2026-12-29T00:08:40+00:00</updated>
-    <content type="html"><![CDATA[<p>From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckwy99w40rrjo"/>
-    <summary>From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.</summary>
-    <published>2026-12-29T00:08:40+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvze72gk09n2o</id>
@@ -251,14 +251,14 @@
     <published>2026-12-29T16:19:05+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o</id>
-    <title>Co-op ram-raid gang sentenced for shop attacks</title>
-    <updated>2026-12-29T15:14:44+00:00</updated>
-    <content type="html"><![CDATA[<p>More than £50,000 was stolen from different stores between January and March 2025, a court hears.
+    <id>https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o</id>
+    <title>Three dead after storms in US northeast as West Coast braces for more severe weather</title>
+    <updated>2026-12-29T17:09:57+00:00</updated>
+    <content type="html"><![CDATA[<p>After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o"/>
-    <summary>More than £50,000 was stolen from different stores between January and March 2025, a court hears.</summary>
-    <published>2026-12-29T15:14:44+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"/>
+    <summary>After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.</summary>
+    <published>2026-12-29T17:09:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmx22epywlv9o</id>
@@ -269,6 +269,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cmx22epywlv9o"/>
     <summary>Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.</summary>
     <published>2026-12-29T12:49:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o</id>
+    <title>Co-op ram-raid gang sentenced for shop attacks</title>
+    <updated>2026-12-29T15:14:44+00:00</updated>
+    <content type="html"><![CDATA[<p>More than £50,000 was stolen from different stores between January and March 2025, a court hears.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o"/>
+    <summary>More than £50,000 was stolen from different stores between January and March 2025, a court hears.</summary>
+    <published>2026-12-29T15:14:44+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqn00l7z008zo</id>
@@ -289,16 +299,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cxg55y535y61o"/>
     <summary>The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.</summary>
     <published>2026-12-29T11:00:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqrllxj2xd71o</id>
-    <title>James McClean announces retirement from professional football</title>
-    <updated>2026-12-29T14:55:16+00:00</updated>
-    <content type="html"><![CDATA[<p>McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqrllxj2xd71o"/>
-    <summary>McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.</summary>
-    <published>2026-12-29T14:55:16+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckvgg58j8rxqo</id>
@@ -331,6 +331,16 @@
     <published>2026-12-23T00:52:55+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo</id>
+    <title>Bunting sends Barney packing as Chisnall wins again</title>
+    <updated>2026-12-29T17:03:54+00:00</updated>
+    <content type="html"><![CDATA[<p>Stephen Bunting beats Raymond van Barneveld in the World Darts Championship on Tuesday afternoon while Dave Chisnall's resurgence continues and youth champion Cam Crabtree wins again.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo"/>
+    <summary>Stephen Bunting beats Raymond van Barneveld in the World Darts Championship on Tuesday afternoon while Dave Chisnall's resurgence continues and youth champion Cam Crabtree wins again.</summary>
+    <published>2026-12-29T17:03:54+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o</id>
     <title>Pogba urges legends to stop 'killing' Man Utd in media</title>
     <updated>2026-12-29T11:39:58+00:00</updated>
@@ -349,16 +359,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o"/>
     <summary>Chelsea defender Wesley Fofana apologises to fans, saying it was a "mistake to stay quiet" following a controversial interview with a YouTuber last month.</summary>
     <published>2026-12-29T14:17:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo</id>
-    <title>Fleming 'learning a lot' from 'different' Brook</title>
-    <updated>2026-12-29T14:35:57+00:00</updated>
-    <content type="html"><![CDATA[<p>England head coach Stephen Fleming reflects on Harry Brook's batting approach after the 191-run thrashing in the second Test at Centurion.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo"/>
-    <summary>England head coach Stephen Fleming reflects on Harry Brook's batting approach after the 191-run thrashing in the second Test at Centurion.</summary>
-    <published>2026-12-29T14:35:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo</id>

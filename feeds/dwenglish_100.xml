@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-29T15:51:00+00:00</updated>
+  <updated>2026-12-29T17:33:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf</id>
+    <title>Can Iraq's crackdown on Kataib Hezbollah help Lebanon?</title>
+    <updated>2026-12-29T17:33:00+00:00</updated>
+    <content type="html"><![CDATA[<p>In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?
+</p>]]></content>
+    <link href="https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf"/>
+    <summary>In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?</summary>
+    <category term="World"/>
+    <published>2026-12-29T17:33:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/more-than-just-doner-65-years-of-turkish-cuisine-in-germany/a-80135254?maca=en-rss-en-all-1573-rdf</id>
+    <title>More than just doner: 65 years of Turkish cuisine in Germany</title>
+    <updated>2026-12-29T17:19:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Turkish immigrants have enriched Germany’s food culture far beyond the doner kebab. Many Turkish dishes have long been everyday staples. But few people realize just how diverse its cuisine really is.
+</p>]]></content>
+    <link href="https://www.dw.com/en/more-than-just-doner-65-years-of-turkish-cuisine-in-germany/a-80135254?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Turkish immigrants have enriched Germany’s food culture far beyond the doner kebab. Many Turkish dishes have long been everyday staples. But few people realize just how diverse its cuisine really is.</summary>
+    <category term="World"/>
+    <published>2026-12-29T17:19:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-all-1573-rdf</id>
     <title>What did Hasina achieve by trying to enter Bangladesh?</title>
@@ -196,28 +218,6 @@
     <summary>Beau Greaves is making headlines at the 2027 World Darts Championship, progressing further than any woman has before. Where has the 22-year-old superstar come from?</summary>
     <category term="Sports"/>
     <published>2026-12-28T11:04:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-all-1573-rdf</id>
-    <title>Are Kurdish gains unraveling across the Middle East?</title>
-    <updated>2026-12-28T10:14:00+00:00</updated>
-    <content type="html"><![CDATA[<p>It's been a year of political setbacks for the Kurds in Turkey, Syria and Iraq. Across the region, Kurdish influence and autonomy are facing fresh challenges.
-</p>]]></content>
-    <link href="https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-all-1573-rdf"/>
-    <summary>It's been a year of political setbacks for the Kurds in Turkey, Syria and Iraq. Across the region, Kurdish influence and autonomy are facing fresh challenges.</summary>
-    <category term="World"/>
-    <published>2026-12-28T10:14:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/egypt-mada-masr-case-highlights-press-freedom-crackdown/a-80285705?maca=en-rss-en-all-1573-rdf</id>
-    <title>Egypt: Mada Masr case highlights press freedom crackdown</title>
-    <updated>2026-12-28T10:07:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Egyptian authorities are stepping up their clampdown on independent media, with journalist Lina Attalah facing prison and her news outlet Mada Masr threatened with closure.
-</p>]]></content>
-    <link href="https://www.dw.com/en/egypt-mada-masr-case-highlights-press-freedom-crackdown/a-80285705?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Egyptian authorities are stepping up their clampdown on independent media, with journalist Lina Attalah facing prison and her news outlet Mada Masr threatened with closure.</summary>
-    <category term="World"/>
-    <published>2026-12-28T10:07:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/mukbang-the-psychology-of-watching-strangers-eat/a-80256141?maca=en-rss-en-all-1573-rdf</id>

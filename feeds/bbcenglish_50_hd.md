@@ -22,19 +22,19 @@ Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apol
 
 
 ---
-### Small boat arrivals fell in 2026 - what might be behind the drop?
-
-*2026-12-29 05:48*
-
-The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".
-
-
----
 ### Discount retailer Poundstretcher on brink of administration
 
 *2026-12-29 16:18*
 
 The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
+
+
+---
+### Small boat arrivals fell in 2026 - what might be behind the drop?
+
+*2026-12-29 05:48*
+
+The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".
 
 
 ---
@@ -54,19 +54,19 @@ Police investigating a well-known figure in English cricket over allegations of 
 
 
 ---
-### Be vigilant for end-of-year heart attack spike, NHS warns
-
-*2026-12-29 03:21*
-
-NHS warns festive period seems to increase risk - and sets out the signs to look out for.
-
-
----
 ### Tribute to dad stabbed outside home on Christmas Day
 
 *2026-12-29 16:06*
 
 David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.
+
+
+---
+### Be vigilant for end-of-year heart attack spike, NHS warns
+
+*2026-12-29 03:21*
+
+NHS warns festive period seems to increase risk - and sets out the signs to look out for.
 
 
 ---
@@ -150,6 +150,14 @@ In years gone by, most amateur players would play to a crowd of three men and a 
 
 
 ---
+### How my childhood inspired me to become a magistrate
+
+*2026-12-29 06:18*
+
+Volunteers sitting in judgement are drawing on their experience growing up, from divorce to war.
+
+
+---
 ### VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027
 
 *2026-12-29 01:44*
@@ -163,14 +171,6 @@ Your guide to five gadgets set to launch next year, alongside some major expecte
 *2026-12-29 07:21*
 
 The Doncaster star is the first woman to reach the last 16 of the World Darts Championship.
-
-
----
-### How Canada is turning its cultural hits into a soft power play
-
-*2026-12-29 00:08*
-
-From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.
 
 
 ---
@@ -190,11 +190,11 @@ Claire Harvey's family say they are "heartbroken" following her death on Christm
 
 
 ---
-### Co-op ram-raid gang sentenced for shop attacks
+### Three dead after storms in US northeast as West Coast braces for more severe weather
 
-*2026-12-29 15:14*
+*2026-12-29 17:09*
 
-More than £50,000 was stolen from different stores between January and March 2025, a court hears.
+After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.
 
 
 ---
@@ -203,6 +203,14 @@ More than £50,000 was stolen from different stores between January and March 20
 *2026-12-29 12:49*
 
 Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.
+
+
+---
+### Co-op ram-raid gang sentenced for shop attacks
+
+*2026-12-29 15:14*
+
+More than £50,000 was stolen from different stores between January and March 2025, a court hears.
 
 
 ---
@@ -219,14 +227,6 @@ Councils say a "chronic short supply" of speech and language therapists could un
 *2026-12-29 11:00*
 
 The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.
-
-
----
-### James McClean announces retirement from professional football
-
-*2026-12-29 14:55*
-
-McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.
 
 
 ---
@@ -254,6 +254,14 @@ RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collec
 
 
 ---
+### Bunting sends Barney packing as Chisnall wins again
+
+*2026-12-29 17:03*
+
+Stephen Bunting beats Raymond van Barneveld in the World Darts Championship on Tuesday afternoon while Dave Chisnall's resurgence continues and youth champion Cam Crabtree wins again.
+
+
+---
 ### Pogba urges legends to stop 'killing' Man Utd in media
 
 *2026-12-29 11:39*
@@ -267,14 +275,6 @@ Former Manchester United midfielder Paul Pogba urges ex-players to stop "killing
 *2026-12-29 14:17*
 
 Chelsea defender Wesley Fofana apologises to fans, saying it was a "mistake to stay quiet" following a controversial interview with a YouTuber last month.
-
-
----
-### Fleming 'learning a lot' from 'different' Brook
-
-*2026-12-29 14:35*
-
-England head coach Stephen Fleming reflects on Harry Brook's batting approach after the 191-run thrashing in the second Test at Centurion.
 
 
 ---

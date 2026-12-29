@@ -1,3 +1,23 @@
+### Can Iraq's crackdown on Kataib Hezbollah help Lebanon?
+
+*2026-12-29 17:33*
+
+In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?
+
+標籤：World
+
+
+---
+### More than just doner: 65 years of Turkish cuisine in Germany
+
+*2026-12-29 17:19*
+
+Turkish immigrants have enriched Germany’s food culture far beyond the doner kebab. Many Turkish dishes have long been everyday staples. But few people realize just how diverse its cuisine really is.
+
+標籤：World
+
+
+---
 ### What did Hasina achieve by trying to enter Bangladesh?
 
 *2026-12-29 15:51*
@@ -165,26 +185,6 @@ From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaini
 Beau Greaves is making headlines at the 2027 World Darts Championship, progressing further than any woman has before. Where has the 22-year-old superstar come from?
 
 標籤：Sports
-
-
----
-### Are Kurdish gains unraveling across the Middle East?
-
-*2026-12-28 10:14*
-
-It's been a year of political setbacks for the Kurds in Turkey, Syria and Iraq. Across the region, Kurdish influence and autonomy are facing fresh challenges.
-
-標籤：World
-
-
----
-### Egypt: Mada Masr case highlights press freedom crackdown
-
-*2026-12-28 10:07*
-
-Egyptian authorities are stepping up their clampdown on independent media, with journalist Lina Attalah facing prison and her news outlet Mada Masr threatened with closure.
-
-標籤：World
 
 
 ---
