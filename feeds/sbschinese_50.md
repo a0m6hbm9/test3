@@ -1,6 +1,6 @@
 ### 前自由黨候選人容思程涉非法捐獻 遭新州選委會起訴
 
-*2026-12-29 11:33*
+*2026-12-29 23:33*
 
 新州選舉委員會 (NSW Electoral Commission) 對前自由黨候選人容思程 (Scott Yung) 提出起訴，指控他於 2019 年州選舉期間，涉嫌非法收受間接競選捐獻，並隱瞞相關資料，導致在政治捐獻及選舉開支申報中，出現虛假陳述。
 
@@ -8,7 +8,7 @@
 
 前自由黨候選人容思程 (Scott Yung) ，涉嫌於 2019 年新州選舉期間收取非法間接競選捐獻等，遭新州選舉委員會 (NSW Electoral Commission) 起訴。 Source: AAP / DAN HIMBRECHTS/AAPIMAGE
 
-Published 29 December 2026 11:33 am
+Published 29 December 2026 11:33 pm
 
 新州選舉委員會於平安夜發表聲明，證實已經於 12 月 14 日，向雪梨南區 Sutherland 地方法院提出訴訟。
 
@@ -26,7 +26,7 @@ Published 29 December 2026 11:33 am
 
 由於案件已經進入司法程序，委員會認為，為免影響司法公正，現階段不適宜進一步評論。
 
-容思程發表聲明回應，強調自己一直秉持誠實同正直的原則。
+容思程發表聲明回應，強調自己一直秉持誠實及正直的原則。
 
 他表示，今次指控涉及 2019 年州選舉期間，部份廣告與宣傳開支的申報問題。
 
@@ -44,7 +44,7 @@ Published 29 December 2026 11:33 am
 
 《雪梨晨鋒報》(Sydney Morning Herald) 今年 3 月亦曾報道，容思程因為 2025 年聯邦大選競選開支累積巨額債務，欠自由黨超過 400,000 元。
 
-案件定於 2027 年 2 月 4 日，於 Sutherland 地方法院提訊。
+案件排期 2027 年 2 月 4 日，於 Sutherland 地方法院聆訊。
 
 
 ---
@@ -60,7 +60,7 @@ Published 29 December 2026 11:33 am
 
 Published 28 December 2026 6:00 pm
 
-Updated 13 hrs ago, 10:18 pm
+Updated 14 hrs ago, 10:18 pm
 
 澳洲廣播公司 (ABC) 報道，中國企業嵐橋集團 (Landbridge) 已向設於美國華盛頓的國際投資爭端解決中心 (ICSID) 提出仲裁申請，指控澳洲政府違反國際規則。
 
@@ -643,54 +643,6 @@ Published 27 December 2026 9:20 am
 他說：「對於被迫離開家園的居民，你們的遭遇深感難過，我們的心與你們同在。」
 
 坎特伯雷區消防及緊急服務指揮官斯塔克豪斯 (Dave Stackhouse) 表示，情況已有所改善，防火控制線已有「七成穩固」，但警告風向一旦改變，附近房屋仍可能受到威脅。
-
-
----
-### 家電及服裝品牌中招 假冒付款頁面疑盜取信用卡及個人資料
-
-*2026-12-26 13:54*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F63%2Fbf%2F411b881f4fdaa6006e093b6c05b5%2F20190118001380803592-original.jpg&q=75"></div><p align="center"><em>(FILE) GERMANY CRIME IT SECURITY DATA LEAK</em></p>
-
-家電製造商伊萊克斯 (Electrolux) 及旗下四個品牌的澳洲網站，遭受網絡攻擊。 Credit: SASCHA STEINBACH/EPA
-
-Published 26 December 2026 1:54 pm
-
-Updated 26 December 2026 5:31 pm
-
-伊萊克斯集團 (Electrolux Group) 昨日 (12 月 25 日) 發表聲明，證實接獲「可疑活動」通報後，已暫停旗下所有網上平台付款功能。受影響網站，包括 Electrolux、Westinghouse、AEG Australia、Beefeater BBQ 及 Unilux。
-
-據報，網絡保安研究人員在上述網站的結帳系統中，發現隱藏惡意軟件。伊萊克斯表示，正就事件展開調查，已採取預防措施，暫停網上付款系統運作。
-
-據報，有關惡意軟件在結帳過程中，顯示高度仿真的假冒付款頁面。當顧客輸入信用卡資料後，假頁面便會消失，由真正公司付款頁面取代，令整個付款過程看似正常。但顧客輸入的資料可能已直接傳送至黑客手上。
-
-目前，伊萊克斯尚未確認有關惡意程式在旗下網站運作多久，亦未證實是否有顧客資料外洩，或有多少消費者可能受影響。
-
-公司發言人表示：「伊萊克斯集團非常重視這些通報，並嚴肅看待消費者資料的安全問題。」
-
-女裝零售品牌 Supré 亦於星期四 (12 月 24 日) 在網站發現「未經授權活動」，其後就事件發表道歉聲明。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F83%2Fbe%2F213486654bada32888022e774852%2F20261225113976370922-original.jpg&q=75"></div><p align="center"><em>SUPRE CYBER ATTACK</em></p>
-
-女裝零售商 Supré 星期四 (12 月 24 日) 在網站發現「未經授權活動」。 Source: AAP / JAMES ROSS/AAPIMAGE
-
-Supré 表示，發生的資料外洩事件，可能波及 32,462 名客戶；受影響客戶已於星期四接獲通知。
-
-公司發現一個外部分析服務網站遭黑客利用，導致自 11 月 10 日起落單的顧客支付卡及個人資料被竊取。
-
-Supré 發言人在聲明中表示：「保護顧客及個人資料，對我們非常重要。」
-
-聲明又指：「我們理解這項消息令人擔憂，對此造成的任何不安或不便，深表歉意。」
-
-公司指，偵測到有黑客入侵後，隨即停用涉事的分析網站服務。今天「拆禮物日」減價，Supré 亦向客戶保證網站已可以安全運作。
-
-發言人表示：「經內部保安團隊及獨立網絡安全專家確認，網站目前運作安全。」
-
-Supré 已將這次黑客入侵事件通報澳洲資訊專員辦公室 (Office of the Australian Information Commissioner) 及澳洲網絡安全中心 (Australian Cyber Security Centre)。
-
-Supré 於 1984 年在雪梨創立，澳洲全國各地設有數十間門市。品牌於 2013 年被 Cotton On 集團收購。
-
-兩宗事件是自 12 月以來，澳洲多個知名品牌接連遭受網絡攻擊的其中兩宗，反映近期針對企業的網絡攻擊事件持續增加。
 
 
 ---
@@ -1335,6 +1287,54 @@ By Niv Sadrolodabaee
 一则留言写道：“她是一位领袖，也是灵感的源泉。罗达长者智慧、慷慨、善良、充满关怀。她让这个世界变得更好。”
 
 罗伯茨的家人已授权SBS和国家原住民电视台（NITV）播出其影像资料，以纪念并致敬她的一生与不朽遗产。
+
+
+---
+### 家電及服裝品牌中招 假冒付款頁面疑盜取信用卡及個人資料
+
+*2026-12-26 13:54*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F63%2Fbf%2F411b881f4fdaa6006e093b6c05b5%2F20190118001380803592-original.jpg&q=75"></div><p align="center"><em>(FILE) GERMANY CRIME IT SECURITY DATA LEAK</em></p>
+
+家電製造商伊萊克斯 (Electrolux) 及旗下四個品牌的澳洲網站，遭受網絡攻擊。 Credit: SASCHA STEINBACH/EPA
+
+Published 26 December 2026 1:54 pm
+
+Updated 26 December 2026 5:31 pm
+
+伊萊克斯集團 (Electrolux Group) 昨日 (12 月 25 日) 發表聲明，證實接獲「可疑活動」通報後，已暫停旗下所有網上平台付款功能。受影響網站，包括 Electrolux、Westinghouse、AEG Australia、Beefeater BBQ 及 Unilux。
+
+據報，網絡保安研究人員在上述網站的結帳系統中，發現隱藏惡意軟件。伊萊克斯表示，正就事件展開調查，已採取預防措施，暫停網上付款系統運作。
+
+據報，有關惡意軟件在結帳過程中，顯示高度仿真的假冒付款頁面。當顧客輸入信用卡資料後，假頁面便會消失，由真正公司付款頁面取代，令整個付款過程看似正常。但顧客輸入的資料可能已直接傳送至黑客手上。
+
+目前，伊萊克斯尚未確認有關惡意程式在旗下網站運作多久，亦未證實是否有顧客資料外洩，或有多少消費者可能受影響。
+
+公司發言人表示：「伊萊克斯集團非常重視這些通報，並嚴肅看待消費者資料的安全問題。」
+
+女裝零售品牌 Supré 亦於星期四 (12 月 24 日) 在網站發現「未經授權活動」，其後就事件發表道歉聲明。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F83%2Fbe%2F213486654bada32888022e774852%2F20261225113976370922-original.jpg&q=75"></div><p align="center"><em>SUPRE CYBER ATTACK</em></p>
+
+女裝零售商 Supré 星期四 (12 月 24 日) 在網站發現「未經授權活動」。 Source: AAP / JAMES ROSS/AAPIMAGE
+
+Supré 表示，發生的資料外洩事件，可能波及 32,462 名客戶；受影響客戶已於星期四接獲通知。
+
+公司發現一個外部分析服務網站遭黑客利用，導致自 11 月 10 日起落單的顧客支付卡及個人資料被竊取。
+
+Supré 發言人在聲明中表示：「保護顧客及個人資料，對我們非常重要。」
+
+聲明又指：「我們理解這項消息令人擔憂，對此造成的任何不安或不便，深表歉意。」
+
+公司指，偵測到有黑客入侵後，隨即停用涉事的分析網站服務。今天「拆禮物日」減價，Supré 亦向客戶保證網站已可以安全運作。
+
+發言人表示：「經內部保安團隊及獨立網絡安全專家確認，網站目前運作安全。」
+
+Supré 已將這次黑客入侵事件通報澳洲資訊專員辦公室 (Office of the Australian Information Commissioner) 及澳洲網絡安全中心 (Australian Cyber Security Centre)。
+
+Supré 於 1984 年在雪梨創立，澳洲全國各地設有數十間門市。品牌於 2013 年被 Cotton On 集團收購。
+
+兩宗事件是自 12 月以來，澳洲多個知名品牌接連遭受網絡攻擊的其中兩宗，反映近期針對企業的網絡攻擊事件持續增加。
 
 
 ---

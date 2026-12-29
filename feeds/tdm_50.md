@@ -1,18 +1,12 @@
-### 經屋置換制度諮詢 擬優先處理T1家團增鼓勵生育評分
+### 明後2天回暖  除夕最低17℃
 
-*2026-12-28 09:44｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-29 07:41｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1a7360d6b2fffcf76de3944f1fd88a4e.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe51b8872853c5ae046ee99f91e0581f4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faaad9041308206c4ea1435f1dc6fe3d1.jpg&q=75"></div>
+(澳門電台消息) 冬季季風逐漸緩和，本澳氣溫略為回升，今日 (29日) 介乎 12至 19℃。天氣預報顯示，明後 2天進一步回暖，週四除夕最低溫約 17℃，元旦起再度降溫，週日跌至最低 11℃。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4524e2f097f25ebcfc38ff6bbd0a9a37.jpg&q=50"></div>
-
-(澳門電台消息) 特區政府就修改《經濟房屋法》引入經屋置換制度，週一 (28日)起至明年 (2027年) 2月 10日公開諮詢，為期 45 日。諮詢重點圍繞申請對象、申請條件、評分方式、定價機制及轉讓限制等，亦提出經屋申請得分表引入鼓勵生育評分因素，文本亦建議優先解決居住空間最緊迫的 T1家團需求，合資格申請人只能置換 1次。
-
-公開諮詢介紹會在房屋局總部舉行，由運輸工務司司長譚偉文及房屋局局長任利凌等主持。譚偉文致辭時表示，政府經第三方專題研究，提出首階段讓《經濟房屋法》生效後取得 T1 單位的住戶置換更大戶型，改善家團結構改變後的住屋需求。同時提出在經屋申請得分表，引入鼓勵生育評分因素，從公共房屋政策層面支援育兒家庭。
-
-首場公眾諮詢會下月 (2027年1月) 9日舉行，即日起可於專題網頁報名。 (陳嘉信 梁舒婷)
+氣象局預測本週中期氣溫逐步回升，多雲及有微雨，早晚仍然清涼。展望另一股冬季季風將於週五元旦抵達華南沿岸，本澳氣溫再度下降，北風增強，週末至下週初天氣寒冷。 (何嘉敏 曾雪菲)
 
 
 ---
@@ -66,18 +60,6 @@
 
 
 ---
-### 明後2天回暖  除夕最低17℃
-
-*2026-12-29 07:41｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe51b8872853c5ae046ee99f91e0581f4.jpg&q=75"></div>
-
-(澳門電台消息) 冬季季風逐漸緩和，本澳氣溫略為回升，今日 (29日) 介乎 12至 19℃。天氣預報顯示，明後 2天進一步回暖，週四除夕最低溫約 17℃，元旦起再度降溫，週日跌至最低 11℃。
-
-氣象局預測本週中期氣溫逐步回升，多雲及有微雨，早晚仍然清涼。展望另一股冬季季風將於週五元旦抵達華南沿岸，本澳氣溫再度下降，北風增強，週末至下週初天氣寒冷。 (何嘉敏 曾雪菲)
-
-
----
 ### 有議員就調升養老金殘疾金提質詢
 
 *2026-12-29 07:30｜澳廣視 TDM（澳門廣播電視）*
@@ -92,7 +74,7 @@
 
 *2026-12-29 07:18｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F987e799134eab9bc3b13b3fa6869c873.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/987e799134eab9bc3b13b3fa6869c873.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 俄羅斯總統普京證實曾有巡航導彈及軍機誤入芬蘭領空，強調屬無心之失，俄方將會徹查，全力避免同類事件再現。
 
@@ -216,7 +198,7 @@
 
 *2026-12-28 23:09｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F41b305baa87d3dc59d48583b4ea53c9d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/41b305baa87d3dc59d48583b4ea53c9d.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 古巴外長羅德里格斯宣布，古巴與美國斷絕外交關係。
 
@@ -230,7 +212,7 @@
 
 *2026-12-28 22:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F34763c4547a44e0620b68e8480598ba2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/34763c4547a44e0620b68e8480598ba2.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國務院總理李強和柬埔寨首相洪瑪奈、泰國總理阿努廷在廣西桂林共同出席中柬泰三方領導人會晤。
 
@@ -244,13 +226,13 @@
 
 *2026-12-28 22:06｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F19268f40d3daf9b5d87627766168aaaf.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/19268f40d3daf9b5d87627766168aaaf.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6746e0c7fc904e91aee5f010f1a8d1ec.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6746e0c7fc904e91aee5f010f1a8d1ec.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fceb6efa6d3ced12d1e2aa0366f87d4be.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ceb6efa6d3ced12d1e2aa0366f87d4be.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff095753c4cb9f5f35a3498223b3df0bf.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f095753c4cb9f5f35a3498223b3df0bf.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 第 12場社文茶座舉行，主題為“閱讀推廣X大眾運動”，社會文化司司長柯嵐率領社文範疇團隊代表出席，約 100人參與。
 
@@ -282,7 +264,7 @@
 
 *2026-12-28 21:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff26e533a9240e3e612ea3077ac9fe4f4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f26e533a9240e3e612ea3077ac9fe4f4.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美國對古巴發動打擊，古巴強烈譴責美方侵略行徑，多國政府、政黨及政要相繼發聲，譴責美方軍事行動違反國際法、侵犯古巴主權。
 
@@ -294,7 +276,7 @@
 
 *2026-12-28 21:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F673bd5b98bbb79a6c7eb995d9d19113b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/673bd5b98bbb79a6c7eb995d9d19113b.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 30歲本澳女子和 10歲菲律賓男童，分別從菲律賓來澳後確診登革熱，列為本澳今年 (2026年)第 14及第 15例登革熱輸入病例，衛生局呼籲居民外遊前往登革熱及基孔肯雅熱流行地區時，應加強防蚊措施。
 
@@ -310,7 +292,7 @@
 
 *2026-12-28 20:43｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2f50ddab32545d11af08d71881561215.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2f50ddab32545d11af08d71881561215.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 古巴國家主席迪亞斯卡內爾在社交媒體發文說，古巴武裝力量處於全面戰備狀態，隨時準備擊退任何侵略。他還說，古巴沒有採購或研製用於攻擊美國領土的進攻性武器，今後也不會。
 
@@ -324,7 +306,7 @@
 
 *2026-12-28 20:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc63b05f77a07853d01854764df017217.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c63b05f77a07853d01854764df017217.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台專稿) 有“中文電腦之父”之稱、倉頡輸入法發明者朱邦復上周五(25日)在澳門離世，享年89歲。朱邦復是如何發明倉頡輸入法，把中文帶入電腦世界？請點擊收聽鄭婉英報道。
 
@@ -334,7 +316,7 @@
 
 *2026-12-28 19:43｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1647ebf51ae47968db849e0a9fdd547b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1647ebf51ae47968db849e0a9fdd547b.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美國對古巴發動打擊。在北京，外交部發言人回答相關提問表示，美國再次對主權國家動武，嚴重違反國際法，侵犯古巴主權，違反《聯合國憲章》宗旨和原則，威脅拉美和加勒比地區乃至世界和平與安全，中方強烈譴責，並敦促美方立即停止對古巴的軍事行動、封鎖制裁等任何形式的脅迫施壓。中方將同國際社會一道，堅定支持古巴維護國家主權和安全。
 
@@ -764,7 +746,7 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 
 *2026-12-28 17:10｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F036fc40d1af5f602fdb3e464553d0c2e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/036fc40d1af5f602fdb3e464553d0c2e.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美國總統特朗普下令對古巴發動“有限打擊”，協同人員包括國務卿魯比奧、國防部長赫格塞思以及參謀長聯席會議主席凱恩。
 
@@ -773,3 +755,15 @@ NBA，費城七十六人作客119比117，險勝洛杉磯快艇，排在東岸�
 防長赫格塞思說，對古巴的打擊由美軍南方司令部主導，由美國F-35戰機執行。魯比奧在社交媒體上發文表示，特朗普下令對古巴政府研發的“危險無人機項目”實施精準打擊，並稱行動取得成功。魯比奧表示，有關無人機項目對美國國家安全構成威脅。
 
 另外，美國官員對霍士新聞頻道說，美方正在與古巴官員對話，並強調美軍並未進入古巴領空。(黃彩嬋 林智文)
+
+
+---
+### 伊朗譴責美國對古巴軍事侵略
+
+*2026-12-28 16:45｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/51ba6e80896a2da6d47c1a45c6696884.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 伊朗外交部發言人巴加埃在新聞發布會上表示，伊朗譴責美國針對古巴的軍事侵略。
+
+巴加埃表示，美國針對古巴的軍事行動公然違反《聯合國憲章》及國際法基本原則，伊朗予以最強烈的譴責。(黃彩嬋 林智文)

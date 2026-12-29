@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-29T08:27:00+08:00</updated>
+  <updated>2026-12-29T08:32:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,23 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883206-20261229.htm</id>
+    <title>塞國大選官方初步結果出爐　薩伊契奇得票84.82%料當選總統</title>
+    <updated>2026-12-29T08:32:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883206_1_20261229083220.jpg&q=75"/>
+</p>
+<p>薩伊契奇是貝爾格萊德大學化學教授、及塞爾維亞科學與藝術院院士，上月獲「學生再次獲勝」推舉參選。（路透社資料圖片）
+</p>
+<p>塞爾維亞選舉委員會公布大選初步點票結果，公民團體「學生再次獲勝」候選人薩伊契奇得票84.82%，在首輪投票中勝出，當選總統。 今次選舉共有3名候選人，另外兩名候選人，包括塞爾維亞社會黨主席達契奇、得票率8.47%，塞爾維亞力量運動領導人卡里奇、得票率4.17%。 根據塞爾維亞憲法，總統任期5年，可以連任一次。 薩伊契奇是貝爾格萊德大學化學教授、及塞爾維亞科學與藝術院院士，上月獲「學生再次獲勝」推舉參選。他日前向支持者演講，說將會同等重視每一名公民的訴求，承諾依法履行總統職責，尊重議會職權。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883206-20261229.htm"/>
+    <summary>塞爾維亞選舉委員會公布大選初步點票結果，公民團體「學生再次獲勝」候選人薩伊契奇得票84.82%，在首輪投票中勝出，當選總統。 今次選舉共有3名候選人，另外兩名候選人，包括塞爾維亞社會黨主席達契奇、得票率8.47%，塞爾維亞力量運動領導人卡里...</summary>
+    <published>2026-12-29T08:32:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883205-20261229.htm</id>
     <title>日韓股市初段升近1%或以上</title>
-    <updated>2026-12-29T08:27:00+08:00</updated>
+    <updated>2026-12-29T00:27:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883205_1_20261229082657.jpg&q=75"/>
 </p>
 <p>日經平均指數較早時報60460點，升512點，升幅0.86%。（交易所圖片）
@@ -292,16 +306,16 @@
   </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883176-20261229.htm</id>
-    <title>金管局貼現窗向市場投放353億港元　系統運作正常</title>
-    <updated>2026-12-28T22:14:21.019128+00:00</updated>
+    <title>金管局經貼現窗向市場投放353億港元　系統運作正常</title>
+    <updated>2026-12-29T01:13:28.987273+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883176_1_20261229002103.jpg&q=75"/>
 </p>
-<p>金管局指出系統運作一切正常。（港台圖片）
+<p>金管局數據顯示，有銀行透過貼現窗向金管局借入逾353億港元，是最少7年來最多。（港台圖片）
 </p>
-<p>金管局數據顯示，透過貼現窗運作向市場投放逾353億港元，是最少7年來最多。 金管局表示，留意到個別銀行的支付運作有延緩，影響銀行間在即時支付結算系統（RTGS）的資金流轉。金管局說，系統運作一切正常。 金管局又指，貼現窗是金管局其中一項常設港元流動資金安排，目的是促進銀行同業支付系統暢順運作，銀行可按運作需要使用。
+<p>金管局數據顯示，有銀行透過貼現窗向金管局借入逾353億港元，是最少7年來最多。 金管局表示，留意到個別銀行的支付運作有延緩，影響銀行間在即時支付結算系統（RTGS）的資金流轉。金管局說，系統運作一切正常。 金管局又指，貼現窗是金管局其中一項常設港元流動資金安排，目的是促進銀行同業支付系統暢順運作，銀行可按運作需要使用。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883176-20261229.htm"/>
-    <summary>金管局數據顯示，透過貼現窗運作向市場投放逾353億港元，是最少7年來最多。 金管局表示，留意到個別銀行的支付運作有延緩，影響銀行間在即時支付結算系統（RTGS）的資金流轉。金管局說，系統運作一切正常。 金管局又指，貼現窗是金管局其中一項常設...</summary>
+    <summary>金管局數據顯示，有銀行透過貼現窗向金管局借入逾353億港元，是最少7年來最多。 金管局表示，留意到個別銀行的支付運作有延緩，影響銀行間在即時支付結算系統（RTGS）的資金流轉。金管局說，系統運作一切正常。 金管局又指，貼現窗是金管局其中一項...</summary>
     <published>2026-12-29T00:18:00+08:00</published>
   </entry>
   <entry>
@@ -1386,19 +1400,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883075-20261228.htm"/>
     <summary>滬深股市半日收市個別發展，但升跌幅度有限。光纖概念、工業母機、電池等股份上升；貴金屬、豬肉、遊戲等相關股份下跌。 上證綜合指數上午收市報3554點，跌3點，跌幅0.09%。 深證成份指數報10292點，跌17點，跌幅0.17%。 創業板指數...</summary>
     <published>2026-12-28T11:51:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883076-20261228.htm</id>
-    <title>天文台取消寒冷天氣警告</title>
-    <updated>2026-12-28T03:48:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883076_1_20261228114809.jpg&q=75"/>
-</p>
-<p align="center"><em>天文台取消寒冷天氣警告</em>
-</p>
-<p>天文台在早上11時45分，取消寒冷天氣警告。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883076-20261228.htm"/>
-    <summary>天文台在早上11時45分，取消寒冷天氣警告。 編輯：盧曉珊</summary>
-    <published>2026-12-28T11:48:00+08:00</published>
   </entry>
 </feed>

@@ -28,7 +28,7 @@ Soaring temperatures are forecast across Victoria and South Australia today, wit
 
 
 ---
-### Jarman Impey named as AFL player missing in Murray River boating accident
+### Breaking: Body found in Murray River amid search for missing Hawthorn AFL star Jarman Impey
 
 *2026-12-28 23:00*
 
@@ -68,11 +68,11 @@ Several yachts finished overnight and early this morning, with the majority of t
 
 
 ---
-### Live: NZ dismissed for 374 as Smith takes another brilliant one-handed catch
+### Live: Aussies come out swinging but lose Weatherald after explosive cameo
 
 *2026-12-28 22:45｜Chris De Silva and Henry Hanson*
 
-Steve Smith adds another spectacular catch to his lengthy catalogue as Australia's bowlers limit the first innings deficit to 146 runs. Follow live.
+Australia has made a positive start to its second innings after New Zealand was bowled out for 374 to limit its first-innings lead to 146 runs. Follow live.
 
 標籤：Cricket、Sport
 
@@ -230,7 +230,7 @@ Britain is racing to prepare for a growing threat of cyber attacks on its critic
 ---
 ### Man charged after body found in freezer
 
-*2026-12-28 19:14｜Lauren Pezet*
+*2026-12-28 19:14｜Lauren Pezet and Toby Hemmings*
 
 Police charge a man with domestic violence-related murder after a body was found in a chest freezer at a home in the New South Wales Snowy Mountains.
 

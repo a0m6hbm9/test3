@@ -404,6 +404,76 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 
 ---
+### 比亚迪进军欧洲 自产自供模式面临考验
+
+*2026-12-29 08:58｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/15001f50db46bab659cd704ff9b9b2cda6ac54facff7fa1d62c5bc5e0c0f6599?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国电动车巨头比亚迪计划明年在匈牙利投产，以规避欧盟对进口电动车征收的高额关税。图为今年5月8日在英国哈罗盖特一场车展上展出的比亚迪海豹（Seal）电动车。 （路透社档案照片）</em></p>
+
+中国电动车巨头比亚迪计划明年在匈牙利投产，以规避欧盟对中国进口电动车征收的高额关税。但随着欧盟拟将部分电动车补贴与零部件本地化率挂钩，比亚迪赖以维持低成本优势的自产自供模式将面临考验。
+
+据彭博社报道，从晶片到方向盘，比亚迪几乎所有零部件都能自行生产，使其得以推出售价不到1万美元（约1万3000新元）的电动车。
+
+福特汽车中国区前总裁兼首席执行官陈安宁说，比亚迪电动车约70%的零部件由旗下企业自行生产。比亚迪在中国的生产成本平均比西方汽车品牌低30%，但其中很大一部分成本优势难以直接复制到欧洲。
+
+随着中国国内需求低迷，比亚迪日益依赖海外市场推动增长。在美国市场实际上已对中国车企关闭的情况下，欧盟成为比亚迪拓展海外业务的重要市场。今年以来比亚迪在欧盟新车市场的份额已增至2.6%。
+
+位于匈牙利南部塞格德的工厂是比亚迪欧洲扩张计划的核心。比亚迪执行副总裁李柯透露，公司也考虑在欧洲增建两座乘用车工厂，法国是候选地点之一，并计划在2030年将欧洲员工人数增至4万多人。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/88e744471ad6ec891f4e3fc75a59344d29061885e2bdbc751315dd975eefa6c7?w=1200&ssl=1&quality=75"></div><p align="center"><em>欧盟混动车进口限制生效前 中国品牌汽车在欧销量翻倍</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b94c4a82f50be99d36e5916b6bd184c4065bc7a1e4e874f712a4b8982cab5ba8?w=1200&ssl=1&quality=75"></div><p align="center"><em>消息：比亚迪收购法国英力士车厂最快明年1月达成交易</em></p>
+
+比亚迪为匈牙利工厂提交的环境许可申请文件显示，公司将在当地生产保险杠、仪表板和车内饰件等，旗下子公司弗迪也将在当地生产制动和空调系统。电池组则在中国完成组装后运往匈牙利。
+
+根据欧盟委员会拟议的规则，电动车若要享有部分补贴，扣除电池后，按出厂价计算，至少70%的零部件须原产于欧盟。
+
+比亚迪在欧洲复制其在中国的生产速度也已遇到阻碍。匈牙利工厂原定2025年底投产，但当地政府本月告诉匈牙利媒体，由于尚未满足职场安全和环保要求，工厂至今仍未取得试生产许可。
+
+除了较高的制造成本和监管政策的不确定性，比亚迪也须适应欧洲不同的商业惯例。
+
+彭博社指出，中国车企普遍通过多轮招标压低采购价格，迫使供应商接受微薄的利润率，同时要求供应商提供详尽的工程技术资料，形同迫使他们交出知识产权。这可能使欧洲供应商在分享技术时更加谨慎。
+
+白宫贸易与制造业高级顾问纳瓦罗今年7月在一篇评论文章中写道，比亚迪通过对外国供应商的零部件进行逆向工程，逐步建立自主生产能力，并在过程中吸收其他车企的技术经验。
+
+他写道：“供应商原以为自己找到了客户，最后却发现自己成了免费授课的老师。”
+
+但标普全球评级指出，中国车企仍具备研发周期较短、技术富有竞争力，以及对上游原材料掌控力较强等优势。
+
+汽车咨询公司Automobility创办人兼首席执行官鲁索说：“比亚迪不必在每个地方都复制深圳的模式。它需要做的是，将自身的运营体系融入各地区的供应链。”
+
+標籤：比亚迪、欧洲、财经看点、电动车
+
+
+---
+### 香港11月出口增幅放缓至43.3% 低于市场预期
+
+*2026-12-29 08:57｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f941b33a8a2ad615d404f26ce6e0412c4c48482ba00ad7f7485225a3db7996d6?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港特区11月份商品出口和进口货值继续按年增长，但增幅均低于市场预期，分别放缓至43.3%和36.9%。图为2020年2月20日，集装箱堆放在香港的葵青货柜码头。 （彭博社）</em></p>
+
+香港特区11月份商品出口和进口货值继续按年增长，但增幅均低于市场预期，分别放缓至43.3%和36.9%。其中，出口增幅较10月份收窄22.3个百分点，贸易逆差则扩大至364亿港元（下同，60.4亿新元）。
+
+综合香港《信报》《明报》等报道，港府统计处公布，继10月出口升65.6%后，11月商品整体出口货值为6721亿元，按年升43.3%，逊于市场预期的升63.6%。
+
+继10月进口升56.2%后，11月商品进口货值为7085亿元，升36.9%，也低于市场预期的升53.1%。11月录得有形贸易逆差364亿元，相等于商品进口货值的5.1%。
+
+按月计，11月香港出口和进口货值分别下跌12.1%和9.6%。贸易逆差额在连续两个月收窄后，11月再度扩大至364亿元，市场原预期逆差为229亿元。
+
+港府发言人称，现时外围环境的不确定因素持续，政府会密切留意主要经济体近期贸易措施变化所带来的影响，以及相关贸易政策的后续发展。全球人工智能（AI）投资急速扩张及地缘政治紧张局势持续所衍生的风险，也值得密切关注。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f6387eff150f487f669de0c4e2b60168bcad6f1a7518d0dd335c7a40b19d63a?w=1200&ssl=1&quality=75"></div><p align="center"><em>戴庆成：亮丽数据背后的香港“K型经济”</em></p>
+
+发言人预期，全球对AI科技的需求仍然强劲，将继续支持香港商品贸易表现，但随着高基数效应逐步显现，增速可能较过去数月的异常强劲表现放缓。
+
+按地区表现看，出口方面，11月香港输往亚洲的货值按年上升44.1%，较10月的升幅收窄22个百分点。区内大部分主要目的地的出口货值均录得升幅，其中输往台湾的出口按年上升129.7%，马来西亚上升102.8%，泰国上升83.8%；作为最大出口市场的中国大陆则上升40%。
+
+同月，香港从大部分主要供应地进口的货值也录得升幅，其中来自越南、韩国及印度的进口货值分别按年增长167.4%、143%及84.1%。
+
+標籤：财经看点、香港经济
+
+
+---
 ### 杭州撞人司机家属称其有强迫症
 
 *2026-12-29 08:33｜联合早报*
@@ -426,7 +496,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 08:27｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa7c36e132971304fe2adc481c00e18c18bf7f6a584d4d133523517fd414981fa%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国国防部宣布将中国存储晶片巨头长鑫存储移出涉军企业名单。图为今年7月29日摄于北京的长鑫存储生产基地及公司标志。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a7c36e132971304fe2adc481c00e18c18bf7f6a584d4d133523517fd414981fa?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国防部宣布将中国存储晶片巨头长鑫存储移出涉军企业名单。图为今年7月29日摄于北京的长鑫存储生产基地及公司标志。 （路透社档案照片）</em></p>
 
 在华盛顿考虑进一步限制中国获取先进技术之际，美国国防部宣布将中国存储晶片巨头长鑫科技移出涉军企业名单，但保留日后将其重新列入名单的权利。
 
@@ -438,9 +508,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 长鑫科技今年早前因被列入涉军企业名单，起诉美国国防部。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F39b05780609710a1a753301d90a4ef77fa559ce33b8f888be68fafcc84b25e4f&q=75"></div><p align="center"><em>长鑫科技起诉美国五角大楼 要求移出涉军企业名单</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/39b05780609710a1a753301d90a4ef77fa559ce33b8f888be68fafcc84b25e4f?w=1200&ssl=1&quality=75"></div><p align="center"><em>长鑫科技起诉美国五角大楼 要求移出涉军企业名单</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc68f171331021c0e6e785511a73fae016518ff83d418c7a18ac2ca9ce72f84b7&q=75"></div><p align="center"><em>AI需求推高存储晶片价格 长鑫科技前三季净利料超1300亿人民币</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c68f171331021c0e6e785511a73fae016518ff83d418c7a18ac2ca9ce72f84b7?w=1200&ssl=1&quality=75"></div><p align="center"><em>AI需求推高存储晶片价格 长鑫科技前三季净利料超1300亿人民币</em></p>
 
 中国驻美国大使馆发言人回应路透社询问时说：“我们敦促美方停止泛化国家安全概念，停止打压中国企业。”发言人也说，中国将继续维护中国企业的合法权益。
 
@@ -466,7 +536,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-29 07:53｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e3f3b899b0879d7b62966c642f9256726dfec8f57ca64cef5db9a2d61c1f1e6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e3f3b899b0879d7b62966c642f9256726dfec8f57ca64cef5db9a2d61c1f1e6?w=1200&ssl=1&quality=75"></div>
 
 美国对古巴发动军事袭击后，中国外交部提醒中国公民近期暂勿前往古巴。图为古巴首都哈瓦那，摄于12月28日。 （路透社）
 
@@ -506,7 +576,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 23:45｜庄慧良*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe54b3d1e7b18a484eb25c9b0ec4c370909e0e347a44b861625ff1c6a0b8977a4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>受惠于人工智能出口畅旺，台湾主计总处11月底上修2026年经济成长率至13.28%，创近半世纪高点。图为台北101大厦。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e54b3d1e7b18a484eb25c9b0ec4c370909e0e347a44b861625ff1c6a0b8977a4?w=1200&ssl=1&quality=75"></div><p align="center"><em>受惠于人工智能出口畅旺，台湾主计总处11月底上修2026年经济成长率至13.28%，创近半世纪高点。图为台北101大厦。 （路透社）</em></p>
 
 受惠于AI（人工智能）发展，台湾今年经济成长相当亮丽，但中央大学台湾经济发展研究中心执行长吴大任星期一（12月28日）指出，美国明年初对AI数据中心高碳排加强环境监管，并进一步加强对东南亚的科技出口管制，这两项变数将对台湾出口造成很大冲击。
 
@@ -518,9 +588,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 但姚睿指出，随着美国期中选举翻盘、英伟达首席执行长黄仁勋事件，以及美国12月通过的晶片出口管制法案纳管高阶晶片、云端运算，并联手盟国压制设备销往东南亚，市场对AI的叙事已经改变，估值也作下修。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F34defca788bfcef43732dce05769baf760f2563d216338e8af6390c7f775217b&q=75"></div><p align="center"><em>庄慧良：台湾近半世纪最热经济增长为何多数人无感？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/34defca788bfcef43732dce05769baf760f2563d216338e8af6390c7f775217b?w=1200&ssl=1&quality=75"></div><p align="center"><em>庄慧良：台湾近半世纪最热经济增长为何多数人无感？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbcdae1a07a9ee01a584735571736af672060240502b8eae60a375954128e32d8&q=75"></div><p align="center"><em>签或不签？对华AI晶片出口管制法案令特朗普陷两难</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bcdae1a07a9ee01a584735571736af672060240502b8eae60a375954128e32d8?w=1200&ssl=1&quality=75"></div><p align="center"><em>签或不签？对华AI晶片出口管制法案令特朗普陷两难</em></p>
 
 台湾经济部12月下旬评估称，台湾厂商主要客户为美国，美国的新措施对明年出口及经济成长冲击有限。
 
@@ -546,7 +616,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 23:18｜沈泽玮*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3506630d0e8651477406c150f533968a14fad6ae5afab95dba88c931a5053499%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普（右）12月15日在佛罗里达州多拉尔的高尔夫俱乐部，设晚宴款待中国国家主席习近平（左）。 （REUTERS）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3506630d0e8651477406c150f533968a14fad6ae5afab95dba88c931a5053499?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普（右）12月15日在佛罗里达州多拉尔的高尔夫俱乐部，设晚宴款待中国国家主席习近平（左）。 （REUTERS）</em></p>
 
 针对美国总统特朗普在社媒发文再称“台湾是中国一部分”， 台湾外交部回应，“相关错误言论无助于台美共同确保超智能（Super Intelligence，简称SI）民主供应链的全球领先地位” ； 中国大陆外交部则重申，一个中国原则是中美三个联合公报确立的政治基础 。
 
@@ -594,7 +664,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 23:00｜王纬温*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00311674b8f4b4ca64616062358d653ee32ffd950ad3360606e6a708d18997ad%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国海警永暑舰11月27日在中国与菲律宾存在争议的南中国海仙宾礁附近海域开展执法巡查。 （新华社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/00311674b8f4b4ca64616062358d653ee32ffd950ad3360606e6a708d18997ad?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海警永暑舰11月27日在中国与菲律宾存在争议的南中国海仙宾礁附近海域开展执法巡查。 （新华社）</em></p>
 
 长期研究南中国海问题的中国学者吴士存研判，2027年南中国海可能有三处暗礁—— 中国和菲律宾在仁爱礁（菲称阿云津礁）的对峙 、 中菲在黄岩岛（菲称斯卡伯勒浅滩）的碰撞风险 ，以及美国、日本、菲律宾与澳大利亚针对中国的四国机制。不过他认为，总体形势仍稳定可控。
 
@@ -606,9 +676,9 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 吴士存警告，2027年南中国海问题可能有三处暗礁，即中菲在仁爱礁的对峙、中菲在黄岩岛的碰撞风险，以及美日菲澳上月建立针对中国的新四国机制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0356abe25a78b8f52698855964fe23fb11989c73977bc59b7a724df123a0b922&q=75"></div><p align="center"><em>大陆科考船在吕宋海峡海缆附近作业时间两年增近五倍</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0356abe25a78b8f52698855964fe23fb11989c73977bc59b7a724df123a0b922?w=1200&ssl=1&quality=75"></div><p align="center"><em>大陆科考船在吕宋海峡海缆附近作业时间两年增近五倍</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4ff097a53a8b45fa33592036df5626e6e0a64e7edecef285402f5294097f24da&q=75"></div><p align="center"><em>中国海警强调仙宾礁常态化巡查 凸显在争议海域存在</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4ff097a53a8b45fa33592036df5626e6e0a64e7edecef285402f5294097f24da?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海警强调仙宾礁常态化巡查 凸显在争议海域存在</em></p>
 
 他认为，黄岩岛发生暴雷的风险可能大于仁爱礁，因为美澳日等域外国家不断在那片海域附近开展针对中国的军事演习和联合航巡。他说：“如果没有一个共同遵守的规则，那就可能发生意外碰撞的风险。意外碰撞如果处置不当，可能导致冲突升级。”
 
@@ -632,7 +702,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 *2026-12-28 21:51｜察客*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F323978b68615722b66d50a28f12e5e24551cf53a9b8cc705fff4a50c85bbf3d5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/323978b68615722b66d50a28f12e5e24551cf53a9b8cc705fff4a50c85bbf3d5?w=1200&ssl=1&quality=75"></div>
 
 一名市民平安夜（12月24日）在北京一座天主教堂前的圣诞树前自拍。 （法新社）
 
@@ -643,52 +713,6 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 综合香港《明报》、“on.cc东网”等媒体报道，上海万象城、K11和虹桥天街等商场在12月23日前后陆续宣布调整圣诞活动安排。虹桥天街称，将于12月23日移除许愿树；K11则发文称，因“活动安排调整”而取消原定24日至26日举行的飘雪活动。
 
 標籤：下午察、圣诞节、元旦、消费、中国经济
-
-
----
-### 比亚迪将斥资7.8亿港元增持地平线股权 携手深化智驾合作
-
-*2026-12-28 18:10｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc326c1919a098636d8319e303ddc5dc4d719c8f887e3654d082c9f4019c1ca0f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国比亚迪集团董事长兼总裁王传福（左）2024年4月出席中国智驾科技公司地平线发布会，与地平线创办人余凯（右）宣布征程6系列合作。 （地平线微信公号）</em></p>
-
-中国电动车巨企比亚迪与中国智驾科技公司地平线签署五年协议，将深化智驾等领域的合作，比亚迪也将斥资7.8亿港元（1.29亿新元）增持地平线股权。
-
-地平线星期天（12月27日）在微信公号公告上述消息。
-
-根据公告，地平线与比亚迪上星期五（12月25日）签署为期五年的全方位战略合作协议。比亚迪同时将进一步增持地平线股份。
-
-根据协议，比亚迪拟在已有持股的基础上，以每股3.439港元认购地平线约1.134亿股B类普通股，约合3.9亿港元；另获约0.929亿份非上市认股权证，行使价为每股4.20港元，较认购溢价约22.1%。若认股权证悉数行使，潜在投资总金额约7.8亿港元。比亚迪同时承诺在交割后一年内禁售这次认购股份。
-
-据了解，地平线2021年完成总额15亿美元（19亿新元）融资，当中包括比亚迪的注资。同年3月双方签署战略合作协议，共同推进智能驾驶技术研发与量产落地。2024年4月，双方宣布征程6系列合作，推进平台化定点；宋L、宋Pro DM-i、秦L、海豹06等车型陆续搭载地平线方案，地平线在同年11月比亚迪核心供应商大会上获最佳合作伙伴奖。
-
-公告介绍，截至目前，双方已携手实现超30款车型的量产落地，比亚迪“天神之眼C”搭载地平线征程6M，助力先进辅助驾驶技术走进千家万户，共同推动全民智驾加速普及。
-
-在既有合作成果的基础上，双方这次升级为全方位的战略合作伙伴关系。在先进技术与新兴领域方面，双方将充分发挥各自技术与产业优势，进一步深化智能驾驶、智能座舱及前沿车规级半导体技术领域的合作，充分满足智能网联汽车的多元化需求，推动先进智能化技术的规模化应用。
-
-標籤：比亚迪、中国、财经看点
-
-
----
-### 大陆学历不受台官方承认 金门卫生局长如期上任
-
-*2026-12-28 17:08｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
-
-虽然台湾政府的大陆委员会表明，依照两岸关系人民条例规定，不承认金门37岁卫生局长张阳扬在中国大陆获得的学历，但张阳扬依旧在星期一（12月28日）走马上任。
-
-综合台湾《自由时报》《中国时报》、中天新闻网和民视新闻网等报道，获新任金门县长陈玉珍延揽的张阳扬是土生土长金门人，金门高中毕业后赴陆深造，先后取得厦门大学医学院中医学士与硕士、广州中医药大学针灸推拿博士班结业，今年更取得中医副主任医师资格。他过去曾担任厦门长庚医院中医科主诊医师、住院总医师及教学秘书。
-
-台湾陆委会星期天（12月27日）明确表示，依据《台湾地区与大陆地区人民关系条例》第22条第一项规定，凡属《医疗法》所称的“医事人员”（涵盖西医、中医、牙医、护理、药学等）相关中国大陆高等学校学历，依法均不予采认。
-
-面对法规质疑，张阳扬维持既定步调，表示星期一的交接典礼如期举行。
-
-陈玉珍在交接典礼后受访时说，陆委会不采认张阳扬学历，与他能否担任政务官是两回事，并举前数位发展部长唐凤为例，称用人应看是否用心、愿不愿意认真付出，以及能否带来改变。
-
-对于外界风波，张阳扬表示，自己是土生土长的金门人，出外学习与就业只是成长过程中的医疗历练。他提出上任后的三大核心目标——“安心就医、安心生育、安心养老”，预计将从提升金门急重症医疗量能、完善基层医疗服务、强化医疗人才培育与留任着手，并健全妇幼及高龄照护体系、推动智慧医疗创新。
-
-標籤：台湾陆委会、金门
 
 
 ---
@@ -790,7 +814,7 @@ Anthropic发言人说：“我们认同各州的看法，即AI需要政府强力
 
 52岁的哈瓦那居民古斯曼（Lisette Guzman）说：“如果他们日后入侵，我不知道我们能否获胜，但我们绝不会让他们轻易得逞。我们知道如何自卫。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F422ed389a792a5371c58d065cf40bd69b1f9dd86679d3aba99de4e1ce2997ba3&q=75"></div><p align="center"><em>古巴要求联合国召开紧急会议讨论美军空袭</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/422ed389a792a5371c58d065cf40bd69b1f9dd86679d3aba99de4e1ce2997ba3?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴要求联合国召开紧急会议讨论美军空袭</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06f77e0dde497107e3b99dd91ad492d67c41e8a4683f62a9581c975ffa4cb581&q=75"></div><p align="center"><em>美国打击哈瓦那港军事设施 古巴宣布与美断交</em></p>
 
@@ -1114,7 +1138,7 @@ Pixio星期一收到诉状，买方要求退还订金。公司说，Pixio正审�
 
 更多新加坡股市信息，请 点击这里 前往。
 
-標籤：可关注股票、股市、海峡时报指数
+標籤：可关注股票、股市、海峡时报指数、新加坡股市
 
 
 ---

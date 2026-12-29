@@ -44,6 +44,10 @@
 
 *2026-12-28 22:33｜Nhan Dan Online*
 
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4F5Sgk7fs7iikIealgYM84OnkxZ_19Con53bKXJHRoE_FxvHwkplSoISjD_SzM7s0/chung-khoan28-12-26.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+2026年12月28日星期一 22:33
+
 根据越南证券交易所12月22日的第122/QĐ-SGDCKVN号决定，自2026年12月28日起，在河内证券交易所上交易的所有股票转移至胡志明市证券交易所。12月28日，胡志明市证券交易所的越南指数（VN-Index）收报1556.94点。
 
 標籤：越南证券市场、越南指数、'越南证券市场、越南指数'
