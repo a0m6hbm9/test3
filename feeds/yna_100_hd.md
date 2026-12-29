@@ -1,3 +1,21 @@
+### 韩政府：将与美方协商签署涉军用核材料协议
+
+*2026-12-29 14:20｜全寅庆*
+
+韩联社首尔12月29日电 韩国政府29日表示，将与美方就尽早签署关于韩方出于军事目的使用核燃料的协议进行磋商。
+
+国防部一名负责人当天会见媒体记者时作如上表述。该负责人称，韩方需将核燃料用于核动力潜艇这一军事装备，因此韩美需要就此另行签署协议。外交部一名官员也表示，需与美方就协议框架进行协商，韩方正要求美方尽快进行相关协商。
+
+政府提出采用浓度低于20%的低浓缩铀作为核动力潜艇燃料。韩美此前签署的《关于民用原子能的韩美政府间合作协定》(简称《韩美原子能协定》）只规定民用燃料相关内容。若要出于军事目的使用核燃料，韩方需与美方另行签署协议。
+
+据悉，韩美已就另行签署相关协议形成了共识。政府初步计划，在国内自主研制核反应堆，从美方仅获得铀锭，并自主研制燃料棒。国防部负责人表示，韩方将获得的燃料形态从技术上不宜用于研发武器，美方也已十分清楚韩方并无将燃料用于研发核武器的意图。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F05%2F26%2FPYH2026052614110001300_P4.jpg&q=75"></div>
+
+资料图片：5月26日，在庆尚南道昌原市，韩国总统李在明出席未来国防战略委员会第一次会议，并听取有关核动力潜艇研发计划的报告。 韩联社
+
+
+---
 ### 韩航司PARATA邀请中国旅行社代表来韩考察交流
 
 *2026-12-29 13:30｜刘羽安*
@@ -342,14 +360,6 @@ KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 
 
 ---
-### 股市收盘：KOSPI▼107.34
-
-*2026-12-28 15:33｜中文新闻组*
-
-KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
-
-
----
 ### 韩总统府：将严肃应对涉总统与记者座谈不实信息
 
 *2026-12-28 15:24｜尹洪京*
@@ -363,12 +373,6 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122002440088100_P4.jpg&q=75"></div>
 
 资料图片：当地时间12月19日，在美国佛罗里达州瓦科达哈契湿地公园，韩国总统李在明与随行记者团座谈。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910470088100_P2.jpg&q=75"></div><p align="center"><em>汉拿雪山</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905420088100_P2.jpg&q=75"></div><p align="center"><em>今年末次国务会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910330088100_P2.jpg&q=75"></div><p align="center"><em>行政安全部长官韩俊镐</em></p>
 
 
 ---
@@ -389,6 +393,12 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122806350001300_P4.jpg&q=75"></div>
 
 12月28日，在青瓦台，韩国总统李在明（左）向国情院院长康锦实颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910470088100_P2.jpg&q=75"></div><p align="center"><em>汉拿雪山</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905420088100_P2.jpg&q=75"></div><p align="center"><em>今年末次国务会议</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910330088100_P2.jpg&q=75"></div><p align="center"><em>行政安全部长官韩俊镐</em></p>
 
 
 ---
@@ -580,24 +590,6 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 
 ---
-### 韩国国会向宪院提交最高院长弹劾案举证计划
-
-*2026-12-22 19:37｜全寅庆*
-
-韩联社首尔12月22日电 韩国国会弹劾检控团22日就大法院（最高法院）院长曹喜大弹劾案向宪法裁判所（宪法法院）提交举证计划书及证据清单，表明将申请把多名大法院法官们列为证人。
-
-宪法法院16日要求控辩双方提交相关材料，时限截至22日。据了解，国会弹劾检控团将多名现任大法院法官列为证人申请对象。检控团认为，为查清案件事实，需对曾在“12·3”紧急戒严实施当时出席大法院干部会议的法官，或参与前国务总理韩悳洙涉内乱案抗诉审理的法官进行询问。
-
-曹喜大代理律师团也于当天提交举证计划书 ，主张不应将大法院法官及大法院审判研究员列为证人。律师团指出，就大法院会议、审判及其准备过程进行询问，本身就直接违反《宪法》第101条第1款等有关司法权独立、审判独立和法官身份保障的规定，宪院不应采纳相关证人申请。
-
-宪院庭前会议定于本月29日举行，届时控辩双方恐将围绕证人选择问题针锋相对。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216150001300_P4.jpg&q=75"></div>
-
-12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
-
-
----
 ### 金正恩连续两年出席朝鲜宪法节纪念活动
 
 *2026-12-28 08:47｜尹洪京*
@@ -613,12 +605,6 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122800280004200_P4.jpg&q=75"></div>
 
 据朝中社12月28日报道，纪念朝鲜民主主义人民共和国宪法节升国旗仪式暨中央宣誓大会前一日在平壤议事堂举行，国务委员会委员长金正恩出席。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910470088100_P2.jpg&q=75"></div><p align="center"><em>汉拿雪山</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905420088100_P2.jpg&q=75"></div><p align="center"><em>今年末次国务会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910330088100_P2.jpg&q=75"></div><p align="center"><em>行政安全部长官韩俊镐</em></p>
 
 
 ---
@@ -642,6 +628,12 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 分析认为，此举主要反映了朝鲜摒弃统一路线，将韩朝关系定性为“敌对的两个国家”关系的政策基调。朝鲜国务委员会委员长金正恩于2023年底宣布“朝韩是正在交战的两个国家”后，朝鲜在宪法和党章党规中都删除“统一”“民族团结”“南朝鲜”相关内容。本月17日，金正恩为金正日去世15周年中央追悼大会上致掉词时也未提及“韩朝统一”。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910470088100_P2.jpg&q=75"></div><p align="center"><em>汉拿雪山</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905420088100_P2.jpg&q=75"></div><p align="center"><em>今年末次国务会议</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910330088100_P2.jpg&q=75"></div><p align="center"><em>行政安全部长官韩俊镐</em></p>
+
 
 ---
 ### 朝鲜去年经济增速保三 韩朝GDP相差56倍
@@ -664,12 +656,6 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910470088100_P2.jpg&q=75"></div><p align="center"><em>汉拿雪山</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910330088100_P2.jpg&q=75"></div><p align="center"><em>行政安全部长官韩俊镐</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905420088100_P2.jpg&q=75"></div><p align="center"><em>今年末次国务会议</em></p>
-
 
 ---
 ### 惠誉维持韩国主权信用评级AA-不变
@@ -681,6 +667,14 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 惠誉预测，韩国国内生产总值（GDP）增速今明两年将分别为3.8%和3.7%。受半导体需求放缓影响，2028年将降至2.5%。惠誉还认为，韩国银行（央行）明年上半年将分两次上调基准利率至3.75%，并到2028年冻结基准利率。
 
 惠誉积极评价人工智能（AI）主导韩国经济保持稳健增长，出口表现良好，以及坚实的对外健全性。（完）
+
+
+---
+### 股市收盘：KOSPI▼107.34
+
+*2026-12-28 15:33｜中文新闻组*
+
+KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 
 ---
@@ -786,6 +780,12 @@ SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中�
 
 KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910470088100_P2.jpg&q=75"></div><p align="center"><em>汉拿雪山</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905420088100_P2.jpg&q=75"></div><p align="center"><em>今年末次国务会议</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910330088100_P2.jpg&q=75"></div><p align="center"><em>行政安全部长官韩俊镐</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲6.03
@@ -793,12 +793,6 @@ KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 *2026-12-24 09:01｜中文新闻组*
 
 KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910470088100_P2.jpg&q=75"></div><p align="center"><em>汉拿雪山</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905420088100_P2.jpg&q=75"></div><p align="center"><em>今年末次国务会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910330088100_P2.jpg&q=75"></div><p align="center"><em>行政安全部长官韩俊镐</em></p>
 
 
 ---
@@ -817,12 +811,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122312440001300_P4.jpg&q=75"></div>
 
 12月23日，在首尔明洞，“2027韩国购物季”活动开幕式举行。图为韩国文化体育观光部长官姜由祯（左三）和韩国访韩年委员会委员长、新罗酒店社长李富真（右三）等人士合影留念。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910470088100_P2.jpg&q=75"></div><p align="center"><em>汉拿雪山</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905420088100_P2.jpg&q=75"></div><p align="center"><em>今年末次国务会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910330088100_P2.jpg&q=75"></div><p align="center"><em>行政安全部长官韩俊镐</em></p>
 
 
 ---
@@ -862,12 +850,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 本月23日，多所高校学生会组成的“维护民主宪政秩序全国高校学生会共同行动”在首尔新村举行大规模集会，并游行前往国会，谴责国会弹劾大法院院长。27日，来自各地的中学生也在国会前举行集会，之后经由最大在野党国民力量党部大楼游行至执政党共同民主党党部大楼，敦促驳回弹劾。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910470088100_P2.jpg&q=75"></div><p align="center"><em>汉拿雪山</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905420088100_P2.jpg&q=75"></div><p align="center"><em>今年末次国务会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910330088100_P2.jpg&q=75"></div><p align="center"><em>行政安全部长官韩俊镐</em></p>
-
 
 ---
 ### 2026年12月28日韩国主要报纸头条新闻
@@ -897,12 +879,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 2026年12月21日韩国主要报纸头条新闻
 
 2026年12月18日韩国主要报纸头条新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910470088100_P2.jpg&q=75"></div><p align="center"><em>汉拿雪山</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905420088100_P2.jpg&q=75"></div><p align="center"><em>今年末次国务会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910330088100_P2.jpg&q=75"></div><p align="center"><em>行政安全部长官韩俊镐</em></p>
 
 2026年12月28日韩国主要报纸头条新闻
 
@@ -969,6 +945,8 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000600881_03_i_P4.jpg&q=75"></div>
 
 截至当天，以高丽大学为起点，中央大学、釜山大学、延世大学、西江大学、首尔大学、梨花女子大学、庆熙大学和檀国大学等全国22所高校陆续举行学生大会，表决通过关于谴责国会弹劾大法院院长的决议。本月23日，多所高校学生会组成的“维护民主宪政秩序全国高校学生会共同行动”在首尔新村举行大规模集会，并游行前往国会。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000600881_01_i_P4.jpg&q=75"></div>
 
 
 ---
@@ -1122,12 +1100,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 12月21日，在首尔钟路区的世宗大陆十字路口，市民穿着厚衣出行。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910470088100_P2.jpg&q=75"></div><p align="center"><em>汉拿雪山</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905420088100_P2.jpg&q=75"></div><p align="center"><em>今年末次国务会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910330088100_P2.jpg&q=75"></div><p align="center"><em>行政安全部长官韩俊镐</em></p>
-
 
 ---
 ### 韩国海关申报网站遭入侵 约86万人信息疑遭泄露
@@ -1196,12 +1168,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 12月25日，珍岛附近海域两船相撞致重油泄漏。 木浦海警供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910470088100_P2.jpg&q=75"></div><p align="center"><em>汉拿雪山</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905420088100_P2.jpg&q=75"></div><p align="center"><em>今年末次国务会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910330088100_P2.jpg&q=75"></div><p align="center"><em>行政安全部长官韩俊镐</em></p>
-
 
 ---
 ### 2026年12月25日韩国历史上的今天
@@ -1233,12 +1199,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 2007年 泰安泄油事故肇事油轮“河北精神”号（HEBEI SPIRIT，14.6万吨级）被依法扣留。该船12月7日在泰安郡万里浦西北5英里海域与隶属于三星重工的1.18万吨级驳船相撞，导致油轮泄油1.2547万公升，造成大面积海洋污染。
 
 2018年 在距韩朝铁路和公路对接及升级改造项目开工仪式仅剩一天之际，载有30多名韩方相关人士和开工仪式所需物资的车辆由陆路启程赴朝。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910470088100_P2.jpg&q=75"></div><p align="center"><em>汉拿雪山</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905420088100_P2.jpg&q=75"></div><p align="center"><em>今年末次国务会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910330088100_P2.jpg&q=75"></div><p align="center"><em>行政安全部长官韩俊镐</em></p>
 
 
 ---

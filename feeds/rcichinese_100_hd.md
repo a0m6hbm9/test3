@@ -2570,7 +2570,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 澤連斯基在社交媒體X上發帖，稱軍方在兩人身上搜出身份證明文件、銀行卡及個人資料。兩人目前由烏克蘭安全局關押。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-premiere/16x9/dezo-trump-poutine-autoritaires-97745.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國總統特朗普和俄羅斯總統普京。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-premiere%2F16x9%2Fdezo-trump-poutine-autoritaires-97745.jpg&q=75"></div><p align="center"><em>美國總統特朗普和俄羅斯總統普京。</em></p>
 
 美國總統特朗普和俄羅斯總統普京周二通話持續約一個半小時。（檔案圖片） 照片：Associated Press / Pablo Martinez Monsivais
 

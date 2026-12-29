@@ -1,8 +1,8 @@
-### 'It's bombs, not thunder': Cubans at home and abroad react
+### Trump said Cuba's drones and weapons were a threat - what do analysts believe?
 
-*2026-12-28 20:14*
+*2026-12-29 02:49*
 
-The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.
+Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
 
 
 ---
@@ -11,6 +11,14 @@ The Cuban government told its citizens to prepare for a possible US attack for y
 *2026-12-29 01:01*
 
 The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.
+
+
+---
+### Small boat arrivals fell in 2026 - what might be behind the drop?
+
+*2026-12-29 05:48*
+
+The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".
 
 
 ---
@@ -38,19 +46,11 @@ NHS warns festive period seems to increase risk - and sets out the signs to look
 
 
 ---
-### British couple in Iran sign letter appealing for help
+### UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict
 
-*2026-12-28 18:24*
+*2026-12-29 05:11*
 
-The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.
-
-
----
-### Sir Tony Robinson to join EastEnders for special appearance
-
-*2026-12-28 20:00*
-
-The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.
+UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.
 
 
 ---
@@ -62,19 +62,19 @@ Hasina’s failed homecoming exposes India’s risky bet on the Awami League and
 
 
 ---
-### 'Fireball' meteor shower to end the year and start 2027
+### Sir Tony Robinson to join EastEnders for special appearance
 
-*2026-12-28 14:16*
+*2026-12-28 20:00*
 
-The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.
+The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.
 
 
 ---
-### Brilliant Bedingham leaves England needing history
+### British couple in Iran sign letter appealing for help
 
-*2026-12-28 16:06*
+*2026-12-28 18:24*
 
-England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.
+The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.
 
 
 ---
@@ -86,11 +86,11 @@ Working bearded collie Shahla was facing retirement three years ago, now she's c
 
 
 ---
-### Trump said Cuba's drones and weapons were a threat - what do analysts believe?
+### 'It's bombs, not thunder': Cubans at home and abroad react
 
-*2026-12-29 02:49*
+*2026-12-28 20:14*
 
-Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
+The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.
 
 
 ---
@@ -104,9 +104,17 @@ The US president's rationale for the attack will be tested in the weeks ahead, w
 ---
 ### What we know so far about US attack on Cuba
 
-*2026-12-29 02:58*
+*2026-12-29 05:18*
 
 Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
+
+
+---
+### Democrats push war powers measure after Trump's strikes on Cuba
+
+*2026-12-29 01:41*
+
+Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.
 
 
 ---
@@ -158,6 +166,14 @@ Tuesday's papers are dominated by Donald Trump's air strikes on Cuba, and his wa
 
 
 ---
+### 'Fireball' meteor shower to end the year and start 2027
+
+*2026-12-28 14:16*
+
+The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.
+
+
+---
 ### Hibs hit with double stand closure over pyro displays
 
 *2026-12-28 15:30*
@@ -187,14 +203,6 @@ Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achiev
 *2026-12-28 19:53*
 
 Dare To closed down in January 2026 after safety concerns were aired to Bristol City Council.
-
-
----
-### Jake Paul considering retirement after knockout defeat on Christmas Eve
-
-*2026-12-28 16:05*
-
-Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.
 
 
 ---

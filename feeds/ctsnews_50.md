@@ -1,3 +1,97 @@
+### 跨年倒數2天！　高雄.台南現場湧現卡位人潮 - 綜合
+
+*2026-12-29 13:50｜華視新聞網*
+
+跨年倒數2天！ 高雄.台南現場湧現卡位人潮
+
+高雄28日晚間進行「亞灣跨年花火」試放，短短27秒煙火璀璨升空，吸引不少民眾到場欣賞。不過，距離跨年夜還有兩天，夢時代現場早已出現搶位大戰，不少民眾拿出野餐墊、紙箱提前卡位，更警告移動將依法送辦。而台南也有人使用帳篷卡位。不過市府也貼出公告，顧及公平及環境清潔，嚴禁使用物品占位。另外，明年高雄冬日遊樂園將以小小兵為主題，交通局也特別設計動漫行人號誌，呆萌模樣成為街頭限定彩蛋。
+
+璀璨煙火接連升空，用七道紫光揭開序幕，民眾驚呼連連，最後再以金黃色收尾，預告BIGBANG即將席捲高雄，高雄28日進行「亞灣跨年花火」試放，而今年主要推薦觀賞點包括，時代大道、中華五路人行道、時代公園、前鎮之星，以及金鞏橋。
+
+不過距離跨年夜還有兩天，就已經有不少民眾提前卡位，五顏六色的野餐墊，這是高雄夢時代跨年活動現場，還有人用厚紙板，寫下私人物品勿丟，更警告移動者將依法送辦，甚至揚言會報警。
+
+也有人直接在野餐墊，留下自己的電話號碼，記者實際致電詢問，佔位民眾說：「高雄市政府就有一個官網啊，它是說，它不會要求清場，也不會禁止我們去排隊。」佔位民眾說：「他們舞台剛搭沒多久，(其他人)就占位置了，我是後來才知道，所以我第三批(占位的)。」
+
+不只高雄台南也出現佔位情形，民眾搭帳篷露營過夜，不過台南市府早就在現場，貼出公告顧及公平及環境清潔，嚴禁使用物品佔位，占位民眾說：「(工作人員)趕了，他們走了，我再回來啊。」
+
+台南市政府新聞及國際關係處副處長田玲瑚說：「均有明確的規定，要在活動當日，也就是12月31日凌晨零點起，才開放民眾排隊入場，也提醒民眾要遵守相關規定。」也提醒民眾遵守相關規定。
+
+除了跨年活動之外，高雄也提前為明年「冬日遊樂園」暖身，以小小兵作為活動主題IP，設計動漫行人號誌，兩種燈號不同表情，呆萌模樣也成為街頭限定彩蛋。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116967.jpg&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff9%2F4b%2Fea%2Fd7%2Ff94bead754b5af5bb0d28e5e442b5c02.webp&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107348.jpg&q=1"></div>
+
+標籤：卡位、人潮、跨年
+
+
+---
+### 今回溫偶陣雨！北部12-23度　中南部14-27度 - 氣象
+
+*2026-12-29 13:15｜華視新聞網*
+
+今回溫偶陣雨！北部12-23度 中南部14-27度
+
+今(29)日水氣增多，各地降雨機率提高，中部以北、東半部及恆春半島有局部短暫雨，其他地區也有零星降雨，外出請記得攜帶雨具備用；溫度方面，清晨天氣仍偏涼，各地低溫普遍在15至17度，白天高溫和昨天大致類似，臺南以北及東半部約20至24度，高屏可以來到25、26度。
+
+標籤：天氣、氣象、華視生活氣象
+
+
+---
+### 天空奇景！橘紅火光下墜掀熱議　專家揭真相 - 綜合
+
+*2026-12-29 13:15｜華視新聞網*
+
+天空奇景！橘紅火光下墜掀熱議 專家揭真相
+
+這天空奇景引發熱烈討論！昨(28)日下午5點多，許多地區民眾都有目擊到一個橘色火光從高空中往下墜落，不少人驚呼是發生什麼事，猜測是不是隕石或太空垃圾。專家也揭曉答案，其實是飛機產生的凝結尾，反射太陽光才會呈現出橘色，至於看起來往下墜是因視覺錯覺。
+
+橘紅色火光，從高空中往下墜，後方伴隨著同色系煙霧，28號下午5點多，有民眾拍下這個畫面，驚呼是不是有什麼東西，要墜落到台北市。民眾說：「火球掉下來那種感覺，有點怪怪的，因為天空出現那個比較莫名其妙，但是很漂亮啦。」、民眾說：「它很像一株火花，然後好像從外太空，或是說上面那個掉下來，就覺得怎麼了。」
+
+除了台北，在新北市也有民眾目擊，網友也紛紛猜測，是不是隕石或太空垃圾，還有人突發奇想，說是孫悟空要降落啦，但其實是，台北天文館研究組組長石中達說：「一般現在的一些噴射飛機，基本上它都是有雙引擎，那在雙引擎的過程中，它後面噴發出的氣體就會形成一個凝結尾，那這些冰晶會反射陽光，橘色比較偏多的時候，我們就會看起來就感覺，拖著一個橘色的尾巴。」
+
+專家解釋，其實這是飛機的凝結尾，也就是俗稱的飛機雲，噴射引擎排出的水蒸氣，在高空低溫下凝結成冰晶雲，但為什麼會往下墜落呢？台北天文館研究組組長石中達說：「其實是一個視覺的錯覺，在假設飛機的航道，其實在我們的視線的一個離開的方向時，它其實它是在天空中，它是水平飛行的，但是我們視覺錯覺，我們就以為它會好像朝地面墜落。」
+
+大家免驚免驚，這天空奇景，只是正常的大氣現象啦，也再次見證大自然奧妙。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113546.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112876.jpg&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112320.jpg&q=1"></div>
+
+標籤：下墜、奇景、火光、熱議
+
+
+---
+### 總獎金2億元！　喬帥「六王大滿貫」首戰對決球王 - 運動
+
+*2026-12-29 13:15｜華視新聞網*
+
+總獎金2億元！ 喬帥「六王大滿貫」首戰對決球王
+
+冠軍總獎金高達2億台幣的網球表演賽六王大滿貫，喬科維奇直落二，擊敗現任世界球王茲維列夫首度打進決賽。而這場比賽的贏家，除了能夠獲得巨額獎金，還能抱走一把「純金」球拍。
+
+雙手一攤，笑著走進球場，傳奇天王一臉輕鬆自在，Novak Djokovic參加六王大滿貫賽，碰上世界球王Alexander Zverev。慢動作再看一次，喬帥從底線用正拍往上一挑，球越過Zverev的頭頂，精準落在線邊，替自己搶到破發點。
+
+首盤先拿下，第2盤開局，喬帥又從15比40落後，連拿4分破發。他全場沒讓現任球王拿到任何破發點，一路領先，主審說：「比賽結束，Djokovic勝。」6比3、6比4，連兩屆止步4強的喬帥，這回闖進決賽。
+
+而他的對手，是上演「黑馬逆襲」戲碼的Lorenzo Musetti，他其實是因為Alex de Minaur因傷退賽，才有機會遞補參加，接著第一場就先淘汰前球王Daniil Medvedev，4強再碰上新生代王者Carlos Alcaraz。
+
+Musetti以6比4、7比5爆冷勝出，和Djokovic預計台灣時間31日凌晨1點爭冠，贏家加上出場費，除了能帶走600萬美元，接近2億台幣，還能抱走一把「金光閃閃」，純金打造的「黃金球拍」，重量約4公斤，由十名工匠純手工製作，如果不計算收藏價格，單純以金價計算，可能超過1500萬台幣。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116982.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116983.jpg&q=1"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116969.jpg"></div>
+
+標籤：網球、大滿貫、喬帥
+
+
+---
 ### 高雄立委補選誰出線？高閔琳呼聲高　鄭光峰爭取 - 政治
 
 *2026-12-29 13:10｜華視新聞網*
@@ -14,11 +108,11 @@
 
 高雄市長賴瑞隆說：「立委的補選我們尊重賴清德主席，賴清德總統他的徵召，我相信賴總統從這段時間他的布局，也看得出來他會挑出最適當的人選。」最終誰能獲得民進黨徵召，接棒賴瑞隆，就看黨中央30日，如何拍板定案。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115148.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115148.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114199.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114164.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114164.jpg&q=1"></div>
 
 標籤：立委、鄭光峰、賴瑞隆、高閔琳
 
@@ -44,7 +138,7 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116969.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116971.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116971.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116970.jpg&q=1"></div>
 
@@ -70,7 +164,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116970.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116971.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116971.jpg&q=1"></div>
 
 標籤：救護車、妨害公務、酒醉、送辦
 
@@ -94,7 +188,7 @@
 
 清潔員推測應該是有住戶，趁著年前大掃除誤丟現金，呼籲失主趕快去警局認領，回收撿到上萬元確實罕見，而拾金不昧也是美談一件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115886.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115886.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116970.jpg&q=1"></div>
 
@@ -156,7 +250,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612083109655.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116967.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116967.jpg&q=1"></div>
 
 標籤：立委、補選、魏平政、藍白合
 
@@ -180,9 +274,9 @@
 
 交通部分因應舞台搭設及拆除，25日下午1點到1月2日中午12點，市府路及新仁愛路全線封閉，31日當天附近路段也會進行三階段管制，台北市交通局長劉建邦說：「我們會監控來持續優化。」不少民眾期待的跨年晚會即將登場，但卻因為社群輿論增添不少政治。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293116924.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612293116924.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612013107348.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107348.jpg&q=1"></div>
 
 標籤：卡位、跨年、警力、維安、蔣萬安
 
@@ -212,231 +306,37 @@ CNN古巴特派記者歐普曼說：「我們現在位於古巴一處軍事設�
 
 
 ---
-### 北市動物園馬來貘只能黑白找？　園方曝馬來貘參觀指南 - 生活
+### 美攻打古巴細節曝　川普：共投32枚炸彈全命中 - 國際
 
-*2026-12-29 11:58｜華視新聞網*
+*2026-12-29 12:50｜華視新聞網*
 
-北市動物園馬來貘只能黑白找？ 園方曝馬來貘參觀指南
+美攻打古巴細節曝 川普：共投32枚炸彈全命中
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9a%2F75%2F8a%2F6b%2F9a758a6b59f0e66c0082227f4aa53d32.webp&q=1"></div><p align="center"><em>圖 / 北市動物園</em></p>
+關於美國28日對古巴的攻擊行動，更多細節在記者會曝光，除了證實派出四架F-35A戰機，攻擊哈瓦那倉庫之外，川普另外透露，共投放32枚精準炸彈，他也警告，對古巴的行動還沒結束，要古巴不要輕舉妄動。
 
-台北市立動物園今（29）日表示，於熱帶雨林區穿山甲館旁馬來貘活動場裡照養的是今(2026)年8月17日出生，已經4個月大的雌性馬來貘寶寶「Treepeva」和馬來貘「Putri」母女，以及馬來貘「貘花豆」。馬來貘「Treepeva」至今體型增長了不少，而且剛出生時西瓜般的棕黑色和白色條紋已經幾乎消失，開始轉變成前黑後白的毛色。在下午時分，經常會有機會看見馬來貘「Putri」和「Treepeva」親子互動、一起下水游泳，幸運的遊客或許還能觀察到馬來貘「Treepeva」正在喝奶！ 圖 / 北市動物園
+美國總統川普，28日在佛州海湖莊園召開記者會，為自己的古巴行動做辯護，美國總統川普說：「古巴一直在暗中建造，研發，和測試一套武器計畫，其中包括空中無人機。」美國總統川普說：「還有高度精密魚雷。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F64%2F5d%2F18%2F33%2F645d1833f08e68c32d875b523534798d.webp&q=1"></div>
+除了指控古巴多年來成為外國勢力間諜據點，最令美國無法接受的是，古巴開始發展無人機，美國防長赫格塞斯說：「為什麼古巴要建造單程攻擊型無人機，包括水下，水面和空中無人機，為了什麼目的。」
 
-動物園提到， 為配合熱帶雨林區局部場地及動物照養設施更新，工程範圍周遭的動物大多已陸續搬遷完成，台北市立動物園熱帶雨林區步道後半段，目前已暫停開放參觀 ，從雨林區吊橋旁的馬來貘、笑翠鳥、貄貓、雙角犀鳥到原本亞洲象、馬來虎的活動場、水鳥觀察區木棧台、老虎店賣店及廁所皆暫停開放，遊客參觀至雨林吊橋前即須原路折返。原本生活在雨林區吊橋旁的馬來貘「貘芳」和今年來自新加坡雄性馬來貘「Bintang」也一起暫停對外開放。因此，想要一睹馬來貘風采的遊客，可以前往熱帶雨林區穿山館旁的馬來貘混展區拜訪。
+其餘行動的細節也在記者會上曝光，根據美國參謀首長聯席會議主席凱恩將軍說法，川普在美東時間凌晨1點25分下令攻擊，隨後則派出4架F-35A戰機投放小直徑炸彈，瞄準哈瓦那四座倉庫，攻擊結束後也持續派出，A-10攻擊機和F-15E戰機在附近待命，川普另外接受福斯專訪時則透露，共投下32枚的精準炸彈。
 
-動物園指出，溫帶動物區原本的灰狼場地空出後，由於植被遮蔭和水池很適合馬來貘居住，因此園方調度年輕的雄性馬來貘「Treeda」入住。今(2026)年也是2021年馬來貘「Putri」從新加坡來到台灣，前後生下馬來貘「Treeda」、「Treepeva」後，母子3「貘」首度在遊客可及的參觀區域和大家見面。 Treepeva。圖 / 北市動物園 Treeda 圖 / 北市動物園
+美國退役空軍上校Cedric Leighton 說：「這些無人機看起來相當小型，而且外觀有點原始。」、「它們確實具備一些功能，像這裡，你可以看到這基本上是一個接收器，類似GPS接收器。」、「我們看到一系列無人機，外型類似伊朗的「見證者」無人機。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F77%2F93%2F0a%2Fb8%2F77930ab81267e4599831a4815cd71769.webp&q=1"></div><p align="center"><em>Treepeva。圖 / 北市動物園</em></p>
+軍事專家認為古巴的無人機種類不一，有些外型類似伊朗的「見證者」無人機，有些卻相當原始，甚至還有還沒完工的水上無人艇，只是這些是否即將拿來攻擊美國。川普卻這樣說，美國總統川普說：「我們有沒有找到任何聲明，明確表示他們準備發動攻擊，沒有，但當你看到那樣的武器庫存。」「那他們要用這些幹嘛，就是要用來擊沉船隻。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7a%2F46%2F83%2Fb0%2F7a4683b01234250af1eb30766dade11d.webp&q=1"></div><p align="center"><em>Treeda 圖 / 北市動物園</em></p>
+儘管各界對於，川普攻打古巴看法不同，但古巴裔美國人，可是樂開懷，，大批古巴裔民眾，全湧上邁阿密街頭歡聲雷動，還有人說開心到感動落淚。
 
-動物園表示，因應熱帶雨林區局部更新工程，目前台北市立動物園的馬來貘家族居住在園區熱帶雨林區（穿山甲館前）、溫帶動物區，以及不對外開放的保育區等多個位置，原本雨林區吊橋旁的馬來貘活動場已暫停開放，請遊客不要跑錯地方。
+古巴裔美國民眾說：「我今天真的非常興奮，我凌晨2點起來感動到哭，還親手煮了第一杯古巴咖啡，慶祝古巴重獲自由。」古巴裔美國民眾Julio Enrique 說：「我最大的希望就是回到古巴，重建這個國家，那些混蛋已經把一切都糟蹋光了。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd2%2F16%2Fb6%2F1b%2Fd216b61ba89bf009cb95ef2385966dc1.webp&q=75"></div>
+值得注意的是川普在記者會上，也不斷重申強化版的「門羅主義」，重申對古巴的行動，就是為了確保美國在西半球的安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe2%2F20%2F5e%2F7b%2Fe2205e7bc837dd62b6a12d5198f30d6b.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116891.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/d4/7d/60/3b/d47d603bb1ede9bd07a3ee29dc4e4888.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116887.jpg&q=75"></div>
 
-標籤：動物園、北市動物園、馬看貘
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F6c%2Fa3%2F6f%2F19%2F6ca36f197d4f572b5823d10eae83d440.webp&q=1"></div>
 
-
----
-### LINE瘋傳「稅務審查」檔案！點開「帳號中毒」恐被盜　官方教4招自救 - 生活
-
-*2026-12-29 11:45｜華視新聞網*
-
-LINE瘋傳「稅務審查」檔案！點開「帳號中毒」恐被盜 官方教4招自救
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/d4/7d/60/3b/d47d603bb1ede9bd07a3ee29dc4e4888.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
-
-近日有網友分享在LINE收到名為「2027年最新稅務審查通告」的ZIP壓縮檔，點開後竟發現LINE帳號不受控制，開始大量傳送同一個檔案，疑似被盜帳號。貼文曝光後引發熱議，不少人也表示收到類似檔案。而財政部日前曾提醒，只要收到任何「稅務通知」郵件，務必提高警覺，牢記「不點擊連結、不下載附件、不提供資料」3不原則。LINE官方也提出，若帳號出現擅自發送訊息的情況，可採取4招自救方法。
-
-有網友近日在Threads上發文表示，在LINE上收到一個檔案名稱為「2027年最新稅務審查通告，請電腦查閱.zip」，誤以為是真的稅務資訊便用電腦點開來看，但點開檔案後什麼都沒出現，沒想到到了下午才發現自己的LINE竟不受控制，開始大量私訊好友並傳送相同檔案。
-
-原PO分享，發現帳號異狀後，立即切斷網路、登出LINE，並對電腦進行掃毒，目前暫時沒有發現其他問題。他也提醒大家，若收到類似檔案，務必提高警覺，千萬不要隨意點開。相關貼文引發熱議，不少人也表示收到類似檔案，懷疑檔案內藏有木馬程式。
-
-事實上，財政部11日曾發文提醒，只要收到任何「稅務通知」郵件，舉凡查稅、補稅、補件、核定通知等，務必提高警覺，牢記三不原則：「 不點擊連結、不下載附件、不提供資料」，並立即撥打 165 反詐騙專線或稅務免付費專線 0800-000-321 查證，也可直接向所轄國稅局確認。
-
-而若發現自己的LINE帳號可能遭到盜用，或出現擅自發送訊息的情況，根據LINE官方支援中心，可採取以下4項措施：
-
-●變更密碼：進入LINE「設定」→「我的帳號」→「密碼」，重新設定密碼。 ●關閉其他裝置登入：進入「我的帳號」，關閉「允許自其他裝置登入」。 ●登出可疑裝置：點選「我的帳號」→「登入中的裝置」，檢查並登出不明裝置。 ●收回異常訊息：儘速收回非本人傳送的檔案，並提醒親友千萬別開啟，以免更多人受害。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb7%2Faa%2F97%2Ff2%2Fb7aa97f2cac42d60856d1d5d4fcd570b.webp&q=75"></div>
-
-標籤：詐騙、盜用、檔案、帳號、line
-
-
----
-### 台日搖滾天團首度同台！　FLOW×TRASH高雄跨年限定合作 - 生活
-
-*2026-12-29 11:24｜華視新聞網*
-
-台日搖滾天團首度同台！ FLOW×TRASH高雄跨年限定合作
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff9%2F4b%2Fea%2Fd7%2Ff94bead754b5af5bb0d28e5e442b5c02.webp&q=1"></div><p align="center"><em>圖 / 高雄市政府提供</em></p>
-
-日本動漫神曲將在高雄跨年夜熱血搖滾！「2027雄嗨趴」高雄跨年晚會特別邀請成軍超過 20 年、素有「動漫神曲製造機」之稱的日本搖滾天團 FLOW 獻出台灣跨年首秀，更攜手金曲獎最佳樂團 TRASH 帶來限定合作演出！高雄市長賴瑞隆表示，音樂是能跨越語言並串聯世代的共同記憶，此次跨年促成台日兩大搖滾樂團首次同台，明年 2 月有 IU、BIGBANG 和 5 月有火星人 Bruno Mars 來世運主場館舉辦演唱會，代表演唱會經濟 3.0 正式啟動。
-
-高雄市政府表示，FLOW 的音樂魅力早已跨越國界，巡演版圖逾 35 個國家，2026 年初更踏上西非象牙海岸開唱，成為日本樂團史上首支「征服世界五大洲」的樂團。FLOW 2024 年首度登上「Takao Rock 打狗祭」舞台，此次從音樂祭重返高雄跨年，將帶領全場化身為無畏的追夢者，在亞灣夜空下用純粹的搖滾樂重溫青春悸動。
-
-高雄市政府指出，對各世代動漫迷而言，FLOW 的歌聲就是青春記憶的主題曲。FLOW 樂團由雙主唱 KOHSHI、KEIGO、吉他手 TAKE、貝斯手 GOT'S 及鼓手 IWASAKI 組成，誕生源於兄弟檔 KOHSHI 與 TAKE 對傳奇搖滾樂團 X JAPAN 的崇拜，1998 年成軍，2003 年以單曲〈ブラスター〉正式進軍主流樂壇。
-
-高雄市政府說，憑藉少見的雙主唱五人編制、多元曲風與爆發力十足的現場演出，至今已演唱超過 50 首動畫主題曲，只要《火影忍者》的〈GO!!!〉、〈Re:member〉與〈Sign〉的前奏一響，或是《Code Geass反叛的魯路修》〈COLORS〉、《交響詩篇》〈DAYS〉的旋律揚起，熱血魂便瞬間沸騰。FLOW 不僅是演唱《火影忍者》系列主題曲次數最多的歌手，還重新詮釋《七龍珠》人氣神曲〈CHA-LA HEAD-CHA-LA〉，更於 2023 年推出翻唱專輯致敬諸多動漫名作。
-
-高雄市政府提到，除了令人期待的經典動漫神曲，今年高雄跨年更促成台日搖滾樂團的跨國音樂合作，FLOW 將與金曲最佳樂團 TRASH 攜手打造跨年限定演出。
-
-高雄市政府表示，成立於2009年的 TRASH，擅長汲取西洋、日本及台灣本土文化的音樂養分，融合出獨樹一幟的搖滾風格，曾以《歸零》、《Never Die》及《Holy Trip!》三度入圍金曲獎最佳樂團，並於2025年勇奪第36屆金曲獎最佳樂團獎，近年更創下北高雙蛋演唱會秒殺佳績，憑藉直擊人心的音樂創作與張力十足的現場演出圈粉無數。當台灣金曲搖滾樂團遇上日本動漫搖滾王者，雙方將如何跨越語言與曲風界線、聯手演繹哪些歌曲，精彩內容留待跨年夜正式揭曉。
-
-高雄市政府說，除了台日搖滾天團同台飆樂，「2027雄嗨趴」更集結跨世代豪華卡司，讓夢時代化身萬人大型 KTV 。包括今年出道 30 週年、10 月與 11 月接連攻蛋開唱的鐵肺歌后彭佳慧；以〈一起去跑步〉與〈沒有人像我一樣〉等歌曲掀起廣大共鳴的金曲樂團宇宙人；情歌男神 Bii 畢書盡、率性歌姬 Janice 閻奕格、也會帶來經典歌曲，陪大家唱到燒聲。
-
-高雄市政府表示，此外，女團 HUR+ 將首唱新歌，並帶來現有陣容的最後一次合體表演；台鋼雄鷹 Wing Stars 啦啦隊的安芝儇、MINGO 朴旻曙與ET等，則把球場熱血應援舞步搬上夢時代舞台，邀請全場一起齊聲吶喊；近期以凍齡魅力引發網友熱烈討論的金曲歌后孫淑媚、金曲歌王許富凱以及男團 Ozone 也將輪番演出，一同點燃歲末的歡慶氛圍。
-
-高雄市政府說，在主持人木木 林葦妮與黃偉晉的活力帶動下，全場將一路高歌至倒數時刻，迎接亞灣夜空綻放演唱會應援花火「亞灣跨年花火」，在 BTS 經典歌曲〈Dynamite〉的協奏下，點亮港都的跨年夜。邀請全國民眾規劃一趟港都小旅行，白天漫步街巷品嘗在地美食，入夜後走進夢時代，感受萬人同樂的熱烈氣氛，在歌聲、歡呼與絢爛花火中，迎向嶄新的2027！ 圖 / 高雄市政府提供
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/20/9b/48/86/209b4886449ee66d143634720aa11a3b.webp"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff8%2F3a%2Ff2%2F02%2Ff83af202e7f51b8fa64989cc9602737a.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F15%2F35%2F46%2Fff%2F153546ff70a720c65da344a3371af9cf.webp&q=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/a6/6b/9c/6d/a66b9c6d8d9f13ffa49c86050ff74778.webp"></div>
-
-標籤：日本、台灣、高雄、跨年、TRASH、FLOW
-
-
----
-### 麥當勞案外案！網友造謠「白衣男道歉」刪文　這店家慘遭牽連急發聲 - 生活
-
-*2026-12-29 11:19｜華視新聞網*
-
-麥當勞案外案！網友造謠「白衣男道歉」刪文 這店家慘遭牽連急發聲
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff8%2F3a%2Ff2%2F02%2Ff83af202e7f51b8fa64989cc9602737a.webp&q=75"></div><p align="center"><em>圖／華視新聞</em></p>
-
-麥當勞土城金城店日前發生一名余姓男子因不滿店員在座位旁收拾垃圾桶，竟當場朝對方潑飲料還大聲咆哮，如今也被該名店員提告公然侮辱、強制等罪。怎料事件還爆出案外案，竟是有人在網上假冒余男身分發表道歉文，因此牽連到一間皮拉提斯場館，慘遭網友灌爆，對此，業者也緊急發聲明澄清，並怒斥對於惡意散布者，將保留法律追訴權利。
-
-事發就是一位名為「顏小銘」的網友，突然發文自稱是余男，除了解釋事發經過，還嗆聲試圖肉搜的網友「合理批評指教我接受，但要肉搜公審我家人的話，試試看沒關係，老子不是吃素的」。貼文一出，迅速引發熱議，但隨即又被刪除。如今余男證實並非自己發文，根本不認識該名網友，也就是說這位「顏小銘」涉嫌造謠，而目前其個人社群已全部關閉為私人帳號。
-
-由於「顏小銘」曾發文分享一間台北皮拉提斯場館「Core Balance Pilates Lab」，並宣稱是老婆所創立，因此這回也害到業者，慘遭網友灌爆。對此，業者發布聲明鄭重澄清，本教室與該事件及涉事男子並無任何關聯，亦非該男子配偶所創立或經營，該男子及其配偶從未參與本教室之創辦、經營或投資，相關指控純屬捏造。
-
-業者強調，散布不實訊息已嚴重影響本教室商譽及學員、老師的安寧，目前已截圖存證，請相關帳號立即刪除不實貼文與留言，停止轉傳；對於惡意散布者，本教室將保留法律追訴權利，也請大家不要肉搜或騷擾無關的人員與學員，讓事件回歸事件本身。
-
-業者也說，尊重每一位服務業從業人員，亦不認同任何形式的暴力及不尊重他人之行為。對於遭到無端影射、散布不實資訊，品牌要求相關發文者立即刪除不實內容並公開更正，同時呼籲社會大眾停止轉傳未經查證之資訊，避免對無辜第三方造成進一步傷害。針對任何涉及本品牌之不實指控、惡意影射及商譽侵害行為，本品牌將蒐集並保全相關事證，保留依法追究民、刑事法律責任之權利。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F18%2Fb6%2F98%2Fec%2F18b698ec064c3eed9ca768014d6240e7.webp&q=1"></div><p align="center"><em>圖／翻攝threads</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F44%2F2a%2F05%2Fbf%2F442a05bfe79268b97b748e1efec044ec.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116863.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116543.jpg&q=75"></div>
-
-標籤：麥當勞、網友、飲料、聲明、店員、造謠、皮拉提斯教室
-
-
----
-### 涉貪汙收賄降保28萬交保！　鄭正鈐首發聲喊：絕無任何不法情事 - 政治
-
-*2026-12-29 11:18｜華視新聞網*
-
-涉貪汙收賄降保28萬交保！ 鄭正鈐首發聲喊：絕無任何不法情事
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F15%2F35%2F46%2Fff%2F153546ff70a720c65da344a3371af9cf.webp&q=75"></div><p align="center"><em>圖/資料照</em></p>
-
-國民黨立委鄭正鈐疑涉貪汙案，昨（28）日遭檢調兵分6路搜索，並且被檢調搜索約談，直到今天凌晨被移送新北檢複訊，訊後檢方認為鄭正鈐違反《貪污治罪條例》第5條第1項第3款對於職務上之行為收受賄賂、不正利益罪嫌，諭知鄭正鈐100萬交保，後因未能籌足交保金，改以28萬元交保。鄭正鈐稍早透過臉書發聲，強調絕無任何不法情事，尊重司法，完全配合調查，捍衛自身清白。
-
-鄭正鈐發文表示，「我一向依法行使職權，謹守民意代表應有的分際，絕無任何不法情事。我尊重司法，完全配合調查，希望儘速釐清事實，捍衛自身清白。謝謝大家的關心與支持。我和團隊會一如既往，堅守崗位，持續為民眾服務。
-
-標籤：立委、國民黨、鄭正鈐、涉貪
-
-
----
-### 7-8月統一發票「4張千萬獎」未領！買10元飲料就中獎　消費地點曝 - 生活
-
-*2026-12-29 11:10｜華視新聞網*
-
-4張千萬發票未領！ 領獎期限、消費地點曝
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/a6/6b/9c/6d/a66b9c6d8d9f13ffa49c86050ff74778.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
-
-今年7-8月期統一發票領獎期限至明(2027)年1月5日止，財政部指出，目前4張1000萬元特別獎未領，分布在台北市、桃園市及台南市，其中2名幸運兒僅花10元就中千萬，提醒民眾逾期未領獎金將全數充公。另外，9、10月期統一發票千萬元特別獎共開出20張中獎發票，目前仍有8張尚未兌領，領獎期限至明年3月5日止。
-
-2026年7、8月期統一發票千萬元特別獎號碼為「89996565」，共開出17張中獎發票。財政部提醒，目前仍有4張未兌領，獎金合計4000萬元，分別是Uber處理費10元、桃園市八德區豐德路大和五金消費1004元、桃園市桃園區安慶街安慶藥局購買感冒液100元、台南市鹽水區金和路全家便利商店購買鋁箔包飲料10元。
-
-另外，今年9-10月期統一發票千萬元特別獎號碼「97606522」共開出20張中獎發票，財政部表示，目前仍有8張千萬元特別獎尚未兌領，領獎期限至明年3月5日止，逾期未領獎金將全數充公。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611193102818.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3a%2F58%2F46%2Fdf%2F3a5846df04c1381181a435b2a6eef3ff.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610063086640.jpg&q=1"></div>
-
-標籤：獎金、發票、中獎
-
-
----
-### 川普又稱「台灣是中國一部分」 卓榮泰：沒必要用地理位置決定台灣命運 - 政治
-
-*2026-12-29 11:06｜華視新聞網*
-
-川普又稱「台灣是中國一部分」 卓榮泰：沒必要用地理位置決定台灣命運
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff2%2F91%2F5d%2F2d%2Ff2915d2dceb079263cd808d2c626ce25.webp&q=1"></div><p align="center"><em>圖/資料照</em></p>
-
-傳出美國總統川普日前發訊息給國會議員稱「台灣是中國的一部分」，並警告美國參眾兩院通過的《2026年出口管制現代化法案》恐導致中國攻打台灣「無可避免」，可能引發第三次世界大戰。對此，行政院長卓榮泰今（29）日受訪時強調「台灣就是台灣」，沒有必要用地理位置來決定台灣的命運，因為我們正在用我們國家的實力，向全世界發出台灣人民的聲音。希望國際社會正視中華民國台灣在這個地方為全球的科技、經濟以及區域的和平穩定做出的努力。
-
-卓榮泰表示，「台灣就是台灣」，台灣製造更是獨一無二的，代表我們製造的品質跟先進的科技實力。中華民國台灣絕對能跟合作夥伴共享經濟發展，也絕對可以跟民主友盟建立非紅的民主供應鏈，「沒有必要用地理位置來決定台灣的命運，因為我們正在用我們國家的實力，向全世界發出台灣人民的聲音。」
-
-卓榮泰也直言，希望國際社會正視中華民國台灣在這個地方，為全球科技、經濟以及區域和平穩定，做出的努力這一份全世界皆知的事實，來肯認台灣在全世界所做的努力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F10%2F7a%2F26%2Ff1%2F107a26f11f1bf4199c806bdbdbd544d0.webp&q=1"></div>
-
-標籤：台灣、中國、卓榮泰、川普
-
-
----
-### 承認俄羅斯飛彈入侵芬蘭領空　普丁：不是有意 - 國際
-
-*2026-12-29 10:55｜華視新聞網*
-
-承認俄羅斯飛彈入侵芬蘭領空 普丁：不是有意
-
-1枚俄羅斯飛彈23日闖入芬蘭領空被擊落，俄羅斯總統「普丁」28日表示，對飛彈侵犯表示遺憾，並跟芬蘭總統「史塔布」通電話，指出這次事件不是有意為之。
-
-普丁表示俄羅斯承認事件的嚴重性，正在進行調查，防止類似事件再次發生。芬蘭調查人員27號則指出，已確認被擊落的是俄羅斯KH-101飛彈，將調查飛彈入侵事件是蓄意還是失誤。
-
-俄羅斯總統普丁說：「就在一個多小時前，我與芬蘭總統史塔布通電話，我們談話的主題是12月23日發生的事件，當時一枚俄羅斯軍用飛彈，不幸侵犯芬蘭領空，並落入芬蘭領土，我告知史塔布總統，這起事件當然是無意的，事故發生是由於技術故障，導致飛彈偏離預定飛行路線。」
-
-標籤：飛彈、芬蘭、入侵、領空
-
-
----
-### 美國晶片管制法案將生效上路！　龔明鑫：對台灣影響是中性的、訂單不減 - 政治
-
-*2026-12-29 10:53｜華視新聞網*
-
-美國晶片管制法案將生效上路！ 龔明鑫：對台灣影響是中性的、訂單不減
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F51%2Ff2%2F3d%2Fb9%2F51f23db9ef702d9e7220729b37586b51.webp&q=75"></div><p align="center"><em>圖/資料照</em></p>
-
-美國參眾兩院日前通過《2026年出口管制現代化法案》，儘管美國總統川普表明不會簽署，但該法案即使沒有總統簽署也會在10天後自動生效。而川普稱該法案沒有必要，還說台灣就是中國、晶片在中國生產。對此，經濟部長龔明鑫今（29）日接受媒體人黃暐瀚專訪時表示，法案對台灣產業的影響屬於中性，主要在於強化違規轉運查核，雖然將增加業者的查證責任及行政成本，但AI發展已是不可逆的趨勢，預期相關訂單仍會持續。
-
-龔明鑫表示，該議題可分為兩部分。一是加強違規轉運查核與銷售空間，他指出，過去H200曾有部分豁免但中國並未購買，H200以上原則上不得販售，如今不僅加強管制，也涉及讓晶片加入定位等做法；二是行政部門在法規下的裁量與執行空間，包括可銷售至中國或特殊國家的晶片範圍，而台美針對違規轉運一直有固定與不固定的溝通機制並分享資訊，部分案件已由台美聯手查獲並由檢調偵辦，台灣對合規與查緝態度相當積極。
-
-至於外界擔憂晶片出口管制法案上路，可能會迫使台灣業者都去美國設廠。龔明鑫認為，兩者並無直接因果關係。台積電等業者赴美投資，主要是考量客戶需求及訂單，加上在美承接的訂單價格相對較高，企業必須審慎評估投資效益，確保能夠獲利並符合股東利益，否則不僅難以推動，甚至可能面臨股東提告背信的風險。
-
-談及法案對台灣產業的實質影響，龔明鑫表示，法案對於台灣的影響是中性的，並解釋過去少數違規轉運案件多是透過東南亞等第三地轉手，新制上路後，業者不僅須取得下游客戶的承諾，也必須進一步確認產品最終流向，從事前核准延伸至事後查證，相關責任及查核程序確實將有所增加。不過，AI趨勢不變，預期市場需求及訂單仍會延續。
-
-此外，針對川普日前聲稱幾乎所有晶片都在「中國（台灣）」製造，此說法是否會讓國際誤解晶片是「中國製造」。龔明鑫指出，如今台灣的國際能見度已大幅提升，台灣就是台灣，沒有人會把Taiwan跟Thailand（泰國）混淆，也沒有會誤解台灣是屬於中國的，大家都知道台灣是一個主權獨立的國家，因為這幾年台灣在供應鏈扮演重要的角色大家已經非常清楚、認識台灣。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F97%2F17%2F7d%2F4d%2F97177d4d1184e798e8d49e0a7aaf3958.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114777.jpg&q=75"></div>
-
-標籤：美國、台積電、晶片、龔明鑫、AI、川普、晶片管制法案
+標籤：炸彈、古巴、攻擊、細節
 
 
 ---
@@ -446,11 +346,11 @@ LINE瘋傳「稅務審查」檔案！點開「帳號中毒」恐被盜 官方教
 
 2027新北跨河煙火交通管制出爐 捷運淡水站步行3分鐘直達會場
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F40%2Ffc%2F02%2Fde40fc0252544cdb1d8a4bf8d010e4c1.webp&q=75"></div><p align="center"><em>(圖/新北市政府 提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F40%2Ffc%2F02%2Fde40fc0252544cdb1d8a4bf8d010e4c1.webp&q=1"></div><p align="center"><em>(圖/新北市政府 提供)</em></p>
 
 迎接2027年，新北歲末盛事「閃耀新北1314跨河煙火」將於12月31日晚間8點27分施放長達13分14秒、展演範圍逾2公里的超廣角煙火。今年因應活動場域移至淡水金色水岸，新北市政府公布周邊交通管制及疏運措施，並建議民眾搭乘大眾運輸前往會場，捷運淡水信義線至「淡水站」，出站後步行約3分鐘即可抵達活動會場。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F96%2Fc2%2F8a%2F69%2F96c28a694d80d63473d66cc21024e9c7.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F96%2Fc2%2F8a%2F69%2F96c28a694d80d63473d66cc21024e9c7.webp&q=1"></div>
 
 新北市政府表示，為維護活動期間行人安全及交通順暢，12月31日下午4點至晚間11點，淡水中正路（淡水老街）、公明街及環河道路將實施交通管制，規劃為行人徒步區，除救護等緊急車輛外，汽、機車禁止進入；自行車於中正路開放牽行，其餘管制路段禁止進入，周邊道路亦可能受到影響，請用路人配合現場交通指揮及改道標示，並預留交通管制及散場疏運時間。
 
@@ -458,17 +358,17 @@ LINE瘋傳「稅務審查」檔案！點開「帳號中毒」恐被盜 官方教
 
 考量活動周邊停車空間有限，建議民眾搭乘大眾運輸前往會場，捷運淡水信義線至「淡水站」，出站後步行約3分鐘即可抵達活動會場，因應煙火結束後的大量散場人潮，捷運淡水站將自晚間8點20分起至活動結束實施出口分流管制，1號出口開放進、出站，2號出口僅供出站，3號出口僅供進站，散場民眾請依現場指標及工作人員引導。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F79%2F3c%2F1d%2F1c793c1d5ee8ea9c281e889ea89db46e.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F79%2F3c%2F1d%2F1c793c1d5ee8ea9c281e889ea89db46e.webp&q=75"></div>
 
 公車部分，配合當日交通管制，593路公車於下午4點至晚間11點將取消單邊停靠「電力公司（滬尾漁港）」、「郵局（滬尾偕醫館）」、「馬偕花園（客船碼頭）」、「福佑宮（渡船頭）」、「金色水岸口」及「淡水區農會」等6處站位，實際管制時間將視現場狀況調整，請搭乘民眾留意公車改道及站位異動資訊。
 
 下午3點至晚間10點，YouBike「輕軌漁人碼頭站」、「淡江大橋橋管中心」及「淡水轉運站」暫停營運，新北河濱自行車淡水租借站於下午4點後停止提供借車服務；八里端亦將視停車場容量與人流狀況，啟動道路封閉與車輛管制措施，請民眾配合現場告示牌面、警義交及工作人員指揮。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F79%2F13%2F36%2F45%2F79133645d6042c357884d2a318778b9b.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116997.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa5%2F1f%2F52%2F25%2Fa51f5225757d55d70633138f4623eeda.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116995.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2a%2Fc7%2F2e%2Fff%2F2ac72effa088c11216582f924c224122.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293117000.jpg&q=75"></div>
 
 標籤：淡水、煙火、跨年、交通管制
 
@@ -526,79 +426,61 @@ LINE瘋傳「稅務審查」檔案！點開「帳號中毒」恐被盜 官方教
 
 
 ---
-### 天空奇景！橘紅火光下墜掀熱議　專家揭真相 - 綜合
+### 墨西哥送葬車隊大爆炸　煙火轎車瞬間成火球 - 國際
 
-*2026-12-29 13:15｜華視新聞網*
+*2026-12-29 13:30｜華視新聞網*
 
-天空奇景！橘紅火光下墜掀熱議 專家揭真相
+墨西哥送葬車隊大爆炸 煙火轎車瞬間成火球
 
-這天空奇景引發熱烈討論！昨(28)日下午5點多，許多地區民眾都有目擊到一個橘色火光從高空中往下墜落，不少人驚呼是發生什麼事，猜測是不是隕石或太空垃圾。專家也揭曉答案，其實是飛機產生的凝結尾，反射太陽光才會呈現出橘色，至於看起來往下墜是因視覺錯覺。
+墨西哥首都墨西哥城23日發生一起爆炸事故，一輛載運大量煙火的轎車，行進間突然引爆，造成車上4人嚴重燒傷，其中一人隔天宣告不治，連路過的機車騎士也遭到震倒骨折。車上有一名懷孕的17歲少女身受重傷，幸好緊急剖腹產後，女嬰幸運平安出生。
 
-橘紅色火光，從高空中往下墜，後方伴隨著同色系煙霧，28號下午5點多，有民眾拍下這個畫面，驚呼是不是有什麼東西，要墜落到台北市。民眾說：「火球掉下來那種感覺，有點怪怪的，因為天空出現那個比較莫名其妙，但是很漂亮啦。」、民眾說：「它很像一株火花，然後好像從外太空，或是說上面那個掉下來，就覺得怎麼了。」
+一束煙火從轎車射向高空，隨即車子冒出大量煙霧，接著伴隨火光，還有幾聲爆炸巨響，23日，墨西哥墨西哥城一處道路上，一輛裝載大批煙火，在送葬車隊中的黑色車輛，行進間時車內煙火突然爆炸。
 
-除了台北，在新北市也有民眾目擊，網友也紛紛猜測，是不是隕石或太空垃圾，還有人突發奇想，說是孫悟空要降落啦，但其實是，台北天文館研究組組長石中達說：「一般現在的一些噴射飛機，基本上它都是有雙引擎，那在雙引擎的過程中，它後面噴發出的氣體就會形成一個凝結尾，那這些冰晶會反射陽光，橘色比較偏多的時候，我們就會看起來就感覺，拖著一個橘色的尾巴。」
+有一名機車騎士，被爆炸威力震倒，腿部骨折，車上則有四男一女，24日其中一名21歲男子，全身90%灼傷傷勢嚴重宣告不治，另外兩名男子分別是80%65%燒傷。
 
-專家解釋，其實這是飛機的凝結尾，也就是俗稱的飛機雲，噴射引擎排出的水蒸氣，在高空低溫下凝結成冰晶雲，但為什麼會往下墜落呢？台北天文館研究組組長石中達說：「其實是一個視覺的錯覺，在假設飛機的航道，其實在我們的視線的一個離開的方向時，它其實它是在天空中，它是水平飛行的，但是我們視覺錯覺，我們就以為它會好像朝地面墜落。」
+還有一名懷孕的17歲少女，也在事故中嚴重燒傷，緊急進行剖腹產後，女嬰順利出生， Imagen Noticias 現場 說：「17歲少女母親，我剛才去看了我家小寶貝，他們已經把她身上的小管子拔掉了，她現在正在呼吸是自主呼吸的。」
 
-大家免驚免驚，這天空奇景，只是正常的大氣現象啦，也再次見證大自然奧妙。
+在墨西哥中部部分地區，喪禮上施放煙火是常見的習俗，墨西哥城民防官員表示，現場至少有多達50多枚大型爆竹，消防局局長佩雷斯科巴說：「所幸在這起事件中，車內運載的煙火並沒有全部爆炸，值得一提的是，這種運輸方式極為不妥，完全沒有任何安全防護措施。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113546.jpg&q=1"></div>
+市長洛薩諾表示，初步研判爆炸可能是菸蒂引燃，也有可能是車隊車輛相撞導致，事故詳細原因仍在調查中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112876.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2b%2F86%2F76%2F1c%2F2b86761c122157cb534ff5bbab5ac75b.webp&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112320.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611223104084.jpg&q=75"></div>
 
-標籤：下墜、奇景、火光、熱議
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611223104054.jpg"></div>
 
-
----
-### 總獎金2億元！　喬帥「六王大滿貫」首戰對決球王 - 運動
-
-*2026-12-29 13:15｜華視新聞網*
-
-總獎金2億元！ 喬帥「六王大滿貫」首戰對決球王
-
-冠軍總獎金高達2億台幣的網球表演賽六王大滿貫，喬科維奇直落二，擊敗現任世界球王茲維列夫首度打進決賽。而這場比賽的贏家，除了能夠獲得巨額獎金，還能抱走一把「純金」球拍。
-
-雙手一攤，笑著走進球場，傳奇天王一臉輕鬆自在，Novak Djokovic參加六王大滿貫賽，碰上世界球王Alexander Zverev。慢動作再看一次，喬帥從底線用正拍往上一挑，球越過Zverev的頭頂，精準落在線邊，替自己搶到破發點。
-
-首盤先拿下，第2盤開局，喬帥又從15比40落後，連拿4分破發。他全場沒讓現任球王拿到任何破發點，一路領先，主審說：「比賽結束，Djokovic勝。」6比3、6比4，連兩屆止步4強的喬帥，這回闖進決賽。
-
-而他的對手，是上演「黑馬逆襲」戲碼的Lorenzo Musetti，他其實是因為Alex de Minaur因傷退賽，才有機會遞補參加，接著第一場就先淘汰前球王Daniil Medvedev，4強再碰上新生代王者Carlos Alcaraz。
-
-Musetti以6比4、7比5爆冷勝出，和Djokovic預計台灣時間31日凌晨1點爭冠，贏家加上出場費，除了能帶走600萬美元，接近2億台幣，還能抱走一把「金光閃閃」，純金打造的「黃金球拍」，重量約4公斤，由十名工匠純手工製作，如果不計算收藏價格，單純以金價計算，可能超過1500萬台幣。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116982.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116983.jpg&q=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116969.jpg"></div>
-
-標籤：網球、大滿貫、喬帥
+標籤：車隊、煙火、爆炸、墨西哥城
 
 
 ---
-### 外送員送餐途中遭撞亡　母.弟做筆錄神情哀戚 - 社會
+### 赴司法院陳情　11起重大刑案家屬怒吼：殺人償命 - 政治
 
-*2026-12-29 12:25｜華視新聞網*
+*2026-12-29 13:30｜華視新聞網*
 
-外送員送餐途中遭撞亡 母.弟做筆錄神情哀戚
+赴司法院陳情 11起重大刑案家屬怒吼：殺人償命
 
-持續帶您追蹤這起嚴重的車禍，被撞身亡的是46歲的詹姓外送員，平常和媽媽及弟弟住在一起，主業就是外送。28日當天，準備從新店到木柵送餐，沒想到在路上遭遇橫禍。車禍當下一片凌亂，機車和外送箱分離，裡面還留著餐盒，卻再也送不到。車禍發生後，同一路段又接連發生2起事故，附近民眾說這裡車流量大、車速又快，發生事故時有所聞。
+11起重大刑案被害人家屬，今(29)日上午齊聚司法院，在民進黨立委王世堅陪同下遞交陳情書，從陸正撕票案、吳宅血案，到高雄師鐸獎女教師命案，家屬有人等了近40年，卻始終等不到正義伸張。如今林信吾殺警案二審改判無期徒刑，再度引爆死刑爭議，家屬也要求司法不能只看加害人的權益，更應正視被害者及家屬的傷痛。
 
-目擊民眾在地上CPR搶救，但最終仍然回天乏術，當時外送員準備從新北新店區，到台北木柵送餐，沒想到路上無端遭遇橫禍，戴著口罩，眼神流露滿滿哀傷，他們是詹姓外送員家屬，接到噩耗傷痛不已，在員警陪同下到派出所做筆錄。
+被害人家屬VS.立委(民)王世堅說：「殺人償命，天經地義。」齊聚在司法院前高喊口號，他們是11起重大刑案的被害人家屬，29日上午在民進黨立委王世堅的陪同下，要向司法院遞交陳情書，為逝去的至親討公道。
 
-根據了解，46歲的詹姓外送員，單身無子女，平常和媽媽以及弟弟住在一起，主業就是外送，當時出門送餐途中遭撞，目擊民眾連忙上前幫忙CPR，但最後仍傷重不治，機車幾乎成為廢鐵，車牌車殼都分家，外送箱裡面還有沒送達的餐點。
+吳宅血案被害人家屬吳先生說：「變成說是被害者是死刑啊，加害者沒有死刑啊，反正我殺人也不會死刑，反正我殺人，人權團體會幫我聲援啊，那我們被害者誰聲援。」
 
-木柵辛亥路口車流量不小，而車禍當晚接連發生3起車禍，附近民眾說：「這上面的紅燈只是個警示作用，往往這邊開車的，摩托車的看到紅燈警示，從來不停的，直接衝，所以往往這邊就造成很多的事故，交通意外，一年最少12次以上。」
+一句句控訴，道盡被害家屬多年來的無奈，有人等不到死刑執行，有人卻是等了又等，等來的卻是凶手逃過一死，這次出席被害人家屬，都深受家人逝去的痛苦。
 
-對此文山一分局澄清，木柵辛亥路口及木柵路一段，今年發生的事故，都比去年同期減少，29日上午肇事婦人，前往萬芳醫院複訊，表情懊悔又自責，這一場車禍，也造成了兩個家庭破碎。
+其中年代最久遠的，就是發生在1987年的陸正撕票案，至今已經過了39年，被判處死刑定讞的邱和順，等了15年遲遲沒有執行，高雄師鐸獎女教師命案，凶手劉志明歷經5次死刑判決，最後卻在更四審時逆轉改判無期徒刑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3e%2F73%2Fa6%2F7a%2F3e73a67a1fd8c8dc1fa36705145eb0a1.webp&q=1"></div>
+更有媒體報導有法官在法官內部的「法官論壇」發文，為何民眾都將矛頭指向不判死刑的法官，不譴責遲遲不執行死刑的法務部長，對死刑執行問題，法務部日前也說確認個案符合法定執行要件後，將依法執行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610073087278.jpg&q=75"></div>
+陪同陳情的王世堅替家屬抱不平，立委(民)王世堅說：「受害人就那麼微薄，不值得，他的生命只是用來證明凶手們，加害人他是可受教化，這公平嗎。」司法院刑事廳廳長許辰舟代表接下陳情書，如今11起重大刑案家屬站出來喊話，就盼司法機構別忘了被害人權益。
 
-標籤：車禍、遭撞、外送員
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115422.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd2%2F5d%2Fe7%2F37%2Fd25de73742b354a906e656c516cd71f7.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116986.jpg&q=75"></div>
+
+標籤：陳情、死刑、司法院、刑案
 
 
 ---
@@ -650,7 +532,7 @@ Musetti以6比4、7比5爆冷勝出，和Djokovic預計台灣時間31日凌晨1�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116861.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116862.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116862.jpg&q=1"></div>
 
 標籤：玻尿酸、醫美
 
@@ -672,39 +554,11 @@ Musetti以6比4、7比5爆冷勝出，和Djokovic預計台灣時間31日凌晨1�
 
 住宅處提醒，採紙本申請的民眾，請於受理期間填妥申請書及備妥相關文件，於上班時間親送至住宅處住宅服務科（台中市西屯區文心路二段588號行政1館），或以郵寄方式提出申請，申請日期以寄出時郵戳為憑。相關補貼資訊及申辦疑問，可洽諮詢服務專線04-2293-6001。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116957.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116957.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116956.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116956.jpg&q=75"></div>
 
 標籤：台中、補助、租金、育兒
-
-
----
-### 跨年天氣出爐！2波強冷氣團將接力報到　低溫下探12度、水氣偏多 - 氣象
-
-*2026-12-29 10:13｜華視新聞網*
-
-跨年天氣出爐！2波強冷氣團將接力報到 低溫下探12度、水氣偏多
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc8%2Fb0%2Ff2%2Fc5%2Fc8b0f2c5ded6fda7672542be71dcf179.webp&q=1"></div><p align="center"><em>示意圖／資料照</em></p>
-
-才剛送走聖誕節首波寒流，又要準備迎接冷氣團了！氣象專家賈新興指出，跨年期間整體天氣狀況尚可，但跨年後將有2波強冷氣團接力，預計1/1至3、1/5至7，北部低溫可下探12至13度，另外水氣也將會偏多。
-
-賈新興表示，今(29)日受水氣移入影響，台中以北及宜花有短暫雨、體感偏冷。後續天氣狀況，預估跨年當天大致尚可，但跨年結束後AO負相位將帶出2波較強大陸冷氣團，特別留意水氣與冷空氣逐步接棒。
-
-賈新興指出，元旦假期1/1，桃園以北及宜花東水氣較多、有短暫雨；1/1至3受較強大陸冷氣團影響，迎風面有短暫雨，1/3傍晚起逐步轉穩；1/5至7再受另一波較強大陸冷氣團影響，迎風面水氣偏多。
-
-針對氣溫走勢，賈新興也說明，包含台北今日低溫15.8°C，12/31前後約16–24°C；1/1至3約12–17°C，1/5至7接近 12–13°C；彰化12/29–31早晚約16°C、白天約24°C上下，早晚溫差明顯；宜蘭12/29至31約16–25°C，1/1至3隨冷氣團南下，務必加強保暖。
-
-賈新興也透露，若計畫前往日韓或歐洲跨年，留意12/31–1/1韓國濟州島、漢拿山、首爾有機會降雪；日本北海道及日本海側留意大雪，務必提前確認航班與陸路交通；北歐、英國、法國、荷蘭、比利時、德國、瑞士、奧地利山區也有機會迎來白色跨年。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F01%2F18%2F80%2F9b%2F0118809b851f6f9f44f1352f779e75b6.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116891.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116887.jpg&q=75"></div>
-
-標籤：元旦、跨年、天氣、冷氣團、氣象、假期
 
 
 ---
@@ -756,7 +610,7 @@ Musetti以6比4、7比5爆冷勝出，和Djokovic預計台灣時間31日凌晨1�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0d%2F16%2F50%2F15%2F0d165015a7b5f8be0e8ed7069fc02556.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0d%2F16%2F50%2F15%2F0d165015a7b5f8be0e8ed7069fc02556.webp&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -840,6 +694,32 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 
 ---
+### 美國晶片管制法案將生效上路！　龔明鑫：對台灣影響是中性的、訂單不減 - 政治
+
+*2026-12-29 10:53｜華視新聞網*
+
+美國晶片管制法案將生效上路！ 龔明鑫：對台灣影響是中性的、訂單不減
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F51%2Ff2%2F3d%2Fb9%2F51f23db9ef702d9e7220729b37586b51.webp&q=75"></div><p align="center"><em>圖/資料照</em></p>
+
+美國參眾兩院日前通過《2026年出口管制現代化法案》，儘管美國總統川普表明不會簽署，但該法案即使沒有總統簽署也會在10天後自動生效。而川普稱該法案沒有必要，還說台灣就是中國、晶片在中國生產。對此，經濟部長龔明鑫今（29）日接受媒體人黃暐瀚專訪時表示，法案對台灣產業的影響屬於中性，主要在於強化違規轉運查核，雖然將增加業者的查證責任及行政成本，但AI發展已是不可逆的趨勢，預期相關訂單仍會持續。
+
+龔明鑫表示，該議題可分為兩部分。一是加強違規轉運查核與銷售空間，他指出，過去H200曾有部分豁免但中國並未購買，H200以上原則上不得販售，如今不僅加強管制，也涉及讓晶片加入定位等做法；二是行政部門在法規下的裁量與執行空間，包括可銷售至中國或特殊國家的晶片範圍，而台美針對違規轉運一直有固定與不固定的溝通機制並分享資訊，部分案件已由台美聯手查獲並由檢調偵辦，台灣對合規與查緝態度相當積極。
+
+至於外界擔憂晶片出口管制法案上路，可能會迫使台灣業者都去美國設廠。龔明鑫認為，兩者並無直接因果關係。台積電等業者赴美投資，主要是考量客戶需求及訂單，加上在美承接的訂單價格相對較高，企業必須審慎評估投資效益，確保能夠獲利並符合股東利益，否則不僅難以推動，甚至可能面臨股東提告背信的風險。
+
+談及法案對台灣產業的實質影響，龔明鑫表示，法案對於台灣的影響是中性的，並解釋過去少數違規轉運案件多是透過東南亞等第三地轉手，新制上路後，業者不僅須取得下游客戶的承諾，也必須進一步確認產品最終流向，從事前核准延伸至事後查證，相關責任及查核程序確實將有所增加。不過，AI趨勢不變，預期市場需求及訂單仍會延續。
+
+此外，針對川普日前聲稱幾乎所有晶片都在「中國（台灣）」製造，此說法是否會讓國際誤解晶片是「中國製造」。龔明鑫指出，如今台灣的國際能見度已大幅提升，台灣就是台灣，沒有人會把Taiwan跟Thailand（泰國）混淆，也沒有會誤解台灣是屬於中國的，大家都知道台灣是一個主權獨立的國家，因為這幾年台灣在供應鏈扮演重要的角色大家已經非常清楚、認識台灣。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F97%2F17%2F7d%2F4d%2F97177d4d1184e798e8d49e0a7aaf3958.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114777.jpg&q=75"></div>
+
+標籤：美國、台積電、晶片、龔明鑫、AI、川普、晶片管制法案
+
+
+---
 ### 藍委籲普發石油津貼1萬　主計長：油價凍漲優先 - 綜合
 
 *2026-04-14 08:45｜華視新聞網*
@@ -870,8 +750,8 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116613.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116997.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116621.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116995.jpg&q=1"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

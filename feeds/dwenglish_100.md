@@ -38,11 +38,11 @@ Donald Trump's airstrikes on Cuba have drawn international condemnation and thre
 
 
 ---
-### Four Hills Tournament: Women jump for the first time
+### Women finally compete at Four Hills ski jumping tournament
 
 *2026-12-28 15:25*
 
-​​​​​​​The 75th edition of the Four Hills Tournament is the first to feature women competing parallel to the men. However, the prize money they are being offered is a fraction of what the men stand to earn.
+​​​​​​​The 75th edition of the Four Hills Tournament is the first to feature women competing parallel to the men. The prize money they are being offered is a fraction of what the men stand to earn.
 
 標籤：Sports
 

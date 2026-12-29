@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cn.yna.co.kr/news</id>
   <title>韓聯社中文網 Yonhap News（韓國國家通訊社）</title>
-  <updated>2026-12-29T13:30:14+09:00</updated>
+  <updated>2026-12-29T14:20:39+09:00</updated>
   <author>
     <name>韓聯社中文網 Yonhap News（韓國國家通訊社）</name>
   </author>
@@ -10,6 +10,29 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcn.yna.co.kr.ico</icon>
   <subtitle>韓聯社中文網 Yonhap News（韓國國家通訊社） 自動轉載 ─ 授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有</subtitle>
+  <entry>
+    <id>https://cn.yna.co.kr/view/ACK20261229002200881</id>
+    <title>韩政府：将与美方协商签署涉军用核材料协议</title>
+    <updated>2026-12-29T14:20:39+09:00</updated>
+    <author>
+      <name>全寅庆</name>
+    </author>
+    <content type="html"><![CDATA[<p>韩联社首尔12月29日电 韩国政府29日表示，将与美方就尽早签署关于韩方出于军事目的使用核燃料的协议进行磋商。
+</p>
+<p>国防部一名负责人当天会见媒体记者时作如上表述。该负责人称，韩方需将核燃料用于核动力潜艇这一军事装备，因此韩美需要就此另行签署协议。外交部一名官员也表示，需与美方就协议框架进行协商，韩方正要求美方尽快进行相关协商。
+</p>
+<p>政府提出采用浓度低于20%的低浓缩铀作为核动力潜艇燃料。韩美此前签署的《关于民用原子能的韩美政府间合作协定》(简称《韩美原子能协定》）只规定民用燃料相关内容。若要出于军事目的使用核燃料，韩方需与美方另行签署协议。
+</p>
+<p>据悉，韩美已就另行签署相关协议形成了共识。政府初步计划，在国内自主研制核反应堆，从美方仅获得铀锭，并自主研制燃料棒。国防部负责人表示，韩方将获得的燃料形态从技术上不宜用于研发武器，美方也已十分清楚韩方并无将燃料用于研发核武器的意图。（完）
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F05%2F26%2FPYH2026052614110001300_P4.jpg&q=75"/>
+</p>
+<p>资料图片：5月26日，在庆尚南道昌原市，韩国总统李在明出席未来国防战略委员会第一次会议，并听取有关核动力潜艇研发计划的报告。 韩联社
+</p>]]></content>
+    <link href="https://cn.yna.co.kr/view/ACK20261229002200881"/>
+    <summary>韩联社首尔12月29日电 韩国政府29日表示，将与美方就尽早签署关于韩方出于军事目的使用核燃料的协议进行磋商。国防部一名负责人当天会见媒体记者时作如上表述。该负责人称，韩方需将核燃...</summary>
+    <published>2026-12-29T14:20:39+09:00</published>
+  </entry>
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261229002100881</id>
     <title>韩航司PARATA邀请中国旅行社代表来韩考察交流</title>
@@ -450,22 +473,9 @@
     <published>2026-12-28T15:33:21+09:00</published>
   </entry>
   <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261228001900881</id>
-    <title>股市收盘：KOSPI▼107.34</title>
-    <updated>2026-12-28T06:33:02+00:00</updated>
-    <author>
-      <name>中文新闻组</name>
-    </author>
-    <content type="html"><![CDATA[<p>KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
-</p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261228001900881"/>
-    <summary>KOSPI收盘报5139.09点，较前一交易日下跌107.34点。</summary>
-    <published>2026-12-28T15:33:02+09:00</published>
-  </entry>
-  <entry>
     <id>https://cn.yna.co.kr/view/ACK20261228001500881?section=politics/index</id>
     <title>韩总统府：将严肃应对涉总统与记者座谈不实信息</title>
-    <updated>2026-12-29T05:09:36.123131+00:00</updated>
+    <updated>2026-12-29T05:54:12.620696+00:00</updated>
     <author>
       <name>尹洪京</name>
     </author>
@@ -478,18 +488,6 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122002440088100_P4.jpg&q=70"/>
 </p>
 <p>资料图片：当地时间12月19日，在美国佛罗里达州瓦科达哈契湿地公园，韩国总统李在明与随行记者团座谈。 韩联社
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910470088100_P2.jpg&q=75"/>
-</p>
-<p align="center"><em>汉拿雪山</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905420088100_P2.jpg&q=75"/>
-</p>
-<p align="center"><em>今年末次国务会议</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910330088100_P2.jpg&q=75"/>
-</p>
-<p align="center"><em>行政安全部长官韩俊镐</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261228001500881?section=politics/index"/>
     <summary>韩联社首尔12月28日电 韩国总统府青瓦台28日表示，围绕总统李在明与访美随行记者团座谈的‌不实言论正在传播‌，青瓦台对散布此类虚假信息的行为予以严正警告‌。‌若类似情况继续发生，...</summary>
@@ -498,7 +496,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261228001400881?section=politics/index</id>
     <title>李在明向外长等新任部长颁发任命书</title>
-    <updated>2026-12-28T05:49:26+00:00</updated>
+    <updated>2026-12-29T05:54:12.620696+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -515,6 +513,18 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122806350001300_P4.jpg&q=75"/>
 </p>
 <p>12月28日，在青瓦台，韩国总统李在明（左）向国情院院长康锦实颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910470088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>汉拿雪山</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905420088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>今年末次国务会议</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910330088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>行政安全部长官韩俊镐</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261228001400881?section=politics/index"/>
     <summary>韩联社首尔12月28日电 韩国总统李在明28日在总统府青瓦台向新任国务委员及情报机构负责人颁发任命书。李在明当天向行政安全部长官韩俊镐、外交部长官任雄淳、统一部长官洪翼杓、文化体育...</summary>
@@ -623,7 +633,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224003600881?section=politics/index</id>
     <title>李在明召开对美事宜会议 或商讨李特会后续措施</title>
-    <updated>2026-12-28T14:09:09.938770+00:00</updated>
+    <updated>2026-12-29T05:54:12.620696+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -772,32 +782,9 @@
     <published>2026-12-23T11:00:10+09:00</published>
   </entry>
   <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261222003500881?section=politics/index</id>
-    <title>韩国国会向宪院提交最高院长弹劾案举证计划</title>
-    <updated>2026-12-28T14:09:09.938770+00:00</updated>
-    <author>
-      <name>全寅庆</name>
-    </author>
-    <content type="html"><![CDATA[<p>韩联社首尔12月22日电 韩国国会弹劾检控团22日就大法院（最高法院）院长曹喜大弹劾案向宪法裁判所（宪法法院）提交举证计划书及证据清单，表明将申请把多名大法院法官们列为证人。
-</p>
-<p>宪法法院16日要求控辩双方提交相关材料，时限截至22日。据了解，国会弹劾检控团将多名现任大法院法官列为证人申请对象。检控团认为，为查清案件事实，需对曾在“12·3”紧急戒严实施当时出席大法院干部会议的法官，或参与前国务总理韩悳洙涉内乱案抗诉审理的法官进行询问。
-</p>
-<p>曹喜大代理律师团也于当天提交举证计划书 ，主张不应将大法院法官及大法院审判研究员列为证人。律师团指出，就大法院会议、审判及其准备过程进行询问，本身就直接违反《宪法》第101条第1款等有关司法权独立、审判独立和法官身份保障的规定，宪院不应采纳相关证人申请。
-</p>
-<p>宪院庭前会议定于本月29日举行，届时控辩双方恐将围绕证人选择问题针锋相对。（完）
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216150001300_P4.jpg&q=75"/>
-</p>
-<p>12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
-</p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261222003500881?section=politics/index"/>
-    <summary>韩联社首尔12月22日电 韩国国会弹劾检控团22日就大法院（最高法院）院长曹喜大弹劾案向宪法裁判所（宪法法院）提交举证计划书及证据清单，表明将申请把多名大法院法官们列为证人。宪法法...</summary>
-    <published>2026-12-22T19:37:54+09:00</published>
-  </entry>
-  <entry>
     <id>https://cn.yna.co.kr/view/ACK20261228000200881?section=nk/index</id>
     <title>金正恩连续两年出席朝鲜宪法节纪念活动</title>
-    <updated>2026-12-29T05:09:36.123131+00:00</updated>
+    <updated>2026-12-29T05:54:12.620696+00:00</updated>
     <author>
       <name>尹洪京</name>
     </author>
@@ -812,18 +799,6 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122800280004200_P4.jpg&q=75"/>
 </p>
 <p>据朝中社12月28日报道，纪念朝鲜民主主义人民共和国宪法节升国旗仪式暨中央宣誓大会前一日在平壤议事堂举行，国务委员会委员长金正恩出席。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910470088100_P2.jpg&q=75"/>
-</p>
-<p align="center"><em>汉拿雪山</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905420088100_P2.jpg&q=75"/>
-</p>
-<p align="center"><em>今年末次国务会议</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910330088100_P2.jpg&q=75"/>
-</p>
-<p align="center"><em>行政安全部长官韩俊镐</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261228000200881?section=nk/index"/>
     <summary>韩联社首尔12月28日电 朝鲜国务委员会委员长金正恩连续两年出席宪法节（12月27日）纪念活动，表明维护宪法的决心。据朝中社28日报道，金正恩前一日在平壤议事堂出席“纪念朝鲜民主主...</summary>
@@ -832,7 +807,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261227000200881?section=nk/index</id>
     <title>朝媒在金正日纪录片中删除“统一”表述</title>
-    <updated>2026-12-28T11:21:49.269596+00:00</updated>
+    <updated>2026-12-29T05:54:12.620696+00:00</updated>
     <author>
       <name>尹洪京</name>
     </author>
@@ -851,6 +826,18 @@
 <p>图为朝媒近期播放的金正日纪录片中出现的《劳动新闻》版面对“南朝鲜““韩朝”等表述进行马赛克处理。 朝鲜央视画面截图（图片仅限韩国国内使用，严禁转载复制）
 </p>
 <p>分析认为，此举主要反映了朝鲜摒弃统一路线，将韩朝关系定性为“敌对的两个国家”关系的政策基调。朝鲜国务委员会委员长金正恩于2023年底宣布“朝韩是正在交战的两个国家”后，朝鲜在宪法和党章党规中都删除“统一”“民族团结”“南朝鲜”相关内容。本月17日，金正恩为金正日去世15周年中央追悼大会上致掉词时也未提及“韩朝统一”。（完）
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910470088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>汉拿雪山</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905420088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>今年末次国务会议</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910330088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>行政安全部长官韩俊镐</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261227000200881?section=nk/index"/>
     <summary>韩联社首尔12月27日电 朝鲜媒体按照“韩朝敌对的两个国家”路线，删除已故最高领导人金正日纪录片中涉及“祖国统一”的表述，以及韩国、韩半岛相关镜头。据记者27日获悉，朝鲜中央电视台...</summary>
@@ -859,7 +846,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261222001700881?section=nk/index</id>
     <title>朝鲜去年经济增速保三 韩朝GDP相差56倍</title>
-    <updated>2026-12-29T05:09:36.123131+00:00</updated>
+    <updated>2026-12-29T05:54:12.620696+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -878,18 +865,6 @@
 <p>粮食产量同比增长2.3%，为489万吨，较韩国多出75万吨。其中大米产量同比增长4.5%，达225万吨，为韩国的63.5%水平。
 </p>
 <p>人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910470088100_P2.jpg&q=75"/>
-</p>
-<p align="center"><em>汉拿雪山</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910330088100_P2.jpg&q=75"/>
-</p>
-<p align="center"><em>行政安全部长官韩俊镐</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905420088100_P2.jpg&q=75"/>
-</p>
-<p align="center"><em>今年末次国务会议</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261222001700881?section=nk/index"/>
     <summary>韩联社世宗12月22日电 据韩国国家数据处22日发布的“2026年朝鲜主要统计指标”资料，朝鲜2025年经济增长率连续第三年保持在3%以上，人均国民总收入（GNI）增速达9%，但韩...</summary>
@@ -913,6 +888,19 @@
     <published>2026-12-23T21:13:37+09:00</published>
   </entry>
   <entry>
+    <id>https://cn.yna.co.kr/view/ACK20261228001900881?section=economy/index</id>
+    <title>股市收盘：KOSPI▼107.34</title>
+    <updated>2026-12-28T15:33:02+09:00</updated>
+    <author>
+      <name>中文新闻组</name>
+    </author>
+    <content type="html"><![CDATA[<p>KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
+</p>]]></content>
+    <link href="https://cn.yna.co.kr/view/ACK20261228001900881?section=economy/index"/>
+    <summary>KOSPI收盘报5139.09点，较前一交易日下跌107.34点。</summary>
+    <published>2026-12-28T15:33:02+09:00</published>
+  </entry>
+  <entry>
     <id>https://cn.yna.co.kr/view/ACK20261228001800881?section=economy/index</id>
     <title>15：30外汇汇率：1美元=1335.8韩元</title>
     <updated>2026-12-28T06:31:55+00:00</updated>
@@ -928,7 +916,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261228000500881?section=economy/index</id>
     <title>股市开盘：KOSPI▼73.23</title>
-    <updated>2026-12-28T00:01:29+00:00</updated>
+    <updated>2026-12-29T05:54:12.620696+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
@@ -941,7 +929,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261228000400881?section=economy/index</id>
     <title>股市开盘：KOSDAQ▼6.82</title>
-    <updated>2026-12-28T00:01:17+00:00</updated>
+    <updated>2026-12-29T05:54:12.620696+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
@@ -1003,7 +991,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224002300881?section=economy/index</id>
     <title>股市收盘:KOSDAQ▼3.30</title>
-    <updated>2026-12-28T08:52:46.526063+00:00</updated>
+    <updated>2026-12-29T05:54:12.620696+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
@@ -1016,7 +1004,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224002200881?section=economy/index</id>
     <title>股市收盘:KOSPI▲22.99</title>
-    <updated>2026-12-28T08:52:46.526063+00:00</updated>
+    <updated>2026-12-29T05:54:12.620696+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
@@ -1061,24 +1049,11 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224000500881?section=economy/index</id>
     <title>股市开盘:KOSPI▲69.88</title>
-    <updated>2026-12-28T08:52:46.526063+00:00</updated>
+    <updated>2026-12-29T05:54:12.620696+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSPI开盘报5293.32点，较前一交易日上升69.88点。
-</p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261224000500881?section=economy/index"/>
-    <summary>KOSPI开盘报5293.32点，较前一交易日上升69.88点。</summary>
-    <published>2026-12-24T09:01:26+09:00</published>
-  </entry>
-  <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261224000400881?section=economy/index</id>
-    <title>股市开盘:KOSDAQ▲6.03</title>
-    <updated>2026-12-29T05:09:36.123131+00:00</updated>
-    <author>
-      <name>中文新闻组</name>
-    </author>
-    <content type="html"><![CDATA[<p>KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 </p>
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910470088100_P2.jpg&q=75"/>
 </p>
@@ -1091,6 +1066,19 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122910330088100_P2.jpg&q=75"/>
 </p>
 <p align="center"><em>行政安全部长官韩俊镐</em>
+</p>]]></content>
+    <link href="https://cn.yna.co.kr/view/ACK20261224000500881?section=economy/index"/>
+    <summary>KOSPI开盘报5293.32点，较前一交易日上升69.88点。</summary>
+    <published>2026-12-24T09:01:26+09:00</published>
+  </entry>
+  <entry>
+    <id>https://cn.yna.co.kr/view/ACK20261224000400881?section=economy/index</id>
+    <title>股市开盘:KOSDAQ▲6.03</title>
+    <updated>2026-12-29T05:54:12.620696+00:00</updated>
+    <author>
+      <name>中文新闻组</name>
+    </author>
+    <content type="html"><![CDATA[<p>KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261224000400881?section=economy/index"/>
     <summary>KOSDAQ开盘报746.56点，较前一交易日上升6.03点。</summary>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T04:56:34+00:00</updated>
+  <updated>2026-12-29T05:48:49+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,14 +11,14 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o</id>
-    <title>'It's bombs, not thunder': Cubans at home and abroad react</title>
-    <updated>2026-12-28T20:14:24+00:00</updated>
-    <content type="html"><![CDATA[<p>The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.
+    <id>https://www.bbc.co.uk/news/articles/c6d99q3lgje4o</id>
+    <title>Trump said Cuba's drones and weapons were a threat - what do analysts believe?</title>
+    <updated>2026-12-29T02:49:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o"/>
-    <summary>The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.</summary>
-    <published>2026-12-28T20:14:24+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6d99q3lgje4o"/>
+    <summary>Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.</summary>
+    <published>2026-12-29T02:49:28+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/c6n88rgk1e30o</id>
@@ -29,6 +29,16 @@
     <link href="https://www.bbc.co.uk/news/videos/c6n88rgk1e30o"/>
     <summary>The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.</summary>
     <published>2026-12-29T01:01:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c64gg5nzdd15o</id>
+    <title>Small boat arrivals fell in 2026 - what might be behind the drop?</title>
+    <updated>2026-12-29T05:48:49+00:00</updated>
+    <content type="html"><![CDATA[<p>The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c64gg5nzdd15o"/>
+    <summary>The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".</summary>
+    <published>2026-12-29T05:48:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9m223jg817po</id>
@@ -61,24 +71,14 @@
     <published>2026-12-29T03:21:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o</id>
-    <title>British couple in Iran sign letter appealing for help</title>
-    <updated>2026-12-28T18:24:06+00:00</updated>
-    <content type="html"><![CDATA[<p>The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.
+    <id>https://www.bbc.co.uk/news/articles/cqkggny12j9ro</id>
+    <title>UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict</title>
+    <updated>2026-12-29T05:11:42+00:00</updated>
+    <content type="html"><![CDATA[<p>UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o"/>
-    <summary>The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.</summary>
-    <published>2026-12-28T18:24:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c65yyv74y2vqo</id>
-    <title>Sir Tony Robinson to join EastEnders for special appearance</title>
-    <updated>2026-12-28T20:00:02+00:00</updated>
-    <content type="html"><![CDATA[<p>The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c65yyv74y2vqo"/>
-    <summary>The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.</summary>
-    <published>2026-12-28T20:00:02+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqkggny12j9ro"/>
+    <summary>UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.</summary>
+    <published>2026-12-29T05:11:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c68jj8vmkvpko</id>
@@ -91,24 +91,24 @@
     <published>2026-12-29T00:02:30+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo</id>
-    <title>'Fireball' meteor shower to end the year and start 2027</title>
-    <updated>2026-12-28T14:16:14+00:00</updated>
-    <content type="html"><![CDATA[<p>The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.
+    <id>https://www.bbc.co.uk/news/articles/c65yyv74y2vqo</id>
+    <title>Sir Tony Robinson to join EastEnders for special appearance</title>
+    <updated>2026-12-28T20:00:02+00:00</updated>
+    <content type="html"><![CDATA[<p>The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo"/>
-    <summary>The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.</summary>
-    <published>2026-12-28T14:16:14+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c65yyv74y2vqo"/>
+    <summary>The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.</summary>
+    <published>2026-12-28T20:00:02+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o</id>
-    <title>Brilliant Bedingham leaves England needing history</title>
-    <updated>2026-12-28T16:06:35+00:00</updated>
-    <content type="html"><![CDATA[<p>England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.
+    <id>https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o</id>
+    <title>British couple in Iran sign letter appealing for help</title>
+    <updated>2026-12-28T18:24:06+00:00</updated>
+    <content type="html"><![CDATA[<p>The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o"/>
-    <summary>England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.</summary>
-    <published>2026-12-28T16:06:35+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o"/>
+    <summary>The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.</summary>
+    <published>2026-12-28T18:24:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck0jxxxdny65o</id>
@@ -121,14 +121,14 @@
     <published>2026-12-28T21:34:38+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6d99q3lgje4o</id>
-    <title>Trump said Cuba's drones and weapons were a threat - what do analysts believe?</title>
-    <updated>2026-12-29T02:49:28+00:00</updated>
-    <content type="html"><![CDATA[<p>Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
+    <id>https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o</id>
+    <title>'It's bombs, not thunder': Cubans at home and abroad react</title>
+    <updated>2026-12-28T20:14:24+00:00</updated>
+    <content type="html"><![CDATA[<p>The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6d99q3lgje4o"/>
-    <summary>Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.</summary>
-    <published>2026-12-29T02:49:28+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o"/>
+    <summary>The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.</summary>
+    <published>2026-12-28T20:14:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3lyyerrvewqo</id>
@@ -143,12 +143,22 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo</id>
     <title>What we know so far about US attack on Cuba</title>
-    <updated>2026-12-29T02:58:07+00:00</updated>
+    <updated>2026-12-29T05:18:53+00:00</updated>
     <content type="html"><![CDATA[<p>Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"/>
     <summary>Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.</summary>
-    <published>2026-12-29T02:58:07+00:00</published>
+    <published>2026-12-29T05:18:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwe99ne5gngdo</id>
+    <title>Democrats push war powers measure after Trump's strikes on Cuba</title>
+    <updated>2026-12-29T01:41:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwe99ne5gngdo"/>
+    <summary>Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.</summary>
+    <published>2026-12-29T01:41:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1wweylqrpvo</id>
@@ -211,6 +221,16 @@
     <published>2026-12-29T03:46:53+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo</id>
+    <title>'Fireball' meteor shower to end the year and start 2027</title>
+    <updated>2026-12-28T14:16:14+00:00</updated>
+    <content type="html"><![CDATA[<p>The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo"/>
+    <summary>The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.</summary>
+    <published>2026-12-28T14:16:14+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o</id>
     <title>Hibs hit with double stand closure over pyro displays</title>
     <updated>2026-12-28T15:30:19+00:00</updated>
@@ -249,16 +269,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6kgg0r1gg5vo"/>
     <summary>Dare To closed down in January 2026 after safety concerns were aired to Bristol City Council.</summary>
     <published>2026-12-28T19:53:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o</id>
-    <title>Jake Paul considering retirement after knockout defeat on Christmas Eve</title>
-    <updated>2026-12-28T16:05:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o"/>
-    <summary>Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.</summary>
-    <published>2026-12-28T16:05:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>

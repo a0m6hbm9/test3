@@ -1,3 +1,27 @@
+### StanChart restores online services after latest outage
+
+*2026-12-29 13:20*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883239_1_20261229125931.jpg&q=75"></div>
+
+Standard Chartered says investigations so far have found the outage is not cybersecurity-related. File photo: Reuters
+
+Standard Chartered said on Tuesday it had restored online and mobile banking services across impacted markets on Monday night after technical difficulties disrupted access to its digital services in Hong Kong, other parts of Asia as well as Africa. The London-based lender said its investigations so far had found the issue was not cybersecurity-related. "Protecting our clients and maintaining the resilience of our banking services remain our priorities," the bank said in an emailed statement, adding that it apologised for the inconvenience caused and thanked clients for their patience. The outage was the lender's second disruption to online and mobile banking services this month. Cyber incidents and precautionary service curbs have disrupted parts of Asia's financial sector during the year-end holiday period, raising concerns over digital banking resilience and fraud. On Monday, Standard Chartered had said on its Malaysia Facebook page that it was experiencing service disruptions, with online and mobile banking unavailable. In Hong Kong, the bank said several affected banking services had been restored after technical issues disrupted access to some online and mobile banking services earlier in the day. The lender also said on its Singapore Facebook page that digital banking services had been restored across all channels in the Southeast Asian market, while confirming on X that online and mobile banking services had also resumed in Kenya. Singapore's central bank, the Monetary Authority of Singapore (MAS), said Standard Chartered Bank (Singapore) Ltd, or SCBSL, informed it on the afternoon of Monday of a disruption to its digital banking services. The authority noted that the bank had said the disruption was not cybersecurity-related and was unrelated to incidents the lender experienced in early December. The affected services have been restored, it added. "MAS is engaging SCBSL closely to establish the root causes and facts surrounding the service disruptions and the actions taken by the bank," an MAS spokesperson said. The bank temporarily suspended online and mobile banking services across several markets in Asia and Africa this month as a precaution while introducing additional security measures. (Reuters)
+
+
+---
+### Wang Yi says Xi-Trump summits mark historic year
+
+*2026-12-29 13:14｜Robert Yeap*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883236_1_20261229123557.jpg&q=75"></div>
+
+Wang Yi addresses the Symposium on the International Situation and China's Foreign Relations in Beijing. Photo: Reuters
+
+Foreign Minister Wang Yi hailed on Tuesday a historic year in relations with the United States, even as he slammed Washington's strike on Cuba and Beijing weighs a response to looming chip export curbs. "This year stands as a historic and landmark period in the history of China-US relations," he said in a year-end speech in Beijing on foreign policy that references four summits between President Xi Jinping and his US counterpart Donald Trump. "From Beijing to Washington, and from Shenzhen to Miami, the two heads of state paid state visits to each other's countries and attended key bilateral meetings within the span of just six months, setting a new precedent for high-level engagement." The world's two largest economies have for over a year navigated a shaky truce to a trade war started by Trump after the beginning of his second term in January 2025. Last week, that arrangement was extended by six months until July 10, allowing further time for negotiations. However, Wang reiterated China's criticism of the US strike on Cuba. And Trump said on Sunday he would allow tough new curbs on chip exports to become law, despite reservations about the bill he called "misguided". China has repeatedly threatened "countermeasures" in response to the legislation, which was approved by US lawmakers in the wake of the Nvidia scandal. Wang also weighed in on Beijing's relationship with the European Union, which has been strained this year by several economic trade issues. "China and Europe have maintained close high-level exchanges, upheld the principles of multilateralism, reaffirmed their partnership, and committed to resolving economic and trade differences through dialogue and negotiation," he said. (AFP)
+
+
+---
 ### 'New Kowloon waterfront walkway to improve over time'
 
 *2026-12-29 12:57*
@@ -1205,27 +1229,3 @@ US President Donald Trump said he would decide in the "next couple of weeks" whe
 South Korean President Lee Jae-myung has ordered an all-out response. File photo: Reuters
 
 Strong winds and high waves hampered South Korea's efforts to contain an oil spill on Friday after two tankers collided off its southwest coast, leaving authorities unable to determine how much oil had leaked. The collision, which happened at 4.20am, tore a 3.5-metre by 2.5-metre hole in a 7,333-tonne oil products tanker, which will be difficult to plug immediately, the coast guard said. The ruptured tank held an estimated 648,000 litres of bunker C, a heavy fuel oil. A thin slick has formed near the collision site off Jindo county in the southwest of the Korean peninsula, Yonhap news agency said. More than 20 vessels and two aircraft were responding as winds reached 16 metres per second and waves rose as high as three metres, Yonhap said. South Korean President Lee Jae-myung ordered officials to mobilise all available resources, protect response crews and alert fishermen. No casualties were reported among the 35 crew aboard the products tanker and the other vessel, a chemical tanker. (Reuters)
-
-
----
-### About 2,000 tour groups heading out for Christmas
-
-*2026-12-25 12:17*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882811_1_20261226152839.jpg&q=75"></div>
-
-Large crowds pack West Kowloon High-Speed Rail Station as people head north for Christmas. Photo: RTHK
-
-The number of outbound tour groups has dropped this festive season, travel industry representatives said on Friday, citing the shorter Christmas break, a rise in independent travellers, and a sluggish economic environment. One of the representatives, Outbound Tour Operators Association chairman Chan Chi-wah, said the groups numbered about 2,000 this year for the Christmas and New Year period, a drop of around 30 percent from last year. “The main reasons are that there aren’t enough days off for the holidays and the economic environment isn’t doing so well, so they have an impact on the number of travellers,” he said. “This year, most tour groups are for three days, whereas in previous years there were more four- or five-day tours.” Chan said most of these were study tours or short-haul trips within the Greater Bay Area that relied on high-speed rail services, with popular destinations including Jiangmen, Zhongshan and Shunde. Discounts of around 10 percent were offered on some short-haul tours to attract travellers, he added. Another representative, Hong Kong Tourism Association executive director Timothy Chui, said around 1,000 tour groups would be headed the other way over the Christmas and New Year holiday period. He added that 380,000 visitors arrived on Christmas Eve alone. Many families among the independent travellers journeying to the mainland brought their children along. One child said his parents were taking him skiing in Guangzhou while another kid is visiting his grandfather in Zhongshan. "My Christmas wish is not needing to do homework," he said. Another child said their family plans to visit the Shenzhen Science and Technology Museum, adding that he also wants to take Christmas photos with Santa Claus.
-
-
----
-### Mainland, Tokyo slip amid break for other markets
-
-*2026-12-25 12:11*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882813_1_20261225104237.jpg&q=75"></div>
-
-The Shanghai Composite Index opened down almost six points, or 0.16 percent, at 3,577 on Friday. File photo: RTHK
-
-Mainland stocks opened lower on Friday in a mostly closed Asian market, with the benchmark Shanghai Composite Index down almost six points, or 0.16 per cent, to 3,577. The Shenzhen Component Index fell 30 points, or 0.29 percent, to 10,447, while the ChiNext fell 12 points, or 0.54 percent, to 2,226. The Star Composite Index, which reflects the performance of stocks on China's sci-tech innovation board, opened almost 10 points, or 0.68 percent, lower at 1,449, while the Star50 Index was 12 points, or 1.02 percent, down at 1,250. In Tokyo, the Nikkei opened down 122 points, or 0.2 percent, at 60,493 as tech stocks declined, tracking moves in US chip stocks overnight. The broader Topix inched up four points to 3,929. The Nikkei fell 266 points at one point before lunch. (Agencies)

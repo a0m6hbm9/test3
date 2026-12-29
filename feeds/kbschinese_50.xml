@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://world.kbs.co.kr/chinese/index.htm</id>
   <title>KBS World 韓國廣播公司中文新聞</title>
-  <updated>2026-12-29T11:46:35+00:00</updated>
+  <updated>2026-12-29T13:50:20+00:00</updated>
   <author>
     <name>KBS World 韓國廣播公司中文新聞</name>
   </author>
@@ -10,6 +10,36 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fworld.kbs.co.kr.ico</icon>
   <subtitle>KBS World 韓國廣播公司中文新聞 自動轉載 ─ 授權：版權屬韓國廣播公司（KBS）及公眾</subtitle>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91692]]></id>
+    <title>韩济州航空空难两周年 遇难者家属举行悼念仪式</title>
+    <updated>2026-12-29T13:50:20+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：在12·29务安机场济州航空空难发生两周年之际，缅怀遇难者的悼念仪式29日在务安机场。 12·29务安机场济州航空客机空难遗属协议会和市民对策委员会于上午9时3分（空难发生的时间）在务安机场客运航站楼二楼举行了悼念仪式。 遗属协议会表示，空难发生两年 ...
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91692"/>
+    <summary>韩国国际广播电台报道：在12·29务安机场济州航空空难发生两周年之际，缅怀遇难者的悼念仪式29日在务安机场。 12·29务安机场济州航空客机空难遗属协议会和市民对策委员会于上午9时3分（空难发生的时间）在务安机场客运航站楼二楼举行了悼念仪式。 遗属协议会表示，空难发生两年 ...</summary>
+    <published>2026-12-29T13:50:20+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91691]]></id>
+    <title>韩国国会举行今年最后一次全体会议 审议“日落法案”和《派遣延长动议案》</title>
+    <updated>2026-12-29T13:29:22+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国国会29日召开今年最后一次全体会议，将审议8项“日落法案”（期限届满后失效的法律）和青海部队、阿克部队等《派遣延长动议案》。 最大在野党国民力量党已决定不对《派遣延长动议案》进行冗长辩论（通过无限制延长辩论妨碍合法议事进行），但表示将对日落法案展开冗长辩 ...
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91691"/>
+    <summary>韩国国际广播电台报道：韩国国会29日召开今年最后一次全体会议，将审议8项“日落法案”（期限届满后失效的法律）和青海部队、阿克部队等《派遣延长动议案》。 最大在野党国民力量党已决定不对《派遣延长动议案》进行冗长辩论（通过无限制延长辩论妨碍合法议事进行），但表示将对日落法案展开冗长辩 ...</summary>
+    <published>2026-12-29T13:29:22+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91690]]></id>
+    <title>北韩在最高人民会议前强调地方发展政策第三年任务完成</title>
+    <updated>2026-12-29T12:29:14+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：北韩在即将召开最高人民会议之际，大肆宣传北韩国务委员长金正恩提出的国家经济政策“地方发展20×10政策”第三年任务已圆满完成。 朝中社29日以《朝鲜劳动党热切期盼的地方变革新奇迹》为题报道称，“地方发展20×10政策”第三年任务已圆满完成。 朝中社主 ...
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91690"/>
+    <summary>韩国国际广播电台报道：北韩在即将召开最高人民会议之际，大肆宣传北韩国务委员长金正恩提出的国家经济政策“地方发展20×10政策”第三年任务已圆满完成。 朝中社29日以《朝鲜劳动党热切期盼的地方变革新奇迹》为题报道称，“地方发展20×10政策”第三年任务已圆满完成。 朝中社主 ...</summary>
+    <published>2026-12-29T12:29:14+00:00</published>
+  </entry>
   <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91689]]></id>
     <title>韩国企业年末体感景气下降 1月展望也显悲观</title>
@@ -81,36 +111,6 @@
     <published>2026-12-28T16:44:41+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91682]]></id>
-    <title>韩国推出在线订票服务 明年起参观景福宫等古迹可凭二维码入场</title>
-    <updated>2026-12-28T16:25:27+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：自明年起，游客在参观景福宫、德寿宫等古迹时，可通过在线提前购票享受更加便捷的入场体验。韩国国家遗产厅宫陵遗迹本部28日表示，古宫及朝鲜王陵在线订票专用网站将于明年1月1日正式上线。 目前，游客在参观景福宫、德寿宫等主要宫殿及王陵时，需在现场售票处或自 ...
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91682"/>
-    <summary>韩国国际广播电台报道：自明年起，游客在参观景福宫、德寿宫等古迹时，可通过在线提前购票享受更加便捷的入场体验。韩国国家遗产厅宫陵遗迹本部28日表示，古宫及朝鲜王陵在线订票专用网站将于明年1月1日正式上线。 目前，游客在参观景福宫、德寿宫等主要宫殿及王陵时，需在现场售票处或自 ...</summary>
-    <published>2026-12-28T16:25:27+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91681]]></id>
-    <title>韩国强化消费者权益保障 住宿业毁约涨价须双倍赔偿</title>
-    <updated>2026-12-28T16:12:16+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：今后，在大型演出或庆典活动举办前，若住宿经营者出于涨价等原因单方面取消预订，除退还定金外，还须按全部住宿费用的两倍向消费者进行赔偿。韩国公正交易委员会28日表示，已敲定包含上述内容、涉及住宿业等四个领域的《消费者纠纷解决标准》公告修订案，将于本月31日起正式 ...
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91681"/>
-    <summary>韩国国际广播电台报道：今后，在大型演出或庆典活动举办前，若住宿经营者出于涨价等原因单方面取消预订，除退还定金外，还须按全部住宿费用的两倍向消费者进行赔偿。韩国公正交易委员会28日表示，已敲定包含上述内容、涉及住宿业等四个领域的《消费者纠纷解决标准》公告修订案，将于本月31日起正式 ...</summary>
-    <published>2026-12-28T16:12:16+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91680]]></id>
-    <title>韩国住宿及餐饮经营单位数量5年间减少近3万家 炸鸡披萨店减势明显</title>
-    <updated>2026-12-28T15:39:45+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：随着炸鸡店、披萨店、酒馆及韩餐厅数量的减少，去年韩国住宿及餐饮经营单位数量较新冠疫情开始蔓延的2020年减少了近3万家。另外，经营单位总数在5年间增加了近35万家，但是制造业却在半导体行业繁荣的情况下，仍以小微企业为主减少了7万余家，各行业呈现出“冰火两重天 ...
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91680"/>
-    <summary>韩国国际广播电台报道：随着炸鸡店、披萨店、酒馆及韩餐厅数量的减少，去年韩国住宿及餐饮经营单位数量较新冠疫情开始蔓延的2020年减少了近3万家。另外，经营单位总数在5年间增加了近35万家，但是制造业却在半导体行业繁荣的情况下，仍以小微企业为主减少了7万余家，各行业呈现出“冰火两重天 ...</summary>
-    <published>2026-12-28T15:39:45+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91652]]></id>
     <title>韩国大学生时隔两年重返街头 国会前高呼“反对弹劾”</title>
     <updated>2026-12-24T09:23:53+00:00</updated>
@@ -159,5 +159,35 @@
     <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91674"/>
     <summary>韩国国际广播电台报道：韩国总统李在明28日针对最大在野党国民力量党表示，在将正当、合理的施政行为指责为“独裁”之前，国民力量党应先反省试图通过非法戒严实行独裁，甚至包庇、美化和颂扬独裁的行为。李在明当天在社交平台X上发表题为《国民力量党在谈论独裁之前先进行反省》的文章称，对于公职 ...</summary>
     <published>2026-12-28T11:31:12+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91682]]></id>
+    <title>韩国推出在线订票服务 明年起参观景福宫等古迹可凭二维码入场</title>
+    <updated>2026-12-28T16:25:27+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：自明年起，游客在参观景福宫、德寿宫等古迹时，可通过在线提前购票享受更加便捷的入场体验。韩国国家遗产厅宫陵遗迹本部28日表示，古宫及朝鲜王陵在线订票专用网站将于明年1月1日正式上线。 目前，游客在参观景福宫、德寿宫等主要宫殿及王陵时，需在现场售票处或自 ...
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91682"/>
+    <summary>韩国国际广播电台报道：自明年起，游客在参观景福宫、德寿宫等古迹时，可通过在线提前购票享受更加便捷的入场体验。韩国国家遗产厅宫陵遗迹本部28日表示，古宫及朝鲜王陵在线订票专用网站将于明年1月1日正式上线。 目前，游客在参观景福宫、德寿宫等主要宫殿及王陵时，需在现场售票处或自 ...</summary>
+    <published>2026-12-28T16:25:27+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91681]]></id>
+    <title>韩国强化消费者权益保障 住宿业毁约涨价须双倍赔偿</title>
+    <updated>2026-12-28T16:12:16+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：今后，在大型演出或庆典活动举办前，若住宿经营者出于涨价等原因单方面取消预订，除退还定金外，还须按全部住宿费用的两倍向消费者进行赔偿。韩国公正交易委员会28日表示，已敲定包含上述内容、涉及住宿业等四个领域的《消费者纠纷解决标准》公告修订案，将于本月31日起正式 ...
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91681"/>
+    <summary>韩国国际广播电台报道：今后，在大型演出或庆典活动举办前，若住宿经营者出于涨价等原因单方面取消预订，除退还定金外，还须按全部住宿费用的两倍向消费者进行赔偿。韩国公正交易委员会28日表示，已敲定包含上述内容、涉及住宿业等四个领域的《消费者纠纷解决标准》公告修订案，将于本月31日起正式 ...</summary>
+    <published>2026-12-28T16:12:16+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91680]]></id>
+    <title>韩国住宿及餐饮经营单位数量5年间减少近3万家 炸鸡披萨店减势明显</title>
+    <updated>2026-12-28T15:39:45+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：随着炸鸡店、披萨店、酒馆及韩餐厅数量的减少，去年韩国住宿及餐饮经营单位数量较新冠疫情开始蔓延的2020年减少了近3万家。另外，经营单位总数在5年间增加了近35万家，但是制造业却在半导体行业繁荣的情况下，仍以小微企业为主减少了7万余家，各行业呈现出“冰火两重天 ...
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91680"/>
+    <summary>韩国国际广播电台报道：随着炸鸡店、披萨店、酒馆及韩餐厅数量的减少，去年韩国住宿及餐饮经营单位数量较新冠疫情开始蔓延的2020年减少了近3万家。另外，经营单位总数在5年间增加了近35万家，但是制造业却在半导体行业繁荣的情况下，仍以小微企业为主减少了7万余家，各行业呈现出“冰火两重天 ...</summary>
+    <published>2026-12-28T15:39:45+00:00</published>
   </entry>
 </feed>

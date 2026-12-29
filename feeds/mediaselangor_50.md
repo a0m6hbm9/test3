@@ -1,3 +1,135 @@
+### LRT3带动雪州交通转型 完善首末公里接驳才能发挥效益
+
+*2026-12-29 06:00｜Nur Aishah Mohd Amin*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fd7ae57a06c64da3f0290c414565da7f1.jpg&q=75"></div><p align="center"><em>LRT3带动雪州交通转型 完善首末公里接驳才能发挥效益</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8b0f797ac5e24641dbe4c137753902bd.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F25adcf44d172f7f6feedbbf762dde78d.jpg&q=75"></div>
+
+莎阿南轻快铁第三路线（LRT3），又称莎阿南线（Laluan Shah Alam），于去年 6月29日通车 ，进一步扩大雪州公共交通网络，尤其加强巴生谷西部地区的交通衔接。
+
+这条全长37.8公里的路线连接八打灵再也万达镇（Bandar Utama）与巴生约佐汉迪亚（Johan Setia），为长期依赖私人交通工具的民众提供另一种出行选择。
+
+投入运作近半年后，LRT3带来的便利逐渐显现，受惠者不仅包括上班族及学生，也涵盖沿线社区居民和商家。
+
+目前，当局也将关注重点延伸至车站周边设施的改善，确保更多民众能在日常生活中善用公共交通服务。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fbd8e9be0596c63c51f34624d939b536b.jpg&q=75"></div>
+
+LRT3自2015年获批以来，历经逾10年发展，期间面对成本调整、建设范围变更、工程延误及技术问题等挑战，最终才正式投入运作。
+
+2015年： LRT3计划获批准，原定工程成本为316亿5000万令吉。
+
+2018年： 政府落实计划合理化措施，将工程成本削减至166亿3000万令吉，其中包括取消兴建5个车站。
+
+2023年： 联邦政府通过2024年财政预算案宣布，重新兴建上述5个车站。
+
+2025年2月： 工程进度达到98.16%，原定于2025年9月30日投入运作。
+
+2025年12月： 由于测试期间发现系统及软件稳定性问题，通车计划展延。
+
+2026年3月： 主要承包商据报截至2025年12月31日，面对总额4亿7480万令吉的预定赔偿金（LAD）。
+
+2026年6月28日及29日： 首相拿督斯里安华主持LRT3开幕仪式，列车于隔日开放予公众使用。
+
+2026年8月15日： 为期6周的免费乘搭期结束，列车正式开始收费。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F247b4c629f8de317331526f3713e8c1b.jpg&q=75"></div>
+
+民众使用公共交通的旅程，并非从踏上列车那一刻才开始，而是从离开住家时便已展开。
+
+连接住家与车站，以及车站与最终目的地的交通设施，被称为首末公里接驳。
+
+如果前往车站的路线不方便、不安全，或必须承担高昂的额外交通费用，民众可能仍会选择使用私人交通工具。
+
+要确保乘客享有更顺畅的出行体验，以下5个方面必须受到关注：
+
+行人道： 车站与周边地区之间的行人道不完整，或路线未能衔接。
+
+指示牌与停车设施： 提供足够设施，方便民众前往车站。
+
+实体障碍： 狭窄通道、不平坦路面，以及影响通行的公用设施箱。
+
+残障人士及年长者友善设施： 设置斜坡通道及安全的道路过街设施。
+
+接驳交通： 巴士及厢型车的班次、服务覆盖范围，以及乘客等候时间。
+
+LRT3投入运作后，莎阿南大臣站（Stesen Dato’ Menteri）周边行人道尚未完善的问题，随即受到关注。
+
+对此，雪州地方政府及旅游行政议员黄瑞林指示马来西亚国家基建公司（Prasarana）及发展商加快相关基础设施建设。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fc42bbe1bf867f27919119e6bb3fd54c2.png&q=75"></div>
+
+雪州交通事务行政议员黄思汉与地方政府及相关机构展开 人行道审查 ，以鉴定公共交通使用者面对的问题。
+
+以巴生新镇车站周边地区为例，审查结果发现，当地有必要拓宽行人道、迁移公用设施箱，以及修复不平坦的路面。
+
+当局也建议重新评估交通灯时长，让残障人士及年长者有足够时间过马路。
+
+雪州所有地方政府也接获指示，针对公共交通枢纽及学校周边的行人道进行通行便利性与安全审查。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff4d2d9093c0802a5e77ceae9016e040f.jpg&q=75"></div>
+
+雪州政府在2027年雪州财政预算案中宣布，将在全州增建总长35公里的行人道，方便居民前往各主要地点，包括公共交通车站。
+
+行人道审查结果也将作为地方政府制定改善措施及工程优先次序的参考。
+
+雪州政府 拨款500万令吉 ，在2026年继续推行 电召客货车 服务（DRT），并根据以LRT3路线为重点的规划，鉴定13个服务区。
+
+这项共乘厢型车服务为居民提供前往公共交通车站的另一种选择，尤其方便传统巴士难以覆盖的地区。
+
+不过，厢型车数量有限，以及等候时间过长，尤其在交通高峰时段，仍是乘客面对的挑战。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3be6c35cb9fe5956f0535dfc7a39fbf7.jpg&q=75"></div>
+
+LRT3通车时，也获得40辆接驳巴士支援，涵盖13条路线及323个停靠站；另外还有44辆电召客货车，服务范围覆盖20个地区。
+
+这些服务配合行人道及微型交通设施，为民众从住家前往最终目的地提供更完整的交通衔接。
+
+雪州政府也在2027年雪州财政预算案中拨款2400万令吉，以加强公共交通生态系统，措施包括改善 雪州精明巴士 （Bas Kita Selangor）服务、兴建行人道，以及通过SEL 30计划提供每月30令吉车资补贴。
+
+这些措施旨在配合《第二雪兰莪计划》（RS-2）所制定的目标，将公共交通使用率提高至60%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F5b47fa8f33b4b4f85a5c982394f6a569.png&q=75"></div>
+
+LRT3通车为沿线地区带来变化，不仅缩短日常通勤时间，也为当地商家及旅游业开拓新机会。
+
+Kika Cafe业主英丹旺妮莎阿都华哈（Intan Wanniza Abdul Wahab）指出，LRT3投入运作后，咖啡馆开始迎来更多来自巴生以外地区的顾客，包括莎阿南、梳邦及白沙罗。
+
+由于咖啡馆靠近车站，访客可在探索巴生皇城历史景点时顺道到访，为当地商家创造更多商机。
+
+根据《雪兰莪媒体》2026年 12月27日的报道 ，万达广场（1 Utama）自LRT3投入运作以来，平均访客量增加超过15%。
+
+莎阿南i-City也报告访客人数增加，为当地商业场所经营者吸引新顾客创造机会。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fc14d52c264a313c83615e0a46ce5ca4f.jpg&q=65"></div>
+
+莎阿南玛拉工艺大学（UiTM）校园附近设有LRT3车站，方便大学生往返校园，尤其是没有私人交通工具的学生，同时也有助于节省交通费用。
+
+一名接受《雪兰莪媒体》访问的大专生表示，使用LRT3后，前往位于吉隆坡砖厂（Brickfields）的学院，车程从原本约2小时缩短至1小时30分钟。
+
+另一名银行行政人员则表示，往返格林玛丽（Glenmarie）与斯里安达拉斯（Seri Andalas）约需40分钟，而且无需面对道路拥堵。
+
+LRT3的启用，也配合雪州发展机构（PKNS）主导、总值30亿令吉的莎阿南中环（SA Sentral）发展计划。
+
+这项以公共交通为导向的发展计划（TOD），整合商业区、住宅区、公共设施及交通网络，旨在重新带动莎阿南市中心的发展。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F819370c9079138824c91869afd50db4e.jpg&q=75"></div>
+
+LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯。
+
+对乘客而言，是否放弃私人交通工具，仍取决于前往车站的距离、交通费用、等候时间及安全性等因素。
+
+因此，铁路网络的建设必须与周边设施改善同步推进，才能让不同群体都能享有公共交通带来的便利，包括居住在远离车站地区的居民。
+
+随着交通接驳网络进一步完善，雪州提高公共交通使用率的目标，也将具备更稳固的落实基础。
+
+標籤：LRT3、人行道、DRT、雪州精明巴士
+
+
+---
 ### 安华促各造善用任期 专注造福人民与经济发展
 
 *2026-12-29 05:23｜马新社*
@@ -1190,7 +1322,7 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 
 *2026-12-28 06:52｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa69fffacca1573682db9f740286fa3bb.jpg&q=70"></div><p align="center"><em>住宅经营餐饮未装隔油器 MPKL揭业者排废油入沟</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa69fffacca1573682db9f740286fa3bb.jpg&q=75"></div><p align="center"><em>住宅经营餐饮未装隔油器 MPKL揭业者排废油入沟</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9cb92a0f3f48b3db0a4f3658476ea6e2.jpg&q=75"></div>
 
@@ -1329,60 +1461,6 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 有关援助也涵盖薪资由联邦政府支付的州政府行政人员，以及宗教学校教师（KAFA）。
 
 標籤：BKK、特别援助金、开学用品、公务员、2027年雪州财政预算案
-
-
----
-### 专家：轨道交通效益不限交通领域 提升人民整体福祉
-
-*2026-12-28 02:00｜Nurdini Rosliza*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fea36db0df0ab5e19e7213362d78208bb.webp&q=75"></div><p align="center"><em>专家：轨道交通效益不限交通领域 提升人民整体福祉</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7f1a0ff35558e5857e811bd5343ed115.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F3fc7d372367fa534919d14fce19cf677.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fd6dea63cda248d12d9aa948c48495661.jpg&q=75"></div>
-
-（莎阿南28日讯）发展轨道交通基础设施不仅能提升公共交通的便利性，也有望通过提高劳动力生产力、增强民众购买力，以及带动车站周边商业活动，进一步推动雪兰莪州经济增长。
-
-博特拉商学院（PBS）工商管理硕士课程主任阿末拉兹曼教授指出，高效率的轨道交通系统能够减少交通阻塞所造成的生产力损失，同时方便员工往返住家与工作地点。
-
-他接受《雪兰莪媒体》访问时表示，完善的交通系统也能让员工接触更广泛地区的就业机会，减少依赖私人交通工具。
-
-“当劳动力流动变得更加便利和高效时，不仅员工受惠，也有助于企业及工业领域维持顺畅运作，尤其是需要大量人力流动的行业。”
-
-阿末拉兹曼指出，除了提高生产力，轨道交通建设也有助于减轻家庭生活成本，尤其是降低拥有及使用私人交通工具所带来的经济负担。
-
-他解释，拥车成本不仅涉及购车价格，还包括燃油、停车费及日常通勤等持续性支出，这些费用都可能加重家庭经济负担。
-
-“当民众拥有更高效的公共交通选择时，便能减轻日常通勤的经济负担，将节省下来的收入用于其他生活需求。”
-
-他说，这将间接提高民众的购买力及生活素质。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F754137cd3048d9a025cbef63a3d6bd4b.jpg&q=75"></div><p align="center"><em>Pakar cadang perkenal sistem tram di bandar</em></p>
-
-另一方面，阿末拉兹曼表示，轨道交通建设也可通过公交导向型发展（TOD）模式，创造新的经济增长机会，使车站周边地区成为商业及经济活动中心。
-
-他说，轨道交通车站的建设能够刺激零售及服务业发展，同时为中小型企业创造拓展业务的机会。
-
-随着更多乘客使用轨道交通，车站附近的商店也有望迎来更多顾客，为当地商家带来经济效益。
-
-“例如，民众前往车站搭乘列车时，也可能顺道光顾附近的餐饮店及商店。”
-
-“这些消费不仅能让当地商家受惠，也有助于创造就业机会，带动轨道沿线的新经济活动。”
-
-阿末拉兹曼指出，便利的轨道交通网络也有望提高周边房地产项目的吸引力，尤其是邻近车站的住宅区。
-
-他说，公共交通的便利程度已成为购屋者考量的因素之一，房地产发展商也经常将交通便利作为推销住宅项目的卖点。
-
-“当一个地区拥有良好的交通连接，便有潜力提高房地产价值，并吸引更多商业发展项目。”
-
-“这不仅能提升有关地区的经济价值，也将创造更广泛的投资及商业机会。”
-
-他强调，轨道交通基础设施建设应被视为一项长期投资，其效益不仅局限于交通领域，更能够加强雪州的经济竞争力，并提升人民的整体福祉。
-
-標籤：轨道交通、经济增长、通勤、公共交通
 
 
 ---

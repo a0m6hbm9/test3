@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-29T05:01:31.316000+00:00</updated>
+  <updated>2026-12-29T05:07:18.635000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,22 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2w8mnphzx6en9</id>
+    <title>代轉市府訊息，請協助轉發至各里line群組。</title>
+    <updated>2026-12-29T05:07:18.635000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>(index pointing right)嘉義市116年度敬老春節禮金1000元,預計116年1月底前發放,凡設籍嘉義市6個月以上(不能中斷設籍),年滿65歲以上之長者,"不需要申請"本府會自行自戶政系統調戶籍資料造冊,由公所轉各里辦公室發放現金!!
+</p>
+<p>如 不領取現金要改用"入戶匯款"才需要線上申請並輸入匯款帳號!!  入戶匯款如為郵局帳戶 不會被扣30元匯款手續費;但若不是郵局帳戶,則會自禮金中扣除30元匯款手續費!!
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2w8mnphzx6en9"/>
+    <summary>代轉市府訊息，請協助轉發至各里line群組。</summary>
+    <published>2026-12-29T05:07:18.635000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/thpoh0l9f3h1</id>
     <title>下班回到家，他坐到餐桌前，彎著腰、瞇著老花眼，拿起一支立可白。</title>

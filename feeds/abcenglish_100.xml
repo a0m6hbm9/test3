@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-29T04:38:13+00:00</updated>
+  <updated>2026-12-29T05:37:33+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,51 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/families-gather-after-canberra-childcare-centre-destroyed/107542600</id>
+    <title>Families left in lurch after suspicious fire destroys childcare centre</title>
+    <updated>2026-12-29T05:37:33+00:00</updated>
+    <author>
+      <name>Madeleine Rojahn</name>
+    </author>
+    <content type="html"><![CDATA[<p>Three days after a fire tore through a loved childcare centre in Canberra, families and staff left "scrambling" have shared their grief and uncertainty over the future.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/families-gather-after-canberra-childcare-centre-destroyed/107542600"/>
+    <summary>Three days after a fire tore through a loved childcare centre in Canberra, families and staff left "scrambling" have shared their grief and uncertainty over the future.</summary>
+    <category term="Child Care"/>
+    <category term="Fires"/>
+    <published>2026-12-29T05:37:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/jarman-impey-tributes-after-boating-death-on-murray-river/107543176</id>
+    <title>AFL tributes flow for 'most loved' Hawks player Jarman Impey</title>
+    <updated>2026-12-29T05:33:02+00:00</updated>
+    <author>
+      <name>Melissa Brown</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Hawthorn player is being remembered as an inspirational friend and a talented footballer after his death in a boating accident on the Murray River.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/jarman-impey-tributes-after-boating-death-on-murray-river/107543176"/>
+    <summary>The Hawthorn player is being remembered as an inspirational friend and a talented footballer after his death in a boating accident on the Murray River.</summary>
+    <category term="AFL"/>
+    <published>2026-12-29T05:33:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/fire-bugs-could-be-forced-to-pay-cost-of-firefighting-efforts/107543044</id>
+    <title>Firebugs could be forced to pay cost of firefighting efforts</title>
+    <updated>2026-12-29T05:27:18+00:00</updated>
+    <author>
+      <name>Lucy MacDonald</name>
+    </author>
+    <content type="html"><![CDATA[<p>People who deliberately light fires could be forced to repay the cost of fighting them, the Tasmanian Fire Service has warned.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/fire-bugs-could-be-forced-to-pay-cost-of-firefighting-efforts/107543044"/>
+    <summary>People who deliberately light fires could be forced to repay the cost of fighting them, the Tasmanian Fire Service has warned.</summary>
+    <category term="Bushfires"/>
+    <category term="Arson"/>
+    <category term="Public Emergencies"/>
+    <published>2026-12-29T05:27:18+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/jarman-impey-beloved-by-teammates-and-wider-afl-community/107542510</id>
     <title>'Loved by everyone': Jarman Impey to be remembered as one of the best</title>
@@ -238,15 +283,15 @@ The Hawthorn and wider AFL community mourns Jarman Impey, a beloved player to ma
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/jarman-impey-named-afl-player-missing-murray-river/107542428</id>
-    <title>Body found in Murray River amid search for AFL star Jarman Impey</title>
+    <title>Breaking: AFL star Jarman Impey confirmed dead after Murray River boat crash</title>
     <updated>2026-12-28T23:00:20+00:00</updated>
     <author>
       <name>Evan Young and Tyrone Dalton</name>
     </author>
-    <content type="html"><![CDATA[<p>Hawthorn released a statement this morning confirming its player had been involved in "a serious boating accident" and said the club was supporting the family.
+    <content type="html"><![CDATA[<p>Hawthorn's president said Jarman Impey was a significant figure at the club whose "leadership extended beyond football".
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-29/jarman-impey-named-afl-player-missing-murray-river/107542428"/>
-    <summary>Hawthorn released a statement this morning confirming its player had been involved in "a serious boating accident" and said the club was supporting the family.</summary>
+    <summary>Hawthorn's president said Jarman Impey was a significant figure at the club whose "leadership extended beyond football".</summary>
     <category term="Accidents and Emergency Incidents"/>
     <category term="AFL"/>
     <published>2026-12-28T23:00:20+00:00</published>
@@ -283,19 +328,22 @@ The Hawthorn and wider AFL community mourns Jarman Impey, a beloved player to ma
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/sydney-hobart-yacht-race-day-four/107542188</id>
-    <title>Overall prize up in the air as Sydney Hobart yachts trickle over finish line</title>
+    <title>Yachts 'flying' as wind conditions flip in Sydney Hobart race</title>
     <updated>2026-12-28T22:49:32+00:00</updated>
-    <content type="html"><![CDATA[<p>Several yachts finished overnight and early this morning, with the majority of the fleet expected to arrive in Hobart over the next two days.
+    <author>
+      <name>Monty Jacka</name>
+    </author>
+    <content type="html"><![CDATA[<p>After days involving teams searching for wind, conditions for yachts still competing in the Sydney Hobart Yacht Race have flipped, with boats now "flying down the Tasmanian coast".
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-29/sydney-hobart-yacht-race-day-four/107542188"/>
-    <summary>Several yachts finished overnight and early this morning, with the majority of the fleet expected to arrive in Hobart over the next two days.</summary>
+    <summary>After days involving teams searching for wind, conditions for yachts still competing in the Sydney Hobart Yacht Race have flipped, with boats now "flying down the Tasmanian coast".</summary>
     <category term="Sailing"/>
     <category term="Sport"/>
     <published>2026-12-28T22:49:32+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/australia-vs-new-zealand-boxing-day-test-live-updates-day-four/107542326</id>
-    <title>Live: Green bounced out after tea break as New Zealand takes control</title>
+    <title>Live: Green bounced out after tea break as Smith brings up half-century</title>
     <updated>2026-12-28T22:45:29+00:00</updated>
     <author>
       <name>Chris De Silva and Henry Hanson</name>
@@ -321,53 +369,5 @@ The Hawthorn and wider AFL community mourns Jarman Impey, a beloved player to ma
     <summary>The injured man was rushed to hospital by two women, but later died.</summary>
     <category term="Police"/>
     <published>2026-12-28T21:29:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/what-are-catastrophic-fire-danger-conditions/107541258</id>
-    <title>Why conditions are so dangerous across half of Victoria today</title>
-    <updated>2026-12-28T21:19:04+00:00</updated>
-    <author>
-      <name>Melissa Brown</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Mallee, Wimmera and South West districts are all facing the most dangerous fire risk today as heat, gusty winds, humidity and fuel loads create volatile conditions for fires.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/what-are-catastrophic-fire-danger-conditions/107541258"/>
-    <summary>The Mallee, Wimmera and South West districts are all facing the most dangerous fire risk today as heat, gusty winds, humidity and fuel loads create volatile conditions for fires.</summary>
-    <category term="Bushfires"/>
-    <category term="Fires"/>
-    <category term="Public Emergencies"/>
-    <published>2026-12-28T21:19:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/william-upchurch-turns-old-swags-into-awardwinning-artworks/107425396</id>
-    <title>Artist turns battered old swags into award-winning portraits</title>
-    <updated>2026-12-28T21:14:53+00:00</updated>
-    <author>
-      <name>Mietta Adams</name>
-    </author>
-    <content type="html"><![CDATA[<p>At a remote cattle station in WA's Kimberley region, William Upchurch stumbled upon a unique way of painting those closest to him, winning regional and national recognition.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/william-upchurch-turns-old-swags-into-awardwinning-artworks/107425396"/>
-    <summary>At a remote cattle station in WA's Kimberley region, William Upchurch stumbled upon a unique way of painting those closest to him, winning regional and national recognition.</summary>
-    <category term="Painting"/>
-    <category term="Regional Communities"/>
-    <category term="Contemporary Art"/>
-    <category term="Visual Art"/>
-    <published>2026-12-28T21:14:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/support-services-roadblocks-faced-by-domestic-violence-victim/107339696</id>
-    <title>Lucy left a 'high conflict' partner. Then the service roadblocks emerged</title>
-    <updated>2026-12-28T21:10:31+00:00</updated>
-    <author>
-      <name>Isabella Ross</name>
-    </author>
-    <content type="html"><![CDATA[<p>A woman who left her "coercive and controlling" partner has lifted the lid on what it is like to access NSW's overwhelmed domestic violence services.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/support-services-roadblocks-faced-by-domestic-violence-victim/107339696"/>
-    <summary>A woman who left her "coercive and controlling" partner has lifted the lid on what it is like to access NSW's overwhelmed domestic violence services.</summary>
-    <category term="Domestic Violence"/>
-    <category term="State and Territory Government"/>
-    <published>2026-12-28T21:10:31+00:00</published>
   </entry>
 </feed>

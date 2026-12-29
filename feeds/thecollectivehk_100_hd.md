@@ -82,7 +82,7 @@
 
 社工註冊局於 2024 年改組，主席由以往的成員互選改成委任成員擔任主席，隨即出現是次修例，鄭鈺鈿認為亦有所影響，「當一個唔係民選嘅註冊社工，作為一個主導、主流嘅情況下，一啲社工重視嘅價值取向，就會好容易畀另一啲考慮抹殺咗」。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228102134im_/https:/thecollectivehk.com/wp-content/uploads/2025/10/DSC06604.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261228102134im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F10%2FDSC06604.jpeg&q=75"></div>
 
 增「倡導及維護守法的責任」：我哋唔係執法人員
 
@@ -200,7 +200,7 @@
 
 四月和五月，先後金管局與香港銀行公會成立「北部都會區金融諮詢工作小組」；政府在四月底刊憲，建議興建北都公路新田段。五月上旬，政府任命行政會議成員、經民聯副主席為洪水橋產業園董事局主席；粉嶺繞道東段亦正式通車。而在青山公路旁、開業 70 年的建材公司 「許金豐」 ，子承父業的許木輝與兄弟姊妹黯然離開。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228003416im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/suntin.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261228003416im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F09%2Fsuntin.jpeg&q=75"></div>
 
 六月，政府就流浮山新發展區發展諮詢元朗區議會、成立「新田科技城有限公司」，同時刊憲北環線支線香港段鐵路方案，新站分別設於新田科技城洲頭和河套，以及新皇崗口岸。同時再有一家配伴古洞村民成長、 作為地標的士多「林勝合」 交地離場。
 

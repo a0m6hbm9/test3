@@ -1,3 +1,33 @@
+### Families left in lurch after suspicious fire destroys childcare centre
+
+*2026-12-29 05:37｜Madeleine Rojahn*
+
+Three days after a fire tore through a loved childcare centre in Canberra, families and staff left "scrambling" have shared their grief and uncertainty over the future.
+
+標籤：Child Care、Fires
+
+
+---
+### AFL tributes flow for 'most loved' Hawks player Jarman Impey
+
+*2026-12-29 05:33｜Melissa Brown*
+
+The Hawthorn player is being remembered as an inspirational friend and a talented footballer after his death in a boating accident on the Murray River.
+
+標籤：AFL
+
+
+---
+### Firebugs could be forced to pay cost of firefighting efforts
+
+*2026-12-29 05:27｜Lucy MacDonald*
+
+People who deliberately light fires could be forced to repay the cost of fighting them, the Tasmanian Fire Service has warned.
+
+標籤：Bushfires、Arson、Public Emergencies
+
+
+---
 ### 'Loved by everyone': Jarman Impey to be remembered as one of the best
 
 *2026-12-29 04:38｜Marnie Vinall*
@@ -158,11 +188,11 @@ Soaring temperatures are forecast across Victoria and South Australia today, wit
 
 
 ---
-### Body found in Murray River amid search for AFL star Jarman Impey
+### Breaking: AFL star Jarman Impey confirmed dead after Murray River boat crash
 
 *2026-12-28 23:00｜Evan Young and Tyrone Dalton*
 
-Hawthorn released a statement this morning confirming its player had been involved in "a serious boating accident" and said the club was supporting the family.
+Hawthorn's president said Jarman Impey was a significant figure at the club whose "leadership extended beyond football".
 
 標籤：Accidents and Emergency Incidents、AFL
 
@@ -188,17 +218,17 @@ Sixty years after the closure of the deadly Wittenoom asbestos mine, families ar
 
 
 ---
-### Overall prize up in the air as Sydney Hobart yachts trickle over finish line
+### Yachts 'flying' as wind conditions flip in Sydney Hobart race
 
-*2026-12-28 22:49*
+*2026-12-28 22:49｜Monty Jacka*
 
-Several yachts finished overnight and early this morning, with the majority of the fleet expected to arrive in Hobart over the next two days.
+After days involving teams searching for wind, conditions for yachts still competing in the Sydney Hobart Yacht Race have flipped, with boats now "flying down the Tasmanian coast".
 
 標籤：Sailing、Sport
 
 
 ---
-### Live: Green bounced out after tea break as New Zealand takes control
+### Live: Green bounced out after tea break as Smith brings up half-century
 
 *2026-12-28 22:45｜Chris De Silva and Henry Hanson*
 
@@ -215,33 +245,3 @@ Cam Green freezes while trying to play a short delivery and pays the ultimate pr
 The injured man was rushed to hospital by two women, but later died.
 
 標籤：Police
-
-
----
-### Why conditions are so dangerous across half of Victoria today
-
-*2026-12-28 21:19｜Melissa Brown*
-
-The Mallee, Wimmera and South West districts are all facing the most dangerous fire risk today as heat, gusty winds, humidity and fuel loads create volatile conditions for fires.
-
-標籤：Bushfires、Fires、Public Emergencies
-
-
----
-### Artist turns battered old swags into award-winning portraits
-
-*2026-12-28 21:14｜Mietta Adams*
-
-At a remote cattle station in WA's Kimberley region, William Upchurch stumbled upon a unique way of painting those closest to him, winning regional and national recognition.
-
-標籤：Painting、Regional Communities、Contemporary Art、Visual Art
-
-
----
-### Lucy left a 'high conflict' partner. Then the service roadblocks emerged
-
-*2026-12-28 21:10｜Isabella Ross*
-
-A woman who left her "coercive and controlling" partner has lifted the lid on what it is like to access NSW's overwhelmed domestic violence services.
-
-標籤：Domestic Violence、State and Territory Government
