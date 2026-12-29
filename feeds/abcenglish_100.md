@@ -1,10 +1,30 @@
+### Fatal crash 'a matter of time' as locals say road safety concerns ignored
+
+*2026-12-29 09:37｜Andrew Chounding*
+
+One spot on a popular highway in southern Western Australia has seen two crashes within a month, prompting renewed calls to improve the safety of the road.
+
+標籤：Roads、Road Accidents and Incidents
+
+
+---
+### 'Superhero efforts' from firefighters as SA survives another day of catastrophic danger
+
+*2026-12-29 09:26｜Thomas Kelsall*
+
+South Australia appears to have emerged from another day of catastrophic fire danger largely unscathed despite two significant grassfires.
+
+標籤：Bushfires、Public Emergencies
+
+
+---
 ### Facial recognition paused in ACT Woolworths stores after cyber attacks
 
 *2026-12-29 08:46｜Annabel Whitehouse*
 
 Woolworths has paused its trial of facial recognition technology in two of its supermarkets in the national capital following the recent cyber attacks.
 
-標籤：Supermarkets
+標籤：Supermarkets、Technology
 
 
 ---
@@ -225,23 +245,3 @@ A wildlife carer on the NSW Central Coast has raised the alarm after a spate of 
 Long-time ABC Sport broadcaster Jim Maxwell announces his retirement from the cricket commentary box, having called Test matches for the last 53 years.
 
 標籤：Cricket、Sport
-
-
----
-### Why has the US attacked Cuba now?
-
-*2026-12-28 23:59｜Adelaide Miller*
-
-The United States has attacked Cuba using military F-35 fighter jets to launch "precision strikes" on a shipyard in the Cuban capital of Havana.
-
-標籤：War
-
-
----
-### Crossbow arrow 'narrowly missed' police officer after overnight ram raids
-
-*2026-12-28 23:50｜Kylie Stevenson, Gemma Ferguson, and Matt Garrick*
-
-NT Police have arrested nine people, including six youths, after a cache of weapons including crossbows and arrows were allegedly stolen from a Darwin business following two ram raids.
-
-標籤：Police

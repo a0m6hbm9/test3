@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-29T06:44:00+00:00</updated>
+  <updated>2026-12-29T09:30:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/berlin-police-locate-illegal-pyrotechnics-warehouse/a-80311876?maca=en-rss-en-all-1573-rdf</id>
+    <title>Berlin: Police locate illegal pyrotechnics warehouse</title>
+    <updated>2026-12-29T09:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>More than 130 kilograms of explosives were found in a Berlin flat as Germany is getting ready for New Year's Eve. The majority of Germans would support banning private use of pyrotechnics, a new poll found.
+</p>]]></content>
+    <link href="https://www.dw.com/en/berlin-police-locate-illegal-pyrotechnics-warehouse/a-80311876?maca=en-rss-en-all-1573-rdf"/>
+    <summary>More than 130 kilograms of explosives were found in a Berlin flat as Germany is getting ready for New Year's Eve. The majority of Germans would support banning private use of pyrotechnics, a new poll found.</summary>
+    <category term="News"/>
+    <published>2026-12-29T09:30:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/india-news-seven-naga-men-shot-dead-in-manipur/live-80311455?maca=en-rss-en-all-1573-rdf</id>
     <title>India news: Seven Naga men shot dead in Manipur</title>
@@ -154,13 +165,13 @@
     <published>2026-12-28T08:53:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551?maca=en-rss-en-all-1573-rdf</id>
-    <title>Trump threatens Cuba with 'crippling' attack if it retaliates</title>
+    <id>https://www.dw.com/en/world-leaders-condemn-us-strike-on-cuba/live-80303551?maca=en-rss-en-all-1573-rdf</id>
+    <title>World leaders condemn US strike on Cuba</title>
     <updated>2026-12-28T08:42:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Donald Trump said that further US military action against Cuba was unlikely, but warned Havana not to retaliate. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.
+    <content type="html"><![CDATA[<p>The US strike on a Havana naval yard has met with almost universal condemnation. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.
 </p>]]></content>
-    <link href="https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Donald Trump said that further US military action against Cuba was unlikely, but warned Havana not to retaliate. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.</summary>
+    <link href="https://www.dw.com/en/world-leaders-condemn-us-strike-on-cuba/live-80303551?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The US strike on a Havana naval yard has met with almost universal condemnation. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.</summary>
     <category term="News"/>
     <published>2026-12-28T08:42:00+00:00</published>
   </entry>
@@ -779,17 +790,6 @@
     <summary>Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27-nation EU that could transform how India and Europe do business. But can Indian businesses seize the opportunity?</summary>
     <category term="World"/>
     <published>2026-12-15T13:22:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-all-1573-rdf</id>
-    <title>International Criminal Court receives EU's Sakharov Prize</title>
-    <updated>2026-12-15T13:14:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The European Parliament has presented the award to this year's winner of its Sakharov Prize for freedom of thought. The International Criminal Court, under fire from the Trump administration, is the 2026 winner.
-</p>]]></content>
-    <link href="https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The European Parliament has presented the award to this year's winner of its Sakharov Prize for freedom of thought. The International Criminal Court, under fire from the Trump administration, is the 2026 winner.</summary>
-    <category term="News"/>
-    <published>2026-12-15T13:14:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf</id>

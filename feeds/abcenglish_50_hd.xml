@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-29T08:46:24+00:00</updated>
+  <updated>2026-12-29T09:37:50+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,36 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/calls-for-change-after-boxing-day-crash-denmark/107543230</id>
+    <title>Fatal crash 'a matter of time' as locals say road safety concerns ignored</title>
+    <updated>2026-12-29T09:37:50+00:00</updated>
+    <author>
+      <name>Andrew Chounding</name>
+    </author>
+    <content type="html"><![CDATA[<p>One spot on a popular highway in southern Western Australia has seen two crashes within a month, prompting renewed calls to improve the safety of the road.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/calls-for-change-after-boxing-day-crash-denmark/107543230"/>
+    <summary>One spot on a popular highway in southern Western Australia has seen two crashes within a month, prompting renewed calls to improve the safety of the road.</summary>
+    <category term="Roads"/>
+    <category term="Road Accidents and Incidents"/>
+    <published>2026-12-29T09:37:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/sa-fire-day-wrap/107543640</id>
+    <title>'Superhero efforts' from firefighters as SA survives another day of catastrophic danger</title>
+    <updated>2026-12-29T09:26:31+00:00</updated>
+    <author>
+      <name>Thomas Kelsall</name>
+    </author>
+    <content type="html"><![CDATA[<p>South Australia appears to have emerged from another day of catastrophic fire danger largely unscathed despite two significant grassfires.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/sa-fire-day-wrap/107543640"/>
+    <summary>South Australia appears to have emerged from another day of catastrophic fire danger largely unscathed despite two significant grassfires.</summary>
+    <category term="Bushfires"/>
+    <category term="Public Emergencies"/>
+    <published>2026-12-29T09:26:31+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470</id>
     <title>Facial recognition paused in ACT Woolworths stores after cyber attacks</title>
@@ -22,6 +52,7 @@
     <link href="https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470"/>
     <summary>Woolworths has paused its trial of facial recognition technology in two of its supermarkets in the national capital following the recent cyber attacks.</summary>
     <category term="Supermarkets"/>
+    <category term="Technology"/>
     <published>2026-12-29T08:46:24+00:00</published>
   </entry>
   <entry>
@@ -343,33 +374,5 @@
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-29T01:18:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/why-has-trump-attacked-cuba-with-us-military-fighter-jets/107542258</id>
-    <title>Why has the US attacked Cuba now?</title>
-    <updated>2026-12-28T23:59:39+00:00</updated>
-    <author>
-      <name>Adelaide Miller</name>
-    </author>
-    <content type="html"><![CDATA[<p>The United States has attacked Cuba using military F-35 fighter jets to launch "precision strikes" on a shipyard in the Cuban capital of Havana.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/why-has-trump-attacked-cuba-with-us-military-fighter-jets/107542258"/>
-    <summary>The United States has attacked Cuba using military F-35 fighter jets to launch "precision strikes" on a shipyard in the Cuban capital of Havana.</summary>
-    <category term="War"/>
-    <published>2026-12-28T23:59:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/nine-arrested-following-ram-raids-berrimah-yarrawonga-six-youths/107542408</id>
-    <title>Crossbow arrow 'narrowly missed' police officer after overnight ram raids</title>
-    <updated>2026-12-28T23:50:20+00:00</updated>
-    <author>
-      <name>Kylie Stevenson, Gemma Ferguson, and Matt Garrick</name>
-    </author>
-    <content type="html"><![CDATA[<p>NT Police have arrested nine people, including six youths, after a cache of weapons including crossbows and arrows were allegedly stolen from a Darwin business following two ram raids.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/nine-arrested-following-ram-raids-berrimah-yarrawonga-six-youths/107542408"/>
-    <summary>NT Police have arrested nine people, including six youths, after a cache of weapons including crossbows and arrows were allegedly stolen from a Darwin business following two ram raids.</summary>
-    <category term="Police"/>
-    <published>2026-12-28T23:50:20+00:00</published>
   </entry>
 </feed>

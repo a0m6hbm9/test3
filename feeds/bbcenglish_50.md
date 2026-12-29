@@ -134,11 +134,27 @@ Your guide to five gadgets set to launch next year, alongside some major expecte
 
 
 ---
+### They left the UK for a better life abroad – how did it work out?
+
+*2026-12-29 06:43*
+
+Three young Britons explain why they are happy to have moved overseas.
+
+
+---
 ### How Canada is turning its cultural hits into a soft power play
 
 *2026-12-29 00:08*
 
 From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.
+
+
+---
+### The amateur goalkeepers with millions of online fans
+
+*2026-12-29 07:32*
+
+In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.
 
 
 ---
@@ -176,7 +192,7 @@ Chen Lin is disputing the disqualification, arguing that she had passed all mid-
 ---
 ### Ukrainian pilot among four killed in plane crash near Nigerian airport
 
-*2026-12-29 07:58*
+*2026-12-29 09:13*
 
 One survivor was recovered after the plane came down on Monday, authorities say.
 
@@ -243,14 +259,6 @@ Second seed Gian van Veen is out of the PDC World Championship after a stunning 
 *2026-12-29 04:45*
 
 After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.
-
-
----
-### The amateur goalkeepers with millions of online fans
-
-*2026-12-29 07:32*
-
-In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.
 
 
 ---

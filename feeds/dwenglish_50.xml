@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-29T06:44:00+00:00</updated>
+  <updated>2026-12-29T09:30:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/berlin-police-locate-illegal-pyrotechnics-warehouse/a-80311876?maca=en-rss-en-all-1573-rdf</id>
+    <title>Berlin: Police locate illegal pyrotechnics warehouse</title>
+    <updated>2026-12-29T09:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>More than 130 kilograms of explosives were found in a Berlin flat as Germany is getting ready for New Year's Eve. The majority of Germans would support banning private use of pyrotechnics, a new poll found.
+</p>]]></content>
+    <link href="https://www.dw.com/en/berlin-police-locate-illegal-pyrotechnics-warehouse/a-80311876?maca=en-rss-en-all-1573-rdf"/>
+    <summary>More than 130 kilograms of explosives were found in a Berlin flat as Germany is getting ready for New Year's Eve. The majority of Germans would support banning private use of pyrotechnics, a new poll found.</summary>
+    <category term="News"/>
+    <published>2026-12-29T09:30:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/india-news-seven-naga-men-shot-dead-in-manipur/live-80311455?maca=en-rss-en-all-1573-rdf</id>
     <title>India news: Seven Naga men shot dead in Manipur</title>
@@ -154,13 +165,13 @@
     <published>2026-12-28T08:53:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551?maca=en-rss-en-all-1573-rdf</id>
-    <title>Trump threatens Cuba with 'crippling' attack if it retaliates</title>
+    <id>https://www.dw.com/en/world-leaders-condemn-us-strike-on-cuba/live-80303551?maca=en-rss-en-all-1573-rdf</id>
+    <title>World leaders condemn US strike on Cuba</title>
     <updated>2026-12-28T08:42:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Donald Trump said that further US military action against Cuba was unlikely, but warned Havana not to retaliate. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.
+    <content type="html"><![CDATA[<p>The US strike on a Havana naval yard has met with almost universal condemnation. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.
 </p>]]></content>
-    <link href="https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Donald Trump said that further US military action against Cuba was unlikely, but warned Havana not to retaliate. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.</summary>
+    <link href="https://www.dw.com/en/world-leaders-condemn-us-strike-on-cuba/live-80303551?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The US strike on a Havana naval yard has met with almost universal condemnation. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.</summary>
     <category term="News"/>
     <published>2026-12-28T08:42:00+00:00</published>
   </entry>
@@ -548,16 +559,5 @@
     <summary>How has Germany's security situation evolved in the decade since the terror attack on Berlin's Breitscheidplatz Christmas market on December 19, 2016?</summary>
     <category term="Germany"/>
     <published>2026-12-18T14:59:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129?maca=en-rss-en-all-1573-rdf</id>
-    <title>Are Serbia and the EU turning a new page?</title>
-    <updated>2026-12-18T11:03:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The European Union has pledged support and financial assistance to Serbia and urged a push for reforms. Amid a power change in Belgrade, is there a genuine shift in EU-Serbia relations?
-</p>]]></content>
-    <link href="https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The European Union has pledged support and financial assistance to Serbia and urged a push for reforms. Amid a power change in Belgrade, is there a genuine shift in EU-Serbia relations?</summary>
-    <category term="World"/>
-    <published>2026-12-18T11:03:00+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,65 @@
+### 涉疏忽照顾致猫狗死亡 69岁兽医诊所业主须自辩
+
+*2026-12-29 10:13｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/cfc5ed6ab6655a96f97122013f72e1c3.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>涉疏忽照顾致猫狗死亡 69岁兽医诊所业主须自辩</em></p>
+
+（莎阿南29日讯）一名私人兽医诊所业主涉嫌疏忽照顾一只猫及一只狗，导致两只动物于去年死亡，今日被地庭谕令出庭自辩。
+
+法官诺鲁兹拉瓦蒂莫哈末诺在控方完成举证后，裁定控方已针对69岁的被告法兹拉艾妮表罪成立，因此谕令被告进入自辩阶段。
+
+法庭择定明年2月2日、10日、15日、16日及23日展开自辩程序。被告选择以宣誓方式，在证人栏供证。
+
+代表被告的律师莫哈末阿菲特里指出，辩方将传召3名证人，包括被告本人。
+
+根据控状，被告涉嫌于去年12月在没有合理理由的情况下，将上述猫狗留在诊所内无人照料，最终导致两只动物死亡。
+
+被告被控抵触2015年动物福利法令第29（1）（e）条文，并可在同法令第29（1）条文下治罪。一旦罪成，可被判罚款2万至10万令吉、监禁最长3年，或两者兼施。
+
+此案于今年7月13日开审，控方先后传召9名证人供证。
+
+控方由兽医局检控官莫哈末沙里夫及法兹里占负责。
+
+此案此前曾引起公众强烈关注，社交媒体广泛流传有关猫狗遗体的照片及视频。
+
+相关画面也显示，诊所环境卫生恶劣、缺乏妥善管理，笼子损坏，场内堆积垃圾，地面散落动物粪便。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/7c7641dfa6f38dff5073873ac0c54843.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>猫狗遗弃案接1920宗投诉 兽医局澄清适用法律条文</em></p>
+
+標籤：兽医诊所、表罪成立、自辩
+
+
+---
+### 安华以新气象迈入2027年 续改进不足履行人民委托
+
+*2026-12-29 09:46｜马新社*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fdeefc92b839df146d2e03fc3678d0c0.png?w=800&ssl=1&quality=75"></div><p align="center"><em>安华以新气象迈入2027年 续改进不足履行人民委托</em></p>
+
+（吉隆坡29日讯）首相拿督斯里安华矢言继续努力改进不足之处，履行人民所赋予的委托，并以新气象迈入新的一年。
+
+他指出，尽管在2026年取得各项成就，也经历种种挑战，但仍有许多事项需要改进，以确保国家持续前进。
+
+他今日在脸书发文说：“我们还有许多需要改进的地方，以及尚待履行的委托。若真主应允，我们将以焕然一新的决心与精神面貌，迈入新的一年。”
+
+回顾这一年的历程，安华说，2026年写下一个个故事，有欢欣的时刻、也有失去，还有日益深厚的友谊及共同欢庆的成就。
+
+他表示，政府持续致力于巩固经济、促进投资及拓展就业机会，同时增加对人民的援助及维持补贴。
+
+“在高瞻远瞩追求国家宏伟志向的同时，我们始终稳扎稳打。我们强化经济、促进投资及拓展就业机会，加强对人民的援助、维持补贴，同时持续改善教育、医疗和基础设施。”
+
+他说，政府也积极推动体制及教育改革、完善治理，并持续打击贪污及封堵纰漏。
+
+在国际层面，首相说，大马继续搭建友谊桥梁、加强合作，并倡导正义、和平及人道主义。
+
+他也为这一年来所享有的一切恩赐心怀感恩，同时省思每一次的失去，并感谢所有一路同行的人。
+
+“为了我们挚爱的马来西亚，也为了始终铭刻于心的你们。”
+
+標籤：首相、安华、回顾
+
+
+---
 ### 教部推行一年级过渡计划 助6·7岁童适应小学环境
 
 *2026-12-29 09:15｜马新社*
@@ -28,11 +90,11 @@
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/f21e6c53ae28829b14d62b42848a3cc7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>SIDEC助雪州初创企业 开拓国际市场</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Faf3a38f772032527285ee75244a4733b.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/af3a38f772032527285ee75244a4733b.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ffc36245c124137950258d99741519f99.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fc36245c124137950258d99741519f99.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd2aa5c5be3f62cd07240cb6fab1959b8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d2aa5c5be3f62cd07240cb6fab1959b8.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南29日讯）雪兰莪州持续通过各项商业考察团及策略合作，加强国际贸易网络，为本地企业创造更多进军全球市场的机会。
 
@@ -96,7 +158,7 @@ SIDEC的努力，也与雪州政府通过举办雪州国际商务峰会（SIBS�
 
 *2026-12-29 08:47｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>纵火收700·泼漆收400 男女受雇于大耳窿被捕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75"></div><p align="center"><em>纵火收700·泼漆收400 男女受雇于大耳窿被捕</em></p>
 
 （吉隆坡29日讯）一对男女涉嫌受雇于非法放贷集团（大耳窿），以每次纵火收取700令吉、泼漆收取400令吉的酬劳，犯下多宗刑事毁坏案而遭警方逮捕。
 
@@ -370,10 +432,6 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 首相拿督斯里安华于今年1月推介《2026至2035年国家教育蓝图》，并宣布从明年起，六岁儿童将可 进入小学一年级就读 。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2020/11/f4035c66cee7cb4ab31ec98acaa1b6b5.png?w=800&ssl=1&quality=75"></div><p align="center"><em>教师公开招聘每年2至3月举行 黄家和：1.6万落选者可再申请</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/5b5b348c562c6419d60ec8452820c7c5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6岁读一年级不能只看年龄 专家：六大发展是关键</em></p>
-
 標籤：6岁就读一年级、情绪、入学
 
 
@@ -510,11 +568,11 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 *2026-12-29 06:00｜Nur Aishah Mohd Amin*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/d7ae57a06c64da3f0290c414565da7f1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>LRT3带动雪州交通转型 完善首末公里接驳才能发挥效益</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fd7ae57a06c64da3f0290c414565da7f1.jpg&q=75"></div><p align="center"><em>LRT3带动雪州交通转型 完善首末公里接驳才能发挥效益</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8b0f797ac5e24641dbe4c137753902bd.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8b0f797ac5e24641dbe4c137753902bd.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/25adcf44d172f7f6feedbbf762dde78d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F25adcf44d172f7f6feedbbf762dde78d.jpg&q=75"></div>
 
 莎阿南轻快铁第三路线（LRT3），又称莎阿南线（Laluan Shah Alam），于去年 6月29日通车 ，进一步扩大雪州公共交通网络，尤其加强巴生谷西部地区的交通衔接。
 
@@ -524,7 +582,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 目前，当局也将关注重点延伸至车站周边设施的改善，确保更多民众能在日常生活中善用公共交通服务。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/bd8e9be0596c63c51f34624d939b536b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fbd8e9be0596c63c51f34624d939b536b.jpg&q=75"></div>
 
 LRT3自2015年获批以来，历经逾10年发展，期间面对成本调整、建设范围变更、工程延误及技术问题等挑战，最终才正式投入运作。
 
@@ -544,7 +602,7 @@ LRT3自2015年获批以来，历经逾10年发展，期间面对成本调整、�
 
 2026年8月15日： 为期6周的免费乘搭期结束，列车正式开始收费。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/247b4c629f8de317331526f3713e8c1b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F247b4c629f8de317331526f3713e8c1b.jpg&q=75"></div>
 
 民众使用公共交通的旅程，并非从踏上列车那一刻才开始，而是从离开住家时便已展开。
 
@@ -568,7 +626,7 @@ LRT3投入运作后，莎阿南大臣站（Stesen Dato’ Menteri）周边行人
 
 对此，雪州地方政府及旅游行政议员黄瑞林指示马来西亚国家基建公司（Prasarana）及发展商加快相关基础设施建设。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/c42bbe1bf867f27919119e6bb3fd54c2.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fc42bbe1bf867f27919119e6bb3fd54c2.png&q=75"></div>
 
 雪州交通事务行政议员黄思汉与地方政府及相关机构展开 人行道审查 ，以鉴定公共交通使用者面对的问题。
 
@@ -578,7 +636,7 @@ LRT3投入运作后，莎阿南大臣站（Stesen Dato’ Menteri）周边行人
 
 雪州所有地方政府也接获指示，针对公共交通枢纽及学校周边的行人道进行通行便利性与安全审查。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f4d2d9093c0802a5e77ceae9016e040f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff4d2d9093c0802a5e77ceae9016e040f.jpg&q=75"></div>
 
 雪州政府在2027年雪州财政预算案中宣布，将在全州增建总长35公里的行人道，方便居民前往各主要地点，包括公共交通车站。
 
@@ -590,7 +648,7 @@ LRT3投入运作后，莎阿南大臣站（Stesen Dato’ Menteri）周边行人
 
 不过，厢型车数量有限，以及等候时间过长，尤其在交通高峰时段，仍是乘客面对的挑战。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3be6c35cb9fe5956f0535dfc7a39fbf7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3be6c35cb9fe5956f0535dfc7a39fbf7.jpg&q=75"></div>
 
 LRT3通车时，也获得40辆接驳巴士支援，涵盖13条路线及323个停靠站；另外还有44辆电召客货车，服务范围覆盖20个地区。
 
@@ -600,7 +658,7 @@ LRT3通车时，也获得40辆接驳巴士支援，涵盖13条路线及323个停
 
 这些措施旨在配合《第二雪兰莪计划》（RS-2）所制定的目标，将公共交通使用率提高至60%。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/5b47fa8f33b4b4f85a5c982394f6a569.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F5b47fa8f33b4b4f85a5c982394f6a569.png&q=75"></div>
 
 LRT3通车为沿线地区带来变化，不仅缩短日常通勤时间，也为当地商家及旅游业开拓新机会。
 
@@ -624,7 +682,7 @@ LRT3的启用，也配合雪州发展机构（PKNS）主导、总值30亿令吉�
 
 这项以公共交通为导向的发展计划（TOD），整合商业区、住宅区、公共设施及交通网络，旨在重新带动莎阿南市中心的发展。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/819370c9079138824c91869afd50db4e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F819370c9079138824c91869afd50db4e.jpg&q=75"></div>
 
 LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯。
 
@@ -642,7 +700,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 *2026-12-29 05:23｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/65780f4972a1c7b98545dbee1109d36a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安华促各造善用任期 专注造福人民与经济发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F65780f4972a1c7b98545dbee1109d36a.jpg&q=75"></div><p align="center"><em>安华促各造善用任期 专注造福人民与经济发展</em></p>
 
 （怡保29日讯） 首相拿督斯里安华 强调，各方须充分利用本届政府任期所剩的一年时间，专注于行政事务、人民福祉及国家经济发展。
 
@@ -668,9 +726,9 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 *2026-12-29 04:59｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/04/380b86eeb3b3fb396ab054b0a1b57dd2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大马谴责美国袭击古巴事件 吁国际社会介入免局势升级</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F04%2F380b86eeb3b3fb396ab054b0a1b57dd2.jpg&q=75"></div><p align="center"><em>大马谴责美国袭击古巴事件 吁国际社会介入免局势升级</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/46be63c72b1aeff7b73dbd416b090351.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F46be63c72b1aeff7b73dbd416b090351.jpg&q=75"></div>
 
 （吉隆坡29日讯）马来西亚谴责周一发生的古巴遇袭事件，有关行动严重违反《联合国宪章》，并呼吁国际社会紧急介入，以防止该区域局势进一步动荡。
 
@@ -698,7 +756,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 首相拿督斯里安华驳斥指控，否认曾为撤换副首相拿督斯里阿末扎希而进行内阁改组，并强调阿末扎希早在内阁改组前就已辞职。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/089a0985cad3d8e8fd7ec5938da4c83f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>否认为撤换扎希而改组内阁 安华：对方早已辞职</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F089a0985cad3d8e8fd7ec5938da4c83f.jpg&q=75"></div><p align="center"><em>否认为撤换扎希而改组内阁 安华：对方早已辞职</em></p>
 
 （吉隆坡29日讯）首相拿督斯里安华驳斥指控，否认为撤换副首相拿督斯里阿末扎希而进行内阁改组，并强调阿末扎希早在内阁改组前就已辞职。
 
@@ -724,99 +782,11 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 
 ---
-### 两年营业执照减商家负担 市议员吁评估标准公平落实
-
-*2026-12-29 04:45｜刘淑美*
-
-市议员普遍认同雪州政府为商家提供两年营业执照的新措施有助减轻商家行政负担，但认为当局仍须厘清评估标准、简化申请程序，并确保新旧商家公平受惠。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/e0585c70ac1af9ece85a77f89adc604d.png?w=800&ssl=1&quality=75"></div><p align="center"><em>两年营业执照减商家负担 市议员吁评估标准公平落实</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/419c92806c8fe4fd0cbc1dede055c3a5.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/3cd73758e831e240235b56e53c6a6b52.jpg?w=800&ssl=1&quality=75"></div>
-
-（莎阿南29日讯）雪兰莪州政府明年起为合规纪录良好的商家提供两年营业执照，受访雪州地方政府市议员普遍认同新措施有助减轻商家行政负担，但认为当局仍须厘清评估标准、简化申请程序，并确保新旧商家公平受惠。
-
-《雪兰莪媒体》抽样电访雪州地方政府市议员时，受访者指出，将营业执照有效期从一年延长至两年，可减少商家每年重复提交文件、缴付费用及亲自前往市议会办理手续的麻烦，让业者能更专注于日常经营。
-
-有市议员指出，办公室商家的经营模式相对稳定，通常也有较长期的经营规划，因此会更欢迎两年执照制度；反观饮食业的经营流动性较高，部分业者可能在一年内结束营业，若已缴付的两年执照费用无法退还，或会降低他们申请的意愿。
-
-受访者也强调，地方政府应公开、透明地制定合规评估标准，明确列明良好纪录的具体条件，并确保各地方政府采用一致的执行准则。
-
-他们认为，新开业商家也应有机会申请两年营业执照，避免因缺乏过往经营纪录而被排除在新措施之外。
-
-他们也指出，政策成效不应只以审批速度作为衡量标准，还应考量商家满意度、行政程序是否真正简化，以及地方政府是否定期收集业者反馈，确保两年营业执照制度切实回应商家的经营需求。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/af47dac7f85b79f40809bb0f20ac9925.jpg?w=800&ssl=1&quality=75"></div>
-
-据《雪兰莪媒体》此前报道，雪州地方政府、旅游及新村事务行政议员拿督黄瑞林指出，这项 “雪州人民速度”的政策 （Dasar Speed Rakyat）旨在减少官僚程序、节省时间，并简化商家与地方政府之间的事务。
-
-“大臣已指示，凡是没有问题、未被列入黑名单且拥有良好纪录的商家，营业执照可获批为期两年，这是全新的突破，也是所有商家的好消息。他们可以一次缴付两年的执照费用，之后才进行重新评估。”
-
-郑闻捷：两年执照应一视同仁 新商家也有申请机会
-
-梳邦再也市议员郑闻捷认为，地方政府应进一步简化申请程序，并让新开业商家也有机会享有这项便利，避免因缺乏经营纪录而被排除在外。
-
-他说，两年更新一次营业执照，可减少商家每年重复提交相同文件及亲自前往市政厅办理手续的麻烦，让业者有更多时间专注于经营生意。
-
-不过，他指出，梳邦再也市政厅（MBSJ）目前尚未深入讨论合规纪录的具体评估标准，但他认为，有关条件必须公开透明，并制定具体及可量化的准则，同时通过官方网站公布，让商家清楚了解申请资格。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/3d2768676e09b91ad61701c308df5d1e.jpg?w=800&ssl=1&quality=75"></div>
-
-针对新商家可能因缺乏过往经营纪录而无法申请两年执照的问题，他建议地方政府也应让新业者享有同样待遇，惟一旦出现违规行为，营业执照仍可依法吊销。
-
-“MBSJ目前已采取类似措施，对于尚未完全符合条件的商家，会先发出临时营业执照，待业者达到相关要求后，再转换为正式营业执照。”
-
-他强调，加快审批并不意味着降低营业执照标准，而是减少不必要的行政程序，商家依然必须遵守市政厅规定，环境、交通、公共安全及周边居民利益也不会因此受到忽略。
-
-“目前市政厅已有不少程序数码化，整体人手尚可应付，加上改为两年更新一次后，每年需要处理的续期申请将减少，预计也能减轻行政工作量。”
-
-郑闻捷指出，在商家方面，更希望地方政府整合各项申请程序，让业者能够通过单一部门办理手续，而不是分别向不同部门提交申请。
-
-他说，目前招牌及广告申请由不同部门负责，涉及图则的申请则须交由其他部门处理，一般商家往往难以掌握正确的申请管道，甚至因程序繁琐而放弃申请，或额外花钱聘请代办人员处理。
-
-“若商家只需向一个部门提交申请，再由市政厅内部协调相关部门跟进，将有助于减少行政障碍。”
-
-他也指出，虽然营业执照申请已逐步数码化，但商家提交申请表格时仍须亲自前往市政厅，因此希望未来能进一步完善线上申请及部门协调机制。
-
-谈及政策成效，他认为不能单以审批速度作为衡量标准，还应检视繁文缛节是否减少，以及市政厅是否定期收集商家意见，并根据反馈持续改善执行方式。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/a6717b3cedc8b52c4fd3f2a7bc497452.jpg?w=800&ssl=1&quality=75"></div>
-
-加影市议员陈狄源指出，地方政府若要加快审批速度，除了简化程序也必须增加执照组及建筑管制组的人手。
-
-“目前每项申请都需要相关部门派员到场检查，但以现有人力，有时需要一至两个星期才能安排上门检查，增加申请者的等待时间。”
-
-至于如何在加快审批的同时兼顾环境、交通及公共安全，他相信，两年营业执照措施主要适用于低风险行业；至于收废铁及娱乐业等较高风险行业，仍须经过警方背景审核，而有关审核一般需要两至三个月。
-
-他认为，评估这项政策的成效，除了审批效率，也应考虑不同行业的实际需求，以及商家对两年执照制度的接受程度。
-
-“除了营业执照更新程序，商家在装修方面也面对不少行政障碍，部分工程因涉及风水等因素，必须取得消拯局或其他相关单位的支持信，导致审批过程耗时。”
-
-他举例，一些新兴行业过去缺乏明确的作业指南，例如露营业，地方政府当时必须向森林局、规划局及州旅游局等多个单位征询意见，才能制定执照申请条件，整个过程接近一年，最终业者因无法继续等待而放弃。
-
-士拉央市议员余深恩对此表示欢迎，认为新措施不仅能减轻商家的行政负担，也是一种奖励守法商家的方式。
-
-不过，他指出，士拉央市议会（MPS）至今尚未接获州政府有关落实新措施的正式指示，加上2027年营业执照更新工作已于10月中旬展开，许多商家已完成续期，因此短期内能否落实仍存变数。
-
-他说，新措施原本旨在为商家提供便利，但由于执照更新工作已经启动，部分商家已按照现有制度完成申请，可能影响新措施的即时推行。
-
-针对如何界定合规纪录良好的商家，他认为，相关评估相信仍须依据现有评分制度，惟雪州各地方政府目前各有不同的指南，因此在评估标准方面未必能够让所有商家认同。
-
-他说，士拉央市议会于今年4月推出i-Lesen，让商家可直接通过线上平台更新营业执照，若商家没有违规纪录且文件齐全，最快可在2小时内完成更新手续。
-
-至于涉及问题的申请，如商家被列入黑名单或曾接获罚单，则须亲自前往市议会办理。
-
-標籤：营业执照、市议员、雪州人民速度政策
-
-
----
 ### 政府重组合法稻米种子分配机制 确保透明公平·惠及稻农
 
 *2026-12-29 04:34｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/745f6ec0e9b7a66d7087d36616fb53e8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>政府重组合法稻米种子分配机制 确保透明公平·惠及稻农</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F745f6ec0e9b7a66d7087d36616fb53e8.jpg&q=75"></div><p align="center"><em>政府重组合法稻米种子分配机制 确保透明公平·惠及稻农</em></p>
 
 （吉隆坡29日讯）农业及粮食安全部将重组合法稻米种子（BPS）补贴配额的分配机制，确保有关机制更透明、公平及奏效。
 
@@ -982,37 +952,91 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 
 ---
-### 垂直学校试点计划锁定4地点 倪可敏：满足高密度住宅需求
+### 两年营业执照减商家负担 市议员吁评估标准公平落实
 
-*2026-12-29 02:43｜马新社*
+*2026-12-29 04:45｜刘淑美*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F106860ad38a56abdeb683fb551d47ff0.webp&q=75"></div><p align="center"><em>垂直学校试点计划锁定4地点 倪可敏：满足高密度住宅需求</em></p>
+市议员普遍认同雪州政府为商家提供两年营业执照的新措施有助减轻商家行政负担，但认为当局仍须厘清评估标准、简化申请程序，并确保新旧商家公平受惠。
 
-（吉隆坡29日讯）房屋及地方政府部长倪可敏指出，该部已鉴定4个地点，用于实施垂直学校试点计划，以满足高密度住宅区对教育设施的需求，并确保城市发展与充足的社会设施配套同步推进。
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/e0585c70ac1af9ece85a77f89adc604d.png?w=800&ssl=1&quality=75"></div><p align="center"><em>两年营业执照减商家负担 市议员吁评估标准公平落实</em></p>
 
-他向马新社表示，该部通过城市及乡村规划局，已针对高密度地区制定《多层住宅计划垂直学校规划指南》。
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/419c92806c8fe4fd0cbc1dede055c3a5.jpg?w=800&ssl=1&quality=75"></div>
 
-他说，4个地点分别是布城的昌明城市（Kota MADANI）、槟城北海的昌明人才家园（Rumah Bakat MADANI）、蕉赖的昌明住宅（Residensi Aman MADANI），以及武吉加里尔昌明城（Bandar MADANI）。
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/3cd73758e831e240235b56e53c6a6b52.jpg?w=800&ssl=1&quality=75"></div>
 
-“武吉加里尔昌明城项目，拟采用15分钟步行友善城市规划理念，将配备有盖人行道连接各种基本设施，如卫生诊所、垂直学校、休闲区等。”
+（莎阿南29日讯）雪兰莪州政府明年起为合规纪录良好的商家提供两年营业执照，受访雪州地方政府市议员普遍认同新措施有助减轻商家行政负担，但认为当局仍须厘清评估标准、简化申请程序，并确保新旧商家公平受惠。
 
-倪可敏提到，社会设施的规划必须将人口结构变化纳入考量，根据大马统计局数据，国内平均家庭人数从2022年的3.8人降至2024年的3.7人，同时家庭总数及住宅单位数量则有所增加。
+《雪兰莪媒体》抽样电访雪州地方政府市议员时，受访者指出，将营业执照有效期从一年延长至两年，可减少商家每年重复提交文件、缴付费用及亲自前往市议会办理手续的麻烦，让业者能更专注于日常经营。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F3c241bdc737e03330645ef0dd057faf1.jpg&q=75"></div>
+有市议员指出，办公室商家的经营模式相对稳定，通常也有较长期的经营规划，因此会更欢迎两年执照制度；反观饮食业的经营流动性较高，部分业者可能在一年内结束营业，若已缴付的两年执照费用无法退还，或会降低他们申请的意愿。
 
-他表示，城市发展不仅须满足居民的物质需求，也必须保障社区的社会福祉、安全、隐私及舒适度。
+受访者也强调，地方政府应公开、透明地制定合规评估标准，明确列明良好纪录的具体条件，并确保各地方政府采用一致的执行准则。
 
-他说，地方政府依据发展规划及相关指南，对发展项目进行规划与管制，内容涵盖发展布局、建筑物之间的距离、开放空间及社区设施等方面。
+他们认为，新开业商家也应有机会申请两年营业执照，避免因缺乏过往经营纪录而被排除在新措施之外。
 
-为加强居民间的社会互动，房地部也通过URBANICE Malaysia推行社区空间（RUKOM）计划，将人民组屋区的闲置空间改造成具包容性的社区互动中心。
+他们也指出，政策成效不应只以审批速度作为衡量标准，还应考量商家满意度、行政程序是否真正简化，以及地方政府是否定期收集业者反馈，确保两年营业执照制度切实回应商家的经营需求。
 
-此外，该部通过国家景观局，截至去年10月已在全国建设317座昌明休闲公园，为民众提供绿地、休闲设施及社交空间。
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/af47dac7f85b79f40809bb0f20ac9925.jpg?w=800&ssl=1&quality=75"></div>
 
-倪可敏提及，2027年财政预算案拨出7亿令吉，以提升公共厕所、昌明摊位、休闲公园及其他惠及居民的公共设施。
+据《雪兰莪媒体》此前报道，雪州地方政府、旅游及新村事务行政议员拿督黄瑞林指出，这项 “雪州人民速度”的政策 （Dasar Speed Rakyat）旨在减少官僚程序、节省时间，并简化商家与地方政府之间的事务。
 
-他说，政府也关注低价及中价分层住宅的维修保养问题，其中拨出6500万令吉予大马房屋维修基金，以及4725万令吉予房屋维修计划，确保住宅建筑物及设施保持良好、安全及舒适的居住状况。
+“大臣已指示，凡是没有问题、未被列入黑名单且拥有良好纪录的商家，营业执照可获批为期两年，这是全新的突破，也是所有商家的好消息。他们可以一次缴付两年的执照费用，之后才进行重新评估。”
 
-標籤：垂直学校、倪可敏、试点计划
+郑闻捷：两年执照应一视同仁 新商家也有申请机会
+
+梳邦再也市议员郑闻捷认为，地方政府应进一步简化申请程序，并让新开业商家也有机会享有这项便利，避免因缺乏经营纪录而被排除在外。
+
+他说，两年更新一次营业执照，可减少商家每年重复提交相同文件及亲自前往市政厅办理手续的麻烦，让业者有更多时间专注于经营生意。
+
+不过，他指出，梳邦再也市政厅（MBSJ）目前尚未深入讨论合规纪录的具体评估标准，但他认为，有关条件必须公开透明，并制定具体及可量化的准则，同时通过官方网站公布，让商家清楚了解申请资格。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/3d2768676e09b91ad61701c308df5d1e.jpg?w=800&ssl=1&quality=75"></div>
+
+针对新商家可能因缺乏过往经营纪录而无法申请两年执照的问题，他建议地方政府也应让新业者享有同样待遇，惟一旦出现违规行为，营业执照仍可依法吊销。
+
+“MBSJ目前已采取类似措施，对于尚未完全符合条件的商家，会先发出临时营业执照，待业者达到相关要求后，再转换为正式营业执照。”
+
+他强调，加快审批并不意味着降低营业执照标准，而是减少不必要的行政程序，商家依然必须遵守市政厅规定，环境、交通、公共安全及周边居民利益也不会因此受到忽略。
+
+“目前市政厅已有不少程序数码化，整体人手尚可应付，加上改为两年更新一次后，每年需要处理的续期申请将减少，预计也能减轻行政工作量。”
+
+郑闻捷指出，在商家方面，更希望地方政府整合各项申请程序，让业者能够通过单一部门办理手续，而不是分别向不同部门提交申请。
+
+他说，目前招牌及广告申请由不同部门负责，涉及图则的申请则须交由其他部门处理，一般商家往往难以掌握正确的申请管道，甚至因程序繁琐而放弃申请，或额外花钱聘请代办人员处理。
+
+“若商家只需向一个部门提交申请，再由市政厅内部协调相关部门跟进，将有助于减少行政障碍。”
+
+他也指出，虽然营业执照申请已逐步数码化，但商家提交申请表格时仍须亲自前往市政厅，因此希望未来能进一步完善线上申请及部门协调机制。
+
+谈及政策成效，他认为不能单以审批速度作为衡量标准，还应检视繁文缛节是否减少，以及市政厅是否定期收集商家意见，并根据反馈持续改善执行方式。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/a6717b3cedc8b52c4fd3f2a7bc497452.jpg?w=800&ssl=1&quality=75"></div>
+
+加影市议员陈狄源指出，地方政府若要加快审批速度，除了简化程序也必须增加执照组及建筑管制组的人手。
+
+“目前每项申请都需要相关部门派员到场检查，但以现有人力，有时需要一至两个星期才能安排上门检查，增加申请者的等待时间。”
+
+至于如何在加快审批的同时兼顾环境、交通及公共安全，他相信，两年营业执照措施主要适用于低风险行业；至于收废铁及娱乐业等较高风险行业，仍须经过警方背景审核，而有关审核一般需要两至三个月。
+
+他认为，评估这项政策的成效，除了审批效率，也应考虑不同行业的实际需求，以及商家对两年执照制度的接受程度。
+
+“除了营业执照更新程序，商家在装修方面也面对不少行政障碍，部分工程因涉及风水等因素，必须取得消拯局或其他相关单位的支持信，导致审批过程耗时。”
+
+他举例，一些新兴行业过去缺乏明确的作业指南，例如露营业，地方政府当时必须向森林局、规划局及州旅游局等多个单位征询意见，才能制定执照申请条件，整个过程接近一年，最终业者因无法继续等待而放弃。
+
+士拉央市议员余深恩对此表示欢迎，认为新措施不仅能减轻商家的行政负担，也是一种奖励守法商家的方式。
+
+不过，他指出，士拉央市议会（MPS）至今尚未接获州政府有关落实新措施的正式指示，加上2027年营业执照更新工作已于10月中旬展开，许多商家已完成续期，因此短期内能否落实仍存变数。
+
+他说，新措施原本旨在为商家提供便利，但由于执照更新工作已经启动，部分商家已按照现有制度完成申请，可能影响新措施的即时推行。
+
+针对如何界定合规纪录良好的商家，他认为，相关评估相信仍须依据现有评分制度，惟雪州各地方政府目前各有不同的指南，因此在评估标准方面未必能够让所有商家认同。
+
+他说，士拉央市议会于今年4月推出i-Lesen，让商家可直接通过线上平台更新营业执照，若商家没有违规纪录且文件齐全，最快可在2小时内完成更新手续。
+
+至于涉及问题的申请，如商家被列入黑名单或曾接获罚单，则须亲自前往市议会办理。
+
+標籤：营业执照、市议员、雪州人民速度政策
 
 
 ---
@@ -1110,7 +1134,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 龙邦新村民众会堂急需撥款提升，以便為村民提供舒適的活动場所。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fad73523ba4cd78a3f0f01746eba83ba0.jpg&q=75"></div><p align="center"><em>盼获拨款提升民众会堂 邓月嫦：多项设施损坏</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ad73523ba4cd78a3f0f01746eba83ba0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>盼获拨款提升民众会堂 邓月嫦：多项设施损坏</em></p>
 
 （龙邦29日讯）龙邦新村民众会堂急需拨款提升，以便为村民提供舒适的活动场所。
 
@@ -1132,7 +1156,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 龙邦新村今年获拨17万令吉新村拨款，以提升沟渠、篮球场与局部路段。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F9c0fabd5f0ee55a4922d4d5d01a629ac.jpg&q=75"></div><p align="center"><em>雪州拨15万提升李金狮新村民众会堂 蔡伟杰：打造舒适社区活动空间</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/9c0fabd5f0ee55a4922d4d5d01a629ac.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州拨15万提升李金狮新村民众会堂 蔡伟杰：打造舒适社区活动空间</em></p>
 
 標籤：龙邦新村、邓月嫦、民众会堂
 
@@ -1400,7 +1424,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 *2026-12-28 09:37｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe06e8b85e53b0529f7b1bf7a18109ab3.jpg&q=75"></div><p align="center"><em>40名学生获返校现金援助 阿兹里助家庭减轻开销</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e06e8b85e53b0529f7b1bf7a18109ab3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>40名学生获返校现金援助 阿兹里助家庭减轻开销</em></p>
 
 （莎阿南28日讯）莎阿南国会议员阿兹里向40名学生发放现金援助，协助有需要的家庭应付开学前的用品开销，减轻家长的经济压力。
 
@@ -1420,7 +1444,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 *2026-12-28 09:27｜刘淑美*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F8667c93a1571f18ff6ecfef840940932.jpg&q=75"></div><p align="center"><em>SMUE申请需求殷切 王诗棋促增额至10万</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/8667c93a1571f18ff6ecfef840940932.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>SMUE申请需求殷切 王诗棋促增额至10万</em></p>
 
 （沙登28日讯）史里肯邦安区州议员王诗棋促请雪州政府明年重新开放 雪州乐龄亲善基金（SMUE） 及残障人士亲善计划（SMIS）的申请，并建议将申请名额增加至至少10万个，让更多符合资格的乐龄人士及残障人士受惠。
 
@@ -1432,7 +1456,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 “我们也希望明年第一季度举行的雪州议会，能够为这项计划带来好消息。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F09%2F5e1b4d6249ece906ee3527b67aeee8c1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/09/5e1b4d6249ece906ee3527b67aeee8c1.jpg?w=800&ssl=1&quality=75"></div>
 
 她指出，雪州目前已逐步迈入银发社会，因此州政府有必要进一步完善乐龄人士福利，同时推动更多乐龄友善政策，以照顾人口老龄化所带来的需求。
 
@@ -1454,7 +1478,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 *2026-12-28 08:15｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=70"></div><p align="center"><em>【甘榜布迪曼土崩】已移除坠落巨石 料今午重开路段</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ede05171f7f43f889c7365e0c11b1d2c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【甘榜布迪曼土崩】已移除坠落巨石 料今午重开路段</em></p>
 
 （莎阿南28日讯）雪兰莪州巴生县中路甘榜布迪曼（Kampung Budiman）于本月25日发生 土崩事故 后，当局已完成现场的巨石移除工作。
 
@@ -1505,28 +1529,6 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 尽管印尼仍是雪州最大的医疗旅游市场，但雪州旅游局正积极开拓新市场，包括中国、印度、中东、日本及其他东南亚国家。
 
 標籤：王诗棋、银发经济、旅游配套
-
-
----
-### 勿等大选才思考投票 王诗棋吁选民从现起评估打分
-
-*2026-12-28 07:36｜刘淑美*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F0d7d00eeeb7b42a6e8ddba8c666b77a6.png&q=75"></div><p align="center"><em>勿等大选才思考投票 王诗棋吁选民从现起评估打分</em></p>
-
-随着2027年及2028年分别可能迎来全国大选及雪州选举，史里肯邦安区州议员王诗棋呼吁选民善用选前这段时间，审视及评估各人民代议士的服务表现，以便在大选来临时作出明智选择。
-
-王诗棋指出，雪州下一届州选预计于2028年举行，意味着选民仍有充足时间观察及评估州议员的工作表现。
-
-“大家也应该教育新选民，如何审视各政党、政治人物及议员的表现，包括评估他们是否达到人民的期望，以及是否真正兑现竞选宣言，而非只是空口承诺。”
-
-她今日出席派发保健品及鸡精予200名沙登年长村民的活动后指出，选民无需等到大选来临才开始思考如何投下神圣一票，而是可以从现在开始，逐步了解及评估各人民代议士的表现。
-
-“除了雪州希盟的人民代议士，大家也应该衡量及评估反对党领袖和议员的表现。”
-
-她指出，当人民代议士积极履行职责及服务人民时，选民也应同时发挥监督作用，确保人民代议士履行职责。
-
-標籤：王诗棋、选举、选民
 
 
 ---
@@ -2316,7 +2318,7 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 *2025-10-17 01:00｜蔡琦淮*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F7c7641dfa6f38dff5073873ac0c54843.jpg&q=75"></div><p align="center"><em>【街头，不该是它唯一的家5/5】当收容所不再堪重负 市议员：制度与公众意识为关键</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/7c7641dfa6f38dff5073873ac0c54843.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【街头，不该是它唯一的家5/5】当收容所不再堪重负 市议员：制度与公众意识为关键</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F06%2Ffea6ea90a4afd512c8b9bd50424dee33.jpg&q=75"></div>
 

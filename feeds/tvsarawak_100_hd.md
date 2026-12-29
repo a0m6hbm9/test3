@@ -1,3 +1,27 @@
+### 晋南市考察镇江数码科技 探索AI应用推动智慧城市
+
+*2026-12-29 09:29｜Jeeridyne*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-1.42.07-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+（镇江市29日讯）为加快智慧城市发展步伐，古晋南市市长拿督黄鸿圣日前率团参访中国江苏省镇江市数据要素创新中心，深入了解人工智能、数据管理及数码科技在智慧城市建设与城市治理方面的实际应用，探索提升市政服务效率的新途径。
+
+该创新中心由镇江市数据集团与中国移动镇江分公司联合建设，并于今年12月正式投入运营，旨在打造一个促进数据流通、科技创新及人工智能应用的公共服务平台。
+
+访问期间，黄鸿圣及代表团听取镇江市数据集团董事长何辉鹏的简报，了解该中心在数据开发与人工智能应用方面所取得的成果，以及公共数据运营和数据产品交易等方面的运作模式。
+
+此外，该中心也为人工智能及机器人领域的初创企业提供科技研发、技术创新及产业孵化平台，助力新兴科技产业发展。
+
+对古晋南市市政局而言，此次考察不仅有助于深入了解数据与人工智能技术发展趋势，也为如何善用相关科技，优化市政服务、加强城市管理、提升行政效率及公共服务素质，提供宝贵参考经验。
+
+随着古晋南市市政局持续推进智慧城市发展议程，该局也期待与镇江市进一步探讨在数据管理、人工智能及数码解决方案等领域的合作机会，借助科技创新应对本地城市发展所面临的挑战，为市民提供更高效、便捷的公共服务，进一步改善居民生活素质。
+
+此次访问也为古晋南市与镇江市深化现有友好城市关系创造契机，推动双方合作进一步拓展至科技创新及智慧城市建设领域，实现优势互补与共同发展。
+
+随同参与此次考察者还包括古晋南市市议员郑神彬，以及市政局高级助理秘书刘丽莲。
+
+
+---
 ### 鲁卡尼斯曼任高教部长 砂盟内阁代表增至6人
 
 *2026-12-29 08:41｜Jeeridyne*
@@ -122,81 +146,31 @@
 
 
 ---
-### 中六津贴下月25日发放 逾10万学生各获2500令吉
+### Pendidikan percuma anak Sarawak di UNIMAS semakin hampir direalisasikan
 
-*2026-12-29 08:06｜Siaw Yan*
+*2026-12-28 14:21｜Ahmad Burhanuddin*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-65-4.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222009.784.png&q=75"></div>
 
-（布城29日讯）全国共有10万8195名中六学生将从2027年1月25日起，陆续获得总额2500令吉的生活津贴，涉及拨款达1亿2000万令吉。
+KOTA SAMARAHAN, 28 Dis: Hasrat Kerajaan Sarawak untuk memperluaskan kemudahan pendidikan tinggi percuma kepada anak Sarawak yang melanjutkan pengajian di Universiti Malaysia Sarawak (UNIMAS) semakin hampir menjadi kenyataan.
 
-教育部日常学校管理组主任莫哈末哈纳菲表示，凡拥有大马公民身份的中六学生，均有资格领取这项津贴，但不包括2026年第三学期的学生，因为他们已完成学业，并于今年参加大马高级教育文凭（STPM）考试。
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, rundingan berhubung perkara itu sedang berlangsung dan menunjukkan perkembangan positif ke arah membolehkan Kerajaan Sarawak membiayai kos pengajian anak tempatan di universiti berkenaan.
 
-他说，首阶段津贴将以现金方式发放，第二阶段则通过银行账户汇款。由于涉及的款项数额较大，因此鼓励学生开设银行账户。
+“Kita sedang mengadakan rundingan dan sekiranya berjalan lancar, kemungkinan pengajian anak Sarawak di UNIMAS juga akan dibiayai oleh Kerajaan Sarawak.
 
-“津贴将按学期发放，每个学期发放一次。2500令吉将分3个学期发放，学生每学期可获得约800令吉，而非每学期2500令吉。”
+“Perkara ini sudah semakin hampir dan itulah yang saya berani umumkan malam ini,” katanya.
 
-他今日在布城出席媒体汇报会时，如是表示。
+Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
 
-首相拿督斯里安华于今年10月9日在国会下议院提呈2027年财政预算案时宣布，政府首次为中六学生提供生活津贴，待遇与大学预科班学生相同，当时预计全国有9万名中六学生受惠。
+Menurutnya, Kerajaan Sarawak memperuntukkan RM250 juta tahun ini bagi membiayai pengajian anak Sarawak di peringkat universiti termasuk di Universiti Teknologi Swinburne dan Universiti Curtin.
 
-莫哈末哈纳菲指出，至于2027年6月入读中六第一学期的学生，教育部将在核实学生资料后发放津贴，以确保只有仍在籍的学生能够获得有关援助。
+Katanya, inisiatif berkenaan terbuka kepada anak Sarawak tanpa mengira latar belakang, dengan Kerajaan Sarawak menanggung kos pengajian mereka di institusi terbabit.
 
-他希望这项津贴能够帮助学生应付求学开销，尤其是交通费及购买阅读材料的费用。
+“Tanpa mengira latar belakang, apabila anak Sarawak memasuki universiti berkenaan, mereka dapat mengikuti pengajian secara percuma kerana kerajaan akan membiayai pengajian mereka,” ujarnya.
 
-他说，教育部相信，已具备独立生活能力的中六学生，能够善用这笔津贴，满足自身的学习需求。
+Abang Johari berkata, peluasan kemudahan pendidikan percuma itu merupakan sebahagian daripada komitmen Kerajaan Sarawak untuk melahirkan lebih ramai tenaga kerja tempatan berpendidikan tinggi dan berkemahiran.
 
-另一方面，教育部课程发展组学前教育部门副主任哈丽娜表示，政府将在2027年落实为期4周的一年级过渡计划（PTTS），协助6岁及7岁学生适应小学学习环境。
-
-她说，这项计划主要涵盖4个方面，即身心与情绪适应、日常生活管理、社交互动及学习适应。
-
-有关计划分为两个阶段，分别是为期两周的适应阶段及两周的准备阶段。不过，教师可根据学生的实际情况及发展程度，灵活调整实施时间。
-
-她指出，过渡计划有助于学生适应校园环境、建立自信及做好面对转变的准备，尤其是未曾接受学前教育的学生。
-
-在适应阶段，学生将通过寓教于乐的方式，熟悉课堂常规、认识新同学及校园环境，同时掌握基本读写和运算能力。
-
-准备阶段则着重于主题式及项目式学习活动，以培养学生的学习兴趣，并为正式学习做好准备。
-
-哈丽娜补充，这项计划除了帮助学生适应小学生活，也有助于减轻家长对孩子适应能力的担忧，同时让教师更好地了解学生的需求，尤其是6岁入学的学生。
-
-
----
-### Tiong harap Henry bertenang, pertimbang semula peletakan jawatan
-
-*2026-12-28 09:27｜Madeline Dugat*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T171851.400.png&q=75"></div>
-
-KUCHING, 28 Dis: Presiden Parti Demokratik Progresif (PDP), Datuk Seri Tiong King Sing berharap Datuk Henry Harry Jinep bertenang dan mempertimbangkan semula keputusannya meletakkan jawatan sebagai timbalan presiden parti itu.
-
-Tiong berkata, beliau kesal dengan keputusan berkenaan, namun berharap Henry memberi ruang kepada parti untuk meneliti langkah seterusnya.
-
-“Saya kesal Henry meletakkan jawatan sebagai timbalan presiden. Saya berharap beliau dapat bertenang dan mempertimbangkan semula keputusannya.
-
-“Selepas itu, kita akan melihat langkah seterusnya yang boleh diambil,” katanya.
-
-Beliau berkata demikian kepada pemberita selepas Mesyuarat Majlis Kepimpinan Tertinggi Gabungan Parti Sarawak (GPS) di Ibu Pejabat Parti Pesaka Bumiputera Bersatu (PBB), hari ini.
-
-Menurut Tiong, pejabat PDP telah menerima surat peletakan jawatan berkenaan dan perkara itu akan dibawa ke mesyuarat majlis tertinggi parti untuk perbincangan lanjut.
-
-Mengulas kedudukan Henry dalam pembentukan Kabinet Sarawak, beliau menjelaskan bahawa PDP sebelum ini telah mencadangkan nama Henry untuk mengisi jawatan menteri penuh.
-
-Katanya, cadangan itu selaras dengan permintaan PDP untuk mendapatkan satu jawatan menteri penuh dan dua jawatan timbalan menteri dalam barisan pentadbiran negeri.
-
-Bagaimanapun, Tiong menegaskan bahawa pelantikan anggota kabinet merupakan hak prerogatif Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg.
-
-“Henry Jinep telah dicadangkan untuk mengisi jawatan menteri penuh. Namun, Premier mempunyai hak untuk memilih individu yang difikirkan sesuai bagi mengisi jawatan berkenaan dan kita perlu menghormati keputusan yang telah dibuat,” ujarnya.
-
-Dalam pada itu, Tiong berkata, PDP perlu mengambil kira kedudukan parti yang mempunyai enam kerusi Dewan Undangan Negeri (DUN), dengan lima wakil berada di peringkat negeri selepas beliau berkhidmat di peringkat Persekutuan.
-
-Menurutnya, parti itu menerima tiga jawatan dalam barisan Kabinet Sarawak, bersamaan kira-kira 50 peratus daripada jumlah wakil DUN PDP.
-
-Mengulas kemungkinan berlaku pergolakan dalaman susulan peletakan jawatan Henry, Tiong menafikan perkara itu dan menegaskan tiada konflik dalam parti.
-
-Beliau turut mengingatkan bahawa Henry masih memegang jawatan timbalan menteri dan boleh meneruskan tanggungjawab dalam pentadbiran kerajaan negeri.
-
-Terdahulu, Henry mengumumkan peletakan jawatannya sebagai Timbalan Presiden PDP susulan pengumuman barisan Kabinet Sarawak bagi penggal 2026–2030.-TVS
+Menurutnya, usaha berkenaan penting bagi membangunkan modal insan berkualiti yang mampu menambah nilai kepada sumber negeri, sekali gus memenuhi keperluan tenaga pakar dalam mendepani perkembangan ekonomi baharu Sarawak.-TVS
 
 
 ---
@@ -223,34 +197,6 @@ Katanya, Kerajaan Sarawak mempunyai peruntukan bagi melaksanakan projek pembangu
 Dalam pada itu, Abang Johari turut menyentuh latar belakang profesional Dr Dayang Nurfizawati atau lebih dikenali sebagai Dr Fifi yang mempunyai pengalaman dalam industri minyak dan gas antarabangsa.
 
 Beliau berharap pengalaman dan kepakaran yang dimiliki wakil rakyat berkenaan dapat dimanfaatkan untuk membawa pembangunan dan meningkatkan kesejahteraan masyarakat di kawasan Muara Tuang.-TVS
-
-
----
-### Pendidikan percuma anak Sarawak di UNIMAS semakin hampir direalisasikan
-
-*2026-12-28 14:21｜Ahmad Burhanuddin*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T222009.784.png&q=75"></div>
-
-KOTA SAMARAHAN, 28 Dis: Hasrat Kerajaan Sarawak untuk memperluaskan kemudahan pendidikan tinggi percuma kepada anak Sarawak yang melanjutkan pengajian di Universiti Malaysia Sarawak (UNIMAS) semakin hampir menjadi kenyataan.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, rundingan berhubung perkara itu sedang berlangsung dan menunjukkan perkembangan positif ke arah membolehkan Kerajaan Sarawak membiayai kos pengajian anak tempatan di universiti berkenaan.
-
-“Kita sedang mengadakan rundingan dan sekiranya berjalan lancar, kemungkinan pengajian anak Sarawak di UNIMAS juga akan dibiayai oleh Kerajaan Sarawak.
-
-“Perkara ini sudah semakin hampir dan itulah yang saya berani umumkan malam ini,” katanya.
-
-Beliau berkata demikian ketika berucap pada Majlis Malam Ramah Mesra N16 Muara Tuang di Dewan Suarah Kota Samarahan, di sini, malam ini.
-
-Menurutnya, Kerajaan Sarawak memperuntukkan RM250 juta tahun ini bagi membiayai pengajian anak Sarawak di peringkat universiti termasuk di Universiti Teknologi Swinburne dan Universiti Curtin.
-
-Katanya, inisiatif berkenaan terbuka kepada anak Sarawak tanpa mengira latar belakang, dengan Kerajaan Sarawak menanggung kos pengajian mereka di institusi terbabit.
-
-“Tanpa mengira latar belakang, apabila anak Sarawak memasuki universiti berkenaan, mereka dapat mengikuti pengajian secara percuma kerana kerajaan akan membiayai pengajian mereka,” ujarnya.
-
-Abang Johari berkata, peluasan kemudahan pendidikan percuma itu merupakan sebahagian daripada komitmen Kerajaan Sarawak untuk melahirkan lebih ramai tenaga kerja tempatan berpendidikan tinggi dan berkemahiran.
-
-Menurutnya, usaha berkenaan penting bagi membangunkan modal insan berkualiti yang mampu menambah nilai kepada sumber negeri, sekali gus memenuhi keperluan tenaga pakar dalam mendepani perkembangan ekonomi baharu Sarawak.-TVS
 
 
 ---
@@ -317,6 +263,84 @@ Henry turut memaklumkan bahawa beliau telah menyampaikan sendiri hasratnya kepad
 Semalam, Henry mengumumkan peletakan jawatannya sebagai Timbalan Presiden PDP berkuat kuasa serta-merta.
 
 Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepada Presiden PDP, Datuk Seri Tiong King Sing.-TVS
+
+
+---
+### 对亨利吉纳辞职表遗憾 张庆信冀冷静重新考虑
+
+*2026-12-28 11:43｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T171851.400.png&q=75"></div>
+
+（古晋28日讯）民进党主席拿督斯里张庆信对拿督亨利吉纳辞去该党署理主席职务深表遗憾，并希望对方能冷静下来，重新考虑辞职决定，同时给予党一些空间，以研究接下来的应对方案。
+
+“我对亨利吉纳辞去署理主席职务感到遗憾，希望他能冷静下来，重新考虑有关决定。之后，我们再研究下一步可采取的行动。”
+
+张庆信今日在砂土保党总部出席砂盟最高理事会会议后，接受媒体访问时，如是表示。
+
+他说，民进党总部已接获亨利吉纳的辞职信，有关事项将提呈该党最高理事会会议，以作进一步讨论。
+
+谈及亨利吉纳在砂新内阁中的职务安排，张庆信透露，民进党早前确实曾推荐亨利吉纳出任砂内阁正部长。
+
+他说，这项推荐符合民进党早前向砂政府提出的要求，即争取一个正部长及两个副部长职务。
+
+不过，他强调，内阁成员的遴选及委任，属于砂总理拿督巴丁宜丹斯里阿邦佐哈里的特权，各方必须尊重砂总理所作出的决定。
+
+“我们确实曾推荐亨利吉纳出任正部长，但砂总理有权遴选他认为适合的人选担任有关职务，而我们必须尊重已作出的决定。”
+
+另一方面，张庆信指出，民进党也必须从整体角度审视该党目前在砂政府中的代表性。
+
+他说，民进党目前拥有6个议席，随着他在联邦政府任职，其余5名议员则留在砂层级服务。
+
+此次民进党在砂新内阁中获得3个职务，相等于该党议员总人数的约50%。
+
+针对亨利吉纳辞职是否会引发党内动荡，张庆信予以否认，并强调民进党内部并不存在任何纷争。
+
+“亨利吉纳目前仍担任砂副部长，可继续在砂政府行政体系中履行职责。”
+
+较早前，随着2026年至2030年任期的砂新内阁阵容公布，亨利吉纳宣布辞去民进党署理主席职务。
+
+亨利吉纳随后在记者会上解释，辞职是为了维护党形象、声誉及内部团结，同时为获擢升为正部长的民进党高级副主席拿督朋光曼吉让路，让后者与党主席携手推动党发展。
+
+
+---
+### 中六津贴下月25日发放 逾10万学生各获2500令吉
+
+*2026-12-29 08:06｜Siaw Yan*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-65-4.png?w=1200&ssl=1&quality=75"></div>
+
+（布城29日讯）全国共有10万8195名中六学生将从2027年1月25日起，陆续获得总额2500令吉的生活津贴，涉及拨款达1亿2000万令吉。
+
+教育部日常学校管理组主任莫哈末哈纳菲表示，凡拥有大马公民身份的中六学生，均有资格领取这项津贴，但不包括2026年第三学期的学生，因为他们已完成学业，并于今年参加大马高级教育文凭（STPM）考试。
+
+他说，首阶段津贴将以现金方式发放，第二阶段则通过银行账户汇款。由于涉及的款项数额较大，因此鼓励学生开设银行账户。
+
+“津贴将按学期发放，每个学期发放一次。2500令吉将分3个学期发放，学生每学期可获得约800令吉，而非每学期2500令吉。”
+
+他今日在布城出席媒体汇报会时，如是表示。
+
+首相拿督斯里安华于今年10月9日在国会下议院提呈2027年财政预算案时宣布，政府首次为中六学生提供生活津贴，待遇与大学预科班学生相同，当时预计全国有9万名中六学生受惠。
+
+莫哈末哈纳菲指出，至于2027年6月入读中六第一学期的学生，教育部将在核实学生资料后发放津贴，以确保只有仍在籍的学生能够获得有关援助。
+
+他希望这项津贴能够帮助学生应付求学开销，尤其是交通费及购买阅读材料的费用。
+
+他说，教育部相信，已具备独立生活能力的中六学生，能够善用这笔津贴，满足自身的学习需求。
+
+另一方面，教育部课程发展组学前教育部门副主任哈丽娜表示，政府将在2027年落实为期4周的一年级过渡计划（PTTS），协助6岁及7岁学生适应小学学习环境。
+
+她说，这项计划主要涵盖4个方面，即身心与情绪适应、日常生活管理、社交互动及学习适应。
+
+有关计划分为两个阶段，分别是为期两周的适应阶段及两周的准备阶段。不过，教师可根据学生的实际情况及发展程度，灵活调整实施时间。
+
+她指出，过渡计划有助于学生适应校园环境、建立自信及做好面对转变的准备，尤其是未曾接受学前教育的学生。
+
+在适应阶段，学生将通过寓教于乐的方式，熟悉课堂常规、认识新同学及校园环境，同时掌握基本读写和运算能力。
+
+准备阶段则着重于主题式及项目式学习活动，以培养学生的学习兴趣，并为正式学习做好准备。
+
+哈丽娜补充，这项计划除了帮助学生适应小学生活，也有助于减轻家长对孩子适应能力的担忧，同时让教师更好地了解学生的需求，尤其是6岁入学的学生。
 
 
 ---
@@ -517,63 +541,3 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 他指出，采用现代化科技的智轨列车系统，不仅能为乘客提供更便利的出行体验，也有望带动三马拉汉及周边地区的发展。
 
 这项交通计划预计将为居民提供更舒适、高效的出行选择，尤其是经常往返三马拉汉与古晋两地的民众。
-
-
----
-### 对亨利吉纳辞职表遗憾 张庆信冀冷静重新考虑
-
-*2026-12-28 11:43｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T171851.400.png&q=75"></div>
-
-（古晋28日讯）民进党主席拿督斯里张庆信对拿督亨利吉纳辞去该党署理主席职务深表遗憾，并希望对方能冷静下来，重新考虑辞职决定，同时给予党一些空间，以研究接下来的应对方案。
-
-“我对亨利吉纳辞去署理主席职务感到遗憾，希望他能冷静下来，重新考虑有关决定。之后，我们再研究下一步可采取的行动。”
-
-张庆信今日在砂土保党总部出席砂盟最高理事会会议后，接受媒体访问时，如是表示。
-
-他说，民进党总部已接获亨利吉纳的辞职信，有关事项将提呈该党最高理事会会议，以作进一步讨论。
-
-谈及亨利吉纳在砂新内阁中的职务安排，张庆信透露，民进党早前确实曾推荐亨利吉纳出任砂内阁正部长。
-
-他说，这项推荐符合民进党早前向砂政府提出的要求，即争取一个正部长及两个副部长职务。
-
-不过，他强调，内阁成员的遴选及委任，属于砂总理拿督巴丁宜丹斯里阿邦佐哈里的特权，各方必须尊重砂总理所作出的决定。
-
-“我们确实曾推荐亨利吉纳出任正部长，但砂总理有权遴选他认为适合的人选担任有关职务，而我们必须尊重已作出的决定。”
-
-另一方面，张庆信指出，民进党也必须从整体角度审视该党目前在砂政府中的代表性。
-
-他说，民进党目前拥有6个议席，随着他在联邦政府任职，其余5名议员则留在砂层级服务。
-
-此次民进党在砂新内阁中获得3个职务，相等于该党议员总人数的约50%。
-
-针对亨利吉纳辞职是否会引发党内动荡，张庆信予以否认，并强调民进党内部并不存在任何纷争。
-
-“亨利吉纳目前仍担任砂副部长，可继续在砂政府行政体系中履行职责。”
-
-较早前，随着2026年至2030年任期的砂新内阁阵容公布，亨利吉纳宣布辞去民进党署理主席职务。
-
-亨利吉纳随后在记者会上解释，辞职是为了维护党形象、声誉及内部团结，同时为获擢升为正部长的民进党高级副主席拿督朋光曼吉让路，让后者与党主席携手推动党发展。
-
-
----
-### 勿随意解读王室声明 安华：团结政府仍获多数支持
-
-*2026-12-28 11:32｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574519_KD18_25122026_PMX-mpr.jpg&q=75"></div>
-
-（和丰28日讯）首相拿督斯里安华提醒各方，尤其是政治领袖，不应随意解读国家王宫发表的声明，而应根据联邦宪法理解政府地位及国家行政事务。
-
-安华今天在霹雳州和丰出席活动时指出，他当天觐见国家元首苏丹依布拉欣陛下近两小时，期间讨论政府稳定、国家发展，以及改善人民生活等课题。
-
-“各方不应自行揣测王宫声明的含义，尤其涉及政府地位及国会解散等事务，必须依据联邦宪法处理。”
-
-他也解释，国会解散程序必须先由首相提出建议，再提呈国家元首御准。
-
-此外，安华证实，内阁将进行小幅改组，相关详情预计明天公布。他也呼吁政治领袖不要过度关注官职安排，而应把重点放在照顾人民、协助贫困群体及打击贪污。
-
-较早前，国家王宫发表文告指出，国家元首已御准首相提出的内阁小幅改组建议，并同意在首相提呈国会解散建议之前，维持联邦政府现有阵容。
-
-陛下也强调，不会接受任何涉及政党政治事务游说。

@@ -1,64 +1,80 @@
-### 民進黨6立委補選名單確定！王義川、高閔琳、吳音寧入列　台中人選無共識 - 政治
+### 又是麥當勞！女子狂錄影咆哮逼道歉　店員祭免單才平息 - 生活
 
-*2026-12-29 16:50｜華視新聞網*
+*2026-12-29 17:50｜華視新聞網*
 
-民進黨6立委補選名單確定！王義川、高閔琳、吳音寧入列 台中人選無共識
+又是麥當勞！女子狂錄影咆哮逼道歉 店員祭免單才平息
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/6f/fa/f6/b9/6ffaf6b9796b2ac68ccc3de07dfe86b3.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/90/7e/54/b7/907e54b70bebe5598c46bf4093501b49.webp"></div><p align="center"><em>圖／翻攝Threads @smiley_616161</em></p>
 
-民進黨補選提名小組今(29)日開會討論立委補選名單，中常委陳茂松會後受訪公布，不包括金門縣，其他7個選區有6位人選有共識，包括彰化吳音寧、雲林蘇治芬、嘉義縣翁章梁、嘉義市曾錦源、台南王義川以及高雄高閔琳。台中的部分則有兩派意見，包括民視主播劉方慈以及前四連霸議員何明杰，待明(30)日中執會由黨主席賴清德親自拍板。
+麥當勞土城門市27日爆出一名店員遭到余姓顧客潑灑飲料、咆哮，引發全網關注，目前該名員工已委由公司法務提告。怎料，同一天在另一家南投草屯門市竟也上演類似情節，當時一名女子疑似不滿服務態度，就拿著手機狂拍店員逼迫道歉，直到店家祭出免單才平息糾紛。對此，麥當勞也出面回應。
 
-此次補選包含台中市、雲林縣、金門縣、嘉義縣、嘉義市、台南市、高雄市及彰化縣等8區立委，其中金門傾向不提人，其他7個選區有6位人選有共識，彰化由行政院中部辦公室副執行長吳音寧出戰；雲林派出前縣長蘇治芬；嘉義縣也由前縣長翁章梁參戰；嘉義市由律師曾錦源參選；台南派出不分區立委王義川；高雄則是提名前觀光局長高閔琳。
+有網友同樣將影片PO到threads上，透露是位在草屯中興店，目擊一名女子持手機對準櫃檯員工和作業區猛拍，疑似是不滿得來速的服務態度，被店員問到名字就衝進來大吵，不斷高聲怒斥「幹嘛知道我名字」、 「我要員工出來給我一個道歉」 、「我花錢欸」、「我是消費者欸」等等，場面一度僵持，直到店員表示免單，女子才二話不說停止，隨即拿走餐點，找到在外等待的女兒一起離開。
 
-至於台中部分，陳茂松表示，目前有劉方慈與何明杰兩個人選，今天不做決議，交由黨主席賴清德決定。陳茂松也表態，他個人支持何明杰，民進黨在台中有人才，而且是在地四連霸的議員，反觀劉方慈並沒有入黨，「這種方式的操作，我個人有意見。」
+對此，麥當勞表示，餐廳已當場與顧客溝通處理，提醒民眾使用手機MOP點餐，若選擇得來速取餐，請以開車或騎車方式至窗口領取，不可步行進入車道，期盼透過友善溝通與相互尊重，共同維護公共場所秩序，確保顧客及餐廳同仁的安全。
 
-標籤：立委、民進黨、補選、蘇治芬、吳音寧、高閔琳、王義川、翁章梁
+<div align="center"><img src="https://www.cts.com.tw/data/images/7b/72/a0/c5/7b72a0c53ad41d8256aaa0ca2368a0db.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117138.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117136.jpg"></div>
+
+標籤：南投、麥當勞、奧客、得來速
 
 
 ---
-### 黃傲天被朋友當成「真人版免費AI」　最常被問股票明牌 - 娛樂
+### 見晴步道一週2意外！　77歲香港遊客跌10米深山坡 - 社會
 
-*2026-12-29 16:34｜華視新聞網*
+*2026-12-29 17:45｜華視新聞網*
 
-黃傲天被朋友當成「真人版免費AI」 最常被問股票明牌
+見晴步道一週2意外！ 77歲香港遊客跌10米深山坡
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F22%2F59%2F84%2Fc3%2F225984c3a96bee44c9731e6ff5fdcb6e.webp&q=1"></div><p align="center"><em>主播黃傲天1月1日起接棒《52政經點》運用AI助攻帶領觀眾秒懂新聞</em></p>
+宜蘭太平山見晴懷古步道，不到一週竟接連發生兩起墜坡意外！今(29)日上午，一名77歲香港籍遊客，疑似踩到濕滑鐵軌，不慎跌落10公尺深的山坡，所幸救難人員及時將他救起，僅受到輕微擦傷。而就在23日，也有遊客疑似因為拍照，不慎墜谷身亡。兩起意外地點都沒有設置護欄，也讓步道的安全防護措施再度受到關注。
 
-迎接 2027 年，華視新聞 52 台晚間十點《 52 政經點》將以全新風貌登場！科技財經主播黃傲天將於 1 月 1 日起正式接棒。長期深耕科技財經與國際新聞領域的黃傲天，擁有豐富的新聞播報及第一線採訪經驗，將以專業視角帶領觀眾深入解讀國內外重要政經議題，掌握全球局勢與產業脈動。節目中也特別推出全新單元《秒懂頭條》，透過 AI 輔助製作 60 秒新聞解說動畫，讓複雜的新聞議題更容易理解，展現新聞專業與科技創新的結合。 談及接下新的挑戰，黃傲天表示：「現在觀眾滑滑手機，就能掌握當天發生了哪些大事，但新聞可不是看完標題就能全部搞懂！」他期盼透過《 52 政經點》，將看似各自獨立的政治、經濟與國際新聞串連起來，帶領觀眾不只看熱鬧，更要看門道，理解事件背後的關聯與影響。他也將新聞解讀比喻為拼圖：「新聞就像拼拼圖，不能只看手上的一小塊，得把線索一塊塊拼起來，才能看見事情的全貌！」
+救難人員說：「我們先人上去好不好，兩隻手抓，你兩隻手。」救難人員仔細引導，就怕發生意外，男子聽從指令，雙手抓緊繩索，小心翼翼的踩在濕滑的邊坡，一步一步往上爬，才終於脫離險境。
 
-《52政經點》特別設計全新單元《秒懂頭條》結合了 AI 技術，以60秒動畫解說新聞。
+救難人員說：「再一步，幫我拉一下。」好不容易將他救起，趕緊送往太平山莊救護室進行檢查，男子臉頰輕微擦傷趕緊包紮處理。事情就發生29日上午10點多，宜蘭太平山見晴步道大約20公尺處。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F6d%2Fd6%2F31%2Fbb%2F6dd631bb96016e8c10ac92c31a5e8534.webp&q=75"></div>
+一名年約77歲的張姓香港籍遊客，不慎跌落步道下方，大約10公尺深的山坡，不過其實在不到一週前，23日下午，也有民眾在大約700公尺處，因為拍照，不慎墜落150到200公尺深的邊坡中，最後不幸身亡。
 
-《 52 政經點》全新單元《秒懂頭條》特别結合了 AI 技術，以 60 秒動畫解說新聞，讓觀眾用更輕鬆的方式掌握複雜議題。談到單元名稱，黃傲天大方分享：「希望做到泡麵還沒泡好，新聞已經看懂！」面對資訊爆炸，黃傲天坦言，如何讓觀眾願意停下來看新聞是一大挑戰。他笑說：「不只是把新聞變短，更要讓觀眾看完有收穫！」單元除了濃縮新聞，也要「回答你最想知道的問題，提供你從沒想過的觀點」。
+太平山莊經理阮名揚說：「山莊的同仁接獲通報之後，我們就有立即前往，可能走太邊邊了，踩到那個鐵軌有沒有，然後就滑下去了。」以森林鐵路遺跡聞名的見晴懷古步道，海拔約1930公尺，有著濃密的樹林景觀，國內外旅客眾多。
 
-至於 AI 的應用，黃傲天也不藏私分享實際案例，近期製作美國「豪豬法案」時，團隊就利用 AI 將法案概念轉化成一隻討喜的豪豬，讓原本嚴肅的政策議題多了可愛的視覺亮點。他笑說：「希望大家看到豪豬的時候，也能順便把法案記起來！」搭配 F-16 案例輔助說明，讓複雜的政策內容也能變得簡單好懂。
+而意外發生當下宜蘭天氣濕冷，不僅下著毛毛雨，霧氣也相當重，潮濕造成路面濕滑，遊客也必須格外小心。救難人員說：「慢慢來，慢慢來，你們要救護車嗎。」
 
-黃傲天自建AI情蒐觀測站，每天起床就有專屬晨間報告
+不到一週的時間，二度發生類似意外，兩個事發地點都沒有設置圍欄，同時步道上也都有鐵軌遺跡，不論是需要閃避還是直接踩踏上去，都可能造成行走不便，因此也讓遊客關切，是否應該提升防護措施，維護旅客安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F75%2F14%2F11%2F26%2F75141126ffa0b0961194affcc5169279.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611143100956.jpg"></div>
 
-面對來勢洶洶的 AI ，黃傲天笑說：「 AI 確實很方便，整理資料、轉錄談話，甚至搜尋官方文件、企業財報都難不倒它！」他也分享，自己平時會建立 AI 情蒐觀測站，每天自動彙整國內外新聞與評論，一起床就能收到客製化晨間報告，彷彿有個 AI 助理幫忙「上早班」！不過，他強調：「 AI 可以幫我整理數據跟資訊，但新聞最重要的洞察，還是要靠自己的採訪經歷和思考。」資料整理可以交給 AI ，但追問真相、挖掘故事，仍得親自出馬！
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610043085993.jpg"></div>
 
-黃傲天認為AI 可以整理數據跟資訊，但新聞最重要的洞察，還是要靠自己的採訪經歷和思考。
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610043085994.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbf%2F15%2Fc9%2F17%2Fbf15c917095d0ad0d6a8f20bc984e892.webp&q=1"></div>
+標籤：宜蘭、意外、死傷、見晴步道
 
-聊起國際採訪經驗，黃傲天分享不少意想不到的收穫。曾專訪輝達高階主管 Rev Lebaredian ，原以為會聚焦科技與 AI ，沒想到對方曾任職迪士尼視覺特效公司，讓話題從電影特效一路聊到 AI ；另一次專訪輝達副總裁 Chris Marriott ，則意外發現對方太太是台灣人，瞬間拉近距離。黃傲天笑說：「採訪有趣的地方，就是永遠不知道下一個話題會把你帶去哪裡！」他認為，除了事前做足功課，也要保持好奇心，才能發掘訪綱之外的精彩故事。
 
-身為長期追蹤產業與財經新聞的記者，黃傲天笑說，朋友偶爾會把他當成「真人版免費 AI 」，遇到不懂的時事就來求解，若是想了解事件始末，他很樂意幫忙整理重點，但一問到敏感內幕，就只能搬出「不予置評」、「不便透露」兩大標準答案！而朋友最愛問的，莫過於：「最近有沒有哪支股票可以買？這支還能不能抱？」讓他哭笑不得，只能謹慎提醒：「投資理財有賺有賠，務必量力而為。」
+---
+### 跑完10公里軌跡變鯨魚！　南韓創意跑步路線爆紅 - 國際
 
-黃傲天認為採訪有趣的地方，就是永遠不知道下一個話題會把你帶去哪裡！
+*2026-12-29 17:45｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/22/a8/80/43/22a8804355c5b563b4058847a220620f.webp"></div>
+跑完10公里軌跡變鯨魚！ 南韓創意跑步路線爆紅
 
-從科技產業、國際局勢到第一線新聞採訪，黃傲天希望透過《 52 政經點》，讓觀眾不只是接收新聞，更能理解事件背後的因果與影響。他也透露，未來很希望能有機會專訪台積電董事長魏哲家，深入了解台積電如何在地緣政治變化中維持競爭優勢，以及這座「護國神山」如何牽動全球政經局勢。全新主持陣容即將登場， 2027 年 1 月 1 日起，每週一至週五晚間 22:00 ，鎖定華視新聞 52 台《 52 政經點》，跟著黃傲天一起看懂新聞、掌握世界脈動！
+最近南韓掀起一股創意跑步熱潮，民眾透過跑步時的GPS軌跡，在地圖上畫出像是鯨魚、狗狗等動物造型，就連綜藝節目也曾經以這個題材為內容。結合運動、觀光與趣味的跑步方式，也讓不少民眾躍躍欲試。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612083109980.jpg"></div>
+地圖上透過GPS軌跡描一圈，發現竟然出現了一條鯨魚。韓媒記者說：「這條全長約10公里的路線，串聯起鏡浦湖、芡實濕地、烏竹軒，鏡浦生態滯洪池，以及草堂松林。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610253093788.jpg&q=75"></div>
+最近在南韓，掀起一波「鯨魚跑步地圖」熱潮，沿著江原道江陵市的步道前行，途中不需要橫穿任何道路，除了安全也大受歡迎，而日前韓綜《我獨自生活》，也在東海市墨湖附近，規劃了鯨魚跑路線。
 
-標籤：科技、國際局勢、財經、AI、52政經點、黃傲天
+韓綜《我獨自生活》內容說：「是的，做到了，我做到了，歷時好久，完成了，任務完成。」而2025年在首爾，還流行狗狗跑，全程約10公里左右。
+
+途中會經過景福宮、光化門、安國站、三清洞、清溪川與鐘路區等知名景區，不過要特別注意，路線偏離時狗狗的耳朵容易變形。韓綜《我獨自生活》內容說：「好可愛哇(跑的路線)出來了，哇好可愛。」綜藝節目帶動話題，加上社群平台分享推波助瀾，讓原本單純的跑步運動，為日常健身增添不少樂趣。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610113088512.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117136.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117135.jpg"></div>
+
+標籤：運動、創意、跑步、南韓、路線
 
 
 ---
@@ -92,9 +108,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113546.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112876.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112876.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112320.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112320.jpg"></div>
 
 標籤：下墜、奇景、火光、熱議
 
@@ -142,11 +158,11 @@ Musetti以6比4、7比5爆冷勝出，和Djokovic預計台灣時間31日凌晨1�
 
 高雄市長賴瑞隆說：「立委的補選我們尊重賴清德主席，賴清德總統他的徵召，我相信賴總統從這段時間他的布局，也看得出來他會挑出最適當的人選。」最終誰能獲得民進黨徵召，接棒賴瑞隆，就看黨中央30日，如何拍板定案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115148.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115148.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114199.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612213114199.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114164.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114164.jpg"></div>
 
 標籤：立委、鄭光峰、賴瑞隆、高閔琳
 
@@ -198,7 +214,7 @@ Musetti以6比4、7比5爆冷勝出，和Djokovic預計台灣時間31日凌晨1�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116970.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116971.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116971.jpg"></div>
 
 標籤：救護車、妨害公務、酒醉、送辦
 
@@ -222,7 +238,7 @@ Musetti以6比4、7比5爆冷勝出，和Djokovic預計台灣時間31日凌晨1�
 
 清潔員推測應該是有住戶，趁著年前大掃除誤丟現金，呼籲失主趕快去警局認領，回收撿到上萬元確實罕見，而拾金不昧也是美談一件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115886.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253115886.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116970.jpg&q=75"></div>
 
@@ -250,9 +266,9 @@ Musetti以6比4、7比5爆冷勝出，和Djokovic預計台灣時間31日凌晨1�
 
 枋寮派出所所長李昭宏說：「疑因消費糾紛所引起，警方獲報後通知鄭姓犯嫌到案說明，全案訊後依刑法恐嚇罪，公然污辱罪，函送屏東地方檢察署偵辦。」事件曝光後，如今鄉代親自上門，拿出5000元歸還給店家，對於中途未處理好的糾紛，向店家致歉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116256.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116256.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109431.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109431.jpg"></div>
 
 標籤：擔保、致歉、欠款、鄉代
 
@@ -280,11 +296,11 @@ Musetti以6比4、7比5爆冷勝出，和Djokovic預計台灣時間31日凌晨1�
 
 立委(國)許宇甄說：「因為其實到現在選後已經一個月了，但是我們並還沒有看到相關的檢討跟改進的一個，改革的方案出現，所以這是大家共同的焦慮。」 立委補選不僅是席次保衛戰，也考驗、藍營敗選後整隊決心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112118.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112118.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612083109655.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612083109655.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116967.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116967.jpg"></div>
 
 標籤：立委、補選、魏平政、藍白合
 
@@ -308,9 +324,9 @@ Musetti以6比4、7比5爆冷勝出，和Djokovic預計台灣時間31日凌晨1�
 
 交通部分因應舞台搭設及拆除，25日下午1點到1月2日中午12點，市府路及新仁愛路全線封閉，31日當天附近路段也會進行三階段管制，台北市交通局長劉建邦說：「我們會監控來持續優化。」不少民眾期待的跨年晚會即將登場，但卻因為社群輿論增添不少政治。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293116924.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612293116924.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107348.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107348.jpg&q=1"></div>
 
 標籤：卡位、跨年、警力、維安、蔣萬安
 
@@ -380,7 +396,7 @@ CNN古巴特派記者歐普曼說：「我們現在位於古巴一處軍事設�
 
 失控暴衝撞死外送員！71歲肇事婦稱「故障」 警疑誤踩油門釀禍
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3e%2F73%2Fa6%2F7a%2F3e73a67a1fd8c8dc1fa36705145eb0a1.webp&q=1"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/3e/73/a6/7a/3e73a67a1fd8c8dc1fa36705145eb0a1.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 台北市文山區昨(28)日傍晚發生重大車禍，71歲陳姓婦人駕車準備駛離路邊車格時，突然向前暴衝撞上46歲詹姓外送員，接著持續往前衝撞飛對向的19歲陳姓女行人，並波及19輛汽機車。詹姓外送員送醫搶救後宣告不治，女行人則頭部受傷、暫無生命危險。陳婦供稱，是因為車輛機械故障才釀禍，但警方也不排除是因緊張誤踩油門，全案依過失致死罪嫌偵辦。
 
@@ -392,7 +408,7 @@ CNN古巴特派記者歐普曼說：「我們現在位於古巴一處軍事設�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611103099300.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610073087057.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610073087057.jpg"></div>
 
 標籤：車禍、暴衝、木柵、外送員
 
@@ -404,7 +420,7 @@ CNN古巴特派記者歐普曼說：「我們現在位於古巴一處軍事設�
 
 台中榮總名醫爆收回扣！ 醫材每支抽35%「涉貪665萬」遭起訴
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F80%2F0c%2F50%2Fe7%2F800c50e7a011196e538e4f7e7a9a6b09.webp&q=1"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/80/0c/50/e7/800c50e7a011196e538e4f7e7a9a6b09.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 台中榮總神經醫學中心副主任鄒錫凱日前遭指控在辦公室收賄，檢方介入調查發現，鄒錫凱涉嫌與醫材廠商約定提取回扣，自2024年7月至今共收賄665萬元。台中地檢署近日偵結，依貪污治罪條例對於職務上之行為收受賄賂罪將他起訴。不過檢方考量鄒錫凱坦承犯行，並繳回全部犯罪所得，建請法院減刑並從輕量刑。
 
@@ -416,7 +432,7 @@ CNN古巴特派記者歐普曼說：「我們現在位於古巴一處軍事設�
 
 鄒錫凱與代收的林姓研究助理，還有黃姓廠商夫妻與魏姓業者等5人於偵查中均坦承犯行，鄒錫凱也於偵查中自動繳交全部犯罪所得。檢方依貪污收受賄賂罪嫌起訴鄒錫凱與林姓助理，另依行賄罪起訴黃姓廠商夫妻與魏姓業者，建請法院依法減刑並從輕量刑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc8%2Fb0%2Ff2%2Fc5%2Fc8b0f2c5ded6fda7672542be71dcf179.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/c8/b0/f2/c5/c8b0f2c5ded6fda7672542be71dcf179.webp"></div>
 
 標籤：貪污、起訴、賄賂、台中榮總、回扣、醫材
 
@@ -428,7 +444,7 @@ CNN古巴特派記者歐普曼說：「我們現在位於古巴一處軍事設�
 
 跨年天氣出爐！2波強冷氣團將接力報到 低溫下探12度、水氣偏多
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc8%2Fb0%2Ff2%2Fc5%2Fc8b0f2c5ded6fda7672542be71dcf179.webp&q=75"></div><p align="center"><em>示意圖／資料照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc8%2Fb0%2Ff2%2Fc5%2Fc8b0f2c5ded6fda7672542be71dcf179.webp&q=1"></div><p align="center"><em>示意圖／資料照</em></p>
 
 才剛送走聖誕節首波寒流，又要準備迎接冷氣團了！氣象專家賈新興指出，跨年期間整體天氣狀況尚可，但跨年後將有2波強冷氣團接力，預計1/1至3、1/5至7，北部低溫可下探12至13度，另外水氣也將會偏多。
 
@@ -450,33 +466,77 @@ CNN古巴特派記者歐普曼說：「我們現在位於古巴一處軍事設�
 
 
 ---
-### 高雄防登革熱疫情！噴藥沒公告恐釀毛孩中毒　市府說明了 - 生活
+### 競選旗幟插滿台東農田　農民解惑：趕鳥用.效果佳 - 政治
 
-*2026-12-29 16:28｜華視新聞網*
+*2026-12-29 18:05｜華視新聞網*
 
-高雄防登革熱疫情！噴藥沒公告恐釀毛孩中毒 市府說明了
+競選旗幟插滿台東農田 農民解惑：趕鳥用.效果佳
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2Fa3%2Fa2%2F64%2Feda3a264ecda6211bb0c7189f3e7a32e.webp&q=75"></div><p align="center"><em>示意圖／資料照</em></p>
+競選時的旗幟竟然還有這種用途！台東市區近郊的高麗菜園，最近是插了不少面選舉旗幟，像是有民進黨立委陳瑩參選縣長的旗幟，還有當地里長等等，因此好奇它們用途是什麼？對此農民解惑說，這些旗幟能當作稻草人趕鳥，而且效果還不錯！
 
-高雄為防堵登革熱疫情，市府近期在中央公園進行噴藥作業，不過，因未事先公告，引發不少民怨，甚至傳出有毛孩去公園走一圈後，隨即出現食慾不振、嘔吐、拉血等症狀，緊急送醫治療。對此，工務局公園處及衛生局等也出面說明了。
+走進菜園，一顆顆高麗菜鮮綠飽滿，但抬頭一看，怎麼放眼望去，都是色彩鮮豔的競選旗幟，仔細看有民進黨立委陳瑩，參選台東縣長的選舉旗幟，另外還有台東市卑南里里長吳建利，以及參選兩屆卑南里長的陳俊雄，究竟這些旗幟，為何都被插在田中。
 
-近日有網友在threads發文表示，開車經過中央公園，看見全是白煙，並發現十幾個人全副武裝在噴藥，但上網查卻找不到公告，提醒其他飼主注意狗狗安全，一旦去到附近，要留意毛孩是否吃到或舔到噴藥，若有務必盡快送醫，因為過去已有很多狗狗案例，因為不慎接觸中毒送急診，甚至死亡等憾事。
+台東縣農民說：「有菜的時候，(鳥)還是會下去吃啊，會咬那個菜啦，又不能用堵的，只能用趕的，又不能放網子啊，小鳥會下去吃(農作物)啊，就插旗子，趕小鳥。」
 
-貼文一出，引發熱議，不少飼主紛紛回應，「這個藥劑很毒，我住鼓山區，我家狗狗已經急診4次了，8天噴4次了。人都受不了更何況狗狗，狗狗中毒症狀是ㄧ直流口水、舔地板、咳嗽，還有一直吐、很恐怖、真的快哭死了、請大家要注意自家毛孩、中毒症狀一出來趕快送醫院就對了」、「我們就是狗狗急診就醫三次的受害者 大家和狗狗都要小心 那個藥對狗狗真的很毒很毒 小朋友也要小心」、「我家狗狗之前就是去公園聞到含有除蟲菊的藥晚上整個大過敏送急診打了兩針才消腫」。
+原來這些都是為了趕鳥用，地點就位在台東市區近郊，當地農民不使用稻草人，反倒將選後的旗幟再利用，想不到趕鳥效果絕佳，就連旗幟上的「當事人」，也笑稱這是另類「選民服務」。
 
-還有飼主透露，自家毛孩那天去中央公園走一圈回家後，晚上開始食慾不振，隔天先是吐出深咖啡色嘔吐物，後來就拉黑血，隨即送急診。醫生後續為狗狗進行抽血、檢驗，並打點滴和注射，然後觀察2小時，大約在凌晨4點就讓狗狗出院休息。
+立委(民)陳瑩說：「在選舉完之後呢，有很多的朋友都搶著要我們的競選旗幟，隔天一大早就可以看到，自己很多的這個旗子，被插在田裡面，也不會造成一些這個廢棄物亂丟啊，所以這個拿來再次利用，也滿好的。」選舉落幕競選旗幟也沒閒著，化身另類「稻草人」，守護農民心血。
 
-對此，公園處表示，因國民市場爆發群聚案有點趕，22日晚間才緊急通知廠商，還來不及貼公告，便於23日下午針對中央公園周邊的中華路及民生路側的樹洞、灌木叢、水溝陰井進行噴藥作業，承諾以後一定會先貼公告告知。
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117157.jpg"></div>
 
-公園處強調，現場使用的是「合成除蟲菊酯類」特殊環境用藥，採熱煙霧空間噴藥方式，依據世界衛生組織(WHO)指引，此類藥劑隨霧滴懸浮，通常不超過30分鐘，且具有快速擊倒成蚊、作用時間短和殘效性低等特性，也並無針對園內草皮噴藥。衛生局則說明，後續將請各施藥單位提供噴藥行程，統一於衛生局官網登革熱疫情專區公告，以利民眾提前因應。
+<div align="center"><img src="https://www.cts.com.tw/data/images/90/7e/54/b7/907e54b70bebe5598c46bf4093501b49.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F22%2F59%2F84%2Fc3%2F225984c3a96bee44c9731e6ff5fdcb6e.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117138.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbd%2F50%2Fd1%2F59%2Fbd50d159f189715a39da3a7ae923e903.webp&q=75"></div>
+標籤：創意、台東、農民、旗幟、競選
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293117076.jpg&q=1"></div>
 
-標籤：公園、中毒、公告、民怨、登革熱、疫情、噴藥、毛孩
+---
+### 巧手捏龍蝦.帝王蟹！　鹿港百年傳統米粿化身供品 - 生活
+
+*2026-12-29 18:05｜華視新聞網*
+
+巧手捏龍蝦.帝王蟹！ 鹿港百年傳統米粿化身供品
+
+您聽過傳統工藝「米粿雕」嗎，早期物資不豐的農業社會，信眾為了在廟會敬神時展現誠意，發展出用米麵糰捏出山珍海味的供品，和一般生麵糰捏製的捏麵人不同，米粿雕得經過蒸煮熟化，祭祀結束後，分食象徵吃平安，現在帶您走進彰化鹿港，看米粿雕藝師施金蘭，投入大半輩子創作，用一雙巧手延續百年傳統。
+
+指尖輕揉慢捏，一截一截圓潤身軀逐漸成形，再點上細微紋路，一隻栩栩如生的毛毛蟲便在掌心誕生，不僅如此她為神明供桌打造的成品，更是琳瑯滿目。
+
+從活靈活現的龍蝦霸氣十足的帝王蟹，到嬌豔盛開的各色花卉一應俱全，這門令人驚嘆的手藝，正是流傳百年的傳統工藝「米粿雕」。米粿雕藝師施金蘭說：「農業社會經濟普遍比較差，才會利用米粿雕製作山珍海味。」
+
+製作米粿雕的過程繁複，得先將糯米與麵粉依比例調和後，再加熱蒸熟進行雕塑，施金蘭投入創作大半輩子，也是目前鹿港唯一的米粿雕技藝保存者，對她來說，每樣作品都，代表著傳統文化的傳承、不容馬虎。
+
+米粿雕藝師施金蘭說：「老師都老了沒有在做，年輕人不會做，沒人學一定會失傳。」過去祭祀結束後米粿雕可以分食象徵吃平安，隨著時代演變，如今的米粿雕為了延長保存期限，配方也調整為純觀賞用途。
+
+雖然不能吃卻成為供桌上最精緻的看桌藝術，面對技藝可能失傳的危機，施金蘭堅持一揉一捏，只盼這門指尖上的傳統工藝，能被更多人看見繼續流傳下去。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112292.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611093098926.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/90/7e/54/b7/907e54b70bebe5598c46bf4093501b49.webp"></div>
+
+標籤：彰化、手藝、傳統工藝、鹿港、米粿
+
+
+---
+### 民進黨立委補選名單出爐！　台中確定徵召主播劉方慈出戰 - 政治
+
+*2026-12-29 16:50｜華視新聞網*
+
+民進黨立委補選名單出爐！ 台中確定徵召主播劉方慈出戰
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/07/31/70/6b/0731706b4680d0fff8f375e47325968c.webp"></div><p align="center"><em>(圖/翻攝自 劉方慈 Crystal Liu﻿ 臉書)</em></p>
+
+民進黨補選提名小組今(29)日開會討論立委補選名單，中常委陳茂松會後受訪公布，不包括金門縣，其他7個選區有6位人選有共識，包括彰化吳音寧、雲林蘇治芬、嘉義縣翁章梁、嘉義市曾錦源、台南王義川以及高雄高閔琳。台中的部分會中討論未達共識，但經詢問原選區立委、台中市長何欣純意見後，由黨主席賴清德拍板徵召民視主播劉方慈。
+
+此次補選包含台中市、雲林縣、金門縣、嘉義縣、嘉義市、台南市、高雄市及彰化縣等8區立委，其中金門傾向不提人，台中徵召民視主播劉方慈；彰化由行政院中部辦公室副執行長吳音寧出戰；雲林派出前縣長蘇治芬；嘉義縣則由前縣長翁章梁參戰；嘉義市由律師曾錦源參選；台南派出不分區立委王義川；高雄則是提名前觀光局長高閔琳。
+
+而台中部分原先有民視主播劉方慈以及前四連霸議員何明杰兩個人選，提名小組會議中未達共識，而該選區原立委、台中市長何欣純則表態，第一順位是劉方慈、第二順位是何明杰。據了解，賴清德表達尊重何欣純的意見，拍板徵召劉方慈，將於明(30)日舉行提名記者會。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/6f/fa/f6/b9/6ffaf6b9796b2ac68ccc3de07dfe86b3.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
+
+標籤：立委、民進黨、補選、蘇治芬、吳音寧、高閔琳、王義川、翁章梁
 
 
 ---
@@ -500,13 +560,59 @@ CNN古巴特派記者歐普曼說：「我們現在位於古巴一處軍事設�
 
 除了跨年活動之外，高雄也提前為明年「冬日遊樂園」暖身，以小小兵作為活動主題IP，設計動漫行人號誌，兩種燈號不同表情，呆萌模樣也成為街頭限定彩蛋。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116967.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116967.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff9%2F4b%2Fea%2Fd7%2Ff94bead754b5af5bb0d28e5e442b5c02.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/f9/4b/ea/d7/f94bead754b5af5bb0d28e5e442b5c02.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107348.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107348.jpg&q=1"></div>
 
 標籤：卡位、人潮、跨年
+
+
+---
+### 黃傲天被朋友當成「真人版免費AI」　最常被問股票明牌 - 娛樂
+
+*2026-12-29 16:34｜華視新聞網*
+
+黃傲天被朋友當成「真人版免費AI」 最常被問股票明牌
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/22/59/84/c3/225984c3a96bee44c9731e6ff5fdcb6e.webp"></div><p align="center"><em>主播黃傲天1月1日起接棒《52政經點》運用AI助攻帶領觀眾秒懂新聞</em></p>
+
+迎接 2027 年，華視新聞 52 台晚間十點《 52 政經點》將以全新風貌登場！科技財經主播黃傲天將於 1 月 1 日起正式接棒。長期深耕科技財經與國際新聞領域的黃傲天，擁有豐富的新聞播報及第一線採訪經驗，將以專業視角帶領觀眾深入解讀國內外重要政經議題，掌握全球局勢與產業脈動。節目中也特別推出全新單元《秒懂頭條》，透過 AI 輔助製作 60 秒新聞解說動畫，讓複雜的新聞議題更容易理解，展現新聞專業與科技創新的結合。 談及接下新的挑戰，黃傲天表示：「現在觀眾滑滑手機，就能掌握當天發生了哪些大事，但新聞可不是看完標題就能全部搞懂！」他期盼透過《 52 政經點》，將看似各自獨立的政治、經濟與國際新聞串連起來，帶領觀眾不只看熱鬧，更要看門道，理解事件背後的關聯與影響。他也將新聞解讀比喻為拼圖：「新聞就像拼拼圖，不能只看手上的一小塊，得把線索一塊塊拼起來，才能看見事情的全貌！」
+
+《52政經點》特別設計全新單元《秒懂頭條》結合了 AI 技術，以60秒動畫解說新聞。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/6d/d6/31/bb/6dd631bb96016e8c10ac92c31a5e8534.webp"></div>
+
+《 52 政經點》全新單元《秒懂頭條》特别結合了 AI 技術，以 60 秒動畫解說新聞，讓觀眾用更輕鬆的方式掌握複雜議題。談到單元名稱，黃傲天大方分享：「希望做到泡麵還沒泡好，新聞已經看懂！」面對資訊爆炸，黃傲天坦言，如何讓觀眾願意停下來看新聞是一大挑戰。他笑說：「不只是把新聞變短，更要讓觀眾看完有收穫！」單元除了濃縮新聞，也要「回答你最想知道的問題，提供你從沒想過的觀點」。
+
+至於 AI 的應用，黃傲天也不藏私分享實際案例，近期製作美國「豪豬法案」時，團隊就利用 AI 將法案概念轉化成一隻討喜的豪豬，讓原本嚴肅的政策議題多了可愛的視覺亮點。他笑說：「希望大家看到豪豬的時候，也能順便把法案記起來！」搭配 F-16 案例輔助說明，讓複雜的政策內容也能變得簡單好懂。
+
+黃傲天自建AI情蒐觀測站，每天起床就有專屬晨間報告
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/75/14/11/26/75141126ffa0b0961194affcc5169279.webp"></div>
+
+面對來勢洶洶的 AI ，黃傲天笑說：「 AI 確實很方便，整理資料、轉錄談話，甚至搜尋官方文件、企業財報都難不倒它！」他也分享，自己平時會建立 AI 情蒐觀測站，每天自動彙整國內外新聞與評論，一起床就能收到客製化晨間報告，彷彿有個 AI 助理幫忙「上早班」！不過，他強調：「 AI 可以幫我整理數據跟資訊，但新聞最重要的洞察，還是要靠自己的採訪經歷和思考。」資料整理可以交給 AI ，但追問真相、挖掘故事，仍得親自出馬！
+
+黃傲天認為AI 可以整理數據跟資訊，但新聞最重要的洞察，還是要靠自己的採訪經歷和思考。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/bf/15/c9/17/bf15c917095d0ad0d6a8f20bc984e892.webp"></div>
+
+聊起國際採訪經驗，黃傲天分享不少意想不到的收穫。曾專訪輝達高階主管 Rev Lebaredian ，原以為會聚焦科技與 AI ，沒想到對方曾任職迪士尼視覺特效公司，讓話題從電影特效一路聊到 AI ；另一次專訪輝達副總裁 Chris Marriott ，則意外發現對方太太是台灣人，瞬間拉近距離。黃傲天笑說：「採訪有趣的地方，就是永遠不知道下一個話題會把你帶去哪裡！」他認為，除了事前做足功課，也要保持好奇心，才能發掘訪綱之外的精彩故事。
+
+身為長期追蹤產業與財經新聞的記者，黃傲天笑說，朋友偶爾會把他當成「真人版免費 AI 」，遇到不懂的時事就來求解，若是想了解事件始末，他很樂意幫忙整理重點，但一問到敏感內幕，就只能搬出「不予置評」、「不便透露」兩大標準答案！而朋友最愛問的，莫過於：「最近有沒有哪支股票可以買？這支還能不能抱？」讓他哭笑不得，只能謹慎提醒：「投資理財有賺有賠，務必量力而為。」
+
+黃傲天認為採訪有趣的地方，就是永遠不知道下一個話題會把你帶去哪裡！
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/22/a8/80/43/22a8804355c5b563b4058847a220620f.webp"></div>
+
+從科技產業、國際局勢到第一線新聞採訪，黃傲天希望透過《 52 政經點》，讓觀眾不只是接收新聞，更能理解事件背後的因果與影響。他也透露，未來很希望能有機會專訪台積電董事長魏哲家，深入了解台積電如何在地緣政治變化中維持競爭優勢，以及這座「護國神山」如何牽動全球政經局勢。全新主持陣容即將登場， 2027 年 1 月 1 日起，每週一至週五晚間 22:00 ，鎖定華視新聞 52 台《 52 政經點》，跟著黃傲天一起看懂新聞、掌握世界脈動！
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612083109980.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610253093788.jpg"></div>
+
+標籤：科技、國際局勢、財經、AI、52政經點、黃傲天
 
 
 ---
@@ -684,32 +790,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 
 ---
-### 美國晶片管制法案將生效上路！　龔明鑫：對台灣影響是中性的、訂單不減 - 政治
-
-*2026-12-29 10:53｜華視新聞網*
-
-美國晶片管制法案將生效上路！ 龔明鑫：對台灣影響是中性的、訂單不減
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F51%2Ff2%2F3d%2Fb9%2F51f23db9ef702d9e7220729b37586b51.webp&q=75"></div><p align="center"><em>圖/資料照</em></p>
-
-美國參眾兩院日前通過《2026年出口管制現代化法案》，儘管美國總統川普表明不會簽署，但該法案即使沒有總統簽署也會在10天後自動生效。而川普稱該法案沒有必要，還說台灣就是中國、晶片在中國生產。對此，經濟部長龔明鑫今（29）日接受媒體人黃暐瀚專訪時表示，法案對台灣產業的影響屬於中性，主要在於強化違規轉運查核，雖然將增加業者的查證責任及行政成本，但AI發展已是不可逆的趨勢，預期相關訂單仍會持續。
-
-龔明鑫表示，該議題可分為兩部分。一是加強違規轉運查核與銷售空間，他指出，過去H200曾有部分豁免但中國並未購買，H200以上原則上不得販售，如今不僅加強管制，也涉及讓晶片加入定位等做法；二是行政部門在法規下的裁量與執行空間，包括可銷售至中國或特殊國家的晶片範圍，而台美針對違規轉運一直有固定與不固定的溝通機制並分享資訊，部分案件已由台美聯手查獲並由檢調偵辦，台灣對合規與查緝態度相當積極。
-
-至於外界擔憂晶片出口管制法案上路，可能會迫使台灣業者都去美國設廠。龔明鑫認為，兩者並無直接因果關係。台積電等業者赴美投資，主要是考量客戶需求及訂單，加上在美承接的訂單價格相對較高，企業必須審慎評估投資效益，確保能夠獲利並符合股東利益，否則不僅難以推動，甚至可能面臨股東提告背信的風險。
-
-談及法案對台灣產業的實質影響，龔明鑫表示，法案對於台灣的影響是中性的，並解釋過去少數違規轉運案件多是透過東南亞等第三地轉手，新制上路後，業者不僅須取得下游客戶的承諾，也必須進一步確認產品最終流向，從事前核准延伸至事後查證，相關責任及查核程序確實將有所增加。不過，AI趨勢不變，預期市場需求及訂單仍會延續。
-
-此外，針對川普日前聲稱幾乎所有晶片都在「中國（台灣）」製造，此說法是否會讓國際誤解晶片是「中國製造」。龔明鑫指出，如今台灣的國際能見度已大幅提升，台灣就是台灣，沒有人會把Taiwan跟Thailand（泰國）混淆，也沒有會誤解台灣是屬於中國的，大家都知道台灣是一個主權獨立的國家，因為這幾年台灣在供應鏈扮演重要的角色大家已經非常清楚、認識台灣。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F97%2F17%2F7d%2F4d%2F97177d4d1184e798e8d49e0a7aaf3958.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114777.jpg&q=75"></div>
-
-標籤：美國、台積電、晶片、龔明鑫、AI、川普、晶片管制法案
-
-
----
 ### 藍委籲普發石油津貼1萬　主計長：油價凍漲優先 - 綜合
 
 *2026-04-14 08:45｜華視新聞網*
@@ -738,9 +818,9 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116997.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116997.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116995.jpg&q=1"></div>
 

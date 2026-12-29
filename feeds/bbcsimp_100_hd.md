@@ -364,6 +364,64 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 
 ---
+### 陳霖充電寶DQ事件：中國越野跑選手被褫奪100公里賽冠軍頭銜
+
+*2026-12-29 09:09｜黃思琪（Kelly Ng）*
+
+陳霖對取消其比賽資格的決定提出異議，稱她已通過比賽期間所有裝備檢查。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a3b7/live/1f153980-0348-11f2-88f8-159a9d36a6f5.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>陳霖今年較早前參加環繞阿爾卑斯山勃朗峰（Mont Blanc）舉行的一場賽事</em></p>
+
+圖像加註文字， 陳霖今年較早前參加環繞阿爾卑斯山勃朗峰（Mont Blanc）舉行的一場賽事。
+
+圖像來源， Chen Lin/Instagram
+
+一名中國越野跑選手在一場艱苦的100公里賽事中奪冠後，因隨身攜帶的行動電源（充電寶）沒有配備充電線，而被褫奪冠軍頭銜。
+
+職業越野跑選手陳霖上週末在深圳舉行的賽事中，以11小時19分6秒的成績率先衝過終點，但隨後被告知，由於她沒有攜帶被列為強制裝備的充電線，因此被取消比賽資格。
+
+35歲的陳霖正對取消資格的決定提出異議，稱她此前已通過三次裝備檢查，包括起跑線上的一次，以及比賽期間的兩次，均沒有出現問題。
+
+賽事主辦方朗途體育（Letour Sports）則反駁稱，按照比賽規則的要求，陳霖的行動電源在沒有充電線的情況下，已無法「正常運作」。
+
+越野跑和超級馬拉松賽事通常都會列出強制攜帶的裝備清單，以確保參賽者的安全。不同賽事要求的裝備各有不同，但通常包括最低限度的飲用水和食物，以及適合跑手在比賽期間可能遇到的不同氣溫的衣物。
+
+未有遵守裝備清單規定的參賽者，可能被取消資格或受到時間處罰，具體取決於主辦方認為缺少的裝備有多重要。
+
+陳霖參加的 Torx Chn100 賽事，其英文版強制裝備清單列明必須攜帶「充滿電的行動電源及充電線」，但中文版則只列出「可正常使用的行動電源」。
+
+賽事主辦方表示，儘管兩個版本的措辭不同，但原意都是要求跑手配備能夠在緊急情況下提供電力的行動電源。他們認為，陳霖的裝置不支援無線充電，因此在沒有充電線的情況下，便無法發揮這項功能。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+
+然而，陳霖質疑，為何賽事人員沒有在比賽較早階段指出這個問題。
+
+她星期日（12月27日）在微信發布的一段影片中含淚表示：「每一次強裝檢查，裁判都可以依據沒有充電線這一條，強制結束我比賽，而不是在寒風中幾乎耗盡體能，跑到終點後才說。」
+
+「裁判需要負什麼責任？⋯⋯賽前、賽中強裝檢查忽略這麼重要的檢查內容，這真的是對選手的生命安全負責嗎？」
+
+許多微信用戶留言支持陳霖，認為取消資格的處罰過於嚴厲。
+
+一名用戶寫道：「跑手不應該為這種不清晰的規則承擔責任。」
+
+另一人表示：「她在比賽途中通過的檢查，才是真正確保參賽者安全所必需的。等到她安全完成比賽後，才告訴她那些檢查不符合要求⋯⋯這確實很難自圓其說。」
+
+一些人呼籲抵制同一主辦方日後舉辦的賽事。
+
+然而，也有人指出，沒有充電線，行動電源便「毫無用處」。
+
+一名用戶寫道：「那她還不如不帶行動電源。」
+
+賽事主辦方的正式申訴渠道將維持開放至星期二（29日）結束。
+
+陳霖出生於中國多山的山西省，2023年與阿迪達斯（Adidas）簽約，成為職業越野跑選手。她曾在多項國內及國際超長距離跑賽事中奪冠。
+
+今年8月，她在2026年環勃朗峰超級越野耐力賽（Ultra-Trail du Mont-Blanc）的女子100英里賽事中獲得第14名。這項賽事被廣泛視為全球最負盛名的越野跑賽事之一。
+
+標籤：中國、Ultramarathon、亞洲、Trail running、競技、體育、田徑越野跑、馬拉松、技術新知、運動員
+
+
+---
 ### 2026台灣年終回顧：安全壓力持續、AI熱潮帶動經濟、九合一選舉
 
 *2026-12-29 00:27｜蔣宜婷*
@@ -380,7 +438,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 此外，今年台灣也舉行四年一度的九合一選舉，選舉結果牽動2028年各政黨總統大選佈局。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F96fe%2Flive%2F122f85b0-c6c4-11f1-9b46-7b2f89ed4491.jpg.webp&q=75"></div><p align="center"><em>台灣總統賴清德（右二）與國防部長顧立雄（右三）於高雄左營軍港視察漢光演習。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/96fe/live/122f85b0-c6c4-11f1-9b46-7b2f89ed4491.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣總統賴清德（右二）與國防部長顧立雄（右三）於高雄左營軍港視察漢光演習。</em></p>
 
 圖像加註文字， 台灣政府近年持續關注中國海上力量的發展與活動。圖為台灣總統賴清德（右二）與國防部長顧立雄（右三）於高雄左營軍港視察漢光演習。
 
@@ -406,9 +464,9 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 隨著美國新一屆國會將於2027年1月上任，外界關注國會是否進一步施壓特朗普政府放行軍售。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0p3vy7z.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 台灣城鎮韌性演習首次加入「斷網半小時」 模擬台海戰時通訊受限情境</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0p3vy7z.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 台灣城鎮韌性演習首次加入「斷網半小時」 模擬台海戰時通訊受限情境</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4db6%2Flive%2F964f53c0-34a7-11f1-b260-d5e483232ace.jpg.webp&q=75"></div><p align="center"><em>「鄭習會」</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4db6/live/964f53c0-34a7-11f1-b260-d5e483232ace.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>「鄭習會」</em></p>
 
 圖像加註文字， 今年4月，中國國民黨主席鄭麗文訪問北京並與中國國家主席習近平會面。
 
@@ -430,9 +488,9 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 中國國台辦則否認相關指控，批評民進黨政府編造「跨境鎮壓」敘事，藉此製造寒蟬效應、煽動兩岸對立。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0p2k1rz.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 民進黨執政十年 兩岸官方如何溝通？</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0p2k1rz.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 民進黨執政十年 兩岸官方如何溝通？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Feb18%2Flive%2F752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp&q=75"></div><p align="center"><em>沈伯洋參與選前造勢活動。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/eb18/live/752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>沈伯洋參與選前造勢活動。</em></p>
 
 圖像加註文字， 台灣地方選舉剛落幕，台北市長民進黨候選人沈伯洋掀起的「洋流」現象，成為選舉焦點。
 
@@ -450,7 +508,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 今年台灣政府收緊陸配參選資格認定，要求自繳交喪失中國大陸戶籍證明起算滿10年，才能登記參選，引發參政權與國家安全之間的爭論。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F06bc%2Flive%2Fb968be70-df3b-11f1-b441-2b33b063138f.jpg.webp&q=75"></div><p align="center"><em>黃仁勳</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06bc/live/b968be70-df3b-11f1-b441-2b33b063138f.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳</em></p>
 
 圖像加註文字， 黃仁勳在台北逛夜市，往往吸引大批媒體和民眾。
 
@@ -828,7 +886,7 @@ BBC駐古巴記者威爾·格蘭特（Will Grant）報導，社交媒體上流�
 
 據CBS報導，此次行動於美東時間星期一（12月28日）02:00（格林尼治標準時間07:00）展開，擊中了四處倉庫設施。兩名美國官員向CBS透露，此次行動規模有限，目前沒有計劃進行後續打擊。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e024/live/821d4db0-02a3-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一張由無人機拍攝的圖像；美國總統唐納德·特朗普稱，該圖像顯示了哈瓦那港內的一艘無人潛航器和一輛軍用卡車。（28/12/2026發放圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe024%2Flive%2F821d4db0-02a3-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>一張由無人機拍攝的圖像；美國總統唐納德·特朗普稱，該圖像顯示了哈瓦那港內的一艘無人潛航器和一輛軍用卡車。（28/12/2026發放圖片）</em></p>
 
 圖像來源， Donald Trump via Truth Social/Handout via Reuters
 
@@ -856,7 +914,7 @@ BBC駐古巴記者威爾·格蘭特（Will Grant）報導，社交媒體上流�
 
 古巴海軍規模有限，主要由用於海岸防禦的小型巡邏艇組成，幾乎不具備遠程作戰能力。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/49d8/live/1c663040-5f1f-11f1-a8ca-4fcb3c649cfe.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2017年一場閱兵儀式上，身穿綠色軍服的古巴士兵手持步槍。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F49d8%2Flive%2F1c663040-5f1f-11f1-a8ca-4fcb3c649cfe.jpg.webp&q=75"></div><p align="center"><em>2017年一場閱兵儀式上，身穿綠色軍服的古巴士兵手持步槍。</em></p>
 
 圖像加註文字， 古巴軍隊稱為「革命武裝力量」，現役軍人約有5萬人，另有數萬名後備役軍人。
 
@@ -878,7 +936,7 @@ BBC駐古巴記者威爾·格蘭特（Will Grant）報導，社交媒體上流�
 
 亞菲最近曾為她的播客節目訪問了古巴副外長卡洛斯·費爾南德斯·德科西奧（Carlos Fernández de Cossío）。據她所說，古巴官員堅持他們「確實有能力⋯⋯應對任何其他形式的入侵或攻擊，而且他們會作出回應」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1946/live/4c6f0b50-02a2-11f2-842d-97e6dbca8917.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>左側是身著深藍色西裝、系著紅色領帶的美國總統唐納德·特朗普；右側是身穿軍裝的古巴總統米格爾·迪亞斯—卡內爾。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1946%2Flive%2F4c6f0b50-02a2-11f2-842d-97e6dbca8917.jpg.webp&q=75"></div><p align="center"><em>左側是身著深藍色西裝、系著紅色領帶的美國總統唐納德·特朗普；右側是身穿軍裝的古巴總統米格爾·迪亞斯—卡內爾。</em></p>
 
 亞菲教授說，美國針對古巴「毫不留情」且「殘酷」的制裁，已讓古巴民眾感到疲憊不堪。
 
@@ -899,66 +957,6 @@ BBC駐古巴記者威爾·格蘭特（Will Grant）報導，社交媒體上流�
 正如BBC駐古巴記者威爾·格蘭特所言，他們將「懷著深深的憂慮步入新的一年」。
 
 標籤：古巴、美國、唐納德·川普（唐納德·特朗普）、軍事、政治、拉丁美洲、國際衝突
-
-
----
-### 特朗普稱不會簽署晶片出口管制法案「免損中美關係」
-
-*2026-12-28 02:55｜納丁·優素福（Nadine Yousif）*
-
-唐納德·特朗普表示，這項法案將損害美國與中國的關係，但他仍會允許法案在沒有他簽署的情況下繼續推進。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
-
-美國總統唐納德·特朗普（Donald Trump；川普）表示，他不會簽署一項將進一步收緊人工智能（artificial intelligence, AI；人工智慧）晶片（芯片）出口限制的法案，稱這項法案「沒有必要」，並認為它將對美中關係造成「嚴重損害」。
-
-他補充說，他將允許這項法案在沒有他簽署的情況下繼續推進。
-
-特朗普星期日（12月27日）的聲明推翻了他本星期較早前的立場。當時他表示，將簽署國會在12月通過的這項法案。
-
-《出口管制現代化法案》（Export Controls Modernization Act）獲國會一致通過。國會議員表示，這項法案將有助保障國家安全和美國科技產業。
-
-這項法案將五項獨立法案合併為一，旨在限制向中國及其他被視為美國對手的國家出售半導體晶片製造設備。
-
-法案亦要求盟友採取與美國一致的行動，限制各自的出口。
-
-中國批評這項法案「性質惡劣」 ，北京警告，法案將導致「國際產供鏈的巨大震蕩和混亂」。
-
-中國又表示，將「堅決採取措施予以反制」，維護自身利益。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-特朗普星期日在其「真相社交」（TRUTH Social）帖文中，形容這項法案對中國「充滿敵意和侮辱性」。
-
-他認為，法案將促使中國加快發展自身的晶片製造能力，損害美國利益，並對美國工人造成傷害。
-
-特朗普寫道：「我將允許這項被誤導的立法繼續推進，但不會簽署，因為它對我們的國家及其國家安全極為有害和危險。」
-
-特朗普亦表示，這項法律可能引發與中國更廣泛的貿易戰。他舉例說，北京可能因此不再履行購買美國大豆和玉米等農產品的承諾。
-
-他寫道：「農民和其他所有人都將被迫付出非常沉重的代價。」
-
-歐洲理事會（European Council）主席安東尼奧·科斯塔（António Costa）表示，這項法律將干涉各國「在出口管制和國家安全方面作出的自主決定」。
-
-中國歐盟商會表示，這項法案可能令其會員企業陷入兩難：不遵守法案便可能面臨美國制裁，遵守則可能遭到中國報復。
-
-這項法案將對 艾斯摩爾（ASML；阿斯麥） 造成特別大的影響。艾斯摩爾是歐洲市值最高的公司，也是全球最先進晶片製造設備的生產商。
-
-艾斯摩爾表示，法案可能「進一步擾亂」全球晶片供應鏈，加劇晶片短缺，並對美國、歐洲及其他經濟體造成負面影響。
-
-艾斯摩爾最先進的設備從未出售予中國，但這項法律將對較舊型號的設備及其維修服務施加限制。
-
-與此同時，日本經濟產業大臣赤澤亮正表示，日本亦擔心這項法案可能「破壞各國在行使自身主權的同時實施出口管制這一前提」。
-
-除了限制人工智能晶片出口，這項法案亦要求企業追蹤產品流向，以防止晶片被走私到受限制國家。
-
-美國國會議員擔心晶片被非法轉運至中國，因此通過這項法案。此前，Nvidia（輝達／英偉達）行政總裁黃仁勳（Jensen Huang）披露，他曾與一名涉嫌是中國間諜的女商人有婚外情。
-
-近幾星期，美國國會議員愈來愈擔心，美國能否在人工智能的推廣應用方面保持對中國的領先優勢。
-
-眾議院於12月21日以331票贊成、零票反對通過這項法案。此前一天，參議院一致通過整套法案。這被視為足以推翻總統否決權的多數票。
-
-標籤：唐納德·川普（唐納德·特朗普）、中美關係、美國、中國、人工智慧、技術新知、金融財經、計算、貿易、輝達（英偉達
 
 
 ---
@@ -1292,7 +1290,7 @@ Nvidia 行政總裁黃仁勳曾就他與這名前 Megaspeed 高層的關係，�
 
 英國邊境部隊（Border Force）今年已檢獲超過25,000件冒牌軟膠玩具，並警告這些產品可能帶來安全風險。與此同時，英國特許貿易標準協會（Chartered Trading Standards Institute，CTSI）表示，已阻止超過130萬件不安全或「不符合規定」的軟膠玩具進入英國。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 但這些技術簡單的玩具，究竟有甚麼魅力，令孩子、家長以至成年愛好者都如此渴望入手？
 
@@ -1558,13 +1556,73 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 
 ---
+### 特朗普稱不會簽署晶片出口管制法案「免損中美關係」
+
+*2026-12-28 02:55｜納丁·優素福（Nadine Yousif）*
+
+唐納德·特朗普表示，這項法案將損害美國與中國的關係，但他仍會允許法案在沒有他簽署的情況下繼續推進。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
+
+美國總統唐納德·特朗普（Donald Trump；川普）表示，他不會簽署一項將進一步收緊人工智能（artificial intelligence, AI；人工智慧）晶片（芯片）出口限制的法案，稱這項法案「沒有必要」，並認為它將對美中關係造成「嚴重損害」。
+
+他補充說，他將允許這項法案在沒有他簽署的情況下繼續推進。
+
+特朗普星期日（12月27日）的聲明推翻了他本星期較早前的立場。當時他表示，將簽署國會在12月通過的這項法案。
+
+《出口管制現代化法案》（Export Controls Modernization Act）獲國會一致通過。國會議員表示，這項法案將有助保障國家安全和美國科技產業。
+
+這項法案將五項獨立法案合併為一，旨在限制向中國及其他被視為美國對手的國家出售半導體晶片製造設備。
+
+法案亦要求盟友採取與美國一致的行動，限制各自的出口。
+
+中國批評這項法案「性質惡劣」 ，北京警告，法案將導致「國際產供鏈的巨大震蕩和混亂」。
+
+中國又表示，將「堅決採取措施予以反制」，維護自身利益。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+
+特朗普星期日在其「真相社交」（TRUTH Social）帖文中，形容這項法案對中國「充滿敵意和侮辱性」。
+
+他認為，法案將促使中國加快發展自身的晶片製造能力，損害美國利益，並對美國工人造成傷害。
+
+特朗普寫道：「我將允許這項被誤導的立法繼續推進，但不會簽署，因為它對我們的國家及其國家安全極為有害和危險。」
+
+特朗普亦表示，這項法律可能引發與中國更廣泛的貿易戰。他舉例說，北京可能因此不再履行購買美國大豆和玉米等農產品的承諾。
+
+他寫道：「農民和其他所有人都將被迫付出非常沉重的代價。」
+
+歐洲理事會（European Council）主席安東尼奧·科斯塔（António Costa）表示，這項法律將干涉各國「在出口管制和國家安全方面作出的自主決定」。
+
+中國歐盟商會表示，這項法案可能令其會員企業陷入兩難：不遵守法案便可能面臨美國制裁，遵守則可能遭到中國報復。
+
+這項法案將對 艾斯摩爾（ASML；阿斯麥） 造成特別大的影響。艾斯摩爾是歐洲市值最高的公司，也是全球最先進晶片製造設備的生產商。
+
+艾斯摩爾表示，法案可能「進一步擾亂」全球晶片供應鏈，加劇晶片短缺，並對美國、歐洲及其他經濟體造成負面影響。
+
+艾斯摩爾最先進的設備從未出售予中國，但這項法律將對較舊型號的設備及其維修服務施加限制。
+
+與此同時，日本經濟產業大臣赤澤亮正表示，日本亦擔心這項法案可能「破壞各國在行使自身主權的同時實施出口管制這一前提」。
+
+除了限制人工智能晶片出口，這項法案亦要求企業追蹤產品流向，以防止晶片被走私到受限制國家。
+
+美國國會議員擔心晶片被非法轉運至中國，因此通過這項法案。此前，Nvidia（輝達／英偉達）行政總裁黃仁勳（Jensen Huang）披露，他曾與一名涉嫌是中國間諜的女商人有婚外情。
+
+近幾星期，美國國會議員愈來愈擔心，美國能否在人工智能的推廣應用方面保持對中國的領先優勢。
+
+眾議院於12月21日以331票贊成、零票反對通過這項法案。此前一天，參議院一致通過整套法案。這被視為足以推翻總統否決權的多數票。
+
+標籤：唐納德·川普（唐納德·特朗普）、中美關係、美國、中國、人工智慧、技術新知、金融財經、計算、貿易、輝達（英偉達
+
+
+---
 ### 美國國會通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？
 
 *2026-12-22 02:27｜更新：2026-12-23 03:34｜常思穎*
 
 美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa59a%2Flive%2F8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp&q=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
 
 中美科技競爭持續升溫，美國國會一致通過一項收緊先進晶片出口管制的法案。眾議院當地時間週一（12月21日）以331票贊成、零票反對通過法案，參議院前一天已一致表決通過。
 
@@ -1578,7 +1636,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 美國克里斯多福紐波特大學（Christopher Newport University）政治學副教授孫太一向BBC中文表示，華盛頓的最新措施如果得到嚴格落實，短期內可能增加中國先進製程晶片的生產成本，延緩產能擴張；但中長期也會進一步強化中國半導體產業自主研發和國產替代的動力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fac24%2Flive%2Fff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一顆晶片</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac24/live/ff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一顆晶片</em></p>
 
 國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
 
@@ -1604,7 +1662,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 他解釋，過去兩年，中美逐漸形成一種相互制衡的局面：雙方都掌握足以對對方經濟造成重大打擊的籌碼，因此不敢輕易全面升級衝突。但這種戰略層面的相互穩定，並不代表局勢穩定，反而可能令雙方在戰術層面上採取更具冒險性的做法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0a76%2Flive%2F0b2c7d90-fd42-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>美國和中國國旗，中間是AI插圖</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0a76/live/0b2c7d90-fd42-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國和中國國旗，中間是AI插圖</em></p>
 
 如果這些措施正式立法，北京可能會尋求新的方式向美國作出報復。
 
@@ -1634,7 +1692,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 美國國會通過法案，禁止中國汽車進口與銷售至2042年，以保護本土車廠。法案送交給特朗普決定是否簽署生效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 圖像加註文字， 中國汽車製造商給西方競爭對手施加了巨大壓力。
 
@@ -1654,7 +1712,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 發言人表示，這項禁令「違反市場經濟與公平競爭原則，是典型的保護主義與經濟脅迫」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0lk4lmz.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國電動車產業為何崛起？</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0lk4lmz.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 中國電動車產業為何崛起？</em></p>
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
 
@@ -1682,7 +1740,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 美中元首在G20峰會期間展現友好姿態，但並未實現重大突破。分析指出，雙方結構性分歧難解，關係前景仍充滿不確定性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7c79%2Flive%2Fd9647400-f938-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>習近平和特朗普在G20上對話</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7c79/live/d9647400-f938-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>習近平和特朗普在G20上對話</em></p>
 
 美國總統特朗普（Donald Trump，川普）與中國國家主席習近平在邁阿密舉行的二十國集團（G20）峰會期間再次會面。從特朗普公開表達對習近平的尊重，到兩人舉行私人晚宴，雙方在峰會期間展現友好姿態。
 
@@ -1708,7 +1766,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 貿易休戰安排涉及美國對華關稅、中國稀土出口限制，以及部分農產品貿易等問題。儘管雙方此前透過談判緩和部分經貿摩擦，但在先進半導體出口、關鍵礦產供應及貿易限制等領域，分歧依然存在。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc6a4%2Flive%2Fce3439d0-f938-11f1-a6e4-e9bb739c70df.jpg.webp&q=75"></div><p align="center"><em>習近平和特朗普對視</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6a4/live/ce3439d0-f938-11f1-a6e4-e9bb739c70df.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>習近平和特朗普對視</em></p>
 
 據美聯社報道，習近平是這次峰會唯一獲特朗普安排單獨晚宴的外國領導人。
 
@@ -1728,7 +1786,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 習近平則強調，人工智能及超級智能都應以人為本，成為人類可控、可信的工具，並呼籲加強國際科技合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3a33%2Flive%2Fb90826c0-f938-11f1-a6e4-e9bb739c70df.jpg.webp&q=75"></div><p align="center"><em>習近平和特朗普面對鏡頭</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3a33/live/b90826c0-f938-11f1-a6e4-e9bb739c70df.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>習近平和特朗普面對鏡頭</em></p>
 
 中方稱，特朗普表示美國願意向中國出口更多晶片，雙方同意在晶片領域開展合作，實現互利共贏。
 
@@ -1744,7 +1802,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 他還說：「如果不處理核心的結構性問題，單靠最高領導人之間的私人交情，長遠而言將難以維持。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc9f1%2Flive%2F161038d0-f939-11f1-a6e4-e9bb739c70df.jpg.webp&q=75"></div><p align="center"><em>G20會場</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c9f1/live/161038d0-f939-11f1-a6e4-e9bb739c70df.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>G20會場</em></p>
 
 新加坡國立大學政治學副教授莊嘉穎認為，這次會晤雖然沒有取得重大突破，但兩國領導人願意繼續接觸，本身仍具有一定意義。
 
@@ -1757,124 +1815,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 隨著貿易休戰期限逼近，特朗普政府能否落實對華晶片出口等政策表態，以及雙方能否就現有經貿爭議達成新的安排，將成為檢驗這次會晤實際成果的重要指標。
 
 標籤：中美關係、唐納德·川普（唐納德·特朗普）、習近平、中國、美國
-
-
----
-### Nvidia黃仁勳風波：晶片業競爭對手尋求蠶食市場份額
-
-*2026-12-16 00:16｜喬·費伊（Joe Fay）*
-
-Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製造商能否趁機蠶食其市場份額？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F50c6%2Flive%2F98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg.webp&q=75"></div><p align="center"><em>2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓</em></p>
-
-圖像加註文字， Nvidia行政總裁黃仁勳因醜聞被美國國會傳召，接受議員質詢。
-
-在 Nvidia（輝達／英偉達）領導層捲入的醜聞風波背後，這家公司在用於訓練和運行人工智能（Artificial Intelligence, AI；人工智慧）的芯片（晶片）市場上，仍然佔據主導地位。
-
-研究公司 Yole Group 的半導體分析師雨果·安托萬（Hugo Antoine）指出，由黃仁勳（Jensen Huang）共同創辦並領導的 Nvidia，佔據人工智能芯片市場超過76%的份額。
-
-黃仁勳在11月初承認曾有婚外情 ，其中一段關係涉及一名涉嫌為中國從事間諜活動的人士。安托萬表示，這些披露所引發的後續影響，很可能會嚴重分散公司的注意力。
-
-黃仁勳及其他高層已先後到華盛頓出席長時間的聽證會，接受國會議員質詢，而多個聯邦機關 正調查該公司的商業交易 。
-
-安托萬認為，醜聞拖延得越久，黃仁勳及其他高層就越沒有時間專注應對那些正逐步打入支撐人工智能運作的數據中心市場的競爭對手芯片製造商。
-
-Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片對訓練大型語言模型至關重要，而這些模型使 Gemini、Claude 或 ChatGPT 等生成式人工智能得以運作。
-
-利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
-
-因此，人工智能的運作可以分為訓練和推論兩部分，而兩者對芯片有不同的要求。
-
-值得注意的是， 研究公司 Gartner 指出 ，今年用於推論的運算支出將達到233億美元（1563億元人民幣；7716億元新台幣），超過訓練方面的支出，而且兩者的差距將在未來幾年進一步擴大。
-
-訓練人工智能和運行人工智能這兩種不同的任務，適合使用不同類型的芯片。一些企業認為，這為它們提供了與業界巨頭 Nvidia 競爭，或至少與其並肩合作的機會。
-
-Nvidia 設計的芯片也稱為GPU（圖形處理器）。業內人士談論電腦芯片時，也會使用「矽」（silicon；硅）這個廣義術語，指的是製造芯片所用的微小矽片。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb763%2Flive%2F5bc95b60-f4a5-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>電路板上的一枚Nvidia晶片</em></p>
-
-圖像加註文字， Nvidia長期主導人工智能晶片市場。
-
-圖像來源， Bloomberg via Getty Images
-
-數據中心的基本組成單位是電腦伺服器「機架」（rack），一座大型數據中心可能設有數千個機架。
-
-目前，單個採用 Nvidia 芯片的機架耗電功率可超過120千瓦，相當於同時使用40個電熱水壺。
-
-但預計 Nvidia 未來幾代最高階芯片，每個機架所需的電力將達到半兆瓦或以上，相當於一家超級市場運作所需的電力。
-
-芯片耗電量較低的企業看到了機會，總部位於矽谷的 SambaNova 便是其中之一。
-
-該公司行政總裁梁洛仁（Rodrigo Liang）表示，其處理器在不增加耗電量的情況下，能夠為推論任務提供五倍的處理能力。
-
-但這些處理器通常會與 Nvidia 的 GPU 配合使用。梁洛仁解釋說：「我們實際上可以騰出 Nvidia 芯片，讓它們處理你想用它們做的其他所有事情，例如訓練數學和物理模型，以及高頻交易。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb2b1%2Flive%2F10cb6670-f4a6-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>2026年12月1日，在美國華盛頓特區的朗奴·列根大廈暨國際貿易中心舉行的Nvidia GPU技術大會（GTC）上，Nvidia代表站在一台Nvidia機架級電腦伺服器旁</em></p>
-
-圖像加註文字， Nvidia未來的伺服器機架耗電量可能與一家超級市場相當。
-
-不需要訓練人工智能的企業，並不需要 Nvidia 最新的芯片。對它們而言，更好的做法可能是升級現有數據中心的技術，但採用耗電量較低的芯片。
-
-鑑於公眾對興建新數據中心抱有敵意 ，升級舊數據中心可能是更可行的選擇。
-
-這正是美國初創企業 Positron 技術總監托馬斯·索默斯（Thomas Sohmers）所寄望的方向。該公司的芯片對電力的需求較低。
-
-Positron 也在成本方面展開競爭。Nvidia 的芯片使用專門的「高頻寬記憶體」（high bandwidth memory）處理大量數據，但這類記憶體供應短缺，而且價格非常昂貴。
-
-索默斯表示，Positron 的設計只使用「與手機所用的相同類型記憶體」。
-
-尋求開發 Nvidia 芯片替代品的，不只有初創企業。
-
-多年來，最大的雲端運算和人工智能供應商一直在設計自己的客製化芯片，以提升其人工智能運作能力。
-
-例如，谷歌（Google）自行研發的 TPU 處理器已發展至第八代。
-
-亞馬遜（Amazon）的雲端服務部門 AWS 則擁有 Trainium 和 Inferentia 芯片。
-
-最近，ChatGPT 的擁有者 OpenAI 開發了自己的矽芯片平台 Jalapeno，而競爭對手 Anthropic 則在最近首次公開招股前告訴潛在投資者，該公司已成立芯片設計團隊。
-
-但矽谷長期以來不乏資金雄厚的企業開發新技術，最終卻始終未能普及的例子。那麼，客戶是否願意冒險採用新設計？
-
-銀行業巨頭摩根大通（JP Morgan）正使用 SambaNova 的芯片，在銀行自己的數據中心進行推論運算。
-
-許多企業認為，與在雲端運作相比，這種「內部部署」（on-prem）方式讓它們能更好地控制數據，並提供更高的安全性。
-
-Positron 的芯片正獲甲骨文雲（Oracle Cloud）採用，法國遊戲公司育碧（Ubisoft）旗下的子公司 i3D.net 也在其歐洲數據中心使用這些芯片。
-
-與此同時，歐洲各國政府和企業正推動減少對美國技術的依賴，以確保「數碼主權」，這進一步推高了市場對其他芯片供應商的興趣。
-
-提供雲端運算和人工智能服務的 HPE，其高級主管馬滕·特普斯特拉（Marten Terpstra）表示：「我認為在未來幾年，你會看到我們和其他公司嘗試納入更多以歐洲為基地的技術。」
-
-英國數據中心營運商 Kao Data 的亞當·內瑟索爾（Adam Nethersole）表示，企業也在尋找加快人工智能運作的新方法。
-
-「我們看到規模較小、專注於利基市場的初創企業似乎正在混合使用不同的 GPU，我認為市場很可能會朝這個方向發展。」
-
-例如，他表示，一家使用 Kao Data 託管服務的金融服務專業公司，正採用矽谷初創企業 Groq 的芯片，加快推論運算。
-
-Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其「逐分鐘捕捉金融交易統計數據中的微小變化，然後便能修改和微調其演算法」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8b3f%2Flive%2F3789ecf0-f889-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>台積電（TSMC）美國阿利桑那州鳳凰城廠區外的招牌（3/12/2026）</em></p>
-
-圖像加註文字， 向台積電等晶片製造商預訂生產時段是一項挑戰。
-
-雖然市場對非 Nvidia 芯片的需求可能不斷增加，但製造這些芯片的產能也存在短缺問題。
-
-正如 SambaNova 的梁洛仁所說：「從全球來看，我們在過去20年對半導體的投資可能不足。直到最近五年左右，投資半導體才開始受到歡迎。」
-
-最先進的芯片製造廠由台灣的台積電（TSMC）營運。而台積電最大的客戶是 Nvidia，緊隨其後的是蘋果（Apple）。
-
-因此，競爭對手芯片企業不僅要在技術上競爭，還必須在確保取得芯片生產時段的能力上較量。
-
-安托萬表示：「勝出者是能夠確保取得最多產能的一方，因為他們將能夠銷售自己的產品，而競爭對手則無法取得這些產能。」
-
-至於 Positron，其下一代芯片也將採用台積電的製造服務。但索默斯解釋說：「我們並沒有爭奪最新、最先進的芯片製造產能時段。」
-
-標籤：金融財經、International business、Technology of business、技術新知、輝達（英偉達、Nvidia）、Computer chip、人工智慧、黃仁勳、計算
 
 
 ---
@@ -2488,7 +2428,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 沈伯洋落敗，但「洋流」引發的「造神」爭議未止。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Feb18%2Flive%2F752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp&q=75"></div><p align="center"><em>洋流</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/eb18/live/752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>洋流</em></p>
 
 沈伯洋落敗，但「洋流」未減退，部分支持者的言論和邊哭邊追車等畫面，在選後持續引發「造神」爭議。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。
 

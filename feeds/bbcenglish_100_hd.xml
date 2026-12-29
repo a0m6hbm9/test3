@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T08:59:30+00:00</updated>
+  <updated>2026-12-29T09:13:04+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -181,6 +181,16 @@
     <published>2026-12-29T01:44:59+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c3vg2d0d59pwo</id>
+    <title>They left the UK for a better life abroad – how did it work out?</title>
+    <updated>2026-12-29T06:43:38+00:00</updated>
+    <content type="html"><![CDATA[<p>Three young Britons explain why they are happy to have moved overseas.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c3vg2d0d59pwo"/>
+    <summary>Three young Britons explain why they are happy to have moved overseas.</summary>
+    <published>2026-12-29T06:43:38+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckwy99w40rrjo</id>
     <title>How Canada is turning its cultural hits into a soft power play</title>
     <updated>2026-12-29T00:08:40+00:00</updated>
@@ -189,6 +199,16 @@
     <link href="https://www.bbc.co.uk/news/articles/ckwy99w40rrjo"/>
     <summary>From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.</summary>
     <published>2026-12-29T00:08:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o</id>
+    <title>The amateur goalkeepers with millions of online fans</title>
+    <updated>2026-12-29T07:32:00+00:00</updated>
+    <content type="html"><![CDATA[<p>In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o"/>
+    <summary>In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.</summary>
+    <published>2026-12-29T07:32:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvze72gk09n2o</id>
@@ -233,12 +253,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw200dg3jmzyo</id>
     <title>Ukrainian pilot among four killed in plane crash near Nigerian airport</title>
-    <updated>2026-12-29T07:58:59+00:00</updated>
+    <updated>2026-12-29T09:13:04+00:00</updated>
     <content type="html"><![CDATA[<p>One survivor was recovered after the plane came down on Monday, authorities say.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw200dg3jmzyo"/>
     <summary>One survivor was recovered after the plane came down on Monday, authorities say.</summary>
-    <published>2026-12-29T07:58:59+00:00</published>
+    <published>2026-12-29T09:13:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o</id>
@@ -319,16 +339,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo"/>
     <summary>After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.</summary>
     <published>2026-12-29T04:45:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o</id>
-    <title>The amateur goalkeepers with millions of online fans</title>
-    <updated>2026-12-29T07:32:00+00:00</updated>
-    <content type="html"><![CDATA[<p>In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o"/>
-    <summary>In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.</summary>
-    <published>2026-12-29T07:32:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo</id>

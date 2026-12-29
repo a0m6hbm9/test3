@@ -1,191 +1,3 @@
-### 下龙湾上的帆船之舞
-
-*2026-12-29 12:08｜新闻 - 广宁报纸*
-
-从巡洲游艇码头的热闹氛围，到层峦叠翠群岛间的精彩角逐，2026年下龙国际帆船赛为这座遗产海湾在冬日里增添了跃动而绚丽的色彩。
-
-赛前，游艇码头区域便已热闹非凡，国内外各参赛船队纷纷忙着组装器材、检查设备、升帆调试、适应下龙湾的海浪与水文条件，全力备战为期3天的精彩赛事。在3天赛程（12月17日至19日）中，来自7个国家和地区的11支船队、47名运动员历经9轮扣人心弦的比拼。时而首尾相接破浪前行，时而齐齐倾身迎风借力，点点白帆在世界自然奇观的怀抱中绘就了一幅动感绝美的“海上之舞”。
-
-让我们一同回顾这场在下龙湾首次举办的赛事中的精彩瞬间。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFQDiRkbA46SCaw5_babenmRbIX0PV2liqicwxCg4uAwA%2Fthuyen-4396.jpg.avif&q=75"></div>
-
-12月17日清晨，迎着初冬的寒意，巡洲游艇码头已是一片繁忙景象，各参赛船队齐聚于此，紧张有序地为首轮比赛做准备。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHjus6_3ertt4iZp8DUUtffRbIX0PV2liqicwxCg4uAwA%2Fthuyen-4340.jpg.avif&q=75"></div>
-
-来自俄罗斯的选手们在出发前神采奕奕、信心满满。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcF2z9PWd29Xo5oKDuV19nX0RbIX0PV2liqicwxCg4uAwA%2Fthuyen-4958.jpg.avif&q=75"></div>
-
-完成周密准备后，各参赛船队依次驶入起航区，蓄势待发，准备在下龙湾的碧波上展开角逐。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHRXJamVdGoR9UA5rgr09ghRbIX0PV2liqicwxCg4uAwA%2Fthuyen-8345.jpg.avif&q=75"></div>
-
-运动员们配合默契，灵活调整帆面角度，并在船上迅速移动以在转弯时保持平衡，最大限度地借助风力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFGQn0nyAY-9CipGuNtqVKHRbIX0PV2liqicwxCg4uAwA%2Fthuyen-9856.jpg.avif&q=75"></div>
-
-除了海上紧张激烈的角逐，运动员们还兴致勃勃地探索当地文化，品尝独具特色的本土美食。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG4YDzEqvNRTZaBpms75XsORbIX0PV2liqicwxCg4uAwA%2Fthuyen-6154.jpg.avif&q=75"></div>
-
-经过三天在下龙湾海浪上的激烈比拼，夺得冠军的印度船队成员共同高举奖杯，共享胜利的喜悦。
-
-標籤：2026年下龙国际帆船赛
-
-
----
-### 浓郁醇厚的山区风味
-
-*2026-12-29 12:07｜新闻 - 广宁报纸*
-
-从日常餐桌上熟悉的菜肴，到传统节庆中的特色美食，越南广宁山区美食凭借独特的风味和浓郁的本土烹饪印记，始终散发着别具一格的魅力。每一道菜肴不仅为食客带来新奇有趣的体验，更生动讲述着当地人的生活故事与风俗习惯，共同勾勒出广宁少数民族同胞饮食文化的独特风貌。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFkbFEk-IujWzcwxYkhCrry%2F89.jpg.avif&q=75"></div>
-
-陆魂乡岱依族同胞的新米饭筵席上，姜叶糯米饭与充满地方风味的传统菜肴格外引人注目。
-
-10月底，当层层梯田迎来丰收季，陆魂乡陆那亭便迎来当地民众与八方游客，共赴“庆新米节”。对于岱依族同胞而言，这是一个标志着辛勤劳作收获成果的时刻，用以感恩神灵与祖先护佑村寨风调雨顺、生活富足安康。
-
-趁此机会来到陆魂乡的游客，不仅能融入欢腾的节日氛围，还能深入了解并体验岱依族的传统饮食文化，其中就包括姜叶糯米饭的制作技艺。人们精选刚收获的优质糯米，蒸熟后拌入姜叶汁，使其呈现出赏心悦目的翠绿色。糯米饭的绿色象征着郁郁葱葱的山林与生机盎然的田野，寄托着民众对来年五谷丰登的美好期盼。从一道日常美食出发，姜叶糯米饭已成为岱依族同胞传统礼仪中不可或缺的一部分。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGcgCmFTJf7U8WFkjJzFPZJ%2Fimg.jpg.avif&q=75"></div>
-
-在2026年平辽乡“山歌节”上，当地居民向游客介绍传统糕点。
-
-美食不仅为游客带来迷人的体验，更有助于传承代代相传的文化价值。据此，陆魂乡注重将传统美食融入各类文化活动与节庆之中，以此助推地方形象宣传。
-
-与陆魂乡一样，在广拉、平辽、横模、海山、田舍、堂花、海浪等少数民族聚居地区，美食始终在凝聚和传播社区文化特色方面发挥着不可替代的作用。山区美食的吸引力，还在于其与生活环境及本土智慧的紧密相连。
-
-依据季节与自然条件，当地居民选用现成的天然山产或自家种养的食材，烹制出各式特色菜肴，如驼背粽、艾叶糕、太笼叶糕、五色糯米饭、山螺、溪鱼、乌骨鸭、酒煮鸡、扣肉、野菜、野竹笋等。有些菜肴融入日常生活，有些则仅在节庆、春节、婚嫁或社区仪式上才有。
-
-因此，探索美食也是游客读懂当地生活节奏、风俗习惯以及代代相传的文化观念的一扇窗口。这份多样性造就了独特的吸引力，让每一次山区之旅不再局限于观光赏景，更能通过舌尖上的风味收获别样体验。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFsd95QemCjiWQcyshjMzQ_%2F1-2.jpg.avif&q=75"></div>
-
-2026年田舍乡各民族文化体育节上的传统美食竞赛环节。
-
-为进一步提升成效，各地在保护传统菜肴的同时，正逐步注重在社区打造美食体验空间，将其与住宿点、村寨探索线路及特色节庆有机衔接。与此同时，不断提升烹饪品质，严把食品安全卫生关，清晰介绍食材来源、文化故事及每道菜肴的价值，鼓励民众、民间艺人及经营户共同参与旅游产品打造。
-
-挖掘饮食文化价值是一条契合实际的路径，有助于推动少数民族地区旅游业发展。只要坚持系统投入，并与文化特色的保护和弘扬相结合，美食必将成为独具魅力的旅游产品，不断提升地方特产的附加值，为民众拓宽生计渠道，并为当地旅游业增添独特吸引力。
-
-標籤：山区风味
-
-
----
-### 秋染安子山：名胜之境呈静美
-
-*2026-12-29 12:07｜更新：2026-12-29 12:07｜新闻 - 广宁报纸*
-
-秋季是探索安子山最美的时节之一。若试着在天亮前登山，游客将领略到一个截然不同的安子山。
-
-不同于热闹的朝山法会季，秋日里的安子山群山云雾缭绕，古松小径、翠竹丛林与古刹飞檐掩映在宁静之中。清新的空气、苍翠的古松林与竹海、若隐若现的佛塔古寺，勾勒出一幅既开阔又清幽的世外画卷。这正是放缓脚步、徒步赏景并细细品味遗产空间独特韵味的绝佳时节。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACXNQ3JnStGrZ1ZJ5vof9zxEjKQDAGR7JxxInUg3Qgn3wAoXFnUHsnJ5G-m8nPETm1UWyF9D1dpYqonMMQoOLgMA%2Fbqn_tl_56-4211-jpg-20260927.jpg.avif&q=75"></div>
-
-拂晓时分踏上苔痕滋生的石阶，在秋日的微寒中攀登安子山。
-
-夜间徒步，或是选择在凌晨三四点踏上登山之路，已成为许多游客的新选择。这份乐趣不仅在于抵达海拔1068米的金顶铜寺，更在于脚下丈量的每一个节奏。从山脚出发，沿着解冤寺—松林小径—惠光塔园—华安寺—安奇生石像—铜寺这条路线穿行，游客将次第领略不同层次的山水景观。时而穿行于参天古树的荫蔽之下，时而置身于山腰开阔的天地之间，蜿蜒在翠竹林中的石阶层层递进，越往高处空气越发清冽宜人。
-
-对于喜爱挑战自我的人来说，凌晨登山是一段令人难忘的体验。脚步踏在石阶上的叩响声、微风拂过树梢的风声，抑或是忽如其来的薄雾弥漫小径，都让眼前景色变得若隐若现。天色微明，空气澄澈，游人可在华烟寺久久停留，或在古松小径漫步，亦可在林间憩息，切身感受安子山秋日里这分难得的宁静。当在破晓之际登上铜寺区域，数小时攀爬的辛劳都在迎接到第一缕晨光、置身于浩瀚群山之中的那一刻化为无尽的满足。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACXNQ3JnStGrZ1ZJ5vof9zxEvboX_3ZR-gyYUgzIck5hHBXAYMHqhl-do4el30iytQA%2Fbqn_tl_6666-jpg-20260927.jpg.avif&q=75"></div>
-
-在旭日未升之际征服圣山之巅，这是馈赠给每位登顶游客的最佳奖赏。
-
-然而，若想感受安子山的别样魅力，并非一定要夜攀挑战。游客可以挑选周末清晨，参加“2026禅意秋色”系列活动中的“铜寺日出”之旅。该项目专为渴望早起登山、观赏日出、体验“猎云”摄影并享受静心时光的游客打造。这段行程的美妙之处，恰在于山林由暗转亮的那一瞬间——随着薄雾褪去，山峦渐渐显露轮廓，清晨的第一缕阳光开始洒满整座安子山。
-
-而对于想要“一览众山小”却缺乏长途徒步体力的游客，“回归圣山之路”游览线路则提供了一种更为轻松的探索方式。该行程每天8:00至15:00开放，沿解冤寺—华烟寺—铜寺路线展开，结合了索道、电动观光车及午餐等配套服务。得益于此，长者、带小孩的家庭以及希望充裕赏景的游客，无需全程徒步即可完美体验遗产空间的文化魅力。
-
-若时间充裕且希望深入探索安子山、进一步挑战自我，可选择两天一夜的深度行程：下午抵达安子山，在竹林禅院参加“幸福归来”禅修活动；夜晚在娘村观赏民俗晚会并留宿山脚；次日清晨可选择观日出之旅，或继续登顶铜寺。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACXNQ3JnStGrZ1ZJ5vof9zxFWXtLw7Iro0EOZg6rSCwEru7LkcaHrmI1TH5nn4ln9KQ%2Fbqn_tl_88-jpg-20260927.jpg.avif&q=15"></div>
-
-穿行于翠竹林间，在凉爽的秋风与金色的阳光下漫步，是许多游客梦寐以求的惬意体验。
-
-正是这种丰富的游览体验，让秋日的安子山满足了不同群体需求。年轻人可以选择长线徒步挑战自我；寻求心灵宁静的游客可以清晨登山、观日出、在自然中静坐冥想；家庭游客则可将索道观光与休假养生、特色美食及娘村文化体验完美结合。娘村还提供吐纳禅修、松弛冥想及文化体验项目，为运动后的游客提供轻松的休憩时光。
-
-无论是选择夜攀、晨登，还是体验两天一夜的安子山之旅，秋天都是攀登这座圣山之巅的绝佳时节。对于夜攀爱好者而言，抓地力良好的登山鞋、头灯、保暖外套、饮用水、登山杖以及提前查看天气预报是必不可少的准备；而对于希望慢下来品味的游人来说，最重要的或许只是留足惬意享受的时间。
-
-標籤：安子山、禅意秋色
-
-
----
-### 登上安子圣山之巅
-
-*2026-12-29 12:06｜新闻 - 广宁报纸*
-
-（本报讯）今年9月2日，数千人踏着青苔石阶，穿过秋夜，登上安子山，在山顶铜寺唱响国歌，迎来国庆日的第一缕晨光。然而，海拔1068米似乎并非此行的终点。攀登安子山，对每个人而言都有着不同的意义——有人想翻越眼前的陡坡，有人则想突破自身的极限。
-
-凌晨两点，安子山仍在雾霭中沉睡，娘村村亭前已灯火点点。跨过小溪上的石径，寂静中水声愈发清晰。头顶前方的秋月皎洁，伴着入山的脚步若隐若现，映照着仍濡湿着雾气的青苔石级。我随人流一步步向山林深处行进。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXQHB5MIcbvMvqoJb9nWNM_aiuJq0pYNV8KUiXb1aVtb-%2F688.jpg.avif&q=75"></div>
-
-天还未亮，许多年轻人已踏着石阶，向安子山顶奋力攀登。
-
-上山不久，我们遇见了从宁平结伴而来的阮才和他的朋友们。这是阮才第一次来安子，他满怀期待，希望能靠自己的双脚登上山顶的铜寺。得知此行还能在海拔1068米的山巅参加国庆日清晨那场特别的升旗仪式，这个年轻人的脚步似乎更有劲了。
-
-和当天同行的许多年轻人一样，阮才来到安子，除了拜佛之外，还有更多期待。与我们同行的越南佛教教会广宁市治事委员会常务委员释开慈法师说，如今的年轻人热爱探索、勇于挑战自我，对未知事物充满好奇。将登山、观日出、拜佛与探访文化遗产相结合，他们便自然而然地走近了安子。一路亲眼所见、亲身体验，历史文化故事也变得可亲可感，年轻人由此对这片圣地、对家乡和祖国生发出真挚的自豪之情。
-
-沿着山路拾级而上，山路渐渐攀升，一处处熟悉的佛国胜境随之展开。解冤溪的水声退向身后。灯光下，古松盘虬的树根裸露在地面上。慧光塔院沉浸在一片宁静之中。随后，花烟寺在夜色里浮现。凌晨两三点钟，上山的路上已满是行人的脚步，灯光间闪烁着国旗的红色。我们静静走过，仿佛正循着一代代朝圣者的足迹前行。
-
-一路上，安子的故事伴着脚步声延续。行至林间石阶，同行者说起陈仁宗佛皇，说起历代先贤、祖师与修行者曾走过的道路。行行赤松、草木，以及寺庙屋檐与宝塔，在叙述中不再仅仅是路旁的风景，而更像是连接今人与历经数个世纪积淀而成的安子的印记。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbRP7hXE9g3-ubHyxYlAuGChy8eiXodaTNfr_opTx65Q%2F599.jpg.avif&q=75"></div>
-
-阮才和朋友们早早出发，抵达安子山顶时，天色刚刚泛白。
-
-山势越陡，一路上的交谈也渐渐少了，只剩下脚步声、呼吸声，以及偶尔片刻的停歇。有人把登山比作人生：山路并非总是平坦，总有陡峭的坡道和迫使我们努力跨越的障碍。当双脚愈发沉重时，这些话听来格外质朴；但也正是在这样的时刻，“征服”二字仿佛多了一层深意——登山不仅是对体力的考验，更是对毅力与不轻言放弃精神的磨砺。
-
-夜色渐褪，天门赫然出现在眼前。山风愈发强劲，寒意更浓，岩头仍笼罩在雾霭中，东方已透出一抹微光。身披金星红旗的登山者在雾中时隐时现。我们踏上通往铜寺的最后几级石阶，山顶的轮廓渐渐从云间显露出来。
-
-清晨6时整，4000余名佛教信众、当地民众与游客一同面向国旗。徒步一夜后，迎着晨风与初露的曙光，人们在海拔1068米的安子山顶唱响国歌。随后，在鲜红的国旗下，大家共同祈愿国泰民安。走过数千级石阶，在圣山之巅迎来黎明，这一刻让仪式更显庄重而深切。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbRP7hXE9g3-ubHyxYlAuGBtIJRShWxltnOuIkOKXdWP%2F555.jpg.avif&q=75"></div>
-
-越南佛教教会广宁市治事委员会常务委员释开慈法师（中，着黄色僧衣）在安子山顶主持祈愿国泰民安的法会。
-
-直到此时，释开慈法师一路讲述的故事，仿佛才迎来了最圆满的收束。他说：“竹林佛教的精神，是佛教的入世精神；更确切地说，就是佛教的爱国精神。”在他看来，与民族同行的精神贯穿了越南佛教的历史。因此，在这片与陈仁宗佛皇结下深厚渊源的土地上，国庆清晨的国歌声与山中的礼佛祈愿自然相融。翻山一夜，此刻我们仿佛触及了安子更深处的历史——在这里，佛法与人间生活早已交融。
-
-如今，人们走进安子、挑战自我的方式多种多样，彻夜登山只是其中之一。释开慈法师说，运动、探访、朝圣与观日出，这些亲身体验正拉近年轻人与文化遗产的距离。在此过程中，他们对安子的历史文化有了更深的理解，也懂得了如何在游览时尊重与爱护遗产。
-
-近年来，也有越来越多人以奔跑的方式登上安子山。2026年4月，“登顶浮云峰”登山赛吸引了1168名运动员参赛；9月初，2026年安子越野跑又迎来了近2000名跑者。赛事共设五个组别，赛程涵盖5公里至70公里。选手们沿山间小径攀岩坡、穿松林、过竹林，长距离组别的跑者还需在夜色中奔跑数小时。这些穿行山间的脚步，为人们探索这片遗产地、挑战自我提供了另一种方式。
-
-有人来到安子，是为了走得更快；也有人重返此地，学着放慢脚步。在山顶铜寺观日出、静坐参禅、练瑜伽、步入森林，或是参加面向年轻人的修习课程，这些活动赋予了“征服”另一番含义。释开慈法师说，人们需要安子这样庄严宁静的地方，借以重拾力量、安顿身心，再回归工作、尽己所能贡献力量。从这个意义上说，能让自己从匆忙中慢下来，让浮躁的心绪平复下来，有时何尝不是登上了另一座高峰。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXqDmBVrNLddWG7T8cPJhfN4ETEZxyrM05tEa3UBHews%2F13.jpg.avif&q=75"></div>
-
-近年来，多种体验活动与体育赛事吸引着众多游客踏上登临安子圣山之巅的旅程。
-
-归根结底，在安子，这场攀登并不只指向铜寺之巅。在从山脚算起约6公里的陆路行程上，每一段路程都铺展开一层文化遗产：解冤溪、慧光塔院、花烟寺、安期生……直至铜寺。因此，朝圣者跨越的不仅是山路与高度，更是以自己的脚步探寻这片佛国圣地的文化与历史纵深。越往前行，这段路途便越成为体验的一部分。景致随海拔推移而变幻——从溪声、松林与雾中隐现的寺塔，到山顶的奇石、云天与猎猎山风。那些看似散落的名胜，骤然被汗水、呼吸以及突破自我极限的瞬间串联起来。
-
-因此，尽管铜寺有着1068米的确定海拔，但每一次对安子的攀登与超越，似乎都难以用同一把尺子衡量。离开山顶时，我忽然想到：一趟圣山之行留下的，未必是我们究竟站得多高，而是走过陡峭石阶、穿过云雾、历经超越自我的那一刻后，我们究竟带了些什么下山。
-
-標籤：遗产城市
-
-
----
-### 2026年12月30日至2027年1月4日将举办题为“广宁喜迎2027年新年” 一乡一品博览会
-
-*2026-12-28 22:15｜新闻 - 广宁报纸*
-
-2026年12月30日至2027年1月4日，题为“广宁喜迎2027年新年” 的一乡一品博览会将在广宁市规划、会展宫一层举行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHdNckB4eq4rewpx_Igy8Lb1Aa1uUfQdM1V-Fus6Ifb-w%2Fduc-7273-20261228.jpg.avif&q=75"></div>
-
-民众与游客在“广宁喜迎2027年新年” 一乡一品博览会及区域特色产品博览会上选购商品。
-
-本届博览会共设200个标准展位，集中推介广宁市“一乡一品”产品和特色产品，以及国内外各省市的一乡一品产品与区域特色产品；展示推介当地潜力、优势及特色旅游、服务产品；展销广宁市工业品、手工艺品和农村特色产品。
-
-博览会 有望汇集种类丰富、特色鲜明的一乡一品产品和区域特产，充分满足民众岁末购物需求，如平辽蕉芋粉丝、下龙墨鱼饼、嫦娥茶、巴扯金花茶等。
-
-“广宁喜迎2027年新年” 一乡一品博览会是广宁市2026年岁末及春节期间刺激消费、拓展市场、促进贸易系列活动之一。此次活动旨在搭建对接推介与宣传平台，切实推动广宁市一乡一品产品和特色产品销售，打造特色“旅游目的地”，更好满足市内外民众和游客的消费与购物需求。
-
-標籤：一乡一品博览会
-
-
----
 ### 鸿基让文化遗产焕发新活力
 
 *2026-12-29 12:10｜新闻 - 广宁报纸*
@@ -194,7 +6,7 @@
 
 除了海湾沿岸的都市风光，鸿基的历史掌故与人文故事也日益成为当地开发旅游产品的鲜活素材。日前，陈国巘庙举办系列主题活动，迎接11月24日越南文化日。活动现场设立多个主题展区，生动再现昔日渡口与下龙市场的生活场景，展现矿区传统风貌，并配套越南传统服饰展演、特色饮食推介等互动体验，让游客近距离感受这座滨海城区在不同历史时期的独特底蕴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbRP7hXE9g3-ubHyxYlAuGCvDnYBUrfGuEcdWa_OPaCG%2F58.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbRP7hXE9g3-ubHyxYlAuGCvDnYBUrfGuEcdWa_OPaCG/58.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 陈国巘庙举办的越南文化日（11月24日）系列活动，以及各类节庆与文化体验项目，生动展现了鸿基文化旅游的独特吸引力。
 
@@ -208,7 +20,7 @@
 
 上述举措已通过2026年6月27日正式推出的“鸿基——文化体验之旅”线路产品落地见效，将诗山脚下的遗迹群与保海灵通寺有机串联。在陈国巘庙，游客可聆听这位陈朝名将的传奇故事，了解沿海居民的信仰习俗，并探访一口毗邻大海却水质清甜的古井。行程中还穿插了品茗、听盲人唱歌 （hát xẩm）筹、体验越服，以及手工制作沉香与香薰蜡烛、欣赏传统艺术等特色项目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXWOBtwVnpBwkb25CvV6Rd4DpBgG0miIWe2EGJNi2V7mW%2F89.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWOBtwVnpBwkb25CvV6Rd4DpBgG0miIWe2EGJNi2V7mW/89.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 下龙湾传统“三板船”体验游，正是当地旅游企业发掘与弘扬海洋文化的一项创新举措。
 
@@ -226,7 +38,7 @@
 
 （本报讯）史籍中，安子被誉为“交州第四福地”，素有越南“佛教之都”之称，独具越南特色的安子竹林禅派便发源于此。这片圣地与陈仁宗皇帝的赫赫功业密不可分——他创立竹林禅派，被尊为开山初祖。在越南民间，安子是人们一生向往的心灵归宿，正如民谚所云：“百年积德修行，未到安子，难成正果。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSzpOFzejVbo8qve050u3AxWmqVhxSgabA7QHF6U2Z466ZbzRFwem2Kb_B69_TBL0CEvpPnt397licoNf4XSI1Q%2F2542244-wtm-ad6828bdc44ac4dc6a69230e5b0fb531.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSzpOFzejVbo8qve050u3AxWmqVhxSgabA7QHF6U2Z466ZbzRFwem2Kb_B69_TBL0CEvpPnt397licoNf4XSI1Q/2542244-wtm-ad6828bdc44ac4dc6a69230e5b0fb531.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 暮色中的安子山巅一景。（松林发展股份公司供图）
 
@@ -236,7 +48,7 @@
 
 越南佛教教会理事会副主席释清决和尚表示，世界上，尚无哪位正值鼎盛时期的帝王会舍弃皇位，归隐过着简朴清修的生活。他正是“三和”核心理念的典范代表：和解、和合与和平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSzpOFzejVbo8qve050u3AxYZAGiYY9k8nxgu1r3MRu_rZHMPd7VE7gqFGBH6GILxKp6ZrNfeEq3WRAdVgxkT_0%2F2542246-wtm-5bc531431d3bb3af5e211fad3ad500a5.jpg.avif&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSzpOFzejVbo8qve050u3AxYZAGiYY9k8nxgu1r3MRu_rZHMPd7VE7gqFGBH6GILxKp6ZrNfeEq3WRAdVgxkT_0/2542246-wtm-5bc531431d3bb3af5e211fad3ad500a5.jpg.avif?w=800&ssl=1&quality=55"></div>
 
 长久以来，安子遗产群与竹林禅派始终是悠久文化及宗教信仰传统的践行之地，持续为国内外民众带来心灵启迪。安子各处圣地的礼仪、庙会、典籍与朝圣传统得以代代相传，生动彰显了这一心灵哲理的深厚生命力——它倡导自觉修身、顺应自然、珍视和平与仁慈博爱。
 
@@ -254,13 +66,13 @@
 
 目前，安子坊推出的“铜寺之巅观日出”精品旅游线路，吸引了来自四面八方的众多游客，尤受年轻群体及体验游、文化宗教游爱好者的关注。此外，安子坊还积极参与相关筹备工作，力争在2058年陈仁宗诞辰800周年、圆寂750周年之际，提请联合国教科文组织将这位“佛皇”列为世界文化名人。随着各项举措陆续落地见效，2026年上半年，安子共接待游客约165万人次，已与2025年全年接待总量持平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSzpOFzejVbo8qve050u3AzQjUUgzafkrxivMp8ximdHWB2mhmD8npn4xr5pgTDRemdv87FMatxZ_Xm1hVBgGzw%2F2542250-wtm-9c0c6c705600f488f456e7c6c4fde2d4.jpg.avif&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSzpOFzejVbo8qve050u3AzQjUUgzafkrxivMp8ximdHWB2mhmD8npn4xr5pgTDRemdv87FMatxZ_Xm1hVBgGzw/2542250-wtm-9c0c6c705600f488f456e7c6c4fde2d4.jpg.avif?w=800&ssl=1&quality=65"></div>
 
 安子山上的佛事活动。
 
 安子—永严—昆山、劫泊古迹与风景名胜群正式列入联合国教科文组织《世界遗产名录》，为安子带来重大发展机遇。世界遗产的崭新地位拓展了安子的发展空间，基层政府治理效能不断增强，战略性基础设施互联互通持续深化。广宁升级为中央直辖市，更为安子注入了强劲的发展动能。这片遗产圣地由此迎来了腾飞的新契机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSzpOFzejVbo8qve050u3Ax_9SaphHuV6k2RREB5ojeQi67vs5O03Da20GgeMTeHnolK7cUxwPlJyBrGb7Q4Q8U%2F2542253-wtm-d4318ba5730796b01518354b97e8141d.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSzpOFzejVbo8qve050u3Ax_9SaphHuV6k2RREB5ojeQi67vs5O03Da20GgeMTeHnolK7cUxwPlJyBrGb7Q4Q8U/2542253-wtm-d4318ba5730796b01518354b97e8141d.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 参加安子越野跑“探寻遗产”赛事的运动员。
 
@@ -280,7 +92,7 @@
 
 11月8日，一场社区交流活动让云屯特区平民村的山由族文化村热闹非凡。在山由族传统民歌“双菇”的歌声响起之前，参与者先了解了山由族的服饰与习俗，还亲手体验了传统糕点“白头糕”的制作。这一交流活动让民族文化走出展陈空间，成为游客可亲身参与的活态体验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXWOBtwVnpBwkb25CvV6Rd4DKRoXUncxrIvGn8aETmZdH%2F8999.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWOBtwVnpBwkb25CvV6Rd4DKRoXUncxrIvGn8aETmZdH/8999.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 在云屯特区平民村的山由族文化村，亲手制作白头糕是深受游客喜爱的体验项目之一。
 
@@ -292,7 +104,7 @@
 
 本沟村的魅力还在于村落本身的风貌。村里已对14座土坯房进行摸排，为后续保护和修缮做准备；与水稻种植相伴的习俗、当地的饮食传统和编织技艺，至今仍融入村民的日常生活之中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbRP7hXE9g3-ubHyxYlAuGBGVn26eAmPMeaEhVexyaG_%2F56.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbRP7hXE9g3-ubHyxYlAuGBGVn26eAmPMeaEhVexyaG_/56.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 除了项目投入，真正赋予文化村持久吸引力的，是村民在日常生活中守护和传承的文化传统。
 
@@ -304,7 +116,7 @@
 
 然而，从资源潜力转化为稳定产品，仍有明显差距。目前，各文化村的活动缺乏联动，常态化开展不足，尚未形成协同一致的运营机制。不少文艺展演、节庆场景再现和传统技艺展示仍呈零散状态，多集中于节庆或特定活动期间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXQHB5MIcbvMvqoJb9nWNM_bpBgG0miIWe2EGJNi2V7mW%2F69.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQHB5MIcbvMvqoJb9nWNM_bpBgG0miIWe2EGJNi2V7mW/69.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 在陆魂乡本沟村，村民在日常生活中传承与重现的传统习俗和技艺，已成为吸引游客前来体验的特色亮点。
 
@@ -314,113 +126,261 @@
 
 
 ---
-### 拓展山歌之乡的旅游体验
+### 下龙湾上的帆船之舞
 
-*2026-12-28 18:04｜更新：2026-12-29 11:33｜新闻 - 广宁报纸*
+*2026-12-29 12:08｜新闻 - 广宁报纸*
 
-越南广宁市东午乡的山歌之乡不仅以层层梯田的灿烂金黄令人陶醉，更依托自然风光、村寨生活与山子族文化特色，逐步打造出一批独具魅力的旅游新产品。
+从巡洲游艇码头的热闹氛围，到层峦叠翠群岛间的精彩角逐，2026年下龙国际帆船赛为这座遗产海湾在冬日里增添了跃动而绚丽的色彩。
 
-每逢金秋时节，大翼的梯田便披上耀眼的金色盛装。绵延起伏的群山间，金黄稻浪与绚丽的民族服饰、悠扬的山子族民歌交相辉映，为山歌之乡勾勒出独特的魅力。
+赛前，游艇码头区域便已热闹非凡，国内外各参赛船队纷纷忙着组装器材、检查设备、升帆调试、适应下龙湾的海浪与水文条件，全力备战为期3天的精彩赛事。在3天赛程（12月17日至19日）中，来自7个国家和地区的11支船队、47名运动员历经9轮扣人心弦的比拼。时而首尾相接破浪前行，时而齐齐倾身迎风借力，点点白帆在世界自然奇观的怀抱中绘就了一幅动感绝美的“海上之舞”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH11dGHiOSQb6-OpmlNukd5HcpSw68AJxDF28QP8hnqZQ%2F899999-20261227.jpg.avif&q=75"></div>
+让我们一同回顾这场在下龙湾首次举办的赛事中的精彩瞬间。
 
-秀美的自然风光为东午乡发展体验式旅游提供了广阔空间
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFQDiRkbA46SCaw5_babenmRbIX0PV2liqicwxCg4uAwA/thuyen-4396.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-仅在2026年山歌之乡金秋节（10月31日至11月1日）两天内，大翼便接待游客数千人次。每一届节庆不仅让高地风光广为人知，也为当地美食、特色农产品及本土文化走进游客视野搭建了平台。
+12月17日清晨，迎着初冬的寒意，巡洲游艇码头已是一片繁忙景象，各参赛船队齐聚于此，紧张有序地为首轮比赛做准备。
 
-基于上述成效，东午乡正着力深挖山歌之乡的旅游潜力。东午乡文化与社会事务处处长范光胜表示，当地正致力于将自然风光、民俗文化与村寨生活有机融合，打造富有特色的体验式产品，力争实现“四季引客”。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHjus6_3ertt4iZp8DUUtffRbIX0PV2liqicwxCg4uAwA/thuyen-4340.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-为将这一构想落到实处，多项富含本土韵味的产品被纳入《东午乡至2030年、展望至2045年旅游发展方案》草案。其中吸引力的便是“山歌之乡一日游”线路。行程时长约4至6小时，串联起千溪、冷溪与麻印顺，带领游客沿田埂漫步，聆听农事故事，亲身体验农耕劳作。具体体验内容可根据当地农时灵活调整。此外，在农家享用一顿地道家常饭、参与山歌对唱交流、选购本土农产品作伴手礼，更让旅途平添几分诗意。
+来自俄罗斯的选手们在出发前神采奕奕、信心满满。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGtluWnfL8TdbmUc4www032FbLkUlqJWtnwglOm5CXwFA%2F899-20261227.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcF2z9PWd29Xo5oKDuV19nX0RbIX0PV2liqicwxCg4uAwA/thuyen-4958.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-大翼富有山子族特色的传统民居为发展体验式旅游奠定了良好基础
+完成周密准备后，各参赛船队依次驶入起航区，蓄势待发，准备在下龙湾的碧波上展开角逐。
 
-从田园风光步入传统民居，山子族同胞的日常生活同样蕴藏着丰富的体验场景。最具代表性的宁莫毛女士老宅，已被推荐纳入“古宅与山子族生活”体验项目。在这里，游客不仅能品鉴传统建筑风貌，还可试穿民族服饰、体验手工技艺、品尝农家风味。该项目计划以8至15人的小团形式试点运营，坚持修旧如旧、善用现有民居，最大限度保留生活空间的原生态气息。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHRXJamVdGoR9UA5rgr09ghRbIX0PV2liqicwxCg4uAwA/thuyen-8345.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-除浓郁的民俗风情外，情人坡、通洲顶与李马湖的山水景观，也为山歌之乡的探索之旅增添了别样色彩。生态旅游、农事体验与文化探寻的有机结合，让每一段旅程更具吸引力。游客不再只是驻足赏景、拍照打卡，而是有了更多留下来深度体验的理由，从而为村寨餐饮与住宿业带来新机遇。
+运动员们配合默契，灵活调整帆面角度，并在船上迅速移动以在转弯时保持平衡，最大限度地借助风力。
 
-为推动潜力加速转化为产品，2027年东午乡将重点培育大翼社区旅游，扶持村民完善接待条件，全面提升民宿、餐饮及导览服务质量。与此同时，当地将统筹规划并建议增设标识标牌、休憩驿站、公共卫生间等配套设施。在梯田体验区基础设施改善上，当地坚持不在田间拓建宽路的原则，最大限度减少对自然景观与农业生产空间的影响。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFGQn0nyAY-9CipGuNtqVKHRbIX0PV2liqicwxCg4uAwA/thuyen-9856.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-在完善硬件配套的同时，运营机制同样备受重视。按照建议方案，“山歌之乡一日游”项目将由大翼合作社或选定的服务团队统筹协调，参与接待的农户与民间艺人按服务人次获得报酬。
+除了海上紧张激烈的角逐，运动员们还兴致勃勃地探索当地文化，品尝独具特色的本土美食。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH9X4lEac9JhHqs5z61sy8KRbIX0PV2liqicwxCg4uAwA%2F58-20261227.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG4YDzEqvNRTZaBpms75XsORbIX0PV2liqicwxCg4uAwA/thuyen-6154.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-富有山子族特色的传统民居为山歌之乡发展体验式旅游开辟了新空间
+经过三天在下龙湾海浪上的激烈比拼，夺得冠军的印度船队成员共同高举奖杯，共享胜利的喜悦。
 
-如此一来，每一顿农家饭、每一场山歌交流、每一次农耕指导，都能切实转化为村民的收入。这一做法既增强了服务农户间的协同联动，也激发了社区主动守护与传承本土文化价值的内生动力。
-
-金秋稻浪，依旧是山歌之乡最美的约定。而依托村寨日常烟火培育出的多元体验，正让这片土地的魅力跨越一季稻熟，为当地百姓铺就更广阔的旅游致富路。
-
-標籤：东午乡、山歌之乡
+標籤：2026年下龙国际帆船赛
 
 
 ---
-### 越南广宁市边防部队与中国广西边防部队举行会谈
+### 浓郁醇厚的山区风味
 
-*2026-12-27 16:37｜新闻 - 广宁报纸*
+*2026-12-29 12:07｜新闻 - 广宁报纸*
 
-12月25日下午，在广宁市，由越南广宁市边防部队指挥部指挥长阮光和大校率领的代表团，与由中国广西边防部队队长徐兴锦大校率领的代表团举行2026年年度工作会谈。
+从日常餐桌上熟悉的菜肴，到传统节庆中的特色美食，越南广宁山区美食凭借独特的风味和浓郁的本土烹饪印记，始终散发着别具一格的魅力。每一道菜肴不仅为食客带来新奇有趣的体验，更生动讲述着当地人的生活故事与风俗习惯，共同勾勒出广宁少数民族同胞饮食文化的独特风貌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEu6xSI0iUlkOPF628QLIjNHcpSw68AJxDF28QP8hnqZQ%2F1-9783-20261227.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFkbFEk-IujWzcwxYkhCrry/89.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-越南广宁市边防部队代表团迎接中国广西边防部队代表团
+陆魂乡岱依族同胞的新米饭筵席上，姜叶糯米饭与充满地方风味的传统菜肴格外引人注目。
 
-会谈中，双方一致认为，过去一段时间越中边境形势总体保持稳定。两国、两军传统友好关系继续沿着“睦邻友好、长期稳定、全面合作、面向未来”十六字方针和“好邻居、好朋友、好同志、好伙伴” “四好精神“不断巩固和发展。双方特别强调，包括边防合作在内的防务合作是两国关系的重要支柱之一，为建设和平、稳定、友好、发展的边界线作出了积极贡献。
+10月底，当层层梯田迎来丰收季，陆魂乡陆那亭便迎来当地民众与八方游客，共赴“庆新米节”。对于岱依族同胞而言，这是一个标志着辛勤劳作收获成果的时刻，用以感恩神灵与祖先护佑村寨风调雨顺、生活富足安康。
 
-2026年，广宁市边防部队指挥部与广西边防部队密切协作，有效落实了陆地边界三个法律文件、《关于北仑河口地区自由航行协定》、两国国防部边防合作协议及已签署的双边会谈纪要等。
+趁此机会来到陆魂乡的游客，不仅能融入欢腾的节日氛围，还能深入了解并体验岱依族的传统饮食文化，其中就包括姜叶糯米饭的制作技艺。人们精选刚收获的优质糯米，蒸熟后拌入姜叶汁，使其呈现出赏心悦目的翠绿色。糯米饭的绿色象征着郁郁葱葱的山林与生机盎然的田野，寄托着民众对来年五谷丰登的美好期盼。从一道日常美食出发，姜叶糯米饭已成为岱依族同胞传统礼仪中不可或缺的一部分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGNo3MH5MyvjRw6275h11kLHcpSw68AJxDF28QP8hnqZQ%2F2-1879-20261227.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGcgCmFTJf7U8WFkjJzFPZJ/img.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-信息通报机制得到常态化维持，有助于及时处置突发事件，维护边境地区安全与秩序，并为双方经济社会发展创造有利条件。
+在2026年平辽乡“山歌节”上，当地居民向游客介绍传统糕点。
 
-过去一年，双方突出亮点在于协同筹备并圆满保障了在广宁市举办的第十次越中边境国防友好交流活动。两国边防力量还联合开展5次双边巡逻并同步进行法治宣传，共45人参加；坚持常态化边防屯级巡逻；加强边界通视道清理监督，并持续深化10对“村—村”、“镇—乡”友好结对机制。
+美食不仅为游客带来迷人的体验，更有助于传承代代相传的文化价值。据此，陆魂乡注重将传统美食融入各类文化活动与节庆之中，以此助推地方形象宣传。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcF_ntxewp24qnHQMkaR5eC1HcpSw68AJxDF28QP8hnqZQ%2F3-2331-20261227.jpg.avif&q=75"></div>
+与陆魂乡一样，在广拉、平辽、横模、海山、田舍、堂花、海浪等少数民族聚居地区，美食始终在凝聚和传播社区文化特色方面发挥着不可替代的作用。山区美食的吸引力，还在于其与生活环境及本土智慧的紧密相连。
 
-双方代表团团长签署会谈纪要
+依据季节与自然条件，当地居民选用现成的天然山产或自家种养的食材，烹制出各式特色菜肴，如驼背粽、艾叶糕、太笼叶糕、五色糯米饭、山螺、溪鱼、乌骨鸭、酒煮鸡、扣肉、野菜、野竹笋等。有些菜肴融入日常生活，有些则仅在节庆、春节、婚嫁或社区仪式上才有。
 
-会上，双方就今后一个时期重点合作内容深入交换意见并达成广泛共识，包括：加大对边民的法治宣传力度；巩固双边巡逻和热线联络机制；协同监督施工并保护界河护岸工程；联合开展防灾减灾、疫情防控及应急搜救工作。双方还将严厉打击涉毒、拐卖人口及非法出入境等跨境违法犯罪活动。同时，双方一致同意严格执行《关于北仑河口地区自由航行协定》，加强对两国渔民的宣传引导，本着人道主义和友好精神妥善处置有关违规行为。
+因此，探索美食也是游客读懂当地生活节奏、风俗习惯以及代代相传的文化观念的一扇窗口。这份多样性造就了独特的吸引力，让每一次山区之旅不再局限于观光赏景，更能通过舌尖上的风味收获别样体验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH8XB8viHyo0RwPwgpEuQHFHcpSw68AJxDF28QP8hnqZQ%2F4-1759-20261227.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFsd95QemCjiWQcyshjMzQ_/1-2.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-广宁市边防部队指挥部指挥长阮光和大校向中方代表团赠送纪念品。
+2026年田舍乡各民族文化体育节上的传统美食竞赛环节。
 
-阮光和大校在讲话中充分肯定了过去一段时间双方取得的合作成果，指出这是两支边防力量团结友谊与全面合作的生动体现。他强调，广宁市边防部队将继续保持常态化交流机制，与中方边境管理部门密切配合，为不断巩固越中“万古长青、世代友好”的睦邻关系作出新的更大贡献。
+为进一步提升成效，各地在保护传统菜肴的同时，正逐步注重在社区打造美食体验空间，将其与住宿点、村寨探索线路及特色节庆有机衔接。与此同时，不断提升烹饪品质，严把食品安全卫生关，清晰介绍食材来源、文化故事及每道菜肴的价值，鼓励民众、民间艺人及经营户共同参与旅游产品打造。
 
-標籤：中国广西边防部队
+挖掘饮食文化价值是一条契合实际的路径，有助于推动少数民族地区旅游业发展。只要坚持系统投入，并与文化特色的保护和弘扬相结合，美食必将成为独具魅力的旅游产品，不断提升地方特产的附加值，为民众拓宽生计渠道，并为当地旅游业增添独特吸引力。
+
+標籤：山区风味
 
 
 ---
-### 安炭工业集群竣工
+### 广宁准备就绪，迎接2027年迎新系列活动
 
-*2026-12-27 16:36｜新闻 - 广宁报纸*
+*2026-12-29 17:12｜新闻 - 广宁报纸*
 
-12月26日，在田舍乡，新大洋国际进出口股份公司举行安炭工业集群竣工仪式。越共中央委员、广宁市委书记、市国会代表团团长管明强出席仪式并献花祝贺。
+2027年是越南广宁升格为直辖市的第一年，标志着当地开启充满期待与动力的新发展阶段。值此之际，当地正积极筹备一系列迎接新年及丁未春节的文化、艺术、商贸和旅游活动，旨在为市民和游客营造欢乐祥和的节日氛围，进一步宣传推广城市形象，彰显新晋直辖市的新面貌与蓬勃生机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEYqAHseI6Z8d73R1sq_w29%2Fyt111.jpg.avif&q=75"></div>
+本次迎新演唱会以“广宁市迎接2027年——春禄·幸福”为主题，预计参加规模约3万人。演唱会汇聚众多越南顶尖艺人，计划于12月31日21时30分在下龙坊“10·30”广场拉开帷幕，并一直持续至新年零点跨年时刻。为方便市民和游客入场，组委会将于12月31日14时起在“10·30”广场各入口处免费发放手环。
 
-越共中央委员、广宁市委书记、市国会代表团团长管明强与各代表共同为安炭工业集群剪彩。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGx5An1S5irGGK5fY1ELPIqZGzuIG02LhoPQt4Mtyum-WvQsrdwvkV8UOcGqoHfryztHlTfwO3uTwpdFk2vhk_y5PAOSKpbpzka4qG2FZt1JRsb9RYEs8SHrjYaEJBTCmr9JWB_iX37nFL5KEyJt3XU/1798450142334-5445268485450576100-5445268485450576100-3cad1aa9b7c538bf1bbcdf212d5b1f59-20261229.jpg.avif?w=800&ssl=1&quality=50"></div>
 
-安炭工业集群占地面积近48公顷，总投资超过6000亿越盾，由新大洋国际进出口股份公司作为投资业主。项目交通区位优势明显，连接4B号国道和18C号国道，为货物运输和招商引资创造了有利条件。
+演唱会时长150分钟，融合了现代演艺科技，涵盖歌舞、杂技、情景舞台剧等多种艺术形式，并结合电子音乐、声光电特效、大屏投影以及Mapping光影技术。特别是迎新高空烟花秀预计将成为最大亮点，吸引大批市民和游客驻足观赏。
 
-经过一年多的投资建设，安炭工业集群已完成主要技术基础设施项目，具备条件迎接二级企业入驻投资生产经营。
+为做好充分准备，连日来，数百名演职人员正加紧开展合练。舞台、看台以及音响、灯光等技术设备均已同步推进安装调试，确保为晚会的圆满成功提供最优保障。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGIqqKyeZOiBQ0j0ncloHBq%2Fyt222222.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGURcH6_dwOOFmz4sX0g-2OzbvXltaLwqeDtapceClRMA/dsc09630-20261229.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-越共中央委员、广宁市委书记、市国会代表团团长管明强向项目献花祝贺。
+恒娥茶业有限责任公司正积极备货，准备在2027年迎新“一乡一品”博览会上进行推介
 
-安炭工业集群按照同步、现代、环保的标准投资建设。项目建成后，将服务于将小型手工业生产设施迁出城市规划区，以降低环境污染风险；同时打造净地资源和完善的技术基础设施，吸引工业生产、小型手工业、物流以及农林产品加工等企业入驻，助力形成与当地优势相结合的工业价值链。
+此外，2027年迎新系列活动还包括：2026年12月25日至2027年1月5日举办的文化遗产体验空间；12月30日至2027年1月1日在市规划会展宫及博物馆—图书馆区域上演的灯光秀与3D光影秀。值得一提的是，12月31日晚在下龙国际客运港举行的游船烟花晚宴，也将为游客带来更加丰富的跨年新体验。将文化艺术活动与餐饮、休闲娱乐服务有机结合，有助于打造多元化的体验空间，充分满足市民和游客的需求；这不仅能有效拉动消费、延长游客停留时间，还能充分释放夜间经济潜力，逐步打造特色旅游产品，进一步提升广宁旅游目的地的吸引力与核心竞争力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHQHs1yZaE7eGv7x5CSX8vS%2Fyt222223.jpg.avif&q=75"></div>
+標籤：迎新演唱会
 
-越共中央委员、广宁市委书记、市国会代表团团长管明强与各代表参观安炭工业集群。
 
-投入运营后，安炭工业集群有望为当地及周边地区劳动者创造稳定就业机会，提高居民收入，增加财政预算收入，并推动经济结构向工业化方向转型。
+---
+### 下龙湾国际旅游目的地地位持续巩固
 
-下一步，公司将继续完善基础设施服务体系，加大招商引资推介力度；在场地、手续及相关服务等方面为二级企业提供便利与支持，确保生产经营活动早日稳定高效运行。
+*2026-12-29 17:11｜新闻 - 广宁报纸*
 
-標籤：安炭工业集群竣工
+（本报讯）越南广宁市下龙湾以其自然遗产和奇观闻名，目前日均接待游客约1万人次，其中国际游客占比超过90%。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXYdgDb4QcDbFGwhEQNytmoKDMpwhdtuwEj7DWnmro8OuYEbeoi2bqO45eEE42HEL4y_5YIt1GcPDw55_ubi-CNfbjySqY5FAHn46h2KyO4Ou/2293380-diem-den-hap-dan-hang-dau-chau-a-23014316.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+除韩国、中国、欧洲和北美等传统客源市场外，来自俄罗斯、印度以及清真国家等新兴市场的游客也日益增多，推动国际客源结构持续多元化。 广宁市正着力推进下龙湾遗产保护与价值利用协同发展。当地对遗产核心区实施严格保护，持续开展环境监管、垃圾处理及承载力评估，最大限度减少经济社会活动对遗产地的影响。与此同时，旅游开发空间逐步拓展至拜子龙湾、兰夏湾，旅游船队不断升级换代，游客体验持续优化。2027年，下龙湾将承办世界最美海湾俱乐部成立30周年纪念活动。这不仅将进一步彰显下龙湾的国际地位，也将为当地深化国际交流合作、向世界展现遗产风貌提供重要契机。
+
+標籤：下龙
+
+
+---
+### 借助外资项目增强工业内生动力
+
+*2026-12-29 17:10｜更新：2026-12-29 17:11｜新闻 - 广宁报纸*
+
+2026年，越南广宁市吸引外商直接投资（FDI）约19亿美元，是2025年的2.4倍。这一成绩不仅彰显了当地投资环境的强劲吸引力，也充分体现了广宁市在完善基础设施建设、拓展工业发展空间以及提升投资者服务水平方面取得的显著成效。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGGF3ixJA0mPW94UkNDdT-LGTrF1XTbovD1n5FtvXenGp7-LYKJKY2YUI16dpxonWpgHePaHQncpbHIM4yOGn8xrUncQEtKiamuwuUbV1RuJl6Yt1Qiq73tKTfCtZPPhSb9JWB_iX37nFL5KEyJt3XU/1798172045969-4830377833928269433-4830377833928269433-e1beab39ce354e0455507c39b7fa0e12-20261229.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+北前锋工业园区基础设施正逐步完善，二次投资商正在加紧建设厂房设施以启动生产。
+
+广宁吸引外资的重要优势之一，在于率先完成了与同步基础设施建设相结合的工业空间规划。根据调整后的规划，到2030年，全市将建成27个工业园区，总面积达1.875万公顷，以及62个工业集群，总面积约3237公顷。截至目前，已有18个工业园区基础设施投资项目获批投资主张并获颁投资登记证，总面积超过6882公顷。
+
+其中，8个工业园区已投入运营，共吸引181个有效二次投资项目，包括143个外资项目，注册资本总额达87.09亿美元，园区平均入驻率达54%。与此同时，另有10个工业园区正在完善法律手续并推进建设。此外，全市还新设立了7个工业集群，完成年度计划的175%，使总数增至23个；目前有18个工业集群正在推进基础设施投资，其中12个已开工建设，7个已投入运营，共吸引295个二次投资项目。
+
+扩大土地储备、加快工业园区和工业集群基础设施建设，助力广宁主动备足建设用地，为投资者选址和项目早日落地创造了便利条件。依托在交通、海港、口岸以及区域互联互通方面的既有优势，日益完善的基础设施正不断提升当地承接大型项目的能力，为打造具有竞争力的工业生产中心拓展了广阔空间。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGpRL5foYfWarLe4TcTHnc6zbvXltaLwqeDtapceClRMA/image009-20261229.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+成功越兴汽车厂内正在组装生产的汽车产品。
+
+此外，广宁市高度重视优化营商环境，将其视为吸引和留住投资者的关键举措。当地着力排查并破解行政手续、土地及生产场地等方面的堵点、难点，加强职能部门间的协同配合，并保持与投资者的常态化对话，以便及时化解项目推进中的难题，为项目筹备与实施提供便利。此举不仅进一步巩固了现有投资者的信心，也对新项目形成了强大吸引力。
+
+广宁投资环境的吸引力还体现在众多投资者持续扩大生产规模上。2026年，得益于外资项目扩产、技术创新、产能提升和产品多元化，当地加工制造业保持了良好的增长势头。年内，共有14家新企业在纺织服装、电子、机械和电气设备等领域投产。富士康（Foxconn）、通力（Tonly）、BBL Home、银河（Ngân Hà）、威力（Weili）、晶科能源（Jinko Solar）等多家重点企业均在持续提升产能。
+
+值得一提的是，富士康按投资登记生产的电路板及配套产品预计实现营收超5.3亿美元；新投产的外资项目预计将新增产值约3.93亿美元。这些成果表明，所吸引的外资正加速转化为实实在在的生产能力、营业收入和具体产品，直接拉动工业增长。现有投资者的持续扩产也产生了积极的示范效应，进一步夯实了后续投资者选择广宁的信心与吸引力。
+
+广宁设定目标，2027年吸引外资约30亿美元。为实现这一目标，全市将充分发挥既有优势，持续提升基础设施水平和营商环境质量，确保每一个引进的项目都能助力扩大生产能力、推动技术创新并提高产品附加值，从而推动外资继续成为引领加工制造业向纵深发展的强劲引擎，全面提升全市经济的综合竞争力。
+
+標籤：外商直接投资
+
+
+---
+### 秋染安子山：名胜之境呈静美
+
+*2026-12-29 12:07｜更新：2026-12-29 12:07｜新闻 - 广宁报纸*
+
+秋季是探索安子山最美的时节之一。若试着在天亮前登山，游客将领略到一个截然不同的安子山。
+
+不同于热闹的朝山法会季，秋日里的安子山群山云雾缭绕，古松小径、翠竹丛林与古刹飞檐掩映在宁静之中。清新的空气、苍翠的古松林与竹海、若隐若现的佛塔古寺，勾勒出一幅既开阔又清幽的世外画卷。这正是放缓脚步、徒步赏景并细细品味遗产空间独特韵味的绝佳时节。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACXNQ3JnStGrZ1ZJ5vof9zxEjKQDAGR7JxxInUg3Qgn3wAoXFnUHsnJ5G-m8nPETm1UWyF9D1dpYqonMMQoOLgMA/bqn_tl_56-4211-jpg-20260927.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+拂晓时分踏上苔痕滋生的石阶，在秋日的微寒中攀登安子山。
+
+夜间徒步，或是选择在凌晨三四点踏上登山之路，已成为许多游客的新选择。这份乐趣不仅在于抵达海拔1068米的金顶铜寺，更在于脚下丈量的每一个节奏。从山脚出发，沿着解冤寺—松林小径—惠光塔园—华安寺—安奇生石像—铜寺这条路线穿行，游客将次第领略不同层次的山水景观。时而穿行于参天古树的荫蔽之下，时而置身于山腰开阔的天地之间，蜿蜒在翠竹林中的石阶层层递进，越往高处空气越发清冽宜人。
+
+对于喜爱挑战自我的人来说，凌晨登山是一段令人难忘的体验。脚步踏在石阶上的叩响声、微风拂过树梢的风声，抑或是忽如其来的薄雾弥漫小径，都让眼前景色变得若隐若现。天色微明，空气澄澈，游人可在华烟寺久久停留，或在古松小径漫步，亦可在林间憩息，切身感受安子山秋日里这分难得的宁静。当在破晓之际登上铜寺区域，数小时攀爬的辛劳都在迎接到第一缕晨光、置身于浩瀚群山之中的那一刻化为无尽的满足。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACXNQ3JnStGrZ1ZJ5vof9zxEvboX_3ZR-gyYUgzIck5hHBXAYMHqhl-do4el30iytQA/bqn_tl_6666-jpg-20260927.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+在旭日未升之际征服圣山之巅，这是馈赠给每位登顶游客的最佳奖赏。
+
+然而，若想感受安子山的别样魅力，并非一定要夜攀挑战。游客可以挑选周末清晨，参加“2026禅意秋色”系列活动中的“铜寺日出”之旅。该项目专为渴望早起登山、观赏日出、体验“猎云”摄影并享受静心时光的游客打造。这段行程的美妙之处，恰在于山林由暗转亮的那一瞬间——随着薄雾褪去，山峦渐渐显露轮廓，清晨的第一缕阳光开始洒满整座安子山。
+
+而对于想要“一览众山小”却缺乏长途徒步体力的游客，“回归圣山之路”游览线路则提供了一种更为轻松的探索方式。该行程每天8:00至15:00开放，沿解冤寺—华烟寺—铜寺路线展开，结合了索道、电动观光车及午餐等配套服务。得益于此，长者、带小孩的家庭以及希望充裕赏景的游客，无需全程徒步即可完美体验遗产空间的文化魅力。
+
+若时间充裕且希望深入探索安子山、进一步挑战自我，可选择两天一夜的深度行程：下午抵达安子山，在竹林禅院参加“幸福归来”禅修活动；夜晚在娘村观赏民俗晚会并留宿山脚；次日清晨可选择观日出之旅，或继续登顶铜寺。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACXNQ3JnStGrZ1ZJ5vof9zxFWXtLw7Iro0EOZg6rSCwEru7LkcaHrmI1TH5nn4ln9KQ/bqn_tl_88-jpg-20260927.jpg.avif?w=800&ssl=1&quality=25"></div>
+
+穿行于翠竹林间，在凉爽的秋风与金色的阳光下漫步，是许多游客梦寐以求的惬意体验。
+
+正是这种丰富的游览体验，让秋日的安子山满足了不同群体需求。年轻人可以选择长线徒步挑战自我；寻求心灵宁静的游客可以清晨登山、观日出、在自然中静坐冥想；家庭游客则可将索道观光与休假养生、特色美食及娘村文化体验完美结合。娘村还提供吐纳禅修、松弛冥想及文化体验项目，为运动后的游客提供轻松的休憩时光。
+
+无论是选择夜攀、晨登，还是体验两天一夜的安子山之旅，秋天都是攀登这座圣山之巅的绝佳时节。对于夜攀爱好者而言，抓地力良好的登山鞋、头灯、保暖外套、饮用水、登山杖以及提前查看天气预报是必不可少的准备；而对于希望慢下来品味的游人来说，最重要的或许只是留足惬意享受的时间。
+
+標籤：安子山、禅意秋色
+
+
+---
+### 登上安子圣山之巅
+
+*2026-12-29 12:06｜新闻 - 广宁报纸*
+
+（本报讯）今年9月2日，数千人踏着青苔石阶，穿过秋夜，登上安子山，在山顶铜寺唱响国歌，迎来国庆日的第一缕晨光。然而，海拔1068米似乎并非此行的终点。攀登安子山，对每个人而言都有着不同的意义——有人想翻越眼前的陡坡，有人则想突破自身的极限。
+
+凌晨两点，安子山仍在雾霭中沉睡，娘村村亭前已灯火点点。跨过小溪上的石径，寂静中水声愈发清晰。头顶前方的秋月皎洁，伴着入山的脚步若隐若现，映照着仍濡湿着雾气的青苔石级。我随人流一步步向山林深处行进。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQHB5MIcbvMvqoJb9nWNM_aiuJq0pYNV8KUiXb1aVtb-/688.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+天还未亮，许多年轻人已踏着石阶，向安子山顶奋力攀登。
+
+上山不久，我们遇见了从宁平结伴而来的阮才和他的朋友们。这是阮才第一次来安子，他满怀期待，希望能靠自己的双脚登上山顶的铜寺。得知此行还能在海拔1068米的山巅参加国庆日清晨那场特别的升旗仪式，这个年轻人的脚步似乎更有劲了。
+
+和当天同行的许多年轻人一样，阮才来到安子，除了拜佛之外，还有更多期待。与我们同行的越南佛教教会广宁市治事委员会常务委员释开慈法师说，如今的年轻人热爱探索、勇于挑战自我，对未知事物充满好奇。将登山、观日出、拜佛与探访文化遗产相结合，他们便自然而然地走近了安子。一路亲眼所见、亲身体验，历史文化故事也变得可亲可感，年轻人由此对这片圣地、对家乡和祖国生发出真挚的自豪之情。
+
+沿着山路拾级而上，山路渐渐攀升，一处处熟悉的佛国胜境随之展开。解冤溪的水声退向身后。灯光下，古松盘虬的树根裸露在地面上。慧光塔院沉浸在一片宁静之中。随后，花烟寺在夜色里浮现。凌晨两三点钟，上山的路上已满是行人的脚步，灯光间闪烁着国旗的红色。我们静静走过，仿佛正循着一代代朝圣者的足迹前行。
+
+一路上，安子的故事伴着脚步声延续。行至林间石阶，同行者说起陈仁宗佛皇，说起历代先贤、祖师与修行者曾走过的道路。行行赤松、草木，以及寺庙屋檐与宝塔，在叙述中不再仅仅是路旁的风景，而更像是连接今人与历经数个世纪积淀而成的安子的印记。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbRP7hXE9g3-ubHyxYlAuGChy8eiXodaTNfr_opTx65Q/599.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+阮才和朋友们早早出发，抵达安子山顶时，天色刚刚泛白。
+
+山势越陡，一路上的交谈也渐渐少了，只剩下脚步声、呼吸声，以及偶尔片刻的停歇。有人把登山比作人生：山路并非总是平坦，总有陡峭的坡道和迫使我们努力跨越的障碍。当双脚愈发沉重时，这些话听来格外质朴；但也正是在这样的时刻，“征服”二字仿佛多了一层深意——登山不仅是对体力的考验，更是对毅力与不轻言放弃精神的磨砺。
+
+夜色渐褪，天门赫然出现在眼前。山风愈发强劲，寒意更浓，岩头仍笼罩在雾霭中，东方已透出一抹微光。身披金星红旗的登山者在雾中时隐时现。我们踏上通往铜寺的最后几级石阶，山顶的轮廓渐渐从云间显露出来。
+
+清晨6时整，4000余名佛教信众、当地民众与游客一同面向国旗。徒步一夜后，迎着晨风与初露的曙光，人们在海拔1068米的安子山顶唱响国歌。随后，在鲜红的国旗下，大家共同祈愿国泰民安。走过数千级石阶，在圣山之巅迎来黎明，这一刻让仪式更显庄重而深切。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbRP7hXE9g3-ubHyxYlAuGBtIJRShWxltnOuIkOKXdWP/555.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+越南佛教教会广宁市治事委员会常务委员释开慈法师（中，着黄色僧衣）在安子山顶主持祈愿国泰民安的法会。
+
+直到此时，释开慈法师一路讲述的故事，仿佛才迎来了最圆满的收束。他说：“竹林佛教的精神，是佛教的入世精神；更确切地说，就是佛教的爱国精神。”在他看来，与民族同行的精神贯穿了越南佛教的历史。因此，在这片与陈仁宗佛皇结下深厚渊源的土地上，国庆清晨的国歌声与山中的礼佛祈愿自然相融。翻山一夜，此刻我们仿佛触及了安子更深处的历史——在这里，佛法与人间生活早已交融。
+
+如今，人们走进安子、挑战自我的方式多种多样，彻夜登山只是其中之一。释开慈法师说，运动、探访、朝圣与观日出，这些亲身体验正拉近年轻人与文化遗产的距离。在此过程中，他们对安子的历史文化有了更深的理解，也懂得了如何在游览时尊重与爱护遗产。
+
+近年来，也有越来越多人以奔跑的方式登上安子山。2026年4月，“登顶浮云峰”登山赛吸引了1168名运动员参赛；9月初，2026年安子越野跑又迎来了近2000名跑者。赛事共设五个组别，赛程涵盖5公里至70公里。选手们沿山间小径攀岩坡、穿松林、过竹林，长距离组别的跑者还需在夜色中奔跑数小时。这些穿行山间的脚步，为人们探索这片遗产地、挑战自我提供了另一种方式。
+
+有人来到安子，是为了走得更快；也有人重返此地，学着放慢脚步。在山顶铜寺观日出、静坐参禅、练瑜伽、步入森林，或是参加面向年轻人的修习课程，这些活动赋予了“征服”另一番含义。释开慈法师说，人们需要安子这样庄严宁静的地方，借以重拾力量、安顿身心，再回归工作、尽己所能贡献力量。从这个意义上说，能让自己从匆忙中慢下来，让浮躁的心绪平复下来，有时何尝不是登上了另一座高峰。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXqDmBVrNLddWG7T8cPJhfN4ETEZxyrM05tEa3UBHews/13.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+近年来，多种体验活动与体育赛事吸引着众多游客踏上登临安子圣山之巅的旅程。
+
+归根结底，在安子，这场攀登并不只指向铜寺之巅。在从山脚算起约6公里的陆路行程上，每一段路程都铺展开一层文化遗产：解冤溪、慧光塔院、花烟寺、安期生……直至铜寺。因此，朝圣者跨越的不仅是山路与高度，更是以自己的脚步探寻这片佛国圣地的文化与历史纵深。越往前行，这段路途便越成为体验的一部分。景致随海拔推移而变幻——从溪声、松林与雾中隐现的寺塔，到山顶的奇石、云天与猎猎山风。那些看似散落的名胜，骤然被汗水、呼吸以及突破自我极限的瞬间串联起来。
+
+因此，尽管铜寺有着1068米的确定海拔，但每一次对安子的攀登与超越，似乎都难以用同一把尺子衡量。离开山顶时，我忽然想到：一趟圣山之行留下的，未必是我们究竟站得多高，而是走过陡峭石阶、穿过云雾、历经超越自我的那一刻后，我们究竟带了些什么下山。
+
+標籤：遗产城市
+
+
+---
+### 2026年12月30日至2027年1月4日将举办题为“广宁喜迎2027年新年” 一乡一品博览会
+
+*2026-12-28 22:15｜新闻 - 广宁报纸*
+
+2026年12月30日至2027年1月4日，题为“广宁喜迎2027年新年” 的一乡一品博览会将在广宁市规划、会展宫一层举行。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHdNckB4eq4rewpx_Igy8Lb1Aa1uUfQdM1V-Fus6Ifb-w/duc-7273-20261228.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+民众与游客在“广宁喜迎2027年新年” 一乡一品博览会及区域特色产品博览会上选购商品。
+
+本届博览会共设200个标准展位，集中推介广宁市“一乡一品”产品和特色产品，以及国内外各省市的一乡一品产品与区域特色产品；展示推介当地潜力、优势及特色旅游、服务产品；展销广宁市工业品、手工艺品和农村特色产品。
+
+博览会 有望汇集种类丰富、特色鲜明的一乡一品产品和区域特产，充分满足民众岁末购物需求，如平辽蕉芋粉丝、下龙墨鱼饼、嫦娥茶、巴扯金花茶等。
+
+“广宁喜迎2027年新年” 一乡一品博览会是广宁市2026年岁末及春节期间刺激消费、拓展市场、促进贸易系列活动之一。此次活动旨在搭建对接推介与宣传平台，切实推动广宁市一乡一品产品和特色产品销售，打造特色“旅游目的地”，更好满足市内外民众和游客的消费与购物需求。
+
+標籤：一乡一品博览会
 
 
 ---
@@ -530,19 +490,51 @@
 
 
 ---
+### 安炭工业集群竣工
+
+*2026-12-27 16:36｜新闻 - 广宁报纸*
+
+12月26日，在田舍乡，新大洋国际进出口股份公司举行安炭工业集群竣工仪式。越共中央委员、广宁市委书记、市国会代表团团长管明强出席仪式并献花祝贺。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEYqAHseI6Z8d73R1sq_w29%2Fyt111.jpg.avif&q=75"></div>
+
+越共中央委员、广宁市委书记、市国会代表团团长管明强与各代表共同为安炭工业集群剪彩。
+
+安炭工业集群占地面积近48公顷，总投资超过6000亿越盾，由新大洋国际进出口股份公司作为投资业主。项目交通区位优势明显，连接4B号国道和18C号国道，为货物运输和招商引资创造了有利条件。
+
+经过一年多的投资建设，安炭工业集群已完成主要技术基础设施项目，具备条件迎接二级企业入驻投资生产经营。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGIqqKyeZOiBQ0j0ncloHBq%2Fyt222222.jpg.avif&q=75"></div>
+
+越共中央委员、广宁市委书记、市国会代表团团长管明强向项目献花祝贺。
+
+安炭工业集群按照同步、现代、环保的标准投资建设。项目建成后，将服务于将小型手工业生产设施迁出城市规划区，以降低环境污染风险；同时打造净地资源和完善的技术基础设施，吸引工业生产、小型手工业、物流以及农林产品加工等企业入驻，助力形成与当地优势相结合的工业价值链。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHQHs1yZaE7eGv7x5CSX8vS%2Fyt222223.jpg.avif&q=75"></div>
+
+越共中央委员、广宁市委书记、市国会代表团团长管明强与各代表参观安炭工业集群。
+
+投入运营后，安炭工业集群有望为当地及周边地区劳动者创造稳定就业机会，提高居民收入，增加财政预算收入，并推动经济结构向工业化方向转型。
+
+下一步，公司将继续完善基础设施服务体系，加大招商引资推介力度；在场地、手续及相关服务等方面为二级企业提供便利与支持，确保生产经营活动早日稳定高效运行。
+
+標籤：安炭工业集群竣工
+
+
+---
 ### 越南广宁市莲和保障性住房及租赁住房项目正式开工
 
 *2026-12-25 17:36｜新闻 - 广宁报纸*
 
 12月24日，由越南Hateco升龙股份公司、Hateco龙边股份公司和Hateco物流股份公司组成的联合体在广宁市莲和坊举行莲和保障性住房及租赁住房投资建设项目的开工仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGiRX19NbxcRzvEfwzPdak8x4R854RfHBPiK_D19-cxMg%2Fdsc08671-20261225.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGiRX19NbxcRzvEfwzPdak8x4R854RfHBPiK_D19-cxMg/dsc08671-20261225.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 代表领导按下按钮，正式启动项目投资建设。
 
 该项目是目前广宁市规模最大的保障性住房及租赁住房项目，占地面积29.7公顷，总投资超过4.8万亿越盾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcE2gtdFqVFCRsDSMO1PlktNfJzrZbfmlPYAXEqLPt4iAA%2F07-ho-dieu-hoa-20261225.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcE2gtdFqVFCRsDSMO1PlktNfJzrZbfmlPYAXEqLPt4iAA/07-ho-dieu-hoa-20261225.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 莲和保障性住房配图
 
@@ -558,7 +550,7 @@
 
 广宁市人民委员会日前批准了拜子龙海洋公园发展规划方案，总面积约87,488公顷，空间范围涵盖拜子龙湾及云屯经济区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHwe4BjChvpGEiJY5yyPAg8FAAdN8Mh3t8XDYYAtbLACw%2Fimage-53-20261224.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHwe4BjChvpGEiJY5yyPAg8FAAdN8Mh3t8XDYYAtbLACw/image-53-20261224.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 拜子龙海洋公园定位为高质量海岛生态旅游空间，规划设立5个功能分区，将自然保护与社区旅游、度假休闲、体育娱乐及海岛历史文化价值弘扬有机结合。到2030年，拜子龙海洋公园力争接待游客约280万人次，实现旅游收入14.2万亿越盾，打造10个以上特色旅游产品。方案同时提出恢复30%珊瑚礁面积的目标，确保旅游开发与海洋生态系统保护协调发展。
 
@@ -566,33 +558,45 @@
 
 
 ---
-### 广宁正式获颁“广宁生蚝”商标注册证
+### 拓展山歌之乡的旅游体验
 
-*2026-12-24 11:56｜新闻 - 广宁报纸*
+*2026-12-28 18:04｜更新：2026-12-29 11:33｜新闻 - 广宁报纸*
 
-12月23日，广宁市农业与环境厅联合云屯特区人民委员会举办2026年广宁生蚝产品生产、销售与出口对接会。
+越南广宁市东午乡的山歌之乡不仅以层层梯田的灿烂金黄令人陶醉，更依托自然风光、村寨生活与山子族文化特色，逐步打造出一批独具魅力的旅游新产品。
 
-2026年，全市各类生蚝养殖面积达约4,000公顷。其中主要养殖区包括：云屯约2,820公顷、潭河463.48公顷、广安391公顷等。
+每逢金秋时节，大翼的梯田便披上耀眼的金色盛装。绵延起伏的群山间，金黄稻浪与绚丽的民族服饰、悠扬的山子族民歌交相辉映，为山歌之乡勾勒出独特的魅力。
 
-依托上述养殖区，乳蚝、太平洋生蚝及河口生蚝等产品形成了稳定的原料供应，源源不断输送至市内外的初加工及深加工企业。2026年1月至11月底，广宁生蚝产品出口量超过5,235吨。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH11dGHiOSQb6-OpmlNukd5HcpSw68AJxDF28QP8hnqZQ/899999-20261227.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGegHMIo-hx3eUxR1nA-ongFAAdN8Mh3t8XDYYAtbLACw%2F5o7a1965-20261224.jpg.avif&q=75"></div>
+秀美的自然风光为东午乡发展体验式旅游提供了广阔空间
 
-2026年广宁生蚝产品生产、销售与出口对接会现场。
+仅在2026年山歌之乡金秋节（10月31日至11月1日）两天内，大翼便接待游客数千人次。每一届节庆不仅让高地风光广为人知，也为当地美食、特色农产品及本土文化走进游客视野搭建了平台。
 
-会上，各加工、出口企业代表、养殖单位及地方管理部门就推动生蚝产业可持续发展需重点关注的问题建言献策。
+基于上述成效，东午乡正着力深挖山歌之乡的旅游潜力。东午乡文化与社会事务处处长范光胜表示，当地正致力于将自然风光、民俗文化与村寨生活有机融合，打造富有特色的体验式产品，力争实现“四季引客”。
 
-其中，与会代表建议市政府进一步重视产业发展，支持提升初加工、深加工、保鲜及物流能力；加强质量安全、食品安全及溯源管理；加大贸易促进力度，拓宽销售渠道并大力发展电子商务等。
+为将这一构想落到实处，多项富含本土韵味的产品被纳入《东午乡至2030年、展望至2045年旅游发展方案》草案。其中吸引力的便是“山歌之乡一日游”线路。行程时长约4至6小时，串联起千溪、冷溪与麻印顺，带领游客沿田埂漫步，聆听农事故事，亲身体验农耕劳作。具体体验内容可根据当地农时灵活调整。此外，在农家享用一顿地道家常饭、参与山歌对唱交流、选购本土农产品作伴手礼，更让旅途平添几分诗意。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEUvifgXQ_90ISP7925t0noFAAdN8Mh3t8XDYYAtbLACw%2Fimg-4310-20261224.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGtluWnfL8TdbmUc4www032FbLkUlqJWtnwglOm5CXwFA/899-20261227.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-越南科学技术部知识产权局向广宁市农业与环境厅颁发“广宁生蚝”商标注册证。
+大翼富有山子族特色的传统民居为发展体验式旅游奠定了良好基础
 
-越南科学技术部知识产权局还向广宁市农业与环境厅颁发了“广宁生蚝”商标注册证。该商标受保护的商品及服务类别包括：海生蚝肉、河口生蚝肉；鲜活带壳海生蚝及河口生蚝；以及生蚝产品经营与广告推广服务。
+从田园风光步入传统民居，山子族同胞的日常生活同样蕴藏着丰富的体验场景。最具代表性的宁莫毛女士老宅，已被推荐纳入“古宅与山子族生活”体验项目。在这里，游客不仅能品鉴传统建筑风貌，还可试穿民族服饰、体验手工技艺、品尝农家风味。该项目计划以8至15人的小团形式试点运营，坚持修旧如旧、善用现有民居，最大限度保留生活空间的原生态气息。
 
-会议期间还举行了全市生蚝生产、加工企业与采购、销售单位合作备忘录签署仪式。
+除浓郁的民俗风情外，情人坡、通洲顶与李马湖的山水景观，也为山歌之乡的探索之旅增添了别样色彩。生态旅游、农事体验与文化探寻的有机结合，让每一段旅程更具吸引力。游客不再只是驻足赏景、拍照打卡，而是有了更多留下来深度体验的理由，从而为村寨餐饮与住宿业带来新机遇。
 
-標籤：广宁生蚝
+为推动潜力加速转化为产品，2027年东午乡将重点培育大翼社区旅游，扶持村民完善接待条件，全面提升民宿、餐饮及导览服务质量。与此同时，当地将统筹规划并建议增设标识标牌、休憩驿站、公共卫生间等配套设施。在梯田体验区基础设施改善上，当地坚持不在田间拓建宽路的原则，最大限度减少对自然景观与农业生产空间的影响。
+
+在完善硬件配套的同时，运营机制同样备受重视。按照建议方案，“山歌之乡一日游”项目将由大翼合作社或选定的服务团队统筹协调，参与接待的农户与民间艺人按服务人次获得报酬。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH9X4lEac9JhHqs5z61sy8KRbIX0PV2liqicwxCg4uAwA/58-20261227.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+富有山子族特色的传统民居为山歌之乡发展体验式旅游开辟了新空间
+
+如此一来，每一顿农家饭、每一场山歌交流、每一次农耕指导，都能切实转化为村民的收入。这一做法既增强了服务农户间的协同联动，也激发了社区主动守护与传承本土文化价值的内生动力。
+
+金秋稻浪，依旧是山歌之乡最美的约定。而依托村寨日常烟火培育出的多元体验，正让这片土地的魅力跨越一季稻熟，为当地百姓铺就更广阔的旅游致富路。
+
+標籤：东午乡、山歌之乡
 
 
 ---
@@ -736,22 +740,6 @@
 
 
 ---
-### 广宁继续迎来两艘国际豪华邮轮
-
-*2026-12-15 15:55｜新闻 - 广宁报纸*
-
-（本报讯）12月14日，越南广宁市下龙国际邮轮港继续迎来“Luminara号”和“钻石公主号”两艘国际豪华邮轮，共搭载约3000名来自不同国家和地区的游客抵达广宁。游客主要来自美国、加拿大、英国、澳大利亚、日本以及部分欧洲和亚洲国家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q9miSyILMgvP73S970wve5wNMzVvtGvftigJCA6hvyT2yNa8PZ6qF_Y2V_V0hqC6soVsuRSWola2fCCU6bkJfAU%2F2478749-wtm-fa2205c6ef57756ca442d9bbc87cf8a0.jpg.avif&q=75"></div>
-
-“Luminara号”邮轮
-
-其中，“Luminara号”邮轮隶属于丽思卡尔顿游艇系列（Ritz-Carlton Yacht Collection），是一艘超豪华邮轮，主要面向高端度假客群，游客消费能力较强，注重私密性和个性化服务。两艘邮轮于12月14日至15日在广宁停留两天。期间，游客将游览下龙湾、广宁博物馆等著名景点，体验当地文化特色，品尝特色美食，并探访越南北部地区的部分旅游目的地。仅在12月份，下龙国际邮轮港预计将迎来约15个邮轮航次，接待数万名国际游客。邮轮游客数量持续增长，特别是高端邮轮客群的到来，将有助于增加广宁旅游收入，进一步向国际市场推广广宁旅游形象。
-
-標籤：邮轮
-
-
----
 ### 逾60艘游船将点亮下龙湾除夕夜
 
 *2026-12-27 14:18｜新闻 - 广宁报纸*
@@ -878,19 +866,39 @@
 
 
 ---
-### 广宁市鸿基教区为迎接一个平安、温馨的圣诞节做准备
+### 越南广宁市边防部队与中国广西边防部队举行会谈
 
-*2026-12-23 12:07｜新闻 - 广宁报纸*
+*2026-12-27 16:37｜新闻 - 广宁报纸*
 
-（本报讯）距离2026年圣诞节仅剩几天，连日来，广宁市鸿基教区约4500名教民正忙着装饰家园和教堂，为迎接一个平安、温馨的圣诞节做准备。
+12月25日下午，在广宁市，由越南广宁市边防部队指挥部指挥长阮光和大校率领的代表团，与由中国广西边防部队队长徐兴锦大校率领的代表团举行2026年年度工作会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-Q7NUDyFtSwrqRGqVo64QR0G8GDzJIqkFKybBKr1UKqeMlWy2xHP8sFeX4M2YnHMx8mgSOvucFKEragjPHKqjWSeFPoYrS_SCltsN6j1YtJw%2F2295297-z6154610950634-9a5b9bb77ccd0c5cb4609662cac971e4-14550422.jpg.avif&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEu6xSI0iUlkOPF628QLIjNHcpSw68AJxDF28QP8hnqZQ%2F1-9783-20261227.jpg.avif&q=75"></div>
 
-下龙市鸿基教堂忙着装饰，为迎接圣诞节的到来做好准备。
+越南广宁市边防部队代表团迎接中国广西边防部队代表团
 
-近日，鸿基教区的教民家庭纷纷开展清洁、装饰工作，以迎接圣诞节的到来。圣诞树是各家各户节日装饰的主要元素，为家中增添了欢乐、温馨的节日氛围。与此同时，鸿基教堂区域也正在加紧完成各项装饰布置，为即将举行的圣诞庆祝活动做好准备，确保整个教堂既庄严肃穆，又华丽庄重。今年圣诞节，鸿基教区计划动员社会力量筹集资金，向40多名残疾人、贫困学生和困难家庭赠送礼物，包括奖学金、轮椅和现金。这一务实活动有助于传递关爱与分享的精神，并向千家万户送上圣诞和新年的平安祝福。
+会谈中，双方一致认为，过去一段时间越中边境形势总体保持稳定。两国、两军传统友好关系继续沿着“睦邻友好、长期稳定、全面合作、面向未来”十六字方针和“好邻居、好朋友、好同志、好伙伴” “四好精神“不断巩固和发展。双方特别强调，包括边防合作在内的防务合作是两国关系的重要支柱之一，为建设和平、稳定、友好、发展的边界线作出了积极贡献。
 
-標籤：圣诞节
+2026年，广宁市边防部队指挥部与广西边防部队密切协作，有效落实了陆地边界三个法律文件、《关于北仑河口地区自由航行协定》、两国国防部边防合作协议及已签署的双边会谈纪要等。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGNo3MH5MyvjRw6275h11kLHcpSw68AJxDF28QP8hnqZQ%2F2-1879-20261227.jpg.avif&q=75"></div>
+
+信息通报机制得到常态化维持，有助于及时处置突发事件，维护边境地区安全与秩序，并为双方经济社会发展创造有利条件。
+
+过去一年，双方突出亮点在于协同筹备并圆满保障了在广宁市举办的第十次越中边境国防友好交流活动。两国边防力量还联合开展5次双边巡逻并同步进行法治宣传，共45人参加；坚持常态化边防屯级巡逻；加强边界通视道清理监督，并持续深化10对“村—村”、“镇—乡”友好结对机制。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcF_ntxewp24qnHQMkaR5eC1HcpSw68AJxDF28QP8hnqZQ%2F3-2331-20261227.jpg.avif&q=75"></div>
+
+双方代表团团长签署会谈纪要
+
+会上，双方就今后一个时期重点合作内容深入交换意见并达成广泛共识，包括：加大对边民的法治宣传力度；巩固双边巡逻和热线联络机制；协同监督施工并保护界河护岸工程；联合开展防灾减灾、疫情防控及应急搜救工作。双方还将严厉打击涉毒、拐卖人口及非法出入境等跨境违法犯罪活动。同时，双方一致同意严格执行《关于北仑河口地区自由航行协定》，加强对两国渔民的宣传引导，本着人道主义和友好精神妥善处置有关违规行为。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH8XB8viHyo0RwPwgpEuQHFHcpSw68AJxDF28QP8hnqZQ%2F4-1759-20261227.jpg.avif&q=75"></div>
+
+广宁市边防部队指挥部指挥长阮光和大校向中方代表团赠送纪念品。
+
+阮光和大校在讲话中充分肯定了过去一段时间双方取得的合作成果，指出这是两支边防力量团结友谊与全面合作的生动体现。他强调，广宁市边防部队将继续保持常态化交流机制，与中方边境管理部门密切配合，为不断巩固越中“万古长青、世代友好”的睦邻关系作出新的更大贡献。
+
+標籤：中国广西边防部队
 
 
 ---

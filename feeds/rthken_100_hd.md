@@ -1,3 +1,27 @@
+### Queen Mary Hospital set to fly high in patient care
+
+*2026-12-29 17:26*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883269_1_20261229172646.jpg&q=75"></div>
+
+The helipad will, upon entering service, bring speedy treatment for patients on remote islands. Photo: RTHK
+
+A rooftop helipad, dedicated cardiology and neurology floors and expanded emergency facilities are among the features of Queen Mary Hospital’s new 34-storey clinical building. The hospital said preparations for relocating multiple clinical services are already complete. The new building has a gross floor area of more than 140,000 square metres and can accommodate more than 900 beds and 26 operating theatres. The rooftop helipad, expected to open in the third quarter of next year, will serve as one of the emergency landing sites for responding to disasters and accidents and will strengthen support for patients on remote islands. Under the current arrangement, patients from outlying islands are transferred from the Cheung Chau helipad to Wan Chai before being taken to the hospital. With the new helipad, patients will be flown directly to the hospital. “We have the new services, which includes the helipad, which can shorten the transportation time from the outlying islands,” said Carmen Chan, deputy chief of service at the hospital’s department of medicine. “We expect about 20 minutes shortening in the transportation time.” Cardiology and neurology will each have a dedicated floor, providing one-stop treatment, while new hybrid operating theatres and cardiac catheterisation laboratories will promote cross-specialty collaboration. As for the new accident and emergency department, relocation is set for January 20. The department will be more than twice the size of the existing one and will be equipped with more advanced facilities. It will also include an independent dedicated waiting area for children and people in need, as well as a negative-pressure fever waiting area. The hospital also said the stroke centre’s green channel arrangements have been fully enhanced. Ambulances will be able to reach the main entrance of the A&E department directly via a dedicated lane without having to share the roadway with other vehicles. The hospital aims to complete the service relocation before the Chinese New Year.
+
+
+---
+### Queen Mary Hospital lifts repaired, service restored
+
+*2026-12-29 17:19*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883270_1_20261229171154.jpg&q=75"></div>
+
+The hospital says it would introduce different lift control and diversion measures to ensure patient services are not affected. Photo: RTHK
+
+Queen Mary Hospital on Tuesday said all lifts in its new clinical building have now been repaired and are in service, and that operations are broadly smooth. The repairs follow government pressure on contractors after a series of lift defects delayed the building’s opening. Hospital chief executive Theresa Li said the repairs had been completed and the lifts progressively returned to service since early this month. Chan Kam-hoi, deputising chief manager of planning and commissioning, said the lift subcontractor would keep a round-the-clock technical team at the hospital. “During our opening phase, we requested that technical staff be stationed at Queen Mary Hospital 24 hours a day. That is, whenever there is any problem, they can come over immediately to carry out repairs,” he said. “We believe this approach will also mean that if our lifts do encounter problems in future, they can be handled quickly.” Chan added that if someone were trapped or a similar situation occurred again, the hospital would call on the Fire Services Department for help. He said drills had already been held for different scenarios. The building has 28 lifts, with 10 for public use, six for transporting patients, and the remainder for staff and goods. The hospital said it would introduce different lift control and diversion measures to ensure patient services are not affected.
+
+
+---
 ### Hang Seng Index rises as regional tech plays rebound
 
 *2026-12-29 16:55*
@@ -1207,29 +1231,3 @@ To mark Christmas, Chief Executive John Lee said on Friday that the government w
 Guo Jiakun says the United States should cease all forms of blockades and sanctions against Cuba. File photo: AFP
 
 Beijing said on Friday that Washington should cease all threats of force against Cuba, after US President Donald Trump said he would decide in the "next couple of weeks" whether launching military operations was necessary. "The US side should heed the calls of the international community and immediately cease its threats of force against Cuba, as well as all forms of blockades and sanctions," Ministry of Foreign Affairs spokesman Guo Jiakun said in a regular briefing. "China will continue to firmly support Cuba in safeguarding its national sovereignty and opposing external interference." Trump's remarks suggested he did not expect an intervention against the island before the end of the year, a timeline media reports had said his administration might be considering. Washington has launched devastating new sanctions and an oil blockade against Cuba since January, crippling its economy and leading to widespread blackouts and shortages of necessities. A new wave of US sanctions on Cuba in November included for the first time Chinese companies accused of supplying the island's military with electronics and other security equipment. China at the time called the sanctions illegal and accused Washington of seeking to "sabotage" its relations with Havana. (AFP)
-
-
----
-### CityU move 'not bad sign for continuing education'
-
-*2026-12-25 15:41*
-
-City University of Hong Kong’s move to close down its School of Continuing and Professional Education is not a sig...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882823_1_20261225152153.jpg&q=75"></div>
-
-City University will coordinate courses so that present Scope students can finish their studies. Photo: RTHK
-
-City University of Hong Kong’s move to close down its School of Continuing and Professional Education is not a sign that the channels for continuing education are drying up, lawmaker Lau Chi-pang said on Friday. He was speaking a day after the university said the school, also known as Scope, would cease operations on January 1, 2027. As part of efforts to ensure a smoother transition, the university will coordinate courses so that Scope students can finish their studies and move to ensure that all graduates’ academic records are kept centrally by CityU. The university’s self-financing continuing education arm has run local classes and joint, or articulation, programmes with overseas institutions. Speaking to RTHK, Lau said the closure reflects ongoing shifts in Hong Kong’s higher education landscape. That, he pointed out, has seen rising rankings and stronger reputations among local universities drawing more students to stay in Hong Kong or come here from the mainland. "As the reputation of Hong Kong's eight UGC-funded universities keeps rising, many people feel they might as well stay in Hong Kong rather than go abroad to study," Lau said. "Or for mainland students, instead of going abroad to study, many are now coming to Hong Kong. "So those 2+2 or 3+1 articulation schemes are less attractive, and students might as well stay at CityU for four years," Lau said, referring to structured higher education pathways that allow students to split a four-year bachelor's degree between two institutions. Despite the shift, he stressed, continuing and sub-degree education is not disappearing, with universities simply taking different approaches. "So very clearly, among the eight universities, CityU, Chinese University, at least in my impression, University of Science and Technology and Education University are all relatively focused on their own core programmes," Lau said. "The other four still have sub-degree arms, including the University of Hong Kong, Polytechnic University, Baptist University and Lingnan... and even trying to do them better. "So it's not that continuing [or] sub-degree education is dying out, rather, everyone is taking different paths."
-
-
----
-### Three men arrested in anti-drink driving operation
-
-*2026-12-25 15:23*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882831_1_20261225151229.jpg&q=75"></div>
-
-During the operation, police officers carried out breathalyser tests for more than 1,400 drivers. Photo courtesy of Hong Kong Police Force
-
-Three men have been arrested on suspicion of drink driving in a three-day police operation in Wong Tai Sin and Sau Mau Ping that ended on Friday. More than 1,400 drivers underwent breathalyser tests during the operation to combat drink driving. The arrestees, aged 29 to 48, have been released on bail and must report to police late next month. Officers also detained four motorcycles suspected of being illegally modified for further inspection.

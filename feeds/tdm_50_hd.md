@@ -194,6 +194,162 @@
 
 
 ---
+### 一戶通增“就診易”新功能 市民認同清晰省時
+
+*2026-12-29 17:44｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a7edf191f4f38b35834ae077bce24b69.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5049f34a44cb1e8c26a23a30f005090b.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/98a42de0fa3d179f3cfc0bb2f7016620.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cd1858fb0e464def150ae71539ea5e44.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6facef1049de109911f97d134da0e4bf.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cc2f0d0f7cc828cbb3db31999794fc0c.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ffee9bff3fa9e1f3b2b48b4e827a10ae.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 衛生局在“一戶通”的“我的健康”平台推出全新“就診易”功能，整合全澳主要醫療服務資訊。市民可透過“就診易”一站式掌握個人醫療服務預約、實時急診及門診輪候狀況，以及附近私營醫療機構資訊。
+
+市民蔡先生稱，新功能可減省時間成本，以往急診求醫前需自行上網搜尋，曾試過到場才發現大排長龍，現在只需開啟“就診易”便能一目了然，可以選擇人流較少的醫院就診；市民何小姐就認為“就診易”內設有門診和檢查預約提示，能夠起到提醒作用，有助減少預約後忘記看診的情況。
+
+山頂醫院急診部主任曾潭飛稱，截至下午“就診易”已錄得約 1,800人次瀏覽，新功能採用更直觀的可視化圖表和紅燈等標示，讓輕症病人有更多合適選擇，有助減輕急症室壓力，未來“就診易”並計劃引入智慧醫療元素，透過預問診系統輸入自身症狀，讓醫護人員提前收集病情資料，進一步提升就診體驗。
+
+醫療機構醫生陳國強則指出，輕微腸胃炎、傷風感冒等通常會被分流到較輕症的級別，輪候時間較長，亦容易延誤真正需要緊急處理的病人，新功能可讓市民即時查看附近正應診的診所，有效分流病人。 (蔡宛凌 雷翠雲)
+
+
+---
+### 家居防火設備料安裝試行3個月 待穩定再擴試點
+
+*2026-12-29 17:35｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/378917bdafe649618b01419361e5acfa.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e9f88efeab70ac2397e4dbadd3c0992e.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c1f9fb102686ef8136de52d4c3aafb75.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0f990a494160992201a80da5fb54b620.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e61c7b237ed5ec7431a390373e3275e3.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8392ad54716d5f0a95a5f1416c3bee00.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/894abba06a34946754e4c363afb6d623.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8a68201d1c6f90c6efc9ab26f9e5082e.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7b273e8463aa09d7559b854bd9c85a05.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 平安通呼援服務中心分階段為 5戶居於“三無大廈”，或唐樓的長者住戶裝設煙霧探測器，今日(29日)聯同消防局到筷子基宏昌大廈，為 2戶雙老家庭的長者住戶安裝探測器，並向住戶講解裝置原理、防火安全，以及派發小型滅火器、防煙頭套等。
+
+居於大廈幾十年的 98歲黃伯伯表示，家中裝設煙霧探測器後感到更安心，認為裝置能起到保護作用；陳生和陳太稱，裝設煙霧探測器令他們安心，已基本明白裝置操作原理，並掌握如何使用小型滅火器和防煙頭套。
+
+中心經理潘嘉倫稱，初步會先為符合條件的 5戶唐樓長者住戶安裝煙霧探測器，計劃試行 3個月，倘發生火警或有濃煙，探測器會發出聲響，長者可按需要聯絡平安通求助或逃生。他又提到，目前使用平安通服務的唐樓長者住戶約 1,500人，待設備測試穩定後，將小批量逐步擴點，或優先考慮唐樓密集的下環區。
+
+消防局副一等消防區長黃俊龍提醒，油煙、水氣和粉塵等均有機會誤觸煙霧探測器，倘探測器發出聲響，應首先冷靜分辨是否誤鳴，一旦發生火警，應帶備“逃生三寶”撤離，並致電消防求助。他又稱，1至 11月共接獲 131宗發生在 5層高大廈的火警，主因電線短路引致，其次是煮食忘記熄爐，近日天氣寒冷乾燥，當局亦提醒使用如電熱氈等須小心防火。 (李惠珊 雷翠雲)
+
+
+---
+### 王毅: 今年中國外交工作各領域方向卓有成效
+
+*2026-12-29 17:28｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/44a42cbbaad0e8f7c83282a5a6604251.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 中共中央政治局委員、外長王毅在北京出席國際形勢與中國外交研討會開幕式並發表演講。
+
+王毅表示，2026年的中國自信自強、穩健前行，強國建設深入推進，經濟持續向新向優，社會大局保持穩定。過去 1年，中國外交工作各領域各方向卓有成效。中方堅持大國正確相處，促進大國良性互動；堅持睦鄰友好，共建周邊美好家園；堅持共同發展，推動全球南方聯合自強；堅持勸和促談，推動熱點問題政治解決。
+
+王毅強調，2027年將以習近平外交思想為指引，高舉構建人類命運共同體旗幟，奮力書寫中國特色大國外交新華章，以實際行動迎接黨的二十一大勝利召開。將全力服務保障元首外交；積極構築世界總體和平；推動構建更加公正合理的全球治理體系；持續促進全球共同增長繁榮；堅定維護國家主權和民族尊嚴；履行好大國應盡責任義務；著力增強海外利益保護能力。(李美琪 黃彩嬋)
+
+
+---
+### 工人醫療所:酗酒濫藥轉介個案趨增
+
+*2026-12-29 17:26｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/726b4065111261d8352c5bc475012f43.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0e5950c3826b256024e30182de26174e.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/153690c2cd95ca2cf81d96bc043736d1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/31c88e7194233fddbb146363606fdb7c.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c7e1e2dd6cd502315e8576a579f800a6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/97e02600bced7db3b4e41cb70116e402.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/18e9154a062ed9498048e810794ac48d.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 工人醫療所主任許璇珊指出，近年酗酒及濫用精神科藥物轉介個案有增加趨勢，今年(2026年) 1至 3季接獲的個案中，酗酒佔整體 4成 4；藥物濫用則以冰毒、可卡因、海洛英及大麻佔多，另有 3成 1個案涉及 2種或以上的濫用物質。
+
+工聯工人醫療所與社會工作局戒毒康復處 2017年起合作開展“社區健康檢測計劃”，由社工局和戒毒機構轉介個案，醫療所提供健康評估和教育指導。截至今年 (2026年) 9月，工人醫療所已服務近 700人次，涉及約 300人。
+
+另外，工人醫療所舉辦的線上有獎問答遊戲頒奬，普及新型毒品危害等知識，為期約 1個月吸引逾 3.5萬人次瀏覽、逾 7,600人參與。許璇珊稱，今次內容以依托咪酯和電子煙為主，期望配合明年起實施的新控煙法。(譚偉浩 黃翠婷)
+
+
+---
+### 生產力30周年時裝展呈現歷屆冠軍作品
+
+*2026-12-29 17:22｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2b6f82a2e837af733031e9bc94c6f048.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7b0779d94ad6b33b064fcd47d7d2e823.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bb1fe10ad58f9d942fc69c48cc62f2bc.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fb7ac8138a7aa273556c4a6e656cc996.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bdbe177bd09d6cf8b57ff2c414ee70de.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c9b61aa18592d63ec664ce5fe49a4b77.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 生產力暨科技轉移中心舉辦 30周年時裝設計成果展，展出自 2004年開辦“CPTTM時裝設計及製作文憑課程”以來的 23套歷屆冠軍作品。
+
+生產力中心理事長關治平致辭時表示，中心成立初期未設立時裝部門，從零開始逐步建立涵蓋課程培訓、設計比賽、品牌孵化、服裝活動等多元化的服務平台，為有志學習時裝設計、生產工藝、品牌創立和市場營銷的人士提供實踐機會，30年來已培育不少本地設計專才，期望未來繼續與企業攜手培育更多優秀設計人才。 (陳依琳 李芬艷)
+
+
+---
+### 新一期本地居民失業率維持2.4%
+
+*2026-12-29 17:21｜澳廣視 TDM（澳門廣播電視）*
+
+統計暨普查局公布新一期本地居民失業率維持2.4%。
+
+9月至11月本地居民失業率與上一期數字相同，而本地居民就業不足率為2%，回落0.2個百分點。就業不足居民以從事工商服務業和建築業的佔多，總體失業率維持1.9%，就業不足率為1.6%，下跌0.1個百分點。
+
+
+---
+### 今年中國航天發射次數99次 創新高
+
+*2026-12-29 17:18｜澳廣視 TDM（澳門廣播電視）*
+
+國家航天局指，今年中國航天發射共99次，再創歷史新高，其中商業航天發射佔三分之二。
+
+國家航天局局長單忠德：2026年，我國商業航天發射達到創紀錄的66次，佔到了全年航天發射次數的三分之二，標誌著我國商業航天逐漸構建起火箭、衛星、發射、測控、應用與服務的完整的產業鏈向規模化發射、規模化組網和商業化應用加速演進。
+
+單忠德又預計，明年中國航天發射次數將突破100次，指中國將加快重複使用運載火箭復用飛行、和重型運載火箭研製攻關，完善發射、回收、測控保障體系。
+
+
+---
+### 下週2場零售配對會提供89職缺
+
+*2026-12-29 17:09｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/366dad5a7993053953140b41dfec004a.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 勞工事務局與工聯下週舉辦 2場零售業專場配對會，合共提供 89個職位空缺，明日(30日)起接受網上報名。
+
+其中，下週四(2027年 1月 7日)的配對會由百貨公司提供 69個職缺，涵蓋銷售主任、出納主任、美容顧問、銷售員、收銀員及陳列員等；下週五的配對會則由文化娛樂公司提供 20個店務員空缺。2場配對會均於沙梨頭工聯大廈舉行。 (李芬艷 雷翠雲)
+
+
+---
 ### 李良汪促檢討分層建築物法律
 
 *2026-12-29 16:50｜澳廣視 TDM（澳門廣播電視）*
@@ -646,132 +802,10 @@ NBA常規賽，波士頓塞爾特人主場贏克里夫蘭騎士 134:120，獲得
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa8cdc6390195417c460df0c0983babae.jpg&q=75"></div>
 
-(澳門電台消息) 澳門科技研發產業園第 1期的 E1-3地段大樓基礎及地庫建造工程公開開標，共收到 9份標書，最長總施工期為 400個日曆天，預計明年(2027年)第 2季動工。
+(澳門電台消息) 澳門科技研發產業園第 1期的 E1-3地段大樓基礎及地庫建造工程公開開標， 預計明年(2027年)第 2季動工。公共建設局共收到 9份標書，全部獲接納，造價介乎 6.8億至 8億元，施工期均為 380個日曆天。
 
 項目位於新城 E1區的 E1-3地段，佔地面積約為 14,780平方米，計劃興建 1幢綜合性大樓，主要涵蓋研發辦公空間、公共交通換乘中心、商業配套設施、變電站及地庫停車場，同時預留車用綜合能源服務站用地。今次開標工程包括大樓的樁基礎及兩層地庫建造工程，並預留分別連接北安 ES6輕軌站及第 2期 E1-4地段之行人及行車隧道接口。
 
 公共建設局建築工程處處長許海岐稱，今次項目的上蓋工程目前仍處於設計階段，預料於明年上半年會有初步預算，而明年亦會就 E1-1地段建築的基礎及地庫建造工程公開招標，他又稱，產業園主要分為 2期，首期包括 E1區的 3個地段(E1-1、E1-2、E1-3)和偉龍馬路西側 1個地段，預計每個地段約有 1至 3個塔樓，其中 E1-3地段項目計劃於 2029年第 3季落成並陸續開放企業進駐。 (譚偉浩 雷翠雲)
 
-註: 此稿於 12:25更新
-
-
----
-### 中山大力實施融灣入圈行動
-
-*2026-12-29 10:41｜澳廣視 TDM（澳門廣播電視）*
-
-中山市第十六次黨代表大會報告提出，今後五年中山要積極參與粵港澳大灣區建設，加快建設珠江口東西兩岸融合發展戰略支點。
-
-報告指出，粵港澳大灣區建設已經進入融合發展嶄新階段，要充分發揮交通開路先鋒作用，著力構建“海陸空鐵”，全方位融合交通體系，又提到要探索跨市合作實體化運作機制，積極融入深圳都市圈。
-
-中山市第十六次黨代會代表、板芙鎮黨委副書記鎮長朱俊樸：“我們積極融入灣區，和周邊的深圳、廣州、珠海，在半導體產業、高端裝備和新材料三個主打方向，佈局了一大批的具體的措施，為企業提供優質的服務，使我們的板芙經開區在產業能級、基礎設施配套、產城融合等方面都力爭走在全市、全省前列。”
-
-中山市第十六次黨代會代表、坦洲鎮黨委副書記鎮長張才合：“我們一是做實‘東承’，加快高端顯示、低空經濟的深圳研發，在我們坦洲製造落地。第二是做優‘南聯’，我們加快同珠海、澳門的銜接。”
-
-報告提出，持續深化與港澳合作，深入實施“灣區通”工程，深化與港澳規則銜接、機制對接，借助港澳“超級聯絡人”“超級增值人”功能優勢，積極引入科創資源、產業資金，實現更多領域深度協作。
-
-
----
-### 望德聖母灣增掉頭道及感應燈 意見:助紓交通壓力
-
-*2026-12-29 10:32｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0c4e1c780da0d135d0ca17678144d326.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e7b22cce6ba26906382cd573b88c500a.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cfd1391e55175bd41ed82367e1876a17.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/faff9475e748ff7f2be14938167364b0.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/84ad1dd79c4a327e7e321375c64bb135.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1eea6ff7569d5ab2861d4fca905ca9ea.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4e1e8d884789bd5aaada321c5b5037e8.jpeg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 望德聖母灣大馬路近奧林匹克游泳館圓形地增設掉頭車道，近軍營路口亦增設具備車流感應控制的交通燈。
-
-近軍營路段原設有讓先路口，且有不少重型客車駛過。旅遊巴司機何先生受訪時，贊同於相關路口增設可按車流自動調節的交通燈，認為措施方便及合理，有效紓緩交通壓力，期望進一步擴展至其他車流量較大的路段。另 1名駕駛者幸先生認為，增設交通燈號方便原本讓先位置的車輛駛出路口。
-
-氹仔社區發展促進會副理事長余致力稱，本澳正積極推動智慧交通建設，望德聖母灣大馬路車流量大，增設調頭車道相信可減輕交通壓力，而車流感應控制交通燈可作為智慧交通試點，他建議當局檢視成效，逐步擴展至其他繁忙路段，進一步提升道路通行效率。 (蔡鎮涵 李芬艷)
-
-
----
-### 人才培養考證激勵計劃即日起接受申請
-
-*2026-12-29 10:26｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F76f6505e3ea547365a1040691484ba43.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F28c48d698fb47ac53307d0f92e0af53c.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F78cb8976ee88221caf620cbfad8896e7.jpg&q=75"></div>
-
-(澳門電台消息) 人才培養考證激勵計劃即日起至明年(2027年) 3月 31日接受申請，合資格申請人為今年期間考獲證照的澳門居民。總獎勵名額增至 1,210個，獎勵目錄包括外語能力測試、行業導向認證考試、現代金融人才專業認證及資訊技術人才專業認證，其中現代金融人才獎勵金最高升至 1萬元，資訊技術人才獎勵金最高升至 6,000元。
-
-人才發展委員會稱，經聽取業界意見，拓展本年度各計劃獎勵目錄，包括西班牙語、碳排放、健康照護、ESG投資分析、可持續投資、信息產業、網絡安全等的證照。獎勵範圍均集中在中級至高級程度，以鼓勵居民考取更高級別證照，提升專業技能。 (梁舒婷 雷翠雲)
-
-
----
-### 美毀伊朗布雷艇  伊朗拒無條件對話
-
-*2026-12-29 09:46｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8eeceac45f947e50d51635a373175184.jpg&q=75"></div>
-
-(澳門電台消息) 美軍中央司令部表示已摧毀 1艘伊朗無人艇，懷疑試圖在霍爾木茲海峽布設水雷。軍方稱，伊朗革命衛隊週一 (28日) 在中部沿海投放無人艇後，被美軍精確制導彈藥擊毀；伊朗未有回應。
-
-另一方面，伊朗外交部證實約 3週前接到美方尋求直接對話的訊息，但美國必須先解除制裁和海上封鎖，否則談判毫無意義。發言人巴加埃並批評美方提出的條件苛刻，伊朗不會接受，他又認為美方洩露訊息內容是打認知戰，企圖營造伊朗反對外交的假象，為再次採取軍事行動鋪路。
-
-美國傳媒日前報道，副總統萬斯和財長貝森特本月 (12月) 初透過中間人向伊朗表態，尋求直接談判。巴加埃強調，巴基斯坦和卡塔爾仍是斡旋方。 (曾雪菲 何嘉敏)
-
-
----
-### 長鑫存儲獲華府剔出涉軍企業名單
-
-*2026-12-29 09:40｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fca6507b54d1e18990cf644402f21568c.jpg&q=75"></div>
-
-(澳門電台消息) 美國政府將中國晶片製造商長鑫存儲剔出“中國軍事企業名單”，不再認定為涉軍企業。
-
-美國聯邦公報顯示，國防部週一 (28日) 引用聯邦上訴法院的裁決作出除名決定，但稱不影響後續行動，即保留以額外或補充理據，重新將長鑫存儲列入名單的權利。有關裁決涉及另一中國企業禾賽科技，法院認定五角大樓沒提供抗辯機會便將企業列入黑名單，屬侵犯權利。
-
-長鑫存儲主要生產動態隨機存取記憶體 (DRAM) 晶片，被視為中國建構本土人工智能 (AI) 晶片供應鏈的重要企業。公司 8月曾起訴五角大樓，反對被列入軍企名單。 (何嘉敏 曾雪菲)
-
-
----
-### 聯合國安理會將緊急開會商古巴局勢
-
-*2026-12-29 08:32｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F247eb857c106176465c2edc50ecc0d06.jpg&q=75"></div>
-
-(澳門電台消息) 聯合國安理會今日 (29日) 稍後將召開緊急會議，討論美國軍事襲擊古巴事宜。
-
-聯合國秘書長古特雷斯較早前譴責美國行動違反國際法，呼籲各方保持最大限度克制，避免進一步升級武力，並採取措施緩解緊張局勢，通過對話和平解決分歧。巴西總統盧拉亦去信安理會譴責美方行動。
-
-另外，美國聯邦航空管理局宣布，延長對古巴空域的飛行限制至當地週二早上 9時。美國民主黨不滿政府做法，國會眾議院民主黨領袖傑弗里斯在社交平台發文，強調沒證據表明古巴對美國國家安全構成迫切威脅，民主黨人將立即推進戰爭權力決議，結束一切軍事敵對行動；參議院民主黨領袖舒默表示，總統特朗普下令發動襲擊前，未有諮詢國會。 (曾雪菲 何嘉敏)
-
-
----
-### 明後2天回暖  除夕最低17℃
-
-*2026-12-29 07:41｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe51b8872853c5ae046ee99f91e0581f4.jpg&q=75"></div>
-
-(澳門電台消息) 冬季季風逐漸緩和，本澳氣溫略為回升，今日 (29日) 介乎 12至 19℃。天氣預報顯示，明後 2天進一步回暖，週四除夕最低溫約 17℃，元旦起再度降溫，週日跌至最低 11℃。
-
-氣象局預測本週中期氣溫逐步回升，多雲及有微雨，早晚仍然清涼。展望另一股冬季季風將於週五元旦抵達華南沿岸，本澳氣溫再度下降，北風增強，週末至下週初天氣寒冷。 (何嘉敏 曾雪菲)
-
-
----
-### 有議員就調升養老金殘疾金提質詢
-
-*2026-12-29 07:30｜澳廣視 TDM（澳門廣播電視）*
-
-有議員就促請政府按機制調升養老金及殘疾金提出書面質詢。
-
-議員李良汪在書面質詢表示，經計算，累積綜合消費物價指數變動率已達2%，他引述政府曾表示，當變動達2%便會啟動社保調整機制，調升幅度不低於2%，金額追溯至達標當月。他促請政府說明何時落實調升養老金及殘疾金，同時質詢當局如何進一步鼓勵僱主及居民，參與非強制央積金制度。
+註: 此稿於 17:51 增加開標結果

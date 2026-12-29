@@ -1,3 +1,13 @@
+### Berlin: Police locate illegal pyrotechnics warehouse
+
+*2026-12-29 09:30*
+
+More than 130 kilograms of explosives were found in a Berlin flat as Germany is getting ready for New Year's Eve. The majority of Germans would support banning private use of pyrotechnics, a new poll found.
+
+標籤：News
+
+
+---
 ### India news: Seven Naga men shot dead in Manipur
 
 *2026-12-29 06:44*
@@ -128,11 +138,11 @@ Rescue workers are still searching for survivors after the building collapse in 
 
 
 ---
-### Trump threatens Cuba with 'crippling' attack if it retaliates
+### World leaders condemn US strike on Cuba
 
 *2026-12-28 08:42*
 
-Donald Trump said that further US military action against Cuba was unlikely, but warned Havana not to retaliate. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.
+The US strike on a Havana naval yard has met with almost universal condemnation. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.
 
 標籤：News
 
@@ -695,16 +705,6 @@ Saturday's deadly blast in Baric has exposed the vulnerabilities of Serbia's def
 Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27-nation EU that could transform how India and Europe do business. But can Indian businesses seize the opportunity?
 
 標籤：World
-
-
----
-### International Criminal Court receives EU's Sakharov Prize
-
-*2026-12-15 13:14*
-
-The European Parliament has presented the award to this year's winner of its Sakharov Prize for freedom of thought. The International Criminal Court, under fire from the Trump administration, is the 2026 winner.
-
-標籤：News
 
 
 ---

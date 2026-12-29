@@ -1,3 +1,13 @@
+### Berlin: Police locate illegal pyrotechnics warehouse
+
+*2026-12-29 09:30*
+
+More than 130 kilograms of explosives were found in a Berlin flat as Germany is getting ready for New Year's Eve. The majority of Germans would support banning private use of pyrotechnics, a new poll found.
+
+標籤：News
+
+
+---
 ### India news: Seven Naga men shot dead in Manipur
 
 *2026-12-29 06:44*
@@ -128,11 +138,11 @@ Rescue workers are still searching for survivors after the building collapse in 
 
 
 ---
-### Trump threatens Cuba with 'crippling' attack if it retaliates
+### World leaders condemn US strike on Cuba
 
 *2026-12-28 08:42*
 
-Donald Trump said that further US military action against Cuba was unlikely, but warned Havana not to retaliate. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.
+The US strike on a Havana naval yard has met with almost universal condemnation. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.
 
 標籤：News
 
@@ -485,13 +495,3 @@ German Foreign Minister Johann Wadephul held an eight-nation summit to discuss d
 How has Germany's security situation evolved in the decade since the terror attack on Berlin's Breitscheidplatz Christmas market on December 19, 2016?
 
 標籤：Germany
-
-
----
-### Are Serbia and the EU turning a new page?
-
-*2026-12-18 11:03*
-
-The European Union has pledged support and financial assistance to Serbia and urged a push for reforms. Amid a power change in Belgrade, is there a genuine shift in EU-Serbia relations?
-
-標籤：World
