@@ -1,44 +1,28 @@
-### 陳傑憲休賽季行程滿　東京自主訓練.捷克訪Satoria - 運動
+### 高雄內門「初二歡喜回娘家」辦桌活動　席開300桌 限量開訂 - 地方
 
-*2026-12-30 15:15｜華視新聞網*
+*2026-12-30 15:46｜華視新聞網*
 
-陳傑憲休賽季行程滿 東京自主訓練.捷克訪Satoria
+高雄內門「初二歡喜回娘家」辦桌活動 席開300桌 限量開訂
 
-「台灣隊長」陳傑憲，球季結束後，忙著當「棒球外交官」！他出現在中信兄弟岳東華，前往東京自主訓練的影片當中，還飛到捷克，和曾經三振大谷翔平的投手薩托利亞重逢。其實今年8月，陳傑憲就帶著這位捷克傳奇球員，一起逛台南夜市。這回換對方作東，兩人還一起走進飄雪的耶誕市集。
+<div align="center"><img src="https://www.cts.com.tw/data/images/d3/cc/63/0f/d3cc630fc6154ba4ad2564dde0905e1b.webp"></div><p align="center"><em>圖 / 高雄市政府農業局</em></p>
 
-中信兄弟岳東華到日本東京自主訓練，影片裡卻有統一獅陳傑憲在練習揮棒，岳東華跟著教練邊聽邊試，也和陳傑憲交換打擊心得。兩人球季中是對手，休賽季是一起精進技術的好朋友。中信兄弟球員岳東華VS.球隊攝影師說：「(傑憲跟你說什麼)，叫我拍他啊，叫你拍他，(為什麼)他說他想看，那我為什麼，你又不是兄弟的，他說我們是『兄弟』。」
+高雄市政府農業局輔導內門區農會將於116年2月7日農曆大年初二，在內門南海紫竹寺舉辦「初二歡喜回娘家，喜氣洋洋呷辦桌」活動，預計席開300桌，每桌定價8,200元，邀請民眾攜家帶眷來內門，享受總舖師精心烹調的辦桌佳餚，感受熱鬧的新春團圓氣氛。 圖 / 高雄市政府農業局
 
-「兄弟」多多，自來熟的陳傑憲，就連遠在捷克，也有熟面孔！統一獅球員陳傑憲說：「好久不見，Satoria。」受邀擔任航空公司航線大使，陳傑憲就開心打招呼，來迎接他的，是在電力公司上班的捷克傳奇投手Ondřej Satoria。
+<div align="center"><img src="https://www.cts.com.tw/data/images/ba/34/bd/eb/ba34bdeb3616c88067de2cd56adab07a.webp"></div>
 
-2023年經典賽，他用3球三振大谷翔平，一戰成名，而和陳傑憲，雖然始終沒有機會在球場上正面交手，但私底下卻交流多多。捷克國家隊退役投手Ondřej Satoria說：「我完全沒想到，跟隊長陳傑憲一起傳接球，會在我2026的清單裡面，結果還真的發生了。」
+高雄市內門區素有「總舖師故鄉」美譽，辦桌文化承載地方人情與飲食記憶。內門區農會結合大年初二回娘家的傳統習俗，以及在地總舖師的好手藝，讓返鄉團聚的家人圍坐一桌，也邀請各地朋友認識內門的農業特色與辦桌文化，今年辦桌由洪輝雄、吳義雄、李文棧及陳美花等4位總舖師展現廚藝，推出10道寓意吉祥的料理，包括「金雞報喜迎春祥」黃金蟲草人蔘雞、「年年有魚福滿堂」清蒸龍虎斑、「龍躍祥雲聚滿堂」龍膽石斑火鍋及「大唐御品賀新歲」腿庫等，以澎湃佳餚迎接新春。
 
-兩人在布拉格城堡抬頭看教堂尖塔，也走過庫特納霍拉的石板路。來到布爾諾，耶誕市集飄著雪，攤位上賣的當地美食，台灣隊長也來嚐一口。統一獅球員陳傑憲說：「我覺得跟我們，在台灣吃的香腸真的不太一樣，讚，而且它很大支。」
+內門區也擁有豐富的農業資源，包含風味濃郁的龍眼、鳳梨、荔枝等特色農產，透過辦桌活動結合在地食材與傳統料理技藝，不僅讓民眾品嚐內門好滋味，也讓更多人看見在地農業的特色與農會及農民的用心，農業局也將持續輔導內門區農會，結合農特產品與地方文化，推廣龍鳳酥、龍眼乾禮盒等特色農產，讓內門的好物與好滋味被更多人認識。
 
-今年8月，Satoria從布拉格來台，陳傑憲帶他逛台南夜市，兩人就坐在攤位前吃小吃。夏天，兩人在台灣搭肩比讚。冬天，在捷克的耶誕樹下揮手。台灣隊長，持續用棒球交朋友。
+高雄市政府農業局姚志旺局長表示，「初二回娘家呷辦桌」今年邁入第13年，已是結合農業、飲食文化與觀光旅遊的重要品牌，農業局誠摯邀請全國民眾，春節期間不妨攜家帶眷親臨內門，串聯旗山、美濃、六龜、杉林及甲仙等周邊景點走春，品嚐道地辦桌料理，以行動支持高雄優質農業，有興趣的民眾趕快把握機會預約訂桌。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610093088138.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111493.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115155.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611153101264.jpg"></div>
 
-標籤：棒球、東京、陳傑憲
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611153101223.jpg"></div>
 
-
----
-### 姚淑文轉任市府顧問引議　蔣萬安：有可借重之處、給些時間再評價 - 政治
-
-*2026-12-30 14:54｜華視新聞網*
-
-姚淑文轉任市府顧問引議 蔣萬安：有可借重之處、給些時間再評價
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/18/73/4a/f3/18734af3d832412ada6a67237fca058d.webp"></div>
-
-前台北市社會局長姚淑文轉任市府有給職顧問引發討論，對此，台北市長蔣萬安今（30）日受訪回應，姚淑文在學術界、實務界有相當經驗，與各團體聯繫密切，還是有可借重的地方，不妨給團隊一些時間再評價。
-
-針對姚淑文轉任市府顧問一事，蔣萬安受訪時回應，市府顧問跟局處首長不太一樣，要處理跟思考的問題也不同，姚淑文最重要她在學術界還有實務界有相當的經驗，跟各個團體聯繫的非常密切，
-
-蔣萬安說，「所以我們認為還是有可以借重她的地方，提供諮詢跟建議，請大家不妨給團隊一些時間再來評價」。
-
-標籤：台北市、姚淑文、蔣萬安
+標籤：辦桌、高雄、內門
 
 
 ---
@@ -338,11 +322,11 @@
 
 雖然目前看來比較像是一場網路玩笑，但也反映出房價高漲，讓買房這件事有了更多天馬行空的想像，甚至連旅館都能成為，網友揪團合資的目標。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117174.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117174.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117173.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117173.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117171.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117171.jpg&q=75"></div>
 
 標籤：汽車旅館、集資、出售
 
@@ -354,7 +338,7 @@
 
 失控暴衝撞死外送員！71歲肇事婦稱「故障」 警疑誤踩油門釀禍
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3e%2F73%2Fa6%2F7a%2F3e73a67a1fd8c8dc1fa36705145eb0a1.webp&q=1"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3e%2F73%2Fa6%2F7a%2F3e73a67a1fd8c8dc1fa36705145eb0a1.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 台北市文山區昨(28)日傍晚發生重大車禍，71歲陳姓婦人駕車準備駛離路邊車格時，突然向前暴衝撞上46歲詹姓外送員，接著持續往前衝撞飛對向的19歲陳姓女行人，並波及19輛汽機車。詹姓外送員送醫搶救後宣告不治，女行人則頭部受傷、暫無生命危險。陳婦供稱，是因為車輛機械故障才釀禍，但警方也不排除是因緊張誤踩油門，全案依過失致死罪嫌偵辦。
 
@@ -364,11 +348,11 @@
 
 肇事的陳姓婦人向警方供稱，是因車輛機械故障才會釀禍，不過警方初步調查懷疑，駕駛可能是因倒車時不慎擦撞後方車輛，一時緊張誤踩油門，才釀成憾事。詳細肇事原因、責任歸屬，仍待進一步調查釐清。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116953.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116953.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116889.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116889.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116955.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116955.jpg&q=75"></div>
 
 標籤：車禍、暴衝、木柵、外送員
 
@@ -380,7 +364,7 @@
 
 台中育兒租金補貼1/1開放申請！ 0-12歲子女補助4000元、人數無上限
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/22/56/56/9f/2256569fc31dc1252645c9022ee3ce26.webp"></div><p align="center"><em>(圖/台中市政府 提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F22%2F56%2F56%2F9f%2F2256569fc31dc1252645c9022ee3ce26.webp&q=75"></div><p align="center"><em>(圖/台中市政府 提供)</em></p>
 
 為減輕租屋家庭育兒負擔，台中市政府運用囤房稅稅收辦理「台中市育兒租金補貼」，自明（116）年1月1日起至12月31日受理申請。台中市政府住宅發展工程處表示，凡在台中租屋且符合財稅規定的市民，每名0至12歲子女可獲4,000元補助，補助子女數不設上限，承租社會住宅的家庭也可申請，預計補貼約1萬6,930戶，若經費提前用罄，將提前停止受理。
 
@@ -420,11 +404,11 @@
 
 民眾說：「它的湯是一些內臟下去熬，湯喝起來會比較濃郁，而且他們把那些處理得很乾淨。」而這家店主要是販售米粉和炒麵，湯品只是搭配餐點，如果只單買湯，對店家來說也會增加負擔，民眾有自身消費需求，店家也有經營上的考量，一碗湯能不能單獨販售，意外成為網友討論焦點。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117187.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117187.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117186.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117175.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117175.jpg&q=75"></div>
 
 標籤：小吃店、高雄、湯品
 
@@ -436,7 +420,7 @@
 
 上任後第一個元旦升旗！ 鄭朝方送「竹縣氣味洗沐露」限量2027份
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/d0/00/0e/b0/d0000eb03a78f952048310d30f290ca7.webp"></div><p align="center"><em>(圖/新竹縣政府 提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd0%2F00%2F0e%2Fb0%2Fd0000eb03a78f952048310d30f290ca7.webp&q=75"></div><p align="center"><em>(圖/新竹縣政府 提供)</em></p>
 
 新竹縣長鄭朝方上任後的第一個元旦，將於116年1月1日在縣府前廣場與鄉親一同迎接2027年。新竹縣政府今年以「美好新竹・星耀未來」為主題舉辦元旦升旗典禮，並特別準備2,027份紀念品，包含廣受鄉親喜愛的「竹縣氣味旅行用洗沐露」、星耀加油棒及質感娃包，希望在新年的第一天，將屬於新竹縣的香氣送給大家，洗去過去一年的疲憊，帶著好心情迎接新的一年。
 
@@ -444,7 +428,7 @@
 
 鄭朝方表示，氣味是生活中美好的一部分，也是認識一座城市的方式。今年元旦特別準備2,027份紀念品，包含廣受鄉親喜愛的「竹縣氣味旅行用洗沐露」、星耀加油棒及質感娃包。元旦當日上午6時20分起，將依現場排隊動線發放物資號碼牌，每人限領1張，發完為止，並於上午6時40分至8時30分開放兌換。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/49/2d/4a/ed/492d4aed941cca90ff5e44e3e306fbb1.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F49%2F2d%2F4a%2Fed%2F492d4aed941cca90ff5e44e3e306fbb1.webp&q=75"></div>
 
 另外，今年特別邀請榮獲「2026新竹縣客家新曲獎」第一名的新生代創作歌手陳俊名（MINN）帶來音樂演出，國歌及國旗歌則由泰雅之聲合唱團與兒童共同領唱，讓不同族群、不同世代的歌聲，伴隨國旗冉冉升起。現場也安排國軍娃娃與大小朋友同樂，舞台左側草地設有特色打卡背板，讓鄉親留下新年的第一張合影。
 
@@ -457,6 +441,48 @@
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117413.jpg"></div>
 
 標籤：紀念品、元旦、鄭朝方、洗沐露
+
+
+---
+### 高鐵春節1/5開賣！　初四、初五尖峰管制「指定車次自由座」1/12開放預購 - 生活
+
+*2026-12-30 15:45｜華視新聞網*
+
+高鐵春節祭新制 初四、初五「自由座須預購」
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/c3/e0/19/98/c3e01998e271a77cbea397313c43c089.webp"></div><p align="center"><em>(圖/台灣高鐵 提供)</em></p>
+
+明年春節假期自2月4日至10日共7天，台灣高鐵公司表示，春節疏運各車次車票將於明年1月5日凌晨零時開賣，預估初四、初五是返鄉高峰，高鐵也將首度實施「超尖峰指定車次自由座」，期間自由座旅客需先購買指定車次自由座車票，並依票面車次及車廂搭乘，各車次自由座將採配量方式，於1月12日起開放預購。高鐵提醒，實施「超尖峰指定車次自由座」期間，各車站將同步停售「一般自由座車票」(定期/回數票、一卡通/悠遊聯名卡亦同步停用)。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/98/eb/da/49/98ebda4971c34378f0d4fdcc836badec.webp"></div>
+
+高鐵公司表示，春節疏運期間2月2日至11日總計加開439班次列車（南下235班、北上204班），提供2021班次的旅運服務，增加運能28%，為高鐵歷年最高，自明年1月5日凌晨0時起開放購票。
+
+高鐵公司指出，這次春節假期只有7天，收假日隔天又逢中小學開學日，預估初四、初五是返鄉高峰，尤其初四運量上看36萬人次，超過今年中秋疏運單日34.8萬人次最高紀錄，呼籲旅客務必提早購買春節所需車票。
+
+高鐵公司規劃於 初四（2月9日）、初五（2月10日）中午12時至晚間8時 實施「超尖峰指定車次自由座」均化措施，期間各車次自由座將採配量方式開放預購，同時避免讓自由座旅客站立到對號座車廂內，以確保超尖峰時段的整體乘車品質。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/d6/00/55/6b/d600556bdca59d8ccbd257f726eff5b1.webp"></div>
+
+「超尖峰指定車次自由座」期間，自由座旅客需先購買指定車次自由座車票，並依票面車次及車廂搭乘，未依規定搭乘將視為無票乘車。台灣高鐵預定於1月12日凌晨0時起，比照對號座購票方式開放車票預購，敬請沒有買到對號座車票旅客，提早購票以確保行程順暢。
+
+高鐵公司強調，實施「超尖峰指定車次自由座」期間，各車站將同步停售「一般自由座車票」(定期/回數票、一卡通/悠遊聯名卡亦同步停用)，期間未購票旅客請勿前往車站。當日一般自由座車票將分時段開放購票，售票時間為中午12時以前及晚間7時30分以後。
+
+此外，「超尖峰指定車次自由座」措施實施時間，為加強服務台中以北旅客需求，台灣高鐵特別每小時提供2班9節台中-南港「指定車次自由座」半程車，提供台中以北旅客更充裕的運能，歡迎多加利用。
+
+為鼓勵旅客在收假日多加利用離峰時段搭乘，台灣高鐵於初四、初五每日早上9時以前及晚間10時以後，推出標準車廂紅眼優惠，依照乘車時段提供對號座88折或77折優惠，每天都有49班紅眼優惠班次，超過全日總班次的20%，歡迎旅客提早預訂離峰紅眼優惠班次，享受比自由座更加優惠的對號座服務。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/ea/d0/cd/19/ead0cd19f90228a8dc1a92ae927731b8.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/37/45/e0/fd/3745e0fda3b68122842fee1908a90f94.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610083087771.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117469.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/18/73/4a/f3/18734af3d832412ada6a67237fca058d.webp"></div>
+
+標籤：春節、高鐵、購票、連假、自由座
 
 
 ---
@@ -570,37 +596,29 @@
 
 
 ---
-### 彰化分署1/5精品法拍登場！名牌包最低千元起標　2架直升機不到3百萬！ - 生活
+### 陳傑憲休賽季行程滿　東京自主訓練.捷克訪Satoria - 運動
 
-*2026-12-30 14:00｜華視新聞網*
+*2026-12-30 15:15｜華視新聞網*
 
-彰化分署1/5精品法拍登場！名牌包最低千元起標 2架直升機不到3百萬！
+陳傑憲休賽季行程滿 東京自主訓練.捷克訪Satoria
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/6e/65/a1/4d/6e65a14d97fb68fa03383e3843827b54.webp"></div>
+「台灣隊長」陳傑憲，球季結束後，忙著當「棒球外交官」！他出現在中信兄弟岳東華，前往東京自主訓練的影片當中，還飛到捷克，和曾經三振大谷翔平的投手薩托利亞重逢。其實今年8月，陳傑憲就帶著這位捷克傳奇球員，一起逛台南夜市。這回換對方作東，兩人還一起走進飄雪的耶誕市集。
 
-法務部行政執行署彰化分署將於 1 月 5 日上午 10 時，在彰化縣警察局一樓中庭公開拍賣 26 個名牌包，包括愛馬仕、香奈兒、迪奧等知名精品，最低起標價僅新台幣 1,000 元。另外同日下午將於員林廳舍辦理不動產聯合拍賣，包括兩架直升機與相關零件，合併拍賣底價下殺至 274 萬 2,000 元。
+中信兄弟岳東華到日本東京自主訓練，影片裡卻有統一獅陳傑憲在練習揮棒，岳東華跟著教練邊聽邊試，也和陳傑憲交換打擊心得。兩人球季中是對手，休賽季是一起精進技術的好朋友。中信兄弟球員岳東華VS.球隊攝影師說：「(傑憲跟你說什麼)，叫我拍他啊，叫你拍他，(為什麼)他說他想看，那我為什麼，你又不是兄弟的，他說我們是『兄弟』。」
 
-彰化分署表示，上午精品法拍拍賣標的相當多元，從手提包、肩背包、手拿包到後背包及旅行袋一應俱全。其中愛馬仕湖水藍色手提包起標價為 7 萬 5,000 元，香奈兒橘色及深藍色後背包起標價均為 3 萬 2,000 元，迪奧黑色馬鞍包起標價為 8,000 元，另有 GUCCI 小紅包起標價為 4,000 元，JACQUEMUS 卡其色手提包起標價更僅 1,000元。各標的均定有底價，起標價並非底價，實際拍定價格仍依現場競價結果而定。
+「兄弟」多多，自來熟的陳傑憲，就連遠在捷克，也有熟面孔！統一獅球員陳傑憲說：「好久不見，Satoria。」受邀擔任航空公司航線大使，陳傑憲就開心打招呼，來迎接他的，是在電力公司上班的捷克傳奇投手Ondřej Satoria。
 
-(圖/翻攝自 法務部行政執行署彰化分署)
+2023年經典賽，他用3球三振大谷翔平，一戰成名，而和陳傑憲，雖然始終沒有機會在球場上正面交手，但私底下卻交流多多。捷克國家隊退役投手Ondřej Satoria說：「我完全沒想到，跟隊長陳傑憲一起傳接球，會在我2026的清單裡面，結果還真的發生了。」
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/8a/6e/86/d2/8a6e86d22d1d201582392c8fbf02babd.webp"></div>
+兩人在布拉格城堡抬頭看教堂尖塔，也走過庫特納霍拉的石板路。來到布爾諾，耶誕市集飄著雪，攤位上賣的當地美食，台灣隊長也來嚐一口。統一獅球員陳傑憲說：「我覺得跟我們，在台灣吃的香腸真的不太一樣，讚，而且它很大支。」
 
-彰化分署說明，本次精品包拍賣自當日上午 9 時至 10 時開放民眾賞包，上午 9 時 30 分起受理登記，上午 10 時正式採公開喊價方式辦理拍賣，精品包拍定價款得依公告規定以現金或信用卡刷卡方式支付。同場亦將拍賣先前預告俗稱金皮蛋的勞力士(ROLEX)手錶，提醒有意參與競買的民眾，務必於拍賣前詳閱各該標的最新拍賣公告，確認應買資格及相關付款規定。
+今年8月，Satoria從布拉格來台，陳傑憲帶他逛台南夜市，兩人就坐在攤位前吃小吃。夏天，兩人在台灣搭肩比讚。冬天，在捷克的耶誕樹下揮手。台灣隊長，持續用棒球交朋友。
 
-下午的不動產聯合拍賣，包括台灣南投地方檢察署囑託之直升機及相關零件第 2 次拍賣，包括ROBINSON R22 Beta II 及 Aerospatiale SA341G兩架直升機與相關零件，合併拍賣底價下殺至 274 萬 2,000 元。
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610093088138.jpg"></div>
 
-彰化分署提醒，有意購買直升機的民眾，應事先向交通部民用航空局確認飛航資格、適航條件及停放場所，並詳閱拍賣公告，以免拍定後才發現無法實際使用。
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115155.jpg"></div>
 
-其他標的包括彰化縣溪湖鎮、二林鎮、社頭鄉及芬園鄉等地之土地或建物(含持分標的)，下午 2 時 30 分起受理現場投標，下午3 時公開開標。歡迎有興趣參與法拍、關心公義的民眾踴躍參與法拍。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/04/d0/0b/d4/04d00bd477837fe263d3ac5f6560dc57.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611113099764.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117428.jpg"></div>
-
-標籤：拍賣、彰化、精品、包包、直升機、法拍
+標籤：棒球、東京、陳傑憲
 
 
 ---
@@ -652,7 +670,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117171.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117171.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -759,34 +777,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116613.jpg"></div>
 
 標籤：交易、走私、晶片、輝達、Megaspeed
-
-
----
-### 旅遊遇暖男　幫點早餐還買單　日音樂人PO文：感動 - 綜合
-
-*2026-12-30 13:20｜華視新聞網*
-
-旅遊遇暖男 幫點早餐還買單 日音樂人PO文：感動
-
-暖心的故事！日本音樂人西田彩26號到台南旅遊，卻因為看不懂菜單上的中文遇上困難，當時一名台灣男子主動協助，還替她付清餐費，留下一張寫著「日台友好」的紙條，讓她好感動，發文尋人。
-
-早餐下方壓著白色紙條，用日文寫下一行字，還特別寫上「日台友好」，這是寫給來台灣玩的日本遊客，日本遊客看了相當感動，特地在網路上發文尋人，想向留下紙條的男子說聲謝謝，日文學習業者說：「說已經幫你付完錢了，下面寫得是，台日友好。」
-
-原來紙條背後藏著暖心故事，就發生在台南這間早餐店，26日上午8點多，日本音樂人西田彩來買早餐，卻因為看不懂中文菜單，只能拿出手機翻譯，一名台灣男子主動上前搭話，用日文介紹餐點還幫忙點餐。
-
-早餐店業者說：「他們點一點就先去晃了一圈，我想說那個帶她們來的先生，不知道是不是導遊還是什麼，結果不是，後來過一會兒，那先生又回頭，他就幫忙把錢付一付，然後寫一張紙條。」
-
-原來雙方不認識，男子不只熱心幫忙點餐，還趁著日本遊客等待餐點的空檔離開時，悄悄把早餐錢給付了，留下一張手寫紙條，就轉身離開，讓西田彩在社群平台發文，直呼大家的溫暖與善意深深感動了他。
-
-民眾說：「兩邊秉持善意一直這樣子往來，其實我想是不錯的事情，人跟人交往也是這樣子啊。」或許對男子來說，只是舉手之勞，卻讓遠道而來的日本遊客，留下難忘的台灣回憶。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117414.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117408.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117409.jpg"></div>
-
-標籤：旅遊、音樂人、買單、暖男
 
 
 ---

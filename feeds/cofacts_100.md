@@ -1,3 +1,25 @@
+### 資安提醒：請勿點擊或下載上方壓縮檔
+
+*2026-12-30 08:19｜Cofacts 真的假的（社群查核資料）*
+
+剛剛群組中出現的 2026全年○○○○○○○○.pdf（電腦版）.zip 為近期 LINE 傳的木馬病毒檔案（偽裝成 PDF 的壓縮檔，專門針對 Windows 電腦攻擊）。
+
+尚未下載者：請直接忽略，切勿下載或解壓縮。
+
+已點擊執行者：請立即拔除電腦網路線／關閉 Wi-Fi，並使用手機將電腦版 LINE 強制登出及更改密碼，隨後進行全機掃毒。
+
+提醒發訊者：您的電腦版 LINE 可能已遭駭客植入木馬並自動群發檔案，請盡快斷網檢查並更換密碼。
+
+
+---
+### https://tw.news.yahoo.com/line%E5%80%92%E6%95%B82%E5%A4%A9%E5%88%AA%E5%B8%B3%E8%…
+
+*2026-12-30 08:10｜Cofacts 真的假的（社群查核資料）*
+
+https://tw.news.yahoo.com/line%E5%80%92%E6%95%B82%E5%A4%A9%E5%88%AA%E5%B8%B3%E8%99%9F-%E5%B7%B2%E7%B6%81%E5%AE%9A%E6%89%8B%E6%A9%9F%E8%99%9F%E7%A2%BC%E6%81%90%E4%B9%9F%E8%A2%AB%E5%88%AA-%E5%AE%98%E6%9
+
+
+---
 ### 剛剛查詢 我資料被外流了
 
 *2026-12-30 07:30｜Cofacts 真的假的（社群查核資料）*
@@ -1749,35 +1771,3 @@ https://adasd-wh6bdk4.misaa.store/index.php?m=Order&tpl=detail&id=120hkjczp&uid=
 希望店家能正視這件事，給客人一個交代。
 
 北投溫泉 #川湯溫泉 #財物安全
-
-
----
-### https://www.nownews.com/news/6903052?utm_source=recommend&utm_medium=RWD&utm_con…
-
-*2026-12-29 02:44｜Cofacts 真的假的（社群查核資料）*
-
-https://www.nownews.com/news/6903052?utm_source=recommend&utm_medium=RWD&utm_content=6903068
-
-
----
-### https://ec.ltn.com.tw/article/breakingnews/5686018?fbclid=IwZnRzaAWf6Y1leHRuA2Fl…
-
-*2026-12-29 01:26｜Cofacts 真的假的（社群查核資料）*
-
-https://ec.ltn.com.tw/article/breakingnews/5686018?fbclid=IwZnRzaAWf6Y1leHRuA2FlbQIxMQBwZG9mBWZkaWQWUVCOXTE7NiIlXrgyhSf7aOx5wweaNnNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR-F3pWKPgEqqfOro51Y1aBtqWA_rRLSxE_t_-g_
-
-
----
-### https://edh.tw/articles/dQbmDUy?utm_source=FACEBOOK&utm_medium=EDH&utm_campaign=…
-
-*2026-12-29 01:18｜Cofacts 真的假的（社群查核資料）*
-
-https://edh.tw/articles/dQbmDUy?utm_source=FACEBOOK&utm_medium=EDH&utm_campaign=FACEBOOK&fbclid=IwVERTSAWDZm9leHRuA2FlbQIxMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHwSwsvfPPVfcW2N_1yq6hlwGCnr5bnslUl
-
-
----
-### 盤踞一下，大家互相檢查一下，手機拿出來，有沒有做一件事情，就是我們之前有說過，這個LINE的帳號。注意喔，你現在LINE沒有做一件事情，你到12月31號以後，有…
-
-*2026-12-29 00:33｜Cofacts 真的假的（社群查核資料）*
-
-盤踞一下，大家互相檢查一下，手機拿出來，有沒有做一件事情，就是我們之前有說過，這個LINE的帳號。注意喔，你現在LINE沒有做一件事情，你到12月31號以後，有些人會被停用了。LINE那樣也沒辦法用啦，如果那樣子你被叫到刪減，可能沒辦法用了，麻煩了，對喔。要看你說你的連結是不是沒有設定電話號碼，你只有用臉書去綁定或者是設定而已的話，這個要注意。以前你可能叫我們年紀比較大的長輩，你可能叫小孩子，小朋友跟你說，幫阿公、阿嬤弄一下，我也要有一個LINE，那他可能就用一個FB，然後把你用LINE的就直接連接上去。對，沒錯，如果你是用這個Facebook帳號登入，沒有用手機的話呢，就要注意喔。那要怎麼樣做呢？好，我們來看看，欸，這個電話號碼要注意，就是你一定要把它設定好。設定啊？要有，要有這個，要有電話號碼才行喔。你要把那些電話號碼在裡面才行。簡單的步驟來告訴大家，不然，我剛跟你講說，剛剛大家說12月31號你不能用，就是因為你沒有用電話號碼。對，沒錯，這個設定碼，一樣，就是打開這個首頁，首頁之後呢，右上方。右上方齒輪，好齒輪打開來，然後還有什麼？我的帳號點進去。我的帳號點進去，然後有幾個要注意。電話號碼出來了，好，對，這個要輸入電話號碼喔。輸入電話號碼。好，然後呢，還有下面的這個，這個之前我們有講過了吧？對，對，對，歷時，按下出現取消同步才正確。要同步，一定要有一個同步，不然的話會怎樣？12月31號就不能用了。可能就不能用了，你要鎖你的朋友，沒有朋友啦。沒有朋友，這個狀況很嚴重，帳號會停用，好朋友沒有了。然後呢，還有你的一些對話紀錄很重要的全部也找不到了，就麻煩了。所以就幾個小動作，確定好。那為什麼要做這些呢？就是因為詐騙太多了，這種人頭帳號太多了啦，所以呢，我們就記得，那個和家團圓的時候做這件事情，幫長輩把這些全部都設定好，確保帳號的安全。這個禮拜三天連續假日啦，禮拜五、禮拜六、禮拜天，相信返鄉的人應該會很多啦，回去的話關心一下長輩嘛，阿公、阿嬤，看一看。不是要幫你檢查有沒有安全。對，就是安全。

@@ -1,3 +1,15 @@
+### Eight arrested over alcohol thefts
+
+*2026-12-30 15:53*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883393_1_20261230155322.jpg&q=75"></div>
+
+Police say the syndicate stole expensive alcoholic beverages worth around HK$40,000. Photo: RTHK
+
+Police on Wednesday said they had arrested eight people belonging to a syndicate linked to a series of recent shop thefts. Officers said the syndicate was involved in at least nine shoplifting incidents targeting supermarkets across the territory. Police said they stole 85 items of expensive alcoholic beverages worth around HK$40,000. Senior Inspector Choi Kin-wai of the New Territories South Regional Crime Unit explained how the arrests were made. "Following in-depth investigation and analysis, we successfully identified various syndicate members. When three of them attempted to steal from a supermarket in Kwai Chung on Tuesday, officers arrested them at the scene and retrieved five stolen alcoholic beverages worth HK$2,000," he said. “At the same time, we carried out an arrest operation in Tsuen Wan and Kwai Chung, apprehending five other syndicate members.” During the operation, officers also seized equipment used to consume methamphetamine from one of the suspects' hotel rooms. Five men and three women, aged 23 to 65, have been detained on suspicion of offences such as theft, conspiracy to steal, and going equipped for stealing. Police believe the syndicate planned to resell the stolen drinks for profit over the Christmas and New Year holidays, when demand for alcohol peaks.
+
+
+---
 ### 10-year lease of Kai Tak Cruise Terminal awarded
 
 *2026-12-30 13:22*
@@ -623,19 +635,3 @@ Cuba's leader on Monday vowed that there would be no surrender after US warplane
 Cuba's President Miguel Diaz-Canel leads a protest following the US strikes on Cuban military facilities. Photo: Reuters
 
 Cuba's leader on Monday vowed that there would be no surrender after US warplanes bombed a military facility in Havana and US President Donald Trump threatened to "go all the way" in toppling the government. While Trump made clear he wanted Cuba to bend to US will, the impoverished Caribbean island's leadership presented a united front by joining a demonstration outside the US embassy. "Nobody here surrenders, damn it!" President Miguel Diaz-Canel told a crowd, wearing an olive green military uniform. In an unusual sign of the security fears, the Cuban leader was escorted by troops armed with automatic rifles. Trump's nighttime attack on a naval shipyard in the Cuban capital threw the United States into yet another conflict in a year already marked by an assault to seize the leader of Venezuela and a large-scale, ongoing war against Iran. The Republican president, who will face the first consistent checks to his power when Democrats take over Congress next week, said US fighter planes had dropped 32 bombs. Amid a chorus of international concern, Trump justified the attack – while providing scant evidence – by saying the site was a store for drones and torpedoes intended for use against the US. While only one person was injured in the attack, according to officials, the thunderous nighttime raid shook locals already worn down by months of escalating tension with Washington and the steady implosion of the Cuban economy under US pressure. Military personnel could be seen clambering over piles of rubble and concrete slabs in the ruined shipyard. "We felt like the world was collapsing," Amada Rivero Tamayo said. The attack was framed in part by the Trump administration as a one-off effort. And despite his defiant rhetoric, Diaz-Canel underlined that Cuba would "never attack the United States," possibly offering at least a temporary off-ramp to the crisis. But Trump and Secretary of State Marco Rubio, a Cuban-American, also repeated their frequent suggestions of the far more ambitious goal of toppling the communist government – something Washington has wanted to do since Fidel Castro's guerrillas seized power in Cuba seven decades ago. "We may go all the way," Trump told a press conference when asked about why Monday's attack had been limited in scope. The ultimate goal, he said, is to make Cuban officials "do as we say." How that could happen remains uncertain. "None of this is clear because President Trump has not articulated a plan," said Leslie Vinjamuri, a professor in the politics and international studies at SOAS University of London. Analysts say Trump's hope is to emulate last January's operation in Venezuela, where commandos snatched then-president Nicolas Maduro, who was replaced by the US-friendly Delcy Rodriguez. However, no comparable Cuban figure has emerged so far to head any new pro-US government and the island's leadership is steeped in decades of anti-US resistance ideology. Trump said that Rubio was holding meetings or phone calls "today and tomorrow and with the top people in Cuba." But Trump also warned that talks with Cuban officials would only last "a short period." Cuban Foreign Minister Bruno Rodriguez, meanwhile, "categorically" denied that any talks were taking place. The foreign ministry announced it was breaking off diplomatic ties with the US. Diaz-Canel and Raul Castro Ruz, the brother of Fidel Castro, "will remain here. They will fight here and if necessary will die here," Rodriguez said. (AFP)
-
-
----
-### Cuba cuts ties with US; Trump seeks to justify strike
-
-*2026-12-28 23:13*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883174_1_20261228231359.jpg&q=75"></div>
-
-Cuban Foreign Minister Bruno Rodriguez says his country is severing ties with the US. Photo: AFP
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883174_2_20261228231359.jpg&q=75"></div>
-
-US President Donald Trump says Cuba was being used a base by "foreign powers". Photo: Reuters
-
-Cuba announced on Monday that it was breaking off diplomatic ties with the United States after a US strike on a military facility in Havana, which Cuba said injured one person. "On behalf of the government of the Republic of Cuba, I declare diplomatic relations with the United States of America to be severed," Foreign Minister Bruno Rodriguez told a press conference in Havana. He also rejected claims by the Trump administration that the naval shipyard in Havana attacked by US jets housed offensive weapons. "Cuba has neither acquired nor developed offensive weapons to attack US territory, and it will not do so in the future." At a press conference from his Mar-a-Lago resort in Florida, US President Donald Trump sought to justify the attack, alleging Cuba was being used a base by "foreign powers". "They've allowed their territory to be used as a base for espionage and other menacing activities by foreign powers against America," Trump said. He also warned Havana against any retaliation. (AFP, additional reporting by Reuters)

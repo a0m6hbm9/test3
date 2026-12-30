@@ -86,7 +86,7 @@
 
 辯方又提到，反而被告及後向署方申請更改供應商至「東娃」，而「東娃」則為新界區的中標者。假如被告一開始填寫「東娃」為供應商，亦同樣可中標，並無原因虛構「樂百氏」作供應商，而控方亦確認「東娃」的水安全可飲用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F01%2F260113-19.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F01%2F260113-19.png&q=1"></div>
 
 辯方強調被告已後悔，真心悔改，現已被還押 16 個月，假如他存心瞞騙政府，便不會在飲用水包裝上使用「觀音山」字眼，他當時打算履行合約。
 

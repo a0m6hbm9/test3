@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T07:34:28+00:00</updated>
+  <updated>2026-12-30T08:32:08+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -14,10 +14,10 @@
     <id>https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo</id>
     <title>Trump says US talking to Cuba 'on daily basis' after strikes</title>
     <updated>2026-12-30T07:34:28+00:00</updated>
-    <content type="html"><![CDATA[<p>Trump says Marco Rubio is having "extremely good talks" with Cuban figures, but warns Washington's patience is not unlimited.
+    <content type="html"><![CDATA[<p>The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in "violation of international law".
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"/>
-    <summary>Trump says Marco Rubio is having "extremely good talks" with Cuban figures, but warns Washington's patience is not unlimited.</summary>
+    <summary>The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in "violation of international law".</summary>
     <published>2026-12-30T07:34:28+00:00</published>
   </entry>
   <entry>
@@ -82,13 +82,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1dd4z990keo</id>
-    <title>'Giant of Northern Soul' DJ Russ Winstanley dies</title>
-    <updated>2026-12-29T22:12:18+00:00</updated>
+    <title>'Giant of Northern Soul' Russ Winstanley dies</title>
+    <updated>2026-12-30T08:32:08+00:00</updated>
     <content type="html"><![CDATA[<p>Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm1dd4z990keo"/>
     <summary>Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.</summary>
-    <published>2026-12-29T22:12:18+00:00</published>
+    <published>2026-12-30T08:32:08+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cry88nx8y7nqo</id>
@@ -141,6 +141,16 @@
     <published>2026-12-30T06:10:02+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6p99y8k31xgo</id>
+    <title>Why US strike on Cuba won't play out like its attack on Venezuela</title>
+    <updated>2026-12-29T18:35:25+00:00</updated>
+    <content type="html"><![CDATA[<p>The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6p99y8k31xgo"/>
+    <summary>The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.</summary>
+    <published>2026-12-29T18:35:25+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckg55yr1yv29o</id>
     <title>US strike on Havana in maps and images</title>
     <updated>2026-12-29T13:34:52+00:00</updated>
@@ -159,16 +169,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cwj33e3vxmglo"/>
     <summary>While some Americans have welcomed the military action, others worry about the potential for involvement in another conflict.</summary>
     <published>2026-12-29T15:03:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6p99y8k31xgo</id>
-    <title>Why US strike on Cuba won't play out like its attack on Venezuela</title>
-    <updated>2026-12-29T18:35:25+00:00</updated>
-    <content type="html"><![CDATA[<p>The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6p99y8k31xgo"/>
-    <summary>The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.</summary>
-    <published>2026-12-29T18:35:25+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>
@@ -191,14 +191,14 @@
     <published>2026-12-30T06:05:25+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o</id>
-    <title>'She's world class' - Beau Greaves' historic run is just the start for darts world's new star</title>
-    <updated>2026-12-29T22:21:16+00:00</updated>
-    <content type="html"><![CDATA[<p>If you hadn't heard of Beau Greaves, recent weeks will have been quite an education. BBC Sport looks at her career so far.
+    <id>https://www.bbc.co.uk/news/articles/cmge3p7j7x7go</id>
+    <title>How a horrific accident gave a Hollywood stuntwoman a new purpose</title>
+    <updated>2026-12-30T05:15:56+00:00</updated>
+    <content type="html"><![CDATA[<p>Olivia Jackson says she has come to terms with her life-changing injuries.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o"/>
-    <summary>If you hadn't heard of Beau Greaves, recent weeks will have been quite an education. BBC Sport looks at her career so far.</summary>
-    <published>2026-12-29T22:21:16+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmge3p7j7x7go"/>
+    <summary>Olivia Jackson says she has come to terms with her life-changing injuries.</summary>
+    <published>2026-12-30T05:15:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
@@ -302,7 +302,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo</id>
-    <title>Leeds fans dream of Europe after Hull hammering lifts them to fourth</title>
+    <title>Leeds fans dreaming of Europe after hammering Hull to reach top four</title>
     <updated>2026-12-29T23:12:26+00:00</updated>
     <content type="html"><![CDATA[<p>Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.
 </p>]]></content>

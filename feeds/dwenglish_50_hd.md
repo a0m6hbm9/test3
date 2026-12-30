@@ -1,3 +1,23 @@
+### India, Bangladesh spar over Hasina's bid to return
+
+*2026-12-30 07:42*
+
+Exiled Bangladeshi Prime MInister Sheikh Hasina's attempt to return to Dhaka has further strained tensions between India and Bangladesh.
+
+標籤：News
+
+
+---
+### How a new generation of birdwatchers is helping science
+
+*2026-12-30 07:38*
+
+Birdwatching has shed its old-fashioned image and is booming among young people, fueled by social media. The sightings they log are giving scientists valuable data to help protect birds.
+
+標籤：Climate
+
+
+---
 ### Leverkusen collapse kills eight as police investigate blast
 
 *2026-12-30 07:18*
@@ -178,16 +198,6 @@ Rescuers are searching for several missing after an an apartment building in Lev
 
 
 ---
-### US: Powerful storm kills several people on East Coast
-
-*2026-12-29 03:53*
-
-More than 1,750 flights were canceled and nearly 700,000 homes and businesses were left without power as a powerful storm engulfed the US East Coast.
-
-標籤：News
-
-
----
 ### Why Cuba's economy is collapsing
 
 *2026-12-28 16:33*
@@ -208,7 +218,7 @@ Donald Trump's airstrikes on Cuba have drawn international condemnation and thre
 
 
 ---
-### Beau Greaves: History-making darts player aiming for world title
+### Beau Greaves: History-making darts player breaks through on big stage
 
 *2026-12-28 11:04*
 
@@ -483,15 +493,5 @@ Ukraine says its latest attacks have fully cut transport links between Russia an
 *2026-12-20 08:07*
 
 Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.
-
-標籤：World
-
-
----
-### Christmas in Ukraine: Bombarded by Russia and hoping for a miracle
-
-*2026-12-19 20:47*
-
-In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others.
 
 標籤：World

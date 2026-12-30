@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-30T07:32:23+00:00</updated>
+  <updated>2026-12-30T08:10:18+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,63 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/mazzy-star-founding-member-suki-ewers-dies-aged-66/107546166</id>
+    <title>Mazzy Star founding member Suki Ewers dies aged 66</title>
+    <updated>2026-12-30T08:10:18+00:00</updated>
+    <author>
+      <name>Tessa Flemming</name>
+    </author>
+    <content type="html"><![CDATA[<p>As the band's keyboardist, guitarist, and bassist, Suki Ewers played the acoustic riff in the group's hit single Fade Into You.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/mazzy-star-founding-member-suki-ewers-dies-aged-66/107546166"/>
+    <summary>As the band's keyboardist, guitarist, and bassist, Suki Ewers played the acoustic riff in the group's hit single Fade Into You.</summary>
+    <category term="Music"/>
+    <category term="Arts, Culture and Entertainment"/>
+    <category term="Bands and Artists"/>
+    <category term="Popular Culture"/>
+    <published>2026-12-30T08:10:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/quick-hits-australia-new-zealand-boxing-day-test-day-five/107544650</id>
+    <title>Quick hits: Inglis inspiration, a Smudge ovation and too much precipitation</title>
+    <updated>2026-12-30T07:57:22+00:00</updated>
+    <author>
+      <name>Henry Hanson and Andrew McGarry</name>
+    </author>
+    <content type="html"><![CDATA[<p>Steve Smith is celebrated and Josh Inglis sets up a thrilling finale before rain ruins everything on day five at the MCG. Here are the quick hits from the Boxing Day Test.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/quick-hits-australia-new-zealand-boxing-day-test-day-five/107544650"/>
+    <summary>Steve Smith is celebrated and Josh Inglis sets up a thrilling finale before rain ruins everything on day five at the MCG. Here are the quick hits from the Boxing Day Test.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-30T07:57:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/vic-port-phillip-jet-ski-restrictions-altona-pier-deaths/107544706</id>
+    <title>Victoria will review its jet ski rules after two deaths. So what are they?</title>
+    <updated>2026-12-30T07:39:04+00:00</updated>
+    <author>
+      <name>Kate Ashton, Rachel Carbonell, and Costa Haritos</name>
+    </author>
+    <content type="html"><![CDATA[<p>Victoria already has dozens of swimming-only zones along popular beach areas within Port Phillip Bay, including one to the east of Altona Pier close to where the fatal incident occurred.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/vic-port-phillip-jet-ski-restrictions-altona-pier-deaths/107544706"/>
+    <summary>Victoria already has dozens of swimming-only zones along popular beach areas within Port Phillip Bay, including one to the east of Altona Pier close to where the fatal incident occurred.</summary>
+    <category term="Accidents and Emergency Incidents"/>
+    <published>2026-12-30T07:39:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/sa-man-charged-with-possessing-explosive-device-attempt-arson/107545652</id>
+    <title>Adelaide man charged with explosive and attempted arson offences</title>
+    <updated>2026-12-30T07:36:07+00:00</updated>
+    <content type="html"><![CDATA[<p>An Adelaide vet has been refused bail after he was charged with offences including possessing supplies or taking steps to manufacture an explosive and being unlawfully on premises at the edge of the city's CBD.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/sa-man-charged-with-possessing-explosive-device-attempt-arson/107545652"/>
+    <summary>An Adelaide vet has been refused bail after he was charged with offences including possessing supplies or taking steps to manufacture an explosive and being unlawfully on premises at the edge of the city's CBD.</summary>
+    <category term="Courts"/>
+    <published>2026-12-30T07:36:07+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/australia-new-zealand-boxing-day-test-day-five-analysis/107545452</id>
     <title>Denied the epic finish, Australia and NZ leave MCG with contrasting emotions</title>
@@ -314,66 +371,5 @@
     <category term="Rural and Remote Communities"/>
     <category term="Livestock Farming"/>
     <published>2026-12-30T01:02:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/hawks-players-gather-at-club-after-jarman-impey-death/107544702</id>
-    <title>'This will never feel real': Hawks players lead tributes for Jarman Impey</title>
-    <updated>2026-12-29T23:47:16+00:00</updated>
-    <content type="html"><![CDATA[<p>Tributes from heartbroken teammates of Jarman Impey have been posted to social media in the wake of the AFL star's tragic death.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/hawks-players-gather-at-club-after-jarman-impey-death/107544702"/>
-    <summary>Tributes from heartbroken teammates of Jarman Impey have been posted to social media in the wake of the AFL star's tragic death.</summary>
-    <category term="Sport"/>
-    <category term="AFL"/>
-    <category term="Australian Rules Football"/>
-    <published>2026-12-29T23:47:16+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/ai-drones-used-to-conserve-murujuga-rock-art/107523940</id>
-    <title>Ancient rock art rediscovered with help of AI-equipped drones</title>
-    <updated>2026-12-29T23:35:46+00:00</updated>
-    <author>
-      <name>Beth Mackiewicz</name>
-    </author>
-    <content type="html"><![CDATA[<p>Traditional owners are using the technology to survey and protect rock art dating back 50,000 years that is inaccessible by foot.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/ai-drones-used-to-conserve-murujuga-rock-art/107523940"/>
-    <summary>Traditional owners are using the technology to survey and protect rock art dating back 50,000 years that is inaccessible by foot.</summary>
-    <category term="Indigenous Culture"/>
-    <category term="AI"/>
-    <category term="Archaeology"/>
-    <category term="Art"/>
-    <published>2026-12-29T23:35:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/iphone-users-on-grazia-website-exposed-to-cyber-attack/107542716</id>
-    <title>Sophisticated hacking tool found on Grazia website</title>
-    <updated>2026-12-29T22:33:11+00:00</updated>
-    <author>
-      <name>Lin Lin</name>
-    </author>
-    <content type="html"><![CDATA[<p>By simply visiting fashion magazine website Grazia, iPhone users with old software may have unwittingly exposed themselves to malicious code allowing hackers to steal their private information.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/iphone-users-on-grazia-website-exposed-to-cyber-attack/107542716"/>
-    <summary>By simply visiting fashion magazine website Grazia, iPhone users with old software may have unwittingly exposed themselves to malicious code allowing hackers to steal their private information.</summary>
-    <category term="Cyber Security"/>
-    <category term="Data Privacy"/>
-    <category term="Businesses"/>
-    <published>2026-12-29T22:33:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/australia-vs-new-zealand-boxing-day-test-live-updates-day-five/107543468</id>
-    <title>Boxing Day Test ends in a draw as rain washes out thrilling finale</title>
-    <updated>2026-12-29T22:31:36+00:00</updated>
-    <author>
-      <name>Andrew McGarry and Henry Hanson</name>
-    </author>
-    <content type="html"><![CDATA[<p>New Zealand will head to the New Years Test in Sydney 1-0 up, with rain forcing a draw on day five at the MCG.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/australia-vs-new-zealand-boxing-day-test-live-updates-day-five/107543468"/>
-    <summary>New Zealand will head to the New Years Test in Sydney 1-0 up, with rain forcing a draw on day five at the MCG.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-29T22:31:36+00:00</published>
   </entry>
 </feed>

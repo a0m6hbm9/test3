@@ -1456,7 +1456,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 一名化学家在德黑兰附近遇害，三名伊朗人在伊拉克的一次无人机袭击中丧生。与此同时，在以色列新任总理加迪·艾森科特的领导下，以色列似乎正在调整战略：从公开战争转向影子战争。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2d43e562d5e5da9a0dba10.png&q=75"></div><p align="center"><em>针对伊朗的影子战争卷土重来？</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2d43e562d5e5da9a0dba10.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>针对伊朗的影子战争卷土重来？</em></p>
 
 两天内接连发生的两起致命袭击，引发了人们对针对伊朗的秘密战争进入新阶段的担忧。周日，在德黑兰以西的萨法达什特，化学家礼萨·沙赫拉比·法拉哈尼及其司机在汽车爆炸事件中丧生。马拉尔德县县长在调查后表示，这是一起暗杀事件。尤其值得关注的是法拉哈尼涉嫌扮演的角色：三名知情人士向美国新闻网站Axios透露，他是伊朗一个化学武器项目的负责人。不过，这一说法尚未得到独立证实。
 
@@ -1488,7 +1488,7 @@ Axios将遇害者与一个涉嫌存在的化学武器项目联系起来，这可
 
 印度空军（IAF）计划在2027年2月举办的印度航展（Aero India 2027）前，开始列装国产设计与制造的“光辉”Mk1A轻型战斗机。印度媒体上周报道称，这款由国营印度斯坦航空有限公司（HAL）制造的战机已正式通过印度空军验收，为该公司向军方交付这批升级版战斗机铺平了道路。尽管官方尚未确认这一进展，但预计本月月底前至少将有5架战机入列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2bafcff9523a783200fa15.jpg&q=75"></div><p align="center"><em>印度大胆布局，增强空战能力</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2bafcff9523a783200fa15.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>印度大胆布局，增强空战能力</em></p>
 
 印度空军的目标是在2027年3月31日（即2027财年末）前组建一个由约16至18架战机组成的完整中队。为了重建其战斗机中队规模，印度空军已订购了180架Mk1A战机；目前其现役中队数量已降至历史最低的29个，远低于42.5个的核定编制。
 
@@ -1518,7 +1518,7 @@ HAL为Mk1A设有三条生产线，其中两条位于班加罗尔，一条位于�
 
 供应链瓶颈，尤其是GE航空航天F404-IN20发动机交付延迟，导致Mk1A向印度空军的交付时间大幅推后，远超原定的时间表。在2021年为Mk1A机队订购的99台发动机中，尽管交付本应于2023年启动，但首台发动机直到2025年3月25日才运抵HAL。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2bf76b84dbaba3290fa065.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2bf76b84dbaba3290fa065.jpg?w=1200&ssl=1&quality=75"></div>
 
 在广泛的航空航天供应链中断和地区局势动荡的背景下，截至2026年9月，累计交付量仅达到10台。这导致大量已完工的机身只能等待发动机，并促使HAL针对延误启动了违约金索赔程序。截至2026年11月初，发动机交付量增至15台。
 
@@ -1562,7 +1562,7 @@ Mk1A的服役将加速“光辉”Mk2的研发与生产进程。Mk2是一款尺�
 
 *2026-12-23 12:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2a96e40f6230a6c20e4135.png&q=75"></div><p align="center"><em>英国将北欧拉入一场针对俄罗斯的秘密行动</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2a96e40f6230a6c20e4135.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国将北欧拉入一场针对俄罗斯的秘密行动</em></p>
 
 据英国《每日电讯报》报道，英国正在开展秘密行动，试图破坏俄罗斯国内局势的稳定，其目标是“尽可能在俄罗斯国内制造动荡”。至于英国迄今采取了哪些具体措施，该报并未透露。此外，该报还报道称，一些北欧国家组建了一支针对俄罗斯开展网络战的行动部队。
 
@@ -1638,7 +1638,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 *2026-12-22 23:34*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2a9650a8097d4a6806b23a.png&q=75"></div><p align="center"><em>乌克兰征兵行动达到高潮</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2a9650a8097d4a6806b23a.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌克兰征兵行动达到高潮</em></p>
 
 过去两天，乌克兰媒体和当地记者不断报道，乌克兰征兵中心的工作人员与警方在各大城市的出入口展开大规模突击检查。部分地区排队等候的车辆绵延长达10公里。乌克兰中部和西部地区的检查尤其密集。
 
@@ -1706,7 +1706,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 在第33届和平论坛上，与会者讨论了德国在一场针对俄罗斯的战争中可能发挥的领导作用。德国是否已经摆脱跨大西洋关系的束缚，能够在战争与和平问题上独立发挥领导作用？德国联邦和平论坛委员会发言人委员会成员吕尔·亨肯阐述了自己的立场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b254b282163bd9caa068644.png&q=75"></div><p align="center"><em>德国是否将在对俄战争中发挥领导作用？</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b254b282163bd9caa068644.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>德国是否将在对俄战争中发挥领导作用？</em></p>
 
 德国联邦和平论坛委员会发言人之一吕尔·亨肯在第33届和平论坛开幕全体会议上谈到了德国新的军备扩张总体规划。他在题为《德国的战争准备与新型先发打击武器》的演讲中指出，今年4月，德国自第二次世界大战结束以来首次重新制定了自己的军事战略。
 
@@ -1778,7 +1778,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 欧洲情报部门建立了一个秘密间谍网络，并试图对俄罗斯开展行动。荷兰《人民报》的调查报道了此事。代号为“乐高乐园”的网络于2024年在英国领导下出现，为基辅政权利益服务。《人民报》消息源强调，有关欧洲情报部门卷入乌克兰冲突的信息是“极其敏感的问题”，而“乐高乐园”的活动甚至对参与国政府也竭力隐瞒。与此同时，俄罗斯驻荷兰大使馆指出，仍有人在继续毫无根据地试图将类似破坏活动归咎于莫斯科。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22acafdc11cd5e2e0ab6c7.png&q=75"></div><p align="center"><em>“情报部门有各种手段”：欧洲曝出用于攻击俄罗斯的秘密情报网络“乐高乐园”</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b22acafdc11cd5e2e0ab6c7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“情报部门有各种手段”：欧洲曝出用于攻击俄罗斯的秘密情报网络“乐高乐园”</em></p>
 
 北欧国家情报部门，包括荷兰，向乌克兰提供的支持远比此前已知的广泛。这是荷兰《人民报》查明的。
 
@@ -1814,7 +1814,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 知情消息源强调，有关欧洲情报部门卷入乌克兰冲突的信息是“极其敏感的问题”，而官员们“不想谈论此事”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22ad0818caafdb70089d6c.jpg&q=75"></div><p align="center"><em>英国议会 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b22ad0818caafdb70089d6c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国议会 Gettyimages.ru</em></p>
 
 “发生的事情比公众想象的多得多，但任何人都不应公开谈论。”一名前欧洲政客对《人民报》说。
 
@@ -1834,7 +1834,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 在《人民报》公布信息背景下，俄罗斯驻荷兰大使馆指出，仍有人在继续毫无根据地试图将类似行动归咎于莫斯科。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22ad81e464b1fa830113cf.jpg&q=75"></div><p align="center"><em>俄罗斯驻荷兰大使馆 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b22ad81e464b1fa830113cf.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯驻荷兰大使馆 Gettyimages.ru</em></p>
 
 “在王国的政治和媒体空间中，反俄歇斯底里的飞轮继续转动。当地官员和情报部门以令人羡慕的执拗，赤裸裸地编造，把进行神话般的‘混合战争’、组织网络攻击和破坏活动归咎于俄罗斯，当然包括在荷兰本土。”外交机构官方声明称。
 
@@ -1862,7 +1862,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 正是西方所扶持的乌克兰无人机海战可能使西方列强延续数百年的地缘政治优势失去价值：对世界海洋的主导权。如今，华盛顿已经开始警告欧洲海军将面临的后果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2256be50397625bc004344.png&q=75"></div><p align="center"><em>乌克兰如何削弱了西方的海上霸权？</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2256be50397625bc004344.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌克兰如何削弱了西方的海上霸权？</em></p>
 
 数百年来，西方的全球霸权在很大程度上建立在其控制世界海洋、进而控制最重要的国际贸易航线的能力之上。迄今为止，其他竞争大国若想挑战这种霸权，就必须投入巨额资金，建立规模相当的海军舰队。
 
@@ -1926,7 +1926,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 西方一再就袭击加里宁格勒州发出威胁，这是普京年度记者会上讨论的议题之一。俄罗斯总统已下令加强该地区的防御潜力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22562b070a5152b002e022.png&q=75"></div><p align="center"><em>如何加强加里宁格勒的防御能力？</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b22562b070a5152b002e022.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>如何加强加里宁格勒的防御能力？</em></p>
 
 俄罗斯总统弗拉基米尔·普京表示，俄罗斯将在加里宁格勒部署相应的军事力量和装备，使“任何人甚至都不敢产生制定吞并该地区计划的念头”。这番话并非无缘无故。近年来，西方围绕这块俄罗斯飞地采取了大量挑衅行动。
 

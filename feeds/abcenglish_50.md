@@ -1,3 +1,43 @@
+### Mazzy Star founding member Suki Ewers dies aged 66
+
+*2026-12-30 08:10｜Tessa Flemming*
+
+As the band's keyboardist, guitarist, and bassist, Suki Ewers played the acoustic riff in the group's hit single Fade Into You.
+
+標籤：Music、Arts, Culture and Entertainment、Bands and Artists、Popular Culture
+
+
+---
+### Quick hits: Inglis inspiration, a Smudge ovation and too much precipitation
+
+*2026-12-30 07:57｜Henry Hanson and Andrew McGarry*
+
+Steve Smith is celebrated and Josh Inglis sets up a thrilling finale before rain ruins everything on day five at the MCG. Here are the quick hits from the Boxing Day Test.
+
+標籤：Cricket、Sport
+
+
+---
+### Victoria will review its jet ski rules after two deaths. So what are they?
+
+*2026-12-30 07:39｜Kate Ashton, Rachel Carbonell, and Costa Haritos*
+
+Victoria already has dozens of swimming-only zones along popular beach areas within Port Phillip Bay, including one to the east of Altona Pier close to where the fatal incident occurred.
+
+標籤：Accidents and Emergency Incidents
+
+
+---
+### Adelaide man charged with explosive and attempted arson offences
+
+*2026-12-30 07:36*
+
+An Adelaide vet has been refused bail after he was charged with offences including possessing supplies or taking steps to manufacture an explosive and being unlawfully on premises at the edge of the city's CBD.
+
+標籤：Courts
+
+
+---
 ### Denied the epic finish, Australia and NZ leave MCG with contrasting emotions
 
 *2026-12-30 07:32｜Dean Bilton*
@@ -205,43 +245,3 @@ Holmes was convicted in 2022 of defrauding investors with false claims of what h
 Central Queensland rider Amelia Baker will be leading Team Australia in the largest international women's bronc riding event on New Year's Eve.
 
 標籤：Regional Communities、Rural and Remote Communities、Livestock Farming
-
-
----
-### 'This will never feel real': Hawks players lead tributes for Jarman Impey
-
-*2026-12-29 23:47*
-
-Tributes from heartbroken teammates of Jarman Impey have been posted to social media in the wake of the AFL star's tragic death.
-
-標籤：Sport、AFL、Australian Rules Football
-
-
----
-### Ancient rock art rediscovered with help of AI-equipped drones
-
-*2026-12-29 23:35｜Beth Mackiewicz*
-
-Traditional owners are using the technology to survey and protect rock art dating back 50,000 years that is inaccessible by foot.
-
-標籤：Indigenous Culture、AI、Archaeology、Art
-
-
----
-### Sophisticated hacking tool found on Grazia website
-
-*2026-12-29 22:33｜Lin Lin*
-
-By simply visiting fashion magazine website Grazia, iPhone users with old software may have unwittingly exposed themselves to malicious code allowing hackers to steal their private information.
-
-標籤：Cyber Security、Data Privacy、Businesses
-
-
----
-### Boxing Day Test ends in a draw as rain washes out thrilling finale
-
-*2026-12-29 22:31｜Andrew McGarry and Henry Hanson*
-
-New Zealand will head to the New Years Test in Sydney 1-0 up, with rain forcing a draw on day five at the MCG.
-
-標籤：Cricket、Sport

@@ -106,7 +106,7 @@
 
 古巴常駐聯合國代表埃內斯托·索韋龍·古斯曼（Ernesto Soberón Guzmán）周二在聯合國會議上回應時，形容古巴是一個「與美國為鄰、愛好和平的小國，對美國或任何其他國家都不構成任何形式的威脅」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F91d4%2Flive%2F40bd9e70-03fb-11f2-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>古巴哈瓦那地圖，標示哈瓦那港，以及位於市中心的古巴國會大廈與中央火車站。附圖則顯示了哈瓦那在古巴西北海岸的地理位置。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5df6/live/15ecde60-0426-11f2-b462-6bbda1ac84cb.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴哈瓦那地圖，標示哈瓦那港，以及位於市中心的古巴國會大廈與中央火車站，附圖則顯示了哈瓦那在古巴西北海岸的地理位置</em></p>
 
 他表示，古巴「譴責並反對」美國「完全非法」、無端發動的軍事侵略，並指有關行動「極其嚴重地違反國際法」。
 

@@ -1,8 +1,16 @@
+### SBS 晚間新聞 (2026 年 12 月 30 日)
+
+*2026-12-30 18:30*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 澳洲潮差最大達12米 專家提醒海邊活動慎防潮漲
 
 *2026-12-30 17:27*
 
-澳洲在聖誕新年假期正值夏季，不少人都會趁假期到海邊活動。前香港天文台李偉才博士提醒，出發到海邊活動前，最好先查閱當地潮汐表，了解漲潮及退潮時間，以免發生意外，保障水上安全。 #sbsaudiopodcast #sbscantonese #cantonese
+澳洲在聖誕新年假期正值夏季，不少人趁假期到海邊活動。前香港天文台李偉才博士提醒，出發到海邊活動前，最好先查閱當地潮汐表，了解漲潮及退潮時間，以免發生意外，保障水上安全。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -787,11 +795,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-17 11:11*
 
 2026 年 12 月 17 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### Woolworths網購服務恐停運至明年 中東資金入股Santos引發能源安全爭議
-
-*2026-12-17 10:31*
-
-Woolworths 上周遭網絡攻擊後，網購及送貨服務預計延至 2027 年才能恢復。另外，由沙特持有的美國公司躍升為澳洲能源巨頭 Santos 最大單一股東，引發市場對國家能源安全的擔憂。 #sbsaudiopodcast #sbscantonese #cantonese

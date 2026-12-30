@@ -1,8 +1,52 @@
+### 台東福鹿茶區受惠暖冬　睽違3年「冬片仔」上市
+
+*2026-12-30 14:05｜王于郡*
+
+台東福鹿茶區受惠暖冬 睽違3年「冬片仔」上市 【王于郡／南投四縣腔】這幾天鹿野鄉茶農相當忙碌，已經3年未出現的「冬片仔」，受到暖冬影響再度現身，茶農開心採收。 台東縣鹿野地區農會推廣部主任李珠連表示，一般茶園每年約可採收4至5次茶葉，立冬前後採收者稱為「冬茶」，之後會因低溫茶芽停止生長。這時如因暖冬加上適當降雨或灌溉，...
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-30-555525839a85296e013ed397d5d31aab.webp?w=1200&ssl=1&quality=75"></div>
+
+【王于郡／南投四縣腔】這幾天鹿野鄉茶農相當忙碌，已經3年未出現的「冬片仔」，受到暖冬影響再度現身，茶農開心採收。
+
+台東縣鹿野地區農會推廣部主任李珠連表示，一般茶園每年約可採收4至5次茶葉，立冬前後採收者稱為「冬茶」，之後會因低溫茶芽停止生長。這時如因暖冬加上適當降雨或灌溉，茶樹會以為春天已到，開始生長，在冬茶採收後再度長出的嫩芽便稱為「冬片仔」。
+
+台東縣鹿野福鹿茶區位於低海拔，今年冬茶採收後，因遇到暖冬，3年未出現的「冬片仔」驚喜現身。由於上市時間在春節前，冬片茶被茶農視為「老天爺的紅包」。（中央社）
+
+農業部今天（30日）指出，茶葉為台灣重要經濟作物，產區分布全台各地，茶農在生產過程中可能受到颱風、豪雨、焚風、寒流及旱災等天然災害影響，造成茶葉損失。為強化茶農風險保障，明年起開辦茶葉保險，以全國為承保地區。保險期間為每年1月1日至12月31日，每公頃最高可獲得10萬元。
+
+另外，為減輕茶農保費負擔，農業部提供茶葉保險費補助50%，而部分縣市政府也有加碼補助。
+
+農業部近年持續推動農業保險，依不同農產品特性及農民需求開發農作、漁畜等保險商品，新增茶葉保險後，品項增至30種，協助農民降低天然災害造成的損失。（中央社）
+
+115年文化幣發放倒數最後2天，文化部長李遠表示，除了呼籲尚未領用的青少年及兒童趕快領取之外，116年起也將加發「文化平權」文化幣1200點，預估有6.6萬人可以領用。
+
+李遠表示，作為文化部長，他認為文化部最重要的政策之一是文化平權，文化幣發放從112年開始的18歲到21歲「成年禮金」，4年期間成長到發放13至22歲，「青少年總共有10年的時間可以領取文化幣，改變的可以說是一整個世代對於文化興趣及消費的建立。」（中央社）
+
+這幾日鹿野鄉个茶農十分無閒，既經有3年無出現个「冬片仔」，受著暖冬影響過來出產了，茶農摘到當歡喜。
+
+台東縣鹿野地區農會推廣部主任李珠連表示，一般个茶園逐年大約做得摘4到5擺茶米，立冬前後摘个安到「冬茶」，過後茶芯會因為低溫毋會過綻。這時係講因為暖冬過加上適當个降雨抑淋水，茶樹會恅著春天到了，開始來生長，在冬茶採收後過來綻个嫩芽就安到「冬片仔」。
+
+台東縣鹿野福鹿茶區海拔較低，今年冬茶採收過後，因為堵著暖冬，有3年無出現个「冬片仔」驚喜綻筍。因爭上市時間在春節前，冬片茶分茶農看做「天公伯發个紅包」。
+
+農業部今晡日指出，茶米係台灣重要个經濟作物，產區分布全台各地，茶農在生產過程中可能受著風搓、豪雨、燒風、寒流還有天旱這兜天然災害影響，造成茶米个損失。為著強化茶農風險保障，明年起勢開辦茶米保險，全國都係承保地區。保險期間係逐年1月1號到12月31號，每一公頃最高做得補助10萬個銀。
+
+另外，為著減輕茶農保費負擔，農業部提供茶米保險費補助百分之50，部分縣市政府也有加碼補助。
+
+農業部這幾年持續推動農業保險，照無共農產品特性摎農民需求開發農作、漁業、畜牧這兜保險商品，新增加茶米保險過後，品項來到了30種，這會協助農民降低天然災害造成个損失。
+
+115年文化幣發放伸2日，文化部長李遠表示，除忒呼籲吂有去領用个青少年摎兒童遽遽去領取之外，116年開始也會加發「文化平權」文化幣1200點，預估有6.6萬儕人做得領用。
+
+李遠表示，以文化部長來講，佢認為文化部最重要个政策之一係文化平權，文化幣發放對112年開始个18歲到21歲「成年禮金」，4年期間成長到發放13到22歲，「青少年總共有10年个時間做得領取文化幣，改變个做得講係歸個世代對文化興趣摎消費个建立。」
+
+標籤：文化幣、茶葉、農業部、鹿野
+
+
+---
 ### 胡瓜挑戰割稻遭農民輾壓　出海遇大浪胡釋安暈船癱軟
 
 *2026-12-30 13:31｜蔡依璇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-30-file-1798608667.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-30-file-1798608667.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】客庄實境節目《 胡來旅行社 》本週前往花蓮富里農田體驗割稻，向來活力十足的瓜哥（胡瓜）一到現場就向農民下戰帖，邀約比賽割稻速度，沒想到農民個個身手俐落，揮舞鐮刀的速度快得驚人，讓瓜哥看傻眼，趕緊喊停改口：「比賽兩分鐘就好！」還笑稱農民簡直「比蝗蟲還厲害」。不過，身為農家子弟的他仍不服輸，自信表示：「開什麼玩笑，我也是種田出身！」
 
@@ -14,7 +58,7 @@
 
 經歷一番風浪後，大家終於幸運發現大批鯨豚現身海面，甚至還看見鯨豚媽媽帶著小孩一同出海，讓所有人又驚又喜。小禎也分享，這趟旅程有時甚至忘了自己是在帶團，更像是和家人一起出遊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-30-file-1798602669.webp&q=75"></div><p align="center"><em>《胡來旅行社》最新一集前往花蓮富里學習割稻。客台提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-30-file-1798602669.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>《胡來旅行社》最新一集前往花蓮富里學習割稻。客台提供</em></p>
 
 客家電視台表示，《胡來旅行社》以旅遊為主軸，除了規劃特色行程，也希望協助旅人完成願望清單，由胡瓜、小禎、安安帶領大家一步一腳印探訪花蓮景點，創造出獨一無二的回憶。節目每集邀請不同重量級特派員擔任小幫手，包括Emma、李佩甄、曹佑寧、歐漢聲、JR紀言愷、阿Ken及婁峻碩等，盼帶動花蓮觀光。
 
@@ -28,15 +72,15 @@
 
 *2026-12-30 13:30｜廖文琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-30-2026120-2027.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-30-2026120-2027.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】為紀念「台灣民謠之父」 鄧雨賢 120歲冥誕，灣聲樂團將於2027年1月1日在 台北 國家音樂廳舉辦「台灣的聲音新年音樂會」，由指揮家莊東杰執棒，並特別推出「音樂家回家」企劃，邀集多位活躍於國際樂壇的台灣音樂家同台獻藝，除演繹融合客家元素的作品及改編自鄧雨賢經典作品的〈四月雨〉雙協奏曲，壓軸更集結7位跨世代作曲家共創〈永遠的春風〉。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-29-1-1.webp&q=75"></div><p align="center"><em>爆紅香氛變元旦禮！鄭朝方首迎升旗 2027份竹縣限量禮6:20開搶</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F04%2F2026-04-01-1-5.webp&q=75"></div><p align="center"><em>楊國鑫專欄／鍾肇政以文學守護音樂記憶 長年推鄧雨賢紀念活動</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/04/2026-04-01-1-5.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>楊國鑫專欄／鍾肇政以文學守護音樂記憶 長年推鄧雨賢紀念活動</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-30-file-1798594435.webp&q=75"></div><p align="center"><em>元旦在台北國家音樂廳登場的「台灣的聲音新年音樂會」，將演繹融合客家元素、改編鄧雨賢經典作品的〈四月雨〉雙協奏曲，及集結7位跨世代作曲家共創〈永遠的春風〉曲目。灣聲樂團提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-30-file-1798594435.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>元旦在台北國家音樂廳登場的「台灣的聲音新年音樂會」，將演繹融合客家元素、改編鄧雨賢經典作品的〈四月雨〉雙協奏曲，及集結7位跨世代作曲家共創〈永遠的春風〉曲目。灣聲樂團提供</em></p>
 
 紀念「台灣民謠之父」鄧雨賢120歲冥誕，灣聲樂團2027年1月1日在台北國家音樂廳的「台灣的聲音新年音樂會」，以「土地記憶的樂章」向鄧雨賢致敬，展現台灣音樂的多彩樣貌；音樂會邀請榮獲哥本哈根馬爾科國際指揮大賽首獎的莊東杰擔任客席指揮，曲目包括李哲藝的〈客來詩樂‧古典隨想〉，樂曲將老山歌、平板、北管與八音等客家傳統音樂素材，以當代交響語彙重新演繹。
 
@@ -54,7 +98,7 @@
 
 *2026-12-30 13:08｜蔡依璇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-30-getckeditorimage-e1798600855513.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-30-getckeditorimage-e1798600855513.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】海關緝毒犬隊招募寄養家庭！財政部關務署母種犬Uni今年10月產下9隻拉布拉多幼犬，包括公犬6隻、母犬3隻，其中4隻外型罕見出現黑黃斑紋，神似洛威拿或米克斯，實際上是貨真價實的海關工作犬。關務署29日宣布招募寄養家庭，條件包括住家位於桃園以南、雲林以北，有獨立庭院、四周有高於1.5公尺的圍籬。
 
@@ -62,7 +106,7 @@
 
 郭寬淵說明，寄養家庭主要協助照顧犬齡3個月至1歲的幼犬，依照海關指導方式提供日常照護及社會化訓練，讓犬隻從小熟悉不同人群、環境及生活情境。待滿1歲後，幼犬便會返回海關接受正式訓練，未來有機會成為緝毒犬、搜救犬、檢疫犬或偵爆犬，投入不同勤務。針對表現優異、有查獲成績的犬隻，每年也會透過頒獎，感謝寄養家庭的貢獻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-30-getckeditorimage-2-e1798600881112.webp&q=75"></div><p align="center"><em>海關母種犬Uni一胎產下9隻拉布拉多幼犬，包括公犬6隻、母犬3隻，關務署公開招募寄養家庭。關務署提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-30-getckeditorimage-2-e1798600881112.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>海關母種犬Uni一胎產下9隻拉布拉多幼犬，包括公犬6隻、母犬3隻，關務署公開招募寄養家庭。關務署提供</em></p>
 
 關務署呼籲，海關緝毒犬隊為儲備厚實的生力軍，歡迎喜愛毛小孩的民眾加入海關寄養家庭行列，申請寄養家庭者，住家需位於桃園以南，雲林以北，以中部地區尤佳，且家中有獨立庭院，作為幼犬生活起居專屬空間，庭院四周也需有高於1.5公尺的圍牆，以防止幼犬意外逃逸。此外，家人須喜愛幼犬，樂意和幼犬互動，並依照培訓中心指導，每天可帶幼犬出外散步，進行社會化訓練。
 
@@ -74,7 +118,7 @@
 
 *2026-12-30 13:07｜蔡依璇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-30-82f8409e-cf80-4550-a7b1-d25b52cea512.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-30-82f8409e-cf80-4550-a7b1-d25b52cea512.webp?w=1200&ssl=1&quality=75"></div>
 
 【客庄中心／綜合報導】苗栗「竹南鎮全民運動館」試營運2個月後於29日正式開幕，館內除有健身房、瑜珈教室、桌球室，還有近年受到年輕族群喜愛的匹克球場，吸引不少愛好運動的民眾搶先體驗。
 
@@ -82,7 +126,7 @@
 
 其中，1樓設有體健中心、飛輪教室、兒童遊戲室及販賣區；2樓規劃桌球室、韻律教室、瑜珈教室及哺乳室；3樓則為挑高空間，打造多功能綜合球場，可支援羽球、籃球、五人制足球及匹克球等運動；4樓為機電空間不對外開放。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-30-54d40859-696d-406c-bed5-a336dc44fcb5.webp&q=75"></div><p align="center"><em>館內3樓為羽球、籃球、五人制足球及匹克球的多功能綜合球場。苗栗縣府提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-30-54d40859-696d-406c-bed5-a336dc44fcb5.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>館內3樓為羽球、籃球、五人制足球及匹克球的多功能綜合球場。苗栗縣府提供</em></p>
 
 竹南鎮公所表示，運動館委託三環新運動事業有限公司（立愙運動 Cycoholic）經營，健身房單次入場50元、敬老優惠票25元，月票688元；匹克球場則依時段收費，每面球場尖峰時段每小時430元，離峰時段每小時280元。
 
@@ -96,13 +140,13 @@
 
 *2026-12-30 13:03｜李宥妍*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-30-file-1798596884.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-30-file-1798596884.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】桃園市政府即日起於市府1樓川堂推出「桃園願景微型展」，展覽以「pioneer TY智匯先鋒號」為主題，採太空艙概念打造沉浸式展示空間，結合影音、多媒體互動裝置、實體模型及3D列印技術，呈現桃園在智慧治理、軌道建設、醫療健康、婦幼社福等領域的施政成果與未來建設願景。
 
 展覽規劃五大主題展區，將市政資訊融入太空探索意象，讓市民在參觀過程中認識城市建設。入口處設置「登艙儀表板」，民眾可輸入簡易個人資訊及關心的市政議題，生成專屬太空船圖案與登艙證明，展開城市探索之旅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-30-file-1798596880.webp&q=75"></div><p align="center"><em>入口處設置登艙儀表板。桃園市政府提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-30-file-1798596880.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>入口處設置登艙儀表板。桃園市政府提供</em></p>
 
 「智慧桃樹」以金屬結構打造主體，象徵桃園近年市政成果持續累積、開花結果，將八大施政領域的亮點成果轉化為數位果實，透過螢幕呈現各項施政資訊。樹下觸控螢幕則整合市政影音、八大領域施政內容及「ㄚ桃園哥」主題城市紀念品等資訊，並設有「星際許願」互動功能，讓民眾留下對桃園的祝福與未來期許。
 
@@ -110,7 +154,7 @@
 
 「未來視界」展區則運用3D列印技術，將第二市政園區、桃園市立醫院及中壢大巨蛋等重大建設構想製作成微縮模型，搭配情境模擬影片，讓市民提前認識桃園未來的城市發展樣貌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-30-file-1798596876.webp&q=75"></div><p align="center"><em>「未來視界」展區運用3D列印技術，將第二市政園區、桃園市立醫院及中壢大巨蛋等重大建設構想製作成微縮模型。桃園市政府提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-30-file-1798596876.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>「未來視界」展區運用3D列印技術，將第二市政園區、桃園市立醫院及中壢大巨蛋等重大建設構想製作成微縮模型。桃園市政府提供</em></p>
 
 「太空漫步」展區設置互動遊戲裝置，民眾可化身太空人展開城市探索任務，挑戰10道市政相關問答題，依答題表現解鎖不同太空角色圖像，透過寓教於樂的方式，增進對桃園市政及城市發展的認識。
 
@@ -128,7 +172,7 @@
 
 吳德榮：水氣東移各地轉晴 跨年夜起東北風增強轉冷 【宋涵葳／臺中東勢大埔腔】氣象專家吳德榮表示，今、明2天水氣東移，今天北部雨後多雲，其他各地轉晴朗穩定；明天各地晴朗穩定，花東偶有局部短暫降雨的機率，冷空氣減弱，白天北舒適南微熱、各地早晚涼。但明天跨年夜起，東北風增強，大台北地區有短暫雨勢，元旦冷空氣南下氣溫驟降，預估...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-30-9a08bab58c54f0d498bcdd4f0892edcd.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-30-9a08bab58c54f0d498bcdd4f0892edcd.webp?w=1200&ssl=1&quality=75"></div>
 
 【宋涵葳／臺中東勢大埔腔】氣象專家吳德榮表示，今、明2天水氣東移，今天北部雨後多雲，其他各地轉晴朗穩定；明天各地晴朗穩定，花東偶有局部短暫降雨的機率，冷空氣減弱，白天北舒適南微熱、各地早晚涼。但明天跨年夜起，東北風增強，大台北地區有短暫雨勢，元旦冷空氣南下氣溫驟降，預估溫度最低可達10度以下。明年1月2、3日西半部晴朗穩定、東半部偶有局部短暫雨，白天北台偏冷、中南部舒適，各地早晚很冷。元旦晚、1月2日清晨及1月3日清晨，台北測站將降至攝氏14度以下、符合「大陸冷氣團」定義，竹苗以北部分縣市的平地將降至10度以下。 (中央社)
 
@@ -150,7 +194,7 @@
 
 *2026-12-30 04:00｜MyGoPen事實查證網站*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1798539997049.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1798539997049.webp?w=1200&ssl=1&quality=75"></div>
 
 編按：《客新聞》與《MyGoPen》合作反詐騙，將提供「事實查核」、「詐騙破解」等相關新聞訊息，本篇文章由《MyGoPen》提供，若疑似遭到詐騙，仍有疑問可撥打「165」反詐騙專線。
 
@@ -158,11 +202,11 @@
 
 （2）目前流行的新冠變異株為 PJ.2.1， 世衛組織評估該變異株對全球公共衛生造成的額外風險為「低」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgpH7pWMQH-BxrL7Jc7FEIvnPdOdaWyKgPKGPiT4As8F51USDd-jXTJc12HFlZQH2D0dgWA49KPlrgeAUepoW76f3abbDsmBQA9pUrBnLoN2dkMdV0jlVrT7hoe9E1Z6mgF_E7RHhbSuuAyvxRVMk_YtUb6hED8WsUT4Co4QJr43fBCbZZnUak0J7Tj_jc%2Fs1600%2Fsocial-cover-1798539997049.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpH7pWMQH-BxrL7Jc7FEIvnPdOdaWyKgPKGPiT4As8F51USDd-jXTJc12HFlZQH2D0dgWA49KPlrgeAUepoW76f3abbDsmBQA9pUrBnLoN2dkMdV0jlVrT7hoe9E1Z6mgF_E7RHhbSuuAyvxRVMk_YtUb6hED8WsUT4Co4QJr43fBCbZZnUak0J7Tj_jc/s1600/social-cover-1798539997049.png?w=1200&ssl=1&quality=75"></div>
 
 ⚠️⚠️⚠️【緊急通知】⚠️⚠️⚠️ 就在剛剛世衛組織警告新型冠狀病毒正在往歐洲擴散……大家密切做好準備，保持個人衛生！留意最新新型冠狀病毒變化！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgDKAcBLH4Pru3ignaFlBGemxk80-uhUgbGQ7iCWjEG3IVXwsFrirBKpIZ8o2BefHHrpsyT3-OXJJzHlA2lYZp5EHYCfpFVTfGUNpRIw_gJetyzQynEnI8ybQPUWhQYcA7ofonHhnadcEtYjmZimfigHER49T70dsAS6KQso0fLKkNQNv2BLJs3kd1GitQ%2Fs1101%2Fimage2.jpg&q=75"></div><p align="center"><em>社群流傳的緊急通知截圖，引用非世衛官方帳號 World Affairs 的貼文</em></p>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDKAcBLH4Pru3ignaFlBGemxk80-uhUgbGQ7iCWjEG3IVXwsFrirBKpIZ8o2BefHHrpsyT3-OXJJzHlA2lYZp5EHYCfpFVTfGUNpRIw_gJetyzQynEnI8ybQPUWhQYcA7ofonHhnadcEtYjmZimfigHER49T70dsAS6KQso0fLKkNQNv2BLJs3kd1GitQ/s1101/image2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>社群流傳的緊急通知截圖，引用非世衛官方帳號 World Affairs 的貼文</em></p>
 
 MyGoPen 檢視網傳訊息所附圖片，得知該訊息是由 X 平台用戶「World Affairs」所發布，以此進行搜索，可以找到同名帳號「 @World_Affairs11 」於 2026 年 12 月 23 日發布的貼文，經檢視後，確認即為網傳訊息原始出處。
 
@@ -174,7 +218,7 @@ MyGoPen 檢視網傳訊息所附圖片，得知該訊息是由 X 平台用戶「
 
 根據世衛組織統計，截至 11 月 22 日為止，目前流行的新冠病毒株為 PJ.2.1，MyGoPen 於 12 月 21 日的 查核報告 ， 衛福部疾病管制署 與 世衛組織 皆表示， PJ.2.1 變異株對全球公共衛生造成的額外風險為「低」，目前並沒有證據顯示 PJ.2.1 與疾病嚴重度增加有關 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhjU493fkhXdfoxgf4bhH7HQSzSOj-g8Bz2MnYgHe0FFY3x2mDLxWFdoUl7fu4Y8cCVMwHwJXgk5ZGUyhLEri7ZTVbS31kHPQueNfcvMQ70YB987LfrQ4D1QHXOUokAMcgAFy23ZPWc_UQLD3aTUXIB1Hn5NXF9pDnA0TLHVRVcQqYMWyve3rAAcnO428o%2Fs1703%2Fimage1.jpg&q=75"></div><p align="center"><em>世衛組織變異株監測圖表：2026 年 10 月 25 日至 11 月 22 日</em></p>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjU493fkhXdfoxgf4bhH7HQSzSOj-g8Bz2MnYgHe0FFY3x2mDLxWFdoUl7fu4Y8cCVMwHwJXgk5ZGUyhLEri7ZTVbS31kHPQueNfcvMQ70YB987LfrQ4D1QHXOUokAMcgAFy23ZPWc_UQLD3aTUXIB1Hn5NXF9pDnA0TLHVRVcQqYMWyve3rAAcnO428o/s1703/image1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>世衛組織變異株監測圖表：2026 年 10 月 25 日至 11 月 22 日</em></p>
 
 總結來說，傳言並非出自世衛組織官方帳號，世衛組織近期並沒有宣布全球進入新冠疫情緊急狀態，目前流行的 PJ.2.1 變異株，並未對公衛造成重大威脅，網傳訊息過於誇大，與實際情況不符。
 
@@ -188,7 +232,7 @@ X – World Health Organization (WHO) 衛福部疾病管制署 – 網傳「感�
 
 生一胎至少領9萬！台東鹿野加碼生育補助 每年生日再領2萬 【周碩興／新竹湖口饒平腔】台東縣鹿野鄉公所修訂相關條例，近日對外公布，自明年元旦起，婦女生育補助金額，從3萬元調高至5萬元，加上縣府第一胎補助4萬元，鹿野鄉新生兒至少可領9萬元，鼓勵符合規定的女性能生兒育女，為在地增加人口。鹿野鄉公所修正「婦女生育補助自治條例」...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-30-67bd563a85e748a3f526413e4272108c.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-30-67bd563a85e748a3f526413e4272108c.webp?w=1200&ssl=1&quality=75"></div>
 
 【周碩興／新竹湖口饒平腔】台東縣鹿野鄉公所修訂相關條例，近日對外公布，自明年元旦起，婦女生育補助金額，從3萬元調高至5萬元，加上縣府第一胎補助4萬元，鹿野鄉新生兒至少可領9萬元，鼓勵符合規定的女性能生兒育女，為在地增加人口。鹿野鄉公所修正「婦女生育補助自治條例」，明年1月1日起出生的新生兒，完成出生登記並設籍於鹿野鄉，且父或母其中一方連續設籍鹿野鄉滿1年以上，每胎可領5萬元補助金，雙胞胎或多胞胎都以新生兒數計算。
 
@@ -436,7 +480,7 @@ X – World Health Organization (WHO) 衛福部疾病管制署 – 網傳「感�
 
 客委會指出，特別選在這一天舉辦影展閉幕活動，透過影像回顧與跨族群對話，希望延續1988年還我母語運動爭取母語權利的精神，思考在今日多元語言並存的社會中，如何讓母語不只是文化記憶，更能持續在家庭、社區及公共生活中被使用與傳承。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-29-dsc08172.webp&q=75"></div><p align="center"><em>客委會主委古秀妃出席1228客家日「語言復振影展」閉幕論壇，與影視及文化領域人士共同探討母語復振與未來發展。蔡依璇攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-29-dsc08172.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客委會主委古秀妃出席1228客家日「語言復振影展」閉幕論壇，與影視及文化領域人士共同探討母語復振與未來發展。蔡依璇攝</em></p>
 
 為期近一個月的「2026 語言復振影展」，巡迴足跡遍布臺北、新北、桃園、新竹、苗栗、臺中、高雄、及屏東等地，期間激盪出觀眾對於母語議題豐富的交流與對話，也為母語復振埋下了萌發的種子。
 
@@ -454,7 +498,7 @@ X – World Health Organization (WHO) 衛福部疾病管制署 – 網傳「感�
 
 *2026-12-28 20:13｜更新：2026-12-28 21:10｜簡琬真*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-1798463378541.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-1798463378541.webp?w=1200&ssl=1&quality=75"></div>
 
 【簡琬真／綜合報導】台中市長何欣純選在今（28）天「全國客家日」公布新一波小內閣名單，由行政院前副發言人、出身東勢客庄的謝子涵出任台中市客委會主委。謝子涵表示，她會和市府團隊一起，落實打造國家級客家人文大道與山城品牌的願景，讓客家成為台中的日常，讓世界看見台中的客家。此外，何欣純也同步發文，響應還我母語運動38周年，呼籲別讓阿公阿婆的話在下一代慢慢消失。
 
@@ -466,7 +510,7 @@ X – World Health Organization (WHO) 衛福部疾病管制署 – 網傳「感�
 
 謝子涵長期擔任中央客委會諮詢委員，也曾任行政院副發言人、台灣客家聯盟協會理事及客庄創生業師，自2016年起參與推動台灣地方創生政策。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-file-1798458421.webp&q=75"></div><p align="center"><em>出身東勢客庄的謝子涵出任台中市客委會主委。台中市政府提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-file-1798458421.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>出身東勢客庄的謝子涵出任台中市客委會主委。台中市政府提供</em></p>
 
 在全國客家日接任主委一職，謝子涵提及，在向「還我母語運動」的前輩們致敬的同時，也謝謝台中市客委會歷任主委、台中在地的客家前輩、社團夥伴、第一線的客語老師與志工，以及市府和各區公所的同仁長年的堅持與付出。她並強調，回到家鄉服務，是自己的榮幸。
 
@@ -478,7 +522,7 @@ X – World Health Organization (WHO) 衛福部疾病管制署 – 網傳「感�
 
 何欣純提到，未來謝子涵將結合中央行政與國際交流經驗，深耕客庄、陪伴地方，推動客語傳承、產業創新、文化觀光與青年接班，串聯全市客家社群，打造新台中客家品牌，讓世界看見台中客家的多元魅力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-28fb-1.webp&q=75"></div><p align="center"><em>台中市長何欣純今（28）天特別發文談還我母語運動、響應全國客家日，喊話別讓阿公阿婆的話，在下一代慢慢消失。翻攝何欣純FB</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-28fb-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>台中市長何欣純今（28）天特別發文談還我母語運動、響應全國客家日，喊話別讓阿公阿婆的話，在下一代慢慢消失。翻攝何欣純FB</em></p>
 
 此外，適逢1228全國客家日，何欣純也在臉書貼出參與台中新丁粄節的照片，寫道感謝每一位把客家話留在日常裡的人；她表示自己有四分之一的客家血統，從小由客家外婆照顧長大，對客家一直有很深的感情。
 
@@ -492,21 +536,21 @@ X – World Health Organization (WHO) 衛福部疾病管制署 – 網傳「感�
 
 *2026-12-28 17:54｜更新：2026-12-28 17:54｜洪藝晅*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-2.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-2.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】台灣的太空佈建逐步推進！國家太空中心（TASA）今天表示，福衛八號第2顆衛星（FS-8B）正式起運赴美，目標2027年2月搭乘SpaceX的Transporter-19共乘發射任務升空。TASA主任吳宗信表示，FS-8B升空有兩個主要目的，第一是驗證一年內複製衛星能力，第二是增加再訪率，透過軌道安排，提升星系重複取像的能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-980993503-1149614167902449-7084330446670590736-n.webp&q=75"></div><p align="center"><em>福衛八號第2顆衛星起運赴美。國家太空中心提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-980993503-1149614167902449-7084330446670590736-n.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>福衛八號第2顆衛星起運赴美。國家太空中心提供</em></p>
 
 「福衛八號」是台灣首個自製光學遙測衛星星系，由6顆1公尺解析度光學遙測衛星及2顆超高解析度光學遙測衛星組成，目標2031年完成布建。首顆齊柏林衛星（FS-8A）於2025年底升空，在軌運行一年，取像品質優於設計，原始解析度1公尺，經後處理可達0.7公尺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F07%2F2025-07-24-202510spacex1.webp&q=75"></div><p align="center"><em>福衛八號首顆衛星測試完成 10月將搭SpaceX火箭升空</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/07/2025-07-24-202510spacex1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>福衛八號首顆衛星測試完成 10月將搭SpaceX火箭升空</em></p>
 
 TASA說明，FS-8B於11月24日通過運送前審查（PSR），確認符合運送條件，團隊隨即展開衛星最終整備作業，12月11日開始進行裝箱作業，12月21日先行運送相關地面設備，經過一系列整備、檢查與運送前確認，FS-8B今天上午正式自TASA起運至桃園國際機場，12月29日凌晨將搭乘中華航空貨運班機起飛，前往美國太空軍基地進行發射前相關準備作業。
 
 TASA指出，FS-8B預計最早於2027年2月搭乘SpaceX Transporter-19共乘發射任務升空，預定部署於561公里的太陽同步軌道，可每日再訪同一地點，攜手福衛五號與FS-8A，再次提升對地取像能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-981122041-1164686946466083-911373577915278662-n.webp&q=75"></div><p align="center"><em>TASA指出，FS-8B預計最早於2027年2月搭乘SpaceX Transporter-19共乘發射任務升空。國家太空中心提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-981122041-1164686946466083-911373577915278662-n.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>TASA指出，FS-8B預計最早於2027年2月搭乘SpaceX Transporter-19共乘發射任務升空。國家太空中心提供</em></p>
 
 吳宗信說，相較於福衛五號只有一顆衛星，福衛八號規劃為星系逐年布建，台灣光學遙測衛星的取像能力不但更清晰且更頻繁，透過多顆衛星協同運作，將提升台灣及周邊區域的影像取得頻率，達成同一地點每日最多3次取像，可應用於國土規劃、環境監測、災害應變、農業及海岸管理等領域，為國家安全、民生應用及產業發展提供更穩定的太空科技支援。
 
@@ -532,9 +576,9 @@ TASA指出，FS-8B預計最早於2027年2月搭乘SpaceX Transporter-19共乘發
 
 【簡琬真／綜合報導】今（28）天是全國客家日，也是還我母語運動38周年，剛結束縣市長選戰的客家子弟黃世杰、温世政，紛紛在社群上喊話講客的重要，並邀請大家一起關心客家文化。温世政表示，38年後的今天，我們有了說母語的自由，但如何讓母語繼續留在生活裡，仍是值得我們努力的事；黃世杰則用客語錄製短影音，呼籲大家一起講客語。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-3-0-1.webp&q=75"></div><p align="center"><em>全國客家日／實地街訪桃園、板橋民眾 家長坦言：難強制孩子說客語</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-3-0-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>全國客家日／實地街訪桃園、板橋民眾 家長坦言：難強制孩子說客語</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-fb-e1798436710385.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-fb-e1798436710385.webp?w=1200&ssl=1&quality=75"></div>
 
 全國客家日 來自桃園的客家人黃世杰，自發性在全國客家日拍片宣傳客語。翻攝黃世杰FB
 
@@ -544,7 +588,7 @@ TASA指出，FS-8B預計最早於2027年2月搭乘SpaceX Transporter-19共乘發
 
 黃世杰表示，12月28日是全國客家日，也是還我母語運動38周年，「客家話是我們的母語，後生人要一起來關心客家文化、關心客家語言，世杰邀請大家，一起來打拚，一起來講客語。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-fb-1.webp&q=75"></div><p align="center"><em>結束南投縣長選舉後，温世政以客家子弟身分推「全國客家日」。翻攝温世政FB</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-fb-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>結束南投縣長選舉後，温世政以客家子弟身分推「全國客家日」。翻攝温世政FB</em></p>
 
 「姓温，怎麼不會講客家話？」同為客家子弟的温世政自曝講客契機，是因為太太是苗栗後龍的客家人，才開始努力學習客語；「有趣的是，我的孩子回到外公外婆家說客語，回到爺爺奶奶家說台語，在自己家說華語，在學校學英語，這樣的多語日常，其實也是台灣多元文化的縮影。」
 
@@ -552,9 +596,9 @@ TASA指出，FS-8B預計最早於2027年2月搭乘SpaceX Transporter-19共乘發
 
 温世政談到，每次陪太太回娘家，長輩總會拿出珍藏了十年、二十年的老菜脯煮雞湯。他強調，文化的傳承，其實就藏在這些平凡的日常裡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-41228-2.webp&q=75"></div><p align="center"><em>全國客家日／接觸客家前一知半解 4客青誠實面對1228的距離</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-41228-2.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>全國客家日／接觸客家前一知半解 4客青誠實面對1228的距離</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-1-4.webp&q=75"></div><p align="center"><em>全國客家日／別把沒環境當擋箭牌 4後生反思：復振客語不能只單向傳遞</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-1-4.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>全國客家日／別把沒環境當擋箭牌 4後生反思：復振客語不能只單向傳遞</em></p>
 
 國民黨新竹縣議員羅俊傑也透過臉書表明客家身分，他並提及，從餐桌上的客家美食、長輩熟悉的客家話，到充滿故事的客庄文化，都是我們珍貴的記憶。
 
@@ -580,13 +624,13 @@ TASA指出，FS-8B預計最早於2027年2月搭乘SpaceX Transporter-19共乘發
 
 生產方面，為了讓女性受僱者分娩前後有更充裕的休養及育兒時間，2027年起產假由原本8週延長至14週，而配偶原有的陪產檢及陪產假將由原本7日增加至14日，能陪另一半產檢、生產及照顧產後家庭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F05%2F2026-05-06-mother-and-child-playfully-bonding-at-home-2026-01-09-10-20-05-utc.webp&q=75"></div><p align="center"><em>多項「育兒友善新制」則從明年（2027年）1月1日上路，像是女性產假延長至14週、配偶陪產假延長至14日等。示意圖，envato圖庫</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/05/2026-05-06-mother-and-child-playfully-bonding-at-home-2026-01-09-10-20-05-utc.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>多項「育兒友善新制」則從明年（2027年）1月1日上路，像是女性產假延長至14週、配偶陪產假延長至14日等。示意圖，envato圖庫</em></p>
 
 育嬰留職停薪適用子女年齡，將從原本未滿3歲放寬至8歲以下，受僱者在子女滿9歲前可申請育兒留職停薪，期間以2年為限，而其中原本30日的「以日申請」育嬰留職停薪也將升級為60天的育兒假。
 
 此外，育嬰留職停薪津貼請領條件也同步放寬，《就業保險法》將育嬰留職停薪津貼適用子女年齡延長至8歲以下，請領期間至子女滿9歲止，且也有條件延長育兒留職停薪津貼給付期間，只要雙親都領滿6個月育兒留職停薪津貼，得各再請領3個月，每人最長可領9個月津貼、雙親合計最長18個月。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-20-dsc05750.webp&q=75"></div><p align="center"><em>育嬰留職停薪津貼請領條件也同步放寬，《就業保險法》將育嬰留職停薪津貼適用子女年齡延長至8歲以下。示意圖，李台源攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-20-dsc05750.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>育嬰留職停薪津貼請領條件也同步放寬，《就業保險法》將育嬰留職停薪津貼適用子女年齡延長至8歲以下。示意圖，李台源攝</em></p>
 
 為了不讓新育兒措施造成雇主負擔，包含明年起新增的產假第9週至第14週、陪產假第8日至第14日等新增的薪資成本都將由政府負擔，勞動部也有友善職場育兒措施獎勵，企業若推動育兒減少工時、職代津貼及新聘替代人力招募將給予補助。
 
@@ -626,7 +670,7 @@ VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或
 
 依這份樣本的 VirusTotal 檢測截圖，可以發現在 47 家資安廠商中有 12 家將檔案標記為惡意，其中畫面列出的威脅分類包含木馬程式（trojan）與網路釣魚（phishing）。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbqU-kOxz43MMBMIJazIvT5WpuqP3oVOEQzCZvdg659XvXS-mf8D-Sgb_HYdGkydsUn8KU_IZzjafH5z4-xBxEZko_t3dPGI5N_yixp1PxexkmRxOkM_Nf0OuSOplYE8zWyVheemQdMz6VdNDjIq09z3E1mOWNcwUYxQ8WAxV9jsdWN5f0NYi819de5HQ/s1600/%E6%88%AA%E5%9C%96%202026-12-28%20%E4%B8%8B%E5%8D%883.49.21.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjbqU-kOxz43MMBMIJazIvT5WpuqP3oVOEQzCZvdg659XvXS-mf8D-Sgb_HYdGkydsUn8KU_IZzjafH5z4-xBxEZko_t3dPGI5N_yixp1PxexkmRxOkM_Nf0OuSOplYE8zWyVheemQdMz6VdNDjIq09z3E1mOWNcwUYxQ8WAxV9jsdWN5f0NYi819de5HQ%2Fs1600%2F%E6%88%AA%E5%9C%96%2B2026-12-28%2B%E4%B8%8B%E5%8D%883.49.21.png&q=75"></div>
 
 （1） 只收到訊息： 不要下載、解壓縮或轉傳原檔 。只看到訊息不代表裝置已中毒；要提醒親友，可以分享警示文章，不要轉傳附件。
 
@@ -704,15 +748,15 @@ VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或
 
 *2026-12-28 11:19｜洪藝晅*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-file-1798427905.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-file-1798427905.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】中央氣象署表示，今天起全台氣溫短暫回暖，不過到了元旦連假氣溫又將驟降，北台灣低溫有望下探12度。衛生福利部專家傳授「抗寒護肺4招」，提醒起床先動一動，身體暖了再下床；外出採洋蔥式穿法；注意電暖器或電熱毯用電安全；隨身帶保溫瓶、戴口罩等，低溫期間若出現胸悶、冒冷汗、單側手腳無力等警訊應儘速就醫。
 
 衛生福利部胸腔病院副院長張自強近日指出，天冷溫差大，容易引發身體不適、氣喘與呼吸道傳染病，在低溫期間只要掌握日常小細節，就能有效降低健康風險。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-5144542e050fdc936273ec78d75f633am.webp&q=75"></div><p align="center"><em>衛生福利部專家傳授「抗寒護肺4招」，提醒外出採取洋蔥式穿法。中央社</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-5144542e050fdc936273ec78d75f633am.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>衛生福利部專家傳授「抗寒護肺4招」，提醒外出採取洋蔥式穿法。中央社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-980714993-1513176114088483-8651120238046258986-n.webp&q=75"></div><p align="center"><em>中央氣象署表示，這週稍回暖、元旦連假漸轉冷。中央氣象署提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-980714993-1513176114088483-8651120238046258986-n.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中央氣象署表示，這週稍回暖、元旦連假漸轉冷。中央氣象署提供</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1797993495.webp&q=75"></div><p align="center"><em>聖誕元旦連假掀返鄉跨年潮 高鐵尖峰自由座恐等逾1小時</em></p>
 
@@ -720,11 +764,11 @@ VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或
 
 第2招為「洋蔥式穿法」與保溫瓶，張自強說，低溫期間，民眾出門記得把頭、脖子、手腳包暖和，衣服採多層次的「洋蔥式穿法」，進出室內外方便穿脫。另外，隨身帶個保溫熱水瓶，隨時喝口溫水，身體暖呼呼也不怕缺水。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-d098e124289fe43249fad47feafd2c02m.webp&q=75"></div><p align="center"><em>第2招為「洋蔥式穿法」與保溫瓶，張自強說，低溫期間，民眾出門記得把頭、脖子、手腳包暖和。</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-28-d098e124289fe43249fad47feafd2c02m.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>第2招為「洋蔥式穿法」與保溫瓶，張自強說，低溫期間，民眾出門記得把頭、脖子、手腳包暖和。</em></p>
 
 第3招則是家電注意用電安全，出門記得拔插頭，張自強表示，天氣冷會開電暖器或電熱毯，記得保持通風、不要共用延長線。出門跨年或離家前，務必檢查並把不用的電器插頭拔掉，守護居家安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F11%2F2025-11-28-2025-1.webp&q=75"></div><p align="center"><em>定期檢查電器與線路 遠離「冬季火災」招數一次看</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/11/2025-11-28-2025-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>定期檢查電器與線路 遠離「冬季火災」招數一次看</em></p>
 
 第4招為戴口罩護肺部，防氣喘也防傳染病，張自強說，冷空氣容易刺激氣管，有氣喘或呼吸道敏感的人要按時用藥、隨身帶好備用藥。跨年人多，外出戴上口罩，不只擋冷風、減少咳嗽和氣喘發作，還能預防流感等呼吸道傳染病。
 
@@ -740,21 +784,21 @@ VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或
 
 【洪藝晅、范修語／專題報導】母語歸來後，留下了什麼？「好像在課本上有看過，對我來說，它跟歷史上其他一筆帶過的事件，重要性可能是一樣的。」台大客家社社長林映臻如此形容對「還我母語運動」的初印象。年輕學子如何理解38年前的這場運動？世新大學羅心妍認為，少講母語某種程度是「我們自己忘了這個語言」；屏科大客研所陳昱安認為，應定期舉辦青銀交流會，才不會讓這段運動流於紙上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-mom08685.webp&q=75"></div><p align="center"><em>踏入大學校園後，林映臻修習臺灣師範大學客語學程的「客家當代音樂」課程，再次燃起對母語的熱情，開始積極參與客家事務，目前為台大客家社社長。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-mom08685.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>踏入大學校園後，林映臻修習臺灣師範大學客語學程的「客家當代音樂」課程，再次燃起對母語的熱情，開始積極參與客家事務，目前為台大客家社社長。范修語攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-20-fan06189.webp&q=75"></div><p align="center"><em>就讀屏科大客研所的陳昱安建議，應定期邀請長輩、耆老舉辦青銀交流會，才不會讓這段運動流於紙上或片面解讀。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-20-fan06189.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>就讀屏科大客研所的陳昱安建議，應定期邀請長輩、耆老舉辦青銀交流會，才不會讓這段運動流於紙上或片面解讀。范修語攝</em></p>
 
 將時光倒轉回38年前，萬人匯聚國父紀念館前，手舉「廣電法限制方言違憲」、「母語是出生的尊嚴」等白布條，齊聲喊出「和平、奮鬥、救客家」的口號。1988年12月28日，客家人走上街頭，史稱「還我母語運動」，為語言平權烙下重要一頁；2022年客委會正式公告，全國客家日從天穿日調整為還我母語運動日。
 
 這場運動，對當年參與者而言，是爭取語言尊嚴與自由的重要節點；但對出生於運動之後的年輕世代，卻成為課本上的一個章節、一張照片。「當母語逐漸走出禁錮，是否就代表傳承無虞？」《客新聞》採訪四位來自不同地區20至30歲後生人，聽聽他們如何看待這場運動，以及對母語未來的想像與見解。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F06%2F1988%25E9%2582%2584%25E6%2588%2591%25E6%25AF%258D%25E8%25AA%259E%25E5%25A4%25A7%25E9%2581%258A%25E8%25A1%258C008-jpg.webp&q=75"></div><p align="center"><em>1988年12月28日「還我母語」運動大遊行，是台灣客家運動的濫觴。取材自《客家》雜誌</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/06/1988%E9%82%84%E6%88%91%E6%AF%8D%E8%AA%9E%E5%A4%A7%E9%81%8A%E8%A1%8C008-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>1988年12月28日「還我母語」運動大遊行，是台灣客家運動的濫觴。取材自《客家》雜誌</em></p>
 
 「我來自桃園平鎮，媽媽是那邊的客家人，會講客語是外公、外婆教的。」自幼時學起簡單片語的林映臻，如今就讀台灣大學三年級的她，能以流利的四縣客話接受採訪。對音樂充滿興趣的她，從小待在參與山歌班的外婆「耳濡目染」之下，也陸續參與大大小小的客語歌謠、語文競賽，直到高中因學業規劃而按下暫停鍵。
 
 踏入大學校園後，林映臻修習臺灣師範大學客語學程的「客家當代音樂」課程，再次燃起對母語的熱情，開始積極參與客家事務，也扛起台大客家社社長一職，在中央廣播電臺主持客語節目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-mom08692.webp&q=75"></div><p align="center"><em>客新聞校園特派員林映臻，目前為台大客家社社長。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-mom08692.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞校園特派員林映臻，目前為台大客家社社長。范修語攝</em></p>
 
 林映臻坦言，自己最初對「還我母語運動」的認識相當模糊，僅有一晃而過的印象。「大概高三才聽過。」她表示，依稀記得曾在歷史課本上看過，卻沒有進一步了解事件的起因與影響，她如此形容：「課本上螢光筆畫起來的事件，僅此而已。」
 
@@ -762,9 +806,9 @@ VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或
 
 「邱榮舉教授就是站在車上第一排的那一群人，他也邀請一些跟他一起衝在前線的前輩，和我們分享那段故事。」這也讓林映臻意識到，許多如今習以為常的客家事物，都與這場運動息息相關，「像我們的社團（台大客家社）光是能存在，然後走到今天，就跟這件事情完全脫不了關係。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F12%2Fhakkanews.tw-2024-12-26_09-58-12_221319.webp&q=75"></div><p align="center"><em>36年前的「還我母語」大遊行，由台大教授邱榮舉（右）擔任總領隊。邱榮舉提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/12/hakkanews.tw-2024-12-26_09-58-12_221319.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>36年前的「還我母語」大遊行，由台大教授邱榮舉（右）擔任總領隊。邱榮舉提供</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-08-1-17.webp&q=75"></div><p align="center"><em>何來美專欄／台大客家研究社薪火相傳</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-08-1-17.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>何來美專欄／台大客家研究社薪火相傳</em></p>
 
 談及年輕世代如何延續「還我母語」的精神，林映臻認為，現今社會雖然已沒有過去的威權壓迫，但仍感受到隱性的自卑、同儕之間的藐視，抑或是沒有任何想法，讓年輕人不敢大方展現母語。
 
@@ -772,37 +816,37 @@ VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或
 
 林映臻則認為，年輕人可以再多努力一點點，「就我自己的體感，客家在給年輕機會這一塊上面，已經是比其他各個領域是好很多很多了。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-16-linealbum03212606091.webp&q=75"></div><p align="center"><em>林映臻意識到，許多如今習以為常的事物，都與這場運動息息相關。「像我們的社團（台大客家社）光是能存在，然後走到今天，就跟這件事情完全脫不了關係。」李冠霖提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/06/2026-06-16-linealbum03212606091.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>林映臻意識到，許多如今習以為常的事物，都與這場運動息息相關。「像我們的社團（台大客家社）光是能存在，然後走到今天，就跟這件事情完全脫不了關係。」李冠霖提供</em></p>
 
 同樣從陌生到逐漸認識「還我母語運動」的，還有來自苗栗頭屋、就讀世新大學大四的張親雅。「可能是在歷史課本，有看過那一行字。」她坦言，過去對這場運動並沒有太多印象，甚至對「全國客家日」的認識，曾停留在童年記憶的「天穿日」。
 
 「小時候參加過天穿日背唐詩的活動，所以記得全國客家日是天穿日。」直到今年參與《客新聞》校園特派員培訓，才進一步了解「還我母語運動」的歷史，以及這場運動對後續客家事務發展的影響，包括客委會、客家電視台等機構的成立與發展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-mom08613.webp&q=75"></div><p align="center"><em>張親雅從小學到高中，持續有在參加客語的語文能力競賽。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-mom08613.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>張親雅從小學到高中，持續有在參加客語的語文能力競賽。范修語攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F02%2F2025-02-14-47686713010302033358130325209291839012572386n.webp&q=75"></div><p align="center"><em>對「全國客家日」的認識，張親雅曾停留在童年記憶的「天穿日」，圖為竹東天穿日客家山歌比賽，資料照。竹東鎮公所提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/02/2025-02-14-47686713010302033358130325209291839012572386n.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>對「全國客家日」的認識，張親雅曾停留在童年記憶的「天穿日」，圖為竹東天穿日客家山歌比賽，資料照。竹東鎮公所提供</em></p>
 
 如今離開客庄、到台北就學的張親雅，也嘗試用自己的方式推廣母語與客家文化，她分享：「我和朋友過馬路的時候，都會說『遽遽』（ giagˋ giagˋ，四縣腔），一開始他們都滿頭問號，不過後來就自然地知道，是『快快、快一點』的意思。」
 
 喜歡拍攝影片的她，也成為《客新聞》的影音校園特派員，張親雅認為，影音是年輕人熟悉的媒介與形式，因此自己會採取「華客並重」的方式，或在影片中穿插客語詞彙，避免觀眾一開始就因語言門檻而產生距離感。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-mom08638.webp&q=75"></div><p align="center"><em>目前就讀世新大學四年級的張親雅，為苗栗頭屋人。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-mom08638.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>目前就讀世新大學四年級的張親雅，為苗栗頭屋人。范修語攝</em></p>
 
 同樣就讀世新大學的羅心妍，來自花蓮鳳林，目前就讀大二，也是《客新聞》的影音校園特派員。有別於多數青年對「還我母語運動」只留在歷史課本中，羅心妍在高中時期，透過自主學習課程深入了解，「因為我喜歡觀看『台灣吧』等知識型YouTube頻道，尋找相關題材，再進一步查閱史料與影音資料。」
 
 「我們（年輕世代）去面對當時抗爭，其實是會有一點距離的，如果說沒有特別去查這件事情，可能不會那麼地感同身受。」羅心妍坦言，對沒有親身經歷過那個年代的年輕人來說，若缺乏主動了解的機會，很難真正體會當時爭取母語權利的迫切性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-mom08580.webp&q=75"></div><p align="center"><em>羅心妍表示自己在高中自學課程中，自主學習客家文化知識。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-mom08580.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>羅心妍表示自己在高中自學課程中，自主學習客家文化知識。范修語攝</em></p>
 
 羅心妍也打給阿婆，聊起當年校園使用母語的情況，「在家裡都可以講啊，但去到學校絕對不能講『方言』。」阿婆回憶起60多年前的小學生活，仍歷歷在目；不過，當被問及「還我母語運動」時，阿婆卻表示「毫無印象」。
 
 羅心妍認為，對新生代而言「還我母語」已經有了另一層意義：「現在比較少人講客語或閩南語，某種程度是『我們自己忘了這個語言』，沒有誰該還誰的母語。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-mom08607.webp&q=75"></div><p align="center"><em>羅心妍就讀世新大學二年級，為花蓮鳳林客家人。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-mom08607.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>羅心妍就讀世新大學二年級，為花蓮鳳林客家人。范修語攝</em></p>
 
 與前面三位從小生活在客庄的後生不同，30歲、來自高雄的陳昱安，成長於河洛家庭，與客家的淵源始於就讀屏東科技大學客家文化產業研究所，因為客庄保有土地與人之間純粹的連結，讓他對客家文化產生自然的歸屬與親近感，也因此從五年前開始學習客語。他笑說：「因為從小河洛話沒有講到很好，所以才有辦法學好客語。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-12-198830-e1791786804217.webp&q=75"></div><p align="center"><em>1988年還我母語運動。截圖自客家雜誌社30周年相簿</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-12-198830-e1791786804217.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>1988年還我母語運動。截圖自客家雜誌社30周年相簿</em></p>
 
 談及對「還我母語運動」的看法，陳昱安有許多感觸，他認為當年這場運動是由下而上發起的草根運動，參與者對自身的目標與訴求都相當清楚；相較之下，現代青年多半是透過政府或媒體宣傳才認識這段歷史。
 
@@ -810,7 +854,7 @@ VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或
 
 他建議，可以參考屏東內埔豐田「進士第」的模式，在各個客家重點發展區，由民間團體自發性承租在地夥房等半開放式空間，定期邀請在地長輩，或熟悉客家事務的耆老舉辦交流會，讓青年透過面對面的互動，聽見第一線的故事，也有機會提出自己的疑問與想法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-gma36-2307.webp&q=75"></div><p align="center"><em>就讀屏科大客研所的陳昱安建議，應定期邀請長輩、耆老舉辦青銀交流會，才不會讓這段運動流於紙上或片面解讀。洪藝晅攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-gma36-2307.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>就讀屏科大客研所的陳昱安建議，應定期邀請長輩、耆老舉辦青銀交流會，才不會讓這段運動流於紙上或片面解讀。洪藝晅攝</em></p>
 
 這群未滿38歲的後生人，有人揮別歷史課本的陌生，透過社團前輩分享、自主學習，重新了解這段歷史；也有人提出透過世代交流，讓歷史記憶不再平面。
 
@@ -1076,39 +1120,47 @@ Momo驚訝地笑說，還真不知道全國客家日，聽到還很疑惑地開�
 
 
 ---
-### 新竹關西清晨7度　吳德榮：今至30日逐漸回溫
+### 客家幣加碼20萬份！哈客網路學院線上學客語最高領1000元
 
-*2026-12-28 11:05｜王于郡*
+*2026-12-23 16:06｜簡琬真*
 
-新竹關西清晨7度 吳德榮：今至30日逐漸回溫 【王于郡／南投四縣腔】中央氣象署今天（28日）發布低溫特報，強烈大陸冷氣團影響，各地天氣寒冷，今晨平地以新竹關西達攝氏7度最冷，今天白天至30日逐漸回溫。 吳德榮指出，最新歐洲模式模擬顯示，31日白天多雲時晴偏暖，31日跨年夜轉東北風，大台北、東半部偶有局部短暫雨。下波為「...
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-20-1.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-28-19a097ae9dbdeb398d752e75300d5579.webp&q=75"></div>
+【簡琬真／新北報導】全民都有機會拿到客家幣了！ 客家委員會 今（23）天宣布擴大 客家幣 2.0發放對象至一般民眾，只要到官方「 哈客網路學院 」語言學習專區取得認證時數，累計滿20小時可獲500元、滿30小時可獲1000元客家幣，自明年1月1日起至6月30日止分兩階段實施，限量20萬份，領完為止。
 
-【王于郡／南投四縣腔】中央氣象署今天（28日）發布低溫特報，強烈大陸冷氣團影響，各地天氣寒冷，今晨平地以新竹關西達攝氏7度最冷，今天白天至30日逐漸回溫。
+客委會主委古秀妃也推薦客家幣2.0新攻略「學完再考認證」，鼓勵大家越早學越好，接續再去考客語認證，若通過又能拿到客家幣的獎勵。
 
-吳德榮指出，最新歐洲模式模擬顯示，31日白天多雲時晴偏暖，31日跨年夜轉東北風，大台北、東半部偶有局部短暫雨。下波為「漸進式南下」的冷空氣，明年元旦至1月3日北台灣氣溫下降、轉冷，台北氣象站約降至15度，接近但未及「大陸冷氣團」標準；北部及東半部有局部短暫雨。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-1-8.webp&q=75"></div><p align="center"><em>17萬份客家幣領取資格一次看 最高5000元、12月中陸續發放</em></p>
 
-吳德榮說，最新模式模擬顯示，1月4日為空檔，西晴東偶零星雨，白天氣溫略升；1月4日晚間起至1月6日為第2波「強冷空氣」再南下，期末模式模擬的強度仍在調整中，需繼續觀察。（中央社）
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-dad01899-2.webp&q=75"></div><p align="center"><em>客委會主委古秀妃23日舉行客家幣2.0擴大發放對象記者會，談及將發放對象擴及至一般民眾，條件則是到官方「哈客網路學院」學客語累積學習時數。簡琬真攝</em></p>
 
-北美館自10月推出「坂本龍一｜觀音．聽時」展，因應觀眾踴躍，將延長展期至2027年4月11日。坂本龍一紀錄片實體放映與座談會也將登場，邀觀眾報名參與。
+古秀妃今天在客家幣2.0擴大發放對象記者會上表示，哈客網路學院網站設有許多語言專區，大家可以透過做測驗問卷、複習等時數累績，滿20小時有500元客家幣、30小時1000元客家幣，以身分證字號判別學習對象。
 
-北美館表示，電影也是坂本龍一理解世界的重要方法，北美館與公共電視合作推出「聽電影」放映系列，以坂本龍一與電影之間的多重關係為主軸，線上放映策展單元「時空同步．經典再現：坂本龍一」，也將於2027年1月16日及17日舉辦實體放映與座談。
+學習時數分成兩區間計算，第一階段是明年1月1日起至3月31日止，完成指定時數即於4月12日起先發放客家幣；第二階段則至6月30日止，將自7月12日起陸續發放。第1階段已部分領取者，可持續累計至第2階段補發差額，最高領1000元客家幣，使用期限至10月31日為止。
 
-實體放映將精選2部坂本龍一的紀錄片，以及2部對坂本龍一深具影響的經典電影「扒手」與「鏡子」，邀觀眾循著他的視角，走近其創作與思想世界，活動預計於2027年1月5日開放報名。（中央社）
+「任何人都能參加，不僅限國民身分證，即便是外國人有居留證也有資格。」客委會產經處補充。
 
-中央氣象署今晡日發布低溫特報，強烈大陸冷氣團影響，各地天時當寒，今晡日打早平地係新竹關西7度最冷，今晡日日時頭到30號會漸漸仔回溫。
+古秀妃提醒，大家會以臉書（Facebook）、Google、LINE帳號等管道申請哈客網會員學習，務必選一個時數最高的帳號，不能把3個帳號加起來計算時數；另外，若是有2.0已領過客家幣的人，也可以上哈客網繼續學客語，領用身分資格互不排擠、可疊加拿幣。
 
-吳德榮指出，最新歐洲模式模擬顯示，31號日時頭多雲成時好天較燒暖，31號跨年夜會有東北風，大台北、東半部成時有局部短暫雨。下一陣係「漸漸仔來下南」个冷空氣，明年元旦到1月3號北台灣氣溫下降、會變冷，台北氣象站大約會降到15度，接近毋過還吂達到「大陸冷氣團」个標準；北部摎東半部有局部短暫雨。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-20.webp&q=75"></div><p align="center"><em>客委會客家幣2.0擴大新制一次看懂。客委會提供</em></p>
 
-吳德榮講，最新模式模擬顯示，1月4號氣溫會較燒暖，西部好天、東部成時有零星雨，日時頭氣溫會略略仔回升；1月4號暗晡起勢到1月6號係第2陣「強冷空氣」再過下南，期末模式模擬个強度還在調整當中，需要繼續觀察。
+客家幣2.0以「建構講客生活圈、尋轉使用客語習慣」為核心，原規劃發放對象有3類型，包括通過客語認證、客語家庭成員、國小／國中／高中修讀客語課程及參與客家藝文競賽之師生。
 
-北美館對10月推出「坂本龍一｜觀音．聽時」展，因應觀眾當中意，會來延長展期到2027年4月11號。坂本龍一紀錄片實體放映摎座談會也會登場，邀請觀眾報名參與。
+古秀妃說，客家幣2.0推出以後，收到很多鄉親建議，認為也應開放全民，因此再加碼提供全民可領取的管道，由擁有18萬會員、不分年齡學習客語的網路平台「哈客網路學院」作為擴大對象領取客家幣的管道。
 
-北美館表示，電影也係坂本龍一理解世界个重要方法，北美館摎公共電視合作推出「聽電影」放映系列，用坂本龍一摎電影之間个多重關係來做核心，線上放映策展單元「時空同步．經典再現：坂本龍一」，也會在2027年1月16號還有17號舉辦實體放映摎座談。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-dad01898.webp&q=75"></div><p align="center"><em>古秀妃表示，哈客網路學院網站設有許多語言專區，大家可以透過做測驗問卷、複習等時數累績。簡琬真攝</em></p>
 
-實體放映會精選2部坂本龍一个紀錄片，還有2部影響坂本龍一當深个經典電影「賊仔」摎「鏡仔」，邀請觀眾跈等佢个角度，行入厥創作摎思想世界，活動按算在2027年1月5號開放報名。
+古秀妃說，本次新增客家幣政策預算是2億元，不包含原先的3類對象，假使學客語的每個人都是以最高千元來計算，總共只有20萬份，鼓勵大家越早學越好，接續再去考客語認證，若通過又能拿到客家幣的獎勵。
 
-標籤：坂本龍一、天氣
+此外，客家幣2.0第一階段原3類對象自12月中起陸續發放，古秀妃說明，目前還沒收到的人不用擔心，因為資安問題，最晚會在1月15日前一定會讓大家收到。客委會會以E-mail傳送客家幣，民眾要當心客家幣的詐騙訊息，務必認明客委會唯一的官方專屬電子信箱「 [email protected] 」，並記得查看收件匣及垃圾郵件匣，不是官方的內容就不要點開。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-dad01928-2.webp&q=75"></div><p align="center"><em>古秀妃提醒，民眾當心客家幣的詐騙訊息，要認明官方唯一的電子郵件。簡琬真攝</em></p>
+
+客委會指出，擴大全民參與客家幣方案，經統計認證時數及審核資格後，由客家幣服務小組以電子郵件寄送專屬加密QR Code給民眾，有意參與 哈客網路學院 認證時數獎勵活動的民眾，請至「會員資料」頁面，確認姓名、身分證字號及電子郵件信箱等個人資料均已填寫完整且正確，並勾選同意授權使用個人資料等事項，以利後續客家幣發放作業。
+
+更多客家幣活動詳情請至 客家幣2.0活動官網 查詢，或洽客家幣免付費客服專線0800-525-168（服務時間為每日9時至18時）。
+
+標籤：全民、古秀妃、哈客網路學院、學客語、學習、官網、客委會、客家、客家委員會、客家幣
 
 
 ---
@@ -1286,40 +1338,6 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 
 ---
-### 台中友善石虎農作再添6生力軍　44農友守護82公頃棲地
-
-*2026-12-23 15:40｜廖文琪*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1798011607.webp&q=75"></div>
-
-【生活中心／台中報導】 台中 6位農友今日獲林保署頒發 友善石虎 農作標章，台中自2022年至今已累計44位農友通過認證，共同營造逾82公頃的友善農地。今年 保育共生地 再增11位農友申請，顯見近年農業生產的生態獲農友認同，林保署也鼓勵民眾消費支持友善農友，選購友善石虎農作標章的農產品。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-4-1.webp&q=75"></div><p align="center"><em>桃竹苗4千公頃金黃花海 油菜、向日葵接力迎新春</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-1-1.webp&q=75"></div><p align="center"><em>保存葉金萬派木工藝與蘇派交趾陶 苗栗「西湖天福宮」登錄歷史建築</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-6-e1798008657865.webp&q=75"></div><p align="center"><em>今日頒發友善石虎農作標章予新通過認證的6位農友，肯定農友採行友善耕作方式，為石虎及其他野生動物營造安全的生活環境。林保署台中分署提供</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1798007808.webp&q=75"></div><p align="center"><em>林保署邀請民眾選購友善石虎農作標章產品，以日常消費支持友善農友。林保署台中分署提供</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-oecm.webp&q=75"></div><p align="center"><em>農友田家瑞架設自動相機，記錄田區的野生動物，石虎現蹤成為生態紀錄中的亮點，相關資料亦為申請OECM的佐證之一。田家瑞提供</em></p>
-
-林保署台中分署今日在東勢林業文化園區舉辦「友善石虎邁向共生－2026臺中友善石虎農作標章頒布會」，頒發標章及證書予今年新取得認證的6位農友；現場同步展示友善石虎農作標章產品、農場生態影像及保育成果，及友善農產食材製作特色餐點，展現農友在友善耕作、農場經營及生態保育的多元實踐。
-
-台中位於石虎族群分布區域內，農地與周邊淺山森林、溪流等環境，是野生動物活動及移動的重要場域。台中分署表示，透過輔導農友採取友善耕作方式、維護農田生態環境，能降低農業活動對野生動物影響，亦有助於串聯周邊棲地，讓農業生產與自然保育並行。
-
-除標章外，分署近年也輔導農友參與「保育共生地」（OECM）認證，友善石虎農作標章，著重農產生產過程的友善措施，保育共生地則從整體農地及周邊環境出發，藉農民長期經營管理來維護棲地品質，透過認證讓農友以友善耕作成果為基礎，進一步轉化為具體、持續生態保育行動。
-
-2025年已有3位友善石虎農作標章農友通過保育共生地認證，總面積約2公頃；今年另有11位農友提出申請，顯示越來越多農友開始關注農場生態價值，並願意投入保育行動，讓友善農地逐步成為生物多樣性保育的重要據點。
-
-獲保育共生地認證「花果山下」的田家瑞表示，相機架設後記錄了石虎、大冠鷲、食蟹獴、藍腹鷴、穿山甲等保育類動物，並關心野生動物生活情形、數量增減、是否有潛在威脅等；他原以為保育是企業、政府責任，如今「知道自己也能參與其中，覺得很受鼓舞。」
-
-台中分署表示，保育除維護森林、自然棲地，也需要農地、社區及民間力量共同參與，未來將持續透過友善石虎農作標章、保育共生地及企業合作等方式，陪伴農友深化友善經營，並串聯更多在地農業與保育夥伴，讓保育融入日常生產與生活中；同時也邀請社會民眾透過消費支持友善農友，選購友善石虎農作標章產品。
-
-標籤：保育共生地、友善石滬、友善石虎農作標章、台中
-
-
----
 ### 「地獄罐頭」台中原客版！實測試吃魚豬醃生肉　臭酸撲鼻超美味
 
 *2022-07-14 12:22｜更新：2024-12-25 21:37｜玩樂中心*
@@ -1388,47 +1406,37 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 
 ---
-### 客家幣加碼20萬份！哈客網路學院線上學客語最高領1000元
+### 台中友善石虎農作再添6生力軍　44農友守護82公頃棲地
 
-*2026-12-23 16:06｜簡琬真*
+*2026-12-23 15:40｜廖文琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-20-1.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1798011607.webp&q=75"></div>
 
-【簡琬真／新北報導】全民都有機會拿到客家幣了！ 客家委員會 今（23）天宣布擴大 客家幣 2.0發放對象至一般民眾，只要到官方「 哈客網路學院 」語言學習專區取得認證時數，累計滿20小時可獲500元、滿30小時可獲1000元客家幣，自明年1月1日起至6月30日止分兩階段實施，限量20萬份，領完為止。
+【生活中心／台中報導】 台中 6位農友今日獲林保署頒發 友善石虎 農作標章，台中自2022年至今已累計44位農友通過認證，共同營造逾82公頃的友善農地。今年 保育共生地 再增11位農友申請，顯見近年農業生產的生態獲農友認同，林保署也鼓勵民眾消費支持友善農友，選購友善石虎農作標章的農產品。
 
-客委會主委古秀妃也推薦客家幣2.0新攻略「學完再考認證」，鼓勵大家越早學越好，接續再去考客語認證，若通過又能拿到客家幣的獎勵。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-4-1.webp&q=75"></div><p align="center"><em>桃竹苗4千公頃金黃花海 油菜、向日葵接力迎新春</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-1-8.webp&q=75"></div><p align="center"><em>17萬份客家幣領取資格一次看 最高5000元、12月中陸續發放</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-1-1.webp&q=75"></div><p align="center"><em>保存葉金萬派木工藝與蘇派交趾陶 苗栗「西湖天福宮」登錄歷史建築</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-dad01899-2.webp&q=75"></div><p align="center"><em>客委會主委古秀妃23日舉行客家幣2.0擴大發放對象記者會，談及將發放對象擴及至一般民眾，條件則是到官方「哈客網路學院」學客語累積學習時數。簡琬真攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-6-e1798008657865.webp&q=75"></div><p align="center"><em>今日頒發友善石虎農作標章予新通過認證的6位農友，肯定農友採行友善耕作方式，為石虎及其他野生動物營造安全的生活環境。林保署台中分署提供</em></p>
 
-古秀妃今天在客家幣2.0擴大發放對象記者會上表示，哈客網路學院網站設有許多語言專區，大家可以透過做測驗問卷、複習等時數累績，滿20小時有500元客家幣、30小時1000元客家幣，以身分證字號判別學習對象。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1798007808.webp&q=75"></div><p align="center"><em>林保署邀請民眾選購友善石虎農作標章產品，以日常消費支持友善農友。林保署台中分署提供</em></p>
 
-學習時數分成兩區間計算，第一階段是明年1月1日起至3月31日止，完成指定時數即於4月12日起先發放客家幣；第二階段則至6月30日止，將自7月12日起陸續發放。第1階段已部分領取者，可持續累計至第2階段補發差額，最高領1000元客家幣，使用期限至10月31日為止。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-oecm.webp&q=75"></div><p align="center"><em>農友田家瑞架設自動相機，記錄田區的野生動物，石虎現蹤成為生態紀錄中的亮點，相關資料亦為申請OECM的佐證之一。田家瑞提供</em></p>
 
-「任何人都能參加，不僅限國民身分證，即便是外國人有居留證也有資格。」客委會產經處補充。
+林保署台中分署今日在東勢林業文化園區舉辦「友善石虎邁向共生－2026臺中友善石虎農作標章頒布會」，頒發標章及證書予今年新取得認證的6位農友；現場同步展示友善石虎農作標章產品、農場生態影像及保育成果，及友善農產食材製作特色餐點，展現農友在友善耕作、農場經營及生態保育的多元實踐。
 
-古秀妃提醒，大家會以臉書（Facebook）、Google、LINE帳號等管道申請哈客網會員學習，務必選一個時數最高的帳號，不能把3個帳號加起來計算時數；另外，若是有2.0已領過客家幣的人，也可以上哈客網繼續學客語，領用身分資格互不排擠、可疊加拿幣。
+台中位於石虎族群分布區域內，農地與周邊淺山森林、溪流等環境，是野生動物活動及移動的重要場域。台中分署表示，透過輔導農友採取友善耕作方式、維護農田生態環境，能降低農業活動對野生動物影響，亦有助於串聯周邊棲地，讓農業生產與自然保育並行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-20.webp&q=75"></div><p align="center"><em>客委會客家幣2.0擴大新制一次看懂。客委會提供</em></p>
+除標章外，分署近年也輔導農友參與「保育共生地」（OECM）認證，友善石虎農作標章，著重農產生產過程的友善措施，保育共生地則從整體農地及周邊環境出發，藉農民長期經營管理來維護棲地品質，透過認證讓農友以友善耕作成果為基礎，進一步轉化為具體、持續生態保育行動。
 
-客家幣2.0以「建構講客生活圈、尋轉使用客語習慣」為核心，原規劃發放對象有3類型，包括通過客語認證、客語家庭成員、國小／國中／高中修讀客語課程及參與客家藝文競賽之師生。
+2025年已有3位友善石虎農作標章農友通過保育共生地認證，總面積約2公頃；今年另有11位農友提出申請，顯示越來越多農友開始關注農場生態價值，並願意投入保育行動，讓友善農地逐步成為生物多樣性保育的重要據點。
 
-古秀妃說，客家幣2.0推出以後，收到很多鄉親建議，認為也應開放全民，因此再加碼提供全民可領取的管道，由擁有18萬會員、不分年齡學習客語的網路平台「哈客網路學院」作為擴大對象領取客家幣的管道。
+獲保育共生地認證「花果山下」的田家瑞表示，相機架設後記錄了石虎、大冠鷲、食蟹獴、藍腹鷴、穿山甲等保育類動物，並關心野生動物生活情形、數量增減、是否有潛在威脅等；他原以為保育是企業、政府責任，如今「知道自己也能參與其中，覺得很受鼓舞。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-dad01898.webp&q=75"></div><p align="center"><em>古秀妃表示，哈客網路學院網站設有許多語言專區，大家可以透過做測驗問卷、複習等時數累績。簡琬真攝</em></p>
+台中分署表示，保育除維護森林、自然棲地，也需要農地、社區及民間力量共同參與，未來將持續透過友善石虎農作標章、保育共生地及企業合作等方式，陪伴農友深化友善經營，並串聯更多在地農業與保育夥伴，讓保育融入日常生產與生活中；同時也邀請社會民眾透過消費支持友善農友，選購友善石虎農作標章產品。
 
-古秀妃說，本次新增客家幣政策預算是2億元，不包含原先的3類對象，假使學客語的每個人都是以最高千元來計算，總共只有20萬份，鼓勵大家越早學越好，接續再去考客語認證，若通過又能拿到客家幣的獎勵。
-
-此外，客家幣2.0第一階段原3類對象自12月中起陸續發放，古秀妃說明，目前還沒收到的人不用擔心，因為資安問題，最晚會在1月15日前一定會讓大家收到。客委會會以E-mail傳送客家幣，民眾要當心客家幣的詐騙訊息，務必認明客委會唯一的官方專屬電子信箱「 [email protected] 」，並記得查看收件匣及垃圾郵件匣，不是官方的內容就不要點開。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-dad01928-2.webp&q=75"></div><p align="center"><em>古秀妃提醒，民眾當心客家幣的詐騙訊息，要認明官方唯一的電子郵件。簡琬真攝</em></p>
-
-客委會指出，擴大全民參與客家幣方案，經統計認證時數及審核資格後，由客家幣服務小組以電子郵件寄送專屬加密QR Code給民眾，有意參與 哈客網路學院 認證時數獎勵活動的民眾，請至「會員資料」頁面，確認姓名、身分證字號及電子郵件信箱等個人資料均已填寫完整且正確，並勾選同意授權使用個人資料等事項，以利後續客家幣發放作業。
-
-更多客家幣活動詳情請至 客家幣2.0活動官網 查詢，或洽客家幣免付費客服專線0800-525-168（服務時間為每日9時至18時）。
-
-標籤：全民、古秀妃、哈客網路學院、學客語、學習、官網、客委會、客家、客家委員會、客家幣
+標籤：保育共生地、友善石滬、友善石虎農作標章、台中
 
 
 ---
@@ -1604,38 +1612,6 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 
 ---
-### 台灣11月新生兒7923人　總人口連35個月負成長
-
-*2026-12-10 15:31｜蔡依璇*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75"></div>
-
-【生活中心／綜合報導】內政部統計，截至今年11月底，台灣人口數為2319萬7511人，總人口數較10月減少6489人，人口連續35個月負成長；11月新生兒為7923人，較10月減少112人，今年1至11月的新生兒共8萬5404人。
-
-內政部今（10）天公布2026年11月戶口統計資料，11月底人口數為2319萬7511人，與去年同月比較減少10萬8574人，平均每天減少297.46人，與上月比較減少6489人。
-
-新生兒方面，11月出生數為7923人，約每5.5分鐘出生一個嬰兒，折合年粗出生率為千分之4.15，較去年同月減少23人，較上月減少112人。
-
-就縣市別言，粗出生率最高為台東縣千分之6.46，其次為澎湖縣千分之6.39，再其次為雲林縣千分之5.41；最低為基隆市千分之2.28，其次為嘉義縣千分之3.20，再其次為台南市千分之3.65。
-
-死亡數部分，11月人口死亡數為1萬6676人，平均約每2.6分鐘1人死亡，折合年粗死亡率為千分之8.75，較去年同月增加1905人，較上月減少717人。就縣市別言，粗死亡率最高為嘉義縣千分之12.74，其次為台東縣千分之12.62，再其次為屏東縣千分之12.27；最低為連江縣千分之2.68，其次為新竹縣千分之7.14，再其次為桃園市千分之7.19。
-
-以今年前11月累積數字來看，死亡數18萬2879人，出生數8萬5404人，死亡人數超過出生數的2倍。
-
-攸關社會增加的遷入遷出人口部分，11月遷入人口數為5萬1835人，較去年同月減少7861人，較上月增加1276人；遷出人口數為4萬9571人，較去年同月減少8068人，較上月減少881人，淨遷入人口數為2264人。
-
-出生人數減死亡人數後，可計算出「人口自然增加」，台灣11月人口自然增加為負8753人（出生7923人減死亡1萬6676人）。
-
-此外，根據世界衛生組織定義，65歲以上老年人口占總人口比率達到7%時稱為「高齡化社會」，達到14%是「高齡社會」，若達20%稱為「超高齡社會」。
-
-就台灣人口數年齡層而言，11月底0至14歲人口數為258萬5546人，占總人口比率11.15%；15至64歲人口數為1576萬9367人，占67.98%；65歲以上人口數為484萬2598人，占20.88%。
-
-就縣市別言，0至14歲人口比率最高為新竹市14.61%，最低為金門縣7.48%；15至64歲人口比率最高為連江縣73.00%，最低為台北市63.44%；65歲以上人口比率最高為台北市25.04%，最低為新竹縣15.66%。
-
-標籤：11月新生兒、人口、人口統計、人口自然增加、人口遷徙、內政部統計、出生人數、台灣人口、少子化、死亡人數
-
-
----
 ### 520新內閣／古秀妃投身客家逾30年　豐富實務歷練成出線關鍵
 
 *2024-04-19 11:56｜更新：2024-04-19 11:56｜要聞中心*
@@ -1667,6 +1643,38 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 「語言」是重要政策 客委會準主委古秀妃：語言若存續，文化就存續
 
 標籤：古秀妃、客家委員會
+
+
+---
+### 台灣11月新生兒7923人　總人口連35個月負成長
+
+*2026-12-10 15:31｜蔡依璇*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75"></div>
+
+【生活中心／綜合報導】內政部統計，截至今年11月底，台灣人口數為2319萬7511人，總人口數較10月減少6489人，人口連續35個月負成長；11月新生兒為7923人，較10月減少112人，今年1至11月的新生兒共8萬5404人。
+
+內政部今（10）天公布2026年11月戶口統計資料，11月底人口數為2319萬7511人，與去年同月比較減少10萬8574人，平均每天減少297.46人，與上月比較減少6489人。
+
+新生兒方面，11月出生數為7923人，約每5.5分鐘出生一個嬰兒，折合年粗出生率為千分之4.15，較去年同月減少23人，較上月減少112人。
+
+就縣市別言，粗出生率最高為台東縣千分之6.46，其次為澎湖縣千分之6.39，再其次為雲林縣千分之5.41；最低為基隆市千分之2.28，其次為嘉義縣千分之3.20，再其次為台南市千分之3.65。
+
+死亡數部分，11月人口死亡數為1萬6676人，平均約每2.6分鐘1人死亡，折合年粗死亡率為千分之8.75，較去年同月增加1905人，較上月減少717人。就縣市別言，粗死亡率最高為嘉義縣千分之12.74，其次為台東縣千分之12.62，再其次為屏東縣千分之12.27；最低為連江縣千分之2.68，其次為新竹縣千分之7.14，再其次為桃園市千分之7.19。
+
+以今年前11月累積數字來看，死亡數18萬2879人，出生數8萬5404人，死亡人數超過出生數的2倍。
+
+攸關社會增加的遷入遷出人口部分，11月遷入人口數為5萬1835人，較去年同月減少7861人，較上月增加1276人；遷出人口數為4萬9571人，較去年同月減少8068人，較上月減少881人，淨遷入人口數為2264人。
+
+出生人數減死亡人數後，可計算出「人口自然增加」，台灣11月人口自然增加為負8753人（出生7923人減死亡1萬6676人）。
+
+此外，根據世界衛生組織定義，65歲以上老年人口占總人口比率達到7%時稱為「高齡化社會」，達到14%是「高齡社會」，若達20%稱為「超高齡社會」。
+
+就台灣人口數年齡層而言，11月底0至14歲人口數為258萬5546人，占總人口比率11.15%；15至64歲人口數為1576萬9367人，占67.98%；65歲以上人口數為484萬2598人，占20.88%。
+
+就縣市別言，0至14歲人口比率最高為新竹市14.61%，最低為金門縣7.48%；15至64歲人口比率最高為連江縣73.00%，最低為台北市63.44%；65歲以上人口比率最高為台北市25.04%，最低為新竹縣15.66%。
+
+標籤：11月新生兒、人口、人口統計、人口自然增加、人口遷徙、內政部統計、出生人數、台灣人口、少子化、死亡人數
 
 
 ---
@@ -2070,6 +2078,36 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 
 ---
+### 可愛爆擊！「小肚臍一口凸」　傳承40年的好滋味
+
+*2024-09-05 14:43｜范修語*
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/09/hakkanews.tw-2024-09-05_14-25-47_453175-jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+【宋佩遙、范修語／苗栗報導】出爐嘍！苗栗市幸福餅店第二代的黃家豪（Marcus）端著一盤剛出爐的「小肚臍一口凸」，現場眾人直接被排列整齊的小肚臍餅可愛爆擊，能一口吃下的大小，讓人不自覺地一口接一口。國外返鄉的Marcus，傳承爸爸40多年好手藝，讓苗栗這份經典伴手禮繼續溫暖每一位顧客的心。
+
+Marcus提到十幾年前，苗栗縣文化局認證肚臍餅為苗栗縣伴手禮，舉辦相關競賽，爸爸黃阿四看到金莎花束正流行，靈機一動，將肚臍餅改良成小顆型態，做成小肚臍餅花束，成為傳統產業的新型態轉變，受到許多人的喜愛。而後就將小肚臍餅製作成伴手禮，更申請專利成為現在的「小肚臍一口凸」。
+
+肚臍餅是苗栗特產，擁有百年以上的歷史，由來眾說紛紜：其一為日據時代，因日本技師思念家鄉的和菓子，與苗栗在地糕餅師合作，用綠豆、地瓜等食材研發了肚臍餅；其二為台灣農業社會，婦人背著小孩務農，小孩飢餓哭鬧，婦人靈機一動將隨處可見的地瓜削成奶頭形狀，讓小孩吸允，糕餅師傅看到了就將地瓜製成奶頭形狀的餅，最終改良為綠豆替代，並命名為綠豆凸，流傳至今；其三則是中秋節有大量綠豆餅（綠豆椪）需求，因師傅忙得不可開交，偷工減料將未包妥的綠豆餅草草出貨，沒想到「露餡」的綠豆餅不但沒被消費者罵，反而大受歡迎。
+
+原本在南苗市場內的幸福城烘焙屋，是苗栗人從小吃到大的餅店，因為創始人黃阿四中風倒下，這兩年由原先在國外工作的兒子Marcus返鄉接手，目前店址也搬到苗栗市中正路上。鑽研歐式麵包的Marcus，長年在國外奔波當烘焙顧問，在國外打拚15年，很少返家。2019年底，Covid19疫情爆發，打亂了Marcus所有美好夢想——在澳洲伯斯開設連鎖烘焙坊。他表示，澳洲封城讓他規劃好的四、五家店，一夕之間成為泡沫，甚至連人都被困住無法離開。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F09%2Fhakkanews.tw-2024-09-05_11-25-40_260919.jpg&q=75"></div><p align="center"><em>餅店二代黃家豪（Marcus），在國外打拼15年，返鄉接手40年餅店。范修語攝</em></p>
+
+Marcus說他在國外擔任烘焙顧問，幾乎每年都會到不同國家協助企業成立烘焙品牌，從研發、裝潢、培訓團隊等等，有一群一起朝著夢想前進的夥伴。無奈新冠疫情爆發、澳洲封城，一年的時間，什麼事情都無法推進，房租、生活費持續燒，直到2021年返鄉，接手爸爸經營40多年的老餅店。雖然爸爸黃阿四不曾強迫他或弟弟接手家業，Marcus還是決定讓經營40多年的「幸福城烘焙屋」延續下去。
+
+新冠疫情期間是Marcus的人生低谷，事業賠了很多錢，崩潰好幾年。接手家業後，他成立餅店的Line群組，許多可愛的「群友」加油鼓勵他，也會在群組內許願想要吃什麼麵包、甜點，讓他找回做烘焙的熱情。Marcus說，群友會提醒他要照顧自己身體，知道他整天待在店內還特地購買其他地方的甜點麵包送給他參考，讓他很暖心。
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/09/hakkanews.tw-2024-09-05_11-25-38_017831-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>「小肚臍一口凸」是苗栗縣認證的苗栗伴手禮。范修語攝</em></p>
+
+Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪在他身邊共同打拚。Marcus坦言「壓力是很大的。」當年曾在雲南開店，卻在半年間關門倒閉；也曾在台北開過連鎖甜點店，風光一時。隨著歲數增長，遇到太太後，才讓自己平靜下來，資金運用更加謹慎。
+
+對於未來，Marcus期望能夠提升餅店的產量，解決物流、保存問題，機會在高速公路休息站佈局，一關一關的解決問題。烘焙業工作時數非常長，Marcus不敢想太多，他表示先著重眼前，中秋檔期訂單完成後，會先休息一陣子，好好充電後，再帶來更多美味的麵包、甜點、小肚臍餅給所有支持「幸福城」的粉絲們。
+
+標籤：中秋節、伴手禮、小肚臍一口凸、小肚臍餅、幸福城烘焙屋、幸福餅家、苗栗伴手禮
+
+
+---
 ### 美食絕品！客庄七大經典粄食　沒吃過別說懂客家
 
 *2022-03-24 11:45｜更新：2022-03-28 09:08｜生活中心*
@@ -2109,36 +2147,6 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 牛搵水是傳統客家族群耕田休息時所吃的點心，因為外型好似水牛泡在水中，而得此名。雖然是粢粑的一種，但因做法與吃法不同而比粢粑更Q，冷卻後不但不會硬掉，口感反而更好。可以沾著黑糖薑汁、花生、芝麻等等一起吃，風味絕佳。
 
 標籤：牛搵水、米篩目、粄條、粢粑、菜包
-
-
----
-### 可愛爆擊！「小肚臍一口凸」　傳承40年的好滋味
-
-*2024-09-05 14:43｜范修語*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F09%2Fhakkanews.tw-2024-09-05_14-25-47_453175-jpg.webp&q=75"></div>
-
-【宋佩遙、范修語／苗栗報導】出爐嘍！苗栗市幸福餅店第二代的黃家豪（Marcus）端著一盤剛出爐的「小肚臍一口凸」，現場眾人直接被排列整齊的小肚臍餅可愛爆擊，能一口吃下的大小，讓人不自覺地一口接一口。國外返鄉的Marcus，傳承爸爸40多年好手藝，讓苗栗這份經典伴手禮繼續溫暖每一位顧客的心。
-
-Marcus提到十幾年前，苗栗縣文化局認證肚臍餅為苗栗縣伴手禮，舉辦相關競賽，爸爸黃阿四看到金莎花束正流行，靈機一動，將肚臍餅改良成小顆型態，做成小肚臍餅花束，成為傳統產業的新型態轉變，受到許多人的喜愛。而後就將小肚臍餅製作成伴手禮，更申請專利成為現在的「小肚臍一口凸」。
-
-肚臍餅是苗栗特產，擁有百年以上的歷史，由來眾說紛紜：其一為日據時代，因日本技師思念家鄉的和菓子，與苗栗在地糕餅師合作，用綠豆、地瓜等食材研發了肚臍餅；其二為台灣農業社會，婦人背著小孩務農，小孩飢餓哭鬧，婦人靈機一動將隨處可見的地瓜削成奶頭形狀，讓小孩吸允，糕餅師傅看到了就將地瓜製成奶頭形狀的餅，最終改良為綠豆替代，並命名為綠豆凸，流傳至今；其三則是中秋節有大量綠豆餅（綠豆椪）需求，因師傅忙得不可開交，偷工減料將未包妥的綠豆餅草草出貨，沒想到「露餡」的綠豆餅不但沒被消費者罵，反而大受歡迎。
-
-原本在南苗市場內的幸福城烘焙屋，是苗栗人從小吃到大的餅店，因為創始人黃阿四中風倒下，這兩年由原先在國外工作的兒子Marcus返鄉接手，目前店址也搬到苗栗市中正路上。鑽研歐式麵包的Marcus，長年在國外奔波當烘焙顧問，在國外打拚15年，很少返家。2019年底，Covid19疫情爆發，打亂了Marcus所有美好夢想——在澳洲伯斯開設連鎖烘焙坊。他表示，澳洲封城讓他規劃好的四、五家店，一夕之間成為泡沫，甚至連人都被困住無法離開。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F09%2Fhakkanews.tw-2024-09-05_11-25-40_260919.jpg&q=75"></div><p align="center"><em>餅店二代黃家豪（Marcus），在國外打拼15年，返鄉接手40年餅店。范修語攝</em></p>
-
-Marcus說他在國外擔任烘焙顧問，幾乎每年都會到不同國家協助企業成立烘焙品牌，從研發、裝潢、培訓團隊等等，有一群一起朝著夢想前進的夥伴。無奈新冠疫情爆發、澳洲封城，一年的時間，什麼事情都無法推進，房租、生活費持續燒，直到2021年返鄉，接手爸爸經營40多年的老餅店。雖然爸爸黃阿四不曾強迫他或弟弟接手家業，Marcus還是決定讓經營40多年的「幸福城烘焙屋」延續下去。
-
-新冠疫情期間是Marcus的人生低谷，事業賠了很多錢，崩潰好幾年。接手家業後，他成立餅店的Line群組，許多可愛的「群友」加油鼓勵他，也會在群組內許願想要吃什麼麵包、甜點，讓他找回做烘焙的熱情。Marcus說，群友會提醒他要照顧自己身體，知道他整天待在店內還特地購買其他地方的甜點麵包送給他參考，讓他很暖心。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F09%2Fhakkanews.tw-2024-09-05_11-25-38_017831-jpg.webp&q=75"></div><p align="center"><em>「小肚臍一口凸」是苗栗縣認證的苗栗伴手禮。范修語攝</em></p>
-
-Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪在他身邊共同打拚。Marcus坦言「壓力是很大的。」當年曾在雲南開店，卻在半年間關門倒閉；也曾在台北開過連鎖甜點店，風光一時。隨著歲數增長，遇到太太後，才讓自己平靜下來，資金運用更加謹慎。
-
-對於未來，Marcus期望能夠提升餅店的產量，解決物流、保存問題，機會在高速公路休息站佈局，一關一關的解決問題。烘焙業工作時數非常長，Marcus不敢想太多，他表示先著重眼前，中秋檔期訂單完成後，會先休息一陣子，好好充電後，再帶來更多美味的麵包、甜點、小肚臍餅給所有支持「幸福城」的粉絲們。
-
-標籤：中秋節、伴手禮、小肚臍一口凸、小肚臍餅、幸福城烘焙屋、幸福餅家、苗栗伴手禮
 
 
 ---
@@ -3626,26 +3634,6 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 
 ---
-### 新北捷運跨年不打烊　12/31連續營運42小時
-
-*2026-12-29 16:05｜宋涵葳*
-
-新北捷運跨年不打烊 12/31連續營運42小時 【宋涵葳／臺中東勢大埔腔】為因應2027年雙北各地跨年活動及散場人潮，新北捷運公司今天表示，環狀線、三鶯線、淡海及安坑輕軌將自12月31日上午6時起至116年1月1日深夜12時止，連續營運42小時不打烊。 台北捷運公司也表示，配合台北市政府前廣場跨年晚會，自12月31日6...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-29-5d0fbacd5950e24f732df0d36e1cbd37.webp&q=75"></div>
-
-【宋涵葳／臺中東勢大埔腔】為因應2027年雙北各地跨年活動及散場人潮，新北捷運公司今天表示，環狀線、三鶯線、淡海及安坑輕軌將自12月31日上午6時起至116年1月1日深夜12時止，連續營運42小時不打烊。 台北捷運公司也表示，配合台北市政府前廣場跨年晚會，自12月31日6時至116年1月1日晚間12時，連續42小時不收班，小碧潭支線及新北投支線除外。 新北捷運公司指出，各路線通宵營運服務班距調整，環狀線為12月31日晚間11時至元旦凌晨1時，班距約12分鐘，凌晨1時至上午6時，班距約15分鐘；另元旦凌晨零時至上午6時， 三鶯線班距約10到25分鐘、淡海及安坑輕軌班距約30分鐘。 (中央社)
-
-大專校院校務資訊公開平台今天更新資料，私校工會理事長尤榮輝提醒，考生、家長在選校系時，不能只看「註冊率」，應綜合評估學校財務情況、招生名額、境外生人數等數據。 教育部今天公布115學年大專新生註冊率，僅有台東專科學校（35.48%）、吳鳳科技大學（57.59%）、樹德科技大學（58.46% ）3校低於6成（不含宗教學院），校數是近7年新低。 尤榮輝今天表示，115學年私立大專日間部學士班整體註冊率超過9成，新生人數比去年增加約7.4%，看似情況好轉，但如果扣除境外生，近5年（110學年到115學年）其實流失了超過1.3萬人，減幅達13.4%。 (中央社)
-
-為因應2027年雙北各地跨年活動還有散場人潮，新北捷運公司今晡日表示，環狀線、三鶯線、淡海還有安坑輕軌會對12月31朝晨6點開始到116年1月初1半夜12點為止，連續營運42點鐘無歇睏。 台北捷運公司乜表示，配合台北市政府前廣場跨年晚會，對12月31朝晨6點到116年1月初1半夜12點，連續42點鐘無收班，小碧潭支線還有新北投支線除外。 新北捷運公司表示，各路線會歸夜營運服務車枋之間个時間乜會調整，環狀線係12月31暗晡頭11點到元旦半夜1點，車枋同車枋之間个時間大約係12分鐘，半夜1點到朝晨6點，車枋同車枋之間个時間大約係15分鐘；另外元旦半夜零點到朝晨6點， 三鶯線車枋个時間距離大約係10到25分鐘、淡海還有安坑輕軌个車枋距離大約係30分鐘。
-
-大專校院校務資訊公開平台今晡日更新資料，私立學校產業工會理事長尤榮輝提醒，學生、家長在選學校科系个時，使毋得單淨看「註冊率」忒等，還愛綜合評估學校財務情況、招生名額、境外學生人數等數據。 教育部今晡日公布115學年大專新生註冊率，單淨有台東專科學校（35.48%）、吳鳳科技大學（57.59%）、樹德科技大學（58.46% ）這3間學校低過6成（不含宗教學院），學校數量係這7年个新低。 尤榮輝今晡日表示，115學年私立大專日間部學士班整體註冊率超過9成，新生人數比舊年增加差毋多7.4%，看起來當像情形變好，毋過假使扣除境外學生，這5年其實流撇了超過1.3萬人，斯係110學年到115學年，減少个情形有到13.4%。
-
-標籤：台北捷運、大專校院、新北捷運、跨年活動
-
-
----
 ### 會計碩士返香山用九降風曬烏魚子　吸引黑白大廚光臨
 
 *2026-02-16 16:00｜章倩萍*
@@ -3796,21 +3784,21 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 *2026-02-21 13:00｜洪藝晅*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-12-20262-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-12-20262-1.webp&q=75"></div>
 
 編按：根據客家委員會2021年「全國客家人口基礎資料調查研究」，彰化縣設籍人口約126萬人，推估客家人口占比7.84%、約有9萬9千餘人。這些客家族群主要分布於「南彰化」地區，包括員林、永靖、二林、埔心、溪湖等13個鄉鎮，形塑獨特且低調的客底文化，然而隨著世代更迭與閩客族群融合，曾經鮮明的語言、生活記憶與文化印跡，也逐漸模糊……
 
 【洪藝晅、朱愷元／彰化報導】實地走訪擁有客底色彩的彰化員林，試圖捕捉「客家」在地方留下的痕跡。來自市場街邊的「阿嬤客家麻糬」，有多種包餡口味跟經典客家粢粑，許多網友看地圖導航慕名前來，北上前的思鄉遊子也會特意買上一盒；市場轉角一過，即是米篩目一條街，有在地人大推的早餐組合「米篩目＋肉速尾」。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-1-2.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>實地走訪擁有客底色彩的彰化員林，試圖捕捉「客家」在地方留下的痕跡。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-1-2.webp&q=75"></div><p align="center"><em>實地走訪擁有客底色彩的彰化員林，試圖捕捉「客家」在地方留下的痕跡。朱愷元攝</em></p>
 
 週六一早，緩步走向彰化員林第一市場，位於民生路與中正路的交叉口及延伸的博愛路，當地人都稱它「一市仔」，空氣中混合蒸氣與米香，還有專屬早市的喧鬧聲，攤販們忙著備料，機車與行人穿梭其間。
 
 員林第一市場中，擺著一張矮桌、架起一把陽傘，82歲阿嬤包著麻糬動作相當俐落，不到5秒就能完成一顆，位在小攤斜左方的落地招牌寫著「客家麻糬」，我們好奇地詢問店名由來，阿嬤用河洛話笑喊：「是我自己想的，然後大家都說『讚啦！對啦！簡單明瞭』。」
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>剛開始在市場賣水果25年，如今賣麻糬也過了25年，在這個市場度過半百時光。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-0.webp&q=75"></div><p align="center"><em>剛開始在市場賣水果25年，如今賣麻糬也過了25年，在這個市場度過半百時光。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-3.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>每日現做的糍粑。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-3.webp&q=75"></div><p align="center"><em>每日現做的糍粑。朱愷元攝</em></p>
 
 最開始在市場賣水果25年，如今賣麻糬也過了25年，待在這個市場已有半百時光。她說：「以前會把土芭樂切一切，用成一包一包賣，賣到後面啊就有水果行，我這個比較小攤就比較沒人買。」由於女婿是苗栗客家人，因緣際會下轉而賣起麻糬。
 
@@ -3818,9 +3806,9 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 攤面左側擺放著不包餡的傳統客家粢粑，阿嬤分享，傳統的也很多人喜歡，因為要吃多少就自己捏出來，直言「就是趣味啦（台語，就是好玩啦）」，也有不少客人準備返程回北部，順道來買麻糬，「有包餡的比較方便吃，他們就在車上吃掉。」
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-4.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿嬤分享，傳統的也很多人喜歡，因為要吃多少就自己捏出來，直言「就是趣味啦（就是好玩啦）」。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-4.webp&q=75"></div><p align="center"><em>阿嬤分享，傳統的也很多人喜歡，因為要吃多少就自己捏出來，直言「就是趣味啦（就是好玩啦）」。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-7.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿婆首選口味是「芝麻」，直呼「長輩都比較愛傳統口味」。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-7.webp&q=75"></div><p align="center"><em>阿婆首選口味是「芝麻」，直呼「長輩都比較愛傳統口味」。朱愷元攝</em></p>
 
 我們好奇賣麻糬是否也有淡旺季之說，她點頭說：「因為夏天大家都愛喝飲料、吃冰，所以反而冬天麻糬比較受歡迎。」不過過年前幾天，阿嬤會暫停販售麻糬，改賣甜粄（甜粿），因為大家要拜天公，直到大年初一才會再恢復賣麻糬。
 
@@ -3828,33 +3816,33 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 訪問最後，我們詢問阿嬤的姓名，她害羞喊道「大家都叫我阿嬤啦，賣麻糬的、阿婆也可以。」
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-6.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>82歲阿嬤包著糍粑動作相當俐落，不到5秒就能完成一顆，攝影記者甚至無法跟上阿嬤。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-6.webp&q=75"></div><p align="center"><em>82歲阿嬤包著糍粑動作相當俐落，不到5秒就能完成一顆，攝影記者甚至無法跟上阿嬤。朱愷元攝</em></p>
 
 麻糬外皮軟糯細緻，入口咀嚼不黏牙，還能吃出濃郁米香，紅豆內餡保有顆粒感、香甜綿密，但外層花生粉僅有純粹香氣，使整體甜而不膩；花生內餡與外粉風味、層次都不同，糖粉比例恰到好處；芝麻內餡香氣迷人，是經典傳統味的第一首選；菜脯一咬下，帶著脆口與鹹香，在甜味之餘增添一份獨特。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-02-1-5.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>麻糬外皮軟糯細緻，入口咀嚼不黏牙，還能吃出濃郁米香，紅豆內餡保有顆粒感、香甜綿密，但外層花生粉僅有純粹香氣，使整體甜而不膩。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-02-1-5.webp&q=75"></div><p align="center"><em>麻糬外皮軟糯細緻，入口咀嚼不黏牙，還能吃出濃郁米香，紅豆內餡保有顆粒感、香甜綿密，但外層花生粉僅有純粹香氣，使整體甜而不膩。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-8.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>麻糬外皮軟糯細緻，入口咀嚼不黏牙，還能吃出濃郁米香。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-8.webp&q=75"></div><p align="center"><em>麻糬外皮軟糯細緻，入口咀嚼不黏牙，還能吃出濃郁米香。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-10.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>自己已有許多回頭客，甚至有從台中清水的客人專程來訪。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-10.webp&q=75"></div><p align="center"><em>自己已有許多回頭客，甚至有從台中清水的客人專程來訪。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-11.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>談起工作的辛苦，阿嬤只是輕笑：「做任何工作，沒有一件事輕鬆的，大家都辛苦啦。」、「做佮意就好矣（做喜歡就好了）」阿嬤說。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-11.webp&q=75"></div><p align="center"><em>談起工作的辛苦，阿嬤只是輕笑：「做任何工作，沒有一件事輕鬆的，大家都辛苦啦。」、「做佮意就好矣（做喜歡就好了）」阿嬤說。朱愷元攝</em></p>
 
 轉進博愛路，短短一百公尺內就有6間店有賣米篩目。《客新聞》記者好奇詢問菜攤大哥源由，他笑稱，像南部是吃滷肉飯、炒麵，員林就是賣米苔目、拉仔麵，然後口味鹹甜適中。他補充，自已從小就是這樣吃，要說它是「員林人早餐」一點也不為過。
 
 臨走前，大哥吩咐道，點了米苔目後一定要再點「肉速尾」，直呼「沒有搭肉速尾，吃起來就不對味了。」正當我們疑惑這3字拼揍起來的陌生詞語，大哥二話不說熱情帶路，帶我們到對面老店代點：「老闆，幫兩位記者來兩碗米苔目跟肉速尾。」
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-15.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>轉進博愛路，短短一百公尺內就有6間店有賣米篩目。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-15.webp&q=75"></div><p align="center"><em>轉進博愛路，短短一百公尺內就有6間店有賣米篩目。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-21.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>「肉速尾」汆燙後切片，再淋上醬油膏、蒜末與薑絲。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-21.webp&q=75"></div><p align="center"><em>「肉速尾」汆燙後切片，再淋上醬油膏、蒜末與薑絲。朱愷元攝</em></p>
 
 豬隻里肌尾端部位，一頭豬僅有兩片，數量稀少。簡單川燙後，肉質軟嫩Q彈，咀嚼久後會有鮮甜肉香。根據網路上資訊，其名稱可能源自日語「ロース」（Roosu），傳入台灣後音譯為「Lòo-suh」，再加上「尾」形容邊角部位。
 
 已有70年歷史的老店，簡潔明瞭的招牌寫著單字「火」，一眼望去以陶盤盛裝的白胖米篩目特別討喜，內用與外帶人潮接踵而來，但老闆們的手腳相當流利，不到5分鐘美味全上桌，一口咬下主角——米篩目，口感不同於南部客庄的Q彈口感，員林的米篩目「米感更重」，輕輕用舌尖一推，就能感受到濃厚米香，搭配的高湯清澈爽口，少許韭菜和油蔥則是點綴提味，坐在對桌的大哥熱情推薦「蒜泥要加爆」，讓湯頭層次瞬間鮮明、濃厚。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-27.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>高湯清澈爽口，搭上少許韭菜和油蔥點綴提味。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-27.webp&q=75"></div><p align="center"><em>高湯清澈爽口，搭上少許韭菜和油蔥點綴提味。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-23.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>員林的米篩目「米感更重」，輕輕用舌尖一推，就能感受到濃厚米香。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-23.webp&q=75"></div><p align="center"><em>員林的米篩目「米感更重」，輕輕用舌尖一推，就能感受到濃厚米香。朱愷元攝</em></p>
 
 汆燙後切片，再淋上醬油膏、蒜末與薑絲，外表看似簡單的「肉速尾」，一口咬下Q彈柔嫩、尾韻甘甜，正當記者細細品味時，老闆喊道「肉速尾攏無啊」，早上10點不到限量美味已售罄。
 
@@ -3945,3 +3933,53 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 老一輩常說：「寧賣祖宗田，不忘祖宗言。」鍾老那句話不需要修正；我們該做的，是讓它永遠不必應驗。
 
 標籤：客家話、客語、客語復振、李鴻欣、蕭新煌、鍾肇政
+
+
+---
+### 何來美／收冬戲酬天神　看堂號吃拜拜
+
+*2026-12-25 10:00｜更新：2026-12-28 09:34｜廖文琪*
+
+文∕何來美（資深媒體人） 冬至前迎來今年首波寒流，「食完冬節粄又添一歲了」。歲末寒冬也是感恩的季節，西方有感恩節，客家人亦有「春祈冬酬」的「還天神福」，演收冬戲酬神，感謝上蒼一年來的賜福，並宴請親友聯誼，熱鬧又溫馨。 客家人崇祀五穀爺，也拜三官大帝，即天官、地官、水官大帝，分掌天、地、水，即天官賜福、地官赦罪、水官解厄...
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-1-1.webp?w=1200&ssl=1&quality=75"></div>
+
+冬至前迎來今年首波寒流，「食完冬節粄又添一歲了」。歲末寒冬也是感恩的季節，西方有感恩節，客家人亦有「春祈冬酬」的「還天神福」，演 收冬戲 酬神，感謝上蒼一年來的賜福，並宴請親友聯誼，熱鬧又溫馨。
+
+客家人崇祀五穀爺，也拜三官大帝，即天官、地官、水官大帝，分掌天、地、水，即天官賜福、地官赦罪、水官解厄，有些庄頭建廟祭祀，無廟者則輪祀「三官爐」，祈求地方風調雨順，物阜年豐。
+
+下元節（農曆10月15日）水官大帝聖誕，那天過後到年終，少數地方還延到明年開春「許天神」前，都是演平安戲（收冬戲）「還天神」的季節，此時二期稻作已收割，雖有人種裡作，但已算農閒，人與大地都休養生息，也是親友互訪酬酢的季節。
+
+「你帶老弟去看戲，看到『盧江堂』都係恩何姓宗親，就講你係阿有坤介倈仔，佢兜就會請你兄弟食澎湃，毋使驚。臨暗時節，在樟樹伯公等阿爸，阿爸會載你兄弟轉。」
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-17-1-4.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>何來美／廖志坤遺愛中港溪學子卅載</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-2026-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>何來美／苗栗縣選風變了嗎？</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-1960.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>民國49年（1960）公館鄉五鶴山五穀宮打大醮（慶成福醮），廟旁豎了五根燈篙，當時廟前廣場還很小，週邊道路設施也差。何來美翻攝</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-file-1798075025.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>公館鄉五鶴山五穀宮目前風貌，全台有廿餘座五穀廟是由此宮分香出去。何來美攝</em></p>
+
+1960年公館鄉五鶴山五穀宮打大醮（慶成福醮），在下三庄（五穀、鶴岡、尖山）搭了多座醮壇，我剛上小學，駕四輪長頸鐵牛車營生的父親，要我帶三弟去看熱鬧，並說下三庄堂號貼「盧江堂」的都是何姓宗親，給他們請沒關係。
+
+「盧江堂」宗親雖多，但我膽怯那敢隨便進去？想到去年曾跟父親到阿成伯家作客，他待人很親切，乃到阿成伯家，表明是「阿坤介倈仔」，阿成伯也沒怠慢小客人，跟著大人共桌用餐，且頻頻夾菜說「愛食飽來哦！」。
+
+主人先上鹹湯圓當點心，再上白斬土雞、爌肉、炆筍乾、炒下水、炒豆皮、蘿蔔排骨湯……等客家菜餚。宴罷，向阿成伯道謝，除逛幾座醮壇，也到五穀宮戲棚下「鬥鬧熱」。那時怎知戲棚上演的是「薛丁山大戰樊梨花」，還是「北宋楊家將，換王沒換將」……，想的是令人垂涎的糖葫蘆，可是口袋裡卻沒半毛錢。
+
+傍晚帶著三弟在樟樹伯公等父親，遠遠就聽到父親啼啼達達的鐵牛聲與叫我的吆喝聲，發現平日載貨的鐵牛車，竟滿載著乘客，每人收費五毛錢，在那謀生艱困，交通仍不便的年代，父親也能急中生智生財。
+
+我跟一位朋友回顧66年前「看堂號吃拜拜」的往事，他則回我幻滅的「戲夢人生」。他童年很喜歡到戲棚下看戲，也不見得看得懂，卻很羡慕他們「出將」、「入相」的戲劇人生。
+
+有年春節後，他卓蘭老家演收冬戲，看到戲棚上反串呂布的女伶威風凜凜，下了戲棚卻發現她給嬰兒餵奶，被他好奇發現，她竟問他是否住在附近？能否請你媽媽幫忙燒個熱水給嬰兒洗澡？他回家告訴母親，母親馬上燒了盆熱水，也幫忙給嬰兒洗澡，竟發現嬰兒還未滿月，女伶未做完月子。
+
+那時鍋裡正在蒸發粄，女伶聞到粄香猛吞口水，母親惻隱之心油然而生，待她抱著嬰兒離去後，母親叫他端了一大盤發粄到戲棚下，馬上被戲班演員一掃而空，結果那天他母親連蒸了三盤。
+
+值年爐主安排戲班在附近學校教室打地鋪，地上鋪滿稻草，一蚊帳一家人，環境雜亂，第二天收冬戲結束，他看著戲班共乘輛鐵牛車離去，續往下一個庄頭演戲，個個睡眼惺忪，他的「戲夢人生」也隨之幻滅。
+
+客家庄平安戲，以前各庄頭都錯開，以公館鄉來說，早年上八庄、下三庄、福基、石圍墻日期均不同，後來為了節約，上八庄與下三庄才訂為同一天，但1990年代「台灣錢淹腳目」，公館大拜拜的流水席，幾以街巷為單位請外燴辦桌，卻因車輛人潮太多，赴宴客人常被塞在途中，讓主人與客人都心急。如今各地已很少演收冬戲，更莫說辦桌請客了，熱鬧場景也已成追憶。
+
+先父年少學過子弟班，曾粉墨登場，退休後也常跟戲班四處看戲，如今廟會已很少演收冬戲，他若還健在，也定悵然若失。
+
+「收一季冬，聚一庄人。𠊎兜一棚戲，謝天地，惜人情，邀請您共下鬥鬧熱！」收到客委會主委古秀妃的「收冬戲」邀請函，由多家劇團共演13場，且多數在宮廟前演出，應多少也能勾起老一輩的回憶吧！
+
+標籤：三官大帝、三官爐、上八庄、下三庄、下元節、五穀宮、何來美、公館鄉、冬節、冬至

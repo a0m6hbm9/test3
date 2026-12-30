@@ -2,7 +2,7 @@
 
 *2026-12-30 07:34*
 
-Trump says Marco Rubio is having "extremely good talks" with Cuban figures, but warns Washington's patience is not unlimited.
+The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in "violation of international law".
 
 
 ---
@@ -54,9 +54,9 @@ Rob Cross produces stunning display to end Beau Greaves' World Darts Championshi
 
 
 ---
-### 'Giant of Northern Soul' DJ Russ Winstanley dies
+### 'Giant of Northern Soul' Russ Winstanley dies
 
-*2026-12-29 22:12*
+*2026-12-30 08:32*
 
 Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.
 
@@ -102,6 +102,14 @@ Alina Fernández, who lives in the US, says she hopes that military action again
 
 
 ---
+### Why US strike on Cuba won't play out like its attack on Venezuela
+
+*2026-12-29 18:35*
+
+The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.
+
+
+---
 ### US strike on Havana in maps and images
 
 *2026-12-29 13:34*
@@ -115,14 +123,6 @@ Satellite images showed at least one building had been almost entirely destroyed
 *2026-12-29 15:03*
 
 While some Americans have welcomed the military action, others worry about the potential for involvement in another conflict.
-
-
----
-### Why US strike on Cuba won't play out like its attack on Venezuela
-
-*2026-12-29 18:35*
-
-The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.
 
 
 ---
@@ -142,11 +142,11 @@ Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.
 
 
 ---
-### 'She's world class' - Beau Greaves' historic run is just the start for darts world's new star
+### How a horrific accident gave a Hollywood stuntwoman a new purpose
 
-*2026-12-29 22:21*
+*2026-12-30 05:15*
 
-If you hadn't heard of Beau Greaves, recent weeks will have been quite an education. BBC Sport looks at her career so far.
+Olivia Jackson says she has come to terms with her life-changing injuries.
 
 
 ---
@@ -230,7 +230,7 @@ Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop
 
 
 ---
-### Leeds fans dream of Europe after Hull hammering lifts them to fourth
+### Leeds fans dreaming of Europe after hammering Hull to reach top four
 
 *2026-12-29 23:12*
 

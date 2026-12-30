@@ -1,3 +1,23 @@
+### India, Bangladesh spar over Hasina's bid to return
+
+*2026-12-30 07:42*
+
+Exiled Bangladeshi Prime MInister Sheikh Hasina's attempt to return to Dhaka has further strained tensions between India and Bangladesh.
+
+標籤：News
+
+
+---
+### How a new generation of birdwatchers is helping science
+
+*2026-12-30 07:38*
+
+Birdwatching has shed its old-fashioned image and is booming among young people, fueled by social media. The sightings they log are giving scientists valuable data to help protect birds.
+
+標籤：Climate
+
+
+---
 ### Leverkusen collapse kills eight as police investigate blast
 
 *2026-12-30 07:18*
@@ -178,16 +198,6 @@ Rescuers are searching for several missing after an an apartment building in Lev
 
 
 ---
-### US: Powerful storm kills several people on East Coast
-
-*2026-12-29 03:53*
-
-More than 1,750 flights were canceled and nearly 700,000 homes and businesses were left without power as a powerful storm engulfed the US East Coast.
-
-標籤：News
-
-
----
 ### Why Cuba's economy is collapsing
 
 *2026-12-28 16:33*
@@ -208,7 +218,7 @@ Donald Trump's airstrikes on Cuba have drawn international condemnation and thre
 
 
 ---
-### Beau Greaves: History-making darts player aiming for world title
+### Beau Greaves: History-making darts player breaks through on big stage
 
 *2026-12-28 11:04*
 
@@ -765,16 +775,6 @@ EU sanctions appear to rule out Russia's participation in the Men’s Ice Hockey
 Flying comes with heavy climate costs. Yet airlines already have tools at their disposal to cut emissions and reduce climate damage, from smarter routing to cleaner fuels.
 
 標籤：Environment
-
-
----
-### Saxony-Anhalt's AfD government moves to defund public broadcaster
-
-*2026-12-15 09:34*
-
-Just days after assuming control, the far-right Alternative for Germany government in Saxony-Anhalt has begun its long-cherished plan to cancel the state's contract with the regional public broadcaster.
-
-標籤：Germany
 
 
 ---

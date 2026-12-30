@@ -182,6 +182,34 @@ JPJ Sarawak turut menasihatkan orang ramai supaya tidak membuat spekulasi atau m
 
 
 ---
+### Polis Indonesia bongkar sindiket seludup emas RM610 juta ke Malaysia
+
+*2026-12-29 13:55｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-9.06.58-PM.jpeg&q=75"></div>
+
+JAKARTA, 29 Dis: Polis Indonesia membongkar sindiket perlombongan emas haram di Bengkayang, Kalimantan Barat, yang dipercayai menyeludup emas bernilai 2.7 trilion rupiah (hampir RM610 juta) ke Malaysia sejak akhir 2020.
+
+Pengarah Bahagian Jenayah Khusus (Dittipidter) Agensi Siasatan Jenayah Polis Indonesia (Bareskrim), Bismo Teguh Prakoso, berkata sindiket yang dipercayai didalangi seorang lelaki hanya dikenali sebagai LS itu melakukan penghantaran emas antara dua hingga empat kali sebulan, dengan setiap penghantaran membabitkan kira-kira lima kilogram emas.
+
+“Berdasarkan pengiraan kami, dalam tempoh enam tahun, emas bernilai kira-kira 2.7 trilion rupiah dibawa keluar dari Indonesia menerusi pintu masuk sempadan antarabangsa di Kalimantan Barat,” katanya pada sidang media di Ibu Pejabat Polis Indonesia di sini, hari ini.
+
+Bismo berkata, kegiatan sindiket berkenaan terbongkar susulan maklumat orang awam mengenai aktiviti perlombongan emas haram di Bengkayang, sebelum siasatan membawa kepada penahanan empat daripada lima suspek, manakala seorang lagi masih diburu polis.
+
+Siasatan mendapati LS dipercayai bertindak sebagai dalang utama sindiket itu, termasuk menyediakan modal dan jentera berat kepada pelombong, mengumpul emas sebelum dijual ke Malaysia.
+
+Seorang daripada suspek dipercayai berperanan sebagai pelombong yang menerima modal dan jentera berat daripada LS sebelum menyerahkan hasil perlombongan kepadanya.
+
+Seorang lagi suspek bertindak sebagai pemandu dan penghantar emas ke pintu masuk sempadan, selain menguruskan wang hasil transaksi, manakala seorang lagi bertanggungjawab menyediakan peralatan, logistik dan bekalan bahan api untuk jentera perlombongan.
+
+Kes berkenaan antara kejayaan utama polis Indonesia dalam operasi membanteras kegiatan perlombongan haram di seluruh negara itu yang dilaksanakan dari 15 November hingga 28 Disember 2026.
+
+Bismo berkata, polis turut menyita 16.97 kilogram emas serta wang tunai dalam tiga mata wang berbeza.
+
+“Kami turut menyita wang tunai RM350,000, 7,000 dolar Singapura dan 3.5 bilion rupiah,” katanya.
+
+
+---
 ### 程明智再获委任入阁 致力维护砂宪制权益
 
 *2026-12-29 11:04｜Jeeridyne*
@@ -207,34 +235,6 @@ JPJ Sarawak turut menasihatkan orang ramai supaya tidak membuat spekulasi atau m
 “我在未来五年一定会全力以赴，坚持做事，绝不会浪费大家投下支持我的选票！”
 
 他承诺将以实际行动履行承诺，不负人民信任与托付，继续为砂发展及人民福祉贡献力量。
-
-
----
-### Polis Indonesia bongkar sindiket seludup emas RM610 juta ke Malaysia
-
-*2026-12-29 13:55｜TVS*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-9.06.58-PM.jpeg?w=1200&ssl=1&quality=75"></div>
-
-JAKARTA, 29 Dis: Polis Indonesia membongkar sindiket perlombongan emas haram di Bengkayang, Kalimantan Barat, yang dipercayai menyeludup emas bernilai 2.7 trilion rupiah (hampir RM610 juta) ke Malaysia sejak akhir 2020.
-
-Pengarah Bahagian Jenayah Khusus (Dittipidter) Agensi Siasatan Jenayah Polis Indonesia (Bareskrim), Bismo Teguh Prakoso, berkata sindiket yang dipercayai didalangi seorang lelaki hanya dikenali sebagai LS itu melakukan penghantaran emas antara dua hingga empat kali sebulan, dengan setiap penghantaran membabitkan kira-kira lima kilogram emas.
-
-“Berdasarkan pengiraan kami, dalam tempoh enam tahun, emas bernilai kira-kira 2.7 trilion rupiah dibawa keluar dari Indonesia menerusi pintu masuk sempadan antarabangsa di Kalimantan Barat,” katanya pada sidang media di Ibu Pejabat Polis Indonesia di sini, hari ini.
-
-Bismo berkata, kegiatan sindiket berkenaan terbongkar susulan maklumat orang awam mengenai aktiviti perlombongan emas haram di Bengkayang, sebelum siasatan membawa kepada penahanan empat daripada lima suspek, manakala seorang lagi masih diburu polis.
-
-Siasatan mendapati LS dipercayai bertindak sebagai dalang utama sindiket itu, termasuk menyediakan modal dan jentera berat kepada pelombong, mengumpul emas sebelum dijual ke Malaysia.
-
-Seorang daripada suspek dipercayai berperanan sebagai pelombong yang menerima modal dan jentera berat daripada LS sebelum menyerahkan hasil perlombongan kepadanya.
-
-Seorang lagi suspek bertindak sebagai pemandu dan penghantar emas ke pintu masuk sempadan, selain menguruskan wang hasil transaksi, manakala seorang lagi bertanggungjawab menyediakan peralatan, logistik dan bekalan bahan api untuk jentera perlombongan.
-
-Kes berkenaan antara kejayaan utama polis Indonesia dalam operasi membanteras kegiatan perlombongan haram di seluruh negara itu yang dilaksanakan dari 15 November hingga 28 Disember 2026.
-
-Bismo berkata, polis turut menyita 16.97 kilogram emas serta wang tunai dalam tiga mata wang berbeza.
-
-“Kami turut menyita wang tunai RM350,000, 7,000 dolar Singapura dan 3.5 bilion rupiah,” katanya.
 
 
 ---

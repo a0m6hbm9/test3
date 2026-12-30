@@ -1,3 +1,15 @@
+### Eight arrested over alcohol thefts
+
+*2026-12-30 15:53*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883393_1_20261230155322.jpg&q=75"></div>
+
+Police say the syndicate stole expensive alcoholic beverages worth around HK$40,000. Photo: RTHK
+
+Police on Wednesday said they had arrested eight people belonging to a syndicate linked to a series of recent shop thefts. Officers said the syndicate was involved in at least nine shoplifting incidents targeting supermarkets across the territory. Police said they stole 85 items of expensive alcoholic beverages worth around HK$40,000. Senior Inspector Choi Kin-wai of the New Territories South Regional Crime Unit explained how the arrests were made. "Following in-depth investigation and analysis, we successfully identified various syndicate members. When three of them attempted to steal from a supermarket in Kwai Chung on Tuesday, officers arrested them at the scene and retrieved five stolen alcoholic beverages worth HK$2,000," he said. “At the same time, we carried out an arrest operation in Tsuen Wan and Kwai Chung, apprehending five other syndicate members.” During the operation, officers also seized equipment used to consume methamphetamine from one of the suspects' hotel rooms. Five men and three women, aged 23 to 65, have been detained on suspicion of offences such as theft, conspiracy to steal, and going equipped for stealing. Police believe the syndicate planned to resell the stolen drinks for profit over the Christmas and New Year holidays, when demand for alcohol peaks.
+
+
+---
 ### 10-year lease of Kai Tak Cruise Terminal awarded
 
 *2026-12-30 13:22*
@@ -1229,15 +1241,3 @@ Manchester City beat Newcastle 2-1 to cut Arsenal's Premier League lead to three
 Mahamat Idriss Deby says operations to find the militants were ongoing. File photo: Reuters
 
 The president of Chad, Mahamat Idriss Deby, said on Saturday that Boko Haram militants who killed 56 Chadian soldiers and wounded 145 others had fled to Niger. The attack, one of the deadliest recent cross-border attacks by the Nigeria-based jihadist group, occurred on Thursday in the Lake Chad region near the border with Niger. Deby commended his defence forces in a statement released on Saturday, adding that operations to find the militants were ongoing. "We know that they came from Niger and have fled back toward Niger," Deby said in the statement. "We are pursuing them – the blood of our martyrs and our wounded shall not have been shed in vain." The Chadian army said that the fighting began on Thursday and lasted for five hours, killing some soldiers and wounding General Baradine Souleymane Ahmat, the commander in the area. A separate statement, read on state television on Friday by an army spokesperson, said 200 insurgents were killed in the fighting and 79 wounded. "On our side, we mourn the loss of 56 martyrs who fell on the field of honour, and 145 wounded, three of whom are in serious condition," said the spokesperson, General Chanane Issakha Acheikh. "The General Staff of the Armed Forces pays tribute to the memory of these martyrs and wishes a speedy recovery to the wounded." Niger announced in March 2025 that it was quitting the Multinational Joint Task Force, which was created in 2015 to fight Boko Haram and other armed groups in the Lake Chad region and also includes soldiers from Nigeria, Chad and Cameroon. Attacks by Islamist groups, including Boko Haram and Islamic State West Africa Province, have intensified in recent months in Nigeria despite years of military operations aimed at containing the insurgency in the northeast of the country. Chad's military-led government said it was seeking to shore up security around oil assets at home. French President Emmanuel Macron condemned the latest attack on X and said the former colonial power stood in solidarity with bereaved families and the Chadian people. Chad abruptly ended its military partnership with France in 2024, but N'Djamena and Paris have recently revived military cooperation, and French forces participated in military exercises in Chad earlier this month. (Reuters)
-
-
----
-### Nigeria hit by second deadly stampede in as many days
-
-*2026-12-26 22:19*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882942_1_20261226221945.jpg&q=75"></div>
-
-Authorities say the crowd surged and broke through the main gate, triggering the crush. Photo: Reuters
-
-A crowd crush killed at least 20 people and injured several others in Nigeria's northern Bauchi state on Saturday as people gathered for an annual Christmas event where gifts were to be distributed, the state governor said. It was the second deadly crush in two days after a similar incident killed 19 people and injured 12 in the southern city of Calabar on Friday as crowds gathered following erroneous information about a Christmas rice distribution. Bauchi state Governor Bala Mohammed told reporters that mostly Christian women had gathered at the Government House for the annual Christmas celebration when the crowd surged and broke through the main gate, triggering the crush. "The stampede was too much. The gate was broken, and so we are now handling the emergency," Mohammed said, adding that the event had been suspended. Bauchi police spokesperson Nafiu Habib said thousands had gathered for the event and police were investigating the circumstances surrounding the incident. Bauchi, in Nigeria's northeast, is a predominantly Muslim state with a sizeable Christian minority. Since 2019, the state government has distributed food and other gifts to Christians at Christmas as part of an annual initiative aimed at promoting religious harmony and peaceful coexistence. (Reuters)

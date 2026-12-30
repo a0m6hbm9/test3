@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-30T13:22:00+08:00</updated>
+  <updated>2026-12-30T15:53:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1883393-20261230.htm</id>
+    <title>Eight arrested over alcohol thefts</title>
+    <updated>2026-12-30T15:53:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883393_1_20261230155322.jpg&q=75"/>
+</p>
+<p>Police say the syndicate stole expensive alcoholic beverages worth around HK$40,000. Photo: RTHK
+</p>
+<p>Police on Wednesday said they had arrested eight people belonging to a syndicate linked to a series of recent shop thefts. Officers said the syndicate was involved in at least nine shoplifting incidents targeting supermarkets across the territory. Police said they stole 85 items of expensive alcoholic beverages worth around HK$40,000. Senior Inspector Choi Kin-wai of the New Territories South Regional Crime Unit explained how the arrests were made. "Following in-depth investigation and analysis, we successfully identified various syndicate members. When three of them attempted to steal from a supermarket in Kwai Chung on Tuesday, officers arrested them at the scene and retrieved five stolen alcoholic beverages worth HK$2,000," he said. “At the same time, we carried out an arrest operation in Tsuen Wan and Kwai Chung, apprehending five other syndicate members.” During the operation, officers also seized equipment used to consume methamphetamine from one of the suspects' hotel rooms. Five men and three women, aged 23 to 65, have been detained on suspicion of offences such as theft, conspiracy to steal, and going equipped for stealing. Police believe the syndicate planned to resell the stolen drinks for profit over the Christmas and New Year holidays, when demand for alcohol peaks.
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1883393-20261230.htm"/>
+    <summary>Police on Wednesday said they had arrested eight people belonging to a syndicate linked to a series of recent shop theft...</summary>
+    <published>2026-12-30T15:53:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1883384-20261230.htm</id>
     <title>10-year lease of Kai Tak Cruise Terminal awarded</title>
@@ -1472,19 +1486,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1882943-20261226.htm"/>
     <summary>The president of Chad, Mahamat Idriss Deby, said on Saturday that Boko Haram militants who killed 56 Chadian soldiers an...</summary>
     <published>2026-12-26T22:27:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1882942-20261226.htm</id>
-    <title>Nigeria hit by second deadly stampede in as many days</title>
-    <updated>2026-12-27T07:34:25.823932+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882942_1_20261226221945.jpg&q=65"/>
-</p>
-<p>Authorities say the crowd surged and broke through the main gate, triggering the crush. Photo: Reuters
-</p>
-<p>A crowd crush killed at least 20 people and injured several others in Nigeria's northern Bauchi state on Saturday as people gathered for an annual Christmas event where gifts were to be distributed, the state governor said. It was the second deadly crush in two days after a similar incident killed 19 people and injured 12 in the southern city of Calabar on Friday as crowds gathered following erroneous information about a Christmas rice distribution. Bauchi state Governor Bala Mohammed told reporters that mostly Christian women had gathered at the Government House for the annual Christmas celebration when the crowd surged and broke through the main gate, triggering the crush. "The stampede was too much. The gate was broken, and so we are now handling the emergency," Mohammed said, adding that the event had been suspended. Bauchi police spokesperson Nafiu Habib said thousands had gathered for the event and police were investigating the circumstances surrounding the incident. Bauchi, in Nigeria's northeast, is a predominantly Muslim state with a sizeable Christian minority. Since 2019, the state government has distributed food and other gifts to Christians at Christmas as part of an annual initiative aimed at promoting religious harmony and peaceful coexistence. (Reuters)
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1882942-20261226.htm"/>
-    <summary>A crowd crush killed at least 20 people and injured several others in Nigeria's northern Bauchi state on Saturday a...</summary>
-    <published>2026-12-26T22:19:00+08:00</published>
   </entry>
 </feed>

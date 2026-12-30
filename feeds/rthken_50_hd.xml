@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-30T13:22:00+08:00</updated>
+  <updated>2026-12-30T15:53:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1883393-20261230.htm</id>
+    <title>Eight arrested over alcohol thefts</title>
+    <updated>2026-12-30T15:53:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883393_1_20261230155322.jpg&q=75"/>
+</p>
+<p>Police say the syndicate stole expensive alcoholic beverages worth around HK$40,000. Photo: RTHK
+</p>
+<p>Police on Wednesday said they had arrested eight people belonging to a syndicate linked to a series of recent shop thefts. Officers said the syndicate was involved in at least nine shoplifting incidents targeting supermarkets across the territory. Police said they stole 85 items of expensive alcoholic beverages worth around HK$40,000. Senior Inspector Choi Kin-wai of the New Territories South Regional Crime Unit explained how the arrests were made. "Following in-depth investigation and analysis, we successfully identified various syndicate members. When three of them attempted to steal from a supermarket in Kwai Chung on Tuesday, officers arrested them at the scene and retrieved five stolen alcoholic beverages worth HK$2,000," he said. “At the same time, we carried out an arrest operation in Tsuen Wan and Kwai Chung, apprehending five other syndicate members.” During the operation, officers also seized equipment used to consume methamphetamine from one of the suspects' hotel rooms. Five men and three women, aged 23 to 65, have been detained on suspicion of offences such as theft, conspiracy to steal, and going equipped for stealing. Police believe the syndicate planned to resell the stolen drinks for profit over the Christmas and New Year holidays, when demand for alcohol peaks.
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1883393-20261230.htm"/>
+    <summary>Police on Wednesday said they had arrested eight people belonging to a syndicate linked to a series of recent shop theft...</summary>
+    <published>2026-12-30T15:53:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1883384-20261230.htm</id>
     <title>10-year lease of Kai Tak Cruise Terminal awarded</title>
@@ -748,23 +762,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1883195-20261229.htm"/>
     <summary>Cuba's leader on Monday vowed that there would be no surrender after US warplanes bombed a military facility in Hav...</summary>
     <published>2026-12-29T06:44:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1883174-20261228.htm</id>
-    <title>Cuba cuts ties with US; Trump seeks to justify strike</title>
-    <updated>2026-12-28T15:13:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883174_1_20261228231359.jpg&q=75"/>
-</p>
-<p>Cuban Foreign Minister Bruno Rodriguez says his country is severing ties with the US. Photo: AFP
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883174_2_20261228231359.jpg&q=75"/>
-</p>
-<p>US President Donald Trump says Cuba was being used a base by "foreign powers". Photo: Reuters
-</p>
-<p>Cuba announced on Monday that it was breaking off diplomatic ties with the United States after a US strike on a military facility in Havana, which Cuba said injured one person. "On behalf of the government of the Republic of Cuba, I declare diplomatic relations with the United States of America to be severed," Foreign Minister Bruno Rodriguez told a press conference in Havana. He also rejected claims by the Trump administration that the naval shipyard in Havana attacked by US jets housed offensive weapons. "Cuba has neither acquired nor developed offensive weapons to attack US territory, and it will not do so in the future." At a press conference from his Mar-a-Lago resort in Florida, US President Donald Trump sought to justify the attack, alleging Cuba was being used a base by "foreign powers". "They've allowed their territory to be used as a base for espionage and other menacing activities by foreign powers against America," Trump said. He also warned Havana against any retaliation. (AFP, additional reporting by Reuters)
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1883174-20261228.htm"/>
-    <summary>Cuba announced on Monday that it was breaking off diplomatic ties with the United States after a US strike on a military...</summary>
-    <published>2026-12-28T23:13:00+08:00</published>
   </entry>
 </feed>
