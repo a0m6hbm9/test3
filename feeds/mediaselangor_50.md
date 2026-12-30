@@ -1,8 +1,40 @@
+### 网络攻击导致机票遭擅自签发 旅游代理恐损失数百万令吉
+
+*2026-12-30 11:46｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F5e4a2946e490c15d57a160582734aa0e.jpg&q=75"></div><p align="center"><em>网络攻击导致机票遭擅自签发 旅游代理恐损失数百万令吉</em></p>
+
+（吉隆坡30日讯）国内旅游及机票代理业者疑遭网络攻击，导致机票在未经授权的情况下被签发，并涉及欺诈交易及票务系统遭入侵，业者恐因此蒙受高达数百万令吉的损失。
+
+马来西亚旅游同业协会（MATTA）主席王振添指出，根据该会接获的初步资料，有关未经授权的交易自12月24日起陆续发生，涉及在受影响代理业者不知情或未经同意的情况下，擅自签发机票。
+
+他说，这起事件相信已造成严重经济损失，金额可能高达数百万令吉，惟实际损失数额及对整个旅游业的影响，目前仍有待厘清。
+
+他今日发文告指出，MATTA高度关注此事，尤其是事件可能引发的经济损失、业务运作受干扰，以及对我国旅游业带来的更广泛影响。
+
+王振添表示，该会目前最关注的问题之一，是受影响旅游代理可能须根据国际航空运输协会（IATA）的账单与结算计划（BSP），承担未经其知情或同意而签发的机票费用。
+
+“这种情况可能令受影响的旅游代理面临沉重财务压力，甚至出现无法付款、机票签发权限遭暂停，以及业务难以持续经营的风险。”
+
+他说，MATTA正评估事件的规模及严重程度，并将与相关当局、国际航空运输协会、航空公司及业界利益相关者展开磋商，寻求适当的介入及应对措施。
+
+他强调，该会也将致力确保受影响的旅游代理获得公平对待，并在调查期间不会遭受不合理的处罚。
+
+与此同时，MATTA促请旅游及机票代理业者提高警惕，加强网络安全防护措施，密切监督机票签发活动，并妥善保存所有交易记录及相关证据。
+
+他也呼吁受影响业者，一旦发现任何可疑或未经授权的交易，应立即向马来西亚皇家警察（PDRM）及相关当局报案。
+
+任何掌握有关事件资料的人士，可通过电邮industryservices@matta.org.my联系MATTA。
+
+標籤：网络攻击、MATTA、机票
+
+
+---
 ### 明年起收紧行动电源规定 马航：超100瓦时禁带上机
 
 *2026-12-30 11:32｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d665fcab138b028cbd5115122f1a9878.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>明年起收紧行动电源规定 马航：超100瓦时禁带上机</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd665fcab138b028cbd5115122f1a9878.jpg&q=75"></div><p align="center"><em>明年起收紧行动电源规定 马航：超100瓦时禁带上机</em></p>
 
 （莎阿南30日讯）马航（MAS ） 自2027年1月1日起，将实施修订后的行动电源携带、存放及使用规定，其中容量超过100瓦时的行动电源（Power Bank），一律禁止携带上机。
 
@@ -30,7 +62,7 @@
 
 *2026-12-30 11:16｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/a1cf597581b6354cf670094cdf76de52.png?w=800&ssl=1&quality=70"></div><p align="center"><em>I LITE U 2.0周六武吉免登引爆 周边道路下午5时至午夜暂封</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fa1cf597581b6354cf670094cdf76de52.png&q=75"></div><p align="center"><em>I LITE U 2.0周六武吉免登引爆 周边道路下午5时至午夜暂封</em></p>
 
 （吉隆坡30日讯）配合于本周六晚上7时30分在吉隆坡柏威年广场前举行的第二届“I LITE U 2.0”新年大游行，武吉免登周边主要道路及出入口当天下午5时至午夜12时实施临时封路及交通管制。
 
@@ -66,7 +98,7 @@
 
 *2026-12-30 11:08｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/575a55789ef408e7c499bd67888d522b.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>学校假期最后一天 民众涌雪州国民登记局办事</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F575a55789ef408e7c499bd67888d522b.webp&q=75"></div><p align="center"><em>学校假期最后一天 民众涌雪州国民登记局办事</em></p>
 
 （莎阿南30日讯）适逢学校假期最后一天，大批民众趁机前往雪兰莪州国民登记局（JPN）办理各项事务，导致现场出现人潮拥挤的情况。
 
@@ -92,7 +124,7 @@
 
 *2026-12-30 10:56｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/c094f0025e06329ede6e445fed33c6cc.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>各类汽柴油价格维持不变 RON95无津贴汽油每公升3令吉37仙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Fc094f0025e06329ede6e445fed33c6cc.webp&q=75"></div><p align="center"><em>各类汽柴油价格维持不变 RON95无津贴汽油每公升3令吉37仙</em></p>
 
 （莎阿南30日讯）财政部公布最新一周燃油零售价格，无津贴RON95汽油、RON97汽油及无津贴柴油价格全面维持不变，津贴汽柴油价格也保持不变。
 
@@ -112,9 +144,9 @@
 
 *2026-12-30 10:30｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/2d9d92727f74a9e0a5ece0723a4b3138.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>孩子可否6岁读一年级 教职工会：应考量独立能力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F2d9d92727f74a9e0a5ece0723a4b3138.jpg&q=75"></div><p align="center"><em>孩子可否6岁读一年级 教职工会：应考量独立能力</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/c58afb775b083dd25a6ce109fe518a5e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fc58afb775b083dd25a6ce109fe518a5e.jpg&q=75"></div>
 
 （吉隆坡30日讯）究竟是否要让孩子 6岁就读一年级 ？全国教学专业职工会建议，家长在下决定前，应将孩子能否独立应对及适应学校环境的能力，列为主要考量之一。
 
@@ -150,7 +182,7 @@
 
 *2026-12-30 10:03｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/05/b84ac9e88e1b8287d084528e18fd379f.png?w=800&ssl=1&quality=75"></div><p align="center"><em>PLUS斥资逾5000万令吉 提升109地点厕所设施</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F05%2Fb84ac9e88e1b8287d084528e18fd379f.png&q=75"></div><p align="center"><em>PLUS斥资逾5000万令吉 提升109地点厕所设施</em></p>
 
 （吉隆坡30日讯）南北大道大道公司（PLUS）自2023年以来，斥资超过5000万令吉，提升旗下大道沿线109个地点的公共厕所设施，以改善每日约200万名大道使用者的如厕体验。
 
@@ -184,7 +216,7 @@
 
 *2026-12-30 09:41｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/10d25e516860d9ef1cdd0929e4778f72.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>闯路障逃逸遭警追29公里 2男子落网包括1外籍人士</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F10d25e516860d9ef1cdd0929e4778f72.webp&q=75"></div><p align="center"><em>闯路障逃逸遭警追29公里 2男子落网包括1外籍人士</em></p>
 
 （莎阿南30日讯）两名男子包括一名外籍人士，昨日在雪兰莪州适耕庄附近企图逃避警方路障检查，结果遭警方追逐约29公里，最终双双落网。
 
@@ -210,7 +242,7 @@
 
 *2026-12-30 09:16｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/86f3a00d000f4367ffd4a9f76be6cb36.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪邦市会率队取缔非法小贩 开3罚单充公物品</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F86f3a00d000f4367ffd4a9f76be6cb36.jpg&q=75"></div><p align="center"><em>雪邦市会率队取缔非法小贩 开3罚单充公物品</em></p>
 
 （赛城30日讯）雪邦市议会（MPSepang）执法组日前在赛城APEC大道数据中心一带，取缔非法小贩，共开出3张罚单通知书和展开充公行动，遏制小贩违规营业。
 
@@ -232,7 +264,7 @@
 
 *2026-12-30 08:56｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0285e1cf2d5b0728ff5e19e0bf9f283e.png?w=800&ssl=1&quality=75"></div><p align="center"><em>雷雨来袭 雪州与3州料迎有雨至7pm</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0285e1cf2d5b0728ff5e19e0bf9f283e.png&q=75"></div><p align="center"><em>雷雨来袭 雪州与3州料迎有雨至7pm</em></p>
 
 （莎阿南30日讯）雷雨来袭！雪兰莪与3个州属预计将迎来雷雨天气，直至今日晚上7时。
 
@@ -252,7 +284,7 @@
 
 *2026-12-30 08:53｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/fd4518161acf7fd38690d2ee09ebb995.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>轿车失控坠2米深沟渠 72岁退休公务员毙命</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2Ffd4518161acf7fd38690d2ee09ebb995.jpg&q=75"></div><p align="center"><em>轿车失控坠2米深沟渠 72岁退休公务员毙命</em></p>
 
 （日底30日讯）一名72岁退休公务员今日驾驶轿车时，疑失控冲入深约2米的灌溉沟渠，不幸毙命。
 
@@ -274,11 +306,11 @@
 
 *2026-12-30 08:41｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/b2422b8f0361678d5dd99ed6bc27c938.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>希腊元旦起禁15岁以下童用社媒 违例平台可罚全球营收6%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fb2422b8f0361678d5dd99ed6bc27c938.jpg&q=75"></div><p align="center"><em>希腊元旦起禁15岁以下童用社媒 违例平台可罚全球营收6%</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/0fdbf5840b25edc938a1165f963c78f1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F0fdbf5840b25edc938a1165f963c78f1.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/4ee25129f0d3ea075b38f720a60d569b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F4ee25129f0d3ea075b38f720a60d569b.jpg&q=75"></div>
 
 （雅典30日讯）希腊将从2027年1月1日起，禁止15岁以下儿童拥有社交媒体账号，成为欧盟首个在全国范围内实施 儿童社交媒体禁令 的国家。
 
@@ -316,7 +348,7 @@
 
 *2026-12-30 08:28｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>男扮女装潜入民宅干案 加影警捕4男侦破两宗案件</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div><p align="center"><em>男扮女装潜入民宅干案 加影警捕4男侦破两宗案件</em></p>
 
 （吉隆坡30日讯）一名41岁本地男子涉嫌男扮女装，潜入加影一间民宅破门行窃，最终落入警网。他也是警方在加影侦办两宗不同刑事案件中，逮捕的4名男子之一。
 
@@ -354,7 +386,7 @@
 
 *2026-12-30 08:15｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/1a1eb945a28ef66aea51f87a2083e3ab.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大潮叠加强降雨引发数州水灾 NADMA：柔佛防范第二波水灾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F1a1eb945a28ef66aea51f87a2083e3ab.jpg&q=75"></div><p align="center"><em>大潮叠加强降雨引发数州水灾 NADMA：柔佛防范第二波水灾</em></p>
 
 （丰盛港30日讯）国家灾难管理机构（NADMA）总监拿督米奥依斯迈指出，最近数个州属发生水灾，主要是大潮及较强降雨量叠加所致。
 
@@ -382,7 +414,7 @@
 
 *2026-12-30 08:06｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/420d949456963ebc4cf0cad59000cc21.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>疑持镰刀虐狗致死 男子向加影警方自首</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F420d949456963ebc4cf0cad59000cc21.webp&q=75"></div><p align="center"><em>疑持镰刀虐狗致死 男子向加影警方自首</em></p>
 
 （莎阿南30日讯）一名男子涉嫌在加影斯里布特拉镇（Bandar Seri Putra）一座公寓内，使用镰刀虐待一只狗，昨日前往加影警区总部自首。
 
@@ -408,9 +440,9 @@
 
 *2026-12-30 07:57｜Norrasyidah Arshad*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/de208b906aa2d14a0d94892e8cb9b01a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州平台注册人数破4万 助中小企业腾飞</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fde208b906aa2d14a0d94892e8cb9b01a.jpg&q=75"></div><p align="center"><em>雪州平台注册人数破4万 助中小企业腾飞</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/5886463a30af2a5b41e66a547364537b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F5886463a30af2a5b41e66a547364537b.jpg&q=75"></div>
 
 （莎阿南30日讯）截至目前，雪兰莪平台（PLATS）已吸引14万6873名中小型企业（PKS）注册，逐步接近第二雪州计划（RS-2）所设下的“扶持15万名创业者”目标。
 
@@ -428,7 +460,7 @@
 
 “通过POS PLATS计划，所有参与者累计创下1470万令吉的销售额。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/160db6e4127f0e458fcc41804a878176.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F160db6e4127f0e458fcc41804a878176.png&q=75"></div>
 
 她续说，上述各项措施得以成功落实，也有赖于多个单位的合作，包括雪州经济策划单位、教育及经济委员会、雪州旅游局、地方政府及相关机构。
 
@@ -444,7 +476,7 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 *2026-12-30 07:42｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/075922ce2fefad5ff5a6795dc5236008.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>政府开拓经济机会提高家庭收入 赛夫丁：提供乡区青年技能培训</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F075922ce2fefad5ff5a6795dc5236008.jpg&q=75"></div><p align="center"><em>政府开拓经济机会提高家庭收入 赛夫丁：提供乡区青年技能培训</em></p>
 
 （布城30日讯）乡村及区域发展部长拿督斯里赛夫丁纳苏申指出，昌明政府在推动国家乡区发展议程中，持续着重于开拓经济机会、扶持本地企业家及提高家庭收入。
 
@@ -468,9 +500,9 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 *2026-12-30 07:33｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f2f96852669b5d078e1f924ee68f7521.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>入水口现异味臭阈值达2 LUAS采紧急措施阻污染</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff2f96852669b5d078e1f924ee68f7521.jpg&q=75"></div><p align="center"><em>入水口现异味臭阈值达2 LUAS采紧急措施阻污染</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b54768172bebabdd2dbd937aafcf9d99.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb54768172bebabdd2dbd937aafcf9d99.jpg&q=75"></div>
 
 （莎阿南30日讯）贞德兰希流（Jenderam Hilir）入水口昨日出现异味，雪兰莪水务管理局（LUAS）随即启动雪州生水保障计划（SJAM），包括稀释河流与加强监测，所幸河水情况已受控，未发生污染事件。
 
@@ -494,7 +526,7 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 *2026-12-30 07:06｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/90a0a57a8e553a725929cc89f100d276.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>临时疏散中心没通报传染病 卫生部：灾民减至4024人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F90a0a57a8e553a725929cc89f100d276.jpg&q=75"></div><p align="center"><em>临时疏散中心没通报传染病 卫生部：灾民减至4024人</em></p>
 
 （布城30日讯）卫生部指出，在东北季候风引发水灾期间，临时疏散中心迄今没通报传染病。
 
@@ -526,7 +558,7 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 *2026-12-30 06:47｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/441d27dbc7381e44bf457716b3cb0a13.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>吉隆坡站出发指定州属 ETS车票下月1至3日享15%折扣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F441d27dbc7381e44bf457716b3cb0a13.jpg&q=75"></div><p align="center"><em>吉隆坡站出发指定州属 ETS车票下月1至3日享15%折扣</em></p>
 
 （莎阿南30日讯）准备在元旦期间回乡的游子留意！凡欲在2027年1月1日至3日，从吉隆坡车站乘搭双轨电动火车（ETS）出发数州属的乘客，可享受15%的票价优惠。
 
@@ -546,7 +578,7 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 *2026-12-30 06:07｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2290a05e5ac8b89c2e1a43d5f88d6daa.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>120公斤男子昏迷卧房 消拯员合力抬送医院</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2290a05e5ac8b89c2e1a43d5f88d6daa.webp&q=75"></div><p align="center"><em>120公斤男子昏迷卧房 消拯员合力抬送医院</em></p>
 
 （槟城30日讯）一名体重约120公斤的32岁肥胖男子，昨日昏迷在住家卧房内，槟州消拯局派出5名消拯员到场协助，将男子抬上救护车送院治疗。
 
@@ -566,7 +598,7 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 *2026-12-30 05:58｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/419a2216b06e30f15b0426181cb5489a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>抢BTS演唱会门票反被骗！ 227印尼粉丝被骗75万令吉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F419a2216b06e30f15b0426181cb5489a.jpg&q=75"></div><p align="center"><em>抢BTS演唱会门票反被骗！ 227印尼粉丝被骗75万令吉</em></p>
 
 （雅加达30日讯）印尼警方逮捕6名涉嫌利用韩国人气男团防弹少年团（BTS）演唱会门票诈骗的嫌犯，案件涉及227名受害者，损失总额高达33亿3000万印尼盾（约75万令吉）。
 
@@ -600,7 +632,7 @@ PLATS于2020年斋戒月期间首次推出，旨在完善雪州数码化议程�
 
 *2026-12-30 05:29｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/eb6d3500388917fe5afc48e49693c27f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>MICSEA促雇主委专人监督守法 加强查核电子病假单以防造假</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Feb6d3500388917fe5afc48e49693c27f.jpg&q=75"></div><p align="center"><em>MICSEA促雇主委专人监督守法 加强查核电子病假单以防造假</em></p>
 
 （吉隆坡30日讯）随着2026年网络罪案法令即将于明年1月1日生效，马来西亚工业、商业及服务业雇主联合会（MICSEA）促请雇主委任及培训负责监督企业遵守相关法令的人员，加强查核电子病假单。
 
@@ -628,75 +660,13 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 
 ---
-### 支持16岁以下禁开社媒账号 民众促加强数码教育与执法
-
-*2026-12-30 05:27｜Amni Harith Badrul Hisyam*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/fe0c094f0413d40acfa618686bbdf9a6.png?w=800&ssl=1&quality=75"></div><p align="center"><em>支持16岁以下禁开社媒账号 民众促加强数码教育与执法</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/89776d1d0638da88c58d0ced7852705b.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/098e1be587d1f7c1f2e6bd4b202ca16a.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/67f19c02a62297362408ecf7dcbbac27.jpg?w=800&ssl=1&quality=75"></div>
-
-（莎阿南30日讯）民众支持政府的规定，把社交媒体账号注册者的最低年龄定为16岁，并要求当局加强数码教育及有效执法，才能确保措施发挥作用。
-
-受访民众认为，这项措施有助保护儿童免受不适宜内容影响，同时协助家长管控孩子使用社交媒体的情况。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7a2b2d7b42b2bdb2c0039e83e58d817a.jpg?w=800&ssl=1&quality=75"></div>
-
-25岁的诺娜塔莎指出，不应全面禁止儿童接触社交媒体，而是应根据年龄限制他们可浏览的内容，包括允许使用适合其年龄的教育资源。
-
-她认为，教育工作者也可发挥指导作用，教导儿童正确使用社交媒体，包括提供有关适合关注的账号及内容的建议。
-
-“或许应该征询教师的意见，毕竟如今大家都会选择使用社交媒体，因此不能完全禁止。”
-
-她接受《雪兰莪媒体》访问时，也强调注册账号时验证年龄的重要性，以确保儿童无法绕过当局设下的年龄限制。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3528e707ed964d78db6374ea630800cc.jpg?w=800&ssl=1&quality=75"></div>
-
-另一方面，63岁的商人阿兹哈认为，这项措施推出得正是时候，因为家长往往难以全面监督孩子使用社交媒体的情况，尤其是孩子不在家时。
-
-“这对家长而言确实是最好的措施。如今的青少年，家长已经很难完全管控他们。”
-
-他说，教师在学校也忙于各自的教学工作，因此认为政府采取适当的管控措施是合理的。
-
-不过，他坦言，家长忙于工作，以及习惯使用电子设备安抚孩子，都是管控儿童使用社交媒体所面对的挑战。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0339b54d995b3327b9904100489e401b.jpg?w=800&ssl=1&quality=75"></div>
-
-同样支持这项措施的41岁民众莫哈末哈菲兹则认为，政策能否奏效，关键在于执法力度。
-
-他建议家长多安排亲子活动，例如一起烹饪及运动，减少孩子依赖电子设备。
-
-“身为家长，一切都应该从家庭做起。我们可以尽量安排更多家庭活动，让孩子参与不需要使用手机的活动。”
-
-他也希望政府与社会携手合作，确保有关措施顺利落实，保护年轻一代免受社交媒体负面影响。
-
-“我认为人民与政府必须共同努力，携手朝这个目标迈进。”
-
-他感谢政府关注儿童成长，并希望当局能够有效落实有关措施，培养品德良好的下一代，让孩子远离不良影响。
-
-根据政府规定，从2027年1月1日起，16岁以下人士将不得注册新的社交媒体账号。
-
-脸书（Facebook）、Instagram、TikTok及YouTube等社交媒体平台，必须落实多层年龄验证机制（MLAV），以 识别未达法定年龄的用户 。
-
-至于现有账号的年龄验证工作，则将分阶段进行，直至2027年3月31日。
-
-不过，16岁以下儿童仍可在不登录账号的情况下浏览公开内容，惟须视各社交媒体平台所提供的功能而定。
-
-標籤：社交媒体、年龄限制、保护儿童
-
-
----
 ### SS16/1沟渠变窄引水灾隐忧 当局促发展商确保排水顺畅
 
 *2026-12-30 05:15｜雪兰莪媒体团队*
 
 梳邦再也SS 16/1路的建设工地旁的沟渠愈发窄小，引起当地居民担忧排水受阻而发生水灾，对此，有关当局已指示发展商，确保当地沟渠在施工期间排水顺畅，避免殃及居民。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e8c420a7011bbf724c0926c0cb710536.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SS16/1沟渠变窄引水灾隐忧 当局促发展商确保排水顺畅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe8c420a7011bbf724c0926c0cb710536.png&q=75"></div><p align="center"><em>SS16/1沟渠变窄引水灾隐忧 当局促发展商确保排水顺畅</em></p>
 
 （莎阿南30日讯）梳邦再也SS 16/1路的建设工地旁的沟渠愈发窄小，令当地居民担忧排水受阻引发水灾，对此，有关当局已指示发展商，确保当地沟渠在施工期间排水顺畅，避免殃及居民。
 
@@ -732,11 +702,11 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 雪州政府明年将动用800万令吉拨款，全力推动医疗旅游、会展奖励旅游及生态旅游，并通过一系列海外巡展与多元推广活动，加大2027年雪州旅游年的宣传力度，致力吸引更多游客将雪州列为首选旅游目的地。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/12/ac0ddaf6e2cd100476059b5986cac523.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州明年拨800万推旅游业 主攻医疗·会展及生态旅游</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2Fac0ddaf6e2cd100476059b5986cac523.jpg&q=75"></div><p align="center"><em>雪州明年拨800万推旅游业 主攻医疗·会展及生态旅游</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/f1e56586c4d0b46af031f23c7a26d06c.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Ff1e56586c4d0b46af031f23c7a26d06c.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/04/b30dc4872b118ad18973d35883c8e763.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F04%2Fb30dc4872b118ad18973d35883c8e763.jpg&q=75"></div>
 
 （莎阿南30日讯）雪兰莪州政府明年将动用800万令吉拨款，全力推动医疗旅游、会展奖励旅游（MICE）及生态旅游，并通过一系列海外巡展与多元推广活动，加大2027年雪州旅游年的宣传力度，致力吸引更多游客将雪州列为首选旅游目的地。
 
@@ -748,7 +718,7 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 “其中，我们将率领雪州著名的医疗机构，继续到国外参展摆摊，往后或会到印尼棉兰和雅加达等大城市，同时也将扩大中国市场，另外也概括东南亚、澳洲、台湾、日本和韩国等。“
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/b55135ea6ba022a21029b114371bbcab.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fb55135ea6ba022a21029b114371bbcab.jpg&q=75"></div>
 
 他日前接受《雪兰莪媒体》电访时强调，800万令吉涉及的推广项目与节目，可谓包罗万象，如来临的2027年雪州政府新春晚会，便是其中之一。
 
@@ -866,7 +836,7 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 配合莎阿南轻快铁第三路线（LRT3）体育场站行人天桥及桥梁基础桩结构工程，莎阿南第13区兰达波鲁卢（Jalan Lontar Peluru）13/39部分路段将分阶段封闭。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f7214ffbde525827de25c2b81593b564.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>配合LRT3人行天桥工程 莎阿南第13区道路今起分阶段封闭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff7214ffbde525827de25c2b81593b564.jpg&q=75"></div><p align="center"><em>配合LRT3人行天桥工程 莎阿南第13区道路今起分阶段封闭</em></p>
 
 （莎阿南30日讯）配合莎阿南轻快铁第三路线（LRT3）体育场站人行天桥及桥梁基础桩结构工程，莎阿南第13区Jalan Lontar Peluru）13/39部分路段将分阶段封闭。
 
@@ -892,11 +862,11 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 *2026-12-30 00:00｜蔡琦淮*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/df564b3d456ebe14467ca5f95b027940.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>奖掖加码·拓展导览员计划 雪州双管齐下推动国内游</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fdf564b3d456ebe14467ca5f95b027940.jpg&q=75"></div><p align="center"><em>奖掖加码·拓展导览员计划 雪州双管齐下推动国内游</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/04/b30dc4872b118ad18973d35883c8e763.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F04%2Fb30dc4872b118ad18973d35883c8e763.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/6ab5b9bea9968668b183fe744b2eda5d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F6ab5b9bea9968668b183fe744b2eda5d.jpg&q=75"></div>
 
 （莎阿南30日讯）雪兰莪州政府明年将聚焦国内游客市场，透过加码供各社团和旅游业者举办活动的奖掖、扩大 社区导览员计划 等，丰富化本地游客在雪州的旅游体验，进一步刺激本地旅游业发展。
 
@@ -906,7 +876,7 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 “今年，我们发现一个新趋势，不少活动策划公司争取在雪州举办运动类活动，如倾向户外的马拉松、骑自行车、寻宝和音乐节等，因此，我们明年将提高奖掖款项，让更多单位可申请作为活动经费的一部分。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/e587e2ec09983476d5c0cb21b14df3d8.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe587e2ec09983476d5c0cb21b14df3d8.jpg&q=75"></div>
 
 她日前接受《雪兰莪媒体》访问时提及，透过该项奖掖，每项活动可获得的资助额度为1万至3万令吉，以补助活动经费，借此鼓励相关单位举办更多元且丰富的活动，进一步吸引本地旅客到雪州观光。
 
@@ -914,7 +884,7 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 ”2025年，我们在沙白安男推广社区导览员计划，并培训了50人，今年则在鹅唛和乌鲁冷岳再增50名导览员，并计划明年扩大至两个地方政府辖区，即巴生和乌雪。“
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/5a42d668223ad265f500b1a2756a1975.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5a42d668223ad265f500b1a2756a1975.jpg&q=75"></div>
 
 她表示，当局透过为期6个月的培训项目，培育旅游人才，以便让本地乃至国外游客，在雪州享受更优质的旅游体验。
 
@@ -924,7 +894,7 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 她举例，煤炭山的社区导览路线完善，其中一名导览员乃当地历史书籍的作者，其对煤炭山拥有深入且丰富的了解，可充分说好煤炭山的故事，吸引更多游客前往观光。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/16a365eb500284a3946912d17a4c55fb.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F16a365eb500284a3946912d17a4c55fb.jpg&q=75"></div>
 
 另一方面，针对鹅唛乌鲁冷岳地质公园（GHL Geopark）成功保住国家地质公园地位，并在2026年国家地质公园重新评估中获得绿卡认证一事，蔡依霖说，有关单位明年5月将提交部分文件，预计9月或10月提交更多完整的申报准备文件。
 
@@ -942,9 +912,9 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 雪兰莪水供管理公司辅助警察成功挫败一起电缆偷窃企图，并于12月20日在冷岳县绿野山庄水泵房逮捕一名男子。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2c71d76c18b8b1b1e37e8d08163ae9bf.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>男子企图偷窃雪州水供电缆 逃跑时遭辅助警逮捕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2c71d76c18b8b1b1e37e8d08163ae9bf.jpg&q=75"></div><p align="center"><em>男子企图偷窃雪州水供电缆 逃跑时遭辅助警逮捕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ba0d53efa1edad7f52b263d265d47a1f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fba0d53efa1edad7f52b263d265d47a1f.jpg&q=75"></div>
 
 （莎阿南29日讯）雪兰莪水供管理公司（Air Selangor）辅助警察成功挫败一起电缆偷窃企图，并于12月20日在冷岳县绿野山庄（Country Heights）水泵房逮捕一名男子。
 
@@ -1240,9 +1210,9 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 *2026-12-29 07:44｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e7cfe4f5733cff14615ab9037c2dfa33.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>网传实达阿南现非法聚居地 移民局：已被执法和拆除</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe7cfe4f5733cff14615ab9037c2dfa33.jpg&q=55"></div><p align="center"><em>网传实达阿南现非法聚居地 移民局：已被执法和拆除</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f276e629b160b18a64cd0af2e6184edb.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff276e629b160b18a64cd0af2e6184edb.jpg&q=75"></div>
 
 （莎阿南29日讯）社交媒体流传实达阿南（Setia Alam）出现外籍人士非法聚居地，移民局接报后即率队到场视察，发现有关的聚居地已被拆除。
 
@@ -1682,7 +1652,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 “老人有权获得适当的医疗照护，也需要被尊重其意愿。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/495738d47a71929dfe645099d24c5a84.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F495738d47a71929dfe645099d24c5a84.png&q=75"></div>
 
 陪诊员陈运光分享，自己曾陪同一名40多岁的单身女子到医院看诊，却因对方手臂出现瘀青，被医生误以为遭受家暴，自己一度被当成施暴者。
 
@@ -1726,7 +1696,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fc35bbff52fb50f2b0946d2b1d8dd1c16.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/495738d47a71929dfe645099d24c5a84.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F495738d47a71929dfe645099d24c5a84.png&q=75"></div>
 
 在忙碌的走廊、弥漫药水味的病房与紧张的诊间里，除了病容憔悴的患者与为手续奔波的家属，还有一群低调却不可或缺的身影——他们协助挂号、领取药物、陪同看诊、耐心转述医生的说明，甚至在危急时刻替患者作出关键沟通。
 

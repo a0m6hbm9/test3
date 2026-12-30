@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-30T09:48:28+00:00</updated>
+  <updated>2026-12-30T12:46:29+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466</id>
+    <title>Russian strikes plunge parts of Ukraine into darkness before New Year truce</title>
+    <updated>2026-12-30T12:46:29+00:00</updated>
+    <content type="html"><![CDATA[<p>The attacks mainly targeted energy infrastructure, part of what Kyiv says is a deliberate Russian campaign to harm civilians in the depth of winter.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466"/>
+    <summary>The attacks mainly targeted energy infrastructure, part of what Kyiv says is a deliberate Russian campaign to harm civilians in the depth of winter.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <category term="World Politics"/>
+    <category term="Defence Forces"/>
+    <published>2026-12-30T12:46:29+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/adoption-rights-campaigner-philomena-lee-dies/107546198</id>
     <title>Adoption rights campaigner portrayed by Judi Dench Philomena Lee dies</title>
@@ -353,20 +366,5 @@
     <category term="Basketball"/>
     <category term="Sport"/>
     <published>2026-12-30T02:37:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/janus-electric-grounds-trucks-after-charging-station-fire/107544694</id>
-    <title>EV company urges customers to ground trucks after charging station fire</title>
-    <updated>2026-12-30T02:27:31+00:00</updated>
-    <author>
-      <name>Alex Turner-Cohen</name>
-    </author>
-    <content type="html"><![CDATA[<p>Janus Electric customers are being asked to stop operating or charging their trucks after a fire, thought to be caused by a faulty battery pack,  broke out at a charging station.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/janus-electric-grounds-trucks-after-charging-station-fire/107544694"/>
-    <summary>Janus Electric customers are being asked to stop operating or charging their trucks after a fire, thought to be caused by a faulty battery pack,  broke out at a charging station.</summary>
-    <category term="Electric Vehicles"/>
-    <category term="Industrial Fires"/>
-    <published>2026-12-30T02:27:31+00:00</published>
   </entry>
 </feed>

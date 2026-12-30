@@ -1,3 +1,23 @@
+### Germany news: Most expect far-right AfD support to grow
+
+*2026-12-30 11:38*
+
+Almost two-thirds of adults in Germany expect the far-right AfD to gain further ground in national polls in 2027. A separate survey points to a busy New Year's Eve for mobile networks. Follow DW for the latest.
+
+標籤：News
+
+
+---
+### Germany: Federal prosecutors take over Russia-linked arson plot probe
+
+*2026-12-30 11:30*
+
+Two Latvian men are accused of planning an arson attack on a defense plant at the behest of Moscow.
+
+標籤：News
+
+
+---
 ### The battles of a female, hijab-wearing referee in Germany
 
 *2026-12-30 10:46*
@@ -52,7 +72,7 @@ January 1 marks 20 years since Bulgaria and Romania joined the European Union, o
 
 *2026-12-30 07:42*
 
-Exiled Bangladeshi Prime MInister Sheikh Hasina's attempt to return to Dhaka has further strained tensions between India and Bangladesh.
+Exiled Bangladeshi Prime Minister Sheikh Hasina's attempt to return to Dhaka has further strained tensions between India and Bangladesh.
 
 標籤：News
 
@@ -175,26 +195,6 @@ As African literature reaches international audiences, a question remains: are A
 Spain's conservative opposition leader, Alberto Nunez Feijoo, is set to become the country's next prime minister after the far-right Vox party pledged its support for him.
 
 標籤：News
-
-
----
-### An 11-year-old takes Mongolia's highest Buddhist throne
-
-*2026-12-29 14:14*
-
-Publicly identified only as A. Altannar, the boy was born in the United States. His recognition by the Dalai Lama carries diplomatic sensitivities for neighboring China.
-
-標籤：News
-
-
----
-### Hasina's failed return poses a dilemma for India
-
-*2026-12-29 12:24*
-
-Former Bangladeshi PM Sheikh Hasina's attempted return to her country from India has put New Delhi's calculations under scrutiny, highlighting the challenges of balancing political interests and bilateral ties.
-
-標籤：World
 
 
 ---

@@ -1,8 +1,26 @@
+### 土耳其将俄制防空系统撤出境内
+
+*2026-12-30 12:05｜更新：2026-12-30 12:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92614911.jpg%3Fver%3D5464f8f4&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社伊斯坦堡30日电） 土耳其今天证实，已将俄制S-400飞弹防御系统撤出境内；土耳其与华府因土方采购这套武器而长期存在争端，此举是化解这项争议的一大进展，并为土耳其重新加入美国F-35战机计画扫除一大障碍。
+
+土耳其当局长期以来一直寻求脱手这套俄制飞弹防御系统。安卡拉当局2017年采购该系统激怒华府，美方随即将土耳其逐出F-35计画，并祭出严厉制裁作为报复。
+
+土耳其国防部透过声明指出：「S-400长程防空与飞弹防御系统已撤出我国，国防部长也已就此事致函美国防长。」
+
+华府当时强烈反弹，是因为担心若将S-400整合进土耳其防空系统，可能导致F-35机密资料外泄给俄罗斯。
+
+美国总统川普（Donald Trump）先前已多次释出讯号，表示只要安卡拉设法脱手S-400系统，他便愿意让土耳其重返F-35战机计画。
+
+
+---
 ### 美国攻击古巴国际谴责　教宗吁双方展开建设性对话
 
 *2026-12-30 11:20｜更新：2026-12-30 11:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92614588.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92614588.jpg%3Fver%3Df68b99b6&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社梵蒂冈30日电） 罗马天主教教宗良十四世（Pope Leo XIV）今天呼吁美国与古巴进行「真诚且具建设性对话」，并谴责「一切形式的暴力」，并表示应尊重「国家主权」。
 
@@ -24,7 +42,7 @@
 
 *2026-12-30 10:50｜更新：2026-12-30 11:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92614435.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92614435.jpg%3Fver%3Db5110f04&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社柏林30日电） 德国地方消防单位今天表示，西部一栋4层楼建筑倒塌后，最后一批通报失踪者的遗体已寻获，使死亡人数升至8人。
 
@@ -40,7 +58,7 @@
 
 *2026-12-30 09:05｜更新：2026-12-30 09:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92613859.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92613859.jpg%3Fver%3D782f6d35&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社东京30日电） 日本动物咖啡厅近年来蔚为风潮，但是卫生、动物遭不当对待、走私等疑虑出现，日本政府决定着手稽查。
 
@@ -90,7 +108,7 @@
 
 伊朗战争正改变瑞士人的旅游选择。海湾国家旅游需求骤降，亚洲长途航班预订也曾受到冲击。越来越多瑞士旅客倾向选择直飞航班，宁愿支付更高票价，也不愿在迪拜、多哈等地转机。旅游业能否复苏，关键在于重建安全与信任。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/3c7d11dc6e134e263b53d48e3a19e4c7de74bc2a-92585565.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年，瑞士人的旅行模式发生了很大的变化，伊朗战争在其中起了一定作用。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F3c7d11dc6e134e263b53d48e3a19e4c7de74bc2a-92585565.jpg%3Fver%3D1a34ceae&q=75"></div><p align="center"><em>2026年，瑞士人的旅行模式发生了很大的变化，伊朗战争在其中起了一定作用。</em></p>
 
 2026年，瑞士人的旅行模式发生了很大的变化，伊朗战争在其中起了一定作用。 Keystone-SDA
 
@@ -112,7 +130,7 @@
 
 *2026-12-30 07:35｜更新：2026-12-30 08:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92613324.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92613324.jpg%3Fver%3D4f918d70&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿29日电） 美国总统川普下令空袭古巴，国务卿卢比欧公开力挺，副总统范斯则未现身，这不仅反映两人在外交立场上的明显差异，也让共和党2028年总统大选接班之争提前升温。
 
@@ -156,7 +174,7 @@
 
 *2026-12-30 07:35｜更新：2026-12-30 08:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92613310.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92613310.jpg%3Fver%3Dfbfacf6a&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约联合国总部29日电） 美国空袭古巴首都哈瓦那，引发国际社会关切与谴责，英国和法国在联合国安全理事会召开的紧急会议上拒绝支持美军行动，凸显跨大西洋盟邦关系面临新的紧张局势。
 
@@ -190,7 +208,7 @@
 
 *2026-12-30 07:20｜更新：2026-12-30 07:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92613180.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92613180.jpg%3Fver%3De11fa8a8&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社开罗30日电） 英国海事机构今天表示，一艘停靠沙乌地阿拉伯吉赞炼油厂的油轮遭不明飞射物击中，船员均安。沙国民防当局稍早曾对吉赞发布警报。
 
@@ -206,7 +224,7 @@
 
 *2026-12-30 06:20｜更新：2026-12-30 06:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92612970.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92612970.jpg%3Fver%3D14e41921&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅29日电） 俄罗斯今天在俄乌新年停火前夕以飞弹攻击乌克兰首都基辅，市中心传出多起爆炸声，时值乌克兰总统泽伦斯基持续警告俄军即将发动攻势之际。
 
@@ -230,7 +248,7 @@
 
 *2026-12-30 05:50｜更新：2026-12-30 06:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92612911.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92612911.jpg%3Fver%3Da1f71b93&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社卡萨布兰加29日电） 美国空袭古巴后，当地民众陷入不安与恐惧。面对停电、粮食短缺、物价飙涨等长期困境，许多人渴望国家改变，却又担心美国军事行动引发更大规模的政治动荡与战争，让原本艰难的生活雪上加霜。
 
@@ -270,7 +288,7 @@
 
 *2026-12-30 05:05｜更新：2026-12-30 05:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92612827.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92612827.jpg%3Fver%3D21bd37af&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎29日电） 法国司法消息人士告诉法新社，法国司法界发生疏失，导致一名毒品贩运界要角被迫从高度戒备监狱获释，此人目前已潜逃无踪。
 
@@ -288,7 +306,7 @@
 
 *2026-12-30 05:05｜更新：2026-12-30 05:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92612855.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92612855.jpg%3Fver%3Dae3caf5f&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社吉尔吉斯首都比许凯克29日电） 吉尔吉斯一处民宅日前被发现有22名代理孕母所生的婴儿，这起丑闻引发全国关注，国会今天着手推动一项旨在收紧代孕法规的法案。
 
@@ -308,7 +326,7 @@
 
 *2026-12-30 04:50｜更新：2026-12-30 05:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92612841.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92612841.jpg%3Fver%3Dc8872b41&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社棕榈滩29日电） 美国总统川普今天表示，在美军对古巴发动空袭后，美方与古巴进行了「极为顺利的谈判」；与此同时，世界主要国家警告华府不要采取进一步军事行动。
 
@@ -1219,21 +1237,3 @@
 狄亚士-卡奈自2021年起也担任古巴最具权势的职位：古巴共产党第一书记。
 
 卡斯楚家族虽仍具高度影响力，但自2021年起已不再担任正式决策职务。
-
-
----
-### 川普动武　美国与欧盟禁止航班飞越古巴
-
-*2026-12-28 12:50｜更新：2026-12-28 13:06｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92605574.jpg%3Fver%3Db6c68068&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社华盛顿28日电） 美国总统川普下令对古巴发动空袭后，美国与欧盟今天禁止辖下航空公司飞越古巴上空。
-
-美国联邦航空总署（FAA）以「持续进行的军事活动」为由发布禁令，效期至格林威治标准时间19时（台湾时间29日凌晨3时），相当于古巴首都哈瓦那（Havana）时间下午3时。
-
-欧盟航空安全总署（EASA）也宣布，鉴于当地存在多种武器及防空系统，且这些军备可能被动用，除非提前检讨禁令，否则禁令将持续至明年1月4日。
-
-川普（Donald Trump）今天稍早宣布，已执行打击古巴行动，称目标锁定古巴的无人机与飞弹计画，摧毁哈瓦那一处军事设施与一座海军造船厂。
-
-川普也威胁，如果古巴采取报复行动，美方将展开「威力更强大」攻击。不过他稍后告诉「华尔街日报」（The Wall Street Journal），他预期不会立即对古巴发动进一步打击。

@@ -1,3 +1,13 @@
+### Russian strikes plunge parts of Ukraine into darkness before New Year truce
+
+*2026-12-30 12:46*
+
+The attacks mainly targeted energy infrastructure, part of what Kyiv says is a deliberate Russian campaign to harm civilians in the depth of winter.
+
+標籤：Unrest, Conflict and War、World Politics、Defence Forces
+
+
+---
 ### Adoption rights campaigner portrayed by Judi Dench Philomena Lee dies
 
 *2026-12-30 09:48*
@@ -235,13 +245,3 @@ Antisemitic graffiti has been spray-painted at some of Newcastle's most popular 
 A WNBL bigwig believes the league's branding has not been affected by renewed uproar over officiating, urging club personnel to approach him on how they can improve the game.
 
 標籤：Basketball、Sport
-
-
----
-### EV company urges customers to ground trucks after charging station fire
-
-*2026-12-30 02:27｜Alex Turner-Cohen*
-
-Janus Electric customers are being asked to stop operating or charging their trucks after a fire, thought to be caused by a faulty battery pack, broke out at a charging station.
-
-標籤：Electric Vehicles、Industrial Fires

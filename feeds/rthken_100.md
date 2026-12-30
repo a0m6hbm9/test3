@@ -1,3 +1,13 @@
+### Evening News on TV32 - Dec 30
+
+*2026-12-30 20:35*
+
+Evening News on TV32 - Dec 30
+
+- Sources say a Japanese student has been arrested in connection with a security alert at Kowloon Tong MTR station. - Spanish tennis player Cristina Bucsa settles in Hong Kong under a talent scheme. - A new operator will take over the Kai Tak Cruise Terminal from mid-2028.
+
+
+---
 ### Taxi driver condemned over rough handling of suitcases
 
 *2026-12-30 18:44*
@@ -6,7 +16,7 @@
 
 Taxi fleet Amigo says it has cut ties with the driver and will never hire him again. File photo: RTHK
 
-A taxi fleet operator has severed ties with a driver after an online video purportedly showed him hurling passengers’ suitcases onto the ground at the Hong Kong International Airport. The video, which began circulating online since Tuesday, was filmed at the airport's departure drop-off area. The two taxi passengers watched on as the driver removed suitcases from the trunk and slammed them to the ground. An airport staff member then approached the vehicle, but the cabbie drove away from the scene. Reeve Kwan, co-founder of Amigo, one of five taxi fleet licence holders in Hong Kong, said that the driver only joined a few months ago after undergoing training. He told RTHK that his company will not tolerate any behaviour that jeopardises passengers' safety or service quality. It is trying to reach out to the passengers for to apologise and follow up. Kwan said the company has since stepped up driver training. "In particular on handling passengers and service quality, we hope that they will know better how to respond to different unexpected incidents in the coming training classes," he said. "We have again reminded them if they have any arguments with passengers or do not know how to handle the situation, they should call our customer service team right away so we can help the drivers to mediate." He believes the incident is an isolated case, as many of the fleet's 1,000 or so drivers have been praised by passengers for their service quality. The Transport Department said it has instructed the fleet operator to follow up on the incident and submit a written report, adding that the driver's behavior was unacceptable. It has also ordered the operator to step up training for drivers.
+A taxi fleet operator has severed ties with a driver after an online video purportedly showed him hurling passengers’ suitcases onto the ground at the Hong Kong International Airport. The video, which began circulating online since Tuesday, was filmed at the airport's departure drop-off area. The two taxi passengers watched on as the driver removed suitcases from the trunk and slammed them to the ground. An airport staff member then approached the vehicle, but the cabbie drove away from the scene. Reeve Kwan, co-founder of Amigo, one of five taxi fleet licence holders in Hong Kong, said that the driver only joined a few months ago and had received basic training. He told RTHK that his company will not tolerate any behaviour that jeopardises passengers' safety or service quality. It is trying to reach out to the passengers for to apologise and follow up. Kwan said the company has since stepped up driver training. "In particular on handling passengers and service quality, we hope that they will know better how to respond to different unexpected incidents in the coming training classes," he said. "We have again reminded them if they have any arguments with passengers or do not know how to handle the situation, they should call our customer service team right away so we can help the drivers to mediate." He believes the incident is an isolated case, as many of the fleet's 1,000 or so drivers have been praised by passengers for their service quality. The Transport Department said it has instructed the fleet operator to follow up on the incident and submit a written report, adding that the driver's behavior was unacceptable. It has also ordered the operator to step up training for drivers.
 
 
 ---
@@ -1223,17 +1233,3 @@ The Observatory said it recorded a minimum temperature of 8.8 degrees on Sunday 
 Paul Chan says the city's achievements this year were hard-won. File photo: RTHK
 
 The government will adopt a bottom-line mindset in the coming year to manage risks as the external environment remains uncertain, according to Financial Secretary Paul Chan. Writing on his weekly blog on Sunday, which looked back at the past year, he noted Hong Kong's economy faced a number of challenges at the beginning of the year due to a mix of turbulence and changes in the external environment, but its economic performance exceeded expectations thanks to the staunch support of the central government and the concerted efforts of the government and society. For instance, real GDP grew by 5.1 percent in the first three quarters of 2026, marking the fastest growth for the period in five years. The city's full-year economic growth forecast was also upgraded to 4.8 percent. Hong Kong also staged the Apec Finance Ministers’ Meeting for the first time, Chan added. He noted the city’s IPO fundraising had reached HK$410 billion in the first 11 months to rank second globally, saying that many of the firms were from the hard-tech sector such as AI and semi-conductors. All these achievements, Chan said, were hard-won, and have to be consolidated continuously and enhanced. Looking ahead, as the city marks the 30th anniversary of its return to the motherland, the minister said the government would work with all sectors within society to seize opportunities, open up bigger markets for firms so as to open a new chapter for the SAR while actively integrating into and serving the nation's development.
-
-
----
-### Industrial firm profits up 14.8pc in first 11 months
-
-*2026-12-27 11:32｜Tony Sabine*
-
-Profits of China's major industrial firms increased 14.8 percent year on year during the first 11 months of 2026, d...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882974_1_20261227113202.jpg&q=75"></div>
-
-The high-tech sector has helped the country keep on track to meet its growth targets for 2026. File photo: Reuters
-
-Profits of China's major industrial firms increased 14.8 percent year on year during the first 11 months of 2026, data from the National Bureau of Statistics showed on Sunday. "Rapid advances in AI have continued to unlock demand in areas including computing chips, smart terminals, automated manufacturing and basic materials, driving up rapid profit growth in the electronics industry," said Yu Weining, chief statistician of the industrial department of the statistics bureau. Profits at makers of computers, communication equipment and other electronics jumped 103.1 percent in January-November, making it the strongest-performing sector, as Beijing doubled down on advanced manufacturing as a core economic and security pillar. By contrast, profits in traditional industries such as furniture manufacturing plunged 41.7 percent for the 11 months, according to a breakdown of the bureau's data. Profits at automakers fell 28.5 percent for the period amid weakening demand at home. Export-driven industries, resilient so far, could face new challenges next year. China has confirmed a six-month extension of its trade truce with the United States, but persistent tensions over AI chips cloud the trade outlook. US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's access to advanced American AI chips. Strong exports have helped keep the world's second-largest economy on track to meet its 2026 growth target of between 4.5 and five percent for the entire year. At a key economic policy conference this month, policymakers pledged to promote "more balanced trade" and address weakness in domestic demand, the job market and the property sector. Industrial profit data cover firms with annual revenue of at least 20 million yuan from their main operations. (Xinhua/Reuters)

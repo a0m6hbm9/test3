@@ -1,100 +1,74 @@
-### 民眾黨又發函向台北大學索資　沈伯洋：尊重校方 - 政治
+### 台股反覆散戶慘套　上市公司也套牢 - 財經
 
-*2026-12-30 19:25｜華視新聞網*
+*2026-12-30 20:35｜華視新聞網*
 
-民眾黨又發函向台北大學索資 沈伯洋：尊重校方
+台股反覆打底，走勢難測，不僅是散戶慘套，連擁有大筆資金的上市櫃公司投資台股也難逃套牢只得認賠殺出，因為央行打房，建商本業面臨逆風，上市建設公司皇翔這一兩年將資金轉向股市，今年上半年光靠處分股票就大賺10.3億元，甚至超越去年本業的全年獲利。沒想到年底，風水輪流轉，皇翔重押聯發科失利，最新公告，短短一周就賠掉近億元，另一家上市電子公司中環投資奇鋐聯亞南亞科，也損失不少。
 
-民眾黨團繼12月中旬發函台北大學索資未果後，昨(29)日下午再度發出公文，要求校方提供民進黨立委沈伯洋自2017年任教以來，所有校外兼職及研究計畫的詳細資料，回覆期限就壓在明(31)日中午前。民進黨立委陳培瑜痛批這根本是惡意報復，民眾黨主席黃國昌則強調，要校方說明的不是研究計畫實質的內容，而是沈伯洋經過校方核准在外接的計畫有哪些，這是全國大專的教師大家都應該要遵守的規範，並非針對個人。
+年底台股震盪，就連口袋夠深的上市公司，也難逃被割韭菜的命運，上市建商皇翔公告，短短一周賣掉250張聯發科，更讓市場看傻眼的是，皇翔21日才賣掉千張國巨，28日又砸下3億多元買回853張，讓網友忍不住調侃，上市公司的韭菜，果然也是億元級的。
 
-公文主旨寫著，因問政研究需要惠請貴校提供資料，29日下午，民眾黨團再度發函國立台北大學，追查民進黨立委沈伯洋過去任教期間的相關資料，沈伯洋本人則表示尊重校方回應，立委(民) 沈伯洋 (12/17)說：「有點像是白色恐怖式的追殺，丟臉的是他們，我倒是不在意。」
+資深分析師呂漢威說：「建商的話，通常他們資金的水費通常都會相對比較高，尤其當他們建案完工，沒有馬上再去下一個建案的時候，通常其實他們都會有一些投資的部位，建商老闆其實還蠻喜歡投資股票的，仔細看看皇翔這波操作，一周內，大砍手中八成聯發科持股，平均賣在3,636元，損失幅度近10%。」只是聯發科近期股價，相對有撐，為何會不計代價狂賣股。
 
-第一次索資未果就遭沈伯洋痛批，但民眾黨不死心再次出手，這回同樣以問政研究需要為由，要求的資料包括，沈伯洋自2017年任教至今，經校方核准的校外兼職清冊，以及獲准執行的國內外研究計畫詳細資料，並要求校方在31號中午前回覆。
+資深分析師呂漢威說：「最近其實聯發科的股價都相對有所支撐，但是通常會在反彈的時候，去做一個調節，通常都是為了資金的需求會比較多，因為通常農曆年節之前，資金需求會比較大一點。」
 
-回顧12月中旬民眾黨團就曾要求台北大學，提供沈伯洋歷年的兼職及研究計畫資料，當時校方回應，相關資料涉及教師個資人事紀錄以及研究計畫的契約權益，仍須檢視相關法規確認可提供的範圍。
+其實皇翔今年上半年，靠買賣股票，大賺10.3億元，投資戰績甚至超越去年全年獲利，還因此搏得「皇翔投顧」的封號，只是下半年市場反轉，砍股票也不手軟，上市公司也難免在股災中受傷。
 
-不到兩個禮拜，民眾黨團兩度發函索資，這回也進一步說明調資料的目的，民眾黨主席黃國昌說：「我們要台北大學說明的不是什麼研究計畫實質的內容，要他(們)說的是，沈伯洋經過台北大學核准在外面接的計畫有哪些，這不是針對任何個人，這是全國大專的教師大家都應該要遵守的規範。」不過民進黨立委陳培瑜質疑，民眾黨團的索資缺乏明確問政目的，恐怕另有政治動機。
+前建商總經理朱哥說：「大家的這個這兩年，其實賣得不好的時候，再加上銀行的貸款，我們都知道銀行貸款，現在其實是貸不出來的，這個造成他必須要去做，一個變現的動作的原因之一。」
 
-立委(民)陳培瑜說：「上一次台北大學已經有回應了，針對個資法或者是政府資訊公開法，那確實是有一些不合理的地方，看不出他們有任何的問政需求，需要把沈伯洋個人資料翻找出來，所以我會說這是一個極度不專業的問政，根本就是想要惡意報復。」不過選舉落幕超過一個月，綠白陣營攻防卻沒有停歇，雙方隔空交鋒持續延燒。
+專家認為，建商若是利用閒置資金投資，沒有過度動用槓桿，對本業的衝擊相對有限，近期甚至有投信，逐步回補高殖利率營建股，只是預售屋掀起解約潮，截至11月統計，全台預售屋解約突破5150筆，明年又將迎來，新屋交屋潮，考驗建商資金回收能力。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117635.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-標籤：台北大學、民眾黨、沈伯洋
+標籤：獲利、台股、上市公司
 
 
 ---
-### 上任首場危機考驗　「公車22傷」何欣純處理獲讚 - 社會
+### 防初四.五人擠人！　高鐵首推「指定車次自由座」 - 綜合
 
-*2026-12-30 19:25｜華視新聞網*
+*2026-12-30 20:30｜華視新聞網*
 
-上任首場危機考驗 「公車22傷」何欣純處理獲讚
+防初四.五人擠人！ 高鐵首推「指定車次自由座」
 
-台中市長何欣純上任不到一週，就面臨危機處理考驗，昨(29)日台中客運公車撞紐澤西護欄，造成22人受傷，事發不到一小時，何欣純發文提醒用路人，更趕赴醫院安撫傷患，緊盯每個環節的節奏，傷者直言市府妥善處理，不少民眾都相當肯定，綠營大讚是市政新氣象，藍營則認為相同的應變機制早已行之有年。
+每次連假搭高鐵，就怕月台、車上人擠人。高鐵首度推出新制，針對農曆春節初四、初五的北上返家潮，推出「超尖峰指定車次自由座」，旅客買了自由座，必須照票面上的指定車廂搭乘，票價不變。另外還加碼推出早鳥跟宵夜場的「紅眼優惠」，最低享有77折，希望雙管齊下分散人潮。
 
-台中市長何欣純，趕到醫院急診室，看到傷者立刻上前關心，29日下午兩點多，台中客運324路公車，自撞站體前方的紐澤西護欄，車上22名乘客受傷，上任未滿一週的何欣純，第一時間到醫院探視傷患，同時指示衛生局長吳欣席，掌握治療狀況。
+高鐵列車擠滿返鄉人潮，放眼望去，全部都是人頭，就連月台也排起長長人龍，這樣的景象，想必返鄉民眾都不陌生，因為每逢連續假期，這人擠人的景象，總會不斷上演，明年2月4日到10日，是春節連續假期，面對龐大的返鄉人潮，高鐵也祭出新措施，首度規劃，超尖峰指定車次自由座，必須依票面車廂來搭乘。
 
-台中市長何欣純(12/29)說：「都有掌握，現在我在趕赴澄清醫院那邊再去探視。」連跑6家醫院何欣純腳步一刻都沒停，新官上任沒有蜜月期，何欣純一接棒就立刻上緊發條。
+高鐵營業處資深經理王韻婷說：「參考過去的數據，在初四初五的時候呢，中午12點到晚上8點之間，是我們的超級尖峰時段，透過這個指定車次跟指定車廂的部分，把人潮做一個均勻的分配，那它的票價跟自由座是一樣的。」
 
-回顧這場突發意外，下午2點08分車禍發生後，不到一個小時何欣純就在臉書發文提醒用路人，緊接著三點半消防局長到現場指揮，4點41分中市府媒體群組即時回應輿情，到了5點23分，已經有民眾在醫院直擊何欣純，晚間6點56分她再度發文向市民報平安，隨後7點12分市府發布完整說明，短短五個小時內緊盯每一個環節。
+不過新制曝光，對於分散人潮，到底有沒有效，民眾看法不一，民眾說：「我覺得先預購的話它是有點幫助啦，但是就是說，萬一沒有提前預購到的人怎麼辦，我是覺得這樣子有好有壞啦。」、「因為台北車站的月台還滿小的，所以如果是以安全為考量的話確實有幫助，其他外縣市車站比較大就沒有差這樣。」、「我覺得應該會比較好，就是對於我找位子啊，然後或者是，就是整體的體驗會比較好一點。」
 
-民眾說：「馬上好像有進入狀況，感覺他們速度很快，而且有認真想要做事的感覺。」危機處理節奏明快，不僅讓傷者覺得有被好好處理，綠營議員更藉機大讚，是告別過去「神隱」的市政新氣象，藍營議員則跳出來反擊，強調警消與市府局處的救災應變機制早已行之有年。
+除了透過指定車次，分散自由座旅客，高鐵也在初四及初五兩天，加碼推出「紅眼優惠」，只要搭乘早上9點前，或是晚上10點後的車次，就有機會享有最低77折的優惠，票價甚至比自由座還便宜，希望能透過分流新制，加上優惠票價，雙管齊下，讓春節返家之路，不再是人擠人的考驗。
 
-台中市議員(民)黃守達說：「終於可以告別過去事情發生了，市長不知道在哪裡，躲在幕後神隱的陰霾。」台中市議員(國)許育璿說：「對於重大事故的應變機制都已經行之有年，而盧秀燕市長之前也都是在第一時間，來到我們醫院來探視傷者。」一場突如其來的公車意外，何欣純迎來首場危機處理考驗，明快的應變，獲得不少肯定，也為新市府團隊的執政表現，揭開序幕。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc3%2Fe0%2F19%2F98%2Fc3e01998e271a77cbea397313c43c089.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116256.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F46%2Fba%2Fba%2F4e%2F46baba4e3e3b734a546a224b045bec6a.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117302.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612293117071.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/58/1c/00/90/581c0090696a171e7600d9b74f8d187b.webp"></div>
-
-標籤：公車、何欣純、護欄
+標籤：高鐵、春假、連假
 
 
 ---
-### 日本女議員喊「台灣有事」　嗆漠視國防等同賣國 - 國際
+### 「洋流」春聯.斗方印製中！　沈伯洋：1月中旬後發放 - 政治
 
-*2026-12-30 19:10｜華視新聞網*
+*2026-12-30 19:50｜華視新聞網*
 
-日本女議員喊「台灣有事」 嗆漠視國防等同賣國
+「洋流」春聯.斗方印製中！ 沈伯洋：1月中旬後發放
 
-日本東京都港區33歲女議員「新藤加菜」因為日前在日本知名週刊《FRIDAY》拍攝寫真集，在台灣聲名大噪。新藤加菜昨(29)日也在社群媒體上強調台灣有事就是日本有事，台灣的未來應該由台灣人決定，並嗆聲說漠視日本國防的賣國賊才會認為她的言論不妥。
+春節將至，不少政治人物都會推出春聯送給支持者，民進黨立委沈伯洋，昨(29)日就在直播上表示，預計在1月中旬到1月底發放春聯和斗方，目前正加緊趕工中。設計師透露，斗方的外觀採「蓬鬆」意象，呼應沈伯洋先前的爆炸頭造型；文案「暖洋洋」則代表羊年還有溫暖洋流。
 
-日本議員新藤加菜說：「台灣的朋友們大家好，我是日本東京港區的，港區議員新藤加菜。」日本東京都港區議員新藤加菜，29日在社群平台上，轉發日本防衛省公布的，中國無人機航跡圖，強調關心台灣等同於關心日本國防，保護西南諸島的安定，等於保護日本領土領空領海，痛斥只有漠視國防的賣國賊，才會將她的挺台言論視為問題，同一天另一篇貼文也提到，她也因此收到很多中國網友的謾罵。
+立委(民)沈伯洋說：「其實我還沒有仔細想，我的新年新希望有什麼。」提筆寫下新年新希望，民進黨立委沈伯洋，再開直播和「小水滴」互動，透露迎接羊年到來春聯正加緊印製，立委(民)沈伯洋說：「接下來我們的發春聯的活動就會開始，那我也很希望我能夠把一些喜氣發給大家，然後讓大家新的一年能夠過得順順利利，那我們有兩款不同的春聯。」
 
-日本議員新藤加菜說：「(中國人)用很髒的字眼罵我，老實說日本左翼份子也很恐怖，也會用一些骯髒的字眼，但這些中國的網軍，中國人的用詞真的髒到不行。」
+亮橘色斗方好搶眼，設計師透露，這款「爆炸頭」斗方，呼應沈伯洋先前造型，文案「暖洋洋」則代表羊年，還有溫暖洋流，「洋流」設計師許家綸說：「因為『奔奔』的，『奔奔』的嘴巴是這樣，對不對，然後我重新畫了一個沈伯洋的樣子，然後我有去對一下他平常佩戴的眼鏡，這個眼鏡是跟沈伯洋平常佩戴的眼鏡，造型是一樣，它的邊緣是這樣捲捲的，那因為剛好也呼應那個羊年的羊，是這個蓬鬆的造型。」
 
-新藤加菜指出，她要討論的是國防問題，是保護西南諸島，守護在離島生活的日本國民，並且引用美國智庫蘭德公司，2024年的報告指出，中國一旦佔領台灣，西南諸島的防衛就會無比艱難，甚至成為中國下一個目標，並且中國2022年的實彈演習，有5枚彈道飛彈落在日本經濟海域內，強調她的危機感並非沒有根據。
+選後沈伯洋人氣依舊不減，推出春聯和斗方，不過想拿到的「小水滴」還得再等等，預計1月中旬到一月底就會發放。「洋流」設計師許家綸說：「整個斗方的下方，再偷偷放了一個洋流海報的縮影在裡面這樣，所以之後會有那個議員的聯名款式，就會放在這個斗方中間的偏下方，會有沈伯洋跟聯名議員的簽名。」
 
-現年33歲的新藤加菜畢業於，早稻田大學法學部，曾赴加拿大留學兩年，大學期間曾經一度休學投入，犬隻救援工作，但發現靠民間募款難以解決問題，才產生從政念頭，11月時更是跑去拍攝寫真集，希望能藉此吸引更多人注意力，從而對政治產生興趣。
+同一時間民進黨也釋出，正副總統斗方，找來「奔奔抱抱」設計師，呼應「洋流」斗方，似乎意味著黨內希望新的一年，能延續「洋流」帶來的好士氣。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114985.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111499.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117608.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117594.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117593.jpg"></div>
-
-標籤：日本、台灣、女議員
+標籤：春聯、洋流、沈伯洋
 
 
 ---
@@ -114,51 +88,13 @@
 
 而靶場訓練過程，也由俗稱「蛇眼」的管制中心，透過多角度攝影機即時監控分析，讓飛行員檢討每次操作，台灣飛行員也納入相同的受訓體系，卻在基地滑行時碰撞，事故原因將由美方專案進一步調查釐清。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610023085378.jpg&q=1"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117593.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610023085378.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117593.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117594.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117594.jpg&q=75"></div>
 
 標籤：空軍、F－16、莫里斯
-
-
----
-### 統促黨「北農同棟餐廳」慶中共全會　北農：未參與規劃 - 社會
-
-*2026-12-30 18:50｜華視新聞網*
-
-統促黨「北農同棟餐廳」慶中共全會 北農：未參與規劃
-
-中共第十一屆三中全會48週年慶，27日選在台北市第二果菜市場的宴會館舉辦，引發討論！現場布置滿是親中、促統的政治口號，還有中國已故領導人鄧小平的照片，不過這聚會地點跟北農是同一棟，對此北農回應活動是由餐廳自行受理訂席，北農並未參與活動規劃安排，內政部也提到，若觸犯國家利益，絕對會嚴查。
-
-主持人說：「中國共產黨，第十一屆三中全會，48週年慶。」宴會廳裡面座無虛席，27日這場聚會現場湧入數百人，統促黨總裁張安樂，更親自領唱大中國，不過看這背景布置，標題直接寫著中國共產黨，一旁還有中國已故領導人，鄧小平的照片以及政治口號，還一度出現國父孫中山，不過這場景不是在中國，而是在台灣台北市。
-
-統促黨總裁張安樂說：「要尋根，那就去大陸，你們(民進黨)拿了愛台灣的話語權，騙到選票，結果呢，你們是愛台幣。」統促黨總裁張安樂，致詞時還抨擊執政黨，中共相關活動，在台北市中山區，超過20年的老字號，海鮮宴會餐廳高調舉辦。
-
-記者李采臻說：「統促黨辦活動的這個地點，就位在台北第二果菜市場，也就是北農的同一棟，這個地方雖然是獨立營運的餐廳，不過親中活動，辦在這裡也格外敏感。」適逢尾牙祭又是週末，通常幾個月前就要預訂，員工低調表示，只負責播放不曉得內容。
-
-對此北農也回應，本次活動是由餐廳自行受理訂席，北農並未參與活動規劃安排，警方說：「來幫我往這裡，站過去。」警方也不敢大意，一一盤查與會來賓，勤務期間盤查580人，除了查獲涉犯詐欺洗錢的賴姓通緝犯，還有具幫派背景人員32名。
-
-內政部政務次長董建宏說：「只要是有觸犯國家的利益，包括那個國家安全法等，還有反滲透法等，我們絕對是會嚴厲的查下去。」內政部日前就聲請解散統促黨，沒想到如今高調舉辦論壇，發表統促言論，敏感內容以及地點，也引發討論聲浪。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-標籤：果菜市場、中共、統促黨
 
 
 ---
@@ -180,19 +116,11 @@
 
 高雄市政府副祕書長楊素鳳說：「我們要調起跳價也要看說，我們高雄在地的薪資水平跟台北市，台中市，如果調太高或太低，還是說沒調都不好。」交通局也澄清，高雄的計程車起跳價，2022年時就漲過一次，針對這一次的訴求，會做全面的考量後，協調出可行的方案。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117593.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117592.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117593.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117592.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117591.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117591.jpg&q=75"></div>
 
 標籤：高雄、計程車、運費
 
@@ -214,19 +142,11 @@
 
 另外位在台北101西南側的四四南村及吳興街，可能會因為受到風向影響，導致煙霧飄散後遮擋視線，氣象專家林得恩說：「環境的水氣會增多，跨年夜(12/31)的天氣，顯然是尤其在迎風面中部以北，東北部跟花蓮以北地區，都有下雨的機會，就會開始明顯的(氣溫)下降，要提醒大家特別注意到保暖，然後本身外出的這個相關的安全。」專家也提醒，想要拍下最美的101煙火，除了挑對位置也要多加留意，當天氣溫與降雨情況，才能開心迎接2027年到來。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113142.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612083109830.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113142.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612083109830.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610113088462.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610113088462.jpg&q=75"></div>
 
 標籤：101、煙火、跨年
 
@@ -248,19 +168,11 @@
 
 承包營養午餐的團膳業者也說，其實上學期就曾經供應過類似菜色，有用炸的也有用滷的學生反應不錯，這回想說很久沒推出這道菜，才又安排進菜單，團膳營養師李小姐說：「(之前)我們用炒蛋加焗烤，想說這次就用一人一顆的方式。」起司焗蛋，口味見仁見智，但出乎意料的食材組合，讓不少人覺得很新奇掀起話題。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113111096.jpg&q=1"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113110854.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612113111096.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612113110854.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612103110524.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612103110524.jpg&q=75"></div>
 
 標籤：午餐、新奇、彰中
 
@@ -280,19 +192,11 @@
 
 雞農陳秋池說：「(價格)要穩定可能要到4-6月這區塊。」在雞蛋相當貴的敏感時刻發生這起意外，估算掉落的雞蛋價格超過4千元，一趟出門沒賺到錢反倒先賠上一大筆，也讓載蛋車駕駛看了心在滴血。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117575.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117587.jpg&q=1"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117575.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117587.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117574.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117574.jpg&q=75"></div>
 
 標籤：雞蛋、批發價、蛋液
 
@@ -318,14 +222,6 @@
 
 記者VS.國民黨主席鄭麗文說：「主席怎麼看，陳學聖說您盤算補選贏了金門就是平盤。」補選登記倒數計時，鄭麗文握有提名權何時掀牌，似乎也成了信任考驗。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：黃國昌、九合一、民眾黨、吳皇昇
 
 
@@ -348,15 +244,7 @@
 
 雲林縣立委補選參選人(民)蘇治芬說：「這場補選是地方選舉的延長賽，而我也自詡我的角色就是中繼投手，一年後把球交給新世代。」嘉義縣立委補選參選人(民)翁章梁說：「那我要跟大家報告，因為賴清德主席的關係從今天開始有事了，開始要忙了忙到3月13號。」民進黨面對明年立委補選來勢洶洶，雖然金門決定不予提名，但補選8個選區，其他7個原本都是由綠營的，就盼延續氣勢繼續在地方插旗。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117386.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117386.jpg&q=75"></div>
 
 標籤：民進黨、立委補選、劉方慈
 
@@ -378,17 +266,9 @@
 
 文章引發討論，有人覺得麥當勞員工很辛苦，經常要面對各種客人，對此麥當勞沒有證實免單部分，只強調「協調退費」，並書面聲明「餐廳已當場與顧客溝通處理」，還提醒民眾「用手機點餐如果選擇得來速取餐，要開車或騎車方式至窗口領取，不可步行進入車道」。女子疑似因為消費糾紛，衝進櫃台拿手機對店員錄影、要求道歉，引發騷動，也在小孩面前，做了不良身教示範。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117572.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117572.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117573.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117573.jpg&q=75"></div>
 
 標籤：麥當勞、道歉、態度
 
@@ -410,19 +290,11 @@
 
 屏東地方法院發言人鍾佩真說：「成年人故意對兒童犯傷害罪，處有期徒刑3月，又犯恐嚇危害安全罪，處拘役30日。」男子一時衝動的行為，引爆鄰里衝突，最後還得為自己行徑，付出代價。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610193091501.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117572.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610193091501.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117572.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117570.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117570.jpg&q=75"></div>
 
 標籤：屏東、兒童、瓦斯槍
 
@@ -442,19 +314,11 @@
 
 國防安全研究院戰略所長蘇紫雲說：「依照美國空軍一般飛行的規則規定，如果在跑道進行編隊起飛的話，每一機的左右翼要跟鄰機，相距大概10英尺，也就是3.3公尺左右，那如果是不同的機種的話，則依照它特定的機令來作為規範。」看似整齊劃一的空中編隊背後其實是精密的距離計算，也讓高難度的編隊飛行，成為對飛行員技術與默契的嚴峻考驗。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612053108697.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/46/d3/9c/70/46d39c7022e8275a4674aa954cb079bf.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F46%2Fd3%2F9c%2F70%2F46d39c7022e8275a4674aa954cb079bf.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610023085378.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610023085378.jpg&q=1"></div>
 
 標籤：戰機、F－16、燃燒
 
@@ -482,19 +346,11 @@
 
 雖然目前看來比較像是一場網路玩笑，但也反映出房價高漲，讓買房這件事有了更多天馬行空的想像，甚至連旅館都能成為，網友揪團合資的目標。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612303117529.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612303117528.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/U5JgYVWHtcw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612303117529.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612303117528.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/20/c2/8c/1b/20c28c1b64e51fa126875a83e507b490.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F20%2Fc2%2F8c%2F1b%2F20c28c1b64e51fa126875a83e507b490.webp&q=1"></div>
 
 標籤：汽車旅館、集資、出售
 
@@ -516,15 +372,7 @@
 
 肇事的陳姓婦人向警方供稱，是因車輛機械故障才會釀禍，不過警方初步調查懷疑，駕駛可能是因倒車時不慎擦撞後方車輛，一時緊張誤踩油門，才釀成憾事。詳細肇事原因、責任歸屬，仍待進一步調查釐清。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116953.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116953.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116889.jpg&q=75"></div>
 
@@ -550,19 +398,11 @@
 
 住宅處提醒，採紙本申請的民眾，請於受理期間填妥申請書及備妥相關文件，於上班時間親送至住宅處住宅服務科（台中市西屯區文心路二段588號行政1館），或以郵寄方式提出申請，申請日期以寄出時郵戳為憑。相關補貼資訊及申辦疑問，可洽諮詢服務專線04-2293-6001。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293116981.jpg&q=1"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117413.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612293116981.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117413.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117414.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117414.jpg&q=75"></div>
 
 標籤：台中、補助、租金、育兒
 
@@ -574,7 +414,7 @@
 
 上任後第一個元旦升旗！ 鄭朝方送「竹縣氣味洗沐露」限量2027份
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/d0/00/0e/b0/d0000eb03a78f952048310d30f290ca7.webp"></div><p align="center"><em>(圖/新竹縣政府 提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd0%2F00%2F0e%2Fb0%2Fd0000eb03a78f952048310d30f290ca7.webp&q=75"></div><p align="center"><em>(圖/新竹縣政府 提供)</em></p>
 
 新竹縣長鄭朝方上任後的第一個元旦，將於116年1月1日在縣府前廣場與鄉親一同迎接2027年。新竹縣政府今年以「美好新竹・星耀未來」為主題舉辦元旦升旗典禮，並特別準備2,027份紀念品，包含廣受鄉親喜愛的「竹縣氣味旅行用洗沐露」、星耀加油棒及質感娃包，希望在新年的第一天，將屬於新竹縣的香氣送給大家，洗去過去一年的疲憊，帶著好心情迎接新的一年。
 
@@ -582,25 +422,17 @@
 
 鄭朝方表示，氣味是生活中美好的一部分，也是認識一座城市的方式。今年元旦特別準備2,027份紀念品，包含廣受鄉親喜愛的「竹縣氣味旅行用洗沐露」、星耀加油棒及質感娃包。元旦當日上午6時20分起，將依現場排隊動線發放物資號碼牌，每人限領1張，發完為止，並於上午6時40分至8時30分開放兌換。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/49/2d/4a/ed/492d4aed941cca90ff5e44e3e306fbb1.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F49%2F2d%2F4a%2Fed%2F492d4aed941cca90ff5e44e3e306fbb1.webp&q=75"></div>
 
 另外，今年特別邀請榮獲「2026新竹縣客家新曲獎」第一名的新生代創作歌手陳俊名（MINN）帶來音樂演出，國歌及國旗歌則由泰雅之聲合唱團與兒童共同領唱，讓不同族群、不同世代的歌聲，伴隨國旗冉冉升起。現場也安排國軍娃娃與大小朋友同樂，舞台左側草地設有特色打卡背板，讓鄉親留下新年的第一張合影。
 
 鄭朝方表示，2027年是新竹縣政嶄新的一年，縣府團隊將以務實的腳步、精準的施政思維，做好每一項建設，讓美學融入日常，讓鄉親的生活一天比一天更好。誠摯邀請十三鄉鎮市的好朋友，元旦清晨相聚縣府前廣場，在新年的第一道晨光中，共同迎接新竹縣的美好未來。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610103088202.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117414.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610103088202.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117414.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117413.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117413.jpg&q=75"></div>
 
 標籤：紀念品、元旦、鄭朝方、洗沐露
 
@@ -624,55 +456,71 @@
 
 清潔員推測應該是有住戶，趁著年前大掃除誤丟現金，呼籲失主趕快去警局認領，回收撿到上萬元確實罕見，而拾金不昧也是美談一件。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253115886.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115886.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117377.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117373.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117373.jpg&q=75"></div>
 
 標籤：紅包、清潔隊、回收
 
 
 ---
-### 內埔年街市集抽籤！　1500多攤商報名.抽中率約25% - 綜合
+### 資料中心吃電.噪音多　美企業推「海上浮動資料中心」 - 國際
 
-*2026-12-30 19:30｜華視新聞網*
+*2026-12-30 19:45｜華視新聞網*
 
-內埔年街市集抽籤！ 1500多攤商報名.抽中率約25%
+資料中心吃電.噪音多 美企業推「海上浮動資料中心」
 
-屏東縣內埔年貨市集，每年都是湧入大批人潮，這次的年貨市集是在農曆春節的2月5日到9日登場，今(30)日上午鄉公所舉辦攤格抽籤，報名抽籤的攤商就有1500多人，要搶600多個格位，抽中機率約才兩成五，而標租的特區，有人以22萬標租到10個攤格，創歷年來新高。
+AI人工智慧蓬勃發展，然而各國資料中心一間間蓋起來，也因為影響景觀與噪音，還有AI需要龐大電力等問題，面臨不少民眾反對。不少科技業者也在試圖解決，資料中心需要能源的課題，其中美國一間新創企業，正在測試一款外形像火箭的「浮動式資料中心」，只要讓它浮在海中，就能直接把海浪轉為電力。
 
-逛街的人好多，攤商也排滿滿，有烤玉米滷味，烤香腸烤麻糬，鹹的甜的吃的用的玩的，通通都有，這裡是每年農曆春節就爆棚的，屏東內埔年街市集，人潮就是錢潮，擺攤的都想搶，屏東內埔鄉公所工作人員說：「一格一般的16號。」
+起重機被貼上反AI標語，11月6日荷蘭阿姆斯特丹上演，民眾闖入工地的戲碼，反對微軟在當地，興建AI資料中心，隨著AI迅速發展，從歐美到亞洲各國，一座座資料中心拔地而起，在科技界眼中是福音，對一般民眾來說，卻是聽覺和視覺雙重壓力。
 
-工作人員叫號，鄉公所禮堂滿滿是人，從裡面排到了外面，都是要來搶攤位的攤商，大家排隊等抽籤，基本都是等一小時起跳，抽籤攤商說：「一個多小時有了，已經等了快兩個多小時了吧。」
+日本千葉縣柏市居民後藤進說：「那個壓迫感非常大，我每天看著看著，精神上的負擔相當大。」宛如巨獸的資料中心，難免影響景觀，同時大量的冷卻設備，也成為噪音一大來源。
 
-鄉公所表示，這次報名抽籤的有1562人，要抽600多個格數，抽中率大約只有2.5成，連入口特區標租金，都創歷年新高。記者VS.屏東內埔鄉公所主祕林明志說：「10個格位22萬多(是創新高嗎)創新高。」整個特區138格，招租金就達240萬，比114年的175萬多了不少，搶攤格的人好多，大家都在拚手氣。
+法國公民團體成員傑哈德說：「研究顯示環境噪音會增加，至少在白天是這樣，也能想像晚上的情況(相同)。」資料中心對環境的影響，也是源自AI需要，非常龐大的電力，而當在陸地面臨阻力，也有科技相關業者，將目光轉往海洋，美國有新創企業，正在測試旗下的，浮動式資料中心。
 
-屏東內埔鄉公所工作人員說：「來，恭喜，中籤了啊，一格位。」記者VS.抽籤攤商說：「我抽10張(才中一張喔)對。」抽籤攤商說：「還算滿幸運的啦，對呀，我們有拜拜。」抽中的真的很開心，沒抽中的只能明年繼續，這次的年街市集，在農曆春節期間的，2月5日到9日登場，一連5天要讓民眾好好逛，攤商們也摩拳擦掌，準備全力應戰，要來場搜刮新台幣大作戰。
+新創企業技術經濟總監索爾遜說：「我們正在研發一款機械，稱為『能源節點』或簡稱節點，它會把海浪轉化為電力。」外型宛如火箭的裝置，就是他們正在研發的，浮動式資料中心原型，特色是不需纜線，也不用固定海床，只需要讓它直立，浮在海中就能發電。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+新創企業總工程師普雷斯說：「它會隨著海浪起伏上下擺動，把海水往上推入一個大型氣室，裡面一半是水一半是空氣，氣室裡的空氣要膨脹，便把水向下擠壓，迫使水往下流過渦輪機，帶動發電機運轉，然後整個循環重新開始。」
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+華爾街日報報導，他們的最新測試型號Ocean 3，已搭載GPU運算，發電量約30千瓦，他們計畫在2027年，推出新一代產品，發電量達200千瓦，並且正式商業化，面對AI浪潮來襲，如何解決能源問題，也是各國首要課題。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117618.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117617.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/13/5b/ba/3c/135bba3c234f2c5db976eb68f32193c1.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117616.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/92/5b/a3/1b/925ba31b03cf86f49cdb84a2688d89f4.webp"></div>
+標籤：人工智慧、AI、打開世界之門
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4d/b3/fb/6d/4db3fb6dfb7fd2e145b6ddcc9e0b9195.webp"></div>
 
-標籤：市集、抽籤、攤商、內埔
+---
+### 上任首場危機考驗　「公車22傷」何欣純處理獲讚 - 社會
+
+*2026-12-30 19:25｜華視新聞網*
+
+上任首場危機考驗 「公車22傷」何欣純處理獲讚
+
+台中市長何欣純上任不到一週，就面臨危機處理考驗，昨(29)日台中客運公車撞紐澤西護欄，造成22人受傷，事發不到一小時，何欣純發文提醒用路人，更趕赴醫院安撫傷患，緊盯每個環節的節奏，傷者直言市府妥善處理，不少民眾都相當肯定，綠營大讚是市政新氣象，藍營則認為相同的應變機制早已行之有年。
+
+台中市長何欣純，趕到醫院急診室，看到傷者立刻上前關心，29日下午兩點多，台中客運324路公車，自撞站體前方的紐澤西護欄，車上22名乘客受傷，上任未滿一週的何欣純，第一時間到醫院探視傷患，同時指示衛生局長吳欣席，掌握治療狀況。
+
+台中市長何欣純(12/29)說：「都有掌握，現在我在趕赴澄清醫院那邊再去探視。」連跑6家醫院何欣純腳步一刻都沒停，新官上任沒有蜜月期，何欣純一接棒就立刻上緊發條。
+
+回顧這場突發意外，下午2點08分車禍發生後，不到一個小時何欣純就在臉書發文提醒用路人，緊接著三點半消防局長到現場指揮，4點41分中市府媒體群組即時回應輿情，到了5點23分，已經有民眾在醫院直擊何欣純，晚間6點56分她再度發文向市民報平安，隨後7點12分市府發布完整說明，短短五個小時內緊盯每一個環節。
+
+民眾說：「馬上好像有進入狀況，感覺他們速度很快，而且有認真想要做事的感覺。」危機處理節奏明快，不僅讓傷者覺得有被好好處理，綠營議員更藉機大讚，是告別過去「神隱」的市政新氣象，藍營議員則跳出來反擊，強調警消與市府局處的救災應變機制早已行之有年。
+
+台中市議員(民)黃守達說：「終於可以告別過去事情發生了，市長不知道在哪裡，躲在幕後神隱的陰霾。」台中市議員(國)許育璿說：「對於重大事故的應變機制都已經行之有年，而盧秀燕市長之前也都是在第一時間，來到我們醫院來探視傷者。」一場突如其來的公車意外，何欣純迎來首場危機處理考驗，明快的應變，獲得不少肯定，也為新市府團隊的執政表現，揭開序幕。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117302.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293117071.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F58%2F1c%2F00%2F90%2F581c0090696a171e7600d9b74f8d187b.webp&q=75"></div>
+
+標籤：公車、何欣純、護欄
 
 
 ---
@@ -682,7 +530,7 @@
 
 日本創作歌手樋口愛迎出道10週年 宣布明年4月25日台北開唱
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/7e/2a/30/6b/7e2a306b442ff7eee0783d438833c2d8.webp"></div><p align="center"><em>圖／Welcome Music 提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7e%2F2a%2F30%2F6b%2F7e2a306b442ff7eee0783d438833c2d8.webp&q=75"></div><p align="center"><em>圖／Welcome Music 提供</em></p>
 
 唱紅動畫《進擊的巨人》片尾曲〈惡魔之子〉的日本創作歌手樋口愛，迎接主流出道10週年，將於明年2月24日推出第二張精選輯《樋口愛Ⅱ》。重新聆聽以前寫的歌曲，竟讓她有些不甘心，直言：「我的對手不是別人，而是當年的自己。」她也宣布將於明年4月25日帶著樂團再度來台，在Legacy TERA開唱！
 
@@ -702,7 +550,7 @@
 
 從小眾精品到日常小奢侈 便利商店精品咖啡以風味創新與跨界聯名帶動浪潮
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/f6/02/da/57/f602da5772475903bae50c49aa5b9b8e.webp"></div><p align="center"><em>圖一、非價格討論與正面話題類型佔比</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff6%2F02%2Fda%2F57%2Ff602da5772475903bae50c49aa5b9b8e.webp&q=75"></div><p align="center"><em>圖一、非價格討論與正面話題類型佔比</em></p>
 
 咖啡已從提神飲品，轉變為日常生活中的儀式感與自我犒賞；便利商店則因取得方便、價格親近，成為許多消費者接觸精品咖啡的入門場域。從近兩年「超商精品咖啡」討論聲量表現可觀察到，2026 年 1–11 月討論筆數達 5,724 筆，較 2025 年同期的 3,837 筆成長約 49%，顯示精品咖啡話題逐漸由小眾圈層擴散到一般消費者的日常討論。
 
@@ -714,7 +562,7 @@
 
 相較全家 Let’s café 單品咖啡的討論多聚焦於特定豆款及品項名稱「阿里山、黃水晶、巴西、堅果」，統一超商CITY PRIMA 精品咖啡更展現豐富且具深度的風味討論，凸顯其在咖啡市場的專業形象與品牌差異化優勢。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/c5/61/23/5b/c561235bb7566594f85a6fe4d14c5a2b.webp"></div><p align="center"><em>圖二、風味相關文字雲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc5%2F61%2F23%2F5b%2Fc561235bb7566594f85a6fe4d14c5a2b.webp&q=75"></div><p align="center"><em>圖二、風味相關文字雲</em></p>
 
 進一步觀察，從統一超商 CITY PRIMA 精品咖啡的風味討論面向表現可觀察到，網友最常提及「順口不苦」，其次為「果香調性」、「產區處理法」與「層次尾韻」，顯示網友對統一超商 CITY PRIMA的印象，除了好入口，也延伸到果香、產區與層次等精品咖啡的風味語彙。
 
@@ -726,77 +574,33 @@
 
 從統一超商 CITY PRIMA 精品咖啡的聯名討論表現可觀察到，正面內容以「收藏價值」67.0%與「設計質感」53.3%為主，「情緒價值」也占 43.2%，顯示聯名商品不僅是「買來收藏」，也帶出開心、驚喜與心動等情緒連結。由此可見，超商精品咖啡除價格競爭外，也正在發展出以收藏、設計與情緒為核心的多元消費價值。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/61/8c/56/09/618c56093ffd3d4f85238c791820bdef.webp"></div><p align="center"><em>圖三、風味面向雷達圖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F61%2F8c%2F56%2F09%2F618c56093ffd3d4f85238c791820bdef.webp&q=75"></div><p align="center"><em>圖三、風味面向雷達圖</em></p>
 
 從價格討論、風味口碑到創新飲品與跨界聯名，可以觀察到，超商精品咖啡除了價格競爭，也正發展更多元的消費價值。統一超商 CITY PRIMA 精品咖啡以精品風味為核心，透過創新飲品豐富消費體驗，再以跨界聯名延伸品牌的情緒價值與生活風格，讓消費者選擇一杯咖啡的理由，不再只是優惠。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/70/12/0f/76/70120f76a52a337fc4726e5e8b22b689.webp"></div><p align="center"><em>圖四、聯名正面話題類型佔比</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F70%2F12%2F0f%2F76%2F70120f76a52a337fc4726e5e8b22b689.webp&q=75"></div><p align="center"><em>圖四、聯名正面話題類型佔比</em></p>
 
 分析區間與資料來源：本文分析期間為 2026 年 1 月 1 日至 11 月 30 日。
 
 資料涵蓋：社團、論壇與 Threads 等網友自然討論，統一超商 CITY PRIMA 精品咖啡共 4,438 筆、全家 Let’s café 單品咖啡共 1,613 筆。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7e%2F2a%2F30%2F6b%2F7e2a306b442ff7eee0783d438833c2d8.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F28%2F95%2Fd4%2F96%2F2895d496bc283e6d2749bd4d69e882b7.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/7e/2a/30/6b/7e2a306b442ff7eee0783d438833c2d8.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/28/95/d4/96/2895d496bc283e6d2749bd4d69e882b7.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612303117337.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612303117337.jpg&q=75"></div>
 
 標籤：精品咖啡
 
 
 ---
-### 職籃辦「月老主題日」　本尊駐駕牽紅線.吸逾萬球迷 - 運動
+### 多雲到晴晚起迎風面轉雨　夜晚清晨留意低雲霧 - 氣象
 
-*2026-12-30 17:35｜華視新聞網*
+*2026-12-30 19:05｜華視新聞網*
 
-職籃辦「月老主題日」 本尊駐駕牽紅線.吸逾萬球迷
+多雲到晴晚起迎風面轉雨 夜晚清晨留意低雲霧
 
-原來在籃球場也能拜月老，這是TPBL職籃，台北戰神隊的命運紅線主題日，請到霞海城隍廟的月老本尊，駐駕來到現場。結合台灣的特色信仰文化，週末兩天吸引破萬名球迷進場。而其實要請到神明，並不容易，戰神營運長楊勝凱就透露，這次是廟方都很幫忙才能順利成行。
-
-俗話說的好，千里姻緣一線牽，月老樂成好姻緣。只是這畫面真的好新鮮，在籃球場也能求戀愛籤。包括上週末，一共3日，台北戰神隊舉辦命運紅線主題日。攜手台北霞海城隍廟，直接把月老本尊請來和平籃球館，還當開球嘉賓。
-
-台北戰神營運長楊勝凱說：「台北霞海城隍廟其實大家都知道，它是歷史相當悠久的一個指標，那月老又是一個很具代表意義的象徵，因為籃球畢竟是共同的興趣嘛，會來球場看球的，因為我們的主題日，產生了一些機會，產生更多連結，讓社群可以更凝聚在一起。」
-
-職籃球團創意大爆發，結合月老信仰文化，引來廣大迴響。即便主力球星林庭謙暫時受了膝傷，球隊3連敗，也不影響盛況。週六滿場5700人觀賽，兩天下來球迷破萬，創下隊史新高。但要請來月老，其實不簡單，好在廟方很支持、說服神明。
-
-台北戰神營運長楊勝凱說：「對廟方的師兄師姊來說，其實應該都是一個很新奇的體驗，指導我們相當多的儀式，甚至師兄師姊還有幫我們煮了平安茶，讓我們球賽可以順利進行。」
-
-月老全場在觀眾席坐鎮，保佑來看球賽的善男信女，畢竟有共同興趣，想一拍即合有更高機率。連外國人也同樣迷信。Taishin Wonders韓籍成員朴恩惠說：「我想要台灣男朋友，所以我每天拜拜，月老，台灣男生是很善良跟有趣，然後我要學中文，我想要8個寶貝哦。」有好對象，幾個孩子都不嫌多，只求月老不負所托。能趕在倒數煙火前，找個伴過個好年。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612303117529.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612303117528.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/20/c2/8c/1b/20c28c1b64e51fa126875a83e507b490.webp"></div>
-
-標籤：職籃、月老、主題日
-
-
----
-### 今全台回溫！　北部20-24度　中南部21-26度 - 氣象
-
-*2026-12-30 13:15｜華視新聞網*
-
-今全台回溫！ 北部20-24度 中南部21-26度
-
-今(30)日水氣減少，整體降雨趨緩，基隆北海岸有局部短暫雨，北部、宜蘭及花蓮地區偶有零星降雨，外出建議攜帶雨具備用，其他地區則為多雲到晴；溫度方面，各地清晨低溫普遍為17至19度，白天高溫來到24至26度，南部地區溫度會再更高一些，局部來到28、29度，早出晚歸請適時調整穿著。
+明(31)日白天各地大多為多雲到晴，東半部地區及北部山區有零星短暫雨，不過深夜之後隨著冷空氣南下，迎風面水氣稍增多，北部及東半部地區轉為有局部短暫雨，外出活動建議攜帶雨具備用；溫度方面，各地清晨低溫普遍為16至20度，白天高溫北部及宜蘭、花蓮約22至24度，中南部及臺東高溫約25至27度，中南部日夜溫差大，早出晚歸請適時調整穿著。離島天氣，澎湖晴時多雲，19至22度；金門多雲，15至21度；馬祖多雲時晴，13至17度。
 
 標籤：天氣、氣象、華視生活氣象
 
@@ -818,19 +622,11 @@
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116886.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116886.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/de/93/93/5b/de93935bb76e08d0a3a77e4232cd5e39.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117546.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117546.jpg&q=75"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -840,33 +636,25 @@
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117574.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117574.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -940,35 +728,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293117264.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612293117264.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117245.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117245.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
-
-
----
-### 初四.五超尖峰！　高鐵推「指定車次自由座票」1/12預售 - 社會
-
-*2026-12-30 17:35｜華視新聞網*
-
-初四.五超尖峰！ 高鐵推「指定車次自由座票」1/12預售
-
-跨年後，緊接著要迎來春節連假，為了疏運龐大返鄉人潮，高鐵祭出相關措施，除了在初四、初五離峰時段，推出紅眼對號座優惠之外，也首度推出超尖峰指定車次自由座，帶您一起來聽高鐵說明。
-
-根據了解超尖峰指定車次自由座將在1月12日開放預購，若未依票面車次及車廂搭乘，視為無票乘坐，讓民眾能儘早規畫行程，也保障整體乘車品質。
-
-標籤：春節、高鐵、自由座
 
 
 ---
@@ -1000,18 +766,10 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/GCWOYwUd7Qo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/x9xgoRVSPQw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117428.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/agGJ49M5bUw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M0QPKCnpl0Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117428.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117429.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117429.jpg&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

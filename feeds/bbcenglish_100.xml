@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T10:54:22+00:00</updated>
+  <updated>2026-12-30T12:22:57+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,14 +21,24 @@
     <published>2026-12-30T07:34:28+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo</id>
-    <title>Cuba backlash at UN meeting puts distance between US and European allies</title>
-    <updated>2026-12-30T01:33:11+00:00</updated>
-    <content type="html"><![CDATA[<p>The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.
+    <id>https://www.bbc.co.uk/news/videos/c3qjjd9y514eo</id>
+    <title>Watch: How people in Cuba feel after US strikes</title>
+    <updated>2026-12-29T23:54:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Trump announced on Monday that US forces had launched "a precision strike" on a shipyard in Havana.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo"/>
-    <summary>The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.</summary>
-    <published>2026-12-30T01:33:11+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/c3qjjd9y514eo"/>
+    <summary>Trump announced on Monday that US forces had launched "a precision strike" on a shipyard in Havana.</summary>
+    <published>2026-12-29T23:54:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm4gg0113lwwo</id>
+    <title>Russia and Ukraine carry out deadly strikes ahead of new year ceasefire</title>
+    <updated>2026-12-30T11:29:11+00:00</updated>
+    <content type="html"><![CDATA[<p>The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"/>
+    <summary>The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.</summary>
+    <published>2026-12-30T11:29:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cky887z36686o</id>
@@ -51,24 +61,24 @@
     <published>2026-12-30T10:47:35+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o</id>
-    <title>Man charged with murder of woman in Dulwich</title>
-    <updated>2026-12-30T10:28:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Tributes are paid to Melanie Carew, 69, who was chair of the local tennis club.
+    <id>https://www.bbc.co.uk/news/articles/c9vg2z41vn68o</id>
+    <title>Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'</title>
+    <updated>2026-12-30T12:22:57+00:00</updated>
+    <content type="html"><![CDATA[<p>David Parkes, together with his wife and son, are indefinitely banned from keeping animals.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o"/>
-    <summary>Tributes are paid to Melanie Carew, 69, who was chair of the local tennis club.</summary>
-    <published>2026-12-30T10:28:17+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c9vg2z41vn68o"/>
+    <summary>David Parkes, together with his wife and son, are indefinitely banned from keeping animals.</summary>
+    <published>2026-12-30T12:22:57+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw300l7240gdo</id>
-    <title>The end of the world? Why some experts are worried - and others aren't</title>
-    <updated>2026-12-30T01:03:49+00:00</updated>
-    <content type="html"><![CDATA[<p>2026 saw apocalyptic predictions about the end of the world. What are the real threats?
+    <id>https://www.bbc.co.uk/news/articles/c60rrzk1dlkno</id>
+    <title>Vikings lead thousands in torchlight procession through Edinburgh</title>
+    <updated>2026-12-30T11:54:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a "river of fire" through the city.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw300l7240gdo"/>
-    <summary>2026 saw apocalyptic predictions about the end of the world. What are the real threats?</summary>
-    <published>2026-12-30T01:03:49+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c60rrzk1dlkno"/>
+    <summary>Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a "river of fire" through the city.</summary>
+    <published>2026-12-30T11:54:15+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cme33450xl04o</id>
@@ -81,14 +91,24 @@
     <published>2026-12-30T09:54:11+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cry88nx8y7nqo</id>
-    <title>Newly released government files show concerns over George Best's funeral funding</title>
-    <updated>2026-12-30T01:20:21+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.
+    <id>https://www.bbc.co.uk/news/articles/cxvggedm53j8o</id>
+    <title>Resident investigated after eight killed in German building collapse</title>
+    <updated>2026-12-30T11:30:30+00:00</updated>
+    <content type="html"><![CDATA[<p>A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cry88nx8y7nqo"/>
-    <summary>BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.</summary>
-    <published>2026-12-30T01:20:21+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cxvggedm53j8o"/>
+    <summary>A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.</summary>
+    <published>2026-12-30T11:30:30+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o</id>
+    <title>Man charged with murder of woman in Dulwich</title>
+    <updated>2026-12-30T10:28:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Tributes are paid to Melanie Carew, 69, who was chair of the local tennis club.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o"/>
+    <summary>Tributes are paid to Melanie Carew, 69, who was chair of the local tennis club.</summary>
+    <published>2026-12-30T10:28:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego</id>
@@ -101,26 +121,6 @@
     <published>2026-12-30T08:23:09+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o</id>
-    <title>Man in his 30s stabbed to death in south London</title>
-    <updated>2026-12-30T10:02:41+00:00</updated>
-    <content type="html"><![CDATA[<p>Police say a murder investigation is under way after a man is stabbed in Battersea.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o"/>
-    <summary>Police say a murder investigation is under way after a man is stabbed in Battersea.</summary>
-    <published>2026-12-30T10:02:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o</id>
-    <title>Eleven-year-old becomes Mongolia's top Buddhist leader</title>
-    <updated>2026-12-30T02:07:07+00:00</updated>
-    <content type="html"><![CDATA[<p>The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o"/>
-    <summary>The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.</summary>
-    <published>2026-12-30T02:07:07+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm79982l7r3yo</id>
     <title>Stolen Christmas presents tracked down by police and returned within two hours</title>
     <updated>2026-12-30T10:54:22+00:00</updated>
@@ -129,26 +129,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm79982l7r3yo"/>
     <summary>The Bishop Auckland family's haul was returned on Christmas Day, according to Durham Police.</summary>
     <published>2026-12-30T10:54:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>
-    <title>New video games and industry trends to watch in 2027</title>
-    <updated>2026-12-30T02:56:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c920x27re746o"/>
-    <summary>Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.</summary>
-    <published>2026-12-30T02:56:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo</id>
-    <title>'The space mission that's kept me awake at night'</title>
-    <updated>2026-12-30T06:05:25+00:00</updated>
-    <content type="html"><![CDATA[<p>Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo"/>
-    <summary>Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.</summary>
-    <published>2026-12-30T06:05:25+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmge3p7j7x7go</id>
@@ -161,6 +141,36 @@
     <published>2026-12-30T05:15:56+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw300l7240gdo</id>
+    <title>The end of the world? Why some experts are worried - and others aren't</title>
+    <updated>2026-12-30T01:03:49+00:00</updated>
+    <content type="html"><![CDATA[<p>2026 saw apocalyptic predictions about the end of the world. What are the real threats?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw300l7240gdo"/>
+    <summary>2026 saw apocalyptic predictions about the end of the world. What are the real threats?</summary>
+    <published>2026-12-30T01:03:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>
+    <title>New video games and industry trends to watch in 2027</title>
+    <updated>2026-12-30T02:56:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c920x27re746o"/>
+    <summary>Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.</summary>
+    <published>2026-12-30T02:56:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo</id>
+    <title>What reasons are US leaders giving for Cuba strikes?</title>
+    <updated>2026-12-30T11:43:44+00:00</updated>
+    <content type="html"><![CDATA[<p>Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"/>
+    <summary>Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.</summary>
+    <published>2026-12-30T11:43:44+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
     <title>Will shops open on New Year's Day and are trains running? Your festive guide</title>
     <updated>2026-12-30T02:22:06+00:00</updated>
@@ -171,14 +181,64 @@
     <published>2026-12-30T02:22:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo</id>
-    <title>Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells</title>
-    <updated>2026-12-30T06:10:02+00:00</updated>
-    <content type="html"><![CDATA[<p>Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.
+    <id>https://www.bbc.co.uk/news/articles/cmwy0xwxn90lo</id>
+    <title>How this year's hot weather affected the sugar in your tea</title>
+    <updated>2026-12-30T06:06:22+00:00</updated>
+    <content type="html"><![CDATA[<p>How hot weather and drought conditions affected sugar beet production at British Sugar in Newark.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo"/>
-    <summary>Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.</summary>
-    <published>2026-12-30T06:10:02+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmwy0xwxn90lo"/>
+    <summary>How hot weather and drought conditions affected sugar beet production at British Sugar in Newark.</summary>
+    <published>2026-12-30T06:06:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo</id>
+    <title>'The space mission that's kept me awake at night'</title>
+    <updated>2026-12-30T06:05:25+00:00</updated>
+    <content type="html"><![CDATA[<p>Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo"/>
+    <summary>Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.</summary>
+    <published>2026-12-30T06:05:25+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o</id>
+    <title>Eleven-year-old becomes Mongolia's top Buddhist leader</title>
+    <updated>2026-12-30T02:07:07+00:00</updated>
+    <content type="html"><![CDATA[<p>The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o"/>
+    <summary>The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.</summary>
+    <published>2026-12-30T02:07:07+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c64ggenxepklo</id>
+    <title>Corsican crime figure shot dead in French Riviera</title>
+    <updated>2026-12-30T11:50:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c64ggenxepklo"/>
+    <summary>Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.</summary>
+    <published>2026-12-30T11:50:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cry88nx8y7nqo</id>
+    <title>Newly released government files show concerns over George Best's funeral funding</title>
+    <updated>2026-12-30T01:20:21+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cry88nx8y7nqo"/>
+    <summary>BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.</summary>
+    <published>2026-12-30T01:20:21+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o</id>
+    <title>Man in his 30s stabbed to death in south London</title>
+    <updated>2026-12-30T10:02:41+00:00</updated>
+    <content type="html"><![CDATA[<p>Police say a murder investigation is under way after a man is stabbed in Battersea.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o"/>
+    <summary>Police say a murder investigation is under way after a man is stabbed in Battersea.</summary>
+    <published>2026-12-30T10:02:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do</id>
@@ -201,36 +261,6 @@
     <published>2026-12-30T10:47:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm1dd4z990keo</id>
-    <title>'Giant of Northern Soul' Russ Winstanley dies</title>
-    <updated>2026-12-30T08:32:08+00:00</updated>
-    <content type="html"><![CDATA[<p>Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm1dd4z990keo"/>
-    <summary>Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.</summary>
-    <published>2026-12-30T08:32:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmgee132pp40o</id>
-    <title>Co-pilot who survived Nigeria plane crash dies in hospital</title>
-    <updated>2026-12-30T10:28:38+00:00</updated>
-    <content type="html"><![CDATA[<p>All five crew members are now dead - investigators are trying to determine the cause of the crash.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmgee132pp40o"/>
-    <summary>All five crew members are now dead - investigators are trying to determine the cause of the crash.</summary>
-    <published>2026-12-30T10:28:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo</id>
-    <title>Singapore charges man with assaulting elderly stall owner who patted his daughter's head</title>
-    <updated>2026-12-30T05:02:01+00:00</updated>
-    <content type="html"><![CDATA[<p>A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo"/>
-    <summary>A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.</summary>
-    <published>2026-12-30T05:02:01+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqkggzx1818ro</id>
     <title>South Korea set to end year with no foreign adoptions, for first time in 70 years</title>
     <updated>2026-12-30T08:25:19+00:00</updated>
@@ -239,16 +269,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqkggzx1818ro"/>
     <summary>Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.</summary>
     <published>2026-12-30T08:25:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjy55nv46xzpo</id>
-    <title>AI allegations against award-winning Australian writer prompt magazine to remove stories</title>
-    <updated>2026-12-30T07:09:20+00:00</updated>
-    <content type="html"><![CDATA[<p>The journal says it pulled stories by Kailum Graves due to "troubling" claims they were AI-generated.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjy55nv46xzpo"/>
-    <summary>The journal says it pulled stories by Kailum Graves due to "troubling" claims they were AI-generated.</summary>
-    <published>2026-12-30T07:09:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm8e00xw37lno</id>
@@ -281,6 +301,16 @@
     <published>2026-12-23T00:52:55+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po</id>
+    <title>England to discuss moving Root and Brook up order</title>
+    <updated>2026-12-30T12:00:07+00:00</updated>
+    <content type="html"><![CDATA[<p>England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po"/>
+    <summary>England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.</summary>
+    <published>2026-12-30T12:00:07+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o</id>
     <title>'Be careful what you wish for' - Moyes warns Everton fans</title>
     <updated>2026-12-29T23:54:57+00:00</updated>
@@ -301,33 +331,13 @@
     <published>2026-12-30T09:34:15+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo</id>
-    <title>Cross ends Greaves' dream run as Littler marches on</title>
-    <updated>2026-12-29T23:45:50+00:00</updated>
-    <content type="html"><![CDATA[<p>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.
+    <id>https://www.bbc.co.uk/sport/golf/articles/c63ee1k998ezo</id>
+    <title>McIlroy eyes Masters history in 2027 before home Ryder Cup</title>
+    <updated>2026-12-30T10:32:05+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Sport NI looks at a big year for Irish men's golf in 2027 as Rory McIlroy eyes Masters history before Adare Manor stages the Ryder Cup.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo"/>
-    <summary>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.</summary>
-    <published>2026-12-29T23:45:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo</id>
-    <title>Leeds fans dreaming of Europe after hammering Hull to reach top four</title>
-    <updated>2026-12-29T23:12:26+00:00</updated>
-    <content type="html"><![CDATA[<p>Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo"/>
-    <summary>Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.</summary>
-    <published>2026-12-29T23:12:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo</id>
-    <title>Five-star Leeds thrash Hull to move into top four</title>
-    <updated>2026-12-29T22:29:08+00:00</updated>
-    <content type="html"><![CDATA[<p>Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo"/>
-    <summary>Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.</summary>
-    <published>2026-12-29T22:29:08+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/golf/articles/c63ee1k998ezo"/>
+    <summary>BBC Sport NI looks at a big year for Irish men's golf in 2027 as Rory McIlroy eyes Masters history before Adare Manor stages the Ryder Cup.</summary>
+    <published>2026-12-30T10:32:05+00:00</published>
   </entry>
 </feed>
