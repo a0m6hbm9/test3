@@ -1238,7 +1238,7 @@ Momo驚訝地笑說，還真不知道全國客家日，聽到還很疑惑地開�
 
 【生活中心／綜合報導】 桃竹苗 地區二期稻作後的農田，即將在12月底至1月迎來盛開的金黃 花海 ，農糧署北區分署免費提供油菜、向日葵等 綠肥 種子，在 新屋 、 楊梅 、 新豐 、 湖口 、 苑裡 、 通霄 、 後龍 等約4000公頃休耕田栽種，除增加土壤有機質、蜜蜂冬季優質蜜源，也美化農村帶動觀光，創造多贏效益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-35ai-1.webp&q=75"></div><p align="center"><em>桃園草莓季開跑！35家草莓農場地圖AI即時看果況</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-2026-35ai-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>桃園草莓季開跑！35家草莓農場地圖AI即時看果況</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2026-1-0.webp&q=75"></div><p align="center"><em>記錄人物故事與產業變遷 新竹縣《細說峨眉》等3本新書亮相</em></p>
 
@@ -1398,7 +1398,7 @@ Momo驚訝地笑說，還真不知道全國客家日，聽到還很疑惑地開�
 
 *2026-12-22 15:06｜蔡依璇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-35ai-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-2026-35ai-1.webp?w=800&ssl=1&quality=75"></div>
 
 【客庄中心／綜合報導】冬天迎接草莓季，除了苗栗大湖，桃園也有不少草莓農場值得走訪！桃園市政府農業局與桃園市草莓推廣協會推出「 桃園市草莓農場地圖 」，集結全市35家草莓農場，並結合AI智慧導覽，民眾出發前就能查看果園即時畫面、草莓成熟程度及人潮資訊；此外桃園草莓農場多採溫室栽培不擔心風吹雨淋，成為冬季親子出遊的新選擇。
 

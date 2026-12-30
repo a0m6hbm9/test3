@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T18:02:06+00:00</updated>
+  <updated>2026-12-30T18:49:24+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -22,13 +22,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9gkkg7pr32no</id>
-    <title>Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack</title>
-    <updated>2026-12-30T17:35:51+00:00</updated>
+    <title>Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack</title>
+    <updated>2026-12-30T18:49:24+00:00</updated>
     <content type="html"><![CDATA[<p>The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c9gkkg7pr32no"/>
     <summary>The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.</summary>
-    <published>2026-12-30T17:35:51+00:00</published>
+    <published>2026-12-30T18:49:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gg0113lwwo</id>
@@ -211,16 +211,6 @@
     <published>2026-12-30T13:11:10+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko</id>
-    <title>Deportation review hearing for mum of Nowak killer</title>
-    <updated>2026-12-30T12:45:14+00:00</updated>
-    <content type="html"><![CDATA[<p>The review hearing for the mother of Henry Nowak's killer is due next week.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko"/>
-    <summary>The review hearing for the mother of Henry Nowak's killer is due next week.</summary>
-    <published>2026-12-30T12:45:14+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o</id>
     <title>Man charged with murder of his mother in south-east London</title>
     <updated>2026-12-30T15:34:27+00:00</updated>
@@ -231,14 +221,24 @@
     <published>2026-12-30T15:34:27+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckwyydy89njyo</id>
-    <title>Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges</title>
-    <updated>2026-12-30T12:21:22+00:00</updated>
-    <content type="html"><![CDATA[<p>The co-pilot is accused of planning to crash the plane, which was flying to Israel with more than 170 people on board.
+    <id>https://www.bbc.co.uk/news/articles/cvzee13j5lwzo</id>
+    <title>Fifteen taken to hospital after tower block fire</title>
+    <updated>2026-12-30T18:40:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Firefighters led 40 people to safety using escape hoods after a fire on the eighth floor.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckwyydy89njyo"/>
-    <summary>The co-pilot is accused of planning to crash the plane, which was flying to Israel with more than 170 people on board.</summary>
-    <published>2026-12-30T12:21:22+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cvzee13j5lwzo"/>
+    <summary>Firefighters led 40 people to safety using escape hoods after a fire on the eighth floor.</summary>
+    <published>2026-12-30T18:40:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko</id>
+    <title>Mother of Henry Nowak's killer launches legal challenge ahead of deportation</title>
+    <updated>2026-12-30T18:35:33+00:00</updated>
+    <content type="html"><![CDATA[<p>Kiran Kaur will have a hearing to challenge a judge's decision which prevented her seeking an appeal against her deportation.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko"/>
+    <summary>Kiran Kaur will have a hearing to challenge a judge's decision which prevented her seeking an appeal against her deportation.</summary>
+    <published>2026-12-30T18:35:33+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o</id>
@@ -359,15 +359,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo"/>
     <summary>Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.</summary>
     <published>2026-12-30T17:00:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po</id>
-    <title>England to discuss moving Root and Brook up order</title>
-    <updated>2026-12-30T12:00:07+00:00</updated>
-    <content type="html"><![CDATA[<p>England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po"/>
-    <summary>England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.</summary>
-    <published>2026-12-30T12:00:07+00:00</published>
   </entry>
 </feed>

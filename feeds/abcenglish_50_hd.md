@@ -1,3 +1,43 @@
+### The photographs that captured Australia in 2026
+
+*2026-12-30 18:43｜Rhiannon Stevens*
+
+The photographs that captured Australia in 2026, by the ABC’s visual journalists.
+
+標籤：Photography、Media、Information and Communication
+
+
+---
+### Is property investing dead? Your 2027 investing questions answered
+
+*2026-12-30 18:30｜Jessica Irvine*
+
+If "learn to invest" is on your financial vision board for 2027, congratulations! You have arrived at the correct corner of the internet.
+
+標籤：Personal Finance、Personal Investing、Cost of Living
+
+
+---
+### Cuba vows not to 'kneel' before US as Trump touts 'good talks'
+
+*2026-12-30 18:27*
+
+Cuban President Miguel Díaz-Canel delivers a defiant message following US strikes on Havana.
+
+標籤：War、World Politics
+
+
+---
+### Jarman Impey lived life in the fast lane but always behaved, friend says
+
+*2026-12-30 18:16｜Tyrone Dalton*
+
+A close friend who spent Christmas Day with the beloved Hawthorn footballer says Jarman Impey loved the thrill of fast cars and boats but was not reckless.
+
+標籤：AFL
+
+
+---
 ### 2026 was the year we realised how fragile the economy is
 
 *2026-12-30 18:00｜Daniel Ziffer*
@@ -205,43 +245,3 @@ The Lord Mayor says he is optimistic about the business outlook for Perth's CBD 
 A 49-year-old man was pulled unconscious from the water at Clovelly Beach on Wednesday.
 
 標籤：Drownings
-
-
----
-### Cadibarra wins Line Honours in revised Melbourne to Hobart yacht race
-
-*2026-12-30 05:46*
-
-Cadibarra, skippered by Paul Roberts, has secured Line Honours at the Melbourne to Hobart Yacht Race.
-
-標籤：Sailing、Sport
-
-
----
-### SA Police review death in custody footage after 'delay'
-
-*2026-12-30 05:44｜Will Hunter*
-
-South Australia's acting police commissioner says she has now viewed body-worn camera footage from the scene of a death in custody, after waiting for CCTV footage which also captured the Boxing Day incident.
-
-標籤：Police、Indigenous Australians、Black Deaths In Custody
-
-
----
-### Residents demand flood protection after Christmas Day deluge
-
-*2026-12-30 05:41｜Piper Duffy and Ben Clifford*
-
-Residents in coastal areas of the Hunter will spend the New Year break cleaning up after a Christmas downpour that exposed drainage issues.
-
-標籤：Disaster and Emergency Response、Floods、Regional Communities
-
-
----
-### Man who allegedly lit fire on total fire ban day likely to face jail time
-
-*2026-12-30 05:20｜Ethan White*
-
-A Melbourne man, who a court heard deliberately lit a fire knowing it was a a total fire ban day on Victoria's Mornington Peninsula, has been refused bail.
-
-標籤：Courts、Fires

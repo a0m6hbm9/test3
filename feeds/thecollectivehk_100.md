@@ -4,7 +4,7 @@
 
 社工註冊局修訂《社工守則》及《 實務指引》，28 日諮詢期周二（29 日）屆滿。社工註冊局表示，公眾諮詢期收到 717 份有效意見書，432 份（60.3%）支持、188 份(26.2%) 提出關注或修訂、97 份(13.5%) 表示反對。註冊局指，主流意見支持修訂方向。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261230165741im_/https:/thecollectivehk.com/wp-content/uploads/2025/10/DSC06604.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261230165741im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F10%2FDSC06604.jpeg&q=75"></div>
 
 舊守則的「社工價值觀」，包括「社工有責任維護人權及促進社會公義」，以及「社工相信任何社會都應為其公民謀取最大的福祉」，在新守則被刪去，引起社福界擔憂及不滿。
 

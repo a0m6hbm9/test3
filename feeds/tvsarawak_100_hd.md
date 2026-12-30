@@ -182,6 +182,28 @@ Jumlah kerugian dan punca kejadian masih dalam siasatan.-TVS
 
 
 ---
+### Mayat individu ditemukan hanyut di sungai berhampiran The Spring Bintulu
+
+*2026-12-30 03:40｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.00.53-AM.jpeg&q=75"></div>
+
+BINTULU, 30 Dis: Mayat seorang individu ditemukan hanyut di sungai berhampiran kawasan Waterfront, di belakang pusat beli-belah The Spring Bintulu, pagi tadi.
+
+Menurut kenyataan Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 7.50 pagi.
+
+Susulan itu, seramai lapan anggota dari Balai Bomba dan Penyelamat (BBP) Bintulu bersama sebuah jentera digerakkan ke lokasi dan tiba empat minit kemudian.
+
+“Berdasarkan maklumat awal yang diterima daripada pengadu, terdapat satu mayat ditemukan hanyut di sungai berkenaan,” menurut kenyataan itu.
+
+Pasukan bomba kemudian membantu membawa mayat mangsa ke darat sebelum menyerahkannya kepada pihak polis untuk tindakan lanjut.
+
+Operasi bantuan berjaya dikawal pada jam 8.11 pagi sebelum ditamatkan sepenuhnya pada jam 8.55 pagi selepas keadaan di lokasi disahkan selamat.
+
+Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan kini tertakluk kepada siasatan pihak polis.-TVS
+
+
+---
 ### 【叶耀星杯】Tay Motors-X力压群雄 勇夺男子组冠军
 
 *2026-12-30 04:30｜Bong Yi Sien*
@@ -203,28 +225,6 @@ Jumlah kerugian dan punca kejadian masih dalam siasatan.-TVS
 女子15岁以下组则由西连篮总称冠，晋中（傲阳）获得亚军，Tapah篮球俱乐部及七哩篮球俱乐部分别排名第三和第四，张以涵（5号）荣膺最有价值球员。
 
 本届赛事共设5个组别，吸引43支球队报名参赛，历时约一个半月，为不同年龄层的球员提供交流及竞技平台。
-
-
----
-### Mayat individu ditemukan hanyut di sungai berhampiran The Spring Bintulu
-
-*2026-12-30 03:40｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.00.53-AM.jpeg&q=75"></div>
-
-BINTULU, 30 Dis: Mayat seorang individu ditemukan hanyut di sungai berhampiran kawasan Waterfront, di belakang pusat beli-belah The Spring Bintulu, pagi tadi.
-
-Menurut kenyataan Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 7.50 pagi.
-
-Susulan itu, seramai lapan anggota dari Balai Bomba dan Penyelamat (BBP) Bintulu bersama sebuah jentera digerakkan ke lokasi dan tiba empat minit kemudian.
-
-“Berdasarkan maklumat awal yang diterima daripada pengadu, terdapat satu mayat ditemukan hanyut di sungai berkenaan,” menurut kenyataan itu.
-
-Pasukan bomba kemudian membantu membawa mayat mangsa ke darat sebelum menyerahkannya kepada pihak polis untuk tindakan lanjut.
-
-Operasi bantuan berjaya dikawal pada jam 8.11 pagi sebelum ditamatkan sepenuhnya pada jam 8.55 pagi selepas keadaan di lokasi disahkan selamat.
-
-Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan kini tertakluk kepada siasatan pihak polis.-TVS
 
 
 ---

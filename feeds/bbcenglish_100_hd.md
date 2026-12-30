@@ -6,9 +6,9 @@ The Cuban president strikes a defiant note two days after the US military launch
 
 
 ---
-### Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack
+### Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack
 
-*2026-12-30 17:35*
+*2026-12-30 18:49*
 
 The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.
 
@@ -158,14 +158,6 @@ Three commandos were on an afternoon hike in Eryri National Park, also known as 
 
 
 ---
-### Deportation review hearing for mum of Nowak killer
-
-*2026-12-30 12:45*
-
-The review hearing for the mother of Henry Nowak's killer is due next week.
-
-
----
 ### Man charged with murder of his mother in south-east London
 
 *2026-12-30 15:34*
@@ -174,11 +166,19 @@ Tributes are paid after the death of Melanie Carew, 69, who was chair of the loc
 
 
 ---
-### Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges
+### Fifteen taken to hospital after tower block fire
 
-*2026-12-30 12:21*
+*2026-12-30 18:40*
 
-The co-pilot is accused of planning to crash the plane, which was flying to Israel with more than 170 people on board.
+Firefighters led 40 people to safety using escape hoods after a fire on the eighth floor.
+
+
+---
+### Mother of Henry Nowak's killer launches legal challenge ahead of deportation
+
+*2026-12-30 18:35*
+
+Kiran Kaur will have a hearing to challenge a judge's decision which prevented her seeking an appeal against her deportation.
 
 
 ---
@@ -275,11 +275,3 @@ Tipperary-born jockey Billy Loughnane has beaten AP McCoy's 24-year record for s
 *2026-12-30 17:00*
 
 Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.
-
-
----
-### England to discuss moving Root and Brook up order
-
-*2026-12-30 12:00*
-
-England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-30T18:00:00+00:00</updated>
+  <updated>2026-12-30T18:43:49+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,64 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/2026-abc-photographs-of-the-year-/107357098</id>
+    <title>The photographs that captured Australia in 2026</title>
+    <updated>2026-12-30T18:43:49+00:00</updated>
+    <author>
+      <name>Rhiannon Stevens</name>
+    </author>
+    <content type="html"><![CDATA[<p>The photographs that captured Australia in 2026, by the ABC’s visual journalists.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/2026-abc-photographs-of-the-year-/107357098"/>
+    <summary>The photographs that captured Australia in 2026, by the ABC’s visual journalists.</summary>
+    <category term="Photography"/>
+    <category term="Media"/>
+    <category term="Information and Communication"/>
+    <published>2026-12-30T18:43:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/how-to-learn-to-invest-and-sort-your-super-in-2027/107533858</id>
+    <title>Is property investing dead? Your 2027 investing questions answered</title>
+    <updated>2026-12-30T18:30:00+00:00</updated>
+    <author>
+      <name>Jessica Irvine</name>
+    </author>
+    <content type="html"><![CDATA[<p>If "learn to invest" is on your financial vision board for 2027, congratulations! You have arrived at the correct corner of the internet.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/how-to-learn-to-invest-and-sort-your-super-in-2027/107533858"/>
+    <summary>If "learn to invest" is on your financial vision board for 2027, congratulations! You have arrived at the correct corner of the internet.</summary>
+    <category term="Personal Finance"/>
+    <category term="Personal Investing"/>
+    <category term="Cost of Living"/>
+    <published>2026-12-30T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/cuba-vows-not-to-kneel-before-us/107546626</id>
+    <title>Cuba vows not to 'kneel' before US as Trump touts 'good talks'</title>
+    <updated>2026-12-30T18:27:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Cuban President Miguel Díaz-Canel delivers a defiant message following US strikes on Havana.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/cuba-vows-not-to-kneel-before-us/107546626"/>
+    <summary>Cuban President Miguel Díaz-Canel delivers a defiant message following US strikes on Havana.</summary>
+    <category term="War"/>
+    <category term="World Politics"/>
+    <published>2026-12-30T18:27:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/jarman-impeys-close-friend-boating-community-react-to-death/107546218</id>
+    <title>Jarman Impey lived life in the fast lane but always behaved, friend says</title>
+    <updated>2026-12-30T18:16:23+00:00</updated>
+    <author>
+      <name>Tyrone Dalton</name>
+    </author>
+    <content type="html"><![CDATA[<p>A close friend who spent Christmas Day with the beloved Hawthorn footballer says Jarman Impey loved the thrill of fast cars and boats but was not reckless.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/jarman-impeys-close-friend-boating-community-react-to-death/107546218"/>
+    <summary>A close friend who spent Christmas Day with the beloved Hawthorn footballer says Jarman Impey loved the thrill of fast cars and boats but was not reckless.</summary>
+    <category term="AFL"/>
+    <published>2026-12-30T18:16:23+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/2026-was-the-year-we-realised-how-fragile-the-economy-is/107533494</id>
     <title>2026 was the year we realised how fragile the economy is</title>
@@ -314,64 +372,5 @@
     <summary>A 49-year-old man was pulled unconscious from the water at Clovelly Beach on Wednesday.</summary>
     <category term="Drownings"/>
     <published>2026-12-30T06:18:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/cadibarra-wins-line-honours-in-revised-melbourne-to-hobart/107545906</id>
-    <title>Cadibarra wins Line Honours in revised Melbourne to Hobart yacht race</title>
-    <updated>2026-12-30T05:46:36+00:00</updated>
-    <content type="html"><![CDATA[<p>Cadibarra, skippered by Paul Roberts, has secured Line Honours at the Melbourne to Hobart Yacht Race.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/cadibarra-wins-line-honours-in-revised-melbourne-to-hobart/107545906"/>
-    <summary>Cadibarra, skippered by Paul Roberts, has secured Line Honours at the Melbourne to Hobart Yacht Race.</summary>
-    <category term="Sailing"/>
-    <category term="Sport"/>
-    <published>2026-12-30T05:46:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/footage-from-adelaide-death-in-custody-reviewed/107545232</id>
-    <title>SA Police review death in custody footage after 'delay'</title>
-    <updated>2026-12-30T05:44:33+00:00</updated>
-    <author>
-      <name>Will Hunter</name>
-    </author>
-    <content type="html"><![CDATA[<p>South Australia's acting police commissioner says she has now viewed body-worn camera footage from the scene of a death in custody, after waiting for CCTV footage which also captured the Boxing Day incident.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/footage-from-adelaide-death-in-custody-reviewed/107545232"/>
-    <summary>South Australia's acting police commissioner says she has now viewed body-worn camera footage from the scene of a death in custody, after waiting for CCTV footage which also captured the Boxing Day incident.</summary>
-    <category term="Police"/>
-    <category term="Indigenous Australians"/>
-    <category term="Black Deaths In Custody"/>
-    <published>2026-12-30T05:44:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/port-stephens-residents-call-for-flood-protection/107544792</id>
-    <title>Residents demand flood protection after Christmas Day deluge</title>
-    <updated>2026-12-30T05:41:37+00:00</updated>
-    <author>
-      <name>Piper Duffy and Ben Clifford</name>
-    </author>
-    <content type="html"><![CDATA[<p>Residents in coastal areas of the Hunter will spend the New Year break cleaning up after a Christmas downpour that exposed drainage issues.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/port-stephens-residents-call-for-flood-protection/107544792"/>
-    <summary>Residents in coastal areas of the Hunter will spend the New Year break cleaning up after a Christmas downpour that exposed drainage issues.</summary>
-    <category term="Disaster and Emergency Response"/>
-    <category term="Floods"/>
-    <category term="Regional Communities"/>
-    <published>2026-12-30T05:41:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/melbourne-man-allegedly-lit-fire-refused-bail/107545548</id>
-    <title>Man who allegedly lit fire on total fire ban day likely to face jail time</title>
-    <updated>2026-12-30T05:20:44+00:00</updated>
-    <author>
-      <name>Ethan White</name>
-    </author>
-    <content type="html"><![CDATA[<p>A Melbourne man, who a court heard deliberately lit a fire knowing it was a a total fire ban day on Victoria's Mornington Peninsula, has been refused bail.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/melbourne-man-allegedly-lit-fire-refused-bail/107545548"/>
-    <summary>A Melbourne man, who a court heard deliberately lit a fire knowing it was a a total fire ban day on Victoria's Mornington Peninsula, has been refused bail.</summary>
-    <category term="Courts"/>
-    <category term="Fires"/>
-    <published>2026-12-30T05:20:44+00:00</published>
   </entry>
 </feed>

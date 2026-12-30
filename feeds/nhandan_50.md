@@ -112,10 +112,6 @@
 
 *2026-12-30 22:47｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTJ5W7s1iARs8-UiEJkwNEcGD31NXSQaiOubpt1BIUvRA%2Ftrieutien.jpg.webp&q=75"></div>
-
-2026年12月30日星期三 22:47
-
 值此朱昌日同志当选朝鲜民主主义人民共和国最高人民会议议长、最高人民会议常任委员会委员长之际，12月30日，越南社会主义共和国国会主席陈青敏致贺电。
 
 標籤：越南国会主席陈青敏、朝鲜、最高人民会议议长、最高人民会议常任委员会委员长、朱昌日、贺电、融入国际、'越南国会主席陈青敏、融入国际'
