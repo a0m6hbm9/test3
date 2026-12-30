@@ -700,6 +700,24 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 
 ---
+### 吉尔吉斯斯坦与土耳其庆祝建交35周年
+
+*2026-12-25 16:52*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__mV6Z9tQ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+
+（比什凯克，12月25日，卡巴尔通讯社） 据吉尔吉斯斯坦总统办公厅消息，吉尔吉斯斯坦总统萨德尔·扎帕罗夫与土耳其总统雷杰普·塔伊普·埃尔多安就两国建交35周年互致贺电。
+
+据总统办公厅消息，萨德尔·扎帕罗夫在贺电中指出，过去35年间，吉尔吉斯斯坦与土耳其形成了稳定的政治对话，最高层和高层互访已常态化。
+
+贺电称：“两国签署了100多项条约、协定和议定书，涵盖政治、贸易经济、文化人文、科学教育等领域。我特别满意地指出，您2024年11月5日对吉尔吉斯共和国进行国事访问后，通过了《关于将两国战略伙伴关系提升为全面战略合作水平的联合宣言》。这一决定证明吉土关系进入新的发展阶段。土耳其过去是、现在仍是我们亲密可靠的朋友和经得起时间考验的伙伴。我相信，积累的双边合作经验将成为进一步发展吉土关系和加强稳定、造福两国人民的坚实基础。祝愿您身体健康、幸福安康并在责任重大的国家活动中取得成功，祝愿兄弟的土耳其共和国人民和平与繁荣。”
+
+土耳其总统雷杰普·塔伊普·埃尔多安则指出，土耳其是最早承认吉尔吉斯斯坦独立并在比什凯克开设首个大使馆的国家之一，对兄弟的吉尔吉斯人民怀有特别敬意。
+
+埃尔多安在贺电中表示：“我非常满意地指出，过去35年间，我们两国之间深厚的历史联系日益加强并不断发展。尤其令我高兴的是，近年来您与我之间建立的密切对话以及不断扩大 的高层接触为我们的战略合作注入了新动力。借此机会，祝贺您即将到来的新年，祝愿您身体健康、幸福，祝愿友好兄弟的吉尔吉斯斯坦人民和平与繁荣。”
+
+
+---
 ### 马马塔利耶夫：第八届最高议会一年通过203部法律和930项决议
 
 *2026-12-25 08:46*
@@ -740,7 +758,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-24 16:22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__EzNhfJW.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__EzNhfJW.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦内阁消息，内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫会见了来自吉尔吉斯斯坦各地区以及比什凯克和奥什的学业优秀学生。
 
@@ -752,53 +770,55 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 
 ---
-### 别克舍夫呼吁卫生部明确对保健品广告的立场
+### 吉总理卡瑟马利耶夫：卫星技术将有助于防止土地分配纠纷
 
-*2026-12-24 16:13*
+*2026-12-18 15:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Cw8tW1n.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__nQIEu4K.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
 
-（比什凯克，12月24日，卡巴尔通讯社） 据吉尔吉斯斯坦最高议会消息，议员达斯坦·别克舍夫在12月24日的议会会议上呼吁卫生部就生物活性添加剂（保健品）及可能对其广告实施的限制形成明确立场。
+（比什凯克，12月18日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦内阁总理阿德尔别克·卡瑟马利耶夫在第五届人民库鲁尔台大会上表示，卫星技术将能够跟踪农业用地和牧场状况、评估干旱风险并监控地块变化。此外，引入地籍规划将有助于排除同一地块被分配给不同人的情况。
 
-讨论中，议员询问卫生部副部长努尔别克·布库耶夫是否存在证实保健品益处或危害的科学研究。
+据他介绍，航天技术对监测、自然资源合理利用和农业发展具有重要意义。
 
-据副部长介绍，吉尔吉斯斯坦不开展此类研究，因为该国不生产保健品。同时他指出，生产商提交其产品研究结果，这些结果可在公开来源中找到。
+卡瑟马利耶夫指出，卫星数据能够获取关于受干旱风险影响区域、土壤水分保持水平和牧场状况的准确信息。
 
-别克舍夫质疑此类研究的客观性，指出它们可能带有广告性质。他还关注到，禁止广告不会使添加剂本身消失，其推广可能转入医疗环境。
+此外，卫星图像能够比较地块过去和现在的状况并确定发生的变化。
 
-议员指出，一些医生现在就在向患者推荐保健品，尽管它们不是药品。据他介绍，存在一种风险：实施限制后，公司可能开始通过医务人员推广产品，邀请他们参加会议、研讨会并提供其他服务。
+内阁总理指出：“地籍规划已投入使用，现在不可能对同一地块作出两项不同决议。”
 
-别克舍夫表示：“激进的广告会结束，但会更糟，只是转移到另一部分。医生自己将从事广告。他们本来就在做这个。”
+他还强调卫星技术在保障生态安全和工程规划方面的意义。
 
-努尔别克·布库耶夫同意此类情况确实存在，并表示法律通过后将研究对参与保健品激进广告的医务人员采取措施。
+卡瑟马利耶夫提醒，自2026年10月1日起开始实施2027至2031年航天行业发展国家计划。他称其为该国技术发展的重要步骤，并建议代表们了解基于卫星数据编制的视频材料。
 
-最后，议员强调，卫生部必须就这一问题形成明确立场，不仅基于情绪评价，还应基于科学数据。
+发言最后，内阁总理强调，吉尔吉斯斯坦的未来取决于人民的知识潜力。
+
+据他介绍，政府将继续落实至2030年国家发展计划规定的任务以及总统萨德尔·扎帕罗夫提出的方向。
+
+阿德尔别克·卡瑟马利耶夫指出，经济增长应伴随社会精神和道德发展。他呼吁公民将国家财产和国家利益视为共同责任。
+
+他说：“对祖国的爱始于我们的小小举动。这是最重要的价值。”
 
 
 ---
-### 吉尔吉斯斯坦总理卡瑟马利耶夫向国家安全委员会工作人员致节日贺词
+### 马尔伦·马马塔利耶夫建议发展琼阿莱山区旅游
 
-*2026-12-21 08:48*
+*2026-12-18 08:30*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__S2AOvH3.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__tvzRzNG.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
-（比什凯克，12月19日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁消息，吉尔吉斯共和国内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫向国家安全机关工作人员祝贺职业节日。
+（比什凯克，12月17日，卡巴尔通讯社） 据吉尔吉斯斯坦最高议会新闻处消息，最高议会议长马尔伦·马马塔利耶夫建议对琼阿莱区的历史和文化遗产进行全面研究，并更有效地利用其经济和旅游潜力。
 
-衷心祝贺你们迎来今天的职业节日——吉尔吉斯共和国国家安全机关工作者日！
+这些建议是在12月17日于比什凯克国家历史博物馆举行的琼阿莱区成立90周年科学实践会议上提出的。
 
-国家的存续只取决于具有高度爱国主义和智慧的人，这是他们的神圣职责。保障国家安全、维护宪法秩序、国家主权和领土完整、维持社会政治稳定，是一项崇高义务，需要特别的责任感、高度的专业精神和爱国主义。
+马马塔利耶夫在会议上祝贺该区居民迎来周年纪念，并指出此类科学活动有助于更深入地研究地区历史、反思所走过的道路并确定进一步发展前景。他还强调了琼阿莱杰出儿女对国家、科学、教育和文化发展的贡献。
 
-当前世界复杂的地缘政治形势、国际恐怖主义、极端主义、跨国有组织犯罪、网络威胁等挑战的加剧，对国家安全机关提出了新的要求。在此条件下，你们面临的任务具有特殊意义，我满意地指出，你们正不懈努力解决这些任务。
+议长建议综合研究该区历史、考古遗迹、民族志特点和精神遗产，收集档案材料和民间传说，编写科学著作。此外，他指出必须对现有数据进行数字化并确保公众可获取。
 
-在此，我深切感谢每一位认真履行职责、为国家和平与稳定作出贡献的工作人员。
+马马塔利耶夫还特别谈到琼阿莱的经济和旅游潜力发展，具体指出了畜牧业、农产品加工和国际山地旅游的前景，强调保护自然生态系统的重要性。
 
-我国经济的显著发展为加强执法机关包括吉尔吉斯共和国国家安全委员会的物质技术基础以及为工作人员提供社会支持创造了有利条件。自今年7月1日起，所有工作人员工资得到提高，328名工作人员在比什凯克市和奥什市获得了住房。此外，全国各地区建成了符合现代要求的新行政楼，并投用了56套公务住房。
+他表示相信，会议期间形成的科学建议将被相关国家机关采纳，并成为地区发展实际决策的基础。
 
-你们将毕生精力和劳动奉献给了加强国家安全体系，无疑在安全机关工作人员队伍中占有特殊地位。你们丰富的经验将作为安全领域职业传统和报效祖国服务的典范，成为后代的宝贵遗产。
-
-借此机会，今天我想向在执行公务中牺牲的工作人员的光辉记忆致敬。他们的勇气和对祖国的忠诚将永远留在我国人民的记忆中。
-
-祝愿你们身体健康、幸福安康、家庭幸福，并在你们责任重大的工作中取得新成就。
+会议期间还听取了关于琼阿莱区历史、档案材料、当前社会经济状况、投资潜力和前景发展方向的科学报告。
 
 
 ---
@@ -806,7 +826,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-29 17:22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F9b6fec.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/9b6fec.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
 
 （比什凯克，12月29日，卡巴尔通讯社） 据卡巴尔通讯社报道，12月29日，奥斯莫诺夫国家图书馆正在举行纪念吉尔吉斯斯坦人民作家和社会活动家卡扎特·阿克马托夫85周年的追思晚会。
 
@@ -1238,7 +1258,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-18 15:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__mb5vfEj.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__mb5vfEj.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦自然资源、生态和技术监督部消息，Snow Leopard Foundation in Kyrgyzstan基金会专家在伊塞克湖州监测野生动物期间拍摄到雪豹和狼。
 
@@ -1254,7 +1274,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-17 15:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__oloJDUu.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__oloJDUu.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦自然资源、生态和技术监督部消息，贾拉拉巴德州一处自然公园拍摄到一群野猪。
 
@@ -1268,7 +1288,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-11-30 19:59*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F27815.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/27815.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
 
 （比什凯克，11月30日，卡巴尔通讯社）中国知名博主陶陶爱马（Taotaoaima）近日抵达吉尔吉斯斯坦，准备参加伊塞克湖旅游综合体“阿拉套度假区”的开业活动。她在社交媒体上的账号拥有约300万粉丝。吉尔吉斯斯坦总统办公厅信息政策局局长戴尔别克·奥伦别科夫在社交媒体上发布了这一消息。 他表示，届时还将有多位知名外国嘉宾和博主前来参加开业活动，他们发布的内容在国际上具有较高关注度。 奥伦别科夫指出，陶陶爱马以拍摄骑马表演视频而闻名。此前，这位博主曾通过Instagram与他取得联系，并表示自己一直梦想着到吉尔吉斯斯坦旅行，在这里拍摄有趣的视频。 陶陶爱马本人表示，这是她第一次来到吉尔吉斯斯坦，她早就希望能够到访这个国家。她说，自己通过互联网了解了许多有关吉尔吉斯斯坦的信息，这里的自然风光和山脉一直令她十分向往。 她表示：“我在中国有很多吉尔吉斯斯坦朋友，我们相处得很好。这次我想拍摄吉尔吉斯斯坦的马匹、金雕和美丽的自然风光，然后将视频分享到社交媒体上，让更多人了解这个国家，并来到这里旅游。” 奥伦别科夫表示，预计将有数十名外国博主参加“阿拉套度假区”开业活动，并向各自的国际受众介绍这一旅游综合体。
 
@@ -1278,7 +1298,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-09-08 12:52*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__B8wSbAz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__B8wSbAz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦国家投资署发布的消息，俄罗斯投资者讨论了参与“阿斯曼”生态城项目实施的可能性。
 
@@ -1294,7 +1314,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-09-08 12:25*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__OgYfuQQ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__OgYfuQQ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
 
 （比什凯克，9月8日，卡巴尔通讯社） 第六届世界游牧民族运动会在吉尔吉斯斯坦举办，预计经济效益将超过1亿美元。如果说往届运动会更多被视为形象工程，那么本届盛会则标志着吉尔吉斯斯坦经济的成熟，并为新的创收渠道开辟了道路。经济学家指出，本届运动会符合吉尔吉斯斯坦的战略目标，是旨在将国家打造为中亚主要旅游中心的长远举措。可以说，吉尔吉斯斯坦展示了将文化转化为旅游服务和出口商品的能力。
 
@@ -1332,7 +1352,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-24 08:36*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__cJuM7uV.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__cJuM7uV.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
 
 据卡巴尔通讯社报道，“阿拉套度假区”山地集群企业财务总监巴克特别克·纳尔别科夫在“第一广播”直播节目中表示，自开业以来，该度假区已接待约1万名游客。
 
@@ -1348,7 +1368,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-22 08:13*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__zMCPlwN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__zMCPlwN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
 
 （比什凯克，12月21日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦拥有可使其成为中亚主要山地滑雪旅游目的地之一的自然条件。漫长的冬季、高山景观和雪坡为行业发展奠定了基础，而新度假区建设、数亿美元投资和交通基础设施现代化正逐步将这一潜力转化为实际项目。
 
@@ -1438,7 +1458,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-21 17:08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__z5kIK3D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__z5kIK3D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
 
 （比什凯克，12月21日，卡巴尔通讯社） 据卡巴尔通讯社报道，英国刊物《独立报》发表了记者劳拉·米勒的文章，介绍吉尔吉斯斯坦的旅游潜力、游牧遗产和第六届世界游牧民族运动会。该材料基于作者对这个国家为期10天的旅行撰写。
 
@@ -1462,7 +1482,7 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 
 *2026-12-29 16:53*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F466257.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/466257.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
 
 （比什凯克，12月29日，卡巴尔通讯社） 据吉尔吉斯斯坦文化、信息和青年政策部新闻处消息，文化、信息和青年政策部长米尔别克·马姆别塔利耶夫12月28日向以阿·马尔迪巴耶夫命名的吉尔吉斯国家歌剧芭蕾舞剧院团队介绍了新任总经理乌卢格别克·马拉托夫。
 
@@ -2395,23 +2415,3 @@ CASA-1000项目将扩大吉尔吉斯斯坦和塔吉克斯坦向 南亚出口电�
 吉歌坛明星将在伊斯坦布尔参加吉独立35周年庆祝活动
 
 马马塔利耶夫在伊斯坦布尔出席议会联盟大会开幕式
-
-
----
-### 吉尔吉斯斯坦在上合组织印度论坛展示文化遗产
-
-*2026-11-23 11:51*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__QbFl7qp.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
-
-（比什凯克，11月23日，卡巴尔通讯社） 据吉尔吉斯斯坦文化、信息和青年政策部消息，由文化、信息和青年政策部副部长阿斯卡拉利·马丹米诺夫率领的吉尔吉斯斯坦代表团参加了11月20日至22日在新德里举行的首届上海合作组织“文明对话”论坛。
-
-论坛开幕式在印度总理纳伦德拉·莫迪出席下举行。上合组织成员国、观察员国和对话伙伴代表以及科学和文化界人士参加了活动。
-
-在第一场会议“文明与文化表达形式”上，阿斯卡拉利·马丹米诺夫发表讲话，介绍了吉尔吉斯斯坦人民历史文化遗产的保护、游牧文明的独特性及其在世界文化空间中的地位。
-
-他特别关注了史诗《玛纳斯》的推广、传统文化的保护，以及世界游牧民族运动会在发展跨文化对话和加强各国人民友谊方面的作用。
-
-此外，吉尔吉斯斯坦专家介绍了关于民间文化、活态传统、非物质文化遗产保护以及艺术作为跨文化互动手段的材料。
-
-在文化项目框架内，代表团参观了“赖皮托拉”文化综合体。印度文化部长加金德拉·辛格·谢卡瓦特亲自迎接吉尔吉斯斯坦代表团，并陪同参观了以该国历史文化遗 产为主题的“光与莲：觉者遗物”展览。

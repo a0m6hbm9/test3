@@ -1,3 +1,101 @@
+### 网传13名理事将要求阿末扎希辞职 巫统否认传闻
+
+*2026-12-30 11:02｜8world*
+
+摘要：马来西亚巫统30日晚将召开最高理事会特别会议，网上传出13名最高理事将要求党主席阿末扎希辞职。
+
+巫统在Facebook强烈否认有关消息。
+
+首相安华29日改组内阁，阿末扎希不再任副首相；巫统正副部长须最迟31日表明是否接受新委任。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F22%2Fscreenshot_2026-11-22_131402.png%3Fitok%3DYHHEw3rK&q=75"></div>
+
+马来西亚国民阵线主席阿末扎希。（图：CNA/Fadza Ishak）
+
+据报道，马来西亚巫统今晚（30日）将召开最高理事会特别会议，网上传出13名最高理事准备联手要求党主席阿末扎希辞职，但巫统否认这项消息。《东方日报》报道，网上流传的一张海报声称，今晚的最高理事会会议预计气氛火爆，13名成员将向阿末扎希施压，要求他下台。对此，巫统在社交媒体Facebook贴文，强烈否认有关消息。马国首相安华昨天（29日）宣布内阁改组名单，，但愿意让他出任首相署部长。安华也发出最后通牒，，否则将失去职位。
+
+標籤：马国国阵退出团结政府、马来西亚、Malaysia、阿末扎希、Ahmad Zahid
+
+
+---
+### 美军空袭古巴 从特朗普下令到炸弹落下仅32分钟
+
+*2026-12-30 10:52｜8world*
+
+摘要：特朗普28日凌晨下令空袭古巴哈瓦那一座海军船厂，从下令到炸弹击中目标仅32分钟。
+
+美军出动4架F-35A，称目标是武器设施和古巴无人机项目；这是1961年“猪湾事件”以来美国对古巴已知最重大军事打击。
+
+船厂至少5栋建筑受损，古巴称1人受伤，并谴责空袭，否认研发用于攻击美国的进攻性武器。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fdownload-1798598618609139534547475879195502026-12-30t021206z_208604445_rc21ipaosief_rtrmadp_5_cuba-crisis-trump-security.jpg%3Fitok%3DcMXh_9ag&q=75"></div>
+
+2026年12月29日，美国总统特朗普在位于美国佛罗里达州棕榈滩的海湖庄园（Mar-a-Lago）举办“美洲之盾”领导人晚宴。（图：路透社）
+
+美国总统特朗普当地时间星期一（28日）凌晨下令空袭古巴，从他下令到炸弹落下击中目标，报道称前后仅32分钟。
+
+据美国《华尔街日报》报道，美国这次发动对古巴的空袭行动，总共出动四架F-35A战斗机，空袭古巴首都哈瓦那的一座海军船厂，造成一人受伤。
+
+报道指出，这是1961年“猪湾事件”（Bay of Pigs invasion）失败以来，已知美国在古巴领土上发动的最重大军事打击。
+
+《华尔街日报》根据飞行追踪数据、卫星图像、经核实的视频及美方官员的说法，还原了美军空袭古巴的全过程。
+
+报道称，美军早在圣诞节当天便开始集结军力，加油机陆续抵达在佛罗里达州，截至星期天（27日）下午，已有至少24架空中加油機抵達了佛州。
+
+《华尔街日报》也发现，从圣诞节傍晚起的24小时内，墨西哥湾至波多黎各之间的空域，共有18架加油机飞行，是平时的六倍。
+
+美国参谋长联席会议主席凯恩（Caine）说，美东时间星期一凌晨1点25分，特朗普在海湖庄园与高级顾问会面期间，指示美国南方司令部司令多诺万执行行动。
+
+据飞行追踪数据显示，原本在墨西哥湾上空盘旋的两架加油机，在接令后不到10分钟转向古巴方向。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fcuban_uuv.png%3Fitok%3DKwy31ZS9&q=75"></div>
+
+美国总统特朗普在社交平台Truth Social上公布的照片之一。（图：Truth Social/特朗普）
+
+凌晨1点57分，炸弹击中凯恩所称的一处武器设施。美方称，遇袭船厂内设有古巴的无人机项目设施。
+
+凯恩说，美军选择在深夜和天气恶劣时发动空袭，以降低平民受伤的风险。特朗普随后接受福克斯新闻访问时称，美军投下了32枚精确制导炸弹。
+
+特朗普随后在社交平台Truth Social公布空袭消息，并发布数张照片，称照片中的武器原本可能被用来攻击美国。约一分钟后，社交媒体上出现一段哈瓦那港附近升起浓烟的视频，画面经《华尔街日报》核实。
+
+《华尔街日报》分析卫星图像及现场画面后发现，被袭击的船厂，至少有五栋建筑受损。其中一栋建筑的屋顶出现五处破洞。军备研究服务公司分析师鲍尔认为，破洞可能是小直径炸弹爆炸所致。
+
+古巴国家主席迪亚斯·卡内尔（Miguel Diaz-Canel）在社交平台X上表示，空袭造成一人受伤。
+
+古巴方面谴责这次空袭，卡内尔也否认古巴曾取得或研发用于攻击美国领土的进攻性武器。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F2026-12-28t115903z_760174627_rc2zgpac94xy_rtrmadp_3_cuba-crisis-port-smoke_1.jpg%3Fitok%3DpUqE-_3z&q=75"></div>
+
+2026年12月28日，古巴哈瓦那港升起浓烟。（图：路透社/Yosmany Mayeta Labrada）
+
+標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、古巴、Cuba
+
+
+---
+### 七旬云吞面摊主摸女童头遭甩倒案 男子今早出庭面控
+
+*2026-12-30 08:59｜曾琬瑜*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fimage_-_2026-12-30t110059.743.jpeg%3Fitok%3DKLTC69Pf&q=75"></div><p align="center"><em>男子今天被控上法庭。（图：曾琬瑜）</em></p>
+
+七旬云吞面摊主摸女童头，遭对方家长甩倒在地一案的40岁涉案男子，今天（30日）被控上法庭。他面对蓄意伤人罪。 法官批准辩方申请，禁止公开女童父母的身份，以保护女童。男子目前以1万元保释在外。 身穿浅蓝色长袖衬衫和黑色长裤的涉案男子今早在律师Damien Chng的陪同下，抵达国家法院。 面对媒体的提问，男子一语不发，律师则微笑摇头。
+
+控方在庭上指出，女童是案件的证人，她受到《儿童与青少年法令》保护。 代表律师则向法庭申请禁令，禁止公开被告及他妻子的身份，以免女童的身份曝光。 律师指出，案件引起媒体广泛关注，部分关注集中在被告一家，甚至直接针对女童。网上也有不少关于女童父母身份的揣测，因此女童可能受到影响。 律师援引今年两起涉及孩童的交通案件，指法庭当时也颁布禁令，禁止公开被告的身份，以保护涉案孩童。 律师认为，被告年幼的女儿同样应该受到保护，并强调女童的利益应是首要考量。
+
+法官指出，控辩双方都同意女童的身份应受到保护。如果不禁止公开女童父母的身份，就无法排除女童身份曝光的可能性。 法官也指出，类似禁令并非没有先例，因此批准辩方的申请。 辩方也要求将案件展期两个星期，以便向当事人了解进一步指示。 案件将在明年1月11日举行审前会议。 男子获准以1万元保释，期间不得直接或间接联系受害者或控方证人，同时必须交出护照，并确保调查人员能够联系到他。 这起事件发生在今年8月15日。警方接获通报，指网上流传一段视频，显示两名男子当天在一家咖啡店发生冲突。 警方调查发现，40岁男子涉嫌拉扯73岁老翁的手臂，导致对方跌倒受伤，随后求医。 《8视界新闻网》早前报道，73岁的云吞面摊主杨松坤在加东一带的乐斯广场（Roxy Square）一家咖啡店内，摸了一名女童的头，之后遭一名疑是女童父亲的男子拉扯，跌倒在地。 杨松坤是本地老字号“美樱云吞面”的摊主。他的家人事后在社交媒体Instagram发布闭路电视画面，希望找到涉事男子。警方随后确认男子的身份，并展开调查。 蓄意伤人罪名一旦成立，可被判坐牢最长三年、罚款最高5000元，或两者兼施。若受害者为弱势人士，刑罚将加重。
+
+標籤：刑事法庭、七旬老翁、打人、云吞面、东海岸、咖啡店、触摸、动粗
+
+
+---
 ### 美国AI企业掌舵人明年2月赴国会 就AI风险作证
 
 *2026-12-30 10:42｜8world*
@@ -26,7 +124,7 @@
 
 *2026-12-30 10:09｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_172905.png%3Fitok%3DsDB2qHAS&q=75"></div><p align="center"><em>美国总统特朗普。（图：法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/28/screenshot_2026-12-28_172905.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普。（图：法新社）</em></p>
 
 据报道，美国总统特朗普去年接获以色列情报部门提供的情报，指伊朗已向古巴提供无人机，而古巴可能利用这些无人机袭击美国，潜在目标包括特朗普位于佛罗里达州的海湖庄园。 《路透社》引述知情人士的话说，特朗普的国家安全团队成员去年夏季在白宫举行的一系列会议上，向他汇报有关情报。 会议是在美军去年6月使用钻地炸弹，空袭伊朗三座主要核设施后举行的。当时，由时任以色列总理内坦亚胡领导的政府正敦促特朗普对伊朗采取进一步军事行动，理由是德黑兰对美国构成直接威胁。 特朗普前天（28日）指古巴的无人机对美国构成威胁，下令美军对古巴发动袭击。《路透社》无法确定以色列提供的情报是否对特朗普的决定产生影响。 熟悉美国情报的专家和国会议员对所谓的国家安全威胁提出质疑，认为古巴的无人机技术落后且过时。 另外两名熟悉相关情报的人士透露，美国的情报显示，古巴确实曾试图从伊朗获取相关技术，但并未确认伊朗曾向古巴交付无人机，也未证实伊朗曾计划利用这些无人机袭击美国。 美国中央情报局拒绝对报道置评。 以色列和古巴政府、以及伊朗常驻联合国代表团未作出回应。
 
@@ -172,7 +270,7 @@ Tom's Palette于2005年在邵氏大厦（Shaw Tower）开设首家门店，2020�
 
 *2026-12-30 09:59｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fscreenshot_2026-12-30_095922.png%3Fitok%3DTOP5WwTB&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/screenshot_2026-12-30_095922.png?w=1200&ssl=1&quality=75"></div>
 
 印度尼西亚警方逮捕了四名走私黄金到马来西亚的嫌犯，另外一人仍然在逃。（图：B-Universe Photo/Stefani Wijaya）
 
@@ -186,7 +284,7 @@ Tom's Palette于2005年在邵氏大厦（Shaw Tower）开设首家门店，2020�
 
 *2026-12-30 09:13｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F27%2Fscreenshot_2026-08-27_at_10.53.00_pm.png%3Fitok%3D1ManRAHP&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/27/screenshot_2026-08-27_at_10.53.00_pm.png?w=1200&ssl=1&quality=75"></div>
 
 马来西亚身份证MyKad。（图：东方日报）
 
@@ -278,107 +376,33 @@ Tom's Palette于2005年在邵氏大厦（Shaw Tower）开设首家门店，2020�
 
 
 ---
-### 美国解除商业航班飞越古巴大部分领空禁令
+### 淡滨尼快速公路发生连环撞 十人送院
 
-*2026-12-30 08:15｜8world*
+*2026-12-30 07:20｜8world*
 
-摘要：美国联邦航空管理局29日解除美国商业航班飞越古巴大部分领空的禁令。
+淡滨尼快速公路昨天（29日）早上发生连环撞，导致十人送院。新加坡民防部队和警方答复《8视界新闻网》询问时表示，他们分别在昨天早上7点50分和7点55分接获通报，指淡滨尼快速公路前往泛岛快速公路的路段，在罗央道（Loyang Avenue）出口处之前发生一起交通意外。警方表示，一名50岁男司机和他的女乘客、一名47岁女司机，以及七名年龄介于31岁至58岁的巴士乘客，在意识清醒的状态下被送院。民防部队则表示，将四人送往樟宜综合医院，其余六人则被送往盛港综合医院。另有三人受轻伤但拒绝送院。警方的调查工作仍在进行中。
 
-古巴东南部空域仍受限制，包括美国关塔那摩湾军事基地所在区域。
+摘要：淡滨尼快速公路昨天（29日）早上发生十车连环撞，导致十人送院。
 
-禁令源于美国28日对古巴发动军事打击；欧盟也禁止旗下航司飞越古巴空域至明年1月4日。
+新加坡民防部队和新加坡警察部队答复《8视界新闻网》询问时表示，他们分别在昨天早上7点50分和7点55分接获通报，指淡滨尼快速公路前往泛岛快速公路的路段，就在罗央道（Loyang Avenue）出口处之前，发生了一起交通意外。
+
+民防部队则表示，将四人送往樟宜综合医院，其余六人则被送往盛港综合医院。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimages.jpeg%3Fitok%3Dy_r3iNvp&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F12%2Fistock-1161060936.jpg%3Fitok%3D88JnzQf5&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
-美国解除商业航班飞越古巴大部分领空的禁令。美国联邦航空管理局昨天（29日）发布通知，允许美国航空公司使用古巴大部分空域，但古巴东南部空域，包括美国关塔那摩湾军事基地所在区域仍处于限制状态。飞行限制令将持续到格林威治标准时间今天（30日）晚上7点，也就是新加坡时间明天（31日）凌晨3点。美国在星期一（28日）对古巴发动军事打击后禁止美国航空公司飞越古巴领空。欧洲联盟也禁止旗下航空公司飞越古巴空域，直到明年1月4日。航班追踪网站的数据显示，星期一只有少数商业航班飞越古巴，星期二则几乎没有航班经过。
+淡滨尼快速公路昨天（29日）早上发生连环撞，导致十人送院。
 
-標籤：美国对古巴动武、US Strikes On Cuba、美国、古巴、United States、Cuba
+新加坡民防部队和警方答复《8视界新闻网》询问时表示，他们分别在昨天早上7点50分和7点55分接获通报，指淡滨尼快速公路前往泛岛快速公路的路段，在罗央道（Loyang Avenue）出口处之前发生一起交通意外。
 
+警方表示，一名50岁男司机和他的女乘客、一名47岁女司机，以及七名年龄介于31岁至58岁的巴士乘客，在意识清醒的状态下被送院。
 
----
-### 回顾2026：《8视界》社媒平台年度热门视频出炉 你看过几支？
+民防部队则表示，将四人送往樟宜综合医院，其余六人则被送往盛港综合医院。另有三人受轻伤但拒绝送院。
 
-*2026-12-29 15:35｜8world*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2Fcover_for_article.png%3Fitok%3DNftITMr4&q=75"></div>
-
-2026年，你在哪一支短视频前停下了不停刷屏的手指？从惊险意外、社会事件，到令人哭笑不得的瞬间，《8视界新闻网》整理Facebook、Instagram、TikTok和YouTube四大平台今年观看次数最高的视频，带你快速回顾这一年的热门画面。
-
-今年TikTok的十大视频中，有四支观看量突破千万。
-
-排名第一的是中国湖南一名七旬老翁骑摩托车时被货车卷入车底、一路被拖行的惊险画面。后方司机发现后不断鸣笛追赶，最终成功将货车拦停，救回老翁一命。视频累积超过1630万次观看，成为《8视界新闻网》今年TikTok观看次数最高的视频。
-
-台湾一名德士司机疑遭女乘客骚扰的视频，以超过1543万次观看排名第二；马来西亚一名女子在行驶中的车辆突然跳车，视频观看量超过1379万。中国一名女童近距离投喂狮子时被隔栏抓腿的画面，也吸引超过1015万人次观看。
-
-本地内容方面，七旬云吞面摊主杨松坤受伤后拄着拐杖重新开档的视频，以接近146万的观看人次，成为TikTok本地新闻视频中表现最好的一支。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F17%2Fcover_image_1.png%3Fitok%3DfQFYBJzA&q=75"></div><p align="center"><em>惊险！中国七旬翁被货车拖行 三邮政职员狂追鸣笛救命</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F28%2Fcopy_of_w.e.f_24_oct_2024_yt_template_8.jpg%3Fitok%3Dxc9ZjHfO&q=75"></div><p align="center"><em>疑遭女乘客骚扰 台湾德士司机吁正视从业安全</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F02%2Fcopy_of_unname.jpg%3Fitok%3DjSeVtnRD&q=75"></div><p align="center"><em>称因司机注视感到不安 马国女子危险跳车</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F20%2Fwhatsapp_image_2026-08-20_at_6.48.02_pm.jpeg%3Fitok%3D4z1vPEcW&q=75"></div><p align="center"><em>摸女童头被甩倒背部骨折 阿叔拄拐杖开档</em></p>
-
-Facebook十大视频中，观看量最高的是日本“撞人族”事件，多名网民分享在日本街头被陌生人故意撞击的经历，相关视频吸引超过457万人次观看。
-
-一名男子涉嫌多次恶作剧拨打警方热线报假案，并向警车投掷鸡蛋，他被带回现场时全程遮脸回避媒体镜头。视频以超过420万的观看量排名第二。
-
-七旬云吞面摊主疑因摸女童头部遭甩倒、背部骨折后，仍拄着拐杖重新开档的画面，也引起高度关注，累积超过382万人次观看。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F04%2Fdd26ce6b-3ed8-40de-940b-71023aa69ecd.jpg%3Fitok%3Da0xwKl20&q=75"></div><p align="center"><em>中国驻日本使馆提醒在日中国公民防范“撞人族”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F31%2Fimg_3115.jpg%3Fitok%3DkddQ-aO5&q=75"></div><p align="center"><em>涉破坏警车及恶作剧拨打警方热线 28岁被告被押回现场</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F21%2Fcustomer-bring-children-to-uncle.jpg%3Fitok%3DA9AnN-JP&q=75"></div><p align="center"><em>阿伯摸女童头被推倒 顾客特地带孩子过来为阿伯打气</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F30%2F2026-05-30_17h49_40.png%3Fitok%3DHtt6LKY1&q=75"></div><p align="center"><em>受困老挝洞穴再四人获救 两人仍失踪</em></p>
-
-Instagram年度视频之冠是一起发生在菲律宾的事件。一名男孩参加角色扮演活动时，父母误以为刷墙用的乳胶漆容易清洗，为他全身上色，事后才发现难以清洗。这段令人啼笑皆非的画面吸引超过179万观看人次。
-
-排名第二的则是《8视界新闻网》独家报道的黄奕良与鸡饭嫂争执事件，观看量超过112万。
-
-印度一名男子进行宗教仪式，把大量牛奶倒入恒河，却刻意避开前来接奶儿童的画面，也引发讨论，观看量超过108万。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F18%2Funname_88.jpg%3Fitok%3DnY_4bDqR&q=75"></div><p align="center"><em>父母用乳胶漆涂身 菲男孩角色扮演后洗不掉</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F09%2Fwhatsapp-image-2026-05-09-at-18.04.44.jpeg%3Fitok%3DBfNnNQyb&q=75"></div><p align="center"><em>【独家】黄奕良和鸡饭嫂争执视频网上疯传 双方回应揭争执因女助手而起</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F11%2Fwhatsapp_image_2026-05-11_at_11.02.14_am.jpeg%3Fitok%3D_bDvgrAQ&q=75"></div><p align="center"><em>前艺人黄奕良循环路小贩中心遭殴打 施暴男子疑为鸡饭嫂丈夫</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F25%2Fimage_20260125164431_24_2.png%3Fitok%3DXNFnbncZ&q=75"></div><p align="center"><em>印度男子恒河倒奶祭祀 不让贫困女孩取奶惹争议</em></p>
-
-相较其他平台，YouTube年度热门视频明显以天灾和灾难现场为主。
-
-观看量最高的是尼泊尔严重洪灾。灾情造成数百人死亡、超过2400人失联，当中不少人据信是前往当地朝圣的旅客。相关解说视频吸引超过57万次观看。
-
-排名第二的视频则是一名中国登山客疑似用无人机拍下尼泊尔与西藏边境冰川崩塌的瞬间，观看量超过46万。
-
-西藏吉隆口岸发生泥石流时，一名民警在洪流逼近前仍留在现场指挥群众撤离的画面，也进入YouTube年度十大。
-
-本地观众熟悉的黄奕良与鸡饭嫂争执，同样在YouTube表现突出，以近25万次观看排名第三。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F29%2F2026-08-27t020249z_1_lynxmpem7q03x_rtroptp_4_nepal-floods.jpg%3Fitok%3DdjkXUj8G&q=75"></div><p align="center"><em>【一文看懂】洪灾夺数百人命逾2400人失联 他们为何前往当地？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2F2808police.jpg%3Fitok%3D415hoxyl&q=75"></div><p align="center"><em>洪流来袭仍坚守岗位 民警疏散群众后失联</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2Fwhatsapp_image_2026-08-28_at_1.11.55_pm.jpeg%3Fitok%3D33vCg1c1&q=75"></div><p align="center"><em>提前一天完成行程离开 本地一家六口避过洪灾</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_153311.png%3Fitok%3Du_rpUvF1&q=75"></div><p align="center"><em>尼泊尔洪灾再有541名失踪者宣告死亡 灾难死亡人数增至4568人</em></p>
-
-不同平台虽然各有偏好，但也有一些新闻跨越平台。其中，黄奕良与鸡饭嫂争执，以及摸女童头引起家长不满而被推倒的杨松坤拄拐杖开档的报道，都同时进入Facebook、Instagram、TikTok和YouTube年度十大。
-
-从千万级TikTok视频，到Facebook上的社会事件，再到Instagram令人意外的瞬间，以及YouTube上牵动人心的灾难故事，2026年大家停下来观看、留言和转发的内容各不相同。
-
-今年《8视界新闻网》的哪一支短视频，让你印象最深刻？
-
-更多内容，请浏览 《2026年度十大新闻》专页 。
-
-標籤：2026年十大新闻、2026 Top Ten News
+標籤：交通意外、Traffic Accident、连环撞、chain collision
 
 
 ---
@@ -717,62 +741,6 @@ Erliyana面对一项向警员提供虚假陈述的控状。
 新加坡博彩公司为事件所引起的担忧及不便诚挚道歉。
 
 標籤：新加坡博彩公司、网络安全事故、个人资料、toto、4d、cybersecurity
-
-
----
-### 萧振祥谈明年财政预算案 称将兼顾当前需求与长远发展
-
-*2026-12-29 19:10｜8world*
-
-摘要：财政部第二部长萧振祥以自己的第一本存折为例，分享明年财政预算案的制定理念，即兼顾当前需求与长远规划。
-
-萧振祥指出，政府在协助国人和企业应对生活费压力及能源价格上涨的同时，也继续推进长远计划，以保持本地企业和劳动力的竞争力与韧性。
-
-萧振祥将在明年2月12日发表2027年财政预算案声明。这将是我国自2007年以来，首次由财政部第二部长发表预算案声明。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2Fimage_title_6.jpg%3Fitok%3DFJPGOYEr&q=75"></div>
-
-财政部第二部长萧振祥将在明年2月12日于国会发表2027年财政预算案声明。（视频截图：Instagram/siow.jeffrey)
-
-将在明年2月12日发表财政预算案声明的交通部长兼财政部第二部长萧振祥表示，明年的财政预算案将继续兼顾当前需求与长远规划，为未来的挑战和不确定性做好准备。 萧振祥今天（29日）在社交媒体发布视频，分享自己从第一本银行存折中学到的理财观念。 他说，存折上印着“为明天储蓄是值得的”（Tomorrow's worth saving for）这句话，而这传达了有关预算规划的道理。 “事实上，这正是我们在预算方面所要学的一课，无论是孩童还是成年人，需要在眼前的需求和未来的规划之间取得平衡，而这也是明年财政预算案要做到的。” 他指出，今年充满不确定性和变数，包括中东冲突、跨境烟霾，以及近期美国提高关税等。面对这些变数，政府果断采取行动，协助国人和企业应对生活费压力及能源价格上涨的问题。 政府同时也不忘推进长远计划，包括经济策略检讨，以帮助本地企业和劳动队伍在新的全球经济环境下保持竞争力和韧性。 萧振祥说，自己从第一本存折中学到的道理，至今仍然适用。 “我们将继续兼顾当前需求，同时为未来的挑战和不确定性做好准备。” 《8视界新闻网》早前报道 ，萧振祥将在明年2月12日于国会发表2027年财政预算案声明。这也将是我国自2007年以来，首次由财政部第二部长发表预算案声明。 那一年，时任教育部长兼财政部第二部长的尚达曼代替时任总理兼财政部长李显龙，发表了财政预算案声明。他过后在同年12月升任为财政部长。
-
-標籤：萧振祥、Jeffrey Siow、财政部、Ministry of Finance、财政预算案、Singapore Budget、财政预算案2027、Budget 2027
-
-
----
-### 为应对跨年大批人潮 警方首次采用灯光投影技术指引路线
-
-*2026-12-29 15:44｜曾琬瑜*
-
-摘要：警方今年将采用定向灯光投影技术，为滨海湾跨年人潮指引行走路线。
-
-警方也将首次在年终部署行动中使用户外广播系统，及时传达人潮管控指示。
-
-公众可通过实时互动地图，掌握滨海湾和加冷的人潮及区域关闭情况，提前规划路线。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-为应对跨年倒数活动的大批人潮，警方今年首次采用定向灯光投影技术，在滨海湾一带投射方向指示标志，引导公众沿指定路线行走。警方也将设置户外广播系统，及时向公众传达有关人潮管控和公共安全的信息。 2027年跨年庆祝活动（ONE Countdown 2027）将从12月31日持续到明年1月1日凌晨。警方预计，滨海湾和加冷一带将吸引大批公众聚集。圣淘沙、克拉码头和多个邻里地区也将举行跨年庆祝活动。 警方将在滨海湾多个指定地点，包括海湾舫和滨海艺术中心的桥下通道，采用定向灯光投影技术（Directional Light Projection），将清晰的方向指示标志投射在墙面等现有设施的表面，让公众在人潮密集或夜间光线不足的情况下，也能更清楚地辨识行走路线。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2Fimg_9395.jpeg%3Fitok%3DY_N7KHXk&q=75"></div><p align="center"><em>户外广播系统。（图：警方）</em></p>
-
-警方也将在滨海湾多个地点设置户外广播系统，播放人潮管控指示和公共安全信息，以便及时向公众传达一致的信息，更有效地疏导人潮。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2Fscreenshot_2026-12-29_154325.png%3Fitok%3DClzMjVLe&q=75"></div>
-
-滨海湾和加冷的实时互动地图。（图：警方）
-
-公众也可通过滨海湾和加冷的实时互动地图（Crowd@MarinaBay和Crowd@TheKallang），查询庆祝活动地点周边的人潮密集程度和区域关闭情况，以及查看现场人潮的照片。 地图也设有定位功能，公众只须点击当前位置图标，就能确认自己所在的位置，以便规划路线，避开拥挤区域。 滨海湾的实时互动地图将在12月31日傍晚7点启用，加冷的实时互动地图则将在晚上8点30分启用。公众可扫描相关二维码或点击以下链接使用地图： · 滨海湾 · 加冷
-
-警方将在滨海湾和加冷一带部署警员、辅警和保安人员，并加强巡逻，确保庆祝活动安全有序地进行。 警方也同活动主办方及相关单位合作，采取多项人潮管控措施，包括调节人流、暂时关闭部分区域以防止过度拥挤，以及封锁可能对公众安全构成风险的地点。现场也将设置指示牌，通知公众哪些区域已关闭，并引导公众使用替代路线。 警方呼吁公众保持耐心，遵从警员和保安人员的指示，并留意现场广播和指示牌，确保跨年庆祝活动安全有序地进行。
-
-標籤：ONE COUNTDOWN 2027、倒数、countdown、marina bay、SPF、警方
 
 
 ---
@@ -1122,49 +1090,107 @@ Erliyana面对一项向警员提供虚假陈述的控状。
 
 
 ---
-### 巫统留在政府风波暂息 分析：安华与扎希信任裂痕未消
+### 美国解除商业航班飞越古巴大部分领空禁令
 
-*2026-12-29 12:26｜8world*
+*2026-12-30 08:15｜8world*
 
-摘要：巫统表示将遵从马国国家元首谕令，维持留在安华联邦政府。
+摘要：美国联邦航空管理局29日解除美国商业航班飞越古巴大部分领空的禁令。
 
-分析认为，留守政府不代表政治分歧解决；巫统仍须遵守内阁集体责任原则。
+古巴东南部空域仍受限制，包括美国关塔那摩湾军事基地所在区域。
 
-安华与巫统主席阿末扎希互信受损，巫统内部也可能因扎希去留和政府职位安排出现派系分歧。
+禁令源于美国28日对古巴发动军事打击；欧盟也禁止旗下航司飞越古巴空域至明年1月4日。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2Fonline.jpg%3Fitok%3D_UEr1x-v&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimages.jpeg%3Fitok%3Dy_r3iNvp&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
-分析人士认为，尽管巫统继续留在马国联邦政府，但与首相安华之间的政治分歧尚未消除。（图：Umno Online）
+美国解除商业航班飞越古巴大部分领空的禁令。美国联邦航空管理局昨天（29日）发布通知，允许美国航空公司使用古巴大部分空域，但古巴东南部空域，包括美国关塔那摩湾军事基地所在区域仍处于限制状态。飞行限制令将持续到格林威治标准时间今天（30日）晚上7点，也就是新加坡时间明天（31日）凌晨3点。美国在星期一（28日）对古巴发动军事打击后禁止美国航空公司飞越古巴领空。欧洲联盟也禁止旗下航空公司飞越古巴空域，直到明年1月4日。航班追踪网站的数据显示，星期一只有少数商业航班飞越古巴，星期二则几乎没有航班经过。
 
-马来西亚巫统表示，将遵从国家元首苏丹依布拉欣的谕令，维持联邦政府的现状。但分析人士认为，这并不意味着与首相安华之间的政治分歧已消除。安华与巫统主席阿末扎希的关系可能进一步疏远，巫统内部也可能出现新的派系分歧。
+標籤：美国对古巴动武、US Strikes On Cuba、美国、古巴、United States、Cuba
 
-马国媒体《自由今日大马》报道，马来西亚国际伊斯兰大学政治分析员莎查苏克里受访时指出，巫统继续留在联邦政府，更多是为了遵从国家元首的谕令，并不意味着巫统与政府之间的政治分歧已得到解决。
 
-她认为，既然巫统选择继续留在内阁，就必须遵守内阁集体责任原则，支持团结政府直至本届任期结束。
+---
+### 回顾2026：《8视界》社媒平台年度热门视频出炉 你看过几支？
 
-由于扎希此前主张巫统退出政府，巫统最终决定留守政府，可能影响扎希在党内的地位，也可被视为党内支持留在政府的派系取得胜利。
+*2026-12-29 15:35｜8world*
 
-不过，马国国家教授理事会研究员阿兹米哈山认为，扎希在巫统内部的影响力仍举足轻重，安华若试图绕过扎希，直接争取巫统国会议员的支持，将面临不小的挑战。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2Fcover_for_article.png%3Fitok%3DNftITMr4&q=75"></div>
 
-他说，如果安华试图通过保留巫统正副部长的职务来削弱扎希的影响力，可能引发巫统内部不同派系之间的分歧。
+2026年，你在哪一支短视频前停下了不停刷屏的手指？从惊险意外、社会事件，到令人哭笑不得的瞬间，《8视界新闻网》整理Facebook、Instagram、TikTok和YouTube四大平台今年观看次数最高的视频，带你快速回顾这一年的热门画面。
 
-与莎查的看法不同，阿兹米哈山认为，扎希在觐见国家元首后，其党内地位反而可能进一步得到巩固。
+今年TikTok的十大视频中，有四支观看量突破千万。
 
-针对外界指安华“要巫统，不要扎希“的说法，莎查认为，这种说法并非毫无依据。
+排名第一的是中国湖南一名七旬老翁骑摩托车时被货车卷入车底、一路被拖行的惊险画面。后方司机发现后不断鸣笛追赶，最终成功将货车拦停，救回老翁一命。视频累积超过1630万次观看，成为《8视界新闻网》今年TikTok观看次数最高的视频。
 
-不过，她指出，安华未必有意分裂巫统，而可能是希望将对政府持最强烈批评立场的人士排除在内阁之外。
+台湾一名德士司机疑遭女乘客骚扰的视频，以超过1543万次观看排名第二；马来西亚一名女子在行驶中的车辆突然跳车，视频观看量超过1379万。中国一名女童近距离投喂狮子时被隔栏抓腿的画面，也吸引超过1015万人次观看。
 
-莎查表示，安华与扎希之间的互信已受损，两人的关系可能进一步疏远，但现阶段维持现状或许是较为妥当的做法。
+本地内容方面，七旬云吞面摊主杨松坤受伤后拄着拐杖重新开档的视频，以接近146万的观看人次，成为TikTok本地新闻视频中表现最好的一支。
 
-她也将当前局势与前首相依斯迈沙比里执政时期相提并论。当时，巫统内部曾出现“法庭派“与”布城派“之争。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F17%2Fcover_image_1.png%3Fitok%3DfQFYBJzA&q=75"></div><p align="center"><em>惊险！中国七旬翁被货车拖行 三邮政职员狂追鸣笛救命</em></p>
 
-她认为，尽管巫统目前仍保持稳定，但扎希在党内的地位可能逐渐受到冲击。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F28%2Fcopy_of_w.e.f_24_oct_2024_yt_template_8.jpg%3Fitok%3Dxc9ZjHfO&q=75"></div><p align="center"><em>疑遭女乘客骚扰 台湾德士司机吁正视从业安全</em></p>
 
-標籤：马国国阵退出团结政府、巫统 umno、Ahmad Zahid、安华、分歧
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F02%2Fcopy_of_unname.jpg%3Fitok%3DjSeVtnRD&q=75"></div><p align="center"><em>称因司机注视感到不安 马国女子危险跳车</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F20%2Fwhatsapp_image_2026-08-20_at_6.48.02_pm.jpeg%3Fitok%3D4z1vPEcW&q=75"></div><p align="center"><em>摸女童头被甩倒背部骨折 阿叔拄拐杖开档</em></p>
+
+Facebook十大视频中，观看量最高的是日本“撞人族”事件，多名网民分享在日本街头被陌生人故意撞击的经历，相关视频吸引超过457万人次观看。
+
+一名男子涉嫌多次恶作剧拨打警方热线报假案，并向警车投掷鸡蛋，他被带回现场时全程遮脸回避媒体镜头。视频以超过420万的观看量排名第二。
+
+七旬云吞面摊主疑因摸女童头部遭甩倒、背部骨折后，仍拄着拐杖重新开档的画面，也引起高度关注，累积超过382万人次观看。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F04%2Fdd26ce6b-3ed8-40de-940b-71023aa69ecd.jpg%3Fitok%3Da0xwKl20&q=75"></div><p align="center"><em>中国驻日本使馆提醒在日中国公民防范“撞人族”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F31%2Fimg_3115.jpg%3Fitok%3DkddQ-aO5&q=75"></div><p align="center"><em>涉破坏警车及恶作剧拨打警方热线 28岁被告被押回现场</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F21%2Fcustomer-bring-children-to-uncle.jpg%3Fitok%3DA9AnN-JP&q=75"></div><p align="center"><em>阿伯摸女童头被推倒 顾客特地带孩子过来为阿伯打气</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F30%2F2026-05-30_17h49_40.png%3Fitok%3DHtt6LKY1&q=75"></div><p align="center"><em>受困老挝洞穴再四人获救 两人仍失踪</em></p>
+
+Instagram年度视频之冠是一起发生在菲律宾的事件。一名男孩参加角色扮演活动时，父母误以为刷墙用的乳胶漆容易清洗，为他全身上色，事后才发现难以清洗。这段令人啼笑皆非的画面吸引超过179万观看人次。
+
+排名第二的则是《8视界新闻网》独家报道的黄奕良与鸡饭嫂争执事件，观看量超过112万。
+
+印度一名男子进行宗教仪式，把大量牛奶倒入恒河，却刻意避开前来接奶儿童的画面，也引发讨论，观看量超过108万。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F18%2Funname_88.jpg%3Fitok%3DnY_4bDqR&q=75"></div><p align="center"><em>父母用乳胶漆涂身 菲男孩角色扮演后洗不掉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F09%2Fwhatsapp-image-2026-05-09-at-18.04.44.jpeg%3Fitok%3DBfNnNQyb&q=75"></div><p align="center"><em>【独家】黄奕良和鸡饭嫂争执视频网上疯传 双方回应揭争执因女助手而起</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F11%2Fwhatsapp_image_2026-05-11_at_11.02.14_am.jpeg%3Fitok%3D_bDvgrAQ&q=75"></div><p align="center"><em>前艺人黄奕良循环路小贩中心遭殴打 施暴男子疑为鸡饭嫂丈夫</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F25%2Fimage_20260125164431_24_2.png%3Fitok%3DXNFnbncZ&q=75"></div><p align="center"><em>印度男子恒河倒奶祭祀 不让贫困女孩取奶惹争议</em></p>
+
+相较其他平台，YouTube年度热门视频明显以天灾和灾难现场为主。
+
+观看量最高的是尼泊尔严重洪灾。灾情造成数百人死亡、超过2400人失联，当中不少人据信是前往当地朝圣的旅客。相关解说视频吸引超过57万次观看。
+
+排名第二的视频则是一名中国登山客疑似用无人机拍下尼泊尔与西藏边境冰川崩塌的瞬间，观看量超过46万。
+
+西藏吉隆口岸发生泥石流时，一名民警在洪流逼近前仍留在现场指挥群众撤离的画面，也进入YouTube年度十大。
+
+本地观众熟悉的黄奕良与鸡饭嫂争执，同样在YouTube表现突出，以近25万次观看排名第三。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F29%2F2026-08-27t020249z_1_lynxmpem7q03x_rtroptp_4_nepal-floods.jpg%3Fitok%3DdjkXUj8G&q=75"></div><p align="center"><em>【一文看懂】洪灾夺数百人命逾2400人失联 他们为何前往当地？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2F2808police.jpg%3Fitok%3D415hoxyl&q=75"></div><p align="center"><em>洪流来袭仍坚守岗位 民警疏散群众后失联</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2Fwhatsapp_image_2026-08-28_at_1.11.55_pm.jpeg%3Fitok%3D33vCg1c1&q=75"></div><p align="center"><em>提前一天完成行程离开 本地一家六口避过洪灾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_153311.png%3Fitok%3Du_rpUvF1&q=75"></div><p align="center"><em>尼泊尔洪灾再有541名失踪者宣告死亡 灾难死亡人数增至4568人</em></p>
+
+不同平台虽然各有偏好，但也有一些新闻跨越平台。其中，黄奕良与鸡饭嫂争执，以及摸女童头引起家长不满而被推倒的杨松坤拄拐杖开档的报道，都同时进入Facebook、Instagram、TikTok和YouTube年度十大。
+
+从千万级TikTok视频，到Facebook上的社会事件，再到Instagram令人意外的瞬间，以及YouTube上牵动人心的灾难故事，2026年大家停下来观看、留言和转发的内容各不相同。
+
+今年《8视界新闻网》的哪一支短视频，让你印象最深刻？
+
+更多内容，请浏览 《2026年度十大新闻》专页 。
+
+標籤：2026年十大新闻、2026 Top Ten News
 
 
 ---
@@ -1259,28 +1285,6 @@ Erliyana面对一项向警员提供虚假陈述的控状。
 俄罗斯总统普京致电古巴总统迪亚斯卡内尔，表达了对古巴人民的支持。克里姆林宫发表声明说，普京在通话中表明，俄方认为美国对一个拥有主权且独立的联合国会员国采取军事行动，违反了国际法的基本原则和准则，并向古巴政府及人民表达坚定声援。较早前，克里姆林宫表示，美国总统特朗普在对古巴发动空袭前，没有事先通知普京。克里姆林宫此前已公开谴责美国空袭古巴，并警告有关行动可能损害美俄关系。俄罗斯一直敦促美国通过谈判解决同古巴的分歧，同时也希望同特朗普维持良好关系。
 
 標籤：美国对古巴动武、US Strikes On Cuba、俄罗斯、古巴、普京、迪亚斯卡内尔
-
-
----
-### 法国税务部门遭网络攻击 数千万房产持有者数据被窃
-
-*2026-12-30 07:18｜8world*
-
-摘要：法国税务部门房产登记系统23日晚遭网络攻击，数千万房产持有者数据被窃。
-
-网络安全网站指黑客声称窃取8100万条房产登记记录，含3500万个个人账户登录信息及约350万家公司等资料。
-
-法国经济部28日披露事件，已关闭房产登记网站访问权限，并提醒受影响者防范诈骗。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F20260713_cyberattack.jpg%3Fitok%3DZrBO73Dx&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-法国税务部门遭到网络攻击，涉及数千万房产持有者的数据被窃取。网络安全监测网站FrenchBreaches根据一份技术文件指出，黑客声称窃取了8100万条房产登记记录，其中包括3500万个个人账户的登录信息，以及近350万家公司和其他法人实体的相关信息。负责管理法国税务部门的法国经济部前天（28日）曾披露，房产登记系统在上星期三（23日）晚间发生数据失窃事件，但未说明受影响的人数。法国经济部表示，已在事发后隔天关闭了房产登记网站的访问权限，并表示，被窃取的数据疑似包含房产及持有者的相关信息。当局提醒可能受影响的人士提高警惕，防范不法分子利用这些个人资料进行诈骗。
-
-標籤：法国、France、cyberattack、网络攻击、税务
 
 
 ---
@@ -2400,6 +2404,8 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
+
 （综合讯） 香港艺人周柏豪向来以爱妻顾家的形象为人熟知。不过，昨天（29日），多张疑似他与一名女网民的聊天截图在社媒流传，相关话题随即登上热搜。
 
 据港媒报道，一名女网民发表长文，并附上聊天截图、语音记录、转账凭证及照片，声称曾与周柏豪有过亲密关系。
@@ -2420,6 +2426,48 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 
 ---
+### 许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费
+
+*2026-12-30 10:21｜vibes by 8world*
+
+摘要：午言媒体（NoonTalk Media）创办人许振荣公开住了20年的排屋，屋内走极简风，客厅几乎没有沙发和家具，因平时较少使用。
+
+许振荣表示，朋友来访多半围坐餐桌聊天，卧室则分为工作与休息区，方便他每晚在家直播。
+
+许振荣约3年前花费2万至3万新元安装40多块太阳能板，现已无需缴付电费，预计再过几年可回本。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_dasmondkoh.jpg%3Fitok%3DxOnaMSh7&q=75"></div><p align="center"><em>（图：视频画面）</em></p>
+
+本地娱乐影视制作公司午言媒体（NoonTalk Media）创办人许振荣近日公开住了20年的排屋，宽敞的客厅竟然没有沙发，极简的居家布置令人意外。他也透露，自己约3年前花费2万至3万新元安装太阳能板，如今已无需缴付电费。
+
+54岁“超级红星”许振荣形容，自己的房子其实不算特别大，只是因为摆设少而显得空旷。他笑言，客人到访时最常问的问题就是：“为什么没有沙发？”
+
+从视频画面中可见，宽敞的客厅仅摆放一张单人扶手椅、一盆植物及两个天使摆饰，其余空间几乎空无一物。
+
+许振荣透露，朋友到家中作客时，通常都会围坐在餐桌旁聊天，因此客厅鲜少使用，也就没有添置太多家具。
+
+餐厅对面则设有一个露天采光空间，铺有草坪，让自然光透进屋内。
+
+许振荣也公开卧室，划分为工作及休息两个区域，中间以装有磨砂玻璃滑动门板的隔间分隔。
+
+他解释，每晚都会在家里进行直播，所以把工作休息空间分开。
+
+除了分享居家布置，许振荣也透露，自己自从安装太阳能板后，便无需再缴付电费。
+
+自认环保意识较强的他，约3年前在了解太阳能发电的好处后，决定为住家安装太阳能板。起初，他以为这是一项庞大的工程，因此有所顾虑，没想到实际安装过程比想象中简单。
+
+许振荣透露，过去每月电费约为500至600新元，如今花费2万至3万新元安装了40多块太阳能板，为住家日夜供电，不仅省下每月的电费，预计再过几年就能回本。
+
+標籤：许振荣、Dasmond Koh
+
+
+---
 ### 丈夫疏于看顾致3岁儿子溺毙，网红揭婚姻现况
 
 *2026-12-30 08:45｜vibes by 8world*
@@ -2435,6 +2483,8 @@ Emilie本月诞下第3胎女儿，面对“以新生儿取代Trigg”的质疑�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
 
 美国网红Emilie Kiser 2025年痛失3岁儿子Trigg，近日罕见剖白丧子之痛及婚姻危机，坦言事发后一度对丈夫Brady Kiser愤怒至极，甚至不知道自己能否原谅对方。
 
@@ -2482,6 +2532,48 @@ Emilie本月迎来第3胎，诞下一名女儿，却有网民指责她试图以�
 
 
 ---
+### 杨采妮罕晒新加坡豪宅内景，9岁双胞胎儿子近况曝光
+
+*2026-12-30 10:49｜vibes by 8world*
+
+摘要：杨采妮2013年与邱韶智结婚后定居新加坡，近年以家庭为重。圣诞节她罕见晒出一家人布置圣诞树的照片，并送上节日祝福。
+
+照片中可见杨采妮住家走简约宽敞风格，客厅连接私人花园；她与丈夫2017年迎来的一对双胞胎儿子如今已9岁，难得同框互动。
+
+杨采妮重视陪伴式育儿，常带孩子到新加坡动物园及雨林探险园探索，也强调父母无须追求完美。今年6月则传出她低调加盟喜鹊娱乐。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_charlieyeung.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+
+（综合讯）52岁“玉女掌门人”杨采妮2013年与新加坡籍丈夫邱韶智结婚后移居本地，育有一对双胞胎儿子。近年逐渐淡出演艺圈的她，将生活重心放在家庭，日前适逢圣诞节，难得在社媒分享一家人布置圣诞树的温馨画面，不仅曝光新加坡豪宅的内部装潢，9岁双胞胎儿子的近况也成为焦点。
+
+照片中，杨采妮留着一头及肩短发，身穿印有腊肠狗图案的长袖上衣，站在圣诞树旁露出甜美笑容。年过半百的她保养得宜，肌肤白皙紧致，依旧散发优雅气质。
+
+她也不忘送上佳节祝福：“愿圣诞的星光为您带来喜悦，也愿新的一年充满希望与美好。佳节愉快！”
+
+杨采妮的住家装潢简约大气，屋内铺设大理石地板，搭配浅灰色沙发、别具设计感的吊灯及展示柜，柜上摆放着家庭照片与艺术品。
+
+大片落地玻璃门连接绿意盎然的私人花园，室内采光充足，加上挑高设计，即使摆放了一棵大型圣诞树，客厅依旧显得十分宽敞。
+
+杨采妮与丈夫于2017年迎来一对双胞胎儿子，如今孩子已9岁。向来注重保护孩子隐私的她，这次难得分享父子互动的画面。
+
+照片中，两个儿子分别与爸爸一起将红色星星装饰挂在圣诞树顶，也趴在地板上与家中爱犬玩耍，流露一家人的温馨日常。
+
+杨采妮过去曾报读儿童心理学课程，育儿方面相当重视陪伴及尊重孩子的自主性。她平时经常带着孩子到新加坡动物园及雨林探险园游玩，让他们自由探索、选择自己喜欢的事物。
+
+她也认为，父母不必事事追求100分，无需成为完美父母。
+
+近年鲜少在荧幕前亮相的杨采妮，今年6月传出低调加盟喜鹊娱乐，成为萧敬腾、贾静雯及林熙蕾等艺人的同门。
+
+標籤：杨采妮、Charlie Yeung
+
+
+---
 ### 昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家
 
 *2026-12-30 09:16｜vibes by 8world*
@@ -2498,6 +2590,10 @@ Emilie本月迎来第3胎，诞下一名女儿，却有网民指责她试图以�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_elvahsiao.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+
 （综合讯） 台湾歌手萧亚轩近年饱受病痛困扰，复出计划一再延宕，日前更传出与弟弟萧圣谚事业分家。
 
 台媒爆料，萧亚轩因投资失利、开销庞大，加上对历任男友出手大方，几乎花光母亲留下的3亿多台币（从1180万新元起）遗产，经济状况一度陷入危机，所幸有弟弟及时伸出援手。
@@ -2508,7 +2604,7 @@ Emilie本月迎来第3胎，诞下一名女儿，却有网民指责她试图以�
 
 报道也引述知情人士透露，萧亚轩位于台北市信义区的新家，疑因资金不足而迟迟未能装修，至今仍是毛坯屋，即使已购入高档家具，也只能暂时收起来。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao_2.jpg%3Fitok%3DPLZGWrqW&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_elvahsiao_2.jpg?w=1200&ssl=1&quality=75"></div>
 
 据报道，萧亚轩的母亲生前经营电子零组件及半导体相关业务，累积了不少财富。由于深知女儿不擅长理财，也希望她能专心发展演艺事业，因此将一手创办的公司交由儿子萧圣谚经营，希望姐弟俩互相扶持。
 
@@ -2544,15 +2640,17 @@ Sticky Fingers从咖啡馆延伸至甜点酒吧，推出创意圣代与甜点鸡
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_nomad-singapore-cover.jpg%3Fitok%3DSPMbIRs4&q=75"></div><p align="center"><em>（图：NoMad Singapore）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ls_nomad-singapore-cover.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：NoMad Singapore）</em></p>
 
 在纽约风情的牛排馆品尝融入南洋风味的料理，伴着古巴音乐喝一杯斑兰Martini，或是尝尝撒上黑胡椒、淋上橄榄油的冰淇淋圣代……乌节路新开幕的酒店NoMad，为爱尝鲜的都市人带来不少新食趣。
 
 Hilton集团旗下、源自纽约的奢华酒店品牌NoMad首度进驻亚太区，本月初在本地正式开业。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_nomad-hilton-singapore.jpg%3Fitok%3DR0t1fUS3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ls_nomad-hilton-singapore.jpg?w=1200&ssl=1&quality=75"></div>
 
 由本地建筑事务所WOHA操刀设计的NoMad Singapore，拥有绿意盎然的建筑外墙，一道跨越14层楼的瀑布倾泻而下，为乌节路街景增添一抹自然风情。
 
@@ -2560,13 +2658,13 @@ Hilton集团旗下、源自纽约的奢华酒店品牌NoMad首度进驻亚太区
 
 即使没有入住酒店，这家新酒店也值得美食爱好者探索。4个个性鲜明的餐饮空间，将纽约的都市格调、古巴的热情奔放与新加坡人熟悉的饮食风味巧妙串联。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_nomad-singapore-lu-bar.jpg%3Fitok%3DAV35s0Vx&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ls_nomad-singapore-lu-bar.jpg?w=1200&ssl=1&quality=75"></div>
 
 Lù Bar（图：NoMad Singapore）
 
 餐饮菜单由曾任职纽约名店Eleven Madison Park的NoMad全球餐饮总监Josh Harnden，联手曾跟随法国名厨Joël Robuchon逾10年的酒店餐饮总监Lorenz Hoja打造。鸡尾酒则由曾获James Beard Award肯定的调酒专家Leo Robitschek策划。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_nomad-hilton-ingapore-nomad-grill.jpg%3Fitok%3DDoqIwrh_&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ls_nomad-hilton-ingapore-nomad-grill.jpg?w=1200&ssl=1&quality=75"></div>
 
 NoMad Grill（图：NoMad Singapore）
 
@@ -2576,13 +2674,13 @@ NoMad Grill（图：NoMad Singapore）
 
 不过，菜单并不局限于传统美式风味。炸田鸡腿（$41）以豆豉、白胡椒和咖喱叶调味，带来熟悉的南洋气息。海鲜料理则有搭配芥末的生切鰤鱼Yellowtail Crudo（$33）、佐以腌渍酸汁和指橙的竹蛏（$31），以及烤缅因龙虾（$145）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_nomad-singapore-nomad-grill.jpg%3Fitok%3DgCWIl_fP&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ls_nomad-singapore-nomad-grill.jpg?w=1200&ssl=1&quality=75"></div>
 
 适合2至4人分享的烤乳猪（价格未定），以及NoMad经典招牌黑松露鸡（半只$70/整只$120），也是菜单上的重头戏。
 
 甜点不妨留一点胃口给火焰阿拉斯加（Baked Alaska，价格未定），这道经典冰淇淋蛋糕将在桌边点火，为一顿丰盛晚餐添上几分戏剧感。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_nomad-singapore-tropicana-club.jpg%3Fitok%3DBVl8xgY7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ls_nomad-singapore-tropicana-club.jpg?w=1200&ssl=1&quality=75"></div>
 
 Tropicana Club（图：NoMad Singapore）
 
@@ -2594,7 +2692,7 @@ Tropicana Club（图：NoMad Singapore）
 
 这里不只是喝酒的地方，还有现场音乐相伴。从傍晚的三重奏演出，到歌手登台，再到DJ接棒，伴随Salsa、Mambo等古巴音乐节奏，夜色越深，气氛越热烈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_nomad-tropicana-club.jpg%3Fitok%3DUUh-jSHU&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ls_nomad-tropicana-club.jpg?w=1200&ssl=1&quality=75"></div>
 
 酒单有Daiquiri（$28）、El Presidente（$28）等古巴经典鸡尾酒，也有融入本地、哈瓦那和纽约元素的创意调酒，如Pandan Vesper（$28）、Santo Pepino（$28）和The Grill Dirty Martini（$28）。不喝酒的朋友，也有无酒精及低酒精鸡尾酒可选。
 
@@ -2602,7 +2700,7 @@ Tropicana Club（图：NoMad Singapore）
 
 从哈瓦那到新加坡，舌尖上的旅行颇有意思。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_nomad-sticky-fingers.jpg%3Fitok%3D80R5qsER&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ls_nomad-sticky-fingers.jpg?w=1200&ssl=1&quality=75"></div>
 
 Sticky Fingers（图：NoMad Singapore）
 
@@ -2616,7 +2714,7 @@ Sticky Fingers（图：NoMad Singapore）
 
 到了傍晚，甜点的创意让人微醺。Pandan, Coconut Negroni（甜筒$13/杯装$15）融入血橙、甜味苦艾酒及金巴利糖浆；Banoffee Martini（$18）则以焦糖香蕉、冰沙与Espresso Martini泡沫叠出层次，仿佛一杯可以喝的香蕉太妃甜点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_lu-bar.jpg%3Fitok%3DOHWlmxGU&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ls_lu-bar.jpg?w=1200&ssl=1&quality=75"></div>
 
 Lù Bar（图：NoMad Singapore）
 
@@ -2634,166 +2732,6 @@ NoMad Singapore 地址：230 Orchard Road, Singapore 238854 电话：6991 0000 �
 
 
 ---
-### 牛车水71年老字号“二姑糖水”将结业
-
-*2026-12-29 10:42｜vibes by 8world*
-
-又一家老字号即将走入历史！位于牛车水大厦、拥有71年历史的“二姑糖水”，昨天（28日）于社媒公布，将于2027年1月20日结束营业，为逾半世纪的经营岁月画上句点。“二姑糖水”发文宣布结业消息，字里行间流露不舍，并感谢顾客多年来的支持与陪伴。从熟悉的街坊面孔，到一家大小几代人的光顾，每一份支持、每一次问候，以及每一碗甜品背后的回忆，对摊主而言都弥足珍贵。“二姑糖水”目前由65岁的第二代摊主李锦发与太太共同经营。摊位最早由李锦发的干妈于1955年在牛车水夜市以路边摊起家，因街坊邻居都称呼她为“二姑”，摊位便以此命名，并于1983年迁入牛车水大厦。据李锦发透露，他近年来健康状况每况愈下，不仅心脏功能衰弱，膝盖和双脚也使不上力，没有办法长时间工作，因此决定结束营业，好好休养。谈及手艺传承，李锦发表示，两个女儿各有事业与家庭，自己对继承衣钵并无执念，也无意出售招牌。随着结业日临近，“二姑糖水”邀请顾客在正式道别前，再来坐坐、吃一碗糖水，为这段甜蜜岁月留下美好回忆。“天下无不散之筵席，虽然这段旅程即将结束，但我们希望留下的，是满满的温暖与美好回忆。”摊主最后感性写道：“因为有您，这一路才如此甜蜜。”
-
-摘要：拥有71年历史的牛车水大厦老字号“二姑糖水”宣布，将于2027年1月20日结束营业，正式为多年经营画下句点。
-
-“二姑糖水”1955年由李锦发干妈在牛车水夜市创立，1983年迁入牛车水大厦，现由65岁的第二代摊主李锦发与太太经营。
-
-李锦发因心脏、膝盖和双脚健康转差，难以长时间工作，决定休养；女儿们无意接手，他也不会出售招牌。
-
-摊主感谢街坊与顾客多年支持，并邀请大家在结业前再来吃一碗糖水，为老字号留下最后回忆。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_food_ergutangshui_chinatown.jpg%3Fitok%3Da5Hm_Ybj&q=75"></div>
-
-（图：Bill Chen/Google）
-
-位于牛车水大厦、拥有71年历史的“二姑糖水”，昨天（28日）于社媒公布，将于2027年1月20日结束营业，为逾半世纪的经营岁月画上句点。
-
-“二姑糖水”发文宣布结业消息，字里行间流露不舍，并感谢顾客多年来的支持与陪伴。从熟悉的街坊面孔，到一家大小几代人的光顾，每一份支持、每一次问候，以及每一碗甜品背后的回忆，对摊主而言都弥足珍贵。
-
-“二姑糖水”目前由65岁的第二代摊主李锦发与太太共同经营。摊位最早由李锦发的干妈于1955年在牛车水夜市以路边摊起家，因街坊邻居都称呼她为“二姑”，摊位便以此命名，并于1983年迁入牛车水大厦。
-
-据李锦发透露，他近年来健康状况每况愈下，不仅心脏功能衰弱，膝盖和双脚也使不上力，没有办法长时间工作，因此决定结束营业，好好休养。
-
-谈及手艺传承，李锦发表示，两个女儿各有事业与家庭，自己对继承衣钵并无执念，也无意出售招牌。
-
-随着结业日临近，“二姑糖水”邀请顾客在正式道别前，再来坐坐、吃一碗糖水，为这段甜蜜岁月留下美好回忆。
-
-“天下无不散之筵席，虽然这段旅程即将结束，但我们希望留下的，是满满的温暖与美好回忆。”摊主最后感性写道：“因为有您，这一路才如此甜蜜。”
-
-標籤：二姑糖水
-
-
----
-### 一碗虾面交织的用心与坚持！29岁年轻人独掌摊位，曾想放弃却获食客暖心打气
-
-*2026-12-28 09:28｜潘雪忆*
-
-摘要：29岁Eric Chee开设天天虾面约半年，凭多年餐饮经验创业；摊名源自女友对他的昵称“天天”，他也因喜爱槟城虾面而投入钻研。
-
-Eric现阶段一人打理摊位，从早忙到深夜，初期开档投入约3万元，单日销量最高约75碗，淡时仅10碗，所幸已慢慢累积回头客。
-
-为更贴近大众口味，Eric花约1个月调整食谱，把汤底改为不辣版本，辣度让顾客自行添加；汤头从前一晚开始熬煮，讲究虾头、猪骨等食材火候与层次。
-
-天天虾面主打槟城虾面和排骨虾面，Eric盼未来把生意扩展至3个摊位，再尝试经营鱼汤等其他美食。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261225_ls_tian_tian_hae_mee_01.jpg%3Fitok%3Dcwi-Lqwy&q=75"></div><p align="center"><em>（摄影：潘雪忆）</em></p>
-
-“我也曾有过放弃的念头，但不少顾客吃过后，特地回来为我打气：‘小弟，很好吃，要加油！刚开始不容易的！’这些温暖的鼓励让我继续坚持下去。”
-
-开业约半年的天天虾面（Tian Tian Hae Mee）29岁摊主Eric Chee（徐天赐）和vibes分享创业的心路历程和对美食背后的钻研与讲究。
-
-Eric的厨艺启蒙自妈妈。小时候看着妈妈下厨，让他对烹饪产生好奇和兴趣，也开始尝试自己动手煮食。
-
-他约21岁踏入餐饮业，从中餐、西餐到融合料理都有涉猎，逐渐累积厨艺和经营方面的经验，也成为如今为自己打拼的底气。
-
-“我当过厨师、品牌经理、服务生等，有不同岗位的经验。过去都是在帮别人发展生意，我就想，为什么不趁自己还年轻，打造一番属于自己的事业？”
-
-选择卖虾面，除了源于个人喜好，也有几分因缘际会。
-
-现址之前是个炒福建虾面摊，随着他相识的年长摊主退休后，Eric也有经营虾类美食的想法。本身就爱吃槟城虾面的他，决定自行钻研食谱，将心头好变成自己的创业起点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261225_ls_tian_tian_hae_mee_02.jpg%3Fitok%3DA3zXB2IB&q=75"></div>
-
-有趣的是，摊位名字还藏着一段甜蜜小插曲！由于Eric名字中有个“天”字，女友平时昵称他为“天天”。有一次，女友喊了一声“天天，过来！”，让他灵机一动，为摊位取了“天天虾面”这个亲切又好记的名字。
-
-Eric每天早上8:30am就抵达摊位，到晚上10pm，甚至半夜才收工。他从备料、熬汤、煮面到招呼食客等，大小事务皆一手包办。
-
-“目前餐饮业的行情不太好，所以我打算暂时一个人做，减轻经营上的负担，等生意好转、客源稳定后，再考虑聘请帮手。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261225_ls_tian_tian_hae_mee_03.jpg%3Fitok%3Dkc19rIE9&q=75"></div>
-
-Eric当初投入约3万元开档，至今单日最高销量约75碗，生意最淡时却曾只卖出10碗。比起长时间工作带来的身体疲累，更让他感到挫败的，是付出的努力未必能换来相应的回报。
-
-“做小贩生意最大的挑战就是客源不足，没有客人就赚不到钱，一整天下来，心里也不好受。” 所幸，开档半年来，摊位也慢慢收获不少回头客，为他的创业之路增添几分暖意。
-
-“看到顾客喜欢我煮的虾面，还特地带朋友一起来吃，甚至有些顾客吃饱了，再回来打包。自己用心做的食物能够得到肯定，就是我创业以来最大的满足感。”
-
-天天虾面售卖槟城虾面（干/汤，$6/$8/$10）、槟城排骨虾面（$7/$9）、槟城排骨面（$7/$9），加料另计。
-
-Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为特色，他却在辣度上做出调整，希望让这道自己钟爱的美食更贴近不同食客的口味。
-
-开档前，他花了约1个月研发食谱，每隔几天便煮上一锅虾面汤，让自己的家人和女友的家人试吃，再根据大家的意见反复调整。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261225_ls_tian_tian_hae_mee_04.jpg%3Fitok%3DhDRo46pO&q=75"></div>
-
-“最初研发的汤头比较辣，后来希望无论大人还是小孩都能享用，所以将汤底调整为不辣的版本。喜欢吃辣的顾客，可以另外加入辣椒，提升汤头的风味。”
-
-这样的做法不仅让食客能自行选择辣度，也让虾头、猪骨及其他食材熬煮出的鲜甜与咸香更为突出。
-
-而虾面的灵魂汤底，也看出Eric对食物的用心与认真。他每天收工前便得花约2至3小时熬煮猪大骨，隔天早上再将虾头、虾米及江鱼仔等食材炒香，加入汤底继续熬煮。
-
-其中，炒虾头尤其讲究火候，既要充分释放香气，又得避免炒焦而影响汤头的滋味。细节繁复费时。
-
-记者更推荐干捞版本，尤其是虾米辣椒酱，咸鲜香浓却不呛辣，再添一抹猪油香气，让均匀裹上酱汁的面条格外惹味。酥脆的猪油渣和炸葱头更是点睛之笔。
-
-鲜虾肉质紧实弹牙，嫩滑的肉片、鱼饼，还有空心菜和豆芽的清脆则恰好平衡了拌酱的油润，整碗虾面料足味浓，却不显厚重。
-
-搭配的虾汤入口鲜甜，交织着虾头的鲜味、猪骨的醇香，以及虾米和江鱼仔带出的咸鲜。再拌入少许调料和虾米辣椒酱，添了几分辛香，滋味更富层次。
-
-未来，Eric也有自己的憧憬和规划，他希望有朝一日能将虾面发展至3个摊位，之后再尝试经营鱼汤等其他美食。
-
-地址：6 Jalan Bukit Merah, ABC Brickworks Market & Food Centre, #01-100 Singapore 150006 营业时间：10.30am-8pm（不定时于星期日休息，建议光顾前先查询最新营业时间）
-
-標籤：美食哪里找、Food-navigator、新加坡美食在这里、小贩、小贩美食、hawker、hawker food、虾面、排骨虾面、prawn noodles
-
-
----
-### 许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费
-
-*2026-12-30 10:21｜vibes by 8world*
-
-摘要：午言媒体（NoonTalk Media）创办人许振荣公开住了20年的排屋，屋内走极简风，客厅几乎没有沙发和家具，因平时较少使用。
-
-许振荣表示，朋友来访多半围坐餐桌聊天，卧室则分为工作与休息区，方便他每晚在家直播。
-
-许振荣约3年前花费2万至3万新元安装40多块太阳能板，现已无需缴付电费，预计再过几年可回本。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_dasmondkoh.jpg%3Fitok%3DxOnaMSh7&q=75"></div><p align="center"><em>（图：视频画面）</em></p>
-
-本地娱乐影视制作公司午言媒体（NoonTalk Media）创办人许振荣近日公开住了20年的排屋，宽敞的客厅竟然没有沙发，极简的居家布置令人意外。他也透露，自己约3年前花费2万至3万新元安装太阳能板，如今已无需缴付电费。
-
-54岁“超级红星”许振荣形容，自己的房子其实不算特别大，只是因为摆设少而显得空旷。他笑言，客人到访时最常问的问题就是：“为什么没有沙发？”
-
-从视频画面中可见，宽敞的客厅仅摆放一张单人扶手椅、一盆植物及两个天使摆饰，其余空间几乎空无一物。
-
-许振荣透露，朋友到家中作客时，通常都会围坐在餐桌旁聊天，因此客厅鲜少使用，也就没有添置太多家具。
-
-餐厅对面则设有一个露天采光空间，铺有草坪，让自然光透进屋内。
-
-许振荣也公开卧室，划分为工作及休息两个区域，中间以装有磨砂玻璃滑动门板的隔间分隔。
-
-他解释，每晚都会在家里进行直播，所以把工作休息空间分开。
-
-除了分享居家布置，许振荣也透露，自己自从安装太阳能板后，便无需再缴付电费。
-
-自认环保意识较强的他，约3年前在了解太阳能发电的好处后，决定为住家安装太阳能板。起初，他以为这是一项庞大的工程，因此有所顾虑，没想到实际安装过程比想象中简单。
-
-许振荣透露，过去每月电费约为500至600新元，如今花费2万至3万新元安装了40多块太阳能板，为住家日夜供电，不仅省下每月的电费，预计再过几年就能回本。
-
-標籤：许振荣、Dasmond Koh
-
-
----
 ### 76岁邵音音罹患血癌，交代子女自己离世后无需祭拜
 
 *2026-12-30 09:45｜vibes by 8world*
@@ -2807,6 +2745,8 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_siuyamyam.jpg%3Fitok%3DarecCSxa&q=75"></div>
 
@@ -2846,6 +2786,8 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_sco.jpg%3Fitok%3DbnOF6Cv1&q=75"></div>
 
 位于新加坡大会堂（Singapore Conference Hall）的新加坡华乐团音乐厅将于2026年12月31日起暂时关闭，以进行翻新工程，预计于2031年重新开放。
@@ -2883,6 +2825,8 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -2952,9 +2896,11 @@ Nenek Recipe的印尼炸鸡（Ayam Penyet）非常受欢迎。外酥内嫩的炸
 
 女网民自曝与周柏豪有亲密关系，称曾在新加坡见面，经纪公司发声明否认
 
-丈夫疏于看顾致3岁儿子溺毙，网红揭婚姻现况
+许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费
 
-昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div>
+
+丈夫疏于看顾致3岁儿子溺毙，网红揭婚姻现况
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_jk-zone_two-japanese-celebrity-couples-welcome-new-babies_0.jpeg%3Fitok%3DCZKDCyRz&q=75"></div>
 
@@ -2972,38 +2918,6 @@ Nenek Recipe的印尼炸鸡（Ayam Penyet）非常受欢迎。外酥内嫩的炸
 
 
 ---
-### 难与AI浪潮抗衡，中国资深男星难忍片酬暴跌，情愿转行当外送员
-
-*2026-12-29 20:34｜vibes by 8world*
-
-摘要：中国影视圈遇冷，加上AI技术冲击，王大卫透露演员片酬持续下滑，因拒绝日薪600人民币的工作，转到上海当外送员。
-
-王大卫目前每天工作约10小时，月入7000至8000人民币；他表示比起演戏收入不稳、缺乏保障，现在生活更踏实。
-
-王大卫说，演员收入须扣除交通、妆发和抽成，实际到手不高；其片酬也从短剧时期日薪2000人民币，降至AI剧日薪600至800人民币。
-
-消息传开后引发热议，网民一派认为无需过度同情，另一派则指出演员并非天天有工开，空档期压力不小。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261227_ent_e-news_veteran-actor-turns-delivery-man.png%3Fitok%3DnGUXzJYx&q=75"></div>
-
-这名外送员，你相信他原是一名资深演员吗？（图：互联网）
-
-（综合讯）中国影视圈近年面临寒冬，如今再加上 AI技术崛起 ，演员工作机会受到冲击。资深男星王大卫近日透露，演出片酬不断下滑，因为拒绝日薪600人民币（约116新元）的邀约，最终决定转行到上海当外送员，每天工作约10小时，月入7000至8000人民币（约1351至1544新元），坦言比起当演员，现在反而觉得生活更加踏实。
-
-毕业于中国中央戏剧学院的王大卫透露，演员虽然以日薪计算，但工作并不稳定，也没有底薪和保险保障，扣除交通、妆发费用及经纪公司抽成后，实际收入可能只有5000至6000人民币（约965至1158新元）。
-
-他也表示，自己的片酬曾从短剧时期每天2000人民币（约会386新元），跌至如今AI剧中拥有大量台词的角色，每天仅能获得600至800人民币（约116至154新元），让他直言这个价格实在无法接受。
-
-消息曝光后引起网民热议，有人认为王大卫的日薪已高于不少普通上班族，相比收入更低的群众演员，其处境未必值得同情；但也有人认为，演员并非天天有戏拍，收入还得扣除各种开销及面对工作空档期，实际生活压力不容小觑。
-
-標籤：中国娱乐圈、中国演艺圈、艺人失业、AI短剧、王大卫、Wang Da Wei
-
-
----
 ### 本地原创新年歌曲《回家过年》 零AI温情旋律唱出游子归心
 
 *2026-12-28 23:00｜高明*
@@ -3017,6 +2931,8 @@ Nenek Recipe的印尼炸鸡（Ayam Penyet）非常受欢迎。外酥内嫩的炸
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3080,6 +2996,8 @@ Tory Burch 2027羊年系列融入羊剪绒、红色服饰与包款，并推出�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_sandra-ng.jpg%3Fitok%3D59ysoF82&q=75"></div><p align="center"><em>（图：Tory Burch）</em></p>
@@ -3128,6 +3046,8 @@ Tory Burch 2027羊年系列融入羊剪绒、红色服饰与包款，并推出�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261228_ls_onitsuka-tiger-cover.jpg%3Fitok%3DsH-EArYG&q=75"></div><p align="center"><em>（图：Onitsuka Tiger）</em></p>
@@ -3164,6 +3084,40 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 
 
 ---
+### 难与AI浪潮抗衡，中国资深男星难忍片酬暴跌，情愿转行当外送员
+
+*2026-12-29 20:34｜vibes by 8world*
+
+摘要：中国影视圈遇冷，加上AI技术冲击，王大卫透露演员片酬持续下滑，因拒绝日薪600人民币的工作，转到上海当外送员。
+
+王大卫目前每天工作约10小时，月入7000至8000人民币；他表示比起演戏收入不稳、缺乏保障，现在生活更踏实。
+
+王大卫说，演员收入须扣除交通、妆发和抽成，实际到手不高；其片酬也从短剧时期日薪2000人民币，降至AI剧日薪600至800人民币。
+
+消息传开后引发热议，网民一派认为无需过度同情，另一派则指出演员并非天天有工开，空档期压力不小。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261227_ent_e-news_veteran-actor-turns-delivery-man.png%3Fitok%3DnGUXzJYx&q=75"></div>
+
+这名外送员，你相信他原是一名资深演员吗？（图：互联网）
+
+（综合讯）中国影视圈近年面临寒冬，如今再加上 AI技术崛起 ，演员工作机会受到冲击。资深男星王大卫近日透露，演出片酬不断下滑，因为拒绝日薪600人民币（约116新元）的邀约，最终决定转行到上海当外送员，每天工作约10小时，月入7000至8000人民币（约1351至1544新元），坦言比起当演员，现在反而觉得生活更加踏实。
+
+毕业于中国中央戏剧学院的王大卫透露，演员虽然以日薪计算，但工作并不稳定，也没有底薪和保险保障，扣除交通、妆发费用及经纪公司抽成后，实际收入可能只有5000至6000人民币（约965至1158新元）。
+
+他也表示，自己的片酬曾从短剧时期每天2000人民币（约会386新元），跌至如今AI剧中拥有大量台词的角色，每天仅能获得600至800人民币（约116至154新元），让他直言这个价格实在无法接受。
+
+消息曝光后引起网民热议，有人认为王大卫的日薪已高于不少普通上班族，相比收入更低的群众演员，其处境未必值得同情；但也有人认为，演员并非天天有戏拍，收入还得扣除各种开销及面对工作空档期，实际生活压力不容小觑。
+
+標籤：中国娱乐圈、中国演艺圈、艺人失业、AI短剧、王大卫、Wang Da Wei
+
+
+---
 ### 郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！
 
 *2026-12-29 18:22｜林家豪*
@@ -3177,6 +3131,8 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
@@ -3236,6 +3192,8 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_ai-dramas-empty-hengdian-as-80-percent-of-actors-face-job-loss.jpeg%3Fitok%3D1T-sYJEz&q=75"></div><p align="center"><em>横店昔日的热闹已不复存。（图：互联网）</em></p>
 
 （综合讯）中国影视行业近年持续低迷，电影市场、电视剧制作量双双下滑，昔日被视为演员造梦地的横店影视城，如今也传出剧组大幅减少进驻，甚至出现无戏可拍的情况。业内人士更担忧，未来可能有近八成演员失去工作机会。
@@ -3267,6 +3225,8 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
@@ -3309,6 +3269,8 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3386,6 +3348,8 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_music_mariah-carey-christmas_song-wins-copyright-lawsuit.jpeg%3Fitok%3DwafvEhQU&q=75"></div>
 
 （综合讯）每逢圣诞节，Mariah Carey的经典歌曲“All I Want For Christmas Is You”几乎无处不在。这首发行超过30年的圣诞神曲，不仅让她稳坐“圣诞女王”宝座，近日更传来胜诉消息。
@@ -3413,6 +3377,8 @@ Tamago-En于2019年本地创立，首店设在NEX，高峰期曾开到13家分�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_tamago-en-cover.jpg%3Fitok%3DUDnHp3Qo&q=75"></div><p align="center"><em>（图：Tamago-En）</em></p>
 
@@ -3443,6 +3409,8 @@ Tamago-En此次结业与商场即将展开的翻新工程有关，但发言人�
 *2026-12-29 11:10｜vibes by 8world*
 
 材料：糯米/300g清水/200ml麻油/1汤匙食用油/3汤匙红葱头（切片）/70g蒜末/35g虾米（泡软）/40g香菇（泡软切丁）/3朵腊肠（切丁）/1条鸡肉（切小丁）/300g白糖/1茶匙胡椒粉/1茶匙五香粉/半茶匙生抽/2茶匙*盐/半茶匙甜酱油/半茶匙芹菜适量（切碎）/适量腐竹皮/适量炸粉浆：糯米粉/40g粘米粉/25g泡打粉/半茶匙清水/100ml将糯米粉、粘米粉和泡打粉放入碗中，慢慢加入清水，搅拌至没有粉粒，形成均匀、略带流动性的粉浆。做法：1. 糯米洗净，用清水浸泡约3小时，沥干水分。2. 加入清水和麻油，放入电饭锅煮熟。煮好后轻轻翻松，让糯米饭稍微散热备用。3. 锅中加入食用油，先放入红葱片和蒜末，以小火炒至香气释放。加入虾米、香菇丁和腊肠丁，继续翻炒，让虾米的鲜香、香菇的菌香和腊肠的油脂香充分融合。最后加入鸡肉丁，炒至表面变色、基本熟透。4. 加入白糖、胡椒粉、五香粉、生抽、盐和甜酱油，充分翻炒，让所有调味料均匀包裹食材。加入芹菜碎，快速拌匀即可。5. 将炒好的馅料倒入糯米饭中，用饭勺轻轻翻拌，让糯米均匀吸收香菇、虾米、腊肠和鸡肉的香味。拌匀后放凉备用。6. 腐竹皮剪成适合的大小，放在干净的工作台上。如果使用干腐竹皮，可稍微喷湿或用湿布轻轻覆盖，使它变得柔软，方便包裹。7. 取适量糯米馅放在腐竹皮上，整理成长条形，将两侧向内折，再慢慢卷起，收口处压紧。8. 锅中倒入适量食用油，加热至170°C。将糯米卷均匀裹上一层薄薄粉浆，轻轻放入油锅。保持中小火，炸至外皮呈现金黄色、表面酥脆即可捞起。放在沥油架上沥干多余油分，即成。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_food_crispy-glutinous-rice-rolls-recipe.jpeg%3Fitok%3DqiTZkoNs&q=75"></div>
 
@@ -3476,6 +3444,8 @@ Tamago-En此次结业与商场即将展开的翻新工程有关，但发言人�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_thesoundsfromculturalrelics_01.jpeg%3Fitok%3DNMlTI74O&q=75"></div><p align="center"><em>（图：香港天籁敦煌乐团）</em></p>
 
 千年文物也能“发声”！香港天籁敦煌乐团将于2027年1月9日登陆新加坡滨海艺术中心的新电信水滨剧院，呈献博物馆系列《来自文物的声音》音乐会，通过音乐与影像，带领观众探索中华文化瑰宝，感受跨越千年的艺术魅力。
@@ -3505,6 +3475,8 @@ Tamago-En此次结业与商场即将展开的翻新工程有关，但发言人�
 ### 新年要旺！慧戒师傅分析2027羊年运程
 
 *2026-12-14 15:23｜vibes by 8world*
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F01%2F06%2Flogo_huimaster_2_0.png%3Fitok%3DhiD6NrqL&q=75"></div>
 
@@ -3722,6 +3694,8 @@ Tamago-En此次结业与商场即将展开的翻新工程有关，但发言人�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming1a.jpg%3Fitok%3Dt9M7ZWFM&q=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming2.jpg%3Fitok%3DdN-v8j02&q=75"></div><p align="center"><em>杨明目前在演艺工作与餐饮事业之间两边奔波。（图：李宛纹）</em></p>
@@ -3783,6 +3757,8 @@ Sunway Puteri Hills主打户外体验，可看海边灯饰、扭蛋屋，集齐3
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox03.jpg%3Fitok%3DNeGeNRwS&q=75"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
 
@@ -3864,9 +3840,11 @@ RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可
 
 女网民自曝与周柏豪有亲密关系，称曾在新加坡见面，经纪公司发声明否认
 
-丈夫疏于看顾致3岁儿子溺毙，网红揭婚姻现况
+许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费
 
-昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div>
+
+丈夫疏于看顾致3岁儿子溺毙，网红揭婚姻现况
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -3897,6 +3875,8 @@ RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
@@ -3937,3 +3917,65 @@ RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5
 艾薇也大赞邱锋泽是个十分支持旗下艺人的老板，不仅给予艺人支持，也愿意认真聆听大家的想法和需求。
 
 標籤：艾薇、Ivy Lee
+
+
+---
+### 13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己
+
+*2026-12-09 12:15｜陈秋如*
+
+摘要：本地cosplayer Akairi拥有超过15年经验，这次以亲手制作的初音未来造型受访。她因喜爱角色背后的音乐与创作文化，持续投入cosplay。
+
+Akairi 13岁开始接触cosplay，初期曾担心被路人嘲笑、偷拍，家人也有顾虑；但随着经验累积，她逐渐建立自信，也获得家人理解与支持。
+
+Akairi曾向民众俱乐部的阿姨学习缝纫，挑战自制服装与道具，并乐在其中。她也指出网购普及后，更多人更容易入门cosplay。
+
+Akairi鼓励想尝试的人“Just do it”，可先从喜欢的角色和基础装扮开始，重点是勇敢跨出第一步，享受兴趣带来的快乐。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_dasmondkoh.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_01.jpg%3Fitok%3DsDsk4NF0&q=75"></div>
+
+Cosplay – 角色扮演，是动漫或游戏迷将对角色的热爱化为现实的一种方式。他们的出现总引来好奇的眼光：试想在平日沉闷的环境中，突然出现一位跨次元、从2D世界走入3D世界的角色，是不是相当惊喜呢？而在这兴趣背后，是一群默默为爱发电的人。即将于本周亮相Game On, Dreamers!（G.O.D）的本地cosplayer Akairi向vibes分享，自己如何从cosplay找到自信。
+
+顶着一头重约1.2kg的绿色双马尾假发，穿上亲手缝制的兔子服装，拥有超过15年cosplay经验的Akairi，为这次访问化身为自己最喜欢的角色初音未来（Hatsune Miku）。
+
+初音未来是Crypton以Yamaha的VOCALOID语音合成引擎为基础，所开发的虚拟歌手。她能代替真人歌手演唱，协助音乐人在创作时将自行编写的旋律和歌词转化为歌声。苍绿色的双马尾是她最具辨识度的标志。
+
+Akairi喜欢初音未来，不仅因为她的音乐，更因为世界各地有无数音乐人和画家为她创作歌曲、画作及服装。这份来自不同创作者的热爱深深打动了Akairi。
+
+Akairi从13岁开始接触日本动漫，她在好友的介绍和陪伴下踏入cosplay的世界，第一次扮演的是日本动漫《家庭教师 HITMAN REBORN!》中的一名男性角色。为了还原角色复杂的棕色发型，她用上了大量定型喷雾和发胶。虽然觉得过程十分有趣，但第一次装扮成动漫角色出门时，她的心情却难免忐忑。
+
+Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网，引来他人的议论。另外，家人起初对她的兴趣也有所顾虑，认为年纪尚轻的她应该将更多心思放在学业上。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_02.jpg%3Fitok%3DPFdNtvWm&q=75"></div>
+
+不过随着cosplay经验的累积，她逐渐学会不过于在意别人的看法，“我又没有做什么错事或者违法的事情……如果他们想讲，就让他们讲吧”。家人的态度也随着时间推移逐渐改变。她透露之前飞往沙特阿拉伯参加比赛，自己为了准备比赛道具把家里弄得乱七八糟，但家人也愿意包容，以自己的方式默默支持她追求兴趣。
+
+对Akairi而言，cosplay不仅是穿上喜欢的角色服装，更是一个发挥创意、挑战自己的过程。她回忆起到民众俱乐部向年长的阿姨们学习缝纫的过程，原本教她制作裙子、裤子和普通衬衫的阿姨们，在看到她想制作的动漫角色服装时，也不禁对那些特别的设计感到新奇。
+
+她曾亲手制作一件缀满大型花朵的蓬蓬裙，其中约一半的花朵都是她用纸张或布料制作的。由于裙子的底部采用铁丝搭建结构，加上服装造型特别，她甚至需要两个人协助才能穿上。尽管制作过程充满挑战，她却乐在其中。
+
+拥有超过15年cosplay经验的Akairi，也见证了这个兴趣圈子的变化。她指出以前电商仍未普及，许多cosplayer需要自己制作服装，或请裁缝代劳，再自行修改钮扣、领子等细节。但如今无论是假发、服装还是道具，都能轻易在网上买到，让更多有兴趣的人能够踏入这个世界。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_03.jpg%3Fitok%3DwDIZb7Ze&q=75"></div>
+
+在动漫展上，她经常看到其他cosplayer用心装扮自己喜欢的角色，并与志同道合的人交流，分享对动漫、游戏和角色的喜爱。对于越来越多人加入这个行列，她乐见其成。
+
+对于那些想尝试Cosplay，却因为害羞或缺乏自信而迟迟不敢行动的人，Akairi给出的建议很简单：Just do it。
+
+她认为最重要的是勇敢踏出第一步，接下来的事情便会慢慢变得自然。初学者不必一开始就挑战复杂的服装制作，可以先选一个自己喜欢的角色，购买假发和服装，再逐步尝试。当真正穿上喜欢的角色服装时，或许就能体会到其中的乐趣。
+
+从担心被人嘲笑，到如今能够穿着亲手制作的服装出国参赛，Akairi在这些年为cosplay种下一颗颗名为“热爱”的种子，已绽放成绚丽的花朵，让她收获了勇敢做自己的底气。
+
+或许兴趣本该如此：不为迎合他人的眼光，只为忠于自己内心。
+
+日期： 12月11日至13日（Fri-Sun） 时间： 10am – 10pm 地点： 滨海湾金沙会展中心B2 Hall D, E, F 票价： 日间票（10am – 5pm）$35起、夜间票（6pm – 10pm）$20起、全天票$53起、3日通行证$150 官网： www.gameondreamers.com
+
+標籤：Game On、Dreamers!、G.O.D、Akairi

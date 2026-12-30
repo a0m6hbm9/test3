@@ -22,18 +22,6 @@
 
 
 ---
-### 除夕金光大道一帶禁飛無人機
-
-*2026-12-30 08:44｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd3a7b8f9e5cd2182b596e71981a44f15.jpg&q=75"></div>
-
-(澳門電台消息) 除夕倒數活動期間，路氹金光大道一帶禁飛無人機。
-
-民航局發出通告，基於安全考慮及確保跨年倒數活動順利舉行，明日 (31日) 傍晚 6時至元旦 (1月 1日) 清晨 6時，巴黎人酒店無人機表演區域中心點 800米半徑範圍內禁止無人機飛行，執行緊急救援、警務行動的警務單位無人機，以及獲民航局許可為活動表演及拍攝的無人機除外。 (曾雪菲 雷翠雲)
-
-
----
 ### 梁文昌視察除夕活動安保與口岸部署
 
 *2026-12-30 10:00｜澳廣視 TDM（澳門廣播電視）*
@@ -58,7 +46,7 @@
 
 *2026-12-30 09:59｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F07497f7fa087ef8c317c9776fc27c7ac.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/07497f7fa087ef8c317c9776fc27c7ac.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 本台時事節目《澳門講場》探討職技培訓和生涯規劃。出席的工聯職業培訓及就業輔導委員會主任梁孫旭表示，本澳勞動市場人力資源需求逐漸趨向專業化、技術化、科技化和跨領域，失業主要集中在經驗不足的青年，以及對科技、資訊科技、人工智能不適應的中高齡人士。他希望政府未來加強培訓，並持續在本澳大型企業、公共事業單位、大學等發掘更多崗位給予本地人。
 
@@ -72,11 +60,11 @@
 
 *2026-12-30 10:35｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F619861821bc91393796eb82983913186.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/619861821bc91393796eb82983913186.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F85f5494fe26d065c2f5275b31dd05409.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/85f5494fe26d065c2f5275b31dd05409.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F062b240a09876ab578df638ae8a4befa.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/062b240a09876ab578df638ae8a4befa.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 運輸工務司司長譚偉文在《新安全》雜誌澳門專刊發表題為“以基礎建設韌性守護祖國掌上明珠”的署名文章，指出澳門運輸工務範疇堅定不移貫徹總體國家安全觀，以人民安全為宗旨、以經濟安全為基礎，把總體國家安全觀落實到城市建設的全過程，從保障民生安全及促進經濟發展 2個維度推進基礎設施韌性建設，實現高質量發展和高水平安全雙向賦能、協同並進。
 
@@ -95,6 +83,22 @@
 (澳門電台消息) 有三盞燈小販區的檔主在《澳門講場》反映，每晚都有人於攤檔附近便溺，搞到臭氣熏天，造成衛生問題，希望政府關注。特派員去現場睇過......
 
 請點擊連結收看：
+
+
+---
+### 幼兒首次入學下週三起登記
+
+*2026-12-30 11:15｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1a237b3c7ac2b971f34ec5c48c2e3976.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dd50fa1edc8dda89027718d771d9392a.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 2027/2028學年幼兒首次入學中央登記於明年 (2027年) 1月 6日至 15日接受登記，各校入學面談安排於明年 3月 1日至 30日，明年 4月 7日起正取生名單公布，各校候補生名單則於 4月 10日公布。
+
+教育及青年發展局非高等教育廳代廳長余漢生預計，新學年約 3,400人適齡入讀幼兒教育一年級，有 63所學校招生，家長可為子女報讀最多 6所本澳學校，以及 1所橫琴澳人子弟學校，可透過“一戶通”或教青局網頁辦理。另外，上學年 9成幼兒獲錄取為正取生。
+
+教青局小學及幼兒教育處處長賈詩燕提到，新學年適齡入學幼兒與本學年 (2026/2027學年)相若，少子化影響下，部分學校出現合併、轉型，令新學年參與招生學校減少 2所。當局將持續與各校保持緊密溝通，因應每間學校實際收生狀況適當調整班級規模，以及因校制訂多元措施，密切跟進各校運作情況。 (李惠珊 雷翠雲)
 
 
 ---
@@ -202,6 +206,18 @@
 
 
 ---
+### 除夕金光大道一帶禁飛無人機
+
+*2026-12-30 08:44｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d3a7b8f9e5cd2182b596e71981a44f15.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 除夕倒數活動期間，路氹金光大道一帶禁飛無人機。
+
+民航局發出通告，基於安全考慮及確保跨年倒數活動順利舉行，明日 (31日) 傍晚 6時至元旦 (1月 1日) 清晨 6時，巴黎人酒店無人機表演區域中心點 800米半徑範圍內禁止無人機飛行，執行緊急救援、警務行動的警務單位無人機，以及獲民航局許可為活動表演及拍攝的無人機除外。 (曾雪菲 雷翠雲)
+
+
+---
 ### 安理會商討古巴局勢 中俄譴責美襲古巴
 
 *2026-12-30 08:11｜澳廣視 TDM（澳門廣播電視）*
@@ -288,15 +304,15 @@
 
 *2026-12-30 06:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3f69e47a1349ba831d584c0a51974d31.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3f69e47a1349ba831d584c0a51974d31.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb275d8a6f7175757bfe59b60927b18ce.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b275d8a6f7175757bfe59b60927b18ce.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc23f749b41b619768fefd536ca046f5f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c23f749b41b619768fefd536ca046f5f.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb2e0b3751c8e390950076c99ce788f29.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b2e0b3751c8e390950076c99ce788f29.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1e9f9fb401b3121d577a81e8e956640a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1e9f9fb401b3121d577a81e8e956640a.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 警察總局局長梁文昌率領治安警察局局長伍素萍等，視察西灣湖廣場、官也街、金光大道等除夕倒數活動場地，以及橫琴口岸澳門口岸區，了解安保、交通、人潮疏導和通關分流安排。
 
@@ -352,7 +368,7 @@
 
 *2026-12-29 23:44｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F88797c8931188fbb791ee42b08145808.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/88797c8931188fbb791ee42b08145808.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 俄羅斯克里姆林宮表示，俄羅斯總統普京同古巴國家主席迪亞斯卡內爾通話，表達對古巴政府和人民的堅定支持，指出美國對古巴採取武力行動，違反國際法基本原則和準則。
 
@@ -410,11 +426,11 @@
 
 *2026-12-29 22:48｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff07f0f74ae8334f3e166c1a4364ec00d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f07f0f74ae8334f3e166c1a4364ec00d.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F716e7d04effc6ab1360afe7cb55ad7ef.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/716e7d04effc6ab1360afe7cb55ad7ef.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9bb5665ad53e47aa00c3725745d78e01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9bb5665ad53e47aa00c3725745d78e01.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 衛生局表示，“健康加油站”明年 (2027年)將增設中醫諮詢，由下月 (1月) 5日起安排“澳門中醫藥健康宣傳大使”提供專業的健康諮詢，普及中醫養生、治病防病等健康理念，引導居民科學認識及規範使用中醫藥，增強居民的預防保健意識，進一步把中醫藥健康理念送進社區。
 
@@ -1545,13 +1561,3 @@ NBA常規賽，波士頓塞爾特人主場贏克里夫蘭騎士 134:120，獲得
 孔教會理事長、教業中學校長賀誠受訪表示，期望透過研討會發揮澳門在國際中文教育交流中的平台作用，讓澳門成為交流和研究的支點。他稱，與會者經研討後形成共識，成立華文教育合作研究中心，搭建交流平台，先以國家發展戰略主導華文教育研究，並將研究成果應用到學校，與各地區和國家的華文教育優勢互補，形成以澳門為支點的華語教育中心。
 
 另外，《教育的根脈生長》新書首發，總結教業中學 26年的辦學與實踐經驗，為學校深化愛國主義教育提供參考。(林梓宏 李芬艷)
-
-
----
-### 人才培養考證激勵計劃接受申請
-
-*2026-12-29 12:29｜澳廣視 TDM（澳門廣播電視）*
-
-“人才培養考證激勵計劃”即日起至明年3月31日接受申請。
-
-合資格申請人為今年1月1日至12月31日考獲證照的澳門居民，獎勵目錄包括外語能力測試、行業導向認證考試、“現代金融人才專業認證”及“資訊技術人才專業認證”。今年“人才培養考證激勵計劃”的總獎勵名額增至1,210名，其中“現代金融人才專業認證獎勵計劃”最高獎勵金額提升至1萬澳門元，“資訊技術人才專業認證獎勵計劃”的最高獎勵金額則提升至6千澳門元。

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T02:58:57+00:00</updated>
+  <updated>2026-12-30T03:05:57+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -43,22 +43,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw3dd82971jgo</id>
     <title>Google says cutting-edge AI code stolen in Christmas hack</title>
-    <updated>2026-12-30T02:58:57+00:00</updated>
+    <updated>2026-12-30T03:05:57+00:00</updated>
     <content type="html"><![CDATA[<p>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo"/>
     <summary>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.</summary>
-    <published>2026-12-30T02:58:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o</id>
-    <title>Snow and ice warnings for parts of UK as colder weather set to arrive</title>
-    <updated>2026-12-29T16:09:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o"/>
-    <summary>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.</summary>
-    <published>2026-12-29T16:09:29+00:00</published>
+    <published>2026-12-30T03:05:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo</id>
@@ -69,6 +59,16 @@
     <link href="https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo"/>
     <summary>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.</summary>
     <published>2026-12-29T23:45:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o</id>
+    <title>Why the world's seemingly unshakeable powers may be more fragile than they look</title>
+    <updated>2026-12-25T00:02:53+00:00</updated>
+    <content type="html"><![CDATA[<p>Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o"/>
+    <summary>Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.</summary>
+    <published>2026-12-25T00:02:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1dd4z990keo</id>
@@ -89,6 +89,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cry88nx8y7nqo"/>
     <summary>BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.</summary>
     <published>2026-12-30T01:20:21+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o</id>
+    <title>Snow and ice warnings for parts of UK as colder weather set to arrive</title>
+    <updated>2026-12-29T16:09:29+00:00</updated>
+    <content type="html"><![CDATA[<p>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o"/>
+    <summary>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.</summary>
+    <published>2026-12-29T16:09:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o</id>
@@ -299,16 +309,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cv8ee76r02g9o"/>
     <summary>Claire Harvey's family say they are "heartbroken" following her death on Christmas Day.</summary>
     <published>2026-12-29T16:19:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmx22epywlv9o</id>
-    <title>Appeal for women sexually assaulted in Canary Wharf</title>
-    <updated>2026-12-29T12:49:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmx22epywlv9o"/>
-    <summary>Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.</summary>
-    <published>2026-12-29T12:49:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm8e00xw37lno</id>

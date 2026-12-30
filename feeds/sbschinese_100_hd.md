@@ -10,7 +10,7 @@
 
 Published 30 December 2026 1:30 pm
 
-Updated Just now, 1:59 pm
+Updated 2 min ago, 2:14 pm
 
 根據澳洲貿易救濟委員會 (Australian Trade Remedies Commission, ATRC) 公布調查結果，相關中國鋼網以低於正常價格出口澳洲，對本地生產同類產品企業造成實質損害，包括令本地產品價格受壓、市場佔有率下降及企業利潤減少。
 
@@ -1723,38 +1723,6 @@ Published 1 September 2026 12:36 pm
 📅 日期： 2026年9月5日（星期六） ⏰時間 ：上午10點半至下午2點半 📍 地點： 天恩華人長老會 GracePoint Chinese Presbyterian Church 🏠 地址： 36–40 James Street, Lidcombe, NSW 🚆 交通： 從 Lidcombe 火車站（Railway Street 出口）步行約 10 分鐘即可到達
 
 無論是一家大小、三五知己，還是初次到訪的新朋友，都歡迎一同參與這場充滿歡樂與溫暖的社區盛會！天恩繽紛同樂日見！
-
-
----
-### 澳洲各地加强节日期间道路安全执法 遏制危险驾驶行为
-
-*2026-12-26 08:18*
-
-新州道路事务部长卡特利表示，警方正在圣诞新年假期期间出动大批警力，以遏制危险驾驶行为。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fdrive.jpg&q=75"></div><p align="center"><em>drink driving NSW</em></p>
-
-Source: Pixabay
-
-Published 26 December 2026 8:18 am
-
-随着强降雨、山洪暴发及巨浪持续影响沿海地区，新南威尔士州紧急服务部门SES呼吁度假游客、露营人士及沿海社区居民保持警惕。
-
-预计恶劣天气将在节礼日期间向南移动，影响伊拉瓦拉（Illawarra）及新州南海岸地区。
-
-新州警方呼吁驾驶人士减速慢行，并根据实际路况调整驾驶方式。
-
-仅在过去一周，新州已有12人在道路交通事故中丧生。
-
-此前，一名女子因涉嫌酒后驾驶在圣诞节当天被吊扣驾照。据称，她在路边呼气酒精检测中的酒精含量超过法定上限的三倍。
-
-维州警方表示，随着警方在节日期间加强巡逻，这名女子在靠近新州边境的沃东加（Wodonga）被警方拦下接受检查。
-
-目前，她的驾照已被暂停使用，车辆也将被扣押28天。
-
-除维州外，澳大利亚其他地区也在开展类似的道路安全专项执法行动。新州道路事务部长卡特利（Yasmin Catley）表示，警方正在圣诞新年假期期间出动大批警力，以遏制危险驾驶行为：
-
-“今年，我们允许大家迟到。我们宁愿你们迟到，也希望你们能够平安抵达目的地，与家人和朋友一起享受这个夏天。”
 
 
 ---

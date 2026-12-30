@@ -1,8 +1,36 @@
+### 平价超市鸡蛋冷冻鸡肉优惠价 延至明年2月底
+
+*2026-12-30 11:08｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b69a5f7a05b1c6315a4294542bea03a01b2c89f96d897c5d7fe6e452fc6481e2?w=1200&ssl=1&quality=75"></div><p align="center"><em>平价超市将指定品牌鸡蛋和冷冻鸡肉（图中购物篮内）的低价优惠延长至明年2月底，两款商品的售价均为2021年以来最低。 （平价集团提供）</em></p>
+
+平价超市 延长鸡蛋和冷冻鸡肉的优惠价至2027年2月28日，公众在 农历新年 期间仍可以4元9角5分购买30粒鸡蛋，以及以2元5角购买一公斤冷冻鸡肉。
+
+平价集团（FairPrice Group）星期三（12月30日）发文告说，这两款商品的售价为2021年以来最低，分别比原价低23%和58%，两款商品合计可省下5元。
+
+集团自今年10月推出这项降价措施以来，已为消费者节省约250万元。措施原定于星期四（31日）结束，如今延长两个月，适用于全岛超过100家平价超市。
+
+参与促销的鸡蛋品牌为达顺（Dasoon）及广和（Khwan Hup），冷冻鸡肉则为Seara品牌。每名顾客最多可购买两盘鸡蛋和两包冷冻鸡肉。优惠不适用于平价精品超市（FairPrice Finest）、平价霸级超市（FairPrice Xtra）和网上商店。
+
+文告指出，本地食品通胀率今年11月微升至2.4%。过去五年，本地鸡蛋价格波动较大，2022年4月，各大超市每盘30粒装鸡蛋的售价一度涨至约7元5角。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4639f1c773782ed69de726ca395a68cc139837befacecb60ff1c6641ff44496f?w=1200&ssl=1&quality=75"></div><p align="center"><em>平价延长每周购物折扣至明年底 CHAS蓝橙卡6%折扣持续至2月底</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a2db03d4fc4a47536ecc0c3c4a95bb7287440a5ec87f04d555962d1944e78117?w=1200&ssl=1&quality=75"></div><p align="center"><em>平价超市消费满25元 持CHAS蓝橙卡每周可免费领全麦面包</em></p>
+
+平价集团总裁韦朴（Vipul Chawla）说：“我们希望通过延长鸡蛋和冷冻鸡肉的低价优惠，让各家各户在接下来的佳节期间，无须担心这两款商品涨价，也能继续节省开支。”
+
+平价集团日前也宣布， 将每周购物折扣计划延续至2027年底 。其中，社保援助计划（CHAS）蓝卡和橙卡持卡人每周指定日享有的6%加码折扣，将延长至2027年2月26日，之后恢复为3%，直至年底。
+
+標籤：平价集团、平价超市、鸡蛋、鸡肉、优惠、消费者
+
+
+---
 ### 擦碰施工围栏 巴士后车门爆裂
 
 *2026-12-30 10:40｜黄俊贤*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5e433c84b33bba61ab6d93c6ef052a1db3eaeabbaa2e57d673bcb50be3d3480a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5e433c84b33bba61ab6d93c6ef052a1db3eaeabbaa2e57d673bcb50be3d3480a?w=1200&ssl=1&quality=75"></div>
 
 因擦碰到施工围栏，一辆SMRT巴士后车门爆裂。 （取自“只有亿点胖”小红书）
 
@@ -24,7 +52,7 @@
 
 *2026-12-30 10:13｜姚可嘉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F23759d18f26d6693ff95f4712f8c6906d1c8b66de960661536271d8a78086202%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>这起事件发生在2026年8月15日下午约4时37分，地点在马林百列乐斯广场（Roxy Square）购物中心的一家咖啡店。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/23759d18f26d6693ff95f4712f8c6906d1c8b66de960661536271d8a78086202?w=1200&ssl=1&quality=75"></div><p align="center"><em>这起事件发生在2026年8月15日下午约4时37分，地点在马林百列乐斯广场（Roxy Square）购物中心的一家咖啡店。 （档案照片）</em></p>
 
 涉嫌在咖啡店推倒本地老字号“美樱云吞面”老摊主，40岁男子被控上法庭。由于公开被告身份可能导致他的孩子身份曝光，法官批准辩方律师申请，发出禁止披露令，禁止媒体报道被告身份。
 
@@ -36,9 +64,9 @@
 
 控方在庭上援引《儿童与青少年法令》，申请禁止披露令（gag order），但仅要求禁止披露被告孩子的身份。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F794ecc01d0e3c0da4b93dcc7ab188d5f1b155042db612490cccc3fa4e0a86ec4&q=75"></div><p align="center"><em>云吞面老摊主摸女童头遭推倒致骨折 40岁男子周三被控蓄意伤人</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/794ecc01d0e3c0da4b93dcc7ab188d5f1b155042db612490cccc3fa4e0a86ec4?w=1200&ssl=1&quality=75"></div><p align="center"><em>云吞面老摊主摸女童头遭推倒致骨折 40岁男子周三被控蓄意伤人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19f6d3848938b1f81ab7f4db0dea673b95b5c1f79e6fb203cca02be3f1c0ee78&q=75"></div><p align="center"><em>被推倒背部骨折后复工 老摊主坦言不敢再摸小孩头</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/19f6d3848938b1f81ab7f4db0dea673b95b5c1f79e6fb203cca02be3f1c0ee78?w=1200&ssl=1&quality=75"></div><p align="center"><em>被推倒背部骨折后复工 老摊主坦言不敢再摸小孩头</em></p>
 
 不过，被告的代表律师指出，这起案件备受媒体关注，被告的女儿也受到影响，一旦媒体报道被告的身份，孩子的身份也可能曝光，因此申请扩大禁止披露令的范围。
 
@@ -62,7 +90,7 @@
 
 *2026-12-30 09:22｜郑智浩*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e694c976e288aebd0579df00f3f900d6c16d6205e1890a99ac3c03450c3cee3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>《联合早报》梳理各项消费券、积分和扣税措施的适用条件及截止日期，方便读者掌握哪些福利即将到期、哪些仍可留待明年使用。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0e694c976e288aebd0579df00f3f900d6c16d6205e1890a99ac3c03450c3cee3?w=1200&ssl=1&quality=75"></div><p align="center"><em>《联合早报》梳理各项消费券、积分和扣税措施的适用条件及截止日期，方便读者掌握哪些福利即将到期、哪些仍可留待明年使用。 （档案照片）</em></p>
 
 2027年即将到来，你手中的消费券都用完了吗？想要减轻明年的个人所得税负担，又有哪些事项须赶在年底前办妥？
 
@@ -78,7 +106,7 @@
 
 2026年1月，每户新加坡公民家庭获发300元社理会 邻里购物券 。这批购物券将在年底到期。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F30409c0fd6bf3aba0dcc7a2185f7705ce407762c55ef12c79aea2447b11fd866&q=75"></div><p align="center"><em>公民和永久居民为自己或符合条件的亲人现金填补特别户头或退休户头，或符合规定的保健储蓄户头，可享所得税减免。（档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/30409c0fd6bf3aba0dcc7a2185f7705ce407762c55ef12c79aea2447b11fd866?w=1200&ssl=1&quality=75"></div><p align="center"><em>公民和永久居民为自己或符合条件的亲人现金填补特别户头或退休户头，或符合规定的保健储蓄户头，可享所得税减免。（档案照片）</em></p>
 
 新加坡公民和永久居民以现金填补自己或符合条件的亲人的 公积金 特别户头（55岁以下）或退休户头（年满55岁），或符合规定的保健储蓄户头，可享有个人所得税减免。
 
@@ -100,7 +128,7 @@
 
 2026年6月，每户公民家庭获发另一笔500元社理会邻里购物券，有效期至2027年底，与2026年1月发放的300元购物券不同。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F28c45032405ac9684ad0b946e4281635144027cf300da4c2d3bf2b939f5dcbdc&q=75"></div><p align="center"><em>公众可使用气候优惠券购买12类符合条件的节能和省水产品，包括冰箱、冷气机、洗衣机等。（档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/28c45032405ac9684ad0b946e4281635144027cf300da4c2d3bf2b939f5dcbdc?w=1200&ssl=1&quality=75"></div><p align="center"><em>公众可使用气候优惠券购买12类符合条件的节能和省水产品，包括冰箱、冷气机、洗衣机等。（档案照片）</em></p>
 
 居住在组屋的公民和永久居民家庭，分别在2024年4月和2025年4月获发300元和100元气候优惠券。计划2025年4月也扩大至居住在私人住宅的公民家庭，让这些家庭同样可领取400元气候优惠券。
 
@@ -399,44 +427,6 @@
 粗略估算，柔佛河大桥至德光岛北岸的直线距离大约14公里。尸体相信在海里漂移了超过14公里之后，才在我国海域被人发现。
 
 標籤：民生民声、殡葬业
-
-
----
-### 骗两名前海军同袍逾百万元 男子设假投资局判监33月
-
-*2026-12-29 21:15｜黄诗雨*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe1dc08f2ee346a2e036b149267ec3029628df9bb6d15701b7207faede2d45c6b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>被告叶伟鸿因在四年内以虚假投资协议骗取两名海军前同袍超过100万元，最终被判以33个月监禁。 （新明日报）</em></p>
-
-四年内以超过200份虚假投资协议骗取两名海军前同事逾百万元，54岁男子被判坐牢33个月。
-
-被告叶伟鸿（译音）共面对六项欺诈控罪，他星期二（12月29日）在国家法院承认其中两项，余项交由法官下判时纳入考量。
-
-案情显示，被告与两名受害人早年在 新加坡海军 部队服役时相识。
-
-2014年，被告与第一名受害人通过脸书重新取得联系，自称在美股市场交易获利颇丰，并询问对方是否有兴趣加入投资。
-
-2015年初，受害人投入5000元试水，收到被告转回的6280元，因此放下戒心。2016年6月，被告再次游说受害人投资。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd795ffefed8690a4d979e1b113bf12bdf347cf871d35385c375cbd9bd802fbb6&q=75"></div><p align="center"><em>还赌债支付娱乐开销 健身房前董事失信公司兼骗顾客投资近56万元</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F6acaed06137cdc6cd2126a08e73577446cbda04b0970c0a03cbd12af552363f1&q=75"></div><p align="center"><em>冒用逾35客户身份 车商骗289万元挥霍</em></p>
-
-之后，仅在2017年一年内，被告便通过电邮与受害人达成81份虚假协议。
-
-被告在这些协议中承诺，在规定期限内给予受害人1万5000%至3万2000%的巨额回报，诱使对方转账共29万5900元。
-
-除了2017年的转账外，受害人也在2016年6月7日至2019年2月5日期间，根据类似电邮协议陆续向被告转账23万6300元。
-
-被告以相同手法欺骗第二名受害人，通过虚假电邮协议诱使对方陆续转账共39万9000元。
-
-2016年1月7日至6月9日期间，这名受害人又根据相似协议向被告转账共18万8500元。
-
-被告事后仅退还这名受害人部分本金，即18万1900元。
-
-控方指出，这些“投资”从未产生收益。尽管被告已向两名受害人分别赔偿11万8500元和29万1900元，但他四年间反复作案、涉案金额庞大，且以金融术语和虚假小额回酬精心设局，严重背弃前海军同袍的信任，因此控方促请法官判以24个月监禁。
-
-標籤：投资、法庭新闻、欺诈
 
 
 ---
@@ -1076,23 +1066,23 @@ Lord Abbett & Co.投资组合经理兼全球利率业务主管特劳布（Leah T
 
 *2026-12-30 10:48｜罗美琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F392b8244147cf60c14be8d6688ff5b89b097ffd2a8b15c1b3ac4c28bfb991c76%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>路透社引述知情人士的话报道，美国石油学会（American Petroleum Institute）数据显示，美国的原油库存上星期增加了850万桶，而市场也正等待美国能源信息署星期三发布的每周库存报告。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F392b8244147cf60c14be8d6688ff5b89b097ffd2a8b15c1b3ac4c28bfb991c76%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>路透社引述知情人士的话报道，美国石油学会（American Petroleum Institute）数据显示，美国的原油库存上星期增加850万桶，市场也正等待美国能源信息署星期三发布的每周库存报告。 （路透社）</em></p>
 
 尽管也门 胡塞武装 对沙特阿拉伯设施发动新袭击， 油价 星期三（12月30日）不升反降， 布伦特原油 和西得克萨斯中质原油（WTI）跌近0.9%。
 
-路透社引述知情人士的话报道，美国石油学会（American Petroleum Institute）数据显示，美国的原油库存上星期增加了850万桶，而市场也正等待美国能源信息署（US Energy Information Administration）星期三发布的每周库存报告。
+路透社引述知情人士的话报道，美国石油学会（American Petroleum Institute）数据显示，美国的原油库存上星期增加850万桶，市场也正等待美国能源信息署（US Energy Information Administration）星期三发布的每周库存报告。
 
-库存增加或使到市场对沙特阿拉伯胡塞武装的新一轮袭击，以及美国对古巴的袭击不以为意。
+原油库存增加，或使市场对胡塞武装对沙特的新一轮袭击，以及美国对古巴的袭击不以为意。
 
 也门胡塞武装星期二（29日）称对沙特阿拉伯南部的奈季兰（Najran）、吉赞（Jazan）的能源设施展开袭击；阿美（Aramco）位于延布（Yanbu）东部的油泵站也发出警告必须撤离所有沙特港口。
 
-此外，美国对古巴的军事打击加剧了不确定性，马塔多尔经济咨询公司警告，该地区可能成为另一个瓶颈。但这对油价上涨的影响只是昙花一现。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5ee822a4a4d89c9c6ec0dbb238e863c2e9bde5962b50e706f76f1a028f2eb10&q=75"></div><p align="center"><em>霍尔木兹海峡冲突升级推高油价 朝每桶96美元攀升</em></p>
+此外，美国对古巴的军事打击加剧不确定性，马塔多尔经济咨询公司警告，地区可能成为另一个瓶颈。但这对油价上涨的影响只是昙花一现。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F71442aa0e352baea7b22cbba2522d6f18a0ba6cc4b8ce2ba8964713fd2b76a28&q=75"></div><p align="center"><em>美国排除立即攻打伊朗 油价下跌逾3%</em></p>
 
-截至星期三早上10时30分，布伦特原油下跌了0.88%，每桶报86.4美元（112.37新元），西得克萨斯中质原油的价格则跌0.9%，每桶报78.22美元。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5ee822a4a4d89c9c6ec0dbb238e863c2e9bde5962b50e706f76f1a028f2eb10&q=75"></div><p align="center"><em>霍尔木兹海峡冲突升级推高油价 朝每桶96美元攀升</em></p>
+
+截至星期三早上10时30分，布伦特原油下跌了0.88%，每桶报86.4美元（约112.37新元），西得克萨斯中质原油的价格则跌0.9%，每桶报78.22美元。
 
 標籤：油价、沙特阿拉伯、胡塞武装、布伦特原油
 
@@ -1698,15 +1688,45 @@ AMRO报告指出，受防洪工程丑闻及中期选举前的开支限制影响�
 
 
 ---
+### 利兹5比0狂扫赫尔市 升至英超第四
+
+*2026-12-30 11:15｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/148d7861a070c9598dbd0ee6145f049a78c2b0a51e6375e2b2c9322122f50139?w=1200&ssl=1&quality=75"></div><p align="center"><em>卡尔弗特—卢因（Calvert-Lewin）为利兹取得全场首个进球后，将足球塞入球衣模仿孕妇来庆祝。 （路透社）</em></p>
+
+（伦敦路透电）利兹（Leeds）新加坡时间星期三（12月30日）凌晨在英超联赛中以5比0大胜赫尔市（Hull City），终结对手本赛季主场不败纪录，并升上积分榜第四位。
+
+状态正佳的前锋卡尔弗特—卢因（Calvert-Lewin）以罚球率先打破僵局，詹姆斯·贾斯汀（James Justin）和埃尔韦迪（Elvedi）随后陆续建功，让利兹几乎在上半场结束前就锁定胜局。
+
+下半场，施塔赫（Stach）梅开二度，让球队建立5比0的巨大优势，赫尔市无力回天，只能吃下一场耻辱性的败仗。
+
+尽管球队最终以大比分获胜，利兹主帅法尔克（Farke）强调，赫尔市是一支难以击败的球队。
+
+他说：“在这个级别的比赛中，每一分都弥足珍贵，也非常重要。尤其是当你必须前往这样一个困难的客场时，比赛会因为许多因素而变得更加艰难。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/eca75b8db29ba2183a53a44d2a8928dfed437ad84cc49af523fb383523a54b2e?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年最后一场联赛 热刺1比1遭布赖顿逼平</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3af5e160f50358505650ab2641e57986ed913277959aae117620dd57737b84d1?w=1200&ssl=1&quality=75"></div><p align="center"><em>收乌龙大礼维拉赶超利兹 升至英超第五放眼欧战席位</em></p>
+
+“赫尔市本赛季至今表现出色，我必须对他们的表现给予高度肯定。我相信，本赛季不会有太多球队能够在这里取胜。”
+
+法尔克直言，赫尔市有着非常独特的比赛风格，也善于利用定位球制造威胁。“你必须接受他们的比赛方式，因为你无法改变这一点。”
+
+此役战罢，利兹经过18轮比赛后以30分跃升至第四位，以净胜球优势领先少赛一轮的 利物浦 （Liverpool），但落后第三的布赖顿（Brighton）四分。后者同一天在客场以1比1战平“热刺” 托特纳姆 （Tottenham），利物浦则将在星期四凌晨客战仅以两分落后他们的阿斯顿维拉（Aston Villa）。
+
+標籤：英超、足球
+
+
+---
 ### 从亚运领奖台到世界之巅 新加坡体坛2026年精彩回顾
 
 *2026-12-30 11:00｜陈芷馨*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a23bf84dae9f20c6cc872c45f8b5c7254091a8e31a0c26b4dc7b5cc70754762%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>2026年爱知—名古屋亚运会上，新加坡代表团有300人参赛。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a23bf84dae9f20c6cc872c45f8b5c7254091a8e31a0c26b4dc7b5cc70754762?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年爱知—名古屋亚运会上，新加坡代表团有300人参赛。 （档案照片）</em></p>
 
 2026年是综合运动会年，新加坡健儿先后征战米兰—科尔蒂纳冬季奥运会、格拉斯哥共和联邦运动会、爱知—名古屋亚运会和达喀尔青奥会，在不同国际舞台上争取佳绩。除了奖牌收获，我国运动员也在多个项目写下新纪录，迎来个人及队伍的突破。现在就和《联合早报》一起回顾新加坡体坛这一年的重要时刻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6d694799f1af621fdf92cb60f62813c8bef5864e37382ba09adbcb0ee12f3d3&q=75"></div><p align="center"><em>法伊兹是历来首名参加冬奥会高山滑雪项目的新加坡选手。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6d694799f1af621fdf92cb60f62813c8bef5864e37382ba09adbcb0ee12f3d3?w=1200&ssl=1&quality=75"></div><p align="center"><em>法伊兹是历来首名参加冬奥会高山滑雪项目的新加坡选手。（路透社）</em></p>
 
 米兰—科尔蒂纳冬奥会的新加坡代表只有24岁的 法伊兹·巴沙（Faiz Basha） 。他是我国首名参加冬奥会滑雪项目的运动员，也是继短道速滑女将吴琪雁2018年出征平昌冬奥会后，第二名参加冬奥会的新加坡健儿。
 
@@ -1716,19 +1736,19 @@ AMRO报告指出，受防洪工程丑闻及中期选举前的开支限制影响�
 
 7月举行的格拉斯哥共和联邦运动会没有设立乒乓球和羽毛球项目，少了这两个我国传统优势项目，新加坡自1998年以来首次未能在这项运动会摘金。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff344c2fe272a39d6e331d20c2c733ae191a3fd86ba4e5d81ad5c25d67036d619&q=75"></div><p align="center"><em>披星戴月高强度训练 我国男子水球队剑指亚运四强</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f344c2fe272a39d6e331d20c2c733ae191a3fd86ba4e5d81ad5c25d67036d619?w=1200&ssl=1&quality=75"></div><p align="center"><em>披星戴月高强度训练 我国男子水球队剑指亚运四强</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b9927eaeef5d70428012b280de86a58c919ba9546145bd0e15fde32a4be2a30&q=75"></div><p align="center"><em>多年深耕本地体坛 体理会主席官荣堂获公共服务星章</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b9927eaeef5d70428012b280de86a58c919ba9546145bd0e15fde32a4be2a30?w=1200&ssl=1&quality=75"></div><p align="center"><em>多年深耕本地体坛 体理会主席官荣堂获公共服务星章</em></p>
 
 为新加坡团队打开奖牌账户的，是体操选手叶祎琳和残障泳将杜维崧。叶祎琳在女子平衡木项目摘银，杜维崧则在男子 50米自由泳S7级收获铜牌 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a49e4eb59dd59bdf77c382a96ded4995fb1b444a10be16617bed0333ef7c538&q=75"></div><p align="center"><em>叶祎琳的银牌终结了我国16年来在共运会体操项目的奖牌荒。（路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a49e4eb59dd59bdf77c382a96ded4995fb1b444a10be16617bed0333ef7c538?w=1200&ssl=1&quality=75"></div><p align="center"><em>叶祎琳的银牌终结了我国16年来在共运会体操项目的奖牌荒。（路透社档案照片）</em></p>
 
 叶祎琳的银牌终结了我国16年来在共运会体操项目的奖牌荒，也追平队史最佳成绩。杜维崧则为自己的奖牌库再添一枚铜牌。他此前已在2018年黄金海岸和2022年伯明翰两届赛事中，分别收获一银一铜。
 
 9月举行的爱知—名古屋亚运会，新加坡派出300名运动员参加27个体育项目，最终收获两金九银七铜共18枚奖牌。虽然金牌数比三年前的杭州亚运会少一枚，但总奖牌数增加两枚，而代表团规模也减少了100多人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F857406c27753901cf0f575f0edf5a52509e736a45de9dfe8e6a251f4ac8a054a&q=75"></div><p align="center"><em>在新设立的综合格斗项目中，我国的张汇雯成功摘金。（档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/857406c27753901cf0f575f0edf5a52509e736a45de9dfe8e6a251f4ac8a054a?w=1200&ssl=1&quality=75"></div><p align="center"><em>在新设立的综合格斗项目中，我国的张汇雯成功摘金。（档案照片）</em></p>
 
 上届亚运会为新加坡夺得金牌的三名选手中，只有 短跑女将珊蒂成功卫冕女子200米跑冠军 。水翼风筝板好手墨士廉的项目没有列入本届亚运会帆船赛，而卢军汉则未能捍卫他的男子标准激光型帆船（ILCA 7）冠军。
 
@@ -1740,13 +1760,13 @@ AMRO报告指出，受防洪工程丑闻及中期选举前的开支限制影响�
 
 击剑方面，女子重剑团体铜牌、可丽雅的女子个人重剑银牌，以及黄颉歆的个人花剑铜牌，都为我国写下新篇章。这是新加坡首次在亚运会这三个击剑项目中夺牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9c8d3fa1ba34a5a99bf2e7c4c919a2ebd3b4b53fb34d2c48a7d18cf4d9042f0b&q=75"></div><p align="center"><em>新加坡短跑健将珊蒂（中）完成女子200米卫冕。（路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9c8d3fa1ba34a5a99bf2e7c4c919a2ebd3b4b53fb34d2c48a7d18cf4d9042f0b?w=1200&ssl=1&quality=75"></div><p align="center"><em>新加坡短跑健将珊蒂（中）完成女子200米卫冕。（路透社档案照片）</em></p>
 
 帆船依然是新加坡本届亚运会收获奖牌最多的项目，共贡献三银一铜，而所有得奖选手都是首次参加亚运会。
 
 羽毛球方面，男单头号好手骆建佑在三年前的杭州亚运会早早出局，这次则一路闯入决赛，最终摘银，刷新我国在亚运会羽毛球项目的最佳成绩。在他之前，新加坡只曾在2006年多哈亚运会夺得女子团体铜牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01e5288eb454a7596e05dadbe257a4067854fe7fa28f4438c5f0c7368195cc6a&q=75"></div><p align="center"><em>我国头号男单骆建佑每天获胜后都会以《海贼王》路飞的变身动作来庆祝。（档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/01e5288eb454a7596e05dadbe257a4067854fe7fa28f4438c5f0c7368195cc6a?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国头号男单骆建佑每天获胜后都会以《海贼王》路飞的变身动作来庆祝。（档案照片）</em></p>
 
 至于武术，太极好手罗芝宁在太极拳、太极剑全能项目中夺得铜牌，为我国收获这届亚运会在武术项目的唯一奖牌。
 
@@ -1754,17 +1774,17 @@ AMRO报告指出，受防洪工程丑闻及中期选举前的开支限制影响�
 
 其中，泳将杜维崧表现亮眼，一共收获两银三铜，将个人亚残运会奖牌总数增加至12枚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd08a4e08df0ce65cd4666dfe980addffd51403fdbc61a5cbabdff5eb85b4eb0&q=75"></div><p align="center"><em>泳将杜维崧表现抢眼，在本届亚残运会共收获两银三铜。（新加坡全国残奥理事会提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd08a4e08df0ce65cd4666dfe980addffd51403fdbc61a5cbabdff5eb85b4eb0?w=1200&ssl=1&quality=75"></div><p align="center"><em>泳将杜维崧表现抢眼，在本届亚残运会共收获两银三铜。（新加坡全国残奥理事会提供）</em></p>
 
 除了职业运动员在国际赛场争取佳绩，年轻的学生运动员也在青年奥运会崭露头角。新加坡代表团在第四届达喀尔青奥会收获一金一银一铜。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fefaad7ca535090b75de558028afc670d7d25060c79c031cd5d82d7cbf8b76ef0&q=75"></div><p align="center"><em>黄喆嬣为新加坡代表团取得本届青奥会的唯一一枚金牌。（取自奥林匹克信息服务网站）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/efaad7ca535090b75de558028afc670d7d25060c79c031cd5d82d7cbf8b76ef0?w=1200&ssl=1&quality=75"></div><p align="center"><em>黄喆嬣为新加坡代表团取得本届青奥会的唯一一枚金牌。（取自奥林匹克信息服务网站）</em></p>
 
 金牌来自武术女将黄喆嬣，她在女子套路太极拳与太极扇综合项目中表现出色，成功夺冠。乒乓球女将黎明映为新加坡摘下一枚银牌，17岁的击剑小将胡欣宏则在男子佩剑项目中收获铜牌。
 
 综合运动会之外，新加坡运动员在多个国际赛事也取得突破，进一步提升我国在国际体坛的能见度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2afb77a0d43c9cc7c42feefd6c2457041cca124367095479c105fac89e65cad1&q=75"></div><p align="center"><em>我国水翼风筝板奥运季军墨士廉在葡萄牙举行的世锦赛上勇夺冠军，弥补去年屈居亚军的遗憾。（取自国际风筝板总会网站）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2afb77a0d43c9cc7c42feefd6c2457041cca124367095479c105fac89e65cad1?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国水翼风筝板奥运季军墨士廉在葡萄牙举行的世锦赛上勇夺冠军，弥补去年屈居亚军的遗憾。（取自国际风筝板总会网站）</em></p>
 
 水翼风筝板好手墨士廉凭借本赛季的出色表现，在世界帆船联合会（World Sailing）年度颁奖典礼上荣膺年度最佳男帆船手。
 
@@ -1780,7 +1800,7 @@ AMRO报告指出，受防洪工程丑闻及中期选举前的开支限制影响�
 
 马来武术方面， 法汉（Sheik Farhan Sheik Alauddin）在乌兹别克斯坦首都塔什干举行的世界马来武术锦标赛中，第六次夺冠 ，成功卫冕男子J级（90至95公斤级）冠军。他也超越越南选手阮维宣，成为这项赛事历来夺冠次数最多的运动员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b0fe229f6337352b2b087f6c829a4152f245ae5f98c0568005b6a8b1073c7ad&q=75"></div><p align="center"><em>我国保龄球好手梁蕙芬（左）赢得2026年新加坡体育奖最佳女运动员殊荣。（档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b0fe229f6337352b2b087f6c829a4152f245ae5f98c0568005b6a8b1073c7ad?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国保龄球好手梁蕙芬（左）赢得2026年新加坡体育奖最佳女运动员殊荣。（档案照片）</em></p>
 
 保龄球方面，34岁的梁蕙芬再创历史，荣膺2026年美国职业女子保龄球总会（PWBA）年度最佳球员，成为继美国好手莎农·奥基夫（Shannon O’Keefe）之后，PWBA史上第二名连续两年获得这一荣誉的球员。
 
@@ -1794,7 +1814,7 @@ PWBA公布年度奖项时也确认，梁蕙芬同时获得2026年最高平均分
 
 顶尖蛙泳选手沈恩夷就在生涯黄金期选择激流勇退 。23岁的她去年12月刚在泰国东南亚运动会上豪取五枚金牌，成为东运会史上首名包办女子50米、100米和200米蛙泳冠军的泳手，却在五个月后宣布退役。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F09c6666f52d925e7d6525b825c1c0c6100db3cf39f915643ef4d79a356841ded&q=75"></div><p align="center"><em>生涯黄金期选择激流勇退，23岁的沈恩夷追寻游泳以外的职业发展。（档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/09c6666f52d925e7d6525b825c1c0c6100db3cf39f915643ef4d79a356841ded?w=1200&ssl=1&quality=75"></div><p align="center"><em>生涯黄金期选择激流勇退，23岁的沈恩夷追寻游泳以外的职业发展。（档案照片）</em></p>
 
 沈恩夷曾在2023年杭州亚运会取得两个第四名。身为五项全国纪录保持者的她，原本有机会在本届亚运会再次冲击领奖台，却最终决定离开泳池，追寻游泳以外的职业发展。
 
@@ -1804,7 +1824,7 @@ PWBA公布年度奖项时也确认，梁蕙芬同时获得2026年最高平均分
 
 29岁的柯正文今年8月在杜克—国大医学院参加白袍授予仪式，正式朝医生梦想迈进。25岁的妹妹柯敬文则于今年初前往悉尼大学攻读医学研究生课程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3245fe0a0c59cf34e567a26458217baaeaa34a100af62ea7740aebf166aecd54&q=75"></div><p align="center"><em>柯家三杰柯敬文（左起）、柯正文和柯婷文今年选择专注个人发展，把人生重心从竞技泳坛转移。（档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3245fe0a0c59cf34e567a26458217baaeaa34a100af62ea7740aebf166aecd54?w=1200&ssl=1&quality=75"></div><p align="center"><em>柯家三杰柯敬文（左起）、柯正文和柯婷文今年选择专注个人发展，把人生重心从竞技泳坛转移。（档案照片）</em></p>
 
 与沈恩夷不同的是，柯家三姐弟并未宣布退役，只是暂时把人生重心从竞技泳坛转向学业与事业。
 
@@ -1818,7 +1838,7 @@ PWBA公布年度奖项时也确认，梁蕙芬同时获得2026年最高平均分
 
 *2026-12-30 10:18｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F457aec95131f6e6d35d11545c0e5718b85c374e2134d81cd13d9eaad35234f83%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马尔穆什在第四分钟抓住机会摆脱防守球员，冷静完成射门，为热刺首开纪录。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/457aec95131f6e6d35d11545c0e5718b85c374e2134d81cd13d9eaad35234f83?w=1200&ssl=1&quality=75"></div><p align="center"><em>马尔穆什在第四分钟抓住机会摆脱防守球员，冷静完成射门，为热刺首开纪录。 （法新社）</em></p>
 
 （伦敦综合电）在2026年的最后一场英超联赛中，德泽尔比（De Zerbi）带领的“热刺” 托特纳姆 （Tottenham）在新加坡时间星期三（12月30日）凌晨与旧东家布赖顿（Brighton）以1比1踢成平手，他赛后表示对球队整体表现感到满意。
 
@@ -1830,7 +1850,7 @@ PWBA公布年度奖项时也确认，梁蕙芬同时获得2026年最高平均分
 
 热刺原本有望全取三分，最终却只能收获一分。德泽尔比十分清楚球队为何未能取胜，但他还是对球队的整体表现感到满意。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbbe7d906d6579c53135434923faada80a5b12089c03c1970bbc321f8424b8a5e&q=75"></div><p align="center"><em>2026年国际体坛回顾：西班牙称雄世界杯 阿申纳尼克斯终结冠军荒</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bbe7d906d6579c53135434923faada80a5b12089c03c1970bbc321f8424b8a5e?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年国际体坛回顾：西班牙称雄世界杯 阿申纳尼克斯终结冠军荒</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ee3614111a89859788f8acfa66bf00fc3f93d6d8303665cc9693af535812498&q=75"></div><p align="center"><em>阿申纳频“掉链子” 曼市英超誓取埃弗顿追分</em></p>
 
@@ -1864,7 +1884,7 @@ PWBA公布年度奖项时也确认，梁蕙芬同时获得2026年最高平均分
 
 *2026-12-30 09:38｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feb7f5253a4f402bd84623fce43dc5a7613f27670771838dcbf6200e84d10cddf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>曼市本仗进攻乏力，但依靠第一次在英超出场的阿根廷门将鲁利的出色表现，成功踢和埃弗顿。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/eb7f5253a4f402bd84623fce43dc5a7613f27670771838dcbf6200e84d10cddf?w=1200&ssl=1&quality=75"></div><p align="center"><em>曼市本仗进攻乏力，但依靠第一次在英超出场的阿根廷门将鲁利的出色表现，成功踢和埃弗顿。 （路透社）</em></p>
 
 （利物浦综合电）在接连犯下低级失误后， 曼市 （Manchester City）首席门将唐纳鲁马（Donnarumma）在新加坡时间星期三（12月30日）凌晨客战埃弗顿（Everton）的英超联赛中，终被主帅马雷斯卡（Maresca）安排坐在替补席上。虽然曼市最终成功零封对手，却也因为没能进球而痛失缩小与领头羊 阿申纳 （Arsenal）差距的大好机会。
 
@@ -1878,11 +1898,11 @@ PWBA公布年度奖项时也确认，梁蕙芬同时获得2026年最高平均分
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ee3614111a89859788f8acfa66bf00fc3f93d6d8303665cc9693af535812498&q=75"></div><p align="center"><em>阿申纳频“掉链子” 曼市英超誓取埃弗顿追分</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2764ceedc65199f7f0fa38f7e1fe3f6e5a5260c5db0b8244fc77410abcb16fe8&q=75"></div><p align="center"><em>欣谢尔伍德双响横扫富勒姆 布赖顿仍遭曼市反超排英超第三</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2764ceedc65199f7f0fa38f7e1fe3f6e5a5260c5db0b8244fc77410abcb16fe8?w=1200&ssl=1&quality=75"></div><p align="center"><em>欣谢尔伍德双响横扫富勒姆 布赖顿仍遭曼市反超排英超第三</em></p>
 
 在上半场被德斯伯里-霍尔的一记击中横梁的传中球吓出一身冷汗后，鲁利在下半场亲自挡出对方的一次射门。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb21331f76cb33889e94b05b49cf9d264a19ac0ee0a167c8760e2ec691722921f&q=75"></div><p align="center"><em>哈兰德本仗表现沉寂，连续六场联赛破门的强劲势头告终。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b21331f76cb33889e94b05b49cf9d264a19ac0ee0a167c8760e2ec691722921f?w=1200&ssl=1&quality=75"></div><p align="center"><em>哈兰德本仗表现沉寂，连续六场联赛破门的强劲势头告终。（路透社）</em></p>
 
 值得一提的是，此前连续六场联赛破门的曼市首席前锋 哈兰德 （Haaland），此役表现沉寂，几乎没有获得像样的射门机会，唯一一次射门良机，皮球也远远偏离目标。
 
@@ -2118,31 +2138,41 @@ PWBA公布年度奖项时也确认，梁蕙芬同时获得2026年最高平均分
 
 
 ---
-### 2027年马国东运会 赛前六个月将进行测试赛
+### 骗两名前海军同袍逾百万元 男子设假投资局判监33月
 
-*2026-12-29 14:22｜联合早报*
+*2026-12-29 21:15｜黄诗雨*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1b8f374210988f1f10a95224d6cb4d99dfeb6780dc1b102476388a3d51d679c2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>2027年东运会将在马来西亚的四个地区展开，目前整体筹备工作进展良好。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe1dc08f2ee346a2e036b149267ec3029628df9bb6d15701b7207faede2d45c6b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>被告叶伟鸿因在四年内以虚假投资协议骗取两名海军前同袍超过100万元，最终被判以33个月监禁。 （新明日报）</em></p>
 
-（双溪大年讯）马来西亚青年及体育部长莫哈末道菲星期一（12月28日）说，2027年东南亚运动会所有比赛场馆将在赛前六个月进行测试赛，以确保这项两年一度的综合运动会顺利举行。
+四年内以超过200份虚假投资协议骗取两名海军前同事逾百万元，54岁男子被判坐牢33个月。
 
-2027年东运会将于9月18日至29日举行，赛事将在四个赛区展开，分别是吉隆坡、砂拉越、槟城及柔佛。
+被告叶伟鸿（译音）共面对六项欺诈控罪，他星期二（12月29日）在国家法院承认其中两项，余项交由法官下判时纳入考量。
 
-目前整体筹备工作进展良好，部分场馆的工程进度甚至比预期提前。
+案情显示，被告与两名受害人早年在 新加坡海军 部队服役时相识。
 
-莫哈末道菲接受媒体访问时说：“东运会举行前六个月，我们将通过在相关场馆举办州级大型体育赛事来进行实地测试。这是为了确保东运会开幕前，所有筹备工作都已妥善就绪。”
+2014年，被告与第一名受害人通过脸书重新取得联系，自称在美股市场交易获利颇丰，并询问对方是否有兴趣加入投资。
 
-他也透露，砂拉越约七成与场馆相关的工程已经竣工，吉隆坡、新山及槟城的体育设施状况也良好。
+2015年初，受害人投入5000元试水，收到被告转回的6280元，因此放下戒心。2016年6月，被告再次游说受害人投资。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fee25db9a41644cd59168557ce31bd442fd5929514d8c47024886807295781938&q=75"></div><p align="center"><em>马国东运增设21奖牌项目 新加坡选手迎更多争牌机会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd795ffefed8690a4d979e1b113bf12bdf347cf871d35385c375cbd9bd802fbb6&q=75"></div><p align="center"><em>还赌债支付娱乐开销 健身房前董事失信公司兼骗顾客投资近56万元</em></p>
 
-在志愿者招募方面，他说，目前已有超过8万人登记成为志愿者，接下来当局将展开筛选工作。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F6acaed06137cdc6cd2126a08e73577446cbda04b0970c0a03cbd12af552363f1&q=75"></div><p align="center"><em>冒用逾35客户身份 车商骗289万元挥霍</em></p>
 
-他也说：“从明年开始，我们将举办包括火炬传递在内的各项活动，为2027年东运会炒热气氛。”
+之后，仅在2017年一年内，被告便通过电邮与受害人达成81份虚假协议。
 
-开幕礼将在砂拉越举行，闭幕礼则安排在吉隆坡武吉加里尔国家体育场举行。
+被告在这些协议中承诺，在规定期限内给予受害人1万5000%至3万2000%的巨额回报，诱使对方转账共29万5900元。
 
-標籤：东运会、马来西亚
+除了2017年的转账外，受害人也在2016年6月7日至2019年2月5日期间，根据类似电邮协议陆续向被告转账23万6300元。
+
+被告以相同手法欺骗第二名受害人，通过虚假电邮协议诱使对方陆续转账共39万9000元。
+
+2016年1月7日至6月9日期间，这名受害人又根据相似协议向被告转账共18万8500元。
+
+被告事后仅退还这名受害人部分本金，即18万1900元。
+
+控方指出，这些“投资”从未产生收益。尽管被告已向两名受害人分别赔偿11万8500元和29万1900元，但他四年间反复作案、涉案金额庞大，且以金融术语和虚假小额回酬精心设局，严重背弃前海军同袍的信任，因此控方促请法官判以24个月监禁。
+
+標籤：投资、法庭新闻、欺诈
 
 
 ---
@@ -2182,7 +2212,7 @@ PWBA公布年度奖项时也确认，梁蕙芬同时获得2026年最高平均分
 
 *2026-12-29 20:51｜黄宇璇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F422a8f2d065cac3297146cb649010ed6efb3ac34af5ae0e3fd77a94132a384d6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>今年跨年夜警方将首次在滨海湾一带桥底，以灯光投射方向指示、人数上限等信息疏导人流。 （陈斌勤摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/422a8f2d065cac3297146cb649010ed6efb3ac34af5ae0e3fd77a94132a384d6?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年跨年夜警方将首次在滨海湾一带桥底，以灯光投射方向指示、人数上限等信息疏导人流。 （陈斌勤摄）</em></p>
 
 跨年夜 滨海湾和加冷一带预计涌现大批人潮，警方今年首次在滨海湾金沙和滨海艺术中心一带的桥底，以灯光投射方向指示、人数上限及地铁拥堵信息，并投射二维码供公众扫描，配合户外广播系统疏导人流。
 
@@ -2192,15 +2222,15 @@ PWBA公布年度奖项时也确认，梁蕙芬同时获得2026年最高平均分
 
 今年较特别的是，警方在滨海湾部分地点，包括滨海湾金沙和滨海艺术中心一带的桥底，采用灯光投射系统，把方向指示、各活动区域是否达到人数上限及地铁站拥堵情况等信息，投射在显眼位置，方便公众辨认指定步行路线及掌握现场人潮情况。现场也会投射二维码，供公众扫描查询相关信息，让公众即使在天色昏暗或人潮拥挤的情况下，也能清楚获取指引。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3e385f3bd6e16e4fca37c60b52117799447a233030fa4c241b76a22aeef47361&q=75"></div><p align="center"><em>警方在滨海湾部分地点，把方向指示、各活动区域是否达到人数上限及地铁站拥堵情况等信息，投射在显眼位置。（陈斌勤摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e385f3bd6e16e4fca37c60b52117799447a233030fa4c241b76a22aeef47361?w=1200&ssl=1&quality=75"></div><p align="center"><em>警方在滨海湾部分地点，把方向指示、各活动区域是否达到人数上限及地铁站拥堵情况等信息，投射在显眼位置。（陈斌勤摄）</em></p>
 
 滨海湾多个地点也将设置户外广播系统，播放人流管理指示及公共安全信息，让警方能及时向公众发布指引，协助疏导人群。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F445c51fe5f9d887f64d422a6e05a70b11de91b57e99ce1c96997e28e12e05929&q=75"></div><p align="center"><em>跨年倒数迎接2027年 全岛多处放烟花庆新年</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/445c51fe5f9d887f64d422a6e05a70b11de91b57e99ce1c96997e28e12e05929?w=1200&ssl=1&quality=75"></div><p align="center"><em>跨年倒数迎接2027年 全岛多处放烟花庆新年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab93bb4ae26c1036855b36874b627bbec9e3722b43b45e5321719169b7bcab6f&q=75"></div><p align="center"><em>滨海湾倒数迎接2027即将登场 残障艺术家创作点亮酒店外墙</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab93bb4ae26c1036855b36874b627bbec9e3722b43b45e5321719169b7bcab6f?w=1200&ssl=1&quality=75"></div><p align="center"><em>滨海湾倒数迎接2027即将登场 残障艺术家创作点亮酒店外墙</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F402289de9ffc79f426dab77088bf3ab5fd043bc737263045ea18946faf882954&q=75"></div><p align="center"><em>滨海湾多个地点也将设置户外广播系统，播放人流管理指示及公共安全信息。（陈斌勤摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/402289de9ffc79f426dab77088bf3ab5fd043bc737263045ea18946faf882954?w=1200&ssl=1&quality=75"></div><p align="center"><em>滨海湾多个地点也将设置户外广播系统，播放人流管理指示及公共安全信息。（陈斌勤摄）</em></p>
 
 为避免过度拥挤，滨海湾一带的中央岬（The Promontory）、富丽敦一号（One Fullerton）、鱼尾狮公园及滨海湾金沙滨水步道等地点将实施人流管制。加冷一带的体育场河畔步道、沙滩排球场、水上运动中心及丹戎禺滨海步道等地点也将采取人潮管制措施。当人流达到安全人数顶限时，相关区域将关闭，公众不得进入。
 
@@ -2224,7 +2254,7 @@ PWBA公布年度奖项时也确认，梁蕙芬同时获得2026年最高平均分
 
 *2026-12-29 20:49｜邝瑜慧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7465234f4dfbfefc0e638dad5d4af80fe1952d7ed58a686755398b0b0d8d873c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>登加新镇Garden Waterfront II的幼乐园和教职员已准备就绪，明年1月18日迎来首批幼童。这个校区可招收226个学童，包括20个婴儿托管名额。第二阶段校区位于Garden Waterfront I，目前仍在装修，预计明年第二季完工启用。 （白艳琳摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7465234f4dfbfefc0e638dad5d4af80fe1952d7ed58a686755398b0b0d8d873c?w=1200&ssl=1&quality=75"></div><p align="center"><em>登加新镇Garden Waterfront II的幼乐园和教职员已准备就绪，明年1月18日迎来首批幼童。这个校区可招收226个学童，包括20个婴儿托管名额。第二阶段校区位于Garden Waterfront I，目前仍在装修，预计明年第二季完工启用。 （白艳琳摄）</em></p>
 
 登加新镇明年1月中将迎来区内第三家 幼乐园 ，分阶段启用，待装修工程全部完工，这将是本地设在组屋底层规模最大的幼乐园。在新幼乐园附设的托婴中心完工之前，园方也首次提前设置临时托婴中心，以及时满足新迁年轻家庭住户当前的托婴需求。
 
@@ -2236,19 +2266,19 @@ PWBA公布年度奖项时也确认，梁蕙芬同时获得2026年最高平均分
 
 据悉，Garden Waterfront II已在今年6月取得临时入伙准证；Garden Waterfront I则预计最迟明年第一季完工。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29de7b000928f3728f6181a08257390ededc3910525236a92e24b15a777a8710&q=75"></div><p align="center"><em>刘嘉铿：绿意中的新镇更需小贩中心</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/29de7b000928f3728f6181a08257390ededc3910525236a92e24b15a777a8710?w=1200&ssl=1&quality=75"></div><p align="center"><em>刘嘉铿：绿意中的新镇更需小贩中心</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F139d7718a2f6cbf62a2f58b9ce83db96f1db6f15067c7a95826604b9d5ef103d&q=75"></div><p align="center"><em>登加首个社区园地开放 居民可租用花床</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/139d7718a2f6cbf62a2f58b9ce83db96f1db6f15067c7a95826604b9d5ef103d?w=1200&ssl=1&quality=75"></div><p align="center"><em>登加首个社区园地开放 居民可租用花床</em></p>
 
 朱佩玲在脸书贴文透露，这所新幼乐园完全落成后，将是登加新镇内规模最大的学前中心之一。
 
 《联合早报》记者日前造访下个月中首先启用的校区。职总优儿学府幼乐园总经理林慧芬说，他们近半年前确认运营地点，开始装修、取得监管机构批准和执照等，为投入营运做好准备。园方也与相关政府部门紧密协调启用时机，希望尽早为新入伙家庭提供学前教育服务，确保孩童有安全适宜的学习环境。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F52b9f92a3c89a5d97e7535d29e889a9d98b0bb2714c25e9928fbfe10e434e9c9&q=75"></div><p align="center"><em>登加新镇组屋区Garden Waterfront II的第216D座组屋底层幼乐园首阶段校区，空间设计新颖贴心。图中左侧模拟厨房区后附设教师工作台，教师们在这里坐着准备教材时，回头看得到玩家家酒扮“小厨师”的孩童，抬头也能透过面前玻璃窗看到窗口另一边幼儿的活动情况。右侧矮橱柜也充当班级与活动区隔间，间中的玻璃窗方便不同小班的负责教师也留意其他小班的情况，彼此照应相互支援。目前只有三家幼乐园引进了这样的设计。（白艳琳摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/52b9f92a3c89a5d97e7535d29e889a9d98b0bb2714c25e9928fbfe10e434e9c9?w=1200&ssl=1&quality=75"></div><p align="center"><em>登加新镇组屋区Garden Waterfront II的第216D座组屋底层幼乐园首阶段校区，空间设计新颖贴心。图中左侧模拟厨房区后附设教师工作台，教师们在这里坐着准备教材时，回头看得到玩家家酒扮“小厨师”的孩童，抬头也能透过面前玻璃窗看到窗口另一边幼儿的活动情况。右侧矮橱柜也充当班级与活动区隔间，间中的玻璃窗方便不同小班的负责教师也留意其他小班的情况，彼此照应相互支援。目前只有三家幼乐园引进了这样的设计。（白艳琳摄）</em></p>
 
 据记者现场观察，校区看似已准备就绪，备有煮食厨房、可降噪的吸音板墙面。一些教学家具和空间的设计，根据学童身高等特殊需求改良，或兼具多重用途。例如工作台和柜子也充当不同小班和活动空间的间隔；增设成片透明玻璃窗便于老师们在忙着行政工作的当儿，也能随时留意各班学童的情况，更方便相互支援、彼此照应。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb1e641966c547a25e05df230582cb9869b42752e20a96467f12b97df5d3ecbc2&q=75"></div><p align="center"><em>这个特别设计的三面一体透明画板，让孩子们在作画时能透过透明画板看见彼此，互动取乐，促进沟通和交流。画板还增设轮子易于推动，方便不同班级的孩童轮流使用。（白艳琳摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b1e641966c547a25e05df230582cb9869b42752e20a96467f12b97df5d3ecbc2?w=1200&ssl=1&quality=75"></div><p align="center"><em>这个特别设计的三面一体透明画板，让孩子们在作画时能透过透明画板看见彼此，互动取乐，促进沟通和交流。画板还增设轮子易于推动，方便不同班级的孩童轮流使用。（白艳琳摄）</em></p>
 
 马上要在下个月中启用的首阶段校区，已开始招生，可招收226名孩童。据观察，新校区所在的两栋组屋，目前只有约两成居民入住。
 
@@ -2256,7 +2286,7 @@ PWBA公布年度奖项时也确认，梁蕙芬同时获得2026年最高平均分
 
 林慧芬说，在新的托婴所正式运营前，园方会先在首阶段校区的第216D座组屋底层辟设20个名额的临时托婴区。“有需要的居民就可提早安排宝宝接受托管，不必再等上几个月。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8bc3839e3de8d9f1557575b8dadd7e2536576cdbd313af00ad94e4ec1c3eb19&q=75"></div><p align="center"><em>凹凸弧线设计的喂食桌，是幼乐园特别为托管婴儿设计的。这类喂食桌有别于传统长方形桌子，能让教师同时集中观察并贴近照料好几名婴儿。这些设施就设在即将开业的第216D校区临时托婴中心，方便已入住的家长更早安排孩子的托管。正式的托婴所位于第212B座组屋底层，隶属第二阶段校区，目前还在装修，完工启用后可接收百名婴儿。（白艳琳摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8bc3839e3de8d9f1557575b8dadd7e2536576cdbd313af00ad94e4ec1c3eb19?w=1200&ssl=1&quality=75"></div><p align="center"><em>凹凸弧线设计的喂食桌，是幼乐园特别为托管婴儿设计的。这类喂食桌有别于传统长方形桌子，能让教师同时集中观察并贴近照料好几名婴儿。这些设施就设在即将开业的第216D校区临时托婴中心，方便已入住的家长更早安排孩子的托管。正式的托婴所位于第212B座组屋底层，隶属第二阶段校区，目前还在装修，完工启用后可接收百名婴儿。（白艳琳摄）</em></p>
 
 到登加帮忙照看孙子的茹兹（Ruzi，64岁，家庭主妇）告诉《联合早报》，孙子14个月大，本已申请到离家步行10分钟的托婴中心。如今区里迎来幼乐园，儿子家住第216B座组屋，托儿设施离家更近了，决定让孙子明年4月起转到这里托管。“住家附近能有学前设施方便很多，家长接送也更容易。”
 
@@ -2576,9 +2606,9 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 《联合早报》记者星期二走访摊位，杨松坤于上午11时40分左右来到店里。与四个月前记者走访时相比，他的身形明显消瘦，走起路来也仍显吃力。不过，当食客的云吞面准备好时，他依旧扯开嗓门喊出取餐号码，声量依旧中气十足。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3cb72f952fa34f4336d436036d0c149e48ac515c5a9b5418a0e22ed8e6c3e6a0&q=75"></div><p align="center"><em>40岁男子涉推倒云吞面老摊主被控 法庭为保护孩子禁媒体披露身份</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3cb72f952fa34f4336d436036d0c149e48ac515c5a9b5418a0e22ed8e6c3e6a0?w=1200&ssl=1&quality=75"></div><p align="center"><em>40岁男子涉推倒云吞面老摊主被控 法庭为保护孩子禁媒体披露身份</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19f6d3848938b1f81ab7f4db0dea673b95b5c1f79e6fb203cca02be3f1c0ee78&q=75"></div><p align="center"><em>被推倒背部骨折后复工 老摊主坦言不敢再摸小孩头</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/19f6d3848938b1f81ab7f4db0dea673b95b5c1f79e6fb203cca02be3f1c0ee78?w=1200&ssl=1&quality=75"></div><p align="center"><em>被推倒背部骨折后复工 老摊主坦言不敢再摸小孩头</em></p>
 
 杨松坤受访时说，背部伤势虽然日渐好转，但仍会疼痛，加上腿部原本就有旧患，如今走路仍须借助拐杖。
 
@@ -2598,11 +2628,9 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 
 杨松坤起初不愿就医，后来在家人劝说下到医院检查，发现背部骨折。他休息数日后，于8月20日重新开档。当时仍须服用止痛药的他告诉记者，自己喜欢在摊位工作，因为工作能给他带来安慰。
 
-相关视频过后在互联网广泛传开，有眼尖的网友当时就点出，跟涉事40岁男子同桌的一名戴着帽子的女子，貌似前工人党党员佘雪玲，怀疑男子是其丈夫，女童则是两人的女儿。
-
 根据《刑事法典》，蓄意伤人罪一旦成立，可判坐牢最长三年，或罚款最高5000元，或两者兼施。若受害者属于弱势人士，法庭可加重刑罚，判处罪犯最高达原有顶限两倍的刑罚。
 
-警方强调，当局严正看待暴力行为，尤其是针对弱势群体的暴力行为，做出这类行为的人将依法受到严厉处置。（部分人名译音）
+警方强调，当局严正看待暴力行为，尤其是针对弱势群体的暴力行为，做出这类行为的人将依法受到严厉处置。
 
 標籤：民生民声、云吞面、马林百列、蓄意伤人、蓄意伤害
 
@@ -2681,28 +2709,6 @@ MPACT管理公司发言人答复《联合早报》询问时说，鉴于当前网
 “真的很感谢他们，言语难以表达，我只能好好煮我的东西给他们吃。”
 
 標籤：民生民声、肉骨茶、欧南园、老店、美食
-
-
----
-### 及时阻寿司遭人偷 眼尖女职员获表扬
-
-*2026-12-29 15:56｜管雅凡*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0de6c1e46f556ffa45eb7bb9148e6562463af950e05bb3402f5cafb6ed924f46%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-眼尖女职员避免了潜在窃案的发生，获警表扬。 （取自榜鹅邻里警局脸书）
-
-男子将寿司放入袋子后试图离开，寿司店职员眼尖发现，获警方表扬。
-
-榜鹅邻里警局星期一（12月28日）在脸书发文，称赞一名在榜鹅绿洲台（Oasis Terraces）争鲜GOGO寿司店工作的年轻女收银员。
-
-贴文指出，这名女收银员当时发现一名举止可疑的顾客，对方将寿司放入塑料袋后，未付款便准备离开。女收银员见状，礼貌地提醒对方还有未付款的寿司，该名顾客随后付了钱。
-
-警方表示，凭借她的高度警惕和及时介入，成功制止了一起潜在的商店偷窃案。
-
-据了解，寿司店随后也就此事报案。记者走访该店时，发现店面外装有至少三个电眼，但值班员工表示不便多谈。警方也在贴文中鼓励零售商牢记“A.S.K.”守则：A即“询问”（Ask），礼貌询问顾客是否需要协助；S是“安全第一”（Safety First），若不确定情况，应向同事寻求协助；K则是“保持关注”（Keep Close），在安全距离内保持关注，以震慑偷窃行为。
-
-標籤：民生民声、零售、偷窃
 
 
 ---

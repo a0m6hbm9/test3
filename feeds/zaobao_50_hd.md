@@ -1,8 +1,36 @@
+### 平价超市鸡蛋冷冻鸡肉优惠价 延至明年2月底
+
+*2026-12-30 11:08｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b69a5f7a05b1c6315a4294542bea03a01b2c89f96d897c5d7fe6e452fc6481e2?w=1200&ssl=1&quality=75"></div><p align="center"><em>平价超市将指定品牌鸡蛋和冷冻鸡肉（图中购物篮内）的低价优惠延长至明年2月底，两款商品的售价均为2021年以来最低。 （平价集团提供）</em></p>
+
+平价超市 延长鸡蛋和冷冻鸡肉的优惠价至2027年2月28日，公众在 农历新年 期间仍可以4元9角5分购买30粒鸡蛋，以及以2元5角购买一公斤冷冻鸡肉。
+
+平价集团（FairPrice Group）星期三（12月30日）发文告说，这两款商品的售价为2021年以来最低，分别比原价低23%和58%，两款商品合计可省下5元。
+
+集团自今年10月推出这项降价措施以来，已为消费者节省约250万元。措施原定于星期四（31日）结束，如今延长两个月，适用于全岛超过100家平价超市。
+
+参与促销的鸡蛋品牌为达顺（Dasoon）及广和（Khwan Hup），冷冻鸡肉则为Seara品牌。每名顾客最多可购买两盘鸡蛋和两包冷冻鸡肉。优惠不适用于平价精品超市（FairPrice Finest）、平价霸级超市（FairPrice Xtra）和网上商店。
+
+文告指出，本地食品通胀率今年11月微升至2.4%。过去五年，本地鸡蛋价格波动较大，2022年4月，各大超市每盘30粒装鸡蛋的售价一度涨至约7元5角。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4639f1c773782ed69de726ca395a68cc139837befacecb60ff1c6641ff44496f?w=1200&ssl=1&quality=75"></div><p align="center"><em>平价延长每周购物折扣至明年底 CHAS蓝橙卡6%折扣持续至2月底</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a2db03d4fc4a47536ecc0c3c4a95bb7287440a5ec87f04d555962d1944e78117?w=1200&ssl=1&quality=75"></div><p align="center"><em>平价超市消费满25元 持CHAS蓝橙卡每周可免费领全麦面包</em></p>
+
+平价集团总裁韦朴（Vipul Chawla）说：“我们希望通过延长鸡蛋和冷冻鸡肉的低价优惠，让各家各户在接下来的佳节期间，无须担心这两款商品涨价，也能继续节省开支。”
+
+平价集团日前也宣布， 将每周购物折扣计划延续至2027年底 。其中，社保援助计划（CHAS）蓝卡和橙卡持卡人每周指定日享有的6%加码折扣，将延长至2027年2月26日，之后恢复为3%，直至年底。
+
+標籤：平价集团、平价超市、鸡蛋、鸡肉、优惠、消费者
+
+
+---
 ### 擦碰施工围栏 巴士后车门爆裂
 
 *2026-12-30 10:40｜黄俊贤*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5e433c84b33bba61ab6d93c6ef052a1db3eaeabbaa2e57d673bcb50be3d3480a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5e433c84b33bba61ab6d93c6ef052a1db3eaeabbaa2e57d673bcb50be3d3480a?w=1200&ssl=1&quality=75"></div>
 
 因擦碰到施工围栏，一辆SMRT巴士后车门爆裂。 （取自“只有亿点胖”小红书）
 
@@ -24,7 +52,7 @@
 
 *2026-12-30 10:13｜姚可嘉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F23759d18f26d6693ff95f4712f8c6906d1c8b66de960661536271d8a78086202%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>这起事件发生在2026年8月15日下午约4时37分，地点在马林百列乐斯广场（Roxy Square）购物中心的一家咖啡店。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/23759d18f26d6693ff95f4712f8c6906d1c8b66de960661536271d8a78086202?w=1200&ssl=1&quality=75"></div><p align="center"><em>这起事件发生在2026年8月15日下午约4时37分，地点在马林百列乐斯广场（Roxy Square）购物中心的一家咖啡店。 （档案照片）</em></p>
 
 涉嫌在咖啡店推倒本地老字号“美樱云吞面”老摊主，40岁男子被控上法庭。由于公开被告身份可能导致他的孩子身份曝光，法官批准辩方律师申请，发出禁止披露令，禁止媒体报道被告身份。
 
@@ -36,9 +64,9 @@
 
 控方在庭上援引《儿童与青少年法令》，申请禁止披露令（gag order），但仅要求禁止披露被告孩子的身份。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F794ecc01d0e3c0da4b93dcc7ab188d5f1b155042db612490cccc3fa4e0a86ec4&q=75"></div><p align="center"><em>云吞面老摊主摸女童头遭推倒致骨折 40岁男子周三被控蓄意伤人</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/794ecc01d0e3c0da4b93dcc7ab188d5f1b155042db612490cccc3fa4e0a86ec4?w=1200&ssl=1&quality=75"></div><p align="center"><em>云吞面老摊主摸女童头遭推倒致骨折 40岁男子周三被控蓄意伤人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19f6d3848938b1f81ab7f4db0dea673b95b5c1f79e6fb203cca02be3f1c0ee78&q=75"></div><p align="center"><em>被推倒背部骨折后复工 老摊主坦言不敢再摸小孩头</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/19f6d3848938b1f81ab7f4db0dea673b95b5c1f79e6fb203cca02be3f1c0ee78?w=1200&ssl=1&quality=75"></div><p align="center"><em>被推倒背部骨折后复工 老摊主坦言不敢再摸小孩头</em></p>
 
 不过，被告的代表律师指出，这起案件备受媒体关注，被告的女儿也受到影响，一旦媒体报道被告的身份，孩子的身份也可能曝光，因此申请扩大禁止披露令的范围。
 
@@ -62,7 +90,7 @@
 
 *2026-12-30 09:22｜郑智浩*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e694c976e288aebd0579df00f3f900d6c16d6205e1890a99ac3c03450c3cee3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>《联合早报》梳理各项消费券、积分和扣税措施的适用条件及截止日期，方便读者掌握哪些福利即将到期、哪些仍可留待明年使用。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0e694c976e288aebd0579df00f3f900d6c16d6205e1890a99ac3c03450c3cee3?w=1200&ssl=1&quality=75"></div><p align="center"><em>《联合早报》梳理各项消费券、积分和扣税措施的适用条件及截止日期，方便读者掌握哪些福利即将到期、哪些仍可留待明年使用。 （档案照片）</em></p>
 
 2027年即将到来，你手中的消费券都用完了吗？想要减轻明年的个人所得税负担，又有哪些事项须赶在年底前办妥？
 
@@ -78,7 +106,7 @@
 
 2026年1月，每户新加坡公民家庭获发300元社理会 邻里购物券 。这批购物券将在年底到期。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F30409c0fd6bf3aba0dcc7a2185f7705ce407762c55ef12c79aea2447b11fd866&q=75"></div><p align="center"><em>公民和永久居民为自己或符合条件的亲人现金填补特别户头或退休户头，或符合规定的保健储蓄户头，可享所得税减免。（档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/30409c0fd6bf3aba0dcc7a2185f7705ce407762c55ef12c79aea2447b11fd866?w=1200&ssl=1&quality=75"></div><p align="center"><em>公民和永久居民为自己或符合条件的亲人现金填补特别户头或退休户头，或符合规定的保健储蓄户头，可享所得税减免。（档案照片）</em></p>
 
 新加坡公民和永久居民以现金填补自己或符合条件的亲人的 公积金 特别户头（55岁以下）或退休户头（年满55岁），或符合规定的保健储蓄户头，可享有个人所得税减免。
 
@@ -100,7 +128,7 @@
 
 2026年6月，每户公民家庭获发另一笔500元社理会邻里购物券，有效期至2027年底，与2026年1月发放的300元购物券不同。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F28c45032405ac9684ad0b946e4281635144027cf300da4c2d3bf2b939f5dcbdc&q=75"></div><p align="center"><em>公众可使用气候优惠券购买12类符合条件的节能和省水产品，包括冰箱、冷气机、洗衣机等。（档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/28c45032405ac9684ad0b946e4281635144027cf300da4c2d3bf2b939f5dcbdc?w=1200&ssl=1&quality=75"></div><p align="center"><em>公众可使用气候优惠券购买12类符合条件的节能和省水产品，包括冰箱、冷气机、洗衣机等。（档案照片）</em></p>
 
 居住在组屋的公民和永久居民家庭，分别在2024年4月和2025年4月获发300元和100元气候优惠券。计划2025年4月也扩大至居住在私人住宅的公民家庭，让这些家庭同样可领取400元气候优惠券。
 
@@ -399,44 +427,6 @@
 粗略估算，柔佛河大桥至德光岛北岸的直线距离大约14公里。尸体相信在海里漂移了超过14公里之后，才在我国海域被人发现。
 
 標籤：民生民声、殡葬业
-
-
----
-### 骗两名前海军同袍逾百万元 男子设假投资局判监33月
-
-*2026-12-29 21:15｜黄诗雨*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe1dc08f2ee346a2e036b149267ec3029628df9bb6d15701b7207faede2d45c6b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>被告叶伟鸿因在四年内以虚假投资协议骗取两名海军前同袍超过100万元，最终被判以33个月监禁。 （新明日报）</em></p>
-
-四年内以超过200份虚假投资协议骗取两名海军前同事逾百万元，54岁男子被判坐牢33个月。
-
-被告叶伟鸿（译音）共面对六项欺诈控罪，他星期二（12月29日）在国家法院承认其中两项，余项交由法官下判时纳入考量。
-
-案情显示，被告与两名受害人早年在 新加坡海军 部队服役时相识。
-
-2014年，被告与第一名受害人通过脸书重新取得联系，自称在美股市场交易获利颇丰，并询问对方是否有兴趣加入投资。
-
-2015年初，受害人投入5000元试水，收到被告转回的6280元，因此放下戒心。2016年6月，被告再次游说受害人投资。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd795ffefed8690a4d979e1b113bf12bdf347cf871d35385c375cbd9bd802fbb6&q=75"></div><p align="center"><em>还赌债支付娱乐开销 健身房前董事失信公司兼骗顾客投资近56万元</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F6acaed06137cdc6cd2126a08e73577446cbda04b0970c0a03cbd12af552363f1&q=75"></div><p align="center"><em>冒用逾35客户身份 车商骗289万元挥霍</em></p>
-
-之后，仅在2017年一年内，被告便通过电邮与受害人达成81份虚假协议。
-
-被告在这些协议中承诺，在规定期限内给予受害人1万5000%至3万2000%的巨额回报，诱使对方转账共29万5900元。
-
-除了2017年的转账外，受害人也在2016年6月7日至2019年2月5日期间，根据类似电邮协议陆续向被告转账23万6300元。
-
-被告以相同手法欺骗第二名受害人，通过虚假电邮协议诱使对方陆续转账共39万9000元。
-
-2016年1月7日至6月9日期间，这名受害人又根据相似协议向被告转账共18万8500元。
-
-被告事后仅退还这名受害人部分本金，即18万1900元。
-
-控方指出，这些“投资”从未产生收益。尽管被告已向两名受害人分别赔偿11万8500元和29万1900元，但他四年间反复作案、涉案金额庞大，且以金融术语和虚假小额回酬精心设局，严重背弃前海军同袍的信任，因此控方促请法官判以24个月监禁。
-
-標籤：投资、法庭新闻、欺诈
 
 
 ---
@@ -1076,23 +1066,23 @@ Lord Abbett & Co.投资组合经理兼全球利率业务主管特劳布（Leah T
 
 *2026-12-30 10:48｜罗美琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F392b8244147cf60c14be8d6688ff5b89b097ffd2a8b15c1b3ac4c28bfb991c76%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>路透社引述知情人士的话报道，美国石油学会（American Petroleum Institute）数据显示，美国的原油库存上星期增加了850万桶，而市场也正等待美国能源信息署星期三发布的每周库存报告。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F392b8244147cf60c14be8d6688ff5b89b097ffd2a8b15c1b3ac4c28bfb991c76%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>路透社引述知情人士的话报道，美国石油学会（American Petroleum Institute）数据显示，美国的原油库存上星期增加850万桶，市场也正等待美国能源信息署星期三发布的每周库存报告。 （路透社）</em></p>
 
 尽管也门 胡塞武装 对沙特阿拉伯设施发动新袭击， 油价 星期三（12月30日）不升反降， 布伦特原油 和西得克萨斯中质原油（WTI）跌近0.9%。
 
-路透社引述知情人士的话报道，美国石油学会（American Petroleum Institute）数据显示，美国的原油库存上星期增加了850万桶，而市场也正等待美国能源信息署（US Energy Information Administration）星期三发布的每周库存报告。
+路透社引述知情人士的话报道，美国石油学会（American Petroleum Institute）数据显示，美国的原油库存上星期增加850万桶，市场也正等待美国能源信息署（US Energy Information Administration）星期三发布的每周库存报告。
 
-库存增加或使到市场对沙特阿拉伯胡塞武装的新一轮袭击，以及美国对古巴的袭击不以为意。
+原油库存增加，或使市场对胡塞武装对沙特的新一轮袭击，以及美国对古巴的袭击不以为意。
 
 也门胡塞武装星期二（29日）称对沙特阿拉伯南部的奈季兰（Najran）、吉赞（Jazan）的能源设施展开袭击；阿美（Aramco）位于延布（Yanbu）东部的油泵站也发出警告必须撤离所有沙特港口。
 
-此外，美国对古巴的军事打击加剧了不确定性，马塔多尔经济咨询公司警告，该地区可能成为另一个瓶颈。但这对油价上涨的影响只是昙花一现。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5ee822a4a4d89c9c6ec0dbb238e863c2e9bde5962b50e706f76f1a028f2eb10&q=75"></div><p align="center"><em>霍尔木兹海峡冲突升级推高油价 朝每桶96美元攀升</em></p>
+此外，美国对古巴的军事打击加剧不确定性，马塔多尔经济咨询公司警告，地区可能成为另一个瓶颈。但这对油价上涨的影响只是昙花一现。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F71442aa0e352baea7b22cbba2522d6f18a0ba6cc4b8ce2ba8964713fd2b76a28&q=75"></div><p align="center"><em>美国排除立即攻打伊朗 油价下跌逾3%</em></p>
 
-截至星期三早上10时30分，布伦特原油下跌了0.88%，每桶报86.4美元（112.37新元），西得克萨斯中质原油的价格则跌0.9%，每桶报78.22美元。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5ee822a4a4d89c9c6ec0dbb238e863c2e9bde5962b50e706f76f1a028f2eb10&q=75"></div><p align="center"><em>霍尔木兹海峡冲突升级推高油价 朝每桶96美元攀升</em></p>
+
+截至星期三早上10时30分，布伦特原油下跌了0.88%，每桶报86.4美元（约112.37新元），西得克萨斯中质原油的价格则跌0.9%，每桶报78.22美元。
 
 標籤：油价、沙特阿拉伯、胡塞武装、布伦特原油
 

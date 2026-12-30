@@ -22,18 +22,6 @@
 
 
 ---
-### 除夕金光大道一帶禁飛無人機
-
-*2026-12-30 08:44｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd3a7b8f9e5cd2182b596e71981a44f15.jpg&q=75"></div>
-
-(澳門電台消息) 除夕倒數活動期間，路氹金光大道一帶禁飛無人機。
-
-民航局發出通告，基於安全考慮及確保跨年倒數活動順利舉行，明日 (31日) 傍晚 6時至元旦 (1月 1日) 清晨 6時，巴黎人酒店無人機表演區域中心點 800米半徑範圍內禁止無人機飛行，執行緊急救援、警務行動的警務單位無人機，以及獲民航局許可為活動表演及拍攝的無人機除外。 (曾雪菲 雷翠雲)
-
-
----
 ### 梁文昌視察除夕活動安保與口岸部署
 
 *2026-12-30 10:00｜澳廣視 TDM（澳門廣播電視）*
@@ -58,7 +46,7 @@
 
 *2026-12-30 09:59｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F07497f7fa087ef8c317c9776fc27c7ac.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/07497f7fa087ef8c317c9776fc27c7ac.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 本台時事節目《澳門講場》探討職技培訓和生涯規劃。出席的工聯職業培訓及就業輔導委員會主任梁孫旭表示，本澳勞動市場人力資源需求逐漸趨向專業化、技術化、科技化和跨領域，失業主要集中在經驗不足的青年，以及對科技、資訊科技、人工智能不適應的中高齡人士。他希望政府未來加強培訓，並持續在本澳大型企業、公共事業單位、大學等發掘更多崗位給予本地人。
 
@@ -72,11 +60,11 @@
 
 *2026-12-30 10:35｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F619861821bc91393796eb82983913186.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/619861821bc91393796eb82983913186.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F85f5494fe26d065c2f5275b31dd05409.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/85f5494fe26d065c2f5275b31dd05409.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F062b240a09876ab578df638ae8a4befa.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/062b240a09876ab578df638ae8a4befa.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 運輸工務司司長譚偉文在《新安全》雜誌澳門專刊發表題為“以基礎建設韌性守護祖國掌上明珠”的署名文章，指出澳門運輸工務範疇堅定不移貫徹總體國家安全觀，以人民安全為宗旨、以經濟安全為基礎，把總體國家安全觀落實到城市建設的全過程，從保障民生安全及促進經濟發展 2個維度推進基礎設施韌性建設，實現高質量發展和高水平安全雙向賦能、協同並進。
 
@@ -95,6 +83,22 @@
 (澳門電台消息) 有三盞燈小販區的檔主在《澳門講場》反映，每晚都有人於攤檔附近便溺，搞到臭氣熏天，造成衛生問題，希望政府關注。特派員去現場睇過......
 
 請點擊連結收看：
+
+
+---
+### 幼兒首次入學下週三起登記
+
+*2026-12-30 11:15｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1a237b3c7ac2b971f34ec5c48c2e3976.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dd50fa1edc8dda89027718d771d9392a.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 2027/2028學年幼兒首次入學中央登記於明年 (2027年) 1月 6日至 15日接受登記，各校入學面談安排於明年 3月 1日至 30日，明年 4月 7日起正取生名單公布，各校候補生名單則於 4月 10日公布。
+
+教育及青年發展局非高等教育廳代廳長余漢生預計，新學年約 3,400人適齡入讀幼兒教育一年級，有 63所學校招生，家長可為子女報讀最多 6所本澳學校，以及 1所橫琴澳人子弟學校，可透過“一戶通”或教青局網頁辦理。另外，上學年 9成幼兒獲錄取為正取生。
+
+教青局小學及幼兒教育處處長賈詩燕提到，新學年適齡入學幼兒與本學年 (2026/2027學年)相若，少子化影響下，部分學校出現合併、轉型，令新學年參與招生學校減少 2所。當局將持續與各校保持緊密溝通，因應每間學校實際收生狀況適當調整班級規模，以及因校制訂多元措施，密切跟進各校運作情況。 (李惠珊 雷翠雲)
 
 
 ---
@@ -202,6 +206,18 @@
 
 
 ---
+### 除夕金光大道一帶禁飛無人機
+
+*2026-12-30 08:44｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d3a7b8f9e5cd2182b596e71981a44f15.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 除夕倒數活動期間，路氹金光大道一帶禁飛無人機。
+
+民航局發出通告，基於安全考慮及確保跨年倒數活動順利舉行，明日 (31日) 傍晚 6時至元旦 (1月 1日) 清晨 6時，巴黎人酒店無人機表演區域中心點 800米半徑範圍內禁止無人機飛行，執行緊急救援、警務行動的警務單位無人機，以及獲民航局許可為活動表演及拍攝的無人機除外。 (曾雪菲 雷翠雲)
+
+
+---
 ### 安理會商討古巴局勢 中俄譴責美襲古巴
 
 *2026-12-30 08:11｜澳廣視 TDM（澳門廣播電視）*
@@ -288,15 +304,15 @@
 
 *2026-12-30 06:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3f69e47a1349ba831d584c0a51974d31.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3f69e47a1349ba831d584c0a51974d31.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb275d8a6f7175757bfe59b60927b18ce.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b275d8a6f7175757bfe59b60927b18ce.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc23f749b41b619768fefd536ca046f5f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c23f749b41b619768fefd536ca046f5f.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb2e0b3751c8e390950076c99ce788f29.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b2e0b3751c8e390950076c99ce788f29.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1e9f9fb401b3121d577a81e8e956640a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1e9f9fb401b3121d577a81e8e956640a.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 警察總局局長梁文昌率領治安警察局局長伍素萍等，視察西灣湖廣場、官也街、金光大道等除夕倒數活動場地，以及橫琴口岸澳門口岸區，了解安保、交通、人潮疏導和通關分流安排。
 
@@ -731,19 +747,3 @@
 旅遊局局長文綺華：“譬如像月初的南方航空也開了澳門至廣州的線路，其實這條線路著重不是去廣州的短線，而是透過廣州能夠去更廣闊的一個地方。”
 
 至於明年，她表示會繼續線上線下並行，深化與國家文旅部合作，包括將參與國家文旅部駐巴黎文化中心的當地春節活動，藉此在長線市場推廣“一程多站”旅遊。
-
-
----
-### 六承批公司三年間非博投資逾260億元
-
-*2026-12-29 19:01｜澳廣視 TDM（澳門廣播電視）*
-
-特區政府公佈《2023至2025年娛樂場幸運博彩經營批給合同檢討總結摘要》，非博彩投資逾260.4億澳門元，國際客源收入持續上升。博彩監察協調局表示，標誌著“新博彩法”實施後首輪三年期幸運博彩經營批給合同檢討工作順利完成。
-
-博彩監察協調局表示，根據新博彩法規定，承批公司“須每三年接受博彩監察協調局對批給合同總體履行情況的檢討”。2023至2025年期間，六間承批公司累計投入非博彩項目金額達260.4億澳門元，涵蓋吸引外國客源、會議展覽、娛樂表演、體育盛事、文化藝術、主題遊樂、海上旅遊及其他共11個領域，有效拉動旅客及居民非博彩消費總額達212億澳門元，反映承批公司非博彩投資在吸引多元客源、推動經濟適度多元發展已初見成效。
-
-為鼓勵開拓國際市場，政府依法規定批准合共減免撥款5.75億澳門元。數據反映，由國際旅客所產生的博彩毛收入持續上升，承批公司積極開拓國際客源市場。各承批公司在三年間持續支持本地中小企業發展、聘用殘疾人士，並在公益、教育、科研、環保、文化、體育及推行負責任博彩等已積極履行承諾。
-
-自新博彩法實施以來，特區政府始終堅持將國家安全和社會穩定放在首位。在監管與合規方面，特區政府持續強化博彩業監管制度，跨部門通報及協作機制持續運作，聯合打擊博彩相關犯罪，娛樂場內外非法活動已得到有效管控。六間承批公司依法合規經營，已基本履行批給合同條款規定，博彩中介准照及合作人數量亦維持平穩，博彩市場規模維持適度，行業穩健發展，整體治安情況穩定良好。
-
-特區政府將繼續強化常態化監察機制，嚴格督導承批公司落實各項合同義務，尤其在優化客源結構、深化非博彩投資方面加大力度，務實推進澳門建設世界旅遊休閒中心的長遠目標。

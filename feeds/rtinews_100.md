@@ -1,3 +1,33 @@
+### 民眾黨立委提案大砍TaiwanPlus預算 朝野無共識保留送協商
+
+*2026-12-30 11:12｜江昭倫*
+
+[Rti央廣新聞] 立法院教育及文化委員會今天(30日)審查文化部116年度預算，民眾黨立委蔡春綢針對TaiwanPlus編列的8億...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/7fad6fbb-497e-4433-a3bc-f8d05f06a7fb.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>立法院教育及文化委員會30日審查文化部116年度預算，民眾黨立委蔡春綢針對TaiwanPlus編列的8億500萬元預算，原提案減列7億元，後改為減列5億元、凍結2億元。(翻攝國會頻道)</em></p>
+
+立法院教育及文化委員會今天(30日)審查文化部116年度預算，民眾黨立委蔡春綢針對TaiwanPlus編列的8億500萬元預算，原提案減列7億元，後改為減列5億元、凍結2億元，主張整合公共媒體資源，引發民進黨立委吳思瑤、陳培瑜反對，認為不應讓TaiwanPlus就此退場。由於朝野未能取得共識，召委葉元之最後裁示，相關預算保留，送朝野黨團協商。
+
+文化部116年度編列8億500萬元，補助公視基金會辦理TaiwanPlus營運等業務，民眾黨立委蔡春綢提案減列7億元。蔡春綢指出，經初步比對，TaiwanPlus與中央社新聞內容重疊約13.3%，與公視重疊約43.3%，質疑每年耗資逾8億元維持獨立平台的必要性。
+
+蔡春綢強調，她支持台灣向國際發聲，但政府應整合資源、降低營運成本。蔡春綢：『(原音)新聞的觀點可以多元，編輯自主應該要保障，但是採訪的素材、新聞畫面，還有國際通訊這一塊以及後勤設備，為什麼不能整合共享呢？』
+
+蔡春綢原主張保留約1億元，用於人力資遣及善後工作，並提及TaiwanPlus現行營運模式退場的必要性，後改為提議減列5億元、凍結2億元，再視後續處理情形決定是否解凍。
+
+召委葉元之也質疑TaiwanPlus歷年投入數十億元的必要性，認為可將具成效的內容集中於公視頻道播出。
+
+民進黨立委吳思瑤則直言，蔡春綢即使修改提案，仍有7億元預算難以動支。她指出，TaiwanPlus製播節目達650個小時，其中63.2%為即時性、消耗性較高的新聞內容，但TaiwanPlus不應侷限於新聞製播，更應投入紀錄片、戲劇等多元內容，向國際呈現台灣觀點。
+
+蔡春綢隨後澄清，她並非要求TaiwanPlus退場，而是希望透過資源整合及人力調整降低成本。
+
+民進黨立委陳培瑜則指出，蔡春綢確實提及「人力資遣」及「退場」，立法院應針對TaiwanPlus國際行銷、績效指標、組織管理及新聞專業等面向加強監督，而非直接大砍預算。陳培瑜：『(原音)我們可以持續監督、持續討論，在很多的指標、在很多的方向跟很多的發展上，我們都可以有自己的看法，但千萬不要讓TaiwanPlus就此退場。』
+
+由於朝野對TaiwanPlus未來定位及預算規模仍有歧見，召委葉元之最後裁示，相關預算保留，送朝野黨團協商。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 經數年延宕 歐盟「反砍伐森林產品規則」正式上路
 
 *2026-12-30 10:49｜吳寧康*
@@ -54,37 +84,15 @@
 
 *2026-12-30 10:43｜王照坤*
 
-[Rti央廣新聞] 針對美國總統川普(Donald Trump)最近的涉台言論，外交部已多次透過新聞回應、記者會及正式新聞稿公開說...
+[Rti央廣新聞] 針對美國總統川普最近的涉台言論，外交部已多次透過新聞回應、記者會及正式新聞稿公開說明我國政府立場...
 
 <div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ba464369-0ca9-406c-a9ac-d9cdea5a85b5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>外交部表示，美國是台灣維護區域和平穩定的重要盟友，台灣則是美國鞏固AI領導地位不可或缺的核心夥伴。(央廣檔案/記者王照坤 攝)</em></p>
 
-針對美國總統川普(Donald Trump)最近的涉台言論，外交部已多次透過新聞回應、記者會及正式新聞稿公開說明我國政府立場，而外交部次長陳明祺也利用宴請美國聯邦眾議員金映玉的場合，特別強調美國是台灣重要盟友，台灣則是美國核心夥伴，台灣與美國具有共同目標與利益。 美國總統川普近日有關台灣的發言引發議論，外交部已數度表達我國立場，外交部政務次長陳明祺29日設宴款待美國聯邦眾議院外交委員會「亞太」小組主席金映玉時，也藉該場合及外交部發出的新聞稿強調，台美具有共同目標與利益，美國是台灣維護區域和平穩定的重要盟友，台灣則是美國鞏固AI領導地位不可或缺的核心夥伴。
+針對美國總統川普最近的涉台言論，外交部已多次透過新聞回應、記者會及正式新聞稿公開說明我國政府立場，而外交部次長陳明祺也利用宴請美國聯邦眾議員金映玉的場合，特別強調美國是台灣重要盟友，台灣則是美國核心夥伴，台灣與美國具有共同目標與利益。 美國總統川普(Donald Trump)近日有關台灣的發言引發議論，外交部已數度表達我國立場，外交部政務次長陳明祺29日設宴款待美國聯邦眾議院外交委員會「亞太」小組主席金映玉(Young Kim)時，也藉該場合及外交部發出的新聞稿強調，台美具有共同目標與利益，美國是台灣維護區域和平穩定的重要盟友，台灣則是美國鞏固AI領導地位不可或缺的核心夥伴。
 
 外交部重申，中國持續升高區域情勢，尤其在我國東部海域不斷進行灰色地帶侵擾，已對區域穩定構成重大挑戰，因此台灣會持續致力強化自我防衛能力，除增加國防預算、提升全社會防衛韌性外，也將與美國等理念相近夥伴合作維護區域和平與穩定。外交部發言人蕭光偉說：『(原音)台灣有能力、也有意願維護彼此的共生夥伴關係，但也要呼籲供應鏈夥伴應共同投注心力、強化合作。』
 
 至於「相關錯誤言論」，外交部再次表示，台灣與美國的溝通管道暢通，彼此會就相關議題進行對話，確保雙方關係穩定深化以及台海和平穩定。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### MyData近46萬筆戶籍資料疑外洩 今起開放查詢
-
-*2026-12-30 10:43｜蔡芃敏*
-
-[Rti央廣新聞] 數發部MyData系統日前發生資安事件，駭客疑似利用AI工具繞過身分驗證機制，藉由連接內政部戶籍資料庫與...
-
-2026-12-30 10:43(12-30 10:45更新)
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ced2b7f1-6511-48e1-9dd8-216a588864ad.jpg?w=800&ssl=1&quality=75"></div>
-
-數發部MyData系統日前發生資安事件，民眾30日起可上網查詢個人資料是否受到影響。
-
-數發部MyData系統日前發生資安事件，駭客疑似利用AI工具繞過身分驗證機制，藉由連接內政部戶籍資料庫與MyData系統的應用程式介面(API)，取得戶籍及身分證相關資料，估計近46萬筆戶籍資料可能遭不當下載或讀取。
-
-民眾30日起可上網查詢個人資料是否受到影響，民眾可至網站查詢。
-
-數發部提醒，為避免民眾遭詐騙，數發部不會以手機簡訊、電子郵件或其他方式主動通知當事人。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -1006,6 +1014,28 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 
 ---
+### MyData近46萬筆戶籍資料疑外洩 今起開放查詢
+
+*2026-12-30 10:43｜蔡芃敏*
+
+[Rti央廣新聞] 數發部MyData系統日前發生資安事件，駭客疑似利用AI工具繞過身分驗證機制，藉由連接內政部戶籍資料庫與...
+
+2026-12-30 10:43(12-30 10:45更新)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fced2b7f1-6511-48e1-9dd8-216a588864ad.jpg&q=75"></div>
+
+數發部MyData系統日前發生資安事件，民眾30日起可上網查詢個人資料是否受到影響。
+
+數發部MyData系統日前發生資安事件，駭客疑似利用AI工具繞過身分驗證機制，藉由連接內政部戶籍資料庫與MyData系統的應用程式介面(API)，取得戶籍及身分證相關資料，估計近46萬筆戶籍資料可能遭不當下載或讀取。
+
+民眾30日起可上網查詢個人資料是否受到影響，民眾可至網站查詢。
+
+數發部提醒，為避免民眾遭詐騙，數發部不會以手機簡訊、電子郵件或其他方式主動通知當事人。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 普發1萬時程出爐 5管道領取、1/20起分流登記
 
 *2026-12-23 19:05｜張緒華*
@@ -1140,7 +1170,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 渣打銀行日前公告修改《開戶總約定書》，將新增「帳戶管理費」，從2027年2月15日起生效。一般帳戶若月...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F957231f5-6e65-457a-a05a-82e42312842d.jpg&q=75"></div><p align="center"><em>渣打銀行擬新增分級帳戶管理費，一般帳戶月均資產未達50萬元者月收100元，引發討論後改口尚無收費時程。資料照</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/957231f5-6e65-457a-a05a-82e42312842d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>渣打銀行擬新增分級帳戶管理費，一般帳戶月均資產未達50萬元者月收100元，引發討論後改口尚無收費時程。資料照</em></p>
 
 渣打銀行日前公告修改《開戶總約定書》，將新增「帳戶管理費」，從2027年2月15日起生效。一般帳戶若月均資產未達新台幣50萬元，擬每月收取100元，引發熱議。金管會今天(29日)在回覆媒體提問時表示，會設兩條件把關，避免渣打銀違反公平待客原則。
 
@@ -1162,7 +1192,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 近期有民眾在通訊軟體LINE收到「2027年最新稅務審查通告，請電腦查閱.zip」的不明壓縮檔，數發部資安署...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9ddd418c-778e-491d-b822-11f09dc1328e.jpg&q=75"></div><p align="center"><em>近期LINE流傳「2027年最新稅務審查通告，請電腦查閱.zip」及「2026年違規違紀人員稽查名單公示，請在電腦端查閱.zip」等不明壓縮檔，資安署提醒民眾切勿任意下載或開啟。示意圖。(圖：翻攝LINE官網)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9ddd418c-778e-491d-b822-11f09dc1328e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>近期LINE流傳「2027年最新稅務審查通告，請電腦查閱.zip」及「2026年違規違紀人員稽查名單公示，請在電腦端查閱.zip」等不明壓縮檔，資安署提醒民眾切勿任意下載或開啟。示意圖。(圖：翻攝LINE官網)</em></p>
 
 近期有民眾在通訊軟體LINE收到「2027年最新稅務審查通告，請電腦查閱.zip」的不明壓縮檔，數發部資安署今天(29日)表示，這類檔案暗藏惡意程式，提醒民眾切勿任意下載或開啟陌生人透過LINE傳送的壓縮檔，即便是親友傳送的檔案，也應保持查證習慣，以免誤觸資安陷阱。
 
@@ -1186,7 +1216,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 美國對古巴發動精準攻擊，升高政治緊張情勢，雖然對股市干擾有限，但避險情緒推升美元指數走強，亞洲貨...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb3979a6d-e353-4efa-a22e-22a4eedfdcbd.jpg&q=75"></div><p align="center"><em>新台幣兌美元今天(29日)收盤為33.025元，微升0.6分，匯價連4升。由於歐美聖誕假期效應持續，匯市量能持續低迷，創下今年新低量。示意圖。 (圖：中央社)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b3979a6d-e353-4efa-a22e-22a4eedfdcbd.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新台幣兌美元今天(29日)收盤為33.025元，微升0.6分，匯價連4升。由於歐美聖誕假期效應持續，匯市量能持續低迷，創下今年新低量。示意圖。 (圖：中央社)</em></p>
 
 美國對古巴發動精準攻擊，升高政治緊張情勢，雖然對股市干擾有限，但避險情緒推升美元指數走強，亞洲貨幣相對承壓。新台幣兌美元今天(29日)收盤為33.025元，微升0.6分，匯價連4升。由於歐美聖誕假期效應持續，匯市量能持續低迷，創下今年新低量。
 
@@ -1212,7 +1242,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 數發部今天(29日)指出，MyData系統服務在16日出現異常，超過45.8萬筆戶籍資料可能遭不當下載或讀取，疑...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ced2b7f1-6511-48e1-9dd8-216a588864ad.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>數發部在12月16日發現MyData系統服務量異常升高，經檢查研判疑有個資外洩情形，隨即依《資通安全管理法》規定，在1小時內向資安署及行政院通報第3級資通安全事件，並立即採取措施阻斷駭客攻擊。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fced2b7f1-6511-48e1-9dd8-216a588864ad.jpg&q=75"></div><p align="center"><em>數發部在12月16日發現MyData系統服務量異常升高，經檢查研判疑有個資外洩情形，隨即依《資通安全管理法》規定，在1小時內向資安署及行政院通報第3級資通安全事件，並立即採取措施阻斷駭客攻擊。</em></p>
 
 數發部今天(29日)指出，MyData系統服務在16日出現異常，超過45.8萬筆戶籍資料可能遭不當下載或讀取，疑似外洩資料涉及戶籍及身分證資訊。數發部研判駭客利用AI工具繞過身分驗證機制，目前已報請調查局立案調查，並將在30日上午10時起開放民眾查詢，確認個人資料是否受到影響。
 
@@ -1236,7 +1266,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 國內高資產財富管理市場持續擴大。金管會今天(29日)發布統計，截至2026年11月底，國銀高資產客戶管理資...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F8e6ed364-89c5-4caf-b119-1aa1121e30a6.jpg&q=75"></div><p align="center"><em>金管會統計，截至2026年11月底，國銀高資產客戶管理資產規模(AUM)達新台幣3兆5,230億，單月增加1,722億；不過，資產配置中的存款占比持續下降，創有統計以來新低。示意圖。(圖：Pixabay)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/8e6ed364-89c5-4caf-b119-1aa1121e30a6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>金管會統計，截至2026年11月底，國銀高資產客戶管理資產規模(AUM)達新台幣3兆5,230億，單月增加1,722億；不過，資產配置中的存款占比持續下降，創有統計以來新低。示意圖。(圖：Pixabay)</em></p>
 
 國內高資產財富管理市場持續擴大。金管會今天(29日)發布統計，截至2026年11月底，國銀高資產客戶管理資產規模(AUM)達新台幣3兆5,230億，單月增加1,722億；不過，資產配置中的存款占比持續下降，創有統計以來新低。金管會分析，這顯示在投資市場氣氛轉好下，高資產客戶傾向將手中的存款資金挪移至高收益型商品，以追求較高的投資報酬。
 
@@ -1260,7 +1290,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 台灣面臨少子化及高齡化雙重挑戰，中研院今天(29日)公布最新調查顯示，養育成本過高、薪資太低及房價過...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe7305cdd-72b4-4cce-89a1-8d0552cce487.jpg&q=75"></div><p align="center"><em>中研院最新調查顯示，養育成本過高、薪資太低及房價過高是民眾不願生養子女的主要原因。示意圖。(Unsplash圖庫)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e7305cdd-72b4-4cce-89a1-8d0552cce487.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中研院最新調查顯示，養育成本過高、薪資太低及房價過高是民眾不願生養子女的主要原因。示意圖。(Unsplash圖庫)</em></p>
 
 台灣面臨少子化及高齡化雙重挑戰，中研院今天(29日)公布最新調查顯示，養育成本過高、薪資太低及房價過高是民眾不願生養子女的主要原因，甚至有超過3成5的民眾認為即使政府每月補助每名子女新台幣1萬元，仍不足以構成生育誘因。至於長照政策，民眾最期待政府提高家庭照顧者的現金補助，其次是提供短期看護服務，以填補照顧空窗期。
 
@@ -1286,7 +1316,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 雲端運算公司Megaspeed因涉嫌共謀轉移伺服器，28日遭新加坡檢方起訴，其中一項指控涉及向Superphi公...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5122677b-992b-4d10-8802-fb9866be8f7e.jpg&q=75"></div><p align="center"><em>雲端運算公司Megaspeed因涉嫌共謀轉移伺服器遭新加坡檢方起訴，其中一項指控涉及華碩伺服器。(資料照/中央社)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5122677b-992b-4d10-8802-fb9866be8f7e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雲端運算公司Megaspeed因涉嫌共謀轉移伺服器遭新加坡檢方起訴，其中一項指控涉及華碩伺服器。(資料照/中央社)</em></p>
 
 雲端運算公司Megaspeed因涉嫌共謀轉移伺服器，28日遭新加坡檢方起訴，其中一項指控涉及向Superphi公司出售64台搭載輝達(NVIDIA)H800晶片的華碩伺服器。華碩今天(29日)發布聲明表示，每筆交易皆依據當時施行的法規執行盡職調查與認識客戶審查；若主管機關要求提供協助，將全力配合。 華碩在官網發布英文聲明指出，「我們不對個別實體或正在法院審理中的案件發表評論。我們在每筆交易進行時，皆依據當時施行的法規執行盡職調查(Due Diligence)與認識客戶(KYC)審查；若主管機關要求我們提供協助，我們將全力配合。」 根據外媒報導，過去曾由中國女商人黃樂參與領導的Megaspeed，處於輝達先進晶片疑似被轉運至中國以規避美國出口管制的爭議核心。 新加坡總檢察署(AGC)28日以2項與處理犯罪所得有關的罪名起訴Megaspeed，指控Megaspeed與Aperia International共謀，將576台總價1億6180萬美元(約新台幣53.5億元)的伺服器轉移給Superphi。 亞洲新聞台(CNA)報導指出，Megaspeed代表律師告訴法庭，傳票是在平安夜送達，仍需時間研讀，申請將案件展期8週。副檢察司未提出異議，案件延後至2027年2月22日審理。
 
@@ -1300,7 +1330,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 2027年即將到來，金管會今天(29日)公布保險業六大新制，將陸續上路。涵蓋「數位資安防護、保單資訊揭露...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fa2517282-b08c-4551-873f-ebbad53bfba2.jpg&q=75"></div><p align="center"><em>金管會29日公布保險業6大新制。圖為保險局副局長蔡火炎。資料照。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a2517282-b08c-4551-873f-ebbad53bfba2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>金管會29日公布保險業6大新制。圖為保險局副局長蔡火炎。資料照。</em></p>
 
 2027年即將到來，金管會今天(29日)公布保險業六大新制，將陸續上路。涵蓋「數位資安防護、保單資訊揭露、弱勢借款紓困、機車駕訓獎勵」等四大民眾有感措施，以及「放寬創投持股限制、新增專案投資事業」2項引導保險資金挹注實體經濟的法規鬆綁，全面強化保戶權益與資金運用效率。
 
@@ -1324,7 +1354,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 美國國會近期通過新的晶片管制法案，全面防堵先進晶片流入中國，美國總統川普(Donald Trump)27日改口表...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ffc8003ca-8d4b-4e06-8d4e-57f665be68d2.jpg&q=75"></div><p align="center"><em>台灣美國商會表示，台灣長期以來是美國可靠且值得信賴的經濟夥伴，其在半導體製造及先進科技領域的領導地位，有助於推動美國科技創新、提升美國產業競爭力、創造就業機會及強化全球供應鏈韌性。示意圖。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/fc8003ca-8d4b-4e06-8d4e-57f665be68d2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台灣美國商會表示，台灣長期以來是美國可靠且值得信賴的經濟夥伴，其在半導體製造及先進科技領域的領導地位，有助於推動美國科技創新、提升美國產業競爭力、創造就業機會及強化全球供應鏈韌性。示意圖。</em></p>
 
 美國國會近期通過新的晶片管制法案，全面防堵先進晶片流入中國，美國總統川普(Donald Trump)27日改口表示不會簽署也不會否決此法案，且稱晶片是中國(台灣)製造，引發討論。針對近期美國對台政策及半導體出口管制的相關發展，台灣美國商會今天(29日)發布聲明，重申台灣在美國經濟中扮演不可或缺的戰略角色，且強調維護台海和平與穩定的重要性，商會呼籲政策制定者維護長久以來奠定台美關係的穩定性、政策一致性及雙邊互信。
 
@@ -1346,7 +1376,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 台灣今年經濟成長率可望突破13%，但新台幣匯率卻未同步走強。中研院今天(29日)指出，除了外資獲利了...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe2945a1c-9680-4f65-93d6-074c44f01e7f.jpg&q=75"></div><p align="center"><em>中研院經濟所研究員兼副所長楊淑珺29日指出，台灣央行貨幣政策相較於國外央行仍偏鴿，新台幣偏弱恐加重國內通膨壓力。(楊文君攝)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e2945a1c-9680-4f65-93d6-074c44f01e7f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中研院經濟所研究員兼副所長楊淑珺29日指出，台灣央行貨幣政策相較於國外央行仍偏鴿，新台幣偏弱恐加重國內通膨壓力。(楊文君攝)</em></p>
 
 台灣今年經濟成長率可望突破 13% ，但新台幣匯率卻未同步走強。中研院今天 (29 日 ) 指出，除了外資獲利了結、國內資金赴海外投資增加，台灣央行貨幣政策相對偏鴿、也就是較為溫和，也是影響新台幣匯率的因素之一。預期明年上半年新台幣仍相對偏弱，恐加重輸入性通膨壓力。
 
@@ -1372,7 +1402,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 勞動部今天(29日)預告修正「就業服務法」第5條，未來企業徵才時，經常性薪資未達新台幣5萬元的職缺須公...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F867fa208-3139-4850-93b2-b09c5e6cbad6.jpg&q=75"></div><p align="center"><em>勞動部次長李健鴻29日說明「就業服務法」修正草案，未來企業徵才時，經常性薪資未達新台幣5萬元的職缺須公開揭示薪資，並建立動態調整機制，以保障求職者知情權。（楊文君攝）</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/867fa208-3139-4850-93b2-b09c5e6cbad6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>勞動部次長李健鴻29日說明「就業服務法」修正草案，未來企業徵才時，經常性薪資未達新台幣5萬元的職缺須公開揭示薪資，並建立動態調整機制，以保障求職者知情權。（楊文君攝）</em></p>
 
 勞動部今天(29日)預告修正「就業服務法」第5條，未來企業徵才時，經常性薪資未達新台幣5萬元的職缺須公開揭示，並建立動態調整機制，預估每3至4年調整一次。
 
@@ -1950,7 +1980,7 @@ NDAA除其他條款外，也授權採購從軍機到艦艇等各類軍事裝備�
 
 [Rti央廣新聞] 從海產店幫忙端菜的孩子，到獲頒法國藝術與文學騎士勳章的跨領域藝術家，林人中的人生，充滿一連串「從...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fdbf093e8-0214-4db2-b3d1-d38490d3b9b8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/dbf093e8-0214-4db2-b3d1-d38490d3b9b8.jpg?w=800&ssl=1&quality=75"></div>
 
 從海產店幫忙端菜的孩子，到獲頒法國藝術與文學騎士勳章的跨領域藝術家，林人中的人生，充滿一連串「從來沒想過」。
 
@@ -2042,6 +2072,8 @@ TMTG代理執行長本月接受路透社訪問時表示，他們希望進一步�
 
 [Rti央廣新聞] 美國空襲古巴首都哈瓦那，引發國際社會關切與譴責，英國和法國在聯合國安全理事會召開的緊急會議上拒絕...
 
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/61c72500-29fe-49d4-8644-66718c622908.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會29日在紐約召開緊急會議，討論美國對古巴的空襲事件。(AFP)</em></p>
+
 美國空襲古巴首都哈瓦那，引發國際社會關切與譴責，英國和法國在聯合國安全理事會召開的緊急會議上拒絕支持美軍行動，凸顯跨大西洋盟邦關係面臨新的緊張局勢。
 
 綜合法新社和路透社報導，國際強權29日警告美國，不應再對古巴發動進一步攻擊，但美國總統川普政府堅稱，美軍空襲這個由共產黨執政的島國具有正當理由。
@@ -2063,6 +2095,8 @@ TMTG代理執行長本月接受路透社訪問時表示，他們希望進一步�
 俄羅斯駐聯合國大使涅班濟亞(Vasily Nebenzya)指控美國對主權國家強加「新殖民主義」規則；中國常駐聯合國代表傅聰則呼籲華府「立即停止針對古巴的軍事行動」。
 
 在聯合國會議上，同為聯合國安全理事會常任理事國的英國及法國罕見與北約(NATO)盟友美國立場分歧，拒絕支持華府的軍事行動。
+
+英法與美立場分歧 凸顯跨大西洋盟邦緊張關係升高
 
 報導指出，從應對俄羅斯入侵烏克蘭、美國與以色列聯手攻擊伊朗、華府先前要求取得格陵蘭主權，到此次英法與美國立場分歧，在在凸顯跨大西洋盟邦之間的緊張關係持續升高。
 
@@ -2132,7 +2166,7 @@ TMTG代理執行長本月接受路透社訪問時表示，他們希望進一步�
 
 [Rti央廣新聞] 輝達(Nvidia)執行長黃仁勳請辭又回任1個月後，在華府面臨的政治麻煩日增，來自部分大客戶的競爭也越來...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F32785192-2f9f-47a9-a123-c3ae4d5773a9.jpg&q=75"></div><p align="center"><em>AI晶片大廠輝達(Nvidia)執行長黃仁勳風波未平，路透社報導，部分客戶已願意考慮採用其他廠商的晶片。圖為黃仁勳今年出席CES國際記者會。資料照片(中央社)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/32785192-2f9f-47a9-a123-c3ae4d5773a9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>AI晶片大廠輝達(Nvidia)執行長黃仁勳風波未平，路透社報導，部分客戶已願意考慮採用其他廠商的晶片。圖為黃仁勳今年出席CES國際記者會。資料照片(中央社)</em></p>
 
 輝達(Nvidia)執行長黃仁勳請辭又回任1個月後，在華府面臨的政治麻煩日增，來自部分大客戶的競爭也越來越激烈。業界人士透露，輝達客戶已願意考慮採用對手晶片，Google可望受惠。
 
@@ -2164,7 +2198,7 @@ Google及其合資企業Crux AI的發言人拒絕置評。輝達與Meta未回應
 
 [Rti央廣新聞] 美國國務卿盧比歐（Marco Rubio）在美軍打擊古巴後，據傳28日與卡斯楚孫子「小勞爾」（Raulito）通話，...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff8b8c34b-bf8d-4c1b-a094-588a3ad41bdb.jpg&q=75"></div><p align="center"><em>美國國務卿盧比歐(左)在美軍打擊古巴後，據傳28日與卡斯楚孫「小勞爾」（Raulito,右）通話。 (合成圖)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f8b8c34b-bf8d-4c1b-a094-588a3ad41bdb.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國國務卿盧比歐(左)在美軍打擊古巴後，據傳28日與卡斯楚孫「小勞爾」（Raulito,右）通話。 (合成圖)</em></p>
 
 美國國務卿盧比歐（Marco Rubio）在美軍打擊古巴後，據傳28日與卡斯楚孫子「小勞爾」（Raulito）通話，傳達美國仍盼與古巴達成協議，推動哈瓦那走向民主。盧比歐同日也表示，軍事行動是出於國安考量。
 
@@ -2200,7 +2234,7 @@ CNN先前報導，小勞爾與祖父關係密切，過去一年除與川普政�
 
 2026-12-30 09:36(12-30 09:40更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff1fee216-f16c-4dea-878a-d98de076f0c8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f1fee216-f16c-4dea-878a-d98de076f0c8.jpg?w=800&ssl=1&quality=75"></div>
 
 美國總統川普出席由美國主導的「美洲之盾」(Shield of the Americas)拉丁美洲領袖晚宴。
 
@@ -2224,7 +2258,7 @@ CNN先前報導，小勞爾與祖父關係密切，過去一年除與川普政�
 
 2026-12-30 09:05(12-30 09:09更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fad684c53-9441-45f1-b061-bb9d82942026.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ad684c53-9441-45f1-b061-bb9d82942026.jpg?w=800&ssl=1&quality=75"></div>
 
 俄烏為期48小時的聖誕節停火協議結束，烏克蘭首都基輔隨即響起空襲警報，俄羅斯再度發動彈道飛彈攻擊，居民紛紛湧入地下地鐵站避難。
 
@@ -2276,7 +2310,7 @@ CNN先前報導，小勞爾與祖父關係密切，過去一年除與川普政�
 
 2026-12-30 08:50(12-30 08:53更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F480335fa-08f4-4cb0-a3a0-131ec915421c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/480335fa-08f4-4cb0-a3a0-131ec915421c.jpg?w=800&ssl=1&quality=75"></div>
 
 巴西總統魯拉(Luis Inacio Lula da Silva)29日表示，在美國空襲哈瓦那後，他已經和古巴總統狄亞士-卡奈(Miguel Diaz-Canel)通話。 (圖:魯拉臉書)
 
@@ -2298,7 +2332,7 @@ CNN先前報導，小勞爾與祖父關係密切，過去一年除與川普政�
 
 [Rti央廣新聞] 南韓情報機構今天(30日)發表聲明指出，北韓從包括幣安(Binance)在內的海外虛擬資產公司，竊取了創紀錄...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9d8f2b8f-111c-4a4e-809e-b1f6aa420326.jpg&q=75"></div><p align="center"><em>南韓情報機構30日發表聲明指出，北韓從包括幣安(Binance)在內的海外虛擬資產公司，竊取了創紀錄的70億美元加密貨幣。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9d8f2b8f-111c-4a4e-809e-b1f6aa420326.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>南韓情報機構30日發表聲明指出，北韓從包括幣安(Binance)在內的海外虛擬資產公司，竊取了創紀錄的70億美元加密貨幣。</em></p>
 
 南韓情報機構今天(30日)發表聲明指出，北韓從包括幣安(Binance)在內的海外虛擬資產公司，竊取了創紀錄的70億美元加密貨幣。
 
@@ -2326,7 +2360,7 @@ CNN先前報導，小勞爾與祖父關係密切，過去一年除與川普政�
 
 [Rti央廣新聞] 德國多家金融機構耶誕節前後遭網路攻擊，部分民眾一度無法刷卡消費，假期結束後仍有金融服務尚未恢復。...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fa82e9e3c-1615-4d1a-a1dd-854b8d486eca.jpg&q=75"></div><p align="center"><em>德國多家金融機構耶誕節前後遭網路攻擊，部分民眾一度無法刷卡消費。(AI生成圖)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a82e9e3c-1615-4d1a-a1dd-854b8d486eca.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>德國多家金融機構耶誕節前後遭網路攻擊，部分民眾一度無法刷卡消費。(AI生成圖)</em></p>
 
 德國多家金融機構耶誕節前後遭網路攻擊，部分民眾一度無法刷卡消費，假期結束後仍有金融服務尚未恢復。歐洲中央銀行指出，人工智慧(AI)技術發展是駭客攻擊日益頻繁的原因之一，今年接獲銀行通報的網路資安事件較去年增加一倍。
 
@@ -2358,7 +2392,7 @@ CNN先前報導，小勞爾與祖父關係密切，過去一年除與川普政�
 
 [Rti央廣新聞] 中國積極布局歐洲電動車與電池產業，匈牙利成為其進軍歐洲市場的重要據點。匈牙利經濟學者艾格妮絲(Sz...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261229000157.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261229000157.jpg?w=800&ssl=1&quality=75"></div>
 
 中國積極布局歐洲電動車與電池產業，匈牙利成為其進軍歐洲市場的重要據點。匈牙利經濟學者艾格妮絲(Szunomar Agnes)指出，中國投資雖帶來資金與技術，卻可能加深匈牙利對外資依賴，也未必能帶動產業升級。隨著匈牙利政局轉變，中國在當地的經濟與外交影響力也恐不如以往。
 
@@ -2418,7 +2452,7 @@ CNN先前報導，小勞爾與祖父關係密切，過去一年除與川普政�
 
 [Rti央廣新聞] 美國總統川普(Donald Trump)28日下令對古巴發動精準打擊，馬來西亞民間團體29日晚間在吉隆坡美國大使館...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261229000168.jpg&q=75"></div><p align="center"><em>馬來西亞民間團體29日晚間在吉隆坡美國大使館前舉行抗議集會，民眾手持印有馬來西亞及古巴國旗圖案的標語牌，表達對古巴人民的支持。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261229000168.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬來西亞民間團體29日晚間在吉隆坡美國大使館前舉行抗議集會，民眾手持印有馬來西亞及古巴國旗圖案的標語牌，表達對古巴人民的支持。</em></p>
 
 美國總統川普(Donald Trump)28日下令對古巴發動精準打擊，馬來西亞民間團體29日晚間在吉隆坡美國大使館前舉行抗議集會，民眾高舉抗議標語，聲援古巴。大馬外交部稍早也發布聲明譴責美國違反國際法。 逾百名民眾聚集在美國駐馬來西亞大使館前，高舉「停止對古巴的戰爭」等標語，並高喊口號，要求美國尊重古巴國家主權，停止軍事干預。 參與抗議活動的社運人士蔡添強(Tian Chua)向中央社表示，古巴只是一個小國，並未對其他國家構成威脅，美國在未受到挑釁的情況下發動軍事攻擊，不僅違反國際法，在道德上也是錯誤的。 如果古巴的國家主權得不到尊重，世界上將沒有任何國家是安全的。 他指出，全球南方國家、東南亞國家及不結盟運動(Non-Aligned Movement)成員國應團結一致，譴責這起無端的軍事攻擊，共同維護國家主權、領土完整及人民福祉。 蔡添強呼籲馬來西亞政府持續發聲，敦促國際社會尊重國際法及聯合國，也期盼大馬民眾透過各種方式協助古巴，減輕美國長期制裁所帶來的壓力。 他認為，美國單方面對古巴實施制裁，使古巴人民承受苦難，形同集體懲罰。 大馬警方則在美國大使館前部署警力，拉起封鎖線，維持現場秩序。 根據大馬外交部29日發布的聲明，美國於28日對古巴發動軍事攻擊，嚴重違反國家主權及領土完整原則，也違反聯合國憲章及國際法有關禁止使用武力的規定。 外交部指出，大馬敦促各方保持最大程度的克制，應透過對話及外交途徑解決爭端。 外交部聲明說，馬來西亞呼籲包括聯合國在內的國際社會採取緊急行動，緩和緊張局勢，恢復區域和平與穩定。 對於川普下令對古巴發動軍事攻擊，聯合國祕書長古特瑞斯(Antonio Guterres)抨擊此舉違反國際法；歐洲聯盟呼籲各方避免局勢升高。 另外，外交部28日表示，正透過馬來西亞駐哈瓦那大使館，密切關注古巴安全情勢的最新發展，目前尚未接獲任何大馬公民因當前局勢受到波及的通報，並提醒居住在古巴或赴當地旅遊的大馬民眾保持警覺，遵循當地政府發布的安全指示。
 
@@ -2434,7 +2468,7 @@ CNN先前報導，小勞爾與祖父關係密切，過去一年除與川普政�
 
 2026-12-30 07:26(12-30 07:32更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9272afaf-3c79-4d95-bb9c-54815546690b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9272afaf-3c79-4d95-bb9c-54815546690b.jpg?w=800&ssl=1&quality=75"></div>
 
 美國聯邦航空總署(FAA)29日解除美國商業航班飛越古巴大部分空域的禁令，範圍包含首都哈瓦那。
 
@@ -2462,7 +2496,7 @@ FAA表示，這些限制措施將持續有效，直到格林威治時間30日晚
 
 [Rti央廣新聞] 北韓官媒中央通信社(KCNA)報導，北韓領導人金正恩(Kim Jong Un)表示，他和美國總統川普(Donald Trump...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9dbe7240-d430-4dc5-a6d5-237f4fc2a913.jpg&q=75"></div><p align="center"><em>北韓領導人金正恩在演說中表示，「我們以最強烈的措辭譴責美國對古巴的軍事攻擊……是對主權的最嚴重侵犯」。(圖：KCNA)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9dbe7240-d430-4dc5-a6d5-237f4fc2a913.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>北韓領導人金正恩在演說中表示，「我們以最強烈的措辭譴責美國對古巴的軍事攻擊……是對主權的最嚴重侵犯」。(圖：KCNA)</em></p>
 
 北韓官媒中央通信社(KCNA)報導，北韓領導人金正恩(Kim Jong Un)表示，他和美國總統川普(Donald Trump)仍有「極好的私人關係」，儘管他譴責美國攻擊古巴，稱這是「對古巴主權的最嚴重侵犯」。
 
@@ -2494,7 +2528,7 @@ FAA表示，這些限制措施將持續有效，直到格林威治時間30日晚
 
 2026-12-30 06:05(12-30 06:06更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fd909dc35-d5be-49f5-b9d7-826087643030.jpg&q=75"></div><p align="center"><em>國際油價29日收低。示意圖。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/d909dc35-d5be-49f5-b9d7-826087643030.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>國際油價29日收低。示意圖。</em></p>
 
 儘管荷莫茲海峽（Strait of Hormuz）近來頻傳船隻遇襲，但航經該水道的能源運輸動依然強勁，國際油價29日收低。紐約商品交易所西德州中級原油2月交割價下跌96美分或1.2%，收報每桶78.93美元。倫敦北海布倫特原油2月交割價滑落78美分或0.87%，收在每桶89.37美元。
 
@@ -2508,26 +2542,10 @@ FAA表示，這些限制措施將持續有效，直到格林威治時間30日晚
 
 [Rti央廣新聞] 在43名英國國會議員要求政府譴責美國對古巴的打擊行動後，英國首相柏南（Andy Burnham）29日表示，英國...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F163d006a-95a3-49cf-988b-8a755504fc96.jpg&q=75"></div><p align="center"><em>英國首相柏南表示，英國未看到任何足以證明美國對古巴採取軍事行動具有正當性的證據，因此無法支持這次攻擊。 (圖:英國首相府)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/163d006a-95a3-49cf-988b-8a755504fc96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>英國首相柏南表示，英國未看到任何足以證明美國對古巴採取軍事行動具有正當性的證據，因此無法支持這次攻擊。 (圖:英國首相府)</em></p>
 
 在43名英國國會議員要求政府譴責美國對古巴的打擊行動後，英國首相柏南（Andy Burnham）29日表示，英國未看到任何足以證明美國對古巴採取軍事行動具有正當性的證據，因此無法支持這次攻擊。 與柏南的說法相比，法國總統馬克宏（Emmanuel Macron）的措辭更為強烈，他28日譴責這些攻擊違反國際法。 柏南29日在社群平台X發文表示：「我們未看到足以證明美國對古巴採取行動具有正當性的證據，因此無法支持。」 「我們正聚焦於緩和局勢和推動外交，並與美國及夥伴保持聯繫。」
 
 英國廣播公司（BBC）報導，在柏南發表上述言論前，43名來自不同政黨的國會議員曾聯署致函，要求政府譴責美國的打擊行動。 稍早，英國外交大臣米勒班（Ed Miliband）不願明言美國這次攻擊是否違反國際法，僅表示英國未看到足以證明這項行動具有正當性的證據。 美國總統川普（Donald Trump）表示，28日的攻擊鎖定古巴的無人機及飛彈計畫，他主張這些計畫可能直接威脅美國。 路透社分析，英國的立場呼應了今年2月美國聯手以色列對伊朗開戰之初的態度。時任首相施凱爾（Keir Starmer）起初不准美軍飛機使用英國基地發動攻擊，後來才允許美軍利用這些基地打擊伊朗飛彈設施。 當時川普告訴「太陽報」（The Sun），美英關係顯然已「不如以往」。 米勒班指出，英國事前未獲告知美國將攻擊古巴，但英美關係依然「非常密切」。 柏南的發言人另表示，英國外交部僅接獲兩通在古巴度假的英國旅客來電求助。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 川普下令攻擊古巴　前MAGA大將：破壞共和黨2028年選情
-
-*2026-12-30 05:56｜吳寧康*
-
-[Rti央廣新聞] 對於美國總統川普下令攻擊古巴，曾是「讓美國再次偉大」（MAGA）陣營忠實支持者的前共和黨籍聯邦眾議員...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0ed3b010-3444-487d-b9cd-3a7dccf2a066.jpg&q=75"></div><p align="center"><em>川普下令攻擊古巴，前共和黨籍聯邦眾議員葛林(圖)表示，川普破壞了共和黨在2028年大選的勝選前景。(FB@MarjorieTaylorGreene)</em></p>
-
-對於美國總統川普下令攻擊古巴，曾是「讓美國再次偉大」（MAGA）陣營忠實支持者的前共和黨籍聯邦眾議員葛林（Marjorie Taylor Greene）表示，川普破壞了共和黨在2028年大選的勝選前景。 英國「獨立報」（Independent）報導，葛林去年因呼籲公開已故性犯罪者艾普斯坦（Jeffrey Epstein）檔案而與川普決裂。 葛林接受美國有線電視新聞網（CNN）節目「消息來源」（The Source）訪問時聲稱，川普只在乎讓自己的家人變得更加富有。 她表示：「事實上，我不太認為他在乎共和黨的未來，因為這個人已證明自己完全是個自戀者，他唯一在乎的就是自己，以及如何讓家人繼續賺錢。」
-
-葛林也談及美國對古巴發動的攻擊，指稱川普政府的軍事介入已嚴重損害共和黨在2028年總統大選前的勝選前景。 她指出：「這已是川普政府攻擊的第9個國家，他們從未向美國人民解釋原因，也沒有向國會說明理由，因此2028年不會有共和黨人能夠勝選。事實上，我認為他們讓情況變得更糟。」
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台

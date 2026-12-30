@@ -24,17 +24,9 @@ The prime minister says the UK government has not seen evidence that would justi
 ---
 ### Google says cutting-edge AI code stolen in Christmas hack
 
-*2026-12-30 02:58*
+*2026-12-30 03:05*
 
 The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
-
-
----
-### Snow and ice warnings for parts of UK as colder weather set to arrive
-
-*2026-12-29 16:09*
-
-Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
 
 
 ---
@@ -43,6 +35,14 @@ Cold weather returns to the UK with a risk of ice and snow over the next few day
 *2026-12-29 23:45*
 
 Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.
+
+
+---
+### Why the world's seemingly unshakeable powers may be more fragile than they look
+
+*2026-12-25 00:02*
+
+Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.
 
 
 ---
@@ -59,6 +59,14 @@ Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.
 *2026-12-30 01:20*
 
 BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.
+
+
+---
+### Snow and ice warnings for parts of UK as colder weather set to arrive
+
+*2026-12-29 16:09*
+
+Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
 
 
 ---
@@ -227,14 +235,6 @@ The firm now has 10 business days of breathing room from its creditors as effort
 *2026-12-29 16:19*
 
 Claire Harvey's family say they are "heartbroken" following her death on Christmas Day.
-
-
----
-### Appeal for women sexually assaulted in Canary Wharf
-
-*2026-12-29 12:49*
-
-Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.
 
 
 ---

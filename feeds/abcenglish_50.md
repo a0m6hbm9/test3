@@ -1,3 +1,13 @@
+### Where to catch the fireworks in your city this New Year's Eve
+
+*2026-12-30 03:02｜Ned Hammond*
+
+2026 is over and Australia's 2027 is set to begin with a bang. Here's your guide to where to go, what's on offer and how to get there this New Year's Eve.
+
+標籤：New Year、Community and Cultural Events
+
+
+---
 ### WNBL insists it is not affected by recent refereeing controversies
 
 *2026-12-30 02:37*
@@ -78,7 +88,7 @@ By simply visiting fashion magazine website Grazia, iPhone users with old softwa
 
 
 ---
-### Live: Rain stops play with New Zealand pushing for series win
+### Live: MCG Test remains on a knife's edge after rain delay
 
 *2026-12-29 22:31｜Andrew McGarry and Henry Hanson*
 
@@ -233,13 +243,3 @@ Like all rental properties in NSW, Mirabel Somers's unit is not legally required
 Victoria Police says a man was moving a ute towing a caravan at a home when the woman was struck.
 
 標籤：Accidents and Emergency Incidents
-
-
----
-### Scuttled ship shows signs of life months after sinking as fish return
-
-*2026-12-29 19:11｜Sarah Maunder*
-
-Three months after a long-serving dredging ship was sunk off the Adelaide coastline to create an artificial reef, recreational divers say the wreck is teeming with new life.
-
-標籤：Algal Blooms、Diving、Environmental Management、Oceans

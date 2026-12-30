@@ -412,13 +412,51 @@
 
 
 ---
+### 逾300工会会员在黎氏莲公园点烛缅怀英烈
+
+*2026-12-30 10:21｜孟胜*
+
+12月29日晚上，胡志明市劳动联团在胡志明市和兴坊黎氏莲文化公园隆重举行了向英雄烈士敬献鲜花、敬香及点烛致敬仪式，共吸引逾300名工会干部与会员参加。
+
+胡志明市祖国阵线及各团体党委专职副书记阮氏雪明出席仪式。胡志明市劳动联团副主席冯泰光担任代表团团长。
+
+在庄严肃穆、虔诚崇敬且怀着无限感恩之情的氛围中，全体代表敬献鲜花、点燃蜡烛，默哀1分钟，深切缅怀陈富总书记以及为祖国独立、自由英勇献身的各位英雄烈士。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_30/1-dsc-1753-8147-1059.jpg?w=800&ssl=1&quality=75"></div>
+
+﻿与会代表点烛致敬并敬香缅怀陈富总书记。
+
+随后，代表团前往烈士英名碑亭、1968年戊申春节总进攻牺牲英雄烈士纪念碑，以及供奉英雄烈士黎氏莲与陈文矫的纪念场所敬香致意。在烈士遗骸安放灵堂前，各位代表虔诚敬香并献上一枝枝白菊，向在此地获搜寻并归集的英烈们表达深切感恩与崇高敬意。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_30/2-dsc-1836-5145-9020.jpg?w=800&ssl=1&quality=75"></div>
+
+﻿与会代表敬献白菊向各位烈士表达感恩之情。
+
+截至12月29日，历经6个多月的持续搜寻，各有关力量已在黎氏莲公园区域累计归集1333具烈士遗骸。其中，731具烈士遗骸已隆重举行追悼与安葬仪式；第二批共归集602具烈士遗骸（仅12月29日当天便新搜寻发现5具遗骸）。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_30/3-cac-luc-luong-thuc-hien-nhiem-vu-tim-kiem-quy-tap-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-ngay-29-12-5437.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>3-Các lực lượng thực hiện nhiệm vụ tìm kiếm, quy tập hài cốt liệt sĩ tại Công viên Lê Thị Riêng, ngày 29-12.jpg</em></p>
+
+﻿12月29日，各有关力量在黎氏莲公园执行烈士遗骸搜寻与归集任务。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/vjwqcqjwp/2026_12_29/dsc-1759-2999.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/vjwqcqjwp/2026_12_29/dsc-1784-740.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/vjwqcqjwp/2026_12_29/dsc-1826-6580.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/vjwqcqjwp/2026_12_29/dsc-1847-1401.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+標籤：胡志明市、黎氏莲公园、烈士遗骸、追悼与安葬仪式、1968年戊申春节总进攻牺牲英雄烈士纪念碑、英雄烈士、黎氏莲、陈文矫、陈富总书记、胡志明市祖国阵线及各团体党委专职副书记
+
+
+---
 ### 为穷人筹款欢度春节
 
 *2026-12-30 10:01｜范兴*
 
 富美兴发展有限公司将于2027年1月16日上午6时30分在富美兴都市区新潮街区域，组办第二十二次丁善理慈善徒步活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_30%2F2aoborn30rjtwts4xap7kg56is9sojxieed5ufwi-1029.jpg&q=75"></div><p align="center"><em>每年的徒步慈善活动均吸引众多热心人士参加。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_30/2aoborn30rjtwts4xap7kg56is9sojxieed5ufwi-1029.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>每年的徒步慈善活动均吸引众多热心人士参加。</em></p>
 
 多年来，在传统春节届临之前，富美兴公司便与周遭各坊人委会配合举办上述活动，既鼓励人们形成徒步习惯、积极运动以提升体力，又可筹款以辅助清贫同胞欢度春节和改善生活，同时还给各家境困难家庭修膳温情屋、捐赠谋生工具，同时也给市电视台的 “同一丹心”基金及市文体与旅游厅的 “年轻才能辅助”基金赞助款项。今年，组委会的目标是筹集25亿5000万元善款，组委会期望继续能得到各公司、企业、社会各界热心人士的热情参与。
 
@@ -434,7 +472,7 @@
 
 12月29日，胡志明市公安厅交警科通报称，杭青交警队正加强巡逻管控和查处，集中整治外卖及快递配送员违规装载大件超限货物、遮挡车牌编号等潜伏交通安全隐患的突出问题，尤其是在岁末年终货运高峰期间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_30%2Fdoi-csgt-hang-xanh-xu-ly-tinh-trang-nguoi-giao-hang-shipper-cho-hang-hoa-cong-kenh-7047.jpg&q=75"></div><p align="center"><em>杭青交警队依法查处配送员违规装载大件超限货物行为。图：PC08科</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_30/doi-csgt-hang-xanh-xu-ly-tinh-trang-nguoi-giao-hang-shipper-cho-hang-hoa-cong-kenh-7047.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>杭青交警队依法查处配送员违规装载大件超限货物行为。图：PC08科</em></p>
 
 胡志明市公安厅交警科认为，时值年终岁末，市民商品运输与寄递需求大幅攀升，上路通行的配送车辆日益增多。然而，部分配送员违规搭载大件超宽货物、堆货超出规定尺寸限制，甚至用货箱、编织袋遮挡车牌的现象仍屡见不鲜，给道路交通安全带来严重隐患。
 
@@ -444,7 +482,7 @@
 
 胡志明市公安厅交警科劝喻市民及配送员群体，应根据货物重量和尺寸选用相匹配的运输车辆；严禁超限装载货物，严禁遮挡车牌编号及车辆重要部件。上路行驶前，务必将货物摆放整齐并捆扎牢固，切实保障自身及他人的道路交通安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_30%2F1-cac-truong-hop-nguoi-giao-hang-shipper-cho-hang-hoa-cong-kenh-bi-csgt-xu-ly-5574.jpg&q=75"></div><p align="center"><em>1-Các trường hợp người giao hàng (shipper) chở hàng hóa cồng kềnh bị CSGT xử lý.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_30/1-cac-truong-hop-nguoi-giao-hang-shipper-cho-hang-hoa-cong-kenh-bi-csgt-xu-ly-5574.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Các trường hợp người giao hàng (shipper) chở hàng hóa cồng kềnh bị CSGT xử lý.jpg</em></p>
 
 ﻿多名违规搭载大件超限货物的配送员被交警依法查处。图：PC08科
 
@@ -458,7 +496,7 @@
 
 据越通社报道，胡志明市就业服务中心12月29日表示，2027年全市招聘需求预计约为32万至34.5万个就业岗位，而劳动力供给估计约为22.7万至24.6万名求职者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_30%2Fkl-9588.jpg&q=75"></div><p align="center"><em>附图。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_30/kl-9588.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>附图。图自越通社</em></p>
 
 预测显示，2027年第一季度招聘需求有望增长，主要是为了在丁未年春节前、春节期间及节后补充人手，服务年初的生产经营计划。第三、第四季度则是企业加大招聘补员力度的时期，以满足出口订单和年底经营需要。
 
@@ -480,7 +518,7 @@
 
 经历此前数日微凉天气后，自今(30)日起，胡志明市及南部地区天气转为炎热晴朗，并将在2027年元旦假期期间持续升温。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_30%2Fimg-4493-7579-5270jpeg-4025.jpg&q=75"></div><p align="center"><em>胡志明市出现高温酷热天气。资料图</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_30/img-4493-7579-5270jpeg-4025.jpg"></div><p align="center"><em>胡志明市出现高温酷热天气。资料图</em></p>
 
 据南部气象水文台分析，造成这一天气变化的主要原因是冷空气团持续减弱并逐渐东移，预计自1月1日至2日前后，冷空气将再度加强补充，随后维持稳定强度。
 
@@ -500,7 +538,7 @@
 
 据越通社报道，12月28日，越南友好组织联合会与越南—古巴友好协会发表声明，对有关美国袭击古巴首都哈瓦那附近多处军事设施和海军造船厂的消息表示深切关切。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_25%2Fscreenshot-2026-08-27-142833-9605-876-4128.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_25/screenshot-2026-08-27-142833-9605-876-4128.png?w=800&ssl=1&quality=75"></div>
 
 “越南友好组织联合会与越南—古巴友好协会对有关美国于2026年12月28日对古巴首都哈瓦那附近多处军事设施和海军造船厂发动军事袭击的消息表示深切关切。
 
@@ -520,7 +558,7 @@
 
 据新华社报导，联合国安理会29日就古巴局势举行紧急会议，联合国秘书长古特雷斯在讲话中再次谴责美国对古巴的军事打击，古巴代表呼吁安理会阻止美国进一步侵犯古巴，包括中国、俄罗斯、英国、法国在内的多国代表谴责或反对美国此次军事行动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_30%2F1000045503-8413.jpg&q=75"></div><p align="center"><em>12月28日，在古巴首都哈瓦那，古巴国家主席迪亚斯-卡内尔（前排右三）等领导人走上街头参加抗议美国的游行。图源：新华社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_30/1000045503-8413.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日，在古巴首都哈瓦那，古巴国家主席迪亚斯-卡内尔（前排右三）等领导人走上街头参加抗议美国的游行。图源：新华社</em></p>
 
 古特雷斯在讲话中再次谴责美国对古巴的军事打击，呼吁相关方不要再采取进一步军事行动，保持最大限度克制，避免误判。他说，当务之急是阻止局势恶化，并为以和平方式解决分歧创造条件。他敦促美国和古巴政府充分利用外交渠道，保持直接接触，采取具体步骤缓解紧张关系。
 
@@ -542,7 +580,7 @@
 
 阮氏凤（证件姓名：Nguyễn Thị Phượng），40岁，与家人居住在永隆省（原茶荣省）小芹乡孝忠邑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_29%2Fimg-6863-1152.jpeg&q=75"></div><p align="center"><em>阮氏凤（右）与年迈体弱的父母。求助者供图</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_29/img-6863-1152.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>阮氏凤（右）与年迈体弱的父母。求助者供图</em></p>
 
 早在2022年3月之前，阮氏凤已患上子宫癌，但当时并不知情，只在当地诊所服药治疗。直到2022年3月，她突然出现腹痛及呼吸困难等症状，病情急剧恶化。当地诊所随即建议她转往芹苴市医院接受治疗。经过紧急抢救及检查，确诊为子宫癌，医生随即为她进行手术。
 
@@ -567,50 +605,6 @@
 各位如通过转账方式捐助，请在备注中注明受助者的越文姓名，以方便我们核对跟进，避免错漏。感谢您的爱心与配合！
 
 標籤：阮氏凤、永隆省、茶荣省、子宫癌、肿瘤医院、病情恶化、大水镬医院、化疗、恢复健康、早日康复
-
-
----
-### 人人为大家 (自2026.12.21至2026.12.25)
-
-*2026-12-30 05:34｜更新：2026-12-30 08:15｜本报社会慈善工作组*
-
-自2026年12月21日至2026年12月25日，本报社会慈善工作组收到以下热心读者捐赠给各单位与个人的善款如下 (恕不称呼):
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_03_02%2Ftrai-tim-tu-thien-3981-6970-894-8760-2532-3342-2627-7199-8218-6078.jpg&q=75"></div><p align="center"><em>捐赠善款传递爱心</em></p>
-
-捐给阮氏波 : 许福麟 200万元；郭燕银、诗敏-诗意、宝珊 各100万元；伟成合家-福名氏、全兴隆、 梁普自 各 50万元；滴水、声电发 各40万元；Công ty Tân Vĩnh Lợi、李文丽、Kitty-定慧(回向已故先姐)、Thái Minh Hưng 30万元；陈坚强、宗惠琼、张汝慧-傅振兴、陈玉桂、陈彩虹、为善乐 各20万元；福名氏 (编号999)、迥向已故父母 各15 万元；标哥、福名氏 (编号1002)、梁宅、刘进喜、朱荣利、郑馨振、朱德志、仲玲、大梅姐、锺秀娴、陈宅 各10万元；合共1110万元。
-
-捐给 盖氏霞: 冯山赋 (Gaden Fung) 70万元；Khanh-Trinh-Long-Như-Chí、郭燕兰、郭燕银 各 50万元；合共220万元。
-
-捐给陈美珍 : 郭燕银100万元；冯山赋 (Gaden Fung) 80万元；陈宅 10万元；合共190万元。
-
-捐给丁晋发 : 郭清-郑玉香100万元；冯山赋 (Gaden Fung) 70万元；陈宅 10万元；合共180万元。
-
-捐给阮氏金菊 : 冯山赋 (Gaden Fung) 70万元。
-
-捐给陈玉够 : 冯山赋 (Gaden Fung) 70万元。
-
-捐给蔡氏青翠 : 冯山赋 (Gaden Fung) 70万元。
-
-捐给胡文宝 : 冯山赋 (Gaden Fung) 70万元。
-
-捐给胡志明市富定坊玉光精舍养老院 : 许福麟 300万元；Kitty-定慧(回向已故先姐) 30万元；陈宅 10万元；合共340万元。
-
-捐给胡志明市故乡人道中心: 回向一切众生 15万元；陈宅 10万元；合共25万元。
-
-捐给 胡志明市安东坊将来残疾学校: 陈宅 10万元 ◆
-
-有意捐助者，敬请亲临《西贡解放报》办公楼
-
-地址： 胡志明市棋盘坊（原第三郡）阮氏明开街432- 434号。
-
-账户名称： 西贡解放报 （BAO SAI GON GIAI PHONG）
-
-银行： 越南投资与发展商业股份银行 - 胡志明市分行（BIDV - 胡志明市分行）
-
-各位如通过转账方式捐助，请在备注中注明受助者的越文姓名，以方便我们核对跟进，避免遗漏或误会。感谢您的爱心与配合！
-
-標籤：社会慈善工作组、人人为大家、本报社会慈善工作、热心读者、捐赠善款、热心人士、慈善活动、大家为人人、捐款献爱心、西贡解放日报
 
 
 ---
@@ -852,6 +846,50 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 
 ---
+### 人人为大家 (自2026.12.21至2026.12.25)
+
+*2026-12-30 05:34｜更新：2026-12-30 08:15｜本报社会慈善工作组*
+
+自2026年12月21日至2026年12月25日，本报社会慈善工作组收到以下热心读者捐赠给各单位与个人的善款如下 (恕不称呼):
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_03_02%2Ftrai-tim-tu-thien-3981-6970-894-8760-2532-3342-2627-7199-8218-6078.jpg&q=75"></div><p align="center"><em>捐赠善款传递爱心</em></p>
+
+捐给阮氏波 : 许福麟 200万元；郭燕银、诗敏-诗意、宝珊 各100万元；伟成合家-福名氏、全兴隆、 梁普自 各 50万元；滴水、声电发 各40万元；Công ty Tân Vĩnh Lợi、李文丽、Kitty-定慧(回向已故先姐)、Thái Minh Hưng 30万元；陈坚强、宗惠琼、张汝慧-傅振兴、陈玉桂、陈彩虹、为善乐 各20万元；福名氏 (编号999)、迥向已故父母 各15 万元；标哥、福名氏 (编号1002)、梁宅、刘进喜、朱荣利、郑馨振、朱德志、仲玲、大梅姐、锺秀娴、陈宅 各10万元；合共1110万元。
+
+捐给 盖氏霞: 冯山赋 (Gaden Fung) 70万元；Khanh-Trinh-Long-Như-Chí、郭燕兰、郭燕银 各 50万元；合共220万元。
+
+捐给陈美珍 : 郭燕银100万元；冯山赋 (Gaden Fung) 80万元；陈宅 10万元；合共190万元。
+
+捐给丁晋发 : 郭清-郑玉香100万元；冯山赋 (Gaden Fung) 70万元；陈宅 10万元；合共180万元。
+
+捐给阮氏金菊 : 冯山赋 (Gaden Fung) 70万元。
+
+捐给陈玉够 : 冯山赋 (Gaden Fung) 70万元。
+
+捐给蔡氏青翠 : 冯山赋 (Gaden Fung) 70万元。
+
+捐给胡文宝 : 冯山赋 (Gaden Fung) 70万元。
+
+捐给胡志明市富定坊玉光精舍养老院 : 许福麟 300万元；Kitty-定慧(回向已故先姐) 30万元；陈宅 10万元；合共340万元。
+
+捐给胡志明市故乡人道中心: 回向一切众生 15万元；陈宅 10万元；合共25万元。
+
+捐给 胡志明市安东坊将来残疾学校: 陈宅 10万元 ◆
+
+有意捐助者，敬请亲临《西贡解放报》办公楼
+
+地址： 胡志明市棋盘坊（原第三郡）阮氏明开街432- 434号。
+
+账户名称： 西贡解放报 （BAO SAI GON GIAI PHONG）
+
+银行： 越南投资与发展商业股份银行 - 胡志明市分行（BIDV - 胡志明市分行）
+
+各位如通过转账方式捐助，请在备注中注明受助者的越文姓名，以方便我们核对跟进，避免遗漏或误会。感谢您的爱心与配合！
+
+標籤：社会慈善工作组、人人为大家、本报社会慈善工作、热心读者、捐赠善款、热心人士、慈善活动、大家为人人、捐款献爱心、西贡解放日报
+
+
+---
 ### 适应人工智能发展 避免“掉队”
 
 *2026-12-30 03:14*
@@ -964,29 +1002,29 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 12月29日下午，胡志明市司令部主持召开会议，与同奈市、西宁省、林同省、同塔省军事指挥部签署协作计划，确保政治安全、社会治安秩序并落实国防任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2Fdsc-1629-8577jpg-5645.jpg&q=75"></div><p align="center"><em>胡志明市与4个地方加强协作 确保接壤地区国防与安全</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/dsc-1629-8577jpg-5645.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市与4个地方加强协作 确保接壤地区国防与安全</em></p>
 
 第七军区、第九军区司令部领导，各省人委会领导，以及各省、市军事指挥部领导代表出席会议。胡志明市市委常务处委员、市司令部司令武文田中将主持会议。
 
 胡志明市人委会副主席陈文柒在会上发表讲话时高度评价胡志明市司令部在参谋、组织与接壤地区开展协作签约工作中的角色、责任感和主动性。他强调，这是一个新模式、好做法，对于增强防区军事和安全潜力、维护政治稳定具有切实意义，为胡志明市和区域内各地方经济社会发展创造有利条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2F1-2777.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/1-2777.jpg?w=800&ssl=1&quality=75"></div>
 
 出席会议的代表。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2F2-6409.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/2-6409.jpg?w=800&ssl=1&quality=75"></div>
 
 各省、市领导出席会议。
 
 胡志明市人委会副主席指出，加强协作对于主动防范、及早从远处防范制止具有重要作用；提高地方武装力量执行防御区作战、防空作战、民事防守以及各项经常性国防任务的效果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2F3-7794.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/3-7794.jpg?w=800&ssl=1&quality=75"></div>
 
 胡志明市人委会副主席陈文柒在会上发表讲话。
 
 陈文柒副主席也建议第七军区、第九军区司令部以及各省、市领导继续关心指导，为各地方武装力量出色完成军事、国防和边防任务创造条件；在地方提出请求时，随时支援力量、交通工具及装备，为及时、有效处置各类突发情况作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2F4-6557.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/4-6557.jpg?w=800&ssl=1&quality=75"></div>
 
 武文田中将在会议上致辞。
 
@@ -1000,7 +1038,7 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 据越通社报道，越南与澳大利亚经贸关系在2026年继续取得积极进展，双边贸易额预计达约170亿美元。然而，为在2027年更有效开发澳大利亚市场潜力，越南企业需提高产品质量、满足严格技术标准并主动应对贸易防卫措施。这是越南驻澳大利亚商务处负责人陈氏清美在接受越通社驻当地记者采访时提出的意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2Fpotal-mo-rong-du-dia-tang-truong-thuong-mai-viet-nam-australia-nam-2027-9251555-531.jpeg&q=75"></div><p align="center"><em>越南驻澳大利亚商务处负责人陈氏清美。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_29/potal-mo-rong-du-dia-tang-truong-thuong-mai-viet-nam-australia-nam-2027-9251555-531.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南驻澳大利亚商务处负责人陈氏清美。</em></p>
 
 陈氏清美表示，过去一年，两国继续巩固经济合作机制，努力实现双边贸易额200亿美元、今后5年双向投资翻倍，并将合作扩大到半导体、人工智能、清洁能源和矿产深加工等新领域的目标。
 
@@ -1129,46 +1167,6 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 市委组织处主任范成坚与常务副主任蔡氏碧莲向各集体颁发市委常务处奖状。越勇摄
 
 標籤：胡志明市、陈留光、市委组织处、精简机构、编制削减、公务员、机构重组、专项工作队、基层支援、后备干部
-
-
----
-### 胡志明市758个机关、地方和单位完成工作岗位核查
-
-*2026-12-29 21:02｜秋红*
-
-截至目前，胡志明市758个直属机关、单位和地方已全部完成工作岗位的核查与完善工作，确定人力需求，并制定2027-2031年阶段编制方案。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2F1-9842.jpg&q=75"></div><p align="center"><em>胡志明市市委书记陈留光向优秀集体颁发市委常务处奖状。图：越勇</em></p>
-
-12月29日下午，胡志明市市委组织处举行2026年党组织建设工作会议，开展2027年重点任务。党中央政治局委员、胡志明市市委书记陈留光出席会议并发表指导意见。
-
-中央组织部第三地方司司长阮金明；胡志明市市委常务处委员、市委组织处主任范成坚出席会议。
-
-胡志明市市委组织处常务副主任蔡氏碧莲在会上作工作报告时表示，2026年，该处集中参谋健全架构组织、建设干部队伍、提高党员质量，并加快党组织建设工作数字化转型，以满足两级地方政府模式运行的要求。
-
-重点任务之一，是建立与政治系统编制管理和分配相结合的工作岗位系统。市委组织处已参谋开展编制核查、调整和分配工作，确保符合各机关、单位的职能、任务、规模及特点；同时，重组干部、公务员和职工队伍，优先向乡级基层单位增加人力资源，特别是人口众多、工作量大、专业干部不足的地区。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2F2-541.jpg&q=75"></div>
-
-出席会议的代表。图：越勇
-
-截至目前，全市758个直属机关、单位和地方已全部完成工作岗位的核查和完善，确定人力需求，并制定2027-2031年阶段编制方案。经申报，共确定22万8423项任务、78万9260项具体工作，这为规范工作岗位系统、确定工作量和人力资源需求，以及今后的编制管理与分配工作奠定基础。
-
-干部评价工作逐步革新，朝着与岗位职责、工作任务及工作成果相结合的方向推进，并通过胡志明市干部、公务员和职工考核软件（KPI系统）实施。考核按照“六个明确”要求开展，即明确人员、明确工作、明确时间、明确责任、明确成果和明确权限；同时确保“一项工作、一名主要责任人”的原则，强化工作交办者和执行者双方的责任。
-
-党员接纳工作受到重视，并开展多种创新模式。截至2026年11月30日，胡志明市党部共接纳1万2794名新党员，比率达3.34%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_29%2F3-2203.jpg&q=75"></div>
-
-出席会议的代表。图：越勇
-
-干部培训和培养工作继续朝着结合任务及工作岗位要求的方向开展。年内，本市举办146期培训、知识更新班，超过2万9000人次学员参加。市干部学院目前正在举办54个培训班，共有2549名学员。特别是，乡级干部、公务员的培训工作受到重视，集中提高地方治理、领导和管理、行政手续解决、突发情况处理以及公务活动中数字技术应用等方面的能力。
-
-胡志明市市委组织处参谋颁行2026年数字化转型总体计划及到2030年的发展方向；开展45个昼夜破除数字化转型瓶颈高峰战役。卷宗数字化以及党组织、党员和干部数据标准化工作得到大力推进；各专业平台和数据库逐步实现对接和开发，服务管理和参谋工作。
-
-截至2026年10月31日，安装并使用电子党员手册的党员比例超过98%；通过应用程式开展党支部活动的比例达到99.3%。党员卷宗数字化比例达到99.2%；干部卷宗和内部政治保护卷宗数字化比例均达到100%。市委组织处还指引通过电子平台开展4项党的行政手续，并为负责数字化转型的干部及基层干部开展培训，指导其使用软件、规范数据以及开发专业信息系统。
-
-標籤：工作岗位、人力需求、编制方案、党组织建设、干部队伍、党员、干部评价、KPI系统、数字化转型、电子党员手册
 
 
 ---
@@ -2868,6 +2866,28 @@ quangcaohoavan09@gmail.com;
 
 
 ---
+### 同奈市驳斥“女子遭艾滋病毒感染者持刀袭击”传言
+
+*2026-12-26 16:06｜富银*
+
+12月26日，同奈市春禄坊公安表示，经核实，社交网上流传的“女子在春禄工业区遭艾滋病毒感染者持刀袭击”的消息并不属实。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fimage-1225-9873png-6054.jpg&q=75"></div><p align="center"><em>同奈市驳斥“女子遭艾滋病毒感染者持刀袭击”传言</em></p>
+
+此前，春禄坊公安在开展网络动态监测工作时，发现一个名为“T.A”的Facebook账号发布消息称，在春禄工业区风筝放飞道路区域，有艾滋病毒感染者持带血的刀具划伤自己的大腿，以此威胁并对女性实施性侵。
+
+经实地核查，职能力量确认并不存在帖文所述事件。坊公安继续调查，查明账号持有人为T.A.T（2012年出生，姓名已作更改），是当地一所小学和初中学校的学生。
+
+在家属见证下接受警方询问时，T.承认自己听到他人转述的消息，尚未核实便将其发布到班级群组。随后，该内容继续在社交媒体上传播。
+
+由于T.年龄尚小、法律意识有限，坊公安对其进行宣传教育和提醒，并要求删除相关帖文。T.及其家属承诺不再重犯。
+
+通过此事，春禄坊公安提醒民众，不要发布或转发未经核实的信息，尤其是涉及社会治安、可能影响公众心理的内容。
+
+標籤：同奈市、春禄坊公安、春禄工业区、驳斥传言、艾滋病病毒感染者、持刀袭击、社交网、宣传教育、西贡解放日报
+
+
+---
 ### 核实凌晨酒馆混战事件
 
 *2026-12-29 17:33｜阮新*
@@ -2967,35 +2987,3 @@ quangcaohoavan09@gmail.com;
 历经80余载修行与弘法，释清勇长老和尚在越南佛教发展历程中留下了深刻印记，为弘扬慈悲、团结精神以及道法与民族的优良价值作出了积极贡献。
 
 標籤：越南、政府副总理、胡国勇、释清勇、含龙祖庭、北宁、越南佛教、黎明兴、裴氏明怀、越南佛教教会
-
-
----
-### 加快推进胡志明市环市四路项目场地清拆工作
-
-*2026-12-28 20:50｜草阮*
-
-12月28日下午, 胡志明市人委会副主席黄原营率领工作团前往胡志明市环市四路项目途经的平阳区域各地方开展实地考察并召开工作会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fanh-pho-chu-tich-ubnd-tphcm-hoang-nguyen-dinh-cung-doan-cong-tac-khao-sat-du-an-duong-vanh-dai-4-tphcm-chieu-28-12-3908.jpg&q=75"></div><p align="center"><em>12月28日下午，胡志明市人委会副主席黄原营在工作会议上作总结讲话。</em></p>
-
-胡志明市环市四路项目（从守边桥至西贡河路段）采用政府和社会资本合作（PPP）模式及建设-经营-移交（BOT）合同方式投资兴建，此前已由原平阳省人民议会批准投资主张，项目投资总额超过11万7430亿元。
-
-该项目投资方为工业投资与发展总公司（Becamex IDC）、技术基础设施发展股份公司（Becamex IJC）以及贾岭集团股份公司组成的联合体。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F1-nha-dau-tu-dang-trien-khai-thi-cong-8888.jpg&q=75"></div><p align="center"><em>1-Nhà đầu tư đang triển khai thi công.jpg</em></p>
-
-﻿投资方正在组织开展施工工作。
-
-该项目途经平阳区域的常新乡以及新渊、平基、永新、平阳、和利、泰和、龙原、西南等坊，全长逾47公里，须征收土地面积超过290公顷，共涉及1824个受影响组织及个人。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F2-pho-chu-tich-ubnd-tphcm-hoang-nguyen-dinh-ket-luan-buoi-lam-viec-chieu-28-12-6655.jpg&q=75"></div><p align="center"><em>2-Phó Chủ tịch UBND TPHCM Hoàng Nguyên Dinh kết luận buổi làm việc, chiều 28-12.jpg</em></p>
-
-﻿12月28日下午，胡志明市人委会副主席黄原营在工作会议上作总结讲话。
-
-在工作会议作总结讲话时，黄原营副主席要求各地方在严格遵循法律规定精神的前提下，更加积极主动地加快推进场地清拆进度，同时扎实做好群众宣传与动员工作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F3-dai-dien-phuong-tay-nam-bao-cao-tien-do-giai-phong-mat-bang-2714.jpg&q=75"></div><p align="center"><em>3-Đại diện phường Tây Nam báo cáo tiến độ giải phóng mặt bằng.jpg</em></p>
-
-胡志明市人委会副主席黄原营指导：“各方一致同意，最迟至2027年3月15日，各地方必须全面完成场地清拆工作。”
-
-標籤：胡志明市、胡志明市环市四路、市人委会副主席、黄原营、场地清拆工作、常新乡、新渊、平基、永新、平阳

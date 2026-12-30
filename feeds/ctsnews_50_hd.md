@@ -52,6 +52,12 @@
 
 雖然立委補選的剩餘任期，只有不到一年，但事關藍綠政黨國會席次比例，更是2028大選前哨戰，各陣營都不敢鬆懈，全力衝刺。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/29X11J7S-Qw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Fs3ks2gbZEI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/bvhwZvRBeQ8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116331.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff4%2F60%2F36%2F9b%2Ff460369b826fe2ab4a5c2edd9cfbd00c.webp&q=75"></div>
@@ -84,6 +90,12 @@
 
 以目前來說，跨年封路就會是市府評估人潮車流的壓力測試，等到具體的數據出爐後，交通局公園處等單位就會共同研議，再拍板最終動工日期，封路，畢竟縫合的是信義區黃金地段，牽動周遭未來交通狀況，每一步決策不可不慎。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/29X11J7S-Qw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Fs3ks2gbZEI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/bvhwZvRBeQ8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611243104597.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610273094360.jpg&q=75"></div>
@@ -94,11 +106,11 @@
 
 
 ---
-### C羅獲頒「史上最偉大獎」　與姆巴佩重現14年前合照 - 運動
+### C羅獲頒"史上最偉大獎" 透露兒子是姆巴佩粉絲 - 運動
 
 *2026-12-29 19:45｜華視新聞網*
 
-C羅獲頒「史上最偉大獎」 與姆巴佩重現14年前合照
+C羅獲頒"史上最偉大獎" 透露兒子是姆巴佩粉絲
 
 第17屆環球足球獎，週一晚間在杜拜登場！傳奇球星C羅，不僅獲頒「史上最偉大球員獎」，還親自擔任頒獎人，將「年度最佳男子球員」獎，送到法國前鋒姆巴佩(Kylian Mbappé)手中。而眾所皆知，姆巴佩從小就視C羅為偶像，典禮上，還播出兩人2012年第一次見面時的經典合照。C羅更透露，現在兒子最喜歡的球員，就是姆巴佩。
 
@@ -111,6 +123,12 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 葡萄牙足球員C羅說：「我兒子Mateo很喜歡他，現在他最愛的球員是姆巴佩，已經不是我了。」兩代足球巨星同台，還被問到，如果能向對方借一項本事，會挑什麼？姆巴佩想要的，是C羅贏了這麼多年，還想繼續贏的那股渴望。那輪到C羅選呢？
 
 葡萄牙足球員C羅說：「如果我現在有他(姆巴佩)的速度，我再踢10年都沒問題，我一定能進2000球。」已經41歲的C羅，也提到自己和梅西，離退休愈來愈近，期待姆巴佩這一代，接下世界足壇的棒子。而追求生涯第1000球的過程，難免感到焦慮，但他相信只要保持耐心，千球總有一天會到來。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/29X11J7S-Qw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Fs3ks2gbZEI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/bvhwZvRBeQ8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115358.jpg&q=75"></div>
 
@@ -141,6 +159,12 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 專家也提醒，在國外遇到租車問題，可以先自保。航旅達人傑西大叔說：「在國外租車因為人工比較高，交車會出現自助取車的狀況，那提醒拿到車必須要立刻檢查車況，如果不符合需求的話，馬上聯絡租車公司並且留下證據，紀錄來提交回報，這是非常重要，航班盡量選在有工作人員的時段抵達，現場處理相對會比較快一些些。」
 
 本來想到挪威，開心過耶誕節，體驗北歐風情，卻意外碰上租車烏龍，所幸後續處理成功，這旅途意外插曲有驚無險。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/29X11J7S-Qw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Fs3ks2gbZEI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/bvhwZvRBeQ8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117210.jpg&q=75"></div>
 
@@ -174,6 +198,12 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 雖然目前看來比較像是一場網路玩笑，但也反映出房價高漲，讓買房這件事有了更多天馬行空的想像，甚至連旅館都能成為，網友揪團合資的目標。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/29X11J7S-Qw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Fs3ks2gbZEI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/bvhwZvRBeQ8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117174.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117173.jpg&q=75"></div>
@@ -200,6 +230,12 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 肇事的陳姓婦人向警方供稱，是因車輛機械故障才會釀禍，不過警方初步調查懷疑，駕駛可能是因倒車時不慎擦撞後方車輛，一時緊張誤踩油門，才釀成憾事。詳細肇事原因、責任歸屬，仍待進一步調查釐清。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/29X11J7S-Qw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Fs3ks2gbZEI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/bvhwZvRBeQ8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116953.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116889.jpg&q=75"></div>
@@ -225,6 +261,12 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 住宅處指出，未申請中央租金補貼的民眾也可提出申請，可至台中市育兒租金補貼網站（https://cahas.taichung.gov.tw/）線上申辦，或至住宅處網站（https://thd.taichung.gov.tw/）下載申請書，也可臨櫃索取，讓市民依自身需求選擇便利的申請方式。
 
 住宅處提醒，採紙本申請的民眾，請於受理期間填妥申請書及備妥相關文件，於上班時間親送至住宅處住宅服務科（台中市西屯區文心路二段588號行政1館），或以郵寄方式提出申請，申請日期以寄出時郵戳為憑。相關補貼資訊及申辦疑問，可洽諮詢服務專線04-2293-6001。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/29X11J7S-Qw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Fs3ks2gbZEI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/bvhwZvRBeQ8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116957.jpg&q=75"></div>
 
@@ -254,6 +296,12 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 民眾說：「它的湯是一些內臟下去熬，湯喝起來會比較濃郁，而且他們把那些處理得很乾淨。」而這家店主要是販售米粉和炒麵，湯品只是搭配餐點，如果只單買湯，對店家來說也會增加負擔，民眾有自身消費需求，店家也有經營上的考量，一碗湯能不能單獨販售，意外成為網友討論焦點。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/29X11J7S-Qw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Fs3ks2gbZEI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/bvhwZvRBeQ8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117187.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117186.jpg&q=75"></div>
@@ -282,6 +330,12 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 非當事燒肉餐廳業者程小姐說：「人工的話其實就更，更麻煩一些，因為現在很多餐飲，包含我們，有時候也都是長期都會缺人，那這個的話，就要自己去手刷然後泡東西，這個時間上面，其實是很浪費時間的。」餐飲業人力荒未解，原物料成本節節攀升，業者想方設法在保持營運，與兼顧實惠中取得平衡。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/29X11J7S-Qw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Fs3ks2gbZEI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/bvhwZvRBeQ8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117175.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117174.jpg&q=75"></div>
@@ -308,48 +362,6 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 
 ---
-### 權喜原確定告別小龍女　味全龍官方證實離隊 - 娛樂
-
-*2026-12-30 10:30｜華視新聞網*
-
-權喜原確定告別小龍女 味全龍官方證實離隊
-
-權喜原以怪物新人之姿加入小龍女，可愛的外型加上討喜的個性，迅速累積人氣，不過味全龍正式宣布，權喜原將於合約期滿後離開團隊。
-
-她在去年5月加盟味全龍，與李多慧、金娜妍並列「韓籍三本柱」，憑藉亮眼外型與活潑風格受到球迷喜愛,今年才陪伴味全龍奪下總冠軍。韓媒曾以「啦啦隊界張員瑛」形容她，跨國發展累積不少粉絲。就在官方宣布她離隊的同一天，韓國媒體公布，她在12月第4週StarTrend啦啦隊類的人氣投票中拿下第一，耶誕節當天的單日投票也奪冠，人氣持續攀升，
-
-標籤：啦啦隊、味全龍、離隊、權喜原
-
-
----
-### 泰山逆子酒後施暴！　痛毆84歲老父「頭部凹陷」今晨不治 - 社會
-
-*2026-12-30 10:00｜華視新聞網*
-
-泰山逆子酒後施暴！ 痛毆84歲老父「頭部凹陷」今晨不治
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdc%2F25%2Fd8%2F88%2Fdc25d8883999f0ca2713553b3e468d71.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
-
-新北市泰山區昨(29)日發生家暴命案，47歲吳姓男子疑似酒後與84歲父親發生爭執，情緒失控徒手毆打吳父頭部、面部及胸部，吳父重傷一度失去呼吸心跳，送醫後雖救回但仍因傷重於今(30)日凌晨不治。據了解，吳男被捕時仍帶著渾身酒意，並否認犯行。警方依依涉嫌殺害、傷害直系血親尊親屬等罪嫌，偵詢後移送新北地檢署偵辦，建請檢方預防性羈押、監護處分。
-
-事發在29日上午11時許，泰山區民生路一處公寓4樓，47歲吳男疑似飲酒後與84歲父親發生爭執，情緒失控徒手毆打吳父頭部、面部及胸部，造成吳父頭部凹陷血腫、臉部及胸部多處挫傷；81歲吳母勸架時也被兒子推倒在地，致右手骨折。
-
-救護人員獲報到場，緊急將2人送往輔大醫院救治，吳男則已逃離現場。吳父送醫一度OHCA（失去呼吸心跳），急救後雖恢復生命跡象，轉入加護病房急救未脫險，不幸於今日凌晨0時25分宣告不治。
-
-而案發後警方在吳男住家處埋伏，吳男在下午2時23分許返家，隨即遭警方壓制逮捕歸案，吳男落網時仍帶著醉意，並否認犯行。據了解，吳男有多次家暴、刑案前科，家防中心早在2020年及2022年就曾接獲老夫妻遭同住兒子不當對待的通報。
-
-警方表示，經偵詢後將依規定報請檢察依殺害直系血親尊親屬、傷害直系血親尊親屬罪嫌，移請新北地檢署偵辦，並將建請檢察官依刑事訴訟法第101條之1精神障礙之預防性羈押，並建議實施監護處分。警方也將依職權聲請保護令，另執行犯罪被害關懷協助案件通報。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fda%2F43%2F06%2F2a%2Fda43062a4b9df5e2a25bd2cee1667967.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115652.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117307.jpg&q=75"></div>
-
-標籤：毆打、家暴、父子、新北
-
-
----
 ### 鼎泰豐「豆苗蝦仁」680元　網友結帳自嘲財富自由 - 綜合
 
 *2026-12-30 09:50｜華視新聞網*
@@ -364,13 +376,27 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 
 ---
+### 權喜原確定告別小龍女　味全龍官方證實離隊 - 娛樂
+
+*2026-12-30 10:30｜華視新聞網*
+
+權喜原確定告別小龍女 味全龍官方證實離隊
+
+權喜原以怪物新人之姿加入小龍女，可愛的外型加上討喜的個性，迅速累積人氣，不過味全龍正式宣布，權喜原將於合約期滿後離開團隊。
+
+她在去年5月加盟味全龍，與李多慧、金娜妍並列「韓籍三本柱」，憑藉亮眼外型與活潑風格受到球迷喜愛,今年才陪伴味全龍奪下總冠軍。韓媒曾以「啦啦隊界張員瑛」形容她，跨國發展累積不少粉絲。就在官方宣布她離隊的同一天，韓國媒體公布，她在12月第4週StarTrend啦啦隊類的人氣投票中拿下第一，耶誕節當天的單日投票也奪冠，人氣持續攀升，
+
+標籤：啦啦隊、味全龍、離隊、權喜原
+
+
+---
 ### 饅化危機！「饅化」疑慮升溫，玻尿酸怎麼選？ - 產業
 
 *2026-12-29 09:31｜華視新聞網*
 
 饅化危機！「饅化」疑慮升溫，玻尿酸怎麼選？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F69%2F8f%2F2e%2F7e%2F698f2e7ee9a7d0cd90229bf5e87c1cf0.webp&q=75"></div><p align="center"><em>圖一：「饅化」每月討論量與負面聲量占比</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/69/8f/2e/7e/698f2e7ee9a7d0cd90229bf5e87c1cf0.webp"></div><p align="center"><em>圖一：「饅化」每月討論量與負面聲量占比</em></p>
 
 打玻尿酸改善凹陷、修飾輪廓，卻怕臉變太澎、失去自然感？「饅化」疑慮持續在社群引發討論，也讓「打哪牌、打多少」成為網友評估療程的重點。QuickseeK 觀察發現，部分網友偏好少量微調，品牌評價則聚焦術後自然度與使用感受。其中，瑞絲朗(Restylane)在三大玻尿酸品牌中網路好感度居首，網友正面分享涵蓋維持度、質地觸感與不同部位的劑型選擇。
 
@@ -380,13 +406,13 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 市場上玻尿酸品牌主要以瑞絲朗(Restylane)、保柔緹(Belotero)與喬雅登(Juvederm)為主，不少網友會把三大品牌拿來相互比較。而從品牌好感度觀察，瑞絲朗(Restylane)好感度達 4.59，居三大品牌之首，高於保柔緹與喬雅登，在追求自然變美的討論中，呈現相對突出的網路口碑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F41%2Fc3%2F4a%2F95%2F41c34a95e26bfdfb43dd82f2a5018413.webp&q=75"></div><p align="center"><em>圖二：三大玻尿酸品牌好感度</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/41/c3/4a/95/41c34a95e26bfdfb43dd82f2a5018413.webp"></div><p align="center"><em>圖二：三大玻尿酸品牌好感度</em></p>
 
 *好感度＝正面聲量／負面聲量，數值越高，代表網友討論中的好評度越高。
 
 進一步觀察瑞絲朗(Restylane)正面討論，「使用後感受與維持度」及「質地與觸感」最常被提及，各約占三成多，其次為「劑型與部位選擇」，占近三成。也有網友分享施打經驗，表示「 要選對品牌～瑞絲朗Lyft高支撐力、低吸水性，不會位移！很自然～ 」，從術後是否自然、觸感如何，到不同部位的劑型選擇，成網友選擇瑞絲朗的原因。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2Fcf%2Feb%2Fd9%2Fedcfebd91f0551142a6d4dc4ef136ebc.webp&q=75"></div><p align="center"><em>圖三：瑞絲朗正面討論提及面向占比</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ed/cf/eb/d9/edcfebd91f0551142a6d4dc4ef136ebc.webp"></div><p align="center"><em>圖三：瑞絲朗正面討論提及面向占比</em></p>
 
 整體而言，饅化疑慮升溫，反映網友對術後自然感與填充用量的重視。在此次觀察的三大玻尿酸品牌中，瑞絲朗(Restylane)網路好感度居首，正面討論「使用後感受與維持度」及「質地與觸感」最常被提及，多元劑型也受網友肯定。實際施打仍需由合格醫師依個人條件評估，充分溝通預期變化、用量規劃與可能風險。
 
@@ -396,11 +422,17 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 玻尿酸屬於醫療器材，相關療程具醫療風險，須由合格醫師親自診斷與評估後施作。本文係依公開網路社群之討論數據與情緒聲量進行統計分析，數據反映網路討論輿情，不代表產品療效、安全性或品質，亦不構成任何品牌、產品或療程之推薦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117292.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/29X11J7S-Qw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117287.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Fs3ks2gbZEI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117288.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/bvhwZvRBeQ8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117292.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117287.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117288.jpg"></div>
 
 標籤：玻尿酸、醫美
 
@@ -412,7 +444,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 跨年倒數！賞台北101煙火新視角 蔣萬安推薦觀賞點曝光
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/7a/6d/0f/c2/7a6d0fc2380af21c1b45ad9d690516ba.webp"></div><p align="center"><em>(圖/翻攝自 蔣萬安臉書)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7a%2F6d%2F0f%2Fc2%2F7a6d0fc2380af21c1b45ad9d690516ba.webp&q=75"></div><p align="center"><em>(圖/翻攝自 蔣萬安臉書)</em></p>
 
 再過兩天就要進入2027年，台北101跨年煙火每年都吸引滿滿人潮，而台北市長蔣萬安也分享私藏地點，除了到「臺北最High新年城」跨年晚會現場一起倒數，也可以從河濱水岸、山林步道到公園，從不同角度欣賞煙火，迎接新的一年！
 
@@ -428,11 +460,17 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 蔣萬安也提醒，煙火觀賞視野可能受到天候影響，出發前請留意最新天氣資訊，跨年夜也請多利用大眾運輸工具。若前往山區，務必做好保暖、備妥照明設備，留意腳下安全，也別忘了隨手帶走垃圾，共同維護環境！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd8%2Ffc%2Fc6%2F19%2Fd8fcc6198bfea86d2f504e2c95d6483d.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/29X11J7S-Qw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fcd%2F58%2Fa2%2Ff7%2Fcd58a2f78ccde03218505ad47da4e464.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Fs3ks2gbZEI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117303.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/bvhwZvRBeQ8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd8%2Ffc%2Fc6%2F19%2Fd8fcc6198bfea86d2f504e2c95d6483d.webp&q=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/cd/58/a2/f7/cd58a2f78ccde03218505ad47da4e464.webp"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117303.jpg&q=75"></div>
 
 標籤：煙火、跨年、台北101、蔣萬安、觀賞點
 
@@ -466,11 +504,17 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116886.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/29X11J7S-Qw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Fs3ks2gbZEI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117213.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/bvhwZvRBeQ8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116886.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/de/93/93/5b/de93935bb76e08d0a3a77e4232cd5e39.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117213.jpg"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -480,23 +524,29 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/29X11J7S-Qw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Fs3ks2gbZEI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/bvhwZvRBeQ8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117171.jpg&q=75"></div>
 
@@ -572,11 +622,17 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/29X11J7S-Qw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293117264.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Fs3ks2gbZEI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117245.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/bvhwZvRBeQ8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612293117264.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117245.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -610,7 +666,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/29X11J7S-Qw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Fs3ks2gbZEI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/bvhwZvRBeQ8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116997.jpg&q=75"></div>
 

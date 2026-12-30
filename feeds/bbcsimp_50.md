@@ -24,7 +24,7 @@ BBC中文訪問研究中美關係及拉丁美洲事務專家，梳理中古兩�
 
 古巴距離美國佛羅里達州海岸僅約145公里，美國南方司令部（SOUTHCOM）、中央司令部（CENTCOM）及特種作戰司令部（SOCOM）總部均設於佛州。美國國務院在今年7月曾 發表報告 稱，中國「積極運作」古巴島上其中三個情報設施，又 引述報導 指中國及俄羅斯駐當地的情報人員倍增。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F36b9%2Flive%2F57f95f40-0359-11f2-b101-2b2b0c7800fe.png.webp&q=75"></div><p align="center"><em>一幅插畫顯示一名女生與荊棘相擁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdfba%2Flive%2Fdd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>一架放置在發射架上的無人機（28/12/2026發放照片）</em></p>
 
 美國華府智庫「戰略與國際研究中心」（CSIS）美洲項目研究員亨利·齊默（Henry Ziemer）則指出，中國是古巴重要的貿易夥伴及外國投資來源，尤其在港口、電訊及能源領域。
 
@@ -384,8 +384,6 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 你生命中每多一個「有毒」的人，生理年齡可能就會增加5.7個月。這是保護自己的方法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F36b9%2Flive%2F57f95f40-0359-11f2-b101-2b2b0c7800fe.png.webp&q=75"></div><p align="center"><em>一幅插畫顯示一名女生與荊棘相擁</em></p>
-
 圖像來源， BBC/ Emmanuel Lafont
 
 想想自己的社交圈子，你可能很快便會把身邊的人分成三大類。
@@ -403,6 +401,8 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 早在1950年代，科學家已開始證實，社交生活的健康程度與身體健康息息相關，包括一個人患心臟病或阿茲海默症（Alzheimer's disease）的風險。
 
 多項研究發現，一個人感受到的社會連結是預測整體壽命的重要指標，其重要性與運動習慣和飲食方式不相上下。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdfba%2Flive%2Fdd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>一架放置在發射架上的無人機（28/12/2026發放照片）</em></p>
 
 社交生活可能透過多種方式影響健康。身邊有一群親近的人，可以為我們提供人際支援網絡，令照顧子女等日常生活中的實際挑戰變得較容易應付，減少壓力。另一方面，感到被社會排斥，本身也會帶來壓力。
 
@@ -710,7 +710,7 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 特朗普最新發言強調，中國原本準備大幅增加對美國農產品的採購，卻因為這項「充滿敵意」的立法而猶豫。這種說法把焦點從國家安全拉回經濟與農民利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F36b9%2Flive%2F57f95f40-0359-11f2-b101-2b2b0c7800fe.png.webp&q=75"></div><p align="center"><em>一幅插畫顯示一名女生與荊棘相擁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdfba%2Flive%2Fdd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>一架放置在發射架上的無人機（28/12/2026發放照片）</em></p>
 
 許多評論認為，特朗普選擇「不簽也不否決」，既避開與國會正面衝突，又向北京釋出「這不是我的主張」的訊號。
 
@@ -796,9 +796,9 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 特朗普說：「一個敵對政權竟然在距離美國領土僅咫尺之遙、可以立即發動打擊的範圍內研發和部署這些武器，這是完全不能容忍的。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F36b9%2Flive%2F57f95f40-0359-11f2-b101-2b2b0c7800fe.png.webp&q=75"></div><p align="center"><em>一幅插畫顯示一名女生與荊棘相擁</em></p>
-
 然而，一些專家質疑特朗普政府聲稱這些武器「先進」並對美國構成危險的說法。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdfba%2Flive%2Fdd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>一架放置在發射架上的無人機（28/12/2026發放照片）</em></p>
 
 圖像加註文字， 一些專家質疑，照片中展示的古巴無人機是否具備對美國本土構成威脅的技術能力。
 
@@ -988,7 +988,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 賽事主辦方表示，儘管兩個版本的措辭不同，但原意都是要求跑手配備能夠在緊急情況下提供電力的行動電源。他們認為，陳霖的裝置不支援無線充電，因此在沒有充電線的情況下，便無法發揮這項功能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F36b9%2Flive%2F57f95f40-0359-11f2-b101-2b2b0c7800fe.png.webp&q=75"></div><p align="center"><em>一幅插畫顯示一名女生與荊棘相擁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdfba%2Flive%2Fdd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg.webp&q=75"></div><p align="center"><em>一架放置在發射架上的無人機（28/12/2026發放照片）</em></p>
 
 然而，陳霖質疑，為何賽事人員沒有在比賽較早階段指出這個問題。
 

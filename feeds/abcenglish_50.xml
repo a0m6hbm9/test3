@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-30T02:37:31+00:00</updated>
+  <updated>2026-12-30T03:02:07+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,21 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/new-years-eve-explainer-national-fireworks-transport/107506932</id>
+    <title>Where to catch the fireworks in your city this New Year's Eve</title>
+    <updated>2026-12-30T03:02:07+00:00</updated>
+    <author>
+      <name>Ned Hammond</name>
+    </author>
+    <content type="html"><![CDATA[<p>2026 is over and Australia's 2027 is set to begin with a bang. Here's your guide to where to go, what's on offer and how to get there this New Year's Eve.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/new-years-eve-explainer-national-fireworks-transport/107506932"/>
+    <summary>2026 is over and Australia's 2027 is set to begin with a bang. Here's your guide to where to go, what's on offer and how to get there this New Year's Eve.</summary>
+    <category term="New Year"/>
+    <category term="Community and Cultural Events"/>
+    <published>2026-12-30T03:02:07+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/wnbl-not-affected-by-recent-refereeing-controversies/107545324</id>
     <title>WNBL insists it is not affected by recent refereeing controversies</title>
@@ -129,7 +144,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/australia-vs-new-zealand-boxing-day-test-live-updates-day-five/107543468</id>
-    <title>Live: Rain stops play with New Zealand pushing for series win</title>
+    <title>Live: MCG Test remains on a knife's edge after rain delay</title>
     <updated>2026-12-29T22:31:36+00:00</updated>
     <author>
       <name>Andrew McGarry and Henry Hanson</name>
@@ -350,22 +365,5 @@
     <summary>Victoria Police says a man was moving a ute towing a caravan at a home when the woman was struck.</summary>
     <category term="Accidents and Emergency Incidents"/>
     <published>2026-12-29T19:26:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/scuttled-ship-off-adelaide-coast-shows-signs-of-life/107501200</id>
-    <title>Scuttled ship shows signs of life months after sinking as fish return</title>
-    <updated>2026-12-29T19:11:47+00:00</updated>
-    <author>
-      <name>Sarah Maunder</name>
-    </author>
-    <content type="html"><![CDATA[<p>Three months after a long-serving dredging ship was sunk off the Adelaide coastline to create an artificial reef, recreational divers say the wreck is teeming with new life.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/scuttled-ship-off-adelaide-coast-shows-signs-of-life/107501200"/>
-    <summary>Three months after a long-serving dredging ship was sunk off the Adelaide coastline to create an artificial reef, recreational divers say the wreck is teeming with new life.</summary>
-    <category term="Algal Blooms"/>
-    <category term="Diving"/>
-    <category term="Environmental Management"/>
-    <category term="Oceans"/>
-    <published>2026-12-29T19:11:47+00:00</published>
   </entry>
 </feed>

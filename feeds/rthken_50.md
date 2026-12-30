@@ -1,3 +1,15 @@
+### Asian stocks open mixed as traders weigh AI outlook
+
+*2026-12-30 11:12*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883365_1_20261230111246.jpg&q=75"></div>
+
+Local stocks started the day lower with activity in the market subdued going into the New Year holidays. File photo: Reuters
+
+Asian markets diverged on Wednesday as technology firms continued to fluctuate amid concerns about the impact of new US chip export controls, the outlook for the AI investment boom and cybersecurity. Investors were also keeping a wary eye on developments in Washington after its strikes on Cuba that sparked international condemnation, while minutes from the Federal Reserve's December meeting are also due later in the day. In Hong Kong, the Hang Seng Index lost 70 points to open at 22,425. Stocks on the mainland also dipped, with the benchmark Shanghai Composite Index down 0.26 percent to begin the day at 3,553 points while the Shenzhen Component Index opened 0.42 percent lower. Japan's Nikkei share gauge rose, poised to close more than 20 percent higher on the year, as a boost from lower oil prices outweighed weakness in the technology sector. On the final session of 2026, the Nikkei 225 advanced 0.59 percent to 61,115 in early trading. The broader Topix gained 0.89 percent to 3,991, on track for its highest close since October 29 and a third straight session of gains. "It appears that the decline in crude oil prices and (domestic) interest rates is providing support for the Japanese stock market," said Maki Sawada, an equities strategist at Nomura Securities. "There is a sense of caution among investors about whether AI development and infrastructure expansion will continue at the same pace as before." (Xinhua/Reuters)
+
+
+---
 ### Google says hacker accessed code from two AI models
 
 *2026-12-30 08:17*
@@ -631,15 +643,3 @@ Hong Kong’s external merchandise trade posted another month of strong year-on-
 A government spokesman attributes the strength of trade to sustained demand for AI-related electronic products. File photo: RTHK
 
 Hong Kong’s external merchandise trade posted another month of strong year-on-year growth in November, with both exports and imports climbing, government data showed on Monday. According to the Census and Statistics Department, exports rose 43.3 percent from a year earlier to HK$672.1 billion, slowing from October’s 65.6 percent increase. Imports increased 36.9 percent to HK$708.5 billion, after a 56.2 percent gain in October. The gap left a visible trade deficit of HK$36.4 billion, equivalent to 5.1 percent of the value of imports. For the first 11 months of the year as a whole, exports were up 47 percent from the same period in 2025, while imports rose 45.3 percent. The cumulative visible trade deficit stood at HK$475 billion, or 6.4 percent of imports. On a seasonally adjusted basis, exports rose seven percent in the three months ending November from the preceding three months, while imports increased 4.3 percent. Growth was broad-based, with November exports to Asia rising 44.1 percent. Exports to Mexico and the United States also surged, by 230.5 percent and 83.5 percent, respectively. Key export drivers included electrical machinery and parts, up 41.3 percent; office and automatic data processing machines, up 108.5 percent; and telecommunications equipment, up 56.8 percent. A government spokesman attributed the strength to sustained demand for AI-related electronic products and said robust global AI demand should continue to support trade. However, growth may ease due to high-base effects, and external uncertainties warrant close monitoring.
-
-
----
-### One dead, four hurt as blast collapses German building
-
-*2026-12-28 17:07*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883130_1_20261228165452.jpg&q=75"></div>
-
-Emergency responders sift through the remains of a building for survivors in Leverkusen. Photo: Reuters
-
-One person was killed and four were injured after an explosion caused an apartment building to collapse in the western German city of Leverkusen early on Monday, public broadcaster WDR said, citing the country's state interior minister Herbert Reul. Around 300 emergency workers were searching the rubble for survivors, with several residents already pulled out alive and others still missing. The four-storey building in the city's Alkenrath district collapsed overnight after neighbours reported hearing a loud explosion, Bild newspaper reported. "It seems that the explosion happened from above, not below," Reul said at the scene, according to WDR. He cautioned against speculation about the reason for the collapse and the chances of finding survivors. Residents told WDR that the house had no gas connection and was connected to the district heating system. Rescue workers used sniffer dogs and picks to search through the wreckage by hand, while a crane was brought in to remove heavy concrete debris. Smoke continued to rise from the site of the collapse as neighbouring buildings were evacuated. Authorities said 15 people were registered at the building, but it remained unclear how many were inside when it collapsed. (Reuters)

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-30T08:17:00+08:00</updated>
+  <updated>2026-12-30T11:12:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1883365-20261230.htm</id>
+    <title>Asian stocks open mixed as traders weigh AI outlook</title>
+    <updated>2026-12-30T11:12:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883365_1_20261230111246.jpg&q=75"/>
+</p>
+<p>Local stocks started the day lower with activity in the market subdued going into the New Year holidays. File photo: Reuters
+</p>
+<p>Asian markets diverged on Wednesday as technology firms continued to fluctuate amid concerns about the impact of new US chip export controls, the outlook for the AI investment boom and cybersecurity. Investors were also keeping a wary eye on developments in Washington after its strikes on Cuba that sparked international condemnation, while minutes from the Federal Reserve's December meeting are also due later in the day. In Hong Kong, the Hang Seng Index lost 70 points to open at 22,425. Stocks on the mainland also dipped, with the benchmark Shanghai Composite Index down 0.26 percent to begin the day at 3,553 points while the Shenzhen Component Index opened 0.42 percent lower. Japan's Nikkei share gauge rose, poised to close more than 20 percent higher on the year, as a boost from lower oil prices outweighed weakness in the technology sector. On the final session of 2026, the Nikkei 225 advanced 0.59 percent to 61,115 in early trading. The broader Topix gained 0.89 percent to 3,991, on track for its highest close since October 29 and a third straight session of gains. "It appears that the decline in crude oil prices and (domestic) interest rates is providing support for the Japanese stock market," said Maki Sawada, an equities strategist at Nomura Securities. "There is a sense of caution among investors about whether AI development and infrastructure expansion will continue at the same pace as before." (Xinhua/Reuters)
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1883365-20261230.htm"/>
+    <summary>Asian markets diverged on Wednesday as technology firms continued to fluctuate amid concerns about the impact of new US...</summary>
+    <published>2026-12-30T11:12:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1883343-20261230.htm</id>
     <title>Google says hacker accessed code from two AI models</title>
@@ -757,19 +771,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1883131-20261228.htm"/>
     <summary>Hong Kong’s external merchandise trade posted another month of strong year-on-year growth in November, with both e...</summary>
     <published>2026-12-28T17:14:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1883130-20261228.htm</id>
-    <title>One dead, four hurt as blast collapses German building</title>
-    <updated>2026-12-30T00:10:38.102664+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883130_1_20261228165452.jpg&q=75"/>
-</p>
-<p>Emergency responders sift through the remains of a building for survivors in Leverkusen. Photo: Reuters
-</p>
-<p>One person was killed and four were injured after an explosion caused an apartment building to collapse in the western German city of Leverkusen early on Monday, public broadcaster WDR said, citing the country's state interior minister Herbert Reul. Around 300 emergency workers were searching the rubble for survivors, with several residents already pulled out alive and others still missing. The four-storey building in the city's Alkenrath district collapsed overnight after neighbours reported hearing a loud explosion, Bild newspaper reported. "It seems that the explosion happened from above, not below," Reul said at the scene, according to WDR. He cautioned against speculation about the reason for the collapse and the chances of finding survivors. Residents told WDR that the house had no gas connection and was connected to the district heating system. Rescue workers used sniffer dogs and picks to search through the wreckage by hand, while a crane was brought in to remove heavy concrete debris. Smoke continued to rise from the site of the collapse as neighbouring buildings were evacuated. Authorities said 15 people were registered at the building, but it remained unclear how many were inside when it collapsed. (Reuters)
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1883130-20261228.htm"/>
-    <summary>One person was killed and four were injured after an explosion caused an apartment building to collapse in the western G...</summary>
-    <published>2026-12-28T17:07:00+08:00</published>
   </entry>
 </feed>

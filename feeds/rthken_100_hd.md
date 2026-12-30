@@ -1,3 +1,15 @@
+### Asian stocks open mixed as traders weigh AI outlook
+
+*2026-12-30 11:12*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883365_1_20261230111246.jpg&q=75"></div>
+
+Local stocks started the day lower with activity in the market subdued going into the New Year holidays. File photo: Reuters
+
+Asian markets diverged on Wednesday as technology firms continued to fluctuate amid concerns about the impact of new US chip export controls, the outlook for the AI investment boom and cybersecurity. Investors were also keeping a wary eye on developments in Washington after its strikes on Cuba that sparked international condemnation, while minutes from the Federal Reserve's December meeting are also due later in the day. In Hong Kong, the Hang Seng Index lost 70 points to open at 22,425. Stocks on the mainland also dipped, with the benchmark Shanghai Composite Index down 0.26 percent to begin the day at 3,553 points while the Shenzhen Component Index opened 0.42 percent lower. Japan's Nikkei share gauge rose, poised to close more than 20 percent higher on the year, as a boost from lower oil prices outweighed weakness in the technology sector. On the final session of 2026, the Nikkei 225 advanced 0.59 percent to 61,115 in early trading. The broader Topix gained 0.89 percent to 3,991, on track for its highest close since October 29 and a third straight session of gains. "It appears that the decline in crude oil prices and (domestic) interest rates is providing support for the Japanese stock market," said Maki Sawada, an equities strategist at Nomura Securities. "There is a sense of caution among investors about whether AI development and infrastructure expansion will continue at the same pace as before." (Xinhua/Reuters)
+
+
+---
 ### Google says hacker accessed code from two AI models
 
 *2026-12-30 08:17*
@@ -1231,15 +1243,3 @@ The observatory has issued a frost warning amid a cold snap that grips Hong Kong
 The Transport Department has advised the public to plan their journeys as early as possible. File photo: RTHK
 
 Public transport operators have been instructed to scale up their services and clear the queues more quickly ahead of Sunday’s expected peak in people returning to Hong Kong with the Christmas break drawing to a close. In line with the call by the Transport Department, the MTR will strengthen services on the East Rail line between Admiralty and Lo Wu and Lok Ma Chau stations, while the High Speed Rail will add short-haul trips. The Hong Kong-Zhuhai-Macao Bridge shuttle bus, commonly known as the Golden Bus, as well as cross-boundary buses will also run more frequently. Drivers using the mega bridge to travel to and from Zhuhai are reminded that traffic around the Zhuhai port will be very busy. Those driving to and from Shenzhen should note that special traffic arrangements may be implemented at Shenzhen Bay and Huanggang ports depending on circumstances to allow public transport vehicles to enter smoothly. Waiting times for cross-boundary vehicles may therefore be longer. The department also advised people to plan their journeys as early as possible, allow ample travel time, avoid travelling during peak hours where possible, choose suitable boundary control points as needed and pay attention to the latest traffic information. Meanwhile, there had been 700,000 arrivals and departures by 4pm on the second day of the long weekend, according to government figures.
-
-
----
-### China, Myanmar, Thailand join hands in fraud crackdown
-
-*2026-12-26 16:38｜Edmond Fong*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882914_1_20261226163804.jpg&q=75"></div>
-
-The suspects were linked to telecom fraud in Myanmar's Myawaddy region. Screengrab from China News Service
-
-Police from China, Myanmar and Thailand have arrested 478 suspects linked to telecom fraud in Myanmar's Myawaddy region through recent joint law enforcement operations, the Ministry of Public Security in Beijing said on Friday. The operations were conducted under the framework of the International Alliance Combating Telecom and Cyber Fraud, as the three countries stepped up efforts to crack down on scam compounds in the region, the ministry said. Since the beginning of 2025, police from the three countries have carried out multiple rounds of coordinated operations in Myawaddy, apprehending numerous suspects and demolishing hundreds of buildings in major fraud compounds. However, driven by illicit profits, telecom fraud activities in the region have shown signs of resurgence in recent months, according to the ministry. Law enforcement authorities from the three countries have responded with intensified joint crackdowns, apprehending more suspects and rescuing people who had gone missing. Earlier this month, the ministry organised public security authorities from Jiangxi and Guangxi to escort relevant suspects back to China. China is willing to work with other countries to strengthen intelligence sharing and practical cooperation, dismantle fraud dens, apprehend suspects involved in fraud and recover money lost to fraud, to jointly address cross-border telecom and cyber fraud as a global public security challenge, a ministry official said. Initiated by China, the International Alliance Combating Telecom and Cyber Fraud was established in September with 46 founding members, as an intergovernmental organisation designed to promote cooperation among law enforcement agencies in tackling transnational telecom and cyber fraud and related crimes. (Xinhua)
