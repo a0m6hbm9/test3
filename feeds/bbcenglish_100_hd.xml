@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T19:30:19+00:00</updated>
+  <updated>2026-12-30T20:19:05+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -53,12 +53,12 @@
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/c5744kppl7l8o</id>
     <title>Storm Eric to bring New Year's Day snow to parts of England and Wales</title>
-    <updated>2026-12-30T13:29:04+00:00</updated>
+    <updated>2026-12-30T20:19:05+00:00</updated>
     <content type="html"><![CDATA[<p>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/weather/articles/c5744kppl7l8o"/>
     <summary>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.</summary>
-    <published>2026-12-30T13:29:04+00:00</published>
+    <published>2026-12-30T20:19:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c68jj04n48meo</id>

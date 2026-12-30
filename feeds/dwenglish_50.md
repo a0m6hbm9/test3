@@ -1,3 +1,23 @@
+### How the quest for immortality gave us fireworks
+
+*2026-12-30 20:24*
+
+Fireworks have celebrated peace, projected power and inspired awe. But the pyrotechnic mixture within emerged from an unlikely pursuit: the search for eternal life.
+
+標籤：Culture
+
+
+---
+### Israel strikes northern Lebanon over alleged Hezbollah weapons
+
+*2026-12-30 20:22*
+
+Israel's military says it struck a Hezbollah weapons shipment in a civilian vehicle in northern Lebanon. The attack follows a series of Israeli strikes that Lebanon's president called a "dangerous escalation."
+
+標籤：News
+
+
+---
 ### Snap faces multimillion-dollar payout over youth addiction claims
 
 *2026-12-30 19:50*
@@ -13,16 +33,6 @@ Snapchat's parent company, Snap Inc., will pay up to $500 million to settle a te
 *2026-12-30 17:22*
 
 Fans of David Bowie and Beethoven already know that 2027 will be special. Here are some of the noteworthy anniversaries and unusual events for the upcoming year.
-
-標籤：Culture
-
-
----
-### How the quest for immortality gave us fireworks
-
-*2026-12-30 17:19*
-
-Fireworks have celebrated peace, projected power and inspired awe. But the pyrotechnic mixture within emerged from an unlikely pursuit: the search for eternal life.
 
 標籤：Culture
 
@@ -185,16 +195,6 @@ January 1 marks 20 years since Bulgaria and Romania joined the European Union, o
 Exiled Bangladeshi Prime Minister Sheikh Hasina's attempt to return to Dhaka has further strained tensions between India and Bangladesh.
 
 標籤：News
-
-
----
-### How a new generation of bird-watchers is helping science
-
-*2026-12-30 07:38*
-
-Bird-watching has shed its old-fashioned image and is booming among young people, a trend fueled by social media. The sightings they log are giving scientists valuable data to help protect birds.
-
-標籤：Climate
 
 
 ---

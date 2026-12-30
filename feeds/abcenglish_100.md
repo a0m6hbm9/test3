@@ -1,4 +1,24 @@
-### Thunder pull off breathtaking catch in massive BBL win over Scorchers
+### Charges laid over alleged drug trafficking in construction sector
+
+*2026-12-30 20:10*
+
+Detectives charge a man and a woman from Pakenham with multiple offences following a raid linked to cocaine and ketamine trafficking in Victoria's construction sector.
+
+標籤：Crime
+
+
+---
+### These simple shops haven't changed in more than 40 years
+
+*2026-12-30 20:03｜Micaela Hambrett*
+
+How three women's heritage shaped their shopkeeping in regional New South Wales.
+
+標籤：Community and Society、Community and Cultural Events、Regional Communities、Migration Policy、History
+
+
+---
+### Thunder pulls off breathtaking catch in massive BBL win over Scorchers
 
 *2026-12-30 20:02*
 
@@ -58,7 +78,7 @@ A worsening energy crisis, exacerbated by the ongoing war, is paralysing Iran's 
 
 
 ---
-### Trump wants regime change, but a post-Castro Cuba isn't a simple ask
+### Why Trump's attack on Cuba won't yield the same results as Venezuela
 
 *2026-12-30 19:12｜Andrew Thorpe*
 
@@ -168,16 +188,6 @@ Many Australians could be ringing in the new year in the rain, with a cold front
 
 
 ---
-### Mint's profit from coin making rebounds as demand for coinage spikes
-
-*2026-12-30 18:00｜Jack McKay*
-
-The Royal Australian Mint makes its biggest profit from coin making in almost 10 years, even as the production costs of some coins exceed their face value.
-
-標籤：Currency、Federal Government
-
-
----
 ### Child abuse victim-survivors 'appalled' after religious group granted $6m
 
 *2026-12-30 18:00｜Brianna Morris-Grant*
@@ -185,6 +195,16 @@ The Royal Australian Mint makes its biggest profit from coin making in almost 10
 Child sexual abuse survivors have been left "appalled" after a religious group was tapped to run an anonymous service for those concerned about their own sexual thoughts about children.
 
 標籤：Child Abuse、Child Sexual Abuse
+
+
+---
+### Is change on the way for our change? Not just yet, the Royal Australian Mint says
+
+*2026-12-30 18:00｜Jack McKay*
+
+The Royal Australian Mint makes its biggest profit from coin-making in almost 10 years, even as the production costs of some low-value coins begin to exceed their face value.
+
+標籤：Currency、Federal Government
 
 
 ---
@@ -225,23 +245,3 @@ Meta's chief of artificial intelligence Alexandr Wang apologised for using an ab
 The company's chief executive tells staff people who buy the brand's luxury bags are "crazy", prompting backlash from consumers.
 
 標籤：Fashion Design、Consumer Protection、Business, Economics and Finance、Retail Industry
-
-
----
-### Russia pummels Ukraine ahead of New Year truce as prisoner swap held
-
-*2026-12-30 12:46*
-
-The attacks mainly targeted energy infrastructure, part of what Kyiv says is a deliberate Russian campaign to harm civilians in the depth of winter.
-
-標籤：Unrest, Conflict and War、World Politics、Defence Forces
-
-
----
-### Adoption rights campaigner portrayed by Judi Dench Philomena Lee dies
-
-*2026-12-30 09:48*
-
-Lee died just month's after Philomena's Law was passed in UK parliament to protect redress payment recipients and survivors of Irish mother-and-baby homes.
-
-標籤：Arts, Culture and Entertainment、Adoption、Administrative Law

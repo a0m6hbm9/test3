@@ -32,7 +32,7 @@ Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes i
 ---
 ### Storm Eric to bring New Year's Day snow to parts of England and Wales
 
-*2026-12-30 13:29*
+*2026-12-30 20:19*
 
 Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
 
