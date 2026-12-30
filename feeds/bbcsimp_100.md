@@ -98,7 +98,7 @@
 
 這名男童於2015年5月出生，公開身份僅以阿勒坦納爾（A. Altannar）為人所知。他出生於美國，來自蒙古一個顯赫家族，是一對雙胞胎男孩的其中一人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3085%2Flive%2F5eb05d90-042e-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>台北街頭某報攤上，一份台灣《蘋果日報》號外上的特朗普（川普）卡通肖像（左），旁邊（右）一份刊物上印有青天白日滿地紅旗（12/12/2016）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F97ac%2Flive%2F81488290-0395-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>2019年5月29日，在中國北京釣魚台國賓館，一名工作人員在古巴外交部長布魯諾·羅德里格斯（Bruno Rodriguez）與中國外交部長王毅的簽署儀式前，正在檢查簽字筆。</em></p>
 
 達賴喇嘛2016年訪問蒙古期間，首次認定他為第十世博格多格根活佛，但這項決定直到2023年才公開。
 
@@ -144,6 +144,8 @@
 
 *2026-12-30 00:24｜更新：2026-12-30 01:53｜鄭佩珊*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F97ac%2Flive%2F81488290-0395-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>2019年5月29日，在中國北京釣魚台國賓館，一名工作人員在古巴外交部長布魯諾·羅德里格斯（Bruno Rodriguez）與中國外交部長王毅的簽署儀式前，正在檢查簽字筆。</em></p>
+
 圖像來源， AFP via Getty Images
 
 美國總統特朗普（Donald Trump；川普）下令美軍對古巴首都哈瓦那（Havana；夏灣拿）的軍事設施及海軍造船廠發動「精準打擊」，聲稱摧毀當地的無人機及導彈計劃，引發中國批評。
@@ -165,8 +167,6 @@ BBC中文訪問研究中美關係及拉丁美洲事務專家，梳理中古兩�
 他認為，中國將古巴視為「戰略支點」（strategic support point），可用於商業及軍事雙重用途，其核心戰略利益在於，古巴的訊號情報（SIGINT）設施極度靠近美國、美軍及太空資產，對中國而言是一座「情報金礦」，相關設施可能有助中國截取美國軍事設施的通訊訊號。
 
 古巴距離美國佛羅里達州海岸僅約145公里，美國南方司令部（SOUTHCOM）、中央司令部（CENTCOM）及特種作戰司令部（SOCOM）總部均設於佛州。美國國務院在今年7月曾 發表報告 稱，中國「積極運作」古巴島上其中三個情報設施，又 引述報導 指中國及俄羅斯駐當地的情報人員倍增。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3085/live/5eb05d90-042e-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>台北街頭某報攤上，一份台灣《蘋果日報》號外上的特朗普（川普）卡通肖像（左），旁邊（右）一份刊物上印有青天白日滿地紅旗（12/12/2016）</em></p>
 
 美國華府智庫「戰略與國際研究中心」（CSIS）美洲項目研究員亨利·齊默（Henry Ziemer）則指出，中國是古巴重要的貿易夥伴及外國投資來源，尤其在港口、電訊及能源領域。
 
@@ -248,7 +248,7 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 ---
 ### 「極度失望」還是「充滿期待」：美國民眾如何看待特朗普轟炸古巴？
 
-*2026-12-30 09:40｜安娜·法古伊（Ana Faguy）*
+*2026-12-30 09:40｜更新：2026-12-30 10:13｜安娜·法古伊（Ana Faguy）*
 
 部分美國民眾歡迎這次軍事行動，但也有人擔心，美國可能因此捲入另一場衝突。
 
@@ -259,6 +259,8 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 一些人歡迎週一（12月28日）早晨的軍事行動，另一些人則擔心美國再次捲入衝突，並質疑總統發動攻擊的理由。
 
 BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的看法。以下是他們的說法。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwmm64.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 特朗普下令空襲古巴：古巴民眾如何看待美國的軍事行動？</em></p>
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/079c/live/01b9acd0-f30f-11f0-a422-4ba8a094a8fa.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>帶有白色星星的藍、紅、紫色分隔線</em></p>
 
@@ -880,6 +882,8 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 、繼委內瑞拉和伊朗之後，這已是他今年發動的第三次重大軍事攻擊。他似乎深信，再次攻擊另一個國家，將進一步鞏固他作為一名強勢、能夠影響世界局勢的美國總統的政治遺產，讓全球事務留下他的印記。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F97ac%2Flive%2F81488290-0395-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>2019年5月29日，在中國北京釣魚台國賓館，一名工作人員在古巴外交部長布魯諾·羅德里格斯（Bruno Rodriguez）與中國外交部長王毅的簽署儀式前，正在檢查簽字筆。</em></p>
+
 特朗普週一發表講話時，沒有顯示自己擔心攻擊古巴會損害其在美國國內的政治地位。此前，選民對伊朗戰爭感到不滿已歷史性重挫共和黨在中期選舉的成績。
 
 儘管如此，這次空襲或許是特朗普在所有可行軍事方案中，選擇最有限度的一種。
@@ -1128,7 +1132,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 賽事主辦方表示，儘管兩個版本的措辭不同，但原意都是要求跑手配備能夠在緊急情況下提供電力的行動電源。他們認為，陳霖的裝置不支援無線充電，因此在沒有充電線的情況下，便無法發揮這項功能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3085%2Flive%2F5eb05d90-042e-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>台北街頭某報攤上，一份台灣《蘋果日報》號外上的特朗普（川普）卡通肖像（左），旁邊（右）一份刊物上印有青天白日滿地紅旗（12/12/2016）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F97ac%2Flive%2F81488290-0395-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>2019年5月29日，在中國北京釣魚台國賓館，一名工作人員在古巴外交部長布魯諾·羅德里格斯（Bruno Rodriguez）與中國外交部長王毅的簽署儀式前，正在檢查簽字筆。</em></p>
 
 然而，陳霖質疑，為何賽事人員沒有在比賽較早階段指出這個問題。
 
@@ -1275,6 +1279,8 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 「特朗普還希望，透過公開稱台灣是中國的一部分，能減輕中國可能採取反制措施的衝擊。」她透過電郵回覆記者說。
 
 特朗普最新發言強調，中國原本準備大幅增加對美國農產品的採購，卻因為這項「充滿敵意」的立法而猶豫。這種說法把焦點從國家安全拉回經濟與農民利益。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F97ac%2Flive%2F81488290-0395-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>2019年5月29日，在中國北京釣魚台國賓館，一名工作人員在古巴外交部長布魯諾·羅德里格斯（Bruno Rodriguez）與中國外交部長王毅的簽署儀式前，正在檢查簽字筆。</em></p>
 
 許多評論認為，特朗普選擇「不簽也不否決」，既避開與國會正面衝突，又向北京釋出「這不是我的主張」的訊號。
 
@@ -2840,7 +2846,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 多項研究發現，一個人感受到的社會連結是預測整體壽命的重要指標，其重要性與運動習慣和飲食方式不相上下。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3085/live/5eb05d90-042e-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>台北街頭某報攤上，一份台灣《蘋果日報》號外上的特朗普（川普）卡通肖像（左），旁邊（右）一份刊物上印有青天白日滿地紅旗（12/12/2016）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F97ac%2Flive%2F81488290-0395-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>2019年5月29日，在中國北京釣魚台國賓館，一名工作人員在古巴外交部長布魯諾·羅德里格斯（Bruno Rodriguez）與中國外交部長王毅的簽署儀式前，正在檢查簽字筆。</em></p>
 
 社交生活可能透過多種方式影響健康。身邊有一群親近的人，可以為我們提供人際支援網絡，令照顧子女等日常生活中的實際挑戰變得較容易應付，減少壓力。另一方面，感到被社會排斥，本身也會帶來壓力。
 

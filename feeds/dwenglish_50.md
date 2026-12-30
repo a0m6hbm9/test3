@@ -1,3 +1,23 @@
+### Dune: Part Three to screen in China after delay due to Dali Lama row
+
+*2026-12-30 10:24*
+
+The third film in the successful sci-fi series will be screened in China following a Dalai Lama controversey involving the movie's costume manager.
+
+標籤：News
+
+
+---
+### Google's Gemini AI code stolen by unknown hacker
+
+*2026-12-30 10:06*
+
+The US firm has said it is working with the FBI to find hackers who illegally accessed its Gemini AI models. Experts have warned that this could potentially lead to an unprecedented type of cyberattack.
+
+標籤：News
+
+
+---
 ### Turkey's Russian S-400s out of country, clearing way for US F-35 deal
 
 *2026-12-30 09:01*
@@ -185,16 +205,6 @@ Viral social media posts claim to show US strike on Cuba, featuring footage of e
 Major cracks in energy, trade, inflation, AI and government debt were exposed in 2026. Will the new year bring the turnaround the world needs, or will something finally give?
 
 標籤：Business
-
-
----
-### Berlin: Police locate illegal pyrotechnics warehouse
-
-*2026-12-29 09:30*
-
-More than 130 kilograms of explosives were found in a Berlin flat as Germany is getting ready for New Year's Eve. The majority of Germans would support banning private use of pyrotechnics, a new poll found.
-
-標籤：News
 
 
 ---
@@ -485,13 +495,3 @@ It's been more than 90 years since the Holodomor in Ukraine, a famine that kille
 Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.
 
 標籤：News
-
-
----
-### Austrian aid group supports Romania's poorest children
-
-*2026-12-20 08:07*
-
-Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.
-
-標籤：World

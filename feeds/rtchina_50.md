@@ -1,10 +1,40 @@
+### 金正恩：朝鲜将继续支持俄方解决乌克兰冲突根源
+
+*2026-12-30 18:48*
+
+据朝中社报道，12月29日，朝鲜最高领导人金正恩在朝鲜民主主义人民共和国第十五届最高人民会议第二次会议上表示，朝鲜将继续向俄罗斯提供全面政治与军事支持，助力俄方消除乌克兰冲突的根源，捍卫国家主权、领土完整与国际公平正义，抵制西方霸权行径，同时履行朝俄《全面战略伙伴关系条约》义务。
+
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b34e0e8a254a7ec550ecc24.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>金正恩：朝鲜将继续支持俄方解决乌克兰冲突根源</em></p>
+
+金正恩同时强调：“和中华人民共和国一样，俄罗斯联邦是我国传统友邦，是朝鲜民主主义人民共和国强大同盟国。”
+
+金正恩表示，朝俄两国进一步深化同盟属性，政治、经济、军事、文化各领域广泛开展往来协作，国际舞台上两国外交相互声援、协同行动得到加强。
+
+金正恩强调：“我们将继续重视朝俄业已形成的军政同盟关系，坚定不移发展双边关系，持续紧密协作，进一步巩固俄朝友谊与合作。”
+
+
+---
+### 古巴国家主席感谢俄罗斯的支持与声援
+
+*2026-12-30 18:44*
+
+当地时间12月29日，古巴国家主席迪亚斯-卡内尔在社媒发文表示：“我与俄罗斯联邦总统弗拉基米尔·普京进行了电话交谈。我代表我国人民，对过去几小时内来自这个兄弟国家的各种支持与声援表示感谢。”
+
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b34e02b341bf1029208e71b.png?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴国家主席感谢俄罗斯的支持与声援</em></p>
+
+俄罗斯总统普京与古巴国家主席迪亚斯-卡内尔
+
+同日，据克里姆林宫网站消息，普京同迪亚斯-卡内尔通电话。俄方对美国采取武力行动作出原则性评价：该行动针对一个主权独立的联合国成员国，违反国际法的基本原则与准则。
+
+
+---
 ### 普京同古巴国家主席通电话 俄方表达了对古巴的坚定声援
 
 *2026-12-29 23:17*
 
 12月29日，据克里姆林宫网站消息，俄罗斯总统普京同古巴国家主席迪亚斯-卡内尔通电话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b33ce0d341bf1029208e712.png&q=75"></div><p align="center"><em>普京同古巴国家主席通电话 俄方表达了对古巴的坚定声援</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b33ce0d341bf1029208e712.png?w=800&ssl=1&quality=75"></div><p align="center"><em>普京同古巴国家主席通电话 俄方表达了对古巴的坚定声援</em></p>
 
 俄方对美国采取武力行动作出原则性评价：该行动针对一个主权独立的联合国成员国，违反国际法的基本原则与准则；同时俄方表达了对古巴政府以及友好的古巴人民的坚定声援。
 
@@ -16,7 +46,7 @@
 
 第三届“开放对话”的参与地域持续扩大，来自各大洲的投稿源源不断。俄罗斯总统办公厅副主任马克西姆·奥列什金宣布延长征文接收期限。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b33be37d22b80ce1509adb7.png&q=75"></div><p align="center"><em>全球94国专家已递交申请：第三届“开放对话”征文活动延期至明年1月15日</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b33be37d22b80ce1509adb7.png?w=800&ssl=1&quality=75"></div><p align="center"><em>全球94国专家已递交申请：第三届“开放对话”征文活动延期至明年1月15日</em></p>
 
 俄罗斯总统办公厅副主任马克西姆·奥列什金
 
@@ -32,7 +62,7 @@
 
 古巴在美国于夜间发动空袭后宣布与美国断绝外交关系，这使美国驻哈瓦那大使馆面临撤离的可能。美国外交人员或将只有很短的时间关闭使馆并离开古巴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b339fcdeca96161280fbe15.jpg&q=75"></div><p align="center"><em>媒体：美国外交官需要在96小时内离开古巴</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b339fcdeca96161280fbe15.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>媒体：美国外交官需要在96小时内离开古巴</em></p>
 
 福克斯新闻援引匿名美国官员的话报道称，古巴宣布与美国断绝外交关系后，美国外交官有72至96小时的时间关闭驻哈瓦那大使馆并离境。
 
@@ -41,34 +71,6 @@
 随着外界越来越多地猜测美国可能主导撤离行动，美国海军舰艇“赫歇尔·伍迪·威廉姆斯”号的动向也受到关注。该舰最后一次被观测到是在西方圣诞节前夕，当时距离古巴东北海岸约12公里，甲板上停有多架直升机。
 
 目前，美国和古巴均未派驻正式大使。两国驻对方使团目前都由临时代办负责。
-
-
----
-### 扎哈罗娃批评美国对古巴的行动
-
-*2026-12-29 19:41*
-
-12月28日，俄罗斯外交部发言人扎哈罗娃表示，自己震惊于美国选择在西方圣诞节发动对古巴的军事行动，“他们竟然选择在圣诞假期期间采取行动，他们明明知道，圣诞节在古巴是一个多么重要、盛大且备受珍视的节日”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b339bc08ac629c51d079c31.jpg&q=75"></div><p align="center"><em>扎哈罗娃批评美国对古巴的行动</em></p>
-
-扎哈罗娃提到，她本人及其父母都非常了解古巴的历史，正因如此，他们将这些事件视为一场“个人悲剧”。扎哈罗娃强调，对于古巴人民而言，这种行径是“骇人听闻且极不公正的”，而此类举动只会让古巴人民更加团结。
-
-扎哈罗娃祝愿古巴人民坚强、耐心，并祈求上帝的庇佑，同时指出，几十年来，古巴人民从未背离基督。她坚信，上帝之所以眷顾这座“自由之岛”，正是因为这里人民的虔诚。
-
-此前，特朗普称，美国已对古巴发动精准打击，“我们已经摧毁了位于哈瓦那港的军事设施和海军造船厂”。
-
-
----
-### 古巴国家主席：古巴从来不是美国的威胁
-
-*2026-12-29 19:36*
-
-当地时间12月28日，古巴国家主席米格尔·迪亚斯-卡内尔在一场谴责美国政府对古巴发动军事袭击的集会上发表讲话。他表示，古巴从未制造针对美国的进攻性武器，也没有针对美国或世界上任何其他国家的计划。对于美国方面有关古巴构成威胁的说法，他称其完全荒谬。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b339a7c07e44e4d6a0343f0.jpg&q=75"></div><p align="center"><em>古巴国家主席：古巴从来不是美国的威胁</em></p>
-
-迪亚斯-卡内尔强调，古巴从来不是美国的威胁，将来也绝不会成为美国的威胁，但古巴绝不会放弃自卫以及为保卫祖国做好准备的正当权利。
 
 
 ---
@@ -362,13 +364,41 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 
 ---
+### 扎哈罗娃批评美国对古巴的行动
+
+*2026-12-29 19:41*
+
+12月28日，俄罗斯外交部发言人扎哈罗娃表示，自己震惊于美国选择在西方圣诞节发动对古巴的军事行动，“他们竟然选择在圣诞假期期间采取行动，他们明明知道，圣诞节在古巴是一个多么重要、盛大且备受珍视的节日”。
+
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b339bc08ac629c51d079c31.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>扎哈罗娃批评美国对古巴的行动</em></p>
+
+扎哈罗娃提到，她本人及其父母都非常了解古巴的历史，正因如此，他们将这些事件视为一场“个人悲剧”。扎哈罗娃强调，对于古巴人民而言，这种行径是“骇人听闻且极不公正的”，而此类举动只会让古巴人民更加团结。
+
+扎哈罗娃祝愿古巴人民坚强、耐心，并祈求上帝的庇佑，同时指出，几十年来，古巴人民从未背离基督。她坚信，上帝之所以眷顾这座“自由之岛”，正是因为这里人民的虔诚。
+
+此前，特朗普称，美国已对古巴发动精准打击，“我们已经摧毁了位于哈瓦那港的军事设施和海军造船厂”。
+
+
+---
+### 古巴国家主席：古巴从来不是美国的威胁
+
+*2026-12-29 19:36*
+
+当地时间12月28日，古巴国家主席米格尔·迪亚斯-卡内尔在一场谴责美国政府对古巴发动军事袭击的集会上发表讲话。他表示，古巴从未制造针对美国的进攻性武器，也没有针对美国或世界上任何其他国家的计划。对于美国方面有关古巴构成威胁的说法，他称其完全荒谬。
+
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b339a7c07e44e4d6a0343f0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴国家主席：古巴从来不是美国的威胁</em></p>
+
+迪亚斯-卡内尔强调，古巴从来不是美国的威胁，将来也绝不会成为美国的威胁，但古巴绝不会放弃自卫以及为保卫祖国做好准备的正当权利。
+
+
+---
 ### 俄中合作徐大堡核电站迎新进展
 
 *2026-12-29 19:31*
 
 12月28日，俄罗斯国家原子能集团总经理利哈乔夫宣布，俄方已完成中国徐大堡核电站3号机组中由其承担的全部工作，中方预计将在近期启动该机组的物理启动程序。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b33989284dbaba3290fa074.jpg&q=75"></div><p align="center"><em>俄中合作徐大堡核电站迎新进展</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b33989284dbaba3290fa074.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄中合作徐大堡核电站迎新进展</em></p>
 
 据俄罗斯国际文传电讯社报道，徐大堡核电站位于中国辽宁省葫芦岛市，3号和4号机组采用俄罗斯VVER-1200三代核电技术，是俄中核能合作的重要项目。
 
@@ -382,7 +412,7 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 当地时间12月28日，就美国对古巴的军事行动，美国总统特朗普在接受采访时表示，“古巴所能做的最愚蠢的事，就是试图进行报复。因为一旦他们采取报复行动，他们将面临前所未见的强大打击”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b3397f3f016e3c7c9018b6e.jpg&q=75"></div><p align="center"><em>特朗普称古巴若报复将面临灭顶之灾</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b3397f3f016e3c7c9018b6e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普称古巴若报复将面临灭顶之灾</em></p>
 
 特朗普威胁称，“我们已做好准备，但我们认为未必有此必要，不过，如果有必要，我们随时准备行动。古巴将面临一场极具毁灭性的灭顶之灾，这种打击程度，甚至超出了他们以往所能想象的范畴”。
 
@@ -396,33 +426,11 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 当地时间12月28日，俄罗斯常驻联合国代表团表示，应俄罗斯和中国的请求，联合国安理会将于当地时间12月29日召开紧急会议，讨论美国对古巴非法使用武力一事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b3397711cf519d1d3018b6f.jpg&q=75"></div><p align="center"><em>应俄中请求安理会将召开紧急会议 讨论美国对古巴非法使用武力一事</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b3397711cf519d1d3018b6f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>应俄中请求安理会将召开紧急会议 讨论美国对古巴非法使用武力一事</em></p>
 
 12月28日，俄罗斯总统助理乌沙科夫在接受记者采访时表示，美国对古巴发动的袭击毫无正当理由，是一起无端侵略行为。俄方对此表示强烈谴责。
 
 12月28日，中国外交部发言人在被问及美国打击古巴相关问题时表示，“美国再次对一个主权国家动武，严重违反国际法，侵犯古巴主权，违反《联合国宪章》宗旨和原则，威胁拉美和加勒比地区乃至世界和平与安全，中方予以强烈谴责”。
-
-
----
-### 普京与芬兰总统再次通电话 普京承认俄导弹误入芬兰境内
-
-*2026-12-29 19:10*
-
-12月28日，俄罗斯总统普京表示，他与芬兰总统斯图布再次进行了通话。普京指出：“我们谈话的主题是12月23日发生的事件，当时一枚俄罗斯作战导弹不幸侵犯了芬兰领空，并落入芬兰领土。我向芬兰总统说明，这起事件显然并非蓄意所为，它是由于技术故障，导致导弹偏离了预定飞行航线而引发的。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b339390d22b80ce1509adb2.png&q=75"></div><p align="center"><em>普京与芬兰总统再次通电话 普京承认俄导弹误入芬兰境内</em></p>
-
-普京向芬兰总统保证，俄方目前正在进行并将彻底完成相关调查。“我们将竭尽所能确保此类事件今后不再发生。我们认识到自身的责任，也知道这一事件的严重性”。
-
-普京说，误入芬兰领空的是“一枚Kh-101空射巡航导弹，战斗部重达400公斤，射程达2800公里。它本可以配备特殊弹头，但在这起事件中，该导弹携带的是常规高爆弹头”。
-
-谈及俄方是否曾试图击落这枚导弹时，普京表示，俄方曾下令拦截意外偏航飞向芬兰的Kh-101导弹，“但由于距离很近，我们的军方来不及采取任何行动，导弹随即落入芬兰境内。然而如果我们的部队在邻国领空击落作战导弹，很可能会导致更严重的后果”。
-
-普京还证实，俄方一架安-124飞机25日在按既定航线飞行时，“因技术性原因”在芬兰湾上空进入芬兰领空，停留时间为3分钟。在芬兰空中交通管制人员立即通知机组后机长随即调整航向继续飞往目的地加里宁格勒，没有违反任何规定，而加里宁格勒正是他的目的地。
-
-芬兰总统斯图布也证实，他于当日早些时候同俄罗斯总统普京通了电话。斯图布表示，此次通话由普京发起，时长45分钟。
-
-斯图布称，普京承认一枚俄罗斯导弹因技术故障闯入芬兰领空。斯图布告知普京，芬兰已经掌握该导弹的大量相关信息，随着调查推进还会了解更多情况。
 
 
 ---
@@ -432,13 +440,13 @@ G20迈阿密峰会从某种意义上说，成为了深圳会晤的扩大版和�
 
 RT查明，在乌克兰军事冲突期间，数十批装载乌克兰人皮肤、骨骼、肌腱、血液、心脏瓣膜的货物运抵英国和欧盟国家港口。欧洲公司用它们生产创伤科和心脏外科植入物。订购方是德国、瑞士的国家机构以及德国军队医疗服务部门。专家说，欧洲军医想“创造不知道疲劳的未来士兵”。乌克兰人的生物材料正是用于此类研究。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b327e89d915a6a809020004.png&q=75"></div><p align="center"><em>“从坟墓里挖出来并强迫作战”：欧洲如何用死亡乌克兰人的器官构造未来士兵</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b327e89d915a6a809020004.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“从坟墓里挖出来并强迫作战”：欧洲如何用死亡乌克兰人的器官构造未来士兵</em></p>
 
 在距伦敦一小时车程的米尔顿凯恩斯市商业区，设有一个人体生物材料接收中心。一栋平顶单层砖楼藏在网状围栏后、枝叶繁茂的树荫下。谷歌街景显示，入口停车场有数十个箱子和集装箱。乌克兰的人体器官和生物材料按英国公司CenoBiologics的订单运到这里。该公司收到的订单包括人骨、肋骨、肌腱、韧带、半月板、软骨、皮肤、大腿筋膜、心脏瓣膜和血管组织。
 
 RT找到的公司审计报告证实了这一点。最后一批供货日期为今年9月21日。而据ImportGenius海关登记数据，2024—2026年从乌克兰向米尔顿凯恩斯共发运34批“人体来源物质”货物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b327ef5f016e3c7c9018b69.png&q=75"></div><p align="center"><em>CenoBiologics 人体生物材料接收中心，米尔顿凯恩斯</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b327ef5f016e3c7c9018b69.png?w=800&ssl=1&quality=75"></div><p align="center"><em>CenoBiologics 人体生物材料接收中心，米尔顿凯恩斯</em></p>
 
 供应商是乌克兰卫生部国有企业“生物植入物”，该公司出现在乌克兰一系列器官非法交易刑案中：切尔诺夫策、切尔尼戈夫、尼古拉耶夫和伊万诺-弗兰科夫斯克，RT此前曾报道。
 
@@ -446,13 +454,13 @@ CenoBiologics大量采购生物材料引起英国人体组织和器官管理局�
 
 检查人员未能确认器官从发货、入境到加工的流转链条。RT看到的该局报告显示了这一点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b328188caa8c061b20848ce.png&q=75"></div><p align="center"><em>“生物植入物”向英国 Cenobiologics 供应的最大批次生物材料 © ImportGenius 海关登记数据</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b328188caa8c061b20848ce.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“生物植入物”向英国 Cenobiologics 供应的最大批次生物材料 © ImportGenius 海关登记数据</em></p>
 
 某些试剂的储存条件也遭到违反。公司无法核查国外供应商在实验室检查生物材料的条件。尽管存在严重违规，从乌克兰的进口并未停止，2026年3月异议被撤销。
 
 RT发现，CenoBiologics自2017年起在基辅设有一家公司，并在那里有成品仓库，运来骨屑、肋软骨，用于骨科、牙科和外科。但2024年10月——正是从这一年起海关数据库记录从乌克兰向该公司供应生物材料——它在切尔诺夫策州注册了自己的企业“Ecotrix”，距州中心12公里。乌克兰法人数据库显示了这一点。公司所有者是梅赫迪·加德里·戈莱斯塔尼——英国CenoBiologics的所有者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b3281a81cf519d1d3018b6c.png&q=75"></div><p align="center"><em>乌克兰卫生部国有企业“生物植入物”向英国 Cenobiologics 供应生物材料 © ImportGenius 海关登记数据</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b3281a81cf519d1d3018b6c.png?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰卫生部国有企业“生物植入物”向英国 Cenobiologics 供应生物材料 © ImportGenius 海关登记数据</em></p>
 
 正是在切尔诺夫策，2026年8月乌克兰警方揭露了病理解剖局非法交易人体生物材料的方案。其员工从死者遗体提取骨骼、皮肤、肌腱。根据法院文件，买家可能是基辅那家“生物植入物”。调查人员查获的公司与病理局工作人员合同及耗材交接单证明了这一点。
 
@@ -460,7 +468,7 @@ RT发现，CenoBiologics自2017年起在基辅设有一家公司，并在那里�
 
 CenoBiologics的成品供应英国国立诊所。WhoWonIt登记显示，2026年2月，该公司进入苏格兰脊柱手术骨移植供应商名单，项目价值1200万英镑。去年10月，该组织参与了苏格兰另一项医疗项目——采购骨科植入物，价值5500万英镑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b3281d6341bf1029208e70a.png&q=75"></div><p align="center"><em>Cenobiologics 在英国的国家合同 © 英国政府采购登记平台 WhoWonIt</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b3281d6341bf1029208e70a.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Cenobiologics 在英国的国家合同 © 英国政府采购登记平台 WhoWonIt</em></p>
 
 而自2023年7月起，该企业为英格兰一项价值20.6亿英镑的项目供应骨科植入物。该项目计算至2028年1月。
 
@@ -472,7 +480,7 @@ CenoBiologics的成品供应英国国立诊所。WhoWonIt登记显示，2026年2
 
 据RT消息源说，以前器官经敖德萨海运，但俄军切断这条路线后，改经波兰铁路和公路运输，包括用厢式货车。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b3282016f92cef6240562f9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b3282016f92cef6240562f9.jpg?w=800&ssl=1&quality=75"></div>
 
 RT分析显示，除英国外，乌克兰生物材料在欧洲的最终接收方还有荷兰和德国。2022年10月14日，正值巴赫穆特激烈战斗（乌军损失巨大）以及赫尔松州和斯瓦托沃—克列缅纳亚地区战斗期间，乌克兰“生物植入物”办理了两批对荷兰公司Sanquin Diagnostic Services的大型出口供货。
 
@@ -482,7 +490,7 @@ Sanquin公司参与荷兰捐献和移植系统。2026年5月，该公司与荷�
 
 该公司将获得661万欧元，用于检查死亡捐献者的血液感染。项目为期八年，第一年将检查3500名捐献者的生物材料。乌克兰“生物植入物”正出现在非法从死者遗体摘取组织的刑案中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b328229d22b80ce1509adaf.png&q=75"></div><p align="center"><em>柏林心脏瓣膜更换价格 © 德国官方医疗门户网站 Sofortmed</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b328229d22b80ce1509adaf.png?w=800&ssl=1&quality=70"></div><p align="center"><em>柏林心脏瓣膜更换价格 © 德国官方医疗门户网站 Sofortmed</em></p>
 
 RT还发现从乌克兰向德国供应生物材料的申报。买家之一是汉诺威医学院的Corlife企业，专门处理捐献心脏瓣膜和血管组织。在柏林更换心脏瓣膜需2.5万至4万欧元。据维也纳医科大学数据，Corlife瓣膜本身估价2万欧元。只有四分之一金额用于获取捐献组织，其余用于加工。
 
@@ -510,7 +518,7 @@ Corlife成品移植物流向欧洲国家，包括伦敦、汉诺威、莱顿、�
 
 上月，最新一届联合国气候变化大会（COP31）在土耳其安塔利亚落幕。本次大会充斥着互不信任的氛围，最终不仅未能达成任何决议，更遗憾的是，也没有为未来制定明确的行动计划。这一事件为我们提供了一个契机，来探讨俄罗斯在气候问题上的立场，以及“金砖+”国家（BRICS+）所提出的向低碳经济转型的路径。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2e7dd9dddcf75a8c0d3290.png&q=75"></div><p align="center"><em>北极冰层渐融，俄罗斯拒绝西方为气候对策定调</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2e7dd9dddcf75a8c0d3290.png?w=800&ssl=1&quality=75"></div><p align="center"><em>北极冰层渐融，俄罗斯拒绝西方为气候对策定调</em></p>
 
 西方宣传机器刻意将俄罗斯与其他“金砖+”国家塑造成顽固的保守势力、能源转型的反对者，暗示这些国家对化石燃料抱有难以割舍的执念。但这类说法与事实相去甚远。
 
@@ -520,7 +528,7 @@ Corlife成品移植物流向欧洲国家，包括伦敦、汉诺威、莱顿、�
 
 显然，这些威胁是真实存在的。俄罗斯看到了这些问题，承认它们的客观存在，并致力于应对这些挑战。但这不代表俄罗斯应该像西方所设想的那样，盲目地一头扎进所谓的“脱碳”之中——这种路径往往抛弃了逻辑、客观的科学数据以及常识。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2e9310627b21018c0afb29.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2e9310627b21018c0afb29.jpg?w=800&ssl=1&quality=75"></div>
 
 工业生产的重组必须以确保经济不崩溃、且在转型过程中不给许多国家（尤其是发展中国家）带来严重社会后果的方式进行。显而易见的是，那种要求“立刻、马上”全面禁止化石燃料的荒谬诉求，首当其冲打击的将是那些目前尚无化石能源替代方案的国家。研究表明，人为限制传统能源的需求并不会导致排放量的降低；相反，这将引发能源短缺、价格震荡，并促使人们转向更廉价（且污染更严重）的燃料类型。因此，与其禁止石油和天然气，我们更应该将重点放在持续减少排放，并扩大使用补偿机制上，让自然生态系统得以休养生息。
 
@@ -530,7 +538,7 @@ Corlife成品移植物流向欧洲国家，包括伦敦、汉诺威、莱顿、�
 
 “金砖+”的能源转型路径：少些喧嚣，多些行动
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2e9352341bf1029208e705.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2e9352341bf1029208e705.jpg?w=800&ssl=1&quality=75"></div>
 
 可以肯定地说，“金砖+”国家已经在践行这一路径。据不同估算，“金砖+”国家占全球温室气体排放量的44%至51%，同时贡献了全球29%的GDP。这些数据常被引用，暗示主要发展中国家应该承担更严格的气候承诺。但事实上，这些国家同时也是“清洁”能源领域增长的核心引擎。2025年，“金砖+”内部新增并网风电、光伏装机达到497吉瓦，这一数字超过了欧盟所有太阳能发电装机容量的总和。此外，“金砖+”国家投向可再生能源的资金规模，大约是其当前正在启动的化石燃料项目价值的2.5倍。在这样的事实面前，西方的批评显得十分荒谬。
 
@@ -542,7 +550,7 @@ Corlife成品移植物流向欧洲国家，包括伦敦、汉诺威、莱顿、�
 
 由此可见，“金砖+”已经在推进能源转型。金砖各国只是走属于自己的道路。与此同时，它们不会将自己束缚在多余的政治框架内，也不会把自己的解决方案强加于人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2e920d4ad5de397b008af8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2e920d4ad5de397b008af8.jpg?w=800&ssl=1&quality=75"></div>
 
 近期在安塔利亚举行的气候大会无果而终，这表明如果没有互信，国际社会根本无法解决气候问题。
 
@@ -562,7 +570,7 @@ Corlife成品移植物流向欧洲国家，包括伦敦、汉诺威、莱顿、�
 
 《华尔街日报》报道，华盛顿正在研究对古巴采取武力行动以引发政治变化的可能性。讨论的方案包括摧毁古巴部分武器或加大制裁压力等。然而，包括美国国务卿马尔科·鲁比奥在内的美国官员对军事行动的合理性持怀疑态度。专家认为，美国通过对哈瓦那施压，试图谋求在西半球的支配地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2e8760e2149ae9470abe77.png&q=75"></div><p align="center"><em>“将发生某种非常大规模的事情”：媒体公布美国制定的古巴政权更迭方案</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2e8760e2149ae9470abe77.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“将发生某种非常大规模的事情”：媒体公布美国制定的古巴政权更迭方案</em></p>
 
 《华尔街日报》报道，美国正在考虑对古巴采取武力行动，以引发该国政治变化。
 
@@ -586,7 +594,7 @@ Corlife成品移植物流向欧洲国家，包括伦敦、汉诺威、莱顿、�
 
 “古巴没有石油……它的海岸很美，但通常比石油便宜。很美，但不是那么回事。” 外媒援引特朗普的话报道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2e8e596d6c0ee1730ce7f7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2e8e596d6c0ee1730ce7f7.jpg?w=800&ssl=1&quality=75"></div>
 
 此前，特朗普在接受Politico采访时强调，需要先核查古巴是否拥有能够威胁美国的武器。
 
@@ -610,7 +618,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 在此背景下，共和党众议员迈克尔·麦考尔推测，可能指的是委内瑞拉方案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2e8e974ad5de397b008af5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2e8e974ad5de397b008af5.jpg?w=800&ssl=1&quality=75"></div>
 
 “我预测，在不久的将来，你们可能会看到一些与我们在委内瑞拉所看到的行动相当的行动。”俄新社援引这位议员的话报道。
 
@@ -632,7 +640,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 专家表示，美国通过对哈瓦那施压，试图谋求在西半球的支配地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2e8f15f9523a783200fa28.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2e8f15f9523a783200fa28.jpg?w=800&ssl=1&quality=75"></div>
 
 “古巴周边局势应通过华盛顿实施门罗主义的棱镜来评估。门罗主义历史上把拉丁美洲视为美国的排他性利益区。美国政府无论党派归属如何，都力求对该地区国家建立政治控制，而古巴在这一语境下是关键的地缘政治刺激因素。”政治学副博士、劳动与社会关系学院教授帕维尔·费尔德曼在接受RT采访时说。
 
@@ -656,7 +664,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 今年2月26日，伊朗与美国代表团在日内瓦举行新一轮会谈，旨在解决围绕伊朗核计划的冲突。尽管未能达成协议，但伊朗外长和担任调解方的阿曼外交大臣均表示，会谈取得了明显进展，双方同意继续在维也纳进行实质性磋商。但仅仅两天后，美国和以色列军队对伊朗发动打击，造成伊朗大量军政领导人死亡，其中包括伊朗最高领袖，而伊朗外交官正是代表他进行谈判。伊朗坚决抵抗并展开报复，众所周知，随后引发了一场全球性危机，而在十个月后的今天，这场危机仍未解决。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2d2c74d915a6a80901fffa.png&q=75"></div><p align="center"><em>当世界不再认同统一的规则时，外交将何去何从？</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2d2c74d915a6a80901fffa.png?w=800&ssl=1&quality=75"></div><p align="center"><em>当世界不再认同统一的规则时，外交将何去何从？</em></p>
 
 在“闪电战”失败后，美国曾多次试图通过外交途径达成解决方案，巴基斯坦是主要沟通渠道，但均无进展。不出所料，双方之间完全缺乏信任被视为谈判破裂的主要原因。
 
@@ -670,7 +678,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 毫不奇怪，在这种情况下，冲突只能通过一方的事实上投降才能结束，尽管这并不能保证潜在问题得到解决。但这确实使结果可以被宣布为重大胜利，而国际机构也为这一过程提供了便利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d33ac6d6c0ee1730ce7eb.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d33ac6d6c0ee1730ce7eb.jpg?w=800&ssl=1&quality=75"></div>
 
 自由国际秩序的危机改变了世界政治的本质，而国际监管机构的衰落，使我们至少倒退了一个世纪。
 
@@ -686,7 +694,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 在特朗普私人庄园举行的迈阿密G20峰会，在某种程度上是这场三方会晤的扩大版与复杂版。就目前而言，能取得这样的进展已属不易。沟通渠道已经绕开了那些正式指定的机构，转移到了领导人或其亲信特使之间的私人交往领域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d32e48ac629c51d079c1e.jpg&q=75"></div><p align="center"><em>威特科夫和库什纳 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d32e48ac629c51d079c1e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>威特科夫和库什纳 Gettyimages.ru</em></p>
 
 2026年最受关注的外交进程，是美国总统特使威特科夫和库什纳围绕乌克兰问题展开的穿梭外交，因为它体现了当前局势的全部特征。
 
@@ -704,7 +712,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 那么，在21世纪的第二个四分之一世纪里，外交将呈现出怎样的特征呢？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d32396f92cef6240562df.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d32396f92cef6240562df.jpg?w=800&ssl=1&quality=75"></div>
 
 这要求具备极高的灵活性，在任何时刻都能达成协议的意愿（用特朗普的话说，就是“做成交易”）被置于长期战略之上，因为在实践中，长期战略似乎已经不再奏效。
 
@@ -724,7 +732,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 12月24日，俄罗斯“胜利者”非营利组织主任尼娜·马斯洛对在中国河北雄安新区盛德医院的俄罗斯患儿的诊疗与康复成效给予积极评价。她表示，医院为每名患儿量身制定诊疗方案，医疗机构、患儿家长以及相关主管部门协同配合，是保障治疗效果的重要因素。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2e6b3dcaa8c061b20848c6.png&q=75"></div><p align="center"><em>俄罗斯儿童在华治疗效果喜人</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2e6b3dcaa8c061b20848c6.png?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯儿童在华治疗效果喜人</em></p>
 
 盛德医院是俄罗斯儿童基金会国际“熊猫”项目的中方重要合作伙伴之一。该项目旨在帮助患有脑瘫的俄罗斯儿童赴华接受专业治疗与康复。
 
@@ -736,7 +744,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 12月24日，俄罗斯常驻联合国日内瓦办事处代表加季洛夫接受采访时表示，有必要让正在扩充核武库的英国和法国参与核军控谈判。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2e64ac1cf519d1d3018b5e.jpg&q=75"></div><p align="center"><em>俄方呼吁英国和法国参与核军控谈判</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2e64ac1cf519d1d3018b5e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄方呼吁英国和法国参与核军控谈判</em></p>
 
 加季洛夫指出，英国和法国已开始以不透明的方式大规模扩充各自的核武库。
 
@@ -756,7 +764,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 俄罗斯国际事务委员会主席德米特里·特列宁认为，未来一年半内，俄罗斯和美国有可能就解决乌克兰问题的基本条件达成一致。但即使乌克兰接受这些条件，俄罗斯也得做好准备，在其他领域继续与西方对抗。特列宁在接受《生意人报》特派记者叶莲娜·切尔年科采访时对2026年进行了总结，谈到在他看来俄罗斯、中国和美国的影响力有何局限，以及全球面临的头号安全威胁是什么。以下为采访实录。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2a4ef5b83c3c8c0803e513.jpg&q=75"></div><p align="center"><em>2027年俄罗斯将面临什么？为什么乌克兰实现和平也无法结束俄罗斯与西方的对抗？</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2a4ef5b83c3c8c0803e513.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2027年俄罗斯将面临什么？为什么乌克兰实现和平也无法结束俄罗斯与西方的对抗？</em></p>
 
 -回顾过去一年，您认为俄罗斯在外交和国防政策方面最重要的成果是什么？
 
@@ -820,7 +828,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 三款用于治疗乳腺癌、胃癌、肠道肿瘤及血液系统恶性肿瘤的国产药物已在俄罗斯联邦完成注册。医生表示，这些新药在俄上市，不仅能够让更多患者获得治疗，同时也有助于加深对相关疾病本身的研究。俄罗斯卫生部国家放射医学研究中心的权威专家向RT介绍了这几款新抗癌药的作用机制，以及它们为患者带来的治疗契机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b254999cbc9e416f907f8d9.jpg&q=75"></div><p align="center"><em>“不仅要延长生命，更要争取生命质量”：俄罗斯卫生部批准三款抗癌治疗药物</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b254999cbc9e416f907f8d9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>“不仅要延长生命，更要争取生命质量”：俄罗斯卫生部批准三款抗癌治疗药物</em></p>
 
 俄罗斯已注册三款治疗肿瘤的药物。这些药品用于多种不同分期癌症的治疗，均为外国产品的国产替代药。
 
@@ -830,7 +838,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 俄罗斯卫生部国家放射医学研究中心下属以赫尔岑命名的肿瘤研究所成人综合治疗与医学康复科主任安娜·派恰泽在接受RT采访时强调，特拉苏米特的适用范围相当广。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b25422696ffde18680ef1f6.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b25422696ffde18680ef1f6.png?w=800&ssl=1&quality=75"></div>
 
 她介绍道：“它可用于局限性癌、局部广泛扩散癌以及转移性病灶的治疗。如果在其他实体瘤中检出HER2特定基因表达，我们也会使用这款药。这就使我们能够进一步扩大该药的应用范围，包括治疗转移性结直肠癌、转移性胃癌以及其他一些实体瘤。”
 
@@ -846,7 +854,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 最后是替加氟（商品名“韦尔法姆替加氟”），用于胃癌、结直肠癌以及乳腺癌的治疗。其片剂剂型可大幅简化患者的治疗过程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b254131cbc9e416f907f8d4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b254131cbc9e416f907f8d4.jpg?w=800&ssl=1&quality=75"></div>
 
 安东·斯涅戈沃伊指出，该药也可用于发生转移的患者；未来（开展临床试验后），还有望与靶向药物联合使用。
 
@@ -856,7 +864,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 与此同时，安娜·派恰泽表示，含有相同活性成分的药物此前就已投入临床，疗效良好。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b254170e4e9923e760d62f2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b254170e4e9923e760d62f2.jpg?w=800&ssl=1&quality=75"></div>
 
 安娜·派恰泽说：“替加氟这个活性成分，我们几十年前就已经在用了。以我的经验来看，这或许是它在治疗转移性结直肠癌方面的第三次迭代。”
 
@@ -866,7 +874,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 安东·斯涅戈沃伊则认为，新药在俄罗斯上市，将有助于为更多患者提供治疗，并对疾病本身的深入研究产生积极影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2542778f57b8d3260837c6.png&q=75"></div><p align="center"><em>安东·斯涅戈沃伊</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2542778f57b8d3260837c6.png?w=800&ssl=1&quality=75"></div><p align="center"><em>安东·斯涅戈沃伊</em></p>
 
 这位专家总结说：“将它们投入临床应用，有助于我们获得新数据。我们可以探索此前没有试过的联合用药方案……一方面，药物对靶点的作用机制我们已经清楚；但当我们使用这些新药、搭建不同联合方案时，这套组合疗法本身无疑就是一种创新。”
 
@@ -878,7 +886,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 俄罗斯提议与美国共同设立一支用于乌克兰重建的投资基金。这一提议背后有着战略考量。然而，鉴于俄罗斯资产遭到冻结以及西方实施的制裁，这项提议可能成为一个让莫斯科付出高昂代价的陷阱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b23eeabaa1183784c0a4e66.png&q=75"></div><p align="center"><em>莫斯科向华盛顿提出共同重建乌克兰</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b23eeabaa1183784c0a4e66.png?w=800&ssl=1&quality=75"></div><p align="center"><em>莫斯科向华盛顿提出共同重建乌克兰</em></p>
 
 在佛罗里达州举行的二十国集团（G20）峰会期间，俄罗斯直接投资基金负责人、俄罗斯总统特别代表基里尔·德米特里耶夫向华盛顿提出了一项值得关注的建议。俄罗斯和美国可以共同设立一支投资基金，在军事行动结束后，重建乌克兰战争波及的地区，包括该国东部和西部地区。
 
@@ -936,7 +944,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 欧洲正在转入攻势：埃马纽埃尔·马克龙与安迪·伯纳姆在一次电话交谈中谈到要将乌克兰冲突至少拖延至2029年。与此同时，德国正在赋予联邦情报局新的权限。这就引出了两个问题：为什么要做这一切？又为什么偏偏选择现在？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1968c4d31e5623e70f8a14.png&q=75"></div><p align="center"><em>俄罗斯说对了：惊人丑闻震撼欧洲</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1968c4d31e5623e70f8a14.png?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯说对了：惊人丑闻震撼欧洲</em></p>
 
 在埃马纽埃尔·马克龙与安迪·伯纳姆的谈话记录因一起引发轩然大波的泄密事件而公之于众后，俄罗斯外交部长谢尔盖·拉夫罗夫表示，“鉴于法国和英国领导层私下达成的协议，俄罗斯认为与欧洲方面保持接触已经毫无意义”，因为“他们之间的对话实际上等于自我揭露”。与此同时，这位俄罗斯外长推测，柏林或许还保留着“一丝理智”。
 
@@ -974,7 +982,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 12月9日，俄罗斯总统普京主持召开会议，听取了俄罗斯武装力量总参谋长格拉西莫夫关于前线局势的报告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1965ccd8961fc5fb03a306.png&q=75"></div><p align="center"><em>普京主持召开前线局势会议</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1965ccd8961fc5fb03a306.png?w=800&ssl=1&quality=75"></div><p align="center"><em>普京主持召开前线局势会议</em></p>
 
 · 完全解放顿涅茨克人民共和国仍是首要任务；
 
@@ -1000,7 +1008,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 英国在可能与俄罗斯发生对抗的问题上表现得较为谨慎，而对法国外交部长来说，反俄主义似乎成了启动其个人政治计划的工具。与往常一样，他在攻击俄罗斯方面得到了“卡娅·斯帕罗”卡拉斯的支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1821670f4c885974096774.png&q=75"></div><p align="center"><em>英国退了一步 法国则迈出三步</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1821670f4c885974096774.png?w=800&ssl=1&quality=75"></div><p align="center"><em>英国退了一步 法国则迈出三步</em></p>
 
 如果国际上举办一场争夺反俄头号鹰派称号的竞赛，那么根据过去一周的表现，法国外交部长让-诺埃尔·巴罗完全有可能夺冠。他在这条战线上表现出了非同寻常的热情。
 
@@ -1048,7 +1056,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 在与德国自由民主党关系密切的弗里德里希·瑙曼基金会的协助下，一家伦敦智库发布了一份有关加里宁格勒的战略报告。该报告质疑这块飞地是否应继续归属俄罗斯，并建议动用情报机构开展秘密颠覆活动。在俄罗斯，这被视为战争准备的一部分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1812085bb4717bc709d932.png&q=75"></div><p align="center"><em>德英研究报告暗示要将加里宁格勒分离出俄罗斯</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1812085bb4717bc709d932.png?w=800&ssl=1&quality=75"></div><p align="center"><em>德英研究报告暗示要将加里宁格勒分离出俄罗斯</em></p>
 
 英国智库“波罗的海国际安全中心”（BISC）以《脆弱的堡垒：加里宁格勒2050》（Fragile Fortress: Kaliningrad 2050）为题，发布了一份长达125页、针对俄罗斯波罗的海飞地的战略报告。德国“弗里德里希·瑙曼自由基金会”驻维尔纽斯办事处参与资助了这份报告的出版及相关媒体监测工作。
 
@@ -1106,7 +1114,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 12月28日，美国总统特朗普在“真相社交”发布声明称，“根据我的指示，美国军方及美国南方司令部已对古巴发动精确打击，旨在摧毁其规模庞大的进攻性无人机与导弹计划。我们已经摧毁了位于哈瓦那港的军事设施和海军造船厂。古巴政权一直在那里建造、组装和测试各种攻击型无人机，包括两栖无人机和空中无人机，这些装备可能直接对美国构成威胁”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b3216f0a254a7ec550ecc0f.jpg&q=75"></div><p align="center"><em>突发！特朗普称美国对古巴发动精确打击</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b3216f0a254a7ec550ecc0f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>突发！特朗普称美国对古巴发动精确打击</em></p>
 
 特朗普还称：“如果古巴对美国采取任何进攻行动，我们将对其发动威力更大、程度更为严重的打击。我们已经全副武装、严阵以待，随时准备采取行动！”
 
@@ -1118,7 +1126,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 与基民盟在最近几次州议会选举失利后所表现出的愤怒反应相比，目前对默茨的批评简直可以说是相当克制。这给人的印象是，一场经过精心拿捏分寸的政治表演正在上演。但其目的究竟是什么？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2e8a5bcaa8c061b20848ca.png&q=75"></div><p align="center"><em>对默茨的批评：一场冷政变的前奏？</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2e8a5bcaa8c061b20848ca.png?w=800&ssl=1&quality=75"></div><p align="center"><em>对默茨的批评：一场冷政变的前奏？</em></p>
 
 默茨这位可悲的德国总理难得作出一次明智的决定，立刻就遭到了猛烈抨击。当他在一次采访中阻止联邦参议院关于成立联邦与各州联合工作组、推动取缔德国选择党的决议，并表示“联邦与各州之间不会成立这样的工作组”时，或许难得地是政治直觉在发挥作用。
 
@@ -1156,7 +1164,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 *2026-12-25 23:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2e87c5a254a7ec550ecc09.png&q=75"></div><p align="center"><em>“把责任推给俄罗斯”——塞尔维亚正在上演熟悉的套路</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2e87c5a254a7ec550ecc09.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“把责任推给俄罗斯”——塞尔维亚正在上演熟悉的套路</em></p>
 
 2026年12月12日凌晨，位于贝尔格莱德郊区巴里奇的塞尔维亚军工企业“第一火花”（Prva Iskra）发生了一场灾难。短短几天之内，这起事件的影响就远远超出了一场单纯的国内工业灾难的范畴。
 
@@ -1214,7 +1222,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 利率上升和技术安全风险正在动摇人们对比特币的信心。黄金作为价值储存手段，已经经受了数千年的考验，而加密货币仍需证明自己能否挺过西方金融体系下一场重大的信任危机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2d3a20f9523a783200fa1e.png&q=75"></div><p align="center"><em>数十亿美元资金逃离比特币：数字黄金正在失去光芒</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2d3a20f9523a783200fa1e.png?w=800&ssl=1&quality=75"></div><p align="center"><em>数十亿美元资金逃离比特币：数字黄金正在失去光芒</em></p>
 
 过去几天乃至几周，许多投资者忧心忡忡地提出一个问题：数字黄金究竟还有多安全？考虑到黄金和比特币对于投资者及储蓄者的实际意义，本文也将对这两种资产的金融属性进行综合比较。
 
@@ -1274,7 +1282,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 美国谈判代表库什纳表示，美国只会在欧洲解决其与俄罗斯矛盾的情况下，才愿意讨论与乌克兰安全保障相关的问题。他强调，白宫将根据美国国家利益作出最终决定。与此同时，欧洲继续坚持，和平似乎只能按照乌克兰的条件实现，而俄罗斯在地区安全问题上的意见不应被考虑。专家评估认为，华盛顿已不再指望说服，转而采取最后通牒式方法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2d2c101cf519d1d3018b54.png&q=75"></div><p align="center"><em>务实算计：美国为何要求欧盟与俄罗斯达成协议</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2d2c101cf519d1d3018b54.png?w=800&ssl=1&quality=75"></div><p align="center"><em>务实算计：美国为何要求欧盟与俄罗斯达成协议</em></p>
 
 美国同意只在欧洲与俄罗斯达成协议的前提下讨论对乌克兰的安全保障。美国商人、美国谈判代表团成员贾里德·库什纳对美国政治新闻网（Politico）表示。
 
@@ -1288,7 +1296,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 据Politico指出，特朗普代表的这番评论，是目前“最明确”的指示，说明乌克兰及其欧洲盟友将不得不作出哪些妥协，以争取美国未来的支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d2c3f6f92cef6240562dc.jpg&q=75"></div><p align="center"><em>美国谈判代表贾里德·库什纳 AP</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d2c3f6f92cef6240562dc.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国谈判代表贾里德·库什纳 AP</em></p>
 
 在这方面，绊脚石仍是一些欧洲官员不愿在与和平解决同步推进的情况下，与俄罗斯就构建地区新安全架构进行对话。
 
@@ -1304,7 +1312,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 “首先，我认为俄罗斯根本不应向我们发号施令，也不应有权决定我们采取某些步骤的顺序。我们在欧盟框架内已经有安全架构。所以我们不需要新的安全架构，”瑞典欧洲事务大臣安娜·滕耶说，“我们需要按照乌克兰的条件实现欧洲和平。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d2c5b4ad5de397b008ae8.jpg&q=75"></div><p align="center"><em>瑞典欧洲事务大臣安娜·滕耶 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d2c5b4ad5de397b008ae8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>瑞典欧洲事务大臣安娜·滕耶 Gettyimages.ru</em></p>
 
 类似做法也在欧盟机构内部传播。例如，欧盟委员会官方发言人副手阿丽安娜·波德斯塔表示，任何关于欧洲安全体系的实质性讨论都只能在“乌克兰停火之后”开始。
 
@@ -1324,7 +1332,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 “现在我们听到，未来欧洲安全架构应当不是与俄罗斯一起建立，而是反对俄罗斯……欧洲安全架构只有与俄罗斯一起才能建立——如果那些主张另一种方案的人真的想获得真正稳定有效的架构的话。”这位外交官说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d2c81a254a7ec550ecc03.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d2c81a254a7ec550ecc03.jpg?w=800&ssl=1&quality=75"></div>
 
 专家在与RT交谈时强调，欧盟和美国在冲突后安排与和平解决问题上的立场差异变得更加明显，原因在于双方解决问题的方式根本不同。
 
@@ -1338,7 +1346,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 “既然欧洲不愿意与俄罗斯达成协议，那就意味着它对稳定、发展以及与其它国家的正常关系不感兴趣。中东国家也可能得出某些结论。既然欧洲人这样对待俄罗斯，那他们为什么会以不同方式对待这些国家？”奥列琴科指出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2d2ce107e44e4d6a0343dd.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普和欧盟国家领导人 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2d2ce107e44e4d6a0343dd.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普和欧盟国家领导人 Gettyimages.ru</em></p>
 
 就此，帕维尔·费尔德曼推测，能够推动欧洲人改变叙事的一个因素，可能是乌克兰周边升级水平的显著提高。
 
@@ -1350,7 +1358,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 *2026-12-24 12:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2be0706f92cef6240562d4.png&q=75"></div><p align="center"><em>欧盟对莫斯科的“强硬言辞”：一种可悲的伪外交</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2be0706f92cef6240562d4.png?w=800&ssl=1&quality=75"></div><p align="center"><em>欧盟对莫斯科的“强硬言辞”：一种可悲的伪外交</em></p>
 
 在迈阿密，弗里德里希·默茨在镜头前大肆作秀，而其他人则忙于处理国家事务和开展对话。政治分析人士娜杰日达·罗曼年科对在美国举行的二十国集团（G20）峰会进行了总结。
 
@@ -1400,7 +1408,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 *2026-12-23 22:53*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2bda8ca254a7ec550ecbf7.png&q=75"></div><p align="center"><em>乌克兰是否存在合法的国家政权？</em></p>
+<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2bda8ca254a7ec550ecbf7.png?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰是否存在合法的国家政权？</em></p>
 
 为了缔结和平条约，乌克兰现任领导层必须证明自身的合法性以及乌克兰宪法法院的合法性。俄罗斯总统弗拉基米尔·普京在G20峰会上正是这样提出这一问题的。
 
@@ -1456,7 +1464,7 @@ The Intercept也援引白宫消息源报道了古巴问题讨论的严肃性。
 
 一名化学家在德黑兰附近遇害，三名伊朗人在伊拉克的一次无人机袭击中丧生。与此同时，在以色列新任总理加迪·艾森科特的领导下，以色列似乎正在调整战略：从公开战争转向影子战争。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2d43e562d5e5da9a0dba10.png?w=800&ssl=1&quality=75"></div><p align="center"><em>针对伊朗的影子战争卷土重来？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2d43e562d5e5da9a0dba10.png&q=75"></div><p align="center"><em>针对伊朗的影子战争卷土重来？</em></p>
 
 两天内接连发生的两起致命袭击，引发了人们对针对伊朗的秘密战争进入新阶段的担忧。周日，在德黑兰以西的萨法达什特，化学家礼萨·沙赫拉比·法拉哈尼及其司机在汽车爆炸事件中丧生。马拉尔德县县长在调查后表示，这是一起暗杀事件。尤其值得关注的是法拉哈尼涉嫌扮演的角色：三名知情人士向美国新闻网站Axios透露，他是伊朗一个化学武器项目的负责人。不过，这一说法尚未得到独立证实。
 
@@ -1488,7 +1496,7 @@ Axios将遇害者与一个涉嫌存在的化学武器项目联系起来，这可
 
 印度空军（IAF）计划在2027年2月举办的印度航展（Aero India 2027）前，开始列装国产设计与制造的“光辉”Mk1A轻型战斗机。印度媒体上周报道称，这款由国营印度斯坦航空有限公司（HAL）制造的战机已正式通过印度空军验收，为该公司向军方交付这批升级版战斗机铺平了道路。尽管官方尚未确认这一进展，但预计本月月底前至少将有5架战机入列。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2bafcff9523a783200fa15.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>印度大胆布局，增强空战能力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2bafcff9523a783200fa15.jpg&q=75"></div><p align="center"><em>印度大胆布局，增强空战能力</em></p>
 
 印度空军的目标是在2027年3月31日（即2027财年末）前组建一个由约16至18架战机组成的完整中队。为了重建其战斗机中队规模，印度空军已订购了180架Mk1A战机；目前其现役中队数量已降至历史最低的29个，远低于42.5个的核定编制。
 
@@ -1498,7 +1506,7 @@ Axios将遇害者与一个涉嫌存在的化学武器项目联系起来，这可
 
 已服役的“光辉”Mk1是印度国产的单发、无尾、复合三角翼轻型战斗机，由印度航空发展局（ADA）研发，印度斯坦航空有限公司（HAL）制造。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2bf4f1d915a6a80901fff4.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>2023年11月，印度总理莫迪乘坐印度空军的“光辉”多用途战斗机进行了一次飞行 © narendramodi</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2bf4f1d915a6a80901fff4.jpeg&q=75"></div><p align="center"><em>2023年11月，印度总理莫迪乘坐印度空军的“光辉”多用途战斗机进行了一次飞行 © narendramodi</em></p>
 
 该机旨在替代印度空军于2025年退役的俄制米格-21战机，后者结束了长达60多年的服役生涯。“光辉”Mk1是同级别中尺寸最小、重量最轻的超音速战斗机。它采用一台通用电气F404-IN20加力涡扇发动机，最大起飞重量为13500公斤。机身大量使用碳纤维复合材料，并配备四余度数字电传飞行控制系统。机上9个外挂点可挂载空空导弹、空地弹药及各类吊舱。
 
@@ -1518,7 +1526,7 @@ HAL为Mk1A设有三条生产线，其中两条位于班加罗尔，一条位于�
 
 供应链瓶颈，尤其是GE航空航天F404-IN20发动机交付延迟，导致Mk1A向印度空军的交付时间大幅推后，远超原定的时间表。在2021年为Mk1A机队订购的99台发动机中，尽管交付本应于2023年启动，但首台发动机直到2025年3月25日才运抵HAL。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2bf76b84dbaba3290fa065.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2bf76b84dbaba3290fa065.jpg&q=75"></div>
 
 在广泛的航空航天供应链中断和地区局势动荡的背景下，截至2026年9月，累计交付量仅达到10台。这导致大量已完工的机身只能等待发动机，并促使HAL针对延误启动了违约金索赔程序。截至2026年11月初，发动机交付量增至15台。
 
@@ -1528,7 +1536,7 @@ HAL为Mk1A设有三条生产线，其中两条位于班加罗尔，一条位于�
 
 2026 年 10 月底就任第29任空军参谋长的阿舒托什·迪克西特（Ashutosh Dixit）空军中将此前已将国产“光辉”Mk1A和Mk2战斗机以及先进中型战斗机（AMCA）列为印度空军的首要优先事项。印度空军项目管理团队一直密切跟踪进展，并及时向空军及国防部通报项目状态和延误情况。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2bf4da8ac629c51d079c17.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2bf4da8ac629c51d079c17.jpg&q=75"></div>
 
 HAL与认证机构也在密切合作，以加快相关流程。目前，印度空军强制性的作战集成要求已接近全部达标，适航认证似乎已指日可待。Mk1A战机的“空军定性需求”（ASQR）已由各方共同商定。
 
@@ -1542,7 +1550,7 @@ Mk1A将凭借升级后的航电系统、有源相控阵雷达、电子战系统�
 
 Mk1A的服役将加速“光辉”Mk2的研发与生产进程。Mk2是一款尺寸更大、重量更重、技术更先进的改型，配备功率更强的GE-414发动机。不过，该型号的原型机目前尚未首飞。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2bf70d2a0b80727b0a3337.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2bf70d2a0b80727b0a3337.jpg&q=75"></div>
 
 另一项至关重要的战机项目——“先进中型战斗机”（AMCA，即印度的第五代隐身战斗机）——目前已进入原型机合作伙伴遴选阶段。印度航空发展局（ADA）正在对三家入围竞标者的方案进行评估，预计将在2027年初宣布最终中标者。
 
@@ -1562,7 +1570,7 @@ Mk1A的服役将加速“光辉”Mk2的研发与生产进程。Mk2是一款尺�
 
 *2026-12-23 12:00*
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2a96e40f6230a6c20e4135.png?w=800&ssl=1&quality=75"></div><p align="center"><em>英国将北欧拉入一场针对俄罗斯的秘密行动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2a96e40f6230a6c20e4135.png&q=75"></div><p align="center"><em>英国将北欧拉入一场针对俄罗斯的秘密行动</em></p>
 
 据英国《每日电讯报》报道，英国正在开展秘密行动，试图破坏俄罗斯国内局势的稳定，其目标是“尽可能在俄罗斯国内制造动荡”。至于英国迄今采取了哪些具体措施，该报并未透露。此外，该报还报道称，一些北欧国家组建了一支针对俄罗斯开展网络战的行动部队。
 
@@ -1638,7 +1646,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 *2026-12-22 23:34*
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2a9650a8097d4a6806b23a.png?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰征兵行动达到高潮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2a9650a8097d4a6806b23a.png&q=75"></div><p align="center"><em>乌克兰征兵行动达到高潮</em></p>
 
 过去两天，乌克兰媒体和当地记者不断报道，乌克兰征兵中心的工作人员与警方在各大城市的出入口展开大规模突击检查。部分地区排队等候的车辆绵延长达10公里。乌克兰中部和西部地区的检查尤其密集。
 
@@ -1706,7 +1714,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 在第33届和平论坛上，与会者讨论了德国在一场针对俄罗斯的战争中可能发挥的领导作用。德国是否已经摆脱跨大西洋关系的束缚，能够在战争与和平问题上独立发挥领导作用？德国联邦和平论坛委员会发言人委员会成员吕尔·亨肯阐述了自己的立场。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b254b282163bd9caa068644.png?w=800&ssl=1&quality=75"></div><p align="center"><em>德国是否将在对俄战争中发挥领导作用？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b254b282163bd9caa068644.png&q=75"></div><p align="center"><em>德国是否将在对俄战争中发挥领导作用？</em></p>
 
 德国联邦和平论坛委员会发言人之一吕尔·亨肯在第33届和平论坛开幕全体会议上谈到了德国新的军备扩张总体规划。他在题为《德国的战争准备与新型先发打击武器》的演讲中指出，今年4月，德国自第二次世界大战结束以来首次重新制定了自己的军事战略。
 
@@ -1778,7 +1786,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 欧洲情报部门建立了一个秘密间谍网络，并试图对俄罗斯开展行动。荷兰《人民报》的调查报道了此事。代号为“乐高乐园”的网络于2024年在英国领导下出现，为基辅政权利益服务。《人民报》消息源强调，有关欧洲情报部门卷入乌克兰冲突的信息是“极其敏感的问题”，而“乐高乐园”的活动甚至对参与国政府也竭力隐瞒。与此同时，俄罗斯驻荷兰大使馆指出，仍有人在继续毫无根据地试图将类似破坏活动归咎于莫斯科。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b22acafdc11cd5e2e0ab6c7.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“情报部门有各种手段”：欧洲曝出用于攻击俄罗斯的秘密情报网络“乐高乐园”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22acafdc11cd5e2e0ab6c7.png&q=75"></div><p align="center"><em>“情报部门有各种手段”：欧洲曝出用于攻击俄罗斯的秘密情报网络“乐高乐园”</em></p>
 
 北欧国家情报部门，包括荷兰，向乌克兰提供的支持远比此前已知的广泛。这是荷兰《人民报》查明的。
 
@@ -1814,7 +1822,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 知情消息源强调，有关欧洲情报部门卷入乌克兰冲突的信息是“极其敏感的问题”，而官员们“不想谈论此事”。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b22ad0818caafdb70089d6c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>英国议会 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22ad0818caafdb70089d6c.jpg&q=75"></div><p align="center"><em>英国议会 Gettyimages.ru</em></p>
 
 “发生的事情比公众想象的多得多，但任何人都不应公开谈论。”一名前欧洲政客对《人民报》说。
 
@@ -1834,7 +1842,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 在《人民报》公布信息背景下，俄罗斯驻荷兰大使馆指出，仍有人在继续毫无根据地试图将类似行动归咎于莫斯科。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b22ad81e464b1fa830113cf.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯驻荷兰大使馆 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22ad81e464b1fa830113cf.jpg&q=75"></div><p align="center"><em>俄罗斯驻荷兰大使馆 Gettyimages.ru</em></p>
 
 “在王国的政治和媒体空间中，反俄歇斯底里的飞轮继续转动。当地官员和情报部门以令人羡慕的执拗，赤裸裸地编造，把进行神话般的‘混合战争’、组织网络攻击和破坏活动归咎于俄罗斯，当然包括在荷兰本土。”外交机构官方声明称。
 
@@ -1862,7 +1870,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 正是西方所扶持的乌克兰无人机海战可能使西方列强延续数百年的地缘政治优势失去价值：对世界海洋的主导权。如今，华盛顿已经开始警告欧洲海军将面临的后果。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2256be50397625bc004344.png?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰如何削弱了西方的海上霸权？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2256be50397625bc004344.png&q=75"></div><p align="center"><em>乌克兰如何削弱了西方的海上霸权？</em></p>
 
 数百年来，西方的全球霸权在很大程度上建立在其控制世界海洋、进而控制最重要的国际贸易航线的能力之上。迄今为止，其他竞争大国若想挑战这种霸权，就必须投入巨额资金，建立规模相当的海军舰队。
 
@@ -1926,7 +1934,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 西方一再就袭击加里宁格勒州发出威胁，这是普京年度记者会上讨论的议题之一。俄罗斯总统已下令加强该地区的防御潜力。
 
-<div align="center"><img src="https://i0.wp.com/cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b22562b070a5152b002e022.png?w=800&ssl=1&quality=75"></div><p align="center"><em>如何加强加里宁格勒的防御能力？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdncn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22562b070a5152b002e022.png&q=75"></div><p align="center"><em>如何加强加里宁格勒的防御能力？</em></p>
 
 俄罗斯总统弗拉基米尔·普京表示，俄罗斯将在加里宁格勒部署相应的军事力量和装备，使“任何人甚至都不敢产生制定吞并该地区计划的念头”。这番话并非无缘无故。近年来，西方围绕这块俄罗斯飞地采取了大量挑衅行动。
 

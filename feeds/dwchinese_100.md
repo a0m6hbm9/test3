@@ -4120,7 +4120,7 @@ RSF提及，自美國於2001年9月11日遭到恐怖攻擊，越來越多國家�
 
 戰爭陰雲籠罩下，伊朗的訊息管控持續升級。記者、媒體機構和非政府組織紛紛指出，當局正在進一步收緊報導與網路環境，令本已有限的獨立新聞空間愈發逼仄。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73211802_605.jpg&q=75"></div><p align="center"><em>正在讀報的伊朗人</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73211802_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>正在讀報的伊朗人</em></p>
 
 公民、記者以及外界越來越難瞭解伊朗真實發生的一切。 圖片來源： AO/Middle East Images/IMAGO
 
@@ -4240,7 +4240,7 @@ RSF提及，自美國於2001年9月11日遭到恐怖攻擊，越來越多國家�
 
 新疆維族脫口秀演員小帕近日因一則以自嘲口吻觸及婚姻中家務勞動不平等分配問題的貼文被微博禁言，理由是渲染「婚姻恐懼」和「生育焦慮」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71558277_605.jpg&q=75"></div><p align="center"><em>一對新人擁抱在一起，背景為中國國徽</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71558277_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一對新人擁抱在一起，背景為中國國徽</em></p>
 
 中國正積極採取措施鼓勵婚育，旨在應對人口老齡化和出生率下降 圖片來源： Long Wei/Avalon/Photoshot/picture alliance
 
@@ -4272,7 +4272,7 @@ X平台在中國大陸被禁，但不少大陸網民「翻牆」上X瞭解訊息
 
 黎智英的媒體「高尚」與「低俗」共存，有人說是「狗仔始祖」和「邪門歪道」，但也有人視他為打破傳統媒體框架的先行者。他的媒體事業分崩離析，但他的作風繼續影響台灣媒體人。DW採訪多位前壹傳媒員工，談談他們眼中的黎智英。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F69760450_605.jpg&q=75"></div><p align="center"><em>圖為2020年7月黎智英在香港受訪。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/69760450_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為2020年7月黎智英在香港受訪。</em></p>
 
 黎智英赴台發展媒體版圖，打破了台灣媒體傳統的框架和邊界。前《蘋果》論壇版主編陳嘉宏說他重新定義了媒體的模樣；紀錄片工作者李惠仁說，他帶來的思維促使記者更敢於更貼近世界、更深入碰觸真實。 圖片來源： Vincent Yu/AP/picture alliance
 
@@ -4296,7 +4296,7 @@ X平台在中國大陸被禁，但不少大陸網民「翻牆」上X瞭解訊息
 
 無論是《壹週刊》還是《蘋果日報》，都同時有被詬病為「腥羶色」的娛樂八卦，以及「直擊」、「踢爆」貪汙的揭弊調查。前者經常以聳動標題譁眾取寵，對待受訪者的方式遊走在倫理紅線；後者卻彰顯了媒體作為「第四權」負有的社會責任，也帶動公共討論與監督。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75529697_605.jpg&q=75"></div><p align="center"><em>圖為2012年1月，紀錄片導演李惠仁在台灣《蘋果日報》的編輯部所攝。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75529697_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為2012年1月，紀錄片導演李惠仁在台灣《蘋果日報》的編輯部所攝。</em></p>
 
 《蘋果日報》創報時曾請港星鍾麗緹全裸拍攝廣告，奠定了該報後來的風格走向。（圖片來源：李惠仁提供） 圖片來源： Li Huiren
 

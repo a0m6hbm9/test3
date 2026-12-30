@@ -1199,39 +1199,3 @@
 川普（Donald Trump）今天稍早宣布，已执行打击古巴行动，称目标锁定古巴的无人机与飞弹计画，摧毁哈瓦那一处军事设施与一座海军造船厂。
 
 川普也威胁，如果古巴采取报复行动，美方将展开「威力更强大」攻击。不过他稍后告诉「华尔街日报」（The Wall Street Journal），他预期不会立即对古巴发动进一步打击。
-
-
----
-### 美国攻击哈瓦那　古巴政府：违反国际法
-
-*2026-12-28 10:05｜更新：2026-12-28 10:41｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92604657.jpg%3Fver%3D6ae8ccf4&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社哈瓦那28日电） 针对美国攻击古巴首都哈瓦那的军事设施，古巴政府今天表示，美国违反国际法。
-
-法新社报导，在美国发动攻击数小时后，古巴通讯部在X平台发文指出：「我们要求（美方）尊重古巴主权。这项侵略行为违反国际法。」
-
-
----
-### 川普：美军攻击古巴首都哈瓦那　投下32枚精准导引炸弹
-
-*2026-12-28 10:05｜更新：2026-12-28 10:40｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92604643.jpg%3Fver%3D921127ec&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社哈瓦那28日电） 根据福斯新闻频道（Fox News）首席外派记者，美国总统川普告诉该媒体，美军战机在攻击古巴首都哈瓦那的行动中，投下32枚精准导引炸弹。
-
-川普指出，美军战机飞越古巴上空时，古巴军方并未开火。他还说，古巴原本拥有威力强大的武器，包括大量鱼雷，但这些武器如今都已遭到摧毁。所有炸弹均命中目标。
-
-
----
-### 美袭哈瓦那　古巴外交部副部长称必将克服
-
-*2026-12-28 10:05｜更新：2026-12-28 10:41｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92604671.jpg%3Fver%3Db6be16dc&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社哈瓦那28日电） 美国今天打击古巴首都哈瓦那后，古巴外交部副部长德柯西奥（Carlos Fernandez de Cossio）在社群媒体平台发文表示：「我们必将克服！」
-
-他在X发文写道：「誓死捍卫祖国，我们必将克服！」

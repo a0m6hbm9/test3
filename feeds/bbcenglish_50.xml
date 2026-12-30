@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T09:54:11+00:00</updated>
+  <updated>2026-12-30T10:28:17+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -14,10 +14,10 @@
     <id>https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo</id>
     <title>Trump says US talking to Cuba 'on daily basis' after strikes</title>
     <updated>2026-12-30T07:34:28+00:00</updated>
-    <content type="html"><![CDATA[<p>The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in "violation of international law".
+    <content type="html"><![CDATA[<p>The attack has drawn international criticism, with UN chief Guterres saying it was in "violation of international law".
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"/>
-    <summary>The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in "violation of international law".</summary>
+    <summary>The attack has drawn international criticism, with UN chief Guterres saying it was in "violation of international law".</summary>
     <published>2026-12-30T07:34:28+00:00</published>
   </entry>
   <entry>
@@ -53,12 +53,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o</id>
     <title>Man charged with murder of woman in Dulwich</title>
-    <updated>2026-12-30T09:38:49+00:00</updated>
-    <content type="html"><![CDATA[<p>Joseph Carew, 43, is charged with the murder of Melanie Carew, 69, in a Dulwich home.
+    <updated>2026-12-30T10:28:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Tributes paid to Melanie Carew, 69, chair of tennis club found dead in Dulwich house.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o"/>
-    <summary>Joseph Carew, 43, is charged with the murder of Melanie Carew, 69, in a Dulwich home.</summary>
-    <published>2026-12-30T09:38:49+00:00</published>
+    <summary>Tributes paid to Melanie Carew, 69, chair of tennis club found dead in Dulwich house.</summary>
+    <published>2026-12-30T10:28:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw300l7240gdo</id>
@@ -91,14 +91,24 @@
     <published>2026-12-30T01:20:21+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo</id>
-    <title>Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion</title>
-    <updated>2026-12-29T23:45:50+00:00</updated>
-    <content type="html"><![CDATA[<p>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.
+    <id>https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego</id>
+    <title>Brazilian player Diogenes missing after fatal boat accident</title>
+    <updated>2026-12-30T08:23:09+00:00</updated>
+    <content type="html"><![CDATA[<p>Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo"/>
-    <summary>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.</summary>
-    <published>2026-12-29T23:45:50+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego"/>
+    <summary>Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.</summary>
+    <published>2026-12-30T08:23:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o</id>
+    <title>Man in his 30s stabbed to death in south London</title>
+    <updated>2026-12-30T10:02:41+00:00</updated>
+    <content type="html"><![CDATA[<p>Police say a murder investigation is under way after a man is stabbed in Battersea.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o"/>
+    <summary>Police say a murder investigation is under way after a man is stabbed in Battersea.</summary>
+    <published>2026-12-30T10:02:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o</id>
@@ -111,24 +121,14 @@
     <published>2026-12-30T02:07:07+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego</id>
-    <title>Brazilian player Diogenes missing after fatal boat accident</title>
-    <updated>2026-12-30T08:23:09+00:00</updated>
-    <content type="html"><![CDATA[<p>Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.
+    <id>https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do</id>
+    <title>Returning Raducanu 'confident' but expects 'hiccups' after seven months out injured</title>
+    <updated>2026-12-30T09:34:42+00:00</updated>
+    <content type="html"><![CDATA[<p>Emma Raducanu says she feels confident in her body but expects "hiccups down the road" as she prepares to return to action after seven months out with injury.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego"/>
-    <summary>Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.</summary>
-    <published>2026-12-30T08:23:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o</id>
-    <title>Snow and ice warnings for parts of UK as colder weather set to arrive</title>
-    <updated>2026-12-29T16:09:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o"/>
-    <summary>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.</summary>
-    <published>2026-12-29T16:09:29+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do"/>
+    <summary>Emma Raducanu says she feels confident in her body but expects "hiccups down the road" as she prepares to return to action after seven months out with injury.</summary>
+    <published>2026-12-30T09:34:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>
@@ -181,24 +181,14 @@
     <published>2026-12-30T06:10:02+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cvj667njr7x9o</id>
-    <title>Empty shelves over festive period as Barra faces days without deliveries</title>
-    <updated>2026-12-29T19:44:25+00:00</updated>
-    <content type="html"><![CDATA[<p>Bad weather and ferry cancellations leave islanders struggling to get hold of milk and fresh produce.
+    <id>https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo</id>
+    <title>Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion</title>
+    <updated>2026-12-29T23:45:50+00:00</updated>
+    <content type="html"><![CDATA[<p>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cvj667njr7x9o"/>
-    <summary>Bad weather and ferry cancellations leave islanders struggling to get hold of milk and fresh produce.</summary>
-    <published>2026-12-29T19:44:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do</id>
-    <title>Returning Raducanu 'confident' but expects 'hiccups'</title>
-    <updated>2026-12-30T09:34:42+00:00</updated>
-    <content type="html"><![CDATA[<p>Emma Raducanu says she feels confident in her body but expects "hiccups down the road" as she prepares to return to action after seven months out with injury.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do"/>
-    <summary>Emma Raducanu says she feels confident in her body but expects "hiccups down the road" as she prepares to return to action after seven months out with injury.</summary>
-    <published>2026-12-30T09:34:42+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo"/>
+    <summary>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.</summary>
+    <published>2026-12-29T23:45:50+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1dd4z990keo</id>
@@ -209,6 +199,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cm1dd4z990keo"/>
     <summary>Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.</summary>
     <published>2026-12-30T08:32:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o</id>
+    <title>Snow and ice warnings for parts of UK as colder weather set to arrive</title>
+    <updated>2026-12-29T16:09:29+00:00</updated>
+    <content type="html"><![CDATA[<p>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o"/>
+    <summary>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.</summary>
+    <published>2026-12-29T16:09:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo</id>

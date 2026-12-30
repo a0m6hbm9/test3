@@ -264,6 +264,38 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「時事懶
 
 
 ---
+### 【易誤解】川普稱北京若攻台「距離太遠、無能為力」？非近日公開談話！省略美記者轉述脈絡
+
+*2026-12-30*
+
+原始謠傳版本： 並在社群平台流傳： 查證解釋： 資料來源： TVBS 新聞 - Josh Rogin - Will Ripley - 聯合新聞網 - 延伸閱讀：
+
+（1）媒體社群圖卡的說法出自美國記者羅金（Josh Rogin）的談話轉述，並非川普近日公開發表的言論。 （2）羅金於 2026 年 12 月 30 日在 X 平台重述訪談內容；他在 2021 年出版的書中也曾引述一段相似、但來源不同的談話。
+
+網傳新聞圖卡稱，若北京對台發動攻擊，川普表示距離台灣太遠、美國無能為力。經查，消息來自美國記者羅金接受 CNN 訪問時轉述曾與川普的談話，並未交代談話日期。由於圖卡省略消息來源脈絡，容易使人誤以為是川普近日公開發言，不能據此推論為美國的正式對台政策。去脈絡化的社群貼文圖卡容易造成誤解，閱讀社群新聞時應留意原始報導與消息來源。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg4j0gnJ2ajNS7IImRQDKGYoAtyI1GSr_CgvodhVEGCBTnV6tR_yy_j7X4FAn-vA-paVqt82mbOXaisTUmPIy6c-K_shTPvmj9JCenlmtp4C60Gm_PHpZNXUIuKKXWTA21U_-DSkOEVGmp7dTcFiLTcUoi8vg6uJZVkOjH1BowQTXdu8wj67AJmUbkXl88%2Fs1600%2Fsocial-cover-1798626799069.png&q=75"></div>
+
+川普說如果北京攻台，美國距離太遠、無能為力？
+
+如果北京對台發動攻擊川普：距離台灣太遠我們無能為力
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj2f_hwOH74VJtkfblRug808h_KkL-MdP1XtFOsAZsComLsAGufo2TIXOm7pfYjbtWuu6iX1NXNr6-fzU6mT66AD4R7-nmup4W5VRXRUembD2xut5a3Vr3TR0Dcfm9gCjIQFPkneUTYHbjsZ2y7WnR5lDWCWvd9RSvvKWsn0zWcZlkYtPLsNgd_pX0dCTo%2Fs1600%2F160971-stamped.png&q=75"></div>
+
+MyGoPen 檢視網傳圖卡，主要來自 ，標題及圖卡均直接使用「川普：」的表述，未標明這段話是由他人轉述。該貼文留言區由 TVBS 新聞帳號附上，內文明確提及消息來自美國記者羅金（Josh Rogin），並非川普在記者會或公開場合直接發表上述言論。 進一步追查消息來源脈絡，可找到 CNN 資深國際特派員雷普利（Will Ripley）於台灣時間 2026 年 12 月 30 日在 X 平台，內容聚焦川普近期涉台言論引發的台灣民眾反應。。 羅金表示自己曾直接與川普討論台灣議題（“I’ve spoken with President Trump about the Taiwan issue directly.”），據其轉述，川普認為美國相距太遠，倘若北京發動攻擊，美國也無法採取行動。相關說法則是羅金的個人分析，而非川普的直接引語。 由此可確認圖卡的言論有消息來源，但羅金並未在這則貼文交代他何時與川普談話，也未附上當時談話的原始錄音或完整逐字稿。截至本次查核，未找到白宮就這段私下談話提出證實的公開資料。 本次查核的重點不是評估美軍是否有能力協防，或預測未來軍事行動，而是。即使轉述屬實，也不宜僅據這段未交代時間、缺乏原始談話紀錄的說法，推論美國相關的公開政策。 網傳圖卡所述「距離台灣太遠、我們無能為力」，是羅金在 CNN 報導中轉述曾與川普的談話，並非川普近日公開宣示的原始發言。新聞媒體完整報導有交代消息來源，但社群圖卡與貼文標題未保留這項關鍵資訊，去脈絡化的圖卡描述容易造成誤解，無法由此推定美國對台政策。
+
+訊息出自記者羅金的轉述，並非川普當日公開發言
+
+TVBS 新聞的 Facebook 原始貼文
+
+羅金同一天在引用該影片，重述他在節目中的說法
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEje4giC6bj2yEf4Ll9IuKLIpeMskoazIIuqwg72hmAtRb15wkhNZbApA4A4b7Ihpbw68ZYXB2xckD4-a_Vusg-BPhzrZFJD_b2g68qBG0vBBwsbNPW3V2OA6h_pd_l7WajUydElmIVjZV7da3FVGA8o5kOb5qxlmVpKyBR_2g1TUlyIaEUHn48BdHxKpQc%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-30%2520%25E4%25B8%258B%25E5%258D%25885.45.01.png&q=75"></div>
+
+美記者揭川普「台灣真心話」 認：離台太遠、北京動手也無能為力
+
+
+---
 ### 【錯誤】世衛組織X平台發布最新警告？全球新冠疫情急遽升溫？非官方帳號！近期並無相關疫情警示
 
 *2026-12-29*
@@ -1787,33 +1819,3 @@ COP31: El Niño, extreme events and the science behind the headline
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgcbsDMsZSSl-DyzqLknvVkkQUULId_RtmbR7bJaE8P-iRT77s5oPbRWUv0VuDWJwB3uUSQZH1pQIK4OeCrPBfRPZhJXN0WcijUeVMgnvUowa44VelLKiflg8YhThGN7roFmhyphenhyphentFaEXVw6ZqwmjksK8VEsfgpNbVhXvVay6jMa2kPl2fkEklM-GTSUE5uo%2Fs1600%2F%25E9%2599%2584%25E5%259C%2596_%25E6%2594%25BF%25E5%25BA%259C%25E5%2585%25A8%25E9%25A1%258D%25E6%2592%25A5%25E4%25BB%2598%25E8%25A3%259C%25E5%258A%25A9%25E7%259A%2584%25E5%25B0%258D%25E8%25B1%25A1%25E6%2598%25AF%25E9%259B%2587%25E4%25B8%25BB%25E4%25B8%25A6%25E4%25B8%258D%25E6%2598%25AF%25E7%25B5%25A6%25E5%258B%259E%25E5%25B7%25A5.png&q=75"></div>
 
 立法院三讀通過《性別平等工作法》與《就業保險法》修正案
-
-
----
-### 【誤導】11/28公投票要開口才發、通過就恢復核電？選務無此規定！通過須符兩門檻
-
-*2026-11-27*
-
-原始謠傳版本（讀者提供文字，未附原始連結）： 查證解釋： 資料來源： 中央選舉委員會 - 新竹市選舉委員會 - 中央選舉委員會 - 中央選舉委員會 - 全國法規資料庫 - 延伸閱讀：
-
-（1）公投票和地方選舉票分開領。具公投資格者，依動線到公投票領票處核對身分、辦理領票，不必先說「我要領公投票」才會發。（2）第 22 案須有至少 5,000,959 張有效同意票，且同意票多於不同意票，兩項都符合才通過。公投通過也不等於核電廠立即重啟。
-
-網傳 11 月 28 日須開口索取公投票，但依中選會規定，選民只需至「公投票領票處」核對身分即可領取，無口頭申請要求。此外，依《公民投票法》，本案須達 5,000,959 張有效同意票且多於不同意票方為通過；通過後仍須經核安審查等程序，並非立即重啟核電廠。總體而言，網傳說法與選務及法規不符，屬誤導訊息。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjVOxv51YvPdNTI7zT7otgZOHHllxhveDpfYmBI6xNfKmJq11w2D5f5uPenjApIZWHftjkVuS0bbb1g7ygUXQFHDPi9lzlie1PgeEPsZN7X0fl_iCQeS81ESdBdyvhnArkKRgJcW9qjsv5PmknV-Wa_DY_TYYwwdGPDqbSVkhJ_omYLcb_LteMYuSYEtdA%2Fs1600%2Fsocial-cover-1795776854265.png&q=75"></div>
-
-11 月 28 日投票時，不開口就領不到公投票？
-
-請大家多多幫忙宣傳，11/28投票時，要開口向工作人員領取公投票，因為你沒有開口說要領公投票，工作人員不會主動的發給你這張票，拿到了投票以後，記得要蓋下同意，這樣才能恢復核電，廢除非核家園的能源政策，且同意票需達到全體投票權人總數的1/4才算真正的有效通過，記住了，要開口說要領公投票🗳️#同意✅#11月28 #公投 #投票 #風雨無阻
-
-轉傳只寫「11/28」，沒有標明年份、案號，也未附官方來源。對照中選會公告，2026 年 11 月 28 日確實同時舉行地方選舉及全國性公民投票第 22 案，投票時間為上午 8 時至下午 4 時。。 （第 29 至 31 頁）列出查驗本人國民身分證、查對投票權人名冊及簽收等程序，沒有把口頭索取列為發票條件。若不確定公投票在哪裡領，或走完領票動線仍有疑問，可以在離開投票所前請現場人員協助。講習資料也提醒，在同一投票所舉行的選舉與公投應一次入場辦理，離開後不能再進入補領。 依，有效同意票要達全體投票權人四分之一以上，且多於不同意票。列出本案投票權人為 20,003,835 人，因此有效同意票至少要有 5,000,959 票。即使達到這個票數，若同意票和不同意票一樣多或更少，仍不通過。這個門檻不會因為有人沒領票而改變。「有效票」指一張票是否能計入同意或不同意；「公投案通過」則要等開票後看整體結果是否同時符合上述兩項條件。兩者不能混為一談。 依，第 22 案的主文是「你是否支持政府使用『核電』振興經濟，以廢除『非核家園』的能源政策？」這是重大政策公投。依，若通過，總統或權責機關須採取實現案文的必要處置；主文並未指定要重啟哪座電廠、何時重啟。。 訊息中的「記得要蓋下同意」是發文者的立場，不是官方投票須知。依公報，選民使用選委會提供的圈選工具，自行圈選「同意」或「不同意」，不要用私人印章圈票。。如果文章有倡議立場，也應清楚標明，不要把「該投哪一邊」混進投票須知。想了解雙方理由，可查閱。
-
-依，兩種票都具資格的民眾，先到選舉票領票處，再到公投票領票處，最後圈選並投入對應的票匭。公投票不會和地方選舉票在第一個櫃檯一起發，並不是因為民眾沒有開口
-
-四分之一只是其中一項，且以全體投票權人計算
-
-倡議投哪一邊，不是領票規定；公投也不等於核電廠立即重啟
-
-傳遞投票資訊時，可以分享投票時間、領票方式、公投主文和正反方資料，讓收到訊息的人自己判斷
-
-11 月 12 日選務工作籌辦情形新聞稿

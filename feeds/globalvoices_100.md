@@ -28,7 +28,7 @@
 
 當局尚未對長期重建計畫的具體進度發布 更進一步的消息 。 大部分的外援目前仍然用於滿足醫療援助、食物和臨時住所（如帳篷）等緊急需求 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses.webp&q=1"></div><p align="center"><em>空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses.webp&q=15"></div><p align="center"><em>空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）</em></p>
 
 空無一人的房子還能叫做家嗎？本文作者 Susmita Aryal 在 2026 年 10 月 7 日，於怒瓦闊特縣比德爾市的廢墟之中留下了身影（照片由 Maya Devi Aryal 提供；經授權使用）
 
@@ -1170,7 +1170,7 @@ Las empresas estadounidenses en Ecuador siempre han tenido declaraciones con int
 
 一直以來，中國的經濟和能源產業都依賴煤炭，替中國和其他國家帶來環境和健康風險。為了減少對煤炭的依賴，中國國務院在 2013 年公佈了一項 空氣污染防治行動計劃 ，並提出實施「煤改氣」和「煤改電」。儘管中國正在提升 國內的天然氣和石油生產 ，但目前仍依賴進口天然氣。2021 年，中國對 外國天然氣的依賴度 達到了44.37％。中國的主要天然氣 供應國 有澳洲、俄羅斯、卡達和土庫曼，其中土庫曼的天然氣佔中國管道天然氣進口的 一半以上 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FScreenshot-2024-06-06-at-12.35.17%E2%80%AFPM.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FScreenshot-2024-06-06-at-12.35.17%E2%80%AFPM.png&q=1"></div>
 
 中亞-中國天然氣管道系統的一部分。圖片來自中國新華電視TV Youtube 頻道。
 
@@ -1938,7 +1938,7 @@ Ignacio 相信，無論是現在的人們或將來的世代，都應該要好好
 
 *2023-08-28 06:00｜更新：2024-01-29 14:28｜Nurbek Bekmurzaev*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180324.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180324.jpg&q=75"></div>
 
 櫛龍 化石／位於烏蘭巴托的 Hunnu 購物中心（照片由作者提供／經授權使用）
 

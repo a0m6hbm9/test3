@@ -1,3 +1,23 @@
+### Dune: Part Three to screen in China after delay due to Dali Lama row
+
+*2026-12-30 10:24*
+
+The third film in the successful sci-fi series will be screened in China following a Dalai Lama controversey involving the movie's costume manager.
+
+標籤：News
+
+
+---
+### Google's Gemini AI code stolen by unknown hacker
+
+*2026-12-30 10:06*
+
+The US firm has said it is working with the FBI to find hackers who illegally accessed its Gemini AI models. Experts have warned that this could potentially lead to an unprecedented type of cyberattack.
+
+標籤：News
+
+
+---
 ### Turkey's Russian S-400s out of country, clearing way for US F-35 deal
 
 *2026-12-30 09:01*
@@ -185,16 +205,6 @@ Viral social media posts claim to show US strike on Cuba, featuring footage of e
 Major cracks in energy, trade, inflation, AI and government debt were exposed in 2026. Will the new year bring the turnaround the world needs, or will something finally give?
 
 標籤：Business
-
-
----
-### Berlin: Police locate illegal pyrotechnics warehouse
-
-*2026-12-29 09:30*
-
-More than 130 kilograms of explosives were found in a Berlin flat as Germany is getting ready for New Year's Eve. The majority of Germans would support banning private use of pyrotechnics, a new poll found.
-
-標籤：News
 
 
 ---
@@ -985,13 +995,3 @@ As millions of youths struggle to find a foothold in work and education prospect
 The World Economic Forum has announced Christine Lagarde as its choice to head the group, if her current employer, the ECB, agrees. The lawyer-turned-politician has often ranked among the world's most powerful women.
 
 標籤：News
-
-
----
-### Chess reinvents itself — but at what cost?
-
-*2026-12-04 13:10*
-
-The 2026 World Chess Championship is held in a Geneva library — but chess has bigger ambitions. With half a million peak viewers and faster formats ahead, FIDE is racing to make the ancient game click online.
-
-標籤：Sports

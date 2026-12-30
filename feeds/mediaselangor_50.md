@@ -1,3 +1,41 @@
+### 孩子可否6岁读一年级 教职工会：应考量独立能力
+
+*2026-12-30 10:30｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/2d9d92727f74a9e0a5ece0723a4b3138.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>孩子可否6岁读一年级 教职工会：应考量独立能力</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/c58afb775b083dd25a6ce109fe518a5e.jpg?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡30日讯）究竟是否要让孩子 6岁就读一年级 ？全国教学专业职工会建议，家长在下决定前，应将孩子能否独立应对及适应学校环境的能力，列为主要考量之一。
+
+全国教学专业职工会（NUTP）总秘书弗兹指出，家长不应单凭孩子是否具备阅读能力，作为衡量他们是否做好入学准备的主要标准，反而更应关注孩子与同龄人互动及社交的能力。
+
+“孩子是否会阅读，那是学校教师负责的事情。最重要的是，他们能与他人互动，避免孤立自己及感到压力。”
+
+他日前受邀参与马新社电视台制作的《你好，马来西亚（Apa Khabar Malaysia）》访谈节目，并在讨论“2027年教育转型：推动学生卓越发展”课题时，作出上述表示。
+
+他说，学生的入学准备情况须从整体角度进行评估，因为沟通、独立处理事务及适应新环境的能力，也会影响他们在学校的学习与生活体验。
+
+弗兹提及，提前入学政策能否成功落实，也取决于整个教育生态系统是否做好准备，包括教师、校方及家长，以确保学生的需求获得满足。
+
+“教育部必须提前做好基础设施及师资方面的准备，确保拥有足够的教师，尤其是考虑到有关政策可能在2028年获得更积极的响应。”
+
+另一方面，马来亚大学（UM）高级讲师莫哈末纳兹里阿都拉曼指出，家长无须过度担忧孩子承受学业压力，因为2027年课程纲要更注重愉快及全面的学习体验。
+
+他说，新课程通过“自然与人类”科目，结合科学、艺术、语言及数学领域，为学生提供更全面的发展空间。
+
+纳兹里表示，教师也必须做好准备并改变传统的教学方式，从单纯传授知识转变为“引导学生理解知识”，成为协助学生将所学应用于日常生活的引导者。
+
+“有关当局须为教师提供适当的培训及相关知识，让他们能根据儿童的需求及发展阶段，调整教学方式。”
+
+从2027年新学年起，政府允许年满6岁的儿童自愿提前入读小学一年级，而这也是我国教育制度改革的一部分。
+
+这项措施配合2027年新课纲的落实，旨在更加注重学生的全面发展。
+
+標籤：NUTP、6岁就读一年级
+
+
+---
 ### PLUS斥资逾5000万令吉 提升109地点厕所设施
 
 *2026-12-30 10:03｜雪兰莪媒体团队*
@@ -608,7 +646,7 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 *2026-12-30 04:51｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb60793978705a4d36d01ae306caaf532.webp&q=75"></div><p align="center"><em>涉嫌策划推动党最高领导层 沙巴立新党署理主席遭开除</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b60793978705a4d36d01ae306caaf532.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>涉嫌策划推动党最高领导层 沙巴立新党署理主席遭开除</em></p>
 
 （亚庇30日讯）沙巴立新党（STAR）署理主席拿督蔡德和涉嫌策划推翻党最高领导层，而遭开除党籍，从12月22日起生效。
 
@@ -634,7 +672,7 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 *2026-12-30 04:30｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2ab7238db9a4e5160a32647cf6e4b8e9.jpg&q=60"></div><p align="center"><em>沙巴3车连环车祸 1男童当场丧命</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2ab7238db9a4e5160a32647cf6e4b8e9.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>沙巴3车连环车祸 1男童当场丧命</em></p>
 
 （亚庇30日讯）沙巴金马尼斯通往根地咬路段昨日下午发生一起涉及3辆交通工具的车祸，造成一名男童当场丧命。
 
@@ -654,7 +692,7 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 *2026-12-30 04:13｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F5b5b348c562c6419d60ec8452820c7c5.jpg&q=75"></div><p align="center"><em>7万3500名6岁儿童报读小一 助教育部筹备2029年强制入学</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/5b5b348c562c6419d60ec8452820c7c5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>7万3500名6岁儿童报读小一 助教育部筹备2029年强制入学</em></p>
 
 （布城30日讯）教育总监拿督莫哈末阿占指出，约7万3500名6岁儿童报读2027学年一年级，成为教育部在2029年落实6岁儿童强制入读小学一年级政策，展开准备工作的基础。
 
@@ -679,28 +717,6 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 莫哈末阿占则在11月24日透露，政府将从2029年起强制6岁儿童入读小学一年级。
 
 標籤：6岁就读一年级、教育部
-
-
----
-### 阿末扎希失副首相职 巫统最高理事会今开会
-
-*2026-12-30 03:35｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F67ec61a47bbc8a4bf9085a0a6812219d.png&q=75"></div><p align="center"><em>阿末扎希失副首相职 巫统最高理事会今开会</em></p>
-
-（莎阿南30日讯）巫统最高理事会针对首相拿督斯里安华昨日宣布内阁小改组，撤换巫统主席拿督斯里阿末扎希副首相职一事，今晚召开特别会议商讨对策。
-
-据《新海峡时报》报道，这场会议将由阿末扎希亲自主持，并定于今晚8时在吉隆坡世界贸易中心拿督翁大厦39楼举行。
-
-报道表示，巫统总秘书拿督阿斯拉夫已于本月29日，向最高理事会成员发出会议通知，惟却未注明会议议程。
-
-此次特别会议召开之际，正值首相刚宣布内阁小改组，包括撤换阿末扎希的副首相职务。
-
-安华昨日表示，政府已向阿末扎希献议出任首相署部长职，并指此次内阁改组已考量强化沙巴及砂拉越在内阁中的代表性，同时也与国家元首苏丹依布拉欣陛下商讨。
-
-较早前，国家元首谕令保留现有内阁成员，仅对内阁阵容作出小幅调整。
-
-標籤：阿末扎希、巫统、特别会议、内阁、改组
 
 
 ---
@@ -1704,7 +1720,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fc35bbff52fb50f2b0946d2b1d8dd1c16.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F495738d47a71929dfe645099d24c5a84.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/495738d47a71929dfe645099d24c5a84.png?w=800&ssl=1&quality=75"></div>
 
 在忙碌的走廊、弥漫药水味的病房与紧张的诊间里，除了病容憔悴的患者与为手续奔波的家属，还有一群低调却不可或缺的身影——他们协助挂号、领取药物、陪同看诊、耐心转述医生的说明，甚至在危急时刻替患者作出关键沟通。
 

@@ -1,3 +1,75 @@
+### 馬太鞍新建永久橋北上線通車 12/31中午起開放雙向通行
+
+*2026-12-30 16:20｜更新：2026-12-30 16:27｜吳仲安*
+
+花蓮馬太鞍溪橋因2025年堰塞湖潰壩遭沖毀，歷經一年復建後，永久橋北上線今（30）日宣布通車，將從31日中午12時起開放雙向通行。公路局表示，復建完成的永久橋較舊橋抬高約9公尺，防洪標準也提升至200年，預計明（2027）年7月可完成全線通車。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306439%2Fconversions%2FbkS9ABER9dAX2roHhfuF9tEwT7IrTjIs4iLgv7ML-cover_lg.webp&q=75"></div><p align="center"><em>馬太鞍溪永久橋與鋼便橋（圖／公路局）</em></p>
+
+馬太鞍溪上游堰塞湖2025年9月23日因樺加沙颱風豪雨導致潰壩，滾滾泥流沖毀下游光復鄉重要道路馬太鞍溪橋。在歷經一年復建後，新的馬太鞍溪永久橋30日宣布北上線通車。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306436%2Fconversions%2F01MB30XXMREFA5D70ANDB875VQ-webp.webp&q=75"></div><p align="center"><em>馬太鞍溪永久橋北上段通車（圖／公路局）</em></p>
+
+根據公路局規劃，台九線馬太鞍溪橋採三階復建，去年災後先以「涵管便道」方式通行，今年1月改以「鋼便橋」取代；永久橋的北上線今日如期宣布通車後，將在明（31）日中午12時正式開放民眾雙向行駛。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306437%2Fconversions%2F01MB30XXV9SCS23TYN2YTVT7KN-webp.webp&q=75"></div><p align="center"><em>永久橋未動工前的涵管便道與鋼便橋（圖／公路局）</em></p>
+
+馬太鞍溪新永久橋建於鋼便橋東側，共分為北上線及南下線雙線，目標明年7月完成全橋4車道雙向通車。
+
+公路局指出，永久橋單側橋寬為14公尺、橋長564公尺，上部結構採鋼箱搭配混凝土橋面板，基礎採150公分全套管基樁，橋墩採全周鋼鈑包覆及框架式橋墩柱設計，提升抗剪能力及抵抗洪流衝擊能力。
+
+此次復建工程也配合水利署河川堤防規劃，將橋梁底部較舊橋抬高約9公尺、主跨徑加大至85公尺，讓洪水有更多空間通過，也提升面對極端氣候與洪災的防災韌性。公路局長林福山表示，新永久橋的防洪規格，已從原先的100年提高到200年。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306438%2Fconversions%2F01MB30XY45FDQAM9XKP9PRAMC9-webp.webp&q=75"></div><p align="center"><em>永久橋較舊橋抬高約9公尺；左側較矮鋼便橋將功成身退。（圖／公路局）</em></p>
+
+
+---
+### 2027年度文化幣元旦起開放領取 加碼對象、使用方式一次看
+
+*2026-12-30 16:22｜更新：2026-12-30 17:54｜洪詩宸*
+
+文化部2027年持續辦理13至22歲青年每人發放1200點文化幣計畫，新年度的文化幣將從明（2027）年1月1日上午8時起開放領用。文化幣該怎麼領？可以用在哪？哪些地區青少年可額外獲得加碼發放的1200點「文化平權點數」？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306434%2FgGZGpszYtZ3We3Ont80burEvwDgpoYc03beoYbZb.webp&q=75"></div><p align="center"><em>2027年的文化幣將在2027年1月1日上午8時開放領用。（圖／資料照）</em></p>
+
+根據文化部公布資訊，凡是在2005年1月1日至2014年12月31日間出生，且符合下列各款資格條件之一者，都可以領用1200點文化幣：
+
+各級政府機關因公派駐國外人員之具有我國國籍之眷屬。
+
+大陸地區人民為國內現有戶籍國民之配偶，且取得台灣地區依親居留、長期居留許可。
+
+外國人為國內現有戶籍國民之配偶，取得居留許可者。
+
+香港或澳門居民為台灣地區人民之配偶，取得居留許可者。
+
+前三款大陸地區人民、外國人、香港或澳門居民離婚或配偶死亡，其居留許可未廢止者。
+
+第三款至前款之人取得定居許可，尚未設戶籍。
+
+此外，為縮短城鄉文化資源落差，文化部也宣布加碼發放「文化平權點數」，對象為設籍於80個離島、山地原住民鄉，或是交通可及性相對不足的 鄉鎮市區 青少年，除原本1200點文化幣外，將再額外發放1200點文化平權點數，合計可領取2400點，全台估計約有6.6萬人受惠。
+
+文化部說明，2027年度的文化幣將於明年1月1日上午8時起正式開放領用，使用期間至2027年12月31日止。
+
+符合資格的民眾需先下載文化幣App（ App Store 、 Google Play ），完成註冊後點選「我要領文化禮金」，並填寫姓名、身分證字號或居留證號、健保卡號等資料，進行驗證後即可領取。
+
+若是原本已有文化幣App帳號的民眾，可直接在App的「我的帳戶」中點選「文化禮金」欄位，輸入相關資料驗證後即可領取。
+
+若民眾無手機、網路可申請領取，也可聯繫文化部客服（ 客服電話：0809-081-806，服務時間每日上午10時至晚間8時；信箱：cp.service@tradevan.com.tw ），提出申請紙本QR Code需求，客服會提供申請網站供填寫與檢附資料，待審核通過後，即可登入專區網頁列印紙本QR Code於消費時使用。
+
+至於加碼的「文化平權點數」，會隨原本的文化禮金一同發放，符合領取資格的民眾無需另行申請，使用方式與加碼優惠也與文化禮金相同。
+
+文化部說明，因文化幣App設有裝置綁定機制，每帳戶只能綁定1台裝置，3大電信月租型門號的使用者若使用新裝置登入，需重新進行手機門號驗證後才能登入；使用預付卡門號、無行動網路服務，或身分為外籍人士者，則需從登入頁左下方「無法登入，怎麼辦」-「無法進行行動身分識別服務」路徑提出申請。
+
+若民眾是以舊手機門號註冊文化幣App後更換新的門號，文化部提醒，勿以新手機門號重新註冊，而是要點選登入頁左下方的「無法登入，怎麼辦」-「修改文化幣帳號」路徑，提出相關申請。
+
+完成相關申請流程後，若填寫的相關資料均無誤，預計會在5個工作天內變更完成，文化部提醒，民眾申請後可留意查詢進度、確認是否需要補件。
+
+根據文化部規劃，文化禮金1點相當於1元，可於消費時全額折抵，無最低使用限制，但不可找零、轉售或收購，民眾使用時也應隨身攜帶國民身分證或相關身分證明文件供適用店家查核。
+
+文化幣適用範圍，除最初規劃的看表演、看國片、買書、參觀博物館、逛市集及展會、藝文體驗及社區文化小旅行等活動外，2027年度起也將延續國片消費加碼、表演藝術青年席位、視覺藝術青春票、獨立書店2點送1點及消費滿額抽獎等優惠。
+
+
+---
 ### MyData平台估45萬戶個資遭駭 如何查詢自身資料是否外洩？
 
 *2026-12-30 12:37｜更新：2026-12-30 12:37｜洪詩宸*
@@ -1075,49 +1147,3 @@ Nhằm giảm bớt gánh nặng cho các bậc phụ huynh, từ năm 2027, B�
 Theo Bộ Y tế và Phúc lợi, trẻ em dưới 6 tuổi sẽ được nhận 5.000 Đài tệ tiền mặt mỗi tháng, đồng thời vẫn đưowjc hưởng nguyên trợ cấp nuôi con và hỗ trợ gửi trẻ hiện hành. Đối với nhóm từ đủ 6 đến dưới 18 tuổi, mức chi trả gồm 2.500 Đài tệ tiền mặt và 2.500 Đài tệ do chính phủ trích nộp vào tài khoản chuyên dụng để tiết kiệm, đầu tư và các em có thể rút toàn bộ số tiền này khi trưởng thành. Nếu nhận liên tục từ lúc mới chào đời đến năm 18 tuổi, tổng mức tích lũy có thể đạt 1,08 triệu Đài tệ, dự kiến mang lại lợi ích cho khoảng 3,066 triệu người, tuy nhiên chi tiết triển khai cụ thể vẫn đang chờ cơ quan chức năng công bố thêm.
 
 Bên cạnh đó, nhiều chính sách mới về dân sinh và y tế cũng sẽ có hiệu lực từ năm 2027. Đáng chú ý, vắc-xin ngừa virus Rota sẽ được đưa vào chương trình tiêm chủng công lập cho trẻ nhỏ, giúp phụ huynh tiết kiệm tối đa 6.000 Đài tệ. Chương trình hỗ trợ sức khỏe tâm thần cho người trẻ và trung niên mở rộng độ tuổi lên từ 12 đến 45, với 3 buổi tư vấn tâm lý miễn phí mỗi năm. Ngoài ra, Bảo hiểm Sức khỏe Toàn dân (NHI) cũng sẽ mở rộng danh mục chi trả, bổ sung thêm hạng mục chăm sóc sản phụ mắc bệnh đái tháo đường thai kỳ.
-
-
----
-### Sân bay Cao Hùng ghi nhận 54 vụ vận chuyển ma túy
-
-*2026-12-30 10:29｜Hải Yến*
-
-Tính từ đầu năm đến nay sân bay Xiaogang Cao Hùng đã phát hiện tổng cộng 54 vụ hành khách vận chuyển ma túy qua cửa khẩu, cao gấp đôi so với năm ngoái, với đủ các thủ đoạn tinh vi như giấu ma túy trong hành lý, thậm chí nuốt vào người. Nguồn gốc ma túy chủ yếu đến từ các quốc gia Đông Nam Á. Theo cơ quan chức năng cảnh báo, buôn bán, vận chuyển ma túy là tội nặng, sẽ phải đối mặt với hình phạt rất nghiêm trọng, thậm chí là án tử hình.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306378%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Nhân viên kiểm tra phát hiện hơn 6 kg heroin giấu trong lớp lót vali, trong số ba bị cáo của vụ việc này, người lãnh mức án cao nhất là 8 năm tù. Một trường hợp khác tìm được việc mua hàng tại nước ngoài, sang Malaysia giúp người chủ mang rượu đóng chai về Đài Loan làm quà tặng, khi nhập cảnh, cơ quan chức năng phát hiện bên trong các chai rượu đều chứa ma túy etomidate, khiến người này bị kết án 12 năm tù. Từ đầu năm đến nay, sân bay Xiaogang, Cao Hùng đã phát hiện 54 vụ hành khách vận chuyển ma túy bằng đường hàng không, gấp đôi năm ngoái. Hơn một nửa số nghi phạm là người Đài Loan, ma túy chủ yếu có nguồn gốc từ Đông Nam Á. Cơ quan chức năng cảnh báo người dân không tùy tiện mang hành lý giúp người khác khi nhập cảnh, bởi nếu bị xác định phạm tội, ngay cả khi không biết bên trong có ma túy, người vận chuyển vẫn có nguy cơ bị kết án nặng, thậm chí bị tử hình.
-
-
----
-### 最低薪資調升、產假延長至14週 2027年重點勞動新制一次看
-
-*2026-12-29 17:06｜更新：2026-12-29 17:06｜謝承恩*
-
-2027年元旦起多項勞動新制將同步上路，主要包括最低工資調升至3萬900元、產假由8週延長為14週、刪除65歲投保年齡上限，以及擴大勞工法律扶助範圍至刑事審判程序等4大重點。另外，行政院也宣布通過軍公教通案調薪4%，待立法院審議通過年度總預算案即可實施。2027年起還有哪些勞動新制即將上路？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306329%2Fconversions%2FgQT4p7npyDQsvcTN4R4BPNQKCLQkd0RHMUi2qxvn-cover_lg.webp&q=75"></div><p align="center"><em>勞動部新制將最低工資調升至3萬900元，並刪除65歲投保年齡上限。（圖／資料照）</em></p>
-
-勞動部23日公告，2027年元旦起上路的勞動新制，重點內容包含「最低工資調升」、「育兒友善職場新制」、「促進就業及緩解缺工」，以及「預防職災與擴大勞工法律扶助範圍」等4大面向。
-
-勞工薪資方面，2027年起每月最低工資將調升為3萬900元，最低時薪也同步調升為205元，約220萬名本國勞工受惠。此外，外送員每筆訂單基本報酬保障金額，也將由現行45元調升至47.1元。
-
-勞動部也同步增列違反最低工資按次累加裁罰金額，其中針對上市櫃、資本額逾1億元或是醫學中心等特定對象，若違反最低工資等重要規定，每次至少罰5萬元罰鍰，且3年內若再犯者，得按次累加裁罰。
-
-而在軍公教待遇方面，行政院宣布通過2027年通案調薪4%，若加計7月起實施的專業加給及主管職務加給，估計一般行政人員整體調幅約為6.4%至11.3%；另外初考、普考及高考三級的起薪，也分別提高至3萬8820元、4萬7370元及6萬50元，待立法院審議總預算通過後，即可於明年元旦起實施，預計全台共21.9萬名軍公教人員受惠。
-
-根據《性別平等工作法》修正案三讀內容，明年元旦起陪產檢及陪產假延長為14日，產假則由8週延長為14週，未休完的產檢假，則可於分娩後合併產假繼續請休。
-
-至於申請育兒留職停薪門檻，將從現行規定之子女未滿3歲，提高至「8歲以下、滿9 歲前」，可以日為單位申請的彈性育嬰留停額度，則會從30日增加為60日。育兒留職停薪津貼給付期間也同步放寬，當雙親均請領滿6個月後，可各自再額外請領3個月，最高合計可請領18個月津貼。
-
-此外在《就業保險法》方面，元旦起保投保薪資級距將與勞保脫鉤，投保薪資上限提高為5萬600元，保險年資條件則由滿1年以上下修為滿6個月以上。
-
-而在軍公教人員方面，相關辦法、規則均比照《性平法》修法內容進行修正，內容包含軍公教人員產假由42天延長為72天、陪產檢及陪產假由7天增為14天等。
-
-根據《就業保險法》新制，明年元旦起將刪除65歲投保年齡上限，並將失業給付等待期由14日縮短為7日。而提早就業獎助津貼給付標準，也由尚未請領失業給付金額的50%，提高至60%。
-
-此外，勞動部也同步增訂違法公布機制，若業者違反《就業保險法》遭處以罰鍰者，將由勞動部公布投保單位名稱、負責人姓名、違反事實以及處分金額。
-
-「勞資爭議法律及生活費用扶助辦法」修正新制規定，律師代理及必要費用的扶助範圍，將從明年起擴大至刑事審判程序，讓職災勞工及其家屬能從刑事偵查階段至審判程序終結期間，都能獲得專業律師協助；律師代理扶助的資力限制門檻上限則從6萬5千元調高至7萬元。
-
-另外，為保障高風險作業勞工的健康，明年元旦起也會擴大職場有害物監測範圍，將1-溴丙烷、甲醛、環氧乙烷等13種有害化學物質納入定期監測，並將人造石材、玻璃、陶瓷及鑄造等產業指定作業場所，納入結晶型游離二氧化矽監測對象，要求雇主應每6個月至少監測1次。

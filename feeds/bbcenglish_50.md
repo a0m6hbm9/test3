@@ -2,7 +2,7 @@
 
 *2026-12-30 07:34*
 
-The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in "violation of international law".
+The attack has drawn international criticism, with UN chief Guterres saying it was in "violation of international law".
 
 
 ---
@@ -32,9 +32,9 @@ The breach adds to a wave of cyber-attacks that have been linked to the rise of 
 ---
 ### Man charged with murder of woman in Dulwich
 
-*2026-12-30 09:38*
+*2026-12-30 10:28*
 
-Joseph Carew, 43, is charged with the murder of Melanie Carew, 69, in a Dulwich home.
+Tributes paid to Melanie Carew, 69, chair of tennis club found dead in Dulwich house.
 
 
 ---
@@ -62,11 +62,19 @@ BBC News NI takes a look at some of the information in newly released government
 
 
 ---
-### Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion
+### Brazilian player Diogenes missing after fatal boat accident
 
-*2026-12-29 23:45*
+*2026-12-30 08:23*
 
-Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.
+Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.
+
+
+---
+### Man in his 30s stabbed to death in south London
+
+*2026-12-30 10:02*
+
+Police say a murder investigation is under way after a man is stabbed in Battersea.
 
 
 ---
@@ -78,19 +86,11 @@ The Dalai Lama publicly recognised the child as the latest in the Bogd lineage i
 
 
 ---
-### Brazilian player Diogenes missing after fatal boat accident
+### Returning Raducanu 'confident' but expects 'hiccups' after seven months out injured
 
-*2026-12-30 08:23*
+*2026-12-30 09:34*
 
-Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.
-
-
----
-### Snow and ice warnings for parts of UK as colder weather set to arrive
-
-*2026-12-29 16:09*
-
-Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
+Emma Raducanu says she feels confident in her body but expects "hiccups down the road" as she prepares to return to action after seven months out with injury.
 
 
 ---
@@ -134,19 +134,11 @@ Alina Fernández, who lives in the US, says she hopes that military action again
 
 
 ---
-### Empty shelves over festive period as Barra faces days without deliveries
+### Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion
 
-*2026-12-29 19:44*
+*2026-12-29 23:45*
 
-Bad weather and ferry cancellations leave islanders struggling to get hold of milk and fresh produce.
-
-
----
-### Returning Raducanu 'confident' but expects 'hiccups'
-
-*2026-12-30 09:34*
-
-Emma Raducanu says she feels confident in her body but expects "hiccups down the road" as she prepares to return to action after seven months out with injury.
+Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.
 
 
 ---
@@ -155,6 +147,14 @@ Emma Raducanu says she feels confident in her body but expects "hiccups down the
 *2026-12-30 08:32*
 
 Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.
+
+
+---
+### Snow and ice warnings for parts of UK as colder weather set to arrive
+
+*2026-12-29 16:09*
+
+Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
 
 
 ---

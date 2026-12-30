@@ -1,3 +1,117 @@
+### 涉持镰刀砍死流浪狗 马国男子潜逃后自首
+
+*2026-12-30 18:23｜8world*
+
+摘要：马来西亚雪兰莪加影一名男子涉嫌持镰刀砍死流浪狗，狗只送医时已无生命迹象。
+
+兽医服务局26日接获通报并取得闭路电视画面；狗只右前腿及嘴部有伤，尸体送验剖验。
+
+嫌犯一度逃离住处，警方搜获疑似干案镰刀；男子29日已自首并协助调查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fweb_1.png%3Fitok%3DrQPSqa67&q=75"></div>
+
+马来西亚一名男子涉嫌持镰刀砍死流浪狗，导致狗只右前腿及嘴部受伤。（图：中国报）
+
+马来西亚一名男子涉嫌持镰刀砍死流浪狗，导致狗只右前腿及嘴部受伤，被送往兽医诊所时已无生命迹象。涉事男子一度潜逃，最终到警局自首。
+
+马国《中国报》报道，雪兰莪州兽医服务局上星期六（ 26 日）下午约 6 点 36 分接获通报，指加影一栋公寓发生疑似虐狗事件，并取得相关闭路电视画面。
+
+马来西亚流浪动物协会指出，一名公寓居民目击男子持不明物体殴打流浪狗后，向警方报案。
+
+狗只随后被送往当地一家私人兽医诊所，但已无生命迹象。
+
+初步调查发现，狗只的右前腿及嘴部右侧有伤痕，尸体已被送往兽医化验室进行剖验。
+
+动物福利官员随后联同警方突击搜查相信是嫌犯住处的公寓单位，但男子当时已逃离。执法人员在现场搜获一把疑为干案工具的镰刀。
+
+兽医服务局昨天（ 29 日）接获警方通知，指涉事男子已自首，并协助调查。
+
+一旦罪成，涉事者可被判监禁最长三年、罚款 2 万至 10 万令吉（约 6236 至 3 万 1170 新元），或两者兼施。
+
+標籤：马来西亚、Malaysia、持刀、流浪狗、assualt、stray dog
+
+
+---
+### 狮城工作马国男坠网贷陷阱 称受威胁要被拐到柬国卖器官
+
+*2026-12-30 18:10｜8world*
+
+摘要：在新加坡工作的马来西亚男子疑陷网贷骗局，借款不成反遭恐吓，已在新加坡和新山报案。
+
+他称对方假冒合法放贷公司，先汇入700新元后要求还1000新元；他转账4000新元后仍遭骚扰。
+
+男子指新山住家遭泼漆、纵火，老板和父亲也被骚扰；对方还威胁将他拐到柬埔寨贩卖器官。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fmalaysia_man_loan_scam_in_singapore.png%3Fitok%3DJ9pIrM64&q=75"></div>
+
+28岁的事主傅志明今天（30日）召开记者会。（图：东方日报）
+
+一名在新加坡工作的马来西亚男子，原想申请合法贷款偿还债务，不料却陷入网贷陷阱，新山住家遭泼漆，自己丢掉工作，还受威胁要被拐到柬埔寨卖器官。男子已在新加坡和新山两地报案。
+
+马国《东方日报》报道，这名28岁的事主傅志明，今天（30日）在父亲傅官信和马来西亚关公文化推广中心总会长孙橹华的陪同下召开记者会，呼吁对方停止骚扰他和家人。
+
+傅志明说，他与朋友合伙创业失败后，仍须偿还银行贷款。本月13日，他在Facebook看到一则贷款广告，以为对方是新加坡的合法放贷公司，便申请借贷1万新元，并提交个人资料和银行账单供审核。
+
+他说：“对方以测试为由，本月20日汇入700新元（ 约2238令吉）给我，并要求我在7天内偿还1000新元（约3197令吉）。”
+
+“我质问对方时，对方承认是假借该公司名义行事。我表明要取消贷款，但对方不愿意，还不断以言语恐吓威胁我。”
+
+傅志明透露，他前后转了4000新元（约1万2788令吉）给对方，但对方仍然往他的住家泼漆、纵火，以及骚扰他的老板和父亲。
+
+他说，他们一天内叫了7组Lalamove外送员上门，以确认我是否在屋内；还致电我的老板，导致他被公司开除。
+
+对方昨天甚至联系他父亲，声称会四处寻找他下落，并扬言，柬埔寨正缺人，要将他拐到当地贩卖器官。
+
+傅志明表示，他也收到两段纵火视频，威胁将放火烧我在新加坡和马来西亚的住家。
+
+傅志明已就这个案子，在新山和新加坡两国报警。
+
+马国关公文化推广中心总会长孙橹华透露，据了解，马国警方已援引刑事法典第427条文（蓄意破坏）和1951年借贷法令第5（2）条文调查该事件。
+
+標籤：马来西亚、新加坡、网贷骗局、骚扰
+
+
+---
+### 陆交局提醒 明年元旦起禁用铁笼式罗厘载送工人
+
+*2026-12-30 17:49｜8world*
+
+摘要：陆路交通管理局提醒业者，从明年1月1日起，不得再使用铁笼式罗厘载送工人，但仍可用这类罗厘运载货物和器材。
+
+违例车主一旦罪成，初犯者可被判罚款最高2万元、监禁最长两年，或两者兼施。重犯者的罚款和监禁刑期上限则会加倍。
+
+业者如果希望继续使用罗厘的后车斗载送工人或运载货物，可拆除后车斗的铁笼，改为安装顶棚、侧栏和防雨遮盖。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F04%2Fscreenshot_2026-03-04_142311.png%3Fitok%3DYZNotuti&q=75"></div>
+
+陆路交通管理局提醒业者，从明年1月1日起，不得再使用铁笼式罗厘载送工人，但仍可用这类罗厘运载货物和器材。（图：交通部）
+
+陆路交通管理局提醒业者，从明年1月1日起，不得再使用铁笼式罗厘载送工人，但仍可用这类罗厘运载货物和器材。
+
+陆交局今天（30日）在Facebook发文说，这项禁令旨在加强工人的交通安全，降低工人在紧急情况下受困的风险。
+
+违例车主一旦罪成，初犯者可被判罚款最高2万元、监禁最长两年，或两者兼施。重犯者的罚款和监禁刑期上限则分别加倍至4万元和四年。
+
+《8视界新闻网》，交通部高级政务部长孙雪玲今年3月在国会拨款委员会辩论部门开支预算时宣布这项禁令。
+
+当局当时指出，一旦发生交通事故或火患，若围栏门从外部上锁或扣上，工人可能无法及时逃生。
+
+標籤：陆路交通管理局、Land Transport Authority (LTA)、铁笼式罗厘、caged lorries
+
+
+---
 ### CTE巴士撞多车 陆交局:司机持有效职业执照
 
 *2026-12-30 17:41｜8world*
@@ -12,7 +126,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/ayt_3713.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fayt_3713.jpg%3Fitok%3DYECRbGWN&q=75"></div>
 
 警方证实在中央快速公路连撞多车的巴士司机被警员开枪击中上半身，送院后不治。（图：CNA/Alyssa Tan）
 
@@ -54,9 +168,9 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/06/school_bus_1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F06%2Fschool_bus_1.jpg%3Fitok%3DDsM7CrLo&q=75"></div>
 
-教育部宣布，将从明年1月起逐步实施校车燃油附加费新机制，首批约50所小学率先落实，以确保车费能反映燃油价格的变化，收费也更加透明和公平。
+教育部将从明年1月起逐步实施校车燃油附加费新机制，首批约50所小学率先落实，以确保车费能反映燃油价格的变化，收费也更加透明和公平。
 
 教育部答复《8视界新闻网》询问时说，新机制将适用于所有政府和政府辅助小学从明年1月起启用的新校车合约。约50所小学的现有合约将在今年底到期，因此将率先落实新机制。
 
@@ -98,7 +212,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/screenshot_2026-12-30_172007.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fscreenshot_2026-12-30_172007.png%3Fitok%3DOEvfrEVk&q=75"></div>
 
 德国发生公寓倒塌事件，死亡人数增至八人。（图：法新社/INA FASSBENDER）
 
@@ -134,7 +248,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/jobs_in_demand.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>招聘网站。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fjobs_in_demand.jpg%3Fitok%3DFvw6KP29&q=75"></div><p align="center"><em>招聘网站。（图：iStock）</em></p>
 
 人力部最新数据显示，今年9月，本地建筑相关人才需求强劲，土木工程师和建筑工人分别位居专业人士、经理、执行人员和技师（PMET）及非PMET职缺榜首。 受访专家指出，科技正重塑企业用工模式，本地劳动力市场出现结构性分化，市场对高技能人才和难以被自动化取代的基层员工的需求将持续并存。 人力部今天（30日）发布初步数据，指随着本地建筑活动增加，土木工程师的需求有所上升，位居PMET职缺榜首，其次是销售、市场营销及业务发展执行人员，以及软件、网页、多媒体及游戏开发员和设计师。 非PMET岗位则以建筑工人的职缺最多，其次是侍应生和清洁工。 按行业来看，建筑业以建筑工人的职缺最多，达2210个，其次是工料测量师和主管或工头，分别有520个和440个职缺。 住宿和餐饮服务业则以侍应生的职缺最多，达1050个，其次是厨房助手和厨师，分别有440个和250个职缺。 人力部指出，与去年情况类似，侍应生、商店销售助理和建筑工人仍是需求较高的非PMET职位，金融及投资顾问、软件开发员、数据科学家和护士也仍有较高需求。 这项调查涵盖公共部门和至少有25名员工的私人领域机构。 大型基建项目带动人力需求 学者：趋势料持续数年 新加坡社科大学市场学副教授关冲指出，樟宜机场第五搭客大厦、公共住房和轨道交通等大型基础建设项目，从前期设计、工程协调到现场施工，各个阶段都需要人力。由于建设周期较长，预计未来几年建筑相关人才的需求将持续强劲。 新加坡人力资源专才学会（IHRP）高级专才郑秀珍则指出，建筑业人手短缺，除了需求强劲，也同人才供应不足有关。据她了解，本地建筑环境相关科系的毕业生人数呈下降趋势，尽管这类毕业生的就业率较高，业界仍缺乏足够的人才填补职缺。 劳动力市场结构分化 高技能与基层岗位需求并存 关冲指出，在全球经济前景不明朗的情况下，企业谨慎控制成本，同时借助科技重塑用工模式。部分传统文职和销售服务岗位的需求减少，但一些需要应对复杂现场环境或直接同人互动的岗位，仍难以被科技取代。 关冲说：“建筑施工和环境清洁等行业涉及大量非标准化的工作场景，比如建筑工地场景复杂、餐馆需应对客流并提供个性化服务，目前的自动化设备在灵活性和成本效益方面，仍无法完全取代人力。加上引进设备的前期投资和维护成本较高，中小企业短期内仍须依赖大量人力维持运作。” 关冲也指出，科技虽然能提高生产力，却也可能带动业务扩张，增加人力需求。例如，餐饮业者通过外卖平台接到更多订单，反而需要更多人手备餐和打包。 郑秀珍则认为，餐饮和零售业的基层岗位长期面对人手短缺，除了科技尚未能完全取代人力，也同求职者的就业意愿有关。这类工作需要理解不同顾客的需求和情绪，目前仍难以完全由人工智能取代。 专家建议求职者比较同类职位的招聘信息，找出反复出现的技能要求，再有针对性地提升技能。 对于有意转行或寻求再就业机会的中年人士，关冲建议优先考虑能够发挥原有工作经验和技能的领域，并善用职业转换计划和技能培训资源。 求职者也可考虑通过合约制或项目制工作进入新行业，逐步积累经验，再寻求长远发展。
 
@@ -156,7 +270,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/10/27/7.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2021%2F10%2F27%2F7.png%3Fitok%3DB8Lo9adz&q=75"></div>
 
 裕廊西职总保健合作社疗养院。（图：谷歌地图）
 
@@ -175,6 +289,8 @@
 职总保健对事故造成的担忧及不便深表歉意，并承诺在调查过程中持续向受影响人士提供最新消息。
 
 若有任何疑问，公众可拨打6590 4300或发送电邮至care@ntuchealth.sg询问。
+
+个人资料保护委员会答复《8视界新闻网》询问时说，已知悉这起事件，并正在了解更多详情。
 
 本地近期接连发生多起网络安全事故，包括国立健保集团、安微尼亚山医院及樟宜机场集团，均涉及个人资料安全问题。
 
@@ -198,7 +314,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_nhg_health.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_nhg_health.jpeg%3Fitok%3DAABovKU1&q=75"></div>
 
 国立健保集团。（图：CNA/Wallace Woon）
 
@@ -244,7 +360,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/web.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fweb.png%3Fitok%3DfOUBuZ_N&q=75"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
 
 美国总统特朗普为美军轰炸古巴的决定辩护，称军事行动的部分目的是把共产主义赶出西半球。
 
@@ -274,7 +390,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/s--KPdUleJ1--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/30/w_1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--KPdUleJ1--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F30%2Fw_1.jpg%3Fitok%3D79lkZ9RJ&q=75"></div>
 
 2026年12月30日凌晨，在俄罗斯空袭警报发布后，居民前往基辅地铁站避难。（图：法新社/Serhii Okunev）
 
@@ -308,7 +424,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/150666.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F150666.jpg%3Fitok%3DJ18GDc6k&q=75"></div>
 
 被告Tan Eng Hwa昨天（29日）出庭面控。（图：亚洲新闻台CNA/Raydza Rahman）
 
@@ -317,84 +433,6 @@
 与此同时，摊主在8月15日收取香油钱时，发现善款比平时少了许多。 香油箱通常每三个星期可收到约800元善款，但摊主有一次查看时，发现箱内仅有50元现金。 摊主于8月24日报警。警方随后在9月2日设下埋伏，在被告企图再次偷取香油钱时，将他逮个正着。 被告落网后，已全数归还300元窃款。 被告所犯的偷窃罪，一旦罪成，可被判处监禁最长七年及罚款。
 
 標籤：偷窃案、香油钱、神坛、友诺士弯、thief、eunos crescent
-
-
----
-### 分析：马国政治博弈安华看似赢家 但要赢下届大选仍面对挑战
-
-*2026-12-30 16:12｜8world*
-
-摘要：马国首相安华小幅改组内阁，免去巫统主席阿末扎希副首相职，改委首相署部长。
-
-受访分析员认为，安华借改组重申权威，保住多数席位，也削弱阿末扎希的政治筹码。
-
-阿末扎希是否接受新职仍成焦点；分析员预料1月9日巫统特别大会将决定下一步政治反制。
-
-安华虽掌握大选时机更大主动权，但要赢回马来农村支持、赢得下届大选仍具挑战。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/16/screenshot-2026-08-16-091107.png?w=1200&ssl=1&quality=75"></div>
-
-马来西亚首相安华（右）和前副首相兼国民阵线主席阿末扎希（左）。（图：马来邮报）
-
-马来西亚首相安华，在最新一轮小幅改组内阁中，宣布免去巫统主席阿末扎希的副首相职位，并委任他出任首相署部长。在这场政治博弈中，安华看似赢了阿末扎希，但受访分析员认为，安华要赢得下届大选仍面对挑战。
-
-亚洲新闻台CNA形容，安华星期一（28日）在觐见马国国家元首苏丹依布拉欣后，牢牢掌握了内阁人事的安排和大选时机的主导权。他向阿末扎希提供的首相署部长职位，是一种“要么接受，要么放弃”的让步，该职位的“具体特别职务由首相来决定”。
-
-星期二（29日），安华在电视新闻发布会上表示，除一人外，巫统所有部长和副部长都将被留任。他解释说，他希望“在不造成过多政治紧张局势的情况下进一步加强政府”。
-
-据亚洲新闻台CNA采访的观察人士，他们都一致认为，在这场政治博弈棋局中，安华已经胜过阿末扎希。
-
-The Asia Group 的政治分析师 Asrul Hadi Sani表示，安华利用内阁改组来重申自己的权威，并明确划清与巫统的关系界限。巫统是他联合政府的关键盟友，但双方关系已经疏远。
-
-“国家元首苏丹依布拉欣的干预，巩固了安华的地位，并限制了阿末扎希利用国阵撤回支持作为政治筹码的能力，”
-
-“扎希的这一举动，非但没有让他获得更大的政治影响力，反而让他失去了副首相的职位 。对于这场意义重大的政治豪赌而言，这是一个令人失望的结局。 ”
-
-尽管如此，分析人士指出，尽管阿末扎希风波可能导致巫统内部分裂，但巫统已同反对党国民联盟（Perikatan Nasional）建立起强大的盟友关系。
-
-双方凭借马来人团结的声势，在近期举行的马来西亚半岛州选中取得压倒性胜利，这股势头也可能延续至第16届全国大选。
-
-来自独立研究机构兼智库Ilham Centre的另一名受访分析员Hisommudin Abu Bakar告诉亚洲新闻台：“真正的风暴将在1月9日到来。我们将拭目以待，看看阿末扎希会如何反制安华。”
-
-马来西亚国际伊斯兰大学 (IIUM) 的政治学家Syaza Shukri 表示，无论扎希是否接受安华的提议，安华都会从中受益。
-
-“安华是赢家，因为他不仅保住了多数席位和政府，而且还实现了他最初的目标，那就是降职阿末扎希。”
-
-“他采取的另一个明智之举是，让阿末扎希自己决定是去还是留。”
-
-马来西亚沙巴大学（UMS）的政治分析师Syahruddin Awang Ahmad表示，安华内阁小改组，表明“谁真正掌握了权力杠杆”。
-
-他说，给予阿末扎希较低职位体现了务实的治国之道，表明政府有意降低政治紧张局势，防止旷日持久的反抗，并维护联盟未来的和谐运作。
-
-Syahruddin将阿末扎希的选择描述为“一个棘手的政治困境”。
-
-如果阿末扎希拒绝这一职位，他可摆出一副维护党内决定的有原则领导人的姿态，但这会使他在政治上陷入孤立。其他巫统部长则继续在国家元首的命令下任职。
-
-“无论他做出何种选择，失去副首相一职都会严重削弱扎希的地位，并鼓舞巫统内部亲政府派系。”
-
-Hisommudin 则表示，如果阿末扎希决定留在内阁外，巫统可能会重蹈2021年8月至2022年10月依斯迈沙比里担任首相期间的内讧覆辙。
-
-他也预计，阿末扎希会拒绝担任首相署部长的职位，并专注于促使巫统在1月9日的特别大会上做出决定。
-
-Asrul说：“他需要证明，失去副首相的职位，并不一定会让他失去巫统主席的职位。”
-
-“他面临的更大挑战是防止巫统陷入内部领导层纷争，而应该重建其选举前景并为第16届全国大选做准备。”
-
-阿末扎希星期天（27日）称，国家元首已下令第16届全国大选最迟于2027年6月举行，但一天后马国王宫澄清说，议会只有在首相的建议下才会解散。
-
-Asrul 表示，王宫的澄清让安华对政治日程有了更大的控制权。不过，他认为，民众对安华的潜在政治情绪依然存在。
-
-“安华仍然面临着巨大的挑战，尤其是在赢回马来农村地区的支持方面。”
-
-Asrul 警告，安华或许可以通过权术和内阁改组来延长他的政治生涯，但这无法完成赢得马来农村地区支持的“更艰巨的任务”。
-
-“他能否将这种政治喘息之机转化为真正的选举支持，将是他任期最后阶段的关键问题。”
-
-標籤：马来西亚、马国国阵退出团结政府、国民阵线、Barisan Nasional、UMNO、巫统
 
 
 ---
@@ -412,7 +450,7 @@ Asrul 警告，安华或许可以通过权术和内阁改组来延长他的政�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/09/05/istock-502642453.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F09%2F05%2Fistock-502642453.jpg%3Fitok%3D0OAWGIAq&q=75"></div>
 
 位于樟宜机场的多家银行提款机。（图：iStock）
 
@@ -421,44 +459,6 @@ Asrul 警告，安华或许可以通过权术和内阁改组来延长他的政�
 如果银行或其外包服务供应商遭到网络入侵，而导致客户蒙受户头资金损失，银行将给予赔偿。 在其他情况下，银行将根据每个案件进行评估，并考虑酌情给予补偿，同时特别关照处境较为脆弱的客户。 银行公会呼吁公众保持警惕，一旦发现银行户头出现异常活动，或发现银行应用程序出现可疑行为，应马上通报。 公众也应该养成良好的网络安全习惯，包括及时更新操作系统、以及避免从不可信赖的来源下载应用程序。
 
 標籤：网络安全事故、新加坡银行公会、损失、赔偿
-
-
----
-### 香港九龙塘地铁站发现可疑行李 证实无爆炸品
-
-*2026-12-30 15:24｜8world*
-
-摘要：香港九龙塘地铁站11点35分左右发现可疑行李，警方出动爆炸品处理人员调查。
-
-警方拆解检查后确认，行李内只有两个充电宝，没有爆炸品。
-
-车站3个出入口一度关闭后恢复开放，列车服务正常。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/screenshot_2026-12-30_152400.png?w=1200&ssl=1&quality=75"></div>
-
-香港九龙塘港铁站大堂发现可疑行李，警方设置警戒线。（图：Facebook/Tash Villa）
-
-香港九龙塘地铁站发现可疑行李，警方出动爆炸品处理人员调查，三个出入口一度关闭，最终证实没有爆炸品。
-
-《香港电台》报道，警方早上11点35分左右接到通报，指九龙塘站大堂发现可疑行李。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/screenshot_2026-12-30_152432.png?w=1200&ssl=1&quality=75"></div>
-
-警员在现场疏散站内人群。（图：Threads/kalixla4cade）
-
-警方出动拆弹车，利用车上的仪器检查，并在拆解后确认，行李内只有两个充电宝。
-
-地铁站三个出入口已恢复开放，列车服务正常。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/screenshot_2026-12-30_152211.png?w=1200&ssl=1&quality=75"></div>
-
-警方爆炸品处理人员到场调查。 （图：香港电台/钟家铭）
-
-標籤：香港、地铁站、可疑物品、Hong Kong、train station、suspicious luggage
 
 
 ---
@@ -536,7 +536,7 @@ Asrul 警告，安华或许可以通过权术和内阁改组来延长他的政�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/6172599162864604487.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F6172599162864604487.jpg%3Fitok%3DxRXZJX__&q=75"></div>
 
 副总理兼能源贸工部长颜金勇表示，榜鹅和北岸一带的移动网络提升工程已完成。（图：Facebook/Gan Kim Yong）
 
@@ -570,7 +570,7 @@ Asrul 警告，安华或许可以通过权术和内阁改组来延长他的政�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/fish.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>龙鱼。（图：CNA）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Ffish.png%3Fitok%3DSYkWCyLJ&q=75"></div><p align="center"><em>龙鱼。（图：CNA）</em></p>
 
 这个月初，一辆汽车撞入实龙岗路蓝水晶鱼店（Blue Crystal Aquarium）。事发后，一名熟客将一条据称价值10万元、曾在比赛中夺冠的超级红龙鱼借给店家，希望为店家带来好运。 龙鱼在华人文化中被视为财富和兴旺的象征，深受观赏鱼爱好者青睐。不过，并非所有龙鱼都身价不菲，不同品种和品质的龙鱼，价格可能相差数十倍。 以林厝港的Imperial Arowana Breeding Farm为例，三条龙鱼的售价分别为150元、4600元和1万元，最贵的一条是最便宜的近67倍。同样是龙鱼，价格为何如此悬殊？ 经营渔场超过十年的Aaron Sim指出，除了体型和颜色，龙鱼是否稀有，基因特征和养殖成本等，都是定价时的考量因素。 “鱼从幼苗阶段就在我们的养殖场饲养，这本身就涉及成本。在筛选鱼只之前，我们也会在鱼龄达到六个月、12个月和18个月时进行品质检查。这些养殖和筛选成本，构成了鱼只的基本售价。”
 
@@ -582,45 +582,81 @@ Asrul 警告，安华或许可以通过权术和内阁改组来延长他的政�
 
 
 ---
-### 勿洛北路四车连环撞 九岁女童等三人送院
+### 分析：马国政治博弈安华看似赢家 但要赢下届大选仍面对挑战
 
-*2026-12-30 13:47｜8world*
+*2026-12-30 16:12｜8world*
 
-摘要：勿洛北一带昨天（29日）下午发生一起连环车祸，涉及两辆轿车、一辆德士和一辆小型巴士，两名女司机和一名九岁女童送院。
+摘要：马国首相安华小幅改组内阁，免去巫统主席阿末扎希副首相职，改委首相署部长。
 
-事发时，交通灯亮着红灯，一辆米灰色的轿车疾驶而来，径直撞向前方正在等候绿灯的深色轿车。冲击力导致深色轿车冲出车道，撞到其前方的小型巴士和右前方的德士。
+受访分析员认为，安华借改组重申权威，保住多数席位，也削弱阿末扎希的政治筹码。
 
-两名年龄分别为64岁和51岁的女轿车司机，以及51岁女司机车上的一名九岁女乘客，都在清醒的情况下送院。64岁的女司机正协助警方调查，警方调查仍在进行中。
+阿末扎希是否接受新职仍成焦点；分析员预料1月9日巫统特别大会将决定下一步政治反制。
+
+安华虽掌握大选时机更大主动权，但要赢回马来农村支持、赢得下届大选仍具挑战。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fbedok_north_accident.png%3Fitok%3DTpedKUyO&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F16%2Fscreenshot-2026-08-16-091107.png%3Fitok%3DMA9ognby&q=75"></div>
 
-勿洛北一带昨天（29日）下午发生一起连环车祸，涉及两辆轿车、一辆德士和一辆小型巴士，两名女司机和一名九岁女童送院。（图：Facebook/SGRV ADMIN）
+马来西亚首相安华（右）和前副首相兼国民阵线主席阿末扎希（左）。（图：马来邮报）
 
-勿洛北一带昨天（29日）下午发生一起连环车祸，涉及两辆轿车、一辆德士和一辆小型巴士，两名女司机和一名九岁女童送院。
+马来西亚首相安华，在最新一轮小幅改组内阁中，宣布免去巫统主席阿末扎希的副首相职位，并委任他出任首相署部长。在这场政治博弈中，安华看似赢了阿末扎希，但受访分析员认为，安华要赢得下届大选仍面对挑战。
 
-Facebook专页SGRV ADMIN星期二（29日）发布的视频显示，事发时，交通灯亮着红灯，多辆汽车正在路口等候。
+亚洲新闻台CNA形容，安华星期一（28日）在觐见马国国家元首苏丹依布拉欣后，牢牢掌握了内阁人事的安排和大选时机的主导权。他向阿末扎希提供的首相署部长职位，是一种“要么接受，要么放弃”的让步，该职位的“具体特别职务由首相来决定”。
 
-突然，一辆米灰色的轿车疾驶而来，径直撞向前方正在等候绿灯的深色轿车。
+星期二（29日），安华在电视新闻发布会上表示，除一人外，巫统所有部长和副部长都将被留任。他解释说，他希望“在不造成过多政治紧张局势的情况下进一步加强政府”。
 
-冲击力导致深色轿车冲出车道，撞到其前方的小型巴士和右前方的德士。
+据亚洲新闻台CNA采访的观察人士，他们都一致认为，在这场政治博弈棋局中，安华已经胜过阿末扎希。
 
-从视频也可以看出，冲击力导致米灰色轿车的引擎盖向上翘起并明显变形，车头严重受损。
+The Asia Group 的政治分析师 Asrul Hadi Sani表示，安华利用内阁改组来重申自己的权威，并明确划清与巫统的关系界限。巫统是他联合政府的关键盟友，但双方关系已经疏远。
 
-警方答复《8视界新闻网》时表示，星期二下午约3点15分接获通报，指勿洛北路（Bedok North Road）往新樟宜路上段（New Upper Changi Road）方向的路段发生一起涉及四辆车的车祸。
+“国家元首苏丹依布拉欣的干预，巩固了安华的地位，并限制了阿末扎希利用国阵撤回支持作为政治筹码的能力，”
 
-两名年龄分别为64岁和51岁的女轿车司机，以及51岁女司机车上的一名九岁女乘客，都在清醒的情况下送院。
+“扎希的这一举动，非但没有让他获得更大的政治影响力，反而让他失去了副首相的职位 。对于这场意义重大的政治豪赌而言，这是一个令人失望的结局。 ”
 
-民防部队受询时则透露，他们星期二下午约3点20分接获通报，指勿洛北路和勿洛北1道（Bedok North Avenue 1）的交界处发生车祸。
+尽管如此，分析人士指出，尽管阿末扎希风波可能导致巫统内部分裂，但巫统已同反对党国民联盟（Perikatan Nasional）建立起强大的盟友关系。
 
-民防部队将一人送往樟宜综合医院，另外两人则被送往盛港综合医院。
+双方凭借马来人团结的声势，在近期举行的马来西亚半岛州选中取得压倒性胜利，这股势头也可能延续至第16届全国大选。
 
-64岁的女司机正协助警方调查，警方调查仍在进行中。
+来自独立研究机构兼智库Ilham Centre的另一名受访分析员Hisommudin Abu Bakar告诉亚洲新闻台：“真正的风暴将在1月9日到来。我们将拭目以待，看看阿末扎希会如何反制安华。”
 
-標籤：勿洛北路、连环撞、交通事故、连环车祸、Traffic Accident
+马来西亚国际伊斯兰大学 (IIUM) 的政治学家Syaza Shukri 表示，无论扎希是否接受安华的提议，安华都会从中受益。
+
+“安华是赢家，因为他不仅保住了多数席位和政府，而且还实现了他最初的目标，那就是降职阿末扎希。”
+
+“他采取的另一个明智之举是，让阿末扎希自己决定是去还是留。”
+
+马来西亚沙巴大学（UMS）的政治分析师Syahruddin Awang Ahmad表示，安华内阁小改组，表明“谁真正掌握了权力杠杆”。
+
+他说，给予阿末扎希较低职位体现了务实的治国之道，表明政府有意降低政治紧张局势，防止旷日持久的反抗，并维护联盟未来的和谐运作。
+
+Syahruddin将阿末扎希的选择描述为“一个棘手的政治困境”。
+
+如果阿末扎希拒绝这一职位，他可摆出一副维护党内决定的有原则领导人的姿态，但这会使他在政治上陷入孤立。其他巫统部长则继续在国家元首的命令下任职。
+
+“无论他做出何种选择，失去副首相一职都会严重削弱扎希的地位，并鼓舞巫统内部亲政府派系。”
+
+Hisommudin 则表示，如果阿末扎希决定留在内阁外，巫统可能会重蹈2021年8月至2022年10月依斯迈沙比里担任首相期间的内讧覆辙。
+
+他也预计，阿末扎希会拒绝担任首相署部长的职位，并专注于促使巫统在1月9日的特别大会上做出决定。
+
+Asrul说：“他需要证明，失去副首相的职位，并不一定会让他失去巫统主席的职位。”
+
+“他面临的更大挑战是防止巫统陷入内部领导层纷争，而应该重建其选举前景并为第16届全国大选做准备。”
+
+阿末扎希星期天（27日）称，国家元首已下令第16届全国大选最迟于2027年6月举行，但一天后马国王宫澄清说，议会只有在首相的建议下才会解散。
+
+Asrul 表示，王宫的澄清让安华对政治日程有了更大的控制权。不过，他认为，民众对安华的潜在政治情绪依然存在。
+
+“安华仍然面临着巨大的挑战，尤其是在赢回马来农村地区的支持方面。”
+
+Asrul 警告，安华或许可以通过权术和内阁改组来延长他的政治生涯，但这无法完成赢得马来农村地区支持的“更艰巨的任务”。
+
+“他能否将这种政治喘息之机转化为真正的选举支持，将是他任期最后阶段的关键问题。”
+
+標籤：马来西亚、马国国阵退出团结政府、国民阵线、Barisan Nasional、UMNO、巫统
 
 
 ---
@@ -640,7 +676,7 @@ Facebook专页SGRV ADMIN星期二（29日）发布的视频显示，事发时，
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/s--BEe-KyXo--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/30/w_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BEe-KyXo--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F30%2Fw_0.jpg%3Fitok%3Dy0qpW5HJ&q=75"></div>
 
 泰国曼谷笼罩在雾霾中。（图：曼谷邮报/Pattarapong Chatpattarasill）
 
@@ -908,76 +944,6 @@ Facebook专页SGRV ADMIN星期二（29日）发布的视频显示，事发时，
 
 
 ---
-### 印尼今年超过1500未成年接触暴力极端主义思想
-
-*2026-12-29 14:39｜8world*
-
-摘要：印度尼西亚今年以来有1524名儿童接触复合型暴力极端主义思想。
-
-近八成已完成干预辅导，317人仍获援助；13岁至17岁最易受影响。
-
-34名儿童出现意图或计划施暴迹象，当局成立跨部门小组并加强校园、社区预防工作。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2Fscreenshot_2026-12-29_143846.png%3Fitok%3DRqRtc433&q=75"></div><p align="center"><em>印度尼西亚青年。（图：CNA）</em></p>
-
-印度尼西亚今年以来，有超过1500名未成年人接触暴力极端主义思想。当局正加大力度保护儿童，防止他们受到网络极端主义的影响。
-
-《雅加达环球报》（(Jakarta Globe）报道，印尼国家反恐局（BNPT）和印尼警方反恐特遣队88特别分队公布的调查显示，截至这个月，全国今年共有1千524名儿童被发现接触过“复合型暴力极端主义”（Composite Violent Extremism，CoVE）思想，其中近八成已完成干预辅导，其余317人仍在接受援助。
-
-调查也显示，13岁到17岁的儿童是最容易受到影响的群体，共涉及843起个案，年龄中位数为15岁。此外，有34名儿童出现意图或计划实施暴力行为的迹象。
-
-当局警告，如果没有及时介入，儿童接触极端主义内容后，所受的影响可能不再局限于思想层面，而是演变成潜在的暴力行为。
-
-《安塔拉通讯社》报道，印尼国家反恐局在2025年发现，全国共有112名儿童通过社交媒体和网络游戏等数码平台，接触到激进主义思想。
-
-反恐局已成立跨部门工作小组，负责协调识别、评估和协助受影响儿童恢复正常生活的工作。
-
-反恐特遣队88特别分队也通过两项重点计划，加强预防、去极端化及社区赋能工作。其中一项计划针对中小学和大学，通过公民教育、数码素养课程和宣传活动，提高学生的防范意识。 另一项计划则着重帮助曾因恐怖主义罪行被定罪的人士及家属改善社会和经济状况，包括提供职业培训、创业支持及就业机会。
-
-標籤：印度尼西亚、Indonesia、极端主义、Extremist
-
-
----
-### 安华：马国第16届全国大选将在本届国会任期届满之前举行
-
-*2026-12-29 13:44｜8world*
-
-马来西亚首相安华表示，第16届全国大选将在本届国会任期届满之前举行。《星报》报道，安华在霹雳州怡保表示，政府希望避免外界对大选日期作出不必要的揣测。他指出，政府还有一年时间，可以专注于兑现对人民的承诺。安华说，他将在本届国会任期届满前，知会国家元首苏丹依布拉欣，并寻求元首御准解散国会。他说，政府目前的首要任务是解决影响民生的迫切问题，包括水灾、贩毒、贪污、走私和罪案。他强调，政府必须以人民的福祉为重，确保各项援助措施得到妥善落实，包括向每名学生的家长发放200令吉援助金，以及向中六学生提供2500令吉援助金。安华说，政治角力只涉及政治精英和少数人的利益，无助于解决人民面对的问题。
-
-摘要：马来西亚首相安华说，第16届全国大选将在本届国会任期届满前举行。
-
-安华表示，政府还有一年时间兑现承诺，并会在解散国会前知会国家元首、寻求御准。
-
-他强调政府当前优先处理水灾、毒品、贪污、走私和罪案等民生问题，并落实援助措施。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F07%2Fscreenshot_2026-10-07_200520.png%3Fitok%3DIRXSu-LZ&q=75"></div>
-
-安华领导的希盟预计面临巨大压力。（图：马新社）
-
-马来西亚首相安华表示，第16届全国大选将在本届国会任期届满之前举行。
-
-《星报》报道，安华在霹雳州怡保表示，政府希望避免外界对大选日期作出不必要的揣测。他指出，政府还有一年时间，可以专注于兑现对人民的承诺。
-
-安华说，他将在本届国会任期届满前，知会国家元首苏丹依布拉欣，并寻求元首御准解散国会。
-
-他说，政府目前的首要任务是解决影响民生的迫切问题，包括水灾、贩毒、贪污、走私和罪案。
-
-他强调，政府必须以人民的福祉为重，确保各项援助措施得到妥善落实，包括向每名学生的家长发放200令吉援助金，以及向中六学生提供2500令吉援助金。
-
-安华说，政治角力只涉及政治精英和少数人的利益，无助于解决人民面对的问题。
-
-標籤：马来西亚、Malaysia、Anwar、安华
-
-
----
 ### 东京街头男子持刀闹事 拒捕时摔倒刺伤大腿送院不治
 
 *2026-12-30 14:50｜8world*
@@ -992,7 +958,7 @@ Facebook专页SGRV ADMIN星期二（29日）发布的视频显示，事发时，
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/japan_with_three_kinfe.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fjapan_with_three_kinfe.png%3Fitok%3DrZgGuXDz&q=75"></div>
 
 涉事男子手持包括菜刀在内的三把刀具，并向警员挥舞刀具。（图：X/Ryo_Saeba_3）
 
@@ -1311,6 +1277,44 @@ Meta去年同汪滔创办的人工智能初创公司Scale AI达成一项价值14
 据报道，美国总统特朗普去年接获以色列情报部门提供的情报，指伊朗已向古巴提供无人机，而古巴可能利用这些无人机袭击美国，潜在目标包括特朗普位于佛罗里达州的海湖庄园。 《路透社》引述知情人士的话说，特朗普的国家安全团队成员去年夏季在白宫举行的一系列会议上，向他汇报有关情报。 会议是在美军去年6月使用钻地炸弹，空袭伊朗三座主要核设施后举行的。当时，由时任以色列总理内坦亚胡领导的政府正敦促特朗普对伊朗采取进一步军事行动，理由是德黑兰对美国构成直接威胁。 特朗普前天（28日）指古巴的无人机对美国构成威胁，下令美军对古巴发动袭击。《路透社》无法确定以色列提供的情报是否对特朗普的决定产生影响。 熟悉美国情报的专家和国会议员对所谓的国家安全威胁提出质疑，认为古巴的无人机技术落后且过时。 另外两名熟悉相关情报的人士透露，美国的情报显示，古巴确实曾试图从伊朗获取相关技术，但并未确认伊朗曾向古巴交付无人机，也未证实伊朗曾计划利用这些无人机袭击美国。 美国中央情报局拒绝对报道置评。 以色列和古巴政府、以及伊朗常驻联合国代表团未作出回应。
 
 標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、特朗普、以色列、drone
+
+
+---
+### 香港九龙塘地铁站发现可疑行李 证实无爆炸品
+
+*2026-12-30 15:24｜8world*
+
+摘要：香港九龙塘地铁站11点35分左右发现可疑行李，警方出动爆炸品处理人员调查。
+
+警方拆解检查后确认，行李内只有两个充电宝，没有爆炸品。
+
+车站3个出入口一度关闭后恢复开放，列车服务正常。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fscreenshot_2026-12-30_152400.png%3Fitok%3DnDiyjTcO&q=75"></div>
+
+香港九龙塘港铁站大堂发现可疑行李，警方设置警戒线。（图：Facebook/Tash Villa）
+
+香港九龙塘地铁站发现可疑行李，警方出动爆炸品处理人员调查，三个出入口一度关闭，最终证实没有爆炸品。
+
+《香港电台》报道，警方早上11点35分左右接到通报，指九龙塘站大堂发现可疑行李。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fscreenshot_2026-12-30_152432.png%3Fitok%3DF1Bl_RJt&q=75"></div>
+
+警员在现场疏散站内人群。（图：Threads/kalixla4cade）
+
+警方出动拆弹车，利用车上的仪器检查，并在拆解后确认，行李内只有两个充电宝。
+
+地铁站三个出入口已恢复开放，列车服务正常。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fscreenshot_2026-12-30_152211.png%3Fitok%3Dak-t-uIc&q=75"></div>
+
+警方爆炸品处理人员到场调查。 （图：香港电台/钟家铭）
+
+標籤：香港、地铁站、可疑物品、Hong Kong、train station、suspicious luggage
 
 
 ---
@@ -2642,7 +2646,7 @@ YES 933将从2027年1月4日起推出新节目阵容，钟坤华与陈廷丰主�
 
 丈夫疏于看顾致3岁儿子溺毙，网红揭婚姻现况
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_yes933_taiwan_drama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：视频画面）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_yes933_taiwan_drama.jpg%3Fitok%3DqHOV3fvO&q=75"></div><p align="center"><em>（图：视频画面）</em></p>
 
 新传媒电台YES 933即将迎来全新DJ阵容
 
@@ -2678,9 +2682,9 @@ YES 933将从2027年1月4日起推出新节目阵容，钟坤华与陈廷丰主�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_lifetips_internet-trolls_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_lifetips_internet-trolls_01.jpg%3Fitok%3DLywFPPGF&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
-在这个人人都能发言的网路时代，表达变得前所未有的容易，但也滋生了一个令人忧虑的族群——网络酸民（Internet Trolls）。
+在这个人人都能发言的网络时代，表达变得前所未有的容易，但也滋生了一个令人忧虑的族群——网络酸民（Internet Trolls）。
 
 有些人躲在屏幕后面，仿佛戴上了匿名面具，便自以为拥有了批评天下、羞辱他人的权力。
 
@@ -2690,7 +2694,7 @@ YES 933将从2027年1月4日起推出新节目阵容，钟坤华与陈廷丰主�
 
 这种典型的“损人不利己”，究竟图的是什么？他们哪来的底气？
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_lifetips_internet-trolls_02.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_lifetips_internet-trolls_02.jpg%3Fitok%3Devm-9bbr&q=75"></div>
 
 在现实生活中，恶言相向需要顾忌形象、承担人际或社会评价的代价。但到了网络世界，一个头像、一串昵称就成了“安全掩体”。在责任感极度松动的匿名环境里，平时受到约束的情绪、偏见与攻击性少了阻力，便一股脑儿地释放出来。然而，匿名不代表无责，隐藏身份也不意味着可以任意践踏他人。
 
@@ -2702,7 +2706,7 @@ YES 933将从2027年1月4日起推出新节目阵容，钟坤华与陈廷丰主�
 
 面对面说话时，对方的表情与语气能提醒我们言辞的分寸。但在屏幕前，活生生的人被简化成了一个头像和一段文字，共情能力随之断崖式下降。随手敲下的一句恶毒评论，可能毁掉别人一整天，甚至造成长期的心理创伤。当人不再把对方当成真实的人，残忍便变得轻率。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_lifetips_internet-trolls_03.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_lifetips_internet-trolls_03.jpg%3Fitok%3DKvX4-oGt&q=75"></div>
 
 社会当然需要批评，不同的声音也不应一概被贴上“酸民”的标签。但批评必须建立在事实与理据之上。言论自由保障的是表达的空间，而不是免除责任的护身符；若只顾着散播不实言论、恶意诋毁，却拒绝核实与道歉，自由便沦为了伤人的工具。
 
@@ -2728,7 +2732,7 @@ YES 933将从2027年1月4日起推出新节目阵容，钟坤华与陈廷丰主�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_kevincheng_benwong.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_kevincheng_benwong.jpg%3Fitok%3D0R5jT5Vq&q=75"></div>
 
 （综合讯） 香港艺人郑嘉颖近日再度缺席“铁马家族”的圣诞聚会兼黄嘉乐48岁生日派对，引发外界对成员不和的揣测，其性格及脾气也再次成为讨论焦点。
 
@@ -2768,7 +2772,7 @@ YES 933将从2027年1月4日起推出新节目阵容，钟坤华与陈廷丰主�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_lee_byung-hun_lee_min-jung_01.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_lee_byung-hun_lee_min-jung_01.jpeg%3Fitok%3D-YbNxLiK&q=75"></div>
 
 （综合讯）韩国夫妻档李炳宪和李珉廷日前搭乘飞往日本东京的班机时，女儿李瑞伊突然放声大哭，让李珉廷忍不住向其他乘客道歉。
 
@@ -2778,7 +2782,7 @@ YES 933将从2027年1月4日起推出新节目阵容，钟坤华与陈廷丰主�
 
 李珉廷一家登上飞机后，机身开始移动，随即遇到了意想不到的状况。年仅3岁的女儿哭了起来，喊着 “不是要出发了吗？我好害怕。”李珉廷则问她：“你现在已经可以不害怕搭飞机了吧？”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ent_lee_byung-hun_lee_min-jung_02.jpg.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_lee_byung-hun_lee_min-jung_02.jpg.jpg%3Fitok%3Dh0BFWuxD&q=75"></div>
 
 李珉廷还提醒女儿：“也要跟当时坐在旁边的乘客说声‘不好意思’才行。”随后，她也代替女儿向其他乘客致歉：“真的很抱歉，给大家添麻烦了。下次搭飞机时，我们约好不要再哭了，好吗？”
 

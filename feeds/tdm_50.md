@@ -134,7 +134,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb42e860a118d51c1deab1361e155c3fd.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2bdef9d5a3714ce39b4a8e1155676684.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/87bd1d5409d79dc1719f168815961def.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdf7e7037ad4c894c7342074259f7f787.jpg&q=75"></div>
 
@@ -243,6 +243,38 @@
 對於沃爾茲指控中國利用古巴進行情報活動，傅聰批評有關說法毫無事實依據。
 
 俄羅斯常駐聯合國代表涅邊賈也強烈譴責美國，批評美方企圖推動古巴政權更迭。美國的盟友英國和法國代表均表態不支持華府的行動。古巴的盟友墨西哥就稱，願意協助促成美國和古巴對話。另外，朝鮮領袖金正恩也強烈譴責美國空襲古巴，呼籲美國停止對古巴的脅迫行為。
+
+
+---
+### 意見冀加強協調做好倒數活動散場預案
+
+*2026-12-30 18:27｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/de0e94ac846c51deaa6eac207488f43d.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/434ec0df10a7041e40afdde4aa8b9db5.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/39e57587f4479da2853442bb6f4a83b6.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2c860f175ac522e2aa137a0c076a69df.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/11497ab92f01e6734f457beb845bd408.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 除夕夜( 12月 31日)各區舉辦倒數活動，周邊將實施人流及交通管制，巴士及輕軌延長服務時間。其中路氹金光大道明晚 9時至翌日凌晨 4時交通管制，周邊設有散場專車，前往亞馬喇前地、橫琴、關閘或青茂口岸。
+
+交通諮詢委員會委員王國英建議當局做好預案，加強散場動線指引，並因應人流，調配車輛支援散場專車，與休企“發財巴”形成協同效應。他又稱，今次金光大道延長交管時段，或影響周邊停車場車輛進出和休企員工上下班，建議當局因應現場情況彈性處理。
+
+議員李良汪認為，今年(2026年)倒數活動交通安排和資訊發布有所改善，包括延長金光大道交管時間等，相信當局有汲取去年活動散場經驗。他又建議參考鄰近地區建立網上平台，讓公眾實時了解周邊路段交通和人流資訊，合理調整出行安排。(何霆軒 黃翠婷)
+
+
+---
+### 元旦假期巴士增開時節性路線及特別班次
+
+*2026-12-30 18:09｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/74ee223c0dfafa174e288cfbecdb54b0.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 交通事務局表示，因應元旦假期市民和旅客的出行需求，當局協調兩巴加強服務，於 2027年 1月 1日至 3日期間，將增開多條時節性巴士路線及營運特別班次，以疏導往返港珠澳口岸、中區及金光大道的客流。
 
 
 ---
@@ -470,13 +502,13 @@ NBA，費城七十六人作客128比85大勝薩克拉門托帝王，取得三連
 
 *2026-12-30 15:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F887c6257270159ae9027d07b4c13f3c1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/887c6257270159ae9027d07b4c13f3c1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F12d856350d894715e8667b9829bbb4ba.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/12d856350d894715e8667b9829bbb4ba.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa39d662c0d03f06d508afb707efd7573.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a39d662c0d03f06d508afb707efd7573.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1c3cbe6fe56baf39af96175f77832502.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1c3cbe6fe56baf39af96175f77832502.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 首批納入“特定區域+特定主體+特定品類”協同管理模式的澳門食品食材，今日(30日)以“一碼通關溯源”方式運輸至橫琴粵澳深度合作區，標誌著琴澳食品安全監管規則銜接新舉措正式落地。
 
@@ -490,7 +522,7 @@ NBA，費城七十六人作客128比85大勝薩克拉門托帝王，取得三連
 
 *2026-12-30 15:16｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc71f657e9a39e856e3dc83a85c6e2b14.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c71f657e9a39e856e3dc83a85c6e2b14.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 公共建設局在官方網頁新增“即將公開招標項目”欄目，列出未來計劃公開招標的工程或服務項目，進一步提升公共工程招標資訊的透明度及便於業界提前規劃。
 
@@ -502,7 +534,7 @@ NBA，費城七十六人作客128比85大勝薩克拉門托帝王，取得三連
 
 *2026-12-30 14:47｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2f00b29c36e5475ed44fbe31564f4ad2.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2f00b29c36e5475ed44fbe31564f4ad2.jpeg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 議員高岸聲提出書面質詢，促請特區政府訂定量化路徑以提升非博彩業增加值佔比，為 2027年至 2030年訂立非博彩業增加值佔比的逐年預期區間，作為年度參照基準，推進非博彩業增加值佔比在 2030年達至約 60%，並研究建立年度檢視與中期評估安排。
 
@@ -514,13 +546,13 @@ NBA，費城七十六人作客128比85大勝薩克拉門托帝王，取得三連
 
 *2026-12-30 14:17｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F22358befaa1cf5c442c893d18eeafc86.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/22358befaa1cf5c442c893d18eeafc86.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F414e189244b9f2075c6f2aed769719ab.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/414e189244b9f2075c6f2aed769719ab.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8385329dc845f3951eeecefd89e98709.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8385329dc845f3951eeecefd89e98709.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F28e974ed6ac5b1ca0d7cb02cb5f399a9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/28e974ed6ac5b1ca0d7cb02cb5f399a9.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 英超聯賽，曼城作客愛華頓 0:0互交白卷。首度正選上陣的門將路爾尼連環撲救，助曼城力保不失，賽後 18戰積 35分續居次席，落後踢少一場的榜首阿仙奴 3分。
 
@@ -536,9 +568,9 @@ NBA常規賽，奧克拉荷馬雷霆主場贏密爾沃基公鹿 116:104，取得
 
 *2026-12-30 13:35｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0c7fb2fcf9df46cde2ef54e1293d62a9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0c7fb2fcf9df46cde2ef54e1293d62a9.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fda9a056afc4e25eadd22bdd4851c1e14.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/da9a056afc4e25eadd22bdd4851c1e14.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 元旦假期將至，港珠澳大橋珠海公路口岸預計將迎來出入境客流及車流高峰，相關部門呼籲旅客及司機錯峰出行。
 
@@ -644,7 +676,7 @@ NBA球星安東尼戴維斯，由華盛頓巫師交易至金州勇士。
 
 *2026-12-30 12:13｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd058969b19d3f016c227969d0841376a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d058969b19d3f016c227969d0841376a.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 勞工事務局表示，今年(2026年)累計推出 39項“就業+培訓”專項計劃，涵蓋綜合旅遊休閒業、公用事業等，提供 665個具晉升前景崗位，截至 12月中旬，已有 411人次成功獲聘。截至今年 12月，當局透過多元渠道，協助 10,314人次本地居民獲聘，其中 34歲或以下求職者佔 5成 2。
 
@@ -658,7 +690,7 @@ NBA球星安東尼戴維斯，由華盛頓巫師交易至金州勇士。
 
 *2026-12-30 11:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F272302981235f405b504797e2720bd75.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/272302981235f405b504797e2720bd75.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 議員呂綺穎提出書面質詢，關注舊區樓宇自主維修與都市更新的支援配套，促請當局配合首階段 292幢舊區建築物的普查進度，打通大廈組織及維修支援瓶頸。
 
@@ -670,7 +702,7 @@ NBA球星安東尼戴維斯，由華盛頓巫師交易至金州勇士。
 
 *2026-12-30 11:33｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcf98bd5c93fe60d1da00f2a7522dfb64.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cf98bd5c93fe60d1da00f2a7522dfb64.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 古巴駐華大使白詩德稱，美國對古巴發動的襲擊是無理的侵略行徑，古巴將堅定捍衛國家主權，同時採取審慎負責任態度防止事態升級。
 
@@ -753,31 +785,3 @@ NBA球星安東尼戴維斯，由華盛頓巫師交易至金州勇士。
 除夕倒數活動期間，路氹金光大道一帶禁飛無人機。
 
 民航局發出通告指，基於安全考慮及確保路氹金光大道一帶跨年倒數活動順利進行，12月31日傍晚6時至元旦清晨6時，巴黎人酒店無人機表演區域中心點800米之半徑範圍內，禁止所有無人機之飛行活動，執行緊急救援、警務行動的警務單位無人機，獲民航局許可為活動表演及拍攝的無人機活動除外。
-
-
----
-### 意見冀生涯規劃前移 職技培訓與市場需求接軌
-
-*2026-12-30 09:59｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F07497f7fa087ef8c317c9776fc27c7ac.jpg&q=75"></div>
-
-(澳門電台消息) 本台時事節目《澳門講場》探討職技培訓和生涯規劃。出席的工聯職業培訓及就業輔導委員會主任梁孫旭表示，本澳勞動市場人力資源需求逐漸趨向專業化、技術化、科技化和跨領域，失業主要集中在經驗不足的青年，以及對科技、資訊科技、人工智能不適應的中高齡人士。他希望政府未來加強培訓，並持續在本澳大型企業、公共事業單位、大學等發掘更多崗位給予本地人。
-
-新青協副會長劉佐春表示，青年在升學選科、技能裝備和就業起步缺少關鍵資訊及引導，又指本澳社會不太接受和重視職業技能，希望未來能將生涯規劃前移至中學開展，令學生選科時已對市場有一定瞭解，職技培訓內容亦要與市場需求接軌，政府亦應多宣傳成功個案。
-
-教青局表示，當局透過生涯規劃、能力提升、實習實踐三方面，按青年學生不同成長階段需要，建構“四階梯”的職涯發展路徑，其中“學生生涯規劃藍圖”計劃已延伸至小六學生，2026/2027學年“教育基金餘暇活動”中增設“職業規劃輔導”資助類型，支持學校開設職業規劃相關餘暇活動。 (鄭裕華 黃秀英)
-
-
----
-### 內地招收澳門研究生下週一起接受報名
-
-*2026-12-30 09:47｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fae0a4ca3b6367dccae49609d7afd416e.png&q=75"></div>
-
-(澳門電台消息) 內地“2027年面向港澳台地區研究生招生考試(澳門區)”下月 (2027年 1月) 4至 11日，每日早上 9時至晚上 10時接受報名。
-
-今次研究生招生考試將於明年 (2027年) 4月 10日舉行，設有初試和複試 2個階段，初試分為統一考試和高校自行組織 2種方式，複試則由各高校自行組織。合資格的報考人在收到教青局電郵通知後，可於 1月 22日中午 12時前透過網上轉帳或現場繳費方式辦理確認手續。 (曾雪菲 雷翠雲)
-
-註: 各高校相關報名、考試安排等資訊已公布於“內地（祖國大陸）高校面向港澳台招生信息網”(https://www.gatzs.com.cn），考生報考前可登入查看。
