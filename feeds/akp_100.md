@@ -248,11 +248,11 @@
 
 汪文斌大使祝贺柬埔寨排雷事业取得显著成效。他强调，排雷合作是柬中务实合作的重要优先领域。中方将继续支持柬埔寨排雷事业，助力拯救生命、改善人民生活条件。双方并计划于2026年开展联合实地考察，推进相关项目落实。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/12/1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/12/2.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/12/3.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 

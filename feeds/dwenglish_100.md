@@ -1,3 +1,33 @@
+### US strikes on Cuba draw African criticism
+
+*2026-12-30 13:29*
+
+African governments are calling for de-escalation following US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent.
+
+標籤：World
+
+
+---
+### Pope Leo urges US and Cuba to end conflict through dialogue
+
+*2026-12-30 12:58*
+
+The US-born pontiff asked to keep the Cuban people and their struggle in mind after Washington's strike on Havana. The Vatican has a long history of trying to mediate between the US and Cuba.
+
+標籤：News
+
+
+---
+### How Pakistani music transcends political borders
+
+*2026-12-30 12:51*
+
+India and Pakistan have not played a bilateral cricket series in over a decade, and diplomats barely speak. But Pakistani music continues to find audiences across borders, thanks to streaming platforms.
+
+標籤：World
+
+
+---
 ### Germany news: Most expect far-right AfD support to grow
 
 *2026-12-30 11:38*
@@ -165,36 +195,6 @@ In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supporte
 Turkish immigrants have enriched Germany’s food culture far beyond the doner kebab. Many Turkish dishes have long been everyday staples. But few people realize just how diverse its cuisine really is.
 
 標籤：World
-
-
----
-### What did Hasina achieve by trying to enter Bangladesh?
-
-*2026-12-29 15:51*
-
-Former Prime Minister Sheikh Hasina's attempt to return to Bangladesh from India has galvanized her supporters. But it is yet to be seen whether it will shake up Bangladeshi politics.
-
-標籤：World
-
-
----
-### Who decides which African stories gain global visibility?
-
-*2026-12-29 15:25*
-
-As African literature reaches international audiences, a question remains: are African writers free to tell their stories on their own terms, or must they adapt them to meet foreign expectations?
-
-標籤：World
-
-
----
-### Spain's King Felipe asks conservative leader Feijoo to form government
-
-*2026-12-29 15:07*
-
-Spain's conservative opposition leader, Alberto Nunez Feijoo, is set to become the country's next prime minister after the far-right Vox party pledged its support for him.
-
-標籤：News
 
 
 ---

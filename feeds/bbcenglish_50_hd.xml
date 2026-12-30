@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T12:22:57+00:00</updated>
+  <updated>2026-12-30T13:37:22+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,24 +21,24 @@
     <published>2026-12-30T07:34:28+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c3qjjd9y514eo</id>
-    <title>Watch: How people in Cuba feel after US strikes</title>
-    <updated>2026-12-29T23:54:28+00:00</updated>
-    <content type="html"><![CDATA[<p>Trump announced on Monday that US forces had launched "a precision strike" on a shipyard in Havana.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c3qjjd9y514eo"/>
-    <summary>Trump announced on Monday that US forces had launched "a precision strike" on a shipyard in Havana.</summary>
-    <published>2026-12-29T23:54:28+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gg0113lwwo</id>
     <title>Russia and Ukraine carry out deadly strikes ahead of new year ceasefire</title>
-    <updated>2026-12-30T11:29:11+00:00</updated>
+    <updated>2026-12-30T13:14:06+00:00</updated>
     <content type="html"><![CDATA[<p>The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"/>
     <summary>The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.</summary>
-    <published>2026-12-30T11:29:11+00:00</published>
+    <published>2026-12-30T13:14:06+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/cr7443w7kyp7o</id>
+    <title>Watch: Combining life on Kyiv's front line and backstage at the ballet</title>
+    <updated>2026-12-30T13:02:34+00:00</updated>
+    <content type="html"><![CDATA[<p>Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cr7443w7kyp7o"/>
+    <summary>Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.</summary>
+    <published>2026-12-30T13:02:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cky887z36686o</id>
@@ -51,6 +51,66 @@
     <published>2026-12-30T08:27:38+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cme33450xl04o</id>
+    <title>Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee</title>
+    <updated>2026-12-30T13:03:45+00:00</updated>
+    <content type="html"><![CDATA[<p>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cme33450xl04o"/>
+    <summary>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.</summary>
+    <published>2026-12-30T13:03:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c9vg2z41vn68o</id>
+    <title>Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'</title>
+    <updated>2026-12-30T13:37:22+00:00</updated>
+    <content type="html"><![CDATA[<p>David Parkes, together with his wife and son, are indefinitely banned from keeping animals.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9vg2z41vn68o"/>
+    <summary>David Parkes, together with his wife and son, are indefinitely banned from keeping animals.</summary>
+    <published>2026-12-30T13:37:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/weather/articles/c5744kppl7l8o</id>
+    <title>Storm Eric to bring New Year's Day snow to parts of England and Wales</title>
+    <updated>2026-12-30T13:29:04+00:00</updated>
+    <content type="html"><![CDATA[<p>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/weather/articles/c5744kppl7l8o"/>
+    <summary>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.</summary>
+    <published>2026-12-30T13:29:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c68jj04n48meo</id>
+    <title>Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'</title>
+    <updated>2026-12-30T13:27:36+00:00</updated>
+    <content type="html"><![CDATA[<p>Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c68jj04n48meo"/>
+    <summary>Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".</summary>
+    <published>2026-12-30T13:27:36+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego</id>
+    <title>Santos goalkeeper and baby son die in speedboat accident</title>
+    <updated>2026-12-30T08:23:09+00:00</updated>
+    <content type="html"><![CDATA[<p>Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego"/>
+    <summary>Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.</summary>
+    <published>2026-12-30T08:23:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o</id>
+    <title>Man charged with murder of his mother in Dulwich</title>
+    <updated>2026-12-30T13:12:45+00:00</updated>
+    <content type="html"><![CDATA[<p>Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o"/>
+    <summary>Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.</summary>
+    <published>2026-12-30T13:12:45+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cw3dd82971jgo</id>
     <title>Google says cutting-edge AI code stolen in Christmas hack</title>
     <updated>2026-12-30T10:47:35+00:00</updated>
@@ -59,66 +119,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo"/>
     <summary>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.</summary>
     <published>2026-12-30T10:47:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9vg2z41vn68o</id>
-    <title>Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'</title>
-    <updated>2026-12-30T12:22:57+00:00</updated>
-    <content type="html"><![CDATA[<p>David Parkes, together with his wife and son, are indefinitely banned from keeping animals.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9vg2z41vn68o"/>
-    <summary>David Parkes, together with his wife and son, are indefinitely banned from keeping animals.</summary>
-    <published>2026-12-30T12:22:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c60rrzk1dlkno</id>
-    <title>Vikings lead thousands in torchlight procession through Edinburgh</title>
-    <updated>2026-12-30T11:54:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a "river of fire" through the city.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c60rrzk1dlkno"/>
-    <summary>Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a "river of fire" through the city.</summary>
-    <published>2026-12-30T11:54:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cme33450xl04o</id>
-    <title>Philomena Lee, whose 50-year search for son inspired Oscar-nominated film, dies aged 93</title>
-    <updated>2026-12-30T09:54:11+00:00</updated>
-    <content type="html"><![CDATA[<p>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cme33450xl04o"/>
-    <summary>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.</summary>
-    <published>2026-12-30T09:54:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxvggedm53j8o</id>
-    <title>Resident investigated after eight killed in German building collapse</title>
-    <updated>2026-12-30T11:30:30+00:00</updated>
-    <content type="html"><![CDATA[<p>A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxvggedm53j8o"/>
-    <summary>A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.</summary>
-    <published>2026-12-30T11:30:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o</id>
-    <title>Man charged with murder of woman in Dulwich</title>
-    <updated>2026-12-30T10:28:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Tributes are paid to Melanie Carew, 69, who was chair of the local tennis club.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o"/>
-    <summary>Tributes are paid to Melanie Carew, 69, who was chair of the local tennis club.</summary>
-    <published>2026-12-30T10:28:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego</id>
-    <title>Brazilian player Diogenes missing after fatal boat accident</title>
-    <updated>2026-12-30T08:23:09+00:00</updated>
-    <content type="html"><![CDATA[<p>Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego"/>
-    <summary>Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.</summary>
-    <published>2026-12-30T08:23:09+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm79982l7r3yo</id>
@@ -139,6 +139,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cmge3p7j7x7go"/>
     <summary>Olivia Jackson says she has come to terms with her life-changing injuries.</summary>
     <published>2026-12-30T05:15:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c60rrzk1dlkno</id>
+    <title>Vikings lead thousands in torchlight procession through Edinburgh</title>
+    <updated>2026-12-30T11:54:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a "river of fire" through the city.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c60rrzk1dlkno"/>
+    <summary>Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a "river of fire" through the city.</summary>
+    <published>2026-12-30T11:54:15+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw300l7240gdo</id>
@@ -191,14 +201,34 @@
     <published>2026-12-30T06:06:22+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo</id>
-    <title>'The space mission that's kept me awake at night'</title>
-    <updated>2026-12-30T06:05:25+00:00</updated>
-    <content type="html"><![CDATA[<p>Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.
+    <id>https://www.bbc.co.uk/news/articles/ckwyydy89njyo</id>
+    <title>Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges</title>
+    <updated>2026-12-30T12:21:22+00:00</updated>
+    <content type="html"><![CDATA[<p>The co-pilot is accused of planning to crash the plane, which was flying to Israel with more than 170 people on board.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo"/>
-    <summary>Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.</summary>
-    <published>2026-12-30T06:05:25+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckwyydy89njyo"/>
+    <summary>The co-pilot is accused of planning to crash the plane, which was flying to Israel with more than 170 people on board.</summary>
+    <published>2026-12-30T12:21:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko</id>
+    <title>Deportation review hearing for mother of Henry Nowak killer</title>
+    <updated>2026-12-30T12:45:14+00:00</updated>
+    <content type="html"><![CDATA[<p>The review hearing for the mother of Henry Nowak's killer is due next week.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko"/>
+    <summary>The review hearing for the mother of Henry Nowak's killer is due next week.</summary>
+    <published>2026-12-30T12:45:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cxvggedm53j8o</id>
+    <title>Resident investigated after eight killed in German building collapse</title>
+    <updated>2026-12-30T11:30:30+00:00</updated>
+    <content type="html"><![CDATA[<p>A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cxvggedm53j8o"/>
+    <summary>A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.</summary>
+    <published>2026-12-30T11:30:30+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o</id>
@@ -211,26 +241,6 @@
     <published>2026-12-30T02:07:07+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c64ggenxepklo</id>
-    <title>Corsican crime figure shot dead in French Riviera</title>
-    <updated>2026-12-30T11:50:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c64ggenxepklo"/>
-    <summary>Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.</summary>
-    <published>2026-12-30T11:50:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cry88nx8y7nqo</id>
-    <title>Newly released government files show concerns over George Best's funeral funding</title>
-    <updated>2026-12-30T01:20:21+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cry88nx8y7nqo"/>
-    <summary>BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.</summary>
-    <published>2026-12-30T01:20:21+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o</id>
     <title>Man in his 30s stabbed to death in south London</title>
     <updated>2026-12-30T10:02:41+00:00</updated>
@@ -239,16 +249,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o"/>
     <summary>Police say a murder investigation is under way after a man is stabbed in Battersea.</summary>
     <published>2026-12-30T10:02:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do</id>
-    <title>Returning Raducanu 'confident' but expects 'hiccups' after seven months out injured</title>
-    <updated>2026-12-30T09:34:42+00:00</updated>
-    <content type="html"><![CDATA[<p>Emma Raducanu says she feels confident in her body but expects "hiccups down the road" as she prepares to return to action after seven months out with injury.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do"/>
-    <summary>Emma Raducanu says she feels confident in her body but expects "hiccups down the road" as she prepares to return to action after seven months out with injury.</summary>
-    <published>2026-12-30T09:34:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckp88y0j2e47o</id>
@@ -261,14 +261,14 @@
     <published>2026-12-30T10:47:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqkggzx1818ro</id>
-    <title>South Korea set to end year with no foreign adoptions, for first time in 70 years</title>
-    <updated>2026-12-30T08:25:19+00:00</updated>
-    <content type="html"><![CDATA[<p>Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.
+    <id>https://www.bbc.co.uk/news/articles/c64ggenxepklo</id>
+    <title>Corsican crime figure shot dead in French Riviera</title>
+    <updated>2026-12-30T11:50:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqkggzx1818ro"/>
-    <summary>Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.</summary>
-    <published>2026-12-30T08:25:19+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c64ggenxepklo"/>
+    <summary>Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.</summary>
+    <published>2026-12-30T11:50:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm8e00xw37lno</id>
@@ -309,6 +309,16 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po"/>
     <summary>England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.</summary>
     <published>2026-12-30T12:00:07+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo</id>
+    <title>'It seems to be turning' - trailblazer Greaves inspiring both boys and girls</title>
+    <updated>2026-12-30T13:36:29+00:00</updated>
+    <content type="html"><![CDATA[<p>Twenty-two-year-old Beau Greaves is inspiring young girls and boys after making history with her run to the fourth round of the PDC World Championship.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo"/>
+    <summary>Twenty-two-year-old Beau Greaves is inspiring young girls and boys after making history with her run to the fourth round of the PDC World Championship.</summary>
+    <published>2026-12-30T13:36:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o</id>

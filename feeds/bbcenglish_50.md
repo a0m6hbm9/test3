@@ -6,19 +6,19 @@ The attack has drawn international criticism, with UN chief Guterres saying it w
 
 
 ---
-### Watch: How people in Cuba feel after US strikes
+### Russia and Ukraine carry out deadly strikes ahead of new year ceasefire
 
-*2026-12-29 23:54*
+*2026-12-30 13:14*
 
-Trump announced on Monday that US forces had launched "a precision strike" on a shipyard in Havana.
+The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.
 
 
 ---
-### Russia and Ukraine carry out deadly strikes ahead of new year ceasefire
+### Watch: Combining life on Kyiv's front line and backstage at the ballet
 
-*2026-12-30 11:29*
+*2026-12-30 13:02*
 
-The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.
+Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.
 
 
 ---
@@ -30,59 +30,59 @@ The unit has been created to stop boats in remote areas amid fears that gangs wi
 
 
 ---
-### Google says cutting-edge AI code stolen in Christmas hack
+### Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee
 
-*2026-12-30 10:47*
-
-The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
-
-
----
-### Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'
-
-*2026-12-30 12:22*
-
-David Parkes, together with his wife and son, are indefinitely banned from keeping animals.
-
-
----
-### Vikings lead thousands in torchlight procession through Edinburgh
-
-*2026-12-30 11:54*
-
-Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a "river of fire" through the city.
-
-
----
-### Philomena Lee, whose 50-year search for son inspired Oscar-nominated film, dies aged 93
-
-*2026-12-30 09:54*
+*2026-12-30 13:03*
 
 Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
 
 
 ---
-### Resident investigated after eight killed in German building collapse
+### Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'
 
-*2026-12-30 11:30*
+*2026-12-30 13:37*
 
-A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.
-
-
----
-### Man charged with murder of woman in Dulwich
-
-*2026-12-30 10:28*
-
-Tributes are paid to Melanie Carew, 69, who was chair of the local tennis club.
+David Parkes, together with his wife and son, are indefinitely banned from keeping animals.
 
 
 ---
-### Brazilian player Diogenes missing after fatal boat accident
+### Storm Eric to bring New Year's Day snow to parts of England and Wales
+
+*2026-12-30 13:29*
+
+Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
+
+
+---
+### Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'
+
+*2026-12-30 13:27*
+
+Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".
+
+
+---
+### Santos goalkeeper and baby son die in speedboat accident
 
 *2026-12-30 08:23*
 
-Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.
+Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.
+
+
+---
+### Man charged with murder of his mother in Dulwich
+
+*2026-12-30 13:12*
+
+Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.
+
+
+---
+### Google says cutting-edge AI code stolen in Christmas hack
+
+*2026-12-30 10:47*
+
+The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
 
 
 ---
@@ -99,6 +99,14 @@ The Bishop Auckland family's haul was returned on Christmas Day, according to Du
 *2026-12-30 05:15*
 
 Olivia Jackson says she has come to terms with her life-changing injuries.
+
+
+---
+### Vikings lead thousands in torchlight procession through Edinburgh
+
+*2026-12-30 11:54*
+
+Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a "river of fire" through the city.
 
 
 ---
@@ -142,11 +150,27 @@ How hot weather and drought conditions affected sugar beet production at British
 
 
 ---
-### 'The space mission that's kept me awake at night'
+### Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges
 
-*2026-12-30 06:05*
+*2026-12-30 12:21*
 
-Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.
+The co-pilot is accused of planning to crash the plane, which was flying to Israel with more than 170 people on board.
+
+
+---
+### Deportation review hearing for mother of Henry Nowak killer
+
+*2026-12-30 12:45*
+
+The review hearing for the mother of Henry Nowak's killer is due next week.
+
+
+---
+### Resident investigated after eight killed in German building collapse
+
+*2026-12-30 11:30*
+
+A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.
 
 
 ---
@@ -158,35 +182,11 @@ The Dalai Lama publicly recognised the child as the latest in the Bogd lineage i
 
 
 ---
-### Corsican crime figure shot dead in French Riviera
-
-*2026-12-30 11:50*
-
-Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.
-
-
----
-### Newly released government files show concerns over George Best's funeral funding
-
-*2026-12-30 01:20*
-
-BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.
-
-
----
 ### Man in his 30s stabbed to death in south London
 
 *2026-12-30 10:02*
 
 Police say a murder investigation is under way after a man is stabbed in Battersea.
-
-
----
-### Returning Raducanu 'confident' but expects 'hiccups' after seven months out injured
-
-*2026-12-30 09:34*
-
-Emma Raducanu says she feels confident in her body but expects "hiccups down the road" as she prepares to return to action after seven months out with injury.
 
 
 ---
@@ -198,11 +198,11 @@ Islanders have faced shortages of milk, bread and fresh produce after bad weathe
 
 
 ---
-### South Korea set to end year with no foreign adoptions, for first time in 70 years
+### Corsican crime figure shot dead in French Riviera
 
-*2026-12-30 08:25*
+*2026-12-30 11:50*
 
-Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.
+Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.
 
 
 ---
@@ -235,6 +235,14 @@ RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collec
 *2026-12-30 12:00*
 
 England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.
+
+
+---
+### 'It seems to be turning' - trailblazer Greaves inspiring both boys and girls
+
+*2026-12-30 13:36*
+
+Twenty-two-year-old Beau Greaves is inspiring young girls and boys after making history with her run to the fourth round of the PDC World Championship.
 
 
 ---

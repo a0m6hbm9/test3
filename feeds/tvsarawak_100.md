@@ -136,62 +136,6 @@
 
 
 ---
-### Polis Indonesia bongkar sindiket seludup emas RM610 juta ke Malaysia
-
-*2026-12-29 13:55｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-9.06.58-PM.jpeg&q=75"></div>
-
-JAKARTA, 29 Dis: Polis Indonesia membongkar sindiket perlombongan emas haram di Bengkayang, Kalimantan Barat, yang dipercayai menyeludup emas bernilai 2.7 trilion rupiah (hampir RM610 juta) ke Malaysia sejak akhir 2020.
-
-Pengarah Bahagian Jenayah Khusus (Dittipidter) Agensi Siasatan Jenayah Polis Indonesia (Bareskrim), Bismo Teguh Prakoso, berkata sindiket yang dipercayai didalangi seorang lelaki hanya dikenali sebagai LS itu melakukan penghantaran emas antara dua hingga empat kali sebulan, dengan setiap penghantaran membabitkan kira-kira lima kilogram emas.
-
-“Berdasarkan pengiraan kami, dalam tempoh enam tahun, emas bernilai kira-kira 2.7 trilion rupiah dibawa keluar dari Indonesia menerusi pintu masuk sempadan antarabangsa di Kalimantan Barat,” katanya pada sidang media di Ibu Pejabat Polis Indonesia di sini, hari ini.
-
-Bismo berkata, kegiatan sindiket berkenaan terbongkar susulan maklumat orang awam mengenai aktiviti perlombongan emas haram di Bengkayang, sebelum siasatan membawa kepada penahanan empat daripada lima suspek, manakala seorang lagi masih diburu polis.
-
-Siasatan mendapati LS dipercayai bertindak sebagai dalang utama sindiket itu, termasuk menyediakan modal dan jentera berat kepada pelombong, mengumpul emas sebelum dijual ke Malaysia.
-
-Seorang daripada suspek dipercayai berperanan sebagai pelombong yang menerima modal dan jentera berat daripada LS sebelum menyerahkan hasil perlombongan kepadanya.
-
-Seorang lagi suspek bertindak sebagai pemandu dan penghantar emas ke pintu masuk sempadan, selain menguruskan wang hasil transaksi, manakala seorang lagi bertanggungjawab menyediakan peralatan, logistik dan bekalan bahan api untuk jentera perlombongan.
-
-Kes berkenaan antara kejayaan utama polis Indonesia dalam operasi membanteras kegiatan perlombongan haram di seluruh negara itu yang dilaksanakan dari 15 November hingga 28 Disember 2026.
-
-Bismo berkata, polis turut menyita 16.97 kilogram emas serta wang tunai dalam tiga mata wang berbeza.
-
-“Kami turut menyita wang tunai RM350,000, 7,000 dolar Singapura dan 3.5 bilion rupiah,” katanya.
-
-
----
-### Rombakan kecil Kabinet iktiraf kepimpinan Borneo perkukuh pentadbiran negara - Mustapha
-
-*2026-12-29 13:16｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F01%2FWATERMARK-TVS-DO-NOT-DELETE-2026-01-12T112853.928.png&q=75"></div>
-
-KOTA KINABALU, 29 Dis: Pengiktirafan terhadap kepimpinan dari Sabah, Sarawak dan Labuan menerusi rombakan kecil Kabinet hari ini diyakini mampu memperkukuh keupayaan pentadbiran Kerajaan MADANI selain membuka ruang lebih luas untuk mempercepat pelaksanaan agenda Perjanjian Malaysia 1963 (MA63).
-
-Menteri di Jabatan Perdana Menteri (Sabah dan Sarawak) Datuk Mustapha Sakmud berkata langkah itu mencerminkan komitmen Perdana Menteri Datuk Seri Anwar Ibrahim dalam memperkukuh keterangkuman dan keseimbangan perwakilan dalam pentadbiran negara selaras dengan semangat pembentukan Malaysia.
-
-“Saya yakin pengukuhan peranan kepimpinan Borneo ini bukan sahaja akan memperkukuh keupayaan pentadbiran Kerajaan MADANI malah membuka ruang yang lebih luas untuk mempercepat pelaksanaan agenda MA63.
-
-“Khususnya, pelantikan Datuk Lukanisman Awang Sauni sebagai Menteri Pendidikan Tinggi membuka ruang strategik untuk mengarusperdanakan MA63 sebagai sebahagian daripada naratif kenegaraan dan wacana intelektual dalam ekosistem pendidikan tinggi negara,” menurutnya dalam kenyataan hari ini.
-
-Beliau berkata MA63 ialah antara asas pembentukan Malaysia yang penting dalam memahami hubungan antara Kerajaan Persekutuan dengan kerajaan negeri, kepelbagaian wilayah dan prinsip federalisme.
-
-“Justeru, kefahaman terhadap MA63 perlu menjadi sebahagian daripada literasi kenegaraan mahasiswa di seluruh negara,” katanya.
-
-Mustapa juga berkata penghayatan terhadap MA63 tidak seharusnya terbatas kepada mahasiswa Sabah dan Sarawak sebaliknya turut merangkumi mahasiswa di Semenanjung bagi mewujudkan kefahaman bersama mengenai kedudukan serta kepentingan setiap wilayah dalam Persekutuan Malaysia.
-
-Sehubungan dengan itu, beliau melihat potensi kerjasama strategik antara Kementerian Pendidikan Tinggi dengan Bahagian Hal Ehwal Sabah dan Sarawak dalam memperluas wacana akademik, penyelidikan, dialog mahasiswa serta program pertukaran rentas wilayah berkaitan MA63.
-
-“Universiti harus menjadi medan untuk membina kefahaman bersama tentang Malaysia melalui ilmu, fakta sejarah dan pemikiran kritis,” katanya.
-
-Dalam pada itu, Mustapha mengucapkan tahniah kepada Datuk Seri Fadillah Yusof, Lukanisman, Datuk Lo Su Fui dan Datuk Suhaili Abdul Rahman atas kepercayaan serta amanah yang diberikan Perdana Menteri menerusi rombakan kecil Kabinet yang diumumkan hari ini.-TVS
-
-
----
 ### Kedai makan terbakar, dua motosikal musnah di Igan
 
 *2026-12-30 00:52｜TVS*
@@ -216,59 +160,101 @@ Jumlah kerugian dan punca kejadian masih dalam siasatan.-TVS
 
 
 ---
-### Pesara rugi RM137,000 diperdaya pelaburan tidak wujud
+### 43支球队同场竞技 赖文麒盼壮大赛事
 
-*2026-12-29 13:39｜TVS*
+*2026-12-30 04:00｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F07%2Fpixx-20230412-envato-scammer-1-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.44.16-AM.jpeg&q=75"></div>
 
-BAU, 29 Dis: Seorang pesara lelaki berusia 70 tahun mengalami kerugian kira-kira RM137,000 selepas dipercayai menjadi mangsa penipuan pelaburan dalam talian yang menggunakan nama pelaburan ASNB.
+（古晋30日讯）七哩篮球俱乐部主席本固鲁赖文麒指出，本届赛事共有43支球队报名参赛，历时约一个半月，吸引诗巫及其他地区球队远道而来，展现本地篮球运动的热度。
 
-Ketua Polis Daerah Bau, Superintendan Mohd Haide A. Rahman berkata, mangsa membuat laporan polis hari ini selepas menyedari dirinya ditipu menerusi tawaran pelaburan yang ditemukan melalui aplikasi TikTok pada Oktober lalu.
+“看到众多球队踊跃参赛，球员全力以赴，以及球迷热情支持，是我们持续推动赛事的最大鼓励，也反映这项赛事逐渐获得篮球界认同。”
 
-“Mangsa kemudian berhubung dengan tiga individu tidak dikenali sebelum dimasukkan ke dalam dua kumpulan WhatsApp,” katanya dalam kenyataan hari ini.
+他说，赛事能连续举办五届，有赖哥打圣淘沙区议员叶耀星一直以来对七哩篮球俱乐部及本地体育发展的支持，尤其在推动赛事、提升体育设施及鼓励年轻一代参与体育活动方面给予协助。
 
-Menurutnya, mangsa diberikan penerangan mengenai skim pelaburan yang menjanjikan keuntungan antara enam hingga 100 peratus, manakala satu lagi pelaburan tak wujud menawarkan pulangan antara enam hingga 17 peratus daripada jumlah modal pelaburan.
+他也感谢各界赞助商、筹委会成员、工作人员、裁判、医疗及志愿服务团队，以及幕后摄影团队付出，让赛事得以顺利举行。
 
-Beliau berkata, terpengaruh dengan tawaran tersebut, mangsa mula membuat pelaburan dari pertengahan November hingga Disember 2026.
+赖文麒强调，篮球不仅是胜负较量，更重要的是培养团队精神、纪律、尊重与友谊。
 
-“Dalam tempoh berkenaan, mangsa melakukan sembilan transaksi pemindahan wang ke tiga akaun bank berbeza dengan jumlah keseluruhan kira-kira RM137,000.
+他希望通过赛事吸引更多年轻人参与体育运动，同时加强与其他地区篮球组织交流，吸引更多外地球队参赛，进一步推动本地篮球运动发展。
 
-“Bagaimanapun, mangsa mula mengesyaki dirinya ditipu apabila diminta menambah modal pelaburan tanpa menerima sebarang pulangan keuntungan daripada pelaburan terdahulu,” ujarnya.
+他也期待明年继续举办第六届叶耀星杯篮球赛，让这项赛事持续发展，并通过篮球凝聚社区力量。
 
 
 ---
-### 149 rakyat Malaysia mohon bantuan susulan salji tebal ganggu perjalanan di Kashmir – Wisma Putra
+### Mayat individu ditemukan hanyut di sungai berhampiran The Spring Bintulu
 
-*2026-12-29 13:28｜Bernama*
+*2026-12-30 03:40｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F02%2FWeb-thumbnail-800-x-450-2025-02-05T111300.238.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.00.53-AM.jpeg&q=75"></div>
 
-KUALA LUMPUR, 29 Dis: Kira-kira 149 rakyat Malaysia telah memohon bantuan daripada Suruhanjaya Tinggi Malaysia di New Delhi susulan salji tebal musim sejuk di Kashmir yang menjejaskan perjalanan darat dan udara, menurut Kementerian Luar.
+BINTULU, 30 Dis: Mayat seorang individu ditemukan hanyut di sungai berhampiran kawasan Waterfront, di belakang pusat beli-belah The Spring Bintulu, pagi tadi.
 
-Kementerian itu, yang juga dikenali sebagai Wisma Putra, berkata suruhanjaya tinggi berkenaan telah berhubung dengan rakyat Malaysia yang terjejas susulan notis konsular bertarikh 26 Dis mengenai perjalanan ke kawasan pergunungan di India, serta sedang menyelaras dengan pihak berkuasa tempatan, agensi pelancongan dan syarikat penerbangan bagi memudahkan perjalanan seterusnya serta menjaga kebajikan mereka.
+Menurut kenyataan Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 7.50 pagi.
 
-“Rakyat Malaysia yang terkesan akibat gangguan itu dinasihatkan supaya sentiasa berhubung rapat dengan agensi pelancongan dan syarikat penerbangan masing-masing berhubung pengaturan perjalanan alternatif serta penginapan.
+Susulan itu, seramai lapan anggota dari Balai Bomba dan Penyelamat (BBP) Bintulu bersama sebuah jentera digerakkan ke lokasi dan tiba empat minit kemudian.
 
-Agensi pelancongan juga digesa supaya memantau rapi ramalan cuaca dan nasihat perjalanan yang dikeluarkan oleh pihak berkuasa tempatan serta membuat pengaturan luar jangka yang bersesuaian untuk pelanggan mereka,” menurut kementerian itu dalam satu kenyataan media pada Selasa.
+“Berdasarkan maklumat awal yang diterima daripada pengadu, terdapat satu mayat ditemukan hanyut di sungai berkenaan,” menurut kenyataan itu.
 
-Wisma Putra memaklumkan bahawa kesalinghubungan pengangkutan di rantau itu sedang dipulihkan secara berperingkat seiring dengan keadaan cuaca yang semakin baik.
+Pasukan bomba kemudian membantu membawa mayat mangsa ke darat sebelum menyerahkannya kepada pihak polis untuk tindakan lanjut.
 
-Operasi penerbangan di Lapangan Terbang Antarabangsa Srinagar telah disambung semula pada 28 Dis, manakala laluan jalan raya telah dipulihkan sebahagiannya.
+Operasi bantuan berjaya dikawal pada jam 8.11 pagi sebelum ditamatkan sepenuhnya pada jam 8.55 pagi selepas keadaan di lokasi disahkan selamat.
 
-“Perkhidmatan kereta api kekal beroperasi sebagai alternatif bagi meneruskan perjalanan. Namun begitu, risiko runtuhan salji, tanah runtuh, guguran batu dan jalan licin masih wujud, khususnya di kawasan pergunungan,” katanya.
+Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan kini tertakluk kepada siasatan pihak polis.-TVS
 
-Kementerian itu menegaskan semula kepentingan mematuhi segala arahan keselamatan dan nasihat perjalanan yang dikeluarkan oleh pihak berkuasa tempatan.
 
-“Rakyat Malaysia yang merancang untuk melawat kawasan terjejas dinasihatkan supaya menilai dengan teliti keadaan cuaca dan perjalanan semasa serta menangguhkan perjalanan yang tidak penting jika perlu,” katanya.
+---
+### 【叶耀星杯】Tay Motors-X力压群雄 勇夺男子组冠军
 
-Rakyat Malaysia yang memerlukan bantuan konsular boleh menghubungi Suruhanjaya Tinggi Malaysia di New Delhi di talian +911124159300 pada waktu pejabat atau +918595550594 bagi kecemasan di luar waktu pejabat, atau melalui e-mel di mwdelhi@kln.gov.my.
+*2026-12-30 04:30｜Bong Yi Sien*
 
-Mereka juga boleh menghubungi Bahagian Konsular kementerian di talian +60388874000 pada waktu pejabat atau +60388874570 (pegawai bertugas), atau melalui e-mel di bkrm@kln.gov.my atau dutyofficer@kln.gov.my.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.50.54-AM-1.jpeg&q=75"></div>
 
-Ahli keluarga turut boleh menyalurkan butiran rakyat Malaysia yang terjejas termasuk nama, lokasi semasa dan nombor telefon yang boleh dihubungi melalui alamat e-mel berkenaan.
+（古晋30日讯）由七哩篮球协会举办的第五届叶耀星杯篮球赛昨晚圆满落幕，Tay Motors-X在男子公开组赛事中脱颖而出，成功夺得冠军。
 
-Wisma Putra juga berkata pihaknya akan terus memantau dengan rapat perkembangan semasa dan menghulurkan bantuan konsular kepada rakyat Malaysia yang terjejas sekiranya perlu.-TVS
+男子公开组冠军战昨晚在七哩室内篮球场举行，由1212 Sports迎战Tay Motors-X，双方展开精彩对决，吸引大批球迷及支持者到场观赛。最终，Tay Motors-X成功夺冠，1212 Sports获得亚军，陌生人俱乐部及S3 Raiders则分别排名第三及第四。
+
+此外，Tay Motors-X球员黄智隆（9号）凭借出色表现，获选为男子公开组最有价值球员（FMVP）。
+
+其他组别方面，女子公开组由FlyCats x DS’C勇夺冠军，Tay Motors获得亚军，Tay Motor-J及傲阳分别排名第三和第四，黄以芝（12号）获选最有价值球员。
+
+男子18岁以下组冠军由U-STAR夺得，四中（鸿安）获得亚军，圣心勇士及Tay Motors分别取得季军和殿军，黄薇文（10号）荣膺最有价值球员。
+
+男子15岁以下组方面，Tay Motors-Black夺冠，圣心勇士获得亚军，U-STAR排名第三，晋中（傲阳）位居第四，黄耀翔（13号）获选最有价值球员。
+
+女子15岁以下组则由西连篮总称冠，晋中（傲阳）获得亚军，Tapah篮球俱乐部及七哩篮球俱乐部分别排名第三和第四，张以涵（5号）荣膺最有价值球员。
+
+本届赛事共设5个组别，吸引43支球队报名参赛，历时约一个半月，为不同年龄层的球员提供交流及竞技平台。
+
+
+---
+### Trump tidak maklumkan Putin rancangan serang Cuba
+
+*2026-12-29 23:08｜更新：2026-12-29 23:08｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F03%2FAFP__20250212__36XK8UQ__v3__HighRes__ComboUsRussiaUkrainePutinTrump.jpg&q=75"></div>
+
+MOSCOW, 30 Dis: Presiden Amerika Syarikat (AS) Donald Trump tidak memaklumkan kepada Presiden Rusia Vladimir Putin mengenai rancangan Washington untuk menyerang Cuba, kata Kremlin pada Selasa, lapor Anadolu Ajansi (AA).
+
+Bercakap pada sidang media di Moscow, Jurucakap Kremlin Dmitry Peskov berkata tiada perbualan telefon antara kedua-dua pemimpin itu dijadualkan susulan laporan serangan AS berkenaan.
+
+“Trump tidak memaklumkan Putin mengenai serangan ke atas Cuba,” katanya.
+
+Bagaimanapun, Peskov berkata Moscow berhasrat meneruskan dialog dengan Washington, sambil menyifatkan perbincangan sebagai cara terbaik untuk menyelesaikan perselisihan yang paling sukar sekalipun.
+
+“Kami percaya isu paling sukar tetap perlu dibincangkan dan masalah harus diselesaikan melalui dialog. Oleh itu, sudah tentu kami akan terus berkomunikasi dengan rakan sejawat kami di AS,” katanya.
+
+Terdahulu, Rusia mengecam serangan udara AS ke atas Cuba dan menyifatkannya sebagai “penggunaan kekerasan yang menyalahi undang-undang terhadap negara berdaulat.”
+
+Pada Isnin, tentera AS menyerang beberapa kemudahan di Pelabuhan Havana yang didakwa mengeluarkan dron. Susulan serangan itu, Havana memutuskan hubungan diplomatik dengan Washington.
+
+Washington meningkatkan tekanan ke atas Havana sejak setahun lepas, termasuk melalui sekatan bahan api dan perintah eksekutif bertarikh 29 Jan yang mengancam untuk mengenakan tarif terhadap negara yang membekalkan minyak kepada Cuba.
+
+Kekurangan bahan api yang diburukkan lagi oleh sekatan penghantaran minyak oleh AS serta infrastruktur yang semakin uzur telah mencetuskan gangguan bekalan elektrik berulang di seluruh negara dan terputusnya bekalan elektrik harian di Havana tahun ini, sekali gus menjejaskan operasi hospital serta bekalan air.
+
+Peskov turut memaklumkan bahawa bekalan gas Rusia ke Slovakia dibincangkan dalam pertemuan antara Putin dan Perdana Menteri Slovakia Robert Fico pada Isnin.
+
+Beliau menyifatkan dialog antara kedua-dua pemimpin itu sebagai “penting” sambil memuji Fico sebagai “antara segelintir pemimpin Eropah yang percaya masalah dan perselisihan paling sukar perlu diselesaikan melalui dialog.”-TVS
 
 
 ---
@@ -515,27 +501,3 @@ Wisma Putra juga berkata pihaknya akan terus memantau dengan rapat perkembangan 
 据了解，这起案件是印尼警方近期在全国展开打击非法采矿行动中取得的重大成果之一。
 
 警方也在相关执法行动中查扣16.97公斤黄金，以及三种不同货币的现金。
-
-
----
-### 【叶耀星杯】Tay Motors-X力压群雄 勇夺男子组冠军
-
-*2026-12-30 04:30｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.50.54-AM-1.jpeg&q=75"></div>
-
-（古晋30日讯）由七哩篮球协会举办的第五届叶耀星杯篮球赛昨晚圆满落幕，Tay Motors-X在男子公开组赛事中脱颖而出，成功夺得冠军。
-
-男子公开组冠军战昨晚在七哩室内篮球场举行，由1212 Sports迎战Tay Motors-X，双方展开精彩对决，吸引大批球迷及支持者到场观赛。最终，Tay Motors-X成功夺冠，1212 Sports获得亚军，陌生人俱乐部及S3 Raiders则分别排名第三及第四。
-
-此外，Tay Motors-X球员黄智隆（9号）凭借出色表现，获选为男子公开组最有价值球员（FMVP）。
-
-其他组别方面，女子公开组由FlyCats x DS’C勇夺冠军，Tay Motors获得亚军，Tay Motor-J及傲阳分别排名第三和第四，黄以芝（12号）获选最有价值球员。
-
-男子18岁以下组冠军由U-STAR夺得，四中（鸿安）获得亚军，圣心勇士及Tay Motors分别取得季军和殿军，黄薇文（10号）荣膺最有价值球员。
-
-男子15岁以下组方面，Tay Motors-Black夺冠，圣心勇士获得亚军，U-STAR排名第三，晋中（傲阳）位居第四，黄耀翔（13号）获选最有价值球员。
-
-女子15岁以下组则由西连篮总称冠，晋中（傲阳）获得亚军，Tapah篮球俱乐部及七哩篮球俱乐部分别排名第三和第四，张以涵（5号）荣膺最有价值球员。
-
-本届赛事共设5个组别，吸引43支球队报名参赛，历时约一个半月，为不同年龄层的球员提供交流及竞技平台。

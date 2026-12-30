@@ -244,6 +244,26 @@
 
 
 ---
+### 近水坑尾公共行政大樓有巴士急剎1乘客受傷
+
+*2026-12-30 21:29｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe4b6f52c73525d93bea9ad4da93a51c1.jpg&q=75"></div>
+
+(澳門電台消息) 水坑尾公共行政大樓巴士站有巴士急剎，事發在晚上約 8時，消防稱，巴士上 1名 73歲女乘客盆骨挫傷，清醒穩定，送往山頂醫院。治安警正調查事故原因。(蔡宛凌 黃彩嬋)
+
+
+---
+### 氹仔寶龍花園附近有大量水湧出地面 現場有限度通車
+
+*2026-12-30 21:14｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F45cfb19d377044cb8b3ea84b5a486337.jpg&q=75"></div>
+
+(澳門電台消息) 氹仔寶龍花園附近有大量水湧出地面。交通事務局表示，由於緊急維修水管，氹仔孫逸仙博士大馬路往宋玉生博士圓形地方向近大連街，現場實施有限度通車，呼籲駕駛者留意。(蔡宛凌 黃彩嬋)
+
+
+---
 ### 中國“人造太陽”核心測試裝置取新突破
 
 *2026-12-30 20:30｜澳廣視 TDM（澳門廣播電視）*
@@ -1525,35 +1545,3 @@ NBA球星安東尼戴維斯，由華盛頓巫師交易至金州勇士。
 兩廟前地設有廟會市集、懷舊小食及傳統遊戲，並設香囊製作、宋錦風鈴和剪紙等非遺手作坊，以及特設夜間開放參觀，安排祈福袋過爐文化體驗，讓居民及旅客透過互動加深對本澳廟宇文化的瞭解。
 
 文化體育局稱，期望透過活動推廣澳門廟宇文化，讓居民及旅客認識廟宇承載的歷史、民間信俗及文化內涵，鼓勵公眾多加關注本澳廟宇文化的傳承與保育。(蔡宛凌 黃彩嬋)
-
-
----
-### 女子疑吸入一氧化碳暈眩送院
-
-*2026-12-29 19:25｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdfc2d66fbea366edf4d1cf180a4b62f8.jpg&q=75"></div>
-
-(澳門電台消息) 32歲緬甸女子懷疑吸入一氧化碳感到暈眩及四肢乏力，送往山頂醫院治理。
-
-事發於晚上 7時，現場位於黑沙環祐昇大廈，消防接報到場，使用氣體探測器於單位廁所內檢測，錄得一氧化碳讀數為 20ppm。(李美琪 黃彩嬋)
-
-
----
-### 文體局辦2國際培訓項目促文遺保護交流
-
-*2026-12-29 19:20｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F543df8c553f38583f0dd7344ad9aba60.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F30af115419e670bab9488294761af961.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe5ff51a71320b32643b58b3784d2c030.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff90ddf334dc45fc33f8cbec62c802e0d.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa0d39632ccb017a43d586ea33176e626.jpg&q=75"></div>
-
-(澳門電台消息) 文化體育局與聯合國教科文組織亞太地區世界遺產培訓與研究中心主辦 2項國際培訓項目。文體局稱，未來澳門故宮文化遺產保護傳承中心將打造中西建築與文物修復專業交流平台，致力發揮澳門豐富中西建築遺產資源，以及國際文化交流平台優勢，促進文化遺產保護交流。
-
-2項國際培訓項目包括“2026亞太地區古建築保護與修復技術高級人才研修班”及“亞太地區‘世界遺產地管理：從理論到實踐’能力建設”培訓班。培訓項目以線下集中、深度研修的形式，融合理論授課、互動學習、同行交流與實操演練等多元教學模式，協助學員深入研判複雜的遺產修復及管理問題，並將專業理論靈活運用於實際工作場景。有參與的學員認為，課程能深化對世界遺產管理工具應用的理解，未來會將所學知識帶回崗位應用改進。(蔡宛凌 黃彩嬋)

@@ -10,7 +10,7 @@
 
 统一部分析认为，朝鲜将对美政策与金正恩和特朗普的私人关系分开对待，继续为朝美对话的可能性留下空间。关于金正恩强调今年调遣洲际弹道导弹（ICBM）并将于明年新设ICBM部队等内容，统一部认为，此举意在对美炫耀战略核武能力，增加谈判筹码。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123005350004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123005350004200_P4.jpg&q=75"></div>
 
 据朝鲜中央电视台12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝鲜央视（图片仅限韩国国内使用，严禁转载复制）
 

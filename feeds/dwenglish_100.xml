@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-30T11:38:00+00:00</updated>
+  <updated>2026-12-30T13:29:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,39 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/us-strikes-on-cuba-draw-african-criticism/a-80319339?maca=en-rss-en-all-1573-rdf</id>
+    <title>US strikes on Cuba draw African criticism</title>
+    <updated>2026-12-30T13:29:00+00:00</updated>
+    <content type="html"><![CDATA[<p>African governments are calling for de-escalation following US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent.
+</p>]]></content>
+    <link href="https://www.dw.com/en/us-strikes-on-cuba-draw-african-criticism/a-80319339?maca=en-rss-en-all-1573-rdf"/>
+    <summary>African governments are calling for de-escalation following US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent.</summary>
+    <category term="World"/>
+    <published>2026-12-30T13:29:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/pope-leo-urges-us-and-cuba-to-end-conflict-through-dialogue/a-80320657?maca=en-rss-en-all-1573-rdf</id>
+    <title>Pope Leo urges US and Cuba to end conflict through dialogue</title>
+    <updated>2026-12-30T12:58:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The US-born pontiff asked to keep the Cuban people and their struggle in mind after Washington's strike on Havana. The Vatican has a long history of trying to mediate between the US and Cuba.
+</p>]]></content>
+    <link href="https://www.dw.com/en/pope-leo-urges-us-and-cuba-to-end-conflict-through-dialogue/a-80320657?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The US-born pontiff asked to keep the Cuban people and their struggle in mind after Washington's strike on Havana. The Vatican has a long history of trying to mediate between the US and Cuba.</summary>
+    <category term="News"/>
+    <published>2026-12-30T12:58:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/how-pakistani-music-transcends-political-borders/a-80320484?maca=en-rss-en-all-1573-rdf</id>
+    <title>How Pakistani music transcends political borders</title>
+    <updated>2026-12-30T12:51:00+00:00</updated>
+    <content type="html"><![CDATA[<p>India and Pakistan have not played a bilateral cricket series in over a decade, and diplomats barely speak. But Pakistani music continues to find audiences across borders, thanks to streaming platforms.
+</p>]]></content>
+    <link href="https://www.dw.com/en/how-pakistani-music-transcends-political-borders/a-80320484?maca=en-rss-en-all-1573-rdf"/>
+    <summary>India and Pakistan have not played a bilateral cricket series in over a decade, and diplomats barely speak. But Pakistani music continues to find audiences across borders, thanks to streaming platforms.</summary>
+    <category term="World"/>
+    <published>2026-12-30T12:51:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/germany-news-most-expect-far-right-afd-support-to-grow/live-80319715?maca=en-rss-en-all-1573-rdf</id>
     <title>Germany news: Most expect far-right AfD support to grow</title>
@@ -196,39 +229,6 @@
     <summary>Turkish immigrants have enriched Germany’s food culture far beyond the doner kebab. Many Turkish dishes have long been everyday staples. But few people realize just how diverse its cuisine really is.</summary>
     <category term="World"/>
     <published>2026-12-29T17:19:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-all-1573-rdf</id>
-    <title>What did Hasina achieve by trying to enter Bangladesh?</title>
-    <updated>2026-12-29T15:51:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Former Prime Minister Sheikh Hasina's attempt to return to Bangladesh from India has galvanized her supporters. But it is yet to be seen whether it will shake up Bangladeshi politics.
-</p>]]></content>
-    <link href="https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Former Prime Minister Sheikh Hasina's attempt to return to Bangladesh from India has galvanized her supporters. But it is yet to be seen whether it will shake up Bangladeshi politics.</summary>
-    <category term="World"/>
-    <published>2026-12-29T15:51:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/who-decides-which-african-stories-gain-global-visibility/a-80313074?maca=en-rss-en-all-1573-rdf</id>
-    <title>Who decides which African stories gain global visibility?</title>
-    <updated>2026-12-29T15:25:00+00:00</updated>
-    <content type="html"><![CDATA[<p>As African literature reaches international audiences, a question remains: are African writers free to tell their stories on their own terms, or must they adapt them to meet foreign expectations?
-</p>]]></content>
-    <link href="https://www.dw.com/en/who-decides-which-african-stories-gain-global-visibility/a-80313074?maca=en-rss-en-all-1573-rdf"/>
-    <summary>As African literature reaches international audiences, a question remains: are African writers free to tell their stories on their own terms, or must they adapt them to meet foreign expectations?</summary>
-    <category term="World"/>
-    <published>2026-12-29T15:25:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf</id>
-    <title>Spain's King Felipe asks conservative leader Feijoo to form government</title>
-    <updated>2026-12-29T15:07:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Spain's conservative opposition leader, Alberto Nunez Feijoo, is set to become the country's next prime minister after the far-right Vox party pledged its support for him.
-</p>]]></content>
-    <link href="https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Spain's conservative opposition leader, Alberto Nunez Feijoo, is set to become the country's next prime minister after the far-right Vox party pledged its support for him.</summary>
-    <category term="News"/>
-    <published>2026-12-29T15:07:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-all-1573-rdf</id>
