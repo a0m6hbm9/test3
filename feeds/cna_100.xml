@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-31T02:56:00+08:00</updated>
+  <updated>2026-12-31T04:43:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -56,6 +56,62 @@
     <category term="蔡康永"/>
     <category term="出版情報"/>
     <published>2026-12-30T22:59:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612310011.aspx</id>
+    <title>烏克蘭戰俘遭囚逾2年獲釋　鏡頭前向家鄉女友求婚</title>
+    <updated>2026-12-31T04:43:00+08:00</updated>
+    <author>
+      <name>陳正健</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社基輔30日綜合外電報導）烏克蘭士兵祖布里奇克（Valentyn Zubriychuk）在俄羅斯遭到囚禁逾2年後獲釋，返回烏克蘭的第一個念頭，就是向女友求婚。
+</p>
+<p>路透社報導，祖布里奇克現年30歲，是來自烏克蘭首都基輔（Kyiv）以西日托米爾州（Zhytomyr Oblast）的音樂家，2024年12月10日在烏東頓內茨克州（Donetsk Oblast）遭俘虜。
+</p>
+<p>祖布里奇克表示，他在獲釋前幾天，曾夢想回到家鄉，走下巴士親吻土地。他說：「我一直懷抱希望，深信有一天能重返我的祖國烏克蘭。如今，感謝上帝，這一天終於到來。」
+</p>
+<p>當祖布里奇克被問及重返祖國的感受時，他開始唱起國歌，獲釋現場的圍觀民眾歡呼喝采。他心繫仍在家鄉的女友，一刻也等不下去。
+</p>
+<p>他隨即在鏡頭前向女友求婚，說道：「斯妮札娜（Snizhana），我的摯愛、我的寶貝，嫁給我吧。我真心希望我們一切順利，也想和妳建立一個幸福的家庭。」
+</p>
+<p>祖布里奇克指出，現在他最想做的，就是親口再對女友說一次那些話，並盼望心愛的她點頭答應。
+</p>
+<p>他希望能延續15年來累積的音樂經驗，重新展開音樂生涯，即使經歷艱難的俘虜生活，也要繼續創作。
+</p>
+<p>祖布里奇克是今天換俘行動中獲釋的350名烏克蘭士兵之一，另有約350名俄羅斯士兵也獲釋返鄉。（編譯： 陳正健 ）1151231
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612310011.aspx"/>
+    <summary>烏克蘭士兵祖布里奇克（Valentyn Zubriychuk）在俄羅斯遭到囚禁逾2年後獲釋，返回烏克蘭的第一個念頭，就是向女友求婚。</summary>
+    <category term="士兵"/>
+    <category term="基輔"/>
+    <category term="烏克蘭"/>
+    <category term="俄羅斯"/>
+    <category term="俄烏戰爭"/>
+    <published>2026-12-31T04:43:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612310010.aspx</id>
+    <title>美空襲古巴前獲無人機情資　傳為政權內部異議者提供</title>
+    <updated>2026-12-31T04:42:00+08:00</updated>
+    <author>
+      <name>李佩珊</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社華盛頓30日綜合外電報導）美國政府一名高層官員表示，在美軍對古巴發動空襲前，古巴共產政權內部的異議人士曾分享古巴無人機隊的相關情資。
+</p>
+<p>這名官員告訴福斯新聞（Fox News）記者因斯特（Trey Yingst），美方掌握的古巴無人機影像並非透過美國間諜取得，而是由古巴政權內部人士主動提供。
+</p>
+<p>這名官員指出：「在他們的體制內，顯然有人渴望改變，正試圖尋找能觸發變局的事件，迫使老一輩意識到不能再照著過去的老路走下去。」
+</p>
+<p>這名官員同時透露，由於涉及機密問題，還有多張照片與多段影片尚未對外公開。（編譯：）1151231
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612310010.aspx"/>
+    <summary>美國政府一名高層官員表示，在美軍對古巴發動空襲前，古巴共產政權內部的異議人士曾分享古巴無人機隊的相關情資。</summary>
+    <category term="福斯新聞"/>
+    <category term="美國"/>
+    <category term="古巴"/>
+    <published>2026-12-31T04:42:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612310009.aspx</id>
@@ -216,91 +272,6 @@
     <category term="特斯拉"/>
     <category term="太空探索科技公司"/>
     <published>2026-12-31T01:32:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612310004.aspx</id>
-    <title>古巴局勢成契機　美媒：共和黨金主勸進盧比歐問鼎白宮</title>
-    <updated>2026-12-30T17:01:00+00:00</updated>
-    <author>
-      <name>陳正健</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社華盛頓30日綜合外電報導）美國共和黨3名金主告訴財經媒體CNBC，若美方在古巴取得突破性進展，可能有助國務卿盧比歐在2028年的選情，其中2名超級金主私下勸進他角逐總統大位。
-</p>
-<p>美國總統川普（Donald Trump）28日在佛州海湖俱樂部（Mar-a-Lago）為美軍攻擊古巴一事辯護時，盧比歐（Marco Rubio）陪同在側，副總統范斯（JD Vance）則未出席。
-</p>
-<p>盧比歐出生於邁阿密，父母是古巴移民。對他而言，這次介入行動讓他有機會實現長期以來的政治抱負，也就是終結古巴共產政權。共和黨部分最富有的金主則看到另一項潛在回報：一條通往白宮的道路。
-</p>
-<p>3名共和黨金主告訴CNBC，若美方能在古巴取得突破性進展，盧比歐可望獲得一項具代表性的外交政策政績，作為競選訴求。
-</p>
-<p>其中2名超級金主私下敦促盧比歐爭取2028年共和黨總統提名。與此同時，保守派對范斯的政治前途疑慮日益升高。
-</p>
-<p>長期支持盧比歐、與共和黨金主網路關係密切的邁阿密律師菲利佩（Marcell Felipe）表示：「這顯示盧比歐已準備好擔任最高職位。這也讓那些可能早已在尋找范斯替代人選的共和黨金主，更有理由轉而支持其他人選。」
-</p>
-<p>上述2名共和黨超級金主指出，共和黨在期中選舉慘敗後，勸進盧比歐參選的聲勢已逐漸升高。
-</p>
-<p>佛羅里達國際大學（Florida International University）政治學暨國際關係教授伽馬拉（Eduardo Gamarra）表示，若能在古巴取得成功，也可能重新凝聚川普在佛州南部的古巴裔美國人支持者，川普強硬的移民政策，以及古巴政局始終未見改變，是令這群支持者感到失望的原因。
-</p>
-<p>但這項豪賭有利有弊。若美國在古巴和委內瑞拉失利，盧比歐的外交政策資歷可能反而成為政治包袱，也會讓范斯長期以來對海外軍事介入的懷疑態度更具說服力。
-</p>
-<p>話雖如此，這些金主眼前還有一個更直接的阻礙，那就是盧比歐本人。盧比歐2025年12月接受「浮華世界」（Vanity Fair）訪問時曾表示，若范斯投入選戰，他會支持范斯。
-</p>
-<p>彭博（Bloomberg News）本月稍早報導，盧比歐傾向不與范斯競爭，部分原因是共和黨可能難以在2028年選舉中勝出。（編譯： 陳正健 ）1151231
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612310004.aspx"/>
-    <summary>美國共和黨3名金主告訴財經媒體CNBC，若美方在古巴取得突破性進展，可能有助國務卿盧比歐在2028年的選情，其中2名超級金主私下勸進他角逐總統大位。</summary>
-    <category term="范斯"/>
-    <category term="總統大選"/>
-    <category term="盧比歐"/>
-    <category term="美國"/>
-    <category term="委內瑞拉"/>
-    <category term="共和黨"/>
-    <category term="古巴"/>
-    <category term="彭博"/>
-    <category term="海湖俱樂部"/>
-    <category term="川普"/>
-    <published>2026-12-31T01:01:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612310003.aspx</id>
-    <title>川普稱普丁希望結束戰爭　俄烏互控發動新一波攻擊</title>
-    <updated>2026-12-30T16:22:00+00:00</updated>
-    <author>
-      <name>楊昭彥</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社佛州西棕櫚灘30日綜合外電報導）美國總統川普今天表示，他相信俄羅斯總統普丁希望結束烏克蘭戰爭。值此之際，烏克蘭首都基輔一棟辦公大樓發生爆炸，俄烏雙方也互控對方發動新一波致命攻擊。
-</p>
-<p>法新社報導，川普（Donald Trump）在自家社群平台「真實社群」（Truth Social）發文表示：「我有強烈的感覺，普丁（Vladimir Putin）總統希望結束戰爭，看見和平！」
-</p>
-<p>自俄羅斯2022年2月全面入侵烏克蘭以來，兩國持續交戰，這是歐洲自第2次世界大戰以來最血腥的衝突。
-</p>
-<p>川普也在貼文中宣揚俄烏雙方交換戰俘的成果。
-</p>
-<p>俄羅斯國防部表示，俄烏今天各自換回350名戰俘。而根據美方說法，這是總計交換3404名作戰人員計畫的一部分。
-</p>
-<p>自衝突爆發以來，烏克蘭與俄羅斯已交換數以千計的戰俘，也交還陣亡人員遺體，這是雙方少數仍有合作的領域之一。
-</p>
-<p>烏克蘭談判代表阿拉哈米亞（David Arakhamia）表示，烏俄今天同意將於明年1月7日前後再進行一輪換俘，雙方各將換回500人，屆時各自獲釋的總人數將達2200人。
-</p>
-<p>不過，在預定於格林威治標準時間30日21時1分生效、為期48小時的停火開始前，烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）表示，俄羅斯夜間朝烏克蘭關鍵基礎設施發射逾50枚飛彈，並出動約350架無人機進行攻擊。
-</p>
-<p>這次停火是美國居間斡旋的耶誕節與新年停火安排之一。
-</p>
-<p>基輔市長克里契科（Vitali Klitschko）在通訊軟體Telegram上表示：「斯威亞托希斯基區（Sviatoshynsky）一棟辦公大樓發生爆炸及火災。根據初步資訊，有人受困瓦礫堆下。」
-</p>
-<p>俄羅斯庫斯克州（Kursk）的州長今天則表示，烏克蘭對當地發動攻擊，造成10人死亡、27人受傷。（編譯： 楊昭彥 ）1151231
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612310003.aspx"/>
-    <summary>美國總統川普今天表示，他相信俄羅斯總統普丁希望結束烏克蘭戰爭。值此之際，烏克蘭首都基輔一棟辦公大樓發生爆炸，俄烏雙方也互控對方發動新一波致命攻擊。</summary>
-    <category term="普丁"/>
-    <category term="庫斯克"/>
-    <category term="澤倫斯基"/>
-    <category term="基輔"/>
-    <category term="烏克蘭戰爭"/>
-    <category term="俄羅斯"/>
-    <category term="川普"/>
-    <published>2026-12-31T00:22:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612300315.aspx</id>
@@ -660,6 +631,91 @@
     <published>2026-12-30T22:29:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612310004.aspx</id>
+    <title>古巴局勢成契機　美媒：共和黨金主勸進盧比歐問鼎白宮</title>
+    <updated>2026-12-30T17:01:00+00:00</updated>
+    <author>
+      <name>陳正健</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社華盛頓30日綜合外電報導）美國共和黨3名金主告訴財經媒體CNBC，若美方在古巴取得突破性進展，可能有助國務卿盧比歐在2028年的選情，其中2名超級金主私下勸進他角逐總統大位。
+</p>
+<p>美國總統川普（Donald Trump）28日在佛州海湖俱樂部（Mar-a-Lago）為美軍攻擊古巴一事辯護時，盧比歐（Marco Rubio）陪同在側，副總統范斯（JD Vance）則未出席。
+</p>
+<p>盧比歐出生於邁阿密，父母是古巴移民。對他而言，這次介入行動讓他有機會實現長期以來的政治抱負，也就是終結古巴共產政權。共和黨部分最富有的金主則看到另一項潛在回報：一條通往白宮的道路。
+</p>
+<p>3名共和黨金主告訴CNBC，若美方能在古巴取得突破性進展，盧比歐可望獲得一項具代表性的外交政策政績，作為競選訴求。
+</p>
+<p>其中2名超級金主私下敦促盧比歐爭取2028年共和黨總統提名。與此同時，保守派對范斯的政治前途疑慮日益升高。
+</p>
+<p>長期支持盧比歐、與共和黨金主網路關係密切的邁阿密律師菲利佩（Marcell Felipe）表示：「這顯示盧比歐已準備好擔任最高職位。這也讓那些可能早已在尋找范斯替代人選的共和黨金主，更有理由轉而支持其他人選。」
+</p>
+<p>上述2名共和黨超級金主指出，共和黨在期中選舉慘敗後，勸進盧比歐參選的聲勢已逐漸升高。
+</p>
+<p>佛羅里達國際大學（Florida International University）政治學暨國際關係教授伽馬拉（Eduardo Gamarra）表示，若能在古巴取得成功，也可能重新凝聚川普在佛州南部的古巴裔美國人支持者，川普強硬的移民政策，以及古巴政局始終未見改變，是令這群支持者感到失望的原因。
+</p>
+<p>但這項豪賭有利有弊。若美國在古巴和委內瑞拉失利，盧比歐的外交政策資歷可能反而成為政治包袱，也會讓范斯長期以來對海外軍事介入的懷疑態度更具說服力。
+</p>
+<p>話雖如此，這些金主眼前還有一個更直接的阻礙，那就是盧比歐本人。盧比歐2025年12月接受「浮華世界」（Vanity Fair）訪問時曾表示，若范斯投入選戰，他會支持范斯。
+</p>
+<p>彭博（Bloomberg News）本月稍早報導，盧比歐傾向不與范斯競爭，部分原因是共和黨可能難以在2028年選舉中勝出。（編譯： 陳正健 ）1151231
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612310004.aspx"/>
+    <summary>美國共和黨3名金主告訴財經媒體CNBC，若美方在古巴取得突破性進展，可能有助國務卿盧比歐在2028年的選情，其中2名超級金主私下勸進他角逐總統大位。</summary>
+    <category term="范斯"/>
+    <category term="總統大選"/>
+    <category term="盧比歐"/>
+    <category term="美國"/>
+    <category term="委內瑞拉"/>
+    <category term="共和黨"/>
+    <category term="古巴"/>
+    <category term="彭博"/>
+    <category term="海湖俱樂部"/>
+    <category term="川普"/>
+    <published>2026-12-31T01:01:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612310003.aspx</id>
+    <title>川普稱普丁希望結束戰爭　俄烏互控發動新一波攻擊</title>
+    <updated>2026-12-30T16:22:00+00:00</updated>
+    <author>
+      <name>楊昭彥</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社佛州西棕櫚灘30日綜合外電報導）美國總統川普今天表示，他相信俄羅斯總統普丁希望結束烏克蘭戰爭。值此之際，烏克蘭首都基輔一棟辦公大樓發生爆炸，俄烏雙方也互控對方發動新一波致命攻擊。
+</p>
+<p>法新社報導，川普（Donald Trump）在自家社群平台「真實社群」（Truth Social）發文表示：「我有強烈的感覺，普丁（Vladimir Putin）總統希望結束戰爭，看見和平！」
+</p>
+<p>自俄羅斯2022年2月全面入侵烏克蘭以來，兩國持續交戰，這是歐洲自第2次世界大戰以來最血腥的衝突。
+</p>
+<p>川普也在貼文中宣揚俄烏雙方交換戰俘的成果。
+</p>
+<p>俄羅斯國防部表示，俄烏今天各自換回350名戰俘。而根據美方說法，這是總計交換3404名作戰人員計畫的一部分。
+</p>
+<p>自衝突爆發以來，烏克蘭與俄羅斯已交換數以千計的戰俘，也交還陣亡人員遺體，這是雙方少數仍有合作的領域之一。
+</p>
+<p>烏克蘭談判代表阿拉哈米亞（David Arakhamia）表示，烏俄今天同意將於明年1月7日前後再進行一輪換俘，雙方各將換回500人，屆時各自獲釋的總人數將達2200人。
+</p>
+<p>不過，在預定於格林威治標準時間30日21時1分生效、為期48小時的停火開始前，烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）表示，俄羅斯夜間朝烏克蘭關鍵基礎設施發射逾50枚飛彈，並出動約350架無人機進行攻擊。
+</p>
+<p>這次停火是美國居間斡旋的耶誕節與新年停火安排之一。
+</p>
+<p>基輔市長克里契科（Vitali Klitschko）在通訊軟體Telegram上表示：「斯威亞托希斯基區（Sviatoshynsky）一棟辦公大樓發生爆炸及火災。根據初步資訊，有人受困瓦礫堆下。」
+</p>
+<p>俄羅斯庫斯克州（Kursk）的州長今天則表示，烏克蘭對當地發動攻擊，造成10人死亡、27人受傷。（編譯： 楊昭彥 ）1151231
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612310003.aspx"/>
+    <summary>美國總統川普今天表示，他相信俄羅斯總統普丁希望結束烏克蘭戰爭。值此之際，烏克蘭首都基輔一棟辦公大樓發生爆炸，俄烏雙方也互控對方發動新一波致命攻擊。</summary>
+    <category term="普丁"/>
+    <category term="庫斯克"/>
+    <category term="澤倫斯基"/>
+    <category term="基輔"/>
+    <category term="烏克蘭戰爭"/>
+    <category term="俄羅斯"/>
+    <category term="川普"/>
+    <published>2026-12-31T00:22:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aopl/202612300324.aspx</id>
     <title>黃樂搭上黃仁勳拓展AI晶片輸中管道　紐時披露2年半交易內幕</title>
     <updated>2026-12-30T15:06:00+00:00</updated>
@@ -780,66 +836,6 @@
     <category term="紐約時報"/>
     <category term="阿里巴巴"/>
     <published>2026-12-30T23:06:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612300321.aspx</id>
-    <title>開雲執行長據報嘲諷客戶　稱花大錢買精品「有毛病」</title>
-    <updated>2026-12-30T14:50:00+00:00</updated>
-    <author>
-      <name>陳彥鈞</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社巴黎30日綜合外電報導）法國精品業者開雲集團（Kering）執行長德梅奧（Luca de Meo）據報近日曾說，花大錢的頂級客戶「肯定有些什麼毛病」，這番言論曝光後，集團股價今天重跌。
-</p>
-<p>英國「金融時報」（Financial Times）昨天引述與會員工的說法報導，德梅奧最近在義大利一場開雲集團旗下品牌古馳（Gucci）公司會議發表前述言論，部分員工還錄下談話。
-</p>
-<p>該報導寫道，德梅奧表示：「這些極重要客戶都是瘋子，他們每年能花費2萬、3萬、5萬，甚至10萬歐元，我意思是，你肯定有些什麼毛病才會做出這種事。」
-</p>
-<p>他還提及：「但我們非常喜歡他們，而且我們把他們當乳牛一樣擠奶。」
-</p>
-<p>在巴黎股市早盤交易，開雲集團股價一度下挫大約3%，報145.46歐元。
-</p>
-<p>開雲集團股價從今年初迄今已經下跌超過50%，目前來到2016年以來最低價。（編譯： 陳彥鈞 ）1151230
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612300321.aspx"/>
-    <summary>法國精品業者開雲集團（Kering）執行長德梅奧（Luca de Meo）據報近日曾說，花大錢的頂級客戶「肯定有些什麼毛病」，這番言論曝光後，集團股價今天重跌。</summary>
-    <category term="古馳"/>
-    <category term="開雲集團"/>
-    <category term="金融時報"/>
-    <published>2026-12-30T22:50:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612300316.aspx</id>
-    <title>馬航2027年行動電源新規定　每人限帶2個禁機上使用</title>
-    <updated>2026-12-30T14:22:00+00:00</updated>
-    <author>
-      <name>黃自強</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社記者 黃自強 吉隆坡30日專電）馬來西亞航空今天在臉書（Facebook）公告，明年1月1日起，每名旅客最多可攜帶2個行動電源登機，且僅能放置於隨身行李中，全程禁止使用；容量超過100瓦時（Wh）的行動電源則嚴禁攜帶登機。
-</p>
-<p>根據馬航公告，新版行動電源攜帶、存放及使用規定自2027年元月實施，目的在保障乘客及機組人員安全。
-</p>
-<p>馬航表示，每名旅客最多僅能攜帶2個行動電源登機，旅客有責任在登機前，確保超出規定數量的行動電源獲得安全妥善處置。
-</p>
-<p>另外，容量不超過100瓦時的行動電源，無須事先取得航空公司批准即可攜帶登機，但超過100瓦時的行動電源，嚴禁攜帶登機。
-</p>
-<p>在行李規定方面，馬航指出，行動電源僅能放置於隨身行李中攜帶登機，嚴禁放入託運行李。
-</p>
-<p>公告並規定，飛行全程中，行動電源必須放置於容易取用的位置。經濟艙旅客須放在前方座位下方的隨身行李內，商務艙等高階艙等旅客則須放在座位的指定收納空間內，並嚴禁置於機艙座位上方的行李置物櫃內。
-</p>
-<p>另外，馬航基於安全考量，飛行全程嚴禁使用行動電源為個人電子設備充電，也嚴禁透過座位上的電源插座或USB連接埠為行動電源充電。
-</p>
-<p>對於馬航即將於明年施行的新規定，有網友在臉書留言說，出國攜帶行動電源需要經過太多安檢程序，非常麻煩，因此早已完全不帶行動電源。
-</p>
-<p>另有網友指出，馬航乾脆全面禁止攜帶行動電源，否則機組員將忙於監控，無暇充分照顧乘客的舒適度。（編輯：陳慧萍）1151230
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612300316.aspx"/>
-    <summary>馬來西亞航空今天在臉書（Facebook）公告，明年1月1日起，每名旅客最多可攜帶2個行動電源登機，且僅能放置於隨身行李中，全程禁止使用；容量超過100瓦時（Wh）的行動電源則嚴禁攜帶登機。</summary>
-    <category term="臉書"/>
-    <category term="行動電源"/>
-    <category term="馬來西亞航空"/>
-    <published>2026-12-30T22:22:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612300302.aspx</id>
@@ -3111,11 +3107,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612290242.aspx</id>
     <title>2027灣聲樂團新年音樂會 土地記憶樂章向鄧雨賢致敬</title>
-    <updated>2026-12-30T19:20:10.461491+00:00</updated>
+    <updated>2026-12-30T21:17:27.003309+00:00</updated>
     <author>
       <name>趙靜瑜</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261229/1350x900_wmky_0_C20261229000134.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261229%2F1350x900_wmky_0_C20261229000134.jpg&q=75"/>
 </p>
 <p align="center"><em>灣聲樂團2027「臺灣的聲音 新年音樂會」將於元旦當天下午在台北國家音樂廳登場，29日舉辦宣傳記者會，本次音樂會以「土地記憶的樂章」向台灣民謠之父鄧雨賢致敬為主題，展現台灣音樂多元樣貌，盼透過音樂會及轉播為新年帶來希望與祝福。中央社記者王騰毅攝 115年12月29日</em>
 </p>
@@ -3259,11 +3255,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aspt/202612300211.aspx</id>
     <title>詹姆斯42歲生日前刷新最老大三元紀錄　率76人宰國王</title>
-    <updated>2026-12-30T18:56:02.259749+00:00</updated>
+    <updated>2026-12-30T21:17:27.003309+00:00</updated>
     <author>
       <name>陳彥鈞</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261230/1024x682_wmkn_638244451757_0.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261230%2F1024x682_wmkn_638244451757_0.jpg&q=75"/>
 </p>
 <p align="center"><em>美國職籃NBA費城76人29日於客場迎戰沙加緬度國王，陣中老將詹姆斯（白衣）繳出16分、10籃板、11助攻的大三元表現。（美聯社）</em>
 </p>
@@ -3316,11 +3312,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aspt/202612300202.aspx</id>
     <title>「接棒未來」公益計畫關注基層棒球 林智勝指導金潭國小球員</title>
-    <updated>2026-12-30T18:56:02.259749+00:00</updated>
+    <updated>2026-12-30T21:17:27.003309+00:00</updated>
     <author>
       <name>蘇志畬</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261230/1200x900_wmkn_0_C20261230000161.jpg?w=800&ssl=1&quality=65"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261230%2F1200x900_wmkn_0_C20261230000161.jpg&q=75"/>
 </p>
 <p align="center"><em>由頂新和德文教基金會推動的「接棒未來」公益計畫，近日邀請中華職棒味全龍隊教練林智勝（31號球衣）、投手郭郁政（17號球衣）造訪高雄市金潭國小棒球隊，指導小球員。（頂新和德文教基金會提供）中央社記者蘇志畬傳真 115年12月30日</em>
 </p>
@@ -3347,11 +3343,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aspt/202612300190.aspx</id>
     <title>陳偉殷參戰西武台日傳奇OB賽　碰上前隊友和田一浩</title>
-    <updated>2026-12-30T18:56:02.259749+00:00</updated>
+    <updated>2026-12-30T21:17:27.003309+00:00</updated>
     <author>
       <name>蘇志畬</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261230/808x1200_wmkn_0_C20261230000091.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261230%2F808x1200_wmkn_0_C20261230000091.jpg&q=75"/>
 </p>
 <p align="center"><em>2027年2月將在台北大巨蛋登場，30日公布台日傳奇OB賽第4波參賽名單，左投陳偉殷（圖）加入台灣OB隊。（聯合數位文創提供）中央社記者蘇志畬傳真 115年12月30日</em>
 </p>

@@ -1784,7 +1784,7 @@ Suite 231 Level 3, Building 2, 7-11 The Avenue, Hurstville
 
 2026年天恩繽紛同樂日邀請雪梨華人一同品嚐美食、享受音樂、參與精彩活動，並結識更多新朋友。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/a5/d4/80d32cdc43cb99fd438bee381ee3/image001.jpg?w=800&ssl=1&quality=30"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fa5%2Fd4%2F80d32cdc43cb99fd438bee381ee3%2Fimage001.jpg&q=35"></div>
 
 Published 1 September 2026 12:36 pm
 
@@ -1792,7 +1792,7 @@ Published 1 September 2026 12:36 pm
 
 🍢 美食雲集 ｜特色小吃攤位齊聚一堂，各式美味讓您大飽口福！ 🎈 兒童活動 ｜有趣的兒童活動，讓小朋友盡情放電，大人也能輕鬆投入歡樂時光。 🎶 音樂表演 ｜精彩音樂演出輪番登場，在輕鬆愉快的氛圍中與大家同樂。 🚐 神秘車輛限時打卡 ｜神秘車輛登場，記得帶上手機，限時打卡。 🤝 社區服務攤位 ｜了解各類社區資源及實用資訊，包括：新州消防廳、華人服務社、康恩關懷中心、NDIS服務。 ☕ 新朋友專享免費咖啡 ｜首次到訪天恩華人長老會的朋友，可免費獲贈香濃咖啡一杯！
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/a5/d4/80d32cdc43cb99fd438bee381ee3/image001.jpg?w=800&ssl=1&quality=30"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fa5%2Fd4%2F80d32cdc43cb99fd438bee381ee3%2Fimage001.jpg&q=40"></div>
 
 📅 日期： 2026年9月5日（星期六） ⏰時間 ：上午10點半至下午2點半 📍 地點： 天恩華人長老會 GracePoint Chinese Presbyterian Church 🏠 地址： 36–40 James Street, Lidcombe, NSW 🚆 交通： 從 Lidcombe 火車站（Railway Street 出口）步行約 10 分鐘即可到達
 

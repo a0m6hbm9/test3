@@ -1,3 +1,33 @@
+### Beware lethal danger of Tasmanian poppy, new campaign warns
+
+*2026-12-30 21:09*
+
+People are being warned that the "human body cannot process the chemicals in the Tasmanian poppy", as part of a joint government and industry safety campaign.
+
+標籤：Drug Education、Poisoning
+
+
+---
+### Remote communities still under severe cost-of-living stress despite subsidies
+
+*2026-12-30 21:07｜Jane Bardon*
+
+A federal government grocery subsidy scheme has made some items more affordable in remote NT communities, but residents struggling to afford food say it needs to include more items and greater discounts.
+
+標籤：Cost of Living、Indigenous Australians、Rural and Remote Communities
+
+
+---
+### After 178 years, oldest lighthouse on Australian mainland gets restoration
+
+*2026-12-30 21:04｜Jonathon Kendall*
+
+Workers find time capsules inside the wall panels of the Cape Otway lighthouse, placed there during past renovations in 1889 and 1939.
+
+標籤：History、Oceans、Human Interest、Marine Incidents、Travel and Tourism
+
+
+---
 ### More than 300 people die on Queensland roads for the third year in a row
 
 *2026-12-30 20:46*
@@ -142,7 +172,7 @@ Aboriginal elders onboard the Tribal Warrior fleet perform a traditional smoking
 
 *2026-12-30 18:43｜Rhiannon Stevens*
 
-The photographs that captured Australia in 2026, by the ABC’s visual journalists.
+From bushfires to mourning the Bondi terror attack, the ABC's visual journalists capture 2026 in pictures.
 
 標籤：Photography、Media、Information and Communication
 
@@ -174,7 +204,7 @@ Cuban President Miguel Díaz-Canel delivers a defiant message following US strik
 
 A close friend who spent Christmas Day with the beloved Hawthorn footballer says Jarman Impey loved the thrill of fast cars and boats but was not reckless.
 
-標籤：AFL
+標籤：AFL、Accidents and Emergency Incidents
 
 
 ---
@@ -215,33 +245,3 @@ Many Australians could be ringing in the new year in the rain, with a cold front
 Child sexual abuse survivors have been left "appalled" after a religious group was tapped to run an anonymous service for those concerned about their own sexual thoughts about children.
 
 標籤：Child Abuse、Child Sexual Abuse
-
-
----
-### Is change on the way for our change? Not just yet, the Royal Australian Mint says
-
-*2026-12-30 18:00｜Jack McKay*
-
-The Royal Australian Mint makes its biggest profit from coin-making in almost 10 years, even as the production costs of some low-value coins begin to exceed their face value.
-
-標籤：Currency、Federal Government
-
-
----
-### Flydubai co-pilot to stand trial over alleged plot to attack Israel
-
-*2026-12-30 17:46*
-
-The UAE's attorney general says the co-pilot will face charges of hijacking an aircraft, attempted murder and promoting terrorism.
-
-標籤：Courts、Terrorism、Air Incidents、World Politics
-
-
----
-### Snapchat reaches $541m settlement over teen addiction claims
-
-*2026-12-30 16:18*
-
-Thirty-eight US states accuse the social media platform's parent company of designing the app to be addictive to young people and misleading the public about its safety.
-
-標籤：Social Media、Internet

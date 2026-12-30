@@ -1,3 +1,19 @@
+### Second 48-hour ceasefire between Ukraine and Russia takes effect
+
+*2026-12-30 21:03*
+
+The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
+
+
+---
+### Watch: Ukrainians hope for respite as two-day ceasefire begins
+
+*2026-12-30 18:33*
+
+Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.
+
+
+---
 ### Cuba 'will not kneel before the empire', President Díaz-Canel says
 
 *2026-12-30 16:12*
@@ -11,22 +27,6 @@ The Cuban president strikes a defiant note two days after the US military launch
 *2026-12-30 18:49*
 
 The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.
-
-
----
-### Russia and Ukraine carry out deadly strikes ahead of new year ceasefire
-
-*2026-12-30 17:46*
-
-The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.
-
-
----
-### Watch: Ukrainians hope for respite as two-day ceasefire due to begin
-
-*2026-12-30 18:33*
-
-Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.
 
 
 ---

@@ -1,3 +1,73 @@
+### 巴勒斯坦留學申請，法院指移民部不合理拖延，命令30天內必須決定
+
+*2026-12-30 21:10*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
+
+阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）因移民申請被拖延兩年，最終由聯邦法院迫使加拿大移民部作出裁決，現計劃從被占領的約旦河西岸遷往加拿大。 照片：(Submitted by Momin Abdelhafaz)
+
+阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）因移民申請被拖延兩年，最終由聯邦法院迫使加拿大移民部作出裁決，現計劃從被占領的約旦河西岸遷往加拿大。
+
+照片：(Submitted by Momin Abdelhafaz)
+
+申請到安大略省滑鐵盧大學攻讀博士學位的巴勒斯坦留學生，在久候兩年后，最近成功向法庭取得命令，逼使加拿大移民部盡快作出裁決。
+
+阿卜杜勒哈菲茲（Momin Abdalhafez）預計將于一月與妻子哈提卜（Ghaydaa Khateeb）從被占領的約旦河西岸的拉姆安拉（Ramallah），遷往安大略省西部以修讀滑鐵盧大學的計算機科學博士學位。
+
+他說： 我們需要把一切準備好，但我們對這個機會感到非常興奮。在加拿大以及滑鐵盧的科學界生活，對我們來說將會非常棒。
+
+夫婦兩人的申請早在2024年12月遞交，但因安全審查而被拖延，他為此已多次推遲入學。
+
+聯邦法院法官吳瑤瑤（Avvy Yao-Yao Go）在12月4日的裁決書中寫道： 我認定申請人已完成了處理其申請所需的一切程序，而（移民）部長卻因仍不透明的原因擱置了他們的檔案。
+
+法官還斥責該部門在處理來自約旦河西岸的申請時間問題上缺乏透明度： 在我面前沒有任何證據表明為何會如此。移民部律師稱，加拿大移民、難民及公民部（IRCC） 無法提供處理時間，是因為該地區沖突不斷演變，這純粹是在猜測。
+
+除了聲稱安全審查仍未完成這籠統陳述外，答辯方沒有向法院提供任何證據。
+
+阿卜杜勒哈菲茲說，等候令他們活在不確定中，無法做出長期的學術或職業決定。他表示，和妻子最初于2025年1月從約旦河西岸前往約旦安曼提交生物識別信息（如照片和指紋），以進行安全審查。隨后IRCC啟動了背景調查，但從未就延誤給出任何解釋。
+
+夫婦因此與其他巴勒斯坦學生一同在2025年10月提出法律訴訟。
+
+法官指，盡管移民部與阿卜杜勒哈菲茲夫婦有聯絡，但未能就延誤提供充分解釋。
+
+她寫道： 處理他們申請的延誤，使他們面臨不斷增加的暴力風險，同時也破壞了他們最初尋求來到加拿大的根本目的。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpalestinians-damaged-neighbourhoud-israel-87594.png&q=75"></div><p align="center"><em>男子正在查看遭燒毀的受損車輛。</em></p>
+
+11月22日，在以色列占領的約旦河西岸拉姆安拉附近的卡夫馬利克（Kafr Malik），巴勒斯坦男子正在查看他們指是遭以色列定居者縱火燒毀的受損車輛。 照片：(Mohamad Torokman/Reuters)
+
+11月22日，在以色列占領的約旦河西岸拉姆安拉附近的卡夫馬利克（Kafr Malik），巴勒斯坦男子正在查看他們指是遭以色列定居者縱火燒毀的受損車輛。
+
+照片：(Mohamad Torokman/Reuters)
+
+她下令IRCC在12月4日后的30天內作出決定。IRCC已于12月16日前向阿卜杜勒哈菲茲發放了學生簽證，并向其妻子發放了工作許可。
+
+加拿大非營利組織 處于危險中的巴勒斯坦學生與學者 （Palestinian Students and Scholars at Risk, PSSAR）一直協助阿卜杜勒哈菲茲和其他巴勒斯坦學生到加拿大留學。
+
+PSSAR估計，約有130名已被加拿大大學錄取的學生，仍在等待聯邦政府的決定。其中少數人已提出類似的法律訴訟。
+
+目前在埃及開羅等待決定的加沙巴勒斯坦人阿拉（Alaa）上周向加拿大廣播公司新聞部（CBC News）表示： 我每天都在失去靈魂，失去了抱負。
+
+出于對安全的擔憂，CBC News 沒有使用他的全名，但已查閱其文件副本，顯示他向加拿大提交的移民申請，以及蒙特利爾一所大學博士項目的錄取通知書。
+
+阿拉說： 我獨自在開羅，沒有家人，沒有工作，沒有目標。 他的妻子和四個孩子仍留在加沙。
+
+CBC News 早于2025年7月已采訪過阿拉，此后他已推遲入學。
+
+阿拉預計聯邦法院將在二月審理他的案件，但他的律師米圖瓦尼（Naseem Mithoowani）希望IRCC能迅速采取行動。
+
+她說： 法院已經表明，申請延誤必須要有理由。 她指出，在阿卜杜勒哈菲茲的案件中，政府無法提供任何理由來解釋為什么這份本應只需幾周時間處理的學習許可申請，卻拖了兩年多。
+
+米圖瓦尼表示，注意到政府不為延誤提供理由情況普遍，她希望隨著聯邦法院的裁決，情況能夠結束。
+
+她說： 在所有尋求到加拿大的群體中，我從未見過像巴勒斯坦人那樣遭遇如此程度的延誤和對安全的高度關注。 她坦言，除了 定性針對 （profiling）外，她想不到還有甚么原因。
+
+移民部拒絕回答本報道提出的具體問題，僅發聲明表示 致力于維護加拿大移民制度的完整性，并保護申請人的安全、保障和隱私。
+
+該部門表示，無法回答任何有關正在法院審理事項的詢問，并指一旦聯邦法院作出任何裁決并公開發布，部門將進行審查，并 依法采取一切必要行動 。
+
+
+---
 ### 網絡攻擊癱瘓預約系統，加拿大血液服務局緊急呼吁民眾獻血
 
 *2026-12-30 16:09*
@@ -416,66 +486,6 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 
 
 ---
-### Boxing Day 減價促銷仍是中小企的王牌
-
-*2026-12-28 15:53*
-
-自從網上購物及不同的促銷活動、如 Cyber Monday 及 Black Friday 出現后，節禮日/拆禮物日（Boxing Day）爭相購物的人群已大減。不過，不少中小企仍然愿意努力經營節禮日。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjosee-primeau-viviane-leblanc-employees-spin-it.jpg&q=75"></div><p align="center"><em>蒙克頓的 Spin-It Records & Video 唱片店。</em></p>
-
-蒙克頓的 Spin-It Records & Video 唱片店，在圣誕后的周末仍來"涌進店"的客人。 照片：Radio-Canada / Emilie David
-
-蒙克頓的 Spin-It Records & Video 唱片店，在圣誕后的周末仍來"涌進店"的客人。
-
-照片：Radio-Canada / Emilie David
-
-在新不倫瑞克省蒙克頓（Moncton）的 Spin-It Records & Video 唱片店，12月26日和27日是一年中最繁忙的日子。店甫開門，就涌進很多客人。
-
-店員普里莫（Josée Primeau）說： 昨天我們一開門，一下子涌進了很多人，非常多。
-
-店員勒布朗（Viviane LeBlanc）說： 我們剛進來安頓好，一大群人就直接奔著收銀臺來了。
-
-店子周末的生意，甚至比圣誕節前幾天還要好。
-
-在北美，12月26日圣誕后的節禮日/拆禮物日（Boxing Day），一度是令商店外大排長龍的黃金零售機會。但自從網上購物及不同的促銷活動、如網絡星期一 （Cyber Monday）及黑色星期五（Black Friday）出現后，爭相購物的人群已大減。
-
-不過，不少中小企仍然愿意努力經營節禮日。
-
-新不倫瑞克省的消費者于12月27日紛紛涌向商場，迎接圣誕節后的大促銷。盡管該省規定連鎖商店在12月26日不得開門營業，但部分中小企業已在圣誕節次日，率先營業促銷。
-
-加拿大獨立企業聯合會（Fédération canadienne de l’entreprise indépendante, FCEI）大西洋區副總裁戈捷（Louis-Philippe Gauthier）說，12月對許多企業而言至關重要，圣誕假期是營收的好機會，而且可以緩解年初的銷售淡季壓力。
-
-對部分消費者而言，在小型商店購物，價格和所提供的商品均有優勢。
-
-蒙克頓的 Spin-It Records & Video 唱片店的顧客拉巴里（Andry Rabary）解釋說： 我本來就想好了要在這里買東西，后來發現商場里的價格貴得多，所以決定來這里。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fandry-rabary-client-spin-it-moncton.jpg&q=75"></div>
-
-唱片店的顧客拉巴里（Andry Rabary）。 照片：Radio-Canada / Emilie David
-
-唱片店的顧客拉巴里（Andry Rabary）。
-
-對許多老顧客來說，節禮日去哪里購物早就心中有數。
-
-另一名常客麥格勞（Nico McGraw）表示： 我們一年到晚都來這里，他們特意舉辦節禮日促銷，這讓我們對這家店更加感激。
-
-蒙克頓市中心的奶酪店 Maison des Saveurs同樣視圣誕節為一年中最重要的時期。店主勒珀蒂（Stéphane Lepetit）表示，節后促銷讓奶酪店能夠吸引多樣化的客群。
-
-勒珀蒂解釋道： 我們有常客……也有通過社交媒體和口碑發現我們的新客人。因此，我們不僅更新了客戶群，也結識了更多新朋友。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fstephane-lepetit-maison-saveurs.jpg&q=75"></div><p align="center"><em>蒙克頓市奶酪店 Maison des Saveurs店主勒珀蒂（Stéphane Lepetit）。</em></p>
-
-蒙克頓市奶酪店 Maison des Saveurs店主勒珀蒂（Stéphane Lepetit）說，圣誕節是一年中最重要的時期。 照片：Radio-Canada / Emilie David
-
-蒙克頓市奶酪店 Maison des Saveurs店主勒珀蒂（Stéphane Lepetit）說，圣誕節是一年中最重要的時期。
-
-在部分商店，圣誕節后的促銷活動還會持續幾天，這對許多商家來說，是延續假日購物熱潮的絕佳機會。
-
-為了刺激市道，今年魁北克的零售商首次可以在節禮日選擇最早在清晨6時開門營業，而非過往的下午1時。這個試點項目允許商店在工作日和周末更早開門、更晚關門，日后會再檢討成效決定是否繼續。
-
-
----
 ### 2026年大事回顧
 
 *2024-12-27 18:29*
@@ -508,7 +518,7 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 
 在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且 循序漸進 的接觸策略，推動雙邊關系重回正軌，構建起 新型戰略伙伴關系 。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/audio/generateur-images/16x9/tricherie-echec-competition-russe-international-32594.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Faudio%2Fgenerateur-images%2F16x9%2Ftricherie-echec-competition-russe-international-32594.jpg&q=75"></div>
 
 2026年是全球地緣政治劇烈動蕩、科技與社會秩序深刻重組、同時又見證人類太空探索歷史性突破的一年。 照片：getty images/istockphoto / simpson33
 
@@ -529,8 +539,6 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 從渥太華街頭到議會大廳，再到艾伯塔省和魁北克省的投票站，2026年的新聞中，不少均與加拿大原住民相關。
 
 歷史性原住民峰會、《印第安人法》修訂討論、抵制大型經濟項目的浪潮，以及省級政治轉向——第一民族（First Nations）在各個戰線上捍衛自身權利，并爭取更大自治權。以下是2026年五個重大事件的回顧。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
 
 
 ---
@@ -674,7 +682,7 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
 
 
 ---
@@ -988,7 +996,7 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
 
 
 ---
@@ -2358,8 +2366,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
-
 
 ---
 ### 俄羅斯入侵烏克蘭
@@ -2780,8 +2786,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
-
 
 ---
 ### 【報道】遭跨省追捕醫生譚秦東病逝：為何引發全網悼念浪潮？
@@ -2792,7 +2796,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 涉事藥酒公司官網被黑。加拿大評論員西昌：事件表明，缺少言論自由與法治環境這些基本權利，會如何影響一個普通人。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/tan-qindong.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>one man</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Ftan-qindong.jpg&q=75"></div><p align="center"><em>one man</em></p>
 
 2018年4月17日，譚秦東被拘押97天走出看守所拍攝的照片（右）成為事件代表性圖片，并反復用來與他事件沒有發生前的圖片比對。 照片：Radio-Canada / 互聯網
 
@@ -2842,7 +2846,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 5月，譚秦東就文章向鴻茅藥業公司 道歉 ，稱文章標題用詞 欠考慮 。鴻茅藥業隨后撤回了報案。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/v1/ici-info/perso/tan-qindong-2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>poster</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fv1%2Fici-info%2Fperso%2Ftan-qindong-2.jpg&q=75"></div><p align="center"><em>poster</em></p>
 
 網友自發設計的悼念文案：為眾人報薪者，不可使其凍斃于風雪中。 照片：Radio-Canada / XiaoHongShu
 
@@ -2890,8 +2894,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 在跨省抓捕譚秦東事件之后，該公司照常經營。根據鳳凰網報道，2024年，該公司的總資產為7.46億元。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
-
 
 ---
 ### 【分析】加拿大安全專家建議：如何應對可能的網絡攻擊？
@@ -2900,7 +2902,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 “我們要保持警覺，建立社會韌性。請不要恐慌，更不能躺平，繼續保持良好的網絡衛生習慣，這真的能幫到你”
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
 
 面對可能的網絡攻擊，我們應該怎么做？ 照片：getty images/istockphoto / Urupong
 
@@ -2914,7 +2916,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 渥太華卡爾頓大學外交關系與國家安全專家、副教授史蒂芬妮.卡爾文（Stephanie Carvin）接受加廣采訪時分析說，其實，十月份以來，我們就看到了大量的網絡攻擊，甚至因此出現了一個詞叫 黑色十月 （Black October）。這是因為出現了一批新的人工智能（AI）工具，它們能夠利用許多已知的攻擊手段，但執行起來速度極快，而且極難阻止。所以，我們現在看到的很多網絡攻擊在技術上未必有多么創新，但它們能夠利用系統漏洞，以前所未有的 速度與激情 向網站發起猛攻，令人們開始擔心，掌控著我們大量關鍵基礎設施的運營技術可能會變得比過去更加脆弱。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/stephanie-carvin.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>woman</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fstephanie-carvin.JPG&q=75"></div><p align="center"><em>woman</em></p>
 
 2025年2月，渥太華卡爾頓大學外交關系與國家安全專家、副教授史蒂芬妮.卡爾文（Stephanie Carvin）接受CBC新聞專訪。 照片：Radio-Canada / CBC News
 
@@ -2932,7 +2934,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 他的最基本建議，不要完全依賴電腦和手機，把重要銀行信息，密碼，電話號碼記在一個小本子上。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/michel-juneau-katsuya-44866.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Michel Juneau-Katsuya</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fmichel-juneau-katsuya-44866.jpg&q=75"></div><p align="center"><em>Michel Juneau-Katsuya</em></p>
 
 加拿大安全情報局（CSIS）前亞太地區主任米歇爾·朱諾-勝谷接受加拿大廣播公司（Radio-Canada）的采訪。 照片：Radio-Canada / Radio-Canada / Olivier Lalande
 
@@ -2950,7 +2952,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 卡爾文特別強調，社會韌性的反應之一就是，不要讓自己的日常情緒陷入焦慮擔憂，正值假日，大家該怎么享受假期，就怎么享受，和家人團聚、旅行和美食等。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/federal-agency-cybersecurity-sensors-canada-north.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>A building is shown behind its reflection in the water.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ffederal-agency-cybersecurity-sensors-canada-north.png&q=75"></div><p align="center"><em>A building is shown behind its reflection in the water.</em></p>
 
 圖為位于渥太華的加拿大通信安全局（CSEC）辦公大樓。 照片：La Presse canadienne / Sean Kilpatrick
 
@@ -2974,15 +2976,13 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 他還稱，從軍事角度來看，關鍵基礎設施絕對是極其重要的。而且，在某種程度上，你甚至不一定需要處于戰爭狀態—— 你可以在一個國家內部制造足夠大的混亂，基本上牽制住他們所有的精力，讓他們忙著保護關鍵基礎設施；而當他們忙于應付這些時，就沒法和你競爭了，這就給了你戰略優勢。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/gary-anandasangaree-nathalie-provost.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>Gary Anandasangaree s'exprime derrière un lutrin devant des micros tandis que Nathalie Provost se tient à ses côtés.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fgary-anandasangaree-nathalie-provost.JPG&q=75"></div><p align="center"><em>Gary Anandasangaree s'exprime derrière un lutrin devant des micros tandis que Nathalie Provost se tient à ses côtés.</em></p>
 
 公共安全部長阿南達桑加里（Gary Anandasangaree） 照片：La Presse canadienne / Adrian Wyld
 
 公共安全部長阿南達桑加里（Gary Anandasangaree）
 
 照片：La Presse canadienne / Adrian Wyld
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
 
 
 ---
@@ -2992,7 +2992,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>a group</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-team-22161.jpg&q=75"></div><p align="center"><em>a group</em></p>
 
 在獲得Cartesia AI挑戰最佳應用獎之后，無聲之聲團隊合影，郭大年（Frank Guo)）(左二)，Thai Tran（左三），王樂瑄（Austin Wang）（右三）、Evan Liu（右二）合影。 照片：Radio-Canada / Thai Tran 提供/ Silent Voice
 
@@ -3028,7 +3028,7 @@ Tran介紹說，計劃在1月份開始訪談真正面臨這一困境的患者，
 
 他還介紹說，在此之后，這款產品更廣泛的愿景是服務于任何需要在不發出聲音的情況下說話的人。比如在圖書館里，你可以無聲地接打電話，諸如此類的應用場景還有很多，用途非常多。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>space</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-6.jpg&q=75"></div><p align="center"><em>space</em></p>
 
 Cal Hacks今年的比賽現場。 照片：Radio-Canada / Thai Tran / Silent Voice Team
 
@@ -3058,7 +3058,7 @@ Cal Hacks是由加州大學伯克利分校（UC Berkeley）主辦的全球大型
 
 接下來的十幾個小時里，他們需要不斷解決唇讀的準確率問題，實時傳達的速度，如何加入情緒識別等細節。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-team-5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>two men</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-team-5.jpg&q=75"></div><p align="center"><em>two men</em></p>
 
 現場忙碌中的王樂瑄，左，和郭大年。 照片：Radio-Canada / Thai Tran / Silent Voice Team
 
@@ -3076,7 +3076,7 @@ Cal Hacks是由加州大學伯克利分校（UC Berkeley）主辦的全球大型
 
 他們都認為，過程確實非常瘋狂，但即便這么累，它依然是人生中最棒的體驗。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-2.jpg&q=75"></div>
 
 Thai Tran在給王樂瑄連接感應器。 照片：Radio-Canada / Thai Tran 提供/ Silent Voice
 
@@ -3094,13 +3094,11 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 采訪結束之際，三位很有禮貌地感謝記者的采訪，并且告訴記者，每次采訪報道之后，都會有更多的機會和愿意幫助我們的人找到我們。這非常關鍵。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-team.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Silent voice</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-team.jpg&q=75"></div><p align="center"><em>Silent voice</em></p>
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。 照片：Radio-Canada / Thai Tran / Silent Voice Team
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
 
 
 ---
@@ -3110,7 +3108,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 ”我相信，亞裔與非裔社區有共同的目標，在反對暴力、維護治安、及反對族群撕裂上達成了共識，但如何達到這個目標，方式各有不同“
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/a-girl-w-sign.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>sign</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75"></div><p align="center"><em>sign</em></p>
 
 蒙特利爾聲援梁杰財游行中，一名女生手持“為梁杰財討回公道的牌子”。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -3150,7 +3148,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 避免 族裔中心 思維 夏明教授表示，聲援梁杰財的抗議游行中，人們打出旗幟鮮明的口號，要爭取安全的公共空間，維護地鐵安全 —— 這是每個紐約人都關注的，這就是普世價值。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/xia-ming.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>xia ming</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fxia-ming.JPG&q=75"></div><p align="center"><em>xia ming</em></p>
 
 紐約城市大學政治學教授夏明在臺灣觀選。 照片：Radio-Canada / submitted by Xia Ming
 
@@ -3202,8 +3200,6 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
-
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
@@ -3214,7 +3210,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 發起人稱，約4000人參加了游行。人們高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”等口號，從白求恩塑像一直到達唐人街。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jacky-liang-5.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75"></div><p align="center"><em>a group of ppl</em></p>
 
 蒙特利爾聲援紐約梁杰財活動現場。 照片：Radio-Canada / Steven Shi
 
@@ -3226,7 +3222,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 發起人Camille Lee告訴記者，有大約四千人參加了下午的游行。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/two-organizers.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>two girls</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftwo-organizers.JPG&q=75"></div><p align="center"><em>two girls</em></p>
 
 蒙特利爾紀念活動的兩位00后發起人：Camille Lee（右）以及Xiyue在現場發言。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -3254,7 +3250,7 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 她還擔心，殺死梁杰財的人可能僅得到很輕的懲罰，她希望全世界都能聽到我們的聲音。自己要求的公正就是應該以成年人來審判三名肇事者，因為他們犯下的罪行已經和年齡無關。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/a-girl-w-sign.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>sign</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75"></div><p align="center"><em>sign</em></p>
 
 一名女生手持“為梁杰財討回公道的牌子”。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -3264,7 +3260,7 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 她感慨說，自己也曾在餐館打過工，同樣遇到不公正，她的感覺是，其他族裔的人會堅定站出來說，這是不對的 —— 但如果是華裔群體的話，有些人就只會保持沉默。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jacky-liang-protest.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>protest</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-protest.jpeg&q=75"></div><p align="center"><em>protest</em></p>
 
 蒙特利爾聲援梁杰財游行標語“人人都有安全回家的權力”。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -3280,7 +3276,7 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 該組織的發言人表示，華裔女性遭遇非常不公正對待，刻板印象的歧視，以致成為暴力受害者，她們站出來，希望女性跨越族裔展現團結。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jacky-liang-mtl.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>a group of women</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-mtl.jpeg&q=75"></div><p align="center"><em>a group of women</em></p>
 
 爭取亞裔女性平等（Femmes Asiatiques pour L'égalité）組織拉起橫幅，呼吁人們關注紐約唐人街的兩位女性死難者。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -3290,7 +3286,7 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
 
 
 ---
@@ -3398,67 +3394,65 @@ Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新
 
 Radio Canada International.
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
-
 
 ---
-### 有加拿大銀行出現短暫現金短缺，專家稱勿杞人憂天
+### Boxing Day 減價促銷仍是中小企的王牌
 
-*2026-12-24 16:44*
+*2026-12-28 15:53*
 
-加拿大央行（Bank of Canada）表示："央行手頭有充足的現金，以應對需求增加，或在緊急情況及大規模中斷時提供保障。"
+自從網上購物及不同的促銷活動、如 Cyber Monday 及 Black Friday 出現后，節禮日/拆禮物日（Boxing Day）爭相購物的人群已大減。不過，不少中小企仍然愿意努力經營節禮日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcanadian-banks-cash.png&q=75"></div><p align="center"><em>一名市民在使用自動取款機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjosee-primeau-viviane-leblanc-employees-spin-it.jpg&q=75"></div><p align="center"><em>蒙克頓的 Spin-It Records & Video 唱片店。</em></p>
 
-周三，一名市民在多倫多伊頓中心（Eaton Centre）使用自動取款機。 照片：(Alex Lupul/CBC)
+蒙克頓的 Spin-It Records & Video 唱片店，在圣誕后的周末仍來"涌進店"的客人。 照片：Radio-Canada / Emilie David
 
-周三，一名市民在多倫多伊頓中心（Eaton Centre）使用自動取款機。
+蒙克頓的 Spin-It Records & Video 唱片店，在圣誕后的周末仍來"涌進店"的客人。
 
-在聯邦政府建議民眾儲備足夠維持72小時基本生活所需的現金后，本周有銀行出現提取現金困難。有市民指銀行限制提款額，甚至有個別銀行取款機出現暫時無現金可取的情況。
+照片：Radio-Canada / Emilie David
 
-加鼎集團（Desjardins Group）證實現金需求有所增加，魁北克部分自動取款機于周日和周一晚間無法取款。
+在新不倫瑞克省蒙克頓（Moncton）的 Spin-It Records & Video 唱片店，12月26日和27日是一年中最繁忙的日子。店甫開門，就涌進很多客人。
 
-周一晚，魁北克市一家加鼎集團分行在門口張貼告示指暫不提供現金提取服務，但情況已于周二上午恢復正常。
+店員普里莫（Josée Primeau）說： 昨天我們一開門，一下子涌進了很多人，非常多。
 
-有市民稱在其他地區的銀行和自動取款機也遇到了類似問題。
+店員勒布朗（Viviane LeBlanc）說： 我們剛進來安頓好，一大群人就直接奔著收銀臺來了。
 
-儲備三天生活所需現金一直是聯邦政府的長期建議，但渥太華上周在一份 應對網絡攻擊的應急清單中，再次作出提醒 。
+店子周末的生意，甚至比圣誕節前幾天還要好。
 
-專家表示，對近期網絡攻擊的關注，加上假日購物季的需求，或因此令部分銀行的現金供應受壓。
+在北美，12月26日圣誕后的節禮日/拆禮物日（Boxing Day），一度是令商店外大排長龍的黃金零售機會。但自從網上購物及不同的促銷活動、如網絡星期一 （Cyber Monday）及黑色星期五（Black Friday）出現后，爭相購物的人群已大減。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcommerce-noel-fetes.jpg&q=75"></div><p align="center"><em>女子在購物。</em></p>
+不過，不少中小企仍然愿意努力經營節禮日。
 
-專家表示，假日購物季的需求，也是令部分銀行現金供應受壓的原因。 照片：Getty Images / Olga Rolenko
+新不倫瑞克省的消費者于12月27日紛紛涌向商場，迎接圣誕節后的大促銷。盡管該省規定連鎖商店在12月26日不得開門營業，但部分中小企業已在圣誕節次日，率先營業促銷。
 
-專家表示，假日購物季的需求，也是令部分銀行現金供應受壓的原因。
+加拿大獨立企業聯合會（Fédération canadienne de l’entreprise indépendante, FCEI）大西洋區副總裁戈捷（Louis-Philippe Gauthier）說，12月對許多企業而言至關重要，圣誕假期是營收的好機會，而且可以緩解年初的銷售淡季壓力。
 
-照片：Getty Images / Olga Rolenko
+對部分消費者而言，在小型商店購物，價格和所提供的商品均有優勢。
 
-安大略省滑鐵盧大學（University of Waterloo）金融學副教授、計算與金融管理項目聯合主任湯普森（James Thompson）估計，隨著政府建議民眾持有現金，可能有人反應過度而提取了大量現金。
+蒙克頓的 Spin-It Records & Video 唱片店的顧客拉巴里（Andry Rabary）解釋說： 我本來就想好了要在這里買東西，后來發現商場里的價格貴得多，所以決定來這里。
 
-他說，銀行通常只保留有限現金。即使平日沒有需求激增，客戶若計劃提取大額現金，也應提前致電預約，尤其是小型銀行。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fandry-rabary-client-spin-it-moncton.jpg&q=75"></div>
 
-湯普森說，銀行平日根據取款量來補鈔。當政府官員呼吁加拿大民眾持有現金，確可能令眾人前往取錢，令機器被取空。
+唱片店的顧客拉巴里（Andry Rabary）。 照片：Radio-Canada / Emilie David
 
-他解釋，補鈔通常需時不長，在人口較多的地區，一般24小時內即可完成。事實上，銀行也會盡快補鈔，以免招致負面報道。
+唱片店的顧客拉巴里（Andry Rabary）。
 
-加拿大央行（Bank of Canada）追蹤流通中的紙幣數量，發現本月紙幣流通量略有增加，不過發言人指出， 圣誕節前夕購物季繁忙 ，屬正常現象。
+對許多老顧客來說，節禮日去哪里購物早就心中有數。
 
-發言人以電郵回應表示： 加拿大人可以放心，我們的紙幣分發系統旨在確保金融機構能夠獲得所需的現金。央行手頭有充足的現金，以應對需求增加，或在緊急情況及大規模中斷時提供保障。
+另一名常客麥格勞（Nico McGraw）表示： 我們一年到晚都來這里，他們特意舉辦節禮日促銷，這讓我們對這家店更加感激。
 
-湯普森表示，另一因素是隨著加拿大向數字經濟轉型，銀行手頭保留的現金比過去少得多。
+蒙克頓市中心的奶酪店 Maison des Saveurs同樣視圣誕節為一年中最重要的時期。店主勒珀蒂（Stéphane Lepetit）表示，節后促銷讓奶酪店能夠吸引多樣化的客群。
 
-他說： 如果警告發生在15年前，情況就會完全不同。
+勒珀蒂解釋道： 我們有常客……也有通過社交媒體和口碑發現我們的新客人。因此，我們不僅更新了客戶群，也結識了更多新朋友。
 
-加拿大銀行家協會（Canadian Bankers Association）表示，銀行會定期預測客戶的現金需求，并努力確保分行和自動取款機的現金儲備充足且得到定期補充。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fstephane-lepetit-maison-saveurs.jpg&q=75"></div><p align="center"><em>蒙克頓市奶酪店 Maison des Saveurs店主勒珀蒂（Stéphane Lepetit）。</em></p>
 
-多倫多賀維學會（C.D. Howe Institute）經濟學家兼駐會研究員德拉蒙德（Don Drummond）表示，他對加拿大金融機構及其過往表現充滿信心。
+蒙克頓市奶酪店 Maison des Saveurs店主勒珀蒂（Stéphane Lepetit）說，圣誕節是一年中最重要的時期。 照片：Radio-Canada / Emilie David
 
-金融專家普遍認為，加拿大銀行比美國銀行更不容易倒閉，原因包括市場集中度更高、資本緩沖要求更嚴格，以及由單一的聯邦銀行監管機構——金融機構監管辦公室進行監管。
+蒙克頓市奶酪店 Maison des Saveurs店主勒珀蒂（Stéphane Lepetit）說，圣誕節是一年中最重要的時期。
 
-在《全球金融》（Global Finance）2026年北美最安全銀行排行榜中，加拿大銀行包攬了前七名中的五個席位。
+在部分商店，圣誕節后的促銷活動還會持續幾天，這對許多商家來說，是延續假日購物熱潮的絕佳機會。
 
-德拉蒙德說： 加拿大銀行的歷史表明，它們資本充足，經營非常穩健。
+為了刺激市道，今年魁北克的零售商首次可以在節禮日選擇最早在清晨6時開門營業，而非過往的下午1時。這個試點項目允許商店在工作日和周末更早開門、更晚關門，日后會再檢討成效決定是否繼續。
 
 
 ---
@@ -3698,8 +3692,6 @@ Radio Canada International.
 
 有人歡喜有人愁，在送走CAQ后，魁人黨（（Parti Québécois, PQ）的圣皮埃爾·普拉蒙東在2026年成為魁北克政壇的最大贏家。在生活成本、醫療、法語文化保護及魁北克主權等議題上，他 率領魁人黨異軍突起 ，在省選中贏得多數席位，成為自1998年以來，主權派政黨首次在魁北克國民議會掌握多數席位。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
-
 
 ---
 ### 梁杰財今天舉殯
@@ -3778,8 +3770,6 @@ Radio Canada International.
 
 我們失去了一位無所畏懼的人。他不遠萬里來到地球的另一端，來到這里追尋機會——這是我們每個人每天都在爭取的機會，去實現一個我們中有許多人有幸活在其中的夢想。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
-
 
 ---
 ### 梁杰財命案：17歲疑犯將在成人法庭受審
@@ -3834,7 +3824,7 @@ Radio Canada International.
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jacky-liang.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjacky-liang.jpg&q=75"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 本周一，紐約布魯克林法庭外，抗議者展示梁杰財以及其他暴力事件華裔受害者照片。 照片：ap photo/ted shaffrey / Ted Shaffrey
 
@@ -3860,7 +3850,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 她說，我們的口號Stop Asian Hate，這個是沒有主語的，我也不認為應該把這個主語加上去，它是對所有人說的。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/v1/ici-info/perso/jacky-liang-3.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>poster 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fv1%2Fici-info%2Fperso%2Fjacky-liang-3.JPG&q=75"></div><p align="center"><em>poster 2</em></p>
 
 蒙特利爾悼念梁杰財海報：他本應該平安回家。 照片：Radio-Canada / WeChat
 
@@ -3884,7 +3874,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 根據加拿大平權會等機構的統計，自新冠疫情以來，亞裔遭到仇恨歧視的事件大幅上升，當時亞裔民眾也走上街頭進行抗議。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/v1/ici-info/perso/shaoling-huang.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>Shaoliang Huang</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fv1%2Fici-info%2Fperso%2Fshaoling-huang.JPG&q=75"></div><p align="center"><em>Shaoliang Huang</em></p>
 
 在GoFundMe上，為黃紹玲設立的捐款網站。 照片：Radio-Canada / GoFundMe
 
@@ -3906,7 +3896,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 她希望人們記住，梁杰財的遭遇并非孤例。它令人痛苦地提醒我們，許多亞裔和移民群體每天都背負著一種恐懼：可能遭遇的騷擾、暴力和仇恨。盡管現在人們的意識已有所提高，但僅有意識是不夠的，霸凌、騷擾和暴力依然存在。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/v1/ici-info/perso/jacky-liang-1.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>poster</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fv1%2Fici-info%2Fperso%2Fjacky-liang-1.JPG&q=75"></div><p align="center"><em>poster</em></p>
 
 社交媒體上發布的加拿大城市悼念信息，請以組織者宣布為準。 照片：Radio-Canada / WeChat
 
@@ -3914,7 +3904,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 照片：Radio-Canada / WeChat
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
 
 
 ---
@@ -3922,7 +3912,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 *2026-12-10 22:00*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/transit/16x9/assemblee-nationale-entree-du-conseil-des-ministres-sur-la-photo-gauche-a-droite-catherine-gentilcore-photo-prise-a-lassemblee-nationale-quebec-canada-le-25-novembre-2026_25112026-photo-sylvain--17622.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fassemblee-nationale-entree-du-conseil-des-ministres-sur-la-photo-gauche-a-droite-catherine-gentilcore-photo-prise-a-lassemblee-nationale-quebec-canada-le-25-novembre-2026_25112026-photo-sylvain--17622.jpg&q=75"></div><p align="center"><em>魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）。</em></p>
 
 魁北克省移民部長讓蒂爾科爾（Catherine Gentilcore）周四宣布，廣受歡迎的移民通道項目“魁北克經驗類移民項目”（PEQ）將不會開放第二輪申請。 照片：Radio-Canada / Sylvain Roy Roussel
 
@@ -3966,7 +3956,7 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 *2026-12-07 21:54*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/liang-jie-cai.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名示威者手持42歲廚師梁杰財的照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai.png&q=75"></div><p align="center"><em>一名示威者手持42歲廚師梁杰財的照片。</em></p>
 
 12月5日在紐約市舉行的抗議活動中，一名示威者手持42歲廚師梁杰財的照片。 照片：(Ryan Murphy/Getty Images)
 
@@ -3984,7 +3974,7 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 中國外交部發言人毛寧表示，中國駐紐約總領館已向美方提出交涉，并將為梁的家人提供協助。她呼吁美國當局重視此案反映的問題，采取切實有效措施，防止歧視性暴力行為，為中國公民在美生活提供安全、友善的環境。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mort-immigrant-chef-battu-metro-new-york-manifestation.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者游行。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmort-immigrant-chef-battu-metro-new-york-manifestation.jpg&q=75"></div><p align="center"><em>示威者游行。</em></p>
 
 12月5日，示威者游行穿過紐約布魯克林大橋（Brooklyn Bridge），抗議42歲廚師梁杰財遭一群青少年在地鐵站臺暴力襲擊后因傷勢過重死亡。 照片：Getty Images / Ryan Murphy
 
@@ -4038,7 +4028,7 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 上周六，社區領袖、政界人士及大批民眾游行穿過布魯克林大橋（Brooklyn Bridge），呼吁為梁杰財伸張正義，他的部分家屬也參加了游行。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/new-york-jie-cai-manifestation-mamdani-violence.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>民眾游行呼吁為梁杰財伸張正義。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnew-york-jie-cai-manifestation-mamdani-violence.jpg&q=75"></div><p align="center"><em>民眾游行呼吁為梁杰財伸張正義。</em></p>
 
 上周六，大批民眾游行呼吁為梁杰財伸張正義，他的家屬也參加了游行。 照片：Getty Images / Ryan Murphy
 
@@ -4662,7 +4652,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 *2026-12-30 18:42*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/audio/generateur-images/16x9/tricherie-echec-competition-russe-international-32594.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一盤國際象棋。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Faudio%2Fgenerateur-images%2F16x9%2Ftricherie-echec-competition-russe-international-32594.jpg&q=75"></div><p align="center"><em>一盤國際象棋。</em></p>
 
 2026年是全球地緣政治劇烈動蕩、科技與社會秩序深刻重組、同時又見證人類太空探索歷史性突破的一年。 照片：getty images/istockphoto / simpson33
 
@@ -4676,7 +4666,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 年末12月28日，美軍又對古巴首都哈瓦那（亦稱夏灣拿） 的軍事設施發動“ 精準空襲 ”。頻繁的軍事行動，令2026年成為現代史上活躍武裝沖突最密集的年份之一。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/nicolas-maduro-venezuela-presdient-arrestation.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>委內瑞拉總統馬杜羅（Nicolas Maduro ）被捕。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnicolas-maduro-venezuela-presdient-arrestation.JPG&q=75"></div><p align="center"><em>委內瑞拉總統馬杜羅（Nicolas Maduro ）被捕。</em></p>
 
 1月3日，美國總統特朗普在美東時間凌晨4點半宣布，抓獲委內瑞拉總統馬杜羅（Nicolas Maduro ）和他的妻子弗洛雷斯（Cilia Flores）。 照片：Reuters / ADAM GRAY
 
@@ -4686,7 +4676,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 就在全球戰云密布之際，11月19日APEC深圳峰會期間， 中、美、俄三國元首舉行了歷史上首次三邊會晤 。三國領導人圍繞防止核擴散、維持戰略穩定及地區熱點問題交換意見，并共同警告國際機構不要 濫用管轄權 ，試圖在戰后多邊秩序搖搖欲墜的背景下，重新劃定大國協調與互不干涉的底線。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/donald-trump-xi-jinping-vladimir-poutine-93324.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄羅斯總統普京、中國國家主席習近平與美國總統特朗普。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdonald-trump-xi-jinping-vladimir-poutine-93324.JPG&q=75"></div><p align="center"><em>俄羅斯總統普京、中國國家主席習近平與美國總統特朗普。</em></p>
 
 俄羅斯總統普京、中國國家主席習近平與美國總統特朗普在深圳麒麟山莊舉行三邊會晤。 照片：Reuters / Win McNamee
 
@@ -4698,7 +4688,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 2026年，國家級與跨國黑客攻擊頻發，從襲擊多國關鍵基礎設施到針對 歐洲數百間超市冷凍系統的網絡癱瘓事件 ，無不暴露出高度數字化社會的脆弱性。在人工智能領域，盡管技術迭代飛速，但AI被用于大規模 虛假信息傳播 、 深偽 與 跨境監控 的擔憂持續升級，甚至引發了 文學界 與 產業界 對技術失控的廣泛辯論。與此同時，美國持續 收緊先進半導體與AI芯片對華出口限制 ，疊加圍繞芯片巨頭供應鏈的 間諜 與 違規指控 ，使地緣博弈全面滲透至算力與數字主權層面。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/france-cyberattaque-epicerie-refrigerateur.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>超市冷凍系統。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ffrance-cyberattaque-epicerie-refrigerateur.png&q=75"></div><p align="center"><em>超市冷凍系統。</em></p>
 
 由超市冷凍系統、圖書館至發電廠不等，不同國家今年都迎來一波密集的黑客攻擊。 照片：Getty Images / Fred Tanneau/AFP
 
@@ -4708,7 +4698,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 年底在紐約發生的 華人移民廚師梁杰財遇害案 ，再次刺痛了北美亞裔與華裔社區的神經。這位勤懇養家的普通移民，在紐約地鐵遭暴力襲擊身亡，并于12月18日 在布魯克林舉殯 （新窗口） ，紐約市長與大批社區民眾到場悼念。此案連同此前紐約法拉盛華裔女性遇害等惡性案件，讓針對亞裔的暴力犯罪、公共安全缺失以及少數族裔在北美的生存處境，再次成為跨國華人社會高度關注的焦點，并在 多地引發聲援與反思 。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jacky-liang-5.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75"></div><p align="center"><em>a group of ppl</em></p>
 
 蒙特利爾聲援紐約梁杰財活動現場。 照片：Radio-Canada / Steven Shi
 
@@ -4720,7 +4710,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 臺灣方面，北京持續強化對臺 灰色地帶 施壓，在年末于臺灣以東海域開展所謂 海上交通特別執法行動 ，測試外部反應。另一方面， 國民黨主席鄭麗文于4月率團訪問中國大陸 ，與習近平舉行了近十年來首次國共領導人會晤，雙方重申“九二共識”與反對“臺獨”，提議建立制度化對話機制，引發民進黨強烈批評。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/taiwan-visite-chine-parti-opposition-cheng-li-wun-xi-jinping-35109.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftaiwan-visite-chine-parti-opposition-cheng-li-wun-xi-jinping-35109.jpg&q=75"></div>
 
 國民黨主席鄭麗文于4月率團訪問中國大陸，與習近平舉行了近十年來首次國共領導人會晤。 照片：AP / Xie Huanchi
 
@@ -4734,7 +4724,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 此外，造成168人遇難的宏福苑五級大火迎來一周年，盡管獨立委員會報告點名承建商與多個政府部門失責、特首率高官致歉，但社會圍繞追究責任與公共記憶的悼念活動，依然在 高度敏感的政治氛圍中艱難進行 。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/hong-kong-22516.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港宏福苑大火。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fhong-kong-22516.jpg&q=75"></div><p align="center"><em>香港宏福苑大火。</em></p>
 
 2025年11月26日發生五級大火的香港宏福苑，一年后由問責到悼念，都成為了當地的敏感詞。 照片：Getty Images / YAN ZHAO / AFP
 
@@ -4744,7 +4734,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 2026年的中國政壇經歷了又一波高層 大清洗 。從地方大員到核心軍政高層， 多名重量級人物接連落馬或獲重刑 ：年初，中共政治局委員、中央軍委副主席 張又俠 等軍方高層被查并遭免去職務；政治局委員、前新疆書記 馬興瑞被“雙開” ；上海市委書記、政治局委員 陳吉寧亦傳出受查 ；薄熙來昔日搭檔、重慶前市長 黃奇帆同樣落馬受查 。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/chen-jining-chine-china-shanghai-party-secretary-secretaire.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中共中央政治局委員、上海市委書記陳吉寧。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fchen-jining-chine-china-shanghai-party-secretary-secretaire.jpg&q=75"></div><p align="center"><em>中共中央政治局委員、上海市委書記陳吉寧。</em></p>
 
 11月，中國反腐敗監督機構正以涉嫌嚴重違紀違法對中共中央政治局委員、上海市委書記陳吉寧進行調查。 照片：ap photo/ng han guan / Ng Han Guan
 
@@ -4756,7 +4746,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 在地球充斥著戰火與動蕩的另一端，太空探索迎來了振奮人心的時刻。2026年4月1日，美國國家航空航天局（NASA）成功發射 阿提米斯2號 （Artemis II）載人飛船，搭載四名宇航員開啟為期10天的繞月飛行任務。這是1972年 阿波羅17號 之后，人類時隔半個多世紀首次重返月球軌道。任務期間，獵戶座飛船在距離地球逾40.6萬公里處飛掠月球背面，一舉打破了 阿波羅13號 保持的紀錄， 創下人類抵達太空最遙遠距離的新歷史 ，為后續載人登月乃至火星探索奠定了關鍵基礎。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/essentiels-info/16x9/serfie-viral-mission-artemis-terre.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>于太空拍攝的自拍照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fessentiels-info%2F16x9%2Fserfie-viral-mission-artemis-terre.jpg&q=75"></div><p align="center"><em>于太空拍攝的自拍照。</em></p>
 
 這張在“阿提米斯2號”（Artemis II）任務期間于太空拍攝的自拍照，在社交媒體上迅速走紅。 照片：NASA
 
@@ -4764,7 +4754,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 2026年4月，荷蘭籍郵輪 洪迪厄斯號 （Hondius）暴發罕見的 漢坦病毒 （Hantavirus，又稱漢他病毒） 疫情。這種早期與普通呼吸道疾病癥狀相似的疫情，在海上迅速引發恐慌。在33個國家和地區追蹤隔離了650多名密切接觸者且無新增病例后，世界衛生組織于7月正式宣疫情結束，事件累計造成13人感染、3人死亡。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/congo-rdc-ebola-morts-cimetiere.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>新墓地。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcongo-rdc-ebola-morts-cimetiere.JPG&q=75"></div><p align="center"><em>新墓地。</em></p>
 
 暴發伊波拉疫情的剛果民主共和國伊圖里省（Ituri）的新墓地。 照片：Reuters / Gradel Muyisa Mumbere
 
@@ -4776,8 +4766,6 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 Radio Canada International.
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
-
 
 ---
 ### 美國向古巴發動"精準打擊"
@@ -4786,7 +4774,7 @@ Radio Canada International.
 
 加東時間17：15更新：古巴總統周一發表電視講話，稱"永不會攻擊美國"。加拿大總理卡尼表達了深切關切，但未明確譴責此次軍事行動。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/cuba-frappe-etats-unis-militaires-trump-havane.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>軍人檢查破壞。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcuba-frappe-etats-unis-militaires-trump-havane.jpg&q=75"></div><p align="center"><em>軍人檢查破壞。</em></p>
 
 軍人檢查美軍空襲給古巴哈瓦那（亦稱夏灣拿，Havana）造船廠造成的破壞。 照片：Associated Press / Ramon Espinosa
 
@@ -4796,7 +4784,7 @@ Radio Canada International.
 
 周一清晨，美國總統特朗普在社交媒體發帖稱，此次 精準打擊 旨在 摧毀 古巴可能威脅美國的無人機和導彈項目。然而古巴是否確實擁有上述項目至今無法證實；在特朗普執政期間，美國軍方亦從未公開表示古巴對美國構成任何軍事威脅。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/donald-trump-frappes-cuba.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國總統特朗普。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdonald-trump-frappes-cuba.jpg&q=75"></div><p align="center"><em>美國總統特朗普。</em></p>
 
 美國總統特朗普在社交媒體寫道："如果古巴對美國采取任何進攻性舉動，他們將遭受更強大、更嚴厲的打擊。我們已經子彈上膛，隨時準備行動！" 照片：Getty Images / Joe Raedle
 
@@ -4808,7 +4796,7 @@ Radio Canada International.
 
 美國國防部長黑格塞斯（Pete Hegseth）稱，打擊由F-35戰斗機執行。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/cuba-frappe-etats-unis-militaires-trump-havane-70765.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一面墻壁布滿了彈痕。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcuba-frappe-etats-unis-militaires-trump-havane-70765.jpg&q=75"></div><p align="center"><em>一面墻壁布滿了彈痕。</em></p>
 
 古巴哈瓦那（亦稱夏灣拿，Havana）造船廠被美軍空襲，一面墻壁布滿了彈痕。 照片：Associated Press / Ramon Espinosa
 
@@ -4874,7 +4862,7 @@ Radio Canada International.
 
 卡尼譴責俄羅斯發射了一枚"極可能"是巡航導彈的物體闖入芬蘭領空。他在聲明中贊揚芬蘭軍隊擊落導彈，并稱此次入侵事件是俄羅斯的最新挑釁，警示加拿大及其盟友在俄羅斯入侵烏克蘭數年后仍面臨持續威脅。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/russia-ukraine-war-32231.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>戰斗機攔截一個疑似巡航導彈的物體。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Frussia-ukraine-war-32231.png&q=75"></div><p align="center"><em>戰斗機攔截一個疑似巡航導彈的物體。</em></p>
 
 由戰斗機飛行員拍攝的照片顯示，12月23日，芬蘭空軍在芬蘭中部哈武卡邁基（Havukkamäki）地區攔截一個疑似巡航導彈的物體。 照片： (llmavoimat/The Associated Press)
 
@@ -4894,7 +4882,7 @@ Radio Canada International.
 
 斯圖布表示，事件仍在調查中， 至少到目前為止，沒有理由相信 事件是 針對芬蘭的蓄意直接行為 。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alexander-stubb-mark-carney.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>芬蘭總統斯圖布（Alexander Stubb）與總理卡尼會面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falexander-stubb-mark-carney.jpg&q=75"></div><p align="center"><em>芬蘭總統斯圖布（Alexander Stubb）與總理卡尼會面。</em></p>
 
 今年四月，芬蘭總統斯圖布（Alexander Stubb）到訪渥太華，與總理卡尼會面。 照片：La Presse canadienne / Sean Kilpatrick
 
@@ -4928,7 +4916,7 @@ Radio Canada International.
 
 卡尼沒有提及一年來加拿大應對的國際局面，只強調加拿大人在有需要時會互助的韌性。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mark-carney-noel-canada-voeux.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmark-carney-noel-canada-voeux.jpg&q=75"></div><p align="center"><em>總理卡尼。</em></p>
 
 總理卡尼圣誕致辭。 照片：Radio-Canada
 
@@ -4954,53 +4942,63 @@ Radio Canada International.
 
 
 ---
-### 加拿大及英美兩國敦促以人道理由釋放黎智英
+### 有加拿大銀行出現短暫現金短缺，專家稱勿杞人憂天
 
-*2026-12-24 16:05*
+*2026-12-24 16:44*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jimmy-lai-magnat-presse-hong-kong.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《蘋果日報》創辦人黎智英。</em></p>
+加拿大央行（Bank of Canada）表示："央行手頭有充足的現金，以應對需求增加，或在緊急情況及大規模中斷時提供保障。"
 
-因國安法罪名在香港被判刑20年的《蘋果日報》創辦人黎智英，目前正留院治療。 照片：Getty Images / Anthony Kwan
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcanadian-banks-cash.png&q=75"></div><p align="center"><em>一名市民在使用自動取款機。</em></p>
 
-因國安法罪名在香港被判刑20年的《蘋果日報》創辦人黎智英，目前正留院治療。
+周三，一名市民在多倫多伊頓中心（Eaton Centre）使用自動取款機。 照片：(Alex Lupul/CBC)
 
-照片：Getty Images / Anthony Kwan
+周三，一名市民在多倫多伊頓中心（Eaton Centre）使用自動取款機。
 
-香港《蘋果日報》創辦人黎智英入院，加拿大及英美及再次呼吁當局釋放黎智英。 渥太華表示希望黎能獲釋，并由家人照顧。
+在聯邦政府建議民眾儲備足夠維持72小時基本生活所需的現金后，本周有銀行出現提取現金困難。有市民指銀行限制提款額，甚至有個別銀行取款機出現暫時無現金可取的情況。
 
-加拿大《環球郵報》The Globe and Mail報道，全球事務部星期三發聲明表示： 鑒于黎智英先生年事已高且健康狀況惡化，加拿大希望能夠找到解決辦法，讓他獲釋與家人共度晚年。
+加鼎集團（Desjardins Group）證實現金需求有所增加，魁北克部分自動取款機于周日和周一晚間無法取款。
 
-聲明又重申， 加拿大支持新聞自由、言論自由以及持有個人政治觀點的權利 。
+周一晚，魁北克市一家加鼎集團分行在門口張貼告示指暫不提供現金提取服務，但情況已于周二上午恢復正常。
 
-自由黨議員斯格羅（Judy Sgro） 周二在社交媒體Instagram上發文，指在圣誕節這個傳揚同理心，和平和家人關愛的時節，她想起黎智英和他的家人。
+有市民稱在其他地區的銀行和自動取款機也遇到了類似問題。
 
-她指黎已被囚六年，目前身體狀況已轉壞至令人關注的地步，呼吁中國及香港當局以人道理由釋放黎。
+儲備三天生活所需現金一直是聯邦政府的長期建議，但渥太華上周在一份 應對網絡攻擊的應急清單中，再次作出提醒 。
 
-去年12月，黎智英的女兒黎采表示父親體重顯著下降，并患有心臟問題、牙齒腐壞以及背部和腰部疼痛。
+專家表示，對近期網絡攻擊的關注，加上假日購物季的需求，或因此令部分銀行的現金供應受壓。
 
-美國國務院周三亦作出同類呼吁。國務院發言人表示： 黎智英及其家人已經承受了太多痛苦。美國敦促當局批準以人道主義理由假釋黎智英。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcommerce-noel-fetes.jpg&q=75"></div><p align="center"><em>女子在購物。</em></p>
 
-繼2019年香港親民主抗議活動后，黎于2020年被捕，經審訊被裁定串謀勾結外國勢力及串謀發布煽動刊物等三項國安法罪名成立， 今年二月被判處20年監禁 。
+專家表示，假日購物季的需求，也是令部分銀行現金供應受壓的原因。 照片：Getty Images / Olga Rolenko
 
-國務院表示，判決表明 北京將不惜一切代價，讓那些在香港倡導基本自由的人噤聲 。
+專家表示，假日購物季的需求，也是令部分銀行現金供應受壓的原因。
 
-美國總統特朗普今年九月曾表示，他已向中國國家主席習近平提及黎智英一案。
+照片：Getty Images / Olga Rolenko
 
-英國外交部周二表示，英國將黎智英案視為 優先事項 ，并補充稱英方一直 包括在最高層面上 與中國及香港當局保持接觸。
+安大略省滑鐵盧大學（University of Waterloo）金融學副教授、計算與金融管理項目聯合主任湯普森（James Thompson）估計，隨著政府建議民眾持有現金，可能有人反應過度而提取了大量現金。
 
-黎智英的家人和法律團隊一再警告，他在獄中被單獨監禁期間健康狀況已經惡化。
+他說，銀行通常只保留有限現金。即使平日沒有需求激增，客戶若計劃提取大額現金，也應提前致電預約，尤其是小型銀行。
 
-當被問及國際社會呼吁對黎智英實施人道主義假釋一事時，中國方面周三回應稱， 堅決反對外部勢力利用黎智英案抹黑香港、制造事端 。
+湯普森說，銀行平日根據取款量來補鈔。當政府官員呼吁加拿大民眾持有現金，確可能令眾人前往取錢，令機器被取空。
 
-中國外交部發言人郭嘉昆表示，香港特區政府確保羈押環境 安全、人道、合適、健康，包括提供適當及時的醫療支援 。
+他解釋，補鈔通常需時不長，在人口較多的地區，一般24小時內即可完成。事實上，銀行也會盡快補鈔，以免招致負面報道。
 
-中國國務院總理李強定于明年一月訪問英國，期間將應國王查爾斯（King Charles）的邀請前往巴爾莫勒爾堡（Belmoral）。
+加拿大央行（Bank of Canada）追蹤流通中的紙幣數量，發現本月紙幣流通量略有增加，不過發言人指出， 圣誕節前夕購物季繁忙 ，屬正常現象。
 
-英國保守黨議員卡恩斯（Alicia Kearns）周二在社交媒體平臺X發文寫道： 首相必須緊急獲取黎智英狀況的最新消息，并為英國官員爭取探視權以評估其健康狀況。
+發言人以電郵回應表示： 加拿大人可以放心，我們的紙幣分發系統旨在確保金融機構能夠獲得所需的現金。央行手頭有充足的現金，以應對需求增加，或在緊急情況及大規模中斷時提供保障。
 
-她表示黎是英國公民，政府必須在為時已晚之前接他回家。 鑒于黎智英健康狀況惡化，下個月在巴爾莫勒爾堡迎接李強總理將是違背良知的。
+湯普森表示，另一因素是隨著加拿大向數字經濟轉型，銀行手頭保留的現金比過去少得多。
 
-這將是自2015年10月中國國家主席習近平訪英以來，中國最高級別的官員訪問英國。
+他說： 如果警告發生在15年前，情況就會完全不同。
+
+加拿大銀行家協會（Canadian Bankers Association）表示，銀行會定期預測客戶的現金需求，并努力確保分行和自動取款機的現金儲備充足且得到定期補充。
+
+多倫多賀維學會（C.D. Howe Institute）經濟學家兼駐會研究員德拉蒙德（Don Drummond）表示，他對加拿大金融機構及其過往表現充滿信心。
+
+金融專家普遍認為，加拿大銀行比美國銀行更不容易倒閉，原因包括市場集中度更高、資本緩沖要求更嚴格，以及由單一的聯邦銀行監管機構——金融機構監管辦公室進行監管。
+
+在《全球金融》（Global Finance）2026年北美最安全銀行排行榜中，加拿大銀行包攬了前七名中的五個席位。
+
+德拉蒙德說： 加拿大銀行的歷史表明，它們資本充足，經營非常穩健。
 
 
 ---
@@ -5077,8 +5075,6 @@ Radio Canada International.
 而龍燧洋淡然地說，作為藝術家個人，其實沒有什么其他辦法，很多藝術家也兼做其他職業謀生，包括他自己。
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
 
 
 ---
@@ -5284,8 +5280,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
-
 
 ---
 ### 【評論】最高法就世俗法案裁決 律師：但書條款解讀引發侵蝕少數族裔權利擔憂
@@ -5398,7 +5392,7 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
 
 
 ---
@@ -5480,7 +5474,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Radio Canada International / Samir Bendjafer
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
 
 
 ---
@@ -5572,8 +5566,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
-
 
 ---
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
@@ -5661,8 +5653,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 夏明教授認為，希望華裔在社交媒體上留意一下，是否有人刻意帶風向，動用水軍把一個國家安全，全球AI競爭的嚴肅問題，變成一個私人道德，甚至歸咎于種族的討論。
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
 
 
 ---
@@ -5776,7 +5766,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
 
 
 ---
@@ -5871,8 +5861,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 加拿大第三季度對華出口，2026年（紅色）與2025年（灰色）對比，從上至下：菜籽粕、油菜籽、干豌豆、牛肉、以及龍蝦。
 
 照片：Radio-Canada / Statistics Canada/CBC
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
 
 
 ---
@@ -6110,8 +6098,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
-
 
 ---
 ### 【專訪】葉銘恒進入加拿大歐洲歌唱大賽選拔終選名單：我有信心
@@ -6194,7 +6180,9 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
+
+夫婦兩人的申請早在2024年12月遞交，但因安全審查而被拖延，他為此已多次推遲入學。
 
 
 ---
@@ -6394,4 +6382,4 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：Radio-Canada / 本人提供
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
