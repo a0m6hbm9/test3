@@ -1,3 +1,39 @@
+### Suspicious luggage at Kowloon Tong MTR; EOD called
+
+*2026-12-30 12:37*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883378_2_20261230123704.jpg&q=75"></div>
+
+The MTR said entrances A1, A2 and E were temporarily closed as bomb disposal teams dealt with the situation. Photo: RTHK
+
+Police were called to Kowloon Tong MTR Station on Wednesday morning after a suspicious piece of luggage was found on the concourse. Officers received a report at 11.35am of a suspicious object found. The Explosive Ordnance Disposal Bureau was called to the scene. The MTR said entrances A1, A2 and E were temporarily closed.
+
+
+---
+### Spanish tennis star Bucsa joins HK talent scheme
+
+*2026-12-30 11:58*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883370_1_20261230113435.jpg&q=75"></div>
+
+Cristina Bucsa is currently ranked 11th in the world in women’s doubles and 47th in women’s singles. File photo: AFP
+
+Tennis player Cristina Bucsa has become the latest athlete to settle in Hong Kong under one of the city’s talent schemes. The Spanish player was admitted through the Quality Migrant Admission Scheme, following in the footsteps of snooker stars Ronnie O’Sullivan and Judd Trump and former NBA player Stephon Marbury. In a video posted on the Immigration Department’s social media account on Wednesday, Bucsa said she has fallen in love with the city. "The people here welcome me with open arms, making me feel warm and special. The city has such a great culture, and now I’ve decided to be a part of it," she said. The Immigration Department said it'll continue to welcome highly skilled and passionate people from various sectors to Hong Kong. Moldova-born Bucsa is currently ranked 11th in the world in women’s doubles and 47th in women’s singles. Her career highlights include winning bronze in women’s doubles at the Paris Olympics with Sara Sorribes Tormo and finishing as runner-up in women’s singles at the 2025 Hong Kong Tennis Open.
+
+
+---
+### HK and Myanmar have strong economic ties: CS
+
+*2026-12-30 11:50*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883367_1_20261230112123.jpg&q=75"></div>
+
+Chief Secretary Eric Chan at the first Myanmar-Hong Kong Special Administrative Region Business Dialogue. Photo courtesy of Information Services Department
+
+Chief Secretary Eric Chan on Wednesday said Hong Kong and Myanmar had strong economic ties and hoped to deepen the city's connections with Myanmar. "Bilateral trade in goods between Hong Kong and Myanmar reached about US$293.4 million last year, up more than 22 percent, year-on-year," Chan said. The remarks came in a speech at the first Myanmar-Hong Kong Special Administrative Region Business Dialogue, where he welcomed Myanmar President Min Aung Hlaing in his first official visit to Hong Kong. Chan thanked Myanmar for its support of Hong Kong's accession to RCEP, the Regional Comprehensive Economic Partnership, and believed the move would strengthen trade and broader ties between the SAR and the Southeast Asian nation. There is more room for collaboration, he said, as Hong Kong's "super connector" role is supported by the National 15th Five-Year Plan among other national strategies, and he extended his invitation to Myanmar enterprises to enter the mainland market via Hong Kong. Chan said Hong Kong would continue to foster a business-friendly environment to support and work with Myanmar.
+
+
+---
 ### Union condemns illegal workers after slope collapse
 
 *2026-12-30 11:29*
@@ -186,7 +222,7 @@ US stocks closed lower on Tuesday, as worries over the AI trade weighed on tech 
 
 The US Federal Aviation Administration had earlier banned American commercial flights over most of Cuba, but is now scaling back the airspace restrictions. Photo: Reuters
 
-The US Federal Aviation Administration scaled back its ban on US airlines flying over Cuba on Tuesday, allowing flights to resume in parts of the country's airspace following Washington's military strikes a day earlier. In the wake of Monday's early-morning attacks, the FAA and the European Union Aviation Safety Agency (Easa) had asked airlines under their oversight not to fly in the Havana region. The FAA said flights would remain prohibited in part of the Havana flight information region until 2 pm ET on Wednesday, according to a Notice to Airmen. The original restrictions covered a wider area because of safety risks from military activity in Cuba. Easa has separately advised European airlines to avoid Cuban airspace until January 4. Cuba's airspace is regularly used by US pilots flying to Caribbean countries such as Jamaica and to South America, raising concerns that prolonged US action could spill over and delay flights in the tourist-dependent region. According to Jamaica's tourism minister, 92 percent of aviation traffic into Jamaica passes over Cuba. Several carriers, including American Airlines and Southwest, have cancelled flights, adjusted routes or warned of potential delays. American had a Boeing 737 jet stranded on the tarmac of an airport in Cuba, a source familiar with the matter told Reuters. The Boeing 737-800 narrowbody jet with the registration N813NN was scheduled to depart on Monday morning from Santa Clara airport in Cuba to Miami, Florida, but the flight was cancelled, according to flight-tracking service Flightradar24. American declined to comment. Miami International Airport, a major gateway for travel between the US, Latin America and the Caribbean, said on Tuesday that passengers travelling to or from the Caribbean may face flight delays or cancellations. The airport operator said on social media platform X it was monitoring developments in Cuba. American Airlines, which operates 22 to 24 daily flights between Miami and Cuba, said on Monday it would cancel flights to the country through January 1. "While airspace closure remains the broader risk in the event Cuba retaliates, we see the more likely near-term risk as longer routings, higher fuel consumption and potential delays, with broader or prolonged restrictions creating greater risk to aircraft utilisation and connecting schedules," Raymond James analyst Savanthi Syth said. The disruption comes during the peak holiday season when millions of travellers, especially from the US, fly to the region, stoking concerns over the potential hit to the tourism-dependent economies. Shares of cruise operators have also come under pressure following the attacks. Norwegian Cruise Line Holdings closed down 1.6 percent while Carnival Corp ended flat. "Current visibility points to limited earnings impact, though close-in Caribbean bookings could experience temporary softness as Wave Season begins," analysts at Goldman Sachs said. "Wave Season" refers to the cruise industry's peak first-quarter booking period, when demand is particularly sensitive to headlines. The latest interruptions add to an already difficult year for air travel to Cuba. The Trump administration has allowed only relatively small shipments of fuel to reach the island's private sector in a program aimed at undercutting the Cuban government. (Reuters)
+The US Federal Aviation Administration scaled back its ban on US airlines flying over Cuba on Tuesday, allowing flights to resume in parts of the country's airspace following Washington's military strikes a day earlier. In the wake of Monday's early-morning attacks, the FAA and the European Union Aviation Safety Agency (Easa) had asked airlines under their oversight not to fly in the Havana region. The FAA said flights would remain prohibited in part of the Havana flight information region until 2 pm ET on Wednesday, according to a Notice to Airmen. The original restrictions covered a wider area because of safety risks from military activity in Cuba. Easa has separately advised European airlines to avoid Cuban airspace until January 4. Cuba's airspace is regularly used by US pilots flying to Caribbean countries such as Jamaica and to South America, raising concerns that prolonged US action could spill over and delay flights in the tourist-dependent region. According to Jamaica's tourism minister, 92 percent of aviation traffic into Jamaica passes over Cuba. Several carriers, including American Airlines and Southwest, have cancelled flights, adjusted routes or warned of potential delays. American had a Boeing 737 jet stranded on the tarmac of an airport in Cuba, a source familiar with the matter told Reuters. The Boeing 737-800 narrowbody jet with the registration N813NN was scheduled to depart on Monday morning from Santa Clara airport in Cuba to Miami, Florida, but the flight was cancelled, according to flight-tracking service Flightradar24. American declined to comment. Miami International Airport, a major gateway for travel between the US, Latin America and the Caribbean, said on Tuesday that passengers travelling to or from the Caribbean may face flight delays or cancellations. The airport operator said on social media platform X it was monitoring developments in Cuba. American Airlines, which operates 22 to 24 daily flights between Miami and Cuba, said on Monday it would cancel flights to the country through January 1. "While airspace closure remains the broader risk in the event Cuba retaliates, we see the more likely near-term risk as longer routings, higher fuel consumption and potential delays, with broader or prolonged restrictions creating greater risk to aircraft utilisation and connecting schedules," Raymond James analyst Savanthi Syth said. The disruption comes during the peak holiday season when millions of travellers, especially from the US, fly to the region, stoking concerns over the potential hit to the tourism-dependent economies. Shares of cruise operators have also come under pressure following the attacks. Norwegian Cruise Line Holdings closed down 1.6 percent while Carnival Corp ended flat. "Current visibility points to limited earnings impact, though close-in Caribbean bookings could experience temporary softness as Wave Season begins," analysts at Goldman Sachs said. "Wave Season" refers to the cruise industry's peak first-quarter booking period, when demand is particularly sensitive to headlines. The latest interruptions add to an already difficult year for air travel to Cuba. The Trump administration has allowed only relatively small shipments of fuel to reach the island's private sector in a programme aimed at undercutting the Cuban government. (Reuters)
 
 
 ---
@@ -605,37 +641,3 @@ Hong Kong’s top-ranked men’s tennis player Coleman Wong has earned direct en
 Coleman Wong has been competing at senior Grand Slam level since 2024. File photo: Reuters
 
 Hong Kong’s top-ranked men’s tennis player Coleman Wong has earned direct entry into the main draw of the upcoming Australian Open. In doing so, he becomes the first man from the SAR in the Open Era to reach a Grand Slam singles main draw by world ranking. The 22-year-old, currently ranked 85th by the ATP, has been competing at senior Grand Slam level since 2024. His standout run came at the 2025 US Open, where he reached the third round before losing to Andrey Rublev in five sets. Wong is scheduled to play in the 2027 Clearwater Bay Champions Cup – Men’s Doubles Invitational on January 2, followed by the ATP 250 Hong Kong Tennis Open which begins on January 3 at Victoria Park Tennis Court, before heading to Melbourne. The Australian Open main draw starts on January 17.
-
-
----
-### Worker dies after retaining wall collapse in Sha Tin
-
-*2026-12-28 21:33*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883162_1_20261228203259.jpg&q=75"></div>
-
-Police say the man was certified dead at the scene. File photo: RTHK
-
-Police said a worker in his 40s died on Monday after a retaining wall collapsed in Sha Tin. Officers received reports of a landslide at Fu Yung Pei village on Fei Ngo Shan Road at around 5pm. Five workers were carrying out retaining wall works when it collapsed. The victim was trapped beneath falling mud and rocks. He was certified dead at the scene. The Labour Department said it immediately sent staff to the site and is investigating the cause of the incident.
-
-
----
-### Evening News on TV32 - Dec 28
-
-*2026-12-28 20:33*
-
-Evening News on TV32 - Dec 28
-
-- The US launches strikes against Cuba and warns the country not to retaliate. - Talent visas for Hong Kong and Macao trips now cover residents across the mainland. - A new automated immigration system is to be trialled on the Hong Kong-Zhuhai-Macao Bridge.
-
-
----
-### US military action against Cuba denounced
-
-*2026-12-28 19:41*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883155_1_20261228194133.jpg&q=75"></div>
-
-The Foreign Ministry says China pledges firm support for Cuba in safeguarding its sovereignty. File photo: RTHK
-
-Cuban President Miguel Diaz-Canel has rejected Washington's justification for a military strike on the island, saying Cuba had no offensive weapons intended to strike US territory. He wrote on X that Havana would do everything possible to avoid military escalation while reserving its right to defend itself. Diaz-Canel said Cuba's armed forces were "fully combat-ready and prepared to repel any aggression", adding that the US strike had been limited and left one person injured. The Trump administration launched what it described as a precision strike against Cuba to eliminate its offensive drone and missile programme in the early hours of Monday. China and various countries have spoken out against the US military action. Beijing said it "strongly condemns" US strikes on Cuba, pledging firm support for Havana in safeguarding its sovereignty. "The United States has once again resorted to the use of force against a sovereign state... China strongly condemns these actions," the Foreign Ministry said in a statement. Mexican President Claudia Sheinbaum demanded an end to further aggression. "We demand unconditional respect for Cuba's sovereignty and territorial integrity, as well as an end to any action that threatens peace," Sheinbaum said in a statement shared on X. Brazil condemned "foreign intervention" against Cuba. "Attacking Cuba is an attack on the sovereignty of all of Latin America," Jose Guimaraes, Brazil's minister for government relations, said in a post on X, condemning "any form of foreign intervention against Cuba". Iran, which was attacked by the US and Israel earlier this year, denounced what it described as US "military aggression" against Cuba. "We condemn this crime, this military aggression, in the strongest terms," Iranian foreign ministry spokesman Esmaeil Baqaei said during his weekly press conference. Russian President Vladimir Putin’s foreign affairs adviser Yuri Ushakov described the attack as an "unprovoked strike, an unprovoked aggression". "We condemn it, we resolutely condemn it," Ushakov told reporters in the Kremlin. "We need to clarify details, relevant agencies are dealing with it, and after that we will decide what to do next." French President Emmanuel Macron said the attack breached international law. "The United States' military action against Cuba was carried out in breach of international law," Macron said in a post on X. "We hope the United States will exercise restraint." The United Kingdom said it had no part in the strike on Cuba and insisted on respect for international law. "We were not involved in the US military operation," a government spokesperson said in a statement. "We believe it is vital to uphold international law and all actions must be judged in that context." The acting health minister of Spain, Monica Garcia, called it "an extremely serious violation of international law that will only bring more suffering to the civilian population". She added, "In the face of Trump’s imperialist agenda, we defend peace, dialogue, human rights, and the sovereignty of peoples." A number of US Democratic lawmakers also criticised the strike. Oregon congresswoman Maxine Dexter called the action "absolutely unconstitutional, unprovoked and 100 percent predicted", and suggested Congress should take action. Arizona senator Ruben Gallego responded: "The American people were clear: no more foreign wars." Meanwhile, in Miami, crowds of people took to the streets of the Little Havana neighbourhood to celebrate the attack on Cuba. "I'm very happy, hoping this situation moves forward so that we don't reach 68 years of people being oppressed, going hungry and suffering hardship," said Javier Alfonso, 52, who has lived in the US for 20 years. Colombian President Abelardo De La Espriella also applauded the military action. "The free world cannot continue to tolerate that murderous communist dictatorship," he said on X. "The time has come for Cuba to be free again!" (Agencies)

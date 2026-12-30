@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://tfc-taiwan.org.tw/</id>
   <title>台灣事實查核中心 TFC</title>
-  <updated>2026-12-28T11:04:23+00:00</updated>
+  <updated>2026-12-30T04:30:30+00:00</updated>
   <author>
     <name>台灣事實查核中心 TFC</name>
   </author>
@@ -10,6 +10,45 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Ftfc-taiwan.org.tw.ico</icon>
   <subtitle>台灣事實查核中心 TFC 自動轉載 ─ 授權：非營利轉載授權（非標準 CC 條款）</subtitle>
+  <entry>
+    <id>https://tfc-taiwan.org.tw/2026-ai-trends-taiwan/</id>
+    <title>輝達「只租不賣」衝擊台廠？簡立峰總結2026AI劇變，看懂2027台灣紅利</title>
+    <updated>2026-12-30T04:30:32+00:00</updated>
+    <author>
+      <name>zhangyuteng</name>
+    </author>
+    <content type="html"><![CDATA[<p>前Google台灣董事總經理簡立峰總結2026年AI劇變，解析美中科技戰、AI泡沫、台灣產業紅利與職場洗牌關鍵。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F158166.jpg&q=75"/>
+</p>
+<p align="center"><em>Google台灣前董事總經理簡立峰接受查核中心Podcast訪問。</em>
+</p>
+<p>【跨年必聽！送給自己迎接2027年最重要的一堂AI趨勢課】
+</p>
+<p>告別2026、迎向2027，過去這一年AI的進化速度，連每天緊盯科技前沿的超級AI專家簡立峰都直言「超乎預期、像台語說的一暝大一寸，一口氣加快了20年」！從2026年5月起，AI直接跳過兩個世代——靠1萬顆GPU在3小時內解出722道數學難題，9月後更邁入自我迭代（RSI），有高達30%的進步是靠AI「自己修改自己」；矽谷知名加速器YC選拔的百大新創中，更一口氣冒出19家「一個人帶領一群AI員工」的一人公司！
+</p>
+<p>站在跨年分水嶺，我們邀請前Google台灣董事總經理簡立峰，帶你一次總結2026年的震撼變局，提前看懂2027年台灣產業、資安防線與職場的突圍關鍵：
+</p>
+<p>美中AI戰與台灣位置： 全球前沿模型前十名已不見中國模型，Google一個月連推五個新模型；簡立峰以三組神對仗點破局勢——「美國有天、中國有地；美國有雲、中國有端；美國有錢、中國有人。」身處非紅色供應鏈的台灣，正跟著美國走向未來世界，但也像太平洋上的海盜船，浪永遠很大。
+</p>
+<p>AI泡沫與「後黃仁勳時代」： 簡立峰將黃仁勳比喻為掌握核武關鍵的「奧本海默」。輝達九成多晶片賣給三大雲端巨頭，背後藏著新創租用與龐大硬體折舊壓力，AI泡沫要破了嗎？如果輝達對海外改採「只租不賣」、貨款得分五、六年收回，台廠會面臨砍價與庫存壓力，還是能靠Google TPU、AMD、Amazon自研晶片的多極需求守住毛利？
+</p>
+<p>台灣最致命的「第六缺」與主權AI： 五缺之外，台灣最缺「真正懂AI的人」。主權AI不必盲目蓋折舊快又難維護的資料中心，應鎖定法律、教育、醫療、文化四大領域建立評測與開放資料，並以租用算力（付Token費）彌平校園與學界的AI落差。
+</p>
+<p>白領洗牌vs.250萬新工作： 從工程師、律師到摩根士丹利省下三分之二財務人力，AI代理人與氛圍編碼（Vibe Coding）正重寫職場；但危機中也藏著大機會——微軟6萬人優退信背後，明確點名AI模型、資安、量子電腦、AI基礎建設4大部門絕不裁員，美國AI基建反而多出250萬個新工作！
+</p>
+<p>半夜銀行被盜轉是AI害的嗎？ 簡立峰特別揭開資安真相：AI確實找出PHP舊漏洞引發資安風波，但民眾看短影音誤載非正規Android App，遭木馬偵測「半夜睡覺時」攔截簡訊動態密碼盜轉，其實無關AI，而是個人防範與銀行App安全環境偵測的漏洞！
+</p>
+<p>為何英印白領告急、台灣卻逆勢受益？ 同樣承接美國外包，英國知識型外包受創，畢業生職缺只剩十年前的15%（學歷越高越慘）；印度軟體外包受衝擊，青年失業率飆至40%；台灣則靠硬體外包成為AI時代受益者！但中小企業別只把AI當個人工具，必須啟動流程再造、把一人創業的效率帶進組織。
+</p>
+<p>跨年連假，跟著《新聞真假掰》與簡立峰總結2026、預約2027的領先視野，假訊息ByeBye！
+</p>
+<p>來　賓｜ 簡立峰（Google台灣前董事總經理）
+</p>]]></content>
+    <link href="https://tfc-taiwan.org.tw/2026-ai-trends-taiwan/"/>
+    <summary>前Google台灣董事總經理簡立峰總結2026年AI劇變，解析美中科技戰、AI泡沫、台灣產業紅利與職場洗牌關鍵。</summary>
+    <published>2026-12-30T04:30:30+00:00</published>
+  </entry>
   <entry>
     <id>https://tfc-taiwan.org.tw/top10_20261221_20261227/</id>
     <title>【2026/12/21-2026/12/27】闢謠TOP10</title>
@@ -4670,34 +4709,5 @@
     <link href="https://tfc-taiwan.org.tw/top10_20260817_20260823/"/>
     <summary>過去一週，台灣社群傳言樣態多元，包含AI生成影片、地方食安傳言，到冒用知名品牌的詐騙與長年流傳的健康謠言等。其中，有AI生成內容講述地方特產有「10大地雷」，利用原本就容易引發焦慮的食安議題，再創社群話題。</summary>
     <published>2026-08-24T08:15:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://tfc-taiwan.org.tw/job-offer-tfc-coordinator-education/</id>
-    <title>（已徵得）【徵才】教育部門 - 教育專員／助理教育專員（約聘）</title>
-    <updated>2026-12-24T03:58:32.358427+00:00</updated>
-    <author>
-      <name>zhangyuteng</name>
-    </author>
-    <content type="html"><![CDATA[<p>台灣事實查核中心誠徵教育專員／助理教育專員。 （已徵得）【徵才】教育部門 - 教育專員／助理教育專員（約聘）
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F154174-1.png&q=75"/>
-</p>
-<p>2026年8月28日更新，原「教育專員／助理教育專員（特約）」職缺，為避免求職者誤解為接案性質，更新為「教育專員／助理教育專員（約聘）」。 本職缺為全職月薪制（享完整勞健保與員工福利），聘期為一年專案。專案期滿將視專案延續性及個人表現，優先評估轉任正式職缺。
-</p>
-<p>請從《新聞真假掰》Podcast節目中，選擇一集你認為最適合製作成短影音的內容，擷取其中一段重點，製作一支 1 分鐘以內的直式短影音。
-</p>
-<p>• 地點：台北市中正區青島東路9號6樓之1（須進辦公室） • 時段：10:00-18:00，彈性上下班，週休二日。經主管同意每週可安排 1 天遠距工作；需配合業務得支援週末不定期活動出差（出差補休依規定辦理） • 薪資：助理教育專員$35,000起、教育專員$40,000元起（依學經歷與作品集面議，享勞健保與勞退） • 性質：定期契約
-</p>
-<p>請寄送以下資料至： [email protected]
-</p>
-<p>請檢附履歷自傳（兩頁以內）、作品集與聯絡方式。
-</p>
-<p>信件主旨請註明：「應徵TFC教育部門 – 教育專員／助理教育專員－你的姓名」 先到先審，資格符合者兩周內將通知面試；未錄取則不另行通知。
-</p>
-<p>了解更多： 台灣事實查核中心官網 ／《 新聞真假掰 》節目
-</p>]]></content>
-    <link href="https://tfc-taiwan.org.tw/job-offer-tfc-coordinator-education/"/>
-    <summary>台灣事實查核中心誠徵教育專員／助理教育專員。 （已徵得）【徵才】教育部門 - 教育專員／助理教育專員（約聘）</summary>
-    <published>2026-08-24T04:48:23+00:00</published>
   </entry>
 </feed>

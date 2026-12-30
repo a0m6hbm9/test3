@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T03:24:29+00:00</updated>
+  <updated>2026-12-30T03:43:45+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,24 +31,24 @@
     <published>2026-12-30T01:33:11+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o</id>
-    <title>UK 'can't support' US strikes on Cuba, says Burnham</title>
-    <updated>2026-12-29T15:51:58+00:00</updated>
-    <content type="html"><![CDATA[<p>The prime minister says the UK government has not seen evidence that would justify the US's military action.
+    <id>https://www.bbc.co.uk/news/articles/crx22gw8891wo</id>
+    <title>Cubans tell of anxiety and fears over what could follow US strikes</title>
+    <updated>2026-12-29T21:34:32+00:00</updated>
+    <content type="html"><![CDATA[<p>The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o"/>
-    <summary>The prime minister says the UK government has not seen evidence that would justify the US's military action.</summary>
-    <published>2026-12-29T15:51:58+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/crx22gw8891wo"/>
+    <summary>The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.</summary>
+    <published>2026-12-29T21:34:32+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw3dd82971jgo</id>
     <title>Google says cutting-edge AI code stolen in Christmas hack</title>
-    <updated>2026-12-30T03:24:29+00:00</updated>
+    <updated>2026-12-30T03:43:45+00:00</updated>
     <content type="html"><![CDATA[<p>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo"/>
     <summary>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.</summary>
-    <published>2026-12-30T03:24:29+00:00</published>
+    <published>2026-12-30T03:43:45+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo</id>
@@ -61,14 +61,14 @@
     <published>2026-12-29T23:45:50+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o</id>
-    <title>Why the world's seemingly unshakeable powers may be more fragile than they look</title>
-    <updated>2026-12-25T00:02:53+00:00</updated>
-    <content type="html"><![CDATA[<p>Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.
+    <id>https://www.bbc.co.uk/news/articles/cw300l7240gdo</id>
+    <title>The end of the world? Why some experts are worried - and others aren't</title>
+    <updated>2026-12-30T01:03:49+00:00</updated>
+    <content type="html"><![CDATA[<p>2026 saw apocalyptic predictions about the end of the world. What are the real threats?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o"/>
-    <summary>Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.</summary>
-    <published>2026-12-25T00:02:53+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cw300l7240gdo"/>
+    <summary>2026 saw apocalyptic predictions about the end of the world. What are the real threats?</summary>
+    <published>2026-12-30T01:03:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1dd4z990keo</id>
@@ -151,6 +151,16 @@
     <published>2026-12-29T15:03:20+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o</id>
+    <title>UK 'can't support' US strikes on Cuba, says Burnham</title>
+    <updated>2026-12-29T15:51:58+00:00</updated>
+    <content type="html"><![CDATA[<p>The prime minister says the UK government has not seen evidence that would justify the US's military action.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o"/>
+    <summary>The prime minister says the UK government has not seen evidence that would justify the US's military action.</summary>
+    <published>2026-12-29T15:51:58+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6p99y8k31xgo</id>
     <title>Why US strike on Cuba won't play out like its attack on Venezuela</title>
     <updated>2026-12-29T18:35:25+00:00</updated>
@@ -169,16 +179,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o"/>
     <summary>The US "precision strike" on Havana marks a new escalation in a rivalry that has lasted more than six decades.</summary>
     <published>2026-12-29T15:02:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6d99q3lgje4o</id>
-    <title>Trump said Cuba's drones and weapons were a threat - what do analysts believe?</title>
-    <updated>2026-12-29T02:49:28+00:00</updated>
-    <content type="html"><![CDATA[<p>Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6d99q3lgje4o"/>
-    <summary>Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.</summary>
-    <published>2026-12-29T02:49:28+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>

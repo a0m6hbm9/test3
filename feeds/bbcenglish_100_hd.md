@@ -14,17 +14,17 @@ The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distan
 
 
 ---
-### UK 'can't support' US strikes on Cuba, says Burnham
+### Cubans tell of anxiety and fears over what could follow US strikes
 
-*2026-12-29 15:51*
+*2026-12-29 21:34*
 
-The prime minister says the UK government has not seen evidence that would justify the US's military action.
+The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.
 
 
 ---
 ### Google says cutting-edge AI code stolen in Christmas hack
 
-*2026-12-30 03:24*
+*2026-12-30 03:43*
 
 The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
 
@@ -38,11 +38,11 @@ Rob Cross produces stunning display to end Beau Greaves' World Darts Championshi
 
 
 ---
-### Why the world's seemingly unshakeable powers may be more fragile than they look
+### The end of the world? Why some experts are worried - and others aren't
 
-*2026-12-25 00:02*
+*2026-12-30 01:03*
 
-Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.
+2026 saw apocalyptic predictions about the end of the world. What are the real threats?
 
 
 ---
@@ -110,6 +110,14 @@ While some Americans have welcomed the military action, others worry about the p
 
 
 ---
+### UK 'can't support' US strikes on Cuba, says Burnham
+
+*2026-12-29 15:51*
+
+The prime minister says the UK government has not seen evidence that would justify the US's military action.
+
+
+---
 ### Why US strike on Cuba won't play out like its attack on Venezuela
 
 *2026-12-29 18:35*
@@ -123,14 +131,6 @@ The US military action in Havana comes almost a year after the country seized Ve
 *2026-12-29 15:02*
 
 The US "precision strike" on Havana marks a new escalation in a rivalry that has lasted more than six decades.
-
-
----
-### Trump said Cuba's drones and weapons were a threat - what do analysts believe?
-
-*2026-12-29 02:49*
-
-Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
 
 
 ---

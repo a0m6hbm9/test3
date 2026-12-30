@@ -12,7 +12,7 @@ Russia struck the Ukrainian capital of Kyiv shortly after midnight. Three people
 
 *2026-12-30 01:00*
 
-The F-16 jets belong to the 162nd Wing, a unit of the Arizona Air National ‌Guard. Both pilots escaped without apparent injuries.
+The F-16 jets, which belong to the Taiwanese Air Force, were in Arizona for training exercises. Both pilots escaped without apparent injuries.
 
 標籤：News
 

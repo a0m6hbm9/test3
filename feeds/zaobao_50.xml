@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.zaobao.com.sg/</id>
   <title>聯合早報（新報業媒體信託 SPH Media）</title>
-  <updated>2026-12-30T11:26:27+08:00</updated>
+  <updated>2026-12-30T12:34:13+08:00</updated>
   <author>
     <name>聯合早報（新報業媒體信託 SPH Media）</name>
   </author>
@@ -10,6 +10,44 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.zaobao.com.sg.ico</icon>
   <subtitle>聯合早報（新報業媒體信託 SPH Media） 自動轉載 ─ 授權：版權屬新報業媒體信託（SPH Media Trust）所有</subtitle>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/singapore/story20261230-10223565</id>
+    <title>能源成本回涨 明年首季住家电价煤气价双双上调</title>
+    <updated>2026-12-30T12:34:13+08:00</updated>
+    <author>
+      <name>周岳翔</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2599044cd1fab84cfd9a1ac563fa412b57a320d8776b93484189fa0dd82c074e%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>新加坡能源集团星期三（12月30日）公布的最新电价，明年1月1日至3月31日的住家受管制电价为每千瓦时30.68分，较今年第四季的每千瓦时28.59分上调7.3%。 （吴先邦摄）</em>
+</p>
+<p>由于能源成本回涨，新加坡住家 电价 和煤气价格明年第一季双双上调，增幅分别为7.3%和4.1%。其中，住家电价升至每千瓦时30.68分， 煤气 价格则升至每千瓦时22.32分。
+</p>
+<p>新加坡能源集团 星期三（12月30日）公布的最新电价显示，明年1月1日至3月31日的住家受管制电价为每千瓦时30.68分，较今年第四季的每千瓦时28.59分上调7.3%（2.09分）。四房式组屋家庭平均每月电费将增加7.86元（不含消费税）。
+</p>
+<p>连同非住家用户在内，明年首季的整体电价与今年第四季相比，将平均上调7.5%，即每千瓦时上调2.09分。
+</p>
+<p>新能源根据 能源市场管理局 的指导原则调整每个季度的电费。每一季的能源成本，是根据前一季度首两个半月的天然气平均价格制定。明年首季能源成本上调，主要是受中东局势加剧影响，推高今年10月1日至12月15日的天然气价格。
+</p>
+<p>城市能源（City Energy）星期三也宣布，明年首季的煤气价格（不含消费税）每千瓦时上调4.1%，即0.87分，从21.45分升至22.32分。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F65aca0d46abecfe8caa9c73ee1d342da58f1818ddd29950de35c9ad43eea6d09&q=75"/>
+</p>
+<p align="center"><em>分析：明年受管制电价料先涨后跌 中东局势改善为前提</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb761ab8fd3bc06bfbd6cb719602efa25225d6bfb741a80f233c23baa73fdf9ef&q=75"/>
+</p>
+<p align="center"><em>SunCable海底电缆路线大致敲定 约2035年可从澳洲输电至新加坡</em>
+</p>
+<p>美以伊军事冲突今年2月底爆发后， 中东局势 左右全球燃料价格。本地住家电价从今年首季每千瓦时26.71分连升两个季度，涨至第三季的31.91分，创下新高。由于能源成本回落，本地住家受管制电价今年第四季虽然降至28.59分，但仍高于中东冲突前的26.71分。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/singapore/story20261230-10223565"/>
+    <summary>由于能源成本回涨，新加坡住家电价和煤气价格明年第一季双双上调，增幅分别为7.3%和4.1%。其中，住家电价升至每千瓦时30.68分，煤气价格则升至每千瓦时22.32分。</summary>
+    <category term="新加坡能源集团"/>
+    <category term="电价"/>
+    <category term="煤气"/>
+    <published>2026-12-30T12:34:13+08:00</published>
+  </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261230-10223358</id>
     <title>平价超市鸡蛋和冷冻鸡肉优惠价 延至明年2月底</title>
@@ -548,46 +586,92 @@
     <published>2026-12-29T21:22:32+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/singapore/story20261229-10221353</id>
-    <title>殡葬业者伸援手 为坠海马国男子办理身后事</title>
-    <updated>2026-12-29T16:22:07.491746+00:00</updated>
+    <id>https://www.zaobao.com.sg/news/china/story20261230-10223688</id>
+    <title>中国下达首批890亿人民币资金支持设备更新和以旧换新</title>
+    <updated>2026-12-30T12:32:00+08:00</updated>
     <author>
-      <name>黄俊贤</name>
+      <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F13b1ad2166844d21cb0613ff8937d81f25d29c574ed57119fffb874eb10c21cd%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb315af386de0a627f5673c9fe259ac194dbbe0db01ccdf691dac619043ecadf7%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p align="center"><em>吴厚意的母亲星期二在亲友陪同下到本地领取他的遗体并在当晚火化后，把骨灰带回马来西亚。 （受访者提供）</em>
+<p>中国（南昌）智能穿戴产业对接活动12月26日在江西南昌举行，展示的智能手表（手环）、智能眼镜等已纳入消费品以旧换新补贴范围。 （中新社）
 </p>
-<p>21岁马来西亚籍男子浮尸德光岛外海 ，其母亲于星期二（12月29日）在本地殡葬业者的协助下，来新认领儿子遗体后安排火化。
+<p>中国国家发展改革委下达2027年第一批超长期特别国债资金，共安排约890亿元（人民币，下同，约171亿新元），用于支持设备更新和消费品以旧换新。
 </p>
-<p>《联合早报》星期一（28日） 报道 ，柔佛河大桥于上星期五圣诞节（25日）凌晨发生男子跳桥事故， 柔佛 当局随后展开搜救行动但徒劳无功。到了隔天下午3时许，我国警方接到通报，指德光岛外海发现一具男性浮尸。警员到场后捞起尸体，当场证实男子已经死亡。
+<p>国家发改委星期三（12月30日）在官网公布，首批约490亿元资金将支持住宅老旧电梯、工业、交通运输、教育、医疗、检验检测等领域约2500个设备更新项目。
 </p>
-<p>据本报了解，死者是21岁的吴厚意，已婚且育有一名刚出世不久的孩子。其母亲接到消息后，在亲友的陪同下于星期二到我国认领儿子遗体。
+<p>另外，国家发改委下达首批400亿元资金支持消费品以旧换新，支持地方抓紧启动实施2027年以旧换新政策，以满足元旦和春节假期的消费需求。
 </p>
-<p>死者家境困难，母亲经介绍向郑海船生命礼仪（Direct Funeral Services）殡葬公司求助，郑海船得知后也义不容辞地伸出援手，义务为死者办理身后事，安排母亲在星期二中午到中央医院殓尸房认领尸体，并于同一天晚上7时25分在万礼进行火化。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0471c97d3e8bf078df898c7ad6c5965ae34447cfd8e1e93a53a14c8667e50465&q=75"/>
-</p>
-<p align="center"><em>圣诞节从柔佛河大桥坠海后失踪 21岁马国男子浮尸德光岛外海</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F81a0e99ab7469d5249dacde1261bd041d6e34b19b24d3f37107f00f2949ec3db&q=75"/>
-</p>
-<p align="center"><em>义顺水坝惊现男子遗体 初步调查排除他杀</em>
-</p>
-<p>根据早前报道，死者于上星期三（23日）离开我国之后便没有入境记录。警方在寻获遗体后，已联系马来西亚皇家警察，以进一步了解事件的相关情况。
-</p>
-<p>粗略估算，柔佛河大桥至德光岛北岸的直线距离大约14公里。尸体相信在海里漂移了超过14公里之后，才在我国海域被人发现。
+<p>国家发展改革委说，下一步将加强项目和资金监管，加快设备更新项目建设，并合理把握以旧换新工作节奏，均衡有序使用中央资金，持续释放政策效能。
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/singapore/story20261229-10221353"/>
-    <summary>21岁马来西亚籍男子浮尸德光岛外海，其母亲于星期二（12月29日）在本地殡葬业者的协助下，来新认领儿子遗体后安排火化。</summary>
-    <category term="民生民声"/>
-    <category term="殡葬业"/>
-    <published>2026-12-29T21:18:42+08:00</published>
+    <link href="https://www.zaobao.com.sg/news/china/story20261230-10223688"/>
+    <summary>中国国家发展改革委下达2027年第一批超长期特别国债资金，共安排约890亿元（人民币，下同，约171亿新元），用于支持设备更新和消费品以旧换新。</summary>
+    <category term="发改委"/>
+    <category term="国债"/>
+    <category term="中国"/>
+    <published>2026-12-30T12:32:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20261230-10223905</id>
+    <title>国台办：一个中国原则是中美关系政治基础</title>
+    <updated>2026-12-30T12:05:50+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88648a0e1d9d46d70cf6e8da7a7e6c448c2c9038fff14338cff9bb856ebaa14d%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>中国国务院台湾事务办公室星期三（12月30日）在北京举行例行新闻发布会，发言人朱凤莲回答记者提问。 （中新社）</em>
+</p>
+<p>针对台湾方面批评美国总统特朗普有关“台湾是中国一部分”的言论，中国大陆国台办回应称，“台湾是中国的一部分，一个中国原则是中美关系的政治基础”。
+</p>
+<p>中国大陆国务院台湾事务办公室星期三（12月30日）举行例行新闻发布会，发言人朱凤莲答记者问时说：“世界上只有一个中国，台湾是中国的一部分，一个中国原则是中美关系的政治基础。”
+</p>
+<p>她批评民进党当局罔顾“台湾是中国一部分”的历史和法理事实，公然挑战国际社会坚持一个中国的普遍共识，完全是“蚍蜉撼树”。
+</p>
+<p>朱凤莲说，有关事实也再次证明，台独是绝路，倚外谋独是痴心妄想。
+</p>
+<p>美国媒体此前报道，白宫在圣诞假期以特朗普名义向共和党籍议员发简讯，称台湾是中国的一部分，质疑限制先进人工智能（AI）晶片出口到中国大陆有何意义。特朗普星期天（27日）又在社媒发文，将台湾生产的晶片称为“中国制造”。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd4c20129ae3c99057d8af1bc0b3aa4d73241d6316bfe39588fd0ff1f5e3a0d68&q=75"/>
+</p>
+<p align="center"><em>隔空回应特朗普 赖清德：台湾就是台湾</em>
+</p>
+<p>台湾总统赖清德星期二（29日）以“台湾就是台湾”隔空回应。台湾外交部发言人萧光伟同日指出，特朗普的说法有误，并重申“中华民国台湾和中华人民共和国互不隶属”。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20261230-10223905"/>
+    <summary>针对台湾方面批评美国总统特朗普有关“台湾是中国一部分”的言论，中国大陆国台办回应称，“台湾是中国的一部分，一个中国原则是中美关系的政治基础”。</summary>
+    <category term="国台办"/>
+    <category term="民进党"/>
+    <category term="特朗普"/>
+    <published>2026-12-30T12:05:50+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20261230-10223859</id>
+    <title>中国军方在黄岩岛开展战备警巡 今年最后一次</title>
+    <updated>2026-12-30T11:57:41+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1055c400cf01a545c11a2cd62dd76f461daac4a1972f91264f8ff15bb82d5095%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p>中国解放军南部战区星期三（12月30日）在黄岩岛（菲律宾称斯卡伯勒浅滩）领海和周边海空域，开展战备警巡。图为一艘中国海警船2017年在黄岩岛附近海域巡逻。 （路透社档案照片）
+</p>
+<p>中国解放军南部战区星期三（12月30日）在黄岩岛（菲律宾称斯卡伯勒浅滩）领海和周边海空域，开展战备警巡。
+</p>
+<p>“南部战区”微信公众号报道上述消息，并指自12月以来，战区部队组织海空兵力持续加强黄岩岛领海周边海空域巡逻警戒，进一步强化有关海空域管控力度，有力有效应对各类侵权挑衅行径，坚决捍卫国家主权安全，坚定维护南中国海地区和平稳定。
+</p>
+<p>“南部战区”还发布视频，回顾今年在黄岩岛开展的多次战备警巡。视频以“山河无恙，明年再见”作结，意味着此次是年内最后一次警巡。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20261230-10223859"/>
+    <summary>中国解放军南部战区星期三（12月30日）在黄岩岛（菲律宾称斯卡伯勒浅滩）领海和周边海空域，开展战备警巡。</summary>
+    <category term="南中国海"/>
+    <category term="黄岩岛"/>
+    <published>2026-12-30T11:57:41+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261230-10223251</id>
     <title>人民币兑美元中间价逾四年来首次升破6.7关口</title>
-    <updated>2026-12-30T11:26:00+08:00</updated>
+    <updated>2026-12-30T03:26:00+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -812,130 +896,124 @@
     <published>2026-12-30T09:21:55+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261230-10222860</id>
-    <title>中国国航因空域风险取消飞往古巴航班</title>
-    <updated>2026-12-30T01:09:40+00:00</updated>
+    <id>https://www.zaobao.com.sg/news/world/story20261230-10223889</id>
+    <title>涉贬损言论风波 Meta AI主管公开致歉</title>
+    <updated>2026-12-30T12:11:55+08:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7bf26d9b46c92d29cabfdacf6f80a6e62ccfcbc45f88f53ad2474f3488d68937%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffaf24ebed1bf05f8cf44203669e22ff1365d04b37faaff014bada289fed5b473%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p align="center"><em>中国国际航空以空域安全风险为由，取消原定星期三（12月30日）从北京经马德里飞往哈瓦那的航班。图为中国国航2024年5月恢复飞往古巴的航班，复航首班客机降落在古巴首都哈瓦那的何塞·马蒂国际机场。 （路透社档案照片）</em>
+<p align="center"><em>Meta人工智能主管汪滔去年在Meta与Scale AI达成140亿美元交易后加入Meta。 （路透社）</em>
 </p>
-<p>美国对古巴首都哈瓦那发动军事打击后，中国国际航空以空域安全风险为由，取消原定星期三（12月30日）从北京经马德里飞往哈瓦那的航班。
+<p>Meta人工智能（AI）主管汪滔周二就去年在私人场合使用歧视残障人士的贬损性词汇及“挑衅性”言论公开道歉。
 </p>
-<p>中国国航官网显示，CA865航班的北京至马德里、马德里至哈瓦那两个航段均已取消。这趟航班原定星期三凌晨从北京起飞，在马德里经停约两小时后，于当地时间当天晚间抵达哈瓦那。
+<p>据法新社报道，《纽约时报》刊登了汪滔（Alexandr Wang）出席私人会议的节录，并称审阅了长达45分钟的录音。当时29岁的汪滔面对满屋子初创企业创始人说：“我们真是有些弱智（retards）。人类太蠢了（so stupid）。AI在创建企业方面肯定会比人类更强。”
 </p>
-<p>综合路透社和《南华早报》报道，这趟航班星期二（29日）下午仍列在航班时刻表上。国航前一天曾说，“能否执飞取决于事态发展”。国航也说，最近一次往返哈瓦那的航班已在袭击发生前完成。
+<p>汪滔星期二（12月29日）在X平台发文道歉，称相关言论“完全愚蠢且错误”，对此事难辞其咎。
 </p>
-<p>美国在古巴时间星期一（28日）凌晨约3时（新加坡时间星期一下午3时）对哈瓦那发动军事打击。中国外交部和中国驻古巴大使馆当天提醒中国公民近期暂勿前往古巴。
+<p>AI急速发展引发的治理与风险争论持续升温。业内人士与外部批评者呼吁放缓节奏，部分从业者甚至担忧末日风险。
 </p>
-<p>目前，中国国航是唯一运营赴古巴定期航班的中国航空公司。今年9月下旬至10月中旬，国航也曾取消这条航线的航班。中国驻古巴大使馆当时说，航班因技术原因取消。
+<p>至于是否将控制权交予自主AI，Anthropic首席执行官阿莫代伊与OpenAI首席执行官奥尔特曼均曾公开反对。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdba91509b71618038bc6fcd1996e9d75b881e358238f7c61ea9359cf87c6e5e0&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc8e5ab808b4970bde73a76f6e7a0643a64b1b2fac4d8b349c50b56ae9101160&q=75"/>
 </p>
-<p align="center"><em>王毅谴责美国空袭古巴 预告将让一切强权霸凌破产</em>
+<p align="center"><em>研究员指AI巨头为赶推新品降低安全标准</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc83ff673d292bfdd4970ab4760e7cbd25c8d21dd09ff03b14b8628f3acbaf18&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F61db66eaf4651d5f88b46bde84e85424a3a3a8f05e1402130a51c357fe83e69a&q=75"/>
 </p>
-<p align="center"><em>美对古巴动武惹众怒 欧洲盟友与中俄齐斥违国际法</em>
+<p align="center"><em>指威胁隐私 荷兰法院叫停Meta智能眼镜销售</em>
 </p>
-<p>中国旅客在古巴接待的外国旅客中占比较小，人数在2018年达到4万9944人的峰值。2024年，古巴对中国旅客实行免签，国航恢复航班，赴古巴的中国旅客人数回升至2万6760人。今年首11个月，赴古巴的中国旅客减至1万1521人，约为去年同期的一半。
+<p>汪滔的私下发言则被认为暗示生产力正从人类向AI不可逆转地转移，恐将导致大规模失业。不少科技界人士主张，在理想情况下以AI驱动经济产出的全民基本收入作为权衡。
+</p>
+<p>汪滔去年在Meta与Scale AI达成140亿美元交易后加入Meta。他曾坦言担忧科技巨头掏空整个人类社会与经济，但仍因看重Meta庞大的全球覆盖面而离开Scale转投Meta。
+</p>
+<p>对于最新争议，他辩称节录遭断章取义，并强调实验室正致力缓解AI风险。
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261230-10222860"/>
-    <summary>美国对古巴首都哈瓦那发动军事打击后，中国国际航空以空域安全风险为由，取消原定星期三（12月30日）从北京经马德里飞往哈瓦那的航班。</summary>
-    <category term="中国"/>
-    <category term="古巴"/>
-    <category term="美国"/>
-    <published>2026-12-30T09:09:40+08:00</published>
+    <link href="https://www.zaobao.com.sg/news/world/story20261230-10223889"/>
+    <summary>Meta人工智能（AI）主管汪滔周二就去年在私人场合使用歧视残障人士的贬损性词汇及“挑衅性”言论公开道歉。</summary>
+    <category term="Meta"/>
+    <category term="人工智能"/>
+    <category term="道歉"/>
+    <published>2026-12-30T12:11:55+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261230-10222792</id>
-    <title>手机冰箱电视等明年退出中国国补范围</title>
-    <updated>2026-12-30T00:41:12+00:00</updated>
+    <id>https://www.zaobao.com.sg/news/world/story20261230-10223511</id>
+    <title>网传中国MERS“大规模暴发” 旧防疫视频被冒充疫情现场</title>
+    <updated>2026-12-30T11:40:46+08:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e04375797b4583da5fef863dd64ff6efa3070f1fda41cca2c944bf581ab8f60%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f99e7df4402ff845caefbaa7a64dd8e6da53cc3a86d0d7a9c1073763bd29c1c%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p align="center"><em>手机、平板电脑、冰箱、电视等产品明年不再纳入中国中央财政统一补贴范围。图为12月10日，市民在京东MALL上海七宝店选购数码产品。 （中新社）</em>
+<p align="center"><em>中国新疆通报三起中东呼吸综合征（MERS）确诊病例后，多段防护服人员聚集的视频在社交媒体流传，被用来声称当地疫情已“大规模暴发”。 （视频截图）</em>
 </p>
-<p>中国调整消费品以旧换新政策，手机、平板电脑、冰箱、电视等产品2027年不再纳入中央财政统一补贴范围。
+<p>中国新疆通报三起中东呼吸综合征（MERS）确诊病例后，多段防护服人员聚集的视频在社交媒体流传，被用来声称当地疫情已“大规模暴发”。
 </p>
-<p>中国国家发展改革委、财政部星期二（12月29日）公布2027年大规模设备更新和消费品以旧换新政策。根据央视《新闻联播》报道，冰箱、电视、手机等品类明年不再纳入补贴范围。
+<p>SPH事实核查组“非查不可” 发现，其中一些画面来自数年前的新冠防疫行动，还有一段视频的较早发布版本注明由人工智能（AI）生成，不能作为这次疫情的现场证据。
 </p>
-<p>第一财经报道，手机自2025年首次纳入国补范围，消费者购买符合条件的手机，可按最终销售价格的15%获得补贴，每件最高补贴500元（人民币，下同，约96新元），2026年继续实施。
+<p>MERS病例本身属实。世界卫生组织（WHO）12月20日通报，中国在12月18日向该组织报告新疆乌鲁木齐三起实验室确诊病例，其中一人死亡。当时尚未发现三名患者之间有明确的流行病学关联，感染来源及传播途径仍在调查。
 </p>
-<p>报道引述手机厂商人士称，企业已按没有国补的情况制定营销方案。随着全国统一补贴退出，厂商需要更多依靠自身促销、渠道优惠和以旧换新活动维持市场需求。
+<p>辨明网传视频的出处，有助于判断相关说法是否有据，但旧视频被错用，并不意味着疫情风险可以排除。WHO在上述通报中指出，已完成随访的接触者中未发现续发病例，但仍不能排除新增病例或尚未被发现的传播。
 </p>
-<p>补贴退出之际，中国手机市场已经面临下行压力。中国信息通信研究院数据显示，2026年11月，中国国内市场手机出货量同比下降30.7%；今年前11个月累计出货量同比下降15.2%。
+<p>一则12月23日发布的X平台帖文声称，中国西北某城市MERS已全面暴发，大批医护人员穿上防护服。附带视频从高处拍摄，可见许多身穿白色全身防护服的人员聚集在建筑物之间。 截至12月30日，该帖文至少获得25万次浏览和1,300次转发。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f813e2e0d10c1cb7756565a3fdb1feabb6f4087f9ebf78b79d5ae05f730b284&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1b9240e59cfbc7138d3ea2b4967b056ad62799a569ef29a4869fc9675e20a893&q=75"/>
 </p>
-<p align="center"><em>中国调整明年以旧换新政策 新购新能源车最高补1.3万人民币</em>
+<p align="center"><em>一则12月23日发布的X平台帖文声称，中国西北某城市MERS已全面暴发，大批医护人员穿上防护服。（X截图）</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4722fadfff85c12b58b28de1dd18f43f48ab83efe12b8ef0a570e21fbb653b3&q=75"/>
+<p>这段画面实际上早在2022年4月就已出现。
 </p>
-<p align="center"><em>中国前11个月以旧换新带动销售超2.2万亿元 低于去年同期</em>
+<p>据法新社12月25日发表的核查报道，调查人员通过反向图片搜索找到2022年4月16日发布的抖音视频，并结合当天另一段视频中可见的建筑名称，将地点确认为浙江省金华市楼家村党群服务中心。
 </p>
-<p>第一财经分析，过去两年国补在一定程度上降低消费者购机成本，尤其对中端手机和价格敏感型消费群体形成支撑。补贴退出后，在成本上涨、市场竞争加剧的情况下，手机厂商将面临平衡产品定价、出货规模和利润的压力。
+<p>当地2022年4月18日的新闻报道也显示，金华市当局当月15日起转移包括楼家村在内的多个地区居民，进行新冠疫情隔离。视频记录的是当年的防疫行动，并非此次新疆MERS病例通报后的现场。
 </p>
-<p>中国国家信息中心经济预测部副研究员袁剑琴分析，受前期需求集中释放和高基数影响，传统家电、家装家居等耐用品的潜在更新需求逐步消化，补贴对新增消费的撬动作用趋于减弱。
+<p>相同视频也在X平台的其他帖文中流传，并附有类似说法，有中文、日文、印地文、印尼文和越南文等版本。
 </p>
-<p>她认为，2027年应根据宏观经济形势、实施绩效和财政承受能力，合理确定不同品类的支持期限和退坡节奏，对手机、家电等政策边际效应下降较大的品类逐步退出补贴。
+<p>一则英文版Facebook Reels短视频也使用了同一段视频，并配上“对中国西北部爆发MERS-CoV疫情的担忧！”的文字。 这类虚假信息通过使用旧视频素材，误导大众对中国当前MERS疫情严重程度的判断。
+</p>
+<p>另一则声称MERS“正在中国传播”的X帖文，将街道防护服人员、医院病患、飞机旁消毒和室内防护服人员四段画面拼在一起。然而，这些片段不能共同证明中国当前的MERS疫情规模。
+</p>
+<p>斯里兰卡核查机构Fact Crescendo追溯发现，飞机旁乘客接受喷洒消毒的片段，拍摄于2020年2月印尼从武汉撤侨后抵达巴淡岛时；室内大量防护服人员站在成排桌子之间的画面，则至少在2022年11月已出现，当时帖文将其描述为重庆防疫人员培训。
+</p>
+<p>至于医院挤满病患的片段，该机构未能确认拍摄时间和地点，也没有证据证明画面与此次MERS病例有关。出处未明的医院画面，不能用来证明MERS造成医院爆满；同样，也不能据此确定片中病人的疾病。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F58bc6c352d302bd80902fa363305e492e4b0ce8655588acf6f068c02d080b83a&q=75"/>
+</p>
+<p align="center"><em>声称MERS“正在中国传播”的X平台帖文截图，使用了旧素材且未经核实的视频画面。（X截图）</em>
+</p>
+<p>上图逆时针方向来看：街道上众多白色防护服人员的画面也来自于2022年4月的旧视频，仍可见日期水印。AFP定位为浙江金华市，Fact Crescendo则未独立确认具体地点。飞机乘客接受喷洒消毒的片段是2020年2月印尼从武汉撤侨后在巴淡岛的防疫画面，并非当前中国MERS现场。大量防护服人员站在一排排桌子之间是2022年11月重庆防疫期间的旧视频；现以TikTok英文字幕视频等形式重新传播。医院挤满病患的画面尚未定位拍摄日期及地点，也没有证据证明与此次MERS病例有关。
+</p>
+<p>该帖文还声称，每100名感染者中有37人死亡。世界卫生组织（WHO）确实将死亡率列为约37%，但WHO指出这一数据仅适用于经实验室确认的病例，而且可能高估了实际死亡率，因为病情较轻的病例往往未被发现。
+</p>
+<p>另一则X帖文以“中国爆发MERS-CoV病毒疫情”为题，附上一段白色防护服人员站在庭院和车辆之间的视频。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe622da14764bff9d074360068ac495d06714505ad392c1b34f53fef82c9ac60e&q=75"/>
+</p>
+<p align="center"><em>Fact Crescendo发现，约12小时前，同一段视频已于12月23日出现在一个Facebook专页。（社媒截图）</em>
+</p>
+<p>Fact Crescendo发现，约12小时前，同一段视频已于12月23日出现在一个Facebook专页。该版本的说明明确写道，视频完全由AI生成，没有使用真实拍摄画面。
+</p>
+<p>核查人员比对发现，两段视频的长度及同一时刻的建筑、车辆和人物位置相符。不过，该机构未能确认Facebook专页是否就是视频制作者。较早版本的AI说明是判断素材性质的重要线索，仍应与独立技术鉴定区分。
+</p>
+<p>因此，这段视频不能被当作MERS疫情现场实录。核查机构使用的AI检测工具结果，也只能作为辅助证据
+</p>
+<p>有关疫情的另一类误解，是把“感染来源尚未查明”理解成出现了“不明病毒”。
+</p>
+<p>台湾事实查核中心12月28日指出，部分媒体及社媒将中国的冬季呼吸道疾病高峰与新疆MERS病例混为一谈，把已明确病毒种类、但感染来源未明的MERS疫情包装成“不明病毒疫情”。台湾疾管署12月24日引述中国呼吸道监测资料，指出流感，尤其A型H1N1，是主要流行病原体，并无证据将医院爆满画面归因于MERS。
+</p>
+<p>新加坡传染病管理局（CDA）12月23日表示，新加坡至今未报告MERS病例，基于当时掌握的信息，输入风险低，但已加强监测及边境防疫措施，包括将电子健康申报有关措施扩展至来自新疆的旅客。
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261230-10222792"/>
-    <summary>中国调整消费品以旧换新政策，手机、平板电脑、冰箱、电视等产品2027年不再纳入中央财政统一补贴范围。</summary>
-    <category term="补贴"/>
-    <category term="手机"/>
-    <category term="中国"/>
-    <published>2026-12-30T08:41:12+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261230-10222787</id>
-    <title>中国国资委支持央企回购增持股票 健全常态化稳市机制</title>
-    <updated>2026-12-30T00:36:53+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3afa054d20c0daae6cf447f2e6c1d3d3c2648073b794dcfa8f529c4b138aea93%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p align="center"><em>中国国务院国资委提出健全中央企业常态化稳市机制，支持央企控股上市公司回购并注销股票。图为上海陆家嘴金融区一块电子屏显示上海股市的指数行情，摄于今年3月2日。 （路透社档案照片）</em>
-</p>
-<p>中国国务院国资委提出健全中央企业常态化稳市机制，支持央企控股上市公司回购并注销股票，并指导央企在旗下上市公司股价非理性下跌时积极增持，以稳定资本市场预期、提振投资者信心。
-</p>
-<p>据新华社报道，中国国务院国资委星期二（12月29日）提出健全中央企业常态化稳市机制，将指导中央企业进一步深化落实《关于支持中央企业控股上市公司股票回购增持的意见》，推动控股上市公司提升投资价值。
-</p>
-<p>意见提出七项举措，包括有力提升企业价值、带头实施股票回购注销、积极开展股票增持、积极申请股票回购增持贷款、加强正向激励、坚持包容审慎监管、增强合规意识等。
-</p>
-<p>根据意见，央企要将市值管理纳入对控股上市公司的绩效评价体系，并探索建立常态化市值管理机制。央企也要指导控股上市公司根据经营和发展需要，将回购注销作为市值管理工具和回报投资者的长期安排，与现金分红统筹实施。
-</p>
-<p>中国国务院国资委有关负责人答记者问时说，面对股市异常波动，国资委曾指导央企及控股上市公司集中发布利好公告，加大回购增持力度。2024年以来，央企累计增持控股上市公司股票超过400亿元（人民币，下同，77亿新元），央企控股上市公司累计回购金额近300亿元。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F951e8c361b952a848f8d04c2494edd7ec3bd2e1bb75ec2be95f9000a7df5911b&q=75"/>
-</p>
-<p align="center"><em>潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F56bef33367db2533ef86f043bf2375ebd52f6ffcef0fa89b73fcd504839a27ba&q=75"/>
-</p>
-<p align="center"><em>中国股市大跌 华尔街看涨预期落空</em>
-</p>
-<p>负责人说，国资委接下来将指导中国诚通、中国国新和具备条件的央企充分利用股票回购增持贷款，在央企控股上市公司股价非理性下跌等情况下积极增持股票，指导中央企业提前筹划回购增持预案，持续督导中央企业及控股上市公司积极落实增持回购计划，引导中央企业在稳定资本市场预期、提振投资者信心方面当好表率、作出示范。
-</p>
-<p>负责人还说，国资委也将指导地方国资委结合本地实际，研究建立常态化稳市机制，支持地方国企综合运用回购增持、现金分红等方式稳定预期，并推动央国企协同发力，共同维护资本市场平稳运行。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261230-10222787"/>
-    <summary>中国国务院国资委提出健全中央企业常态化稳市机制，支持央企控股上市公司回购并注销股票，并指导央企在旗下上市公司股价非理性下跌时积极增持，以稳定资本市场预期、提振投资者信心。</summary>
-    <category term="中国国务院"/>
-    <category term="中国股市"/>
-    <category term="中国经济"/>
-    <category term="财经看点"/>
-    <published>2026-12-30T08:36:53+08:00</published>
+    <link href="https://www.zaobao.com.sg/news/world/story20261230-10223511"/>
+    <summary>中国新疆通报三起中东呼吸综合征（MERS）确诊病例后，多段防护服人员聚集的视频在社交媒体流传，被用来声称当地疫情已“大规模暴发”。</summary>
+    <category term="疫情"/>
+    <category term="非查不可 Check! by SPH"/>
+    <published>2026-12-30T11:40:46+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261230-10223641</id>
     <title>朝鲜被指2026年窃币70亿美元 借AI渗透日本创汇</title>
-    <updated>2026-12-30T11:26:27+08:00</updated>
+    <updated>2026-12-30T03:26:27+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1278,99 +1356,6 @@
     <category term="特朗普"/>
     <category term="美朝关系"/>
     <published>2026-12-30T07:18:02+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20261230-10222639</id>
-    <title>安理会激辩美袭古巴 中俄齐声谴责 美强硬辩护</title>
-    <updated>2026-12-30T01:08:10.816034+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F704a4e65a85321383cdcab3ed4a3d4ac2d1748c365ecbbbd192b908e8e98bc85%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p align="center"><em>12月29日，联合国安理会在纽约总部就古巴局势召开紧急会议。中俄驻联合国代表严厉抨击美方动武，指这是缺乏充分理据、针对主权国家的无端袭击，理应受到国际社会谴责。 （彭博社）</em>
-</p>
-<p>美国日前对古巴发动军事袭击 ，星期二（12月29日）在联合国安全理事会紧急会议上招致广泛批评。 中俄齐声谴责美方动武 ，并促请停火及解除对古巴的经济封锁。美国驻联合国代表则强硬辩护，称此举旨在遏制“加勒比海的胡塞武装”。
-</p>
-<p>此次紧急会议应俄罗斯与中国要求在纽约召开，古巴也在美军星期一（28日）发动空袭后推动磋商。安理会上，多数国家呼吁停止进一步军事行动，仅哥伦比亚与阿根廷表态支持华盛顿。
-</p>
-<p>古巴驻联合国代表古斯曼（Ernesto Soberon Guzman）直指华盛顿的“犯罪行径”严重危及区域与国际安全，并痛斥美军行动为“懦夫般的侵略”。他警告，袭击恐将美国人拖入另一场后果难以估量的无谓战争，敦促安理会制止进一步侵略。
-</p>
-<p>俄罗斯驻联合国代表涅边贾批评美国把拉丁美洲视为“自家后院”，向主权国家强加“新殖民主义”规则。
-</p>
-<p>与俄罗斯同为哈瓦那盟友的中国表示，北京支持古巴捍卫国家主权的权利。中国常驻联合国代表傅聪说：“我们敦促美国倾听国际社会响亮而明确的呼声：立即停止针对古巴的军事行动，避免局势进一步升级，回到对话与合作的正确轨道。”
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36068ae61f97a2735c990a48cd8c02370cc00e1d95ec721df0be4a2cca235c84&q=75"/>
-</p>
-<p align="center"><em>古巴国家主席誓不投降 美议员专家质疑动武理由</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ded649d17e9cd5630c03a6e4dd542b14758aea6cda637cb03259767a8fd98c2&q=75"/>
-</p>
-<p align="center"><em>美袭古巴意图信号矛盾 特朗普言辞摇摆后续行动不明</em>
-</p>
-<p>巴西代表质疑美方动武理据，直指相关说法“纯属虚构”。阿根廷驻联合国大使特罗佩皮则批评古巴限制自由、迫害异议人士，指人民应有权选择执政者。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42c3eaf9ef4e2803a5d180414cf643b4bbf9f21f879fda70d4afdb2f86f1c5d8&q=75"/>
-</p>
-<p align="center"><em>美国驻联合国大使沃尔茨为美军动武辩护，并在会上展示据称拍到古巴军备的图片证据。（彭博社）</em>
-</p>
-<p>面对围攻，美国驻联合国代表沃尔茨（Mike Waltz）作出激烈反击。他重申，突袭是对“军事威胁”的回应，称美军打击的是古巴所谓的“进攻性无人机与导弹项目”，并指当地囤积威胁航道的武器、设有中俄大型军事与情报设施，同时获得伊朗援助。
-</p>
-<p>将于明年1月1日出任白宫新闻秘书的沃尔茨还声称，美军在实施打击时采取了避免平民伤亡的做法，并强调华盛顿“绝不容忍家门口出现进攻性军事能力”。
-</p>
-<p>他宣称，总统特朗普不会坐视“摇摇欲坠、破坏稳定、陷入失败的古巴政权变成加勒比海的胡塞武装”，在冲击全球商业前出手是“责任所在”。
-</p>
-<p>对此，傅聪当场驳斥美方关于中俄在古巴设有设施的说法毫无根据。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20261230-10222639"/>
-    <summary>美国日前对古巴发动军事袭击，星期二（12月29日）在联合国安全理事会紧急会议上招致广泛批评。中俄齐声谴责美方动武，并促请停火及解除对古巴的经济封锁。美国驻联合国代表则强硬辩护，称此举旨在遏制“加勒比海的胡塞武装”。</summary>
-    <category term="古巴"/>
-    <category term="安理会"/>
-    <category term="中俄合作"/>
-    <category term="特朗普政府"/>
-    <published>2026-12-30T07:07:23+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20261230-10222391</id>
-    <title>古特雷斯安理会呼吁美国停止进一步军事行动</title>
-    <updated>2026-12-30T00:32:44.286730+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2ec0d4351bf9d1762f9db7af02efdaa682ccb4c4e40f91f45895a60f6bf6fde3%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p align="center"><em>12月29日，联合国秘书长古特雷斯在安理会紧急会议上说，美国和古巴的所有相关方都必须避免采取进一步军事行动。 （路透社）</em>
-</p>
-<p>美国空袭古巴后， 联合国安全理事会召开紧急会议 。联合国秘书长古特雷斯呼吁各方保持最大限度克制，避免局势进一步升级。
-</p>
-<p>法新社报道，古特雷斯星期二（12月29日） 在安理会紧急会议上说 ：“所有相关方都必须避免采取进一步军事行动，保持最大限度克制，并以最审慎的态度行事，避免误判。”
-</p>
-<p>他强调，在分歧日益加深、对抗愈发危险之际，“法治必须战胜强权”。
-</p>
-<p>俄罗斯和中国要求安理会召开这次紧急会议，古巴此前也提出同样要求。
-</p>
-<p>美国总统特朗普以古巴对美国构成直接军事威胁为由，下令美军星期一凌晨空袭古巴。古巴否认这一说法。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb953e7b6f960f86046a76eb4ffac0a02541aaeb723e505bbaa627f65317f3699&q=75"/>
-</p>
-<p align="center"><em>古巴暂停接收美国遣返移民</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36068ae61f97a2735c990a48cd8c02370cc00e1d95ec721df0be4a2cca235c84&q=75"/>
-</p>
-<p align="center"><em>古巴国家主席誓不投降 美议员专家质疑动武理由</em>
-</p>
-<p>古特雷斯此前已指美国空袭古巴违反国际法。他在会上强调，古巴人民已面临严峻的经济和人道主义困境，不应再让他们承担军事对抗扩大的后果。
-</p>
-<p>联合国负责政治与建设和平事务及和平行动的助理秘书长希亚里说，美古关系原已高度紧张，最新事态发展使局势进一步升级，令人担忧。
-</p>
-<p>美国哥伦比亚大学教授萨克斯也在会上发言。他引述民调机构YouGov的调查结果指出，超过半数美国人不赞成美国空袭古巴，仅26%表示支持。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20261230-10222391"/>
-    <summary>美国空袭古巴后，联合国安全理事会召开紧急会议。联合国秘书长古特雷斯呼吁各方保持最大限度克制，避免局势进一步升级。</summary>
-    <category term="美国"/>
-    <category term="古巴"/>
-    <category term="联合国"/>
-    <published>2026-12-30T00:19:26+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/finance/world/story20261230-10223120</id>

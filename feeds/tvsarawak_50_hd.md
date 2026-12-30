@@ -1,3 +1,97 @@
+### 【叶耀星杯】Tay Motors-X力压群雄 勇夺男子组冠军
+
+*2026-12-30 04:30｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.50.54-AM-1.jpeg&q=75"></div>
+
+（古晋30日讯）由七哩篮球协会举办的第五届叶耀星杯篮球赛昨晚圆满落幕，Tay Motors-X在男子公开组赛事中脱颖而出，成功夺得冠军。
+
+男子公开组冠军战昨晚在七哩室内篮球场举行，由1212 Sports迎战Tay Motors-X，双方展开精彩对决，吸引大批球迷及支持者到场观赛。最终，Tay Motors-X成功夺冠，1212 Sports获得亚军，陌生人俱乐部及S3 Raiders则分别排名第三及第四。
+
+此外，Tay Motors-X球员黄智隆（9号）凭借出色表现，获选为男子公开组最有价值球员（FMVP）。
+
+其他组别方面，女子公开组由FlyCats x DS’C勇夺冠军，Tay Motors获得亚军，Tay Motor-J及傲阳分别排名第三和第四，黄以芝（12号）获选最有价值球员。
+
+男子18岁以下组冠军由U-STAR夺得，四中（鸿安）获得亚军，圣心勇士及Tay Motors分别取得季军和殿军，黄薇文（10号）荣膺最有价值球员。
+
+男子15岁以下组方面，Tay Motors-Black夺冠，圣心勇士获得亚军，U-STAR排名第三，晋中（傲阳）位居第四，黄耀翔（13号）获选最有价值球员。
+
+女子15岁以下组则由西连篮总称冠，晋中（傲阳）获得亚军，Tapah篮球俱乐部及七哩篮球俱乐部分别排名第三和第四，张以涵（5号）荣膺最有价值球员。
+
+本届赛事共设5个组别，吸引43支球队报名参赛，历时约一个半月，为不同年龄层的球员提供交流及竞技平台。
+
+
+---
+### 43支球队同场竞技 赖文麒盼壮大赛事
+
+*2026-12-30 04:00｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.44.16-AM.jpeg&q=75"></div>
+
+（古晋30日讯）七哩篮球俱乐部主席本固鲁赖文麒指出，本届赛事共有43支球队报名参赛，历时约一个半月，吸引诗巫及其他地区球队远道而来，展现本地篮球运动的热度。
+
+“看到众多球队踊跃参赛，球员全力以赴，以及球迷热情支持，是我们持续推动赛事的最大鼓励，也反映这项赛事逐渐获得篮球界认同。”
+
+他说，赛事能连续举办五届，有赖哥打圣淘沙区议员叶耀星一直以来对七哩篮球俱乐部及本地体育发展的支持，尤其在推动赛事、提升体育设施及鼓励年轻一代参与体育活动方面给予协助。
+
+他也感谢各界赞助商、筹委会成员、工作人员、裁判、医疗及志愿服务团队，以及幕后摄影团队付出，让赛事得以顺利举行。
+
+赖文麒强调，篮球不仅是胜负较量，更重要的是培养团队精神、纪律、尊重与友谊。
+
+他希望通过赛事吸引更多年轻人参与体育运动，同时加强与其他地区篮球组织交流，吸引更多外地球队参赛，进一步推动本地篮球运动发展。
+
+他也期待明年继续举办第六届叶耀星杯篮球赛，让这项赛事持续发展，并通过篮球凝聚社区力量。
+
+
+---
+### 古晋迎接跨年倒数 10处道路封闭改道
+
+*2026-12-30 03:56｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-15-3.png&q=75"></div>
+
+（古晋30日讯）配合古晋河滨公园举行的2027年跨年倒数庆典，古晋市区10处道路将于12月31日起分阶段实施封路及改道措施，以确保交通顺畅。
+
+古晋警区主任艾历森助理总监今日发文告指出，有关封路及改道措施将按照既定时间表，从2026年12月31日下午2时起陆续实施，直至2027年1月1日凌晨2时30分。
+
+他说，涉及的路段包括中国街（Lebuh Cina）、海唇街（Jalan Main Bazaar）、马吉街（Jalan Market）、甘蜜街（Jalan Gambier）、爪哇街（Lebuh Java）及旧法庭路（Jalan Old Courthouse）。
+
+海唇街与花香街（Lebuh Wayang）交界处
+
+宏愿路（Jalan Wawasan）与敦阿邦哈芝奥本路交界处
+
+海唇街与庙街（Lebuh Temple）交界处
+
+他指出，部分路段将于12月31日下午2时率先封闭，其余路段则从下午5时起实施封路措施，直至翌日凌晨2时30分。
+
+为此，警方劝请有意出席跨年倒数庆典的民众提前规划行程，使用替代路线，并避免将车辆停放在道路两旁，以减缓交通拥堵。
+
+警方也安排多个公共停车地点，方便民众出席庆典，包括Medan Pelita、Plaza Aurora、古晋独立购物广场（Plaza Merdeka）、Hikmah Exchange、砂伊斯兰综合大厦、婆罗洲文化博物馆停车场、Saujana大厦及城市转型中心（UTC）。
+
+民众若有任何关于道路封闭及交通管制的疑问，可拨打082-259900，联系古晋警区交通调查及执法组。
+
+
+---
+### 叶耀星：推广篮球强体魄 弘扬体育塑品格
+
+*2026-12-30 03:53｜Bong Yi Sien*
+
+（古晋30日讯）哥打圣淘沙区议员叶耀星指出，篮球不仅是一项竞技运动，更是培养年轻人团队合作、纪律及尊重精神的重要平台。
+
+他希望通过篮球赛事，鼓励更多年轻人积极参与体育活动，培养健康生活习惯，同时在比赛过程中学习互相合作、尊重对手及勇于面对挑战。
+
+“比赛有输有赢，球员应以积极态度面对比赛结果，胜不骄、败不馁，最重要的是从每一次比赛中学习，不断提升自己。”
+
+叶耀星昨晚出席第五届叶耀星杯篮球赛闭幕典礼时，如此表示。
+
+他恭贺所有参赛球队及球员，并感谢主办单位、工作人员、裁判、教练及家长支持与付出，让第五届叶耀星杯篮球赛得以顺利举行。
+
+他也勉励球员，无论比赛成绩如何，都应从每一场比赛中学习，不断进步，并将体育精神延续下去。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.44.15-AM.jpeg&q=75"></div><p align="center"><em>哥打圣淘沙区议员叶耀星鼓励更多年轻人积极参与体育活动，培养健康生活习惯。（拍摄：张智为）</em></p>
+
+
+---
 ### 安华矢言新年弥补不足 继续履行人民重托
 
 *2026-12-30 03:27｜Siaw Yan*
@@ -23,102 +117,6 @@
 他也对过去一年所获得的一切恩赐表达感恩，从每一次失去中有所感悟并坦然接受，同时感谢所有为这一年增添色彩的人。
 
 “为了我们深爱的马来西亚，也为了始终铭记于心的你们。”
-
-
----
-### 网上投资不见回酬 退休男损失逾13万令吉
-
-*2026-12-30 03:22｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F02%2Fpixx-20230412-envato-scammer-1-1.jpg&q=75"></div>
-
-（石隆门30日讯）一名70岁退休男子疑坠入冒用国民信托基金（ASNB）名义的网络投资骗局，蒙受约13万7000令吉的损失。
-
-石隆门警区主任莫哈末海迪警监发文告指出，受害者于今年10月通过TikTok接触到有关投资资讯，在察觉受骗后，于今日向警方报案。
-
-他说，受害者随后与3名陌生人士取得联系，并被加入两个WhatsApp群组。
-
-“受害者获介绍一项声称可赚取6%至100%回酬的投资计划，另一项虚假投资计划则承诺提供相当于投资本金6%至17%的回酬。”
-
-他说，受害者在高回酬的诱惑下，于今年11月中旬至12月期间陆续投入资金。
-
-“期间，受害者先后进行9次转账，将总额约13万7000令吉的款项汇入3个不同的银行账户。”
-
-然而，受害者迟迟未收到早前投资的任何回酬，却被要求追加投资本金，这才开始怀疑自己受骗。
-
-
----
-### 赞比里寄语鲁卡尼斯曼 冀深化高教发展议程
-
-*2026-12-30 03:10｜Siaw Yan*
-
-（布城30日讯）拿督斯里赞比里祝愿获委以重任、出掌高等教育部的拿督鲁卡尼斯曼履职顺利，并期盼后者继续推进及强化国家高等教育发展议程。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F06%2FPIXX2026-RK-28-2.png&q=75"></div>
-
-（布城30日讯）拿督斯里赞比里祝愿获委以重任、出掌高等教育部长的拿督鲁卡尼斯曼履职顺利，并期盼后者继续推进及强化国家高等教育发展议程。
-
-赞比里在脸书发布文告表示，希望鲁卡尼斯曼秉持敬业精神，以《2026至2035年国家高等教育蓝图》（RPTM）的愿景与发展方向为指引，持续推动国家高等教育发展。
-
-他也深信，有关议程将进一步深化，惠及未来世代，并为国家发展奠定坚实基础。
-
-首相拿督斯里安华于12月29日宣布内阁小幅改组，鲁卡尼斯曼随后受委出掌高等教育部长。
-
-与此同时，赞比里也向安华表达谢意，感谢首相给予的信任与机会，让他得以担任内阁部长，为国家服务近4年。
-
-在此期间，赞比里曾担任外交部长一年，随后出掌高等教育部3年。
-
-他形容，这段任职经历是一份重大托付，而他始终秉持高度的责任感，以认真及诚恳的态度履行职责，致力于维护国家与人民的利益。
-
-赞比里最后强调，职务虽有变动，但个人对国家与人民所肩负的责任并不会因此终止。
-
-
----
-### 程明智再获委任入阁 致力维护砂宪制权益
-
-*2026-12-29 11:04｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-28T085050.396.png&q=75"></div>
-
-（诗巫29日讯）砂法律及社会发展部副部长（法律）拿督程明智表示，再次获委入阁，不仅是一份莫大荣誉，更意味着肩负更重大使命与责任。他将致力通过法律及宪制途径，维护砂特殊地位及宪制权益，进一步推动砂自主权落实。
-
-他衷心感谢砂总理拿督巴丁宜丹斯里阿邦佐哈里，以及砂副总理拿督阿玛沈桂贤给予信任与肯定。
-
-程明智发文指出，在新岗位上，涉及《1963年大马建国契约》的砂特殊地位、宪制权益及自主权等重要课题，将是他履行职责的重要工作方向，而这些课题对砂未来发展具有深远意义。
-
-“争取及落实砂应有权益，不仅是为了兑现历史承诺，更关乎砂未来发展空间、经济实力、治理能力，以及下一代砂子民福祉。”
-
-程明智指出，如何通过法律及宪制途径，进一步维护砂特殊地位，加快推动自主权落实，并将相关权益转化为真正惠及人民的实际成果，将是他在新岗位上的努力方向。
-
-他承诺，将秉持谦卑、务实及严谨态度履行职责，在砂政府领导下，认真落实各项工作。
-
-“职位可以改变，服务人民的初心不变；使命更加重大，肩负的责任也更加深远。”
-
-同时，程明智也感谢社会各界送上的祝贺与鼓励，并重申在竞选期间对选民作出的承诺。
-
-“我在未来五年一定会全力以赴，坚持做事，绝不会浪费大家投下支持我的选票！”
-
-他承诺将以实际行动履行承诺，不负人民信任与托付，继续为砂发展及人民福祉贡献力量。
-
-
----
-### 柔警捣破31贩毒集团 起获逾1.57亿令吉毒品
-
-*2026-12-29 10:54｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F980986674_2268907473666520_3626360004640084110_n.jpg&q=75"></div>
-
-（新山29日讯）今年1月1日至11月30日，柔佛警方成功捣破31个贩毒集团，并逮捕102名集团成员。
-
-柔州副总警长何泉发指出，警方在一连串行动中，共起获总值1亿5775万令吉毒品，并充公贩毒集团总值496万令吉各类资产。
-
-他表示，在上述期间，柔佛毒品罪案调查组共针对各项毒品罪行逮捕2万2589人，并起获3296公斤及1万4130公升毒品。
-
-何泉发今日代表柔州总警长拿督拉哈曼主持柔州警方常月集会时，这么表示。
-
-另一方面，他指出，柔州警方今年首11个月在商业罪案方面，共开档调查1万2306宗案件，相较去年同期的1万零948宗有所增加。
-
-至于提控方面，今年共有2932宗商业罪案成功在法庭提控，相比2025年的736宗，增加2196宗，增幅达298.4%。
 
 
 ---
@@ -180,6 +178,34 @@ JPJ Sarawak turut menasihatkan orang ramai supaya tidak membuat spekulasi atau m
 
 
 ---
+### 程明智再获委任入阁 致力维护砂宪制权益
+
+*2026-12-29 11:04｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-28T085050.396.png&q=75"></div>
+
+（诗巫29日讯）砂法律及社会发展部副部长（法律）拿督程明智表示，再次获委入阁，不仅是一份莫大荣誉，更意味着肩负更重大使命与责任。他将致力通过法律及宪制途径，维护砂特殊地位及宪制权益，进一步推动砂自主权落实。
+
+他衷心感谢砂总理拿督巴丁宜丹斯里阿邦佐哈里，以及砂副总理拿督阿玛沈桂贤给予信任与肯定。
+
+程明智发文指出，在新岗位上，涉及《1963年大马建国契约》的砂特殊地位、宪制权益及自主权等重要课题，将是他履行职责的重要工作方向，而这些课题对砂未来发展具有深远意义。
+
+“争取及落实砂应有权益，不仅是为了兑现历史承诺，更关乎砂未来发展空间、经济实力、治理能力，以及下一代砂子民福祉。”
+
+程明智指出，如何通过法律及宪制途径，进一步维护砂特殊地位，加快推动自主权落实，并将相关权益转化为真正惠及人民的实际成果，将是他在新岗位上的努力方向。
+
+他承诺，将秉持谦卑、务实及严谨态度履行职责，在砂政府领导下，认真落实各项工作。
+
+“职位可以改变，服务人民的初心不变；使命更加重大，肩负的责任也更加深远。”
+
+同时，程明智也感谢社会各界送上的祝贺与鼓励，并重申在竞选期间对选民作出的承诺。
+
+“我在未来五年一定会全力以赴，坚持做事，绝不会浪费大家投下支持我的选票！”
+
+他承诺将以实际行动履行承诺，不负人民信任与托付，继续为砂发展及人民福祉贡献力量。
+
+
+---
 ### 336 kenderaan diperiksa di Kuching, Samarahan
 
 *2026-12-29 05:32｜TVS*
@@ -204,23 +230,99 @@ JPJ Sarawak menegaskan bahawa pematuhan terhadap peraturan jalan raya merupakan 
 
 
 ---
-### JPJ periksa 64 kenderaan menerusi Ops Krismas di Sarikei
+### Polis Indonesia bongkar sindiket seludup emas RM610 juta ke Malaysia
 
-*2026-12-29 04:09｜TVS*
+*2026-12-29 13:55｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-11.40.54-AM.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-9.06.58-PM.jpeg&q=75"></div>
 
-SARIKEI, 29 Dis: Sebanyak 64 kenderaan pelbagai jenis diperiksa Jabatan Pengangkutan Jalan (JPJ) Sarawak menerusi Ops Krismas 2026 yang dijalankan di sekitar Bandar Sarikei dan Lebuhraya Pan Borneo Sarikei-Sibu, semalam.
+JAKARTA, 29 Dis: Polis Indonesia membongkar sindiket perlombongan emas haram di Bengkayang, Kalimantan Barat, yang dipercayai menyeludup emas bernilai 2.7 trilion rupiah (hampir RM610 juta) ke Malaysia sejak akhir 2020.
 
-Operasi yang dilaksanakan Unit Operasi JPJ Sarikei itu melibatkan rondaan dan pemantauan bagi memastikan pengguna jalan raya mematuhi peraturan lalu lintas sepanjang musim perayaan Krismas.
+Pengarah Bahagian Jenayah Khusus (Dittipidter) Agensi Siasatan Jenayah Polis Indonesia (Bareskrim), Bismo Teguh Prakoso, berkata sindiket yang dipercayai didalangi seorang lelaki hanya dikenali sebagai LS itu melakukan penghantaran emas antara dua hingga empat kali sebulan, dengan setiap penghantaran membabitkan kira-kira lima kilogram emas.
 
-Menurut kenyataan JPJ Sarawak, hasil pemeriksaan mendapati beberapa kesalahan dikesan, antaranya memandu tanpa lesen yang sah, Lesen Kenderaan Motor (LKM) tamat tempoh serta tidak mempunyai perlindungan insurans kenderaan.
+“Berdasarkan pengiraan kami, dalam tempoh enam tahun, emas bernilai kira-kira 2.7 trilion rupiah dibawa keluar dari Indonesia menerusi pintu masuk sempadan antarabangsa di Kalimantan Barat,” katanya pada sidang media di Ibu Pejabat Polis Indonesia di sini, hari ini.
 
-“Pemeriksaan turut mengenal pasti kesalahan lain berkaitan aspek teknikal kenderaan.
+Bismo berkata, kegiatan sindiket berkenaan terbongkar susulan maklumat orang awam mengenai aktiviti perlombongan emas haram di Bengkayang, sebelum siasatan membawa kepada penahanan empat daripada lima suspek, manakala seorang lagi masih diburu polis.
 
-“Semua kesalahan yang dikesan telah diambil tindakan sewajarnya mengikut peruntukan undang-undang dan peraturan yang sedang berkuat kuasa,” menurut kenyataan itu.
+Siasatan mendapati LS dipercayai bertindak sebagai dalang utama sindiket itu, termasuk menyediakan modal dan jentera berat kepada pelombong, mengumpul emas sebelum dijual ke Malaysia.
 
-JPJ Sarawak akan meneruskan rondaan, pemantauan dan aktiviti penguatkuasaan sepanjang Ops Krismas 2026 bagi memastikan pengguna jalan raya sentiasa mematuhi peraturan serta mengutamakan keselamatan ketika memandu.-TVS
+Seorang daripada suspek dipercayai berperanan sebagai pelombong yang menerima modal dan jentera berat daripada LS sebelum menyerahkan hasil perlombongan kepadanya.
+
+Seorang lagi suspek bertindak sebagai pemandu dan penghantar emas ke pintu masuk sempadan, selain menguruskan wang hasil transaksi, manakala seorang lagi bertanggungjawab menyediakan peralatan, logistik dan bekalan bahan api untuk jentera perlombongan.
+
+Kes berkenaan antara kejayaan utama polis Indonesia dalam operasi membanteras kegiatan perlombongan haram di seluruh negara itu yang dilaksanakan dari 15 November hingga 28 Disember 2026.
+
+Bismo berkata, polis turut menyita 16.97 kilogram emas serta wang tunai dalam tiga mata wang berbeza.
+
+“Kami turut menyita wang tunai RM350,000, 7,000 dolar Singapura dan 3.5 bilion rupiah,” katanya.
+
+
+---
+### 网上投资不见回酬 退休男损失逾13万令吉
+
+*2026-12-30 03:22｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F02%2Fpixx-20230412-envato-scammer-1-1.jpg&q=75"></div>
+
+（石隆门30日讯）一名70岁退休男子疑坠入冒用国民信托基金（ASNB）名义的网络投资骗局，蒙受约13万7000令吉的损失。
+
+石隆门警区主任莫哈末海迪警监发文告指出，受害者于今年10月通过TikTok接触到有关投资资讯，在察觉受骗后，于今日向警方报案。
+
+他说，受害者随后与3名陌生人士取得联系，并被加入两个WhatsApp群组。
+
+“受害者获介绍一项声称可赚取6%至100%回酬的投资计划，另一项虚假投资计划则承诺提供相当于投资本金6%至17%的回酬。”
+
+他说，受害者在高回酬的诱惑下，于今年11月中旬至12月期间陆续投入资金。
+
+“期间，受害者先后进行9次转账，将总额约13万7000令吉的款项汇入3个不同的银行账户。”
+
+然而，受害者迟迟未收到早前投资的任何回酬，却被要求追加投资本金，这才开始怀疑自己受骗。
+
+
+---
+### 赞比里寄语鲁卡尼斯曼 冀深化高教发展议程
+
+*2026-12-30 03:10｜Siaw Yan*
+
+（布城30日讯）拿督斯里赞比里祝愿获委以重任、出掌高等教育部的拿督鲁卡尼斯曼履职顺利，并期盼后者继续推进及强化国家高等教育发展议程。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F06%2FPIXX2026-RK-28-2.png&q=75"></div>
+
+（布城30日讯）拿督斯里赞比里祝愿获委以重任、出掌高等教育部长的拿督鲁卡尼斯曼履职顺利，并期盼后者继续推进及强化国家高等教育发展议程。
+
+赞比里在脸书发布文告表示，希望鲁卡尼斯曼秉持敬业精神，以《2026至2035年国家高等教育蓝图》（RPTM）的愿景与发展方向为指引，持续推动国家高等教育发展。
+
+他也深信，有关议程将进一步深化，惠及未来世代，并为国家发展奠定坚实基础。
+
+首相拿督斯里安华于12月29日宣布内阁小幅改组，鲁卡尼斯曼随后受委出掌高等教育部长。
+
+与此同时，赞比里也向安华表达谢意，感谢首相给予的信任与机会，让他得以担任内阁部长，为国家服务近4年。
+
+在此期间，赞比里曾担任外交部长一年，随后出掌高等教育部3年。
+
+他形容，这段任职经历是一份重大托付，而他始终秉持高度的责任感，以认真及诚恳的态度履行职责，致力于维护国家与人民的利益。
+
+赞比里最后强调，职务虽有变动，但个人对国家与人民所肩负的责任并不会因此终止。
+
+
+---
+### 柔警捣破31贩毒集团 起获逾1.57亿令吉毒品
+
+*2026-12-29 10:54｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F980986674_2268907473666520_3626360004640084110_n.jpg&q=75"></div>
+
+（新山29日讯）今年1月1日至11月30日，柔佛警方成功捣破31个贩毒集团，并逮捕102名集团成员。
+
+柔州副总警长何泉发指出，警方在一连串行动中，共起获总值1亿5775万令吉毒品，并充公贩毒集团总值496万令吉各类资产。
+
+他表示，在上述期间，柔佛毒品罪案调查组共针对各项毒品罪行逮捕2万2589人，并起获3296公斤及1万4130公升毒品。
+
+何泉发今日代表柔州总警长拿督拉哈曼主持柔州警方常月集会时，这么表示。
+
+另一方面，他指出，柔州警方今年首11个月在商业罪案方面，共开档调查1万2306宗案件，相较去年同期的1万零948宗有所增加。
+
+至于提控方面，今年共有2932宗商业罪案成功在法庭提控，相比2025年的736宗，增加2196宗，增幅达298.4%。
 
 
 ---
@@ -375,107 +477,3 @@ JPJ Sarawak akan meneruskan rondaan, pemantauan dan aktiviti penguatkuasaan sepa
 同时，纳闽区国会议员拿督苏海里则获委为首相署（联邦直辖区事务）副部长，填补罗思辉调任后留下的空缺。
 
 新获委任的正副部长预计将于2027年初宣誓就职，正式履新。
-
-
----
-### 安华：搁置政治纷争 专注民生发展
-
-*2026-12-29 08:34｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-29T102646.722.png&q=75"></div>
-
-（怡保29日讯）首相拿督斯里安华表示，政府将善用剩余约一年的任期，专注解决教育、贪污、罪案及民生福利等问题，不因政治纷争和选举课题而分心。
-
-他说，政府必须把握这段时间，回应人民的需求，同时巩固国家经济，维护社会和平与和谐。
-
-安华指出，政府当前的首要任务之一，是确保受水灾影响地区的灾民获得适当援助。
-
-“我已下达指示，要求各方尽最大努力协助受到水灾影响的登嘉楼、吉兰丹、柔佛及彭亨。”
-
-他于周二在内阁改组新闻发布会上，如是表示。
-
-安华说，他已指示所有相关机构，包括执行协调单位（ICU），确保惠民援助及发展计划按期落实，并在必要时加快执行进度。
-
-此外，目前也兼任内政部长的安华，要求大马皇家警察及相关执法机构加强执法力度，进一步打击罪案及毒品走私活动。
-
-他说，尽管自己尚未正式到内政部履职，但已要求相关机构立即采取行动，无须等待。
-
-“我现在要搁置这些政治纷争，并采取实际行动。”
-
-
----
-### 厄尔尼诺逼近峰值 全球天灾风险加剧
-
-*2026-12-29 08:10｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F03%2Fpixx-202403-elnino-envato.jpg&q=75"></div>
-
-（法新社29日讯）厄尔尼诺现象正逐步逼近强度峰值，对全球气候的影响也日益显著。从严重洪灾、土崩到极端高温及干旱，多个国家正面临日益严峻的自然灾害威胁。
-
-科学家警告，这一波厄尔尼诺现象所带来的影响，预计将持续至2027年上半年，甚至可能导致明年全球气温再创新高。
-
-在巴拉圭，与厄尔尼诺现象有关的洪灾及风暴已造成至少28人死亡，另有16万名居民受灾。
-
-巴拉圭总统佩德罗·阿利亚纳于12月23日宣布全国进入为期120天的气候灾害紧急状态，以加强救援行动及紧急援助工作。与此同时，流经首都亚松森的巴拉圭河水位也创下历史新高。
-
-在厄瓜多尔，埃斯梅拉达斯省发生土崩，造成18人死亡，另有6人在一起沉船事故中丧生。
-
-自今年8月29日以来，厄瓜多尔因与厄尔尼诺现象有关的极端天气事件，累计已有至少89人死亡。
-
-玻利维亚则遭遇热浪袭击，部分地区气温飙升至摄氏42度，短短3天内造成13人死亡。
-
-此外，秘鲁圣加班于12月21日发生土崩，造成73人死亡，另有约60人至今仍下落不明。
-
-在非洲莫桑比克，持续3个月的干旱导致农作物大面积受损，粮食安全也受到威胁。
-
-联合国人道主义事务协调厅（OCHA）估计，该国约有370万名居民面临粮食短缺的风险。
-
-气候科学家埃里克·吉利亚迪指出，厄尔尼诺现象目前正接近强度峰值，而这一峰值通常出现在12月或翌年1月。
-
-不过，厄尔尼诺现象对全球天气的影响，预计将持续至2027年上半年。
-
-世界气象组织（WMO）此前指出，2027年3月至5月期间，厄尔尼诺现象持续的概率高达80%。
-
-更令人担忧的是，厄尔尼诺现象可在一年内使全球平均气温上升摄氏0.1至0.3度，因此可能促使2027年全球气温再创新高。
-
-这一情况再次凸显，自然气候现象与人类活动所造成的全球暖化相互叠加，可能进一步加剧全球各地发生极端天气的风险。
-
-
----
-### 中六津贴下月25日发放 逾10万学生各获2500令吉
-
-*2026-12-29 08:06｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-65-4.png&q=75"></div>
-
-（布城29日讯）全国共有10万8195名中六学生将从2027年1月25日起，陆续获得总额2500令吉的生活津贴，涉及拨款达1亿2000万令吉。
-
-教育部日常学校管理组主任莫哈末哈纳菲表示，凡拥有大马公民身份的中六学生，均有资格领取这项津贴，但不包括2026年第三学期的学生，因为他们已完成学业，并于今年参加大马高级教育文凭（STPM）考试。
-
-他说，首阶段津贴将以现金方式发放，第二阶段则通过银行账户汇款。由于涉及的款项数额较大，因此鼓励学生开设银行账户。
-
-“津贴将按学期发放，每个学期发放一次。2500令吉将分3个学期发放，学生每学期可获得约800令吉，而非每学期2500令吉。”
-
-他今日在布城出席媒体汇报会时，如是表示。
-
-首相拿督斯里安华于今年10月9日在国会下议院提呈2027年财政预算案时宣布，政府首次为中六学生提供生活津贴，待遇与大学预科班学生相同，当时预计全国有9万名中六学生受惠。
-
-莫哈末哈纳菲指出，至于2027年6月入读中六第一学期的学生，教育部将在核实学生资料后发放津贴，以确保只有仍在籍的学生能够获得有关援助。
-
-他希望这项津贴能够帮助学生应付求学开销，尤其是交通费及购买阅读材料的费用。
-
-他说，教育部相信，已具备独立生活能力的中六学生，能够善用这笔津贴，满足自身的学习需求。
-
-另一方面，教育部课程发展组学前教育部门副主任哈丽娜表示，政府将在2027年落实为期4周的一年级过渡计划（PTTS），协助6岁及7岁学生适应小学学习环境。
-
-她说，这项计划主要涵盖4个方面，即身心与情绪适应、日常生活管理、社交互动及学习适应。
-
-有关计划分为两个阶段，分别是为期两周的适应阶段及两周的准备阶段。不过，教师可根据学生的实际情况及发展程度，灵活调整实施时间。
-
-她指出，过渡计划有助于学生适应校园环境、建立自信及做好面对转变的准备，尤其是未曾接受学前教育的学生。
-
-在适应阶段，学生将通过寓教于乐的方式，熟悉课堂常规、认识新同学及校园环境，同时掌握基本读写和运算能力。
-
-准备阶段则着重于主题式及项目式学习活动，以培养学生的学习兴趣，并为正式学习做好准备。
-
-哈丽娜补充，这项计划除了帮助学生适应小学生活，也有助于减轻家长对孩子适应能力的担忧，同时让教师更好地了解学生的需求，尤其是6岁入学的学生。

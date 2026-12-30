@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-30T03:02:07+00:00</updated>
+  <updated>2026-12-30T04:40:33+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,46 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/honey-biscuit-history-german-migrants-south-australia-christmas/107542582</id>
+    <title>The honey biscuit's journey from medieval Europe to modern South Australia</title>
+    <updated>2026-12-30T04:40:33+00:00</updated>
+    <content type="html"><![CDATA[<p>Honey biscuits have found their way into many South Australian family traditions since the recipe was first brought to the state by German migrants.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/honey-biscuit-history-german-migrants-south-australia-christmas/107542582"/>
+    <summary>Honey biscuits have found their way into many South Australian family traditions since the recipe was first brought to the state by German migrants.</summary>
+    <category term="Christmas Food"/>
+    <category term="History"/>
+    <category term="Regional Communities"/>
+    <published>2026-12-30T04:40:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/steve-smith-retirement-brought-into-focus-after-mcg/107545678</id>
+    <title>Steve Smith says he is unsure whether this is his last MCG Test</title>
+    <updated>2026-12-30T04:27:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Legendary Australia batter Steve Smith admits he doesn't know if he will play another Test at the MCG.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/steve-smith-retirement-brought-into-focus-after-mcg/107545678"/>
+    <summary>Legendary Australia batter Steve Smith admits he doesn't know if he will play another Test at the MCG.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-30T04:27:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/police-investigate-antisemitic-graffiti-spray-painted-newcastle/107544950</id>
+    <title>Police condemn antisemitic graffiti sprayed in Newcastle's CBD</title>
+    <updated>2026-12-30T03:53:50+00:00</updated>
+    <author>
+      <name>Ben Clifford and Piper Duffy</name>
+    </author>
+    <content type="html"><![CDATA[<p>Antisemitic graffiti has been spray-painted at some of Newcastle's most popular destinations, including Nobbys Breakwall.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/police-investigate-antisemitic-graffiti-spray-painted-newcastle/107544950"/>
+    <summary>Antisemitic graffiti has been spray-painted at some of Newcastle's most popular destinations, including Nobbys Breakwall.</summary>
+    <category term="Religious Discrimination"/>
+    <category term="Police"/>
+    <published>2026-12-30T03:53:50+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/new-years-eve-explainer-national-fireworks-transport/107506932</id>
     <title>Where to catch the fireworks in your city this New Year's Eve</title>
@@ -54,7 +94,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/family-rescued-after-kayaks-capsize-on-rough-waters/107544840</id>
-    <title>Family rescued after kayaks capsize off Yorke Peninsula</title>
+    <title>Family of capsized kayakers rescued after drifting from shore</title>
     <updated>2026-12-30T01:59:46+00:00</updated>
     <author>
       <name>Matthew Ward Agius</name>
@@ -144,15 +184,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/australia-vs-new-zealand-boxing-day-test-live-updates-day-five/107543468</id>
-    <title>Live: Black Caps get vital breakthrough after rain delay in bid for historic win</title>
+    <title>Live: Brilliant runout keeps Aussie hopes alive as Kiwis chase 201 for victory</title>
     <updated>2026-12-29T22:31:36+00:00</updated>
     <author>
       <name>Andrew McGarry and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>Just a single over is bowled in the second session before rain pauses play, with Australia hanging on despite losing the big wickets of Steve Smith and Alex Carey. Follow live.
+    <content type="html"><![CDATA[<p>Australia has set New Zealand a target of 201 runs on the final afternoon of a gripping Boxing Day Test, after being bowled out in their second innings for 346. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-30/australia-vs-new-zealand-boxing-day-test-live-updates-day-five/107543468"/>
-    <summary>Just a single over is bowled in the second session before rain pauses play, with Australia hanging on despite losing the big wickets of Steve Smith and Alex Carey. Follow live.</summary>
+    <summary>Australia has set New Zealand a target of 201 runs on the final afternoon of a gripping Boxing Day Test, after being bowled out in their second innings for 346. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-29T22:31:36+00:00</published>
@@ -225,15 +265,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/swan-reach-and-wirrina-cove-fires-contained/107544456</id>
-    <title>Two major SA fires and a dozen small outbreaks contained by CFS crews</title>
+    <title>'At least' eight properties saved from Swan Reach fire, CFS says</title>
     <updated>2026-12-29T20:52:03+00:00</updated>
     <author>
-      <name>Matthew Ward Agius</name>
+      <name>Matthew Ward Agius and Daniel Keane</name>
     </author>
-    <content type="html"><![CDATA[<p>Two blazes that burned through more than 1,000 hectares of South Australian grassland have been contained by Country Fire Service crews.
+    <content type="html"><![CDATA[<p>At least eight properties were saved from a fire which ripped through more than 1,150 hectares of grass and scrub near Swan Reach on the River Murray during Tuesday's catastrophic conditions, the CFS says.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-30/swan-reach-and-wirrina-cove-fires-contained/107544456"/>
-    <summary>Two blazes that burned through more than 1,000 hectares of South Australian grassland have been contained by Country Fire Service crews.</summary>
+    <summary>At least eight properties were saved from a fire which ripped through more than 1,150 hectares of grass and scrub near Swan Reach on the River Murray during Tuesday's catastrophic conditions, the CFS says.</summary>
     <category term="Bushfires"/>
     <category term="Regional Communities"/>
     <category term="Emergency Services"/>
@@ -328,42 +368,5 @@
     <summary>A frog with a fractured femur is among the unique cases treated at this wildlife hospital, where the influx of animals needing care is putting pressure on frontline workers.</summary>
     <category term="Animals"/>
     <published>2026-12-29T19:47:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/how-schools-can-support-accessible-pathways-to-employment/107508140</id>
-    <title>School graduation marks milestone in Canberra family's fight for inclusion</title>
-    <updated>2026-12-29T19:40:36+00:00</updated>
-    <content type="html"><![CDATA[<p>Nineteen-year-old Sethmi Lekamarachchi is working towards award-wage employment through her microbusiness and support from her Canberra school.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/how-schools-can-support-accessible-pathways-to-employment/107508140"/>
-    <summary>Nineteen-year-old Sethmi Lekamarachchi is working towards award-wage employment through her microbusiness and support from her Canberra school.</summary>
-    <published>2026-12-29T19:40:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/nsw-rental-homes-energy-efficiency-dilemma-amid-hot-summer/107533860</id>
-    <title>Renter's Sydney home too hot to sleep in her own bedroom</title>
-    <updated>2026-12-29T19:40:07+00:00</updated>
-    <author>
-      <name>Rhiannon  Soliman-Marron</name>
-    </author>
-    <content type="html"><![CDATA[<p>Like all rental properties in NSW, Mirabel Somers's unit is not legally required to have an energy-efficient means of temperature control. But the state government is currently weighing up whether to change that.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/nsw-rental-homes-energy-efficiency-dilemma-amid-hot-summer/107533860"/>
-    <summary>Like all rental properties in NSW, Mirabel Somers's unit is not legally required to have an energy-efficient means of temperature control. But the state government is currently weighing up whether to change that.</summary>
-    <category term="Rental Housing"/>
-    <category term="Environment"/>
-    <category term="Housing Policy"/>
-    <published>2026-12-29T19:40:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/woman-killed-by-ute-towing-caravan-at-cranbourne-residence/107544382</id>
-    <title>Woman killed by ute towing caravan at Cranbourne home</title>
-    <updated>2026-12-29T19:26:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Victoria Police says a man was moving a ute towing a caravan at a home when the woman was struck.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/woman-killed-by-ute-towing-caravan-at-cranbourne-residence/107544382"/>
-    <summary>Victoria Police says a man was moving a ute towing a caravan at a home when the woman was struck.</summary>
-    <category term="Accidents and Emergency Incidents"/>
-    <published>2026-12-29T19:26:59+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,33 @@
+### The honey biscuit's journey from medieval Europe to modern South Australia
+
+*2026-12-30 04:40*
+
+Honey biscuits have found their way into many South Australian family traditions since the recipe was first brought to the state by German migrants.
+
+標籤：Christmas Food、History、Regional Communities
+
+
+---
+### Steve Smith says he is unsure whether this is his last MCG Test
+
+*2026-12-30 04:27*
+
+Legendary Australia batter Steve Smith admits he doesn't know if he will play another Test at the MCG.
+
+標籤：Cricket、Sport
+
+
+---
+### Police condemn antisemitic graffiti sprayed in Newcastle's CBD
+
+*2026-12-30 03:53｜Ben Clifford and Piper Duffy*
+
+Antisemitic graffiti has been spray-painted at some of Newcastle's most popular destinations, including Nobbys Breakwall.
+
+標籤：Religious Discrimination、Police
+
+
+---
 ### Where to catch the fireworks in your city this New Year's Eve
 
 *2026-12-30 03:02｜Ned Hammond*
@@ -28,7 +58,7 @@ Janus Electric customers are being asked to stop operating or charging their tru
 
 
 ---
-### Family rescued after kayaks capsize off Yorke Peninsula
+### Family of capsized kayakers rescued after drifting from shore
 
 *2026-12-30 01:59｜Matthew Ward Agius*
 
@@ -88,11 +118,11 @@ By simply visiting fashion magazine website Grazia, iPhone users with old softwa
 
 
 ---
-### Live: Black Caps get vital breakthrough after rain delay in bid for historic win
+### Live: Brilliant runout keeps Aussie hopes alive as Kiwis chase 201 for victory
 
 *2026-12-29 22:31｜Andrew McGarry and Henry Hanson*
 
-Just a single over is bowled in the second session before rain pauses play, with Australia hanging on despite losing the big wickets of Steve Smith and Alex Carey. Follow live.
+Australia has set New Zealand a target of 201 runs on the final afternoon of a gripping Boxing Day Test, after being bowled out in their second innings for 346. Follow live.
 
 標籤：Cricket、Sport
 
@@ -148,11 +178,11 @@ People across the Northern Territory are waiting long periods for ultrasounds ev
 
 
 ---
-### Two major SA fires and a dozen small outbreaks contained by CFS crews
+### 'At least' eight properties saved from Swan Reach fire, CFS says
 
-*2026-12-29 20:52｜Matthew Ward Agius*
+*2026-12-29 20:52｜Matthew Ward Agius and Daniel Keane*
 
-Two blazes that burned through more than 1,000 hectares of South Australian grassland have been contained by Country Fire Service crews.
+At least eight properties were saved from a fire which ripped through more than 1,150 hectares of grass and scrub near Swan Reach on the River Murray during Tuesday's catastrophic conditions, the CFS says.
 
 標籤：Bushfires、Regional Communities、Emergency Services
 
@@ -215,31 +245,3 @@ After wasting another promising start with the bat, Cameron Green suggests why h
 A frog with a fractured femur is among the unique cases treated at this wildlife hospital, where the influx of animals needing care is putting pressure on frontline workers.
 
 標籤：Animals
-
-
----
-### School graduation marks milestone in Canberra family's fight for inclusion
-
-*2026-12-29 19:40*
-
-Nineteen-year-old Sethmi Lekamarachchi is working towards award-wage employment through her microbusiness and support from her Canberra school.
-
-
----
-### Renter's Sydney home too hot to sleep in her own bedroom
-
-*2026-12-29 19:40｜Rhiannon  Soliman-Marron*
-
-Like all rental properties in NSW, Mirabel Somers's unit is not legally required to have an energy-efficient means of temperature control. But the state government is currently weighing up whether to change that.
-
-標籤：Rental Housing、Environment、Housing Policy
-
-
----
-### Woman killed by ute towing caravan at Cranbourne home
-
-*2026-12-29 19:26*
-
-Victoria Police says a man was moving a ute towing a caravan at a home when the woman was struck.
-
-標籤：Accidents and Emergency Incidents
