@@ -158,6 +158,14 @@ Last year, we spoke to three young people who were starting a new life abroad. W
 
 
 ---
+### The Papers: 'Isolated tyrant' and 'over-65s to outnumber under-18s in UK'
+
+*2026-12-30 00:28*
+
+The global condemnation following the US military strikes on Cuba is a focus of Wednesday's papers.
+
+
+---
 ### How my childhood inspired me to become a magistrate
 
 *2026-12-29 06:18*
@@ -171,14 +179,6 @@ Volunteers sitting in judgement are drawing on their experience growing up, from
 *2026-12-29 01:44*
 
 Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.
-
-
----
-### I travelled six hours a day by bus to watch my husband die
-
-*2026-12-29 07:10*
-
-Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.
 
 
 ---

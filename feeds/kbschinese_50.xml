@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://world.kbs.co.kr/chinese/index.htm</id>
   <title>KBS World 韓國廣播公司中文新聞</title>
-  <updated>2026-12-29T17:02:08+00:00</updated>
+  <updated>2026-12-30T09:38:16+00:00</updated>
   <author>
     <name>KBS World 韓國廣播公司中文新聞</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fworld.kbs.co.kr.ico</icon>
   <subtitle>KBS World 韓國廣播公司中文新聞 自動轉載 ─ 授權：版權屬韓國廣播公司（KBS）及公眾</subtitle>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91698]]></id>
+    <title>韩国通过派兵延期案 伊朗称韩方应为短视决定承担后果</title>
+    <updated>2026-12-30T09:38:16+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国国会通过扩大青海部队作战区域的派兵延期案后，伊朗方面对此批评称，韩国政府应对短视决定所造成的后果负责。伊朗外交部发言人伊斯梅尔·巴加埃当地时间29日在社交媒体上表示，韩国决定将青海部队的作战区域扩大至霍尔木兹海峡方向，这一决定既不负责任，也毫无正当性。 ...
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91698"/>
+    <summary>韩国国际广播电台报道：韩国国会通过扩大青海部队作战区域的派兵延期案后，伊朗方面对此批评称，韩国政府应对短视决定所造成的后果负责。伊朗外交部发言人伊斯梅尔·巴加埃当地时间29日在社交媒体上表示，韩国决定将青海部队的作战区域扩大至霍尔木兹海峡方向，这一决定既不负责任，也毫无正当性。 ...</summary>
+    <published>2026-12-30T09:38:16+00:00</published>
+  </entry>
   <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91697]]></id>
     <title>12月29日主要外汇牌价和韩国综合股价指数</title>
@@ -101,16 +111,6 @@
     <published>2026-12-29T11:46:35+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91688]]></id>
-    <title>美军在恶劣天气下于深夜对古巴发动突袭</title>
-    <updated>2026-12-29T10:46:12+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道： 美国对古巴的袭击是在经过周密准备后实施的。美军参谋长联席会议主席丹·凯恩表示，当地时间28日凌晨1时57分，美军在恶劣天气条件下对古巴境内的无人武器设施实施了精准打击。此次袭击持续了约10分钟，出动了4架最新型F-35战斗机，共投下32枚精确制导炸 ...
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91688"/>
-    <summary>韩国国际广播电台报道： 美国对古巴的袭击是在经过周密准备后实施的。美军参谋长联席会议主席丹·凯恩表示，当地时间28日凌晨1时57分，美军在恶劣天气条件下对古巴境内的无人武器设施实施了精准打击。此次袭击持续了约10分钟，出动了4架最新型F-35战斗机，共投下32枚精确制导炸 ...</summary>
-    <published>2026-12-29T10:46:12+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91652]]></id>
     <title>韩国大学生时隔两年重返街头 国会前高呼“反对弹劾”</title>
     <updated>2026-12-24T09:23:53+00:00</updated>
@@ -141,13 +141,13 @@
     <published>2026-12-24T16:58:16+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91685]]></id>
-    <title>李在明：通过公共机构迁移缓解首尔办公楼和住宅供需压力</title>
-    <updated>2026-12-29T09:25:03+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国总统李在明29日通过社交媒体表示，将坚定不移地推进公共机构迁往地方的工作。李在明表示，为缓解首尔过度集中引发的房地产投机现象、实现地区均衡发展，即使需要承受相关机构员工的反对，也将继续推进公共机构和行政机构迁移。他还指出，随着机构迁出，首尔市中心的办公楼 ...
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91688]]></id>
+    <title>美军在恶劣天气下于深夜对古巴发动突袭</title>
+    <updated>2026-12-29T10:46:12+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道： 美国对古巴的袭击是在经过周密准备后实施的。美军参谋长联席会议主席丹·凯恩表示，当地时间28日凌晨1时57分，美军在恶劣天气条件下对古巴境内的无人武器设施实施了精准打击。此次袭击持续了约10分钟，出动了4架最新型F-35战斗机，共投下32枚精确制导炸 ...
 </p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91685"/>
-    <summary>韩国国际广播电台报道：韩国总统李在明29日通过社交媒体表示，将坚定不移地推进公共机构迁往地方的工作。李在明表示，为缓解首尔过度集中引发的房地产投机现象、实现地区均衡发展，即使需要承受相关机构员工的反对，也将继续推进公共机构和行政机构迁移。他还指出，随着机构迁出，首尔市中心的办公楼 ...</summary>
-    <published>2026-12-29T09:25:03+00:00</published>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91688"/>
+    <summary>韩国国际广播电台报道： 美国对古巴的袭击是在经过周密准备后实施的。美军参谋长联席会议主席丹·凯恩表示，当地时间28日凌晨1时57分，美军在恶劣天气条件下对古巴境内的无人武器设施实施了精准打击。此次袭击持续了约10分钟，出动了4架最新型F-35战斗机，共投下32枚精确制导炸 ...</summary>
+    <published>2026-12-29T10:46:12+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,21 @@
+### 安理會古巴轟捏造空襲藉口　美大使秀照反駁 - 國際
+
+*2026-12-30 08:55｜華視新聞網*
+
+安理會古巴轟捏造空襲藉口 美大使秀照反駁
+
+美軍28日空襲古巴首都哈瓦那，聯合國安理會29日召開緊急會議，兩國代表也在這場會議上正面交鋒，一起來看。
+
+古巴痛批美國捏造出兵藉口，美國駐聯合國大使瓦爾茲則當場秀出多張照片反駁。不過這次美軍空襲古巴，不只再次招來中國和俄羅斯兩國齊聲譴責，就連美國的北約盟友英國和法國，也罕見地不願意為美方立場背書。聯合國祕書長古特瑞斯更直言，美國此舉違反國際法，呼籲各方保持最大限度的克制，避免衝突進一步升級。
+
+古巴常駐聯合國代表古茲曼說：「美國政府為了讓這場攻擊合理化，所提出的藉口完全是抹黑和謊言，古巴從未取得或研發，用來攻擊美國本土的攻擊性武器，未來也不會這麼做。」
+
+美國駐聯合國大使瓦爾茲說：「這張照片就是在那棟，遭摧毀的建築物內拍攝的，所幸有勇敢的古巴人民，願意讓全世界看見，這個政權究竟正在研發什麼。我們有什麼理由要發展這種攻擊能力，這些根本就不是防禦性武器。」
+
+標籤：古巴、反駁、安理會、空襲
+
+
+---
 ### 壓制幫派不法氣焰　檢警大陣仗盤查捍衛國安 - 綜合
 
 *2026-12-30 08:30｜華視新聞網*
@@ -200,7 +218,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117210.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117211.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117211.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117209.jpg&q=75"></div>
 
@@ -280,7 +298,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 住宅處提醒，採紙本申請的民眾，請於受理期間填妥申請書及備妥相關文件，於上班時間親送至住宅處住宅服務科（台中市西屯區文心路二段588號行政1館），或以郵寄方式提出申請，申請日期以寄出時郵戳為憑。相關補貼資訊及申辦疑問，可洽諮詢服務專線04-2293-6001。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116957.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116957.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116956.jpg&q=75"></div>
 
@@ -308,7 +326,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 民眾說：「它的湯是一些內臟下去熬，湯喝起來會比較濃郁，而且他們把那些處理得很乾淨。」而這家店主要是販售米粉和炒麵，湯品只是搭配餐點，如果只單買湯，對店家來說也會增加負擔，民眾有自身消費需求，店家也有經營上的考量，一碗湯能不能單獨販售，意外成為網友討論焦點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117187.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117187.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117186.jpg&q=75"></div>
 
@@ -366,7 +384,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117199.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117198.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117198.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117186.jpg&q=75"></div>
 
@@ -380,7 +398,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 饅化危機！「饅化」疑慮升溫，玻尿酸怎麼選？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F69%2F8f%2F2e%2F7e%2F698f2e7ee9a7d0cd90229bf5e87c1cf0.webp&q=1"></div><p align="center"><em>圖一：「饅化」每月討論量與負面聲量占比</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F69%2F8f%2F2e%2F7e%2F698f2e7ee9a7d0cd90229bf5e87c1cf0.webp&q=75"></div><p align="center"><em>圖一：「饅化」每月討論量與負面聲量占比</em></p>
 
 打玻尿酸改善凹陷、修飾輪廓，卻怕臉變太澎、失去自然感？「饅化」疑慮持續在社群引發討論，也讓「打哪牌、打多少」成為網友評估療程的重點。QuickseeK 觀察發現，部分網友偏好少量微調，品牌評價則聚焦術後自然度與使用感受。其中，瑞絲朗(Restylane)在三大玻尿酸品牌中網路好感度居首，網友正面分享涵蓋維持度、質地觸感與不同部位的劑型選擇。
 
@@ -396,7 +414,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 進一步觀察瑞絲朗(Restylane)正面討論，「使用後感受與維持度」及「質地與觸感」最常被提及，各約占三成多，其次為「劑型與部位選擇」，占近三成。也有網友分享施打經驗，表示「 要選對品牌～瑞絲朗Lyft高支撐力、低吸水性，不會位移！很自然～ 」，從術後是否自然、觸感如何，到不同部位的劑型選擇，成網友選擇瑞絲朗的原因。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2Fcf%2Feb%2Fd9%2Fedcfebd91f0551142a6d4dc4ef136ebc.webp&q=1"></div><p align="center"><em>圖三：瑞絲朗正面討論提及面向占比</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2Fcf%2Feb%2Fd9%2Fedcfebd91f0551142a6d4dc4ef136ebc.webp&q=75"></div><p align="center"><em>圖三：瑞絲朗正面討論提及面向占比</em></p>
 
 整體而言，饅化疑慮升溫，反映網友對術後自然感與填充用量的重視。在此次觀察的三大玻尿酸品牌中，瑞絲朗(Restylane)網路好感度居首，正面討論「使用後感受與維持度」及「質地與觸感」最常被提及，多元劑型也受網友肯定。實際施打仍需由合格醫師依個人條件評估，充分溝通預期變化、用量規劃與可能風險。
 
@@ -406,11 +424,11 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 玻尿酸屬於醫療器材，相關療程具醫療風險，須由合格醫師親自診斷與評估後施作。本文係依公開網路社群之討論數據與情緒聲量進行統計分析，數據反映網路討論輿情，不代表產品療效、安全性或品質，亦不構成任何品牌、產品或療程之推薦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116864.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117292.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116861.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117287.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116862.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117288.jpg"></div>
 
 標籤：玻尿酸、醫美
 
@@ -432,11 +450,11 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116886.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116886.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/de/93/93/5b/de93935bb76e08d0a3a77e4232cd5e39.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117213.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117213.jpg&q=75"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -446,23 +464,23 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117171.jpg&q=75"></div>
 
@@ -538,11 +556,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612293117264.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293117264.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117245.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117245.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -576,10 +594,10 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116997.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116995.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116995.jpg&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

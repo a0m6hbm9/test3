@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-29T23:47:16+00:00</updated>
+  <updated>2026-12-30T01:02:41+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,22 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/bronc-rider-goes-to-us-showdown/107535230</id>
+    <title>Australian champion heading to US bronc bucking bonanza</title>
+    <updated>2026-12-30T01:02:41+00:00</updated>
+    <author>
+      <name>Jessica D'Souza</name>
+    </author>
+    <content type="html"><![CDATA[<p>Central Queensland rider Amelia Baker will be leading Team Australia in the largest international women's bronc riding event on New Year's Eve.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/bronc-rider-goes-to-us-showdown/107535230"/>
+    <summary>Central Queensland rider Amelia Baker will be leading Team Australia in the largest international women's bronc riding event on New Year's Eve.</summary>
+    <category term="Regional Communities"/>
+    <category term="Rural and Remote Communities"/>
+    <category term="Livestock Farming"/>
+    <published>2026-12-30T01:02:41+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/hawks-power-afl-teammates-remember-jarman-impey/107544702</id>
     <title>Impey remembered as 'true leader and one-of-a-kind person'</title>
@@ -355,21 +371,5 @@
     <category term="Extreme Weather Events"/>
     <category term="Electric Vehicles"/>
     <published>2026-12-29T18:47:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/2027-new-laws-regulations-changes-come-into-effect/107529830</id>
-    <title>New rules in 2027: Here's what's changing from January 1</title>
-    <updated>2026-12-29T18:44:58+00:00</updated>
-    <author>
-      <name>Ewa Staszewska</name>
-    </author>
-    <content type="html"><![CDATA[<p>A new year means a host of new laws, regulations and guidelines. Here are some of the changes coming into effect on New Year's Day.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/2027-new-laws-regulations-changes-come-into-effect/107529830"/>
-    <summary>A new year means a host of new laws, regulations and guidelines. Here are some of the changes coming into effect on New Year's Day.</summary>
-    <category term="Federal Government"/>
-    <category term="Government and Politics"/>
-    <category term="Federal Parliament"/>
-    <published>2026-12-29T18:44:58+00:00</published>
   </entry>
 </feed>

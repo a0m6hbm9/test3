@@ -4,7 +4,7 @@
 
 維州墨爾本西區Altona 海灘發生致命水上電單車意外，造成兩名泳客死亡。事件引起外界要求加強規管。維州州長威爾遜 (Jess Wilson) 排除全面禁用水上電單車，但表示會研究收緊使用限制，並加強執法。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/7b/ac/5efef46e435aa12c417fd1d4079a/20250109143850811860-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A police officer in a high vis shirt rides a jet ski in the ocean.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F7b%2Fac%2F5efef46e435aa12c417fd1d4079a%2F20250109143850811860-original.jpg&q=75"></div><p align="center"><em>A police officer in a high vis shirt rides a jet ski in the ocean.</em></p>
 
 墨爾本海灘發生致命水上電單車意外後，引起外界要求州政府加強監管。 Source: AAP / Joel Carrett
 
@@ -72,7 +72,7 @@ Published 30 December 2026 10:40 am
 
 最新數據顯示，澳洲青少年犯罪率過去十年下跌 31%。但相關案件為何仍不時成為新聞頭條，甚至成為政壇關注焦點？
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/11/48/49cd3fb8498280ef762f3062dcb5/gettyimages-454343924.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A close-up rear view of a person wearing denim shorts and a striped shirt with their hands cuffed behind their back.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F11%2F48%2F49cd3fb8498280ef762f3062dcb5%2Fgettyimages-454343924.jpg&q=75"></div><p align="center"><em>A close-up rear view of a person wearing denim shorts and a striped shirt with their hands cuffed behind their back.</em></p>
 
 有社會服務機構指出，全國青少年司法數據顯示，澳洲青少年犯罪率下跌，與外界所稱的「青少年犯罪危機」說法不太相符。 Source: Getty / Robert Nickelsberg
 
@@ -126,7 +126,7 @@ Higginson 副教授警告，嚴刑峻法可能產生反效果。她表示：「�
 
 新州選舉委員會 (NSW Electoral Commission) 對前自由黨候選人容思程 (Scott Yung) 提出起訴，指控他於 2019 年州選舉期間，涉嫌非法收受間接競選捐獻，並隱瞞相關資料，導致政治捐獻及選舉開支申報出現虛假陳述。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/3f/a4/a5a95ada4e3da8234bf4fb00be23/scott-20250226176019186993-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>ELECTION25 SEAT OF BENNELONG</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F3f%2Fa4%2Fa5a95ada4e3da8234bf4fb00be23%2Fscott-20250226176019186993-original.jpg&q=75"></div><p align="center"><em>ELECTION25 SEAT OF BENNELONG</em></p>
 
 前自由黨候選人容思程 (Scott Yung)，涉嫌於 2019 年新州選舉期間收取非法間接競選捐獻等，遭新州選舉委員會 (NSW Electoral Commission) 起訴。 Source: AAP / DAN HIMBRECHTS/AAPIMAGE
 
@@ -551,34 +551,6 @@ Cherrie 航空公司行政總裁梅伊 (David May) 今年 10 月表示，公司�
 湯金指出，新制度有望令新航空公司更容易取得升降時段，據悉部份 2027 年時段，已預留予新加入市場的航空公司。
 
 不過新公司能否站穩市場，仍取決於資金是否足夠，以及能否成功開辦並持續營運航線。
-
-
----
-### 新加坡保健系統遭非法登入 三度受襲料110萬人資料被存取
-
-*2026-12-25 16:03*
-
-新加坡國立保健集團 (NHG Health) 客戶關係管理系統，發現於今年 8 月及 9 月遭未經授權登入，約 110 萬名居民的個人資料被未經授權存取。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F05%2F68%2Febbabaf4434d800d80ff4b12d5cf%2Fpexels-shkrabaanthony-5475779.jpg&q=75"></div>
-
-新加坡國立保健集團 (NHG Health) 客戶關係管理系統遭黑客三度非法入侵。 Credit: Pexels/Antoni Shkraba
-
-Published 25 December 2026 4:03 pm
-
-Updated 25 December 2026 11:07 pm
-
-2026 年 12 月 22 日進行例行檢查時，發現異常，追查後確認系統於 8 月及 9 月期間，三度遭非法登入。
-
-保健衛生部長王乙康在社交媒體上發文，訊息技術機構過去星期二 (12 月 22 日) 發現事件，相信是黑客利用外部廠商提供的顧客滿意度調查程式漏洞，入侵託管於外部雲端的客戶關係管理系統 (CRM)。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F8d%2F4c%2Fbf136cfe456790732f232213ef4b%2F20180612001349257843-original.jpg&q=75"></div><p align="center"><em>SINGAPORE USA NORTH KOREA SUMMIT</em></p>
-
-2018 年新加坡時任外長維文 (左) 在新加坡濱海藝術中心附近，與北韓領袖金正恩 (中) 及新加坡時任教育部長王乙康 (右) 合照。 Source: AAP / EPA
-
-王乙康指出，可能是一宗運用 AI 工具尋找漏洞的「機會主義網絡攻擊」。估計洩露的個人資料，包括：姓名、聯絡方式、身份證號碼、年齡及疾病等相關資料。藥物使用記錄、住院記錄、詳細診斷資料等，以及財務資料相信未有受影響。
-
-而截至目前為止，有關方面未收到任何勒索要求。
 
 
 ---
@@ -1136,7 +1108,7 @@ By Niv Sadrolodabaee
 
 Published 28 December 2026 11:36 am
 
-Updated 2 days ago, 11:39 am
+Updated 28 December 2026 11:39 am
 
 聯邦政府加強打擊國家殘障保險計劃詐騙。政府公布數據顯示，2026 年 10 宗 NDIS 欺詐定罪案件中，有 9 宗判處監禁，刑期合共超過 36 年，另有七名被告已認罪，預計 2027 年判刑。
 
@@ -1252,29 +1224,31 @@ Updated 28 December 2026 10:13 am
 
 
 ---
-### 【新西蘭山火】基督城宣布進入緊急狀態 聖誕節逾600人須撤離
+### 新加坡保健系統遭非法登入 三度受襲料110萬人資料被存取
 
-*2026-12-27 09:20*
+*2026-12-25 16:03*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F0a%2F43%2F62727efd4d4881660451a51c0943%2Fgettyimages-2009717153.jpg&q=75"></div><p align="center"><em>A helicopter drops water onto a bushfire burning across a steep hillside, with bright orange flames spreading through vegetation and thick smoke filling the sky.</em></p>
+新加坡國立保健集團 (NHG Health) 客戶關係管理系統，發現於今年 8 月及 9 月遭未經授權登入，約 110 萬名居民的個人資料被未經授權存取。
 
-這場山火令人想起新西蘭 Port Hills 於 2024 年發生山火，當時數百名當地居民被迫撤離。 Source: Getty / Joe Allison
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F05%2F68%2Febbabaf4434d800d80ff4b12d5cf%2Fpexels-shkrabaanthony-5475779.jpg&q=75"></div>
 
-Published 27 December 2026 9:20 am
+新加坡國立保健集團 (NHG Health) 客戶關係管理系統遭黑客三度非法入侵。 Credit: Pexels/Antoni Shkraba
 
-新西蘭緊急服務部門周六表示，南島聖誕節發生山火，至少 19 間房屋被焚毀，數百人須撤離。暫時未有傷亡報告。
+Published 25 December 2026 4:03 pm
 
-新西蘭消防及緊急服務局 (Fire and Emergency New Zealand) 表示，距離基督城約 12 公里的 West Melton 附近，已有逾 2,900 公頃土地被燒毀。
+Updated 25 December 2026 11:07 pm
 
-受強風及乾燥天氣影響，火勢加劇，大量濃煙升上半空。基督城市長莫格 (Phil Mauger) 周六早上宣布進入緊急狀態。
+2026 年 12 月 22 日進行例行檢查時，發現異常，追查後確認系統於 8 月及 9 月期間，三度遭非法登入。
 
-逾 600 人在聖誕節當日被迫撤離，近 100 名消防員及多支直升機隊致力控制火勢。
+保健衛生部長王乙康在社交媒體上發文，訊息技術機構過去星期二 (12 月 22 日) 發現事件，相信是黑客利用外部廠商提供的顧客滿意度調查程式漏洞，入侵託管於外部雲端的客戶關係管理系統 (CRM)。
 
-塞爾溫區 (Selwyn District) 市長格利登 (Lydia Gliddon) 表示：「聖誕節本應是與家人在家中團聚的日子，如今卻無法如願，對整個社區而言，實在令人心碎。」
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F8d%2F4c%2Fbf136cfe456790732f232213ef4b%2F20180612001349257843-original.jpg&q=75"></div><p align="center"><em>SINGAPORE USA NORTH KOREA SUMMIT</em></p>
 
-他說：「對於被迫離開家園的居民，你們的遭遇深感難過，我們的心與你們同在。」
+2018 年新加坡時任外長維文 (左) 在新加坡濱海藝術中心附近，與北韓領袖金正恩 (中) 及新加坡時任教育部長王乙康 (右) 合照。 Source: AAP / EPA
 
-坎特伯雷區消防及緊急服務指揮官斯塔克豪斯 (Dave Stackhouse) 表示，情況已有所改善，防火控制線已有「七成穩固」，但警告風向一旦改變，附近房屋仍可能受到威脅。
+王乙康指出，可能是一宗運用 AI 工具尋找漏洞的「機會主義網絡攻擊」。估計洩露的個人資料，包括：姓名、聯絡方式、身份證號碼、年齡及疾病等相關資料。藥物使用記錄、住院記錄、詳細診斷資料等，以及財務資料相信未有受影響。
+
+而截至目前為止，有關方面未收到任何勒索要求。
 
 
 ---

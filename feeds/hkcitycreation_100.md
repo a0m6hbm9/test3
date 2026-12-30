@@ -1680,7 +1680,7 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 信中最後願讀者繼續選擇做個聰明而善良的人。「這樣，今後即使再無《Yahoo新聞》，我們5年來的努力和堅持，也就無負時代。搏盡無悔，理得心安。來日方長，各位珍重！」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2FYahoo_4.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2FYahoo_4.png&q=75"></div>
 
 記得小二電腦堂，是我人生第一次接觸那厚重重的電腦。無記錯的話，印象中，第一個接觸的網站就是雅虎香港。
 
@@ -2858,7 +2858,7 @@ Vivien是彩虹邨的居民，也是今次話劇的表演者，劇中有一段�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2F557551784_1237019051803786_525200862131704544_n.jpg&q=75"></div><p align="center"><em>557551784 1237019051803786 525200862131704544 n</em></p>
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2025/10/558974097_1237012455137779_3967249800372237262_n.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>558974097 1237012455137779 3967249800372237262 n</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2F558974097_1237012455137779_3967249800372237262_n.jpg&q=75"></div><p align="center"><em>558974097 1237012455137779 3967249800372237262 n</em></p>
 
 標籤：眾生相、金馬獎、金馬影展、觸電、大濛、張迪文、李駿碩、柯煒林、世外、今天應該很高興
 

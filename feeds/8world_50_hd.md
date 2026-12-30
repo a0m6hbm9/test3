@@ -1,3 +1,25 @@
+### 韩国延长中东海军部署并扩大行动范围 伊朗强烈不满
+
+*2026-12-30 08:44｜8world*
+
+摘要：韩国国会批准清海部队延长在中东部署至明年底，并把行动范围扩大到阿曼南部海域。
+
+韩国政府称，霍尔木兹海峡局势导致海盗活动激增，有必要加强海上监控和扫雷能力。
+
+伊朗强烈不满，指韩国违反国际法、助长美国好战行为；韩国在野党也担心被卷入战争。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fscreenshot_2026-12-30_085622.png%3Fitok%3DXv4cQOGy&q=75"></div><p align="center"><em>船只航行在霍尔木兹海峡。（图：路透社）</em></p>
+
+韩国国会批准延长海军清海部队在中东的部署期限，并把行动范围扩大到更靠近霍尔木兹海峡的阿曼南部海域。伊朗对此表示强烈不满。韩国国会以215票赞成、14票反对，通过议案。美国总统特朗普过去几个月不断向韩国施压，要求韩方为美以对伊朗的战争提供更多支持。韩国政府指出，伊朗封锁霍尔木兹海峡，导致联军调离索马里附近海域，海盗活动激增，因此有必要加强海上监控和扫雷能力。执政党议员强调，这并不是变相出兵，也不是向霍尔木兹海峡派兵。不过，在野党议员担心，韩国可能因此被卷入战争。伊朗外交部则指责韩国违反国际法，助长美国的好战行为，并警告韩国政府必须为这个决定所造成的后果负责。清海部队自2009年起就在亚丁湾执行反海盗任务。这次的部署期限将延长到明年底，人数上限为395人，并将增配海上巡逻机和无人扫雷设备。
+
+標籤：韩国、South Korea、霍尔木兹海峡、海军、伊朗、Iran
+
+
+---
 ### 美国解除商业航班飞越古巴大部分领空禁令
 
 *2026-12-30 08:15｜8world*
@@ -12,7 +34,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/images.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimages.jpeg%3Fitok%3Dy_r3iNvp&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 美国解除商业航班飞越古巴大部分领空的禁令。美国联邦航空管理局昨天（29日）发布通知，允许美国航空公司使用古巴大部分空域，但古巴东南部空域，包括美国关塔那摩湾军事基地所在区域仍处于限制状态。飞行限制令将持续到格林威治标准时间今天（30日）晚上7点，也就是新加坡时间明天（31日）凌晨3点。美国在星期一（28日）对古巴发动军事打击后禁止美国航空公司飞越古巴领空。欧洲联盟也禁止旗下航空公司飞越古巴空域，直到明年1月4日。航班追踪网站的数据显示，星期一只有少数商业航班飞越古巴，星期二则几乎没有航班经过。
 
@@ -24,7 +46,7 @@
 
 *2026-12-29 15:35｜8world*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/cover_for_article.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2Fcover_for_article.png%3Fitok%3DNftITMr4&q=75"></div>
 
 2026年，你在哪一支短视频前停下了不停刷屏的手指？从惊险意外、社会事件，到令人哭笑不得的瞬间，《8视界新闻网》整理Facebook、Instagram、TikTok和YouTube四大平台今年观看次数最高的视频，带你快速回顾这一年的热门画面。
 
@@ -36,13 +58,13 @@
 
 本地内容方面，七旬云吞面摊主杨松坤受伤后拄着拐杖重新开档的视频，以接近146万的观看人次，成为TikTok本地新闻视频中表现最好的一支。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/17/cover_image_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>惊险！中国七旬翁被货车拖行 三邮政职员狂追鸣笛救命</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F17%2Fcover_image_1.png%3Fitok%3DfQFYBJzA&q=75"></div><p align="center"><em>惊险！中国七旬翁被货车拖行 三邮政职员狂追鸣笛救命</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/28/copy_of_w.e.f_24_oct_2024_yt_template_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>疑遭女乘客骚扰 台湾德士司机吁正视从业安全</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F28%2Fcopy_of_w.e.f_24_oct_2024_yt_template_8.jpg%3Fitok%3Dxc9ZjHfO&q=75"></div><p align="center"><em>疑遭女乘客骚扰 台湾德士司机吁正视从业安全</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/02/copy_of_unname.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>称因司机注视感到不安 马国女子危险跳车</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F02%2Fcopy_of_unname.jpg%3Fitok%3DjSeVtnRD&q=75"></div><p align="center"><em>称因司机注视感到不安 马国女子危险跳车</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/20/whatsapp_image_2026-08-20_at_6.48.02_pm.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>摸女童头被甩倒背部骨折 阿叔拄拐杖开档</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F20%2Fwhatsapp_image_2026-08-20_at_6.48.02_pm.jpeg%3Fitok%3D4z1vPEcW&q=75"></div><p align="center"><em>摸女童头被甩倒背部骨折 阿叔拄拐杖开档</em></p>
 
 Facebook十大视频中，观看量最高的是日本“撞人族”事件，多名网民分享在日本街头被陌生人故意撞击的经历，相关视频吸引超过457万人次观看。
 
@@ -50,13 +72,13 @@ Facebook十大视频中，观看量最高的是日本“撞人族”事件，多
 
 七旬云吞面摊主疑因摸女童头部遭甩倒、背部骨折后，仍拄着拐杖重新开档的画面，也引起高度关注，累积超过382万人次观看。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/04/dd26ce6b-3ed8-40de-940b-71023aa69ecd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国驻日本使馆提醒在日中国公民防范“撞人族”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F04%2Fdd26ce6b-3ed8-40de-940b-71023aa69ecd.jpg%3Fitok%3Da0xwKl20&q=75"></div><p align="center"><em>中国驻日本使馆提醒在日中国公民防范“撞人族”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/31/img_3115.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉破坏警车及恶作剧拨打警方热线 28岁被告被押回现场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F31%2Fimg_3115.jpg%3Fitok%3DkddQ-aO5&q=75"></div><p align="center"><em>涉破坏警车及恶作剧拨打警方热线 28岁被告被押回现场</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/21/customer-bring-children-to-uncle.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿伯摸女童头被推倒 顾客特地带孩子过来为阿伯打气</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F21%2Fcustomer-bring-children-to-uncle.jpg%3Fitok%3DA9AnN-JP&q=75"></div><p align="center"><em>阿伯摸女童头被推倒 顾客特地带孩子过来为阿伯打气</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/30/2026-05-30_17h49_40.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>受困老挝洞穴再四人获救 两人仍失踪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F30%2F2026-05-30_17h49_40.png%3Fitok%3DHtt6LKY1&q=75"></div><p align="center"><em>受困老挝洞穴再四人获救 两人仍失踪</em></p>
 
 Instagram年度视频之冠是一起发生在菲律宾的事件。一名男孩参加角色扮演活动时，父母误以为刷墙用的乳胶漆容易清洗，为他全身上色，事后才发现难以清洗。这段令人啼笑皆非的画面吸引超过179万观看人次。
 
@@ -64,13 +86,13 @@ Instagram年度视频之冠是一起发生在菲律宾的事件。一名男孩�
 
 印度一名男子进行宗教仪式，把大量牛奶倒入恒河，却刻意避开前来接奶儿童的画面，也引发讨论，观看量超过108万。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/18/unname_88.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>父母用乳胶漆涂身 菲男孩角色扮演后洗不掉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F18%2Funname_88.jpg%3Fitok%3DnY_4bDqR&q=75"></div><p align="center"><em>父母用乳胶漆涂身 菲男孩角色扮演后洗不掉</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/09/whatsapp-image-2026-05-09-at-18.04.44.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【独家】黄奕良和鸡饭嫂争执视频网上疯传 双方回应揭争执因女助手而起</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F09%2Fwhatsapp-image-2026-05-09-at-18.04.44.jpeg%3Fitok%3DBfNnNQyb&q=75"></div><p align="center"><em>【独家】黄奕良和鸡饭嫂争执视频网上疯传 双方回应揭争执因女助手而起</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/11/whatsapp_image_2026-05-11_at_11.02.14_am.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>前艺人黄奕良循环路小贩中心遭殴打 施暴男子疑为鸡饭嫂丈夫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F11%2Fwhatsapp_image_2026-05-11_at_11.02.14_am.jpeg%3Fitok%3D_bDvgrAQ&q=75"></div><p align="center"><em>前艺人黄奕良循环路小贩中心遭殴打 施暴男子疑为鸡饭嫂丈夫</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/25/image_20260125164431_24_2.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>印度男子恒河倒奶祭祀 不让贫困女孩取奶惹争议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F25%2Fimage_20260125164431_24_2.png%3Fitok%3DXNFnbncZ&q=75"></div><p align="center"><em>印度男子恒河倒奶祭祀 不让贫困女孩取奶惹争议</em></p>
 
 相较其他平台，YouTube年度热门视频明显以天灾和灾难现场为主。
 
@@ -82,11 +104,11 @@ Instagram年度视频之冠是一起发生在菲律宾的事件。一名男孩�
 
 本地观众熟悉的黄奕良与鸡饭嫂争执，同样在YouTube表现突出，以近25万次观看排名第三。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/2026-08-27t020249z_1_lynxmpem7q03x_rtroptp_4_nepal-floods.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【一文看懂】洪灾夺数百人命逾2400人失联 他们为何前往当地？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F29%2F2026-08-27t020249z_1_lynxmpem7q03x_rtroptp_4_nepal-floods.jpg%3Fitok%3DdjkXUj8G&q=75"></div><p align="center"><em>【一文看懂】洪灾夺数百人命逾2400人失联 他们为何前往当地？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/28/2808police.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>洪流来袭仍坚守岗位 民警疏散群众后失联</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2F2808police.jpg%3Fitok%3D415hoxyl&q=75"></div><p align="center"><em>洪流来袭仍坚守岗位 民警疏散群众后失联</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/28/whatsapp_image_2026-08-28_at_1.11.55_pm.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前一天完成行程离开 本地一家六口避过洪灾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2Fwhatsapp_image_2026-08-28_at_1.11.55_pm.jpeg%3Fitok%3D33vCg1c1&q=75"></div><p align="center"><em>提前一天完成行程离开 本地一家六口避过洪灾</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_153311.png%3Fitok%3Du_rpUvF1&q=75"></div><p align="center"><em>尼泊尔洪灾再有541名失踪者宣告死亡 灾难死亡人数增至4568人</em></p>
 
@@ -116,7 +138,7 @@ Instagram年度视频之冠是一起发生在菲律宾的事件。一名男孩�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/06/17/whatsapp_image_2025-06-17_at_5.06.45_pm.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F17%2Fwhatsapp_image_2025-06-17_at_5.06.45_pm.jpeg%3Fitok%3DYRaEuLxa&q=75"></div>
 
 交通部长兼财政部第二部长萧振祥。（图：董励萱）
 
@@ -146,7 +168,7 @@ Instagram年度视频之冠是一起发生在菲律宾的事件。一名男孩�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/screenshot_2026-12-30_074257.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fscreenshot_2026-12-30_074257.png%3Fitok%3DzG78iVGz&q=75"></div>
 
 美国亚利桑那州国际机场发生军机相撞事故，两架F-16战斗机在跑道上相撞。（图：KOLD）
 
@@ -170,7 +192,7 @@ Instagram年度视频之冠是一起发生在菲律宾的事件。一名男孩�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/screenshot_2026-12-30_073201.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fscreenshot_2026-12-30_073201.png%3Fitok%3DhBgA0ye5&q=75"></div>
 
 2022年11月16日，古巴民主过渡委员会领导人之一奎斯塔在哈瓦那接受采访。（图：路透社）
 
@@ -194,7 +216,7 @@ Instagram年度视频之冠是一起发生在菲律宾的事件。一名男孩�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/000_1E02SA.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_1E02SA.jpg%3Fitok%3DbTgkjBQd&q=75"></div>
 
 特朗普（左）和金正恩（右）2019年2月27日在越南河内会面。（图：法新社）
 
@@ -218,7 +240,7 @@ Instagram年度视频之冠是一起发生在菲律宾的事件。一名男孩�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/2026-12-28t190226z_2137738708_rc25hpavtp5u_rtrmadp_3_ukraine-crisis-russia-finland-putin.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统普京。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F2026-12-28t190226z_2137738708_rc25hpavtp5u_rtrmadp_3_ukraine-crisis-russia-finland-putin.jpg%3Fitok%3DL1FhH18s&q=75"></div><p align="center"><em>俄罗斯总统普京。（图：路透社）</em></p>
 
 俄罗斯总统普京致电古巴总统迪亚斯卡内尔，表达了对古巴人民的支持。克里姆林宫发表声明说，普京在通话中表明，俄方认为美国对一个拥有主权且独立的联合国会员国采取军事行动，违反了国际法的基本原则和准则，并向古巴政府及人民表达坚定声援。较早前，克里姆林宫表示，美国总统特朗普在对古巴发动空袭前，没有事先通知普京。克里姆林宫此前已公开谴责美国空袭古巴，并警告有关行动可能损害美俄关系。俄罗斯一直敦促美国通过谈判解决同古巴的分歧，同时也希望同特朗普维持良好关系。
 
@@ -313,30 +335,6 @@ Meta和TikTok承诺遵守新规，预计明年2月底前作废未达法定年龄
 希腊明年1月1日起，禁止未满15岁的孩童使用主要社交媒体平台。 法新社报道，希腊总理米佐塔基斯（Kyriakos Mitsotakis）表示，禁令已获得欧洲委员会同意，未满15岁的孩童将不得在指定社交媒体平台开设账号。 希腊国会今年10月通过有关法案，要求社交媒体平台核实用户年龄，违规业者将受到处罚。禁令涵盖Facebook、Instagram、TikTok和LinkedIn等平台，以及YouTube和Snapchat等平台提供的社交网络服务。 希腊数码治理部表示，科技巨头Meta和TikTok已承诺遵守新规定，预计在明年2月底前，所有未达到法定年龄的用户账号将作废。 除了希腊，澳大利亚、英国、意大利、法国和挪威等国家也已实施或宣布类似禁令。 批评人士指出，社交媒体平台利用容易让人上瘾的计算法，吸引孩童长时间使用电子设备，损害他们的心理健康。不过，禁令也引起言论自由倡导者的反对，一些人也质疑禁令的成效。
 
 標籤：希腊、Greece、social media、社交媒体、米佐塔基斯
-
-
----
-### 俄中在安理会谴责空袭古巴 美国：为应对威胁保护国土
-
-*2026-12-30 06:55｜8world*
-
-摘要：俄罗斯和中国在联合国安理会紧急会议上谴责美国空袭古巴。
-
-美国坚称空袭是为应对军事威胁、保护本土，并指古巴囤积威胁航运路线的武器。
-
-中国驳斥美国有关古巴境内有中俄大型军事及情报设施的指控；古巴促安理会阻止进一步侵略。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fdownload-17985850383831082671149388909807afp_e3lh4va.jpg%3Fitok%3D44ZbYbQY&q=75"></div>
-
-美国常驻联合国大使沃尔兹对各方批评作出强烈反驳，坚称总统特朗普下令空袭古巴，是为了应对军事威胁，保护美国本土。（图：法新社）
-
-俄罗斯和中国在联合国安全理事会召开的紧急会议上，谴责美国空袭古巴的行动。美国则坚称，袭击是为了应对军事威胁，保护美国本土。 俄罗斯常驻联合国代表涅边贾（Vasily Nebenzya）指责美国把拉丁美洲视为“自家后院”，并向主权国家强加“新殖民主义”规则。 和俄罗斯同为古巴盟友的中国表示，北京支持古巴捍卫国家主权的权利。 中国常驻联合国代表傅聪表示，中方敦促美方正视国际社会的强烈呼声，立即停止对古巴的军事行动，防止紧张局势进一步升级，回到对话合作的正确轨道上来。 美国常驻联合国大使沃尔兹（Mike Waltz）对各方批评作出强烈反驳，坚称总统特朗普下令空袭古巴，是为了应对军事威胁，保护美国本土。 即将出任白宫新闻秘书的沃尔兹指责古巴囤积威胁航运路线的危险武器，并表示特朗普是在履行自己的职责。 沃尔兹也声称，古巴境内设有中国和俄罗斯的大型军事及情报设施。不过，傅聪随后驳斥有关说法，指有关指控完全毫无根据。 沃尔兹还指责古巴政府大量囤积无人机及其他设备，并展示相关图片，强调这些设备并非用于自卫。 古巴常驻联合国代表古斯曼（Ernesto Soberon Guzman）则谴责美方发动空袭是“懦弱的侵略行为”，并敦促安理会阻止针对古巴的进一步侵略行动。
-
-標籤：美国对古巴动武、US Strikes On Cuba、美国、联合国安全理事会、俄罗斯、中国
 
 
 ---
@@ -1232,6 +1230,30 @@ MyNIISe应用程序设有集体申报（Group Submission）功能，方便旅客
 
 
 ---
+### 俄中在安理会谴责空袭古巴 美国：为应对威胁保护国土
+
+*2026-12-30 06:55｜8world*
+
+摘要：俄罗斯和中国在联合国安理会紧急会议上谴责美国空袭古巴。
+
+美国坚称空袭是为应对军事威胁、保护本土，并指古巴囤积威胁航运路线的武器。
+
+中国驳斥美国有关古巴境内有中俄大型军事及情报设施的指控；古巴促安理会阻止进一步侵略。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fdownload-17985850383831082671149388909807afp_e3lh4va.jpg%3Fitok%3D44ZbYbQY&q=75"></div>
+
+美国常驻联合国大使沃尔兹对各方批评作出强烈反驳，坚称总统特朗普下令空袭古巴，是为了应对军事威胁，保护美国本土。（图：法新社）
+
+俄罗斯和中国在联合国安全理事会召开的紧急会议上，谴责美国空袭古巴的行动。美国则坚称，袭击是为了应对军事威胁，保护美国本土。 俄罗斯常驻联合国代表涅边贾（Vasily Nebenzya）指责美国把拉丁美洲视为“自家后院”，并向主权国家强加“新殖民主义”规则。 和俄罗斯同为古巴盟友的中国表示，北京支持古巴捍卫国家主权的权利。 中国常驻联合国代表傅聪表示，中方敦促美方正视国际社会的强烈呼声，立即停止对古巴的军事行动，防止紧张局势进一步升级，回到对话合作的正确轨道上来。 美国常驻联合国大使沃尔兹（Mike Waltz）对各方批评作出强烈反驳，坚称总统特朗普下令空袭古巴，是为了应对军事威胁，保护美国本土。 即将出任白宫新闻秘书的沃尔兹指责古巴囤积威胁航运路线的危险武器，并表示特朗普是在履行自己的职责。 沃尔兹也声称，古巴境内设有中国和俄罗斯的大型军事及情报设施。不过，傅聪随后驳斥有关说法，指有关指控完全毫无根据。 沃尔兹还指责古巴政府大量囤积无人机及其他设备，并展示相关图片，强调这些设备并非用于自卫。 古巴常驻联合国代表古斯曼（Ernesto Soberon Guzman）则谴责美方发动空袭是“懦弱的侵略行为”，并敦促安理会阻止针对古巴的进一步侵略行动。
+
+標籤：美国对古巴动武、US Strikes On Cuba、美国、联合国安全理事会、俄罗斯、中国
+
+
+---
 ### 泽连斯基：俄拟元旦停火前对乌发动大规模导弹袭击
 
 *2026-12-30 06:49｜8world*
@@ -1246,33 +1268,11 @@ MyNIISe应用程序设有集体申报（Group Submission）功能，方便旅客
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/05/screenshot_2026-11-05_071014.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌克兰总统泽连斯基。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F05%2Fscreenshot_2026-11-05_071014.png%3Fitok%3Djl1YgDL1&q=75"></div><p align="center"><em>乌克兰总统泽连斯基。（图：路透社）</em></p>
 
 乌克兰总统泽连斯基警告，俄罗斯计划在未来24小时内，也就是元旦停火协议生效前，对乌克兰发动大规模导弹袭击。法新社报道，泽连斯基引述乌克兰情报说，俄罗斯已准备好约70枚导弹。他呼吁民众注意安全，留意导弹袭击警报，并协助身边有需要的人。首都基辅当局则呼吁居民储备至少三天的用水。美国早前促成俄乌双方在圣诞节、元旦和明年1月初的东正教圣诞节期间，分别停火48小时。元旦停火协议将在新加坡时间明天（31日）清晨5点01分生效。俄罗斯在圣诞节停火协议生效前一天，也曾对基辅发动持续数小时的猛烈袭击，造成平民死亡，多栋公寓楼和红十字国际委员会驻基辅总部受损。俄罗斯这个冬季持续攻击乌克兰的能源基础设施，导致乌克兰多个地区的电力和暖气供应中断。基辅实施轮流停电措施，许多居民每天停电长达21小时。
 
 標籤：乌克兰危机、乌克兰、泽连斯基、俄罗斯、Russia、Ukraine、停火协议、导弹袭击
-
-
----
-### 斯洛伐克政府办公室资讯系统遭攻击 部分服务暂停
-
-*2026-12-30 06:43｜8world*
-
-摘要：斯洛伐克政府办公室资讯系统遭网络攻击，当局预防性暂停部分服务。
-
-政府办公室说，基本公共服务不受影响，仍照常运作。
-
-当局已加强网络安全和监控，指攻击手法类似近期针对公共行政和关键基础设施的网络攻击。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/21/screenshot_2026-11-21_075107.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-欧洲国家斯洛伐克政府办公室的资讯系统遭网络攻击，当局暂停部分服务，作为预防措施。路透社报道，政府办公室在社交网站Facebook发文说，民众所需的基本公共服务不受影响，仍照常运作。当局指出，这次网络攻击所采用的手法和工具，同当局一直在监测、针对公共行政部门和关键基础设施的网络攻击相似。当局已采取措施，加强网络安全和监控工作，防止受影响的范围扩大。过去几个星期，全球企业和政府机构遭到网络攻击的事件有所增加。比利时法语区政府前天((28日))也通报发生重大网络安全事故。捷克内政部这个月较早时也遭到网络攻击，导致多项服务瘫痪。
-
-標籤：斯洛伐克、网络攻击、cyberattack、Slovakia、暂停服务
 
 
 ---

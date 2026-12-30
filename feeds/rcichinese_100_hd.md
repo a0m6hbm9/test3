@@ -3226,8 +3226,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 照片：Radio-Canada / WeChat
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
-
 
 ---
 ### 2026年加中關系大事回顧

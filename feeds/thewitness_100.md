@@ -312,7 +312,7 @@ X 在接受控方覆問時補充，他在小學階段曾被性侵，而在本案
 
 3 月，宏福苑大火聽證會展開，至 7 月舉行共 30 場聽證會。 居民作供 講述逃生、跟家人訣別經過；消防處、勞工處、房屋局獨立審查組（ICU）等六部門代表 先後作證 ；委員會一方在 總結陳詞形容 ，宏福苑大維修是「集體借名遊戲」，把關的專業人士淪為「簽名機器」、「橡皮圖章」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F03%2F2026-03-19-11.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F03%2F2026-03-19-11.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F03%2F2026-03-19-12.png&q=75"></div>
 

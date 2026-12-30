@@ -8,7 +8,7 @@
 
 金正恩称，我对特朗普仍有着好感，我们之间的私人关系非常良好。特朗普屡次提及朝鲜拥核事实，并表明与核能力相当高的国家维持良好关系对美方有利。我也认为，拥有强大力量的两个国家努力避免对立对抗，两国领导人之间保持良好关系，是不错的事情。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/30/ACK20261230000900881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F30%2FACK20261230000900881_01_i_P4.jpg&q=75"></div>
 
 12月29日，金正恩出席第十五届最高人民会议第二次会议并发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -16,7 +16,7 @@
 
 金正恩在演说中严厉批评美国对古巴采取军事行动。他说，美国今年第三次对主权国家动武，严重蹂躏国际法，再一次越过不该逾越的底线。美方频繁对主权国家发起军事打击，尽显其流氓本色。我们绝不接受美方肆无忌惮地侵犯他国主权的行为。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/30/ACK20261230000900881_02_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F30%2FACK20261230000900881_02_i_P4.jpg&q=75"></div>
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -24,7 +24,7 @@
 
 金正恩提及“南部边境要塞化工程”称，相关工程是合法的主权行为，旨在永久实现与“敌国”（指韩国）的物理隔离。该工程完工之后，边境地区的军事冲突风险将会大幅降低。若韩方阻碍我们行使主权，并对朝方构成威胁，朝方将果敢采取自卫措施。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002380088100_P4.jpg&q=75"></div>
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩（中）发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -74,7 +74,7 @@ KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 
 2026年12月22日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/30/MYH20261230004300038_P1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F30%2FMYH20261230004300038_P1.jpg&q=75"></div>
 
 金正恩：若美方撤回敌朝政策可与其友好相处
 
@@ -440,10 +440,6 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 12月28日，在宪法法院前，警力正在执勤。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
-
 
 ---
 ### 韩国检察总长四名候选人名单出炉
@@ -623,10 +619,6 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122411010001300_P4.jpg&q=75"></div>
 
 资料图片：12月24日，在青瓦台，李在明举行首席秘书和辅佐官会议。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
 
 
 ---

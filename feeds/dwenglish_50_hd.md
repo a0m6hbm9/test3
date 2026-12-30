@@ -1,3 +1,13 @@
+### US: F-16 fighter jets collide on tarmac of Arizona airport
+
+*2026-12-30 01:00*
+
+The F-16 jets belong to the 162nd Wing, a unit of the Arizona Air National ‌Guard. Both pilots escaped without apparent injuries.
+
+標籤：News
+
+
+---
 ### Nigeria: ADC appeals ruling against presidential candidate
 
 *2026-12-29 21:22*
@@ -485,13 +495,3 @@ Romania has largely ended its notorious system of institutional childcare, but p
 In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others.
 
 標籤：World
-
-
----
-### Doctors, police urge ban on New Year's Eve fireworks in Germany
-
-*2026-12-19 16:54*
-
-A Swiss referendum in favor of banning firecrackers is driving calls for a ban on private fireworks displays in Germany. But some Germans, along with the pyrotechnics industry association, remain firmly opposed.
-
-標籤：Germany

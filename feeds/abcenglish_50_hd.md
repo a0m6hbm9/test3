@@ -1,3 +1,13 @@
+### Australian champion heading to US bronc bucking bonanza
+
+*2026-12-30 01:02｜Jessica D'Souza*
+
+Central Queensland rider Amelia Baker will be leading Team Australia in the largest international women's bronc riding event on New Year's Eve.
+
+標籤：Regional Communities、Rural and Remote Communities、Livestock Farming
+
+
+---
 ### Impey remembered as 'true leader and one-of-a-kind person'
 
 *2026-12-29 23:47*
@@ -233,13 +243,3 @@ Annual insurance premiums have skyrocketed 55 per cent since the onset of COVID,
 Glaciers collapsed, fuel prices surged and the world was set to overshoot 1.5 degrees of warming. But as the use of EVs and batteries surged, the energy transition went mainstream in 2026.
 
 標籤：Global Warming、Extreme Weather Events、Electric Vehicles
-
-
----
-### New rules in 2027: Here's what's changing from January 1
-
-*2026-12-29 18:44｜Ewa Staszewska*
-
-A new year means a host of new laws, regulations and guidelines. Here are some of the changes coming into effect on New Year's Day.
-
-標籤：Federal Government、Government and Politics、Federal Parliament

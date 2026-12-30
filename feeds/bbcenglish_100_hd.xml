@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T23:46:29+00:00</updated>
+  <updated>2026-12-30T00:28:54+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -211,6 +211,16 @@
     <published>2026-12-29T04:56:34+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqdjjymzr2mvo</id>
+    <title>The Papers: 'Isolated tyrant' and 'over-65s to outnumber under-18s in UK'</title>
+    <updated>2026-12-30T00:28:54+00:00</updated>
+    <content type="html"><![CDATA[<p>The global condemnation following the US military strikes on Cuba is a focus of Wednesday's papers.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqdjjymzr2mvo"/>
+    <summary>The global condemnation following the US military strikes on Cuba is a focus of Wednesday's papers.</summary>
+    <published>2026-12-30T00:28:54+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmx27q23v55eo</id>
     <title>How my childhood inspired me to become a magistrate</title>
     <updated>2026-12-29T06:18:36+00:00</updated>
@@ -229,16 +239,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm8e00xw37lno"/>
     <summary>Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.</summary>
     <published>2026-12-29T01:44:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cvze72gk09n2o</id>
-    <title>I travelled six hours a day by bus to watch my husband die</title>
-    <updated>2026-12-29T07:10:25+00:00</updated>
-    <content type="html"><![CDATA[<p>Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cvze72gk09n2o"/>
-    <summary>Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.</summary>
-    <published>2026-12-29T07:10:25+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cr2kkgql1k2do</id>

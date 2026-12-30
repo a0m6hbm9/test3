@@ -1,3 +1,25 @@
+### 韩国延长中东海军部署并扩大行动范围 伊朗强烈不满
+
+*2026-12-30 08:44｜8world*
+
+摘要：韩国国会批准清海部队延长在中东部署至明年底，并把行动范围扩大到阿曼南部海域。
+
+韩国政府称，霍尔木兹海峡局势导致海盗活动激增，有必要加强海上监控和扫雷能力。
+
+伊朗强烈不满，指韩国违反国际法、助长美国好战行为；韩国在野党也担心被卷入战争。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fscreenshot_2026-12-30_085622.png%3Fitok%3DXv4cQOGy&q=75"></div><p align="center"><em>船只航行在霍尔木兹海峡。（图：路透社）</em></p>
+
+韩国国会批准延长海军清海部队在中东的部署期限，并把行动范围扩大到更靠近霍尔木兹海峡的阿曼南部海域。伊朗对此表示强烈不满。韩国国会以215票赞成、14票反对，通过议案。美国总统特朗普过去几个月不断向韩国施压，要求韩方为美以对伊朗的战争提供更多支持。韩国政府指出，伊朗封锁霍尔木兹海峡，导致联军调离索马里附近海域，海盗活动激增，因此有必要加强海上监控和扫雷能力。执政党议员强调，这并不是变相出兵，也不是向霍尔木兹海峡派兵。不过，在野党议员担心，韩国可能因此被卷入战争。伊朗外交部则指责韩国违反国际法，助长美国的好战行为，并警告韩国政府必须为这个决定所造成的后果负责。清海部队自2009年起就在亚丁湾执行反海盗任务。这次的部署期限将延长到明年底，人数上限为395人，并将增配海上巡逻机和无人扫雷设备。
+
+標籤：韩国、South Korea、霍尔木兹海峡、海军、伊朗、Iran
+
+
+---
 ### 美国解除商业航班飞越古巴大部分领空禁令
 
 *2026-12-30 08:15｜8world*
@@ -12,7 +34,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/images.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimages.jpeg%3Fitok%3Dy_r3iNvp&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 美国解除商业航班飞越古巴大部分领空的禁令。美国联邦航空管理局昨天（29日）发布通知，允许美国航空公司使用古巴大部分空域，但古巴东南部空域，包括美国关塔那摩湾军事基地所在区域仍处于限制状态。飞行限制令将持续到格林威治标准时间今天（30日）晚上7点，也就是新加坡时间明天（31日）凌晨3点。美国在星期一（28日）对古巴发动军事打击后禁止美国航空公司飞越古巴领空。欧洲联盟也禁止旗下航空公司飞越古巴空域，直到明年1月4日。航班追踪网站的数据显示，星期一只有少数商业航班飞越古巴，星期二则几乎没有航班经过。
 
@@ -24,7 +46,7 @@
 
 *2026-12-29 15:35｜8world*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/cover_for_article.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2Fcover_for_article.png%3Fitok%3DNftITMr4&q=75"></div>
 
 2026年，你在哪一支短视频前停下了不停刷屏的手指？从惊险意外、社会事件，到令人哭笑不得的瞬间，《8视界新闻网》整理Facebook、Instagram、TikTok和YouTube四大平台今年观看次数最高的视频，带你快速回顾这一年的热门画面。
 
@@ -36,13 +58,13 @@
 
 本地内容方面，七旬云吞面摊主杨松坤受伤后拄着拐杖重新开档的视频，以接近146万的观看人次，成为TikTok本地新闻视频中表现最好的一支。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/17/cover_image_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>惊险！中国七旬翁被货车拖行 三邮政职员狂追鸣笛救命</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F17%2Fcover_image_1.png%3Fitok%3DfQFYBJzA&q=75"></div><p align="center"><em>惊险！中国七旬翁被货车拖行 三邮政职员狂追鸣笛救命</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/28/copy_of_w.e.f_24_oct_2024_yt_template_8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>疑遭女乘客骚扰 台湾德士司机吁正视从业安全</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F28%2Fcopy_of_w.e.f_24_oct_2024_yt_template_8.jpg%3Fitok%3Dxc9ZjHfO&q=75"></div><p align="center"><em>疑遭女乘客骚扰 台湾德士司机吁正视从业安全</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/02/copy_of_unname.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>称因司机注视感到不安 马国女子危险跳车</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F02%2Fcopy_of_unname.jpg%3Fitok%3DjSeVtnRD&q=75"></div><p align="center"><em>称因司机注视感到不安 马国女子危险跳车</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/20/whatsapp_image_2026-08-20_at_6.48.02_pm.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>摸女童头被甩倒背部骨折 阿叔拄拐杖开档</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F20%2Fwhatsapp_image_2026-08-20_at_6.48.02_pm.jpeg%3Fitok%3D4z1vPEcW&q=75"></div><p align="center"><em>摸女童头被甩倒背部骨折 阿叔拄拐杖开档</em></p>
 
 Facebook十大视频中，观看量最高的是日本“撞人族”事件，多名网民分享在日本街头被陌生人故意撞击的经历，相关视频吸引超过457万人次观看。
 
@@ -50,13 +72,13 @@ Facebook十大视频中，观看量最高的是日本“撞人族”事件，多
 
 七旬云吞面摊主疑因摸女童头部遭甩倒、背部骨折后，仍拄着拐杖重新开档的画面，也引起高度关注，累积超过382万人次观看。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/04/dd26ce6b-3ed8-40de-940b-71023aa69ecd.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国驻日本使馆提醒在日中国公民防范“撞人族”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F04%2Fdd26ce6b-3ed8-40de-940b-71023aa69ecd.jpg%3Fitok%3Da0xwKl20&q=75"></div><p align="center"><em>中国驻日本使馆提醒在日中国公民防范“撞人族”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/31/img_3115.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>涉破坏警车及恶作剧拨打警方热线 28岁被告被押回现场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F31%2Fimg_3115.jpg%3Fitok%3DkddQ-aO5&q=75"></div><p align="center"><em>涉破坏警车及恶作剧拨打警方热线 28岁被告被押回现场</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/21/customer-bring-children-to-uncle.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>阿伯摸女童头被推倒 顾客特地带孩子过来为阿伯打气</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F21%2Fcustomer-bring-children-to-uncle.jpg%3Fitok%3DA9AnN-JP&q=75"></div><p align="center"><em>阿伯摸女童头被推倒 顾客特地带孩子过来为阿伯打气</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/30/2026-05-30_17h49_40.png?w=800&ssl=1&quality=75"></div><p align="center"><em>受困老挝洞穴再四人获救 两人仍失踪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F30%2F2026-05-30_17h49_40.png%3Fitok%3DHtt6LKY1&q=75"></div><p align="center"><em>受困老挝洞穴再四人获救 两人仍失踪</em></p>
 
 Instagram年度视频之冠是一起发生在菲律宾的事件。一名男孩参加角色扮演活动时，父母误以为刷墙用的乳胶漆容易清洗，为他全身上色，事后才发现难以清洗。这段令人啼笑皆非的画面吸引超过179万观看人次。
 
@@ -64,13 +86,13 @@ Instagram年度视频之冠是一起发生在菲律宾的事件。一名男孩�
 
 印度一名男子进行宗教仪式，把大量牛奶倒入恒河，却刻意避开前来接奶儿童的画面，也引发讨论，观看量超过108万。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/18/unname_88.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>父母用乳胶漆涂身 菲男孩角色扮演后洗不掉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F18%2Funname_88.jpg%3Fitok%3DnY_4bDqR&q=75"></div><p align="center"><em>父母用乳胶漆涂身 菲男孩角色扮演后洗不掉</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/09/whatsapp-image-2026-05-09-at-18.04.44.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>【独家】黄奕良和鸡饭嫂争执视频网上疯传 双方回应揭争执因女助手而起</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F09%2Fwhatsapp-image-2026-05-09-at-18.04.44.jpeg%3Fitok%3DBfNnNQyb&q=75"></div><p align="center"><em>【独家】黄奕良和鸡饭嫂争执视频网上疯传 双方回应揭争执因女助手而起</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/11/whatsapp_image_2026-05-11_at_11.02.14_am.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>前艺人黄奕良循环路小贩中心遭殴打 施暴男子疑为鸡饭嫂丈夫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F11%2Fwhatsapp_image_2026-05-11_at_11.02.14_am.jpeg%3Fitok%3D_bDvgrAQ&q=75"></div><p align="center"><em>前艺人黄奕良循环路小贩中心遭殴打 施暴男子疑为鸡饭嫂丈夫</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/25/image_20260125164431_24_2.png?w=800&ssl=1&quality=75"></div><p align="center"><em>印度男子恒河倒奶祭祀 不让贫困女孩取奶惹争议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F25%2Fimage_20260125164431_24_2.png%3Fitok%3DXNFnbncZ&q=75"></div><p align="center"><em>印度男子恒河倒奶祭祀 不让贫困女孩取奶惹争议</em></p>
 
 相较其他平台，YouTube年度热门视频明显以天灾和灾难现场为主。
 
@@ -82,11 +104,11 @@ Instagram年度视频之冠是一起发生在菲律宾的事件。一名男孩�
 
 本地观众熟悉的黄奕良与鸡饭嫂争执，同样在YouTube表现突出，以近25万次观看排名第三。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/2026-08-27t020249z_1_lynxmpem7q03x_rtroptp_4_nepal-floods.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【一文看懂】洪灾夺数百人命逾2400人失联 他们为何前往当地？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F29%2F2026-08-27t020249z_1_lynxmpem7q03x_rtroptp_4_nepal-floods.jpg%3Fitok%3DdjkXUj8G&q=75"></div><p align="center"><em>【一文看懂】洪灾夺数百人命逾2400人失联 他们为何前往当地？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/28/2808police.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>洪流来袭仍坚守岗位 民警疏散群众后失联</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2F2808police.jpg%3Fitok%3D415hoxyl&q=75"></div><p align="center"><em>洪流来袭仍坚守岗位 民警疏散群众后失联</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/28/whatsapp_image_2026-08-28_at_1.11.55_pm.jpeg?w=800&ssl=1&quality=45"></div><p align="center"><em>提前一天完成行程离开 本地一家六口避过洪灾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2Fwhatsapp_image_2026-08-28_at_1.11.55_pm.jpeg%3Fitok%3D33vCg1c1&q=50"></div><p align="center"><em>提前一天完成行程离开 本地一家六口避过洪灾</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_153311.png%3Fitok%3Du_rpUvF1&q=75"></div><p align="center"><em>尼泊尔洪灾再有541名失踪者宣告死亡 灾难死亡人数增至4568人</em></p>
 
@@ -116,7 +138,7 @@ Instagram年度视频之冠是一起发生在菲律宾的事件。一名男孩�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/06/17/whatsapp_image_2025-06-17_at_5.06.45_pm.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F17%2Fwhatsapp_image_2025-06-17_at_5.06.45_pm.jpeg%3Fitok%3DYRaEuLxa&q=75"></div>
 
 交通部长兼财政部第二部长萧振祥。（图：董励萱）
 
@@ -146,7 +168,7 @@ Instagram年度视频之冠是一起发生在菲律宾的事件。一名男孩�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/screenshot_2026-12-30_074257.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fscreenshot_2026-12-30_074257.png%3Fitok%3DzG78iVGz&q=75"></div>
 
 美国亚利桑那州国际机场发生军机相撞事故，两架F-16战斗机在跑道上相撞。（图：KOLD）
 
@@ -170,7 +192,7 @@ Instagram年度视频之冠是一起发生在菲律宾的事件。一名男孩�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/screenshot_2026-12-30_073201.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fscreenshot_2026-12-30_073201.png%3Fitok%3DhBgA0ye5&q=75"></div>
 
 2022年11月16日，古巴民主过渡委员会领导人之一奎斯塔在哈瓦那接受采访。（图：路透社）
 
@@ -194,7 +216,7 @@ Instagram年度视频之冠是一起发生在菲律宾的事件。一名男孩�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/000_1E02SA.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_1E02SA.jpg%3Fitok%3DbTgkjBQd&q=75"></div>
 
 特朗普（左）和金正恩（右）2019年2月27日在越南河内会面。（图：法新社）
 
@@ -218,7 +240,7 @@ Instagram年度视频之冠是一起发生在菲律宾的事件。一名男孩�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/2026-12-28t190226z_2137738708_rc25hpavtp5u_rtrmadp_3_ukraine-crisis-russia-finland-putin.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统普京。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F2026-12-28t190226z_2137738708_rc25hpavtp5u_rtrmadp_3_ukraine-crisis-russia-finland-putin.jpg%3Fitok%3DL1FhH18s&q=75"></div><p align="center"><em>俄罗斯总统普京。（图：路透社）</em></p>
 
 俄罗斯总统普京致电古巴总统迪亚斯卡内尔，表达了对古巴人民的支持。克里姆林宫发表声明说，普京在通话中表明，俄方认为美国对一个拥有主权且独立的联合国会员国采取军事行动，违反了国际法的基本原则和准则，并向古巴政府及人民表达坚定声援。较早前，克里姆林宫表示，美国总统特朗普在对古巴发动空袭前，没有事先通知普京。克里姆林宫此前已公开谴责美国空袭古巴，并警告有关行动可能损害美俄关系。俄罗斯一直敦促美国通过谈判解决同古巴的分歧，同时也希望同特朗普维持良好关系。
 
@@ -313,30 +335,6 @@ Meta和TikTok承诺遵守新规，预计明年2月底前作废未达法定年龄
 希腊明年1月1日起，禁止未满15岁的孩童使用主要社交媒体平台。 法新社报道，希腊总理米佐塔基斯（Kyriakos Mitsotakis）表示，禁令已获得欧洲委员会同意，未满15岁的孩童将不得在指定社交媒体平台开设账号。 希腊国会今年10月通过有关法案，要求社交媒体平台核实用户年龄，违规业者将受到处罚。禁令涵盖Facebook、Instagram、TikTok和LinkedIn等平台，以及YouTube和Snapchat等平台提供的社交网络服务。 希腊数码治理部表示，科技巨头Meta和TikTok已承诺遵守新规定，预计在明年2月底前，所有未达到法定年龄的用户账号将作废。 除了希腊，澳大利亚、英国、意大利、法国和挪威等国家也已实施或宣布类似禁令。 批评人士指出，社交媒体平台利用容易让人上瘾的计算法，吸引孩童长时间使用电子设备，损害他们的心理健康。不过，禁令也引起言论自由倡导者的反对，一些人也质疑禁令的成效。
 
 標籤：希腊、Greece、social media、社交媒体、米佐塔基斯
-
-
----
-### 俄中在安理会谴责空袭古巴 美国：为应对威胁保护国土
-
-*2026-12-30 06:55｜8world*
-
-摘要：俄罗斯和中国在联合国安理会紧急会议上谴责美国空袭古巴。
-
-美国坚称空袭是为应对军事威胁、保护本土，并指古巴囤积威胁航运路线的武器。
-
-中国驳斥美国有关古巴境内有中俄大型军事及情报设施的指控；古巴促安理会阻止进一步侵略。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fdownload-17985850383831082671149388909807afp_e3lh4va.jpg%3Fitok%3D44ZbYbQY&q=75"></div>
-
-美国常驻联合国大使沃尔兹对各方批评作出强烈反驳，坚称总统特朗普下令空袭古巴，是为了应对军事威胁，保护美国本土。（图：法新社）
-
-俄罗斯和中国在联合国安全理事会召开的紧急会议上，谴责美国空袭古巴的行动。美国则坚称，袭击是为了应对军事威胁，保护美国本土。 俄罗斯常驻联合国代表涅边贾（Vasily Nebenzya）指责美国把拉丁美洲视为“自家后院”，并向主权国家强加“新殖民主义”规则。 和俄罗斯同为古巴盟友的中国表示，北京支持古巴捍卫国家主权的权利。 中国常驻联合国代表傅聪表示，中方敦促美方正视国际社会的强烈呼声，立即停止对古巴的军事行动，防止紧张局势进一步升级，回到对话合作的正确轨道上来。 美国常驻联合国大使沃尔兹（Mike Waltz）对各方批评作出强烈反驳，坚称总统特朗普下令空袭古巴，是为了应对军事威胁，保护美国本土。 即将出任白宫新闻秘书的沃尔兹指责古巴囤积威胁航运路线的危险武器，并表示特朗普是在履行自己的职责。 沃尔兹也声称，古巴境内设有中国和俄罗斯的大型军事及情报设施。不过，傅聪随后驳斥有关说法，指有关指控完全毫无根据。 沃尔兹还指责古巴政府大量囤积无人机及其他设备，并展示相关图片，强调这些设备并非用于自卫。 古巴常驻联合国代表古斯曼（Ernesto Soberon Guzman）则谴责美方发动空袭是“懦弱的侵略行为”，并敦促安理会阻止针对古巴的进一步侵略行动。
-
-標籤：美国对古巴动武、US Strikes On Cuba、美国、联合国安全理事会、俄罗斯、中国
 
 
 ---
@@ -1232,6 +1230,30 @@ MyNIISe应用程序设有集体申报（Group Submission）功能，方便旅客
 
 
 ---
+### 俄中在安理会谴责空袭古巴 美国：为应对威胁保护国土
+
+*2026-12-30 06:55｜8world*
+
+摘要：俄罗斯和中国在联合国安理会紧急会议上谴责美国空袭古巴。
+
+美国坚称空袭是为应对军事威胁、保护本土，并指古巴囤积威胁航运路线的武器。
+
+中国驳斥美国有关古巴境内有中俄大型军事及情报设施的指控；古巴促安理会阻止进一步侵略。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fdownload-17985850383831082671149388909807afp_e3lh4va.jpg%3Fitok%3D44ZbYbQY&q=75"></div>
+
+美国常驻联合国大使沃尔兹对各方批评作出强烈反驳，坚称总统特朗普下令空袭古巴，是为了应对军事威胁，保护美国本土。（图：法新社）
+
+俄罗斯和中国在联合国安全理事会召开的紧急会议上，谴责美国空袭古巴的行动。美国则坚称，袭击是为了应对军事威胁，保护美国本土。 俄罗斯常驻联合国代表涅边贾（Vasily Nebenzya）指责美国把拉丁美洲视为“自家后院”，并向主权国家强加“新殖民主义”规则。 和俄罗斯同为古巴盟友的中国表示，北京支持古巴捍卫国家主权的权利。 中国常驻联合国代表傅聪表示，中方敦促美方正视国际社会的强烈呼声，立即停止对古巴的军事行动，防止紧张局势进一步升级，回到对话合作的正确轨道上来。 美国常驻联合国大使沃尔兹（Mike Waltz）对各方批评作出强烈反驳，坚称总统特朗普下令空袭古巴，是为了应对军事威胁，保护美国本土。 即将出任白宫新闻秘书的沃尔兹指责古巴囤积威胁航运路线的危险武器，并表示特朗普是在履行自己的职责。 沃尔兹也声称，古巴境内设有中国和俄罗斯的大型军事及情报设施。不过，傅聪随后驳斥有关说法，指有关指控完全毫无根据。 沃尔兹还指责古巴政府大量囤积无人机及其他设备，并展示相关图片，强调这些设备并非用于自卫。 古巴常驻联合国代表古斯曼（Ernesto Soberon Guzman）则谴责美方发动空袭是“懦弱的侵略行为”，并敦促安理会阻止针对古巴的进一步侵略行动。
+
+標籤：美国对古巴动武、US Strikes On Cuba、美国、联合国安全理事会、俄罗斯、中国
+
+
+---
 ### 泽连斯基：俄拟元旦停火前对乌发动大规模导弹袭击
 
 *2026-12-30 06:49｜8world*
@@ -1246,33 +1268,11 @@ MyNIISe应用程序设有集体申报（Group Submission）功能，方便旅客
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/05/screenshot_2026-11-05_071014.png?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰总统泽连斯基。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F05%2Fscreenshot_2026-11-05_071014.png%3Fitok%3Djl1YgDL1&q=75"></div><p align="center"><em>乌克兰总统泽连斯基。（图：路透社）</em></p>
 
 乌克兰总统泽连斯基警告，俄罗斯计划在未来24小时内，也就是元旦停火协议生效前，对乌克兰发动大规模导弹袭击。法新社报道，泽连斯基引述乌克兰情报说，俄罗斯已准备好约70枚导弹。他呼吁民众注意安全，留意导弹袭击警报，并协助身边有需要的人。首都基辅当局则呼吁居民储备至少三天的用水。美国早前促成俄乌双方在圣诞节、元旦和明年1月初的东正教圣诞节期间，分别停火48小时。元旦停火协议将在新加坡时间明天（31日）清晨5点01分生效。俄罗斯在圣诞节停火协议生效前一天，也曾对基辅发动持续数小时的猛烈袭击，造成平民死亡，多栋公寓楼和红十字国际委员会驻基辅总部受损。俄罗斯这个冬季持续攻击乌克兰的能源基础设施，导致乌克兰多个地区的电力和暖气供应中断。基辅实施轮流停电措施，许多居民每天停电长达21小时。
 
 標籤：乌克兰危机、乌克兰、泽连斯基、俄罗斯、Russia、Ukraine、停火协议、导弹袭击
-
-
----
-### 斯洛伐克政府办公室资讯系统遭攻击 部分服务暂停
-
-*2026-12-30 06:43｜8world*
-
-摘要：斯洛伐克政府办公室资讯系统遭网络攻击，当局预防性暂停部分服务。
-
-政府办公室说，基本公共服务不受影响，仍照常运作。
-
-当局已加强网络安全和监控，指攻击手法类似近期针对公共行政和关键基础设施的网络攻击。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/21/screenshot_2026-11-21_075107.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-欧洲国家斯洛伐克政府办公室的资讯系统遭网络攻击，当局暂停部分服务，作为预防措施。路透社报道，政府办公室在社交网站Facebook发文说，民众所需的基本公共服务不受影响，仍照常运作。当局指出，这次网络攻击所采用的手法和工具，同当局一直在监测、针对公共行政部门和关键基础设施的网络攻击相似。当局已采取措施，加强网络安全和监控工作，防止受影响的范围扩大。过去几个星期，全球企业和政府机构遭到网络攻击的事件有所增加。比利时法语区政府前天((28日))也通报发生重大网络安全事故。捷克内政部这个月较早时也遭到网络攻击，导致多项服务瘫痪。
-
-標籤：斯洛伐克、网络攻击、cyberattack、Slovakia、暂停服务
 
 
 ---
@@ -2236,7 +2236,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 *2026-12-21 07:16｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F958273824_1483058869935061_5145030048917278533_n.jpeg%3Fitok%3Dd2H-jJZg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F958273824_1483058869935061_5145030048917278533_n.jpeg%3Fitok%3Dd2H-jJZg&q=60"></div>
 
 巴列卡诺以3比2，击退马拉加。（图：Facebook/巴列卡诺）
 
@@ -2728,6 +2728,70 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 
 
 ---
+### 丈夫疏于看顾致3岁儿子溺毙，网红揭婚姻现况
+
+*2026-12-30 08:45｜vibes by 8world*
+
+摘要：美国网红Emilie Kiser首度详谈丧子之痛。2025年5月，3岁儿子Trigg在亚利桑那州家中泳池溺水，抢救约一周后不治，令她一度无法走出悲痛。
+
+警方2025年8月公开调查报告，指Brady Kiser事发前曾下注25美元（约32新元）NBA赛事，Trigg至少9分钟无人看管，但Brady最终未被刑事起诉。
+
+Emilie坦言曾怒斥丈夫，甚至怀疑能否原谅对方；两人随后接受夫妻心理辅导，她最终选择宽容面对，同时强调失子伤痛并未因此减轻。
+
+Emilie本月诞下第3胎女儿，面对“以新生儿取代Trigg”的质疑时表明，不会因外界评价推迟自己的生育计划。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_emiliekiser.jpg%3Fitok%3DR9st2OT6&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+
+美国网红Emilie Kiser 2025年痛失3岁儿子Trigg，近日罕见剖白丧子之痛及婚姻危机，坦言事发后一度对丈夫Brady Kiser愤怒至极，甚至不知道自己能否原谅对方。
+
+2025年5月， Trigg在位于美国亚利桑那州的家中泳池溺水 。当时，Brady独自在家照顾Trigg及尚在襁褓中的小儿子Teddy。
+
+Emilie近日受访透露，事发当天是她生下次子后首次与好友外出聚会，也是丈夫第一次独自照顾两个孩子，当时丈夫睡眠不足。
+
+她刚在餐厅坐下准备享用晚餐，就接到丈夫来电，告知Trigg掉进泳池。她随即冲出餐厅，由好友载她赶往医院。
+
+医生经过约一周的抢救，最终仍未能挽回Trigg的性命。
+
+“我一直活在Trigg会撑过去的幻想中，但他在水中超过7分钟，缺氧情况太严重。我们无法接受，却不得不向我们的整个世界告别。”
+
+儿子离世后，Emilie陷入极度悲痛，几乎无法下床，只能依靠家人照顾小儿子。
+
+消息传开后，不少网民留言抨击丈夫，甚至劝Emilie离婚，而她当时也认同部分严厉的批评。“他让我经历了人生中最痛苦的事，我怎么还能维持这段婚姻？当时还有什么事情比照看我们的两个孩子更重要？”
+
+她忆述，自己当时在医院甚至对父亲说：“我不知道自己这辈子还能不能原谅这个男人。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_emiliekiser_2.jpg%3Fitok%3DowTJIJuE&q=75"></div>
+
+Emilie Kiser于7月公布再度怀孕的消息。（图：艺人社交媒体）
+
+当地警方于2025年8月公开调查报告，揭露Brady在意外发生前，曾在一场NBA季后赛下注25美元（约32新元）。
+
+Brady事后向警方表示，儿子曾离开自己的视线约3至5分钟。然而，监控画面显示，Trigg至少有9分钟无人看管，在水中至少7分钟后才被父亲发现。
+
+调查报告也指出，Trigg当时正在玩充气椅，不慎绊倒跌入泳池，而Brady的注意力明显有所分散。调查人员最终决定不对Brady提出刑事指控。
+
+Emilie坦言，警方报告中的部分细节是她此前所不知道的。
+
+“我和全世界的人一起得知更多关于孩子生命最后时刻的细节，那种痛苦令人难以承受。我对Brady、对新闻报道、对整个世界都感到愤怒。”
+
+Emilie透露，丈夫曾恳求她原谅，两人随后开始接受夫妻心理辅导。经过一段时间，她最终选择以宽容的态度面对丈夫。
+
+“这并非一朝一夕就能做到的。我必须试着给予他一些我也希望别人能给予我的宽容，重新看见那个我一直认识的善良、诚实的男人。”
+
+她也强调，原谅丈夫并不意味着丧子之痛有所减轻，“我们都失去了自己的孩子”。
+
+Emilie本月迎来第3胎，诞下一名女儿，却有网民指责她试图以新生儿取代Trigg。
+
+“我知道自己有多爱我的孩子。我不会为了让陌生人觉得观感更好，就推迟再生孩子的计划。”
+
+標籤：Emilie Kiser
+
+
+---
 ### 女网民自曝与周柏豪有亲密关系，称曾在新加坡见面，经纪公司发声明否认
 
 *2026-12-30 08:01｜vibes by 8world*
@@ -3010,82 +3074,6 @@ Tamago-En此次结业与商场即将展开的翻新工程有关，但发言人�
 
 
 ---
-### 本地音乐才女林思彤跨刀护航 定居台湾10年，兆群圆梦转型当歌手
-
-*2026-12-29 18:03｜高明*
-
-摘要：新加坡人兆群在台湾发展10年，历经模特儿、通告艺人阶段后，于2024年正式转攻歌坛，35岁起步发歌，如今已推出个人首张专辑。
-
-兆群目前累积约17首原创歌曲，专辑收录10首作品；他坦言晚出道有压力，但也让音乐承载更多人生经历，并逐步摸索个人风格。
-
-为专心做音乐，兆群已放下模特儿工作，接下来将于2027年1月23日在台北举办首场售票个人音乐会，也希望把作品带向更多华人市场。
-
-这次回新加坡宣传新作，获林思彤协助安排媒体曝光；兆群尤其重视让家人看见自己以歌手身份继续努力。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_music_shan-zhao-qun-1st-album_01.png%3Fitok%3DwH0C7QFA&q=75"></div><p align="center"><em>（图：歌手提供）</em></p>
-
-在台湾闯荡10年，曾以模特儿、通告艺人身份打拼的新加坡人兆群，始终没有放弃最初的音乐梦想。
-
-35岁才正式踏上歌手之路，如今不仅累积17首原创歌曲，更推出个人 首张专辑 ，逐步为自己的歌唱事业开辟新天地。
-
-兆群日前回新加坡宣传新作，还有本地音乐人林思彤牵线搭桥、亲自护航，助他重新连接各家媒体，让更多人听见他的声音。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_music_shan-zhao-qun-1st-album_02.jpeg%3Fitok%3DwDG263q3&q=75"></div>
-
-原本怀抱歌手梦的兆群，在台湾生活发展10年，却先走上模特儿与通告艺人的道路，在异乡累积经验、磨炼自己，直到2024年才正式启动音乐创作与歌唱事业，绕了一大圈回到最初向往的舞台。
-
-谈起这段经历，兆群坦言，若人生能重来，希望自己能先当歌手。现年37岁的他，35岁才发歌，相较于台湾乐坛的年轻新人，一度备感年龄压力：“我觉得自己起步有点晚了。台湾很多新人都是年轻弟弟，或者年轻男团，30多岁才出来发第一首歌，好像真的很老。哈哈！”
-
-不过，迟来的起步也让他拥有更丰富的人生故事。他透露，首张专辑承载了过去10年的点滴与人生体会：“如果10年前就让我出歌，可能也没有那么多故事可以分享。”人生的兜兜转转，反而成了最珍贵的音乐养分。
-
-2024年正式接触音乐至今，兆群已累积约17首原创歌曲，主要负责填词，作曲则交由其他音乐人完成。虽尚未推出全由自己包办词曲的作品，但他并不急于求成，只盼持续学习提升创作力，并订下2027年完成一首全词曲创作的目标。
-
-谈及优势，兆群透露合作制作人曾称赞他的音域相当广，能驾驭不同曲风。音乐喜好上，他特别欣赏田馥甄，也喜欢王力宏、萧敬腾等歌手；但歌唱老师提醒他少听男歌手作品，以免不自觉模仿唱腔，因此他平时也常听女歌手的歌，慢慢摸索个人风格。
-
-首张专辑共收录10首歌，则是采取自去年起分阶段推出单曲、今年11月集结成辑的发行节奏，其中《可不可以》是他认为反应较好、较贴近主流抒情曲风的作品。
-
-对于知名度，兆群态度相当实际：“我觉得歌红比较重要。歌红的话，就可以赚版权费。”在他看来，歌手未必得家喻户晓，作品能被听见、受欢迎，便已是一种成功。
-
-从模特儿跨足歌坛看似只是转换身份，实则历经艰难。兆群坦言，台湾演艺圈对模特儿、演员、歌手分工明确，新人跨领域发展并不容易：“如果你已经红了，大家就会觉得你是全方位艺人，什么都可以做；可是当你还没有稳定的时候，如果一边当歌手、一边接模特儿工作，外界就会问你到底是哪一个身份。”
-
-为了专心做音乐，他逐步放下模特儿工作，暂舍原有收入来源。在歌手事业刚起步的空窗期，这段日子过得最为辛苦。如今他已将重心全面转向音乐，期盼将作品带到新加坡、马来西亚、香港、台湾及其他华人市场。
-
-虽在台湾生活多年，兆群坦言当地交心的朋友不多。综艺节目认识的艺人多属工作伙伴，加上大家各有生活、随年龄因婚育渐行渐远。相比之下，他与新加坡家人始终紧密——他有3个弟弟与一个妹妹。他如今一年约有一至两个月在新加坡，回乡大半时间都留在家中，尤其珍惜星期天的全家聚餐。
-
-过去以通告艺人身份代表新加坡上台湾综艺时，他曾因节目言论遭部分新加坡网民批评，甚至波及家人。从起初在意、忍不住回应，到如今不看、不理会，他学会把注意力放回自己身上。
-
-因此，这次回新加坡宣传专辑别具意义：“我在台湾做的事情，爸爸妈妈不一定看得到、听得到。可是这次回来接受新加坡媒体访问，他们就可以看到我的报道，也会截图分享，我觉得他们开心，我就开心。”能让父母亲眼看见自己以歌手身份出发，对他而言比什么都珍贵。
-
-发片后的下一项重要计划，是2027年1月23日在台北信义区一家餐酒馆举办人生首场售票个人音乐会，预计容纳200至300名观众。
-
-对此兆群笑言十分紧张，一度不想举办：“我很怕没有人来，票房不好……。”但经纪公司认为发片后应有这场里程碑式的演出。原本他只想找50人小场地，讨论后发现不同规模场地的租金相差不大，最终决定挑战300人空间，突破自我。
-
-展望未来，他没有设下过于远大的明星目标，更在意每个阶段能否持续做好音乐、推出好作品。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_music_shan-zhao-qun-1st-album_03.png%3Fitok%3DyF-rEZj7&q=75"></div><p align="center"><em>（图：林思彤提供）</em></p>
-
-兆群这次回乡宣传，背后少不了本地音乐人林思彤的鼎力相助。两人经共同朋友介绍相识，林思彤得知他想回新加坡宣传音乐后，便主动牵线安排媒体访问与宣传，助这位海外奋斗多年的新加坡歌手重回本地视野。
-
-林思彤认为，音乐人要吸引人不能只看音乐本身：“我觉得吸引到人的，应该是整个人的感觉。”兆群184cn的身高，加上模特儿出身的外形条件与舞台表现，在她眼中都是加分项——她欣赏的不仅是音乐，还有他作为艺人的整体魅力。
-
-更关键的是，即便年底工作繁忙仍愿意陪跑宣传，是因为林思彤深感新加坡音乐人需要更多曝光管道，像兆群这样在海外打拼多年、带作品回乡的歌手，更值得本地媒体关注与支持。
-
-协助兆群之余，身兼制作人、编曲、作曲及歌手等多重身份的林思彤，今年事业同样丰收。最让她开心的是与新加坡实力派歌手许美静合作——两人在同一版权公司结缘，由许美静作曲、她填词并演唱的《天未放晴》已在今年发行。能与欣赏的歌手合作，无疑是今年重要收获。
-
-平时她也在音乐学校教授键盘等课程，接触不少年轻学习者。对于发掘新人，她认为音乐不该只有单一标准，年轻人想法虽未必成熟，却因没有既定框架而能激荡不同灵感；创作需要坚持，也要保持开放心态吸收新想法，才能不断进步。
-
-忙碌了一整年，林思彤坦言有些疲惫，但身为摩羯座的她似乎很难真正停下，新一年仍会继续投入制作、教学与个人作品。
-
-標籤：兆群、Shane Zhao Qun、Lin Si Tong、林思彤、新加坡歌手、本地歌手
-
-
----
 ### 本地原创新年歌曲《回家过年》 零AI温情旋律唱出游子归心
 
 *2026-12-28 23:00｜高明*
@@ -3355,6 +3343,82 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 联合制片人黄文福则指出，借助AI技术，精干的制作团队得以在短短几个月内将新加坡原创故事制作成韩语作品，并推向全球平台，为行业开拓新市场、新的盈利方式，也为创作人才带来新角色。
 
 標籤：我的男友是黑猫、堂堂映画
+
+
+---
+### 本地音乐才女林思彤跨刀护航 定居台湾10年，兆群圆梦转型当歌手
+
+*2026-12-29 18:03｜高明*
+
+摘要：新加坡人兆群在台湾发展10年，历经模特儿、通告艺人阶段后，于2024年正式转攻歌坛，35岁起步发歌，如今已推出个人首张专辑。
+
+兆群目前累积约17首原创歌曲，专辑收录10首作品；他坦言晚出道有压力，但也让音乐承载更多人生经历，并逐步摸索个人风格。
+
+为专心做音乐，兆群已放下模特儿工作，接下来将于2027年1月23日在台北举办首场售票个人音乐会，也希望把作品带向更多华人市场。
+
+这次回新加坡宣传新作，获林思彤协助安排媒体曝光；兆群尤其重视让家人看见自己以歌手身份继续努力。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_music_shan-zhao-qun-1st-album_01.png%3Fitok%3DwH0C7QFA&q=75"></div><p align="center"><em>（图：歌手提供）</em></p>
+
+在台湾闯荡10年，曾以模特儿、通告艺人身份打拼的新加坡人兆群，始终没有放弃最初的音乐梦想。
+
+35岁才正式踏上歌手之路，如今不仅累积17首原创歌曲，更推出个人 首张专辑 ，逐步为自己的歌唱事业开辟新天地。
+
+兆群日前回新加坡宣传新作，还有本地音乐人林思彤牵线搭桥、亲自护航，助他重新连接各家媒体，让更多人听见他的声音。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_music_shan-zhao-qun-1st-album_02.jpeg%3Fitok%3DwDG263q3&q=75"></div>
+
+原本怀抱歌手梦的兆群，在台湾生活发展10年，却先走上模特儿与通告艺人的道路，在异乡累积经验、磨炼自己，直到2024年才正式启动音乐创作与歌唱事业，绕了一大圈回到最初向往的舞台。
+
+谈起这段经历，兆群坦言，若人生能重来，希望自己能先当歌手。现年37岁的他，35岁才发歌，相较于台湾乐坛的年轻新人，一度备感年龄压力：“我觉得自己起步有点晚了。台湾很多新人都是年轻弟弟，或者年轻男团，30多岁才出来发第一首歌，好像真的很老。哈哈！”
+
+不过，迟来的起步也让他拥有更丰富的人生故事。他透露，首张专辑承载了过去10年的点滴与人生体会：“如果10年前就让我出歌，可能也没有那么多故事可以分享。”人生的兜兜转转，反而成了最珍贵的音乐养分。
+
+2024年正式接触音乐至今，兆群已累积约17首原创歌曲，主要负责填词，作曲则交由其他音乐人完成。虽尚未推出全由自己包办词曲的作品，但他并不急于求成，只盼持续学习提升创作力，并订下2027年完成一首全词曲创作的目标。
+
+谈及优势，兆群透露合作制作人曾称赞他的音域相当广，能驾驭不同曲风。音乐喜好上，他特别欣赏田馥甄，也喜欢王力宏、萧敬腾等歌手；但歌唱老师提醒他少听男歌手作品，以免不自觉模仿唱腔，因此他平时也常听女歌手的歌，慢慢摸索个人风格。
+
+首张专辑共收录10首歌，则是采取自去年起分阶段推出单曲、今年11月集结成辑的发行节奏，其中《可不可以》是他认为反应较好、较贴近主流抒情曲风的作品。
+
+对于知名度，兆群态度相当实际：“我觉得歌红比较重要。歌红的话，就可以赚版权费。”在他看来，歌手未必得家喻户晓，作品能被听见、受欢迎，便已是一种成功。
+
+从模特儿跨足歌坛看似只是转换身份，实则历经艰难。兆群坦言，台湾演艺圈对模特儿、演员、歌手分工明确，新人跨领域发展并不容易：“如果你已经红了，大家就会觉得你是全方位艺人，什么都可以做；可是当你还没有稳定的时候，如果一边当歌手、一边接模特儿工作，外界就会问你到底是哪一个身份。”
+
+为了专心做音乐，他逐步放下模特儿工作，暂舍原有收入来源。在歌手事业刚起步的空窗期，这段日子过得最为辛苦。如今他已将重心全面转向音乐，期盼将作品带到新加坡、马来西亚、香港、台湾及其他华人市场。
+
+虽在台湾生活多年，兆群坦言当地交心的朋友不多。综艺节目认识的艺人多属工作伙伴，加上大家各有生活、随年龄因婚育渐行渐远。相比之下，他与新加坡家人始终紧密——他有3个弟弟与一个妹妹。他如今一年约有一至两个月在新加坡，回乡大半时间都留在家中，尤其珍惜星期天的全家聚餐。
+
+过去以通告艺人身份代表新加坡上台湾综艺时，他曾因节目言论遭部分新加坡网民批评，甚至波及家人。从起初在意、忍不住回应，到如今不看、不理会，他学会把注意力放回自己身上。
+
+因此，这次回新加坡宣传专辑别具意义：“我在台湾做的事情，爸爸妈妈不一定看得到、听得到。可是这次回来接受新加坡媒体访问，他们就可以看到我的报道，也会截图分享，我觉得他们开心，我就开心。”能让父母亲眼看见自己以歌手身份出发，对他而言比什么都珍贵。
+
+发片后的下一项重要计划，是2027年1月23日在台北信义区一家餐酒馆举办人生首场售票个人音乐会，预计容纳200至300名观众。
+
+对此兆群笑言十分紧张，一度不想举办：“我很怕没有人来，票房不好……。”但经纪公司认为发片后应有这场里程碑式的演出。原本他只想找50人小场地，讨论后发现不同规模场地的租金相差不大，最终决定挑战300人空间，突破自我。
+
+展望未来，他没有设下过于远大的明星目标，更在意每个阶段能否持续做好音乐、推出好作品。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_music_shan-zhao-qun-1st-album_03.png%3Fitok%3DyF-rEZj7&q=75"></div><p align="center"><em>（图：林思彤提供）</em></p>
+
+兆群这次回乡宣传，背后少不了本地音乐人林思彤的鼎力相助。两人经共同朋友介绍相识，林思彤得知他想回新加坡宣传音乐后，便主动牵线安排媒体访问与宣传，助这位海外奋斗多年的新加坡歌手重回本地视野。
+
+林思彤认为，音乐人要吸引人不能只看音乐本身：“我觉得吸引到人的，应该是整个人的感觉。”兆群184cn的身高，加上模特儿出身的外形条件与舞台表现，在她眼中都是加分项——她欣赏的不仅是音乐，还有他作为艺人的整体魅力。
+
+更关键的是，即便年底工作繁忙仍愿意陪跑宣传，是因为林思彤深感新加坡音乐人需要更多曝光管道，像兆群这样在海外打拼多年、带作品回乡的歌手，更值得本地媒体关注与支持。
+
+协助兆群之余，身兼制作人、编曲、作曲及歌手等多重身份的林思彤，今年事业同样丰收。最让她开心的是与新加坡实力派歌手许美静合作——两人在同一版权公司结缘，由许美静作曲、她填词并演唱的《天未放晴》已在今年发行。能与欣赏的歌手合作，无疑是今年重要收获。
+
+平时她也在音乐学校教授键盘等课程，接触不少年轻学习者。对于发掘新人，她认为音乐不该只有单一标准，年轻人想法虽未必成熟，却因没有既定框架而能激荡不同灵感；创作需要坚持，也要保持开放心态吸收新想法，才能不断进步。
+
+忙碌了一整年，林思彤坦言有些疲惫，但身为摩羯座的她似乎很难真正停下，新一年仍会继续投入制作、教学与个人作品。
+
+標籤：兆群、Shane Zhao Qun、Lin Si Tong、林思彤、新加坡歌手、本地歌手
 
 
 ---
@@ -3829,61 +3893,3 @@ RTS Operations今天（22日）发文告说，票价按出发国家的货币收�
 RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5分钟，不需要提前订票或划位。你可以选择在自动闸门直接付费，或通过RTS Link应用程式和网站购票，也可以在车站的售票机买票。
 
 標籤：新柔地铁、RTS Link
-
-
----
-### 歌手艾薇想当打女，霸气喊话：钱少没关系，我一定接！
-
-*2026-12-18 10:46｜林家豪*
-
-摘要：艾薇在音乐上已尝试多种风格，现阶段想跨界拍戏，尤其想挑战卧底、杀手或警察等动作角色，直言即使片酬不高也愿意接演。
-
-艾薇希望有机会与王识贤合作，饰演对方女儿，连台语剧也愿意尝试，继续朝武打女星梦迈进。
-
-艾薇与小3岁的吳霏感情稳定，并组成“iF”一起发展音乐；两人经历磨合后合作更顺，也暂时不急着结婚。
-
-谈到老板邱锋泽，艾薇形容对方私下比荧幕上更放得开，像哥哥般没有距离感，也很愿意支持和倾听旗下艺人。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_01.jpg%3Fitok%3D1pqCqEQu&q=75"></div><p align="center"><em>（图：艾薇IG）</em></p>
-
-在台湾发展演艺事业的马来西亚女歌手艾薇，不只拥有爆发力十足的唱功，还有一个武打女星梦！她自认身手不凡，渴望跨界挑战动作戏。
-
-艾薇接受vibes专访时透露，从R&B、抒情歌曲到摇滚及唱跳，她已尝试过多种音乐风格，现阶段更希望在音乐之外寻求突破，尤其钟情动作戏，想挑战卧底、杀手或警察等角色。
-
-艾薇对自己的身手相当有信心，更迫不及待想一圆武打女星梦，直言只要有机会出演动作戏，即使片酬不高也愿意接演。她更主动向影视圈喊话：“钱少没关系，我一定接！有人要找我拍戏吗？我很厉害打的哦！”
-
-艾薇还有一个演戏心愿，就是与台湾演员王识贤合作，饰演对方的女儿，甚至不介意挑战台语剧。王识贤早前担任她的演唱会嘉宾，两人曾在台上演出一小段戏，让她过足戏瘾。
-
-“这样就圆了我自己的梦，也圆了我爸爸的梦。但我相信吸引力法则，我一直想、一直想，我觉得有一天一定会成功的。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_02.jpg%3Fitok%3DZQAEkbyW&q=75"></div>
-
-艾薇与小3岁的男友吳霏交往多年，感情始终甜蜜，两人更从情侣变成音乐搭档，组成双人组合“iF”，携手在音乐路上探索更多可能性。
-
-艾薇透露，他和吳霏都是射手座，性格直接又有主见，早在组成组合之前，平时就难免发生争执。
-
-两人没有固定由谁先让步，而是视情况而定。“看那个事情谁错，如果我错的话，我就说对不起；他错的话，他就说对不起。但我比较少错，哈哈！”
-
-虽然交往多年，但艾薇笑称两人还没有“老夫老妻”的感觉，成为工作伙伴后，反而发现彼此还有不少需要磨合的地方。
-
-艾薇坦言，两人在组合成立初期经历了一个月的磨合期，尤其在工作节奏和沟通方式上有所不同。
-
-她自认个性较急，想到什么就会立即提出，希望对方尽快执行，吳霏则需要一些时间消化和思考。为了让合作更加顺利，两人都愿意为对方作出调整，而这段磨合过程也让彼此的感情进一步升温。
-
-尽管感情稳定，两人现阶段并不急于步入人生的下一阶段。艾薇透露，成家可能还需要等上几年，笑言：“因为吳霏小我3岁啦，他还很年轻，是千禧年出生的。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_03.jpg%3Fitok%3D7JLpgcQK&q=75"></div>
-
-艾薇与身为老板的本地歌手邱锋泽私交甚笃。她形容，尽管对方是乐坛大前辈，却从未让她感到有距离感。“其实我们跟锋泽哥的相处不像跟老板的相处，比较像是一个哥哥。”
-
-她更爆料：“他私底下比在荧幕上疯很多，是一个很疯狂的人，但可能一般人看不出来。他要跟你非常熟悉、关系很亲近，才会展现自己幼稚的一面。”
-
-艾薇也大赞邱锋泽是个十分支持旗下艺人的老板，不仅给予艺人支持，也愿意认真聆听大家的想法和需求。
-
-標籤：艾薇、Ivy Lee

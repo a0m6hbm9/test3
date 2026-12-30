@@ -1,3 +1,23 @@
+### 共乘重机遇意外 夫妻一死一伤
+
+*2026-12-30 01:14｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75"></div><p align="center"><em>共乘重机遇意外 夫妻一死一伤</em></p>
+
+（莎阿南30日讯）一对夫妻昨晚共乘重型摩托车，途经南北大道时失控翻覆，导致妻子当场伤重毙命，丈夫受伤。
+
+乌鲁雪兰莪警区主任马尼马兰警监指出，这起事故于昨晚约9时30分，在南北大道南下方向第426.6公里，靠近武吉柏伦东（Bukit Beruntung）的路段发生。
+
+他昨日发文告表示，初步调查发现，该对夫妻当时正从霹雳前往安邦，岂料所乘坐的杜卡迪（Ducati）重型摩托车突然失控，并冲向道路左侧。
+
+“后座年约40多岁的女乘客不幸丧命，摩托车骑士也因事故导致左腿骨折，随后被送往双溪毛糯医院接受治疗。”
+
+他说，女死者的遗体已送往新古毛医院法医部验尸，目前警方已援引1987年陆路交通法令第41（1）条文，调查此案。
+
+標籤：车祸、夫妻、乌雪警区主任
+
+
+---
 ### 配合LRT3人行天桥工程 莎阿南第13区道路今起分阶段封闭
 
 *2026-12-30 00:30｜雪兰莪媒体团队*
@@ -332,7 +352,7 @@ YANIS今日透过脸书发文指出，有兴趣的家长及监护人，可通过
 
 相关画面也显示，诊所环境卫生恶劣、缺乏妥善管理，笼子损坏，场内堆积垃圾，地面散落动物粪便。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F7c7641dfa6f38dff5073873ac0c54843.jpg&q=75"></div><p align="center"><em>猫狗遗弃案接1920宗投诉 兽医局澄清适用法律条文</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/7c7641dfa6f38dff5073873ac0c54843.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>猫狗遗弃案接1920宗投诉 兽医局澄清适用法律条文</em></p>
 
 標籤：兽医诊所、表罪成立、自辩
 
@@ -372,7 +392,7 @@ YANIS今日透过脸书发文指出，有兴趣的家长及监护人，可通过
 
 *2026-12-29 09:15｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/106860ad38a56abdeb683fb551d47ff0.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>教部推行一年级过渡计划 助6·7岁童适应小学环境</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F106860ad38a56abdeb683fb551d47ff0.webp&q=75"></div><p align="center"><em>教部推行一年级过渡计划 助6·7岁童适应小学环境</em></p>
 
 （布城29日讯）教育部学前教育处课程发展组副主任哈丽娜指出，政府将推行为期4周的2027年一年级过渡计划（PTTS），以 协助6岁 及7岁的学生适应小学环境。
 
@@ -544,7 +564,7 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 *2026-12-29 08:00｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F92c65de876b235118f8d18d393ecd779.jpg&q=75"></div><p align="center"><em>男子冒充王储保镖行骗认罪 判2年监禁·鞭笞一下</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/92c65de876b235118f8d18d393ecd779.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>男子冒充王储保镖行骗认罪 判2年监禁·鞭笞一下</em></p>
 
 （瓜拉雪兰莪29日讯）一名男子冒充雪兰莪王储 私人保镖 ，涉及手机及可负担房屋买卖交易、总额达3万5136万令吉的两项诈骗控状，并于今日俯首认罪后，被判处监禁2年及鞭笞一下。
 
@@ -570,9 +590,9 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 *2026-12-29 07:44｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe7cfe4f5733cff14615ab9037c2dfa33.jpg&q=55"></div><p align="center"><em>网传实达阿南现非法聚居地 移民局：已被执法和拆除</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e7cfe4f5733cff14615ab9037c2dfa33.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>网传实达阿南现非法聚居地 移民局：已被执法和拆除</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff276e629b160b18a64cd0af2e6184edb.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f276e629b160b18a64cd0af2e6184edb.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南29日讯）社交媒体流传实达阿南（Setia Alam）出现外籍人士非法聚居地，移民局接报后即率队到场视察，发现有关的聚居地已被拆除。
 
@@ -602,7 +622,7 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 *2026-12-29 07:31｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F11483084c58c75478c8d168f691c40e1.jpg&q=75"></div><p align="center"><em>【黄金投资案】警方再捕5人包括2推销员</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/11483084c58c75478c8d168f691c40e1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【黄金投资案】警方再捕5人包括2推销员</em></p>
 
 （吉隆坡29日讯）警方昨日再逮捕5名人士，包括两名推销员，以协助调查涉及一家连锁金店的投资诈骗案。
 
@@ -628,9 +648,9 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 *2026-12-29 07:10｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb0cef736d3051b76e1ee99bc0218b55f.png&q=75"></div><p align="center"><em>各校自行敲定何时发开学援金 教育部：RM200禁止从中扣款</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b0cef736d3051b76e1ee99bc0218b55f.png?w=800&ssl=1&quality=75"></div><p align="center"><em>各校自行敲定何时发开学援金 教育部：RM200禁止从中扣款</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F2bdbebf84a01e98ecef476e9ffb2f951.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/2bdbebf84a01e98ecef476e9ffb2f951.jpg?w=800&ssl=1&quality=75"></div>
 
 （布城29日讯）各校将自行敲定向家长发放2027年 开学援助金（BAP） 的日期，以确保发放过程顺利。
 
@@ -668,7 +688,7 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 *2026-12-29 07:07｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F74a4dd39b4fdf8166efa2b5085423e67.png&q=75"></div><p align="center"><em>公正党报警举报阿斯拉夫 曲解元首谕令</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/74a4dd39b4fdf8166efa2b5085423e67.png?w=800&ssl=1&quality=75"></div><p align="center"><em>公正党报警举报阿斯拉夫 曲解元首谕令</em></p>
 
 （吉隆坡29日讯）人民公正党今日针对巫统总秘书拿督阿斯拉夫昨日（28日）发表的声明，向八打灵再也警区总部报案，指后者曲解国家元首谕令的真实含义。
 
@@ -710,7 +730,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 *2026-12-29 06:47｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8554de01ca4b5b36708a1b0377c884a5.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>水泥桶绑腰女浮尸案 警方仍追查主嫌下落</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75"></div><p align="center"><em>水泥桶绑腰女浮尸案 警方仍追查主嫌下落</em></p>
 
 （哥打峇鲁29日讯）针对道北甘榜直落仁祖那发现 女浮尸案 ，警方证实目前正积极追捕主要嫌犯的下落。
 
@@ -744,7 +764,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 *2026-12-29 06:31｜Amirahwani Rahimi*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9e98fd1818a53ae356cd32054fb5ac42.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>农业不再是“日晒雨淋” 智能科技吸引年轻世代投身</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9e98fd1818a53ae356cd32054fb5ac42.webp&q=75"></div><p align="center"><em>农业不再是“日晒雨淋” 智能科技吸引年轻世代投身</em></p>
 
 （莎阿南讯）穿着整齐衬衫、打着领带，只需一部智能手机便能管理农作物——这样的工作画面，或许颠覆了人们过去对农业工作的传统印象。
 
@@ -768,7 +788,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 “只有自信，却缺乏知识，也无法帮助他们在这条道路上走得更远。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a3956b957a05263ed225d41f02381401.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa3956b957a05263ed225d41f02381401.jpg&q=75"></div>
 
 尽管现代农业科技日新月异，但确保农作物健康生长的基本条件并没有太大改变。
 
@@ -798,7 +818,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 *2026-12-29 06:16｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/6c97d8a4f1bd99d95ab5dde25faf90ed.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>警方截船破毒品走私 铁观音包装内藏306公斤冰毒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F6c97d8a4f1bd99d95ab5dde25faf90ed.jpg&q=75"></div><p align="center"><em>警方截船破毒品走私 铁观音包装内藏306公斤冰毒</em></p>
 
 （浮罗交怡29日讯）大马海事警察第一分区（浮罗交怡）于12月23日在浮罗交怡海域截获一艘涉嫌用于毒品走私的船只，起获306.70公斤疑似冰毒，估计市值达1533万5000令吉。
 
@@ -924,7 +944,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 *2026-12-29 04:34｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/745f6ec0e9b7a66d7087d36616fb53e8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>政府重组合法稻米种子分配机制 确保透明公平·惠及稻农</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F745f6ec0e9b7a66d7087d36616fb53e8.jpg&q=75"></div><p align="center"><em>政府重组合法稻米种子分配机制 确保透明公平·惠及稻农</em></p>
 
 （吉隆坡29日讯）农业及粮食安全部将重组合法稻米种子（BPS）补贴配额的分配机制，确保有关机制更透明、公平及奏效。
 
@@ -1005,46 +1025,6 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 昨日（28日）发表文告指出，联邦政府将维持现状，直至首相在本届任期届满前，向国家元首苏丹依布拉欣建议解散国会。
 
 標籤：首相、安华、解散国会、昌明政府、内阁改组
-
-
----
-### 特朗普突转态 称台湾是”中国一部分“
-
-*2026-12-29 03:45｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5f44f2386020600005252598be19b3c0.jpg&q=75"></div><p align="center"><em>特朗普突转态 称台湾是”中国一部分“</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7bde1e248160aff2cba62a0acbe4c64a.jpg&q=75"></div>
-
-（华盛顿29日讯）美国总统特朗普周日（27日）将台湾称为“中国的一部分”，而这一表态与美国长期以来，在台湾问题及对华政策上的立场相悖。
-
-特朗普在其社交平台“真相社交”（Truth Social）上，发表上述言论，当时他正批评一项旨在阻止中国获取先进人工智能（AI）芯片的法案，并表示自己不打算签署该法案。
-
-据路透社报道，他在帖文中写道：“记住，几乎所有的芯片都是在中国（台湾！）制造的。”
-
-他认为，该法案（即便总统不签署，10天后也会自动生效成为法律）将对美中关系，造成“严重损害”。
-
-此外，美国新闻网站Axios和《华尔街日报》周日报道，特朗普近日曾向一些共和党议员发出警告，称若切断中国所需的AI芯片供应，这项新法律将使中国“不可避免地”对台湾发动入侵。
-
-台湾最知名的企业——台积电（TSMC），为全球最大的芯片代工制造商。
-
-对此，台湾外事部门昨日发声明称，相关错误言论对于台美双方共同确保AI民主供应链中的全球领导地位，毫无助益。
-
-声明强调，台湾与中国互不隶属，中国从未统治过台湾。
-
-台北与华盛顿之间长期且密切的伙伴关系，是抵御北京方面威胁，即北京通过“威权扩张主义”破坏区域和平与全球繁荣的“最关键威慑力量”。
-
-该部表示，台湾已扩大在美国的投资，并有能力，也有意愿维护这种共生关系。
-
-中国外交部发言人毛宁则表示，台湾问题属于中国内政，她重申“一个中国原则”，称这是中国与美国发展双边关系的基础。
-
-毛宁在例行记者会上表示：“美方应当恪守一个中国原则和中美三个联合公报，慎重处理台湾问题。”
-
-白宫和美国国务院未立即回应置评请求，自1979年与中国恢复外交关系以来，美国政府一直奉行所谓的“一个中国”政策，但对于台湾的主权问题，美方并未采取明确的官方立场。
-
-美国与这一处于独立治理状态的岛屿，保持着密切的非官方关系，并多次重申反对任何改变两岸现状的行为，如今年初亦是如此；此外，华盛顿更是台湾主要的武器供应方。
-
-標籤：特朗普、台湾、中国
 
 
 ---
@@ -2344,7 +2324,7 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 *2025-10-17 01:00｜蔡琦淮*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F7c7641dfa6f38dff5073873ac0c54843.jpg&q=75"></div><p align="center"><em>【街头，不该是它唯一的家5/5】当收容所不再堪重负 市议员：制度与公众意识为关键</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/7c7641dfa6f38dff5073873ac0c54843.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【街头，不该是它唯一的家5/5】当收容所不再堪重负 市议员：制度与公众意识为关键</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F06%2Ffea6ea90a4afd512c8b9bd50424dee33.jpg&q=75"></div>
 

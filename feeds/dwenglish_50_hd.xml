@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-29T21:22:00+00:00</updated>
+  <updated>2026-12-30T01:00:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf</id>
+    <title>US: F-16 fighter jets collide on tarmac of Arizona airport</title>
+    <updated>2026-12-30T01:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The F-16 jets belong to the 162nd Wing, a unit of the Arizona Air National ‌Guard. Both pilots escaped without apparent injuries.
+</p>]]></content>
+    <link href="https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The F-16 jets belong to the 162nd Wing, a unit of the Arizona Air National ‌Guard. Both pilots escaped without apparent injuries.</summary>
+    <category term="News"/>
+    <published>2026-12-30T01:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/nigeria-adc-appeals-ruling-against-presidential-candidate/a-80317544?maca=en-rss-en-all-1573-rdf</id>
     <title>Nigeria: ADC appeals ruling against presidential candidate</title>
@@ -548,16 +559,5 @@
     <summary>In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others.</summary>
     <category term="World"/>
     <published>2026-12-19T20:47:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-rdf</id>
-    <title>Doctors, police urge ban on New Year's Eve fireworks in Germany</title>
-    <updated>2026-12-19T16:54:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A Swiss referendum in favor of banning firecrackers is driving calls for a ban on private fireworks displays in Germany. But some Germans, along with the pyrotechnics industry association, remain firmly opposed.
-</p>]]></content>
-    <link href="https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A Swiss referendum in favor of banning firecrackers is driving calls for a ban on private fireworks displays in Germany. But some Germans, along with the pyrotechnics industry association, remain firmly opposed.</summary>
-    <category term="Germany"/>
-    <published>2026-12-19T16:54:00+00:00</published>
   </entry>
 </feed>

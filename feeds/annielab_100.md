@@ -3812,7 +3812,7 @@ In this version, according to Nguyen’s translation, she calls out “Có ai kh
 
 Further uploads Annie Lab has gone through show the same woman in different, possibly scripted, situations, consistent with a “daily life” series about single mothers in poverty, a popular genre in Vietnamese online video (screenshots below).
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_4.1.png&q=1"></div><p align="center"><em>Annie Lab found more videos featuring the same woman in various scenarios, implying a fictional narrative rather than depicting real events.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_4.1.png&q=65"></div><p align="center"><em>Annie Lab found more videos featuring the same woman in various scenarios, implying a fictional narrative rather than depicting real events.</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45"></div><p align="center"><em>Additional Vietnamese videos were identified during the investigation, purportedly depicting single mothers living in the jungle close to nature with their children.</em></p>
 

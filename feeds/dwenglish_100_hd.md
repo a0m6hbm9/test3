@@ -1,3 +1,13 @@
+### US: F-16 fighter jets collide on tarmac of Arizona airport
+
+*2026-12-30 01:00*
+
+The F-16 jets belong to the 162nd Wing, a unit of the Arizona Air National ‌Guard. Both pilots escaped without apparent injuries.
+
+標籤：News
+
+
+---
 ### Nigeria: ADC appeals ruling against presidential candidate
 
 *2026-12-29 21:22*
@@ -985,13 +995,3 @@ The World Economic Forum has announced Christine Lagarde as its choice to head t
 The 2026 World Chess Championship is held in a Geneva library — but chess has bigger ambitions. With half a million peak viewers and faster formats ahead, FIDE is racing to make the ancient game click online.
 
 標籤：Sports
-
-
----
-### Germany's energy transition boosted by first electricity highway
-
-*2026-12-04 12:43*
-
-To reach its renewable energy goals, Germany needs to transfer green electricity from the windy north to the industrial south. The country's first electricity highway aims to energize that energy transition.
-
-標籤：Environment

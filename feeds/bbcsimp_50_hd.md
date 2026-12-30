@@ -2,7 +2,7 @@
 
 *2026-12-30 00:24｜鄭佩珊*
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/97ac/live/81488290-0395-11f2-961e-b970dd85c568.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2019年5月29日，在中國北京釣魚台國賓館，一名工作人員在古巴外交部長布魯諾·羅德里格斯（Bruno Rodriguez）與中國外交部長王毅的簽署儀式前，正在檢查簽字筆。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F97ac%2Flive%2F81488290-0395-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>2019年5月29日，在中國北京釣魚台國賓館，一名工作人員在古巴外交部長布魯諾·羅德里格斯（Bruno Rodriguez）與中國外交部長王毅的簽署儀式前，正在檢查簽字筆。</em></p>
 
 圖像來源， AFP via Getty Images
 
@@ -14,7 +14,7 @@
 
 BBC中文訪問研究中美關係及拉丁美洲事務專家，梳理中古兩國關係連結，分析美國軍事行動背後的戰略考量及其潛在影響。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/42c6/live/1fb6ed90-0391-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2015年12月27日，古巴哈瓦那唐人街入口處的牌坊。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F42c6%2Flive%2F1fb6ed90-0391-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2015年12月27日，古巴哈瓦那唐人街入口處的牌坊。</em></p>
 
 圖像加註文字， 古巴哈瓦那唐人街。
 
@@ -30,7 +30,7 @@ BBC中文訪問研究中美關係及拉丁美洲事務專家，梳理中古兩�
 
 他表示，古巴對中國的重要性，遠不及中國對古巴的重要性，北京有意維持古巴作為其意識形態盟友的地位，亦可能希望保留古巴作為中國在西半球的情報據點。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5596/live/3f4aeb50-039d-11f2-95fd-433a5331e6e7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月28日，在美國對古巴發動攻擊後，美國總統特朗普發表談話。陪同在側的包括（由左至右）：國務卿馬可·盧比奧（Marco Rubio，魯比奧/魯比歐）、國防部長皮特·赫格塞斯（Pete Hegseth）、參謀首長聯席會議主席丹·凱恩（Dan Caine）將軍、中央情報局（CIA）局長約翰·拉特克利夫（John Ratcliffe）以及國家情報總監傑伊·克萊頓（Jay Clayton）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5596%2Flive%2F3f4aeb50-039d-11f2-95fd-433a5331e6e7.jpg.webp&q=75"></div><p align="center"><em>2026年12月28日，在美國對古巴發動攻擊後，美國總統特朗普發表談話。陪同在側的包括（由左至右）：國務卿馬可·盧比奧（Marco Rubio，魯比奧/魯比歐）、國防部長皮特·赫格塞斯（Pete Hegseth）、參謀首長聯席會議主席丹·凱恩（Dan Caine）將軍、中央情報局（CIA）局長約翰·拉特克利夫（John Ratcliffe）以及國家情報總監傑伊·克萊頓（Jay Clayton）。</em></p>
 
 圖像來源， AFP via Getty Images
 
@@ -54,7 +54,7 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 他表示，美國對委內瑞拉及古巴的行動可放在同一戰略框架下理解，若只移除委內瑞拉政權，卻沒有同時限制古巴的情報能力，便難以有效遏制中國及俄羅斯在西半球的情報監察佈局。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d996/live/4d64ff00-039d-11f2-95fd-433a5331e6e7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年1月5日，委內瑞拉總統尼古拉斯·馬杜羅（Nicolas Maduro）及其妻子西莉亞·弗洛雷斯（Cilia Flores）在曼哈頓一處直升機停機坪降落後，被發現戴著手銬。在全副武裝的聯邦探員押送下，兩人隨即進入一輛裝甲車，準備前往位於曼哈頓的聯邦法院。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd996%2Flive%2F4d64ff00-039d-11f2-95fd-433a5331e6e7.jpg.webp&q=75"></div><p align="center"><em>2026年1月5日，委內瑞拉總統尼古拉斯·馬杜羅（Nicolas Maduro）及其妻子西莉亞·弗洛雷斯（Cilia Flores）在曼哈頓一處直升機停機坪降落後，被發現戴著手銬。在全副武裝的聯邦探員押送下，兩人隨即進入一輛裝甲車，準備前往位於曼哈頓的聯邦法院。</em></p>
 
 圖像加註文字， 2026年1月，美國對委內瑞拉採取軍事行動，拘捕時任總統尼古拉斯·馬杜羅（Nicolás Maduro）及其妻子西莉亞·弗洛雷斯（Cilia Flores）。兩人其後在紐約曼哈頓由聯邦探員押送往法庭應訊。
 
@@ -72,7 +72,7 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 中國駐古巴大使館提醒公民近期暫勿前往古巴，呼籲已在當地人員和機構關注形勢、加強防範，避免接近敏感設施。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0fvks2q.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 古巴的秘密基地是否設有中國間諜站？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0fvks2q.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 古巴的秘密基地是否設有中國間諜站？</em></p>
 
 美國接連對委內瑞拉及古巴採取軍事行動，巴西及墨西哥已譴責這次美軍行動，兩國亦與加拿大政府發聯合聲明關注局勢。
 
@@ -84,7 +84,7 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 艾利斯則認為，面對被視為日益強硬的美國，部分拉美國家可能希望分散風險，加強與中國及歐盟等經濟體的合作；北京亦可能利用這種情況，進一步擴大與這些國家的商業往來。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0nhfvtr.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 台灣如何陷於中美角力之間？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0nhfvtr.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 台灣如何陷於中美角力之間？</em></p>
 
 美國此次軍事行動的影響，亦引發外界對台海局勢的關注。
 
@@ -226,7 +226,7 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 一名熟悉相關討論的消息人士表示，近幾星期美國官員內部討論古巴問題時，部分人認為試圖將古巴領導人趕下台最終可能適得其反。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b6f1/live/d7770ca0-02e0-11f2-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴哈瓦那國家議會大廈的景象，一面古巴國旗在風中飄揚；前景中，一輛紅色老爺車行駛在空蕩的街道上，正朝著鏡頭駛來。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb6f1%2Flive%2Fd7770ca0-02e0-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>古巴哈瓦那國家議會大廈的景象，一面古巴國旗在風中飄揚；前景中，一輛紅色老爺車行駛在空蕩的街道上，正朝著鏡頭駛來。</em></p>
 
 圖像加註文字， 特朗普聲稱，古巴正在研發無人機和導彈，對美國構成「全新而致命的威脅」。
 
@@ -274,7 +274,7 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 2026年，「國家安全」仍是香港及澳門的主軸；宏福苑大火的影響亦貫穿全年。與此同時，香港逐步趨向融入中國策略。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b89c/live/7a8e0e80-feb2-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年10月12日，在香港，行人正穿越一條傾斜的街道，另一些人則走在設有階梯的人行道上；背景可見一輛紅色的士及各式商店招牌。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb89c%2Flive%2F7a8e0e80-feb2-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年10月12日，在香港，行人正穿越一條傾斜的街道，另一些人則走在設有階梯的人行道上；背景可見一輛紅色的士及各式商店招牌。</em></p>
 
 2026年，香港及澳門多宗國安案件審結。在國安框架全面落實後，港府施政重心轉向全方位對接國家發展大局。
 
@@ -298,7 +298,7 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 案件並未畫上句號，除了黎智英外，上述多名被告也提出上訴。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0n00zdz.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 黎智英國安法案遭判20年 《蘋果》員工判囚6年9個月至10年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0n00zdz.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 黎智英國安法案遭判20年 《蘋果》員工判囚6年9個月至10年</em></p>
 
 3月，港府進一步加強國安措施，引入若拒絕提供電子裝置密碼或提供「虛假」資料屬犯罪的條款，亦賦權海關可檢取及充公具煽動意圖的物品。
 
@@ -316,9 +316,9 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 事隔3年，案件於今年9月正式開審，其前夫鄺港智、前家翁鄺球和前大伯鄺港傑在12月初被判 謀殺罪成，判囚終身 ，三人其後提出上訴。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0prgrnw.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 香港蔡天鳳烹屍案 前夫一家三人被判終身監禁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prgrnw.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 香港蔡天鳳烹屍案 前夫一家三人被判終身監禁</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c18b/live/d9d17a40-ff65-11f1-9898-dd7b9c3a0ba8.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年7月15日，一名獨立書店員工被香港國安警察從「留下書舍」獨立書店帶走。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc18b%2Flive%2Fd9d17a40-ff65-11f1-9898-dd7b9c3a0ba8.jpg.webp&q=75"></div><p align="center"><em>2026年7月15日，一名獨立書店員工被香港國安警察從「留下書舍」獨立書店帶走。</em></p>
 
 圖像加註文字， 2026年7月15日，一名獨立書店員工被香港國安警察從「留下書舍」獨立書店帶走。
 
@@ -340,7 +340,7 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 12月，澳洲當局拘捕一名涉嫌為中國從事間諜活動的40歲華裔男子，疑犯面臨「蓄意外國干預」等控罪，他涉嫌僱用私家偵探，搜集香港民主活動人士許智峯的個人資料。案件尚未開審。中國外交部反對以間諜活動為由抹黑。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7b6e/live/cd0ff1b0-ff65-11f1-9898-dd7b9c3a0ba8.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年4月15日，民眾在香港維港觀賞一場大型無人機表演，該表演呈現「全民國家安全教育日」主題的圖案與標語。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7b6e%2Flive%2Fcd0ff1b0-ff65-11f1-9898-dd7b9c3a0ba8.jpg.webp&q=75"></div><p align="center"><em>2026年4月15日，民眾在香港維港觀賞一場大型無人機表演，該表演呈現「全民國家安全教育日」主題的圖案與標語。</em></p>
 
 在國安框架全面落實後，2026年港府施政重心轉向全方位對接國家發展大局。
 
@@ -354,7 +354,7 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 與此同時，曾促成中港兩地簽署《更緊密經貿關係的安排》（CEPA）及推動《基本法》23條立法的香港首任行政長官董建華於9月辭世， 享年89歲 。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/618b/live/c449d9b0-ff65-11f1-9898-dd7b9c3a0ba8.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月26日，香港大埔宏福苑周邊，有民眾獻花悼念火災罹難者。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F618b%2Flive%2Fc449d9b0-ff65-11f1-9898-dd7b9c3a0ba8.jpg.webp&q=75"></div><p align="center"><em>2026年11月26日，香港大埔宏福苑周邊，有民眾獻花悼念火災罹難者。</em></p>
 
 一場在2025年11月底發生、奪走 168 條人命的宏福苑大火，後續餘波幾乎佔據整個2026年的新聞版面。
 
@@ -364,7 +364,7 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 步入11月底大火周年時刻，「悼念是否可行、如何舉行」再次成為社會關注焦點。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ppzthz.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 香港宏福苑大火週年：「我代爸爸活著」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ppzthz.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 香港宏福苑大火週年：「我代爸爸活著」</em></p>
 
 2026年，香港經濟增長加快，金融市場表現改善，受惠於出口帶動，政府上調全年經濟增長預測，首三季增長已達5年來同期最快增速。
 
@@ -386,7 +386,7 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 你生命中每多一個「有毒」的人，生理年齡可能就會增加5.7個月。這是保護自己的方法。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36b9/live/57f95f40-0359-11f2-b101-2b2b0c7800fe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一幅插畫顯示一名女生與荊棘相擁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F36b9%2Flive%2F57f95f40-0359-11f2-b101-2b2b0c7800fe.png.webp&q=75"></div><p align="center"><em>一幅插畫顯示一名女生與荊棘相擁</em></p>
 
 圖像來源， BBC/ Emmanuel Lafont
 
@@ -430,7 +430,7 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 問題似乎在於這類關係難以預測。以我自己的經驗來說，每次與一段矛盾關係中的對象見面，都像是在玩俄羅斯輪盤。如果我不知道下一次衝突何時會爆發，就無法在對方面前真正放鬆，即使我同時又渴望得到對方的善意。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5bd5/live/4b938b40-0359-11f2-b101-2b2b0c7800fe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一幅插畫中有兩個沙漏，一名女生與荊棘相望</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5bd5%2Flive%2F4b938b40-0359-11f2-b101-2b2b0c7800fe.png.webp&q=75"></div><p align="center"><em>一幅插畫中有兩個沙漏，一名女生與荊棘相望</em></p>
 
 圖像加註文字， 你生命中每多一個「有毒」的人，生理年齡可能就會增加5.7個月。
 
@@ -862,7 +862,7 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 百老匯音樂劇《漢密爾頓》原計劃2027年赴中國北京、上海等地巡演，但劇組日前宣佈演出未獲批，香港檔期亦被取消。當局未有告知原因。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e215/live/cf7d7980-033a-11f2-b86e-07ac77ba2ecb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2016年6月12日，紐約市比肯劇院（The Beacon Theatre），《漢密爾頓》（Hamilton）林-曼努埃爾·米蘭達（Lin-Manuel Miranda）在第70屆東尼獎（Tony Awards）頒獎典禮上登台演出。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe215%2Flive%2Fcf7d7980-033a-11f2-b86e-07ac77ba2ecb.jpg.webp&q=75"></div><p align="center"><em>2016年6月12日，紐約市比肯劇院（The Beacon Theatre），《漢密爾頓》（Hamilton）林-曼努埃爾·米蘭達（Lin-Manuel Miranda）在第70屆東尼獎（Tony Awards）頒獎典禮上登台演出。</em></p>
 
 紐約百老匯（Broadway）知名音樂劇《漢密爾頓》（Hamilton；漢彌爾頓／咸美頓）正在全球巡演，原計劃明年赴中國北京、上海、香港等城市，但劇組日前宣佈中國大陸演出未獲批，香港檔期亦被取消。當局未有告知原因。
 
@@ -872,7 +872,7 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 有學者向BBC中文分析，音樂劇主題涉及美國獨立革命或是其中一個因素。而香港跟隨則或反映當局「顧忌」，「不敢違背內地的決定」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3c90/live/07663800-033b-11f2-b86e-07ac77ba2ecb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2016年6月12日，紐約市比肯劇院（The Beacon Theatre），《漢密爾頓》（Hamilton）林-曼努埃爾·米蘭達（Lin-Manuel Miranda）在第 70 屆東尼獎（Tony Awards）頒獎典禮上登台演出。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3c90%2Flive%2F07663800-033b-11f2-b86e-07ac77ba2ecb.jpg.webp&q=75"></div><p align="center"><em>2016年6月12日，紐約市比肯劇院（The Beacon Theatre），《漢密爾頓》（Hamilton）林-曼努埃爾·米蘭達（Lin-Manuel Miranda）在第 70 屆東尼獎（Tony Awards）頒獎典禮上登台演出。</em></p>
 
 圖像加註文字， 《漢密爾頓》（Hamilton）由主演林-曼努埃爾·米蘭達（Lin-Manuel Miranda）創作。
 
@@ -894,7 +894,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 現居英國的文化評論人鄧正健向BBC中文指出，國際巡演籌備時期以年計，當中涉及複雜的財務、物流和市場安排。突然取消的決定不只影響門票收入，亦對團隊製作成本、演出者和工作人員的生計造成打擊。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/44e7/live/30f21b30-0340-11f2-91ee-c9bb32642433.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F44e7%2Flive%2F30f21b30-0340-11f2-91ee-c9bb32642433.jpg.webp&q=75"></div>
 
 圖像加註文字， 《漢密爾頓》歌頌民主制度及美國成功。
 
@@ -912,7 +912,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 上海文廣演藝集團與上海廣播電視台也有參與運營該次《悲慘世界》在華演出。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3f69/live/03c78d70-033b-11f2-b86e-07ac77ba2ecb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>《悲慘世界（孤星淚）》劇照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3f69%2Flive%2F03c78d70-033b-11f2-b86e-07ac77ba2ecb.jpg.webp&q=75"></div><p align="center"><em>《悲慘世界（孤星淚）》劇照</em></p>
 
 圖像加註文字， 鄧正健認為，《悲慘世界（孤星淚）》雖然講及革命及人民抗爭，但主題更多呈現「大時代的個人道德命題」。
 
@@ -932,7 +932,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 2027年7月將是英國向中國移交香港主權30週年。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6d2b/live/ed667cd0-033a-11f2-b86e-07ac77ba2ecb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2021年5月16日，位於西九龍文化區的香港故宮文化博物館與 M+ 博物館（左）的鳥瞰景象。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6d2b%2Flive%2Fed667cd0-033a-11f2-b86e-07ac77ba2ecb.jpg.webp&q=75"></div><p align="center"><em>2021年5月16日，位於西九龍文化區的香港故宮文化博物館與 M+ 博物館（左）的鳥瞰景象。</em></p>
 
 圖像加註文字， BBC中文向西九文化區管理局查詢撤回檔期原因，獲回覆「不評論個別節目或個案」。
 
@@ -1026,7 +1026,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 有專家警告，目前的資料外洩浪潮只屬第一波網絡攻擊，未來或會出現針對金融機構的第二波攻勢。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/39bb/live/94e80810-026a-11f2-a480-7960d0b593a5.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2024年11月15日，人們正在使用電腦參加香港網絡安全攻防演練。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F39bb%2Flive%2F94e80810-026a-11f2-a480-7960d0b593a5.jpg.webp&q=75"></div><p align="center"><em>2024年11月15日，人們正在使用電腦參加香港網絡安全攻防演練。</em></p>
 
 圖像來源， Vernon Yuen/Nexpher Images via Getty Images
 
@@ -1042,7 +1042,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3456/live/067f71e0-01c4-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>手機螢幕上顯示AI應用程式Grok、Claude、Meta AI等。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3456%2Flive%2F067f71e0-01c4-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>手機螢幕上顯示AI應用程式Grok、Claude、Meta AI等。</em></p>
 
 圖像來源， Matteo Della Torre/NurPhoto via Getty Images
 
@@ -1062,7 +1062,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 賴灼東指，過去需要掌握較高技術才能進行網絡攻擊，但在AI發展成熟的情況下，只需要進行簡單的指令，便可以自動執行網絡攻擊的工作，除了傳統的黑客外，也讓一些對於黑客攻擊（hacking）有興趣但缺乏技術的人，「執行到他們的任務。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2dbf/live/9f8d1db0-01c4-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年2月23日，人們在恒生銀行前的馬路經過。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2dbf%2Flive%2F9f8d1db0-01c4-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年2月23日，人們在恒生銀行前的馬路經過。</em></p>
 
 圖像來源， Sawayasu Tsuji/Getty Images
 
@@ -1072,7 +1072,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 賴灼東表示，在最壞的情況下，「可能是電力廠、運輸系統、銀行、甚至香港政府的『智方便』系統，如果遭到入侵了，後果會如何呢？」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/668f/live/f0eb58c0-01c4-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年1月11日，中國重慶的宜家家居，店外有一名男子和一名女子。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F668f%2Flive%2Ff0eb58c0-01c4-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>2026年1月11日，中國重慶的宜家家居，店外有一名男子和一名女子。</em></p>
 
 圖像來源， Cheng Xin/Getty Images
 
@@ -1084,7 +1084,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 相比起傳統的廣發式詐騙，騙徒會利用外洩的個人資料，精準地掌握事主的姓名、地址、身份證、購買記錄、醫療記錄等資料，再冒充相關機構的職員及客戶服務人員，在來電或通訊聯絡中令事主誤以為真，從而進行轉帳、交出銀行資料。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0l1vcmm.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 身陷百萬騙局：新「港漂」、大陸學生為何成為電信詐騙目標？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0l1vcmm.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 身陷百萬騙局：新「港漂」、大陸學生為何成為電信詐騙目標？</em></p>
 
 方保僑指，目前香港處於幾乎每個人的資料都已外洩的狀態，「差別只是外洩的資料有多少，究竟是只有姓名、地址、電郵，還是有我的銀行記錄、股票記錄、購物記錄、護照？」
 
@@ -1092,7 +1092,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 賴灼東提醒市民，提供個人資料時應提高意識，「不應該是所有資料都提供」，不要低估詐騙的程度，「不要幫詐騙集團去拼湊了這幅拼圖出來。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0cc9/live/e8fa2780-01c5-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港立法會外</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0cc9%2Flive%2Fe8fa2780-01c5-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>香港立法會外</em></p>
 
 圖像加註文字， 香港政府向立法會提出修訂《私隱條例》，以加強規管網絡安全。
 
@@ -1800,7 +1800,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 中國加強追查富豪離岸信託稅款，背後動因及資產外流影響引關注。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 中國正加強對富裕階層海外資產的稅務監管，最新被點名的，是知名房地產商潘石屹的妻子、SOHO中國聯合創辦人張欣。
 
@@ -1818,7 +1818,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到回覆。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/13ea/live/eaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F13ea%2Flive%2Feaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp&q=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
 
 潘石屹與張欣曾是中國房地產業最知名的企業家夫婦之一。兩人於1995年共同創辦SOHO中國，2007年帶領公司在香港上市，旗下物業遍布北京、上海等主要城市。
 
@@ -1836,7 +1836,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 微博上，有網民支持向富豪追稅，亦有人質疑：「上面高調放出消息，給當事人和相關人施加壓力……追回錢來，也落不到我們手裡。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6201/live/1d270580-0010-11f2-8437-978ecbd89184.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國財政部照片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6201%2Flive%2F1d270580-0010-11f2-8437-978ecbd89184.jpg.webp&q=75"></div><p align="center"><em>中國財政部照片</em></p>
 
 離岸信託（offshore trust）是一種依照境外法律設立的財產管理安排，通常涉及三方：將資產放入信託的委託人、負責管理資產的受託人，以及享有信託利益的受益人。
 
@@ -1856,7 +1856,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 「我感到的只有惶恐，錢在中國不安全，在海外也不安全，但在中國肯定不安全。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9db4/live/315557a0-0010-11f2-8437-978ecbd89184.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>望京SOHO樓盤畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9db4%2Flive%2F315557a0-0010-11f2-8437-978ecbd89184.jpg.webp&q=75"></div><p align="center"><em>望京SOHO樓盤畫面</em></p>
 
 中國此次加強離岸信託稅務監管，正值國內經濟增長放緩、房地產市場持續調整，以及地方財政承受壓力之際。
 
@@ -1880,7 +1880,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 冷寧指出，政府對離岸收入徵稅並不罕見，但中國此次新規有兩個值得注意的特點：一是相關規定具有追溯效力，而追徵年限仍存在模糊空間，為執法部門留下相當大的裁量權；二是即使納稅人尚未實際收到現金收益，也可能產生納稅義務，跨年度抵扣資本損失亦受到限制。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c2a2/live/0e130c00-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港銀行街畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc2a2%2Flive%2F0e130c00-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>香港銀行街畫面</em></p>
 
 她認為，這些規定可能增加民營企業家對財產安全的疑慮。
 
@@ -1896,7 +1896,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 該人士透露，其父親去年曾遭地方政府追查，被要求支付數億元人民幣，否則可能面臨五年監禁，最終支付5億元人民幣結案。BBC尚未能獨立核實這一說法。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1e5a/live/fc8300e0-000f-11f2-8437-978ecbd89184.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國銀行窗口業務辦理畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1e5a%2Flive%2Ffc8300e0-000f-11f2-8437-978ecbd89184.jpg.webp&q=75"></div><p align="center"><em>中國銀行窗口業務辦理畫面</em></p>
 
 但中國加強追稅，是否能夠減少資本外流，仍是另一個問題。
 
@@ -1924,7 +1924,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 中國遊客因在微信談論海參崴歷史領土歸屬，遭俄羅斯法院以「煽動仇恨」為由罰款，引發對中俄歷史爭議的關注。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
 
 圖像加註文字， 中國遊客在俄羅斯旅遊。圖中並非被罰款遊客。
 
@@ -1948,7 +1948,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 值得注意的是，影片並非發布於俄羅斯社交平台，而是在中國廣泛使用的微信。微信既是私人通訊及熟人社交工具，也設有公開發布內容的功能。法院文件指出，涉案影片可供不特定人數觀看，因此認定其屬於公開傳播，而非私人通訊。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b766/live/2ef46a20-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>海參崴風光</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb766%2Flive%2F2ef46a20-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>海參崴風光</em></p>
 
 符拉迪沃斯托克位於俄羅斯遠東地區，是俄羅斯太平洋沿岸的重要港口，也是太平洋艦隊司令部所在地。
 
@@ -1966,7 +1966,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 他表示，中俄邊界問題的處理，始終受到兩國外交關係影響。雙方關係友好時，往往傾向尋求共識，對於難以解決的分歧則可能暫時擱置。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1da7/live/3361d660-0045-11f2-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在一個廣場上，前面是一群中國小學生、身著紅軍服飾，後面是當地居民。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1da7%2Flive%2F3361d660-0045-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>在一個廣場上，前面是一群中國小學生、身著紅軍服飾，後面是當地居民。</em></p>
 
 圖像加註文字， 中國小學生身著紅軍服參加海參崴紀念二戰勝利81周年的國際兒童遊行。
 
@@ -2110,7 +2110,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為，觸發社會兩極意見，當中有人關注被清退的網約車司機生計。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0e23/live/a956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2019年11月6日：在上海國家會展中心舉行的第二屆中國國際進口博覽會（進博覽會）期間，計程車正在排隊等候。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0e23%2Flive%2Fa956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2019年11月6日：在上海國家會展中心舉行的第二屆中國國際進口博覽會（進博覽會）期間，計程車正在排隊等候。</em></p>
 
 中國上海公布 新修訂的出租車規定 ，首次將計程車與網約車納入同一法規規管，重點清退無證網約車，懲治平台違規派單等行為。
 
@@ -2120,7 +2120,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 有學者向BBC中文指出，在經濟下行的大環境下，網約車行業是承接中高齡失業人口的安全網，認為修訂法規保障乘客安全「合理且必要」，但問題在於誰來承擔變革成本。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/87bc/live/67b4d150-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2019年8月31日 - 滴滴出行於中國上海舉行的世界人工智慧大會上亮相。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F87bc%2Flive%2F67b4d150-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2019年8月31日 - 滴滴出行於中國上海舉行的世界人工智慧大會上亮相。</em></p>
 
 圖像加註文字， 中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為。
 
@@ -2134,7 +2134,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 近年隨着就業市場變化，網約車行業及司機數量持續增加，市場供需失衡的問題亦逐漸浮現。大眾交通董事長楊國平2025年提交的人大建議中提到，上海網約車車輛運輸證達8.9萬張，但每日均實際營運車輛約11.3萬輛，相差約2.4萬輛。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21db/live/990e7180-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年10月11日，在中國上海的一處地鐵站內，乘客經過「滴滴豪華車」（DiDi Premier）的宣傳廣告。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21db%2Flive%2F990e7180-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2026年10月11日，在中國上海的一處地鐵站內，乘客經過「滴滴豪華車」（DiDi Premier）的宣傳廣告。</em></p>
 
 圖像加註文字， 有學者分析，上海這次整治網約車執法力度和規模明顯加大，矛頭直接指向網約車平台。
 
@@ -2164,7 +2164,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 李可認為，這項政策令租車司機與駕駛自有車輛的司機形成對立，同時也轉移了公眾對政策真正意圖的注意力。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7fa2/live/eb7c0440-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2023年11月28日，在中國上海，一名滴滴（Didi）用戶透過該平台的網約車應用程式搭乘計程車</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7fa2%2Flive%2Feb7c0440-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2023年11月28日，在中國上海，一名滴滴（Didi）用戶透過該平台的網約車應用程式搭乘計程車</em></p>
 
 圖像加註文字， 新規定於12月20日實施，有市民反映叫車難，嚴重影響出行。
 
@@ -2182,7 +2182,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 上海市交通委於23日表示，條例清退約一萬輛無牌網約車。小司樂見條例實施，認為市場正走向健康和正規。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/994f/live/26eb1fd0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>穿着西裝的司機小司倚在一輛紅色的出租車上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F994f%2Flive%2F26eb1fd0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>穿着西裝的司機小司倚在一輛紅色的出租車上</em></p>
 
 圖像加註文字， 出租車司機小司表示新例實施後日收入增加，形容是「上海出租車的春天來了」。
 
@@ -2198,7 +2198,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 針對叫車困難問題，上海市交通委客運處處長王建軍 回應內地媒體 ，目前上海全市合法網約車有10萬多輛、計程車2萬多輛，認為可以滿足日常交通需求。交通部門已要求平台和企業加強運力調度。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/98f5/live/58c4a8f0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2024年2月24日：一名網約車司機同時操作五支手機，以便在上海挑選獲利最豐厚的乘車需求與訂單。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F98f5%2Flive%2F58c4a8f0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2024年2月24日：一名網約車司機同時操作五支手機，以便在上海挑選獲利最豐厚的乘車需求與訂單。</em></p>
 
 圖像加註文字， 疫情後，網約車行業成為緩衝失業人口的重點場域。
 
@@ -2224,7 +2224,7 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 李可則認為，從歷史經驗來看，中國主要城市的監管政策時常反覆收緊與放寬。「一旦乘客開始難以叫到車，公眾投訴逐漸增加，政府通常便會放寬執法力度，或逆轉原有政策。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ba71/live/fc2e1d60-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港一輛Uber的士在油站加油</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fba71%2Flive%2Ffc2e1d60-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>香港一輛Uber的士在油站加油</em></p>
 
 圖像加註文字， 2025年10月，香港立法會三讀通過網約車條例草案，確立發牌與法定規管框架。
 

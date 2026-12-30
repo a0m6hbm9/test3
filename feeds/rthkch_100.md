@@ -2,7 +2,7 @@
 
 *2026-12-30 08:28*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883344_1_20261230082847.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883344_1_20261230082847.jpg&q=75"></div>
 
 美軍兩架F-16戰機在亞利桑那機場跑道相撞。(路透社)
 
@@ -22,7 +22,7 @@
 
 *2026-12-30 08:17*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883341_1_20261230081535.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883341_1_20261230081535.jpg&q=75"></div>
 
 首爾綜合指數較早時報5149點，跌88點，跌幅1.69%。（法新社資料圖片）
 
@@ -34,7 +34,7 @@
 
 *2026-12-30 08:16*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883342_1_20261230081649.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883342_1_20261230081649.jpg&q=75"></div>
 
 古巴外長說，勞爾（右）和現任國家主席迪亞斯卡內爾（左）都會留在國內，寧可戰鬥到死，都絕不投降。（路透社資料圖片）
 
@@ -46,9 +46,9 @@
 
 *2026-12-30 08:13*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883340_1_20261230081356.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883340_1_20261230081356.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883340_2_20261230081356.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883340_2_20261230081356.jpg&q=75"></div>
 
 消委會由2024年至今年11月共接獲16宗有關外置充電器的投訴，涉及產品發脹、充電時產生高溫及充電時突然冒火等。消委會建議消費者光顧信譽良好的商戶及原廠品牌，按說明書使用並保留單據。 在本港，外置充電器受《消費品安全條例》規管，由海關執法。另外，根據《貨品售賣條例》，出售貨品亦必須具「可商售品質」。消委會說，若消費者懷疑外置充電器有安全問題，可聯絡海關。若外置充電器因不安全引致財物損失或人身傷亡，消費者可透過民事追討，但若零售商或製造商不明或不在本港，追討有一定難度。 內地、日本及韓國均就外置充電器設強制要求，分別須通過「CCC認證」<<讀3C認證>>、「PSE標誌」及「KC認證」方可出售。其中內地「CCC認證」新增追溯二維碼，明年3月起全面實施。 立法會議員植潔鈴建議，本港參考國家標準或其他國際標準設立外置充電器認證制度，並規定包裝必須清楚標示安全標準及生產日期，讓市民更易掌握產品安全。 政府發言人回覆查詢時表示，會密切留意外置充電器的整體安全風險狀況，適時檢視其安全標準，以符合最新技術發展和市場需求，保障公眾安全。
 
@@ -58,9 +58,7 @@
 
 *2026-12-30 08:09*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883339_1_20261230080813.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883339_2_20261230080813.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883339_2_20261230080813.jpg&q=75"></div>
 
 消防處回覆本台，指今年首11個月初步接獲84宗外置充電器起火事故，較去年全年增加42%，與2024年相比更增加1.3倍。處方說，火警事故成因主要因為電池故障，例如短路或者過熱等。 市民Michelle幾個月前外出午膳前，將外置充電器放在辦公室充電，不久突然起火，更爆炸並冒出火光，事故燒毀了公司顯示器、桌子及桌面裝飾。Michelle表示，事發時如果身處座位旁，火勢高度已達面部，後果會不堪設想，她猶有餘悸，盡量不再依賴外置充電器。本台向涉事品牌查詢，對方表示暫時未能夠回覆。 海關今年首11個月試購21款行動電源產品樣本作安全測試，發現有4款不符條例；12月再試購20款外置充電器，發現當中3款在無線充電期間，如果有金屬外物包括鋼盤及鋁片，放置於充電器與被充電裝置之間，鋼盤溫度到介乎攝氏93.7至106.7度，超過85度的允許限值；其中一款鋁片溫度更介乎183至202.1度，超過155度的允許限值，三款均未能通過燒傷測試，涉嫌違規。 理工大學建築環境及能源工程學系助理教授袁震然解釋，測試是模擬日常情況，例如將充電器放入手袋或背囊內充電時，附近有萬字夾、硬幣或指甲鉗等金屬物體，透過磁場接觸金屬便會加熱。一般合規格充電器設有異物偵測功能，當電流通過金屬時會啟動機制防止產生渦電流，但若果充電器老化，有關功能有機會失效。 他指出，如果皮膚接觸到溫度超過攝氏70度的發熱金屬外物超過一秒，便有機會造成不可逆轉的損傷甚至留疤，一旦溫度超過200度，更會燒焦皮膚，造成與嚴重燒傷無異的傷害。
 
@@ -70,7 +68,7 @@
 
 *2026-12-30 07:50*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883338_1_20261230075018.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883338_1_20261230075018.jpg&q=75"></div>
 
 特朗普及幕僚為星期一空襲古巴軍事設施辯護，指古巴的無人機計劃對美國構成威脅。（路透社資料圖片）
 
@@ -82,7 +80,7 @@
 
 *2026-12-30 07:35*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883335_1_20261230073538.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883335_1_20261230073538.jpg&q=75"></div>
 
 金正恩在最高人民會議上表示，自己對美國總統特朗普仍然懷有好感。（法新社資料圖片）
 
@@ -94,7 +92,7 @@
 
 *2026-12-30 07:16*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883329_1_20261230065131.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883329_1_20261230065131.jpg&q=75"></div>
 
 現貨金在每盎司3600美元水平上落，較早時報3541.19美元，跌幅逾1.4%。（法新社資料圖片）
 
@@ -106,7 +104,7 @@
 
 *2026-12-30 07:16*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883328_1_20261230064946.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883328_1_20261230064946.jpg&q=75"></div>
 
 滙控ADR較本港收市跌近2%，友邦跌逾0.2%。（港台圖片）
 
@@ -118,7 +116,7 @@
 
 *2026-12-30 07:16*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883327_1_20261230064922.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883327_1_20261230064922.jpg&q=75"></div>
 
 曼城前鋒夏蘭特今場鮮有機會，比賽期間更被對手扯爛球衣。(路透社)
 
@@ -130,7 +128,7 @@
 
 *2026-12-30 06:27*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883325_1_20261230061930.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883325_1_20261230061930.jpg&q=75"></div>
 
 英美期油價格收市跌近1%或以上。（法新社資料圖片）
 
@@ -142,7 +140,7 @@
 
 *2026-12-30 06:14*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883323_1_20261230055109.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883323_1_20261230055109.jpg&q=75"></div>
 
 美元指數高見106.83，在紐約尾市報106.79，升幅近0.4%。（港台圖片）
 
@@ -154,7 +152,7 @@
 
 *2026-12-30 06:14*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883322_1_20261230053516.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883322_1_20261230053516.jpg&q=75"></div>
 
 道瓊斯指數反覆偏軟，收市報50455點，跌25點，跌幅不足0.1%。（法新社資料圖片）
 
@@ -166,7 +164,7 @@
 
 *2026-12-30 05:29*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883321_1_20261230055716.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883321_1_20261230055716.jpg&q=75"></div>
 
 谷歌未有詳細說明今次代碼失竊的範圍。（路透社資料圖片）
 
@@ -178,7 +176,7 @@
 
 *2026-12-30 05:19*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883320_1_20261230061407.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883320_1_20261230061407.jpg&q=75"></div>
 
 美國國會至今基本上未對快速發展的AI行業實施監管。（路透社資料圖片）
 
@@ -190,7 +188,7 @@
 
 *2026-12-30 05:16*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883319_1_20261230051058.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883319_1_20261230051058.jpg&q=75"></div>
 
 德國DAX指數收市報26493點，升39點，升幅逾0.1%。（法新社資料圖片）
 
@@ -202,7 +200,7 @@
 
 *2026-12-30 03:55*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883318_1_20261230042253.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883318_1_20261230042253.jpg&q=75"></div>
 
 梅金斯基說俄烏將交換共1400名被俘虜人員。圖為雙方本月中交換俘虜的情況。（路透社資料圖片）
 
@@ -214,7 +212,7 @@
 
 *2026-12-30 03:49*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883317_1_20261230041908.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883317_1_20261230041908.jpg&q=75"></div>
 
 索韋龍指美方有關行動完全是非法，毫無正當理由。（路透社）
 
@@ -226,7 +224,7 @@
 
 *2026-12-30 01:45*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883315_1_20261230015729.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883315_1_20261230015729.jpg&q=75"></div>
 
 普京表示俄方堅定支持古巴政府與人民。（路透社資料圖片）
 
@@ -238,7 +236,7 @@
 
 *2026-12-30 01:32*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883313_1_20261230041556.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883313_1_20261230041556.jpg&q=75"></div>
 
 傅聰說中方堅決反對任何對古巴的外部干涉。（路透社）
 
@@ -250,7 +248,7 @@
 
 *2026-12-30 00:56*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883311_1_20261230015555.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883311_1_20261230015555.jpg&q=75"></div>
 
 安理會應中國及俄羅斯提請，就古巴局勢召開緊急會議。（新華社）
 
@@ -262,7 +260,7 @@
 
 *2026-12-30 00:39*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883309_1_20261230015508.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883309_1_20261230015508.jpg&q=75"></div>
 
 王毅在國際形勢與中國外交研討會上，回顧今年中美關係發展。（路透社）
 
@@ -274,7 +272,7 @@
 
 *2026-12-30 00:28*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883307_1_20261230015417.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883307_1_20261230015417.jpg&q=75"></div>
 
 王毅說過去一年，中方各領域、各方向的對外工作都卓有成效。（新華社）
 

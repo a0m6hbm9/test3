@@ -1396,7 +1396,7 @@ Threads用戶「YiFeng Su」於9月26日發佈相似片段並作類似聲稱。 
 
 相似說法亦於X（前稱Twitter）和YouTube傳播。X用戶「找尋歷史腳步-柏」發佈於9月26日的片段獲得310個讚好、138個回應及逾58.5萬次查看。 [4] YouTube頻道「升旗易日報」發佈的影片獲得逾2.3萬次觀看。 [5]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.PNG&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F2-1.png&q=75"></div>
 
@@ -1724,7 +1724,7 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 進一步檢視「Quizard AI」的Instagram，可見該帳戶亦曾發佈一些學生或教師在課堂上批評使用AI的短片。 [15,16]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FInstagram-quizard.ai-2.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FInstagram-quizard.ai-2.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FInstagram-quizard.ai-3.png&q=75"></div>
 
@@ -1934,7 +1934,7 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-gaga0098-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FGettr-First-Notice-1.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FGettr-First-Notice-1.png&q=75"></div>
 
 圖1-3：Facebook用戶「張嘉文」、Instagram用戶「Calvin Open」及Gettr用戶「First Notice」帖文截圖。
 
@@ -2052,7 +2052,7 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 
 上述帖文沒有提及資訊及圖片來源。在Google逆向搜尋圖片，可發現類似的圖片亦有在網絡流傳。Facebook專頁「人民報」2026年8月23日發佈帖文宣稱，有網民宣稱中國出境審查收緊有旅客未能登機，另外還傳出三藩市領事館收緊部分護照換發申請。不過該帖文引述的網民提及事件發生在上海浦東機場，與上述網傳帖文提及的虹橋機場。 [6]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-4-Facebook-------.png&q=1"></div><p align="center"><em>圖4：Facebook專頁「人民報」發佈的帖文截圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-4-Facebook-------.png&q=75"></div><p align="center"><em>圖4：Facebook專頁「人民報」發佈的帖文截圖。</em></p>
 
 20日的文章。該文章指8月19日有網民向X（前稱Twitter）用戶「羅翔～破幕推牆」投稿，聲稱18日經浦東機場出境時受阻，被要求填寫出境訊息表。文章中還提及有網民留言聲稱，三藩市前兩周開始拒絕受理護照更換，要求當事人回國換護照。 [7] 在Google搜尋「“虹橋機場” 禁止出境」，可找到同樣指資訊來源為X用戶「羅翔～破幕推牆」的文章。 [8] 而且在「“浦東機場” 禁止出境」和「“虹橋機場” 禁止出境」近一個月的搜尋記錄中，均未發現其他消息來源。 [9,10]
 

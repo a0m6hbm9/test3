@@ -194,7 +194,7 @@
 
 在SynthID Detector上載網傳圖片分析，結果顯示圖片使用OpenAI的模型生成（見圖5）。 [11] SynthID為Google Deepmind開發的技術，在AI生成的影像中加入肉眼無法察覺的數碼水印，以協助判斷影像是否由AI生成，OpenAI亦有使用此技術。 [12,13] SynthID Detector為Google提供的服務，可偵測Google、OpenAI、NVIDIA、Kakao及蘋果的AI生成圖片中的SynthID水印。 [14]
 
-<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/12/SynthID-Detector.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖8：SynthID Detector偵測結果截圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FSynthID-Detector.png&q=75"></div><p align="center"><em>圖8：SynthID Detector偵測結果截圖。</em></p>
 
 綜合以上資料判斷，網傳圖片為一名X用戶以AI生成，並非真實畫面。
 
@@ -1718,7 +1718,7 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FInstagram-quizard.ai.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/09/TikTok-quizard.ai.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FTikTok-quizard.ai.png&q=75"></div>
 
 圖8-9：「Quizard AI」Instagram及TikTok影片截圖。
 
@@ -2618,7 +2618,7 @@ Facebook用戶「Lojacky Lo」2026年7月15日於群組「我中國人🇨🇳�
 
 片段亦於X（前稱Twitter）和YouTube傳播。X用戶「海外爆料」發佈的帖文獲得13個讚好、4個回應及逾1.1萬次查看。 [4,5]
 
-<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/07/1-2.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F1-2.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F2-2.png&q=75"></div>
 

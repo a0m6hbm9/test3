@@ -2,7 +2,7 @@
 
 *2026-12-30 08:17*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883343_1_20261230081730.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883343_1_20261230081730.jpg&q=75"></div>
 
 Google did not detail the scope of the theft, fuelling concerns that model weights – the prized end product of expensive training to build the AI models – may have been compromised. Image: Reuters
 
@@ -16,7 +16,7 @@ An unidentified hacker accessed and copied the code from two of Google's AI mode
 
 England's batsmen were blown away as South Africa levelled the series with a 191-run win on the fourth day of the s...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883308_1_20261230003427.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883308_1_20261230003427.jpg&q=75"></div>
 
 Handshakes all round after the South Africans levelled the Test series at one apiece. Photo: Reuters
 
@@ -28,7 +28,7 @@ England's batsmen were blown away as South Africa levelled the series with a 191
 
 *2026-12-30 07:52*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883332_1_20261230075201.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883332_1_20261230075201.jpg&q=75"></div>
 
 Davis was first acquired by Washington from the Dallas Mavericks in February. File photo: Reuters
 
@@ -40,11 +40,11 @@ Washington Wizards star Anthony Davis is heading to the Golden State Warriors in
 
 *2026-12-30 07:44*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883331_1_20261230070916.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883331_1_20261230070916.jpg&q=75"></div>
 
 Manchester City squandered the chance to close to within one point of Premier League leaders Arsenal in their 0-0 draw against Everton. Photo: Reuters
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883331_2_20261230070916.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883331_2_20261230070916.jpg&q=75"></div>
 
 Brighton remain third on 34 points after drawing 1-1 at Tottenham Hotspur. Photo: Reuters
 
@@ -58,7 +58,7 @@ Manchester City blew the chance to apply pressure to Arsenal in the Premier Leag
 
 Spain's King Felipe VI on Tuesday asked the leader of the mainstream conservative Popular Party (PP), Alberto Nunez...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883310_1_20261230004350.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883310_1_20261230004350.jpg&q=75"></div>
 
 Spain's King Felipe receives the leader of the Spanish People's Party (PP) Alberto Núñez Feijóo. Photo: Reuters
 
@@ -70,7 +70,7 @@ Spain's King Felipe VI on Tuesday asked the leader of the mainstream conservativ
 
 *2026-12-30 07:35*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883314_1_20261230014504.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883314_1_20261230014504.jpg&q=75"></div>
 
 Rescuers are continuing their search for six missing people, after two others were confirmed dead. Photo: Reuters
 
@@ -82,7 +82,7 @@ German police suspect that a resident may have triggered a deadly explosion and 
 
 *2026-12-30 07:33*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883316_1_20261230022932.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883316_1_20261230022932.jpg&q=75"></div>
 
 It was third time lucky for Nasa's Anil Menon and Joshua Kutryk of the Canadian Space Agency on Tuesday. File photo: AFP
 
@@ -94,7 +94,7 @@ Two space-walking astronauts successfully completed the installation on Tuesday 
 
 *2026-12-30 07:31*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883312_1_20261230013549.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883312_1_20261230013549.jpg&q=75"></div>
 
 US Democrats are pushing to regulate artificial intelligence amid growing alarm about the risks posed by AI. File photo: Reuters
 
@@ -104,11 +104,11 @@ Elon Musk, Sam Altman and Dario Amodei are among the CEOs of leading US AI compa
 
 
 ---
-### Paid access to Trump posts 'likely unconstitional'
+### Paid access to Trump posts 'likely unconstitutional'
 
 *2026-12-30 07:22*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883334_1_20261230072208.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883334_1_20261230072208.jpg&q=75"></div>
 
 A US judge said Truth API fees of up to US$100,000 a month likely violate plaintiffs' equal-access rights. File photo: Reuters
 
@@ -122,7 +122,7 @@ A US judge ruled against US President Donald Trump on Tuesday, finding that paid
 
 Democratic People's Republic of Korea (DPRK) leader Kim Jong Un said in his speech at the Supreme People's Ass...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883333_1_20261230071325.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883333_1_20261230071325.jpg&q=75"></div>
 
 DPRK leader Kim Jong Un also condemned the US attack on Cuba, calling it the most severe violation of its sovereignty. Photo: KCNA via Reuters
 
@@ -134,7 +134,7 @@ Democratic People's Republic of Korea (DPRK) leader Kim Jong Un said in his spee
 
 *2026-12-30 07:04*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883324_1_20261230055341.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883324_1_20261230055341.jpg&q=75"></div>
 
 Investors are questioning whether or not they will ever see a return on the massive amounts of money pumped into the AI trade. File photo: Reuters
 
@@ -146,7 +146,7 @@ US stocks closed lower on Tuesday, as worries over the AI trade weighed on tech 
 
 *2026-12-30 06:57*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883330_1_20261230065723.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883330_1_20261230065723.jpg&q=75"></div>
 
 The US Federal Aviation Administration had earlier banned American commercial flights over most of Cuba, but is now scaling back the airspace restrictions. Photo: Reuters
 
@@ -335,6 +335,8 @@ Foreign Minister Wang Yi hailed on Tuesday a historic year in relations with the
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883237_1_20261229123652.jpg&q=75"></div>
 
 The new waterfront link between West Kowloon Cultural District and Tai Kok Tsui opened on Monday. Photo courtesy of Information Services Department
+
+Ivan Ho speaks on Backchat programme
 
 The Harbourfront Commission on Tuesday said a balance needed to be struck between the needs of pedestrians and cargo docks when the new waterfront path between West Kowloon and Tai Kok Tsui was planned. The walkway opened on Monday, running along the New Yau Ma Tei Typhoon Shelter and past the New Yau Ma Tei Public Cargo Working Area. Speaking on RTHK’s Backchat programme, the commission's chairman Ivan Ho explained that officials spent several years working with cargo operators there to revise site rules, allowing them to carve out space for pedestrians without disrupting the vital shipping trade. “All the building materials from the marine side land here, and then [are] distributed to different parts of Hong Kong,” he said. “This is a very important area for the economy of Hong Kong, which at the time being, cannot [be] relocated.” He said the project takes an “incremental approach” – connecting the two locations first and then improving the passageway over time. With roughly 13 kilometres of the Hong Kong Island waterfront now connected from Kennedy Town to Shau Kei Wan, Ho also said city planners are shifting their focus to Kowloon. He noted that bridging Kowloon's remaining gaps, such as the Cheung Sha Wan market and the waterfront along the Kowloon City district, will be more challenging. Beyond walking paths, Ho also said the commission wants to pair green spaces with more food and drink options, moving from basic snack kiosks to outdoor dining moving forward.
 

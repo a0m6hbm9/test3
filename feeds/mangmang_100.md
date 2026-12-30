@@ -7942,7 +7942,7 @@ Thanks for reading 莽莽 MANG MANG! Subscribe for free to receive new posts and
 
 愿我自己，永远睁着看见“皇帝没穿新衣”的眼睛，和房间里的大象愉快玩耍。
 
-<div align="center"><img src="https://i0.wp.com/substackcdn.com/image/fetch/$s_!RpIj!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7d34a138-f752-4e48-8aa5-69161a97a526_6240x4160.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>身着“公民”T恤的李翘楚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21RpIj%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7d34a138-f752-4e48-8aa5-69161a97a526_6240x4160.jpeg&q=75"></div><p align="center"><em>身着“公民”T恤的李翘楚</em></p>
 
 李翘楚收到了父母准备的电子贺卡 ，“没能成长为他们希望中的平静安稳的样子，但依旧善良乐观。”
 

@@ -1,14 +1,48 @@
-### 首輪賭牌檢討: 3年非博投資逾260億元
+### 梁文昌視察除夕安保與口岸部署
 
-*2026-12-29 18:32｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-30 06:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa6b122f9211ea1f65dafc2a89e4ca044.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3f69e47a1349ba831d584c0a51974d31.jpg&q=75"></div>
 
-(澳門電台消息) 特區政府完成“新博彩法”實施後首輪 3年期幸運博彩經營批給合同的檢討工作，6間幸運博彩承批公司在 2023至 2025年累計投入非博彩項目逾 260.4億元，涵蓋 11個領域，有效拉動旅客及居民非博彩消費總額達 212億元，當局稱，反映承批公司的非博投資在吸引多元客源、推動經濟適度多元發展已初見成效。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb275d8a6f7175757bfe59b60927b18ce.jpg&q=75"></div>
 
-根據新博彩法規定，承批公司“須每三年接受博彩監察協調局對批給合同總體履行情況的檢討”。博監局公布的檢討總結摘要顯示，為鼓勵開拓國際市場，政府 3年期間依法批准合共減免撥款 5.75億元，數據亦反映國際旅客產生的博彩毛收入持續上升。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc23f749b41b619768fefd536ca046f5f.jpg&q=75"></div>
 
-當局稱，整體而言 6間承批公司依法合規經營，資產淨值符合法定要求及按時繳稅，並已基本履行批給合同條款及社會責任承諾，同時已就個別範疇的執行進度提出跟進要求。當局又稱，博彩中介准照及合作人數量亦維持平穩，博彩市場規模維持適度，行業穩健發展，整體治安情況穩定良好。 (李芬艷 雷翠雲)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb2e0b3751c8e390950076c99ce788f29.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1e9f9fb401b3121d577a81e8e956640a.jpg&q=75"></div>
+
+(澳門電台消息) 警察總局局長梁文昌率領治安警察局局長伍素萍等，視察西灣湖廣場、官也街、金光大道等除夕倒數活動場地，以及橫琴口岸澳門口岸區，了解安保、交通、人潮疏導和通關分流安排。
+
+梁文昌要求各單位加強人流監測、跨部門協調和應急預案，保障參與者人身和財物安全。他並與珠海出入境邊防檢查總站長陳繼紅等交流，商討節日期間安全管控、通關協作和突發情況應對，確保通關安全暢順。
+
+警方表示，除夕夜將密切監察各區人流和交通，實施動態管控，適時調整警力部署，呼籲市民和旅客提前規劃行程，優先乘搭公共交通工具，遵從現場警員指示。 (曾雪菲 何嘉敏)
+
+
+---
+### 關閘水客點檢百件舊電子產品1人受查
+
+*2026-12-30 06:52｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6bdd3bb18f0394879739a7182860d080.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F826c488a91d663855f77d98375b411f5.jpg&q=75"></div>
+
+(澳門電台消息) 關閘有地鋪被發現是水客散貨點，海關查獲 118件舊電子產品，市值約 3萬元，32歲本澳女負責人涉嫌違法被查。
+
+海關昨日 (29日) 採取行動，現場負責人涉嫌組織水客透過“螞蟻搬家”方式將貨物偷運到內地，她未能出示貨物進口申報或來源證明文件，被海關根據對外貿易法起訴。 (何嘉敏 曾雪菲)
+
+
+---
+### 除夕金光大道一帶禁飛無人機
+
+*2026-12-30 08:44｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F52eb6b50b21882fd2237aa018a22b395.jpg&q=75"></div>
+
+(澳門電台消息) 除夕倒數活動期間，路氹金光大道一帶禁飛無人機。
+
+民航局發出通告，基於安全考慮及確保跨年倒數活動順利舉行，明日 (31日) 傍晚 6時至元旦 (1月 1日) 清晨 6時，巴黎人酒店無人機表演區域中心點 800米半徑範圍內禁止無人機飛行，執行緊急救援、警務行動的警務單位無人機，以及獲民航局許可為活動表演及拍攝的無人機除外。 (曾雪菲 雷翠雲)
 
 
 ---
@@ -23,6 +57,18 @@
 (澳門電台消息) 有三盞燈小販區的檔主在《澳門講場》反映，每晚都有人於攤檔附近便溺，搞到臭氣熏天，造成衛生問題，希望政府關注。特派員去現場睇過......
 
 請點擊連結收看：
+
+
+---
+### 澳門駐京辦代主任韓靜真除
+
+*2026-12-30 08:48｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9f710b50c4e320cb28846be8a52a3142.jpg&q=75"></div>
+
+(澳門電台消息) 行政長官批示，以定期委任方式委任韓靜為澳門特別行政區駐北京辦事處主任，任期自明年(2027年) 1月 1日起，為期 1年。
+
+韓靜 2001年進入公職，先後擔任行政長官辦公室高級技術員、政策研究和區域發展局區域發展廳廳長，至今年 1月起任駐京辦代主任。 (何嘉敏 雷翠雲)
 
 
 ---
@@ -68,7 +114,7 @@
 
 *2026-12-30 07:29｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d5fee5fd1a950834bea72b9cc81b7e7d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd5fee5fd1a950834bea72b9cc81b7e7d.jpg&q=75"></div>
 
 (澳門電台消息) 俄羅斯與烏克蘭將展開新一輪戰俘交換，當地今日 (30日) 起一連 2天各自移交 700人，規模是戰事以來最大。
 
@@ -82,51 +128,15 @@
 
 *2026-12-30 07:14｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1b77c8467df9e6fc3ad9254c88070da1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1b77c8467df9e6fc3ad9254c88070da1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9445198bfb183c6e363047736522a71c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9445198bfb183c6e363047736522a71c.jpg&q=75"></div>
 
 (澳門電台消息) 聯合國安理會應中俄要求，就美國襲擊古巴召開緊急會議，聯合國秘書長古特雷斯及多國均譴責美方行為。
 
 古特雷斯週二 (29日) 在會上敦促各方保持克制，避免進一步軍事行動，利用外交渠道以對話和平解決分歧。美國代表為行動辯護，稱古巴在美國近岸發展進攻性軍事能力構成威脅，行動目的是摧毀相關核心軍事設施，保護美國安全；古巴代表批評施襲理由不實，呼籲安理會制止美方進一步侵略。
 
 中國常駐聯合國代表傅聰敦促美方立即停止軍事行動，防止局勢升級，並開展對話，同時解除對古巴的經濟、商業和金融封鎖；俄羅斯亦強烈譴責美方企圖以武力推動古巴政權更迭；英國表示，支持軍事行動的證據不足，主張透過外交解決問題。 (曾雪菲 何嘉敏)
-
-
----
-### 關閘水客點檢百件舊電子產品1人受查
-
-*2026-12-30 06:52｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6bdd3bb18f0394879739a7182860d080.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F826c488a91d663855f77d98375b411f5.jpg&q=75"></div>
-
-(澳門電台消息) 關閘有地鋪被發現是水客散貨點，海關查獲 118件舊電子產品，市值約 3萬元，32歲本澳女負責人涉嫌違法被查。
-
-海關昨日 (29日) 採取行動，現場負責人涉嫌組織水客透過“螞蟻搬家”方式將貨物偷運到內地，她未能出示貨物進口申報或來源證明文件，被海關根據對外貿易法起訴。 (何嘉敏 曾雪菲)
-
-
----
-### 梁文昌視察除夕安保與口岸部署
-
-*2026-12-30 06:02｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3f69e47a1349ba831d584c0a51974d31.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb275d8a6f7175757bfe59b60927b18ce.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc23f749b41b619768fefd536ca046f5f.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb2e0b3751c8e390950076c99ce788f29.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1e9f9fb401b3121d577a81e8e956640a.jpg&q=75"></div>
-
-(澳門電台消息) 警察總局局長梁文昌率領治安警察局局長伍素萍等，視察西灣湖廣場、官也街、金光大道等除夕倒數活動場地，以及橫琴口岸澳門口岸區，了解安保、交通、人潮疏導和通關分流安排。
-
-梁文昌要求各單位加強人流監測、跨部門協調和應急預案，保障參與者人身和財物安全。他並與珠海出入境邊防檢查總站長陳繼紅等交流，商討節日期間安全管控、通關協作和突發情況應對，確保通關安全暢順。
-
-警方表示，除夕夜將密切監察各區人流和交通，實施動態管控，適時調整警力部署，呼籲市民和旅客提前規劃行程，優先乘搭公共交通工具，遵從現場警員指示。 (曾雪菲 何嘉敏)
 
 
 ---
@@ -647,6 +657,20 @@
 新青協青年中心副理事長郭明喆：“推動大專院校將AI實戰應用融入各學科課程。第二，針對在職及待業青年，重點資助AI工作流自動化、智能體的開發等進階課程，並順應青年自學的習慣，將國際及內地權威的線上平台的AI認證課程納入專項資助。第三，聯同企業進行訂單式培訓定向培育人才。”
 
 調查又發現，逾過一半受訪者認為現行政策支援仍有優化空間。團體建議由勞工事務局針對常見新業態領域加快制定標準指引，明確報酬結算、勞動保障和爭議調解機制。
+
+
+---
+### 首輪賭牌檢討: 3年非博投資逾260億元
+
+*2026-12-29 18:32｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa6b122f9211ea1f65dafc2a89e4ca044.jpg&q=75"></div>
+
+(澳門電台消息) 特區政府完成“新博彩法”實施後首輪 3年期幸運博彩經營批給合同的檢討工作，6間幸運博彩承批公司在 2023至 2025年累計投入非博彩項目逾 260.4億元，涵蓋 11個領域，有效拉動旅客及居民非博彩消費總額達 212億元，當局稱，反映承批公司的非博投資在吸引多元客源、推動經濟適度多元發展已初見成效。
+
+根據新博彩法規定，承批公司“須每三年接受博彩監察協調局對批給合同總體履行情況的檢討”。博監局公布的檢討總結摘要顯示，為鼓勵開拓國際市場，政府 3年期間依法批准合共減免撥款 5.75億元，數據亦反映國際旅客產生的博彩毛收入持續上升。
+
+當局稱，整體而言 6間承批公司依法合規經營，資產淨值符合法定要求及按時繳稅，並已基本履行批給合同條款及社會責任承諾，同時已就個別範疇的執行進度提出跟進要求。當局又稱，博彩中介准照及合作人數量亦維持平穩，博彩市場規模維持適度，行業穩健發展，整體治安情況穩定良好。 (李芬艷 雷翠雲)
 
 
 ---
@@ -1555,31 +1579,3 @@ NBA常規賽，波士頓塞爾特人主場贏克里夫蘭騎士 134:120，獲得
 (澳門電台消息) 人才培養考證激勵計劃即日起至明年(2027年) 3月 31日接受申請，合資格申請人為今年期間考獲證照的澳門居民。總獎勵名額增至 1,210個，獎勵目錄包括外語能力測試、行業導向認證考試、現代金融人才專業認證及資訊技術人才專業認證，其中現代金融人才獎勵金最高升至 1萬元，資訊技術人才獎勵金最高升至 6,000元。
 
 人才發展委員會稱，經聽取業界意見，拓展本年度各計劃獎勵目錄，包括西班牙語、碳排放、健康照護、ESG投資分析、可持續投資、信息產業、網絡安全等的證照。獎勵範圍均集中在中級至高級程度，以鼓勵居民考取更高級別證照，提升專業技能。 (梁舒婷 雷翠雲)
-
-
----
-### 美毀伊朗布雷艇  伊朗拒無條件對話
-
-*2026-12-29 09:46｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8eeceac45f947e50d51635a373175184.jpg&q=75"></div>
-
-(澳門電台消息) 美軍中央司令部表示已摧毀 1艘伊朗無人艇，懷疑試圖在霍爾木茲海峽布設水雷。軍方稱，伊朗革命衛隊週一 (28日) 在中部沿海投放無人艇後，被美軍精確制導彈藥擊毀；伊朗未有回應。
-
-另一方面，伊朗外交部證實約 3週前接到美方尋求直接對話的訊息，但美國必須先解除制裁和海上封鎖，否則談判毫無意義。發言人巴加埃並批評美方提出的條件苛刻，伊朗不會接受，他又認為美方洩露訊息內容是打認知戰，企圖營造伊朗反對外交的假象，為再次採取軍事行動鋪路。
-
-美國傳媒日前報道，副總統萬斯和財長貝森特本月 (12月) 初透過中間人向伊朗表態，尋求直接談判。巴加埃強調，巴基斯坦和卡塔爾仍是斡旋方。 (曾雪菲 何嘉敏)
-
-
----
-### 長鑫存儲獲華府剔出涉軍企業名單
-
-*2026-12-29 09:40｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fca6507b54d1e18990cf644402f21568c.jpg&q=75"></div>
-
-(澳門電台消息) 美國政府將中國晶片製造商長鑫存儲剔出“中國軍事企業名單”，不再認定為涉軍企業。
-
-美國聯邦公報顯示，國防部週一 (28日) 引用聯邦上訴法院的裁決作出除名決定，但稱不影響後續行動，即保留以額外或補充理據，重新將長鑫存儲列入名單的權利。有關裁決涉及另一中國企業禾賽科技，法院認定五角大樓沒提供抗辯機會便將企業列入黑名單，屬侵犯權利。
-
-長鑫存儲主要生產動態隨機存取記憶體 (DRAM) 晶片，被視為中國建構本土人工智能 (AI) 晶片供應鏈的重要企業。公司 8月曾起訴五角大樓，反對被列入軍企名單。 (何嘉敏 曾雪菲)

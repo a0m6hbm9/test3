@@ -1,14 +1,48 @@
-### 首輪賭牌檢討: 3年非博投資逾260億元
+### 梁文昌視察除夕安保與口岸部署
 
-*2026-12-29 18:32｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-30 06:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa6b122f9211ea1f65dafc2a89e4ca044.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3f69e47a1349ba831d584c0a51974d31.jpg&q=75"></div>
 
-(澳門電台消息) 特區政府完成“新博彩法”實施後首輪 3年期幸運博彩經營批給合同的檢討工作，6間幸運博彩承批公司在 2023至 2025年累計投入非博彩項目逾 260.4億元，涵蓋 11個領域，有效拉動旅客及居民非博彩消費總額達 212億元，當局稱，反映承批公司的非博投資在吸引多元客源、推動經濟適度多元發展已初見成效。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb275d8a6f7175757bfe59b60927b18ce.jpg&q=75"></div>
 
-根據新博彩法規定，承批公司“須每三年接受博彩監察協調局對批給合同總體履行情況的檢討”。博監局公布的檢討總結摘要顯示，為鼓勵開拓國際市場，政府 3年期間依法批准合共減免撥款 5.75億元，數據亦反映國際旅客產生的博彩毛收入持續上升。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc23f749b41b619768fefd536ca046f5f.jpg&q=75"></div>
 
-當局稱，整體而言 6間承批公司依法合規經營，資產淨值符合法定要求及按時繳稅，並已基本履行批給合同條款及社會責任承諾，同時已就個別範疇的執行進度提出跟進要求。當局又稱，博彩中介准照及合作人數量亦維持平穩，博彩市場規模維持適度，行業穩健發展，整體治安情況穩定良好。 (李芬艷 雷翠雲)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb2e0b3751c8e390950076c99ce788f29.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1e9f9fb401b3121d577a81e8e956640a.jpg&q=75"></div>
+
+(澳門電台消息) 警察總局局長梁文昌率領治安警察局局長伍素萍等，視察西灣湖廣場、官也街、金光大道等除夕倒數活動場地，以及橫琴口岸澳門口岸區，了解安保、交通、人潮疏導和通關分流安排。
+
+梁文昌要求各單位加強人流監測、跨部門協調和應急預案，保障參與者人身和財物安全。他並與珠海出入境邊防檢查總站長陳繼紅等交流，商討節日期間安全管控、通關協作和突發情況應對，確保通關安全暢順。
+
+警方表示，除夕夜將密切監察各區人流和交通，實施動態管控，適時調整警力部署，呼籲市民和旅客提前規劃行程，優先乘搭公共交通工具，遵從現場警員指示。 (曾雪菲 何嘉敏)
+
+
+---
+### 關閘水客點檢百件舊電子產品1人受查
+
+*2026-12-30 06:52｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6bdd3bb18f0394879739a7182860d080.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F826c488a91d663855f77d98375b411f5.jpg&q=75"></div>
+
+(澳門電台消息) 關閘有地鋪被發現是水客散貨點，海關查獲 118件舊電子產品，市值約 3萬元，32歲本澳女負責人涉嫌違法被查。
+
+海關昨日 (29日) 採取行動，現場負責人涉嫌組織水客透過“螞蟻搬家”方式將貨物偷運到內地，她未能出示貨物進口申報或來源證明文件，被海關根據對外貿易法起訴。 (何嘉敏 曾雪菲)
+
+
+---
+### 除夕金光大道一帶禁飛無人機
+
+*2026-12-30 08:44｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F52eb6b50b21882fd2237aa018a22b395.jpg&q=75"></div>
+
+(澳門電台消息) 除夕倒數活動期間，路氹金光大道一帶禁飛無人機。
+
+民航局發出通告，基於安全考慮及確保跨年倒數活動順利舉行，明日 (31日) 傍晚 6時至元旦 (1月 1日) 清晨 6時，巴黎人酒店無人機表演區域中心點 800米半徑範圍內禁止無人機飛行，執行緊急救援、警務行動的警務單位無人機，以及獲民航局許可為活動表演及拍攝的無人機除外。 (曾雪菲 雷翠雲)
 
 
 ---
@@ -23,6 +57,18 @@
 (澳門電台消息) 有三盞燈小販區的檔主在《澳門講場》反映，每晚都有人於攤檔附近便溺，搞到臭氣熏天，造成衛生問題，希望政府關注。特派員去現場睇過......
 
 請點擊連結收看：
+
+
+---
+### 澳門駐京辦代主任韓靜真除
+
+*2026-12-30 08:48｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9f710b50c4e320cb28846be8a52a3142.jpg&q=75"></div>
+
+(澳門電台消息) 行政長官批示，以定期委任方式委任韓靜為澳門特別行政區駐北京辦事處主任，任期自明年(2027年) 1月 1日起，為期 1年。
+
+韓靜 2001年進入公職，先後擔任行政長官辦公室高級技術員、政策研究和區域發展局區域發展廳廳長，至今年 1月起任駐京辦代主任。 (何嘉敏 雷翠雲)
 
 
 ---
@@ -68,7 +114,7 @@
 
 *2026-12-30 07:29｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d5fee5fd1a950834bea72b9cc81b7e7d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd5fee5fd1a950834bea72b9cc81b7e7d.jpg&q=75"></div>
 
 (澳門電台消息) 俄羅斯與烏克蘭將展開新一輪戰俘交換，當地今日 (30日) 起一連 2天各自移交 700人，規模是戰事以來最大。
 
@@ -82,51 +128,15 @@
 
 *2026-12-30 07:14｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1b77c8467df9e6fc3ad9254c88070da1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1b77c8467df9e6fc3ad9254c88070da1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9445198bfb183c6e363047736522a71c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9445198bfb183c6e363047736522a71c.jpg&q=75"></div>
 
 (澳門電台消息) 聯合國安理會應中俄要求，就美國襲擊古巴召開緊急會議，聯合國秘書長古特雷斯及多國均譴責美方行為。
 
 古特雷斯週二 (29日) 在會上敦促各方保持克制，避免進一步軍事行動，利用外交渠道以對話和平解決分歧。美國代表為行動辯護，稱古巴在美國近岸發展進攻性軍事能力構成威脅，行動目的是摧毀相關核心軍事設施，保護美國安全；古巴代表批評施襲理由不實，呼籲安理會制止美方進一步侵略。
 
 中國常駐聯合國代表傅聰敦促美方立即停止軍事行動，防止局勢升級，並開展對話，同時解除對古巴的經濟、商業和金融封鎖；俄羅斯亦強烈譴責美方企圖以武力推動古巴政權更迭；英國表示，支持軍事行動的證據不足，主張透過外交解決問題。 (曾雪菲 何嘉敏)
-
-
----
-### 關閘水客點檢百件舊電子產品1人受查
-
-*2026-12-30 06:52｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6bdd3bb18f0394879739a7182860d080.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F826c488a91d663855f77d98375b411f5.jpg&q=75"></div>
-
-(澳門電台消息) 關閘有地鋪被發現是水客散貨點，海關查獲 118件舊電子產品，市值約 3萬元，32歲本澳女負責人涉嫌違法被查。
-
-海關昨日 (29日) 採取行動，現場負責人涉嫌組織水客透過“螞蟻搬家”方式將貨物偷運到內地，她未能出示貨物進口申報或來源證明文件，被海關根據對外貿易法起訴。 (何嘉敏 曾雪菲)
-
-
----
-### 梁文昌視察除夕安保與口岸部署
-
-*2026-12-30 06:02｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3f69e47a1349ba831d584c0a51974d31.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb275d8a6f7175757bfe59b60927b18ce.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc23f749b41b619768fefd536ca046f5f.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb2e0b3751c8e390950076c99ce788f29.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1e9f9fb401b3121d577a81e8e956640a.jpg&q=75"></div>
-
-(澳門電台消息) 警察總局局長梁文昌率領治安警察局局長伍素萍等，視察西灣湖廣場、官也街、金光大道等除夕倒數活動場地，以及橫琴口岸澳門口岸區，了解安保、交通、人潮疏導和通關分流安排。
-
-梁文昌要求各單位加強人流監測、跨部門協調和應急預案，保障參與者人身和財物安全。他並與珠海出入境邊防檢查總站長陳繼紅等交流，商討節日期間安全管控、通關協作和突發情況應對，確保通關安全暢順。
-
-警方表示，除夕夜將密切監察各區人流和交通，實施動態管控，適時調整警力部署，呼籲市民和旅客提前規劃行程，優先乘搭公共交通工具，遵從現場警員指示。 (曾雪菲 何嘉敏)
 
 
 ---
@@ -650,6 +660,20 @@
 
 
 ---
+### 首輪賭牌檢討: 3年非博投資逾260億元
+
+*2026-12-29 18:32｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa6b122f9211ea1f65dafc2a89e4ca044.jpg&q=75"></div>
+
+(澳門電台消息) 特區政府完成“新博彩法”實施後首輪 3年期幸運博彩經營批給合同的檢討工作，6間幸運博彩承批公司在 2023至 2025年累計投入非博彩項目逾 260.4億元，涵蓋 11個領域，有效拉動旅客及居民非博彩消費總額達 212億元，當局稱，反映承批公司的非博投資在吸引多元客源、推動經濟適度多元發展已初見成效。
+
+根據新博彩法規定，承批公司“須每三年接受博彩監察協調局對批給合同總體履行情況的檢討”。博監局公布的檢討總結摘要顯示，為鼓勵開拓國際市場，政府 3年期間依法批准合共減免撥款 5.75億元，數據亦反映國際旅客產生的博彩毛收入持續上升。
+
+當局稱，整體而言 6間承批公司依法合規經營，資產淨值符合法定要求及按時繳稅，並已基本履行批給合同條款及社會責任承諾，同時已就個別範疇的執行進度提出跟進要求。當局又稱，博彩中介准照及合作人數量亦維持平穩，博彩市場規模維持適度，行業穩健發展，整體治安情況穩定良好。 (李芬艷 雷翠雲)
+
+
+---
 ### 新一期本地居民失業率維持2.4%
 
 *2026-12-29 18:21｜澳廣視 TDM（澳門廣播電視）*
@@ -725,63 +749,3 @@
 文綺華稱，今年截至上月(11月)，旅客總量較去年同期增長約 8%，預計本月(12月)大致維持相近水平；而海外旅客按年略有增加，但尚未恢復至 2019年前的水平。她指出，全球局勢、戰事及經濟狀況都可能影響國際旅遊，但目前也出現一些有利發展，包括本月(12月)南方航空開通澳門至廣州航線，有望讓旅客經由廣州轉往更廣泛的目的地，包括澳洲、東南亞及歐洲等地，並逐步養成直接飛抵澳門的新習慣，減少以往經香港轉赴澳門的情況。
 
 文綺華又提到，國產 C919客機本月首次飛抵澳門，當局正與東方航空商討，探討如何利用上海這個大型樞紐，吸引更多海外旅客抵澳。她指出，明年將嘗試與巴黎中國文化中心合作，參與當地春節活動，希望未來拓展更多合作機會，吸引海外客源來澳。(黃偉昌 黃翠婷）
-
-
----
-### 一戶通增“就診易”新功能 市民認同清晰省時
-
-*2026-12-29 17:44｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa7edf191f4f38b35834ae077bce24b69.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5049f34a44cb1e8c26a23a30f005090b.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F98a42de0fa3d179f3cfc0bb2f7016620.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcd1858fb0e464def150ae71539ea5e44.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6facef1049de109911f97d134da0e4bf.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcc2f0d0f7cc828cbb3db31999794fc0c.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fffee9bff3fa9e1f3b2b48b4e827a10ae.jpg&q=75"></div>
-
-(澳門電台消息) 衛生局在“一戶通”的“我的健康”平台推出全新“就診易”功能，整合全澳主要醫療服務資訊。市民可透過“就診易”一站式掌握個人醫療服務預約、實時急診及門診輪候狀況，以及附近私營醫療機構資訊。
-
-市民蔡先生稱，新功能可減省時間成本，以往急診求醫前需自行上網搜尋，曾試過到場才發現大排長龍，現在只需開啟“就診易”便能一目了然，可以選擇人流較少的醫院就診；市民何小姐就認為“就診易”內設有門診和檢查預約提示，能夠起到提醒作用，有助減少預約後忘記看診的情況。
-
-山頂醫院急診部主任曾潭飛稱，截至下午“就診易”已錄得約 1,800人次瀏覽，新功能採用更直觀的可視化圖表和紅燈等標示，讓輕症病人有更多合適選擇，有助減輕急症室壓力，未來“就診易”並計劃引入智慧醫療元素，透過預問診系統輸入自身症狀，讓醫護人員提前收集病情資料，進一步提升就診體驗。
-
-醫療機構醫生陳國強則指出，輕微腸胃炎、傷風感冒等通常會被分流到較輕症的級別，輪候時間較長，亦容易延誤真正需要緊急處理的病人，新功能可讓市民即時查看附近正應診的診所，有效分流病人。 (蔡宛凌 雷翠雲)
-
-
----
-### 家居防火設備料安裝試行3個月 待穩定再擴試點
-
-*2026-12-29 17:35｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F378917bdafe649618b01419361e5acfa.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe9f88efeab70ac2397e4dbadd3c0992e.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc1f9fb102686ef8136de52d4c3aafb75.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0f990a494160992201a80da5fb54b620.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe61c7b237ed5ec7431a390373e3275e3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8392ad54716d5f0a95a5f1416c3bee00.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F894abba06a34946754e4c363afb6d623.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8a68201d1c6f90c6efc9ab26f9e5082e.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7b273e8463aa09d7559b854bd9c85a05.jpg&q=75"></div>
-
-(澳門電台消息) 平安通呼援服務中心分階段為 5戶居於“三無大廈”，或唐樓的長者住戶裝設煙霧探測器，今日(29日)聯同消防局到筷子基宏昌大廈，為 2戶雙老家庭的長者住戶安裝探測器，並向住戶講解裝置原理、防火安全，以及派發小型滅火器、防煙頭套等。
-
-居於大廈幾十年的 98歲黃伯伯表示，家中裝設煙霧探測器後感到更安心，認為裝置能起到保護作用；陳生和陳太稱，裝設煙霧探測器令他們安心，已基本明白裝置操作原理，並掌握如何使用小型滅火器和防煙頭套。
-
-中心經理潘嘉倫稱，初步會先為符合條件的 5戶唐樓長者住戶安裝煙霧探測器，計劃試行 3個月，倘發生火警或有濃煙，探測器會發出聲響，長者可按需要聯絡平安通求助或逃生。他又提到，目前使用平安通服務的唐樓長者住戶約 1,500人，待設備測試穩定後，將小批量逐步擴點，或優先考慮唐樓密集的下環區。
-
-消防局副一等消防區長黃俊龍提醒，油煙、水氣和粉塵等均有機會誤觸煙霧探測器，倘探測器發出聲響，應首先冷靜分辨是否誤鳴，一旦發生火警，應帶備“逃生三寶”撤離，並致電消防求助。他又稱，1至 11月共接獲 131宗發生在 5層高大廈的火警，主因電線短路引致，其次是煮食忘記熄爐，近日天氣寒冷乾燥，當局亦提醒使用如電熱氈等須小心防火。 (李惠珊 雷翠雲)

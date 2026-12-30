@@ -884,6 +884,100 @@ Bốc xếp hàng hóa xuất khẩu ở cảng Container Quốc tế Hải Phò
 
 
 ---
+### 从管理和保卫陆地边境到构建发展空间
+
+*2026-12-28 09:23*
+
+打印
+
+星期一, 28/12/2026, 16:23
+
+红云
+
+\[VOVWORLD\] - 建设和平、稳定的边界线是越南与邻国友好合作、共同发展关系的坚实基础。过去一年，这项工作得到积极开展，有助于创造和平、友好环境，有效服务国家发展事业。
+
+在一个各国日益相互依赖的世界中，越南的和平不能脱离地区和世界的和平。维护和平的边界线是实现保卫和发展国家目标的重要因素之一。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/28.12_tsct_am_anh1_0.jpg"></div>
+
+2026年陆地边境工作会议与会代表合影。
+
+构建和平环境
+
+越南与老挝、中国和柬埔寨3个国家接壤。2026年，陆地边境管理和保卫工作取得重要成果，为建设、保卫祖国事业作出贡献。这是有关部门、单位和22个边境地方同心协力取得的结果。
+
+过去一年，除了训练、培训合作外，越南还加强与邻国在边境地区进行的联合巡逻和管控，以预防、打击各类犯罪，如：跨境走私、非法移民、贩卖妇女儿童、走私毒品等。
+
+在国防关系中，越南多次重申推动务实、有效合作的愿望。越南不仅确保严密管理边境线、预防打击犯罪、维护国家国防安全，还一直关心建设、维持与邻国边境保卫力量的关系。年内，越南与邻国边境国防友好交流活动继续举办，为构建和平、友好边界线，服务经济社会发展，推动解决仍然存在的边境、领土问题作出贡献。
+
+提及越中国防交流，越南人民军总政治局宣训局副局长杜维征大校表示：“交流活动具有特别重要的意义，为加强政治互信，建设越中两国军队和人民之间特殊友好、团结感情做出直接贡献。此外，还有助于推动两国边防力量、地方政府和边境地区民众之间的务实合作，为构建真正和平、友好、稳定、合作与发展的越中边界作出贡献。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/28.12_tsct_am_anh2_0.jpg"></div>
+
+潘文江大将在会议上发表讲话。
+
+国家战略性的发展与连接空间
+
+在12月26日上午河内举行的2026年陆地边境工作会议上发表 讲话时，越南政府副总理、国防部长潘文江大将表示，必须将边境地区视为国家战略性的发展与连接空间。
+
+过去一年，维持和平、稳定的边界线为边境地区合作、发展做出贡献，同时推动经过边境口岸的贸易交流活动强劲发展。边境口岸、通关通道、专用货物运输道路的开放、升级、认证工作取得许多成果；口岸地区基础设施、交通项目建设得到加强。
+
+高平省委书记、省人民议会主席潘升安表示，边界不仅是国家之间的界线，更是合作、贸易和发展空间：“推动数字化转型，建设智慧口岸，实现溯源和数据共享，按规定和两国协议加强与中方职能机构在通关、检疫、商品标准化等方面的配合。同时研究，就适当机制向中央提出建议，以鼓励发展能创造附加值、创造就业机会的领域。特别是，朝着可持续、互利方向扩大跨境贸易、旅游、服务合作。”
+
+工贸部国内市场管理与开发局副局长裴阮英俊表示，推动越南与柬埔寨的双边贸易朝着平衡方向发展，符合各自国家法律规定：“对与柬埔寨的口岸而言，优先事项是改善协调和信息沟通能力，提高仓库、冷库、集货、运输和交接服务质量，同时鼓励数字应用，以实现流程透明化。”
+
+建设和平、稳定的陆地边境地区是整个政治体系的重要、经常性任务。2026年的成果是继续维持边境地区稳定的重要基础，为实现国家发展目标作出贡献。
+
+
+---
+### 回顾越共四大：历史价值与当代意义
+
+*2026-12-24 08:07*
+
+时事评论 回顾越共四大：历史价值与当代意义
+
+Thứ năm, 24/12/2026, 15:07
+
+\[VOVWORLD\] - 2026年12月是越共四大（1976年12月—2026年12月）召开50周年。这是国家统一后党的第一次全国代表大会，为全国迈向社会主义奠定了政治和组织基础。50年后的今天，越共四大的经验教训对国家在新时代的发展仍具有重要意义。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/24.12_tsct_am_anh_1_0.jpg"></div>
+
+1976年12月14日至20日，越南共产党第四次全国代表大会在河内召开
+
+1976年12月，在经过30年的独立斗争，国家实现统一后，越共四大在河内召开。代表全国155万党员的1008名代表出席大会，共同探讨国家发展方向。
+
+从国家统一到统一发展道路
+
+越南共产党第四次全国代表大会确定的越南总体发展方向是全国迈向社会主义。越南劳动党更名为越南共产党，恢复了1930年成立时的名称。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/24.12_tsct_am_anh_2_0.jpg"></div>
+
+1976年5月24日，全国人民热情参与了国会选举
+
+此前，1976年4月25日，全国人民参加选举投票，选出了统一的国会。新国会宣布国家名称为越南社会主义共和国。领土统一之后，国家和发展方向也随之实现了统一。对于一个分裂了二十多年的国家来说，这是一个具有特殊意义的基础。
+
+越共四大也认识到一个基本现实：越南是从小生产经济体发展起来的，并且遭受了战争的严重摧残。因此，大会提出了发展生产力、实现工业化、建设国家物质技术基础设施的要求。值得注意的是，科学技术革命被确定为关键。文化和人民也被纳入到整体发展进程中。党领导、人民当家做主和国家管理之间的关系也被作为一项重要议题提出。
+
+胡志明国家政治学院科学管理系前主任麦光胜教授指出：“越共四大的政策和决定对越南社会主义建设道路具有重大意义：坚定不移地坚持选择的道路——民族独立和社会主义。越共四大确立了建设高度发达的经济和文化、以及精神健康的社会的指导方针。这是一个走社会主义道路的国家。”
+
+越共四大还强调了民族独立与社会主义的联系，以及主权、平等和互利共赢的国际关系原则。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/24.12_tsct_am_anh_3_0.jpg"></div>
+
+2026年1月，越南共产党第十四次全国代表大会在河内国家会议中心开幕式全景
+
+时代意义
+
+于2026年1月召开的越共十四大提出实现两大目标。到2030年，即越南共产党建党百年之际，越南将建成拥有现代化工业、收入中等偏上的发展中国家。到2045年，即越南建国百年之际，越南将建成高收入发达国家，努力建设和平、独立、民主、繁荣、文明、幸福和稳步迈向社会主义的国家。走这条道路，越共四大的经验教训提供了许多宝贵的借鉴。
+
+胡志明国家政治学院常务副院长黎海平副教授，博士强调：“在国家四十年的革新历程中，党一直在不断探索、调整和发展越共四大开辟的道路。以科学精神和尊重历史的态度回顾越共四大，我们不仅能更准确地理解党的历程和决策，还能更深刻地理解党的自我革新能力——正是这种能力使党在过去近百年中一直保持领导地位。”
+
+胡志明国家政治学院前院长谢玉晋教授说：“就新发展时代而言，越共十四大设定了2026-2030年阶段国内生产总值（GDP）年均增长10%以上、2030年人均GDP达到8500美元的目标。与1976年不同，今天的目标是在40年革新的基础上制定的。越共四大的经验仍提醒我们：目标越高，就越需要明确回答增长的来源、生产力提升的依据、制度、基础设施和人力资源改革以及如何监测结果以便在设定条件发生变化时及时调整。”
+
+越共四大确定了越南的总体发展方向——全国迈向社会主义。在新时代，坚定目标、尊重现实、勇于创新是发扬光大历史价值的切实做法，也鼓舞越南人民无论身处何地，都为之共同奋斗。（完）
+
+
+---
 ### 越南——外国投资的理想目的地
 
 *2026-12-23 11:55*
@@ -1000,6 +1094,164 @@ VOV、舒宇、同全
 
 
 ---
+### 1946年历史性冬季：通过实物看越南胆略
+
+*2026-12-19 02:03*
+
+打印
+
+星期六, 19/12/2026, 09:03
+
+VOV5、丽芝、明玉
+
+\[VOVWORLD\] - “1946年历史性冬季——全国抗战：记忆与感恩”资料展陈列的150多件资料、图片和实物，反映了抗击法国殖民主义者的抗战初始岁月。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/mua_dong_1.jpg"></div>
+
+资料展旨在弘扬历代先辈的贡献并传播感恩和珍视和平的信息，正在位于河内市的越南国家历史博物馆举行。这是纪念全国抗战日80周年（1946年12月19日—2026年12月19日）的活动之一。摄影：丽芝。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/mua_dong_2.jpg"></div>
+
+通过直观陈列系统，观众有机会了解1945年八月革命后的越南国内形势，以及越南年轻的革命政权捍卫独立的努力。图片来源：新河内报。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/mua_dong_3.jpg"></div>
+
+资料展介绍关于首都军民抗法战争初期的珍贵实物、图片。图为：一群学生专注聆听讲解。摄影：明玉。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/mua_dong_4.jpg"></div>
+
+围绕“和平渴望”、“信念与力量”、“记忆与感恩”三个主题，资料展再现了从为维护和平的外交斗争到全民奋起抗战的历程。摄影：丽芝。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/mua_dong_5.jpg"></div>
+
+最引人注目的实物之一是胡志明主席《全国抗战号召书》手稿。这份号召全民奋起捍卫祖国独立、自由的檄文已被列入越南国宝名录，与1946年12月19日的历史时刻紧密相关。摄影：丽芝。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/mua_dong_6.jpg"></div>
+
+摄影：丽芝。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/mua_dong_7.jpg"></div>
+
+在全国抗法战争爆发之时坚守河内市中心60昼夜的首都团战士的用品。摄影：丽芝。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/mua_dong_8.jpg"></div>
+
+那60个昼夜，河内军民坚守每一条街道、每一座房屋，牢牢守卫首都，同时为抗战首脑机关撤离到越北革命根据地创造条件。摄影：丽芝。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/mua_dong_9.jpg"></div>
+
+1946年12月全国抗战初期首都团战士使用的手枪。摄影：丽芝。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/mua_dong_10.jpg"></div>
+
+首都团指挥部战士阮英勇的军帽。摄影：丽芝。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/mua_dong_11.jpg"></div>
+
+河内自卫队1946年12月在攻打法国将军Pháp Louis-Constant Morlière 办公室时缴获的打字机。摄影：丽芝。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/mua_dong_12.jpg"></div>
+
+观众阅读胡志明主席1947年丁亥春节贺诗、致受伤战士的信，以及《归来之日》歌集。摄影：丽芝。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/mua_dong_13.jpg"></div>
+
+全国抗战初期（1946—1947年），革命报刊成为重要的斗争阵地。摄影：丽芝。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/mua_dong_14.jpg"></div>
+
+“在被围困中过年——1947年丁亥春节”体验空间。这里举行折纸桃花、给战士写信、包粽子和穿首都团服装等体验活动，帮助公众通过这些亲切的活动“接触”历史。图片来源：越南国家历史博物馆。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/mua_dong_15.jpg"></div>
+
+公众参观展览。摄影：明玉。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/mua_dong_16.jpg"></div>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/mua_dong_17.jpg"></div>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/mua_dong_18.jpg"></div>
+
+在感恩墙、留言簿上，国内外公众向为国家独立、自由奉献青春和生命的人表达感恩。摄影：丽芝。
+
+
+---
+### 2026年越南国际防务展开幕
+
+*2026-12-10 13:50*
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/vov5-tet.svg"></div>
+
+Thứ năm, 10/12/2026, 20:50
+
+叶草、志方
+
+\[VOVWORLD\] - 2026年越南国际防务展于12月10日至14日在河内嘉林机场举行，主题为“和平·友好·合作共促发展”。
+
+今年，越南国际防务展规模大于前两届，吸引44个国家的约80个国际代表团前来参观。
+
+这不仅是展示现代国防工业成就和产品的平台，更为越南与各国、国际伙伴交流、对接和推动合作提供机会。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh1.jpg"></div>
+
+12月10日上午在防务展开幕式上，越共中央总书记、国家主席苏林和政府副总理、国防部长潘文江大将检阅仪仗队。图片来源：VOV，摄影：叶草。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh2.jpg"></div>
+
+开幕式上，各位代表和各种力量出席升旗仪式。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh3.jpg"></div>
+
+越共中央总书记、国家主席苏林、各国代表和41个受邀代表团代表出席防务展。图片来源：VOV，摄影：叶草。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh4.jpg"></div>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh5.jpg"></div>
+
+防空空军部队直升机编队悬挂国旗飞越河内天空。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh6.jpg"></div>
+
+悬挂国旗的无人机（UAV）在2026年越南国际防务展上进行飞行表演。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh7.jpg"></div>
+
+越南人民军各种力量，其中包括维和力量官兵。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh8.jpg"></div>
+
+特种部队武术表演。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh9.jpg"></div>
+
+开幕式的亮点是“越南高飞”艺术演出及其中扶董天王乘铁马升天的形象。节目主要表现扶董天王传说和越南民族建国卫国历史。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh10.jpg"></div>
+
+5V27-VT防空导弹，这是S-125 Pechora防空系统导弹的现代升级版。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh11.jpg"></div>
+
+多种现代化军事装备、器材在展览上展示。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh12.jpg"></div>
+
+展览介绍越南48种新器材，并首次为参观者设置国防、军事游戏体验区。摄影：志方。
+
+<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-12/bq_10.12_psa_qp_anh13.jpg?w=800&ssl=1&quality=75"></div>
+
+总面积约12万3800平方米，是三届中最大的一届，2026年越南国际防务展是介绍越南和世界国防工业成就的平台……
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh14.jpg"></div>
+
+……也是国际伙伴与越南会面、交流之地。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh15.1.png"></div>
+
+参展各国国旗在风中飘扬。摄影：志方。
+
+
+---
 ### 中国女副教授和她的越南河粉店
 
 *2026-12-09 02:22*
@@ -1011,6 +1263,58 @@ VOV、舒宇、同全
 碧顺
 
 \[VOVWORLD\] - 如果有机会在云南省昆明市中心著名的旅游景点翠湖附近漫步，你可能会不经意间看到路边一家小小的越南河粉店。店面设计独具特色，每到晚高峰总是客流爆满。这家越南牛肉河粉店的主人，不是越南人，而是一位曾在新加坡获得博士学位的中国副教授韦庚男。在接受越南之声驻中国记者碧顺采访时，她表示开这家店完全是出于对越南这道国民级美食的热爱和向往。
+
+
+---
+### VOV5荣获第十二届全国对外新闻奖广播类别一等奖
+
+*2026-12-04 02:17*
+
+打印
+
+星期五, 04/12/2026, 09:17
+
+VOV5、黎辉
+
+\[VOVWORLD\] - 第十二届全国对外新闻奖颁奖典礼12月2日晚在河内举行。越南之声广播电台对外部（VOV5）记者组荣获广播类别一等奖。
+
+今年全国对外新闻奖由中央对外工作与融入国际事务指导委员会、中央宣教部主办，有关机构协办。出席颁奖典礼的有政治局委员、中央书记处书记、中央宣教部部长郑文决，政治局委员、中央书记处书记、越南人民军总政治局局长阮仲义大将。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq-thong_tin_doi_ngoai_1.png"></div>
+
+阮仲义明确指出，经过12次举办，全国对外新闻奖已实现跨越式成长，成为具有威望的国家品牌。作品主题紧贴越共十四大决议落实，生动反映国家成就、格局和国际地位。作品质量明显提升，许多作品精心制作，思想有深度，说服力强。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/thong_tin_doi_ngoai_2.png"></div>
+
+代表们出席第十二届全国对外新闻奖颁奖典礼。
+
+2026年第十二届全国对外新闻奖继续受到广泛关注和响应，共有2355件作品、产品、倡议参加8个类别的角逐，包括：越南语报纸杂志；外语报纸杂志；电视；广播；图书；图片；数字、多媒体作品；具有对外信息价值的倡议和产品。参赛者成分日益丰富多样，有中央和地方新闻媒体机构、各部门、武装力量、文艺工作者、研究者、教师、学生、大学生、企业、越南驻外代表机构、海外越南人和广大国际友人等。
+
+在民族发展新纪元，对外新闻是一个阵地，是国家软实力的重要组成部分，为从早、从远保卫祖国和营造有利于国家发展的和平友好环境作出贡献。
+
+阮仲义认为，2026年，在世界快速、复杂变动的背景下，对外新闻工作已有效协助高层对外和经济外交，有力传播一个稳定、充满活力、创新创意、负责任、真诚、富有特色的越南形象，为连接海外越南人和及时反驳错误信息、保持信息战线主动作出贡献。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/thong_tin_doi_ngoai_3.png"></div>
+
+在颁奖典礼上，组委会表彰并向8个类别87个作者、作者小组的优秀作品、倡议颁发一、二、三等奖和鼓励奖。越南之声广播电台获得1项一等奖、1项三等奖、2项鼓励奖。其中，对外部（VOV5）记者武日琼和阮春兴的作品《战争无法摧毁的东西：从仇恨到愈合》荣获广播类别一等奖。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/thong_tin_doi_ngoai_4.png"></div>
+
+各位作者、作者组领取二等奖。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/thong_tin_doi_ngoai_5.png"></div>
+
+中央宣教部副部长潘春水与中央委员会委员、《人民报》总编辑、中央宣教部副部长、越南记者协会主席黎国明记者向各位作者颁奖。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq-thong_tin_doi_ngoai_6.jpg"></div>
+
+越共中央委员会委员、中央宣教部副部长、越南之声广播电台台长杜进士，外交部副部长黎氏秋姮，越南之声广播电台副台长吴明贤，对外部（VOV5）主任傅锦华与对外部获奖作者合影。
+
+<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-12/bq-thong_tin_doi_ngoai_7.png?w=800&ssl=1&quality=1"></div>
+
+对外部领导和广播类别一等奖及倡议类别鼓励奖获奖作者合影。
+
+奖项不仅是对从事对外新闻工作的集体、个人努力和贡献的认可，也是对国内外人士继续发扬创新、责任精神，共同传播稳定、充满活力、负责任、真诚、可靠、友好和富有文化特色的越南形象的鼓励。
 
 
 ---
@@ -1078,6 +1382,78 @@ VOV5、丽芝
 
 
 ---
+### 与鼓行画对话：让遗产更贴近年轻人
+
+*2026-11-21 10:00*
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/vov5-tet.svg"></div>
+
+图集和视频 与鼓行画对话：让遗产更贴近年轻人
+
+星期六, 21/11/2026, 17:00
+
+VOV5、何芳
+
+\[VOVWORLD\] - “与鼓行画对话”展览于11月14日至28日在南香亭（河内市鼓行街75号）举行，为民间艺术与当代创意相遇开创一个空间。通过多种材质、形式的新表现，昔日升龙的传统画派以更亲切、更生动的方式，走近公众尤其是年轻一代。
+
+<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-11/bq-dinh_nam_huong_1.jpg?w=800&ssl=1&quality=65"></div>
+
+在河内古街空间，南香亭成为传统艺术与当代创意的握手之地。“与鼓行画对话”展览是由艺术家阮世山开发的“街亭故事”项目的一项活动。该项目是2026年河内创意设计节“街道行业故事”系列活动的亮点。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_2.jpg"></div>
+
+展览空间设在南香亭院内，距还剑湖及黎太祖皇帝雕像不远。这处遗产的背景在悠久文化价值与当代艺术创作之间创造了特殊的连接。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_3.jpg"></div>
+
+鼓行画——昔日升龙独特民间画派——通过历史、形象和艺术特色向公众介绍。从熟悉的线条、色彩，公众有机会更多了解“河内人”文化记忆的一部分。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_4.jpg"></div>
+
+青年画家春蓝以喷绘、CNC切割、木上裱纸等材料创作的《五虎图》，灵感来自鼓行画派的同名原作。这是作者在民间画与影像浮雕上的尝试，结合纸上铅笔画和现代广告业常用的喷绘材料。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_5.jpg"></div>
+
+游客对已故画家武民新1984年在报纸材料上创作的6幅虎画颇感兴趣。通过“虎翁”形象，武民新40多年前对鼓行画的造型价值有自己的解读。如今，这些作品与同样挖掘鼓行画派材料、色彩和形象的新作并置。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_6.jpg"></div>
+
+多种不同材料的作品带来对传统艺术的另一种切入方式。柔软材料和当代造型语言有助于扩展民间文化中早已熟悉形象的表现力。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_7.jpg"></div>
+
+作品的共同点是挖掘民间元素，但每位艺术家都有自己的解读，表明遗产总能唤起新灵感。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_8.jpg"></div>
+
+不仅仅是熟悉的材料，艺术家阮世山、范水仙、怀江、裴草眉、邓美玲和裴金贤还将鼓行画的“精神”带入漆画、摄影、丝绸、浮雕和木刻等新材料。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_9.jpg"></div>
+
+每件作品都是与遗产对话的一种方式：有的保留特色线条，也有的改变表现形式、材料和构图。由此，鼓行画不仅作为过去的文化价值，让人回望，还成为当代创作的灵感来源。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_10.jpg"></div>
+
+展览另一个值得注意之处是通过亲身体验让公众更接近传统艺术。参与者不仅观看作品，还可以了解材料、技术和创作民间画的过程。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_11.jpeg"></div>
+
+从古老形象到现代表现方式，“与鼓行画对话”启发了一种新的遗产守护方式：不仅通过保存原件，更通过创新和延续。当年轻人有机会观看、理解并亲身实践时，民间画不再是“过去的故事”，还成为当今文化生活灵感的一部分。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-Dinh%20Nam%20Huong%2012.jpg"></div>
+
+来自河内市西湖坊的青年阮庆芳表示：“以前，我主要通过书报了解鼓行画。来到展览，虎、鲤鱼、孔雀等熟悉形象在不同材料上呈现，让我惊讶。这让我想更深入了解这一民间画派。我喜欢画家们将传统元素与当代创意结合的方式。作品仍保留鼓行画特色，但有新颖的表现方式。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-Dinh%20Nam%20Huong%2013.jpg"></div>
+
+南香亭每个小角落都有自己的故事，保存昔日京城文化印记和记忆。随着时间的推移，南香亭成为有生命力的空间，帮助传统价值继续得到后代守护和延续。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-Dinh%20Nam%20Huong%2014.jpg"></div>
+
+时间在流逝，人群在流动，街坊在流变，但南香亭仍静静地守护在河内中心的一角，保存升龙这片土地的传统文化和独特之美。
+
+
+---
 ### 到谅山感受侬潘斯岭族传统服饰精华
 
 *2026-11-18 05:14*
@@ -1112,7 +1488,7 @@ VOV5、丽芝
 
 1070年，李圣宗皇帝下旨建造文庙。六年后的1076年，李仁宗皇帝时期，国子监建成，成为首个正规教育中心，在越南历史中具有特殊地位。图片来源：文庙—国子监遗迹区。
 
-<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-11/van_mieu_3.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=65"></div>
 
 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。
 
@@ -1214,7 +1590,7 @@ VTCNEWS
 
 今年文化周的亮点是伊亚·格里村的公房落成典礼。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_13_0.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75"></div>
 
 伊亚·格里村村长英·皮诶（Anh Pyưi）表示，为了举办一个圆满的诸登亚火山肿柄菊文化周，地方干部挨家挨户走访慰问，动员居民不要采花，以保持景观供游客观赏。
 
@@ -1433,199 +1809,3 @@ Thứ năm, 05/11/2026, 15:01
 除在实践中保障宗教信仰自由外，越南还不断完善法律体系，以适应新形势下的发展要求。2026年4月23日，越南第十六届国会通过了《信仰宗教法》修正案，共9章61条，自2027年1月1日起生效。该法简化行政审批手续，为个人和组织开展信仰宗教活动创造条件，同时对个人和组织在网络空间开展信仰宗教活动作出了具体规定。
 
 完善法律框架，不仅为组织和个人的信仰宗教活动创造更便利的条件，也有助于提高国家管理效果，保障人民的合法权益。其中，宗教平等、尊重差异、保障信仰自由、弘扬宗教人文价值的原则，是巩固全民族大团结阵线，为实现建设和平、繁荣、文明、幸福国家的目标作出贡献的基础。
-
-
----
-### 将海外侨胞资源引入国家发展的正确轨道
-
-*2026-09-10 07:57*
-
-打印
-
-Thứ năm, 10/09/2026, 14:57
-
-\[VOVWORLD\] - 在过去二十多年里，人数超过650万的海外越南人群体已成为国家的重要资源。除资金资源外，海外侨胞在知识、经验和国际人脉方面的资源，也正通过适当的体制和机制，准确投入到新纪元国家发展洪流中。
-
-<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-09/10.09_tsct_am_01_0.jpg?w=800&ssl=1&quality=75"></div>
-
-在新阶段，问题不在于如何让海外侨胞作出更多贡献，而在于如何让有能力、有意愿贡献的人找到正确的地方、正确的需求，以及足够便利的机制，将其能力转化为国家的价值。中央第23号决议正是一个重要基础，为海外侨胞直接、实质和有效参与国家发展进程提供了机制和便利条件。
-
-海外侨胞的积极反响
-
-中央关于海外越南人工作的第36号决议颁布二十多年后，近期出台的第23号决议也正引发世界各地越南人社区的关注和积极响应。旅俄越南人协会副主席兼秘书长陈富顺表示："第23号决议有重要变化。第一，其核心是确定海外侨胞的地位和资源。以前是重要资源，现在是重要的战略资源。以前我们只将海外侨胞定义为民族大团结不可分割的一部分，如今第23号决议确定海外侨胞是助力国家发展的非常重要的资源之一。"
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-09/10.09_tsct_am_02_0.jpg"></div>
-
-旅俄越南人协会副主席兼秘书长陈富顺
-
-从对地位认识的变化出发，第23号决议也提出了更大力发挥海外越南人资源作用的要求，不仅是资金，还包括智慧、专业、管理经验和国际人脉。从这一实际出发，广大海外侨胞正以新的心态准备为国家作出贡献。
-
-关注苏林总书记、国家主席对法国进行国事访问的越法全球对接协会（GCVF）主席陈辉煌期望："最重要的是如何将宏观战略层面的承诺转化为具体的合作计划，为两国人民和企业带来切实利益。总体而言，法国拥有许多与越南当前发展需求相契合的优势，特别是在科技、创新、高素质人才培养、绿色转型、能源和金融等领域。"
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-09/10.09_tsct_am_03_0.jpeg"></div>
-
-越法全球对接协会主席陈辉煌
-
-与此同时，法国Bullion医院功能康复科主任武全忠医生表示："我们有大量在法国生活和工作的越南科技人才。推动越法关系将有助于更好地开发这一知识资源，比如加强各院所、大学之间的培训合作，以及推动由海外侨胞专家发挥核心作用的科技项目。"
-
-越南与世界间的桥梁
-
-发挥每一位海外越南人作为越南与世界桥梁的作用，是新形势下一个合适的方向。在近期的出访中，党和国家领导人一直特别关注，并举行与海外越南人社区的会面和接触，强调，海外侨胞不仅是越南民族共同体不可分割的一部分，更是国家发展进程中的重要资源，特别是在知识、技术、治理经验和国际人脉方面。
-
-这一信息得到了日益积极的响应，正如旅居荷兰的吴氏碧玉女士和澳大利亚4Ways集团总经理李黄维所分享：
-
-"每一位海外侨胞背后都有一个知识生态系统和资源，可以与越南对接，为国家的教育、科技和经济发展作出贡献。越南日益开放，海外侨胞希望合作并与越南共同发展。"
-
-"法律和支持企业的机制日益明确，为海外侨胞回国投资创造了有利条件。我愿继续联系更多海外伙伴和企业，共同回到家乡开展长期合作与发展。"
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-09/10.09_tsct_am_04_0.png"></div>
-
-旅居荷兰的吴氏碧玉女士和澳大利亚4Ways集团总经理李黄维
-
-越来越多的海外越南专家、科学家和企业家回国，带来知识、技术、经验和国际人脉，直接为国家发展作出贡献。特别是，年轻一代海外越南人正成为连接越南与全球知识、技术、市场和机遇的"节点"，为家乡增添更多资源。
-
-
----
-### 广平乡陪伴人民可持续减贫
-
-*2026-12-28 09:29*
-
-打印
-
-星期一, 28/12/2026, 16:29
-
-妙卿
-
-\[VOVWORLD\] - 宣光省广平乡把实施可持续减贫国家目标计划作为经济社会发展的重点任务，同步部署了多项支持当地减贫的新政策新举措。广平乡贫困户和准贫困户比例大幅下降，全乡人民特别是少数民族地区和贫困地区人民生活得到改善。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq-28.12-3.1-kinh-te-anh-1.jpg"></div>
-
-黄战兵向广平乡领导代表介绍他的养鸡模式
-
-“喂完猪后就去切香蕉。前一天发酵煮熟的玉米与米酒糟拌好，用来喂鸡鸭。这么喂既能降低成本，又能提高肉质。”
-
-早上6点，广平乡安平村4组的黄战兵正在为他饲养的近千只鸡鸭和肉猪配饲料。他说：“我的农场每年饲养约2000只禽畜，每月新增100至300只。除了鸡，我还养鸭和猪。我的养鸡养猪模式始于2019年。当时，我家从乡政策银行贷款用于建造圈舍。银行借给我7亿越盾（约合2.7万美元），头两年免息。依靠这笔资金，我家摆脱了贫困。我希望扩大这种养殖模式，增加禽畜数量。最近，广平乡提供了3000多万越盾（约合1000多美元）的资金用于扩大养殖规模。”
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq-28.12-3.1-kinh-te-anh-2.jpg"></div>
-
-广平乡人民委员会代表象征性地向黄战兵表示支持其养鸡模式
-
-黄战兵家只是广平乡众多从政策银行广平分行获得贷款的家庭之一，这些贷款来自国家可持续减贫目标计划，用于发展经济。 2026年，越南社会政策银行广平分行向当地家庭和企业发放了总额近1400亿越盾（约合540万美元）的贷款。
-
-越南社会政策银行广平分行行长赵德江表示“对于贫困、准贫困和政策优抚家庭来说，这是发展当地经济的重要资金来源。社会政策银行不断简化居民贷款手续，持续革新贷款流程。如今，单个家庭无需抵押即可借款高达2亿越盾（约合8000美元）。政策支持资金的有效性在于，民众能获得资金，发展经济，全额偿还贷款后，摆脱了贫困。”
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq-28.12-3.1-kinh-te-anh-3.jpg"></div>
-
-广平乡与相关机构和职业教育机构合作，推动职业培训班的开设
-
-为帮助民众可持续脱贫，广平乡正与相关机构和职业教育机构合作，积极推动开设职业培训课程。今年起，广平乡主动委托广平职业教育和继续教育中心开设为期三个月的职业培训课程，内容包括：畜禽疾病防治、蘑菇种植、高产水稻种植、办公电脑技能以及农用和家用机械维修。今年，该中心培训了82名学员。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq-28.12-3.1-kinh-te-anh-4.jpg"></div>
-
-可持续减贫是广平乡社会经济发展的一项关键任务
-
-广平乡职业教育和继续教育中心职业培训队队长黄氏越老师表示：“国家可持续减贫目标规划为广平少数民族同胞提供了许多获取科学技术和就业支持的机会。经过培训，农民们能自主创业。此外，我乡还拥有资源，支持接受职业培训的村民发展生产。2027年，中心将继续审视职业培训情况，并深入村庄，了解村民的需求。从而根据当地需求和经济发展路线图制定培训课程。”
-
-2027年，广平乡将加强对党和国家在就业支持、教育、卫生、住房、清洁用水、环境卫生和社会援助等方面的政策和指导方针的宣传。特别是，将继续鼓励村民在经济发展和可持续减贫方面增强自力更生的能力。（完）
-
-来源: vov
-
-
----
-### 中国全国政协主席王沪宁即将访问越南
-
-*2026-12-18 07:07*
-
-打印
-
-星期五, 18/12/2026, 14:07
-
-\[VOVWORLD\] - 越南外交部12日18日发布公报称，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团从12月20日至22日对越南进行工作访问。
-
-此访是应越南共产党中央委员会邀请进行的。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/18.12_am_11_0.jpg"></div>
-
-今年4月国事访问中国期间，苏林总书记、国家主席会见了中国全国政协主席王沪宁。
-
-
----
-### 广宁省重塑工业空间，提升产业水平
-
-*2026-12-01 07:54*
-
-打印
-
-星期二, 01/12/2026, 14:54
-
-\[VOVWORLD\] - 广宁省近期启动了一系列总投资达数万亿越盾的工业园区和产业集群基础设施项目。值得注意的是，这些项目不仅投资额巨大，更着眼于构建一个全新的产业生态系统——绿色高科技产业，以此作为推动广宁省迈向新发展阶段的驱动力。
-
-<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-12/qn1.jpg?w=800&ssl=1&quality=75"></div>
-
-广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求
-
-2026年8月底，位于广安沿海经济区的白藤二期工业园区基础设施投资商业项目正式开工建设。该项目占地420多公顷，总投资达4.8万亿越盾（约合1.85亿美元）。
-
-白藤二期工业园区股份公司总经理阮氏花表示：“我们决心将白藤二期工业园打造成为广安沿海经济区的模范工业园，重点瞄准可持续发展，智能解决方案，为新广宁市注入新的活力。”
-
-同样位于广安沿海经济区的VB广安工业园基础设施建设及商业投资项目也已动工兴建，其53%的面积用于开发和仓储；超过21%的面积用于港口运营、港口服务和物流。这在目前的工业园中实属罕见，可停靠3万吨级船舶。这将形成从工厂到仓库、港口和市场的闭环运营链。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/qn2.jpg"></div>
-
-新形成的工业区可以在生产、物流、贸易和城市化生态系统中创造“联系”
-
-项目投资方VB控股股份公司首席执行官杜文平表示：“这是我们首次在广宁省投资。鉴于目前越南全国正迎来投资热潮，而广宁省热度尤其高，作为投资者，我们也希望充分利用这一契机，加快项目实施。我们的项目实施期为48个月。”
-
-近期启动和落成的一系列工业园区和产业集群基础设施项目，符合调整后的广宁市2021-2030年规划和2050年愿景的方向。该规划旨在推动产业结构向现代化转型，优先发展基础产业、新兴产业、绿色清洁加工制造和高科技产业；目标是到2030年，加工制造产业占地区生产总值（GRDP）的比重达到18%左右。
-
-在广宁市西南部，毗邻海防市，一个以汽车零部件、电动汽车和可再生能源设备为核心的产业生态系统正在形成。越兴配套产业集群已经启动，重点发展汽车零部件和精密机械，以支持已在越兴工业园运营的成功集团汽车工厂。
-
-在东北地区，银光棉纺厂和花茂纺织厂项目相继落成，进一步完善了泰鸿海河工业园的纺织服装产业生态系统。这些项目按照功能空间安排，在现有生产链中构建了更多环节，而非建设独立的工业园区。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/qn3.jpg"></div>
-
-加工制造行业的多个项目已获得批准、启动和落成
-
-升格为市后，广宁市进入了对经济空间组织和区域间联系要求更高的发展阶段。当地的解决方案是从基于行政边界的发展模式转向基于功能空间的发展模式，根据各区域的特色产业进行定位，从而形成与各区域优势相衔接的生产、物流、贸易和服务链。
-
-2020年，广宁市发布了关于发展加工制造业的第01号决议。过去五年，该行业年均增长率达22.6%，吸引了超过346万亿越盾（约合133亿美元）的投资。 2026年前八个月，加工制造业继续发挥主导作用，增长近32%。随着规模的扩大，对工业项目的要求也随之提高。
-
-广宁市经济区管理委员会副主任张孟雄表示：“今后，广宁省所有工业园区在招商时，必须是数字工业园区、绿色工业、生态工业，符合环保标准，循环利用自然资源，特别是要求使用一定比例的可再生能源。”
-
-因此，一系列新项目不仅扩大了工业用地储备，还为广宁省的生产、物流和供应链创造了额外的联系。这是当地发展模式从粗放型工业转向现代、绿色、高科技产业的基础。（完）
-
-
----
-### 越南欢迎中国企业扩大在越投资经营
-
-*2026-12-28 12:27*
-
-打印
-
-星期一, 28/12/2026, 19:27
-
-\[VOVWORLD\] - 在中国广西出席澜沧江—湄公河合作第五次领导人会议期间，越南政府总理黎明兴12月28日下午会见中国运输、物流和发动机制造领域两家大型企业领导。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_28.12_amc_17_0.jpg"></div>
-
-黎明兴总理会见广西北部湾国际港务集团有限公司董事长胡华平。
-
-会见广西北部湾国际港务集团有限公司董事长胡华平时，黎明兴建议集团继续与越南伙伴、企业协调有效开展多式联运、现代物流项目，发挥平陆运河优势，加强越南海港系统与广西和中国西南地区对接，发展江海运输网络，扩大经济合作空间并降低物流成本；为越南商品尤其是农产品以最合理成本便利进入中国国内市场创造条 件。与此同时，推动人工智能、自动化应用和数字技术合作，发展智慧港口、绿色港口，培训人力资源和转让技术。
-
-会见广西玉柴机器集团有限公司董事长李汉阳时，黎明兴建议集团与越南企业合作，扩大交通运输、工程机械、农业机械、船用发动机和发电设备领域生产、制造、产品研发；研究在越南投资生产新一代发动机、传动系统、零部件和配件，服务东盟市场的可能性；同时在绿色技术、节约燃料、减少排放方面进行合作。
-
-
----
-### 越中两国加强多领域合作
-
-*2026-12-22 04:20*
-
-打印
-
-星期二, 22/12/2026, 11:20
-
-\[VOVWORLD\] - 越中两国加强多领域合作
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq-22.12-fms-1-anh-1.jpg"></div>
-
-12月21日上午，越南政府总理黎明兴在政府总部会见了率领中国共产党代表团对越南 进行工作访问的中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁。 黎明兴建议双方推进更具实质性的国防和安全合作，发展更加平衡和可持续的贸易，促进越南农产品和水产品对华出口，并在检测和检疫方面开展互认合作。黎明兴总理表示，希望双方加快战略基础设施对接，进一步扩大高质量投资，加快援助项目，加强科技、数字化转型、绿色发展等领域的合作，力争人力资源培训合作取得切实成效。 王沪宁提议，双方保持高层互访和接触，有效利用两党机制、外交、国防和公安战略对话机制，加强包括铁路、公路和水路在内的战略发展互联互通。王沪宁重申，中国愿扩大从越南进口农产品。 双方就共同关心的国际和地区问题交换了意见，同意继续密切协调，确保2027年亚太经合组织峰会在越南成功举办。双方还同意更好管控分歧，维护海上和平稳定，为各自发展创造有利环境。 12月21日晚，王沪宁在河内观看越中友谊音乐会“山水和声”。
