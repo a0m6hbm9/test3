@@ -1,3 +1,177 @@
+### 跨年夜「北東水氣增」　元旦曙光中南部機會大 - 氣象
+
+*2026-12-30 11:40｜華視新聞網*
+
+跨年夜「北東水氣增」 元旦曙光中南部機會大
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/f5/26/a8/95/f526a89511150bae3b6744e3e0d96ce3.webp"></div><p align="center"><em>(圖/氣象署)</em></p>
+
+明(31)日跨年夜隨著東北風增強造成水氣稍增多，迎風面北部及東半部地區降雨機率增加，中央氣象署表示，北部、東半部地區曙光容易受到雲層影響，在中南部山區比較有機會看到曙光。而元旦假期大陸冷氣團南下，中部以北、宜蘭及花蓮天氣轉冷，低溫約12-13度。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/3c/9b/44/89/3c9b44899b59f4ba8abcb27ddf863aa2.webp"></div>
+
+氣象署氣象預報中心科長林伯東表示，台灣東南方有低壓，未來會逐漸往東北方向、朝日本方向移動，北方冷空氣也將逐漸影響台灣，並且持續影響到週日。
+
+今(30)日北部、宜蘭及花蓮地區仍有零星短暫雨，下半天起雨勢趨緩，但到了明日晚間起冷空氣南下，迎風面的降雨會再度增加，因此跨年夜一直到元旦清晨，北部地區、東半部地區、恆春半島降雨可能會增加，雲層也會比較低。
+
+林伯東指出，若是想迎接元旦第一道曙光，北部、東半部比較容易受到雲層的影響，中南部山區則較有機會。另外，週五白天中層水氣移入，山區也會有降雨情形，週六週日3000公尺以上高山有結冰或零星降雪機率。
+
+受大陸冷氣團南下影響，跨年深夜到元旦氣溫有明顯下降情形，元旦中部以北、宜蘭及花蓮天氣晚間轉冷，北部及宜蘭低溫約12-13度；中南部及花東14-15度；澎湖16度，金門10度，馬祖9度，務必留意氣溫變化。
+
+這波冷氣團預計影響到下週一清晨，1月2日至4日低溫預測台南以北及宜蘭11至14度，高屏及花東15至17度，局部近山區或空曠地區溫度會再低一些，澎湖16度，金門10度，馬祖8至9度。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/51/12/58/03/51125803803a3e0ec36775f8ff00fd26.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/c8/b0/f2/c5/c8b0f2c5ded6fda7672542be71dcf179.webp"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F01%2F18%2F80%2F9b%2F0118809b851f6f9f44f1352f779e75b6.webp&q=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/ed/60/5a/e1/ed605ae12b32a7a9fa09367d1f5d6b21.webp"></div>
+
+標籤：跨年、天氣、冷氣團、下雨、氣象
+
+
+---
+### 57刀狠殺夜店公關前女友！　劉柏葳二審維持無期徒刑 - 社會
+
+*2026-12-30 11:40｜華視新聞網*
+
+57刀狠殺夜店公關前女友！ 劉柏葳二審維持無期徒刑
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/ed/60/5a/e1/ed605ae12b32a7a9fa09367d1f5d6b21.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
+
+去年7月台北市信義區發生恐怖情殺案，27歲谷姓夜店女公關在停車場遭22歲前男友劉柏葳持彈簧刀狂刺57刀致死。檢方依殺人罪嫌起訴，一審國民法官庭依殺人罪判劉柏葳無期徒刑，褫奪公權終身。案經上訴，高等法院今(30)日駁回上訴，維持無期徒刑，全案可再上訴。
+
+判決指出，兩人在2025年因工作結識後成為情侶並同居，同年5月，劉柏葳懷疑谷女對他不忠，對谷女施暴並毀損其私人物品，谷女聲請家暴暫時保護令獲准，劉柏葳萌生對此不滿並殺人念頭。
+
+2025年7月28日，北院核發暫時保護令，29日送達保護令裁定給劉柏葳，並在同月30日由警方電話告知保護令內容。劉柏葳當晚租車前往谷女工作處地下停車場等候，待谷女現身後持彈簧刀朝谷女頸、腹、背部等處刺殺，致谷女受有57處銳器傷，劉柏葳將失去意識的谷女拖往停車場樓梯間棄置後駕車離去。
+
+一審認為劉柏葳行凶手段殘忍、下手力道猛烈，使谷女遭受極大痛苦，且是在法院核發保護令後殺人，顯見遵法意識薄弱，應屬死刑以外最嚴重處罰的案件，最終判處無期徒刑、褫奪公權終身。
+
+案經上訴，高院開庭期間，劉柏葳坦承犯行但否認預謀殺人，稱是臨時起意，更請求法官判處有期徒刑15年。谷女家屬則求處死刑。高等法院今駁回兩造上訴，維持一審判決，仍判劉無期徒刑，可上訴。
+
+標籤：夜店、情殺、殺人、無期徒刑
+
+
+---
+### 從小眾精品到日常小奢侈 便利商店精品咖啡以風味創新與跨界聯名帶動浪潮 - 產業
+
+*2026-12-30 11:22｜華視新聞網*
+
+從小眾精品到日常小奢侈 便利商店精品咖啡以風味創新與跨界聯名帶動浪潮
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/f6/02/da/57/f602da5772475903bae50c49aa5b9b8e.webp"></div><p align="center"><em>圖一、非價格討論與正面話題類型佔比</em></p>
+
+咖啡已從提神飲品，轉變為日常生活中的儀式感與自我犒賞；便利商店則因取得方便、價格親近，成為許多消費者接觸精品咖啡的入門場域。從近兩年「超商精品咖啡」討論聲量表現可觀察到，2026 年 1–11 月討論筆數達 5,724 筆，較 2025 年同期的 3,837 筆成長約 49%，顯示精品咖啡話題逐漸由小眾圈層擴散到一般消費者的日常討論。
+
+從討論內容表現可觀察到，統一超商 CITY PRIMA 精品咖啡有 75.6% 的討論聚焦在價格以外的話題，全家 Let’s café 單品咖啡非價格佔比則為 33.4%，顯示統一超商 CITY PRIMA的討論不只停留在優惠，而是延伸到更多元的消費價值。進一步觀察統一超商 CITY PRIMA的非價格討論，聯名話題占 47.4%、口味評價占 12.7%、產區風味占 6.9%，顯示網友談論統一超商 CITY PRIMA時，更多聚焦在聯名收藏與喝起來的感受。
+
+而排除價格優惠與聯名後的正面討論表現觀察到，統一超商 CITY PRIMA 精品咖啡的正面討論中 47.5% 談口味評價，17.7% 談產區與風味，全家 Let’s café 單品咖啡則為 46.7% 與 7.3%。兩者雖然口味評價占比相近。但是，差異主要在於統一超商 CITY PRIMA 的討論多了產區風味與風味層次的延伸。
+
+從網路討論文字雲觀察，統一超商 CITY PRIMA 精品咖啡不僅以「好喝、香氣、風味」建立鮮明的精品咖啡印象，更獲得消費者對「果香、花香、蜜桃、層次、濃郁」等細緻風味的討論與關注，並延伸至「水洗、烘焙」等咖啡專業領域。
+
+相較全家 Let’s café 單品咖啡的討論多聚焦於特定豆款及品項名稱「阿里山、黃水晶、巴西、堅果」，統一超商CITY PRIMA 精品咖啡更展現豐富且具深度的風味討論，凸顯其在咖啡市場的專業形象與品牌差異化優勢。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/c5/61/23/5b/c561235bb7566594f85a6fe4d14c5a2b.webp"></div><p align="center"><em>圖二、風味相關文字雲</em></p>
+
+進一步觀察，從統一超商 CITY PRIMA 精品咖啡的風味討論面向表現可觀察到，網友最常提及「順口不苦」，其次為「果香調性」、「產區處理法」與「層次尾韻」，顯示網友對統一超商 CITY PRIMA的印象，除了好入口，也延伸到果香、產區與層次等精品咖啡的風味語彙。
+
+「蜜桃協奏曲」以蜜桃果香為記憶點，網友分享熱美式「蜜桃果香超明顯～一開杯蓋就聞的到」，且「喝起來清爽乾淨，咖啡的香氣跟果香都有喝得到」；也有網友認為「蜜桃果香滿明顯的，但不會搶掉咖啡本身的味道」、「淡淡的蜜桃香氣很自然，不會像有些果香咖啡喝起來會有肥皂味」。拿鐵版本同樣受到好評，網友表示「牛奶讓口感變柔和，但沒有把果香一起蓋掉」，適合想嘗試果香咖啡的消費者。
+
+「花香耶加雪菲」則以花香與柑橘調性受到討論，網友直呼「真的有一股花香味」，也有人表示「不會太酸，花果香又很明顯」，與特選美式比較後更認為「多了花香跟柑橘味……幾乎沒有咖啡的苦味」，適合喜歡清爽、明亮風味的咖啡愛好者。
+
+「香椰厚拿鐵」則以椰香與滑順口感打動拿鐵族群。在 Dcard生椰拿鐵評比中，網友認為「咖啡味很明顯又很順口」，並評價為「這三款中椰子香最明顯，層次感很豐富」；Threads 上也有網友表示「小七的椰香是我喝過最順口奶香又濃的」。
+
+從統一超商 CITY PRIMA 精品咖啡的聯名討論表現可觀察到，正面內容以「收藏價值」67.0%與「設計質感」53.3%為主，「情緒價值」也占 43.2%，顯示聯名商品不僅是「買來收藏」，也帶出開心、驚喜與心動等情緒連結。由此可見，超商精品咖啡除價格競爭外，也正在發展出以收藏、設計與情緒為核心的多元消費價值。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/61/8c/56/09/618c56093ffd3d4f85238c791820bdef.webp"></div><p align="center"><em>圖三、風味面向雷達圖</em></p>
+
+從價格討論、風味口碑到創新飲品與跨界聯名，可以觀察到，超商精品咖啡除了價格競爭，也正發展更多元的消費價值。統一超商 CITY PRIMA 精品咖啡以精品風味為核心，透過創新飲品豐富消費體驗，再以跨界聯名延伸品牌的情緒價值與生活風格，讓消費者選擇一杯咖啡的理由，不再只是優惠。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/70/12/0f/76/70120f76a52a337fc4726e5e8b22b689.webp"></div><p align="center"><em>圖四、聯名正面話題類型佔比</em></p>
+
+分析區間與資料來源：本文分析期間為 2026 年 1 月 1 日至 11 月 30 日。
+
+資料涵蓋：社團、論壇與 Threads 等網友自然討論，統一超商 CITY PRIMA 精品咖啡共 4,438 筆、全家 Let’s café 單品咖啡共 1,613 筆。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/7e/2a/30/6b/7e2a306b442ff7eee0783d438833c2d8.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/28/95/d4/96/2895d496bc283e6d2749bd4d69e882b7.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612303117337.jpg"></div>
+
+標籤：精品咖啡
+
+
+---
+### 日本創作歌手樋口愛迎出道10週年　宣布明年4月25日台北開唱 - 娛樂
+
+*2026-12-30 11:22｜華視新聞網*
+
+日本創作歌手樋口愛迎出道10週年 宣布明年4月25日台北開唱
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/7e/2a/30/6b/7e2a306b442ff7eee0783d438833c2d8.webp"></div><p align="center"><em>圖／Welcome Music 提供</em></p>
+
+唱紅動畫《進擊的巨人》片尾曲〈惡魔之子〉的日本創作歌手樋口愛，迎接主流出道10週年，將於明年2月24日推出第二張精選輯《樋口愛Ⅱ》。重新聆聽以前寫的歌曲，竟讓她有些不甘心，直言：「我的對手不是別人，而是當年的自己。」她也宣布將於明年4月25日帶著樂團再度來台，在Legacy TERA開唱！
+
+相隔約6年半再度推出精選輯，樋口愛這次集結移籍PONY CANYON後的代表作品，兩首《進擊的巨人》片尾曲〈惡魔之子〉、〈いってらっしゃい〉（一路平安）將首度收錄於同一張專輯，今年為動畫《SNOWBALL EARTH》、《青之蘆葦》第二季演唱的片尾曲也將首度以CD形式發行，另收錄一首新歌。
+
+「原來我寫了這麼多歌啊！」樋口愛笑言，如果有人問起她是做什麼樣的音樂，這張精選輯就很適合拿給對方聽，而過去的創作至今仍是她想超越的目標。她明年1月31日將從東京展開日本全國自彈自唱巡演，目前已有多場完售，這次追加的樂團巡演則包括東京、名古屋、大阪以及台北、香港5場公演。
+
+「HIGUCHIAI BEST TOUR 2027 in Taipei 樋口愛Ⅱ -BAND-」將於4月25日晚間7點在Legacy TERA舉行，票價為3680、2680及2280元，全場採對號入座，明年1月4日晚間6點於KKTIX售票系統開賣。持VIP票券的歌迷只要加購1元，即可享有紀念VIP PASS、周邊商品優先購買、樋口愛親手送上的親筆簽名明信片，以及10人一組合影等福利，更多詳情請鎖定主辦單位官方社群專頁。
+
+標籤：日本、歌手、樋口愛
+
+
+---
+### 臉凹又鬆垮成新煩惱？膠原蛋白增生劑網路聲量大調查，網友最在意「凹」與「垮」 - 產業
+
+*2026-12-30 11:13｜華視新聞網*
+
+臉凹又鬆垮成新煩惱？膠原蛋白增生劑網路聲量大調查，網友最在意「凹」與「垮」
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/28/95/d4/96/2895d496bc283e6d2749bd4d69e882b7.webp"></div><p align="center"><em>圖一：膠原蛋白增生劑三大功能討論聲量</em></p>
+
+減重後臉頰、太陽穴凹下去，年紀增長又讓法令紋、鬆垮感找上門，「瘦出來的凹」加上「老出來的垮」成了不少人的新煩惱。QuickseeK 快析輿情資料庫分析 2026 年 1 月至 11 月的網路討論發現，膠原蛋白增生劑聲量累積超過 5.2 萬筆，「澎潤豐盈」與「拉提支撐」是網友最關注的兩大話題。品牌方面，舒顏萃（Sculptra）在這兩大話題的討論聲量皆居五大品牌之冠，下半年以來的正面聲量佔比也是排名第一。
+
+進一步拆解討論內容，「澎潤豐盈」相關話題突破 1.5 萬筆，「拉提支撐」也有近 8,700 筆，分別是「膚質滋潤」討論的 5 倍與近 3 倍，顯示網友討論膠原蛋白增生劑時，最常聚焦在凹陷與輪廓相關議題，「凹」與「垮」也成為最常被一起討論的兩大面向。
+
+進一步比較膠原蛋白增生劑五大熱門品牌，舒顏萃（Sculptra）在「拉提支撐」話題中被提及 3,204 筆，在「澎潤豐盈」話題中被提及 6,312 筆，兩項討論聲量皆為五大品牌最高；喬雅露（Juvelook）則在「膚質滋潤」話題中討論度最高。
+
+從網友實際評論可以看到，網友表示「我是打過舒顏萃覺得鼻基底有澎起來＋法令紋有拉提的感覺，自己是覺得蠻自然的」；也有網友表示：「大概 1 個半到 2 個月開始有澎潤感！慢慢的會覺得臉頰比較澎潤」。
+
+圖二：膠原蛋白增生劑品牌 × 三大功能面向討論聲量
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/9f/87/19/5c/9f87195c45f413ce84c0b0b57f1b6433.webp"></div>
+
+除了討論度，消費者更在意「打過的人怎麼說」，觀察下半年以來（7/1–11/30）各品牌情緒聲量，舒顏萃（Sculptra）的正面聲量佔比為 27.17%，在五大品牌中排名第一；瑞德喜（Radiesse）以 26.09% 居次，喬雅露（Juvelook）則為 24.94%。
+
+在正面討論中，「自然」是網友最常提到的形容。網友分享：「我是直接打舒顏萃！澎潤的自然而且持久」；也有網友表示：「舒顏萃很自然」。
+
+圖三：膠原蛋白增生劑品牌正負聲量比例（輿情分析期間：7/1–11/30）
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/32/86/df/4b/3286df4b2df441c845b185f716ee5eb4.webp"></div>
+
+*正面聲量佔比＝正面聲量／該品牌總聲量，數值越高，代表網友討論中的正面評價比例越高。
+
+整體而言，台灣網友對膠原蛋白增生劑的討論，正從單純關注「凹陷」延伸到「容積」與「輪廓」並重的全臉思維。在品牌討論面向上，舒顏萃（Sculptra）於「拉提支撐」與「澎潤豐盈」兩大話題的討論聲量最高，下半年以來正面聲量佔比亦居五大品牌之首。未來「自然、漸進、全臉平衡」可望持續成為相關討論的主軸。
+
+輿情分析期間：2026/1/1–2026/11/30
+
+資料來源：QuickseeK 快析輿情資料庫，針對膠原蛋白增生劑蒐集網友討論區塊包含：論壇、社群與 Threads 之網路聲量，已排除韓國、日本、香港等海外醫美相關討論。
+
+膠原蛋白增生劑屬於醫療器材，相關療程具醫療風險，須由合格醫師親自診斷與評估後施作。本文係依公開網路社群之討論數據與情緒聲量進行統計分析，數據反映網路討論輿情，不代表產品療效、安全性或品質，亦不構成任何品牌、產品或療程之推薦。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/7e/2a/30/6b/7e2a306b442ff7eee0783d438833c2d8.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612303117337.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612303117334.jpg"></div>
+
+標籤：膠原蛋白
+
+
+---
 ### 印度喜馬拉雅區嚴重積雪　數百人受困.當局急撤離 - 國際
 
 *2026-12-29 21:50｜華視新聞網*
@@ -144,7 +318,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117210.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117211.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117211.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117209.jpg&q=75"></div>
 
@@ -200,11 +374,11 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 肇事的陳姓婦人向警方供稱，是因車輛機械故障才會釀禍，不過警方初步調查懷疑，駕駛可能是因倒車時不慎擦撞後方車輛，一時緊張誤踩油門，才釀成憾事。詳細肇事原因、責任歸屬，仍待進一步調查釐清。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116953.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116953.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116889.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116889.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116955.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116955.jpg"></div>
 
 標籤：車禍、暴衝、木柵、外送員
 
@@ -226,7 +400,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 住宅處提醒，採紙本申請的民眾，請於受理期間填妥申請書及備妥相關文件，於上班時間親送至住宅處住宅服務科（台中市西屯區文心路二段588號行政1館），或以郵寄方式提出申請，申請日期以寄出時郵戳為憑。相關補貼資訊及申辦疑問，可洽諮詢服務專線04-2293-6001。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116957.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116957.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116956.jpg&q=75"></div>
 
@@ -254,11 +428,11 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 民眾說：「它的湯是一些內臟下去熬，湯喝起來會比較濃郁，而且他們把那些處理得很乾淨。」而這家店主要是販售米粉和炒麵，湯品只是搭配餐點，如果只單買湯，對店家來說也會增加負擔，民眾有自身消費需求，店家也有經營上的考量，一碗湯能不能單獨販售，意外成為網友討論焦點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117187.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117187.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117186.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117175.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117175.jpg&q=75"></div>
 
 標籤：小吃店、高雄、湯品
 
@@ -282,7 +456,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 非當事燒肉餐廳業者程小姐說：「人工的話其實就更，更麻煩一些，因為現在很多餐飲，包含我們，有時候也都是長期都會缺人，那這個的話，就要自己去手刷然後泡東西，這個時間上面，其實是很浪費時間的。」餐飲業人力荒未解，原物料成本節節攀升，業者想方設法在保持營運，與兼顧實惠中取得平衡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117175.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117175.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117174.jpg&q=75"></div>
 
@@ -322,69 +496,13 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 
 ---
-### 權喜原確定告別小龍女　味全龍官方證實離隊 - 娛樂
-
-*2026-12-30 10:30｜華視新聞網*
-
-權喜原確定告別小龍女 味全龍官方證實離隊
-
-權喜原以怪物新人之姿加入小龍女，可愛的外型加上討喜的個性，迅速累積人氣，不過味全龍正式宣布，權喜原將於合約期滿後離開團隊。
-
-她在去年5月加盟味全龍，與李多慧、金娜妍並列「韓籍三本柱」，憑藉亮眼外型與活潑風格受到球迷喜愛,今年才陪伴味全龍奪下總冠軍。韓媒曾以「啦啦隊界張員瑛」形容她，跨國發展累積不少粉絲。就在官方宣布她離隊的同一天，韓國媒體公布，她在12月第4週StarTrend啦啦隊類的人氣投票中拿下第一，耶誕節當天的單日投票也奪冠，人氣持續攀升，
-
-標籤：啦啦隊、味全龍、離隊、權喜原
-
-
----
-### 饅化危機！「饅化」疑慮升溫，玻尿酸怎麼選？ - 產業
-
-*2026-12-29 09:31｜華視新聞網*
-
-饅化危機！「饅化」疑慮升溫，玻尿酸怎麼選？
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/69/8f/2e/7e/698f2e7ee9a7d0cd90229bf5e87c1cf0.webp"></div><p align="center"><em>圖一：「饅化」每月討論量與負面聲量占比</em></p>
-
-打玻尿酸改善凹陷、修飾輪廓，卻怕臉變太澎、失去自然感？「饅化」疑慮持續在社群引發討論，也讓「打哪牌、打多少」成為網友評估療程的重點。QuickseeK 觀察發現，部分網友偏好少量微調，品牌評價則聚焦術後自然度與使用感受。其中，瑞絲朗(Restylane)在三大玻尿酸品牌中網路好感度居首，網友正面分享涵蓋維持度、質地觸感與不同部位的劑型選擇。
-
-從個人填充疑慮到公眾人物的臉部變化，「饅化」話題持續在社群引發討論。QuickseeK 統計，2026 年 1 至 11 月相關討論累積逾 1.7 萬筆，並在 4 月與 8 月出現兩波高峰。負面聲量占比從 3 月不到 5%，升至 6 月逾 20%，11 月更達 21.3%，反映網友對術後外觀的擔憂升溫。
-
-在這些討論中，品牌選擇與填充用量也受到關注。有網友分享少量填充的經驗，表示「 不要打多就不會饅化！我都打少少的，然後久久去補一次。 」，反映部分網友偏好少量、漸進的調整方式，也讓「選哪個品牌、打多少」成為評估重點。
-
-市場上玻尿酸品牌主要以瑞絲朗(Restylane)、保柔緹(Belotero)與喬雅登(Juvederm)為主，不少網友會把三大品牌拿來相互比較。而從品牌好感度觀察，瑞絲朗(Restylane)好感度達 4.59，居三大品牌之首，高於保柔緹與喬雅登，在追求自然變美的討論中，呈現相對突出的網路口碑。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/41/c3/4a/95/41c34a95e26bfdfb43dd82f2a5018413.webp"></div><p align="center"><em>圖二：三大玻尿酸品牌好感度</em></p>
-
-*好感度＝正面聲量／負面聲量，數值越高，代表網友討論中的好評度越高。
-
-進一步觀察瑞絲朗(Restylane)正面討論，「使用後感受與維持度」及「質地與觸感」最常被提及，各約占三成多，其次為「劑型與部位選擇」，占近三成。也有網友分享施打經驗，表示「 要選對品牌～瑞絲朗Lyft高支撐力、低吸水性，不會位移！很自然～ 」，從術後是否自然、觸感如何，到不同部位的劑型選擇，成網友選擇瑞絲朗的原因。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/ed/cf/eb/d9/edcfebd91f0551142a6d4dc4ef136ebc.webp"></div><p align="center"><em>圖三：瑞絲朗正面討論提及面向占比</em></p>
-
-整體而言，饅化疑慮升溫，反映網友對術後自然感與填充用量的重視。在此次觀察的三大玻尿酸品牌中，瑞絲朗(Restylane)網路好感度居首，正面討論「使用後感受與維持度」及「質地與觸感」最常被提及，多元劑型也受網友肯定。實際施打仍需由合格醫師依個人條件評估，充分溝通預期變化、用量規劃與可能風險。
-
-輿情分析期間：2026/01/01–2026/11/30
-
-資料來源：QuickseeK 快析輿情資料庫，針對「饅化」與「玻尿酸」蒐集網友討論區塊包含：論壇、社群與 Threads 之網路聲量。
-
-玻尿酸屬於醫療器材，相關療程具醫療風險，須由合格醫師親自診斷與評估後施作。本文係依公開網路社群之討論數據與情緒聲量進行統計分析，數據反映網路討論輿情，不代表產品療效、安全性或品質，亦不構成任何品牌、產品或療程之推薦。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117292.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117287.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117288.jpg"></div>
-
-標籤：玻尿酸、醫美
-
-
----
 ### 跨年倒數！賞台北101煙火新視角　蔣萬安推薦觀賞點曝光 - 生活
 
 *2026-12-30 09:35｜華視新聞網*
 
 跨年倒數！賞台北101煙火新視角 蔣萬安推薦觀賞點曝光
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7a%2F6d%2F0f%2Fc2%2F7a6d0fc2380af21c1b45ad9d690516ba.webp&q=75"></div><p align="center"><em>(圖/翻攝自 蔣萬安臉書)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/7a/6d/0f/c2/7a6d0fc2380af21c1b45ad9d690516ba.webp"></div><p align="center"><em>(圖/翻攝自 蔣萬安臉書)</em></p>
 
 再過兩天就要進入2027年，台北101跨年煙火每年都吸引滿滿人潮，而台北市長蔣萬安也分享私藏地點，除了到「臺北最High新年城」跨年晚會現場一起倒數，也可以從河濱水岸、山林步道到公園，從不同角度欣賞煙火，迎接新的一年！
 
@@ -400,25 +518,13 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 蔣萬安也提醒，煙火觀賞視野可能受到天候影響，出發前請留意最新天氣資訊，跨年夜也請多利用大眾運輸工具。若前往山區，務必做好保暖、備妥照明設備，留意腳下安全，也別忘了隨手帶走垃圾，共同維護環境！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd8%2Ffc%2Fc6%2F19%2Fd8fcc6198bfea86d2f504e2c95d6483d.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/d8/fc/c6/19/d8fcc6198bfea86d2f504e2c95d6483d.webp"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/cd/58/a2/f7/cd58a2f78ccde03218505ad47da4e464.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117303.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117303.jpg"></div>
 
 標籤：煙火、跨年、台北101、蔣萬安、觀賞點
-
-
----
-### 今北宜花零星雨.下半天趨緩　跨年夜雨增溫降 - 氣象
-
-*2026-12-30 08:25｜華視新聞網*
-
-今北宜花零星雨.下半天趨緩 跨年夜雨增溫降
-
-今(30)日水氣減少，北部、宜蘭及花蓮地區仍有零星短暫雨，尤其清晨在基隆北海岸雨勢較持續，外出建議攜帶雨具備用，不過下半天起雨勢趨緩，而其他地區則為多雲到晴；溫度方面，各地清晨低溫普遍為17至19度，白天高溫來到24至26度，南部地區溫度會再更高一些，不過雲量較多的地方感受仍稍涼，外出請注意做好保暖。
-
-標籤：天氣、氣象、華視生活氣象
 
 
 ---
@@ -438,11 +544,11 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116886.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116886.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/de/93/93/5b/de93935bb76e08d0a3a77e4232cd5e39.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117213.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117213.jpg&q=75"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -452,23 +558,23 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117171.jpg&q=75"></div>
 
@@ -544,13 +650,25 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612293117264.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293117264.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117245.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117245.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
+
+
+---
+### 今北宜花零星雨.下半天趨緩　跨年夜雨增溫降 - 氣象
+
+*2026-12-30 08:25｜華視新聞網*
+
+今北宜花零星雨.下半天趨緩 跨年夜雨增溫降
+
+今(30)日水氣減少，北部、宜蘭及花蓮地區仍有零星短暫雨，尤其清晨在基隆北海岸雨勢較持續，外出建議攜帶雨具備用，不過下半天起雨勢趨緩，而其他地區則為多雲到晴；溫度方面，各地清晨低溫普遍為17至19度，白天高溫來到24至26度，南部地區溫度會再更高一些，不過雲量較多的地方感受仍稍涼，外出請注意做好保暖。
+
+標籤：天氣、氣象、華視生活氣象
 
 
 ---
@@ -584,7 +702,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116997.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116997.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116995.jpg&q=1"></div>
 

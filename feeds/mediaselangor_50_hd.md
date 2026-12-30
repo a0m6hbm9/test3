@@ -1,3 +1,25 @@
+### 阿末扎希失副首相职 巫统最高理事会今开会
+
+*2026-12-30 03:35｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/67ec61a47bbc8a4bf9085a0a6812219d.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿末扎希失副首相职 巫统最高理事会今开会</em></p>
+
+（莎阿南30日讯）巫统最高理事会针对首相拿督斯里安华昨日宣布内阁小改组，撤换巫统主席拿督斯里阿末扎希副首相职一事，今晚召开特别会议商讨对策。
+
+据《新海峡时报》报道，这场会议将由阿末扎希亲自主持，并定于今晚8时在吉隆坡世界贸易中心拿督翁大厦39楼举行。
+
+报道表示，巫统总秘书拿督阿斯拉夫已于本月29日，向最高理事会成员发出会议通知，惟却未注明会议议程。
+
+此次特别会议召开之际，正值首相刚宣布内阁小改组，包括撤换阿末扎希的副首相职务。
+
+安华昨日表示，政府已向阿末扎希献议出任首相署部长职，并指此次内阁改组已考量强化沙巴及砂拉越在内阁中的代表性，同时也与国家元首苏丹依布拉欣陛下商讨。
+
+较早前，国家元首谕令保留现有内阁成员，仅对内阁阵容作出小幅调整。
+
+標籤：阿末扎希、巫统、特别会议、内阁、改组
+
+
+---
 ### 拉西迪撤回辞呈续任行政议员 曹观友：任期至第15届州议会届满
 
 *2026-12-30 03:25｜马新社*
@@ -330,7 +352,7 @@ JPN也强调，各方必须遵守法定指示、法庭命令及房屋仲裁庭�
 
 *2026-12-30 01:41｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>士毛月破门行窃储藏室 警追查2男下落</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75"></div><p align="center"><em>士毛月破门行窃储藏室 警追查2男下落</em></p>
 
 （莎阿南30日讯）两名男子涉嫌在士毛月一间储藏室破门行窃，偷走内部器材的视频在社交平台流传，警方证实接获报案，正积极追查涉案者下落。
 
@@ -380,7 +402,7 @@ JPN也强调，各方必须遵守法定指示、法庭命令及房屋仲裁庭�
 
 *2026-12-30 01:14｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75"></div><p align="center"><em>共乘重机遇意外 夫妻一死一伤</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8554de01ca4b5b36708a1b0377c884a5.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>共乘重机遇意外 夫妻一死一伤</em></p>
 
 （莎阿南30日讯）一对夫妻昨晚共乘重型摩托车，途经南北大道时失控翻覆，导致妻子当场伤重毙命，丈夫受伤。
 
@@ -478,9 +500,9 @@ JPN也强调，各方必须遵守法定指示、法庭命令及房屋仲裁庭�
 
 雪兰莪水供管理公司辅助警察成功挫败一起电缆偷窃企图，并于12月20日在冷岳县绿野山庄水泵房逮捕一名男子。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2c71d76c18b8b1b1e37e8d08163ae9bf.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>男子企图偷窃雪州水供电缆 逃跑时遭辅助警逮捕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2c71d76c18b8b1b1e37e8d08163ae9bf.jpg&q=75"></div><p align="center"><em>男子企图偷窃雪州水供电缆 逃跑时遭辅助警逮捕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ba0d53efa1edad7f52b263d265d47a1f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fba0d53efa1edad7f52b263d265d47a1f.jpg&q=75"></div>
 
 （莎阿南29日讯）雪兰莪水供管理公司（Air Selangor）辅助警察成功挫败一起电缆偷窃企图，并于12月20日在冷岳县绿野山庄（Country Heights）水泵房逮捕一名男子。
 
@@ -510,9 +532,9 @@ JPN也强调，各方必须遵守法定指示、法庭命令及房屋仲裁庭�
 
 本查阿南艺术空间RUSPA成立，为居民提供戏剧、绘画、艺术疗愈及手工艺工作坊，打造社区创意据点。创办人阿末再克里希望让年轻人自由发挥创意，建立自信与沟通能力。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/21e91d426873c9e58de46e750316c991.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>从戏剧到艺术疗愈 RUSPA为本查阿南居民打开创意之门</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F21e91d426873c9e58de46e750316c991.png&q=75"></div><p align="center"><em>从戏剧到艺术疗愈 RUSPA为本查阿南居民打开创意之门</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3b70b578debcb2fc29f4bb2b63bf36b9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3b70b578debcb2fc29f4bb2b63bf36b9.jpg&q=75"></div>
 
 （莎阿南29日讯）随着本查阿南（Puncak Alam）迅速发展，当地居民举办艺术活动及探索创意的空间，却仍然相当有限。
 
@@ -534,7 +556,7 @@ JPN也强调，各方必须遵守法定指示、法庭命令及房屋仲裁庭�
 
 “我们希望提供一个空间，让他们建立自信、加强沟通能力，并与其他人建立更紧密的联系。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a25f8e45add6a377af96ba52d4065991.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa25f8e45add6a377af96ba52d4065991.jpg&q=75"></div>
 
 阿末兹克里相信，艺术创作能够让人通过不同形式的创意活动，表达内心感受及情绪。
 
@@ -546,7 +568,7 @@ JPN也强调，各方必须遵守法定指示、法庭命令及房屋仲裁庭�
 
 阿末兹克里指出，RUSPA也经营商业项目，以承担组织活动所需的开销，相关业务所得利润将重新投入，用于推动更多艺术活动。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ec5862fd414457b01489cfd11bd5a869.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fec5862fd414457b01489cfd11bd5a869.png&q=75"></div>
 
 阿末兹克里致力于为社区开拓艺术空间，其实与家族深厚的艺术背景息息相关。
 
@@ -572,7 +594,7 @@ JPN也强调，各方必须遵守法定指示、法庭命令及房屋仲裁庭�
 
 *2026-12-29 11:46｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3e65a8d1bbfa7ffd58e79feb4ad983d2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>登嘉楼沿岸两天发现7包大麻 近38公斤总值逾301万</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3e65a8d1bbfa7ffd58e79feb4ad983d2.jpg&q=75"></div><p align="center"><em>登嘉楼沿岸两天发现7包大麻 近38公斤总值逾301万</em></p>
 
 （瓜拉登嘉楼29日讯）登嘉楼州4个县属的海岸地区于本月27日及28日接连发现大麻包裹，警方共起获37.69公斤大麻，估计市值达301万5000令吉。
 
@@ -604,7 +626,7 @@ JPN也强调，各方必须遵守法定指示、法庭命令及房屋仲裁庭�
 
 高庭今天择定于明年3月29日，针对前全国警察总长丹斯里拉扎鲁丁起诉原名旺莫哈末阿兹里的部落客Papagomo诽谤一案，作出裁决。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/09/59243834a3c0c7fc9bcb18d8d917fa1d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>前总警长起诉部落客诽谤案 高庭择定明年3月29日下判</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F09%2F59243834a3c0c7fc9bcb18d8d917fa1d.jpg&q=75"></div><p align="center"><em>前总警长起诉部落客诽谤案 高庭择定明年3月29日下判</em></p>
 
 （吉隆坡29日马新社讯）高庭今天择定于明年3月29日，针对前全国总警长丹斯里拉扎鲁丁起诉原名旺莫哈末阿兹里的部落客Papagomo诽谤一案，作出裁决。
 
@@ -625,30 +647,6 @@ JPN也强调，各方必须遵守法定指示、法庭命令及房屋仲裁庭�
 法庭也谕令旺莫哈末撤回、下架及删除在2024年12月14日、15日、20日及22日在YouTube、TikTok、面子书、Telegram以及X平台发布的视频，这些视频含有诽谤拉扎鲁丁内容。
 
 標籤：法庭、诽谤、Papagomo、拉扎鲁丁
-
-
----
-### 峇冬加里新设建筑垃圾场 有望遏制非法倾倒垃圾
-
-*2026-12-29 11:11｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/bc84fc7049a8517209abc2796770a261.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>峇冬加里新设建筑垃圾场 有望遏制非法倾倒垃圾</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/cd6adc452ec4d39d232ea96056c6c606.jpg?w=1200&ssl=1&quality=75"></div>
-
-（莎阿南29日讯）峇冬加里新设立的Beyond Go Tradin g建筑垃圾处理场 ，有望协助遏制当地非法倾倒垃圾的活动。
-
-乌鲁雪兰莪市议会（MPHS）今日透过脸书发文指出，有关设施位于MIEL工业区千柏莱6A路（Jalan Cemperai 6A）第2440号地段，为当地提供合法且系统化的建筑垃圾处理中心。
-
-“作为乌雪市议会的策略合作伙伴，Beyond Go Trading扮演者重要角色，以便在当地提供合法且系统化的建筑垃圾处理中心。”
-
-贴文表示，有关设施不仅方便承包商及公众有序地处理建筑垃圾，也有助于解决乌雪一带非法倾倒垃圾的问题。
-
-此前，乌雪市议会主席祖莱哈嘉玛鲁丁已于本月26日，为有关建筑垃圾处理场主持开幕仪式，出席者还包括乌雪市议员、垃圾管理及公共清洁局主任莫哈末沙里尔，以及Beyond Go Trading代表。
-
-对此，乌雪市议会呼吁所有承包商、发展商及公众，善用有关设施，将建筑垃圾送往获认可的处理场，以维护乌雪的环境清洁及可持续发展。
-
-標籤：MPHS、建筑垃圾
 
 
 ---
@@ -710,7 +708,7 @@ JPN也强调，各方必须遵守法定指示、法庭命令及房屋仲裁庭�
 
 *2026-12-29 08:47｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>纵火收700·泼漆收400 男女受雇于大耳窿被捕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75"></div><p align="center"><em>纵火收700·泼漆收400 男女受雇于大耳窿被捕</em></p>
 
 （吉隆坡29日讯）一对男女涉嫌受雇于非法放贷集团（大耳窿），以每次纵火收取700令吉、泼漆收取400令吉的酬劳，犯下多宗刑事毁坏案而遭警方逮捕。
 
@@ -850,45 +848,27 @@ JPN也强调，各方必须遵守法定指示、法庭命令及房屋仲裁庭�
 
 
 ---
-### 公正党报警举报阿斯拉夫 曲解元首谕令
+### 峇冬加里新设建筑垃圾场 有望遏制非法倾倒垃圾
 
-*2026-12-29 07:07｜马新社*
+*2026-12-29 11:11｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F74a4dd39b4fdf8166efa2b5085423e67.png&q=75"></div><p align="center"><em>公正党报警举报阿斯拉夫 曲解元首谕令</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/bc84fc7049a8517209abc2796770a261.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>峇冬加里新设建筑垃圾场 有望遏制非法倾倒垃圾</em></p>
 
-（吉隆坡29日讯）人民公正党今日针对巫统总秘书拿督阿斯拉夫昨日（28日）发表的声明，向八打灵再也警区总部报案，指后者曲解国家元首谕令的真实含义。
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/cd6adc452ec4d39d232ea96056c6c606.jpg?w=1200&ssl=1&quality=75"></div>
 
-公正党副总秘书黄毅敏指出，阿斯拉夫于本月28日发表的媒体声明有误导人民之嫌，并可能损害王室尊严。
+（莎阿南29日讯）峇冬加里新设立的Beyond Go Tradin g建筑垃圾处理场 ，有望协助遏制当地非法倾倒垃圾的活动。
 
-他今日发文告中表示，争议源于国家王宫发布的官方声明仅提到联邦政府维持现状，并未具体提及任何政党的地位。
+乌鲁雪兰莪市议会（MPHS）今日透过脸书发文指出，有关设施位于MIEL工业区千柏莱6A路（Jalan Cemperai 6A）第2440号地段，为当地提供合法且系统化的建筑垃圾处理中心。
 
-“‘巫统代表担任的所有政府职位均保持不变’这说法从何而来？王宫的官方声明并未提及巫统。”
+“作为乌雪市议会的策略合作伙伴，Beyond Go Trading扮演者重要角色，以便在当地提供合法且系统化的建筑垃圾处理中心。”
 
-他说，王宫早前发表的官方声明指出，联邦政府将维持现状，直到首相在本届任期届满前，就解散国会一事向国家元首提呈建议。
+贴文表示，有关设施不仅方便承包商及公众有序地处理建筑垃圾，也有助于解决乌雪一带非法倾倒垃圾的问题。
 
-不过，阿斯拉夫昨日发表的媒体声明却称，巫统感谢元首谕令联邦政府维持现状，并指巫统代表担任的所有官职均保持不变。
+此前，乌雪市议会主席祖莱哈嘉玛鲁丁已于本月26日，为有关建筑垃圾处理场主持开幕仪式，出席者还包括乌雪市议员、垃圾管理及公共清洁局主任莫哈末沙里尔，以及Beyond Go Trading代表。
 
-黄毅敏说，陛下也已御准首相提出的内阁小改组建议，因此“政府维持现状”并不意味着巫统代表担任的所有官职自动保留。
+对此，乌雪市议会呼吁所有承包商、发展商及公众，善用有关设施，将建筑垃圾送往获认可的处理场，以维护乌雪的环境清洁及可持续发展。
 
-他说，在王宫官方声明中擅自添加字眼，也违背元首明确表明不会介入任何涉及政党政治事务的游说行为的立场。
-
-“巫统总秘书的声明可能令人产生一种印象，王室机构偏袒某个政党的利益。”
-
-有鉴于此，他促请警方立即展开调查，若发现涉及违法行为，应采取严厉的法律行动；同时要求阿斯拉夫作出解释、撤回有关声明及公开道歉。
-
-此外，八打灵再也警区主任三苏丁助理总监向马新社证实，警方已接获黄毅敏的报案。
-
-与此同时，人民社交媒体运动秘书处（SekPur）今日也针对阿斯拉夫昨日发表的声明，在吉隆坡秋杰警局报案。
-
-SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各方对国家元首谕令的真正含义存在不同解读。
-
-他说，若参考王宫同日发表的声明，元首已御准所有部长及副部长返回内阁履行职责，并同意首相提出进行内阁小改组的建议，但王宫声明未明确说明巫统代表所担任的所有官职须保留。
-
-他说，两份声明之间的差异可能导致民众对国家元首谕令的真正含义产生混淆，同时也引发外界对已获御准的内阁改组事宜的质疑。
-
-因此，他要求警方展开调查，以确定有关声明是否涉及传达误导性信息、歪曲元首谕令或违反法律的行为，若发现存在违规行，应采取相应行动。
-
-標籤：公正党、阿斯拉夫、报案、国家元首
+標籤：MPHS、建筑垃圾
 
 
 ---

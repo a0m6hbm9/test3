@@ -1,3 +1,79 @@
+### 安华矢言新年弥补不足 继续履行人民重托
+
+*2026-12-30 03:27｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-4.59.58-PM.jpeg&q=75"></div>
+
+（吉隆坡30日讯）首相拿督斯里安华矢言，将以崭新的决心与精神迈入新的一年，继续致力于弥补不足，不负人民所托。
+
+他在脸书发文指出，尽管2026年取得多项成就，也面对诸多挑战，但仍有许多方面有待改善，以确保国家持续向前迈进。
+
+“我们仍有许多不足需要改善，也有许多使命尚待履行。承蒙真主庇佑，我们将以崭新的决心与精神迈入新的一年。”
+
+安华回顾过去一年的历程时指出，2026年留下了许多故事，有喜悦，也有失落，有日益深厚的友谊，也有共同庆祝的成就。
+
+他说，政府持续致力于巩固经济、促进投资及扩大就业机会，同时加大对人民的援助力度，并维持补贴政策。
+
+“在追求国家远大目标的同时，我们始终脚踏实地。政府持续巩固经济、促进投资、扩大就业机会、增加人民援助及维持补贴，同时不断改善教育、医疗及基础设施。”
+
+安华指出，政府也持续推进体制与教育改革，完善治理机制，同时打击贪污及杜绝资源流失的工作从未松懈。
+
+在国际层面，他表示，大马持续搭建友谊桥梁、深化合作，并倡导正义、和平与人道主义原则。
+
+他也对过去一年所获得的一切恩赐表达感恩，从每一次失去中有所感悟并坦然接受，同时感谢所有为这一年增添色彩的人。
+
+“为了我们深爱的马来西亚，也为了始终铭记于心的你们。”
+
+
+---
+### 网上投资不见回酬 退休男损失逾13万令吉
+
+*2026-12-30 03:22｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F02%2Fpixx-20230412-envato-scammer-1-1.jpg&q=75"></div>
+
+（石隆门30日讯）一名70岁退休男子疑坠入冒用国民信托基金（ASNB）名义的网络投资骗局，蒙受约13万7000令吉的损失。
+
+石隆门警区主任莫哈末海迪警监发文告指出，受害者于今年10月通过TikTok接触到有关投资资讯，在察觉受骗后，于今日向警方报案。
+
+他说，受害者随后与3名陌生人士取得联系，并被加入两个WhatsApp群组。
+
+“受害者获介绍一项声称可赚取6%至100%回酬的投资计划，另一项虚假投资计划则承诺提供相当于投资本金6%至17%的回酬。”
+
+他说，受害者在高回酬的诱惑下，于今年11月中旬至12月期间陆续投入资金。
+
+“期间，受害者先后进行9次转账，将总额约13万7000令吉的款项汇入3个不同的银行账户。”
+
+然而，受害者迟迟未收到早前投资的任何回酬，却被要求追加投资本金，这才开始怀疑自己受骗。
+
+
+---
+### 赞比里寄语鲁卡尼斯曼 冀深化高教发展议程
+
+*2026-12-30 03:10｜Siaw Yan*
+
+（布城30日讯）拿督斯里赞比里祝愿获委以重任、出掌高等教育部的拿督鲁卡尼斯曼履职顺利，并期盼后者继续推进及强化国家高等教育发展议程。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F06%2FPIXX2026-RK-28-2.png&q=75"></div>
+
+（布城30日讯）拿督斯里赞比里祝愿获委以重任、出掌高等教育部长的拿督鲁卡尼斯曼履职顺利，并期盼后者继续推进及强化国家高等教育发展议程。
+
+赞比里在脸书发布文告表示，希望鲁卡尼斯曼秉持敬业精神，以《2026至2035年国家高等教育蓝图》（RPTM）的愿景与发展方向为指引，持续推动国家高等教育发展。
+
+他也深信，有关议程将进一步深化，惠及未来世代，并为国家发展奠定坚实基础。
+
+首相拿督斯里安华于12月29日宣布内阁小幅改组，鲁卡尼斯曼随后受委出掌高等教育部长。
+
+与此同时，赞比里也向安华表达谢意，感谢首相给予的信任与机会，让他得以担任内阁部长，为国家服务近4年。
+
+在此期间，赞比里曾担任外交部长一年，随后出掌高等教育部3年。
+
+他形容，这段任职经历是一份重大托付，而他始终秉持高度的责任感，以认真及诚恳的态度履行职责，致力于维护国家与人民的利益。
+
+赞比里最后强调，职务虽有变动，但个人对国家与人民所肩负的责任并不会因此终止。
+
+
+---
 ### 程明智再获委任入阁 致力维护砂宪制权益
 
 *2026-12-29 11:04｜Jeeridyne*
@@ -43,6 +119,108 @@
 另一方面，他指出，柔州警方今年首11个月在商业罪案方面，共开档调查1万2306宗案件，相较去年同期的1万零948宗有所增加。
 
 至于提控方面，今年共有2932宗商业罪案成功在法庭提控，相比2025年的736宗，增加2196宗，增幅达298.4%。
+
+
+---
+### Tiada pemilik berdaftar tampil tuntut kereta disita – JPJ Sarawak
+
+*2026-12-29 10:37｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-5.36.06-PM.jpeg&q=75"></div>
+
+KUCHING, 29 Dis: Jabatan Pengangkutan Jalan (JPJ) Sarawak menjelaskan tiada pemilik berdaftar tampil menuntut sebuah kereta yang disita, susulan isu berhubung kenderaan berkenaan yang tular di media sosial baru-baru ini.
+
+JPJ Sarawak dalam kenyataan hari ini memaklumkan, berdasarkan semakan rekod jabatan, surat pemakluman berkaitan proses lelongan kenderaan akan dihantar kepada pemilik berdaftar menggunakan alamat kediaman yang direkodkan dalam sistem JPJ.
+
+“Sehubungan itu, tuntutan terhadap kenderaan yang disita hanya boleh dibuat oleh pemilik berdaftar atau waris yang sah, tertakluk kepada prosedur serta dokumen sokongan yang ditetapkan.
+
+“JPJ Sarawak turut menegaskan bahawa tindakan pengurusan kenderaan sita dilaksanakan mengikut peruntukan undang-undang dan prosedur yang berkuat kuasa serta menafikan dakwaan berlaku ketidakpatuhan prosedur dalam menangani perkara berkenaan,” demikian menurut kenyataan itu.
+
+Dalam pada itu, JPJ Sarawak mengingatkan pemilik kenderaan berdaftar dan pemegang lesen memandu supaya memastikan maklumat peribadi serta alamat kediaman dalam rekod jabatan sentiasa tepat dan terkini.
+
+Ia selaras dengan Subseksyen 58A(1) Akta Pengangkutan Jalan 1987 (Akta 333) yang mewajibkan pemilik berdaftar kenderaan atau pemegang lesen memandu memaklumkan kepada JPJ mengenai sebarang pertukaran alamat kediaman dalam tempoh dua bulan.
+
+Kegagalan memaklumkan pertukaran alamat, termasuk memberikan alamat tidak lengkap atau palsu, merupakan satu kesalahan di bawah peruntukan berkenaan.
+
+Pengemaskinian maklumat dan alamat kediaman boleh dilakukan secara percuma di mana-mana pejabat JPJ atau Pusat Transformasi Bandar (UTC) di seluruh Sarawak bagi memastikan segala surat-menyurat dan notis rasmi dapat disampaikan kepada pemilik berdaftar.
+
+JPJ Sarawak turut menasihatkan orang ramai supaya tidak membuat spekulasi atau menyebarkan maklumat yang belum disahkan berhubung isu berkenaan, sebaliknya mendapatkan penjelasan menerusi saluran rasmi jabatan.
+
+
+---
+### 东岳观两期工程告竣 第三期工程稳步推进
+
+*2026-12-29 08:34｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-3.43.12-PM.jpeg&q=75"></div>
+
+（古晋29日讯）古晋东岳观三阶段提升工程进展顺利，其中首两个阶段工程已顺利完成，第三阶段工程目前正稳步推进，预计赶在农历新年前全面竣工，进一步完善道观设施，为推动文化传承及慈善公益活动创造更有利条件。
+
+古晋东岳观主席方文祥指出，有关提升工程得以顺利落实，有赖于社会各界及广大善信慷慨解囊、出钱出力，同时也离不开砂政府及砂其他宗教事务单位（UNIFOR）拨款支持。
+
+他也特别感谢砂副总理兼公共卫生及地方政府部长拿督阿玛沈桂贤给予大力协助，以及理事会成员群策群力，共同推动各项工程顺利展开。
+
+他透露，首阶段扩建感恩堂及焚化炉工程，以及第二阶段屋顶翻新工程均已完成；第三阶段涉及阳台扩建、兴建多用途礼堂及增设壁画等工程，目前正按计划稳步推进，预计于农历新年前全面竣工。
+
+方文祥前晚在古晋东岳观新届理事会复选会议上致词时强调，新届理事会的产生，不仅象征会务传承与延续，更意味着新一轮责任与使命的开始。
+
+他指出，古晋东岳观供奉主神东岳大帝，于上世纪50年代由先贤从中国福建莆田迎请至古晋，香火传承至今已逾70载，而现有道观建筑则于2002年5月10日正式落成启用。
+
+他说，回顾东岳观多年来发展历程，道观能一路稳健发展、香火鼎盛，离不开历届理事会无私奉献，以及十方善信长期以来的鼎力支持。
+
+“随着道观提升工程陆续完成，硬体设施逐步完善，接下来更重要的是善用现有空间，让东岳观不仅是善信膜拜祈福场所，更成为传承中华文化、弘扬孝道精神及推动慈善公益的重要平台。”
+
+展望新届理事会未来三年任期，方文祥希望全体理事秉持守正创新、传承文化理念，在延续传统仪轨及节庆活动的同时，积极吸引年轻一代参与，促进老、中、青三代携手接力，让传统文化薪火相传。
+
+他也勉励新届理事凝聚团队力量，加强与妇女组、青年团及神事组之间的协调与合作，以务实、高效态度推动各项观务发展。
+
+同时，他强调，道观也将积极开展慈善公益活动，履行回馈社会、济世利人使命，将善信支持与护持转化为实际社区关怀及公益行动，不负各界信任与期望。
+
+名誉顾问：郭德瑞、郑天明、方林燕珠、陈亚兴、郑顺安、方文义、甲必丹刘天金
+
+
+---
+### 336 kenderaan diperiksa di Kuching, Samarahan
+
+*2026-12-29 05:32｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-29T132944.608.png&q=75"></div>
+
+KUCHING, 29 Dis: Sebanyak 336 kenderaan pelbagai jenis diperiksa Jabatan Pengangkutan Jalan (JPJ) Sarawak menerusi Ops Krismas 2026 yang dijalankan di sekitar Kuching dan Samarahan, semalam.
+
+Operasi yang dilaksanakan Unit Operasi JPJ Kuching itu melibatkan rondaan dan pemantauan bagi memastikan pengguna jalan raya mematuhi peraturan serta undang-undang yang ditetapkan.
+
+Menurut kenyataan JPJ Sarawak, hasil pemeriksaan mendapati beberapa kesalahan dikesan, antaranya tidak memiliki lesen memandu, lesen memandu tamat tempoh, Lesen Kenderaan Motor (LKM) tamat tempoh serta tiada perlindungan insurans kenderaan.
+
+“Pemeriksaan turut mengesan kesalahan lain yang melibatkan aspek teknikal kenderaan.
+
+“Semua kesalahan yang dikenal pasti telah diambil tindakan sewajarnya mengikut peruntukan undang-undang dan peraturan yang sedang berkuat kuasa,” menurut kenyataan itu.
+
+Dalam pada itu, JPJ Sarawak menasihatkan orang ramai supaya memastikan lesen memandu, LKM dan perlindungan insurans kenderaan masing-masing sentiasa sah.
+
+Pengguna jalan raya juga diingatkan supaya memastikan kenderaan berada dalam keadaan baik dan selamat digunakan bagi mengurangkan risiko kemalangan.
+
+JPJ Sarawak menegaskan bahawa pematuhan terhadap peraturan jalan raya merupakan tanggungjawab setiap pengguna demi menjamin keselamatan diri sendiri serta pengguna jalan raya lain.-TVS
+
+
+---
+### JPJ periksa 64 kenderaan menerusi Ops Krismas di Sarikei
+
+*2026-12-29 04:09｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-11.40.54-AM.jpeg&q=75"></div>
+
+SARIKEI, 29 Dis: Sebanyak 64 kenderaan pelbagai jenis diperiksa Jabatan Pengangkutan Jalan (JPJ) Sarawak menerusi Ops Krismas 2026 yang dijalankan di sekitar Bandar Sarikei dan Lebuhraya Pan Borneo Sarikei-Sibu, semalam.
+
+Operasi yang dilaksanakan Unit Operasi JPJ Sarikei itu melibatkan rondaan dan pemantauan bagi memastikan pengguna jalan raya mematuhi peraturan lalu lintas sepanjang musim perayaan Krismas.
+
+Menurut kenyataan JPJ Sarawak, hasil pemeriksaan mendapati beberapa kesalahan dikesan, antaranya memandu tanpa lesen yang sah, Lesen Kenderaan Motor (LKM) tamat tempoh serta tidak mempunyai perlindungan insurans kenderaan.
+
+“Pemeriksaan turut mengenal pasti kesalahan lain berkaitan aspek teknikal kenderaan.
+
+“Semua kesalahan yang dikesan telah diambil tindakan sewajarnya mengikut peruntukan undang-undang dan peraturan yang sedang berkuat kuasa,” menurut kenyataan itu.
+
+JPJ Sarawak akan meneruskan rondaan, pemantauan dan aktiviti penguatkuasaan sepanjang Ops Krismas 2026 bagi memastikan pengguna jalan raya sentiasa mematuhi peraturan serta mengutamakan keselamatan ketika memandu.-TVS
 
 
 ---
@@ -115,118 +293,6 @@
 “执法人员也发现其他涉及车辆技术规格的违规问题，所有查获的违规行为均已依据现行法律及条例采取相应行动。”
 
 砂陆路交通局表示，在“2026年圣诞节执法行动”期间，该局将持续展开道路巡逻、监督及执法工作，确保道路使用者时刻遵守交通法规，并在驾驶时将安全放在首位。
-
-
----
-### Tiada pemilik berdaftar tampil tuntut kereta disita – JPJ Sarawak
-
-*2026-12-29 10:37｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-5.36.06-PM.jpeg&q=75"></div>
-
-KUCHING, 29 Dis: Jabatan Pengangkutan Jalan (JPJ) Sarawak menjelaskan tiada pemilik berdaftar tampil menuntut sebuah kereta yang disita, susulan isu berhubung kenderaan berkenaan yang tular di media sosial baru-baru ini.
-
-JPJ Sarawak dalam kenyataan hari ini memaklumkan, berdasarkan semakan rekod jabatan, surat pemakluman berkaitan proses lelongan kenderaan akan dihantar kepada pemilik berdaftar menggunakan alamat kediaman yang direkodkan dalam sistem JPJ.
-
-“Sehubungan itu, tuntutan terhadap kenderaan yang disita hanya boleh dibuat oleh pemilik berdaftar atau waris yang sah, tertakluk kepada prosedur serta dokumen sokongan yang ditetapkan.
-
-“JPJ Sarawak turut menegaskan bahawa tindakan pengurusan kenderaan sita dilaksanakan mengikut peruntukan undang-undang dan prosedur yang berkuat kuasa serta menafikan dakwaan berlaku ketidakpatuhan prosedur dalam menangani perkara berkenaan,” demikian menurut kenyataan itu.
-
-Dalam pada itu, JPJ Sarawak mengingatkan pemilik kenderaan berdaftar dan pemegang lesen memandu supaya memastikan maklumat peribadi serta alamat kediaman dalam rekod jabatan sentiasa tepat dan terkini.
-
-Ia selaras dengan Subseksyen 58A(1) Akta Pengangkutan Jalan 1987 (Akta 333) yang mewajibkan pemilik berdaftar kenderaan atau pemegang lesen memandu memaklumkan kepada JPJ mengenai sebarang pertukaran alamat kediaman dalam tempoh dua bulan.
-
-Kegagalan memaklumkan pertukaran alamat, termasuk memberikan alamat tidak lengkap atau palsu, merupakan satu kesalahan di bawah peruntukan berkenaan.
-
-Pengemaskinian maklumat dan alamat kediaman boleh dilakukan secara percuma di mana-mana pejabat JPJ atau Pusat Transformasi Bandar (UTC) di seluruh Sarawak bagi memastikan segala surat-menyurat dan notis rasmi dapat disampaikan kepada pemilik berdaftar.
-
-JPJ Sarawak turut menasihatkan orang ramai supaya tidak membuat spekulasi atau menyebarkan maklumat yang belum disahkan berhubung isu berkenaan, sebaliknya mendapatkan penjelasan menerusi saluran rasmi jabatan.
-
-
----
-### 东岳观两期工程告竣 第三期工程稳步推进
-
-*2026-12-29 08:34｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-3.43.12-PM.jpeg&q=75"></div>
-
-（古晋29日讯）古晋东岳观三阶段提升工程进展顺利，其中首两个阶段工程已顺利完成，第三阶段工程目前正稳步推进，预计赶在农历新年前全面竣工，进一步完善道观设施，为推动文化传承及慈善公益活动创造更有利条件。
-
-古晋东岳观主席方文祥指出，有关提升工程得以顺利落实，有赖于社会各界及广大善信慷慨解囊、出钱出力，同时也离不开砂政府及砂其他宗教事务单位（UNIFOR）拨款支持。
-
-他也特别感谢砂副总理兼公共卫生及地方政府部长拿督阿玛沈桂贤给予大力协助，以及理事会成员群策群力，共同推动各项工程顺利展开。
-
-他透露，首阶段扩建感恩堂及焚化炉工程，以及第二阶段屋顶翻新工程均已完成；第三阶段涉及阳台扩建、兴建多用途礼堂及增设壁画等工程，目前正按计划稳步推进，预计于农历新年前全面竣工。
-
-方文祥前晚在古晋东岳观新届理事会复选会议上致词时强调，新届理事会的产生，不仅象征会务传承与延续，更意味着新一轮责任与使命的开始。
-
-他指出，古晋东岳观供奉主神东岳大帝，于上世纪50年代由先贤从中国福建莆田迎请至古晋，香火传承至今已逾70载，而现有道观建筑则于2002年5月10日正式落成启用。
-
-他说，回顾东岳观多年来发展历程，道观能一路稳健发展、香火鼎盛，离不开历届理事会无私奉献，以及十方善信长期以来的鼎力支持。
-
-“随着道观提升工程陆续完成，硬体设施逐步完善，接下来更重要的是善用现有空间，让东岳观不仅是善信膜拜祈福场所，更成为传承中华文化、弘扬孝道精神及推动慈善公益的重要平台。”
-
-展望新届理事会未来三年任期，方文祥希望全体理事秉持守正创新、传承文化理念，在延续传统仪轨及节庆活动的同时，积极吸引年轻一代参与，促进老、中、青三代携手接力，让传统文化薪火相传。
-
-他也勉励新届理事凝聚团队力量，加强与妇女组、青年团及神事组之间的协调与合作，以务实、高效态度推动各项观务发展。
-
-同时，他强调，道观也将积极开展慈善公益活动，履行回馈社会、济世利人使命，将善信支持与护持转化为实际社区关怀及公益行动，不负各界信任与期望。
-
-名誉顾问：郭德瑞、郑天明、方林燕珠、陈亚兴、郑顺安、方文义、甲必丹刘天金
-
-
----
-### Ahmad Zahid bukan lagi TPM, ditawar Menteri di Jabatan Perdana Menteri- Anwar
-
-*2026-12-29 03:07｜更新：2026-12-29 04:46｜Azib Zikry Abdul Halim*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-29T110711.545.png&q=75"></div>
-
-IPOH, 29 Dis: Perdana Menteri, Datuk Seri Anwar Ibrahim mengesahkan, Presiden UMNO, Datuk Seri Dr Ahmad Zahid Hamidi tidak lagi memegang jawatan Timbalan Perdana Menteri.
-
-Bagaimanapun, Anwar berkata Ahmad Zahid ditawarkan jawatan Menteri di Jabatan Perdana Menteri (JPM) dengan tugas-tugas khas yang akan ditentukan oleh beliau, sekiranya Presiden UMNO itu bersetuju menerima tawaran berkenaan.
-
-“Bagi memastikan keadaan kekal tenang dan persefahaman dalam kerajaan terus diperkukuh, kita berpandangan pendekatan lebih sederhana wajar diambil, termasuk dengan menawarkan jawatan lain,” katanya pada sidang media behubung rombakan Kabinet di Jabatan Pendidikan Perak di sini, hari ini.
-
-Beliau berkata, tawaran jawatan baharu kepada Ahmad Zahid itu dibuat selepas mendapat perkenan Yang di-Pertuan Agong, Sultan Ibrahim semalam.
-
-Menurut Anwar, Ahmad Zahid perlu mengangkat sumpah bagi jawatan baharu itu sekiranya bersetuju menerima tawaran berkenaan kerana peletakan jawatannya daripada Kabinet sebelum ini telah pun diterima.
-
-Sementara itu, mengulas peletakan jawatan beberapa Menteri daripada UMNO, beliau berkata kebanyakan mereka mengemukakan surat dengan nada sopan dan sederhana dengan memberi penjelasan peletakan jawatan masing-masing.
-
-“Hampir semua menteri mengemukakan surat dengan nada yang baik, mengekalkan semangat persahabatan serta menjelaskan sebab mereka memilih untuk berundur.
-
-“Namun, keadaan itu berbeza dengan kenyataan Ahmad Zahid. Biasanya, jika terdapat ketidaksetujuan terhadap dasar tertentu atau perbezaan pendirian politik, perkara itu lebih mudah diterima,” katanya.
-
-Pada 21 Disember lalu, Ahmad Zahid mengumumkan peletakan jawatan sebagai Timbalan Perdana Menteri, selain memaklumkan keputusan BN menarik balik sokongan terhadap Kerajaan Perpaduan atas alasan hilang kepercayaan terhadap kepimpinan Anwar.
-
-Susulan keputusan itu, Ahmad Zahid turut mengumumkan bahawa semua Menteri dan Timbalan Menteri UMNO serta BN bersetuju meletakkan jawatan masing-masing dalam Kabinet. – TVS
-
-
----
-### Rombakan Kabinet: Fadillah kekal TPM tunggal
-
-*2026-12-29 03:18｜更新：2026-12-29 04:34｜Azib Zikry Abdul Halim*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2FWatermark-2026-07-06T111204.481.jpg&q=75"></div>
-
-IPOH, 29 Dis: Datuk Amar Fadillah Yusof kekal sebagai satu-satunya Timbalan Perdana Menteri selepas Perdana Menteri, Datuk Seri Anwar Ibrahim mengumumkan rombakan kecil Kabinet hari ini.
-
-Anwar berkata cadangan untuk tidak lagi mempunyai dua Timbalan Perdana Menteri itu dibuat selepas mengambil kira keadaan politik semasa serta keperluan mengelakkan ketegangan berpanjangan.
-
-“Saya telah persembahkan kepada Tuanku semalam, sekarang hanya ada satu Timbalan Perdana Menteri iaitu Datuk Amar Fadillah Yusof. Tuanku perkenan pandangan saya bahawa tidak perlu lagi dua Timbalan Perdana Menteri,” katanya pada sidang media berhubung rombakan Kabinet di Jabatan Pendidikan Negeri Perak, hari ini.
-
-Sementara itu, mengulas kedudukan Datuk Seri Ahmad Zahid Hamidi, Anwar berkata, Presiden UMNO itu tidak lagi memegang jawatan Timbalan Perdana Menteri, sebaliknya dipelawa menyertai semula Kabinet sebagai Menteri di Jabatan Perdana Menteri.
-
-Anwar berkata, tawaran itu dibuat bagi meredakan ketegangan politik serta mengekalkan hubungan baik antara parti dalam Kerajaan Perpaduan.
-
-“Jika bersetuju, beliau terpaksa mengangkat sumpah baharu kerana beliau sudah meletakkan jawatan (Timbalan Perdana Menteri) dan peletakan jawatan itu diterima.
-
-“Ini diterima sejak dua minggu yang lalu, yang sudah saya persembahkan kepada Tuanku Yang di-Pertuan Agong, Sultan Ibraim. Jadi, jika beliau (Ahmad Zahid) bersetuju, beliau hanya akan menjadi Menteri di JPM dengan tugas-tugas khas yang akan ditentukan oleh Perdana Menteri,” katanya.
-
-Mengulas lanjut, Anwar berkata, walaupun kerajaan mempunyai sokongan mencukupi di Parlimen, beliau tetap mengutamakan keharmonian dan persefahaman antara parti yang membentuk kerajaan.
-
-“Kita mahu keadaan tenang dan nampak ada persefahaman memulihkan keadaan begitu kukuh,” katanya. – TVS
 
 
 ---
@@ -413,67 +479,3 @@ Mengulas lanjut, Anwar berkata, walaupun kerajaan mempunyai sokongan mencukupi d
 准备阶段则着重于主题式及项目式学习活动，以培养学生的学习兴趣，并为正式学习做好准备。
 
 哈丽娜补充，这项计划除了帮助学生适应小学生活，也有助于减轻家长对孩子适应能力的担忧，同时让教师更好地了解学生的需求，尤其是6岁入学的学生。
-
-
----
-### 【内阁小改组】法迪拉续留任 成我国唯一副揆
-
-*2026-12-29 07:37｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FWATERMARK-TVS-DO-NOT-DELETE-2026-11-15T152210.118.jpg&q=75"></div>
-
-（怡保29日讯）首相拿督斯里安华今日宣布联邦内阁小幅改组，原任副首相拿督阿玛法迪拉尤索夫继续留任，成为我国目前唯一副首相。
-
-他指出，他昨日在柔佛新山巴西柏兰宜王宫觐见国家元首苏丹依布拉欣陛下时，有关人事安排已获得陛下御准。
-
-安华今日在怡保召开记者会，宣布联邦内阁小改组时，如是表示。
-
-同时，他透露，他已建议由早前辞去副首相职务的国阵兼巫统主席拿督斯里阿末扎希，出任首相署部长，负责由首相指定的特别事务。
-
-他说，若阿末扎希接受这项委任，就必须重新在国家元首面前宣誓就职，并以首相署部长身份重返内阁。
-
-安华指出，有关委任建议已获得国家元首御准，但截至目前，尚未收到阿末扎希是否接受新职的明确答复。
-
-
----
-### 6国阵部长暂获留任 安华限年底前表态去留
-
-*2026-12-29 07:33｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-29T114033.975.png&q=75"></div>
-
-（怡保29日讯）首相拿督斯里安华宣布，目前仍在任的6名国阵部长暂时维持原职，但必须在12月31日之前明确表态是否继续留任，否则将被视为自动放弃部长职位。
-
-他指出，政府有必要为有关部长去留设下明确期限，以便完成后续内阁人事安排，确保新任部长能于明年1月初顺利宣誓就职。
-
-安华今日在怡保召开记者会，宣布联邦内阁小幅改组时，如是指出。
-
-他透露，他昨日觐见国家元首时，已就此事向陛下禀报，并表明有关问题不宜继续拖延，必须在明确的期限内作出决定。
-
-不过，他表示，据目前掌握的情况，多数仍在任的国阵部长似乎倾向继续留任。
-
-
----
-### 安华感谢砂沙力挺 共保国家政局稳定
-
-*2026-12-29 07:28｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T210334.953.png&q=75"></div>
-
-（怡保29日讯）首相拿督斯里安华感谢沙巴和砂拉越盟党，在有人企图动摇政局时，依然选择与团结政府并肩同行。
-
-他强调，沙砂盟党的支持和信任，对维护政局稳定至关重要，让政府能安心施政，专注推动国家发展及改善人民福祉。
-
-安华表示，尽管政府本着团结与协商精神，给予各方充足发挥空间，但仍有人企图推翻政府，强行推动政权更迭。
-
-“这并没有阻止他们企图推翻政府、强行换政府的目的，我大概知道他们的盘算，他们以为获得支持，获得半岛政党，尤其包括沙巴和砂政党支持，所以我要在这里说，我向砂沙盟党的忠诚致敬，感谢他们与我们同在。”
-
-也是公正党主席的安华，昨晚与霹雳州公正党领袖及基层交流会上致词时，这么说。
-
-他强调，团结政府目前依然掌握多数支持，理应获准继续执政直到任期届满。
-
-针对提前举行大选的建议，安华透露，目前有各种日期提议，包括今年12月至明年4月。
-
-不过他重申，政府当下的首要任务，依然是持续推进发展议程、维护人民福祉，以及巩固国家经济。
-
-安华也补充，任何解散国会的建议，都必须由首相提呈国家元首御准。

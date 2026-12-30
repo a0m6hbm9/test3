@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-30T02:54:09.077000+00:00</updated>
+  <updated>2026-12-30T03:30:26.221000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,22 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/221255ywmm3bk</id>
+    <title>Line除了綁定手機號碼，總共有(5)個欄位需要確認✅大家務必在([)年底前要設定完成(])喔！不然帳號被刪除、全部資料有可能通通都消失🫠</title>
+    <updated>2026-12-30T03:30:26.221000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>趕快檢查🧐
+</p>
+<p>(提醒)也記得幫家中長輩小孩的手機和裝置一起檢查設定喔！
+</p>]]></content>
+    <link href="https://cofacts.tw/article/221255ywmm3bk"/>
+    <summary>Line除了綁定手機號碼，總共有(5)個欄位需要確認✅大家務必在([)年底前要設定完成(])喔！不然帳號被刪除、全部資料有可能通通都消失🫠</summary>
+    <published>2026-12-30T03:30:26.221000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/HTrexKIBEY7yIwhpjEC8</id>
     <title>1000</title>
@@ -2031,35 +2047,5 @@
     <link href="https://cofacts.tw/article/gjoCv6IBEY7yIwhpNzR5"/>
     <summary>人类每天吃两个鸡蛋，对身体有什么好处？</summary>
     <published>2026-12-28T23:35:23.253000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/JzrBvqIBEY7yIwhpnzTL</id>
-    <title>昨天</title>
-    <updated>2026-12-28T22:24:50.114000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>Bryan
-</p>
-<p>「幫我看兩支短片,兩分鐘」
-</p>
-<p>這是我測試撰寫文案轉影片
-</p>
-<p>製作的草稿測試
-</p>
-<p>game-files/clips/index.html
-</p>
-<p>看兩支短片
-</p>
-<p>兩支各 30 秒左右,有聲音,不
-</p>
-<p>想看隨時可以跳過。看完答兩...
-</p>
-<p>Jack
-</p>]]></content>
-    <link href="https://cofacts.tw/article/JzrBvqIBEY7yIwhpnzTL"/>
-    <summary>昨天</summary>
-    <published>2026-12-28T22:24:50.114000+00:00</published>
   </entry>
 </feed>

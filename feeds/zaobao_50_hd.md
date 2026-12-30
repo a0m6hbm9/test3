@@ -1,10 +1,10 @@
-### 平价超市鸡蛋冷冻鸡肉优惠价 延至明年2月底
+### 平价超市鸡蛋和冷冻鸡肉优惠价 延至明年2月底
 
 *2026-12-30 11:08｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b69a5f7a05b1c6315a4294542bea03a01b2c89f96d897c5d7fe6e452fc6481e2?w=1200&ssl=1&quality=75"></div><p align="center"><em>平价超市将指定品牌鸡蛋和冷冻鸡肉（图中购物篮内）的低价优惠延长至明年2月底，两款商品的售价均为2021年以来最低。 （平价集团提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb69a5f7a05b1c6315a4294542bea03a01b2c89f96d897c5d7fe6e452fc6481e2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>平价超市将指定品牌鸡蛋和冷冻鸡肉（图中购物篮内）的低价优惠延长至明年2月底，两款商品的售价均为2021年以来最低。 （平价集团提供）</em></p>
 
-平价超市 延长鸡蛋和冷冻鸡肉的优惠价至2027年2月28日，公众在 农历新年 期间仍可以4元9角5分购买30粒鸡蛋，以及以2元5角购买一公斤冷冻鸡肉。
+平价超市 延长鸡蛋和冷冻鸡肉的优惠价至2027年2月28日，公众在 农历新年 期间仍可以4元9角5分购买30个鸡蛋，以及以2元5角购买1公斤冷冻鸡肉。
 
 平价集团（FairPrice Group）星期三（12月30日）发文告说，这两款商品的售价为2021年以来最低，分别比原价低23%和58%，两款商品合计可省下5元。
 
@@ -12,11 +12,11 @@
 
 参与促销的鸡蛋品牌为达顺（Dasoon）及广和（Khwan Hup），冷冻鸡肉则为Seara品牌。每名顾客最多可购买两盘鸡蛋和两包冷冻鸡肉。优惠不适用于平价精品超市（FairPrice Finest）、平价霸级超市（FairPrice Xtra）和网上商店。
 
-文告指出，本地食品通胀率今年11月微升至2.4%。过去五年，本地鸡蛋价格波动较大，2022年4月，各大超市每盘30粒装鸡蛋的售价一度涨至约7元5角。
+文告指出，本地食品通胀率今年11月微升至2.4%。过去五年，本地鸡蛋价格波动较大，2022年4月，各大超市每盘30个装鸡蛋的售价一度涨至约7元5角。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4639f1c773782ed69de726ca395a68cc139837befacecb60ff1c6641ff44496f?w=1200&ssl=1&quality=75"></div><p align="center"><em>平价延长每周购物折扣至明年底 CHAS蓝橙卡6%折扣持续至2月底</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4639f1c773782ed69de726ca395a68cc139837befacecb60ff1c6641ff44496f&q=75"></div><p align="center"><em>平价延长每周购物折扣至明年底 CHAS蓝橙卡6%折扣持续至2月底</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a2db03d4fc4a47536ecc0c3c4a95bb7287440a5ec87f04d555962d1944e78117?w=1200&ssl=1&quality=75"></div><p align="center"><em>平价超市消费满25元 持CHAS蓝橙卡每周可免费领全麦面包</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa2db03d4fc4a47536ecc0c3c4a95bb7287440a5ec87f04d555962d1944e78117&q=75"></div><p align="center"><em>平价超市消费满25元 持CHAS蓝橙卡每周可免费领全麦面包</em></p>
 
 平价集团总裁韦朴（Vipul Chawla）说：“我们希望通过延长鸡蛋和冷冻鸡肉的低价优惠，让各家各户在接下来的佳节期间，无须担心这两款商品涨价，也能继续节省开支。”
 
@@ -30,7 +30,7 @@
 
 *2026-12-30 10:40｜黄俊贤*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5e433c84b33bba61ab6d93c6ef052a1db3eaeabbaa2e57d673bcb50be3d3480a?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5e433c84b33bba61ab6d93c6ef052a1db3eaeabbaa2e57d673bcb50be3d3480a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 因擦碰到施工围栏，一辆SMRT巴士后车门爆裂。 （取自“只有亿点胖”小红书）
 
@@ -52,7 +52,7 @@
 
 *2026-12-30 10:13｜姚可嘉*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/23759d18f26d6693ff95f4712f8c6906d1c8b66de960661536271d8a78086202?w=1200&ssl=1&quality=75"></div><p align="center"><em>这起事件发生在2026年8月15日下午约4时37分，地点在马林百列乐斯广场（Roxy Square）购物中心的一家咖啡店。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F23759d18f26d6693ff95f4712f8c6906d1c8b66de960661536271d8a78086202%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>这起事件发生在2026年8月15日下午约4时37分，地点在马林百列乐斯广场（Roxy Square）购物中心的一家咖啡店。 （档案照片）</em></p>
 
 涉嫌在咖啡店推倒本地老字号“美樱云吞面”老摊主，40岁男子被控上法庭。由于公开被告身份可能导致他的孩子身份曝光，法官批准辩方律师申请，发出禁止披露令，禁止媒体报道被告身份。
 
@@ -64,9 +64,9 @@
 
 控方在庭上援引《儿童与青少年法令》，申请禁止披露令（gag order），但仅要求禁止披露被告孩子的身份。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/794ecc01d0e3c0da4b93dcc7ab188d5f1b155042db612490cccc3fa4e0a86ec4?w=1200&ssl=1&quality=75"></div><p align="center"><em>云吞面老摊主摸女童头遭推倒致骨折 40岁男子周三被控蓄意伤人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F794ecc01d0e3c0da4b93dcc7ab188d5f1b155042db612490cccc3fa4e0a86ec4&q=75"></div><p align="center"><em>云吞面老摊主摸女童头遭推倒致骨折 40岁男子周三被控蓄意伤人</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/19f6d3848938b1f81ab7f4db0dea673b95b5c1f79e6fb203cca02be3f1c0ee78?w=1200&ssl=1&quality=75"></div><p align="center"><em>被推倒背部骨折后复工 老摊主坦言不敢再摸小孩头</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19f6d3848938b1f81ab7f4db0dea673b95b5c1f79e6fb203cca02be3f1c0ee78&q=75"></div><p align="center"><em>被推倒背部骨折后复工 老摊主坦言不敢再摸小孩头</em></p>
 
 不过，被告的代表律师指出，这起案件备受媒体关注，被告的女儿也受到影响，一旦媒体报道被告的身份，孩子的身份也可能曝光，因此申请扩大禁止披露令的范围。
 
@@ -90,7 +90,7 @@
 
 *2026-12-30 09:22｜郑智浩*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0e694c976e288aebd0579df00f3f900d6c16d6205e1890a99ac3c03450c3cee3?w=1200&ssl=1&quality=75"></div><p align="center"><em>《联合早报》梳理各项消费券、积分和扣税措施的适用条件及截止日期，方便读者掌握哪些福利即将到期、哪些仍可留待明年使用。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e694c976e288aebd0579df00f3f900d6c16d6205e1890a99ac3c03450c3cee3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>《联合早报》梳理各项消费券、积分和扣税措施的适用条件及截止日期，方便读者掌握哪些福利即将到期、哪些仍可留待明年使用。 （档案照片）</em></p>
 
 2027年即将到来，你手中的消费券都用完了吗？想要减轻明年的个人所得税负担，又有哪些事项须赶在年底前办妥？
 
@@ -106,7 +106,7 @@
 
 2026年1月，每户新加坡公民家庭获发300元社理会 邻里购物券 。这批购物券将在年底到期。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/30409c0fd6bf3aba0dcc7a2185f7705ce407762c55ef12c79aea2447b11fd866?w=1200&ssl=1&quality=75"></div><p align="center"><em>公民和永久居民为自己或符合条件的亲人现金填补特别户头或退休户头，或符合规定的保健储蓄户头，可享所得税减免。（档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F30409c0fd6bf3aba0dcc7a2185f7705ce407762c55ef12c79aea2447b11fd866&q=75"></div><p align="center"><em>公民和永久居民为自己或符合条件的亲人现金填补特别户头或退休户头，或符合规定的保健储蓄户头，可享所得税减免。（档案照片）</em></p>
 
 新加坡公民和永久居民以现金填补自己或符合条件的亲人的 公积金 特别户头（55岁以下）或退休户头（年满55岁），或符合规定的保健储蓄户头，可享有个人所得税减免。
 
@@ -128,7 +128,7 @@
 
 2026年6月，每户公民家庭获发另一笔500元社理会邻里购物券，有效期至2027年底，与2026年1月发放的300元购物券不同。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/28c45032405ac9684ad0b946e4281635144027cf300da4c2d3bf2b939f5dcbdc?w=1200&ssl=1&quality=75"></div><p align="center"><em>公众可使用气候优惠券购买12类符合条件的节能和省水产品，包括冰箱、冷气机、洗衣机等。（档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F28c45032405ac9684ad0b946e4281635144027cf300da4c2d3bf2b939f5dcbdc&q=75"></div><p align="center"><em>公众可使用气候优惠券购买12类符合条件的节能和省水产品，包括冰箱、冷气机、洗衣机等。（档案照片）</em></p>
 
 居住在组屋的公民和永久居民家庭，分别在2024年4月和2025年4月获发300元和100元气候优惠券。计划2025年4月也扩大至居住在私人住宅的公民家庭，让这些家庭同样可领取400元气候优惠券。
 
@@ -430,6 +430,26 @@
 
 
 ---
+### 人民币兑美元中间价逾四年来首次升破6.7关口
+
+*2026-12-30 11:26｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F91d54d724e4c246e79c4b5edf674655f907630fa72bd4018c9f046d2c9b7a1c6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+中国人民银行星期三（12月30日）开市前将人民币兑美元中间价调强至1美元兑6.6998元人民币，为2022年7月11日以来首次升破6.7关口。 （路透社档案照片）
+
+中国人民银行星期三（12月30日）开市前将人民币兑美元中间价调强至1美元兑6.6998元人民币，为2022年7月11日以来首次升破6.7关口。
+
+据路透社报道，星期三的中间价仍较路透社估算的6.6802偏弱196点。人民币兑美元即期汇率可在每日中间价上下各2%的区间内波动。
+
+市场人士指出，中国央行今年以来逐步调强人民币兑美元中间价，但中间价仍弱于市场预期，显示央行有意放缓人民币升值步伐。
+
+路透社按星期三的中间价测算，反映人民币对一篮子货币整体表现的CFETS人民币汇率指数升至106.46，创2022年3月14日以来新高，今年以来累计上涨8.6%。
+
+標籤：中国金融、中国经济、财经看点
+
+
+---
 ### 习近平将于星期四晚7时发表新年贺词
 
 *2026-12-30 10:56｜联合早报*
@@ -662,35 +682,27 @@
 
 
 ---
-### 中国官方电影平台预告《沙丘3》将如期上映
+### 朝鲜被指2026年窃币70亿美元 借AI渗透日本创汇
 
-*2026-12-30 07:51｜联合早报*
+*2026-12-30 11:26｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ac412eb330402616442906c5920443d7b728f7474b3f658866f441f6a556c5f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国电影数据信息网发布的上映预告显示，好莱坞科幻电影《沙丘3》将于12月31日在中国大陆如期上映。图为12月19日，民众走过北京一家电影院外的《沙丘3》宣传海报。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F40d7f782ce52b7fa4b8dc65038a122ab5be99652f7eb7871d705ba15ec7d8a8c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>全球最大加密货币交易所币安（Binance）今年11月发布报告，调查其平台10月29日在约四小时内遭黑客盗走60亿美元的事件。美国联邦调查局（FBI）将事件归咎于疑与朝鲜有关的黑客。 （路透社档案照片）</em></p>
 
-好莱坞科幻电影《沙丘3》在中国大陆的首映礼和多场点映活动相继取消后，中国官方电影平台最新发布的预告显示，影片将于12月31日如期上映。
+韩国情报机构指出，朝鲜2026年从包括币安（Binance）在内的海外虚拟资产企业盗取创纪录的70亿美元（约91亿新元）加密货币，写下历来最高窃取纪录。
 
-由中国国家电影专项资金办公室运营的中国电影数据信息网星期二（12月29日）发布“新片上映预告”，其中包括将于星期四（12月31日）公映的《沙丘3》（Dune: Part Three）。
+与此同时，朝鲜工程师也借助人工智能（AI）扩大海外远程接案与创汇。《日经新闻》调查揭露，日本北海道一家IT开发公司疑涉此类运作，凸显平壤正以多元技术绕开制裁、筹措外汇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2c9123378cf001690a1386dc6b3a0213fe34b7dd5b4e61fc83f20d37551e23f0&q=75"></div><p align="center"><em>中国电影数据信息网12月29日发布的“新片上映预告”显示，好莱坞科幻电影《沙丘3》（中）将于12月31日在中国大陆如期上映。（中国电影数据信息网截图）</em></p>
+在加密窃案方面，币安今年11月发布报告，调查其平台10月29日在约四小时内遭黑客盗走60亿美元的事件。美国联邦调查局（FBI）归咎于疑与朝鲜有关的黑客，并指平壤另以社会工程手法锁定加密货币与Web3领域人士。朝鲜则否认指控，领导人金正恩胞妹金与正斥为“荒谬言辞”，称事件是美方敌对政策延伸。
 
-《沙丘3》服装设计师杰奎琳·韦斯特（Jacqueline West）早前接受美国时尚杂志《W》专访时披露，由美国演员蒂莫西·查拉梅（Timothée Chalamet）饰演的男主角保罗登基称帝后，所穿长袍的设计灵感来自西藏精神领袖达赖喇嘛的服饰。
+区块链分析公司Chainalysis报告指出，朝鲜疑涉41起攻击，窃资近80亿美元。截至12月初，其在黑客攻击总损失中的占比五年内从15%升至86%。
 
-这番言论随后在中国社交媒体上引发争议。北京、上海、广州等多个城市原定于12月19日和20日举行的首轮点映活动陆续取消。
+除黑客行动外，朝鲜IT人员也借AI降低渗透门槛。《日经》比对泄露数据、GitHub与接单平台资讯后，锁定北海道带广市一家2023年成立的IT公司核心工程师“高乐”（Gao Le），其办公室设远程操控电脑，疑为伪装本地办公的“笔记本电脑农场”。
 
-《沙丘3》官方微博账号12月19日发文宣布，原定于12月21日及22日举办的中国首映礼及相关观影活动，“因活动安排调整”，决定全部取消。影片导演丹尼斯·维伦纽瓦（Denis Villeneuve）原定赴北京出席首映礼。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b72b353fff65792498d0e77336dcc7fbb99dad19c3bf014f725be96d6d08063&q=75"></div><p align="center"><em>韩国指朝鲜窃取逾90亿新元虚拟资产</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc2566f4c8c18f88ae813751e49afc2f1fa78bdfeb0101f7e9575b86f658abf2&q=75"></div><p align="center"><em>央视电影频道原定周末播出《沙丘》 现改播法国电影</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a410602e5f536d83e0d1e913eab9634b6adeb42f12ee21104255dfc4361c2fd&q=75"></div><p align="center"><em>美媒揭朝鲜黑客借助AI行窃 逾1400人受害</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0897299387297571a51ff12cb8ce109a988b243eb7b540783d53c16cb25b814&q=75"></div><p align="center"><em>服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性</em></p>
-
-香港《明报》报道，多名电影博主随后透露，《沙丘3》原定于上周末在北京、上海、深圳等城市IMAX影厅举行的第二轮点映活动也被取消。
-
-中国外交部发言人郭嘉昆12月21日在例行记者会上被问及中国是否会禁止《沙丘3》上映时，建议记者向中国主管部门询问。他也重申，第十四世达赖喇嘛是“一名政治流亡者，长期披着宗教的外衣，从事反华分裂活动”。
-
-《沙丘》系列前两部电影分别于2021年和2024年在中国大陆上映，取得2亿6800万元（人民币，下同，约5200万新元）和3亿5900万元的票房成绩。
-
-標籤：电影、中国、达赖喇嘛
+標籤：朝鲜、黑客、加密货币、人工智能
 
 
 ---
@@ -979,38 +991,6 @@
 美国哥伦比亚大学教授萨克斯也在会上发言。他引述民调机构YouGov的调查结果指出，超过半数美国人不赞成美国空袭古巴，仅26%表示支持。
 
 標籤：美国、古巴、联合国
-
-
----
-### 泽连斯基：俄军或在新年停火前发动导弹袭击
-
-*2026-12-30 00:16｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F77e07c3f54d5e7bfce52cc3ea55661b4f8635dcf0c0e6ba630aae705042ea46d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-在美国斡旋下，俄乌双方同意在圣诞节、新年和明年1月初的东正教圣诞节期间，分别停火48小时。 （法新社）
-
-乌克兰总统泽连斯基警告，俄罗斯正计划在星期三（12月30日）晚间新年停火生效前，对乌克兰发动大规模导弹袭击，重演圣诞节停火前持续24小时的攻势。
-
-法新社报道，泽连斯基星期二（29日）在社交媒体发文说：“就在新年和第二阶段停火即将到来之际，俄罗斯正准备对我国的城市和社区发动又一轮大规模袭击。”
-
-这是泽连斯基过去一周内第三次发出类似警告。
-
-他说，根据乌克兰情报部门掌握的信息，俄罗斯已“准备了约70枚导弹”，但没有透露更多细节。
-
-在美国斡旋下，俄乌双方同意在圣诞节、新年和明年1月初的东正教圣诞节期间，分别停火48小时。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ae0f3fbfb80be8e7e9754edbe167b917db75ff400e4da99147d6aa4fc211689&q=75"></div><p align="center"><em>消息：俄乌预计本周再交换逾千名战俘</em></p>
-
-疑似俄无人机侵入波兰领空坠毁 波军指或受乌军电子干扰
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F093fc29fd2c1d6449686e6d34afc43ac3780966ec338be9d8ed19af23a59fe7a&q=75"></div>
-
-新年停火将于星期三生效，直至星期五（1月1日）。
-
-圣诞节停火期间，俄乌双方均未发动大规模袭击，但双方相互指责对方在前线数百次违反停火协议。
-
-標籤：俄乌战争、俄罗斯、乌克兰、停火
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-30T02:54:09.077000+00:00</updated>
+  <updated>2026-12-30T03:30:26.221000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,22 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/221255ywmm3bk</id>
+    <title>Line除了綁定手機號碼，總共有(5)個欄位需要確認✅大家務必在([)年底前要設定完成(])喔！不然帳號被刪除、全部資料有可能通通都消失🫠</title>
+    <updated>2026-12-30T03:30:26.221000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>趕快檢查🧐
+</p>
+<p>(提醒)也記得幫家中長輩小孩的手機和裝置一起檢查設定喔！
+</p>]]></content>
+    <link href="https://cofacts.tw/article/221255ywmm3bk"/>
+    <summary>Line除了綁定手機號碼，總共有(5)個欄位需要確認✅大家務必在([)年底前要設定完成(])喔！不然帳號被刪除、全部資料有可能通通都消失🫠</summary>
+    <published>2026-12-30T03:30:26.221000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/HTrexKIBEY7yIwhpjEC8</id>
     <title>1000</title>
@@ -2115,49 +2131,5 @@
     <link href="https://cofacts.tw/article/1by0f3w3znfbk"/>
     <summary>【寒流來襲，今晚睡覺前，請先去看看你爸媽房間的溫度。】</summary>
     <published>2026-12-28T20:26:55.102000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/2DpgvaIBEY7yIwhpKTKj</id>
-    <title>AI 摘要</title>
-    <updated>2026-12-28T15:58:45.661000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>「2027年最新稅務審查通告」的.zip 壓縮檔是近期在 LINE 上流傳的木馬病毒詐騙檔案,千萬不要
-</p>
-<p>點擊或下載! Instagram.mrted... +1
-</p>
-<p>近期許多台灣民眾在電腦版或手機版 LINE上,收到好友傳來名為「2027年最新稅務審查通告,請電
-</p>
-<p>腦查閱.zip」的不明壓縮檔。這並非國稅局的官方通知,而是駭客盜用他人帳號後自動散播的惡意程
-</p>
-<p>式。
-</p>
-<p>A 遇到此訊息的處理方式
-</p>
-<p>完全未點擊:請直接將該則訊息刪除,並提醒傳送給你的親友「你的 LINE 帳號可能已經中毒或被
-</p>
-<p>盜用了」。@
-</p>
-<p>已經下載並解壓縮(特別是電腦版):電腦極可能已被植入木馬病毒,且你的LINE 帳號也會開始
-</p>
-<p>自動轉傳此檔案給所有聯絡人。請立刻採取以下補救措施:
-</p>
-<p>1.立即斷開網路:拔除電腦網路線或關閉 Wi-Fi,阻斷病毒繼續向外傳送資料。
-</p>
-<p>2.強制登出所有裝置:使用手機開啟 LINE,進入「設定」>「我的帳號」>「登入中的裝置」,
-</p>
-<p>將電腦版等不明登入全部登出。
-</p>
-<p>3. 更改密碼:立即更改 LINE 密碼,以及該台電腦曾登入過的重要帳號密碼(如網路銀行、
-</p>
-<p>Google 帳號等)。
-</p>
-<p>4. 全面掃毒:使用防毒軟體對電腦進行完整掃描,若無法徹底清除,建議重灌作業系統。18
-</p>]]></content>
-    <link href="https://cofacts.tw/article/2DpgvaIBEY7yIwhpKTKj"/>
-    <summary>AI 摘要</summary>
-    <published>2026-12-28T15:58:45.661000+00:00</published>
   </entry>
 </feed>

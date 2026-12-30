@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T03:05:57+00:00</updated>
+  <updated>2026-12-30T03:24:29+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -43,12 +43,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw3dd82971jgo</id>
     <title>Google says cutting-edge AI code stolen in Christmas hack</title>
-    <updated>2026-12-30T03:05:57+00:00</updated>
+    <updated>2026-12-30T03:24:29+00:00</updated>
     <content type="html"><![CDATA[<p>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo"/>
     <summary>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.</summary>
-    <published>2026-12-30T03:05:57+00:00</published>
+    <published>2026-12-30T03:24:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo</id>
@@ -191,6 +191,16 @@
     <published>2026-12-30T02:56:15+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o</id>
+    <title>'She's world class' - Beau Greaves' historic run is just the start for darts world's new star</title>
+    <updated>2026-12-29T22:21:16+00:00</updated>
+    <content type="html"><![CDATA[<p>If you hadn't heard of Beau Greaves, recent weeks will have been quite an education. BBC Sport looks at her career so far.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o"/>
+    <summary>If you hadn't heard of Beau Greaves, recent weeks will have been quite an education. BBC Sport looks at her career so far.</summary>
+    <published>2026-12-29T22:21:16+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
     <title>Will shops open on New Year's Day and are trains running? Your festive guide</title>
     <updated>2026-12-30T02:22:06+00:00</updated>
@@ -201,16 +211,6 @@
     <published>2026-12-30T02:22:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o</id>
-    <title>The amateur goalkeepers with millions of online fans</title>
-    <updated>2026-12-29T07:32:00+00:00</updated>
-    <content type="html"><![CDATA[<p>In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o"/>
-    <summary>In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.</summary>
-    <published>2026-12-29T07:32:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqdjjymzr2mvo</id>
     <title>The Papers: 'Isolated tyrant' and 'over-65s to outnumber under-18s in UK'</title>
     <updated>2026-12-30T00:28:54+00:00</updated>
@@ -219,6 +219,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cqdjjymzr2mvo"/>
     <summary>The global condemnation following the US military strikes on Cuba is a focus of Wednesday's papers.</summary>
     <published>2026-12-30T00:28:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o</id>
+    <title>The amateur goalkeepers with millions of online fans</title>
+    <updated>2026-12-29T07:32:00+00:00</updated>
+    <content type="html"><![CDATA[<p>In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o"/>
+    <summary>In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.</summary>
+    <published>2026-12-29T07:32:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3vg2d0d59pwo</id>
@@ -239,16 +249,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmx27q23v55eo"/>
     <summary>Volunteers sitting in judgement are drawing on their experience growing up, from divorce to war.</summary>
     <published>2026-12-29T06:18:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c64gg5nzdd15o</id>
-    <title>Small boat arrivals fell in 2026 - what might be behind the drop?</title>
-    <updated>2026-12-29T05:48:49+00:00</updated>
-    <content type="html"><![CDATA[<p>The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c64gg5nzdd15o"/>
-    <summary>The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".</summary>
-    <published>2026-12-29T05:48:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o</id>

@@ -10,7 +10,7 @@
 
 Published 30 December 2026 1:30 pm
 
-Updated 2 min ago, 2:14 pm
+Updated 27 min ago, 2:14 pm
 
 根據澳洲貿易救濟委員會 (Australian Trade Remedies Commission, ATRC) 公布調查結果，相關中國鋼網以低於正常價格出口澳洲，對本地生產同類產品企業造成實質損害，包括令本地產品價格受壓、市場佔有率下降及企業利潤減少。
 

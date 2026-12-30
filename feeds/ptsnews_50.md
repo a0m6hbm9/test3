@@ -570,92 +570,6 @@ Today, I had a telephone conversation with President Putin at his initiative. My
 
 
 ---
-### Mỹ không kích cảng Havana, Cuba cắt quan hệ ngoại giao
-
-*2026-12-30 10:31｜Tố Nga*
-
-Vào ngày 28/12 quân đội Mỹ đã triển khai cuộc không kích nhắm trúng vào khu vực cảng và xưởng đóng tàu hải quân thuộc thủ đô Havana của Cuba. Tổng thống Mỹ Donald Trump yêu cầu Cuba phải có "câu trả lời chính xác" trên bàn đàm phán, nếu không sẽ phải hứng chịu những đòn giáng trả dữ dội hơn nữa. Chủ tịch Cuba chỉ trích Mỹ hành động theo kiểu phát xít, và bác bỏ tin đồn Cuba chủ động đề nghị đàm phán hòa bình, cũng tuyên bố cắt đứt quan hệ ngoại giao với Mỹ.
-
-Ngay sau lệnh tác chiến rạng sáng 28/12 của Tổng thống Donald Trump, 4 chiếc tiêm kích tàng hình F-35A đã cất cánh từ lãnh thổ Mỹ, triển khai không kích nhắm vào khu vực bờ đông và xưởng đóng tàu tại cảng thủ đô Havana của Cuba bằng bom đường kính nhỏ. Phía chính phủ Cuba xác nhận vụ tấn công khiến 1 công dân bị thương và không có trường hợp tử vong.
-
-Tại buổi họp báo ngày 28/12, ông Trump khẳng định đòn tấn công chính xác trên là nhằm loại bỏ mối đe dọa trực tiếp ngay sát cửa ngõ nước Mỹ, đồng thời tuyên bố toàn bộ đều đánh trúng mục tiêu. Ông cũng cảnh báo Cuba không được có hành động trả đũa.
-
-==Tổng thống Mỹ Donald Trump== Điều ngu ngốc nhất mà họ (Cuba) có thể làm là tìm cách trả đũa, bởi vì nếu họ thực sự trả đũa, họ sẽ phải hứng chịu đòn đáp trả quân sự chưa từng thấy trước đây.
-
-Đáp trả lại, Chủ tịch Cuba Miguel Díaz-Canel phủ nhận nước này sở hữu vũ khí có khả năng tấn công Mỹ. Ông kêu gọi cộng đồng quốc tế chống lại chủ nghĩa phát xít, cảnh báo nếu hôm nay Cuba là nạn nhân thì ngày mai có thể đến lượt quốc gia khác. Xuất hiện trên đường phố Havana cùng các lãnh đạo quân sự cấp cao, ông Miguel Díaz-Canel cũng trực tiếp bác bỏ thông tin đang tìm kiếm đàm phán hòa bình ngay bên ngoài Đại sứ quán Mỹ.
-
-==Chủ tịch Cuba Miguel Díaz-Canel== Chúng tôi tái khẳng định lập trường đã nêu vô số lần, chúng tôi tuyệt đối sẽ không tiến hành đối thoại dưới áp lực, sự ép buộc hay đe dọa.
-
-Lực lượng vũ trang Cuba đã bước vào trạng thái sẵn sàng chiến đấu toàn diện. Cùng lúc, Ngoại trưởng Cuba chính thức tuyên bố cắt đứt quan hệ ngoại giao với Mỹ, ấn định thời hạn trục xuất các nhà ngoại giao Mỹ và tạm dừng tiếp nhận những chuyến bay trục xuất người di cư từ nước này. Về phía Washington, quân đội Mỹ cũng đã sẵn sàng phương án sơ tán nhân viên đại sứ quán bất cứ lúc nào.
-
-
----
-### Tiếp sức mùa Đông tại Hoa Liên, tặng áo ấm cho lao động nước ngoài
-
-*2026-12-30 10:31｜Tố Nga*
-
-Để giúp lao động di trú và thuyền viên người nước ngoài có thể vượt qua mùa đông giá rét, hôm nay Hội quán người tốt Hoa Liên bắt đầu triển khai hoạt động phát tặng miễn phí áo rét, ngày đầu tiên đã thu hút đông đảo khán hộ công người nước ngoài đến lĩnh, đơn vị tổ chức cũng đã lên kế hoạch cho đợt phát tặng lớn nhất trong những năm gần đây tại các vùng sâu vùng xa.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306381%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Tại sảnh tầng một của Hội quán Người tốt Hoa Liên, một lượng lớn quần áo mùa đông đã được bày sẵn để trao tặng miễn phí. Ngay khi mở cửa, nhiều lao động nước ngoài đã ghé qua lựa chọn cho mình những bộ đồ ưng ý. Những chiếc áo khoác, quần chống rét đều còn rất mới, không chỉ giúp xua tan cái lạnh mà còn khiến người lao động thêm ấm lòng.
-
-==Lao động ngành chăm sóc quốc tịch Indonesia== Thời tiết ở Indonesia rất nóng. Vì chúng tôi mua quần áo mùa đông có lúc đắt quá, nên chúng tôi chỉ mua loại bình thường không dày lắm, như thế này chúng tôi cũng vui hơn, không cần phải mua nữa.
-
-Phần lớn thuyền viên ở cảng cá Hoa Liên là người Indonesia, chưa quen với cái rét mùa đông ở Đài Loan. Đặc thù lao động trên biển càng khiến nhu cầu giữ ấm trở nên cấp thiết, vì vậy Hiệp hội Nghề cá địa phương cũng đã cử đại diện đến nhận quần áo hỗ trợ.
-
-==Tổng thư ký Lâm Ngọc Hán // Hiệp hội Nghề cá địa phương Hoa Liên== Tại cảng cá Hoa Liên này có khoảng hơn hai trăm thuyền viên nước ngoài chủ yếu là người Indonesia. Thực ra họ rất ít khi gặp phải các đợt không khí lạnh, về nguyên tắc mỗi người sẽ được nhận một chiếc.
-
-Nhằm tri ân nhóm lao động nước ngoài từng lập "biệt đội tình nguyện" hỗ trợ thiên tai trong đợt lũ quét Matai’an, và chia sẻ với hoàn cảnh nhiều người phải ưu tiên trả nợ trong nửa năm đầu sang Đài Loan, năm nay đơn vị tổ chức đặc biệt huy động lượng lớn quần áo mùa đông để kịp thời hỗ trợ.
-
-==Ông Hoàng Vinh Đôn // Đại diện Hội quán Người tốt== Hiện chúng tôi dự kiến từ Quang Phục, thành phố Hoa Liên sẽ dùng xe liên tiếp chở đến nhiều nơi khác nhau, để tiện cho mọi người đến nhận. Có lẽ lần này phạm vi cung cấp của chúng tôi sẽ mở rộng hơn và có thể lên tới bốn năm trăm người.
-
-Đại diện Hội quán Người tốt cho biết, với các xã, thị trấn vùng sâu vùng xa đi lại khó khăn, đơn vị sẽ bố trí xe chở hàng đến tận nơi trao tặng. Nếu người lao động bận chăm sóc người cao tuổi không thể tự đến, chủ thuê có thể nhận hộ. Thời gian phát diễn ra từ 9 giờ đến 11 giờ 30 phút sáng thứ Ba đến thứ Bảy hằng tuần.
-
-
----
-### Từ 2027 nới lỏng tiêu chuẩn xét duyệt APRC cho sinh viên quốc tế
-
-*2026-12-30 10:30｜Hải Yến*
-
-Trong tương lai, chính sách cho phép du học sinh nước ngoài ở lại Đài Loan sau khi tốt nghiệp sẽ được nới lỏng hơn. Theo Bộ Nội chính tuyên bố, kể từ tháng 1 sang năm bắt đầu triển khai cơ chế xét duyệt đa dạng hồ sơ xin cấp thẻ cư trú vĩnh viễn, ngoài việc rút ngắn thời gian được nộp hồ sơ tương ứng theo trình độ học lực, các yếu tố như mức lương, năng lực tiếng Hoa và khả năng chuyên môn cũng được được đưa vào danh mục điều kiện xét duyệt hồ sơ.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306380%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Trước đây, người nước ngoài muốn xin cấp thẻ cư trú vĩnh viễn, phải cư trú và làm việc hợp pháp tại Đài Loan liên tục 5 năm, đồng thời đòi hỏi thu nhập phải cao gấp đôi mức lương cơ bản hoặc đạt yêu cầu về khả năng tài chính và năng lực chuyên môn. Theo chính sách mới, du học sinh tốt nghiệp từ cao đẳng, cử nhân, thạc sĩ đến tiến sĩ, chỉ cần cư trú và làm việc tròn 2 đến 4 năm xét theo trình độ học vấn là có thể nộp hồ sơ xin. Ngoài ra, mức lương tháng trung bình trong 1 năm gần nhất trước khi xin chỉ cần gấp 1,5 mức lương cơ bản, tương đương 46.350 mỗi tháng trong năm 2027, cộng thêm các điều kiện gồm bằng tiếng hoa B1 về kỹ năng nghe và chứng chỉ chuyên môn, thì đều thuộc diện được xét duyệt theo cơ chế đa dạng, ước tính có khoảng 3.000 sinh viên Hoa kiều và sinh viên nước ngoài sẽ được hưởng lợi từ chính sách này.
-
-
----
-### Chính sách mới từ năm 2027, Đài Loan tiêm miễn phí vắc-xin rotavirus
-
-*2026-12-30 10:30｜Tố Nga*
-
-Bộ Y tế và Phúc lợi công bố nhiều chính sách mới sẽ chính thức thực thi từ ngày 1/1/2027, bao gồm chương trình tiêm chủng vắc xin ngừa virut Rota miễn phí cho trẻ em, điều chỉnh độ tuổi được hưởng dịch vụ tư vấn tâm lý miễn phí thành từ 12 tuổi, bên cạnh đó cũng dự kiến triển khai gói "Trợ cấp trưởng thành cho trẻ em và thanh thiếu niên từ 0 đến 18 tuổi" với mức trợ cấp 5.000 Đài tệ/người,dự kiến sẽ có hơn 3 triệu trẻ em được hưởng lợi từ chính sách này.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306379%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Nhằm giảm bớt gánh nặng cho các bậc phụ huynh, từ năm 2027, Bộ Y tế và Phúc lợi dự kiến sẽ bắt đầu triển khai gói "Trợ cấp trưởng thành cho trẻ em và thanh thiếu niên từ 0 đến 18 tuổi", với mức 5.000 Đài tệ mỗi tháng cho mỗi em và không áp dụng điều kiện loại trừ đối với hộ thu nhập cao. Chính sách này không chỉ giúp các gia đình san sẻ chi phí nuôi con, mà còn tạo khoản tích lũy ban đầu cho các em khi trưởng thành để phục vụ học tập, tìm việc và định hướng tương lai.
-
-==Phó Giám đốc Trương Mỹ Mỹ // Sở Gia đình và Xã hội, Bộ Y tế và Phúc lợi== Chủ yếu là do tình trạng tỷ lệ sinh thấp hiện nay, chính phủ mong muốn hỗ trợ nhiều hơn cho các gia đình, và cũng để khi trẻ lớn lên sau này thực sự có một khoản tiền có thể sử dụng.
-
-Theo Bộ Y tế và Phúc lợi, trẻ em dưới 6 tuổi sẽ được nhận 5.000 Đài tệ tiền mặt mỗi tháng, đồng thời vẫn đưowjc hưởng nguyên trợ cấp nuôi con và hỗ trợ gửi trẻ hiện hành. Đối với nhóm từ đủ 6 đến dưới 18 tuổi, mức chi trả gồm 2.500 Đài tệ tiền mặt và 2.500 Đài tệ do chính phủ trích nộp vào tài khoản chuyên dụng để tiết kiệm, đầu tư và các em có thể rút toàn bộ số tiền này khi trưởng thành. Nếu nhận liên tục từ lúc mới chào đời đến năm 18 tuổi, tổng mức tích lũy có thể đạt 1,08 triệu Đài tệ, dự kiến mang lại lợi ích cho khoảng 3,066 triệu người, tuy nhiên chi tiết triển khai cụ thể vẫn đang chờ cơ quan chức năng công bố thêm.
-
-Bên cạnh đó, nhiều chính sách mới về dân sinh và y tế cũng sẽ có hiệu lực từ năm 2027. Đáng chú ý, vắc-xin ngừa virus Rota sẽ được đưa vào chương trình tiêm chủng công lập cho trẻ nhỏ, giúp phụ huynh tiết kiệm tối đa 6.000 Đài tệ. Chương trình hỗ trợ sức khỏe tâm thần cho người trẻ và trung niên mở rộng độ tuổi lên từ 12 đến 45, với 3 buổi tư vấn tâm lý miễn phí mỗi năm. Ngoài ra, Bảo hiểm Sức khỏe Toàn dân (NHI) cũng sẽ mở rộng danh mục chi trả, bổ sung thêm hạng mục chăm sóc sản phụ mắc bệnh đái tháo đường thai kỳ.
-
-
----
-### Sân bay Cao Hùng ghi nhận 54 vụ vận chuyển ma túy
-
-*2026-12-30 10:29｜Hải Yến*
-
-Tính từ đầu năm đến nay sân bay Xiaogang Cao Hùng đã phát hiện tổng cộng 54 vụ hành khách vận chuyển ma túy qua cửa khẩu, cao gấp đôi so với năm ngoái, với đủ các thủ đoạn tinh vi như giấu ma túy trong hành lý, thậm chí nuốt vào người. Nguồn gốc ma túy chủ yếu đến từ các quốc gia Đông Nam Á. Theo cơ quan chức năng cảnh báo, buôn bán, vận chuyển ma túy là tội nặng, sẽ phải đối mặt với hình phạt rất nghiêm trọng, thậm chí là án tử hình.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306378%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Nhân viên kiểm tra phát hiện hơn 6 kg heroin giấu trong lớp lót vali, trong số ba bị cáo của vụ việc này, người lãnh mức án cao nhất là 8 năm tù. Một trường hợp khác tìm được việc mua hàng tại nước ngoài, sang Malaysia giúp người chủ mang rượu đóng chai về Đài Loan làm quà tặng, khi nhập cảnh, cơ quan chức năng phát hiện bên trong các chai rượu đều chứa ma túy etomidate, khiến người này bị kết án 12 năm tù. Từ đầu năm đến nay, sân bay Xiaogang, Cao Hùng đã phát hiện 54 vụ hành khách vận chuyển ma túy bằng đường hàng không, gấp đôi năm ngoái. Hơn một nửa số nghi phạm là người Đài Loan, ma túy chủ yếu có nguồn gốc từ Đông Nam Á. Cơ quan chức năng cảnh báo người dân không tùy tiện mang hành lý giúp người khác khi nhập cảnh, bởi nếu bị xác định phạm tội, ngay cả khi không biết bên trong có ma túy, người vận chuyển vẫn có nguy cơ bị kết án nặng, thậm chí bị tử hình.
-
-
----
 ### 最低薪資調升、產假延長至14週 2027年重點勞動新制一次看
 
 *2026-12-29 17:06｜更新：2026-12-29 17:06｜謝承恩*
@@ -687,174 +601,6 @@ Nhân viên kiểm tra phát hiện hơn 6 kg heroin giấu trong lớp lót val
 「勞資爭議法律及生活費用扶助辦法」修正新制規定，律師代理及必要費用的扶助範圍，將從明年起擴大至刑事審判程序，讓職災勞工及其家屬能從刑事偵查階段至審判程序終結期間，都能獲得專業律師協助；律師代理扶助的資力限制門檻上限則從6萬5千元調高至7萬元。
 
 另外，為保障高風險作業勞工的健康，明年元旦起也會擴大職場有害物監測範圍，將1-溴丙烷、甲醛、環氧乙烷等13種有害化學物質納入定期監測，並將人造石材、玻璃、陶瓷及鑄造等產業指定作業場所，納入結晶型游離二氧化矽監測對象，要求雇主應每6個月至少監測1次。
-
-
----
-### กองทัพสหรัฐฯ เปิดฉากโจมตี คิวบาประกาศตัดสัมพันธ์กับสหรัฐฯ
-
-*2026-12-30 10:43｜更新：2026-12-30 10:44｜พรญาณี งามจรัสฤทัย*
-
-กองทัพสหรัฐฯ เปิดฉากโจมตีทางอากาศใส่คิวบา โดยมุ่งไปที่เป้าหมายทางทหารและอู่ต่อเรือในกรุงฮาวานา เมื่อวันที่ 28 ธันวาคม ประธานาธิบดีโดนัลด์ ทรัมป์ ของสหรัฐฯ ขู่ว่าจะเพิ่มความรุนแรงของปฏิบัติการทางทหาร หากคิวบาไม่ให้ "คำตอบที่ถูกต้อง" บนโต๊ะเจรจา ขณะที่ประธานาธิบดีคิวบาประณามการกระทำของสหรัฐฯ อย่างรุนแรงว่าเป็นลัทธิฟาสซิสต์ พร้อมปฏิเสธข่าวลือที่ระบุว่าคิวบาเป็นฝ่ายขอเจรจา และประกาศตัดความสัมพันธ์ทางการทูตกับสหรัฐฯ
-
-ประธานาธิบดีโดนัลด์ ทรัมป์ ออกคำสั่งให้กองทัพปฏิบัติการทางทหาร โจมตีทางอากาศบริเวณท่าเรือฮาวานา เมืองหลวงของคิวบา ด้านรัฐบาลคิวบาระบุว่า การโจมตีทางอากาศครั้งนี้ส่งผลให้ชาวคิวบาได้รับบาดเจ็บ 1 ราย แต่ไม่มีผู้เสียชีวิต
-
-เมื่อวันที่ 28 ธ.ค.ที่ผ่านมา ทรัมป์แถลงว่าเป็นการโจมตีเพื่อพุ่งเป้าทำลายอาวุธที่เป็นภัยคุกคามสหรัฐฯ พร้อมเตือนอย่าคิดตอบโต้
-
-==โดนัลด์ ทรัมป์ // ประธานาธิบดีสหรัฐฯ== สิ่งที่โง่เขลาที่สุดคือการพยายามตอบโต้ เพราะถ้าพวกเขาตอบโต้จริงๆ ก็จะถูกตอบโต้ด้วยกำลังทางทหารที่ไม่เคยเห็นมาก่อน
-
-ประธานาธิบดีมิเกล ดิอาซ-กาเนล ยืนยันว่าคิวบาไม่มีอาวุธที่สามารถโจมตีสหรัฐฯ ได้ พร้อมเรียกร้องให้ประชาคมโลกร่วมกันต่อต้าน อีกทั้งเตือนว่าวันนี้คิวบาอาจเป็นเหยื่อ วันหน้าอาจเป็นประเทศอื่น นอกจากนี้เขายังปรากฏตัวในกรุงฮาวานาพร้อมนายทหารระดับสูง และโต้ข่าวลือขอเจรจาสันติภาพที่หน้าสถานทูตสหรัฐฯ
-
-==มิเกล ดิอาซ-กาเนล // ประธานาธิบดีคิวบา== เราขอยืนยันจุดยืนที่กล่าวย้ำมาโดยตลอด เราจะไม่เจรจาภายใต้แรงกดดัน การบีบบังคับหรือข่มขู่ใดๆ
-
-กองทัพคิวบาพร้อมรบเต็มรูปแบบ ด้านรัฐมนตรีต่างประเทศประกาศตัดสัมพันธ์ทางการทูตกับสหรัฐฯ อย่างเป็นทางการ พร้อมกำหนดเส้นตายเนรเทศทูตสหรัฐฯ และระงับการรับเที่ยวบินส่งผู้อพยพชั่วคราว ด้านกองทัพสหรัฐฯ พร้อมอพยพเจ้าหน้าที่ทุกเมื่อ
-
-
----
-### ฮัวเหลียนส่งต่อไออุ่น แจกเสื้อกันหนาวให้แรงงานข้ามชาติ
-
-*2026-12-30 10:43｜พรญาณี งามจรัสฤทัย*
-
-เพื่อให้แรงงานต่างชาติและแรงงานประมงที่เดินทางมาทำงานในไต้หวันสามารถผ่านพ้นฤดูหนาวไปได้ องค์กรสาธารณกุศล “ห่าวเหรินฮุ่ยก่วน” ในฮัวเหลียนได้เริ่มแจกเสื้อกันหนาว ซึ่งมีผู้อนุบาลต่างชาติเดินทางมารับจำนวนมาก นอกจากนี้ ทางองค์กรฯ ยังมีแผนลงพื้นที่แจกตามชุมชนต่าง ๆ อีกด้วย
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306391%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-เสื้อผ้ากันหนาวจำนวนมากถูกจัดเตรียมไว้บริเวณโถงชั้น 1 ขององค์กรสาธารณกุศล “ห่าวเหรินฮุ่ยก่วน” ในฮัวเหลียน ทันทีที่เริ่มแจก ก็มีแรงงานข้ามชาติจำนวนมากมาเลือกเสื้อผ้า ทั้งเสื้อคลุม กางเกง และเครื่องนุ่งห่มกันหนาวอื่นๆ ซึ่งล้วนอยู่ในสภาพใหม่ สร้างความดีใจให้แก่ผู้มารับ
-
-==ผู้อนุบาลชาวอินโดนีเซีย== เวลาเราต้องซื้อเสื้อกันหนาว บางครั้งก็รู้สึกว่าแพงเกินไป เราเลยซื้อแบบธรรมดา ไม่ได้หนาขนาดนี้ อย่างตัวนี้ เราก็ดีใจ เพราะไม่ต้องซื้อ
-
-แรงงานประมงในฮัวเหลียนส่วนใหญ่เป็นคนอินโดนีเซีย จึงไม่ค่อยชินกับอากาศหนาวของไต้หวัน ยิ่งต้องทำงานริมทะเล ยิ่งต้องรักษาความอบอุ่นให้กับร่างกาย สมาคมประมงท้องถิ่นจึงส่งเจ้าหน้าที่มาเลือกเสื้อผ้าให้ด้วยเช่นกัน
-
-==หลินอวี้ฮั่น // ผู้จัดการสหกรณ์ประมงฮัวเหลียน== ที่ท่าเรือประมงฮัวเหลียน มีแรงงานต่างชาติกว่า 200 คน ส่วนมากเป็นแรงงานชาวอินโดนีเซีย ปกติไม่ค่อยเจออากาศที่หนาวจัดแบบนี้
-
-ในช่วงน้ำท่วมที่หม่าไท่อัน ในฮัวเหลียน แรงงานข้ามชาติเคยร่วมกันลงพื้นที่ช่วยเหลือผู้ประสบภัย แรงงานจำนวนมากต้องนำรายได้ไปชำระหนี้สินในช่วง 6 เดือนแรก ปีนี้จึงมีการระดมเสื้อกันหนาวจำนวนมากให้กับแรงงาน
-
-องค์กรสาธารณกุศล “ห่าวเหรินฮุ่ยก่วน” เน้นย้ำว่าผู้ที่อยู่ห่างไกล ไม่สะดวกเดินทางมารับเสื้อผ้า ทางองค์กรมีแผนขนเสื้อผ้าแจกจ่ายไปตามชุมชน ส่วนผู้อนุบาลที่ต้องดูแลผู้สูงอายุ นายจ้างสามารถมารับแทนได้ โดยเปิดให้รับทุกวันอังคารถึงวันเสาร์ เวลา 9.00-11.30 น.
-
-
----
-### ปีหน้าหั่นเกณฑ์ขอ APRC เปิดทาง นศ. ต่างชาติอยู่ไต้หวันต่อ
-
-*2026-12-30 10:42｜จารุวรรณ สุทธิธนกูล*
-
-นักศึกษาต่างชาติที่ต้องการอยู่ในไต้หวันต่อหลังสำเร็จการศึกษา มีโอกาสมากขึ้น ตั้งแต่เดือนมกราคมปีหน้า กระทรวงมหาดไทยไต้หวันจะผ่อนปรนเกณฑ์การพิจารณาบัตรถิ่นที่อยู่ถาวร (APRC) โดยลดระยะเวลาพำนักตามวุฒิการศึกษา และนำเงินเดือน ผลสอบภาษาจีน รวมถึงใบรับรองวิชาชีพ มาประกอบการพิจารณาด้วย
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306390%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-ที่ผ่านมาชาวต่างชาติที่ยื่นขอบัตรถิ่นที่อยู่ถาวร (APRC) มักต้องทำงานและพำนักในไต้หวันต่อเนื่องเป็นเวลา 5 ปี และต้องมีรายได้สองเท่าของค่าจ้างขั้นต่ำ หรือมีฐานะทางการเงินและคุณสมบัติทางวิชาชีพตามที่กำหนด อย่างไรก็ตาม ตั้งแต่ปีหน้าเป็นต้นไป ผู้สำเร็จการศึกษาระดับปริญญาเอก ปริญญาโท ปริญญาตรี และอนุปริญญา สามารถยื่นคำร้องได้เมื่อทำงานและพำนักในไต้หวันครบ 2–4 ปี หากมีเงินเดือนเฉลี่ยไม่น้อยกว่า 1.5 เท่าของค่าจ้างขั้นต่ำ (หรือ 46,350 เหรียญไต้หวัน ตามค่าจ้างขั้นต่ำปี 2570) พร้อมผลสอบวัดระดับความสามารถทางภาษาจีน (TOCFL) ทักษะการฟังและการอ่านระดับ B1 และใบรับรองวิชาชีพ ก็เข้าเกณฑ์การพิจารณาเช่นกัน ซึ่งคาดว่าจะมีนักศึกษาต่างชาติได้รับอานิสงส์ราว 3,000 คน
-
-
----
-### ก.สาธารณสุขไต้หวันปรับมาตรการรับปีใหม่ เพิ่มวัคซีนโรตาไวรัส
-
-*2026-12-30 10:42｜พรญาณี งามจรัสฤทัย*
-
-กระทรวงสาธารณสุขและสวัสดิการไต้หวันประกาศหลายมาตรการใหม่ โดยจะเริ่มบังคับใช้ตั้งแต่วันขึ้นปีใหม่ อาทิ บรรจุวัคซีนป้องกันไวรัสโรตาเป็นวัคซีนภาครัฐสำหรับเด็กเล็ก ขยายบริการให้คำปรึกษาทางจิตวิทยาครอบคลุมตั้งแต่อายุ 12 ปีขึ้นไป รวมถึงเปิดตัวโครงการมอบเงินอุดหนุนแก่เด็กแรกเกิดจนถึงอายุ 18 ปี เดือนละ 5,000 เหรียญไต้หวัน โดยคาดว่าจะมีผู้ได้รับอานิสงส์ราว 3.066 ล้านคน
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306389%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-เพื่อแบ่งเบาภาระในการเลี้ยงดูบุตร กระทรวงสาธารณสุขและสวัสดิการไต้หวันวางแผนเปิดตัวโครงการเงินอุดหนุนเด็กและเยาวชนอายุ 0–18 ปี ตั้งแต่ปี 2027 เป็นต้นไป โดยให้เงินอุดหนุนคนละ 5,000 เหรียญไต้หวันต่อเดือน ไม่จำกัดฐานะครอบครัว หวังแบ่งเบาภาระผู้ปกครอง พร้อมสร้างเงินทุนตั้งต้นให้แก่เด็กเมื่อเข้าสู่วัยผู้ใหญ่ เพื่อใช้ในการศึกษาต่อ การทำงาน และการสร้างอนาคต
-
-==จางเหมยเหม่ย // ผอ.สำนักครอบครัว/สังคม กระทรวงสาธารณสุขและสวัสดิการ== สาเหตุสำคัญมาจากเด็กเกิดน้อย รัฐฯ หวังที่จะช่วยเหลือและแบ่งเบาภาระของครอบครัวมากขึ้น อีกทั้งยังหวังว่าเมื่อเด็กๆ เติบโตขึ้นในอนาคต มีเงินทุนสักก้อน นำไปต่อยอด
-
-กระทรวงสาธารณสุขและสวัสดิการไต้หวันระบุว่า เด็กอายุต่ำกว่า 6 ปี สามารถรับเงินสดเดือนละ 5,000 เหรียญไต้หวัน ควบคู่ไปกับเงินอุดหนุนเดิมได้ ส่วนเด็กอายุตั้งแต่ 6 ปี แต่ไม่ถึง 18 ปี ได้เงินเดือนละ 2,500 เหรียญไต้หวัน จะได้เพิ่มอีก 2,500 เหรียญไต้หวัน โดยรัฐจะนำเข้าบัญชีเฉพาะเพื่อออมและลงทุน จะสามารถเบิกถอนได้เมื่อบรรลุนิติภาวะ หากรับเงินอุดหนุนตั้งแต่เกิดจนครบ 18 ปี จะได้รับเงินรวมสูงถึง 1.08 ล้านเหรียญไต้หวัน คาดจะมีผู้ได้รับอานิสงส์ราว 3 ล้านคน
-
-หลายมาตรการใหม่จะมีผลบังคับใช้ในปี 2027 อาทิ การเพิ่มวัคซีนโรตาไวรัสในโครงการวัคซีนฟรีสำหรับเด็กเล็ก ช่วยให้ผู้ปกครองประหยัดค่าใช้จ่ายได้สูงสุด 6,000 เหรียญไต้หวัน การขยายสิทธิ์บริการปรึกษาด้านสุขภาพจิตฟรี ครอบคลุมผู้ที่มีอายุ 12-45 ปี คนละ 3 ครั้งต่อปี นอกจากนี้ระบบประกันสุขภาพจะขยายสิทธิประโยชน์เพิ่มเติม อาทิเช่นการดูแลมารดาที่เป็นเบาหวานขณะตั้งครรภ์ และบริการอื่นๆ ครอบคลุมทั้งด้านชีวิตความเป็นอยู่และการดูแลสุขภาพของประชาชน
-
-
----
-### พบคดีขนยาเสพติดผ่านสนามบินเกาสง 54 คดี เพิ่มขึ้น 2 เท่าจากปีก่อน
-
-*2026-12-30 10:42｜จารุวรรณ สุทธิธนกูล*
-
-ตั้งแต่ต้นปีจนถึงปัจจุบัน เจ้าหน้าที่ตรวจพบการลักลอบขนยาเสพติดผ่านท่าอากาศยานนานาชาติเกาสงเสียวกั่งแล้ว 54 คดี เพิ่มขึ้นเป็น 2 เท่าของปีก่อน โดยมีทั้งการซุกซ่อนยาเสพติดในสัมภาระและการกลืนลงท้อง ส่วนใหญ่ต่อเครื่องมาจากประเทศในเอเชียตะวันออกเฉียงใต้เพื่อเข้าไต้หวัน ทั้งนี้ การลักลอบขนยาเสพติดถือเป็นอาชญากรรมร้ายแรง ซึ่งในไต้หวันมีโทษสูงสุดถึงขั้นประหารชีวิต
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306388%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-เจ้าหน้าที่ตรวจพบเฮโรอีนกว่า 6 กิโลกรัม ซุกซ่อนอยู่ในซับในกระเป๋าเดินทาง ผู้ต้องหา 3 ราย รับโทษสูงสุดจำคุก 8 ปี นอกจากนี้ ยังมีประชาชนหลงเชื่อโฆษณางานรับหิ้วของในโซเชียล เดินทางไปมาเลเซียเพื่อนำขวดสุรากลับไต้หวัน แต่ถูกเจ้าหน้าที่ศุลกากรตรวจพบสารเอโทมิเดตภายในขวดสุรา และถูกตัดสินจำคุก 12 ปี ปีนี้พบการลักลอบขนยาเสพติดทางอากาศผ่านท่าอากาศยานนานาชาติเกาสงเสียวกั่งทั้งหมด 54 คดี เพิ่มขึ้น 2 เท่าจากปีก่อน ผู้ต้องหากว่าครึ่งเป็นชาวไต้หวัน และส่วนใหญ่เดินทางมาจากเอเชียตะวันออกเฉียงใต้ จึงขอเตือนประชาชนหลีกเลี่ยงการรับฝากหรือนำสัมภาระของผู้อื่นเข้าประเทศ เพราะแม้ไม่รู้เห็นก็เสี่ยงตกเป็นผู้ต้องหา และอาจเผชิญโทษหนักถึงขั้นประหารชีวิต
-
-
----
-### Militer AS serang Pelabuhan Havana, Kuba putuskan hubungan diplomatik
-
-*2026-12-30 10:38｜Maidin Hindrawan*
-
-Militer Amerika Serikat, pada 28 Desember, melancarkan serangan presisi ke fasilitas militer dan galangan kapal di Havana, ibu kota Kuba. Presiden Donald Trump mendesak Kuba memberi jawaban yang tepat di meja perundingan, atau menghadapi aksi militer lebih keras. Presiden Kuba mengecam serangan itu sebagai fasisme dan membantah meminta perundingan. Kuba juga mengumumkan pemutusan hubungan diplomatik dengan AS.
-
-Presiden Amerika Serikat Donald Trump dini hari tanggal 28 mengeluarkan perintah militer, mengutus empat jet tempur siluman F-35A yang lepas landas dari daratan AS untuk melancarkan serangan udara menggunakan bom berdiameter kecil terhadap pantai timur Pelabuhan Havana dan kompleks galangan kapal di sekitarnya. Pemerintah Kuba kemudian mengatakan, serangan udara tersebut melukai seorang warga Kuba, namun tidak ada korban tewas.
-
-Dalam konferensi pers tanggal 28, Trump menyatakan serangan presisi terhadap Kuba bertujuan menghilangkan ancaman langsung di depan pintu AS, dan mengklaim seluruh senjata yang diluncurkan berhasil mengenai sasaran. Trump juga memperingatkan Kuba agar tidak melakukan retaliasi.
-
-== Donald Trump // Presiden Amerika Serikat == Hal paling bodoh yang bisa mereka (Kuba) lakukan adalah mencoba meretaliasi Karena kalau mereka sungguh melakukan pembalasan Mereka akan menghadapi kekuatan yang belum pernah mereka lihat sebelumnya
-
-Presiden Kuba, Miguel Díaz-Canel menyangkal negaranya memiliki persenjataan yang mampu menyerang AS, juga menyerukan masyarakat internasional untuk melawan fasisme, seraya memperingatkan bahwa nasib Kuba hari ini mungkin terjadi di negara lain besok. Díaz-Canel bersama sejumlah petinggi militer Kuba kemudian muncul di depan Kedutaan Besar AS di Havana, membantah kabar bahwa pihaknya sedang berupaya melakukan perundingan damai.
-
-== Miguel Díaz-Canel // Presiden Kuba== Kami tegaskan kembali sikap yang telah berulang kali disampaikan Kami tidak akan pernah melakukan dialog Di bawah tekanan, pemaksaan, ataupun ancaman
-
-Militer Kuba telah memasuki status siaga tempur penuh. Menteri Luar Negeri Kuba juga resmi mengumumkan pemutusan hubungan diplomatik dengan AS, memberikan tenggat waktu pada dilomat AS untuk meninggalkan Kuba, dan menangguhkan penerimaan penerbangan deportasi imigran dari AS. Sementara itu, militer AS telah siap melakukan evakuasi terhadap personel kedutaannya di Kuba.
-
-
----
-### Bantu PMA hadapi musim dingin, Welldoer House bagikan pakaian hangat gratis
-
-*2026-12-30 10:38｜Maidin Hindrawan*
-
-Organisasi Welldoer House di Hualien hari ini mulai membagikan pakaian musim dingin secara gratis bagi pekerja dan nelayan migran. Tahap awal ramai didatangi pengasuh migran. Pihak penyelenggara juga merencanakan pembagian pakaian secara langsung ke daerah, menjadi program pembagian pakaian hangat terbesar yang pernah diselenggarakan dalam beberapa tahun terakhir.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306386%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Pakaian musim dingin dalam jumlah besar bertumpukan di aula lantai satu kantor organisasi Welldoer House di Hualien. Begitu pembagian dimulai, banyak pekerja migran berdatangan untuk memilih pakaian, mulai dari jaket hingga celana tebal dalam kondisi sangat bagus. Semuanya terlihat gembira usai mendapatkan pakaian hangat secara gratis.
-
-== Pengasuh migran asal Indonesia == Saat membeli pakaian musim dingin Terkadang harganya terlalu mahal Jadi kami beli yang biasa Yang tidak begitu tebal seperti ini Kami juga sangat senang (karena) tidak perlu membelinya
-
-Hampir semua nelayan di Pelabuhan Perikanan Hualien berasal dari Indonesia. Kebanyakan tidak terbiasa dengan suhu rendah musim dingin Taiwan, dan membutuhkan pakaian tebal saat bekerja di laut. Asosiasi nelayan pun mengirimkan perwakilannya untuk membantu memilih pakaian.
-
-== Lin Yu-han // Ketua Asosiasi Nelayan Area Hualien == Di Pelabuhan Perikanan Hualien sini Ada sekitar 200-an nelayan asing Utamanya berasal dari Indonesia Mereka sebenarnya jarang mengalami cuaca dingin
-
-Mengingat bahwa para PMA ini pernah membentuk kelompok relawan Pasukan Kulit Hitam untuk membantu pertolongan bencana banjir di Matai'an, Hualien, dan bahwa banyak darinya yang baru enam bulan di Taiwan masih harus melunasi hutang, penggalangan pengumpulan pakaian musim dingin tahun ini pun menjadi bentuk apresiasi pada kontribusi mereka.
-
-Menurut Welldoer House, pembagian juga direncanakan menjangkau daerah terpencil, pengasuh migran yang berkesulitan datang boleh meminta majikan membantu mengambilkan pakaian. Waktu pengambilan berlangsung setiap Selasa hingga Sabtu, pukul 09.00 hingga 11.30 pagi.
-
-
----
-### Lulusan asing dan Tionghoa perantauan mudah menetap di Taiwan mulai 2027
-
-*2026-12-30 10:37｜Shantina*
-
-Peluang lulusan asing tinggal dan bekerja di Taiwan makin terbuka! Mulai Januari depan, Kementerian Dalam Negeri memberlakukan skema baru izin tinggal permanen. Selain potongan masa tinggal sesuai jenjang pendidikan, lulusan asing yang memenuhi syarat gaji, bahasa Mandarin, serta kualifikasi profesional kian mudah mengajukan izin.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306385%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Sebelumnya, warga asing yang ingin mengajukan izin tinggal permanen di Taiwan wajib tinggal dan bekerja legal selama lima tahun berturut-turut serta bergaji dua kali upah minimum, atau memenuhi persyaratan terkait kemampuan finansial dan kualifikasi profesional. Lewat aturan baru, lulusan doktor, magister, sarjana hingga diploma cukup bekerja dua hingga empat tahun sesuai jenjang untuk mengajukan izin tinggal permanen. Skema alternatif ini juga terbuka bagi pemilik sertifikat profesional berkemampuan Mandarin B1 menyimak dan membaca yang memiliki gaji rata-rata 1,5 kali upah minimum atau sekitar NT$46.350. Kebijakan ini diperkirakan bermanfaat bagi sekitar 3.000 lulusan asing dan perantauan Tionghoa.
-
-
----
-### Sejumlah kebijakan baru MOHW berlaku mulai tahun baru, vaksin rotavirus gratis
-
-*2026-12-30 10:37｜Maidin Hindrawan*
-
-Sejumlah kebijakan baru akan diluncurkan oleh Kementerian Kesehatan dan Kesejahteraan (MOHW) pada 1 Januari tahun depan, termasuk vaksin rotavirus gratis bagi balita, perluasan konseling psikologis usia 12 tahun ke atas, serta tunjangan NT$5.000 per bulan bagi lebih dari tiga juta anak dan remaja usia 0-18 tahun.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306384%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Untuk mengurangi beban pengasuhan anak, Kementerian Kesehatan dan Kesejahteraan (MOHW) berencana meluncurkan program "Subsidi Pertumbuhan Anak dan Remaja Usia 0-18 Tahun", memberikan tunjangan bulanan sebesar NT$5.000 kepada setiap anak tanpa batasan penghasilan keluarga. Tujuannya adalah untuk mengurangi beban pengasuhan anak bagi keluarga dan membantu anak-anak mengumpulkan tabungan awal untuk pendidikan, pekerjaan, dan perkembangan masa depan.
-
-== Chang Mei-mei // Wakil Direktur Administrasi Urusan Sosial dan Keluarga, MOHW == Alasan utamanya adalah karena masalah rendahnya angka kelahiran Pemerintah berharap memberikan dukungan lebih besar kepada (setiap) keluarga Sehingga ketika anak-anak tumbuh dewasa nanti Akan memiliki dana yang dapat dimanfaatkan
-
-Menurut MOHW, anak di bawah 6 tahun akan menerima bantuan tunai NT$5.000 per bulan, selain tunjangan pengasuhan dan penitipan anak yang berlaku saat ini. Anak berusia 6-18 tahun akan menerima NT$2.500 per bulan, sementara NT$2.500 lainnya akan disetorkan pemerintah ke rekening khusus untuk ditabung atau diinvestasikan dan baru dapat dicairkan setelah sang anak dewasa. Total dana yang dikumpulkan sejak lahir hingga 18 tahun dapat mencapai NT$1.08 juta, diperkirakan 3 jutaan anak dan remaja akan memperoleh manfaat darinya. Detail program masih menunggu pengumuman lebih lanjut.
-
-Masih ada sejumlah kebijakan baru lain tentang aspek kehidupan dan perawatan medis masyarakat yang akan diberlakukan mulai 2027, antara lain dimasukkannya vaksin rotavirus dalam program vaksinasi yang didanai pemerintah untuk anak-anak kecil, yang dapat menghemat biaya orang tua hingga NT$6.000; diperluasnya program dukungan kesehatan mental untuk dewasa muda agar berlaku bagi yang berusia 12 hingga 45 tahun, dengan setiap orang berhak atas tiga sesi konseling psikologis gratis per tahun; serta direvisinya cakupan asuransi kesehatan, dengan menambahkan hal-hal seperti perawatan ibu hamil untuk diabetes gestasional.
-
-
----
-### Bandara Xiaogang ungkap 54 kasus narkoba lintas negara, naik 2x dari tahun lalu
-
-*2026-12-30 10:37｜Shantina*
-
-Sepanjang tahun ini, Bandara Internasional Kaohsiung atau Bandara Xiaogang mengungkap 54 kasus penyelundupan narkoba jalur udara, melonjak dua kali lipat dari tahun lalu. Para kurir yang mayoritas transit dari Asia Tenggara ke Taiwan memakai beragam modus, mulai dari menyembunyikan narkoba di koper hingga menelannya. Di Taiwan, penyelundupan narkoba berisiko terjerat pidana berat hingga hukuman mati.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306383%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Petugas menyita lebih dari enam kilogram heroin di lapisan dalam koper. Dari tiga tersangka, hukuman tertinggi mencapai delapan tahun penjara. Kasus lain menjerat warga yang melamar kerja daring untuk membawa minuman keras dari Malaysia. Saat diperiksa, botol itu berisi etomidate, membuatnya divonis 12 tahun penjara. Sepanjang tahun ini, Bandara Xiaogang di Kaohsiung mengungkap 54 kasus penyelundupan narkoba udara, melonjak dua kali lipat dari tahun lalu, dengan lebih dari separuh tersangkanya warga Taiwan dan mayoritas narkoba berasal dari Asia Tenggara. Warga diimbau untuk tidak menerima titipan barang sembarangan karena terancam pidana berat hingga hukuman mati.
 
 
 ---
@@ -1109,3 +855,323 @@ Petugas menyita lebih dari enam kilogram heroin di lapisan dalam koper. Dari tig
 沈靜芬指出，「整個癌症篩檢裡面，其實找到早期的比例，其實以肺癌最明顯，肺癌80幾%，如果是篩檢的話，80幾%是0到1期的。你如果不是透過篩檢，是有症狀才去的話，可能大概接近40%，那其實在肺癌，然後在我們的大腸癌、在我們的乳癌，其實都可以看到類似的一個現象。」
 
 國民健康署也表示，將在2027年試辦攝護腺癌篩檢，將在6縣市針對50至69歲男性進行示範計畫。另外，除了接受篩檢，國健署強調避免接觸致癌物以及環境中的有毒物質，並加強個人健康管理，都有助於降低罹癌風險。
+
+
+---
+### 全台25家醫院跨層級病歷互通 醫師經病人授權可線上查閱
+
+*2026-12-29 13:59｜更新：2026-12-29 14:21｜謝其文*
+
+跨院就醫更便利但資安防護也面臨考驗。衛福部宣布，即日起全國25家醫院病歷互通，只要經病人授權，醫師就能跨院查閱病歷。不過，日前有中國網站宣稱掌握台灣超過400萬筆診所病患資料，並開價兜售，引發個資安全疑慮。衛福部已會同資安機關及檢調展開查證。
+
+為了讓醫療服務更連續，衛福部今（29）日宣布啟動跨層級醫院病歷互通，除了全台23家醫學中心之外，也納入區域醫院層級的部立台北醫院，以及地區醫院層級的彰化員榮醫院。即日起，只要經民眾同意及授權，跨院就醫不必再申請拷貝影像光碟、病歷摘要等，醫師就可透過「FHIR BOX」平台，看到病人在其他醫院的所有檢驗檢查、門急診及住院等病歷資料。
+
+衛福部常務次長莊人祥表示，「你的病歷資訊是跟著人走、病人走，那不管，所以你可以到任何一家醫院就醫，那就是說可以縮短不同層級醫院的一個數位落差。」
+
+各大醫院串聯病歷後，資料流通效率大幅提升，不過外界也擔憂潛在的資安與隱私風險，因為日前中國網站「長安不夜城」宣稱持有台灣超過400萬筆診所病患資料，還開價2000美元。對此，衛福部表示，已經在第一時間啟動跨部會應變機制，會同資安專責機關及檢調展開查證。
+
+衛福部資訊處長李建璋指出，「強化我們的一個防守，所以這個部分我們都跟數發部的資安署來一起合作，然後也責成所有的這些電子病歷的業者，在這段期間來特別加強防範。」
+
+衛福部強調，目前資料真實性、涉及診所及實際影響範圍仍有待釐清，將審慎比對，並持續提供國內診所資安輔導及技術協助。另外，針對跨院病歷互通部分，也將持續透過驗證及認證機制，並開發AI防守工具，強化資訊安全韌性，確保民眾就醫隱私與資料安全。
+
+
+---
+### 福衛八號第2顆衛星啟程赴美 預計2027年2月搭乘SpaceX升空
+
+*2026-12-29 14:02｜更新：2026-12-30 09:15｜謝政霖*
+
+台灣自製的福衛八號第2顆衛星（FS-8B），今（29）日正式搭乘貨機前往美國，預計2027年2月搭乘SpaceX火箭升空。未來福八星系將陸續部署8顆衛星，提升「再訪率」，也就是更密集觀測並回傳地表影像，掌握更即時的地表變化，進行國土繪測、災情監控等工作。福衛八B也升級了觀測設備，可望觀測遙遠星體的運動與變化。
+
+方形機身、金色外型，台灣自製的福衛8號第2顆衛星，被高高吊起、套上外罩，在28日正式從廠房出發，並在29日一早搭乘貨機啟程前往美國洛杉磯的太空基地，預計2月份就要搭乘SpaceX火箭升空。
+
+國家太空中心主任吳宗信表示，「是在驗證這第1顆（衛星）的整個性能跟功能，看我們有沒有辦法在大概一年的時間重複這樣的工作，這個非常的重要。第2點是，其實最重要就是要增加它的再訪率。」
+
+過去單顆影像衛星，24小時繞地球一周，才能取得一次地表的定點影像；不過如今福八除了第1顆已經持續回傳影像的「齊柏林衛星」，以及這回即將升空的福衛八B，預計到2031年一共會發射8顆衛星，打造「星系」。到時最快每3小時，就會有一顆衛星再訪地球的同一定點，讓訊號和影像可以更加及時且連續。
+
+福爾摩沙衛星八號計畫主持人劉小菁指出，「增加了一個國家太空中心自製的星象儀，另外就是科學酬載，我們採用的是清大張祥光老師團隊研製的GTM，它是一個伽瑪射線瞬變的偵測儀。」
+
+觀測設備升級，福衛八B衛星未來可望觀察更遠、更大型星體的運動，甚至相撞、合併等狀況。國家太空中心強調，福衛八B運抵美國的發射場後，也還會進行GPS訊號測試，確保衛星升空後，即使在訊號微弱的環境中，一樣能正常運作。
+
+至於下一顆福衛八C衛星，國家太空中心透露，目前正在進行衛星整合作業，預計2027年第2季就會進入環境測試。
+
+
+---
+### 川普疑稱「台灣是中國一部分」 美眾議員重申台美關係不變
+
+*2026-12-29 14:05｜更新：2026-12-29 20:22｜方雋淮*
+
+美國總統川普近期兩度宣稱「台灣是中國的一部分」，引發美對台政策轉變的質疑。總統賴清德今（29）日接見美國眾議院外委會亞太小組主席金映玉，提及「台灣就是台灣，台海和平穩定攸關全球安全」；金映玉也重申美國對台政策沒有改變。不過民眾黨團喊話政府提出抗議，也向美國在台協會遞交聲明；國民黨則要求賴總統跟外交部長林佳龍，出面向國人清楚說明。
+
+總統賴清德親自頒授「大綬景星勳章」給第四度訪台的美國眾議院外委會亞太小組主席金映玉，感謝她深化台美關係不遺餘力。不過美國總統川普近期兩度宣稱「台灣是中國的一部分」，引發美對台政策轉變的質疑。賴總統致詞時特別強調，台灣就是台灣，台海和平穩定攸關全球安全。
+
+總統賴清德表示，「台灣就是台灣，我們都清楚台灣的民主與自由，是全球高科技及AI產業穩健發展的重要前提，台海的和平穩定，更攸關全球的繁榮與安全。」
+
+美國眾議院外交委員會亞太小組主席金映玉說，「美國對於友人的承諾是必須延續下去的，像是我們對台灣，就有將近50年的跨黨派支持，我們之間的強健關係深植於《台灣關係法》、三公報還有六項保證。」
+
+共和黨籍的金映玉雖然這回連任失利，不過還是在卸任前夕，再次傳達美國國會跨黨派挺台立場。在接受媒體專訪時也重申，美國對台灣的核心政策沒有改變，對台灣的承諾堅定不移。
+
+金映玉指出，「我認為非常重要的一點是要區分總統的言論與美國的官方政策，無論你在新聞上聽到什麼，美國對台灣的核心政策沒有改變，也不會改變。」
+
+行政院長卓榮泰說明，「沒有必要用地理位置來決定台灣的命運，因為我們正在用我們國家的實力，向全世界發出台灣人民的聲音。」
+
+不過民眾黨團認為，台灣不是美中談判的籌碼，喊話政府必須提出強烈抗議，也向美國在台協會遞交聲明，指出川普相關論述不只會向北京傳遞錯誤訊號，也會動搖台灣人民對美國長期承諾的信任。
+
+立法院民眾黨團幹事長洪毓祥指出，「台灣並不是中國的一部分，台灣就是一個獨立自主的治權個體。」
+
+國民黨文傳會主委陳以信則表示，這已經不只是經貿利益的問題，而是涉及台灣安全的核心問題，要求總統賴清德跟外交部長林佳龍向國人說明。
+
+
+---
+### 上修2026年經濟成長至13.62％ 中研院：AI需求、股市上漲帶動
+
+*2026-12-29 14:48｜更新：2026-12-29 15:57｜許家瑞*
+
+AI商機持續帶動台灣經濟成長。中研院公布最新經濟展望，預估今（2026）年經濟成長率達13.62%，高於各大部會及智庫預測，明（2027）年也可望達到7.16%。不過，美國新一波晶片管制法案是否衝擊台灣AI供應鏈，引發關注。經濟部長龔明鑫表示，對台影響仍在可控範圍內。
+
+以「潮勢猶強，且觀其瀾」形容明年經濟走勢，2026年進入尾聲，中研院發布最新經濟展望，預估今年經濟成長率達13.62%，高於各大部會及智庫的預測。明年雖然成長力道趨緩，但仍可望達到7.16%。
+
+中研院經濟所合聘研究員林常青指出，「如果這些法案施行之後，那是不是會增加一些追蹤成本，或者是會讓整個新興的雲端來做一個需求上面一個轉移，我想這部分是未來還是繼續值得觀察的。稍微會受到影響的應該是大家現在對2028年的一個前景，大家是不確定性持續的提高。」
+
+中研院分析，2026年受惠全球AI及高效能運算需求強勁，加上美國5大雲端運算業者積極投入AI基礎建設，帶動出口及民間投資；內需也受惠股市上漲，呈現內外皆熱。不過，展望2027年，傳產復甦仍需時間，內需也可能面臨通膨壓力。
+
+中研院經濟所研究員兼副所長楊淑珺認為，「通膨預期是壓力還滿大的，那一般如果消費者預期通膨會上來的話，那它其實就會影響到現在的物價。第二個原因就是，新台幣其實是偏弱的。」
+
+針對各界對美國新一波晶片法案的影響擔憂，經濟部長龔明鑫29日受訪時分析，對台影響可控。
+
+經濟部長龔明鑫說明，「責任上來講的話，是增加了一些，程序上來講增加了一些。但是說老實話，訂單跟生意我猜還是會持續，為什麼呢？因為AI這個事情事實上它是一個很大的一個趨勢。」
+
+29日台股開高走高，盤中一度大漲超過1000點。不過，明年AI需求能否延續，以及美國晶片管制政策走向，仍是牽動台灣經濟成長的重要變數。
+
+
+---
+### 廚餘養豬元旦全面禁止 環境部獎勵廚餘再利用機構
+
+*2026-12-29 14:50｜更新：2026-12-29 20:39｜陳泓屹*
+
+廚餘養豬於明（2027）年元旦起全面禁止，距離上路倒數2日。非洲豬瘟應變中心今（29）日上午開會，檢討相關配套，也強調為了防堵養豬場違規使用廚餘養豬，農業部也會和地方合作，全面專案稽查。
+
+非洲豬瘟應變中心指揮官陳駿季表示，「廚餘養豬的政策是在明年1月1日，一定是徹底的一個落實，並沒有模糊的空間。今（2026）年開始不能用廚餘養豬，但是他還是偷偷的使用廚餘，總共有27場。罰則調高到100萬以後，還是有一場，就是甘冒這樣的一個風險使用廚餘。」
+
+此外，針對餐飲業者反映廚餘清運費用大漲3倍，環境部拍板，將提供每日廚餘量超過30公斤的餐飲業者最高50%的廚餘機補助；並且對廚餘再利用機構提供獎勵，降低對餐飲業者的清運費收費。
+
+
+---
+### 小港機場跨境運毒件數倍增 檢方：最嚴重可判處死刑
+
+*2026-12-29 14:15｜更新：2026-12-29 16:01｜許政俊*
+
+高雄小港機場「空中飛人」運毒案，從年初至今已查獲54件跨境運毒，件數是去（2025）年一整年的2倍。空中飛人運毒手法可能是透過隨身行李藏毒，也有將毒品吞入人體後運送。高雄地檢署表示，今（2026）年度案件多數從東南亞國家轉機來台，超過一半涉案民眾是國人，不少人落入海外採購工作的求職陷阱。由於運毒是重罪，甚至可判處死刑，檢方也呼籲民眾千萬要留意。
+
+稽查人員拆解行李箱，在內襯找到超過6公斤的海洛因，3名嫌犯最重判8年有期徒刑。另外，有民眾在網路找到海外採購工作，到馬來西亞幫老闆將酒瓶帶回台灣送禮，入關時查到酒瓶內全是依托咪酯，被判刑12年；還有韓國籍男子幫網友帶行李到台灣，被發現夾藏海洛因，判刑16年。高雄小港機場年初至今查獲空中飛人運毒案54件，件數是去年2倍。
+
+高雄地檢署主任檢察官蔡佰達表示，「用行李箱帶回來台灣的話，那大概都是3到4公斤。那有的比較特殊，依托咪酯它是用那個酒甕、酒瓶裝的，它是依托咪酯用那種液態，然後裝在那個酒瓶裡面。」
+
+空中飛人運毒，是指跨國販毒集團找來不知情的旅客或車手入境台灣，隨身行李藏毒或人體藏毒走私毒品。檢方表示，查獲件數大多從東南亞轉機來台，運毒嫌犯超過一半是台灣人，不少人是應徵海外代購、幫帶貨工作，成為運毒嫌犯。
+
+高雄地檢署檢察長黃元冠指出，「去年我們是26件，前年是9件，再更早一點，1年只有2到3件，所以可以知道這個倍數的成長，已經到了超乎我們，包括我們的檢警調所能夠預測負荷到的程度。」
+
+關務署高雄關關務長劉芳祝說明，「既有汰舊換新，增加我們的這個判讀影像的解析的能力，所以我們能夠一眼就看到他的行李箱裡面有夾雜一些毒品。」
+
+毒品來源研判來自東南亞國家，最大宗為海洛因，次高為依托咪酯。高雄地檢署強調會強力查緝這類運毒案，提醒民眾別輕易幫他人攜帶行李入境，成為運毒嫌犯；即便不知情也恐被判重罪，甚至可能判處死刑。
+
+
+---
+### 11起命案受害者家屬聯合陳情 籲總統推翻「憲判8」判決結果
+
+*2026-12-29 14:25｜更新：2026-12-29 16:06｜張梓嘉*
+
+台南殺警案兇手二審逃死，改判無期徒刑，引起社會熱議。中華民國生命權平等協會今（29）日陪同11起命案的被害者家屬，前往司法院遞交陳情書，呼籲司法判決應符合社會公平正義。對於外界質疑「憲判8」達成實質廢死，司法院刑事廳廳長許辰舟回應，沒有廢死，但坦言設下嚴格的法定要件與程序，目前持續推動修法，讓被害者的聲音可以反映在判決。
+
+被害者家屬高喊殺人償命的口號，宣洩對司法不滿的情緒。台南殺警案兇手二審逃死，引發社會討論死刑議題，中華民國生命權平等協會陪同11起命案的被害者家屬，來到司法院遞交陳情書，懇請法官們針對犯罪情節嚴重者，司法判決應符合社會公平正義，避免對受害家屬造成2次傷害，也呼籲總統賴清德推翻「憲判8」判決。
+
+蘇建和案家屬吳東諺表示，「從案發到現在，連跟我們到家裡來探視、說一聲慰問都沒有。變成是被害者是死刑，加害者沒有死刑。」
+
+民進黨立委王世堅指出，「如果兇手懺悔了，可以給他機會，就是執行死刑以後，讓加害人到陰曹地府去懺悔才對，對不對？」現場民眾回應，「對。」
+
+受害者家屬沉痛表示，司法判決沒有判處加害者死刑，反而是對受害者家屬判死；綠委王世堅痛批法官一味地幫兇手開脫，許多被害人犧牲，換來的只是證明兇手有受教化的可能。對此，司法院刑事廳廳長許辰舟出面收下陳情書，對於司法判決如何納入被害人聲音，表示正在推動修法。
+
+司法院刑事廳廳長許辰舟說明，「我們也認同這個犯錯的被告，應該受到罪責相當的處罰。那憲判8它沒有廢除死刑，它認為死刑是合憲，但當然它設下了一個嚴格的法定要件與程序。」
+
+外界質疑憲判8達成實質廢死也引起在野不滿，前台中市長盧秀燕就喊出2028年大選，再提反廢死公投。
+
+立法院國民黨團書記長許宇甄回應，「我們也會支持盧市長所提的反廢死公投，我們也會再度提出。」
+
+立法院民眾黨團總召陳清龍認為，「全國公民也可以來提案公投，我想反廢死這樣的一個公投案，是代表我們全體國人共同的一個憤怒。」
+
+藍白今（2026）年推動反廢死公投，遭中選會認定不符規定。對於藍營有意重啟公投，民眾黨團表態認同，若有相關提案會全力支持。
+
+
+---
+### 龍潭轉運站增223格民營車位 元旦起開放免費停車1個月
+
+*2026-12-29 14:34｜更新：2026-12-29 16:10｜詹淑雲*
+
+桃園市龍潭轉運站啟用後成為當地通勤族的重要據點，但不少民眾反映接送區太小、汽機車位一位難求。在議員和交通局現勘協調後，鄰近的民營停車場新增223格汽機車格，預計從2027年元旦起提供免費停車1個月，讓大家通勤更方便。
+
+機車停車格外，好幾輛機車直接停在草皮上。桃園龍潭轉運站啟用以來，陸續有民眾向議員反映交通標示不清，尤其站區接送空間不足、尖峰時段大打結，以及停車位不夠等問題。
+
+季女士回應，「就是有的可能會要臨停呀、接人呀，或者是要從這裡坐車到別的地方，回來的時候再開車。」
+
+乘客廖先生認為，「更久之後需求應該會有點不夠了。」
+
+記者訪問道，「所以覺得汽車停車位可以再多一點？」
+
+針對民眾建議，交通局回應，龍潭轉運站啟用後，持續觀察營運和周邊交通狀況，並蒐集使用意見，後續將朝增加臨停接送空間、完善停車配套，以及優化交通號誌及公車進出口標示等方向改善。
+
+桃園市交通局公共運輸科技正吳善楹說明，「鄰近的民營停車場已經完成67格汽車臨停、156格機車停車位設置，經協調，業者預計明（2027）年元旦起提供為期1個月的免費停車服務。」
+
+此外，針對現行臨停接送區只能停放2輛車，空間明顯不足的問題，議員也強調，會勘後已拍板將增加接送區長度。除新增的民營停車場將提供1個月免費停車優惠外，建議轉運站前原有的123格機車停車位，在免費期結束後，初期先以優惠價格試營運，後續再視使用情形合理調整收費，減輕通勤族的交通負擔。
+
+
+---
+### 台南低溫農漁畜業防寒害 市府提醒戒備元旦冷氣團
+
+*2026-12-29 14:56｜更新：2026-12-29 15:13｜溫正衡*
+
+受到強烈冷氣團影響，台南前幾日氣溫驟降到11°C 。雖然氣溫稍微回升，不過氣象預測元旦連假還會有一波降溫，忽冷忽熱的天氣最容易造成農漁業寒害。對此，台南市府呼籲農漁民朋友，務必密切留意最新氣象動態，做好防寒措施，把寒害可能帶來的損失降到最低。
+
+前幾日受到強烈冷氣團影響，台南清晨低溫都在10°C 左右徘徊。雖然未出現長時間低溫，加上台南市虱目魚養殖業已過9月至12月主要出貨期，多數魚塭存魚量減少，養殖漁業未有重大災情。不過，面對即將到來的元旦新一波冷氣團，漁會強調，寒害風險還未完全解除。
+
+南縣區漁會總幹事陳崇德表示，「如果你水位又不高，要把水位加高；然後另外如果你有自行的加熱設備，要記得啟動。低於10°C 以下，深池的未來也可能會遭到影響。」
+
+就怕溫差大造成魚群凍傷甚至死亡，台南市長陳亭妃提前到安南、七股養殖區視察，除了關心漁民防寒整備狀況，同時呼籲農業、畜牧業者應及早備妥防寒資材。農業局也必須提前把災損通報和申報的標準作業流程準備好。
+
+台南市長陳亭妃指出，「未來不論是漁產、農產，只要是有災損部分，一定要訂出一定SOP，就是說未來會由區公所來趕緊協助。」
+
+氣象預測元旦前後將再度迎來降溫，台南市府提醒農漁民朋友，務必密切留意最新氣象動態，做好魚塭水位調控、畜舍保溫與農作物防寒覆蓋，把寒害可能帶來的損失降到最低。
+
+
+---
+### 宜蘭道路拓寬出現40公分高低差 縣府允協助居民解決出入問題
+
+*2026-12-29 14:59｜更新：2026-12-29 16:13｜林敬倫*
+
+宜蘭縣政府近期辦理冬山鄉富農路一段拓寬工程，但工程導致當地住戶地基與道路產生落差，最多達40公分，影響居民出入；住戶雨水排水系統部分也未與道路排水溝渠銜接好。縣政府29日到當地會勘，表示當地每個住戶的需求都不同，會盡量配合個別住戶需求做好調整，協助解決問題。
+
+居民從家門口騎乘機車要到路面，得小心翼翼，因為落差不小。宜蘭縣政府近期辦理冬山鄉富農路一段拓寬工程，卻導致住戶地基和路面產生落差，最多達40公分。
+
+住戶指控，即便施工單位協助用水泥填平落差，但落差還是很大，坡度拉得不夠平，車輛開進家門口停車時，底盤還是被刮傷，住戶進出相當不便。
+
+冬山鄉民林先生指出，「目前這個落差都差不多20多公分。」
+
+林先生回應，「他車要上去也不方便，人要上去也不方便。」
+
+冬山鄉民蕭小姐說明，「從這邊來，從這邊下去這樣。」
+
+居民還指控，施工單位未協助住家的雨水排水系統和道路排水系統銜接，有的排水系統還用保麗龍填補，憂心這樣的施工品質會導致住戶屋頂淹水。
+
+宜蘭縣政府交通處土木科長盧志晃解釋，「我們會再跟他們討論看看，有沒有什麼其他的方式。因為其他也有一些部分，是做類似階梯式的，或者是整個平面修整的一個模式，其實每個住戶的需求不太一樣。」
+
+縣政府29日到當地會勘，縣政府表示，當地每個住戶高程不同，需求也不同，會和個別住戶討論，看有什麼辦法協助解決出入和排水問題，並以維持路面平整為原則。
+
+
+---
+### 花蓮好人會館發放冬衣 預計幫助500名移工過寒冬
+
+*2026-12-29 15:05｜更新：2026-12-29 15:13｜溫嘉楷*
+
+為了讓來台移工度過寒冬，花蓮好人會館今（29）日開始發放冬衣，首批開放就吸引花蓮區漁會和許多外籍護工前往領取，主辦單位還規劃下鄉發放，為近年來最大規模。
+
+大批冬衣堆置在花蓮好人會館1樓大廳，29日上午開放領取，就吸引許多移工前往挑選。包括外套、厚褲等禦寒衣物品項都很新，移工們領取之後都很開心。
+
+印尼籍護工蘇琪表示，「我們印尼非常的熱，因為我們買冬天的衣服，有時候太貴了，所以我們買普通的，沒有這麼厚，好像說這樣的。我們也比較開心，我們不用買。」
+
+此外，花蓮漁港內的漁工幾乎也是印尼籍，不太習慣台灣冬季低溫環境，加上在海邊工作更需保暖，因此花蓮區漁會也派員前往挑選。
+
+花蓮區漁會總幹事林砡漢指出，「那花蓮漁港這邊，外籍漁工大概200多名，主要是以印尼為主。那他們其實都很少遇到有寒流的情況，原則上每人1件為主。」
+
+好人會館表示，馬太鞍洪災時，這些移工還特別組成黑皮軍前往災區幫忙，加上很多移工來台前半年都要先還債務，所以今（2026）年特別為這些移工募集大量冬衣。
+
+好人會館黃榮墩說明，「我們現在預計從這個光復、花蓮市，連續好幾個地方都會用車子載去，方便大家來拿。可能這次我們供應的範圍會拉大，然後呢，可能會到4、500人。」
+
+好人會館強調，偏遠鄉鎮如果不方便來領取，也規劃用車載到當地發放活動；護工如果因照護長者不方便前往，也可請雇主協助領取。領取時間為每週二到週六上午9時到11時30分。
+
+
+---
+### 癌症時鐘快轉1秒「每3分47秒1人罹癌」 肺癌發生率連4年居首
+
+*2026-12-29 11:43｜姜筑*
+
+台灣最新癌症登記報告出爐，2024年全癌症標準化發生率為每10萬人口327.4人，較前一年下降1.2%，是近3年首度出現下降，全癌症發生年齡中位數為65歲；「癌症時鐘」則比前一年快轉1秒，平均每3分47秒就有1人罹癌。至於十大癌症新發生人數，肺癌連4年居首，攝護腺癌則首度超車肝癌躍居第4。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306284%2Fconversions%2FyvBgPw21csbETQZIlFlewKjkx5wpEonuvz033z0T-cover_lg.webp&q=75"></div><p align="center"><em>2024年十大癌症仍以肺癌居首，攝護腺癌首度超車肝癌躍居第4。（圖／美聯社資料照）</em></p>
+
+衛福部今（29）日公布最新 2024年癌症登記報告 ， 新發生癌症人數 為13萬9113人，較2023年增加1062人，但 全癌症標準化發生率 為每10萬人口327.4人，較2023年下降1.2%，是近3年首度下降。
+
+「全癌症標準化發生率」是指在排除不同地區或不同年代「年齡結構差異」後，以西元2000年世界標準人口為基準，計算出每10萬人口新診斷癌症人數。
+
+而在國人十大癌症新發生人數中，前3名仍為 肺癌 、 大腸癌 及 女性乳癌 ，其中肺癌為連續4年居首， 攝護腺癌 則首度超車 肝癌 躍居第4，其他癌症排序均與前一年相同。
+
+若以性別區分， 男性 癌症標準化發生率為每10萬人口344.8人，較前一年下降1.7%，以大腸癌、肺癌與攝護腺癌發生率最高； 女性 癌症標準化發生率則為每10萬人口317.2人，較前一年下降0.5%，最常見癌症為乳癌、肺癌與大腸癌。
+
+根據統計，全癌症發生年齡中位數為65歲，不過有4類癌症發生年齡較早，包括口腔癌60歲、女性乳癌58歲、子宮體癌57歲，以及甲狀腺癌50歲；至於肺癌、女性乳癌及肝癌發生年齡則較前一年延後1歲。
+
+此外，最新「癌症時鐘」統計，2024年每3分47秒就有1人罹癌，比前一年快轉1秒。國健署呼籲，民眾應定期接受6項公費癌症篩檢，有助早期發現與治療，提升存活率。
+
+
+---
+### 美國空襲哈瓦那警告勿報復 古巴駁斥和談宣布與美斷交
+
+*2026-12-29 08:20｜更新：2026-12-29 10:11｜靳元慶*
+
+美國在世界地圖上點起烽火，再添一處古巴。美軍28日鎖定古巴首都哈瓦那，港內的軍事與造船設施發動精準打擊。美國總統川普（Donald Trump），與國防部長赫格塞斯（Peter Hegseth），要求古巴在談判桌上給出「正確答案」，否則將面臨更猛烈的軍事行動。而古巴總統則痛批美方行徑是法西斯主義，嚴正駁斥主動求談的傳聞，還宣布與美國斷交。
+
+美國總統川普28日凌晨向美軍南方司令部下達作戰命令。凌晨約2時左右，4架美軍F-35A戰機與隱形戰機從美國本土起飛，對古巴投擲小直徑炸彈，擊中古巴首都哈瓦那港東岸、卡薩布蘭卡社區周邊海岸與造船廠區。古巴政府表示，這次空襲造成1名古巴人受傷，無人死亡。
+
+川普28日上午在佛州海湖莊園的記者會上表示，對古巴發動的精準打擊是為了消除美國家門口的直接威脅，更宣稱每一枚武器都命中目標。川普警告古巴不要報復，更下達最後通牒。
+
+川普表示，「他們（古巴）能做的最愚蠢的事就是企圖報復，因為如果他們真的報復，將會遭到前所未見的武力回擊。」
+
+美國國務卿盧比歐（Marco Rubio）捍衛川普對古巴動武的正當性，強調美國總統不僅有權力、更有義務，在距離美國海岸僅90英里（約 145 公里）處，解決古巴擁有的攻擊無人機、無人水下與兩棲攻擊載具的威脅。美國五角大廈也呼籲古巴儘快坐上談判桌。
+
+盧比歐還說：「這是一個非常危險的政權。他們擁有這類足以威脅美國與美國公民的武器，完全令人無法接受。」
+
+美國國防部長赫格塞斯指出，「談判桌上存在解決方案，但如果談不成，他就會完成我們所開啟的行動。古巴應該明白這一點，伊朗也一樣。」
+
+古巴總統狄亞士-卡奈（Miguel Díaz-Canel）28日，否認古巴擁有攻擊美國的武器，呼籲國際社會對抗法西斯主義，警告今天受害的是古巴，明天可能是任何國家。狄亞士-卡奈帶領軍方高層現身哈瓦那街頭，更在美國使館外否認尋求和談的傳聞。
+
+狄亞士-卡奈更表示，「我們重申已說過無數次的立場，我們絕不會在壓力、脅迫或恐嚇之下進行對話。」
+
+古巴武裝部隊已進入全面戰備，外長也正式宣布跟美國斷絕外交關係，限期驅逐美方外交人員，並暫停接收美國移民遣返航班。美軍已做好隨時撤離使館人員的準備。聯合國安理會台灣時間29日晚間11時將召開緊急會議。
+
+
+---
+### 聯合國秘書長呼籲美古克制 國際挺美反美意見兩極
+
+*2026-12-29 08:30｜更新：2026-12-29 09:35｜鄭惟仁*
+
+美國空襲哈瓦那的軍事設施也為國際社會帶來強烈震盪。聯合國秘書長古提瑞斯（António Guterres），就痛批美方行徑違反國際法，俄羅斯、中國、伊朗、墨西哥與法國等國紛紛發聲譴責。歐盟也呼籲各方克制。拉美、歐洲與印度多地也爆發了反美示威浪潮。
+
+面對美國總統川普（Donald Trump）下令空襲哈瓦那，宣稱摧毀攻擊性無人機與飛彈計畫，聯合國秘書長古提瑞斯強烈譴責美方動武違反聯合國憲章，呼籲美古雙方展現最大克制，避免局勢進一步升級。
+
+古提瑞斯表示，「當今世界最不需要的，就是再發生一場軍事對抗。我們必須選擇緩和局勢、展開對話，並透過外交途徑解決問題。」
+
+國際反應呈現兩極，墨西哥總統薛恩鮑姆（Claudia Sheinbaum）堅決反對動武，中國與伊朗痛批美方侵犯主權，法國總統馬克宏（Emmanuel Macron）與歐盟高層，也質疑襲擊欠缺國際法依據；不過阿根廷與哥倫比亞等右翼政府，及委內瑞拉反對派，則公開聲援川普的軍事行動。至於古巴的長期盟友俄羅斯，外交部痛批美方動武的藉口純屬捏造。
+
+俄羅斯外交部發言人札哈洛娃（Maria Zakharova）說：「首先，美國發動的這次攻擊，完全是無端挑釁。無論對古巴、哈瓦那官方以及古巴人民，都沒有給出任何直接或間接理由。這次襲擊完全非法且不具正當性、沒有任何法律依據，而且美方給的藉口顯然是捏造的。」
+
+美軍空襲也引爆全球抗議浪潮。南美洲的巴西、智利等國街頭都出現示威，法國巴黎有示威者焚燒美國國旗，德國柏林、西班牙馬德里湧現聲援古巴人潮，印度新德里更有學生抗議遭警方帶離，強烈反彈美國的軍事干涉。
+
+哥倫比亞示威民眾杜埃尼亞斯指出，「我們舉行靜坐示威，是為了抵制美國的干涉及其企圖發動的戰爭。這不僅發生在拉丁美洲，古巴是一個保障和平的國家，它為世界帶來醫生和教育，古巴不是恐怖主義國家。真正的恐怖主義國家是美國。」
+
+相較於全球多地的反美抗議，在美國佛州邁阿密的古巴裔社區，不少民眾揮舞古巴與美國國旗上街歡呼慶祝，期盼古巴迎來變天；美軍這場突襲行動，在國際間掀起強烈的兩極反應，也讓加勒比海局勢再度陷入高度緊繃。
+
+
+---
+### 德公寓爆炸倒塌釀死傷 事故起因仍待調查
+
+*2026-12-29 08:47｜更新：2026-12-29 09:35｜彭耀祖*
+
+德國西部城市的一棟公寓大樓，28日凌晨疑似爆炸後倒塌，已造成至少2人死亡、3人送醫、1人自行脫困，還有大約10人下落不明。當地出動約300名救援人員持續搜救，爆炸原因仍待調查。
+
+強光照亮黑夜中的倒塌現場，四層樓高的公寓完全坍塌，磚瓦建材散落一地。德國西部北萊茵西伐利亞邦一棟公寓建築，28日凌晨傳出爆炸巨響，搜救人員摸黑攀上瓦礫堆，搜救犬也隨即進駐展開搜索。
+
+天亮後更能看清楚現場的受損情況，整片紅色斜屋頂直接倒塌在地面，鄰近房屋的居民都已經被緊急撤離，為了搜尋受困在瓦礫堆下的民眾，消防人員排成人龍，徒手接力傳遞木板和建材，並動用切割工具清出空間。
+
+搜救行動指揮官湯瑪斯克雷斯表示，「當然，要接觸到據推測還受困在這棟建築物裡的人非常困難，我們必須一層一層地把這棟建築物拆除。有時靠人力、有時用重型機具。此外，搜救犬也一直投入行動。」
+
+消防單位指出，事發時樓內有16個人，大多數人目前仍下落不明。
+
+北萊茵西伐利亞邦首長亨德里克·伍斯特（Hendrik Wüst）指出，「尤其這發生在家人團聚的日子裡，特別令人心碎家庭住在那棟房子裡，很可能在昨晚(27日)睡夢中措手不及。」
+
+現場集結大約300名救援人員和心理輔導員，針對爆炸原因，北萊茵西伐利亞邦內政部長表示，初步看來爆炸似乎是從上方發生、而非下方，當地媒體則報導，這棟公寓沒有瓦斯管線，而是使用區域供暖系統，詳細爆炸的確切原因仍有待進一步調查。

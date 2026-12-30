@@ -1,3 +1,13 @@
+### Russia attacks Kyiv ahead of New Year ceasefire
+
+*2026-12-30 03:36*
+
+Russia struck the Ukrainian capital of Kyiv shortly after midnight. Three people were hurt, hours before a US-brokered two-day truce is set to start. One person was killed in the neighboring city of Boryspil.
+
+標籤：News
+
+
+---
 ### US: F-16 fighter jets collide on tarmac of Arizona airport
 
 *2026-12-30 01:00*
@@ -175,16 +185,6 @@ More than 1,750 flights were canceled and nearly 700,000 homes and businesses we
 After apologizing for a Russian missile incursion into Finnish air space, Russian President Vladimir Putin hosted Slovak PM Robert Fico in Moscow. Fico criticized EU sanctions on Russia and called for talks.
 
 標籤：News
-
-
----
-### Why South Korea's students have lost faith in another leader
-
-*2026-12-28 17:38*
-
-Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?
-
-標籤：World
 
 
 ---

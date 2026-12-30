@@ -476,6 +476,46 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 
 ---
+### 山罗省完成边境乡学校建设项目
+
+*2026-12-30 10:41｜vietnam.vnanet.vn*
+
+12月29日下午，山罗省人民委员会召开会议，总结落实越共中央政治局2025年7月18日发布的在山罗省边境乡投资建设学校的第81-TB/TW号结论通知的情况。
+
+越共中央委员、山罗省委书记、山罗省国会代表团团长黄文验在会上指出，各厅局、部门、单位和地方要继续完成尚未完工的项目，确保学校得到安全、有效的管理和运行。
+
+与此同时，要继续提高教育质量，着力把这些学校建设成为教学质量、纪律和秩序方面的典范，并注重培养学生的外语能力、信息技术能力和生活技能，加强道德、理想、爱国主义和责任意识教育，引导学生保护和传承民族文化特色。
+
+山罗省是一个山区边境省份，地域辽阔，地形复杂，部分民众生活仍面临诸多困难。近年来，尽管该省投入大量资源发展教育事业，但这些地区学生的学习和生活条件仍然十分匮乏。
+
+为落实越共中央政治局关于投资建设边境乡学校的主张，在整个政治体系的高度决心和共同努力下，经过一年多的建设，截至目前，山罗省已完成各项必要设施建设，并使所有13所九年一贯制寄宿学校在新校址投入运行。这些跨学段寄宿学校的设计规模约为1.3万名学生，建筑总面积约29万平方米。
+
+各项目的建设规模基本遵循建设部发布的标准设计，包括理论课教室、专业课教室、行政办公及图书馆区域、学生宿舍、教师周转住房、食堂、多功能活动楼、游泳池、体育场地以及技术基础设施系统。目前，该省边境乡的教育机构初步形成了自主学习和集体生活的良好秩序，学生也逐步适应了寄宿生活环境。
+
+投资建设山罗省边境乡学校基础设施，不仅是对边境地区各民族子女的投入，也为他们创造了在更好环境中学习、接受照料、得到培养和成长的机会；有助于缩小不同地区之间的教育质量差距，巩固人民对党和国家的信任，筑牢坚实的民心基础，维护国家边境主权。（完）
+
+標籤：山罗省完成边境乡学校建设项目
+
+
+---
+### 2026年“越南金星奖”十强企业名单出炉
+
+*2026-12-30 10:40｜vietnam.vnanet.vn*
+
+胡志明共青团中央委员会、越南青年联合会中央委员会及越南青年企业家协会29日下午在河内联合举办2026年“越南金星奖”颁奖典礼。越共中央政治局委员、政府常务副总理范家足出席活动并颁发奖项。
+
+本届奖项以“先锋突破”为主题，在全国范围内组织评选，吸引了来自多个领域和行业的企业参与。经评审，组委会共遴选出200个典型品牌，分别授予越南品牌“十强”（TOP10）、“30大先锋品牌”、“百强”（TOP100）及“200强”（TOP200）称号。荣获2026年“越南金星奖”的200家企业的2025年总资产超过7260万亿越盾，总营收超过956.5万亿越盾，上缴国家财政超过85万亿越盾，并为约40.4万名劳动者创造就业机会。 其中，入选2026年“越南金星奖”十强企业总资产超过2850万亿越盾，总营收超过311.44万亿越盾，对国家财政贡献约27.5万亿越盾，并创造了7.8万个就业岗位。“”
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVMJ_thFc1HmtntcwMgiTr4dEkDqMOOck7N4rt9rl61uSi8KDXrHMhVzF8vFTwkvXejvGqpwxD_024XSAO-KO6a4ck3VVyyOvyPJ5RvaORB5X/vnanet_potal-le-trao-giai-thuong-sao-vang-dat-viet-2026-9253014.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+范家足副总理向获得“30大先锋品牌”奖企业代表颁发奖项。图自越通社
+
+2026年“越南金星奖”十强企业包括：越南农业与农村发展银行（Agribank）、西贡贸易一人有限责任公司总公司（SATRA）、越南油气技术服务股份总公司（PTSC）、莲花集团股份公司（Hoa Sen）、金瓯油气化肥股份总公司、康田房屋投资与经营股份公司（Khang Điền）、越南机械投资与发展股份公司（VIMID）、KIDO集团股份公司以及嘉莱电力股份公司。 今年“越南金星奖”的一大亮点是首次将“30大先锋品牌”纳入评选体系，旨在表彰具备创新精神、主动发展并为经济创造新价值的品牌。 历经23年的形成与发展，“越南金星奖”已成为一项权威奖项，对越南品牌的突出努力与成就给予认可和表彰。举办15届以来，该奖项共吸引近7000家次企业参与，共对2727个次典型品牌和产品予以表彰。（完）
+
+標籤：2026年“越南金星奖”十强企业名单出炉
+
+
+---
 ### 越南国会主席陈青敏：严明纪律规矩，以履职质量作为评价标准
 
 *2026-12-30 07:50｜vietnam.vnanet.vn*
@@ -484,7 +524,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 2026年，尽管工作任务繁重，国会党委仍保持团结统一，取得诸多显著成效。党建工作不断加强；第十六届国会代表和2026—2031年任期各级人民议会代表选举取得圆满成功。第十六届国会前3次会议通过了62部法律和6项规范性决议；监督、决定国家重大问题、数字化转型及议会外交等工作持续有序推进。 国会主席陈青敏发表讲话时对国会党委所取得的成绩给予表扬，同时要求各级党委实事求是地评估存在的不足，深入分析原因，集中力量加以整改；检查党支部组织生活质量、决议贯彻执行情况，以及党员政治品质、道德修养和生活作风的保持情况，主动识别政治、思想、道德和生活作风方面的退化表现以及“自我演变”、“自我转化”等问题。 他要求干部、党员切实增强责任意识，服从组织分工，不断提升数字技能并积极应用人工智能（AI）技术。进入2027年，国会党委必须严明纪律、严肃规矩，坚持以履职质量作为评价标准；高度重视立法质量，切实做好监督工作，依法决定国家重大事项。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D20gV2yMwr5zDFpXOmXipPSTFx2x5lXDwkdhPrZ2w63zNHkqXai00x7Ql-s_MkOEN9eKMiOvggse0jQlC8M-ceddlNY7S2DqEE95yZY1vBLg2r_t3rr4ZAZ32MlVc4FuTuNnQX6er4Vqw5b5D6DuNmDGIGqUDj3lq4hG9Gbfz6L6K%2Fvnanet_potal-chu-tich-quoc-hoi-du-nghi-trien-khai-phuong-huong-nhiem-vu-nam-2027-cua-dang-bo-quoc-hoi-9252500.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D20gV2yMwr5zDFpXOmXipPSTFx2x5lXDwkdhPrZ2w63zNHkqXai00x7Ql-s_MkOEN9eKMiOvggse0jQlC8M-ceddlNY7S2DqEE95yZY1vBLg2r_t3rr4ZAZ32MlVc4FuTuNnQX6er4Vqw5b5D6DuNmDGIGqUDj3lq4hG9Gbfz6L6K/vnanet_potal-chu-tich-quoc-hoi-du-nghi-trien-khai-phuong-huong-nhiem-vu-nam-2027-cua-dang-bo-quoc-hoi-9252500.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 与会代表。图自越通社
 
@@ -538,7 +578,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 越共中央政治局委员、中央书记处常务书记、指导委员会主任陈锦秀在致开幕辞时强调，各项纪念活动将于2027年全年在全国范围内自中央到地方扎实开展，内容务实丰富。这是越南与两个友好邻国共同回顾建设和培育友好邻邦关系历程、铭记历代领导人、干部、战士和人民为越老、越柬关系以及三国团结所作贡献和付出的牺牲的重要契机。 作为指导委员会常设协助机构，越南外交部在会上介绍了筹备工作及方案实施方向。其中，“2027年越老团结友好年”开幕式预计于2027年1月在河内举行，届时越老两党、两国高层领导人将出席活动。 指导委员会成员就纪念活动组织计划、各部门与地方间的协同配合、高层代表团互访、新闻宣传、文化交流、民间外交以及经费和后勤保障等议题进行了深入交流。与会意见就实施方向达成一致，并提出了确保工作进度与质量的切实举措。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D20gV2yMwr5zDFpXOmXipPSTgXmyBdut5jmJKtZme7sNaoXBcGclguDNzam-04wfvJw%2Fvnanet_tu-toan-canh.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D20gV2yMwr5zDFpXOmXipPSTgXmyBdut5jmJKtZme7sNaoXBcGclguDNzam-04wfvJw/vnanet_tu-toan-canh.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 会议现场。图自越通社
 
@@ -584,7 +624,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 越共中央政治局委员、政府常务副总理范家足在会上发表指导讲话时，高度评价胡志明共产主义青年团中央委员会、越南青年联合会中央委员会和越南青年企业家协会积极主动与各部委、地方政府协调举办本届论坛。论坛以“青年企业家—引领创新—促进增长”为主题，准确聚焦当前企业界和经济发展面临的问题。 范家足认为，2026年越南民营经济论坛组织工作中值得肯定的一点是思维方式的转变，即从“提出问题”转向“共同寻找解决方案”，从“提出政策建议”转向“携手参与政策制定”。 本着这一精神，范家足建议各级各部门在组织实施法律方面取得明显进展，增强民众和企业的信心。在保持宏观经济稳定、控制通胀、确保经济各项重大平衡的同时，政府将继续着力完善体制机制，保障经营自由权、财产权和公平竞争；保护诚信经营者的合法、正当权益，因为这正是保护国家增长动力；严格落实不将经济、民事关系刑事化的方针；检查、监察工作必须依法依规进行。 关于提升国内企业竞争力，范家足建议加强企业间的联系，为越来越多越南企业参与国内外集团的供应网络创造条件。要促进企业发展，就必须为企业获得资金来源提供便利。 范家足要求各部委和地方政府关注并支持企业提升人力资源质量；加强技术研究、应用和转让，以及产品质量测试、检验和认证工作；同时研究越南青年企业家协会关于在地方发展创新中心的建议，推动以企业为中心的发展方向，发挥研究院所和大学的科技潜力，使研究和创新活动与企业实际需求以及各地方的优势相结合。 范家足还指出，要发挥国内市场优势，为越南企业和品牌进一步拓展国际市场创造条件；同时高度重视青年企业家提出的保护拥有50多年历史的越南品牌这一问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbahpwb-kgN13Ciddo4jN-tnv0WL0nQ6Ki8qX9q40VvJRA%2Fvnanet_tuc-1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbahpwb-kgN13Ciddo4jN-tnv0WL0nQ6Ki8qX9q40VvJRA/vnanet_tuc-1.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越共中央政治局委员、政府常务副总理范家足向越南青年企业家协会赠送纪念品。图自越通社
 
@@ -666,7 +706,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 苏林总书记、国家主席在会议总结讲话中，对中央政策与战略部及有关机构在短时间内积极主动制定提纲并完成综合报告草案给予充分肯定和表彰。 关于需贯彻的重大观点和方向，苏林总书记、国家主席强调，要正确确定战略层级，以国家—民族利益为选择依据。方案必须达到中央关于到2035年、展望至2045年国家自主战略决议的层级，与面向2130年目标相结合，并与关于革新越南发展模式的决议同步。必须把国家—民族利益置于最高、最前，服务维护独立、主权、统一、领土完整、社会主义制度、维护和平环境和提高人民生活水平的目标。 在马克思列宁主义、胡志明思想和党的路线基础上，需明确当今条件下将民族力量与时代力量相结合这一经验教训的价值。战略必须实现现有各项决议、规划、计划之间的联通。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1X9am-OU3c4fz3MbAnCsG7f_ZfJoBPCXD6VzYBWsxxionxfbze7KQuv0aDh5aCBQVZ8KhonyMXpqWrFljLmFtpA_o_PVCoNJOkWjEeTELxdjVaRXgW5SHLEJS3oTXbKGx4S2uEU8I7MjZGessuuGpC-%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1X9am-OU3c4fz3MbAnCsG7f_ZfJoBPCXD6VzYBWsxxionxfbze7KQuv0aDh5aCBQVZ8KhonyMXpqWrFljLmFtpA_o_PVCoNJOkWjEeTELxdjVaRXgW5SHLEJS3oTXbKGx4S2uEU8I7MjZGessuuGpC-/vnanet_potal-tong-bi-thu-chu-tich-nuoc-chu-tri-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250795-2.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 会议现场。图自越通社
 
@@ -691,46 +731,6 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 目前，地方政府与边防密切配合，跟踪天气变化，及时通报、预警，以便民众主动采取防寒措施。（完）
 
 標籤：乂安边境地区出现霜冻
-
-
----
-### 越南政府总理黎明兴与中国国务院总理李强举行会谈
-
-*2026-12-29 07:46｜vietnam.vnanet.vn*
-
-越通社驻中国记者报道，值此出席湄公河—澜沧江合作第五次领导人会议之际，12月28日下午，越南政府总理黎明兴在中国广西壮族自治区桂林市，与中国国务院总理李强举行会谈。
-
-会谈中，政府总理黎明兴表示，很高兴以政府总理身份首次访问中国，并与中国总理李强举行首次直接会谈。黎明兴总理祝贺中国成功举办湄澜合作第五次领导人会议，高度评价中国在落实第十五个五年经济社会发展规划开局之年取得的全面成就，肯定中国继续对全球发展、安全、文明和治理问题作出日益重要的贡献。 中国总理李强热烈欢迎黎明兴总理出席湄澜合作领导人会议并以越南政府首脑重任首次访问中国，同时高度评价越南对此次领导人会议成功举办的重要贡献，祝贺越南的发展成就。 在友好、真诚和开放气氛中，双方一致高度评价两国关系2026年取得的积极而全面的进展。其中最突出的是政治互信增强，高层战略交流密切；务实合作更加深入，亮点众多，越南首次成为中国的第三大贸易伙伴。两国民意基础得到巩固，2026—2027年越中旅游合作年深入广泛开展，多边协调日益紧密。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1WvBs1ulzcsN8KYwtvQkF3KOpRcNGlh5Jt-60K0fd2XBX-Pb2Xttt05NZWQa1ilEg0E0R-Fnsm5fQ2jrpgNE7ddioZEa5cjRx5T2REoTnvHdaFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-2.jpg.avif&q=75"></div>
-
-越南政府总理黎明兴与中国国务院总理李强举行会谈
-
-为继续将两党、两国高层共识具体化，黎明兴总理建议双方进一步巩固战略互信，保持高层战略对接，加强宏观经济调控、发展战略规划、提高政策执行效果经验交流，充分发挥越中双边合作指导委员会机制作用。黎明兴总理希望加强两个经济体对接，建议中国在2027年“共享大市场·出口中国”计划中优先考虑越南，为越南农水产品出口中国创造便利条件，推动检验检疫合作；深化战略基础设施对接，优先加快连接两国的标准轨铁路建设，尽早投运智慧口岸，试点建设跨境经济合作区，推动多式联运合作。 黎明兴总理建议双方进一步扩大高质量投资合作，加快援助项目实施进度；深化科学技术合作，特别是在高科技、数字化转型、绿色低碳发展、农业和智能制造、低空经济、电力、新能源领域。 黎明兴总理建议双方早日启动教育培养联合委员会机制，在高素质人力资源培训合作中实现实质转变；推进2026—2027年越中旅游合作年计划和项目，尽早恢复、新开连接两国航线；增进民间交流，其中包括两国青年红色之旅系列活动。 中国国务院总理李强高度评价黎明兴总理的合作建议，并肯定，中国始终重视并确定对越关系为睦邻外交政策优先方向，愿与越南政府密切配合，紧跟两位总书记、国家主席共识，保持高层互动常态化，为双边合作提供战略定向。 李强希望进一步加强两国战略基础设施对接，重点是铁路合作，推动多式联运连接，加强电力对接合作，双方尽早开展智慧口岸、跨境经济合作区项目；推进供应链、贸易合作朝着更平衡方向发展，中方愿扩大进口越方优质商品，并将在越南担任2027年“共享大市场·出口中国”活动主题国期间创造便利条件；中方支持有实力的中国企业加强对越投资，扩大科学技术、数字经济、绿色转型、人工智能在农业和制造业应用合作。 李强赞同黎明兴关于有效开展旅游合作的提议，建议双方发挥地理相近优势，打造跨境旅游产品；推动教育培训领域合作；加强文化合作、民间交流，特别是两国年轻一代之间的交流，一致同意与越南共同办好两国青年红色之旅计划。 会谈中，双方还就共同关心的地区和国际问题交换了意见；一致同意密切配合，确保2027 APEC“越南年”成功举办；推动湄公河—澜沧江框架内合作。双方一致同意共同更好管控和处理分歧，为维护地区和平稳定、为各自国家发展创造有利环境作出贡献。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDacTHXGbYckEplKK0VS2vV1WvBs1ulzcsN8KYwtvQkF3KOpRcNGlh5Jt-60K0fd2XBX-Pb2Xttt05NZWQa1ilEg0E0R-Fnsm5fQ2jrpgNE7dd_l-vtDLOa5hhrNBOY8cRGaFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-9250650-3.jpg.avif&q=75"></div>
-
-当天傍晚，黎明兴总理和越南高级代表团离开两江机场启程回国，圆满结束赴中国出席湄公河—澜沧江合作第五次领导人会议之行。图自越通社
-
-这是黎明兴总理在中国最后一项活动。当天傍晚，黎明兴总理和越南高级代表团离开两江机场启程回国，圆满结束赴中国出席湄公河—澜沧江合作第五次领导人会议之行。（完）
-
-標籤：越南政府总理黎明兴与中国国务院总理李强举行会谈
-
-
----
-### 越南呼吁立即停止针对古巴的军事行动
-
-*2026-12-28 10:15｜vietnam.vnanet.vn*
-
-越南的一贯立场是反对一切侵犯各国独立、主权和领土完整的武力行为。越南坚定支持古巴共和国的独立、主权和领土完整。我们呼吁立即停止针对古巴的军事活动，避免紧张和冲突升级，在国际法和《联合国宪章》基础上以和平方式解决分歧。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F28%2Fanh-phat-ngay-281228-22-14-14.png&q=75"></div>
-
-针对美国对古巴哈瓦那港军事设施和海军造船厂发动袭击，12月28日，越南外交部发言人范秋姮明确表示：
-
-据越南驻古巴大使馆信息，目前尚未记录到越南公民受到影响。大使馆将密切跟踪形势，与当地越南人社群保持联系。（完）
-
-標籤：越南呼吁立即停止针对古巴的军事行动
 
 
 ---
@@ -766,7 +766,9 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 对于出境前检测结果未呈阴性的人员：从入境口岸到居住地的过程中，尽可能减少沿途停车；避免与周围的人密切接触。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F30%2F230-7-41-48.jpg&q=75"></div>
+<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/29/129-21-44-22.jpg"></div><p align="center"><em>山罗省完成边境乡学校建设项目</em></p>
+
+12月29日下午，山罗省人民委员会召开会议，总结落实越共中央政治局2025年7月18日发布的在山罗省边境乡投资建设学校的第81-TB/TW号结论通知的情况。
 
 標籤：越南入境人员防疫规定
 
@@ -1708,7 +1710,9 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F24%2F624-7-53-37.png&q=55"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F30%2F230-7-41-48.jpg&q=75"></div>
+<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/29/129-21-44-22.jpg"></div><p align="center"><em>山罗省完成边境乡学校建设项目</em></p>
+
+12月29日下午，山罗省人民委员会召开会议，总结落实越共中央政治局2025年7月18日发布的在山罗省边境乡投资建设学校的第81-TB/TW号结论通知的情况。
 
 標籤：安江省：集中资源推进服务APEC 2027的项目
 

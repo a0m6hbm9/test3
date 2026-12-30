@@ -22,6 +22,22 @@
 
 
 ---
+### 幼兒首次入學下週三起登記
+
+*2026-12-30 11:15｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1a237b3c7ac2b971f34ec5c48c2e3976.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdd50fa1edc8dda89027718d771d9392a.jpg&q=75"></div>
+
+(澳門電台消息) 2027/2028學年幼兒首次入學中央登記於明年 (2027年) 1月 6日至 15日接受登記，各校入學面談安排於明年 3月 1日至 30日，明年 4月 7日起正取生名單公布，各校候補生名單則於 4月 10日公布。
+
+教育及青年發展局非高等教育廳代廳長余漢生預計，新學年約 3,400人適齡入讀幼兒教育一年級，有 63所學校招生，家長可為子女報讀最多 6所本澳學校，以及 1所橫琴澳人子弟學校，可透過“一戶通”或教青局網頁辦理。另外，本學年 (2026/2027學年) 9成幼兒獲錄取為正取生。
+
+教青局小學及幼兒教育處處長賈詩燕提到，新學年適齡入學幼兒與本學年 (2026/2027學年)相若，少子化影響下，部分學校出現合併、轉型，令新學年參與招生學校減少 2所。當局將持續與各校保持緊密溝通，因應每間學校實際收生狀況適當調整班級規模，以及因校制訂多元措施，密切跟進各校運作情況。 (李惠珊 雷翠雲)
+
+
+---
 ### 梁文昌視察除夕活動安保與口岸部署
 
 *2026-12-30 10:00｜澳廣視 TDM（澳門廣播電視）*
@@ -46,7 +62,7 @@
 
 *2026-12-30 09:59｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/07497f7fa087ef8c317c9776fc27c7ac.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F07497f7fa087ef8c317c9776fc27c7ac.jpg&q=75"></div>
 
 (澳門電台消息) 本台時事節目《澳門講場》探討職技培訓和生涯規劃。出席的工聯職業培訓及就業輔導委員會主任梁孫旭表示，本澳勞動市場人力資源需求逐漸趨向專業化、技術化、科技化和跨領域，失業主要集中在經驗不足的青年，以及對科技、資訊科技、人工智能不適應的中高齡人士。他希望政府未來加強培訓，並持續在本澳大型企業、公共事業單位、大學等發掘更多崗位給予本地人。
 
@@ -60,11 +76,11 @@
 
 *2026-12-30 10:35｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/619861821bc91393796eb82983913186.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F619861821bc91393796eb82983913186.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/85f5494fe26d065c2f5275b31dd05409.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F85f5494fe26d065c2f5275b31dd05409.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/062b240a09876ab578df638ae8a4befa.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F062b240a09876ab578df638ae8a4befa.jpg&q=75"></div>
 
 (澳門電台消息) 運輸工務司司長譚偉文在《新安全》雜誌澳門專刊發表題為“以基礎建設韌性守護祖國掌上明珠”的署名文章，指出澳門運輸工務範疇堅定不移貫徹總體國家安全觀，以人民安全為宗旨、以經濟安全為基礎，把總體國家安全觀落實到城市建設的全過程，從保障民生安全及促進經濟發展 2個維度推進基礎設施韌性建設，實現高質量發展和高水平安全雙向賦能、協同並進。
 
@@ -86,19 +102,41 @@
 
 
 ---
-### 幼兒首次入學下週三起登記
+### 呂綺穎質詢樓宇自主維修支援配套
 
-*2026-12-30 11:15｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-30 11:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1a237b3c7ac2b971f34ec5c48c2e3976.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F272302981235f405b504797e2720bd75.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dd50fa1edc8dda89027718d771d9392a.jpg?w=800&ssl=1&quality=75"></div>
+(澳門電台消息) 議員呂綺穎提出書面質詢，關注舊區樓宇自主維修與都市更新的支援配套，促請當局配合首階段 292幢舊區建築物的普查進度，打通大廈組織及維修支援瓶頸。
 
-(澳門電台消息) 2027/2028學年幼兒首次入學中央登記於明年 (2027年) 1月 6日至 15日接受登記，各校入學面談安排於明年 3月 1日至 30日，明年 4月 7日起正取生名單公布，各校候補生名單則於 4月 10日公布。
+呂綺穎指出，不少老舊低層樓宇業主面對“業主組織協調難、工程技術評估難、維修招標監督難”等問題，加上舊區多為獨居長者或弱勢家庭，即使有《樓宇維修基金》資助或無息貸款，扣除後仍難以負擔自付金額，導致修繕工程停滯。她質詢當局會否對普查中發現有公共安全問題的“三無大廈”主動進駐輔導成立管委會，為有意自主重建或活化的高齡唐樓業主提供前期規劃及技術諮詢，並研設更靈活的專項資助或延長無息貸款還款寬限期。 (李芬艷 雷翠雲)
 
-教育及青年發展局非高等教育廳代廳長余漢生預計，新學年約 3,400人適齡入讀幼兒教育一年級，有 63所學校招生，家長可為子女報讀最多 6所本澳學校，以及 1所橫琴澳人子弟學校，可透過“一戶通”或教青局網頁辦理。另外，上學年 9成幼兒獲錄取為正取生。
 
-教青局小學及幼兒教育處處長賈詩燕提到，新學年適齡入學幼兒與本學年 (2026/2027學年)相若，少子化影響下，部分學校出現合併、轉型，令新學年參與招生學校減少 2所。當局將持續與各校保持緊密溝通，因應每間學校實際收生狀況適當調整班級規模，以及因校制訂多元措施，密切跟進各校運作情況。 (李惠珊 雷翠雲)
+---
+### 解放軍及海警黃岩島巡邏
+
+*2026-12-30 11:30｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdd46598d570d4dd2a31e25540cb6a23c.jpg&q=75"></div>
+
+(澳門電台消息) 解放軍南部戰區海空兵力在黃岩島及周邊區域戰備警巡，中國海警同日開展執法巡查。
+
+南部戰區表示，黃岩島是中國固有領土，戰區部隊本月(12月)以來組織海空兵力加強巡邏警戒，進一步強化有關海空域管控力度，有力有效應對各類侵權挑釁行徑，堅決捍衛國家主權安全。中國海警稱，本月持續加強執法巡查，依法依規處置非法侵權船隻，堅決維護國家領土主權和海洋權益。 (何嘉敏 鄭婉英)
+
+
+---
+### 特朗普稱美古正談判 進展順利
+
+*2026-12-30 10:52｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe93e1daa42b3caea8bca621b804c62f8.jpg&q=75"></div>
+
+(澳門電台消息) 美國總統特朗普表示，國務卿魯比奧正與古巴代表談判，進展非常順利，美方保留所有選項，並將採取一切必要措施。
+
+古巴常駐聯合國代表古斯曼表示，在襲擊發生前後，都沒有與美國政府開展任何談判，並強調古巴沒有研發用於攻擊美國的武器，希望以和平及理智的方式與美國解決分歧。
+
+另一方面，美國聯邦航空管理局解除對古巴首都哈瓦那空域的禁飛令，但對古巴東部部分空域的飛行限制將延長，涵蓋聖地亞哥市和關塔那摩灣等地上空。(曾雪菲 鄭婉英)
 
 
 ---
@@ -210,7 +248,7 @@
 
 *2026-12-30 08:44｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d3a7b8f9e5cd2182b596e71981a44f15.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd3a7b8f9e5cd2182b596e71981a44f15.jpg&q=75"></div>
 
 (澳門電台消息) 除夕倒數活動期間，路氹金光大道一帶禁飛無人機。
 
@@ -304,15 +342,15 @@
 
 *2026-12-30 06:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3f69e47a1349ba831d584c0a51974d31.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3f69e47a1349ba831d584c0a51974d31.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b275d8a6f7175757bfe59b60927b18ce.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb275d8a6f7175757bfe59b60927b18ce.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c23f749b41b619768fefd536ca046f5f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc23f749b41b619768fefd536ca046f5f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b2e0b3751c8e390950076c99ce788f29.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb2e0b3751c8e390950076c99ce788f29.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1e9f9fb401b3121d577a81e8e956640a.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1e9f9fb401b3121d577a81e8e956640a.jpg&q=75"></div>
 
 (澳門電台消息) 警察總局局長梁文昌率領治安警察局局長伍素萍等，視察西灣湖廣場、官也街、金光大道等除夕倒數活動場地，以及橫琴口岸澳門口岸區，了解安保、交通、人潮疏導和通關分流安排。
 
@@ -693,57 +731,3 @@
 其中人工智能法（草案）首次提請審議，草案共6章、81條，從人工智能發展、治理和國際合作等方面作出規定，同時為人工智能在各行業應用發展預留制度空間。
 
 會議今日聽取全國人大常委會代表工作委員會關於十四屆全國人大四次會議代表建議和意見辦理情況的報告，報告顯示，今年3月全國人大四次會議期間，人大代表對各方面工作提出逾8400件建議，已全部完成辦理並答覆代表。
-
-
----
-### 王毅指今年中美關係取得歷史性進展
-
-*2026-12-29 19:01｜澳廣視 TDM（澳門廣播電視）*
-
-中共中央政治局委員、外長王毅盤點今年外交工作，提到今年是中美關係史上具有歷史性和標誌性的一年，明年將全力保障元首外交，亦將積極勸和促談，為緩解地區緊張局勢發揮建設性作用。
-
-外長王毅在北京釣魚台國賓館出席國際形勢與中國外交研討會。王毅發言時指，今年中國外交工作卓有成效，其中有七大亮點，包括中美元首四度會晤，並在半年內實現國事互訪，雙方確立建設性戰略穩定關係的新定位，為兩國探索正確相處之道明確了方向。王毅強調，發展中美關係只要摒棄成見、拿出誠意、排除干擾，就可以在務實合作中實現互利共贏，在求同存異中妥善處理分歧。
-
-王毅又提到台灣問題，重申中方堅決反制“台獨”勢力挑釁，堅決反對日本涉台錯誤言行，與國際社會共同警惕軍國主義死灰復燃。
-
-王毅：“台灣問題是中國核心利益中的核心，是不可觸碰的紅線和底線。我們將推動兩岸關係和平發展，推進祖國統一大業，堅決挫敗一切分裂國家的行徑。”
-
-王毅又強調，南海和平穩定符合各方共同利益，中方反對任何侵權挑釁圖謀，將努力完成“南海行為準則”磋商。
-
-展望明年外交工作，王毅表示，中方將積極勸和促談，為緩解烏克蘭危機以及伊朗和古巴緊張局勢發揮建設性作用。同時捍衛自由貿易，反對保護主義和脫鈎斷鏈，推動世界經濟均衡發展。無論國際形勢如何變化，中方將繼續發揮負責任大國作用，同世界各國共享發展機遇，推動構建人類命運共同體。
-
-
----
-### 有商會冀元旦及新年間續推刺激經濟措施
-
-*2026-12-29 19:01｜澳廣視 TDM（澳門廣播電視）*
-
-不少旅客都會選擇在聖誕期間來澳旅遊。有商會表示，今年回歸日至聖誕前夕，市況整體較去年好，國際旅客亦有所增加。
-
-每年聖誕節期間，都有不少旅客來澳旅遊消費，感受與別不同的節日氣氛。有商戶表示，今年生意額與往年持平，期望元旦及新年期間會有所提升。
-
-商戶：“優惠會的，全力做優惠。新曆新年元旦，希望澳門人多點留澳消費。”
-
-商戶：“希望元旦過後，趁這段時間做多點生意。按照往常趁這階段，生意會好一些，我們當然希望這樣做。”
-
-有商會表示，近年旅客消費較為謹慎，旅遊區消費情況不太理想。不過，今年由回歸日至聖誕前夕，市況雖未算非常暢旺，但整體較去年好，展望元旦假期市況樂觀。
-
-中小型企業聯合總商會監事長馮健富：“其實我看到遊客，有很多不同的變化。今年我們發現，有些國際的客人多了，而香港的客人也多了。”
-
-馮健富又建議政府，明年繼續推出針對本地市民和旅客的優惠活動。
-
-
----
-### 旅局：冀藉內地航空樞紐拓國際市場
-
-*2026-12-29 19:01｜澳廣視 TDM（澳門廣播電視）*
-
-旅遊局局長文綺華表示，截至11月的總旅客數量按年增長約8%，預期12月會保持相若水平，又稱明年會更注重提升服務質量及拓展國際客源。
-
-旅遊局局長文綺華表示，截至今年第三季，無論是旅客總人數抑或消費水平，均較去年上升。截至11月，總旅客數量按年增8%，料12月會保持相若水平，形容整體趨勢向上。
-
-她又指在環球局勢及經濟因素影響下，國際旅客有輕微增長，但仍未恢復至疫情前水平，期望未來能利用內地航空樞紐，配合內地多國免簽及240小時過境免簽政策等，吸引更多外國旅客。
-
-旅遊局局長文綺華：“譬如像月初的南方航空也開了澳門至廣州的線路，其實這條線路著重不是去廣州的短線，而是透過廣州能夠去更廣闊的一個地方。”
-
-至於明年，她表示會繼續線上線下並行，深化與國家文旅部合作，包括將參與國家文旅部駐巴黎文化中心的當地春節活動，藉此在長線市場推廣“一程多站”旅遊。

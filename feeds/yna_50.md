@@ -802,8 +802,6 @@ KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 
 KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
-
 
 ---
 ### 股市收盘：KOSDAQ▲0.47
