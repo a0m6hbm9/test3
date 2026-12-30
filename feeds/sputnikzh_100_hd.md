@@ -1418,7 +1418,7 @@ LiveInternet counter /LiveInternet
 
 中国外交部发言人12月28日就美国对发动打击答记者问时表示，美国再次对一个主权国家动武，严重违反国际法，侵犯古巴主权，违反《联合国宪章》宗旨和原则，威胁拉美和加勒比地区乃至世界和平与安全，中方予以强烈谴责。中方敦促美方立即停止对古巴的军事行动、封锁制裁等任何形式的胁迫施压。中方将同国际社会一道，坚定支持古巴维护国家主权和安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1c%2F1074850204_0%3A419%3A3023%3A1628_1920x0_80_0_0_33d527c7a220d455267e860cfc256f3f.jpg&q=75"></div><p align="center"><em>США нанесли точечный удар по Кубе - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1c/1074850204_0:419:3023:1628_1920x0_80_0_0_33d527c7a220d455267e860cfc256f3f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>США нанесли точечный удар по Кубе - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 標籤：王毅、中国、古巴、美国、国际
 
@@ -1650,7 +1650,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Dmitry Korobeynikov
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069616143_0:51:1024:627_1920x0_80_0_0_59028e01c8e6479d6e5660e52c442b0c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>克里姆林宫 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069616143_0%3A51%3A1024%3A627_1920x0_80_0_0_59028e01c8e6479d6e5660e52c442b0c.jpg&q=75"></div><p align="center"><em>克里姆林宫 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月30日电 据克里姆林宫新闻局消息，俄罗斯总统普京向中国国家主席习近平和印度总理莫迪致以新年祝贺。
 

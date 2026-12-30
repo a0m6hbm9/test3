@@ -4984,7 +4984,7 @@ Radio Canada International.
 
 *2026-12-23 21:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-trump.png&q=75"></div><p align="center"><em>美國總統特朗普和英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jensen-huang-trump.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美國總統特朗普和英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛。</em></p>
 
 美國國會日前一致通過芯片出口管制法案，令總統特朗普被夾在中國與兩院議員之間。 照片：(Evan Vucci/Reuters)
 
@@ -5002,7 +5002,7 @@ Radio Canada International.
 
 此前有報道稱，特朗普及其內閣官員除了為黃仁勛辯護外，更表示愿意向中國出口更多芯片。上周在佛羅里達州舉行的二十國集團（G20）峰會上，特朗普亦被指向中國再次傳達了這一信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-dirigeants-miami-photo-groupe.JPG&q=75"></div><p align="center"><em>二十國集團（G20）峰會。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/g20-dirigeants-miami-photo-groupe.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>二十國集團（G20）峰會。</em></p>
 
 此前有報道稱，美國總統特朗普在上周的二十國集團（G20）峰會上，曾向中國表示愿意出口更多芯片。 照片：Reuters / Jonathan Ernst
 
@@ -5020,7 +5020,7 @@ Radio Canada International.
 
 據中國官方通訊社新華社報道，中國商務部發言人表示，如果美國一意孤行推行出口機制，中方 將堅決采取反制措施，維護自身主權、安全和發展利益 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnvidia-chine-puces-electroniques-contre-mesures.JPG&q=75"></div><p align="center"><em>芯片和中國國旗。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/nvidia-chine-puces-electroniques-contre-mesures.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>芯片和中國國旗。</em></p>
 
 對于美國或收緊芯片出口，中國沒有具體說明將采取甚么報復措施，但外界普遍猜測的一個選項是收緊稀土元素出口。 照片：Reuters / Dado Ruvic
 
@@ -5996,7 +5996,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 照片：Radio-Canada / Gabriel Yiu提供
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/051125-china-times.JPG?w=800&ssl=1&quality=70"></div><p align="center"><em>051125</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/051125-china-times.JPG?w=800&ssl=1&quality=65"></div><p align="center"><em>051125</em></p>
 
 2005年11月25日，《環球華報》頭版，介紹華聯會與平權會在政府解決人頭稅原則性協議的態度迥異。
 

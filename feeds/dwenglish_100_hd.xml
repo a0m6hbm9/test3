@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-30T17:22:00+00:00</updated>
+  <updated>2026-12-30T19:50:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/snap-faces-multimillion-dollar-payout-over-youth-addiction-claims/a-80323137?maca=en-rss-en-all-1573-rdf</id>
+    <title>Snap faces multimillion-dollar payout over youth addiction claims</title>
+    <updated>2026-12-30T19:50:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Snapchat's parent company, Snap Inc., will pay up to $500 million to settle a teen social media addiction lawsuit. The agreement includes daily screen time limits and stronger parental controls.
+</p>]]></content>
+    <link href="https://www.dw.com/en/snap-faces-multimillion-dollar-payout-over-youth-addiction-claims/a-80323137?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Snapchat's parent company, Snap Inc., will pay up to $500 million to settle a teen social media addiction lawsuit. The agreement includes daily screen time limits and stronger parental controls.</summary>
+    <category term="News"/>
+    <published>2026-12-30T19:50:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/9-anticipated-cultural-highlights-of-2027/a-80047910?maca=en-rss-en-all-1573-rdf</id>
     <title>9 anticipated cultural highlights of 2027</title>
@@ -218,17 +229,6 @@
     <summary>Bird-watching has shed its old-fashioned image and is booming among young people, a trend fueled by social media. The sightings they log are giving scientists valuable data to help protect birds.</summary>
     <category term="Climate"/>
     <published>2026-12-30T07:38:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/leverkusen-collapse-kills-eight-as-police-investigate-blast/a-79708217?maca=en-rss-en-all-1573-rdf</id>
-    <title>Leverkusen collapse kills eight as police investigate blast</title>
-    <updated>2026-12-30T07:18:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The death toll following the collapse of a house in Leverkusen has risen to eight. Police said a resident may have deliberately caused an explosion at the site.
-</p>]]></content>
-    <link href="https://www.dw.com/en/leverkusen-collapse-kills-eight-as-police-investigate-blast/a-79708217?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The death toll following the collapse of a house in Leverkusen has risen to eight. Police said a resident may have deliberately caused an explosion at the site.</summary>
-    <category term="News"/>
-    <published>2026-12-30T07:18:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-all-1573-rdf</id>

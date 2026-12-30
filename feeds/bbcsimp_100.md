@@ -100,6 +100,8 @@
 
 這名男童於2015年5月出生，公開身份僅以阿勒坦納爾（A. Altannar）為人所知。他出生於美國，來自蒙古一個顯赫家族，是一對雙胞胎男孩的其中一人。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd444%2Flive%2Ffa3ee9e0-0418-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa3b7%2Flive%2F1f153980-0348-11f2-88f8-159a9d36a6f5.png.webp&q=75"></div><p align="center"><em>陳霖今年較早前參加環繞阿爾卑斯山勃朗峰（Mont Blanc）舉行的一場賽事</em></p>
 
 達賴喇嘛2016年訪問蒙古期間，首次認定他為第十世博格多格根活佛，但這項決定直到2023年才公開。
@@ -169,6 +171,8 @@ BBC中文訪問研究中美關係及拉丁美洲事務專家，梳理中古兩�
 他認為，中國將古巴視為「戰略支點」（strategic support point），可用於商業及軍事雙重用途，其核心戰略利益在於，古巴的訊號情報（SIGINT）設施極度靠近美國、美軍及太空資產，對中國而言是一座「情報金礦」，相關設施可能有助中國截取美國軍事設施的通訊訊號。
 
 古巴距離美國佛羅里達州海岸僅約145公里，美國南方司令部（SOUTHCOM）、中央司令部（CENTCOM）及特種作戰司令部（SOCOM）總部均設於佛州。美國國務院在今年7月曾 發表報告 稱，中國「積極運作」古巴島上其中三個情報設施，又 引述報導 指中國及俄羅斯駐當地的情報人員倍增。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd444%2Flive%2Ffa3ee9e0-0418-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
 
 美國華府智庫「戰略與國際研究中心」（CSIS）美洲項目研究員亨利·齊默（Henry Ziemer）則指出，中國是古巴重要的貿易夥伴及外國投資來源，尤其在港口、電訊及能源領域。
 
@@ -276,6 +280,8 @@ BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的�
 
 憲法原則不應該因為白宮橢圓形辦公室裡坐的是誰而改變。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd444%2Flive%2Ffa3ee9e0-0418-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
+
 如果這位共和黨的總統只要認為某個外國政府構成威脅，就可以繞過國會，那麼當民主黨總統提出同樣理由時，還會剩下什麼有實質意義的限制？
 
 我永遠不會為共產主義者的終結感到哀傷。但我們應該能比現在更好地遵守自己的規則與法律。
@@ -367,6 +373,8 @@ BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的�
 轟擊後的新聞發布會上，美國國務卿馬可·盧比奧（Marco Rubio，魯比奧／魯比歐）表示：「距離我們海岸90英里（145公里）處存在一個反美極權政權，本身就對美國構成國家安全風險。」
 
 上述這些評論——以及盧比奧一再呼籲「自由的古巴」——讓部分分析人士認為，政府的最終目標可能是政權更迭。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd444%2Flive%2Ffa3ee9e0-0418-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
 
 特朗普過去也曾明確表示，他將拉丁美洲視為美國的勢力範圍，但美國總統在委內瑞拉取得的成果，可能難以在古巴複製。
 
@@ -480,6 +488,8 @@ BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的�
 
 中共十八大以來，全國紀檢監察機關累計立案810.5萬件，處分792.2萬人，包括963名中管幹部。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd444%2Flive%2Ffa3ee9e0-0418-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
+
 隨着2027年下半年中共二十一大臨近，反腐被放在下一輪最高層人事布局的背景下理解。習近平屆時預計將尋求第四個五年任期，如何在維持個人權力主導地位的同時安排下一代官員，將成為觀察中國政治走向的重要切入點。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc745%2Flive%2Ff9bf6f00-fe99-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>中國海關附近集裝箱碼頭</em></p>
@@ -584,6 +594,8 @@ BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的�
 
 台灣東部海域是連接西太平洋的重要戰略空間。軍事專家分析，北京試圖透過海上活動強化海洋權益主張，並測試台灣及周邊國家的反應。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd444%2Flive%2Ffa3ee9e0-0418-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
+
 值得留意的是，11月前後，美方智庫與台灣國安單位曾指，中國解放軍在西太平洋及台灣周邊進行未對外預告的大規模海上兵力集結與演練。這場被外界稱為「無聲軍演」的軍事活動，中方並未否認，但反對「渲染操作」。
 
 面對中國持續施壓，台灣亦強化防衛準備。今年台灣 「漢光演習」加強海上反封鎖操演 ，更 首次納入「行動網路受阻」測試 ，在14個縣市限制行動數據速度，測試戰爭或災難期間的通訊應變能力。
@@ -685,6 +697,8 @@ BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的�
 2月，《壹傳媒》創辦人黎智英「串謀勾結外國勢力」案，高等法院將其被囚20年。年底， 傳媒報導黎智英被送往醫院治療 。
 
 9月，舉辦六四悼念活動的支聯會被指「煽動顛覆」案，前主席李卓人、前副主席鄒幸彤及何俊仁分別判囚5年2個月至7年3個月。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd444%2Flive%2Ffa3ee9e0-0418-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
 
 11月，民主派活動人士黃之鋒因「串謀勾結外國勢力」罪被判囚10年。
 
@@ -884,6 +898,8 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 、繼委內瑞拉和伊朗之後，這已是他今年發動的第三次重大軍事攻擊。他似乎深信，再次攻擊另一個國家，將進一步鞏固他作為一名強勢、能夠影響世界局勢的美國總統的政治遺產，讓全球事務留下他的印記。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd444%2Flive%2Ffa3ee9e0-0418-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
+
 特朗普週一發表講話時，沒有顯示自己擔心攻擊古巴會損害其在美國國內的政治地位。此前，選民對伊朗戰爭感到不滿已歷史性重挫共和黨在中期選舉的成績。
 
 儘管如此，這次空襲或許是特朗普在所有可行軍事方案中，選擇最有限度的一種。
@@ -970,6 +986,8 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 近日，有照片流傳，顯示一隻狗與教宗同乘教宗座車，令這頭幼犬的到來受到關注。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd444%2Flive%2Ffa3ee9e0-0418-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d94%2Flive%2Fe1bc6070-0376-11f2-bee4-d9097f1e3b0d.jpg.webp&q=75"></div><p align="center"><em>一張在黑暗中拍攝的狗隻照片，狗隻被紅圈圈起</em></p>
 
 圖像加註文字， 意大利電視台拍攝到這隻幼犬乘坐教宗車隊的車輛外出。
@@ -1025,6 +1043,8 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 上海文廣演藝集團母公司為上海文廣影視集團（SMG），與上海廣播電視台、東方衛視屬同一集團，歸中共上海市委宣傳部管轄。 文廣演藝集團總裁馬晨騁 曾先後引進《貓》（Cats）、《芝加哥》（Chicago）、《劇院魅影》（The Phantom of the Opera；歌劇魅影／歌聲魅影）、《六皇后》（SIX）等百老匯與倫敦西區（West End）音樂劇到中國巡演。
 
 BBC中文查看中國文化及旅遊部網站，發現在其公布的「全國涉外營業性演出活動」清單中，《漢密爾頓》於11月底至12月初通過 成都 、 深圳 、 南京 的文旅部門審批，獲准於明年4月至7月間演出。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd444%2Flive%2Ffa3ee9e0-0418-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
 
 《紐約時報》（the New York Times）報導 ，上述城市批發的許可亦被撤銷。
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T18:49:24+00:00</updated>
+  <updated>2026-12-30T19:30:19+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -61,16 +61,6 @@
     <published>2026-12-30T13:29:04+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9vg2z41vn68o</id>
-    <title>Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'</title>
-    <updated>2026-12-30T16:55:03+00:00</updated>
-    <content type="html"><![CDATA[<p>David Parkes, together with his wife and son, are indefinitely banned from keeping animals.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9vg2z41vn68o"/>
-    <summary>David Parkes, together with his wife and son, are indefinitely banned from keeping animals.</summary>
-    <published>2026-12-30T16:55:03+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c68jj04n48meo</id>
     <title>Boss of Gucci owner apologises after saying they 'milk' big spenders like cows</title>
     <updated>2026-12-30T16:27:31+00:00</updated>
@@ -81,14 +71,34 @@
     <published>2026-12-30T16:27:31+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo</id>
-    <title>Snapchat owner agrees to pay up to $500m in US child safety settlement</title>
-    <updated>2026-12-30T18:02:06+00:00</updated>
-    <content type="html"><![CDATA[<p>The firm said it would introduce features such as daily screen-time limits to teens in some US states.
+    <id>https://www.bbc.co.uk/news/articles/cmwy07x8xn96o</id>
+    <title>Bonding at Bite Club: The shark attack survivor group you hope to never join</title>
+    <updated>2026-12-30T19:17:46+00:00</updated>
+    <content type="html"><![CDATA[<p>Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo"/>
-    <summary>The firm said it would introduce features such as daily screen-time limits to teens in some US states.</summary>
-    <published>2026-12-30T18:02:06+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmwy07x8xn96o"/>
+    <summary>Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.</summary>
+    <published>2026-12-30T19:17:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c9vg2z41vn68o</id>
+    <title>Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'</title>
+    <updated>2026-12-30T16:55:03+00:00</updated>
+    <content type="html"><![CDATA[<p>David Parkes, together with his wife and son, are indefinitely banned from keeping animals.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9vg2z41vn68o"/>
+    <summary>David Parkes, together with his wife and son, are indefinitely banned from keeping animals.</summary>
+    <published>2026-12-30T16:55:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego</id>
+    <title>Brazilian goalkeeper Diogenes and his baby son die in speedboat accident</title>
+    <updated>2026-12-30T08:23:09+00:00</updated>
+    <content type="html"><![CDATA[<p>Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego"/>
+    <summary>Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.</summary>
+    <published>2026-12-30T08:23:09+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6877pgrel7jo</id>
@@ -101,34 +111,14 @@
     <published>2026-12-30T15:32:19+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego</id>
-    <title>Santos goalkeeper and baby son die in speedboat accident</title>
-    <updated>2026-12-30T08:23:09+00:00</updated>
-    <content type="html"><![CDATA[<p>Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.
+    <id>https://www.bbc.co.uk/news/articles/cwm22j2y36jyo</id>
+    <title>'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help</title>
+    <updated>2026-12-30T13:11:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego"/>
-    <summary>Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.</summary>
-    <published>2026-12-30T08:23:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm79982l7r3yo</id>
-    <title>Stolen Christmas presents tracked down by police and returned within two hours</title>
-    <updated>2026-12-30T10:54:22+00:00</updated>
-    <content type="html"><![CDATA[<p>The Bishop Auckland family's haul was returned on Christmas Day, according to Durham Police.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm79982l7r3yo"/>
-    <summary>The Bishop Auckland family's haul was returned on Christmas Day, according to Durham Police.</summary>
-    <published>2026-12-30T10:54:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cme33450xl04o</id>
-    <title>Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee</title>
-    <updated>2026-12-30T17:50:01+00:00</updated>
-    <content type="html"><![CDATA[<p>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cme33450xl04o"/>
-    <summary>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.</summary>
-    <published>2026-12-30T17:50:01+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cwm22j2y36jyo"/>
+    <summary>Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.</summary>
+    <published>2026-12-30T13:11:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
@@ -139,16 +129,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
     <summary>From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.</summary>
     <published>2026-12-30T02:22:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmge3p7j7x7go</id>
-    <title>How a horrific accident gave a Hollywood stuntwoman a new purpose</title>
-    <updated>2026-12-30T05:15:56+00:00</updated>
-    <content type="html"><![CDATA[<p>Olivia Jackson says she has come to terms with her life-changing injuries.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmge3p7j7x7go"/>
-    <summary>Olivia Jackson says she has come to terms with her life-changing injuries.</summary>
-    <published>2026-12-30T05:15:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cr7443w7kyp7o</id>
@@ -169,6 +149,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cw300l7240gdo"/>
     <summary>2026 saw apocalyptic predictions about the end of the world. What are the real threats?</summary>
     <published>2026-12-30T01:03:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmge3p7j7x7go</id>
+    <title>How a horrific accident gave a Hollywood stuntwoman a new purpose</title>
+    <updated>2026-12-30T05:15:56+00:00</updated>
+    <content type="html"><![CDATA[<p>Olivia Jackson says she has come to terms with her life-changing injuries.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmge3p7j7x7go"/>
+    <summary>Olivia Jackson says she has come to terms with her life-changing injuries.</summary>
+    <published>2026-12-30T05:15:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c60rrzk1dlkno</id>
@@ -201,14 +191,14 @@
     <published>2026-12-30T02:56:15+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwm22j2y36jyo</id>
-    <title>'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help</title>
-    <updated>2026-12-30T13:11:10+00:00</updated>
-    <content type="html"><![CDATA[<p>Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.
+    <id>https://www.bbc.co.uk/news/articles/cme33450xl04o</id>
+    <title>Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee</title>
+    <updated>2026-12-30T17:50:01+00:00</updated>
+    <content type="html"><![CDATA[<p>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwm22j2y36jyo"/>
-    <summary>Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.</summary>
-    <published>2026-12-30T13:11:10+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cme33450xl04o"/>
+    <summary>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.</summary>
+    <published>2026-12-30T17:50:01+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o</id>
@@ -219,6 +209,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o"/>
     <summary>Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.</summary>
     <published>2026-12-30T15:34:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo</id>
+    <title>Snapchat owner agrees to pay up to $500m in US child safety settlement</title>
+    <updated>2026-12-30T18:02:06+00:00</updated>
+    <content type="html"><![CDATA[<p>The firm said it would introduce features such as daily screen-time limits to teens in some US states.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo"/>
+    <summary>The firm said it would introduce features such as daily screen-time limits to teens in some US states.</summary>
+    <published>2026-12-30T18:02:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvzee13j5lwzo</id>
@@ -249,16 +249,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o"/>
     <summary>The latest attacks have drawn condemnation from countries around the world.</summary>
     <published>2026-12-30T15:35:16+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c68xx8l2z7lvo</id>
-    <title>Sainsbury's cashier admits stealing more than £18k</title>
-    <updated>2026-12-30T15:31:38+00:00</updated>
-    <content type="html"><![CDATA[<p>A Sainsbury's cashier is bailed ahead of sentencing after admitting stealing more than £18,000.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c68xx8l2z7lvo"/>
-    <summary>A Sainsbury's cashier is bailed ahead of sentencing after admitting stealing more than £18,000.</summary>
-    <published>2026-12-30T15:31:38+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckn99v0r0z3go</id>
@@ -332,13 +322,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo</id>
-    <title>Loughnane beats McCoy's calendar year winners record</title>
-    <updated>2026-12-30T17:43:41+00:00</updated>
-    <content type="html"><![CDATA[<p>Tipperary-born jockey Billy Loughnane has beaten AP McCoy's 24-year record for single-code winners in a calendar year in Great Britain.
+    <title>Loughnane breaks McCoy's record for most winners in a year</title>
+    <updated>2026-12-30T19:30:19+00:00</updated>
+    <content type="html"><![CDATA[<p>Jockey Billy Loughnane sets a new record for the number of winners in a calendar year in Great Britian by reaching 307 to beat AP McCoy's record of 306.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo"/>
-    <summary>Tipperary-born jockey Billy Loughnane has beaten AP McCoy's 24-year record for single-code winners in a calendar year in Great Britain.</summary>
-    <published>2026-12-30T17:43:41+00:00</published>
+    <summary>Jockey Billy Loughnane sets a new record for the number of winners in a calendar year in Great Britian by reaching 307 to beat AP McCoy's record of 306.</summary>
+    <published>2026-12-30T19:30:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o</id>

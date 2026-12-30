@@ -38,14 +38,6 @@ Cold weather returns to the UK with a risk of ice and snow over the next few day
 
 
 ---
-### Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'
-
-*2026-12-30 16:55*
-
-David Parkes, together with his wife and son, are indefinitely banned from keeping animals.
-
-
----
 ### Boss of Gucci owner apologises after saying they 'milk' big spenders like cows
 
 *2026-12-30 16:27*
@@ -54,11 +46,27 @@ Kering told media outlets the comments "do not reflect the substance or spirit o
 
 
 ---
-### Snapchat owner agrees to pay up to $500m in US child safety settlement
+### Bonding at Bite Club: The shark attack survivor group you hope to never join
 
-*2026-12-30 18:02*
+*2026-12-30 19:17*
 
-The firm said it would introduce features such as daily screen-time limits to teens in some US states.
+Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.
+
+
+---
+### Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'
+
+*2026-12-30 16:55*
+
+David Parkes, together with his wife and son, are indefinitely banned from keeping animals.
+
+
+---
+### Brazilian goalkeeper Diogenes and his baby son die in speedboat accident
+
+*2026-12-30 08:23*
+
+Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.
 
 
 ---
@@ -70,27 +78,11 @@ Alexandr Wang apologised for his language and said his comments had been taken "
 
 
 ---
-### Santos goalkeeper and baby son die in speedboat accident
+### 'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help
 
-*2026-12-30 08:23*
+*2026-12-30 13:11*
 
-Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.
-
-
----
-### Stolen Christmas presents tracked down by police and returned within two hours
-
-*2026-12-30 10:54*
-
-The Bishop Auckland family's haul was returned on Christmas Day, according to Durham Police.
-
-
----
-### Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee
-
-*2026-12-30 17:50*
-
-Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
+Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.
 
 
 ---
@@ -99,14 +91,6 @@ Her search for the son she was forced to give up for adoption inspired the Oscar
 *2026-12-30 02:22*
 
 From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.
-
-
----
-### How a horrific accident gave a Hollywood stuntwoman a new purpose
-
-*2026-12-30 05:15*
-
-Olivia Jackson says she has come to terms with her life-changing injuries.
 
 
 ---
@@ -123,6 +107,14 @@ Oleh Tokar divides his days and nights between working backstage and hunting dow
 *2026-12-30 01:03*
 
 2026 saw apocalyptic predictions about the end of the world. What are the real threats?
+
+
+---
+### How a horrific accident gave a Hollywood stuntwoman a new purpose
+
+*2026-12-30 05:15*
+
+Olivia Jackson says she has come to terms with her life-changing injuries.
 
 
 ---
@@ -150,11 +142,11 @@ Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among o
 
 
 ---
-### 'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help
+### Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee
 
-*2026-12-30 13:11*
+*2026-12-30 17:50*
 
-Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.
+Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
 
 
 ---
@@ -163,6 +155,14 @@ Three commandos were on an afternoon hike in Eryri National Park, also known as 
 *2026-12-30 15:34*
 
 Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.
+
+
+---
+### Snapchat owner agrees to pay up to $500m in US child safety settlement
+
+*2026-12-30 18:02*
+
+The firm said it would introduce features such as daily screen-time limits to teens in some US states.
 
 
 ---
@@ -187,14 +187,6 @@ Kiran Kaur will have a hearing to challenge a judge's decision which prevented h
 *2026-12-30 15:35*
 
 The latest attacks have drawn condemnation from countries around the world.
-
-
----
-### Sainsbury's cashier admits stealing more than £18k
-
-*2026-12-30 15:31*
-
-A Sainsbury's cashier is bailed ahead of sentencing after admitting stealing more than £18,000.
 
 
 ---
@@ -254,11 +246,11 @@ Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at
 
 
 ---
-### Loughnane beats McCoy's calendar year winners record
+### Loughnane breaks McCoy's record for most winners in a year
 
-*2026-12-30 17:43*
+*2026-12-30 19:30*
 
-Tipperary-born jockey Billy Loughnane has beaten AP McCoy's 24-year record for single-code winners in a calendar year in Great Britain.
+Jockey Billy Loughnane sets a new record for the number of winners in a calendar year in Great Britian by reaching 307 to beat AP McCoy's record of 306.
 
 
 ---

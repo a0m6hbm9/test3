@@ -1,3 +1,13 @@
+### Snap faces multimillion-dollar payout over youth addiction claims
+
+*2026-12-30 19:50*
+
+Snapchat's parent company, Snap Inc., will pay up to $500 million to settle a teen social media addiction lawsuit. The agreement includes daily screen time limits and stronger parental controls.
+
+標籤：News
+
+
+---
 ### 9 anticipated cultural highlights of 2027
 
 *2026-12-30 17:22*
@@ -185,16 +195,6 @@ Exiled Bangladeshi Prime Minister Sheikh Hasina's attempt to return to Dhaka has
 Bird-watching has shed its old-fashioned image and is booming among young people, a trend fueled by social media. The sightings they log are giving scientists valuable data to help protect birds.
 
 標籤：Climate
-
-
----
-### Leverkusen collapse kills eight as police investigate blast
-
-*2026-12-30 07:18*
-
-The death toll following the collapse of a house in Leverkusen has risen to eight. Police said a resident may have deliberately caused an explosion at the site.
-
-標籤：News
 
 
 ---

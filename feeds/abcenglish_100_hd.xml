@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-30T19:12:51+00:00</updated>
+  <updated>2026-12-30T20:02:51+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,95 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/bbl-sydney-thunder-perth-scorcher-tanveer-sangha-catch/107546716</id>
+    <title>Thunder pull off breathtaking catch in massive BBL win over Scorchers</title>
+    <updated>2026-12-30T20:02:51+00:00</updated>
+    <content type="html"><![CDATA[<p>Tanveer Sangha's remarkable catch is among the highlights of the Sydney Thunder's 83-run victory over the Scorchers in Perth last night.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/bbl-sydney-thunder-perth-scorcher-tanveer-sangha-catch/107546716"/>
+    <summary>Tanveer Sangha's remarkable catch is among the highlights of the Sydney Thunder's 83-run victory over the Scorchers in Perth last night.</summary>
+    <category term="Twenty20"/>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-30T20:02:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/triathlete-diagnosis-inspires-phd/107460284</id>
+    <title>Athlete's diagnosis prompts study on 'heartbreaking' under-fuelling condition</title>
+    <updated>2026-12-30T19:40:55+00:00</updated>
+    <author>
+      <name>Tahlia Roy</name>
+    </author>
+    <content type="html"><![CDATA[<p>Experts say the chronic under-fuelling condition impacts sporty teenagers and recreational athletes, not just elite competitors.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/triathlete-diagnosis-inspires-phd/107460284"/>
+    <summary>Experts say the chronic under-fuelling condition impacts sporty teenagers and recreational athletes, not just elite competitors.</summary>
+    <category term="Women's Health"/>
+    <category term="Triathlon"/>
+    <published>2026-12-30T19:40:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/december-31-news-quiz/107501198</id>
+    <title>It's our five-round mega news quiz on the big moments of 2026</title>
+    <updated>2026-12-30T19:32:39+00:00</updated>
+    <author>
+      <name>Lincoln Archer</name>
+    </author>
+    <content type="html"><![CDATA[<p>Our quiz-apalooza will help you send off 2026 with a bang. May your score be as impressive as Taylor and Travis's guest list.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/december-31-news-quiz/107501198"/>
+    <summary>Our quiz-apalooza will help you send off 2026 with a bang. May your score be as impressive as Taylor and Travis's guest list.</summary>
+    <category term="Games"/>
+    <published>2026-12-30T19:32:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/five-works-to-see-jim-henson-goma/107416248</id>
+    <title>What to see at Make, Believe, Magic: The Worlds of The Jim Henson Company</title>
+    <updated>2026-12-30T19:31:27+00:00</updated>
+    <author>
+      <name>Christine Flatley</name>
+    </author>
+    <content type="html"><![CDATA[<p>From Sesame Street favourites to Fraggle Rock and The Dark Crystal, Jim Henson's puppets have delighted generations and are on display in a world-exclusive exhibition in Brisbane.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/five-works-to-see-jim-henson-goma/107416248"/>
+    <summary>From Sesame Street favourites to Fraggle Rock and The Dark Crystal, Jim Henson's puppets have delighted generations and are on display in a world-exclusive exhibition in Brisbane.</summary>
+    <category term="Art"/>
+    <category term="Visual Art"/>
+    <category term="Arts, Culture and Entertainment"/>
+    <category term="Libraries, Museums and Galleries"/>
+    <category term="Movies"/>
+    <category term="Television"/>
+    <published>2026-12-30T19:31:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/pat-cummins-confident-in-australia-after-boxing-day-test/107546310</id>
+    <title>Captain Cummins says MCG Test ended with best two days of the series</title>
+    <updated>2026-12-30T19:21:04+00:00</updated>
+    <content type="html"><![CDATA[<p>Australia may have been saved by the rain in Melbourne, but captain Pat Cummins believes his side has momentum going into next week's final Test in Sydney.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/pat-cummins-confident-in-australia-after-boxing-day-test/107546310"/>
+    <summary>Australia may have been saved by the rain in Melbourne, but captain Pat Cummins believes his side has momentum going into next week's final Test in Sydney.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-30T19:21:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/iran-war-energy-crisis-economy-rolling-shutdowns-universities/107532884</id>
+    <title>Iran's winter of rolling shutdowns leaves many with 'no hope'</title>
+    <updated>2026-12-30T19:17:46+00:00</updated>
+    <author>
+      <name>Caitlin Kelly</name>
+    </author>
+    <content type="html"><![CDATA[<p>A worsening energy crisis, exacerbated by the ongoing war, is paralysing Iran's economy and forcing the closure of public institutions.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/iran-war-energy-crisis-economy-rolling-shutdowns-universities/107532884"/>
+    <summary>A worsening energy crisis, exacerbated by the ongoing war, is paralysing Iran's economy and forcing the closure of public institutions.</summary>
+    <category term="World Politics"/>
+    <category term="Energy Industry"/>
+    <category term="War"/>
+    <published>2026-12-30T19:17:46+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/post-castro-cuba-explainer-communism-liberal-democracy/107540578</id>
     <title>Trump wants regime change, but a post-Castro Cuba isn't a simple ask</title>
@@ -46,7 +135,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/lindsey-clancy-jury-tv-pink-judge/107546666</id>
-    <title>Judge slaps down push to restrict Lindsay Clancy jurors from watching TV</title>
+    <title>Judge rejects push to stop Lindsay Clancy jurors from watching TV</title>
     <updated>2026-12-30T18:57:57+00:00</updated>
     <content type="html"><![CDATA[<p>A push to ban spectators in court from wearing pink clothing was also quashed as a judge hears the prosecution and defence's arguments ahead of the trial commencing.
 </p>]]></content>
@@ -290,91 +379,5 @@
     <category term="Adoption"/>
     <category term="Administrative Law"/>
     <published>2026-12-30T09:48:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/iran-linked-flights-grounded-in-phuket-us-says/107545732</id>
-    <title>US says it grounded flight of holidaying Iranian soldiers in Thailand</title>
-    <updated>2026-12-30T08:50:33+00:00</updated>
-    <author>
-      <name>Jeremy Cook</name>
-    </author>
-    <content type="html"><![CDATA[<p>The US says it has helped Thailand prevent members of Iran's Islamic Revolutionary Guard Corp return home from a holiday in Phuket by grounding their flight.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/iran-linked-flights-grounded-in-phuket-us-says/107545732"/>
-    <summary>The US says it has helped Thailand prevent members of Iran's Islamic Revolutionary Guard Corp return home from a holiday in Phuket by grounding their flight.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <category term="World Politics"/>
-    <published>2026-12-30T08:50:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/dramatic-rescue-esperance-tourists-beach-safety/107545224</id>
-    <title>Dramatic rescue after near-drowning at Esperance's 'most dangerous beach'</title>
-    <updated>2026-12-30T08:33:37+00:00</updated>
-    <author>
-      <name>Amy Towers and Jemillah Dawson</name>
-    </author>
-    <content type="html"><![CDATA[<p>When Addam Edwards went into the ocean to help a man in trouble, he was scared they would both get stuck in the "solid swell".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/dramatic-rescue-esperance-tourists-beach-safety/107545224"/>
-    <summary>When Addam Edwards went into the ocean to help a man in trouble, he was scared they would both get stuck in the "solid swell".</summary>
-    <category term="Travel and Tourism"/>
-    <published>2026-12-30T08:33:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/mazzy-star-founding-member-suki-ewers-dies-aged-66/107546166</id>
-    <title>Mazzy Star founding member Suki Ewers dies aged 66</title>
-    <updated>2026-12-30T08:10:18+00:00</updated>
-    <author>
-      <name>Tessa Flemming</name>
-    </author>
-    <content type="html"><![CDATA[<p>As the band's keyboardist, guitarist, and bassist, Suki Ewers played the acoustic riff in the group's hit single Fade Into You.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/mazzy-star-founding-member-suki-ewers-dies-aged-66/107546166"/>
-    <summary>As the band's keyboardist, guitarist, and bassist, Suki Ewers played the acoustic riff in the group's hit single Fade Into You.</summary>
-    <category term="Music"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <category term="Bands and Artists"/>
-    <category term="Popular Culture"/>
-    <published>2026-12-30T08:10:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/quick-hits-australia-new-zealand-boxing-day-test-day-five/107544650</id>
-    <title>Quick hits: Inglis inspiration, a Smudge ovation and too much precipitation</title>
-    <updated>2026-12-30T07:57:22+00:00</updated>
-    <author>
-      <name>Henry Hanson and Andrew McGarry</name>
-    </author>
-    <content type="html"><![CDATA[<p>Steve Smith is celebrated and Josh Inglis sets up a thrilling finale before rain ruins everything on day five at the MCG. Here are the quick hits from the Boxing Day Test.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/quick-hits-australia-new-zealand-boxing-day-test-day-five/107544650"/>
-    <summary>Steve Smith is celebrated and Josh Inglis sets up a thrilling finale before rain ruins everything on day five at the MCG. Here are the quick hits from the Boxing Day Test.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-30T07:57:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/vic-port-phillip-jet-ski-restrictions-altona-pier-deaths/107544706</id>
-    <title>Premier Jess Wilson wants to crack down on jet skis. But what are the rules?</title>
-    <updated>2026-12-30T07:39:04+00:00</updated>
-    <author>
-      <name>Kate Ashton, Rachel Carbonell, and Costa Haritos</name>
-    </author>
-    <content type="html"><![CDATA[<p>Victoria already has dozens of swimming-only zones along popular beach areas within Port Phillip Bay, including one to the east of Altona Pier close to where the fatal incident occurred.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/vic-port-phillip-jet-ski-restrictions-altona-pier-deaths/107544706"/>
-    <summary>Victoria already has dozens of swimming-only zones along popular beach areas within Port Phillip Bay, including one to the east of Altona Pier close to where the fatal incident occurred.</summary>
-    <category term="Accidents and Emergency Incidents"/>
-    <published>2026-12-30T07:39:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/sa-man-charged-with-possessing-explosive-device-attempt-arson/107545652</id>
-    <title>Adelaide man charged with explosive and attempted arson offences</title>
-    <updated>2026-12-30T07:36:07+00:00</updated>
-    <content type="html"><![CDATA[<p>An Adelaide vet has been refused bail after he was charged with offences including possessing supplies or taking steps to manufacture an explosive and being unlawfully on premises at the edge of the city's CBD.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/sa-man-charged-with-possessing-explosive-device-attempt-arson/107545652"/>
-    <summary>An Adelaide vet has been refused bail after he was charged with offences including possessing supplies or taking steps to manufacture an explosive and being unlawfully on premises at the edge of the city's CBD.</summary>
-    <category term="Courts"/>
-    <published>2026-12-30T07:36:07+00:00</published>
   </entry>
 </feed>

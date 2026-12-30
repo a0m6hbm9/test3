@@ -1,3 +1,63 @@
+### Thunder pull off breathtaking catch in massive BBL win over Scorchers
+
+*2026-12-30 20:02*
+
+Tanveer Sangha's remarkable catch is among the highlights of the Sydney Thunder's 83-run victory over the Scorchers in Perth last night.
+
+標籤：Twenty20、Cricket、Sport
+
+
+---
+### Athlete's diagnosis prompts study on 'heartbreaking' under-fuelling condition
+
+*2026-12-30 19:40｜Tahlia Roy*
+
+Experts say the chronic under-fuelling condition impacts sporty teenagers and recreational athletes, not just elite competitors.
+
+標籤：Women's Health、Triathlon
+
+
+---
+### It's our five-round mega news quiz on the big moments of 2026
+
+*2026-12-30 19:32｜Lincoln Archer*
+
+Our quiz-apalooza will help you send off 2026 with a bang. May your score be as impressive as Taylor and Travis's guest list.
+
+標籤：Games
+
+
+---
+### What to see at Make, Believe, Magic: The Worlds of The Jim Henson Company
+
+*2026-12-30 19:31｜Christine Flatley*
+
+From Sesame Street favourites to Fraggle Rock and The Dark Crystal, Jim Henson's puppets have delighted generations and are on display in a world-exclusive exhibition in Brisbane.
+
+標籤：Art、Visual Art、Arts, Culture and Entertainment、Libraries, Museums and Galleries、Movies、Television
+
+
+---
+### Captain Cummins says MCG Test ended with best two days of the series
+
+*2026-12-30 19:21*
+
+Australia may have been saved by the rain in Melbourne, but captain Pat Cummins believes his side has momentum going into next week's final Test in Sydney.
+
+標籤：Cricket、Sport
+
+
+---
+### Iran's winter of rolling shutdowns leaves many with 'no hope'
+
+*2026-12-30 19:17｜Caitlin Kelly*
+
+A worsening energy crisis, exacerbated by the ongoing war, is paralysing Iran's economy and forcing the closure of public institutions.
+
+標籤：World Politics、Energy Industry、War
+
+
+---
 ### Trump wants regime change, but a post-Castro Cuba isn't a simple ask
 
 *2026-12-30 19:12｜Andrew Thorpe*
@@ -18,7 +78,7 @@ The sacking of Adelaide United coach Airton Andrioli was hardly unexpected at a 
 
 
 ---
-### Judge slaps down push to restrict Lindsay Clancy jurors from watching TV
+### Judge rejects push to stop Lindsay Clancy jurors from watching TV
 
 *2026-12-30 18:57*
 
@@ -185,63 +245,3 @@ The attacks mainly targeted energy infrastructure, part of what Kyiv says is a d
 Lee died just month's after Philomena's Law was passed in UK parliament to protect redress payment recipients and survivors of Irish mother-and-baby homes.
 
 標籤：Arts, Culture and Entertainment、Adoption、Administrative Law
-
-
----
-### US says it grounded flight of holidaying Iranian soldiers in Thailand
-
-*2026-12-30 08:50｜Jeremy Cook*
-
-The US says it has helped Thailand prevent members of Iran's Islamic Revolutionary Guard Corp return home from a holiday in Phuket by grounding their flight.
-
-標籤：Unrest, Conflict and War、World Politics
-
-
----
-### Dramatic rescue after near-drowning at Esperance's 'most dangerous beach'
-
-*2026-12-30 08:33｜Amy Towers and Jemillah Dawson*
-
-When Addam Edwards went into the ocean to help a man in trouble, he was scared they would both get stuck in the "solid swell".
-
-標籤：Travel and Tourism
-
-
----
-### Mazzy Star founding member Suki Ewers dies aged 66
-
-*2026-12-30 08:10｜Tessa Flemming*
-
-As the band's keyboardist, guitarist, and bassist, Suki Ewers played the acoustic riff in the group's hit single Fade Into You.
-
-標籤：Music、Arts, Culture and Entertainment、Bands and Artists、Popular Culture
-
-
----
-### Quick hits: Inglis inspiration, a Smudge ovation and too much precipitation
-
-*2026-12-30 07:57｜Henry Hanson and Andrew McGarry*
-
-Steve Smith is celebrated and Josh Inglis sets up a thrilling finale before rain ruins everything on day five at the MCG. Here are the quick hits from the Boxing Day Test.
-
-標籤：Cricket、Sport
-
-
----
-### Premier Jess Wilson wants to crack down on jet skis. But what are the rules?
-
-*2026-12-30 07:39｜Kate Ashton, Rachel Carbonell, and Costa Haritos*
-
-Victoria already has dozens of swimming-only zones along popular beach areas within Port Phillip Bay, including one to the east of Altona Pier close to where the fatal incident occurred.
-
-標籤：Accidents and Emergency Incidents
-
-
----
-### Adelaide man charged with explosive and attempted arson offences
-
-*2026-12-30 07:36*
-
-An Adelaide vet has been refused bail after he was charged with offences including possessing supplies or taking steps to manufacture an explosive and being unlawfully on premises at the edge of the city's CBD.
-
-標籤：Courts
