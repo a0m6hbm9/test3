@@ -204,30 +204,6 @@ Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan
 
 
 ---
-### 【叶耀星杯】Tay Motors-X力压群雄 勇夺男子组冠军
-
-*2026-12-30 04:30｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.50.54-AM-1.jpeg&q=75"></div>
-
-（古晋30日讯）由七哩篮球协会举办的第五届叶耀星杯篮球赛昨晚圆满落幕，Tay Motors-X在男子公开组赛事中脱颖而出，成功夺得冠军。
-
-男子公开组冠军战昨晚在七哩室内篮球场举行，由1212 Sports迎战Tay Motors-X，双方展开精彩对决，吸引大批球迷及支持者到场观赛。最终，Tay Motors-X成功夺冠，1212 Sports获得亚军，陌生人俱乐部及S3 Raiders则分别排名第三及第四。
-
-此外，Tay Motors-X球员黄智隆（9号）凭借出色表现，获选为男子公开组最有价值球员（FMVP）。
-
-其他组别方面，女子公开组由FlyCats x DS’C勇夺冠军，Tay Motors获得亚军，Tay Motor-J及傲阳分别排名第三和第四，黄以芝（12号）获选最有价值球员。
-
-男子18岁以下组冠军由U-STAR夺得，四中（鸿安）获得亚军，圣心勇士及Tay Motors分别取得季军和殿军，黄薇文（10号）荣膺最有价值球员。
-
-男子15岁以下组方面，Tay Motors-Black夺冠，圣心勇士获得亚军，U-STAR排名第三，晋中（傲阳）位居第四，黄耀翔（13号）获选最有价值球员。
-
-女子15岁以下组则由西连篮总称冠，晋中（傲阳）获得亚军，Tapah篮球俱乐部及七哩篮球俱乐部分别排名第三和第四，张以涵（5号）荣膺最有价值球员。
-
-本届赛事共设5个组别，吸引43支球队报名参赛，历时约一个半月，为不同年龄层的球员提供交流及竞技平台。
-
-
----
 ### 印尼捣破跨境黄金走私网 疑经砂入马涉款逾6亿令吉
 
 *2026-12-30 05:34｜Jeeridyne*
@@ -249,6 +225,30 @@ Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan
 据了解，这起案件是印尼警方近期在全国展开打击非法采矿行动中取得的重大成果之一。
 
 警方也在相关执法行动中查扣16.97公斤黄金，以及三种不同货币的现金。
+
+
+---
+### 【叶耀星杯】Tay Motors-X力压群雄 勇夺男子组冠军
+
+*2026-12-30 04:30｜Bong Yi Sien*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-11.50.54-AM-1.jpeg?w=800&ssl=1&quality=75"></div>
+
+（古晋30日讯）由七哩篮球协会举办的第五届叶耀星杯篮球赛昨晚圆满落幕，Tay Motors-X在男子公开组赛事中脱颖而出，成功夺得冠军。
+
+男子公开组冠军战昨晚在七哩室内篮球场举行，由1212 Sports迎战Tay Motors-X，双方展开精彩对决，吸引大批球迷及支持者到场观赛。最终，Tay Motors-X成功夺冠，1212 Sports获得亚军，陌生人俱乐部及S3 Raiders则分别排名第三及第四。
+
+此外，Tay Motors-X球员黄智隆（9号）凭借出色表现，获选为男子公开组最有价值球员（FMVP）。
+
+其他组别方面，女子公开组由FlyCats x DS’C勇夺冠军，Tay Motors获得亚军，Tay Motor-J及傲阳分别排名第三和第四，黄以芝（12号）获选最有价值球员。
+
+男子18岁以下组冠军由U-STAR夺得，四中（鸿安）获得亚军，圣心勇士及Tay Motors分别取得季军和殿军，黄薇文（10号）荣膺最有价值球员。
+
+男子15岁以下组方面，Tay Motors-Black夺冠，圣心勇士获得亚军，U-STAR排名第三，晋中（傲阳）位居第四，黄耀翔（13号）获选最有价值球员。
+
+女子15岁以下组则由西连篮总称冠，晋中（傲阳）获得亚军，Tapah篮球俱乐部及七哩篮球俱乐部分别排名第三和第四，张以涵（5号）荣膺最有价值球员。
+
+本届赛事共设5个组别，吸引43支球队报名参赛，历时约一个半月，为不同年龄层的球员提供交流及竞技平台。
 
 
 ---

@@ -1,3 +1,23 @@
+### Black Caps claim they have 'a lot of gas' as they chase rare series win
+
+*2026-12-30 21:18*
+
+New Zealand captain Tom Latham says he is confident his side can secure a Test series victory over Australia in Sydney.
+
+標籤：Cricket、Sport
+
+
+---
+### The striking images that tell the stories of Western Australia in 2026
+
+*2026-12-30 21:15｜Gian De Poloni and Jemillah Dawson*
+
+Through the lenses of ABC reporters and readers, these are the images that tell the stories of the year that was in Perth and Western Australia.
+
+標籤：Human Interest、Photography
+
+
+---
 ### Beware lethal danger of Tasmanian poppy, new campaign warns
 
 *2026-12-30 21:09*
@@ -225,23 +245,3 @@ From rate hikes to data hack attacks, 2026 was an exhausting economic year for m
 A recent study suggests people entering old age now have better memory than their parents. We asked experts about how to prepare your mind and body for retirement.
 
 標籤：Aging、Older People、Alzheimer's and Dementia、Retirement Planning、Health、Wellbeing、Mental Wellbeing
-
-
----
-### What will the weather be like on New Year's Eve in your capital city?
-
-*2026-12-30 18:00｜Zena Chamas*
-
-Many Australians could be ringing in the new year in the rain, with a cold front set to bring showers and cooler weather for New Year's Eve across much of Australia's south and east.
-
-標籤：Weather
-
-
----
-### Child abuse victim-survivors 'appalled' after religious group granted $6m
-
-*2026-12-30 18:00｜Brianna Morris-Grant*
-
-Child sexual abuse survivors have been left "appalled" after a religious group was tapped to run an anonymous service for those concerned about their own sexual thoughts about children.
-
-標籤：Child Abuse、Child Sexual Abuse

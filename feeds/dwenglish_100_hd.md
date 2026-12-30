@@ -78,11 +78,11 @@ ChatGPT and AI-powered astrology apps are challenging India's traditional astrol
 
 
 ---
-### Trump has 'strong feeling' Putin wants to end war in Ukraine
+### Ukraine war: New Year ceasefire begins after POW swap
 
 *2026-12-30 14:33*
 
-Ahead of a planned two-day holiday truce, Ukraine and Russia have exchanged heavy strikes — and hundreds of prisoners. And US President Trump says he has spoken to his Russian counterpart about the war.
+The US-brokered truce, the second of three holiday ceasefires, will last until January 1. Ukraine and Russia traded heavy strikes ahead of the break in fighting, but also exchanged prisoners. DW has more.
 
 標籤：News
 

@@ -16,8 +16,6 @@
 
 他說： 我們需要把一切準備好，但我們對這個機會感到非常興奮。在加拿大以及滑鐵盧的科學界生活，對我們來說將會非常棒。
 
-夫婦兩人的申請早在2024年12月遞交，但因安全審查而被拖延，他為此已多次推遲入學。
-
 聯邦法院法官吳瑤瑤（Avvy Yao-Yao Go）在12月4日的裁決書中寫道： 我認定申請人已完成了處理其申請所需的一切程序，而（移民）部長卻因仍不透明的原因擱置了他們的檔案。
 
 法官還斥責該部門在處理來自約旦河西岸的申請時間問題上缺乏透明度： 在我面前沒有任何證據表明為何會如此。移民部律師稱，加拿大移民、難民及公民部（IRCC） 無法提供處理時間，是因為該地區沖突不斷演變，這純粹是在猜測。
@@ -378,6 +376,8 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 
 現年11歲的A·阿爾坦納爾（A. Altannar），成為蒙古國藏傳佛教的新任精神領袖哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu, 又稱博克多格根 , Bogd Gegeen）的第十世轉世靈童。
 
+蒙古國今天為一名11歲男童舉行坐床典禮，正式確認其為該國藏傳佛教最高領袖。這場儀式可能引發與北京方面的緊張關系。
+
 這名未有完全公開姓名，僅以 A·阿爾坦納爾 （A. Altannar）為名字的新任精神領袖，成為蒙古國藏傳佛教的哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu, 又稱博克多格根 , Bogd Gegeen）的第十世轉世靈童。
 
 在烏蘭巴托甘丹寺（Gandantegchenling Monastery），男童身穿華麗的金紅色僧袍，在資深僧侶的簇擁下出席坐床典禮。現場座無虛席，并通過電視向全國進行了現場直播。
@@ -681,8 +681,6 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 加拿大首都渥太華的議會山莊。 照片：FB/Rechie Valdez
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
 
 
 ---
@@ -995,8 +993,6 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 伊朗發生因通貨膨脹經濟惡化而引發的民眾抗議，已造成6人死亡。
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
 
 
 ---
@@ -2878,7 +2874,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 擔心成為 下一個譚秦東 2017年底，在寫下那篇科普文章時，譚秦東完全沒有料到命運的轉折與磨難正等著他。
 
-很多網友在表示同情和憤怒的時候，也開始擔心：每個人都可能是下一個譚秦東。
+很多網友在表示同情和憤怒的時候，也開始擔心：每個人都可能是下一個譚秦東 —— 這才是譚秦東去世引發廣泛共鳴的關鍵。
 
 加廣記者翻看譚秦東在微信等社交媒體上的視頻時發現，盡管歷經苦難、病痛折磨，他依然樂觀、幽默面對一切，還學習彈吉他，規劃做育兒博主等。
 
@@ -3285,8 +3281,6 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 集會人群中的Nancy告訴加廣記者，自己感到非常悲哀，所以，今天是為Jacky而來。
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
 
 
 ---
@@ -3903,8 +3897,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 社交媒體上發布的加拿大城市悼念信息，請以組織者宣布為準。
 
 照片：Radio-Canada / WeChat
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
 
 
 ---
@@ -5392,8 +5384,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
-
 
 ---
 ### 【報道】魁北克PEQ移民項目第二輪申請遙遙無期：倡議組織下周抗議
@@ -5473,8 +5463,6 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada International / Samir Bendjafer
 
 照片：Radio Canada International / Samir Bendjafer
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
 
 
 ---
@@ -5765,8 +5753,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。 照片：Radio-Canada / Yan Liang / RCI
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
 
 
 ---

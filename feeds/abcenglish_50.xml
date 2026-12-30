@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-30T21:09:44+00:00</updated>
+  <updated>2026-12-30T21:18:36+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,33 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/cricket-black-caps-new-zealand-australia-test-series/107546752</id>
+    <title>Black Caps claim they have 'a lot of gas' as they chase rare series win</title>
+    <updated>2026-12-30T21:18:36+00:00</updated>
+    <content type="html"><![CDATA[<p>New Zealand captain Tom Latham says he is confident his side can secure a Test series victory over Australia in Sydney.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/cricket-black-caps-new-zealand-australia-test-series/107546752"/>
+    <summary>New Zealand captain Tom Latham says he is confident his side can secure a Test series victory over Australia in Sydney.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-30T21:18:36+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/2026-pictures-stories-perth-western-australia-abc-news/107464290</id>
+    <title>The striking images that tell the stories of Western Australia in 2026</title>
+    <updated>2026-12-30T21:15:06+00:00</updated>
+    <author>
+      <name>Gian De Poloni and Jemillah Dawson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Through the lenses of ABC reporters and readers, these are the images that tell the stories of the year that was in Perth and Western Australia.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/2026-pictures-stories-perth-western-australia-abc-news/107464290"/>
+    <summary>Through the lenses of ABC reporters and readers, these are the images that tell the stories of the year that was in Perth and Western Australia.</summary>
+    <category term="Human Interest"/>
+    <category term="Photography"/>
+    <published>2026-12-30T21:15:06+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/beware-lethal-danger-of-tasmanian-poppy/107546262</id>
     <title>Beware lethal danger of Tasmanian poppy, new campaign warns</title>
@@ -360,35 +387,6 @@
     <category term="Health"/>
     <category term="Wellbeing"/>
     <category term="Mental Wellbeing"/>
-    <published>2026-12-30T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/new-years-eve-weather-first-day-of-2027-forecast/107542244</id>
-    <title>What will the weather be like on New Year's Eve in your capital city?</title>
-    <updated>2026-12-30T18:00:00+00:00</updated>
-    <author>
-      <name>Zena Chamas</name>
-    </author>
-    <content type="html"><![CDATA[<p>Many Australians could be ringing in the new year in the rain, with a cold front set to bring showers and cooler weather for New Year's Eve across much of Australia's south and east.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/new-years-eve-weather-first-day-of-2027-forecast/107542244"/>
-    <summary>Many Australians could be ringing in the new year in the rain, with a cold front set to bring showers and cooler weather for New Year's Eve across much of Australia's south and east.</summary>
-    <category term="Weather"/>
-    <published>2026-12-30T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/jesuit-social-services-helpline/107158608</id>
-    <title>Child abuse victim-survivors 'appalled' after religious group granted $6m</title>
-    <updated>2026-12-30T18:00:00+00:00</updated>
-    <author>
-      <name>Brianna Morris-Grant</name>
-    </author>
-    <content type="html"><![CDATA[<p>Child sexual abuse survivors have been left "appalled" after a religious group was tapped to run an anonymous service for those concerned about their own sexual thoughts about children.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/jesuit-social-services-helpline/107158608"/>
-    <summary>Child sexual abuse survivors have been left "appalled" after a religious group was tapped to run an anonymous service for those concerned about their own sexual thoughts about children.</summary>
-    <category term="Child Abuse"/>
-    <category term="Child Sexual Abuse"/>
     <published>2026-12-30T18:00:00+00:00</published>
   </entry>
 </feed>

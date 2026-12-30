@@ -16,8 +16,6 @@
 
 他說： 我們需要把一切準備好，但我們對這個機會感到非常興奮。在加拿大以及滑鐵盧的科學界生活，對我們來說將會非常棒。
 
-夫婦兩人的申請早在2024年12月遞交，但因安全審查而被拖延，他為此已多次推遲入學。
-
 聯邦法院法官吳瑤瑤（Avvy Yao-Yao Go）在12月4日的裁決書中寫道： 我認定申請人已完成了處理其申請所需的一切程序，而（移民）部長卻因仍不透明的原因擱置了他們的檔案。
 
 法官還斥責該部門在處理來自約旦河西岸的申請時間問題上缺乏透明度： 在我面前沒有任何證據表明為何會如此。移民部律師稱，加拿大移民、難民及公民部（IRCC） 無法提供處理時間，是因為該地區沖突不斷演變，這純粹是在猜測。
@@ -378,6 +376,8 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 
 現年11歲的A·阿爾坦納爾（A. Altannar），成為蒙古國藏傳佛教的新任精神領袖哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu, 又稱博克多格根 , Bogd Gegeen）的第十世轉世靈童。
 
+蒙古國今天為一名11歲男童舉行坐床典禮，正式確認其為該國藏傳佛教最高領袖。這場儀式可能引發與北京方面的緊張關系。
+
 這名未有完全公開姓名，僅以 A·阿爾坦納爾 （A. Altannar）為名字的新任精神領袖，成為蒙古國藏傳佛教的哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu, 又稱博克多格根 , Bogd Gegeen）的第十世轉世靈童。
 
 在烏蘭巴托甘丹寺（Gandantegchenling Monastery），男童身穿華麗的金紅色僧袍，在資深僧侶的簇擁下出席坐床典禮。現場座無虛席，并通過電視向全國進行了現場直播。
@@ -681,8 +681,6 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 加拿大首都渥太華的議會山莊。 照片：FB/Rechie Valdez
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
 
 
 ---
@@ -995,8 +993,6 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 伊朗發生因通貨膨脹經濟惡化而引發的民眾抗議，已造成6人死亡。
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
 
 
 ---
@@ -2878,7 +2874,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 擔心成為 下一個譚秦東 2017年底，在寫下那篇科普文章時，譚秦東完全沒有料到命運的轉折與磨難正等著他。
 
-很多網友在表示同情和憤怒的時候，也開始擔心：每個人都可能是下一個譚秦東。
+很多網友在表示同情和憤怒的時候，也開始擔心：每個人都可能是下一個譚秦東 —— 這才是譚秦東去世引發廣泛共鳴的關鍵。
 
 加廣記者翻看譚秦東在微信等社交媒體上的視頻時發現，盡管歷經苦難、病痛折磨，他依然樂觀、幽默面對一切，還學習彈吉他，規劃做育兒博主等。
 
@@ -3285,8 +3281,6 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 集會人群中的Nancy告訴加廣記者，自己感到非常悲哀，所以，今天是為Jacky而來。
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
 
 
 ---
@@ -3903,8 +3897,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 社交媒體上發布的加拿大城市悼念信息，請以組織者宣布為準。
 
 照片：Radio-Canada / WeChat
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
 
 
 ---
@@ -5392,8 +5384,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
-
 
 ---
 ### 【報道】魁北克PEQ移民項目第二輪申請遙遙無期：倡議組織下周抗議
@@ -5473,8 +5463,6 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada International / Samir Bendjafer
 
 照片：Radio Canada International / Samir Bendjafer
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
 
 
 ---
@@ -5765,8 +5753,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。 照片：Radio-Canada / Yan Liang / RCI
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
 
 
 ---
@@ -6180,10 +6166,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>
-
-夫婦兩人的申請早在2024年12月遞交，但因安全審查而被拖延，他為此已多次推遲入學。
-
 
 ---
 ### 【專訪】石油業高管老牛：艾伯塔公投看“傳統能源業輝煌不再”
@@ -6259,127 +6241,3 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 他分析說，25%投票希望舉行獨立公投的選民中，有些人是希望能給聯邦政府發出明確的不滿信號 — 估計這個可能占到其中的一半。然后，也有一部分藏著一個心思，就是希望艾省獨立，并且加入美國。所以，從公投數字可以看出來，艾省獨立是不可能的。
 
 他還認為，75%的艾省人投了留在加拿大，很大一部分人有很直覺的愛國主義，對加拿大人身份的認同和自豪，理性的成分真可能比那25%的人少。
-
-
----
-### 【評論】75%艾伯塔人選擇留在加拿大，如何解讀公投結果與未來影響？
-
-*2026-10-22 21:17*
-
-侯秉東：作為第四代艾省省民，我很欣慰，艾省人明確拒絕了分裂。石清：我不相信加拿大的政府，但我相信它的民主憲政體制。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fessentiels-info%2F16x9%2Falberta-referendum-federalistes.JPG&q=75"></div><p align="center"><em>Rassemblement de gens qui brandissent des drapeaux du Canada.</em></p>
-
-支持留在加拿大的艾伯塔省民在公投結果出來后慶祝。 照片：La Presse canadienne / James Maclennan
-
-支持留在加拿大的艾伯塔省民在公投結果出來后慶祝。
-
-照片：La Presse canadienne / James Maclennan
-
-本周一舉行的艾伯達省公投已經結束，但其引發的爭論、辯論依然余波蕩漾。
-
-公投中備受矚目的是第十題：艾省是應該留在加拿大，還是應該舉行有約束力的獨立公投。
-
-截至今天的點票結果顯示，近75%艾省人選擇留在加拿大，約25%選擇舉行有約束力獨立公投。
-
-艾伯達大學政治學教授侯秉東（Gordon Houlden）接受加廣中文采訪時表示，作為一個第四代艾省人，對這個結果感到欣慰，相信這個結果令大多數加拿大人開心，包括總理卡尼和艾省的聯邦主義者。
-
-他分析說，等公投最終結果宣布，艾省人在移民問題、憲政問題上的支持率或者反對率，將決定艾省省內政治，以及與聯邦政府關系等帶來復雜影響。
-
-周四，艾省選舉局表示，盡管有4萬7千名員工日以繼夜工作，依然無法在原定截止日期前結束計票。
-
-截至下午四點半， 加拿大廣播公司（CBC）的實時投票點算結果 （新窗口） 顯示，在5556票箱中，已經點算了5464箱 。
-
-從目前的統計結果看，公投中 第一至第五關于移民政策的問題 ，包括艾省應該減少移民、得到更大移民政策自主權、以及新移民在享受公共醫療、教育服務時是否需要繳納一定費用等，都得到了超過50%的支持，但支持度不算高。第六條至第九條這四條憲政相關問題，反對一方略微占有上鋒，但也很接近。
-
-本次公投，有近200萬艾省人投票，投票率高達84%。而艾省上一次省選的投票率是60.5% 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjeffrey-rath-separatiste-alberta-referendum.JPG&q=75"></div><p align="center"><em>Jeffrey Rath, un des organisateurs du mouvement séparatiste en Alberta, parle aux médias après les résultats préliminaires du référendum à Edmonton le 19 octobre 2026.</em></p>
-
-主張獨立的艾伯塔繁榮項目（Alberta Prosperity Project）聯合創始人拉斯（Jeffrey Rath）。 照片：Radio-Canada / Kory Siegers
-
-主張獨立的艾伯塔繁榮項目（Alberta Prosperity Project）聯合創始人拉斯（Jeffrey Rath）。
-
-照片：Radio-Canada / Kory Siegers
-
-艾省人的不滿依然存在 在公投結果出來之后，曾在公投前接受了加廣采訪的 張力文（Raymond Chang） 分析說，有四分之一的艾省人支持舉行獨立公投，說明還是有很多人對現狀不滿，他們的訴求值得認真聆聽。盡管有四分之三人選擇留在加拿大，也不是對現狀完全滿意，而是愿意繼續和加拿大其他省份合作，解決問題與挑戰，不需要放棄我們一路的建設成果。
-
-公投前，在紅鹿市居住的石清預測，過半數的艾省人會投票支持舉行獨立公投，但獨立公投本身不會獲得通過。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fjoseph-shi-2.JPEG&q=75"></div><p align="center"><em>Joseph Shi</em></p>
-
-住在艾伯塔省紅鹿市的社區活躍人士石清（Joseph Shi). 照片：Radio-Canada / 本人提供
-
-住在艾伯塔省紅鹿市的社區活躍人士石清（Joseph Shi).
-
-照片：Radio-Canada / 本人提供
-
-公投結果出來之后， 石清告訴加廣記者 ，由于在公投造勢期間，總理卡尼與省長史密斯關系變得更加緊密，宣布了建設通向卑詩省的第二條跨山輸油管線計劃，加上卡尼本人是艾伯塔人，他現身鼓動起到了一定的作用。
-
-石清還認為，加拿大政治最終很大程度取決于人口眾多的大城市。在這次公投中，埃德蒙頓和卡爾加里兩個大城市可謂一邊倒支持留在加拿大。
-
-根據CBC分區的公投結果顯示，在埃德蒙頓和卡爾加里各區的投票點，支持留在加拿大的票數幾乎都在80%以上，有一個區超過了90%。
-
-不僅如此，大城市之外的保守派選區實際上支持留在加拿大的選民也占了上風。比如，石清所在的紅鹿市（Red Deer)，盡管當地的省聯合保守黨（UCP）議員公開表示支持舉行獨立公投，在投票最后一天，史密斯和卡尼一起出現在紅鹿市造勢。
-
-目前，紅鹿市的公投投票結果顯示，約70%投票者支持留在加拿大。
-
-石清表示，對這個結果，他沒有失望，沒有沮喪，他是贊成艾省繼續留在加拿大的。
-
-他稱，雖然過去十幾年，政治正確主導了一切，但加拿大憲政基礎還在。特別是過去兩三年，其實人民覺醒的程度要比以前好很多了，政治正確有所退潮。
-
-他提醒聯邦政府，需要認真對艾省民眾的承諾，也要面對艾省在移民等問題上的民意，不要以為以此公投之后就不需要擔心了。
-
-獨立主義者：繼續斗爭 公投結束了，省長史密斯在周二晚間的談話中表示，自己任內不會再舉行公投，是時候往前走了。
-
-但主張獨立的艾伯達繁榮項目（Alberta Prosperity Project）聯合創始人拉斯（Jeffrey Rath）表示，該省的獨立運動并未言敗，仍計劃卷起袖子繼續工作。
-
-他稱，這次公投中汲取的最大教訓是，如果執政聯合保守黨大多數選民都支持脫離加拿大，那么就應仔細審視省長史密斯這個聯邦主義者，是否適合繼續擔任黨領袖。
-
-對此史密斯也反唇相譏，在周二晚間的黨內會議上表示，聯合保守黨不是獨立主義政黨，如果你到現在還不能同意這一點，那你應該離開，加入其他政黨。
-
-石清認為，在支持獨立公投的省聯合保守黨員中，也有相當部分只是希望向聯邦政府傳遞艾省不滿，而非真正尋求獨立。
-
-他估計，黨內的硬核獨立派大約只有十來個百分點。這個數字應該不會對史密斯帶來太大沖擊。但是，史密斯對此也不能掉以輕心，她一方面要跟聯邦政府積極溝通，為阿省爭取更多權益，包括在移民方面有更多自主權；另一方面，她也要安撫黨內決絕獨立派。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fprofessor-houlden.jpeg&q=75"></div><p align="center"><em>阿爾伯達大學中國研究所名譽所長侯秉東教授(Gordon Houlden）。</em></p>
-
-阿爾伯達大學中國研究所名譽所長、政治學教授侯秉東(Gordon Houlden）。 照片：Radio-Canada / submitted by Professor Houlden
-
-阿爾伯達大學中國研究所名譽所長、政治學教授侯秉東(Gordon Houlden）。
-
-照片：Radio-Canada / submitted by Professor Houlden
-
-侯秉東教授的分析是，對于省長史密斯來說，這次公投的結果并不成功，尤其是，當初她堅持要把獨立公投問題放進本次公投，但卻被大比例的選民否決了。她的地位由此可能被削弱，這是她必須承擔公投的后果。
-
-史密斯面對黨內的不滿，可能會被迫向聯邦政府采取非常強硬的姿態、提出最高要求。但目前看，公投中另外九條問題，要么會被否決，要么支持率很低，比如51%對49%，令她在與渥太華就某些問題談判時，沒有強有力的民意授權。
-
-侯秉東認為，艾省與聯邦在移民問題上可能會有合作基礎。因為卡尼也傾向于限制移民數量，將重點重新放回經濟類申請人，減少臨時居民。所以，大家可以拭目以待，這就是政治。艾伯塔人可能需要幾個星期來消化這個結果，而到了11月聯合保守黨的年度大會上，局勢可能會再次升溫。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcarney-smith-red-deer-alberta.JPG&q=75"></div><p align="center"><em>Mark Carney regarde avec attention Danielle Smith, qui parle à un micro dans une brasserie de Red Deer.</em></p>
-
-艾省公投前，加拿大總理卡尼與艾省省長史密斯在紅鹿市參加留在加拿大造勢活動。 照片：Radio-Canada / Lina Elsaadi
-
-艾省公投前，加拿大總理卡尼與艾省省長史密斯在紅鹿市參加留在加拿大造勢活動。
-
-照片：Radio-Canada / Lina Elsaadi
-
-卡尼對修憲持開放態度？ 目前，加拿大面對艾省的獨立運動，而明確提出魁北克獨立的魁人黨剛剛贏得了該省少數黨政府。
-
-CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
-
-侯秉東教授則為這個說法潑涼水。他表示，如果研究了過去50年的加拿大歷史就會知道，修改憲法是極其困難的，也極具爭議。
-
-他解釋說，加拿大現有的修憲公式幾乎需要所有省份一致同意，或者至少是絕大多數省份以及占人口多數的同意。一旦開啟這個議題，人們就會站到不同的陣營，各個省份也會有不同的立場。
-
-他認為，總理卡尼可以在移民方面做一些事情來撫平艾伯達省及其他地方的情緒，但像參議院改革、允許省份退出聯邦項目同時保留資金等議題，要么不符合聯邦政府的利益，要么在政治上太難達成。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fraymond-chang.jpg&q=75"></div><p align="center"><em>Raymond Chang</em></p>
-
-張力文與團隊從今年夏天開始呼吁華人插上加拿大國旗，反對獨立公投，支持留在加拿大。 照片：Radio-Canada / 本人提供
-
-張力文與團隊從今年夏天開始呼吁華人插上加拿大國旗，反對獨立公投，支持留在加拿大。
-
-照片：Radio-Canada / 本人提供
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmomin-abdelhafez-and-his-wife-ghaydaa-khateeb.png&q=75"></div><p align="center"><em>阿卜杜勒哈菲茲（Momin Abdelhafez）及妻子哈提卜（Ghaydaa Khateeb）。</em></p>

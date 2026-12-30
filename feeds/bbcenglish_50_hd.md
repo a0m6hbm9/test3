@@ -235,27 +235,3 @@ Life takes a sudden turn. Two strangers find love and joy while living with Park
 *2026-12-30 19:30*
 
 Jockey Billy Loughnane sets a new record for the number of winners in a calendar year in Great Britian by reaching 307 to beat AP McCoy's record of 306.
-
-
----
-### 'We'll see if I come back' - Smith's uncertain future
-
-*2026-12-30 15:16*
-
-Former Australia captain Steve Smith says "we'll see if I come back" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series victory.
-
-
----
-### The 'next Van Dijk' thriving after Barca and Chelsea setbacks
-
-*2026-12-30 07:43*
-
-Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.
-
-
----
-### Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?
-
-*2026-12-30 20:08*
-
-With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?
