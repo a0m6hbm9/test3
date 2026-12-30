@@ -476,7 +476,7 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 
 
 ---
-### 2026年加拿大大事回顧
+### 2026年大事回顧
 
 *2024-12-27 18:29*
 
@@ -507,6 +507,16 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 照片：getty images/istockphoto / ronniechua
 
 在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且 循序漸進 的接觸策略，推動雙邊關系重回正軌，構建起 新型戰略伙伴關系 。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/audio/generateur-images/16x9/tricherie-echec-competition-russe-international-32594.jpg?w=1200&ssl=1&quality=75"></div>
+
+2026年是全球地緣政治劇烈動蕩、科技與社會秩序深刻重組、同時又見證人類太空探索歷史性突破的一年。 照片：getty images/istockphoto / simpson33
+
+2026年是全球地緣政治劇烈動蕩、科技與社會秩序深刻重組、同時又見證人類太空探索歷史性突破的一年。
+
+照片：getty images/istockphoto / simpson33
+
+2026年是全球地緣政治劇烈動蕩、科技與社會秩序深刻重組、同時又見證人類太空探索歷史性突破的一年。從硝煙彌漫的中東與拉美，到波詭云譎的大國外交與中國政壇巨震，再到臺海局勢、香港社會空間的進一步收縮與北美亞裔社區的安全悲劇，這一年的重大事件，共同勾勒出一幅充滿沖突與轉折的畫面。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmanif-c-39-autochtones.png&q=75"></div>
 

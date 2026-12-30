@@ -1,3 +1,43 @@
+### Trump wants regime change, but a post-Castro Cuba isn't a simple ask
+
+*2026-12-30 19:12｜Andrew Thorpe*
+
+With the Trump administration turning its eye towards Cuba, the question is once again being asked: Is regime change in Havana finally on the cards, and what would a Cuba without the Castros look like?
+
+標籤：World Politics、Communism、Foreign Affairs、Unrest, Conflict and War
+
+
+---
+### To sack or not to sack? United and the 'Josh Fraser effect'
+
+*2026-12-30 19:11｜Daniel Keane*
+
+The sacking of Adelaide United coach Airton Andrioli was hardly unexpected at a team, and in a sporting code, where underwhelming performance is often met with short shrift.
+
+標籤：A-League Men、Soccer、Sport、Australia Soccer
+
+
+---
+### Judge slaps down push to restrict Lindsay Clancy jurors from watching TV
+
+*2026-12-30 18:57*
+
+A push to ban spectators in court from wearing pink clothing was also quashed as a judge hears the prosecution and defence's arguments ahead of the trial commencing.
+
+標籤：Courts、Homicide、Crime
+
+
+---
+### The Aboriginal fleet at the heart of Sydney's NYE celebrations
+
+*2026-12-30 18:57｜Digby Werthmuller*
+
+Aboriginal elders onboard the Tribal Warrior fleet perform a traditional smoking ceremony on New Year's Eve, but the organisation's work does not stop there.
+
+標籤：Indigenous Australians、Arts Events、Indigenous Culture、New Year
+
+
+---
 ### The photographs that captured Australia in 2026
 
 *2026-12-30 18:43｜Rhiannon Stevens*
@@ -205,43 +245,3 @@ Victoria already has dozens of swimming-only zones along popular beach areas wit
 An Adelaide vet has been refused bail after he was charged with offences including possessing supplies or taking steps to manufacture an explosive and being unlawfully on premises at the edge of the city's CBD.
 
 標籤：Courts
-
-
----
-### Denied the epic finish, Australia and NZ leave MCG with contrasting emotions
-
-*2026-12-30 07:32｜Dean Bilton*
-
-Ill-timed rain ruined what could have been a classic finish at the MCG but, despite the stalemate, Australia and New Zealand will head to Sydney with very different emotions.
-
-標籤：Cricket、Sport
-
-
----
-### Google warned AI model, now raided by hackers, could cause 'harm at severe scale'
-
-*2026-12-30 07:10｜Ange Lavoipierre*
-
-Google warned last month one of its AI models, which hackers have now stolen the code for, could help build a biological weapon or stage a major cyber attack if its safeguards were removed.
-
-標籤：Cyber Security、Cyber Crime、AI、AI Ethics
-
-
----
-### Andrew Forrest-backed $400m shopping centre refurb continues to lag
-
-*2026-12-30 06:46｜Keane Bourke*
-
-The Lord Mayor says he is optimistic about the business outlook for Perth's CBD amid a wave of retailer closures, as he insists his council is functioning.
-
-標籤：Local Government、State and Territory Government、Government and Politics、Retail Industry
-
-
----
-### Swimmer dies after being pulled from water at Sydney beach
-
-*2026-12-30 06:18*
-
-A 49-year-old man was pulled unconscious from the water at Clovelly Beach on Wednesday.
-
-標籤：Drownings

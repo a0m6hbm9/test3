@@ -112,6 +112,10 @@
 
 *2026-12-30 22:47｜Nhan Dan Online*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTJ5W7s1iARs8-UiEJkwNEcGD31NXSQaiOubpt1BIUvRA%2Ftrieutien.jpg.webp&q=75"></div>
+
+2026年12月30日星期三 22:47
+
 值此朱昌日同志当选朝鲜民主主义人民共和国最高人民会议议长、最高人民会议常任委员会委员长之际，12月30日，越南社会主义共和国国会主席陈青敏致贺电。
 
 標籤：越南国会主席陈青敏、朝鲜、最高人民会议议长、最高人民会议常任委员会委员长、朱昌日、贺电、融入国际、'越南国会主席陈青敏、融入国际'
@@ -604,12 +608,6 @@
 
 在中国广西壮族自治区桂林市出席湄公河—澜沧江合作第五次领导人会议期间，越南政府总理黎明兴12月28日下午会见了正在越南投资的若干中国企业领导人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUL-XpiaGZAOYjxDrSYQlRjJz9jAdmNauuIwT_H6lrVbKsWp5D4fTK-VWhNOaNPmLb7Whj8sB1IF79gbj-lV0yE3GWnl--EIN3RRnSiT2X5GdA%2Fvna-potal-thu-tuong-le-minh-hung-tiep-doanh-nghiep-quang-tay-421.jpg.webp&q=75"></div>
-
-2026年12月30日星期三 22:46
-
-12月30日，越南社会主义共和国驻菲律宾共和国特命全权大使赖太平在结束驻菲任期（2023—2026年）之际前往菲律宾总统府辞行拜会菲律宾总统费迪南德·罗慕尔德兹·马科斯。
-
 標籤：越中、黎明兴、广西、湄公河、澜沧江、'越中、澜沧江'
 
 
@@ -621,6 +619,30 @@
 12月28日下午，越南政府总理黎明兴离开中国广西壮族自治区桂林市，结束出席湄公河—澜沧江合作第五次领导人会议之行。
 
 標籤：政府总理、黎明兴、湄公河—澜沧江合作第五次领导人会议、中国广西、'政府总理、中国广西'
+
+
+---
+### 自2027年1月1日起越南商品与服务增值税税率恢复至10%
+
+*2026-12-28 11:52｜更新：2026-12-28 13:02｜Nhan Dan Online*
+
+越南财政部日前发文要求税务局、海关局做好通知、宣传及组织落实工作，自2027年1月1日起将此前享受2%减税政策的商品和服务增值税（GTGT）税率由8%恢复至10%。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3KRrmqPEZZBnbAtW1LXT9hr52LsSanENGOsUneYXivrw/003a-1044.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+根据公文，税务机关、海关机关及相关单位须主动向纳税人通报2%增值税减税政策即将结束的信息；同时加大宣传、指导与支持力度，协助各组织、企业、个体工商户及个人严格遵守关于纳税申报、税额计算、电子发票使用及相关义务的各项规定。
+
+主动更新政策信息、提前做好发票与凭证系统准备并严格按规定执行税率，将有助于企业和个体工商户在政策过渡期间最大限度减少差错，确保自2027年初起纳税义务顺畅履行。
+
+此前，根据越南国会2025年6月17日颁布关于下调增值税的第204/2025/QH15号决议，自2025年7月1日至2026年12月31日止，对适用10%税率的商品和服务类别实施下调2个百分点的增值税减税政策（部分不适用减税政策的商品和服务类别除外）。
+
+具体而言，享受减税的商品和服务包括根据第48/2024/QH15号《增值税法》第9条第3款规定适用10%税率的品类，其税率下调至8%。
+
+不适用减税政策的类别包括：电信；金融、银行、证券及保险活动；房地产经营；金属制品；采矿产品（煤炭除外）；以及需缴纳特别消费税的商品和服务（汽油除外）。
+
+减税政策的结束意味着此前按规定适用8%税率的商品和服务，将依据第48/2024/QH15号《增值税法》第9条第3款的规定恢复适用10%的税率。这是严格按照国会已决定之减税政策期限执行的正常调整，并非出台新的增值税加税政策。其他税率及不适用减税政策的情形将继续依照现行增值税法律法规执行。（完）
+
+標籤：2027年1月1日、商品、服务、增值税、10%、'2027年1月1日、10%'
 
 
 ---
@@ -637,50 +659,6 @@
 据越南驻古巴大使馆信息，目前尚未记录到越南公民受到影响。大使馆将密切跟踪形势，与当地越南人社群保持联系。（完）
 
 標籤：古巴、军事行动、领土完整、武力行为、美国、'古巴、美国'
-
-
----
-### 越南政府总理黎明兴会见中国两大集团领导人
-
-*2026-12-28 18:13｜更新：2026-12-28 20:39｜Nhan Dan Online*
-
-在中国广西壮族自治区桂林市出席湄公河—澜沧江合作第五次领导人会议期间，越南政府总理黎明兴12月28日下午会见了中国从事交通运输、物流和发动机制造领域两家大型企业的领导人。
-
-据越通社驻中国记者报道，会见时，玉柴集团党委书记、董事长李汉阳表示，玉柴是中国最大的发动机制造企业之一，自1997年进入越南市场以来，该集团为越南市场提供19万多台发动机，应用于卡车、客车、工程机械、农业机械、船舶和发电设备等领域。特别是玉柴与金龙汽车在顺化合作建设的汽车发动机生产制造厂，已达到世界领先的高度自动化水平。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfC1t3WLXjqDOsr5uC_aOx94olFkMIDmsnnUBgDffcyk71AK2-9j3Pujrf78B386rHHft4RfNeFzr9iLIMYGuhEk%2Fbfce19d3-16fa-421a-b900-d922440012b1-1-201-a.jpg.avif&q=75"></div><p align="center"><em>越南政府总理黎明兴会见玉柴集团党委书记、董事长李汉阳。</em></p>
-
-李汉阳先生感谢越南政府及有关部门长期以来给予的支持和有效协助，并强调，玉柴将继续扩大与越南的合作，实施绿色、智能、现代化、先进的工业项目，同时分享经验、转让技术并开展人才培养合作等。
-
-越南政府总理黎明兴高度评价玉柴在越南的经营和合作成果，认为这些成果为推动越南与广西在工业生产领域开展务实合作作出了贡献。黎明兴总理表示，近年来，越中两国经贸、投资合作持续强劲发展，已成为两国关系的重要支柱之一，其中广西发挥着十分重要的作用。
-
-越南正在大力转变发展模式，以科技、创新和数字化转型作为基础动力，提高经济的生产率、质量、效益和竞争力；优先吸引高质量投资，将技术转让、绿色转型、数字化转型与国内企业合作相结合。越南政府欢迎具有实力、信誉良好、代表中国技术发展水平的中国企业扩大在越南的投资和经营活动。
-
-越南政府总理黎明兴建议玉柴集团充分发挥与越南企业合作取得的成果，扩大在越南的生产制造和产品研发活动，并与技术转让相结合，尤其是在交通运输、工程机械、农业机械、船舶发动机和发电设备等领域；研究在越南投资生产新一代发动机、传动系统、零部件和配件，服务包括东盟在内的市场；开展绿色技术、节能和减排合作；提高本土化率，支持越南企业更深入地参与供应链，提升制造能力、质量标准、管理能力和生产水平；推动拥有适用技术的合作伙伴赴越南投资。
-
-越南政府总理黎明兴强调，越南有关部门将继续关注并为玉柴扩大经营、合作和投资活动创造便利条件，随时听取并解决项目实施过程中出现的困难和障碍。
-
-*同日，越南政府总理黎明兴还会见了北部湾国际港务集团党委书记、董事长胡华平。
-
-胡华平先生表示，该集团在中国企业500强中排名第253位，在港口投资、运营以及多式联运组织方面具有优势；在广西新近投入运营的平陆运河开发和运营中发挥主力作用，并参与发展新国际陆海贸易通道，连接北部湾港口体系与东盟，运输速度大幅提升，成本较以往降低约10%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfHQllVrH09stl7jHBI60ymzyDu3mnInq--63u8y4j3-T%2Fanh4.jpg.avif&q=75"></div><p align="center"><em>越南政府总理黎明兴会见北部湾国际港务集团党委书记、董事长胡华平。</em></p>
-
-该集团与越南海事总公司（VIMC）建立了战略合作关系；已开通39条通往越南的集装箱运输航线，在东盟国家中数量最多。2026年前11个月，通往越南航线的重箱运输量达到18.4万标准箱（TEU），同比增长52%；同时运营前往下龙、岘港的邮轮旅游航线，在2025—2026年邮轮季共执行18个航次，接待游客约3.8万人次。
-
-胡华平先生强调，越南是广西最重要的合作伙伴，也是该集团最大的合作伙伴，是集团开展东盟合作的“重中之重”。他建议越南支持该集团在越南投资、建设和运营海港、仓储及物流设施；发展运输航线，组织双向货源；在港口、物流和电子商务领域应用人工智能（AI）等。
-
-黎明兴总理高度评价该集团近期与越南海事总公司的合作成果，认为这为促进两国贸易往来作出了贡献。中国继续保持越南最大贸易伙伴地位；越南是中国在东盟的最大贸易伙伴，并首次成为中国全球第三大贸易伙伴。越南连续27年成为广西最大的贸易伙伴，双方各项合作活动也取得了显著成效。
-
-黎明兴总理表示，越南正集中发展配套、现代化的战略基础设施，提高竞争力并降低物流成本——这是越南政府2027年的重点优先事项之一。
-
-黎明兴总理认为，广西与越南各地方的合作潜力巨大，并欢迎具有实力和良好信誉的中国企业扩大在越南的投资和经营活动，特别是在符合越南可持续发展需求和中国优势的领域开展合作，实现互利共赢，为按照两国高层领导人达成的共识推动越中合作关系发展作出贡献。
-
-黎明兴总理建议北部湾国际港务集团继续与越南合作伙伴和企业协调配合，务实、高效地开展多式联运和现代物流项目，发挥平陆运河的优势，加强越南港口体系与广西及中国西南地区的连接，发展江海联运网络，拓展经济合作空间，降低物流成本；为越南商品，特别是农产品以最便利的方式和最合理的成本进入中国内地市场创造条件；推动人工智能（AI）、自动化和数字技术应用合作，发展智慧港口、绿色港口，开展人才培训和技术转让。
-
-黎明兴总理强调，越南政府将不断改善投资营商环境，保障外国企业和投资者，包括中国投资者的合法、正当权益。（完）
-
-標籤：中国广西、湄公河—澜沧江合作第五次领导人会议、越南政府总理黎明兴、玉柴集团、李汉阳、北部湾国际港务集团、胡华平、'中国广西、胡华平'
 
 
 ---
@@ -2320,29 +2298,73 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 
 ---
+### 越南政府总理黎明兴会见中国两大集团领导人
+
+*2026-12-28 18:13｜更新：2026-12-28 20:39｜Nhan Dan Online*
+
+在中国广西壮族自治区桂林市出席湄公河—澜沧江合作第五次领导人会议期间，越南政府总理黎明兴12月28日下午会见了中国从事交通运输、物流和发动机制造领域两家大型企业的领导人。
+
+据越通社驻中国记者报道，会见时，玉柴集团党委书记、董事长李汉阳表示，玉柴是中国最大的发动机制造企业之一，自1997年进入越南市场以来，该集团为越南市场提供19万多台发动机，应用于卡车、客车、工程机械、农业机械、船舶和发电设备等领域。特别是玉柴与金龙汽车在顺化合作建设的汽车发动机生产制造厂，已达到世界领先的高度自动化水平。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfC1t3WLXjqDOsr5uC_aOx94olFkMIDmsnnUBgDffcyk71AK2-9j3Pujrf78B386rHHft4RfNeFzr9iLIMYGuhEk%2Fbfce19d3-16fa-421a-b900-d922440012b1-1-201-a.jpg.avif&q=75"></div><p align="center"><em>越南政府总理黎明兴会见玉柴集团党委书记、董事长李汉阳。</em></p>
+
+李汉阳先生感谢越南政府及有关部门长期以来给予的支持和有效协助，并强调，玉柴将继续扩大与越南的合作，实施绿色、智能、现代化、先进的工业项目，同时分享经验、转让技术并开展人才培养合作等。
+
+越南政府总理黎明兴高度评价玉柴在越南的经营和合作成果，认为这些成果为推动越南与广西在工业生产领域开展务实合作作出了贡献。黎明兴总理表示，近年来，越中两国经贸、投资合作持续强劲发展，已成为两国关系的重要支柱之一，其中广西发挥着十分重要的作用。
+
+越南正在大力转变发展模式，以科技、创新和数字化转型作为基础动力，提高经济的生产率、质量、效益和竞争力；优先吸引高质量投资，将技术转让、绿色转型、数字化转型与国内企业合作相结合。越南政府欢迎具有实力、信誉良好、代表中国技术发展水平的中国企业扩大在越南的投资和经营活动。
+
+越南政府总理黎明兴建议玉柴集团充分发挥与越南企业合作取得的成果，扩大在越南的生产制造和产品研发活动，并与技术转让相结合，尤其是在交通运输、工程机械、农业机械、船舶发动机和发电设备等领域；研究在越南投资生产新一代发动机、传动系统、零部件和配件，服务包括东盟在内的市场；开展绿色技术、节能和减排合作；提高本土化率，支持越南企业更深入地参与供应链，提升制造能力、质量标准、管理能力和生产水平；推动拥有适用技术的合作伙伴赴越南投资。
+
+越南政府总理黎明兴强调，越南有关部门将继续关注并为玉柴扩大经营、合作和投资活动创造便利条件，随时听取并解决项目实施过程中出现的困难和障碍。
+
+*同日，越南政府总理黎明兴还会见了北部湾国际港务集团党委书记、董事长胡华平。
+
+胡华平先生表示，该集团在中国企业500强中排名第253位，在港口投资、运营以及多式联运组织方面具有优势；在广西新近投入运营的平陆运河开发和运营中发挥主力作用，并参与发展新国际陆海贸易通道，连接北部湾港口体系与东盟，运输速度大幅提升，成本较以往降低约10%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfHQllVrH09stl7jHBI60ymzyDu3mnInq--63u8y4j3-T%2Fanh4.jpg.avif&q=75"></div><p align="center"><em>越南政府总理黎明兴会见北部湾国际港务集团党委书记、董事长胡华平。</em></p>
+
+该集团与越南海事总公司（VIMC）建立了战略合作关系；已开通39条通往越南的集装箱运输航线，在东盟国家中数量最多。2026年前11个月，通往越南航线的重箱运输量达到18.4万标准箱（TEU），同比增长52%；同时运营前往下龙、岘港的邮轮旅游航线，在2025—2026年邮轮季共执行18个航次，接待游客约3.8万人次。
+
+胡华平先生强调，越南是广西最重要的合作伙伴，也是该集团最大的合作伙伴，是集团开展东盟合作的“重中之重”。他建议越南支持该集团在越南投资、建设和运营海港、仓储及物流设施；发展运输航线，组织双向货源；在港口、物流和电子商务领域应用人工智能（AI）等。
+
+黎明兴总理高度评价该集团近期与越南海事总公司的合作成果，认为这为促进两国贸易往来作出了贡献。中国继续保持越南最大贸易伙伴地位；越南是中国在东盟的最大贸易伙伴，并首次成为中国全球第三大贸易伙伴。越南连续27年成为广西最大的贸易伙伴，双方各项合作活动也取得了显著成效。
+
+黎明兴总理表示，越南正集中发展配套、现代化的战略基础设施，提高竞争力并降低物流成本——这是越南政府2027年的重点优先事项之一。
+
+黎明兴总理认为，广西与越南各地方的合作潜力巨大，并欢迎具有实力和良好信誉的中国企业扩大在越南的投资和经营活动，特别是在符合越南可持续发展需求和中国优势的领域开展合作，实现互利共赢，为按照两国高层领导人达成的共识推动越中合作关系发展作出贡献。
+
+黎明兴总理建议北部湾国际港务集团继续与越南合作伙伴和企业协调配合，务实、高效地开展多式联运和现代物流项目，发挥平陆运河的优势，加强越南港口体系与广西及中国西南地区的连接，发展江海联运网络，拓展经济合作空间，降低物流成本；为越南商品，特别是农产品以最便利的方式和最合理的成本进入中国内地市场创造条件；推动人工智能（AI）、自动化和数字技术应用合作，发展智慧港口、绿色港口，开展人才培训和技术转让。
+
+黎明兴总理强调，越南政府将不断改善投资营商环境，保障外国企业和投资者，包括中国投资者的合法、正当权益。（完）
+
+標籤：中国广西、湄公河—澜沧江合作第五次领导人会议、越南政府总理黎明兴、玉柴集团、李汉阳、北部湾国际港务集团、胡华平、'中国广西、胡华平'
+
+
+---
 ### 越南政府总理黎明兴出席湄公河—澜沧江合作第五次领导人会议开幕式【组图】
 
 *2026-12-28 14:35｜更新：2026-12-28 17:56｜Nhan Dan Online*
 
 12月28日上午，越南政府总理黎明兴出席在中国广西壮族自治区桂林市举行的湄公河—澜沧江合作领导人会议，并发表了讲话。本次会议的主题为“共启金色新十年，共绘合作新图景”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEz6LeWF9RzpoaygLWPKmSLBQHad9_lu94esrfxlnCJt32f903OzQYRSGdme-YSdK9s23lI9z_Is7LU2pr1M0xIviPvE-kz8mNAju3VaEHHKC8GW6zmpU13ryNWykCsYXLQ6f2KP1ugc3n3wbezJQ3lXc%2Fvna-potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-8577.jpg.avif&q=75"></div><p align="center"><em>中国国务院总理李强迎接黎明兴总理前来出席湄公河—澜沧江合作领导人会议。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEz6LeWF9RzpoaygLWPKmSLBQHad9_lu94esrfxlnCJt32f903OzQYRSGdme-YSdK9s23lI9z_Is7LU2pr1M0xIviPvE-kz8mNAju3VaEHHKC8GW6zmpU13ryNWykCsYXLQ6f2KP1ugc3n3wbezJQ3lXc/vna-potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-8577.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国国务院总理李强迎接黎明兴总理前来出席湄公河—澜沧江合作领导人会议。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEz6LeWF9RzpoaygLWPKmSLBQHad9_lu94esrfxlnCJt32f903OzQYRSGdme-YSdK9s23lI9z_Is7LU2pr1M0xIviPvE-kz8mNAju3VaEHHKC8BVHCaZ9Q8ljgfOjM0Qr-DCC_FT0AmgdPYjg29umltRA%2Fvna-potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-5104.jpg.avif&q=75"></div><p align="center"><em>越南政府总理黎明兴出席湄公河—澜沧江合作第五次领导人会议。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEz6LeWF9RzpoaygLWPKmSLBQHad9_lu94esrfxlnCJt32f903OzQYRSGdme-YSdK9s23lI9z_Is7LU2pr1M0xIviPvE-kz8mNAju3VaEHHKC8BVHCaZ9Q8ljgfOjM0Qr-DCC_FT0AmgdPYjg29umltRA/vna-potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-5104.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴出席湄公河—澜沧江合作第五次领导人会议。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEz6LeWF9RzpoaygLWPKmSLBQHad9_lu94esrfxlnCJt32f903OzQYRSGdme-YSdK9s23lI9z_Is7LU2pr1M0xIviPvE-kz8mNAju3VaEHHKC8EY4723m2IMXQh6C0Hj7YgvwE_7u40IWZL5R1M2OXY1s%2Fvna-potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-6056.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEz6LeWF9RzpoaygLWPKmSLBQHad9_lu94esrfxlnCJt32f903OzQYRSGdme-YSdK9s23lI9z_Is7LU2pr1M0xIviPvE-kz8mNAju3VaEHHKC8EY4723m2IMXQh6C0Hj7YgvwE_7u40IWZL5R1M2OXY1s/vna-potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-6056.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEz6LeWF9RzpoaygLWPKmSLBQHad9_lu94esrfxlnCJt32f903OzQYRSGdme-YSdK9s23lI9z_Is7LU2pr1M0xIviPvE-kz8mNAju3VaEHHKC8GW6zmpU13ryNWykCsYXLQ3ifHpB4JKePTQGCbE_bD94%2Fvna-potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-806.jpg.avif&q=75"></div><p align="center"><em>湄公河—澜沧江合作第五次领导人会议场景。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEz6LeWF9RzpoaygLWPKmSLBQHad9_lu94esrfxlnCJt32f903OzQYRSGdme-YSdK9s23lI9z_Is7LU2pr1M0xIviPvE-kz8mNAju3VaEHHKC8GW6zmpU13ryNWykCsYXLQ3ifHpB4JKePTQGCbE_bD94/vna-potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-806.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>湄公河—澜沧江合作第五次领导人会议场景。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEzwtyO7CrTwmWYGIBpObQQniHmUQDayX5J0eJg-eXul2oEZYN7Txm6oGcC4ZPt65AxJyRiwyW2SKlEk7HilGMCiEWePt4WJXjxUR9kGg2EvGHpCk1RNfCdzf9gd5gFU7d6Q%2Fvna-potal-thu-tuong-le-minh-hung-tham-du-phien-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEzwtyO7CrTwmWYGIBpObQQniHmUQDayX5J0eJg-eXul2oEZYN7Txm6oGcC4ZPt65AxJyRiwyW2SKlEk7HilGMCiEWePt4WJXjxUR9kGg2EvGHpCk1RNfCdzf9gd5gFU7d6Q/vna-potal-thu-tuong-le-minh-hung-tham-du-phien-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEzwtyO7CrTwmWYGIBpObQQniHmUQDayX5J0eJg-eXul2oEZYN7Txm6oGcC4ZPt65AxJyRiwyW2SKlEk7HilGMCiGPLU88qQ3JcgkfVVmiDAmHHkO3i02eaoDnB-9VyY4dbg%2Fvna-potal-thu-tuong-le-minh-hung-tham-du-phien-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-414.jpg.avif&q=75"></div><p align="center"><em>中国国务院总理李强在会议开幕上致辞。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEzwtyO7CrTwmWYGIBpObQQniHmUQDayX5J0eJg-eXul2oEZYN7Txm6oGcC4ZPt65AxJyRiwyW2SKlEk7HilGMCiGPLU88qQ3JcgkfVVmiDAmHHkO3i02eaoDnB-9VyY4dbg/vna-potal-thu-tuong-le-minh-hung-tham-du-phien-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-414.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国国务院总理李强在会议开幕上致辞。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEz6LeWF9RzpoaygLWPKmSLBQHad9_lu94esrfxlnCJt32f903OzQYRSGdme-YSdK9s23lI9z_Is7LU2pr1M0xIviPvE-kz8mNAju3VaEHHKC8qG7nszhIqdEIiZrb2NIRpx1tvSdvASYyqcCiRiCcfZg%2Fvna-potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-1696.jpg.avif&q=75"></div><p align="center"><em>黎明兴总理在会上发表讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEz6LeWF9RzpoaygLWPKmSLBQHad9_lu94esrfxlnCJt32f903OzQYRSGdme-YSdK9s23lI9z_Is7LU2pr1M0xIviPvE-kz8mNAju3VaEHHKC8qG7nszhIqdEIiZrb2NIRpx1tvSdvASYyqcCiRiCcfZg/vna-potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-1696.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎明兴总理在会上发表讲话。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEzwtyO7CrTwmWYGIBpObQQniHmUQDayX5J0eJg-eXul2oEZYN7Txm6oGcC4ZPt65AxJyRiwyW2SKlEk7HilGMCiEd1v-xEnoQxJDDKYLhhZsusdhUCvw7WftUTj2eutdY1Q%2Fvna-potal-thu-tuong-le-minh-hung-tham-du-phien-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-9105.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEzwtyO7CrTwmWYGIBpObQQniHmUQDayX5J0eJg-eXul2oEZYN7Txm6oGcC4ZPt65AxJyRiwyW2SKlEk7HilGMCiEd1v-xEnoQxJDDKYLhhZsusdhUCvw7WftUTj2eutdY1Q/vna-potal-thu-tuong-le-minh-hung-tham-du-phien-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-9105.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEz6LeWF9RzpoaygLWPKmSLBQHad9_lu94esrfxlnCJt32f903OzQYRSGdme-YSdK9s23lI9z_Is7LU2pr1M0xIviPvE-kz8mNAju3VaEHHKC8GW6zmpU13ryNWykCsYXLQ1CpJamsMIztaYZe1QeZrgU%2Fvna-potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-854.jpg.avif&q=75"></div><p align="center"><em>泰国总理阿努廷·查恩维拉库尔向越南政府总理黎明兴移交湄公河—澜沧江合作领导人会议共同主席国职责。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEz6LeWF9RzpoaygLWPKmSLBQHad9_lu94esrfxlnCJt32f903OzQYRSGdme-YSdK9s23lI9z_Is7LU2pr1M0xIviPvE-kz8mNAju3VaEHHKC8GW6zmpU13ryNWykCsYXLQ1CpJamsMIztaYZe1QeZrgU/vna-potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-854.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国总理阿努廷·查恩维拉库尔向越南政府总理黎明兴移交湄公河—澜沧江合作领导人会议共同主席国职责。</em></p>
 
 標籤：黎明兴、湄公河、澜沧、湄公河－澜沧江合作、湄公河—澜沧江合作第五次领导人会、'黎明兴、湄公河—澜沧江合作第五次领导人会'
 
@@ -2354,7 +2376,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 12月29日，越南驻埃及大使阮南阳与埃及国防部国防武官事务机构负责人穆罕默德·科塔特（Mohamed Kotat）少将举行工作会晤，旨在推动两国安全和国防合作，特别是推进越南在开罗设立国防武官处的进程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQJmTpDOgJi0hKnI7OsqTxkqYg5qkzps_kqBeYaZwRJkw%2Fcairo.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQJmTpDOgJi0hKnI7OsqTxkqYg5qkzps_kqBeYaZwRJkw/cairo.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 会晤中，双方就近期越南与埃及安全和国防合作情况交换意见，其中包括由埃及军工生产部部长萨拉赫·苏莱曼·贡布拉特（Salah Soliman Gomblat）率领的该部代表团不久前访问越南并出席第三届越南国际防务展（2026年12月10日至13日）。
 
@@ -2372,7 +2394,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-30 16:21｜更新：2026-12-30 18:49｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi8PEvhd17Lo689budfFVKjSEKteaMYdV0_HxCXS1yQJQ%2Fngoai-giao.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi8PEvhd17Lo689budfFVKjSEKteaMYdV0_HxCXS1yQJQ/ngoai-giao.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越共十四大对外路线实施的第一年——2026年即将结束。在这一年，越南对外工作呈现出积极主动、坚定自信、务实高效的亮丽图景。尽管全球地缘政治形势风云变幻、难以预料，越南外交仍为维护和平稳定环境、提升国家国际地位作出了重要贡献。
 
@@ -2650,7 +2672,7 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 作为指导委员会常设协助机构，越南外交部在会上介绍了筹备工作及方案实施方向。其中，“2027年越老团结友好年”开幕式预计于2027年1月在河内举行，届时越老两党、两国高层领导人将出席活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_d2uvWZlcj_DXbE4L-SLr7d%2F9-9596.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_d2uvWZlcj_DXbE4L-SLr7d/9-9596.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 指导委员会成员就纪念活动组织计划、各部门与地方间的协同配合、高层代表团互访、新闻宣传、文化交流、民间外交以及经费和后勤保障等议题进行了深入交流。与会意见就实施方向达成一致，并提出了确保工作进度与质量的切实举措。
 
@@ -2682,7 +2704,7 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 范嘉足副总理还指出，要发挥国内市场优势，为越南企业和品牌进一步拓展国际市场创造条件；同时高度重视青年企业家提出的保护拥有50多年历史的越南品牌这一问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_dgaXLTaH8DbMvIBXwjvQwkpCk1RNfCdzf9gd5gFU7d6Q%2Fvnanet-tuc.jpg.avif&q=75"></div><p align="center"><em>越共中央政治局委员、政府常务副总理范嘉足向越南青年企业家协会赠送纪念品。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_dgaXLTaH8DbMvIBXwjvQwkpCk1RNfCdzf9gd5gFU7d6Q/vnanet-tuc.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央政治局委员、政府常务副总理范嘉足向越南青年企业家协会赠送纪念品。（图片来源：越通社）</em></p>
 
 越共中央委员、胡志明共产主义青年团中央委员会第一书记裴光辉表示，越南私营经济论坛打造了一个开放的对话平台，将生产经营实践中的问题与政策制定和完善过程联系起来。值得肯定的是，青年企业家群体不仅反映企业面临的困难和障碍，还主动开展研究、建言献策、提出解决方案，展现出愿与党和国家携手解决国家发展进程中所面临问题的积极态度。
 
@@ -2890,7 +2912,7 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 值此出席湄公河—澜沧江合作第五次领导人会议之际，12月28日下午，越南政府总理黎明兴在中国广西壮族自治区桂林市，与中国国务院总理李强举行会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo36Dt7GpDCXlA_GG84ueuBAHkO3i02eaoDnB-9VyY4dbg%2F01-7055.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo36Dt7GpDCXlA_GG84ueuBAHkO3i02eaoDnB-9VyY4dbg/01-7055.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社驻中国记者报道，会谈中，政府总理黎明兴表示，很高兴以政府总理身份首次访问中国，并与中国总理李强举行首次直接会谈。黎明兴总理祝贺中国成功举办湄澜合作第五次领导人会议，高度评价中国在落实第十五个五年经济社会发展规划开局之年取得的全面成就，肯定中国继续对全球发展、安全、文明和治理问题作出日益重要的贡献。
 
@@ -2924,7 +2946,7 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 12月28日，越共中央总书记、国家主席苏林在河内主持与中央政策与战略部及有关机构的工作会议，讨论制定“国家自主战略”方案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3ZQ7VJMvlgFytIoVg2GSUgHkO3i02eaoDnB-9VyY4dbg%2F01-9484.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3ZQ7VJMvlgFytIoVg2GSUgHkO3i02eaoDnB-9VyY4dbg/01-9484.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 苏林总书记、国家主席在会议总结讲话中，对中央政策与战略部及有关机构在短时间内积极主动制定提纲并完成综合报告草案给予充分肯定和表彰。
 
@@ -3070,7 +3092,7 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 *2026-12-24 22:39｜更新：2026-12-24 22:58｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iv1Mu23wYZtyG8SWcgQ2MwHkO3i02eaoDnB-9VyY4dbg%2F2412laocai.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iv1Mu23wYZtyG8SWcgQ2MwHkO3i02eaoDnB-9VyY4dbg/2412laocai.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 12月23日，老街省文学艺术联合会在河内升龙皇城世界遗产区举行2026年第二届“老街——西北地区多彩风情汇聚之地”艺术摄影大赛摄影展开幕暨颁奖仪式。
 
@@ -3094,7 +3116,7 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 *2026-12-24 19:12｜更新：2026-12-24 20:19｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2qEHY8YHmxC1W4XQv_izHFMZc-v8w4SJUMU-QZGGNmig%2F8x0a6069.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2qEHY8YHmxC1W4XQv_izHFMZc-v8w4SJUMU-QZGGNmig/8x0a6069.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 著名舞蹈诗剧《只此青绿》（The Journey of a Legendary Landscape Painting）将首次亮相越南，于2027年1月12日至15日在河内还剑湖剧院演出5场。
 
@@ -3146,7 +3168,7 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 据组委会介绍，此次活动吸引了来自该地区6个省市的近500名艺人和演员参与演出，为当地民众和游客献上了精彩纷呈的表演。多项极具特色、富有传统文化印记的活动给国内外公众留下了深刻印象，如“中部—西原地区各民族传统服饰”展览、“土锦之路”展示空间以及6个地方的传统服饰展演等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmftS_GUKGMJY5CdT91CNjLQOs6ISrBoFVI4vC_OA_vHPyIaYl3EGtIVPGHcwaKcbIcXNbmbk7OY3g1gO5xCbq1VPkA-txEqu7uVjlcewqk59qwemvTq9hVs3UPhhnD2ats_oXAEmxXzwY2ObzLcHzkJYsglQPrULzJtC7nEzmLx5%2Fvnanet-potal-be-mac-le-hoi-ton-vinh-trang-phuc-van-hoa-tho-cam-cac-dan-toc-mien-trung-tay-nguyen.jpg.avif&q=75"></div><p align="center"><em>2026年越南土锦文化节闭幕会令人印象深刻。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmftS_GUKGMJY5CdT91CNjLQOs6ISrBoFVI4vC_OA_vHPyIaYl3EGtIVPGHcwaKcbIcXNbmbk7OY3g1gO5xCbq1VPkA-txEqu7uVjlcewqk59qwemvTq9hVs3UPhhnD2ats_oXAEmxXzwY2ObzLcHzkJYsglQPrULzJtC7nEzmLx5/vnanet-potal-be-mac-le-hoi-ton-vinh-trang-phuc-van-hoa-tho-cam-cac-dan-toc-mien-trung-tay-nguyen.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年越南土锦文化节闭幕会令人印象深刻。</em></p>
 
 林同省人民委员会副主席丁文俊在闭幕式上发表讲话时强调，本届联欢会及文化节框架内的系列活动生动讲述了各民族群体的渊源、风俗以及奋发向上的渴望。此次活动还有助于加强各地方之间的联系，共同向国际友人推广越南文化特色。
 
@@ -3162,7 +3184,7 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 越南驻韩国大使武胡近日在韩国首都首尔出席“2026年与外交使团共度圣诞节——感恩与友谊之夜”活动并发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQu3PMvib4b3_nTV6_rqdrI8XG8fCSmVKghKMP9LMzuzQ%2Fhq.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQu3PMvib4b3_nTV6_rqdrI8XG8fCSmVKghKMP9LMzuzQ/hq.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 武胡大使在致辞中强调，圣诞节是一个契机，让大家共同表达对和平、幸福和更加美好未来的期盼，超越国籍、文化和信仰上的差异。外交有助于拉近国家之间的距离，而文化则拉近人与人之间的距离。各国人民之间的相互理解与信任，将为国家间持久友好关系奠定基础。
 
@@ -3330,7 +3352,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 在为期3天的活动中，越南驻斯里兰卡大使馆、旅斯越南人社群以及越南企业、餐厅和展位向斯里兰卡及国际友人推介了30多种来自越南各地的特色美食和产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVTcudmTRPQaPk1dPDdK6_g%2Fsri2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVTcudmTRPQaPk1dPDdK6_g/sri2.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 牛肉河粉、鸡肉河粉吸引了众多嘉宾和游客。（越南驻斯里兰卡大使馆供图）
 
@@ -3349,45 +3371,3 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 参加2026年斯里兰卡国家美食节不仅是推广越南美食的契机，也是旅斯越南人社群心系祖国、弘扬团结精神、增进彼此联系，并肩负起在所在国守护和传播越南文化价值责任的重要机会。（完）
 
 標籤：越南、斯里兰卡、国家美食节、越南展位、推广文化、'越南、推广文化'
-
-
----
-### 瑞典向越南赠送三部经典电影的第二底片及一部珍贵纪录片
-
-*2026-12-22 09:14｜更新：2026-12-22 09:16｜Nhan Dan Online*
-
-瑞典电影学院近日向越南电影学院（VFI）赠送了三部越南经典电影的第二底片（dup negative）以及一部抗美救国战争时期的珍贵纪录片。此次捐赠是在越南电影学院院长黎氏河率团访问瑞典期间举行的，体现了双方对历史记忆的珍视。
-
-访问瑞典期间，越南电影学院代表团查阅了瑞典电影学院档案馆馆藏，并遴选出4部具有代表性的作品，这些作品真实反映了越南的不同历史时期、争取独立与统一的斗争历程，以及国际友人对越南的坚定支持与并肩同行。
-
-在越南驻瑞典王国特命全权大使范氏金花和大使馆负责文化外交的一等秘书郑春兴的见证下，瑞典电影学院领导向越南电影学院领导移交了这4部影片。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_dwMO9l8xUo0_l6MweE3ThZ%2F2.jpg.avif&q=75"></div>
-
-越南电影学院代表团与瑞典电影学院代表合影。（图片来源：VFI）
-
-其中包括两部故事片——越南革命电影的开山之作《同一条江》和《北纬17度线日夜》，以及纪录片《隆安女炮兵队》。在瑞典保存的这些拷贝属于第二底片（dup negative），在与越南国内现有的原始底片（negative）进行比对时具有极其重要的意义，有助于专家研究并修复随时间推移而受损、划伤的胶片片段。
-
-每一格胶片的回归，不仅丰富了国家影像档案库馆藏，更修复了民族无比珍贵的历史记忆碎片。接收工作必须与规范化保存、修复、数字化以及广泛传播相结合，帮助当今一代更加深刻地理解历史，更加珍视和平的价值。
-
-此外，瑞典电影学院还赠送了影片《美国在越南的战争罪行》——这是世界上唯一一部记录1967年在斯德哥尔摩（瑞典）和哥本哈根（丹麦）举行的“罗素国际法庭”审判美帝国主义的珍贵纪录片。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_eGPe7KSTBeTtjneL2HcAgu%2F3.jpg.avif&q=75"></div>
-
-越南电影学院院长了解瑞典电影学院馆藏的涉越影片档案。（图片来源：VFI）
-
-黎氏河院长表示，从海外调研、遴选并迎回电影拷贝是一段需要坚持不懈、密切协作和适当资源投入的历程。每一格胶片的回归，不仅丰富了国家影像档案库馆藏，更修复了民族无比珍贵的历史记忆碎片。接收工作必须与规范化保存、修复、数字化以及广泛传播相结合，帮助当今一代更加深刻地理解历史，更加珍视和平的价值。
-
-访问期间，越南电影学院代表团及院长黎氏河还与瑞典电影学院首席执行官安娜·克罗内曼（Anna Croneman）举行工作会谈。双方就档案机构的组织运营模式、影片征集与保存经验进行了交流，并讨论了在国内外举办馆藏影片展映活动的计划，以让电影遗产更加贴近公众。
-
-此前，12月16日，越南电影学院代表团前往越南驻瑞典大使馆开展工作交流。范氏金花大使和黎氏河院长会见了导演博·奥伦（Bo Öhlén）夫妇，并对他们在保存和捐赠涉越影像资料方面所作出的宝贵贡献致以深切谢意。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_cx5ZnmM8_0Gd0edPuUgQaF%2F4.jpg.avif&q=75"></div>
-
-越南电影学院代表团与越南驻瑞典大使馆座谈，并会见导演博·奥伦夫妇致谢。（图片来源：VFI）
-
-2025年，值此越南南方解放、国家统一50周年之际，导演博·奥伦通过越南驻瑞典大使馆捐赠了一部真实记录1975年4月30日这一历史时刻斯德哥尔摩街头景象的影片。作品生动再现了越南实现和平统一时，瑞典人民沸腾的气氛、激动的心情以及深厚的团结情谊。
-
-该片在越南首映后引起强烈反响，令越南公众深受感动。为表彰这一高尚义举，越南文化、体育与旅游部于2025年向导演博·奥伦授予了“为文化、体育与旅游事业”纪念章。（完）
-
-標籤：瑞士、越南电影学院、经典电影、纪录片、'瑞士、纪录片'

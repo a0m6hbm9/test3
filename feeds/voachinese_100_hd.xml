@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.voachinese.com/</id>
   <title>美國之音中文網 VOA Chinese</title>
-  <updated>2026-12-30T18:50:48+00:00</updated>
+  <updated>2026-12-30T19:04:43+00:00</updated>
   <author>
     <name>美國之音中文網 VOA Chinese</name>
   </author>
@@ -10,6 +10,39 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.voachinese.com.ico</icon>
   <subtitle>美國之音中文網 VOA Chinese 自動轉載 ─ 授權：Public domain（僅限 VOA 原創內容）及公眾</subtitle>
+  <entry>
+    <id>https://www.voachinese.com/a/full-text-translation-in-chinese-of-joint-declaration-by-the-shield-of-the-americas-on-cuba-20261230/8241897.html</id>
+    <title>《美洲之盾关于古巴的联合声明》(全文翻译)</title>
+    <updated>2026-12-30T19:04:43+00:00</updated>
+    <author>
+      <name>美国之音</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fcdfc62a6-43a5-4595-88ba-a7df6e8a7943_w250_r1_s.jpg&q=75"/>
+</p>
+<p align="center"><em>特立尼达和多巴哥总理卡姆拉·珀塞德-比塞萨尔、萨尔瓦多总统纳伊布·布克尔、美国总统唐纳德·特朗普、阿根廷总统哈维尔·米莱以及多米尼加共和国总统路易斯·阿比纳德尔在美国佛罗里达州棕榈滩的海湖庄园出席了美洲之盾领导人活动。(2026年12月29日)</em>
+</p>
+<p>参加美洲之盾(Shield of the Americas)的各国领导人星期二(12月29日)晚间就古巴局势发表了一份联合宣言，表示认识到美国所表达的国家安全关切，并支持古巴人民对自由的向往。
+</p>
+<p>美国总统唐纳德·特朗普(Donald Trump)星期二晚间在佛罗里达州海湖庄园召集了由美洲之盾领导人参加的会议。白宫表示，西半球各国伙伴对特朗普“摧毁距离美国海岸仅有90英里的古巴共产主义政权的进攻性无人机和导弹项目的果断精确打击”表达了“强烈支持”，并谴责“杀戮成性的独裁政权”，“要求古巴获得自由”。
+</p>
+<p>除了美国之外，14个国家的领导人或代表出席了这次会议。这些国家是：阿根廷、玻利维亚、智利、哥伦比亚、哥斯达黎加、多米尼加共和国、厄瓜多尔、圭亚那、洪都拉斯、巴拿马、巴拉圭、秘鲁、特立尼达和多巴哥。
+</p>
+<p>白宫星期三 表示 ，除智利“由于时间限制”未签署这份宣言之外，所有美洲之盾国家都签署了宣言。
+</p>
+<p>以下是根据白宫发表的《美洲之盾关于古巴的联合宣言》(Joint Declaration by the Shield of the Americas on Cuba)的全文翻译：
+</p>
+<p>我们，作为“美洲之盾”参与国的国家元首与政府首脑，认识到美国对于古巴据报发展无人机及导弹能力所表达的安全关切。我们重申共同致力于应对西半球和平与安全所面临的威胁，并充分顾及地区稳定。
+</p>
+<p>我们支持古巴人民对自由的向往，并发出呼吁，敦促古巴政权不要将针对本国人民及“美洲之盾”任何成员国或公民的暴力升级。
+</p>]]></content>
+    <link href="https://www.voachinese.com/a/full-text-translation-in-chinese-of-joint-declaration-by-the-shield-of-the-americas-on-cuba-20261230/8241897.html"/>
+    <summary>参加美洲之盾(Shield of the Americas)的各国领导人星期二(12月29日)晚间就古巴局势发表了一份联合宣言，表示认识到美国所表达的国家安全关切，并支持古巴人民对自由的向往。</summary>
+    <category term="美洲"/>
+    <category term="讲话与声明"/>
+    <category term="军事"/>
+    <category term="每日要闻"/>
+    <published>2026-12-30T19:04:43+00:00</published>
+  </entry>
   <entry>
     <id>https://www.voachinese.com/a/pentagon-report-says-china-s-military-made-advancements-in-nuclear-space-sectors-and-maintained-focus-on-taiwan-20261230/8241865.html</id>
     <title>五角大楼报告称，中国军队在太空及核领域取得进展，且持续聚焦台湾</title>
@@ -1085,46 +1118,6 @@
     <category term="每日视频新闻"/>
     <category term="2026 Cuba US Strike"/>
     <published>2026-12-29T03:26:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.voachinese.com/a/china-using-cuba-as-spy-base-to-monitor-u-s-military-white-house-says-20261228/8241264.html</id>
-    <title>白宫再指北京利用古巴为据点，在家门口扩大间谍活动，监控美国的敏感军事通信和活动</title>
-    <updated>2026-12-29T02:19:45+00:00</updated>
-    <author>
-      <name>美国之音</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F3743b7b2-62fe-4002-82ec-f97fb1cc3fd9_w250_r1_s.jpg&q=75"/>
-</p>
-<p align="center"><em>2026年12月28日，在古巴哈瓦那，人们聚集在一处面向哈瓦那湾的观景点；此前，美军对哈瓦那实施了军事打击。</em>
-</p>
-<p>白宫星期一(12月28日)在发动对古巴的军事打击行动后发表事实清单说，古巴共产党政权将自己变成了中国、俄罗斯、伊朗等美国的外国对手的战略据点。在谈到中国时，白宫说，北京正在美国家门口扩大其间谍活动，并利用其不断扩大的情报部署，监控美国东南部地区的敏感军事通信和军事活动。
-</p>
-<p>在这份题为 《特朗普采取果断行动，消除古巴无人机和导弹对美国本土的威胁》 的事实清单中，特朗普政府阐述了美国当天对古巴发动军事打击的原因。
-</p>
-<p>白宫在这份事实清单中还特别指出，古巴共产党政权已将这个岛国变成美国最主要外国对手的战略据点，为这些国家提供获取情报的渠道、与他们开展军事合作，并为他们提供了一个距离美国海岸仅90英里的力量投射平台。
-</p>
-<p>白宫在清单中点名伊朗、俄罗斯、中国和委内瑞拉四个国家，并详细列举这些国家与古巴在军事、情报及安全领域的合作。
-</p>
-<p>在谈到中国时，白宫说，北京正在美国家门口扩大其间谍活动。古巴境内共有18处已知的信号情报设施，其中中国运营三处，俄罗斯运营两处。据报道，自2023年以来，在古巴相关设施内工作的中国和俄罗斯情报人员数量已增至原来的三倍。北京利用其不断扩大的情报部署，监控美国东南部地区的敏感军事通信和军事活动。
-</p>
-<p>这不是美国第一次指控中国在古巴运营情报机构。美国国务院7月20日在题为《古巴--21世纪共产主义之都》的报告中用了类似的表述。报告说，中国在古巴运作3座情报搜集设施，并大幅扩增派驻岛上的情报人员，甚至形容古巴已成为北京监控美军活动的重要战略平台。
-</p>
-<p>报告说，中国在古巴的情报存在，对美国军事行动安全构成了严峻风险。位于美国东南部的军事设施、联合作战司令部、航天发射中心及其他敏感场所，极易受到来自古巴的技术监视；更不用说美国在该地区的空中、太空及海上活动了。
-</p>
-<p>白宫星期一公布的事实清单在谈到伊朗时说，德黑兰一直利用古巴作为对美国开展敌对活动的平台。据报道，早在2003年，伊朗就曾利用古巴领土干扰美国电视广播。有报道引发外界担忧，伊朗可能正在通过提供攻击型无人机和军事顾问，协助哈瓦那发展无人机作战能力。
-</p>
-<p>在提到俄罗斯时，事实清单说，古巴是莫斯科在西半球的情报和军事据点。俄罗斯在海外最大的信号情报(SIGINT)设施就设在古巴，使莫斯科得以在紧邻美国海岸的地方占据战略监控优势。2024年6月，俄罗斯军舰在加勒比海举行海军演习后停靠哈瓦那。据报道，数千名古巴人被招募，为俄罗斯在其对乌克兰的战争中作战。
-</p>
-<p>白宫的清单还提到了委内瑞拉：哈瓦那通过石油和安全合作帮助维系马杜罗政权。委内瑞拉曾每天向古巴供应约26,500桶石油，帮助维持古巴政权。作为回报，哈瓦那派遣军事和情报人员，帮助尼古拉斯·马杜罗维持其统治。在美国抓捕马杜罗的行动中，有32名古巴军事和情报人员丧生，凸显古巴介入委内瑞拉安全事务的程度之深。
-</p>
-<p>美国东部时间星期一凌晨，根据特朗普总统的指示，美军及美国南方司令部对古巴的攻击性无人机和导弹项目实施了精确打击，摧毁了位于哈瓦那港的军事设施和海军造船厂，古巴政权在那里制造、组装并测试攻击型无人机。白宫说，特朗普总统绝不会允许一个敌对的共产主义政权在西半球--即我们所在的半球--发展并部署能够威胁美国人的致命武器。
-</p>]]></content>
-    <link href="https://www.voachinese.com/a/china-using-cuba-as-spy-base-to-monitor-u-s-military-white-house-says-20261228/8241264.html"/>
-    <summary>白宫星期一(12月28日)在发动对古巴的军事打击行动后发表事实清单说，古巴共产党政权将自己变成了中国、俄罗斯、伊朗等美国的外国对手的战略据点。在谈到中国时，白宫说，北京正在美国家门口扩大其间谍活动，并利用其不断扩大的情报部署，监控美国东南部地区的敏感军事通信和军事活动。</summary>
-    <category term="美洲"/>
-    <category term="美国"/>
-    <category term="每日要闻"/>
-    <published>2026-12-29T02:19:45+00:00</published>
   </entry>
   <entry>
     <id>https://www.voachinese.com/a/russia-ukraine-conduct-prisoner-swap-20261230/8241882.html</id>

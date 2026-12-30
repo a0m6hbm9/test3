@@ -22,11 +22,11 @@ The attacks took place as a large prisoner exchange between Moscow and Kyiv was 
 
 
 ---
-### Watch: Combining life on Kyiv's front line and backstage at the ballet
+### Watch: Ukrainians hope for respite as two-day ceasefire due to begin
 
-*2026-12-30 13:02*
+*2026-12-30 18:33*
 
-Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.
+Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.
 
 
 ---
@@ -94,6 +94,14 @@ Her search for the son she was forced to give up for adoption inspired the Oscar
 
 
 ---
+### Will shops open on New Year's Day and are trains running? Your festive guide
+
+*2026-12-30 02:22*
+
+From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.
+
+
+---
 ### How a horrific accident gave a Hollywood stuntwoman a new purpose
 
 *2026-12-30 05:15*
@@ -102,11 +110,11 @@ Olivia Jackson says she has come to terms with her life-changing injuries.
 
 
 ---
-### Vikings lead thousands in torchlight procession through Edinburgh
+### Watch: Combining life on Kyiv's front line and backstage at the ballet
 
-*2026-12-30 11:54*
+*2026-12-30 13:02*
 
-Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a "river of fire" through the city.
+Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.
 
 
 ---
@@ -118,11 +126,11 @@ Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a 
 
 
 ---
-### New video games and industry trends to watch in 2027
+### Vikings lead thousands in torchlight procession through Edinburgh
 
-*2026-12-30 02:56*
+*2026-12-30 11:54*
 
-Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.
+Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a "river of fire" through the city.
 
 
 ---
@@ -134,19 +142,11 @@ Trump says the US struck a naval facility in Havana after days of speculation th
 
 
 ---
-### Will shops open on New Year's Day and are trains running? Your festive guide
+### New video games and industry trends to watch in 2027
 
-*2026-12-30 02:22*
+*2026-12-30 02:56*
 
-From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.
-
-
----
-### How this year's hot weather affected the sugar in your tea
-
-*2026-12-30 06:06*
-
-How hot weather and drought conditions affected sugar beet production at British Sugar in Newark.
+Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.
 
 
 ---
@@ -238,14 +238,6 @@ Life takes a sudden turn. Two strangers find love and joy while living with Park
 
 
 ---
-### Ruthless Anderson books spot in 11th quarter-final
-
-*2026-12-30 17:08*
-
-Two-time champion Gary Anderson books his place in an 11th PDC World Darts Championship quarter-final with a comfortable win over Daryl Gurney.
-
-
----
 ### 'We'll see if I come back' - Smith's uncertain future
 
 *2026-12-30 15:16*
@@ -270,8 +262,8 @@ Tipperary-born jockey Billy Loughnane has beaten AP McCoy's 24-year record for s
 
 
 ---
-### Bristol City appoint Oxford's Ramsey as head coach
+### Ruthless Anderson books spot in 11th quarter-final
 
-*2026-12-30 17:00*
+*2026-12-30 17:08*
 
-Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.
+Two-time champion Gary Anderson books his place in an 11th PDC World Darts Championship quarter-final with a comfortable win over Daryl Gurney.

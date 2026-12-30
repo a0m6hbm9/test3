@@ -202,7 +202,7 @@ The death toll following the collapse of a house in Leverkusen has risen to eigh
 
 *2026-12-29 20:04*
 
-Chemistry academic Radomir Saicic was the clear winner of Serbia's presidential election. Now, the student-led protest movement faces its first real test: government.
+Chemistry professor Radomir Saicic won a decisive victory in Serbia's presidential election. Now, the student-led protest movement faces its first real test: governing.
 
 標籤：World
 

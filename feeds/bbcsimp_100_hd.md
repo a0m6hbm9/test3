@@ -370,8 +370,6 @@ BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的�
 
 上述這些評論——以及盧比奧一再呼籲「自由的古巴」——讓部分分析人士認為，政府的最終目標可能是政權更迭。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d444/live/fa3ee9e0-0418-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
-
 特朗普過去也曾明確表示，他將拉丁美洲視為美國的勢力範圍，但美國總統在委內瑞拉取得的成果，可能難以在古巴複製。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb8f2%2Flive%2F2bd80d50-0316-11f2-86f1-53db17295282.jpg.webp&q=75"></div><p align="center"><em>德爾西·羅德里格斯身穿白色西裝外套和條紋T卹，坐在金邊椅子上。她旁邊的桌子上放著一面美國國旗。她戴著黑框眼鏡，胸前別著一枚金胸針。</em></p>
@@ -690,8 +688,6 @@ BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的�
 
 9月，舉辦六四悼念活動的支聯會被指「煽動顛覆」案，前主席李卓人、前副主席鄒幸彤及何俊仁分別判囚5年2個月至7年3個月。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d444/live/fa3ee9e0-0418-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
-
 11月，民主派活動人士黃之鋒因「串謀勾結外國勢力」罪被判囚10年。
 
 案件並未畫上句號，除了黎智英外，上述多名被告也提出上訴。
@@ -805,8 +801,6 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 圖像加註文字， 美國常駐聯合國代表邁克·華爾茲將古巴定性為「失敗國家」。
 
 「我們不會容忍就在我們海岸附近出現具備軍事進攻能力的（軍事設施）。」
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d444/live/fa3ee9e0-0418-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
 
 這名美國代表接着呼籲古巴人民「要求獲得自由選擇自己領導人的權利」，並享有與加勒比海其他國家人民同等的自由。
 
