@@ -1,3 +1,13 @@
+### Can AI replace India's traditional astrologers?
+
+*2026-12-30 15:14*
+
+ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?
+
+標籤：World
+
+
+---
 ### Trump has 'strong feeling' Putin wants to end war in Ukraine
 
 *2026-12-30 14:33*
@@ -128,7 +138,7 @@ Exiled Bangladeshi Prime Minister Sheikh Hasina's attempt to return to Dhaka has
 
 
 ---
-### How a new generation of birdwatchers is helping science
+### How a new generation of bird-watchers is helping science
 
 *2026-12-30 07:38*
 
@@ -753,16 +763,6 @@ The partial clearance comes after a legal battle that lasted years. Authorities 
 *2026-12-15 14:35*
 
 Brussels is strengthening the link between preferential trade access and human rights, but questions remain over its willingness to penalize governments that violate international standards.
-
-標籤：World
-
-
----
-### Serbia deals with aftermath of Baric disaster in a power vacuum
-
-*2026-12-15 13:59*
-
-Saturday's deadly blast in Baric has exposed the vulnerabilities of Serbia's defense industry and the challenges facing a country whose longtime rulers have been voted out but whose new leaders have yet to take power.
 
 標籤：World
 

@@ -62,27 +62,27 @@ Her search for the son she was forced to give up for adoption inspired the Oscar
 
 
 ---
-### Santos goalkeeper and baby son die in speedboat accident
-
-*2026-12-30 08:23*
-
-Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.
-
-
----
 ### Man charged with murder of his mother in south-east London
 
-*2026-12-30 13:12*
+*2026-12-30 15:34*
 
 Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.
 
 
 ---
-### Google says cutting-edge AI code stolen in Christmas hack
+### Meta's chief AI officer apologises for using slur and calling humans 'stupid'
 
-*2026-12-30 10:47*
+*2026-12-30 15:32*
 
-The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
+Alexandr Wang apologised for his language and said his comments had been taken "out of context".
+
+
+---
+### Santos goalkeeper and baby son die in speedboat accident
+
+*2026-12-30 08:23*
+
+Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.
 
 
 ---
@@ -174,11 +174,27 @@ A seven-year-old girl was among those killed. Police say they are investigating 
 
 
 ---
-### Eleven-year-old becomes Mongolia's top Buddhist leader
+### 'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help
 
-*2026-12-30 02:07*
+*2026-12-30 13:11*
 
-The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.
+Three commandos were on an afternoon hike on Tryfan when they heard a cry of “help”.
+
+
+---
+### Bishop says more than 30 Christians beheaded in Mozambique
+
+*2026-12-30 15:35*
+
+The latest attacks have drawn condemnation from countries around the world.
+
+
+---
+### Google says cutting-edge AI code stolen in Christmas hack
+
+*2026-12-30 10:47*
+
+The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
 
 
 ---
@@ -187,22 +203,6 @@ The Dalai Lama publicly recognised the child as the latest in the Bogd lineage i
 *2026-12-30 10:02*
 
 Police say a murder investigation is under way after a man is stabbed in Battersea.
-
-
----
-### Isle of Barra faces empty supermarket shelves into the new year as ferries cancelled
-
-*2026-12-30 10:47*
-
-Islanders have faced shortages of milk, bread and fresh produce after bad weather and ferry cancellations left shop shelves bare for more than a week.
-
-
----
-### Corsican crime figure shot dead in French Riviera
-
-*2026-12-30 11:50*
-
-Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.
 
 
 ---
@@ -246,11 +246,11 @@ England will have a discussion about moving Joe Root and Harry Brook higher in t
 
 
 ---
-### 'It seems to be turning' - trailblazer Greaves inspiring both boys and girls
+### 'We'll see if I come back' - Smith's uncertain future
 
-*2026-12-30 13:36*
+*2026-12-30 15:16*
 
-Twenty-two-year-old Beau Greaves is inspiring young girls and boys after making history with her run to the fourth round of the PDC World Championship.
+Former Australia captain Steve Smith says "we'll see if I come back" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series victory.
 
 
 ---
@@ -262,16 +262,16 @@ BBC Sport NI looks at a big year for Irish men's golf in 2027 as Rory McIlroy ey
 
 
 ---
+### 'It seems to be turning' - trailblazer Greaves inspiring both boys and girls
+
+*2026-12-30 13:36*
+
+Twenty-two-year-old Beau Greaves is inspiring young girls and boys after making history with her run to the fourth round of the PDC World Championship.
+
+
+---
 ### The 'next Van Dijk' thriving after Barca and Chelsea setbacks
 
 *2026-12-30 07:43*
 
 Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.
-
-
----
-### 'Be careful what you wish for' - Moyes warns Everton fans
-
-*2026-12-29 23:54*
-
-Everton boss David Moyes warns fans to be "careful what you wish for" after they voiced their frustration at the club's recent poor run of form.

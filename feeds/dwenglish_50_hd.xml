@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-30T14:33:00+00:00</updated>
+  <updated>2026-12-30T15:14:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/can-ai-replace-india-s-traditional-astrologers/a-80321191?maca=en-rss-en-all-1573-rdf</id>
+    <title>Can AI replace India's traditional astrologers?</title>
+    <updated>2026-12-30T15:14:00+00:00</updated>
+    <content type="html"><![CDATA[<p>ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?
+</p>]]></content>
+    <link href="https://www.dw.com/en/can-ai-replace-india-s-traditional-astrologers/a-80321191?maca=en-rss-en-all-1573-rdf"/>
+    <summary>ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?</summary>
+    <category term="World"/>
+    <published>2026-12-30T15:14:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708?maca=en-rss-en-all-1573-rdf</id>
     <title>Trump has 'strong feeling' Putin wants to end war in Ukraine</title>
@@ -154,12 +165,12 @@
     <published>2026-12-30T07:42:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/how-a-new-generation-of-birdwatchers-is-helping-science/a-79808781?maca=en-rss-en-all-1573-rdf</id>
-    <title>How a new generation of birdwatchers is helping science</title>
+    <id>https://www.dw.com/en/how-a-new-generation-of-bird-watchers-is-helping-science/a-79808781?maca=en-rss-en-all-1573-rdf</id>
+    <title>How a new generation of bird-watchers is helping science</title>
     <updated>2026-12-30T07:38:00+00:00</updated>
     <content type="html"><![CDATA[<p>Birdwatching has shed its old-fashioned image and is booming among young people, fueled by social media. The sightings they log are giving scientists valuable data to help protect birds.
 </p>]]></content>
-    <link href="https://www.dw.com/en/how-a-new-generation-of-birdwatchers-is-helping-science/a-79808781?maca=en-rss-en-all-1573-rdf"/>
+    <link href="https://www.dw.com/en/how-a-new-generation-of-bird-watchers-is-helping-science/a-79808781?maca=en-rss-en-all-1573-rdf"/>
     <summary>Birdwatching has shed its old-fashioned image and is booming among young people, fueled by social media. The sightings they log are giving scientists valuable data to help protect birds.</summary>
     <category term="Climate"/>
     <published>2026-12-30T07:38:00+00:00</published>
@@ -548,16 +559,5 @@
     <summary>For kids, presents are meant to be a source of happiness and fun. But some plastic gifts can be a health risk. Here's why.</summary>
     <category term="Science"/>
     <published>2026-12-21T11:20:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf</id>
-    <title>Ukrainian Holodomor survivor, 102, remembers losing family to famine</title>
-    <updated>2026-12-20T19:05:00+00:00</updated>
-    <content type="html"><![CDATA[<p>It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.
-</p>]]></content>
-    <link href="https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf"/>
-    <summary>It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.</summary>
-    <category term="World"/>
-    <published>2026-12-20T19:05:00+00:00</published>
   </entry>
 </feed>

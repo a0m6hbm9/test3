@@ -1938,7 +1938,7 @@ Ignacio 相信，無論是現在的人們或將來的世代，都應該要好好
 
 *2023-08-28 06:00｜更新：2024-01-29 14:28｜Nurbek Bekmurzaev*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180324.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180324-scaled.jpg&q=75"></div>
 
 櫛龍 化石／位於烏蘭巴托的 Hunnu 購物中心（照片由作者提供／經授權使用）
 
@@ -4264,7 +4264,7 @@ Without these fears, there would be no violent reaction to fake news or rumours.
 
 中國也在土耳其注入大量的基礎設施投資。2015年，一個中資財團以9.4億美元收購了土耳其第三大集裝箱 港坎波特港 （Kumport） 65%的股份。2020年1月，另一中國財團試圖以6.88億美元收購 伊斯坦布爾第三號橋 51%的股份，然而最新報道顯示，該交易 尚未 完全落實。這發展可能會破壞中國在土耳其與「一帶一路」倡議相關的基礎設施投資，特別是土耳其政府越來越多地將該橋視為其「中間走廊」倡議的 主要部分 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F08%2FScreen-Shot-2021-08-21-at-17.21.02.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F08%2FScreen-Shot-2021-08-21-at-17.21.02.png&q=75"></div>
 
 Vox報告的截圖，「中國主導全球貿易的萬億美元計劃」。
 

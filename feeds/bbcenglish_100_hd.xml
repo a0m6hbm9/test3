@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T15:10:12+00:00</updated>
+  <updated>2026-12-30T15:35:16+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -91,6 +91,26 @@
     <published>2026-12-30T13:03:45+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o</id>
+    <title>Man charged with murder of his mother in south-east London</title>
+    <updated>2026-12-30T15:34:27+00:00</updated>
+    <content type="html"><![CDATA[<p>Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o"/>
+    <summary>Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.</summary>
+    <published>2026-12-30T15:34:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6877pgrel7jo</id>
+    <title>Meta's chief AI officer apologises for using slur and calling humans 'stupid'</title>
+    <updated>2026-12-30T15:32:19+00:00</updated>
+    <content type="html"><![CDATA[<p>Alexandr Wang apologised for his language and said his comments had been taken "out of context".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6877pgrel7jo"/>
+    <summary>Alexandr Wang apologised for his language and said his comments had been taken "out of context".</summary>
+    <published>2026-12-30T15:32:19+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego</id>
     <title>Santos goalkeeper and baby son die in speedboat accident</title>
     <updated>2026-12-30T08:23:09+00:00</updated>
@@ -99,26 +119,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego"/>
     <summary>Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.</summary>
     <published>2026-12-30T08:23:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o</id>
-    <title>Man charged with murder of his mother in south-east London</title>
-    <updated>2026-12-30T13:12:45+00:00</updated>
-    <content type="html"><![CDATA[<p>Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o"/>
-    <summary>Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.</summary>
-    <published>2026-12-30T13:12:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw3dd82971jgo</id>
-    <title>Google says cutting-edge AI code stolen in Christmas hack</title>
-    <updated>2026-12-30T10:47:35+00:00</updated>
-    <content type="html"><![CDATA[<p>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo"/>
-    <summary>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.</summary>
-    <published>2026-12-30T10:47:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm79982l7r3yo</id>
@@ -231,14 +231,34 @@
     <published>2026-12-30T11:30:30+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o</id>
-    <title>Eleven-year-old becomes Mongolia's top Buddhist leader</title>
-    <updated>2026-12-30T02:07:07+00:00</updated>
-    <content type="html"><![CDATA[<p>The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.
+    <id>https://www.bbc.co.uk/news/articles/cwm22j2y36jyo</id>
+    <title>'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help</title>
+    <updated>2026-12-30T13:11:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Three commandos were on an afternoon hike on Tryfan when they heard a cry of “help”.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o"/>
-    <summary>The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.</summary>
-    <published>2026-12-30T02:07:07+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cwm22j2y36jyo"/>
+    <summary>Three commandos were on an afternoon hike on Tryfan when they heard a cry of “help”.</summary>
+    <published>2026-12-30T13:11:10+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o</id>
+    <title>Bishop says more than 30 Christians beheaded in Mozambique</title>
+    <updated>2026-12-30T15:35:16+00:00</updated>
+    <content type="html"><![CDATA[<p>The latest attacks have drawn condemnation from countries around the world.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o"/>
+    <summary>The latest attacks have drawn condemnation from countries around the world.</summary>
+    <published>2026-12-30T15:35:16+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw3dd82971jgo</id>
+    <title>Google says cutting-edge AI code stolen in Christmas hack</title>
+    <updated>2026-12-30T10:47:35+00:00</updated>
+    <content type="html"><![CDATA[<p>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo"/>
+    <summary>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.</summary>
+    <published>2026-12-30T10:47:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o</id>
@@ -249,26 +269,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o"/>
     <summary>Police say a murder investigation is under way after a man is stabbed in Battersea.</summary>
     <published>2026-12-30T10:02:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckp88y0j2e47o</id>
-    <title>Isle of Barra faces empty supermarket shelves into the new year as ferries cancelled</title>
-    <updated>2026-12-30T10:47:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Islanders have faced shortages of milk, bread and fresh produce after bad weather and ferry cancellations left shop shelves bare for more than a week.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckp88y0j2e47o"/>
-    <summary>Islanders have faced shortages of milk, bread and fresh produce after bad weather and ferry cancellations left shop shelves bare for more than a week.</summary>
-    <published>2026-12-30T10:47:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c64ggenxepklo</id>
-    <title>Corsican crime figure shot dead in French Riviera</title>
-    <updated>2026-12-30T11:50:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c64ggenxepklo"/>
-    <summary>Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.</summary>
-    <published>2026-12-30T11:50:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm8e00xw37lno</id>
@@ -321,14 +321,14 @@
     <published>2026-12-30T12:00:07+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo</id>
-    <title>'It seems to be turning' - trailblazer Greaves inspiring both boys and girls</title>
-    <updated>2026-12-30T13:36:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Twenty-two-year-old Beau Greaves is inspiring young girls and boys after making history with her run to the fourth round of the PDC World Championship.
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o</id>
+    <title>'We'll see if I come back' - Smith's uncertain future</title>
+    <updated>2026-12-30T15:16:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Former Australia captain Steve Smith says "we'll see if I come back" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series victory.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo"/>
-    <summary>Twenty-two-year-old Beau Greaves is inspiring young girls and boys after making history with her run to the fourth round of the PDC World Championship.</summary>
-    <published>2026-12-30T13:36:29+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o"/>
+    <summary>Former Australia captain Steve Smith says "we'll see if I come back" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series victory.</summary>
+    <published>2026-12-30T15:16:28+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/golf/articles/c63ee1k998ezo</id>
@@ -341,6 +341,16 @@
     <published>2026-12-30T10:32:05+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo</id>
+    <title>'It seems to be turning' - trailblazer Greaves inspiring both boys and girls</title>
+    <updated>2026-12-30T13:36:29+00:00</updated>
+    <content type="html"><![CDATA[<p>Twenty-two-year-old Beau Greaves is inspiring young girls and boys after making history with her run to the fourth round of the PDC World Championship.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo"/>
+    <summary>Twenty-two-year-old Beau Greaves is inspiring young girls and boys after making history with her run to the fourth round of the PDC World Championship.</summary>
+    <published>2026-12-30T13:36:29+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno</id>
     <title>The 'next Van Dijk' thriving after Barca and Chelsea setbacks</title>
     <updated>2026-12-30T07:43:30+00:00</updated>
@@ -349,15 +359,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno"/>
     <summary>Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.</summary>
     <published>2026-12-30T07:43:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o</id>
-    <title>'Be careful what you wish for' - Moyes warns Everton fans</title>
-    <updated>2026-12-29T23:54:57+00:00</updated>
-    <content type="html"><![CDATA[<p>Everton boss David Moyes warns fans to be "careful what you wish for" after they voiced their frustration at the club's recent poor run of form.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o"/>
-    <summary>Everton boss David Moyes warns fans to be "careful what you wish for" after they voiced their frustration at the club's recent poor run of form.</summary>
-    <published>2026-12-29T23:54:57+00:00</published>
   </entry>
 </feed>

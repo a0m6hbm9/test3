@@ -1,3 +1,13 @@
+### Can AI replace India's traditional astrologers?
+
+*2026-12-30 15:14*
+
+ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?
+
+標籤：World
+
+
+---
 ### Trump has 'strong feeling' Putin wants to end war in Ukraine
 
 *2026-12-30 14:33*
@@ -128,7 +138,7 @@ Exiled Bangladeshi Prime Minister Sheikh Hasina's attempt to return to Dhaka has
 
 
 ---
-### How a new generation of birdwatchers is helping science
+### How a new generation of bird-watchers is helping science
 
 *2026-12-30 07:38*
 
@@ -485,13 +495,3 @@ Germany lost the Euro final to France but had plenty to celebrate. Two major fin
 For kids, presents are meant to be a source of happiness and fun. But some plastic gifts can be a health risk. Here's why.
 
 標籤：Science
-
-
----
-### Ukrainian Holodomor survivor, 102, remembers losing family to famine
-
-*2026-12-20 19:05*
-
-It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.
-
-標籤：World

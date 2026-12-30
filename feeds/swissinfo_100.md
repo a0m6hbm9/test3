@@ -1209,3 +1209,15 @@
 美国袭击哈瓦那港口的1处军事设施后，古巴政府透过国营电视台号召民众示威。
 
 美国驻哈瓦那大使馆则透过社群媒体发布声明表示：「鉴于古巴紧张情势升高，所有在古巴的美国公民应就地躲避室内，继续待在外界视线范围外。」
+
+
+---
+### 川普下令攻击哈瓦那军事设施　古巴宣布与美断交
+
+*2026-12-28 14:50｜更新：2026-12-28 15:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606609.jpg%3Fver%3D272e1382&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社哈瓦那28日电） 在美国攻击古巴首都哈瓦那一处军事设施后，古巴今天宣布与美国断交。
+
+古巴外交部长罗德里格斯（Bruno Rodriguez）在哈瓦那举行的记者会上表示：「我谨代表古巴共和国政府，宣布与美国断绝外交关系。」

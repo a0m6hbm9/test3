@@ -18,7 +18,7 @@ The company's chief executive tells staff people who buy the brand's luxury bags
 
 
 ---
-### Russian strikes plunge parts of Ukraine into darkness before New Year truce
+### Russian strikes Ukraine ahead of New Year truce as prisoner swap held
 
 *2026-12-30 12:46*
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.zaobao.com.sg/</id>
   <title>聯合早報（新報業媒體信託 SPH Media）</title>
-  <updated>2026-12-30T23:15:50+08:00</updated>
+  <updated>2026-12-30T23:50:23+08:00</updated>
   <author>
     <name>聯合早報（新報業媒體信託 SPH Media）</name>
   </author>
@@ -11,9 +11,51 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.zaobao.com.sg.ico</icon>
   <subtitle>聯合早報（新報業媒體信託 SPH Media） 自動轉載 ─ 授權：版權屬新報業媒體信託（SPH Media Trust）所有</subtitle>
   <entry>
+    <id>https://www.zaobao.com.sg/news/singapore/story20261230-10227437</id>
+    <title>承包商配置不当 警方两电子服务遭未经授权访问逾200人受影响</title>
+    <updated>2026-12-30T23:50:23+08:00</updated>
+    <author>
+      <name>黄俊贤</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff362e86b0603e8c4008b3f77bcbe8414eefdd2cc00b86e371f51961e6faa2efd%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>警方是在本月26日首次发现有人通过两项电子服务发出大量的查询请求，于是立即采取行动，核实相关情况并阻止这些请求。 （档案照片）</em>
+</p>
+<p>因承包商配置不当，导致警方两项电子服务遭遇未经授权访问，超过200人受影响。当局目前正在联系受影响者，并加强网络安全措施，避免事件重演。
+</p>
+<p>警方星期三（12月30日）晚发文告说，受影响的电子服务平台是电子查询系统网站（EDDIES），以及可疑交易报告办公室的线上通知和通报平台（SONAR）。
+</p>
+<p>公众可通过EDDIES申请驾驶执照、提交上诉，以及查询驾照和交通违例事宜；SONAR则让企业和员工向当局提供不同报告，例如跨境现金流动报告等。
+</p>
+<p>警方是在本月26日首次发现有人通过上述两项电子服务发出大量的查询请求，于是立即采取行动，核实相关情况并阻止这些请求。未经授权者共获取超过200人的个人资料。
+</p>
+<p>EDDIES的未经授权访问发生四次，最早一次在今年10月5日，被窃取的包括个人身份信息、驾照相关资料，以及驾驶记录相关资料；SONAR的未经授权访问则发生在25日和26日，被窃取的包括个人姓名、出生日期、身份证号码、电邮地址，以及公司地址。两个系统内的其他资料则未受到影响。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc866de7a34f4c8f572674474f029ccb7b559b83f163a93a7b31c09331b4e4c6&q=75"/>
+</p>
+<p align="center"><em>职总保健六疗养院访客系统遭入侵 约4000笔个人资料恐外泄</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6ed6b267a2591c739c37d561154ef3e91b31569437fea8ad32d7f5fdcec219b9&q=75"/>
+</p>
+<p align="center"><em>银行公会：银行已加强防御 网安防线若失守 受影响客户将获赔</em>
+</p>
+<p>警方指出，事件是因供应商在配置两项电子服务时出现错误，导致未经授权者得以获取部分资料。相关系统漏洞事后已修复，其他警察电子服务未受影响。“警方正与相关技术团队及供应商合作，加强网络安全措施，防止事件重演。”
+</p>
+<p>警方高度重视这起事件，正通过电邮和手机短信联系受影响的公众，并对事件引起的担忧及不便深表歉意。
+</p>
+<p>“警方将继续坚定履行保护个人资料的责任。”
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/singapore/story20261230-10227437"/>
+    <summary>因承包商配置不当，导致警方两项电子服务遭遇未经授权访问，超过200人受影响。当局目前正在联系受影响者，并加强网络安全措施，避免事件重演。</summary>
+    <category term="新加坡警察部队"/>
+    <category term="警方"/>
+    <category term="网络安全"/>
+    <published>2026-12-30T23:50:23+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261230-10226954</id>
     <title>分散存款减少电子支付 银行用户加强防范</title>
-    <updated>2026-12-30T23:15:32+08:00</updated>
+    <updated>2026-12-30T15:15:32+00:00</updated>
     <author>
       <name>张俊</name>
     </author>
@@ -119,22 +161,22 @@
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261230-10226782</id>
-    <title>巴士滋扰新规生效首三个月 约60人接违例通知</title>
-    <updated>2026-12-30T12:33:39+00:00</updated>
+    <title>巴士滋扰新规生效首三个月 约60违例者被劝导</title>
+    <updated>2026-12-30T15:54:44.239236+00:00</updated>
     <author>
       <name>吴佳芸</name>
     </author>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F288b569314d1745a7b70f92c29ea4b0bd20e593572fc74cf55f8738bb884a73c%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p align="center"><em>一名孩童在巴士上把双脚搁在对面的座位上，工作人员上前劝阻。禁止在公共巴士上滋扰他人的新规生效首三个月，已有约60名乘客收到违例通知。 （取自陆交局脸书）</em>
+<p align="center"><em>一名孩童在巴士上把双脚搁在对面的座位上，工作人员上前劝阻。禁止在公共巴士上滋扰他人的新规生效首三个月，已有约60名乘客因违例而被劝导。 （取自陆交局脸书）</em>
 </p>
-<p>禁止在巴士上滋扰他人的新规生效首三个月，已有约60名乘客收到违例通知。最常见的违例行为包括把脚搁在座位上、在车上饮食，以及大声播放音乐或视频。
+<p>禁止在巴士上滋扰他人的新规生效首三个月，已有约60名乘客因违例而接受劝导。最常见的违例行为包括把脚搁在座位上、在车上饮食，以及大声播放音乐或视频。
 </p>
 <p>陆路交通管理局星期三（12月30日）在 社交媒体发文 公布相关数据，并指出公共巴士业者已加强稽查。
 </p>
 <p>从2026年9月23日起，在公共巴士上大声播放音乐或视频、乱丢垃圾、把脚搁在座位上，以及饮食等行为均属违法，违例者最高可罚款500元。更严重的行为，如在巴士转换站阻碍其他乘客通行，或在巴士、巴士转换站或总站随地大小便，最高可罚5000元。
 </p>
-<p>陆交局贴文所附的照片显示，获授权的公交人员发现乘客用手机大声播放音频或把脚搁在座位上后，即当场发出违例通知单（Administrative Notification of Offence），再交由陆交局进一步调查。
+<p>陆交局贴文所附的照片显示，获授权的公交人员发现乘客用手机大声播放音频或把脚搁在座位上后，发出一张通知单进行劝阻。
 </p>
 <p>陆交局说，许多乘客在逐步熟悉新规的过程中都积极配合。当局现阶段仍以教育为主，引导乘客遵守规定，培养文明乘车的习惯。“对于拒绝配合的乘客，获授权的工作人员将采取执法行动。”
 </p>
@@ -148,14 +190,14 @@
 </p>
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd545e1d90c45c4d6f9d4648cdfa34794fad83a9e7c8eb8bdcea056ad68897a28&q=75"/>
 </p>
-<p align="center"><em>获授权的公交人员发现乘客用手机大声播放音频或把脚搁在座位上后，即当场发出违例通知单，再交由陆交局进一步调查。（取自陆交局脸书）</em>
+<p align="center"><em>获授权的公交人员发现乘客用手机大声播放音频或把脚搁在座位上后，当场发出一张通知单进行劝阻。（取自陆交局脸书）</em>
 </p>
-<p>有权开出违例通知单的公交人员，包括检票员和巴士转换站职员。为避免影响行车安全，巴士车长并未获此授权。
+<p>检票员和巴士转换站职员等公交人员，也有权直接发出劝导通知单（Administrative Notification of Offence），再交由陆交局进一步调查。为避免影响行车安全，巴士车长并未获此授权。
 </p>
 <p>不过，车长仍可根据现有运载条款，劝请乘客停止滋扰他人或扰乱秩序的行为。乘客若不听劝，车长可要求对方下车；若对方拒绝配合，车长可向巴士运作控制中心求助，情况严重时也可报警。
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/news/singapore/story20261230-10226782"/>
-    <summary>禁止在巴士上滋扰他人的新规生效首三个月，已有约60名乘客收到违例通知。最常见的违例行为包括把脚搁在座位上、在车上饮食，以及大声播放音乐或视频。</summary>
+    <summary>禁止在巴士上滋扰他人的新规生效首三个月，已有约60名乘客因违例而接受劝导。最常见的违例行为包括把脚搁在座位上、在车上饮食，以及大声播放音乐或视频。</summary>
     <category term="陆路交通管理局"/>
     <category term="巴士"/>
     <category term="公共交通"/>
@@ -471,37 +513,9 @@
     <published>2026-12-30T17:57:40+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/singapore/story20261230-10225080</id>
-    <title>856号巴士1月底改道 义顺兀兰居民可直达新柔地铁站</title>
-    <updated>2026-12-30T11:29:46.668017+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3da66848769d45a15842e0db4c3ff6cc7032fa873201e4ab4b589d1a8b6882b5%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p>往返兀兰和义顺的856号巴士，将从明年1月31日起改道，让北部居民直达新柔地铁兀兰北站。 （档案照片）
-</p>
-<p>从2027年1月31日起，义顺和兀兰居民可搭乘856号巴士直达新柔地铁兀兰北站。这条巴士路线将改道，途经连接海军部西路和兀兰9道的新兀兰北岸路，并增设两个巴士站。
-</p>
-<p>公共巴士业者星期三（12月30日）在脸书发文宣布，往返兀兰巴士转换站和义顺巴士转换站的856号巴士，将改走新的兀兰北岸路（Woodlands North Coast Road）。新增的两个停靠站分别设在兀兰北站和兀兰北地铁站第二出口外。
-</p>
-<p>目前连接海军部西路和兀兰北地铁站的旧兀兰北岸路届时将停止通车，兀兰北地铁站外现有的巴士站（编号47201）也将停用。
-</p>
-<p>这是继公共交通业者星期二（29日）宣布开辟后，又一项直达新柔地铁兀兰北站的巴士服务。968号巴士同样于2027年1月31日投入服务，方便兀兰和海军部一带的居民前往新柔地铁站。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/singapore/story20261230-10225080"/>
-    <summary>从2027年1月31日起，义顺和兀兰居民可搭乘856号巴士直达新柔地铁兀兰北站。这条巴士路线将改道，途经连接海军部西路和兀兰9道的新兀兰北岸路，并增设两个巴士站。</summary>
-    <category term="巴士"/>
-    <category term="新柔地铁"/>
-    <category term="兀兰"/>
-    <category term="义顺"/>
-    <category term="易塔通"/>
-    <published>2026-12-30T17:39:39+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261230-10227415</id>
     <title>周其仁评上海网约车新规：不必把五人吃的饭集中给三四个人</title>
-    <updated>2026-12-30T23:15:50+08:00</updated>
+    <updated>2026-12-30T15:15:50+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -890,9 +904,52 @@
     <published>2026-12-30T17:19:39+08:00</published>
   </entry>
   <entry>
+    <id>https://www.zaobao.com.sg/news/world/story20261230-10227452</id>
+    <title>国民议会网站遭袭 法总理：AI网袭浪潮前所未见</title>
+    <updated>2026-12-30T23:29:36+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F17e7411a4aa1aec9bdd57178384d3cbd7dd3388e4004011847b1dfd706966e57%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>法国国民议会网站遭网络攻击后，星期三（12月30日）无法访问，另一个提供议会选举信息的关联网站，当天也遭到攻击并离线。 （示意图 / 路透社）</em>
+</p>
+<p>在黑客导致国家议会网站瘫痪后，法国总理勒科尔尼警告，法国正面临“前所未见”的、由人工智能驱动的网络攻击浪潮。
+</p>
+<p>法新社报道，法国国民议会网站遭网络攻击后，星期三（12月30日）无法访问。页面被改为黑色，上面写着“Defaced by0xRuby”（意为被0xRuby篡改）的字样，并配有一幅粉红头发人物的图画。另一个提供议会选举信息的关联网站，当天也遭到攻击并离线。
+</p>
+<p>勒科尔尼星期三在社交媒体上写道：“法国正面临在规模和强度上都前所未见的网络攻击浪潮。人工智能如今使攻击得以按工业规模进行，使我国以及国际伙伴的网络防御能力承受巨大压力。”
+</p>
+<p>12月22日，负责向法国记者签发记者证的机构说，其持有的近15万7000人资料外泄，其中包括在职和退休媒体工作者。
+</p>
+<p>隔天发生的一起国家房地产登记处数据失窃案中，入侵者盗取8100万条房产登记记录，其中包括3500万人的登录资料以及近350万家公司的资料。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb4978bae34570fb41ed01924e92b071f8cf00dea51d23037502a36d655974a5f&q=75"/>
+</p>
+<p align="center"><em>谷歌两款AI模型代码被盗 全球AI安全警钟再响</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fefb00a516b67e2188cd8397d7af1d737872c5d9a4c64ad6e7d38cf3d571b6a6b&q=75"/>
+</p>
+<p align="center"><em>槟州政府证实数据外泄 逾10万大马卡数据疑失窃</em>
+</p>
+<p>专门追踪黑客事件的网站FrenchBreaches指出，针对国民议会网站的攻击，似乎与制造税务登记处数据失窃案的是同一人或同一团伙。
+</p>
+<p>近几个月来，法国多家大型企业和机构接连遇袭，其中最受瞩目的是10月发生的事件， 全国数百家超市的冰柜和冰箱温控器遭远程篡改 ，导致食品变质被迫丢弃。
+</p>
+<p>巴黎方面已将矛头指向伊朗伊斯兰革命卫队；至少另外11个欧洲国家在11月初也通报类似事件。德黑兰则驳斥这个指控“毫无根据”。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/world/story20261230-10227452"/>
+    <summary>在黑客导致国家议会网站瘫痪后，法国总理勒科尔尼警告，法国正面临“前所未见”的、由人工智能驱动的网络攻击浪潮。</summary>
+    <category term="法国"/>
+    <category term="网络袭击"/>
+    <category term="黑客"/>
+    <category term="人工智能"/>
+    <published>2026-12-30T23:29:36+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261230-10227271</id>
     <title>特朗普称已与普京通话 讨论换俘与乌克兰战争</title>
-    <updated>2026-12-30T14:33:24+00:00</updated>
+    <updated>2026-12-30T15:54:44.239236+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -909,14 +966,6 @@
 <p>俄罗斯国防部星期三也说，在美国的斡旋下，俄罗斯与乌克兰当天各交换350名战俘。这是继本月早些时候已有数百人获释返家后，再一次大规模换俘行动。
 </p>
 <p>这次换俘行动展开数小时后，同样由美国斡旋达成的短期新年停火协议即将生效。这个为期48小时的停火，是美国斡旋的三次圣诞与新年停火中的第二次。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ae0f3fbfb80be8e7e9754edbe167b917db75ff400e4da99147d6aa4fc211689&q=75"/>
-</p>
-<p align="center"><em>消息：俄乌预计本周再交换逾千名战俘</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c673c6439e88dc880240375d02de90928dcc38fa671352a40c73ac698942e50&q=75"/>
-</p>
-<p align="center"><em>波兰总理警告俄罗斯企图分化北约成员国</em>
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/news/world/story20261230-10227271"/>
     <summary>美国总统特朗普说，他已与俄罗斯总统普京通话，讨论乌克兰战争以及定于隔天进行的换俘行动。</summary>
@@ -1361,45 +1410,150 @@
     <published>2026-12-30T19:21:41+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20261230-10226533</id>
-    <title>阿联酋下令审讯涉恐袭迪拜航空阿曼籍副机师</title>
-    <updated>2026-12-30T11:05:13+00:00</updated>
+    <id>https://www.zaobao.com.sg/finance/singapore/story20261230-10227448</id>
+    <title>马来亚银行事件源于应用程序弱点 本地其他主要银行系统没有类似问题</title>
+    <updated>2026-12-30T23:37:58+08:00</updated>
     <author>
-      <name>联合早报</name>
+      <name>王阳发</name>
     </author>
-    <content type="html"><![CDATA[<p>阿拉伯联合酋长国总检察长办公室宣布，已下令启动对涉嫌对以色列机场发动自杀式袭击的一名阿联酋迪拜航空（Flydubai）阿曼籍副机师的审讯。
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F66f25ed0674f3acab574b3f2349b668036c6ac43057f6bfc11d2e3e74bb60260%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffde7d05793d052956c373b248753676e17e851a1673f11f203a771b8e4fcd964%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+<p align="center"><em>上星期马来亚银行（新加坡）网银平台遭入侵，约1160名客户受影响，当中138人的户头被转走共22万7000元，引发关注。 （海峡时报）</em>
 </p>
-<p>图为12月3日，一架飞往迪拜的阿联酋迪拜航空（Flydubai）波音737 MAX 9客机，在以色列本古里安机场准备起飞。 （法新社）
+<p>调查确认 马来亚银行 （新加坡）（Maybank Singapore）事件源于特定应用程序的弱点， 新加坡金融管理局 （MAS）与 新加坡网络安全局 （CSA）正携手各金融机构，以强化网络防御。
 </p>
-<p>阿拉伯联合酋长国总检察长办公室宣布，已下令启动对的一名阿联酋迪拜航空（Flydubai）阿曼籍副机师的审讯。
+<p>上星期马来亚银行（新加坡）网银平台遭入侵，约1160名客户受影响，当中138人的户头被转走共22万7000元，引发关注。
 </p>
-<p>路透社报道，阿联酋检方星期三（12月30日）宣布这个最新进展。这名副机师将面对劫机、企图谋杀以及宣扬恐怖主义等控状。
+<p>新加坡网络安全局与新加坡金融管理局星期三（12月30日）晚上发布联合文告说，经调查确认，马来亚银行（新加坡）近期发生的 网络安全 事件，源于马来亚银行自有个人网上银行应用程序在身份验证流程中存在的特定漏洞。
 </p>
-<p>今年9月，这名副机师在一架从迪拜飞往特拉维夫机场的客机上，用斧头袭击机长，并企图让飞机撞入本古里安机场的一座航站楼，所幸机长和机上乘客英勇反抗制服歹徒，最终避免一场灾难。
+<p>网络安全局与金管局调查发现，马来亚银行身份验证流程中存在一处漏洞，被攻击者利用来发起交易。随后，另一处漏洞又使得攻击者得以绕过“双重身份验证”机制，这个机制本应作为一道安全防线，用于核实交易请求是否确实由账户持有人本人发起。
 </p>
-<p>阿联酋此前已将这起事件定性为恐怖袭击。虽然官方一直没有正式公布副机师的身份，但多家媒体均引述消息报道，他是阿曼公民哈马米（Hammam al-Hammami）。
+<p>这些漏洞导致攻击者成功实施了未经授权的交易。经新加坡其他主要银行排查，它们各自的网上银行及手机银行应用程序中均未发现类似漏洞。
 </p>
-<p>自这起未遂袭击发生以来，以色列已收紧对飞往以色列或飞越其领空的外国航空公司机组人员的审查和国籍规定。
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb69126c93bb7cb694e45543cf0f5ce68fdd7de8d725c433801f9ed289abf5c88&q=75"/>
 </p>
-<p>以媒：迪拜航空副机师原计划驾机撞向以机场航站楼
+<p align="center"><em>马来亚银行新加坡分行发生网安事件 138名客户损失22万7000元</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb22280163d4a64568b8a2aa9cec722330564f95beccf9b0eb966db675bd3bcb5&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F22224a8257cca2b2ff81f58f233c9b87f06fb6592cfa8c3589865df94c6505d1&q=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1a6ce408cfdae93f694202b4a4f6e70ba05ed9f7474c2c69e865ce09ddee9430&q=75"/>
+<p align="center"><em>分散存款减少电子支付 银行用户加强防范</em>
 </p>
-<p align="center"><em>阿联酋证实迪拜航空事故为恐怖袭击</em>
+<p>文告说，马来亚银行现已针对上述薄弱环节采取补救措施，并正与网络安全服务提供商合作，在恢复个人网上银行服务前对系统进行进一步测试。马来亚银行已迅速赔偿受影响客户因未经授权交易而造成的损失。此外，为进一步保障客户账户安全，马来亚银行还要求受影响客户前往银行支行重置数码银行凭证。
 </p>
-<p>本月初，迪拜航空在因这起袭击事件停飞两个多月后，已恢复飞往以色列的航班。
+<p>金管局和网络安全局表示“充分理解公众对近期网络安全事件的关切”。金融机构有责任维护自身系统安全并保护客户利益。金管局和网络安全局将继续与各金融机构密切合作，加强网络安全防御以应对不断演变的网络威胁。具体措施包括强化安全监控，以及利用人工智能辅助的网络安全测试，从而在漏洞被利用之前及时发现并予以修复。
+</p>
+<p>作为防范数码银行及支付服务可能出现临时中断的一项预防措施，金管局和网络安全局建议公众准备多种支付方式，例如PayNow、二维码支付、NETS借记支付、信用卡、电子钱包或现金，以便在常用支付方式暂时无法使用时，仍有其他选择可用。
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20261230-10226533"/>
-    <summary>阿拉伯联合酋长国总检察长办公室宣布，已下令启动对涉嫌对以色列机场发动自杀式袭击的一名阿联酋迪拜航空（Flydubai）阿曼籍副机师的审讯。</summary>
-    <category term="阿联酋"/>
-    <category term="阿曼"/>
-    <category term="以色列"/>
-    <category term="恐怖袭击"/>
-    <published>2026-12-30T19:05:13+08:00</published>
+    <link href="https://www.zaobao.com.sg/finance/singapore/story20261230-10227448"/>
+    <summary>调查确认马来亚银行（新加坡）（Maybank Singapore）事件源于特定应用程序的弱点，新加坡金融管理局（MAS）与新加坡网络安全局（CSA）正携手各金融机构，以强化网络防御。</summary>
+    <category term="马来亚银行"/>
+    <category term="新加坡金融管理局"/>
+    <category term="新加坡网络安全局"/>
+    <category term="网络安全"/>
+    <published>2026-12-30T23:37:58+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/finance/china/story20261230-10227260</id>
+    <title>中经院：台湾明年经济佳 惟须观察美国安法规与资料中心资本支出</title>
+    <updated>2026-12-30T23:27:16+08:00</updated>
+    <author>
+      <name>庄慧良</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf56e6f2e0b9668793200143ea5a270a60e2470e4e45ee5182e045942aefab43%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>受惠于AI（人工智能）出口畅旺，台湾主计总处11月底将2026年经济成长率上修至13.28%，创近半世纪高点。图为台北一处巷弄，背后是地标建筑台北101，摄于12月7日。 （法新社）</em>
+</p>
+<p>台湾中华经济研究院院长连贤明说，台湾明年经济仍可望有不错的表现，但必须观察美国国安法令及 晶片出口管制 的影响，以及全球资料中心大厂是否下修资本支出。
+</p>
+<p>中经院星期三（12月30日）举行“从成本失序到资金考验：供应链风险与AI投资新局”研讨会，连贤明在会前受访时，作上述表示。
+</p>
+<p>受惠于AI（人工智能）出口畅旺，台湾主计总处11月底将2026年经济成长率上修至13.28%， 创近半世纪高点， 中央银行12月中旬进一步上修至13.5%。
+</p>
+<p>连贤明指出，由于AI的强劲需求，台湾今年经济成长超乎预期，明年仍会有不错的表现。但美国期中选举后，明年“第一季须观察美国选后的国安法令变化，第二季还须观察资料中心大厂是否下修资本支出，才会比较确定台湾明年的景气”。
+</p>
+<p>中经院初步评估大厂受到的影响有限，而一些AI伺服器小厂可能受到比较大的冲击。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67bd134b59f9c7c9066485553d9c3ef90a6ffeca34cb7567503b277bc99b13fa&q=75"/>
+</p>
+<p align="center"><em>特朗普将签对华晶片出口管制法案四大看点</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc78b016f48c558a1099a407af78929e9d835c64be580618f30ad2336b8fc3e6c&q=75"/>
+</p>
+<p align="center"><em>美国加强AI环保监管与出口管制 学者：恐冲击台湾出口</em>
+</p>
+<p>台湾政府和相关智库近来陆续对明年经济成长率作出6%到7%的预测，但 美国通过晶片出口管制法案 ，并加强对东南亚的科技出口管制，令台湾厂商趋于谨慎。
+</p>
+<p>台湾行政院国家发展委员会副主委高仙桂在研讨会致词时，表示对明年的经济情势审慎乐观。她说，未来AI出口管制趋严，融资趋紧，但AI长期刚性需求稳健，且台湾具备产业链优势，短期内很少经济体可以取而代之。
+</p>
+<p>根据中华经济研究院的“2026下半年台湾采购经理人营运展望调查”，制造业和非制造业2026下半年营运同步扩张趋缓，采购价格成本仍居高档，制造业者预期2027年上半年利润率转为下降。
+</p>
+<p>同时，高达79.9%的制造业者预期可能面临供应链或资金周转风险，其中以担忧采购价格维持高档、产品售价难以同步调涨的比例最高，占56.8%。
+</p>
+<p>与会的台湾经济研究院院长吴中书则指出，从采购经理人指数（PMI） 数据看来，台湾制造业与非制造业目前仍维持扩张，实质动能不差，但扩张趋势已较先前趋缓，企业对未来六个月的展望也转趋保守。
+</p>
+<p>吴中书并提醒需留意两大风险：第一，AI上游变化对终端具有乘数效果，目前的景气变化可能尚未反映收缩效应；第二，美国私募信贷违约率（依惠誉宽松定义）逐月攀升至约6%，而AI基础建设多透过私募信贷融资，资本市场与投资将产生连动与加成风险。
+</p>
+<p>他说，在物价方面，受原物料与关税影响，台湾PPI（生产者价格指数）至今年第四季仍有19.2%，明年第二季或仍达14.8%，成本转嫁将使高通膨延续至明年第二季后才降至2%以下，不利于利率下降。面对利润压缩与多变环境，企业应做好应变措施与风险控管。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/finance/china/story20261230-10227260"/>
+    <summary>台湾中华经济研究院院长连贤明说，台湾明年经济仍可望有不错的表现，但必须观察美国国安法令及晶片出口管制的影响，以及全球资料中心大厂是否下修资本支出。</summary>
+    <category term="AI"/>
+    <category term="台湾"/>
+    <category term="经济"/>
+    <category term="台湾经济"/>
+    <category term="人工智能"/>
+    <category term="美国"/>
+    <published>2026-12-30T23:27:16+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/finance/singapore/story20261230-10227213</id>
+    <title>三家机构被金管局罚款550万元 因触犯反洗钱和反恐融资规定</title>
+    <updated>2026-12-30T23:20:58+08:00</updated>
+    <author>
+      <name>王阳发</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9fe1162f89bb5b20afc9c617150242ff645eedac4e0bebc07a367b641cb8a5cb%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>金管局星期三（12月30日）发布文告指出，CIMBS在2019年11月至2023年3月间违反相关规定，被罚款220万元。 （档案照片）</em>
+</p>
+<p>三家金融机构因违反反洗钱及打击恐怖主义融资（AML/CFT）规定，遭 新加坡金融管理局 （MAS）罚款共550万元。
+</p>
+<p>这三家 金融机构 分别是联昌银行新加坡分行（CIMB Bank Berhad, Singapore Branch，下称CIMBS）、证券公司中国银河国际证券（CGS International Securities Singapore Pte. Ltd.），以及 基金 管理公司万方家族办公室（Raffles Family Office Pte. Ltd.）。
+</p>
+<p>金管局也谴责万方家族办公室新加坡首席执行官李彦辉，指他未能确保公司遵守反洗钱及打击恐怖主义融资规定。
+</p>
+<p>金管局星期三（12月30日）发布文告指出，CIMBS在2019年11月至2023年3月间违反相关规定，被罚款220万元。
+</p>
+<p>违规行为包括：未充分审查与客户背景资料不符、且已被银行系统标记为可疑的异常大额交易；未确保及时展开客户尽职调查；以及未制定并落实适当的反洗钱及打击恐怖主义融资内部政策与程序，以查明并核实洗钱风险较高客户的财富来源。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9866db3bc1d2eec1c53f21528b9287cd486d00360e289a3fc3b4fa75017581d6&q=75"/>
+</p>
+<p align="center"><em>三券商被中国重罚 金管局：新加坡实体财务独立</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6278547d9ab5efa7cc9a3e81b226942254bf3d992e908ec7d484d319c2697f72&q=75"/>
+</p>
+<p align="center"><em>李明德辞去联昌银行新加坡首席执行官职务</em>
+</p>
+<p>中国银河国际证券因在2016年3月至2026年4月间违反反洗钱及打击恐怖主义融资规定，被罚款190万元。
+</p>
+<p>违规行为包括：未制定并落实充分的内部政策与程序，以识别可疑或异常交易，并判断客户的洗钱及恐怖主义融资风险；未审查与公司所掌握的客户资料不符的异常交易模式；未充分进行客户尽职调查，包括识别并核实获授权代表客户行事者的身份、及时审查客户资料，以及在与高风险客户建立业务关系前获得高层管理人员批准；以及未及时提交可疑交易报告。
+</p>
+<p>万方家族办公室因在2019年3月至2025年11月间违反反洗钱及打击恐怖主义融资规定，被罚款140万元。
+</p>
+<p>违规行为包括：未制定并落实充分的程序，以识别和报告可疑或异常交易；未确保及时审查客户资料；未在与客户建立业务关系前完成身份核实及筛查；以及未查明和核实洗钱风险较高客户的财富来源。
+</p>
+<p>金管局也谴责李彦辉，指他未能确保万方家族办公室遵守反洗钱及打击恐怖主义融资规定，导致公司出现上述违规行为。
+</p>
+<p>金管局文告指出，这三家金融机构已缴纳罚款。它们还采取迅速的补救措施，以解决金管局所指出的缺陷，并聘请独立审查方来验证这些补救措施的有效性。
+</p>
+<p>违反有关反洗钱和反恐怖主义融资规定的机构，每项违规可被罚款最高达100万元。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/finance/singapore/story20261230-10227213"/>
+    <summary>三家金融机构因违反反洗钱及打击恐怖主义融资（AML/CFT）规定，遭新加坡金融管理局（MAS）罚款共550万元。</summary>
+    <category term="新加坡金融管理局"/>
+    <category term="金融机构"/>
+    <category term="罚款"/>
+    <published>2026-12-30T23:20:58+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/finance/world/story20261230-10227130</id>
@@ -1654,187 +1808,9 @@
     <published>2026-12-30T20:43:37+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/finance/world/story20261230-10225425</id>
-    <title>周三美市盘前几乎持平 聚焦SpaceX最新月球布局</title>
-    <updated>2026-12-30T12:33:56+00:00</updated>
-    <author>
-      <name>李可爱</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe04acc66d2c8732e95581cd1fac2275ddb9f5609f10272d710f22e9576b11b55%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p>美国华尔街股市主要股指期货在星期三（12月30日）几乎持平，科技股稍微走高。在美联储较迟时候公布12月份会议纪要之前，许多投资者似乎选择观望，市场交易也显得淡静。
-</p>
-<p>在7时截稿时，标准与普尔500指数期货微升0.90点或0.01％，报7394.40点；以科技股为主的纳斯达克100指数期货起80.00点或0.29％，报27835.80点；重量级的道琼斯指数期货则退低23.10点，报50433.10点。
-</p>
-<p>美国股市在隔夜（星期二）收盘时则是走低。市场投资者对人工智能（AI）相关的交易感到担忧，令大型科技股的股价承压。美国国债收益率上升，以及近期美军在古巴采取的军事行动，都压制股市的表现。
-</p>
-<p>在隔夜，搜索巨头谷歌指出，在数据泄露事件中，有黑客窃取它两款广泛应用的Gemini AI模型的代码副本。这个事件让谷歌母公司Alphabet的股价受打击，在隔夜下跌1.6%，成为拖累道琼斯指数表现的主要因素。
-</p>
-<p>其他大型科技股也纷纷走软，其中英伟达（Nvidia）下跌1.2%，微软（Microsoft）收跌0.4%。晶片股同样表现疲软，美光科技（Micron Technology）下跌4.5%，博通（Broadcom）下跌1.5%。
-</p>
-<p>整体而言，标准与普尔500指数隔夜下跌25.57点，闭市报7393.40点。道琼斯指数微退25.98点，闭市报50455.94点。纳斯达克100指数也退低0.60%或168.87点，以27755.77点收市。
-</p>
-<p>美国股市隔夜的交易继续淡静，交易所的总成交量只有140亿6000万股，比过去20天的183亿股平均成交量显著少很多。
-</p>
-<p>网络攻击事件最近频频发生，让网络安全股开始受到投资者的关注。这类股在今晚盘前普遍走高。在截稿时，SentinelOne股价上涨3.94%、Fortinet股价攀升3.77%、Okta Inc股价起了3.59%、CrowdStrike Holdings股价升高3.45%、Tenable Holdings和Cloudflare也双双起了超过2%。
-</p>
-<p>据《The Information》援引两名知情人士的消息报道，甲骨文（Oracle）已安排将近160亿美元的贷款，用来采购晶片，供给OpenAI设计的数据中心。这笔融资是由博通（Broadcom）提供，而博通也是OpenAI的合作伙伴。业内人士说，这相信是OpenAI首次采用这种“关系交叉”的融资安排。博通和甲骨文在监管文件中披露，这项贷款总额最高可达157亿美元，可在未来几年内分批提取。但是它们都没有明确说明这笔资金将用来采购哪些具体的晶片。甲骨文股价在今晚盘前继续走高0.40%，截稿时报115.72美元；博通股价则走高1.16%，截稿时报402.60美元。
-</p>
-<p>美国联邦巡回上诉法院隔夜在冠病疫苗专利案中裁定莫德纳（Moderna）胜诉，因为它的疫苗是美国政府采购项目，是受到政府承包商相关条款保护的。这场专利纠纷是在2022年开始。当时Arbutus Biopharma和Genevant Sciences指控莫德纳的新冠疫苗Spikevax，未经授权使用了它们研发的脂质纳米颗粒（LNP）递送技术。在今年3月，双方达成一项总额最高可达22亿5000万美元的和解协议。莫德纳已在今年7月支付9亿5000万美元。在胜诉后，莫德纳不须额外支付最多13亿美元的款项。这个消息带动莫德纳股价在隔夜上升将近7%。该股在今晚盘前无起落，截稿时报251.00美元。
-</p>
-<p>星期三下文我们来看看太空探索公司SpaceX提呈的最新月球布局。今晚盘前SpaceX股价起0.58%，截稿时报155.40美元。
-</p>
-<p>盘前活跃股按序：英伟达、闪迪（SanDisk）、BitMine Immersion Technologies、IonQ Inc和IREN Ltd。截稿时，这五只活跃股的股价全部上升。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdf415717f1dc95044e5a42fd4ea4e051663c8d03a72f34785bab6d154c64c398&q=75"/>
-</p>
-<p align="center"><em>星链给了SpaceX一套现成的地球端网络，但是月球端仍须投入资金发射和更新卫星。因此，投资者接下来应该会关注该公司的首批部署规模、何时拿到付费合同，以及任务频率能否支撑长期运营等事项。（路透社）</em>
-</p>
-<p>美国太空探索公司SpaceX已经向美国联邦通信委员会（FCC）申请发射及经营605颗卫星，并希望能借用现有的星链（Starlink）技术，为月球表面和往返地球与月球的航天器提供高速通信。这项名为Lunarlink的计划，将把SpaceX的登月布局，从原本的运送人员和设备，延伸到为月球任务提供通信服务。
-</p>
-<p>SpaceX是在隔夜公布上述计划。虽然Lunarlink这次的申请仍有待FCC批准，但是在消息传开后，它在隔夜曾带动SpaceX股价一度升至159.05美元，比前一个交易日收盘价高了将近3%。虽然随后该股回吐大部分涨幅，但是隔夜它最终还是微起0.02%，闭市报154.50美元。
-</p>
-<p>根据SpaceX提交的申请，这605颗卫星将分成两组。其中的288颗将是用来绕月球运行，为月球表面提供通信服务，另外的317颗则是要部署在地球与月球之间，为搭乘星舰（Starship）或其他航天器的人员提供通信支援。通信的大部分数据将通过激光链路，转送到在轨道运行的星链卫星，再接入地球上的网络。
-</p>
-<p>SpaceX在申请文件中举了一个例子。未来，如果有大学研究团队要使用Lunarlink与“月球车”通信，引导“月球车”在月球表面行驶的话，整个操作就会像今天在卡车上安装星链接收设备一样简单。对各个科研团队和商业探测任务来说，共用一套卫星网络，有望减少各自建设通信系统所需的设备和开支。
-</p>
-<p>SpaceX计划将Lunarlink卫星的设计寿命定为最长五年。至于其他的细节，例如：发射时间、预计成本或融资方式等，申请文件则没有做详细披露。
-</p>
-<p>SpaceX提交给美国证券交易委员会的财报显示，在今年第三季，包括星链在内的通信业务收入大约是52亿美元，同比增长69%，营运盈利大约是24亿美元，同比增长99%。截至2026年9月底为止，星链的个人用户达1360万户。SpaceX也披露，随着卫星网络扩大、终端交付和营销开支增加，通信部门第三季度的成本和费用同比增加近10亿美元。
-</p>
-<p>一些分析师认为，星链给了SpaceX一套现成的地球端网络，但是月球端仍须投入资金发射和更新卫星。SpaceX目前还未披露这部分的细节。至于月球通信的早期需求，分析师普遍认为这取决于登月和探测任务能否按计划推进。例如：美国国家航空航天局（NASA）计划通过阿耳忒弥斯（Artemis）项目，争取在2028年让宇航员重返月球表面。欧洲航天局也在推进Moonlight计划，为月球表面任务提供通信和导航服务。随着这些计划展开，它们的“月球车”传回影像、科研设备传送数据，以及航天器在途中与地面联络等，都可能使用SpaceX的共享网络。
-</p>
-<p>除了Lunarlink之外，SpaceX提交的文件还提到月球电磁发射装置的远期构想。原来SpaceX还有一项名为Starmind的地球轨道算力计划。美国监管机构在今年11月已批准SpaceX部署最多100万个轨道计算模块。SpaceX首席执行官马斯克预计，这个项目最快能够在2027年第三季度开始发射首批卫星。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/finance/world/story20261230-10225425"/>
-    <summary>星期三（12月30日）重点：</summary>
-    <category term="今晚美市看什么"/>
-    <category term="美国股市"/>
-    <category term="美市"/>
-    <category term="美股"/>
-    <category term="SpaceX"/>
-    <published>2026-12-30T20:33:56+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/finance/singapore/story20261230-10225300</id>
-    <title>评股论经：2027财年前景充满挑战 星展下调昇菘目标价</title>
-    <updated>2026-12-30T12:18:19+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p>虽然在SG60购物券的发放和新店开业的推动下，昇菘集团2026财年预计可取得稳健业绩，但2027财年或面临更大挑战。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb9654f6e6f7c483380e559f78439ffecadac953877bb2733c01290ee5b96c3af%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p>昇菘集团（Sheng Siong Group）
-</p>
-<p>虽然在SG60购物券的发放和新店开业的推动下，2026财年预计可取得稳健业绩，但2027财年或面临更大挑战。
-</p>
-<p>其一是线上配送业务增长导致商户手续费增加，其二是油价上涨带来的成本增加，以及（RTS）开通后消费需求疲软等。另外，（CDC Vouchers）支持力度减弱和新店开业盈利增幅较小等，也都可能使得昇菘下一财年业绩压力更高。
-</p>
-<p>另一方面，投资者对过高估值趋于谨慎，中小市值股（SMID）面临估值下调压力。我们认为，2025年初以来受证券市场发展计划（EQDP）部分支撑的投资者信心，近期已有所减弱。
-</p>
-<p>同时，美联储预计加息的政策前景，也对股票更为不利。在此背景下，昇菘的市盈率一直比其五年历史平均水平高出几个标准差，估值仍有调整空间。因此，我们将昇菘集团目标价从2.7元下调至2.1元，维持“持有”评级。（星展集团研究）
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/finance/singapore/story20261230-10225300"/>
-    <summary>虽然在SG60购物券的发放和新店开业的推动下，昇菘集团2026财年预计可取得稳健业绩，但2027财年或面临更大挑战。</summary>
-    <category term="评股论经"/>
-    <category term="超市"/>
-    <category term="零售"/>
-    <category term="零售业"/>
-    <category term="消费"/>
-    <category term="股票"/>
-    <published>2026-12-30T20:18:19+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/finance/singapore/story20261230-10112707</id>
-    <title>大型项目带动今年集售市场交易额升逾六倍 发展商购地依旧谨慎</title>
-    <updated>2026-12-30T11:27:45+00:00</updated>
-    <author>
-      <name>李蕙心</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a0f896758c556e7db53aec1320850c0ea9c0bfd185d9ea0dab14870d42263b8%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p align="center"><em>今年的集售交易规模大于去年，其中交易价最高的是以9亿5000万元出售的工业建筑陈文烈大厦。 （档案照片）</em>
-</p>
-<p>今年 集体出售 市场交易活跃，共有七个住宅和商业项目成交，总交易额近25亿6000万元，同比增加逾六倍。
-</p>
-<p>集售市场回暖，促使不少项目着手筹备集售，也有许多屋主在等待老旧私宅项目集售门槛下调的新条例生效。不过，分析师认为，即使更多集售项目推出招标，发展商购地时仍会保持谨慎，能否成交，价格、地点等因素依旧是关键。
-</p>
-<p>分析师预计，明年会有更多项目交易成功，但不会重现2017年和2018年的热潮。
-</p>
-<p>根据《联合早报》的统计，今年成交的集售项目数量比去年多出两个，交易总额远超去年的3亿5039万元。
-</p>
-<p>今年的交易规模大于去年，其中两个大型项目，即 陈文烈大厦 （Tan Boon Liat Building）和 乐洋村 （Loyang Valley），分别以9亿5000万元和8亿8000万元成交，共占全年交易总额的70%。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1ae0d0b30582162f6894690e597653fbc79a063ac80f5c86f804bdee8dddfd76&q=75"/>
-</p>
-<p align="center"><em>高庭批准先得坊后座近4亿元集售交易</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa63200765c23b7e360e565fa7a31e38085b721f896b37df67c333b245bfef6f&q=75"/>
-</p>
-<p align="center"><em>甘榜安拔永久地契工业楼以1.22亿元售出 高出指导价16%</em>
-</p>
-<p>不过，七宗交易中有四宗涉及商用建筑，住宅项目只有乐洋村和东海岸上段98至98E号公寓。另一个寻得买主的项目，则是商住两用的先得坊（The Centrepoint）后座大楼。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a685c0906e906e237d6fc63c7df14e545040966dd4b6a4533e773e49616d9ac&q=75"/>
-</p>
-<p>住宅集售项目向来最受发展商青睐，因为住宅需求比商用房地产需求更稳定，也更容易预测。发展商卖出房子后便能回笼资金，比起长期持有商用建筑、靠收租回本来得快。
-</p>
-<p>戴德梁行（Cushman & Wakefield）新加坡及东南亚研究部主管黄显洋接受《联合早报》访问时说，今年住宅项目集售依然低迷，虽然比去年有所改善，但成交项目寥寥无几，显示整体市场表现仍不理想。
-</p>
-<p>促成乐洋村交易的合登集团投资销售总监连镛智也认为，集售市场尚未全面复苏。
-</p>
-<p>他说：“发展商的购地策略依然谨慎克制，他们会考虑建筑成本、额外买方印花税条例、融资成本、开发风险，以及通过政府售地计划获取土地的机会。”
-</p>
-<p>他认为，今年的交易显示，发展商对于具备地点优势、良好重建潜力，以及地价具有吸引力且商业价值高的项目，依然愿意投入大量资金。
-</p>
-<p>政府把屋龄满40年的老旧私宅项目的集售门槛下调至70%或65%，同时把启动集售的门槛调高至35%，并把集售签署窗口期从12个月缩短至六个月。此外，政府也宣布进一步放宽发展商的额外买方印花税豁免条件。
-</p>
-<p>新措施让有意通过集售卖掉房地产的业主受到鼓舞，纷纷启动集售计划。今年共有12个项目推出市场招标，其中要价最高的 珍珠大厦 ，开价14亿8000万元。
-</p>
-<p>博纳产业集体出售主管黄伟煌预料，降低业主同意门槛将带动明年的集售活动升温。
-</p>
-<p>他说：　“据我们观察，一些项目临时委员会的咨询量有所增加。这些项目过去未能达到80%的业主同意门槛，但在新条例下，同意门槛降至70%或65%，便可能符合集售条件。”
-</p>
-<p>不过，政府虽然降低了业主同意门槛，但同时也缩短集售时限，让业主和房地产经纪公司倍感压力。
-</p>
-<p>黄伟煌说：“收集业主在集售协议上签名的窗口期缩短至六个月，这可能会给大型项目带来挑战，因为在这类项目中，业主往往需要经过多轮沟通，才愿意签署协议。”
-</p>
-<p>为了赶在六个月内获得足够屋主同意集售，至少有10个项目已开始筹备，一旦修订条例生效，便可正式启动集售计划及征求业主签名。
-</p>
-<p>这些项目包括布莱德景（Braddell View）、Cashew Park Condominium、雅丰苑（Avon Park）、加东购物中心（Katong Shopping Centre）、凯联大厦（International Plaza）和东利大厦（Tong Lee Building）。
-</p>
-<p>仲量联行新加坡土地及集体出售部门主管黄伟庆受访时说：“目前，大多数项目都专注于前期筹备工作。他们正在组建集售委员会，以及向律师和房地产经纪获取报价，以便在修订条例生效后，成为首批启动的项目。”
-</p>
-<p>据他观察，正筹备集售的项目分两大类。一类是面对维修成本上升压力的老旧建筑，业主们把集售视为套现的一种途径。第二类是曾尝试集售但卡在70%或以上，又未达到80%的项目。
-</p>
-<p>即使房地产项目跨越多重障碍，顺利推出市场招标，要成交仍是一大难题。
-</p>
-<p>黄显洋认为，买卖双方之间的预期差异，仍是难以逾越的鸿沟。业主希望高价卖房，以换取足够的钱买替代房子；发展商则因为建筑和融资成本高企，以及开盘时机和市场情况不明朗，压低买价。
-</p>
-<p>“因此，集售交易可能仍只限于精选项目，那些规模较小、地段优越且价格具吸引力的地段，预计会继续吸引发展商的兴趣。”
-</p>
-<p>黄伟庆也有相同看法。他指出，价格预期不切实际的地段，可能难以成交，因此定价是决定性因素。总体而言，他预计，明年市场将更加活跃，定价更实际的地段将成功售出。
-</p>
-<p>连镛智则提醒，集售项目增加将加剧市场竞争，业主不仅要面对其他集售项目，还得与政府售地计划推出的地段竞争。
-</p>
-<p>他预计，明年的集售市场将更加活跃，会有更多项目交易成功，但不会重现2017年和2018年的热潮。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/finance/singapore/story20261230-10112707"/>
-    <summary>今年集体出售市场交易活跃，共有七个住宅和商业项目成交，总交易额近25亿6000万元，同比增加逾六倍。</summary>
-    <category term="集体出售"/>
-    <category term="回顾与展望"/>
-    <category term="房产"/>
-    <category term="房地产"/>
-    <category term="私宅"/>
-    <category term="珍珠大厦"/>
-    <published>2026-12-30T19:27:45+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.zaobao.com.sg/news/sea/story20261230-10227362</id>
     <title>非法私养13只老虎 越南警方逮捕四人</title>
-    <updated>2026-12-30T22:56:54+08:00</updated>
+    <updated>2026-12-30T14:56:54+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
