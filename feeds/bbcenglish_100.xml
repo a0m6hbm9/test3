@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T16:55:03+00:00</updated>
+  <updated>2026-12-30T17:24:18+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -41,14 +41,14 @@
     <published>2026-12-30T13:02:34+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cky887z36686o</id>
-    <title>New UK-funded French task force to target small boat crossings from remote spots</title>
-    <updated>2026-12-30T08:27:38+00:00</updated>
-    <content type="html"><![CDATA[<p>The unit has been created to stop boats in remote areas amid fears that gangs will move operations.
+    <id>https://www.bbc.co.uk/weather/articles/c5744kppl7l8o</id>
+    <title>Storm Eric to bring New Year's Day snow to parts of England and Wales</title>
+    <updated>2026-12-30T13:29:04+00:00</updated>
+    <content type="html"><![CDATA[<p>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cky887z36686o"/>
-    <summary>The unit has been created to stop boats in remote areas amid fears that gangs will move operations.</summary>
-    <published>2026-12-30T08:27:38+00:00</published>
+    <link href="https://www.bbc.co.uk/weather/articles/c5744kppl7l8o"/>
+    <summary>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.</summary>
+    <published>2026-12-30T13:29:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9vg2z41vn68o</id>
@@ -59,16 +59,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c9vg2z41vn68o"/>
     <summary>David Parkes, together with his wife and son, are indefinitely banned from keeping animals.</summary>
     <published>2026-12-30T16:55:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/weather/articles/c5744kppl7l8o</id>
-    <title>Storm Eric to bring New Year's Day snow to parts of England and Wales</title>
-    <updated>2026-12-30T13:29:04+00:00</updated>
-    <content type="html"><![CDATA[<p>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/c5744kppl7l8o"/>
-    <summary>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.</summary>
-    <published>2026-12-30T13:29:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c68jj04n48meo</id>
@@ -83,12 +73,22 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cme33450xl04o</id>
     <title>Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee</title>
-    <updated>2026-12-30T13:03:45+00:00</updated>
+    <updated>2026-12-30T17:24:18+00:00</updated>
     <content type="html"><![CDATA[<p>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cme33450xl04o"/>
     <summary>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.</summary>
-    <published>2026-12-30T13:03:45+00:00</published>
+    <published>2026-12-30T17:24:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo</id>
+    <title>Snapchat owner agrees to pay up to $500m in US child safety settlement</title>
+    <updated>2026-12-30T17:04:41+00:00</updated>
+    <content type="html"><![CDATA[<p>The firm said it would introduce features such as daily screen-time limits to teens in some US states.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo"/>
+    <summary>The firm said it would introduce features such as daily screen-time limits to teens in some US states.</summary>
+    <published>2026-12-30T17:04:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o</id>
@@ -201,14 +201,14 @@
     <published>2026-12-30T06:06:22+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckwyydy89njyo</id>
-    <title>Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges</title>
-    <updated>2026-12-30T12:21:22+00:00</updated>
-    <content type="html"><![CDATA[<p>The co-pilot is accused of planning to crash the plane, which was flying to Israel with more than 170 people on board.
+    <id>https://www.bbc.co.uk/news/articles/cwm22j2y36jyo</id>
+    <title>'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help</title>
+    <updated>2026-12-30T13:11:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckwyydy89njyo"/>
-    <summary>The co-pilot is accused of planning to crash the plane, which was flying to Israel with more than 170 people on board.</summary>
-    <published>2026-12-30T12:21:22+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cwm22j2y36jyo"/>
+    <summary>Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.</summary>
+    <published>2026-12-30T13:11:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko</id>
@@ -231,16 +231,6 @@
     <published>2026-12-30T11:30:30+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwm22j2y36jyo</id>
-    <title>'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help</title>
-    <updated>2026-12-30T13:11:10+00:00</updated>
-    <content type="html"><![CDATA[<p>Three commandos were on an afternoon hike on Tryfan when they heard a cry of “help”.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwm22j2y36jyo"/>
-    <summary>Three commandos were on an afternoon hike on Tryfan when they heard a cry of “help”.</summary>
-    <published>2026-12-30T13:11:10+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o</id>
     <title>Bishop says more than 30 Christians beheaded in Mozambique</title>
     <updated>2026-12-30T15:35:16+00:00</updated>
@@ -251,24 +241,34 @@
     <published>2026-12-30T15:35:16+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw3dd82971jgo</id>
-    <title>Google says cutting-edge AI code stolen in Christmas hack</title>
-    <updated>2026-12-30T10:47:35+00:00</updated>
-    <content type="html"><![CDATA[<p>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
+    <id>https://www.bbc.co.uk/news/articles/ckwyydy89njyo</id>
+    <title>Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges</title>
+    <updated>2026-12-30T12:21:22+00:00</updated>
+    <content type="html"><![CDATA[<p>The co-pilot is accused of planning to crash the plane, which was flying to Israel with more than 170 people on board.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo"/>
-    <summary>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.</summary>
-    <published>2026-12-30T10:47:35+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckwyydy89njyo"/>
+    <summary>The co-pilot is accused of planning to crash the plane, which was flying to Israel with more than 170 people on board.</summary>
+    <published>2026-12-30T12:21:22+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o</id>
-    <title>Man in his 30s stabbed to death in south London</title>
-    <updated>2026-12-30T10:02:41+00:00</updated>
-    <content type="html"><![CDATA[<p>Police say a murder investigation is under way after a man is stabbed in Battersea.
+    <id>https://www.bbc.co.uk/news/articles/cky887z36686o</id>
+    <title>New UK-funded French task force to target small boat crossings from remote spots</title>
+    <updated>2026-12-30T08:27:38+00:00</updated>
+    <content type="html"><![CDATA[<p>The unit has been created to stop boats in remote areas amid fears that gangs will move operations.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o"/>
-    <summary>Police say a murder investigation is under way after a man is stabbed in Battersea.</summary>
-    <published>2026-12-30T10:02:41+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cky887z36686o"/>
+    <summary>The unit has been created to stop boats in remote areas amid fears that gangs will move operations.</summary>
+    <published>2026-12-30T08:27:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckn99v0r0z3go</id>
+    <title>Mum gives birth on Christmas Day for second year running</title>
+    <updated>2026-12-30T13:32:16+00:00</updated>
+    <content type="html"><![CDATA[<p>A Stourport couple welcome their second Christmas Day baby boy in consecutive years.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckn99v0r0z3go"/>
+    <summary>A Stourport couple welcome their second Christmas Day baby boy in consecutive years.</summary>
+    <published>2026-12-30T13:32:16+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm8e00xw37lno</id>
@@ -311,6 +311,16 @@
     <published>2026-12-29T22:51:30+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o</id>
+    <title>Ruthless Anderson books spot in 11th quarter-final</title>
+    <updated>2026-12-30T17:08:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Two-time champion Gary Anderson books his place in an 11th PDC World Darts Championship quarter-final with a comfortable win over Daryl Gurney.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o"/>
+    <summary>Two-time champion Gary Anderson books his place in an 11th PDC World Darts Championship quarter-final with a comfortable win over Daryl Gurney.</summary>
+    <published>2026-12-30T17:08:28+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o</id>
     <title>'We'll see if I come back' - Smith's uncertain future</title>
     <updated>2026-12-30T15:16:28+00:00</updated>
@@ -331,6 +341,16 @@
     <published>2026-12-30T07:43:30+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo</id>
+    <title>Bristol City appoint Oxford's Ramsey as head coach</title>
+    <updated>2026-12-30T17:00:58+00:00</updated>
+    <content type="html"><![CDATA[<p>Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo"/>
+    <summary>Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.</summary>
+    <published>2026-12-30T17:00:58+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po</id>
     <title>England to discuss moving Root and Brook up order</title>
     <updated>2026-12-30T12:00:07+00:00</updated>
@@ -339,16 +359,6 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po"/>
     <summary>England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.</summary>
     <published>2026-12-30T12:00:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o</id>
-    <title>How a South African teenager ended up playing with England's 1966 winners</title>
-    <updated>2026-12-30T11:16:57+00:00</updated>
-    <content type="html"><![CDATA[<p>Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o"/>
-    <summary>Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.</summary>
-    <published>2026-12-30T11:16:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo</id>

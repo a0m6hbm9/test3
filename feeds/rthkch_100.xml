@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-31T00:18:00+08:00</updated>
+  <updated>2026-12-31T01:11:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883447-20261231.htm</id>
+    <title>金正恩：2027年要更重視發展與中國關係</title>
+    <updated>2026-12-31T01:11:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883447_1_20261231005410.jpg&q=75"/>
+</p>
+<p>金正恩表示，2027年要更重視發展與中國的關係，令兩國關係成為更加健康、不斷發展的國家間關係。（路透社資料圖片）
+</p>
+<p>朝鮮領袖金正恩表示，2027年要更重視發展與中國的關係，令兩國關係成為更加健康、不斷發展的國家間關係。 朝中社報道，金正恩日前出席朝鮮第十五屆最高人民會議第二次會議時，提到朝中兩黨兩國最高領導人在不到一年內實現互訪，開啟了以社會主義為核心的兩黨兩國關係發展的新時代，令到2026年成為朝中友好史上值得銘記的一年。 他說，把朝中關係加強和發展為「最特殊、最真誠、最鞏固的戰略關係」、及「最強烈、最密切的社會主義國家間關係」，是朝鮮黨和政府堅定不移的選擇，也是朝鮮對外政策的第一項戰略任務。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883447-20261231.htm"/>
+    <summary>朝鮮領袖金正恩表示，2027年要更重視發展與中國的關係，令兩國關係成為更加健康、不斷發展的國家間關係。 朝中社報道，金正恩日前出席朝鮮第十五屆最高人民會議第二次會議時，提到朝中兩黨兩國最高領導人在不到一年內實現互訪，開啟了以社會主義為核心的...</summary>
+    <published>2026-12-31T01:11:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883444-20261231.htm</id>
     <title>習近平等黨和國家領導人　昨晚在京出席新年戲曲晚會</title>
@@ -1395,19 +1409,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883320-20261230.htm"/>
     <summary>路透社報道，美國頂尖人工智能企業的高層，將於明年2月9日到國會作證，是新一屆國會舉行的首批聽證會之一，將考驗之前在中期選舉力壓共和黨、奪回參眾兩院控制權的民主黨，會在幾大程度上加強AI行業監管。 即將出任美國眾議院能源與商業委員會主席的帕隆...</summary>
     <published>2026-12-30T05:19:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883319-20261230.htm</id>
-    <title>歐股收市變動不大</title>
-    <updated>2026-12-30T01:06:13.755674+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883319_1_20261230051058.jpg&q=75"/>
-</p>
-<p>德國DAX指數收市報26493點，升39點，升幅逾0.1%。（法新社資料圖片）
-</p>
-<p>歐洲主要股市收市變動不大。 德國DAX指數報26493點，升39點，升幅逾0.1%。 法國CAC指數報8396點，跌5點，跌幅近0.1%。 英國富時100指數報10945點，升7點，升幅近0.1%。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883319-20261230.htm"/>
-    <summary>歐洲主要股市收市變動不大。 德國DAX指數報26493點，升39點，升幅逾0.1%。 法國CAC指數報8396點，跌5點，跌幅近0.1%。 英國富時100指數報10945點，升7點，升幅近0.1%。 編輯：張詩民</summary>
-    <published>2026-12-30T05:16:00+08:00</published>
   </entry>
 </feed>

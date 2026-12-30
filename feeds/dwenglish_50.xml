@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-30T16:22:00+00:00</updated>
+  <updated>2026-12-30T17:22:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -11,8 +11,30 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
   <entry>
+    <id>https://www.dw.com/en/9-anticipated-cultural-highlights-of-2027/a-80047910?maca=en-rss-en-all-1573-rdf</id>
+    <title>9 anticipated cultural highlights of 2027</title>
+    <updated>2026-12-30T17:22:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Fans of David Bowie and Beethoven already know that 2027 will be special. Here are some of the noteworthy anniversaries and unusual events for the upcoming year.
+</p>]]></content>
+    <link href="https://www.dw.com/en/9-anticipated-cultural-highlights-of-2027/a-80047910?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Fans of David Bowie and Beethoven already know that 2027 will be special. Here are some of the noteworthy anniversaries and unusual events for the upcoming year.</summary>
+    <category term="Culture"/>
+    <published>2026-12-30T17:22:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/how-the-quest-for-immortality-gave-us-fireworks/a-80260753?maca=en-rss-en-all-1573-rdf</id>
+    <title>How the quest for immortality gave us fireworks</title>
+    <updated>2026-12-30T17:19:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Fireworks have celebrated peace, projected power and inspired awe. But the pyrotechnic mixture within emerged from an unlikely pursuit: the search for eternal life.
+</p>]]></content>
+    <link href="https://www.dw.com/en/how-the-quest-for-immortality-gave-us-fireworks/a-80260753?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Fireworks have celebrated peace, projected power and inspired awe. But the pyrotechnic mixture within emerged from an unlikely pursuit: the search for eternal life.</summary>
+    <category term="Culture"/>
+    <published>2026-12-30T17:19:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.dw.com/en/gucci-apologizes-for-leaked-cow-comments-about-customers/a-80320430?maca=en-rss-en-all-1573-rdf</id>
-    <title>Gucci apologizes for leaked "cow" comments about customers</title>
+    <title>Gucci apologizes for leaked 'cow' comments about customers</title>
     <updated>2026-12-30T16:22:00+00:00</updated>
     <content type="html"><![CDATA[<p>The Italian fashion brand has had to issue an apology after its parent company CEO compared its highest-paying shoppers to milk cows.
 </p>]]></content>
@@ -207,28 +229,6 @@
     <summary>The death toll following the collapse of a house in Leverkusen has risen to eight. Police said a resident may have deliberately caused an explosion at the site.</summary>
     <category term="News"/>
     <published>2026-12-30T07:18:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf</id>
-    <title>Russia attacks Kyiv ahead of New Year ceasefire</title>
-    <updated>2026-12-30T03:36:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Russia struck the Ukrainian capital of Kyiv shortly after midnight. Three people were hurt, hours before a US-brokered two-day truce is set to start. One person was killed in the neighboring city of Boryspil.
-</p>]]></content>
-    <link href="https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Russia struck the Ukrainian capital of Kyiv shortly after midnight. Three people were hurt, hours before a US-brokered two-day truce is set to start. One person was killed in the neighboring city of Boryspil.</summary>
-    <category term="News"/>
-    <published>2026-12-30T03:36:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf</id>
-    <title>US: F-16 fighter jets collide on tarmac of Arizona airport</title>
-    <updated>2026-12-30T01:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The F-16 jets, which belong to the Taiwanese Air Force, were in Arizona for training exercises. Both pilots escaped without apparent injuries.
-</p>]]></content>
-    <link href="https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The F-16 jets, which belong to the Taiwanese Air Force, were in Arizona for training exercises. Both pilots escaped without apparent injuries.</summary>
-    <category term="News"/>
-    <published>2026-12-30T01:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-all-1573-rdf</id>

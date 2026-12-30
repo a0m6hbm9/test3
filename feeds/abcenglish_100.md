@@ -1,4 +1,4 @@
-### Snapchat reaches $770m settlement over teen addiction claims
+### Snapchat reaches $541m settlement over teen addiction claims
 
 *2026-12-30 16:18*
 

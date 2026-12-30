@@ -22,11 +22,11 @@ Oleh Tokar divides his days and nights between working backstage and hunting dow
 
 
 ---
-### New UK-funded French task force to target small boat crossings from remote spots
+### Storm Eric to bring New Year's Day snow to parts of England and Wales
 
-*2026-12-30 08:27*
+*2026-12-30 13:29*
 
-The unit has been created to stop boats in remote areas amid fears that gangs will move operations.
+Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
 
 
 ---
@@ -35,14 +35,6 @@ The unit has been created to stop boats in remote areas amid fears that gangs wi
 *2026-12-30 16:55*
 
 David Parkes, together with his wife and son, are indefinitely banned from keeping animals.
-
-
----
-### Storm Eric to bring New Year's Day snow to parts of England and Wales
-
-*2026-12-30 13:29*
-
-Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
 
 
 ---
@@ -56,9 +48,17 @@ Kering told media outlets the comments "do not reflect the substance or spirit o
 ---
 ### Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee
 
-*2026-12-30 13:03*
+*2026-12-30 17:24*
 
 Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
+
+
+---
+### Snapchat owner agrees to pay up to $500m in US child safety settlement
+
+*2026-12-30 17:04*
+
+The firm said it would introduce features such as daily screen-time limits to teens in some US states.
 
 
 ---
@@ -150,11 +150,11 @@ How hot weather and drought conditions affected sugar beet production at British
 
 
 ---
-### Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges
+### 'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help
 
-*2026-12-30 12:21*
+*2026-12-30 13:11*
 
-The co-pilot is accused of planning to crash the plane, which was flying to Israel with more than 170 people on board.
+Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.
 
 
 ---
@@ -174,14 +174,6 @@ A seven-year-old girl was among those killed. Police say they are investigating 
 
 
 ---
-### 'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help
-
-*2026-12-30 13:11*
-
-Three commandos were on an afternoon hike on Tryfan when they heard a cry of “help”.
-
-
----
 ### Bishop says more than 30 Christians beheaded in Mozambique
 
 *2026-12-30 15:35*
@@ -190,19 +182,27 @@ The latest attacks have drawn condemnation from countries around the world.
 
 
 ---
-### Google says cutting-edge AI code stolen in Christmas hack
+### Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges
 
-*2026-12-30 10:47*
+*2026-12-30 12:21*
 
-The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
+The co-pilot is accused of planning to crash the plane, which was flying to Israel with more than 170 people on board.
 
 
 ---
-### Man in his 30s stabbed to death in south London
+### New UK-funded French task force to target small boat crossings from remote spots
 
-*2026-12-30 10:02*
+*2026-12-30 08:27*
 
-Police say a murder investigation is under way after a man is stabbed in Battersea.
+The unit has been created to stop boats in remote areas amid fears that gangs will move operations.
+
+
+---
+### Mum gives birth on Christmas Day for second year running
+
+*2026-12-30 13:32*
+
+A Stourport couple welcome their second Christmas Day baby boy in consecutive years.
 
 
 ---
@@ -238,6 +238,14 @@ Life takes a sudden turn. Two strangers find love and joy while living with Park
 
 
 ---
+### Ruthless Anderson books spot in 11th quarter-final
+
+*2026-12-30 17:08*
+
+Two-time champion Gary Anderson books his place in an 11th PDC World Darts Championship quarter-final with a comfortable win over Daryl Gurney.
+
+
+---
 ### 'We'll see if I come back' - Smith's uncertain future
 
 *2026-12-30 15:16*
@@ -254,19 +262,19 @@ Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at
 
 
 ---
+### Bristol City appoint Oxford's Ramsey as head coach
+
+*2026-12-30 17:00*
+
+Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.
+
+
+---
 ### England to discuss moving Root and Brook up order
 
 *2026-12-30 12:00*
 
 England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.
-
-
----
-### How a South African teenager ended up playing with England's 1966 winners
-
-*2026-12-30 11:16*
-
-Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.
 
 
 ---

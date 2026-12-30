@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-30T15:45:40.051000+00:00</updated>
+  <updated>2026-12-30T17:32:03.518000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,40 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/gmodono6k4o9</id>
+    <title>數發部的Mydata平台被盜，有45萬8千多筆「戶政資料」外洩。</title>
+    <updated>2026-12-30T17:32:03.518000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>今天數發部開記者會承認這件事，並且道歉。
+</p>
+<p>說民眾如果想知道自己有沒有被盜，明天可以上網查。
+</p>
+<p>你們知道數發部是幹嘛的嗎？
+</p>
+<p>最主要就是做資安防護，維護政府資訊系統安全避免駭客入侵！
+</p>
+<p>然後數發部的資料還被盜，這也太好笑了！
+</p>
+<p>我知道一定有人要說，都是藍白刪預算害的。
+</p>
+<p>所以特別去查了一下，去年預算58億，今年近96億，明年近121億。
+</p>
+<p>給數發部的預算嘎嘎上漲，結果數發部的系統卻不堪一擊！
+</p>
+<p>數發部現在怪系統被駭，是外包廠商的問題。
+</p>
+<p>然後政府害你個資洩漏，道個歉就完事，也沒有任何補償，最扯的是還要你自己上網查有沒有受害？
+</p>
+<p>By 陳沂
+</p>]]></content>
+    <link href="https://cofacts.tw/article/gmodono6k4o9"/>
+    <summary>數發部的Mydata平台被盜，有45萬8千多筆「戶政資料」外洩。</summary>
+    <published>2026-12-30T17:32:03.518000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/2d4s72357cs94</id>
     <title>這兩天是兩件事疊在一起</title>

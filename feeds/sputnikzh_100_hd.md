@@ -70,7 +70,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Vyacheslav Prokofev
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F14%2F1074268252_0%3A20%3A1024%3A596_1920x0_80_0_0_540c3364dcaeb7fb0a42cfc02a87efc0.jpg.webp&q=75"></div><p align="center"><em>俄中美三国元首会晤 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/14/1074268252_0:20:1024:596_1920x0_80_0_0_f8ea3a7ed4002caaf5478afc46ab8014.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄中美三国元首会晤 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月30日电 俄罗斯总统助理乌沙科夫表示，俄罗斯总统普京和美国总统特朗普对在中国举行的双边会晤以及与中国国家主席习近平进行的三方会谈给予了积极评价。
 

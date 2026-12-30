@@ -182,6 +182,28 @@ Jumlah kerugian dan punca kejadian masih dalam siasatan.-TVS
 
 
 ---
+### Mayat individu ditemukan hanyut di sungai berhampiran The Spring Bintulu
+
+*2026-12-30 03:40｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.00.53-AM.jpeg&q=75"></div>
+
+BINTULU, 30 Dis: Mayat seorang individu ditemukan hanyut di sungai berhampiran kawasan Waterfront, di belakang pusat beli-belah The Spring Bintulu, pagi tadi.
+
+Menurut kenyataan Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 7.50 pagi.
+
+Susulan itu, seramai lapan anggota dari Balai Bomba dan Penyelamat (BBP) Bintulu bersama sebuah jentera digerakkan ke lokasi dan tiba empat minit kemudian.
+
+“Berdasarkan maklumat awal yang diterima daripada pengadu, terdapat satu mayat ditemukan hanyut di sungai berkenaan,” menurut kenyataan itu.
+
+Pasukan bomba kemudian membantu membawa mayat mangsa ke darat sebelum menyerahkannya kepada pihak polis untuk tindakan lanjut.
+
+Operasi bantuan berjaya dikawal pada jam 8.11 pagi sebelum ditamatkan sepenuhnya pada jam 8.55 pagi selepas keadaan di lokasi disahkan selamat.
+
+Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan kini tertakluk kepada siasatan pihak polis.-TVS
+
+
+---
 ### 【叶耀星杯】Tay Motors-X力压群雄 勇夺男子组冠军
 
 *2026-12-30 04:30｜Bong Yi Sien*
@@ -203,28 +225,6 @@ Jumlah kerugian dan punca kejadian masih dalam siasatan.-TVS
 女子15岁以下组则由西连篮总称冠，晋中（傲阳）获得亚军，Tapah篮球俱乐部及七哩篮球俱乐部分别排名第三和第四，张以涵（5号）荣膺最有价值球员。
 
 本届赛事共设5个组别，吸引43支球队报名参赛，历时约一个半月，为不同年龄层的球员提供交流及竞技平台。
-
-
----
-### Mayat individu ditemukan hanyut di sungai berhampiran The Spring Bintulu
-
-*2026-12-30 03:40｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.00.53-AM.jpeg&q=75"></div>
-
-BINTULU, 30 Dis: Mayat seorang individu ditemukan hanyut di sungai berhampiran kawasan Waterfront, di belakang pusat beli-belah The Spring Bintulu, pagi tadi.
-
-Menurut kenyataan Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 7.50 pagi.
-
-Susulan itu, seramai lapan anggota dari Balai Bomba dan Penyelamat (BBP) Bintulu bersama sebuah jentera digerakkan ke lokasi dan tiba empat minit kemudian.
-
-“Berdasarkan maklumat awal yang diterima daripada pengadu, terdapat satu mayat ditemukan hanyut di sungai berkenaan,” menurut kenyataan itu.
-
-Pasukan bomba kemudian membantu membawa mayat mangsa ke darat sebelum menyerahkannya kepada pihak polis untuk tindakan lanjut.
-
-Operasi bantuan berjaya dikawal pada jam 8.11 pagi sebelum ditamatkan sepenuhnya pada jam 8.55 pagi selepas keadaan di lokasi disahkan selamat.
-
-Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan kini tertakluk kepada siasatan pihak polis.-TVS
 
 
 ---
@@ -379,36 +379,6 @@ Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan
 校方将通过科技创新，全面提升校园科技应用水平、教学素质及行政效率，致力打造更安全、高效及具可持续发展能力的智慧校园。
 
 四小也将秉持以科技赋能教育、以智慧推动发展理念，携手校董会、教师及家长，为学生创造更优质学习环境，推动学校迈向新发展里程碑。
-
-
----
-### Trump tidak maklumkan Putin rancangan serang Cuba
-
-*2026-12-29 23:08｜更新：2026-12-29 23:08｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F03%2FAFP__20250212__36XK8UQ__v3__HighRes__ComboUsRussiaUkrainePutinTrump.jpg&q=75"></div>
-
-MOSCOW, 30 Dis: Presiden Amerika Syarikat (AS) Donald Trump tidak memaklumkan kepada Presiden Rusia Vladimir Putin mengenai rancangan Washington untuk menyerang Cuba, kata Kremlin pada Selasa, lapor Anadolu Ajansi (AA).
-
-Bercakap pada sidang media di Moscow, Jurucakap Kremlin Dmitry Peskov berkata tiada perbualan telefon antara kedua-dua pemimpin itu dijadualkan susulan laporan serangan AS berkenaan.
-
-“Trump tidak memaklumkan Putin mengenai serangan ke atas Cuba,” katanya.
-
-Bagaimanapun, Peskov berkata Moscow berhasrat meneruskan dialog dengan Washington, sambil menyifatkan perbincangan sebagai cara terbaik untuk menyelesaikan perselisihan yang paling sukar sekalipun.
-
-“Kami percaya isu paling sukar tetap perlu dibincangkan dan masalah harus diselesaikan melalui dialog. Oleh itu, sudah tentu kami akan terus berkomunikasi dengan rakan sejawat kami di AS,” katanya.
-
-Terdahulu, Rusia mengecam serangan udara AS ke atas Cuba dan menyifatkannya sebagai “penggunaan kekerasan yang menyalahi undang-undang terhadap negara berdaulat.”
-
-Pada Isnin, tentera AS menyerang beberapa kemudahan di Pelabuhan Havana yang didakwa mengeluarkan dron. Susulan serangan itu, Havana memutuskan hubungan diplomatik dengan Washington.
-
-Washington meningkatkan tekanan ke atas Havana sejak setahun lepas, termasuk melalui sekatan bahan api dan perintah eksekutif bertarikh 29 Jan yang mengancam untuk mengenakan tarif terhadap negara yang membekalkan minyak kepada Cuba.
-
-Kekurangan bahan api yang diburukkan lagi oleh sekatan penghantaran minyak oleh AS serta infrastruktur yang semakin uzur telah mencetuskan gangguan bekalan elektrik berulang di seluruh negara dan terputusnya bekalan elektrik harian di Havana tahun ini, sekali gus menjejaskan operasi hospital serta bekalan air.
-
-Peskov turut memaklumkan bahawa bekalan gas Rusia ke Slovakia dibincangkan dalam pertemuan antara Putin dan Perdana Menteri Slovakia Robert Fico pada Isnin.
-
-Beliau menyifatkan dialog antara kedua-dua pemimpin itu sebagai “penting” sambil memuji Fico sebagai “antara segelintir pemimpin Eropah yang percaya masalah dan perselisihan paling sukar perlu diselesaikan melalui dialog.”-TVS
 
 
 ---

@@ -1,4 +1,24 @@
-### Gucci apologizes for leaked "cow" comments about customers
+### 9 anticipated cultural highlights of 2027
+
+*2026-12-30 17:22*
+
+Fans of David Bowie and Beethoven already know that 2027 will be special. Here are some of the noteworthy anniversaries and unusual events for the upcoming year.
+
+標籤：Culture
+
+
+---
+### How the quest for immortality gave us fireworks
+
+*2026-12-30 17:19*
+
+Fireworks have celebrated peace, projected power and inspired awe. But the pyrotechnic mixture within emerged from an unlikely pursuit: the search for eternal life.
+
+標籤：Culture
+
+
+---
+### Gucci apologizes for leaked 'cow' comments about customers
 
 *2026-12-30 16:22*
 
@@ -173,26 +193,6 @@ Bird-watching has shed its old-fashioned image and is booming among young people
 *2026-12-30 07:18*
 
 The death toll following the collapse of a house in Leverkusen has risen to eight. Police said a resident may have deliberately caused an explosion at the site.
-
-標籤：News
-
-
----
-### Russia attacks Kyiv ahead of New Year ceasefire
-
-*2026-12-30 03:36*
-
-Russia struck the Ukrainian capital of Kyiv shortly after midnight. Three people were hurt, hours before a US-brokered two-day truce is set to start. One person was killed in the neighboring city of Boryspil.
-
-標籤：News
-
-
----
-### US: F-16 fighter jets collide on tarmac of Arizona airport
-
-*2026-12-30 01:00*
-
-The F-16 jets, which belong to the Taiwanese Air Force, were in Arizona for training exercises. Both pilots escaped without apparent injuries.
 
 標籤：News
 
