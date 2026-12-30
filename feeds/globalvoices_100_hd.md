@@ -5970,7 +5970,7 @@ ADN-Balkans的創始成員包含兩個全球之聲的內容夥伴，分別是來
 
 阿根廷自上月三十日進入強制居家隔離後，因遭受性暴力而撥打求助專線的女性增加了六成之多。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fes.globalvoices.org%2Fwp-content%2Fuploads%2F2020%2F03%2Fruidazo-800x450.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fes.globalvoices.org%2Fwp-content%2Fuploads%2F2020%2F03%2Fruidazo.png&q=75"></div>
 
 阿根廷公共新聞電視台(Televisión Pública Noticias)在 Youtube 頻道上的截圖。
 

@@ -24,7 +24,7 @@ The unit has been created to stop boats in remote areas amid fears that gangs wi
 ---
 ### Google says cutting-edge AI code stolen in Christmas hack
 
-*2026-12-30 03:43*
+*2026-12-30 10:47*
 
 The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
 
@@ -34,7 +34,7 @@ The breach adds to a wave of cyber-attacks that have been linked to the rise of 
 
 *2026-12-30 10:28*
 
-Tributes paid to Melanie Carew, 69, chair of tennis club found dead in Dulwich house.
+Tributes are paid to Melanie Carew, 69, who was chair of the local tennis club.
 
 
 ---
@@ -86,11 +86,11 @@ The Dalai Lama publicly recognised the child as the latest in the Bogd lineage i
 
 
 ---
-### Returning Raducanu 'confident' but expects 'hiccups' after seven months out injured
+### Stolen Christmas presents tracked down by police and returned within two hours
 
-*2026-12-30 09:34*
+*2026-12-30 10:54*
 
-Emma Raducanu says she feels confident in her body but expects "hiccups down the road" as she prepares to return to action after seven months out with injury.
+The Bishop Auckland family's haul was returned on Christmas Day, according to Durham Police.
 
 
 ---
@@ -134,11 +134,19 @@ Alina Fernández, who lives in the US, says she hopes that military action again
 
 
 ---
-### Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion
+### Returning Raducanu 'confident' but expects 'hiccups' after seven months out injured
 
-*2026-12-29 23:45*
+*2026-12-30 09:34*
 
-Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.
+Emma Raducanu says she feels confident in her body but expects "hiccups down the road" as she prepares to return to action after seven months out with injury.
+
+
+---
+### Isle of Barra faces empty supermarket shelves into the new year as ferries cancelled
+
+*2026-12-30 10:47*
+
+Islanders have faced shortages of milk, bread and fresh produce after bad weather and ferry cancellations left shop shelves bare for more than a week.
 
 
 ---
@@ -150,11 +158,11 @@ Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.
 
 
 ---
-### Snow and ice warnings for parts of UK as colder weather set to arrive
+### Co-pilot who survived Nigeria plane crash dies in hospital
 
-*2026-12-29 16:09*
+*2026-12-30 10:28*
 
-Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
+All five crew members are now dead - investigators are trying to determine the cause of the crash.
 
 
 ---
@@ -171,14 +179,6 @@ A video of the alleged assault in August went viral, sparking sympathy for the e
 *2026-12-30 08:25*
 
 Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.
-
-
----
-### Four dead after storms in US northeast as West Coast braces for severe weather
-
-*2026-12-30 02:28*
-
-After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.
 
 
 ---
@@ -227,6 +227,14 @@ Everton boss David Moyes warns fans to be "careful what you wish for" after they
 *2026-12-30 09:34*
 
 Rain in Melbourne denies New Zealand the chance to seal a series victory against Australia on the fifth day of the third Test.
+
+
+---
+### Cross ends Greaves' dream run as Littler marches on
+
+*2026-12-29 23:45*
+
+Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.
 
 
 ---

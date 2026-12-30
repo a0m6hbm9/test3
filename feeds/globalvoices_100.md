@@ -1170,7 +1170,7 @@ Las empresas estadounidenses en Ecuador siempre han tenido declaraciones con int
 
 一直以來，中國的經濟和能源產業都依賴煤炭，替中國和其他國家帶來環境和健康風險。為了減少對煤炭的依賴，中國國務院在 2013 年公佈了一項 空氣污染防治行動計劃 ，並提出實施「煤改氣」和「煤改電」。儘管中國正在提升 國內的天然氣和石油生產 ，但目前仍依賴進口天然氣。2021 年，中國對 外國天然氣的依賴度 達到了44.37％。中國的主要天然氣 供應國 有澳洲、俄羅斯、卡達和土庫曼，其中土庫曼的天然氣佔中國管道天然氣進口的 一半以上 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FScreenshot-2024-06-06-at-12.35.17%E2%80%AFPM.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FScreenshot-2024-06-06-at-12.35.17%E2%80%AFPM.png&q=75"></div>
 
 中亞-中國天然氣管道系統的一部分。圖片來自中國新華電視TV Youtube 頻道。
 
@@ -2570,7 +2570,7 @@ Betcha didn't know Taiwan has many indigenous tribes. Here is one, the Seediq �
 
 而女孩們覺得，男生跳起舞來就和 旁遮普 的 邦哥拉舞蹈 沒有兩樣，會毫不保留地表現出興高采烈的樣子；可男孩們卻認為，跳舞嘛，就是要把自己有多麼身強力壯給好好地表現出來，所以會特意在跳舞時加入側手翻、或者一些複雜的 地板動作 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2FBoys-Do-the-Bhangra.gif&q=10"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2FBoys-Do-the-Bhangra.gif&q=1"></div>
 
 這個小女孩覺得，男生跳起舞來就是這個樣子。
 

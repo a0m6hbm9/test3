@@ -2,7 +2,7 @@
 
 *2026-12-30 16:32｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQkniUuDF7E9MqS_96Cm9VHdfX-FrAwJ76enz2aqYw7CKeFtbpJbhVp0oQXcCC05SbwFKt28v_9fswCaPSpQXt0-yBTtURvoYA8NpfLlHux0LLPcHYGfjvJFgYM6s9QbR4/vnanet-vna-potal-ga-ha-noi-don-nguoi-dan-quay-lai-sau-ky-nghi-tet-nguyen-dan.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQkniUuDF7E9MqS_96Cm9VHdfX-FrAwJ76enz2aqYw7CKeFtbpJbhVp0oQXcCC05SbwFKt28v_9fswCaPSpQXt0-yBTtURvoYA8NpfLlHux0LLPcHYGfjvJFgYM6s9QbR4%2Fvnanet-vna-potal-ga-ha-noi-don-nguoi-dan-quay-lai-sau-ky-nghi-tet-nguyen-dan.jpg.webp&q=75"></div>
 
 2027年农历春节期间，多趟南往北列车车票接近售罄，而从河内开往胡志明市方向的列车却有大量空座。为吸引旅客乘坐这些车次，越南铁路部门推出最高达80%的票价优惠，并建议各家庭选择“反向过年”出行方式。
 
@@ -42,7 +42,7 @@ VPBank将根据对发明专利证书法律效力、技术商业化开发方案�
 
 武海军部长表示，2027年，政府总理已指示并交由科学技术部开展企业技术创新需求调查。武海军部长分享说：“现在我们不能再只是坐在办公室里等待企业提交申请材料了。科学技术部必须直接走访企业，了解企业的技术创新需求所在，切实评估实际成效，并研究如何制定支持企业的政策。”该部始终坚持的理念是：发挥国家资源的杠杆作用，以企业为创新中心和主体；承诺与企业携手合作，将技术应用于各项生产实践，帮助企业提高生产率、提升质量和竞争力。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoULfML09AC8Rx-gZWKb9Nvh3jaJUqTG1JNukGEg1nJpwEkgaPKhi4oNDAa2LmQpJHQRvBiacb8Feg9zCVHLeUiiRQMctWG3AsAkZJ1EaJjTO3a938SUj5A2G4-rynd7Sm0/vnanet-potal-mo-huong-tiep-can-von-tu-tai-san-tri-tue-cho-doanh-nghiep-viet-nam.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>科技部长武海军向参与实施两项新金融解决方案的银行和企业代表献花。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmemtlozc-GdfBirxoYjBdoULfML09AC8Rx-gZWKb9Nvh3jaJUqTG1JNukGEg1nJpwEkgaPKhi4oNDAa2LmQpJHQRvBiacb8Feg9zCVHLeUiiRQMctWG3AsAkZJ1EaJjTO3a938SUj5A2G4-rynd7Sm0%2Fvnanet-potal-mo-huong-tiep-can-von-tu-tai-san-tri-tue-cho-doanh-nghiep-viet-nam.jpg.avif&q=75"></div><p align="center"><em>科技部长武海军向参与实施两项新金融解决方案的银行和企业代表献花。（图片来源：越通社）</em></p>
 
 通过贷款利息补贴政策，在入选项目中，初步实现了每投入1越盾财政资金，带动近25越盾技术创新投资资金的效果。通过首次在越南试点的基于知识产权贷款方案，越南正逐步建立起一个良性循环：通过研究创造技术，开发技术创造经济价值，再将收益投入创新活动。然而，该计划能否实现可持续发展并长期延续，也在很大程度上取决于企业。支持成效必须通过企业创造的生产率、质量和营业收入来衡量。
 
@@ -58,7 +58,7 @@ VPBank将根据对发明专利证书法律效力、技术商业化开发方案�
 
 12月30日，岘港市统计局举行新闻发布会，公布2026年经济社会统计数据。据此，2026年全年岘港市地区生产总值（GRDP）预计同比增长11.29%。下半年增长动能明显加快：第四季度增长13.93%，推动下半年整体增速达12.96%。凭借这一成绩，岘港在全国34个省市中排名第8，在9个中央直辖市中排名第4。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQkniUuDF7E9MqS_96Cm9VHYZYOwKJ9Ti3Al35ibhmwkPLIDu2pKl5RPh29bgQMOetOinel-6tmjJEeRtlT_t8H/vnanet-potal-da-nang-grdp-quy-i2026-uoc-tang.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQkniUuDF7E9MqS_96Cm9VHYZYOwKJ9Ti3Al35ibhmwkPLIDu2pKl5RPh29bgQMOetOinel-6tmjJEeRtlT_t8H%2Fvnanet-potal-da-nang-grdp-quy-i2026-uoc-tang.jpg.webp&q=75"></div>
 
 据越通社报道，12月30日，岘港市统计局举行新闻发布会，公布2026年经济社会统计数据。
 
@@ -88,7 +88,7 @@ VPBank将根据对发明专利证书法律效力、技术商业化开发方案�
 
 *2026-12-30 13:41｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAG6X8J7j97McMHg_5m0BzkM/231.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAG6X8J7j97McMHg_5m0BzkM%2F231.jpg.webp&q=75"></div>
 
 越南和美国结束《互惠、公平和均衡贸易协定》（ART）谈判将为双边经济关系注入新动力，也为两国扩大贸易投资合作、加强供应链对接创造了更多机遇。
 
@@ -142,7 +142,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-30 11:07｜更新：2026-12-30 12:26｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiDad_q26UvTS8oXIqIoOCvico8TvfzZUE-Vh7go75uag/banh-pia.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiDad_q26UvTS8oXIqIoOCvico8TvfzZUE-Vh7go75uag%2Fbanh-pia.jpg.webp&q=75"></div>
 
 据越通社报道，为弘扬、保护和发挥国家级非物质文化遗产——绿豆榴梿饼传统制作技艺的价值，同时宣传推广京族、高棉族和华族三个民族的饮食文化交融特色，12月29日晚，以“自豪芹苴特色绿豆榴梿饼”为主题的2026年首届芹苴绿豆榴梿饼节在芹苴市安宁乡新华园旅游区正式开幕。
 
@@ -158,7 +158,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-30 11:00｜更新：2026-12-30 12:26｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg0ozWLBcXXoh3KQmR2TuzKC_Ul819HAUEL7YMC8CizfCJX7qrtgwzatrHjfIaCOd48qZI4dlwxC7sEM5_zKsMyrY77tlIHmpASRZF2T8zbvgMww0nVnpimGyImwsIiZfBvRo93VeevWzmtyEtw6MIocgI5vPXUq2KuX3QzhuNq8g/screenshot-2026-08-04-at-16-12-48-tuan-du-lich-ninh-binh-hua-hen-mang-den-cho-du-khach-nhieu-trai-nghiem-thu-vi.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg0ozWLBcXXoh3KQmR2TuzKC_Ul819HAUEL7YMC8CizfCJX7qrtgwzatrHjfIaCOd48qZI4dlwxC7sEM5_zKsMyrY77tlIHmpASRZF2T8zbvgMww0nVnpimGyImwsIiZfBvRo93VeevWzmtyEtw6MIocgI5vPXUq2KuX3QzhuNq8g%2Fscreenshot-2026-08-04-at-16-12-48-tuan-du-lich-ninh-binh-hua-hen-mang-den-cho-du-khach-nhieu-trai-nghiem-thu-vi.png.webp&q=75"></div>
 
 蜿蜒流淌于雄伟石灰岩山脉之间的河流、历经数百万年自然造化而成的神秘洞穴，以及一座拥有1000多年历史的古都遗迹，共同构成了华闾古都对法国游客的独特吸引力。
 
@@ -178,7 +178,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-30 10:19｜更新：2026-12-30 10:46｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgqH8uEnqrJfq1t90iuWGYcdg_0p1uFCM6ciNdNjkEgSw/sao-vang.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgqH8uEnqrJfq1t90iuWGYcdg_0p1uFCM6ciNdNjkEgSw%2Fsao-vang.jpg.webp&q=75"></div>
 
 据越通社报道，胡志明共青团中央委员会、越南青年联合会中央委员会及越南青年企业家协会29日下午在河内联合举办2026年“越南金星奖”颁奖典礼。越共中央政治局委员、政府常务副总理范嘉足出席活动并颁发奖项。
 
@@ -200,7 +200,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-30 10:05｜更新：2026-12-30 10:46｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgJAERW1mgc9EUjPyaMK45V/kt.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgJAERW1mgc9EUjPyaMK45V%2Fkt.jpg.webp&q=75"></div>
 
 2026年即将落下帷幕，世界经济仍面临地缘政治局势不稳定、运输成本高企以及多个主要市场纷纷设置技术壁垒等挑战。在困难重重、变数难测的背景下，越南各拳头经济产业依然创造出一项项纪录，成为推动增长目标冲线达标的“发射台”。
 
@@ -778,7 +778,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 *2026-12-30 10:55｜更新：2026-12-30 12:26｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi5JPxV6MVgOPgmPQj2fIWmBzED0cGG-tq2vLg7ESDT30Ny4pIYHlOueEC-kI3ezaJtDS4GrDqb3Dky89W9iToe8XG8fCSmVKghKMP9LMzuzQ/potal-kim-ngach-xnk-qua-cac-cua-khau-lang-son-tang-37.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi5JPxV6MVgOPgmPQj2fIWmBzED0cGG-tq2vLg7ESDT30Ny4pIYHlOueEC-kI3ezaJtDS4GrDqb3Dky89W9iToe8XG8fCSmVKghKMP9LMzuzQ%2Fpotal-kim-ngach-xnk-qua-cac-cua-khau-lang-son-tang-37.jpg.webp&q=75"></div>
 
 在进出口活动保持积极增长势头的背景下，口岸经济继续彰显其作为谅山省经济发展引擎的重要作用。
 
@@ -802,7 +802,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 *2026-12-30 10:48｜更新：2026-12-30 12:25｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiO8c38HfTSlyTQERmzx4fqGVnCpsjrKCIGqTyEx8I40ugdIEz53MIm3XxjNDER5iP885hsQNtuTS6rX3UfoPFDFGLOCyRWT_nFiW57fCC0YjqSMGGmzPOw1gJ0-kfpxMoLYLg4HkaCcMjceNYs_3hR/potal-pho-chu-tich-nuoc-du-le-khai-giang-tai-truong-pho-thong-noi-tru-th-va-thcs-chieng-son-son-la.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiO8c38HfTSlyTQERmzx4fqGVnCpsjrKCIGqTyEx8I40ugdIEz53MIm3XxjNDER5iP885hsQNtuTS6rX3UfoPFDFGLOCyRWT_nFiW57fCC0YjqSMGGmzPOw1gJ0-kfpxMoLYLg4HkaCcMjceNYs_3hR%2Fpotal-pho-chu-tich-nuoc-du-le-khai-giang-tai-truong-pho-thong-noi-tru-th-va-thcs-chieng-son-son-la.jpg.webp&q=75"></div>
 
 据越通社报道，12月29日下午，山罗省人民委员会召开会议，总结落实越共中央政治局2025年7月18日发布的在山罗省边境乡投资建设学校的第81-TB/TW号结论通知的情况。
 

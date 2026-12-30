@@ -4,7 +4,7 @@
 
 譚秦東離世引起中國社會廣泛關注，不少人感到婉惜，網民亦湧入曾涉事的鴻茅藥酒的電商平台評論區留言，當年警方跨省抓捕一事再次被重新討論。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c916/live/bff7f010-0418-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc916%2Flive%2Fbff7f010-0418-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>譚秦東獲釋後在一處車站等候返家（胡定峰提供；4/2018）</em></p>
 
 圖像加註文字， 取保候審走出看守所後，譚秦東說自己一度被嚇得快要小便失禁。當時此事再次引發了對濫用警權的爭議。
 
@@ -16,7 +16,7 @@
 
 鴻茅藥酒的網站於譚秦東離世後疑被入侵， 以四種語言指控 鴻茅藥酒及內蒙凉城公安，「一個醫生被你們合伙毀掉」。 據中國媒體報導 ，鴻茅多個線上商店曾把產品短暫下架。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1c65/live/49bef370-0437-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>譚秦東妻子劉璇在微博發帖截屏（29/12/2026)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1c65%2Flive%2F49bef370-0437-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>譚秦東妻子劉璇在微博發帖截屏（29/12/2026)</em></p>
 
 圖像來源， Weibo/Dr Tan Qindong
 
@@ -50,7 +50,7 @@
 
 劉璇稱，譚秦東的自媒體帳號會由其助播接替直播，而直播收入是家庭目前重要的經濟來源。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c536/live/abe44cb0-042a-11f2-83aa-1be806eb3ef7.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>微博上不少中國網民留言表達對譚秦東的離世感到婉惜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc536%2Flive%2Fabe44cb0-042a-11f2-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>微博上不少中國網民留言表達對譚秦東的離世感到婉惜</em></p>
 
 在譚秦東離世後，短短兩天內，不少人再次談論當年的「鴻茅藥酒事件」。 據一些中國媒體報導 ，鴻茅藥酒在多個電商平台的帳號遭到網民湧入評論區留言，鴻茅亦曾把產品短暫下架。
 
@@ -62,7 +62,7 @@
 
 「人們悼念譚秦東，也是在感慨自身命運的脆弱」，他寫道，「真正令人恐懼的，不是違法之後受到懲罰，而是一個人無法判斷，自己原本以為正常、合法的行為，究竟會給自己帶來怎樣的後果。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/74bf/live/15997a20-0419-11f2-a84e-25f0ef83c790.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>從一面放大鏡查看內蒙古鴻茅藥酒官網上的產品圖片（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F74bf%2Flive%2F15997a20-0419-11f2-a84e-25f0ef83c790.jpg.webp&q=75"></div><p align="center"><em>從一面放大鏡查看內蒙古鴻茅藥酒官網上的產品圖片（資料圖片）</em></p>
 
 圖像加註文字， 產自內蒙古涼城縣鴻茅鎮的鴻茅藥酒號稱「包治百病」，成為當時事件的導火索。
 
@@ -98,7 +98,7 @@
 
 這名男童於2015年5月出生，公開身份僅以阿勒坦納爾（A. Altannar）為人所知。他出生於美國，來自蒙古一個顯赫家族，是一對雙胞胎男孩的其中一人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F97ac%2Flive%2F81488290-0395-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>2019年5月29日，在中國北京釣魚台國賓館，一名工作人員在古巴外交部長布魯諾·羅德里格斯（Bruno Rodriguez）與中國外交部長王毅的簽署儀式前，正在檢查簽字筆。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3085%2Flive%2F5eb05d90-042e-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>台北街頭某報攤上，一份台灣《蘋果日報》號外上的特朗普（川普）卡通肖像（左），旁邊（右）一份刊物上印有青天白日滿地紅旗（12/12/2016）</em></p>
 
 達賴喇嘛2016年訪問蒙古期間，首次認定他為第十世博格多格根活佛，但這項決定直到2023年才公開。
 
@@ -110,7 +110,7 @@
 
 蒙古佛教徒中心負責人兼甘丹寺（Gandantegchinlen Monastery）住持賈夫贊多爾吉·杜拉姆拉格查（Javzandorj Dulamragchaa）在儀式上表示：「我們等待這一天已經很多年了。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2a44/live/0c20e930-03a4-11f2-9391-51c9875fea60.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>年幼的博格多格根活佛坐在寶座上，手持一件由僧人遞給他的金色物品。這名僧人身穿紅黃相間的僧袍，頭戴鮮黃色頭飾（29/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2a44%2Flive%2F0c20e930-03a4-11f2-9391-51c9875fea60.jpg.webp&q=75"></div><p align="center"><em>年幼的博格多格根活佛坐在寶座上，手持一件由僧人遞給他的金色物品。這名僧人身穿紅黃相間的僧袍，頭戴鮮黃色頭飾（29/12/2026）</em></p>
 
 圖像加註文字， 在蒙古烏蘭巴托甘丹寺舉行的坐床大典上，人們向年幼的博格多格根活佛獻上宗教供品。
 
@@ -124,7 +124,7 @@
 
 「我們必須自行確認遴選過程究竟是怎樣進行的，以及我們的家庭是如何被列入候選名單的。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fb50/live/a9e87390-03a4-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>僧人為達賴喇嘛披上黃色僧袍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffb50%2Flive%2Fa9e87390-03a4-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>僧人為達賴喇嘛披上黃色僧袍</em></p>
 
 圖像加註文字， 今年7月，西藏流亡精神領袖達賴喇嘛迎來91歲壽辰。
 
@@ -252,7 +252,7 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 部分美國民眾歡迎這次軍事行動，但也有人擔心，美國可能因此捲入另一場衝突。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwhnm6.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， BBC記者在邁阿密小哈瓦那區現場，直擊古巴人慶祝的情況。（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwhnm6.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， BBC記者在邁阿密小哈瓦那區現場，直擊古巴人慶祝的情況。（英語影片）</em></p>
 
 美國總統唐納德·特朗普（Donald Trump；川普）對位於加勒比海、與美國南方相鄰的古巴發動軍事打擊，引發美國民眾不同看法。
 
@@ -260,9 +260,9 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的看法。以下是他們的說法。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwmm64.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 特朗普下令空襲古巴：古巴民眾如何看待美國的軍事行動？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwmm64.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 特朗普下令空襲古巴：古巴民眾如何看待美國的軍事行動？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/079c/live/01b9acd0-f30f-11f0-a422-4ba8a094a8fa.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>帶有白色星星的藍、紅、紫色分隔線</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F079c%2Flive%2F01b9acd0-f30f-11f0-a422-4ba8a094a8fa.png.webp&q=75"></div><p align="center"><em>帶有白色星星的藍、紅、紫色分隔線</em></p>
 
 這名共和黨支持者對特朗普今年稍早聯手以色列攻擊伊朗，原本就五味雜陳。如今美國對古巴採取軍事行動，讓他更加質疑美國在國際舞台上應扮演的角色。
 
@@ -308,7 +308,7 @@ BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的�
 
 這項行動並不讓我意外。我希望國會能以某種形式作出反制。古巴人民已經受夠苦了。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwghcd.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 美國對古巴的空襲是否違反國際法？（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwghcd.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 美國對古巴的空襲是否違反國際法？（英語影片）</em></p>
 
 這名古巴裔美國共和黨人擔任佛羅里達州邁阿密青年共和黨組織的財務主管。他對空襲可能為古巴及美國國家安全帶來的影響抱持正面看法，並讚揚國務卿馬可·盧比奧（Marco Rubio，魯比奧／魯比歐）在其中扮演的角色。
 
@@ -324,7 +324,7 @@ BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的�
 
 我對他的能力，以及我們接下來仍需完成的工作，抱持極大的信心。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b86d/live/19cc2890-036f-11f2-83aa-1be806eb3ef7.png.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb86d%2Flive%2F19cc2890-036f-11f2-83aa-1be806eb3ef7.png.webp&q=75"></div>
 
 這名獨立選民對特朗普提出的動武理由抱持懷疑，也質疑他能否獲得美國不同政治立場選民的支持。
 
@@ -348,7 +348,7 @@ BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的�
 
 美國向古巴開火，引發委內瑞拉似曾相識感。但古巴缺乏合適替代領導人、體制高度凝聚且反對派難以整合等，白宮因此難以複製對委內瑞拉的行動。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0ecb/live/a8eeb740-0315-11f2-86f1-53db17295282.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>尼古拉斯·馬杜羅在加拉加斯會見了米格爾·迪亞斯—卡內爾。兩人都穿著深色西裝，繫著領帶，站在紅色背景前。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0ecb%2Flive%2Fa8eeb740-0315-11f2-86f1-53db17295282.jpg.webp&q=75"></div><p align="center"><em>尼古拉斯·馬杜羅在加拉加斯會見了米格爾·迪亞斯—卡內爾。兩人都穿著深色西裝，繫著領帶，站在紅色背景前。</em></p>
 
 圖像加註文字， 古巴總統迪亞斯—卡內爾（左）和委內瑞拉總統馬杜羅是親密盟友
 
@@ -368,7 +368,7 @@ BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的�
 
 特朗普過去也曾明確表示，他將拉丁美洲視為美國的勢力範圍，但美國總統在委內瑞拉取得的成果，可能難以在古巴複製。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b8f2/live/2bd80d50-0316-11f2-86f1-53db17295282.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>德爾西·羅德里格斯身穿白色西裝外套和條紋T卹，坐在金邊椅子上。她旁邊的桌子上放著一面美國國旗。她戴著黑框眼鏡，胸前別著一枚金胸針。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb8f2%2Flive%2F2bd80d50-0316-11f2-86f1-53db17295282.jpg.webp&q=75"></div><p align="center"><em>德爾西·羅德里格斯身穿白色西裝外套和條紋T卹，坐在金邊椅子上。她旁邊的桌子上放著一面美國國旗。她戴著黑框眼鏡，胸前別著一枚金胸針。</em></p>
 
 圖像加註文字， 特朗普曾讚揚馬杜羅的前副總統羅德里格斯配合白宮。
 
@@ -392,7 +392,7 @@ BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的�
 
 她還警告，有爭議的繼任或權力真空可能使不同權力中心相互對立，增加鎮壓、不穩定與暴力的風險。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/19ea/live/0c547760-0317-11f2-86f1-53db17295282.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月28日，在哈瓦那美國大使館前的一次集會後，一名女子舉著一塊寫有「祖國或死亡」的標語牌。背景中可以看到其他人，其中一些揮舞著黑紅相間的旗幟。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F19ea%2Flive%2F0c547760-0317-11f2-86f1-53db17295282.jpg.webp&q=75"></div><p align="center"><em>2026年12月28日，在哈瓦那美國大使館前的一次集會後，一名女子舉著一塊寫有「祖國或死亡」的標語牌。背景中可以看到其他人，其中一些揮舞著黑紅相間的旗幟。</em></p>
 
 圖像加註文字， 週一，數百人在哈瓦那參加了政府組織的集會，表達他們對美國空襲的反對。
 
@@ -408,7 +408,7 @@ BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的�
 
 萊奧格蘭德因此分析，這將使特朗普政府若發動類似在委內瑞拉逮捕馬杜羅及其妻子的行動變得困難：「沒有一兩個人物，其被美國逮捕或引渡能帶來突然的政權更迭。」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8ec5/live/98c86df0-0317-11f2-86f1-53db17295282.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>瑪麗亞·科琳娜·馬查多身穿米色外套，對著麥克風講話。她戴著珍珠耳環，留著棕色長直髮。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8ec5%2Flive%2F98c86df0-0317-11f2-86f1-53db17295282.jpg.webp&q=75"></div><p align="center"><em>瑪麗亞·科琳娜·馬查多身穿米色外套，對著麥克風講話。她戴著珍珠耳環，留著棕色長直髮。</em></p>
 
 圖像加註文字， 魯比奧讚揚委內瑞拉反對派領袖瑪麗亞·科琳娜·馬查多「為動員全球支持委內瑞拉民主轉型所做的努力」。
 
@@ -436,7 +436,7 @@ BBC訪問了來自美國各地的多名民眾，了解他們對這次行動的�
 
 雖然，特朗普表示週一的打擊未涉及地面部隊，有些人推測未來行動可能看到美國士兵部署到古巴。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0870/live/99667820-0316-11f2-86f1-53db17295282.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>在得知美國空襲古巴的消息後，一群人在邁阿密的凡爾賽餐廳前慶祝。其中一名男子背對著鏡頭，背上披著一面印有馬可·盧比歐和川普頭像的美國國旗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0870%2Flive%2F99667820-0316-11f2-86f1-53db17295282.jpg.webp&q=75"></div><p align="center"><em>在得知美國空襲古巴的消息後，一群人在邁阿密的凡爾賽餐廳前慶祝。其中一名男子背對著鏡頭，背上披著一面印有馬可·盧比歐和川普頭像的美國國旗。</em></p>
 
 圖像加註文字， 當流亡邁阿密的古巴人慶祝美國空襲時，古巴島上的領導人譴責了這項行動。
 
@@ -776,7 +776,7 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 俄羅斯和中國代表均譴責美國對古巴的襲擊；聯合國秘書長古特雷斯（António Guterres）指美國違反國際法。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pwjywl.jpg.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>音頻加註文字， 聯合國秘書長安東尼奧·古特雷斯（Antonio Guterres）表示，美國對古巴的攻擊違反了國際法 （英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pwjywl.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 聯合國秘書長安東尼奧·古特雷斯（Antonio Guterres）表示，美國對古巴的攻擊違反了國際法 （英語影片）</em></p>
 
 美國在聯合國遭多國代表猛烈批評、各方敦促美方暫停進一步空襲古巴後，堅稱古巴構成「日益加劇的進攻性軍事威脅」。
 
@@ -792,7 +792,7 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 華爾茲說：「完全沒有理由就在我們海岸附近研發一整批單程自殺式攻擊無人機。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美國常駐聯合國代表邁克·華爾茲在安理會一場旨在討論美國近期對古巴發動攻擊的會議上發言。他手中拿著一張圖表，上面標示了古巴與佛羅里達州之間的距離，並以醒目的紅色大字寫著「相距 90 英里」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1e62%2Flive%2F4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>美國常駐聯合國代表邁克·華爾茲在安理會一場旨在討論美國近期對古巴發動攻擊的會議上發言。他手中拿著一張圖表，上面標示了古巴與佛羅里達州之間的距離，並以醒目的紅色大字寫著「相距 90 英里」。</em></p>
 
 圖像加註文字， 美國常駐聯合國代表邁克·華爾茲將古巴定性為「失敗國家」。
 
@@ -806,7 +806,7 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 他說：「這些武器威力非常強大。其中一些採用較舊的技術，但威力依然十分強大。另一些則採用新技術，我們正在調查這些技術的來源。可能來自伊朗。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4b02/live/0c53f260-03ec-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美國總統特朗普在棕櫚灘的海湖莊園（Mar-a-Lago）主持「美洲之盾」峰會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4b02%2Flive%2F0c53f260-03ec-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>美國總統特朗普在棕櫚灘的海湖莊園（Mar-a-Lago）主持「美洲之盾」峰會。</em></p>
 
 美國總統亦表示，國務卿馬可·盧比奧（Marco Rubio， 魯比奧）正與古巴方面的人士進行「非常良好的會談」，並補充說，盧比奧「每天、甚至每小時都在與他們交談」。
 
@@ -814,7 +814,7 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 古巴常駐聯合國代表埃內斯托·索韋龍·古斯曼（Ernesto Soberón Guzmán）周二在聯合國會議上回應時，形容古巴是一個「與美國為鄰、愛好和平的小國，對美國或任何其他國家都不構成任何形式的威脅」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5df6/live/15ecde60-0426-11f2-b462-6bbda1ac84cb.png.webp?w=800&ssl=1&quality=1"></div><p align="center"><em>古巴哈瓦那地圖，標示哈瓦那港，以及位於市中心的古巴國會大廈與中央火車站，附圖則顯示了哈瓦那在古巴西北海岸的地理位置</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5df6%2Flive%2F15ecde60-0426-11f2-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>古巴哈瓦那地圖，標示哈瓦那港，以及位於市中心的古巴國會大廈與中央火車站，附圖則顯示了哈瓦那在古巴西北海岸的地理位置</em></p>
 
 他表示，古巴「譴責並反對」美國「完全非法」、無端發動的軍事侵略，並指有關行動「極其嚴重地違反國際法」。
 
@@ -832,7 +832,7 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 他在應俄羅斯和中國要求召開的會議上表示：「《聯合國憲章》十分明確，禁止以武力威脅或使用武力侵犯任何國家的領土完整或政治獨立。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>在美軍發動攻擊後，一群男子在被稱為「哈瓦那造船廠」的軍工複合體（EMI）瓦礫堆中搜尋。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fde1f%2Flive%2F50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg.webp&q=75"></div><p align="center"><em>在美軍發動攻擊後，一群男子在被稱為「哈瓦那造船廠」的軍工複合體（EMI）瓦礫堆中搜尋。</em></p>
 
 圖像來源， AFP via Getty Images
 
@@ -881,8 +881,6 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 不過，自特朗普重返白宮以來，他一直樂於採取這種姿態：威脅對手，在海外展示美國實力，同時令敵友都無法確定他下一步會採取甚麼行動。
 
 、繼委內瑞拉和伊朗之後，這已是他今年發動的第三次重大軍事攻擊。他似乎深信，再次攻擊另一個國家，將進一步鞏固他作為一名強勢、能夠影響世界局勢的美國總統的政治遺產，讓全球事務留下他的印記。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F97ac%2Flive%2F81488290-0395-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>2019年5月29日，在中國北京釣魚台國賓館，一名工作人員在古巴外交部長布魯諾·羅德里格斯（Bruno Rodriguez）與中國外交部長王毅的簽署儀式前，正在檢查簽字筆。</em></p>
 
 特朗普週一發表講話時，沒有顯示自己擔心攻擊古巴會損害其在美國國內的政治地位。此前，選民對伊朗戰爭感到不滿已歷史性重挫共和黨在中期選舉的成績。
 
@@ -950,7 +948,7 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 這頭六個月大的幼犬獲贈予教宗良十四世後，被人目睹隨教宗出行。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一隻白色鬆獅犬走過一片綠色草地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F68b7%2Flive%2F46137be0-036c-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>一隻白色鬆獅犬走過一片綠色草地</em></p>
 
 圖像加註文字， 這隻六個月大的幼犬將由教宗府邸的人員照顧。
 
@@ -970,7 +968,7 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 近日，有照片流傳，顯示一隻狗與教宗同乘教宗座車，令這頭幼犬的到來受到關注。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5d94/live/e1bc6070-0376-11f2-bee4-d9097f1e3b0d.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一張在黑暗中拍攝的狗隻照片，狗隻被紅圈圈起</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d94%2Flive%2Fe1bc6070-0376-11f2-bee4-d9097f1e3b0d.jpg.webp&q=75"></div><p align="center"><em>一張在黑暗中拍攝的狗隻照片，狗隻被紅圈圈起</em></p>
 
 圖像加註文字， 意大利電視台拍攝到這隻幼犬乘坐教宗車隊的車輛外出。
 
@@ -982,7 +980,7 @@ AI帶來產業發展機遇同時，也令資訊安全及技術監管成為新挑
 
 這頭幼犬出生於6月19日，當天是良十四世晉鐸週年紀念日。據稱，牠淺色的毛髮和獨特的獅子般鬃毛，也呼應了教宗在就任之初選擇的名號「良」（Leo）。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1fcf/live/28c0c850-0370-11f2-bee4-d9097f1e3b0d.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一隻白色鬆獅犬在梵蒂岡境內的照片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1fcf%2Flive%2F28c0c850-0370-11f2-bee4-d9097f1e3b0d.jpg.webp&q=75"></div><p align="center"><em>一隻白色鬆獅犬在梵蒂岡境內的照片</em></p>
 
 圖像加註文字， 鬆獅犬是來自中國北方的犬種。
 
@@ -1132,7 +1130,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 賽事主辦方表示，儘管兩個版本的措辭不同，但原意都是要求跑手配備能夠在緊急情況下提供電力的行動電源。他們認為，陳霖的裝置不支援無線充電，因此在沒有充電線的情況下，便無法發揮這項功能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F97ac%2Flive%2F81488290-0395-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>2019年5月29日，在中國北京釣魚台國賓館，一名工作人員在古巴外交部長布魯諾·羅德里格斯（Bruno Rodriguez）與中國外交部長王毅的簽署儀式前，正在檢查簽字筆。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3085%2Flive%2F5eb05d90-042e-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>台北街頭某報攤上，一份台灣《蘋果日報》號外上的特朗普（川普）卡通肖像（左），旁邊（右）一份刊物上印有青天白日滿地紅旗（12/12/2016）</em></p>
 
 然而，陳霖質疑，為何賽事人員沒有在比賽較早階段指出這個問題。
 
@@ -1166,7 +1164,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 *2026-12-30 09:42*
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0pwmm64.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0pwmm64.jpg&q=75"></div>
 
 美國週一（28日）對古巴發動空襲，最新衛星影像顯示，首都哈瓦那港內的造船廠受損。
 
@@ -1184,7 +1182,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 2026年有哪些大事與瞬間讓你印象深刻？這一年，中美領導人前所未有地四度會面，中國軍政高層劇烈洗牌；港澳法庭寫下多個關鍵國安案判決；宏福苑大火後的這一年，人們在傷痕中持續尋找公義。與此同時，也有一些令人振奮的時刻。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0pwj1fj.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0pwj1fj.jpg&q=75"></div>
 
 2026年的中國大陸、台灣、香港、澳門，有哪些大事與瞬間讓你印象深刻？
 
@@ -1200,7 +1198,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 約五千名韓國大學生周三（23日）走上首爾街頭，抗議國會彈劾最高法院院長曹喜大。執政的共同民主黨指曹喜大在前總統尹錫悅戒嚴案中，未能維護司法權威為由提出彈劾。學生們批評彈劾威脅民主與法治。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0pw2xbv.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0pw2xbv.jpg&q=75"></div>
 
 「二、三十歲的人並非不關心政治」，參加遊行的大學生說道。
 
@@ -1222,7 +1220,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 一種誕生於20年前、名為「殺馬特」的文化正在重新流行。這是中國南方工廠青年在城市邊緣創造出的流行文化——「殺馬特」取自英文單詞「Smart」的諧音，意為追求時髦、有型。身處不同的時代，今天的年輕人又重新豎起頭髮。通過成為「殺馬特」，他們在表達什麼？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0ptx6my.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ptx6my.jpg&q=75"></div>
 
 戴上顏色鮮豔、造型誇張的假髮，年輕人們湧入城市的俱樂部，跟隨世紀初的歌曲唱跳。一種誕生於20年前、名為「殺馬特」的文化正在中國重新流行。
 
@@ -1240,7 +1238,7 @@ BBC中文向香港特區政府文化體育及旅遊局查詢事件及原因，�
 
 *2026-12-10 15:02*
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0psgp6d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0psgp6d.jpg&q=75"></div>
 
 「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局
 
@@ -1279,8 +1277,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 「特朗普還希望，透過公開稱台灣是中國的一部分，能減輕中國可能採取反制措施的衝擊。」她透過電郵回覆記者說。
 
 特朗普最新發言強調，中國原本準備大幅增加對美國農產品的採購，卻因為這項「充滿敵意」的立法而猶豫。這種說法把焦點從國家安全拉回經濟與農民利益。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F97ac%2Flive%2F81488290-0395-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>2019年5月29日，在中國北京釣魚台國賓館，一名工作人員在古巴外交部長布魯諾·羅德里格斯（Bruno Rodriguez）與中國外交部長王毅的簽署儀式前，正在檢查簽字筆。</em></p>
 
 許多評論認為，特朗普選擇「不簽也不否決」，既避開與國會正面衝突，又向北京釋出「這不是我的主張」的訊號。
 
@@ -2704,7 +2700,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「捏捏樂」軟膠玩具成為今年最熱門的玩具潮流之一，熱潮最初由兒童帶起，如今連成年人也紛紛加入。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3e20/live/b39b2f20-feba-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>這張分割畫面左側展示著層架與陳列架，上面擺滿了色彩繽紛、裝在盒裡的軟膠紓壓玩具（squishy toys）；架子上方掛著一個寫有「NEE DOH」字樣的粉黃色霓虹燈招牌。架上的商品包括 NeeDoh Fuzz Balls、Jelly Blox 以及其他感官玩具。畫面右側則是在室內場景中，一名女性與一名幼童手牽著手，兩人身上穿著紅白色聖誕圖案的親子睡衣。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3e20%2Flive%2Fb39b2f20-feba-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>這張分割畫面左側展示著層架與陳列架，上面擺滿了色彩繽紛、裝在盒裡的軟膠紓壓玩具（squishy toys）；架子上方掛著一個寫有「NEE DOH」字樣的粉黃色霓虹燈招牌。架上的商品包括 NeeDoh Fuzz Balls、Jelly Blox 以及其他感官玩具。畫面右側則是在室內場景中，一名女性與一名幼童手牽著手，兩人身上穿著紅白色聖誕圖案的親子睡衣。</em></p>
 
 圖像加註文字， 麗貝卡·柯林斯（右）花了約 600 英鎊，致力於「搜羅」一些最稀有、獨特的軟軟玩具（squishies）。
 
@@ -2728,7 +2724,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 但這些技術簡單的玩具，究竟有甚麼魅力，令孩子、家長以至成年愛好者都如此渴望入手？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4a36/live/c5aa0910-029e-11f2-b462-6bbda1ac84cb.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>圖表顯示各類玩具銷售額的增長情況：軟膠玩具（Squishy toys）及貼紙增長 45%；積木套裝（Building sets）年初至今增長 32%；可動人偶及其配件增長 17%；傳統遊戲增長 17%；毛絨玩具增長 11%；戶外與運動玩具增長 9%；青少年電子產品增長 9%；車輛玩具增長 7%；遊戲及拼圖則下滑 1%。資料來源：Circana、Getty 與樂高（Lego）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a36%2Flive%2Fc5aa0910-029e-11f2-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>圖表顯示各類玩具銷售額的增長情況：軟膠玩具（Squishy toys）及貼紙增長 45%；積木套裝（Building sets）年初至今增長 32%；可動人偶及其配件增長 17%；傳統遊戲增長 17%；毛絨玩具增長 11%；戶外與運動玩具增長 9%；青少年電子產品增長 9%；車輛玩具增長 7%；遊戲及拼圖則下滑 1%。資料來源：Circana、Getty 與樂高（Lego）</em></p>
 
 來自唐卡斯特（Doncaster）、24歲的柯林斯表示，女兒喜歡軟膠玩具帶來的「感官體驗」，也喜歡它們「非常難獲得」這一點。
 
@@ -2750,7 +2746,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 黛比說：「我的兒子患有專注力不足及過度活躍症（ADHD），這些玩具真的有助他透過雙手活動。他的聖誕願望清單上只有這一樣東西，而且他相信聖誕老人真的存在。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2ca8/live/1034c3c0-fec2-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一個小男孩手裡拿著一個閃閃發光的綠色餃子造型玩具，他用手指輕輕捏著它，玩具柔軟的表層內，亮粉在光線下閃爍著光芒；男孩神情專注，流露好奇的神色。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2ca8%2Flive%2F1034c3c0-fec2-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一個小男孩手裡拿著一個閃閃發光的綠色餃子造型玩具，他用手指輕輕捏著它，玩具柔軟的表層內，亮粉在光線下閃爍著光芒；男孩神情專注，流露好奇的神色。</em></p>
 
 圖像加註文字， Crazy Fun的軟膠餃子玩具採用盲盒包裝，這意味著消費者在購買並拆開產品之前，無法預知會拿到什麼顏色。
 
@@ -2778,7 +2774,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 金表示：「人們通常會有節奏地反覆擠壓玩具，而這有助調節呼吸，令呼吸變得更有規律。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/377f/live/664707d0-ff00-11f1-9fa6-cf13276c3d88.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>夏洛特·貝茨手裡拿著幾個軟膠玩具，身旁的大塑膠盒裡也裝著其他玩具。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F377f%2Flive%2F664707d0-ff00-11f1-9fa6-cf13276c3d88.jpg.webp&q=75"></div><p align="center"><em>夏洛特·貝茨手裡拿著幾個軟膠玩具，身旁的大塑膠盒裡也裝著其他玩具。</em></p>
 
 圖像加註文字， 25 歲的夏洛特·貝茨發現，軟膠玩具有讓人平靜下來的效果。
 
@@ -2788,7 +2784,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 貝茨說：「擠壓這些玩具能讓我的注意力集中在這個動作上。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4632/live/00ebb4b0-febc-11f1-b629-6b90790b66f4.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一組色彩鮮豔的軟膠紓壓玩具，陳列在兩個透明藍色的層架上。這些玩具包括粉嫩色系的貓咪、冰淇淋甜筒、彩虹冰棒、多層蛋糕、帶有亮粉的藍色方塊，以及粉紅色、紫色和橘色的球體。左側堆疊著兩個黑色的 NeeDoh 盒裝，其中包含一個彩虹色的「Nice-Sicle」冰棒造型軟膠玩具。整個展示架靠著一面素淨的白牆。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4632%2Flive%2F00ebb4b0-febc-11f1-b629-6b90790b66f4.jpg.webp&q=75"></div><p align="center"><em>一組色彩鮮豔的軟膠紓壓玩具，陳列在兩個透明藍色的層架上。這些玩具包括粉嫩色系的貓咪、冰淇淋甜筒、彩虹冰棒、多層蛋糕、帶有亮粉的藍色方塊，以及粉紅色、紫色和橘色的球體。左側堆疊著兩個黑色的 NeeDoh 盒裝，其中包含一個彩虹色的「Nice-Sicle」冰棒造型軟膠玩具。整個展示架靠著一面素淨的白牆。</em></p>
 
 圖像加註文字， 夏洛特·貝茨的一些軟膠玩具——她收集了大約150個。
 
@@ -2846,7 +2842,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 多項研究發現，一個人感受到的社會連結是預測整體壽命的重要指標，其重要性與運動習慣和飲食方式不相上下。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F97ac%2Flive%2F81488290-0395-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>2019年5月29日，在中國北京釣魚台國賓館，一名工作人員在古巴外交部長布魯諾·羅德里格斯（Bruno Rodriguez）與中國外交部長王毅的簽署儀式前，正在檢查簽字筆。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3085%2Flive%2F5eb05d90-042e-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>台北街頭某報攤上，一份台灣《蘋果日報》號外上的特朗普（川普）卡通肖像（左），旁邊（右）一份刊物上印有青天白日滿地紅旗（12/12/2016）</em></p>
 
 社交生活可能透過多種方式影響健康。身邊有一群親近的人，可以為我們提供人際支援網絡，令照顧子女等日常生活中的實際挑戰變得較容易應付，減少壓力。另一方面，感到被社會排斥，本身也會帶來壓力。
 
@@ -2872,7 +2868,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 問題似乎在於這類關係難以預測。以我自己的經驗來說，每次與一段矛盾關係中的對象見面，都像是在玩俄羅斯輪盤。如果我不知道下一次衝突何時會爆發，就無法在對方面前真正放鬆，即使我同時又渴望得到對方的善意。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5bd5/live/4b938b40-0359-11f2-b101-2b2b0c7800fe.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一幅插畫中有兩個沙漏，一名女生與荊棘相望</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5bd5%2Flive%2F4b938b40-0359-11f2-b101-2b2b0c7800fe.png.webp&q=75"></div><p align="center"><em>一幅插畫中有兩個沙漏，一名女生與荊棘相望</em></p>
 
 圖像加註文字， 你生命中每多一個「有毒」的人，生理年齡可能就會增加5.7個月。
 
@@ -2932,7 +2928,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 每年，全球各地的科學家都會發現新的物種。這些動物都是新演化出來的生命形式嗎？科學家又是透過什麼程序，來確認這些動物界新成員的身分呢？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/39b9/live/7f96f390-fd56-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>生物學家寶拉·諾加萊斯－阿斯庫蘭茲在玻利維亞安第斯雲霧森林地區的 Senda Verde 野生動物保護區的籠子裡觀察新發現的 Leopardus tilcayo Tigrino，它長約45厘米，重量僅1.36公斤。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F39b9%2Flive%2F7f96f390-fd56-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>生物學家寶拉·諾加萊斯－阿斯庫蘭茲在玻利維亞安第斯雲霧森林地區的 Senda Verde 野生動物保護區的籠子裡觀察新發現的 Leopardus tilcayo Tigrino，它長約45厘米，重量僅1.36公斤。</em></p>
 
 圖像加註文字， 寶拉·諾加萊斯－阿斯庫蘭茲（Paola Nogales-Ascarrunz）領導了一項研究，確認 Tigrino 為一種獨立的虎貓物種。
 
@@ -2944,7 +2940,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 但他們萬萬沒想到，差不多十年後，這隻曾經的家庭寵物竟會成為一個全新科學分類的首個成員——蒂爾卡約虎貓（Leopardus tilcayo）——一個超過一個世紀以來首次被發現的現存野生貓科動物新物種。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9cc2/live/fe010da0-fd57-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>新發現的「蒂爾卡約虎貓」（Leopardus tilcayo）體長約 45 公分，體重僅 1.36 公斤；牠正漫步於玻利維亞安地斯山脈雲霧森林區（尤恩加斯地區）的「森達維德野生動物保護區」（Senda Verde Wildlife Sanctuary）地面上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9cc2%2Flive%2Ffe010da0-fd57-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>新發現的「蒂爾卡約虎貓」（Leopardus tilcayo）體長約 45 公分，體重僅 1.36 公斤；牠正漫步於玻利維亞安地斯山脈雲霧森林區（尤恩加斯地區）的「森達維德野生動物保護區」（Senda Verde Wildlife Sanctuary）地面上。</em></p>
 
 圖像加註文字， 蒂格里諾長約45公分，重量僅1.36公斤。
 
@@ -2962,7 +2958,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 2026年，諾加萊斯－阿斯庫蘭茲及其團隊發表研究報告，指出蒂爾卡約虎貓早在140萬年前，已經演化成一個獨立物種。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/95b5/live/85824f70-fd65-11f1-857b-116d6e26972c.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一種鮮豔紅橙色的八放珊瑚，由米歇爾·泰勒博士博士所屬「海洋普查科學網絡」（Ocean Census Science Network）在南大西洋馬德普拉塔（Mar del Plata）海底峽谷的考察行動中所發現。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F95b5%2Flive%2F85824f70-fd65-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>一種鮮豔紅橙色的八放珊瑚，由米歇爾·泰勒博士博士所屬「海洋普查科學網絡」（Ocean Census Science Network）在南大西洋馬德普拉塔（Mar del Plata）海底峽谷的考察行動中所發現。</em></p>
 
 圖像加註文字， 一種鮮豔的紅橘色八放珊瑚，是2026年9月南大西洋馬德普拉塔（Mar del Plata）海底峽谷探勘中發現的57個物種之一。
 
@@ -2978,7 +2974,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 「物種多樣性是描述一個地區生物多樣性的基本方式，而這些知識亦有助制定海洋保護及保育措施。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/db99/live/b5e41030-fd66-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>在一次為期三週的科學考察中，人們在安哥拉偏遠的利西馬·利亞·姆沃諾（Lisima Lya Mwono）高原上發現了一種裝甲蟋蟀。此次考察由保護生態學家羅布·泰勒（Rob Taylor）領導，旨在執行「荒野計畫」（Wilderness Project）的相關任務。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdb99%2Flive%2Fb5e41030-fd66-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>在一次為期三週的科學考察中，人們在安哥拉偏遠的利西馬·利亞·姆沃諾（Lisima Lya Mwono）高原上發現了一種裝甲蟋蟀。此次考察由保護生態學家羅布·泰勒（Rob Taylor）領導，旨在執行「荒野計畫」（Wilderness Project）的相關任務。</em></p>
 
 圖像加註文字， 這種裝甲蟋蟀是在一趟為期三週、前往安哥拉偏遠的利西馬·利亞·姆沃諾（Lisima Lya Mwono）高原的科學考察行程中被發現的，牠會捕食其他昆蟲。
 
@@ -2992,7 +2988,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 泰勒說：「他們非常熟悉當地的動植物，也清楚知道應該會找到哪些物種。他們能夠辨認出不尋常的生物，而且往往一眼就能察覺。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c252/live/fbd43330-fdb2-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>在「荒野計畫」（Wilderness Project）一趟前往安哥拉偏遠的「利西馬·利亞·姆沃諾」（Lisima Lya Mwono）高原、為期三週的科學考察行程中，留著鬍子的保育生態學家羅伯·泰勒（Rob Taylor）——他身穿短褲、手持相機——與一名同事蹲在洞穴內，注視著一隻蝙蝠。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc252%2Flive%2Ffbd43330-fdb2-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>在「荒野計畫」（Wilderness Project）一趟前往安哥拉偏遠的「利西馬·利亞·姆沃諾」（Lisima Lya Mwono）高原、為期三週的科學考察行程中，留著鬍子的保育生態學家羅伯·泰勒（Rob Taylor）——他身穿短褲、手持相機——與一名同事蹲在洞穴內，注視著一隻蝙蝠。</em></p>
 
 圖像加註文字， 泰勒表示，探險往往需要經歷漫長而艱辛的旅程。
 
@@ -3006,7 +3002,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 泰勒補充，待樣本的基因研究完成後，當中許多標本將會送回安哥拉，供日後科學研究使用。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b8bb/live/e456dff0-fd6c-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>兩隻巴布亞企鵝在雪地上並肩行走。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb8bb%2Flive%2Fe456dff0-fd6c-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>兩隻巴布亞企鵝在雪地上並肩行走。</em></p>
 
 圖像加註文字， 科學家長期以來一直在爭論巴布亞企鵝究竟有多少個物種或亞種。
 
@@ -3018,7 +3014,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 這是逾一個世紀以來首次發現新的企鵝物種。新命名的物種學名為東南方巴布亞企鵝（Pygoscelis kerguelensis），除了體型和叫聲略有不同，外形幾乎與其他巴布亞企鵝一模一樣。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/503b/live/fe71c670-fd7b-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>這張合成影像呈現了多個元素：創作歌手泰勒絲（Taylor Swift）——她戴著長款彩色耳環，並以金髮紅唇的招牌造型亮相；一種新發現、屬於「Swiftiephylus」屬的澳洲植食性昆蟲——其外觀呈淡黃色，並帶有紅色斑紋；以及加州大學河濱分校（University of California, Riverside）的莎拉·施羅德（Sarah Schroeder），畫面背景則位於加州的優勝美地國家公園（Yosemite National Park）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F503b%2Flive%2Ffe71c670-fd7b-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>這張合成影像呈現了多個元素：創作歌手泰勒絲（Taylor Swift）——她戴著長款彩色耳環，並以金髮紅唇的招牌造型亮相；一種新發現、屬於「Swiftiephylus」屬的澳洲植食性昆蟲——其外觀呈淡黃色，並帶有紅色斑紋；以及加州大學河濱分校（University of California, Riverside）的莎拉·施羅德（Sarah Schroeder），畫面背景則位於加州的優勝美地國家公園（Yosemite National Park）。</em></p>
 
 圖像加註文字， 加州大學河濱分校的莎拉·施羅德（右）表示，針對昆蟲的研究遠少於哺乳動物。
 
@@ -3036,7 +3032,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 她向BBC表示：「相比之下，哺乳類動物估計已有95%的物種被辨認出來，約有6,700種；但昆蟲目前只有3%至20%的物種獲得正式描述。我們估計，仍有500萬至3,000萬種昆蟲尚未被科學界發現。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5d7c/live/81f8dbc0-fd7f-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>在玻利維亞安地斯雲霧森林地區永加斯的森達維德野生動物保護區新發現的豹紋虎貓蒂格里諾，長約45厘米，體重僅1.36公斤。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d7c%2Flive%2F81f8dbc0-fd7f-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>在玻利維亞安地斯雲霧森林地區永加斯的森達維德野生動物保護區新發現的豹紋虎貓蒂格里諾，長約45厘米，體重僅1.36公斤。</em></p>
 
 圖像加註文字， 諾加萊斯－阿斯庫蘭茲希望能在野外發現一隻蒂爾卡約虎貓。
 
@@ -3060,7 +3056,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 從微小粒子到遠古沉船，今年的科學探索帶來了不少令人振奮的新發現。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>從太空拍攝的照片中，佈滿隕石坑的月球表面佔據畫面一半。月球後方的地球呈新月形，大部分被陰影籠罩，畫面其餘部分一片漆黑。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5243%2Flive%2F4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg.webp&q=75"></div><p align="center"><em>從太空拍攝的照片中，佈滿隕石坑的月球表面佔據畫面一半。月球後方的地球呈新月形，大部分被陰影籠罩，畫面其餘部分一片漆黑。</em></p>
 
 圖像加註文字， 美國太空總署（NASA）具有歷史意義的「阿提米絲二號」任務，將四名太空人送往月球背面，再安全返回地球。
 
@@ -3070,7 +3066,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 以下是我們對今年七大科學突破的回顧。文章最後還將獨家揭曉一項新發現的命名結果。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f45b/live/d7503a50-f7d5-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名戴着口罩的科學家透過放大鏡，使用筆形電動工具分析一個陶罐。她留着棕色長髮，身穿黑色上衣和白色實驗袍。橙色陶罐表面佈滿白色沉積物和黑色痕跡。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff45b%2Flive%2Fd7503a50-f7d5-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一名戴着口罩的科學家透過放大鏡，使用筆形電動工具分析一個陶罐。她留着棕色長髮，身穿黑色上衣和白色實驗袍。橙色陶罐表面佈滿白色沉積物和黑色痕跡。</em></p>
 
 圖像加註文字， 沉船上的部分陶罐仍留有當年盛載物品的殘餘物。
 
@@ -3084,7 +3080,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 這較中國的夏朝（約前2070年至約前1600年）更古老，夏朝是中國歷史記載的第一個中原部族世襲制朝代。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/10a3/live/a6682c30-f7cc-11f1-a177-cdd300155b36.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>「阿提米絲二號」的四名太空人：瑞德·懷斯曼（Reid Wiseman）、維克多·格洛弗（Victor Glover）、克里斯蒂娜·科赫（Christina Koch）和傑里米·漢森（Jeremy Hansen）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F10a3%2Flive%2Fa6682c30-f7cc-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>「阿提米絲二號」的四名太空人：瑞德·懷斯曼（Reid Wiseman）、維克多·格洛弗（Victor Glover）、克里斯蒂娜·科赫（Christina Koch）和傑里米·漢森（Jeremy Hansen）。</em></p>
 
 圖像加註文字， 「阿提米絲二號」的四名太空人：瑞德·懷斯曼（Reid Wiseman）、維克多·格洛弗（Victor Glover）、克里斯蒂娜·科赫和傑里米·漢森（Jeremy Hansen）。
 
@@ -3110,7 +3106,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 研究人員透過錄音、拍攝照片和詳細的基因分析，最終確認這種生性害羞的動物是一個獨立物種。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pkgrpx.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， BBC科學事務記者帕拉布·戈什（Pallab Ghosh）解釋甚麼是「仄米尺度宇宙」。（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pkgrpx.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， BBC科學事務記者帕拉布·戈什（Pallab Ghosh）解釋甚麼是「仄米尺度宇宙」。（英文影片）</em></p>
 
 科學家探測到來自人類迄今探索過的最小自然尺度的訊號。這個極微小的世界被稱為「仄米尺度宇宙」（zeptoverse）。
 
@@ -3122,7 +3118,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 這是因為根據部分理論，粒子可能在如此微小的尺度上與暗物質產生相互作用。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/890a/live/04649ee0-fea8-11f1-b462-6bbda1ac84cb.png.webp?w=800&ssl=1&quality=55"></div><p align="center"><em>一幅展示南極洲冰層下地面海拔高度的地圖。藍色區域代表低於海平面的陸地，棕色區域則代表高於海平面的陸地。大片區域位於海平面以下，尤其是南極洲西部。新地圖更詳細地揭示冰層下隱藏的地貌，並附有當今世界其他地區類似地貌的照片，包括阿爾卑斯山式的山脈、被冰川侵蝕形成的深谷切割的高原，以及平坦的平原。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F890a%2Flive%2F04649ee0-fea8-11f1-b462-6bbda1ac84cb.png.webp&q=65"></div><p align="center"><em>一幅展示南極洲冰層下地面海拔高度的地圖。藍色區域代表低於海平面的陸地，棕色區域則代表高於海平面的陸地。大片區域位於海平面以下，尤其是南極洲西部。新地圖更詳細地揭示冰層下隱藏的地貌，並附有當今世界其他地區類似地貌的照片，包括阿爾卑斯山式的山脈、被冰川侵蝕形成的深谷切割的高原，以及平坦的平原。</em></p>
 
 圖像加註文字， 南極洲的冰層下隱藏着各種不同的地貌。
 
@@ -3142,7 +3138,7 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 布魯姆指出，藝術創作和抽象思維能力其實自人類起源於非洲之時，就已是人類與生俱來的特質。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dc3b/live/74593a30-f7d7-11f1-81eb-0b0948ae7bf8.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>粉紅色海藻的特寫，其細長而帶有條紋的枝條向上伸展，並分出多個枝杈。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc3b%2Flive%2F74593a30-f7d7-11f1-81eb-0b0948ae7bf8.jpg.webp&q=75"></div><p align="center"><em>粉紅色海藻的特寫，其細長而帶有條紋的枝條向上伸展，並分出多個枝杈。</em></p>
 
 圖像加註文字， 為這種海藻舉行的命名比賽，收到「康沃爾海上煙肉」（Cornish Sea Bacon）和「海藻藻臉」（Weedy McWeedface）等別出心裁的提議。
 
@@ -3170,7 +3166,7 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 
 在日本別府市的鐵輪地區，過去的旅客會在當地住上數星期，浸泡溫泉，並利用地熱蒸氣烹煮食物。如今，當地旅館經營者正嘗試調整這項傳統，讓它融入現代生活。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/697d/live/c69abaf0-008b-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>日本九州大分縣別府市，夕陽映照下，位於山谷中的市區多處溫泉浴場冒出裊裊蒸氣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F697d%2Flive%2Fc69abaf0-008b-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>日本九州大分縣別府市，夕陽映照下，位於山谷中的市區多處溫泉浴場冒出裊裊蒸氣</em></p>
 
 圖像來源， iStock / Getty Images Plus
 
@@ -3182,7 +3178,7 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 
 這裏的服務大致就是如此。旅館不提供每日客房清潔服務，沒有私人浴室，也幾乎沒有酒店式的設施。取而代之的是，住客可以在庭院裏粗獷簡樸的石砌廚房自行煮食，利用從溫泉噴氣口升起的地熱蒸氣烹調食物。伊東麻子口中的「地獄」，指的正是這些蒸氣，而這種煮食方式已有數百年歷史。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ae23/live/2487aec0-008c-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>鐵輪溫泉區一段冒煙的街道</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fae23%2Flive%2F2487aec0-008c-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>鐵輪溫泉區一段冒煙的街道</em></p>
 
 圖像加註文字， 數百年來，鐵輪（Kannawa）的地熱蒸氣形塑了該地區的日常生活。
 
@@ -3196,7 +3192,7 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 
 數百年來，鐵輪沸騰的泥漿池和灼熱的蒸氣噴口一直令人畏懼，被稱為「地獄」。根據當地傳說，一名佛教僧侶約在1276年降服了這些狂野的地熱水域，將鐵輪變成一處讓人享受溫泉療養的避世之地。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/46e0/live/8c699da0-008c-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>日本大分縣別府市的海地獄溫泉（Umi Jigoku），藍天下可見木製釣竿和鳥居</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46e0%2Flive%2F8c699da0-008c-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>日本大分縣別府市的海地獄溫泉（Umi Jigoku），藍天下可見木製釣竿和鳥居</em></p>
 
 圖像加註文字， 儘管泉水很誘人，鐵輪的海地獄的溫度卻高達98 攝氏度。
 
@@ -3210,7 +3206,7 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 
 如今，蔬菜、雞蛋和海鮮在雙葉莊的蒸氣爐裏烹煮，住客則可以走進庭院的足湯，或坐在椅子上休息。陌生人之間自然地聊起天來——自1940年旅館開業以來，這樣的場景已經不知重複了多少次。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e2fe/live/ac3fa3e0-008c-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名男子在雙葉莊使用地熱蒸氣煮食</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe2fe%2Flive%2Fac3fa3e0-008c-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一名男子在雙葉莊使用地熱蒸氣煮食</em></p>
 
 圖像加註文字， 在雙葉莊，住客無論日夜，任何時間都可以使用地熱蒸氣煮食。
 
@@ -3226,7 +3222,7 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 
 「我當時想，這也可以稱為湯治吧。」她說。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/57b0/live/f039d4d0-008c-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>日本別府某溫泉兩位白髮男子在露天風呂浸泡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F57b0%2Flive%2Ff039d4d0-008c-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>日本別府某溫泉兩位白髮男子在露天風呂浸泡</em></p>
 
 圖像加註文字， 日本別府某溫泉兩位白髮男子在露天風呂浸泡。
 
@@ -3246,7 +3242,7 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 
 如果說菅野正嘗試調整湯治，讓它配合現代上班族的生活節奏，那麼湯治柳屋旅館（Toji Yanagiya）的老闆橋本榮子（Eiko Hashimoto），則在重新思考傳統旅館的住宿體驗。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fb08/live/27b7eaa0-008d-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>各種顏色的蔬菜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffb08%2Flive%2F27b7eaa0-008d-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>各種顏色的蔬菜</em></p>
 
 圖像加註文字， 溫泉蒸氣能引出蔬菜的天然甘甜，幾乎無需多加調味。
 
@@ -3264,7 +3260,7 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 
 「我喜歡這裏給我的空間恰到好處。」我在柳屋的溫泉浴池裏，與一名女子聊起天來，她這樣形容旅館。她已經連續10年來這裏住宿，這次獨自住上三晚，暫時逃離工作和家務。她稱這次行程為「甚麼都不做的假期」：不自己煮食，只是外出吃飯，想浸溫泉時便去浸。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bad6/live/4bc72dc0-008d-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>柳屋老闆橋本榮子</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbad6%2Flive%2F4bc72dc0-008d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>柳屋老闆橋本榮子</em></p>
 
 圖像加註文字， 柳屋老闆橋本榮子正協助調整傳統湯治住宿方式，以配合現代生活。
 

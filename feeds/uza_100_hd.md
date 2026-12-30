@@ -64,7 +64,7 @@
 
 即将结束的2026年以我国体育生活中难忘的事件、新胜利和纪录指标丰富而突出，而即将到来的2027年因成为新乌兹别克斯坦体育新成功阶段的起点而具有重要意义。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/07/23/04/FhKdqlV7yEWQA8JePdbKlGBcAcrXkO4g_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>塔什干体育馆将揭晓新的亚洲举重冠军</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F07%2F23%2F04%2FFhKdqlV7yEWQA8JePdbKlGBcAcrXkO4g_low.jpg&q=75"></div><p align="center"><em>塔什干体育馆将揭晓新的亚洲举重冠军</em></p>
 
 
 ---
@@ -106,7 +106,7 @@
 
 北约秘书长负责创新、混合威胁和网络安全的助理副手詹姆斯·阿帕图拉伊表示，他与大型公司负责人定期联系，敦促他们为冲突做好准备。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/06/27/04/31/3o7wgBpI6ZFyttSW0MFoQbulshykE2e5_low.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>北约秘书长将会见土耳其、瑞典和芬兰官员</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F06%2F27%2F04%2F31%2F3o7wgBpI6ZFyttSW0MFoQbulshykE2e5_low.png&q=75"></div><p align="center"><em>北约秘书长将会见土耳其、瑞典和芬兰官员</em></p>
 
 
 ---
@@ -274,7 +274,7 @@
 
 *2026-09-06*
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/25/54780cbd3aa19b009a35ff7c1faa30e0_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F25%2F54780cbd3aa19b009a35ff7c1faa30e0_low.jpg&q=75"></div>
 
 
 ---
@@ -284,7 +284,7 @@
 
 沙夫卡特·米尔济约耶夫向首任总统塑像敬献了花圈。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/02/03/08/55/2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>每周摘要</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F02%2F03%2F08%2F55%2F2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg&q=75"></div><p align="center"><em>每周摘要</em></p>
 
 
 ---
@@ -294,7 +294,7 @@
 
 独立为乌兹别克斯坦科学家融入世界科学、与外国科研中心建立联系、参与国际科研项目开辟了广阔的机遇。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/25/15/53/oZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F25%2F15%2F53%2FoZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg&q=75"></div>
 
 在日内瓦联合国总部，中亚的科学和精神遗产得到了展示。
 
@@ -306,7 +306,7 @@
 
 《国际新闻》节目详细介绍了世界信息领域的最新新闻。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/18/13/41/3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F18%2F13%2F41%2F3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png&q=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
 
 
 ---
@@ -372,7 +372,7 @@
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫于12月24日接见了由伊朗伊斯兰共和国外交部长赛义德·阿巴斯·阿拉格齐率领的代表团。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2021/03/08/13/20/usVUxOnTBbmMgpqNSSmIy2N7G0GpoUeA_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦副总理会见伊朗外交部长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F03%2F08%2F13%2F20%2FusVUxOnTBbmMgpqNSSmIy2N7G0GpoUeA_low.jpg&q=75"></div><p align="center"><em>乌兹别克斯坦副总理会见伊朗外交部长</em></p>
 
 
 ---
@@ -382,7 +382,7 @@
 
 12月24日，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫与土库曼人民民族领袖、土库曼斯坦人民委员会主席古尔班古雷·别尔德穆哈梅多夫进行了电话交谈。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/12/18/36/fsaxl29lFcexVLDp2Jfjdi2iklCEsWcR_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦和土库曼斯坦领导人通了电话</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F12%2F18%2F36%2Ffsaxl29lFcexVLDp2Jfjdi2iklCEsWcR_low.jpg&q=75"></div><p align="center"><em>乌兹别克斯坦和土库曼斯坦领导人通了电话</em></p>
 
 
 ---
@@ -456,7 +456,7 @@
 
 在近期开展的监督检查中，全国各地的建筑、住房和饮用水设施发现了违反生态规定的行为。数百项工程被叫停，并下达了整改要求。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2021/04/08/14/34/B72Mw9aOZs9nN1n3SpNn0Bc4WP0y4d40_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在乌兹别克斯坦，绿地减少了不到 8%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F04%2F08%2F14%2F34%2FB72Mw9aOZs9nN1n3SpNn0Bc4WP0y4d40_low.jpg&q=75"></div><p align="center"><em>在乌兹别克斯坦，绿地减少了不到 8%</em></p>
 
 
 ---
@@ -482,7 +482,7 @@
 
 在首都举行了由“正义”国家法律信息中心制作的英文版“宪法之旅”互动书籍及其配套法律动画片的推介会。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/03/30/16/18/jdVxFBHN7lYraT28XTBo4g2jtCXqKvq9_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>宪法加强了对保护家庭、儿童权利的保障</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F03%2F30%2F16%2F18%2FjdVxFBHN7lYraT28XTBo4g2jtCXqKvq9_low.jpg&q=75"></div><p align="center"><em>宪法加强了对保护家庭、儿童权利的保障</em></p>
 
 
 ---
@@ -562,7 +562,7 @@
 
 *2026-09-22 09:44｜Sherzod Isayev*
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/07/30/20/24/Xdz17AMsZNgu3BaF8NSfFiL6sYw7INN1_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Oltiariq 葡萄征服世界市场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F07%2F30%2F20%2F24%2FXdz17AMsZNgu3BaF8NSfFiL6sYw7INN1_low.jpg&q=75"></div><p align="center"><em>Oltiariq 葡萄征服世界市场</em></p>
 
 
 ---
@@ -644,7 +644,7 @@
 
 我国正在实施的大规模改革旨在开放经济、发展创业、营造有利于外国投资的环境以及提高人民福祉。尤其是在我国国家元首的倡议下，突厥语系国家之间的友好、兄弟情谊和战略伙伴关系提升到了新的水平。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2024/11/01/00/28/YvqLuvpITftVtKIINV6bl1UaghHsMrKe_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>高效项目正在成为纳沃伊地区经济的支柱</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2024%2F11%2F01%2F00%2F28%2FYvqLuvpITftVtKIINV6bl1UaghHsMrKe_low.jpg&q=75"></div><p align="center"><em>高效项目正在成为纳沃伊地区经济的支柱</em></p>
 
 
 ---
@@ -662,7 +662,7 @@
 
 纳沃伊州努罗塔区区长阿扎马特·法伊济耶夫会见了中国投资者肖义库。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/06/03/16/01/DBDvVDp9uVyHx91qeFOA94wdy9pir6Uo_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>讨论了新的投资项目</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F06%2F03%2F16%2F01%2FDBDvVDp9uVyHx91qeFOA94wdy9pir6Uo_low.jpg&q=75"></div><p align="center"><em>讨论了新的投资项目</em></p>
 
 
 ---
@@ -696,7 +696,7 @@
 
 穆巴拉克区公民K·赛义多夫名下，因一块其已未使用且早已归还区政府储备基金的土地，被核算出超过13.34亿索姆的税款欠款。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/02/12/12/42/CInFwqbY7mOCCX0eUgVcXwYL0I8oTUUp_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>对不守纪律的纳税人进行了一项实验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F02%2F12%2F12%2F42%2FCInFwqbY7mOCCX0eUgVcXwYL0I8oTUUp_low.jpg&q=75"></div><p align="center"><em>对不守纪律的纳税人进行了一项实验</em></p>
 
 
 ---
@@ -738,7 +738,7 @@
 
 乌兹别克斯坦中央银行发行了一套特别的纪念币，以纪念该国独立35周年。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/21/09/26/rdh0yvWdNCQwVutuKh9VA4JCx2Axkzs3_low.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F21%2F09%2F26%2Frdh0yvWdNCQwVutuKh9VA4JCx2Axkzs3_low.webp&q=75"></div>
 
 独立体现在人们的生活中，体现在年轻人的抱负中，体现在企业家的进取精神中，体现在科学家的探索中，体现在运动员的胜利中……
 
@@ -774,7 +774,7 @@
 
 我国与外国伙伴在各个重要领域共同推动的举措范围正在扩大。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/05/02/10/47/Xq92T78350hGwugBHXFK9kDbl6N4l53L_low.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦和德国愿迅速发展双边合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F05%2F02%2F10%2F47%2FXq92T78350hGwugBHXFK9kDbl6N4l53L_low.JPG&q=75"></div><p align="center"><em>乌兹别克斯坦和德国愿迅速发展双边合作</em></p>
 
 
 ---
@@ -784,7 +784,7 @@
 
 今年1月，作为总统访华的一部分，纳曼干州州长沙夫卡特·阿卜杜拉佐科夫率领的代表团与中矿（山西）能源集团有限公司达成了价值2亿美元的重大经济协议。 根据该协议，拟在楚斯特地区实施铜矿开采项目。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/12/16/07/fjqvsDQDvDpC8Dw5F1wEGuRTfVtQXShV_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>与中国的伙伴关系进入新阶段</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F12%2F16%2F07%2FfjqvsDQDvDpC8Dw5F1wEGuRTfVtQXShV_low.jpg&q=75"></div><p align="center"><em>与中国的伙伴关系进入新阶段</em></p>
 
 
 ---
@@ -826,7 +826,7 @@
 
 由纳曼干州州长沙夫卡特·阿卜杜拉扎科夫率领的工作小组访问了纳曼干第一专业中学，并了解了新图书馆、“人工智能心理学家”平台以及旨在发展教育的多个现代化项目。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/05/23/14/27/XegkLQWrIh37M1QDPuBSiGWeG9jC6Sjo_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>教育外交服务于该地区的发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F05%2F23%2F14%2F27%2FXegkLQWrIh37M1QDPuBSiGWeG9jC6Sjo_low.jpg&q=75"></div><p align="center"><em>教育外交服务于该地区的发展</em></p>
 
 
 ---
@@ -844,4 +844,4 @@
 
 数字技术部长谢尔佐德·谢尔马托夫会见了网络安全公司 Group-IB 的领导层。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/05/04/17/38/ctZWJSeJq2D55WsYXlr3x9WCuOwdOztV_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦扩大全球数字化转型合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F05%2F04%2F17%2F38%2FctZWJSeJq2D55WsYXlr3x9WCuOwdOztV_low.jpg&q=75"></div><p align="center"><em>乌兹别克斯坦扩大全球数字化转型合作</em></p>

@@ -10,7 +10,7 @@ Janus Electric 旗下的油改電貨車。 Credit: Janus Electric
 
 Published 30 December 2026 6:49 pm
 
-Updated 3 hrs ago, 6:56 pm
+Updated 4 hrs ago, 6:56 pm
 
 專門將柴油貨車改裝成電動貨車的公司 Janus Electric，向澳洲證券交易所 (ASX) 發聲明，證實周日 (12 月 27 日) 雪梨西南區 Moorebank 一個充電站，旗下車輛在充電期間，懷疑過熱引發火災。
 
@@ -52,7 +52,7 @@ Updated 3 hrs ago, 6:56 pm
 
 Published 30 December 2026 3:05 pm
 
-Updated 6 hrs ago, 3:50 pm
+Updated 7 hrs ago, 3:50 pm
 
 世界各地不同社群，有各自的傳統習俗，相信透過特定儀式，能為新一年帶來好運、財富及新機遇。SBS 多種語言節目製作人，分享不同社群別具特色的新年慶祝方式。
 
@@ -176,7 +176,7 @@ SBS 西班牙語節目製作人 Esther Lozano 表示：「有些人會在行李�
 
 Published 30 December 2026 1:30 pm
 
-Updated 7 hrs ago, 2:14 pm
+Updated 8 hrs ago, 2:14 pm
 
 根據澳洲貿易救濟委員會 (Australian Trade Remedies Commission, ATRC) 公布調查結果，相關中國鋼網以低於正常價格出口澳洲，對本地生產同類產品企業造成實質損害，包括令本地產品價格受壓、市場佔有率下降及企業利潤減少。
 
@@ -334,7 +334,7 @@ Higginson 副教授警告，嚴刑峻法可能產生反效果。她表示：「�
 
 Published 28 December 2026 6:00 pm
 
-Updated 2 days ago, 10:18 pm
+Updated 28 December 2026 10:18 pm
 
 澳洲廣播公司 (ABC) 報道，中國企業嵐橋集團 (Landbridge) 已向設於美國華盛頓的國際投資爭端解決中心 (ICSID) 提出仲裁申請，指控澳洲政府違反國際規則。
 

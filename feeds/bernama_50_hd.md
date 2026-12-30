@@ -24,8 +24,6 @@
 
 另一方面，他说，该机构已在10月底，即东北季候风来临前向各州政府拨出灾难行动资金，以协助地方官员展开灾害管理工作。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：大潮叠加强降雨引发数州水灾·NADMA：柔佛防范第二波水灾、news malaysia
 
 
@@ -36,7 +34,7 @@
 
 MICSEA促雇主委任专人监督守法 · 加强
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d&q=75"></div>
 
 （吉隆坡30日马新社讯）随着2026年网络罪案法令即将于明年1月1日生效，大马工业、商业及服务业雇主联合会（MICSEA）促请雇主委任及培训负责监督企业遵守相关法令的人员，并加强查核电子病假单。
 
@@ -59,8 +57,6 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 根据2026年网络罪案法令第16条文，涉及电脑相关伪造行为且案件不涉及有价凭证的人士，一旦罪成，可被判罚款最高30万令吉或监禁最长5年，或两者兼施。
 
 其他条文也可视具体情况而适用，包括涉及身份盗用，例如冒用医生身份犯罪，以及散播经篡改的内容以促成犯罪的相关条文。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：MICSEA促雇主委任专人监督守法 · 加强查核电子病假单以防造假、news malaysia
 
@@ -88,8 +84,6 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 他说，该党将继续致力于捍卫沙巴人民在1963年马来西亚协议下的各项权益，并促请全体党员尊重这项正式决定，以维护党的和谐与团结。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：涉嫌策划推动党最高领导层 ·沙巴立新党署理主席遭开除、news malaysia
 
 
@@ -100,7 +94,7 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 7万3500名6岁儿童报读小一·助教育部筹
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5b1dbeb34861fbca889b7e0ee39b70c86b348228e947e?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5b1dbeb34861fbca889b7e0ee39b70c86b348228e947e&q=75"></div>
 
 （布城30日马新社讯）教育总监拿督莫哈末阿占博士说，约7万3500名6岁儿童报读2027学年一年级，成为教育部在2029年落实6岁儿童强制入读小学一年级政策展开准备工作的基础。
 
@@ -124,8 +118,6 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 莫哈末阿占则在11月24日透露，政府将从2029年起强制6岁儿童入读小学一年级。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：7万3500名6岁儿童报读小一·助教育部筹备2029年强制入学、news malaysia
 
 
@@ -136,7 +128,7 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 PLUS耗资逾五千万提升厕所 · 98地点厕
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da&q=75"></div>
 
 （吉隆坡30日马新社讯）南北大道公司（PLUS）自2023年以来耗资超过5000万令吉，在大道沿线109个地点落实厕所设施改善及升级工程，以提升每日约200万名大道使用者的舒适度。
 
@@ -166,7 +158,7 @@ PLUS指出，增设厕所隔间尤其是在女厕也获优先关注，以满足�
 
 *2026-12-30 14:56｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1188331ec3622b3b09ab44c7e0111e296b34aa45a14f8?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1188331ec3622b3b09ab44c7e0111e296b34aa45a14f8&q=75"></div>
 
 （布城30日马新社讯）卫生部指出，在东北季候风引发水灾期间，迄今临时疏散中心没暴发传染病。
 
@@ -190,8 +182,6 @@ PLUS指出，增设厕所隔间尤其是在女厕也获优先关注，以满足�
 
 “登嘉楼及彭亨数个县的灾民人数仍呈上升趋势。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：临时疏散中心没暴发传染病 · 卫生部：灾民减至4024人、news malaysia
 
 
@@ -200,7 +190,7 @@ PLUS指出，增设厕所隔间尤其是在女厕也获优先关注，以满足�
 
 *2026-12-30 15:07｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/eda875d440162b9653702dbf37d838886ae841d08e1f8?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Feda875d440162b9653702dbf37d838886ae841d08e1f8&q=75"></div>
 
 （布城30日马新社讯）乡村及区域发展部长拿督斯里赛夫丁纳苏申指出，昌明政府在推动国家乡区发展议程中，持续着重于开拓经济机会、扶持本地企业家及提高家庭收入。
 
@@ -215,8 +205,6 @@ PLUS指出，增设厕所隔间尤其是在女厕也获优先关注，以满足�
 “在我看来，它们是国家乡区发展议程中的无名英雄，每天在前线努力工作，开拓机会，协助改善人民生活。”
 
 他希望各区域的发展成果能够转化为人民在日常生活中切实感受到的改变。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：政府开拓经济机会提高家庭收入 赛夫丁：提供乡区青年技能培训、news malaysia
 
@@ -250,7 +238,7 @@ PLUS指出，增设厕所隔间尤其是在女厕也获优先关注，以满足�
 
 昌明农业促销活动已办4231场·沙布：
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/a6bfb05f25be815ca48be86ab5c851256b34693b7a9f1?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fa6bfb05f25be815ca48be86ab5c851256b34693b7a9f1&q=75"></div>
 
 （吉隆坡30日马新社讯）截至今年10月11日，全国已举办4231场昌明农业促销活动，达到全年5000场目标的84.6%。
 
@@ -294,9 +282,45 @@ PLUS指出，增设厕所隔间尤其是在女厕也获优先关注，以满足�
 
 赞比里在2022年曾出任外交部长一年，随后担任高教部长3年。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：赞比里感谢近4年内阁服务机会·祝卢卡尼斯曼继续推动高教发展、news malaysia
+
+
+---
+### I LITE U 2.0周六武吉免登引爆 · 周边道路下午5时至午夜暂封
+
+*2026-12-30 19:10｜BERNAMA*
+
+I LITE U 2.0周六武吉免登引爆 · 周边道
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F23e9046b6f8096a46d76a29f05a1550b6b34e6bd2672d&q=75"></div>
+
+（吉隆坡30日马新社讯）配合于本周六晚上7时30分在吉隆坡柏威年广场前举行的第二届“I LITE U 2.0”新年大游行，武吉免登周边主要道路及出入口当天下午5时至午夜12时实施临时封路及交通管制。
+
+房屋及地方政府部长倪可敏呼吁民众提早规划行程，善用捷运、轻快铁及单轨火车前往活动现场，并在晚上11时活动结束后乘搭公共交通离场，以减少交通拥堵。
+
+他提醒民众在欢庆新年之余，勿随地丢弃垃圾，固体废物管理机构将出动超过500名执法人员，确保活动期间的公共卫生。
+
+他今天发文告说，垃圾虫社区服务令已在今年1月1日生效，随地丢弃垃圾者一旦罪成，可被判最高2000令吉罚款，以及在6个月内履行不超过12小时的社区服务令；违反社区服务令者，可被罚款2000令吉至1万令吉。
+
+倪可敏诚邀全国各族人民携家带眷，出席这项由首相拿督斯里安华主持开幕的盛会，预计吸引超过10万名国内外民众共襄盛举。
+
+他也呼吁民众踊跃通过社交媒体分享当晚的精彩画面，让更多人感受“Malaysia 70”的节庆气氛，向世界展现马来西亚多元文化与各族团结的风采。
+
+他说，活动也将通过各大媒体平台，包括房地部官方脸书进行现场直播。
+
+这场由房地部、联邦直辖区局及吉隆坡市政局联合主办的新年盛会，将汇集花车游行、文化表演、群星演唱会、灯光秀及大型烟花汇演，为我国独立70周年庆典掀开序幕。
+
+本届活动以“点亮心中的冠军”（Light Up The Champion In You）为主题，并邀请8名在国际舞台上为国争光的杰出大马人物参与盛会，分别是奥斯卡影后丹斯里杨紫琼、国宝级歌手拿督斯里茜蒂诺哈丽莎、世界壁球天后拿督妮科大卫、羽坛传奇拿督斯里李宗伟、摇滚天后Ella、世界高楼竞速纪录保持者苏为庆、大马世界小姐塔努希雅，以及残奥会羽球金牌得主谢儮好。
+
+当晚将有17支游行队伍盛大登场，包括5辆精心打造的花车及12支游行队伍，其中包括曾在西班牙荣获国际奖项的霹雳州实兆远南华国民型中学铜乐队。
+
+“璀璨大马”演唱会也在当晚举行，由国内著名歌手Faizal Tahir、茜蒂诺哈丽莎、Brye Tan、Ella、大马消拯局乐队，以及固体废料管理机构环保乐队（Reuse Band）轮番登台献艺，并呈献大型烟花汇演，与各族民众一同欢庆新年。
+
+配合2027年大马旅游年，武吉免登也将迎来全新面貌，包括新设武吉免登迎宾牌楼、20盏街道装饰灯、40支全新灯柱、1000盏闪烁灯饰及投影设备。
+
+位于主舞台对面的升禧广场（The Starhill）也将呈献镭射灯光秀，让整个武吉免登商圈流光溢彩，洋溢浓厚的节庆气氛。
+
+標籤：I LITE U 2.0周六武吉免登引爆 · 周边道路下午5时至午夜暂封、news malaysia
 
 
 ---
@@ -323,8 +347,6 @@ PLUS指出，增设厕所隔间尤其是在女厕也获优先关注，以满足�
 有关声明、视频、状态及留言是针对拉扎鲁丁作为全国警察总长身份，并通过社交媒体平台以书面形式、口头形式发布，以及通过Telegram和WhatsApp等短讯应用程序。
 
 法庭也谕令旺莫哈末撤回、下架及删除在2024年12月14日、15日、20日及22日在YouTube、TikTok、面子书、Telegram以及X平台发布的视频，这些视频含有诽谤拉扎鲁丁内容。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：前警察总长起诉部落客诽谤案 · 高庭择定明年3月29日下判、news malaysia
 
@@ -360,53 +382,7 @@ PLUS指出，增设厕所隔间尤其是在女厕也获优先关注，以满足�
 
 “这表现反映水警部队持续致力加强搜集情报、巡逻及执法工作，以打击走私及跨境犯罪活动，尤其是在半岛北部西海岸海域。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：交怡水警起获价值1534万毒品·铁观音茶袋藏306公斤疑似冰毒【视频】、news malaysia
-
-
----
-### 逾10万中六生获2500生活津贴·教部：下月25日起分3学期发放【视频】
-
-*2026-12-30 09:12｜BERNAMA*
-
-逾10万中六生获2500生活津贴·教部：下
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1e9a72f5ed51eb8170bbd5c6f2cf98836b33616717104?w=1200&ssl=1&quality=75"></div>
-
-（布城29日马新社讯）全国10万8195名中六生将从2027年1月25日起，领取2500令吉的生活津贴，总拨款达1亿2000万令吉。
-
-教育部日间学校管理组主任莫哈末哈纳菲说，所有大马籍中六生均有资格领取这项津贴，惟在2026年修读第3学期的学生除外，因为他们已在今年完成学业及参加大马高级学校文凭（STPM）考试。
-
-他今日在媒体汇报会上说：“首笔津贴我们将以现金发放，接着第2笔津贴则通过银行户头发放……由于数额较大，我们鼓励学生开设银行户头。
-
-“津贴将按学期发放，每学期一次，我们将2500令吉分成3份（3个学期）。他们每学期将获得约800令吉，并非每学期2500令吉。”
-
-首相拿督斯里安华于10月9日在下议院提呈2027年财政预算案时宣布，政府同意首次向中六生发放生活津贴，数额与大学预科班学生所获的津贴相同，预计全国将有9万名中六生受惠。
-
-莫哈末哈纳菲说，至于2027年6月升上第1学期的学生，教育部将在核实学生资料后发放津贴，以确保仅在籍学生有资格领取这项援助。
-
-他希望该津贴能协助学生应付求学所需的开销，尤其是交通费及购买读物的费用。
-
-“教育部相信，已具备自立能力的中六生能够善用这项援助，以满足本身的学习需求。”
-
-另一方面，教育部学前教育处课程发展组副主任哈丽娜说，政府将推行为期4周的2027年一年级过渡计划（PTTS），以协助6岁及7岁的学生适应小学环境。
-
-她说，这项计划着重协助学生适应4个方面，即生理、心理和情绪、生活管理、社交，以及学习。
-
-她说，一年级过渡计划分为两个阶段，即各为期两周的适应阶段及准备阶段，惟教师可视实际情况及学生的进展，灵活决定实施期限。
-
-“这项过渡计划至关重要，以协助学生适应环境、建立信心及做好准备面对变化，尤其是未曾接受学前教育的学生。”
-
-她说，在适应阶段，学生将通过寓教于乐的方式，熟悉课堂常规及校园环境、参与相互认识的活动，以及学习基础读写及算术。
-
-哈丽娜指出，准备阶段则着重通过主题活动及专题作业学习，以培养学生的学习兴趣，并让他们做好接受正规教育的准备。
-
-“这项计划除了协助学生适应新环境，也能消除家长对孩子能否适应的忧虑。这也是教师适应学生的过程，尤其是6岁的学生。”
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：逾10万中六生获2500生活津贴·教部：下月25日起分3学期发放【视频】、news malaysia
 
 
 ---
@@ -462,8 +438,6 @@ PLUS指出，增设厕所隔间尤其是在女厕也获优先关注，以满足�
 
 “我们理解此次服务中断为客户带来的不便与担忧，并向客户致歉。保障客户资金及资料安全，始终是银行的首要任务。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：马银行新加坡网络安全事故·138客户22.7万新元被转走、news malaysia
 
 
@@ -493,8 +467,6 @@ PLUS指出，增设厕所隔间尤其是在女厕也获优先关注，以满足�
 同时，视频也展现我国与邻国的友好关系，包括黑木山至沙道的新道路通车仪式、第27届马汶年度领袖磋商会、第13届马新领导人非正式峰会，以及我国在国际层面致力于维护和平及人道精神的坚定立场，包括与缅甸总统敏昂莱展开的外交举措。
 
 安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华回顾2026年外交成果 · 大马在国际舞台发挥作用、news malaysia
 
@@ -535,8 +507,6 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 “有一点重要的区别值得坚持，即数据应为发展决策提供参考，但不应完全主导决策。发展商仍须运用商业判断力。
 
 “完善数据整合的目的是让发展商能够根据实际市场需求作出更明智的决定，而非主要依赖假设或个别市场评估。”
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：未售房产库存非等同供应过剩·成熟区仍吸引发展商开发住宅、news malaysia
 
@@ -606,8 +576,6 @@ SOURCE: Pacific Union Seychelles Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：波哥大居民携手为 Ciudad Bolívar 的 200 名儿童带去圣诞欢乐、news malaysia
 
 
@@ -623,8 +591,6 @@ YYForce (NASDAQ：YFOR) 完成高管团队组建
 新加坡, Dec 30 (Bernama) -- YYForce Inc. (NASDAQ：YFOR，以下简称“YYForce”或“公司”）是一家业务遍及亚洲和中东地区、AI 赋能的一线劳动力、机器人及设施解决方案提供商，今日宣布在 2027 财年到来之前完成核心高管领导团队组建。随着 Robin Leow 博士、Andrew Davison 与 Ren Diao 博士近期履新，分别出任首席运营官、首席战略官与首席架构官，YYForce 的关键领导岗位均已到位，以执行 2027 年增长计划，并推动公司迈向 2030 年长期愿景。
 
 过去一年，YYForce 系统性地加强了运营、战略、技术、财务和人力资本等领域的管理人才储备，以支持公司从区域领先企业向跨国企业 (MNC) 转型。新组建的高管团队汇聚了企业规模化发展、战略扩张、物理 AI 和云原生架构等领域的专业人才：
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：YYForce (NASDAQ：YFOR) 完成高管团队组建、为 2027 年全球扩张蓄势、news malaysia
 
@@ -666,155 +632,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 本次嘉年华由保诚保险与砂拉越马来西亚大学（UNIMAS）联办，并获得瀚亚投资、国民信托基金公司（ASNB）、艾芬银行、砂拉越进步阵线（AZAM），及砂拉越经济发展机构（SEDC）的支持。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力、news malaysia
-
-
----
-### 安华以新气象迈入2027年·续改进不足履行人民委托
-
-*2026-12-29 17:33｜BERNAMA*
-
-安华以新气象迈入2027年·续改进不足
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/861a5c27b261182eda3b842639583f4f6b337bb01cf6c?w=1200&ssl=1&quality=75"></div>
-
-（吉隆坡29日马新社讯）首相拿督斯里安华矢言继续努力改进不足之处，履行人民所赋予的委托，并以新气象迈入新的一年。
-
-他说，尽管在2026年取得各项成就，也经历种种挑战，但仍有许多事项需要改进，以确保国家持续前进。
-
-他今日在面子书发文说：“我们还有许多需要改进的地方，以及尚待履行的委托。若真主应允，我们将以焕然一新的决心与精神面貌，迈入新的一年。”
-
-回顾这一年的历程，安华说，2026年写下一个个故事，有欢欣的时刻、也有失去，还有日益深厚的友谊及共同欢庆的成就。
-
-他指出，政府持续致力于巩固经济、促进投资及拓展就业机会，同时增加对人民的援助及维持补贴。
-
-“在高瞻远瞩追求国家宏伟志向的同时，我们始终稳扎稳打。我们强化经济、促进投资及拓展就业机会，加强对人民的援助、维持补贴，同时持续改善教育、医疗和基础设施。”
-
-他说，政府也积极推动体制及教育改革、完善治理，并持续打击贪污及封堵纰漏。
-
-在国际层面，首相说，大马继续搭建友谊桥梁、加强合作，并倡导正义、和平及人道主义。
-
-他也为这一年来所享有的一切恩赐心怀感恩，同时省思每一次的失去，并感谢所有一路同行的人。
-
-“为了我们挚爱的马来西亚，也为了始终铭刻于心的你们。”
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：安华以新气象迈入2027年·续改进不足履行人民委托、news malaysia
-
-
----
-### 黄金投资案：警方再捕5人包括2推销员
-
-*2026-12-29 15:00｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F745664a16f30a3f2674d41a2502892f55e942b74d1438&q=75"></div>
-
-（吉隆坡29日马新社讯）警方昨日再逮捕5名人士，包括两名推销员，以协助调查涉及一家连锁金店的投资诈骗案。
-
-武吉阿曼全国警察总长秘书处反洗黑钱罪案调查组（AMLA）主任拿督法兹利山指出，落网嫌犯包括3名男性及2名女性，目前已被延扣3天，以协助调查。
-
-他受询时说，除了新近的逮捕行动，数名社交媒体网红今日也被传召，到AMLA办公室录取口供。
-
-“截至目前，调查已锁定背后幕后主谋，同时也针对其他数个涉嫌参与有关活动的组织展开调查。”
-
-法兹利山也证实，一名年近30岁的女子涉嫌充当该公司运送员或跑腿，昨日被捕后目前被延扣4天。
-
-一名48岁的连锁金店创办人兼董事于本月22日在雪邦吉隆坡国际机场第一航站楼被捕，警方再延长其扣留期限6天，直至本周五，以协助进一步调查。
-
-12月9日，警方与内陆税收局及大马网络安全机构合作，同步检查全国29个场所，包括工厂及金店总部，并冻结34个银行户头，涉及超过318万令吉资金。
-
-警方上周在首都一个场所展开进一步检查，起获32枚金币（181.68克）和36根金条（129.85克），均为999纯金，总重量达311.53克，价值约16万5000令吉。警方也冻结位于巴生谷以外的3块土地和一栋独立式洋房，总估值达65万令吉。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：黄金投资案：警方再捕5人包括2推销员、news malaysia
-
-
----
-### 各校自行敲定开学援金发放日·教部：不得从中扣除任何款项
-
-*2026-12-29 15:36｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc588f64e3cf86e913aa144736b1d561c6b3356c03c345&q=75"></div>
-
-（布城29日马新社讯）各校将自行敲定向家长发放2027年开学援助金（BAP）的日期，以确保发放过程顺利。
-
-教育部财务组秘书雅耶阿都干尼说，A组州属的学校须从1月10日起向家长发放开学援金，B组州属的学校则从1月11日起发放。
-
-他今日在媒体特别汇报会上指出，援金的发放期限直至2月28日。
-
-“这段发放期已考虑到2026年大马教育文凭（SPM）考试部分试卷的重考安排，以及协调前往银行提取现金的事宜，因为提款时需要警方护送。”
-
-出席者包括教育部日间学校管理组主任莫哈末哈纳菲。
-
-雅耶说，2027年开学援金从原有的150令吉调高至200令吉，总拨款达10亿3900万令吉，惠及519万2702名小学一年级至中五的大马籍学生，并且不设家庭收入门槛。
-
-他说，校方以现金方式在校内当面发放开学援金，此举不仅方便，也让家长有机会了解孩子的学习进展。
-
-他指出，家长可在发放援金当天与班主任会面，当面讨论孩子在学校及家中的学习情况、态度及需求。
-
-“其实，发放援金当天不只是去领钱而已。家长和老师正好可以借此机会，坦诚交流孩子在学校面对的问题和进展。
-
-“我们这么安排并非毫无缘由，其实也是为了我们的孩子好。”
-
-雅耶说，若家长难以在指定日期到校，他们受促与校方商讨，以寻求妥善的解决方案。
-
-另一方面，莫哈末哈纳菲指出，教育部要求所有学校给予配合，以遵守既定的标准作业程序（SOP），尤其是发放援金期间的安全措施。
-
-他说，安全措施SOP已与相关单位协调，所有学校都必须遵守，因为这涉及大笔现金。
-
-此外，他强调，校方不得从每名学生获拨的200令吉开学援金中扣除任何款项。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：各校自行敲定开学援金发放日·教部：不得从中扣除任何款项、news malaysia
-
-
----
-### 公正党报警指阿斯拉夫曲解元首谕令
-
-*2026-12-29 14:19｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb225ce947c419be129fc9d78735a215869f6fdffc9ac2&q=75"></div>
-
-（吉隆坡29日马新社讯）人民公正党今日针对巫统总秘书拿督阿斯拉夫昨日发表的声明，向八打灵再也警区总部报案，指后者曲解国家元首谕令的真实含义。
-
-公正党副总秘书黄毅敏说，阿斯拉夫于本月28日发表的媒体声明有误导人民之嫌，并可能损害王室尊严。
-
-他在文告中说，争议源于国家王宫发布的官方声明仅提到联邦政府维持现状，并未具体提及任何政党的地位。
-
-“‘巫统代表担任的所有政府职位均保持不变’这说法从何而来？王宫的官方声明并未提及巫统。”
-
-他说，王宫早前发表的官方声明指出，联邦政府将维持现状，直到首相在本届任期届满前，就解散国会一事向国家元首提呈建议。
-
-不过，阿斯拉夫昨日发表的媒体声明却称，巫统感谢元首谕令联邦政府维持现状，并指巫统代表担任的所有官职均保持不变。
-
-黄毅敏说，陛下也已御准首相提出的内阁小改组建议，因此“政府维持现状”并不意味着巫统代表担任的所有官职自动保留。
-
-他说，在王宫官方声明中擅自添加字眼，也违背元首明确表明不会介入任何涉及政党政治事务的游说行为的立场。
-
-“巫统总秘书的声明可能令人产生一种印象，王室机构偏袒某个政党的利益。”
-
-有鉴于此，他促请警方立即展开调查，若发现涉及违法行为，应采取严厉法律行动；同时要求阿斯拉夫作出解释、撤回有关声明及公开道歉。
-
-此外，八打灵再也警区主任三苏丁助理总监向马新社证实，警方已接获黄毅敏的报案。
-
-与此同时，人民社交媒体运动秘书处（SekPur）今日也针对阿斯拉夫昨日发表的声明，在吉隆坡秋杰警局报案。
-
-SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各方对国家元首谕令的真正含义存在不同解读。
-
-他说，若参考王宫同日发表的声明，元首已御准所有部长及副部长返回内阁履行职责，并同意首相提出进行内阁小改组的建议，但王宫声明未明确说明巫统代表所担任的所有官职须保留。
-
-他说，两份声明之间的差异可能导致民众对国家元首谕令的真正含义产生混淆，同时也引发外界对已获御准的内阁改组事宜的质疑。
-
-因此，他要求警方展开调查，以确定有关声明是否涉及传达误导性信息、歪曲元首谕令或违反法律的行为，若到场发现存在违规行，应采取相应行动。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：公正党报警指阿斯拉夫曲解元首谕令、news malaysia
 
 
 ---
@@ -845,8 +663,6 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 “与此同时，国行将继续采取适当措施，加强国家金融体系的安全与韧性。”
 
 国行也劝请民众通过其官方渠道、政府机构、金融机构或支付服务供应商获取最新及可靠资讯，并时刻提防任何诈骗企图。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：国行：银行体系稳健存款安全·民众可通过多种渠道办理交易、news malaysia
 
@@ -884,7 +700,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F819e2c3053fdc9a802916bcbba1c92036b292063bff75&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/06c686945db3af782cae7d5a28705c176b34b1497084a?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F06c686945db3af782cae7d5a28705c176b34b1497084a&q=75"></div>
 
 （吉隆坡21日马新社讯）ASG Advanced私人有限公司获委为特百惠（Tupperware）在马来西亚的唯一授权经销商，并于2027年1月8日起生效。
 
@@ -923,8 +739,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 她说，该公司计划于2027年上半年在大马半岛开设20家零售店，并在东马开设5家；下半年也放眼相同的扩展目标。
 
 “凭借25年的特百惠业务经验，以及连续13年创下大马最高销售额的纪录，我有信心，这项新商业模式将为各方创造更多机会。”
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：特百惠委任唯一经销商续留大马市场、news malaysia
 
@@ -970,8 +784,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 他说，有关法案的修正本质上属于行政与执法层面的调整，并非推介新税或提高税率。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚、news malaysia
 
 
@@ -1015,8 +827,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 他说，政府继续致力于根据2023年公共财政及财政责任法令，循序渐进推进财政整顿，同时巩固收入、通过目标式补贴优化开销，以及优先落实高影响力的发展计划。
 
 政府也将加强债务管理，以及对负债和财政风险的监督，以提升国家财政韧性。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：石油收入占比降至15% · 财政逐步摆脱油价牵动、news malaysia
 
@@ -1070,8 +880,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 其他重点包括本地成分要求，确保更多中小微企业参与大型计划；简化中小微企业融资、放宽融资条件和提供更多元化的融资选项，以及增强本地经济韧性，提高国内生产能力并减少对外国企业的依赖。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：强化中小微企业生态系统·企合部扩大融资市场准入、news malaysia
 
 
@@ -1105,8 +913,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 此外，张念群指出，国家数码公司（DNB）所建设的5G网络，目前在全国拥有7468个基站，人口密集区覆盖率达82.4%；至于由U Mobile开发的第二5G网络，已有8049个基站完成升级，以支持5G服务，人口密集区覆盖率达90.5%。
 
 “在槟城，DNB已设立447个5G基站，人口密集区覆盖率达91.9%；U Mobile则已完成411个基站的升级，覆盖率达99.6%。”
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】、news malaysia
 
@@ -1147,8 +953,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 本案主控官为沙巴州检控主任娜兹雅、副检察司沙里尔艾扎及莫哈末沙里尔，所有被告皆无律师代表。
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
@@ -1197,8 +1001,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 调查也显示，警方人员可能涉及泄露执法行动计划、协助毒品运送，以及在监狱内进行毒品分销活动。
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
@@ -1266,8 +1068,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：拉赫蒙结束访问离马、news malaysia
 
 
@@ -1308,8 +1108,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
 
 
@@ -1344,8 +1142,6 @@ HKC 是一家显示技术公司，专注于显示器及其他显示产品的研�
 
 SOURCE: HKC Corporation Limited
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：HKC、news malaysia
 
 
@@ -1379,8 +1175,6 @@ PU Prime 成立于 2015 年，是全球领先的金融科技公司，也是值�
 SOURCE: Pacific Union Seychelles Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”、树立移动交易新标杆、news malaysia
 
@@ -1419,8 +1213,6 @@ YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合
 此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/b24cf63e-c7e2-45c5-8a42-897775291e33
 
 SOURCE: YYForce Inc.
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：全面加速集团 AI 转型、news malaysia
 
@@ -1476,8 +1268,6 @@ Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致
 
 SOURCE: Parabilis Medicines, Inc.
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：news malaysia
 
 
@@ -1499,8 +1289,6 @@ YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
 当拓展至规模更大的商业物业时，FacadeVision AI 预估，传统绳索作业需要 10 个工作日的幕墙或太阳能清洗项目，采用无人机技术有望在 4 至 5 个工作日内完成（含进场调动及雨天等天气缓冲），项目工期预计可缩短 50% 至 60%。
 
 FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能源运维的结构性需求不断增长之际：
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：news malaysia
 
@@ -1557,7 +1345,5 @@ GTCFX 成立于 2012 年，是一家全球多资产在线交易经纪商，业�
 SOURCE: GTC Global Trade Capital Co. Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：表彰年度成就、news malaysia

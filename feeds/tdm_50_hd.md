@@ -1,3 +1,25 @@
+### 【除夕倒數後料橫琴口岸現大量通關人流】梁文昌視察跨年活動安保與口岸部署
+
+*2026-12-30 19:02｜澳廣視 TDM（澳門廣播電視）*
+
+除夕夜，本澳將有多項大型倒數活動。警察總局局長梁文昌視察各活動場地的安保部署及口岸的通關安排，要求各單位做好人流監測與疏導措施。治安警預料元旦凌晨，本澳各口岸出入境將出現離境高峰，呼籲市民及旅客提前規劃行程，錯峰出行。
+
+警察總局局長梁文昌率領警務部門多名主管，先後前往西灣湖廣場、金光大道等活動場地，以及橫琴口岸澳門口岸區等實地視察安保部署及通關安排。梁文昌要求各單位做好人流監測與疏導措施，加強跨部門協調聯動，做好應急預案。在橫琴口岸澳門口岸區，梁文昌了解通關人流分流安排，並與珠海出入境邊防檢查總站就節日期間安全管控等交換意見。
+
+治安警察局表示，12月31日本澳多處將舉行跨年倒數慶祝活動，當局已做好相應警務部署。而為配合跨年倒數活動舉行，路氹金光大道、西灣湖廣場及龍環葡韻等地屆時將實施交通管制措施。其中路氹金光大道於12月31日晚至元旦凌晨實施特別交通安排，晚上9時至翌日凌晨4時實施車輛限制通行及封路措施，晚上8時至翌日凌晨4時實施行人管制措施。其中從倫敦人出發，途經巴黎人、銀河綜藝館可以抵達關閘青茂專線，亦可從倫敦人出發，途經威尼斯人抵達專線，而橫琴口岸專線則設在新濠影滙一側。
+
+治安警察局表示，金光大道除夕倒數活動完結後，活動場地周邊多個巴士站停用，市民或旅客可到周邊多個地點乘坐散場專線，前往橫琴、關閘或亞馬喇前地。
+
+交通事務局協調兩巴加強服務，於1月1日至3日期間，將增開多條時節性巴士路線及營運特別班次，以疏導往返港珠澳口岸、中區及金光大道的客流。
+
+因應西灣湖廣場的除夕夜活動，周邊多個巴士站在晚上10時半暫停使用，多條道路在晚上8時實施車輛通行限制。
+
+在12月31日傍晚6時至元旦清晨6時，路氹金光大道一帶禁飛無人機。
+
+當局預計，橫琴口岸於元旦凌晨1時至4時將出現離澳高峰，各口岸視乎情況啟動人潮管制措施，又建議市民錯峰出行，符合條件的通關人士可選用青茂口岸通關。
+
+
+---
 ### 本澳總人口68.4萬人 長者佔17.1%
 
 *2026-12-30 16:18｜澳廣視 TDM（澳門廣播電視）*
@@ -48,26 +70,6 @@
 
 
 ---
-### 【除夕倒數後料橫琴口岸現大量通關人流】梁文昌視察跨年活動安保與口岸部署
-
-*2026-12-30 16:32｜澳廣視 TDM（澳門廣播電視）*
-
-跨年夜，本澳將有多項大型倒數活動，警察總局局長梁文昌視察各活動場地的安保部署及口岸的通關安排，要求各單位做好人流監測與疏導措施。治安警預料元旦凌晨本澳各口岸出入境將出現離境高峰，呼籲市民及旅客提前規劃行程，錯峰出行。
-
-為確保本澳各項大型倒數活動安全有序舉行，並應對節日期間人流高峰，警察總局局長梁文昌率領警務部門多名主管，先後前往西灣湖廣場、官也街、金光大道等活動場地，以及橫琴口岸澳門口岸區等預料人流密集區域，實地視察安保部署及通關安排。梁文昌重點關注大型活動的警力配置、交通管制及人潮疏導方案，要求各單位做好人流監測與疏導措施，加強跨部門協調聯動，做好應急預案。在橫琴口岸澳門口岸區，梁文昌了解通關人流分流安排，並與珠海出入境邊防檢查總站就節日期間安全管控、通關協作及突發情況應對機制交換意見。
-
-治安警察局表示，12月31日本澳多處將舉行跨年倒數慶祝活動，當局已做好相應警務部署，包括將加派警力於市面及各活動周邊區域維持公共秩序。而為配合跨年倒數活動舉行，路氹金光大道、西灣湖廣場及龍環葡韻等地，屆時將實施交通管制措施。其中路氹金光大道於12月31日晚至元旦凌晨實施特別交通安排，晚上8時至翌日凌晨4時實施行人管制措施，晚上9時至翌日凌晨4時實施車輛限制通行及封路措施，活動場地周邊多個巴士站停用。金光大道除夕倒數活動完結後，市民或旅客可到周邊多個地點乘坐散場專線，前往橫琴、關閘或亞馬喇前地。
-
-在12月31日傍晚6時至元旦清晨6時，路氹金光大道一帶禁飛無人機。
-
-因應西灣湖廣場的除夕夜活動，周邊多個巴士站在晚上10時半暫停使用，多條道路在晚上8時實施車輛通行限制。
-
-當局預計，橫琴口岸於元旦凌晨1時至4時將出現離澳高峰，各口岸已制定應對預案，屆時將加開查驗通道，並視乎情況啟動人潮管制措施，又建議市民錯峰出行，符合條件的通關人士可選用青茂口岸通關。
-
-【此稿於13:17新增內容】
-
-
----
 ### 西灣湖除夕倒數演唱會料八千人參與
 
 *2026-12-30 13:31｜澳廣視 TDM（澳門廣播電視）*
@@ -102,39 +104,13 @@
 
 
 ---
-### 譚偉文：推動城市建設與國安融合
-
-*2026-12-30 13:31｜澳廣視 TDM（澳門廣播電視）*
-
-運輸工務司司長譚偉文於《新安全》澳門專刊發表署名文章。譚偉文表示，會把總體國家安全觀落實到城市建設的全過程，從保障民生安全、促進經濟發展兩個維度，推進澳門基礎設施韌性建設，實現高質量發展和高水平安全雙向賦能、協同並進的新格局。
-
-運輸工務司司長譚偉文在文章中提到，在中央政府的堅強領導和全力支持下，以及在行政長官岑浩輝的帶領下，澳門特區第六屆政府已把基礎設施韌性建設作為統籌發展和安全的重要抓手，以氣象預警築防線、以水電保障守底線，保障民生安全；以大型建設拓空間、以交通優化促聯通，促進經濟發展。
-
-他指會以防災建設韌性，守牢安全防線，持續擴展氣象監測網絡、升級監測系統，提升對颱風、風暴潮及暴雨等災害性天氣的監測能力，與珠海市協同提升對災害性天氣的精細化監測能力，並持續通過工程手段系統性壓縮水患空間，各項下水道基建和防災減災工程陸續開展，其中路環西側防洪排澇項目按兩百年一遇防洪標準設計，預計2027年竣工。
-
-持續優化本地的供水、供電及供氣網絡，新城A區供水管網與共同管道建設穩步進行，配合澳門大橋新增輸水管道，與石排灣水廠形成“南北互補、調蓄增緩”的供水格局。
-
-澳門特區通過建設具前瞻性的環保基礎設施，以及在大型工程中落實環境友好措施，其中有機資源回收中心首期工程預計於2027年完工，屆時每日可處理150噸廚餘垃圾，二期工程投產後，處理能力將進一步增至每日220噸。
-
-同時會以基礎建設聯通，夯實經濟安全基礎，其中軌道網亦正逐步健全，隨著輕軌東線工程全面推進，預計2029年建成後，全網覆蓋約24公里、21個車站。
-
-積極加快保障性住房建設，新城A區已建成及在建的公屋近1.8萬個，同時加快安排家團的審查，縮短輪候時間。持續加強交通方面的關鍵基礎設施網絡防護，確保交通監控、跨境數據對接等系統的防禦能力。
-
-隨著未來澳門輕軌與橫琴軌道交通網貫通，將進一步實現澳琴基礎設施的“硬聯通”，助力澳門融入國家高鐵網絡，同時謀劃建設橫琴合作區至澳門的新通道，實現澳琴交通互聯互通，橫琴前置貨站預計於2027年年中投運。
-
-運輸工務團隊將上下一心，堅定不移落實“一國兩制”方針，緊扣國家“十五五”規劃及澳門“三五”規劃，協力推動城市建設與國家安全深度融合，為全面落實總體國家安全觀貢獻力量。
-
-【此稿於13:20新增內容】
-
-
----
 ### 澳門除夕倒數演唱會料8000人參與
 
 *2026-12-30 12:45｜澳廣視 TDM（澳門廣播電視）*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb42e860a118d51c1deab1361e155c3fd.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/87bd1d5409d79dc1719f168815961def.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F87bd1d5409d79dc1719f168815961def.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdf7e7037ad4c894c7342074259f7f787.jpg&q=75"></div>
 
@@ -246,19 +222,47 @@
 
 
 ---
+### 和合文化走進澳大 促浙澳青年交流
+
+*2026-12-30 18:39｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1147083986bcacec7a4ff7f87a4c9c79.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdc4e848ddd95018b5c8824029d06a760.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F375f9ad1011dba8727af6602784b15cb.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F45158b01d0bce3bbee72f68bb3a0a273.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe1bf5a75ea4ccd2d64e458526caf7ba8.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F81e7467c7036e8a0ab8a217c31aea6a4.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F51948b3f2e1927bdbf7d388d05a93b5c.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fec223d05b84a41e9ead2a67b04a1ced1.jpg&q=75"></div>
+
+(澳門電台消息) 以“和合天下 青春共鳴”為主題的和合文化走進澳門大學交流活動舉行，希望促進浙澳兩地青年交流，弘揚中華優秀傳統“和合”文化。社會文化司司長柯嵐、澳門中聯辦副主任楊偉群等出席。
+
+活動由浙江省人民政府新聞辦公室、澳門文化界聯合總會主辦，今日 (30日)在澳門大學舉行，逾 100名澳門中學生參加，現場設有學者主題分享、台州非遺展品展區和非遺美食品鑒等。上台分享的澳大學生常同學認為，透過活動深刻體會到彼此存在差異並非阻礙，反而可以透過交流找到共識，從而激發出新的觀點與想法。
+
+浙江省委宣傳部副部長、省政府新聞辦主任虞漢胤致辭表示，期望以今次交流互動為契機，借助澳門獨特的區位優勢和中西薈萃的文化環境，讓“和合文化”走進更多的青年學子。澳門文化界聯合總會理事長李自松期望透過活動充分體現浙澳兩地對於“和合文化”的共鳴，希望兩地青年將“和而不同”帶進交流，讓不同背景的年輕人在合作中成就彼此。(蔡宛凌 李芬艷)
+
+
+---
 ### 意見冀加強協調做好倒數活動散場預案
 
 *2026-12-30 18:27｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/de0e94ac846c51deaa6eac207488f43d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fde0e94ac846c51deaa6eac207488f43d.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/434ec0df10a7041e40afdde4aa8b9db5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F434ec0df10a7041e40afdde4aa8b9db5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/39e57587f4479da2853442bb6f4a83b6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F39e57587f4479da2853442bb6f4a83b6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2c860f175ac522e2aa137a0c076a69df.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2c860f175ac522e2aa137a0c076a69df.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/11497ab92f01e6734f457beb845bd408.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F11497ab92f01e6734f457beb845bd408.jpg&q=75"></div>
 
 (澳門電台消息) 除夕夜( 12月 31日)各區舉辦倒數活動，周邊將實施人流及交通管制，巴士及輕軌延長服務時間。其中路氹金光大道明晚 9時至翌日凌晨 4時交通管制，周邊設有散場專車，前往亞馬喇前地、橫琴、關閘或青茂口岸。
 
@@ -272,7 +276,7 @@
 
 *2026-12-30 18:09｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/74ee223c0dfafa174e288cfbecdb54b0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F74ee223c0dfafa174e288cfbecdb54b0.jpg&q=75"></div>
 
 (澳門電台消息) 交通事務局表示，因應元旦假期市民和旅客的出行需求，當局協調兩巴加強服務，於 2027年 1月 1日至 3日期間，將增開多條時節性巴士路線及營運特別班次，以疏導往返港珠澳口岸、中區及金光大道的客流。
 
@@ -282,7 +286,7 @@
 
 *2026-12-30 17:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/660e723eb16d7bb49a8e1860ba16e264.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F660e723eb16d7bb49a8e1860ba16e264.jpg&q=75"></div>
 
 (澳門電台消息) 司警拘捕 39歲內地男子涉嫌不法匯兌，扣押的現金和籌碼共約 5萬元。
 
@@ -290,25 +294,37 @@
 
 
 ---
+### “雪龍2”號南極考察發現晶磷蝦集群
+
+*2026-12-30 17:24｜澳廣視 TDM（澳門廣播電視）*
+
+中國第43次南極考察正在南極冰海展開，而在第42次考察中，“雪龍2”號首次進入普里茲灣，在冰下發現晶磷蝦集群。
+
+中國水產科學研究院介紹，中國科學家在南大洋秋冬季冰層發現了高密度的晶磷蝦集群。它和大磷蝦、又稱南極磷蝦是相近物種，在秋冬季的冰層下依然非常活躍。
+
+科學家採集了晶磷蝦的生物活體樣品、資源量及不同時間段垂直水層的變化，再和其他領域的科學家合作，將可以獲得冬季磷蝦對氣候有何影響。
+
+
+---
 ### 階梯式育兒增補津貼元旦起接受申請
 
 *2026-12-30 17:13｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9934648a8e4df4fa663f736b84ae184c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9934648a8e4df4fa663f736b84ae184c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/de9b4344380ffc422f5189c38452c04d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fde9b4344380ffc422f5189c38452c04d.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1081505757c9db74f032a73830f3f935.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1081505757c9db74f032a73830f3f935.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4e9a08219d67063a815310bff54ee548.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4e9a08219d67063a815310bff54ee548.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fd2b7e61b002bbb8a96d01379258cdd4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffd2b7e61b002bbb8a96d01379258cdd4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b55480145b2494448b9265d49ebe3eb9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb55480145b2494448b9265d49ebe3eb9.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/78f451a09045fb55125204473cab46f7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F78f451a09045fb55125204473cab46f7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/163f97270c136de0ea3418e6c7a87d1d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F163f97270c136de0ea3418e6c7a87d1d.jpg&q=75"></div>
 
 (澳門電台消息) 社會工作局公佈，2027年度階梯式育兒增補津貼（簡稱：增補津貼）將於2027年1月1日至2028年6月30日期間接受申請。
 
@@ -324,9 +340,9 @@
 
 *2026-12-30 17:07｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ea14fa9c30b5da80f93da9eb6c941162.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fea14fa9c30b5da80f93da9eb6c941162.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0055c1284bbab52de572cbd6a9de16d5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0055c1284bbab52de572cbd6a9de16d5.jpg&q=75"></div>
 
 (澳門電台消息) 特區政府設立“三五”規劃實施工作督導小組，以及“三五”規劃實施工作督辦專班，專責統籌協調、督辦落實 “三五”規劃各項目標任務。
 
@@ -340,7 +356,7 @@
 
 *2026-12-30 17:06｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ac561c5e0cf87ff52ee8faf925bceed7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fac561c5e0cf87ff52ee8faf925bceed7.jpg&q=75"></div>
 
 (澳門電台消息) 60多歲本澳男長者涉嫌拾獲一個面額 10萬港元籌碼後，據為己有，被治安警截獲，並起回贓物。
 
@@ -372,7 +388,7 @@ NBA，費城七十六人作客128比85大勝薩克拉門托帝王，取得三連
 
 *2026-12-30 16:43｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a5947e383918c29d6b9fee5f69158e2b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa5947e383918c29d6b9fee5f69158e2b.jpg&q=75"></div>
 
 (澳門電台消息) 在北京，外交部宣布，應國務院總理李強邀請，冰島總理弗羅斯塔多蒂爾將於下週二起一連 7天 (1月5日至11日)正式訪問中國。
 
@@ -384,7 +400,7 @@ NBA，費城七十六人作客128比85大勝薩克拉門托帝王，取得三連
 
 *2026-12-30 16:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/620ddbaa33ab07d2456746a658022510.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F620ddbaa33ab07d2456746a658022510.jpg&q=75"></div>
 
 (澳門電台消息) 30多歲的士司機工作期間與巴士相撞，警方揭發他涉嫌醉酒駕駛的士，被移送檢察院。
 
@@ -408,7 +424,7 @@ NBA，費城七十六人作客128比85大勝薩克拉門托帝王，取得三連
 
 *2026-12-30 16:20｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7408e278eaafc85a0cf2318f065ce154.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7408e278eaafc85a0cf2318f065ce154.jpg&q=75"></div>
 
 (澳門電台消息) 統計暨普查局公布，11月隨團入境旅客有 16.6萬人次，按年下跌 14.9%；內地團客減少 15.1%，至 13.5萬人次。
 
@@ -420,7 +436,7 @@ NBA，費城七十六人作客128比85大勝薩克拉門托帝王，取得三連
 
 *2026-12-30 16:14｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f9d650c9695d198d5101f4f4bb2f384a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff9d650c9695d198d5101f4f4bb2f384a.jpg&q=75"></div>
 
 (澳門電台消息) 統計暨普查局公布，11月份飲食業電子支付交易額 11.9億元，按年升 4.2%，其中日韓餐廳、快廳店交易額均錄得逾 1成的升幅，中式酒樓飯店則持平。
 
@@ -434,9 +450,9 @@ NBA，費城七十六人作客128比85大勝薩克拉門托帝王，取得三連
 
 *2026-12-30 16:12｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0d7475599849b3e0d42ea8ee2cc50a8c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0d7475599849b3e0d42ea8ee2cc50a8c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/aa111376efd1623cb59d9919040fd3b3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faa111376efd1623cb59d9919040fd3b3.jpg&q=75"></div>
 
 (澳門電台消息) 司警偵破“猜猜我是誰”電話詐騙案，拘捕 1名為犯罪集團收騙款的 27歲內地男子，案中 2名本澳長者受騙合共損失約 57萬元。
 
@@ -450,7 +466,7 @@ NBA，費城七十六人作客128比85大勝薩克拉門托帝王，取得三連
 
 *2026-12-30 16:04｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dd59d1f89b83d631b0b2c146d0cdd2b1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdd59d1f89b83d631b0b2c146d0cdd2b1.jpg&q=75"></div>
 
 (澳門電台消息) 聯合國安理會就美國武力打擊古巴召開緊急會議。在北京，外交部發言人毛寧表示，中國代表在會上全面闡述中方立場。中方敦促美方正視國際社會的強烈呼聲，避免緊張局勢進一步升級，回到對話協商的正確軌道。
 
@@ -462,7 +478,7 @@ NBA，費城七十六人作客128比85大勝薩克拉門托帝王，取得三連
 
 *2026-12-30 15:58｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7a68a660b922fd60fa4a98edb4d8065a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7a68a660b922fd60fa4a98edb4d8065a.jpg&q=75"></div>
 
 (澳門電台消息) 韓國國會表決通過議案，將包括海軍“清海部隊”在內的 4支派駐海外部隊的派遣期限，延長至明年( 2027年) 12月 31日，並把任務區域擴大至阿曼以南海域、更靠近霍爾木茲海峽，同時增派兵力與裝備。
 
@@ -476,7 +492,7 @@ NBA，費城七十六人作客128比85大勝薩克拉門托帝王，取得三連
 
 *2026-12-30 15:51｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7ad5c5123a55bf7dce74f6d8d3edda0e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7ad5c5123a55bf7dce74f6d8d3edda0e.jpg&q=75"></div>
 
 (澳門電台消息) 澳門勞工事務局與橫琴粵澳深度合作區人才發展和社會保障局簽署《琴澳一體化勞動權益保障協同發展合作協議》，涵蓋機制建設、便民服務、人員培訓及法治宣傳 4大範疇，進一步加強兩地協作，維護勞資雙方合法權益。
 
@@ -490,11 +506,19 @@ NBA，費城七十六人作客128比85大勝薩克拉門托帝王，取得三連
 
 *2026-12-30 15:28｜澳廣視 TDM（澳門廣播電視）*
 
-解放軍南部戰區同中國海警，分別在黃岩島領海領空及周邊海空域，開展戰備警巡和執法巡查。
+解放軍南部戰區同中國海警，今日分別在黃岩島領海領空及周邊海空域，開展戰備警巡和執法巡查。
 
-南部戰區重申，黃岩島是中國固有領土。12月以來，戰區部隊組織海空兵力持續加強巡邏警戒，有力有效應對各類侵權挑釁行徑。
+空軍劍鋒01:“海軍551艦，我是劍鋒01，我即將完成今年黃岩島戰備警巡，準備返航。”
 
-海警亦依法依規處置非法侵權船隻，進一步強化相關海域管控力度，堅決捍衛國家主權安全和海洋權益，堅定維護南海地區和平穩定。
+海軍551艦:“劍鋒01，你好!這一年，我們同心同行戰巡黃岩島，全年無間斷，祝返航順利!”
+
+空軍劍鋒01:“山河無恙，明年再見!”
+
+海軍551艦:“2027我們繼續並肩戰鬥。”
+
+解放軍南部戰區重申黃岩島是中國固有領土，12月以來，持續加強黃岩島領海周邊巡邏警戒，有力有效應對各類侵權挑釁行徑。
+
+中國海警今日亦在黃岩島領海及周邊區域開展執法巡查，過去一個月，依法依規處置非法侵權船隻，進一步強化相關海域管控力度，堅決捍衛國家主權安全和海洋權益，堅定維護南海地區和平穩定。
 
 
 ---
@@ -502,13 +526,13 @@ NBA，費城七十六人作客128比85大勝薩克拉門托帝王，取得三連
 
 *2026-12-30 15:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/887c6257270159ae9027d07b4c13f3c1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F887c6257270159ae9027d07b4c13f3c1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/12d856350d894715e8667b9829bbb4ba.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F12d856350d894715e8667b9829bbb4ba.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a39d662c0d03f06d508afb707efd7573.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa39d662c0d03f06d508afb707efd7573.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1c3cbe6fe56baf39af96175f77832502.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1c3cbe6fe56baf39af96175f77832502.jpg&q=75"></div>
 
 (澳門電台消息) 首批納入“特定區域+特定主體+特定品類”協同管理模式的澳門食品食材，今日(30日)以“一碼通關溯源”方式運輸至橫琴粵澳深度合作區，標誌著琴澳食品安全監管規則銜接新舉措正式落地。
 
@@ -522,7 +546,7 @@ NBA，費城七十六人作客128比85大勝薩克拉門托帝王，取得三連
 
 *2026-12-30 15:16｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c71f657e9a39e856e3dc83a85c6e2b14.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc71f657e9a39e856e3dc83a85c6e2b14.jpg&q=75"></div>
 
 (澳門電台消息) 公共建設局在官方網頁新增“即將公開招標項目”欄目，列出未來計劃公開招標的工程或服務項目，進一步提升公共工程招標資訊的透明度及便於業界提前規劃。
 
@@ -534,7 +558,7 @@ NBA，費城七十六人作客128比85大勝薩克拉門托帝王，取得三連
 
 *2026-12-30 14:47｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2f00b29c36e5475ed44fbe31564f4ad2.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2f00b29c36e5475ed44fbe31564f4ad2.jpeg&q=75"></div>
 
 (澳門電台消息) 議員高岸聲提出書面質詢，促請特區政府訂定量化路徑以提升非博彩業增加值佔比，為 2027年至 2030年訂立非博彩業增加值佔比的逐年預期區間，作為年度參照基準，推進非博彩業增加值佔比在 2030年達至約 60%，並研究建立年度檢視與中期評估安排。
 
@@ -546,13 +570,13 @@ NBA，費城七十六人作客128比85大勝薩克拉門托帝王，取得三連
 
 *2026-12-30 14:17｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/22358befaa1cf5c442c893d18eeafc86.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F22358befaa1cf5c442c893d18eeafc86.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/414e189244b9f2075c6f2aed769719ab.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F414e189244b9f2075c6f2aed769719ab.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8385329dc845f3951eeecefd89e98709.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8385329dc845f3951eeecefd89e98709.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/28e974ed6ac5b1ca0d7cb02cb5f399a9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F28e974ed6ac5b1ca0d7cb02cb5f399a9.jpg&q=75"></div>
 
 (澳門電台消息) 英超聯賽，曼城作客愛華頓 0:0互交白卷。首度正選上陣的門將路爾尼連環撲救，助曼城力保不失，賽後 18戰積 35分續居次席，落後踢少一場的榜首阿仙奴 3分。
 
@@ -568,15 +592,41 @@ NBA常規賽，奧克拉荷馬雷霆主場贏密爾沃基公鹿 116:104，取得
 
 *2026-12-30 13:35｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0c7fb2fcf9df46cde2ef54e1293d62a9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0c7fb2fcf9df46cde2ef54e1293d62a9.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/da9a056afc4e25eadd22bdd4851c1e14.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fda9a056afc4e25eadd22bdd4851c1e14.jpg&q=75"></div>
 
 (澳門電台消息) 元旦假期將至，港珠澳大橋珠海公路口岸預計將迎來出入境客流及車流高峰，相關部門呼籲旅客及司機錯峰出行。
 
 旅客及車輛入境珠海高峰主要集中在明日(31日)傍晚 6時至晚上 9時，週五至週日的上午 10時至下午 2時，晚上 8時至 10時，車輛入境高峰亦包括凌晨零時 30分至 2時；離開珠海的出境高峰，旅客主要在元旦上午 8時至 10時及週日下午 3時至晚上 10時，車輛則集中在週六晚 9時至 11時及週日下午 3時至晚上 11時。
 
 現場通行指引指出，若入境高峰期間隨車人員查驗通道擁堵，旅客可經入境大廳連廊前往珠港入境大廳辦入境手續後返回自駕車輛。(李芬艷 黃翠婷)
+
+
+---
+### 譚偉文：推動城市建設與國安融合
+
+*2026-12-30 13:31｜澳廣視 TDM（澳門廣播電視）*
+
+運輸工務司司長譚偉文於《新安全》澳門專刊發表署名文章。譚偉文表示，會把總體國家安全觀落實到城市建設的全過程，從保障民生安全、促進經濟發展兩個維度，推進澳門基礎設施韌性建設，實現高質量發展和高水平安全雙向賦能、協同並進的新格局。
+
+運輸工務司司長譚偉文在文章中提到，在中央政府的堅強領導和全力支持下，以及在行政長官岑浩輝的帶領下，澳門特區第六屆政府已把基礎設施韌性建設作為統籌發展和安全的重要抓手，以氣象預警築防線、以水電保障守底線，保障民生安全；以大型建設拓空間、以交通優化促聯通，促進經濟發展。
+
+他指會以防災建設韌性，守牢安全防線，持續擴展氣象監測網絡、升級監測系統，提升對颱風、風暴潮及暴雨等災害性天氣的監測能力，與珠海市協同提升對災害性天氣的精細化監測能力，並持續通過工程手段系統性壓縮水患空間，各項下水道基建和防災減災工程陸續開展，其中路環西側防洪排澇項目按兩百年一遇防洪標準設計，預計2027年竣工。
+
+持續優化本地的供水、供電及供氣網絡，新城A區供水管網與共同管道建設穩步進行，配合澳門大橋新增輸水管道，與石排灣水廠形成“南北互補、調蓄增緩”的供水格局。
+
+澳門特區通過建設具前瞻性的環保基礎設施，以及在大型工程中落實環境友好措施，其中有機資源回收中心首期工程預計於2027年完工，屆時每日可處理150噸廚餘垃圾，二期工程投產後，處理能力將進一步增至每日220噸。
+
+同時會以基礎建設聯通，夯實經濟安全基礎，其中軌道網亦正逐步健全，隨著輕軌東線工程全面推進，預計2029年建成後，全網覆蓋約24公里、21個車站。
+
+積極加快保障性住房建設，新城A區已建成及在建的公屋近1.8萬個，同時加快安排家團的審查，縮短輪候時間。持續加強交通方面的關鍵基礎設施網絡防護，確保交通監控、跨境數據對接等系統的防禦能力。
+
+隨著未來澳門輕軌與橫琴軌道交通網貫通，將進一步實現澳琴基礎設施的“硬聯通”，助力澳門融入國家高鐵網絡，同時謀劃建設橫琴合作區至澳門的新通道，實現澳琴交通互聯互通，橫琴前置貨站預計於2027年年中投運。
+
+運輸工務團隊將上下一心，堅定不移落實“一國兩制”方針，緊扣國家“十五五”規劃及澳門“三五”規劃，協力推動城市建設與國家安全深度融合，為全面落實總體國家安全觀貢獻力量。
+
+【此稿於13:20新增內容】
 
 
 ---
@@ -676,7 +726,7 @@ NBA球星安東尼戴維斯，由華盛頓巫師交易至金州勇士。
 
 *2026-12-30 12:13｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d058969b19d3f016c227969d0841376a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd058969b19d3f016c227969d0841376a.jpg&q=75"></div>
 
 (澳門電台消息) 勞工事務局表示，今年(2026年)累計推出 39項“就業+培訓”專項計劃，涵蓋綜合旅遊休閒業、公用事業等，提供 665個具晉升前景崗位，截至 12月中旬，已有 411人次成功獲聘。截至今年 12月，當局透過多元渠道，協助 10,314人次本地居民獲聘，其中 34歲或以下求職者佔 5成 2。
 
@@ -690,7 +740,7 @@ NBA球星安東尼戴維斯，由華盛頓巫師交易至金州勇士。
 
 *2026-12-30 11:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/272302981235f405b504797e2720bd75.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F272302981235f405b504797e2720bd75.jpg&q=75"></div>
 
 (澳門電台消息) 議員呂綺穎提出書面質詢，關注舊區樓宇自主維修與都市更新的支援配套，促請當局配合首階段 292幢舊區建築物的普查進度，打通大廈組織及維修支援瓶頸。
 
@@ -702,7 +752,7 @@ NBA球星安東尼戴維斯，由華盛頓巫師交易至金州勇士。
 
 *2026-12-30 11:33｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cf98bd5c93fe60d1da00f2a7522dfb64.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcf98bd5c93fe60d1da00f2a7522dfb64.jpg&q=75"></div>
 
 (澳門電台消息) 古巴駐華大使白詩德稱，美國對古巴發動的襲擊是無理的侵略行徑，古巴將堅定捍衛國家主權，同時採取審慎負責任態度防止事態升級。
 
@@ -761,27 +811,3 @@ NBA球星安東尼戴維斯，由華盛頓巫師交易至金州勇士。
 本年度《名冊》新增“專業領域”欄目，供調解機構或當事人在選任調解員時參考。指導性文件的主要修訂內容包括將資格資歷認可的評審申請時間修改為每年 9月，按當地評審細則提出申請；進一步補充及明確調解的若干原則，並擴大《示範規則》的適用範圍；明確在指定調解員時應優先選自《名冊》。
 
 澳門特區政府法務局亦相應配合修訂《粵港澳大灣區調解員資格資歷評審細則(澳門特別行政區)》，並於同日公佈。 (黃偉昌 雷翠雲)
-
-
----
-### 全國鐵路實行新列車運行圖
-
-*2026-12-30 10:02｜澳廣視 TDM（澳門廣播電視）*
-
-全國鐵路實行2027年一季度列車運行圖，同時實施第二批列車車次變更，期望實現鐵路網整體客貨運輸能力優化。
-
-這趟從杭州東開往北京的列車，檢票口前排起長隊。這是鐵路調圖後，在京滬線上新開的一趟列車，只是需要4小時30分鐘左右，就可以來往兩地。
-
-杭州客運段高鐵一車隊列車長葉佳樂：“曾經的線路，中間停靠比較多，我們現在就只停靠大站。杭州東站始發之後，中間停南京南、蚌埠南站、天津南站，然後直接終到北京南站，時間上節省了一個多小時。”
-
-此外，這次調圖後，全國鐵路將啟用新的動車組列車車次編碼體系，並按時速來區分。
-
-
----
-### 金光大道一帶除夕夜禁飛無人機
-
-*2026-12-30 10:01｜澳廣視 TDM（澳門廣播電視）*
-
-除夕倒數活動期間，路氹金光大道一帶禁飛無人機。
-
-民航局發出通告指，基於安全考慮及確保路氹金光大道一帶跨年倒數活動順利進行，12月31日傍晚6時至元旦清晨6時，巴黎人酒店無人機表演區域中心點800米之半徑範圍內，禁止所有無人機之飛行活動，執行緊急救援、警務行動的警務單位無人機，獲民航局許可為活動表演及拍攝的無人機活動除外。

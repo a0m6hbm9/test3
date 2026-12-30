@@ -1,3 +1,13 @@
+### The battles of a female, hijab-wearing referee in Germany
+
+*2026-12-30 10:46*
+
+Miray-Selin Kutlu is one of only a few women who referee men's football matches in Bremen and the first to wear a hijab. She aims not only to inspire other young women but also one day make it to Germany's Bundesliga.
+
+標籤：Sports
+
+
+---
 ### Dune: Part Three to screen in China after delay due to Dali Lama row
 
 *2026-12-30 10:24*
@@ -183,16 +193,6 @@ Publicly identified only as A. Altannar, the boy was born in the United States. 
 *2026-12-29 12:24*
 
 Former Bangladeshi PM Sheikh Hasina's attempted return to her country from India has put New Delhi's calculations under scrutiny, highlighting the challenges of balancing political interests and bilateral ties.
-
-標籤：World
-
-
----
-### Fact check: Old videos falsely linked to US attack on Cuba
-
-*2026-12-29 11:51*
-
-Viral social media posts claim to show US strike on Cuba, featuring footage of explosions and burning streets. But the videos were filmed elsewhere.
 
 標籤：World
 

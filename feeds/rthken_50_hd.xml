@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-30T17:32:00+08:00</updated>
+  <updated>2026-12-30T18:44:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1883420-20261230.htm</id>
+    <title>Taxi driver condemned over rough handling of suitcases</title>
+    <updated>2026-12-30T18:44:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883420_1_20261230182125.jpg&q=75"/>
+</p>
+<p>Taxi fleet Amigo says it has cut ties with the driver and will never hire him again. File photo: RTHK
+</p>
+<p>A taxi fleet operator has severed ties with a driver after an online video purportedly showed him hurling passengers’ suitcases onto the ground at the Hong Kong International Airport. The video, which began circulating online since Tuesday, was filmed at the airport's departure drop-off area. The two taxi passengers watched on as the driver removed suitcases from the trunk and slammed them to the ground. An airport staff member then approached the vehicle, but the cabbie drove away from the scene. Reeve Kwan, co-founder of Amigo, one of five taxi fleet licence holders in Hong Kong, said that the driver only joined a few months ago after undergoing training. He told RTHK that his company will not tolerate any behaviour that jeopardises passengers' safety or service quality. It is trying to reach out to the passengers for to apologise and follow up. Kwan said the company has since stepped up driver training. "In particular on handling passengers and service quality, we hope that they will know better how to respond to different unexpected incidents in the coming training classes," he said. "We have again reminded them if they have any arguments with passengers or do not know how to handle the situation, they should call our customer service team right away so we can help the drivers to mediate." He believes the incident is an isolated case, as many of the fleet's 1,000 or so drivers have been praised by passengers for their service quality. The Transport Department said it has instructed the fleet operator to follow up on the incident and submit a written report, adding that the driver's behavior was unacceptable. It has also ordered the operator to step up training for drivers.
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1883420-20261230.htm"/>
+    <summary><![CDATA[A taxi fleet operator has severed ties with a driver after an online video purportedly showed him hurling passengers&rsq...]]></summary>
+    <published>2026-12-30T18:44:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1883417-20261230.htm</id>
     <title>HK, Italy seal working holiday deal</title>
@@ -729,19 +743,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1883201-20261229.htm"/>
     <summary>US airstrikes on Cuba drew angry condemnation on Monday from Democrats, who vowed to rein in President Donald Trump'...</summary>
     <published>2026-12-29T07:28:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1883184-20261229.htm</id>
-    <title>Israel's Netanyahu calls for more anti-govt protests</title>
-    <updated>2026-12-30T00:10:38.102664+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883184_1_20261229022955.jpg&q=75"/>
-</p>
-<p>Since his ouster, Benjamin Netanyahu has called for mass protests that have led to clashes with police. File photo: Reuters
-</p>
-<p>Former Israeli premier Benjamin Netanyahu on Monday called for more protests against his successor Gadi Eisenkot, whose government has struggled to contain the violence that marred earlier rallies. Netanyahu, who lost office following October elections, has spent recent weeks denouncing his successor's government as illegitimate because of its reliance on parties representing Israel's Arab-Israeli minority. He has called for regular protests, including on Saturday, when thousands took part in demonstrations that led to clashes with police in Tel Aviv. "I call on all citizens of Israel to continue our just struggle for democracy, and to continue doing so responsibly and without any violence," Netanyahu said at a meeting with lawmakers from his Likud party on Monday. He spoke a day after police said they arrested 100 people during riots that erupted following Saturday's protest and left dozens of officers injured. Eisenkot's cabinet was confirmed in a confidence vote thanks in part to the support or abstention of two parties representing Israel's Arab minority, which makes up more than 20 percent of the population. During the election Netanyahu had campaigned against the prospect of Arab-Israelis in power, even accusing their parties of "trying to steal" the vote. Since his defeat, Israel has seen a wave of violence targeting Arab motorists and bus drivers. Eisenkot's government has accused Netanyahu of inciting hatred against Arab Israelis with his accusations that their lawmakers support terrorism. On Sunday, Eisenkot ordered the creation of an interministerial task force "to address violence and incitement." Netanyahu has condemned violence at the protests and on Monday blamed the clashes on a "handful of opportunists." Eisenkot, meanwhile, urged people on Monday "not to give ammunition to Israel's enemies," who he said were seeking to "exploit divisions in society." He warned that otherwise "we could face major security challenges." (AFP)
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1883184-20261229.htm"/>
-    <summary>Former Israeli premier Benjamin Netanyahu on Monday called for more protests against his successor Gadi Eisenkot, whose...</summary>
-    <published>2026-12-29T07:17:00+08:00</published>
   </entry>
 </feed>

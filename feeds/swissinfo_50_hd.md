@@ -1,3 +1,41 @@
+### 美国攻击古巴国际谴责　教宗吁双方展开建设性对话
+
+*2026-12-30 11:20｜更新：2026-12-30 11:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92614588.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社梵蒂冈30日电） 罗马天主教教宗良十四世（Pope Leo XIV）今天呼吁美国与古巴进行「真诚且具建设性对话」，并谴责「一切形式的暴力」，并表示应尊重「国家主权」。
+
+教宗在每周公开接见活动中表示：「古巴人民的福祉必须成为每一项考量的核心，并引导每一项决定。」
+
+美国28日对古巴发动空袭，引发国际谴责。美国与古巴的主教呼吁双方展开对话。
+
+教宗表示，美国与古巴应「避免采取任何可能进一步恶化古巴人民艰困处境的行动；他们已深受严重经济危机影响」。
+
+他进一步说：「必须克服一切形式的暴力，并在充分尊重人类尊严、人权、公民自由与国家主权的前提下，开创对话与和平之路。」
+
+71岁的良十四世一向强烈反对战争，今年稍早曾因批评中东战争，与美国总统川普（Donald Trump）发生冲突。
+
+川普当时抨击教宗在犯罪议题上「软弱」、在外交政策上表现「糟糕」；教宗则回应，他有「挺身而出、明确发声的道德责任」。
+
+
+---
+### 德国大楼倒塌事故死亡人数升至8人
+
+*2026-12-30 10:50｜更新：2026-12-30 11:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92614435.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社柏林30日电） 德国地方消防单位今天表示，西部一栋4层楼建筑倒塌后，最后一批通报失踪者的遗体已寻获，使死亡人数升至8人。
+
+这栋位于列佛库森（Leverkusen）的建筑于本月28日凌晨约3时30分发生爆炸后倒塌。
+
+消防官员表示，尽管目前所有失踪者都已确认下落，但仍会继续在瓦砾堆中搜寻是否还有其他可能受困的罹难者。
+
+邻近城市科隆（Cologne）的警方昨天已对该大楼一名56岁住户展开调查；他在倒塌事故中受重伤住院，至今仍无法接受讯问。
+
+
+---
 ### 走私、卫生、动保疑虑 日本稽查动物咖啡厅
 
 *2026-12-30 09:05｜更新：2026-12-30 09:35｜SWI swissinfo.ch*
@@ -66,7 +104,7 @@
 
 在这种旅游偏好转变中，提供直飞亚洲航线的航空公司成为了主要受益者，例如瑞士国际航空(SWISS)、雪绒花航空(Edelweiss)、泰国航空和新加坡航空。对于许多旅客而言，避免在迪拜、多哈或阿布扎比中转已成为一个关键考量因素；他们甚至愿意支付更高的票价，以便直飞目的地。据业内人士分析，仅靠降低票价已不足以重新吸引游客，当务之急仍是恢复人们对航空旅行安全性和可靠性的信心。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div>
 
 
 ---
@@ -288,7 +326,7 @@
 
 *2026-12-30 01:35｜更新：2026-12-30 02:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92612685.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92612685.jpg%3Fver%3D0707dbbc&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔30日电） 根据北韩中央通信社（KCNA）今天报导，北韩领导人金正恩虽严词批评美国攻击古巴，称此举严重侵犯主权，但他同时也强调，自己与美国总统川普（Donald Trump）的私人关系依然「极佳」。
 
@@ -308,7 +346,7 @@
 
 *2026-12-29 18:05｜更新：2026-12-29 18:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92611984.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92611984.jpg%3Fver%3D6cbcfbbd&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约联合国总部29日电） 美国对古巴发动打击后，联合国秘书长古特瑞斯（Antonio Guterres）今天在安全理事会紧急会议上发言，呼吁停止对古巴的任何进一步军事冲突。
 
@@ -576,7 +614,7 @@
 
 不过，护身符等被认为具有保护或治愈功效的物品是个例外：没有宗教归属的女性使用这类物品的比例(25%)，与有宗教信仰的女性相当。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div>
 
 
 ---
@@ -1040,7 +1078,7 @@
 
 *2026-12-28 20:05｜更新：2026-12-28 20:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92607850.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92607850.jpg%3Fver%3D9d57c2c5&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那28日电） 美国政府主张，稍早空袭哈瓦那是因为古巴对美国构成「威胁」。古巴总统狄亚士－卡奈今天就此反驳，并在同天偕妻子上街抗议美国的空袭。
 
@@ -1054,7 +1092,7 @@
 
 *2026-12-28 20:05｜更新：2026-12-28 20:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92607864.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92607864.jpg%3Fver%3D1846482b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那28日电） 美国政府稍早以古巴对美国构成「威胁」为由，空袭哈瓦那。古巴总统狄亚士－卡奈今天就此反驳美国的威胁论，强调古巴「绝对不会攻击美国」。
 
@@ -1066,7 +1104,7 @@
 
 *2026-12-28 15:35｜更新：2026-12-28 16:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92606966.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606966.jpg%3Fver%3Df03fe24f&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约28日电） 在美国对古巴发动军事攻击后，联合国秘书长古特瑞斯（Antonio Guterres）今天谴责此举「违反国际法」，并呼吁有关各方「保持最大限度的克制」。
 
@@ -1078,7 +1116,7 @@
 
 *2026-12-28 15:20｜更新：2026-12-28 15:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92606832.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606832.jpg%3Fver%3D71c650c8&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州棕榈滩28日电） 在美军对古巴首都哈瓦那的军事设施发动空袭后，美国总统川普今天在记者会上表示，古巴正遭「外国势力」利用作为基地。
 
@@ -1094,7 +1132,7 @@
 
 *2026-12-28 15:20｜更新：2026-12-28 15:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92606850.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606850.jpg%3Fver%3Db13c41ac&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那28日电） 美国今天凌晨对古巴首都哈瓦那发动军事打击后，古巴政府号召民众到美国驻哈瓦那大使馆外抗议。大使馆则对在古巴的美国人发出警告，呼吁避免暴露在外界视线范围内。
 
@@ -1108,7 +1146,7 @@
 
 *2026-12-28 14:50｜更新：2026-12-28 15:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92606609.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606609.jpg%3Fver%3D272e1382&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那28日电） 在美国攻击古巴首都哈瓦那一处军事设施后，古巴今天宣布与美国断交。
 
@@ -1120,7 +1158,7 @@
 
 *2026-12-28 14:20｜更新：2026-12-28 14:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92606412.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606412.jpg%3Fver%3Db8e68bd3&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社波哥大28日电） 哥伦比亚右派总统艾思普雷雅（Abelardo de la Espriella）今天表示，哥伦比亚政府「坚定支持」美国攻击古巴军事设施的决定。
 
@@ -1132,70 +1170,8 @@
 
 *2026-12-28 14:05｜更新：2026-12-28 14:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92606427.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606427.jpg%3Fver%3D0d228680&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿28日电） 美国联邦参议院民主党领袖舒默今天谴责川普政府对古巴发动军事打击。他表示，政府事前并未徵询他本人或美国国会的意见，并批评当局缺乏足以正当化这场攻击行动的证据。
 
 舒默（Chuck Schumer）在社群平台X发文指出：「川普（Donald Trump）鲁莽的军事冒险主义，如今竟让我们在未事先提出任何证据、证明攻击行动有其正当性的情况下，就对邻国动武。政府事前并未徵询我本人或国会的意见。」
-
-
----
-### 从猪猡湾事件到飞弹危机　古巴革命后5大关键时刻
-
-*2026-12-28 13:35｜更新：2026-12-28 14:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606111.jpg%3Fver%3D14c745a6&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社华盛顿28日电） 美国总统川普表示，美军今天打击古巴首都哈瓦那的军事设施，并摧毁他所称的攻击性武器。美军今年1月突袭委内瑞拉首都卡拉卡斯、逮捕委国总统马杜洛（Nicolas Maduro）后，川普曾威胁将对古巴采取军事行动。
-
-以下是古巴自卡斯楚（Fidel Castro）领导革命掌权以来，5大关键时刻。
-
-1961年4月17日，也就是在卡斯楚率领的游击队推翻美国支持的巴蒂斯塔（Fulgencio Batista）独裁政权2年多后，约1400名受过美国中央情报局（CIA）训练及资助的古巴流亡人士，试图在古巴南部猪猡湾（Bay of Pigs）登陆，企图推翻卡斯楚。
-
-这支流亡远征军未能获得预期的美军空中支援，卡斯楚的部队不到3天便将其击退。这场战斗造成双方各约100人丧生，另有1000多名流亡人士在海滩上或逃往沼泽途中被俘。
-
-1962年10月，美军U-2侦察机拍摄的空照图揭露，苏联在古巴设置飞弹发射场，飞弹射程可及美国海岸。
-
-当时的美国总统甘乃迪（John F. Kennedy）认为可能发生「针对西半球的核打击」，因此对古巴实施海上封锁，并将战略部队提升至最高戒备状态，警戒程度仅次于核战爆发。
-
-苏联与美国当时透过幕后谈判寻求协议。当一架U-2侦察机在古巴上空遭击落后，甘乃迪派遣胞弟、时任司法部长的罗勃．甘乃迪（Robert Kennedy）与苏联大使谈判。
-
-莫斯科最终同意撤除飞弹，华府则承诺不入侵古巴，并秘密同意撤除部署在土耳其的飞弹。这场危机持续13天。
-
-古巴自1962年起便遭美国禁运制裁，1991年苏联解体，对古巴经济造成毁灭性打击，处境雪上加霜。
-
-古巴经济产出严重萎缩，物资短缺成为常态，停电时间每天长达16小时。
-
-卡斯楚1990年宣布「和平时期特殊阶段」（Special Period），实施战时经济措施。卡斯楚转而寻求外资、开放观光业。这个特殊阶段至今未曾正式宣告结束。
-
-卡斯楚胞弟劳尔．卡斯楚（Raul Castro）接掌领导权，加上欧巴马（Barack Obama）入主白宫，预示美古关系破冰。双方于2015年正式恢复外交关系，同时重开大使馆，进一步放宽商务及旅游限制。
-
-2016年，欧巴马成为1959年革命以来首位访问古巴的在任美国总统。
-
-然而，川普当选总统后便在第一任期内加强对古巴的禁运措施，并将古巴重新列入美国「支持恐怖主义国家」名单。
-
-健康问题迫使卡斯楚在2006年将权力移交给弟弟劳尔，劳尔于2008年正式当选总统。
-
-卡斯楚2016年辞世，劳尔2018年将总统职务交由狄亚士-卡奈（Miguel Diaz-Canel），象徵新世代接班。
-
-狄亚士-卡奈自2021年起也担任古巴最具权势的职位：古巴共产党第一书记。
-
-卡斯楚家族虽仍具高度影响力，但自2021年起已不再担任正式决策职务。
-
-
----
-### 川普动武　美国与欧盟禁止航班飞越古巴
-
-*2026-12-28 12:50｜更新：2026-12-28 13:06｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92605574.jpg%3Fver%3Db6c68068&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社华盛顿28日电） 美国总统川普下令对古巴发动空袭后，美国与欧盟今天禁止辖下航空公司飞越古巴上空。
-
-美国联邦航空总署（FAA）以「持续进行的军事活动」为由发布禁令，效期至格林威治标准时间19时（台湾时间29日凌晨3时），相当于古巴首都哈瓦那（Havana）时间下午3时。
-
-欧盟航空安全总署（EASA）也宣布，鉴于当地存在多种武器及防空系统，且这些军备可能被动用，除非提前检讨禁令，否则禁令将持续至明年1月4日。
-
-川普（Donald Trump）今天稍早宣布，已执行打击古巴行动，称目标锁定古巴的无人机与飞弹计画，摧毁哈瓦那一处军事设施与一座海军造船厂。
-
-川普也威胁，如果古巴采取报复行动，美方将展开「威力更强大」攻击。不过他稍后告诉「华尔街日报」（The Wall Street Journal），他预期不会立即对古巴发动进一步打击。

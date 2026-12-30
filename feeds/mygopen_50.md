@@ -244,7 +244,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「時事懶
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh_G5Rivldppc9n8Cy4ytX6YuoW7RVtHBK_ejX6_2E9zhIo3UEUvwAGXmNEEXTISjHM73Om2iJHN45NCUlbvcRbyJcJLJnrgKko2yrbPu-riOpMhjo4OlbU9pzej7sOLucLrIl2J84sIa-Hs3nmzBUg8BzQWwRO0DPFS9GKhkTWI_IeekKXCiFa2vjchyg%2Fs1600%2Fmerged-images-stamped.png&q=75"></div><p align="center"><em>網傳假冒財政部發票補領訊息截圖</em></p>
 
-根據，統一發票中獎人必須在規定的領獎期限內完成兌獎，逾期獎金依法歸入國庫， 檢視民眾提供的 iMessage 截圖可以發現，發訊來源並非官方簡訊，而是可疑的私人電子郵件帳號；訊息中列出的兩個 LINE ID 也都是假帳號。切勿輕信對方指示點擊不明連結或提供金融資訊，以免個資外洩、荷包失守。 民眾若想確認自己是否中獎或查詢電子發票相關資訊，請務必透過以下官方管道： 網傳「發票逾期可補領 」及要求加入「財政部 LINE 帳號」的訊息皆為詐騙。發票中獎逾期即喪失領獎資格，並無打折補領或補領一半獎金之機制，財政部官方 LINE 帳號也不提供 1 對 1 專人服務或辦理領獎手續。
+根據，統一發票中獎人必須在規定的領獎期限內完成兌獎，逾期獎金依法歸入國庫， 檢視民眾提供的 iMessage 截圖可以發現，發訊來源並非官方簡訊，而是可疑的私人電子郵件帳號；訊息中列出的兩個 LINE ID 也都是假帳號。切勿輕信對方指示點擊不明連結或提供金融資訊，以免個資外洩、荷包失守。 民眾若想確認自己是否中獎或查詢電子發票相關資訊，請務必透過以下官方管道： 假冒官方名義的釣魚詐騙，常見破綻包含： （1）：使用私人電子郵件帳號或境外門號發送 iMessage／簡訊。 （2）：要求加入非官方認證的 LINE ID 辦理領獎。 ：前往 iPhone「設定」＞「App」＞「訊息」（舊版為「設定」＞「訊息」），關閉「iMessage」即可，。 ：建議在「訊息」設定開啟「過濾未知的寄件人」，並於「傳送與接收」取消勾選 Email；收到可疑訊息直接點選「回報垃圾訊息」並刪除，避免誤點連結。 網傳「發票逾期可補領 」及要求加入「財政部 LINE 帳號」的訊息皆為詐騙。發票中獎逾期即喪失領獎資格，並無打折補領或補領一半獎金之機制，財政部官方 LINE 帳號也不提供 1 對 1 專人服務或辦理領獎手續。
 
 中獎發票逾期絕對不能補領，獎金依法歸入國庫
 
@@ -348,7 +348,7 @@ WHO TAG-VE Risk Evaluation for SARS-CoV-2 Variant Under Monitoring: PJ.2.1
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg4YXuZMk5ZPr3LfJ1u6FbEamQVjmDrICDrWhosT_j-B3uWWoBQgwSj3XfrNvWP5c1-eeJgeVUgO2FRBSISnvhd3HnRB4l1GeYve28_MvFD1gUedDRnB_VW3JIQGqxAF9kBd7BAYhl2LTSQiIW4OirH_CNlmRwS5JER5RI-AgUZPd1aTxhs9-VWAcDhd8k%2Fs1600%2F1580505-stamped.png&q=75"></div>
 
-案例截圖中的 LINE 訊息是一個 ZIP 壓縮檔，檔名以「最新稅務審查通告」包裝，還特別寫著「請電腦查閱」。提醒民眾，。 （1）其中一則 提到類似附件（檔案大小為 870 kB）。發文者表示，自己的 LINE 帳號在不知情的情況下傳出檔案，提醒好友不要開啟，已點開的人應掃毒。這是發文者的說法，尚無法確認檔案如何傳出。（2）另外有一則 則表示，從兩位不同聯絡人收到以「2027年最新稅務審查通告查閱」為名的附件，大小都是 646 kB，也與案例截圖顯示的大小相同。當收到這類訊息或檔案，務必提高警覺。 VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或網址是否被防毒軟體或其他安全工具標記為可疑。 依這份樣本的 VirusTotal 檢測截圖，可以發現在 47 家資安廠商中有 12 家將檔案標記為惡意，其中畫面列出的威脅分類包含木馬程式（trojan）與網路釣魚（phishing）。 （1）。只看到訊息不代表裝置已中毒；要提醒親友，可以分享警示文章，不要轉傳附件。（2）。個人裝置可用已更新的安全軟體掃描與隔離檔案；若是公司設備，先通知資訊人員並依內部流程處理。（3）。若曾在可疑頁面輸入密碼，請用另一台可信裝置到服務的官方網站更改密碼；若提供了金融資料或有不明交易，立即聯絡銀行，並撥 165 諮詢。 ，稅務調查等重要事項會以正式公文寄送。若有疑問，請自行到國稅局官網查詢，或撥免費服務電話 確認，不要用可疑訊息提供的方式查證。
+案例截圖中的 LINE 訊息是一個 ZIP 壓縮檔，檔名以「最新稅務審查通告」包裝，還特別寫著「請電腦查閱」。提醒民眾，。 （1）其中一則 提到類似附件（檔案大小為 870 kB）。發文者表示，自己的 LINE 帳號在不知情的情況下傳出檔案，提醒好友不要開啟，已點開的人應掃毒。這是發文者的說法，尚無法確認檔案如何傳出。（2）另外有一則 則表示，從兩位不同聯絡人收到以「2027年最新稅務審查通告查閱」為名的附件，大小都是 646 kB，也與案例截圖顯示的大小相同。當收到這類訊息或檔案，務必提高警覺。 VirusTotal 是一個線上資安檢測平台，可以簡單用來檢查檔案或網址是否被防毒軟體或其他安全工具標記為可疑。 依這份樣本的 VirusTotal 檢測截圖，可以發現在 47 家資安廠商中有 12 家將檔案標記為惡意，其中畫面列出的威脅分類包含木馬程式（trojan）與網路釣魚（phishing）。 （1）。只看到訊息不代表裝置已中毒；要提醒親友，可以分享警示文章，不要轉傳附件。（2）。個人裝置可用已更新的安全軟體掃描與隔離檔案；若是公司設備，先通知資訊人員並依內部流程處理。（3）。若曾在可疑頁面輸入密碼，請用另一台可信裝置到服務的官方網站更改密碼；若提供了金融資料或有不明交易，立即聯絡銀行，並撥 165 諮詢。對此 LINE 官方也有群發資安通知，有各種變形訊息會偽裝，務必提高警覺。 ，稅務調查等重要事項會以正式公文寄送。若有疑問，請自行到國稅局官網查詢，或撥免費服務電話 確認，不要用可疑訊息提供的方式查證。
 
 案例：以「稅務審查」為名，要求用電腦查閱的訊息？
 
@@ -359,6 +359,8 @@ WHO TAG-VE Risk Evaluation for SARS-CoV-2 Variant Under Monitoring: PJ.2.1
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjbqU-kOxz43MMBMIJazIvT5WpuqP3oVOEQzCZvdg659XvXS-mf8D-Sgb_HYdGkydsUn8KU_IZzjafH5z4-xBxEZko_t3dPGI5N_yixp1PxexkmRxOkM_Nf0OuSOplYE8zWyVheemQdMz6VdNDjIq09z3E1mOWNcwUYxQ8WAxV9jsdWN5f0NYi819de5HQ%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-28%2520%25E4%25B8%258B%25E5%258D%25883.49.21.png&q=75"></div>
 
 若執行了附件內的檔案，立即中斷該裝置的 Wi-Fi 或有線網路，找資訊人員或可信任的技術支援協助
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgFrZn39AUWne7jENeipK8VEiIvaGxLU5_47fTzH2N3Kh1bfKrAYZD8Tz8p7nXCj4mSFHvVJYnn90xedHOvozIXe5V430FK8AO1i38EjqdVBa33V5x6b7fKS_mtiAVeG-BaA1eYhq8IPEzKEtzoGZLSZokOTwmKwdQVoL-PaDz5rNbkPDmvOPWlXWVtY68%2Fs1600%2Fline.jpg&q=75"></div>
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T10:28:17+00:00</updated>
+  <updated>2026-12-30T10:54:22+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -43,21 +43,21 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw3dd82971jgo</id>
     <title>Google says cutting-edge AI code stolen in Christmas hack</title>
-    <updated>2026-12-30T03:43:45+00:00</updated>
+    <updated>2026-12-30T10:47:35+00:00</updated>
     <content type="html"><![CDATA[<p>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo"/>
     <summary>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.</summary>
-    <published>2026-12-30T03:43:45+00:00</published>
+    <published>2026-12-30T10:47:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o</id>
     <title>Man charged with murder of woman in Dulwich</title>
     <updated>2026-12-30T10:28:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Tributes paid to Melanie Carew, 69, chair of tennis club found dead in Dulwich house.
+    <content type="html"><![CDATA[<p>Tributes are paid to Melanie Carew, 69, who was chair of the local tennis club.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o"/>
-    <summary>Tributes paid to Melanie Carew, 69, chair of tennis club found dead in Dulwich house.</summary>
+    <summary>Tributes are paid to Melanie Carew, 69, who was chair of the local tennis club.</summary>
     <published>2026-12-30T10:28:17+00:00</published>
   </entry>
   <entry>
@@ -121,14 +121,14 @@
     <published>2026-12-30T02:07:07+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do</id>
-    <title>Returning Raducanu 'confident' but expects 'hiccups' after seven months out injured</title>
-    <updated>2026-12-30T09:34:42+00:00</updated>
-    <content type="html"><![CDATA[<p>Emma Raducanu says she feels confident in her body but expects "hiccups down the road" as she prepares to return to action after seven months out with injury.
+    <id>https://www.bbc.co.uk/news/articles/cm79982l7r3yo</id>
+    <title>Stolen Christmas presents tracked down by police and returned within two hours</title>
+    <updated>2026-12-30T10:54:22+00:00</updated>
+    <content type="html"><![CDATA[<p>The Bishop Auckland family's haul was returned on Christmas Day, according to Durham Police.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do"/>
-    <summary>Emma Raducanu says she feels confident in her body but expects "hiccups down the road" as she prepares to return to action after seven months out with injury.</summary>
-    <published>2026-12-30T09:34:42+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm79982l7r3yo"/>
+    <summary>The Bishop Auckland family's haul was returned on Christmas Day, according to Durham Police.</summary>
+    <published>2026-12-30T10:54:22+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>
@@ -181,14 +181,24 @@
     <published>2026-12-30T06:10:02+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo</id>
-    <title>Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion</title>
-    <updated>2026-12-29T23:45:50+00:00</updated>
-    <content type="html"><![CDATA[<p>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.
+    <id>https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do</id>
+    <title>Returning Raducanu 'confident' but expects 'hiccups' after seven months out injured</title>
+    <updated>2026-12-30T09:34:42+00:00</updated>
+    <content type="html"><![CDATA[<p>Emma Raducanu says she feels confident in her body but expects "hiccups down the road" as she prepares to return to action after seven months out with injury.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo"/>
-    <summary>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.</summary>
-    <published>2026-12-29T23:45:50+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do"/>
+    <summary>Emma Raducanu says she feels confident in her body but expects "hiccups down the road" as she prepares to return to action after seven months out with injury.</summary>
+    <published>2026-12-30T09:34:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckp88y0j2e47o</id>
+    <title>Isle of Barra faces empty supermarket shelves into the new year as ferries cancelled</title>
+    <updated>2026-12-30T10:47:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Islanders have faced shortages of milk, bread and fresh produce after bad weather and ferry cancellations left shop shelves bare for more than a week.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckp88y0j2e47o"/>
+    <summary>Islanders have faced shortages of milk, bread and fresh produce after bad weather and ferry cancellations left shop shelves bare for more than a week.</summary>
+    <published>2026-12-30T10:47:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1dd4z990keo</id>
@@ -201,14 +211,14 @@
     <published>2026-12-30T08:32:08+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o</id>
-    <title>Snow and ice warnings for parts of UK as colder weather set to arrive</title>
-    <updated>2026-12-29T16:09:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
+    <id>https://www.bbc.co.uk/news/articles/cmgee132pp40o</id>
+    <title>Co-pilot who survived Nigeria plane crash dies in hospital</title>
+    <updated>2026-12-30T10:28:38+00:00</updated>
+    <content type="html"><![CDATA[<p>All five crew members are now dead - investigators are trying to determine the cause of the crash.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o"/>
-    <summary>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.</summary>
-    <published>2026-12-29T16:09:29+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmgee132pp40o"/>
+    <summary>All five crew members are now dead - investigators are trying to determine the cause of the crash.</summary>
+    <published>2026-12-30T10:28:38+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo</id>
@@ -229,16 +239,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqkggzx1818ro"/>
     <summary>Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.</summary>
     <published>2026-12-30T08:25:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o</id>
-    <title>Four dead after storms in US northeast as West Coast braces for severe weather</title>
-    <updated>2026-12-30T02:28:36+00:00</updated>
-    <content type="html"><![CDATA[<p>After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"/>
-    <summary>After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.</summary>
-    <published>2026-12-30T02:28:36+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjy55nv46xzpo</id>
@@ -299,6 +299,16 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o"/>
     <summary>Rain in Melbourne denies New Zealand the chance to seal a series victory against Australia on the fifth day of the third Test.</summary>
     <published>2026-12-30T09:34:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo</id>
+    <title>Cross ends Greaves' dream run as Littler marches on</title>
+    <updated>2026-12-29T23:45:50+00:00</updated>
+    <content type="html"><![CDATA[<p>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo"/>
+    <summary>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.</summary>
+    <published>2026-12-29T23:45:50+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo</id>

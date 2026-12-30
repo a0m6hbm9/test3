@@ -1,3 +1,281 @@
+### WWA調查全球24起極端氣候事件 19起與氣候變遷有關
+
+*2026-12-30 18:24｜更新：2026-12-30 18:31｜吳仲安*
+
+世界氣候歸因組織（WWA）發布年度報告指出，在針對2026年24起極端氣候事件進行分析後，發現其中19起與氣候變遷有關。報告並點名化石燃料造成的氣候變遷，會使極端氣候事件更容易發生或加劇；而今年受矚目的聖嬰現象，則與許多極端氣候事件無關。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306457%2Fconversions%2FAbDCqhavOQqW6IsGOxRMY6upa8Z3jmh2DQrN0Lnd-cover_lg.webp&q=75"></div><p align="center"><em>11月伊拉克發生大規模水災（圖／AFP）</em></p>
+
+世界氣候歸因組織（World Weather Attribution，WWA）29日發布年度 報告 ，內容針對2026年發生的24件極端氣候事件進行分析，發現其中19起與氣候變遷有關，而聖嬰現象（El Nino）僅占其中一部分原因。
+
+根據哥白尼氣候變遷服務中心數據，今（2026）年可能是史上最暖的一年，其中11月的平均氣溫已比工業化前高出2℃，打破歷史紀錄。WWA指出，升溫主因來自化石燃料造成的氣候變遷，讓極端氣候事件更有可能發生或是加劇。
+
+WWA從142個極端氣候事件中，深入調查了橫跨六大洲的24個案例，19個案例與氣候變遷相關，如今年8月發生的尼泊爾洪災等事件，其中2個案例的成因未能定論，另有3個案例沒有發現與氣候變遷相關證據。 半島電視台 進一步指出，聖嬰現象僅與24件案例中的4件相關。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306458%2Fconversions%2F01MB382KP7WY2YGP01GD9Y9YGX-webp.webp&q=75"></div><p align="center"><em>標示為粉紅色為與氣候變遷相關的事件（圖／WWA）</em></p>
+
+根據該研究，2026年的聖嬰現象集中在下半年，加劇了下半年全球部分地區的乾旱和火災，但範圍並非平均分布於全球各地。
+
+不過研究也指出，人類的選擇也會決定災害後果，例如都市規劃不佳、基礎設施不足等，都會加劇了災害造成的風險，因此呼籲各國增加對關鍵基礎設施的投資。
+
+
+---
+### Đài Loan vượt Nhật Bản, thành điểm đến số 1 của lao động Việt
+
+*2026-12-30 18:21｜Tố Nga*
+
+Nhằm giảm bớt gánh nặng chi phí cho người lao động Việt Nam khi ra nước ngoài làm việc, chính phủ Việt Nam đề xuất mở rộng chính sách hủy bỏ phí môi giới lao động sang Đài Loan, áp dụng cho tất cả ngành nghề, và dự kiến có hiệu lực từ tháng 3 năm 2027. Mặt khác, số lượng lao động Việt Nam sang Đài Loan tiếp tục tăng mạnh, năm nay có khả năng vượt 64.000 người, đưa Đài Loan trở thành điểm đến hấp dẫn nhất đối với lao động Việt Nam.
+
+Số lượng lao động Việt Nam sang Đài Loan tiếp tục tăng mạnh. Theo thống kê mới nhất từ phía Việt Nam, năm nay ước tính có hơn 64.000 lao động xuất cảnh sang Đài Loan làm việc, chính thức vượt qua Nhật Bản để trở thành thị trường tiếp nhận lao động lớn nhất của Việt Nam. Ngoài văn hóa sinh hoạt gần gũi và cộng đồng đồng hương đông đảo, cơ hội tăng ca làm thêm tương đối nhiều là những yếu tố chính hút người lao động. Dù vậy, tình trạng lao động mất liên lạc vẫn là vấn đề được cả phía Đài Loan và Việt Nam đặc biệt quan tâm.
+
+==Nghiên cứu viên Ngô Tĩnh Như // Hiệp hội Lao động Quốc tế Đài Loan (Bài phỏng vấn ngày 04/09/2026)== Không được tự do chuyển đổi chủ sử dụng lao động, phí môi giới quá cao. Lao động giúp việc gia đình hiện vẫn chỉ có 20.000 Đài tệ/ tháng, rồi còn phải túc trực làm việc 24/24. Tôi cảm thấy tất cả những điều này là những điều kiện lao động mà chính chúng ta cũng không muốn gánh chịu huống chi là những người lao động đang phải gánh trên vai khoản nợ lớn này,
+
+Theo thống kê tính đến cuối tháng 11, Đài Loan ghi nhận khoảng 87.000 lao động di trú mất liên lạc, trong đó người Việt Nam chiếm hơn 60%. Tháng 9 vừa qua, Chính phủ Việt Nam đã sửa đổi luật, tăng nặng chế tài đối với lao động bỏ trốn và các đơn vị môi giới trái phép. Kết hợp với chính sách giảm một nửa tiền phạt cho người tự ra trình diện của Sở Di dân Đài Loan, số lao động mất liên lạc tính đến cuối tháng 11 đã giảm trên 6.000 người so với cuối năm ngoái.
+
+Mới đây, Bộ Nội vụ Việt Nam đã đề xuất dự thảo đưa mức trần phí môi giới về 0 cho toàn bộ ngành nghề xuất khẩu lao động sang Đài Loan. Quy định này sẽ mở rộng từ ngành thuyền viên đánh bắt xa bờ hiện hành sang các ngành sản xuất, chăm sóc và nông nghiệp. Tuy nhiên, không thu phí môi giới không có nghĩa là miễn phí hoàn toàn, các doanh nghiệp cung ứng vẫn được phép thu phí dịch vụ theo khung quy định. Cụ thể, với mỗi 12 tháng hợp đồng tại thị trường Đài Loan, hộ lý và y tá tại bệnh viện, trung tâm dưỡng lão chịu mức trần tối đa 0,7 tháng lương; còn lao động chăm sóc tại gia đình và nông nghiệp là 0,4 tháng lương.
+
+Dự thảo hiện đang trong quá trình thảo luận và dự kiến có hiệu lực từ tháng 3/2027. Chính phủ Việt Nam kỳ vọng việc cắt giảm chi phí môi giới sẽ giảm bớt gánh nặng tài chính cho người lao động, đồng thời khuyến khích doanh nghiệp cung ứng hợp tác trực tiếp với chủ sử dụng nước ngoài, hạn chế phụ thuộc vào khâu trung gian. Thời gian tới, Đài Loan và Việt Nam sẽ tiếp tục thảo luận về chi phí tuyển dụng và cơ chế phối hợp thông qua các hội nghị hợp tác lao động song phương.
+
+
+---
+### Thời tiết năm mới: Bắc bộ mưa rét, Trung Nam bộ dễ đón bình minh
+
+*2026-12-30 18:21｜Tố Nga*
+
+Chỉ còn một ngày nữa là đến giao thừa, nhưng từ tối mai miền Bắc và miền Đông sẽ có mưa rào rải rác; nếu muốn đón bình minh đầu năm mới có thể tìm đến các khu vực có thời tiết ổn định hơn như miền Trung và miền Nam. Sang ngày đầu năm mới, không khí lạnh lục địa bao phủ toàn đảo khiến trời chuyển rét, vùng núi trên 3.000 mét có thể có tuyết. Ngoài ra, MRT Đài Bắc cũng đổi nhạc hiệu vào ga để chào đón năm 2027.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306455%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Tiếng nhạc hiệu thông báo tàu vào ga quen thuộc tại MRT Đài Bắc nay được thay bằng những giai điệu nhạc pop sôi động. Cụ thể, tại ga Tòa thị chính và ga Nhà tưởng niệm Tôn Trung Sơn, cứ mỗi giờ sẽ có bốn lần phát luân phiên các ca khúc góp mặt trong "Đêm nhạc đếm ngược đón năm mới" sắp diễn ra.
+
+==Anh Phùng // Hành khách== Khi nghe thấy thì cảm giác như sắp đến giao thừa rồi vì thực ra tôi cũng đang chuẩn bị về nơi khác để đón giao thừa.
+
+Trong khi hành khách sớm cảm nhận không khí đón năm 2026, một đợt không khí lạnh lục địa mới cũng sắp tràn về. Từ tối ngày 31, độ ẩm tăng lên khiến khu vực phía Bắc và nửa phía Đông chuyển mưa, trong khi nửa phía Tây có mây thấp và sương mù. Từ khuya giao thừa đến rạng sáng Tết Dương lịch, khối không khí lạnh sẽ tràn xuống phía Nam, khiến thời tiết khu vực phía Bắc và phía Đông Đài Loan trời rét ẩm, còn Trung và Nam bộ cũng chuyển mát rõ rệt.
+
+==Trưởng phòng Lâm Bách Đông // Trung tâm Dự báo thuộc Sở Khí tượng Trung ương== Sáng sớm ngày 1 tháng 1 (khu vực phía Bắc và Đông Bắc) có lẽ chỉ còn khoảng 15 đến 16 độ đến tối tình trạng giảm nhiệt nói chung sẽ còn rõ rệt hơn nữa nhiệt độ thấp nhất sẽ rơi vào khoảng 13 đến 14 độ.
+
+Theo Sở Khí tượng, trong ngày Tết Dương lịch, miền Bắc và Đông Bắc có mưa nên tầm nhìn bị hạn chế. Trong khi đó, tại các vùng núi Trung và Nam bộ, xác suất đón tia nắng bình minh đầu tiên của năm mới sẽ cao hơn. Ngoài ra, trong kỳ nghỉ Tết Dương lịch, các vùng núi cao trên 3.000 mét có thể xuất hiện hiện tượng băng giá và tuyết rơi rải rác.
+
+
+---
+### Trước thềm đêm giao thừa, huy động đội đặc nhiệm kiểm soát an ninh
+
+*2026-12-30 18:20｜Tường Vy*
+
+Trước thềm năm 2027, công tác chuẩn bị đón năm mới tại nhiều địa phương ở Đài Loan đang bước vào giai đoạn nước rút. Tại Đài Trung, đại nhạc hội đếm ngược năm nay diễn ra ở Công viên Zhongyang Shuinan; để đón lượng lớn người và xe, cảnh sát tăng cường an ninh với lực lượng đặc nhiệm, chó nghiệp vụ và thiết bị chống máy bay không người lái. Ở hiện trường, một số người đã dùng đá và túi nylon giữ chỗ trước.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306454%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Sân khấu hoành tráng đang tổng duyệt, chính quyền Đài Trung ráo riết chuẩn bị cho đêm hội đếm ngược chào năm mới 2027 diễn ra tại Công viên Zhongyang Shuinan. Dự kiến lượng lớn người dân và phương tiện sẽ đổ về khu vực này, cảnh sát đã tăng cường bố trí lực lượng, ngoài điều động đội đặc nhiệm và đội chó nghiệp vụ, còn triển khai thiết bị chống máy bay không người lái ngăn ngừa rủi ro an ninh. Trong suốt thời gian diễn ra sự kiện, người dân không được tự ý điều khiển drone nếu chưa được cấp phép. Nhưng bất ngờ, từ sáng nay đã có người mang túi nylon và đá đến giữ chỗ. Chính quyền Đài Trung cho biết, đến chiều 31/12 khu vực mới chính thức mở cửa đón khách, vì vậy sẽ giải tán các vật dụng nói trên, đảm bảo an ninh khu vực.
+
+
+---
+### Sân bay Đào Viên chậm trễ trả hành lý, thiếu hụt nhân viên mặt đất
+
+*2026-12-30 18:19｜Tường Vy*
+
+Tối qua, sân bay quốc tế Đào Viên xảy ra tình trạng ùn tắc nghiêm trọng tại khu vực nhận hành lý. Nhiều hành khách phải chờ đợi hàng giờ nhưng vẫn chưa nhận được hành lý gây bức xúc. Qua xác nhận cho biết, nguyên nhân do thiếu nhân viên phục vụ, Công ty Phục vụ mặt đất Đào Viên cho biết, trong ngày có đến 34 nhân viên vắng mặt, cộng thêm nhiều chuyến bay trễ, mới dẫn đến tình trạng quá tải.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306453%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Trên băng chuyền, từng kiện hành lý từ từ được đưa ra, trong khi khu vực nhập cảnh tại sân bay chật kín hành khách chờ lấy hành lý. Tại nhà ga số 1 và số 2, một số hành khách phải đợi từ 1 đến 2 tiếng mới nhận được hành lý, khiến nhiều người không khỏi bức xúc và phản ánh.
+
+Sự việc xảy ra vào tối 29/12, Công ty Sân bay Đào Viên xác nhận nguyên nhân chính là do thiếu nhân lực mặt đất. Công ty phục vụ mặt đất cho biết, trong ngày có đến 34 người vắng mặt do cúm A và nghỉ phép đột xuất. Cùng lúc 18 chuyến bay đến trễ và 11 chuyến chở hàng cập bến, khiến công tác dỡ hành lý bị quá tải. Vì vậy dẫn đến tình trạng chậm trễ, đến khoảng 10 giờ tối mới dần khôi phục bình thường. Chuyên gia nhận định, cả ba doanh nghiệp cung cấp dịch vụ mặt đất tại Đài Loan đều đang đối mặt với tình trạng thiếu nhân lực, do vậy cần cải thiện môi trường nghỉ ngơi và nâng cao phúc lợi để giữ chân người lao động.
+
+
+---
+### Canada, Mexico, Brazil kêu gọi Mỹ kiềm chế sau đòn không kích Cuba
+
+*2026-12-30 18:19｜Tố Nga*
+
+Các cuộc không kích của Mỹ nhằm vào Cuba đã vấp phải làn sóng phản đối từ cộng đồng quốc tế. Ngày 28/12, Canada, Mexico và Brazil ra tuyên bố chung, kêu gọi Washington kiềm chế và chấm dứt các hành động quân sự tiếp theo. Ba nước nhấn mạnh, người dân Cuba có quyền tự quyết định tương lai đất nước, thế lực bên ngoài không được phép can thiệp.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306452%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Đòn tấn công của Mỹ vào Cuba tiếp tục làm dấy lên lo ngại trong cộng đồng quốc tế. Ngày 28, ngoại trưởng Canada, Mexico và Brazil ra tuyên bố chung, tái khẳng định yêu cầu tuân thủ Hiến chương Liên Hợp Quốc, tôn trọng chủ quyền Cuba và quyền tự quyết của người dân. Ba nước kêu gọi các bên kiềm chế, tránh leo thang quân sự để người dân Cuba tự định đoạt tương lai mà không bị can thiệp từ bên ngoài.
+
+==Tổng thống Mexico Claudia Sheinbaum== Ông ấy (Chủ tịch Cuba) chủ yếu nói rằng điều chúng tôi muốn thấy chính là những gì đang diễn ra hiện nay đó là cộng đồng quốc tế thể hiện sự đoàn kết ủng hộ để người dân Cuba tự quyết định tương lai của đất nước và không còn bất kỳ sự can thiệp quân sự nào nữa.
+
+Ngày 29, Tổng thống Nga Putin điện đàm với Chủ tịch nước Cuba, khẳng định sự đoàn kết và ủng hộ kiên định dành cho nước này. Trung Quốc cũng kêu gọi Mỹ chấm dứt hành động quân sự, và quay lại đối thoại. Cùng lúc, tại Buenos Aires (Argentina), người biểu tình tập trung trước Đại sứ quán Mỹ và đốt ảnh Tổng thống Donald Trump để phản đối.
+
+==Người dân Argentina== Đây là cuộc tấn công nhằm vào toàn bộ châu Mỹ bao gồm cả chúng tôi.
+
+Tại New Delhi (Ấn Độ), Sydney (Úc) và Seoul (Hàn Quốc), người dân xuống đường yêu cầu Mỹ chấm dứt hành động quân sự. Ngược lại, tại Madrid (Tây Ban Nha), hàng trăm người Cuba lưu vong tụ tập ở quảng trường Puerta del Sol, vẫy cờ Cuba, hô khẩu hiệu tự do và bày tỏ kỳ vọng Mỹ can thiệp sâu hơn nhằm lật đổ chính quyền hiện tại.
+
+
+---
+### คืนข้ามปี ภาคเหนือ-ตะวันออกฝนตก ภาคกลาง-ใต้ ลุ้นชมแสงแรก
+
+*2026-12-30 18:15｜จารุวรรณ สุทธิธนกูล*
+
+พรุ่งนี้จะเป็นคืนเคานต์ดาวน์ส่งท้ายปีเก่าแล้วนะคะคุณผู้ชม สภาพภูมิอากาศในไต้หวันตั้งแต่ช่วงค่ำเป็นต้นไป ภาคเหนือและภาคตะวันออกอาจมีฝนตกกระจายเป็นหย่อมๆ ดังนั้นหากต้องการรอชมแสงแรกของปีหน้า พื้นที่ภาคกลางและภาคใต้จะมีโอกาสมากกว่า และตั้งแต่วันขึ้นปีใหม่เป็นต้นไป มวลอากาศเย็นอีกระลอกจะแผ่ลงปกคลุม ทั่วไต้หวันอากาศจะหนาวเย็นลง บนภูเขาที่มีความสูงจากระดับน้ำทะเล 3,000 เมตรขึ้นไปมีโอกาสเกิดหิมะตกประปรายได้
+
+เสียงเพลงเข้าชานชาลาที่คุ้นเคยถูกแทนที่ด้วยเพลงป๊อป รถไฟฟ้า MRT ไทเป ซ่อนเซอร์ไพรส์เปิดเพลงจากงานเคานต์ดาวน์ชั่วโมงละ 4 รอบที่สถานีไทเปซิตี้ฮอลล์ และสถานีอนุสรณ์สถานซุนยัตเซ็น
+
+==คุณเฝิง // ผู้โดยสาร== พอได้ยินก็รู้สึกเหมือนกำลังจะเตรียมเคานต์ดาวน์แล้ว เพราะผมเองก็เตรียมไป ฉลองปีใหม่ที่อื่นเหมือนกัน
+
+นับถอยหลังบอกลาปี 2569 มวลอากาศเย็นระลอกใหม่จากจีนจ่อเยือนไต้หวันรับปีใหม่ โดยตั้งแต่ช่วงค่ำของวันที่ 31 ธันวาคมเป็นต้นไป ปริมาณความชื้นจะเพิ่มขึ้น ภาคเหนือและภาคตะวันออกจะมีฝนตก ภาคตะวันตกระวังหมอกและเมฆต่ำ ตั้งแต่คืนข้ามปีจนถึงช่วงเช้าตรู่ของวันขึ้นปีใหม่ มวลอากาศเย็นจะแผ่ลงมาปกคลุม ส่งผลให้ภาคเหนือและภาคตะวันออกอากาศหนาวชื้น ขณะที่ภาคกลางและภาคใต้ก็เย็นลงอย่างชัดเจน
+
+==หลินป๋อตง // หัวหน้าศูนย์พยากรณ์ กรมอุตุนิยมวิทยาไต้หวัน== ช่วงเช้ามืดวันที่ 1 ม.ค. (ภาคเหนือและภาคตะวันออกเฉียงเหนือ) อุณหภูมิน่าจะลดเหลือประมาณ 15–16 องศาเซลเซียส หลังช่วงค่ำเป็นต้นไป อากาศโดยรวมจะเย็นลงอย่างชัดเจน อุณหภูมิต่ำสุดน่าจะอยู่ที่ประมาณ 13–14 องศาเซลเซียส
+
+กรมอุตุนิยมวิทยาไต้หวันวิเคราะห์ว่า วันขึ้นปีใหม่ภาคเหนือและภาคตะวันออกเฉียงเหนือจะมีฝนตกและทัศนวิสัยไม่ดี พื้นที่ภูเขาตอนกลางและตอนใต้มีโอกาสเห็นแสงแรกของปีใหม่มากกว่า ทั้งนี้ ช่วงวันหยุดปีใหม่ พื้นที่ภูเขาสูงกว่า 3,000 เมตร อาจมีน้ำแข็งเกาะบนถนน และมีโอกาสเกิดหิมะตกประปรายได้
+
+
+---
+### ใกล้ถึงคืนเคานต์ดาวน์ ระดมกำลังตำรวจช่วยรักษาความปลอดภัย
+
+*2026-12-30 18:13｜มณฑิรา ไชยวุฒิ*
+
+หลายพื้นที่ในไต้หวันจะมีการจัดกิจกรรมเคานต์ดาวน์ส่งท้ายปีเก่าต้อนรับปีใหม่ โดยที่นครไทจงจะจัดงานบริเวณสวนสาธารณะกลางสุ่ยหนาน ดังนั้นเพื่อเป็นการรองรับฝูงชนและปริมาณรถจำนวนมาก จึงระดมกำลังตำรวจหน่วยปฏิบัติการพิเศษและหน่วยสุนัขตำรวจ เสริมมาตรการรักษาความปลอดภัย พร้อมติดตั้งอุปกรณ์ต่อต้านการบินโดรนด้วย
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306449%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+บนเวทีกำลังซ้อมการแสดง สำหรับงานเคานต์ดาวน์ส่งท้ายปีเก่าต้อนรับปีใหม่ของนครไทจง ซึ่งจะจัดขึ้นที่สวนสาธารณะกลางสุ่ยหนาน ดังนั้นเพื่อรับมือกับฝูงชนและปริมาณรถจำนวนมากที่คาดว่าจะหลั่งไหลเข้ามาร่วมงาน เจ้าหน้าที่ตำรวจจึงเพิ่มมาตรการรักษาความปลอดภัย โดยนอกจากจะระดมกำลังจากหน่วยปฏิบัติการพิเศษและหน่วยสุนัขตำรวจแล้ว ยังนำอุปกรณ์ต่อต้านการบินโดรนมาใช้เพื่อป้องกันประชาชนที่ไม่ได้รับอนุญาตนำโดรนขึ้นบินตามอำเภอใจในช่วงระหว่างการจัดกิจกรรม ซึ่งล่าสุดตอนเช้าวันนี้ (30 ธ.ค.) ก็มีประชาชนเริ่มนำถุงพลาสติกและก้อนหินมาวางจองพื้นที่ภายในบริเวณที่จัดงานแล้ว โดยเทศบาลนครไถจงระบุว่า จะเปิดให้ประชาชนเข้างานเคานต์ดาวน์ได้ในช่วงบ่ายของวันจัดงานเท่านั้น ส่วนสิ่งกีดขวางและสิ่งของต่างๆ ที่นำมาวางจองพื้นที่ล่วงหน้า จะถูกเจ้าหน้าที่เก็บออกทั้งหมด
+
+
+---
+### ตร. บุกค้นบ้านในไทจง รวบ 2 ผู้ต้องหา ยึดกัญชาสด 102 ต้น
+
+*2026-12-30 18:13｜จารุวรรณ สุทธิธนกูล*
+
+เจ้าหน้าที่ตำรวจบุกค้นบ้านพักหลังหนึ่งในเขตชิงสุ่ย นครไทจง ซึ่งต้องสงสัยว่าถูกดัดแปลงเป็นสถานที่เพาะปลูกกัญชา โดยจับกุมผู้ต้องสงสัยได้ 2 ราย พร้อมของกลางเป็นต้นกัญชาสด 102 ต้น ในที่เกิดเหตุยังพบอุปกรณ์อบแห้ง กล้องวงจรปิด และสมุดบันทึกวิธีการปลูก ซึ่งมีสภาพไม่ต่างจากโรงงานผลิตยาเสพติด
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306448%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+เจ้าหน้าที่ลงพื้นที่ตรวจค้นบ้านเดี่ยวในเขตชิงสุ่ย นครไทจง ล้อมทั้งประตูหน้าและหลัง เมื่อเห็นว่าประตูกำลังจะปิด จึงใช้เครื่องมือตัดถ่างงัดประตูเหล็กม้วน ก่อนบุกเข้าตรวจค้นด้านใน
+
+เจ้าหน้าที่ตำรวจเข้าจับกุมสองผู้ต้องหาที่ลักลอบปลูกกัญชาในบ้านรวม 102 ต้น พร้อมตรวจยึดของกลางเป็นเครื่องอบแห้ง เครื่องวัดค่า pH กล้องวงจรปิด และสมุดบันทึกได้ในที่เกิดเหตุ
+
+==ตำรวจ vs. ผู้ต้องหา== นี่ประหม่าหรือว่าเป็นอะไร ได้เสพยาหรือเปล่า มีปัญหาอะไร (ผมอยากดื่มน้ำ) รอแป๊ปนึง
+
+เมื่อเดือนมิถุนายนที่ผ่านมา เจ้าหน้าที่ได้รับเบาะแสว่าอาจมีการลักลอบปลูกกัญชาในบ้าน จึงรายงานต่ออัยการ และยื่นคำร้องขอหมายค้น ก่อนเปิดปฏิบัติการเข้าตรวจค้นและยึดกัญชาสดได้ 102 ต้น พร้อมของกลางจำนวนมาก ทั้งดอกกัญชาแห้งและใบกัญชา
+
+==เฉินจื้อเหวิน // รองผู้กำกับการสถานีตำรวจเฉาถุน== สรุปสำนวนคดีส่งฟ้องตามกฎหมายยาเสพติด พร้อมรายงานต่อสำนักงานตำรวจแห่งชาติ ให้รับรองว่าเป็นโรงงานผลิตยาเสพติด และเดินหน้าขยายผลสืบสวนต้นน้ำ-ปลายน้ำแบบถอนรากถอนโคน
+
+ตำรวจเผยว่า เนื่องจากคดีนี้มีขนาดการลักลอบปลูกและผลิตยาเสพติดค่อนข้างใหญ่ หลังส่งตัวผู้ต้องหาดำเนินคดี ได้เร่งสืบสวนขยายผล และตรวจสอบเส้นทางการกระจายสินค้า เพื่อตรวจสอบว่ามีผู้ร่วมขบวนการเพิ่มเติมหรือไม่ พร้อมขอความร่วมมือประชาชนให้แจ้งเจ้าหน้าที่ หากพบเบาะแสการผลิต การปลูก หรือการจำหน่ายยาเสพติด
+
+
+---
+### สนามบินเถาหยวนรับกระเป๋าเดินทางช้า พนักงานไม่เพียงพอ
+
+*2026-12-30 18:12｜มณฑิรา ไชยวุฒิ*
+
+เมื่อคืนวานนี้ (29 ธ.ค.) ที่สนามบินเถาหยวนเกิดปัญหากระเป๋าเดินทางจำนวนมากติดค้างอยู่บนสายพาน หลังบริษัทท่าอากาศยานเถาหยวนตรวจสอบก็พบว่า พนักงานภาคพื้นดินไม่เพียงพอ เพราะวันดังกล่าวมีพนักงานลางานและขาดงานกะทันหันรวม 34 คน ประกอบกับเที่ยวบินล่าช้า จึงส่งผลให้ภาระงานเกินขีดจำกัดของจำนวนพนักงาน
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306447%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+บนสายพานเต็มไปด้วยกระเป๋าสัมภาระที่ถูกทยอยลำเลียงออกมาอย่างช้าๆ ขณะที่สนามบินเถาหยวนเต็มไปด้วยผู้โดยสารขาเข้าจำนวนมาก บางเที่ยวบินของอาคารผู้โดยสาร 1 และ 2 ต้องรอกระเป๋าสัมภาระนาน 1-2 ชั่วโมง ผู้โดยสารบางรายทนไม่ไหวจึงออกมาร้องเรียน
+
+บริษัทท่าอากาศยานนานาชาติเถาหยวนตรวจสอบแล้ว ยืนยันว่าอุปกรณ์ต่างๆ ใช้งานได้ปกติ สาเหตุหลักจึงน่าจะมาจากกำลังเจ้าหน้าที่ภาคพื้นดินไม่เพียงพอ ด้านบริษัทบริการท่าอากาศฯ ชี้แจงว่า ในวันเกิดเหตุมีพนักงานลาและขาดงาน 34 คน เนื่องจากป่วยเป็นไข้หวัดใหญ่สายพันธุ์ A และการลางานกะทันหัน ประกอบกับสภาพอากาศไม่เอื้ออำนวย จึงมี 18 เที่ยวบินพานิชย์มาถึงล่าช้า อีกทั้งยังมีเครื่องบินขนส่งสินค้าอีก 11 ลำ ส่งผลให้ปริมาณงานเกินขีดความสามารถของกำลังคน จนเกิดความล่าช้าในการขนถ่ายกระเป๋าสัมภาระ ด้านนักวิชาการชี้ว่า ผู้ประกอบการให้บริการภาคพื้นดินทั้ง 3 รายในไต้หวัน ต่างกำลังเผชิญปัญหาขาดแคลนแรงงาน จึงเสนอแนะให้ปรับปรุงสภาพแวดล้อมในการพักผ่อนของพนักงาน และเพิ่มสวัสดิการให้ดีขึ้น
+
+
+---
+### ทรัมป์ลั่น "ไต้หวันเป็นส่วนหนึ่งของจีน" กระทบนโยบายต่อไต้หวัน?
+
+*2026-12-30 18:12｜จารุวรรณ สุทธิธนกูล*
+
+จากกรณีที่ประธานาธิบดีโดนัลด์ ทรัมป์ ของสหรัฐฯ กล่าวถึงสองครั้งว่า ไต้หวันเป็นส่วนหนึ่งของจีน จนหลายฝ่ายเกิดความกังวลนั้น ล่าสุดประธานาธิบดีไล่ชิงเต๋อ ได้กล่าวว่าในระหว่างการงพบปะกับนางยองคิม ประธานคณะอนุกรรมาธิการเอเชียแปซิฟิก ของสภาผู้แทนราษฎรสหรัฐฯ ว่า ไต้หวันก็คือไต้หวัน และสันติภาพในช่องแคบไต้หวันเกี่ยวข้องกับความมั่นคงของโลก ส่วนนางยองคิม ก็ย้ำว่า นโยบายของสหรัฐฯ ที่มีต่อไต้หวันยังคงไม่เปลี่ยนแปลง
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306446%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+ประธานาธิบดีไล่ชิงเต๋อมอบเครื่องอิสริยาภรณ์ให้ Young Kim สมาชิกสภาผู้แทนราษฎรสหรัฐฯ ที่เยือนไต้หวันเป็นครั้งที่ 4 เพื่อขอบคุณที่ช่วยกระชับความสัมพันธ์ระหว่างไต้หวันกับสหรัฐฯ อย่างไรก็ตาม หลังประธานาธิบดีโดนัลด์ ทรัมป์ กล่าวถึงสองครั้งว่าไต้หวันเป็นส่วนหนึ่งของจีน ก็ทำให้เกิดความกังวลต่อนโยบายของสหรัฐฯ ที่มีต่อไต้หวัน ขณะที่ประธานาธิบดีไล่ชิงเต๋อย้ำว่าไต้หวันคือไต้หวัน และสันติภาพในช่องแคบไต้หวันสำคัญต่อความมั่นคงของโลก
+
+==ไล่ชิงเต๋อ // ประธานาธิบดีไต้หวัน== ไต้หวันคือไต้หวัน เราต่างรู้ดีว่าประชาธิปไตยและเสรีภาพของไต้หวัน คือรากฐานสำคัญที่ทำให้อุตสาหกรรมเทคโนโลยีขั้นสูงและ AI ของโลก เติบโตได้อย่างมั่นคง ขณะที่สันติภาพและเสถียรภาพในช่องแคบไต้หวัน มีส่วนสำคัญอย่างยิ่งต่อความรุ่งเรืองและความมั่นคงของโลก
+
+Young Kim สมาชิกสภาผู้แทนราษฎรสหรัฐฯ จากพรรครีพับลิกัน แม้พ่ายศึกเลือกตั้งสมัยนี้ แต่ก่อนพ้นวาระยังข้ามพรรคขย้ำจุดยืนสนับสนุนไต้หวันในสภาคองเกรส โดยระบุระหว่างให้สัมภาษณ์กับสื่อว่า นโยบายของสหรัฐฯ ต่อไต้หวันไม่เปลี่ยน และคำมั่นสัญญาที่มีต่อไต้หวันยังมั่นคง
+
+==Young Kim // ปธ. คณะอนุกรรมาธิการกิจการเอเชียและแปซิฟิก ส.ส. สหรัฐฯ== สิ่งสำคัญอย่างยิ่งคือต้องแยกแยะถ้อยแถลงของประธานาธิบดี ออกจากนโยบายอย่างเป็นทางการของสหรัฐฯ ไม่ว่ากระแสข่าวจะออกมาในทิศทางใด นโยบายหลักต่อไต้หวันไม่เปลี่ยน และจะไม่มีวันเปลี่ยน
+
+กลุ่ม ส.ส. พรรคประชาชนไต้หวัน (TPP) มองว่าไต้หวันไม่ใช่หมากต่อรองระหว่างสหรัฐฯ กับจีน จึงเรียกร้องให้รัฐบาลประท้วงอย่างแข็งกร้าว พร้อมยื่นแถลงการณ์ต่อสถาบันอเมริกาในไต้หวัน (AIT) โดยระบุว่าถ้อยแถลงของทรัมป์ไม่เพียงส่งสัญญาณที่ผิดพลาดไปยังปักกิ่ง แต่ยังบั่นทอนความเชื่อมั่นของคนไต้หวันที่มีต่อคำมั่นของสหรัฐฯ ด้วย
+
+
+---
+### Utara+timur berpotensi hujan, sentral+selatan sambut fajar di malam Tahun Baru
+
+*2026-12-30 17:47｜Diana Lee*
+
+Menjelang malam pergantian tahun 2027 besok, wilayah utara dan timur Taiwan diperkirakan akan diguyur hujan sporadis. Sementara itu, peluang akan lebih besar untuk melihat matahari terbit pertama tahun baru di wilayah tengah dan selatan. Memasuki 1 Januari, massa udara dingin kontinental akan merendahkan suhu secara signifikan dan berpotensi menurunkan salju ringan di kawasan pegunungan di atas tiga ribu meter. MRT Taipei mulai memutar lagu-lagu pengisi acara malam tahun baru di sejumlah stasiun guna menyemarakkan suasana.
+
+Musik saat memasuki stasiun yang akrab di telinga diganti menjadi lagu pop. Setiap jam, koleksi lagu dari "Pesta Malam Tahun Baru" yang akan segera digelar dihadirkan sebagai kejutan sebanyak empat kali di Stasiun City Hall dan Sun Yat-sen MRT Taipei.
+
+==Bapak Feng // Penumpang== Mendengar (lagu) ini, rasanya seperti sudah bersiap menyambut Tahun Baru Kebetulan, saya juga sudah bersiap untuk pulang Dan merayakan tahun baru di tempat lain
+
+Menjelang detik-detik pergantian tahun 2026, penumpang mulai merasakan nuansa tahun baru. Namun, gelombang massa udara dingin kontinental juga akan tiba. Kelembapan udara meningkat mulai tanggal 31 malam, wilayah utara dan timur berpotensi diguyur hujan, sementara wilayah barat berpeluang diselimuti awan rendah dan berkabut. Massa udara dingin kontinental akan tiba pada tengah malam pergantian tahun hingga subuh 1 Januari, sehingga wilayah utara dan timur lembap serta dingin, sementara wilayah tengah dan selatan akan berubah sejuk.
+
+==Lin Po-tung//Kepala Seksi, Pusat Prakiraan Cuaca, Administrasi Cuaca Pusat== Pada 1 Januari dini hari (di wilayah utara dan timur laut) Akan merosot ke 15 hingga 16 derajat Celcius Setelah malam tiba, penurunan suhu akan semakin kentara Dengan suhu paling rendah sekitar 13 hingga 14 derajat Celcius
+
+CWA menganalisis, akibat pengaruh cuaca, wilayah utara dan timur laut akan hujan dengan jarak pandang buruk pada 1 Januari. Di daerah pegunungan wilayah tengah dan selatan, peluang melihat fajar pertama tahun baru lebih besar. Selain itu, selama liburan Tahun Baru, jalan pegunungan di atas 3.000 meter mungkin membeku, dan berpeluang turun salju sporadis.
+
+
+---
+### Jelang pesta tahun baru, polisi kerahkan satuan khusus pengamanan
+
+*2026-12-30 17:47｜Shantina*
+
+Pesta perayaan pergantian tahun siap digelar di berbagai kota dan kabupaten Taiwan, termasuk di Taman Sentral Taichung di wilayah Shuinan. Untuk mengantisipasi lonjakan pengunjung, kepolisian memperketat pengamanan dengan mengerahkan satuan khusus, anjing pelacak, serta perangkat penangkal drone. Meski begitu, antusiasme warga mulai terlihat dari adanya sejumlah batu dan kantong plastik yang diletakkan di area acara untuk mengamankan posisi menonton terbaik.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306444%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Geladi bersih malam tahun baru 2027 Kota Taichung kini tengah berlangsung di Taman Sentral Taichung. Mengantisipasi lonjakan pengunjung dan arus kendaraan, polisi memperketat pengamanan dengan mengerahkan satuan khusus, unit anjing pelacak, serta penangkal drone. Warga pun dilarang mengoperasikan drone tanpa izin selama acara. Sementara itu, sejak pagi sejumlah warga sudah meletakkan kantong plastik dan batu untuk mengklaim tempat menonton. Pemerintah Kota Taichung menegaskan pintu masuk baru dibuka sore hari besok, sehingga seluruh barang penanda tempat tersebut akan dibersihkan.
+
+
+---
+### 102 tanaman ganja hidup disita di Taichung, persis pabrik narkoba bawah tanah
+
+*2026-12-30 17:46｜Diana Lee*
+
+Dua tersangka menyulap sebuah rumah di Distrik Qingshui, Taichung, menjadi lokasi penanaman ganja ilegal. Dalam penggerebekan, tim gabungan menyita 102 tanaman ganja hidup, peralatan pengering, kamera pengawas, serta catatan budidaya. Rumah itu diduga beroperasi sebagai pabrik narkoba tersembunyi.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306443%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Tim investigasi gabungan mendatangi rumah warga di Distrik Qingshui, Kota Taichung. Dua pasukan satgas keamanan mengepung pintu depan dan belakang, membobol pintu besi yang tertutup rapat dengan alat, lalu masuk menggeledah.
+
+Tim satgas mendobrak masuk ke dalam rumah. Tersangka yang belum sempat mengenakan baju langsung dibekuk dan dilumpuhkan ke lantai. Dua tersangka diduga memanfaatkan rumah warga untuk menanam ganja dengan mengubah interior menjadi lahan budidaya. Total ditemukan 102 tanaman ganja hidup. Lokasi tersebut dilengkapi sarana pengering, kamera pengawas, alat pengukur pH, dan catatan budidaya, semuanya lengkap.
+
+==Polisi vs. Tersangka== Kamu gugup atau gimana? Kamu minum obat terlarang? Ada masalah apa? (Bolehkah saya minum air?) Tunggu sebentar
+
+Setelah menerima informasi adanya dugaan penanaman ganja ilegal di rumah warga pada Juni tahun ini, polisi segera melapor ke Kejaksaan Distrik Taichung untuk mengajukan surat penggeledahan dan disetujui oleh pengadilan. Tim satgas beraksi dan berhasil menyita 102 tanaman ganja hidup serta sejumlah besar barang bukti, mencakup bunga kering, dan daun ganja.
+
+==Chen Chih-wen // Wakil Kepala Polsek Caotun== Penyidikan selesai dan didakwa atas pelanggaran UU Pencegahan Bahaya Narkoba Polsek juga melaporkan ke NPA, dan ditetapkan sebagai pabrik narkoba Sekaligus menelusuri ke sumbernya, dan membongkar jaringan hingga ke akarnya
+
+Mengingat skala penanaman dan produksi narkoba dalam kasus ini cukup besar, setelah melimpahkan perkara, tim satgas tetap melanjutkan investigasi guna memastikan ada tidaknya pelaku lain serta aliran narkoba terkait. Polisi juga mengimbau agar warga segera melapor jika menemukan dugaan produksi, penanaman atau peredaran narkoba.
+
+
+---
+### Kurang petugas darat, pengambilan bagasi Bandara Taoyuan terlambat
+
+*2026-12-30 17:46｜Shantina*
+
+Proses pengambilan bagasi di Bandara Internasional Taoyuan mengalami keterlambatan tadi malam hingga memicu keluhan penumpang. Pihak pengelola bandara mengonfirmasi kondisi ini disebabkan oleh kurangnya petugas darat karena 34 karyawan berhalangan hadir. Situasi tersebut diperparah oleh keterlambatan sejumlah penerbangan yang membuat beban kerja melampaui kapasitas.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306442%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Di area kedatangan Bandara Internasional Taoyuan, koper keluar perlahan dari ban berjalan. Sejumlah penumpang di Terminal 1 dan 2 bahkan harus menunggu satu hingga dua jam untuk mengambil bagasi mereka, sehingga memicu berbagai keluhan.
+
+Pada 29 Desember, pengelola Bandara Taoyuan memastikan seluruh peralatan beroperasi normal. Keterlambatan dipicu kurangnya petugas darat. Taoyuan International Airport Service (TIAS) menyebut 34 karyawan absen karena influenza A dan cuti mendadak. Cuaca buruk juga menunda 18 penerbangan penumpang, ditambah 11 pesawat kargo, sehingga beban kerja melampaui kapasitas. Pembongkaran bagasi yang terhambat pulih sekitar jam 22.00. Akademisi menyoroti tiga perusahaan jasa darat Taiwan sama-sama kekurangan pekerja, dan menyarankan perbaikan fasilitas istirahat serta meningkatkan kesejahteraan karyawan.
+
+
+---
+### AS serang Kuba, Kanada+Meksiko+Brasil serukan agar AS menahan diri
+
+*2026-12-30 17:46｜Diana Lee*
+
+Serangan udara AS ke Kuba memicu kecaman internasional. Pada tanggal 28, Kanada, Meksiko, dan Brasil mengeluarkan pernyataan bersama yang mendesak AS untuk menahan diri dan menghentikan aksi militer lebih lanjut, seraya menegaskan bahwa rakyak Kuba berhak menentukan masa depan negaranya sendiri tanpa campur tangan asing.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306441%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Serangan AS terhadap Kuba memicu perhatian global. Pada 28 Desember, Menteri Luar Negeri Kanada, Meksiko, dan Brasil merilis pernyataan bersama yang menegaskan kembali pentingnya mematuhi Piagam PBB serta menghormati kedaulatan dan hak rakyat Kuba untuk menentukan nasibnya sendiri. Mereka mengimbau semua pihak untuk menahan diri dan menghindari aksi militer lebih lanjut, agar rakyat Kuba dapat menentukan masa depan negaranya tanpa intervensi eksternal.
+
+==Claudia Sheinbaum // Presiden Meksiko== Dia (Presiden Kuba) terutama mengatakan Yang kami harapkan adalah apa yang saat ini terjadi Yakni masyarakat internasional menunjukkan solidaritas Membiarkan rakyat Kuba menentukan masa depan negaranya sendiri Tanpa intervensi militer lebih lanjut
+
+Presiden Rusia, Vladimir Putin berbicara lewat telepon dengan Presiden Kuba Miguel Díaz-Canel pada tanggal 29, sekaligus menyampaikan solidaritas serta dukungan penuh kepada pemerintah dan rakyat Kuba. Tiongkok turut mengimbau AS agar menghentikan aksi militer dan kembali ke jalur dialog. Sementara itu, warga di Buenos Aires, Argentina, membakar poster Presiden AS, Donald Trump dan menggelar aksi protes di depan Kedutaan Besar AS.
+
+==Warga Argentina== Ini adalah serangan terhadap seluruh benua Amerika Termasuk kami
+
+Warga New Delhi di India, Sydney di Australia, dan Seoul di Korea Selatan, juga turun ke jalan menuntut AS menghentikan aksi militer. Namun, ratusan pengungsi Kuba di Spanyol berkumpul di Lapangan Puerta del Sol, di Madrid, mengibarkan bendera Kuba dan menyerukan slogan kebebasan, bahkan berharap AS ikut campur lebih jauh untuk membantu menggulingkan rezim komunis.
+
+
+---
 ### 馬太鞍新建永久橋北上線通車 12/31中午起開放雙向通行
 
 *2026-12-30 16:20｜更新：2026-12-30 16:27｜吳仲安*
@@ -1867,367 +2145,3 @@ AI商機持續帶動台灣經濟成長。中研院公布最新經濟展望，預
 根據統計，全癌症發生年齡中位數為65歲，不過有4類癌症發生年齡較早，包括口腔癌60歲、女性乳癌58歲、子宮體癌57歲，以及甲狀腺癌50歲；至於肺癌、女性乳癌及肝癌發生年齡則較前一年延後1歲。
 
 此外，最新「癌症時鐘」統計，2024年每3分47秒就有1人罹癌，比前一年快轉1秒。國健署呼籲，民眾應定期接受6項公費癌症篩檢，有助早期發現與治療，提升存活率。
-
-
----
-### 美國空襲哈瓦那警告勿報復 古巴駁斥和談宣布與美斷交
-
-*2026-12-29 08:20｜更新：2026-12-29 10:11｜靳元慶*
-
-美國在世界地圖上點起烽火，再添一處古巴。美軍28日鎖定古巴首都哈瓦那，港內的軍事與造船設施發動精準打擊。美國總統川普（Donald Trump），與國防部長赫格塞斯（Peter Hegseth），要求古巴在談判桌上給出「正確答案」，否則將面臨更猛烈的軍事行動。而古巴總統則痛批美方行徑是法西斯主義，嚴正駁斥主動求談的傳聞，還宣布與美國斷交。
-
-美國總統川普28日凌晨向美軍南方司令部下達作戰命令。凌晨約2時左右，4架美軍F-35A戰機與隱形戰機從美國本土起飛，對古巴投擲小直徑炸彈，擊中古巴首都哈瓦那港東岸、卡薩布蘭卡社區周邊海岸與造船廠區。古巴政府表示，這次空襲造成1名古巴人受傷，無人死亡。
-
-川普28日上午在佛州海湖莊園的記者會上表示，對古巴發動的精準打擊是為了消除美國家門口的直接威脅，更宣稱每一枚武器都命中目標。川普警告古巴不要報復，更下達最後通牒。
-
-川普表示，「他們（古巴）能做的最愚蠢的事就是企圖報復，因為如果他們真的報復，將會遭到前所未見的武力回擊。」
-
-美國國務卿盧比歐（Marco Rubio）捍衛川普對古巴動武的正當性，強調美國總統不僅有權力、更有義務，在距離美國海岸僅90英里（約 145 公里）處，解決古巴擁有的攻擊無人機、無人水下與兩棲攻擊載具的威脅。美國五角大廈也呼籲古巴儘快坐上談判桌。
-
-盧比歐還說：「這是一個非常危險的政權。他們擁有這類足以威脅美國與美國公民的武器，完全令人無法接受。」
-
-美國國防部長赫格塞斯指出，「談判桌上存在解決方案，但如果談不成，他就會完成我們所開啟的行動。古巴應該明白這一點，伊朗也一樣。」
-
-古巴總統狄亞士-卡奈（Miguel Díaz-Canel）28日，否認古巴擁有攻擊美國的武器，呼籲國際社會對抗法西斯主義，警告今天受害的是古巴，明天可能是任何國家。狄亞士-卡奈帶領軍方高層現身哈瓦那街頭，更在美國使館外否認尋求和談的傳聞。
-
-狄亞士-卡奈更表示，「我們重申已說過無數次的立場，我們絕不會在壓力、脅迫或恐嚇之下進行對話。」
-
-古巴武裝部隊已進入全面戰備，外長也正式宣布跟美國斷絕外交關係，限期驅逐美方外交人員，並暫停接收美國移民遣返航班。美軍已做好隨時撤離使館人員的準備。聯合國安理會台灣時間29日晚間11時將召開緊急會議。
-
-
----
-### 聯合國秘書長呼籲美古克制 國際挺美反美意見兩極
-
-*2026-12-29 08:30｜更新：2026-12-29 09:35｜鄭惟仁*
-
-美國空襲哈瓦那的軍事設施也為國際社會帶來強烈震盪。聯合國秘書長古提瑞斯（António Guterres），就痛批美方行徑違反國際法，俄羅斯、中國、伊朗、墨西哥與法國等國紛紛發聲譴責。歐盟也呼籲各方克制。拉美、歐洲與印度多地也爆發了反美示威浪潮。
-
-面對美國總統川普（Donald Trump）下令空襲哈瓦那，宣稱摧毀攻擊性無人機與飛彈計畫，聯合國秘書長古提瑞斯強烈譴責美方動武違反聯合國憲章，呼籲美古雙方展現最大克制，避免局勢進一步升級。
-
-古提瑞斯表示，「當今世界最不需要的，就是再發生一場軍事對抗。我們必須選擇緩和局勢、展開對話，並透過外交途徑解決問題。」
-
-國際反應呈現兩極，墨西哥總統薛恩鮑姆（Claudia Sheinbaum）堅決反對動武，中國與伊朗痛批美方侵犯主權，法國總統馬克宏（Emmanuel Macron）與歐盟高層，也質疑襲擊欠缺國際法依據；不過阿根廷與哥倫比亞等右翼政府，及委內瑞拉反對派，則公開聲援川普的軍事行動。至於古巴的長期盟友俄羅斯，外交部痛批美方動武的藉口純屬捏造。
-
-俄羅斯外交部發言人札哈洛娃（Maria Zakharova）說：「首先，美國發動的這次攻擊，完全是無端挑釁。無論對古巴、哈瓦那官方以及古巴人民，都沒有給出任何直接或間接理由。這次襲擊完全非法且不具正當性、沒有任何法律依據，而且美方給的藉口顯然是捏造的。」
-
-美軍空襲也引爆全球抗議浪潮。南美洲的巴西、智利等國街頭都出現示威，法國巴黎有示威者焚燒美國國旗，德國柏林、西班牙馬德里湧現聲援古巴人潮，印度新德里更有學生抗議遭警方帶離，強烈反彈美國的軍事干涉。
-
-哥倫比亞示威民眾杜埃尼亞斯指出，「我們舉行靜坐示威，是為了抵制美國的干涉及其企圖發動的戰爭。這不僅發生在拉丁美洲，古巴是一個保障和平的國家，它為世界帶來醫生和教育，古巴不是恐怖主義國家。真正的恐怖主義國家是美國。」
-
-相較於全球多地的反美抗議，在美國佛州邁阿密的古巴裔社區，不少民眾揮舞古巴與美國國旗上街歡呼慶祝，期盼古巴迎來變天；美軍這場突襲行動，在國際間掀起強烈的兩極反應，也讓加勒比海局勢再度陷入高度緊繃。
-
-
----
-### 德公寓爆炸倒塌釀死傷 事故起因仍待調查
-
-*2026-12-29 08:47｜更新：2026-12-29 09:35｜彭耀祖*
-
-德國西部城市的一棟公寓大樓，28日凌晨疑似爆炸後倒塌，已造成至少2人死亡、3人送醫、1人自行脫困，還有大約10人下落不明。當地出動約300名救援人員持續搜救，爆炸原因仍待調查。
-
-強光照亮黑夜中的倒塌現場，四層樓高的公寓完全坍塌，磚瓦建材散落一地。德國西部北萊茵西伐利亞邦一棟公寓建築，28日凌晨傳出爆炸巨響，搜救人員摸黑攀上瓦礫堆，搜救犬也隨即進駐展開搜索。
-
-天亮後更能看清楚現場的受損情況，整片紅色斜屋頂直接倒塌在地面，鄰近房屋的居民都已經被緊急撤離，為了搜尋受困在瓦礫堆下的民眾，消防人員排成人龍，徒手接力傳遞木板和建材，並動用切割工具清出空間。
-
-搜救行動指揮官湯瑪斯克雷斯表示，「當然，要接觸到據推測還受困在這棟建築物裡的人非常困難，我們必須一層一層地把這棟建築物拆除。有時靠人力、有時用重型機具。此外，搜救犬也一直投入行動。」
-
-消防單位指出，事發時樓內有16個人，大多數人目前仍下落不明。
-
-北萊茵西伐利亞邦首長亨德里克·伍斯特（Hendrik Wüst）指出，「尤其這發生在家人團聚的日子裡，特別令人心碎家庭住在那棟房子裡，很可能在昨晚(27日)睡夢中措手不及。」
-
-現場集結大約300名救援人員和心理輔導員，針對爆炸原因，北萊茵西伐利亞邦內政部長表示，初步看來爆炸似乎是從上方發生、而非下方，當地媒體則報導，這棟公寓沒有瓦斯管線，而是使用區域供暖系統，詳細爆炸的確切原因仍有待進一步調查。
-
-
----
-### 富士山沉寂300年 日本全天候監控防火山噴發
-
-*2026-12-28 21:11｜更新：2026-12-28 21:16｜游沛駿*
-
-看起來莊嚴平靜的富士山，其實是一座活火山，雖然上一次噴發是在300多年前，但當時有大量火山灰飄落到百公里外的東京，如果發生在現代，恐怕將引發更大的災害。因此，日本當局一直24小時在監控富士山的活動。
-
-踩在黑色的砂礫上，往上爬升。日本最知名的地標之一「富士山」，看似安靜優雅，其實是一座活火山，也不乏噴發的紀錄。
-
-富士山科學研究所研究員吉本充宏表示，「在1707年爆發時，造成東京累積了2公分，橫濱10公分的火山灰，就是這樣的噴發。」
-
-過去噴發時，火山灰就曾經覆蓋農地、汙染水源，造成糧食歉收。而富士山距離首都東京只有100公里，如果再次噴發，從民生到行政，恐怕都將受到重大衝擊。有專家警告，火山終究會再爆發，但何時發生難以預測。
-
-山梨縣居民說，「大家常說我們已經到了火山隨時會噴發的時候，所以我確實會思考這件事，這就是日常生活。」
-
-長期以來，日本政府使用相機、衛星與各種儀器，24小時監看火山活動。一旦噴發，官方就會立刻發布警報，通知附近民眾前往避難。
-
-氣象廳火山監測員大石雅之表示，「富士山常有火山地震，一個月幾次到十幾次，如果頻率明顯升高，或是震源變淺，我們就會認為火山可能準備噴發，要密切關注。」
-
-所幸從現行警報制度上路以來，富士山都維持在最低警戒等級，至今尚未出現噴發跡象。
-
-除此以外，日本政府也在今（2026）年通過了《副首都法》，讓東京發生災害時，政府可以暫時搬到其他城市辦公，目前已經有4個府道縣爭取。雖然大規模噴發的機率並不高，但對於日本人來說，不怕一萬、只怕萬一，做足準備，才是上上之策。
-
-
----
-### 美奧勒岡州小學槍擊案 重傷學生家屬向槍手母提告
-
-*2026-12-28 21:12｜更新：2026-12-28 21:15｜林意慈*
-
-在美國奧勒岡州，今（2026）年10月發生小學校園槍擊案，3名兒童和1位老師不幸身亡，而槍手的年齡只有16歲。而最近有一名重傷的7歲女童家長，向嫌犯母親提告，求償1億美元，折合新台幣33億，指控她明知兒子有情緒和行為問題，卻仍然買槍送給他當禮物，不能因為凶手已經死亡就卸責。
-
-鮮花、蠟燭、氣球，寄託著民眾的哀思，10月15日美國奧勒岡州班德市銀軌小學發生槍擊案，16歲槍手曾就讀這所小學，行兇後遭一名學生家長開槍擊斃，平靜的小城一夕之間陷入悲痛。
-
-學生祖母說：「班德市悲痛不已，這座小城居民感情緊密，大家都會互相照應，這實在讓人難以理解。」
-
-槍擊案中倖存的7歲女童葛蘭姆，頭部多處中彈，腦部嚴重受創，留下永久性傷害，目前已出院返家休養。家屬23日向法院提起民事訴訟，醫療及照護費用求償最高2000萬美元（約新台幣6.6億元）；至於女童身心承受的痛苦及生活品質受損，則求償最高8000萬美元（約新台幣26.4億元）。
-
-學生家長表示，「我在想，接下來該怎麼辦，在我們能力所及的範圍內，能做些什麼讓孩子更安全，我們能採取哪些措施改善設施、校舍、制度與科技，並持續努力打造安全的校園。」
-
-訴狀指控，槍手母親不但未依法妥善保管槍枝，還放任兒子接觸宣揚仇恨與暴力的網路團體，家屬律師將進一步調查社群平台及相關團體是否涉案，不排除追加被告。
-
-班德市居民說：「我們今早來這不是為了沉浸在悲傷中，而是希望用愛照亮這個地方，祈禱大家能擺脫恐懼。」
-
-從密西根州到喬治亞州，美國已有校園槍手的家長遭刑事定罪、判刑入獄，這回奧勒岡州女童家屬提出民事求償，要的不只是賠償，更希望藉由追究責任，避免其他家庭承受同樣的傷痛。
-
-
----
-### 日本各地迎2027年 趕製吉祥物祈好運
-
-*2026-12-28 21:13｜更新：2026-12-28 21:14｜林意慈*
-
-2027年進入倒數計時，各地忙著開運總動員，來看看大家如何準備迎接新年。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306273%2Fconversions%2FjuzHkuQV9wcZOEMnVcDpsiqpxzXQpylLOSMRqShw-cover_lg.webp&q=75"></div>
-
-除舊布新，先來一場「拍榻榻米交響樂」。日本長野善光寺動員約70名僧侶與工作人員展開歲末大掃除，先揮舞4公尺長的竹製工具清除高處灰塵，再拿起據說能驅邪的鹽膚木，排成一排猛拍榻榻米，把積塵連同壞運氣統統掃出門。
-
-善光寺常行院住持東條說：「誠摯期待大家明年再來參拜，也祝願大家有個美好的一年。」
-
-生肖交接，來個華麗變身：小馬一頭鑽進白色棉花雲，再探頭出來，竟化身圓滾滾的綿羊。日本鳥取縣岩美町的木雕師傅，忙著替羊年打造吉祥物，一隻隻小羊排排站，可愛破表。
-
-木雕師傅小椋表示，「希望大家明年都溫暖幸福，這是我製作時的心願。」
-
-吉祥物不只可愛，還能吃下肚，長野縣松本市的江戶老店，把各色糖團搓揉拉長，一刀刀切開，變出一張張表情各異的福助臉蛋。今（2026）年暖冬加上連日降雨，開工比往年晚了一週，店家正趕製約7000袋福糖，備戰明年1月的松本糖果市集。
-
-糖果店業者仙波說：「把糖果一顆顆排在盤子上，邊看邊說 ，這張臉好像很苦惱、這張好可愛，希望大家能這樣邊看邊享用。」
-
-日本送福糖，德國送小豬。北部城市呂貝克盛產杏仁糖，這些粉嫩嫩的小豬，有的頭上還頂著四葉幸運草，這可是跨年期間熱銷的開運伴手禮。
-
-杏仁糖業者施普萊特指出，「豬一直象徵好運與繁衍興旺，因為過去家裡如果有養豬，就代表有食物吃，也就象徵好運，所以人們才製作杏仁糖小豬當作幸運物。」
-
-機器一次就能壓出14隻小豬，員工還得親手替牠們修出笑容，再用巧克力點上雙眼。幸運小豬的笑容正式「營業」，要陪大家甜甜蜜蜜跨進2027年。
-
-
----
-### 美防長：出動F-35空襲古巴 摧毀4無人機武器倉庫
-
-*2026-12-28 19:57｜更新：2026-12-28 20:27｜翁如玫*
-
-耶誕節週末，美國才剛傳出在加勒比海周邊軍事集結，今（28）日下午，美國總統川普突然在真實社群上發文，宣布美軍南方司令部已針對古巴首都哈瓦那港，進行了「精準打擊」式的攻擊；美國防長赫格塞斯也證實，這次的任務是由美軍F-35戰鬥機執行，摧毀了4個水下及空中無人機的武器倉庫。
-
-美國總統川普28日在他的真實社群上發文，證實美軍南方司令部，已在台北時間下午3時左右，對古巴首都哈瓦那港的軍事設施與海軍造船廠，發動了「完全成功」的精準打擊，並摧毀為數甚多的武器。
-
-今（2026）年以來，川普一直指控這些設施，在建造、組裝並測試攻擊型無人機，對美國構成威脅。而這次的攻擊，是由川普在佛州海湖莊園下令的。
-
-美國官員隨後向《BBC》證實，有4個水下及空中無人機的武器倉庫遭美軍炸毀。防長赫格塞斯也兩度發文，表示這次行動是由美軍F-35戰鬥機執行，他並警告古巴任何的報復行動，都將遭到美軍壓倒性的武力回擊，隨後他PO出了多張儲藏室和無人機照片。
-
-雖然事後，國際媒體傳出了哈瓦那港冒煙的照片，但英國《衛報》駐哈瓦那的記者表示，美軍攻擊後，哈瓦那港附近卻相對平靜，沒有任何警報聲，他表示如果是精準打擊，那麼攻擊的精準程度相當高。不過，倒是附近有古巴遊民聽見爆炸聲響。
-
-古巴遊民桑切斯表示，「當時我們正在睡覺，我們就住在古巴街頭，你知道的，突然聽到第一聲爆炸，也就是第一枚炸彈的爆炸聲，所有睡在外面的人都被驚醒了。」
-
-這是今（2026）年以來，美國繼委內瑞拉、伊朗之後，第三度對外發動軍事行動。今年1月美軍逮捕了古巴最親密的盟友、委內瑞拉總統馬杜羅後，開始對距離佛州只有145公里遠的古巴政權，展開極限施壓，加劇了古巴的經濟困境。
-
-其實上週末的耶誕假期，大批的美國空軍加油機，就被發現陸續集結前往佛州的美軍基地；平安夜當天一艘荷蘭籍郵輪沃倫丹號，甚至目擊到美軍遠征海上基地艦威廉斯號，現蹤距離古巴只有12公里左右的海域，甲板上有多架直升機。川普上週也警告古巴哪怕是對美國很小的威脅，美國都無法接受。
-
-美國總統川普回應，「我們不希望他們擁有武器，也不希望他們擁有任何軍事力量，因為那可能對美國構成威脅，哪怕是很小的威脅。」
-
-古巴總統狄亞士卡奈先前就表示，他的國家不畏戰、會捍衛到底。而美國發動攻擊後，古巴副外長狄柯西歐強硬表態，他引用古巴革命的知名口號，在X上高喊「誓死衛國，我們必勝！」
-
-美國聯邦航空總署FAA稍早宣布，週一下午前禁止美國航空公司飛越古巴領空。而今年稍早曾訪問古巴的美國眾議員賈亞帕爾，已公開反對這場空襲，尤其川普政府並未經過國會授權發動軍事打擊，接下來勢必將成為國會爭論的焦點。
-
-
----
-### 美國宣布對古巴展開空襲 俄羅斯、伊朗聲明強烈譴責
-
-*2026-12-28 20:40｜更新：2026-12-28 20:47｜徐家仁*
-
-針對美國宣布對古巴展開空襲，長期支持古巴的俄羅斯，以及與俄方同一陣線的伊朗，先後發表聲明強烈譴責。
-
-俄羅斯總統外交顧問烏沙科夫表示，「我們強烈譴責這種毫無理由的侵略。我國政府各部門正釐清相關細節，再決定下一步的做法。」
-
-另外，伊朗則強調空襲行動再次證明，美國無視國際法的規範，也無視聯合國憲章。法國極左派的總統候選人梅蘭雄則是在社群發文，要求法國政府應該要透過聯合國途徑，來阻止美國的軍事行動。
-
-金融市場方面，台股期貨由紅翻黑，美股期貨則全面走跌，美國則因為資金流入債券市場避險，債券殖利率下降而美元升值；能源市場則是呈現小漲。而已經開盤的歐洲股市，則是呈現能源類股上揚，而科技類股下挫的狀況。
-
-
----
-### 新加坡起訴Megaspeed 黃樂證據不足未被起訴
-
-*2026-12-28 20:06｜更新：2026-12-28 20:26｜許家瑞*
-
-輝達晶片非法轉運案延燒，新加坡檢方今（28）日正式起訴雲端運算公司Megaspeed，全案共有7家公司及5人遭起訴，但備受關注的前任董事總經理黃樂，因證據不足未被起訴。檢方指控，Megaspeed涉嫌非法轉運戴爾及華碩生產、搭載輝達晶片的伺服器，但華碩截至截稿前尚未回應。
-
-帶著相關資料走出法院大樓，新加坡雲端運算公司Megaspeed委任的辯護律師斯里尼瓦桑，隨即被大批媒體簇擁，輝達晶片轉運案件延燒，新加坡檢方28日正式起訴Megaspeed，並提出2項刑事指控。
-
-資深律師斯里尼瓦桑·納拉亞南表示，「針對案件我不予置評，我只會告訴你我在法庭公開審理說了什麼。」
-
-Megaspeed涉嫌將576台搭載輝達H800晶片的伺服器，非法轉運給以中國上海為主要據點的科技業者Superphi，總價值約新台幣53.5億元，涉嫌違反新加坡反洗錢法規，全案共有5人及7家公司遭起訴。
-
-不過，備受關注的Megaspeed前任董事總經理黃樂，因證據不足，這次並未被起訴。新加坡檢方提出的2項指控，除了涉及價值1.43億美元的戴爾伺服器，也點名台灣品牌華碩，有64台搭載輝達H800晶片的伺服器遭非法轉運。
-
-資深產業顧問林修民指出，「如果沒有辦法做好就是說，真正的知道你的所謂的KYC，就是說認識你的客戶，最後使用的人是誰，這個會害到我們自己的廠商，那另外來講的話，台灣自己的修法的話，其實也對我們的廠商是會有幫助的，因為這等於是說，我們政府在替我們廠商再多加一道鎖。」
-
-台廠伺服器再度捲入轉運風波，專家呼籲修正《貿易法》，加強出口管制、加重罰則，維護國際貿易信任。華碩截至截稿前尚未回應，經濟部貿易署則表示，正研議擴大高階晶片等高科技產品的出口管制。
-
-
----
-### 國會辦公室、服務處遭搜索 鄭正鈐：不了解狀況
-
-*2026-12-28 20:42｜更新：2026-12-28 20:47｜張君豪*
-
-國民黨立委鄭正鈐的國會辦公室、地方服務處，今（28）日上午遭到檢調搜索，對此，立法院則表示，此案是由檢方通知院方後，派員陪同配合，而鄭正鈐下午現身立院經濟委員會質詢，面對媒體追問涉案情節，不做證實，只表示會後會到調查站報到，接受偵訊。
-
-28日一早，國民黨立委鄭正鈐的國會辦公室就有檢調人員不斷進出搜索，卻未見他的身影。同時間，新竹服務處檢調也進行搜索，查閱相關文件。直到下午，立院經委會質詢公平會，鄭正鈐突然現身委員會，面對媒體追問，他強調不了解檢調的偵辦案由為何。
-
-國民黨立委鄭正鈐表示，「說實話，我現在也還不曉得狀況，新竹服務處也不了解，因為我今天在台北，擔心肯定是會有，不過現在還不曉得，具體的狀態是怎麼樣子。」
-
-鄭正鈐在完成質詢後，委員會結束，媒體再次追問，是否因為被檢舉收受國防廠商200萬元的案子？或是因為先前傳出的土地交易糾紛，衍生出疑似涉及洗錢的案子，遭到約談？他只表示，會到調查站報到說明。
-
-記者詢問，「委員您等一下會去報到，是不是？」；鄭正鈐則回應，「會呀，我們就是該去的我們都去，就是去面對該面對的事情。」
-
-由於此案由新北地檢署，指揮調查局偵辦，大動作的搜索，引發朝野關注，藍營質疑司法辦藍不辦綠，一個光速、另一個龜速。
-
-國民黨立院黨團書記長許宇甄指出，「在野黨的這些候選人的辦理，就用光速的速度，而針對執政黨的這個候選人，這個司法的辦理就用龜速的方式，事實上這是大部分的民眾，都沒有辦法認同。」
-
-民進黨立院黨團幹事長莊瑞雄表示，「對於任何的司法的一個案件，民進黨的立法院黨團的標準非常一致呀，不用區分政黨，尊重司法單位的一個辦案的一個空間。」
-
-對此綠營強調，黨團標準非常一致，就是不分政黨，尊重司法，依證據及法律進行。至於搜索的案由，立法院表示，基於偵查不公開，對於詳細案情，並無所悉。
-
-
----
-### 高院今傳訊柯文哲 審酌是否將延長監控
-
-*2026-12-28 20:18｜更新：2026-12-28 20:26｜陳泓屹*
-
-民眾黨創黨主席柯文哲涉入京華城等案，一審判刑17年，全案上訴二審後，今（28）日被傳喚到庭，主要是要處理他的強制處分，將對是否變更交保、取消或延長科技監控等來做訊問。另外，前台北市議員應曉薇今日也有出庭，她的委任律師主張應曉薇僅是做選民服務，沒有犯罪故意、沒有違背職務，更沒有收賄施壓。
-
-民眾黨創黨主席柯文哲現身台灣高等法院，涉入京華城等案的他，一審被判刑17年，全案上訴二審審理後，28日被傳喚出庭。
-
-此次的開庭重點，處理柯文哲的強制處分，因為期限將屆，將對是否變更交保、科技監控等來做訊問。只是，柯文哲聲請法庭即時公開播送部分，日前已被高院以無從妥善處理隱私、個資等理由，裁定駁回。
-
-在女兒陪同下，早一步到庭的前台北市議員應曉薇，同樣涉及京華城案，一審判處15年6月。
-
-二審的準備庭上，確認全部證據清單，即便她的委任律師不爭執應曉薇有受理陳情、聯繫、開協調會、關心進度等等客觀事實，但主張應曉薇僅是做選民服務，沒有犯罪故意、沒有違背職務，不能跟收賄施壓、指示公務員違法行政畫上等號。
-
-這起京華城案，因為容積率疑慮，燒出司法官司，法院預計明（2027）年1月4日，將傳喚威京集團主席沈慶京；柯文哲也將在1月11日再次出庭。
-
-
----
-### 日本多地降大雪 新千歲機場百餘航班取消
-
-*2026-12-28 20:44｜更新：2026-12-28 20:45｜沈祿珮*
-
-日本週末從北海道、東北到北陸地區普降大雪，北海道新千歲機場超過160架次航班取消，近4000名旅客被迫滯留機場過夜，北海道陸別町氣溫甚至驟降至攝氏零下32.1℃，創下當地12月最低紀錄。氣象廳預警，元旦起又有強烈冷空氣南下，日本海沿岸恐再迎大雪，衝擊新年假期交通。南韓同樣嚴寒，首爾部分地區積雪接近6公分，全羅北道更高達46.8公分，道路受阻、車輛受困，嚴重影響交通。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306255%2Fconversions%2FImgjaYDbgCSFRBInmS3oxaYEmRw7sCRiKbkyruUm-cover_lg.webp&q=75"></div>
-
-清晨4時半，日本東北地區的秋田機場一片雪白，工作人員忙著清除跑道上的積雪。受到入冬以來最強寒流影響，秋田市積雪深度超過往年同期的2倍，其中大正寺地區積雪達33公分，秋田機場28日部分航班延誤，另有6架次取消。
-
-大雪也打亂年末返鄉交通，北海道新千歲機場26日有162架次航班取消，約3900名旅客被迫在航廈過夜。到了隔天上午，辦理改搭班機的櫃檯前，依舊大排長龍。
-
-有日本最冷小鎮之稱的北海道陸別町，27日清晨氣溫驟降至攝氏零下32.1℃，創下當地有紀錄以來12月最低溫。嚴寒也造就特殊的自然奇景，空氣中的水蒸氣遇冷形成冰晶，閃閃發亮宛如鑽石，因此被稱為鑽石塵。
-
-從東北到北陸地區，日本海沿岸多地降下大雪。位於內陸的岐阜縣白川村，27日傍晚積雪也達44公分；在新潟縣魚沼市，民眾忙著鏟雪，當地社區志工也走訪高齡家庭，了解是否需要協助除雪。
-
-不過，這場大雪也解了部分滑雪場的燃眉之急。原本因為積雪不足、遲遲無法開張的這座滑雪場，終於在27日迎來滑雪客。
-
-日本小朋友說道，「我有打雪仗，還想要滑雪。」
-
-南韓首都首爾27日大雪紛飛，街頭一片銀白，從路旁的樹梢到商店門口的耶誕裝飾，都覆上一層白雪。小朋友開心玩雪，來自香港的遊客也和家人在雪中拍照留念。
-
-香港遊客龐女士提及，「因為香港是不會下雪的，第一次在首爾感受到，一開始看到消息說要下大雪，我馬上就帶孩子衝來這裡，感受一下剛才的大雪。」
-
-這波入冬以來最強的寒流，首爾26日上午氣溫降至零下12.9℃，體感溫度更一度降到零下20.8℃。根據韓國最新消息，27至28日，首爾及中西部部分地區積雪接近6公分；全羅北道部分地區積雪更達46.8公分，造成道路受阻及車輛受困。
-
-
----
-### 一週5科技廠發生資安事件 數發部：各事件是否相關待調查
-
-*2026-12-28 20:45｜更新：2026-12-28 20:56｜郭俊麟*
-
-繼國巨等科技廠公告資安事件後，記憶體大廠華邦電，今（28）日凌晨也發布重訊，證實部分資訊系統遭不明人士存取，是否涉及資料外洩，仍在調查。短短7天內，已有5家上市櫃科技廠公告資安事件。數發部資安署表示，台灣科技產業在全球供應鏈占有關鍵地位，成為駭客鎖定的目標，目前已掌握相關情形，並持續與業者保持聯繫。
-
-國內記憶體大廠華邦電，28日驚傳資安事件，華邦電發布重訊證實，部分資訊系統遭不明人士未經授權存取，發現異常後立即啟動資安事件應變程序，截至目前對公司營運和財務沒重大影響，但是否涉及資料外洩和相關資料內容，以及實際影響程度，還要進一步調查評估。
-
-數發部資安署通報應變組黃卓倫組長表示，「已經透過台灣電腦網路危機處理暨協調中心（TWCERT/CC）及公開資訊掌握相關情形，並與業者保持聯繫，依各業者公開揭露之資訊，目前均已啟動應變並持續調查。」
-
-22日國巨公告雲端資料庫疑似遭非法入侵，隔日研華、宜鼎也傳出資安事件，接著晶豪科更傳出部分資料外洩。加上華邦電，短短7天內，國內就有5家上市櫃科技廠發生資安事件。
-
-數發部資安署表示，各事件是否有關聯仍待調查。台灣科技產業位居全球供應鏈關鍵地位，本來就是駭客鎖定的目標，加上今（2026）年7月以來，駭客利用AI工具掃描漏洞，攻擊速度和規模都有提升。
-
-資安業者統計，今（2026）年11月台灣遭受3859次網攻，以硬體與半導體、製造、金融、政府機構及消費服務業最多，均高於全球平均。
-
-台灣數位安全發展協會理事長劉彥伯指出，「機敏資料部分取得比較困難，所以主要針對人才的部分資料的取得，其實這也反映到AI的這種所謂攻擊行為，他們有時候針對於一些，可能需要更長時間的這種潛伏的，這樣的一個攻擊比較沒有那麼擅長。」
-
-雲報政經產業研究院副社長柴煥欣表示，「最直接的影響恐怕就是說，未來在人工智慧、資安、MIS這些部門的成本，勢必也將會大幅度的提高，才能夠因應未來的一個資安的攻擊。」
-
-依照證交所規定，上市公司發生資安事件，若影響營運、有資料外洩疑慮，或可能影響投資人決策，就須發布重訊。專家也提醒，企業除了即時應變，更應培養資安人才，強化防禦能力。
-
-
----
-### 指全民對死刑爭議憤怒 盧秀燕：2028擬再提反廢死公投
-
-*2026-12-28 21:03｜更新：2026-12-28 21:10｜徐靖壹*
-
-前台中市長盧秀燕卸任後，展開聽台灣之旅，今（28）日到台南跟國民黨市議員交流意見，直接拋出2028年將重提反廢死公投，及藍白聯合執政兩議題，對此同黨立委及地方黨部呼籲，應盡快協商並及早準備。但隨著正副議長選舉藍白合紛紛破局，也讓民眾黨質疑藍營整合決心，表示將按自己步調往前走。
-
-跟黨內同志交流意見，前台中市長盧秀燕卸任後展開聽台灣之旅，28日來到第三站台南拜會國民黨議會黨團時，針對殺警案引發死刑存廢討論，盧秀燕表示死刑定讞卻不執行，將打擊司法威信。
-
-前台中市長盧秀燕表示，「看到全民這麼憤怒，也因此說不定在2028年，我們要再推出廢死公投。」
-
-國民黨過去曾兩度提出反廢死公投，去（2025）年遭中選會以不符合公投法規定駁回，今（2026）年則因朝野協商沒共識未排進議程。不只重提反廢死公投，盧秀燕做為藍營2028年總統大選熱門人選，雖尚未表態，卻也先拋出藍白聯合執政構想。對此，同黨立委許宇甄呼籲，應盡快與民眾黨協商。
-
-國民黨立委許宇甄指出，「在立院合作的非常好，也都建立了高度的一個信任關係，立委補選還有我們2028的立委選舉，跟2028的正副總統候選人，其實都需要靠兩黨的合作。」
-
-國民黨苗栗縣黨部主委李文斌表示，「盡早敲定2028總統大選的總統候選人，讓我們的總統候選人及早出來及早布局。」
-
-2028總統大選怎麼布局，立委及地方黨部同樣著急。但隨著雙北、新竹市等地的副議長藍白合紛紛破局，也為後續立委補選及2028年大選的整合投下變數。
-
-民眾黨主席黃國昌指出，「講那個都太快、太抽象了啦，我們要找個時間，要比較深入的談。」
-
-黃國昌語帶保留，這兩天更幾度質疑國民黨說要藍白合，正副議長卻出現藍綠合，砲轟國民黨把利益和位子擺在最前面，讓民眾黨真心換絕情。民眾黨上午也公布台中及彰化立委補選徵召名單，表示國民黨目前明顯沒有要溝通協調，將按自己的步調持續前進。
-
-
----
-### 日本照護機構19死殺人案 被告植松聖今伏法
-
-*2026-12-28 20:50｜更新：2026-12-28 20:51｜徐家仁*
-
-2016年7月發生在日本神奈川縣相模原的照護機構大規模殺人事件，造成19名心智障礙者身亡，以及26人重傷，被告植松聖在多次上訴都被駁回，今（28）日和另一名不同殺人案的死刑犯西山省三，由法務省下令執行死刑完畢。這是2026年8月以來，高市早苗內閣第二度下令執行死刑。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306259%2Fconversions%2Fft2V9tZsIUnlO4F8GSdqmUeMJsRo7RsKJErkVlDK-cover_lg.webp&q=75"></div>
-
-日本法務大臣山下貴司說明，「今天，死刑犯西山省三與植松聖，已被執行死刑完畢。他們犯下惡性重大、震撼社會的重大案件。凶嫌無視於受害者突然被奪去生命，所感受到的無法估量的痛苦與恐懼，也無視於家屬對照護設施的重託，那種心中深切的悲傷。」
-
-這起發生在2016年7月的大規模殺人案，地點在神奈川縣相模原市的心智障礙者照護機構津久井山百合園，犯案當時26歲的凶嫌植松聖，是這所照護機構的離職員工。他潛入百合園之後，陸續殺害19名長期居住在園內的心智障礙者，並造成包含3名員工在內的26人重傷。
-
-本案一審由橫濱地方法院做出死刑判決，凶嫌一開始要撤回上訴後來又反悔。但全都遭到上級法院駁回，並在28日早上由法務省下令執行死刑完畢。《NHK》電視台引述受害者家屬的話說，即使凶嫌死了也喚不回親人，無論如何絕不原諒。
-
-當年案發後的百合園，由管理單位神奈川共同會將倖存的居住者轉移到其他所屬的照護機構，並在2017年拆除重建，2021年重新展開營運。
-
-新津久井山百合園園長永井清光表示，「我們要時時記住家屬的心情，不讓這個事件隨時間被淡忘，一起邁向共生社會的目標。這是本園想對社會大眾說的。」
-
-至於另一名也在28日被執行死刑的，是現年73歲的西山省三，則是在更早之前因為強盜殺人案被判無期徒刑，卻於1992年假釋期間，在廣島縣殺害87歲女性並搶走銀行存摺，後來在2007年被判死確定。
-
-
----
-### 陳凱凌涉光電弊案判5年10月 力暘總裁古盛煇4年6月
-
-*2026-12-28 21:00｜更新：2026-12-28 21:24｜蔡明孝*
-
-政府為了防堵農地破碎與炒作，2020年8月1日起，禁止2公頃以下的農地變更做光電，禁令被稱為「小二甲禁令」。前台南市經發局長陳凱凌、前經濟部能源署組長林文信卻涉嫌放水，讓力暘集團旗下公司74處位於台南區七股區的光電案場違法通過，遭檢方偵查起訴，今（28）日台南地院一審宣判，力暘集團總裁、行政院前顧問古盛煇4年半有期徒刑，陳凱凌5年10個月，林文信無罪，全案還可上訴。
-
-2022年12月，檢調搜索台南市政府，將前經發局長陳凱凌帶回訊問。
-
-陳凱凌因另一索賄案定讞，入獄服刑，28日上午又因光電弊案被判刑。檢調發現2022年間，力暘集團旗下公司在七股區的光電案場土地整合有問題，查出集團總裁、行政院前顧問古盛煇為了規避同年8月後，未達2公頃農地不得作光電案場的禁令，找上陳凱凌及前經濟部能源署組長林文信關說，讓74處案場通過審核，一審重判古盛煇4年半，陳凱凌5年10個月、褫奪公權3年。
-
-台南地院行政庭長楊書琴表示，「109年8月1日後始取得地主同意，提供做為太陽光電設施使用，依法已經不得個別申請，涉案集團成員共同在相關文書上，填載109年7月31日前的不實日期，市府技士向其報告力暘集團的土地同意書有前後版本日期不一的情況，陳姓被告仍然指示無須審查檢附土地使用同意書的實質真實性。」
-
-這起弊案，前經濟部能源署組長林文信因證據不足獲判無罪，市府則有數名公務員遭判刑。
-
-台南市長陳亭妃指出，「不論是最有利標或是價格標，我們全部都要求，要進入我們廉政法務部的機關廉政平台，這樣子的話，讓我們這個法務部直接來監督，直接來控管。」
-
-市府回應尊重司法判決，後續將依公務人員考績法等相關規定究責，力暘公司相關申請案件，已函請法院提供資料，依判決書所載內容逐案清查，並同步與中央研議後續行政處置。
