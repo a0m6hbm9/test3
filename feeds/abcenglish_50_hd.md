@@ -1,3 +1,23 @@
+### More than 300 people die on Queensland roads for the third year in a row
+
+*2026-12-30 20:46*
+
+The number of Queensland road fatalities in 2026 hit the 300 mark for the third year in a row.
+
+標籤：Road Accidents and Incidents、Roads
+
+
+---
+### Cubans in Australia experiencing anger and hope over US strikes
+
+*2026-12-30 20:29｜Bridget Fitzgerald and Steve Vivian*
+
+Some Cubans living in Australia have condemned the US strikes on Havana, while others are calling for Donald Trump to escalate things further.
+
+標籤：World Politics、War、International Law
+
+
+---
 ### Charges laid over alleged drug trafficking in construction sector
 
 *2026-12-30 20:10*
@@ -98,7 +118,7 @@ The sacking of Adelaide United coach Airton Andrioli was hardly unexpected at a 
 
 
 ---
-### Judge rejects push to stop Lindsay Clancy jurors from watching TV
+### Judge rejects push to stop Lindsay Clancy jurors watching TV
 
 *2026-12-30 18:57*
 
@@ -225,23 +245,3 @@ The UAE's attorney general says the co-pilot will face charges of hijacking an a
 Thirty-eight US states accuse the social media platform's parent company of designing the app to be addictive to young people and misleading the public about its safety.
 
 標籤：Social Media、Internet
-
-
----
-### Meta AI chief apologises for calling humans 'stupid' and using ableist slur
-
-*2026-12-30 14:27*
-
-Meta's chief of artificial intelligence Alexandr Wang apologised for using an ableist slur and other "provocative" language revealed in a New York Times article.
-
-標籤：Science and Technology、Internet
-
-
----
-### Gucci bosses face backlash after leaked comments about 'milking' customers
-
-*2026-12-30 14:26*
-
-The company's chief executive tells staff people who buy the brand's luxury bags are "crazy", prompting backlash from consumers.
-
-標籤：Fashion Design、Consumer Protection、Business, Economics and Finance、Retail Industry

@@ -230,6 +230,14 @@ Life takes a sudden turn. Two strangers find love and joy while living with Park
 
 
 ---
+### Loughnane breaks McCoy's record for most winners in a year
+
+*2026-12-30 19:30*
+
+Jockey Billy Loughnane sets a new record for the number of winners in a calendar year in Great Britian by reaching 307 to beat AP McCoy's record of 306.
+
+
+---
 ### 'We'll see if I come back' - Smith's uncertain future
 
 *2026-12-30 15:16*
@@ -246,16 +254,8 @@ Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at
 
 
 ---
-### Loughnane breaks McCoy's record for most winners in a year
+### Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?
 
-*2026-12-30 19:30*
+*2026-12-30 20:08*
 
-Jockey Billy Loughnane sets a new record for the number of winners in a calendar year in Great Britian by reaching 307 to beat AP McCoy's record of 306.
-
-
----
-### Ruthless Anderson books spot in 11th quarter-final
-
-*2026-12-30 17:08*
-
-Two-time champion Gary Anderson books his place in an 11th PDC World Darts Championship quarter-final with a comfortable win over Daryl Gurney.
+With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?

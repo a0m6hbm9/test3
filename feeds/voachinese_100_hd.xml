@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.voachinese.com/</id>
   <title>美國之音中文網 VOA Chinese</title>
-  <updated>2026-12-30T19:43:40+00:00</updated>
+  <updated>2026-12-30T20:46:30+00:00</updated>
   <author>
     <name>美國之音中文網 VOA Chinese</name>
   </author>
@@ -10,6 +10,27 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.voachinese.com.ico</icon>
   <subtitle>美國之音中文網 VOA Chinese 自動轉載 ─ 授權：Public domain（僅限 VOA 原創內容）及公眾</subtitle>
+  <entry>
+    <id>https://www.voachinese.com/a/miles-yu-told-voa-trump-s-precision-strike-on-cuba-is-a-very-important-move-on-us-china-strategic-chessboard-20261230/8241959.html</id>
+    <title>余茂春：特朗普打击古巴是美中博弈非常重要的一步棋</title>
+    <updated>2026-12-30T20:46:30+00:00</updated>
+    <author>
+      <name>樊冬宁</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2cddaad9-8e8a-4625-8666-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"/>
+</p>
+<p align="center"><em>余茂春：特朗普打击古巴是美中博弈非常重要的一步棋</em>
+</p>
+<p>从掌控巴拿马运河、抓捕委内瑞拉独裁者马杜罗，到对古巴实施精准打击，特朗普2.0正逐步铲除中共在美国后院的战略影响力，重塑西半球安全秩序。这一系列行动的背后是否剑指中共？哈德逊研究所中国中心主任余茂春教授接受美国之音专访时指出，必须从美中大国战略博弈的高度来看待这一系列行动，而美国对古巴的精准打击，正是这盘全球战略棋局中的一次关键落子。
+</p>
+<p>哈德逊研究所中国中心主任余茂春：川普总统2.0他有几个重要的政策的优先考量，其中一个非常重要的就是他要加强西半球的安全Hemispheric Security这个其中一个很重要的问题，就是把中共的势力从这个地方给驱逐出去，因为对中共长期以来，对美国在拉丁美洲后院长期的忽视，他抓住这个机会，向很多的国家，像以前的秘鲁、阿根廷、巴西，他是非常的渗透得很厉害的，像是这个巴西，他是金砖国家的成员之一，中共对巴西他是不择手段的进行渗透和拉拢，那么特朗普2.0就是要重视这一点，所以你看，他不仅仅是对这些中共的直接的喽啰有这个毁灭性的打击，像是委内瑞拉像是古巴，而且对拉丁美洲的这个民主的制度，他起到了很重要的保护作用，所以你看这个在选举过程中间，现在基本上选举出来的都是，都不是亲共的政府，都是搞市场经济、这个维护正义，然后这些比较中间的这些力量，当然很多大家觉得是很右派的，实际上很多人就是这个，对于左派的这些亲共势力，他有毁灭性的打击，这个在拉丁美洲是很得人心的，所以我在讲，古巴只不过是这个棋盘、大棋盘中，中美对弈的棋盘中间的一个非常小的一个动作，这一点我觉得，要从这个美国对中国的全球战略上来看的话，我觉得对古巴的精准打击是一个非常重要的步骤。
+</p>]]></content>
+    <link href="https://www.voachinese.com/a/miles-yu-told-voa-trump-s-precision-strike-on-cuba-is-a-very-important-move-on-us-china-strategic-chessboard-20261230/8241959.html"/>
+    <summary>从掌控巴拿马运河、抓捕委内瑞拉独裁者马杜罗，到对古巴实施精准打击，特朗普2.0正逐步铲除中共在美国后院的战略影响力，重塑西半球安全秩序。这一系列行动的背后是否剑指中共？哈德逊研究所中国中心主任余茂春教授接受美国之音专访时指出，必须从美中大国战略博弈的高度来看待这一系列行动，而美国对古巴的精准打击，正是这盘全球战略棋局中的一次关键落子。</summary>
+    <category term="每日视频新闻"/>
+    <category term="2026 Cuba US Strike"/>
+    <published>2026-12-30T20:46:30+00:00</published>
+  </entry>
   <entry>
     <id>https://www.voachinese.com/a/fidel-castro-s-daughter-on-the-situation-in-cuba-20261230/8241928.html</id>
     <title>卡斯特罗之女敦促古巴政权接受失败并展开谈判</title>
@@ -1126,30 +1147,6 @@
     <published>2026-12-29T15:13:23+00:00</published>
   </entry>
   <entry>
-    <id>https://www.voachinese.com/a/trump-cuba-20261228/8241268.html</id>
-    <title>特朗普总统：对古巴打击行动“全面成功”</title>
-    <updated>2026-12-29T07:00:00+00:00</updated>
-    <author>
-      <name>美国之音</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F3af5bcb3-95fe-44c0-d3b8-08df5c41a0c8_tv_b1_w250_r1.jpg&q=75"/>
-</p>
-<p align="center"><em>特朗普总统：对古巴打击行动“全面成功”</em>
-</p>
-<p>美国总统唐纳德·特朗普表示，星期一凌晨对古巴发动的军事打击取得了“全面成功”。特朗普总统对记者说，美军摧毁了包括无人机和鱼雷在内的先进武器系统。
-</p>
-<p>星期一凌晨，美国军机轰炸了哈瓦那的军事设施，使特朗普政府对古巴施加的压力急剧升级。特朗普总统告诉记者，此次打击针对并“摧毁”了古巴的无人机和导弹项目，这些项目对美国构成威胁。
-</p>
-<p>美国总统唐纳德·特朗普说，“这并不是什么发生在数千英里之外的遥远或者是理论上的危险。这是对我们国土的直接威胁。根据我们重新确立并强化的门罗主义原则，美国将确保在自己的半球永远不会受到威胁，确保我们永远不会受到威胁，甚至不会接近受到威胁。这不仅涉及古巴，也涉及其他地方。但多年来，整整70多年，古巴一直是最严重的一个。那里一直是一个非常暴力的地方，充斥着杀戮、谋杀和酷刑。”
-</p>
-<p>美国空袭导致哈瓦那一处古巴军事设施内的一栋建筑坍塌，现场散落着大量瓦砾。
-</p>]]></content>
-    <link href="https://www.voachinese.com/a/trump-cuba-20261228/8241268.html"/>
-    <summary>美国总统唐纳德·特朗普表示，星期一凌晨对古巴发动的军事打击取得了“全面成功”。特朗普总统对记者说，美军摧毁了包括无人机和鱼雷在内的先进武器系统。</summary>
-    <category term="每日视频新闻"/>
-    <published>2026-12-29T07:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.voachinese.com/a/china-holds-naval-air-patrols-around-disputed-scarborough-shoal-20261230/8241905.html</id>
     <title>搅动南中国海局势，中国解放军南部战区在斯卡伯勒浅滩附近海空域再次开展战备警巡</title>
     <updated>2026-12-30T19:25:01+00:00</updated>
@@ -1336,24 +1333,6 @@
     <summary>台湾的中华统一促进党27日高调举办活动，纪念“第十一届三中全会48周年”，这场会议最有名的就是，确立邓小平的改革开放路线，邓小平也提到“中华民国的名称要取消，它可以成为一个地方政府”；统促党高调举办庆祝消灭中华民国的活动，对于台湾来说是一种国安的危险。</summary>
     <category term="矢板明夫印太时事三分钟"/>
     <published>2026-12-30T11:47:21+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.voachinese.com/a/eagle-and-shield-20261229/8241732.html</id>
-    <title>【鹰与盾】援助导弹不够用 乌克兰联手欧洲自己造导弹 弹道导弹FP-7首次有效打击</title>
-    <updated>2026-12-30T11:00:00+00:00</updated>
-    <author>
-      <name>美国之音</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe306eac3-7d28-4199-ebc9-08df5c48ddaa_tv_b1_w250_r1.jpg&q=75"/>
-</p>
-<p align="center"><em>【鹰与盾】援助导弹不够用 乌克兰联手欧洲自己造导弹 弹道导弹FP-7首次有效打击</em>
-</p>
-<p>从12月22日，乌克兰总统泽连斯基刚刚公开声明，乌军使用国产FP-7近程弹道导弹成功打击一处俄罗斯军事目标，并称这是FP-7导弹首次实现100%有效打击。自从2022年2月俄罗斯全面入侵乌克兰以来，在国际援助不足的压力下，乌克兰一直努力推进武器国产化，在火炮方面已经有长足进步，但在自制导弹方面因为技术门槛高，供应链复杂，进展相对慢一些。今天，我想聊聊乌克兰正在推进的三个弹道导弹和一个防空导弹项目。
-</p>]]></content>
-    <link href="https://www.voachinese.com/a/eagle-and-shield-20261229/8241732.html"/>
-    <summary>从12月22日，乌克兰总统泽连斯基刚刚公开声明，乌军使用国产FP-7近程弹道导弹成功打击一处俄罗斯军事目标，并称这是FP-7导弹首次实现100%有效打击。自从2022年2月俄罗斯全面入侵乌克兰以来，在国际援助不足的压力下，乌克兰一直努力推进武器国产化，在火炮方面已经有长足进步，但在自制导弹方面因为技术门槛高，供应链复杂，进展相对慢一些。今天，我想聊聊乌克兰正在推进的三个弹道导弹和一个防空导弹项目。</summary>
-    <category term="鹰与盾"/>
-    <published>2026-12-30T11:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.voachinese.com/a/8241533.html</id>
@@ -4832,5 +4811,57 @@
     <category term="每日要闻"/>
     <category term="2026 G20 Miami Summit"/>
     <published>2026-12-11T19:28:44+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.voachinese.com/a/singapore-charges-former-nvidia-customer-megaspeed-over-162-million-in-alleged-criminal-proceeds-20261228/8241069.html</id>
+    <title>新加坡指控英伟达前客户超速国际涉嫌非法获利，金额超1.62亿美元</title>
+    <updated>2026-12-28T22:18:01+00:00</updated>
+    <author>
+      <name>美国之音</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa53aec04-21e7-4a56-80b8-29491d165eb3_cx0_cy8_cw0_w250_r1_s.jpg&q=75"/>
+</p>
+<p align="center"><em>审理超速国际(Megaspeed International)一案的新加坡国家法院外观全景。(2026年12月28日)</em>
+</p>
+<p>新加坡检方星期一(12月28日)正式对卷入美国芯片巨头英伟达(Nvidia)及其首席执行官黄仁勋(Jensen Huang)风波的云计算公司超速国际(Megaspeed International)提起两项刑事指控，称其与其他相关公司合谋转移了576台服务器，涉案总价值高达1.6184亿美元。
+</p>
+<p>两项指控的法律依据分别是新加坡《1992年贪污、贩毒和其他严重罪行(没收利益)法》和《1871年刑法典》的相关规定。当局称，转移服务器获利属于欺诈所得。
+</p>
+<p>检方的指控称，超速国际2024年与Aperia International公司合谋转移了这些服务器，并且Aperia International随后又将这些服务器出售给了Superphi公司。
+</p>
+<p>检方第一项指控涉及512台戴尔(Dell)H800服务器，价值1.428亿美元，当局称，这些服务器是Aperia International公司犯罪活动的所得。
+</p>
+<p>第二项指控涉及64台华硕(Asus)H800服务器，价值1904万美元。检察官指称，有合理理由相信这些服务器属于Aperia Cloud Services公司犯罪活动的所得。
+</p>
+<p>据新加坡亚洲新闻台(CAN)报道，上述两项指控常见于洗钱案件中。若罪名成立，超速国际公司面临的最高刑罚为：每项指控处以100万新元罚款，或涉案犯罪所得价值的两倍--以金额较高者为准。
+</p>
+<p>美国消费者新闻与商业频道(CNBC)报道说，新加坡当局自2025年2月起，便开始对超速国际展开调查，当时该公司涉嫌在采购服务器过程中存在虚假申报情况。
+</p>
+<p>新加坡国务资政兼国家安全统筹部长及内政部长尚穆根(K. Shanmugam)上周向亚洲新闻台表示，当局已在核查超速国际是否与那些已被起诉的其他公司所作的虚假申报存在关联。
+</p>
+<p>新加坡财政部12月21日宣布，财政部第二部长英兰妮(Indranee Thurai Rajah)已任命了一名监察员，对涉及超速国际及另外三家公司的事件进行调查。
+</p>
+<p>财政部说，自2025年2月起，新加坡警方和关税局一直在对超速国际及其他几家公司展开调查。重点在于这些公司在采购服务器的过程中，是否存在涉及虚假申报的违法行为，以及是否触犯了其他法律。
+</p>
+<p>新加坡财政部提到了最近的媒体报道以及美国国会听证会披露的更多指控，包括超速国际等公司卷入非法转运先进半导体。
+</p>
+<p>英伟达首席执行官黄仁勋被曝光与曾任超速国际高管的中国公民黄乐(Alice Huang)发生婚外情，而黄乐据称有可能是中国政府的情报资产。同时有报道称，美国虽有出口限制措施，但英伟达先进芯片通过超速国际这样的公司仍然流入了中国。
+</p>
+<p>本月早些时候，联邦检察官解封了一份取代前项起诉书的最新起诉书，指称三名男子串谋将装有英伟达高端芯片的服务器运往中国。
+</p>
+<p>其中一名被告--中国公民邵树伟(音译，Shuwei“Sam”Shao)被控曾代表超速国际及其中国客户采购包含英伟达芯片的服务器，其中一些客户甚至与中国军方有关联。
+</p>
+<p>不过超速国际否认有关转移芯片的指控，并表示从未授权邵书伟代表公司行事。
+</p>
+<p>美国国会就黄仁勋及英伟达芯片转运风波举行了一系列备受全美瞩目的听证会，两党议员加强限制向中国出口先进芯片的势头迅猛增加，并促使参众两院先后无异议通过史上最严厉的《出口管制现代化法案》。
+</p>
+<p>特朗普总统对这项法案有一些保留和不满，担心其冲击美中关系，让中国大规模购买美国农产品的承诺泡汤，但是他仍表示不会否决这一法案，会让其自然生效成为法律。
+</p>]]></content>
+    <link href="https://www.voachinese.com/a/singapore-charges-former-nvidia-customer-megaspeed-over-162-million-in-alleged-criminal-proceeds-20261228/8241069.html"/>
+    <summary>新加坡检方星期一(12月28日)正式对卷入美国芯片巨头英伟达(Nvidia)及其首席执行官黄仁勋(Jensen Huang)风波的云计算公司超速国际(Megaspeed International)提起两项刑事指控，称其与其他相关公司合谋转移了576台服务器，涉案总价值高达1.6184亿美元。</summary>
+    <category term="法律"/>
+    <category term="美中经贸"/>
+    <category term="每日要闻"/>
+    <published>2026-12-28T22:18:01+00:00</published>
   </entry>
 </feed>
