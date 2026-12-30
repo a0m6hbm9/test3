@@ -160,28 +160,6 @@ Jumlah kerugian dan punca kejadian masih dalam siasatan.-TVS
 
 
 ---
-### 43支球队同场竞技 赖文麒盼壮大赛事
-
-*2026-12-30 04:00｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.44.16-AM.jpeg&q=75"></div>
-
-（古晋30日讯）七哩篮球俱乐部主席本固鲁赖文麒指出，本届赛事共有43支球队报名参赛，历时约一个半月，吸引诗巫及其他地区球队远道而来，展现本地篮球运动的热度。
-
-“看到众多球队踊跃参赛，球员全力以赴，以及球迷热情支持，是我们持续推动赛事的最大鼓励，也反映这项赛事逐渐获得篮球界认同。”
-
-他说，赛事能连续举办五届，有赖哥打圣淘沙区议员叶耀星一直以来对七哩篮球俱乐部及本地体育发展的支持，尤其在推动赛事、提升体育设施及鼓励年轻一代参与体育活动方面给予协助。
-
-他也感谢各界赞助商、筹委会成员、工作人员、裁判、医疗及志愿服务团队，以及幕后摄影团队付出，让赛事得以顺利举行。
-
-赖文麒强调，篮球不仅是胜负较量，更重要的是培养团队精神、纪律、尊重与友谊。
-
-他希望通过赛事吸引更多年轻人参与体育运动，同时加强与其他地区篮球组织交流，吸引更多外地球队参赛，进一步推动本地篮球运动发展。
-
-他也期待明年继续举办第六届叶耀星杯篮球赛，让这项赛事持续发展，并通过篮球凝聚社区力量。
-
-
----
 ### Mayat individu ditemukan hanyut di sungai berhampiran The Spring Bintulu
 
 *2026-12-30 03:40｜TVS*
@@ -201,6 +179,28 @@ Pasukan bomba kemudian membantu membawa mayat mangsa ke darat sebelum menyerahka
 Operasi bantuan berjaya dikawal pada jam 8.11 pagi sebelum ditamatkan sepenuhnya pada jam 8.55 pagi selepas keadaan di lokasi disahkan selamat.
 
 Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan kini tertakluk kepada siasatan pihak polis.-TVS
+
+
+---
+### 43支球队同场竞技 赖文麒盼壮大赛事
+
+*2026-12-30 04:00｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.44.16-AM.jpeg&q=75"></div>
+
+（古晋30日讯）七哩篮球俱乐部主席本固鲁赖文麒指出，本届赛事共有43支球队报名参赛，历时约一个半月，吸引诗巫及其他地区球队远道而来，展现本地篮球运动的热度。
+
+“看到众多球队踊跃参赛，球员全力以赴，以及球迷热情支持，是我们持续推动赛事的最大鼓励，也反映这项赛事逐渐获得篮球界认同。”
+
+他说，赛事能连续举办五届，有赖哥打圣淘沙区议员叶耀星一直以来对七哩篮球俱乐部及本地体育发展的支持，尤其在推动赛事、提升体育设施及鼓励年轻一代参与体育活动方面给予协助。
+
+他也感谢各界赞助商、筹委会成员、工作人员、裁判、医疗及志愿服务团队，以及幕后摄影团队付出，让赛事得以顺利举行。
+
+赖文麒强调，篮球不仅是胜负较量，更重要的是培养团队精神、纪律、尊重与友谊。
+
+他希望通过赛事吸引更多年轻人参与体育运动，同时加强与其他地区篮球组织交流，吸引更多外地球队参赛，进一步推动本地篮球运动发展。
+
+他也期待明年继续举办第六届叶耀星杯篮球赛，让这项赛事持续发展，并通过篮球凝聚社区力量。
 
 
 ---

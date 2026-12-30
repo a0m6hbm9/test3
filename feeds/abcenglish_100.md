@@ -1,3 +1,23 @@
+### Meta AI chief apologises for calling humans 'stupid' and using ableist slur
+
+*2026-12-30 14:27*
+
+Meta's chief of artificial intelligence Alexandr Wang apologised for using an ableist slur and other "provocative" language revealed in a New York Times article.
+
+標籤：Science and Technology、Internet
+
+
+---
+### Gucci bosses face backlash after leaked comments about 'milking' customers
+
+*2026-12-30 14:26*
+
+The company's chief executive tells staff people who buy the brand's luxury bags are "crazy", prompting backlash from consumers.
+
+標籤：Fashion Design、Consumer Protection、Business, Economics and Finance、Retail Industry
+
+
+---
 ### Russian strikes plunge parts of Ukraine into darkness before New Year truce
 
 *2026-12-30 12:46*
@@ -225,23 +245,3 @@ Legendary Australia batter Steve Smith admits he doesn't know if he will play an
 Antisemitic graffiti has been spray-painted at some of Newcastle's most popular destinations, including Nobbys Breakwall.
 
 標籤：Religious Discrimination、Police
-
-
----
-### Where to catch the fireworks in your city this New Year's Eve
-
-*2026-12-30 03:02｜Ned Hammond*
-
-2026 is over and Australia's 2027 is set to begin with a bang. Here's your guide to where to go, what's on offer and how to get there this New Year's Eve.
-
-標籤：New Year、Community and Cultural Events
-
-
----
-### WNBL insists it is not affected by recent refereeing controversies
-
-*2026-12-30 02:37*
-
-A WNBL bigwig believes the league's branding has not been affected by renewed uproar over officiating, urging club personnel to approach him on how they can improve the game.
-
-標籤：Basketball、Sport

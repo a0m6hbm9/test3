@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-30T13:29:00+00:00</updated>
+  <updated>2026-12-30T14:33:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708?maca=en-rss-en-all-1573-rdf</id>
+    <title>Trump has 'strong feeling' Putin wants to end war in Ukraine</title>
+    <updated>2026-12-30T14:33:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Ahead of a planned two-day holiday truce, Ukraine and Russia have exchanged heavy strikes — and hundreds of prisoners. And US President Trump says he has spoken to his Russian counterpart about the war.
+</p>]]></content>
+    <link href="https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Ahead of a planned two-day holiday truce, Ukraine and Russia have exchanged heavy strikes — and hundreds of prisoners. And US President Trump says he has spoken to his Russian counterpart about the war.</summary>
+    <category term="News"/>
+    <published>2026-12-30T14:33:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/russia-and-ukraine-pow-exchange-underway-in-belarus/a-80320855?maca=en-rss-en-all-1573-rdf</id>
+    <title>Russia and Ukraine POW exchange underway in Belarus</title>
+    <updated>2026-12-30T14:22:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The US-brokered exchange ahead of New Year's Eve is taking place in Belarus.
+</p>]]></content>
+    <link href="https://www.dw.com/en/russia-and-ukraine-pow-exchange-underway-in-belarus/a-80320855?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The US-brokered exchange ahead of New Year's Eve is taking place in Belarus.</summary>
+    <category term="News"/>
+    <published>2026-12-30T14:22:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/us-strikes-on-cuba-draw-african-criticism/a-80319339?maca=en-rss-en-all-1573-rdf</id>
     <title>US strikes on Cuba draw African criticism</title>
@@ -33,12 +55,12 @@
     <published>2026-12-30T12:58:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/how-pakistani-music-transcends-political-borders/a-80320484?maca=en-rss-en-all-1573-rdf</id>
-    <title>How Pakistani music transcends political borders</title>
+    <id>https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484?maca=en-rss-en-all-1573-rdf</id>
+    <title>Pakistan's music finds listeners beyond political borders</title>
     <updated>2026-12-30T12:51:00+00:00</updated>
     <content type="html"><![CDATA[<p>India and Pakistan have not played a bilateral cricket series in over a decade, and diplomats barely speak. But Pakistani music continues to find audiences across borders, thanks to streaming platforms.
 </p>]]></content>
-    <link href="https://www.dw.com/en/how-pakistani-music-transcends-political-borders/a-80320484?maca=en-rss-en-all-1573-rdf"/>
+    <link href="https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484?maca=en-rss-en-all-1573-rdf"/>
     <summary>India and Pakistan have not played a bilateral cricket series in over a decade, and diplomats barely speak. But Pakistani music continues to find audiences across borders, thanks to streaming platforms.</summary>
     <category term="World"/>
     <published>2026-12-30T12:51:00+00:00</published>
@@ -207,17 +229,6 @@
     <summary>Chemistry academic Radomir Saicic was the clear winner of Serbia's presidential election. Now, the student-led protest movement faces its first real test: government.</summary>
     <category term="World"/>
     <published>2026-12-29T20:04:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf</id>
-    <title>Can Iraq's crackdown on Kataib Hezbollah help Lebanon?</title>
-    <updated>2026-12-29T17:33:00+00:00</updated>
-    <content type="html"><![CDATA[<p>In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?
-</p>]]></content>
-    <link href="https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf"/>
-    <summary>In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?</summary>
-    <category term="World"/>
-    <published>2026-12-29T17:33:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/more-than-just-doner-65-years-of-turkish-cuisine-in-germany/a-80135254?maca=en-rss-en-all-1573-rdf</id>
@@ -845,17 +856,6 @@
     <summary>Saturday's deadly blast in Baric has exposed the vulnerabilities of Serbia's defense industry and the challenges facing a country whose longtime rulers have been voted out but whose new leaders have yet to take power.</summary>
     <category term="World"/>
     <published>2026-12-15T13:59:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-all-1573-rdf</id>
-    <title>India-EU trade deal: The real test begins for Indian firms</title>
-    <updated>2026-12-15T13:22:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27-nation EU that could transform how India and Europe do business. But can Indian businesses seize the opportunity?
-</p>]]></content>
-    <link href="https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27-nation EU that could transform how India and Europe do business. But can Indian businesses seize the opportunity?</summary>
-    <category term="World"/>
-    <published>2026-12-15T13:22:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf</id>

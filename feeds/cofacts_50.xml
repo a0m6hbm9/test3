@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-30T13:31:43.471000+00:00</updated>
+  <updated>2026-12-30T14:28:08.966000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,65 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/l43vpqtbm6qw</id>
+    <title>炸雞配蛋塔太幸福🍗✨</title>
+    <updated>2026-12-30T14:28:08.966000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>KFC肯德基
+</p>
+<p>6塊炸雞＋6顆蛋塔
+</p>
+<p>只要399元（原價720元）🎉
+</p>
+<p>📅 活動日期：到1/4
+</p>
+<p>🎟️ 兌換代碼：50497
+</p>]]></content>
+    <link href="https://cofacts.tw/article/l43vpqtbm6qw"/>
+    <summary>炸雞配蛋塔太幸福🍗✨</summary>
+    <published>2026-12-30T14:28:08.966000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/1gg37t45axa3g</id>
+    <title>⚠️ 重要提醒！跨年前記得幫家中長輩檢查LINE！</title>
+    <updated>2026-12-30T14:10:56.866000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>如果LINE帳號只有綁定Facebook，請於12/31晚上11:59前完成手機號碼、Apple或Google帳號綁定，以免帳號遭到刪除。
+</p>
+<p>尤其是家中不熟悉手機操作的長輩，記得幫忙確認一下喔！
+</p>
+<p>別讓每天的早安圖突然斷線了！🤣
+</p>
+<p>📱 詳細檢查及操作方式：
+</p>
+<p>也歡迎轉傳給親朋好友，多一份提醒，多一份安心❤️
+</p>
+<p>40女神｜林佳穎社工師 關心您
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1gg37t45axa3g"/>
+    <summary>⚠️ 重要提醒！跨年前記得幫家中長輩檢查LINE！</summary>
+    <published>2026-12-30T14:10:56.866000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/d4q266t0rldl</id>
+    <title>LINE 近期在 iOS 與 Android 26.18.0 以上版本推出「LINE 帳號設定檢查」功能，會以「危險」「待加強」「良好」三種狀態提示帳號安全度；…</title>
+    <updated>2026-12-30T14:07:26.636000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>LINE 近期在 iOS 與 Android 26.18.0 以上版本推出「LINE 帳號設定檢查」功能，會以「危險」「待加強」「良好」三種狀態提示帳號安全度；同時 LINE 提醒，若帳號僅連結 Facebook 且未完成綁定，須於 2026 年 12 月 31 日 23:59 前在 App 內補齊設定（優先綁定電話號碼，若暫時無法綁定則可綁定 Apple 或 Google 帳號），以免遭系統刪除。
+</p>]]></content>
+    <link href="https://cofacts.tw/article/d4q266t0rldl"/>
+    <summary>LINE 近期在 iOS 與 Android 26.18.0 以上版本推出「LINE 帳號設定檢查」功能，會以「危險」「待加強」「良好」三種狀態提示帳號安全度；同時 LINE 提醒，若帳號僅連結 Facebook 且未完成綁定，須於 2026 年 12 月 31 日 23:59 前在 App 內補齊設定（優先綁定電話號碼，若暫時無法綁定則可綁定 Apple 或 Google 帳號），以免遭系統刪除</summary>
+    <published>2026-12-30T14:07:26.636000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/h7jx3m2j4lke</id>
     <title>【你都把台積電送給他了，他為什麼還要為你流血？】</title>
@@ -2005,146 +2064,5 @@
     <link href="https://cofacts.tw/article/9DrpwKIBEY7yIwhpzDhY"/>
     <summary>▲ 緊急資安提醒</summary>
     <published>2026-12-29T08:27:57.390000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/7TrnwKIBEY7yIwhppDhg</id>
-    <title>12:30</title>
-    <updated>2026-12-29T08:25:36.082000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>別亂點〇
-</p>
-<p>料 稅務審查.zip 是病毒
-</p>
-<p>ZIP
-</p>
-<p>阿哲
-</p>
-<p>上午 10:24
-</p>
-<p>稅務審查.zip
-</p>
-<p>A 偽裝成稅務文件的壓縮檔
-</p>
-<p>川
-</p>
-<p>稅務審查.zip
-</p>
-<p>ZIP
-</p>
-<p>12.6 MB.ZIP 檔案
-</p>
-<p>剛收到,點開看一下喔!
-</p>
-<p>RA 點不開別再點
-</p>
-<p>立刻關閉,不要重複嘗試!
-</p>
-<p>? 先問傳的人
-</p>
-<p>用其他方式確認是否本人傳送
-</p>
-<p>有疑問打165
-</p>
-<p>反詐騙專線·守護你我
-</p>
-<p>千萬別下載!
-</p>
-<p>先確認,
-</p>
-<p>再動作!
-</p>
-<p>柳月兒|防詐騙提醒,請分享
-</p>
-<p>i
-</p>
-<p>小心
-</p>
-<p>分享
-</p>]]></content>
-    <link href="https://cofacts.tw/article/7TrnwKIBEY7yIwhppDhg"/>
-    <summary>12:30</summary>
-    <published>2026-12-29T08:25:36.082000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/7DrnwKIBEY7yIwhpoThp</id>
-    <title>【LINE 木馬病毒防範與誤點擊搶救懶人包】</title>
-    <updated>2026-12-29T08:25:35.330000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>近期 LINE 瘋傳偽裝成「稅務審查」或「企業違紀名單」的.zip 壓縮檔,只要
-</p>
-<p>在電腦解壓縮並點擊,LINE 帳號就會立刻被盜用並自動群發病毒。
-</p>
-<p>、常見木馬檔名(看到直接刪除)
-</p>
-<p>- 2026 全年各企業違紀違規人員名單(自查電腦版).zip
-</p>
-<p>- 2027年最新稅務審查通告,請電腦查閱.zip
-</p>
-<p>各部門績效考核與違規處分名單(請電腦開啟).zip
-</p>
-<p>·最新對帳單明細(請用電腦查閱).zip
-</p>
-<p>辨識訣竅:副檔名為.zip/.rar,檔名要求「電腦開啟/查閱」、內容製造恐慌。
-</p>
-<p>二、萬一「已經在電腦點開」搶救4 步驟
-</p>
-<p>(切勿在中毒電腦操作,請全程改用「手機」!)
-</p>
-<p>1. 立刻斷網:拔除電腦網路線或關閉 Wi-Fi。
-</p>
-<p>2. 手機搶回帳號:打開手機 LINE > 設定> 我的帳號:
-</p>
-<p>點「登入中的裝置」> 登出電腦版及所有不明裝置。
-</p>
-<p>點「密碼」> 立刻更改新密碼。
-</p>
-<p>暫時關閉「允許自其他裝置登入」。
-</p>
-<p>3. 止損與改密:收回已自動轉傳的病毒訊息並提醒群組:用手機更換該電腦曾
-</p>
-<p>儲存的重要帳號密碼(如 Google、網銀)。
-</p>
-<p>4. 清理電腦:刪除下載的壓縮檔與資料夾,在斷網狀態下全機掃毒(公司電腦
-</p>
-<p>建議直接請 IT 重灌)。
-</p>
-<p>* 補充:若是用「手機」直接點開,因 Windows 執行檔無法在手機運作,中
-</p>
-<p>毒機率極低,直接刪除檔案即可。
-</p>
-<p>三、好友中毒時,身邊親友如何自保?
-</p>
-<p>1. 好友奪回帳號前,他傳來的任何連結、檔案一律不點。
-</p>
-<p>2. 遇到私訊「急用借錢」或「索取簡訊驗證碼」,務必打一般手機電話向本人
-</p>
-<p>查證,切勿匯款或提供驗證碼。
-</p>
-<p>3. 平時無使用電腦版需求者,建議在手機LINE「設定> 我的帳號」關閉「允
-</p>
-<p>許自其他裝置登入」。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/7DrnwKIBEY7yIwhpoThp"/>
-    <summary>【LINE 木馬病毒防範與誤點擊搶救懶人包】</summary>
-    <published>2026-12-29T08:25:35.330000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1mhfd31fdtt69</id>
-    <title><![CDATA[https://pineal-defender-tw.impultienda.ar/?utm_source=FB&utm_campaign=%F0%9F%87%…]]></title>
-    <updated>2026-12-29T07:45:49.942000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://pineal-defender-tw.impultienda.ar/?utm_source=FB&utm_campaign=%F0%9F%87%B9%F0%9F%87%BC%20Pineal%20Defender%20TW%20%C2%B7%20TESTEO%20ABO%201-1-1%20%C2%B7%201612%20%C2%B7%20manu%203%7C1202527458
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1mhfd31fdtt69"/>
-    <summary><![CDATA[https://pineal-defender-tw.impultienda.ar/?utm_source=FB&utm_campaign=%F0%9F%87%B9%F0%9F%87%BC%20Pineal%20Defender%20TW%20%C2%B7%20TESTEO%20ABO%201-1-1%20%C2%B7%201612%20%C2%B7%20manu%203%7C1202527458]]></summary>
-    <published>2026-12-29T07:45:49.942000+00:00</published>
   </entry>
 </feed>

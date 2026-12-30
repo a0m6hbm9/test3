@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-30T13:29:00+00:00</updated>
+  <updated>2026-12-30T14:33:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708?maca=en-rss-en-all-1573-rdf</id>
+    <title>Trump has 'strong feeling' Putin wants to end war in Ukraine</title>
+    <updated>2026-12-30T14:33:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Ahead of a planned two-day holiday truce, Ukraine and Russia have exchanged heavy strikes — and hundreds of prisoners. And US President Trump says he has spoken to his Russian counterpart about the war.
+</p>]]></content>
+    <link href="https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Ahead of a planned two-day holiday truce, Ukraine and Russia have exchanged heavy strikes — and hundreds of prisoners. And US President Trump says he has spoken to his Russian counterpart about the war.</summary>
+    <category term="News"/>
+    <published>2026-12-30T14:33:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/russia-and-ukraine-pow-exchange-underway-in-belarus/a-80320855?maca=en-rss-en-all-1573-rdf</id>
+    <title>Russia and Ukraine POW exchange underway in Belarus</title>
+    <updated>2026-12-30T14:22:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The US-brokered exchange ahead of New Year's Eve is taking place in Belarus.
+</p>]]></content>
+    <link href="https://www.dw.com/en/russia-and-ukraine-pow-exchange-underway-in-belarus/a-80320855?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The US-brokered exchange ahead of New Year's Eve is taking place in Belarus.</summary>
+    <category term="News"/>
+    <published>2026-12-30T14:22:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/us-strikes-on-cuba-draw-african-criticism/a-80319339?maca=en-rss-en-all-1573-rdf</id>
     <title>US strikes on Cuba draw African criticism</title>
@@ -33,12 +55,12 @@
     <published>2026-12-30T12:58:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/how-pakistani-music-transcends-political-borders/a-80320484?maca=en-rss-en-all-1573-rdf</id>
-    <title>How Pakistani music transcends political borders</title>
+    <id>https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484?maca=en-rss-en-all-1573-rdf</id>
+    <title>Pakistan's music finds listeners beyond political borders</title>
     <updated>2026-12-30T12:51:00+00:00</updated>
     <content type="html"><![CDATA[<p>India and Pakistan have not played a bilateral cricket series in over a decade, and diplomats barely speak. But Pakistani music continues to find audiences across borders, thanks to streaming platforms.
 </p>]]></content>
-    <link href="https://www.dw.com/en/how-pakistani-music-transcends-political-borders/a-80320484?maca=en-rss-en-all-1573-rdf"/>
+    <link href="https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484?maca=en-rss-en-all-1573-rdf"/>
     <summary>India and Pakistan have not played a bilateral cricket series in over a decade, and diplomats barely speak. But Pakistani music continues to find audiences across borders, thanks to streaming platforms.</summary>
     <category term="World"/>
     <published>2026-12-30T12:51:00+00:00</published>
@@ -207,17 +229,6 @@
     <summary>Chemistry academic Radomir Saicic was the clear winner of Serbia's presidential election. Now, the student-led protest movement faces its first real test: government.</summary>
     <category term="World"/>
     <published>2026-12-29T20:04:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf</id>
-    <title>Can Iraq's crackdown on Kataib Hezbollah help Lebanon?</title>
-    <updated>2026-12-29T17:33:00+00:00</updated>
-    <content type="html"><![CDATA[<p>In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?
-</p>]]></content>
-    <link href="https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf"/>
-    <summary>In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?</summary>
-    <category term="World"/>
-    <published>2026-12-29T17:33:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/more-than-just-doner-65-years-of-turkish-cuisine-in-germany/a-80135254?maca=en-rss-en-all-1573-rdf</id>
@@ -548,16 +559,5 @@
     <summary>It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.</summary>
     <category term="World"/>
     <published>2026-12-20T19:05:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf</id>
-    <title>Ukraine says fresh strikes on Crimean Bridge have fully cut transport</title>
-    <updated>2026-12-20T19:04:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.
-</p>]]></content>
-    <link href="https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.</summary>
-    <category term="News"/>
-    <published>2026-12-20T19:04:00+00:00</published>
   </entry>
 </feed>

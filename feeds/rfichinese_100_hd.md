@@ -2780,26 +2780,6 @@ BHV : en redressement judiciaire, le célèbre grand magasin parisien contraint 
 
 
 ---
-### 第二次播音 19:00 - 20:00（北京时间） - 法广2026年12月29日第二次播音 北京时间19-20点
-
-*2026-12-29 12:48｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Face10f80-2170-11ea-a76b-005056a98db9%2Fw%3A1024%2Fp%3A16x9%2Fmicro_studio_issy_0_7.jpg&q=75"></div><p align="center"><em>Studio phát thanh RFI.</em></p>
-
-Studio phát thanh RFI. © RFI/Sébastien Bonijol
-
-第二次播音 2026年12月25日 北京时间19点-20点
-
-第二次播音 2026年12月24日 北京时间19点-20点
-
-第二次播音 2026年12月23日 北京时间19点-20点
-
-標籤：第二次播音、首页、第二次播音 19:00 - 20:00（北京时间）
-
-
----
 ### 巴黎东京宫将于明年夏季关闭两年 需大规模翻修
 
 *2026-12-23 20:50*
@@ -3428,6 +3408,10 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
 （法新社华盛顿22日电） 美国总统川普竞选阵营今天宣布，不再与律师鲍尔（Sidney Powell）合作。
 
 川普竞选阵营的律师朱利安尼（Rudy Giuliani）和艾里斯（Jenna Ellis）在声明中说：「鲍尔现在自行执行律师业务，她不是川普法律团队一员。」
@@ -3466,6 +3450,10 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
 （法新社香港23日电） 前香港众志秘书长黄之锋、前主席林朗彦和成员周庭今天在法庭承认煽惑他人参加未经批准集结等罪，法官宣布12月2日判刑，各人还押监房看管。
 
 黄之锋、周庭和林朗彦遭控涉嫌于去年6月21日「反送中」运动期间鼓动支持者包围香港警察总部，分别被控煽惑他人明知而参与未经批准的集结、组织未经批准的集结及明知而参与未经批准的集结罪。案件今早在西九龙裁判法院再度审讯。
@@ -3478,11 +3466,9 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 *2020-11-23 06:35｜RFI - 法国国际广播电台*
 
-磋商期限逼近 WTO努力催生渔业补贴禁令
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
 发表时间： 23/11/2020 - 07:35
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div><p align="center"><em>磋商期限逼近 WTO努力催生渔业补贴禁令</em></p>
 
 （法新社日内瓦22日电） 随着敲定协议的期限日渐接近，本身已问题丛生的世界贸易组织（WTO），现又得面临能否完成数十亿美元渔业补贴禁令的关键时刻。
 
@@ -3499,3 +3485,29 @@ WTO成员国目前尚未能达成协议，随着期限逼近，谈判人员9月�
 联合国农粮组织（FAO）表示，2017年有1/3的商业渔获量是透过竭泽而渔的等级取得。
 
 2018年的全球渔获量则来史上新高的9640万吨，较过去3年的平均增加5.4%，增加主要在渔获量最高7国的海洋渔获。中国、印尼，秘鲁、印度、俄罗斯、美国、越南这7国的海洋渔获已占将近全球渔获的一半。
+
+
+---
+### 法国将订环境污染新罪祭出重罚 – 法国国际广播电台 - RFI
+
+*2020-11-22 16:20｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+发表时间： 22/11/2020 - 17:20
+
+（法新社巴黎22日电） 两名法国部长在今天刊出的访问中表示，法国政府计划订定所谓「生态灭绝」罪（eco-cide），若蓄意对环境造成严重伤害，最重可处10 年徒刑或新台币1亿5000多万元罚款。
+
+这项立法行动是法国政府一年前创立的「公民气候会议」（Citizens' Convention for the Climate）提出的建议之一。会议由150位公民组成，会后向总统马克宏（Emmanuel Macron）提交149项关于减少温室气排的建议，马克宏已表示会将其中146项订定为政策。
+
+法国司法部长杜邦-莫瑞提（Eric Dupont-Moretti ）和生态转型部（Ecological Transition Ministry）部长庞皮里（Barbara Pompili）告诉法国「星期日报」（JDD），未来若「蓄意违反」环境法规，依照「生态灭绝」罪，最重可处450万欧元（约新台币1亿5200万元）罚款或10年徒刑。
+
+杜邦-莫瑞提表示：「我们将创造一个普遍的污染罪名。依据犯罪者的意图，处罚将明显加重。」
+
+他说，立法目的是为了让违反环境法规的人遭受的处罚，「最高达到他们将废弃物投入河川所获取利益的10倍之多」。
+
+但杜邦-莫瑞提又说，法国宪法不允许将这类行为定义为重罪（crime），而只能认定为轻罪（delit）。
+
+庞皮里则表示，法国政府还将立法增订一道「危害环境」罪名，让潜在犯罪者在实际犯下非法污染行为之前，就可能遭到处罚。
+
+杜邦-莫瑞提还说，法国司法体系将增强环境专业能力，包括赋予全新的特殊环境审判权，以改善法院对污染案件和民事诉讼的处理。

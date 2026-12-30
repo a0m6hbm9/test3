@@ -244,13 +244,61 @@
 
 
 ---
-### 近水坑尾公共行政大樓有巴士急剎1乘客受傷
+### 除夕元旦海關加強部署確保通關順暢社會安全
 
-*2026-12-30 21:29｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-30 22:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe4b6f52c73525d93bea9ad4da93a51c1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd0e711284874d7a29296d56e8d2dcd68.jpg&q=75"></div>
 
-(澳門電台消息) 水坑尾公共行政大樓巴士站有巴士急剎，事發在晚上約 8時，消防稱，巴士上 1名 73歲女乘客盆骨挫傷，清醒穩定，送往山頂醫院。治安警正調查事故原因。(蔡宛凌 黃彩嬋)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa9f579e1f68e2a7fc5623a5ae30b0a1f.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F18df3834a54f7ae35467907b23b7c074.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff031487e21a09ebd7f1f3053963b6cc7.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F41ce148bb5ffdf84fafe4573170cbfbb.jpg&q=75"></div>
+
+(澳門電台消息) 海關表示，除夕及元旦將至，預計訪澳旅客量大幅上升，將全面加強口岸關檢執法、車輛分流疏導、沿岸及海上巡邏，確保各口岸通關順暢及維護公共秩序。
+
+海關稱，運用科技設備輔助執法，加強旅客、車輛及貨物查驗，同時與拱北海關緊密協作，合力打擊偷運違禁品及受管制物品等不法活動，以及與相關部門做好協調，在車流高峰期間增派人員及加開車道，實行分流及疏導措施，並派出巡邏車輛及船艇加強巡查，結合海域智能監控系統及警用無人機，對高風險區域實施全面管控，預防及打擊各類違法活動。
+
+海關又指出，因應明日 (31日)晚上西灣湖廣場舉行慶祝活動，將加強附近沿岸及海域的監察及巡邏，並派駐潛水隊人員在場戒備，保障活動安全、有序開展。(蔡宛凌 黃彩嬋)
+
+
+---
+### 新年戲曲晚會在京舉行 習近平出席觀看
+
+*2026-12-30 22:34｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F21340d6dc86efc25530cf039a4d7662a.jpg&q=75"></div>
+
+(澳門電台消息) 2027年新年戲曲晚會在國家大劇院舉行。黨和國家領導人習近平、李強、趙樂際、王滬寧、蔡奇、丁薛祥、李希、韓正等，同首都各界群眾一起觀看演出，喜迎新年到來。
+
+新華社報道，國家大劇院劇場內氣氛熱烈。晚上 7時45分許，習近平等黨和國家領導人來到晚會現場，全場響起熱烈掌聲。整場晚會老中青少競展風華，不同劇種精彩紛呈，展現戲曲藝術百花齊放的繁榮景象，唱響奮進新征程的時代凱歌。(李美琪 黃彩嬋)
+
+
+---
+### 氹仔孫逸仙博士大馬路附近爆水管已截流
+
+*2026-12-30 22:26｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6caa8c035adc83168c1dc0ed8aab9588.jpg&q=75"></div>
+
+(澳門電台消息) 自來水公司表示，氹仔孫逸仙博士大馬路附近有水管爆裂，導致食水湧出路面，已派員緊急處理並堵截食水流出，用戶供水服務不受影響。
+
+水公司於今晚 (30日)約 8時 30分接報，隨即派員前往現場排查並緊急處理。(蔡宛凌 李美琪)
+
+
+---
+### 國務院任命洪磊為外交部副部長
+
+*2026-12-30 22:01｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F862738d6516807727829096683cee065.jpg&q=75"></div>
+
+(澳門電台消息) 國務院任命洪磊為外交部副部長。
+
+57歲的洪磊曾任外交部禮賓司司長，外交部部長助理等職務。(黃彩嬋 李美琪)
 
 
 ---
@@ -769,57 +817,3 @@ NBA，費城七十六人作客128比85大勝薩克拉門托帝王，取得三連
 伊朗外交部發言人巴加埃在社交媒體上表示，有關行為違反國際法，助長美國對伊敵對態勢，韓方將為此產生的後果承擔責任。
 
 清海部隊自 2009年起派駐亞丁灣海域，主要執行護航及反海盜行動。韓國政界部分人士曾就擴大清海部隊任務區域提出批評，稱此舉屬“變相派兵霍爾木茲海峽”。總統李在明今年 9月曾表示，不會派兵參與或介入伊朗戰事。(鄭婉英 黃彩嬋)
-
-
----
-### 琴澳簽勞動權益合作協議 雲庭審雲調解啟用
-
-*2026-12-30 15:51｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7ad5c5123a55bf7dce74f6d8d3edda0e.jpg&q=75"></div>
-
-(澳門電台消息) 澳門勞工事務局與橫琴粵澳深度合作區人才發展和社會保障局簽署《琴澳一體化勞動權益保障協同發展合作協議》，涵蓋機制建設、便民服務、人員培訓及法治宣傳 4大範疇，進一步加強兩地協作，維護勞資雙方合法權益。
-
-配合協議簽署，琴澳跨境勞動爭議“雲庭審”及“雲調解”2項線上服務啟用，為勞資雙方提供更便捷高效的爭議處理途徑，加強兩地勞動監察與調解工作銜接。
-
-勞工局表示，雙方將深化工作聯動、訊息互通及服務協同，為澳門居民在深合區就業及澳資企業創業發展提供更有力支持，促進澳琴人員流動及經濟融合發展。(李芬艷 黃翠婷)
-
-
----
-### 南部戰區海警分別在黃岩島巡邏執法
-
-*2026-12-30 15:28｜澳廣視 TDM（澳門廣播電視）*
-
-解放軍南部戰區同中國海警，今日分別在黃岩島領海領空及周邊海空域，開展戰備警巡和執法巡查。
-
-空軍劍鋒01:“海軍551艦，我是劍鋒01，我即將完成今年黃岩島戰備警巡，準備返航。”
-
-海軍551艦:“劍鋒01，你好!這一年，我們同心同行戰巡黃岩島，全年無間斷，祝返航順利!”
-
-空軍劍鋒01:“山河無恙，明年再見!”
-
-海軍551艦:“2027我們繼續並肩戰鬥。”
-
-解放軍南部戰區重申黃岩島是中國固有領土，12月以來，持續加強黃岩島領海周邊巡邏警戒，有力有效應對各類侵權挑釁行徑。
-
-中國海警今日亦在黃岩島領海及周邊區域開展執法巡查，過去一個月，依法依規處置非法侵權船隻，進一步強化相關海域管控力度，堅決捍衛國家主權安全和海洋權益，堅定維護南海地區和平穩定。
-
-
----
-### 首批澳門食材“一碼通關溯源”輸橫琴
-
-*2026-12-30 15:19｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F887c6257270159ae9027d07b4c13f3c1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F12d856350d894715e8667b9829bbb4ba.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa39d662c0d03f06d508afb707efd7573.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1c3cbe6fe56baf39af96175f77832502.jpg&q=75"></div>
-
-(澳門電台消息) 首批納入“特定區域+特定主體+特定品類”協同管理模式的澳門食品食材，今日(30日)以“一碼通關溯源”方式運輸至橫琴粵澳深度合作區，標誌著琴澳食品安全監管規則銜接新舉措正式落地。
-
-這批澳門食材包括奶製品、罐頭魚類、調味醬汁及意粉等，外包裝均貼有琴澳通認的專屬二維碼，實現從來源前置檢查、檢驗檢疫結果採信、通關查驗至入區分撥的全程可溯管理。貨車抵達橫琴口岸後獲海關“優先查驗”及“抽樣後放行”等通關便利，隨後由指定分撥企業運送至深合區倉庫，並配送至區內餐飲場所，即日完成全鏈條核查。
-
-拱北海關、深合區執委會與澳門市政署今年(2026年) 6月簽署合作安排，透過對合資格企業及民生食材實施“白名單”管理及“集中申報”，壓縮通關時間及物流成本，助力澳門食品產業拓展橫琴市場。 (李芬艷 黃翠婷)

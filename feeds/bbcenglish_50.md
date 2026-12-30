@@ -56,7 +56,7 @@ Cold weather returns to the UK with a risk of ice and snow over the next few day
 ---
 ### Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'
 
-*2026-12-30 13:27*
+*2026-12-30 14:43*
 
 Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".
 
@@ -70,7 +70,7 @@ Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among 
 
 
 ---
-### Man charged with murder of his mother in Dulwich
+### Man charged with murder of his mother in south-east London
 
 *2026-12-30 13:12*
 
@@ -222,11 +222,19 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### RAYE performs her Mercury Prize-winning album with a live orchestra
+### A fairy-tale comedy about a troll, a ghost and a witch
 
-*2026-12-23 00:52*
+*2026-12-25 15:36*
 
-RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir
+They're bad and bold, but clever? Not quite! A girl and a mouse show them what's right
+
+
+---
+### A story of joy, release and love in the face of Parkinson's disease
+
+*2026-12-29 22:51*
+
+Life takes a sudden turn. Two strangers find love and joy while living with Parkinson’s
 
 
 ---

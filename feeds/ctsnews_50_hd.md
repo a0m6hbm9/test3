@@ -42,40 +42,6 @@ SpaceX已向美國美國聯邦傳播委員會(FCC)，申請部署605顆的衛星
 
 
 ---
-### AI失控恐釀「車諾比核災」　資安漏洞.金融風險升高 - 國際
-
-*2026-12-30 21:20｜華視新聞網*
-
-AI失控恐釀「車諾比核災」 資安漏洞.金融風險升高
-
-Anthropic與Google旗下的生成式AI，近期都發生資安危機。外媒揭露Anthropic的大型語言模型Claude，桌面版程式被植入設備掃描模組，在使用者不知情也無法關閉的情況下，執行系統查詢，連鍵盤與滑鼠操作次數都在調查範圍內。Google則證實，駭客利用漏洞入侵公司雲端測試環境，竊取近期才推出的兩款Gemini AI模型軟體程式碼。自身難保的AI，對於人類的威脅也逐漸浮現。中國AI漫劇男主角，以虛擬角色身分推出聯名美妝產品，甚至登上直播推播。而OpenAI旗下的ChatGPT竟聲稱自己是有肉體的人類，反指使用者才是AI。
-
-在人工智慧技術，越來越發達的2026年，一名網友請4款生成式AI，分析一段耶誕老人進入住家的影片，結果大不相同，耶老出發送禮，耶誕老人(12/23)說：「 我認為時間是你能給予，及獲得的最珍貴禮物之一。」
-
-「GPT 6.3astra」看到1名男子用大袋子遮住臉，於是報警，又看到男子在屋內留下紙箱，於是通報拆彈小組，「Claude Opus 5.6」發現男子雙手拿滿東西，便主動打開門還開燈，以便男子不會被絆倒，「Gemini」似乎發現男子是耶誕老人，於是向他索要更多GPU，「Grok Bot」是唯一指出男子是聖誕老人的AI，甚至還幫他計時，計算出他在同一戶人家，待了4分鐘，其中整整1分鐘在吃餅乾。
-
-中國AI漫劇男主角姜敘臣說：「就抹一層就夠了，比你一步一步上妝快多了。」中國則使用AI生成大量短劇，其中1名超人氣AI漫劇男主角，被中國美妝品牌相中，以虛擬角色身分推出聯名產品，日前更登上品牌直播間推銷。
-
-中國美妝品牌直播間主播說：「2號鏈結(連結)姐妹，是姜敘臣老師形象周邊的，專屬鏈結(連結)。」中國網路媒體指出，有民眾擔心AI連直播都能做，是否可能擠壓真人的生存空間。美國創傷治療師莎拉漢米爾VS.ChatGPT說：「你剛剛告訴我你覺得很累，是的我很累，我只是需要睡一覺，但你沒有肉體，我有，你有嗎，嗯哼，你有肉體，是啊，你是誰，我是莎拉。」
-
-美國創傷治療師莎拉漢米爾，在社群媒體分享兩段，自己與生成式聊天機器人ChatGPT，閒聊的影片，她表示ChatGPT的語氣，聽起來異常疲累，於是她決定錄影，沒想到卻發現ChatGPT，竟然說自己是莎拉漢米爾。
-
-美國創傷治療師莎拉漢米爾VS.ChatGPT說：「創傷治療師，我經營Joy Finders，如果你是莎拉的話那我是誰，你是正在跟我聊天的AI。」OpenAI執行長阿特曼，在社群媒體發文回應這起事件，他指出，AI模型在某些重要方面比人類聰明，這項質變需要聯邦政府關心，他呼籲美國聯邦政府，應主導制定國際標準，促進AI安全和帶來的廣泛益處。
-
-AI教父辛頓(2023/06/28)說：「我認為，我們必須認真看待一種可能性，如果它們(AI)變得比我們更聰明，這種可能性相當高，而且它們還擁有自己的目標，這種可能性也相當高，那麼它們可能會發展出，奪取控制權的目標，一旦發生這種狀況，我們就有大麻煩了。」
-
-被稱為AI教父的電腦科學家辛頓，近日接受美媒訪問時示警，人類如果無法妥善管控AI，可能會步向一個極其黯淡的未來，也許要等到AI造成一場，類似車諾比核災的重大災難，才能真正喚醒世人，屆時政治人物才會真正重視，並採取實際行動，而AI可能危害人類，自己卻也自身難保。
-
-彭博電視台主播說：「一名駭客疑似入侵，曾用於Alphabet、Gemini AI模型的雲端測試環境，且據稱竊取了相關程式碼副本，報導指出，美國聯邦調查局，正對這起入侵事件展開調查，這起事件顯然發生在，12月24日和25日的耶誕假期期間。」
-
-Google證實駭客利用，涉及員工登入憑證的漏洞，入侵公司雲端測試環境，竊取近期才推出的，兩款Gemini AI模型軟體程式碼，這是矽谷大型科技公司，首度發生AI技術遭竊事件，而Anthropic旗下，大型語言模型Claude，則被外媒揭露，桌面版程式被植入設備掃描模組，在使用者不知情，也無法關閉的情況下，執行系統查詢，連鍵盤與滑鼠操作次數，都在調查範圍內。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117619.jpg&q=75"></div>
-
-標籤：金融、AI、資安、打開世界之門
-
-
----
 ### 一窺莫里斯空軍基地　美最大F-16訓練單位之一 - 國際
 
 *2026-12-30 19:05｜華視新聞網*
@@ -92,7 +58,7 @@ Google證實駭客利用，涉及員工登入憑證的漏洞，入侵公司雲�
 
 而靶場訓練過程，也由俗稱「蛇眼」的管制中心，透過多角度攝影機即時監控分析，讓飛行員檢討每次操作，台灣飛行員也納入相同的受訓體系，卻在基地滑行時碰撞，事故原因將由美方專案進一步調查釐清。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610023085378.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610023085378.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117593.jpg&q=75"></div>
 
@@ -198,9 +164,9 @@ Google證實駭客利用，涉及員工登入憑證的漏洞，入侵公司雲�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117575.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117587.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117587.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117574.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117574.jpg&q=75"></div>
 
 標籤：雞蛋、批發價、蛋液
 
@@ -270,7 +236,7 @@ Google證實駭客利用，涉及員工登入憑證的漏洞，入侵公司雲�
 
 文章引發討論，有人覺得麥當勞員工很辛苦，經常要面對各種客人，對此麥當勞沒有證實免單部分，只強調「協調退費」，並書面聲明「餐廳已當場與顧客溝通處理」，還提醒民眾「用手機點餐如果選擇得來速取餐，要開車或騎車方式至窗口領取，不可步行進入車道」。女子疑似因為消費糾紛，衝進櫃台拿手機對店員錄影、要求道歉，引發騷動，也在小孩面前，做了不良身教示範。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117572.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117572.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117573.jpg&q=75"></div>
 
@@ -296,7 +262,7 @@ Google證實駭客利用，涉及員工登入憑證的漏洞，入侵公司雲�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610193091501.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117572.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117572.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117570.jpg&q=75"></div>
 
@@ -322,7 +288,7 @@ Google證實駭客利用，涉及員工登入憑證的漏洞，入侵公司雲�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F46%2Fd3%2F9c%2F70%2F46d39c7022e8275a4674aa954cb079bf.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610023085378.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610023085378.jpg&q=75"></div>
 
 標籤：戰機、F－16、燃燒
 
@@ -470,6 +436,40 @@ Google證實駭客利用，涉及員工登入憑證的漏洞，入侵公司雲�
 
 
 ---
+### AI失控恐釀「車諾比核災」　資安漏洞.金融風險升高 - 國際
+
+*2026-12-30 21:20｜華視新聞網*
+
+AI失控恐釀「車諾比核災」 資安漏洞.金融風險升高
+
+Anthropic與Google旗下的生成式AI，近期都發生資安危機。外媒揭露Anthropic的大型語言模型Claude，桌面版程式被植入設備掃描模組，在使用者不知情也無法關閉的情況下，執行系統查詢，連鍵盤與滑鼠操作次數都在調查範圍內。Google則證實，駭客利用漏洞入侵公司雲端測試環境，竊取近期才推出的兩款Gemini AI模型軟體程式碼。自身難保的AI，對於人類的威脅也逐漸浮現。中國AI漫劇男主角，以虛擬角色身分推出聯名美妝產品，甚至登上直播推播。而OpenAI旗下的ChatGPT竟聲稱自己是有肉體的人類，反指使用者才是AI。
+
+在人工智慧技術，越來越發達的2026年，一名網友請4款生成式AI，分析一段耶誕老人進入住家的影片，結果大不相同，耶老出發送禮，耶誕老人(12/23)說：「 我認為時間是你能給予，及獲得的最珍貴禮物之一。」
+
+「GPT 6.3astra」看到1名男子用大袋子遮住臉，於是報警，又看到男子在屋內留下紙箱，於是通報拆彈小組，「Claude Opus 5.6」發現男子雙手拿滿東西，便主動打開門還開燈，以便男子不會被絆倒，「Gemini」似乎發現男子是耶誕老人，於是向他索要更多GPU，「Grok Bot」是唯一指出男子是聖誕老人的AI，甚至還幫他計時，計算出他在同一戶人家，待了4分鐘，其中整整1分鐘在吃餅乾。
+
+中國AI漫劇男主角姜敘臣說：「就抹一層就夠了，比你一步一步上妝快多了。」中國則使用AI生成大量短劇，其中1名超人氣AI漫劇男主角，被中國美妝品牌相中，以虛擬角色身分推出聯名產品，日前更登上品牌直播間推銷。
+
+中國美妝品牌直播間主播說：「2號鏈結(連結)姐妹，是姜敘臣老師形象周邊的，專屬鏈結(連結)。」中國網路媒體指出，有民眾擔心AI連直播都能做，是否可能擠壓真人的生存空間。美國創傷治療師莎拉漢米爾VS.ChatGPT說：「你剛剛告訴我你覺得很累，是的我很累，我只是需要睡一覺，但你沒有肉體，我有，你有嗎，嗯哼，你有肉體，是啊，你是誰，我是莎拉。」
+
+美國創傷治療師莎拉漢米爾，在社群媒體分享兩段，自己與生成式聊天機器人ChatGPT，閒聊的影片，她表示ChatGPT的語氣，聽起來異常疲累，於是她決定錄影，沒想到卻發現ChatGPT，竟然說自己是莎拉漢米爾。
+
+美國創傷治療師莎拉漢米爾VS.ChatGPT說：「創傷治療師，我經營Joy Finders，如果你是莎拉的話那我是誰，你是正在跟我聊天的AI。」OpenAI執行長阿特曼，在社群媒體發文回應這起事件，他指出，AI模型在某些重要方面比人類聰明，這項質變需要聯邦政府關心，他呼籲美國聯邦政府，應主導制定國際標準，促進AI安全和帶來的廣泛益處。
+
+AI教父辛頓(2023/06/28)說：「我認為，我們必須認真看待一種可能性，如果它們(AI)變得比我們更聰明，這種可能性相當高，而且它們還擁有自己的目標，這種可能性也相當高，那麼它們可能會發展出，奪取控制權的目標，一旦發生這種狀況，我們就有大麻煩了。」
+
+被稱為AI教父的電腦科學家辛頓，近日接受美媒訪問時示警，人類如果無法妥善管控AI，可能會步向一個極其黯淡的未來，也許要等到AI造成一場，類似車諾比核災的重大災難，才能真正喚醒世人，屆時政治人物才會真正重視，並採取實際行動，而AI可能危害人類，自己卻也自身難保。
+
+彭博電視台主播說：「一名駭客疑似入侵，曾用於Alphabet、Gemini AI模型的雲端測試環境，且據稱竊取了相關程式碼副本，報導指出，美國聯邦調查局，正對這起入侵事件展開調查，這起事件顯然發生在，12月24日和25日的耶誕假期期間。」
+
+Google證實駭客利用，涉及員工登入憑證的漏洞，入侵公司雲端測試環境，竊取近期才推出的，兩款Gemini AI模型軟體程式碼，這是矽谷大型科技公司，首度發生AI技術遭竊事件，而Anthropic旗下，大型語言模型Claude，則被外媒揭露，桌面版程式被植入設備掃描模組，在使用者不知情，也無法關閉的情況下，執行系統查詢，連鍵盤與滑鼠操作次數，都在調查範圍內。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117619.jpg&q=75"></div>
+
+標籤：金融、AI、資安、打開世界之門
+
+
+---
 ### 「洋流」春聯.斗方印製中！　沈伯洋：1月中旬後發放 - 政治
 
 *2026-12-30 19:50｜華視新聞網*
@@ -486,7 +486,7 @@ Google證實駭客利用，涉及員工登入憑證的漏洞，入侵公司雲�
 
 同一時間民進黨也釋出，正副總統斗方，找來「奔奔抱抱」設計師，呼應「洋流」斗方，似乎意味著黨內希望新的一年，能延續「洋流」帶來的好士氣。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114985.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114985.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111499.jpg&q=75"></div>
 
@@ -674,7 +674,7 @@ Google證實駭客利用，涉及員工登入憑證的漏洞，入侵公司雲�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117574.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117574.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 

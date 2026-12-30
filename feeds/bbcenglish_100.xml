@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T13:37:22+00:00</updated>
+  <updated>2026-12-30T14:43:28+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -83,12 +83,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c68jj04n48meo</id>
     <title>Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'</title>
-    <updated>2026-12-30T13:27:36+00:00</updated>
+    <updated>2026-12-30T14:43:28+00:00</updated>
     <content type="html"><![CDATA[<p>Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c68jj04n48meo"/>
     <summary>Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".</summary>
-    <published>2026-12-30T13:27:36+00:00</published>
+    <published>2026-12-30T14:43:28+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego</id>
@@ -102,7 +102,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o</id>
-    <title>Man charged with murder of his mother in Dulwich</title>
+    <title>Man charged with murder of his mother in south-east London</title>
     <updated>2026-12-30T13:12:45+00:00</updated>
     <content type="html"><![CDATA[<p>Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.
 </p>]]></content>
@@ -291,14 +291,24 @@
     <published>2025-04-30T14:04:28+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/iplayer/episode/m0035zls</id>
-    <title>RAYE performs her Mercury Prize-winning album with a live orchestra</title>
-    <updated>2026-12-23T00:52:55+00:00</updated>
-    <content type="html"><![CDATA[<p>RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir
+    <id>https://www.bbc.co.uk/iplayer/episode/m0033nbk</id>
+    <title>A fairy-tale comedy about a troll, a ghost and a witch</title>
+    <updated>2026-12-25T15:36:40+00:00</updated>
+    <content type="html"><![CDATA[<p>They're bad and bold, but clever? Not quite! A girl and a mouse show them what's right
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/iplayer/episode/m0035zls"/>
-    <summary>RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir</summary>
-    <published>2026-12-23T00:52:55+00:00</published>
+    <link href="https://www.bbc.co.uk/iplayer/episode/m0033nbk"/>
+    <summary>They're bad and bold, but clever? Not quite! A girl and a mouse show them what's right</summary>
+    <published>2026-12-25T15:36:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/iplayer/episode/m0033ncc</id>
+    <title>A story of joy, release and love in the face of Parkinson's disease</title>
+    <updated>2026-12-29T22:51:30+00:00</updated>
+    <content type="html"><![CDATA[<p>Life takes a sudden turn. Two strangers find love and joy while living with Parkinson’s
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/iplayer/episode/m0033ncc"/>
+    <summary>Life takes a sudden turn. Two strangers find love and joy while living with Parkinson’s</summary>
+    <published>2026-12-29T22:51:30+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po</id>

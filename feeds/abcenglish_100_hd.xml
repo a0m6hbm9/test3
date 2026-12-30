@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-30T12:46:29+00:00</updated>
+  <updated>2026-12-30T14:27:46+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/meta-ai-chief-alexandr-wang-uses-ableist-slur-/107546568</id>
+    <title>Meta AI chief apologises for calling humans 'stupid' and using ableist slur</title>
+    <updated>2026-12-30T14:27:46+00:00</updated>
+    <content type="html"><![CDATA[<p>Meta's chief of artificial intelligence Alexandr Wang apologised for using an ableist slur and other "provocative" language revealed in a New York Times article.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/meta-ai-chief-alexandr-wang-uses-ableist-slur-/107546568"/>
+    <summary>Meta's chief of artificial intelligence Alexandr Wang apologised for using an ableist slur and other "provocative" language revealed in a New York Times article.</summary>
+    <category term="Science and Technology"/>
+    <category term="Internet"/>
+    <published>2026-12-30T14:27:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/gucci-milking-customers-backlash/107546566</id>
+    <title>Gucci bosses face backlash after leaked comments about 'milking' customers</title>
+    <updated>2026-12-30T14:26:09+00:00</updated>
+    <content type="html"><![CDATA[<p>The company's chief executive tells staff people who buy the brand's luxury bags are "crazy", prompting backlash from consumers.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/gucci-milking-customers-backlash/107546566"/>
+    <summary>The company's chief executive tells staff people who buy the brand's luxury bags are "crazy", prompting backlash from consumers.</summary>
+    <category term="Fashion Design"/>
+    <category term="Consumer Protection"/>
+    <category term="Business, Economics and Finance"/>
+    <category term="Retail Industry"/>
+    <published>2026-12-30T14:26:09+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466</id>
     <title>Russian strikes plunge parts of Ukraine into darkness before New Year truce</title>
@@ -339,32 +365,5 @@
     <category term="Religious Discrimination"/>
     <category term="Police"/>
     <published>2026-12-30T03:53:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/new-years-eve-explainer-national-fireworks-transport/107506932</id>
-    <title>Where to catch the fireworks in your city this New Year's Eve</title>
-    <updated>2026-12-30T03:02:07+00:00</updated>
-    <author>
-      <name>Ned Hammond</name>
-    </author>
-    <content type="html"><![CDATA[<p>2026 is over and Australia's 2027 is set to begin with a bang. Here's your guide to where to go, what's on offer and how to get there this New Year's Eve.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/new-years-eve-explainer-national-fireworks-transport/107506932"/>
-    <summary>2026 is over and Australia's 2027 is set to begin with a bang. Here's your guide to where to go, what's on offer and how to get there this New Year's Eve.</summary>
-    <category term="New Year"/>
-    <category term="Community and Cultural Events"/>
-    <published>2026-12-30T03:02:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/wnbl-not-affected-by-recent-refereeing-controversies/107545324</id>
-    <title>WNBL insists it is not affected by recent refereeing controversies</title>
-    <updated>2026-12-30T02:37:31+00:00</updated>
-    <content type="html"><![CDATA[<p>A WNBL bigwig believes the league's branding has not been affected by renewed uproar over officiating, urging club personnel to approach him on how they can improve the game.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/wnbl-not-affected-by-recent-refereeing-controversies/107545324"/>
-    <summary>A WNBL bigwig believes the league's branding has not been affected by renewed uproar over officiating, urging club personnel to approach him on how they can improve the game.</summary>
-    <category term="Basketball"/>
-    <category term="Sport"/>
-    <published>2026-12-30T02:37:31+00:00</published>
   </entry>
 </feed>

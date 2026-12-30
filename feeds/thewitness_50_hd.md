@@ -102,15 +102,41 @@
 ---
 ### 房協高級經理涉於太古城超市偷食物　准保釋明年2月再訊
 
-*2026-12-30 17:36｜更新：2026-12-30 17:36｜The Witness*
+*2026-12-30 17:36*
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261230101244im_/https:/thewitnesshk.com/wp-content/uploads/2026/12/0362_04_link_01-copy.jpg?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2022%2F04%2Fcropped-1.png&q=75"></div>
+
+身在現場 見證記錄
+
+Search
+
+* 2026.12.30 * 17:36
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0362_04_link_01-copy.jpg&q=75"></div>
 
 42 歲房協高級經理)涉於太古城超巿內偷竊牛扒、三文魚和牛油果等食物，被控 1 項盜竊罪，案件周三（30 日）於東區裁判法院提堂。王證瑜裁判官批准案件押後至 2027 年 2 月 16 日再訊，被告續准以現金 500 元保釋。
 
 被告胡燕姍(42 歲，報稱房協高級經理)，被控於 2026 年 8 月 13 日在太古城康怡廣場永旺百貨內偷竊 1 包西冷扒、1 盒即食海蜇、1 包湯包、1 包咖哩扎肉、1 包三文魚柳、1 個牛油果、及 1 包滷水大腸，而上述物品為永旺（香港）百貨有限公司的財產。
 
-標籤：房協高級經理、盜竊、社會、超市
+ESCC2579/2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2Felementor%2Fthumbs%2Fthumbnail_1200x900-rxn37kbm61z3prezmoj7uxzopep260tex877n5c3s8.png&q=75"></div>
+
+焦點
+
+2026.12.30
+
+最新文章
+
+最新影片
+
+報道全部免費向公眾開放，有賴讀者付費支持營運 訂閱贊助
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2022%2F04%2Fcropped-2.png&q=75"></div>
+
+由一群前法庭記者創立。在瞬息萬變的時代，我們身在香港和法庭現場，見證記錄。
+
+標籤：法庭、房協高級經理、盜竊、社會、超市
 
 
 ---
@@ -160,15 +186,43 @@
 ---
 ### 22歲男涉用假理大成績表及畢業證書　准保釋明年3月再訊
 
-*2026-12-30 16:52｜更新：2026-12-30 16:52｜The Witness*
+*2026-12-30 16:52*
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261230095540im_/https:/thewitnesshk.com/wp-content/uploads/2026/03/DSC05627-2.jpg?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2022%2F04%2Fcropped-1.png&q=75"></div>
+
+身在現場 見證記錄
+
+Search
+
+* 2026.12.30 * 16:52
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F03%2FDSC05627-2.jpg&q=75"></div>
 
 22 歲男子涉今年 7 月在香港理工大學內，使用虛假的理大成績表及畢業證書，被控一項「使用虛假文書」罪，案件周三（30 日）在九龍城裁判法院再訊。控方指需時索取律政司法律意見，申請押後至 2027 年 3 月 1 日再訊，獲署理主任裁判官鄭念慈批准，被告續准以 1 萬元保釋。
 
 被告李昊洋（22 歲，無業），被控於今年 7 月 8 日在香港理工大學李嘉誠樓 1 樓內，知道或相信有關虛假文書，即 2 頁香港理工大學學業成績表及 1 頁香港理工大學畢業證書屬虛假，而使用該等文書，意圖誘使袁雯瑛女士接受該等文書為真文書，並因接受該等文書為真文書而作出或不作某些作為，以致對香港理工大學不利 。
 
-標籤：使用虛假文書、理工大學、社會
+KCCC2207/2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2Felementor%2Fthumbs%2Fthumbnail_1200x900-rxn37kbm61z3prezmoj7uxzopep260tex877n5c3s8.png&q=75"></div>
+
+焦點
+
+2026.12.30
+
+2026.12.29
+
+最新文章
+
+最新影片
+
+報道全部免費向公眾開放，有賴讀者付費支持營運 訂閱贊助
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2022%2F04%2Fcropped-2.png&q=75"></div>
+
+由一群前法庭記者創立。在瞬息萬變的時代，我們身在香港和法庭現場，見證記錄。
+
+標籤：法庭、使用虛假文書、理工大學、社會
 
 
 ---

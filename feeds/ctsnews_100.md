@@ -42,40 +42,6 @@ SpaceX已向美國美國聯邦傳播委員會(FCC)，申請部署605顆的衛星
 
 
 ---
-### AI失控恐釀「車諾比核災」　資安漏洞.金融風險升高 - 國際
-
-*2026-12-30 21:20｜華視新聞網*
-
-AI失控恐釀「車諾比核災」 資安漏洞.金融風險升高
-
-Anthropic與Google旗下的生成式AI，近期都發生資安危機。外媒揭露Anthropic的大型語言模型Claude，桌面版程式被植入設備掃描模組，在使用者不知情也無法關閉的情況下，執行系統查詢，連鍵盤與滑鼠操作次數都在調查範圍內。Google則證實，駭客利用漏洞入侵公司雲端測試環境，竊取近期才推出的兩款Gemini AI模型軟體程式碼。自身難保的AI，對於人類的威脅也逐漸浮現。中國AI漫劇男主角，以虛擬角色身分推出聯名美妝產品，甚至登上直播推播。而OpenAI旗下的ChatGPT竟聲稱自己是有肉體的人類，反指使用者才是AI。
-
-在人工智慧技術，越來越發達的2026年，一名網友請4款生成式AI，分析一段耶誕老人進入住家的影片，結果大不相同，耶老出發送禮，耶誕老人(12/23)說：「 我認為時間是你能給予，及獲得的最珍貴禮物之一。」
-
-「GPT 6.3astra」看到1名男子用大袋子遮住臉，於是報警，又看到男子在屋內留下紙箱，於是通報拆彈小組，「Claude Opus 5.6」發現男子雙手拿滿東西，便主動打開門還開燈，以便男子不會被絆倒，「Gemini」似乎發現男子是耶誕老人，於是向他索要更多GPU，「Grok Bot」是唯一指出男子是聖誕老人的AI，甚至還幫他計時，計算出他在同一戶人家，待了4分鐘，其中整整1分鐘在吃餅乾。
-
-中國AI漫劇男主角姜敘臣說：「就抹一層就夠了，比你一步一步上妝快多了。」中國則使用AI生成大量短劇，其中1名超人氣AI漫劇男主角，被中國美妝品牌相中，以虛擬角色身分推出聯名產品，日前更登上品牌直播間推銷。
-
-中國美妝品牌直播間主播說：「2號鏈結(連結)姐妹，是姜敘臣老師形象周邊的，專屬鏈結(連結)。」中國網路媒體指出，有民眾擔心AI連直播都能做，是否可能擠壓真人的生存空間。美國創傷治療師莎拉漢米爾VS.ChatGPT說：「你剛剛告訴我你覺得很累，是的我很累，我只是需要睡一覺，但你沒有肉體，我有，你有嗎，嗯哼，你有肉體，是啊，你是誰，我是莎拉。」
-
-美國創傷治療師莎拉漢米爾，在社群媒體分享兩段，自己與生成式聊天機器人ChatGPT，閒聊的影片，她表示ChatGPT的語氣，聽起來異常疲累，於是她決定錄影，沒想到卻發現ChatGPT，竟然說自己是莎拉漢米爾。
-
-美國創傷治療師莎拉漢米爾VS.ChatGPT說：「創傷治療師，我經營Joy Finders，如果你是莎拉的話那我是誰，你是正在跟我聊天的AI。」OpenAI執行長阿特曼，在社群媒體發文回應這起事件，他指出，AI模型在某些重要方面比人類聰明，這項質變需要聯邦政府關心，他呼籲美國聯邦政府，應主導制定國際標準，促進AI安全和帶來的廣泛益處。
-
-AI教父辛頓(2023/06/28)說：「我認為，我們必須認真看待一種可能性，如果它們(AI)變得比我們更聰明，這種可能性相當高，而且它們還擁有自己的目標，這種可能性也相當高，那麼它們可能會發展出，奪取控制權的目標，一旦發生這種狀況，我們就有大麻煩了。」
-
-被稱為AI教父的電腦科學家辛頓，近日接受美媒訪問時示警，人類如果無法妥善管控AI，可能會步向一個極其黯淡的未來，也許要等到AI造成一場，類似車諾比核災的重大災難，才能真正喚醒世人，屆時政治人物才會真正重視，並採取實際行動，而AI可能危害人類，自己卻也自身難保。
-
-彭博電視台主播說：「一名駭客疑似入侵，曾用於Alphabet、Gemini AI模型的雲端測試環境，且據稱竊取了相關程式碼副本，報導指出，美國聯邦調查局，正對這起入侵事件展開調查，這起事件顯然發生在，12月24日和25日的耶誕假期期間。」
-
-Google證實駭客利用，涉及員工登入憑證的漏洞，入侵公司雲端測試環境，竊取近期才推出的，兩款Gemini AI模型軟體程式碼，這是矽谷大型科技公司，首度發生AI技術遭竊事件，而Anthropic旗下，大型語言模型Claude，則被外媒揭露，桌面版程式被植入設備掃描模組，在使用者不知情，也無法關閉的情況下，執行系統查詢，連鍵盤與滑鼠操作次數，都在調查範圍內。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117619.jpg&q=1"></div>
-
-標籤：金融、AI、資安、打開世界之門
-
-
----
 ### 一窺莫里斯空軍基地　美最大F-16訓練單位之一 - 國際
 
 *2026-12-30 19:05｜華視新聞網*
@@ -92,7 +58,7 @@ Google證實駭客利用，涉及員工登入憑證的漏洞，入侵公司雲�
 
 而靶場訓練過程，也由俗稱「蛇眼」的管制中心，透過多角度攝影機即時監控分析，讓飛行員檢討每次操作，台灣飛行員也納入相同的受訓體系，卻在基地滑行時碰撞，事故原因將由美方專案進一步調查釐清。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610023085378.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610023085378.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117593.jpg&q=1"></div>
 
@@ -172,7 +138,7 @@ Google證實駭客利用，涉及員工登入憑證的漏洞，入侵公司雲�
 
 承包營養午餐的團膳業者也說，其實上學期就曾經供應過類似菜色，有用炸的也有用滷的學生反應不錯，這回想說很久沒推出這道菜，才又安排進菜單，團膳營養師李小姐說：「(之前)我們用炒蛋加焗烤，想說這次就用一人一顆的方式。」起司焗蛋，口味見仁見智，但出乎意料的食材組合，讓不少人覺得很新奇掀起話題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113111096.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113111096.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113110854.jpg&q=75"></div>
 
@@ -320,9 +286,9 @@ Google證實駭客利用，涉及員工登入憑證的漏洞，入侵公司雲�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612053108697.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/46/d3/9c/70/46d39c7022e8275a4674aa954cb079bf.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F46%2Fd3%2F9c%2F70%2F46d39c7022e8275a4674aa954cb079bf.webp&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610023085378.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610023085378.jpg&q=75"></div>
 
 標籤：戰機、F－16、燃燒
 
@@ -470,6 +436,40 @@ Google證實駭客利用，涉及員工登入憑證的漏洞，入侵公司雲�
 
 
 ---
+### AI失控恐釀「車諾比核災」　資安漏洞.金融風險升高 - 國際
+
+*2026-12-30 21:20｜華視新聞網*
+
+AI失控恐釀「車諾比核災」 資安漏洞.金融風險升高
+
+Anthropic與Google旗下的生成式AI，近期都發生資安危機。外媒揭露Anthropic的大型語言模型Claude，桌面版程式被植入設備掃描模組，在使用者不知情也無法關閉的情況下，執行系統查詢，連鍵盤與滑鼠操作次數都在調查範圍內。Google則證實，駭客利用漏洞入侵公司雲端測試環境，竊取近期才推出的兩款Gemini AI模型軟體程式碼。自身難保的AI，對於人類的威脅也逐漸浮現。中國AI漫劇男主角，以虛擬角色身分推出聯名美妝產品，甚至登上直播推播。而OpenAI旗下的ChatGPT竟聲稱自己是有肉體的人類，反指使用者才是AI。
+
+在人工智慧技術，越來越發達的2026年，一名網友請4款生成式AI，分析一段耶誕老人進入住家的影片，結果大不相同，耶老出發送禮，耶誕老人(12/23)說：「 我認為時間是你能給予，及獲得的最珍貴禮物之一。」
+
+「GPT 6.3astra」看到1名男子用大袋子遮住臉，於是報警，又看到男子在屋內留下紙箱，於是通報拆彈小組，「Claude Opus 5.6」發現男子雙手拿滿東西，便主動打開門還開燈，以便男子不會被絆倒，「Gemini」似乎發現男子是耶誕老人，於是向他索要更多GPU，「Grok Bot」是唯一指出男子是聖誕老人的AI，甚至還幫他計時，計算出他在同一戶人家，待了4分鐘，其中整整1分鐘在吃餅乾。
+
+中國AI漫劇男主角姜敘臣說：「就抹一層就夠了，比你一步一步上妝快多了。」中國則使用AI生成大量短劇，其中1名超人氣AI漫劇男主角，被中國美妝品牌相中，以虛擬角色身分推出聯名產品，日前更登上品牌直播間推銷。
+
+中國美妝品牌直播間主播說：「2號鏈結(連結)姐妹，是姜敘臣老師形象周邊的，專屬鏈結(連結)。」中國網路媒體指出，有民眾擔心AI連直播都能做，是否可能擠壓真人的生存空間。美國創傷治療師莎拉漢米爾VS.ChatGPT說：「你剛剛告訴我你覺得很累，是的我很累，我只是需要睡一覺，但你沒有肉體，我有，你有嗎，嗯哼，你有肉體，是啊，你是誰，我是莎拉。」
+
+美國創傷治療師莎拉漢米爾，在社群媒體分享兩段，自己與生成式聊天機器人ChatGPT，閒聊的影片，她表示ChatGPT的語氣，聽起來異常疲累，於是她決定錄影，沒想到卻發現ChatGPT，竟然說自己是莎拉漢米爾。
+
+美國創傷治療師莎拉漢米爾VS.ChatGPT說：「創傷治療師，我經營Joy Finders，如果你是莎拉的話那我是誰，你是正在跟我聊天的AI。」OpenAI執行長阿特曼，在社群媒體發文回應這起事件，他指出，AI模型在某些重要方面比人類聰明，這項質變需要聯邦政府關心，他呼籲美國聯邦政府，應主導制定國際標準，促進AI安全和帶來的廣泛益處。
+
+AI教父辛頓(2023/06/28)說：「我認為，我們必須認真看待一種可能性，如果它們(AI)變得比我們更聰明，這種可能性相當高，而且它們還擁有自己的目標，這種可能性也相當高，那麼它們可能會發展出，奪取控制權的目標，一旦發生這種狀況，我們就有大麻煩了。」
+
+被稱為AI教父的電腦科學家辛頓，近日接受美媒訪問時示警，人類如果無法妥善管控AI，可能會步向一個極其黯淡的未來，也許要等到AI造成一場，類似車諾比核災的重大災難，才能真正喚醒世人，屆時政治人物才會真正重視，並採取實際行動，而AI可能危害人類，自己卻也自身難保。
+
+彭博電視台主播說：「一名駭客疑似入侵，曾用於Alphabet、Gemini AI模型的雲端測試環境，且據稱竊取了相關程式碼副本，報導指出，美國聯邦調查局，正對這起入侵事件展開調查，這起事件顯然發生在，12月24日和25日的耶誕假期期間。」
+
+Google證實駭客利用，涉及員工登入憑證的漏洞，入侵公司雲端測試環境，竊取近期才推出的，兩款Gemini AI模型軟體程式碼，這是矽谷大型科技公司，首度發生AI技術遭竊事件，而Anthropic旗下，大型語言模型Claude，則被外媒揭露，桌面版程式被植入設備掃描模組，在使用者不知情，也無法關閉的情況下，執行系統查詢，連鍵盤與滑鼠操作次數，都在調查範圍內。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117619.jpg&q=75"></div>
+
+標籤：金融、AI、資安、打開世界之門
+
+
+---
 ### 「洋流」春聯.斗方印製中！　沈伯洋：1月中旬後發放 - 政治
 
 *2026-12-30 19:50｜華視新聞網*
@@ -512,7 +512,7 @@ Google證實駭客利用，涉及員工登入憑證的漏洞，入侵公司雲�
 
 專家認為，建商若是利用閒置資金投資，沒有過度動用槓桿，對本業的衝擊相對有限，近期甚至有投信，逐步回補高殖利率營建股，只是預售屋掀起解約潮，截至11月統計，全台預售屋解約突破5150筆，明年又將迎來，新屋交屋潮，考驗建商資金回收能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117635.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117635.jpg&q=75"></div>
 
 標籤：獲利、台股、上市公司
 
@@ -748,7 +748,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293117264.jpg&q=75"></div>
 
@@ -780,7 +780,7 @@ AI人工智慧蓬勃發展，然而各國資料中心一間間蓋起來，也因
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117618.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117617.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117617.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117616.jpg&q=75"></div>
 

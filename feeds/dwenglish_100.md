@@ -1,3 +1,23 @@
+### Trump has 'strong feeling' Putin wants to end war in Ukraine
+
+*2026-12-30 14:33*
+
+Ahead of a planned two-day holiday truce, Ukraine and Russia have exchanged heavy strikes — and hundreds of prisoners. And US President Trump says he has spoken to his Russian counterpart about the war.
+
+標籤：News
+
+
+---
+### Russia and Ukraine POW exchange underway in Belarus
+
+*2026-12-30 14:22*
+
+The US-brokered exchange ahead of New Year's Eve is taking place in Belarus.
+
+標籤：News
+
+
+---
 ### US strikes on Cuba draw African criticism
 
 *2026-12-30 13:29*
@@ -18,7 +38,7 @@ The US-born pontiff asked to keep the Cuban people and their struggle in mind af
 
 
 ---
-### How Pakistani music transcends political borders
+### Pakistan's music finds listeners beyond political borders
 
 *2026-12-30 12:51*
 
@@ -173,16 +193,6 @@ The US attack on Cuba has opened up a new phase in the ongoing conflict between 
 *2026-12-29 20:04*
 
 Chemistry academic Radomir Saicic was the clear winner of Serbia's presidential election. Now, the student-led protest movement faces its first real test: government.
-
-標籤：World
-
-
----
-### Can Iraq's crackdown on Kataib Hezbollah help Lebanon?
-
-*2026-12-29 17:33*
-
-In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?
 
 標籤：World
 
@@ -753,16 +763,6 @@ Brussels is strengthening the link between preferential trade access and human r
 *2026-12-15 13:59*
 
 Saturday's deadly blast in Baric has exposed the vulnerabilities of Serbia's defense industry and the challenges facing a country whose longtime rulers have been voted out but whose new leaders have yet to take power.
-
-標籤：World
-
-
----
-### India-EU trade deal: The real test begins for Indian firms
-
-*2026-12-15 13:22*
-
-Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27-nation EU that could transform how India and Europe do business. But can Indian businesses seize the opportunity?
 
 標籤：World
 
