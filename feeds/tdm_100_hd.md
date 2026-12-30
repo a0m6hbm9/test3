@@ -1,3 +1,29 @@
+### 警方料除夕倒數後琴岸現大量通關人流
+
+*2026-12-30 10:42｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb9b3309b259bb25b429720baa1003b88.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5a820508ac25c3b041cb809840ae36d9.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F32588ac00e287ff313b98981ffa4c1b6.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F77a2e0562890abb473105e76ae734441.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3df99caf4c2e98de770edd64188d8434.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0670d4935af5396d28fbf574d58159df.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F66f758ad50301885dd5edf062541db67.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd2869ea7f532313f57f4672ce14451eb.jpg&q=75"></div>
+
+(澳門電台消息) 治安警預計，除夕夜 (12月31日) 各區舉行的跨年倒數慶祝活動，將吸引大批人參與，其中在倒數活動結束後，元旦日 (2027年 1月 1日) 凌晨 1時至 4時橫琴口岸將出現大量通關人流，屆時將按實際情況實施人潮管制措施，呼籲市民和旅客提前瀏覽“出入境事務站實時資訊平台”，選擇合適的口岸通關，符合條件的通關人士可選擇經青茂口岸離澳。警方已做好警務部署，將加派警力於市面維持秩序。
+
+治安警又稱，倒數活動周邊將實施多項臨時封路及交通管制措施。其中路氹金光大道除夕夜晚上 8時至翌日凌晨 4時實施行人管制、晚上 9時至翌日凌晨 4時實施車輛限制通行及封路措施；西灣湖和氹仔嘉模一帶部分路段亦限制車輛通行。 (何霆軒 雷翠雲)
+
+
+---
 ### 【除夕倒數後料橫琴口岸現大量通關人流】梁文昌視察跨年活動安保與口岸部署
 
 *2026-12-30 13:32｜澳廣視 TDM（澳門廣播電視）*
@@ -78,29 +104,23 @@
 
 
 ---
-### 警方料除夕倒數後琴岸現大量通關人流
+### 澳門除夕倒數演唱會料8000人參與
 
-*2026-12-30 10:42｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-30 12:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb9b3309b259bb25b429720baa1003b88.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb42e860a118d51c1deab1361e155c3fd.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5a820508ac25c3b041cb809840ae36d9.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2bdef9d5a3714ce39b4a8e1155676684.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F32588ac00e287ff313b98981ffa4c1b6.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdf7e7037ad4c894c7342074259f7f787.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F77a2e0562890abb473105e76ae734441.jpg&q=75"></div>
+(澳門電台消息) 澳門除夕倒數演唱會明日( 31日) 晚上 10時在西灣湖廣場舉行，澳廣視將現場直播，主辦活動的文化體育局舉行拜神儀式，祈求演出順利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3df99caf4c2e98de770edd64188d8434.jpg&q=75"></div>
+文體局代局長蔡健龍受訪時表示，澳門除夕倒數演唱會預計約有 8,000名觀眾入場，與往年相若，當局已與交通事務局及治安警察局充分溝通，協調周邊人流及交通管制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0670d4935af5396d28fbf574d58159df.jpg&q=75"></div>
+明晚各區亦舉行不同的倒數活動，包括氹仔龍環葡韻，蔡健龍呼籲市民配合政府的人流疏導及交通管制措施，避免人潮過度聚集。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F66f758ad50301885dd5edf062541db67.jpg&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d2869ea7f532313f57f4672ce14451eb.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 治安警預計，除夕夜 (12月31日) 各區舉行的跨年倒數慶祝活動，將吸引大批人參與，其中在倒數活動結束後，元旦日 (2027年 1月 1日) 凌晨 1時至 4時橫琴口岸將出現大量通關人流，屆時將按實際情況實施人潮管制措施，呼籲市民和旅客提前瀏覽“出入境事務站實時資訊平台”，選擇合適的口岸通關，符合條件的通關人士可選擇經青茂口岸離澳。警方已做好警務部署，將加派警力於市面維持秩序。
-
-治安警又稱，倒數活動周邊將實施多項臨時封路及交通管制措施。其中路氹金光大道除夕夜晚上 8時至翌日凌晨 4時實施行人管制、晚上 9時至翌日凌晨 4時實施車輛限制通行及封路措施；西灣湖和氹仔嘉模一帶部分路段亦限制車輛通行。 (何霆軒 雷翠雲)
+澳門除夕倒數演唱會包括有內地及港澳歌手表演，與市民迎接新一年，現場不設物品寄存，進入場地前須經保安檢查，禁止攜帶大型體積物品、玻璃瓶、膠樽、保溫瓶、罐裝物品等進場，會場一帶將實施封路及交通管制。(黃偉昌 黃翠婷)
 
 
 ---
@@ -188,7 +208,7 @@
 
 
 ---
-### 安理會商討古巴局勢 中俄譴責美襲古巴
+### 聯合國緊急會議中俄等譴責美襲古巴
 
 *2026-12-30 13:31｜澳廣視 TDM（澳門廣播電視）*
 
@@ -216,6 +236,72 @@
 
 
 ---
+### 首批澳門食材“一碼通關溯源”輸橫琴
+
+*2026-12-30 15:19｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F887c6257270159ae9027d07b4c13f3c1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F12d856350d894715e8667b9829bbb4ba.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa39d662c0d03f06d508afb707efd7573.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1c3cbe6fe56baf39af96175f77832502.jpg&q=75"></div>
+
+(澳門電台消息) 首批納入“特定區域+特定主體+特定品類”協同管理模式的澳門食品食材，今日(30日)以“一碼通關溯源”方式運輸至橫琴粵澳深度合作區，標誌著琴澳食品安全監管規則銜接新舉措正式落地。
+
+這批澳門食材包括奶製品、罐頭魚類、調味醬汁及意粉等，外包裝均貼有琴澳通認的專屬二維碼，實現從來源前置檢查、檢驗檢疫結果採信、通關查驗至入區分撥的全程可溯管理。貨車抵達橫琴口岸後獲海關“優先查驗”及“抽樣後放行”等通關便利，隨後由指定分撥企業運送至深合區倉庫，並配送至區內餐飲場所，即日完成全鏈條核查。
+
+拱北海關、深合區執委會與澳門市政署今年(2026年) 6月簽署合作安排，透過對合資格企業及民生食材實施“白名單”管理及“集中申報”，壓縮通關時間及物流成本，助力澳門食品產業拓展橫琴市場。 (李芬艷 黃翠婷)
+
+
+---
+### 公建局網頁增“即將公開招標項目”欄目
+
+*2026-12-30 15:16｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc71f657e9a39e856e3dc83a85c6e2b14.jpg&q=75"></div>
+
+(澳門電台消息) 公共建設局在官方網頁新增“即將公開招標項目”欄目，列出未來計劃公開招標的工程或服務項目，進一步提升公共工程招標資訊的透明度及便於業界提前規劃。
+
+當局稱，有關項目的招標文件、開標日期、施工期或服務期等詳情，將於招標期間在網頁及公共採購網站公佈，並以正式刊登的招標文件為準。有興趣競投者屆時可於網頁瀏覽或購買標書文件，亦可到公建局取得或購買標書文件。(蔡宛凌 李芬艷)
+
+
+---
+### 高岸聲促訂量化路徑提升非博增加值佔比
+
+*2026-12-30 14:47｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2f00b29c36e5475ed44fbe31564f4ad2.jpeg&q=75"></div>
+
+(澳門電台消息) 議員高岸聲提出書面質詢，促請特區政府訂定量化路徑以提升非博彩業增加值佔比，為 2027年至 2030年訂立非博彩業增加值佔比的逐年預期區間，作為年度參照基準，推進非博彩業增加值佔比在 2030年達至約 60%，並研究建立年度檢視與中期評估安排。
+
+高岸聲指出，2025年非博彩業增加值佔比由 2024年的 56.7%回落至 55.4%，與“三五”規劃確立的大約 60%的目標差距擴大。他又認為總額 7,000多億元的財政儲備，尚存相當規模的儲備資源可用於支撐中長期產業結構調整，質詢政府研究在“績效導向”原則下，明確政府引導基金後續注資規模、投資方向與非博彩佔比推進情況的對接安排。 (李芬艷 黃翠婷)
+
+
+---
+### 英超曼城作客愛華頓互交白卷
+
+*2026-12-30 14:17｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F22358befaa1cf5c442c893d18eeafc86.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F414e189244b9f2075c6f2aed769719ab.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8385329dc845f3951eeecefd89e98709.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F28e974ed6ac5b1ca0d7cb02cb5f399a9.jpg&q=75"></div>
+
+(澳門電台消息) 英超聯賽，曼城作客愛華頓 0:0互交白卷。首度正選上陣的門將路爾尼連環撲救，助曼城力保不失，賽後 18戰積 35分續居次席，落後踢少一場的榜首阿仙奴 3分。
+
+其餘賽事，白禮頓作客逼和熱刺 1:1，以 34分暫列第三。列斯聯有史達治梅開二度，作客 5球淨勝侯城，升上第四。
+
+葡超方面，賓菲加主場 3:1擊敗士砵亭，賽後 16戰有 43分繼續排第二，落後榜首波圖 3分。
+
+NBA常規賽，奧克拉荷馬雷霆主場贏密爾沃基公鹿 116:104，取得四連勝，傷癒復出的阿歷山大轟入 40分。聖安東尼奧馬刺在雲班亞馬帶領下，作客 123:104擊敗孟菲斯灰熊，拿下六連勝。阿特蘭大鷹靠亞歷山大獲加末節獨取 17分，主場險勝芝加哥公牛 112:111。 (何嘉敏 鄭婉英)
+
+
+---
 ### 大橋珠岸元旦假期料迎通關高峰
 
 *2026-12-30 13:35｜澳廣視 TDM（澳門廣播電視）*
@@ -232,7 +318,7 @@
 
 
 ---
-### 金正恩︰對特朗普仍有好感 若撤敵對政策可相處
+### 金正恩稱朝鮮擁核地位不可逆
 
 *2026-12-30 13:30｜澳廣視 TDM（澳門廣播電視）*
 
@@ -261,6 +347,16 @@
 兩架戰機相撞後起火，冒出大量黑煙。事發在美國當地周二中午，台灣當局指，兩架分別單座及雙座的F-16戰機在亞利桑那州圖森國際機場執行例行訓練期間，在地面滑行時發生碰撞起火，機體受損。
 
 據了解，當時控制塔指示前方的F-16戰機停下，以避讓另一架起降中的飛機，導致後方的F-16戰機撞上前方戰機的機尾。據報後方戰機由美方飛行員駕駛，連同前方戰機機師，涉事三名飛行員全部安全逃生。
+
+
+---
+### NBA：安東尼戴維斯由巫師交易至勇士
+
+*2026-12-30 13:30｜澳廣視 TDM（澳門廣播電視）*
+
+NBA球星安東尼戴維斯，由華盛頓巫師交易至金州勇士。
+
+勇士同巫師達成重磅交易，勇士送出迪利蒙格連、慕迪和波辛基斯，以及一個2032年無保護首輪選秀權，換來十屆全明星中鋒安東尼戴維斯，這位三十三歲內線球星，與居里曾代表美國出戰巴黎奧運，並奪得金牌，當時教練正是勇士主帥史提夫卡爾，安東尼戴維斯近兩年多次轉隊，去年二月由湖人交易至獨行俠，為湖人換來當錫，其後再透過多人交易至巫師，如今重返西岸，安東尼戴維斯曾協助湖人贏得2020年總冠軍，至於迪利蒙格連與效力十四年的勇士分道揚鑣，期間協助球隊贏得四次總冠軍，而安東尼戴維斯有望在周日，勇士主場對籃網的比賽中迎來首秀
 
 
 ---
@@ -311,26 +407,6 @@
 雙方今場三次打成平手，五次互換領先，團隊命中率亦差不多，費倫巴治有五成六，彭拿典奈高斯有六成一，關鍵在於尾段，費倫巴治頂著對方反撲，最終險勝76比72，成功保持主場不敗之身，排聯賽榜第二，彭拿典奈高斯則跌至第五。
 
 至於橙衫的華倫西亞作客對巴斯干尼亞，上演西班牙內訌戰，華倫西亞開局主導形勢，上半場打出一段24比4攻勢，半場領先55比32，雖然巴斯干尼亞有費斯治挺身而出，交出22分，一度收窄至個位數差距，但始終未能反敗為勝，華倫西亞四人得分上雙下，贏105比93，排第三位，巴斯干尼亞排倒數第四。
-
-
----
-### 澳門除夕倒數演唱會料8000人參與
-
-*2026-12-30 12:45｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b42e860a118d51c1deab1361e155c3fd.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2bdef9d5a3714ce39b4a8e1155676684.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/df7e7037ad4c894c7342074259f7f787.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 澳門除夕倒數演唱會明日( 31日) 晚上 10時在西灣湖廣場舉行，澳廣視將現場直播，主辦活動的文化體育局舉行拜神儀式，祈求演出順利。
-
-文體局代局長蔡健龍受訪時表示，澳門除夕倒數演唱會預計約有 8,000名觀眾入場，與往年相若，當局已與交通事務局及治安警察局充分溝通，協調周邊人流及交通管制。
-
-明晚各區亦舉行不同的倒數活動，包括氹仔龍環葡韻，蔡健龍呼籲市民配合政府的人流疏導及交通管制措施，避免人潮過度聚集。
-
-澳門除夕倒數演唱會包括有內地及港澳歌手表演，與市民迎接新一年，現場不設物品寄存，進入場地前須經保安檢查，禁止攜帶大型體積物品、玻璃瓶、膠樽、保溫瓶、罐裝物品等進場，會場一帶將實施封路及交通管制。(黃偉昌 黃翠婷)
 
 
 ---
@@ -520,7 +596,7 @@
 
 *2026-12-30 08:44｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d3a7b8f9e5cd2182b596e71981a44f15.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd3a7b8f9e5cd2182b596e71981a44f15.jpg&q=75"></div>
 
 (澳門電台消息) 民航局宣布明日(31日)至元旦凌晨，分別在澳門半島及路氹金光大道一帶實施無人機禁飛措施，以確保除夕倒數活動順利舉行。
 
@@ -1499,67 +1575,3 @@
 (澳門電台消息) 在北京，外交部舉行例行記者會，發言人毛寧在會上表示，針對美國對古巴發動打擊，中方第一時間闡明嚴正立場。包括拉美國家在內的許多國家都公開譴責美國動武。美方應當立即停止對古巴的軍事行動，停止一切形式的脅迫施壓，避免將局勢推向更加危險的境地，損害拉美和加勒比的和平區地位。
 
 另外，毛寧介紹瀾湄合作第五次領導人會議時稱，會議週一 (28日)在廣西舉行，與會領導人一致認為瀾湄合作已成為最具活力、最富成果的區域合作機制之一，切實助力流域國家經濟發展。中方願同各方一道，啟動制定瀾湄合作第 3個 5年行動計劃，加快打造“瀾湄合作 2.0”，建設具有韌性的瀾湄流域經濟發展帶。(李美琪 黃彩嬋)
-
-
----
-### 日本南部列車與汽車相撞列車司機送院
-
-*2026-12-29 15:45｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F482709b91c6e2601c8ef33f1ddedb911.jpg&q=75"></div>
-
-(澳門電台消息) 日本南部高松市有列車和汽車相撞，列車司機送院，事故導致相關鐵路段一度停運。
-
-日本放送協會報道，事發於今日(29日)上午，香川縣宇多津開往高松的特急列車在高松市一處鐵路道口與 1輛汽車相撞。消防部門稱，汽車損毀嚴重，司機在事發前已離開車輛，未有受傷。列車上有乘客及列車服務員共20多人。警方正調查事故具體情況。
-
-受事故影響，香川縣高松站和坂出站之間的雙向列車停駛，至當地下午 3時許復運。(鄭婉英 黃彩嬋)
-
-
----
-### 六王表演賽：迪祖高域擊敗薛華利夫首入決賽
-
-*2026-12-29 15:36｜澳廣視 TDM（澳門廣播電視）*
-
-在沙特阿拉伯上演的六王大滿貫網球表演賽，塞爾維亞的迪祖高域直落兩盤擊敗德國的薛華利夫，首度晉身決賽
-
-綠衫的迪祖高域，四強對世界第一的薛華利夫，首盤打成均勢，多次到網前得分，率先打破對手發球局，薛華利夫接發球出界，迪祖高域首盤贏6比3，三十九歲的迪祖高域，繼續追求個人第25座大滿貫錦標，表示這項賽事今年改為年底舉行，是明年新賽季很好的熱身機會，第二盤繼續採用多變打法壓制薛華利夫，又一次網前截擊得分，加上薛華利夫比賽期間，似乎受到背部不適影響，最終迪祖高域再贏6比4，直落兩盤勝出，首次躋身這項賽事決賽，與灰衫意大利的梅斯迪爭冠軍，梅斯迪在四強面對西班牙的艾卡拿斯，打出爆冷賽果，梅斯迪全場沒有面臨破發危機，發球局亦僅失10分，結果以6比4和7比5擊敗艾卡拿斯，晉身決賽
-
-
----
-### 悅居及樂居停車場24小時收費上限延續
-
-*2026-12-29 15:32｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F25af53023ba80d2184f7fdb04b484562.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdfc5fbaaa76e1a18067a1c7c53de1368.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe218f6bcdd885a717a856463381af8aa.jpg&q=75"></div>
-
-(澳門電台消息) 都更公司表示，黑沙環 P地段暫住房“悅居”及“樂居”泊車收費上限優惠延續，直至另行通知。
-
-“悅居”及“樂居”9月起推行每 24小時收費上限，原定至年底結束，都更公司稱，延續有關泊車優惠，進一步鼓勵駕駛者使用停車場設施。輕型汽車每連續停泊 24小時收費上限維持 60元，電單車 15元，當連續停泊逾 24小時，系統自動重新計費，最多可連續享 8日優惠，連續停泊第 9日起，將按每半小時標準收費。 (梁舒婷 雷翠雲)
-
-
----
-### 地鋪工傷事故2人送院治理
-
-*2026-12-29 15:29｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3770553432896ce7fc1c5baa714aa6ff.jpg&q=75"></div>
-
-(澳門電台消息) 姑娘街有地鋪發生工傷事故，2名本地男子受傷送院。
-
-事發於中午時段，消防稱，2名男工人搬運機器期間，機器翻側引致受傷，2人分別腿部、手及胸口受傷，均情況穩定，送往鏡湖醫院治理，事件已通知勞工局。 (黃翠婷 雷翠雲)
-
-
----
-### 美國將長鑫存儲移出涉軍企業名單
-
-*2026-12-29 15:28｜澳廣視 TDM（澳門廣播電視）*
-
-美國國防部將中國晶片製造商長鑫存儲移出被認定為中國軍事企業的名單。
-
-美國聯邦公報當地周一公布，指這次決定是為了遵守美國上訴法院今年八月就另一間中國企業禾賽科技控告國防部的裁決。當時禾賽科技不服被列入名單，法院認定五角大樓，未有提供抗辯機會，便將企業列入名單，屬侵犯憲法保障的正當程序權利。長鑫存儲其後以相似原因入稟控告國防部。
-
-公告指這次決定不影響後續行動，將保留重新將長鑫存儲列入名單的權利。

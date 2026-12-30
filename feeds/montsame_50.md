@@ -1,8 +1,60 @@
+### 英泰斯国际事务所年度专属客户会议圆满举行
+
+*2026-12-18 13:28｜Munkhtuul Banzragch*
+
+<div align="center"><img src="https://i0.wp.com/montsame.mn/cn/share-image?w=800&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托12月18日电， 专门为在蒙古国经营的外国投资者，特别是中国投资者及企业提供税务、财务、会计及法律专业咨询和综合服务的“英泰斯国际事务所 ”公司，今天在乌兰巴托市“Polaris”综合大楼召开年度工作总结会议。
+
+此次年度总结会议旨在全面总结公司过去一年的经营与业务开展情况，明确未来的发展目标和规划，同时进一步提升面向客户的服务质量与服务水平。
+
+英泰斯国际事务所执行经理朝·萨仁其目格接受本报记者采访时说， “今年，建立了一个专门用于与客户交流和交换资料的线上平台。通过这个平台，我们可以与客户及时沟通，交换原始凭证、财务资料以及其他业务文件。现在有了这个线上平台，客户与我们之间的信息交流更加便捷，也有助于提高日常业务处理效率。
+
+自公司成立以来，目前我们已经为约30家中国企业提供服务。同时，也已经取得ISO国际标准相关认证，并按照相关标准不断完善内部管理制度。
+
+今年，我们开始与国际专业服务机构建立合作关系，其中包括利安达国际（Reanda International）和SW国际等机构。我们希望通过与这些国际专业机构合作，进一步整合各方资源，提升公司的专业服务能力。随着国际合作的不断深入，我们希望能够依托合作伙伴的全球业务网络，逐步走向国际市场。
+
+蒙古国目前面临劳动力短缺的问题，尤其是会计、审计等专业领域的人才相对不足。因此，我们开始探索将人工智能技术应用于公司的日常业务和各项工作流程，希望通过AI辅助员工处理部分工作任务，优化业务流程，提高整体工作效率。根据我们目前的实践和初步评估，在引入人工智能工具后，部分员工的工作效率有望提升55%以上。
+
+中资企业很缺乏既具备中文沟通能力，又拥有扎实会计、财务专业知识的人才。因此，我们明年开展中文财务人才培养和专业培训工作。
+
+我们希望成为连接蒙古国与中国投资及商业合作的重要桥梁。由于我们熟悉中国的商业文化、企业经营方式和沟通习惯，同时也了解蒙古国的法律法规、财税制度及市场环境，因此能够更好地理解中国投资者的实际需求。
+
+中国路桥工程有限责任公司蒙古代表处财务经理徐国华说，“我们与英泰斯事务所合作已有一年左右的时间，双方于去年年底开始建立合作关系。自合作以来，该事务所在财务方面为我们提供了很多帮助，使我们的财务工作更加顺畅，工作效率也得到了明显提升。我们对双方的合作非常满意，也期待未来能够继续保持良好的合作关系。”
+
+蒙古九岭国际有限责任公司夏琼 女士说 ，“ 我对英泰斯事务所提供的服务非常满意。尤其是与我们对接的会计人员，工作认真负责，具有很强的责任心。由于我个人在财务方面的经验相对有限，在工作中遇到不熟悉或难以解决的问题时，都会向他们寻求帮助。他们总能及时、迅速地给予专业解答，为我们的日常工作提供了很大帮助。”
+
+兴瑞盛有限责任公司陈艳石 先生说，“我们公司进入蒙古市场已有三年左右，主要从事矿山行业相关业务。我们与英泰斯事务所自2023年起建立合作关系，至今已有三年左右。在这段时间里，双方携手发展、共同进步，既见证了彼此的成长，也实现了互利共赢。
+
+英泰斯事务所为我们提供了非常大的帮助，尤其是在财务管理方面。他们帮助我们规范公司账务，有效防范和规避了在蒙古国经营过程中可能面临的各类财务风险，使我们的财务管理工作更加规范，也更加符合蒙古国相关法律法规的要求。
+
+我们始终希望能够遵循蒙古国法律法规，在当地踏踏实实地开展经营活动。英泰斯事务所的专业服务为我们实现这一目标提供了有力支持。我们希望未来能够继续保持良好的合作关系，在现有基础上进一步深化合作，实现优势互补、共同成长，在蒙古市场取得更好的发展。”
+
+此次活动最后，中国路桥工程有限责任公司蒙古代表处荣获“英泰斯国际事务所年度最佳客户奖”，以表彰其在过去一年与公司建立的良好合作关系。
+
+
+---
+### 今天是恢复民族自由和独立日
+
+*2026-12-29 02:13｜lkhavgadulam*
+
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/CKAaGetbbG2Ymd6Y3?w=800&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托2026年12月29日电， 今天迎来了恢复民族自由与独立这一历史性纪念日。
+
+1911年白雌猪年（辛亥年）仲冬之月初九，即公历1911年12月29日，蒙古人民彻底结束了满族统治下的清朝在蒙古国历史上长达200多年的统治，宣布恢复国家独立。
+
+这一天，蒙古人民尊奉第八世哲布尊丹巴呼图克图为蒙古国政教合一的君主，尊立为拥有至高无上权力的蒙古大汗，并向其呈献国家印玺、国旗、册封文书及其他礼仪尊荣。同时，作出成立由五个部组成的政府的历史性决定，建立了独立的博克多汗国。
+
+1911年民族自由革命奠定了蒙古民族复兴的开端，是拥有悠久国家传统的蒙古国人民历史上的特殊篇章，也是值得后世引以为豪、永远铭记的历史事件。这场民族自由革命实现了蒙古人数十年来恢复独立自主国家的不懈愿望和顽强斗争，开启了民族意识的伟大觉醒，并为1921年人民革命奠定了现实基础。
+
+
+---
 ### 蒙古国本周活动目录
 
 *2026-12-21 08:08｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FdACiWiPmrgpDE2Cr8&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/dACiWiPmrgpDE2Cr8?w=800&ssl=1&quality=70"></div>
 
 蒙通社乌兰巴托12月21日电， 将于2026年12月21日至12月27日举行的活动目录：
 
@@ -36,59 +88,17 @@
 
 
 ---
-### 英泰斯国际事务所年度专属客户会议圆满举行
+### 第十世哲布尊丹巴呼图克图被尊奉为蒙古国佛教领袖，并举行坐床典礼
 
-*2026-12-18 13:28｜Munkhtuul Banzragch*
+*2026-12-30 03:43｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWjCHgPWejDiHb1wms888g939740160_122249868908108374_7469585666467002814_n.jpg&q=75"></div>
+蒙通社乌兰巴托12月30日电，2026年12月29日，第十世哲布尊丹巴呼图克图被尊奉为蒙古国佛教领袖，并在蒙古国佛教中心——甘丹寺举行了隆重的坐床仪式。 正式开始履行宗教职责的第十世哲布尊丹巴呼图克图...
 
-蒙通社乌兰巴托12月18日电， 专门为在蒙古国经营的外国投资者，特别是中国投资者及企业提供税务、财务、会计及法律专业咨询和综合服务的“英泰斯国际事务所 ”公司，今天在乌兰巴托市“Polaris”综合大楼召开年度工作总结会议。
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/7NygK4mgXHB3ywEow?w=800&ssl=1&quality=75"></div>
 
-此次年度总结会议旨在全面总结公司过去一年的经营与业务开展情况，明确未来的发展目标和规划，同时进一步提升面向客户的服务质量与服务水平。
+2026年12月29日，第十世哲布尊丹巴呼图克图被尊奉为蒙古国佛教领袖，并在蒙古国佛教中心——甘丹寺举行了隆重的坐床典礼。
 
-英泰斯国际事务所执行经理朝·萨仁其目格接受本报记者采访时说， “今年，建立了一个专门用于与客户交流和交换资料的线上平台。通过这个平台，我们可以与客户及时沟通，交换原始凭证、财务资料以及其他业务文件。现在有了这个线上平台，客户与我们之间的信息交流更加便捷，也有助于提高日常业务处理效率。
-
-自公司成立以来，目前我们已经为约30家中国企业提供服务。同时，也已经取得ISO国际标准相关认证，并按照相关标准不断完善内部管理制度。
-
-今年，我们开始与国际专业服务机构建立合作关系，其中包括利安达国际（Reanda International）和SW国际等机构。我们希望通过与这些国际专业机构合作，进一步整合各方资源，提升公司的专业服务能力。随着国际合作的不断深入，我们希望能够依托合作伙伴的全球业务网络，逐步走向国际市场。
-
-蒙古国目前面临劳动力短缺的问题，尤其是会计、审计等专业领域的人才相对不足。因此，我们开始探索将人工智能技术应用于公司的日常业务和各项工作流程，希望通过AI辅助员工处理部分工作任务，优化业务流程，提高整体工作效率。根据我们目前的实践和初步评估，在引入人工智能工具后，部分员工的工作效率有望提升55%以上。
-
-中资企业很缺乏既具备中文沟通能力，又拥有扎实会计、财务专业知识的人才。因此，我们明年开展中文财务人才培养和专业培训工作。
-
-我们希望成为连接蒙古国与中国投资及商业合作的重要桥梁。由于我们熟悉中国的商业文化、企业经营方式和沟通习惯，同时也了解蒙古国的法律法规、财税制度及市场环境，因此能够更好地理解中国投资者的实际需求。
-
-中国路桥工程有限责任公司蒙古代表处财务经理徐国华说，“我们与英泰斯事务所合作已有一年左右的时间，双方于去年年底开始建立合作关系。自合作以来，该事务所在财务方面为我们提供了很多帮助，使我们的财务工作更加顺畅，工作效率也得到了明显提升。我们对双方的合作非常满意，也期待未来能够继续保持良好的合作关系。”
-
-蒙古九岭国际有限责任公司夏琼 女士说 ，“ 我对英泰斯事务所提供的服务非常满意。尤其是与我们对接的会计人员，工作认真负责，具有很强的责任心。由于我个人在财务方面的经验相对有限，在工作中遇到不熟悉或难以解决的问题时，都会向他们寻求帮助。他们总能及时、迅速地给予专业解答，为我们的日常工作提供了很大帮助。”
-
-兴瑞盛有限责任公司陈艳石 先生说，“我们公司进入蒙古市场已有三年左右，主要从事矿山行业相关业务。我们与英泰斯事务所自2023年起建立合作关系，至今已有三年左右。在这段时间里，双方携手发展、共同进步，既见证了彼此的成长，也实现了互利共赢。
-
-英泰斯事务所为我们提供了非常大的帮助，尤其是在财务管理方面。他们帮助我们规范公司账务，有效防范和规避了在蒙古国经营过程中可能面临的各类财务风险，使我们的财务管理工作更加规范，也更加符合蒙古国相关法律法规的要求。
-
-我们始终希望能够遵循蒙古国法律法规，在当地踏踏实实地开展经营活动。英泰斯事务所的专业服务为我们实现这一目标提供了有力支持。我们希望未来能够继续保持良好的合作关系，在现有基础上进一步深化合作，实现优势互补、共同成长，在蒙古市场取得更好的发展。”
-
-此次活动最后，中国路桥工程有限责任公司蒙古代表处荣获“英泰斯国际事务所年度最佳客户奖”，以表彰其在过去一年与公司建立的良好合作关系。
-
-
----
-### 蒙古国国家队运动员2026年共获得165枚奖牌
-
-*2026-12-22 03:05｜lkhavgadulam*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ff9MCPQtQXZq8x56vA&q=75"></div>
-
-蒙通社乌兰巴托12月22日电， 2026年，蒙古国国家队共有216名运动员，在51名教练员的指导下，参加冬季、夏季及残疾人体育项目等26个运动项目的训练和备战工作。全年，国家队运动员参加了包括世界锦标赛、亚洲锦标赛、亚运会、大满贯赛、大奖赛等在内的54项国际赛事，共获得165枚奖牌。
-
-其中，金牌44枚、银牌46枚、铜牌75枚，奖牌总数比去年增加了15枚。
-
-具体来看，在各项国际赛事中，蒙古国运动员取得了以下成绩，成人世界锦标赛获得1枚金牌、1枚银牌和6枚铜牌；青年世界锦标赛获得1枚金牌和3枚铜牌；青少年世界锦标赛获得1枚金牌和2枚银牌；在“爱知·名古屋2026”亚运会及亚洲残疾人运动会上获得5枚金牌、5枚银牌和13枚铜牌；成人亚洲锦标赛获得8枚金牌、7枚银牌和8枚铜牌；青奥会获得2枚铜牌；大满贯赛事获得5枚金牌、6枚银牌和9枚铜牌。此外，在大奖赛中获得2枚金牌、1枚银牌和7枚铜牌，并在其他奥运资格及非资格类国际赛事中获得21枚金牌、25枚银牌和25枚铜牌。
-
-2026年度最受瞩目的青年运动员是蒙古国柔道国家队选手特·阿润扎娅。她在青年世界锦标赛中夺得金牌，并在东京大满贯赛、“爱知·名古屋2026”亚运会、亚洲锦标赛以及杜尚别大满贯赛中分别获得银牌。
-
-此外，蒙古国功勋运动员鲁·恩赫日伦凭借2026年全年共获得8枚奖牌的优异成绩，成为国家队中表现最为突出的运动员。
-
-蒙古国国家队运动员今年获得的首枚奖牌来自在日本东京举行的一场残疾人举重国际赛事，运动员阿·阿玛尔泰旺在该赛事中获得银牌。
+正式开始履行宗教职责的第十世哲布尊丹巴呼图克图出生于2015年，今年11岁。他是蒙古国佛教历史上继第一世哲布尊丹巴——扎那巴扎尔之后，被认定的第三位蒙古族。
 
 
 ---
@@ -98,7 +108,7 @@
 
 蒙通社乌兰巴托12月29日电，12月28日，蒙古国政府办公厅主任兼国务部长巴·巴特额尔登介绍了名为 Dashboard.gov.mn 的政府大数据综合信息平台，该平台目前已向公众开放。 该平台公开了多...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/xZEmc9HkdcBY3aDkZ?w=800&ssl=1&quality=75"></div>
 
 12月28日，蒙古国政府办公厅主任兼国务部长巴·巴特额尔登介绍了名为 的政府大数据综合信息平台，该平台目前已向公众开放。
 
@@ -108,27 +118,11 @@
 
 
 ---
-### 今天是恢复民族自由和独立日
-
-*2026-12-29 02:13｜lkhavgadulam*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
-
-蒙通社乌兰巴托2026年12月29日电， 今天迎来了恢复民族自由与独立这一历史性纪念日。
-
-1911年白雌猪年（辛亥年）仲冬之月初九，即公历1911年12月29日，蒙古人民彻底结束了满族统治下的清朝在蒙古国历史上长达200多年的统治，宣布恢复国家独立。
-
-这一天，蒙古人民尊奉第八世哲布尊丹巴呼图克图为蒙古国政教合一的君主，尊立为拥有至高无上权力的蒙古大汗，并向其呈献国家印玺、国旗、册封文书及其他礼仪尊荣。同时，作出成立由五个部组成的政府的历史性决定，建立了独立的博克多汗国。
-
-1911年民族自由革命奠定了蒙古民族复兴的开端，是拥有悠久国家传统的蒙古国人民历史上的特殊篇章，也是值得后世引以为豪、永远铭记的历史事件。这场民族自由革命实现了蒙古人数十年来恢复独立自主国家的不懈愿望和顽强斗争，开启了民族意识的伟大觉醒，并为1921年人民革命奠定了现实基础。
-
-
----
 ### 乌兰巴托市计划于明年启动“智能有轨电车”和“SkyShuttle”项目
 
 *2026-12-28 08:37｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FdACiWiPmrgpDE2Cr8&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F2Ft297f772iQREWB9&q=75"></div>
 
 蒙通社乌兰巴托12月28日电， 为了提高乌兰巴托市公共交通的覆盖率、运行速度和服务质量，缓解道路交通拥堵，乌兰巴托市计划于明年引入大运量“智能有轨电车”以及采用高架桥梁结构的“SkyShuttle” （云巴） 公共交通系统。
 
@@ -178,7 +172,7 @@
 
 蒙通社乌兰巴托12月28日电，蒙通社评出2026年全球要闻。 军事突袭：马杜罗因涉毒指控遭“被绑架” 2026年伊始，在1月3日凌晨，美军特种部队“三角洲部队”在委内瑞拉首都加拉加斯实施了一项名为“绝...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWjCHgPWejDiHb1wms888g939740160_122249868908108374_7469585666467002814_n.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FokSuLiFwLBNA4usR6&q=75"></div>
 
 蒙通社乌兰巴托12月28日电， 蒙通社评出2026年度全球要闻。
 
@@ -228,7 +222,7 @@
 
 蒙通社乌兰巴托12月28日电，蒙通社评出2的026年度国内要闻。 总统主动辞职，国家大呼拉尔主席和总理 相继选举、任命 蒙古国第六任总统乌·呼日勒苏赫主动辞去总统 职务，随后蒙古国第十五任国家大呼拉尔...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWjCHgPWejDiHb1wms888g939740160_122249868908108374_7469585666467002814_n.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FhnPZdz5eH6qQLQ4Jw&q=65"></div>
 
 蒙通社乌兰巴托12月28日电， 蒙通社评出2026年度国内要闻。
 
@@ -310,7 +304,7 @@
 
 *2026-12-26 06:49｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWjCHgPWejDiHb1wms888g939740160_122249868908108374_7469585666467002814_n.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FesKBbQKJZvs4nXkfF&q=75"></div>
 
 据蒙通社驻色楞格省记者报道， 蒙古国前任总统倡议实施的“十亿棵树”国家行动框架下，色楞格省今年进一步加大植树造林和森林恢复工作力度，在全省11个县的2120公顷土地上种植了超过530万株树苗。
 
@@ -330,7 +324,7 @@
 
 *2026-12-25 10:48｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F77pPiGkeAkBkDtnZ6&q=75"></div>
 
 蒙通社乌兰巴托12月25日电， 12月23日，蒙古国外长巴·巴特策策格会见了即将结束任期的日本驻蒙古国大使井川原贤。
 
@@ -350,7 +344,7 @@
 
 蒙通社乌兰巴托12月25日电，“巴嘎诺尔”股份公司计划于2027年开采495万吨煤炭，实现2913亿图格里克的营业收入。与此同时，公司表示，计划将土壤剥离量减少7.5%，控制在1980万立方米。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FG9ztAZv9AjPdr9mji&q=75"></div>
 
 “巴嘎诺尔”股份公司计划于2027年开采495万吨煤炭，实现2913亿图格里克的营业收入。与此同时，公司表示，计划将土壤剥离量减少7.5%，控制在1980万立方米。
 
@@ -366,7 +360,7 @@
 
 蒙通社乌兰巴托12月25日电，据外交部新闻办消息，蒙古国外交部长巴·巴特策策格于12月25日向蒙古国驻中国呼和浩特总领事特·扎纳巴扎尔颁发了领事证书。 期间，外交部长巴特策策格强调，发展与中国的友好关...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWjCHgPWejDiHb1wms888g939740160_122249868908108374_7469585666467002814_n.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F5Rx4r5KdZ7nmAaXuD&q=75"></div>
 
 据外交部新闻办消息，蒙古国外交部长巴·巴特策策格于12月25日向蒙古国驻中国呼和浩特总领事特·扎纳巴扎尔颁发了领事证书。
 
@@ -380,7 +374,7 @@
 
 *2026-12-25 03:14｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FdACiWiPmrgpDE2Cr8&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FBaBkZfnii6h9WvEgx&q=75"></div>
 
 蒙通社乌兰巴托12月25日电， 据外交部新闻办消息，12月24日，蒙古国外交部举行了以明·杭达多尔济命名的纪念堂揭幕仪式。杭达多尔济是蒙古国著名政治家、蒙古现代外交事业的奠基人之一，也是蒙古国首任外交部长，曾获和硕亲王封号。
 
@@ -400,7 +394,7 @@
 
 *2026-12-25 02:07｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/xZEmc9HkdcBY3aDkZ?w=800&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月25日电， 据政府新闻办消息，蒙古国总理尼·乌其日勒于12月24日会见了国内企业代表，就增加国内制造业产品出口、扩大进入国外市场的机遇，以及消除企业经营活动中面临的障碍等问题进行交流。
 
@@ -416,7 +410,7 @@
 
 *2026-12-24 08:33｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FhnPZdz5eH6qQLQ4Jw&q=65"></div>
 
 蒙通社乌兰巴托12月24日电， 蒙古国经济发展部认定，“成吉思汗”国家博物馆已全面满足被评定为科研机构的各项考核标准，并于12月23日正式授予其“科研机构”资格认证。
 
@@ -434,37 +428,13 @@
 
 
 ---
-### “蒙古帝国大汗窝阔台”学术研讨会举行
-
-*2026-12-24 07:23｜Myagmardulam S*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
-
-蒙通社乌兰巴托12月24日电， 为纪念蒙古帝国建立820周年暨窝阔台汗诞辰840周年，以“蒙古帝国大汗窝阔台”为主题的学术研讨会于12月22日在乌兰巴托市举行。
-
-窝阔台汗出生于1186年，1229年至1241年统治蒙古帝国。在位期间，他不仅扩大了蒙古帝国的疆域，还推行了一系列卓有成效的政策，包括完善驿站交通体系、规范赋税制度以及促进商业贸易发展。与此同时，他还为将帝国首都哈拉和林建设成为政治、行政、经济和文化中心作出了重要贡献，使其成为连接东西方国家、各民族以及不同宗教与文化的重要枢纽。与会学者指出，哈拉和林在当时不仅是蒙古人民的中心城市，更是一座为世界不同文明创造广泛交流机会的世界性大都市。
-
-蒙古国总统高级顾问纳·呼日勒巴特尔表示， 蒙古国总统签署了多项总统令，其中一项是关于在鄂尔浑河谷历史遗址区域重建古都哈拉和林的总统令。目前，负责哈拉和林城市建设的国家委员会、哈拉和林城市管理局、哈拉和林市长行政办公室以及哈拉和林市学家委员会均已成立。此次举行的学术研讨会，恰逢蒙古大帝国大汗窝阔台诞辰840周年。会议围绕蒙古帝国历史、蒙古历代大汗历史以及世界都城哈拉和林的历史文化遗产等主题讨论学术论文，具有十分重要意义。
-
-成吉思汗国家博物馆馆长萨·楚伦表示， 窝阔台是成吉思汗第三子，也是蒙古帝国的第二位大汗。成吉思汗通过军事征服开创了蒙古帝国的基业，而窝阔台则进一步扩张帝国的疆域，整顿帝国的内部事务，并统一了帝国。
-
-第一、为将蒙古帝国，尤其是哈拉和林建设成为世界性都城奠定了基础；
-
-第三、促进欧亚大陆之间大规模的经贸交流。为了实现这一目标，他首次建立并推行了驿站交通制度；
-
-科学院历史与民族学研究所工作人员格·阿勒坦苏赫 在题为《论“窝阔台”这一名称》的报告中表示，根据目前已发现的史料，窝阔台汗的名字寓意为“智慧”，同时还包含首领、领导者、富有经验以及英勇无畏等含义。
-
-本次学术研讨会由蒙古国总统办公厅、哈拉和林市管理局、科学院历史与民族学研究所以及成吉思汗国家博物馆联合举办。
-
-
----
 ### 额尔登特塔旺陶拉盖公司将于2027年第一季度通过查干德勒乌拉—乌勒吉口岸出口煤炭
 
 *2026-12-23 08:27｜Myagmardulam S*
 
 蒙通社乌兰巴托12月23日电，额尔登特塔旺陶拉盖公司领导人近日赴中国内蒙古自治区阿拉善盟考察，就启动查干德勒乌拉—乌勒吉口岸煤炭运输试运行事宜进行商讨。双方商定，计划于2027年第一季度通过该口岸出口煤炭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FhnPZdz5eH6qQLQ4Jw&q=65"></div>
 
 额尔登特塔旺陶拉盖公司领导人近日赴中国内蒙古自治区阿拉善盟考察，就启动查干德勒乌拉—乌勒吉口岸煤炭运输试运行事宜进行商讨。双方商定，计划于2027年第一季度通过该口岸出口煤炭。
 
@@ -480,7 +450,7 @@
 
 *2026-12-22 07:25｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FhnPZdz5eH6qQLQ4Jw&q=65"></div>
 
 蒙通社乌兰巴托12月22日电， 据经济发展部消息，蒙古国第一副总理兼经济发展部长扎·恩赫巴雅尔在俄罗斯访问期间，于圣彼得堡市会见了俄罗斯天然气工业股份公司管理委员会主席阿列克谢·鲍里索维奇·米勒，双方就天然气领域合作及重大项目进展情况交换了意见。
 
@@ -498,7 +468,7 @@
 
 *2026-12-24 04:53｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FhnPZdz5eH6qQLQ4Jw&q=65"></div>
 
 蒙通社乌兰巴托12月24日电， 据政府新闻办消息，蒙古国总理、国家儿童委员会主席尼·乌其日勒今日向33名在才艺、学识、劳动贡献及公益事业等方面表现突出、发挥同龄人榜样作用的青少年及儿童颁发了“2026年度杰出青少年及儿童”荣誉证书，并向他们表示祝贺。
 
@@ -522,7 +492,7 @@
 
 *2026-12-21 08:25｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/xZEmc9HkdcBY3aDkZ?w=800&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月21日电， 蒙古国科学院国际研究所与俄罗斯联邦驻蒙古国大使馆合作，在蒙古国科学院下设立了俄罗斯研究中心。
 
@@ -552,7 +522,7 @@
 
 *2026-12-11 10:53｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FhnPZdz5eH6qQLQ4Jw&q=65"></div>
 
 蒙通社乌兰巴托12月11日电， 12月4日至6日，ENJOY AI 2026全球总决赛暨横店影视AI科技嘉年华在中国浙江省横店举办，世界81个国家和地区的青少年选手通过人工智能与科技技能展开激烈角逐。代表蒙古国参加本届比赛的蒙古国第11普通教育学校的学生再创佳绩，超越以往成绩，在世界舞台上取得了历史性突破。
 
@@ -568,7 +538,7 @@
 
 蒙通社乌兰巴托12月24日电，蒙古国文化使者、蒙古族口簧琴协会主席宾·纳仁德勒格尔荣获蒙古国旅游协会颁发的“金星奖”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FhnPZdz5eH6qQLQ4Jw&q=65"></div>
 
 蒙古国文化使者、蒙古族口簧琴协会主席宾·纳仁德勒格尔荣获蒙古国旅游协会颁发的“金星奖”。
 
@@ -582,7 +552,7 @@
 
 *2026-12-23 09:33｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/dACiWiPmrgpDE2Cr8?w=800&ssl=1&quality=70"></div>
 
 蒙通社乌兰巴托12月23日电， “ToyArt Studio”创始人扎·娜木图雅在匈牙利首都布达佩斯开设了个人艺术画廊，并以蒙古画家巴·奥特贡图布登的部分代表作品举办了首场画展。
 
@@ -606,7 +576,7 @@
 
 蒙通社乌兰巴托12月24日电，蒙古国政府于2026年12月23日的例行会议上决定，自2027年1月1日起，重新调整并上调国家队运动员、教练员及队医的工资。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/xZEmc9HkdcBY3aDkZ?w=800&ssl=1&quality=75"></div>
 
 蒙古国政府于2026年12月23日的例行会议上决定，自2027年1月1日起，重新调整并上调国家队运动员、教练员及队医的工资。
 
@@ -620,11 +590,31 @@
 
 *2026-12-22 03:21｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FhnPZdz5eH6qQLQ4Jw&q=65"></div>
 
 蒙通社乌兰巴托12月22日电， 2026汕头马拉松比赛于12月20日在中国广东省汕头市举行，来自全球各地近两万名参赛选手相聚汕头。蒙古国田径运动员、国际大师丹·甘图勒嘎参加本次比赛半程马拉松，以1小时09分02秒成绩夺冠。
 
 丹·甘图勒嘎是蒙古国田径队及“蒙古精英跑者”俱乐部的运动员。他是蒙古国优秀的长跑运动员之一，曾在全程马拉松、半程马拉松及10000米的国际赛事中分别获得金银铜牌，并两次夺得全国锦标赛冠军。此外，他曾四次获得“草原马拉松”冠军，在“乌兰巴托马拉松”比赛中获得铜牌，在东亚田径锦标赛中获得银牌，并跻身亚洲田径锦标赛前八名。
+
+
+---
+### 蒙古国国家队运动员2026年共获得165枚奖牌
+
+*2026-12-22 03:05｜lkhavgadulam*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FhnPZdz5eH6qQLQ4Jw&q=65"></div>
+
+蒙通社乌兰巴托12月22日电， 2026年，蒙古国国家队共有216名运动员，在51名教练员的指导下，参加冬季、夏季及残疾人体育项目等26个运动项目的训练和备战工作。全年，国家队运动员参加了包括世界锦标赛、亚洲锦标赛、亚运会、大满贯赛、大奖赛等在内的54项国际赛事，共获得165枚奖牌。
+
+其中，金牌44枚、银牌46枚、铜牌75枚，奖牌总数比去年增加了15枚。
+
+具体来看，在各项国际赛事中，蒙古国运动员取得了以下成绩，成人世界锦标赛获得1枚金牌、1枚银牌和6枚铜牌；青年世界锦标赛获得1枚金牌和3枚铜牌；青少年世界锦标赛获得1枚金牌和2枚银牌；在“爱知·名古屋2026”亚运会及亚洲残疾人运动会上获得5枚金牌、5枚银牌和13枚铜牌；成人亚洲锦标赛获得8枚金牌、7枚银牌和8枚铜牌；青奥会获得2枚铜牌；大满贯赛事获得5枚金牌、6枚银牌和9枚铜牌。此外，在大奖赛中获得2枚金牌、1枚银牌和7枚铜牌，并在其他奥运资格及非资格类国际赛事中获得21枚金牌、25枚银牌和25枚铜牌。
+
+2026年度最受瞩目的青年运动员是蒙古国柔道国家队选手特·阿润扎娅。她在青年世界锦标赛中夺得金牌，并在东京大满贯赛、“爱知·名古屋2026”亚运会、亚洲锦标赛以及杜尚别大满贯赛中分别获得银牌。
+
+此外，蒙古国功勋运动员鲁·恩赫日伦凭借2026年全年共获得8枚奖牌的优异成绩，成为国家队中表现最为突出的运动员。
+
+蒙古国国家队运动员今年获得的首枚奖牌来自在日本东京举行的一场残疾人举重国际赛事，运动员阿·阿玛尔泰旺在该赛事中获得银牌。
 
 
 ---
@@ -692,7 +682,7 @@
 
 *2026-12-21 08:18｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/CKAaGetbbG2Ymd6Y3?w=800&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月21日电， 我叫米·巴特额尔等，现就读于蒙古国乌布苏省阿尔拜赫雷县“Merged”实验学校五年级。
 
@@ -714,7 +704,7 @@
 
 *2026-12-11 09:53｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/dACiWiPmrgpDE2Cr8?w=800&ssl=1&quality=70"></div>
 
 我从事自然保护和旅游业工作已有20多年。在这段时间里，通过自身的工作经历，我深刻认识到自然保护工作的价值，以及将自然资源和生物多样性遗产传承给子孙后代的重要性。我所负责的主要工作是推动乌布苏湖盆地国家特别保护区的旅游业朝着生态友好、负责任的方向发展。为此，我一直致力于规划旅游线路、完善露营点布局、提高周边地区居民参与自然保护工作的积极性，以及通过旅游活动宣传和普及自然保护的重要意义。
 
@@ -980,7 +970,7 @@
 
 *2026-12-14 10:01｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/CKAaGetbbG2Ymd6Y3?w=800&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月14日电， 蒙古国邮政股份有限公司正式发行了以“蒙古皮革艺术”为主题的1套8枚邮票。为纪念 “青铜鹿” 蒙古皮革艺术协会成立10周年而发行的邮票首发仪式于12月13日在“成吉思汗”国家博物馆举行。
 
@@ -998,7 +988,7 @@
 
 蒙通社乌兰巴托12月7日电，据蒙古国总统2026年1月24日签署的《关于发展和推广蒙古骆驼文化》的第11号命令，冬季骆驼文化遗产节暨第六届全国牧驼人大会将于2027年1月24日至25日在南戈壁省达兰扎德嘎德县举行。上述活动筹备工作组于12月2日在国家宫召开了会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/CKAaGetbbG2Ymd6Y3?w=800&ssl=1&quality=75"></div>
 
 根据蒙古国总统2026年1月24日签署的《关于发展和推广蒙古骆驼文化》的第11号命令，冬季骆驼文化遗产节暨第六届全国牧驼人大会将于2027年1月24日至25日在南戈壁省达兰扎德嘎德县举行。上述活动筹备工作组于12月2日在国家宫召开了会议。
 
@@ -1012,7 +1002,7 @@
 
 *2026-12-05 06:21｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/7NygK4mgXHB3ywEow?w=800&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月5日电 ，为庆祝中国传统饮食文化列入联合国教科文组织人类非物质文化遗产代表作名录，12月5日，乌兰巴托中国文化中心与中国中央广播电视总台乌兰巴托记者站联合举办“中国味道”美食活动。
 
@@ -1028,7 +1018,7 @@
 
 *2026-12-03 09:58｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ft9AHDb3GaQje9vRGQ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/content.plugins.erxes.io/public/files/8573c26215d0c1b2b7339652/CKAaGetbbG2Ymd6Y3?w=800&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月3日电， 蒙古国与阿塞拜疆、吉尔吉斯斯坦、哈萨克斯坦、伊朗、塔吉克斯坦、土耳其和乌兹别克斯坦等国家共同申报的“传统擀毡技艺”被列入联合国教科文组织《人类非物质文化遗产代表作名录》。
 
@@ -1138,6 +1128,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fe3dd38fd8dca2441185b92bd58903433.png&q=75"></div>
 
-蒙古国人口总数达360万人，平均年龄为30.3岁
+第十世哲布尊丹巴呼图克图被尊奉为蒙古国佛教领袖，并举行坐床典礼
 
-乌兰巴托市计划于明年启动“智能有轨电车”和“SkyShuttle”项目
+蒙古国人口总数达360万人，平均年龄为30.3岁

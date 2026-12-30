@@ -418,6 +418,28 @@
 
 
 ---
+### 守德坊2026年财政预算收入约达9890亿元
+
+*2026-12-30 14:05｜更新：2026-12-30 14:07｜秋红*
+
+12月30日上午，胡志明市市委副书记邓明通出席守德坊党委2026年党建、政府建设、群众动员工作总结暨2027年工作方向与任务部署会议并发表指导讲话。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_30/pho-bi-thu-thanh-uy-tphcm-dang-minh-thong-phat-bieu-chi-dao-tai-hoi-nghi-5415.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市市委副书记邓明通在会议上发表指导讲话。图：方渊</em></p>
+
+邓明通同志充分肯定并高度赞扬守德坊党部、政府、祖国阵线及人民群众在2026年全面完成33项既定指标并取得诸多突出成绩所作出的不懈努力。
+
+针对2027年重点任务，邓明通同志要求该坊持续推进建党整党和廉洁强大的政治体系建设，不断提升各级党委领导能力，充分发挥模范带头作用，注重培育发展新党员源头，切实加强检查监督及反腐败、反浪费工作。同时，进一步健全干部队伍，合理配置精通土地管理及投资建设领域的专业干部，以满足新阶段工作任务要求。
+
+与此同时，守德坊须深入推进行政数字化转型，持续提高全流程在线公共服务比例。工作成效必须切实体现在减少人民往返次数、精简纸质材料以及提前办结领证等方面，而不仅仅停留在按期办结审批档案。
+
+针对地铁6号线及长寿港区域重建項目等各重大项目，邓明通同志要求该坊主动协调疏通难点堵点，将资金拨付进度与具体实施计划紧密挂钩，加快推进征地补偿与场地清理工作，切实维护人民群众的合法正当权益。
+
+据会议报告，2026年守德坊财政预算收入预计达9890亿元，完成年度预算的121%；公共投资资金到位率达100%；坊党部全年共发展新党员101名，超额完成既定指标1名。2027年，守德坊制定了36项主要指标以及3项重点工程与项目。
+
+標籤：胡志明市、守德坊、数字化转型、财政预算收入、地铁6号线、邓明通、长寿港区域重建項目、反腐败、反浪费工作、市委副书记
+
+
+---
 ### 越南华闾古都魅力吸引法国游客
 
 *2026-12-30 12:45*
@@ -514,13 +536,13 @@
 
 据越通社报道，胡志明共青团中央委员会、越南青联会中央委员会及越南青年企业家协会12月29日下午在河内联合举办2026年“越南金星奖”颁奖典礼。党中央政治局委员、政府常务副总理范家足出席活动并颁发奖项。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_30%2Fpotal-le-trao-giai-thuong-sao-vang-dat-viet-2026-8244.jpg&q=75"></div><p align="center"><em>政府常务副总理范家足向十强企业代表颁发奖项。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_30/potal-le-trao-giai-thuong-sao-vang-dat-viet-2026-8244.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>政府常务副总理范家足向十强企业代表颁发奖项。图自越通社</em></p>
 
 本届奖项以“先锋突破”为主题，在全国范围内组织评选，吸引了来自多个领域和行业的企业参与。经评审，组委会共遴选出200个典型品牌，分别授予越南品牌“十强”、“30大先锋品牌”、“百强”及“200强”称号。荣获2026年“越南金星奖”的200家企业的2025年总资产超过7260万亿元，总营收超过956.5万亿元，上缴国家财政超过85万亿元，并为约40.4万名劳动者创造就业机会。
 
 其中，入选2026年“越南金星奖”十强企业总资产超过2850万亿元，总营收超过311.44万亿元，对国家财政贡献约27.5万亿元，并创造了7.8万个就业岗位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_30%2Fpotal-le-trao-giai-thuong-sao-vang-dat-viet-2026-1-2670.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_30/potal-le-trao-giai-thuong-sao-vang-dat-viet-2026-1-2670.jpg?w=800&ssl=1&quality=75"></div>
 
 政府常务副总理范家足向获得“30大先锋品牌”奖企业代表颁发奖项。图自越通社
 
@@ -544,47 +566,51 @@
 
 在庄严肃穆、虔诚崇敬且怀着无限感恩之情的氛围中，全体代表敬献鲜花、点燃蜡烛，默哀1分钟，深切缅怀陈富总书记以及为祖国独立、自由英勇献身的各位英雄烈士。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_30%2F1-dsc-1753-8147-1059.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_30/1-dsc-1753-8147-1059.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿与会代表点烛致敬并敬香缅怀陈富总书记。
 
 随后，代表团前往烈士英名碑亭、1968年戊申春节总进攻牺牲英雄烈士纪念碑，以及供奉英雄烈士黎氏莲与陈文矫的纪念场所敬香致意。在烈士遗骸安放灵堂前，各位代表虔诚敬香并献上一枝枝白菊，向在此地获搜寻并归集的英烈们表达深切感恩与崇高敬意。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_30%2F2-dsc-1836-5145-9020.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_30/2-dsc-1836-5145-9020.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿与会代表敬献白菊向各位烈士表达感恩之情。
 
 截至12月29日，历经6个多月的持续搜寻，各有关力量已在黎氏莲公园区域累计归集1333具烈士遗骸。其中，731具烈士遗骸已隆重举行追悼与安葬仪式；第二批共归集602具烈士遗骸（仅12月29日当天便新搜寻发现5具遗骸）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_30%2F3-cac-luc-luong-thuc-hien-nhiem-vu-tim-kiem-quy-tap-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-ngay-29-12-5437.jpg&q=55"></div><p align="center"><em>3-Các lực lượng thực hiện nhiệm vụ tìm kiếm, quy tập hài cốt liệt sĩ tại Công viên Lê Thị Riêng, ngày 29-12.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_30/3-cac-luc-luong-thuc-hien-nhiem-vu-tim-kiem-quy-tap-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-ngay-29-12-5437.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>3-Các lực lượng thực hiện nhiệm vụ tìm kiếm, quy tập hài cốt liệt sĩ tại Công viên Lê Thị Riêng, ngày 29-12.jpg</em></p>
 
 ﻿12月29日，各有关力量在黎氏莲公园执行烈士遗骸搜寻与归集任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fvjwqcqjwp%2F2026_12_29%2Fdsc-1759-2999.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/vjwqcqjwp/2026_12_29/dsc-1759-2999.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fvjwqcqjwp%2F2026_12_29%2Fdsc-1784-740.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/vjwqcqjwp/2026_12_29/dsc-1784-740.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fvjwqcqjwp%2F2026_12_29%2Fdsc-1826-6580.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/vjwqcqjwp/2026_12_29/dsc-1826-6580.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fvjwqcqjwp%2F2026_12_29%2Fdsc-1847-1401.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/vjwqcqjwp/2026_12_29/dsc-1847-1401.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 標籤：胡志明市、黎氏莲公园、烈士遗骸、追悼与安葬仪式、1968年戊申春节总进攻牺牲英雄烈士纪念碑、英雄烈士、黎氏莲、陈文矫、陈富总书记、胡志明市祖国阵线及各团体党委专职副书记
 
 
 ---
-### 为穷人筹款欢度春节
+### 元旦假期胡志明市及南部迎来35至36摄氏度高温天气
 
-*2026-12-30 10:01｜范兴*
+*2026-12-30 09:05｜更新：2026-12-30 14:01｜志仁*
 
-富美兴发展有限公司将于2027年1月16日上午6时30分在富美兴都市区新潮街区域，组办第二十二次丁善理慈善徒步活动。
+经历此前数日微凉天气后，自今(30)日起，胡志明市及南部地区天气转为炎热晴朗，并将在2027年元旦假期期间持续升温。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_30%2F2aoborn30rjtwts4xap7kg56is9sojxieed5ufwi-1029.jpg&q=75"></div><p align="center"><em>每年的徒步慈善活动均吸引众多热心人士参加。</em></p>
+据南部气象水文台分析，造成这一天气变化的主要原因是冷空气团持续减弱并逐渐东移，预计自1月1日至2日前后，冷空气将再度加强补充，随后维持稳定强度。
 
-多年来，在传统春节届临之前，富美兴公司便与周遭各坊人委会配合举办上述活动，既鼓励人们形成徒步习惯、积极运动以提升体力，又可筹款以辅助清贫同胞欢度春节和改善生活，同时还给各家境困难家庭修膳温情屋、捐赠谋生工具，同时也给市电视台的 “同一丹心”基金及市文体与旅游厅的 “年轻才能辅助”基金赞助款项。今年，组委会的目标是筹集25亿5000万元善款，组委会期望继续能得到各公司、企业、社会各界热心人士的热情参与。
+与此同时，在高空方面，脊线穿过中部北面区域的副热带高压强度偏强且活动稳定，对南部地区天气产生显著影响。今日全区无雨，自清晨至午间阳光充足，全天日照时长达9至10小时，东区各省局地已出现高温天气。最低气温在22至26摄氏度之间，东区北面有的地方低于22度。东区最高气温徘徊在33至35度之间，局地达35度；西区则为32至34度，局地超过34度。
 
-经过二十一次的组办，丁善理慈善徒步活动已筹得善款超过530亿元。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_30%2Fimg-4493-7579-5270jpeg-4025.jpg&q=75"></div><p align="center"><em>胡志明市出现高温酷热天气。资料图</em></p>
 
-標籤：富美兴发展有限公司、丁善理慈善徒步
+胡志明市天气多云间晴，白天普遍阳光强烈，市中心及东北面区域局地出现高温酷热天气。全天日照最强烈时段集中在中午12时至下午4时，此时空气湿度同步走低，天气干热且较为闷热。预计最低气温为24至26度，最高气温达33至35度，局地突破35度。
+
+与此同时，据国家气象水文预报中心通报，北部地区在元旦假期期间将有分散性小雨，1月2日至3日局地有雨。天气持续寒冷，山区部分地方出现严寒及极寒天气。北部地区最低气温为13至16度，北部山区部分地方低于12度；最高气温则在17至20度之间。
+
+標籤：胡志明市、南部气象水文台、南部地区、北部地区、国家气象水文预报中心、严寒、极寒、高温酷热天气、2027年元旦
 
 
 ---
@@ -688,7 +714,7 @@
 
 2026年初至今，岘港高科技园区及各工业区管委会所属功能区新批引进24个项目，其中包括8个外商直接投资（FDI）项目、注册资本总额5亿多美元，以及16个内资项目、注册资本总额20.703712万亿元。截至目前，各功能区共有665个在营项目，其中FDI项目183个、投资总额27.72892亿美元，内资项目482个、投资总额45.996679万亿元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fda-nang-4068.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/da-nang-4068.jpg?w=800&ssl=1&quality=75"></div>
 
 党中央委员、岘港市委常务副书记阮克全强调，全市经济保持高增长态势；2026年全年地区生产总值（GRDP）预计增长11.29%，在全国34个省市中排名第8；其中2026年第四季度预计增长13.93%，在全国34个地方中排名第2。其中，工业—建筑业和服务业继续对2026年增长作出重大贡献，增速分别为12.6%和11.86%。服务业和旅游业持续活跃发展，多项国家级、国际级活动得以举办，助力丰富产品供给、提升目的地吸引力。
 
@@ -718,13 +744,13 @@
 
 胡志明市工商厅贸易管理科副科长阮明雄表示，当前消费市场持续增长，主要得益于年终集中采购需求的释放、稳价调控措施的切实成效，以及电子商务和非现金支付的迅猛发展。胡志明市正逐步构建刺激消费生态系统，将商贸活动与旅游、文化及娱乐产业有机融合，从而进一步增加市民与游客的消费契机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fanh-samtetsom-4594.jpg&q=75"></div><p align="center"><em>顾客在滨城地铁区域选购化妆品并查看价格。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/anh-samtetsom-4594.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>顾客在滨城地铁区域选购化妆品并查看价格。</em></p>
 
 其中，“活力胡志明市——2026购物季”（Vibrant HCMC - Shopping Season 2026）活动成功联动了超过1万2000家企业、5000个销售网点及93场专题活动，力争实现交易额突破30万亿元的目标。消费者在购物享受价格优惠的同时，还有机会参与丰富多彩的文化与娱乐体验活动。
 
 为提升各项优惠活动的可及性，胡志明市工商厅还打造了“Vibrant HCMC”信息平台及集成1万5000个触点的小程序，帮助消费者便捷查找销售网点、查询促销资讯，并通过扫描二维码轻松核销优惠。借此，企业得以有效降低推广成本，并大幅拓宽客户覆盖范围。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2F1-btihhc-115.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/1-btihhc-115.jpg?w=800&ssl=1&quality=75"></div>
 
 消费者在年终促销展位挑选箱包商品。
 
@@ -742,7 +768,7 @@ Haravan市场营销总监、越南电子商务协会数字平台与人工智能�
 
 Lazada平台数据同时显示，民众置办年货的时间明显提前，普遍在春节前4至5周便已启动采购。消费者并非全盘削减开支，而是主动科学分配预算，优先选购食品、生活必需品以及满足新年居家生活需求的各类商品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2F2-baotintucmo-9073.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/2-baotintucmo-9073.jpg?w=800&ssl=1&quality=75"></div>
 
 市民在胡志明市年终促消费活动时尚展位选购服装。
 
@@ -838,7 +864,7 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 预计未来2至3天，南部地区天气相对平稳，主要以白天晴朗、夜间无雨为主。阳光再度增强，但尚未出现酷热天气。气温略有回升，就此结束此前夜间及清晨微凉的降温过程。预计高温天气将于12月30日前后重新出现。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_29%2Fnhiet-do-tphcm-sang-29-12-la-23-do-c-khi-do-nhiet-ke-gia-dinh-9730.jpeg&q=75"></div><p align="center"><em>12月29日上午，家用温度计测得胡志明市气温为23摄氏度。图：国英</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_29/nhiet-do-tphcm-sang-29-12-la-23-do-c-khi-do-nhiet-ke-gia-dinh-9730.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>12月29日上午，家用温度计测得胡志明市气温为23摄氏度。图：国英</em></p>
 
 目前，各河流、河涌水位正随潮汛退潮期逐步回落，由东北季候风引发的增水现象也有所减弱。因此，胡志明市及南部各地方由潮汛引发内涝的风险已明显降低。
 
@@ -856,39 +882,19 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 
 ---
-### 西贡河沿岸多条道路因潮汛积水
+### 为穷人筹款欢度春节
 
-*2026-12-28 14:04｜更新：2026-12-28 17:28｜维陈*
+*2026-12-30 10:01｜范兴*
 
-2026年底，西贡河出现高潮水位，超过三级警戒线，导致沿河及河涌旁多条道路持续受到淹水影响。
+富美兴发展有限公司将于2027年1月16日上午6时30分在富美兴都市区新潮街区域，组办第二十二次丁善理慈善徒步活动。
 
-12月28日上午，南部地区各河流、河涌的潮汐水位仍然居高不下，其中西贡河水位尤其高涨。富安、芽皮及土龙木等水文监测站的水位均超过三级警戒线。
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_30/2aoborn30rjtwts4xap7kg56is9sojxieed5ufwi-1029.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>每年的徒步慈善活动均吸引众多热心人士参加。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075314-1341.jpg&q=75"></div><p align="center"><em>2026年底的高潮水位导致西贡河沿岸多个地区发生淹水。图：维陈</em></p>
+多年来，在传统春节届临之前，富美兴公司便与周遭各坊人委会配合举办上述活动，既鼓励人们形成徒步习惯、积极运动以提升体力，又可筹款以辅助清贫同胞欢度春节和改善生活，同时还给各家境困难家庭修膳温情屋、捐赠谋生工具，同时也给市电视台的 “同一丹心”基金及市文体与旅游厅的 “年轻才能辅助”基金赞助款项。今年，组委会的目标是筹集25亿5000万元善款，组委会期望继续能得到各公司、企业、社会各界热心人士的热情参与。
 
-据预测，从12月28日下午至傍晚，西贡河水位仍将维持在三级警戒线。
+经过二十一次的组办，丁善理慈善徒步活动已筹得善款超过530亿元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075315-8528.jpg&q=75"></div>
-
-据土龙木市场商贩表示，这是今年以来淹水情况最严重的一次。图：维陈
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075316-5750.jpg&q=75"></div>
-
-土龙木坊吴权街积水20至30厘米。图：维陈
-
-在土龙木坊沿涌的道路区域，潮水从排水口倒灌，导致阮泰学街、八月革命街、李常杰街、陈子平街、吴权街等多条道路部分路段积水20至40厘米。一些地势低洼的道路积水深度甚至达到50厘米，严重影响沿涌居民的出行及日常生活。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075317-3252.jpg&q=75"></div>
-
-高潮水位导致沿河及河涌旁多个低洼地区发生淹水。图：
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075318-250.jpg&q=75"></div>
-
-高潮水位导致土龙木坊八月革命街淹水。图：维陈
-
-据土龙木市场的商贩表示，自12月26日以来，2026年底这一轮高潮水位持续上涨，造成的淹水情况比此前几轮更加严重。
-
-標籤：西贡河、高潮水位、三级警戒线、道路淹水、居民出行、年终潮汐、八月革命街、年终水患、防洪排水、南部地区
+標籤：富美兴发展有限公司、丁善理慈善徒步
 
 
 ---
@@ -898,7 +904,7 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 12月29日，胡志明市公安厅交警科通报称，杭青交警队正加强巡逻管控和查处，集中整治外卖及快递配送员违规装载大件超限货物、遮挡车牌编号等潜伏交通安全隐患的突出问题，尤其是在岁末年终货运高峰期间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_30%2Fdoi-csgt-hang-xanh-xu-ly-tinh-trang-nguoi-giao-hang-shipper-cho-hang-hoa-cong-kenh-7047.jpg&q=75"></div><p align="center"><em>杭青交警队依法查处配送员违规装载大件超限货物行为。图：PC08科</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_30/doi-csgt-hang-xanh-xu-ly-tinh-trang-nguoi-giao-hang-shipper-cho-hang-hoa-cong-kenh-7047.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>杭青交警队依法查处配送员违规装载大件超限货物行为。图：PC08科</em></p>
 
 胡志明市公安厅交警科认为，时值年终岁末，市民商品运输与寄递需求大幅攀升，上路通行的配送车辆日益增多。然而，部分配送员违规搭载大件超宽货物、堆货超出规定尺寸限制，甚至用货箱、编织袋遮挡车牌的现象仍屡见不鲜，给道路交通安全带来严重隐患。
 
@@ -908,7 +914,7 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 胡志明市公安厅交警科劝喻市民及配送员群体，应根据货物重量和尺寸选用相匹配的运输车辆；严禁超限装载货物，严禁遮挡车牌编号及车辆重要部件。上路行驶前，务必将货物摆放整齐并捆扎牢固，切实保障自身及他人的道路交通安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_30%2F1-cac-truong-hop-nguoi-giao-hang-shipper-cho-hang-hoa-cong-kenh-bi-csgt-xu-ly-5574.jpg&q=75"></div><p align="center"><em>1-Các trường hợp người giao hàng (shipper) chở hàng hóa cồng kềnh bị CSGT xử lý.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_30/1-cac-truong-hop-nguoi-giao-hang-shipper-cho-hang-hoa-cong-kenh-bi-csgt-xu-ly-5574.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Các trường hợp người giao hàng (shipper) chở hàng hóa cồng kềnh bị CSGT xử lý.jpg</em></p>
 
 ﻿多名违规搭载大件超限货物的配送员被交警依法查处。图：PC08科
 
@@ -922,7 +928,7 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 据越通社报道，胡志明市就业服务中心12月29日表示，2027年全市招聘需求预计约为32万至34.5万个就业岗位，而劳动力供给估计约为22.7万至24.6万名求职者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_30%2Fkl-9588.jpg&q=75"></div><p align="center"><em>附图。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_30/kl-9588.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>附图。图自越通社</em></p>
 
 预测显示，2027年第一季度招聘需求有望增长，主要是为了在丁未年春节前、春节期间及节后补充人手，服务年初的生产经营计划。第三、第四季度则是企业加大招聘补员力度的时期，以满足出口订单和年底经营需要。
 
@@ -935,26 +941,6 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 为提高劳动力供需对接效率，管理机构与胡志明市就业服务中心需要继续规范全市统一的劳动力市场数据库，丰富线上与线下对接渠道，并针对招聘需求超过供给的行业举办专场招聘会。企业需主动根据订单周期制定招聘计划，加强与职技教育机构的合作，开展按需培训和在岗培训。
 
 標籤：胡志明市、招聘需求、劳动力市场、胡志明市就业服务中心、职技教育机构、就业岗位、求职者
-
-
----
-### 元旦假期胡志明市及南部迎来35至36摄氏度高温天气
-
-*2026-12-30 09:05｜志仁*
-
-经历此前数日微凉天气后，自今(30)日起，胡志明市及南部地区天气转为炎热晴朗，并将在2027年元旦假期期间持续升温。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_30%2Fimg-4493-7579-5270jpeg-4025.jpg&q=75"></div><p align="center"><em>胡志明市出现高温酷热天气。资料图</em></p>
-
-据南部气象水文台分析，造成这一天气变化的主要原因是冷空气团持续减弱并逐渐东移，预计自1月1日至2日前后，冷空气将再度加强补充，随后维持稳定强度。
-
-与此同时，在高空方面，脊线穿过中部北面区域的副热带高压强度偏强且活动稳定，对南部地区天气产生显著影响。今日全区无雨，自清晨至午间阳光充足，全天日照时长达9至10小时，东区各省局地已出现高温天气。最低气温在22至26摄氏度之间，东区北面有的地方低于22度。东区最高气温徘徊在33至35度之间，局地达35度；西区则为32至34度，局地超过34度。
-
-胡志明市天气多云间晴，白天普遍阳光强烈，市中心及东北面区域局地出现高温酷热天气。全天日照最强烈时段集中在中午12时至下午4时，此时空气湿度同步走低，天气干热且较为闷热。预计最低气温为24至26度，最高气温达33至35度，局地突破35度。
-
-与此同时，据国家气象水文预报中心通报，北部地区在元旦假期期间将有分散性小雨，1月2日至3日局地有雨。天气持续寒冷，山区部分地方出现严寒及极寒天气。北部地区最低气温为13至16度，北部山区部分地方低于12度；最高气温则在17至20度之间。
-
-標籤：胡志明市、南部气象水文台、南部地区、北部地区、国家气象水文预报中心、严寒、极寒、高温酷热天气、2027年元旦
 
 
 ---
@@ -1075,38 +1061,6 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 各位如通过转账方式捐助，请在备注中注明受助者的越文姓名，以方便我们核对跟进，避免遗漏或误会。感谢您的爱心与配合！
 
 標籤：社会慈善工作组、人人为大家、本报社会慈善工作、热心读者、捐赠善款、热心人士、慈善活动、大家为人人、捐款献爱心、西贡解放日报
-
-
----
-### 适应人工智能发展 避免“掉队”
-
-*2026-12-30 03:14*
-
-越南内务部副部长武战胜指出，人工智能、自动化和数字化转型正在改变技能需求、劳动生产率以及经济体竞争力。这要求创新人力资源开发政策，提升技能水平，促进可持续就业；同时确保各类劳动群体都有机会参与并享受发展成果。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_29%2Fimg-9820-9917.jpeg&q=75"></div><p align="center"><em>附图 图自Vietnam+</em></p>
-
-据越通社报道，在劳动与人力资源开发领域，提升就业质量、劳动生产率、专业技能以及劳动者的适应能力，正变得比以往任何时候都更为紧迫。
-
-在12月16日举行的2026年越南内务部与国际伙伴政策对话会上，越南内务部副部长武战胜表示，科学、技术、人工智能及数字化转型的快速发展，正深刻改变治理方式与就业结构。
-
-武战胜副部长指出，人工智能、自动化和数字化转型正在改变技能需求、劳动生产率以及经济体竞争力。这要求创新人力资源开发政策，提升技能水平，促进可持续就业；同时确保各类劳动群体都有机会参与并享受发展成果。
-
-在CareerViet针对82484名劳动者开展的“2026年最受青睐企业”调查中，70%的受访者已在工作中应用人工智能。人工智能正成为帮助企业弥补劳动力短缺的重要解决方案之一。
-
-针对342家企业的调查结果显示，27%的企业选择应用人工智能和自动化，以解决劳动力短缺问题。尽管69%的企业计划明年扩大招聘，仅4%的企业预计缩减或冻结招聘，但招聘趋势日益趋于审慎。
-
-然而，Anphabe发布的“2026年职场人与工作”调查结果显示，58%的劳动者自学并经常使用人工智能，但仅有13%的企业制定了正式的人工智能应用计划，仅4%的企业建立了规范的人机协同工作流程。Anphabe首席执行官阮清表示，未来的人才不再仅仅是人本身，而是人与机器的结合。
-
-从管理与品牌战略经验出发，Stamford Global Leadership Center创始人兼首席执行官陈慧芝认为，国际合作是越南走捷径的最佳途径。与科技集团合作时，需要同步推进师资培训、实习项目、在越南设立研发与应用中心，并承诺招聘越南人才。
-
-为形成实质性能力，所有合作项目都必须贴合越南实际情况。学员需要为企业、机构和地方开展实际项目，并通过成果进行评估。此外，还必须衡量培训后的实际成效。
-
-从品牌视角看，陈慧芝认为，人力资源也是国家品牌的一部分。长期以来，越南劳动力以勤奋和具有成本竞争力著称，但在人工智能时代，成本优势将逐渐减弱。越南需要重新定位：越南劳动者应是聪明、适应力强、精通人工智能且值得信赖的。
-
-除了教授使用方法外，相关培训项目还必须帮助民众了解如何负责任地使用人工智能，并识别其带来的潜在风险。
-
-標籤：人工智能、自动化、数字转型、人力资源、技能培训、劳动生产率、就业质量、越南内务部、国际合作、人才培养
 
 
 ---
@@ -1236,7 +1190,7 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 喜迎缤纷节庆季，"The Leading Hotels of the World" 成员酒店 The Reverie Saigon 隆重推出高端礼品系列"精华荟萃"，包含两款设计：宝玉吉祥与尚宝荣华。每一款礼盒皆经匠心打造，承载着平安、富足与兴旺的美好祝愿。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_28/67696376-3413.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>The Reverie Saigon 以 "精华荟萃" 礼盒敬献团圆佳节与富贵新春祝福</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_28%2F67696376-3413.jpg&q=75"></div><p align="center"><em>The Reverie Saigon 以 "精华荟萃" 礼盒敬献团圆佳节与富贵新春祝福</em></p>
 
 "精华荟萃"的灵感源自珍藏贵重物品与美好祝福的经典皮匣。它不仅见证馈赠的温馨瞬间，更是一件典雅的纪念珍藏，让节日团聚的喜悦历久弥存。
 
@@ -1244,13 +1198,13 @@ Lazada平台数据同时显示，民众置办年货的时间明显提前，普�
 
 宝玉吉祥礼盒尽显高贵华美，外覆绿色高级丝绒，衬托出以孔雀傲然尾羽为灵感的金色纹样。点睛之处在于中央绚丽的节庆画作，可随每个特别时节的主题灵活更换。盒内盛有精心甄选的佳品，如越南咖啡、饼干、蜂蜜、果干或坚果。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_28/bao-ngoc-cat-tuong-the-jade-jewel-3441.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Bảo Ngọc Cát Tường - The Jade Jewel.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_28%2Fbao-ngoc-cat-tuong-the-jade-jewel-3441.jpg&q=75"></div><p align="center"><em>Bảo Ngọc Cát Tường - The Jade Jewel.jpg</em></p>
 
 尚宝荣华礼盒：每盒 3,288,000 越盾+ 起
 
 尚宝荣华礼盒以经典复古皮箱为造型，温暖的琥珀棕底色上饰以精致的压纹图案，并缀以优雅的皮质吊牌。礼盒分为 Deluxe 尊贵版与Grandeur 臻享两款，汇聚高端产品与精选佳酿。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_28/thuong-bao-vinh-hoa-the-heirloom-case-9343.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Thượng Bảo Vinh Hoa - The Heirloom Case.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_28%2Fthuong-bao-vinh-hoa-the-heirloom-case-9343.jpg&q=75"></div><p align="center"><em>Thượng Bảo Vinh Hoa - The Heirloom Case.jpg</em></p>
 
 • Deluxe 尊贵版 ： 内含越南咖啡套装、蜂蜜、蜂蜜渍姜、果干或坚果，另有三款顶级特色与健康美味可选。
 
@@ -1380,7 +1334,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 *2026-12-29 10:11｜更新：2026-12-29 12:15*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bwvvopqi/2026_12_29/loi-cam-ta-cu-chi-291226-9230.jpg?w=800&ssl=1&quality=25"></div><p align="center"><em>鸣谢启事</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_12_29%2Floi-cam-ta-cu-chi-291226-9230.jpg&q=25"></div><p align="center"><em>鸣谢启事</em></p>
 
 岁序更新，辞旧迎新，春回大地之际，古芝关帝庙全体理事会成员谨向各华人社团、各会馆及社会各界热心人士致以诚挚的问候和美好的祝福，恭祝大家吉祥如意、瑞气盈门、身心康泰、阖家幸福！
 
@@ -1440,7 +1394,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 12月28日上午，胡志明市教育与培训厅正式公布2027年十年级招生考试试卷结构，考试科目共三科，分别为数学、语文和英语。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075320-4629.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>附图。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075320-4629.jpg&q=75"></div><p align="center"><em>附图。</em></p>
 
 据胡志明市教育与培训厅公布，2027-2028学年十年级招生考试的组织方案及第三科考试科目具体如下：
 
@@ -1490,7 +1444,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 据越通社援引越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/u17-nu-chau-a-248-689.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南与日本、澳大利亚和印度尼西亚同组。图自AFC</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fu17-nu-chau-a-248-689.jpg&q=75"></div><p align="center"><em>越南与日本、澳大利亚和印度尼西亚同组。图自AFC</em></p>
 
 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。
 
@@ -1512,17 +1466,17 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 组委会表示初赛将于2027年1月2日至3日，在胡志明市体育师范大学体育馆（堤岸坊阮廌街639号）举行。应届赛事吸引来自全国各地的26支龙狮队伍参赛。除了胡志明市的龙狮队伍外，还有来自安江、林同、德乐、同塔等省市的队伍报名角逐，充分展现各地龙狮艺术的精湛技艺与独特魅力。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_22/1000074862-2493-9679.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2027年堤岸HTV国际龙狮锦标赛——堤岸杯梅花桩赛初赛抽签仪式。图：心雨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_22%2F1000074862-2493-9679.jpg&q=75"></div><p align="center"><em>2027年堤岸HTV国际龙狮锦标赛——堤岸杯梅花桩赛初赛抽签仪式。图：心雨</em></p>
 
 堤岸HTV国际龙狮锦标赛已逐渐发展成为规模较大、影响广泛的传统体育文化活动。赛事旨在迎接新春佳节，同时为各地龙狮队伍提供交流经验、切磋技艺的平台。今年赛事竞争预计更加激烈，经过两天的初赛角逐后，将选出表现优秀的队伍晋级决赛。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_22/1000074863-4661-7709.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_22%2F1000074863-4661-7709.jpg&q=75"></div>
 
 市龙狮协会主席、穗城会馆理事长卢耀南鼓励各队。图：心雨
 
 据悉，决赛阶段还将邀请3支外国龙狮队伍前来参赛，与国内优秀队伍同场竞技，为观众呈现一场精彩纷呈的国际龙狮文化盛会。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_22/1000074864-7365-9768.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_22%2F1000074864-7365-9768.jpg&q=75"></div>
 
 各队参加初赛抽签。图：心雨
 
@@ -1542,7 +1496,7 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 本届国际自行车赛于12月18日至20日在老街省举行，为期三天。该赛事创办于2017年，今年是第七届。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI/vnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>颁奖典礼。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI%2Fvnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif&q=75"></div><p align="center"><em>颁奖典礼。图自越通社</em></p>
 
 本届赛事吸引了来自两国的近600名运动员参赛，其中包括254名越南运动员和339名中国运动员，共设两个竞赛项目。其中，山地越野自行车赛在老街坊和甘塘坊举行，设男、女个人赛及越中友谊团体赛，赛程25公里；公路自行车赛设男、女个人赛及越中友谊团体赛，总赛程80公里，其中越南老街赛段45公里，中国河口赛段35公里。
 
@@ -1558,42 +1512,78 @@ Endowus表示，遭入侵的资料库独立于该公司的应用程式和网站�
 
 值越南荣军烈士节79周年（1947.7.27－2026.7.27）之际，全国人民共同缅怀和深切追思为捍卫革命成果、建设和平、独立、民主、繁荣、文明、幸福的越南而奉献青春、英勇战斗、壮烈牺牲的优秀儿女。当前，全国正如火如荼地开展“500昼夜加快推进烈士遗骸搜寻、归集和身份确认行动”。这是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”、“报恩答义”优良传统的延续。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/1-7675-3629.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F1-7675-3629.jpg&q=75"></div>
 
 在胡志明市黎氏莲文化公园开展烈士遗骸搜寻、发掘和迁葬工作。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/2-3016-388.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F2-3016-388.jpg&q=75"></div>
 
 2026年7月17日，党中央总书记、国家主席苏林前往胡志明市黎氏莲文化公园，看望并检查执行烈士遗骸搜寻、迁葬任务的有关力量。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/3-8604-6031.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F3-8604-6031.jpg&q=75"></div>
 
 越南政府总理黎明兴与各有关力量在胡志明市和兴坊黎氏莲文化公园参加烈士遗骸迁葬工作。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/4-5493-6719.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F4-5493-6719.jpg&q=75"></div>
 
 党中央书记处书记，政府副总理，国家烈士遗骸搜寻、归集和身份确认指委会主任范氏青茶查看现场初步发现的烈士遗物。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/5-4403-4380.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F5-4403-4380.jpg&q=70"></div>
 
 香溪乡烈士陵园安葬逾750位烈士，其中84座烈士墓尚未确认身份信息。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/6-6894-3655.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F6-6894-3655.jpg&q=75"></div>
 
 使用探测设备对烈士遗骸搜寻、归集区域内遗留的地雷、爆炸物等危险物进行探测和清除。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/7-3600-4569.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F7-3600-4569.jpg&q=75"></div>
 
 协助年迈、身体虚弱的烈士亲属前往DNA生物样本采集点采集样本。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/8-800-9508.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F8-800-9508.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/9-348-6610.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F9-348-6610.jpg&q=75"></div>
 
 广治古城是越南重要的历史遗迹，也是缅怀为祖国英勇牺牲的英雄烈士的重要红色教育基地。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/10-1106-6906.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F10-1106-6906.jpg&q=75"></div>
 
 “500昼夜行动”是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”“报恩答义”优良传统的延续。图：越通社
 
 標籤：烈士亲属、DNA生物样本、广治古城、500昼夜行动、知恩图报、饮水思源、范氏青茶、香溪乡、胡志明市黎氏莲文化公园
+
+
+---
+### 为河涌换新颜
+
+*2026-07-12 10:00｜更新：2026-07-12 12:25*
+
+胡志明市正进入加快都市整饬的阶段，决心到2030年完成迁移逾4万间在河涌与沿涌住房的目标。
+
+这是都市发展战略中的核心任务，有助实现中央和党中央政治局关于建设文明、现代、情义城市的导向。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong2-7798-6928.jpg&q=75"></div>
+
+在政兴坊阮维街沿线的双涌进行打桩、筑护堤（属于双涌北岸疏浚、基础设施建设、环境整饬项目，总投资超过7万3000亿元）。
+
+从曾经严重污染的河涌，至今穿心涌、双涌、环术河等整饬项目正加快进度，延续饶禄-氏艺涌的“重生”历程。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong3-930-6748.jpg&q=75"></div>
+
+阮维街支线上的协恩桥正在完善中，连接政兴坊和富定坊（属于双涌北岸疏浚、基础设施建设及环境整饬项目）。
+
+未来，这些河涌将成为绿色空间、景观亮点，服务水路旅游、体育和社群活动。这些天工地上紧张的施工氛围，反映了政府的决心和民众在恢复河涌系统活力、迈向绿色、清洁、现代的胡志明市进程中的同行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong4-511-2188.jpg&q=75"></div>
+
+在安仁坊穿心涌整饬项目中的桩基连接焊接。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong5-3597-3033.jpg&q=50"></div>
+
+穿心涌改造项目投资总额约17万2290亿元，有望改善生活环境和胡志明市的容貌。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong6-8674-9893.jpg&q=70"></div>
+
+整饬后，饶禄-氏艺涌不仅有助改善环境，还成为胡志明市文化、体育与旅游空间。
+
+標籤：都市整饬、河涌、迁移住房、穿心涌、双涌、环术河、饶禄-氏艺涌、绿色空间、胡志明市

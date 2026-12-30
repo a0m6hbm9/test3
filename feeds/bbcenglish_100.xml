@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T06:05:25+00:00</updated>
+  <updated>2026-12-30T07:34:28+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -12,13 +12,13 @@
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo</id>
-    <title>Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN</title>
-    <updated>2026-12-30T05:08:30+00:00</updated>
-    <content type="html"><![CDATA[<p>The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.
+    <title>Trump says US talking to Cuba 'on daily basis' after strikes</title>
+    <updated>2026-12-30T07:34:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Trump says Marco Rubio is having "extremely good talks" with Cuban figures, but warns Washington's patience is not unlimited.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"/>
-    <summary>The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.</summary>
-    <published>2026-12-30T05:08:30+00:00</published>
+    <summary>Trump says Marco Rubio is having "extremely good talks" with Cuban figures, but warns Washington's patience is not unlimited.</summary>
+    <published>2026-12-30T07:34:28+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo</id>
@@ -121,14 +121,24 @@
     <published>2026-12-30T05:02:01+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o</id>
-    <title>Finland's president tells BBC how Putin apologised for downed Russian missile</title>
-    <updated>2026-12-29T16:44:33+00:00</updated>
-    <content type="html"><![CDATA[<p>Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.
+    <id>https://www.bbc.co.uk/news/articles/cjy55nv46xzpo</id>
+    <title>AI allegations against award-winning Australian writer prompt magazine to remove stories</title>
+    <updated>2026-12-30T07:09:20+00:00</updated>
+    <content type="html"><![CDATA[<p>The journal says it pulled stories by Kailum Graves due to "troubling" claims they were AI-generated.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o"/>
-    <summary>Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.</summary>
-    <published>2026-12-29T16:44:33+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cjy55nv46xzpo"/>
+    <summary>The journal says it pulled stories by Kailum Graves due to "troubling" claims they were AI-generated.</summary>
+    <published>2026-12-30T07:09:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo</id>
+    <title>Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells</title>
+    <updated>2026-12-30T06:10:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo"/>
+    <summary>Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.</summary>
+    <published>2026-12-30T06:10:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckg55yr1yv29o</id>
@@ -151,16 +161,6 @@
     <published>2026-12-29T15:03:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o</id>
-    <title>UK 'can't support' US strikes on Cuba, says Burnham</title>
-    <updated>2026-12-29T15:51:58+00:00</updated>
-    <content type="html"><![CDATA[<p>The prime minister says the UK government has not seen evidence that would justify the US's military action.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o"/>
-    <summary>The prime minister says the UK government has not seen evidence that would justify the US's military action.</summary>
-    <published>2026-12-29T15:51:58+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6p99y8k31xgo</id>
     <title>Why US strike on Cuba won't play out like its attack on Venezuela</title>
     <updated>2026-12-29T18:35:25+00:00</updated>
@@ -169,16 +169,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6p99y8k31xgo"/>
     <summary>The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.</summary>
     <published>2026-12-29T18:35:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o</id>
-    <title>How the rivalry between the US and Cuba began</title>
-    <updated>2026-12-29T15:02:48+00:00</updated>
-    <content type="html"><![CDATA[<p>The US "precision strike" on Havana marks a new escalation in a rivalry that has lasted more than six decades.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o"/>
-    <summary>The US "precision strike" on Havana marks a new escalation in a rivalry that has lasted more than six decades.</summary>
-    <published>2026-12-29T15:02:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>
@@ -271,26 +261,6 @@
     <published>2026-12-30T02:07:07+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr2kkgql1k2do</id>
-    <title>Billionaire's staff cottages plans branded 'feudal'</title>
-    <updated>2026-12-29T17:03:23+00:00</updated>
-    <content type="html"><![CDATA[<p>The plans for Chris Rokos' estate are said to be required for staff who "need to be available 24/7".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr2kkgql1k2do"/>
-    <summary>The plans for Chris Rokos' estate are said to be required for staff who "need to be available 24/7".</summary>
-    <published>2026-12-29T17:03:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo</id>
-    <title>Well-known English cricket figure linked to spiking and sexual assault allegations</title>
-    <updated>2026-12-29T13:57:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo"/>
-    <summary>Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.</summary>
-    <published>2026-12-29T13:57:24+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm8e00xw37lno</id>
     <title>VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027</title>
     <updated>2026-12-29T01:44:59+00:00</updated>
@@ -332,7 +302,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo</id>
-    <title>'Passports out for Farke' - why Leeds fans are dreaming of Europe</title>
+    <title>Leeds fans dream of Europe after Hull hammering lifts them to fourth</title>
     <updated>2026-12-29T23:12:26+00:00</updated>
     <content type="html"><![CDATA[<p>Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.
 </p>]]></content>
@@ -362,12 +332,22 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo</id>
-    <title>Five star Leeds thrash Hull to move into top four</title>
+    <title>Five-star Leeds thrash Hull to move into top four</title>
     <updated>2026-12-29T22:29:08+00:00</updated>
     <content type="html"><![CDATA[<p>Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo"/>
     <summary>Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.</summary>
     <published>2026-12-29T22:29:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/scorecard/e-237191</id>
+    <title>Rain denies thrilling finish to Australia-NZ Test - day five scorecard</title>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/scorecard/e-237191"/>
+    <summary>Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.</summary>
+    <published>2026-12-25T00:00:00+00:00</published>
   </entry>
 </feed>

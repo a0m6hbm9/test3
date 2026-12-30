@@ -1,3 +1,29 @@
+### 警方料除夕倒數後琴岸現大量通關人流
+
+*2026-12-30 10:42｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb9b3309b259bb25b429720baa1003b88.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5a820508ac25c3b041cb809840ae36d9.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F32588ac00e287ff313b98981ffa4c1b6.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F77a2e0562890abb473105e76ae734441.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3df99caf4c2e98de770edd64188d8434.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0670d4935af5396d28fbf574d58159df.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F66f758ad50301885dd5edf062541db67.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd2869ea7f532313f57f4672ce14451eb.jpg&q=75"></div>
+
+(澳門電台消息) 治安警預計，除夕夜 (12月31日) 各區舉行的跨年倒數慶祝活動，將吸引大批人參與，其中在倒數活動結束後，元旦日 (2027年 1月 1日) 凌晨 1時至 4時橫琴口岸將出現大量通關人流，屆時將按實際情況實施人潮管制措施，呼籲市民和旅客提前瀏覽“出入境事務站實時資訊平台”，選擇合適的口岸通關，符合條件的通關人士可選擇經青茂口岸離澳。警方已做好警務部署，將加派警力於市面維持秩序。
+
+治安警又稱，倒數活動周邊將實施多項臨時封路及交通管制措施。其中路氹金光大道除夕夜晚上 8時至翌日凌晨 4時實施行人管制、晚上 9時至翌日凌晨 4時實施車輛限制通行及封路措施；西灣湖和氹仔嘉模一帶部分路段亦限制車輛通行。 (何霆軒 雷翠雲)
+
+
+---
 ### 【除夕倒數後料橫琴口岸現大量通關人流】梁文昌視察跨年活動安保與口岸部署
 
 *2026-12-30 13:32｜澳廣視 TDM（澳門廣播電視）*
@@ -78,29 +104,23 @@
 
 
 ---
-### 警方料除夕倒數後琴岸現大量通關人流
+### 澳門除夕倒數演唱會料8000人參與
 
-*2026-12-30 10:42｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-30 12:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb9b3309b259bb25b429720baa1003b88.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb42e860a118d51c1deab1361e155c3fd.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5a820508ac25c3b041cb809840ae36d9.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2bdef9d5a3714ce39b4a8e1155676684.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F32588ac00e287ff313b98981ffa4c1b6.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdf7e7037ad4c894c7342074259f7f787.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F77a2e0562890abb473105e76ae734441.jpg&q=75"></div>
+(澳門電台消息) 澳門除夕倒數演唱會明日( 31日) 晚上 10時在西灣湖廣場舉行，澳廣視將現場直播，主辦活動的文化體育局舉行拜神儀式，祈求演出順利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3df99caf4c2e98de770edd64188d8434.jpg&q=75"></div>
+文體局代局長蔡健龍受訪時表示，澳門除夕倒數演唱會預計約有 8,000名觀眾入場，與往年相若，當局已與交通事務局及治安警察局充分溝通，協調周邊人流及交通管制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0670d4935af5396d28fbf574d58159df.jpg&q=75"></div>
+明晚各區亦舉行不同的倒數活動，包括氹仔龍環葡韻，蔡健龍呼籲市民配合政府的人流疏導及交通管制措施，避免人潮過度聚集。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F66f758ad50301885dd5edf062541db67.jpg&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d2869ea7f532313f57f4672ce14451eb.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 治安警預計，除夕夜 (12月31日) 各區舉行的跨年倒數慶祝活動，將吸引大批人參與，其中在倒數活動結束後，元旦日 (2027年 1月 1日) 凌晨 1時至 4時橫琴口岸將出現大量通關人流，屆時將按實際情況實施人潮管制措施，呼籲市民和旅客提前瀏覽“出入境事務站實時資訊平台”，選擇合適的口岸通關，符合條件的通關人士可選擇經青茂口岸離澳。警方已做好警務部署，將加派警力於市面維持秩序。
-
-治安警又稱，倒數活動周邊將實施多項臨時封路及交通管制措施。其中路氹金光大道除夕夜晚上 8時至翌日凌晨 4時實施行人管制、晚上 9時至翌日凌晨 4時實施車輛限制通行及封路措施；西灣湖和氹仔嘉模一帶部分路段亦限制車輛通行。 (何霆軒 雷翠雲)
+澳門除夕倒數演唱會包括有內地及港澳歌手表演，與市民迎接新一年，現場不設物品寄存，進入場地前須經保安檢查，禁止攜帶大型體積物品、玻璃瓶、膠樽、保溫瓶、罐裝物品等進場，會場一帶將實施封路及交通管制。(黃偉昌 黃翠婷)
 
 
 ---
@@ -188,7 +208,7 @@
 
 
 ---
-### 安理會商討古巴局勢 中俄譴責美襲古巴
+### 聯合國緊急會議中俄等譴責美襲古巴
 
 *2026-12-30 13:31｜澳廣視 TDM（澳門廣播電視）*
 
@@ -216,6 +236,72 @@
 
 
 ---
+### 首批澳門食材“一碼通關溯源”輸橫琴
+
+*2026-12-30 15:19｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F887c6257270159ae9027d07b4c13f3c1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F12d856350d894715e8667b9829bbb4ba.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa39d662c0d03f06d508afb707efd7573.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1c3cbe6fe56baf39af96175f77832502.jpg&q=75"></div>
+
+(澳門電台消息) 首批納入“特定區域+特定主體+特定品類”協同管理模式的澳門食品食材，今日(30日)以“一碼通關溯源”方式運輸至橫琴粵澳深度合作區，標誌著琴澳食品安全監管規則銜接新舉措正式落地。
+
+這批澳門食材包括奶製品、罐頭魚類、調味醬汁及意粉等，外包裝均貼有琴澳通認的專屬二維碼，實現從來源前置檢查、檢驗檢疫結果採信、通關查驗至入區分撥的全程可溯管理。貨車抵達橫琴口岸後獲海關“優先查驗”及“抽樣後放行”等通關便利，隨後由指定分撥企業運送至深合區倉庫，並配送至區內餐飲場所，即日完成全鏈條核查。
+
+拱北海關、深合區執委會與澳門市政署今年(2026年) 6月簽署合作安排，透過對合資格企業及民生食材實施“白名單”管理及“集中申報”，壓縮通關時間及物流成本，助力澳門食品產業拓展橫琴市場。 (李芬艷 黃翠婷)
+
+
+---
+### 公建局網頁增“即將公開招標項目”欄目
+
+*2026-12-30 15:16｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc71f657e9a39e856e3dc83a85c6e2b14.jpg&q=75"></div>
+
+(澳門電台消息) 公共建設局在官方網頁新增“即將公開招標項目”欄目，列出未來計劃公開招標的工程或服務項目，進一步提升公共工程招標資訊的透明度及便於業界提前規劃。
+
+當局稱，有關項目的招標文件、開標日期、施工期或服務期等詳情，將於招標期間在網頁及公共採購網站公佈，並以正式刊登的招標文件為準。有興趣競投者屆時可於網頁瀏覽或購買標書文件，亦可到公建局取得或購買標書文件。(蔡宛凌 李芬艷)
+
+
+---
+### 高岸聲促訂量化路徑提升非博增加值佔比
+
+*2026-12-30 14:47｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2f00b29c36e5475ed44fbe31564f4ad2.jpeg&q=75"></div>
+
+(澳門電台消息) 議員高岸聲提出書面質詢，促請特區政府訂定量化路徑以提升非博彩業增加值佔比，為 2027年至 2030年訂立非博彩業增加值佔比的逐年預期區間，作為年度參照基準，推進非博彩業增加值佔比在 2030年達至約 60%，並研究建立年度檢視與中期評估安排。
+
+高岸聲指出，2025年非博彩業增加值佔比由 2024年的 56.7%回落至 55.4%，與“三五”規劃確立的大約 60%的目標差距擴大。他又認為總額 7,000多億元的財政儲備，尚存相當規模的儲備資源可用於支撐中長期產業結構調整，質詢政府研究在“績效導向”原則下，明確政府引導基金後續注資規模、投資方向與非博彩佔比推進情況的對接安排。 (李芬艷 黃翠婷)
+
+
+---
+### 英超曼城作客愛華頓互交白卷
+
+*2026-12-30 14:17｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F22358befaa1cf5c442c893d18eeafc86.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F414e189244b9f2075c6f2aed769719ab.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8385329dc845f3951eeecefd89e98709.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F28e974ed6ac5b1ca0d7cb02cb5f399a9.jpg&q=75"></div>
+
+(澳門電台消息) 英超聯賽，曼城作客愛華頓 0:0互交白卷。首度正選上陣的門將路爾尼連環撲救，助曼城力保不失，賽後 18戰積 35分續居次席，落後踢少一場的榜首阿仙奴 3分。
+
+其餘賽事，白禮頓作客逼和熱刺 1:1，以 34分暫列第三。列斯聯有史達治梅開二度，作客 5球淨勝侯城，升上第四。
+
+葡超方面，賓菲加主場 3:1擊敗士砵亭，賽後 16戰有 43分繼續排第二，落後榜首波圖 3分。
+
+NBA常規賽，奧克拉荷馬雷霆主場贏密爾沃基公鹿 116:104，取得四連勝，傷癒復出的阿歷山大轟入 40分。聖安東尼奧馬刺在雲班亞馬帶領下，作客 123:104擊敗孟菲斯灰熊，拿下六連勝。阿特蘭大鷹靠亞歷山大獲加末節獨取 17分，主場險勝芝加哥公牛 112:111。 (何嘉敏 鄭婉英)
+
+
+---
 ### 大橋珠岸元旦假期料迎通關高峰
 
 *2026-12-30 13:35｜澳廣視 TDM（澳門廣播電視）*
@@ -232,7 +318,7 @@
 
 
 ---
-### 金正恩︰對特朗普仍有好感 若撤敵對政策可相處
+### 金正恩稱朝鮮擁核地位不可逆
 
 *2026-12-30 13:30｜澳廣視 TDM（澳門廣播電視）*
 
@@ -261,6 +347,16 @@
 兩架戰機相撞後起火，冒出大量黑煙。事發在美國當地周二中午，台灣當局指，兩架分別單座及雙座的F-16戰機在亞利桑那州圖森國際機場執行例行訓練期間，在地面滑行時發生碰撞起火，機體受損。
 
 據了解，當時控制塔指示前方的F-16戰機停下，以避讓另一架起降中的飛機，導致後方的F-16戰機撞上前方戰機的機尾。據報後方戰機由美方飛行員駕駛，連同前方戰機機師，涉事三名飛行員全部安全逃生。
+
+
+---
+### NBA：安東尼戴維斯由巫師交易至勇士
+
+*2026-12-30 13:30｜澳廣視 TDM（澳門廣播電視）*
+
+NBA球星安東尼戴維斯，由華盛頓巫師交易至金州勇士。
+
+勇士同巫師達成重磅交易，勇士送出迪利蒙格連、慕迪和波辛基斯，以及一個2032年無保護首輪選秀權，換來十屆全明星中鋒安東尼戴維斯，這位三十三歲內線球星，與居里曾代表美國出戰巴黎奧運，並奪得金牌，當時教練正是勇士主帥史提夫卡爾，安東尼戴維斯近兩年多次轉隊，去年二月由湖人交易至獨行俠，為湖人換來當錫，其後再透過多人交易至巫師，如今重返西岸，安東尼戴維斯曾協助湖人贏得2020年總冠軍，至於迪利蒙格連與效力十四年的勇士分道揚鑣，期間協助球隊贏得四次總冠軍，而安東尼戴維斯有望在周日，勇士主場對籃網的比賽中迎來首秀
 
 
 ---
@@ -311,26 +407,6 @@
 雙方今場三次打成平手，五次互換領先，團隊命中率亦差不多，費倫巴治有五成六，彭拿典奈高斯有六成一，關鍵在於尾段，費倫巴治頂著對方反撲，最終險勝76比72，成功保持主場不敗之身，排聯賽榜第二，彭拿典奈高斯則跌至第五。
 
 至於橙衫的華倫西亞作客對巴斯干尼亞，上演西班牙內訌戰，華倫西亞開局主導形勢，上半場打出一段24比4攻勢，半場領先55比32，雖然巴斯干尼亞有費斯治挺身而出，交出22分，一度收窄至個位數差距，但始終未能反敗為勝，華倫西亞四人得分上雙下，贏105比93，排第三位，巴斯干尼亞排倒數第四。
-
-
----
-### 澳門除夕倒數演唱會料8000人參與
-
-*2026-12-30 12:45｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b42e860a118d51c1deab1361e155c3fd.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2bdef9d5a3714ce39b4a8e1155676684.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/df7e7037ad4c894c7342074259f7f787.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 澳門除夕倒數演唱會明日( 31日) 晚上 10時在西灣湖廣場舉行，澳廣視將現場直播，主辦活動的文化體育局舉行拜神儀式，祈求演出順利。
-
-文體局代局長蔡健龍受訪時表示，澳門除夕倒數演唱會預計約有 8,000名觀眾入場，與往年相若，當局已與交通事務局及治安警察局充分溝通，協調周邊人流及交通管制。
-
-明晚各區亦舉行不同的倒數活動，包括氹仔龍環葡韻，蔡健龍呼籲市民配合政府的人流疏導及交通管制措施，避免人潮過度聚集。
-
-澳門除夕倒數演唱會包括有內地及港澳歌手表演，與市民迎接新一年，現場不設物品寄存，進入場地前須經保安檢查，禁止攜帶大型體積物品、玻璃瓶、膠樽、保溫瓶、罐裝物品等進場，會場一帶將實施封路及交通管制。(黃偉昌 黃翠婷)
 
 
 ---
@@ -520,7 +596,7 @@
 
 *2026-12-30 08:44｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d3a7b8f9e5cd2182b596e71981a44f15.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd3a7b8f9e5cd2182b596e71981a44f15.jpg&q=75"></div>
 
 (澳門電台消息) 民航局宣布明日(31日)至元旦凌晨，分別在澳門半島及路氹金光大道一帶實施無人機禁飛措施，以確保除夕倒數活動順利舉行。
 
@@ -693,83 +769,3 @@
 廣東多種優質農產品以品鑑會形式在澳門展出，期望推動形成穩定的食材供澳機制。
 
 粵北冬季鮮蔬品鑑會舉行，活動以創意形式呈現十多種農產品。南粵食品水產有限公司副總經理尹然平致辭稱，活動匯聚廣東不同地區的優質食材，期望藉澳門供應商與餐飲業界的力量，推動更多內地優質食材輸澳，形成持續穩定的供澳機制。
-
-
----
-### 也門胡塞武裝稱沙特空襲紅海港口城市致30死
-
-*2026-12-29 23:10｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb412c0f809eb1d49b48098e0d102a3ce.jpg&q=75"></div>
-
-(澳門電台消息) 也門胡塞武裝控制的電視台報道，沙特阿拉伯對也門塔伊茲省的紅海港口城市穆哈發動空襲，造成至少 30人死亡，當中包括多名兒童。
-
-穆哈靠近具有重要戰略意義的曼德海峽。報道稱，空襲的目標是沿海地區的工人和救援人員，並引述當地居民稱沿海地區發生數次劇烈爆炸。(李美琪 黃彩嬋)
-
-
----
-### 健康加油站明年增中醫諮詢 石排灣圖書館站點明試運
-
-*2026-12-29 22:48｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff07f0f74ae8334f3e166c1a4364ec00d.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F716e7d04effc6ab1360afe7cb55ad7ef.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9bb5665ad53e47aa00c3725745d78e01.jpg&q=75"></div>
-
-(澳門電台消息) 衛生局表示，“健康加油站”明年 (2027年)將增設中醫諮詢，由下月 (1月) 5日起安排“澳門中醫藥健康宣傳大使”提供專業的健康諮詢，普及中醫養生、治病防病等健康理念，引導居民科學認識及規範使用中醫藥，增強居民的預防保健意識，進一步把中醫藥健康理念送進社區。
-
-另外，原位於石排灣和諧廣場休憩區的戶外“健康加油站”將停止設站，明日 (30日)起以首個室內站形式於石排灣圖書館內試運作，逢週二至週五上午 9時至 11時半提供原有的“文、體、衛”整合服務，後續亦將於站內陸續增加“健康科技體驗區”及“健康資訊展示區”，當局稱，待相關設施進一步優化後再詳細公布。
-
-“健康加油站”自 2026年 1月推出以來，共舉辦近 1,250場活動，吸引約 20萬人次參與。(蔡宛凌 黃彩嬋)
-
-
----
-### 有醫療所指近年酗酒濫藥轉介個案明顯上升
-
-*2026-12-29 22:37｜澳廣視 TDM（澳門廣播電視）*
-
-由社會工作局與工人醫療所合作推出的社區健康檢測計劃，近九年來累計檢測近700人次。工人醫療所指出，發現近年轉介個案中，濫用酒精及精神科藥物的個案有明顯上升趨勢。
-
-社會工作局戒毒康復處與工會聯合總會工人醫療所由2017年至今合作推行社區健康檢測計劃，截至今年9月共檢測了近700人次。
-
-工人醫療所主任許璇珊：“這些個案都是澳門特區政府社工局轉介的個案，其實都比較平均，因為與資助有關，每年都不多於60人次。但自從加入了中醫，所以亦都多了，這兩年的計劃加入中醫後，就不多於90人次的服務量的一個上限。其實統計轉介的個案都是以K、冰和大麻為主，至於上升的趨勢，明顯發現就是酒精的個案和濫用精神科藥物，即是安眠藥的個案就比較多。”
-
-她又指近年以中西醫結合醫療干預服務及預防醫學理念，為轉介個案進行健康評估及教育指導，會透過中藥協助服務使用者調理與養生保健，又指期望能夠推出戒癮門診服務。另外在社會工作局贊助下，工人醫療所早前推出以“依托咪酯”為主題線上禁毒科普遊戲，吸引逾7,600人次參與。主辦單位為遊戲得獎者舉行頒獎典禮，期望透過遊戲豐富參與者禁毒知識，廣泛宣傳預防濫用藥物資訊。
-
-有醫療所指近年酗酒濫藥轉介個案明顯上升。
-
-
----
-### 男長者甲流併肺炎病情危重
-
-*2026-12-29 22:36｜澳廣視 TDM（澳門廣播電視）*
-
-一名71歲有慢性病史的本澳男長者甲型流感併肺炎，現時病情危重。
-
-衛生局稱，患者於本月16日起出現咳嗽症狀曾就醫，上周六症狀持續並出現氣促，到山頂醫院就醫並收入院治療，診斷為甲型流感併雙肺肺炎，需要呼吸機輔助治療，並轉入深切治療部，現時病情危重。患者未接種本年度季節性流感疫苗，同住家人在本月中亦曾診斷甲型流感，現已康復。
-
-
----
-### “胸痛中心”揭牌 冀縮短救治時間提升救治成效
-
-*2026-12-29 21:47｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff78f53c7b732d45357b39b9a2c4dc986.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F90eb8b70c6e2f37b99a828276e80b170.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0dd869ad45c8afd2606d340ae4588176.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F51258a50934b0ee9cf45619bc7c4de84.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbe3745062eb8d484ba5eafbad2565658.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F76d6fe41cb29ad297b533fc9bb319269.jpg&q=75"></div>
-
-(澳門電台消息) 衛生局今日 (29日)舉行“胸痛中心”揭牌儀式暨現場轉運患者演習。
-
-山頂醫院代院長彭蓬光致辭表示，“胸痛中心”正式揭牌是本澳胸痛救治體系邁向標準化與專業化的重要一步，山頂醫院將嚴格對接國家及國際規範，持續優化救治流程，提升胸痛病患救治成效。他又稱，將協調強化“胸痛中心“與“卒中中心”聯動協同，依托協和澳門醫學中心及大灣區優質醫療資源，深化技術交流與人才培養，持續完善本澳標準化胸痛救治體系。
-
-儀式開始前舉行急性心肌梗死患者轉運協作演習，模擬區域內醫院在設備維護或資源調配等情況下，啟動雙向轉運協作機制，演習涵蓋救護車轉送、山頂醫院急診“胸痛綠色通道”接診、交接及處置患者全流程。當局稱，山頂醫院整合急診、心臟科、影像、檢驗及護理等多學科團隊，建立全天候 24小時快速反應機制及標準化救治流程，致力縮短患者從到達醫院至成功疏通血管的時間，切實提升再灌注治療的效果。 (蔡宛凌 黃彩嬋)

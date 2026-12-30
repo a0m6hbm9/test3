@@ -1,8 +1,48 @@
-### Cadibarra wins line honours in revised Melbourne to Hobart yacht race
+### Denied the epic finish, Australia and NZ leave MCG with contrasting emotions
+
+*2026-12-30 07:32｜Dean Bilton*
+
+Ill-timed rain ruined what could have been a classic finish at the MCG but, despite the stalemate, Australia and New Zealand will head to Sydney with very different emotions.
+
+標籤：Cricket、Sport
+
+
+---
+### Google warned AI model, now raided by hackers, could cause 'harm at severe scale'
+
+*2026-12-30 07:10｜Ange Lavoipierre*
+
+Google warned last month one of its AI models, which hackers have now stolen the code for, could help build a biological weapon or stage a major cyber attack if its safeguards were removed.
+
+標籤：Cyber Security、Cyber Crime、AI、AI Ethics
+
+
+---
+### Andrew Forrest-backed $400m shopping centre refurb continues to lag
+
+*2026-12-30 06:46｜Keane Bourke*
+
+The Lord Mayor says he is optimistic about the business outlook for Perth's CBD amid a wave of retailer closures, as he insists his council is functioning.
+
+標籤：Local Government、State and Territory Government、Government and Politics、Retail Industry
+
+
+---
+### Swimmer dies after being pulled from water at Sydney beach
+
+*2026-12-30 06:18*
+
+A 49-year-old man was pulled unconscious from the water at Clovelly Beach on Wednesday.
+
+標籤：Drownings
+
+
+---
+### Cadibarra wins Line Honours in revised Melbourne to Hobart yacht race
 
 *2026-12-30 05:46*
 
-Cadibarra, skippered by Paul Roberts, has secured line honours at the Melbourne to Hobart Yacht Race.
+Cadibarra, skippered by Paul Roberts, has secured Line Honours at the Melbourne to Hobart Yacht Race.
 
 標籤：Sailing、Sport
 
@@ -42,7 +82,7 @@ A Melbourne man, who a court heard deliberately lit a fire knowing it was a a to
 
 *2026-12-30 05:17*
 
-Authorities say they found 200kg of drugs inside five duffel bags sent to Melbourne from a Colombian crime syndicate.
+Authorities found 200kg of drugs inside five duffel bags sent to Melbourne from a Colombian crime syndicate.
 
 標籤：Drug Offences
 
@@ -198,50 +238,10 @@ By simply visiting fashion magazine website Grazia, iPhone users with old softwa
 
 
 ---
-### Breaking: Boxing Day Test ends in a draw as rain washes out thrilling finale
+### Boxing Day Test ends in a draw as rain washes out thrilling finale
 
 *2026-12-29 22:31｜Andrew McGarry and Henry Hanson*
 
-Rain has ruined what should have been a thrilling finale to the Boxing Day Test, with play suspended after just two balls in the evening session of day five. Follow live.
+New Zealand will head to the New Years Test in Sydney 1-0 up, with rain forcing a draw on day five at the MCG.
 
 標籤：Cricket、Sport
-
-
----
-### Fatal car fire on Sydney Harbour Bridge, motorists warned of delays
-
-*2026-12-29 21:49*
-
-NSW Police say the driver and sole occupant was found dead inside the vehicle, with all northbound traffic on the Sydney Harbour Bridge currently at a standstill.
-
-標籤：Transport Accidents and Incidents
-
-
----
-### 'We broke a lot of stuff': Ordeal ends with Sydney Hobart triumph
-
-*2026-12-29 21:32｜James Dunlevie*
-
-A team of "friends" is set to win the 2026 Sydney Hobart Yacht Race Overall Handicap prize — after an ordeal during which they almost ran out of food.
-
-標籤：Sailing、Sport
-
-
----
-### Proteas star fined after bat hits spectator during Test win over England
-
-*2026-12-29 21:12*
-
-South Africa opener Aiden Markram is sanctioned after throwing a bat that hit a spectator during the Proteas' 191-run victory over England.
-
-標籤：Cricket、Sport
-
-
----
-### Sharks make oil rigs home, complicating infrastructure removal plans
-
-*2026-12-29 21:01｜Danielle Pope*
-
-Scientists find evidence that offshore energy infrastructure could be providing important habitat for breeding and safety for marine life.
-
-標籤：Nature、Marine Biology

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-30T03:36:00+00:00</updated>
+  <updated>2026-12-30T07:18:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/leverkusen-collapse-kills-eight-as-police-investigate-blast/a-79708217?maca=en-rss-en-all-1573-rdf</id>
+    <title>Leverkusen collapse kills eight as police investigate blast</title>
+    <updated>2026-12-30T07:18:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The death toll following the collapse of a house in Leverkusen has risen to eight. Police said a resident may have deliberately caused an explosion at the site.
+</p>]]></content>
+    <link href="https://www.dw.com/en/leverkusen-collapse-kills-eight-as-police-investigate-blast/a-79708217?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The death toll following the collapse of a house in Leverkusen has risen to eight. Police said a resident may have deliberately caused an explosion at the site.</summary>
+    <category term="News"/>
+    <published>2026-12-30T07:18:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf</id>
     <title>Russia attacks Kyiv ahead of New Year ceasefire</title>
@@ -207,17 +218,6 @@
     <summary>More than 1,750 flights were canceled and nearly 700,000 homes and businesses were left without power as a powerful storm engulfed the US East Coast.</summary>
     <category term="News"/>
     <published>2026-12-29T03:53:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf</id>
-    <title>Putin 'apologizes' to Finland for Russian missile incursion</title>
-    <updated>2026-12-28T19:26:00+00:00</updated>
-    <content type="html"><![CDATA[<p>After apologizing for a Russian missile incursion into Finnish air space, Russian President Vladimir Putin hosted Slovak PM Robert Fico in Moscow. Fico criticized EU sanctions on Russia and called for talks.
-</p>]]></content>
-    <link href="https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf"/>
-    <summary>After apologizing for a Russian missile incursion into Finnish air space, Russian President Vladimir Putin hosted Slovak PM Robert Fico in Moscow. Fico criticized EU sanctions on Russia and called for talks.</summary>
-    <category term="News"/>
-    <published>2026-12-28T19:26:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-all-1573-rdf</id>

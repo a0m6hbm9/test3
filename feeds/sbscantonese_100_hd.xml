@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-30T13:00:00+11:00</updated>
+  <updated>2026-12-30T17:27:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australias-tidal-range-reaches-12-metres-as-expert-warns-of-coastal-safety-risks/453v1gb2m</id>
+    <title>澳洲潮差最大達12米 專家提醒海邊活動慎防潮漲</title>
+    <updated>2026-12-30T17:27:00+11:00</updated>
+    <content type="html"><![CDATA[<p>澳洲在聖誕新年假期正值夏季，不少人都會趁假期到海邊活動。前香港天文台李偉才博士提醒，出發到海邊活動前，最好先查閱當地潮汐表，了解漲潮及退潮時間，以免發生意外，保障水上安全。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australias-tidal-range-reaches-12-metres-as-expert-warns-of-coastal-safety-risks/453v1gb2m"/>
+    <summary><![CDATA[澳洲在聖誕新年假期正值夏季，不少人都會趁假期到海邊活動。前香港天文台李偉才博士提醒，出發到海邊活動前，最好先查閱當地潮汐表，了解漲潮及退潮時間，以免發生意外，保障水上安全。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-30T17:27:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/first-australian-seizure-of-dangerous-drug-cocktail-happy-water-sparks-urgent-warning/zeqhmizhq</id>
     <title>本地首次檢獲「Happy Water」 警方籲派對期間提高警覺</title>
@@ -999,15 +1009,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/woolworths-online-shopping-likely-out-until-2027-as-middle-east-backing-of-santos-sparks-energy-security-concerns/irhmboxsu"/>
     <summary><![CDATA[Woolworths 上周遭網絡攻擊後，網購及送貨服務預計延至 2027 年才能恢復。另外，由沙特持有的美國公司躍升為澳洲能源巨頭 Santos 最大單一股東，引發市場對國家能源安全的擔憂。<br /><br /><a href="https://www.youtube.com/hashtag/sbsaudiopodcast">#sbsaudiopodcast</a> <a href="https://www.youtube.com/hashtag/sbscantonese">#sbscantonese</a> <a href="https://www.youtube.com/hashtag/cantonese">#cantonese</a>]]></summary>
     <published>2026-12-17T10:31:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/goats-at-work-tokyo-station-sydney-metro/424zgbq9f</id>
-    <title>東京車站兩隻山羊返工兩個月「提早退休」 澳洲鐵路工程也請過羊？</title>
-    <updated>2026-12-17T09:56:00+11:00</updated>
-    <content type="html"><![CDATA[<p>食草食到提早「退休」？東京車站兩隻山羊返工未夠兩個月，就可以收工。原來雪梨地鐵工程都請過山羊？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/goats-at-work-tokyo-station-sydney-metro/424zgbq9f"/>
-    <summary><![CDATA[食草食到提早「退休」？東京車站兩隻山羊返工未夠兩個月，就可以收工。原來雪梨地鐵工程都請過山羊？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-17T09:56:00+11:00</published>
   </entry>
 </feed>

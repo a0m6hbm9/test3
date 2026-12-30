@@ -1,3 +1,11 @@
+### 澳洲潮差最大達12米 專家提醒海邊活動慎防潮漲
+
+*2026-12-30 17:27*
+
+澳洲在聖誕新年假期正值夏季，不少人都會趁假期到海邊活動。前香港天文台李偉才博士提醒，出發到海邊活動前，最好先查閱當地潮汐表，了解漲潮及退潮時間，以免發生意外，保障水上安全。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 本地首次檢獲「Happy Water」 警方籲派對期間提高警覺
 
 *2026-12-30 13:00*
@@ -787,11 +795,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-17 10:31*
 
 Woolworths 上周遭網絡攻擊後，網購及送貨服務預計延至 2027 年才能恢復。另外，由沙特持有的美國公司躍升為澳洲能源巨頭 Santos 最大單一股東，引發市場對國家能源安全的擔憂。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 東京車站兩隻山羊返工兩個月「提早退休」 澳洲鐵路工程也請過羊？
-
-*2026-12-17 09:56*
-
-食草食到提早「退休」？東京車站兩隻山羊返工未夠兩個月，就可以收工。原來雪梨地鐵工程都請過山羊？ #sbsaudiopodcast #sbscantonese #cantonese

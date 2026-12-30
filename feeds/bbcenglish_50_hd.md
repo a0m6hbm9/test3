@@ -1,8 +1,8 @@
-### Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN
+### Trump says US talking to Cuba 'on daily basis' after strikes
 
-*2026-12-30 05:08*
+*2026-12-30 07:34*
 
-The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.
+Trump says Marco Rubio is having "extremely good talks" with Cuban figures, but warns Washington's patience is not unlimited.
 
 
 ---
@@ -86,11 +86,19 @@ A video of the alleged assault in August went viral, sparking sympathy for the e
 
 
 ---
-### Finland's president tells BBC how Putin apologised for downed Russian missile
+### AI allegations against award-winning Australian writer prompt magazine to remove stories
 
-*2026-12-29 16:44*
+*2026-12-30 07:09*
 
-Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.
+The journal says it pulled stories by Kailum Graves due to "troubling" claims they were AI-generated.
+
+
+---
+### Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells
+
+*2026-12-30 06:10*
+
+Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.
 
 
 ---
@@ -110,27 +118,11 @@ While some Americans have welcomed the military action, others worry about the p
 
 
 ---
-### UK 'can't support' US strikes on Cuba, says Burnham
-
-*2026-12-29 15:51*
-
-The prime minister says the UK government has not seen evidence that would justify the US's military action.
-
-
----
 ### Why US strike on Cuba won't play out like its attack on Venezuela
 
 *2026-12-29 18:35*
 
 The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.
-
-
----
-### How the rivalry between the US and Cuba began
-
-*2026-12-29 15:02*
-
-The US "precision strike" on Havana marks a new escalation in a rivalry that has lasted more than six decades.
 
 
 ---
@@ -206,22 +198,6 @@ The Dalai Lama publicly recognised the child as the latest in the Bogd lineage i
 
 
 ---
-### Billionaire's staff cottages plans branded 'feudal'
-
-*2026-12-29 17:03*
-
-The plans for Chris Rokos' estate are said to be required for staff who "need to be available 24/7".
-
-
----
-### Well-known English cricket figure linked to spiking and sexual assault allegations
-
-*2026-12-29 13:57*
-
-Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.
-
-
----
 ### VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027
 
 *2026-12-29 01:44*
@@ -254,7 +230,7 @@ Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop
 
 
 ---
-### 'Passports out for Farke' - why Leeds fans are dreaming of Europe
+### Leeds fans dream of Europe after Hull hammering lifts them to fourth
 
 *2026-12-29 23:12*
 
@@ -278,8 +254,16 @@ There is an inescapable feeling that England’s Test batting is Root, Harry Bro
 
 
 ---
-### Five star Leeds thrash Hull to move into top four
+### Five-star Leeds thrash Hull to move into top four
 
 *2026-12-29 22:29*
 
 Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.
+
+
+---
+### Rain denies thrilling finish to Australia-NZ Test - day five scorecard
+
+*2026-12-25*
+
+Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.

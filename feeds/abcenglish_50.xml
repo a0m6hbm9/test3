@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-30T05:46:36+00:00</updated>
+  <updated>2026-12-30T07:32:23+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,13 +11,73 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/australia-new-zealand-boxing-day-test-day-five-analysis/107545452</id>
+    <title>Denied the epic finish, Australia and NZ leave MCG with contrasting emotions</title>
+    <updated>2026-12-30T07:32:23+00:00</updated>
+    <author>
+      <name>Dean Bilton</name>
+    </author>
+    <content type="html"><![CDATA[<p>Ill-timed rain ruined what could have been a classic finish at the MCG but, despite the stalemate, Australia and New Zealand will head to Sydney with very different emotions.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/australia-new-zealand-boxing-day-test-day-five-analysis/107545452"/>
+    <summary>Ill-timed rain ruined what could have been a classic finish at the MCG but, despite the stalemate, Australia and New Zealand will head to Sydney with very different emotions.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-30T07:32:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/stolen-google-gemini-ai-hydrogen-carbon-codes-warning/107545856</id>
+    <title>Google warned AI model, now raided by hackers, could cause 'harm at severe scale'</title>
+    <updated>2026-12-30T07:10:05+00:00</updated>
+    <author>
+      <name>Ange Lavoipierre</name>
+    </author>
+    <content type="html"><![CDATA[<p>Google warned last month one of its AI models, which hackers have now stolen the code for, could help build a biological weapon or stage a major cyber attack if its safeguards were removed.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/stolen-google-gemini-ai-hydrogen-carbon-codes-warning/107545856"/>
+    <summary>Google warned last month one of its AI models, which hackers have now stolen the code for, could help build a biological weapon or stage a major cyber attack if its safeguards were removed.</summary>
+    <category term="Cyber Security"/>
+    <category term="Cyber Crime"/>
+    <category term="AI"/>
+    <category term="AI Ethics"/>
+    <published>2026-12-30T07:10:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/bruce-reynolds-optimistic-about-perth-cbd-future-david-jones/107545646</id>
+    <title>Andrew Forrest-backed $400m shopping centre refurb continues to lag</title>
+    <updated>2026-12-30T06:46:46+00:00</updated>
+    <author>
+      <name>Keane Bourke</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Lord Mayor says he is optimistic about the business outlook for Perth's CBD amid a wave of retailer closures, as he insists his council is functioning.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/bruce-reynolds-optimistic-about-perth-cbd-future-david-jones/107545646"/>
+    <summary>The Lord Mayor says he is optimistic about the business outlook for Perth's CBD amid a wave of retailer closures, as he insists his council is functioning.</summary>
+    <category term="Local Government"/>
+    <category term="State and Territory Government"/>
+    <category term="Government and Politics"/>
+    <category term="Retail Industry"/>
+    <published>2026-12-30T06:46:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/nsw-swimmer-drowns-at-clovelly-beach-in-sydney/107545998</id>
+    <title>Swimmer dies after being pulled from water at Sydney beach</title>
+    <updated>2026-12-30T06:18:22+00:00</updated>
+    <content type="html"><![CDATA[<p>A 49-year-old man was pulled unconscious from the water at Clovelly Beach on Wednesday.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/nsw-swimmer-drowns-at-clovelly-beach-in-sydney/107545998"/>
+    <summary>A 49-year-old man was pulled unconscious from the water at Clovelly Beach on Wednesday.</summary>
+    <category term="Drownings"/>
+    <published>2026-12-30T06:18:22+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-30/cadibarra-wins-line-honours-in-revised-melbourne-to-hobart/107545906</id>
-    <title>Cadibarra wins line honours in revised Melbourne to Hobart yacht race</title>
+    <title>Cadibarra wins Line Honours in revised Melbourne to Hobart yacht race</title>
     <updated>2026-12-30T05:46:36+00:00</updated>
-    <content type="html"><![CDATA[<p>Cadibarra, skippered by Paul Roberts, has secured line honours at the Melbourne to Hobart Yacht Race.
+    <content type="html"><![CDATA[<p>Cadibarra, skippered by Paul Roberts, has secured Line Honours at the Melbourne to Hobart Yacht Race.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-30/cadibarra-wins-line-honours-in-revised-melbourne-to-hobart/107545906"/>
-    <summary>Cadibarra, skippered by Paul Roberts, has secured line honours at the Melbourne to Hobart Yacht Race.</summary>
+    <summary>Cadibarra, skippered by Paul Roberts, has secured Line Honours at the Melbourne to Hobart Yacht Race.</summary>
     <category term="Sailing"/>
     <category term="Sport"/>
     <published>2026-12-30T05:46:36+00:00</published>
@@ -73,10 +133,10 @@
     <id>https://www.abc.net.au/news/2026-12-30/200-kilogram-colombian-cocaine-haul-in-melbourne/107545720</id>
     <title>Christmas Eve cocaine haul worth $60 million, police say</title>
     <updated>2026-12-30T05:17:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Authorities say they found 200kg of drugs inside five duffel bags sent to Melbourne from a Colombian crime syndicate.
+    <content type="html"><![CDATA[<p>Authorities found 200kg of drugs inside five duffel bags sent to Melbourne from a Colombian crime syndicate.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-30/200-kilogram-colombian-cocaine-haul-in-melbourne/107545720"/>
-    <summary>Authorities say they found 200kg of drugs inside five duffel bags sent to Melbourne from a Colombian crime syndicate.</summary>
+    <summary>Authorities found 200kg of drugs inside five duffel bags sent to Melbourne from a Colombian crime syndicate.</summary>
     <category term="Drug Offences"/>
     <published>2026-12-30T05:17:23+00:00</published>
   </entry>
@@ -303,70 +363,17 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/australia-vs-new-zealand-boxing-day-test-live-updates-day-five/107543468</id>
-    <title>Breaking: Boxing Day Test ends in a draw as rain washes out thrilling finale</title>
+    <title>Boxing Day Test ends in a draw as rain washes out thrilling finale</title>
     <updated>2026-12-29T22:31:36+00:00</updated>
     <author>
       <name>Andrew McGarry and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>Rain has ruined what should have been a thrilling finale to the Boxing Day Test, with play suspended after just two balls in the evening session of day five. Follow live.
+    <content type="html"><![CDATA[<p>New Zealand will head to the New Years Test in Sydney 1-0 up, with rain forcing a draw on day five at the MCG.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-30/australia-vs-new-zealand-boxing-day-test-live-updates-day-five/107543468"/>
-    <summary>Rain has ruined what should have been a thrilling finale to the Boxing Day Test, with play suspended after just two balls in the evening session of day five. Follow live.</summary>
+    <summary>New Zealand will head to the New Years Test in Sydney 1-0 up, with rain forcing a draw on day five at the MCG.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-29T22:31:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/driver-dies-in-fatal-car-fire-on-sydney-harbour-bridge/107544518</id>
-    <title>Fatal car fire on Sydney Harbour Bridge, motorists warned of delays</title>
-    <updated>2026-12-29T21:49:36+00:00</updated>
-    <content type="html"><![CDATA[<p>NSW Police say the driver and sole occupant was found dead inside the vehicle, with all northbound traffic on the Sydney Harbour Bridge currently at a standstill.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/driver-dies-in-fatal-car-fire-on-sydney-harbour-bridge/107544518"/>
-    <summary>NSW Police say the driver and sole occupant was found dead inside the vehicle, with all northbound traffic on the Sydney Harbour Bridge currently at a standstill.</summary>
-    <category term="Transport Accidents and Incidents"/>
-    <published>2026-12-29T21:49:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/sydney-hobart-yacht-race-overall-bci-origami/107544492</id>
-    <title>'We broke a lot of stuff': Ordeal ends with Sydney Hobart triumph</title>
-    <updated>2026-12-29T21:32:04+00:00</updated>
-    <author>
-      <name>James Dunlevie</name>
-    </author>
-    <content type="html"><![CDATA[<p>A team of "friends" is set to win the 2026 Sydney Hobart Yacht Race Overall Handicap prize — after an ordeal during which they almost ran out of food.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/sydney-hobart-yacht-race-overall-bci-origami/107544492"/>
-    <summary>A team of "friends" is set to win the 2026 Sydney Hobart Yacht Race Overall Handicap prize — after an ordeal during which they almost ran out of food.</summary>
-    <category term="Sailing"/>
-    <category term="Sport"/>
-    <published>2026-12-29T21:32:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/south-africa-england-cricket-test-aiden-markram-fined/107544470</id>
-    <title>Proteas star fined after bat hits spectator during Test win over England</title>
-    <updated>2026-12-29T21:12:42+00:00</updated>
-    <content type="html"><![CDATA[<p>South Africa opener Aiden Markram is sanctioned after throwing a bat that hit a spectator during the Proteas' 191-run victory over England.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/south-africa-england-cricket-test-aiden-markram-fined/107544470"/>
-    <summary>South Africa opener Aiden Markram is sanctioned after throwing a bat that hit a spectator during the Proteas' 191-run victory over England.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-29T21:12:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/offshore-oil-infrastructure-fish-ecology-findings/107372066</id>
-    <title>Sharks make oil rigs home, complicating infrastructure removal plans</title>
-    <updated>2026-12-29T21:01:40+00:00</updated>
-    <author>
-      <name>Danielle Pope</name>
-    </author>
-    <content type="html"><![CDATA[<p>Scientists find evidence that offshore energy infrastructure could be providing important habitat for breeding and safety for marine life.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/offshore-oil-infrastructure-fish-ecology-findings/107372066"/>
-    <summary>Scientists find evidence that offshore energy infrastructure could be providing important habitat for breeding and safety for marine life.</summary>
-    <category term="Nature"/>
-    <category term="Marine Biology"/>
-    <published>2026-12-29T21:01:40+00:00</published>
   </entry>
 </feed>

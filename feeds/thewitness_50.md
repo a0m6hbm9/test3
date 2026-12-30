@@ -1,3 +1,41 @@
+### 男子涉指示女伴槍殺友人　判囚24年　申終院上訴證明書被拒
+
+*2026-12-30 07:27｜The Witness*
+
+一名男子疑被友人騙財，向女伴提供槍械、唆使她槍殺對方，計劃最終失敗。男子被裁定串謀謀殺等兩罪成，判囚 27 年。上訴庭裁定他定罪上訴失敗，刑罰上訴得直，改判囚 24 年。 被告申請上訴至終審法院證明書，上訴庭周三（30 日）頒判詞指，原審已清晰引導陪審團串謀謀殺罪的元素，並已引導陪審團不可對保持緘默的錄影會面作不利推測，拒絕批出證明書。
+
+申請人蘇翰韜（原審判刑時 32 歲，報稱補習老師），2022 年被陪審團裁定串謀謀殺、串謀無牌管有槍械及彈藥兩罪成，法官李素蘭判囚 27 年。
+
+蘇不服定罪及刑罰提上訴，案件由上訴庭副庭長麥機智、上訴庭法官薛偉成及楊家雄審理。
+
+上訴庭去年 12 月開庭後，即日駁回定罪上訴，今年 6 月頒判詞，指案情嚴重、精心策劃，謀殺計劃失敗全屬事主幸運，蘇不應因此獲利，又同意蘇對社會造成持續危險。惟考慮各種因素後，上訴庭認為 27 年刑期過重，故裁定刑罰上訴得直，改判囚 24 年。
+
+針對定罪，蘇於 10 月 13 日申請逾期上訴至終審法院證明書，指本案涉及兩個具重大而廣泛重要性的法律論點：
+
+1. 若被告被控串謀謀殺罪，並指稱他與控方第一證人翟詠詩串謀殺害事主，裁定被告串謀罪名成立時， i. 是否須引導陪審團，確保他們確信翟詠詩具有致事主死亡的意圖； ii. 本案對陪審團的引導是否恰當？
+
+2. 如被告在其中一次警方錄影會面，於警誡下保持緘默，並於審訊時爭議錄影會面的自願性，控方可否以「被告沒在錄影會面期間，及時投訴警方行為不當」為由而盤問被告，以下哪一項是正確的法律立場： i. 控方可作出盤問，以顯示該投訴並不可信 ii. 由於被告在警誡下已行使其緘默權，盤問會侵犯該權利
+
+判詞指，原審已清晰引導陪審團，翟詠詩亦必須有殺人意圖，又指原審法官就串謀謀殺罪的元素向陪審團引導時，特別提及「串謀」必須有兩人或以上藉言語或行為達成協議，以實行共同計劃，而「各人均有意圖達成該協議的非法目的」。
+
+判詞續指，原審法官解釋，控方傳召翟詠詩以證明該協議及其性質，因為她是「協議的一方」。原審亦指出，本案有壓倒性的證據，顯示翟詠詩有殺人意圖，故此議題非具重大而廣泛重要性的法律論點。
+
+上訴庭：錄影會面自願性屬事實爭議
+
+判詞又指，蘇共有七次錄影會面，原審已引導陪審團，蘇在第五次錄影會面中保持緘默，「絕不可以任何方式」作不利推測，又指該次錄影會面不構成控方案情的一部分，因當中沒有任何控方可依賴的招認。
+
+至於其餘六次錄影會面，蘇均有回答問題，承認管有槍械及彈藥，但是否牽涉警方不當行為、自願性，屬事實爭議，交由陪審團裁決，故同樣非具重大而廣泛重要性的法律論點。
+
+總括而言，上訴庭認為蘇沒理由逾期上訴，拒絕延展申請時限，又指即使批准延展時限，亦會駁回上訴至終審法院證明書的申請。
+
+案情指，蘇翰韜於 2016 年底認識 16 歲女子翟詠詩，有一起玩野戰遊戲，兩人為性伴侶關係。2018 年，蘇不滿被友人林靖峰騙財，與翟詠詩等人策劃謀殺林靖峰，蘇指示翟跟蹤林，向她提供槍械等，兩人曾在廢校課室試槍，又指示翟到林住所樓下伏擊。蘇其後被捕，殺人計劃最終不成功。
+
+控罪指，蘇翰韜於 2018 年 11 月某日至 12 月 31 日在香港與翟詠詩及其他人，串謀謀殺林靖峰，及在 2018 年 3 月某日至 2019 年 1 月 1 日期間，串謀無牌管有槍械及彈藥，包括槍、滅聲器及彈藥。
+
+標籤：法庭、焦點、上訴至終審法院證明書、串謀無牌管有槍械及彈藥、串謀謀殺、社會
+
+
+---
 ### 大律師蘇信恩否認非禮襲擊　官裁表證成立　明年1.11月結案陳詞
 
 *2026-12-30 05:45｜The Witness*
@@ -373,93 +411,3 @@ X 在接受控方覆問時補充，他在小學階段曾被性侵，而在本案
 李娟早前認罪判罰 4,000 元，當時裁判官劉淑嫻表示：「警告你唔好再犯呀，同埋帶眼識人。」
 
 標籤：法庭、焦點、免針紙、戴港盛、盜竊、盜竊罪、社會
-
-
----
-### 年度案件回顧　2026法生了哪些事？
-
-*2026-12-29 01:04｜The Witness*
-
-2026 年，多宗國安案原審審結。《蘋果》案黎智英被判囚 20 年，為刑期最長的國安案被告，支聯會案鄒幸彤刑期最重，被判囚 7 年 3 個月；黃之鋒承認串謀勾結被判囚 10 年。另外，年內有 11 名國安案被告獲釋，《法庭線》按刑期推算其他被告預料獲釋日期。 蔡天鳳案原審審結，鄺球三父子被裁定謀殺罪成，判囚終身。宏福苑大火一年，經歷 30 場聽證會，政府公布獨立委員會報告，當中指大維修總承建商宏業及工程顧問鴻毅是罪魁禍首，點名 4 政府部門須為事件負責。宏業、鴻毅董事等 7 人被控誤殺等罪，168 名死者名單首度公開。 《法庭線》按月份整理 2026 年重要事件，與大家回顧年度法庭內外大事。 宏福苑大火 災民怎樣走過2026年？
-
-1 月，造成 39 人死亡的南丫海難死因研訊裁決，官裁定船廠不設水密門屬設計決定非漏裝， 遺屬不滿結果集體離庭 。4 名家屬其後再入稟高等法院申請司法覆核，要求推翻裁決，並就水密門設計問題重召研訊，惟因不獲批法援， 最終撤銷申請 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F01%2F619309605_887413290707228_6403746112187901836_n1.jpg&q=75"></div><p align="center"><em>南丫海難｜家屬</em></p>
-
-2 月，黎智英串謀勾結罪成 被判囚 20 年 ，《蘋果》高層等 8 人被判囚 6 年 3 個月至 10 年。黎確認不上訴， 馮偉光、林文宗提刑期上訴 ，明年 1 月 22 日審理； 前《蘋果》社長張劍虹提早獲釋 ，同案陳梓華、李宇軒據報亦提早獲釋（年內國安案被告出獄統計見下圖）。 政府申請充公黎逾億財產候裁決 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F02%2F0209-photo-20.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fimage-10.png&q=75"></div>
-
-3 月，宏福苑大火聽證會展開，至 7 月舉行共 30 場聽證會。 居民作供 講述逃生、跟家人訣別經過；消防處、勞工處、房屋局獨立審查組（ICU）等六部門代表 先後作證 ；委員會一方在 總結陳詞形容 ，宏福苑大維修是「集體借名遊戲」，把關的專業人士淪為「簽名機器」、「橡皮圖章」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F03%2F2026-03-19-11.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F03%2F2026-03-19-12.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F05%2F2026-05-06-01.png&q=75"></div><p align="center"><em>古小平 ICU</em></p>
-
-4 月，「一拳書館」辦西班牙文興趣班，被指違《教育條例》罪成 罰款 3.2 萬元 ；5 月，記協前主席陳朗昇被裁定採訪期間阻差辦公罪成，判囚 5 天， 上訴失敗即時服刑 。6 月， 獵人書店遭國安警搜查 ，宏業、鴻毅董事等 7 人被控誤殺等 25 罪， 168 名宏福苑大火死者名單首度公開 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F04%2FScreenshot-2026-04-10-at-5.30.36-PM-3.png&q=75"></div><p align="center"><em>一拳 龐一鳴</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F06%2F2026-06-02-20.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F06%2F0186_01_content_01-copy.jpg&q=75"></div><p align="center"><em>黃文萱</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F06%2F0168_content_02.2-copy.jpg&q=75"></div>
-
-7 月， 「田園書屋」、「留下書舍」遭國安警搜查 ，女店員被鎖上手扣帶走。8 月，吳靄儀因參與 8.18 流水式集會，參與未經批准集結罪成被判緩刑；大律師紀律審裁組裁定其專業失當投訴不成立， 大律師公會執委會提司法覆核 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F07%2F0200_03_link_02-copy.jpg&q=75"></div><p align="center"><em>留下書舍</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F0312_01_content_01-copy.jpg&q=75"></div><p align="center"><em>吳靄儀</em></p>
-
-9 月， 支聯會煽動顛覆案判刑 ，李卓人、何俊仁及鄒幸彤判囚 5 年 2 個月至 7 年 3 個月， 李卓人、鄒幸彤提上訴 ；612 基金案，5 名信託人上訴失敗， 吳靄儀表示將上訴至終審法院 ；記協主席鄭嘉如私人檢控前僱主《華爾街日報》 一罪成、一罪脫 ，明年 1 月 28 日判刑。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0261_01_content_03-copy-1.jpg&q=75"></div><p align="center"><em>支聯會案（攝：Nasha Chan）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0261_01_content_02-copy-06.jpg&q=75"></div><p align="center"><em>支聯會案 吳敏兒（攝：Nasha Chan）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0257_02_content_01-copy-2.jpg&q=75"></div><p align="center"><em>612基金案（攝：Nasha Chan）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0263_01_content_01-copy-3.jpg&q=75"></div><p align="center"><em>記協主席鄭嘉如（攝：Nasha Chan）</em></p>
-
-10 月，時事評論員王岸然被控披露與警方國安處會面內容案 開審 ，是妨害調查罪首案，他另被控發布煽動影片，明年 1 月 13 日裁決；林卓廷等 3 人涉逼刪示威者照片案， 律政司上訴失敗 ， 律政司確認不再上訴 ；匡智會時任助理舍監涉五度強姦輕度智障女院友， 強姦罪成判監 13 年 ；「爆炸頭」創辦人鄧浩榮及李盈姿，被指今年 8 月 31 日在港鐵太子站外散播假訊息煽動， 被扣查近兩日後准保釋 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-14-03.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-01-01.png&q=75"></div><p align="center"><em>爆炸頭 鄧浩榮</em></p>
-
-同月，政府公布宏福苑大火獨立委員會報告，當中提到大維修總承建商宏業及工程顧問鴻毅是罪魁禍首， 應受委員會最嚴厲批評 ，另報告點名屋宇署、ICU、消防處及勞工處須為事件負責。特首李家超率領高官鞠躬道歉，並宣布接受房屋局局長何永賢請辭。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-29-03.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-29-03.jpeg&q=75"></div>
-
-11 月，黃之鋒承認串謀勾結被 判囚 10 年 ，料須服刑至 2036 年。黃已提上訴。12 月，蔡天鳳遭殺害碎屍案，鄺球三父子被裁定謀殺罪成、 判囚終身 ，他們均已提上訴；47 人案 11 名被告申終極上訴， 終院批出許可 ，排期明年 4 月 7 日聆訊（國安案被告料獲釋日期見下圖）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F0400_02_content_01-copy-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-05-121.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-04.png&q=75"></div><p align="center"><em>譚方駿 張燕花</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-01.png&q=75"></div><p align="center"><em>郭莎樂</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_02-copy-1.jpg&q=75"></div><p align="center"><em>47人案 終極上訴許可 劉偉聰（Nasha Chan 攝）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F18.png&q=75"></div><p align="center"><em>47人案 終極上訴許可 岑子杰 彤媽（Nasha Chan 攝）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F11.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fout-15.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fout-16.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fout.png&q=75"></div>
-
-未來一年，仍有國安、社運上訴案件候法庭處理，例如 47 人案、《蘋果》案、 721 非白衣人案 ；宏福苑大維修誤殺案將於明年再訊，相關勞工處、屋宇署等票控案件亦會 陸續提堂 ，亦預料會出現由大火引起的民事申索。《法庭線》繼續身在現場，見證記錄。
-
-標籤：Uncategorized、專題、編輯推介、47人案、一拳書館、南丫海難、反修例、吳靄儀、大事回顧、宏業

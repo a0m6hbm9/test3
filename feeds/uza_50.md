@@ -50,6 +50,42 @@
 
 
 ---
+### 莫斯科宣布与古巴团结一致
+
+*2026-12-30 11:56｜Sherzod Isayev*
+
+俄罗斯总统谴责美国对古巴的军事行动，再次确认支持迪亚斯-卡内尔政府。此外，莫斯科指责华盛顿试图改变古巴政权，Euronews报道。
+
+
+---
+### 欧洲议会：欧盟可能在2040年前解体
+
+*2026-12-30 11:45｜Sherzod Isayev*
+
+欧洲议会为欧盟到2040年的发展准备了四种假设。其中，最悲观的图景是联盟解体。
+
+
+---
+### 联合国秘书长谴责美国对古巴的袭击
+
+*2026-12-30 11:33｜Sherzod Isayev*
+
+“Euronews”写道，对哈瓦那的袭击引起国际社会强烈不满，并导致巴黎、柏林、马德里等欧洲大城市爆发抗议示威。
+
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/29/10/23/oVngJJb6tqLO7speEpzxXMHDIv6b5Ch8_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>联合国支持美国解除对古巴的制裁</em></p>
+
+
+---
+### 北约呼吁大型公司为冲突做好准备
+
+*2026-12-30 11:01｜Sherzod Isayev*
+
+北约秘书长负责创新、混合威胁和网络安全的助理副手詹姆斯·阿帕图拉伊表示，他与大型公司负责人定期联系，敦促他们为冲突做好准备。
+
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/06/27/04/31/3o7wgBpI6ZFyttSW0MFoQbulshykE2e5_low.png?w=800&ssl=1&quality=75"></div><p align="center"><em>北约秘书长将会见土耳其、瑞典和芬兰官员</em></p>
+
+
+---
 ### 人工智能网络安全公司股价上涨
 
 *2026-12-29 18:15｜Sherzod Isayev*
@@ -100,8 +136,6 @@
 
 美国武装力量对哈瓦那军舰修理企业的打击在国际层面引发强烈反应。古巴政府将华盛顿的行动评价为无端侵略。欧洲城市爆发示威。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F26%2F9464834c0dceb309efcf823ad661cd30_low.webp&q=75"></div><p align="center"><em>美国：委内瑞拉之后轮到古巴了吗？</em></p>
-
 
 ---
 ### 一杯咖啡中凝聚的新疆精神
@@ -134,8 +168,6 @@
 
 在国际舞台上，对美国打击的反应各不相同。一些国家谴责这一举措，另一些则表示支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F26%2F9464834c0dceb309efcf823ad661cd30_low.webp&q=75"></div><p align="center"><em>美国：委内瑞拉之后轮到古巴了吗？</em></p>
-
 
 ---
 ### 贝赫鲁兹·卡里莫夫跻身欧洲最佳年轻后卫之列
@@ -151,42 +183,6 @@
 *2026-12-29 08:45｜Sherzod Isayev*
 
 在土耳其伊斯坦布尔举行的国际象棋快棋世界锦标赛已结束。印度选手普拉纳瓦·文卡特什成为比赛冠军。
-
-
----
-### 伊朗在制裁和海上封锁取消之前不会与美国谈判
-
-*2026-12-29 02:50｜Sherzod Isayev*
-
-伊朗外交部发言人伊斯梅尔·巴加伊在周度新闻发布会上表示，在制裁解除和美国海上封锁结束之前，德黑兰不会与华盛顿谈判。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F05%2F19%2F14%2F42%2FaZ1hKSvoNcRkOFug8M7WPODHlGxy7gcU_low.jpg&q=75"></div><p align="center"><em>特朗普暂停了对伊朗的打击计划，但是……</em></p>
-
-
----
-### 中国正在限制人文科学和创意艺术项目
-
-*2026-12-29 01:00｜Sherzod Isayev*
-
-中国大学正在为人工智能和高科技的利益认真审查教学项目。过去五年间，该国关闭了超过12000个本科项目。最大幅度的缩减影响了人文科学、艺术、文学和外语。
-
-
----
-### 塞尔维亚总统选举结束
-
-*2026-12-29 00:05｜Sherzod Isayev*
-
-学生运动候选人拉多米尔·萨伊奇奇在总统选举中以84.75%的得票率获胜。他将接替担任总统九年的亚历山大·武契奇。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F10%2F12%2F22%2FifcUlUGOQQaWUfhBksHL3nfBjryS0g49_low.png&q=75"></div><p align="center"><em>塞尔维亚总统：欧洲正处于一场大战的边缘</em></p>
-
-
----
-### 日本汽车工业预计将达成重大协议
-
-*2026-12-28 23:50｜Sherzod Isayev*
-
-日本“Honda Motor”公司提出与“Nissan Motor”合并资本以加强合作和提高竞争力的建议。NHK广播电视公司报道了这一消息。
 
 
 ---

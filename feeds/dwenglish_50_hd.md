@@ -1,3 +1,13 @@
+### Leverkusen collapse kills eight as police investigate blast
+
+*2026-12-30 07:18*
+
+The death toll following the collapse of a house in Leverkusen has risen to eight. Police said a resident may have deliberately caused an explosion at the site.
+
+標籤：News
+
+
+---
 ### Russia attacks Kyiv ahead of New Year ceasefire
 
 *2026-12-30 03:36*
@@ -173,16 +183,6 @@ Rescuers are searching for several missing after an an apartment building in Lev
 *2026-12-29 03:53*
 
 More than 1,750 flights were canceled and nearly 700,000 homes and businesses were left without power as a powerful storm engulfed the US East Coast.
-
-標籤：News
-
-
----
-### Putin 'apologizes' to Finland for Russian missile incursion
-
-*2026-12-28 19:26*
-
-After apologizing for a Russian missile incursion into Finnish air space, Russian President Vladimir Putin hosted Slovak PM Robert Fico in Moscow. Fico criticized EU sanctions on Russia and called for talks.
 
 標籤：News
 

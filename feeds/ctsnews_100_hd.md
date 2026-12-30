@@ -1,160 +1,52 @@
-### 彰化分署1/5精品法拍登場！名牌包最低千元起標　2架直升機不到3百萬！ - 生活
+### 陳傑憲休賽季行程滿　東京自主訓練.捷克訪Satoria - 運動
 
-*2026-12-30 14:00｜華視新聞網*
+*2026-12-30 15:15｜華視新聞網*
 
-彰化分署1/5精品法拍登場！名牌包最低千元起標 2架直升機不到3百萬！
+陳傑憲休賽季行程滿 東京自主訓練.捷克訪Satoria
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/6e/65/a1/4d/6e65a14d97fb68fa03383e3843827b54.webp"></div>
+「台灣隊長」陳傑憲，球季結束後，忙著當「棒球外交官」！他出現在中信兄弟岳東華，前往東京自主訓練的影片當中，還飛到捷克，和曾經三振大谷翔平的投手薩托利亞重逢。其實今年8月，陳傑憲就帶著這位捷克傳奇球員，一起逛台南夜市。這回換對方作東，兩人還一起走進飄雪的耶誕市集。
 
-法務部行政執行署彰化分署將於 1 月 5 日上午 10 時，在彰化縣警察局一樓中庭公開拍賣 26 個名牌包，包括愛馬仕、香奈兒、迪奧等知名精品，最低起標價僅新台幣 1,000 元。另外同日下午將於員林廳舍辦理不動產聯合拍賣，包括兩架直升機與相關零件，合併拍賣底價下殺至 274 萬 2,000 元。
+中信兄弟岳東華到日本東京自主訓練，影片裡卻有統一獅陳傑憲在練習揮棒，岳東華跟著教練邊聽邊試，也和陳傑憲交換打擊心得。兩人球季中是對手，休賽季是一起精進技術的好朋友。中信兄弟球員岳東華VS.球隊攝影師說：「(傑憲跟你說什麼)，叫我拍他啊，叫你拍他，(為什麼)他說他想看，那我為什麼，你又不是兄弟的，他說我們是『兄弟』。」
 
-彰化分署表示，上午精品法拍拍賣標的相當多元，從手提包、肩背包、手拿包到後背包及旅行袋一應俱全。其中愛馬仕湖水藍色手提包起標價為 7 萬 5,000 元，香奈兒橘色及深藍色後背包起標價均為 3 萬 2,000 元，迪奧黑色馬鞍包起標價為 8,000 元，另有 GUCCI 小紅包起標價為 4,000 元，JACQUEMUS 卡其色手提包起標價更僅 1,000元。各標的均定有底價，起標價並非底價，實際拍定價格仍依現場競價結果而定。
+「兄弟」多多，自來熟的陳傑憲，就連遠在捷克，也有熟面孔！統一獅球員陳傑憲說：「好久不見，Satoria。」受邀擔任航空公司航線大使，陳傑憲就開心打招呼，來迎接他的，是在電力公司上班的捷克傳奇投手Ondřej Satoria。
 
-(圖/翻攝自 法務部行政執行署彰化分署)
+2023年經典賽，他用3球三振大谷翔平，一戰成名，而和陳傑憲，雖然始終沒有機會在球場上正面交手，但私底下卻交流多多。捷克國家隊退役投手Ondřej Satoria說：「我完全沒想到，跟隊長陳傑憲一起傳接球，會在我2026的清單裡面，結果還真的發生了。」
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/8a/6e/86/d2/8a6e86d22d1d201582392c8fbf02babd.webp"></div>
+兩人在布拉格城堡抬頭看教堂尖塔，也走過庫特納霍拉的石板路。來到布爾諾，耶誕市集飄著雪，攤位上賣的當地美食，台灣隊長也來嚐一口。統一獅球員陳傑憲說：「我覺得跟我們，在台灣吃的香腸真的不太一樣，讚，而且它很大支。」
 
-彰化分署說明，本次精品包拍賣自當日上午 9 時至 10 時開放民眾賞包，上午 9 時 30 分起受理登記，上午 10 時正式採公開喊價方式辦理拍賣，精品包拍定價款得依公告規定以現金或信用卡刷卡方式支付。同場亦將拍賣先前預告俗稱金皮蛋的勞力士(ROLEX)手錶，提醒有意參與競買的民眾，務必於拍賣前詳閱各該標的最新拍賣公告，確認應買資格及相關付款規定。
+今年8月，Satoria從布拉格來台，陳傑憲帶他逛台南夜市，兩人就坐在攤位前吃小吃。夏天，兩人在台灣搭肩比讚。冬天，在捷克的耶誕樹下揮手。台灣隊長，持續用棒球交朋友。
 
-下午的不動產聯合拍賣，包括台灣南投地方檢察署囑託之直升機及相關零件第 2 次拍賣，包括ROBINSON R22 Beta II 及 Aerospatiale SA341G兩架直升機與相關零件，合併拍賣底價下殺至 274 萬 2,000 元。
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-彰化分署提醒，有意購買直升機的民眾，應事先向交通部民用航空局確認飛航資格、適航條件及停放場所，並詳閱拍賣公告，以免拍定後才發現無法實際使用。
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-其他標的包括彰化縣溪湖鎮、二林鎮、社頭鄉及芬園鄉等地之土地或建物(含持分標的)，下午 2 時 30 分起受理現場投標，下午3 時公開開標。歡迎有興趣參與法拍、關心公義的民眾踴躍參與法拍。
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610093088138.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115155.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/04/d0/0b/d4/04d00bd477837fe263d3ac5f6560dc57.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611113099764.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117428.jpg"></div>
-
-標籤：拍賣、彰化、精品、包包、直升機、法拍
+標籤：棒球、東京、陳傑憲
 
 
 ---
-### 金正恩痛批美空襲古巴野蠻　但對川普仍有好感 - 國際
+### 姚淑文轉任市府顧問引議　蔣萬安：有可借重之處、給些時間再評價 - 政治
 
-*2026-12-30 14:00｜華視新聞網*
+*2026-12-30 14:54｜華視新聞網*
 
-金正恩痛批美空襲古巴野蠻 但對川普仍有好感
+姚淑文轉任市府顧問引議 蔣萬安：有可借重之處、給些時間再評價
 
-美軍空襲古巴，引發北韓領導人金正恩強烈譴責，痛批美國行徑野蠻，再度跨越紅線。不過談到美國總統川普，金正恩卻表示至今對他仍然抱有好感。
+<div align="center"><img src="https://www.cts.com.tw/data/images/18/73/4a/f3/18734af3d832412ada6a67237fca058d.webp"></div>
 
-根據北韓官媒朝中社30日報導，金正恩29日在平壤出席最高人民會議發表施政演說。他痛批美國繼委內瑞拉和伊朗後，今年第3度對主權國家動武，公然踐踏國際法，要求美方立即解除對古巴的制裁和封鎖。
+前台北市社會局長姚淑文轉任市府有給職顧問引發討論，對此，台北市長蔣萬安今（30）日受訪回應，姚淑文在學術界、實務界有相當經驗，與各團體聯繫密切，還是有可借重的地方，不妨給團隊一些時間再評價。
 
-不過金正恩也強調，自己和川普私交良好，只要美方尊重北韓的擁核地位，撤回敵對政策，雙方就沒有理由不能好好相處。
+針對姚淑文轉任市府顧問一事，蔣萬安受訪時回應，市府顧問跟局處首長不太一樣，要處理跟思考的問題也不同，姚淑文最重要她在學術界還有實務界有相當的經驗，跟各個團體聯繫的非常密切，
 
-標籤：古巴、美軍、川普、空襲、金正恩
+蔣萬安說，「所以我們認為還是有可以借重她的地方，提供諮詢跟建議，請大家不妨給團隊一些時間再來評價」。
 
-
----
-### 美軍突襲古巴瞬間曝！　哈瓦那港驚見巨大火光 - 國際
-
-*2026-12-30 14:00｜華視新聞網*
-
-美軍突襲古巴瞬間曝！ 哈瓦那港驚見巨大火光
-
-美軍空襲古巴，動武正當性備受質疑！儘管川普政府宣稱古巴對美國構成直接威脅，就連英法兩大盟友也罕見公開和美國唱反調。如今美軍突襲古巴首都哈瓦那港的畫面也陸續曝光，衛星影像更顯示，港區內的倉庫已經化為一片瓦礫。
-
-原本一片漆黑的健身房，外頭一瞬間就亮起巨大火光，緊接著傳來的是陣陣爆炸聲響，古巴健身房老闆Guillermo Sanchez說：「爆炸的衝擊讓所有窗戶都在震動，我本能地趕緊退開，跑下樓想逃出健身房，因為我以為整棟樓就要塌了。」
-
-美軍當地時間28日凌晨，突襲古巴首都哈瓦那港，比對空襲前後的衛星影像，緊鄰綠色屋頂的倉庫，如今已經化為一片瓦礫，附近其他廠房也能看到受損痕跡。
-
-美國總統川普說：「我們希望看到一個自由的古巴，我相信這一天終將到來。」不過這場攸關美國國家安全的，重大軍事行動，副總統范斯卻格外低調，川普下令時他不只人不在海湖莊園，事後記者會也不見他的身影。
-
-美國駐聯合國大使瓦爾茲說：「這張照片就是在那棟，遭摧毀的建築物內拍攝的。」聯合國安理會29日召開緊急會議，美國駐聯合國大使瓦爾茲火力全開，強調美國和古巴相隔只有145公里，美國境內的關鍵基礎設施，短短幾分鐘內就可能遭到攻擊。
-
-古巴駐聯合國代表古茲曼說：「古巴從未取得或研發，用來攻擊美國領土的進攻性武器，未來也不會這麼做，但我們絕不會放棄自衛的主權。」
-
-究竟古巴對美國的威脅有多大，路透社引述兩名美國官員透露，美方掌握的情報並未顯示，古巴有能力以無人機攻擊美國，甚至顯示當地的無人機技術早已過時，美國駐聯合國大使瓦爾茲說：「他(川普)並沒有收到緊急情報，說接下來一個小時內就會有行動，他要採取行動防止這種事發生。」
-
-不過美方先發制人的說法，就連自家歐洲盟友也不買單，同樣身為聯合國安理會，常任理事國的英國和法國，更罕見公開和美國唱反調。
-
-英國駐聯合國大使金塔希說：「我們沒有看到足以證明，12月28號這場軍事行動，符合國際法的證據，因此我們無法支持這項行動。」聯合國秘書長古特瑞斯，更直接譴責美軍違反國際法，強調國際社會必須以法治為依歸，不能任由強權說了算。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-標籤：古巴、美軍、哈瓦那、空襲
-
-
----
-### 晶片走私風波延燒　紐時爆交易多在「雙黃」會面前後 - 國際
-
-*2026-12-30 14:00｜華視新聞網*
-
-晶片走私風波延燒 紐時爆交易多在「雙黃」會面前後
-
-輝達晶片走私風波延燒，美國紐約時報發現，每當Megaspeed進行大量輝達晶片交易前後，輝達執行長黃仁勳都會跟黃樂會面，指出2人在全世界遊山玩水、吃喝玩樂之際，背後可能都涉及大量晶片交易。
-
-輝達執行長黃仁勳風波未平，日前新加坡正式起訴資料中心公司Megaspeed，紐約時報持續追擊，又從數百分Megaspeed內部文件，挖出更多晶片交易內幕。
-
-紐約時報記者Paul Mozur說：「這些文件顯示的是一個實際規律，我們看到黃仁勳和黃樂，在晶片交易開始後很快就見面，這可以追溯到2023年，他們首次見面，Megaspeed在這一週內，就提供阿里巴巴數百萬美元的晶片。」
-
-根據紐約時報報導，黃仁勳和時任Megaspeed主管的黃樂，2023年12月曾在新加坡餐敘，一週後Megaspeed便提供中國科技巨擘阿里巴巴，1500台搭載輝達晶片的伺服器，用於新加坡雲端業務，隔月又敲定一筆價值8.2億美元，相當於271億台幣的交易。
-
-紐約時報記者Paul Mozur說：「我們實際看到的是，這些會面都在大型交易後不久，這個流程一再地發生。」紐約時報發現，每當「雙黃」碰面，勢必出現大筆晶片交易，另外紐約郵報也整理，兩人足跡遍布新加坡、台北、上海、北京以及美國加州聖馬丁，兩人吃喝玩樂之際，背後恐怕都涉及晶片。
-
-整場風波如今衝擊AI產業，而由民主黨掌控的新一屆美國國會，預計明年2月9日舉行聽證會，特斯拉執行長馬斯克、OpenAI執行長阿特曼和Anthropic執行長阿莫戴等5位AI巨頭，將出席眾議院作證，這也被認為是民主黨，試圖進一步監管AI產業的跡象。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093109949.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116613.jpg"></div>
-
-標籤：交易、走私、晶片、輝達、Megaspeed
-
-
----
-### 淚別老臣！　「嘴綠」Green遭勇士交易　換來「一眉」Davis - 運動
-
-*2026-12-30 13:55｜華視新聞網*
-
-淚別老臣！ 「嘴綠」Green遭勇士交易 換來「一眉」Davis
-
-NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包送到華盛頓巫師，換來明星中鋒戴維斯。消息一出，讓球迷相當震驚。36歲的Green，曾經跟柯瑞聯手，為勇士拿過4座總冠軍，勞苦功高，但卻沒能在效力15年的球隊待到退休。
-
-前金州勇士前鋒Draymond Green(2026.2)說：「我已經在這裡打了13年半的球，我不知道會不會在這裡畫下句點，如果真的結束了，那會是多X的一段旅程啊，我會付罵髒話的罰款，這是段超X的旅程。」所有的美好終將落幕，而球迷們見證了一個時代的結束。金州勇士跟華盛頓巫師，做出震撼交易。
-
-效力15年，貢獻4座總冠軍的老將Draymond Green離隊，跟Kristapas Porzingis、Moses Moody以及2032年的無保護首輪籤，換來明星中鋒Anthony Davis。
-
-雙方經紀人Rich Paul說：「Green有很成熟的思考能力，當我跟他說這筆交易時，他回我，「老兄，我完全可以理解」，他知道不管發生什麼，勇士永遠是他的家。」
-
-從理性角度來看，勇士當家球星Stephen Curry已經38歲，爭冠機會越來越少。加上本季至今，球隊戰績只有16勝17敗，排在西區第11。為了補強，把場均只剩4.3分的「嘴綠」送走，並不令人意外。賽事主播說：「球回到Davis手上，禁區空了他直接灌籃。」
-
-33歲的AD，過去幾年飽受傷勢困擾，這季表現回春，前33戰只缺席6次，場均超過24分。他跟Curry，還有正在養傷的士官長Jimmy Butler，可望組成球星三巨頭。至於Green的下一站，則還不確定會是巫師，ESPN報導，他可能會選擇買斷，76人、湖人、火箭都有興趣網羅。
-
-金州勇士後衛Stephen Curry(2026.12.25)說：「再過4年吧，我們就會來當耶誕大戰的觀眾，坐在那邊，跟他們做一樣的事。」作為歷史三分球王，Curry生涯有760記外線，都是來自 Green的助攻，兩人在這項數據打破紀錄。或許職業籃球終究得回歸生意，但一幕幕經典畫面，將成為永恆回憶。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-標籤：NBA、金州勇士、green、華盛頓巫師
+標籤：台北市、姚淑文、蔣萬安
 
 
 ---
@@ -190,13 +82,13 @@ NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包�
 
 氣象署預報員林伯東說：「北部以及宜蘭溫度的降幅，會比較明顯一點點。從前一天白天也就是明天白天。大致上高溫還有22到23度左右，一路一直降到1月1號的清晨，大概只剩下15到16度左右。」跨年夜各地活動熱鬧登場，交通疏運也同步升級，開心跨年也要多留意保暖。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115416.jpg"></div>
 
@@ -226,13 +118,13 @@ NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包�
 
 馬公市陽明里里長林財傳說：「在澎湖是非常罕見的，一定會賣到一個很好的價錢，讓這個辛苦的漁民，能夠歡歡喜喜的過年。」漁民靠海生活，年底滿載而歸，辛苦捕獲到大魚，也能放心過個好年。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116523.jpg"></div>
 
@@ -260,13 +152,13 @@ NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包�
 
 再來看看其他攤商，也有百元烏魚子，一包也是10片，每一片的似乎比較厚一點，但是烏魚子有好壞之分，當然也會有價差，近年很夯的一口烏魚子，品質跟價格都有相對的落差，民眾購買時可以多比較，至於要買多少錢的，端看個人的選擇。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610283094914.jpg"></div>
 
@@ -292,13 +184,13 @@ NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包�
 
 連鎖品牌路易莎咖啡同樣也是30號起漲價，飲品餐食及甜點全品項都調漲5元，整體平均漲幅約3%，路易莎表示因應近期原物料持續上漲，及基本工資調漲等成本壓力，所以30日起調整大部分商品售價。對消費者來說，今年初許願的財富自由，原來是財富自由的離開了我們的錢包。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/74/b7/1d/cd/74b71dcd0e46aad0fac890e829cb668f.webp"></div>
 
@@ -326,9 +218,13 @@ NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包�
 
 隨著姚淑文轉任顧問的安排，能否消弭外界質疑，新任團隊又能否真正改善社會安全網，還有待時間檢驗。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F12%2F77%2F28%2F83127728d112c451270cf8ab4a602cf7.webp&q=75"></div>
 
@@ -352,13 +248,13 @@ NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包�
 
 文化部長李遠說：「我們就用一個很精密的計算，找到離島跟台灣本島大概是80個地方的人，那些人要使用的時候，要一小時才能到達第一個文化幣的點，所以我們明年就試著開始，推出這個文化平權的文化幣。」考量使用文化幣的交通距離等因素，推動「文化平權」的文化幣，要縮小全台不同地區之間文化資源的落差。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612303117323.jpg"></div>
 
@@ -384,9 +280,13 @@ NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包�
 
 而在前一天28日，則是有駕駛疑似操控不慎，轉彎時撞上違建的冷氣柵欄，基隆市長謝國樑說：「公車司機的這個本身車輛的訓練，要做得更好一點。」全新電動公車才剛上路，短短兩天就發生3起插曲，未來在系統調配人員熟練度都得再精進，以免類似情況再發生。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612113110923.jpg"></div>
 
@@ -414,13 +314,13 @@ NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包�
 
 對於時程安排有信心，只是在野整合，分秒必爭，台中立委羅廷瑋，隔空喊話，期盼黨中央腳步再快一點，立委(國)羅廷瑋說：「不是只有台中，雲林嘉義，我們所有的這些立委補選的人手，都希望趕快去底定，這更是民眾黨這邊他們希望能夠有所整合的目標。」 九合一選戰後，檢討聲浪四起，國民黨能否止血回穩？就看立委補選，關鍵一役。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/79/6c/f6/c5/796cf6c538671a6d63c372c9890acc90.webp"></div>
 
@@ -452,13 +352,17 @@ NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包�
 
 隨著黨主席賴清德拍板徵召，預計30日中執會正式通過後，劉方慈將正式披掛上陣，接下來如何在短短兩個多月內，快速撫平黨內雜音穩住何欣純留下的基本盤，成為最大考驗。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117385.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117384.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117384.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F12%2F77%2F28%2F83127728d112c451270cf8ab4a602cf7.webp&q=75"></div>
 
@@ -482,17 +386,17 @@ NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包�
 
 警方強調飼主，如果堅持不交代清楚狗狗的去處，會涉及湮滅證據的問題，訊問後會移交檢方複訊，並建請聲押，爆發疑似虐犬事件，市府各局處大動作查辦，成為台南首件以動保法，聲請搜索票建請聲押的案例，要持續釐清，是否涉及違法事件。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/UbHfRN55RTA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yEu94DE466c/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116531.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117384.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117384.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F12%2F77%2F28%2F83127728d112c451270cf8ab4a602cf7.webp&q=75"></div>
 
@@ -522,19 +426,19 @@ NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包�
 
 雖然目前看來比較像是一場網路玩笑，但也反映出房價高漲，讓買房這件事有了更多天馬行空的想像，甚至連旅館都能成為，網友揪團合資的目標。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117174.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117174.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117173.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117173.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117171.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117171.jpg"></div>
 
 標籤：汽車旅館、集資、出售
 
@@ -556,15 +460,19 @@ NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包�
 
 肇事的陳姓婦人向警方供稱，是因車輛機械故障才會釀禍，不過警方初步調查懷疑，駕駛可能是因倒車時不慎擦撞後方車輛，一時緊張誤踩油門，才釀成憾事。詳細肇事原因、責任歸屬，仍待進一步調查釐清。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116953.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116889.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116955.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116953.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116889.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293116955.jpg"></div>
 
 標籤：車禍、暴衝、木柵、外送員
 
@@ -576,7 +484,7 @@ NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包�
 
 台中育兒租金補貼1/1開放申請！ 0-12歲子女補助4000元、人數無上限
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F22%2F56%2F56%2F9f%2F2256569fc31dc1252645c9022ee3ce26.webp&q=75"></div><p align="center"><em>(圖/台中市政府 提供)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/22/56/56/9f/2256569fc31dc1252645c9022ee3ce26.webp"></div><p align="center"><em>(圖/台中市政府 提供)</em></p>
 
 為減輕租屋家庭育兒負擔，台中市政府運用囤房稅稅收辦理「台中市育兒租金補貼」，自明（116）年1月1日起至12月31日受理申請。台中市政府住宅發展工程處表示，凡在台中租屋且符合財稅規定的市民，每名0至12歲子女可獲4,000元補助，補助子女數不設上限，承租社會住宅的家庭也可申請，預計補貼約1萬6,930戶，若經費提前用罄，將提前停止受理。
 
@@ -586,13 +494,13 @@ NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包�
 
 住宅處提醒，採紙本申請的民眾，請於受理期間填妥申請書及備妥相關文件，於上班時間親送至住宅處住宅服務科（台中市西屯區文心路二段588號行政1館），或以郵寄方式提出申請，申請日期以寄出時郵戳為憑。相關補貼資訊及申辦疑問，可洽諮詢服務專線04-2293-6001。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612293116981.jpg"></div>
 
@@ -624,19 +532,19 @@ NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包�
 
 民眾說：「它的湯是一些內臟下去熬，湯喝起來會比較濃郁，而且他們把那些處理得很乾淨。」而這家店主要是販售米粉和炒麵，湯品只是搭配餐點，如果只單買湯，對店家來說也會增加負擔，民眾有自身消費需求，店家也有經營上的考量，一碗湯能不能單獨販售，意外成為網友討論焦點。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/UbHfRN55RTA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yEu94DE466c/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117187.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117187.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117186.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117186.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117175.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117175.jpg"></div>
 
 標籤：小吃店、高雄、湯品
 
@@ -648,7 +556,7 @@ NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包�
 
 上任後第一個元旦升旗！ 鄭朝方送「竹縣氣味洗沐露」限量2027份
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd0%2F00%2F0e%2Fb0%2Fd0000eb03a78f952048310d30f290ca7.webp&q=75"></div><p align="center"><em>(圖/新竹縣政府 提供)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/d0/00/0e/b0/d0000eb03a78f952048310d30f290ca7.webp"></div><p align="center"><em>(圖/新竹縣政府 提供)</em></p>
 
 新竹縣長鄭朝方上任後的第一個元旦，將於116年1月1日在縣府前廣場與鄉親一同迎接2027年。新竹縣政府今年以「美好新竹・星耀未來」為主題舉辦元旦升旗典禮，並特別準備2,027份紀念品，包含廣受鄉親喜愛的「竹縣氣味旅行用洗沐露」、星耀加油棒及質感娃包，希望在新年的第一天，將屬於新竹縣的香氣送給大家，洗去過去一年的疲憊，帶著好心情迎接新的一年。
 
@@ -656,27 +564,43 @@ NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包�
 
 鄭朝方表示，氣味是生活中美好的一部分，也是認識一座城市的方式。今年元旦特別準備2,027份紀念品，包含廣受鄉親喜愛的「竹縣氣味旅行用洗沐露」、星耀加油棒及質感娃包。元旦當日上午6時20分起，將依現場排隊動線發放物資號碼牌，每人限領1張，發完為止，並於上午6時40分至8時30分開放兌換。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F49%2F2d%2F4a%2Fed%2F492d4aed941cca90ff5e44e3e306fbb1.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/49/2d/4a/ed/492d4aed941cca90ff5e44e3e306fbb1.webp"></div>
 
 另外，今年特別邀請榮獲「2026新竹縣客家新曲獎」第一名的新生代創作歌手陳俊名（MINN）帶來音樂演出，國歌及國旗歌則由泰雅之聲合唱團與兒童共同領唱，讓不同族群、不同世代的歌聲，伴隨國旗冉冉升起。現場也安排國軍娃娃與大小朋友同樂，舞台左側草地設有特色打卡背板，讓鄉親留下新年的第一張合影。
 
 鄭朝方表示，2027年是新竹縣政嶄新的一年，縣府團隊將以務實的腳步、精準的施政思維，做好每一項建設，讓美學融入日常，讓鄉親的生活一天比一天更好。誠摯邀請十三鄉鎮市的好朋友，元旦清晨相聚縣府前廣場，在新年的第一道晨光中，共同迎接新竹縣的美好未來。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/UbHfRN55RTA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yEu94DE466c/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610103088202.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610103088202.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117414.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117413.jpg"></div>
 
 標籤：紀念品、元旦、鄭朝方、洗沐露
+
+
+---
+### 金正恩痛批美空襲古巴野蠻　但對川普仍有好感 - 國際
+
+*2026-12-30 14:00｜華視新聞網*
+
+金正恩痛批美空襲古巴野蠻 但對川普仍有好感
+
+美軍空襲古巴，引發北韓領導人金正恩強烈譴責，痛批美國行徑野蠻，再度跨越紅線。不過談到美國總統川普，金正恩卻表示至今對他仍然抱有好感。
+
+根據北韓官媒朝中社30日報導，金正恩29日在平壤出席最高人民會議發表施政演說。他痛批美國繼委內瑞拉和伊朗後，今年第3度對主權國家動武，公然踐踏國際法，要求美方立即解除對古巴的制裁和封鎖。
+
+不過金正恩也強調，自己和川普私交良好，只要美方尊重北韓的擁核地位，撤回敵對政策，雙方就沒有理由不能好好相處。
+
+標籤：古巴、美軍、川普、空襲、金正恩
 
 
 ---
@@ -694,9 +618,13 @@ NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包�
 
 恆春氣象站主任薛全義說：「輻射霧的話，當日出後霧散去，接下來的白天的天氣應該都會比較好，大概是屬於多雲到晴天的這種天氣。」隨著太陽升起濃霧慢慢消散，不過清晨一場大霧，讓城市景色變得朦朧，也讓清晨的用路人，交通安全多了幾分考驗。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117413.jpg"></div>
 
@@ -734,7 +662,7 @@ NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包�
 
 從小眾精品到日常小奢侈 便利商店精品咖啡以風味創新與跨界聯名帶動浪潮
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff6%2F02%2Fda%2F57%2Ff602da5772475903bae50c49aa5b9b8e.webp&q=75"></div><p align="center"><em>圖一、非價格討論與正面話題類型佔比</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/f6/02/da/57/f602da5772475903bae50c49aa5b9b8e.webp"></div><p align="center"><em>圖一、非價格討論與正面話題類型佔比</em></p>
 
 咖啡已從提神飲品，轉變為日常生活中的儀式感與自我犒賞；便利商店則因取得方便、價格親近，成為許多消費者接觸精品咖啡的入門場域。從近兩年「超商精品咖啡」討論聲量表現可觀察到，2026 年 1–11 月討論筆數達 5,724 筆，較 2025 年同期的 3,837 筆成長約 49%，顯示精品咖啡話題逐漸由小眾圈層擴散到一般消費者的日常討論。
 
@@ -746,7 +674,7 @@ NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包�
 
 相較全家 Let’s café 單品咖啡的討論多聚焦於特定豆款及品項名稱「阿里山、黃水晶、巴西、堅果」，統一超商CITY PRIMA 精品咖啡更展現豐富且具深度的風味討論，凸顯其在咖啡市場的專業形象與品牌差異化優勢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc5%2F61%2F23%2F5b%2Fc561235bb7566594f85a6fe4d14c5a2b.webp&q=75"></div><p align="center"><em>圖二、風味相關文字雲</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/c5/61/23/5b/c561235bb7566594f85a6fe4d14c5a2b.webp"></div><p align="center"><em>圖二、風味相關文字雲</em></p>
 
 進一步觀察，從統一超商 CITY PRIMA 精品咖啡的風味討論面向表現可觀察到，網友最常提及「順口不苦」，其次為「果香調性」、「產區處理法」與「層次尾韻」，顯示網友對統一超商 CITY PRIMA的印象，除了好入口，也延伸到果香、產區與層次等精品咖啡的風味語彙。
 
@@ -758,65 +686,73 @@ NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包�
 
 從統一超商 CITY PRIMA 精品咖啡的聯名討論表現可觀察到，正面內容以「收藏價值」67.0%與「設計質感」53.3%為主，「情緒價值」也占 43.2%，顯示聯名商品不僅是「買來收藏」，也帶出開心、驚喜與心動等情緒連結。由此可見，超商精品咖啡除價格競爭外，也正在發展出以收藏、設計與情緒為核心的多元消費價值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F61%2F8c%2F56%2F09%2F618c56093ffd3d4f85238c791820bdef.webp&q=75"></div><p align="center"><em>圖三、風味面向雷達圖</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/61/8c/56/09/618c56093ffd3d4f85238c791820bdef.webp"></div><p align="center"><em>圖三、風味面向雷達圖</em></p>
 
 從價格討論、風味口碑到創新飲品與跨界聯名，可以觀察到，超商精品咖啡除了價格競爭，也正發展更多元的消費價值。統一超商 CITY PRIMA 精品咖啡以精品風味為核心，透過創新飲品豐富消費體驗，再以跨界聯名延伸品牌的情緒價值與生活風格，讓消費者選擇一杯咖啡的理由，不再只是優惠。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F70%2F12%2F0f%2F76%2F70120f76a52a337fc4726e5e8b22b689.webp&q=75"></div><p align="center"><em>圖四、聯名正面話題類型佔比</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/70/12/0f/76/70120f76a52a337fc4726e5e8b22b689.webp"></div><p align="center"><em>圖四、聯名正面話題類型佔比</em></p>
 
 分析區間與資料來源：本文分析期間為 2026 年 1 月 1 日至 11 月 30 日。
 
 資料涵蓋：社團、論壇與 Threads 等網友自然討論，統一超商 CITY PRIMA 精品咖啡共 4,438 筆、全家 Let’s café 單品咖啡共 1,613 筆。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/7e/2a/30/6b/7e2a306b442ff7eee0783d438833c2d8.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F28%2F95%2Fd4%2F96%2F2895d496bc283e6d2749bd4d69e882b7.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/28/95/d4/96/2895d496bc283e6d2749bd4d69e882b7.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612303117337.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612303117337.jpg"></div>
 
 標籤：精品咖啡
 
 
 ---
-### C羅獲頒"史上最偉大獎" 透露兒子是姆巴佩粉絲 - 運動
+### 彰化分署1/5精品法拍登場！名牌包最低千元起標　2架直升機不到3百萬！ - 生活
 
-*2026-12-29 19:45｜華視新聞網*
+*2026-12-30 14:00｜華視新聞網*
 
-C羅獲頒"史上最偉大獎" 透露兒子是姆巴佩粉絲
+彰化分署1/5精品法拍登場！名牌包最低千元起標 2架直升機不到3百萬！
 
-第17屆環球足球獎，週一晚間在杜拜登場！傳奇球星C羅，不僅獲頒「史上最偉大球員獎」，還親自擔任頒獎人，將「年度最佳男子球員」獎，送到法國前鋒姆巴佩(Kylian Mbappé)手中。而眾所皆知，姆巴佩從小就視C羅為偶像，典禮上，還播出兩人2012年第一次見面時的經典合照。C羅更透露，現在兒子最喜歡的球員，就是姆巴佩。
+<div align="center"><img src="https://www.cts.com.tw/data/images/6e/65/a1/4d/6e65a14d97fb68fa03383e3843827b54.webp"></div>
 
-主持人說：「現在要公布第17屆環球足球獎，史上最偉大球員獎。」C羅接過這座「最偉大球員獎」，每顆水晶都代表他的一個正式進球，992顆，還留了8個空位。
+法務部行政執行署彰化分署將於 1 月 5 日上午 10 時，在彰化縣警察局一樓中庭公開拍賣 26 個名牌包，包括愛馬仕、香奈兒、迪奧等知名精品，最低起標價僅新台幣 1,000 元。另外同日下午將於員林廳舍辦理不動產聯合拍賣，包括兩架直升機與相關零件，合併拍賣底價下殺至 274 萬 2,000 元。
 
-C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重要。姆巴佩也相信偶像能辦得到，這天也從C羅手中，接過「年度最佳男子球員」獎！
+彰化分署表示，上午精品法拍拍賣標的相當多元，從手提包、肩背包、手拿包到後背包及旅行袋一應俱全。其中愛馬仕湖水藍色手提包起標價為 7 萬 5,000 元，香奈兒橘色及深藍色後背包起標價均為 3 萬 2,000 元，迪奧黑色馬鞍包起標價為 8,000 元，另有 GUCCI 小紅包起標價為 4,000 元，JACQUEMUS 卡其色手提包起標價更僅 1,000元。各標的均定有底價，起標價並非底價，實際拍定價格仍依現場競價結果而定。
 
-頒獎人C羅說：「姆巴佩。」姆巴佩14歲那年，獲邀到皇家馬德里，和C羅拍下合照，粉絲用AI重現經典畫面。，而姆巴佩這天不僅和當年崇拜的人一起站上頒獎台，還得知自己變成偶像兒子的偶像。
+(圖/翻攝自 法務部行政執行署彰化分署)
 
-葡萄牙足球員C羅說：「我兒子Mateo很喜歡他，現在他最愛的球員是姆巴佩，已經不是我了。」兩代足球巨星同台，還被問到，如果能向對方借一項本事，會挑什麼？姆巴佩想要的，是C羅贏了這麼多年，還想繼續贏的那股渴望。那輪到C羅選呢？
+<div align="center"><img src="https://www.cts.com.tw/data/images/8a/6e/86/d2/8a6e86d22d1d201582392c8fbf02babd.webp"></div>
 
-葡萄牙足球員C羅說：「如果我現在有他(姆巴佩)的速度，我再踢10年都沒問題，我一定能進2000球。」已經41歲的C羅，也提到自己和梅西，離退休愈來愈近，期待姆巴佩這一代，接下世界足壇的棒子。而追求生涯第1000球的過程，難免感到焦慮，但他相信只要保持耐心，千球總有一天會到來。
+彰化分署說明，本次精品包拍賣自當日上午 9 時至 10 時開放民眾賞包，上午 9 時 30 分起受理登記，上午 10 時正式採公開喊價方式辦理拍賣，精品包拍定價款得依公告規定以現金或信用卡刷卡方式支付。同場亦將拍賣先前預告俗稱金皮蛋的勞力士(ROLEX)手錶，提醒有意參與競買的民眾，務必於拍賣前詳閱各該標的最新拍賣公告，確認應買資格及相關付款規定。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+下午的不動產聯合拍賣，包括台灣南投地方檢察署囑託之直升機及相關零件第 2 次拍賣，包括ROBINSON R22 Beta II 及 Aerospatiale SA341G兩架直升機與相關零件，合併拍賣底價下殺至 274 萬 2,000 元。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+彰化分署提醒，有意購買直升機的民眾，應事先向交通部民用航空局確認飛航資格、適航條件及停放場所，並詳閱拍賣公告，以免拍定後才發現無法實際使用。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/UbHfRN55RTA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+其他標的包括彰化縣溪湖鎮、二林鎮、社頭鄉及芬園鄉等地之土地或建物(含持分標的)，下午 2 時 30 分起受理現場投標，下午3 時公開開標。歡迎有興趣參與法拍、關心公義的民眾踴躍參與法拍。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yEu94DE466c/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115358.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112957.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-標籤：阿拉伯聯合大公國、足球、杜拜、C羅、姆巴佩
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/04/d0/0b/d4/04d00bd477837fe263d3ac5f6560dc57.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611113099764.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117428.jpg"></div>
+
+標籤：拍賣、彰化、精品、包包、直升機、法拍
 
 
 ---
@@ -836,19 +772,19 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/UbHfRN55RTA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yEu94DE466c/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116886.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116886.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/de/93/93/5b/de93935bb76e08d0a3a77e4232cd5e39.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117213.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117213.jpg&q=75"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -858,33 +794,33 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117171.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117171.jpg"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -958,21 +894,55 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612293117264.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293117264.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117245.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117245.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
+
+
+---
+### 晶片走私風波延燒　紐時爆交易多在「雙黃」會面前後 - 國際
+
+*2026-12-30 14:00｜華視新聞網*
+
+晶片走私風波延燒 紐時爆交易多在「雙黃」會面前後
+
+輝達晶片走私風波延燒，美國紐約時報發現，每當Megaspeed進行大量輝達晶片交易前後，輝達執行長黃仁勳都會跟黃樂會面，指出2人在全世界遊山玩水、吃喝玩樂之際，背後可能都涉及大量晶片交易。
+
+輝達執行長黃仁勳風波未平，日前新加坡正式起訴資料中心公司Megaspeed，紐約時報持續追擊，又從數百分Megaspeed內部文件，挖出更多晶片交易內幕。
+
+紐約時報記者Paul Mozur說：「這些文件顯示的是一個實際規律，我們看到黃仁勳和黃樂，在晶片交易開始後很快就見面，這可以追溯到2023年，他們首次見面，Megaspeed在這一週內，就提供阿里巴巴數百萬美元的晶片。」
+
+根據紐約時報報導，黃仁勳和時任Megaspeed主管的黃樂，2023年12月曾在新加坡餐敘，一週後Megaspeed便提供中國科技巨擘阿里巴巴，1500台搭載輝達晶片的伺服器，用於新加坡雲端業務，隔月又敲定一筆價值8.2億美元，相當於271億台幣的交易。
+
+紐約時報記者Paul Mozur說：「我們實際看到的是，這些會面都在大型交易後不久，這個流程一再地發生。」紐約時報發現，每當「雙黃」碰面，勢必出現大筆晶片交易，另外紐約郵報也整理，兩人足跡遍布新加坡、台北、上海、北京以及美國加州聖馬丁，兩人吃喝玩樂之際，背後恐怕都涉及晶片。
+
+整場風波如今衝擊AI產業，而由民主黨掌控的新一屆美國國會，預計明年2月9日舉行聽證會，特斯拉執行長馬斯克、OpenAI執行長阿特曼和Anthropic執行長阿莫戴等5位AI巨頭，將出席眾議院作證，這也被認為是民主黨，試圖進一步監管AI產業的跡象。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093109949.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116613.jpg"></div>
+
+標籤：交易、走私、晶片、輝達、Megaspeed
 
 
 ---
@@ -994,13 +964,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 民眾說：「兩邊秉持善意一直這樣子往來，其實我想是不錯的事情，人跟人交往也是這樣子啊。」或許對男子來說，只是舉手之勞，卻讓遠道而來的日本遊客，留下難忘的台灣回憶。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117414.jpg"></div>
 
@@ -1040,15 +1010,15 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YSxKq_P0r9I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/quz1NfQXy1I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/UbHfRN55RTA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iFHTF40ldq8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yEu94DE466c/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVrGcGFlmKU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117428.jpg"></div>
 

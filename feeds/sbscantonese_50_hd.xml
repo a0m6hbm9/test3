@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-30T13:00:00+11:00</updated>
+  <updated>2026-12-30T17:27:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australias-tidal-range-reaches-12-metres-as-expert-warns-of-coastal-safety-risks/453v1gb2m</id>
+    <title>澳洲潮差最大達12米 專家提醒海邊活動慎防潮漲</title>
+    <updated>2026-12-30T17:27:00+11:00</updated>
+    <content type="html"><![CDATA[<p>澳洲在聖誕新年假期正值夏季，不少人都會趁假期到海邊活動。前香港天文台李偉才博士提醒，出發到海邊活動前，最好先查閱當地潮汐表，了解漲潮及退潮時間，以免發生意外，保障水上安全。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australias-tidal-range-reaches-12-metres-as-expert-warns-of-coastal-safety-risks/453v1gb2m"/>
+    <summary><![CDATA[澳洲在聖誕新年假期正值夏季，不少人都會趁假期到海邊活動。前香港天文台李偉才博士提醒，出發到海邊活動前，最好先查閱當地潮汐表，了解漲潮及退潮時間，以免發生意外，保障水上安全。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-30T17:27:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/first-australian-seizure-of-dangerous-drug-cocktail-happy-water-sparks-urgent-warning/zeqhmizhq</id>
     <title>本地首次檢獲「Happy Water」 警方籲派對期間提高警覺</title>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/independent-retailers-experience-christmas-sales-boom/6xx9c329r"/>
     <summary><![CDATA[澳洲大型超市持續受到網絡攻擊影響，供應鏈運作受阻，部份貨品供應不穩，有利獨立零售商在聖誕前的生意。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-23T13:18:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/how-to-grow-japanese-maple-tree/h0idz1051</id>
-    <title>【園藝趣談】聖誕花以外 日本紅楓種植有甚麼講究？</title>
-    <updated>2026-12-23T11:55:00+11:00</updated>
-    <content type="html"><![CDATA[<p>聖誕節將至，不少人會選購聖誕花，為家居增添節日氣氛。近年紅葉鮮艷的日本紅楓亦越來越受歡迎，或可成為另一種應節選擇。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/how-to-grow-japanese-maple-tree/h0idz1051"/>
-    <summary><![CDATA[聖誕節將至，不少人會選購聖誕花，為家居增添節日氣氛。近年紅葉鮮艷的日本紅楓亦越來越受歡迎，或可成為另一種應節選擇。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-23T11:55:00+11:00</published>
   </entry>
 </feed>
