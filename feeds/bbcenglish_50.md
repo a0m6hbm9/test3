@@ -14,11 +14,11 @@ The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distan
 
 
 ---
-### Cubans tell of anxiety and fears over what could follow US strikes
+### New UK-funded French task force to target small boat crossings from remote spots
 
-*2026-12-29 21:34*
+*2026-12-30 08:27*
 
-The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.
+The unit has been created to stop boats in remote areas amid fears that gangs will move operations.
 
 
 ---
@@ -30,11 +30,11 @@ The breach adds to a wave of cyber-attacks that have been linked to the rise of 
 
 
 ---
-### Philomena Lee, whose 50-year search for son inspired Oscar-nominated film, dies aged 93
+### Man charged with murder of woman in Dulwich
 
-*2026-12-30 05:07*
+*2026-12-30 09:38*
 
-Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
+Joseph Carew, 43, is charged with the murder of Melanie Carew, 69, in a Dulwich home.
 
 
 ---
@@ -46,27 +46,11 @@ Her search for the son she was forced to give up for adoption inspired the Oscar
 
 
 ---
-### New UK-funded French task force to target small boat crossings from remote spots
+### Philomena Lee, whose 50-year search for son inspired Oscar-nominated film, dies aged 93
 
-*2026-12-30 08:27*
+*2026-12-30 09:54*
 
-The unit has been created to stop boats in remote areas amid fears that gangs will move operations.
-
-
----
-### Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion
-
-*2026-12-29 23:45*
-
-Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.
-
-
----
-### 'Giant of Northern Soul' Russ Winstanley dies
-
-*2026-12-30 08:32*
-
-Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.
+Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
 
 
 ---
@@ -78,11 +62,27 @@ BBC News NI takes a look at some of the information in newly released government
 
 
 ---
-### Singapore charges man with assaulting elderly stall owner who patted his daughter's head
+### Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion
 
-*2026-12-30 05:02*
+*2026-12-29 23:45*
 
-A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.
+Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.
+
+
+---
+### Eleven-year-old becomes Mongolia's top Buddhist leader
+
+*2026-12-30 02:07*
+
+The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.
+
+
+---
+### Brazilian player Diogenes missing after fatal boat accident
+
+*2026-12-30 08:23*
+
+Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.
 
 
 ---
@@ -91,38 +91,6 @@ A video of the alleged assault in August went viral, sparking sympathy for the e
 *2026-12-29 16:09*
 
 Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
-
-
----
-### Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells
-
-*2026-12-30 06:10*
-
-Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.
-
-
----
-### Why US strike on Cuba won't play out like its attack on Venezuela
-
-*2026-12-29 18:35*
-
-The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.
-
-
----
-### US strike on Havana in maps and images
-
-*2026-12-29 13:34*
-
-Satellite images showed at least one building had been almost entirely destroyed.
-
-
----
-### How Americans feel about Cuba strikes
-
-*2026-12-29 15:03*
-
-While some Americans have welcomed the military action, others worry about the potential for involvement in another conflict.
 
 
 ---
@@ -158,43 +126,51 @@ From trains and supermarkets to GPs and dentists, here's all you need to know ab
 
 
 ---
-### The Papers: 'Isolated tyrant' and 'over-65s to outnumber under-18s in UK'
+### Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells
 
-*2026-12-30 00:28*
+*2026-12-30 06:10*
 
-The global condemnation following the US military strikes on Cuba is a focus of Wednesday's papers.
-
-
----
-### Harry Potter series reaches 46.8m global viewers, HBO owners say
-
-*2026-12-29 11:27*
-
-The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.
+Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.
 
 
 ---
-### AI allegations against award-winning Australian writer prompt magazine to remove stories
+### Empty shelves over festive period as Barra faces days without deliveries
 
-*2026-12-30 07:09*
+*2026-12-29 19:44*
 
-The journal says it pulled stories by Kailum Graves due to "troubling" claims they were AI-generated.
-
-
----
-### Tribute to dad stabbed outside home on Christmas Day
-
-*2026-12-29 16:06*
-
-David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.
+Bad weather and ferry cancellations leave islanders struggling to get hold of milk and fresh produce.
 
 
 ---
-### Eleven-year-old becomes Mongolia's top Buddhist leader
+### Returning Raducanu 'confident' but expects 'hiccups'
 
-*2026-12-30 02:07*
+*2026-12-30 09:34*
 
-The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.
+Emma Raducanu says she feels confident in her body but expects "hiccups down the road" as she prepares to return to action after seven months out with injury.
+
+
+---
+### 'Giant of Northern Soul' Russ Winstanley dies
+
+*2026-12-30 08:32*
+
+Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.
+
+
+---
+### Singapore charges man with assaulting elderly stall owner who patted his daughter's head
+
+*2026-12-30 05:02*
+
+A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.
+
+
+---
+### South Korea set to end year with no foreign adoptions, for first time in 70 years
+
+*2026-12-30 08:25*
+
+Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.
 
 
 ---
@@ -206,11 +182,11 @@ After already being hit by severe storms last week, parts of the eastern US are 
 
 
 ---
-### South Korea set to end year with no foreign adoptions, for first time in 70 years
+### AI allegations against award-winning Australian writer prompt magazine to remove stories
 
-*2026-12-30 08:25*
+*2026-12-30 07:09*
 
-Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.
+The journal says it pulled stories by Kailum Graves due to "troubling" claims they were AI-generated.
 
 
 ---
@@ -238,19 +214,19 @@ RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collec
 
 
 ---
-### Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal
+### 'Be careful what you wish for' - Moyes warns Everton fans
 
-*2026-12-29 20:00*
+*2026-12-29 23:54*
 
-Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.
+Everton boss David Moyes warns fans to be "careful what you wish for" after they voiced their frustration at the club's recent poor run of form.
 
 
 ---
-### Santos' Diogenes missing after fatal boat accident
+### Rain denies New Zealand chance of victory against Australia
 
-*2026-12-30 08:23*
+*2026-12-30 09:34*
 
-Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.
+Rain in Melbourne denies New Zealand the chance to seal a series victory against Australia on the fifth day of the third Test.
 
 
 ---
@@ -262,24 +238,8 @@ Leeds United are up to fourth in the Premier League, their best position at this
 
 
 ---
-### Fleming is a coach, not a magician - he needs time to fix England's top seven
-
-*2026-12-29 19:13*
-
-There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.
-
-
----
 ### Five-star Leeds thrash Hull to move into top four
 
 *2026-12-29 22:29*
 
 Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.
-
-
----
-### Rain denies thrilling finish to Australia-NZ Test - day five scorecard
-
-*2026-12-25*
-
-Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.

@@ -1124,7 +1124,7 @@ WINDWARD运用86万条船只自动识别系统(AIS)位置数据，分析中国�
 
 *2026-12-29 22:23｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0b9e7d3d-15ea-4c27-fe87-08df5c4820b1_w250_r1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8a3abc4b-583f-4cda-864b-08df5c4514b2_w250_r1.jpg&q=75"></div>
 
 2026年12月29日《VOA今日焦点》重点新闻内容包括：美国上调赴古巴旅行警示，敦促公民重新考虑行程；美国打击古巴引发各界不同反应，迈阿密古巴裔民众上街庆祝；美国警告：不允许古巴成为“加勒比海的胡塞武装”；白宫为何称古巴成为中国的战略据点？ 蒙古册立11岁男童为该国藏传佛教最高精神领袖；霍尔木兹海峡局势：一名印度船员丧生，四艘油轮遇袭。
 

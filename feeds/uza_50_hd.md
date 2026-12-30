@@ -50,13 +50,29 @@
 
 
 ---
+### 对中国医学的国际兴趣：医疗旅游新方向
+
+*2026-12-30 14:50｜Sherzod Isayev*
+
+秘鲁公民马哈利亚决定在北京一家医院治疗，起因是互联网上的一篇科学文章。他患有一种称为播散性黄瘤的极罕见疾病，疾病还影响了呼吸道。由于在本国难以找到必要专家和治疗机会，他与一位中国医生取得联系。经过几个阶段的治疗后，患者状况稳定，呼吸功能开始恢复。2026年6月他出院。
+
+
+---
 ### 2027年将成为乌兹别克斯坦体育新腾飞时期
 
 *2026-12-30 13:05｜Sherzod Isayev*
 
 即将结束的2026年以我国体育生活中难忘的事件、新胜利和纪录指标丰富而突出，而即将到来的2027年因成为新乌兹别克斯坦体育新成功阶段的起点而具有重要意义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F07%2F23%2F04%2FFhKdqlV7yEWQA8JePdbKlGBcAcrXkO4g_low.jpg&q=75"></div><p align="center"><em>塔什干体育馆将揭晓新的亚洲举重冠军</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/07/23/04/FhKdqlV7yEWQA8JePdbKlGBcAcrXkO4g_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>塔什干体育馆将揭晓新的亚洲举重冠军</em></p>
+
+
+---
+### 德黑兰：美国通过打击古巴掩盖其在伊朗的失败
+
+*2026-12-30 12:45｜Sherzod Isayev*
+
+据伊朗议会议长穆罕默德·巴吉尔·卡利巴夫认为，华盛顿对哈瓦那发动军事行动，目的是转移对与伊朗冲突中失败的注意力。土耳其“Anadolu”刊物报道了这一消息。
 
 
 ---
@@ -82,8 +98,6 @@
 
 “Euronews”写道，对哈瓦那的袭击引起国际社会强烈不满，并导致巴黎、柏林、马德里等欧洲大城市爆发抗议示威。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F29%2F10%2F23%2FoVngJJb6tqLO7speEpzxXMHDIv6b5Ch8_low.jpg&q=75"></div><p align="center"><em>联合国支持美国解除对古巴的制裁</em></p>
-
 
 ---
 ### 北约呼吁大型公司为冲突做好准备
@@ -92,7 +106,15 @@
 
 北约秘书长负责创新、混合威胁和网络安全的助理副手詹姆斯·阿帕图拉伊表示，他与大型公司负责人定期联系，敦促他们为冲突做好准备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F06%2F27%2F04%2F31%2F3o7wgBpI6ZFyttSW0MFoQbulshykE2e5_low.png&q=75"></div><p align="center"><em>北约秘书长将会见土耳其、瑞典和芬兰官员</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/06/27/04/31/3o7wgBpI6ZFyttSW0MFoQbulshykE2e5_low.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>北约秘书长将会见土耳其、瑞典和芬兰官员</em></p>
+
+
+---
+### 铁尔梅兹446名柔道运动员争夺冠军
+
+*2026-12-29 23:55｜Sherzod Isayev*
+
+在苏尔汉河州铁尔梅兹市举行了成人乌兹别克斯坦柔道锦标赛。比赛中，来自卡拉卡尔帕克斯坦共和国、各州和塔什干市的446名柔道运动员参加。
 
 
 ---
@@ -164,30 +186,6 @@
 
 
 ---
-### 我国年轻棋手将在世界锦标赛决赛中与俄罗斯队较量
-
-*2026-12-29 11:18｜Sherzod Isayev*
-
-今天，12月29日，在土耳其伊斯坦布尔举行的国际象棋中小学生“FIDE ISCF World Schools Team Championship 2026”团体世界锦标赛将进行决赛。
-
-
----
-### 古巴：对美国打击作何反应？
-
-*2026-12-29 10:21｜Sherzod Isayev*
-
-在国际舞台上，对美国打击的反应各不相同。一些国家谴责这一举措，另一些则表示支持。
-
-
----
-### 贝赫鲁兹·卡里莫夫跻身欧洲最佳年轻后卫之列
-
-*2026-12-29 09:40｜Sherzod Isayev*
-
-乌兹别克斯坦国家队后卫贝赫鲁兹·卡里莫夫在国际排名中取得高分。效力于瑞士“卢加诺”俱乐部的这位19岁足球运动员，在欧洲五大联赛之外效力的最佳年轻进攻型边后卫中位列第四。
-
-
----
 ### G20峰会上的倡议是迈向经济发展的又一重要步骤
 
 *2026-12-17 09:48｜Sherzod Isayev*
@@ -240,14 +238,6 @@
 
 
 ---
-### 美国商务部长：我们看到与乌兹别克斯坦合作的巨大机遇
-
-*2026-12-14 12:00｜Sherzod Isayev*
-
-美国有意扩大与乌兹别克斯坦的经济合作并将其推向新阶段。投资、现代技术、农业、能源和战略矿产是这方面的优先方向。
-
-
----
 ### 乌兹别克斯坦—中国农业协议：20万头牛、40万只羊和3亿美元投资
 
 *2026-12-21 13:53｜Sherzod Isayev*
@@ -284,7 +274,7 @@
 
 *2026-09-06*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F25%2F54780cbd3aa19b009a35ff7c1faa30e0_low.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/25/54780cbd3aa19b009a35ff7c1faa30e0_low.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -294,7 +284,7 @@
 
 沙夫卡特·米尔济约耶夫向首任总统塑像敬献了花圈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F02%2F03%2F08%2F55%2F2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg&q=75"></div><p align="center"><em>每周摘要</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/02/03/08/55/2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>每周摘要</em></p>
 
 
 ---
@@ -304,7 +294,7 @@
 
 独立为乌兹别克斯坦科学家融入世界科学、与外国科研中心建立联系、参与国际科研项目开辟了广阔的机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F25%2F15%2F53%2FoZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/25/15/53/oZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg?w=1200&ssl=1&quality=75"></div>
 
 在日内瓦联合国总部，中亚的科学和精神遗产得到了展示。
 
@@ -316,7 +306,7 @@
 
 《国际新闻》节目详细介绍了世界信息领域的最新新闻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F18%2F13%2F41%2F3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png&q=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/18/13/41/3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
 
 
 ---
@@ -382,7 +372,7 @@
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫于12月24日接见了由伊朗伊斯兰共和国外交部长赛义德·阿巴斯·阿拉格齐率领的代表团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F03%2F08%2F13%2F20%2FusVUxOnTBbmMgpqNSSmIy2N7G0GpoUeA_low.jpg&q=75"></div><p align="center"><em>乌兹别克斯坦副总理会见伊朗外交部长</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2021/03/08/13/20/usVUxOnTBbmMgpqNSSmIy2N7G0GpoUeA_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦副总理会见伊朗外交部长</em></p>
 
 
 ---
@@ -392,7 +382,7 @@
 
 12月24日，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫与土库曼人民民族领袖、土库曼斯坦人民委员会主席古尔班古雷·别尔德穆哈梅多夫进行了电话交谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F12%2F18%2F36%2Ffsaxl29lFcexVLDp2Jfjdi2iklCEsWcR_low.jpg&q=75"></div><p align="center"><em>乌兹别克斯坦和土库曼斯坦领导人通了电话</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/12/18/36/fsaxl29lFcexVLDp2Jfjdi2iklCEsWcR_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦和土库曼斯坦领导人通了电话</em></p>
 
 
 ---
@@ -425,3 +415,11 @@
 *2026-12-28 16:35｜Sherzod Isayev*
 
 自今年12月26日起，塔什干与毛里求斯之间首次开通直航。航班由“Uzbekistan Airways”航空公司现代波音787梦想客机执飞。
+
+
+---
+### 在德国达成了吸引1.1亿美元的协议
+
+*2026-12-25 16:50｜Sherzod Isayev*
+
+“商业发展银行”股份公司代表团在德国法兰克福市进行了工作访问。访问期间，与该国领先银行就吸引总额1.1亿美元的信贷资源达成协议。

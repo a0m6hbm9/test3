@@ -246,15 +246,93 @@
 
 
 ---
-### 陳禮祺倡完善資優融合生篩選評估
+### 內地漢涉不法匯兌 司警扣押約5萬元
 
-*2026-12-30 16:55｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-30 17:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe3913fee1c46bd523a355d955963c9dc.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/660e723eb16d7bb49a8e1860ba16e264.jpg?w=800&ssl=1&quality=75"></div>
 
-(澳門電台消息) 議員陳禮祺提出書面質詢，促請特區政府完善兼備身心障礙與資優特質的融合生篩選評估機制，並將資優評估擴展至學術、藝術及領導能力等領域。
+(澳門電台消息) 司警拘捕 39歲內地男子涉嫌不法匯兌，扣押的現金和籌碼共約 5萬元。
 
-陳禮祺指出，當局現時僅接受“智力”及“創造力”2個領域的資優評估申請，但融合生往往因語言、學習或情緒行為障礙而掩蓋卓越潛能，導致在傳統測驗及初篩中或被遺漏。他亦質詢當局如何透過學年評估及視導，檢視各校落實“個別化教育計劃”的情況，以及如何強化人員培訓及增撥資源，破除社會刻板印象。 (李芬艷 雷翠雲)
+司警昨日(29日)在路氹區娛樂場酒店巡查，發現 2名男子形跡可疑，揭發其中 1名換錢黨向男長者搭訕兌款，他承認本月( 12月)起犯案，至今不法所得約 3,000元人民幣。(黃偉昌 黃翠婷)
+
+
+---
+### 階梯式育兒增補津貼元旦起接受申請
+
+*2026-12-30 17:13｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9934648a8e4df4fa663f736b84ae184c.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/de9b4344380ffc422f5189c38452c04d.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1081505757c9db74f032a73830f3f935.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4e9a08219d67063a815310bff54ee548.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fd2b7e61b002bbb8a96d01379258cdd4.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b55480145b2494448b9265d49ebe3eb9.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/78f451a09045fb55125204473cab46f7.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/163f97270c136de0ea3418e6c7a87d1d.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 社會工作局公佈，2027年度階梯式育兒增補津貼（簡稱：增補津貼）將於2027年1月1日至2028年6月30日期間接受申請。
+
+對於2024至2027年期間出生、屬育兒津貼受益人、且屬父母所生或實際共同撫養的子女中排序第二或之後的幼兒，可申請2027年度增補津貼。納入排序計算的範圍包括具澳門特區居民身份的以下人士：父母的子女、與繼父(母)同住或實際受其照顧的繼子女。增補津貼款項隨 2027年度育兒津貼一併發放，排序第二幼兒之增補津貼金額為9,000澳門元，排序第三或之後的幼兒之增補津貼金額為18,000澳門元。
+
+對於現有育兒津貼受益人，其父母任一方可透過一戶通內的“育兒津貼”頁面申請增補津貼。對於尚未申請育兒津貼或於2027年度出生的幼兒，其父母任一方可透過一戶通內的“育兒津貼”頁面一併申請育兒津貼及增補津貼。新生兒的父母亦可透過一戶通內的“出生一件事”一站式辦理相關申請。倘嬰幼兒的監護人非屬父母，或需將繼父母共同撫養的子女納入排序計算，相關人士可於2027年1月4日起，親臨社會工作局總部或轄下各社會工作中心提出申請。倘幼兒於翌年1月1日仍符合發放條件，可繼續獲發增補津貼，不需另辦續期手續。
+
+如欲查詢詳情，可瀏覽社會工作局網頁https:// www.ias.gov.mo，電郵至subsidio_infancia@ias.gov.mo，於辦公時間內致電社會工作局2859 6457 或2822 5744，亦可親臨社會工作局總部、轄下4間社會工作中心或本澳30多間家庭及社區服務機構查詢。
+
+
+---
+### 意見: 設督導小組及督辦專班助落實“三五”規劃
+
+*2026-12-30 17:07｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ea14fa9c30b5da80f93da9eb6c941162.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0055c1284bbab52de572cbd6a9de16d5.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 特區政府設立“三五”規劃實施工作督導小組，以及“三五”規劃實施工作督辦專班，專責統籌協調、督辦落實 “三五”規劃各項目標任務。
+
+發展策略研究中心理事長、議員高岸聲認為，透過頂層設計能精密跟進“三五”規劃各項工作，並強化跨部門及跨範疇協調，確保“三五”規劃各任務按時有序推進。他建議，督導小組及督辦專班在大指標框架下，制定量化指標與執行路徑，使年度目標更具體清晰；同時定期公布工作成效、項目執行率及完成率，提高透明度，讓社會掌握“三五”規劃的實際進度。
+
+學者同盟會長葉桂平表示，特區政府設立由行政長官牽頭的督導小組，並設督辦專班，體現頂層設計安排，有助檢視及評估“三五”規劃短、中、長期落實情況，推動目標任務逐一落地。他建議，督導小組和督辦專班可吸納第三方或團體意見，以更好支援相關推進工作，提升“三五”規劃落地的精準度，同時應定期向社會披露進度。至於督辦專班成員包括廉署和審計署，他認為可起到監督作用，有效提高整體效率。 (李惠珊 黃翠婷)
+
+
+---
+### 長者涉拾10萬港元籌碼據為己有
+
+*2026-12-30 17:06｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ac561c5e0cf87ff52ee8faf925bceed7.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 60多歲本澳男長者涉嫌拾獲一個面額 10萬港元籌碼後，據為己有，被治安警截獲，並起回贓物。
+
+治安警於本月(12月) 15日接獲內地男子報案，遺失放在外套袋內一個面額 10萬港元籌碼，警方透過“天眼”系統，鎖定涉案男子，其後在黑沙環中街截獲嫌疑人，並在他的住所發現案中籌碼。警方表示，嫌疑人聲稱以為籌碼是玩具，一直放在家中。 (黃偉昌 雷翠雲)
+
+
+---
+### 今年8月本澳總人口逾68萬4千人
+
+*2026-12-30 17:01｜澳廣視 TDM（澳門廣播電視）*
+
+統計暨普查局公布2026中期人口統計初步結果，結果顯示，今年8月本澳總人口逾68萬4千人，較2021年人口普查增加0.3%。
+
+當中0至14歲佔12.4%，65歲及以上佔17.1%，年齡中位數為41.3歲。不包括居澳外地僱員及外地學生，今年8月本地人口有近56萬4千人，佔總人口82.5%，當中女性佔52.9%。全澳住戶數目有21萬4千多戶，較五年前增加1萬1千多戶，每戶平均成員人數為2.79人，當中仍以2人戶最多，佔27.8%。全澳人口密度為每平方公里20,414人，較五年前有所減少，氹仔中心區仍是人口最多的分區。
+
+
+---
+### NBA：帝王 85-128 七十六人
+
+*2026-12-30 17:00｜澳廣視 TDM（澳門廣播電視）*
+
+NBA，費城七十六人作客128比85大勝薩克拉門托帝王，取得三連勝，排東岸第二位
+
+白衫的七十六人，首節已經領先雙位數，艾治甘比射入三分球，交出16分，陣中主力後衛麥斯亦都交出好表現，多次突破入顏色地帶得手，這球高難度出手命中，有18分斬獲，而今場焦點是勒邦占士，在42歲生日前夜打出高效表現，僅用22分30秒，創下個人生涯最快達成三雙紀錄，接應麥斯的傳送“拆你屋”，勒邦占士取得16分、10個籃板以及11次助攻，打破此前四次親自創下的最年長三雙球員紀錄，以一場勝仗作為生日禮物，七十六人五位正選都得分上雙，最多領先過51分，結果七十六人作客128比85大勝帝王，取得三連勝，排東岸第二位
 
 
 ---
@@ -262,7 +340,7 @@
 
 *2026-12-30 16:43｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa5947e383918c29d6b9fee5f69158e2b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a5947e383918c29d6b9fee5f69158e2b.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 在北京，外交部宣布，應國務院總理李強邀請，冰島總理弗羅斯塔多蒂爾將於下週二起一連 7天 (1月5日至11日)正式訪問中國。
 
@@ -274,7 +352,7 @@
 
 *2026-12-30 16:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F620ddbaa33ab07d2456746a658022510.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/620ddbaa33ab07d2456746a658022510.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 30多歲的士司機工作期間與巴士相撞，警方揭發他涉嫌醉酒駕駛的士，被移送檢察院。
 
@@ -298,7 +376,7 @@
 
 *2026-12-30 16:20｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7408e278eaafc85a0cf2318f065ce154.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7408e278eaafc85a0cf2318f065ce154.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 統計暨普查局公布，11月隨團入境旅客有 16.6萬人次，按年下跌 14.9%；內地團客減少 15.1%，至 13.5萬人次。
 
@@ -310,7 +388,7 @@
 
 *2026-12-30 16:14｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff9d650c9695d198d5101f4f4bb2f384a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f9d650c9695d198d5101f4f4bb2f384a.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 統計暨普查局公布，11月份飲食業電子支付交易額 11.9億元，按年升 4.2%，其中日韓餐廳、快廳店交易額均錄得逾 1成的升幅，中式酒樓飯店則持平。
 
@@ -324,9 +402,9 @@
 
 *2026-12-30 16:12｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0d7475599849b3e0d42ea8ee2cc50a8c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0d7475599849b3e0d42ea8ee2cc50a8c.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faa111376efd1623cb59d9919040fd3b3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/aa111376efd1623cb59d9919040fd3b3.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 司警偵破“猜猜我是誰”電話詐騙案，拘捕 1名為犯罪集團收騙款的 27歲內地男子，案中 2名本澳長者受騙合共損失約 57萬元。
 
@@ -340,7 +418,7 @@
 
 *2026-12-30 16:04｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdd59d1f89b83d631b0b2c146d0cdd2b1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dd59d1f89b83d631b0b2c146d0cdd2b1.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 聯合國安理會就美國武力打擊古巴召開緊急會議。在北京，外交部發言人毛寧表示，中國代表在會上全面闡述中方立場。中方敦促美方正視國際社會的強烈呼聲，避免緊張局勢進一步升級，回到對話協商的正確軌道。
 
@@ -352,7 +430,7 @@
 
 *2026-12-30 15:58｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7a68a660b922fd60fa4a98edb4d8065a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7a68a660b922fd60fa4a98edb4d8065a.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 韓國國會表決通過議案，將包括海軍“清海部隊”在內的 4支派駐海外部隊的派遣期限，延長至明年( 2027年) 12月 31日，並把任務區域擴大至阿曼以南海域、更靠近霍爾木茲海峽，同時增派兵力與裝備。
 
@@ -366,7 +444,7 @@
 
 *2026-12-30 15:51｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7ad5c5123a55bf7dce74f6d8d3edda0e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7ad5c5123a55bf7dce74f6d8d3edda0e.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 澳門勞工事務局與橫琴粵澳深度合作區人才發展和社會保障局簽署《琴澳一體化勞動權益保障協同發展合作協議》，涵蓋機制建設、便民服務、人員培訓及法治宣傳 4大範疇，進一步加強兩地協作，維護勞資雙方合法權益。
 
@@ -703,69 +781,3 @@ NBA球星安東尼戴維斯，由華盛頓巫師交易至金州勇士。
 今次研究生招生考試將於明年 (2027年) 4月 10日舉行，設有初試和複試 2個階段，初試分為統一考試和高校自行組織 2種方式，複試則由各高校自行組織。合資格的報考人在收到教青局電郵通知後，可於 1月 22日中午 12時前透過網上轉帳或現場繳費方式辦理確認手續。 (曾雪菲 雷翠雲)
 
 註: 各高校相關報名、考試安排等資訊已公布於“內地（祖國大陸）高校面向港澳台招生信息網”(https://www.gatzs.com.cn），考生報考前可登入查看。
-
-
----
-### 金正恩: 若美撤敵對政策可友好相處
-
-*2026-12-30 09:21｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F096bb3516ff7f9cadc848009d363781a.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7fd1f1d4bc12d4dd03ec02b30085acb5.jpg&q=75"></div>
-
-(澳門電台消息) 朝鮮領袖金正恩發表施政演說時表示，他對美國總統特朗普仍抱持好感，若美方撤回敵對政策，朝鮮可與美國友好相處。
-
-朝中社報道，金正恩週二(29日)到平壤議事堂出席最高人民會議第 2次會議，指出自己與特朗普的私人關係良好，對方多次提及朝鮮有核武，並表示與擁有相當核能力的國家保持良好關係對美方有利。他認同兩國致力避免對立對抗，並維持領導人之間的良好關係絕非壞事，但無論私下關係如何，朝鮮應對美國敵對政策的最強硬立場不變，若美方堅持對抗，朝鮮將作出對等回應。金正恩又譴責美國襲擊古巴，嚴重威脅拉丁美洲和平與穩定。 (曾雪菲 何嘉敏)
-
-
----
-### 費霍獲提名為西班牙首相候選人
-
-*2026-12-30 09:01｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe7eb1cd66894e003bdbd597b0386585c.jpg&q=75"></div>
-
-(澳門電台消息) 西班牙保守派人民黨黨魁費霍獲提名為首相候選人，預料下月(2027年 1月)中旬接受國會信任投票。
-
-西班牙國王費利佩六世完成政黨磋商，週二(29日)公布提名人選。費霍將向眾議院闡述施政方針，預料可獲逾半議員支持，通過信任投票出任新首相，接替執政約 8年的桑切斯。
-
-人民黨於上月(11月)大選贏得眾議院 350個議席中的 132席，成為第一大黨，但未過半數，預料將與拿下 52席的極右翼呼聲黨組建聯合政府，雙方至今未公布合作詳情。 (何嘉敏 曾雪菲)
-
-
----
-### 澳門駐京辦代主任韓靜真除
-
-*2026-12-30 08:48｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9f710b50c4e320cb28846be8a52a3142.jpg&q=75"></div>
-
-(澳門電台消息) 行政長官批示，以定期委任方式委任韓靜為澳門特別行政區駐北京辦事處主任，任期自明年(2027年) 1月 1日起，為期 1年。
-
-韓靜 2001年進入公職，先後擔任行政長官辦公室高級技術員、政策研究和區域發展局區域發展廳廳長，至今年 1月起任駐京辦代主任。 (何嘉敏 雷翠雲)
-
-
----
-### 除夕澳門半島及路氹金光一帶禁飛無人機
-
-*2026-12-30 08:44｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd3a7b8f9e5cd2182b596e71981a44f15.jpg&q=75"></div>
-
-(澳門電台消息) 民航局宣布明日(31日)至元旦凌晨，分別在澳門半島及路氹金光大道一帶實施無人機禁飛措施，以確保除夕倒數活動順利舉行。
-
-其中，澳門半島明日下午 2 時至元旦凌晨 1時禁飛；路氹方面，明日傍晚 6時至元旦清晨 6時，巴黎人酒店無人機表演區域中心點 800米半徑範圍內禁止無人機飛行。禁令涵蓋一切無人機活動，但執行緊急救援、警務行動的單位，以及獲民航局許可作活動表演或拍攝的無人機除外。違反禁令者將按《民航活動法》處罰。(曾雪菲 雷翠雲)
-
-註: 此稿於12:11增加內容。
-
-
----
-### 有議員倡完善臨時體育設施管理
-
-*2026-12-30 07:36｜澳廣視 TDM（澳門廣播電視）*
-
-分別有議員就完善臨時體育設施管理及檢討分層建築物法律提出書面質詢。
-
-議員陳禮祺質詢當局會否將各區免費自由波地納入一戶通實時資訊平台，提供場地使用狀態查詢，並探索結合線上預約與現場輪候的混合模式，完善自由波地預約及現場管理。
-
-議員李良汪促請政府檢討及修訂分層建築物管理相關法律，及研究讓業主透過電子投票議決樓宇管理事務方面的工作進度。

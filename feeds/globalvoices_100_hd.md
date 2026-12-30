@@ -12,7 +12,7 @@
 
 這場 極端氣候所引發的天災 ，不但摧毀了怒瓦闊特這個風光一時的旅遊景點，也毀掉了當地的自然美景和經濟機會。房子成了瓦礫，馬路、橋梁和水力發電等 關鍵基礎設施 也 被沖毀，觸目所及在在令人心碎。至於確切的死亡人數，則有待官方證實。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FSurvivors-still-come.webp&q=75"></div><p align="center"><em>倖存者仍重返家園尋找財物／怒瓦闊特縣德維加特／攝於 2026 年 10 月 7 日（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FSurvivors-still-come-1200x675.webp&q=75"></div><p align="center"><em>倖存者仍重返家園尋找財物／怒瓦闊特縣德維加特／攝於 2026 年 10 月 7 日（照片由作者提供）</em></p>
 
 怒瓦闊特縣的德維加特村──不時仍有村民會回到這裡，看看還能找到些什麼／攝於 2026 年 10 月 7 日（照片由作者提供；經授權使用）
 
@@ -3816,7 +3816,7 @@ Today they destroyed the building of the main department of the State Emergency 
 
 *2022-02-22 06:00｜更新：2022-05-31 20:57｜Chaikhana.media*
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2021/09/Screen-Shot-2021-09-20-at-8.37.00-AM.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F09%2FScreen-Shot-2021-09-20-at-8.37.00-AM.png&q=75"></div>
 
 （攝影：Artem Mikryukov；經 Chaikhana Media 授權使用）
 

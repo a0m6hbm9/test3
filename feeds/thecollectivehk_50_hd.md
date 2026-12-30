@@ -1,10 +1,72 @@
 ### 圖輯｜新東亞理髮　最後一舞
 
-*2026-12-30 15:42｜更新：2026-12-30 16:00｜集誌社記者*
+*2026-12-30 15:42*
 
-瀟灑的將理髪的白袍揚起，俐落地為客人披上，手起剪刀落，老師傅熟練地為客人理髪，再拿著鏡子往客人的後枕一照，醒神的短髪，客人滿意，師傅也自豪。師傅手中的風筒，用了 46 年，風繼續吹，不忍遠離。這間在香港碩果僅存的上海式理髮店「新東亞理髮」，由 1980 年開業至今，如今也要落幕，會在今日（30日）最後營業。 新東亞理髮的負責人，由 1980 年 9 月 16 日頂手「東亞理髪」，改名為新東亞。香港經歷幾許發展，店舖也不斷面對轉變，本來在在上海街 358 號舊鋪經營了 33年後，因業主收樓。理髪店在 2014 年，搬到對面街現址。 「兄弟同心」，在新東亞最輝煌的時候，店舖由大哥、二哥，梁師傅三兄弟主理，再加上其他師傅，忙個不停，忙到要有專人負責煮飯，「盛世」時，全店舖合共 15 人。店內其中一張相片，是個客人剪髮後，跟師傅影合照，是一位已經移民英國的熟客人，在臨近結業之際，相中客人回到香港，再續前緣，留下亮麗的髪型，留住美好回憶。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div>
 
-標籤：圖輯
+專業傳承 在地記錄
+
+Search
+
+* 影像 * 2026-12-30 * 3:42 pm * 集誌社記者
+
+分享：
+
+瀟灑的將理髪的白袍揚起，俐落地為客人披上，手起剪刀落，老師傅熟練地為客人理髪，再拿著鏡子往客人的後枕一照，醒神的短髪，客人滿意，師傅也自豪。師傅手中的風筒，用了 46 年，風繼續吹，不忍遠離。這間在香港碩果僅存的上海式理髮店「新東亞理髮」，由 1980 年開業至今，如今也要落幕，會在今日（30日）最後營業。
+
+新東亞理髮的負責人，由 1980 年 9 月 16 日頂手「東亞理髪」，改名為新東亞。香港經歷幾許發展，店舖也不斷面對轉變，本來在在上海街 358 號舊鋪經營了 33年後，因業主收樓。理髪店在 2014 年，搬到對面街現址。
+
+「兄弟同心」，在新東亞最輝煌的時候，店舖由大哥、二哥，梁師傅三兄弟主理，再加上其他師傅，忙個不停，忙到要有專人負責煮飯，「盛世」時，全店舖合共 15 人。店內其中一張相片，是個客人剪髮後，跟師傅影合照，是一位已經移民英國的熟客人，在臨近結業之際，相中客人回到香港，再續前緣，留下亮麗的髪型，留住美好回憶。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E6%96%B0%E6%9D%B1%E4%BA%9E01-20261228yik-YIK_2963_2-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E6%96%B0%E6%9D%B1%E4%BA%9E02-20261228yik-YIK_2509_2-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E6%96%B0%E6%9D%B1%E4%BA%9E03-20261228yik-YIK_2719_1-1024x677.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E6%96%B0%E6%9D%B1%E4%BA%9E04-20261228yik-YIK_2494_2-1024x676.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E6%96%B0%E6%9D%B1%E4%BA%9E05-20261228yik-YIK_2863_2-1024x708.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E6%96%B0%E6%9D%B1%E4%BA%9E06-20261228yik-YIK_2759_2-1024x713.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E6%96%B0%E6%9D%B1%E4%BA%9E07-20261228yik-YIK_2653_2-1024x681.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E6%96%B0%E6%9D%B1%E4%BA%9E08-20261228yik-YIK_2235_2-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E6%96%B0%E6%9D%B1%E4%BA%9E09-20261228yik-YIK_2750_2-1024x678.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E6%96%B0%E6%9D%B1%E4%BA%9E10-20261228yik-YIK_3073_2-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E6%96%B0%E6%9D%B1%E4%BA%9E11-20261228yik-YIK_2314_2-1024x689.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E6%96%B0%E6%9D%B1%E4%BA%9E12-20261228yik-YIK_2675_2-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E6%96%B0%E6%9D%B1%E4%BA%9E13-20261228yik-YIK_2833_2-1024x692.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E6%96%B0%E6%9D%B1%E4%BA%9E14-20261228yik-YIK_2914_2-1024x689.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E6%96%B0%E6%9D%B1%E4%BA%9E15-20261228yik-YIK_3105_2-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E6%9C%AA%E5%91%BD%E5%90%8D%E8%A8%AD%E8%A8%88-6-500x263.png"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261230-YIK_3627-1-e1798604785459-500x263.jpeg?v=1798604793"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261229-YIK_3372-1-e1798540892826-500x263.jpeg?v=1798540898"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_5405-1-e1798527754282-500x263.jpeg?v=1798527760"></div>
+
+* 圖輯
+
+Prev Previous 飛鵝山奪命工傷｜官指未收市民舉報 google 圖片重組 綠林如何變「禿頭」？
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
 
 
 ---
@@ -54,21 +116,51 @@
 
 
 ---
-### 瑪麗斜𨋢槽｜28 部升降機全數可用　電梯公司團隊 24 小時駐守　應付突發情況
+### 瑪麗斜𨋢槽｜電梯公司團隊 24 小時駐守　28 部升降機交付後　暫有四宗故障
 
-*2026-12-29 18:40｜更新：2026-12-29 18:42｜集誌社記者*
+*2026-12-29 18:40*
 
-早前多部升降機接連發生事故的瑪麗醫院臨床大樓，下月 11 日起將分階段遷入臨床服務。大樓將設直升機停機坪，由專用升降機直達急症室、深切治療部等。醫管局香港島聯網代理總行政經理（規劃及發展） 陳金海稱，升降機交付至今運作暢順，28 部升降機現時全數可用，醫院亦有升降機公司團隊 24 小時駐守。
+早前多部升降機接連發生事故的瑪麗醫院臨床大樓，下月 11 日起將分階段遷入臨床服務。大樓將設直升機停機坪，由專用升降機直達急症室、深切治療部等。醫管局香港島聯網代理總行政經理（規劃及發展） 陳金海稱，升降機交付至今運作暢順，28 部升降機現時全數可用，醫院亦有升降機公司團隊 24 小時駐守。建築署回覆查詢時則指，有關團隊在交付後處理了四宗涉及升降機門及電力裝置的輕微故障，但稱無影響大樓運作。
+
+臨床部門下月 11 日開始遷入
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261229-YIK_3575-1024x719.jpeg"></div>
 
 造價達 135 億的臨床大樓，臨床部門下月 11 日開始遷入，急症室同月 20 日遷入，料農曆新年前全面完成搬遷並啟用。大樓共設 28 部升降機，當中十部為公眾升降機，六部為病人專用升降機，其餘供手術室、醫護人員、物流使用。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261229-YIK_3415-1024x683.jpeg"></div>
+
+_心導管室_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261229-YIK_3479-1024x683.jpeg"></div>
+
+_混合心導管室_
+
+「感覺運作暢順」 已演習「困𨋢」
 
 今年年中該大樓升降機被揭接連發生故障，令臨床服務未能展開。建築署本月中向醫衛局表示，全部 28 部升降機已完成執修並交付醫管局。瑪麗醫院行政總監李德麗指，院方作為用家，感覺運作暢順。陳金海則稱電梯公司有技術團隊 24 小時駐守醫院，以應付突發情況；若發生「困𨋢」則會即時要求消防協助，院方亦已做過演練，避免病人受影響。
 
 被多次問到交付至今升降機有否出現過任何問題、如何重建公眾對大樓的信心，陳金海僅稱交付之後電梯公司團隊仍不斷做維修保養，運作暢順和安全。他稱 28 部升降機已經全部可以使用，將隨著大樓服務遷入分批啟用。
 
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261229-YIK_3372-1024x739.jpeg"></div>
+
+交付後處理了四宗故障
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261229-YIK_3369-1024x683.jpeg"></div>
+
+陳無直接回應升降機交付後曾否出現問題、駐院團隊曾出動多少次，著記者向發展局查詢。建築署回覆《集誌社》查詢時指，升降機分判商駐院保養團隊在交付後處理了四宗涉及升降機門及電力裝置的輕微故障，有關升降機經技術人員檢查後已回復正常，無影響大樓運作。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261229-YIK_3354-1024x683.jpeg"></div>
+
+_停機坪_
+
+直升機停機坪料明年第三季啟󠄁用
+
 新大樓的直升機停機坪料明年第三季啟󠄁用，有兩部升降機可由停機坪直達急症室、深切治療部及手術室。院方料屆時可支援更多離島病人，正與飛行服務隊商討飛行路徑、時間等細節；加上救護車專用車路，病人抵達醫院的時間料將加快 20 至 30 分鐘。
 
 共 34 層的新大樓亦設有心血管疾病綜合醫療中心，心臟加護病房、日間中心等設於同一樓層、中心的「混合心導管室」讓電腦掃描與開胸手術可在同一張手術床上完成，減少移動病人。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261229-YIK_3580-683x1024.jpeg"></div>
 
 
 ---

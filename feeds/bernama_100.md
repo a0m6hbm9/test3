@@ -24,8 +24,6 @@
 
 另一方面，他说，该机构已在10月底，即东北季候风来临前向各州政府拨出灾难行动资金，以协助地方官员展开灾害管理工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1188331ec3622b3b09ab44c7e0111e296b34aa45a14f8-medium&q=75"></div>
-
 標籤：大潮叠加强降雨引发数州水灾·NADMA：柔佛防范第二波水灾、news malaysia
 
 
@@ -134,11 +132,43 @@
 
 
 ---
+### PLUS耗资逾五千万提升厕所 · 98地点厕所获五星评级
+
+*2026-12-30 17:46｜BERNAMA*
+
+PLUS耗资逾五千万提升厕所 · 98地点厕
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/832cc44ee5524e7e5385a1f7cb7dd3956b34d2d8651da?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡30日马新社讯）南北大道公司（PLUS）自2023年以来耗资超过5000万令吉，在大道沿线109个地点落实厕所设施改善及升级工程，以提升每日约200万名大道使用者的舒适度。
+
+PLUS今天发文告说，该工程涵盖从北马至南马的R&R休息站、天桥餐厅、路边停歇点及特定收费站。
+
+“PLUS根据针对每个地点的使用者流量、高峰时段及使用模式所展开的内部研究，周详规划各个设计层面，包括厕所隔间的数量和排列，以及建材的选择。
+
+“此做法也参考具国际水准的大道及公共休息站厕所设施的最佳实践，尤其是日本及韩国。”
+
+文告提到，今年多达17个地点的升级工程已竣工，另有2个地点，即武吉干当路边停歇点（南下方向）及 不叻士宁宜（Pedas Linggi）路边停歇点（北上方向）仍在施工中。
+
+它指出，升级工程考量各群体使用者的需求，包括长途旅客、家庭、儿童、乐龄人士及残疾人士（OKU），所提供的设施包括残疾人士、儿童及家庭专用的厕所隔间、婴儿尿布更换室、增设坐式马桶、浴室及等候区，以及儿童专用小便马桶和洗手盆。
+
+它说，厕所也采用节水型卫生系统及易于维护的建材，以确保厕所时刻保持清洁及舒适。
+
+此外，芙蓉R&R休息站（南下方向）的厕所荣获房屋及地方政府部颁发R&R休息站组别的2026年度最佳厕所奖（TOTYA），而南北大道另98个地点的厕所，涵盖R&R休息站、路边停歇点及收费站，今年也获地方政府给予五星评级。
+
+PLUS指出，增设厕所隔间尤其是在女厕也获优先关注，以满足使用者的需求，特别是在佳节及学校假期期间。
+
+“增设坐式马桶则旨在为乐龄人士、孕妇及有健康问题的使用者，提供更舒适的环境。”
+
+標籤：PLUS耗资逾五千万提升厕所 · 98地点厕所获五星评级、news malaysia
+
+
+---
 ### 临时疏散中心没暴发传染病 · 卫生部：灾民减至4024人
 
 *2026-12-30 14:56｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1188331ec3622b3b09ab44c7e0111e296b34aa45a14f8&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1188331ec3622b3b09ab44c7e0111e296b34aa45a14f8?w=800&ssl=1&quality=75"></div>
 
 （布城30日马新社讯）卫生部指出，在东北季候风引发水灾期间，迄今临时疏散中心没暴发传染病。
 
@@ -170,7 +200,7 @@
 
 *2026-12-30 15:07｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Feda875d440162b9653702dbf37d838886ae841d08e1f8&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/eda875d440162b9653702dbf37d838886ae841d08e1f8?w=800&ssl=1&quality=75"></div>
 
 （布城30日马新社讯）乡村及区域发展部长拿督斯里赛夫丁纳苏申指出，昌明政府在推动国家乡区发展议程中，持续着重于开拓经济机会、扶持本地企业家及提高家庭收入。
 
@@ -196,7 +226,7 @@
 
 MICSEA促雇主委任专人监督守法 · 加强
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡30日马新社讯）随着2026年网络罪案法令即将于明年1月1日生效，大马工业、商业及服务业雇主联合会（MICSEA）促请雇主委任及培训负责监督企业遵守相关法令的人员，并加强查核电子病假单。
 
@@ -275,40 +305,6 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 赞比里在2022年曾出任外交部长一年，随后担任高教部长3年。
 
 標籤：赞比里感谢近4年内阁服务机会·祝卢卡尼斯曼继续推动高教发展、news malaysia
-
-
----
-### 交怡水警起获价值1534万毒品·铁观音茶袋藏306公斤疑似冰毒【视频】
-
-*2026-12-30 09:12｜BERNAMA*
-
-交怡水警起获价值1534万毒品·铁观音
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4b510b508b1f5cc29f559047ef6d2cd6b336ce831a53&q=75"></div>
-
-（浮罗交怡29日马新社讯）浮罗交怡第一区水警部队（PPM）于本月23日在该岛屿海域截查一艘相信是用于走私活动的纤维船，并起获306.70公斤疑似冰毒的毒品，估计价值1534万令吉。
-
-武吉阿曼内部安全及公共秩序局总监拿督斯里莫哈末尤斯里说，连同起获的纤维船、两台舷外引擎、两部手机，以及马币和泰铢现金，充公物品总值超过1544万令吉。
-
-他指出，根据民众提供的情报，并在水警情报单位的配合下，警方通过“巨浪獠牙行动”（Ops Taring Gelora）、“纰漏行动”（Ops Tiris）及“斜面獠牙行动”（Ops Taring Landai）起获上述毒品。
-
-他今天召开记者会说，该艘船被发现从大洋湾（Dayang Bay）码头驶离浮罗交怡，随后舵手加速及以危险方式驾驶船只，企图逃过被截停。
-
-他说：“这导致RH 68巡逻艇与该纤维船在追捕过程中发生碰撞。然而，在执法队采取迅速行动及相互配合之下，成功于早上约11时在丹绒蒂赖（Tanjung Tirai）以北0.3海里处截停该艘船。”
-
-莫哈末尤斯里说，执法队在展开进一步检查时发现12个白色麻袋，装有299包印着 “1616铁观音”（1616 TIEGUANYIN TEA）字眼的绿色塑料包装袋，袋内含有疑似冰毒的压缩晶体块。
-
-他指出，这批毒品相信是从邻国通过海路带入我国，以供应本地市场，而本次起获这批毒品，估计可避免153万3500人涉毒。
-
-他提到，一名涉嫌充当舵手的51岁男子也被捕，并遭延扣至本月29日，以在1952年危险毒品法令第39B条文之下协助调查。
-
-他也说，在今年1月至本月25日期间，浮罗交怡第一区水警部队通过“巨浪獠牙行动”、“斜面獠牙行动”及综合行动展开652次执法行动，并检查5822艘渔船、客船、货船及游艇，并逮捕563人，起获物品价值2156万令吉。
-
-他续说，浮罗交怡第一区水警部队在相同期间录得2562宗案件，起获物品价值达2亿393万令吉。
-
-“这表现反映水警部队持续致力加强搜集情报、巡逻及执法工作，以打击走私及跨境犯罪活动，尤其是在半岛北部西海岸海域。”
-
-標籤：交怡水警起获价值1534万毒品·铁观音茶袋藏306公斤疑似冰毒【视频】、news malaysia
 
 
 ---
@@ -578,8 +574,6 @@ SOURCE: Pacific Union Seychelles Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1188331ec3622b3b09ab44c7e0111e296b34aa45a14f8-medium&q=75"></div>
-
 標籤：波哥大居民携手为 Ciudad Bolívar 的 200 名儿童带去圣诞欢乐、news malaysia
 
 
@@ -595,8 +589,6 @@ YYForce (NASDAQ：YFOR) 完成高管团队组建
 新加坡, Dec 30 (Bernama) -- YYForce Inc. (NASDAQ：YFOR，以下简称“YYForce”或“公司”）是一家业务遍及亚洲和中东地区、AI 赋能的一线劳动力、机器人及设施解决方案提供商，今日宣布在 2027 财年到来之前完成核心高管领导团队组建。随着 Robin Leow 博士、Andrew Davison 与 Ren Diao 博士近期履新，分别出任首席运营官、首席战略官与首席架构官，YYForce 的关键领导岗位均已到位，以执行 2027 年增长计划，并推动公司迈向 2030 年长期愿景。
 
 过去一年，YYForce 系统性地加强了运营、战略、技术、财务和人力资本等领域的管理人才储备，以支持公司从区域领先企业向跨国企业 (MNC) 转型。新组建的高管团队汇聚了企业规模化发展、战略扩张、物理 AI 和云原生架构等领域的专业人才：
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1188331ec3622b3b09ab44c7e0111e296b34aa45a14f8-medium&q=75"></div>
 
 標籤：YYForce (NASDAQ：YFOR) 完成高管团队组建、为 2027 年全球扩张蓄势、news malaysia
 
@@ -639,6 +631,40 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 本次嘉年华由保诚保险与砂拉越马来西亚大学（UNIMAS）联办，并获得瀚亚投资、国民信托基金公司（ASNB）、艾芬银行、砂拉越进步阵线（AZAM），及砂拉越经济发展机构（SEDC）的支持。
 
 標籤：携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力、news malaysia
+
+
+---
+### 交怡水警起获价值1534万毒品·铁观音茶袋藏306公斤疑似冰毒【视频】
+
+*2026-12-30 09:12｜BERNAMA*
+
+交怡水警起获价值1534万毒品·铁观音
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4b510b508b1f5cc29f559047ef6d2cd6b336ce831a53&q=75"></div>
+
+（浮罗交怡29日马新社讯）浮罗交怡第一区水警部队（PPM）于本月23日在该岛屿海域截查一艘相信是用于走私活动的纤维船，并起获306.70公斤疑似冰毒的毒品，估计价值1534万令吉。
+
+武吉阿曼内部安全及公共秩序局总监拿督斯里莫哈末尤斯里说，连同起获的纤维船、两台舷外引擎、两部手机，以及马币和泰铢现金，充公物品总值超过1544万令吉。
+
+他指出，根据民众提供的情报，并在水警情报单位的配合下，警方通过“巨浪獠牙行动”（Ops Taring Gelora）、“纰漏行动”（Ops Tiris）及“斜面獠牙行动”（Ops Taring Landai）起获上述毒品。
+
+他今天召开记者会说，该艘船被发现从大洋湾（Dayang Bay）码头驶离浮罗交怡，随后舵手加速及以危险方式驾驶船只，企图逃过被截停。
+
+他说：“这导致RH 68巡逻艇与该纤维船在追捕过程中发生碰撞。然而，在执法队采取迅速行动及相互配合之下，成功于早上约11时在丹绒蒂赖（Tanjung Tirai）以北0.3海里处截停该艘船。”
+
+莫哈末尤斯里说，执法队在展开进一步检查时发现12个白色麻袋，装有299包印着 “1616铁观音”（1616 TIEGUANYIN TEA）字眼的绿色塑料包装袋，袋内含有疑似冰毒的压缩晶体块。
+
+他指出，这批毒品相信是从邻国通过海路带入我国，以供应本地市场，而本次起获这批毒品，估计可避免153万3500人涉毒。
+
+他提到，一名涉嫌充当舵手的51岁男子也被捕，并遭延扣至本月29日，以在1952年危险毒品法令第39B条文之下协助调查。
+
+他也说，在今年1月至本月25日期间，浮罗交怡第一区水警部队通过“巨浪獠牙行动”、“斜面獠牙行动”及综合行动展开652次执法行动，并检查5822艘渔船、客船、货船及游艇，并逮捕563人，起获物品价值2156万令吉。
+
+他续说，浮罗交怡第一区水警部队在相同期间录得2562宗案件，起获物品价值达2亿393万令吉。
+
+“这表现反映水警部队持续致力加强搜集情报、巡逻及执法工作，以打击走私及跨境犯罪活动，尤其是在半岛北部西海岸海域。”
+
+標籤：交怡水警起获价值1534万毒品·铁观音茶袋藏306公斤疑似冰毒【视频】、news malaysia
 
 
 ---
@@ -816,7 +842,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F819e2c3053fdc9a802916bcbba1c92036b292063bff75&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F06c686945db3af782cae7d5a28705c176b34b1497084a&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/06c686945db3af782cae7d5a28705c176b34b1497084a?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）ASG Advanced私人有限公司获委为特百惠（Tupperware）在马来西亚的唯一授权经销商，并于2027年1月8日起生效。
 
@@ -1036,17 +1062,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 ---
 ### 7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓
 
-*2026-12-16 18:53*
-
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-国际
-
-16/12/2026 06:53 PM
+*2026-12-16 18:53｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2000c529cc57fbaa88d7762a474ca0746b226da51743a&q=75"></div>
 
@@ -1080,61 +1096,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
 
-KEYWORDS
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F170bacfb971eb58568651cf78c5595b46b30dad2f3048-medium&q=75"></div>
-
-16h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5574fb99f23ae1234d504f8679ca912b6b30d1bc0a054-medium&q=75"></div>
-
-15h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[\[click here\]](https://bernama.com/man/news.php?id=2648887#) helpdesk\[at\]bernama.com
-
-Post
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75"></div>
+標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
 
 ---
@@ -1224,25 +1186,13 @@ Post
 ---
 ### 拉赫蒙结束访问离马
 
-*2026-12-12 12:13*
-
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-国际
-
-12/12/2026 12:13 PM
+*2026-12-12 12:13｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
 拉赫蒙及代表团于早上11时登机，并由作为侍从部长的卫生部长拿督斯里祖基菲里阿末博士送行。
-
-塔吉克驻马大使阿尔达舍尔亦到场送行。
 
 拉赫蒙此行旨在加强双边关系，并放眼扩大两国在贸易、投资和再生能源等重点领域的合作。
 
@@ -1260,49 +1210,7 @@ Post
 
 这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
 
-KEYWORDS
-
-1h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_350x219_23.jpg&q=75"></div>
-
-2h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[\[click here\]](https://bernama.com/man/news.php?id=2647118#) helpdesk\[at\]bernama.com
+標籤：拉赫蒙结束访问离马、news malaysia
 
 
 ---
@@ -1416,13 +1324,9 @@ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacemen
 ---
 ### YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为首席架构官，全面加速集团 AI 转型
 
-*2026-12-23 14:14*
+*2026-12-23 14:14｜BERNAMA*
 
-商讯
-
-23/12/2026 02:14 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_825x516_23.jpg&q=75"></div>
+YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为
 
 这位前 QuikBot 联合创始人、剑桥大学校友将掌舵 YYForce 技术架构，统筹整合集团物理 AI、机器人中间件及智能体 AI 基础设施
 
@@ -1440,19 +1344,11 @@ YYForce 首席架构官 Ren Diao 博士表示：“YYForce 已在亚洲及中东
 
 在 YYForce，Diao 博士将负责集团核心平台的架构整合，涵盖 YY Circle、Yolara AI、24iFM 以及机器人即服务 (RaaS) 业务。他还将建立标准化、合规级 AI 基础设施，以支持不断扩展的企业部署。
 
-关于 YYForce Inc.
-
 YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
 
 如需了解更多信息，请访问 https://www.yyforce.ai 。
 
-安全港声明
-
 本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的前瞻性陈述，包括关于公司技术路线图、AI 集成计划及未来增长的陈述。这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括公司整合其技术平台与机器人业务的能力；技术研发的成本、进度与成败；高管团队过渡与人才留任；网络安全与数据保护要求；对第三方硬件、软件及云服务提供商的依赖；客户对 AI 赋能服务的采纳率；以及公司最新 20-F 表格年度报告“风险因素”(Risk Factors) 部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。文中提及的第三方公司、组织及奖项仅供参考，并不代表相关方提供背书或存在合作关系。除法律要求外，公司无义务更新前瞻性陈述。
-
-投资者关系联系方式
-
-YYForce Inc.
 
 投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
 
@@ -1460,7 +1356,7 @@ YYForce Inc.
 
 SOURCE: YYForce Inc.
 
---BERNAMA
+標籤：全面加速集团 AI 转型、news malaysia
 
 
 ---
@@ -1558,27 +1454,13 @@ Multiverse Computing
 ---
 ### ​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
 
-*2026-12-18 11:14*
+*2026-12-18 11:14｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-商讯
-
-18/12/2026 11:14 AM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_825x516_23.jpg&q=75"></div>
+​GTCFX 在迪拜举行 Golden Falcon Awards 2026
 
 阿联酋迪拜, Dec 18 (Bernama) -- 全球金融服务品牌 GTCFX 在 Dubai World Trade Centre 举办 Golden Falcon Awards 2026，汇聚了来自阿联酋及全球其他地区的逾千名嘉宾，向塑造了公司这一年的人士、合作关系与里程碑致意。
 
-年度回 顾
-
 一部特别制作的 2026 年度成就影片回顾了公司的发展历程。其中一项重要里程碑是获得 UAE Capital Market Authority (CMA) 颁发的 Category 1 牌照。首席执行官 Charbel Raffoul 与总经理 Abdulrahman Ahmed Al Ali 向嘉宾致辞，创始人 Jack Zheng 以线上方式出席。
-
-全球影响力人士 齐 聚
 
 贵宾包括 UAE Securities and Commodities Authority 前首席执行官 Mariam Al Suwaidi 博士；Cambodia Derivatives Exchange 董事 Wang Yu Lin 与首席执行官 Yu Pei Ju；以及阿联酋当地工商协会的代表。
 
@@ -1590,90 +1472,20 @@ GTCFX 共设 34 个奖项类别，表彰各领域的杰出贡献，所颁荣誉�
 
 GTCFX 总经理 Abdulrahman Ahmed Al Ali 表示：“每一个里程碑的背后，都有一段关于奉献、信任与协作的故事。”
 
-全球舞台
-
 当晚活动包括灯光秀、宝莱坞舞蹈、女高音 Ana Kovačević 带来的歌剧《卡门》表演、国际文化演出、幸运抽奖及 DJ 压轴演出。
-
-庆典之 外
 
 Golden Falcon Awards 体现了 GTCFX 的承诺：表彰成就，并礼赞塑造其发展历程的各方关系。今夜属于成就，2027 年属于雄心。
 
-关于 GTCFX
-
 GTCFX 成立于 2012 年，是一家全球多资产在线交易经纪商，业务覆盖 100 多个国家和地区，通过 MT4、MT5 及 GTC GO 移动应用提供参与金融市场的渠道。
 
-风险提 示
-
 场外衍生品与外汇交易涉及高风险，可能不适合所有投资者。
-
-媒体 联系 人
 
 电子邮箱： marketing@gtcfx.com
 
 网站： https://www.gtcfx.com/en-intl
 
-本公告所附照片可通过以下链接获取：
-
 SOURCE: GTC Global Trade Capital Co. Limited
 
-_ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article._
+DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
---BERNAMA
-
-KEYWORDS
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0014659d99c8767a227a4e5375f1a036b2e444996af6-medium&q=75"></div>
-
-5h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium&q=75"></div>
-
-6h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F19322c714bee60d586778f41bcd646236b2e20e4e7788-medium&q=75"></div>
-
-7h ago
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[\[click here\]](https://bernama.com/man/news.php?id=2649507#) helpdesk\[at\]bernama.com
-
-Post
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75"></div>
+標籤：表彰年度成就、news malaysia

@@ -1,3 +1,13 @@
+### Adoption rights campaigner portrayed by Judi Dench Philomena Lee dies
+
+*2026-12-30 09:48*
+
+Lee died just month's after Philomena's Law was passed in UK parliament to protect redress payment recipients and survivors of Irish mother-and-baby homes.
+
+標籤：Arts, Culture and Entertainment、Adoption、Administrative Law
+
+
+---
 ### US says it grounded flight of holidaying Iranian soldiers in Thailand
 
 *2026-12-30 08:50｜Jeremy Cook*
@@ -235,13 +245,3 @@ A WNBL bigwig believes the league's branding has not been affected by renewed up
 Janus Electric customers are being asked to stop operating or charging their trucks after a fire, thought to be caused by a faulty battery pack, broke out at a charging station.
 
 標籤：Electric Vehicles、Industrial Fires
-
-
----
-### Family of capsized kayakers rescued after drifting from shore
-
-*2026-12-30 01:59｜Matthew Ward Agius*
-
-A family of four has been rescued by police after drifting kilometres out to sea yesterday, with a local boatie describing how rough conditions hampered efforts to help.
-
-標籤：Marine Incidents、Police、Safety

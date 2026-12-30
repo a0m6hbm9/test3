@@ -1,3 +1,13 @@
+### Turkey's Russian S-400s out of country, clearing way for US F-35 deal
+
+*2026-12-30 09:01*
+
+Ankara did not specify the Russian weapons systems' new whereabouts. The move could be pave the way for Turkey to buy US-made F-35 fighter jets.
+
+標籤：News
+
+
+---
 ### How has 20 years in the EU changed Bulgaria and Romania?
 
 *2026-12-30 08:28*
@@ -235,16 +245,6 @@ Beau Greaves is making headlines at the 2027 World Darts Championship, progressi
 From companionship and sensory satisfaction to sexual arousal, DW looks at the science behind one of the internet's most popular food phenomena.
 
 標籤：Science
-
-
----
-### Germany: 2 dead, several missing after apartment building collapses
-
-*2026-12-28 08:53*
-
-Rescue workers are still searching for survivors after the building collapse in the western German city of Leverkusen that has left at least two people dead.
-
-標籤：News
 
 
 ---

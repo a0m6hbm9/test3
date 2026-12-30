@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T08:32:08+00:00</updated>
+  <updated>2026-12-30T09:54:11+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,14 +31,14 @@
     <published>2026-12-30T01:33:11+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/crx22gw8891wo</id>
-    <title>Cubans tell of anxiety and fears over what could follow US strikes</title>
-    <updated>2026-12-29T21:34:32+00:00</updated>
-    <content type="html"><![CDATA[<p>The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.
+    <id>https://www.bbc.co.uk/news/articles/cky887z36686o</id>
+    <title>New UK-funded French task force to target small boat crossings from remote spots</title>
+    <updated>2026-12-30T08:27:38+00:00</updated>
+    <content type="html"><![CDATA[<p>The unit has been created to stop boats in remote areas amid fears that gangs will move operations.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crx22gw8891wo"/>
-    <summary>The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.</summary>
-    <published>2026-12-29T21:34:32+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cky887z36686o"/>
+    <summary>The unit has been created to stop boats in remote areas amid fears that gangs will move operations.</summary>
+    <published>2026-12-30T08:27:38+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw3dd82971jgo</id>
@@ -51,14 +51,14 @@
     <published>2026-12-30T03:43:45+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cme33450xl04o</id>
-    <title>Philomena Lee, whose 50-year search for son inspired Oscar-nominated film, dies aged 93</title>
-    <updated>2026-12-30T05:07:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
+    <id>https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o</id>
+    <title>Man charged with murder of woman in Dulwich</title>
+    <updated>2026-12-30T09:38:49+00:00</updated>
+    <content type="html"><![CDATA[<p>Joseph Carew, 43, is charged with the murder of Melanie Carew, 69, in a Dulwich home.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cme33450xl04o"/>
-    <summary>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.</summary>
-    <published>2026-12-30T05:07:00+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o"/>
+    <summary>Joseph Carew, 43, is charged with the murder of Melanie Carew, 69, in a Dulwich home.</summary>
+    <published>2026-12-30T09:38:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw300l7240gdo</id>
@@ -71,34 +71,14 @@
     <published>2026-12-30T01:03:49+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cky887z36686o</id>
-    <title>New UK-funded French task force to target small boat crossings from remote spots</title>
-    <updated>2026-12-30T08:27:38+00:00</updated>
-    <content type="html"><![CDATA[<p>The unit has been created to stop boats in remote areas amid fears that gangs will move operations.
+    <id>https://www.bbc.co.uk/news/articles/cme33450xl04o</id>
+    <title>Philomena Lee, whose 50-year search for son inspired Oscar-nominated film, dies aged 93</title>
+    <updated>2026-12-30T09:54:11+00:00</updated>
+    <content type="html"><![CDATA[<p>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cky887z36686o"/>
-    <summary>The unit has been created to stop boats in remote areas amid fears that gangs will move operations.</summary>
-    <published>2026-12-30T08:27:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo</id>
-    <title>Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion</title>
-    <updated>2026-12-29T23:45:50+00:00</updated>
-    <content type="html"><![CDATA[<p>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo"/>
-    <summary>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.</summary>
-    <published>2026-12-29T23:45:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm1dd4z990keo</id>
-    <title>'Giant of Northern Soul' Russ Winstanley dies</title>
-    <updated>2026-12-30T08:32:08+00:00</updated>
-    <content type="html"><![CDATA[<p>Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm1dd4z990keo"/>
-    <summary>Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.</summary>
-    <published>2026-12-30T08:32:08+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cme33450xl04o"/>
+    <summary>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.</summary>
+    <published>2026-12-30T09:54:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cry88nx8y7nqo</id>
@@ -111,14 +91,34 @@
     <published>2026-12-30T01:20:21+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo</id>
-    <title>Singapore charges man with assaulting elderly stall owner who patted his daughter's head</title>
-    <updated>2026-12-30T05:02:01+00:00</updated>
-    <content type="html"><![CDATA[<p>A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.
+    <id>https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo</id>
+    <title>Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion</title>
+    <updated>2026-12-29T23:45:50+00:00</updated>
+    <content type="html"><![CDATA[<p>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo"/>
-    <summary>A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.</summary>
-    <published>2026-12-30T05:02:01+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo"/>
+    <summary>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.</summary>
+    <published>2026-12-29T23:45:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o</id>
+    <title>Eleven-year-old becomes Mongolia's top Buddhist leader</title>
+    <updated>2026-12-30T02:07:07+00:00</updated>
+    <content type="html"><![CDATA[<p>The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o"/>
+    <summary>The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.</summary>
+    <published>2026-12-30T02:07:07+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego</id>
+    <title>Brazilian player Diogenes missing after fatal boat accident</title>
+    <updated>2026-12-30T08:23:09+00:00</updated>
+    <content type="html"><![CDATA[<p>Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego"/>
+    <summary>Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.</summary>
+    <published>2026-12-30T08:23:09+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o</id>
@@ -129,46 +129,6 @@
     <link href="https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o"/>
     <summary>Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.</summary>
     <published>2026-12-29T16:09:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo</id>
-    <title>Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells</title>
-    <updated>2026-12-30T06:10:02+00:00</updated>
-    <content type="html"><![CDATA[<p>Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo"/>
-    <summary>Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.</summary>
-    <published>2026-12-30T06:10:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6p99y8k31xgo</id>
-    <title>Why US strike on Cuba won't play out like its attack on Venezuela</title>
-    <updated>2026-12-29T18:35:25+00:00</updated>
-    <content type="html"><![CDATA[<p>The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6p99y8k31xgo"/>
-    <summary>The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.</summary>
-    <published>2026-12-29T18:35:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckg55yr1yv29o</id>
-    <title>US strike on Havana in maps and images</title>
-    <updated>2026-12-29T13:34:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Satellite images showed at least one building had been almost entirely destroyed.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckg55yr1yv29o"/>
-    <summary>Satellite images showed at least one building had been almost entirely destroyed.</summary>
-    <published>2026-12-29T13:34:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwj33e3vxmglo</id>
-    <title>How Americans feel about Cuba strikes</title>
-    <updated>2026-12-29T15:03:20+00:00</updated>
-    <content type="html"><![CDATA[<p>While some Americans have welcomed the military action, others worry about the potential for involvement in another conflict.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwj33e3vxmglo"/>
-    <summary>While some Americans have welcomed the military action, others worry about the potential for involvement in another conflict.</summary>
-    <published>2026-12-29T15:03:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>
@@ -211,54 +171,64 @@
     <published>2026-12-30T02:22:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqdjjymzr2mvo</id>
-    <title>The Papers: 'Isolated tyrant' and 'over-65s to outnumber under-18s in UK'</title>
-    <updated>2026-12-30T00:28:54+00:00</updated>
-    <content type="html"><![CDATA[<p>The global condemnation following the US military strikes on Cuba is a focus of Wednesday's papers.
+    <id>https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo</id>
+    <title>Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells</title>
+    <updated>2026-12-30T06:10:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqdjjymzr2mvo"/>
-    <summary>The global condemnation following the US military strikes on Cuba is a focus of Wednesday's papers.</summary>
-    <published>2026-12-30T00:28:54+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo"/>
+    <summary>Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.</summary>
+    <published>2026-12-30T06:10:02+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo</id>
-    <title>Harry Potter series reaches 46.8m global viewers, HBO owners say</title>
-    <updated>2026-12-29T11:27:13+00:00</updated>
-    <content type="html"><![CDATA[<p>The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.
+    <id>https://www.bbc.co.uk/news/articles/cvj667njr7x9o</id>
+    <title>Empty shelves over festive period as Barra faces days without deliveries</title>
+    <updated>2026-12-29T19:44:25+00:00</updated>
+    <content type="html"><![CDATA[<p>Bad weather and ferry cancellations leave islanders struggling to get hold of milk and fresh produce.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo"/>
-    <summary>The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.</summary>
-    <published>2026-12-29T11:27:13+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cvj667njr7x9o"/>
+    <summary>Bad weather and ferry cancellations leave islanders struggling to get hold of milk and fresh produce.</summary>
+    <published>2026-12-29T19:44:25+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjy55nv46xzpo</id>
-    <title>AI allegations against award-winning Australian writer prompt magazine to remove stories</title>
-    <updated>2026-12-30T07:09:20+00:00</updated>
-    <content type="html"><![CDATA[<p>The journal says it pulled stories by Kailum Graves due to "troubling" claims they were AI-generated.
+    <id>https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do</id>
+    <title>Returning Raducanu 'confident' but expects 'hiccups'</title>
+    <updated>2026-12-30T09:34:42+00:00</updated>
+    <content type="html"><![CDATA[<p>Emma Raducanu says she feels confident in her body but expects "hiccups down the road" as she prepares to return to action after seven months out with injury.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjy55nv46xzpo"/>
-    <summary>The journal says it pulled stories by Kailum Graves due to "troubling" claims they were AI-generated.</summary>
-    <published>2026-12-30T07:09:20+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do"/>
+    <summary>Emma Raducanu says she feels confident in her body but expects "hiccups down the road" as she prepares to return to action after seven months out with injury.</summary>
+    <published>2026-12-30T09:34:42+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/crd6653ew5eno</id>
-    <title>Tribute to dad stabbed outside home on Christmas Day</title>
-    <updated>2026-12-29T16:06:35+00:00</updated>
-    <content type="html"><![CDATA[<p>David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.
+    <id>https://www.bbc.co.uk/news/articles/cm1dd4z990keo</id>
+    <title>'Giant of Northern Soul' Russ Winstanley dies</title>
+    <updated>2026-12-30T08:32:08+00:00</updated>
+    <content type="html"><![CDATA[<p>Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crd6653ew5eno"/>
-    <summary>David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.</summary>
-    <published>2026-12-29T16:06:35+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm1dd4z990keo"/>
+    <summary>Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.</summary>
+    <published>2026-12-30T08:32:08+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o</id>
-    <title>Eleven-year-old becomes Mongolia's top Buddhist leader</title>
-    <updated>2026-12-30T02:07:07+00:00</updated>
-    <content type="html"><![CDATA[<p>The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.
+    <id>https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo</id>
+    <title>Singapore charges man with assaulting elderly stall owner who patted his daughter's head</title>
+    <updated>2026-12-30T05:02:01+00:00</updated>
+    <content type="html"><![CDATA[<p>A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o"/>
-    <summary>The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.</summary>
-    <published>2026-12-30T02:07:07+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo"/>
+    <summary>A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.</summary>
+    <published>2026-12-30T05:02:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqkggzx1818ro</id>
+    <title>South Korea set to end year with no foreign adoptions, for first time in 70 years</title>
+    <updated>2026-12-30T08:25:19+00:00</updated>
+    <content type="html"><![CDATA[<p>Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqkggzx1818ro"/>
+    <summary>Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.</summary>
+    <published>2026-12-30T08:25:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o</id>
@@ -271,14 +241,14 @@
     <published>2026-12-30T02:28:36+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqkggzx1818ro</id>
-    <title>South Korea set to end year with no foreign adoptions, for first time in 70 years</title>
-    <updated>2026-12-30T08:25:19+00:00</updated>
-    <content type="html"><![CDATA[<p>Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.
+    <id>https://www.bbc.co.uk/news/articles/cjy55nv46xzpo</id>
+    <title>AI allegations against award-winning Australian writer prompt magazine to remove stories</title>
+    <updated>2026-12-30T07:09:20+00:00</updated>
+    <content type="html"><![CDATA[<p>The journal says it pulled stories by Kailum Graves due to "troubling" claims they were AI-generated.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqkggzx1818ro"/>
-    <summary>Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.</summary>
-    <published>2026-12-30T08:25:19+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cjy55nv46xzpo"/>
+    <summary>The journal says it pulled stories by Kailum Graves due to "troubling" claims they were AI-generated.</summary>
+    <published>2026-12-30T07:09:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm8e00xw37lno</id>
@@ -311,24 +281,24 @@
     <published>2026-12-23T00:52:55+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cw2334r01velo</id>
-    <title>Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal</title>
-    <updated>2026-12-29T20:00:14+00:00</updated>
-    <content type="html"><![CDATA[<p>Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.
+    <id>https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o</id>
+    <title>'Be careful what you wish for' - Moyes warns Everton fans</title>
+    <updated>2026-12-29T23:54:57+00:00</updated>
+    <content type="html"><![CDATA[<p>Everton boss David Moyes warns fans to be "careful what you wish for" after they voiced their frustration at the club's recent poor run of form.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cw2334r01velo"/>
-    <summary>Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.</summary>
-    <published>2026-12-29T20:00:14+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o"/>
+    <summary>Everton boss David Moyes warns fans to be "careful what you wish for" after they voiced their frustration at the club's recent poor run of form.</summary>
+    <published>2026-12-29T23:54:57+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego</id>
-    <title>Santos' Diogenes missing after fatal boat accident</title>
-    <updated>2026-12-30T08:23:09+00:00</updated>
-    <content type="html"><![CDATA[<p>Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o</id>
+    <title>Rain denies New Zealand chance of victory against Australia</title>
+    <updated>2026-12-30T09:34:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Rain in Melbourne denies New Zealand the chance to seal a series victory against Australia on the fifth day of the third Test.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego"/>
-    <summary>Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.</summary>
-    <published>2026-12-30T08:23:09+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o"/>
+    <summary>Rain in Melbourne denies New Zealand the chance to seal a series victory against Australia on the fifth day of the third Test.</summary>
+    <published>2026-12-30T09:34:15+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo</id>
@@ -341,16 +311,6 @@
     <published>2026-12-29T23:12:26+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo</id>
-    <title>Fleming is a coach, not a magician - he needs time to fix England's top seven</title>
-    <updated>2026-12-29T19:13:29+00:00</updated>
-    <content type="html"><![CDATA[<p>There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo"/>
-    <summary>There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.</summary>
-    <published>2026-12-29T19:13:29+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo</id>
     <title>Five-star Leeds thrash Hull to move into top four</title>
     <updated>2026-12-29T22:29:08+00:00</updated>
@@ -359,15 +319,5 @@
     <link href="https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo"/>
     <summary>Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.</summary>
     <published>2026-12-29T22:29:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/scorecard/e-237191</id>
-    <title>Rain denies thrilling finish to Australia-NZ Test - day five scorecard</title>
-    <updated>2026-12-25T00:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/scorecard/e-237191"/>
-    <summary>Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.</summary>
-    <published>2026-12-25T00:00:00+00:00</published>
   </entry>
 </feed>

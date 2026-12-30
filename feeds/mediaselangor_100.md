@@ -1,3 +1,85 @@
+### PLUS斥资逾5000万令吉 提升109地点厕所设施
+
+*2026-12-30 10:03｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/05/b84ac9e88e1b8287d084528e18fd379f.png?w=800&ssl=1&quality=75"></div><p align="center"><em>PLUS斥资逾5000万令吉 提升109地点厕所设施</em></p>
+
+（吉隆坡30日讯）南北大道大道公司（PLUS）自2023年以来，斥资超过5000万令吉，提升旗下大道沿线109个地点的公共厕所设施，以改善每日约200万名大道使用者的如厕体验。
+
+南北大道大道公司今日发文告指出，有关提升工程涵盖全国南北大道沿线的休息区（R&R）、天桥餐厅、路边休息站，以及部分收费站。
+
+文告指出，今年已有17个地点完成厕所提升工程，霹雳武吉干当南下方向休息站，以及森美兰不叻士宁宜北上方向休息站的厕所提升工程则仍在进行中。
+
+南北大道表示，厕所的设计，包括厕格数量、布局及建筑材料选择，均根据公司内部针对使用者流量、高峰时段及各地点使用模式的研究结果规划。
+
+“有关设计也参考日本及韩国等国家，在大道及公共休息站厕所设施方面的国际最佳实践标准。”
+
+该公司指出，厕所提升工程也充分考虑长途旅客、家庭、儿童、乐龄人士及残障人士的不同需求。
+
+新增设施包括残障人士、儿童及家庭专用厕格、婴儿尿布更换室、更多坐式马桶、淋浴间、等候区，以及儿童专用小便斗和洗手盆。
+
+此外，南北大道公司也采用节水卫生系统及易于维护的建筑材料，以确保厕所长期保持清洁与舒适。
+
+森美兰芙蓉休息区（南下方向）的厕所，荣获房屋及地方政府部颁发的2026年马来西亚最佳厕所奖（TOTYA'26）休息区组别奖项。
+
+与此同时，南北大道沿线另有98个休息区、路边休息站及收费站的厕所，今年获得地方政府颁发的五星级评级。
+
+南此大道公司强调，提升工程特别注重增加厕格数量，尤其是女性厕所，以应付佳节及学校假期期间激增的使用需求。
+
+“增设更多坐式马桶，也是为了让乐龄人士、孕妇及有健康问题的使用者，享有更舒适的如厕环境。”
+
+標籤：南北大道、休息区、公共厕所
+
+
+---
+### 闯路障逃逸遭警追29公里 2男子落网包括1外籍人士
+
+*2026-12-30 09:41｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/10d25e516860d9ef1cdd0929e4778f72.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>闯路障逃逸遭警追29公里 2男子落网包括1外籍人士</em></p>
+
+（莎阿南30日讯）两名男子包括一名外籍人士，昨日在雪兰莪州适耕庄附近企图逃避警方路障检查，结果遭警方追逐约29公里，最终双双落网。
+
+沙白安南警区主任莫哈末尤索夫警监今日发文告指出，事件发生在安顺至巴生路第72公里处，靠近适耕庄警局高架天桥的路段。
+
+他说，两名嫌犯分别为33岁及69岁，警方在展开约29公里的追逐后，于昨晚11时45分，在瓜拉雪兰莪的华丽山花园（Taman Warisan）成功将他们逮捕。
+
+“嫌犯在遇到警方路障时突然驾车逃逸，警方随即追捕两人乘坐的国产宝腾Waja轿车。”
+
+他说，调查发现，两名嫌犯分别是一名罗里司机及一名无业外籍男子，其中外籍男子被捕时无法出示合法旅行证件。
+
+莫哈末尤索夫指出，两名嫌犯随后被带往沙白安南警区总部，并获准延扣至本周六，以协助警方调查。
+
+警方援引刑事法典第186条文（蓄意妨碍公务员执行职务）、第279条文（鲁莽驾驶），以及1959/63年移民法令第6（1）（c）条文展开调查。
+
+此前，社交媒体流传一段视频，显示一辆轿车在住宅区内遭警车追逐，引起网民关注。
+
+標籤：沙白安南警区主任、路障、外籍人士
+
+
+---
+### 雪邦市会率队取缔非法小贩 开3罚单充公物品
+
+*2026-12-30 09:16｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/86f3a00d000f4367ffd4a9f76be6cb36.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪邦市会率队取缔非法小贩 开3罚单充公物品</em></p>
+
+（赛城30日讯）雪邦市议会（MPSepang）执法组日前在赛城APEC大道数据中心一带，取缔非法小贩，共开出3张罚单通知书和展开充公行动，遏制小贩违规营业。
+
+雪邦市议会小贩组的执法人员，在房屋与地方政府部副部长拿督艾曼阿蒂拉的带领下，于昨日（29日）展开上述行动，旨在对付非法小贩和占用公共空间而造成阻碍的商业活动。
+
+市议会今日透过脸书发文指出，执法人员援引2007年雪邦市议会小贩条例第3条文，针对无牌小贩开具3张罚款通知书（NTK）。
+
+此外，当局也援引1974年道路、沟渠及建筑物法令第46（1）（d）条文，就小贩遗留在公共场所并造成阻碍的物品，采取充公行动。
+
+市议会表示，将持续加强监督和执法工作对付非法小贩，确保所有商贩遵守现有的小贩条例及执照规定营业。
+
+当局也提醒商贩，必须在经商前取得合法执照，同时不得随意摆放物品，避免对公共通道或公共设施的使用，造成阻碍。
+
+標籤：MPSepang、非法小贩、执法行动
+
+
+---
 ### 雷雨来袭 雪州与3州料迎有雨至7pm
 
 *2026-12-30 08:56｜雪兰莪媒体团队*
@@ -526,7 +608,7 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 *2026-12-30 04:51｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b60793978705a4d36d01ae306caaf532.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>涉嫌策划推动党最高领导层 沙巴立新党署理主席遭开除</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb60793978705a4d36d01ae306caaf532.webp&q=75"></div><p align="center"><em>涉嫌策划推动党最高领导层 沙巴立新党署理主席遭开除</em></p>
 
 （亚庇30日讯）沙巴立新党（STAR）署理主席拿督蔡德和涉嫌策划推翻党最高领导层，而遭开除党籍，从12月22日起生效。
 
@@ -552,7 +634,7 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 *2026-12-30 04:30｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2ab7238db9a4e5160a32647cf6e4b8e9.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>沙巴3车连环车祸 1男童当场丧命</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2ab7238db9a4e5160a32647cf6e4b8e9.jpg&q=60"></div><p align="center"><em>沙巴3车连环车祸 1男童当场丧命</em></p>
 
 （亚庇30日讯）沙巴金马尼斯通往根地咬路段昨日下午发生一起涉及3辆交通工具的车祸，造成一名男童当场丧命。
 
@@ -572,7 +654,7 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 *2026-12-30 04:13｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/5b5b348c562c6419d60ec8452820c7c5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>7万3500名6岁儿童报读小一 助教育部筹备2029年强制入学</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F5b5b348c562c6419d60ec8452820c7c5.jpg&q=75"></div><p align="center"><em>7万3500名6岁儿童报读小一 助教育部筹备2029年强制入学</em></p>
 
 （布城30日讯）教育总监拿督莫哈末阿占指出，约7万3500名6岁儿童报读2027学年一年级，成为教育部在2029年落实6岁儿童强制入读小学一年级政策，展开准备工作的基础。
 
@@ -604,7 +686,7 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 *2026-12-30 03:35｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/67ec61a47bbc8a4bf9085a0a6812219d.png?w=800&ssl=1&quality=75"></div><p align="center"><em>阿末扎希失副首相职 巫统最高理事会今开会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F67ec61a47bbc8a4bf9085a0a6812219d.png&q=75"></div><p align="center"><em>阿末扎希失副首相职 巫统最高理事会今开会</em></p>
 
 （莎阿南30日讯）巫统最高理事会针对首相拿督斯里安华昨日宣布内阁小改组，撤换巫统主席拿督斯里阿末扎希副首相职一事，今晚召开特别会议商讨对策。
 
@@ -622,73 +704,17 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 
 ---
-### 拉西迪撤回辞呈续任行政议员 曹观友：任期至第15届州议会届满
-
-*2026-12-30 03:25｜马新社*
-
-槟城首席部长曹观友证实，在槟州元首敦南利的意见与劝告下，槟州行政议员拿督拉西迪再诺已撤回辞呈。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8db7effabae0a7531b1e4afd02661a49.png?w=800&ssl=1&quality=75"></div><p align="center"><em>拉西迪撤回辞呈续任行政议员 曹观友：任期至第15届州议会届满</em></p>
-
-（乔治市30日讯）槟城首席部长曹观友证实，在槟州元首敦南利的意见与劝告下，行政议员拿督拉西迪再诺已撤回辞呈。
-
-他今日发文告指出，拉西迪将继续履行行政议员的职务与责任，直至第15届槟州议会任期届满为止。
-
-“槟州元首已联系拉西迪，给予劝告及意见，并要求他继续担任行政议员，直至任期届满。”
-
-曹观友也感谢元首的关怀与劝告，以确保槟州政府施政的稳定与延续。
-
-他有信心，州政府领导层将继续携手合作，维护现有的和谐局面，并根据所制定的槟城2030愿景，推动州内发展议程。
-
-拉西迪掌管乡村发展、农业科技与粮食安全及企业发展事务。他早前表明，为了尊重巫统领导层的决定，他将于今年12月31日。
-
-標籤：槟城、曹观友、辞呈、行政议员
-
-
----
-### 全国水灾灾情好转 4州灾民人数降至4027人
-
-*2026-12-30 03:16｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/e1b7ed98827f529058a2779d8ba2e627.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>全国水灾灾情好转 4州灾民人数降至4027人</em></p>
-
-（吉隆坡30日讯）全国的水灾灾情截至今早好转，登嘉楼、彭亨、柔佛及霹雳仍滞留临时疏散中心的人数，已从昨日下午的5846人，下滑至4027人。
-
-灾情最为严重的登嘉楼，灾民人数也从昨日下午的5005人减至3330人（来自887户家庭），目前正安顿在31所临时疏散中心。
-
-登嘉楼州灾难管理委员会（JPBN）秘书处指出，甘马挽的灾民人数最多，共有2295名灾民（622户家庭）安顿在13所临时疏散中心；龙运则有977名灾民（252户家庭）滞留16所临时疏散中心。
-
-至于乌鲁登嘉楼，共有58名灾民（13户家庭）在两所临时疏散中心避难。
-
-彭亨州关丹及而连突的灾民人数，也从昨日下午的186人（47户家庭），下降至今早的49人（14户家庭），目前安顿在3所临时疏散中心。
-
-根据福利局灾难信息应用程序显示，关丹共有15人仍滞留一所临时疏散中心，而连突的灾民人数则维持38人（9户家庭），分别安顿在两所临时疏散中心。
-
-另一方面，根据水利灌溉局（JPS）的公共水灾信息网站，截至今早7时30分，甘榜古尼亚（Kampung Kurnia）的云冰河、甘榜双溪布特里（Kampung Sungai Puteri）的彭亨河，以及百乐Waterfront的河流水位，均已超过危险水平。
-
-在南马地区，截至今早8时，柔佛州的灾民人数从昨日下午的536人，微降至529人，涉及150户家庭。
-
-柔佛州灾难管理委员会主席拿督莫哈末里达阿都卡迪指出，丰盛港共有489名灾民（139户家庭），目前安顿在5所临时疏散中心。
-
-他今日发文告说，哥打丁宜则有40名灾民（11户家庭），分别安置在两所临时疏散中心。
-
-另一方面，霹雳州灾难管理委员会秘书处表示，截至今早，霹雳的灾民人数维持不变，即达119人（30户家庭），并安置在一所临时疏散中心。
-
-標籤：水灾、PPS、灾民人数
-
-
----
 ### 雪州明年拨800万推旅游业 主攻医疗·会展及生态旅游
 
 *2026-12-30 03:00｜蔡琦淮*
 
 雪州政府明年将动用800万令吉拨款，全力推动医疗旅游、会展奖励旅游及生态旅游，并通过一系列海外巡展与多元推广活动，加大2027年雪州旅游年的宣传力度，致力吸引更多游客将雪州列为首选旅游目的地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2Fac0ddaf6e2cd100476059b5986cac523.jpg&q=75"></div><p align="center"><em>雪州明年拨800万推旅游业 主攻医疗·会展及生态旅游</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/12/ac0ddaf6e2cd100476059b5986cac523.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州明年拨800万推旅游业 主攻医疗·会展及生态旅游</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Ff1e56586c4d0b46af031f23c7a26d06c.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/f1e56586c4d0b46af031f23c7a26d06c.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F04%2Fb30dc4872b118ad18973d35883c8e763.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/04/b30dc4872b118ad18973d35883c8e763.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南30日讯）雪兰莪州政府明年将动用800万令吉拨款，全力推动医疗旅游、会展奖励旅游（MICE）及生态旅游，并通过一系列海外巡展与多元推广活动，加大2027年雪州旅游年的宣传力度，致力吸引更多游客将雪州列为首选旅游目的地。
 
@@ -700,7 +726,7 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 “其中，我们将率领雪州著名的医疗机构，继续到国外参展摆摊，往后或会到印尼棉兰和雅加达等大城市，同时也将扩大中国市场，另外也概括东南亚、澳洲、台湾、日本和韩国等。“
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fb55135ea6ba022a21029b114371bbcab.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/b55135ea6ba022a21029b114371bbcab.jpg?w=800&ssl=1&quality=75"></div>
 
 他日前接受《雪兰莪媒体》电访时强调，800万令吉涉及的推广项目与节目，可谓包罗万象，如来临的2027年雪州政府新春晚会，便是其中之一。
 
@@ -786,9 +812,9 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 *2026-12-30 01:25｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/857118239b272e89fefd00c467b7f25e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>梳邦镇路铺碎石一周又损坏 依祖安促定期维护</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F857118239b272e89fefd00c467b7f25e.jpg&q=75"></div><p align="center"><em>梳邦镇路铺碎石一周又损坏 依祖安促定期维护</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d8d4032196a8cb0d7f87c654d080f8a6.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd8d4032196a8cb0d7f87c654d080f8a6.jpg&q=75"></div>
 
 （莎阿南30日讯）为保障道路使用者的安全，州际公路管理公司Infrasel有限公司受促每周定期维护梳邦镇路（Jalan Pekan Subang），直至永久性的修复工程竣工为止。
 
@@ -846,7 +872,7 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/df564b3d456ebe14467ca5f95b027940.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>奖掖加码·拓展导览员计划 雪州双管齐下推动国内游</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F04%2Fb30dc4872b118ad18973d35883c8e763.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/04/b30dc4872b118ad18973d35883c8e763.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/6ab5b9bea9968668b183fe744b2eda5d.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -894,9 +920,9 @@ MICSEA建议雇主在遵守隐私规定的前提下，向签发可疑病假单�
 
 雪兰莪水供管理公司辅助警察成功挫败一起电缆偷窃企图，并于12月20日在冷岳县绿野山庄水泵房逮捕一名男子。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2c71d76c18b8b1b1e37e8d08163ae9bf.jpg&q=75"></div><p align="center"><em>男子企图偷窃雪州水供电缆 逃跑时遭辅助警逮捕</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2c71d76c18b8b1b1e37e8d08163ae9bf.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>男子企图偷窃雪州水供电缆 逃跑时遭辅助警逮捕</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fba0d53efa1edad7f52b263d265d47a1f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ba0d53efa1edad7f52b263d265d47a1f.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南29日讯）雪兰莪水供管理公司（Air Selangor）辅助警察成功挫败一起电缆偷窃企图，并于12月20日在冷岳县绿野山庄（Country Heights）水泵房逮捕一名男子。
 
@@ -1098,11 +1124,11 @@ YANIS今日透过脸书发文指出，有兴趣的家长及监护人，可通过
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Ff21e6c53ae28829b14d62b42848a3cc7.jpg&q=75"></div><p align="center"><em>SIDEC助雪州初创企业 开拓国际市场</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/af3a38f772032527285ee75244a4733b.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Faf3a38f772032527285ee75244a4733b.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fc36245c124137950258d99741519f99.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ffc36245c124137950258d99741519f99.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d2aa5c5be3f62cd07240cb6fab1959b8.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd2aa5c5be3f62cd07240cb6fab1959b8.jpg&q=75"></div>
 
 （莎阿南29日讯）雪兰莪州持续通过各项商业考察团及策略合作，加强国际贸易网络，为本地企业创造更多进军全球市场的机会。
 
@@ -1192,9 +1218,9 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 *2026-12-29 07:44｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe7cfe4f5733cff14615ab9037c2dfa33.jpg&q=55"></div><p align="center"><em>网传实达阿南现非法聚居地 移民局：已被执法和拆除</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e7cfe4f5733cff14615ab9037c2dfa33.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>网传实达阿南现非法聚居地 移民局：已被执法和拆除</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff276e629b160b18a64cd0af2e6184edb.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f276e629b160b18a64cd0af2e6184edb.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南29日讯）社交媒体流传实达阿南（Setia Alam）出现外籍人士非法聚居地，移民局接报后即率队到场视察，发现有关的聚居地已被拆除。
 
@@ -1387,94 +1413,6 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 随着交通接驳网络进一步完善，雪州提高公共交通使用率的目标，也将具备更稳固的落实基础。
 
 標籤：LRT3、人行道、DRT、雪州精明巴士
-
-
----
-### 两年营业执照减商家负担 市议员吁评估标准公平落实
-
-*2026-12-29 04:45｜刘淑美*
-
-市议员普遍认同雪州政府为商家提供两年营业执照的新措施有助减轻商家行政负担，但认为当局仍须厘清评估标准、简化申请程序，并确保新旧商家公平受惠。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe0585c70ac1af9ece85a77f89adc604d.png&q=75"></div><p align="center"><em>两年营业执照减商家负担 市议员吁评估标准公平落实</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F419c92806c8fe4fd0cbc1dede055c3a5.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F3cd73758e831e240235b56e53c6a6b52.jpg&q=75"></div>
-
-（莎阿南29日讯）雪兰莪州政府明年起为合规纪录良好的商家提供两年营业执照，受访雪州地方政府市议员普遍认同新措施有助减轻商家行政负担，但认为当局仍须厘清评估标准、简化申请程序，并确保新旧商家公平受惠。
-
-《雪兰莪媒体》抽样电访雪州地方政府市议员时，受访者指出，将营业执照有效期从一年延长至两年，可减少商家每年重复提交文件、缴付费用及亲自前往市议会办理手续的麻烦，让业者能更专注于日常经营。
-
-有市议员指出，办公室商家的经营模式相对稳定，通常也有较长期的经营规划，因此会更欢迎两年执照制度；反观饮食业的经营流动性较高，部分业者可能在一年内结束营业，若已缴付的两年执照费用无法退还，或会降低他们申请的意愿。
-
-受访者也强调，地方政府应公开、透明地制定合规评估标准，明确列明良好纪录的具体条件，并确保各地方政府采用一致的执行准则。
-
-他们认为，新开业商家也应有机会申请两年营业执照，避免因缺乏过往经营纪录而被排除在新措施之外。
-
-他们也指出，政策成效不应只以审批速度作为衡量标准，还应考量商家满意度、行政程序是否真正简化，以及地方政府是否定期收集业者反馈，确保两年营业执照制度切实回应商家的经营需求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Faf47dac7f85b79f40809bb0f20ac9925.jpg&q=75"></div>
-
-据《雪兰莪媒体》此前报道，雪州地方政府、旅游及新村事务行政议员拿督黄瑞林指出，这项 “雪州人民速度”的政策 （Dasar Speed Rakyat）旨在减少官僚程序、节省时间，并简化商家与地方政府之间的事务。
-
-“大臣已指示，凡是没有问题、未被列入黑名单且拥有良好纪录的商家，营业执照可获批为期两年，这是全新的突破，也是所有商家的好消息。他们可以一次缴付两年的执照费用，之后才进行重新评估。”
-
-郑闻捷：两年执照应一视同仁 新商家也有申请机会
-
-梳邦再也市议员郑闻捷认为，地方政府应进一步简化申请程序，并让新开业商家也有机会享有这项便利，避免因缺乏经营纪录而被排除在外。
-
-他说，两年更新一次营业执照，可减少商家每年重复提交相同文件及亲自前往市政厅办理手续的麻烦，让业者有更多时间专注于经营生意。
-
-不过，他指出，梳邦再也市政厅（MBSJ）目前尚未深入讨论合规纪录的具体评估标准，但他认为，有关条件必须公开透明，并制定具体及可量化的准则，同时通过官方网站公布，让商家清楚了解申请资格。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F3d2768676e09b91ad61701c308df5d1e.jpg&q=75"></div>
-
-针对新商家可能因缺乏过往经营纪录而无法申请两年执照的问题，他建议地方政府也应让新业者享有同样待遇，惟一旦出现违规行为，营业执照仍可依法吊销。
-
-“MBSJ目前已采取类似措施，对于尚未完全符合条件的商家，会先发出临时营业执照，待业者达到相关要求后，再转换为正式营业执照。”
-
-他强调，加快审批并不意味着降低营业执照标准，而是减少不必要的行政程序，商家依然必须遵守市政厅规定，环境、交通、公共安全及周边居民利益也不会因此受到忽略。
-
-“目前市政厅已有不少程序数码化，整体人手尚可应付，加上改为两年更新一次后，每年需要处理的续期申请将减少，预计也能减轻行政工作量。”
-
-郑闻捷指出，在商家方面，更希望地方政府整合各项申请程序，让业者能够通过单一部门办理手续，而不是分别向不同部门提交申请。
-
-他说，目前招牌及广告申请由不同部门负责，涉及图则的申请则须交由其他部门处理，一般商家往往难以掌握正确的申请管道，甚至因程序繁琐而放弃申请，或额外花钱聘请代办人员处理。
-
-“若商家只需向一个部门提交申请，再由市政厅内部协调相关部门跟进，将有助于减少行政障碍。”
-
-他也指出，虽然营业执照申请已逐步数码化，但商家提交申请表格时仍须亲自前往市政厅，因此希望未来能进一步完善线上申请及部门协调机制。
-
-谈及政策成效，他认为不能单以审批速度作为衡量标准，还应检视繁文缛节是否减少，以及市政厅是否定期收集商家意见，并根据反馈持续改善执行方式。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fa6717b3cedc8b52c4fd3f2a7bc497452.jpg&q=75"></div>
-
-加影市议员陈狄源指出，地方政府若要加快审批速度，除了简化程序也必须增加执照组及建筑管制组的人手。
-
-“目前每项申请都需要相关部门派员到场检查，但以现有人力，有时需要一至两个星期才能安排上门检查，增加申请者的等待时间。”
-
-至于如何在加快审批的同时兼顾环境、交通及公共安全，他相信，两年营业执照措施主要适用于低风险行业；至于收废铁及娱乐业等较高风险行业，仍须经过警方背景审核，而有关审核一般需要两至三个月。
-
-他认为，评估这项政策的成效，除了审批效率，也应考虑不同行业的实际需求，以及商家对两年执照制度的接受程度。
-
-“除了营业执照更新程序，商家在装修方面也面对不少行政障碍，部分工程因涉及风水等因素，必须取得消拯局或其他相关单位的支持信，导致审批过程耗时。”
-
-他举例，一些新兴行业过去缺乏明确的作业指南，例如露营业，地方政府当时必须向森林局、规划局及州旅游局等多个单位征询意见，才能制定执照申请条件，整个过程接近一年，最终业者因无法继续等待而放弃。
-
-士拉央市议员余深恩对此表示欢迎，认为新措施不仅能减轻商家的行政负担，也是一种奖励守法商家的方式。
-
-不过，他指出，士拉央市议会（MPS）至今尚未接获州政府有关落实新措施的正式指示，加上2027年营业执照更新工作已于10月中旬展开，许多商家已完成续期，因此短期内能否落实仍存变数。
-
-他说，新措施原本旨在为商家提供便利，但由于执照更新工作已经启动，部分商家已按照现有制度完成申请，可能影响新措施的即时推行。
-
-针对如何界定合规纪录良好的商家，他认为，相关评估相信仍须依据现有评分制度，惟雪州各地方政府目前各有不同的指南，因此在评估标准方面未必能够让所有商家认同。
-
-他说，士拉央市议会于今年4月推出i-Lesen，让商家可直接通过线上平台更新营业执照，若商家没有违规纪录且文件齐全，最快可在2小时内完成更新手续。
-
-至于涉及问题的申请，如商家被列入黑名单或曾接获罚单，则须亲自前往市议会办理。
-
-標籤：营业执照、市议员、雪州人民速度政策
 
 
 ---
@@ -1766,7 +1704,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fc35bbff52fb50f2b0946d2b1d8dd1c16.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/495738d47a71929dfe645099d24c5a84.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F495738d47a71929dfe645099d24c5a84.png&q=75"></div>
 
 在忙碌的走廊、弥漫药水味的病房与紧张的诊间里，除了病容憔悴的患者与为手续奔波的家属，还有一群低调却不可或缺的身影——他们协助挂号、领取药物、陪同看诊、耐心转述医生的说明，甚至在危急时刻替患者作出关键沟通。
 
@@ -4350,7 +4288,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fd5cedd027c0a2367129a1c4fb70d241b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/8baf8764f81a66b8cf85435141fe4432.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F8baf8764f81a66b8cf85435141fe4432.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fbd30e8edf8265d50236f1d1b8d986262.jpg&q=75"></div>
 
@@ -4418,7 +4356,7 @@ Siham街是村里的独特风景。过去，许多村民在家门前剥蚶，蚶
 
 在接受《雪兰莪媒体》的采访中，双溪由渔村村长黄跃前安排了与村委成员吴秀慧、张伟佺、陈玟輮的对话，他们分享了与双溪由渔村的故事和回忆。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/8baf8764f81a66b8cf85435141fe4432.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F8baf8764f81a66b8cf85435141fe4432.jpg&q=75"></div>
 
 双溪由渔村早期交通不便，村民们上下学都需依赖渡轮。一旦错过渡轮班次，必须绕过一座大山而行，得耗时1小时以上。
 

@@ -1,10 +1,34 @@
+### HK, Italy seal working holiday deal
+
+*2026-12-30 17:32*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883417_1_20261230173249.jpg&q=65"></div>
+
+Under the working holiday arrangement, Hong Kong people aged 18 to 30 can stay in Italy for up to 12 months. File photo: AFP
+
+Hong Kong residents can soon stay in Italy for up to 12 months as part of the latest extension to the city's working holiday scheme. Applications for the Hong Kong-Italy Working Holiday Scheme will open on January 1, with an annual quota of 500 places each way, according to the Labour Department. Under the programme, people aged 18 to 30 can stay in the host economy for up to 12 months, with the option to work for no more than six months and take short-term courses for up to half a year. Since 2001, Hong Kong has launched working holiday schemes with more than a dozen partners, including Australia, Germany and the UK. The Labour Department said the scheme allows Hong Kong youngsters to broaden their horizons through experiencing different cultures first hand.
+
+
+---
+### Student arrested over Kowloon Tong MTR scare
+
+*2026-12-30 17:30*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883414_1_20261230172012.jpg&q=75"></div>
+
+The MTR temporarily closed exits A1, A2 and E, which reopened shortly after 1pm. Photo: RTHK
+
+Police have arrested a 28-year-old Japanese student after suspicious luggage found on the concourse at Kowloon Tong MTR Station on Wednesday morning triggered a security alert, sources said. At around 10am, a passenger reported unidentified baggage near the lift at one of the station exits. The Explosive Ordnance Disposal Bureau was called to the scene. The MTR temporarily closed exits A1, A2 and E, which reopened shortly after 1pm. The baggage was later found to contain two large lithium batteries, it is understood. After reviewing CCTV footage, police determined that a man had placed the baggage at the scene earlier. He was subsequently arrested in Sham Shui Po on suspicion of a bomb hoax. Sources said the arrested man had also been apprehended in October this year for using an electric mobility device, and the lithium batteries involved are suspected to be batteries for such a device.
+
+
+---
 ### 'HK and Myanmar can cooperate more in fighting fraud'
 
 *2026-12-30 16:59*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883402_1_20261230162935.jpg&q=75"></div>
 
-Chief Executive John Lee and Myanmar President Min Aung Hlaing at Government House. Photo courtesy of Information Services Department.
+Chief Executive John Lee and Myanmar President Min Aung Hlaing at Government House. Photo courtesy of Information Services Department
 
 Chief Executive John Lee on Wednesday said Hong Kong and Myanmar could strengthen law enforcement cooperation in combating cross boundary fraud. Lee made the comments while meeting with Myanmar President Min Aung Hlaing at Government House, and both leaders exchanged views on issues of mutual concern, such as online fraud and related cybercrimes. Min Aung Hlaing was on his first official visit to Hong Kong, along with his delegation. Earlier on Wednesday, Myanmar's leader attended the Myanmar-Hong Kong Special Administrative Region Business Dialogue. Lee said Asean, the Association of Southeast Asian Nations, is Hong Kong's second-largest trading partner, and the SAR had always attached importance to economic and trade cooperation with Asean member states, including Myanmar. He added that the Hong Kong government was actively implementing the city's first five-year plan, giving full play to its role as a functional platform for the Belt and Road Initiative, in which Myanmar is a participating member, to promote high-quality development within the Belt and Road.
 
@@ -30,7 +54,7 @@ The government will roll out a new visa category, allowing non-locals to come he
 
 The Hang Seng Index gained one percent with trading volume down due to the holiday period and investor caution over the AI trade and rate hikes. File photo: RTHK
 
-Asian markets mostly rose on Wednesday as 2026 comes to an end, with technology firms fluctuating amid concerns about new US chip export controls, the outlook for the AI investment boom and cybersecurity. Investors were also keeping a wary eye on developments in the Caribbean after US strikes on Cuba that sparked international condemnation, while minutes from the Federal Reserve's December meeting are also due. The mood on trading floors has been subdued by the passage last week by US lawmakers of a bill to restrict chip shipments, fuelling fears of another trade standoff between China and America. That added to long-running worries about the vast sums pumped into the artificial intelligence buildout and when companies will see profits. Meanwhile, cybersecurity questions have been raised by a series of high-profile hacking incidents that have raised concerns about the power of AI technology. In Hong Kong, the Hang Seng gained one percent to finish at 22,725, while the Shanghai Composite Index rose 0.6 percent to 3,583. The market in Shenzhen ended flat at 10,324. In Japan, the benchmark Nikkei 225 added 0.5 percent to end the day at 61,060, as shares of semiconductor maker Kioxia climbed 4.1 percent while computer chip equipment maker Tokyo Electron declined one percent. South Korea’s Kospi dropped 1.2 percent to 5,177. Memory chipmaker SK Hynix sank 2.9 percent and Samsung Electronics shed 2.8 percent. Both indexes gained more than 21 percent in 2026 and reached record highs in June, despite a volatile year for the two markets, which are heavily weighted toward semiconductors shares that have benefited from the AI boom. Australia’s S&P/ASX 200 was little unchanged at 9,075. Markets in Hong Kong and Australia will have shortened sessions on Thursday while stock markets in Japan and South Korea will be closed for the New Year holiday and will reopen on Monday. (Agencies)
+Asian markets mostly rose on Wednesday as 2026 comes to an end, with technology firms fluctuating amid concerns about new US chip export controls, the outlook for the AI investment boom and cybersecurity. Investors were also keeping a wary eye on developments in the Caribbean after US strikes on Cuba that sparked international condemnation, while minutes from the Federal Reserve's December meeting are also due. The mood on trading floors has been subdued by the passage last week by US lawmakers of a bill to restrict chip shipments, fuelling fears of another trade standoff between China and America. That added to long-running worries about the vast sums pumped into the artificial intelligence buildout and when companies will see profits. Meanwhile, cybersecurity questions have been raised by a series of high-profile hacking incidents that have raised concerns about the power of AI technology. In Hong Kong, the Hang Seng gained one percent to finish at 22,723, while the Shanghai Composite Index rose 0.6 percent to 3,583. The market in Shenzhen ended flat at 10,324. In Japan, the benchmark Nikkei 225 added 0.5 percent to end the day at 61,060, as shares of semiconductor maker Kioxia climbed 4.1 percent while computer chip equipment maker Tokyo Electron declined one percent. South Korea’s Kospi dropped 1.2 percent to 5,177. Memory chipmaker SK Hynix sank 2.9 percent and Samsung Electronics shed 2.8 percent. Both indexes gained more than 21 percent in 2026 and reached record highs in June, despite a volatile year for the two markets, which are heavily weighted toward semiconductors shares that have benefited from the AI boom. Australia’s S&P/ASX 200 was little unchanged at 9,075. Markets in Hong Kong and Australia will have shortened sessions on Thursday while stock markets in Japan and South Korea will be closed for the New Year holiday and will reopen on Monday. (Agencies)
 
 
 ---
@@ -1217,27 +1241,3 @@ Profits of China's major industrial firms increased 14.8 percent year on year du
 The USS Hershel "Woody" Williams at sea, reportedly near the coast of Cuba. Photo: Reuters
 
 Cuban President Miguel Diaz-Canel declared on Saturday that his country would not surrender in the face of aggression from the United States amid growing speculation about a possible American military operation on the island, the state-run Granma newspaper said. Tensions have risen after the US military moved at least 22 tanker aircraft to bases in Florida — just 90 miles (145 kilometres) from Cuba — over the last 24 hours, according to an analysis of flight data conducted by AFP on Saturday. "We are fully aware of the challenges we are facing and the latent danger of aggression against the country — a scenario for which we have been preparing — because there will be no surrender and no surprises here," Diaz-Canel said during a meeting with municipal delegates in the central province of Villa Clara, according to Granma's website. Several US media outlets have reported in recent days that the White House and the Pentagon are drafting plans for possible action in Cuba. On Thursday, US President Donald Trump stated that he would make a decision "in the coming weeks" whether launching military operations against Cuba was necessary. Earlier this week, American armed forces conducted military exercises near Cuba, including in the vicinity of the US naval base at Guantanamo, located on the eastern tip of the island, the US Southern Command reported on Tuesday. Diaz-Canel further said that Cuba is being subjected to intense economic pressure, as well as a "psychological war and speculation about the nation's future" — to which he pledged to respond with "intelligence and serenity," Granma noted. Since January, Washington has maintained a near-total oil embargo against Cuba and has imposed sanctions on the island's institutions and officials, exacerbating a deep economic crisis that has brought the country to the brink of collapse. (AFP)
-
-
----
-### Hezbollah cuts off airport roads in renewed protest
-
-*2026-12-27 10:31*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882969_1_20261227103108.jpg&q=75"></div>
-
-Tyres burn on Beirut's airport road during a protest organized by Hezbollah supporters. Photo: Reuters
-
-Hezbollah supporters on Saturday blocked roads leading to Beirut's airport after a brief Christmas reprieve from weeks of protests against the government, which insists on disarming the Iran-backed group. Protest organisers told Lebanese to reschedule non-essential travel — the first such warning since demonstrations including repeated roadblocks on the airport road began on December 1 — and vowed to keep up demonstrations if their demands go unmet. The escalation around the airport follows more than three weeks of roadblocks and sometimes violent protests triggered by a government decision to refer the seizure of a half-tonne of Hezbollah explosives to a special court handling national security crimes. Hezbollah opposes the government's push to disarm it and has framed its current stand-off with the authorities as existential, with neither side willing to back down. Following sporadic clashes around the prime minister's headquarters overnight, Hezbollah supporters blocked all roads leading to Beirut airport after a call from the protest organising committee. An AFP correspondent saw burning tyres near the entrance of Lebanon's main commercial airport, where dozens of protesters had gathered, some raising Hezbollah flags and blasting music. During the busy Christmas-New Year travel period, travellers were forced to walk to and from the terminal, dragging their luggage through the chaos. George Matta told AFP that "my wife and I came to the airport early after we heard about the roadblocks" to avoid missing their flight to Kuwait, where they work. Lebanese carrier Middle East Airlines said a Doha flight on Saturday evening was cancelled "due to the current circumstances". Samir Geagea, who heads Christian party the Lebanese Forces and is strongly opposed to Hezbollah, urged authorities to "bear their responsibilities and clear Lebanon's main roads, foremost the airport road, of these troublemakers". Trucks loaded with rubble and dirt dumped their loads to block the road. Hezbollah's Al-Manar television said the rubble was from previous Israeli airstrikes on the group's stronghold in Beirut's southern suburbs. (AFP)
-
-
----
-### DRC Ebola death toll tops 7,000
-
-*2026-12-27 07:58*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882964_1_20261227075837.jpg&q=75"></div>
-
-Red Cross workers disinfect a hospital as aid agencies battle an Ebola outbreak involving the Bundibugyo strain in Democratic Republic of the Congo. File photo: Reuters
-
-The Ebola epidemic striking the Democratic Republic of the Congo has killed more than 7,000 people out of nearly 14,000 confirmed cases, according to the latest data from local health authorities, reviewed by AFP on Saturday. The current outbreak, which was officially declared in mid-May, is already the deadliest in the DRC's history, with 7,021 recorded deaths out of 13,946 confirmed cases, according to the figures. The worst of the outbreak is in Ituri in the northeast and North Kivu in the east, two provinces rocked by fighting between the military and armed groups. The World Health Organisation said on Friday that four of the eight provinces where the disease has been present have gone 42 days without any new cases — the threshold to be considered free of the virus. WHO chief Tedros Adhanom Ghebreyesus said they were "positive signs", but emphasised that "vigilance remains crucial to prevent a resurgence of the virus". There is no approved vaccine for the Bundibugyo strain hitting the country, which explains the high fatality rates, though trials have begun. (AFP)

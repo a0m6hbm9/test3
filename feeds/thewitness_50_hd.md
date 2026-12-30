@@ -1,3 +1,107 @@
+### 足球員朱偉鈞認串謀他人「頂包」　判180小時社服令　官指有悔意、非集團式犯案
+
+*2026-12-30 09:37｜The Witness*
+
+足球員朱偉鈞涉 2023 年 11 月串謀一名男子替朋友「頂包」，以免友人遭吊銷駕駛執照。朱和該男子早前承認一項「串謀妨礙司法公正」罪，周三（30 日）在東區裁判法院分別被判 180 小時、 220 小時社會服務令。 裁判官林子康指，朱出於幫朋友心態，而非集團式頂包，並指兩被告主動向廉署提供證供，令涉事司機獲檢控，適合接受社會服務令。
+
+被告朱偉鈞（26 歲，足球員）、陳寶南（30 歲，技術員），同被控一項「串謀妨礙司法公正」罪，指兩人於 2023 年 11 月 1 日至 24 日期間（包括首尾兩天），在香港，與蘇啟浚串謀妨礙司法公正，即虛假地向香港警務處表示於 2023 年 10 月 7 日約上午 8 時 51 分，在太子道西（東行）與聯合道交界駕駛車輛 YV6756 號的人為陳寶南。
+
+陳寶南的代表律師求情指，陳有真實悔意，明白社會服務令無法彌補其過錯。
+
+官指，兩被告的社會服務令報告內容相當正面，有真誠悔意、重犯機會相當微，對於這類案件初犯者，社會服務令是一個合適選項，且兩被告主動向廉政公署提供證供，最終成功指控涉案的蘇姓男子。
+
+官接納朱偉鈞的書面求情陳詞，認同本案沒牽涉系統性、集團式頂包情況，朱似乎出於幫朋友心態，沒任何特別得益，判 180 小時社會服務令。至於陳寶南，官指其獲金錢得益，刑責較高，判 220 小時社會服務令。
+
+案情指，被告朱偉鈞、陳寶南及一名涉案男子均持有駕駛執照。該涉案男子在 2023 年 10 月 7 日，於太子道西違例駕駛一輛私家車，包括違反交通燈號，警員向他發出「要求提供司機身份詳情通知書」，但男子案發時已被扣 11 分，若再被扣分便須停牌。該男子其後透過朱偉鈞認識陳寶南。陳後來向警方表示，案發時他就是涉案車輛的駕駛者。陳最終獲得共 5,600 港元報酬。
+
+標籤：法庭、焦點、串謀妨礙司法公正、朱偉鈞、社會、頂包
+
+
+---
+### 房協高級經理涉於太古城超市偷食物　准保釋明年2月再訊
+
+*2026-12-30 17:36*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2022%2F04%2Fcropped-1.png&q=75"></div>
+
+身在現場 見證記錄
+
+Search
+
+* 2026.12.30 * 17:36
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0362_04_link_01-copy.jpg&q=75"></div>
+
+42 歲房協高級經理)涉於太古城超巿內偷竊牛扒、三文魚和牛油果等食物，被控 1 項盜竊罪，案件周三（30 日）於東區裁判法院提堂。王證瑜裁判官批准案件押後至 2027 年 2 月 16 日再訊，被告續准以現金 500 元保釋。
+
+被告胡燕姍(42 歲，報稱房協高級經理)，被控於 2026 年 8 月 13 日在太古城康怡廣場永旺百貨內偷竊 1 包西冷扒、1 盒即食海蜇、1 包湯包、1 包咖哩扎肉、1 包三文魚柳、1 個牛油果、及 1 包滷水大腸，而上述物品為永旺（香港）百貨有限公司的財產。
+
+ESCC2579/2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2Felementor%2Fthumbs%2Fthumbnail_1200x900-rxn37kbm61z3prezmoj7uxzopep260tex877n5c3s8.png&q=75"></div>
+
+焦點
+
+2026.12.30
+
+最新文章
+
+最新影片
+
+報道全部免費向公眾開放，有賴讀者付費支持營運 訂閱贊助
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2022%2F04%2Fcropped-2.png&q=75"></div>
+
+由一群前法庭記者創立。在瞬息萬變的時代，我們身在香港和法庭現場，見證記錄。
+
+標籤：法庭、房協高級經理、盜竊、社會、超市
+
+
+---
+### 1999年女報販「霞姐」街頭被殺　54歲男被控謀殺　明年2月再訊待交付高院
+
+*2026-12-30 09:10｜The Witness*
+
+1999 年 9 月 22 日，女報販何慧霞「霞姐」疑因與報紙分銷商糾紛，在深水埗街頭被斬死。事隔近 27 年，54 歲男子今年 5 月於深圳落網、被遞解回港，被控一項謀殺罪。 案件周三（30 日）在九龍城裁判法院再訊。署理主任裁判官鄭念慈押後至明年 2 月 4 日，在東區裁判法院處理交付高等法院程序（ 101 文章 ）。被告沒有保釋申請，繼續還押。
+
+被告連宗偉（54 歲，報稱其它職業），被控一項謀殺罪，指他於 1999 年 9 月 22 日，在深水埗大埔道 168 號至 178 號迎賓酒樓外，與盧漢興、李祖明、林自力、梁志鴻、吳錫基、蔡偉強及一個被稱為「阿佬」的人謀殺何慧霞。
+
+標籤：法庭、交付程序、社會、謀殺、霞姐
+
+
+---
+### 涉衝燈撞電單車釀一死一傷　男子認危駕被判監20個月、停牌5年
+
+*2026-12-30 09:01｜The Witness*
+
+44 歲男子被控於 2024 年在啟祥道與宏照道交界衝紅燈，與電單車相撞釀一死一傷。被告早前承認危駕致死等兩罪，周三（30 日）於荃灣法院（暫代區域法院）被判監 20 個月及停牌 5 年。 法官譚思樂不接納辯方稱被告因避讓車輛而沒留意紅燈，指被告雖沒超速，但進入交匯處前沒減速、沒留意交通燈號，造成嚴重後果。
+
+案情指，2024 年 11 月 2 日上午 11 時，被告駕駛私家車至九龍灣啟祥道與宏照道交界、黃色格子交匯處，當時其方向的交通燈號為紅燈，被告仍直行，並與左方駛出的電單車相撞。死者陳子強當時駕駛電單車，其妻方美琼為後座乘客，兩人拋離電單車 6 米外，而被告駕駛的私家車約 5 秒後停下。
+
+救護員到場時，陳已失去意識且無呼吸脈搏，送院後同日宣告不治。驗屍報告顯示其死因為多處受傷，包括胸腔、骨盆及左下肢嚴重受傷，傷勢與本次交通意外吻合。方則左股骨及肋骨等骨折，有氣胸及血腫等，一度留醫深切治療部，終在 2025 年 1 月 11 日出院。
+
+被告向到場警方表示，當時無留意交通燈號，而一輛電單車從右邊駛近，他隨後被捕。政府化驗報告顯示，被告當時車速為每小時約 50 公里。
+
+被告已婚、育有一子一女，沒有案底，有大學學歷。辯方向法庭呈交精神科報告，指被告在車禍後患上創傷後壓力症（PTSD），又指案發當日為周末，被告剛送兒子上學，正打算回家為妻子買早餐，當時並非趕時間。
+
+辯方求情指，被告真誠向死者家屬致歉，對此感到愧疚、自責，案發後亦有留在現場等候警察。辯方續指，被告妻子因本案患上適應障礙（Adjustment Disorder），弟弟則指被告熱心公益。
+
+第四年，我們仍在現場。 支持《法庭線》 ，讓我們走得更遠。
+
+對於辯方指被告因關注及避讓其他車輛「失神」、沒合理空間處理突發事件，官不接納。官指，車 Cam 及 CCTV 片段顯示，從避讓車輛到意外發生有 3 至 4 秒，如辯方所言，被告在車內沒播放音樂、沒與人交談，應已恢復專注。官強調，盡管被告沒超速，但進入交匯處前沒減慢車速、未有保持適當瞭望、沒留意交通燈信號，罔顧其他道路使用者安全，導致意外發生，造成嚴重傷害。
+
+官續指，被告 2022 年有衝紅燈的定額罰款紀錄，不同意被告是「好司機」（good driver），就第一項控罪「危險駕駛引致他人死亡」，以 2 年 9 個月監禁為量刑起點，考慮被告有悔意、罹患 PTSD，除認罪扣減三分一刑期，再額外扣減 2 個月，另罰停牌 5 年。
+
+就第二項控罪「危險駕駛引致他人身體受嚴重傷害」，傷者方美琼不僅因意外留醫逾 2 月，更失去丈夫，官以 21 個月監禁為量刑起點，被告認罪扣減三分一刑期，再額外扣減 2 個月，罰停牌 2 年。
+
+兩項罪名的刑期同期執行，官裁定被告監禁 20 個月、停牌 5 年。
+
+被告許健明，第一項控罪「危險駕駛引致他人死亡」指他於 2024 年 11 月 2 日九龍灣啟祥道與宏照道交界，在道路上危險駕駛汽車（即登記號碼為 XR187 的私家車），引致陳子強死亡。第二項控罪「危險駕駛引致他人身體受嚴重傷害」指被告於同日同地，在道路上危險駕駛汽車（即登記號碼為 XR187 的私家車），引致方美琼身體受嚴重傷害。
+
+標籤：法庭、焦點、危險駕駛引致他人死亡、危險駕駛引致他人身體受嚴重傷害、危駕、危駕引致他人死亡、危駕致他人死亡、社會
+
+
+---
 ### 22歲男涉用假理大成績表及畢業證書　准保釋明年3月再訊
 
 *2026-12-30 16:52*
@@ -253,183 +357,3 @@ X 在盤問下進一步解釋，當時他維持與蘇的溝通，是因為在蘇
 X 在接受控方覆問時補充，他在小學階段曾被性侵，而在本案案發時他已成年、19 歲，他自言由案發後直至他報警，他都未能理解「點解我會容許到呢件事發生呢？」所以案發後，他除了他沒膽量面對蘇，「我覺得更加重要係，我面對唔到自己囉」，其後他花了好幾年時間，接受輔導、見精神科，才可以以穩定的情緒敍述事件，因此他中間一直與蘇保持正常溝通，「好似當嗰件事若果好似冇發生過嘅話，好似會輕鬆啲」。
 
 標籤：法庭、焦點、大律師、普通襲擊、猥褻侵犯、社會、蘇信恩、襲擊、非禮
-
-
----
-### 宏福苑大火　災民怎樣走過2026年？
-
-*2026-12-29 09:31｜The Witness*
-
-2025 年 11 月 26 日，宏福苑大火造成 168 人死亡，1,984 戶居民失去家園。從回家、開業主大會、覓新居至悼念逝者，鏡頭記下他們的災後一年。 年度案件回顧 2026法生了哪些事？
-
-2026 年 1 月，民青局申請解散宏福苑法團管委會獲批， 委任合安為管理人 。2 月，政府公布長遠居住安排方案，以現金或「樓換樓」收購業權。3 月，遺屬羅曉琪、羅曉健、葉家駒等人， 成為聽證會涉事方 ；業主首度聯署致特首李家超， 要求召開業主大會 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F03%2F2026-03-19-13.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F03%2F2026-03-19-01.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F04%2F2026-04-17-02.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F06%2F0180_content_02-copy.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F07%2F0203_content_04-copy-1.jpg&q=75"></div>
-
-4 月，政府安排居民首輪為期 15 日的上樓執拾，共有 1,674 戶、6,265 人完成上樓。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F04%2FCW_1610.jpg&q=75"></div><p align="center"><em>宏新 上樓 翁</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F04%2F2026-04-30-02.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F05%2FCW_8897-Large.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F04%2F0099_sq_04-copy-4.png&q=75"></div>
-
-同月，業主透過紙本方式聯署，再次要求合安召開業主大會， 前管委江祥發親身到合安辦事處遞交 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F05%2F0122_content_01-copy-7.jpg&q=75"></div><p align="center"><em>江祥發</em></p>
-
-5 月，第二輪上樓展開，不少居民在窗外張貼字句表達心聲，部分標語其後消失；政府向業主發出收購建議信；江祥發及妻子被指詐騙百分百擔保貸款被捕， 江表示不會再受訪 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F05%2F2026-05-29-16.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F05%2F0146_sq_04-copy-13.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F709014499_993720603409829_715727528942794125_n.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F05%2F2026-05-23-04.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F05%2F2026-05-22-03.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F05%2F2026-05-15-38.png&q=75"></div>
-
-6 月，合安向土審處 申請延長開業主大會時限被拒 ，現場有逾百人排隊，有旁聽的居民形容排隊人士「生面口」；宏業、鴻毅董事等 7 人被控誤殺等罪；業主首輪確認出售業權意向期限。7 月， 合安召開特別業主大會 。8 月，業主出售業權意向最後期限， 13 戶拒售業權 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F06%2F2026-06-01-06-Large.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F06%2F2026-06-01-02-Large.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-19-25.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F07%2F0205_content_10-copy-5.jpg&q=75"></div><p align="center"><em>宏福苑業主大會｜居民提供照片</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F08%2F2026-08-28-03.png&q=75"></div>
-
-9 月，合安再召開 特別業主大會 ；「特設銷售計劃」開始揀樓； 江祥發與妻子被控欺詐、洗黑錢罪提堂 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0253_01_content_01-copy-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0255_01_content_02-copy-3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0256_01_content_06-copy-3.jpg&q=75"></div><p align="center"><em>2026.9.2 宏福業主大會｜宏泰歐太（攝：翁志偉）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0256_01_content_06-copy-5.jpg&q=75"></div><p align="center"><em>2026.9.2 宏福業主大會（攝：翁志偉）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F2026-09-29-02.png&q=75"></div><p align="center"><em>取得頭籌揀樓的宏盛閣居民李先生</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F2026-09-29-46.png&q=75"></div><p align="center"><em>宏福 業主 揀樓</em></p>
-
-10 月，政府公布獨立委員會報告， 居民相約觀看記者會轉播 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-29-27.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-29-29.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-29-06.jpeg&q=75"></div><p align="center"><em>宏福苑大火報告｜居民觀看記者會轉播 質疑高官道歉欠誠意 僅一局長下台拒收貨</em></p>
-
-11 月，大火一周年，遺屬在追思彌撒上 讀出 168 亡者名字 ，居民、市民到廣福邨休憩處獻花， 遺屬默哀悼念 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-25-18.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-25-12.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-25-19-1.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F0339_01_content_01-copy-4.jpg&q=75"></div><p align="center"><em>（Nasha Chan 攝）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F0339_02_content_01-copy-2.jpg&q=75"></div><p align="center"><em>葉家駒（Nasha Chan攝）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-26-16.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F0339_01_content_04-copy.jpg&q=75"></div><p align="center"><em>李俊豪（Nasha Chan 攝）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F0339_05_content_06-copy-3.jpg&q=75"></div><p align="center"><em>（Nasha Chan攝）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-26-24.png&q=75"></div>
-
-12 月， 合安召開業主周年大會 ，共 37 人出席；多名居民未有在會上投票，批評合安沒於投票紙列出業權份數。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-16.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-20.png&q=75"></div>
-
-未來一年，宏福苑大維修誤殺案將再訊，相關勞工處、屋宇署等票控案件亦會 陸續提堂 ，亦預料會出現由大火引起的民事申索。《法庭線》繼續身在現場，見證記錄。
-
-標籤：專題、法庭、焦點、上樓執拾、合安、宏業、宏福苑、宏福苑五級火追蹤、宏福苑大火一年、宏福苑聽證會
-
-
----
-### 宏福苑五級火　36歲男涉冒充災民呃錢　被控欺詐等罪轉介區院再訊
-
-*2026-12-29 09:14｜The Witness*
-
-大埔宏福苑五級火造成 168 人死亡，數千居民受災，36 歲男子涉冒充災民騙取 8,000 元，又拒向警員出示身份證。他原被控欺詐等 5 罪，案件周二（29 日）於粉嶺裁判法院再提堂。控方修訂及撤回部分控罪，他現被控兩項欺詐及一項沒有遵從要求出示身分證明以供查閲罪，控方申請把本案轉介至區域法院再訊。裁判官陳炳宙把案件押後至 2027 年 1 月 19 日到區院再訊，被告續准保釋。
-
-被告馮俊傑（36 歲，無業）原被控 5 罪，包括一項欺詐、3 項以欺騙手段取得財產及一項沒有遵從要求而出示身分證明以供查閲。修訂控罪後，他被控兩項欺詐及一項沒有遵從要求而出示身分證明以供查閲，3 項以欺騙手段取得財產罪獲撤回。
-
-第四年，我們仍在現場。 支持《法庭線》 ，讓我們走得更遠。
-
-兩項欺詐罪指，被告分別於 2025 年 12 月 1 日及 12 月 9 日虛假表示自己為陳姓人士、居於宏盛閣 501 室，並意圖詐騙而誘使他人分別向他支付 3,000 及 5,000 元。
-
-沒有遵從要求出示身分證明以供查閲罪則指，被告於 12 月 9 日於廣福邨廣仁樓聖公會救主堂社會服務中心，沒有遵從偵緝警員 28117 要求，出示身分證明以供查閱。
-
-標籤：法庭、焦點、宏福苑、宏福苑五級火、宏福苑五級火追蹤、宏福苑大火、欺詐、欺詐罪、沒有遵從要求出示身分證明以供查閱、社會
-
-
----
-### 男子認扮宏福苑災民騙援助金　被判囚10周　案情指被告經黃碧嬌轉介申援助
-
-*2026-12-29 08:56｜The Witness*
-
-大埔宏福苑五級火造成 168 人死亡，數千居民受災。38 歲男子涉冒充災民，企圖騙取政府提供的一萬元援助金，他於周二（29 日）於粉嶺裁判法院承認一項企圖欺詐罪。裁判官陳炳宙批評被告在大火後乘亂謀財，令人「添煩添亂」，加上出獄不久便干犯本案，判他監禁 10 周。 案情指，被告被捕後表示，曾於 2024 年 6 至 8 月住在宏福苑，並聯絡區議員黃碧嬌求助，黃把他轉介至關愛隊，對方着他申請援助金。辯方求情時一度沿用被告曾住在宏福苑的說法，及後確認撤回。
-
-承認案情指，2025 年 11 月宏福苑大火後，政府向居民發放一萬元援助金，由民政署負責收取申請表。區議員黃碧嬌得知一名自稱居於宏泰閣 604 單位的居民需要援助金，遂把被告的電話轉交予關愛隊成員。關愛隊成員便聯絡被告，被告表示自己為宏福苑住戶，對方便向他介紹申請援助金。被告自行到民政署遞表申請，當時在表格報稱居於涉案單位，月租 3,000 元，並簽署聲明確認表格內容真確。
-
-2026 年 1 月 9 日，民政署職員收到表格後把副本發送到總部，職員處理申請時發現紀錄上被告並非住戶，他與該單位的住戶亦沒有聯絡。職員便致電被告了解情況，被告表示自己經常住在單位，有社工跟進他的個案。職員再向社工了解，但對方表示只是被告的醫務社工，與宏福苑事宜無關。職員再聯絡政府指派予宏泰 604 單位的社工，獲告知被告並非住戶，最終報警處理。
-
-案情續指，宏泰 604 單位原本由譚氏夫婦居住，二人於大火中離世，二人的子女則早已搬出單位，但不時會上門探望父母。兩名子女確認單位內，除父母外沒有其他人居住，亦未曾在單位發現不屬於父母的物品。警方再向鄰居查問，鄰居確認與譚氏夫婦關係良好，表示沒有留意到有人分租單位。
-
-警方隨後派員假扮成民政署職員，約被告到大埔區辦事處取一萬元，被告到場簽收時被捕。被告於警誡下表示，自己曾於 2024 年 6 至 8 月居於宏福苑，指住戶譚先生是父親的友人，他向譚租用單位，與譚氏夫婦同住，隨後他因另案被還押在荔枝角。
-
-及至大火後，被告得知政府派援助金，被告便聯絡區議員黃碧嬌，黃把被告轉介予關愛隊成員。被告向關愛隊表示自己於 2024 年 6 至 8 月曾居於宏福苑，對方着他申請援助金。他便填寫表格，他又相信自己留在單位內的物品受損，所以受火警影響。根據被告的搜尋紀錄，被告曾搜尋死者名單及對應地址。被告於關鍵時間並非住在宏福苑，他在遞交表格時作出虛假陳述。
-
-控方提到被告有 11 項案底，他於 2025 年 12 月就另案服刑完畢後再干犯本案，而他就本案本身亦有保釋，但他再犯另案被還押。
-
-辯方求情時提到，他父母雙亡，現依靠綜緩為生，亦有就失眠問題向精神科求診，他承認因為貪心而犯本案，而他於 2024 年 6 至 8 月曾短暫居於宏福苑。官打斷並問及控方對此說法的立場，控方表示不接納其說法。官着雙方再作商討，否則可能不接納被告的認罪，或有需要召開紐頓聆訊。休庭後，辯方確認撤回被告曾居於宏福苑的說法。
-
-官即日判刑指，被告承認一項企圖欺詐罪，而他於 2005 至 2025 年間有 11 次定罪紀錄，當中 4 次盜竊、兩次行騙，而本案涉及詐騙公帑，屬嚴重控罪。大火後不同公務員包括警察、社工及義工等，均用大量人力物力處理災後安置工作，派發援助，而被告則乘亂謀取不屬於他的金錢，令人「添煩添亂」，唯一合適刑罰是判監。
-
-而被告出獄不久後干犯本案，屬加刑因素，而被告的定罪紀錄亦顯示他守法意識薄弱。官考慮案情及求情後，以判監 14 周作量刑起點，被告出獄不久便犯案，加刑一周至 15 周，認罪扣減 3 分 1 ，判囚 10 周。
-
-被告黃浩鈞（38 歲，無業）被控一項企圖欺詐罪，指他於 2026 年 1 月 9 日至 2 月 10 日，向民政事務總署作出虛假申述，即報稱居住在大埔宏福苑宏泰閣 604 室，並受 2025 年 11 月的火災影響，及申請援助金表格上資料真實、完整及準確，並意圖詐騙而企圖誘使民政事務總署作出作為，即向被告提供一萬元援助金，從而令被告受益，或使香港政府蒙受不利或有相當程度的可能性會蒙受不利。
-
-標籤：法庭、焦點、企圖欺詐、宏福苑、宏福苑五級火、宏福苑大火、宏福苑支援基金、社會、黃碧嬌
-
-
----
-### 涉刑毀跑馬地天主教墳場土地　八旬翁獲撤控　稱僅為修葺無意毀壞墳墓
-
-*2026-12-29 07:53｜The Witness*
-
-87 歲退休男子曹元緒被指今年 7 月在跑馬地天主教聖彌額爾墳場，損壞墳墓後方的土地，被控一項「刑事損壞」罪。案件周二（29 日）在東區裁判法院再訊，控方申請撤控，獲裁判官王證瑜批准，被告當庭釋放。 曹其後接受《法庭線》訪問時表示，只是想打理修女的墳墓，並無意毀壞，認為撤控彰顯法治精神。
-
-辯方早前在提堂時透露被告擬不認罪，指涉案墳墓的主人為一名修女，她自曹三、四十年前來港起一直照顧他。曹見修女的墳墓「太毀爛淒涼」，不時會攜帶工具、膠水及泥土等到場，「是修葺而不是毀壞」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-26-01.png&q=75"></div><p align="center"><em>曹元緒</em></p>
-
-曹今日獲撤控後向《法庭線》指，他一心打理修女的墳墓，並無意毀壞，遭檢控屬一場誤會。他認為控方撤控、解開誤會，顯示法庭處理案件公平公正，不會冤枉無辜市民，彰顯本港法治，亦感謝法官及律師的協助。
-
-曹又笑言，經此案後，認為香港法治精神「唔敢講世界第一，但一定係亞洲第一」。
-
-被告曹元緒（87 歲，退休人士）被控一項「刑事損壞」罪，指於 2026 年 7 月 24 日，在跑馬地天主教聖彌額爾墳場，無合法辯解而損壞屬於天主教香港教區的墳墓後方的土地，意圖損壞該財產或罔顧該財產是否會被損壞。
-
-標籤：法庭、焦點、刑事損壞、刑毀、墳場、天主教墳場、撤控、社會

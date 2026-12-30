@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-30T08:50:33+00:00</updated>
+  <updated>2026-12-30T09:48:28+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/adoption-rights-campaigner-philomena-lee-dies/107546198</id>
+    <title>Adoption rights campaigner portrayed by Judi Dench Philomena Lee dies</title>
+    <updated>2026-12-30T09:48:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Lee died just month's after Philomena's Law was passed in UK parliament to protect redress payment recipients and survivors of Irish mother-and-baby homes.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/adoption-rights-campaigner-philomena-lee-dies/107546198"/>
+    <summary>Lee died just month's after Philomena's Law was passed in UK parliament to protect redress payment recipients and survivors of Irish mother-and-baby homes.</summary>
+    <category term="Arts, Culture and Entertainment"/>
+    <category term="Adoption"/>
+    <category term="Administrative Law"/>
+    <published>2026-12-30T09:48:28+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/iran-linked-flights-grounded-in-phuket-us-says/107545732</id>
     <title>US says it grounded flight of holidaying Iranian soldiers in Thailand</title>
@@ -355,21 +368,5 @@
     <category term="Electric Vehicles"/>
     <category term="Industrial Fires"/>
     <published>2026-12-30T02:27:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/family-rescued-after-kayaks-capsize-on-rough-waters/107544840</id>
-    <title>Family of capsized kayakers rescued after drifting from shore</title>
-    <updated>2026-12-30T01:59:46+00:00</updated>
-    <author>
-      <name>Matthew Ward Agius</name>
-    </author>
-    <content type="html"><![CDATA[<p>A family of four has been rescued by police after drifting kilometres out to sea yesterday, with a local boatie describing how rough conditions hampered efforts to help.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/family-rescued-after-kayaks-capsize-on-rough-waters/107544840"/>
-    <summary>A family of four has been rescued by police after drifting kilometres out to sea yesterday, with a local boatie describing how rough conditions hampered efforts to help.</summary>
-    <category term="Marine Incidents"/>
-    <category term="Police"/>
-    <category term="Safety"/>
-    <published>2026-12-30T01:59:46+00:00</published>
   </entry>
 </feed>

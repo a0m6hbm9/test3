@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-30T08:28:00+00:00</updated>
+  <updated>2026-12-30T09:01:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-all-1573-rdf</id>
+    <title>Turkey's Russian S-400s out of country, clearing way for US F-35 deal</title>
+    <updated>2026-12-30T09:01:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Ankara did not specify the Russian weapons systems' new whereabouts. The move could be pave the way for Turkey to buy US-made F-35 fighter jets.
+</p>]]></content>
+    <link href="https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Ankara did not specify the Russian weapons systems' new whereabouts. The move could be pave the way for Turkey to buy US-made F-35 fighter jets.</summary>
+    <category term="News"/>
+    <published>2026-12-30T09:01:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-all-1573-rdf</id>
     <title>How has 20 years in the EU changed Bulgaria and Romania?</title>
@@ -273,17 +284,6 @@
     <summary>From companionship and sensory satisfaction to sexual arousal, DW looks at the science behind one of the internet's most popular food phenomena.</summary>
     <category term="Science"/>
     <published>2026-12-28T09:24:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/germany-2-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-rdf</id>
-    <title>Germany: 2 dead, several missing after apartment building collapses</title>
-    <updated>2026-12-28T08:53:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Rescue workers are still searching for survivors after the building collapse in the western German city of Leverkusen that has left at least two people dead.
-</p>]]></content>
-    <link href="https://www.dw.com/en/germany-2-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Rescue workers are still searching for survivors after the building collapse in the western German city of Leverkusen that has left at least two people dead.</summary>
-    <category term="News"/>
-    <published>2026-12-28T08:53:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf</id>

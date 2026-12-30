@@ -1,3 +1,75 @@
+### 走私、卫生、动保疑虑 日本稽查动物咖啡厅
+
+*2026-12-30 09:05｜更新：2026-12-30 09:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92613859.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社东京30日电） 日本动物咖啡厅近年来蔚为风潮，但是卫生、动物遭不当对待、走私等疑虑出现，日本政府决定着手稽查。
+
+动物咖啡厅最初主要提供顾客与猫、狗互动的空间，后来动物种类扩大到更多外来物种。
+
+近年来这类咖啡厅的数量不断攀升，并吸引游客前往抚摸与喂食这些动物，然而日本政府并不知道这些店家的数量、饲养的物种，以及动物的环境，因此日本环境省计划在明年3月前搜集相关资料，再评估是否制订规范与后续措施。
+
+负责稽查动物咖啡厅的日本官员表示，「这些店家饲养的动物，并非一般家庭常见的宠物…确保这些动物受到妥善照顾非常重要」。
+
+包含部分学者在内，支持这种餐厅的人认为，妥善经营的店家具有教育意义；但保育人士主张，应制定规范，以保护动物以及防止疾病传播。
+
+目前，外界对这个产业的了解大多来自学术研究，一篇2023年发布的论文指出，日本约有140家动物咖啡厅。这些咖啡厅饲养近4000只动物，物种超过400类，其中以鸟类与爬虫类居多。
+
+根据刊登于学术期刊「保育科学与实务」（Conservation Science and Practice）的研究，当中包括数十种濒危物种，例如雪{（猫头鹰的一种）及饼干陆龟。研究人员形容，日本的野生动物交易「缺乏完善监管」。
+
+2025年另一项研究分析日本动物咖啡厅内水獭的DNA后发现，这些水獭可能是从泰国野外非法捕获而来。
+
+香港大学生态保育生物学家包恩布雷克（Timothy Carlton Bonebrake）表示，即使动物来源合法，咖啡厅仍可能助长民众饲养外来宠物的欲望，进而增加野生动物走私的风险。
+
+其他令人担忧的问题包含卫生与动物福利。有些店家被验出具传染性大肠杆菌的残留迹象。
+
+饲养动物的环境同样堪忧。研究人员曾记录到动物被关在狭窄笼舍、猫头鹰遭锁链拴在栖架上，以及夜行性动物被安置在灯光明亮的环境中，与来自截然不同栖地的动物共处。
+
+许多咖啡厅业者不乐见受到关注，因此有数家店家婉拒法新社的采访请求。
+
+不过，对其他业者来说，这项8月宣布的调查，则提供了替「符合伦理」的动物咖啡厅发声的机会。
+
+其中包括酒井贵弘（Takahiro Sakai），他于2020年在东京开设一家颇受欢迎的花栗鼠咖啡厅。
+
+这家咖啡厅位于一家美发沙龙楼上3楼，酒井严格落实卫生管理，确保店内有自然日照，并禁止顾客抚摸动物。
+
+顾客入内前必须先替鞋底消毒、洗手，而且只能将花栗鼠放在摊开的手掌上，不能抚摸它们。
+
+酒井表示：「我相信，只有透过实际体验，才能真正获得知识。」
+
+他说：「我们希望分享的不只是正确的照护方式，也包括与这些仍保有野生习性的动物共同生活的乐趣、魅力及挑战。」
+
+香港大学的学者包恩布雷克建议，日本政府应该建立清单，列出适合在咖啡厅饲养与展示的物种。
+
+他补充说道，若能妥善管理，「让民众有机会接触这些动物并亲身体验，将具有很大的价值」。
+
+
+---
+### 伊朗战争改变了瑞士人的出行模式
+
+*2026-12-30 08:30｜SWI swissinfo.ch*
+
+伊朗战争正改变瑞士人的旅游选择。海湾国家旅游需求骤降，亚洲长途航班预订也曾受到冲击。越来越多瑞士旅客倾向选择直飞航班，宁愿支付更高票价，也不愿在迪拜、多哈等地转机。旅游业能否复苏，关键在于重建安全与信任。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/3c7d11dc6e134e263b53d48e3a19e4c7de74bc2a-92585565.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年，瑞士人的旅行模式发生了很大的变化，伊朗战争在其中起了一定作用。</em></p>
+
+2026年，瑞士人的旅行模式发生了很大的变化，伊朗战争在其中起了一定作用。 Keystone-SDA
+
+据瑞士经济与金融通讯社(AWP)汇总的业内评估显示，前往海湾国家度假的需求大幅下滑，飞往亚洲的长途航班预订量也有所减少。
+
+瑞士旅游联合会(FSV)副主席斯特凡·贾耶特(Stéphane Jayet)解释道：“今年年初有一个非常良好的开端，形势不错。但受冲突影响，春季期间前往中东、东亚和印度洋地区的需求急剧下降。”不过，近几个月市场已出现明显的复苏迹象，尤其是亚洲和东南亚，预订量正逐渐回升至去年同期的水平。
+
+然而，人们对海湾地区旅游地的疑虑依然很高。旅客不仅担心当地的安全状况，还担忧航班可能取消，导致届时难以返回瑞士。苏黎世Bischofberger Reisen旅行社的负责人罗米·奥布里斯特(Romy Obrist)表示，许多客户担心一旦交通中断，自己可能会被困在国外。
+
+这一局势也波及到其他航线，欧亚之间的航线受到航线变更、飞行时间延长以及运力缩减的影响。在苏黎世机场，11月份飞往中东地区的航班客运量降幅最为明显。不过，今年前十一个月，欧洲航线客流量5.2%的增长抵消了洲际航线2.1%的下滑。
+
+在这种旅游偏好转变中，提供直飞亚洲航线的航空公司成为了主要受益者，例如瑞士国际航空(SWISS)、雪绒花航空(Edelweiss)、泰国航空和新加坡航空。对于许多旅客而言，避免在迪拜、多哈或阿布扎比中转已成为一个关键考量因素；他们甚至愿意支付更高的票价，以便直飞目的地。据业内人士分析，仅靠降低票价已不足以重新吸引游客，当务之急仍是恢复人们对航空旅行安全性和可靠性的信心。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div>
+
+
+---
 ### 美空袭古巴　牵动共和党2028接班布局
 
 *2026-12-30 07:35｜更新：2026-12-30 08:06｜SWI swissinfo.ch*
@@ -216,7 +288,7 @@
 
 *2026-12-30 01:35｜更新：2026-12-30 02:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92612685.jpg%3Fver%3D0707dbbc&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92612685.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔30日电） 根据北韩中央通信社（KCNA）今天报导，北韩领导人金正恩虽严词批评美国攻击古巴，称此举严重侵犯主权，但他同时也强调，自己与美国总统川普（Donald Trump）的私人关系依然「极佳」。
 
@@ -236,7 +308,7 @@
 
 *2026-12-29 18:05｜更新：2026-12-29 18:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92611984.jpg%3Fver%3D6cbcfbbd&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92611984.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约联合国总部29日电） 美国对古巴发动打击后，联合国秘书长古特瑞斯（Antonio Guterres）今天在安全理事会紧急会议上发言，呼吁停止对古巴的任何进一步军事冲突。
 
@@ -968,7 +1040,7 @@
 
 *2026-12-28 20:05｜更新：2026-12-28 20:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92607850.jpg%3Fver%3D9d57c2c5&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92607850.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那28日电） 美国政府主张，稍早空袭哈瓦那是因为古巴对美国构成「威胁」。古巴总统狄亚士－卡奈今天就此反驳，并在同天偕妻子上街抗议美国的空袭。
 
@@ -982,7 +1054,7 @@
 
 *2026-12-28 20:05｜更新：2026-12-28 20:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92607864.jpg%3Fver%3D1846482b&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92607864.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那28日电） 美国政府稍早以古巴对美国构成「威胁」为由，空袭哈瓦那。古巴总统狄亚士－卡奈今天就此反驳美国的威胁论，强调古巴「绝对不会攻击美国」。
 
@@ -994,7 +1066,7 @@
 
 *2026-12-28 15:35｜更新：2026-12-28 16:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606966.jpg%3Fver%3Df03fe24f&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92606966.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约28日电） 在美国对古巴发动军事攻击后，联合国秘书长古特瑞斯（Antonio Guterres）今天谴责此举「违反国际法」，并呼吁有关各方「保持最大限度的克制」。
 
@@ -1006,7 +1078,7 @@
 
 *2026-12-28 15:20｜更新：2026-12-28 15:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606832.jpg%3Fver%3D71c650c8&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92606832.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州棕榈滩28日电） 在美军对古巴首都哈瓦那的军事设施发动空袭后，美国总统川普今天在记者会上表示，古巴正遭「外国势力」利用作为基地。
 
@@ -1022,7 +1094,7 @@
 
 *2026-12-28 15:20｜更新：2026-12-28 15:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606850.jpg%3Fver%3Db13c41ac&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92606850.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那28日电） 美国今天凌晨对古巴首都哈瓦那发动军事打击后，古巴政府号召民众到美国驻哈瓦那大使馆外抗议。大使馆则对在古巴的美国人发出警告，呼吁避免暴露在外界视线范围内。
 
@@ -1036,7 +1108,7 @@
 
 *2026-12-28 14:50｜更新：2026-12-28 15:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606609.jpg%3Fver%3D272e1382&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92606609.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那28日电） 在美国攻击古巴首都哈瓦那一处军事设施后，古巴今天宣布与美国断交。
 
@@ -1048,7 +1120,7 @@
 
 *2026-12-28 14:20｜更新：2026-12-28 14:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606412.jpg%3Fver%3Db8e68bd3&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92606412.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社波哥大28日电） 哥伦比亚右派总统艾思普雷雅（Abelardo de la Espriella）今天表示，哥伦比亚政府「坚定支持」美国攻击古巴军事设施的决定。
 
@@ -1060,7 +1132,7 @@
 
 *2026-12-28 14:05｜更新：2026-12-28 14:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606427.jpg%3Fver%3D0d228680&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92606427.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿28日电） 美国联邦参议院民主党领袖舒默今天谴责川普政府对古巴发动军事打击。他表示，政府事前并未徵询他本人或美国国会的意见，并批评当局缺乏足以正当化这场攻击行动的证据。
 
@@ -1127,27 +1199,3 @@
 川普（Donald Trump）今天稍早宣布，已执行打击古巴行动，称目标锁定古巴的无人机与飞弹计画，摧毁哈瓦那一处军事设施与一座海军造船厂。
 
 川普也威胁，如果古巴采取报复行动，美方将展开「威力更强大」攻击。不过他稍后告诉「华尔街日报」（The Wall Street Journal），他预期不会立即对古巴发动进一步打击。
-
-
----
-### 美国攻击哈瓦那　古巴政府：违反国际法
-
-*2026-12-28 10:05｜更新：2026-12-28 10:41｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92604657.jpg%3Fver%3D6ae8ccf4&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社哈瓦那28日电） 针对美国攻击古巴首都哈瓦那的军事设施，古巴政府今天表示，美国违反国际法。
-
-法新社报导，在美国发动攻击数小时后，古巴通讯部在X平台发文指出：「我们要求（美方）尊重古巴主权。这项侵略行为违反国际法。」
-
-
----
-### 川普：美军攻击古巴首都哈瓦那　投下32枚精准导引炸弹
-
-*2026-12-28 10:05｜更新：2026-12-28 10:40｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92604643.jpg%3Fver%3D921127ec&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社哈瓦那28日电） 根据福斯新闻频道（Fox News）首席外派记者，美国总统川普告诉该媒体，美军战机在攻击古巴首都哈瓦那的行动中，投下32枚精准导引炸弹。
-
-川普指出，美军战机飞越古巴上空时，古巴军方并未开火。他还说，古巴原本拥有威力强大的武器，包括大量鱼雷，但这些武器如今都已遭到摧毁。所有炸弹均命中目标。
