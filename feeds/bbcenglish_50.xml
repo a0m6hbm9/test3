@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T15:35:16+00:00</updated>
+  <updated>2026-12-30T16:27:31+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,24 +11,24 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo</id>
-    <title>Trump says US talking to Cuba 'on daily basis' after strikes</title>
-    <updated>2026-12-30T07:34:28+00:00</updated>
-    <content type="html"><![CDATA[<p>The attack has drawn international criticism, with UN chief Guterres saying it was in "violation of international law".
+    <id>https://www.bbc.co.uk/news/articles/c5y448l1mv9ko</id>
+    <title>Cuba 'will not kneel before the empire', President Díaz-Canel says</title>
+    <updated>2026-12-30T16:12:12+00:00</updated>
+    <content type="html"><![CDATA[<p>The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"/>
-    <summary>The attack has drawn international criticism, with UN chief Guterres saying it was in "violation of international law".</summary>
-    <published>2026-12-30T07:34:28+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c5y448l1mv9ko"/>
+    <summary>The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.</summary>
+    <published>2026-12-30T16:12:12+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gg0113lwwo</id>
     <title>Russia and Ukraine carry out deadly strikes ahead of new year ceasefire</title>
-    <updated>2026-12-30T13:14:06+00:00</updated>
+    <updated>2026-12-30T16:25:19+00:00</updated>
     <content type="html"><![CDATA[<p>The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"/>
     <summary>The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.</summary>
-    <published>2026-12-30T13:14:06+00:00</published>
+    <published>2026-12-30T16:25:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cr7443w7kyp7o</id>
@@ -73,12 +73,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c68jj04n48meo</id>
     <title>Boss of Gucci owner apologises after saying they 'milk' big spenders like cows</title>
-    <updated>2026-12-30T15:10:12+00:00</updated>
+    <updated>2026-12-30T16:27:31+00:00</updated>
     <content type="html"><![CDATA[<p>Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c68jj04n48meo"/>
     <summary>Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".</summary>
-    <published>2026-12-30T15:10:12+00:00</published>
+    <published>2026-12-30T16:27:31+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cme33450xl04o</id>
@@ -311,16 +311,6 @@
     <published>2026-12-29T22:51:30+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po</id>
-    <title>England to discuss moving Root and Brook up order</title>
-    <updated>2026-12-30T12:00:07+00:00</updated>
-    <content type="html"><![CDATA[<p>England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po"/>
-    <summary>England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.</summary>
-    <published>2026-12-30T12:00:07+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o</id>
     <title>'We'll see if I come back' - Smith's uncertain future</title>
     <updated>2026-12-30T15:16:28+00:00</updated>
@@ -329,6 +319,16 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o"/>
     <summary>Former Australia captain Steve Smith says "we'll see if I come back" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series victory.</summary>
     <published>2026-12-30T15:16:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno</id>
+    <title>The 'next Van Dijk' thriving after Barca and Chelsea setbacks</title>
+    <updated>2026-12-30T07:43:30+00:00</updated>
+    <content type="html"><![CDATA[<p>Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno"/>
+    <summary>Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.</summary>
+    <published>2026-12-30T07:43:30+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/golf/articles/c63ee1k998ezo</id>
@@ -341,6 +341,16 @@
     <published>2026-12-30T10:32:05+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po</id>
+    <title>England to discuss moving Root and Brook up order</title>
+    <updated>2026-12-30T12:00:07+00:00</updated>
+    <content type="html"><![CDATA[<p>England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po"/>
+    <summary>England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.</summary>
+    <published>2026-12-30T12:00:07+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo</id>
     <title>'It seems to be turning' - trailblazer Greaves inspiring both boys and girls</title>
     <updated>2026-12-30T13:36:29+00:00</updated>
@@ -349,15 +359,5 @@
     <link href="https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo"/>
     <summary>Twenty-two-year-old Beau Greaves is inspiring young girls and boys after making history with her run to the fourth round of the PDC World Championship.</summary>
     <published>2026-12-30T13:36:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno</id>
-    <title>The 'next Van Dijk' thriving after Barca and Chelsea setbacks</title>
-    <updated>2026-12-30T07:43:30+00:00</updated>
-    <content type="html"><![CDATA[<p>Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno"/>
-    <summary>Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.</summary>
-    <published>2026-12-30T07:43:30+00:00</published>
   </entry>
 </feed>

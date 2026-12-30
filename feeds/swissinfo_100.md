@@ -1221,3 +1221,15 @@
 （法新社哈瓦那28日电） 在美国攻击古巴首都哈瓦那一处军事设施后，古巴今天宣布与美国断交。
 
 古巴外交部长罗德里格斯（Bruno Rodriguez）在哈瓦那举行的记者会上表示：「我谨代表古巴共和国政府，宣布与美国断绝外交关系。」
+
+
+---
+### 美国攻击古巴　哥伦比亚总统力挺：不能坐视共产独裁政权
+
+*2026-12-28 14:20｜更新：2026-12-28 14:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606412.jpg%3Fver%3Db8e68bd3&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社波哥大28日电） 哥伦比亚右派总统艾思普雷雅（Abelardo de la Espriella）今天表示，哥伦比亚政府「坚定支持」美国攻击古巴军事设施的决定。
+
+法新社报导，艾思普雷雅是美国总统川普的亲密盟友。他在社群平台X发文写道：「我赞扬美国对古巴政权采取的军事行动。自由世界不能再容忍这个杀人如麻的共产主义独裁政权。」

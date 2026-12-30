@@ -2926,7 +2926,7 @@ CT Group Hi-Tech董事长陈金忠认为，该地区经济发展仍较分散，�
 
 这些数据为科学化管理文化遗产奠定了基础，同时有助于保存建筑、景观和文物的相关信息，为后世留下珍贵的文化资料。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/10/26/20-thanh-hoa26-16-37-59.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/10/26/20-thanh-hoa26-16-37-59.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/10/27/26-thanh-hoa27-10-33-10.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -3004,7 +3004,7 @@ CT Group Hi-Tech董事长陈金忠认为，该地区经济发展仍较分散，�
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2024/04/03/173-18-45-28.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2024/04/03/073-18-38-32.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2024/04/03/073-18-38-32.jpg?w=800&ssl=1&quality=75"></div>
 
 启定帝驾崩后，保大帝对宫殿进行了重修，并安装了西方的设施。自此，建中殿就成了整个皇室的生活场所，成员包括：保大帝、南芳皇后、保隆皇子、芳梅、芳莲、芳蓉公主和保升皇子。
 
@@ -3500,7 +3500,7 @@ CT Group Hi-Tech董事长陈金忠认为，该地区经济发展仍较分散，�
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2024/07/10/0910-11-0-40.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2024/07/10/0110-11-2-17.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2024/07/10/0110-11-2-17.jpg?w=800&ssl=1&quality=70"></div>
 
 “ 盲人跑者 ” 俱乐部以 “ 永不放弃，相信自己 ” 为信念，持续向视障人和弱势群体传播积极、乐观的生活价值观。通过这种方式，帮助他们锻炼身体，融入社会，过上健康、快乐的生活。
 

@@ -1,3 +1,33 @@
+### Gucci apologizes for leaked "cow" comments about customers
+
+*2026-12-30 16:22*
+
+The Italian fashion brand has had to issue an apology after its parent company CEO compared its highest-paying shoppers to milk cows.
+
+標籤：News
+
+
+---
+### The battles of a female, hijab-wearing referee in Germany
+
+*2026-12-30 16:08*
+
+Miray-Selin Kutlu is one of only a few women who referee men's football matches in Bremen and the first to wear a hijab. She aims not only to inspire other young women but also one day make it to Germany's Bundesliga.
+
+標籤：Sports
+
+
+---
+### Emirati business women hit new record in 2026 ― despite gender bias
+
+*2026-12-30 16:04*
+
+Even with months of regional tensions and the economic fallout of the wider Iran war, women entrepreneurs across the Gulf have had a remarkable year. What is driving their success across the Middle East?
+
+標籤：World
+
+
+---
 ### Can AI replace India's traditional astrologers?
 
 *2026-12-30 15:14*
@@ -28,11 +58,11 @@ The US-brokered exchange ahead of New Year's Eve is taking place in Belarus.
 
 
 ---
-### US strikes on Cuba draw African criticism
+### African states condemn US strikes on Cuba
 
 *2026-12-30 13:29*
 
-African governments are calling for de-escalation following US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent.
+African governments have called for de-escalation following the US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent.
 
 標籤：World
 
@@ -75,16 +105,6 @@ Almost two-thirds of adults in Germany expect the far-right AfD to gain further 
 Two Latvian men are accused of planning an arson attack on a defense plant at the behest of Moscow.
 
 標籤：News
-
-
----
-### The battles of a female, hijab-wearing referee in Germany
-
-*2026-12-30 10:46*
-
-Miray-Selin Kutlu is one of only a few women who referee men's football matches in Bremen and the first to wear a hijab. She aims not only to inspire other young women but also one day make it to Germany's Bundesliga.
-
-標籤：Sports
 
 
 ---
@@ -142,7 +162,7 @@ Exiled Bangladeshi Prime Minister Sheikh Hasina's attempt to return to Dhaka has
 
 *2026-12-30 07:38*
 
-Birdwatching has shed its old-fashioned image and is booming among young people, fueled by social media. The sightings they log are giving scientists valuable data to help protect birds.
+Bird-watching has shed its old-fashioned image and is booming among young people, a trend fueled by social media. The sightings they log are giving scientists valuable data to help protect birds.
 
 標籤：Climate
 
@@ -175,26 +195,6 @@ Russia struck the Ukrainian capital of Kyiv shortly after midnight. Three people
 The F-16 jets, which belong to the Taiwanese Air Force, were in Arizona for training exercises. Both pilots escaped without apparent injuries.
 
 標籤：News
-
-
----
-### Nigeria: ADC appeals ruling against presidential candidate
-
-*2026-12-29 21:22*
-
-A leading Nigerian opposition party has urged the country's Supreme Court to ignore a ruling threatening its candidate for the 2027 presidential election.
-
-標籤：News
-
-
----
-### By attacking Cuba, what is Trump trying to achieve?
-
-*2026-12-29 21:04*
-
-The US attack on Cuba has opened up a new phase in the ongoing conflict between Washington and Havana. DW analyzes Donald Trump's objectives, and considers the likelihood of a negotiated solution.
-
-標籤：World
 
 
 ---

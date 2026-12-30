@@ -1318,6 +1318,206 @@ UNODC報告也分析，2020年以前，這些合成後的毒品多由緬甸撣�
 
 
 ---
+### 2026《報導者》年度照片選集：新聞的景深
+
+*2026-12-30 16:00*
+
+新聞發生不只看當下，有過去的歷史需要面對，也有新的討論發生。歲末年終，邀你一起透過92照片看見更多2026年的前景與背景。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012714-9f0f42c6ebd7872e7db42206c5cd7d8d-mobile.jpg&q=75"></div>
+
+2026年的台灣，地方大選、國會與法庭內外的攻防接連登場，防空與軍事演訓走進城市街頭，國際賽事、藝文演出與傳統祭典，也留下許多人共同的記憶。
+
+在這些受矚目的瞬間前後，災後的城鎮仍在復原，熟悉的地景面臨拆遷與告別，塵封數十年的歷史細節逐漸浮現，許多家庭也持續面對高齡、疾病與照護的日常。
+
+單看一則新聞或一張照片，我們的目光往往停留在事件發生的當下。在攝影裡，景深是指對焦點前後，影像仍能保持清晰的範圍。回顧這一年，《報導者》攝影團隊希望透過這些照片，與讀者一同看清2026年的前景與背景。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228003701-12178b280e3cca228ff7d5987a113060-mobile.jpg&q=75"></div><p align="center"><em>攀岩好手艾力克斯・霍諾德（Alex Honnold）於2026年1月25日挑戰無繩索徒手攀登台北101，攀登期間，大樓內的民眾隔著玻璃帷幕向他揮手。（攝影／謝佩穎）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228003711-91bdb30d7d5211f91c8b65459c6bac17-mobile.jpg&q=75"></div><p align="center"><em>2026年5月，橫跨淡水河口，連接新北市淡水與八里的淡江大橋完工通車。4月26日，在通車前系列活動「在一起，走上橋」大遊行中，一位爸爸肩上扛坐著女兒走上大橋，在主塔前方回頭望向大橋起點。（攝影／陳曉威）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228003722-bad49ac875d0420ec3e7bfb6e4633fe3-mobile.jpg&q=75"></div><p align="center"><em>2026年8月13日下午2時30分至3時，台北市舉行「2026城鎮韌性（防空）演習」，實施30分鐘人車管制與疏散避難。演習期間實施全面淨空與管制，包含台北車站1樓以上空間淨空、捷運站內人員疏散及車輛停靠路邊等演練。（攝影／陳曉威）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228004412-f0a6134549dbeddf71dc9bda06cd2603-mobile.jpg&q=75"></div><p align="center"><em>2026年8月6日晚間8時至8月7日上午6時，漢光42號實兵演習在淡江大橋實施首次夜間封橋阻絕演練。工兵部隊在南下車道架設三道長達200公尺的綜合防禦工事，部署反裝甲車輛機動的「鋼刺蝟」，以及蛇腹形鐵絲網。（攝影／陳曉威）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228004506-57127541206a863a6996f46ab72aabfc-mobile.jpg&q=75"></div><p align="center"><em>漢光42號實兵演習於2026年8月11日下午，由台北市後備旅在台北市立大學天母校區實施模擬城鎮戰的大量傷患救援、傷檢分類及後送演練，並由具備醫護專長的教召員擔任醫護兵進行救援。（攝影／陳曉威）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228004516-83032524de17cec9251ad5c3684aef11-mobile.jpg&q=75"></div><p align="center"><em>烏克蘭在黑海運用無人艇對抗俄羅斯海軍的經驗，受到台灣國防部門與產業界關注。2026年11月2日，台灣海洋科技暨無人載具展在台南安平港舉行，展示無人艇「幽靈尾跡」（Ghostwake）。（攝影／馬雨辰）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228004539-0c634d67ca3b5ed33870541ed37736a9-mobile.jpg&q=75"></div><p align="center"><em>2026年10月28日，義美關係企業金鞍機械於桃園龍潭舉行「離峰儲冰空調系統暨無人載具系統製造大樓」落成啟用典禮，現場展示無人機、四足機器狗運作，除了可廣泛用於救災與農業等領域，也強調裝載武器系統的無人載具在國防上的應用價值。（攝影／陳曉威）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228004743-915a2b3db935e4b4ad89e91990f7c1d1-mobile.jpg&q=75"></div><p align="center"><em>2026年5月19日，立法院針對總統賴清德提出的彈劾案正式進行記名投票表決。表決結果為贊成56票、反對50票，因贊成票數未達《中華民國憲法增修條文》規定的全體立委三分之二門檻，該彈劾案宣告不通過。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228004825-55c9061328ff1fc8a054faa8a194ebd1-mobile.jpg&q=75"></div><p align="center"><em>2026年3月26日，台北地方法院對前台北市長柯文哲涉京華城容積案及政治獻金案等作出一審判決，柯文哲遭處有期徒刑17年、褫奪公權6年。圖為柯文哲面帶微笑步出法院。（攝影／謝佩穎）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005228-75c39cda2722e83cbb966711f78ccdf9-mobile.jpg&q=75"></div><p align="center"><em>2026年九合一選舉，國民黨立委謝衣鳯（穿粉紅色背心者）爭取參選彰化縣長，卻因家族內部對地方政治布局意見分歧，最終未能如願。圖為2026年4月3日，謝衣鳯出席鹿港兒童節活動，與時任彰化縣長王惠美相鄰而坐。（攝影／黃世澤）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005242-b8dbc7a98585527e5f3724e8d9eb4a6a-mobile.jpg&q=75"></div><p align="center"><em>2026年10月9日，台北市內的藍營最大票倉之一大安區群英里舉辦國慶音樂會，當市長蔣萬安抵達現場時，許多民眾揮舞國旗。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005442-0944aad72e38f3f2daf4778be8d47d6c-mobile.jpg&q=75"></div><p align="center"><em>2026年11月28日晚間，沈伯洋在選舉結果揭曉後，於競選總部外向支持者承認敗選，並與妻子曾心慧相擁。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005456-480e8c2597f3ad8365e034ca2519012c-mobile.jpg&q=75"></div><p align="center"><em>2026年11月28日九合一選舉開票當晚，民進黨新北市長候選人蘇巧慧於板橋第二運動場舉辦現場開票，眼看得票數未能超前國民黨候選人李四川，蘇巧慧上台宣布敗選，台下支持者忍不住落淚。（攝影／陳曉威）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005332-b6fb93abac5351351e1bef63ae438878-mobile.jpg&q=75"></div><p align="center"><em>2026年11月27日晚間，台北市長蔣萬安在九合一選舉投票前夕，於台北市中正區凱達格蘭大道舉辦「光榮台北・團結向前」選前之夜造勢活動，一名支持者在現場揮舞旗幟。（攝影／陳曉威）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005347-848cad34e57f296c57002cb4b7356f85-mobile.jpg&q=75"></div><p align="center"><em>2026年11月27日，國民黨新北市長候選人李四川在板橋第一體育場舉辦選前之夜，支持者高舉雙手吶喊。隔天，李四川以約7萬票之差擊敗民進黨候選人蘇巧慧，延續國民黨在新北市（及其前身台北縣） 超過20年的執政。（攝影／黃世澤）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005400-f25224c6ca2865bcce9d89786b115cce-mobile.jpg&q=75"></div><p align="center"><em>2026年11月27日，民進黨高雄市長候選人賴瑞隆的選前之夜在鳳山區舉行。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005409-d14f8ac28e895e9b8ba63eaf1e4b58af-mobile.jpg&q=75"></div><p align="center"><em>民進黨台北市長候選人沈伯洋在選戰期間形成「洋流」現象。2026年11月27日，沈伯洋取消選前之夜，支持者仍聚集競選總部前，在「洋流」大旗簽下名字。（攝影／王崴漢）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005417-798ba4b39c79e53a036ee9b094a53e5d-mobile.jpg&q=75"></div><p align="center"><em>2026年11月14日，民進黨新北市長候選人蘇巧慧在雨中於新莊體育園區舉辦造勢晚會。（攝影／黃世澤）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005427-08e4a93f3be145753c8f9da1e89db8f6-mobile.jpg&q=75"></div><p align="center"><em>面對大黨競爭，小民參政歐巴桑聯盟、時代力量、台灣基進、台灣綠黨於2026年九合一選舉前夕組成「台灣前進」陣線，協調選區、共同投入地方選舉。2026年7月19日，四黨在台北舉辦聯合募款餐會。（攝影／黃世澤）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005435-b4b16d2a300920b21543f22cf93fbb60-mobile.jpg&q=75"></div><p align="center"><em>2026年11月21日，爭取連任的國民黨台北市長蔣萬安出席民眾黨造勢活動，身後螢幕映出前市長、民眾黨創黨主席柯文哲的臉孔。（攝影／陳宇弘）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005529-17895163c2af19b5da7c791bd44f4a13-mobile.jpg&q=75"></div><p align="center"><em>2026年11月15日，民進黨台北市長候選人沈伯洋於關渡宮旁舉辦大型造勢活動，有支持者自發乘船於淡水河上航行。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005645-3550e3c3a1f730288f75c53e1e653f6e-mobile.jpg&q=75"></div><p align="center"><em>2026年11月27日，民進黨高雄市長候選人賴瑞隆的選前之夜活動結束後，地上散落競選文宣。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005658-b690e25a2914c62516b06d28ff83ffb6-mobile.jpg&q=75"></div><p align="center"><em>2026年10月16日，台南車站舊站最後一班區間車正要駛離，月台上的人與車上乘客揮手道別。台南鐵路從此走入地下，南鐵東移拆遷戶抗爭史寫下另一個句號。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005710-17ac6572b89f7b56872eb6ff566c4352-mobile.jpg&q=75"></div><p align="center"><em>2026年9月27日，反台南鐵路東移地下化的居民黃春香住家被強拆近6年後，仍未完成修繕。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005730-d0f93a06bbef9a5be120a67782fb4b52-mobile.jpg&q=75"></div><p align="center"><em>2026年9月8日，台北市萬華區環河南路上一棵茄苳正被移除。今年台北市接連發生砍樹爭議，如何評估樹木倒伏的風險，以及移除前是否充分公開資訊、與居民溝通，成為民眾關注焦點。（攝影／謝佩穎）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005744-abbb4f294896189e8b0d2bf067268647-mobile.jpg&q=75"></div><p align="center"><em>2026年11月7日，關注新店瑠公圳迫遷案的聲援者齊聚老宅水圳旁，聆聽一場由關注議題群眾籌辦的小型音樂會。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005758-ca2bed17f68b53ebf32668b5d506f06f-mobile.jpg&q=75"></div><p align="center"><em>2026年1月7日，誠光養殖科技位於台南的漁電共生案場之一，受丹娜絲風災影響毀損後至今未修復。（攝影／謝佩穎）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005813-7ab15050ae5549d87f4adca5b4f06dd7-mobile.jpg&q=75"></div><p align="center"><em>2026年8月24日，台南市整修中的國定古蹟大東門在連日大雨後倒塌，工人緊急以沙包加固。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005825-44ca164d69cfe35c3456723f33d06d0e-mobile.jpg&q=75"></div><p align="center"><em>2026年4月27日，南投縣政府針對民間鄉焚化爐案，於南投縣婦幼館召開第二階段環境影響評估範疇界定會議，鄉民與環團於場館外集結準備進入會議現場。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005845-0830bf278151a13110765d98c9a18bee-mobile.jpg&q=75"></div><p align="center"><em>2026年5月7日凌晨，大漢橋在拆除實體分隔島後，工人重新劃設機車道標線。台灣許多橋梁早期採用汽機車分流設計，隨著機車數量增加，過窄的機車道衍生行車安全問題，近年陸續拆除多座橋梁的實體分隔島，拓寬機車道。（攝影／謝佩穎）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005857-34d5a23869a1ce700df2aba7e1e65187-mobile.JPG&q=75"></div><p align="center"><em>台南市安南區海佃路二段一處空地因堆置含有鋁鎂合金的事業廢棄物，8月22日發生爆炸波及上百戶民宅、數十輛車被炸毀。爆炸一週後前往現場，仍可看到爆炸的廢棄物仍在發熱冒煙，並散發刺鼻異味。（攝影／曹馥年）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005909-ad5354641c04df7721c0de79cb79d104-mobile.jpg&q=75"></div><p align="center"><em>住家位在海佃路廢棄物爆炸案事發地點旁的張大姐，二樓面對爆炸地點的臥房被大火燒成一間漆黑的空房。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005922-c37faccd2a52f97d6b4023f114ae7b0a-mobile.jpg&q=75"></div><p align="center"><em>2026年9月21日，馬太鞍流域部落族人前往行政院召開記者會，譴責政府重建計畫忽略部落諮商同意權與族人居住權，以防災為名徵收土地。記者會結束後，族人搭上遊覽車準備返鄉。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005937-08c5c004c27d016d2f5ace7a770075ff-mobile.jpg&q=75"></div><p align="center"><em>馬太鞍溪鋼便橋於2025年9月23日受樺加沙颱風及堰塞湖溢流洪災影響遭沖毀，已於2026年1月1日正式通車。照片攝於2026年2月8日。（攝影／謝佩穎）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228005953-90cf4b1fadf8022a9978b36c386666e1-mobile.jpg&q=75"></div><p align="center"><em>高雄市鹽埕區城中城大樓於2021年發生大火，造成46人死亡，5年後，大樓原址已改建為府北公園，然而園內並未展示與當年火災相關的紀念設施或銘文。（攝影／馬雨辰）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228010001-c780c50e2eef754704cbd5ff4320d3ef-mobile.jpg&q=75"></div><p align="center"><em>2025年的嘉南地震滿一年後，台南楠西約有一半當初貼上紅、黃單的毀損與半毀損房屋完成修繕。圖為2026農曆年前，孩子在重新整理過的房間裡玩耍。（攝影／馬雨辰）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228010013-762befc72d573a064ebcaa975a299c76-mobile.jpg&q=75"></div><p align="center"><em>2026年9月16日，台南市政府民政局進場拆除南山公墓C區內的10門已遷葬空墳，並於17日上午邀請民團前往現場會勘施工狀況。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228010026-368add679613e1ec07162ccc3df0a108-mobile.jpg&q=75"></div><p align="center"><em>台南南山公墓占地上百公頃，是全台灣最大的墓葬群，在文化景觀認定不予登錄後，面臨遷葬和開發爭議。圖為2026年5月4日，羊群在南山公墓墓區吃草。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228010735-091b9221fbc4eaf17603e6e2abf2042d-mobile.jpg&q=75"></div><p align="center"><em>台北植物園遺址出土的人骨至2026年已滿10年，死者身分仍未查明。研究人員從遺骸姿態、埋葬方式與隨身物件推測，死者可能是二二八事件的受難者。圖為人骨出土時的照片與考古紀錄。（攝影／黃世澤）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228010847-97ae17b5b945a06f613a3eed177dac4d-mobile.jpg&q=75"></div><p align="center"><em>2026年，國安局移交逾5萬件政治檔案。過去部分檔案在開放閱覽時，涉及監控者身分的資訊遭到遮掩，研究者為此提起行政訴訟。圖為檔案管理局人員在庫房整理檔案。（攝影／黃世澤）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228010859-e795d8b510ca70bb920b4bad471ce904-mobile.jpg&q=75"></div><p align="center"><em>電影《世紀血案》未經受難者家屬同意改編林宅血案，引發爭議。案發46年後，當年擔任林義雄祕書、第一位趕到現場的監察委員田秋堇，接受《報導者》專訪，回憶1980年2月28日的經歷。（攝影／鄭宇辰）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228010908-9bebc4d3f3a731ed829dac0f908c3bd2-mobile.jpg&q=75"></div><p align="center"><em>為向總統陳情特赦死囚邱和順，也期望提升大眾對本案的關注，邱和順救援大隊與同行團體共同策劃的徒步行動，從2026年12月6日以竹南龍鳳宮作為起點，徒步行走至12月10日世界人權日當天抵達總統府前。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228010919-02bbd9b5e369ca60147427b125836b55-mobile.jpg&q=75"></div><p align="center"><em>2026年10月30日，盧正的胞姊盧菁與盧萍前往立法院靜坐，呼籲立委提案修法，減少訊問空窗可能發生發生的不法行為，保障被告人權。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228010929-91f0653c576a99e14efd68e3b1237159-mobile.jpg&q=75"></div><p align="center"><em>2024年新北市國中生遭殺害案於2026年2月12日定讞，兩名涉案少年分別判刑12年與11年。隔天，被害學生的父母在新北市議會召開記者會，質疑判決結果與《少年事件處理法》，父親宣讀聲明時一度落淚。（攝影／黃世澤）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011024-682ee469b6acb822f9d9743b8a280ad0-mobile.jpg&q=75"></div><p align="center"><em>2025年5月，來自台南、任教於花蓮縣秀林國中的蔡姓女教師，在秀林鄉的教會宿舍遭闖入的會友殺害。自幼瘖啞的被告於2026年10月8日遭花蓮地方法院一審判處死刑。圖為秀林國中司令台一隅。（攝影／陳曉威）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011034-31a65ae85867a913691f65e23b2a3b0a-mobile.jpg&q=75"></div><p align="center"><em>2026年5月1日，「五一勞工大遊行」的隊伍於凱達格蘭大道集結。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011044-92021d1225fd2f9781ebd991e4945c24-mobile.jpg&q=75"></div><p align="center"><em>2021年緬甸軍事政變後，部分參與反軍政府行動的緬甸人因擔心返國遭到迫害，向台灣尋求庇護；其中陳泊然（化名）的申請在2026年初遭到駁回，他隨後提起訴願。圖為潑水節前，陳泊然正在更換義賣攤位的布條。（攝影／鄭宇辰）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011055-d45e7f8928d543e3af9e38490517faeb-mobile.jpg&q=75"></div><p align="center"><em>近5年的海上運毒案，來自東南亞的涉案船工人數增加了6.5倍。2026年12月8日，被控共同運輸第三級毒品的權宜船「富士山一號」印尼籍船員哈利（Heri），於入監報到當日在高雄地檢署的安檢門前與妻子道別。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011106-639ed6e21be31e0f5946b60556cf3945-mobile.jpg&q=75"></div><p align="center"><em>反送中運動者湯偉雄來台5年，始終露臉以本名參與民主運動、支援同樣落地台灣的年輕香港抗爭者，目前更因此遭香港政府通緝中。身為跨國鎮壓受害者，湯偉雄並未從此隱身，歷經兩次潑漆，仍重啟了泰拳教室，更與台灣政府積極合作，尋找防範跨國鎮壓的方法。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011114-2a8e0627b8bce53f6336a21c405e7af0-mobile.jpg&q=75"></div><p align="center"><em>2026年7月31日，曾被中國狹持並且非法審訊數個月、從香港移民來台的銅鑼灣書店店長林榮基，告別式在台北市濟南教會舉行。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011131-69d9e66e0853f3814610fc2972710a77-mobile.jpg&q=75"></div><p align="center"><em>2026年6月4日，華人民主書院與眾多公民團體於自由廣場舉辦六四37週年悼念晚會。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011148-cdf362ae52a17d13428c798b4eb51966-mobile.jpg&q=75"></div><p align="center"><em>2026年10月30日晚間，由台灣同志諮詢熱線協會主辦的「第8屆台灣跨性別遊行」於台北登場，共吸引近4,000人參與。本次並邀請泰國阿卡薩歌舞秀（The Alcazar Cabaret Show）舞團開場演出並參與遊行隊伍。（攝影／陳曉威）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011201-21ac1e3cf13823c5efe3cb12b41db5a3-mobile.jpg&q=75"></div><p align="center"><em>2026年10月30日，第8屆台灣跨性別遊行的隊伍行經台北市西門町。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011216-b6b33bb5bed997b3f9a5aaeac203f289-mobile.jpg&q=75"></div><p align="center"><em>2026年10月31日，台北市長蔣萬安在第24屆台灣同志遊行的現場遭遇民眾抗議，主因是10月3日台北市警局萬華分局搜索西門町男同志酒吧「Commander D」所引發的執法過當、歧視與後續處理爭議。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011227-6728df23074683e049d8c31bc2587777-mobile.jpg&q=75"></div><p align="center"><em>朱宗慶打擊樂團在2026年創團40週年，第3代團員戴含芝接任一團助理藝術總監。圖為戴含芝演奏馬林巴木琴。（攝影／謝佩穎）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011237-613828b578c3abe6da23415c3cc3c9f3-mobile.jpg&q=75"></div><p align="center"><em>2026年11月26日，《永動城市》於衛武營國家藝術文化中心進行總彩排。舞作由台灣舞團「滯留島舞蹈劇場」及美國障礙表演藝術團體Kinetic Light共同創作。表演提供口述舞蹈影像APP、觸覺回饋裝置、易讀版節目單等可及性服務，探索視覺以外的多元感受方式。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011531-0f9916c2920489b0fc4f35a23e08779d-mobile.jpg&q=75"></div><p align="center"><em>2026年1月10日於國家音樂廳，朱宗慶打擊樂團團員正在為40週年音樂會《X：面對世界的力量》的演出作彩排。（攝影／謝佩穎）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011723-0fea327089d1f074c3ee4ed4640b1a02-mobile.jpg&q=75"></div><p align="center"><em>紀錄片《甘露水》導演黃邦銓（左）與林君昵（右），站在雕塑家黃土水的《少女》胸像兩側。兩人從2020年開始拍攝這尊胸像的修復過程，逐步追尋黃土水的創作與生命經歷。（攝影／鄭宇辰）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011734-f7e6256accde403ed9bc9d63cfa6d9dc-mobile.jpg&q=75"></div><p align="center"><em>台北市立啟聰學校學生俞女晴跟著平板電腦裡的影片練習K-pop舞步。從小就讀啟聰學校的她，直到國中三年級都未曾在校內上過音樂課，家人只能另外尋找校外的學習機會。（攝影／蔡昕翰）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011741-668eb591762688d0e245596920fdb394-mobile.jpg&q=75"></div><p align="center"><em>30年前誤打誤撞進入調光行業的周佳聖，2026年獲頒第63屆金馬獎年度傑出台灣電影工作者。從業以來經手無數廣告、MV、電影後期調光工作，周佳聖像是視覺魔法師，以光線和顏色，營造獨特的影像感受。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012337-57f7acf0cd9320ef1ccb9675595dd154-mobile.jpg&q=75"></div><p align="center"><em>日本導演長久允的新片《炎上》入圍2026年台北電影節國際新導演競賽，描寫因家庭暴力、校園霸凌等原因，聚集在東京新宿歌舞伎町街頭的「東橫小孩」。（攝影／王崴漢）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012407-4ad1897f7790fd568a0138eabebc8f85-mobile.jpg&q=75"></div><p align="center"><em>電影《雙囍》編劇謝沛如（左）與導演許承傑（右）。為了讓離婚多年的父母分開出席婚禮，許承傑曾辦過兩場婚宴，這段親身經歷後來成為電影的創作起點，描寫重組家庭裡的親子關係。（攝影／鄭宇辰）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012415-8f1f7bdd3496faf3f411fb70ebc3f627-mobile.jpg&q=75"></div><p align="center"><em>作家楊双子與譯者金翎以《臺灣漫遊錄》英譯本獲得2026年國際布克獎，創下華文作品首度獲獎的紀錄。（攝影／鄭宇辰）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012429-c2c328c169d69ddb5b0d3a7a05acad28-mobile.jpg&q=75"></div><p align="center"><em>《搭錯車》導演虞戡平獲頒第63屆金馬獎終身成就獎。離開電影圈多年，虞戡平下半生持續以鏡頭記錄台灣原住民族文化。為了便於往返部落、更貼近族人的日常生活，他選擇定居花蓮。（攝影／謝佩穎）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011750-a2b46ca6c41896147f6514b77a62a034-mobile.jpg&q=75"></div><p align="center"><em>2026年10月14日，台南市東山區吉貝耍部落舉辦夜祭，祭拜祖靈阿立母。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011807-aa6d119eb69ec86bf791390f7beb48cd-mobile.jpg&q=75"></div><p align="center"><em>芒草在賽夏族paSta'ay（矮靈祭）中具重要的象徵意涵，據部落耆老描述，此為賽夏族人與矮靈之間的信物。（攝影／謝佩穎）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011826-73c71dd084f7dc4709c6d26b7a253568-mobile.jpg&q=75"></div><p align="center"><em>2026年，賽夏族北群於新竹縣五峰鄉舉行paSta’ay（矮靈祭）十年大祭。圖為一名賽夏族青年於祭典中背負肩旗（kilakil）。（攝影／謝佩穎）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011836-5bcd43c256b121d13a55e57998aee48f-mobile.jpg&q=75"></div><p align="center"><em>國家電影及視聽文化中心樹林片庫裡，工作人員正在清理紀錄片《矮人祭之歌》的底片。相隔近40年，數位修復版於2026年9月回到當年拍攝的新竹縣五峰鄉賽夏族矮靈祭場放映。（攝影／黃世澤）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011941-b788152caff1ee4a5dbe29537b3bbde0-mobile.jpg&q=75"></div><p align="center"><em>去年獲得金馬獎最佳男主角的張震，今年接任金馬執委會主席。11月22日，張震以新身分走上第63屆金馬獎星光大道。（攝影／鄭宇辰） 報導者 The Reporter</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011951-fa46bdaecb0b101109199f52de6e2c75-mobile.jpg&q=75"></div><p align="center"><em>來自香港的偶像男團、演員江𤒹生以《我們不是什麼》獲得第63屆金馬獎最佳男配角獎，獲獎後在後台接受媒體聯訪時為攝影擺出躍起姿勢。（攝影／陳曉威）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011847-efd9b51e02c8ed8c358b4fd14a3338b5-mobile.jpg&q=75"></div><p align="center"><em>11月22日，韓國女團i-dle台灣成員舒華受邀擔任第63屆金馬獎頒獎嘉賓。她走上星光大道，紅毯旁的影迷紛紛舉起手機拍攝。（攝影／王崴漢）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228011900-9123977fbb56adc1119ae789f63b6c53-mobile.jpg&q=75"></div><p align="center"><em>2026年11月22日晚間，第63屆金馬獎在台北流行音樂中心舉辦，以《陽光女子合唱團》入圍最佳新演員的何曼希走上星光大道。（攝影／陳曉威）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012001-9789af7c935965b688f1a1c8ffbe8273-mobile.jpg&q=75"></div><p align="center"><em>2026年2月26日，「2026台日棒球國際交流賽」在台北大巨蛋進行由WBC台灣隊vs.福岡軟銀鷹比賽，台灣加油樂隊T-Band也以全員陣容應援，與台灣隊一同備戰WBC。（攝影／陳曉威）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012027-85c12bf5363e0aad5213efed025c22bc-mobile.jpg&q=75"></div><p align="center"><em>台灣隊長陳傑憲在2026年世界棒球經典賽首戰對上澳洲隊，雖遭觸身球擊中導致左手食指骨裂，仍持續為隊員鼓勵加油。（攝影／謝佩穎）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012043-8cb366b2a809e5268993b3db34b0c4a6-mobile.jpg&q=75"></div><p align="center"><em>台灣在延長賽擊敗韓國隊，許多球員難掩激動情緒、相繼落淚。球員張育成（中）眼眶泛紅，與隊職員緊緊相擁。（攝影／謝佩穎）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012015-b2a966e7edeb681f2c5729fc177132c5-mobile.jpg&q=75"></div><p align="center"><em>2026年世界棒球經典賽，台灣隊登上東京巨蛋球場，圖為球員在迎戰日本隊前進行暖身。（攝影／謝佩穎）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012056-5e5030e6fff054bbf65b0de748ef0098-mobile.jpg&q=75"></div><p align="center"><em>2026年2月27日舉行的「2026台日棒球國際交流賽」WBC台灣隊vs.北海道日本火腿鬥士隊，「老將」陳冠宇於7局上2出局時接替遭強襲球擊中退場的孫易磊緊急登板救援，投出四壞球保送後隨即飆出三振化解滿壘危機。3月世界棒球經典賽（WBC）結束後，陳冠宇宣布從國家隊退役，正式為長達20年的國手生涯畫下句點，（攝影／陳曉威）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012111-5261fb083c067c4a6b6d2aa22497198a-mobile.jpg&q=75"></div><p align="center"><em>近年台灣民間拳擊賽事增加，各主辦單位在選手體檢、醫療配置與保險方面，仍缺乏一致的安全規範。圖為2026年6月27日，業餘拳手在台中市參加全國菁英拳擊聯賽，場邊裁判聚精會神觀察場上動態。（攝影／黃世澤）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012123-c1fd8af47f050bdbc4a0aa74416f6887-mobile.jpg&q=75"></div><p align="center"><em>一名高中生在桃園青埔運動公園的五人制共用型足球場練球。為改善足球場地不足的問題，運動部推出《五人制、八人制足球場及共用型球場規劃設計參考手冊》，透過中央提供經費、地方政府及學校提供用地的模式，鼓勵地方申請球場興建計畫。（攝影／謝佩穎）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012135-f2deb7ea3b9a46ea3499ac84672a423c-mobile.jpg&q=75"></div><p align="center"><em>1975年，台灣開始進行沙利竇邁藥害鑑定，陸續確認38名藥害者。51年後，藥害者林烝助（左）、王挺傑（中）與沈宗德（右）在南投集集首次相聚，聊起各自半世紀來的生活。（攝影／許𦱀倩）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012149-d1d8ed767e8e87db4d2a448278080878-mobile.jpg&q=75"></div><p align="center"><em>沙利竇邁藥害者王挺傑，經常得獨自摸索應對生活大小事的方法。以穿長褲為例，他必須靠在床邊，將雙腳盪高，才能用手抓住褲頭，將褲子往上拉。（攝影／謝佩穎）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012203-9f4ece8349861a927b934b954358e722-mobile.jpg&q=75"></div><p align="center"><em>性創傷倖存者湯淨（右）和伴侶濟珠（化名）在房裡相擁。對性創傷倖存者而言，伴侶的陪伴與支持，在重新建立安全感、信任與親密關係的過程中扮演重要角色。（攝影／黃世澤）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012215-c79bddc026996a2a8f9f792db7c91b49-mobile.jpg&q=75"></div><p align="center"><em>一名曾經歷約會暴力的受訪者，在水面上畫出一圈圈漣漪。（攝影／鄭宇辰）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012223-15b12f96e2c3c36a41a824671999fa43-mobile.jpg&q=75"></div><p align="center"><em>Clara與Jamie（均為化名）帶著女兒在公園玩耍。為了生育，兩人透過仲介前往中國武漢，在地下人工生殖機構接受療程，由Jamie提供卵子、Clara懷孕生產。（攝影／馬雨辰）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012232-97cb93712bd24452c6ea1e9139bd2cfd-mobile.jpg&q=75"></div><p align="center"><em>2026年8月13日，台北市少年觀護所內進行防空演習。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012245-45b8ab5a99f6ce14a9fbdb7641f21fb6-mobile.jpg&q=75"></div><p align="center"><em>73歲的獨居長者羅阿月拄著雨傘，扶著樓梯欄杆，緩慢爬回位於4樓的住家。台灣社會獨居、孤立的長者增加，由家庭提供的支持網絡也正在變薄。（攝影／黃世澤）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012255-c0e94ae6d8ca5b4614aa306ced7ac83b-mobile.jpg&q=75"></div><p align="center"><em>開設20多年的天佑護理之家，照顧許多未滿65歲、與家庭斷聯的住民至終老。住民過世後，往往無人出面，告別式上常只有院長趙秀桃一人。（攝影／楊子磊）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012325-ee5fc891f6c7d2b8e5e54d7b8799c472-mobile.jpg&q=75"></div><p align="center"><em>當病人或家屬提出「斷食善終」的要求，背後可能涉及難以忍受的病痛、對失去自主能力的恐懼，或長期照顧的負擔。圖為亞東醫院安寧病房。（攝影／黃世澤）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012525-c610f4b9cc99992c9a79904e0570976f-mobile.jpg&q=75"></div><p align="center"><em>入夜後，台北捷運文湖線列車行經內湖。（攝影／鄭宇辰）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261229173747-895a958e449d315c254258e73aef32ab-mobile.jpg&q=75"></div><p align="center"><em>2026年5月7日，在新北市一艘從八里開往淡水的渡船上的在地民眾與遊客。渡船一直是連接淡水河口兩岸、節約交通時間的大眾運輸工具，在5月12日淡江大橋正式通車後，將轉型觀光為主的休閒運具。（攝影／陳曉威）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261228012533-ae9e38691df5dd252856359d4998ff0f-mobile.jpg&q=75"></div><p align="center"><em>2026年11月26日，一列自高雄北上的區間車上的乘客。（攝影／楊子磊）</em></p>
+
+
+---
 ### 2026《報導者》與《少年報導者》年度回顧：那些受訪者教給我們的勇氣
 
 *2026-12-29 16:00*
@@ -2891,164 +3091,6 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210113000-c12540fc902f37d1c08b65c1d85ad123-mobile.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210113015-aaac431fef08d5669c75097f6afd3629-mobile.jpg&q=75"></div>
-
-
----
-### 劉千鈺、鄭宇辰／當影像成為有機的物質總和：2026巴塞隆納實驗攝影節
-
-*2026-12-05 16:00*
-
-拆開相機，破壞感光元件，把底片放進食物裡燉煮與發酵，讓葉片承接人的面容，也讓河流與微生物在影像中留下痕跡。這些不僅是為了證明影像能多奇異，更是提醒觀者：影像不只是被取得的結果，也可以是一段仍在發生的過程。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111111937-2a92eda24aa1b1e5c44b636ceac47ad4-mobile.jpg&q=75"></div><p align="center"><em>阿根廷藝術家Kümei Kirschmann的《Family Glitch》系列作品局部。透過在掃描家庭老照片時刻意移動影像，產生錯位、扭曲與色彩分離的效果，探索家庭記憶在保存與重新觀看過程中的變化。（攝影／鄭宇辰）</em></p>
-
-我們經常透過照片認識未曾親歷的事件，也藉由影像保存對過去的記憶。從拍攝、顯影到保存，攝影者選擇的材料與技術，都會影響照片最終呈現的內容，但在日常觀看影像時往往不易察覺這些過程。
-
-2026年巴塞隆納實驗攝影節的創作者，透過啤酒罐改造的針孔相機、經過料理與發酵的底片、印在葉片上的肖像等作品，探索影像如何形成、改變與保存。
-
-攝影師劉千鈺、鄭宇辰實地走訪攝影節，觀察並記錄這些不同的攝影實踐，帶領讀者認識攝影創作的多樣性，也從這些實驗出發，理解照片作為紀錄的價值與限制，以及影像如何影響我們對真實世界的認識。
-
-刺眼陽光下的地中海海岸城市巴塞隆納，一小群人彷彿參加夏令營般，以傳統卻帶有實驗性的方法製造影像，為期5天的巴塞隆納實驗攝影節（Experimental Photo Festival）除了展覽與講座，亦包含琳琅滿目的工作坊主題：水底針孔成像、海灘上的藍曬實驗、彩色蝕刻顯影⋯⋯這群人討論著手工造像的更多可能性，像探險家般重新拓展每一幅影像的生成路徑。
-
-巴塞隆納實驗攝影節創辦於2020年，由當地非營利文化協會Experimental Photo Festival主辦，直到2026年7月順利舉辦第七屆，攝影節開放不同程度、類比或數位背景的攝影創作者參與，鼓勵混合技法、尋找創作表達與共同合作。
-
-這些創作者未必都在對抗數位浪潮，也不全然出於懷舊或浪漫想像，這裡聚集了一群行動者，正試圖重新拆解並建構「攝影」這件事。當按下快門不再是製造影像的唯一解法，攝影究竟還能以怎樣的途徑抵達？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111110616-b2a650075de4658bd728fe3bbf80f760-mobile.jpg&q=75"></div><p align="center"><em>2026年巴塞隆納實驗攝影節期間，工作坊參與者帶著自製針孔攝影器材穿梭於巷弄街頭。（攝影／鄭宇辰）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111110657-b6ef20dcdc641ecac74a7bc35422684c-mobile.jpg&q=75"></div><p align="center"><em>工作坊參與者將改造的罐頭針孔相機放置於樓梯間，進行攝影實驗。（攝影／鄭宇辰）</em></p>
-
-底片、相紙、藥水的化學氣息混雜在炙熱的空氣中，尚未被遺忘卻也某種程度式微的各類傳統印相法在這裡作為一種實驗的基底與材料，讓創作者在不確定與可能失控的影像發展邊界上，試圖在各類物質的碰撞與實驗中，探索出也許未曾被看見過的未竟之地、探索影像的其他可能。
-
-現今的影像可以被快速製造、儲存與傳送：以相機從真實世界擷取，也能透過數位演算生成。按下按鈕，影像幾乎隨即出現在眼前，攝影的過程因而變得流暢，許多藏在影像形成以前與之後的環節，也不再容易被人所察覺。
-
-倘若將一幅影像重新拆解，從承接光線的工具、感光與顯影的材料，到影像最終依附的載體，其中仍存在許多可以介入與實驗的空隙。當攝影不再只是擷取外在世界，影像也開始容納畫面之外，來自身體、時間、環境與物質的痕跡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111112057-e5ebdd319c6946fc15b1c555eb531183-mobile.jpg&q=75"></div><p align="center"><em>西班牙藝術家Rocio Bueno Royo的《Ancestras-maestras》系列作品，圖為戶外展場作品局部。（攝影／鄭宇辰）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111113244-94c02061de9d22767328a50e6d0f5c3f-mobile.jpg&q=75"></div><p align="center"><em>西班牙藝術家Luis Macias的《The Spectral Mountain》系列作品，透過反覆複製與接觸印相，使山巒影像產生不同的色彩與質地。圖為作品展出現場。（攝影／鄭宇辰）</em></p>
-
-這群創作者透過身體力行的實踐另闢蹊徑，向觀者展示他們如何去實驗「攝影」這個詞。影像也許成為一個會腐敗、會發酵、會變質的有機實體，不再只是一幀靜止的圖像，而是一種由雙手、時間與材料共同揉捏出的物質結晶。
-
-以下從工具、底片、數位、載體與物質合作5個面向，整理我們在攝影節看見的幾組作品。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111110632-11ef8fa2a68e324271c919330b0ddb19-mobile.jpg&q=75"></div><p align="center"><em>挪威藝術家Thomas Lafuente的《God in a Beer Can》作品展出現場，樓梯間擺放著以回收啤酒罐改造的針孔相機，後方則展示長時間曝光所記錄的太陽軌跡。（攝影／鄭宇辰）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111111019-7bec9d1349880b0a7ff6ae58b68db17f-mobile.jpg&q=75"></div><p align="center"><em>挪威藝術家Thomas Lafuente將回收啤酒罐改造成針孔相機，透過長達數月的曝光記錄太陽運行的軌跡。圖為編號174的啤酒罐相機與《God in a Beer Can》系列作品局部。（攝影／鄭宇辰）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111110950-327ef75acd9a3325806d29c835ccd170-mobile.JPG&q=75"></div><p align="center"><em>Thomas Lafuente的《God in a Beer Can》系列作品局部，數十幅日光軌跡影像排列成牆面裝置，呈現不同時間與環境條件下的曝光結果。（攝影／劉千鈺）</em></p>
-
-如果啤酒罐也可以作為攝影工具？居住在挪威北極圈的藝術家Thomas Lafuente，他的實驗從「工具」出發，若當代攝影依賴著高科技產物的各種數位工具，那反其道而行地思考低科技的攝影起點：針孔成像，再加上一點點有趣的因素：啤酒罐，能得到什麼樣的影像？
-
-《God in a Beer Can: 0.5L Arctic Edition》就是一件這樣思考的作品。
-
-藝術家於2025年沿著挪威的E10公路擺放170個啤酒罐，進行日光軌跡攝影（Solargraphy），經由超長曝光時間的針孔攝影得到影像，每張照片大約耗時4到6個月。照片上記錄下來的一道道弧線，就是太陽每天在天空運行的軌跡。
-
-最終我們所看到的影像，是藝術家以啤酒罐製造了一個擷取光線的空間，與日光、長時間的天氣變化、加上感光相紙共同創作的結果。畫面上的斑點與色偏，也形成了帶著夢幻色彩的地景影像。
-
-在習慣快速影像以及攝影通常仰賴著科技工具的時代裡，花數個月等待一張影像的形成、以容易取得又帶著一點調皮酒氣的回收材料作為攝影工具，這種反其道而行的「慢速」不僅是藝術家對抗快速影像的優雅姿態，更讓攝影重新回歸到物質與時間的本質，影像成為了與自然共處後的結晶。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111111632-f9c9e08ad118ade76f3191278c8efc21-mobile.jpg&q=75"></div><p align="center"><em>西班牙藝術家Carlos del Rio的《Good Gravy!》系列作品展出現場，以料理方式處理的實驗底片影像，搭配布料、湯勺與圍裙等廚房元素共同呈現。（攝影／鄭宇辰）</em></p>
-
-「歡迎來到底片攝影與烹飪藝術交會的體驗！」創作者這樣寫道。
-
-《Good Gravy!》這項歷時超過6年的實驗，將暗房作為廚房，把底片當成食材 ── 是真的把底片燉煮、烘烤、醃漬、浸泡與發酵。
-
-底片攝影發展至今，顯影程序早已有時間、溫度與藥劑比例等標準，也發展出各式自動沖洗設備，以取得可預期且穩定的結果。但早已有一群創作者不滿足於這樣的標準化顯影過程，於是發展出了名為「底片湯（film soup) 」 的一種實驗創作方法，而這件作品便是一種底片湯的進階變形，不僅只是將底片浸泡，更結合了各式料理方法，嘗試將各種意圖和經驗堆疊在底片的小方格之上。
-
-西班牙藝術家Carlos del Rio為這次攝影節做了一本菜單，詳細介紹這些影像是如何被「料理」，這份西班牙風味的品嚐菜單（Tasting menu）完整包含了前菜麵包、冷湯、醃漬泡菜、串燒主餐與烤蔬菜、主廚特調辣醬以及甜點，最後還幽默地加上了一行攝影節的調酒搭配建議，備註：「為您隨時補充水分」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111111849-61dc9148ac102cc7c8a206dc6a10cd59-mobile.jpg&q=75"></div><p align="center"><em>西班牙藝術家Carlos del Rio的《Good Gravy!》系列作品局部，透過料理與發酵等方式處理底片，使原本的森林景觀產生斑駁的色彩與紋理。（攝影／鄭宇辰）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111114743-a3b7c23a279054a6309a8d99da75431b-mobile.JPG&q=75"></div><p align="center"><em>西班牙藝術家Carlos del Rio的《Good Gravy!》系列作品局部，經過料理與化學反應處理的底片，呈現出鮮豔的色彩、流動紋理與斑駁痕跡。（攝影／劉千鈺）</em></p>
-
-光看文字，就令人十分好奇底片上的影像會在過程中產生什麼樣的碰撞，實際看到作品時，不只驚喜，更感受到影像中透露出的魔幻奇特美感。有趣的是這份菜單大量使用了西班牙的材料，也是一套正統地中海菜式的菜單，除了帶領觀者認識這樣的影像實驗之外，同時得知不少西班牙的食材與飲食方式（對筆者而言更是非常快樂的意外收穫！） 。
-
-Carlos讓影像不只是速食時代下被快速滑過的像素，而是如同美食一般需要時間等待、需要揉捏發酵，甚至帶有強烈在地生活氣味的實體製造過程。此外，因為是這樣的實驗過程製造出來的影像，它很難被精確重製，即便再經過一樣的實驗過程，也會得到不同的影像結果，帶著幽默與不確定性的「底片料理」，讓原本標準化的顯影程序，重新充滿難以預測的變化，這或許就是作者所提及的「抵抗數位資訊過載」的姿態。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111112025-070c3b7d983310c7b969235490475573-mobile.jpg&q=75"></div><p align="center"><em>法國藝術家Tommy Goguely的《Digigrams》系列作品於建築中庭展出，參觀者穿梭於懸掛的彩色影像布幔之間。（攝影／鄭宇辰）</em></p>
-
-相比於前項的實體影像物質，亦有藝術家選擇瞄準了機器內部的晶片與數據和訊號寫入，嘗試以不同角度去觀看數位影像。
-
-當我們不把數位相機當作精準複製世界的工具，數位相機中的影像擷取介面（感光元件）是否也能作為一種「物質本體」的實驗空間？數位攝影機器的機械損傷與記憶的故障也可能是實驗攝影的一個方向。 擁有物理學與航空工程背景的法國藝術家Tommy Goguely認為，技術媒介平時都是「透明」的，唯有在故障與干擾發生時，其真實本質才會浮現。亦即，平常我們使用數位相機在拍攝時，在真實世界的畫面以及我們看見的數位圖像之間其實間隔了一層轉換數位訊號的感光元件，但它的存在近乎透明，我們難以眼見這層介質的存在。因此當我們去干擾了這層介質，是否就有機會看見它的存在甚至感受到其物質性？
-
-於是他在他的作品《Digigrams》中進行了一場數位硬體上的實驗：對數位相機的感光元件進行物理上的破壞，例如刮擦、鑽孔等。隨著感光元件記錄下其逐漸損毀的痕跡，這些照片成為一種指向自身（self-referential）的紀錄，捕捉的僅僅是影像誕生與毀壞的當下。
-
-數位相機世界的感光元件通常是影像的簡單載體或直接轉譯工具，但在這樣的實驗下成為一種攝影材料，最終被看見的影像揭示了自身的本質。透過這幾幅作品裡的線條與色彩，我們得以透過痕跡讀取數位訊號建構影像的排列方式，不僅看見影像的轉譯過程，這些圖像同時也是感光元件自我紀錄的視覺結果。
-
-阿根廷藝術家Kümei Kirschmann的作品《Family Glitch》，則是在帶有溫度的個體與家庭記憶上進行了數位影像的擷取實驗。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111115751-ce13addc223307ffe48857d4f8c9219b-mobile.JPG&q=75"></div><p align="center"><em>阿根廷藝術家Kümei Kirschmann的《Family Glitch》系列作品局部，透過數位掃描過程中的刻意錯位，使黑白家庭老照片產生扭曲與色彩分離的效果。（攝影／劉千鈺）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111112219-898ee9ab4e44d0bad8c5befa830c4efa-mobile.JPG&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111115805-8554034455bbeb68406e58009191de26-mobile.jpg&q=75"></div><p align="center"><em>阿根廷藝術家Kümei Kirschmann的《Family Glitch》系列作品局部，透過數位掃描過程中的刻意錯位，使黑白家庭老照片產生扭曲與色彩分離的效果。（攝影／鄭宇辰）</em></p>
-
-這項創作源於一個最常見的動作：將舊的紙本家庭照片數位化。然而，當掃描器光束開始移動時，Kümei選擇刻意拉扯、移動，製造出數位的故障（Glitch）與數據錯位。原本作為一種精準保存與備份工具的掃描器，在此刻失去了複製的功能，成為一支重新繪製記憶樣貌的筆刷。
-
-原先安靜且固定的黑白家庭場景，在拉扯下碎裂為無法辨認細節的曲折線條，也添上了掃描器因感光通道錯位而溢出的刺眼數位色彩。這些因機器物理失誤而產生的數位雜訊，打破了傳統檔案的冷靜，為影像注入了強烈的視覺張力與動態感。 藝術家並非要透過數位化重構過去的某種真相，而是透過影像擷取的刻意錯誤，探討圖像被扭曲後所殘留的「情感殘餘（Emotional Residue）」。 記憶向來就是脆弱也容易被改動的，老照片如同一種記憶的原貌，是被完善封存的檔案，但記憶同時會在每次的回想、翻看與讀取中，不斷經歷著變形與再詮釋。
-
-影像在過程裡失去了原有的形態，最終成為介於身體與數據、記憶與故障之間的混合體。家庭檔案也在這樣的變形之下成為鮮活、易變且脆弱的有機體。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111112409-8283a110580438d231b50102d70cdd34-mobile.JPG&q=75"></div><p align="center"><em>藝術家Yinna Higuera的《Huellas》系列作品局部，透過葉綠素印相法，將厄瓜多鄉村女性的肖像呈現在植物葉片上，葉脈與逐漸褪色的影像相互交疊。（攝影／劉千鈺）</em></p>
-
-離開了數位的討論，實驗攝影對於物質性的追尋，在另一位創作者手中轉向土地、植物與個體生命的緊密連結。
-
-藝術家Yinna Higuera出生於哥倫比亞、現居厄瓜多，作品長期探討身分、記憶、性別與遷徙等主題。她帶來的《Huellas》將目光投向厄瓜多鄉村女性，以及她們與土地之間長久而緊密的關係。「Huellas」在西班牙文中有足跡、痕跡與印記之意，作品留下的，正是這些女性生活與勞動的痕跡。
-
-《Huellas》的展區位於一處室外空間。我們沿著地圖鑽進巷弄，最先吸引目光的是角落裡的盆栽植物。盆中插著一排形狀各異的葉子，褪色、乾燥與龜裂的紋路，使它們看起來有點像採集後留下的標本。蹲下來仔細看，才發現沿著葉脈浮現的並非自然生成的斑紋，而是一張張女性肖像。
-
-即使還不知道作品的背景，人物、葉片、盆栽與戶外空間已經形成一種直觀的關係，這些女性的臉孔沒有被印在相紙上，而是暫時依附在曾經生長、也正在凋萎的植物表面。人的面容與葉脈交疊，彷彿兩種生命在同一個表面短暫相遇。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111112521-37fddfc1eea088fa3a23d53bef4466b7-mobile.jpg&q=75"></div><p align="center"><em>藝術家Yinna Higuera的《Huellas》系列作品展出現場，印有厄瓜多鄉村女性肖像的葉片被插置於盆栽之間，與周圍植物共同構成展場裝置。（攝影／鄭宇辰）</em></p>
-
-《Huellas》使用的是葉綠素印相法（chlorophyll printing），將黑白肖像輸出在透明片上，再覆蓋於新鮮葉片，利用陽光對葉綠素的分解與褪色作用，使影像逐漸顯現。相較於潔白、平整的相紙，葉片各自帶著不同的形狀、色澤與紋理，斑點、缺口和褐化也都會進入影像，成為肖像的一部分。
-
-更重要的是，葉片仍然會乾燥、褪色、碎裂，最後連同上面的面容一起消失。攝影通常被用來保存已經逝去的瞬間，《Huellas》卻選擇了一種本身也無法長久保存的材料。時間不只存在於肖像所記錄的那一刻，也持續作用在眼前的影像上。
-
-這件作品始於COVID-19疫情期間。當時Higuera住在基多東部的鄉村地區Puembo，負責為家中採買食物，經常遇見婦女帶著新鮮水果、豆類與蔬菜前來販售。她由此注意到這些女性與土地、作物及日常生活之間的關係。
-
-因此，《Huellas》使用的葉子並非隨意選擇的材料。Higuera通常取用被攝女性自家園圃裡的植物，有些植株由她們親手贈予，包括香蕉、可可、咖啡、香草與各式蔬菜。這些葉片在成為影像以前，已經存在於她們的生活之中，可能是食物、藥草、作物，也是她們對土地的認識。當女性肖像被印回這些葉片上，材料便不只是承載影像的表面，也帶回了肖像之外的生活。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111112841-d7b7afd30c2ff6982a8e96da0e8d99e1-mobile.jpg&q=75"></div><p align="center"><em>藝術家Lisa Murzin的《Oak Tree | Human》系列作品局部，透過針孔攝影與植物材料，呈現一棵200歲橡樹的形態及其觀看世界的視角。（攝影／鄭宇辰）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111112726-6d455a0178390981532e2387025431f9-mobile.jpg&q=75"></div><p align="center"><em>藝術家Lisa Murzin《Oak Tree | Human & Echoes of a River》系列作品展出現場，以黑白樹木影像與藍、綠、橘色的抽象影像並置，呈現不同的影像質地與色彩層次。（攝影／鄭宇辰）</em></p>
-
-當我們試圖將實驗的層面擺脫人類的凝視，不再只是以人類中心思維去拍攝自然萬物，而是讓自然中的其他存在也參與影像製作，會產生什麼樣的結果？
-
-Lisa Murzin的作品《Oak Tree | Human》，源於她與家門前一棵200歲老橡樹長期靜心相處的親密對話。在她眼中，這棵朝夕相處的橡樹是與她平等的創作夥伴。在這場共同創作的經驗裡，Lisa利用無相機攝影法、針孔攝影、雕塑與聲響，實驗了一場跨物種的協作。
-
-在這場實驗中，橡樹被轉譯為多元的影像與感官語言：老橡樹的樹皮紋理被轉化為聲波，樹葉、花與橡樹果實則直接接觸感光乳劑，留下植物本身的物質痕跡；而直接安裝於樹幹上的針孔相機，則試圖模擬「橡樹的眼睛」，以一種離地、慢速且與樹同在的低仰角度，翻轉了人類習慣的觀看視野。
-
-拍攝者與被拍攝者之間原本清楚的主客關係，在這件創作中被重新安排，Lisa選擇退居為協調者與記錄者，將造像的權力大幅讓渡給橡樹本身，讓時間、日光與植物的自身痕跡，成為影像最終的真正作者。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111113132-717cdb9f433a3714ebfc0615b24b8689-mobile.jpg&q=75"></div><p align="center"><em>Isabelle Gagné《Echoes of a River》展場作品局部，呈現立體模型的細緻紋理與光影變化。（攝影／鄭宇辰）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111112823-ad7f2247e1c2888e5fbf21138cff4fc2-mobile.JPG&q=75"></div><p align="center"><em>Isabelle Gagné《Echoes of a River》作品局部，細菌、真菌與孢子在歷史影像上生長，形成獨特的有機圖像。（攝影／劉千鈺）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111112614-8bcd583366845a4316b6c18fc60edce5-mobile.jpg&q=75"></div><p align="center"><em>加拿大藝術家Isabelle Gagné《Echoes of a River》作品局部，河水中的微生物在培養皿中生長，逐漸改變原有的歷史影像。（攝影／鄭宇辰）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111113055-d93055051dca8446ab58a019167caba8-mobile.JPG&q=75"></div><p align="center"><em>Isabelle Gagné《Echoes of a River》展出現場，透過培養皿、河水樣本與歷史影像，探索河流與記憶之間的關係。（攝影／劉千鈺）</em></p>
-
-加拿大藝術家Isabelle Gagné的作品《Echoes of a River》則將河流作為合作對象，水體是否擁有自身的記憶，又如何讓河流所乘載的記憶於影像中顯現？
-
-Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創作的核心，在這裡，它成為有機物與潛在影像、微生物生長與凝固在半透明聚合物中的記憶相遇的地方。 《Echoes of a River》這項計畫源自於Isabelle從魁北克的一條支流中所採集的河水與沉澱物，而這片地景曾經擁有著工業轉型與廢棄景觀的記憶。她並沒有選擇直接拍攝這條河流，而是將創作的話語權交還給河流本身，將這些水體樣本與泥沙以及歷史檔案照片一起培育在培養皿中，讓過去與現在產生對話。
-
-隨著時間，水體中的細菌、真菌和孢子逐漸侵入圖像，這些有機物成為受時間、光線和濕度影響而形成不可預測構圖的創作者。這些「活的微生物」不斷改變原本死寂的歷史檔案，傳統的歷史照片雖然將過去的工業景象定格，然而來自河流的細菌與孢子卻以其生命力，強行打破了圖像的靜止，在記憶、消逝與新生之間，產生了另一種協奏。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111111520-bcb533f6a92e6cee4cf509872b44fad5-mobile.jpg&q=75"></div><p align="center"><em>西班牙藝術家Luis Macías《The Spectral Mountain》作品局部，以懸掛的半透明彩色影像呈現山巒景觀，透過光線與影像的交疊形成不同的視覺層次。（攝影／鄭宇辰）</em></p>
-
-攝影已不是一項高貴而不可攀的技術，它進入日常生活，成為人們觀看、記錄與理解世界最普遍與快速的方式之一。然而，我們所熟悉的攝影，大多期待得到清晰、精準與可預期的結果，彷彿攝影是如此自然地將眼前的世界擷取，隨即成為一張照片。但在龐雜的當代視覺光譜中，攝影從來不只有清晰、精準、可預測的單一樣貌。
-
-巴塞隆納實驗攝影節裡的創作者，從這個看似理所當然的過程中，找出更多可以實驗的空隙。他們拆開相機，破壞感光元件，把底片放進食物裡燉煮與發酵，讓葉片承接人的面容，也讓陽光、雨水、河流與微生物在影像之中留下各自的痕跡。當按下快門不再是攝影唯一的過程，影像形成以前的條件、顯現之中的變化，以及完成以後仍在發生的腐敗與消逝，都成為可以被觸碰與實驗的空間。
-
-這些實驗也許只聚焦於光譜中的某一小段，但在那段光譜上提出了其中不同的形式與可能性。它未必是要否定我們所熟悉的攝影，也不只是為了證明影像還能變得多麼奇異或追求技法上的炫技，而是提醒我們，影像不只是一個被取得的結果，也可以是一段仍在發生的過程。
-
-那裡沒有一條確切的生產線，也未必存在一幅真正完成的影像，只有光線穿過孔洞，葉片緩慢褪色，菌絲沿著記憶生長，而我們在那些無法完全控制的變化之中，重新留意影像如何形成，又如何在時間中繼續改變。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111113446-12cc2631f1aea9131f76f4dd68610571-mobile.jpg&q=75"></div><p align="center"><em>巴塞隆納的海邊，一個身影踏入水中，光線隨著漣漪散開，短暫形成的影像又在下一道浪潮中消逝。或許影像從來不是一個靜止的終點，而是在時間與物質的交會之間，不斷生成、改變，再次開始。（攝影／鄭宇辰）</em></p>
 
 
 ---

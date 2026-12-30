@@ -160,28 +160,6 @@ Jumlah kerugian dan punca kejadian masih dalam siasatan.-TVS
 
 
 ---
-### Mayat individu ditemukan hanyut di sungai berhampiran The Spring Bintulu
-
-*2026-12-30 03:40｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.00.53-AM.jpeg&q=75"></div>
-
-BINTULU, 30 Dis: Mayat seorang individu ditemukan hanyut di sungai berhampiran kawasan Waterfront, di belakang pusat beli-belah The Spring Bintulu, pagi tadi.
-
-Menurut kenyataan Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 7.50 pagi.
-
-Susulan itu, seramai lapan anggota dari Balai Bomba dan Penyelamat (BBP) Bintulu bersama sebuah jentera digerakkan ke lokasi dan tiba empat minit kemudian.
-
-“Berdasarkan maklumat awal yang diterima daripada pengadu, terdapat satu mayat ditemukan hanyut di sungai berkenaan,” menurut kenyataan itu.
-
-Pasukan bomba kemudian membantu membawa mayat mangsa ke darat sebelum menyerahkannya kepada pihak polis untuk tindakan lanjut.
-
-Operasi bantuan berjaya dikawal pada jam 8.11 pagi sebelum ditamatkan sepenuhnya pada jam 8.55 pagi selepas keadaan di lokasi disahkan selamat.
-
-Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan kini tertakluk kepada siasatan pihak polis.-TVS
-
-
----
 ### 43支球队同场竞技 赖文麒盼壮大赛事
 
 *2026-12-30 04:00｜Bong Yi Sien*
@@ -201,6 +179,28 @@ Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan
 他希望通过赛事吸引更多年轻人参与体育运动，同时加强与其他地区篮球组织交流，吸引更多外地球队参赛，进一步推动本地篮球运动发展。
 
 他也期待明年继续举办第六届叶耀星杯篮球赛，让这项赛事持续发展，并通过篮球凝聚社区力量。
+
+
+---
+### Mayat individu ditemukan hanyut di sungai berhampiran The Spring Bintulu
+
+*2026-12-30 03:40｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.00.53-AM.jpeg&q=75"></div>
+
+BINTULU, 30 Dis: Mayat seorang individu ditemukan hanyut di sungai berhampiran kawasan Waterfront, di belakang pusat beli-belah The Spring Bintulu, pagi tadi.
+
+Menurut kenyataan Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 7.50 pagi.
+
+Susulan itu, seramai lapan anggota dari Balai Bomba dan Penyelamat (BBP) Bintulu bersama sebuah jentera digerakkan ke lokasi dan tiba empat minit kemudian.
+
+“Berdasarkan maklumat awal yang diterima daripada pengadu, terdapat satu mayat ditemukan hanyut di sungai berkenaan,” menurut kenyataan itu.
+
+Pasukan bomba kemudian membantu membawa mayat mangsa ke darat sebelum menyerahkannya kepada pihak polis untuk tindakan lanjut.
+
+Operasi bantuan berjaya dikawal pada jam 8.11 pagi sebelum ditamatkan sepenuhnya pada jam 8.55 pagi selepas keadaan di lokasi disahkan selamat.
+
+Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan kini tertakluk kepada siasatan pihak polis.-TVS
 
 
 ---

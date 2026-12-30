@@ -1,14 +1,14 @@
-### Trump says US talking to Cuba 'on daily basis' after strikes
+### Cuba 'will not kneel before the empire', President Díaz-Canel says
 
-*2026-12-30 07:34*
+*2026-12-30 16:12*
 
-The attack has drawn international criticism, with UN chief Guterres saying it was in "violation of international law".
+The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.
 
 
 ---
 ### Russia and Ukraine carry out deadly strikes ahead of new year ceasefire
 
-*2026-12-30 13:14*
+*2026-12-30 16:25*
 
 The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.
 
@@ -48,7 +48,7 @@ Cold weather returns to the UK with a risk of ice and snow over the next few day
 ---
 ### Boss of Gucci owner apologises after saying they 'milk' big spenders like cows
 
-*2026-12-30 15:10*
+*2026-12-30 16:27*
 
 Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".
 
@@ -238,19 +238,19 @@ Life takes a sudden turn. Two strangers find love and joy while living with Park
 
 
 ---
-### England to discuss moving Root and Brook up order
-
-*2026-12-30 12:00*
-
-England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.
-
-
----
 ### 'We'll see if I come back' - Smith's uncertain future
 
 *2026-12-30 15:16*
 
 Former Australia captain Steve Smith says "we'll see if I come back" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series victory.
+
+
+---
+### The 'next Van Dijk' thriving after Barca and Chelsea setbacks
+
+*2026-12-30 07:43*
+
+Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.
 
 
 ---
@@ -262,16 +262,16 @@ BBC Sport NI looks at a big year for Irish men's golf in 2027 as Rory McIlroy ey
 
 
 ---
+### England to discuss moving Root and Brook up order
+
+*2026-12-30 12:00*
+
+England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.
+
+
+---
 ### 'It seems to be turning' - trailblazer Greaves inspiring both boys and girls
 
 *2026-12-30 13:36*
 
 Twenty-two-year-old Beau Greaves is inspiring young girls and boys after making history with her run to the fourth round of the PDC World Championship.
-
-
----
-### The 'next Van Dijk' thriving after Barca and Chelsea setbacks
-
-*2026-12-30 07:43*
-
-Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.

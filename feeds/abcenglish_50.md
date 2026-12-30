@@ -1,3 +1,13 @@
+### Snapchat reaches $770m settlement over teen addiction claims
+
+*2026-12-30 16:18*
+
+Thirty-eight US states accuse the social media platform's parent company of designing the app to be addictive to young people and misleading the public about its safety.
+
+標籤：Social Media、Internet
+
+
+---
 ### Meta AI chief apologises for calling humans 'stupid' and using ableist slur
 
 *2026-12-30 14:27*
@@ -18,7 +28,7 @@ The company's chief executive tells staff people who buy the brand's luxury bags
 
 
 ---
-### Russian strikes Ukraine ahead of New Year truce as prisoner swap held
+### Russia pummels Ukraine ahead of New Year truce as prisoner swap held
 
 *2026-12-30 12:46*
 
@@ -235,13 +245,3 @@ Honey biscuits have found their way into many South Australian family traditions
 Legendary Australia batter Steve Smith admits he doesn't know if he will play another Test at the MCG.
 
 標籤：Cricket、Sport
-
-
----
-### Police condemn antisemitic graffiti sprayed in Newcastle's CBD
-
-*2026-12-30 03:53｜Ben Clifford and Piper Duffy*
-
-Antisemitic graffiti has been spray-painted at some of Newcastle's most popular destinations, including Nobbys Breakwall.
-
-標籤：Religious Discrimination、Police

@@ -1,8 +1,66 @@
+### 網絡攻擊癱瘓預約系統，加拿大血液服務局緊急呼吁民眾獻血
+
+*2026-12-30 16:09*
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
+
+加拿大血液服務局（Canadian Blood Services）的網站被網絡攻擊導致網上預約獻血方式關閉。該機構呼吁大眾前往捐血。 照片：CBC/ Mike Simms
+
+加拿大血液服務局（Canadian Blood Services）的網站被網絡攻擊導致網上預約獻血方式關閉。該機構呼吁大眾前往捐血。
+
+加拿大血液服務局（Canadian Blood Services）的網站早前被網絡攻擊，導致網上預約獻血方式關閉，該機構呼吁大眾毋須預約，直接前往捐血。
+
+血液服務局周一晚向符合條件的獻血者發出緊急呼吁。該機構在12月21日發現了網絡 可疑活動 ，遂迅速切斷系統的外部訪問。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/societe-canadienne-du-sang.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大血液服務局（Canadian Blood Services）。</em></p>
+
+加拿大血液服務局（Canadian Blood Services）收集到的血液，會被視為國家資源并進行公平分配，血液制品會被送往最需要的地方。 照片：La Presse canadienne / Jeff McIntosh
+
+加拿大血液服務局（Canadian Blood Services）收集到的血液，會被視為國家資源并進行公平分配，血液制品會被送往最需要的地方。
+
+照片：La Presse canadienne / Jeff McIntosh
+
+雖然風險被控制住，但這導致獻血者招募系統癱瘓。
+
+血液服務局的獻血者參與及企業聲譽副總裁韋齊納（Ron Vézina）表示，機構現時無法查看已預約名額、即將收到的血型以及需要填補的缺口： 目前我們看不到這些信息，相當于在‘盲飛’。
+
+獻血中心和流動獻血活動仍保持開放，他呼吁大眾卷起袖子獻血。
+
+韋齊納補充說，他們需要所有血型，尤其是O型血。
+
+我們希望大家不用預約就能直接前來。一年中的這個時候本身就很難引起人們的注意，因為大家的生活習慣會發生變化，而獻血者往往是習慣性獻血的 ，他說。
+
+韋齊納指出，捐獻的血液會被視為國家資源并進行公平分配，血液制品會被送往最需要的地方。他希望呼吁能帶來獻血人數的激增： 我們已經聽說加拿大各地的一些獻血點出現了排隊等候的情況，這是個好消息。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/dons-sang-terre-neuve-48859.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>圣約翰斯（St. John's）的注冊護士鮑爾（Lisa Power）獻血。</em></p>
+
+圣約翰斯（St. John's）的注冊護士鮑爾（Lisa Power）周二得知加拿大血液服務局（Canadian Blood Services）的網站被網絡攻擊后便前來獻血。 照片：CBC/ Mike Simms
+
+圣約翰斯（St. John's）的注冊護士鮑爾（Lisa Power）周二得知加拿大血液服務局（Canadian Blood Services）的網站被網絡攻擊后便前來獻血。
+
+周二下午，圣約翰斯（St. John's）獻血中心開門后，注冊護士鮑爾（Lisa Power）便前來獻血。她說這是自己近年來第10次獻血。
+
+想到有人可能因為無法獲得急需的血液制品而面臨非常嚴重的后果……我覺得本周來獻血真的很重要 ，她坐在獻血椅上說。
+
+作為護士，鮑爾深知為患者等待血液制品是什么滋味。她說，血液和血液制品在醫療領域有多種用途，從癌癥患者到車禍傷者以及手術治療都需要它們。 需求實在是太多了。
+
+韋齊納說，血液采集后約可保存42天，但他們采集的大部分血液，會在10天內送往醫院。
+
+我們不可能說‘9月份多采點，留著12月以備不時之需’。它需要每天和每周的獻血來維持供應。這是一種生物制品，沒有替代品，所以它一直有所需求。
+
+加拿大血液服務局紐芬蘭與拉布拉多省社區發展經理斯基芬頓（Gordon Skiffington）表示， 我們一年中的每一天都需要所有血型。
+
+他表示，雖然目前的本地庫存能夠滿足患者的需求，但他們需要此前已預約的獻血者按時赴約，同時也需要更多免預約的獻血者前來。
+
+找尋就近的捐血中心及開放時間： https://at.blood.ca/updates/ （新窗口）
+
+
+---
 ### 聯合國安理會緊急會議上多國批評美國打擊古巴
 
 *2026-12-29 20:32*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Finternational-relations-79490.JPG&q=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/international-relations-79490.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 在美國于前一天空襲古巴軍事設施后，聯合國安理會成員國召開會議，討論古巴局勢。 照片：Reuters / Eduardo Munoz
 
@@ -18,7 +76,7 @@
 
 聯合國助理秘書長希亞里（Khaled Khiari）提及古巴當前的局勢，指由于長期結構性經濟挑戰以及基本資源的持續短缺，古巴民眾正面臨尤為艱難的時期，目前醫療保健、供水、食品分配和其他基本服務已受到影響，進一步軍事行動可能會造成 嚴重后果 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fernesto-soberon-guzman-onu-conseil-securite-cuba-frappes-etats-unis.jpg&q=75"></div><p align="center"><em>古巴常駐聯合國代表古斯曼（Ernesto Soberón Guzmán）</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/ernesto-soberon-guzman-onu-conseil-securite-cuba-frappes-etats-unis.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴常駐聯合國代表古斯曼（Ernesto Soberón Guzmán）</em></p>
 
 古巴常駐聯合國代表古斯曼（Ernesto Soberón Guzmán）呼吁安理會堅定果斷地采取行動，追究美方的責任。。 照片：afp via getty images / LEONARDO MUNOZ
 
@@ -34,7 +92,7 @@
 
 中國代表傅聰也譴責此次襲擊，稱其侵犯了古巴的主權，不僅對加勒比和拉美地區，也對全世界的和平與安全構成了嚴重威脅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ffu-cong-antonio-guterres-onu-conseil-securite.JPG&q=75"></div><p align="center"><em>中國常駐聯合國代表傅聰向聯合國秘書長古特雷斯（António Guterres）致意。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/fu-cong-antonio-guterres-onu-conseil-securite.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>中國常駐聯合國代表傅聰向聯合國秘書長古特雷斯（António Guterres）致意。</em></p>
 
 中國常駐聯合國代表傅聰在會議前向聯合國秘書長古特雷斯（António Guterres）致意。 照片：Reuters / Eduardo Munoz
 
@@ -50,7 +108,7 @@
 
 他表示，古巴政權的無人機威脅日增，且已曾 多次 收到要求其停止研發的警告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmike-waltz-ambadassadeur-etats-unis-onu-conseil-securite-cuba-47588.jpg&q=75"></div><p align="center"><em>美國常駐聯合國代表沃爾茨（Mike Waltz）舉起一張他所稱的古巴海軍水面無人艇照片。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mike-waltz-ambadassadeur-etats-unis-onu-conseil-securite-cuba-47588.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國常駐聯合國代表沃爾茨（Mike Waltz）舉起一張他所稱的古巴海軍水面無人艇照片。</em></p>
 
 美國常駐聯合國代表沃爾茨（Mike Waltz）在聯合國安理會緊急會議上發言時，舉起一張他所稱的古巴海軍水面無人艇照片。 照片：afp via getty images / LEONARDO MUNOZ
 
@@ -92,7 +150,7 @@
 
 *2026-12-29 22:25*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcanadian-cuban-owned-mining.png&q=75"></div><p align="center"><em>古巴東部城市莫阿（Moa）的礦區。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/canadian-cuban-owned-mining.png?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴東部城市莫阿（Moa）的礦區。</em></p>
 
 古巴東部城市莫阿（Moa），重型卡車出現在加拿大與古巴合資的佩德羅·索托·阿爾巴（Pedro Soto Alba）礦區。 照片：(Alexandre Meneghini/Reuters)
 
@@ -106,7 +164,7 @@
 
 雖然股價暴漲，事實上謝里特正陷困境。在燃料短缺下，謝里特今年二月放緩了在古巴的運營，并在五月因美國擴大制裁而退出企業的日常管理。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fassets%2F16x9%2Fsherritt-cuba.JPG&q=75"></div><p align="center"><em>謝里特國際（Sherritt International）公司標志。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/assets/16x9/sherritt-cuba.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>謝里特國際（Sherritt International）公司標志。</em></p>
 
 今年五月，美國對一個由古巴軍方控制的龐大商業集團以及謝里特國際（Sherritt International）實施金融制裁。 照片：The Canadian Press / HO
 
@@ -144,7 +202,7 @@
 
 *2026-12-29 19:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 每周三，安省黃江夏云山公所都座無虛席，數十名麻將玩家都在此渡過輕松桌游時光。 照片：Radio-Canada / Hugo Levesque
 
@@ -156,7 +214,7 @@
 
 麻將牌清脆的碰撞聲，與歡笑和熱烈交談聲交織在一起。新手與老手們圍坐一桌，摸牌、做牌，偶然一聲 碰 或 食糊 ，各出奇謀努力湊出糊牌組合。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois-77972.jpg&q=75"></div><p align="center"><em>麻將活動。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mahjong-toronto-quartier-chinois-77972.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>麻將活動。</em></p>
 
 All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，但也有不少家庭成員和長輩阿姨。 照片：Radio-Canada / Jessica Chen
 
@@ -168,7 +226,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 我想找辦法和不太愛說話的爸爸拉近距離 ，賈斯汀笑著說， 我們是華裔菲律賓人；這也是我們進一步了解自己身份中‘華裔’那一面的方式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois-48640.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mahjong-toronto-quartier-chinois-48640.png?w=800&ssl=1&quality=75"></div>
 
 賈斯汀·阿比蓋爾·余（Justine Abigail Yu）和父親丹尼（Danny）。 照片：Radio-Canada / Hugo Levesque
 
@@ -176,7 +234,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 伯西（Adam Bursey）則是平生第一次打麻將： 我以前最接近摸到麻將牌的經歷，是小時候在網頁游戲 Webkinz 上玩的電子版。這游戲非常有趣，很有策略性，不過我還在努力跟上節奏。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois-48645.jpg&q=75"></div><p align="center"><em>打麻將的伯西（Adam Bursey）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mahjong-toronto-quartier-chinois-48645.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>打麻將的伯西（Adam Bursey）。</em></p>
 
 第一次來打麻將的伯西（Adam Bursey）。 照片：Radio-Canada / Hugo Levesque
 
@@ -192,7 +250,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 2019年，她發起一個讓東亞和東南亞酷兒群體及DIY愛好者連接文化根源的藝術空間。當時她把打麻將加入成為活動，主要只是為了吸引自己的父母到場。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fall-flowers-mahjong-club-toronto.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/all-flowers-mahjong-club-toronto.jpg?w=800&ssl=1&quality=75"></div>
 
 韓妮亞·鄭（Hannia Cheng）聯合創辦了 All Flowers Mahjong 俱樂部，每周在多倫多唐人街聚集數十名麻將愛好者。 照片：Radio-Canada / Hugo Levesque
 
@@ -206,7 +264,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 約克大學社會學系副教授顧伊達·文（Guida Man）指出，新冠疫情期間，因為無法外出的封控措施，令麻將在許多家庭中的地位得到提升。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois-320.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mahjong-toronto-quartier-chinois-320.jpg?w=800&ssl=1&quality=75"></div>
 
 顧伊達·文（Guida Man）是約克大學亞洲研究中心副研究員。 照片：Radio-Canada / Hugo Levesque
 
@@ -218,7 +276,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 這種跨代際的拉近，每周三晚上都在安省黃江夏云山公所里上演。成立過百年的公所，理事黃亨利（Henry Wong）坦言，宗親會最初主要是幫助新移民立足，提供翻譯、醫療照護或經濟援助。但幾十年過去，宗親會已失去了很大一部分原本存在的意義。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fassociation-wong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>安省黃江夏云山公所董事會成員黃亨利（Henry Wong）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/association-wong-toronto-quartier-chinois.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安省黃江夏云山公所董事會成員黃亨利（Henry Wong）。</em></p>
 
 黃亨利（Henry Wong）是安省黃江夏云山公所董事會成員，該協會擁有約600名同姓成員。 照片：Radio-Canada / Hugo Levesque
 
@@ -232,7 +290,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 目前，All Flowers Mahjong 俱樂部正值冬季休息，他們將在明年三月回歸。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois-22832.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mahjong-toronto-quartier-chinois-22832.jpg?w=800&ssl=1&quality=75"></div>
 
 All Flowers Mahjong 將于3月重啟麻將活動。 照片：Radio-Canada / Hugo Levesque
 
@@ -297,6 +355,8 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 ### 美國空襲古巴：飛往加勒比海及拉丁美洲航班或延長
 
 *2026-12-28 21:59*
+
+實時航班追蹤網站Flight Aware的地圖顯示，航班似乎都繞古巴島而飛。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fwestjet-air-canada.png&q=75"></div><p align="center"><em>加航及西捷的班機。</em></p>
 
@@ -418,48 +478,6 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 
 
 ---
-### 美國芯片管制法案：特朗普不簽署亦不否決
-
-*2026-12-28 15:10*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcapitol-washington-60901.jpg&q=75"></div><p align="center"><em>美國國會。</em></p>
-
-美國國會兩黨早前一致通過芯片管制法案，逼使總統特朗普難以否決。 照片：Getty Images / AFP / Daniel Slim
-
-美國國會兩黨早前一致通過芯片管制法案，逼使總統特朗普難以否決。
-
-照片：Getty Images / AFP / Daniel Slim
-
-美國包括管制先進芯片出口在內的一系列法案，將于1月1日正式成為法律。美國總統特朗普周日表示，不會如常簽署相關法案，但會允許其“自動推進”成為法例。
-
-這項 令美國總統特朗普陷入兩難的法案 ，是為防止中國在內的外國對手獲取美國尖端技術。法案此前在國會獲得兩黨一致通過，因為議員對 英偉達（亦稱輝達，Nvidia）丑聞 、以及特朗普政府處理芯片流入中國的方式均感到憤怒。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdonald-trump-xi-jinping-67969.JPG&q=75"></div><p align="center"><em>中國國家主席習近平與美國總統特朗普。</em></p>
-
-美國總統特朗普一直致力與中國國家主席習近平保持良好關系。 照片：Reuters / Jonathan Ernst
-
-美國總統特朗普一直致力與中國國家主席習近平保持良好關系。
-
-照片：Reuters / Jonathan Ernst
-
-法案迅速 引發北京不滿 ，中方曾警告將采取報復措施；周旋在國會及中國之間，特朗普選擇既不簽署也不否決。
-
-國會在芯片問題上的大部分怒火，都 集中在商務部長盧特尼克（Howard Lutnick）身上 。12月17日，他在一場激烈的聽證會遭參議員嚴厲批評，被指在芯片監管過于寬松，令其流入中國。
-
-盧特尼克堅稱阻止新加坡公司Megaspeed購買英偉達芯片，并非他的職責。特朗普也一再為曾在紐約商界有數十年密切盟友關系的盧特尼克辯護。
-
-特朗普一直致力與中國國家主席習近平保持良好關系。在本月的二十國集團（G20）峰會上，他表示美中可以主導有關在人工智能使用方面建立潛在國際護欄的討論。
-
-中國在先進芯片制造領域繼續落后于美國，阻礙了該國在人工智能方面的進展。
-
-特朗普早前在接受美國全國廣播公司新聞（NBC News）采訪時表示自己會簽署該法案，但他也說： 我認為這是一項可能引發很多問題的法案。
-
-最新立法要求出口芯片須包含位置驗證技術等方式，以確保它們不會被不當轉運。立法亦同時加強了罰則，又要求政府與美國盟友更密切合作，以確保有關技術不會出口到特定國家。
-
-立法明言禁止向中國出售英偉達更先進的 Blackwell 芯片，若政府欲向中國出售其他特定芯片時，則須通知國會。
-
-
----
 ### 2026年加拿大大事回顧
 
 *2024-12-27 18:29*
@@ -503,6 +521,10 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 從渥太華街頭到議會大廳，再到艾伯塔省和魁北克省的投票站，2026年的新聞中，不少均與加拿大原住民相關。
 
 歷史性原住民峰會、《印第安人法》修訂討論、抵制大型經濟項目的浪潮，以及省級政治轉向——第一民族（First Nations）在各個戰線上捍衛自身權利，并爭取更大自治權。以下是2026年五個重大事件的回顧。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
+
+加拿大血液服務局（Canadian Blood Services）的網站早前被網絡攻擊，導致網上預約獻血方式關閉，該機構呼吁大眾毋須預約，直接前往捐血。
 
 
 ---
@@ -645,6 +667,8 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 加拿大首都渥太華的議會山莊。 照片：FB/Rechie Valdez
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
 
 
 ---
@@ -957,6 +981,8 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 伊朗發生因通貨膨脹經濟惡化而引發的民眾抗議，已造成6人死亡。
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -2326,6 +2352,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
+
 
 ---
 ### 俄羅斯入侵烏克蘭
@@ -2746,6 +2774,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
+
 
 ---
 ### 【分析】加拿大安全專家建議：如何應對可能的網絡攻擊？
@@ -2835,6 +2865,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 公共安全部長阿南達桑加里（Gary Anandasangaree）
 
 照片：La Presse canadienne / Adrian Wyld
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
 
 
 ---
@@ -2952,6 +2984,8 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
+
 
 ---
 ### 【評論】夏明：聲援梁杰財，爭取普世價值，避免“族裔中心”思維
@@ -3052,6 +3086,8 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Finternational-relations-79490.JPG&q=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
@@ -3137,6 +3173,10 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 集會人群中的Nancy告訴加廣記者，自己感到非常悲哀，所以，今天是為Jacky而來。
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
+
+加拿大血液服務局（Canadian Blood Services）的網站早前被網絡攻擊，導致網上預約獻血方式關閉，該機構呼吁大眾毋須預約，直接前往捐血。
 
 
 ---
@@ -3225,6 +3265,8 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 社交媒體上發布的加拿大城市悼念信息，請以組織者宣布為準。
 
 照片：Radio-Canada / WeChat
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -3331,6 +3373,8 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 面對批評，卡尼本月表示，視中國為戰略伙伴而非停止對話， 可令加拿大對中國擁有一定”談判籌碼” 。
 
 Radio Canada International.
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -3454,7 +3498,7 @@ Radio Canada International.
 
 *2026-12-26 13:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Ffete-canada-vancouver-24295.JPG&q=75"></div><p align="center"><em>身著愛國海盜裝扮的男子舉著加拿大國旗，一手喝著摩森加拿大（Molson Canadian）啤酒。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/fete-canada-vancouver-24295.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>身著愛國海盜裝扮的男子舉著加拿大國旗，一手喝著摩森加拿大（Molson Canadian）啤酒。</em></p>
 
 2026年獲加拿大人記住的名字之中，有人成就輝煌，也有人悻悻然離場。 照片：La Presse canadienne / Darryl Duck
 
@@ -3630,6 +3674,8 @@ Radio Canada International.
 
 有人歡喜有人愁，在送走CAQ后，魁人黨（（Parti Québécois, PQ）的圣皮埃爾·普拉蒙東在2026年成為魁北克政壇的最大贏家。在生活成本、醫療、法語文化保護及魁北克主權等議題上，他 率領魁人黨異軍突起 ，在省選中贏得多數席位，成為自1998年以來，主權派政黨首次在魁北克國民議會掌握多數席位。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
+
 
 ---
 ### 梁杰財今天舉殯
@@ -3707,6 +3753,10 @@ Radio Canada International.
 康涅狄格州總檢察長湯偉麟（William Tong）亦到場發表講話。作為一名父母在唐人街餐館打工的華裔移民之子，童年就在中國餐館長大的他指，自己的父親如同梁杰財，而他就如同梁杰財的兒子。
 
 我們失去了一位無所畏懼的人。他不遠萬里來到地球的另一端，來到這里追尋機會——這是我們每個人每天都在爭取的機會，去實現一個我們中有許多人有幸活在其中的夢想。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
+
+加拿大血液服務局（Canadian Blood Services）的網站早前被網絡攻擊，導致網上預約獻血方式關閉，該機構呼吁大眾毋須預約，直接前往捐血。
 
 
 ---
@@ -4372,91 +4422,45 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 
 ---
-### 美國向古巴發動"精準打擊"
+### 美國芯片管制法案：特朗普不簽署亦不否決
 
-*2026-12-28 13:43*
+*2026-12-28 15:10*
 
-加東時間17：15更新：古巴總統周一發表電視講話，稱"永不會攻擊美國"。加拿大總理卡尼表達了深切關切，但未明確譴責此次軍事行動。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcapitol-washington-60901.jpg&q=75"></div><p align="center"><em>美國國會。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcuba-frappe-etats-unis-militaires-trump-havane.jpg&q=75"></div><p align="center"><em>軍人檢查破壞。</em></p>
+美國國會兩黨早前一致通過芯片管制法案，逼使總統特朗普難以否決。 照片：Getty Images / AFP / Daniel Slim
 
-軍人檢查美軍空襲給古巴哈瓦那（亦稱夏灣拿，Havana）造船廠造成的破壞。 照片：Associated Press / Ramon Espinosa
+美國國會兩黨早前一致通過芯片管制法案，逼使總統特朗普難以否決。
 
-軍人檢查美軍空襲給古巴哈瓦那（亦稱夏灣拿，Havana）造船廠造成的破壞。
+照片：Getty Images / AFP / Daniel Slim
 
-照片：Associated Press / Ramon Espinosa
+美國包括管制先進芯片出口在內的一系列法案，將于1月1日正式成為法律。美國總統特朗普周日表示，不會如常簽署相關法案，但會允許其“自動推進”成為法例。
 
-周一清晨，美國總統特朗普在社交媒體發帖稱，此次 精準打擊 旨在 摧毀 古巴可能威脅美國的無人機和導彈項目。然而古巴是否確實擁有上述項目至今無法證實；在特朗普執政期間，美國軍方亦從未公開表示古巴對美國構成任何軍事威脅。
+這項 令美國總統特朗普陷入兩難的法案 ，是為防止中國在內的外國對手獲取美國尖端技術。法案此前在國會獲得兩黨一致通過，因為議員對 英偉達（亦稱輝達，Nvidia）丑聞 、以及特朗普政府處理芯片流入中國的方式均感到憤怒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdonald-trump-frappes-cuba.jpg&q=75"></div><p align="center"><em>美國總統特朗普。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdonald-trump-xi-jinping-67969.JPG&q=75"></div><p align="center"><em>中國國家主席習近平與美國總統特朗普。</em></p>
 
-美國總統特朗普在社交媒體寫道："如果古巴對美國采取任何進攻性舉動，他們將遭受更強大、更嚴厲的打擊。我們已經子彈上膛，隨時準備行動！" 照片：Getty Images / Joe Raedle
+美國總統特朗普一直致力與中國國家主席習近平保持良好關系。 照片：Reuters / Jonathan Ernst
 
-美國總統特朗普在社交媒體寫道："如果古巴對美國采取任何進攻性舉動，他們將遭受更強大、更嚴厲的打擊。我們已經子彈上膛，隨時準備行動！"
+美國總統特朗普一直致力與中國國家主席習近平保持良好關系。
 
-照片：Getty Images / Joe Raedle
+照片：Reuters / Jonathan Ernst
 
-特朗普稱，位于哈瓦那（亦稱夏灣拿，Havana）港的一處古巴軍事設施和海軍造船廠已被摧毀。
+法案迅速 引發北京不滿 ，中方曾警告將采取報復措施；周旋在國會及中國之間，特朗普選擇既不簽署也不否決。
 
-美國國防部長黑格塞斯（Pete Hegseth）稱，打擊由F-35戰斗機執行。
+國會在芯片問題上的大部分怒火，都 集中在商務部長盧特尼克（Howard Lutnick）身上 。12月17日，他在一場激烈的聽證會遭參議員嚴厲批評，被指在芯片監管過于寬松，令其流入中國。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcuba-frappe-etats-unis-militaires-trump-havane-70765.jpg&q=75"></div><p align="center"><em>一面墻壁布滿了彈痕。</em></p>
+盧特尼克堅稱阻止新加坡公司Megaspeed購買英偉達芯片，并非他的職責。特朗普也一再為曾在紐約商界有數十年密切盟友關系的盧特尼克辯護。
 
-古巴哈瓦那（亦稱夏灣拿，Havana）造船廠被美軍空襲，一面墻壁布滿了彈痕。 照片：Associated Press / Ramon Espinosa
+特朗普一直致力與中國國家主席習近平保持良好關系。在本月的二十國集團（G20）峰會上，他表示美中可以主導有關在人工智能使用方面建立潛在國際護欄的討論。
 
-古巴哈瓦那（亦稱夏灣拿，Havana）造船廠被美軍空襲，一面墻壁布滿了彈痕。
+中國在先進芯片制造領域繼續落后于美國，阻礙了該國在人工智能方面的進展。
 
-黎明前，古巴首都哈瓦那依然保持平靜，未見明顯的軍事部署。在似乎遭到襲擊的軍事基地外，居民紛紛走上街頭，但美聯社記者未看到任何烽煙。
+特朗普早前在接受美國全國廣播公司新聞（NBC News）采訪時表示自己會簽署該法案，但他也說： 我認為這是一項可能引發很多問題的法案。
 
-古巴總統迪亞斯-卡內爾（Miguel Díaz-Canel）在社交平臺 X 上寫道，襲擊造成一人受傷及基礎設施受損，并形容此次行動 有限但完全毫無正當理由 。
+最新立法要求出口芯片須包含位置驗證技術等方式，以確保它們不會被不當轉運。立法亦同時加強了罰則，又要求政府與美國盟友更密切合作，以確保有關技術不會出口到特定國家。
 
-迪亞斯-卡內爾在古巴電視臺發表講話，稱： 古巴永遠不會攻擊美國或任何其他國家。但我們永遠不會放棄自衛的主權權利。
-
-除了在電視上露面外，迪亞斯-卡內爾周一還參加了在哈瓦那美國大使館前舉行的示威活動。他的妻子奎斯塔（Lis Cuesta）陪同出席，兩人都身穿軍裝。
-
-他表示，古巴采取克制態度是為避免給軍事升級提供借口但同時警告美國，古巴將根據國際法行使自衛權， 對任何侵略行為作出有力回應 。
-
-古巴外交部譴責美國公然違反國際法和《聯合國憲章》，表示： 古巴不對美國或任何其他國家構成任何威脅。對一個和平的主權國家發動侵略毫無正當理由。
-
-加拿大總理卡尼表達了深切關切，但未明確譴責此次軍事行動，只呼吁各方保持克制、進行對話并緩和局勢。反對黨目前正呼吁政府作出更強硬的回應。
-
-不過渥太華已更新對古巴的旅行指南，建議身在當地的加拿大人 就地避險直至另行通知，并密切關注事態發展 。指南稱： 目前古巴局勢緊張，可能迅速升級。
-
-此前，美國兩大政黨的議員都曾警告特朗普政府不要攻擊古巴，稱未經國會授權的軍事行動屬于非法。
-
-但近幾天，特朗普及其政府高級官員對古巴言論 不斷升級 ，聲稱其對美國構成威脅。
-
-特朗普周一宣布的襲擊是美國今年采取的第三次重大軍事行動。今年一月，美軍抓獲了委內瑞拉總統馬杜羅（Nicolás Maduro），并在數周后對伊朗發動了戰爭。
-
-這是自六十多年前豬灣入侵失敗以來，美古之間最直接的對抗，也是特朗普政府再一次在西半球展示美國實力。
-
-美國國務卿魯比奧（Marco Rubio）在 X 上寫道： 今晚，總統下令對古巴政權研發的危險無人機項目實施了一次有針對性的成功打擊，該項目威脅到美國的國家安全。
-
-他又稱： 古巴人民應該享有自由、繁榮與和平，而不是68年來給他們帶來壓迫和貧困的失敗制度。
-
-襲擊正值美古緊張局勢加劇之際。此前，特朗普政府切斷了古巴的燃料供應，使這加勒比海島國陷入災難性的經濟危機。華盛頓一再指責古巴政府無能、腐敗和專制，呼吁將其推翻。然而，古巴雖水電短缺，卻未能動搖其領導層。
-
-特朗普周一在社交媒體 Truth Social 帖文中寫道： 如果古巴對美國采取任何進攻性舉動，他們將遭受更強大、更嚴厲的打擊。我們已經子彈上膛，隨時準備行動！
-
-在邁阿密住有大量呼吁美國采取軍事行動的古巴裔移民的小哈瓦那（Little Havana）社區，人們涌上街頭慶祝特朗普政府的舉動。
-
-世界電視臺（Telemundo）的畫面顯示，襲擊發生后，他們揮舞著古巴國旗，高呼 Cuba libre （自由古巴）。
-
-但在古巴首都，居民反應卻有所不同。住在古巴軍事基地旁、半夜被飛機的轟鳴聲和一連串爆炸聲驚醒的古巴人蘇埃羅（Alejandro Suero）說： 我非常反對，我們需要對話。我們本不該走到這一步。
-
-附近51歲的教師德拉克魯茲（Niurbis Maura de la Cruz）說，爆炸聲讓她的房子都在震動。她語帶恐懼和憤怒地顫抖問道： 我們有什么罪？人民有什么罪？
-
-襲擊已引發民主黨人的強烈反對——上個月他們贏得了美國中期選舉，部分原因正是公眾對海外沖突成本的不滿——同時一些共和黨人也提出質疑。
-
-共和黨參議員李（Mike Lee）在 X 上寫道： 期待盡快聽取簡報，了解為什么空襲事出有因，預計會持續多久，以及為什么沒有向國會尋求（授權）或宣戰。
-
-其他國家也譴責了這次襲擊。中國表示，此舉 威脅拉丁美洲和加勒比地區乃至全球的和平與安全 。
-
-法國總統馬克龍表示，此次打擊違反了國際法，法國希望美國 保持克制 。
-
-巴西呼吁 立即停止敵對行動 ，并表示 完全聲援古巴人民 。
-
-聯合國以及法國、意大利等部分歐洲國家表示，襲擊違反了國際法。
+立法明言禁止向中國出售英偉達更先進的 Blackwell 芯片，若政府欲向中國出售其他特定芯片時，則須通知國會。
 
 
 ---
@@ -4656,13 +4660,101 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 
 ---
+### 美國向古巴發動"精準打擊"
+
+*2026-12-28 13:43*
+
+加東時間17：15更新：古巴總統周一發表電視講話，稱"永不會攻擊美國"。加拿大總理卡尼表達了深切關切，但未明確譴責此次軍事行動。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcuba-frappe-etats-unis-militaires-trump-havane.jpg&q=75"></div><p align="center"><em>軍人檢查破壞。</em></p>
+
+軍人檢查美軍空襲給古巴哈瓦那（亦稱夏灣拿，Havana）造船廠造成的破壞。 照片：Associated Press / Ramon Espinosa
+
+軍人檢查美軍空襲給古巴哈瓦那（亦稱夏灣拿，Havana）造船廠造成的破壞。
+
+照片：Associated Press / Ramon Espinosa
+
+周一清晨，美國總統特朗普在社交媒體發帖稱，此次 精準打擊 旨在 摧毀 古巴可能威脅美國的無人機和導彈項目。然而古巴是否確實擁有上述項目至今無法證實；在特朗普執政期間，美國軍方亦從未公開表示古巴對美國構成任何軍事威脅。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdonald-trump-frappes-cuba.jpg&q=75"></div><p align="center"><em>美國總統特朗普。</em></p>
+
+美國總統特朗普在社交媒體寫道："如果古巴對美國采取任何進攻性舉動，他們將遭受更強大、更嚴厲的打擊。我們已經子彈上膛，隨時準備行動！" 照片：Getty Images / Joe Raedle
+
+美國總統特朗普在社交媒體寫道："如果古巴對美國采取任何進攻性舉動，他們將遭受更強大、更嚴厲的打擊。我們已經子彈上膛，隨時準備行動！"
+
+照片：Getty Images / Joe Raedle
+
+特朗普稱，位于哈瓦那（亦稱夏灣拿，Havana）港的一處古巴軍事設施和海軍造船廠已被摧毀。
+
+美國國防部長黑格塞斯（Pete Hegseth）稱，打擊由F-35戰斗機執行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcuba-frappe-etats-unis-militaires-trump-havane-70765.jpg&q=75"></div><p align="center"><em>一面墻壁布滿了彈痕。</em></p>
+
+古巴哈瓦那（亦稱夏灣拿，Havana）造船廠被美軍空襲，一面墻壁布滿了彈痕。 照片：Associated Press / Ramon Espinosa
+
+古巴哈瓦那（亦稱夏灣拿，Havana）造船廠被美軍空襲，一面墻壁布滿了彈痕。
+
+黎明前，古巴首都哈瓦那依然保持平靜，未見明顯的軍事部署。在似乎遭到襲擊的軍事基地外，居民紛紛走上街頭，但美聯社記者未看到任何烽煙。
+
+古巴總統迪亞斯-卡內爾（Miguel Díaz-Canel）在社交平臺 X 上寫道，襲擊造成一人受傷及基礎設施受損，并形容此次行動 有限但完全毫無正當理由 。
+
+迪亞斯-卡內爾在古巴電視臺發表講話，稱： 古巴永遠不會攻擊美國或任何其他國家。但我們永遠不會放棄自衛的主權權利。
+
+除了在電視上露面外，迪亞斯-卡內爾周一還參加了在哈瓦那美國大使館前舉行的示威活動。他的妻子奎斯塔（Lis Cuesta）陪同出席，兩人都身穿軍裝。
+
+他表示，古巴采取克制態度是為避免給軍事升級提供借口但同時警告美國，古巴將根據國際法行使自衛權， 對任何侵略行為作出有力回應 。
+
+古巴外交部譴責美國公然違反國際法和《聯合國憲章》，表示： 古巴不對美國或任何其他國家構成任何威脅。對一個和平的主權國家發動侵略毫無正當理由。
+
+加拿大總理卡尼表達了深切關切，但未明確譴責此次軍事行動，只呼吁各方保持克制、進行對話并緩和局勢。反對黨目前正呼吁政府作出更強硬的回應。
+
+不過渥太華已更新對古巴的旅行指南，建議身在當地的加拿大人 就地避險直至另行通知，并密切關注事態發展 。指南稱： 目前古巴局勢緊張，可能迅速升級。
+
+此前，美國兩大政黨的議員都曾警告特朗普政府不要攻擊古巴，稱未經國會授權的軍事行動屬于非法。
+
+但近幾天，特朗普及其政府高級官員對古巴言論 不斷升級 ，聲稱其對美國構成威脅。
+
+特朗普周一宣布的襲擊是美國今年采取的第三次重大軍事行動。今年一月，美軍抓獲了委內瑞拉總統馬杜羅（Nicolás Maduro），并在數周后對伊朗發動了戰爭。
+
+這是自六十多年前豬灣入侵失敗以來，美古之間最直接的對抗，也是特朗普政府再一次在西半球展示美國實力。
+
+美國國務卿魯比奧（Marco Rubio）在 X 上寫道： 今晚，總統下令對古巴政權研發的危險無人機項目實施了一次有針對性的成功打擊，該項目威脅到美國的國家安全。
+
+他又稱： 古巴人民應該享有自由、繁榮與和平，而不是68年來給他們帶來壓迫和貧困的失敗制度。
+
+襲擊正值美古緊張局勢加劇之際。此前，特朗普政府切斷了古巴的燃料供應，使這加勒比海島國陷入災難性的經濟危機。華盛頓一再指責古巴政府無能、腐敗和專制，呼吁將其推翻。然而，古巴雖水電短缺，卻未能動搖其領導層。
+
+特朗普周一在社交媒體 Truth Social 帖文中寫道： 如果古巴對美國采取任何進攻性舉動，他們將遭受更強大、更嚴厲的打擊。我們已經子彈上膛，隨時準備行動！
+
+在邁阿密住有大量呼吁美國采取軍事行動的古巴裔移民的小哈瓦那（Little Havana）社區，人們涌上街頭慶祝特朗普政府的舉動。
+
+世界電視臺（Telemundo）的畫面顯示，襲擊發生后，他們揮舞著古巴國旗，高呼 Cuba libre （自由古巴）。
+
+但在古巴首都，居民反應卻有所不同。住在古巴軍事基地旁、半夜被飛機的轟鳴聲和一連串爆炸聲驚醒的古巴人蘇埃羅（Alejandro Suero）說： 我非常反對，我們需要對話。我們本不該走到這一步。
+
+附近51歲的教師德拉克魯茲（Niurbis Maura de la Cruz）說，爆炸聲讓她的房子都在震動。她語帶恐懼和憤怒地顫抖問道： 我們有什么罪？人民有什么罪？
+
+襲擊已引發民主黨人的強烈反對——上個月他們贏得了美國中期選舉，部分原因正是公眾對海外沖突成本的不滿——同時一些共和黨人也提出質疑。
+
+共和黨參議員李（Mike Lee）在 X 上寫道： 期待盡快聽取簡報，了解為什么空襲事出有因，預計會持續多久，以及為什么沒有向國會尋求（授權）或宣戰。
+
+其他國家也譴責了這次襲擊。中國表示，此舉 威脅拉丁美洲和加勒比地區乃至全球的和平與安全 。
+
+法國總統馬克龍表示，此次打擊違反了國際法，法國希望美國 保持克制 。
+
+巴西呼吁 立即停止敵對行動 ，并表示 完全聲援古巴人民 。
+
+聯合國以及法國、意大利等部分歐洲國家表示，襲擊違反了國際法。
+
+
+---
 ### 芬蘭領空被懷疑俄羅斯巡航導彈闖入，卡尼與北約譴責
 
 *2026-12-25 22:39*
 
 卡尼譴責俄羅斯發射了一枚"極可能"是巡航導彈的物體闖入芬蘭領空。他在聲明中贊揚芬蘭軍隊擊落導彈，并稱此次入侵事件是俄羅斯的最新挑釁，警示加拿大及其盟友在俄羅斯入侵烏克蘭數年后仍面臨持續威脅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Frussia-ukraine-war-32231.png&q=75"></div><p align="center"><em>戰斗機攔截一個疑似巡航導彈的物體。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/russia-ukraine-war-32231.png?w=800&ssl=1&quality=75"></div><p align="center"><em>戰斗機攔截一個疑似巡航導彈的物體。</em></p>
 
 由戰斗機飛行員拍攝的照片顯示，12月23日，芬蘭空軍在芬蘭中部哈武卡邁基（Havukkamäki）地區攔截一個疑似巡航導彈的物體。 照片： (llmavoimat/The Associated Press)
 
@@ -4682,7 +4774,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 斯圖布表示，事件仍在調查中， 至少到目前為止，沒有理由相信 事件是 針對芬蘭的蓄意直接行為 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falexander-stubb-mark-carney.jpg&q=75"></div><p align="center"><em>芬蘭總統斯圖布（Alexander Stubb）與總理卡尼會面。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alexander-stubb-mark-carney.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>芬蘭總統斯圖布（Alexander Stubb）與總理卡尼會面。</em></p>
 
 今年四月，芬蘭總統斯圖布（Alexander Stubb）到訪渥太華，與總理卡尼會面。 照片：La Presse canadienne / Sean Kilpatrick
 
@@ -4716,7 +4808,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 卡尼沒有提及一年來加拿大應對的國際局面，只強調加拿大人在有需要時會互助的韌性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmark-carney-noel-canada-voeux.jpg&q=75"></div><p align="center"><em>總理卡尼。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mark-carney-noel-canada-voeux.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>總理卡尼。</em></p>
 
 總理卡尼圣誕致辭。 照片：Radio-Canada
 
@@ -4746,7 +4838,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 *2026-12-24 16:05*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjimmy-lai-magnat-presse-hong-kong.jpg&q=75"></div><p align="center"><em>《蘋果日報》創辦人黎智英。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jimmy-lai-magnat-presse-hong-kong.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>《蘋果日報》創辦人黎智英。</em></p>
 
 因國安法罪名在香港被判刑20年的《蘋果日報》創辦人黎智英，目前正留院治療。 照片：Getty Images / Anthony Kwan
 
@@ -4832,7 +4924,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 據中國官方通訊社新華社報道，中國商務部發言人表示，如果美國一意孤行推行出口機制，中方 將堅決采取反制措施，維護自身主權、安全和發展利益 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnvidia-chine-puces-electroniques-contre-mesures.JPG&q=75"></div><p align="center"><em>芯片和中國國旗。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/nvidia-chine-puces-electroniques-contre-mesures.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>芯片和中國國旗。</em></p>
 
 對于美國或收緊芯片出口，中國沒有具體說明將采取甚么報復措施，但外界普遍猜測的一個選項是收緊稀土元素出口。 照片：Reuters / Dado Ruvic
 
@@ -4867,70 +4959,6 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 1月3日，中期選舉獲出者將宣誓就職，民主黨將在參眾兩院獲得絕對多數席位。曾任商務部出口管理助理部長的肯德勒表示，下一批議員可能會更落力打擊中國獲取先進芯片的方法。
 
 她說： 如果總統不簽署這項立法，我懷疑我們可能會看到一個更嚴厲、規定更具體的法案版本。
-
-
----
-### 俄羅斯無人機擊中加拿大駐基輔外交人員住所
-
-*2026-12-23 17:12*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fguerre-ukraine-frappe-drone.jpg&q=75"></div><p align="center"><em>烏克蘭基輔（Kyiv）遭俄軍空襲后的受損車輛和一棟居民樓。</em></p>
-
-俄羅斯向烏克蘭發動襲擊，損壞了一棟加拿大政府工作人員居住的大樓，幸所有人員安全。圖為基輔市內受損情況。 照片：afp via getty images / SERHII DILIN
-
-俄羅斯向烏克蘭發動襲擊，損壞了一棟加拿大政府工作人員居住的大樓，幸所有人員安全。圖為基輔市內受損情況。
-
-照片：afp via getty images / SERHII DILIN
-
-周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
-
-阿南德譴責俄羅斯的襲擊 令人發指 ，并稱 任何針對外交使團及駐外人員的威脅皆無可辯解 。目前加拿大正傳喚俄羅斯駐加拿大大使以明確傳達立場。
-
-她周三在社交媒體上表示： 我想親自感謝我們在基輔一線團隊的持續奉獻與服務。在俄羅斯持續不斷的襲擊下，他們在極其艱難的環境中日復一日地開展重要工作。
-
-目前并沒有消息證實該大樓內居住的是加拿大公民還是為加拿大政府工作的當地烏克蘭人。
-
-事發在圣誕停火協議即將生效前，俄羅斯向基輔及其他主要城市發射了導彈和無人機。在周二至周三夜的猛烈襲擊中，已有至少19人死亡、數十人受傷。
-
-在靠近戰爭前線、近幾周遭遇愈發猛烈襲擊的烏克蘭東南部城市扎波羅熱（Zaporizhzhia），襲擊已造成9人死亡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Frussian-drone-strike-hit-canadian-diplomatic-housing-in-kyiv.png&q=75"></div><p align="center"><em>工作人員正在清理瓦礫。</em></p>
-
-烏克蘭基輔（Kyiv）周三遭俄方打擊，一所幼兒園受損，一名工作人員正在清理幼兒園內的瓦礫。 照片：(Thomas Peter/Reuters)
-
-烏克蘭基輔（Kyiv）周三遭俄方打擊，一所幼兒園受損，一名工作人員正在清理幼兒園內的瓦礫。
-
-照片：(Thomas Peter/Reuters)
-
-烏克蘭總統澤連斯基（Volodymyr Zelenskyy）表示，俄羅斯在夜間襲擊中發射了76枚導彈（包括36枚彈道導彈）和240架無人機。他說，俄羅斯周三又發射了一波飛向烏克蘭的巡航導彈，并稱俄方襲擊的目標，是能源和物流設施以及烏克蘭城市的日常生活。
-
-烏克蘭官員稱俄軍在最新襲擊中打擊了能源、供水、供熱和物流設施。
-
-外交部長西比哈（Andrii Sybiha）指責俄羅斯試圖破壞基輔水電站大壩，給平民帶來了不可接受的人道主義風險，屬戰爭罪行。
-
-數千名基輔居民在地下地鐵站過夜，躲避俄羅斯的空襲。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Frussian-drone-strike-hit-canadian-diplomatic-housing.png&q=75"></div><p align="center"><em>男人從受損房屋旁走過。</em></p>
-
-在俄羅斯對烏克蘭發動襲擊期間，基輔（Kyiv）附近的維什霍羅德（Vyshhorod）鎮一處居民區遭到俄方導彈打擊。 照片： (Valentyn Ogirenko/Reuters)
-
-在俄羅斯對烏克蘭發動襲擊期間，基輔（Kyiv）附近的維什霍羅德（Vyshhorod）鎮一處居民區遭到俄方導彈打擊。
-
-照片： (Valentyn Ogirenko/Reuters)
-
-澤連斯基在X平臺上表示： 在已商定的圣誕停火即將到來之際，俄羅斯暴露了其無理的邪惡以及摧毀生命的企圖。 他敦促烏克蘭的外國伙伴表達支持。
-
-雙方商定的停火共三次，首個48小時節日停火將于美東時間周三下午四時生效。
-
-總理卡尼周三在X平臺譴責俄羅斯的最新襲擊，并誓言加拿大將繼續與盟友合作，支持烏克蘭的防御，并提供援助以及 在和平到來時維護和平的安全保障 。
-
-卡尼寫道： 在圣誕停火前夕的這種殘暴行徑令人發指。它既不會削弱烏克蘭人民的決心，也不會動搖其盟友的支持。
-
-對于即將到來的停火有否變數，克里姆林宮發言人佩斯科夫（Dmitry Peskov）表示，只要烏克蘭遵守即將到來的停火協議，俄羅斯也會遵守。
-
-俄羅斯國防部周三表示，已在俄羅斯西部多個地區以及克里米亞上空攔截了852架烏克蘭無人機。
-
-烏克蘭和俄羅斯雙方均否認在軍事行動中以平民為目標。
 
 
 ---
@@ -5007,6 +5035,8 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 而龍燧洋淡然地說，作為藝術家個人，其實沒有什么其他辦法，很多藝術家也兼做其他職業謀生，包括他自己。
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -5212,6 +5242,10 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
+
+加拿大血液服務局（Canadian Blood Services）的網站早前被網絡攻擊，導致網上預約獻血方式關閉，該機構呼吁大眾毋須預約，直接前往捐血。
+
 
 ---
 ### 【評論】最高法就世俗法案裁決 律師：但書條款解讀引發侵蝕少數族裔權利擔憂
@@ -5324,6 +5358,8 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
+
 
 ---
 ### 【報道】魁北克PEQ移民項目第二輪申請遙遙無期：倡議組織下周抗議
@@ -5403,6 +5439,8 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada International / Samir Bendjafer
 
 照片：Radio Canada International / Samir Bendjafer
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
 
 
 ---
@@ -5494,6 +5532,8 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
+
 
 ---
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
@@ -5581,6 +5621,8 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 夏明教授認為，希望華裔在社交媒體上留意一下，是否有人刻意帶風向，動用水軍把一個國家安全，全球AI競爭的嚴肅問題，變成一個私人道德，甚至歸咎于種族的討論。
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -5694,6 +5736,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+
 
 ---
 ### 【評論】加拿大正試圖在美中之間尋找平衡，成效如何？
@@ -5787,6 +5831,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 加拿大第三季度對華出口，2026年（紅色）與2025年（灰色）對比，從上至下：菜籽粕、油菜籽、干豌豆、牛肉、以及龍蝦。
 
 照片：Radio-Canada / Statistics Canada/CBC
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -6023,3 +6069,5 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 照片：The Canadian Press / Tom Hanson
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>

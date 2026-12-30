@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.factchecklab.org/</id>
   <title>Factcheck Lab 事實查核實驗室</title>
-  <updated>2026-12-20T07:33:07+00:00</updated>
+  <updated>2026-12-30T16:00:09+00:00</updated>
   <author>
     <name>Factcheck Lab 事實查核實驗室</name>
   </author>
@@ -10,6 +10,144 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.factchecklab.org.ico</icon>
   <subtitle>Factcheck Lab 事實查核實驗室 自動轉載 ─ 授權：CC BY-ND 4.0</subtitle>
+  <entry>
+    <id>https://www.factchecklab.org/20261230-2/</id>
+    <title>網傳「特朗普餵習近平吃蛋糕」影片經AI修改</title>
+    <updated>2026-12-30T16:00:09+00:00</updated>
+    <author>
+      <name>kayue</name>
+    </author>
+    <content type="html"><![CDATA[<p>2026年12月美國邁亞密舉行G20峰會後，網上流傳特朗普在會上餵習近平吃蛋糕的影片，經對比可見為AI生成內容。
+</p>
+<p>2026年12月，G20峰會在美國佛羅里達州邁亞密舉行，習近平與特朗普（Donald Trump，又譯川普）今年第四度碰面，隨後社交媒體流傳相關帖文。 [1]
+</p>
+<p>12月17日，Facebook專頁「烈大夫 • 懷藥堂」發佈帖文，宣稱特朗普在峰會現場餵習近平吃蛋糕，並附上一段8秒長的影片。影片中特朗普笑著轉身以餐匙向習近平餵蛋糕，後者張口吃下。帖文獲得超過1,000個讚好、57則留言、115次分享以及逾12.7萬次觀看。 [2]
+</p>
+<p>Threads用戶「超绝京城小少爷蒿蒿亲（微服私访澳洲版）」（@gsjzyyyyy）12月16日發佈帖文「什么叫这不是AI生成的」，並附上上述影片截圖。帖文獲得2,445個讚好、98則留言、1,707次分享以及逾14萬次瀏覽。 [3] Threads用戶「李家圳」（@jiazhen617）同日亦有發佈餵蛋糕影片截圖，圖片左下角顯示X用戶（前稱Twitter）「天上白玉京」（@liutx0312）帳戶名，並顯示文字「我震惊了 我以为是AI，没想到是真的」，同時顯示來「來自Lxue」。帖文獲得85個讚好、13則留言、19次分享以及約1.5萬次瀏覽。 [4]
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---1-2.png&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---2-2.png&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---3-2.png&q=75"/>
+</p>
+<p>圖1-3：Facebook專頁「烈大夫 • 懷藥堂」、Threads用戶「超绝京城小少爷蒿蒿亲（微服私访澳洲版）」及「李家圳」的帖文截圖。
+</p>
+<p>「李家圳」發佈的影片畫面左下角有X用戶「天上白玉京」（@liutx0312）帳戶名。在X搜尋「liutx0312」，找到該用戶12月16日發佈的帖文及影片。 [5] 而點擊左下角的「Lxue」，可跳轉至X用戶「Lxue」（@AvaLin88）同日稍早時候發佈的帖文及影片。 [6]
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---4-2.png&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---5-3.png&q=75"/>
+</p>
+<p>圖4及5：X用戶「天上白玉京」及「Lxue」的帖文截圖。
+</p>
+<p>在Google逆向搜尋網傳影片截圖，可找到YouTube頻道「shiezoli」12月16凌晨3點39分發佈的影片。 [7,8] 該影片第41秒畫面與網傳影片前段畫面相似，包括習近平的坐姿及表情，以及其左側高市早苗將鋼筆抬至臉側的動作等，但沒有餵蛋糕的畫面。另外，在「shiezoli」的影片中特朗普佩戴藍色領帶，而非網傳影片中的紅色。同時，「shiezoli」的YouTube影片縱向顯示更多畫面，而且畫面更清晰（見圖6）。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---6-2.png&q=75"/>
+</p>
+<p align="center"><em>圖6：YouTube頻道「shiezoli」影片（左）與網傳影片（右）截圖對比，由Factcheck Lab合併。</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---7-2.png&q=75"/>
+</p>
+<p align="center"><em>圖 7：YouTube頻道「shiezoli」影片截圖。</em>
+</p>
+<p>在Google逆向搜尋「shiezoli」影片截圖，可找到X用戶「Jon Michael Raasch」於12月16日凌晨2點39分發佈的影片。 [9] 該影片與「shiezoli」影片顯示的畫面一致，且為目前可見最早發佈該影片的帳戶。該X帳戶簡介顯示，拉殊（Jon Michael Raasch）為《每日郵報》（Daily Mail）駐白宮記者。 [10] 在Google搜尋「Jon Michael Raasch」亦可找到《每日郵報》的記者簡介頁面，該頁面上顯示拉殊的Twitter帳戶為X帳戶「Jon Michael Raasch」。 [11]
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---8-1.png&q=75"/>
+</p>
+<p align="center"><em>圖 8：《每日郵報》的記者簡介。</em>
+</p>
+<p>在YouTube搜尋「G20 Lunch」，可找到白宮官方YouTube頻道於12月16日發佈的影片。查看白宮影片第1分25秒至1分30秒，片中習近平與特朗普的動作與拉殊影片第1至5秒完全一致（見圖9）。由此可推斷兩條影片顯示同一場景，但屬不同拍攝角度。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---9.png&q=75"/>
+</p>
+<p align="center"><em>圖9：拉殊影片（左）與白宮影片（右）截圖對比，由Factcheck Lab合併。</em>
+</p>
+<p>對比三段影片，網傳影片開始部分對應拉殊的影片第41秒，而拉殊影片第1秒對應白宮影片第1分25秒，因此8秒長的網傳影片與白宮影片第2分5秒至第2分13秒應為同時拍攝，但白宮影片該段顯示習近平與特朗普分別與不同人對話，沒有互動。在白宮的影片中亦可見特朗普佩戴藍色領帶，而非網傳影片中的紅色。
+</p>
+<p>另外，查看網傳影片可發現不合理之處，例如習近平手上的碟憑空出現，而且不自然地升起（見圖10及11）。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---10-1.png&q=75"/>
+</p>
+<p align="center"><em>圖10及11：網傳影片截圖。</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---11.png&q=75"/>
+</p>
+<p>綜合以上判斷，網傳影片經編輯，特朗普餵習近平蛋糕片段為AI生成。
+</p>
+<p>2026年12月，G20峰會在美國邁亞密舉行，習近平與特朗普再度會面。
+</p>
+<p>社交媒體隨後流傳帖文，宣稱有影片顯示特朗普在峰會現場餵習近平吃蛋糕。
+</p>
+<p>經查核，網傳影片修改自一名《每日郵報》記者12月16日在X發佈的影片。
+</p>
+<p>翻查該影片及拍攝於同一時間、場景的其他角度影片可見，特朗普沒有餵習近平吃蛋糕。
+</p>
+<p>網傳影片中存在不合理之處，例如習近平手中的盤子是憑空出現，以及盤子被抬高時習近平的手並不在上面。
+</p>]]></content>
+    <link href="https://www.factchecklab.org/20261230-2/"/>
+    <summary>2026年12月美國邁亞密舉行G20峰會後，網上流傳特朗普在會上餵習近平吃蛋糕的影片，經對比可見為AI生成內容。</summary>
+    <category term="事實查核報告"/>
+    <published>2026-12-30T16:00:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.factchecklab.org/20261230/</id>
+    <title>網傳「梁傑財案疑犯家屬發表聲明」影片挪用無關事件片段</title>
+    <updated>2026-12-30T15:51:31+00:00</updated>
+    <author>
+      <name>kayue</name>
+    </author>
+    <content type="html"><![CDATA[<p>網上流傳一段被指為「梁傑財案疑犯家屬發表聲明」的影片，實際上挪用另一宗無關案件的死者家屬發言片段。
+</p>
+<p>2026年11月25日，紐約華裔廚師梁傑財（Jacky Liang）遭到三名青少年襲擊後死亡，案件引起多地悼念活動及示威。其中兩名涉嫌施襲者為17歲和13歲的少年，兩人均被控謀殺罪，另一名15歲女孩面臨較輕罪名的指控後獲准保釋。 [1-3]
+</p>
+<p>2026年12月9日，Facebook用戶「李德明」發佈一名女子在台前哭泣並發言的影片。片段下方中文字幕顯示該女子表示其15歲兒子「本應得到保護、引導、康復，以及一個公平的人生機會」，又稱其兒子的錯誤「並不意味著他就不再配得到保護、關愛或未來」。「李德明」宣稱「黑人法官寬慰梁傑財案嫌犯被要求撤職」及「這三個黑人殺人犯的家屬都露面了，不愧是人類之渣! 」。 [4]
+</p>
+<p>Facebook用戶「劉留流」亦於同日發佈相似影片，宣稱片段為「三個殺人犯的母親公開視頻」。 [5] 以上帖文合共獲得646次讚好、554個留言及81次分享。
+</p>
+<p>Threads用戶「Real Moonlight Show🌙」於12月7日發佈相似影片，宣稱幾位襲擊梁傑財的犯人家屬公開發表聲明，但「沒人對死者道歉」。 [6] 帖文獲得347次讚好、59個留言、192次分享及逾4萬次瀏覽。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F1-1.png&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F2-1.png&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F3-1.png&q=75"/>
+</p>
+<p>圖1-3：Facebook用戶「李德明」、「劉留流」和Threads用戶「Real Moonlight Show🌙」帖文截圖。
+</p>
+<p>Facebook用戶「李德明」發佈的影片右上角顯示「@邢说」的微博浮水印，在微博搜尋「邢说」可見同名用戶，惟該用戶在2026年11月25日至12月9日發佈的內容中並無網傳影片。 [7] Facebook用戶「劉留流」發佈的影片最後顯示Instagram標誌及帳號「@lisaroznertv」，在Instagram搜尋該帳號可見用戶「Lisa Rozner」，該用戶於2026年12月3日發佈同一女子發言的片段，該片段畫面更為清晰而且並未配上中文字幕。 [8]
+</p>
+<p>帖文指15歲少年奧馬里·哈雷爾（Omari Harrell）早前因涉及持械搶劫案被捕，隨後在11月28日於紐約一間青少年勞教中心羈留期間死亡，哈雷爾的母親卡米卡·波普（Kameeka Pope）計劃對市政府提起2500萬美元的訴訟。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F4-1.png&q=75"/>
+</p>
+<p align="center"><em>圖4：Instagram用戶「Lisa Rozner」帖文截圖。</em>
+</p>
+<p>在Google搜尋「Omari Harrell Kameeka Pope」，可找到《美國廣播公司》（ABC）紐約電視台第7頻道於12月3日的相關報導。 [9,10] 「Lisa Rozner」的Instagram檔案簡介顯示為紐約《CBS新聞》的從業員，將搜尋結果限制在《CBS新聞》網站，可見同名記者於2026年12月2日撰寫的報導。 [11,12]
+</p>
+<p>以上兩篇報導顯示，2026年11月28日，15歲少年哈雷爾在布魯克林的一間青少年勞教中心死亡，其母親波普表示計劃控告紐約市政府索償。事發前一星期，哈雷爾遭刺傷在醫院接受治療，隨後因涉嫌持械搶劫案被警方拘捕。2026年12月2日，波普在記者會上表示，兒子的生命很重要，其錯誤不會令他較不值得受到保護、獲得同情或擁有將來，並強調他只是個孩子。 [13]
+</p>
+<p>《CBS紐約》的YouTube頻道發佈於12月3日的影片，第17秒起波普在記者會上的發言內容、場景及周邊人物與網傳片段一致。 [14]
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FYouTube-CBS-New-York-1.png&q=75"/>
+</p>
+<p align="center"><em>圖5：YouTube頻道「CBS New York」影片截圖。</em>
+</p>
+<p>《法新社》（AFP）發佈事實查核報告，判定網傳的母親哭泣片段與梁傑財案件無關，實際顯示另一案件中死者哈雷爾的母親。 [15]
+</p>
+<p>2026年11月25日，華裔廚師梁傑財（Jacky Liang）在美國紐約遭到三名青少年襲擊後死亡，案件引起多地悼念活動及示威。
+</p>
+<p>其後網上流傳一名女子在台前哭泣並發言的影片，字幕顯示發言內容為替兒子求情、要求對案件展開徹底調查。有帖文宣稱影片為梁傑財案疑犯家屬公開發表聲明。
+</p>
+<p>經查證，網傳影片內容為另一事件，片中發言女子的兒子在青少年勞教中心羈留期間死亡。
+</p>
+<p>網傳帖文挪用無關事件片段，錯誤描述影片。
+</p>]]></content>
+    <link href="https://www.factchecklab.org/20261230/"/>
+    <summary>網上流傳一段被指為「梁傑財案疑犯家屬發表聲明」的影片，實際上挪用另一宗無關案件的死者家屬發言片段。</summary>
+    <category term="事實查核報告"/>
+    <published>2026-12-30T15:51:31+00:00</published>
+  </entry>
   <entry>
     <id>https://www.factchecklab.org/20261220/</id>
     <title>網傳帖文虛構、扭曲黃仁勳受美國國會質詢內容</title>
@@ -1272,7 +1410,7 @@
   <entry>
     <id>https://www.factchecklab.org/20261020-2/</id>
     <title>網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究</title>
-    <updated>2026-12-21T11:18:18.940798+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -1311,6 +1449,8 @@
 <p>有關圖片出自2023年刊登於期刊《自然-光子學》的研究，該研究採用新方法把兩個糾纏的光子的波函數以視覺呈現。網傳圖片可見於該論文後段，研究人員以太極圖形狀的來源作為例子，示範如何重構圖像。
 </p>
 <p>太極圖為研究人員的選擇，並非在實驗中觀察到量子糾纏的畫面。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20261020-2/"/>
     <summary>網上流傳帖文，宣稱科學家以實驗數據重建兩個光子的量子狀態，呈現出來的影像看起來像太極圖。根據有關研究，該圖像為研究人員的選擇，目的是示範技術應用。</summary>
@@ -1320,7 +1460,7 @@
   <entry>
     <id>https://www.factchecklab.org/20261020/</id>
     <title>網傳帖文宣稱「俄羅斯鼠疫已傳至中國」惟挪用無關抖音影片</title>
-    <updated>2026-12-21T11:18:18.940798+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -1383,6 +1523,8 @@
 <p>隨後網路流傳影片，顯示一名女子在列車上身體僵直抽搐的影片，片中文字宣稱俄羅斯鼠疫已傳至中國。
 </p>
 <p>經查核，網傳影片源自一段2026年5月2日發佈的抖音影片，影片中女子當時在火車上扮演喪屍，與10月的鼠疫事件無關。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20261020/"/>
     <summary>2026年10月，網路流傳影片，顯示一名女子在列車上身體僵直抽搐的影片，片中文字宣稱俄羅斯鼠疫已傳至中國。然而該影片實際上源自一段在5月發佈的抖音影片，片中女子扮喪屍。</summary>
@@ -1392,7 +1534,7 @@
   <entry>
     <id>https://www.factchecklab.org/20261020-3/</id>
     <title>網傳「莫斯科機場陷入混亂」影片實為烏克蘭攻擊所致</title>
-    <updated>2026-12-21T11:18:18.940798+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -1443,6 +1585,8 @@
 <p>其後網上流傳一段人潮擁擠的影片，帖文聲稱莫斯科機場因為鼠疫陷入混亂。
 </p>
 <p>經查核，網傳影片攝於2026年10月的莫斯科伏努科沃機場。當時烏克蘭無人機和氣球襲擊莫斯科，伏努科沃機場因航班限制措施而引發人群聚集。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20261020-3/"/>
     <summary>2026年10月，有社交媒體帳戶貼出影片，聲稱莫斯科機場因為鼠疫陷入混亂。惟有關影片實際上是因為烏克蘭襲擊莫斯科，引起航班限制及機場有人群聚集。</summary>
@@ -1452,7 +1596,7 @@
   <entry>
     <id>https://www.factchecklab.org/20261020-4/</id>
     <title>網傳「法國暴動現場書店老闆喝咖啡」圖片源自AI生成影片</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -1505,6 +1649,8 @@
 <p>經搜尋可發現，圖片源自發佈AI生成影片的Facebook專頁「Hkaiguy」，該專頁發佈影片時註明為AI內容。該專頁在介紹註明製作AI迷因，其他影片亦有註明為AI內容。
 </p>
 <p>網傳圖片為AI生成影片截圖，並非真實影像。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20261020-4/"/>
     <summary>2026年10月18日，社交媒體流傳圖片，顯示一名男子坐在書店前喝咖啡，有帖文宣稱男子為書店老闆，在暴動現場表現輕鬆，惟圖片源自一段AI生成影片。</summary>
@@ -1514,7 +1660,7 @@
   <entry>
     <id>https://www.factchecklab.org/20261019/</id>
     <title>網傳帖文稱「俄國強制為伊爾庫茨克乘客量體溫」，惟所用影片攝於泰國往莫斯科航班</title>
-    <updated>2026-12-21T11:18:18.940798+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -1589,6 +1735,8 @@
 <p>隨後網路流傳帖文及影片，宣稱俄羅斯強制為從伊爾庫茨克飛抵莫斯科的乘客量體溫，以篩查鼠疫。
 </p>
 <p>經查核，網傳影片源自2026年10月5日發佈的Instagram影片，拍攝於俄航航班「AFL273」，出發地為泰國曼谷而非伊爾庫茨克。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20261019/"/>
     <summary>網上流傳一段機上拍攝的影片，有帖文稱為俄羅斯對伊爾庫茨克的乘客進行強制體溫檢測，以篩查鼠疫，惟影片拍攝於從泰國曼谷出發的航班。</summary>
@@ -1598,7 +1746,7 @@
   <entry>
     <id>https://www.factchecklab.org/20261018/</id>
     <title>網傳「梅拉尼婭拒與習近平握手」影片抽離脈絡，略去二人早前握手畫面</title>
-    <updated>2026-12-30T15:50:27.982516+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -1651,6 +1799,8 @@
 <p>根據完整新聞影片，特朗普和梅拉尼婭跟習近平和彭麗媛分別握手，網傳影片僅顯示其後畫面。
 </p>
 <p>網傳片段略去早前雙方互相握手的畫面，抽離原有脈絡，令人認為梅拉尼婭拒絕與習近平握手，屬誤導內容。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20261018/"/>
     <summary>2026年9月習近平訪美後，網上流傳「美國第一夫人梅拉尼婭拒與習近平握手」的影片，實際上略去了較早前兩人握手的片段。</summary>
@@ -1772,7 +1922,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260920-2/</id>
     <title>網傳「流浪狗聚集獨居老人門前」屬虛構故事，相關圖片為AI生成</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -1829,6 +1979,8 @@
 <p>將網傳圖片上傳至OpenAI檢測，結果顯示存在SynthID浮水印，圖片以OpenAI工具生成。
 </p>
 <p>搜尋帖文關鍵字並無任何相關報導，網傳說法屬虛構故事。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260920-2/"/>
     <summary>網傳帖文稱有一大群狗聚集於曾投餵流浪狗的獨居老人門前，惟有關圖片源自大量創作類似題材的TikTok用戶，圖片為AI生成，故事純屬虛構。</summary>
@@ -1928,7 +2080,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260920-5/</id>
     <title>無證據顯示網傳「教授不滿學生用AI答問題大叫」影片為真實課堂記錄</title>
-    <updated>2026-12-30T01:01:47.820485+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -1993,6 +2145,8 @@
 <p>有事實查核機構曾查核類似的「教授因學生使用AI工具崩潰」影片，指出影片為AI生成並懷疑用作宣傳片中提及的另一AI產品。
 </p>
 <p>綜合以上資料判斷，無證據顯示網傳影片為真實課堂記錄，而且影片或為行銷影片。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260920-5/"/>
     <summary>網上流傳影片，宣稱一名教授不滿學生用AI回答問題而大叫。然而無證據顯示網傳影片為真實課堂記錄，而且影片源頭與片中提及的AI產品有關。</summary>
@@ -2002,7 +2156,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260920-3/</id>
     <title>保健品網店錯誤宣稱維他命B12為「劇毒」，惟錯誤解讀研究及未考慮劑量</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -2059,6 +2213,8 @@
 <p>翻查資料，維他命B12的氰化物含量遠低於安全攝取量，正常服用不會中毒。有關說法非首次流傳，過往曾有事實查核機構指出錯誤。
 </p>
 <p>「Dr. K 保健專科」錯誤解讀研究，以及未有考慮劑量而誇大風險，影片屬錯誤內容。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260920-3/"/>
     <summary>網店「Dr. K 保健專科」發佈影片，宣稱維他命B12「同『劇毒山埃』扯上關係」，惟其兩個理由分別錯誤解讀研究及未考慮劑量。</summary>
@@ -2069,7 +2225,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260920/</id>
     <title>網傳帖文稱「中國男子機上打人，全家被取消簽證遣返」惟挪用另一事件舊片</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -2134,6 +2290,8 @@
 <p>《世界日報》向美國當局查詢事件並獲回覆，指社交媒體流傳訊息錯誤，影片中為與網傳說法無關的行動。
 </p>
 <p>綜合以上資料判斷，網傳帖文挪用另一事件舊片。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260920/"/>
     <summary>2026年9月，網上流傳說法指8月底一名中國男子在機上打人，抵達美國後一家被取消入境簽證及遣返。然而帖文所用的影像源自一段同年1月的抖音影片，有媒體向當局查詢亦獲回覆指網傳說法錯誤。</summary>
@@ -2246,7 +2404,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260901/</id>
     <title>網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息</title>
-    <updated>2026-12-25T14:33:33.869078+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -2317,6 +2475,8 @@
 <p>詹森亦提到「流產率82%」的說法，然而這是在2021年已流傳的錯誤訊息，當年已有多家事實查核機構指出有關數據錯誤。
 </p>
 <p>該項研究分析美國CDC收集曾接種疫苗的孕婦之數據，然而因為屬早期研究，數據收集時間不足，沒有足以推算流產比率的資訊。其後有研究分析更完整的數據，並未發現接種疫苗增加流產風險，而且有關比率遠低於82%。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260901/"/>
     <summary>2026年8月，美國參議員詹森（Ron Johnson）發佈的新聞稿重提一項2021年的錯誤訊息，宣稱一項研究的數據顯示接種COVID-19疫苗後流產率達82%。</summary>
@@ -2470,7 +2630,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260827/</id>
     <title>網傳帖文引述服用杜蟲藥治癌論文結果，惟未提研究方法限制</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -2519,6 +2679,8 @@
 <p>期刊編輯部收到投訴後宣佈，將審核研究的倫理監督文件及有關數據和醫療記錄。
 </p>
 <p>有關研究並未證實兩種藥物有效治療癌症，網傳帖文缺乏完整脈絡，容易引起誤解。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260827/"/>
     <summary>2026年8月，社交媒體流傳帖文，引用一項涉及杜蟲藥「伊維菌素」及「甲苯咪唑」的癌症研究，惟未有提及該研究的數據限制，如僅使用參加者自行匯報數據、缺乏對照組等。</summary>
@@ -2528,7 +2690,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260819-2/</id>
     <title>網傳「中國兩名男子在醫院樓頂扮演黑白無常」圖片改自英國照片</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -2585,6 +2747,8 @@
 <p>經查證，原始圖片中的事件為2026年6月，英國一名男子因扮成死神登上醫院樓頂，遭警方逮捕並被地方法院判處罰款。
 </p>
 <p>在Google和百度搜尋相關字眼，並未發現相同事件報導或其他角度拍攝的影像。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260819-2/"/>
     <summary>網上流傳中國兩名男子站在醫院樓頂扮成「黑白無常」凝視病人被捕，有關圖片實際上改自英國另一宗類似案件的照片，惟原圖為一名男子扮成死神。</summary>
@@ -2594,7 +2758,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260819/</id>
     <title>網傳「中國學生劉立軍被ICE遣返」改編自舊傳聞，說法沒有根據</title>
-    <updated>2026-12-25T12:27:35.738452+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -2639,6 +2803,8 @@
 <p>搜尋相關字眼，2026年6月至8月中期間並無任何報導或證據顯示有UCLA中國學生被遣返。
 </p>
 <p>網傳「UCLA中國學生劉立軍被ICE遣返」的說法源自較早前流傳的類似訊息，惟同樣沒有證據。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260819/"/>
     <summary>2026年8月中，社交媒體流傳「UCLA中國學生劉立軍被ICE遣返」的說法，源自較早前的類似訊息，惟同樣沒有證據。</summary>
@@ -2648,7 +2814,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260818/</id>
     <title>網傳「金正恩演講時軍官電話響」影片經AI修改</title>
-    <updated>2026-12-15T01:20:41.466672+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -2687,6 +2853,8 @@
 <p>經查核，網傳影片編輯自《法新社》2022年4月26日的新聞影片。按字幕對比同一段落，《法新社》影片中並沒有網傳影片中電話響的畫面，金正恩繼續發言。
 </p>
 <p>綜合以上資料判斷，網傳影片經編輯，軍官電話響的部分為AI生成。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260818/"/>
     <summary>網絡流傳影片，顯示在金正恩演講時身後一名軍官電話響起鈴聲，打斷金正恩發言。經查證，該影片修改了《法新社》2022年4月的新聞影片，原始影片並無相關內容。</summary>
@@ -2768,7 +2936,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260815/</id>
     <title>網傳「日本參議院女子」影片為AI生成</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -2839,6 +3007,8 @@
 <p>把影片截圖上載至OpenAI的驗證工具，其中一張顯示含有源自OpenAI的SynthID水印。
 </p>
 <p>翻查資料，日本國會於2026年7月25日休會，影片流傳時已休會逾一星期。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260815/"/>
     <summary>2026年8月初，網上流傳一段影片，顯示為日本參議院的直播，影片中有一名身材誇張的女子。該影片實際上是AI生成。</summary>
@@ -2848,7 +3018,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260731/</id>
     <title>網傳「2021年運動員猝死人數高於之前50年總和」說法並無根據，數據源頭有若干錯處</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -2903,6 +3073,8 @@
 <p>有關說法於2023年已經流傳，當時亦有多家事實查核機構發表報告，指出其錯誤。
 </p>
 <p>有研究顯示，大學運動員心臟驟停猝死的個案在20年間下降，沒有證據顯示接種疫苗後有關個案增加。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260731/"/>
     <summary>社交媒體流傳帖文，宣稱2021年運動員猝死人數高於之前50年總和，惟有關數據源自一個含若干錯誤的整理，說法亦非首次流傳。</summary>
@@ -3101,7 +3273,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260719/</id>
     <title>網傳陳穎欣宣稱「焚書坑儒最終為秦朝帶嚟社會穩定」說法屬虛構</title>
-    <updated>2026-12-25T12:27:35.738452+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -3158,6 +3330,8 @@
 <p>翻查影片，網傳圖片為陳穎欣2025年10月在立法會發言，當時陳穎欣沒有提及書店。
 </p>
 <p>網傳圖片純屬虛構，陳穎欣並無發表相關言論。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260719/"/>
     <summary>2026年7月，國安處搜查香港兩家書店並拘捕五人後，網上流傳立法會議員陳穎欣表示「焚書坑儒最終為秦朝帶嚟社會穩定」，惟說法純屬虛構。</summary>
@@ -3167,7 +3341,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260718/</id>
     <title>網傳「夏蘭特被鏡中自己嚇到」影片經AI換臉，原為中國男子搞笑片段</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -3220,6 +3394,8 @@
 <p>網傳影片中夏蘭特穿著球衣的若干設計細節與實際情況不符。
 </p>
 <p>原始片段源自抖音用戶「小四！」2026年6月16日的影片，片中主角實為另一男子。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260718/"/>
     <summary>網上流傳一段影片，顯示挪威足球員夏蘭特（Erling Haaland）吃飯時被鏡中自己嚇到。經查證，該影片經AI換臉，原為搞笑影片。</summary>
@@ -3311,7 +3487,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260713/</id>
     <title>網傳「天上現紅激光」影片於委內瑞拉地震前流傳，源自大量發佈類似片段TikTok用戶</title>
-    <updated>2026-12-25T14:33:33.869078+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -3380,6 +3556,8 @@
 <p>經查核，網傳影片拼接自五段TikTok影片，有關影片於委內瑞拉地震前發佈。影片均沒有註明出處或拍攝地點，Factcheck Lab無法確認影片是否真實。
 </p>
 <p>網傳影片亦曾被用作錯誤宣稱顯示「以色列上空出現不明物體，伊朗可能藏有秘密武器」。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260713/"/>
     <summary>2026年6月委內瑞拉地震後，社交媒體流傳影片，宣稱拍到當地震前出現紅色激光掃過地面。惟有關影片於地震前已流傳，源自一個TikTok帳戶，亦缺乏出處。</summary>
@@ -3449,7 +3627,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260630-2/</id>
     <title>網傳白宮發言人錯誤比較特朗普及拜登任內失業率，惟說法純屬虛構</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -3484,6 +3662,8 @@
 <p>2026年6月，社交媒體流傳帖文，宣稱白宮發言人萊維特錯誤比較特朗普及拜登任內的失業率。有關帖文指萊維特稱特朗普任內的失業率為「歷史新低4.3%」，拜登當政時相關數字則為「超糟糕的3.4%」。
 </p>
 <p>網傳說法最早可見於一則X帖文，惟並無任何出處。搜尋相關字眼，並無發現任何報導顯示萊維特曾發表類似言論。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260630-2/"/>
     <summary>2026年6月，社交媒體流傳帖文，宣稱白宮發言人萊維特錯誤比較特朗普及拜登任內的失業率，惟說法純屬虛構。</summary>
@@ -3493,7 +3673,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260630/</id>
     <title>網傳帖文稱「加拿大將《聖經》定為犯罪」與相關法案條文不符</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -3532,6 +3712,8 @@
 <p>有關帖文提及的法案為加拿大《打擊仇恨法案》，這項法案修訂仇恨犯罪相關條文，其中移除「出於善意」表達「基於相信宗教經典而形成的意見」的豁免引起宗教及公民團體關注。
 </p>
 <p>翻查法案內容，該法案並未把《聖經》「定為犯罪」，單純引用《聖經》亦不屬於法案定義的仇恨言論。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260630/"/>
     <summary>2026年3月底，網上流傳帖文宣稱加拿大「將《聖經》定為犯罪」，並指在公開場合引用《聖經》亦可能被起訴，惟有關說法與相關法案條文不符。</summary>
@@ -3609,7 +3791,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260620-2/</id>
     <title>網傳「蓋茨資助蜱蟲研究引致美國蜱蟲數量大增」並無根據</title>
-    <updated>2026-12-25T14:33:33.869078+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -3664,6 +3846,8 @@
 <p>無證據顯示該項計劃及研究在美國進行，而且涉及的蜱蟲品種不同。
 </p>
 <p>多家事實查核機構亦曾查核相關說法，並判斷為錯誤。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260620-2/"/>
     <summary>社交媒體流傳說法，宣稱蓋茨資助的研究導致美國蜱蟲數量大增，並引致不少人患上對紅肉過敏的症狀。翻查資料，有關研究涉及的牛蜱與引發相關症狀的蜱蟲品種不同，而且無證據顯示該項計劃及研究在美國進行。</summary>
@@ -3673,7 +3857,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260620/</id>
     <title>2026年韓國選舉引發抗議，有帖文誤配2019年集會影片</title>
-    <updated>2026-12-25T14:33:33.869078+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -3734,6 +3918,8 @@
 <p>其後網上流傳一段大量人群在街道聚集的影片，帖文聲稱李在明政府選舉舞弊，引發韓國民眾示威抗議。
 </p>
 <p>網傳片段實際顯示2019年10月9日，韓國民眾在首爾光化門舉行大規模集會，呼籲罷免時任法務部長官曹國並要求總統文在寅辭職。影片與2026年韓國地方選舉後的事件無關。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260620/"/>
     <summary>2026年6月，韓國地方選舉部分票站選票不足導致選民無法投票，引發爭議和示威。其後網上流傳一段大量人群在街道聚集的影片，惟該影片實為2019年的集會影片。</summary>
@@ -3875,7 +4061,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260615/</id>
     <title>網傳韓國「步槍對著人民」片段攝於2024年戒嚴期間，非2026年選舉後事件</title>
-    <updated>2026-12-25T14:33:33.869078+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -3914,6 +4100,8 @@
 <p>經查證，影片拍攝於2024年12月，為時任總統尹錫悅宣佈戒嚴期間，當時在野黨發言人阻止軍隊進入國會的片段。
 </p>
 <p>影片與2026年韓國地方選舉後的事件無關。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260615/"/>
     <summary>2026年6月，韓國舉行地方選舉，有票站選票不足引發質疑及抗議。其後網上流傳一段影片，顯示一名女子握住軍人的步槍，惟影片拍攝於2024年12月時任總統尹錫悅宣佈戒嚴期間。</summary>
@@ -4939,7 +5127,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260420/</id>
     <title>網傳「男子接住墮樓嬰兒反被告」影片使用AI生成片段，挪用無關審訊畫面</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -5028,6 +5216,8 @@
 <p>逆向搜尋影片中的男子、母親及法官，可發現為不同真實案件中的被告及法官，與網傳影片內容無關。
 </p>
 <p>綜合以上資料判斷，網傳影片中的「男子接住墮樓嬰兒」片段為AI生成，審訊畫面亦可能由AI模型挪用真實片段生成。網傳影片內容並非真實發生過的事件。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260420/"/>
     <summary>網傳影片宣稱「男子接住墮樓嬰兒反被告」，惟查無此事。有關事件影片為AI生成，審訊畫面亦可能由AI模型挪用真實片段生成。</summary>
@@ -5281,7 +5471,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260401/</id>
     <title>西班牙25歲女子安樂死，網傳「2022年受未成年移民性侵」與其親身說法不符</title>
-    <updated>2026-12-25T14:33:33.869078+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -5347,6 +5537,8 @@
 </p>
 <p>綜合以上資料，網傳說法並無根據，與她受訪提及的說法以及有關記錄不符。
 </p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
+</p>
 <p>a. Factcheck Lab使用MediaVault備份部分平台上的資訊，惟MediaVault過去一段時間並不穩定，未必能提供備份網頁。在本文發表後十日，Factcheck Lab才收到其中一段 YouTube影片已備份的通知。資料來源第21項補上MediaVault備份網頁連結。（更新時間：2026-04-13 12:22）
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260401/"/>
@@ -5358,7 +5550,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260331-2/</id>
     <title>網傳截圖錯誤宣稱通貝里登船前往古巴</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -5414,6 +5606,8 @@
 </p>
 <p>綜合以上資料判斷，網傳截圖及相關帖文部分錯誤。
 </p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
+</p>
 <p>a. Factcheck Lab使用MediaVault備份部分平台上的資訊，惟MediaVault過去一段時間並不穩定，未必能提供備份網頁。在本文發表後十日，Factcheck Lab才收到其中一段 YouTube影片已備份的通知。資料來源第13項補上MediaVault備份網頁連結。（更新時間：2026-04-13 12:26）
 </p>]]></content>
     <link href="https://www.factchecklab.org/20260331-2/"/>
@@ -5424,7 +5618,7 @@
   <entry>
     <id>https://www.factchecklab.org/20260331/</id>
     <title>網傳「印度陸軍參謀長承認向美國透露伊朗軍艦情報」影片發言與原片不符</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-30T16:29:18.863568+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -5479,6 +5673,8 @@
 <p>《法新社》（AFP）的事實查核報告將網傳片段判定為經AI篡改的深偽影片。
 </p>
 <p>網傳片段中的發言與原始影片不符，並非真實影像。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"/>
 </p>
 <p>使用 Google Gemini 輸入[11]中的YouTube連結及指令「提供這部影片帶有標點符號的完整英文逐字稿」，以下為生成結果。注意人工智能生成內容可能出錯，僅用作參考。
 </p>]]></content>
@@ -6627,154 +6823,5 @@
     <category term="事實查核報告"/>
     <category term="更新或更正"/>
     <published>2026-02-15T15:58:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.factchecklab.org/20260213/</id>
-    <title>網傳「上海外灘無人機表演出現中華民國旗」影片為AI生成</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
-    <author>
-      <name>kayue</name>
-    </author>
-    <content type="html"><![CDATA[<p>2026年1月23日，Threads用戶「Allen(Allen 热评)」發文稱「上海外滩无人机表演惊现台湾国旗🇹🇼🇹🇼」，並附上三張夜空出現中華民國國旗的圖片。帖文獲得5,689個讚好、276個留言、150次分享及超過23萬次瀏覽。[1]
-</p>
-<p>X（前稱Twitter）用戶「Lujun Quan」於2026年1月22日發佈影片版本並作相同宣稱，片段上方顯示一行經過裁剪的黃色文字。帖文獲得4,198個表情反應、557個留言、412次轉發分享、352次收藏以及94.6萬次查看。[2]
-</p>
-<p>Instagram用户「lilylily」和Facebook用戶「自由中國」亦於2026年1月發佈相同內容的影片並作相同宣稱。以上帖文共獲得17個讚好及2個留言。[3,4]
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F1.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F2.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F3.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F4.png&q=75"/>
-</p>
-<p>圖1-4：Threads用戶「Allen(Allen 热评)」、X用戶「Lujun Quan」、Instagram用户「lilylily」和Facebook用戶「自由中國」帖文截圖。
-</p>
-<p>上述帖文均未註明出處。觀察網傳影片可發現若干可疑細節，包括：
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F5.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F6.png&q=75"/>
-</p>
-<p>圖5-6：網傳影片截圖（紅框為Factcheck Lab所加）。
-</p>
-<p>使用Google地圖搜尋上海外灘的實景圖，其中多個用戶於2026年1月上傳的相似角度照片中，均有一安裝有大型屏幕的建築物，但網傳片段中並不存在。 [5-7] 使用Google地圖瀏覽附近地點，可發現該建築物為2021年對外開放的浦東美術館。 [8,9]
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F7.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F8.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F9.png&q=75"/>
-</p>
-<p>圖7-9：Google用戶「Chan jy」、「Tuấn Nguyễn」上傳的照片截圖（紅框為Factcheck Lab所加）和網傳影片截圖。
-</p>
-<p>網傳影片右側顯示的讚好、評論和分享等按鈕與YouTube手機應用程式相似。使用Google逆向搜尋網傳片段截圖，可發現最早結果為YouTube頻道「台灣小師妹」發佈於2026年1月18日的影片，該影片畫面更加完整。 [10] 「台灣小師妹」的頭像照片與網傳片段左下角被剪裁處顯示的一致，可確定網傳影片為「台灣小師妹」YouTube影片的螢幕翻攝片段。惟「台灣小師妹」片段被YouTube標註為「變造或合成的內容」，即聲音或影像經過大幅編輯或為數碼生成。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F10.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F11.png&q=75"/>
-</p>
-<p>圖10-11：網傳影片截圖局部（經Factcheck Lab剪裁及放大）和YouTube頻道「台灣小師妹」主頁截圖。
-</p>
-<p>瀏覽「台灣小師妹」過往發佈內容，多段影片均被YouTube標註為變造或合成的內容，其中包括兩段女子在北京天安門揮舞中華民國旗後被捕的短片。 [11-13] Factcheck Lab曾於2026年1月發佈查核報告，判定其為AI生成短片。 [14] 「台灣小師妹」應為發佈AI生成影像的用戶，並非可信來源。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F12.png&q=75"/>
-</p>
-<p align="center"><em>圖12：YouTube頻道「台灣小師妹」影片截圖。</em>
-</p>
-<p>使用Google和百度搜尋關鍵詞「上海 外灘 無人機」，並未發現2026年1月上海外灘出現相同無人機表演的報導或其他角度拍攝的片段。 [15]
-</p>
-<p>綜上所述，網傳影片為AI生成短片，並非真實畫面。
-</p>
-<p>2026年1月，社交媒體流傳一段夜空出現中華民國國旗的影片，有關帖文稱片段顯示上海外灘無人機表演。
-</p>
-<p>經查證，網傳影片中的建築物環境與上海外灘真實夜景不同。
-</p>
-<p>發佈影片的用戶亦有多段應為AI生成的影片，並非可信來源。
-</p>
-<p>搜尋相關關鍵詞，並未發現報道或其他現場片段。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Ffavicon2-2.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2020%2F06%2FLight-White-Horizontal-FB.png&q=75"/>
-</p>]]></content>
-    <link href="https://www.factchecklab.org/20260213/"/>
-    <summary>社交媒體流傳一段夜空出現中華民國國旗的影片，有關帖文稱片段顯示上海外灘無人機表演，惟實際上是以人工智能生成。</summary>
-    <category term="事實查核報告"/>
-    <category term="AI生成影片"/>
-    <published>2026-02-13T02:01:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.factchecklab.org/20260131/</id>
-    <title>網上流傳明尼蘇達被槍殺男子錯誤照片，分別為改圖及他人相片</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
-    <author>
-      <name>kayue</name>
-    </author>
-    <content type="html"><![CDATA[<p>2026年1月，美國明尼亞波利斯市37歲男子普雷蒂（Alex Pretti）被邊境巡邏隊探員擊斃。其後網上流傳關於他的錯誤訊息及照片。
-</p>
-<p>2026年1月24日，美國明尼蘇達州明尼亞波利斯市（Minneapolis）37歲男子普雷蒂（Alex Pretti）被美國邊境巡邏隊（Border Patrol）探員擊斃。 [1,2] 根據《紐約時報》就現場影片的分析，事發前普雷蒂手持電話拍攝，嘗試分隔開現場探員及市民，然後被多名探員制服及按在地上，有探員於短時間內向他開了最少十槍。 [3]
-</p>
-<p>1月27日，Facebook專頁「曹長青」發佈帖文，宣稱普雷蒂「穿戴女人衣服，奇裝異服，展示心裡變態」並附上兩張圖片。在該兩張圖片中，除了普雷蒂的相片外亦有兩張照片，兩張照片的主角同樣身穿短裙及臉上有鬍鬚。帖文獲得414個表情反應、41個留言及74次分享。 [4]
-</p>
-<p>1月28日，Facebook用戶「Richard R Liszt」發文宣稱任職護士的普雷蒂因不當行為被解僱，並附上三張圖片。第一張圖片上除有兩張普雷蒂的照片外，亦附有一張照片中人身穿粉紅色裙、頭戴皇冠的照片，下方有一句英文宣稱「醫院總監」開腔指，前職員普雷蒂三個月前在多項不當行為的投訴下被解僱。而在另外兩張圖片中，除普雷蒂的相片外，亦有兩張照片，與「曹長青」帖文附圖顯示的照片相同。「Richard R Liszt」的帖文隱藏了表情反應數量，經Factcheck Lab手動點算為206個，以及有101個留言和19次分享。 [5]
-</p>
-<p>Threads用戶「richard chumsley」發佈了跟「Richard R Liszt」帖文相同的文字，以及其中兩張圖片，兩則帖文的發佈時間相同。帖文獲得50個讚好、23個留言、9次轉發及3,348次瀏覽。 [6]
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FFacebook----.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FFacebook-Richard-R-Liszt.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FThreads-richard_chumsley.png&q=75"/>
-</p>
-<p>圖1-3：Facebook專頁「曹長青」、用戶「Richard R Liszt」及Threads用戶「richard chumsley」帖文截圖。
-</p>
-<p>Facebook用戶「Richard R Liszt」的帖文附圖中（見圖2），展示了三張與普雷蒂照片並置的照片，照片中人分別身穿粉紅色裙、黑白間條上衣和黑色短裙，以及灰色短裙和彩色假髮（或染髮），以下分別稱為照片一、照片二及照片三。
-</p>
-<p>在Google逆向搜尋「Richard R Liszt」首張附圖（即包含照片一的圖片），可發現事實查核機構Lead Stories的查核報告，表示照片一中並非普雷蒂，而是實況節目《fishtank》的其中一名創作者泰勒（Ben Taylor）。該查核報告表示圖片經過修改，人物的粉紅色連衣裙與皇冠為後期添加，照片中的背景出自《Fishtank》第二季拍攝場地。 [7]
-</p>
-<p>在Google搜尋「Ben Taylor Alex Pretti」，可找到《法新社》（AFP）的事實查核報告，該報告描述照片一為捏造圖像（fabricated image），並提供更多證據。 [8] 報告指出，照片一可見於2024年11月6日一則X帖文，帖文稱照片中人為「Ben」並加上標籤「#fishtanklive」。 [9]
-</p>
-<p>《法新社》亦指出《fishtank》第二季第二集的拍攝場地（見圖5）與照片一背景相同。 [10]
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FX-StonedCloud.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FYouTube-fishtank---S2E02-MADHOUSE-59-14.png&q=75"/>
-</p>
-<p>圖4-5：X用戶「StonedCloud」帖文及《fishtank》影片截圖。
-</p>
-<p>《法新社》的查核報告亦有查核照片二及照片三，並指照片中人為自稱「安提法」（Antifa，反法西斯運動）成員華格拿（Kyle Wagner）。該查核報告指照片二應來自華格拿已刪除的Instagram帳戶，而照片三可見於Lead Stories相關查核報告中的Facebook帖文截圖，該帖文發佈於2022年7月，現時已無法查閱。 [11] 《法新社》聯絡了截圖顯示的照片攝影師，並獲回覆華格拿為照片中人。 [12]
-</p>
-<p>在Google搜尋「Kyle Wagner」的新聞報導，可找到《路透社》（Reuters）的事實查核報告。 [13] 該查核報告指出，照片二由華格拿於2024年9月在Instagram發佈，雖然該帳戶已現刪除，《路透社》提供了備份網頁連結。 [14]
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FInstagram-kaos.follows-perma.cc.jpg&q=75"/>
-</p>
-<p align="center"><em>圖6：Instagram用戶「kaos.follow」帖文Perma.cc備份網頁截圖。</em>
-</p>
-<p>《路透社》的查核報告亦指出圖片三來自華格拿的Facebook帳戶，發佈於2022年7月。 [15] 對比《路透社》提供的備份網頁內容（見圖7）以及Lead Stories查核報告中的截圖（見圖8），可見兩者吻合。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FFacebook-Kyle-Wagner-perma.cc.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FScreen-Shot-2026-01-26-at-12.31.14-PM-thumb-900xauto-3177447.png&q=75"/>
-</p>
-<p>圖7-8：Facebook用戶「Kyle Wagner」帖文permca.cc備份網頁截圖及Lead Stories提供截圖。
-</p>
-<p>在Google搜尋「Richard R Liszt」帖文附圖中的英文句子，可發現事實查核機構Snopes.com的查核報告，指出宣稱普雷蒂因不當行為被解僱的說法錯誤。該查核報告提到，有關文章引述的「Dr. Elena Vasquez」（與「Richard R Liszt」帖文提及的「艾蓮娜·瓦斯奎茲博士」吻合）並不存在，而且文章含有多處錯誤，例如宣稱普雷蒂為42歲（實為37歲）及「未有回應」（has not responded to requests for comment）。 [16,17]
-</p>
-<p>搜尋結果亦可見《BBC》的事實查核報告，表示宣稱「普雷蒂被解僱」的文章可能以人工智能生成。《BBC》提到根據美國參議院退伍軍人事務委員會（US Senate Veterans’ Affairs Committee）一名成員的聲明，普雷蒂受僱於明尼亞波尼斯市的退伍軍人醫院。 [18]
-</p>
-<p>綜合以上資料，網傳帖文中的照片一、照片二及照片三均非普雷蒂，宣稱普雷蒂因不當行為被醫院解僱的說法亦屬錯誤。
-</p>
-<p>2026年1月24日，美國明尼蘇達州明尼亞波利斯市（Minneapolis）37歲男子普雷蒂（Alex Pretti）被美國邊境巡邏隊探員擊斃。
-</p>
-<p>其後社交媒體流傳帖文，宣稱普雷蒂「穿戴女人衣服」及附上照片。另有帖文宣稱任職護士的普雷蒂因不當行為被解僱，同樣附上類似照片，顯示為一名男子身穿女裝。
-</p>
-<p>多家事實查核機構指出，三張有關照片中均非普雷蒂。而宣稱普雷蒂被解僱的文章引述不存在的人，並有多處錯誤。
-</p>]]></content>
-    <link href="https://www.factchecklab.org/20260131/"/>
-    <summary>2026年1月，美國明尼亞波利斯市37歲男子普雷蒂（Alex Pretti）被邊境巡邏隊探員擊斃。其後網上流傳關於他的錯誤訊息及照片。</summary>
-    <category term="事實查核報告"/>
-    <published>2026-01-31T15:37:57+00:00</published>
   </entry>
 </feed>

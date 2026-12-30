@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-30T14:27:46+00:00</updated>
+  <updated>2026-12-30T16:18:48+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/snapchat-settlement-us-states-teen-child-addiction/107546614</id>
+    <title>Snapchat reaches $770m settlement over teen addiction claims</title>
+    <updated>2026-12-30T16:18:48+00:00</updated>
+    <content type="html"><![CDATA[<p>Thirty-eight US states accuse the social media platform's parent company of designing the app to be addictive to young people and misleading the public about its safety.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/snapchat-settlement-us-states-teen-child-addiction/107546614"/>
+    <summary>Thirty-eight US states accuse the social media platform's parent company of designing the app to be addictive to young people and misleading the public about its safety.</summary>
+    <category term="Social Media"/>
+    <category term="Internet"/>
+    <published>2026-12-30T16:18:48+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/meta-ai-chief-alexandr-wang-uses-ableist-slur-/107546568</id>
     <title>Meta AI chief apologises for calling humans 'stupid' and using ableist slur</title>
@@ -38,7 +50,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466</id>
-    <title>Russian strikes Ukraine ahead of New Year truce as prisoner swap held</title>
+    <title>Russia pummels Ukraine ahead of New Year truce as prisoner swap held</title>
     <updated>2026-12-30T12:46:29+00:00</updated>
     <content type="html"><![CDATA[<p>The attacks mainly targeted energy infrastructure, part of what Kyiv says is a deliberate Russian campaign to harm civilians in the depth of winter.
 </p>]]></content>
@@ -350,20 +362,5 @@
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-30T04:27:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/police-investigate-antisemitic-graffiti-spray-painted-newcastle/107544950</id>
-    <title>Police condemn antisemitic graffiti sprayed in Newcastle's CBD</title>
-    <updated>2026-12-30T03:53:50+00:00</updated>
-    <author>
-      <name>Ben Clifford and Piper Duffy</name>
-    </author>
-    <content type="html"><![CDATA[<p>Antisemitic graffiti has been spray-painted at some of Newcastle's most popular destinations, including Nobbys Breakwall.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/police-investigate-antisemitic-graffiti-spray-painted-newcastle/107544950"/>
-    <summary>Antisemitic graffiti has been spray-painted at some of Newcastle's most popular destinations, including Nobbys Breakwall.</summary>
-    <category term="Religious Discrimination"/>
-    <category term="Police"/>
-    <published>2026-12-30T03:53:50+00:00</published>
   </entry>
 </feed>

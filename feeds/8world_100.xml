@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.8world.com/</id>
   <title>8world 新傳媒中文新聞</title>
-  <updated>2026-12-30T23:24:21+08:00</updated>
+  <updated>2026-12-30T23:47:37+08:00</updated>
   <author>
     <name>8world 新傳媒中文新聞</name>
   </author>
@@ -11,9 +11,39 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.8world.com.ico</icon>
   <subtitle>8world 新傳媒中文新聞 自動轉載 ─ 授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾</subtitle>
   <entry>
+    <id>https://www.8world.com/singapore/thomson-medical-cybersecurity-incident-3385896</id>
+    <title>康生医疗资讯科技系统遭未经授权访问 院方展开调查</title>
+    <updated>2026-12-30T23:47:37+08:00</updated>
+    <author>
+      <name>8world</name>
+    </author>
+    <content type="html"><![CDATA[<p>摘要：康生医疗的资讯科技系统遭未经授权访问，院方已展开调查，以确定事件的性质及影响范围。
+</p>
+<p>院方已着手加强相关安全措施，并同有关当局密切合作。医院运作及病患护理服务均未受影响。
+</p>
+<p>院方尚未透露是否有病患资料外泄，并表示将在掌握更多信息后提供进一步消息。
+</p>
+<p>本摘要由AI辅助生成，仅供参考
+</p>
+<hr/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F25%2Fthomson_medical_centre_hospital_facade.jpg%3Fitok%3D8zf7jtL6&q=75"/>
+</p>
+<p align="center"><em>康盛医疗中心。（图：康盛医疗集团）</em>
+</p>
+<p>康生医疗的资讯科技系统遭未经授权访问，院方已展开调查，以确定事件的性质及影响范围。医院运作及病患护理服务均未受影响。康生医疗今天（30日）发文告表示，院方已着手加强相关安全措施，并通知所有相关当局，目前正同当局密切合作，处理这起事件。院方强调，严肃看待病患资料的安全，并将在掌握更多信息后，提供进一步消息。病患如有任何疑问，可拨打康生医疗热线6250 2222、通过WhatsApp联系9846 6766，或发送电邮至contact@thomsonmedical.com。院方目前尚未透露是否有病患资料外泄。
+</p>]]></content>
+    <link href="https://www.8world.com/singapore/thomson-medical-cybersecurity-incident-3385896"/>
+    <summary>康生医疗的资讯科技系统遭未经授权访问，院方已展开调查，以确定事件的性质及影响范围。医院运作及病患护理服务均未受影响。康生医疗今天（30日）发文告表示，院方已着手加强相关安全措施，并通知所有相关当局，目前正同当局密切合作，处理这起事件。院方强调，严肃看待病患资料的安全，并将在掌握更多信息后，提供进一步消息。病患如有任何疑问，可拨打康生医疗热线6250 2222、通过WhatsApp联系9846 6766，或发送电邮至contact@thomsonmedical.com。院方目前尚未透露是否有病患资料外泄。</summary>
+    <category term="网络安全"/>
+    <category term="cyber security"/>
+    <category term="康生医疗"/>
+    <category term="thosom medical"/>
+    <published>2026-12-30T23:47:37+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.8world.com/singapore/lta-on-cybersecurity-3385596</id>
     <title>陆交局吁汽车业者加强网络安全 发现可疑活动须立即通报</title>
-    <updated>2026-12-30T18:57:37+08:00</updated>
+    <updated>2026-12-30T10:57:37+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -65,7 +95,7 @@
   <entry>
     <id>https://www.8world.com/greater-china/tw-mcdonald-customer-identified-3385871</id>
     <title>不满店员更换垃圾袋怒泼饮料 男子三年前行车纠纷曝光</title>
-    <updated>2026-12-30T23:17:40+08:00</updated>
+    <updated>2026-12-30T15:17:40+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -118,7 +148,7 @@
   <entry>
     <id>https://www.8world.com/world/snow-forecast-new-year-3385886</id>
     <title>日本元旦起一周料迎间歇性降雪 部分地区或下大雪</title>
-    <updated>2026-12-30T23:24:21+08:00</updated>
+    <updated>2026-12-30T15:24:21+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -161,7 +191,7 @@
   <entry>
     <id>https://www.8world.com/singapore/singapore-courts-fake-court-summons-sent-via-whatsapp-3385796</id>
     <title>WhatsApp出现假法庭传票 法院吁公众勿打开可疑附件</title>
-    <updated>2026-12-30T22:26:09+08:00</updated>
+    <updated>2026-12-30T14:26:09+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -204,7 +234,7 @@
   <entry>
     <id>https://www.8world.com/world/trump-says-he-speaks-to-putin-about-prisoner-swap-as-russia-pounds-ukraine-3385866</id>
     <title>特朗普同普京通话 谈俄乌战争和交换战俘事宜</title>
-    <updated>2026-12-30T23:12:47+08:00</updated>
+    <updated>2026-12-30T15:12:47+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -275,28 +305,43 @@
   <entry>
     <id>https://www.8world.com/singapore/maybank-cyberattack-arose-from-weakness-in-authentication-process-3385841</id>
     <title>马来亚银行身份验证程序存漏洞 致客户资金被未经授权转走</title>
-    <updated>2026-12-30T14:47:59+00:00</updated>
+    <updated>2026-12-30T16:35:40.134902+00:00</updated>
     <author>
       <name>8world</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fmar_6498.jpg%3Fitok%3D90s7oaYA&q=75"/>
+    <content type="html"><![CDATA[<p>摘要：网络安全局和金融管理局今天（30日）发表联合文告指出，马来亚银行新加坡早前遭受网络攻击，是源自于银行自行开发的个人网上应用程序存在身份验证漏洞。
+</p>
+<p>马来亚银行已修复相关漏洞并赔偿受影响客户的损失，目前正进一步测试系统，才恢复网上银行服务。
+</p>
+<p>两家机构将与其他金融机构合作加强网络安全监控及利用人工智能辅助网络安全测试，并建议公众准备其他付款方式，以应对服务暂时中断的情况。
+</p>
+<p>本摘要由AI辅助生成，仅供参考
+</p>
+<hr/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fmar_6498.jpg%3Fitok%3D90s7oaYA&q=75"/>
 </p>
 <p>马来亚银行新加坡。（图：CNA/Marcus Mark Ramos）
 </p>
-<p>马来亚银行新加坡早前遭受网络攻击，导致超过1100名客户受影响，涉及未经授权转账的金额达22万7000元。调查发现，事件源于银行自行开发的个人网上银行应用程序存在身份验证漏洞。
+<p>马来亚银行新加坡早前遭受网络攻击，受影响的1000多名客户中，138名客户的账户出现未经授权的转账，涉及总金额达22万7000元。调查发现，事件源于银行自行开发的个人网上银行应用程序存在身份验证漏洞。
 </p>
-<p>亚洲新闻台CNA报道，网络安全局和金融管理局今天（30日）表示，调查发现，攻击者利用身份验证程序中的一个漏洞发起交易，再利用另一个漏洞绕过双重身份验证机制，完成未经授权的交易。
+<p>网络安全局和金融管理局今天（30日）发表联合文告指出，攻击者利用身份验证程序中的一个漏洞发起交易，再利用另一个漏洞绕过双重身份验证机制，完成未经授权的交易。
 </p>
 <p>双重身份验证机制原本是为了确保交易请求是由账户持有人发出的。
 </p>
 <p>当局指出，本地其他主要银行经过检查后，并未发现其网上及手机银行应用程序存在类似漏洞。
 </p>
-<p>当局表示，马来亚银行已修复相关漏洞，目前正与网络安全服务供应商合作，进一步测试系统后，才恢复网上银行服务。
+<p>当局表示，马来亚银行已修复相关漏洞，目前正与网络安全服务供应商合作，进一步测试系统后，才恢复个人网上银行服务。
 </p>
 <p>银行也已赔偿受影响客户的损失，并要求他们亲自到银行分行重设数码银行认证资料，以进一步保障账户安全。
+</p>
+<p>金管局和网络安全局表示，理解公众对近期网络安全事件的担忧，并强调金融机构有责任保障自身的系统及客户的安全。
+</p>
+<p>两家机构将继续与金融机构密切合作，通过加强安全监控及利用人工智能辅助网络安全测试等措施，应对网络威胁，及早识别和修复潜在漏洞，防止漏洞遭利用。
+</p>
+<p>当局也建议公众准备其他付款方式，包括PayNow、二维码付款、NETS扣账卡、信用卡、电子钱包或现金，以应对日常使用的数码银行或支付服务暂时中断的情况。
 </p>]]></content>
     <link href="https://www.8world.com/singapore/maybank-cyberattack-arose-from-weakness-in-authentication-process-3385841"/>
-    <summary>马来亚银行新加坡早前遭受网络攻击，导致超过1100名客户受影响，涉及未经授权转账的金额达22万7000元。调查发现，事件源于银行自行开发的个人网上银行应用程序存在身份验证漏洞。亚洲新闻台CNA报道，网络安全局和金融管理局今天（30日）表示，调查发现，攻击者利用身份验证程序中的一个漏洞发起交易，再利用另一个漏洞绕过双重身份验证机制，完成未经授权的交易。双重身份验证机制原本是为了确保交易请求是由账户持有人发出的。当局指出，本地其他主要银行经过检查后，并未发现其网上及手机银行应用程序存在类似漏洞。马来亚银行已修复漏洞并赔偿受影响客户当局表示，马来亚银行已修复相关漏洞，目前正与网络安全服务供应商合作，进一步测试系统后，才恢复网上银行服务。银行也已赔偿受影响客户的损失，并要求他们亲自到银行分行重设数码银行认证资料，以进一步保障账户安全。</summary>
+    <summary>马来亚银行新加坡早前遭受网络攻击，受影响的1000多名客户中，138名客户的账户出现未经授权的转账，涉及总金额达22万7000元。调查发现，事件源于银行自行开发的个人网上银行应用程序存在身份验证漏洞。网络安全局和金融管理局今天（30日）发表联合文告指出，攻击者利用身份验证程序中的一个漏洞发起交易，再利用另一个漏洞绕过双重身份验证机制，完成未经授权的交易。双重身份验证机制原本是为了确保交易请求是由账户持有人发出的。当局指出，本地其他主要银行经过检查后，并未发现其网上及手机银行应用程序存在类似漏洞。马来亚银行已修复漏洞并赔偿受影响客户当局表示，马来亚银行已修复相关漏洞，目前正与网络安全服务供应商合作，进一步测试系统后，才恢复个人网上银行服务。银行也已赔偿受影响客户的损失，并要求他们亲自到银行分行重设数码银行认证资料，以进一步保障账户安全。当局将加强网络安全防护 建议公众准备其他付款方式金管局和网络安全局表示，理解公众对近期网络安全事件的担忧，并强调金融机构有责任保障自身的系统及客户的安全。两家机构将继续与金融机构密切合作，通过加强安全监控及利用人工智能辅助网络安全测试等措施，应对网络威胁，及早识别和修复潜在漏洞，防止漏洞遭利用。当局也建议公众准备其他付款方式，包括PayNow、二维码付款、NETS扣账卡、信用卡、电子钱包或现金，以应对日常使用的数码银行或支付服务暂时中断的情况。</summary>
     <category term="马来亚银行"/>
     <category term="Maybank"/>
     <category term="cybersecurity"/>
@@ -563,7 +608,7 @@
   <entry>
     <id>https://www.8world.com/singapore/chai-chee-hdb-fire-3385581</id>
     <title>菜市组屋睡房失火 约20居民疏散</title>
-    <updated>2026-12-30T15:52:52.156725+00:00</updated>
+    <updated>2026-12-30T16:35:40.134902+00:00</updated>
     <author>
       <name>梁居磊</name>
     </author>
@@ -614,7 +659,7 @@
 </p>
 <p>记者在傍晚6点多抵达现场时，火势已经扑灭，但空气中弥漫着淡淡的刺鼻烟味。
 </p>
-<p>住在13楼的约瑟夫表示，火患在大约5点05分发生，民防部队在约20分钟内赶到。
+<p>住在13楼的约瑟夫表示，火患在大约傍晚5点05分发生，民防部队在5点25分左右赶到。
 </p>
 <p>“我当时正在用餐，听到嗒嗒嗒的声响，接着就嗅到很浓的汽油味。在楼下玩耍的小朋友开始大喊：失火了！失火了！失火了！”
 </p>
@@ -668,6 +713,10 @@
     <category term="fire"/>
     <category term="菜市"/>
     <category term="chai chee"/>
+    <category term="甘榜菜市"/>
+    <category term="Kampong Chai Chee"/>
+    <category term="东海岸集选区"/>
+    <category term="陈杰豪"/>
     <published>2026-12-30T18:29:22+08:00</published>
   </entry>
   <entry>
@@ -822,44 +871,6 @@
     <category term="煤气费"/>
     <category term="gas tariff"/>
     <published>2026-12-30T18:04:54+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.8world.com/singapore/lta-ban-on-caged-lorries-ferrying-workers-from-january-2027-3384686</id>
-    <title>陆交局提醒 明年元旦起禁用铁笼式罗厘载送工人</title>
-    <updated>2026-12-30T09:49:26+00:00</updated>
-    <author>
-      <name>8world</name>
-    </author>
-    <content type="html"><![CDATA[<p>摘要：陆路交通管理局提醒业者，从明年1月1日起，不得再使用铁笼式罗厘载送工人，但仍可用这类罗厘运载货物和器材。
-</p>
-<p>违例车主一旦罪成，初犯者可被判罚款最高2万元、监禁最长两年，或两者兼施。重犯者的罚款和监禁刑期上限则会加倍。
-</p>
-<p>业者如果希望继续使用罗厘的后车斗载送工人或运载货物，可拆除后车斗的铁笼，改为安装顶棚、侧栏和防雨遮盖。
-</p>
-<p>本摘要由AI辅助生成，仅供参考
-</p>
-<hr/>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F04%2Fscreenshot_2026-03-04_142311.png%3Fitok%3DYZNotuti&q=75"/>
-</p>
-<p>陆路交通管理局提醒业者，从明年1月1日起，不得再使用铁笼式罗厘载送工人，但仍可用这类罗厘运载货物和器材。（图：交通部）
-</p>
-<p>陆路交通管理局提醒业者，从明年1月1日起，不得再使用铁笼式罗厘载送工人，但仍可用这类罗厘运载货物和器材。
-</p>
-<p>陆交局今天（30日）在Facebook发文说，这项禁令旨在加强工人的交通安全，降低工人在紧急情况下受困的风险。
-</p>
-<p>违例车主一旦罪成，初犯者可被判罚款最高2万元、监禁最长两年，或两者兼施。重犯者的罚款和监禁刑期上限则分别加倍至4万元和四年。
-</p>
-<p>《8视界新闻网》，交通部高级政务部长孙雪玲今年3月在国会拨款委员会辩论部门开支预算时宣布这项禁令。
-</p>
-<p>当局当时指出，一旦发生交通事故或火患，若围栏门从外部上锁或扣上，工人可能无法及时逃生。
-</p>]]></content>
-    <link href="https://www.8world.com/singapore/lta-ban-on-caged-lorries-ferrying-workers-from-january-2027-3384686"/>
-    <summary>陆路交通管理局提醒业者，从明年1月1日起，不得再使用铁笼式罗厘载送工人，但仍可用这类罗厘运载货物和器材。陆交局今天（30日）在Facebook发文说，这项禁令旨在加强工人的交通安全，降低工人在紧急情况下受困的风险。违例车主一旦罪成，初犯者可被判罚款最高2万元、监禁最长两年，或两者兼施。重犯者的罚款和监禁刑期上限则分别加倍至4万元和四年。业者如果希望继续使用罗厘的后车斗载送工人或运载货物，可拆除后车斗的铁笼，改为安装顶棚、侧栏和防雨遮盖。《8视界新闻网》早前报道，交通部高级政务部长孙雪玲今年3月在国会拨款委员会辩论部门开支预算时宣布这项禁令。当局当时指出，一旦发生交通事故或火患，若围栏门从外部上锁或扣上，工人可能无法及时逃生。</summary>
-    <category term="陆路交通管理局"/>
-    <category term="Land Transport Authority (LTA)"/>
-    <category term="铁笼式罗厘"/>
-    <category term="caged lorries"/>
-    <published>2026-12-30T17:49:26+08:00</published>
   </entry>
   <entry>
     <id>https://www.8world.com/southeast-asia/my-taiping-leaf-bigger-than-human-3385756</id>
@@ -3305,7 +3316,7 @@
   <entry>
     <id>https://www.8world.com/food/simon-says-cafe-3385876</id>
     <title>Simon Says不多说，给你美食搭配新加坡河美景！</title>
-    <updated>2026-12-30T23:07:31+08:00</updated>
+    <updated>2026-12-30T15:07:31+00:00</updated>
     <author>
       <name>高明</name>
     </author>

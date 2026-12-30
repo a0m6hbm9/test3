@@ -1,3 +1,119 @@
+### 網傳「特朗普餵習近平吃蛋糕」影片經AI修改
+
+*2026-12-30 16:00｜kayue*
+
+2026年12月美國邁亞密舉行G20峰會後，網上流傳特朗普在會上餵習近平吃蛋糕的影片，經對比可見為AI生成內容。
+
+2026年12月，G20峰會在美國佛羅里達州邁亞密舉行，習近平與特朗普（Donald Trump，又譯川普）今年第四度碰面，隨後社交媒體流傳相關帖文。 [1]
+
+12月17日，Facebook專頁「烈大夫 • 懷藥堂」發佈帖文，宣稱特朗普在峰會現場餵習近平吃蛋糕，並附上一段8秒長的影片。影片中特朗普笑著轉身以餐匙向習近平餵蛋糕，後者張口吃下。帖文獲得超過1,000個讚好、57則留言、115次分享以及逾12.7萬次觀看。 [2]
+
+Threads用戶「超绝京城小少爷蒿蒿亲（微服私访澳洲版）」（@gsjzyyyyy）12月16日發佈帖文「什么叫这不是AI生成的」，並附上上述影片截圖。帖文獲得2,445個讚好、98則留言、1,707次分享以及逾14萬次瀏覽。 [3] Threads用戶「李家圳」（@jiazhen617）同日亦有發佈餵蛋糕影片截圖，圖片左下角顯示X用戶（前稱Twitter）「天上白玉京」（@liutx0312）帳戶名，並顯示文字「我震惊了 我以为是AI，没想到是真的」，同時顯示來「來自Lxue」。帖文獲得85個讚好、13則留言、19次分享以及約1.5萬次瀏覽。 [4]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---1-2.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---2-2.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---3-2.png&q=75"></div>
+
+圖1-3：Facebook專頁「烈大夫 • 懷藥堂」、Threads用戶「超绝京城小少爷蒿蒿亲（微服私访澳洲版）」及「李家圳」的帖文截圖。
+
+「李家圳」發佈的影片畫面左下角有X用戶「天上白玉京」（@liutx0312）帳戶名。在X搜尋「liutx0312」，找到該用戶12月16日發佈的帖文及影片。 [5] 而點擊左下角的「Lxue」，可跳轉至X用戶「Lxue」（@AvaLin88）同日稍早時候發佈的帖文及影片。 [6]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---4-2.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---5-3.png&q=75"></div>
+
+圖4及5：X用戶「天上白玉京」及「Lxue」的帖文截圖。
+
+在Google逆向搜尋網傳影片截圖，可找到YouTube頻道「shiezoli」12月16凌晨3點39分發佈的影片。 [7,8] 該影片第41秒畫面與網傳影片前段畫面相似，包括習近平的坐姿及表情，以及其左側高市早苗將鋼筆抬至臉側的動作等，但沒有餵蛋糕的畫面。另外，在「shiezoli」的影片中特朗普佩戴藍色領帶，而非網傳影片中的紅色。同時，「shiezoli」的YouTube影片縱向顯示更多畫面，而且畫面更清晰（見圖6）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---6-2.png&q=75"></div><p align="center"><em>圖6：YouTube頻道「shiezoli」影片（左）與網傳影片（右）截圖對比，由Factcheck Lab合併。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---7-2.png&q=75"></div><p align="center"><em>圖 7：YouTube頻道「shiezoli」影片截圖。</em></p>
+
+在Google逆向搜尋「shiezoli」影片截圖，可找到X用戶「Jon Michael Raasch」於12月16日凌晨2點39分發佈的影片。 [9] 該影片與「shiezoli」影片顯示的畫面一致，且為目前可見最早發佈該影片的帳戶。該X帳戶簡介顯示，拉殊（Jon Michael Raasch）為《每日郵報》（Daily Mail）駐白宮記者。 [10] 在Google搜尋「Jon Michael Raasch」亦可找到《每日郵報》的記者簡介頁面，該頁面上顯示拉殊的Twitter帳戶為X帳戶「Jon Michael Raasch」。 [11]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---8-1.png&q=75"></div><p align="center"><em>圖 8：《每日郵報》的記者簡介。</em></p>
+
+在YouTube搜尋「G20 Lunch」，可找到白宮官方YouTube頻道於12月16日發佈的影片。查看白宮影片第1分25秒至1分30秒，片中習近平與特朗普的動作與拉殊影片第1至5秒完全一致（見圖9）。由此可推斷兩條影片顯示同一場景，但屬不同拍攝角度。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---9.png&q=75"></div><p align="center"><em>圖9：拉殊影片（左）與白宮影片（右）截圖對比，由Factcheck Lab合併。</em></p>
+
+對比三段影片，網傳影片開始部分對應拉殊的影片第41秒，而拉殊影片第1秒對應白宮影片第1分25秒，因此8秒長的網傳影片與白宮影片第2分5秒至第2分13秒應為同時拍攝，但白宮影片該段顯示習近平與特朗普分別與不同人對話，沒有互動。在白宮的影片中亦可見特朗普佩戴藍色領帶，而非網傳影片中的紅色。
+
+另外，查看網傳影片可發現不合理之處，例如習近平手上的碟憑空出現，而且不自然地升起（見圖10及11）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---10-1.png&q=75"></div><p align="center"><em>圖10及11：網傳影片截圖。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---11.png&q=75"></div>
+
+綜合以上判斷，網傳影片經編輯，特朗普餵習近平蛋糕片段為AI生成。
+
+2026年12月，G20峰會在美國邁亞密舉行，習近平與特朗普再度會面。
+
+社交媒體隨後流傳帖文，宣稱有影片顯示特朗普在峰會現場餵習近平吃蛋糕。
+
+經查核，網傳影片修改自一名《每日郵報》記者12月16日在X發佈的影片。
+
+翻查該影片及拍攝於同一時間、場景的其他角度影片可見，特朗普沒有餵習近平吃蛋糕。
+
+網傳影片中存在不合理之處，例如習近平手中的盤子是憑空出現，以及盤子被抬高時習近平的手並不在上面。
+
+標籤：事實查核報告
+
+
+---
+### 網傳「梁傑財案疑犯家屬發表聲明」影片挪用無關事件片段
+
+*2026-12-30 15:51｜kayue*
+
+網上流傳一段被指為「梁傑財案疑犯家屬發表聲明」的影片，實際上挪用另一宗無關案件的死者家屬發言片段。
+
+2026年11月25日，紐約華裔廚師梁傑財（Jacky Liang）遭到三名青少年襲擊後死亡，案件引起多地悼念活動及示威。其中兩名涉嫌施襲者為17歲和13歲的少年，兩人均被控謀殺罪，另一名15歲女孩面臨較輕罪名的指控後獲准保釋。 [1-3]
+
+2026年12月9日，Facebook用戶「李德明」發佈一名女子在台前哭泣並發言的影片。片段下方中文字幕顯示該女子表示其15歲兒子「本應得到保護、引導、康復，以及一個公平的人生機會」，又稱其兒子的錯誤「並不意味著他就不再配得到保護、關愛或未來」。「李德明」宣稱「黑人法官寬慰梁傑財案嫌犯被要求撤職」及「這三個黑人殺人犯的家屬都露面了，不愧是人類之渣! 」。 [4]
+
+Facebook用戶「劉留流」亦於同日發佈相似影片，宣稱片段為「三個殺人犯的母親公開視頻」。 [5] 以上帖文合共獲得646次讚好、554個留言及81次分享。
+
+Threads用戶「Real Moonlight Show🌙」於12月7日發佈相似影片，宣稱幾位襲擊梁傑財的犯人家屬公開發表聲明，但「沒人對死者道歉」。 [6] 帖文獲得347次讚好、59個留言、192次分享及逾4萬次瀏覽。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F1-1.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F2-1.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F3-1.png&q=75"></div>
+
+圖1-3：Facebook用戶「李德明」、「劉留流」和Threads用戶「Real Moonlight Show🌙」帖文截圖。
+
+Facebook用戶「李德明」發佈的影片右上角顯示「@邢说」的微博浮水印，在微博搜尋「邢说」可見同名用戶，惟該用戶在2026年11月25日至12月9日發佈的內容中並無網傳影片。 [7] Facebook用戶「劉留流」發佈的影片最後顯示Instagram標誌及帳號「@lisaroznertv」，在Instagram搜尋該帳號可見用戶「Lisa Rozner」，該用戶於2026年12月3日發佈同一女子發言的片段，該片段畫面更為清晰而且並未配上中文字幕。 [8]
+
+帖文指15歲少年奧馬里·哈雷爾（Omari Harrell）早前因涉及持械搶劫案被捕，隨後在11月28日於紐約一間青少年勞教中心羈留期間死亡，哈雷爾的母親卡米卡·波普（Kameeka Pope）計劃對市政府提起2500萬美元的訴訟。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F4-1.png&q=75"></div><p align="center"><em>圖4：Instagram用戶「Lisa Rozner」帖文截圖。</em></p>
+
+在Google搜尋「Omari Harrell Kameeka Pope」，可找到《美國廣播公司》（ABC）紐約電視台第7頻道於12月3日的相關報導。 [9,10] 「Lisa Rozner」的Instagram檔案簡介顯示為紐約《CBS新聞》的從業員，將搜尋結果限制在《CBS新聞》網站，可見同名記者於2026年12月2日撰寫的報導。 [11,12]
+
+以上兩篇報導顯示，2026年11月28日，15歲少年哈雷爾在布魯克林的一間青少年勞教中心死亡，其母親波普表示計劃控告紐約市政府索償。事發前一星期，哈雷爾遭刺傷在醫院接受治療，隨後因涉嫌持械搶劫案被警方拘捕。2026年12月2日，波普在記者會上表示，兒子的生命很重要，其錯誤不會令他較不值得受到保護、獲得同情或擁有將來，並強調他只是個孩子。 [13]
+
+《CBS紐約》的YouTube頻道發佈於12月3日的影片，第17秒起波普在記者會上的發言內容、場景及周邊人物與網傳片段一致。 [14]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FYouTube-CBS-New-York-1.png&q=75"></div><p align="center"><em>圖5：YouTube頻道「CBS New York」影片截圖。</em></p>
+
+《法新社》（AFP）發佈事實查核報告，判定網傳的母親哭泣片段與梁傑財案件無關，實際顯示另一案件中死者哈雷爾的母親。 [15]
+
+2026年11月25日，華裔廚師梁傑財（Jacky Liang）在美國紐約遭到三名青少年襲擊後死亡，案件引起多地悼念活動及示威。
+
+其後網上流傳一名女子在台前哭泣並發言的影片，字幕顯示發言內容為替兒子求情、要求對案件展開徹底調查。有帖文宣稱影片為梁傑財案疑犯家屬公開發表聲明。
+
+經查證，網傳影片內容為另一事件，片中發言女子的兒子在青少年勞教中心羈留期間死亡。
+
+網傳帖文挪用無關事件片段，錯誤描述影片。
+
+標籤：事實查核報告
+
+
+---
 ### 網傳帖文虛構、扭曲黃仁勳受美國國會質詢內容
 
 *2026-12-20 07:33｜kayue*
@@ -1140,6 +1256,8 @@ Meta於2026年7月推出其AI影像生成模型，並表示會在所生成之影
 
 太極圖為研究人員的選擇，並非在實驗中觀察到量子糾纏的畫面。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"></div>
+
 標籤：事實查核報告
 
 
@@ -1202,6 +1320,8 @@ Meta於2026年7月推出其AI影像生成模型，並表示會在所生成之影
 
 經查核，網傳影片源自一段2026年5月2日發佈的抖音影片，影片中女子當時在火車上扮演喪屍，與10月的鼠疫事件無關。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"></div>
+
 標籤：事實查核報告
 
 
@@ -1253,6 +1373,8 @@ Google逆向搜尋的另一結果為《莫斯科時報》（The Moscow Times）�
 其後網上流傳一段人潮擁擠的影片，帖文聲稱莫斯科機場因為鼠疫陷入混亂。
 
 經查核，網傳影片攝於2026年10月的莫斯科伏努科沃機場。當時烏克蘭無人機和氣球襲擊莫斯科，伏努科沃機場因航班限制措施而引發人群聚集。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"></div>
 
 標籤：事實查核報告
 
@@ -1309,6 +1431,8 @@ Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴
 經搜尋可發現，圖片源自發佈AI生成影片的Facebook專頁「Hkaiguy」，該專頁發佈影片時註明為AI內容。該專頁在介紹註明製作AI迷因，其他影片亦有註明為AI內容。
 
 網傳圖片為AI生成影片截圖，並非真實影像。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"></div>
 
 標籤：事實查核報告
 
@@ -1380,6 +1504,8 @@ Threads用戶「richmond.777」及「signmking」的帖文及影片均沒有提�
 
 經查核，網傳影片源自2026年10月5日發佈的Instagram影片，拍攝於俄航航班「AFL273」，出發地為泰國曼谷而非伊爾庫茨克。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"></div>
+
 標籤：事實查核報告
 
 
@@ -1433,6 +1559,8 @@ Threads用戶「YiFeng Su」於9月26日發佈相似片段並作類似聲稱。 
 根據完整新聞影片，特朗普和梅拉尼婭跟習近平和彭麗媛分別握手，網傳影片僅顯示其後畫面。
 
 網傳片段略去早前雙方互相握手的畫面，抽離原有脈絡，令人認為梅拉尼婭拒絕與習近平握手，屬誤導內容。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"></div>
 
 標籤：事實查核報告
 
@@ -1588,6 +1716,8 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 搜尋帖文關鍵字並無任何相關報導，網傳說法屬虛構故事。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"></div>
+
 標籤：事實查核報告
 
 
@@ -1742,6 +1872,8 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 綜合以上資料判斷，無證據顯示網傳影片為真實課堂記錄，而且影片或為行銷影片。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"></div>
+
 標籤：事實查核報告
 
 
@@ -1804,6 +1936,8 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 「Dr. K 保健專科」錯誤解讀研究，以及未有考慮劑量而誇大風險，影片屬錯誤內容。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"></div>
+
 標籤：事實查核報告、健康
 
 
@@ -1863,6 +1997,8 @@ Factcheck Lab亦向CBP電郵求證，截稿前暫未獲回覆。
 《世界日報》向美國當局查詢事件並獲回覆，指社交媒體流傳訊息錯誤，影片中為與網傳說法無關的行動。
 
 綜合以上資料判斷，網傳帖文挪用另一事件舊片。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"></div>
 
 標籤：事實查核報告
 
@@ -2023,6 +2159,8 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 詹森亦提到「流產率82%」的說法，然而這是在2021年已流傳的錯誤訊息，當年已有多家事實查核機構指出有關數據錯誤。
 
 該項研究分析美國CDC收集曾接種疫苗的孕婦之數據，然而因為屬早期研究，數據收集時間不足，沒有足以推算流產比率的資訊。其後有研究分析更完整的數據，並未發現接種疫苗增加流產風險，而且有關比率遠低於82%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"></div>
 
 標籤：事實查核報告、疫苗
 
@@ -2200,6 +2338,8 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 有關研究並未證實兩種藥物有效治療癌症，網傳帖文缺乏完整脈絡，容易引起誤解。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"></div>
+
 標籤：事實查核報告
 
 
@@ -2256,6 +2396,8 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 在Google和百度搜尋相關字眼，並未發現相同事件報導或其他角度拍攝的影像。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"></div>
+
 標籤：事實查核報告
 
 
@@ -2306,6 +2448,8 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 網傳「UCLA中國學生劉立軍被ICE遣返」的說法源自較早前流傳的類似訊息，惟同樣沒有證據。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"></div>
+
 標籤：事實查核報告
 
 
@@ -2345,6 +2489,8 @@ MyGoPen的報告提到，被編輯的原始影片為《法新社》（AFP）2022
 經查核，網傳影片編輯自《法新社》2022年4月26日的新聞影片。按字幕對比同一段落，《法新社》影片中並沒有網傳影片中電話響的畫面，金正恩繼續發言。
 
 綜合以上資料判斷，網傳影片經編輯，軍官電話響的部分為AI生成。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"></div>
 
 標籤：事實查核報告
 
@@ -2480,6 +2626,8 @@ Facebook專頁「Manhwa Time Z」的帖文在2026年8月6日早上4時發佈，�
 
 翻查資料，日本國會於2026年7月25日休會，影片流傳時已休會逾一星期。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"></div>
+
 標籤：事實查核報告
 
 
@@ -2537,6 +2685,8 @@ Facebook專頁「Manhwa Time Z」的帖文在2026年8月6日早上4時發佈，�
 有關說法於2023年已經流傳，當時亦有多家事實查核機構發表報告，指出其錯誤。
 
 有研究顯示，大學運動員心臟驟停猝死的個案在20年間下降，沒有證據顯示接種疫苗後有關個案增加。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75"></div>
 
 標籤：事實查核報告、Peter A. McCullough
 
@@ -2707,119 +2857,5 @@ Instagram上也有流傳相同宣稱及類似影片。Instagram用戶「stan77a�
 早於2021年7月，網上已流傳相同畫面的照片，圖中為鄭州暴雨救災期間就地休息的抗洪部隊成員，但照片中並沒有大雨。當時另一角度的影片顯示，抗洪部隊成員沒有在大雨中休息。
 
 綜合資料判斷，網傳影片使用鄭州暴雨後的照片，再以後期製作加上大雨特效，影片並非擺拍證據。
-
-標籤：事實查核報告
-
-
----
-### 網傳陳穎欣宣稱「焚書坑儒最終為秦朝帶嚟社會穩定」說法屬虛構
-
-*2026-07-18 17:16｜更新：2026-07-19 04:34｜kayue*
-
-2026年7月，國安處搜查香港兩家書店並拘捕五人後，網上流傳立法會議員陳穎欣表示「焚書坑儒最終為秦朝帶嚟社會穩定」，惟說法純屬虛構。
-
-2026年7月15日，香港書店留下書舍及田園書屋遭警方搜查並檢取物品，有書店店員被捕。香港政府發新聞稿指，香港海關在一批寄到香港的貨物中「發現具煽動意圖的書籍」後轉介警務處國家安全處（國安處），國安處於搜查行動中拘捕五人，並指他們涉嫌違反《維護國家安全條例》第24條「出於煽動意圖作出具煽動意圖的作為」罪。同年3月及6月，國安處亦曾分別搜查書店一拳書館及獵人書店，並拘捕相關書店店主及店員。 [1-6]
-
-2026年7月17日，Threads用戶「Vincent Hiu Fai Chan」及「Travel the world」分別發佈帖文，附圖均顯示文字：
-
-「Vincent Hiu Fai Chan」的帖文質疑圖中說法「詛咒中華人民共和國」，「Travel the world」亦質疑陳穎欣是否知道自己在說甚麼。兩則帖文合共有逾1萬2千個讚好、1,037個留言、5,505次分享及超過37萬次瀏覽。 [7,8]
-
-在社交媒體X（前稱Twitter）上，用戶「暱名」亦發佈了另一則包含同一圖片的帖文截圖。 [9]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-vincentchantt.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-2026_travel_world.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FX---.png&q=75"></div>
-
-圖1-3：Threads用戶「Vincent Hiu Fai Chan」、「Travel the world」及X用戶「暱名」帖文截圖。
-
-以上帖文沒有提供出處。「Vincent Hiu Fai Chan」及「暱名」帖文附圖分別顯示為Facebook專頁「全球喊打劉細良2號機」及「偏見書房」的帖文截圖，兩個專頁的名稱、頭像均與兩張附圖吻合。但檢視兩個專頁2026年7月16及17日的帖文，未見相關內容。 [10,11]
-
-逆向搜尋網傳圖片，僅可見類似的社交媒體帖文，沒有標註任何明確出處。在Google搜尋「焚書坑儒最終為秦朝帶嚟社會穩定，希望仍想經營書店嘅人認清紅線」一句，亦未見有任何報導或資料顯示陳穎欣曾發表有關言論。 [12]
-
-在Google搜尋「陳穎欣」並把結果限制在2026年7月15及16日，可找到香港特區政府新聞公報的新聞稿，顯示創新科技及工業局局長孫東教授書面回覆7月15日陳穎欣在立法會會議上的提問，惟提問內容與1823聯絡中心的服務有關，並沒有談及書店。 [13,14] 翻查當日立法會會議議程，陳穎欣僅提出書面質詢，未有發言。 [15]
-
-檢視立法會網站上陳穎欣的出席記錄，她在2026年7月15日出席了立法會會議（見圖4）。 [16] 翻查會議記錄，7月15日的會議於當日下午6時16分暫停，並於翌日繼續及結束。兩日的會議記錄中，陳穎欣均沒有發言。 [17,18] 檢視立法會的YouTube頻道影片，陳穎欣出席了7月16日內務委員會特別會議並曾經提問，惟該會議主題為《皇崗口岸港方口岸區條例草案》 ，陳穎欣發言主要針對草案中「公職人員」的定義問題，內容與書店無關。從影片亦可見，她當日衣著與網傳圖片有別（見圖5）。 [19]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F---------.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FYouTube--------------.png&q=75"></div>
-
-圖4-5：立法會網站陳穎欣出席記錄、立法會YouTube頻道影片截圖。
-
-檢視陳穎欣的YouTube頻道，可見她在7月15至16日期間只發佈了一段影片。在該段影片中，陳穎欣提及自己在內務委員會特別會議的發言（見上文），而影片主要談論世界盃四強阿根廷對英格蘭的賽事，並延伸談論兩國歷史和兩國足球隊在世界盃相遇的賽事。影片中未有提及書店。 [20]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FYouTube-------------.png&q=75"></div><p align="center"><em>圖6：陳穎欣YouTube頻道影片截圖。</em></p>
-
-另外，YouTube頻道「工聯會立法會議員聯合辦事處」發佈多段陳穎欣於立法會發言的片段。在該頻道搜尋「陳穎欣」，可發現一段陳穎欣於2025年10月23日的發言片段，當中她的衣著、髮型等細節均與網傳圖片吻合（見圖7）。 [21,22] 在Google搜尋該會議主題「改革滲水問題處理機制」，可找到立法會YouTube頻道的當日會議影片，陳穎欣亦有相同衣著及發言。 [23] 陳穎欣在該次發言中，同樣沒有提及書店。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FYouTube--------.png&q=75"></div><p align="center"><em>圖7：YouTube頻道「工聯會立法會議員聯合辦事處」影片截圖。</em></p>
-
-2026年7月15日，香港警務處國家安全處搜查書店留下書舍及田園書屋，並拘捕5人。
-
-其後社交媒體流傳圖片，宣稱立法會議員陳穎欣表示「焚書坑儒最終為秦朝帶嚟社會穩定，希望仍想經營書店嘅人認清紅線」。有關帖文沒有為說法提供出處。
-
-在Google搜尋相關時段中陳穎欣的新聞，未見網傳圖片言論。檢視陳穎欣在相關時段於立法會的發言及個人YouTube頻道影片，同樣未發現網傳圖片言論。
-
-翻查影片，網傳圖片為陳穎欣2025年10月在立法會發言，當時陳穎欣沒有提及書店。
-
-網傳圖片純屬虛構，陳穎欣並無發表相關言論。
-
-標籤：事實查核報告
-
-
----
-### 網傳「夏蘭特被鏡中自己嚇到」影片經AI換臉，原為中國男子搞笑片段
-
-*2026-07-18 05:14｜更新：2026-09-24 11:36｜kayue*
-
-網上流傳一段影片，顯示挪威足球員夏蘭特（Erling Haaland）吃飯時被鏡中自己嚇到。經查證，該影片經AI換臉，原為搞笑影片。
-
-2026年6月29日，Facebook專頁「待灣音吶 Bay Area Taiwanese」發佈一段挪威足球員夏蘭特（Erling Haaland）的影片，片中夏蘭特吃飯時抬頭看到鏡子反射出自己的影像，瞬間被嚇到。 [1] Facebook用戶「Ng Chai Soong」和「Evelyn Tan」亦發佈相同片段。 [2,3] 以上帖文共獲得46個讚好、1個回應及4,987次觀看。
-
-Threads用戶「Henry」於2026年6月30日發佈相同片段，並配上一句「吃飯中聽到德國🇩🇪 荷蘭🇳🇱接連淘汰的哈蘭德」。帖文共獲得35個讚好、1個回應、18次分享及5,781次瀏覽。 [4]
-
-相同片段亦於Instagram和YouTube傳播。Instagram用戶「姆士捲」於2026年7月1日發佈的片段上方加上文字「這年頭已經沒有什麼能嚇得倒我了」，共獲得5,612個讚好、19個回應和136次分享。[5]YouTube頻道「夜半路燈」於6月29日發佈的片段上方顯示文字「當哈蘭德被自己嚇到」，獲得超過37,000個讚好、674個留言及逾395萬次觀看。 [6]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F1-1.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F2-1.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F3-1.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F4-1.png&q=75"></div>
-
-圖1-4：Facebook專頁「待灣音吶 Bay Area Taiwanese」、Threads用戶「Henry」、Instagram用戶「姆士捲」和YouTube頻道「夜半路燈」影片截圖。
-
-夏蘭特現效力英超球隊曼城 [7] ，網傳片段中球衣則顯示運動品牌PUMA標誌。瀏覽曼城和PUMA的網上商店，可見相似設計的曼城25/26賽季男子作客球衣。 [8,9] 對比球衣設計及網傳片段後，可發現若干可疑細節，例如：
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F5-1.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F6.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F7.jpeg&q=75"></div>
-
-圖5-7：網傳片段截圖與曼城25/26賽季男子作客球衣對比（紅框為Factcheck Lab所加）
-
-有用戶於YouTube頻道「夜半路燈」片段留言稱「這是AI片，原版我前陣子有看過 是個中國大叔」，並附上一段YouTube連結。點擊可導向至YouTube頻道「Mirena」發佈於2026年6月16日的影片，該影片畫面更為清晰且顯示更多畫面，桌上容器和周圍環境等細節與網傳片段一致，惟片中主角為另一黑衣男子，下方顯示文字「6月15日 山东」。 [11]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F8-1.png&q=75"></div><p align="center"><em>圖8：YouTube頻道「Mirena」片段截圖。</em></p>
-
-使用Google逆向搜尋影片截圖，可發現最早結果為抖音用戶「小四！」發佈於2026年6月15日的片段，惟畫面中並未顯示中文字幕，片段下方註明「虛構演繹，僅供娛樂」。 [12] 瀏覽「小四！」過往內容可見同樣相貌的男子出鏡，內容多為以日常生活和修理汽車為題材的搞笑片段，且該用戶IP屬地為山東省。 [13]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F9-1.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F10-1.png&q=75"></div>
-
-圖9-10：抖音用戶「小四！」片段和主頁截圖。
-
-《法新社》事實查核（AFP Fact Check）亦有查核此影片並發表報告，判定網傳影片為經AI編輯而成。抖音用戶「小四！」向《法新社》表示，他對於自己的影片遭編輯一事並不知情，並補充他只在抖音、快手和微信公眾號上運營。 [14]
-
-2026年6月，網上流傳一段挪威足球員夏蘭特吃飯時被鏡子中自己嚇到的影片。
-
-網傳影片中夏蘭特穿著球衣的若干設計細節與實際情況不符。
-
-原始片段源自抖音用戶「小四！」2026年6月16日的影片，片中主角實為另一男子。
 
 標籤：事實查核報告
