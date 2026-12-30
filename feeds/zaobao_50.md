@@ -730,6 +730,34 @@
 
 
 ---
+### 边筹备打乌边声援古巴 泽连斯基指俄虚伪荒谬
+
+*2026-12-30 08:19｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/05d75cce6034f36fc9a3446cd2e5da8337b07baf2a2a2303960816b638344b7c?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰总统泽连斯基星期二指责俄罗斯一边筹备再袭乌克兰，一边声称与古巴站在一起反美。 （路透社档案照片）</em></p>
+
+乌克兰总统泽连斯基说，俄罗斯一边筹备对乌克兰发动致命打击，一边声称与古巴站在一起反对美国军事行动，这种做法“虚伪”且“荒谬”。
+
+泽连斯基在星期二（12月29日）晚间的视频讲话中，也未点名批评那些如今极力维护古巴、多年来却在捍卫乌克兰人方面远没这么发声的人：“如果你反对战争……那就诚实一点，保持一致，在任何地方都反对战争，而不是只在对你方便的时候。”
+
+泽连斯基还说，情报证实俄罗斯正筹备新一轮打击。他警告：“接下来的日夜，在新年停火生效前，可能会极其艰难。”
+
+乌克兰外长瑟比加周二也表达担忧，指美国对古巴的打击可能转移外界对俄罗斯侵乌的注意力，削减国际社会对基辅的支持与物资供应。
+
+瑟比加在基辅说：“每一次这类紧张局势的升级都会分散对乌克兰的注意力。这是事实。它也会影响针对乌克兰的潜在决策。”
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cbd58f3fefdaa536e7e678ed66e0e3c15c9cedecae2c8a86f7e658839e45fe0c?w=800&ssl=1&quality=75"></div><p align="center"><em>消息：特朗普去年听取以方简报 称伊朗向古巴提供可袭美无人机</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36068ae61f97a2735c990a48cd8c02370cc00e1d95ec721df0be4a2cca235c84&q=75"></div><p align="center"><em>古巴国家主席誓不投降 美议员专家质疑动武理由</em></p>
+
+今年2月美国对伊朗发动战争时，基辅也曾表达类似忧虑。乌克兰依赖西方盟友的军事物资及数十亿美元财政援助，以抵御资源更充裕的俄军。瑟比加说：“我们比以往任何时候都更需要支持，以加快和平进程并结束战争。”
+
+基辅尚未谴责美国对俄罗斯密切伙伴古巴的袭击，瑟比加周二只说局势需要降级。
+
+標籤：俄乌战争、泽连斯基、古巴
+
+
+---
 ### 消息：特朗普去年听取以方简报 称伊朗向古巴提供可袭美无人机
 
 *2026-12-30 07:54｜联合早报*
@@ -840,7 +868,7 @@
 
 *2026-12-30 00:19｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2ec0d4351bf9d1762f9db7af02efdaa682ccb4c4e40f91f45895a60f6bf6fde3?w=800&ssl=1&quality=75"></div><p align="center"><em>12月29日，联合国秘书长古特雷斯在安理会紧急会议上说，美国和古巴的所有相关方都必须避免采取进一步军事行动。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2ec0d4351bf9d1762f9db7af02efdaa682ccb4c4e40f91f45895a60f6bf6fde3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月29日，联合国秘书长古特雷斯在安理会紧急会议上说，美国和古巴的所有相关方都必须避免采取进一步军事行动。 （路透社）</em></p>
 
 美国空袭古巴后， 联合国安全理事会召开紧急会议 。联合国秘书长古特雷斯呼吁各方保持最大限度克制，避免局势进一步升级。
 
@@ -852,7 +880,7 @@
 
 美国总统特朗普以古巴对美国构成直接军事威胁为由，下令美军星期一凌晨空袭古巴。古巴否认这一说法。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b953e7b6f960f86046a76eb4ffac0a02541aaeb723e505bbaa627f65317f3699?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴暂停接收美国遣返移民</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb953e7b6f960f86046a76eb4ffac0a02541aaeb723e505bbaa627f65317f3699&q=75"></div><p align="center"><em>古巴暂停接收美国遣返移民</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36068ae61f97a2735c990a48cd8c02370cc00e1d95ec721df0be4a2cca235c84&q=75"></div><p align="center"><em>古巴国家主席誓不投降 美议员专家质疑动武理由</em></p>
 
@@ -870,7 +898,7 @@
 
 *2026-12-30 00:16｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/77e07c3f54d5e7bfce52cc3ea55661b4f8635dcf0c0e6ba630aae705042ea46d?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F77e07c3f54d5e7bfce52cc3ea55661b4f8635dcf0c0e6ba630aae705042ea46d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 在美国斡旋下，俄乌双方同意在圣诞节、新年和明年1月初的东正教圣诞节期间，分别停火48小时。 （法新社）
 
@@ -884,11 +912,11 @@
 
 在美国斡旋下，俄乌双方同意在圣诞节、新年和明年1月初的东正教圣诞节期间，分别停火48小时。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0ae0f3fbfb80be8e7e9754edbe167b917db75ff400e4da99147d6aa4fc211689?w=800&ssl=1&quality=75"></div><p align="center"><em>消息：俄乌预计本周再交换逾千名战俘</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ae0f3fbfb80be8e7e9754edbe167b917db75ff400e4da99147d6aa4fc211689&q=75"></div><p align="center"><em>消息：俄乌预计本周再交换逾千名战俘</em></p>
 
 疑似俄无人机侵入波兰领空坠毁 波军指或受乌军电子干扰
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/093fc29fd2c1d6449686e6d34afc43ac3780966ec338be9d8ed19af23a59fe7a?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F093fc29fd2c1d6449686e6d34afc43ac3780966ec338be9d8ed19af23a59fe7a&q=75"></div>
 
 新年停火将于星期三生效，直至星期五（1月1日）。
 
@@ -904,7 +932,7 @@
 
 孟加拉国政府指印度协助流亡当地的孟加拉前总理哈西娜“精心策划”回国行动，印度则为自身的做法辩护，强调有必要保障哈西娜的人身安全。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/250e4cf141ff81330a00b68ad7feb9966e987eb426b667e180f03a20b23d12b9?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F250e4cf141ff81330a00b68ad7feb9966e987eb426b667e180f03a20b23d12b9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 12月28日，哈西娜抵达印度西孟加拉邦的佩特拉波尔边境口岸，随后说孟加拉当局阻止她回国。 （法新社）
 
@@ -922,11 +950,11 @@
 
 哈西娜返国受阻 儿子称政府更迭前料不会再尝试
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/519e6b5d12555ff3b5371271b74371b86b92f932e69997fb8aa85460ecbb7029?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F519e6b5d12555ff3b5371271b74371b86b92f932e69997fb8aa85460ecbb7029&q=75"></div>
 
 孟加拉流亡前总理动身前往印孟边境 数百支持者集结
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d88347a822dde54faf5ea713d2b649bddf9b51905f2b7d11bfd13d8ec583ec4?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d88347a822dde54faf5ea713d2b649bddf9b51905f2b7d11bfd13d8ec583ec4&q=75"></div>
 
 贾伊斯瓦尔说，星期一发生的事已表明哈西娜有意回国，接下来该怎么做，得由孟加拉方面决定。
 
@@ -938,7 +966,7 @@
 
 *2026-12-29 22:29｜符祝慧*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3d6077bc8042cd713e5d7269e9f78141b80c92ef00b332fceff9debca535fdf1?w=800&ssl=1&quality=75"></div><p align="center"><em>日元贬值和物价高涨，促使日本人改变消费习惯。图为东京上野地区的阿美横丁（Ameyoko）市场。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d6077bc8042cd713e5d7269e9f78141b80c92ef00b332fceff9debca535fdf1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日元贬值和物价高涨，促使日本人改变消费习惯。图为东京上野地区的阿美横丁（Ameyoko）市场。 （彭博社）</em></p>
 
 在物价高涨的压力下，日本人过年更加精打细算。据调查，年末年初期间，不外出旅行、留在家中跨年的日本人占七成。为了节省交通费，一些人还准备“线上回乡”，通过视频向老家的父母问好；更多人则打算悠闲地待在家里吃年菜。
 
@@ -950,21 +978,21 @@ JTB的报告指出，2026年日本人均旅行花费达4.5万日元（约359新�
 
 《日经新闻》报道， 自日元急剧贬值、通胀加剧以来 ，日本民众减少了出境游。近年来，日本旅游业主要靠入境游客支撑。2026年1月至11月，一些专做国内游、负债超过1000万日元并进入清算程序的公司达33家，这一状况比冠病疫情期间更为严峻，是这十年来最糟的情况。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/da099e7afbda7c3866847402702b495bd44bba4def5d0f837844de602b75d44a?w=800&ssl=1&quality=75"></div><p align="center"><em>日元疲弱加剧通胀压力 日本央行料进一步加息</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fda099e7afbda7c3866847402702b495bd44bba4def5d0f837844de602b75d44a&q=75"></div><p align="center"><em>日元疲弱加剧通胀压力 日本央行料进一步加息</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4f211043b85beb8feac98fd1380b93b891fa386ca6bf26d94cb8cfa2ffc8591c?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国上调所得税门槛缓解生活费高涨民怨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f211043b85beb8feac98fd1380b93b891fa386ca6bf26d94cb8cfa2ffc8591c&q=75"></div><p align="center"><em>韩国上调所得税门槛缓解生活费高涨民怨</em></p>
 
 此外，这次跨年假期较往年缩短，也被指冲击了 日本国内旅游需求 。2026/27年的元旦假期为六天，即12月29日至1月3日，与2025/26年的九天连休相比，并不利于安排旅行。基于此，旅行社大多主推周边城市住宿及周边景点巴士一日游。
 
 由于大多数人选择宅家过年，日本超市在年末被挤得水泄不通。大型超市如永旺（Aeon）等的特价食品，几乎在假期第一天便被抢购一空。察觉到民众消费趋于节俭，商家们也将新年“福袋”翻新花样，有超市推出“福车”，在购物车里装满“超值”商品，除了啤酒，还有大米和日用品。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e2f7ee4ecaa7cf2c4ccb9089d20bed2594ee200fc9da0dfed2467754cf706bb?w=800&ssl=1&quality=75"></div><p align="center"><em>日本人元旦都会准备“御节料理”，即日式传统年菜。（互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e2f7ee4ecaa7cf2c4ccb9089d20bed2594ee200fc9da0dfed2467754cf706bb&q=75"></div><p align="center"><em>日本人元旦都会准备“御节料理”，即日式传统年菜。（互联网）</em></p>
 
 日本人元旦都会准备“御节料理”，即日式传统年菜。为了迎合民众节俭过年的需求，日本便利店力推的御节料理近年颇受青睐。人们可以自由搭配，最便宜的年菜含消费税仅108日元，最贵的也不过270日元。
 
 一位家庭主妇说：“我买上十来份，加起来也不超过2000日元，比一般的年菜拼盘便宜十倍。今年的御节料理，我不追求豪华，更看重实惠和能否吃完。在物价高涨的时候，绝不能浪费食物。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d4b6a207e76e57aca4d41d2360e62fcda3e602b0bd5cd843686cffae083f3d93?w=800&ssl=1&quality=70"></div><p align="center"><em>随着物价高涨，日本便利店迎合节约消费形态，推出最低100日元（不含消费税）的小碟年菜。（互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd4b6a207e76e57aca4d41d2360e62fcda3e602b0bd5cd843686cffae083f3d93&q=75"></div><p align="center"><em>随着物价高涨，日本便利店迎合节约消费形态，推出最低100日元（不含消费税）的小碟年菜。（互联网）</em></p>
 
 標籤：日本、通胀、旅游业、元旦、消费、经济萎缩
 
@@ -974,7 +1002,7 @@ JTB的报告指出，2026年日本人均旅行花费达4.5万日元（约359新�
 
 *2026-12-29 22:18｜杨烨*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc6d5e0de98fd6a0ef1cf5e14093aff1a890c64b2a1e90a6adb6f71a1af6ae89?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴总理马雷罗（左二白胡子者）、国家主席迪亚斯·卡内尔（左三）及夫人奎斯塔（Lis Cuesta，左四）星期一（12月28日）在美国驻哈瓦那大使馆前的反帝广场，手持国旗出席集会。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc6d5e0de98fd6a0ef1cf5e14093aff1a890c64b2a1e90a6adb6f71a1af6ae89%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>古巴总理马雷罗（左二白胡子者）、国家主席迪亚斯·卡内尔（左三）及夫人奎斯塔（Lis Cuesta，左四）星期一（12月28日）在美国驻哈瓦那大使馆前的反帝广场，手持国旗出席集会。 （路透社）</em></p>
 
 （华盛顿综合电）尽管美国时隔65年对古巴首都发动的军事打击展现了强有力姿态，但总统特朗普事后对行动理由与后续打算却言辞摇摆、语焉不详，政府内部亦释放矛盾信号，引发外界对特朗普政府战略终局的广泛质疑与困扰：这究竟是只为消除古巴无人机的潜在威胁，还是为了促成哈瓦那政权更迭而开启的一连串层层加码的施压行动？
 
@@ -986,7 +1014,7 @@ JTB的报告指出，2026年日本人均旅行花费达4.5万日元（约359新�
 
 多名民主党人则在星期一听取情况通报会后指出，政府并未提供确凿证据，证明古巴即将或很可能发动袭击。民主党籍不少资深议员及独立专家也认为， 政府展示的古巴无人机照片中的无人机颇为简陋 ，看不出具备特朗普所形容的威力。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b953e7b6f960f86046a76eb4ffac0a02541aaeb723e505bbaa627f65317f3699?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴暂停接收美国遣返移民</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb953e7b6f960f86046a76eb4ffac0a02541aaeb723e505bbaa627f65317f3699&q=75"></div><p align="center"><em>古巴暂停接收美国遣返移民</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36068ae61f97a2735c990a48cd8c02370cc00e1d95ec721df0be4a2cca235c84&q=75"></div><p align="center"><em>古巴国家主席誓不投降 美议员专家质疑动武理由</em></p>
 
@@ -1012,7 +1040,7 @@ JTB的报告指出，2026年日本人均旅行花费达4.5万日元（约359新�
 
 *2026-12-29 21:57｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/009cd9acd0e93b7aa91cfed8f1517c7f051e53a389faf20dd5851b0a135f035c?w=800&ssl=1&quality=75"></div><p align="center"><em>随着个人人工智能（AI）代理普及，越来越多消费者委托AI工具代为致电客服，处理退款、预订及议价等繁琐事务。图为美国纽约地铁站内的个人AI代理Meta Muse的广告。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F009cd9acd0e93b7aa91cfed8f1517c7f051e53a389faf20dd5851b0a135f035c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>随着个人人工智能（AI）代理普及，越来越多消费者委托AI工具代为致电客服，处理退款、预订及议价等繁琐事务。图为美国纽约地铁站内的个人AI代理Meta Muse的广告。 （路透社）</em></p>
 
 （费城彭博电）随着个人 人工智能 （AI）代理普及，越来越多消费者委托AI工具代为致电客服，处理退款、预订及议价等繁琐事务，但这也导致客服人员的工作变得更具挑战性。
 
@@ -1024,9 +1052,9 @@ JTB的报告指出，2026年日本人均旅行花费达4.5万日元（约359新�
 
 身份验证失败后，AI代理未必就此作罢。迪特里希多次翻查可疑账户的记录，发现对方还会反复发起对话，甚至同时与两名客服对话。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4a9b2f0833a77011f2441c1111dc1c35696465213c732d917b92140808455cb2?w=800&ssl=1&quality=75"></div><p align="center"><em>网袭激增银行业面对昂贵困境 网络安全预算“几乎无上限”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4a9b2f0833a77011f2441c1111dc1c35696465213c732d917b92140808455cb2&q=75"></div><p align="center"><em>网袭激增银行业面对昂贵困境 网络安全预算“几乎无上限”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f1d63cb11e11d0000fff9da6e6dafc5eea9f5d011063f479c600adfbc5761ae2?w=800&ssl=1&quality=75"></div><p align="center"><em>摩尔线程创始人：中美AI算力1:7 差距要靠晶片填补</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff1d63cb11e11d0000fff9da6e6dafc5eea9f5d011063f479c600adfbc5761ae2&q=75"></div><p align="center"><em>摩尔线程创始人：中美AI算力1:7 差距要靠晶片填补</em></p>
 
 TTEC产品及创新副总裁贝德纳指出，部分企业故意设置繁琐流程消磨客户耐心，使他们难以取消订阅或更改服务配套。也有企业以AI系统过滤客户提出的问题与投诉，令客户难以接触真人客服。
 
@@ -1039,42 +1067,6 @@ AI代理也 引发防诈骗隐忧 。旧金山一家电动脚踏车店的销售�
 接待AI“客户”虽充满挑战，但有一好处。贝德纳说，AI代理非常有礼，对经常遇到暴躁无礼客户的客服而言，AI客户可让他们在忙碌工作中稍作喘息。迪特里希也表赞同，他说：“它们（AI代理）总是说谢谢。”
 
 標籤：人工智能、诈骗、诈骗案、AI
-
-
----
-### 美军空袭后 哈瓦那港至少两栋建筑被毁
-
-*2026-12-29 21:17｜联合早报*
-
-法新社星期二（12月29日）分析卫星图像后发现，美军空袭古巴后，首都哈瓦那港至少两栋建筑部分或完全被毁，另有多栋建筑受损。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bb9f5db048f9574667abc23dc40288c4a24d1b4de0d8cabfe018b189b60a08cb?w=800&ssl=1&quality=75"></div>
-
-12月28日，美军发动空袭，摧毁了古巴哈瓦那一处军事设施和一座海军造船厂。 （AFP）
-
-法新社星期二（12月29日）分析卫星图像后发现，，首都哈瓦那港至少两栋建筑部分或完全被毁，另有多栋建筑受损。
-
-美国总统特朗普星期一（28日）凌晨宣布，，摧毁了哈瓦那一处军事设施和一座海军造船厂。
-
-他下令发动空袭，打击古巴的无人机和导弹项目
-
-法新社将美国卫星影像公司行星实验室（Planet Labs）于12月28日下午拍摄的卫星图像，与此前能取得的最新一张摄于8月24日的高清卫星图像进行比对，发现两栋建筑似乎已夷为废墟。
-
-这两栋建筑相距150米，各长约40米、宽约10米，其中一栋距离岸边仅60米。
-
-附近其他建筑也可能受损。造船厂北面一栋大型建筑的屋顶可见一些痕迹，但尚不清楚是如何造成的。
-
-美军夜袭哈瓦那 五道问题看懂古巴危机走向
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bf74e5bdf90bcc525ce42499da809178c05a5275cd8ffa35aa36632f29bc2fcf?w=800&ssl=1&quality=75"></div>
-
-古巴国家主席誓不投降 美议员专家质疑动武理由
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36068ae61f97a2735c990a48cd8c02370cc00e1d95ec721df0be4a2cca235c84&q=75"></div>
-
-法新社星期一在造船厂拍摄的照片显示，几名身穿橄榄绿色军服的男子在废墟中搜寻，现场仅剩几根柱子屹立不倒。照片也显示，一面建筑外墙布满弹片留下的坑洞。
-
-標籤：古巴、美国、特朗普、空袭
 
 
 ---
@@ -1092,7 +1084,7 @@ AI代理也 引发防诈骗隐忧 。旧金山一家电动脚踏车店的销售�
 
 谷歌 （Google）披露旗下两款Gemini人工智能模型的代码副本遭窃后，母公司 Alphabet 股价下跌；费城半导体指数也跌近2%。
 
-美国国债星期二也下跌，10年期国债收益率盘中一度升至5.10%。彭博社报道，投资者关注 美国空袭古巴 可能推高国防开支和通胀的风险。
+美国国债星期二也下跌，10年期国债收益率盘中一度升至5.10%。彭博社报道，投资者关注 美国空袭古巴 可能推高国防开支和通货膨胀的风险。
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b74ec1abac748b8ab5e96510e57fbbd29efd36a41aff03c79f638fc33c43b8e?w=800&ssl=1&quality=75"></div><p align="center"><em>海庭获液化天然气项目合同 价值超过30亿元</em></p>
 
@@ -1108,9 +1100,9 @@ AI代理也 引发防诈骗隐忧 。旧金山一家电动脚踏车店的销售�
 
 公司说，事件的影响范围仍在调查，至今未对业务营运造成重大影响，财务报告系统也未受波及。前进集团星期二闭市报0.105元，股价无变动。
 
-3）本杰明控股（F J Benjamin）：这家服饰零售商星期三开市前回复新交所询问，承认未能按先前提出的时间表发布截至6月底的2026财年业绩。
+3）本杰明控股（F J Benjamin）：这家服饰零售商星期三开市前回复新加坡交易所询问，承认未能按先前提出的时间表发布截至6月底的2026财年业绩。
 
-公司说，融资和债务处理工作比预期耗时，影响了财务状况评估及审计进度。目前承诺最迟于2027年1月15日公布业绩，并在1月26日前发布年报和可持续发展报告。
+公司说，融资和债务处理工作比预期耗时，影响财务状况评估及审计进度。公司目前承诺最迟于2027年1月15日公布业绩，并在1月26日前发布年报和可持续发展报告。
 
 更多新加坡股市信息，请 点击这里 前往。
 

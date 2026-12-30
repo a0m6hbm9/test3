@@ -1680,7 +1680,7 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 信中最後願讀者繼續選擇做個聰明而善良的人。「這樣，今後即使再無《Yahoo新聞》，我們5年來的努力和堅持，也就無負時代。搏盡無悔，理得心安。來日方長，各位珍重！」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2FYahoo_4.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2FYahoo_4.png&q=1"></div>
 
 記得小二電腦堂，是我人生第一次接觸那厚重重的電腦。無記錯的話，印象中，第一個接觸的網站就是雅虎香港。
 

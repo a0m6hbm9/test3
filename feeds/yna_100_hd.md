@@ -1,3 +1,35 @@
+### 详讯：金正恩出席最高人民会议 对美示好对韩排斥
+
+*2026-12-30 09:25｜全寅庆*
+
+韩联社首尔12月30日电 朝鲜国务委员会委员长金正恩29日出席最高人民会议表示，他对美国总统特朗普仍有好感，只要美方撤回对朝敌对政策，朝方并无理由不与美方友好相处。但他对韩方的态度十分冷淡，将韩方描述为“需要警惕、排斥的对象”。
+
+据朝中社30日报道，金正恩前一天出席在平壤议事堂举行的第十五届最高人民会议第二次会议，并发表施政演说时作如上表态。金正恩说，特朗普曾多次提及与我的友好关系，他本人以及国际社会都很好奇我的反应。
+
+金正恩称，我对特朗普仍有着好感，我们之间的私人关系非常良好。特朗普屡次提及朝鲜拥核事实，并表明与核能力相当高的国家维持良好关系对美方有利。我也认为，拥有强大力量的两个国家努力避免对立对抗，两国领导人之间保持良好关系，是不错的事情。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/30/ACK20261230000900881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+12月29日，金正恩出席第十五届最高人民会议第二次会议并发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+
+金正恩指出，如果美国尊重朝鲜《宪法》规定的国家地位，并撤回对朝敌对政策，我们没有理由不与美方友好相处。但不管朝美领导人之间的私人关系多好，朝方采取强硬应对美方敌朝政策的立场坚定不移，若美方继续搞对抗，朝方也将奉陪到底。
+
+金正恩在演说中严厉批评美国对古巴采取军事行动。他说，美国今年第三次对主权国家动武，严重蹂躏国际法，再一次越过不该逾越的底线。美方频繁对主权国家发起军事打击，尽显其流氓本色。我们绝不接受美方肆无忌惮地侵犯他国主权的行为。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/30/ACK20261230000900881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+
+至于对韩关系，金正恩称，在对外关系方面最需警惕、无条件排斥的对象乃是韩国。我们应以彻底无视的态度和压倒性力量应对韩国。
+
+金正恩提及“南部边境要塞化工程”称，相关工程是合法的主权行为，旨在永久实现与“敌国”（指韩国）的物理隔离。该工程完工之后，边境地区的军事冲突风险将会大幅降低。若韩方阻碍我们行使主权，并对朝方构成威胁，朝方将果敢采取自卫措施。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩（中）发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+
+
+---
 ### 股市开盘:KOSPI▼77.82
 
 *2026-12-30 09:01｜中文新闻组*
@@ -60,7 +92,7 @@ KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 
 金正恩称，我对特朗普仍有着好感，我们之间的私人关系非常良好。特朗普屡次提及朝鲜拥核事实，并表明与核能力相当高的国家维持良好关系对美方有利。我也认为，拥有强大力量的两个国家努力避免对立对抗，两国领导人之间保持良好关系，是不错的事情。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123001670004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123001670004200_P4.jpg&q=75"></div>
 
 12月29日，金正恩出席第十五届最高人民会议第二次会议并发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -358,6 +390,10 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 资料图片：5月26日，在庆尚南道昌原市，韩国总统李在明出席未来国防战略委员会第一次会议，并听取有关核动力潜艇研发计划的报告。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
+
 
 ---
 ### 韩国第一代国产护卫舰全部退役
@@ -412,9 +448,9 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 12月28日，在宪法法院前，警力正在执勤。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
 
 
 ---
@@ -524,9 +560,9 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 12月28日，在青瓦台，韩国总统李在明（左）向国情院院长康锦实颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
 
 
 ---
@@ -616,9 +652,9 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 资料图片：12月24日，在青瓦台，李在明举行首席秘书和辅佐官会议。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
 
 
 ---
@@ -698,9 +734,9 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 分析认为，此举主要反映了朝鲜摒弃统一路线，将韩朝关系定性为“敌对的两个国家”关系的政策基调。朝鲜国务委员会委员长金正恩于2023年底宣布“朝韩是正在交战的两个国家”后，朝鲜在宪法和党章党规中都删除“统一”“民族团结”“南朝鲜”相关内容。本月17日，金正恩为金正日去世15周年中央追悼大会上致掉词时也未提及“韩朝统一”。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
 
 
 ---
@@ -810,9 +846,9 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
 
 
 ---
@@ -822,9 +858,9 @@ KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 
 KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
 
 
 ---
@@ -944,9 +980,9 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 12月29日凌晨，江原大学学生大会在该校春川校区举行。 韩联社/江原大学供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
 
 
 ---
@@ -1046,9 +1082,9 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 2024年 一架从泰国曼谷出发的济州航空7C2216航班在全罗南道务安国际机场着陆时脱离跑道并撞向机场围墙，造成179人遇难，仅2人幸存。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
 
 
 ---
@@ -1116,9 +1152,9 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 本月23日，多所高校学生会组成的“维护民主宪政秩序全国高校学生会共同行动”在首尔新村举行大规模集会，并游行前往国会，谴责国会弹劾大法院院长。27日，来自各地的中学生也在国会前举行集会，之后经由最大在野党国民力量党部大楼游行至执政党共同民主党党部大楼，敦促驳回弹劾。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
 
 
 ---
@@ -1150,9 +1186,9 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 2026年12月18日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
 
 2026年12月28日韩国主要报纸头条新闻
 
@@ -1250,9 +1286,9 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 业界预测，随着明年初燃油附加费下调、中国将免签政策延长至2028年底，韩国人出境游有望进一步呈现多元化趋势。一名业界人士表示，中国延长免签政策及旅游基础设施改善等将成为利好因素，韩国人对华旅游目的地正从上海、张家界等既有热门旅游地扩展至青岛、威海、烟台、大连等北部城市。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
 
 
 ---

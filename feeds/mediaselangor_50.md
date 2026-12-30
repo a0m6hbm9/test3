@@ -1,3 +1,31 @@
+### 配合LRT3人行天桥工程 莎阿南第13区道路今起分阶段封闭
+
+*2026-12-30 00:30｜雪兰莪媒体团队*
+
+配合莎阿南轻快铁第三路线（LRT3）体育场站行人天桥及桥梁基础桩结构工程，莎阿南第13区兰达波鲁卢（Jalan Lontar Peluru）13/39部分路段将分阶段封闭。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f7214ffbde525827de25c2b81593b564.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>配合LRT3人行天桥工程 莎阿南第13区道路今起分阶段封闭</em></p>
+
+（莎阿南30日讯）配合莎阿南轻快铁第三路线（LRT3）体育场站人行天桥及桥梁基础桩结构工程，莎阿南第13区Jalan Lontar Peluru）13/39部分路段将分阶段封闭。
+
+雪州大臣机构（MBI Selangor）通过脸书发文指出，封路措施从12月30日起实施，预计持续至2029年11月30日。
+
+当局表示，施工期间，驾驶人士可能面对交通干扰、改道安排，以及部分路段分阶段关闭的情况。
+
+该机构指出，交通流向将根据桥梁工程的不同施工阶段作出调整。
+
+因此，当局促请公众提早规划行程，遵守现场交通指示牌，并使用指定的替代路线。
+
+公众也可参考当局提供的路线图，了解前往LRT3体育场站及公共停车场的通行路线。
+
+如有疑问，可联络项目主要承包商MRCB Builders私人有限公司，电话号码为019-688 5632。
+
+当局对施工期间造成的不便表示歉意，并感谢公众的配合。
+
+標籤：封路、LRT3、人行天桥
+
+
+---
 ### 奖掖加码·拓展导览员计划 雪州双管齐下推动国内游
 
 *2026-12-30 00:00｜蔡琦淮*
@@ -304,7 +332,7 @@ YANIS今日透过脸书发文指出，有兴趣的家长及监护人，可通过
 
 相关画面也显示，诊所环境卫生恶劣、缺乏妥善管理，笼子损坏，场内堆积垃圾，地面散落动物粪便。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/7c7641dfa6f38dff5073873ac0c54843.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>猫狗遗弃案接1920宗投诉 兽医局澄清适用法律条文</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F7c7641dfa6f38dff5073873ac0c54843.jpg&q=75"></div><p align="center"><em>猫狗遗弃案接1920宗投诉 兽医局澄清适用法律条文</em></p>
 
 標籤：兽医诊所、表罪成立、自辩
 
@@ -344,7 +372,7 @@ YANIS今日透过脸书发文指出，有兴趣的家长及监护人，可通过
 
 *2026-12-29 09:15｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F106860ad38a56abdeb683fb551d47ff0.webp&q=75"></div><p align="center"><em>教部推行一年级过渡计划 助6·7岁童适应小学环境</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/106860ad38a56abdeb683fb551d47ff0.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>教部推行一年级过渡计划 助6·7岁童适应小学环境</em></p>
 
 （布城29日讯）教育部学前教育处课程发展组副主任哈丽娜指出，政府将推行为期4周的2027年一年级过渡计划（PTTS），以 协助6岁 及7岁的学生适应小学环境。
 
@@ -370,11 +398,11 @@ YANIS今日透过脸书发文指出，有兴趣的家长及监护人，可通过
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/f21e6c53ae28829b14d62b42848a3cc7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>SIDEC助雪州初创企业 开拓国际市场</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/af3a38f772032527285ee75244a4733b.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Faf3a38f772032527285ee75244a4733b.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fc36245c124137950258d99741519f99.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ffc36245c124137950258d99741519f99.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d2aa5c5be3f62cd07240cb6fab1959b8.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd2aa5c5be3f62cd07240cb6fab1959b8.jpg&q=75"></div>
 
 （莎阿南29日讯）雪兰莪州持续通过各项商业考察团及策略合作，加强国际贸易网络，为本地企业创造更多进军全球市场的机会。
 
@@ -438,7 +466,7 @@ SIDEC的努力，也与雪州政府通过举办雪州国际商务峰会（SIBS�
 
 *2026-12-29 08:47｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75"></div><p align="center"><em>纵火收700·泼漆收400 男女受雇于大耳窿被捕</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>纵火收700·泼漆收400 男女受雇于大耳窿被捕</em></p>
 
 （吉隆坡29日讯）一对男女涉嫌受雇于非法放贷集团（大耳窿），以每次纵火收取700令吉、泼漆收取400令吉的酬劳，犯下多宗刑事毁坏案而遭警方逮捕。
 
@@ -516,7 +544,7 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 *2026-12-29 08:00｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/92c65de876b235118f8d18d393ecd779.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>男子冒充王储保镖行骗认罪 判2年监禁·鞭笞一下</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F92c65de876b235118f8d18d393ecd779.jpg&q=75"></div><p align="center"><em>男子冒充王储保镖行骗认罪 判2年监禁·鞭笞一下</em></p>
 
 （瓜拉雪兰莪29日讯）一名男子冒充雪兰莪王储 私人保镖 ，涉及手机及可负担房屋买卖交易、总额达3万5136万令吉的两项诈骗控状，并于今日俯首认罪后，被判处监禁2年及鞭笞一下。
 
@@ -542,9 +570,9 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 *2026-12-29 07:44｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e7cfe4f5733cff14615ab9037c2dfa33.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>网传实达阿南现非法聚居地 移民局：已被执法和拆除</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe7cfe4f5733cff14615ab9037c2dfa33.jpg&q=55"></div><p align="center"><em>网传实达阿南现非法聚居地 移民局：已被执法和拆除</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f276e629b160b18a64cd0af2e6184edb.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff276e629b160b18a64cd0af2e6184edb.jpg&q=75"></div>
 
 （莎阿南29日讯）社交媒体流传实达阿南（Setia Alam）出现外籍人士非法聚居地，移民局接报后即率队到场视察，发现有关的聚居地已被拆除。
 
@@ -574,7 +602,7 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 *2026-12-29 07:31｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/11483084c58c75478c8d168f691c40e1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【黄金投资案】警方再捕5人包括2推销员</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F11483084c58c75478c8d168f691c40e1.jpg&q=75"></div><p align="center"><em>【黄金投资案】警方再捕5人包括2推销员</em></p>
 
 （吉隆坡29日讯）警方昨日再逮捕5名人士，包括两名推销员，以协助调查涉及一家连锁金店的投资诈骗案。
 
@@ -600,9 +628,9 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 *2026-12-29 07:10｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b0cef736d3051b76e1ee99bc0218b55f.png?w=800&ssl=1&quality=75"></div><p align="center"><em>各校自行敲定何时发开学援金 教育部：RM200禁止从中扣款</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb0cef736d3051b76e1ee99bc0218b55f.png&q=75"></div><p align="center"><em>各校自行敲定何时发开学援金 教育部：RM200禁止从中扣款</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/2bdbebf84a01e98ecef476e9ffb2f951.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F2bdbebf84a01e98ecef476e9ffb2f951.jpg&q=75"></div>
 
 （布城29日讯）各校将自行敲定向家长发放2027年 开学援助金（BAP） 的日期，以确保发放过程顺利。
 
@@ -640,7 +668,7 @@ MPKL今日透过脸书发文指出，垃圾管理和环境卫生局官员于本�
 
 *2026-12-29 07:07｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/74a4dd39b4fdf8166efa2b5085423e67.png?w=800&ssl=1&quality=75"></div><p align="center"><em>公正党报警举报阿斯拉夫 曲解元首谕令</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F74a4dd39b4fdf8166efa2b5085423e67.png&q=75"></div><p align="center"><em>公正党报警举报阿斯拉夫 曲解元首谕令</em></p>
 
 （吉隆坡29日讯）人民公正党今日针对巫统总秘书拿督阿斯拉夫昨日（28日）发表的声明，向八打灵再也警区总部报案，指后者曲解国家元首谕令的真实含义。
 
@@ -682,7 +710,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 *2026-12-29 06:47｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75"></div><p align="center"><em>水泥桶绑腰女浮尸案 警方仍追查主嫌下落</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8554de01ca4b5b36708a1b0377c884a5.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>水泥桶绑腰女浮尸案 警方仍追查主嫌下落</em></p>
 
 （哥打峇鲁29日讯）针对道北甘榜直落仁祖那发现 女浮尸案 ，警方证实目前正积极追捕主要嫌犯的下落。
 
@@ -716,7 +744,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 *2026-12-29 06:31｜Amirahwani Rahimi*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9e98fd1818a53ae356cd32054fb5ac42.webp&q=75"></div><p align="center"><em>农业不再是“日晒雨淋” 智能科技吸引年轻世代投身</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9e98fd1818a53ae356cd32054fb5ac42.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>农业不再是“日晒雨淋” 智能科技吸引年轻世代投身</em></p>
 
 （莎阿南讯）穿着整齐衬衫、打着领带，只需一部智能手机便能管理农作物——这样的工作画面，或许颠覆了人们过去对农业工作的传统印象。
 
@@ -740,7 +768,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 “只有自信，却缺乏知识，也无法帮助他们在这条道路上走得更远。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa3956b957a05263ed225d41f02381401.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a3956b957a05263ed225d41f02381401.jpg?w=800&ssl=1&quality=75"></div>
 
 尽管现代农业科技日新月异，但确保农作物健康生长的基本条件并没有太大改变。
 
@@ -770,7 +798,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 *2026-12-29 06:16｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F6c97d8a4f1bd99d95ab5dde25faf90ed.jpg&q=75"></div><p align="center"><em>警方截船破毒品走私 铁观音包装内藏306公斤冰毒</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/6c97d8a4f1bd99d95ab5dde25faf90ed.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>警方截船破毒品走私 铁观音包装内藏306公斤冰毒</em></p>
 
 （浮罗交怡29日讯）大马海事警察第一分区（浮罗交怡）于12月23日在浮罗交怡海域截获一艘涉嫌用于毒品走私的船只，起获306.70公斤疑似冰毒，估计市值达1533万5000令吉。
 
@@ -896,7 +924,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 *2026-12-29 04:34｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F745f6ec0e9b7a66d7087d36616fb53e8.jpg&q=75"></div><p align="center"><em>政府重组合法稻米种子分配机制 确保透明公平·惠及稻农</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/745f6ec0e9b7a66d7087d36616fb53e8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>政府重组合法稻米种子分配机制 确保透明公平·惠及稻农</em></p>
 
 （吉隆坡29日讯）农业及粮食安全部将重组合法稻米种子（BPS）补贴配额的分配机制，确保有关机制更透明、公平及奏效。
 
@@ -1024,7 +1052,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 *2026-12-29 07:00｜Sofia Nasir*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/9490191ea440d1fdde75d710b73fe3fc.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>六岁儿童提早入学 专家：有助社交情绪及认知发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F9490191ea440d1fdde75d710b73fe3fc.jpg&q=75"></div><p align="center"><em>六岁儿童提早入学 专家：有助社交情绪及认知发展</em></p>
 
 （莎阿南28日讯）六岁儿童进入小学一年级，不仅能提早接触正规教育，也有助于促进他们在社交、情绪、身体及认知等方面的全面发展。
 
@@ -1042,7 +1070,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 她也指出，学校同样扮演重要角色，应提供包容且适合儿童的学习环境，并充分考虑每名学生在成熟程度及发展阶段上的差异。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/2bdbebf84a01e98ecef476e9ffb2f951.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F2bdbebf84a01e98ecef476e9ffb2f951.jpg&q=75"></div>
 
 英丹进一步指出，每名儿童的准备程度各不相同，家长及学校必须理解这一点，避免孩子在入学初期因被要求达到特定标准而承受压力。
 
@@ -1062,11 +1090,11 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 *2026-12-29 06:00｜Nur Aishah Mohd Amin*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/d7ae57a06c64da3f0290c414565da7f1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>LRT3带动雪州交通转型 完善首末公里接驳才能发挥效益</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fd7ae57a06c64da3f0290c414565da7f1.jpg&q=75"></div><p align="center"><em>LRT3带动雪州交通转型 完善首末公里接驳才能发挥效益</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8b0f797ac5e24641dbe4c137753902bd.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8b0f797ac5e24641dbe4c137753902bd.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/25adcf44d172f7f6feedbbf762dde78d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F25adcf44d172f7f6feedbbf762dde78d.jpg&q=75"></div>
 
 莎阿南轻快铁第三路线（LRT3），又称莎阿南线（Laluan Shah Alam），于去年 6月29日通车 ，进一步扩大雪州公共交通网络，尤其加强巴生谷西部地区的交通衔接。
 
@@ -1076,7 +1104,7 @@ SekPur秘书拉扎里说，阿斯拉夫的声明被指引起混淆，因为各�
 
 目前，当局也将关注重点延伸至车站周边设施的改善，确保更多民众能在日常生活中善用公共交通服务。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/bd8e9be0596c63c51f34624d939b536b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fbd8e9be0596c63c51f34624d939b536b.jpg&q=75"></div>
 
 LRT3自2015年获批以来，历经逾10年发展，期间面对成本调整、建设范围变更、工程延误及技术问题等挑战，最终才正式投入运作。
 
@@ -1096,7 +1124,7 @@ LRT3自2015年获批以来，历经逾10年发展，期间面对成本调整、�
 
 2026年8月15日： 为期6周的免费乘搭期结束，列车正式开始收费。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/247b4c629f8de317331526f3713e8c1b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F247b4c629f8de317331526f3713e8c1b.jpg&q=75"></div>
 
 民众使用公共交通的旅程，并非从踏上列车那一刻才开始，而是从离开住家时便已展开。
 
@@ -1120,7 +1148,7 @@ LRT3投入运作后，莎阿南大臣站（Stesen Dato’ Menteri）周边行人
 
 对此，雪州地方政府及旅游行政议员黄瑞林指示马来西亚国家基建公司（Prasarana）及发展商加快相关基础设施建设。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/c42bbe1bf867f27919119e6bb3fd54c2.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fc42bbe1bf867f27919119e6bb3fd54c2.png&q=75"></div>
 
 雪州交通事务行政议员黄思汉与地方政府及相关机构展开 人行道审查 ，以鉴定公共交通使用者面对的问题。
 
@@ -1130,7 +1158,7 @@ LRT3投入运作后，莎阿南大臣站（Stesen Dato’ Menteri）周边行人
 
 雪州所有地方政府也接获指示，针对公共交通枢纽及学校周边的行人道进行通行便利性与安全审查。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f4d2d9093c0802a5e77ceae9016e040f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff4d2d9093c0802a5e77ceae9016e040f.jpg&q=75"></div>
 
 雪州政府在2027年雪州财政预算案中宣布，将在全州增建总长35公里的行人道，方便居民前往各主要地点，包括公共交通车站。
 
@@ -1142,7 +1170,7 @@ LRT3投入运作后，莎阿南大臣站（Stesen Dato’ Menteri）周边行人
 
 不过，厢型车数量有限，以及等候时间过长，尤其在交通高峰时段，仍是乘客面对的挑战。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3be6c35cb9fe5956f0535dfc7a39fbf7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3be6c35cb9fe5956f0535dfc7a39fbf7.jpg&q=75"></div>
 
 LRT3通车时，也获得40辆接驳巴士支援，涵盖13条路线及323个停靠站；另外还有44辆电召客货车，服务范围覆盖20个地区。
 
@@ -1152,7 +1180,7 @@ LRT3通车时，也获得40辆接驳巴士支援，涵盖13条路线及323个停
 
 这些措施旨在配合《第二雪兰莪计划》（RS-2）所制定的目标，将公共交通使用率提高至60%。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/5b47fa8f33b4b4f85a5c982394f6a569.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F5b47fa8f33b4b4f85a5c982394f6a569.png&q=75"></div>
 
 LRT3通车为沿线地区带来变化，不仅缩短日常通勤时间，也为当地商家及旅游业开拓新机会。
 
@@ -1176,7 +1204,7 @@ LRT3的启用，也配合雪州发展机构（PKNS）主导、总值30亿令吉�
 
 这项以公共交通为导向的发展计划（TOD），整合商业区、住宅区、公共设施及交通网络，旨在重新带动莎阿南市中心的发展。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/819370c9079138824c91869afd50db4e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F819370c9079138824c91869afd50db4e.jpg&q=75"></div>
 
 LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯。
 
@@ -1527,50 +1555,6 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 她重申，有关事项应重新从“全政府协作”（whole of government）的理念出发，进行全面审视。
 
 標籤：MPSepang、数据中心
-
-
----
-### 两年营业执照应保留弹性 陈芳心促提供费用优惠
-
-*2026-12-29 00:00｜刘淑美*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F8635e7e19a91ff11071226d82b422863.jpg&q=75"></div><p align="center"><em>两年营业执照应保留弹性 陈芳心促提供费用优惠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F9b9563cb1ab96634d911f925175c3b36.jpg&q=75"></div>
-
-（莎阿南29日讯）马来西亚食品厂商联合会总会长陈芳心赞成将营业执照改为 每两年更新一次 ，但建议政府为第二年的执照费用提供特别折扣，以减轻商家的现金流负担。
-
-他说，若商家必须一次过缴付 两年的执照 费用，等于提前动用第二年的营运资金，因此政府应提供适当优惠，而非直接向商家征收全额费用。
-
-“这等于要求商家在一年内缴付两年的执照费。如果没有任何优惠，商家为何要提前把资金交给政府？毕竟，他们原本可以每年按时缴费，除非本身的资金流动非常充裕。”
-
-他指出，目前各行业的营业执照费用介于1000至2000令吉，实际收费则视行业性质及经营模式而定，包括是否设有冷冻、冷藏设备或办公室等。
-
-陈芳心认为，执照更新制度应保留弹性，让商家自行选择每年或每两年更新一次，可参考驾驶执照或护照的更新方式，而不应强制所有商家采用两年更新制度。
-
-“我并不反对两年更新执照的构想，但希望政府赋予商家选择权，同时提供适当折扣和伸缩性。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2016%2F02%2Fac5576ae524cb98cfe8fd858fc6f66a0.jpg&q=75"></div>
-
-据《雪兰莪媒体》此前报道，雪州地方政府、旅游及新村事务行政议员拿督黄瑞林在2026年11月期间指出，这项“雪州人民速度”的政策（Dasar Speed Rakyat）旨在减少官僚程序、节省时间，并 简化商家与地方政府 之间的事务。
-
-“大臣已指示，凡是没有问题、未被列入黑名单且拥有良好纪录的商家，营业执照可获批为期两年，这是全新的突破，也是所有商家的好消息。他们可以一次缴付两年的执照费用，之后才进行重新评估。”
-
-营运成本上涨加重负担 陈芳心促政府与业界对话
-
-在行政程序方面，陈芳心认为，地方政府目前已逐步落实电脑化及线上服务，包括营业执照和门牌税更新，商家无需亲自携带文件到柜台办理，办事便利性较以往有所提升。
-
-至于无法更新营业执照的厂家，他指出，主要是因为拖欠罚款，只要清还相关款项，便可继续办理更新手续。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fwp-content%2Fuploads%2F2025%2F07%2Fmb-new.jpg&q=75"></div>
-
-陈芳心也透露，目前雪州新设立工厂的营业执照须每6个月更新一次，但商家仍需一次过缴付全年的执照费用，增加业者的资金负担。
-
-“目前市场行情欠佳，人工及各项营运成本持续上涨，但产品价格却不能随意调高，即使只是小幅度起价，累积起来也会加重商家的经营压力。”
-
-他表示，已就上述问题向雪州行政议员反映，并建议政府在推行或调整营业执照相关规定前，先与商会、行业工会及其他商业组织展开对话，听取实际经营者的意见，再制定合适的执行方式。
-
-標籤：执照、陈芳心、营业执照、雪州人民速度政策
 
 
 ---
@@ -2046,7 +2030,7 @@ LRT3通车后的挑战，是如何让更多居民将其纳入日常出行习惯�
 
 *2025-12-09 00:30｜张语萱*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=800&ssl=1&quality=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div>
 

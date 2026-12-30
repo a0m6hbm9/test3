@@ -1,10 +1,22 @@
+### Google says hacker accessed code from two AI models
+
+*2026-12-30 08:17*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883343_1_20261230081730.jpg?w=800&ssl=1&quality=75"></div>
+
+Google did not detail the scope of the theft, fuelling concerns that model weights – the prized end product of expensive training to build the AI models – may have been compromised. Image: Reuters
+
+An unidentified hacker accessed and copied the code from two of Google's AI models, known as Gemini 4 Hydrogen and Carbon, in a cloud-based "testing environment," the tech giant said on Tuesday, in what experts said was the first disclosed theft of AI technology from a major Silicon Valley firm. "There are no signs of model tampering, insider involvement, or unauthorised access to customer, user, or training data," Google said in a blog post. However, the company did not address whether the underlying model weights were copied. Model weights reflect the knowledge acquired by the model during training, which complements the instructions contained within the code. "If they've got the weights, [they] could take off the safeguards . . . there's really scary capabilities that no one else has seen in the wild yet," a former UK security official told the Financial Times. The incident, which Google described an an "unauthorised exfiltration," occured on December 24 and 25, and the company said it was also "working with law enforcement to investigate the incident and identify the attacker." "We have seen a number of attempts to access, distil, or exfiltrate code of AI models from Google and other AI companies," the blog post continued. The company describes its Carbon model as its "strongest reasoning model" which is ideal for tasks like software engineering, scientific research and cybersecurity. Cybersecurity experts said the breach's severity depended on what exactly was stolen. "Assuming 'model code' refers to their inferencing stack or surrounding systems, this isn't all that worrying," said Juan Andres Guerrero-Saade, distinguished fellow for security and AI research at cybersecurity firm SentinelOne, referring to the software setup that runs a trained AI model to produce answers. "If it's opaque shorthand for 'model weights,' then that's a different level of concern altogether. Model weights are considered the crown jewels of the AI trade. They represent the condensed results of a very expensive pipeline of data and computation that an attacker could probably make use of in replicating part of Google's offering." The Google hack marks the first publicly known occurrence of code theft from a leading AI company, according to Isaac Evans, the founder and CEO of software security firm Semgrep. He said that might simply be because "Google’s excellence at security means they might be more likely to detect a leak like this than other players." Matt Suiche, an engineer at agentic AI cybersecurity company Tolmo, said while it was the first such announcement, it would not likely be the last. "We assume that frontier labs have been targeted because they are highly valuable targets now, if not the most valuable target in the realm of computing," Suiche said. He noted that Google's disclosure came two days after French AI company Mistral said it suffered a “security incident” that affected its testing environments. Mistral did not disclose when the incident happened or provide details of what was compromised. (Agencies)
+
+
+---
 ### South Africa blow away England to win 2nd Test
 
 *2026-12-30 07:57*
 
 England's batsmen were blown away as South Africa levelled the series with a 191-run win on the fourth day of the s...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883308_1_20261230003427.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883308_1_20261230003427.jpg?w=800&ssl=1&quality=75"></div>
 
 Handshakes all round after the South Africans levelled the Test series at one apiece. Photo: Reuters
 
@@ -16,7 +28,7 @@ England's batsmen were blown away as South Africa levelled the series with a 191
 
 *2026-12-30 07:52*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883332_1_20261230075201.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883332_1_20261230075201.jpg?w=800&ssl=1&quality=75"></div>
 
 Davis was first acquired by Washington from the Dallas Mavericks in February. File photo: Reuters
 
@@ -28,11 +40,11 @@ Washington Wizards star Anthony Davis is heading to the Golden State Warriors in
 
 *2026-12-30 07:44*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883331_1_20261230070916.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883331_1_20261230070916.jpg?w=800&ssl=1&quality=75"></div>
 
 Manchester City squandered the chance to close to within one point of Premier League leaders Arsenal in their 0-0 draw against Everton. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883331_2_20261230070916.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883331_2_20261230070916.jpg?w=800&ssl=1&quality=75"></div>
 
 Brighton remain third on 34 points after drawing 1-1 at Tottenham Hotspur. Photo: Reuters
 
@@ -46,7 +58,7 @@ Manchester City blew the chance to apply pressure to Arsenal in the Premier Leag
 
 Spain's King Felipe VI on Tuesday asked the leader of the mainstream conservative Popular Party (PP), Alberto Nunez...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883310_1_20261230004350.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883310_1_20261230004350.jpg?w=800&ssl=1&quality=75"></div>
 
 Spain's King Felipe receives the leader of the Spanish People's Party (PP) Alberto Núñez Feijóo. Photo: Reuters
 
@@ -58,7 +70,7 @@ Spain's King Felipe VI on Tuesday asked the leader of the mainstream conservativ
 
 *2026-12-30 07:35*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883314_1_20261230014504.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883314_1_20261230014504.jpg?w=800&ssl=1&quality=75"></div>
 
 Rescuers are continuing their search for six missing people, after two others were confirmed dead. Photo: Reuters
 
@@ -70,7 +82,7 @@ German police suspect that a resident may have triggered a deadly explosion and 
 
 *2026-12-30 07:33*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883316_1_20261230022932.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883316_1_20261230022932.jpg?w=800&ssl=1&quality=75"></div>
 
 It was third time lucky for Nasa's Anil Menon and Joshua Kutryk of the Canadian Space Agency on Tuesday. File photo: AFP
 
@@ -82,9 +94,11 @@ Two space-walking astronauts successfully completed the installation on Tuesday 
 
 *2026-12-30 07:31*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883312_1_20261230013549.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883312_1_20261230013549.jpg?w=800&ssl=1&quality=75"></div>
 
 US Democrats are pushing to regulate artificial intelligence amid growing alarm about the risks posed by AI. File photo: Reuters
+
+Sean Kennedy reports
 
 Elon Musk, Sam Altman and Dario Amodei are among the CEOs of leading US AI companies who will testify before the US Congress on February 9, in an early test of how aggressively the incoming Democratic majority intends to regulate the industry. Alphabet's Sundar Pichai and Meta's Mark Zuckerberg will also testify before the House Energy and Commerce Committee, incoming chairman Frank Pallone Jr said on Tuesday. The hearing will be among the first held by the new Congress. Democrats swept November's midterm elections after campaigning heavily on tighter AI regulation, setting the stage for increased scrutiny of an industry that has faced relatively little federal oversight. Congress has so far largely left the fast-moving industry unregulated, while US President Donald Trump has favoured a light-touch approach and opposed state-level AI laws. "The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails," said Pallone, a New Jersey Democrat. Separately on Tuesday, incoming Senate Health, Education, Labour and Pensions Committee Chairman Bernie Sanders said he would invite the five executives, along with Microsoft CEO Satya Nadella, to testify about AI's potential risks to jobs, public health and society. Sanders, an independent senator from Vermont, warned in a letter to the executives that unchecked AI could destroy millions of jobs, undermine privacy and potentially threaten humanity's existence. Public sentiment toward AI companies has soured sharply. Seven in 10 Americans think AI could trigger a US doomsday event within a decade, a Washington Post-Ipsos poll showed earlier this month. Concerns have also mounted over AI's potential to displace workers and concentrate economic power. The New York Times reported on Tuesday that Meta's chief AI officer, Alexandr Wang, told a private gathering of startup founders that AI would eventually replace human workers. Wang referred to humans as "retards" and said AI would be better at building businesses than people, the report said, citing a recording of the discussion. He also raised concerns about the risks of developing dangerous AI systems, including biological threats, societal collapse and a potential conflict with China, according to the report. "These excerpts are clearly taken out of context," Wang said in an emailed statement to Reuters, adding that he had been specifically asked to explore provocative scenarios about AI's future. "I take seriously the risks associated with AI and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated," he said. "It is very likely that Congress will look to increase regulation of the AI sector as a consequence of the mandate they received from voters in November," said Gil Luria, chief investment officer at Schnitzer Foundations. "AI leaders will aim to help shape this regulation so as not to see a slowdown in AI development as more regulation gets enacted." Altman has called for federal oversight, proposing a dedicated agency to regulate the most powerful AI systems, set common safety standards and prevent potentially catastrophic harm. Amodei, meanwhile, has advocated mandatory safety testing, independent oversight and slowing the development of increasingly powerful AI models until adequate safeguards are in place. (Reuters)
 
@@ -94,7 +108,7 @@ Elon Musk, Sam Altman and Dario Amodei are among the CEOs of leading US AI compa
 
 *2026-12-30 07:22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883334_1_20261230072208.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883334_1_20261230072208.jpg?w=800&ssl=1&quality=75"></div>
 
 A US judge said Truth API fees of up to US$100,000 a month likely violate plaintiffs' equal-access rights. File photo: Reuters
 
@@ -108,7 +122,7 @@ A US judge ruled against US President Donald Trump on Tuesday, finding that paid
 
 Democratic People's Republic of Korea (DPRK) leader Kim Jong Un said in his speech at the Supreme People's Ass...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883333_1_20261230071325.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883333_1_20261230071325.jpg?w=800&ssl=1&quality=75"></div>
 
 DPRK leader Kim Jong Un also condemned the US attack on Cuba, calling it the most severe violation of its sovereignty. Photo: KCNA via Reuters
 
@@ -120,7 +134,7 @@ Democratic People's Republic of Korea (DPRK) leader Kim Jong Un said in his spee
 
 *2026-12-30 07:04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883324_1_20261230055341.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883324_1_20261230055341.jpg?w=800&ssl=1&quality=75"></div>
 
 Investors are questioning whether or not they will ever see a return on the massive amounts of money pumped into the AI trade. File photo: Reuters
 
@@ -132,7 +146,7 @@ US stocks closed lower on Tuesday, as worries over the AI trade weighed on tech 
 
 *2026-12-30 06:57*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883330_1_20261230065723.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883330_1_20261230065723.jpg?w=800&ssl=1&quality=75"></div>
 
 The US Federal Aviation Administration had earlier banned American commercial flights over most of Cuba, but is now scaling back the airspace restrictions. Photo: Reuters
 
@@ -235,6 +249,8 @@ China is expected to see an average of 2.36 million cross-border passenger trips
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883269_1_20261229172646.jpg&q=75"></div>
 
 The helipad will, upon entering service, bring speedy treatment for patients on remote islands. Photo: RTHK
+
+Carmen Chan speaks to Hailey Yip
 
 A rooftop helipad, dedicated cardiology and neurology floors and expanded emergency facilities are among the features of Queen Mary Hospital’s new 34-storey clinical building. The hospital said preparations for relocating multiple clinical services are already complete. The new building has a gross floor area of more than 140,000 square metres and can accommodate more than 900 beds and 26 operating theatres. The rooftop helipad, expected to open in the third quarter of next year, will serve as one of the emergency landing sites for responding to disasters and accidents and will strengthen support for patients on remote islands. Under the current arrangement, patients from outlying islands are transferred from the Cheung Chau helipad to Wan Chai before being taken to the hospital. With the new helipad, patients will be flown directly to the hospital. “We have the new services, which includes the helipad, which can shorten the transportation time from the outlying islands,” said Carmen Chan, deputy chief of service at the hospital’s department of medicine. “We expect about 20 minutes shortening in the transportation time.” Cardiology and neurology will each have a dedicated floor, providing one-stop treatment, while new hybrid operating theatres and cardiac catheterisation laboratories will promote cross-specialty collaboration. As for the new accident and emergency department, relocation is set for January 20. The department will be more than twice the size of the existing one and will be equipped with more advanced facilities. It will also include an independent dedicated waiting area for children and people in need, as well as a negative-pressure fever waiting area. The hospital also said the stroke centre’s green channel arrangements have been fully enhanced. Ambulances will be able to reach the main entrance of the A&E department directly via a dedicated lane without having to share the roadway with other vehicles. The hospital aims to complete the service relocation before the Chinese New Year.
 
@@ -625,15 +641,3 @@ Hong Kong’s external merchandise trade posted another month of strong year-on-
 Emergency responders sift through the remains of a building for survivors in Leverkusen. Photo: Reuters
 
 One person was killed and four were injured after an explosion caused an apartment building to collapse in the western German city of Leverkusen early on Monday, public broadcaster WDR said, citing the country's state interior minister Herbert Reul. Around 300 emergency workers were searching the rubble for survivors, with several residents already pulled out alive and others still missing. The four-storey building in the city's Alkenrath district collapsed overnight after neighbours reported hearing a loud explosion, Bild newspaper reported. "It seems that the explosion happened from above, not below," Reul said at the scene, according to WDR. He cautioned against speculation about the reason for the collapse and the chances of finding survivors. Residents told WDR that the house had no gas connection and was connected to the district heating system. Rescue workers used sniffer dogs and picks to search through the wreckage by hand, while a crane was brought in to remove heavy concrete debris. Smoke continued to rise from the site of the collapse as neighbouring buildings were evacuated. Authorities said 15 people were registered at the building, but it remained unclear how many were inside when it collapsed. (Reuters)
-
-
----
-### HK, Kospi bear brunt of losses from US chip concerns
-
-*2026-12-28 17:05*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883124_2_20261228181312.jpg&q=75"></div>
-
-The Hang Seng Index ended trading for Monday down 313 points, or 1.4 percent, at 22,383 in Hong Kong. File photo: RTHK
-
-Hong Kong shares fell the most in a month on Monday while mainland stocks edged lower as chip-curb worries and slowing industrial profit growth data weighed on risk appetite. The Hang Seng Index ended trading for the day down 313 points, or 1.4 percent, at 22,383 on turnover of HK$157.69 billion as the benchmark logged its worst day in a month. The tech index dropped 126 points, or 3.5 percent, to 3,495 while the China Enterprises Index fell 139 points, or 1.8 percent, to 7,609. On the mainland, the benchmark Shanghai Composite Index inched four points, or 0.11 percent, down to end at 3,553. The Shenzhen Component Index was 35 points, or 0.34 percent, lower at 10,274 while the ChiNext was up five points, or 0.23 percent, at 2,194. Turnover for the main Shanghai and Shenzhen markets amounted to about 1.13 trillion yuan, down from 1.23 trillion yuan on Friday. Fibre optic, wind power equipment and battery stocks led gains while precious metals, film and cinema, as well as real estate stocks were among the biggest losers. Market sentiment remains under pressure, with investors closely monitoring the fallout from sweeping US chip export controls and potential countermeasures from China. The losses came after US President Donald Trump said on Sunday he would allow a bill meant to curb China's access to advanced AI chips to become law without his signature, and warned that it would harm relations with Beijing. Hong Kong-listed chip and large language model shares led the decline. Z.AI tumbled 19 percent in its worst showing in five months while chipmaker SMIC dropped 5.2 percent to its lowest closing level in 18 months. Analysts said external headwinds, including the chip curbs and growing expectations for another US rate hike in January, dampened sentiment. "Reduced availability of overseas AI chips is, on one hand, slowing the pace of domestic computing infrastructure expansion, while on the other, it is altering market assumptions for supply chain orders and capital expenditure guidance," Nanhua Futures said in a note. In mainland A-shares, optical networking and telecommunication shares outperformed as data showed profits at makers of computers, communication equipment and other electronics jumped 103.1 percent in January-November, making electronics the strongest-performing sector. Cybersecurity shares including Topsec Technologies and Tongding Interconnection Information jumped by their daily upper limit of 10 percent after domestic media outlet Caixin reported that hackers using AI breached settlement accounts at more than 50 third-party payment firms in China. The startup board ChiNext Composite index rose 0.2 percent and Shanghai's tech-focused Star50 index was down 1.8 percent. In Tokyo, the Nikkei fell 297 points, or 0.49 percent, to close at 59,947, with losses of 1.07 percent for chip-testing equipment maker Advantest and 3.24 percent for memory chipmaker Kioxia. The broader Topix reversed course to end five points, or 0.14 percent, higher at 3,916. In Seoul, the Kospi ended down 107 points, or 2.05 percent, at 5,139, with falls of 2.72 percent for index heavyweights Samsung Electronics and 3.74 percent for SK Hynix. (Agencies)

@@ -32,7 +32,7 @@ By simply visiting fashion magazine website Grazia, iPhone users with old softwa
 
 *2026-12-29 22:31｜Andrew McGarry and Henry Hanson*
 
-It was a horror start for Australia with Josh Inglis dismissed LBW three overs into the final day of the Boxing Day Test, but Steve Smith and Alex Carey have looked fluid since, taking the hosts' lead past 100. Follow live.
+The Black Caps claim the enormous wicket of Steve Smith and move a step closer to a first series win in Australia since 1986. Follow live.
 
 標籤：Cricket、Sport
 

@@ -1,10 +1,26 @@
+### 政府常务副总理范家足：保护诚信经营的企业 为经济增长注入动力
+
+*2026-12-29 19:43｜更新：2026-12-29 19:49*
+
+越通社河内——12月29日下午，胡志明共产主义青年团中央委员会、越南青年联合会中央委员会和越南青年企业家协会在河内联合举办2026年越南民营经济论坛（VPSF）高级别会议，全国1000多名典型企业家和企业代表出席会议。 越共中央政治局委员、政府常务副总理范家足在会上发表指导讲话时，高度评价胡志明共产主义青年团中央委员会、越南青年联合会中央委员会和越南青年企业家协会积极主动与各部委、地方政府协调举办本届论坛。论坛以“青年企业家—引领创新—促进增长”为主题，准确聚焦当前企业界和经济发展面临的问题。 范家足认为，2026年越南民营经济论坛组织工作中值得肯定的一点是思维方式的转变，即从“提出问题”转向“共同寻找解决方案”，从“提出政策建议”转向“携手参与政策制定”。 本着这一精神，范家足建议各级各部门在组织实施法律方面取得明显进展，增强民众和企业的信心。在保持宏观经济稳定、控制通胀、确保经济各项重大平衡的同时，政府将继续着力完善体制机制，保障经营自由权、财产权和公平竞争；保护诚信经营者的合法、正当权益，因为这正是保护国家增长动力；严格落实不将经济、民事关系刑事化的方针；检查、监察工作必须依法依规进行。 关于提升国内企业竞争力，范家足建议加强企业间的联系，为越来越多越南企业参与国内外集团的供应网络创造条件。要促进企业发展，就必须为企业获得资金来源提供便利。 范家足要求各部委和地方政府关注并支持企业提升人力资源质量；加强技术研究、应用和转让，以及产品质量测试、检验和认证工作；同时研究越南青年企业家协会关于在地方发展创新中心的建议，推动以企业为中心的发展方向，发挥研究院所和大学的科技潜力，使研究和创新活动与企业实际需求以及各地方的优势相结合。 范家足还指出，要发挥国内市场优势，为越南企业和品牌进一步拓展国际市场创造条件；同时高度重视青年企业家提出的保护拥有50多年历史的越南品牌这一问题。
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbahpwb-kgN13Ciddo4jN-tnv0WL0nQ6Ki8qX9q40VvJRA/vnanet_tuc-1.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+越共中央政治局委员、政府常务副总理范家足向越南青年企业家协会赠送纪念品。图自越通社
+
+越共中央委员、胡志明共产主义青年团中央委员会第一书记裴光辉表示，越南民营经济论坛打造了一个开放的对话平台，将生产经营实践中的问题与政策制定和完善过程联系起来。值得肯定的是，青年企业家群体不仅反映企业面临的困难和障碍，还主动开展研究、建言献策、提出解决方案，展现出愿与党和国家携手解决国家发展进程中所面临问题的积极态度。 在2026年越南民营经济论坛高级别会议上作引导性报告时，越南青年企业家协会副主席刘氏清梅介绍，2026年越南民营经济论坛历时9个多月，共举办31场地方对话会、3场区域内生动力对接圆桌会议、1场人工智能专题会议以及1场在新加坡举行的国际咨询会议，吸引代表参加逾7000人次。仅在31场地方对话会上，组委会就收集到1071条意见、建议和倡议。其中，321条意见在会议现场得到解决、答复或明确处理方向，占30%；549条意见得到地方政府及相关部门采纳，并为后续研究或建立解决机制确定方向，占51.3%；另有201条意见未能在会议上得到充分解决，已汇总并转交后续对话环节及有权的中央机关，占18.8%。（完）
+
+標籤：越南民营经济论坛、范家足、裴光辉、刘氏清梅、青年企业家、Kinh tế tư nhân、NQ 68
+
+
+---
 ### 越南国会主席陈青敏：严明纪律规矩，以履职质量作为评价标准
 
 *2026-12-29 19:27｜更新：2026-12-29 19:35*
 
 越通社河内——12月29日下午，越南国会主席陈青敏在国会大厦出席国会党委2026年工作总结暨2027年任务部署会议。 2026年，尽管工作任务繁重，国会党委仍保持团结统一，取得诸多显著成效。党建工作不断加强；第十六届国会代表和2026—2031年任期各级人民议会代表选举取得圆满成功。第十六届国会前3次会议通过了62部法律和6项规范性决议；监督、决定国家重大问题、数字化转型及议会外交等工作持续有序推进。 国会主席陈青敏发表讲话时对国会党委所取得的成绩给予表扬，同时要求各级党委实事求是地评估存在的不足，深入分析原因，集中力量加以整改；检查党支部组织生活质量、决议贯彻执行情况，以及党员政治品质、道德修养和生活作风的保持情况，主动识别政治、思想、道德和生活作风方面的退化表现以及“自我演变”、“自我转化”等问题。 他要求干部、党员切实增强责任意识，服从组织分工，不断提升数字技能并积极应用人工智能（AI）技术。进入2027年，国会党委必须严明纪律、严肃规矩，坚持以履职质量作为评价标准；高度重视立法质量，切实做好监督工作，依法决定国家重大事项。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D20gV2yMwr5zDFpXOmXipPSTFx2x5lXDwkdhPrZ2w63zNHkqXai00x7Ql-s_MkOEN9eKMiOvggse0jQlC8M-ceddlNY7S2DqEE95yZY1vBLg2r_t3rr4ZAZ32MlVc4FuTuNnQX6er4Vqw5b5D6DuNmDGIGqUDj3lq4hG9Gbfz6L6K%2Fvnanet_potal-chu-tich-quoc-hoi-du-nghi-trien-khai-phuong-huong-nhiem-vu-nam-2027-cua-dang-bo-quoc-hoi-9252500.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D20gV2yMwr5zDFpXOmXipPSTFx2x5lXDwkdhPrZ2w63zNHkqXai00x7Ql-s_MkOEN9eKMiOvggse0jQlC8M-ceddlNY7S2DqEE95yZY1vBLg2r_t3rr4ZAZ32MlVc4FuTuNnQX6er4Vqw5b5D6DuNmDGIGqUDj3lq4hG9Gbfz6L6K/vnanet_potal-chu-tich-quoc-hoi-du-nghi-trien-khai-phuong-huong-nhiem-vu-nam-2027-cua-dang-bo-quoc-hoi-9252500.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 与会代表。图自越通社
 
@@ -18,7 +34,7 @@
 
 *2026-12-29 18:31｜更新：2026-12-29 18:34*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYE6GUFJsi_PbFjG6M7SPol6bW_kqwwnNjzLcLfeicB2ug%2Fvnanet_tl-dec29.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYE6GUFJsi_PbFjG6M7SPol6bW_kqwwnNjzLcLfeicB2ug/vnanet_tl-dec29.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——12月29日下午，越共中央总书记、国家主席苏林在河内主持会议，与中央政策与战略部及有关机构就制定《提高经济生产率、质量和竞争力的国家战略提案》进行讨论。 在发展体制和国家生产率治理机制方面实现突破 在听取工作汇报和与会代表的意见后，越共中央总书记、国家主席苏林明确指出，该提案必须与国家自主战略以及越共中央委员会、政治局的各项战略决议紧密衔接，明确其在国家发展总体战略中的作用和附加价值，确保各项战略协调统一、相互衔接，避免相互重叠。 关于制定该提案的指导思想，越共中央总书记、国家主席苏林认为，应将提高生产率、质量和竞争力视为核心且贯穿始终的任务，因为这决定着增长模式的革新以及国家两个百年战略目标的实现。提高生产率取得的成果必须转化为人民收入、就业、生活水平和福利的改善。 关于重点解决方案，越共中央总书记、国家主席苏林指出，必须在发展体制和国家生产率治理机制方面实现突破。体制突破不能仅停留在改善营商环境层面，而必须创造新的生产能力，推动新兴经济产业和商业模式发展。要主动完善新兴经济领域和新技术领域的体制机制，实施受控试点机制，保护经营自由权、财产权和知识产权。 国家资源配置必须以经济社会效益、创造附加值的能力、形成新生产能力的潜力以及辐射带动效应为依据。要坚决重组或终止低效项目和计划，释放被低生产率活动占用的资源。优先安排公共投资，解决基础设施瓶颈问题，连接各增长极，降低物流成本，畅通私人投资渠道。 制定国家计划，发展具有引领作用的企业和基础工业企业。发挥国有企业在战略领域的作用，发展大型私营集团，鼓励企业对外投资，以引进并掌握核心技术和战略性知识产权。优先考虑能够转让技术、培训人才、扶持本土供应商研发的外商直接投资（FDI）项目，将优惠政策与承诺履行情况挂钩，并确保符合相关法律和国际承诺。 推动生产率、质量和竞争力实现根本性转变 越共中央总书记、国家主席苏林建议，在按照产业生态系统和战略价值链重新组织国家生产体系方面实现突破。国家发挥引领、协调和破解瓶颈的作用。大型企业发挥带头作用，连接中小企业、配套工业企业、大学和研究机构。要选择重点发展能够带动生产率提升、夯实能力基础并对国家自主具有重要意义的产业和战略价值链。 贯彻标准和技术规范先行一步的原则。主动预测、适应并协调国际标准，积极参与塑造国际标准，特别是在绿色转型、数字化转型、人工智能、排放和供应链责任等领域。统筹发展国家质量基础设施，提高计量、试验、检验、认可和符合国际标准的认证能力。 推动知识、技术和先进管理方式的传播，将缩小不同企业、地区和经济部门之间的生产率差距，与培育先行企业置于同等重要的位置。公共部门必须在提高生产率和质量方面走在前列。 为确保该提案的质量和进度，越共中央总书记、国家主席苏林要求中央政策与战略部及有关机构充分集中智慧、政治定力和责任担当，制定一份具有战略深度、科学依据扎实、政策举措有突破性、实施切实可行的提案，推动生产率、质量和竞争力实现根本性转变，为实现国家繁荣、强盛的发展愿景作出贡献。（完）
 
@@ -26,15 +42,51 @@
 
 
 ---
-### 越南首家加密资产交易所公布16种拟上线交易资产
+### 做好2027年丁未迎新春筹备工作
 
-*2026-12-29 15:39｜更新：2026-12-29 16:06*
+*2026-12-30 07:30*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8j3xpqORBhpMUcAxqpl-NVC%2Ftsmh.png.webp&q=75"></div>
+越南政府总理黎明兴刚签发2026年12月26日第43/CT-TTg号指示，其中要求组织好2027年丁未春节，确保节日欢乐、健康、安全、节俭。
 
-越通社胡志明市——在获越南财政部批准于加密资产市场试点框架内运营后，SCEX交易所公布了首批选定上线交易的16种加密资产清单。 据此，SCEX日前向财政部和国家证券委员会提交第87/2026/CBTT-SCEX号文件，报告拟在该平台上线交易的加密资产遴选情况。该清单共包含16种资产，涵盖多个类别。其中，底层区块链类包括比特币（BTC）、以太坊（ETH）、Solana（SOL）、BNB（BNB）、瑞波币（XRP）和波场币（TRX）等6种资产；稳定币类包括泰达币（USDT）和USD Coin（USDC）两种；此外，清单还纳入了两种与实物黄金挂钩的代币——Tether Gold（XAUT）和PAX Gold（PAXG）。 其余资产包括去中心化金融（DeFi）类的Uniswap（UNI）、Ethena（ENA）和Aave（AAVE）；现实世界资产（RWA）类的Ondo（ONDO）；预言机（Oracle）类的Chainlink（LINK）；以及数字身份类的Worldcoin（WLD）。 此前，于2026年12月24日，根据越南政府2025年9月9日颁布的第05/2025/NQ-CP号决议，财政部向SCEX颁发了第01/GP-BTC号牌照，允许其在越南提供加密资产交易市场组织服务。这是越南加密资产市场试点框架下首家获批牌照的企业。 根据牌照，SCEX获准开展四类业务活动，包括组织加密资产交易市场、加密资产自营交易、加密资产托管以及提供加密资产发行平台。该企业注册资本为10万亿越盾。 根据关于在越南试点开展加密资产市场的第05/2025/NQ-CP号决议，国内外投资者均可在获财政部许可的加密资产服务机构开设账户，以在越南境内进行加密资产的托管、买入和卖出。 在运营能力方面，SCEX表示已满足资本、法律、运营流程、技术基础设施、信息及系统安全等各项要求。2026年10月22日，该企业提交的四级信息系统安全等级建议方案已获越南公安部网络安全局批准。 在托管基础设施方面，系统采用交易与资产托管相分离的设计架构。投资者的大部分资产拟存放于冷钱包中，并结合密钥安全方案与多重签名审批机制。账户采用多重身份验证，同时系统实行全天候不间断监控。SCEX表示，正式提供服务的时间以及上线交易的加密资产具体清单将按规定另行公布。（完）
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV%2Fde-an.png.avif&q=75"></div>
 
-標籤：越南首家加密资产交易所、上线交易资产、交易资产、SCEX、加密资产清单、Kinh tế tư nhân、NQ 68
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+展开实施《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》（06号提案），依托国家人口数据库、居民身份证和VNeID电子身份认证平台等三大平台，逐步改变国家管理方式，精简业务流程，减少人工工作量和人力资源需求。
+
+標籤：越南政府总理黎明兴、第43/CT-TTg号指示、2027年丁未春节
+
+
+---
+### 植树节的意义
+
+*2026-02-25 08:00*
+
+响应胡志明主席“春天是植树节，让祖国一天天更加春意盎然”的号召，每逢春节来临、春回大地之际，全国人民都会踊跃参加植树节活动。在环境污染和全球气候变化对人类生活产生日益严重影响的背景下，随着国家大力推进工业化、现代化进程，植树节运动显得愈发意义重大、不可或缺。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV%2Fde-an.png.avif&q=75"></div>
+
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+展开实施《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》（06号提案），依托国家人口数据库、居民身份证和VNeID电子身份认证平台等三大平台，逐步改变国家管理方式，精简业务流程，减少人工工作量和人力资源需求。
+
+標籤：植树节、春节
+
+
+---
+### 2026 丙午春节：旅游业红红火火 接待游客1400万人次
+
+*2026-02-24 08:00*
+
+据越南文化体育旅游部国家旅游局估计，2026年丙午春节9天假期，全国旅游业预计共接待约1400万游客，同比去年增长12%，预示着全国旅游业将迎来一个充满活力、安全且蓬勃发展的旅游旺季。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV%2Fde-an.png.avif&q=75"></div>
+
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+展开实施《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》（06号提案），依托国家人口数据库、居民身份证和VNeID电子身份认证平台等三大平台，逐步改变国家管理方式，精简业务流程，减少人工工作量和人力资源需求。
+
+標籤：越南文化体育旅游部、旅游业、旅游旺季
 
 
 ---
@@ -42,23 +94,11 @@
 
 *2026-12-29 20:11｜更新：2026-12-29 20:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEBs3ZreaNR8qy7TYmRyS5pMR1UhSYX5tbch3krO5yPMA%2Fvnanet_pm-hung-dec29-1.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEBs3ZreaNR8qy7TYmRyS5pMR1UhSYX5tbch3krO5yPMA/vnanet_pm-hung-dec29-1.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——12月29日下午，越南政府总理黎明兴在河内出席财政部门2026年工作总结暨2027年重点任务部署会议。 会议报告指出，2026年，面对复杂多变的世界经济形势，财政部门重点开展政策参谋工作，主动、灵活地实施财政政策，为保持宏观经济稳定、促进经济增长作出贡献。GDP增速保持逐季提高的趋势，第一季度、第二季度和第三季度分别达到8.15%、8.81%和9.95%；全年居民消费价格指数涨幅控制在约4.5%的目标范围内。国家财政收入预计达到3134万亿越盾，比2025年增长18.3%；与此同时，为支持民众和企业而实施的免税、减税、延期缴纳税款、费用、规费及土地租金等政策，总规模约为429.2万亿越盾。 此外，公共投资资金到位情况积极，预计截至年底达到927.4万亿越盾，相当于政府总理下达计划的96.2%，比2025年增加172.2万亿越盾。全国预计有近110万家企业正在运营；外商直接投资（FDI）注册资本总额超过590亿美元，增长53.6%，实际到位资金达到325亿美元，为近5年来最高水平。 越南政府总理黎明兴在会议上发表指导讲话，明确指出财政部是一个多行业、多领域的部门，在政府机构中具有特别重要的地位。黎明兴总理强调，财政部管理范围广、专业要求高，在将发展目标与国家资源配置及平衡能力相结合方面发挥着核心作用。每一项增长目标都必须从整个经济的角度出发，结合每一项资金来源、每一项工程和每一个生产动力进行测算；每一项税收、投资或预算支出决策，也都会直接影响企业的投资决策以及地方政府提供公共服务的能力。 迈入2027年——中央确定的加速冲刺、实现年度和整个任期目标的关键一年，黎明兴总理要求财政部主动、全面测算实现各项目标所需的资源，准确确定优先重点，并紧密跟踪实施进程。 关于今后的方向和任务，黎明兴总理要求财政部继续扎实做好党的建设和整顿工作，建设廉洁、强大、全面发展的财政部门；继续完善内部组织机构，提高领导能力，强化主要负责人以身作则的责任，并严格控制政策制定、预算分配、项目选择和公共资产管理等环节的权力运行。 与此同时，黎明兴总理指出，必须提升战略参谋水平，主动调控宏观经济、财政政策和价格；发挥政府“首席经济师”的作用；加强分析和预测，及早识别机遇与风险，并制定三个层次的增长方案：基准情景、乐观情景和不利情景。 黎明兴总理强调，财政部应重点做好参谋、评估和要求工作，协助政府完善2027年经济运行方案及各项调控措施。关于国家财政收入任务，财政部必须力争实现超过3330万亿越盾的目标，比2026年实际执行结果增长9.1%；在培育税源的基础上，做到依法征收、应收尽收、及时征收，并打击税收流失、转移定价和商业欺诈行为，从而确保中央预算发挥主导作用，同时增强地方预算的主动性。 黎明兴总理还要求在体制和法律方面实现突破，做好政策宣传工作；继续集中修改仍存在矛盾、重叠并阻碍投资经营的规定；继续审查并精简手续，转向以风险为基础的事后检查，并将权力下放与资源配置相结合。 黎明兴总理强调，必须提高规划质量和公共投资效益，严格管理资金和公共资产；落实区域联动发展目标，推动各级规划与投资计划及资源平衡能力相协调；坚决纠正跟风式投资、缺乏依据以及没有资源筹集空间的状况。 黎明兴总理还建议重点发展国内企业，提升经济自主能力。财政部应与其他部委协调，全面评估越南企业体系的整体能力，包括财务、技术以及参与区域和国际供应链的能力，据此提出具体、可行的任务和解决方案，推动国内企业发展。 财政部应在科学技术、创新、数字化转型以及提升服务企业和民众的质量方面走在前列；加强互联互通，完善税务、海关、国库、统计、公共投资、企业和公共资产等领域的数据共享系统，以开展治理、风险预警并跟踪经济指标。 对于各部委和地方政府，黎明兴总理要求继续与财政部及财政部门密切配合，做好政策调控、稳定市场工作，解决体制、投资、企业以及价格调控方面的障碍和困难。 黎明兴总理指出，2027年，整个财政部门必须统一思想认识，按照“战略视野、精准参谋、灵活调控、严明财政纪律、尽心服务”的方针坚决采取行动。黎明兴总理强调，每一项目标都必须与资源和实施方案相结合；每一项财政政策都必须有助于疏通资源、促进生产经营；每一笔国家资金都必须得到节约、高效使用，为国家和人民带来切实利益。（完）
 
 標籤：越南政府总理、黎明兴、财政部、2026年工作总结、2027年重点任务部署、新纪元
-
-
----
-### 越南颁发首张加密资产交易平台许可证
-
-*2026-12-28 23:08｜更新：2026-12-28 23:28*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt94fP1iD7TtyAd6ONWStYZwy93j2fh8P48-CD6DembJ_wSWAbRTfgkZqvBNjeR3euw%2Fgiao-dich-ma-hoa.png.webp&q=75"></div>
-
-越通社河内 ——越南财政部已向Sacom加密资产交易平台股份公司（SCEX）颁发加密资产交易市场组织服务许可证，标志着越南加密资产市场试点工作迈出实质性一步。SCEX注册资本为10万亿越盾，获准开展涉及加密资产交易、自营、托管及发行的四大类业务。 2026年12月24日，受财政部长委托，越南国家证券委员会主席武氏真芳根据第05/2025/NQ-CP号决议确立的试点框架，向SCEX签发第01/GP-BTC号加密资产交易市场组织服务许可证。 根据许可证，SCEX总部设在胡志明市，获准开展四项业务，包括组织加密资产交易市场、加密资产自营交易、加密资产托管以及提供加密资产发行平台。该许可证自2026年12月24日起生效。 在财务实力方面，该企业拥有10万亿越盾注册资本，符合第05/2025/NQ-CP号决议的相关要求。值得注意的是，2026年10月22日，SCEX提交的四级信息安全等级保护申报方案已获越南公安部网络安全局批准。大部分投资者资产预计将存放于冷钱包中，交易系统与托管系统实行独立分设，并采用多重身份验证及全天候（24/7）监控机制。 在获得许可证前，SCEX已在胡志明市越南国际金融中心（VIFC-HCM）举办的活动框架下推出了模拟交易应用SCEX Simulator。上线三个多月来，该平台吸引超过6万名投资者参与体验。 据SCEX援引区块链分析公司Chainalysis发布的2025年报告，越南位列全球数字资产普及率最高的五大国家之列，约有1700万人关注或持有数字资产。 获许可证后，SCEX将面向国内外投资者开发产品，重点布局全球市值排名前列的代币（token）；同时在面向外国投资者的产品组合中，重点关注与现实世界资产挂钩的代币化资产（RWA）。 面向机构和企业，SCEX计划为有资产代币化需求的现实世界资产持有者、希望将在海外上市代币迁回国内交易的越南企业，以及有意将客户接入加密资产服务的银行、证券公司和金融平台提供解决方案。 正式上线提供服务的日期及拟纳入交易的加密资产清单，将由SCEX按规定另行公布。（完）
-
-標籤：Sacom、加密资产、交易平台、SCEX、加密资产交易市场、Kinh tế tư nhân、NQ 68
 
 
 ---
@@ -68,7 +108,7 @@
 
 越通社河内——12月29日下午，“2027年越老团结友好年”和“2027年越柬友好年”国家指导委员会召开第一次会议，旨在贯彻落实并统一部署纪念越老建交65周年（1962年9月5日）、《越老友好合作条约》签署50周年（1977年7月18日）以及越柬建交60周年（1967年6月24日）活动方案的实施方向。越共中央政治局委员、中央书记处常务书记、指导委员会主任陈锦秀主持会议。 越共中央政治局委员、中央书记处常务书记、指导委员会主任陈锦秀在致开幕辞时强调，各项纪念活动将于2027年全年在全国范围内自中央到地方扎实开展，内容务实丰富。这是越南与两个友好邻国共同回顾建设和培育友好邻邦关系历程、铭记历代领导人、干部、战士和人民为越老、越柬关系以及三国团结所作贡献和付出的牺牲的重要契机。 作为指导委员会常设协助机构，越南外交部在会上介绍了筹备工作及方案实施方向。其中，“2027年越老团结友好年”开幕式预计于2027年1月在河内举行，届时越老两党、两国高层领导人将出席活动。 指导委员会成员就纪念活动组织计划、各部门与地方间的协同配合、高层代表团互访、新闻宣传、文化交流、民间外交以及经费和后勤保障等议题进行了深入交流。与会意见就实施方向达成一致，并提出了确保工作进度与质量的切实举措。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D20gV2yMwr5zDFpXOmXipPSTgXmyBdut5jmJKtZme7sNaoXBcGclguDNzam-04wfvJw%2Fvnanet_tu-toan-canh.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D20gV2yMwr5zDFpXOmXipPSTgXmyBdut5jmJKtZme7sNaoXBcGclguDNzam-04wfvJw/vnanet_tu-toan-canh.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 会议现场。图自越通社
 
@@ -78,29 +118,13 @@
 
 
 ---
-### 政府常务副总理范家足：保护诚信经营的企业 为经济增长注入动力
-
-*2026-12-29 19:43｜更新：2026-12-29 19:49*
-
-越通社河内——12月29日下午，胡志明共产主义青年团中央委员会、越南青年联合会中央委员会和越南青年企业家协会在河内联合举办2026年越南民营经济论坛（VPSF）高级别会议，全国1000多名典型企业家和企业代表出席会议。 越共中央政治局委员、政府常务副总理范家足在会上发表指导讲话时，高度评价胡志明共产主义青年团中央委员会、越南青年联合会中央委员会和越南青年企业家协会积极主动与各部委、地方政府协调举办本届论坛。论坛以“青年企业家—引领创新—促进增长”为主题，准确聚焦当前企业界和经济发展面临的问题。 范家足认为，2026年越南民营经济论坛组织工作中值得肯定的一点是思维方式的转变，即从“提出问题”转向“共同寻找解决方案”，从“提出政策建议”转向“携手参与政策制定”。 本着这一精神，范家足建议各级各部门在组织实施法律方面取得明显进展，增强民众和企业的信心。在保持宏观经济稳定、控制通胀、确保经济各项重大平衡的同时，政府将继续着力完善体制机制，保障经营自由权、财产权和公平竞争；保护诚信经营者的合法、正当权益，因为这正是保护国家增长动力；严格落实不将经济、民事关系刑事化的方针；检查、监察工作必须依法依规进行。 关于提升国内企业竞争力，范家足建议加强企业间的联系，为越来越多越南企业参与国内外集团的供应网络创造条件。要促进企业发展，就必须为企业获得资金来源提供便利。 范家足要求各部委和地方政府关注并支持企业提升人力资源质量；加强技术研究、应用和转让，以及产品质量测试、检验和认证工作；同时研究越南青年企业家协会关于在地方发展创新中心的建议，推动以企业为中心的发展方向，发挥研究院所和大学的科技潜力，使研究和创新活动与企业实际需求以及各地方的优势相结合。 范家足还指出，要发挥国内市场优势，为越南企业和品牌进一步拓展国际市场创造条件；同时高度重视青年企业家提出的保护拥有50多年历史的越南品牌这一问题。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbahpwb-kgN13Ciddo4jN-tnv0WL0nQ6Ki8qX9q40VvJRA%2Fvnanet_tuc-1.jpg.avif&q=75"></div>
-
-越共中央政治局委员、政府常务副总理范家足向越南青年企业家协会赠送纪念品。图自越通社
-
-越共中央委员、胡志明共产主义青年团中央委员会第一书记裴光辉表示，越南民营经济论坛打造了一个开放的对话平台，将生产经营实践中的问题与政策制定和完善过程联系起来。值得肯定的是，青年企业家群体不仅反映企业面临的困难和障碍，还主动开展研究、建言献策、提出解决方案，展现出愿与党和国家携手解决国家发展进程中所面临问题的积极态度。 在2026年越南民营经济论坛高级别会议上作引导性报告时，越南青年企业家协会副主席刘氏清梅介绍，2026年越南民营经济论坛历时9个多月，共举办31场地方对话会、3场区域内生动力对接圆桌会议、1场人工智能专题会议以及1场在新加坡举行的国际咨询会议，吸引代表参加逾7000人次。仅在31场地方对话会上，组委会就收集到1071条意见、建议和倡议。其中，321条意见在会议现场得到解决、答复或明确处理方向，占30%；549条意见得到地方政府及相关部门采纳，并为后续研究或建立解决机制确定方向，占51.3%；另有201条意见未能在会议上得到充分解决，已汇总并转交后续对话环节及有权的中央机关，占18.8%。（完）
-
-標籤：越南民营经济论坛、范家足、裴光辉、刘氏清梅、青年企业家、Kinh tế tư nhân、NQ 68
-
-
----
 ### 苏林总书记、国家主席：必须在发展体制和国家生产率治理机制方面实现突破
 
 *2026-12-29 23:30*
 
 12月29日下午，越共中央总书记、国家主席苏林在河内主持会议，与中央政策与战略部及有关机构就制定《提高经济生产率、质量和竞争力的国家战略提案》进行讨论。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FDWuw4Caog7w%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/DWuw4Caog7w/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 该提案必须与国家自主战略以及越共中央委员会、政治局的各项战略决议紧密衔接，明确其在国家发展总体战略中的作用和附加价值，确保各项战略协调统一、相互衔接，避免相互重叠。
 
@@ -120,7 +144,7 @@
 
 *2026-12-29 22:18｜更新：2026-12-29 22:24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0Vqhzzuo7ANiGwMtJdhSQln1wT1HORt0-UfhmcuNu6qQ%2Fimg-0190-1.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0Vqhzzuo7ANiGwMtJdhSQln1wT1HORt0-UfhmcuNu6qQ/img-0190-1.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——湄公河—澜沧江合作第五次领导人会议于2026年12月27日至28日在中国广西桂林举行。应中国国务院总理李强邀请，越南政府总理黎明兴率越南高级代表团出席。越共中央政治局委员、外交部部长黎怀忠就此次会议的突出成果以及越南在会议上的印记与贡献接受媒体采访。 黎怀忠表示，湄公河—澜沧江合作第五次领导人会议具有十分重要的意义，是各国领导人回顾该机制运行10年来取得的成果、确定今后合作方向，特别是未来10年发展方向的重要契机。各成员国领导人一致认为，过去10年来，湄澜合作为促进地区国家间友好关系、推动可持续发展作出了重要贡献，其中包括可持续管理水资源、应对环境问题以及促进地区国家间民间交流。 会议通过了9份文件，包括《桂林宣言》、《湄公河—澜沧江合作2.0概念文件》以及7项合作倡议和计划。上述文件为经济互联互通、社会发展、环境保护、民间交流及应对非传统安全问题指明了方向。会议不仅作出了各项承诺，还通过具体项目就涵盖人力与物力在内的资源配置方案、计划及方向达成一致。 由越南政府总理黎明兴率领的越南高级代表团出席会议充分体现了越南对该合作机制及本地区的高度重视，以及对中方所发挥的作用和努力贡献的支持。借此，越南积极争取外部资源服务经济社会发展，并为解决区域共同问题贡献力量。 黎明兴总理在会议上分享了对湄澜合作过去一段时期发展情况的评估，总结了经验教训，并提出了未来发展的大方向建议，具体包括：一是依托科学技术，湄澜合作机制有助于推动湄澜地区各国经济实现更加蓬勃的发展；二是推动湄澜各国建设文明、和谐、安全的社会，其中至关重要的一环是为各国共同利益切实管好并可持续利用水资源；三是促进本地区各国民间交流。 黎明兴总理还提出了两项倡议，其中，“湄澜优质农产品供应链”倡议旨在加强优质农产品供应链衔接，促进农业紧密相连的各经济体间的互补优势，提升农产品附加值和民众生活水平；面向六国青年的“湄澜互联互通之旅”倡议旨在分享发展经验，培养年轻一代对全流域共同未来的责任意识。 黎怀忠表示，黎明兴总理及越南代表团提出的各项建议受到高度评价，展现了越南对会议共同成果的积极贡献。在文件起草准备过程中，越南与联合主席国中国和泰国保持密切沟通。各成员国充分认可越南代表团和黎明兴总理在文件制定及参会过程中所作出的贡献。 谈及越中关系，黎怀忠指出，这是黎明兴总理履新后首次赴华工作访问。此前，他曾与中国国务院总理李强通电话，并在中国领导人访越期间进行接触，最近一次是在中国全国政协主席王沪宁访越期间。 访问期间，黎明兴总理与东道国中国开展的双边活动取得了丰硕成果。在与国务院总理李强举行会谈时，两国总理就落实高层共识、特别是越中两党总书记、两国国家主席达成的重要协议与共识所取得的成果深入交换了意见；全面评估了各具体合作领域以及涉及各行业、各地方的具体项目进展，其中包括聚焦推动贸易和进出口朝着增长且更加平衡的方向发展的重点领域，例如为中方扩大进口越南农产品创造便利条件、鼓励中国企业加大对越投资、为越南生产活动保障要素供给等。两国总理还就未来一段时期的发展方向和举措进行了探讨，特别是针对2027年的重点项目，这一年既是越南加速发展的一年，也是中国召开党代会的一年，双方将继续切实落实此前达成的高层共识。 此外，黎明兴总理还会见了广西壮族自治区党委书记陈刚，就广西与越南各地方在贸易、教育以及农业生产科技等领域的合作进行交流。河内市与广西代表签署了数字合作谅解备忘录，重点聚焦数字经济、数字社会和数字政府建设。 黎怀忠评价，黎明兴总理此访广西并出席湄澜合作第五次领导人会议取得圆满成功。今后在会议通过的《联合宣言》及各项计划基础上，越南各部委、行业和地方需制定具体行动方案，既有效利用合作机遇服务经济社会发展，又积极参与共同事务，推动解决地区共同关切的问题。（完）
 
@@ -132,7 +156,7 @@
 
 *2026-12-29 18:28｜更新：2026-12-29 19:01*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0js0GfXM0fBfcJ-ZG0JmBJQeJ2AXtlXJmG29AFarFa8A%2Fimg-9920.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0js0GfXM0fBfcJ-ZG0JmBJQeJ2AXtlXJmG29AFarFa8A/img-9920.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——12月28日，越南友好组织联合会与越南—古巴友好协会发表声明，对有关美国袭击古巴首都哈瓦那附近多处军事设施和海军造船厂的消息表示深切关切。 声明全文如下：
 
@@ -146,7 +170,7 @@
 
 *2026-12-29 16:55｜更新：2026-12-29 17:09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8gN1xFe3I1JnTeky7JiMxUIQeJ2AXtlXJmG29AFarFa8A%2Fvnanet-kl.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8gN1xFe3I1JnTeky7JiMxUIQeJ2AXtlXJmG29AFarFa8A/vnanet-kl.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社胡志明市——胡志明市就业服务中心12月29日表示，2027年全市招聘需求预计约为32万至34.5万个就业岗位，而劳动力供给估计约为22.7万至24.6万名求职者。 预测显示，2027年第一季度招聘需求有望增长，主要是为了在丁未年春节前、春节期间及节后补充人手，服务年初的生产经营计划。第三、第四季度则是企业加大招聘补员力度的时期，以满足出口订单和年底经营需要。 从行业结构来看，工业与建筑板块预计招聘需求约为17.9万至19.4万个岗位，集中在机械操作与技术工人、纺织服装与鞋类、木材加工与家具产品以及生产管理、研发（R&D）及检验等领域。贸易与服务板块需要约14万至15.1万个岗位，主要集中在经营、销售及电子商务，金融、银行、证券及保险，人事、行政、法务及文秘以及会计、审计及税务等领域。 值得关注的是，该中心对2026年劳动力市场的统计分析显示，多个行业招聘需求明显超过求职人数。其中，房地产及项目开发行业招聘岗位超过6800个，岗位需求与求职人数之比达8.82；建筑、基础设施及交通行业招聘岗位近8000个，供需比为3.05；物流、仓储及进出口行业招聘岗位近6200个，供需比为3.32。此外，金融、银行、证券及保险行业招聘岗位达12900个，供需比为2.35；纺织服装及鞋类行业招聘岗位超过44200个，供需比为2.1。
 
@@ -162,7 +186,7 @@
 
 *2026-12-29 16:58｜更新：2026-12-29 17:08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hh69oxQ4Z8mOl46sJ8H-e4eHg6c8WRqX6F7Fyr8qBo4PmRg2hvzYZ3YM9IcVnyMEKU0l9oJnI4zKcwC4KJdcTMtovi5FYUDC7Bl58q6yTeuD_RV34X1Iga2YEFE8V-NfAfBVGX6qhI_-AmFLiVosjQ%2Fthu-tuong-le-minh-hung-tham-du-phien-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hh69oxQ4Z8mOl46sJ8H-e4eHg6c8WRqX6F7Fyr8qBo4PmRg2hvzYZ3YM9IcVnyMEKU0l9oJnI4zKcwC4KJdcTMtovi5FYUDC7Bl58q6yTeuD_RV34X1Iga2YEFE8V-NfAfBVGX6qhI_-AmFLiVosjQ/thu-tuong-le-minh-hung-tham-du-phien-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——据老挝媒体报道，率领老挝高级别代表团出席在中国广西壮族自治区桂林市举行的湄公河—澜沧江合作（简称：湄澜合作）第五次领导人会议期间，老挝政府总理沙伦塞·贡马西（Saleumxay Kommasith）建议湄澜合作框架内各国加快推进经济外交、促进贸易与投资便利化，并持续发挥老中铁路项目的辐射带动作用，以构建更加强劲的区域经济发展走廊。 本次会议以“共启金色新十年，共绘合作新图景”为主题，由中国国务院总理李强和泰国总理阿努廷·查恩维拉库（Anutin Charnvirakul）共同主持，各成员国领导人出席。会上，各国领导人共同回顾了过去十年的合作成果，并就推动合作提质增效、进入第二个十年（即“湄澜合作2.0”）的方向进行了深入讨论。 沙伦塞·贡马西高度评价湄澜合作在第一个十年取得的成就，认为该合作机制为地区和平、稳定与繁荣作出了重要贡献。针对“湄澜合作2.0”框架下的合作，老挝总理提出了五项重要方向。 第一，增强经济实力与全面互联互通，通过湄澜企业咨询论坛等平台推进经济外交，促进贸易、投资及海关手续便利化；加快基础设施互联互通，特别是进一步发挥老中铁路项目及区域连接线的延续效应，构建强劲的澜湄经济发展走廊。 第二，提升水资源管理水平与推进绿色发展。第三，加强安全合作与公民保护，共同应对非传统安全问题。第四，推动成员国间人工智能（AI）与数字化转型合作。第五，加强区域人文交流与文化纽带联系。 会议结束时，各国领导人共同通过了《桂林宣言》、《湄澜合作2.0概念文件》以及七项合作倡议和计划，涵盖水资源管理、绿色低碳转型、清洁空气、基于人工智能的数字化转型、产业与供应链合作及营商环境优化、海外公民保护以及打击跨国犯罪等领域。 沙伦塞·贡马西重申，老挝致力于与各成员国密切合作，推动落实湄澜合作第五次领导人会议成果取得务实成效。（完）
 
@@ -233,22 +257,6 @@
 在网络空间里，真正值得传播的不是耸人听闻、煽动对立或弄虚作假的内容，而是真相、仁爱与责任担当。切莫让谎言淹没真相，令美好价值在夹缝中艰难求存。（完）
 
 標籤：网络空间、散布恐惧、谎言、虚假信息、非传统安全、社交媒体、新闻、网络安全、ANPTT
-
-
----
-### 2026年越南全国34个地方已经部署电子商务管理数据系统
-
-*2026-12-29 07:30*
-
-根据 2026 年工作总结和 2027 年任务部署的报告，工贸部已将 4500 多万条工商业经济数据记录与国家数据中心实现同步；并在所有 34 个地方部署了电子商务管理数据系统。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV%2Fde-an.png.avif&q=75"></div>
-
-《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
-
-展开实施《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》（06号提案），依托国家人口数据库、居民身份证和VNeID电子身份认证平台等三大平台，逐步改变国家管理方式，精简业务流程，减少人工工作量和人力资源需求。
-
-標籤：数据、电子商务
 
 
 ---
@@ -600,11 +608,23 @@ Maz Asia合资有限责任公司（越南—白俄罗斯合资企业）在兴安
 
 
 ---
+### 越南首家加密资产交易所公布16种拟上线交易资产
+
+*2026-12-29 15:39｜更新：2026-12-29 16:06*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8j3xpqORBhpMUcAxqpl-NVC%2Ftsmh.png.webp&q=75"></div>
+
+越通社胡志明市——在获越南财政部批准于加密资产市场试点框架内运营后，SCEX交易所公布了首批选定上线交易的16种加密资产清单。 据此，SCEX日前向财政部和国家证券委员会提交第87/2026/CBTT-SCEX号文件，报告拟在该平台上线交易的加密资产遴选情况。该清单共包含16种资产，涵盖多个类别。其中，底层区块链类包括比特币（BTC）、以太坊（ETH）、Solana（SOL）、BNB（BNB）、瑞波币（XRP）和波场币（TRX）等6种资产；稳定币类包括泰达币（USDT）和USD Coin（USDC）两种；此外，清单还纳入了两种与实物黄金挂钩的代币——Tether Gold（XAUT）和PAX Gold（PAXG）。 其余资产包括去中心化金融（DeFi）类的Uniswap（UNI）、Ethena（ENA）和Aave（AAVE）；现实世界资产（RWA）类的Ondo（ONDO）；预言机（Oracle）类的Chainlink（LINK）；以及数字身份类的Worldcoin（WLD）。 此前，于2026年12月24日，根据越南政府2025年9月9日颁布的第05/2025/NQ-CP号决议，财政部向SCEX颁发了第01/GP-BTC号牌照，允许其在越南提供加密资产交易市场组织服务。这是越南加密资产市场试点框架下首家获批牌照的企业。 根据牌照，SCEX获准开展四类业务活动，包括组织加密资产交易市场、加密资产自营交易、加密资产托管以及提供加密资产发行平台。该企业注册资本为10万亿越盾。 根据关于在越南试点开展加密资产市场的第05/2025/NQ-CP号决议，国内外投资者均可在获财政部许可的加密资产服务机构开设账户，以在越南境内进行加密资产的托管、买入和卖出。 在运营能力方面，SCEX表示已满足资本、法律、运营流程、技术基础设施、信息及系统安全等各项要求。2026年10月22日，该企业提交的四级信息系统安全等级建议方案已获越南公安部网络安全局批准。 在托管基础设施方面，系统采用交易与资产托管相分离的设计架构。投资者的大部分资产拟存放于冷钱包中，并结合密钥安全方案与多重签名审批机制。账户采用多重身份验证，同时系统实行全天候不间断监控。SCEX表示，正式提供服务的时间以及上线交易的加密资产具体清单将按规定另行公布。（完）
+
+標籤：越南首家加密资产交易所、上线交易资产、交易资产、SCEX、加密资产清单、Kinh tế tư nhân、NQ 68
+
+
+---
 ### 越南驻外商务处为出口加速增长“开路”
 
 *2026-12-29 11:06｜更新：2026-12-29 11:11*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JnHSCz2vpo3Qwmc5Se2BKh05d2iW_A2m-_NpcpEuzn8Sw%2Fvnanet-xk.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JnHSCz2vpo3Qwmc5Se2BKh05d2iW_A2m-_NpcpEuzn8Sw/vnanet-xk.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——2027年出口增长15%的目标对越南驻外商务处体系提出了更高要求，即更有效地支持企业开拓市场、促进出口对接、防范和预警贸易风险，助力越南商品提升竞争力。 “架桥铺路”助推越南商品走向远方 2026年，在全球经济形势快速演变、复杂难测的背景下，越南进出口总额自10月底首次突破1万亿美元大关，全年预计约达1.25万亿多美元；出口额首次突破6200亿美元，同比增长超31%，是政府下达目标的两倍。 值得关注的是，对多个市场的出口额创下历史新高：对墨西哥出口增长近48%，对中亚地区增长近46%，对南方共同市场（MERCOSUR）增长超36%。 这一亮眼出口增长成绩离不开越南驻63个海外市场商务处体系的重要贡献。越南驻外商务处已积极开展国际采购商对接、市场开放、贸易风险预警、新政策信息宣传等活动。 不仅助力出口，在中东冲突影响能源供应的背景下，越南驻重点市场商务处体系还与合作伙伴配合维持煤炭、液化天然气和原油供应，助力应对运输中断风险，将商务处工作与经济安全、能源安全、支持消费及经济增长紧密结合。 另一项突出亮点是越南驻美国商务处参与越美《互惠、公平和平衡贸易协定》（ART）谈判进程。历经20多个月、共7轮正式谈判，2026年12月15日，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普在美国签署关于结束该协定谈判的联合声明。 越南驻美国商务参赞、商务处处长杜玉兴表示，“谈判顺利结束为巩固越南最大出口市场创造了机遇，为越南获取美国的资金、技术、原材料及管理经验提供了便利条件。目前，双方正筹备必要程序，以推动协定尽快签署并早日落地实施。” 杜玉兴认为，ART为两大经济体深化合作构建框架，进一步增强了企业稳定性与可预期性。 美国目前是越南第二大贸易伙伴和最大出口市场。2026年前11个月，越美双边贸易额约达2004亿美元，较2025年同期增长28.7%。结束ART谈判并早日签署与实施ART，有助于越南商品巩固在这一关键市场的地位，确保实现出口增长目标，推动双边贸易关系稳定、可持续发展。 拓展市场 提升增长质量 在近期举行的2026年商务参赞会议上，越南工贸部部长黎孟雄强调：“2027年，越南将主办APEC会议并纪念加入WTO二十周年。在外贸规模日益扩大、增长要求不断提高的背景下，越南驻外商务处体系在开路先锋、政策咨询等方面肩负着更加沉重的责任。” 因此，工贸部将尽快出台实施方案，向越南驻海外市场商务处下达具体任务，为圆满实现2027年各项增长目标作出贡献。 越南政府常务副总理范家足认为，为到2030年实现两位数增长的目标，越南驻外商务处不仅要做好贸易、工业和能源促进工作，更要成为越南经济在海外的前沿阵地，既开拓市场、寻找资源，又识别与防范风险，保护国家利益。 另外，各商务处需支持企业更充分地利用关税优惠、与采购商接触、开拓市场并实现出口伙伴多样化。 越南企业希望各驻外商务处继续提供有关标准、溯源、包装及消费趋势变化的预警信息，使企业有充足时间改造生产流程、完善相关档案，满足进口商的要求。（完）
 
@@ -664,35 +684,35 @@ Maz Asia合资有限责任公司（越南—白俄罗斯合资企业）在兴安
 
 成人礼是嘉莱族男子人生历程中的一项重要仪式，通常在男孩达到成年年龄时举行，以祈求神灵保佑其健康、平安，标志着男孩从少年迈入成年阶段。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN2-oBIYIHHG0_2syLPfV2WpS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_01-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN2-oBIYIHHG0_2syLPfV2WpS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_01-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 得乐省埃苏乡嘉莱族成人礼在得乐省博物馆内再现。图自越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN16wMKG6Rcou4FLLsMxjPapS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_02-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN16wMKG6Rcou4FLLsMxjPapS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_02-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 得乐省埃苏乡A1村的嘉莱族姑娘跳起传统旋舞，庆祝仪式圆满完成。图自越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN3kRNbUDsASebCElpaV3NakS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_03-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN3kRNbUDsASebCElpaV3NakS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_03-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 在得乐省博物馆再现的成人礼吸引游客参与体验，品尝竹竿酒，并获得仪式主持人赠送的铜手镯。图自越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN0GvAm8eEmHW-texgbaBWnVS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_04-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN0GvAm8eEmHW-texgbaBWnVS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_04-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 村民共饮竹竿酒，祝贺男孩步入成年。图自越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN3Wka2lq11DvCqr6D-Z9BnLS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_05-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN3Wka2lq11DvCqr6D-Z9BnLS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_05-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 村民敲响铜锣、跳起传统旋舞，庆祝仪式圆满完成，祝贺男孩正式成年。图自越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN2NzxIfnTLFRFddf-HbFEC_S5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_06-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN2NzxIfnTLFRFddf-HbFEC_S5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_06-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 埃苏乡A1村的锣乐队敲响铜锣，拉开仪式的序幕。图自越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN1lxNLidIlZOmop91W71i4ZS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_07-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN1lxNLidIlZOmop91W71i4ZS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_07-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 小伙子饮用竹竿酒，象征仪式圆满完成。图自越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN3TZ0ePVVgKska5ijpx8sEZS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw%2Fvnanet_08-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4ogprJ-EJQJe3USpdIAgEN3TZ0ePVVgKska5ijpx8sEZS5u6bShYypsEp3Hi2IwKY5AGzS5ZPZrzBSSVYu0pZm3tUjnZB8DSjtPtzHqEM_3BoXBcGclguDNzam-04wfvJw/vnanet_08-tai-hien-le-cung-truong-thanh-cua-dan-toc-gia-rai-o-dak-lak.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 仪式主持人举行成年确认仪式，并为小伙子戴上铜手镯。图自越通社
 
@@ -728,7 +748,7 @@ Maz Asia合资有限责任公司（越南—白俄罗斯合资企业）在兴安
 
 *2026-12-28 16:05｜更新：2026-12-29 15:54*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt65GcrgYhEM0MwvFNjk13RG0gWn6aWzBnB9fwSVyJFAWlijxs7CljERC83hTqNYeuw%2Fvnanet-san-bay-da-nang.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt65GcrgYhEM0MwvFNjk13RG0gWn6aWzBnB9fwSVyJFAWlijxs7CljERC83hTqNYeuw/vnanet-san-bay-da-nang.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社岘港——12月28日，升龙项目管理委员会正式启动岘港国际机场跑道及滑行道改造项目，工程总投资1.427万亿越盾，计划于2027年1月至9月施工。 项目由越南建设部批准实施，主要对机场跑道和滑行道进行改造升级，以满足波音747、787、空客A350等E类大型飞机的运行需求，提高机场保障能力，更好地满足航空运输需求。 越南建设部副部长黎英俊表示，预计2026年岘港国际机场起降架次将达10.4万架次，旅客吞吐量约1760万人次，货物吞吐量约3.95万吨，旅客量和货运量分别增长15.8%和12%。随着航空运输需求持续增长，机场跑道及滑行道升级改造已刻不容缓。 目前，机场35L/17R跑道虽经过维修、升级和延长，但跑道及滑行道系统尚未进行全面、系统的改造，难以满足机场长期稳定运行的需要。为此，建设部已责成越南航空局编制投资政策建议报告，并指定升龙项目管理委员会负责项目实施。 项目完成后，将进一步提升35L/17R跑道的安全性和运行可靠性，增强机场保障E类大型飞机的能力，为岘港及中部沿海地区航空运输和经济社会发展提供有力支撑。 岘港市人民委员会主席阮孟雄在项目启动仪式上表示，岘港国际机场是中部—西原地区重要的航空门户。服务业占岘港地区生产总值（GRDP）近55%，旅游业是当地支柱产业，约80%的游客乘飞机抵达，航空运输与城市经济发展息息相关。 此次改造工程既是保障飞行安全、提高宽体客机运行保障能力的现实需要，也是岘港实现2027—2030年GRDP年均增长11%以上目标的重要基础设施保障。
 
@@ -762,7 +782,7 @@ Maz Asia合资有限责任公司（越南—白俄罗斯合资企业）在兴安
 
 *2026-12-29 11:22｜更新：2026-12-29 15:28*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8jHbwuAXrb5FwFScX2_GUAMQeJ2AXtlXJmG29AFarFa8A%2Fvnanet-ca.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8jHbwuAXrb5FwFScX2_GUAMQeJ2AXtlXJmG29AFarFa8A/vnanet-ca.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社宁平——面对毁灭性捕捞导致水产资源面临枯竭的风险，越南宁平省同步实施多项措施，加强捕捞活动管控、严厉打击违法行为并提高民众遵法守法意识，以实现保护水产资源、维护生态平衡及推动可持续渔业发展的目标。 宁平省拥有近90公里海岸线及5条大河流经的水系。针对部分人员采取毁灭性捕捞方式的现状，宁平省将加强巡逻、检查、监控和违法查处确定为重点措施。 2026年，全省共开展500多次巡逻检查行动，出动执法人员1100余人次，检查渔船404艘次及数千名水产捕捞从业人员。职能部门累计作出166份行政处罚决定，罚款总额超过11亿越盾，并依法收缴大量非法捕捞工具。 省公安厅与地方政府协调配合，要求1558个相关人员签署承诺书，重点承诺不生产、储存、买卖、运输和使用爆炸物、电击设备、毒物及禁用渔具。 除加强管控和查处违法行为外，提高民众意识、改变传统捕捞习惯也对于水产资源的长期保护具有重要意义。2026年，宁平省农业与环境厅开展了多期业务培训和普法宣传活动。省边防部队同各职能部门配合动员船主和船长签署遵守打击“非法、不报告和不受管制”（IUU）捕捞规定的承诺书。
 
@@ -776,7 +796,7 @@ Maz Asia合资有限责任公司（越南—白俄罗斯合资企业）在兴安
 
 *2026-12-29 10:16｜更新：2026-12-29 10:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIagnkEd7aWJ0RhUZVi-f6rUw6gXC_6yTZsoOzEY57FP-FQVRfqMjyknggd89lLsCaLmF7a2He3VO2RoOm6AqXQcHYZ8fDxb8jt-c58EpG_Yxg%2Fvnanet_potal-ngay-dau-mien-ve-xe-buyt-tai-tp-ho-chi-minh-8860022.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIagnkEd7aWJ0RhUZVi-f6rUw6gXC_6yTZsoOzEY57FP-FQVRfqMjyknggd89lLsCaLmF7a2He3VO2RoOm6AqXQcHYZ8fDxb8jt-c58EpG_Yxg/vnanet_potal-ngay-dau-mien-ve-xe-buyt-tai-tp-ho-chi-minh-8860022.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社胡志明市——免费乘坐公交车政策是胡志明市实现建设文明都市、绿色发展以及将公共交通确立为长期城市发展战略支柱目标的重要举措。 免费乘坐公交车政策是胡志明市实现建设文明都市、绿色发展以及将公共交通确立为长期城市发展战略支柱目标的重要举措。公交车还发挥着连接地铁网络及其他交通方式的“大动脉”作用，使市民出行更加便捷、安全。 服务乘客量创纪录 达近5700万人次 据统计，自2026年7月1日在134条市内公交线路实施全民免费乘车计划以来，在近6个月的运行期内，胡志明市公共交通管理中心已服务乘客近5700万人次，同比增长44%，超出至少增长30%的目标。统计数据显示，准点发车率达97.2%；截至2026年10月底，通过电子票务系统完成身份/票务核验的乘客比例达87.86%。 上述成果体现了票价补贴政策在吸引乘客方面的成效，逐步培养起市民使用公共交通工具的习惯。在每天数以万计运行的公交班次中，绝大多数选择乘坐公交的市民都能切身感受到本市交通行业全面、协同且务实的转变。 针对134条省内公交线路，本市预计为该计划支出约3.877万亿越盾，2027—2030年阶段公共交通发展总预算约为16.785万亿越盾。在加快并同步提升服务质量的同时，市建设局表示将扩大公交免票对象和形式，以便全体市民能够便利、安全地搭乘公交车。 与全民实行免票政策相配套，公共交通管理中心已向老年人和优抚对象发放了数万张公共交通卡，从而为同步、高效地管理乘客提供便利，带来便捷与文明的出行体验。 加快完善基础设施 尽管出现了积极转变，但2025年本市公共交通出行分担率仅约为7%，其中公交车约为1.6%，仍低于市政府设定的15%目标。这一现实表明，需要继续提升公共交通系统的吸引力、覆盖面、可达性和衔接度，并在各阶段补充合理的扶持政策，以培养市民使用公共交通的习惯。 公共交通管理中心也制定了优先发展跨区域线路、连接居民区、工业区、学校、医院、城市轨道交通及公共交通枢纽线路的计划；同时研究扩大运营经费补贴线路范围，根据实际需求开通新线和恢复旧线。在基础设施方面，该中心已初步投资建设37个公交场站，并建设6241个停靠站点及配套充电站、加气/加油站。 截至目前，省内公交线路上的电动车和压缩天然气（CNG）车辆分别达1596和2041辆，占比78.2%。该中心正推进在堤岸、新富、文圣等公交场站安装自动停车场，以高效利用现有基础设施，方便市民停放私家车并换乘公共交通。（完）
 
@@ -823,15 +843,3 @@ Maz Asia合资有限责任公司（越南—白俄罗斯合资企业）在兴安
 越通社宁平——12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。 系列赛事包括世界体育舞蹈联合会（WDSF）拉丁秀舞世界锦标赛、WDSF拉丁舞和标准舞青年亚洲锦标赛、WDSF拉丁舞中年组II亚洲锦标赛，以及2026年宁平国际排名赛。各项比赛将在华闾坊丁先皇路宁平省体育馆举行。 组委会表示，潘显—邓秋香、玉安—黎素鸳等知名选手将代表越南体育舞蹈队参加WDSF拉丁秀舞世界锦标赛。体育舞蹈爱好者将有机会在本土赛场上，现场为参加国际赛事的越南选手加油助威。 本次活动的一大亮点是两位体育舞蹈名将志英和庆诗共同参与赛事专业组织工作。凭借丰富的比赛和执教经验，以及对国际体育舞蹈的深入了解，两人致力于在越南打造高水平竞技平台，为国内选手拓展参赛机会，并让国内观众有机会近距离欣赏高水平表演。 WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参赛。越南的两对选手潘显—邓秋香、玉安—黎素鸳将与来自美国、意大利、法国、奥地利、捷克等国家的选手展开角逐。潘显和邓秋香曾凭借融合舞蹈技巧与越南历史文化元素的参赛作品，在2025年美国举行的WDSF拉丁秀舞世界锦标赛上获得铜牌。这是越南在该项目世界锦标赛上获得的首枚铜牌。 本次活动以“舞动巅峰，汇聚遗产”为主题，秉持“把世界带到越南，让越南连接世界”的理念。除赛事活动外，国际代表团还将有机会探访华闾古都，体验当地文化，游览被联合国教科文组织列入《世界遗产名录》的长安名胜群世界文化与自然遗产。通过分享体验和故事，宁平形象和越南文化特色将进一步传播给国际友人。（完）
 
 標籤：宁平省、体育舞蹈、亚洲世界级赛事、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
-
-
----
-### 数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
-
-*2026-12-11 15:40｜更新：2026-12-11 15:46*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8_qdXNqzuab3MS6T_ZlzpLEkG7edbxx5iIdQO-ePDJKevunv9SPKj57VerAgIZnVnvZDgdo7yOL_Kxuh6Q3ax2PwrD7KB7e2mBACF78IowgAeZMB0ojiwYRtTunB9uz4B8Kjc9ipeUcO4zv-PwuHDa28_RsgsAQ8--1Z8KaGxos%2Fvnanet_potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599.jpg.webp&q=75"></div>
-
-越通社老街 ——老街省文化、体育和旅游厅10日表示，截至目前，已有400多名越南和中国运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛。其中，越方有来自全国多个省市的23个代表团200多名运动员报名参赛。 比赛预计于2026年12月18日至20日举行，为期3天，由老街省与中国云南省红河州教育体育局联合举办。这是两地每年轮流主办的国际体育交流活动，有助于促进交流、合作并增进越中两国友谊。 各名运动员将在山地自行车（Mountain Bike）和公路自行车（Road Bike）两个项目中，按男女年龄组展开角逐。比赛将在越南老街省老街坊、甘塘坊和中国云南省红河州河口县举行。 比赛特别之处是越中友谊团体项目。两国俱乐部、协会或单位联合组成参赛队，每队6名运动员，其中3名越南运动员和3名中国运动员。由此，比赛成为运动员在跨境赛道上交流、分享经验和增进团结的机会。 目前，老街省文化、体育和旅游厅正与各部门、地方和中方配合完善相关工作，如审查路线、基础设施、安全保障、交通秩序、医疗和搜救方案、运动员出入境手续等。（完）
-
-標籤：运动员、报名参加、两国一赛道、河口、国际自行车赛、越中、CPTPP、NQ 59、HNNG 33_2、NQ10

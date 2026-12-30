@@ -1,3 +1,59 @@
+### 壓制幫派不法氣焰　檢警大陣仗盤查捍衛國安 - 綜合
+
+*2026-12-30 08:30｜華視新聞網*
+
+壓制幫派不法氣焰 檢警大陣仗盤查捍衛國安
+
+跟幫派勢力高度交疊的統促黨，在台灣高調慶祝中國中全會周年慶，因有不少幫派成員出席活動，檢警大動作蒐證。
+
+不管是涉及幫派的公開活動，還是對國家安全有疑慮，警方為了防制幫派藉機壯大聲勢，也對境外敵對勢力，藉由各類組織跟活動進行非法滲透的行為，加強情資蒐集！總共盤查了將近600人，也意外查獲涉嫌詐欺和洗錢的通緝犯。
+
+標籤：檢警、幫派、盤查、壓制、國安
+
+
+---
+### 美2架F-16滑行追撞起火　疑涉我駐美戰機 - 國際
+
+*2026-12-30 08:25｜華視新聞網*
+
+美2架F-16滑行追撞起火 疑涉我駐美戰機
+
+美國亞利桑那州，土桑國際機場，驚傳2架F-16戰機，在地面滑行時相撞起火，所幸2名飛行員都平安脫困。
+
+美方初步調查，當時航管人員指示前方戰機停下，禮讓另一架飛機，沒想到後方戰機卻直接撞上前機尾部，引發火勢。有媒體從現場照片判斷，其中1架戰機的機尾編號，疑似對應我國空軍編號6625的F-16戰機，但詳情仍有待我國軍方證實。
+
+標籤：追撞、戰機、起火、駐美
+
+
+---
+### 今北宜花零星雨.下半天趨緩　跨年夜雨增溫降 - 氣象
+
+*2026-12-30 08:25｜華視新聞網*
+
+今北宜花零星雨.下半天趨緩 跨年夜雨增溫降
+
+今(30)日水氣減少，北部、宜蘭及花蓮地區仍有零星短暫雨，尤其清晨在基隆北海岸雨勢較持續，外出建議攜帶雨具備用，不過下半天起雨勢趨緩，而其他地區則為多雲到晴；溫度方面，各地清晨低溫普遍為17至19度，白天高溫來到24至26度，南部地區溫度會再更高一些，不過雲量較多的地方感受仍稍涼，外出請注意做好保暖。
+
+標籤：天氣、氣象、華視生活氣象
+
+
+---
+### 阿根廷河水暴漲釀洪災　觀光小鎮8成地區泡水 - 國際
+
+*2026-12-30 08:25｜華視新聞網*
+
+阿根廷河水暴漲釀洪災 觀光小鎮8成地區泡水
+
+阿根廷發生洪災，巴拉那水位暴漲，在科連特斯省有1座觀光小鎮,高達8成地區泡在水裡。
+
+當地民防部門指出，巴拉那河水位不到48小時暴漲1公尺，截至當地時間28日，光是科連特斯省就有超過2700人撤離家園。當局持續發放飲用水和食物，不過隨著新一波降雨來襲，災情恐怕還會進一步惡化。
+
+撤離居民Débora Angelina Morán說：「我不要錢，我也不想過什麼新年，我只希望孩子們能有個安全的地方，能有張床可以睡，至少讓孩子們有床睡，讓小寶寶們有尿布和衛生用品，因為我真的很心疼。」
+
+標籤：觀光、泡水、暴漲、河水、洪災
+
+
+---
 ### 印度喜馬拉雅區嚴重積雪　數百人受困.當局急撤離 - 國際
 
 *2026-12-29 21:50｜華視新聞網*
@@ -318,36 +374,6 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 
 ---
-### 跨年倒數2天！　高雄.台南現場湧現卡位人潮 - 綜合
-
-*2026-12-29 13:50｜華視新聞網*
-
-跨年倒數2天！ 高雄.台南現場湧現卡位人潮
-
-高雄28日晚間進行「亞灣跨年花火」試放，短短27秒煙火璀璨升空，吸引不少民眾到場欣賞。不過，距離跨年夜還有兩天，夢時代現場早已出現搶位大戰，不少民眾拿出野餐墊、紙箱提前卡位，更警告移動將依法送辦。而台南也有人使用帳篷卡位。不過市府也貼出公告，顧及公平及環境清潔，嚴禁使用物品占位。另外，明年高雄冬日遊樂園將以小小兵為主題，交通局也特別設計動漫行人號誌，呆萌模樣成為街頭限定彩蛋。
-
-璀璨煙火接連升空，用七道紫光揭開序幕，民眾驚呼連連，最後再以金黃色收尾，預告BIGBANG即將席捲高雄，高雄28日進行「亞灣跨年花火」試放，而今年主要推薦觀賞點包括，時代大道、中華五路人行道、時代公園、前鎮之星，以及金鞏橋。
-
-不過距離跨年夜還有兩天，就已經有不少民眾提前卡位，五顏六色的野餐墊，這是高雄夢時代跨年活動現場，還有人用厚紙板，寫下私人物品勿丟，更警告移動者將依法送辦，甚至揚言會報警。
-
-也有人直接在野餐墊，留下自己的電話號碼，記者實際致電詢問，佔位民眾說：「高雄市政府就有一個官網啊，它是說，它不會要求清場，也不會禁止我們去排隊。」佔位民眾說：「他們舞台剛搭沒多久，(其他人)就占位置了，我是後來才知道，所以我第三批(占位的)。」
-
-不只高雄台南也出現佔位情形，民眾搭帳篷露營過夜，不過台南市府早就在現場，貼出公告顧及公平及環境清潔，嚴禁使用物品佔位，占位民眾說：「(工作人員)趕了，他們走了，我再回來啊。」
-
-台南市政府新聞及國際關係處副處長田玲瑚說：「均有明確的規定，要在活動當日，也就是12月31日凌晨零點起，才開放民眾排隊入場，也提醒民眾要遵守相關規定。」也提醒民眾遵守相關規定。
-
-除了跨年活動之外，高雄也提前為明年「冬日遊樂園」暖身，以小小兵作為活動主題IP，設計動漫行人號誌，兩種燈號不同表情，呆萌模樣也成為街頭限定彩蛋。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116967.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff9%2F4b%2Fea%2Fd7%2Ff94bead754b5af5bb0d28e5e442b5c02.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107348.jpg&q=75"></div>
-
-標籤：卡位、人潮、跨年
-
-
----
 ### 饅化危機！「饅化」疑慮升溫，玻尿酸怎麼選？ - 產業
 
 *2026-12-29 09:31｜華視新聞網*
@@ -364,13 +390,13 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 市場上玻尿酸品牌主要以瑞絲朗(Restylane)、保柔緹(Belotero)與喬雅登(Juvederm)為主，不少網友會把三大品牌拿來相互比較。而從品牌好感度觀察，瑞絲朗(Restylane)好感度達 4.59，居三大品牌之首，高於保柔緹與喬雅登，在追求自然變美的討論中，呈現相對突出的網路口碑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F41%2Fc3%2F4a%2F95%2F41c34a95e26bfdfb43dd82f2a5018413.webp&q=75"></div><p align="center"><em>圖二：三大玻尿酸品牌好感度</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F41%2Fc3%2F4a%2F95%2F41c34a95e26bfdfb43dd82f2a5018413.webp&q=75"></div><p align="center"><em>圖二：三大玻尿酸品牌好感度</em></p>
 
 *好感度＝正面聲量／負面聲量，數值越高，代表網友討論中的好評度越高。
 
 進一步觀察瑞絲朗(Restylane)正面討論，「使用後感受與維持度」及「質地與觸感」最常被提及，各約占三成多，其次為「劑型與部位選擇」，占近三成。也有網友分享施打經驗，表示「 要選對品牌～瑞絲朗Lyft高支撐力、低吸水性，不會位移！很自然～ 」，從術後是否自然、觸感如何，到不同部位的劑型選擇，成網友選擇瑞絲朗的原因。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2Fcf%2Feb%2Fd9%2Fedcfebd91f0551142a6d4dc4ef136ebc.webp&q=75"></div><p align="center"><em>圖三：瑞絲朗正面討論提及面向占比</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2Fcf%2Feb%2Fd9%2Fedcfebd91f0551142a6d4dc4ef136ebc.webp&q=1"></div><p align="center"><em>圖三：瑞絲朗正面討論提及面向占比</em></p>
 
 整體而言，饅化疑慮升溫，反映網友對術後自然感與填充用量的重視。在此次觀察的三大玻尿酸品牌中，瑞絲朗(Restylane)網路好感度居首，正面討論「使用後感受與維持度」及「質地與觸感」最常被提及，多元劑型也受網友肯定。實際施打仍需由合格醫師依個人條件評估，充分溝通預期變化、用量規劃與可能風險。
 
@@ -390,20 +416,6 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 
 ---
-### 降雨趨緩　北宜花偶雨　夜晚清晨留意低雲霧 - 氣象
-
-*2026-12-29 18:59｜華視新聞網*
-
-降雨趨緩 北宜花偶雨 夜晚清晨留意低雲霧
-
-明(30)日環境水氣減少，降雨趨緩，北部、宜蘭及花蓮地區仍有零星短暫雨，建議攜帶雨具備用，中南部及臺東地區為多雲到晴；溫度方面，各地清晨低溫約17至21度，稍有涼意，建議適時調整衣物，而白天高溫普遍在24至28度，感受較為舒適，中部以北沿海局部地區雲量較多，高溫稍低約22至23度。
-
-離島天氣：澎湖多雲時陰，19至21度；金門多雲時晴，15至19度；馬祖陰短暫雨，13至16度。
-
-標籤：天氣、氣象、華視生活氣象
-
-
----
 ### 上千宮廟齊聚佛光山　宗教團體跨海交流進場方式大不同 - 藝文
 
 *2026-12-25 19:45｜華視新聞網*
@@ -420,11 +432,11 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116886.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116886.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/de/93/93/5b/de93935bb76e08d0a3a77e4232cd5e39.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117213.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117213.jpg"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -434,23 +446,23 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117171.jpg&q=75"></div>
 
@@ -526,11 +538,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293117264.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612293117264.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117245.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117245.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -564,7 +576,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116997.jpg&q=75"></div>
 

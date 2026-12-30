@@ -104,7 +104,7 @@ _停機坪_
 
 心社工更難堅持專業立場，93.8% 憂慮社工更難保密，削弱服務使用者對社工的信任。王惠芬指，前線社工涉及違法服務對象、虐兒個案、濫藥人士等，「我就覺得保密原則同埋服務使用者嘅信任呢，係社會工作嘅基礎，佢哋點解會同社工講呢？係因為佢信任你，係花咗心機，我覺得（修訂後）受損嘅就係嗰個求助嘅人」。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261229195503im_/https://thecollectivehk.com/wp-content/uploads/2026/09/0N5A7648-1024x768.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261229195503im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0N5A7648-1024x768.jpeg&q=1"></div>
 
 調查亦有就諮詢期時間收集意見，達 96.6% 人認為諮詢期不足夠，當中認為「十分不足夠」有達 76.1%。當中九成六受訪者認為，當局需要舉行公開諮詢會，讓同工和公眾當面追問，註冊局亦有機會公開回應質疑。由於目前諮詢只限實名遞交意見，92.5% 人則認為網上應設不記名選項。諮詢過程要公開，參與者亦應有權選擇不具名回應。
 

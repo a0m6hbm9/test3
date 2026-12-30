@@ -62,7 +62,7 @@ Published 30 December 2026 10:40 am
 
 根據維州救生會 (Life Saving Victoria) 最新年度報告，2025 至 26 年度，維州共有 52 人溺斃，比過去 10 年平均數高 7%，當中 37% 的死亡個案發生在夏季。
 
-警方呼籲有Altona 海灘意外相關片段或資料的人士，聯絡滅罪熱線(Crime Stoppers)。
+警方呼籲有 Altona 海灘意外相關片段或資料的人士，聯絡滅罪熱線 (Crime Stoppers)。
 
 
 ---
