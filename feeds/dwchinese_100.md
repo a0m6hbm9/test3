@@ -5262,7 +5262,7 @@ COP31主席、土耳其環境部長庫魯姆（Murat Kurum）在閉幕會議上�
 
 美國退出國際氣候外交後，許多人希望中國填補空缺。但北京已決定不主辦2028年的聯合國氣候大會，中國代表團在土耳其COP31大會上也保持一貫的低調。分析人士認為，北京擔心承擔領導角色會帶來更高減排目標和更多出資壓力。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79992106_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月19日，土耳其安塔利亞舉行的聯合國氣候變化大會（COP31）場外。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79992106_605.jpg&q=75"></div><p align="center"><em>2026年11月19日，土耳其安塔利亞舉行的聯合國氣候變化大會（COP31）場外。</em></p>
 
 一份草案刪去了所有有關化石燃料的表述，暴露出各國在應對全球變暖問題上的深刻分歧。圖為2026年11月19日，土耳其安塔利亞舉行的聯合國氣候變化大會（COP31）場外。 圖片來源： DW
 

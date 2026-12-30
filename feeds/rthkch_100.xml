@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-31T01:11:00+08:00</updated>
+  <updated>2026-12-31T01:30:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,23 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883448-20261231.htm</id>
+    <title>普京強調尋求持久、全面、和平解決烏克蘭問題　而非短期停火</title>
+    <updated>2026-12-31T01:30:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883448_1_20261231005536.jpg&q=75"/>
+</p>
+<p>據報普京向特朗普表示，俄羅斯並非尋求短期停火，而是持久、長期、全面、和平解決烏克蘭問題。（路透社）
+</p>
+<p>俄羅斯表示，總統普京昨日與美國總統特朗普通電話。 俄羅斯總統助理烏沙科夫說，通話是應俄方要求進行，普京向特朗普表示，俄羅斯並非尋求短期停火，而是持久、長期、全面、和平地解決烏克蘭問題。 烏沙科夫又透露，新一輪烏克蘭問題談判，最快2027年1月，在阿聯酋首都阿布扎比舉行，又說美國總統特朗普的特使威特科夫與女婿庫什納正在著手籌備。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883448-20261231.htm"/>
+    <summary>俄羅斯表示，總統普京昨日與美國總統特朗普通電話。 俄羅斯總統助理烏沙科夫說，通話是應俄方要求進行，普京向特朗普表示，俄羅斯並非尋求短期停火，而是持久、長期、全面、和平地解決烏克蘭問題。 烏沙科夫又透露，新一輪烏克蘭問題談判，最快2027年1...</summary>
+    <published>2026-12-31T01:30:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883447-20261231.htm</id>
     <title>金正恩：2027年要更重視發展與中國關係</title>
-    <updated>2026-12-31T01:11:00+08:00</updated>
+    <updated>2026-12-30T17:11:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883447_1_20261231005410.jpg&q=75"/>
 </p>
 <p>金正恩表示，2027年要更重視發展與中國的關係，令兩國關係成為更加健康、不斷發展的國家間關係。（路透社資料圖片）
@@ -1395,19 +1409,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883321-20261230.htm"/>
     <summary>谷歌表示，有黑客竊取公司兩款廣泛開放使用的人工智能模型的代碼副本。報道指，今次是矽谷大型科技公司首次披露的AI技術失竊事件之一。 Alphabet旗下的谷歌在網誌透露，一名惡意行為者利用涉及員工憑證的安全漏洞，在聖誕節假期期間入侵托管有關A...</summary>
     <published>2026-12-30T05:29:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883320-20261230.htm</id>
-    <title>美國AI高層明年到國會作證　或反映民主黨所控制國會監管程度</title>
-    <updated>2026-12-30T01:06:13.755674+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883320_1_20261230061407.jpg&q=75"/>
-</p>
-<p>美國國會至今基本上未對快速發展的AI行業實施監管。（路透社資料圖片）
-</p>
-<p>路透社報道，美國頂尖人工智能企業的高層，將於明年2月9日到國會作證，是新一屆國會舉行的首批聽證會之一，將考驗之前在中期選舉力壓共和黨、奪回參眾兩院控制權的民主黨，會在幾大程度上加強AI行業監管。 即將出任美國眾議院能源與商業委員會主席的帕隆透露，將出席聽證會的包括SpaceX創辦人馬斯克、谷歌母公司Alphabet行政總裁皮查伊、Meta行政總裁朱克伯格，以及OpenAI行政總裁阿爾特曼等。 來自新澤西州的民主黨人帕隆說，美國人民希望國會為AI制定明確規則，已準備好建立強而有力、而且可執行的監管護欄。 報道指美國國會至今基本上未對快速發展的AI行業實施監管，加上美國總統特朗普一直傾向採取寬鬆的監管方式，反對州級AI法律，令業界目前在美國聯邦層面所受到的監管相對有限。 在上月的中期選舉大勝的民主黨，競選期間大力主張加強AI監管，為加強行業審查力度鋪平道路。 報道又引述華盛頓郵報及民調機構益普索在本月較早時進行的一項民調，顯示公眾對AI公司的看法急劇惡化，七成美國人認為AI將來可能引發重大危機。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883320-20261230.htm"/>
-    <summary>路透社報道，美國頂尖人工智能企業的高層，將於明年2月9日到國會作證，是新一屆國會舉行的首批聽證會之一，將考驗之前在中期選舉力壓共和黨、奪回參眾兩院控制權的民主黨，會在幾大程度上加強AI行業監管。 即將出任美國眾議院能源與商業委員會主席的帕隆...</summary>
-    <published>2026-12-30T05:19:00+08:00</published>
   </entry>
 </feed>

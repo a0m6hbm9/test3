@@ -1374,7 +1374,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 越南国际地位发生质变，是越南以独立自主、多边化、多样化的对外路线，将自身发展嵌入地区和全球合作网络的结果。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6zCsv1WCdaKsDko97YUg3N0QmOg5tqULSqHD8R187RVA/truong-kien-quoc.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6zCsv1WCdaKsDko97YUg3N0QmOg5tqULSqHD8R187RVA%2Ftruong-kien-quoc.jpg.webp&q=75"></div>
 
 中国察哈尔学会秘书长张建国在就越南革新40年后在国际舞台上的威信和地位接受越南《人民报》采访时作出上述表示。
 
@@ -2166,7 +2166,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 在2027年元旦假期到来前，位于广宁省下龙市的Paradise Suites酒店已提前20天订满，较去年同期更早。该企业过夜游轮的入住率也达90%，其中国际游客约占65%。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD0lZxEF3w0j0NM_iKLNqRa4lnNLRyEOUfRpwH9iFv7l6fdZxKcdUUHtfqgYwPKAEZM/vnanet-ha-long-bay-anh-ttxvn.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD0lZxEF3w0j0NM_iKLNqRa4lnNLRyEOUfRpwH9iFv7l6fdZxKcdUUHtfqgYwPKAEZM%2Fvnanet-ha-long-bay-anh-ttxvn.jpg.webp&q=75"></div>
 
 越南天堂（Paradise Vietnam）集团销售总监阮国维介绍，2026年底至2027年初国际游客数量同比增长约8%至10%，人均消费水平增长约10%至15%。这反映出国际游客优先选择高端住宿设施和豪华游轮的趋势。
 
@@ -2194,7 +2194,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 越南航空公司将新增近200个航班，并开通四条连接荣市和海防市与中部以南地区、西原地区以及九龙江三角洲的国内新航线。此外，该公司还在春节假期期间恢复胡志明市至奠边的航线。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD0lZxEF3w0j0NM_iKLNqRa4bkWe4EfbSc-s4jyIpoTLQvwLRUR-sXLqcFNBegtxFzjcjxoygiw4jGybkhlu7pgvgmrXZ1cPYsNTW1Ysn1rq2oR8mGzvyVUA2SJY3EX5KLN2D_SnW4UIzpyI102OQSBL/vnanet-potal-vietnam-airlines-dat-doanh-thu-hop-nhat-hon-114000-ty-dong-trong-9-thang.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD0lZxEF3w0j0NM_iKLNqRa4bkWe4EfbSc-s4jyIpoTLQvwLRUR-sXLqcFNBegtxFzjcjxoygiw4jGybkhlu7pgvgmrXZ1cPYsNTW1Ysn1rq2oR8mGzvyVUA2SJY3EX5KLN2D_SnW4UIzpyI102OQSBL%2Fvnanet-potal-vietnam-airlines-dat-doanh-thu-hop-nhat-hon-114000-ty-dong-trong-9-thang.jpg.webp&q=75"></div>
 
 据越通社报道，自2027年1月21日至2月20日，越航将开通荣市—邦美蜀航线，每周执行四个往返航班（周二、周四、周五和周日）；荣市—芽庄航线每周执行三个往返航班（周一、周三和周六）；荣市—芹苴及海防—芹苴两条航线均每天执行一个往返航班。上述四条航线全部使用空客A321客机执飞。
 
@@ -2220,7 +2220,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-28 19:21｜更新：2026-12-28 20:41｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi0KTDKTFDxsppYKJjlzYv369IJdjUHHmlQYVKCddkUNw/nha-trang.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi0KTDKTFDxsppYKJjlzYv369IJdjUHHmlQYVKCddkUNw%2Fnha-trang.jpg.webp&q=75"></div>
 
 2026年即将收官，庆和省旅游业在游客接待量和旅游收入方面均取得令人瞩目的增长。旅游业不仅恢复了原有规模，还正朝着专业化方向转型，通过加快数字化转型、丰富旅游产品、提升目的地质量，进一步彰显其作为该省经济增长引擎的重要作用。
 
@@ -2258,7 +2258,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-30 19:20｜更新：2026-12-30 19:38｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cdn.nhandan.vn/assets/web/styles/img/share_fb.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75"></div>
 
 据越通社报道，越共中央检查委员会决定，撤销同奈省原县委书记黎成美党内一切职务，开除南方粮食总公司原董事会成员张文影党籍。两人均因严重违反党的规定和国家法律受到处分。
 
@@ -3214,7 +3214,7 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 近400名人参加了活动，其中众多越南和捷克儿童及家庭齐聚首都布拉格，在温馨的文化交流氛围中共迎圣诞佳节。活动不仅为参与者带来了丰富的节日体验，也进一步拉近了两个社群之间的距离，传播海外年轻一代越南人对民族文化的热爱，鼓励他们在融入当地社会的同时，不忘民族文化根脉。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtagkd-EpbJLxq20guGmYGt-In-oJDRa8DENpxTrjPgc-6/3.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>组委会负责人范英舒女士（身穿红色上衣）与捷克越南人协会联合会副主席黄晋平（左）及捷越友好协会副主席米洛什·库西（Miloš Kusý）合影。（主办方供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtagkd-EpbJLxq20guGmYGt-In-oJDRa8DENpxTrjPgc-6%2F3.jpg.avif&q=75"></div><p align="center"><em>组委会负责人范英舒女士（身穿红色上衣）与捷克越南人协会联合会副主席黄晋平（左）及捷越友好协会副主席米洛什·库西（Miloš Kusý）合影。（主办方供图）</em></p>
 
 在年末喜庆热闹的节日氛围中，越南和捷克家庭共同参加了多项两国文化特色的体验活动。孩子们通过装饰姜饼、倒蜡占卜、按照传统方式切苹果等活动，了解捷克人的圣诞习俗。此外，孩子们还有机会进一步感受越南文化，了解即将到来的越南农历新年及其文化内涵。
 
@@ -3224,7 +3224,7 @@ ART谈判成功不仅为推动越美全面战略伙伴关系在科技等关键�
 
 参与活动的阮海燕小朋友表示，她喜欢所有活动，尤其是儿童游戏。她认为，此次活动为越南和捷克儿童创造了相聚交流的机会，让他们相互了解捷克的圣诞节文化和越南文化。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/jlPS-3Jkkj99Rrn0wfWCeF_Ksr8-i4gQkgBauu9hxNDxcbx8JKZUqCEow_0szO7N/6.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南儿童在文艺演出中展示才艺。（主办方 供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FjlPS-3Jkkj99Rrn0wfWCeF_Ksr8-i4gQkgBauu9hxNDxcbx8JKZUqCEow_0szO7N%2F6.jpg.avif&q=75"></div><p align="center"><em>越南儿童在文艺演出中展示才艺。（主办方 供图）</em></p>
 
 Phương Phan Spa企业代表潘氏明芳女士也表达了相同的感受。她认为，活动营造了亲切友好的氛围，儿童与成年人、越南人与捷克人之间没有隔阂，是一项适合不同年龄群体参与、具有积极意义的交流活动。
 
@@ -3238,9 +3238,9 @@ Olymp School校长兼创始人范英舒（Angela Collins）表示，组委会希
 
 捷方代表、捷越友好协会副主席米洛什·库西（Miloš Kusý）高度评价越南和捷克儿童在活动中的积极参与和互动。他认为，越南儿童融入捷克社会的进程正在取得积极进展，“连心圣诞”等活动有助于进一步巩固两国人民之间的友好关系。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaus01JSlTE8XlXBsn6VXX0An-oJDRa8DENpxTrjPgc-6/9.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>孩子们兴致勃勃地参与交流，体验丰富多彩的文化活动。（主办方 供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaus01JSlTE8XlXBsn6VXX0An-oJDRa8DENpxTrjPgc-6%2F9.jpg.avif&q=75"></div><p align="center"><em>孩子们兴致勃勃地参与交流，体验丰富多彩的文化活动。（主办方 供图）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtatXRAuiGtukPZ7EVZhVJVTkn-oJDRa8DENpxTrjPgc-6/4.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>第二届“连心圣诞”活动吸引众多嘉宾参加。（主办方 供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtatXRAuiGtukPZ7EVZhVJVTkn-oJDRa8DENpxTrjPgc-6%2F4.jpg.avif&q=75"></div><p align="center"><em>第二届“连心圣诞”活动吸引众多嘉宾参加。（主办方 供图）</em></p>
 
 捷克特殊教育教师达利博尔·兹多宾斯基（Dalibor Zdobinský）则认为，越南文化在一定程度上已成为捷克文化的一部分。两种文化能够在多元、开放的环境中和谐共存、相互补充、共同发展。
 

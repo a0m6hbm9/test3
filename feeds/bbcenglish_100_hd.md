@@ -6,9 +6,17 @@ The Cuban president strikes a defiant note two days after the US military launch
 
 
 ---
+### Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack
+
+*2026-12-30 17:35*
+
+The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.
+
+
+---
 ### Russia and Ukraine carry out deadly strikes ahead of new year ceasefire
 
-*2026-12-30 16:25*
+*2026-12-30 17:46*
 
 The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.
 
@@ -46,27 +54,11 @@ Kering told media outlets the comments "do not reflect the substance or spirit o
 
 
 ---
-### Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee
-
-*2026-12-30 17:24*
-
-Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
-
-
----
 ### Snapchat owner agrees to pay up to $500m in US child safety settlement
 
-*2026-12-30 17:04*
+*2026-12-30 18:02*
 
 The firm said it would introduce features such as daily screen-time limits to teens in some US states.
-
-
----
-### Man charged with murder of his mother in south-east London
-
-*2026-12-30 15:34*
-
-Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.
 
 
 ---
@@ -91,6 +83,14 @@ Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among 
 *2026-12-30 10:54*
 
 The Bishop Auckland family's haul was returned on Christmas Day, according to Durham Police.
+
+
+---
+### Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee
+
+*2026-12-30 17:50*
+
+Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
 
 
 ---
@@ -166,19 +166,11 @@ The review hearing for the mother of Henry Nowak's killer is due next week.
 
 
 ---
-### Resident investigated after eight killed in German building collapse
+### Man charged with murder of his mother in south-east London
 
-*2026-12-30 11:30*
+*2026-12-30 15:34*
 
-A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.
-
-
----
-### Bishop says more than 30 Christians beheaded in Mozambique
-
-*2026-12-30 15:35*
-
-The latest attacks have drawn condemnation from countries around the world.
+Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.
 
 
 ---
@@ -190,11 +182,19 @@ The co-pilot is accused of planning to crash the plane, which was flying to Isra
 
 
 ---
-### New UK-funded French task force to target small boat crossings from remote spots
+### Bishop says more than 30 Christians beheaded in Mozambique
 
-*2026-12-30 08:27*
+*2026-12-30 15:35*
 
-The unit has been created to stop boats in remote areas amid fears that gangs will move operations.
+The latest attacks have drawn condemnation from countries around the world.
+
+
+---
+### Sainsbury's cashier admits stealing more than £18k
+
+*2026-12-30 15:31*
+
+A Sainsbury's cashier is bailed ahead of sentencing after admitting stealing more than £18,000.
 
 
 ---
@@ -262,6 +262,14 @@ Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at
 
 
 ---
+### Loughnane beats McCoy's calendar year winners record
+
+*2026-12-30 17:43*
+
+Tipperary-born jockey Billy Loughnane has beaten AP McCoy's 24-year record for single-code winners in a calendar year in Great Britain.
+
+
+---
 ### Bristol City appoint Oxford's Ramsey as head coach
 
 *2026-12-30 17:00*
@@ -275,11 +283,3 @@ Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.
 *2026-12-30 12:00*
 
 England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.
-
-
----
-### 'It seems to be turning' - trailblazer Greaves inspiring both boys and girls
-
-*2026-12-30 13:36*
-
-Twenty-two-year-old Beau Greaves is inspiring young girls and boys after making history with her run to the fourth round of the PDC World Championship.

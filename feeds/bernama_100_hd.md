@@ -662,7 +662,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 *2026-09-14 09:14｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/42f83dd5464eb6a9a3901c0cad57d0415f1fb0f929b46?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F42f83dd5464eb6a9a3901c0cad57d0415f1fb0f929b46&q=75"></div>
 
 （布城13日马新社讯）选举委员会主席拿督斯里南兰哈伦说，选委会将胥视修宪情况，研究选区重划事宜。
 
@@ -829,6 +829,32 @@ Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保�
 他也感谢人民在这起不幸事件，对医护人员及罹难者家属给予关怀、祈祷与支持。
 
 標籤：飞医直升机事故：5罹难者遗体今早移交家属、news malaysia
+
+
+---
+### 飞医直升机事故：5罹难者遗体移交家属 【视频】
+
+*2026-09-14 09:15｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F863d22264acf35e9761e85605dd3c2c46aa52886b1c01&q=75"></div>
+
+（美里12日马新社讯）弄勒浪飞行医生服务（FDS）直升机事故的5名罹难者遗体，已于今日分别移交予家属。
+
+砂拉越警察总监拿督莫哈末再纳指出，随着移交程序完成，接下来的事宜包括将遗体运返家乡，将由家属通过相关方协助处理。
+
+“……我们已将所有遇难者（遗体）移交给家属，以进行后续安排。”
+
+他今日在美里医院对记者说，将根据各家庭的需求安排航班，部分遗体预计明日运返。
+
+“部分家属可能会选择商业航班，至于其他航班安排，则视实际安排而定。”
+
+他提到，警方也已完成罹难者个人物品的辨认程序，以移交予家属。
+
+莫哈末再纳说，空难调查局（BSKU）目前正持续调查事故真正肈因。
+
+执行飞医服务的直升机周二在弄勒浪坠毁，机上5人全数罹难。
+
+標籤：飞医直升机事故：5罹难者遗体移交家属 【视频】、news malaysia
 
 
 ---
@@ -1360,6 +1386,36 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 
 ---
+### 拉赫蒙结束访问离马
+
+*2026-12-12 12:13｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
+
+（雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
+
+拉赫蒙及代表团于早上11时登机，并由作为侍从部长的卫生部长拿督斯里祖基菲里阿末博士送行。
+
+拉赫蒙此行旨在加强双边关系，并放眼扩大两国在贸易、投资和再生能源等重点领域的合作。
+
+较早前，拉赫蒙检阅由皇家马来军团第一营28名军官和士兵组成的仪仗队，领队为莫哈末依克万上尉。
+
+拉赫蒙于周四抵马，并于昨早出席在布城首相署举行的官方欢迎仪式。
+
+欢迎仪式后，拉赫蒙与首相拿督斯里安华举行四眼会谈，两国代表团接着举行会议。会后，安华设午宴款待拉赫蒙。
+
+塔吉克有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面扩大与大马的合作。
+
+拉赫蒙访马期间，大马也同意支持塔吉克的提议，参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，以加强双边经济联系。
+
+安华昨日在联合记者会上说，应拉赫蒙邀请，他计划于明年初对塔吉克展开正式回访。
+
+这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
+
+標籤：拉赫蒙结束访问离马、news malaysia
+
+
+---
 ### 安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽
 
 *2026-12-11 18:07｜BERNAMA*
@@ -1465,6 +1521,44 @@ SOURCE: Pacific Union Seychelles Limited
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
 標籤：PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”、树立移动交易新标杆、news malaysia
+
+
+---
+### YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为首席架构官，全面加速集团 AI 转型
+
+*2026-12-23 14:14｜BERNAMA*
+
+YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为
+
+这位前 QuikBot 联合创始人、剑桥大学校友将掌舵 YYForce 技术架构，统筹整合集团物理 AI、机器人中间件及智能体 AI 基础设施
+
+新加坡, Dec 23 (Bernama) -- YYForce Inc. (NASDAQ: YFOR)（以下简称“YYForce”或“公司”）是一家业务遍及亚洲和中东地区、AI 赋能的一线劳动力、机器人及设施解决方案提供商，今日宣布任命 Ren Diao 博士为首席架构官。在这一新设立的高管职位上，Diao 博士将主导集团的技术升级路线图，推动 YYForce 旗下的软件、劳动力及机器人生态系统向全面 AI 集成架构转型。
+
+Diao 博士拥有十余年工程和研发管理经验，深耕物理 AI、云原生架构及自主机器人集群编排领域。加入 YYForce 之前，他曾担任 QuikBot Technologies Pte. Ltd. 的联合创始人兼首席科学家，主导设计了面向异构机器人集群的零信任编排与治理平台，该平台已部署于新加坡、阿联酋及日本的楼宇和城市级应用场景。在他的技术领导下，QuikBot 在 South Beach Singapore 启动商业运营，与 Suntec City、One North、Mapletree Business City 和 Punggol Digital District 签署智慧园区谅解备忘录，获评“2025 年 SLA 年度中小企业物流合作伙伴”，并入选 The Robot Report“2025 值得关注百家机器人初创企业”(100 Robotics Startups to Watch 2025) 榜单。
+
+此前，Diao 博士曾历任多项高级技术管理职务，包括 Shenzhen Moying Robotics Technology Co., Ltd. 研发副总裁、Guangdong Anda Automation Solutions Co., Ltd. 联席首席技术官兼研究院副院长，以及 Candela (Shenzhen) Technology Innovate Co., Ltd. 软件工程副总裁。在 Candela 任职期间，他构建了云端与机器人软件平台，助力该公司随后被 Yuhetian Environment (SZSE: 300815) 收购。在职业生涯早期，他曾于伦敦 Wandera 担任数据科学总监，负责大规模实时流分析与异常检测系统。
+
+他拥有阿伯里斯特维斯大学计算机科学博士学位、伯明翰大学互联网软件系统硕士学位（优异成绩），以及剑桥大学计算机科学学士和硕士学位。作为模糊系统、特征选择和集成学习领域的资深学者，其学术成果已被引用超过 1,200 次；近期研究聚焦于视觉-语言-动作 (VLA) 模型以及面向具身 AI 的垂直领域基础模型蒸馏。
+
+YYForce 董事长兼首席执行官 Mike Fu 表示：“我们非常高兴 Ren Diao 博士加入 YYForce 高管团队。随着我们在全球不断扩大机器人部署规模、拓展数字化楼宇平台及一线劳动力解决方案，拥有一位兼具云原生软件和物理 AI 专业知识的世界级架构师至关重要。他在机器人中间件和智能体 AI 基础设施方面的深厚专业知识，将帮助我们整合技术栈，推动 YYForce 的 AI 赋能业务增长迈入新阶段。”
+
+YYForce 首席架构官 Ren Diao 博士表示：“YYForce 已在亚洲及中东地区构建起涵盖五星级酒店服务、设施管理及商用机器人的强大运营网络。我期待与 Mike 及工程团队紧密合作，打造一个统一、可扩展的架构。由此将中间件、云服务与智能体 AI 深度融合，使我们的各个平台与机器人集群作为单一的智能、可部署生态系统运转。”
+
+在 YYForce，Diao 博士将负责集团核心平台的架构整合，涵盖 YY Circle、Yolara AI、24iFM 以及机器人即服务 (RaaS) 业务。他还将建立标准化、合规级 AI 基础设施，以支持不断扩展的企业部署。
+
+YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
+
+如需了解更多信息，请访问 https://www.yyforce.ai 。
+
+本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的前瞻性陈述，包括关于公司技术路线图、AI 集成计划及未来增长的陈述。这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括公司整合其技术平台与机器人业务的能力；技术研发的成本、进度与成败；高管团队过渡与人才留任；网络安全与数据保护要求；对第三方硬件、软件及云服务提供商的依赖；客户对 AI 赋能服务的采纳率；以及公司最新 20-F 表格年度报告“风险因素”(Risk Factors) 部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。文中提及的第三方公司、组织及奖项仅供参考，并不代表相关方提供背书或存在合作关系。除法律要求外，公司无义务更新前瞻性陈述。
+
+投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
+
+此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/b24cf63e-c7e2-45c5-8a42-897775291e33
+
+SOURCE: YYForce Inc.
+
+標籤：全面加速集团 AI 转型、news malaysia
 
 
 ---

@@ -2,7 +2,7 @@
 
 *2026-12-30 16:20｜更新：2026-12-30 16:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615994.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615994.jpg%3Fver%3D493dd70e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州西棕榈滩30日电） 美国总统川普今天表示，他相信俄罗斯总统普丁希望结束乌克兰战争。值此之际，乌克兰首都基辅一栋办公大楼发生爆炸，俄乌双方也互控对方发动新一波致命攻击。
 
@@ -32,7 +32,7 @@
 
 *2026-12-30 14:35｜更新：2026-12-30 15:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615674.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615674.jpg%3Fver%3D52dd6828&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那30日电） 古巴总统狄亚士－卡奈今天表示，华府为合理化空袭哈瓦那所展示的照片中出现的无人机，从未对美国构成威胁。
 
@@ -54,7 +54,7 @@
 
 *2026-12-30 14:35｜更新：2026-12-30 15:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615688.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615688.jpg%3Fver%3Dbe9185ee&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社莫斯科30日电） 俄罗斯国防部宣布，与乌克兰今天再各交换350名战俘。这是美国斡旋下俄乌最大规模换俘行动的最新一轮；本月稍早，两国已交换共计约2000名战俘。
 
@@ -70,7 +70,7 @@
 
 *2026-12-30 13:20｜更新：2026-12-30 13:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615286.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615286.jpg%3Fver%3D55da49eb&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦30日电） 英国外交大臣米勒班今天发布声明，表示对苏丹准军事组织「快速支援部队」（Rapid Support Forces, RSF）发动的攻击深感关切，并支持苏丹军方所称这波攻势是从衣索比亚境内发起的说法。
 
@@ -90,7 +90,7 @@
 
 *2026-12-30 12:35｜更新：2026-12-30 13:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615050.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615050.jpg%3Fver%3Df237edf4&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅30日电） 乌克兰总统泽伦斯基（Volodymyr Zelenskyy）今天表示，新年停火生效前数小时，俄军向乌克兰发射逾50枚飞弹及出动约350架无人机，猛烈攻击乌克兰关键基础设施。
 
@@ -104,7 +104,7 @@
 
 *2026-12-30 12:35｜更新：2026-12-30 13:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92615064.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615064.jpg%3Fver%3Dcc111b02&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅30日电） 乌克兰地方当局今天表示，俄罗斯袭击乌克兰能源系统，导致中部城市克利福洛（Kryvyi Rig）全面停电，数百名矿工受困地底，当局已展开救援行动。
 
@@ -122,7 +122,7 @@
 
 *2026-12-30 12:05｜更新：2026-12-30 12:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92614911.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92614911.jpg%3Fver%3D5464f8f4&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伊斯坦堡30日电） 土耳其今天证实，已将俄制S-400飞弹防御系统撤出境内；土耳其与华府因土方采购这套武器而长期存在争端，此举是化解这项争议的一大进展，并为土耳其重新加入美国F-35战机计画扫除一大障碍。
 
@@ -140,7 +140,7 @@
 
 *2026-12-30 11:20｜更新：2026-12-30 11:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92614588.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92614588.jpg%3Fver%3Df68b99b6&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社梵蒂冈30日电） 罗马天主教教宗良十四世（Pope Leo XIV）今天呼吁美国与古巴进行「真诚且具建设性对话」，并谴责「一切形式的暴力」，并表示应尊重「国家主权」。
 

@@ -1374,7 +1374,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 越南国际地位发生质变，是越南以独立自主、多边化、多样化的对外路线，将自身发展嵌入地区和全球合作网络的结果。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6zCsv1WCdaKsDko97YUg3N0QmOg5tqULSqHD8R187RVA/truong-kien-quoc.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6zCsv1WCdaKsDko97YUg3N0QmOg5tqULSqHD8R187RVA%2Ftruong-kien-quoc.jpg.webp&q=75"></div>
 
 中国察哈尔学会秘书长张建国在就越南革新40年后在国际舞台上的威信和地位接受越南《人民报》采访时作出上述表示。
 

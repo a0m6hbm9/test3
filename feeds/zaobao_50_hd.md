@@ -1368,7 +1368,7 @@ JustCo股价星期三闭市报0.35元，无变动。
 
 *2026-12-31 01:01｜范晓琪*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ba742f114be9424080b772ee43679442f39c2633dd5151adb2bc16c07835a5c1?w=1200&ssl=1&quality=75"></div><p align="center"><em>巫统最高理事会星期三（12月30日）晚上召开了长达四个小时的特别会议，于午夜发声明说，安华最近一次内阁改组“明显违背”了国家元首谕令的“维持现状”，为遵从谕令，最高理事会决定在1月9日召开的巫统特别代表大会上，由党代表决定党的最终立场及后续政治方向。会议由阿末扎希主持。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fba742f114be9424080b772ee43679442f39c2633dd5151adb2bc16c07835a5c1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>巫统最高理事会星期三（12月30日）晚上召开了长达四个小时的特别会议，于午夜发声明说，安华最近一次内阁改组“明显违背”了国家元首谕令的“维持现状”，为遵从谕令，最高理事会决定在1月9日召开的巫统特别代表大会上，由党代表决定党的最终立场及后续政治方向。会议由阿末扎希主持。 （彭博社）</em></p>
 
 （吉隆坡综合讯）马来西亚巫统最高理事会认为，首相安华日前宣布的内阁改组违反了国家元首要求维持现状的谕令，为遵从谕令，最高理事会决定在下周六（1月9日）召开的巫统特别代表大会上，由党代表决定党的最终立场及后续政治方向。
 
@@ -1380,9 +1380,9 @@ JustCo股价星期三闭市报0.35元，无变动。
 
 巫青团星期三下午召开会议后一致认为，当前的政治局势是安华未能按照国家元首的劝谕行事，也没有遵守各方同意成立团结政府时共同签署的协议所致。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cbb65bd9614d73bb3840062de3ff682e28f0bbb66682c8f16cca3ce984b32000?w=1200&ssl=1&quality=75"></div><p align="center"><em>巫统元老阿兹兹：阿末扎希若在体制外或更具威胁力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcbb65bd9614d73bb3840062de3ff682e28f0bbb66682c8f16cca3ce984b32000&q=75"></div><p align="center"><em>巫统元老阿兹兹：阿末扎希若在体制外或更具威胁力</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8034884cf98997b12194c7d7cf25203bcf9835c221aeeceedc4317fe5705e89?w=1200&ssl=1&quality=75"></div><p align="center"><em>李泰德：马来西亚进入全国大选倒数阶段</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8034884cf98997b12194c7d7cf25203bcf9835c221aeeceedc4317fe5705e89&q=75"></div><p align="center"><em>李泰德：马来西亚进入全国大选倒数阶段</em></p>
 
 据《星洲日报》报道，巫青团长莫哈末阿克马发声明说，安华星期二（29日）宣布的内阁改组，并不符合国家元首劝谕中维持现状及小幅改组的原意。
 
@@ -1424,9 +1424,9 @@ JustCo股价星期三闭市报0.35元，无变动。
 
 农业部称，已向受影响农民和渔民提供总额约324.8亿比索的援助，包括生产物资、资金支持及燃油补贴等。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/039c71bcd7862794ef661dc9f01dc9f2ccc4a4f4d4b23d7c604b52938d489878?w=1200&ssl=1&quality=75"></div><p align="center"><em>厄尔尼诺恐致菲明年水力发电锐减六成</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F039c71bcd7862794ef661dc9f01dc9f2ccc4a4f4d4b23d7c604b52938d489878&q=75"></div><p align="center"><em>厄尔尼诺恐致菲明年水力发电锐减六成</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/feab2389a3fb563e57830b57891879f77d9ad1c02ace1b9e4c3db41189340921?w=1200&ssl=1&quality=75"></div><p align="center"><em>研究：超强厄尔尼诺可致东南亚农业减产一成 稻米首当其冲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffeab2389a3fb563e57830b57891879f77d9ad1c02ace1b9e4c3db41189340921&q=75"></div><p align="center"><em>研究：超强厄尔尼诺可致东南亚农业减产一成 稻米首当其冲</em></p>
 
 菲律宾国家气象局预计，当前极强厄尔尼诺现象将持续至2027年第一季度，相关影响可能延续至上半年。
 
@@ -1442,7 +1442,7 @@ JustCo股价星期三闭市报0.35元，无变动。
 
 *2026-12-30 22:56｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/05b7634b3c07f88319cb34ec87c988a8d3b7f450603cf1ccfa47ac9533853e0d?w=1200&ssl=1&quality=75"></div><p align="center"><em>2008年1月9日，在河内市郊60公里外的动物救援中心，一只老虎被关在临时笼子里。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05b7634b3c07f88319cb34ec87c988a8d3b7f450603cf1ccfa47ac9533853e0d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>2008年1月9日，在河内市郊60公里外的动物救援中心，一只老虎被关在临时笼子里。 （路透社档案照片）</em></p>
 
 越南警方突击搜查私人场所时，起获13只成年活老虎，并以涉嫌野生动物犯罪逮捕四人。
 
@@ -1472,7 +1472,7 @@ JustCo股价星期三闭市报0.35元，无变动。
 
 *2026-12-30 21:40｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/601658018edf8cd22b66d49df48324b935ca3252e9ac7aab83ed275bc28ed7e2?w=1200&ssl=1&quality=75"></div><p align="center"><em>印度尼西亚首都雅加达约有39%家庭没有自置房产。印尼政府将推动发展高楼住宅和房屋贷款利息津贴政策，协助更多国民拥屋。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F601658018edf8cd22b66d49df48324b935ca3252e9ac7aab83ed275bc28ed7e2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>印度尼西亚首都雅加达约有39%家庭没有自置房产。印尼政府将推动发展高楼住宅和房屋贷款利息津贴政策，协助更多国民拥屋。 （档案照片）</em></p>
 
 （雅加达综合讯）印度尼西亚首都雅加达的住房短缺问题日益严峻，约四成家庭没有自置房产，比率达全国平均水平12.4%的三倍多。面对土地稀缺与高企的商业房贷利率，印尼政府正积极推动高层住宅发展，并计划在2027年推出面向中等收入群体的房贷贷款利息津贴政策。
 
@@ -1486,7 +1486,7 @@ JustCo股价星期三闭市报0.35元，无变动。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F222a8193f8714644f23288be2a89d1620615930fce185d9408237ce11f62c9d7&q=75"></div><p align="center"><em>印尼明年1月推住房贷款计划 助首购族上车</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/47a6c91bdd068a9d61a26aff5da1cbef02dc98fb19045108b22d3fcf309d1ddb?w=1200&ssl=1&quality=75"></div><p align="center"><em>印尼考虑把峇淡岛或民丹岛打造成国际金融中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F47a6c91bdd068a9d61a26aff5da1cbef02dc98fb19045108b22d3fcf309d1ddb&q=75"></div><p align="center"><em>印尼考虑把峇淡岛或民丹岛打造成国际金融中心</em></p>
 
 他也强调，重建项目应让受影响社区积极参与，政府同时必须提供替代住所，并在过渡期间帮助居民维持生计。
 
@@ -1542,7 +1542,7 @@ JustCo股价星期三闭市报0.35元，无变动。
 
 *2026-12-30 20:57｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e960e7cd845f212bc5dea6cd87816d9d1ae790bb1630abbdc0aa9efa9a98f42?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国春武里府一座在建数据中心。泰国当局准备与美国谈判，已缓和先进晶片断供对投资者信心的冲击。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e960e7cd845f212bc5dea6cd87816d9d1ae790bb1630abbdc0aa9efa9a98f42%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>泰国春武里府一座在建数据中心。泰国当局准备与美国谈判，已缓和先进晶片断供对投资者信心的冲击。 （档案照片）</em></p>
 
 （曼谷讯）先进半导体制造商暂停向泰国买家交付晶片，影响当地数据中心与 人工智能（AI） 领域的招商前景。泰国政府正筹备与美国展开进一步谈判，以期化解晶片断供危机，提振投资者信心。
 
@@ -1554,9 +1554,9 @@ JustCo股价星期三闭市报0.35元，无变动。
 
 他指出，泰国须向美国证明，泰国法规及执法程序足以防止美国高端晶片转运至中国。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6e5e6203dd7fece4ffca9085381e01e3eb7bca94c5fa637108a899a45c5dd5c?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国收紧晶片管制 英伟达供应商暂停对东南亚出货</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6e5e6203dd7fece4ffca9085381e01e3eb7bca94c5fa637108a899a45c5dd5c&q=75"></div><p align="center"><em>美国收紧晶片管制 英伟达供应商暂停对东南亚出货</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dcbb7b57db425b3ab02794cbafe3c47308f00aa61006a1180e59aaf2a2631b6b?w=1200&ssl=1&quality=75"></div><p align="center"><em>社论：在晶片管制巨浪中反脆弱成长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdcbb7b57db425b3ab02794cbafe3c47308f00aa61006a1180e59aaf2a2631b6b&q=75"></div><p align="center"><em>社论：在晶片管制巨浪中反脆弱成长</em></p>
 
 已获美国参众两院通过的《 2026年出口管制现代化法案 》预计将在2027年正式生效。
 
@@ -1576,7 +1576,7 @@ JustCo股价星期三闭市报0.35元，无变动。
 
 *2026-12-30 20:36｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f139afc3245f78482499b000665419cf9288f4988dd05a608c0608479db4b05f?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯国家原子能公司（Rosatom）与印尼核能发电公司今年10月签署全球首份浮动核电机组电力出口协议，利用核能为印尼北马鲁古省哈马黑拉岛北部地区供电。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff139afc3245f78482499b000665419cf9288f4988dd05a608c0608479db4b05f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄罗斯国家原子能公司（Rosatom）与印尼核能发电公司今年10月签署全球首份浮动核电机组电力出口协议，利用核能为印尼北马鲁古省哈马黑拉岛北部地区供电。 （路透社档案照片）</em></p>
 
 （雅加达讯）俄罗斯国家原子能公司宣布，印度尼西亚核能监管机构至今未在俄罗斯拟建的浮动核电站项目中发现任何安全问题，标志着这项计划迈出新一步。随着 总统普拉博沃 的政府对核能的态度日益开放，莫斯科正积极争取成为雅加达的核能合作伙伴。
 
@@ -1588,9 +1588,9 @@ JustCo股价星期三闭市报0.35元，无变动。
 
 今年10月，俄罗斯国家原子能公司与印尼核能发电公司签署全球首份浮动核电机组电力出口协议。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bb6e79827627fafb7a87ad072516345fd62f1daa303283525b5a7c575ff5ec99?w=1200&ssl=1&quality=75"></div><p align="center"><em>印尼核电站建设计划遇阻 早期投资者退出</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbb6e79827627fafb7a87ad072516345fd62f1daa303283525b5a7c575ff5ec99&q=75"></div><p align="center"><em>印尼核电站建设计划遇阻 早期投资者退出</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f9bcb43c6a1aaefdcc6286c41f6d2a80c8b8656c46a7509044b78a5595beef0?w=1200&ssl=1&quality=75"></div><p align="center"><em>林任君：邻国纷纷布局核能，我们还能置身事外吗？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f9bcb43c6a1aaefdcc6286c41f6d2a80c8b8656c46a7509044b78a5595beef0&q=75"></div><p align="center"><em>林任君：邻国纷纷布局核能，我们还能置身事外吗？</em></p>
 
 根据协议，俄罗斯将向印尼交付两台总装机容量200兆瓦（megawatt）的浮动核电机组，为印尼北马鲁古省哈马黑拉岛（Halmahera）北部地区供电。
 
@@ -1608,7 +1608,7 @@ JustCo股价星期三闭市报0.35元，无变动。
 
 *2026-12-30 19:24｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/75e4d2f80c45d63a273247db7481ed0286dd8b28bb5387e5927691a1bdac18c6?w=1200&ssl=1&quality=75"></div><p align="center"><em>马航将从2027年1月1日起，限制每名乘客最多只能携带两个充电宝上机，且每个容量不得超过100瓦时（Wh）。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F75e4d2f80c45d63a273247db7481ed0286dd8b28bb5387e5927691a1bdac18c6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马航将从2027年1月1日起，限制每名乘客最多只能携带两个充电宝上机，且每个容量不得超过100瓦时（Wh）。 （路透社）</em></p>
 
 马来西亚航空公司（马航）宣布，从明年1月1日起落实新规定，每位乘客最多可携带两个充电宝上机，且每个容量不得超过100瓦时（Wh），以及只能作为随身行李携带，严禁托运。
 
@@ -1620,7 +1620,7 @@ JustCo股价星期三闭市报0.35元，无变动。
 
 马航说，充电宝只能作为随身行李携带，严禁托运，且在飞行过程中，充电宝须放置在容易拿取的位置。其中，乘坐经济舱的乘客，须把充电宝作为随身行李放置在乘客前方座位下方；商务舱乘客则须把充电宝放在指定的座椅储物格内。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7a169dab4c9000b864a965205d5cd63415e631c6a5e283cddb58829f19bdc416?w=1200&ssl=1&quality=75"></div><p align="center"><em>新航酷航明年收紧充电宝限制 超过100瓦时一律禁带上机</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a169dab4c9000b864a965205d5cd63415e631c6a5e283cddb58829f19bdc416&q=75"></div><p align="center"><em>新航酷航明年收紧充电宝限制 超过100瓦时一律禁带上机</em></p>
 
 马航强调，严禁乘客把充电宝放在机舱上方的行李置物柜内。
 
@@ -1640,7 +1640,7 @@ JustCo股价星期三闭市报0.35元，无变动。
 
 *2026-12-30 18:39｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c2d22a4e3ece9cc7ce44a74251fff5780e08beb577a41ceaefdc5314617e92c7?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc2d22a4e3ece9cc7ce44a74251fff5780e08beb577a41ceaefdc5314617e92c7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 在年底假期期间，这家被称为“雅加达版星空图书馆”的书店吸引雅加达市民打卡。 （法新社）
 
@@ -1660,7 +1660,7 @@ JustCo股价星期三闭市报0.35元，无变动。
 
 *2026-12-30 18:37｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/954f278213adba5ed4ac460eb92f33d5186146f7d33449aabc19a89a719f692d?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南将于下星期启动国内首个加密货币交易所，以发展数码资产市场，促进经济活动。 （示意图 / 路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F954f278213adba5ed4ac460eb92f33d5186146f7d33449aabc19a89a719f692d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>越南将于下星期启动国内首个加密货币交易所，以发展数码资产市场，促进经济活动。 （示意图 / 路透社）</em></p>
 
 越南将于下星期启动国内首个加密货币交易所，以发展数码资产市场。
 
@@ -1672,9 +1672,9 @@ SCEX宣布，交易将于明年1月5日启动，将在政府主导的试点计�
 
 越南财政部刊物《经济财政》（Kinh Te Tai Chinh）引述财政部副部长阮德芝的话说，这个试点计划预计将为经济活动开辟新渠道，并有助于更有效地调动资金。他指出，越南经济对资金的需求不断增长，以维持增长势头。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4603eabd603e9a212c3a93150daa1c3a03356d880b5b4ce9c2ec702a963ea050?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南颁发首个加密货币交易所执照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4603eabd603e9a212c3a93150daa1c3a03356d880b5b4ce9c2ec702a963ea050&q=75"></div><p align="center"><em>越南颁发首个加密货币交易所执照</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e55584548a22a6d3614f812e9687150c27c233ce66690aae5fa2d75cde764d3f?w=1200&ssl=1&quality=75"></div><p align="center"><em>比特币腰斩市场持续低迷 加密货币ETF面临需求滑坡危机</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe55584548a22a6d3614f812e9687150c27c233ce66690aae5fa2d75cde764d3f&q=75"></div><p align="center"><em>比特币腰斩市场持续低迷 加密货币ETF面临需求滑坡危机</em></p>
 
 SCEX公布的首批16种加密资产名单，包括比特币（Bitcoin）、以太币（Ethereum）、Solana、BNB、瑞波币（XRP）、TRON、泰达币（Tether）、USD Coin、Tether Gold、Uniswap、Chainlink、Ondo、PAX Gold、Ethena、Aave和Worldcoin。
 

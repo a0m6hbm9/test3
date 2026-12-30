@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-30T16:18:48+00:00</updated>
+  <updated>2026-12-30T18:00:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,101 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/2026-was-the-year-we-realised-how-fragile-the-economy-is/107533494</id>
+    <title>2026 was the year we realised how fragile the economy is</title>
+    <updated>2026-12-30T18:00:00+00:00</updated>
+    <author>
+      <name>Daniel Ziffer</name>
+    </author>
+    <content type="html"><![CDATA[<p>From rate hikes to data hack attacks, 2026 was an exhausting economic year for many people. But it wasn't all doom and gloom.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/2026-was-the-year-we-realised-how-fragile-the-economy-is/107533494"/>
+    <summary>From rate hikes to data hack attacks, 2026 was an exhausting economic year for many people. But it wasn't all doom and gloom.</summary>
+    <category term="Economy"/>
+    <category term="Interest Rates"/>
+    <category term="AI"/>
+    <category term="Housing Policy"/>
+    <published>2026-12-30T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/health/2026-12-31/aging-retirement-memory-brain-better-than-previous-generations/107501056</id>
+    <title>Older people sharper than their parents with 'ageing postponed by a decade'</title>
+    <updated>2026-12-30T18:00:00+00:00</updated>
+    <author>
+      <name>Lauren Roberts</name>
+    </author>
+    <content type="html"><![CDATA[<p>A recent study suggests people entering old age now have better memory than their parents. We asked experts about how to prepare your mind and body for retirement.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/health/2026-12-31/aging-retirement-memory-brain-better-than-previous-generations/107501056"/>
+    <summary>A recent study suggests people entering old age now have better memory than their parents. We asked experts about how to prepare your mind and body for retirement.</summary>
+    <category term="Aging"/>
+    <category term="Older People"/>
+    <category term="Alzheimer's and Dementia"/>
+    <category term="Retirement Planning"/>
+    <category term="Health"/>
+    <category term="Wellbeing"/>
+    <category term="Mental Wellbeing"/>
+    <published>2026-12-30T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/new-years-eve-weather-first-day-of-2027-forecast/107542244</id>
+    <title>What will the weather be like on New Year's Eve in your capital city?</title>
+    <updated>2026-12-30T18:00:00+00:00</updated>
+    <author>
+      <name>Zena Chamas</name>
+    </author>
+    <content type="html"><![CDATA[<p>Many Australians could be ringing in the new year in the rain, with a cold front set to bring showers and cooler weather for New Year's Eve across much of Australia's south and east.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/new-years-eve-weather-first-day-of-2027-forecast/107542244"/>
+    <summary>Many Australians could be ringing in the new year in the rain, with a cold front set to bring showers and cooler weather for New Year's Eve across much of Australia's south and east.</summary>
+    <category term="Weather"/>
+    <published>2026-12-30T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/mint-profit-from-making-coins-jumps-to-ten-year-high/107529296</id>
+    <title>Mint's profit from coin making rebounds as demand for coinage spikes</title>
+    <updated>2026-12-30T18:00:00+00:00</updated>
+    <author>
+      <name>Jack McKay</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Royal Australian Mint makes its biggest profit from coin making in almost 10 years, even as the production costs of some coins exceed their face value.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/mint-profit-from-making-coins-jumps-to-ten-year-high/107529296"/>
+    <summary>The Royal Australian Mint makes its biggest profit from coin making in almost 10 years, even as the production costs of some coins exceed their face value.</summary>
+    <category term="Currency"/>
+    <category term="Federal Government"/>
+    <published>2026-12-30T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/jesuit-social-services-helpline/107158608</id>
+    <title>Child abuse victim-survivors 'appalled' after religious group granted $6m</title>
+    <updated>2026-12-30T18:00:00+00:00</updated>
+    <author>
+      <name>Brianna Morris-Grant</name>
+    </author>
+    <content type="html"><![CDATA[<p>Child sexual abuse survivors have been left "appalled" after a religious group was tapped to run an anonymous service for those concerned about their own sexual thoughts about children.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/jesuit-social-services-helpline/107158608"/>
+    <summary>Child sexual abuse survivors have been left "appalled" after a religious group was tapped to run an anonymous service for those concerned about their own sexual thoughts about children.</summary>
+    <category term="Child Abuse"/>
+    <category term="Child Sexual Abuse"/>
+    <published>2026-12-30T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/flydubai-pilot-uae-israel-to-go-on-trial/107546628</id>
+    <title>Flydubai co-pilot to stand trial over alleged plot to attack Israel</title>
+    <updated>2026-12-30T17:46:29+00:00</updated>
+    <content type="html"><![CDATA[<p>The UAE's attorney general says the co-pilot will face charges of hijacking an aircraft, attempted murder and promoting terrorism.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/flydubai-pilot-uae-israel-to-go-on-trial/107546628"/>
+    <summary>The UAE's attorney general says the co-pilot will face charges of hijacking an aircraft, attempted murder and promoting terrorism.</summary>
+    <category term="Courts"/>
+    <category term="Terrorism"/>
+    <category term="Air Incidents"/>
+    <category term="World Politics"/>
+    <published>2026-12-30T17:46:29+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/snapchat-settlement-us-states-teen-child-addiction/107546614</id>
     <title>Snapchat reaches $541m settlement over teen addiction claims</title>
@@ -278,89 +373,5 @@
     <category term="Courts"/>
     <category term="Fires"/>
     <published>2026-12-30T05:20:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/200-kilogram-colombian-cocaine-haul-in-melbourne/107545720</id>
-    <title>Christmas Eve cocaine haul worth $60 million, police say</title>
-    <updated>2026-12-30T05:17:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Authorities found 200kg of drugs inside five duffel bags sent to Melbourne from a Colombian crime syndicate.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/200-kilogram-colombian-cocaine-haul-in-melbourne/107545720"/>
-    <summary>Authorities found 200kg of drugs inside five duffel bags sent to Melbourne from a Colombian crime syndicate.</summary>
-    <category term="Drug Offences"/>
-    <published>2026-12-30T05:17:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/ipswich-ai-data-centre-approved/107545030</id>
-    <title>Ipswich AI data centre approved without public consultation</title>
-    <updated>2026-12-30T05:14:32+00:00</updated>
-    <author>
-      <name>Liz Gwynn</name>
-    </author>
-    <content type="html"><![CDATA[<p>The seven-storey data centre was quietly approved three days before Christmas despite locals' concerns.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/ipswich-ai-data-centre-approved/107545030"/>
-    <summary>The seven-storey data centre was quietly approved three days before Christmas despite locals' concerns.</summary>
-    <category term="AI"/>
-    <category term="Environment"/>
-    <category term="Community Organisations"/>
-    <category term="Local Government"/>
-    <published>2026-12-30T05:14:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/jarman-impey-indigenous-leader/107545496</id>
-    <title>How 'driving force' Jarman Impey led for First Nations players</title>
-    <updated>2026-12-30T04:56:50+00:00</updated>
-    <author>
-      <name>Sophie Holder</name>
-    </author>
-    <content type="html"><![CDATA[<p>Three weeks before he died, the Hawthorn defender spoke to dozens of First Nations players about connection. The AFL says he was a mentor to many young Indigenous players.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/jarman-impey-indigenous-leader/107545496"/>
-    <summary>Three weeks before he died, the Hawthorn defender spoke to dozens of First Nations players about connection. The AFL says he was a mentor to many young Indigenous players.</summary>
-    <category term="AFL"/>
-    <category term="Accidents and Emergency Incidents"/>
-    <category term="Sport"/>
-    <category term="Australian Rules Football"/>
-    <published>2026-12-30T04:56:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/south-west-wilderness-bushfire-dry-lightning/107545330</id>
-    <title>Dry lightning starts bushfires in Tasmania's south-west wilderness</title>
-    <updated>2026-12-30T04:50:17+00:00</updated>
-    <author>
-      <name>Loretta Lohberger</name>
-    </author>
-    <content type="html"><![CDATA[<p>Dry lightning has started at least five fires in Tasmania's remote south-west, prompting the closure of the South Coast Track. Meanwhile, the Three Capes Track in the state's south-east will reopen after a bushfire there was extinguished.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/south-west-wilderness-bushfire-dry-lightning/107545330"/>
-    <summary>Dry lightning has started at least five fires in Tasmania's remote south-west, prompting the closure of the South Coast Track. Meanwhile, the Three Capes Track in the state's south-east will reopen after a bushfire there was extinguished.</summary>
-    <category term="Bushfires"/>
-    <published>2026-12-30T04:50:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/honey-biscuit-history-german-migrants-south-australia-christmas/107542582</id>
-    <title>The honey biscuit's journey from medieval Europe to modern South Australia</title>
-    <updated>2026-12-30T04:40:33+00:00</updated>
-    <content type="html"><![CDATA[<p>Honey biscuits have found their way into many South Australian family traditions since the recipe was first brought to the state by German migrants.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/honey-biscuit-history-german-migrants-south-australia-christmas/107542582"/>
-    <summary>Honey biscuits have found their way into many South Australian family traditions since the recipe was first brought to the state by German migrants.</summary>
-    <category term="Christmas Food"/>
-    <category term="History"/>
-    <category term="Regional Communities"/>
-    <published>2026-12-30T04:40:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/steve-smith-retirement-brought-into-focus-after-mcg/107545678</id>
-    <title>Steve Smith says he is unsure whether this is his last MCG Test</title>
-    <updated>2026-12-30T04:27:13+00:00</updated>
-    <content type="html"><![CDATA[<p>Legendary Australia batter Steve Smith admits he doesn't know if he will play another Test at the MCG.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/steve-smith-retirement-brought-into-focus-after-mcg/107545678"/>
-    <summary>Legendary Australia batter Steve Smith admits he doesn't know if he will play another Test at the MCG.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-30T04:27:13+00:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T17:24:18+00:00</updated>
+  <updated>2026-12-30T18:02:06+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,14 +21,24 @@
     <published>2026-12-30T16:12:12+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c9gkkg7pr32no</id>
+    <title>Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack</title>
+    <updated>2026-12-30T17:35:51+00:00</updated>
+    <content type="html"><![CDATA[<p>The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9gkkg7pr32no"/>
+    <summary>The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.</summary>
+    <published>2026-12-30T17:35:51+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gg0113lwwo</id>
     <title>Russia and Ukraine carry out deadly strikes ahead of new year ceasefire</title>
-    <updated>2026-12-30T16:25:19+00:00</updated>
+    <updated>2026-12-30T17:46:28+00:00</updated>
     <content type="html"><![CDATA[<p>The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"/>
     <summary>The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.</summary>
-    <published>2026-12-30T16:25:19+00:00</published>
+    <published>2026-12-30T17:46:28+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cr7443w7kyp7o</id>
@@ -71,34 +81,14 @@
     <published>2026-12-30T16:27:31+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cme33450xl04o</id>
-    <title>Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee</title>
-    <updated>2026-12-30T17:24:18+00:00</updated>
-    <content type="html"><![CDATA[<p>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cme33450xl04o"/>
-    <summary>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.</summary>
-    <published>2026-12-30T17:24:18+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo</id>
     <title>Snapchat owner agrees to pay up to $500m in US child safety settlement</title>
-    <updated>2026-12-30T17:04:41+00:00</updated>
+    <updated>2026-12-30T18:02:06+00:00</updated>
     <content type="html"><![CDATA[<p>The firm said it would introduce features such as daily screen-time limits to teens in some US states.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo"/>
     <summary>The firm said it would introduce features such as daily screen-time limits to teens in some US states.</summary>
-    <published>2026-12-30T17:04:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o</id>
-    <title>Man charged with murder of his mother in south-east London</title>
-    <updated>2026-12-30T15:34:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o"/>
-    <summary>Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.</summary>
-    <published>2026-12-30T15:34:27+00:00</published>
+    <published>2026-12-30T18:02:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6877pgrel7jo</id>
@@ -129,6 +119,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cm79982l7r3yo"/>
     <summary>The Bishop Auckland family's haul was returned on Christmas Day, according to Durham Police.</summary>
     <published>2026-12-30T10:54:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cme33450xl04o</id>
+    <title>Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee</title>
+    <updated>2026-12-30T17:50:01+00:00</updated>
+    <content type="html"><![CDATA[<p>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cme33450xl04o"/>
+    <summary>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.</summary>
+    <published>2026-12-30T17:50:01+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmge3p7j7x7go</id>
@@ -221,24 +221,14 @@
     <published>2026-12-30T12:45:14+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxvggedm53j8o</id>
-    <title>Resident investigated after eight killed in German building collapse</title>
-    <updated>2026-12-30T11:30:30+00:00</updated>
-    <content type="html"><![CDATA[<p>A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.
+    <id>https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o</id>
+    <title>Man charged with murder of his mother in south-east London</title>
+    <updated>2026-12-30T15:34:27+00:00</updated>
+    <content type="html"><![CDATA[<p>Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxvggedm53j8o"/>
-    <summary>A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.</summary>
-    <published>2026-12-30T11:30:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o</id>
-    <title>Bishop says more than 30 Christians beheaded in Mozambique</title>
-    <updated>2026-12-30T15:35:16+00:00</updated>
-    <content type="html"><![CDATA[<p>The latest attacks have drawn condemnation from countries around the world.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o"/>
-    <summary>The latest attacks have drawn condemnation from countries around the world.</summary>
-    <published>2026-12-30T15:35:16+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o"/>
+    <summary>Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.</summary>
+    <published>2026-12-30T15:34:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckwyydy89njyo</id>
@@ -251,14 +241,24 @@
     <published>2026-12-30T12:21:22+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cky887z36686o</id>
-    <title>New UK-funded French task force to target small boat crossings from remote spots</title>
-    <updated>2026-12-30T08:27:38+00:00</updated>
-    <content type="html"><![CDATA[<p>The unit has been created to stop boats in remote areas amid fears that gangs will move operations.
+    <id>https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o</id>
+    <title>Bishop says more than 30 Christians beheaded in Mozambique</title>
+    <updated>2026-12-30T15:35:16+00:00</updated>
+    <content type="html"><![CDATA[<p>The latest attacks have drawn condemnation from countries around the world.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cky887z36686o"/>
-    <summary>The unit has been created to stop boats in remote areas amid fears that gangs will move operations.</summary>
-    <published>2026-12-30T08:27:38+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o"/>
+    <summary>The latest attacks have drawn condemnation from countries around the world.</summary>
+    <published>2026-12-30T15:35:16+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c68xx8l2z7lvo</id>
+    <title>Sainsbury's cashier admits stealing more than £18k</title>
+    <updated>2026-12-30T15:31:38+00:00</updated>
+    <content type="html"><![CDATA[<p>A Sainsbury's cashier is bailed ahead of sentencing after admitting stealing more than £18,000.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c68xx8l2z7lvo"/>
+    <summary>A Sainsbury's cashier is bailed ahead of sentencing after admitting stealing more than £18,000.</summary>
+    <published>2026-12-30T15:31:38+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckn99v0r0z3go</id>
@@ -341,6 +341,16 @@
     <published>2026-12-30T07:43:30+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo</id>
+    <title>Loughnane beats McCoy's calendar year winners record</title>
+    <updated>2026-12-30T17:43:41+00:00</updated>
+    <content type="html"><![CDATA[<p>Tipperary-born jockey Billy Loughnane has beaten AP McCoy's 24-year record for single-code winners in a calendar year in Great Britain.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo"/>
+    <summary>Tipperary-born jockey Billy Loughnane has beaten AP McCoy's 24-year record for single-code winners in a calendar year in Great Britain.</summary>
+    <published>2026-12-30T17:43:41+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo</id>
     <title>Bristol City appoint Oxford's Ramsey as head coach</title>
     <updated>2026-12-30T17:00:58+00:00</updated>
@@ -359,15 +369,5 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po"/>
     <summary>England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.</summary>
     <published>2026-12-30T12:00:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo</id>
-    <title>'It seems to be turning' - trailblazer Greaves inspiring both boys and girls</title>
-    <updated>2026-12-30T13:36:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Twenty-two-year-old Beau Greaves is inspiring young girls and boys after making history with her run to the fourth round of the PDC World Championship.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo"/>
-    <summary>Twenty-two-year-old Beau Greaves is inspiring young girls and boys after making history with her run to the fourth round of the PDC World Championship.</summary>
-    <published>2026-12-30T13:36:29+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,63 @@
+### 2026 was the year we realised how fragile the economy is
+
+*2026-12-30 18:00｜Daniel Ziffer*
+
+From rate hikes to data hack attacks, 2026 was an exhausting economic year for many people. But it wasn't all doom and gloom.
+
+標籤：Economy、Interest Rates、AI、Housing Policy
+
+
+---
+### Older people sharper than their parents with 'ageing postponed by a decade'
+
+*2026-12-30 18:00｜Lauren Roberts*
+
+A recent study suggests people entering old age now have better memory than their parents. We asked experts about how to prepare your mind and body for retirement.
+
+標籤：Aging、Older People、Alzheimer's and Dementia、Retirement Planning、Health、Wellbeing、Mental Wellbeing
+
+
+---
+### What will the weather be like on New Year's Eve in your capital city?
+
+*2026-12-30 18:00｜Zena Chamas*
+
+Many Australians could be ringing in the new year in the rain, with a cold front set to bring showers and cooler weather for New Year's Eve across much of Australia's south and east.
+
+標籤：Weather
+
+
+---
+### Mint's profit from coin making rebounds as demand for coinage spikes
+
+*2026-12-30 18:00｜Jack McKay*
+
+The Royal Australian Mint makes its biggest profit from coin making in almost 10 years, even as the production costs of some coins exceed their face value.
+
+標籤：Currency、Federal Government
+
+
+---
+### Child abuse victim-survivors 'appalled' after religious group granted $6m
+
+*2026-12-30 18:00｜Brianna Morris-Grant*
+
+Child sexual abuse survivors have been left "appalled" after a religious group was tapped to run an anonymous service for those concerned about their own sexual thoughts about children.
+
+標籤：Child Abuse、Child Sexual Abuse
+
+
+---
+### Flydubai co-pilot to stand trial over alleged plot to attack Israel
+
+*2026-12-30 17:46*
+
+The UAE's attorney general says the co-pilot will face charges of hijacking an aircraft, attempted murder and promoting terrorism.
+
+標籤：Courts、Terrorism、Air Incidents、World Politics
+
+
+---
 ### Snapchat reaches $541m settlement over teen addiction claims
 
 *2026-12-30 16:18*
@@ -185,63 +245,3 @@ Residents in coastal areas of the Hunter will spend the New Year break cleaning 
 A Melbourne man, who a court heard deliberately lit a fire knowing it was a a total fire ban day on Victoria's Mornington Peninsula, has been refused bail.
 
 標籤：Courts、Fires
-
-
----
-### Christmas Eve cocaine haul worth $60 million, police say
-
-*2026-12-30 05:17*
-
-Authorities found 200kg of drugs inside five duffel bags sent to Melbourne from a Colombian crime syndicate.
-
-標籤：Drug Offences
-
-
----
-### Ipswich AI data centre approved without public consultation
-
-*2026-12-30 05:14｜Liz Gwynn*
-
-The seven-storey data centre was quietly approved three days before Christmas despite locals' concerns.
-
-標籤：AI、Environment、Community Organisations、Local Government
-
-
----
-### How 'driving force' Jarman Impey led for First Nations players
-
-*2026-12-30 04:56｜Sophie Holder*
-
-Three weeks before he died, the Hawthorn defender spoke to dozens of First Nations players about connection. The AFL says he was a mentor to many young Indigenous players.
-
-標籤：AFL、Accidents and Emergency Incidents、Sport、Australian Rules Football
-
-
----
-### Dry lightning starts bushfires in Tasmania's south-west wilderness
-
-*2026-12-30 04:50｜Loretta Lohberger*
-
-Dry lightning has started at least five fires in Tasmania's remote south-west, prompting the closure of the South Coast Track. Meanwhile, the Three Capes Track in the state's south-east will reopen after a bushfire there was extinguished.
-
-標籤：Bushfires
-
-
----
-### The honey biscuit's journey from medieval Europe to modern South Australia
-
-*2026-12-30 04:40*
-
-Honey biscuits have found their way into many South Australian family traditions since the recipe was first brought to the state by German migrants.
-
-標籤：Christmas Food、History、Regional Communities
-
-
----
-### Steve Smith says he is unsure whether this is his last MCG Test
-
-*2026-12-30 04:27*
-
-Legendary Australia batter Steve Smith admits he doesn't know if he will play another Test at the MCG.
-
-標籤：Cricket、Sport

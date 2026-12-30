@@ -220,17 +220,17 @@
 
 *2026-03-27｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906143632im_/https:/cloud.vdootech.com/cn/February/27/f_5_1.jpg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260906143632im_%2Fhttps%3A%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906143632im_/https:/cloud.vdootech.com/cn/February/27/f_5_2.jpg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260906143632im_%2Fhttps%3A%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906143632im_/https:/cloud.vdootech.com/cn/February/27/f_5_3.jpg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260906143632im_%2Fhttps%3A%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906143632im_/https:/cloud.vdootech.com/cn/February/27/f_5_4.jpg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260906143632im_%2Fhttps%3A%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906143632im_/https:/cloud.vdootech.com/cn/February/27/f_5_5.jpg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260906143632im_%2Fhttps%3A%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906143632im_/https:/cloud.vdootech.com/cn/February/27/f_5_6.jpg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260906143632im_%2Fhttps%3A%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_6.jpg&q=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906143632im_/https:/cloud.vdootech.com/cn/February/27/f_5_7.jpg?w=800&quality=75"></div>
 
