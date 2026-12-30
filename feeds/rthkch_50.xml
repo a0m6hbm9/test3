@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-31T06:20:00+08:00</updated>
+  <updated>2026-12-31T06:53:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,37 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883467-20261231.htm</id>
+    <title>港股ADR普遍較本港收市下跌</title>
+    <updated>2026-12-31T06:53:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883467_1_20261231065203.jpg&q=75"/>
+</p>
+<p>友邦和滙控的ADR較本港收市跌近1%或以上。（港台圖片）
+</p>
+<p>港股美國預託證券（ADR）普遍較本港收市下跌。 金融股方面，友邦和滙控的ADR較本港收市跌近1%或以上。 至於科技股，ATMXJ的ADR較本港收市跌逾1%至2%。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883467-20261231.htm"/>
+    <summary>港股美國預託證券（ADR）普遍較本港收市下跌。 金融股方面，友邦和滙控的ADR較本港收市跌近1%或以上。 至於科技股，ATMXJ的ADR較本港收市跌逾1%至2%。 編輯：張詩民</summary>
+    <published>2026-12-31T06:53:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883466-20261231.htm</id>
+    <title>金價在5周低位附近　因美元上升</title>
+    <updated>2026-12-31T06:50:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883466_1_20261231064956.jpg&q=75"/>
+</p>
+<p>現貨金在每盎司3500美元以上徘徊，較早時報3521.59美元，跌幅近0.6%。（法新社資料圖片）
+</p>
+<p>金價下跌，在5星期低位附近，受美元上升拖累。 現貨金在每盎司3500美元以上徘徊，較早時報3521.59美元，跌幅近0.6%。 紐約2月期金收市報每盎司3533.6美元，跌幅近0.9%。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883466-20261231.htm"/>
+    <summary>金價下跌，在5星期低位附近，受美元上升拖累。 現貨金在每盎司3500美元以上徘徊，較早時報3521.59美元，跌幅近0.6%。 紐約2月期金收市報每盎司3533.6美元，跌幅近0.9%。 編輯：張詩民</summary>
+    <published>2026-12-31T06:50:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883462-20261231.htm</id>
     <title>國際油價低收近3%或以上</title>
-    <updated>2026-12-31T06:20:00+08:00</updated>
+    <updated>2026-12-30T22:20:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883462_1_20261231061943.jpg&q=75"/>
 </p>
 <p>英美期油價格收市跌近3%或以上。（法新社資料圖片）
@@ -27,7 +55,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883461-20261231.htm</id>
     <title>美元指數曾突破107水平　聯儲局會議紀錄發放鷹派信號</title>
-    <updated>2026-12-31T06:15:00+08:00</updated>
+    <updated>2026-12-30T22:15:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883461_1_20261231061435.jpg&q=75"/>
 </p>
 <p>美元指數一度突破107水平，高見107.02，在紐約尾市報106.98，升幅近0.2%。（法新社資料圖片）
@@ -41,7 +69,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883460-20261231.htm</id>
     <title>道指低收493點　聯儲局會議紀錄釋放鷹派立場</title>
-    <updated>2026-12-31T05:55:00+08:00</updated>
+    <updated>2026-12-30T21:55:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883460_1_20261231055255.jpg&q=75"/>
 </p>
 <p>道瓊斯指數最多曾跌約600點，收市報49962點，跌493點，跌幅近1%。（法新社資料圖片）
@@ -680,33 +708,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883396-20261230.htm"/>
     <summary>在北京，外交部在例行記者會被問到對世界銀行、經合組織等國際機構上調全年中國經濟增速預期，以及國際主流諮詢機構調查顯示，跨國企業看好中國的經濟增長潛力等有何評論。 發言人毛寧表示，國際機構看好中國，跨國企業加碼中國，反映出對中國經濟前景的信心...</summary>
     <published>2026-12-30T16:38:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883404-20261230.htm</id>
-    <title>政府下季推指定培訓簽證　非本地學員可在港實習但不得受僱</title>
-    <updated>2026-12-30T10:04:09.282470+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883404_1_20261230170208.jpg&q=75"/>
-</p>
-<p>政府下季推出指定培訓簽證。（入境處網站截圖）
-</p>
-<p>施政報告提出，新增「指定培訓計劃」簽證類別，容許非本地人士來港參與政府認可培訓課程，學員可短暫留港參加全日制培訓課程，入境處會因應指定培訓課程在港修業期的實際長短，向非本地學員發出一般不超過12個月逗留期限的簽證。 除了指定培訓課程的實習外，非本地學員在培訓期間不得接受其他有薪或無薪的僱傭工作，或開辦或參與任何業務；非本地學員不能透過「指定培訓計劃」簽證帶同受養人來港；有關簽證類別不設留港就業安排；非本地學員如果有意在完成指定培訓課程後留港發展，需要另行申請其他合適的入境安排。 政府預計明年首季起接受簽證申請，消息人士表示，一般會在接收所有文件後，四周內審批簽證申請。政府強調，「指定培訓計劃」簽證旨在助力香港發展為區域培訓中心，並非一項引入外地人才的措施。 消息人士表示，「指定培訓計劃」簽證完結後，非本地學員要離港，不會出現無縫留港問題。消息人士又說，非本地人士透過該簽證是來港接受培訓而非為賺錢，與本地勞工市場及輸入低技術勞工是兩回事，重申審批會嚴格把關並有監察機制，如培訓機構有問題，當局會要求修正，亦有針對涉事機構的「停賽機制」，如學員涉及「打黑工」，會嚴厲執法。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883404-20261230.htm"/>
-    <summary>施政報告提出，新增「指定培訓計劃」簽證類別，容許非本地人士來港參與政府認可培訓課程，學員可短暫留港參加全日制培訓課程，入境處會因應指定培訓課程在港修業期的實際長短，向非本地學員發出一般不超過12個月逗留期限的簽證。 除了指定培訓課程的實習外...</summary>
-    <published>2026-12-30T16:34:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883400-20261230.htm</id>
-    <title>廉署起訴幼稚園前校長涉欺詐　疑瞞利益衝突向其表妹公司採購貨品</title>
-    <updated>2026-12-30T08:19:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883400_1_20261230163815.jpg&q=75"/>
-</p>
-<p>廉署倡辦學團體為教職員制定清晰處理利益衝突指引。（港台圖片）
-</p>
-<p>廉政公署落案起訴保良局蔡繼有幼稚園暨幼兒園前校長黃潔儂，她涉嫌訛稱須透過中介網購貨品，並隱瞞利益衝突，詐騙及誘使辦學團體透過她表妹的公司，先後12次進行網購，涉款共約5萬元。被告被控一項欺詐罪名，違反《盜竊罪條例》，獲准保釋，下周一在觀塘裁判法院答辯。 控罪指，被告涉嫌於2024年7月至2025年8月期間，向教職員訛稱該校須透過中介方可網購貨品，同時向辦學團體保良局隱瞞她的親屬於「NENUQ」的權益，意圖詐騙而誘使保良局向該公司發出採購訂單。案發期間，被告向涉事公司批出12張採購訂單。過程中被告從未向保良局申報她與涉事公司獨資東主的親戚關係。廉署早前接獲貪污投訴，經調查後揭發案件。 廉署建議辦學團體為教職員制定清晰的處理利益衝突指引及申報機制，並提醒他們如遇到利益衝突情況，須適時及如實申報。廉署亦已為幼稚園採購程序提供防貪建議，並定期舉辦防貪講座。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883400-20261230.htm"/>
-    <summary>廉政公署落案起訴保良局蔡繼有幼稚園暨幼兒園前校長黃潔儂，她涉嫌訛稱須透過中介網購貨品，並隱瞞利益衝突，詐騙及誘使辦學團體透過她表妹的公司，先後12次進行網購，涉款共約5萬元。被告被控一項欺詐罪名，違反《盜竊罪條例》，獲准保釋，下周一在觀塘裁...</summary>
-    <published>2026-12-30T16:19:00+08:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-30T20:24:00+00:00</updated>
+  <updated>2026-12-30T23:00:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/germany-sticks-together-says-merz-in-new-year-s-address/a-80321570?maca=en-rss-en-all-1573-rdf</id>
+    <title>'Germany sticks together' says Merz in New Year's address</title>
+    <updated>2026-12-30T23:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>German Chancellor Friedrich Merz said the country should be proud of how its people help each other when facing crises. He called on everyone to work together to fight "radical forces" and xenophobia.
+</p>]]></content>
+    <link href="https://www.dw.com/en/germany-sticks-together-says-merz-in-new-year-s-address/a-80321570?maca=en-rss-en-all-1573-rdf"/>
+    <summary>German Chancellor Friedrich Merz said the country should be proud of how its people help each other when facing crises. He called on everyone to work together to fight "radical forces" and xenophobia.</summary>
+    <category term="News"/>
+    <published>2026-12-30T23:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/how-the-quest-for-immortality-gave-us-fireworks/a-80260753?maca=en-rss-en-all-1573-rdf</id>
     <title>How the quest for immortality gave us fireworks</title>
@@ -218,17 +229,6 @@
     <summary>January 1 marks 20 years since Bulgaria and Romania joined the European Union, only 17 years after abandoning communism. How have the neighbors fared over the past two decades, and what has EU membership brought?</summary>
     <category term="World"/>
     <published>2026-12-30T08:28:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/india-bangladesh-spar-over-hasina-s-bid-to-return/live-80318117?maca=en-rss-en-all-1573-rdf</id>
-    <title>India, Bangladesh spar over Hasina's bid to return</title>
-    <updated>2026-12-30T07:42:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Exiled Bangladeshi Prime Minister Sheikh Hasina's attempt to return to Dhaka has further strained tensions between India and Bangladesh.
-</p>]]></content>
-    <link href="https://www.dw.com/en/india-bangladesh-spar-over-hasina-s-bid-to-return/live-80318117?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Exiled Bangladeshi Prime Minister Sheikh Hasina's attempt to return to Dhaka has further strained tensions between India and Bangladesh.</summary>
-    <category term="News"/>
-    <published>2026-12-30T07:42:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-all-1573-rdf</id>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-30T22:12:35+00:00</updated>
+  <updated>2026-12-30T23:00:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,33 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/social-media-food-trends-2026/107524230</id>
+    <title>Unpacking the social media food trends of 2026</title>
+    <updated>2026-12-30T23:00:00+00:00</updated>
+    <author>
+      <name>Anna Chisholm</name>
+    </author>
+    <content type="html"><![CDATA[<p>The food trends that won over algorithms in the past 12 months.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/social-media-food-trends-2026/107524230"/>
+    <summary>The food trends that won over algorithms in the past 12 months.</summary>
+    <published>2026-12-30T23:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/bomb-response-unit-and-detection-dogs-search-sa-parklands/107546820</id>
+    <title>Bomb squad and detection dogs to search Adelaide parklands</title>
+    <updated>2026-12-30T22:46:20+00:00</updated>
+    <author>
+      <name>Matthew Ward Agius</name>
+    </author>
+    <content type="html"><![CDATA[<p>South Australian Police have returned to search the MotoGP circuit construction site after a veterinarian was charged with multiple offences including attempted arson.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/bomb-response-unit-and-detection-dogs-search-sa-parklands/107546820"/>
+    <summary>South Australian Police have returned to search the MotoGP circuit construction site after a veterinarian was charged with multiple offences including attempted arson.</summary>
+    <category term="Police"/>
+    <published>2026-12-30T22:46:20+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766</id>
     <title>Consumers urged to check credit scores after Equifax breach</title>
@@ -39,7 +66,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/cricket-black-caps-new-zealand-australia-test-series/107546752</id>
-    <title>Black Caps claim they have 'a lot of gas' as they chase rare series win</title>
+    <title>Black Caps claim to have 'a lot of gas' as they chase rare series win</title>
     <updated>2026-12-30T21:18:36+00:00</updated>
     <content type="html"><![CDATA[<p>New Zealand captain Tom Latham says he is confident his side can secure a Test series victory over Australia in Sydney.
 </p>]]></content>
@@ -351,32 +378,5 @@
     <category term="Personal Investing"/>
     <category term="Cost of Living"/>
     <published>2026-12-30T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/cuba-vows-not-to-kneel-before-us/107546626</id>
-    <title>Cuba vows not to 'kneel' before US as Trump touts 'good talks'</title>
-    <updated>2026-12-30T18:27:28+00:00</updated>
-    <content type="html"><![CDATA[<p>Cuban President Miguel Díaz-Canel delivers a defiant message following US strikes on Havana.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/cuba-vows-not-to-kneel-before-us/107546626"/>
-    <summary>Cuban President Miguel Díaz-Canel delivers a defiant message following US strikes on Havana.</summary>
-    <category term="War"/>
-    <category term="World Politics"/>
-    <published>2026-12-30T18:27:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/jarman-impeys-close-friend-boating-community-react-to-death/107546218</id>
-    <title>Jarman Impey lived life in the fast lane but was not reckless, friend says</title>
-    <updated>2026-12-30T18:16:23+00:00</updated>
-    <author>
-      <name>Tyrone Dalton</name>
-    </author>
-    <content type="html"><![CDATA[<p>A close friend who spent Christmas Day with the beloved Hawthorn footballer says Jarman Impey loved the thrill of fast cars and boats but was not reckless.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/jarman-impeys-close-friend-boating-community-react-to-death/107546218"/>
-    <summary>A close friend who spent Christmas Day with the beloved Hawthorn footballer says Jarman Impey loved the thrill of fast cars and boats but was not reckless.</summary>
-    <category term="AFL"/>
-    <category term="Accidents and Emergency Incidents"/>
-    <published>2026-12-30T18:16:23+00:00</published>
   </entry>
 </feed>

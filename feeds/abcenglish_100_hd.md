@@ -1,3 +1,21 @@
+### Unpacking the social media food trends of 2026
+
+*2026-12-30 23:00｜Anna Chisholm*
+
+The food trends that won over algorithms in the past 12 months.
+
+
+---
+### Bomb squad and detection dogs to search Adelaide parklands
+
+*2026-12-30 22:46｜Matthew Ward Agius*
+
+South Australian Police have returned to search the MotoGP circuit construction site after a veterinarian was charged with multiple offences including attempted arson.
+
+標籤：Police
+
+
+---
 ### Consumers urged to check credit scores after Equifax breach
 
 *2026-12-30 22:12｜Alison Xiao*
@@ -18,7 +36,7 @@ Chinese star Han Xu's return to Western Australia ends in heartache after the Pe
 
 
 ---
-### Black Caps claim they have 'a lot of gas' as they chase rare series win
+### Black Caps claim to have 'a lot of gas' as they chase rare series win
 
 *2026-12-30 21:18*
 
@@ -225,23 +243,3 @@ From bushfires to mourning the Bondi terror attack, the ABC's visual journalists
 If "learn to invest" is on your financial vision board for 2027, congratulations! You have arrived at the correct corner of the internet.
 
 標籤：Personal Finance、Personal Investing、Cost of Living
-
-
----
-### Cuba vows not to 'kneel' before US as Trump touts 'good talks'
-
-*2026-12-30 18:27*
-
-Cuban President Miguel Díaz-Canel delivers a defiant message following US strikes on Havana.
-
-標籤：War、World Politics
-
-
----
-### Jarman Impey lived life in the fast lane but was not reckless, friend says
-
-*2026-12-30 18:16｜Tyrone Dalton*
-
-A close friend who spent Christmas Day with the beloved Hawthorn footballer says Jarman Impey loved the thrill of fast cars and boats but was not reckless.
-
-標籤：AFL、Accidents and Emergency Incidents

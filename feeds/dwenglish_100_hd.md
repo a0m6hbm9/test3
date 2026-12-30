@@ -1,3 +1,13 @@
+### 'Germany sticks together' says Merz in New Year's address
+
+*2026-12-30 23:00*
+
+German Chancellor Friedrich Merz said the country should be proud of how its people help each other when facing crises. He called on everyone to work together to fight "radical forces" and xenophobia.
+
+標籤：News
+
+
+---
 ### How the quest for immortality gave us fireworks
 
 *2026-12-30 20:24*
@@ -185,16 +195,6 @@ Ankara did not specify the Russian weapons systems' new whereabouts. The move co
 January 1 marks 20 years since Bulgaria and Romania joined the European Union, only 17 years after abandoning communism. How have the neighbors fared over the past two decades, and what has EU membership brought?
 
 標籤：World
-
-
----
-### India, Bangladesh spar over Hasina's bid to return
-
-*2026-12-30 07:42*
-
-Exiled Bangladeshi Prime Minister Sheikh Hasina's attempt to return to Dhaka has further strained tensions between India and Bangladesh.
-
-標籤：News
 
 
 ---

@@ -1,4 +1,4 @@
-### Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list
+### Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list
 
 *2026-12-30 22:30*
 
@@ -102,11 +102,19 @@ Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One d
 
 
 ---
+### Rabbi who barricaded doors in synagogue attack honoured
+
+*2026-12-30 22:31*
+
+Rabbi Daniel Walker is among the names recognised in the King's New Years Honours list for 2027.
+
+
+---
 ### Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'
 
 *2026-12-30 22:30*
 
-The Commonwealth athlete made headlines in August when he made an emotional TV appeal for more investment into brain cancer research.
+The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding.
 
 
 ---

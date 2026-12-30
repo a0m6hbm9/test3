@@ -28,8 +28,6 @@
 
 2017年12月，他在網絡上發表的一篇文章，改變了他的人生。這篇題為《中國神酒「鴻毛藥酒」，來自天堂的毒藥》的文章，導致他在2018年1月被內蒙警方跨省抓捕，以「損害商品聲譽罪」為名刑事拘留，隨後檢察機關批准對其逮捕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd814%2Flive%2Ffd004ee0-038b-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>委內瑞拉過度總統德爾西·羅德里格斯（Delcy Rodríguez）</em></p>
-
 文章指稱，經常出現在電視廣告中的「鴻茅藥酒」（文中以「鴻毛」指稱），存在廣告誇大其詞等問題，稱「中國神酒，只要每天一瓶，離天堂更近一點」，並呼籲有高血壓、糖尿病的老年人注意不能飲酒。
 
 鴻茅藥酒是一個產自內蒙古自治區凉城縣鴻茅鎮的中藥藥酒，屬於甲類非處方藥。
@@ -99,8 +97,6 @@
 北京星期二發出警告，敦促蒙古尊重中國的立場，並「抵制干涉」。
 
 這名男童於2015年5月出生，公開身份僅以阿勒坦納爾（A. Altannar）為人所知。他出生於美國，來自蒙古一個顯赫家族，是一對雙胞胎男孩的其中一人。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd814%2Flive%2Ffd004ee0-038b-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>委內瑞拉過度總統德爾西·羅德里格斯（Delcy Rodríguez）</em></p>
 
 達賴喇嘛2016年訪問蒙古期間，首次認定他為第十世博格多格根活佛，但這項決定直到2023年才公開。
 
@@ -2843,8 +2839,6 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 早在1950年代，科學家已開始證實，社交生活的健康程度與身體健康息息相關，包括一個人患心臟病或阿茲海默症（Alzheimer's disease）的風險。
 
 多項研究發現，一個人感受到的社會連結是預測整體壽命的重要指標，其重要性與運動習慣和飲食方式不相上下。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd814%2Flive%2Ffd004ee0-038b-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>委內瑞拉過度總統德爾西·羅德里格斯（Delcy Rodríguez）</em></p>
 
 社交生活可能透過多種方式影響健康。身邊有一群親近的人，可以為我們提供人際支援網絡，令照顧子女等日常生活中的實際挑戰變得較容易應付，減少壓力。另一方面，感到被社會排斥，本身也會帶來壓力。
 

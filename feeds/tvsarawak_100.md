@@ -136,27 +136,25 @@
 
 
 ---
-### Kedai makan terbakar, dua motosikal musnah di Igan
+### Mayat individu ditemukan hanyut di sungai berhampiran The Spring Bintulu
 
-*2026-12-30 00:52｜TVS*
+*2026-12-30 03:40｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-7.23.49-AM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-11.00.53-AM.jpeg?w=800&ssl=1&quality=75"></div>
 
-MUKAH, 30 Dis: Penduduk dikejutkan dengan insiden kebakaran membabitkan sebuah kedai makanan di Kampung Sekerang, Igan, awal pagi tadi yang mengakibatkan kira-kira 70 peratus struktur premis itu musnah.
+BINTULU, 30 Dis: Mayat seorang individu ditemukan hanyut di sungai berhampiran kawasan Waterfront, di belakang pusat beli-belah The Spring Bintulu, pagi tadi.
 
-Dalam kejadian kira-kira jam 3 pagi itu, dua motosikal jenis skuter yang diletakkan berhampiran kedai berkenaan turut dijilat api sehingga hangus sepenuhnya.
+Menurut kenyataan Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 7.50 pagi.
 
-Bagaimanapun, kejadian terbabit tidak membabitkan sebarang kemalangan jiwa atau kecederaan.
+Susulan itu, seramai lapan anggota dari Balai Bomba dan Penyelamat (BBP) Bintulu bersama sebuah jentera digerakkan ke lokasi dan tiba empat minit kemudian.
 
-Jurucakap Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) berkata, pihaknya dimaklumkan mengenai kebakaran itu menerusi panggilan kecemasan yang diterima pada jam 3.09 pagi.
+“Berdasarkan maklumat awal yang diterima daripada pengadu, terdapat satu mayat ditemukan hanyut di sungai berkenaan,” menurut kenyataan itu.
 
-“Kebakaran berjaya dikawal dan dipadamkan lebih awal oleh penduduk kampung dengan menggunakan kelengkapan Bomba Komuniti,” katanya dalam kenyataan hari ini.
+Pasukan bomba kemudian membantu membawa mayat mangsa ke darat sebelum menyerahkannya kepada pihak polis untuk tindakan lanjut.
 
-Dalam pada itu, pemeriksaan di lokasi juga mendapati kedua-dua motosikal berkenaan mengalami kemusnahan sepenuhnya dengan kadar kerosakan dianggarkan 100 peratus.
+Operasi bantuan berjaya dikawal pada jam 8.11 pagi sebelum ditamatkan sepenuhnya pada jam 8.55 pagi selepas keadaan di lokasi disahkan selamat.
 
-Pasukan bomba turut melakukan pemeriksaan lanjut di sekitar premis bagi memastikan tiada sisa api atau bara yang masih aktif, sekali gus mengelakkan kemungkinan kebakaran berulang.
-
-Jumlah kerugian dan punca kejadian masih dalam siasatan.-TVS
+Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan kini tertakluk kepada siasatan pihak polis.-TVS
 
 
 ---
@@ -182,25 +180,27 @@ Jumlah kerugian dan punca kejadian masih dalam siasatan.-TVS
 
 
 ---
-### Mayat individu ditemukan hanyut di sungai berhampiran The Spring Bintulu
+### Kedai makan terbakar, dua motosikal musnah di Igan
 
-*2026-12-30 03:40｜TVS*
+*2026-12-30 00:52｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.00.53-AM.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-7.23.49-AM.jpeg&q=75"></div>
 
-BINTULU, 30 Dis: Mayat seorang individu ditemukan hanyut di sungai berhampiran kawasan Waterfront, di belakang pusat beli-belah The Spring Bintulu, pagi tadi.
+MUKAH, 30 Dis: Penduduk dikejutkan dengan insiden kebakaran membabitkan sebuah kedai makanan di Kampung Sekerang, Igan, awal pagi tadi yang mengakibatkan kira-kira 70 peratus struktur premis itu musnah.
 
-Menurut kenyataan Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 7.50 pagi.
+Dalam kejadian kira-kira jam 3 pagi itu, dua motosikal jenis skuter yang diletakkan berhampiran kedai berkenaan turut dijilat api sehingga hangus sepenuhnya.
 
-Susulan itu, seramai lapan anggota dari Balai Bomba dan Penyelamat (BBP) Bintulu bersama sebuah jentera digerakkan ke lokasi dan tiba empat minit kemudian.
+Bagaimanapun, kejadian terbabit tidak membabitkan sebarang kemalangan jiwa atau kecederaan.
 
-“Berdasarkan maklumat awal yang diterima daripada pengadu, terdapat satu mayat ditemukan hanyut di sungai berkenaan,” menurut kenyataan itu.
+Jurucakap Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) berkata, pihaknya dimaklumkan mengenai kebakaran itu menerusi panggilan kecemasan yang diterima pada jam 3.09 pagi.
 
-Pasukan bomba kemudian membantu membawa mayat mangsa ke darat sebelum menyerahkannya kepada pihak polis untuk tindakan lanjut.
+“Kebakaran berjaya dikawal dan dipadamkan lebih awal oleh penduduk kampung dengan menggunakan kelengkapan Bomba Komuniti,” katanya dalam kenyataan hari ini.
 
-Operasi bantuan berjaya dikawal pada jam 8.11 pagi sebelum ditamatkan sepenuhnya pada jam 8.55 pagi selepas keadaan di lokasi disahkan selamat.
+Dalam pada itu, pemeriksaan di lokasi juga mendapati kedua-dua motosikal berkenaan mengalami kemusnahan sepenuhnya dengan kadar kerosakan dianggarkan 100 peratus.
 
-Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan kini tertakluk kepada siasatan pihak polis.-TVS
+Pasukan bomba turut melakukan pemeriksaan lanjut di sekitar premis bagi memastikan tiada sisa api atau bara yang masih aktif, sekali gus mengelakkan kemungkinan kebakaran berulang.
+
+Jumlah kerugian dan punca kejadian masih dalam siasatan.-TVS
 
 
 ---
@@ -256,7 +256,7 @@ Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan
 
 *2026-12-30 09:23｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.00.53-AM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-11.00.53-AM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （民都鲁30日讯）民都鲁新欣购物广场（The Sring）后方的河面上，今早发现一具浮尸，死者身份及死因仍有待警方调查。
 

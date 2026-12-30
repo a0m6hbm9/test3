@@ -12,7 +12,7 @@
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqx22g7npx1go</id>
-    <title>Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list</title>
+    <title><![CDATA[Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list]]></title>
     <updated>2026-12-30T22:30:05+00:00</updated>
     <content type="html"><![CDATA[<p>Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.
 </p>]]></content>
@@ -141,13 +141,23 @@
     <published>2026-12-30T22:31:28+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c9vggp5y64yzo</id>
+    <title>Rabbi who barricaded doors in synagogue attack honoured</title>
+    <updated>2026-12-30T22:31:38+00:00</updated>
+    <content type="html"><![CDATA[<p>Rabbi Daniel Walker is among the names recognised in the King's New Years Honours list for 2027.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9vggp5y64yzo"/>
+    <summary>Rabbi Daniel Walker is among the names recognised in the King's New Years Honours list for 2027.</summary>
+    <published>2026-12-30T22:31:38+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lyyryl08zeo</id>
     <title>Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'</title>
     <updated>2026-12-30T22:30:39+00:00</updated>
-    <content type="html"><![CDATA[<p>The Commonwealth athlete made headlines in August when he made an emotional TV appeal for more investment into brain cancer research.
+    <content type="html"><![CDATA[<p>The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6lyyryl08zeo"/>
-    <summary>The Commonwealth athlete made headlines in August when he made an emotional TV appeal for more investment into brain cancer research.</summary>
+    <summary>The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding.</summary>
     <published>2026-12-30T22:30:39+00:00</published>
   </entry>
   <entry>
