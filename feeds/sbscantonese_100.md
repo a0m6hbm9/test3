@@ -1,3 +1,11 @@
+### 本地首次檢獲「Happy Water」 警方籲派對期間提高警覺
+
+*2026-12-30 13:00*
+
+澳洲聯邦警察首次在本地檢獲合成毒品「Happy Water」，籲民眾提高警覺。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### Summer English: Festive moments | Sharing family culture through food (Med) - 夏日英語《節日歡聚篇》 | 以美食分享文化
 
 *2026-12-30 12:17*
@@ -10,7 +18,7 @@ Let's learn how to share and describe food that is special to your family and cu
 
 *2026-12-30 11:59*
 
-如果大家規劃出外度假，亦千萬不可忘了為你的寵物作好準備。 #sbsaudiopodcast
+規劃出外度假，千萬不要忘記為寵物作好準備。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -22,11 +30,11 @@ Let's learn how to share and describe food that is special to your family and cu
 
 
 ---
-### Woolworths受網絡攻擊導致人臉識別系統試行計劃受阻
+### Woolworths受網絡攻擊 人臉識別試行計劃受阻
 
 *2026-12-30 10:07*
 
-超市巨頭 Woolworths 近期遭受網絡襲擊，除了影響不少客戶之外，該公司剛剛開始試行的人臉識別系統的計劃，亦要被逼暫停，直到該公司的電腦中央系統恢復為止。 #sbsaudiopodcast
+超市巨頭 Woolworths 近期遭受網絡襲擊，影響不少客戶外，公司剛開始試行的人臉識別系統計劃，亦要暫停，直到電腦中央系統恢復。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -46,7 +54,7 @@ Let's learn how to share and describe food that is special to your family and cu
 
 
 ---
-### Summer English: Everyday moments | Verbs about breathing - 夏日英語《生活日常篇》 | 吸呼用語都有意思 ?
+### Summer English: Everyday moments | Verbs about breathing - 夏日英語《生活日常篇》 | 呼吸用語都有意思 ?
 
 *2026-12-30 09:12*
 
@@ -787,11 +795,3 @@ Woolworths 上周遭網絡攻擊後，網購及送貨服務預計延至 2027 年
 *2026-12-17 09:56*
 
 食草食到提早「退休」？東京車站兩隻山羊返工未夠兩個月，就可以收工。原來雪梨地鐵工程都請過山羊？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 12 月 17 日)
-
-*2026-12-17 09:32*
-
-2026 年 12 月 17 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

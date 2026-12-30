@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-30T01:02:41+00:00</updated>
+  <updated>2026-12-30T01:59:46+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/family-rescued-after-kayaks-capsize-on-rough-waters/107544840</id>
+    <title>Family rescued after kayaks capsize in rough waters</title>
+    <updated>2026-12-30T01:59:46+00:00</updated>
+    <content type="html"><![CDATA[<p>A family of four has been rescued by police after drifting kilometres out to sea on Tuesday, with a local boatie describing how rough conditions hampered efforts to help.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/family-rescued-after-kayaks-capsize-on-rough-waters/107544840"/>
+    <summary>A family of four has been rescued by police after drifting kilometres out to sea on Tuesday, with a local boatie describing how rough conditions hampered efforts to help.</summary>
+    <category term="Marine Incidents"/>
+    <category term="Police"/>
+    <category term="Safety"/>
+    <published>2026-12-30T01:59:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/elizabeth-holmes-appeal-court/107545100</id>
+    <title>Prosecutor casts doubt on Elizabeth Holmes's fraud appeal</title>
+    <updated>2026-12-30T01:51:16+00:00</updated>
+    <content type="html"><![CDATA[<p>Holmes was convicted in 2022 of defrauding investors with false claims of what her blood-testing startup could achieve and is serving a 10-year sentence in Texas.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/elizabeth-holmes-appeal-court/107545100"/>
+    <summary>Holmes was convicted in 2022 of defrauding investors with false claims of what her blood-testing startup could achieve and is serving a 10-year sentence in Texas.</summary>
+    <category term="Courts"/>
+    <category term="Consumer Protection"/>
+    <category term="Company News"/>
+    <published>2026-12-30T01:51:16+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/bronc-rider-goes-to-us-showdown/107535230</id>
     <title>Australian champion heading to US bronc bucking bonanza</title>
@@ -98,12 +124,12 @@
     <published>2026-12-29T21:49:36+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/tas-syd-to-hob-day-five-wednesday/107544492</id>
+    <id>https://www.abc.net.au/news/2026-12-30/sydney-hobart-yacht-race-overall-handicap/107544492</id>
     <title>Sydney Hobart overall winner expected today</title>
     <updated>2026-12-29T21:32:04+00:00</updated>
     <content type="html"><![CDATA[<p>The top contenders for handicap winner of the 2026 Sydney Hobart Yacht race are due in Hobart today.
 </p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/tas-syd-to-hob-day-five-wednesday/107544492"/>
+    <link href="https://www.abc.net.au/news/2026-12-30/sydney-hobart-yacht-race-overall-handicap/107544492"/>
     <summary>The top contenders for handicap winner of the 2026 Sydney Hobart Yacht race are due in Hobart today.</summary>
     <category term="Sailing"/>
     <published>2026-12-29T21:32:04+00:00</published>
@@ -341,33 +367,5 @@
     <category term="Unrest, Conflict and War"/>
     <category term="World Politics"/>
     <published>2026-12-29T18:51:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/how-to-save-on-your-health-home-and-car-insurance-in-2027/107532702</id>
-    <title>How to save on your insurance in 2027</title>
-    <updated>2026-12-29T18:49:49+00:00</updated>
-    <author>
-      <name>Jessica Irvine</name>
-    </author>
-    <content type="html"><![CDATA[<p>Annual insurance premiums have skyrocketed 55 per cent since the onset of COVID, making them one of the fastest-rising household expenses.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/how-to-save-on-your-health-home-and-car-insurance-in-2027/107532702"/>
-    <summary>Annual insurance premiums have skyrocketed 55 per cent since the onset of COVID, making them one of the fastest-rising household expenses.</summary>
-    <category term="Cost of Living"/>
-    <category term="Personal Finance"/>
-    <published>2026-12-29T18:49:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/extreme-weather-heatwaves-iran-war-evs-batteries-2026/107531676</id>
-    <title>Failed climate goals overshadow transformation in the backstreets of the world</title>
-    <updated>2026-12-29T18:47:14+00:00</updated>
-    <content type="html"><![CDATA[<p>Glaciers collapsed, fuel prices surged and the world was set to overshoot 1.5 degrees of warming. But as the use of EVs and batteries surged, the energy transition went mainstream in 2026.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/extreme-weather-heatwaves-iran-war-evs-batteries-2026/107531676"/>
-    <summary>Glaciers collapsed, fuel prices surged and the world was set to overshoot 1.5 degrees of warming. But as the use of EVs and batteries surged, the energy transition went mainstream in 2026.</summary>
-    <category term="Global Warming"/>
-    <category term="Extreme Weather Events"/>
-    <category term="Electric Vehicles"/>
-    <published>2026-12-29T18:47:14+00:00</published>
   </entry>
 </feed>

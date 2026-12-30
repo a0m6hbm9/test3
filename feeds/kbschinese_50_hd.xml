@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://world.kbs.co.kr/chinese/index.htm</id>
   <title>KBS World 韓國廣播公司中文新聞</title>
-  <updated>2026-12-30T09:54:35+00:00</updated>
+  <updated>2026-12-30T10:24:05+00:00</updated>
   <author>
     <name>KBS World 韓國廣播公司中文新聞</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fworld.kbs.co.kr.ico</icon>
   <subtitle>KBS World 韓國廣播公司中文新聞 自動轉載 ─ 授權：版權屬韓國廣播公司（KBS）及公眾</subtitle>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91700]]></id>
+    <title>韩国65所高校通过谴责弹劾大法院院长决议 全国高校总学生会31日商讨后续应对措施</title>
+    <updated>2026-12-30T10:24:05+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：截至30日上午9时，通过谴责国会弹劾大法院院长曹喜大决议的韩国高校已增至65所，较前一日增加了16所。据韩国高校方面消息，继29日弘益大学、明知大学、启明大学、忠南大学、蔚山大学、蔚山科学技术院、韩国航空大学等高校通过相关决议后，仁荷大学、忠北大学、国立韩巴 ...
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91700"/>
+    <summary>韩国国际广播电台报道：截至30日上午9时，通过谴责国会弹劾大法院院长曹喜大决议的韩国高校已增至65所，较前一日增加了16所。据韩国高校方面消息，继29日弘益大学、明知大学、启明大学、忠南大学、蔚山大学、蔚山科学技术院、韩国航空大学等高校通过相关决议后，仁荷大学、忠北大学、国立韩巴 ...</summary>
+    <published>2026-12-30T10:24:05+00:00</published>
+  </entry>
   <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91699]]></id>
     <title>金正恩在最高人民会议上称对特朗普有好感 将韩国视为警惕对象</title>
@@ -99,16 +109,6 @@
     <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91691"/>
     <summary>韩国国际广播电台报道：韩国国会29日召开今年最后一次全体会议，将审议8项“日落法案”（期限届满后失效的法律）和青海部队、阿克部队等《派遣延长动议案》。 最大在野党国民力量党已决定不对《派遣延长动议案》进行冗长辩论（通过无限制延长辩论妨碍合法议事进行），但表示将对日落法案展开冗长辩 ...</summary>
     <published>2026-12-29T13:29:22+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91690]]></id>
-    <title>北韩在最高人民会议前强调地方发展政策第三年任务完成</title>
-    <updated>2026-12-29T12:29:14+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：北韩在即将召开最高人民会议之际，大肆宣传北韩国务委员长金正恩提出的国家经济政策“地方发展20×10政策”第三年任务已圆满完成。 朝中社29日以《朝鲜劳动党热切期盼的地方变革新奇迹》为题报道称，“地方发展20×10政策”第三年任务已圆满完成。 朝中社主 ...
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91690"/>
-    <summary>韩国国际广播电台报道：北韩在即将召开最高人民会议之际，大肆宣传北韩国务委员长金正恩提出的国家经济政策“地方发展20×10政策”第三年任务已圆满完成。 朝中社29日以《朝鲜劳动党热切期盼的地方变革新奇迹》为题报道称，“地方发展20×10政策”第三年任务已圆满完成。 朝中社主 ...</summary>
-    <published>2026-12-29T12:29:14+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91652]]></id>

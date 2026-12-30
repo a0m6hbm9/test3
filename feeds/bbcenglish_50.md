@@ -16,7 +16,7 @@ The prime minister says the UK government has not seen evidence that would justi
 ---
 ### Google says cutting-edge AI code stolen in Christmas hack
 
-*2026-12-30 01:21*
+*2026-12-30 02:07*
 
 The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
 
@@ -46,11 +46,11 @@ Rob Cross produces stunning display to end Beau Greaves' World Darts Championshi
 
 
 ---
-### Harry Potter series reaches 46.8m global viewers, HBO owners say
+### Newly released government files show concerns over George Best's funeral funding
 
-*2026-12-29 11:27*
+*2026-12-30 01:20*
 
-The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.
+BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.
 
 
 ---
@@ -59,6 +59,14 @@ The TV show has broken HBO's previous record, held by Game of Thrones spin-off H
 *2026-12-29 22:12*
 
 Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.
+
+
+---
+### Harry Potter series reaches 46.8m global viewers, HBO owners say
+
+*2026-12-29 11:27*
+
+The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.
 
 
 ---
@@ -75,14 +83,6 @@ David Edwards, known as Eddie, was trying to intervene in a disturbance outside 
 *2026-12-29 23:46*
 
 After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.
-
-
----
-### Eleven-year-old becomes Mongolia's top Buddhist leader
-
-*2026-12-29 17:54*
-
-The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.
 
 
 ---
@@ -182,6 +182,14 @@ Your guide to five gadgets set to launch next year, alongside some major expecte
 
 
 ---
+### Eleven-year-old becomes Mongolia's top Buddhist leader
+
+*2026-12-30 02:07*
+
+The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.
+
+
+---
 ### Billionaire's staff cottages plans branded 'feudal'
 
 *2026-12-29 17:03*
@@ -227,14 +235,6 @@ Police want to trace four women after incidents on 1 December, while a man has b
 *2026-12-29 11:19*
 
 The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.
-
-
----
-### Childhood neighbours from Fife reunite by 'sheer chance' as England shinty captains
-
-*2026-12-29 22:49*
-
-Rosie Mulligan and Alistair Abbott played the traditional Scottish sport as children - now they're helping to grow the game down south.
 
 
 ---

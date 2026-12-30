@@ -1,10 +1,158 @@
+### 那些年我们去过的地方 盘点2026年消失的老地方
+
+*2026-12-30 09:28｜8world*
+
+摘要：2026年，新加坡多个承载国人回忆的老地方相继谢幕。营运26年的雪城于9月30日关闭，拥有48年历史的港湾中心则在7月27日结束营业。
+
+餐饮业也迎来告别潮。拥有78年历史的巴东饭餐厅Warong Nasi Pariaman于1月结业，珍宝海鲜东海岸旗舰店则于9月结束39年的营业。Hooters也关闭了本地最后一家门店。
+
+嘉华影院位于中峇鲁广场和狮城大厦的两家戏院先后关闭，营运16年的彭魔剧团则于年底结束运作，为这一年的告别名单再添几笔。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F6170347363050919339.jpg%3Fitok%3DUE_8X3CP&q=75"></div>
+
+2026年，新加坡多个承载国人回忆的老地方相继谢幕。一起回顾这些令许多新加坡人怀念的老地方和品牌。（图：Facebook/Snow City、谷歌地图、Facebook/Jumbo Group Singapore、港湾中心）
+
+匆匆又一年。2026年，许多承载着国人美好回忆的老地方相继谢幕，包括从小光顾的餐馆、满是青春回忆的戏院，以及曾与家人好友一同游览的景点。有些告别早在预料之中，有些则来得突然。
+
+今年结束营业的众多商家中，餐饮业占了相当大的比例。历史悠久的The Halia餐厅和Fika Swedish Cafe And Bistro相继结业；旧街场白咖啡（OldTown White Coffee）在本地的最后一家门店也已关闭；意大利餐厅Porta Porta则定于12月31日结束营业。就连知名连锁餐饮品牌翡翠餐饮集团（Crystal Jade），也关闭了旗下多家门店。
+
+一起回顾这些令许多新加坡人怀念的老地方和品牌。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F6170347363050919306.jpg%3Fitok%3DLiQAuG9f&q=75"></div>
+
+新加坡首个室内冰雪中心雪城在营运了26年后，于今年9月30日正式关闭。（图：Facebook/Snow City Singapore）
+
+我国首个室内冰雪中心雪城在历经26年后，今年9月30日正式关闭。
+
+坐落在新加坡科学馆的雪城，让访客无需出国就可以体验零下低温和各类冰雪活动。这里也曾是学校校外参观、家庭出游和庆祝生日的热门去处。
+
+自2000年开业以来，雪城一直是本地独特的休闲景点。随着雪城关闭，这段陪伴国人多年的冰雪回忆也画上了句点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F6170347363050919308.jpg%3Fitok%3DVP_LdL9c&q=75"></div>
+
+百年老字号咏觞菜馆是本地历史最悠久的粤菜馆之一。（图：Facebook/HARS Aviation Museum - Albion Park、Instagram/wingseongfattys）
+
+结业日期：6月28日 营运年限：100年
+
+百年老字号咏觞菜馆是本地历史最悠久的粤菜馆之一。
+
+这家家族经营的餐馆于1926年在亚峇街（Albert Street）开业，1987年搬迁至雅柏商业中心（Albert Complex），由第三代传人接手经营，并于1999年10月迁至柏林顿广场（Burlington Square）。
+
+咏觞菜馆多年来深受航空公司机组人员和航空业资深人士喜爱。为向这家百年老店致意，澳洲航空（Qantas）向创办人的家族赠送了一本收录机组人员寄语和照片的纪念册，并宣布将在樟宜机场的贵宾室供应餐馆的两道招牌菜，让这份熟悉的味道得以延续。
+
+不过，由于股东和管理层年事已高，年轻一代又选择了其他职业发展道路，餐馆最终因后继无人，于今年6月28日结束营业，为百年历史画上句点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F6170347363050919309.jpg%3Fitok%3DySkBm_zN&q=75"></div>
+
+位于中峇鲁广场的嘉华影院，于今年3月29日结束营业。（图：嘉华影院）
+
+结业日期：3月29日和8月16日 营运年限：32年和28年
+
+嘉华影院今年先后关闭了位于中峇鲁广场和狮城大厦的两家戏院。
+
+中峇鲁广场的嘉华影院于1994年开业，是嘉华院线历史最悠久的戏院之一。随着租约期满，戏院于3月29日放映最后一场电影后正式关闭。
+
+狮城大厦的嘉华影院则于1998年开业，营运28年后，因大厦准备展开大规模翻新工程，于8月16日结束营业。
+
+虽然这两家戏院已关闭，但嘉华影院在新加坡其他地点的戏院仍继续营业。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F31%2Fwhatsapp_image_2026-01-31_at_10.28.46_am.jpeg%3Fitok%3Dw79xJFKo&q=75"></div>
+
+被誉为新加坡历史最悠久的巴东饭餐厅Warong Nasi Pariaman正式结束营业。（图：曾琬瑜）
+
+被誉为新加坡历史最悠久的巴东饭（nasi padang）餐厅——Warong Nasi Pariaman，在营运78年后，于今年1月31日正式结束营业。
+
+坐落在甘榜格南干达哈街（Kandahar Street），这家家族经营的餐馆由来自印尼西苏门答腊巴里亚曼（Pariaman）的哈吉伊斯林（Haji Isrin）于1948年创立。餐馆以传统米南加保（Minangkabau）风味菜肴闻名，深受几代食客喜爱。
+
+在营业的最后一天，不少食客特地前来告别。当天清晨6点多，餐馆尚未开门，就已出现排队人龙。
+
+应顾客的呼声，Warong Nasi Pariaman于7月在新达城会展中心以快闪摊位形式短暂回归三天，让食客再次品尝熟悉的巴东饭。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F6170347363050919310.jpg%3Fitok%3DmlBXuQXm&q=75"></div>
+
+彭魔剧团今年结束最后一部舞台剧后谢幕。（图：Pangdemonium）
+
+结业日期：2026年底 营运年限：16年
+
+由夫妻档彭耀顺和崔希（Tracie Pang）于2010年联合创办的彭魔剧团（Pangdemonium），在营运16年后，于今年正式谢幕。
+
+剧团今年的最后一季共呈献三部作品，分别是《Force Majeure》《A Mirror》和《Come From Away》，并于9月完成最后一场演出。
+
+夫妻俩表示，结束剧团运作是出于个人考量，认为是时候按照自己的意愿，为这段历程画上句号。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F09%2F20260109_ls_hooters.jpg%3Fitok%3Dpsu-Jqo5&q=75"></div>
+
+美国连锁餐饮品牌Hooters在经营30年后，于今年1月31日关闭在新加坡的最后一家门店。
+
+位于克拉码头的餐厅于1996年开业，是Hooters在北美以外的首家国际特许经营店，也是品牌进军亚洲市场的第一家餐厅。
+
+Hooters以鸡翅、运动酒吧氛围，以及女服务员的标志性装扮而闻名。
+
+餐厅董事经理表示，长期人手短缺及销售持续低迷，是决定结束营业的主要原因。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F15%2F6084844073241394737.jpg%3Fitok%3D86qpH6AA&q=75"></div>
+
+知名雪糕店Tom's Palette。（图：Facebook/Tom's Palette）
+
+从豆浆油条到枇杷膏，本地手工雪糕品牌Tom's Palette以别具一格的创意口味闻名。在经营21年后，品牌于今年10月结业。
+
+Tom's Palette于2005年在邵氏大厦（Shaw Tower）开设首家门店，2020年搬迁至密驼路（Middle Road），并于2024年在高文（Kovan）增设分店。
+
+这两家门店今年10月关闭，为这个陪伴本地食客多年的雪糕品牌画上句点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F6170347363050919311.jpg%3Fitok%3DBSe2A_-5&q=75"></div>
+
+港湾中心。（图：亚洲新闻台CNA/Marcus Mark Ramos）
+
+1978年启用的港湾中心（HarbourFront Centre），前身是世界贸易中心（World Trade Centre），最初是本地重要的展览和贸易场所。2003年，建筑经过翻新后重新开放，更名为港湾中心。
+
+多年来，这里不仅是购物者熟悉的商场，也是往返巴淡岛等地的旅客经常到访的地方。
+
+新加坡游轮中心从7月7日起，分两个阶段将渡轮和游轮业务迁至附近的新加坡游轮中心（港湾）码头，同月15日完成搬迁。港湾中心则于7月27日正式关闭。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F28%2F6055123530917022567.jpg%3Fitok%3Da9jpsvTy&q=75"></div><p align="center"><em>港湾中心明年下半年关闭 兴建全新33层楼高大厦</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fharbourfront.jpg%3Fitok%3DdtZ9DiAi&q=75"></div><p align="center"><em>走过近半世纪港湾中心 下个月27日熄灯</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F15%2Fscreenshot_2026-06-15_162646_0.png%3Fitok%3DLks6HrCG&q=75"></div><p align="center"><em>港湾中心渡轮和游轮业务 7月7日起分阶段搬迁至新码头</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F17%2F20260617_ls_jumbo-seafood-east-coast-shopfront.jpg%3Fitok%3DUvQTuZAM&q=75"></div><p align="center"><em>（图：珍宝海鲜）</em></p>
+
+结业日期： 9月30日 营运年限： 39年
+
+珍宝海鲜（Jumbo Seafood）于1987年在东海岸海鲜中心开设首家餐厅，也是品牌的旗舰店。
+
+经营39年后，旗舰店因租约期满，于今年9月30日正式结束营业。虽然旗舰店已结业，但珍宝海鲜在新加坡及海外的其他分店仍继续营业。
+
+標籤：结业、closure、老字号
+
+
+---
+### 印尼警方逮捕四名涉走私黄金到马国嫌犯 一人在逃
+
+*2026-12-30 09:59｜8world*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fscreenshot_2026-12-30_095922.png%3Fitok%3DTOP5WwTB&q=75"></div>
+
+印度尼西亚警方逮捕了四名走私黄金到马来西亚的嫌犯，另外一人仍然在逃。（图：B-Universe Photo/Stefani Wijaya）
+
+印度尼西亚警方逮捕了四名走私黄金到马来西亚的嫌犯，另外一人仍然在逃。《雅加达环球报》（Jakarta Glode）报道，警方的初步调查显示，这个走私团伙自2020年以来，将总值约2万7000亿印尼盾，约相等于1亿4626万美元的黄金，从西加里曼丹省非法运往马国。据了解，这些黄金来自未经许可的采矿活动，经提炼后，再被走私越过印马边境。印尼国家警察刑事侦查局表示，其中一名落网嫌犯相信是这个走私团伙的幕后主脑，负责向非法采金者收购黄金、资助非法采矿活动、提炼黄金，以及安排将黄金运到马国销售。团伙每个月向马国走私黄金二到四次，每批走私黄金的重量最高可达五公斤。根据印尼《矿产与煤炭采矿法》，嫌犯一旦罪成，最高可被判监禁五年。
+
+標籤：印度尼西亚、Indonesia、走私、黄金、马来西亚、Malaysia
+
+
+---
 ### 黑客称掌握逾10万名MyKad申请人资料 槟州政府证实资料外泄
 
 *2026-12-30 09:13｜8world*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F27%2Fscreenshot_2026-08-27_at_10.53.00_pm.png%3Fitok%3D1ManRAHP&q=75"></div>
 
-女子身份证丢失19年后，竟发现个人资料遭冒用。（图：东方日报）
+马来西亚身份证MyKad。（图：东方日报）
 
 有黑客声称掌握超过10万名马来西亚身份证MyKad申请人的相关资料后，槟州政府证实，州政府的测试服务器发生资料外泄事件。槟州数码事务委员会主席再里尔说，初步调查显示，事件只涉及测试服务器，州政府正式运作的行政系统并未受到影响。州政府已立即关闭受影响服务器的访问权限，加强行政系统管理员账户的安全措施，并要求所有用户重设密码。当局也已保存相关系统记录，并同国家网络安全机构展开调查。较早前，一个网络威胁监测平台发出警报，指有黑客在网上声称掌握超过10万名MyKad申请人的资料，包括身份证号码、电邮地址、电话号码和全球定位系统记录。马国国家安全理事会几天前才鉴于全球接连发生针对政府机构的网络攻击事件，从本月24日起，把国家网络威胁级别从中等调高到警戒级别。
 
@@ -273,74 +421,6 @@ Instagram年度视频之冠是一起发生在菲律宾的事件。一名男孩�
 古巴反对派组织表示，美国对古巴发动军事打击后，当地一名异议分子被捕，至今下落不明。 古巴民主过渡委员会表示，领导这个组织的奎斯塔（Manuel Cuesta Morúa）前天（28日）清晨5点左右，也就是美国发动军事打击几个小时后，被国家安全部队人员从家中带走。奎斯塔当时还未针对美国的军事行动公开发表任何言论。 委员会至今无法同奎斯塔取得联系，也不知道他的下落，因此将事件视为强迫失踪事件。 路透社无法独立核实有关奎斯塔被捕或失踪的消息。古巴政府也没有立即回应询问。 美国对古巴发动军事打击，令当地反对派组织担心，古巴当局可能再次展开行动，打压长期被指同美国勾结的异议分子。 奎斯塔上星期接受意大利媒体访问时，形容美国企图破坏古巴稳定的做法，是在威胁、施压和羞辱古巴政府。他也认为，只有少数古巴民众会支持美国干预古巴。 奎斯塔也透露，过去30年来，他曾数百次被捕，但从未被判入狱，也能在法律允许的范围内开展活动。
 
 標籤：美国对古巴动武、US Strikes On Cuba、古巴、Cuba、被捕、美国
-
-
----
-### 金正恩：对特朗普仍抱有“好感”
-
-*2026-12-30 07:26｜8world*
-
-摘要：金正恩表示仍对特朗普抱有“好感”，称若美国尊重朝鲜现有国家地位并撤回敌对政策，朝美没有理由不能友好相处。
-
-特朗普较早前称，将安排明年某个时候同金正恩会面；他此前也表达过会面意愿。
-
-金正恩称朝鲜今年已在3个地区部署机动式及地下洲际弹道导弹系统，2支新战略导弹部队明年1月起进入战斗戒备状态。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_1E02SA.jpg%3Fitok%3DbTgkjBQd&q=75"></div>
-
-特朗普（左）和金正恩（右）2019年2月27日在越南河内会面。（图：法新社）
-
-朝鲜最高领导人金正恩表示，他对美国总统特朗普仍然抱有“好感”。 《朝鲜中央通讯社》报道，金正恩昨天（29日）在最高人民会议发表讲话时说，如果美国尊重朝鲜宪法所规定的现有国家地位，并撤回对朝鲜的敌对政策，那么平壤就没有理由不能同美国友好相处。 金正恩指出，特朗普曾多次提及朝鲜拥有核武器，并表示美国同一个拥有相当核能力的国家保持良好关系是一件好事。他也认同两个拥有危险且强大能力的国家努力避免对抗和冲突，两国最高领导人保持良好关系，并不是坏事。 较早前，特朗普表示，将安排在明年某个时候同金正恩举行会面。 特朗普此前曾表达同金正恩会面的意愿，但金正恩没有出席今年11月在中国深圳举行的亚太经济合作组织峰会。 另一方面，金正恩批评美国空袭古巴。 金正恩表示，美国此举向国际社会表明，如果一个国家没有足够的力量抵抗强权，主权和安全就会崩溃。 金正恩也透露，为了应对新威胁，朝鲜今年已在三个地区部署机动式及地下洲际弹道导弹系统。两支新成立的战略导弹部队将从明年1月起进入战斗戒备状态，配合洲际弹道导弹系统执行任务。
-
-標籤：朝鲜、North Korea、金正恩、Kim Jong Un、Donald Trump、特朗普、美国
-
-
----
-### 普京致电古巴总统 表达对古巴人民支持
-
-*2026-12-30 07:21｜8world*
-
-摘要：普京致电古巴总统迪亚斯卡内尔，表达俄罗斯对古巴政府和人民的坚定声援。
-
-克里姆林宫称，美国对主权独立的联合国会员国采取军事行动，违反国际法基本原则。
-
-俄罗斯此前谴责美国空袭古巴，称特朗普行动前未通知普京，并警告可能损害美俄关系。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F2026-12-28t190226z_2137738708_rc25hpavtp5u_rtrmadp_3_ukraine-crisis-russia-finland-putin.jpg%3Fitok%3DL1FhH18s&q=75"></div><p align="center"><em>俄罗斯总统普京。（图：路透社）</em></p>
-
-俄罗斯总统普京致电古巴总统迪亚斯卡内尔，表达了对古巴人民的支持。克里姆林宫发表声明说，普京在通话中表明，俄方认为美国对一个拥有主权且独立的联合国会员国采取军事行动，违反了国际法的基本原则和准则，并向古巴政府及人民表达坚定声援。较早前，克里姆林宫表示，美国总统特朗普在对古巴发动空袭前，没有事先通知普京。克里姆林宫此前已公开谴责美国空袭古巴，并警告有关行动可能损害美俄关系。俄罗斯一直敦促美国通过谈判解决同古巴的分歧，同时也希望同特朗普维持良好关系。
-
-標籤：美国对古巴动武、US Strikes On Cuba、俄罗斯、古巴、普京、迪亚斯卡内尔
-
-
----
-### 法国税务部门遭网络攻击 数千万房产持有者数据被窃
-
-*2026-12-30 07:18｜8world*
-
-摘要：法国税务部门房产登记系统23日晚遭网络攻击，数千万房产持有者数据被窃。
-
-网络安全网站指黑客声称窃取8100万条房产登记记录，含3500万个个人账户登录信息及约350万家公司等资料。
-
-法国经济部28日披露事件，已关闭房产登记网站访问权限，并提醒受影响者防范诈骗。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F20260713_cyberattack.jpg%3Fitok%3DZrBO73Dx&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-法国税务部门遭到网络攻击，涉及数千万房产持有者的数据被窃取。网络安全监测网站FrenchBreaches根据一份技术文件指出，黑客声称窃取了8100万条房产登记记录，其中包括3500万个个人账户的登录信息，以及近350万家公司和其他法人实体的相关信息。负责管理法国税务部门的法国经济部前天（28日）曾披露，房产登记系统在上星期三（23日）晚间发生数据失窃事件，但未说明受影响的人数。法国经济部表示，已在事发后隔天关闭了房产登记网站的访问权限，并表示，被窃取的数据疑似包含房产及持有者的相关信息。当局提醒可能受影响的人士提高警惕，防范不法分子利用这些个人资料进行诈骗。
-
-標籤：法国、France、cyberattack、网络攻击、税务
 
 
 ---
@@ -705,48 +785,6 @@ Erliyana面对一项向警员提供虚假陈述的控状。
 警方将在滨海湾和加冷一带部署警员、辅警和保安人员，并加强巡逻，确保庆祝活动安全有序地进行。 警方也同活动主办方及相关单位合作，采取多项人潮管控措施，包括调节人流、暂时关闭部分区域以防止过度拥挤，以及封锁可能对公众安全构成风险的地点。现场也将设置指示牌，通知公众哪些区域已关闭，并引导公众使用替代路线。 警方呼吁公众保持耐心，遵从警员和保安人员的指示，并留意现场广播和指示牌，确保跨年庆祝活动安全有序地进行。
 
 標籤：ONE COUNTDOWN 2027、倒数、countdown、marina bay、SPF、警方
-
-
----
-### 研究：20款家用杀虫剂仅三款灭蚊率达八成 喷法也很重要
-
-*2026-12-29 18:51｜王钲扬*
-
-摘要：国家环境局的一项研究发现，20款接受检测的家用杀虫剂中，只有三款能杀灭至少八成的埃及伊蚊，其余17款的杀灭率都不到七成，其中一款甚至连一只埃及伊蚊都杀不死。
-
-研究发现，被杀虫剂击倒的蚊子也不一定已经死亡。在朝房间四周喷洒的实验中，团队发现分别有四分之一和超过三分之一被击倒的蚊子，在24小时内恢复活动。
-
-研究也发现，不同的喷晒方式也有不同的效果。在模拟室内环境中，如果直接对准蚊子喷洒杀虫剂，杀灭率达到100%，但如果朝房间四周喷洒，杀灭率介于一成到八成。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F8aa05b63-d352-4a20-83ac-b52f00b7e1e5%2Fimage.jpg%3Ft%3D1798542621%26size%3DMedium&q=75"></div>
-
-国家环境局的一项研究发现，20款受测的家用杀虫剂中，只有三款能杀灭至少八成的埃及伊文。 受访灭虫专家表示，要有效杀蚊不仅要了解蚊子的习性，也要掌握正确的喷洒方式。
-
-国家环境局的一项研究发现，20款接受检测的家用杀虫剂中，只有三款能杀灭至少八成的埃及伊蚊。除了杀虫剂的配方，不同的喷洒方式也会影响杀蚊效果。
-
-受访灭虫专家指出，除了选对产品，公众也应该了解蚊子的习性，针对蚊子可能藏身的阴暗处喷洒杀虫剂，以提高杀灭率。
-
-国家环境局旗下环境卫生研究所的研究人员在实验室测试了20款家用杀虫剂，发现只有三款的杀灭率达到八成或以上，其余17款的杀灭率都不到七成，其中一款甚至连一只埃及伊蚊都杀不死。
-
-研究也发现，被杀虫剂击倒的蚊子也不一定已经死亡。
-
-在朝房间四周喷洒的实验中，团队使用其中两款杀虫剂后，发现分别有25.1%和36%被击倒的蚊子，在24小时内恢复活动。
-
-也是灭虫公司Pestbusters研究与发展部主管的新加坡害虫管理协会会长陈剑辉说：“目前很多家家用的杀虫剂都使用拟除虫菊酯 （pyrethroid）作为主要的成分。这种类型的成分会影响蚊子的神经系统，让蚊子暂时麻痹，无法飞行或活动。如果进入蚊子体内的药剂不足以促死或者是蚊子本身的抗药性较高，他们就有可能慢慢地恢复活动。”
-
-受访灭虫业者指出，长期使用含有相同有效成分的杀虫剂，对药剂较敏感的蚊子会被杀灭，抗药性强的蚊子则可能存活下来继续繁殖，导致蚊群的抗药性逐渐增强。
-
-灭虫产品供应商傧杰有限公司技术研发经理侯义发博士说：“我们会采用的方式就是综合性管理里面的一个环节，叫做交替的一个灭杀的方式，所以我们会每三到六个月使用不同的这个有效成分、剂型来灭杀这个蚊子，所以当你把一部份的蚊子交替灭杀的话，它们的产生抗药性的概率就会大大减低。”
-
-研究人员在模拟室内环境中，使用三款在实验室测试中表现较好的杀虫剂，测试两种不同的喷洒方式。
-
-结果发现，朝房间四周喷洒杀虫剂，杀灭率介于9.5%至79.4%。但采用定点喷洒的方式，三款杀虫剂的杀灭率都达到100%。
-
-標籤：伊蚊
 
 
 ---
@@ -1142,91 +1180,85 @@ Erliyana面对一项向警员提供虚假陈述的控状。
 
 
 ---
-### 【一文看懂】明年起国人赴马须填数码入境卡 何时填？怎么填？
+### 消息：特朗普获以色列情报 称伊朗供古巴无人机或袭击美国
 
-*2026-12-29 12:00｜8world*
+*2026-12-30 10:09｜8world*
 
-摘要：2027年1月1日起，新加坡公民入境马来西亚前须填写数码入境卡，并新增健康申报。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_172905.png%3Fitok%3DsDB2qHAS&q=75"></div>
 
-旅客须在抵马前三天内免费提交；即使当天往返或每次入境，也须按行程重新申报。
+美国总统特朗普表示，美国预计不会立即对古巴发动进一步打击。（图：法新社）
 
-马国将为MyNIISe外籍用户发放生物识别数码身份；已注册用户无需重新注册，仍可不用应用程序、凭护照通关。
+据报道，美国总统特朗普去年接获以色列情报部门提供的情报，指伊朗已向古巴提供无人机，而古巴可能利用这些无人机袭击美国，潜在目标包括特朗普位于佛罗里达州的海湖庄园。 《路透社》引述知情人士的话说，特朗普的国家安全团队成员去年夏季在白宫举行的一系列会议上，向他汇报有关情报。 会议是在美军去年6月使用钻地炸弹，空袭伊朗三座主要核设施后举行的。当时，由时任以色列总理内坦亚胡领导的政府正敦促特朗普对伊朗采取进一步军事行动，理由是德黑兰对美国构成直接威胁。 特朗普前天（28日）指古巴的无人机对美国构成威胁，下令美军对古巴发动袭击。《路透社》无法确定以色列提供的情报是否对特朗普的决定产生影响。 熟悉美国情报的专家和国会议员对所谓的国家安全威胁提出质疑，认为古巴的无人机技术落后且过时。 另外两名熟悉相关情报的人士透露，美国的情报显示，古巴确实曾试图从伊朗获取相关技术，但并未确认伊朗曾向古巴交付无人机，也未证实伊朗曾计划利用这些无人机袭击美国。 美国中央情报局拒绝对报道置评。 以色列和古巴政府、以及伊朗常驻联合国代表团未作出回应。
+
+標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、特朗普、以色列、drone
+
+
+---
+### 金正恩：对特朗普仍抱有“好感”
+
+*2026-12-30 07:26｜8world*
+
+摘要：金正恩表示仍对特朗普抱有“好感”，称若美国尊重朝鲜现有国家地位并撤回敌对政策，朝美没有理由不能友好相处。
+
+特朗普较早前称，将安排明年某个时候同金正恩会面；他此前也表达过会面意愿。
+
+金正恩称朝鲜今年已在3个地区部署机动式及地下洲际弹道导弹系统，2支新战略导弹部队明年1月起进入战斗戒备状态。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F23%2Fmyniise_8.jpg%3Fitok%3D5nefQZfG&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_1E02SA.jpg%3Fitok%3DbTgkjBQd&q=75"></div>
 
-马来西亚移民系统应用程序MyNIISe。（图：CNA/Zamzahuri Abas）
+特朗普（左）和金正恩（右）2019年2月27日在越南河内会面。（图：法新社）
 
-2027年1月1日起，新加坡公民前往马来西亚前，必须填写马来西亚数码入境卡（Malaysia Digital Arrival Card，简称MDAC）。
+朝鲜最高领导人金正恩表示，他对美国总统特朗普仍然抱有“好感”。 《朝鲜中央通讯社》报道，金正恩昨天（29日）在最高人民会议发表讲话时说，如果美国尊重朝鲜宪法所规定的现有国家地位，并撤回对朝鲜的敌对政策，那么平壤就没有理由不能同美国友好相处。 金正恩指出，特朗普曾多次提及朝鲜拥有核武器，并表示美国同一个拥有相当核能力的国家保持良好关系是一件好事。他也认同两个拥有危险且强大能力的国家努力避免对抗和冲突，两国最高领导人保持良好关系，并不是坏事。 较早前，特朗普表示，将安排在明年某个时候同金正恩举行会面。 特朗普此前曾表达同金正恩会面的意愿，但金正恩没有出席今年11月在中国深圳举行的亚太经济合作组织峰会。 另一方面，金正恩批评美国空袭古巴。 金正恩表示，美国此举向国际社会表明，如果一个国家没有足够的力量抵抗强权，主权和安全就会崩溃。 金正恩也透露，为了应对新威胁，朝鲜今年已在三个地区部署机动式及地下洲际弹道导弹系统。两支新成立的战略导弹部队将从明年1月起进入战斗戒备状态，配合洲际弹道导弹系统执行任务。
 
-新版数码入境卡除了要求旅客填写行程资料，也新增健康申报项目。
+標籤：朝鲜、North Korea、金正恩、Kim Jong Un、Donald Trump、特朗普、美国
 
-马国也将为移民系统应用程序MyNIISe的外籍用户推出生物识别数码身份，加强身份验证和边境安全。
 
-究竟什么时候可以填写入境卡？出发前需要准备哪些资料？已经注册MyNIISe的旅客又是否需要重新注册？
+---
+### 普京致电古巴总统 表达对古巴人民支持
 
-根据早前报道，从2027年1月1日起，新加坡护照持有者将不再享有豁免填写马国数码入境卡的待遇。
+*2026-12-30 07:21｜8world*
 
-无论是通过新柔长堤、新马第二通道，还是搭飞机、坐轮船入境马国，符合申报规定的旅客都必须在抵境前提交数码入境卡。
+摘要：普京致电古巴总统迪亚斯卡内尔，表达俄罗斯对古巴政府和人民的坚定声援。
 
-不过，马国永久居民、长期准证持有者，以及外交和公务护照持有者可豁免申报行程资料，但仍须完成健康申报。
+克里姆林宫称，美国对主权独立的联合国会员国采取军事行动，违反国际法基本原则。
 
-旅客须在抵达马国前三天内填写并提交数码入境卡，无需付费。
+俄罗斯此前谴责美国空袭古巴，称特朗普行动前未通知普京，并警告可能损害美俄关系。
 
-建议旅客在出发前完成申报，不要等到抵达关卡才填写，以免耽误通关时间。
+本摘要由AI辅助生成，仅供参考
 
-新版数码入境卡也包括健康申报，旅客须根据自身情况如实填写。
+---
 
-根据马新社报道，旅客可通过国家综合移民系统的MyNIISe手机应用程序提交数码入境卡。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F2026-12-28t190226z_2137738708_rc25hpavtp5u_rtrmadp_3_ukraine-crisis-russia-finland-putin.jpg%3Fitok%3DL1FhH18s&q=75"></div><p align="center"><em>俄罗斯总统普京。（图：路透社）</em></p>
 
-持有内置电子芯片护照的旅客，可通过苹果App Store、Google Play Store或华为AppGallery下载应用程序。
+俄罗斯总统普京致电古巴总统迪亚斯卡内尔，表达了对古巴人民的支持。克里姆林宫发表声明说，普京在通话中表明，俄方认为美国对一个拥有主权且独立的联合国会员国采取军事行动，违反了国际法的基本原则和准则，并向古巴政府及人民表达坚定声援。较早前，克里姆林宫表示，美国总统特朗普在对古巴发动空袭前，没有事先通知普京。克里姆林宫此前已公开谴责美国空袭古巴，并警告有关行动可能损害美俄关系。俄罗斯一直敦促美国通过谈判解决同古巴的分歧，同时也希望同特朗普维持良好关系。
 
-首次使用者可先注册账号，填写个人资料、扫描护照及登记生物识别资料，并按照应用程序指示完成身份验证。
+標籤：美国对古巴动武、US Strikes On Cuba、俄罗斯、古巴、普京、迪亚斯卡内尔
 
-完成注册后，旅客可选择马来西亚数码入境卡（MDAC）选项，填写行程资料及健康申报，确认资料无误后提交。
 
-根据亚洲新闻台CNA报道，马国内政部宣布，从明年1月1日起，将通过外籍人士数码身份识别机制（Foreign Digital Identification，简称FDID），为每名MyNIISe外籍用户发放专属身份识别码。
+---
+### 法国税务部门遭网络攻击 数千万房产持有者数据被窃
 
-这项措施采取“一人一个数码身份”的概念，旨在提高身份验证的准确性、保障个人资料安全，以及降低身份伪造和冒用的风险。
+*2026-12-30 07:18｜8world*
 
-已经注册MyNIISe的外籍用户无需重新注册，系统将自动生成专属识别码，并发送至用户登记的电邮地址。
+摘要：法国税务部门房产登记系统23日晚遭网络攻击，数千万房产持有者数据被窃。
 
-至于首次注册的外籍用户，则须先登记生物识别资料及验证身份，才能取得专属识别码。有关识别码将用于身份验证及登录应用程序。
+网络安全网站指黑客声称窃取8100万条房产登记记录，含3500万个个人账户登录信息及约350万家公司等资料。
 
-马国内政部表示，当局将通过NIISe官方Facebook、Instagram和TikTok账号，公布注册及激活数码身份的操作指南。
+法国经济部28日披露事件，已关闭房产登记网站访问权限，并提醒受影响者防范诈骗。
 
-可以。旅客也可通过马国移民局官方网站进入NIISe门户网站，提交数码入境卡。
+本摘要由AI辅助生成，仅供参考
 
-马国内政部强调，即使推出新的数码身份识别机制，旅客仍可自行选择是否使用MyNIISe应用程序。
+---
 
-没有使用应用程序的旅客，仍可凭实体护照，在符合资格的情况下使用自动通关闸门，或通过人工柜台办理通关手续。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F20260713_cyberattack.jpg%3Fitok%3DZrBO73Dx&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
-不过，符合申报规定的旅客仍须在抵境前完成数码入境卡及健康申报。
+法国税务部门遭到网络攻击，涉及数千万房产持有者的数据被窃取。网络安全监测网站FrenchBreaches根据一份技术文件指出，黑客声称窃取了8100万条房产登记记录，其中包括3500万个个人账户的登录信息，以及近350万家公司和其他法人实体的相关信息。负责管理法国税务部门的法国经济部前天（28日）曾披露，房产登记系统在上星期三（23日）晚间发生数据失窃事件，但未说明受影响的人数。法国经济部表示，已在事发后隔天关闭了房产登记网站的访问权限，并表示，被窃取的数据疑似包含房产及持有者的相关信息。当局提醒可能受影响的人士提高警惕，防范不法分子利用这些个人资料进行诈骗。
 
-当局也提醒，数码身份识别码不能取代护照、签证、准证或其他有效旅行证件。旅客仍须随身携带所需证件。
-
-新规定并未针对当天来回的旅客提供豁免。因此，即使只是到新山吃饭、购物，当天返回新加坡，也须在入境前提交数码入境卡。
-
-旅客可根据实际行程，填写抵达和离境日期。
-
-至于没有在马国住宿的旅客应如何填写住宿地址，则有待当局进一步说明。
-
-MyNIISe应用程序设有集体申报（Group Submission）功能，方便旅客为同行的孩子及受抚养家属登记资料。
-
-家长可事先准备孩子的护照及相关资料，通过应用程序完成申报。
-
-数码入境卡涉及每次入境马国的行程资料，因此旅客须在每次入境前，按照规定提交申报。
-
-已注册MyNIISe账号的旅客则无需每次重新注册账号。
-
-马国内政部提醒，由于新系统实施初期涉及过渡安排，旅客应提前规划行程，并预留充足的通关时间。
-
-当局也呼吁旅客通过官方应用商店下载MyNIISe，并切勿向第三方透露个人身份验证资料。
-
-標籤：马来西亚、Malaysia、MyNIISe、入境卡、Malaysia Digital Arrival Card、MDAC、马来西亚数码入境卡
+標籤：法国、France、cyberattack、网络攻击、税务
 
 
 ---
@@ -1249,30 +1281,6 @@ Alphabet披露，目前无迹象显示模型被篡改、内部人员涉案，或
 美国科技巨头谷歌表示，公司近期推出的两款人工智能模型的软件代码遭黑客盗取。 专家指出，这是首次有硅谷大型科技公司公开披露人工智能技术遭窃事件。美国联邦调查局据报已介入调查。 谷歌在博客文章中表示，黑客利用一个涉及员工登录凭证的安全漏洞，在上星期四和星期五入侵托管旗下Gemini模型的云端测试环境，并盗取Gemini 4 Hydrogen和Gemini 4 Carbon的软件代码。 公司没有透露代码遭窃的具体范围，也没有就事件回应媒体询问。 谷歌在文章中指出，这起事件发生之际，已有人多次试图访问、复制或破解谷歌及其他人工智能公司所使用的人工智能模型代码。 谷歌母公司Alphabet已就这起事件向美国证券交易委员会提交披露文件，并表示，目前没有迹象显示，模型遭到篡改、内部人员参与事件，或有人未经授权访问客户、用户及训练数据。 在这同时，英国《金融时报》报道，谷歌已向美国联邦调查局通报这起入侵事件，并正配合联邦调查人员展开调查。
 
 標籤：谷歌、Gemini、人工智能模型、盗取、软件代码、Google、data breach
-
-
----
-### 希腊明年起禁止未满15岁孩童使用主要社媒平台
-
-*2026-12-30 07:02｜8world*
-
-摘要：希腊明年1月1日起禁止未满15岁孩童使用主要社交媒体平台。
-
-平台须核实用户年龄，违规将受罚；禁令涵盖Facebook、Instagram、TikTok、LinkedIn等。
-
-Meta和TikTok承诺遵守新规，预计明年2月底前作废未达法定年龄账号。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--LdcXMdiT--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F23%2Fw_2.jpg%3Fitok%3D7Wg9W-dc&q=75"></div>
-
-希腊将禁止15岁以下儿童使用社交媒体平台。（图：路透社）
-
-希腊明年1月1日起，禁止未满15岁的孩童使用主要社交媒体平台。 法新社报道，希腊总理米佐塔基斯（Kyriakos Mitsotakis）表示，禁令已获得欧洲委员会同意，未满15岁的孩童将不得在指定社交媒体平台开设账号。 希腊国会今年10月通过有关法案，要求社交媒体平台核实用户年龄，违规业者将受到处罚。禁令涵盖Facebook、Instagram、TikTok和LinkedIn等平台，以及YouTube和Snapchat等平台提供的社交网络服务。 希腊数码治理部表示，科技巨头Meta和TikTok已承诺遵守新规定，预计在明年2月底前，所有未达到法定年龄的用户账号将作废。 除了希腊，澳大利亚、英国、意大利、法国和挪威等国家也已实施或宣布类似禁令。 批评人士指出，社交媒体平台利用容易让人上瘾的计算法，吸引孩童长时间使用电子设备，损害他们的心理健康。不过，禁令也引起言论自由倡导者的反对，一些人也质疑禁令的成效。
-
-標籤：希腊、Greece、social media、社交媒体、米佐塔基斯
 
 
 ---
@@ -2392,6 +2400,8 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
+
 （综合讯） 香港艺人周柏豪向来以爱妻顾家的形象为人熟知。不过，昨天（29日），多张疑似他与一名女网民的聊天截图在社媒流传，相关话题随即登上热搜。
 
 据港媒报道，一名女网民发表长文，并附上聊天截图、语音记录、转账凭证及照片，声称曾与周柏豪有过亲密关系。
@@ -2427,6 +2437,8 @@ Emilie本月诞下第3胎女儿，面对“以新生儿取代Trigg”的质疑�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
 
 美国网红Emilie Kiser 2025年痛失3岁儿子Trigg，近日罕见剖白丧子之痛及婚姻危机，坦言事发后一度对丈夫Brady Kiser愤怒至极，甚至不知道自己能否原谅对方。
 
@@ -2488,7 +2500,11 @@ Emilie本月迎来第3胎，诞下一名女儿，却有网民指责她试图以�
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div><p align="center"><em>昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3DB9wr63MJ&q=75"></div><p align="center"><em>（摄影：林家豪）</em></p>
 
 新加坡华族文化中心与新传媒携手打造的“闪耀四方：新加坡电视剧特展”开放至2027年1月26日，让观众重温新加坡电视剧的黄金年代。若能选一部本地经典剧翻拍，阿姐郑惠玉、向云、陈丽贞及黄炯耀各自的首选是哪部剧？
 
@@ -2545,6 +2561,8 @@ Sticky Fingers从咖啡馆延伸至甜点酒吧，推出创意圣代与甜点鸡
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div><p align="center"><em>昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
@@ -2654,6 +2672,8 @@ NoMad Singapore 地址：230 Orchard Road, Singapore 238854 电话：6991 0000 �
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div><p align="center"><em>昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_food_ergutangshui_chinatown.jpg%3Fitok%3Da5Hm_Ybj&q=75"></div>
 
 （图：Bill Chen/Google）
@@ -2691,6 +2711,8 @@ Eric现阶段一人打理摊位，从早忙到深夜，初期开档投入约3万
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div><p align="center"><em>昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75"></div>
 
@@ -2756,6 +2778,96 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 
 
 ---
+### 76岁邵音音罹患血癌，交代子女自己离世后无需祭拜
+
+*2026-12-30 09:45｜vibes by 8world*
+
+摘要：76岁香港资深女星邵音音近日在汪曼玲节目中首度公开，自己罹患血癌，验血时血小板和白血球指数偏高。
+
+邵音音近年健康频亮红灯，除先天性心脏血管问题外，脑部血管也有闭塞风险，曾因病情一度萌生轻生念头。
+
+面对接连而来的病痛，邵音音表示已走过惊恐阶段，也已立好遗嘱，向子女和亲友交代身后事。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_siuyamyam.jpg%3Fitok%3DarecCSxa&q=75"></div>
+
+（综合讯） 76岁香港资深女星邵音音近年健康频亮红灯，除了受先天性心脏血管问题困扰，近日更自曝罹患血癌。她坦言，初闻噩耗时曾感到害怕及无奈，如今已看淡生死，并立好遗嘱，交代身后事。
+
+邵音音是1970年代香港娱乐圈的传奇女星，凭借电影《十三号凶宅》中的大胆性感演出闯出名堂，随后获得名导演李翰祥赏识，接拍《财子名花星妈》、《官人我要》等情欲电影，成为当年红极一时的性感艳星。
+
+邵音音近年饱受健康问题困扰，曾透露脑部有一条半血管处于闭塞状态，随时有中风的风险，有时甚至出现呼吸困难的情况。她坦言，曾一度萌生轻生念头，但想到家中还有可爱的孙子，又舍不得离开。
+
+邵音音近日接受香港媒体人汪曼玲的节目专访，再度谈及自己的健康状况，并首度公开透露罹患血癌。
+
+她忆述，数月前验血时发现血小板及白血球指数偏高，“正常不可以超过400，但我已经500多，非常严重，白血球过多”。
+
+虽然初闻噩耗时曾感到恐惧，但她如今已逐渐释怀，在镜头前依旧谈笑风生，直言：“惊恐已经过了。”
+
+面对接踵而来的健康问题，邵音音坦言已做好心理准备，也向亲友及子女交代身后事。
+
+“迟早要死，我和几个熟识朋友以及子女说，如果我突然走了，不用拜我，我也写好平安纸（遗嘱）。”
+
+她表示，一对子女收入稳定，也十分关心自己，因此已没有后顾之忧。
+
+標籤：邵音音、Siu Yam Yam
+
+
+---
+### 昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家
+
+*2026-12-30 09:16｜vibes by 8world*
+
+摘要：台媒称，萧亚轩近年因投资失利、开销庞大，加上淡出演艺圈后收入减少，传出几乎花光母亲留下的3亿多台币遗产，财务一度吃紧。
+
+报道指，弟弟萧圣谚多年在经济上支持萧亚轩，萧亚轩去年夏天搬回木栅，入住的也是萧圣谚名下房子。
+
+此前姐弟“事业分家”传闻，实为之初股份有限公司董监事调整，改由萧亚轩掌管，主要是为方便处理演艺合约与工作事务。
+
+萧亚轩自2022年宣布复出后仍未正式回归歌坛；对于财务状况及遗产传闻，萧亚轩目前未回应。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DgYnibR6g&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+
+（综合讯） 台湾歌手萧亚轩近年饱受病痛困扰，复出计划一再延宕，日前更传出与弟弟萧圣谚事业分家。
+
+台媒爆料，萧亚轩因投资失利、开销庞大，加上对历任男友出手大方，几乎花光母亲留下的3亿多台币（从1180万新元起）遗产，经济状况一度陷入危机，所幸有弟弟及时伸出援手。
+
+报道指出，萧亚轩的母亲于2010年病逝，据传留下10亿台币（约3930万新元）现金遗产，分别由萧亚轩、弟弟萧圣谚及母亲生前创办的元超国际股份有限公司继承。
+
+萧亚轩虽然分得3亿多台币遗产，但随着她逐渐淡出演艺圈，收入锐减，日常开销却依旧庞大。除了花费大笔金钱购买珠宝、服饰及名牌包，她对男友也相当大方，加上投资失利，据传多年下来已入不敷出。
+
+报道也引述知情人士透露，萧亚轩位于台北市信义区的新家，疑因资金不足而迟迟未能装修，至今仍是毛坯屋，即使已购入高档家具，也只能暂时收起来。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao_2.jpg%3Fitok%3DPLZGWrqW&q=75"></div>
+
+据报道，萧亚轩的母亲生前经营电子零组件及半导体相关业务，累积了不少财富。由于深知女儿不擅长理财，也希望她能专心发展演艺事业，因此将一手创办的公司交由儿子萧圣谚经营，希望姐弟俩互相扶持。
+
+多年来，萧圣谚据悉一直在姐姐有经济需要时提供援助，成为她感情及事业陷入低潮时的重要经济支柱。萧亚轩去年夏天搬回木栅，入住的也是弟弟名下的房子。
+
+至于日前传出的姐弟事业分家消息，据报道，起因是之初股份有限公司的董监事人事变动。
+
+该公司原由萧圣谚担任负责人兼董事长，妻子詹筑絮担任监察人。今年10月，萧亚轩接任负责人兼董事长，监察人则改由她旗下的轩亚娱乐国际有限公司担任。
+
+据悉，人事变动主要是为了方便萧亚轩处理演艺工作。过去，她签订演艺合约所需的公司印章由弟弟及弟媳保管，若两人无法及时处理，恐耽误工作进度。随着夫妻俩为了孩子的教育移居澳大利亚，更无暇兼顾相关事务，因此决定将公司交由萧亚轩掌管。
+
+萧亚轩自2022年宣布复出以来，至今仍未正式重返歌坛。近年她不仅饱受病痛折磨，演艺工作一度停摆，感情路也屡遇挫折。
+
+有关财务状况及遗产相关传闻，萧亚轩目前未回应。
+
+標籤：萧亚轩、Elva Hsiao
+
+
+---
 ### 新加坡华乐团音乐厅年底闭馆翻新 乐团将移师全岛多地演出
 
 *2026-12-29 23:04｜vibes by 8world*
@@ -2769,6 +2881,8 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div><p align="center"><em>昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_sco.jpg%3Fitok%3DbnOF6Cv1&q=75"></div>
 
@@ -2807,6 +2921,8 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -2880,6 +2996,8 @@ Nenek Recipe的印尼炸鸡（Ayam Penyet）非常受欢迎。外酥内嫩的炸
 
 郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_jk-zone_two-japanese-celebrity-couples-welcome-new-babies_0.jpeg%3Fitok%3DCZKDCyRz&q=75"></div>
 
 龟梨和也、田中美奈夫妇（左）和菅田将晖、小松菜奈夫妇今天（12月29日）都迎来新生儿。（图：互联网）
@@ -2911,6 +3029,8 @@ Nenek Recipe的印尼炸鸡（Ayam Penyet）非常受欢迎。外酥内嫩的炸
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261227_ent_e-news_veteran-actor-turns-delivery-man.png%3Fitok%3DnGUXzJYx&q=75"></div>
 
@@ -2950,6 +3070,8 @@ Nenek Recipe的印尼炸鸡（Ayam Penyet）非常受欢迎。外酥内嫩的炸
 
 郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_jk-zoner_lee-hyori-severed-a-finger-nerve-breaking-up-a-fight-between-her-dogs.png%3Fitok%3DIyccbRcq&q=75"></div>
 
 （综合讯）韩国女星李孝利曾为了阻止家中狗狗打架，不慎弄伤左手中指，导致神经断裂，甚至住院接受手术。伤势至今仍留下痕迹，手指指甲也无法再生长。
@@ -2961,44 +3083,6 @@ Nenek Recipe的印尼炸鸡（Ayam Penyet）非常受欢迎。外酥内嫩的炸
 这次参赛者细心为她量身打造美甲，也让这段受伤经历再次受到关注。
 
 標籤：李孝利、Lee Hyori
-
-
----
-### 曾在全岛开设13家分店！Tamago-En年末关闭NEX仅存餐厅
-
-*2026-12-29 18:21｜vibes by 8world*
-
-摘要：日本鸡蛋料理专门店Tamago-En位于NEX的最后一家分店将在12月31日结束营业。
-
-Tamago-En于2019年本地创立，首店设在NEX，高峰期曾开到13家分店；这次结业与商场翻新工程有关。
-
-品牌以冲绳进口鸡蛋制作日式鸡蛋料理闻名，也曾售卖生鸡蛋拌饭、舒芙蕾松饼等；发言人表示，若日后觅得合适店面，不排除回归。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_tamago-en-cover.jpg%3Fitok%3DUDnHp3Qo&q=75"></div><p align="center"><em>（图：Tamago-En）</em></p>
-
-在本地经营7年的日本鸡蛋料理专门店Tamago-En即将告别，位于NEX的最后一家分店将在12月31日结束营业！
-
-Tamago-En于本月18日通过官方IG宣布结业消息。帖文写道：“随着NEX即将展开翻新工程，Tamago-En的NEX分店也迎来最后两周的营业时光。一路走来，很开心能为大家献上我们引以为傲的日式鸡蛋料理、暖心丼饭，并与你们一同分享美食带来的点滴幸福。”
-
-Tamago-En由EN Group在2019年于本地创立，首店就设在NEX，全盛时期曾在全岛开设多达13家分店。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_tamago-en2.jpg%3Fitok%3DyKPU08Ps&q=75"></div>
-
-Tamago-En主打日式鸡蛋料理，严选从日本冲绳直接进口的新鲜鸡蛋，蛋黄呈诱人的金橙色，也经过紫外线杀菌处理，可安心生食。
-
-品牌当年率先在本地推出生鸡蛋拌饭Tamago Kake Gohan的日本经典吃法，简单以生鸡蛋、酱油搭配白饭，深受识货食客喜爱，但这道招牌料理在上一轮菜单更新时下架。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_tamago-en4.jpg%3Fitok%3DdMrZpVrr&q=75"></div>
-
-餐厅也曾引进多款日本人气甜点，包括舒芙蕾松饼和炸三明治。
-
-Tamago-En此次结业与商场即将展开的翻新工程有关，但发言人向本地媒体透露，若商场翻新后能觅得理想店面，品牌有意回归。
-
-標籤：Tamago-En
 
 
 ---
@@ -3015,6 +3099,8 @@ Tamago-En此次结业与商场即将展开的翻新工程有关，但发言人�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3078,6 +3164,8 @@ Tory Burch 2027羊年系列融入羊剪绒、红色服饰与包款，并推出�
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_sandra-ng.jpg%3Fitok%3D59ysoF82&q=75"></div><p align="center"><em>（图：Tory Burch）</em></p>
@@ -3125,6 +3213,8 @@ Tory Burch 2027羊年系列融入羊剪绒、红色服饰与包款，并推出�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
@@ -3176,6 +3266,8 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_ai-dramas-empty-hengdian-as-80-percent-of-actors-face-job-loss.jpeg%3Fitok%3D1T-sYJEz&q=75"></div><p align="center"><em>横店昔日的热闹已不复存。（图：互联网）</em></p>
 
 （综合讯）中国影视行业近年持续低迷，电影市场、电视剧制作量双双下滑，昔日被视为演员造梦地的横店影视城，如今也传出剧组大幅减少进驻，甚至出现无戏可拍的情况。业内人士更担忧，未来可能有近八成演员失去工作机会。
@@ -3207,6 +3299,8 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
@@ -3250,6 +3344,8 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_myboyfriendisablackcat.jpg%3Fitok%3DbtsSAzzD&q=75"></div><p align="center"><em>（图：堂堂映画）</em></p>
 
 新加坡原创故事以韩语走向国际！本地制作公司堂堂映画推出首部AI短剧《我的男友是黑猫》（My Boyfriend Is a Black Cat），全剧共40集，将于2027年1月在短剧平台NetShort全球首播。
@@ -3289,6 +3385,8 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div><p align="center"><em>昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3366,6 +3464,8 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_music_mariah-carey-christmas_song-wins-copyright-lawsuit.jpeg%3Fitok%3DwafvEhQU&q=75"></div>
 
 （综合讯）每逢圣诞节，Mariah Carey的经典歌曲“All I Want For Christmas Is You”几乎无处不在。这首发行超过30年的圣诞神曲，不仅让她稳坐“圣诞女王”宝座，近日更传来胜诉消息。
@@ -3380,11 +3480,53 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 
 
 ---
+### 曾在全岛开设13家分店！Tamago-En年末关闭NEX仅存餐厅
+
+*2026-12-29 18:21｜vibes by 8world*
+
+摘要：日本鸡蛋料理专门店Tamago-En位于NEX的最后一家分店将在12月31日结束营业。
+
+Tamago-En于2019年本地创立，首店设在NEX，高峰期曾开到13家分店；这次结业与商场翻新工程有关。
+
+品牌以冲绳进口鸡蛋制作日式鸡蛋料理闻名，也曾售卖生鸡蛋拌饭、舒芙蕾松饼等；发言人表示，若日后觅得合适店面，不排除回归。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div><p align="center"><em>昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_tamago-en-cover.jpg%3Fitok%3DUDnHp3Qo&q=75"></div><p align="center"><em>（图：Tamago-En）</em></p>
+
+在本地经营7年的日本鸡蛋料理专门店Tamago-En即将告别，位于NEX的最后一家分店将在12月31日结束营业！
+
+Tamago-En于本月18日通过官方IG宣布结业消息。帖文写道：“随着NEX即将展开翻新工程，Tamago-En的NEX分店也迎来最后两周的营业时光。一路走来，很开心能为大家献上我们引以为傲的日式鸡蛋料理、暖心丼饭，并与你们一同分享美食带来的点滴幸福。”
+
+Tamago-En由EN Group在2019年于本地创立，首店就设在NEX，全盛时期曾在全岛开设多达13家分店。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_tamago-en2.jpg%3Fitok%3DyKPU08Ps&q=75"></div>
+
+Tamago-En主打日式鸡蛋料理，严选从日本冲绳直接进口的新鲜鸡蛋，蛋黄呈诱人的金橙色，也经过紫外线杀菌处理，可安心生食。
+
+品牌当年率先在本地推出生鸡蛋拌饭Tamago Kake Gohan的日本经典吃法，简单以生鸡蛋、酱油搭配白饭，深受识货食客喜爱，但这道招牌料理在上一轮菜单更新时下架。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_tamago-en4.jpg%3Fitok%3DdMrZpVrr&q=75"></div>
+
+餐厅也曾引进多款日本人气甜点，包括舒芙蕾松饼和炸三明治。
+
+Tamago-En此次结业与商场即将展开的翻新工程有关，但发言人向本地媒体透露，若商场翻新后能觅得理想店面，品牌有意回归。
+
+標籤：Tamago-En
+
+
+---
 ### 食谱：香脆糯米卷
 
 *2026-12-29 11:10｜vibes by 8world*
 
 材料：糯米/300g清水/200ml麻油/1汤匙食用油/3汤匙红葱头（切片）/70g蒜末/35g虾米（泡软）/40g香菇（泡软切丁）/3朵腊肠（切丁）/1条鸡肉（切小丁）/300g白糖/1茶匙胡椒粉/1茶匙五香粉/半茶匙生抽/2茶匙*盐/半茶匙甜酱油/半茶匙芹菜适量（切碎）/适量腐竹皮/适量炸粉浆：糯米粉/40g粘米粉/25g泡打粉/半茶匙清水/100ml将糯米粉、粘米粉和泡打粉放入碗中，慢慢加入清水，搅拌至没有粉粒，形成均匀、略带流动性的粉浆。做法：1. 糯米洗净，用清水浸泡约3小时，沥干水分。2. 加入清水和麻油，放入电饭锅煮熟。煮好后轻轻翻松，让糯米饭稍微散热备用。3. 锅中加入食用油，先放入红葱片和蒜末，以小火炒至香气释放。加入虾米、香菇丁和腊肠丁，继续翻炒，让虾米的鲜香、香菇的菌香和腊肠的油脂香充分融合。最后加入鸡肉丁，炒至表面变色、基本熟透。4. 加入白糖、胡椒粉、五香粉、生抽、盐和甜酱油，充分翻炒，让所有调味料均匀包裹食材。加入芹菜碎，快速拌匀即可。5. 将炒好的馅料倒入糯米饭中，用饭勺轻轻翻拌，让糯米均匀吸收香菇、虾米、腊肠和鸡肉的香味。拌匀后放凉备用。6. 腐竹皮剪成适合的大小，放在干净的工作台上。如果使用干腐竹皮，可稍微喷湿或用湿布轻轻覆盖，使它变得柔软，方便包裹。7. 取适量糯米馅放在腐竹皮上，整理成长条形，将两侧向内折，再慢慢卷起，收口处压紧。8. 锅中倒入适量食用油，加热至170°C。将糯米卷均匀裹上一层薄薄粉浆，轻轻放入油锅。保持中小火，炸至外皮呈现金黄色、表面酥脆即可捞起。放在沥油架上沥干多余油分，即成。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div><p align="center"><em>昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_food_crispy-glutinous-rice-rolls-recipe.jpeg%3Fitok%3DqiTZkoNs&q=75"></div>
 
@@ -3418,6 +3560,8 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_thesoundsfromculturalrelics_01.jpeg%3Fitok%3DNMlTI74O&q=75"></div><p align="center"><em>（图：香港天籁敦煌乐团）</em></p>
 
 千年文物也能“发声”！香港天籁敦煌乐团将于2027年1月9日登陆新加坡滨海艺术中心的新电信水滨剧院，呈献博物馆系列《来自文物的声音》音乐会，通过音乐与影像，带领观众探索中华文化瑰宝，感受跨越千年的艺术魅力。
@@ -3447,6 +3591,8 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 ### 新年要旺！慧戒师傅分析2027羊年运程
 
 *2026-12-14 15:23｜vibes by 8world*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div><p align="center"><em>昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F01%2F06%2Flogo_huimaster_2_0.png%3Fitok%3DhiD6NrqL&q=75"></div>
 
@@ -3664,6 +3810,8 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div><p align="center"><em>昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming1a.jpg%3Fitok%3Dt9M7ZWFM&q=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming2.jpg%3Fitok%3DdN-v8j02&q=75"></div><p align="center"><em>杨明目前在演艺工作与餐饮事业之间两边奔波。（图：李宛纹）</em></p>
@@ -3725,6 +3873,8 @@ Sunway Puteri Hills主打户外体验，可看海边灯饰、扭蛋屋，集齐3
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox03.jpg%3Fitok%3DNeGeNRwS&q=35"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
 
@@ -3808,7 +3958,9 @@ RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可
 
 丈夫疏于看顾致3岁儿子溺毙，网红揭婚姻现况
 
-郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！
+昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -3821,121 +3973,3 @@ RTS Operations今天（22日）发文告说，票价按出发国家的货币收�
 RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5分钟，不需要提前订票或划位。你可以选择在自动闸门直接付费，或通过RTS Link应用程式和网站购票，也可以在车站的售票机买票。
 
 標籤：新柔地铁、RTS Link
-
-
----
-### 歌手艾薇想当打女，霸气喊话：钱少没关系，我一定接！
-
-*2026-12-18 10:46｜林家豪*
-
-摘要：艾薇在音乐上已尝试多种风格，现阶段想跨界拍戏，尤其想挑战卧底、杀手或警察等动作角色，直言即使片酬不高也愿意接演。
-
-艾薇希望有机会与王识贤合作，饰演对方女儿，连台语剧也愿意尝试，继续朝武打女星梦迈进。
-
-艾薇与小3岁的吳霏感情稳定，并组成“iF”一起发展音乐；两人经历磨合后合作更顺，也暂时不急着结婚。
-
-谈到老板邱锋泽，艾薇形容对方私下比荧幕上更放得开，像哥哥般没有距离感，也很愿意支持和倾听旗下艺人。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_01.jpg%3Fitok%3D1pqCqEQu&q=75"></div><p align="center"><em>（图：艾薇IG）</em></p>
-
-在台湾发展演艺事业的马来西亚女歌手艾薇，不只拥有爆发力十足的唱功，还有一个武打女星梦！她自认身手不凡，渴望跨界挑战动作戏。
-
-艾薇接受vibes专访时透露，从R&B、抒情歌曲到摇滚及唱跳，她已尝试过多种音乐风格，现阶段更希望在音乐之外寻求突破，尤其钟情动作戏，想挑战卧底、杀手或警察等角色。
-
-艾薇对自己的身手相当有信心，更迫不及待想一圆武打女星梦，直言只要有机会出演动作戏，即使片酬不高也愿意接演。她更主动向影视圈喊话：“钱少没关系，我一定接！有人要找我拍戏吗？我很厉害打的哦！”
-
-艾薇还有一个演戏心愿，就是与台湾演员王识贤合作，饰演对方的女儿，甚至不介意挑战台语剧。王识贤早前担任她的演唱会嘉宾，两人曾在台上演出一小段戏，让她过足戏瘾。
-
-“这样就圆了我自己的梦，也圆了我爸爸的梦。但我相信吸引力法则，我一直想、一直想，我觉得有一天一定会成功的。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_02.jpg%3Fitok%3DZQAEkbyW&q=75"></div>
-
-艾薇与小3岁的男友吳霏交往多年，感情始终甜蜜，两人更从情侣变成音乐搭档，组成双人组合“iF”，携手在音乐路上探索更多可能性。
-
-艾薇透露，他和吳霏都是射手座，性格直接又有主见，早在组成组合之前，平时就难免发生争执。
-
-两人没有固定由谁先让步，而是视情况而定。“看那个事情谁错，如果我错的话，我就说对不起；他错的话，他就说对不起。但我比较少错，哈哈！”
-
-虽然交往多年，但艾薇笑称两人还没有“老夫老妻”的感觉，成为工作伙伴后，反而发现彼此还有不少需要磨合的地方。
-
-艾薇坦言，两人在组合成立初期经历了一个月的磨合期，尤其在工作节奏和沟通方式上有所不同。
-
-她自认个性较急，想到什么就会立即提出，希望对方尽快执行，吳霏则需要一些时间消化和思考。为了让合作更加顺利，两人都愿意为对方作出调整，而这段磨合过程也让彼此的感情进一步升温。
-
-尽管感情稳定，两人现阶段并不急于步入人生的下一阶段。艾薇透露，成家可能还需要等上几年，笑言：“因为吳霏小我3岁啦，他还很年轻，是千禧年出生的。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_03.jpg%3Fitok%3D7JLpgcQK&q=75"></div>
-
-艾薇与身为老板的本地歌手邱锋泽私交甚笃。她形容，尽管对方是乐坛大前辈，却从未让她感到有距离感。“其实我们跟锋泽哥的相处不像跟老板的相处，比较像是一个哥哥。”
-
-她更爆料：“他私底下比在荧幕上疯很多，是一个很疯狂的人，但可能一般人看不出来。他要跟你非常熟悉、关系很亲近，才会展现自己幼稚的一面。”
-
-艾薇也大赞邱锋泽是个十分支持旗下艺人的老板，不仅给予艺人支持，也愿意认真聆听大家的想法和需求。
-
-標籤：艾薇、Ivy Lee
-
-
----
-### 13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己
-
-*2026-12-09 12:15｜陈秋如*
-
-摘要：本地cosplayer Akairi拥有超过15年经验，这次以亲手制作的初音未来造型受访。她因喜爱角色背后的音乐与创作文化，持续投入cosplay。
-
-Akairi 13岁开始接触cosplay，初期曾担心被路人嘲笑、偷拍，家人也有顾虑；但随着经验累积，她逐渐建立自信，也获得家人理解与支持。
-
-Akairi曾向民众俱乐部的阿姨学习缝纫，挑战自制服装与道具，并乐在其中。她也指出网购普及后，更多人更容易入门cosplay。
-
-Akairi鼓励想尝试的人“Just do it”，可先从喜欢的角色和基础装扮开始，重点是勇敢跨出第一步，享受兴趣带来的快乐。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_01.jpg%3Fitok%3DsDsk4NF0&q=75"></div>
-
-Cosplay – 角色扮演，是动漫或游戏迷将对角色的热爱化为现实的一种方式。他们的出现总引来好奇的眼光：试想在平日沉闷的环境中，突然出现一位跨次元、从2D世界走入3D世界的角色，是不是相当惊喜呢？而在这兴趣背后，是一群默默为爱发电的人。即将于本周亮相Game On, Dreamers!（G.O.D）的本地cosplayer Akairi向vibes分享，自己如何从cosplay找到自信。
-
-顶着一头重约1.2kg的绿色双马尾假发，穿上亲手缝制的兔子服装，拥有超过15年cosplay经验的Akairi，为这次访问化身为自己最喜欢的角色初音未来（Hatsune Miku）。
-
-初音未来是Crypton以Yamaha的VOCALOID语音合成引擎为基础，所开发的虚拟歌手。她能代替真人歌手演唱，协助音乐人在创作时将自行编写的旋律和歌词转化为歌声。苍绿色的双马尾是她最具辨识度的标志。
-
-Akairi喜欢初音未来，不仅因为她的音乐，更因为世界各地有无数音乐人和画家为她创作歌曲、画作及服装。这份来自不同创作者的热爱深深打动了Akairi。
-
-Akairi从13岁开始接触日本动漫，她在好友的介绍和陪伴下踏入cosplay的世界，第一次扮演的是日本动漫《家庭教师 HITMAN REBORN!》中的一名男性角色。为了还原角色复杂的棕色发型，她用上了大量定型喷雾和发胶。虽然觉得过程十分有趣，但第一次装扮成动漫角色出门时，她的心情却难免忐忑。
-
-Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网，引来他人的议论。另外，家人起初对她的兴趣也有所顾虑，认为年纪尚轻的她应该将更多心思放在学业上。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_02.jpg%3Fitok%3DPFdNtvWm&q=75"></div>
-
-不过随着cosplay经验的累积，她逐渐学会不过于在意别人的看法，“我又没有做什么错事或者违法的事情……如果他们想讲，就让他们讲吧”。家人的态度也随着时间推移逐渐改变。她透露之前飞往沙特阿拉伯参加比赛，自己为了准备比赛道具把家里弄得乱七八糟，但家人也愿意包容，以自己的方式默默支持她追求兴趣。
-
-对Akairi而言，cosplay不仅是穿上喜欢的角色服装，更是一个发挥创意、挑战自己的过程。她回忆起到民众俱乐部向年长的阿姨们学习缝纫的过程，原本教她制作裙子、裤子和普通衬衫的阿姨们，在看到她想制作的动漫角色服装时，也不禁对那些特别的设计感到新奇。
-
-她曾亲手制作一件缀满大型花朵的蓬蓬裙，其中约一半的花朵都是她用纸张或布料制作的。由于裙子的底部采用铁丝搭建结构，加上服装造型特别，她甚至需要两个人协助才能穿上。尽管制作过程充满挑战，她却乐在其中。
-
-拥有超过15年cosplay经验的Akairi，也见证了这个兴趣圈子的变化。她指出以前电商仍未普及，许多cosplayer需要自己制作服装，或请裁缝代劳，再自行修改钮扣、领子等细节。但如今无论是假发、服装还是道具，都能轻易在网上买到，让更多有兴趣的人能够踏入这个世界。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_03.jpg%3Fitok%3DwDIZb7Ze&q=65"></div>
-
-在动漫展上，她经常看到其他cosplayer用心装扮自己喜欢的角色，并与志同道合的人交流，分享对动漫、游戏和角色的喜爱。对于越来越多人加入这个行列，她乐见其成。
-
-对于那些想尝试Cosplay，却因为害羞或缺乏自信而迟迟不敢行动的人，Akairi给出的建议很简单：Just do it。
-
-她认为最重要的是勇敢踏出第一步，接下来的事情便会慢慢变得自然。初学者不必一开始就挑战复杂的服装制作，可以先选一个自己喜欢的角色，购买假发和服装，再逐步尝试。当真正穿上喜欢的角色服装时，或许就能体会到其中的乐趣。
-
-从担心被人嘲笑，到如今能够穿着亲手制作的服装出国参赛，Akairi在这些年为cosplay种下一颗颗名为“热爱”的种子，已绽放成绚丽的花朵，让她收获了勇敢做自己的底气。
-
-或许兴趣本该如此：不为迎合他人的眼光，只为忠于自己内心。
-
-日期： 12月11日至13日（Fri-Sun） 时间： 10am – 10pm 地点： 滨海湾金沙会展中心B2 Hall D, E, F 票价： 日间票（10am – 5pm）$35起、夜间票（6pm – 10pm）$20起、全天票$53起、3日通行证$150 官网： www.gameondreamers.com
-
-標籤：Game On、Dreamers!、G.O.D、Akairi

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T01:21:28+00:00</updated>
+  <updated>2026-12-30T02:07:18+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -33,12 +33,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw3dd82971jgo</id>
     <title>Google says cutting-edge AI code stolen in Christmas hack</title>
-    <updated>2026-12-30T01:21:01+00:00</updated>
+    <updated>2026-12-30T02:07:18+00:00</updated>
     <content type="html"><![CDATA[<p>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo"/>
     <summary>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.</summary>
-    <published>2026-12-30T01:21:01+00:00</published>
+    <published>2026-12-30T02:07:18+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o</id>
@@ -71,14 +71,14 @@
     <published>2026-12-29T23:45:50+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo</id>
-    <title>Harry Potter series reaches 46.8m global viewers, HBO owners say</title>
-    <updated>2026-12-29T11:27:13+00:00</updated>
-    <content type="html"><![CDATA[<p>The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.
+    <id>https://www.bbc.co.uk/news/articles/cry88nx8y7nqo</id>
+    <title>Newly released government files show concerns over George Best's funeral funding</title>
+    <updated>2026-12-30T01:20:21+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo"/>
-    <summary>The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.</summary>
-    <published>2026-12-29T11:27:13+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cry88nx8y7nqo"/>
+    <summary>BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.</summary>
+    <published>2026-12-30T01:20:21+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1dd4z990keo</id>
@@ -89,6 +89,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cm1dd4z990keo"/>
     <summary>Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.</summary>
     <published>2026-12-29T22:12:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo</id>
+    <title>Harry Potter series reaches 46.8m global viewers, HBO owners say</title>
+    <updated>2026-12-29T11:27:13+00:00</updated>
+    <content type="html"><![CDATA[<p>The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo"/>
+    <summary>The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.</summary>
+    <published>2026-12-29T11:27:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crd6653ew5eno</id>
@@ -109,16 +119,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"/>
     <summary>After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.</summary>
     <published>2026-12-29T23:46:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o</id>
-    <title>Eleven-year-old becomes Mongolia's top Buddhist leader</title>
-    <updated>2026-12-29T17:54:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o"/>
-    <summary>The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.</summary>
-    <published>2026-12-29T17:54:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckg55yr1yv29o</id>
@@ -241,6 +241,16 @@
     <published>2026-12-29T01:44:59+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o</id>
+    <title>Eleven-year-old becomes Mongolia's top Buddhist leader</title>
+    <updated>2026-12-30T02:07:07+00:00</updated>
+    <content type="html"><![CDATA[<p>The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o"/>
+    <summary>The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.</summary>
+    <published>2026-12-30T02:07:07+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cr2kkgql1k2do</id>
     <title>Billionaire's staff cottages plans branded 'feudal'</title>
     <updated>2026-12-29T17:03:23+00:00</updated>
@@ -299,16 +309,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cq7778nxlre4o"/>
     <summary>The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.</summary>
     <published>2026-12-29T11:19:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjx2rvxr6969o</id>
-    <title>Childhood neighbours from Fife reunite by 'sheer chance' as England shinty captains</title>
-    <updated>2026-12-29T22:49:40+00:00</updated>
-    <content type="html"><![CDATA[<p>Rosie Mulligan and Alistair Abbott played the traditional Scottish sport as children - now they're helping to grow the game down south.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjx2rvxr6969o"/>
-    <summary>Rosie Mulligan and Alistair Abbott played the traditional Scottish sport as children - now they're helping to grow the game down south.</summary>
-    <published>2026-12-29T22:49:40+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>

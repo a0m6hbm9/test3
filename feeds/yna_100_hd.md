@@ -1,3 +1,27 @@
+### 朝鲜最高人民会议调整国家领导班子
+
+*2026-12-30 10:47｜全寅庆*
+
+韩联社首尔12月30日电 据朝中社30日报道，朝鲜于28日至29日在平壤召开 第十五届最高人民会议第二次会议 ，对国家领导班子进行调整。
+
+报道称，会上就组织问题进行讨论，并补选议员朱昌日为朝鲜国务委员会副委员长，补选赵甬元、朴正天、李景哲、闵承哲、金成基为国务委员会委员。朱昌日在本月18日至21日举行的劳动党第九届中央委员会第三次全会上获得最高人民会议常任委员会委员长提名，并在此次最高人民会议上正式获选，同时获任最高人民会议议长。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123001830004200_P4.jpg&q=75"></div>
+
+据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+
+国务委员会委员长金正恩的心腹、劳动党中央书记赵甬元在此次会议上获选国务委员会委员。他在今年3月举行的最高人民会议上获选最高人民会议常任委员会委员长、国务委员会第一副委员长，但于6月重返党中央书记一职，并担任组织指导部长。他在党内的职位保持不变，但在国务委员会的地位由原先的第一副委员长调整为委员。
+
+中央军事委员会副委员长朴正天也恢复国务委员会委员职位。他曾在今年2月召开的劳动党九大上被免去党中央政治局委员、书记职位，且未获选中央军事委员会副委员长，引发退居二线的猜测。但他于8月恢复中央军委副委员长职位，在劳动党九届三中全会上被列为政治局常务委员会委员，并获任党书记兼军政指导部长，此次再次进入国务委员会，成为在党政军三大领域都拥有影响力的核心人物。
+
+国务委员会是2016年新设立的最高决策机构，取代原国防委员会，负责审议决定经济、社会、外交、安全、统一等对内、对外事务相关的重大事项。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123001740004200_P4.jpg&q=75"></div>
+
+据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行。图为最高人民会议常委会委员长朱昌日29日在会上致闭幕词。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+
+
+---
 ### 统计：韩国2025年女性就业率逾55%
 
 *2026-12-30 10:07｜边龙珠*
@@ -364,18 +388,6 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 
 ---
-### 韩最高院长曹喜大弹劾审判首次庭前会议举行
-
-*2026-12-29 15:24｜全寅庆*
-
-韩联社首尔12月29日电 韩国大法院（最高法院）院长曹喜大弹劾审判首次庭前会议29日举行。
-
-国会弹劾检控团和曹喜大的代理律师团当天下午出席在宪法裁判所（宪法法院）举行的庭前会议。这是控辩双方自弹劾审判程序启动以来首次相见。检控团和律师团全部成员均出庭，检控委员和曹喜大本人则缺席。
-
-据预计，会上将就主要争议焦点、证据、法理、审判日程安排等进行讨论。（完）
-
-
----
 ### 韩政府：将与美方协商签署涉军用核材料协议
 
 *2026-12-29 14:20｜全寅庆*
@@ -391,6 +403,8 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F05%2F26%2FPYH2026052614110001300_P4.jpg&q=75"></div>
 
 资料图片：5月26日，在庆尚南道昌原市，韩国总统李在明出席未来国防战略委员会第一次会议，并听取有关核动力潜艇研发计划的报告。 韩联社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
 
 
 ---
@@ -426,6 +440,8 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
+
 
 ---
 ### 韩宪院现有审判庭将审理最高院长弹劾案 无法官回避
@@ -441,6 +457,8 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003300881_01_i_P4.jpg&q=75"></div>
 
 12月28日，在宪法法院前，警力正在执勤。 韩联社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
 
 
 ---
@@ -461,6 +479,12 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122813620001300_P4.jpg&q=75"></div>
 
 12月28日，在中央政府果川办公楼，检察总长人选推荐委员会委员长文武一发言。 韩联社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002380088100_P2.jpg&q=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
 
 
 ---
@@ -485,6 +509,8 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003000881_01_i_P4.jpg&q=75"></div>
 
 12月28日，任雄淳（右）发文介绍与美国驻韩大使米歇尔·斯蒂尔会见情况。 任雄淳社交平台X账号截图（图片严禁转载复制）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
 
 
 ---
@@ -518,6 +544,8 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 资料图片：当地时间12月19日，在美国佛罗里达州瓦科达哈契湿地公园，韩国总统李在明与随行记者团座谈。 韩联社
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
+
 
 ---
 ### 李在明向外长等新任部长颁发任命书
@@ -538,6 +566,8 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 12月28日，在青瓦台，韩国总统李在明（左）向国情院院长康锦实颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
+
 
 ---
 ### 李在明发文驳斥在野党所谓“独裁宣言”指责
@@ -553,6 +583,10 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 李在明就前一日的言论解释称，职权是赋予公职人员的基本权力。当公共利益与私人利益发生冲突时，若缺乏站在国民立场上进行协调和落实的力量，即没有相应职权，任何矛盾和社会问题都将无法得到解决。他还表示，应先通过讨论和协商缩小分歧，若未能弥合分歧，主管部门公职人员就应行使职权、承担责任，这是公职人员的职责所在。
 
 对于公共机构迁往地方的问题，李在明表示，充分理解相关机构员工反对迁址，但配合落实国家均衡发展政策，也是公职人员应尽的责任。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228000600881_03_i_P4.jpg&q=75"></div><p align="center"><em>李在明贴文 李在明X账号截图</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
 
 
 ---
@@ -604,6 +638,8 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 当地时间12月24日，美国国务院发布新闻稿称，韩美外长日前通电话。 美国国务院资料截图（图片严禁转载复制）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
+
 
 ---
 ### 李在明召开对美事宜会议 或商讨李特会后续措施
@@ -622,6 +658,8 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 资料图片：12月24日，在青瓦台，李在明举行首席秘书和辅佐官会议。 韩联社
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
+
 
 ---
 ### 李在明呼吁公共机构配合地方迁移计划
@@ -639,6 +677,8 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122410810001300_P4.jpg&q=75"></div>
 
 12月24日，李在明在青瓦台主持召开首席秘书和辅佐官会议。 韩联社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
 
 
 ---
@@ -670,6 +710,8 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 据朝中社12月28日报道，纪念朝鲜民主主义人民共和国宪法节升国旗仪式暨中央宣誓大会前一日在平壤议事堂举行，国务委员会委员长金正恩出席。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
+
 
 ---
 ### 朝媒在金正日纪录片中删除“统一”表述
@@ -692,6 +734,8 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 分析认为，此举主要反映了朝鲜摒弃统一路线，将韩朝关系定性为“敌对的两个国家”关系的政策基调。朝鲜国务委员会委员长金正恩于2023年底宣布“朝韩是正在交战的两个国家”后，朝鲜在宪法和党章党规中都删除“统一”“民族团结”“南朝鲜”相关内容。本月17日，金正恩为金正日去世15周年中央追悼大会上致掉词时也未提及“韩朝统一”。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
+
 
 ---
 ### 朝鲜去年经济增速保三 韩朝GDP相差56倍
@@ -713,6 +757,8 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 粮食产量同比增长2.3%，为489万吨，较韩国多出75万吨。其中大米产量同比增长4.5%，达225万吨，为韩国的63.5%水平。
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
 
 
 ---
@@ -744,6 +790,8 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229002100881_02_i_P4.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
+
 
 ---
 ### 韩企农心在上海虹桥祥源希尔顿打造辛拉面体验区
@@ -768,6 +816,12 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002380088100_P2.jpg&q=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
+
 
 ---
 ### 股市开盘：KOSDAQ▲3.83
@@ -775,6 +829,8 @@ KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 *2026-12-29 09:01｜中文新闻组*
 
 KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
 
 
 ---
@@ -784,6 +840,8 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
+
 
 ---
 ### 股市收盘：KOSPI▼107.34
@@ -791,6 +849,8 @@ KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 *2026-12-28 15:33｜中文新闻组*
 
 KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
 
 
 ---
@@ -808,6 +868,12 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 KOSPI开盘报5173.20点，较前一交易日下跌73.23点。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002380088100_P2.jpg&q=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
+
 
 ---
 ### 股市开盘：KOSDAQ▼6.82
@@ -815,6 +881,8 @@ KOSPI开盘报5173.20点，较前一交易日下跌73.23点。
 *2026-12-28 09:01｜中文新闻组*
 
 KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
 
 
 ---
@@ -858,6 +926,8 @@ SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（�
 
 KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
+
 
 ---
 ### 股市收盘:KOSPI▲22.99
@@ -866,6 +936,8 @@ KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 
 KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
+
 
 ---
 ### 15：30外汇汇率:1美元=1335.4韩元
@@ -873,6 +945,18 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 *2026-12-24 15:33｜中文新闻组*
 
 韩元对美元汇率报1335.4，较前一交易日上升3.5韩元。
+
+
+---
+### 韩最高院长曹喜大弹劾审判首次庭前会议举行
+
+*2026-12-29 15:24｜全寅庆*
+
+韩联社首尔12月29日电 韩国大法院（最高法院）院长曹喜大弹劾审判首次庭前会议29日举行。
+
+国会弹劾检控团和曹喜大的代理律师团当天下午出席在宪法裁判所（宪法法院）举行的庭前会议。这是控辩双方自弹劾审判程序启动以来首次相见。检控团和律师团全部成员均出庭，检控委员和曹喜大本人则缺席。
+
+据预计，会上将就主要争议焦点、证据、法理、审判日程安排等进行讨论。（完）
 
 
 ---
@@ -896,6 +980,8 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 2024年12月29日，从泰国曼谷起飞的韩国济州航空7C2216号航班在务安机场降落时坠毁，造成179人遇难。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
+
 
 ---
 ### 韩国49所高校学生通过决议谴责弹劾最高院长
@@ -915,6 +1001,8 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122902030006200_P4.jpg&q=75"></div>
 
 12月29日凌晨，江原大学学生大会在该校春川校区举行。 韩联社/江原大学供图（图片严禁转载复制）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
 
 
 ---
@@ -959,6 +1047,8 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 2026年12月22日韩国主要报纸头条新闻
 
 2026年12月21日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
 
 2026年12月29日韩国主要报纸头条新闻
 
@@ -1010,6 +1100,8 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 2024年 一架从泰国曼谷出发的济州航空7C2216航班在全罗南道务安国际机场着陆时脱离跑道并撞向机场围墙，造成179人遇难，仅2人幸存。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
+
 
 ---
 ### 2026年12月28日韩联社要闻简报
@@ -1033,6 +1125,8 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228002800881_01_i_P4.jpg&q=75"></div>
 
 12月26日晚，在首尔中区的东国大学校园，学生们举行学生大会，就反对弹劾曹喜大的决议进行表决。 韩联社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
 
 
 ---
@@ -1072,6 +1166,8 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 本月23日，多所高校学生会组成的“维护民主宪政秩序全国高校学生会共同行动”在首尔新村举行大规模集会，并游行前往国会，谴责国会弹劾大法院院长。27日，来自各地的中学生也在国会前举行集会，之后经由最大在野党国民力量党部大楼游行至执政党共同民主党党部大楼，敦促驳回弹劾。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
+
 
 ---
 ### 2026年12月28日韩国主要报纸头条新闻
@@ -1101,6 +1197,8 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 2026年12月21日韩国主要报纸头条新闻
 
 2026年12月18日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
 
 2026年12月28日韩国主要报纸头条新闻
 
@@ -1144,6 +1242,12 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 2023年 韩国与海湾阿拉伯国家合作委员会签署自由贸易协定（FTA）。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002380088100_P2.jpg&q=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
+
 
 ---
 ### 韩国青少年集会游行谴责国会弹劾最高院院长
@@ -1169,6 +1273,8 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 截至当天，以高丽大学为起点，中央大学、釜山大学、延世大学、西江大学、首尔大学、梨花女子大学、庆熙大学和檀国大学等全国22所高校陆续举行学生大会，表决通过关于谴责国会弹劾大法院院长的决议。本月23日，多所高校学生会组成的“维护民主宪政秩序全国高校学生会共同行动”在首尔新村举行大规模集会，并游行前往国会。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000600881_01_i_P4.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
 
 
 ---

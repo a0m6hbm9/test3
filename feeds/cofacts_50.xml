@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-30T01:09:39.505000+00:00</updated>
+  <updated>2026-12-30T02:14:26.236000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,34 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/3fjccovrhthep</id>
+    <title>敬老計程車專線每趟扣敬老卡85點(55688)</title>
+    <updated>2026-12-30T02:14:26.236000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>凱旋大都會55178〔手機55178〕。(電話 077241111)。
+</p>
+<p>新形象車隊(073156666)(073159999) 。
+</p>
+<p>興旺車隊  (077533333)  (0800-230-099) 。
+</p>
+<p>天龍車隊  (07767-6666)
+</p>
+<p>澄清湖。  (077772222)
+</p>
+<p>夏威夷。  (07-7777777)
+</p>
+<p>倫永車隊。(073708888)
+</p>
+<p>福倫車隊  (024128333)
+</p>]]></content>
+    <link href="https://cofacts.tw/article/3fjccovrhthep"/>
+    <summary>敬老計程車專線每趟扣敬老卡85點(55688)</summary>
+    <published>2026-12-30T02:14:26.236000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/8jp-xKIBEY7yIwhp4j5c</id>
     <title>台灣網路視窗</title>
@@ -2079,18 +2107,5 @@
     <link href="https://cofacts.tw/article/1zpgvaIBEY7yIwhpKTKT"/>
     <summary>*</summary>
     <published>2026-12-28T15:58:45.640000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1eqcrx1fugnwm</id>
-    <title><![CDATA[https://www.chinatimes.com/realtimenews/20261228001870-260405?from=CTfans&utm_so…]]></title>
-    <updated>2026-12-28T15:53:09.720000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.chinatimes.com/realtimenews/20261228001870-260405?from=CTfans&utm_source=facebook&utm_medium=social&utm_campaign=picrss
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1eqcrx1fugnwm"/>
-    <summary><![CDATA[https://www.chinatimes.com/realtimenews/20261228001870-260405?from=CTfans&utm_source=facebook&utm_medium=social&utm_campaign=picrss]]></summary>
-    <published>2026-12-28T15:53:09.720000+00:00</published>
   </entry>
 </feed>

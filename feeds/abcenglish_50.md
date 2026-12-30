@@ -1,3 +1,23 @@
+### Family rescued after kayaks capsize in rough waters
+
+*2026-12-30 01:59*
+
+A family of four has been rescued by police after drifting kilometres out to sea on Tuesday, with a local boatie describing how rough conditions hampered efforts to help.
+
+標籤：Marine Incidents、Police、Safety
+
+
+---
+### Prosecutor casts doubt on Elizabeth Holmes's fraud appeal
+
+*2026-12-30 01:51*
+
+Holmes was convicted in 2022 of defrauding investors with false claims of what her blood-testing startup could achieve and is serving a 10-year sentence in Texas.
+
+標籤：Courts、Consumer Protection、Company News
+
+
+---
 ### Australian champion heading to US bronc bucking bonanza
 
 *2026-12-30 01:02｜Jessica D'Souza*
@@ -223,23 +243,3 @@ A mine operator repeatedly ignored warnings about hazardous conditions before a 
 The US's military action against Cuba, its most significant in decades, began in January, with an attack on an entirely different country.
 
 標籤：Unrest, Conflict and War、World Politics
-
-
----
-### How to save on your insurance in 2027
-
-*2026-12-29 18:49｜Jessica Irvine*
-
-Annual insurance premiums have skyrocketed 55 per cent since the onset of COVID, making them one of the fastest-rising household expenses.
-
-標籤：Cost of Living、Personal Finance
-
-
----
-### Failed climate goals overshadow transformation in the backstreets of the world
-
-*2026-12-29 18:47*
-
-Glaciers collapsed, fuel prices surged and the world was set to overshoot 1.5 degrees of warming. But as the use of EVs and batteries surged, the energy transition went mainstream in 2026.
-
-標籤：Global Warming、Extreme Weather Events、Electric Vehicles
