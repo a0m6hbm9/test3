@@ -306,7 +306,7 @@ Musk gestures at SpaceX Starbase in Brownsville, Texas REUTERS - Adrees Latif
 
 *2026-12-30 02:03｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
 
 （法新社首尔30日电） 根据北韩中央通信社（KCNA）今天报导，北韩领导人金正恩虽严词批评美国攻击古巴，称此举严重侵犯主权，但他同时也强调，自己与美国总统川普（Donald Trump）的私人关系依然「极佳」。
 
@@ -402,7 +402,7 @@ NASA表示：「在关闭设备时，团队优先确保维生系统、关键电�
 
 *2026-12-29 17:32｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
 
 （法新社伦敦29日电） 投资人持续注意美国28日空袭古巴首都哈瓦那军事设施后的局势演变，欧洲股市主要指数在跨年假期前夕交易冷清，今天收盘互有涨跌。
 

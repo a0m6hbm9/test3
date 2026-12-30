@@ -1000,7 +1000,7 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 前皇家騎警成員邁克爾（William Majcher）被指控代表中國政府行事，為誘導移居加拿大的房地產大亨到中國投案而作相關準備，案件周一在卑詩省最高法院開審。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Feric-espion-chinois-canada-australie-spy-china.png&q=75"></div><p align="center"><em>化名埃里克（Eric）的前特工。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/eric-espion-chinois-canada-australie-spy-china.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>化名埃里克（Eric）的前特工。</em></p>
 
 化名埃里克（Eric）的前特工，揭露中國秘密警察讓異見者噤聲的手法。 照片：Radio-Canada / Daniel Hartley-Allen
 
@@ -1050,7 +1050,7 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 加拿大皇家騎警（RCMP）結束了對蒙特利爾地區涉嫌設立中國 秘密警務站 的調查，并表示不建議提出任何刑事指控。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftibet-manifestation-toronto-soulevement-60-ans.jpg&q=75"></div><p align="center"><em>數百名示威者在悼念西藏維權人士。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/tibet-manifestation-toronto-soulevement-60-ans.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>數百名示威者在悼念西藏維權人士。</em></p>
 
 2019年，數百名示威者在多倫多悼念犧牲的西藏維權人士。 照片：Radio-Canada / James Morrison
 
@@ -1114,7 +1114,7 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 外國干預加拿大選舉調查委員會今日突然公布，臨時批準加入兩名身分不公開的證人。據悉兩名證人有第一手資料，指證中國政府如何與加拿大華人社團組織及華人政客合作及對他們加以利用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcyber-security-threats-hacker-securite-menace-cybermenace.JPG&q=75"></div><p align="center"><em>一對手在鍵盤上打字。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/cyber-security-threats-hacker-securite-menace-cybermenace.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>一對手在鍵盤上打字。</em></p>
 
 加拿大通信安全局稱，至少20個政府相關網絡遭到中國黑客的入侵。 照片：The Canadian Press / Graeme Roy
 
@@ -1174,7 +1174,7 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 加拿大廣播監管機構加拿大廣播電視和電信委員會（CRTC）的執行主任肖特利弗（Scott Shortliffe）周二表示，目前就中國政府對加拿大中文媒體的影響所做的調查為CRTC提供了新的信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fstephane-perrault-directeur-general-elections-canada.JPG&q=75"></div><p align="center"><em>加拿大首席選舉官佩羅（Stéphane Perrault）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/stephane-perrault-directeur-general-elections-canada.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>加拿大首席選舉官佩羅（Stéphane Perrault）。</em></p>
 
 加拿大首席選舉官佩羅（Stéphane Perrault）稱，無法完全杜絕外國資金流入選舉，以圖干預選舉結果的行為。 照片：The Canadian Press / Adrian Wyld
 
@@ -1388,7 +1388,7 @@ Former Conservative MP Kenny Chiu reads through former governor general David Jo
 
 加拿大安全情報局（CSIS）曾于2019年向加拿大選舉局指出，可能有外國勢力干預當河谷北部（Don Valley North）選區的提名競選。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmehmet-tohti-ingerence-commission-ouighours-grace-dai-wollensak-yuriy-novodvorskiy-hamed-esmailion.PNG&q=75"></div><p align="center"><em>伊朗籍加拿大人埃斯梅利昂(Hamed Esmailion)，加拿大法輪大法協會沃倫薩克（Grace Dai Wollensak），維吾爾維權項目總干事土赫提（Mehmet Tohti）及俄羅斯加拿大民主聯盟的諾沃德沃爾斯基（Yuriy Novodvorskiy）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mehmet-tohti-ingerence-commission-ouighours-grace-dai-wollensak-yuriy-novodvorskiy-hamed-esmailion.PNG?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗籍加拿大人埃斯梅利昂(Hamed Esmailion)，加拿大法輪大法協會沃倫薩克（Grace Dai Wollensak），維吾爾維權項目總干事土赫提（Mehmet Tohti）及俄羅斯加拿大民主聯盟的諾沃德沃爾斯基（Yuriy Novodvorskiy）。</em></p>
 
 左起，伊朗籍加拿大人埃斯梅利昂(Hamed Esmailion)，加拿大法輪大法協會沃倫薩克（Grace Dai Wollensak），維吾爾維權項目總干事土赫提（Mehmet Tohti）及俄羅斯加拿大民主聯盟的諾沃德沃爾斯基（Yuriy Novodvorskiy）。 照片：Capture d'écran de Commission sur l'ingérence étrangère
 
@@ -1552,7 +1552,7 @@ Former Conservative MP Kenny Chiu reads through former governor general David Jo
 
 據加拿大安全情報局多份報告顯示，中國是干預加拿大的 首要國家 ，行為對加拿大公民社會，尤其是華裔加拿大人社區產生了 分裂性影響。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdocument-formation-police-sudbury.png&q=75"></div><p align="center"><em>被刪除的文件。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/document-formation-police-sudbury.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>被刪除的文件。</em></p>
 
 政府審查后交到調查委員會的 13份試驗文件，公開版本大部分被刪除。 照片：CBC/Erik White
 
@@ -1642,7 +1642,7 @@ CSIS前副局長瓊斯（Alan Jones）表示，加拿大處理國家安全問題
 
 加拿大安全情報局CSIS建議政府授予其在聯邦政府之外，如向大學、省市地方政府等機構披露情報的權力，此舉將有助打擊外國干涉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmarie-josee-hogue.png&q=75"></div><p align="center"><em>Marie-Josée Hogue.</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/marie-josee-hogue.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Marie-Josée Hogue.</em></p>
 
 Marie-Josée Hogue 照片：Université de Sherbrooke
 
@@ -1658,7 +1658,7 @@ Marie-Josée Hogue 照片：Université de Sherbrooke
 
 由魁北克法官霍格（Marie-Josee Hogue）領導的外國干擾加拿大大選公開聽證會將于明年一月開啟。但多個華裔人權團體對她公布的證人名單中出現了媒體揭露與中國有密切交集的華裔政治人物董晗鵬、陳國治，但卻拒絕了資深中國問題專家和部分人權團體作證，表示失望、震驚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdrapeau-canada-grillage-securite-publique-nationale-strategie-ingerence-etrangere.jpg&q=75"></div><p align="center"><em>加拿大國旗。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/drapeau-canada-grillage-securite-publique-nationale-strategie-ingerence-etrangere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>加拿大國旗。</em></p>
 
 . 照片：Getty Images / iStock/MicroStockHub
 
@@ -1756,7 +1756,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 加拿大退休警官、60歲的威廉.邁克爾（William Majcher），被控為外國實體提供準備以及共謀。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjody-thomas-conseillere-securite-nationale-fonction-publique-canada.JPG&q=75"></div><p align="center"><em>Jody Thomas.</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jody-thomas-conseillere-securite-nationale-fonction-publique-canada.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>Jody Thomas.</em></p>
 
 總理國家安全顧問托馬斯。 照片：La Presse canadienne / Adrian Wyld
 

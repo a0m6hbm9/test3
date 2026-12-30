@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.pts.org.tw/</id>
   <title>公視新聞網 PTS News</title>
-  <updated>2026-12-30T11:17:19+08:00</updated>
+  <updated>2026-12-30T13:06:51+08:00</updated>
   <author>
     <name>公視新聞網 PTS News</name>
   </author>
@@ -11,9 +11,104 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.pts.org.tw.ico</icon>
   <subtitle>公視新聞網 PTS News 自動轉載 ─ 授權：版權屬公共電視文化事業基金會（公視）及公眾</subtitle>
   <entry>
+    <id>https://news.pts.org.tw/article/842295</id>
+    <title>MyData平台估45萬戶個資遭駭 如何查詢自身資料是否外洩？</title>
+    <updated>2026-12-30T12:37:24+08:00</updated>
+    <author>
+      <name>洪詩宸</name>
+    </author>
+    <content type="html"><![CDATA[<p>數發部個人化資料自主運用平台（MyData）發生資安事件，推估約有45.8萬戶的戶籍資料可能遭不當下載或讀取，數發部除於昨（29）日召開記者會致歉外，也從今日起開放民眾查詢自身資料是否受到本次事件影響。MyData平台是什麼？為什麼會被入侵？如何查詢自己的個資是否外洩？
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306396%2Fconversions%2FPIf1QfQ8PgAhSksFs5975nn1YK6ZbGbyiUeIb5Iu-cover_lg.webp&q=75"/>
+</p>
+<p align="center"><em>個人化資料自主運用平台（MyData）發生資安事件，估計有45萬戶個資受影響。（圖／資料照）</em>
+</p>
+<p>MyData是數發部建置的「數位服務個人化資料自主運用平台」，民眾可透過該平台取得政府機關保存的戶籍、個人所得、勞健保與車駕籍等各式個人資料。
+</p>
+<p>除申請資料外，MyData也可用於臨櫃與線上服務申請，例如民眾至機關臨櫃辦理中低收入戶證明等業務時，可透過該平台下載相關文件的對應條碼，將該條碼交給櫃台人員後，櫃台人員就可取得該筆資料辦理後續服務。
+</p>
+<p>線上服務則是讓民眾可授權機關、企業等從Mydata取得個人資料，例如部分銀行業者系統有與MyData進行串接，民眾申辦這些銀行的信用卡、房貸或信貸等服務時，便可授權銀行從MyData調閱個人所得、勞健保與國民身分證等相關個資，無需再自行準備財力證明。
+</p>
+<p>根據數發部說明，「MyData」平台於16日出現系統服務量異常升高情形，研判發生疑似個資外洩情形，除立即採取措施阻斷駭客攻擊外，也立即向資安署等單位通報資安事件。
+</p>
+<p>數發部推測，駭客是以位在美國的IP作為跳板，以AI工具繞過MyData的身分驗證程式，再透過內政部戶籍資料庫與MyData系統的API，取得內政部戶籍與國民身分證資料，並未直接駭入MyData系統或是內政部戶政資料系統。
+</p>
+<p>至於遭駭客繞過的身分驗證程式，今年7月（上線前）、9月與11月都曾做過資安測試，當時皆未發現此次遭入侵弱點，直到12月下旬事件發生後，數發部再度透過另外一套先進AI工具進行檢測，才檢查出相關弱點。
+</p>
+<p>在分析異常連線紀錄後，數發部確認共有45萬8986戶的戶籍資料，可能在此次事件中遭不當下載或讀取。
+</p>
+<p>疑似外流的資料內容為戶籍謄本包含的欄位資料，例如身分證字號等，但不包含信用卡或銀行帳戶、手機號碼、email帳號及社群媒體帳號等相關資料。
+</p>
+<p>數發部MyData平台遭入侵 全台逾45萬戶個資疑似外洩
+</p>
+<p>數發部已於30日上午10時起，開放個人資料查詢服務（ 查詢連結 ），民眾至查詢網頁輸入身分證字號、姓名及生日後，即可確認是否自身資料是否受到本次事件影響。
+</p>
+<p>數發部也提醒，本次疑似外流的資料中並未包含數位通訊相關資料，所以數發部不會以手機簡訊、email、通訊軟體等任何其他形式通知當事人，呼籲民眾小心詐團藉機行騙。
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/842295"/>
+    <summary>數發部個人化資料自主運用平台（MyData）發生資安事件，推估約有45.8萬戶的戶籍資料可能遭不當下載或讀取，數發部除於昨（29）日召開記者會致歉外，也從今日起開放民眾查詢自身資料是否受到本次事件影響。MyData平台是什麼？為什麼會被入侵？如何查詢自己的個資是否外洩？</summary>
+    <published>2026-12-30T12:37:23+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/842293</id>
+    <title>美空襲古巴惹國際反彈 加墨巴呼籲克制、流亡人士挺美</title>
+    <updated>2026-12-30T12:55:08+08:00</updated>
+    <author>
+      <name>黃韻玲</name>
+    </author>
+    <content type="html"><![CDATA[<p>美國空襲古巴引發國際反彈，加拿大、墨西哥與巴西28日發布聯合聲明，呼籲美國克制、停止進一步軍事行動，強調古巴人民有權自主決定國家未來，不應受到外力干涉。與此同時，世界各地也出現立場兩極化的示威，有人譴責美國軍事介入，也有古巴流亡人士要求川普加大軍事施壓，推翻古巴共產政權。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306397%2Fconversions%2Fw2wRQmR9UqcQYZJ0WgbHqhI4jeNMt65kfTFfgcwM-cover_lg.webp&q=75"/>
+</p>
+<p>加拿大、墨西哥與巴西三國外長28日發表聯合聲明，對美國攻擊古巴表達高度關切，重申應遵守《聯合國憲章》、尊重古巴主權與人民自決權，呼籲各方克制、避免進一步軍事行動，並優先保護平民、確保人道援助，讓古巴人民不受外力干涉，自主決定國家未來。墨西哥總統薛恩鮑姆已與古巴總統狄亞士卡奈通話。
+</p>
+<p>墨西哥總統薛恩鮑姆（Claudia Sheinbaum）表示，「他主要是說，我們希望看到的就是目前正在發生的事，也就是國際社會展現聲援，讓古巴人民自己決定國家的未來，並且不要再有進一步的軍事干預。」
+</p>
+<p>俄國總統蒲亭（Vladimir Putin ）29日也與狄亞士-卡奈（Miguel Diaz-Canel ）通話，雙方一致認為美方的軍事侵略非法、專斷且毫無正當性。蒲亭也向古巴政府與人民表達堅定團結與支持。另一方面，阿根廷首都布宜諾斯艾利斯有民眾焚燒川普肖像，前往美國大使館抗議。
+</p>
+<p>阿根廷退休人士塞格瑪指出，「這是對整個美洲大陸的攻擊，包括我們在內。」
+</p>
+<p>印度新德里、澳洲雪梨及南韓首爾也有民眾上街，要求美國停止軍事行動。在西班牙馬德里，數百名古巴流亡人士走上馬德里的太陽門廣場，揮舞古巴國旗、高喊自由口號，甚至要求美國進一步介入，協助推翻共產政權。
+</p>
+<p>古巴裔西班牙居民弗拉迪米爾努涅斯提到，「我們要的是自由，讓古巴進入21世紀，迎接新氣象。」
+</p>
+<p>這場空襲為古巴民眾艱困的一年再添衝擊，許多古巴人渴望改變。但如果改變必須透過暴力實現，則將帶來全新且令人恐懼的不確定性。
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/842293"/>
+    <summary>美國空襲古巴引發國際反彈，加拿大、墨西哥與巴西28日發布聯合聲明，呼籲美國克制、停止進一步軍事行動，強調古巴人民有權自主決定國家未來，不應受到外力干涉。與此同時，世界各地也出現立場兩極化的示威，有人譴責美國軍事介入，也有古巴流亡人士要求川普加大軍事施壓，推翻古巴共產政權。</summary>
+    <published>2026-12-30T12:55:08+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/842291</id>
+    <title>跨年夜北部、東部轉雨降溫 元旦冷氣團高山有機會降雪</title>
+    <updated>2026-12-30T13:06:52+08:00</updated>
+    <author>
+      <name>許家瑞</name>
+    </author>
+    <content type="html"><![CDATA[<p>明（31）日就是跨年夜，氣象署提醒，31日晚間起，「北部及東半部地區」又會有局部短暫雨；如果要迎接明（2027）年第一道曙光，可能在中南部比較有機會。元旦開始，大陸冷氣團南下，天氣又會變冷。而為了迎接跨年，台北捷運這2日也開始在特定車站播放跨年晚會卡司歌曲，讓旅客提前感受氣氛。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306398%2Fconversions%2FQIwYSKHcQ5dKsLdDr5v7UFjLWbFKiNXUDdijtpBy-cover_lg.webp&q=75"/>
+</p>
+<p>熟悉的進站音樂變成了流行歌曲，台北捷運市政府站和國父紀念館站，每小時都會出現4次音樂彩蛋，輪播的是即將登場的跨年晚會曲目。
+</p>
+<p>旅客馮先生表示，「聽到的話，會覺得好像準備要跨年了，因為我其實也準備要回去別的地方跨年了。」
+</p>
+<p>旅客高小姐指出，「我有聽過，在整個台灣我覺得是滿有名氣的，所以我覺得還不錯。」
+</p>
+<p>2026年倒數，旅客提前感受跨年氛圍，而新一波大陸冷氣團也即將隨新年報到。自31日晚間起，水氣會先增加，北部、東半部轉雨，西半部也會有低雲起霧狀況；而自跨年夜深夜起至元旦清晨，大陸冷氣團開始南下，北部、東部濕冷，中南部也會明顯轉涼。
+</p>
+<p>中央氣象署預報中心科長林柏東說明，「1月1日清晨，北部、東北部大概只剩下15到16°C 左右，晚上之後整體的降溫情形會再更明顯，低溫大概會落在13到14°C 。」
+</p>
+<p>氣象署分析，受天候影響，北部、東北部元旦天雨、能見度不佳，在中南部山區看見新年第一道曙光的機率比較大。另外在元旦假期間，3000公尺以上高山道路可能結冰，也有零星降雪機會。
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/842291"/>
+    <summary>明（31）日就是跨年夜，氣象署提醒，31日晚間起，「北部及東半部地區」又會有局部短暫雨；如果要迎接明（2027）年第一道曙光，可能在中南部比較有機會。元旦開始，大陸冷氣團南下，天氣又會變冷。而為了迎接跨年，台北捷運這2日也開始在特定車站播放跨年晚會卡司歌曲，讓旅客提前感受氣氛。</summary>
+    <published>2026-12-30T13:06:51+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.pts.org.tw/article/842268</id>
     <title>跨年夜遇冷空氣北、東部有雨 元旦連假低溫估下探13℃</title>
-    <updated>2026-12-30T11:24:07+08:00</updated>
+    <updated>2026-12-30T03:24:07+00:00</updated>
     <author>
       <name>吳仲安</name>
     </author>
@@ -2651,78 +2746,5 @@ As our investigation progresses, we will gain a clearer picture of what happened
     <link href="https://news.pts.org.tw/article/841976"/>
     <summary>Efek pendinginan radiatif membuat suhu subuh di sebagian wilayah Hsinchu, Miaoli, Kinmen dan Matsu turun hingga 8°C. Suhu berangsur menghangat mulai Selasa dan Rabu, namun akan kembali anjlok hingga kisaran 11–12°C pada malam tahun baru. Salju juga berpeluang turun di area pegunungan tinggi selama akhir pekan.</summary>
     <published>2026-12-28T18:14:49+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/841975</id>
-    <title>TRC alami insiden terlepasnya gerbong kereta dan kerusakan sistem sinyal</title>
-    <updated>2026-12-28T10:14:36+00:00</updated>
-    <author>
-      <name>Shantina</name>
-    </author>
-    <content type="html"><![CDATA[<p>Serangkaian insiden kereta terjadi selama akhir pekan lalu, diawali dengan terlepasnya gerbong kereta ekspres "New Tze-Chiang" sebanyak dua kali di Stasiun Liuying, Tainan, disusul dengan kerusakan sistem sinyal di Stasiun Xinzuoying, Kaohsiung hari ini, mengakibatkan 12 sif kereta tertunda. Jumlah insiden kereta TRC tahun ini mencapai delapan kasus, mencatat rekor tertinggi dalam lima tahun terakhir.
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306229%2Fconversions%2Fcover-cover_lg.webp&q=75"/>
-</p>
-<p>Peron dipenuhi penumpang yang menunggu kereta. Senin tanggal 28 pagi, gangguan sinyal terjadi di Stasiun Xinzuoying, Kaohsiung. Meski telah diperbaiki, 12 sif kereta tertunda, meresahkan para komuter.
-</p>
-<p>==Penumpang yang menunggu kereta== Di sana tertulis, terlambat 18 menit (Apakah diberi tahu alasannya?) Saya tidak tahu
-</p>
-<p>Saat liburan panjang tanggal 26 tiga hari lalu, kereta New Tze-Chiang yang melintasi Stasiun Liuying, Tainan, tiba-tiba berguncang hebat disertai bunyi tak lazim. Gerbong ke-9 tergelincir dan menyerempet peron hingga melukai seorang penumpang. Pemeriksaan awal Dewan Keselamatan Transportasi menemukan bekas seretan benda asing di rel. Hingga kini, investigasi masih berlanjut.
-</p>
-<p>==Penumpang (26 Desember 2026) == Apakah sudah ditekan? (Belum) Tekan tombol daruratnya
-</p>
-<p>Saat kejadian, penumpang sempat menekan tombol darurat di dalam gerbong, tetapi tidak ada respons.
-</p>
-<p>Selain itu, gerbong rusak sempat dua kali terlepas saat ditarik ke Stasiun Xinying keesokan harinya. Data lima tahun terakhir mencatat 31 insiden kereta yang tergelincir, dengan rata-rata 6,2 kasus per tahun. Tahun ini bahkan mencapai angka tertinggi dengan total 8 kasus.
-</p>
-<p>==Chu Chih-yu // Sekretaris Jenderal Serikat Pekerja Industri Perkeretaapian Taiwan (TRIU)== Kebijakan yang diluncurkan perusahaan Terkait pengelolaan dan keselamatan Apakah memang sudah bermasalah?
-</p>
-<p>Selain mendesak agar kasus ini diusut tuntas, Serikat Pekerja Industri Perkeretaapian Taiwan juga menyerukan evaluasi menyeluruh terhadap manajemen dan langkah keselamatan demi menjaga keamanan transportasi kereta api.
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/841975"/>
-    <summary>Serangkaian insiden kereta terjadi selama akhir pekan lalu, diawali dengan terlepasnya gerbong kereta ekspres "New Tze-Chiang" sebanyak dua kali di Stasiun Liuying, Tainan, disusul dengan kerusakan sistem sinyal di Stasiun Xinzuoying, Kaohsiung hari ini, mengakibatkan 12 sif kereta tertunda. Jumlah insiden kereta TRC tahun ini mencapai delapan kasus, mencatat rekor tertinggi dalam lima tahun terakhir.</summary>
-    <published>2026-12-28T18:14:36+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/841974</id>
-    <title>Trump khawatir UU pengendalian cip picu Tiongkok serang Taiwan dan PD III</title>
-    <updated>2026-12-28T10:13:57+00:00</updated>
-    <author>
-      <name>Shantina</name>
-    </author>
-    <content type="html"><![CDATA[<p>Presiden Donald Trump menyatakan penolakan dalam menandatangani undang-undang pengendalian ekspor cip, namun akan membiarkan RUU tersebut berlaku sendiri. Trump memperingatkan anggota Kongres bahwa RUU tersebut berpotensi memicu serangan Tiongkok terhadap Taiwan, bahkan Perang Dunia III. Pakar juga memperingatkan, pemberlakuan kontrol ekspor ketat dapat menghambat pertumbuhan ekonomi Taiwan tahun depan.
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306228%2Fconversions%2Fcover-cover_lg.webp&q=75"/>
-</p>
-<p>Presiden Amerika Serikat, Donald Trump batal menandatangani RUU pengendalian ekspor cip AS dan membiarkan RUU tersebut berlaku sendiri. Akademisi menilai aturan yang diperketat akan berdampak bagi Taiwan.
-</p>
-<p>==Dachrahn Wu // Direktur Eksekutif Pusat Penelitian Ekonomi Taiwan, National Central University == Pertumbuhan ekspor tercepat Taiwan tahun ini Justru berasal dari kawasan Asia Tenggara Jika Amerika Serikat menerapkan pembatasan ketat Kegiatan ekspor tentu akan terdampak Dalam kondisi serius, pertumbuhan ekspor bisa turun hingga nol Jika sampai mencapai nol, artinya bukan sekadar tidak ada pertumbuhan Melainkan bisa berubah menjadi penurunan (kemerosotan)
-</p>
-<p>Media AS mengungkapkan, Trump secara tertutup memperingatkan Kongres bahwa RUU pengendalian ekspor cip bisa memicu Tiongkok menyerang Taiwan, ia bahkan menyebutkan bahwa Taiwan merupakan bagian dari Tiongkok. Kementerian Luar Negeri Taiwan (MOFA) menilai ucapan tersebut merugikan kerja sama teknologi dan membantah tegas dengan menyatakan “Taiwan adalah Taiwan”. Sementara pendiri Acer, Stan Shih menegaskan, tanpa Taiwan, industri AI global akan kehilangan komponen krusial.
-</p>
-<p>==Stan Shih // Pendiri Acer Group== Taiwan tidak akan terlalu terdampak Bagaimana pun, posisi Taiwan di era AI mendatang Khususnya di bidang-bidang seperti cip, server untuk infrastruktur Lapisan ke-6 di urutan teratas Yakni aspek kecerdasan yang tengah diusulkan saat ini Dan perkembangan industri AI di masa mendatang (Taiwan) tetap akan memberikan kontribusi nyata secara global
-</p>
-<p>Akademisi mengingatkan, pertumbuhan ekonomi Taiwan dalam dua tahun terakhir ditopang oleh ekspor. Jika tahun depan ekspor melemah, dampaknya akan cukup besar, sehingga seberapa ketat pembatasan ekspor cip AS menjadi kunci utama yang perlu terus dicermati.
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/841974"/>
-    <summary>Presiden Donald Trump menyatakan penolakan dalam menandatangani undang-undang pengendalian ekspor cip, namun akan membiarkan RUU tersebut berlaku sendiri. Trump memperingatkan anggota Kongres bahwa RUU tersebut berpotensi memicu serangan Tiongkok terhadap Taiwan, bahkan Perang Dunia III. Pakar juga memperingatkan, pemberlakuan kontrol ekspor ketat dapat menghambat pertumbuhan ekonomi Taiwan tahun depan.</summary>
-    <published>2026-12-28T18:13:57+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/841973</id>
-    <title>Desak-desakan penonton konser rapper di Kamerun tewaskan 21+lukai 31 korban</title>
-    <updated>2026-12-28T10:13:29+00:00</updated>
-    <author>
-      <name>Jonathan</name>
-    </author>
-    <content type="html"><![CDATA[<p>Konser di Kamerun yang menampilkan rapper ternama Prancis, Tiakola berakhir tragis tanggal 26. Lonjakan penonton di luar perkiraan awal yang berkerumun di area pintu masuk sempit ditambah dengan lambannya proses pemeriksaan karcis menimbulkan desak-desakan yang menewaskan setidaknya 21 orang dan melukai 31 lainnya.
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306227%2Fconversions%2Fcover-cover_lg.webp&q=75"/>
-</p>
-<p>Sepatu, pakaian dan tas punggung para korban yang berserakan di stadion olahraga menandai insiden mematikan saat rapper Prancis berusia 27 tahun, Tiakola meluncurkan konsernya di Yaoundé, ibu kota Kamerun tanggal 26 malam. Jumlah penonton yang semula diprediksi mencapai 15.000 orang membludak di luar perkiraan. Lambannya proses pemeriksaan karcis dan suhu gerah setinggi 37°C memicu insiden desak-desakan fatal yang menewaskan 21 korban (19 wanita dan dua pria) berusia muda. Tanggal 27, pemerintah Kamerun mengadakan rapat darurat guna mengaktifkan upaya penanganan medis dan investigasi kasus.
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/841973"/>
-    <summary>Konser di Kamerun yang menampilkan rapper ternama Prancis, Tiakola berakhir tragis tanggal 26. Lonjakan penonton di luar perkiraan awal yang berkerumun di area pintu masuk sempit ditambah dengan lambannya proses pemeriksaan karcis menimbulkan desak-desakan yang menewaskan setidaknya 21 orang dan melukai 31 lainnya.</summary>
-    <published>2026-12-28T18:13:29+08:00</published>
   </entry>
 </feed>

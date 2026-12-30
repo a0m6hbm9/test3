@@ -1,60 +1,60 @@
-### 穿黃內褲、吃蕎麥麵、登山：世界各地如何迎接新年？
+### 【迎接新年】世界各地習俗千奇百趣：穿黃內褲、吃蕎麥麵、登高望遠
 
 *2026-12-30 15:05｜Yumi Oba*
 
-將黃色內褲反轉穿、在凌晨12點吃12顆葡萄，或拖着行李箱到家外走一圈，不同文化各有引人入勝的方式來迎接新年。
+將黃色內褲反轉穿、午夜 12 時吃下 12 顆葡萄，或拖著行李箱到屋外走一圈...... 不同文化有各自有趣又獨特的迎新年習俗，希望藉此為新一年帶來好運、財富和美好。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd8%2Fea%2Fc7a4edd34885903823ec2855284d%2Fgfx-241226-new-years-traditions-header.png&q=75"></div><p align="center"><em>Fireworks on Sydney Harbour for New Year's.</em></p>
 
-在一些文化中，吃長麵條或穿黃色內褲，都是常見的迎新年習俗。 Source: Getty / Anadolu
+在一些文化中，吃長麵條或穿黃色內褲，是常見的「迎新年」習俗。 Source: Getty / Anadolu
 
 Published 30 December 2026 3:05 pm
 
-世界各地不同的社群各有自己相信能為新一年帶來好運、財富及新機遇的傳統習俗。
+Updated 1 hr ago, 3:50 pm
 
-從登山到摔破石榴，SBS 多種語言節目的製作人與大家分享各自社群別具特色的新年慶祝習俗。
+世界各地不同社群，有各自的傳統習俗，相信透過特定儀式，能為新一年帶來好運、財富及新機遇。SBS 多種語言節目製作人，分享不同社群別具特色的新年慶祝方式。
 
-對意大利人而言，想在新一年迎來好運，可能只需選對內褲。
+對意大利人來說，想在新一年迎來好運，可能只需要選對內褲。
 
-SBS 意大利語節目製作人 Andrea Borghese 表示：「最廣為人知的習俗，就是在除夕夜穿上紅色內褲，象徵好運及生育力。」
+SBS 意大利語節目製作人 Andrea Borghese 表示：「最廣為人知的習俗，是在除夕夜穿上紅色內褲，象徵好運及生育能力。」
 
-不過在委內瑞拉及厄瓜多爾等國家，黃色才是幸運顏色。
+不過，在委內瑞拉及厄瓜多爾等國家，黃色才是代表幸運的顏色。
 
-SBS 西班牙語節目製作人 Esther Lozano 表示：「通常人會在除夕夜穿上黃色內褲，因為相信這樣能招來財運和好運。」
+SBS 西班牙語節目製作人 Esther Lozano 表示：「通常在除夕夜穿上黃色內褲，相信這樣能帶來財運和好運。」
 
-「有些人會先將內褲反轉穿，再翻回正面穿上，相信這象徵新舊一年的延續。」
+「有些人會先將內褲反轉穿，再翻回正面，相信這象徵新舊一年的延續。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fb0%2Faa%2F39ed3b604dc2af048584acc2a79e%2Fgettyimages-2252931670.jpg&q=75"></div><p align="center"><em>A woman stands at a table outside and holds up red and yellow underwear on hangers</em></p>
 
-Mexico City 的小販賣紅色及黃色內褲，以迎合當地的新年傳統習俗。 Source: NurPhoto / NurPhoto/NurPhoto via Getty Images
+Mexico City 小販售賣紅色及黃色內褲。 Source: NurPhoto / NurPhoto/NurPhoto via Getty Images
 
-衣著上的講究不只限於內衣。在菲律賓，有些人會穿上波點圖案的服飾迎接新年。
+衣著的講究不限於內衣。在菲律賓，有些人會穿上波點圖案的服飾迎接新年。
 
-SBS 菲律賓語節目製作人 Shiela Cubero 表示：「波點形狀猶如硬幣，象徵財富和長壽。」
+SBS 菲律賓語節目製作人 Shiela Cubero 表示：「波點形狀猶如錢幣，象徵財富和長壽。」
 
 在巴西，除夕夜是一年中別具意義的日子，不少人會選擇穿上白色服飾迎接新年。
 
-SBS 葡萄牙語節目製作人 Fernando Vives 表示：「如果你在除夕夜身處澳洲海灘，看見有人身穿白色服飾，在午夜跳過海浪，並向大海獻上鮮花，他們十成八九就是巴西人。」
+SBS 葡萄牙語節目製作人 Fernando Vives 表示：「如果你在除夕夜身處澳洲海灘，看見有人身穿白色服飾，在午夜跳過海浪，並向大海獻上鮮花，十之八九是巴西人。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F28%2F51%2Fe9f906e64d1fb5f9baea676ad1d2%2Fgettyimages-2253643243.jpg&q=75"></div><p align="center"><em>People dressed in white in the surf at night as fireworks go off in the background</em></p>
 
-在巴西人們身穿白衣，在海中跳過海浪，以迎接新一年的來臨。 Source: Anadolu / via Getty Images
+巴西人穿上白衣，在海中跳過海浪，迎接新一年來臨。 Source: Anadolu / via Getty Images
 
-白色除了象徵純潔、和平及新的開始之外，背後亦蘊藏着更深厚的歷史淵源。
+白色除了象徵純潔、和平及新的開始，背後亦蘊藏深厚的歷史淵源。
 
-巴西不少新年習俗反映當地多元的文化與宗教信仰的交融，當中包括與非裔巴西宗教信仰中的海洋女神 Yemanjá 相關的傳統儀式。
+巴西不少新年習俗反映當地多元文化與宗教信仰的交融，包括與非裔巴西宗教信仰中的海洋女神 Yemanjá 相關的傳統儀式。
 
-Fernando Vives 表示：「在午夜跳過七道海浪，正是其中一項習俗。」
+Fernando Vives 表示：「午夜跳過七道海浪，是其中一項習俗。」
 
-對不少社群而言，與親友共享美食，亦是寄託新年願望的一種方式。
+對不少社群來說，與親友共享美食，是寄託新年願望、祈求好運的方式。
 
-在日本，大家會在除夕夜吃「年越蕎麥麵」(Toshikoshi Soba)，即跨年蕎麥麵。
+在日本，在除夕夜吃「年越蕎麥麵」(Toshikoshi Soba)，也就是跨年蕎麥麵，寓意告別舊的一年，迎接新一年。
 
 SBS 日語節目製作人 Haruka Shinno 表示：「細長的麵條象徵長壽，而蕎麥麵容易咬斷，亦寓意告別過去一年的艱辛。」
 
-在西班牙，迎接新年的倒數伴隨着一項挑戰：午夜鐘聲響起時，在每一下鐘聲之間吃下一顆葡萄，共12顆。
+在西班牙，迎接新年的倒數伴隨一項挑戰：午夜鐘聲響起時，在每一下鐘聲之間，吃下一顆葡萄，共 12 顆。
 
-這12顆「幸運葡萄」分別代表一年中的 12 個月份，相傳能帶來財運、好運及豐足的生活。
+12 顆「幸運葡萄」分別代表一年中的 12 個月份，相傳能帶來財運、好運及豐足生活。但要跟上鐘聲的節奏並非易事。
 
 Esther Lozano 憶述：「我記得媽媽以前會預先去掉葡萄籽，因為當時還沒有無籽的葡萄。」
 
@@ -62,69 +62,63 @@ Esther Lozano 憶述：「我記得媽媽以前會預先去掉葡萄籽，因為
 
 民眾聚集在西班牙首都馬德里，一同吃葡萄慶祝新年。 Source: LightRocket / Marcos del Mazo/ via Getty Images
 
-數字「23」在菲律賓同樣別具意義，有些家庭會準備12種圓形水果迎接新年。
+數字「23」在菲律賓別具意義，有些家庭會準備 12 種圓形水果迎接新年。
 
-Shiela Cubero 表示：「圓形猶如硬幣，象徵富足，人們相信這能為一整年帶來財運。」
+Shiela Cubero 表示：「圓形猶如錢幣，象徵富足，相信能為一整年帶來財運。」
 
 另一方面在意大利，不少人會以扁豆及意式香料豬肉腸 (Cotechino) 迎接新年，相信這些食物能帶來財富、繁榮及好運。
 
-Andrea Borghese 表示：「我們家族流傳着一句老話，吃得越多扁豆，新一年賺到的錢就越多。」
+Andrea Borghese 表示：「我們家族流傳著一句說話，吃得越多扁豆，新一年賺到的錢越多。」
 
-並非所有與食物有關的新年習俗都講究於吃甚麼。在希臘部分地區，如何運用這些食物才是關鍵。
+並非所有與食物有關的新年習俗，都講究吃甚麼。在希臘部份地區，如何運用食物，才是習俗的重點。
 
 午夜時分，有些家庭會在家門前摔破一個石榴。
 
-SBS 希臘語節目製作人 Anastasia Rallis 表示：「在希臘，石榴被視為好運和富足的象徵。散落的石榴籽越多，寓意一家人在新一年迎來的好運也會更多。」
+SBS 希臘語節目製作人 Anastasia Rallis 表示：「在希臘，石榴被視為好運和富足的象徵。石榴籽散落得越多，寓意一家人在新一年的好運越多。」
 
-希臘另一項傳統習俗，是在除夕夜將一種名為「Skylokremmydo」的生洋蔥掛在家門外。
+希臘另一傳統習俗，是在除夕夜將一種名為「Skylokremmydo」的生洋蔥掛在家門外。
 
-Anastasia Rallis 表示：「洋蔥在採摘後仍能繼續生長，因此象徵生命、成長及新的開始。」
+Anastasia Rallis 表示：「洋蔥即使採摘後，仍能繼續生長，象徵生命、成長及新的開始。」
 
-「家中最年長的成員於元旦當日，會用洋蔥輕拍其他家庭成員的頭部，叫醒他們，並祝願他們在新一年好運連連、身體健康。」
+「到了元旦，家中最年長的成員會用洋蔥輕拍其他家庭成員的頭部，將他們喚醒，祝願大家在新一年好運連連、身體健康。」
 
-不少新年習俗旨在祈求好運，亦有一些習俗着重放下過去，迎接新開始。
+不少新年習俗旨在祈求好運，亦有一些習俗著重放下過去，迎接新開始。
 
-在日本，佛教寺院會透過一項名為「除夜之鐘」(Joya no Kanep) 的傳統儀式，敲響108下鐘聲，迎接新年。
+在日本，佛教寺院會透過一項名為「除夜之鐘」(Joya no Kanep) 的傳統儀式，敲響 108 下鐘聲，迎接新年。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F15%2Ff1%2Fbf172aeb4581b9b7d0df21f3ab9a%2Fgettyimages-1245902584.jpg&q=75"></div><p align="center"><em>Two monks stand below a huge bell they are ringing</em></p>
 
-在日本，人們透過名為「除夜之鐘」的傳統儀式，敲響108下鐘聲迎接新年。 Source: Anadolu / via Getty Images
+在日本透過名為「除夜之鐘」的傳統儀式，敲響 108 下鐘聲迎新年。 Source: Anadolu / via Getty Images
 
 根據佛教教義，這個數字代表世人的 108 種煩惱與執念。
 
-SBS 日語節目製作人 Haruka Shinno 表示：「這項儀式旨在讓人放下這些煩惱與執念，以清晰的思緒與純淨的心靈迎接新一年。」
+SBS 日語節目製作人 Haruka Shinno 表示：「這項儀式旨在讓人放下這些煩惱與執念，以清晰的思緒與純淨心靈迎接新一年。」
 
-對一些人而言，迎接新年意味着要走出家門、付諸行動，無論是登山，還是帶着行李箱散步。
+在一些文化傳統，迎接新年意味要走出家門、付諸行動，無論登山，還是帶著行李箱散步。
 
-SBS 中文節目製作人 Rena Li 表示：「我很喜歡的一項新年習俗是『登高』。」
-
-「人們會透過攀登山峰或到訪高處迎接新年。」
+SBS 中文節目製作人 Rena Li 表示：「我很喜歡一項新年習俗是『登高』。透過攀登山峰或到訪高處迎接新年，象徵好運、新開始及更上一層樓。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F21%2F90%2Fc52314964268aa7509e476c4f1b8%2Fgettyimages-2191998233.jpg&q=75"></div><p align="center"><em>Lots of people on a mountain area at sunrise</em></p>
 
-在中國，攀登山峰或到訪高處迎接新年是很受歡迎的活動。 Credit: VCG via Getty Images
+在中國登高迎接新年是受歡迎的活動之一。 Credit: VCG via Getty Images
 
-至於期望在新一年外出旅遊的人，哥倫比亞及墨西哥等拉丁美洲國家的部分民眾，則有另一種迎新方式。
+至於期望在新一年外出旅遊，哥倫比亞及墨西哥等拉丁美洲國家的部份民眾，有另一種迎新方式。
 
-他們會帶着行李箱繞街區走一圈，期望新一年能踏上新的旅程。
+他們會帶著行李箱繞街走一圈，期望新一年能踏上更多新旅程。
 
 SBS 西班牙語節目製作人 Esther Lozano 表示：「有些人會在行李箱內放入夏季衣物，希望能到海灘度假；亦有人會放入護照，期盼實現夢寐以求的旅程。」
 
-從寓意好運的內褲，到具象徵意義的食物及儀式，不同文化的新年習俗或者截然不同，但承載着人們對新一年的共同期盼。
+從寓意好運的內褲，到具有象徵意義的食物及儀式，不同文化的新年習俗或許截然不同，但同樣承載著對新一年的共同期盼。
 
 移民及跨文化研究專家 Fethi Mansouri 教授表示，除夕慶祝活動正好體現不同文化傳統如何共存，同時促進社會凝聚力。
 
-「如果我們進一步探索，透過表象深入了解，就會發現很多共通的人文及普世價值，將我們所有人緊密連繫起來。」
+「如果我們進一步探索，透過深入了解，會發現很多共通的人文及普世價值，將所有人緊密連繫起。而這些價值正是社會凝聚力的核心所在。」
 
-「在我看來，這些價值正是社會凝聚力的核心所在。」
+在澳洲這樣的多元文化社會，認識彼此共有價值觀，而非單純聚焦於文化差異，尤其重要。
 
-他指出在澳洲這樣的多元文化社會，認識彼此共有的價值觀，而非單純聚焦於文化差異，尤其重要。
+「當我們開始思考的不單是甚麼對自己最有利，亦會考慮甚麼對他人最好，即使外貌與自己不同、語言不同、有各自的慶祝方式，甚至信奉不同的神明。當這種思考模式在我們腦海裡萌芽，便可以說人類終究是一個大家庭。」
 
-「我認為，當我們開始思考的不單是甚麼對自己最有利，亦會考慮甚麼對他人最好，即使他們的外貌與自己不同、說不同的語言、有不同的慶祝方式，甚至信奉不同的神明。」
-
-「當這種思考模式在我們的腦海裡萌芽，我們便可說人類終究是一個大家庭。」
-
-無論是透過食物、服飾，還是富有象徵意義的儀式，這些傳統習俗都以不同方式，表達很多人共同的願望：期盼來年會更美好。
+無論透過食物、服飾，還是富有象徵意義的儀式，這些傳統習俗都以不同方式，表達很多人共同的願望：期盼來年更美好！
 
 
 ---
@@ -140,7 +134,7 @@ SBS 西班牙語節目製作人 Esther Lozano 表示：「有些人會在行李�
 
 Published 30 December 2026 1:30 pm
 
-Updated 2 hrs ago, 2:14 pm
+Updated 3 hrs ago, 2:14 pm
 
 根據澳洲貿易救濟委員會 (Australian Trade Remedies Commission, ATRC) 公布調查結果，相關中國鋼網以低於正常價格出口澳洲，對本地生產同類產品企業造成實質損害，包括令本地產品價格受壓、市場佔有率下降及企業利潤減少。
 
@@ -1853,27 +1847,3 @@ Published 1 September 2026 12:36 pm
 📅 日期： 2026年9月5日（星期六） ⏰時間 ：上午10點半至下午2點半 📍 地點： 天恩華人長老會 GracePoint Chinese Presbyterian Church 🏠 地址： 36–40 James Street, Lidcombe, NSW 🚆 交通： 從 Lidcombe 火車站（Railway Street 出口）步行約 10 分鐘即可到達
 
 無論是一家大小、三五知己，還是初次到訪的新朋友，都歡迎一同參與這場充滿歡樂與溫暖的社區盛會！天恩繽紛同樂日見！
-
-
----
-### 【SBS学英语】夏日特别系列之节庆时光
-
-*2026-12-25 18:00｜Kate Onomichi*
-
-《夏日特别系列之节庆时刻》是我们推出的学英语夏季系列节目，包含一系列轻松有趣的内容，帮助您在这个假期享受用英语交流的乐趣。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fab%2F6f%2F7c3c71d143499153d455e4c7fcab%2Fgettyimages-2288564987.jpg&q=75"></div><p align="center"><em>A group of people celebrating Christmas</em></p>
-
-There is a group of friends celebrating Christmas on an outdoor area of a suburban home, The table is decorated, there is food and drink on the table. Source: Getty / Marnie Griffiths/Getty Images
-
-Published 25 December 2026 6:00 pm
-
-《夏日特别系列之节庆时刻》是我们推出的学英语夏季系列节目，轻松有趣且易于跟学，让您在感受夏日氛围的同时，掌握日常英语。
-
-您是否觉得选购礼物很是让人头疼？在本系列第一集，我们将了解一些在挑选礼物时常用的表达，以及如何向店员寻求帮助。
-
-体验其他文化的最佳方式莫过于通过美食。在这一集，我们将探讨如何分享和描述我们自己文化中的美食。
-
-作为本系列的收官之作，这一集我们将探讨如何谈论最近的假期。别让节后的失落影响了您的心情；不妨借此机会，尝试一下使用这些英语表达吧。
-
-想了解更多内容吗？别忘了收听我们的《夏日特别系列之日常时刻》（Festive moments）。

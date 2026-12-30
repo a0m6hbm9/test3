@@ -672,49 +672,109 @@ Anthropic应对：淡化加固，组合化解
 ---
 ### “北溪”管道遭恐怖袭击
 
-*2025-09-26 23:31｜更新：2025-09-27 00:28｜俄罗斯卫星通讯社*
+*2025-09-26 23:31*
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e7/03/11/1048767085_0:0:3640:2047_600x0_80_0_0_4f398af69631bd8af7f9b8c9ed0b8b18.jpg?w=800&quality=75"></div><p align="center"><em>“北溪”爆炸 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/03/11/1048767085_0:0:3640:2047_600x0_80_0_0_e38c75aa42dc51ef4f55182424e361ef.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 “北溪-1”（全长1224公里）与“北溪-2”（全长1200公里）是俄罗斯经由波罗的海海底向欧洲输送天然气的管道项目，旨在实现绕过渡境国的直接供气。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067620803_395:0:901:900_600x0_80_0_0_27e48cef91e8ab2b5aa0ba579e2a72a4.jpg?w=800&quality=75"></div><p align="center"><em>“北溪-2”天然气管道 - 俄罗斯卫星通讯社</em></p>
+* 每条管道均由两条输气线组成，单条年输气能力为550亿立方米。两条管道的总设计年输气能力高达1100亿立方米。 * 项目总投资额约为74亿欧元。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067620824_75:0:1275:900_600x0_80_0_0_9cf221dec73f9230bb5316453f864059.jpg?w=800&quality=75"></div><p align="center"><em>铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2F07e9%2F09%2F1a%2F1067620102.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067620865_75:0:1275:900_600x0_80_0_0_fba84090e297c32ed1cbe9bd2aae53de.jpg?w=800&quality=75"></div><p align="center"><em>员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2F07e9%2F09%2F1a%2F1067620044.png&q=75"></div>
+
+管道建设历程
+
+* “北溪-1”：建设始于2010年，于2012年投入商业运营。十余年间为欧洲提供了稳定的天然气供应。2022年8月底，因“俄气”发现故障，输气中止。德国西门子公司虽愿意维修，但因西方制裁而无法进行。 * “北溪-2”：于2021年9月建成并完成注气，但因德国暂停认证程序而未能投入运营。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067620803_395:0:901:900_600x0_80_0_0_831c6fe613a15e9b51255688636b9280.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+“北溪-2”天然气管道
+
+© Nord Stream 2 / Paul Langrock
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067620824_75:0:1275:900_600x0_80_0_0_08324ddd7d8d8cac62bf56b768934725.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+铺管船“福尔图娜”号离开维斯马港
+
+© Sputnik / Dmitry Lelchuk
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067620865_75:0:1275:900_600x0_80_0_0_227bb1627c55cf903d405d7c4bdf3539.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/103159/94/1031599456_0:0:1000:541_600x0_80_0_0_1dad3f013ef08ee302ac04fd83dab8fb.jpg?w=800&quality=75"></div><p align="center"><em>北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社</em></p>
+© Sputnik / Ilya Pitalev
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705im_/https:/cdn.sputniknews.cn/img/07e7/09/1a/1053654801_0:0:0:0_600x0_80_0_0_7f9e50c71693d703ef706e5d59d5cb0e.png?w=800&quality=75"></div><p align="center"><em>“北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
+1.
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705im_/https:/cdn.sputniknews.cn/img/07e7/09/1a/1053655236_0:0:0:0_600x0_80_0_0_6bd8c1c736d5b56e9349b71633247fee.png?w=800&quality=75"></div>
+2.
+
+3.
+
+西方对“北溪”项目的反对立场
+
+* 2018年，美国前国务卿雷克斯·蒂勒森就曾反对“北溪-2”项目。他解释称，华盛顿认为该管道的启动将损害欧洲能源安全。这位国务卿认为，莫斯科可能“将能源工具政治化”。蒂勒森表示，美国将通过提供本国液化天然气，帮助欧洲（特别是波兰）实现能源供应来源多样化。 * 早在2022年管道爆炸发生前，乔·拜登就已宣称：“我向你们保证，我们能够做到”（意指若俄罗斯入侵乌克兰，将阻止管道运营）。美国记者西摩·赫什曾撰文称，拜登“将管道视为弗拉基米尔·普京将天然气武器化的工具”。 * 唐纳德·特朗普不仅在2019年对“北溪”项目实施制裁，还指责拜登“批准了俄罗斯通往欧洲的管道”。在2024年接受美国记者塔克·卡尔森采访时，特朗普重申正是他实际上“摧毁了”该管道。 * 与美国不同，安格拉·默克尔领导的德国政府曾支持该项目。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103159/94/1031599456_0:0:1000:541_600x0_80_0_0_f494dca0b53f4145b96317dde05c0244.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+北溪-2天然气管道施工现场一名工人的安全帽
+
+破坏行动：2022年事件回顾
+
+* 2022年9月26日，“北溪”和“北溪-2”四条管线中的三条在波罗的海80米深处发生爆炸，共发现四处燃气泄漏点。 * 紧急事件发生在丹麦专属经济区内。瑞典地震学家监测到管道沿线发生两次爆炸。 * 丹麦、瑞典和德国当局均不排除人为破坏的可能性。此次爆炸对基础设施造成前所未有的破坏，德国及其他西欧国家依赖该设施数十年获取廉价的俄罗斯天然气。 * 9月28日，俄罗斯联邦总检察院以国际恐怖主义行为立案。 * 9月30日，弗拉基米尔·普京表示，此次爆炸旨在“摧毁整个欧洲的能源基础设施”。 * 袭击的幕后主使至今仍未查明。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/09/1a/1053654801_0:0:0:0_600x0_80_0_0_f5834f2d079fc1d2ba9052cf2860d5b0.png.webp?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/09/1a/1053655236_0:0:0:0_600x0_80_0_0_07bf10e6a36f6610cb0b8f9f2b3e81d0.png.webp?w=800&ssl=1&quality=75"></div>
+
+调查进展：官方声明与西方媒体版本
+
+* 德国、丹麦和瑞典于2022年10月启动国家调查，并拒绝俄罗斯参与。瑞典安全部门在现场发现爆炸物痕迹，确认系人为破坏。 * 俄方多次要求参与国际调查并获取材料。俄罗斯外交部称此情况为“操纵”和“骗局”。
 
 2022年10月，瑞典《快报》首次发布“北溪”管道受损画面。水下无人机拍摄到管道严重损坏。
 
-若要查看此视频，请启用JavaScript，并考虑升级到支持HTML5视频的网络浏览器。
+Video 5 Video Player is loading.
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e6/09/1b/1044305868_227:0:921:694_600x0_80_0_0_8f69117e6baf9e0a79dbe5769e42c717.jpg?w=800&quality=75"></div><p align="center"><em>"北溪-2"管道天然气泄漏点。9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社</em></p>
+/
+
+Progress: 0%
+
+“北溪”管道受损后的首批图像曝光
+
+* 10月31日，俄罗斯总统普京表示，“俄气”已获准勘察“北溪”爆炸现场。据其称，现场形成两个弹坑，一段40米长的管道被炸飞并弯曲90度。总统推测其碎片损坏了邻近的“北溪-2”管线。 * 2022年10月，俄罗斯国防部称，驻扎在乌克兰尼古拉耶夫州奥恰科夫市的英国海军代表参与了管道爆炸的策划与实施。 * 知名德芬企业家、Megaupload创始人金·达康透露，英国前首相利兹·特拉斯在爆炸后立即向美国前国务卿安东尼·布林肯发送“任务完成”短信。 * 俄联邦安全会议秘书尼古拉·帕特鲁舍夫称该通信“证实英国海军参与爆炸”。 * 俄对外情报局局长谢尔盖·纳雷什金亦表示，俄有间接依据认为特拉斯短信与“北溪”爆炸有关。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/09/1b/1044305868_227:0:921:694_600x0_80_0_0_f6acd2a27bb205fb96c64fb97756c496.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 "北溪-2"管道天然气泄漏点。 9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e7/02/10/1047983529_204:0:757:553_600x0_80_0_0_613035d70f2d4b7429328a0eb3c0c6ec.png?w=800&quality=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气 - 俄罗斯卫星通讯社</em></p>
+© Danish Defence
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/02/10/1047983529_204:0:757:553_600x0_80_0_0_ab619d76c59ad2bdc239b628052aa67e.png.webp?w=800&ssl=1&quality=75"></div>
 
 瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067622736_140:0:699:559_600x0_80_0_0_d8847b5aef53216656d955084df83fe9.jpg?w=800&quality=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏 - 俄罗斯卫星通讯社</em></p>
+© 照片 : Swedish Coast Guard
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067622736_140:0:699:559_600x0_80_0_0_d50ac104579fbe887a2de861386df95a.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏
 
+© Swedish Coast Guard
+
+* 美国记者西摩·赫什在2023年的调查中指控，此次破坏是美国海军在挪威支持下、经乔·拜登亲自授权的行动，中央情报局在前局长威廉·伯恩斯指导下制定了方案。据赫什称，潜水员借“波罗的海行动”军演掩护实施了破坏。美挪官方均称此说法“纯属虚构”。 * 自2023年3月起，西方媒体开始大量渲染破坏行动的“乌克兰痕迹”论调。据《华尔街日报》《纽约时报》《明镜周刊》《德国公共广播联盟》《时代周报》等调查称，行动由一群乌克兰军官策划，疑使用“安德罗梅达”号游艇执行，乌武装部队总司令瓦列里·扎卢日内“开绿灯”，泽连斯基总统据称未获知。 * 2024年2月，瑞典和丹麦在未公布公开结果的情况下终止调查。 * 2025年8月，意大利逮捕前乌克兰武装部队军官谢尔盖·库兹涅佐夫，德国检察院认定其为安放爆炸装置小组的协调员。 * 2025年9月16日，意大利博洛尼亚法院裁定将库兹涅佐夫引渡至德国。9月25日，其律师向意大利最高上诉法院提出引渡上诉。 * 2026年11月20日，上诉被驳回。 * 俄罗斯认为仅归因于乌克兰的版本站不住脚，并直接指控美国及其盟友（包括英国）应对爆炸负责。 * 德国调查仍在进行中。2026年7月，德国联邦检察院称，被告“是受乌克兰国家机关指派行事”。 * 对库兹涅佐夫的审判于2026年10月14日在汉堡开始。德国联邦检察院指控他参与战争罪，特别是参与袭击民用设施。庭审计划安排40多场，持续至2027年6月中旬。 * 2026年8月19日，乌克兰公民弗拉基米尔·茹拉夫列夫在克罗地亚被拘留，正等待引渡至德国。他是一名经验丰富的潜水员，据推测曾参与一个参与炸毁“北溪”管道的团伙。一年前，波兰曾应柏林请求拒绝引渡他：法院认为茹拉夫列夫的行为不违反波兰法律。 * 俄罗斯外交部表示，俄方不打算停止在国际平台上查明并惩处组织炸毁“北溪”管道真正责任人的工作。俄外交部发言人玛丽亚·扎哈罗娃指出，因天然气管道被炸而遭受损失的欧洲国家迅速阻挠并中止了本国调查，只有德国的执法和司法机关仍在继续处理此案，而且方式“相当独特”。据扎哈罗娃说，德方只关心被告是如何在物理上实施犯罪的，而德国联邦检察院此前认定该被告是按照乌克兰国家机构的指令行事，这一事实至今仍未进入德国司法机关的视野。
+
+普京谈袭击幕后黑手
+
 弗拉基米尔·普京在2024年2月接受塔克·卡尔森采访时，就谁炸毁了“北溪”管道作出了解释。
+
+塔克：“是谁炸毁了北溪管道？”
+
+普京：“肯定是你们\[哈哈哈\]。”
 
 塔克：“那天我很忙，我没有炸毁北溪管道。”
 
 普京：“你个人可能有不在场证明，但中情局没有不在场证明。”
-
-標籤：北溪、北溪-2、новый лонгрид для белой редактуры、国际、俄罗斯、Новый лонгрид для белой редактуры
 
 
 ---
@@ -724,7 +784,7 @@ Anthropic应对：淡化加固，组合化解
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -758,7 +818,7 @@ LiveInternet counter /LiveInternet
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -794,7 +854,7 @@ LiveInternet counter /LiveInternet
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -866,26 +926,6 @@ LiveInternet counter /LiveInternet
 
 
 ---
-### 以媒：内塔尼亚胡拒绝搬离以总理官邸
-
-*2026-12-29 13:57｜更新：2026-12-29 14:32｜俄罗斯卫星通讯社*
-
-据以色列i24NEWS电视台报道，以色列前总理内塔尼亚胡卸任后拒绝搬离总理官邸，直到其位于耶路撒冷的私人住所完成装修。
-
-该电视台报道称：“内塔尼亚胡告知艾森科特，在以色列国家安全局（辛贝特）或总理办公室完成其位于耶路撒冷加沙街的私人住所的装修之前，他不会搬走。”
-
-据该电视台报道，内塔尼亚胡私人住所的装修工程尚未启动，完工时间也未可知。
-
-然而，内塔尼亚胡办公室否认他和妻子计划入住的住宅正在进行装修。他们声称，这位前总理的搬迁只需要一些安保程序，但由于一些无法预见的情况而被推迟。
-
-此前，议会批准了由亚沙尔党领导人加迪·艾森科特领导的新政府，他正式成为以色列第15任总理。艾森科特目前正住在临时住所内，尽管内塔尼亚胡原本应在1月10日前搬离总理官邸。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F0a%2F08%2F1061945276_0%3A233%3A1018%3A640_1920x0_80_0_0_d84721426cdf33c49e9ec523a4f45f33.jpg&q=75"></div><p align="center"><em>真主党战士 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
-
-標籤：以色列、内塔尼亚胡、政治
-
-
----
 ### 阿富汗阿里亚纳航空从中国新购3架飞机并投入运营
 
 *2026-12-29 22:00｜俄罗斯卫星通讯社*
@@ -918,13 +958,33 @@ LiveInternet counter /LiveInternet
 
 U.S. D.O.D. (SSGT Phil Schmitten)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103150%2F87%2F1031508782_0%3A156%3A2860%3A1765_1920x0_80_0_0_9c951b608288704d86389f9c7127df9d.jpg.webp&q=75"></div><p align="center"><em>五角大楼认为中国已放缓扩张核武库 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103150/87/1031508782_0:156:2860:1765_1920x0_80_0_0_9c951b608288704d86389f9c7127df9d.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>五角大楼认为中国已放缓扩张核武库 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
 
 根据五角大楼提交给美国会的一份报告，2025年中国放缓了核武库的扩张，将其核弹头库存维持在600枚的水平。
 
 报告指出：“2025年全年，的核弹头库存虽有小幅增加，但仍保持在600枚的水平。”
 
 標籤：中国、美国、核弹头、核武库
+
+
+---
+### 特朗普：伊朗或向古巴移交武器
+
+*2026-12-30 08:44｜更新：2026-12-30 08:49｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社华盛顿12月30日电 美国总统特朗普称，古巴构成对美国的威胁，并称美方因之发动打击的武器可能由伊朗移交。
+
+特朗普在佛罗里达州与拉丁美洲国家领导人会谈时表示："一些技术是新的，我们正在研究可能会来自哪里。可能是伊朗。"特朗普还称，古巴是美国的威胁。
+
+此外，特朗普表示，美国国务卿鲁比奥正在与古巴代表谈判，进展顺利。
+
+美国总统特朗普12月28日称，美军对哈瓦那港的一处军事设施和一处造船厂实施了打击。据他介绍，这些设施用于组装和测试攻击无人机。他还威胁称，如果古巴采取报复行动，将发动更猛烈的攻击。
+
+古巴领导层表示，美国的侵略行为违反国际法。古巴外交部宣布，与美国断绝外交关系。
+
+俄罗斯外交部坚决谴责美国对古巴使用武力，称其完全没有理由且非法。俄外交部指出，俄方愿在国际法的基础上，协助寻求局势的和平解决。
+
+標籤：国际、美国、古巴、伊朗、武器
 
 
 ---
@@ -1182,67 +1242,51 @@ U.S. D.O.D. (SSGT Phil Schmitten)
 
 
 ---
-### 从会唱歌到以钞票装点：2026年最与众不同的新年枞树
+### 中国“兵马俑”亮相俄罗斯国家历史博物馆
 
-*2026-12-24 17:45｜更新：2026-12-25 09:34｜俄罗斯卫星通讯社*
+*2026-12-30 12:05｜更新：2026-12-30 14:20｜俄罗斯卫星通讯社*
 
-年关将至，一棵棵新年棕树在各地亮起来。从白宫蓝厅到雅加达街头，从里约的海滩到伊斯兰堡的社区，旧年正在这些灯火中温柔退场，而新年，已经在路上。
+“秦始皇兵马俑：永恒的守卫”展览在俄罗斯国家历史博物馆拉开帷幕。来自中国15家博物馆的237件展品亮相，大部分首次在俄罗斯展出，聚焦秦、汉两个重要时期。俄罗斯卫星通讯社镜头记录下观众凝视千年陶俑的瞬间——一场跨越时空的文明对话。
 
-一名即将满15岁的少女与母亲在圣诞树装置旁缓步走过，拍摄于萨尔瓦多拉利伯塔德，2026年12月22日。
+展览“秦始皇兵马俑：永恒的守卫”在俄罗斯国家历史博物馆举行。展览展出了来自中国15家博物馆的237件展品，涵盖了中国历史上两个最重要的时期——秦朝和汉朝。大部分展品此前从未在俄罗斯展出过。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F19%2F1074814456_0%3A0%3A3071%3A2048_600x0_80_0_1_c57a84dd2ec3e49a0c6ac4ce160dfb69.jpg&q=75"></div><p align="center"><em>一名即将满15岁的少女与母亲在圣诞树装置旁缓步走过，拍摄于萨尔瓦多拉利伯塔德，2026年12月22日。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1e/1074889065_0:0:2923:2048_600x0_80_0_1_771f3220c31f19418cac8446815c8690.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>展览“秦始皇兵马俑：永恒的守卫”在俄罗斯国家历史博物馆举行。展览展出了来自中国15家博物馆的237件展品，涵盖了中国历史上两个最重要的时期——秦朝和汉朝。大部分展品此前从未在俄罗斯展出过。 - 俄罗斯卫星通讯社</em></p>
 
-无人机视角下，匈牙利布达佩斯附近的梅杰里大桥横跨多瑙河，为庆祝节日被点亮成一棵圣诞树的模样，2026年12月23日。
+2026年12月29日星期二，观众在俄罗斯国家历史博物馆参观展现中国第一位皇帝秦始皇军队的兵马俑雕塑展览。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F19%2F1074814642_0%3A0%3A3072%3A2047_600x0_80_0_1_b9d52b6f0c619a479fbc0d637b9ada48.jpg&q=75"></div><p align="center"><em>无人机视角下，匈牙利布达佩斯附近的梅杰里大桥横跨多瑙河，为庆祝节日被点亮成一棵圣诞树的模样，2026年12月23日。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1e/1074889249_0:0:3071:2047_600x0_80_0_1_a6a196a0cc49e13c56ba3cc414bed81d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月29日星期二，观众在俄罗斯国家历史博物馆参观展现中国第一位皇帝秦始皇军队的兵马俑雕塑展览。 - 俄罗斯卫星通讯社</em></p>
 
-德国林特尔恩，2026年12月3日。苏珊娜和托马斯·耶罗明夫妇客厅里用纸币装饰的圣诞树。两人因在家中共布置650棵装饰圣诞树，被德国纪录研究所认定为官方世界纪录保持者。
+2026年12月29日星期二， visitors 在俄罗斯国家历史博物馆参观一场展出中国第一位皇帝秦始皇军队的陶俑雕塑展览。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F19%2F1074814826_0%3A0%3A3072%3A2048_600x0_80_0_1_2982b40a5f7433113aac1b694c18388a.jpg&q=75"></div><p align="center"><em>德国林特尔恩，2026年12月3日。苏珊娜和托马斯·耶罗明夫妇客厅里用纸币装饰的圣诞树。两人因在家中共布置650棵装饰圣诞树，被德国纪录研究所认定为官方世界纪录保持者。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1e/1074889433_0:0:3072:2048_600x0_80_0_1_b67fdebfbc32d2125451640236e0f8cf.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月29日星期二， visitors 在俄罗斯国家历史博物馆参观一场展出中国第一位皇帝秦始皇军队的陶俑雕塑展览。 - 俄罗斯卫星通讯社</em></p>
 
-印度班加罗尔，2026年12月21日。年度蛋糕展上展出的一款蛋糕，上面是站立在两棵圣诞树之间的圣诞老人造型。
+展览“秦始皇兵马俑：永恒的守卫”在国家历史博物馆举行。展览展出了来自中国15家博物馆的237件展品，涵盖了中国历史上两个最重要的时期——秦朝和汉朝。大部分展品此前从未在俄罗斯展出过。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F19%2F1074815010_0%3A0%3A3072%3A2048_600x0_80_0_1_a45f3fea3d371f778597f258e2a81455.jpg&q=75"></div><p align="center"><em>印度班加罗尔，2026年12月21日。年度蛋糕展上展出的一款蛋糕，上面是站立在两棵圣诞树之间的圣诞老人造型。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1e/1074889620_0:0:2867:2048_600x0_80_0_1_28e6e1226c76436b43762b7e2540047f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>展览“秦始皇兵马俑：永恒的守卫”在国家历史博物馆举行。展览展出了来自中国15家博物馆的237件展品，涵盖了中国历史上两个最重要的时期——秦朝和汉朝。大部分展品此前从未在俄罗斯展出过。 - 俄罗斯卫星通讯社</em></p>
 
-德国法兰克福圣母和平教堂，2026年12月7日，星期一。德美社区合唱团成员以“歌唱圣诞树”的形式进行表演。
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1e/1074888877_0:0:3087:2048_600x0_80_0_1_d4ddd272a9025849aba8ff64e806ec71.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F19%2F1074815194_0%3A0%3A3072%3A2048_600x0_80_0_1_f2ceda2f6a0e387e400161fd8e45420b.jpg&q=75"></div><p align="center"><em>德国法兰克福圣母和平教堂，2026年12月7日，星期一。德美社区合唱团成员以“歌唱圣诞树”的形式进行表演。 - 俄罗斯卫星通讯社</em></p>
+展览“秦始皇兵马俑：永恒的守卫””在国家历史博物馆举行。展览展出了来自中国15家博物馆的237件展品，涵盖了中国历史上两个最重要的时期——秦朝和汉朝。大部分展品此前从未在俄罗斯展出过。
 
-黎巴嫩贝鲁特烈士广场，2026年12月18日。一名男子正在拍摄一棵装饰中的圣诞树。
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1e/1074889808_0:0:3072:2048_600x0_80_0_1_fe9122fb5495275aa6a10270e26f8c41.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>展览“秦始皇兵马俑：永恒的守卫””在国家历史博物馆举行。展览展出了来自中国15家博物馆的237件展品，涵盖了中国历史上两个最重要的时期——秦朝和汉朝。大部分展品此前从未在俄罗斯展出过。 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F19%2F1074815378_0%3A0%3A3397%3A2047_600x0_80_0_1_0fa22bfae45821a70ce3c99df7532094.jpg&q=75"></div><p align="center"><em>黎巴嫩贝鲁特烈士广场，2026年12月18日。一名男子正在拍摄一棵装饰中的圣诞树。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1e/1074889995_0:0:2817:2048_600x0_80_0_1_178940e2150aadd11b15448ebc1f630f.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F19%2F1074815562_0%3A0%3A3072%3A2047_600x0_80_0_1_6d1facaa3910af3a32c9e699a7e266dc.jpg&q=75"></div>
+2026年12月29日星期二，展现中国第一位皇帝秦始皇军队的陶俑雕塑在莫斯科国家历史博物馆的一场展览中展出。
 
-巴基斯坦伊斯兰堡一处社区，2026年12月23日，星期三。圣诞节庆祝活动前，年轻人们在装饰圣诞树。
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1e/1074890179_0:0:3072:2047_600x0_80_0_1_b9d482b29ed4bb9a861675230267536d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月29日星期二，展现中国第一位皇帝秦始皇军队的陶俑雕塑在莫斯科国家历史博物馆的一场展览中展出。 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F19%2F1074815746_0%3A0%3A1024%3A682_600x0_80_0_1_891fc64289b08c484e244a2d42fe5ba2.jpg&q=75"></div><p align="center"><em>巴基斯坦伊斯兰堡一处社区，2026年12月23日，星期三。圣诞节庆祝活动前，年轻人们在装饰圣诞树。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1e/1074890366_0:0:3209:2048_600x0_80_0_1_2cdbdb89b58b4a4d996c36849a128942.jpg?w=800&ssl=1&quality=75"></div>
 
-比利时布鲁塞尔，2026年12月1日。布鲁塞尔大广场在灯光秀中被点亮，一棵圣诞树挂满彩灯。这场灯光秀是圣诞“冬日奇迹”节庆活动的一部分，该节庆还包括圣诞集市及在布鲁塞尔市中心举办的其他活动。
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1e/1074890553_0:0:2823:2047_600x0_80_0_1_c78961c26cece1b91c9537d255f0282c.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F19%2F1074815930_0%3A0%3A3072%3A2048_600x0_80_0_1_a68f0398d9b9a3b1597b90b9afa12b78.jpg&q=75"></div><p align="center"><em>比利时布鲁塞尔，2026年12月1日。布鲁塞尔大广场在灯光秀中被点亮，一棵圣诞树挂满彩灯。这场灯光秀是圣诞“冬日奇迹”节庆活动的一部分，该节庆还包括圣诞集市及在布鲁塞尔市中心举办的其他活动。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1e/1074890740_0:0:3037:2047_600x0_80_0_1_ad669399020b2156cf19323d4dfcb5c9.jpg?w=800&ssl=1&quality=75"></div>
 
-华盛顿，2026年11月30日，星期一。第一夫人梅拉尼娅·特朗普以“花季绽放的美利坚”为主题的2026年白宫圣诞装饰方案，在白宫蓝厅举行的官方白宫圣诞树媒体预展上亮相。
+2026年12月29日星期二，观众在俄罗斯国家历史博物馆参观一场展现中国第一位皇帝秦始皇军队的陶俑雕塑展览。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F19%2F1074816283_0%3A0%3A3072%3A2048_600x0_80_0_1_d588c4151557cc365a71a4129c9a2790.jpg&q=75"></div><p align="center"><em>华盛顿，2026年11月30日，星期一。第一夫人梅拉尼娅·特朗普以“花季绽放的美利坚”为主题的2026年白宫圣诞装饰方案，在白宫蓝厅举行的官方白宫圣诞树媒体预展上亮相。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1e/1074890924_0:0:3072:2048_600x0_80_0_1_b17fbd4e5376511aa426201a517236af.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月29日星期二，观众在俄罗斯国家历史博物馆参观一场展现中国第一位皇帝秦始皇军队的陶俑雕塑展览。 - 俄罗斯卫星通讯社</em></p>
 
-印度尼西亚雅加达市中心，2026年12月22日，星期二。摩托车手从一棵点亮的圣诞树前驶过，人们在圣诞节前聚集于此。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F19%2F1074816482_0%3A0%3A3072%3A2048_600x0_80_0_1_57ccf5e7450d82fca5093d6d2e555ad6.jpg&q=75"></div><p align="center"><em>印度尼西亚雅加达市中心，2026年12月22日，星期二。摩托车手从一棵点亮的圣诞树前驶过，人们在圣诞节前聚集于此。 - 俄罗斯卫星通讯社</em></p>
-
-智利圣地亚哥巴勒斯坦人俱乐部，2026年12月9日，星期三。智利总统何塞·安东尼奥·卡斯特出席圣诞树点灯仪式。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F19%2F1074816837_0%3A0%3A3072%3A2048_600x0_80_0_1_0d2ca33ac84d79588ae93f35a65cfc72.jpg&q=75"></div><p align="center"><em>智利圣地亚哥巴勒斯坦人俱乐部，2026年12月9日，星期三。智利总统何塞·安东尼奥·卡斯特出席圣诞树点灯仪式。 - 俄罗斯卫星通讯社</em></p>
-
-莫斯科苏哈列夫卡广场。一名年轻女子在斯克利福索夫斯基急救科学研究所院内的节日新年布景前（留影）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F19%2F1074817208_0%3A0%3A2848%3A2048_600x0_80_0_1_000b4cdab94d64f0f8e3e414d3fa4e18.jpg&q=75"></div><p align="center"><em>莫斯科苏哈列夫卡广场。一名年轻女子在斯克利福索夫斯基急救科学研究所院内的节日新年布景前（留影）。 - 俄罗斯卫星通讯社</em></p>
-
-德国柏林御林广场，2026年11月23日，星期一。圣诞市场开幕之际，圣诞树与星形灯饰被点亮。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F19%2F1074817576_0%3A0%3A3071%3A2047_600x0_80_0_1_4bc7292fe9ee43698be855bd2234138b.jpg&q=75"></div><p align="center"><em>德国柏林御林广场，2026年11月23日，星期一。圣诞市场开幕之际，圣诞树与星形灯饰被点亮。 - 俄罗斯卫星通讯社</em></p>
-
-標籤：фото、新年、图集、圣诞树、国际、Фото
+標籤：фото、图集、中国、展览、俄罗斯、莫斯科、Фото
 
 
 ---
@@ -1257,50 +1301,6 @@ U.S. D.O.D. (SSGT Phil Schmitten)
 中国方面认为，黄岩岛是中国固有领土具有充分历史和法理依据。菲律宾领土范围由1898年《巴黎条约》等国际条约明确限定，黄岩岛不在其中。菲方长期企图非法侵占，近年来更是通过国内立法和侵权挑衅加剧事态。中国政府于2024年11月划定并公布黄岩岛领海基线，12月向联合国交存相关声明和海图。中方始终坚持对话协商解决分歧，同时坚定捍卫国家主权和海洋权益。
 
 標籤：中国、黄岩岛、巡逻、南海
-
-
----
-### 中国的“兵马俑”在莫斯科国家历史博物馆
-
-*2026-12-30 12:05｜更新：2026-12-30 12:50｜俄罗斯卫星通讯社*
-
-“兵马俑-永恒的守护者”展览已在莫斯科国家历史博物馆开幕。来自中国15家博物馆的237件展品亮相，大部分首次在俄罗斯展出，聚焦秦、汉两个重要时期。俄罗斯卫星通讯社镜头记录下观众凝视千年陶俑的瞬间——一场跨越时空的文明对话。
-
-展览“兵马俑-永恒的守护者”在国家历史博物馆举行。展览展出了来自中国15家博物馆的237件展品，涵盖了中国历史上两个最重要的时期——秦朝和汉朝。大部分展品此前从未在俄罗斯展出过。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1e%2F1074889065_0%3A0%3A2923%3A2048_600x0_80_0_1_771f3220c31f19418cac8446815c8690.jpg&q=75"></div><p align="center"><em>展览“兵马俑-永恒的守护者”在国家历史博物馆举行。展览展出了来自中国15家博物馆的237件展品，涵盖了中国历史上两个最重要的时期——秦朝和汉朝。大部分展品此前从未在俄罗斯展出过。 - 俄罗斯卫星通讯社</em></p>
-
-2026年12月29日星期二，观众在莫斯科国家历史博物馆参观展现中国第一位皇帝秦始皇军队的兵马俑雕塑展览。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1e%2F1074889249_0%3A0%3A3071%3A2047_600x0_80_0_1_a6a196a0cc49e13c56ba3cc414bed81d.jpg&q=75"></div><p align="center"><em>2026年12月29日星期二，观众在莫斯科国家历史博物馆参观展现中国第一位皇帝秦始皇军队的兵马俑雕塑展览。 - 俄罗斯卫星通讯社</em></p>
-
-2026年12月29日星期二， visitors 在莫斯科国家历史博物馆参观一场展出中国第一位皇帝秦始皇军队的陶俑雕塑展览。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1e%2F1074889433_0%3A0%3A3072%3A2048_600x0_80_0_1_b67fdebfbc32d2125451640236e0f8cf.jpg&q=75"></div><p align="center"><em>2026年12月29日星期二， visitors 在莫斯科国家历史博物馆参观一场展出中国第一位皇帝秦始皇军队的陶俑雕塑展览。 - 俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1e%2F1074889620_0%3A0%3A2867%3A2048_600x0_80_0_1_28e6e1226c76436b43762b7e2540047f.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1e%2F1074888877_0%3A0%3A3087%3A2048_600x0_80_0_1_d4ddd272a9025849aba8ff64e806ec71.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1e%2F1074889808_0%3A0%3A3072%3A2048_600x0_80_0_1_fe9122fb5495275aa6a10270e26f8c41.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1e%2F1074889995_0%3A0%3A2817%3A2048_600x0_80_0_1_178940e2150aadd11b15448ebc1f630f.jpg&q=75"></div>
-
-2026年12月29日星期二，展现中国第一位皇帝秦始皇军队的陶俑雕塑在莫斯科国家历史博物馆的一场展览中展出。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1e%2F1074890179_0%3A0%3A3072%3A2047_600x0_80_0_1_b9d482b29ed4bb9a861675230267536d.jpg&q=75"></div><p align="center"><em>2026年12月29日星期二，展现中国第一位皇帝秦始皇军队的陶俑雕塑在莫斯科国家历史博物馆的一场展览中展出。 - 俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1e%2F1074890366_0%3A0%3A3209%3A2048_600x0_80_0_1_2cdbdb89b58b4a4d996c36849a128942.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1e%2F1074890553_0%3A0%3A2823%3A2047_600x0_80_0_1_c78961c26cece1b91c9537d255f0282c.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1e%2F1074890740_0%3A0%3A3037%3A2047_600x0_80_0_1_ad669399020b2156cf19323d4dfcb5c9.jpg&q=75"></div>
-
-2026年12月29日星期二，观众在莫斯科国家历史博物馆参观一场展现中国第一位皇帝秦始皇军队的陶俑雕塑展览。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1e%2F1074890924_0%3A0%3A3072%3A2048_600x0_80_0_1_b17fbd4e5376511aa426201a517236af.jpg&q=75"></div><p align="center"><em>2026年12月29日星期二，观众在莫斯科国家历史博物馆参观一场展现中国第一位皇帝秦始皇军队的陶俑雕塑展览。 - 俄罗斯卫星通讯社</em></p>
-
-標籤：фото、图集、中国、展览、俄罗斯、莫斯科、Фото
 
 
 ---
@@ -1334,7 +1334,7 @@ LiveInternet counter /LiveInternet
 
 中国, 中国人民解放军, 能力, 军事, 美国, 五角大楼
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F05%2F1b%2F1041612513_0%3A0%3A1140%3A641_1920x0_80_0_0_381e79522459df80abc616be48721e09.jpg&q=75"></div><p align="center"><em>媒体：五角大楼称中国人民解放军海陆空联合作战能力提升 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/05/1b/1041612513_0:0:1140:641_1920x0_80_0_0_381e79522459df80abc616be48721e09.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>媒体：五角大楼称中国人民解放军海陆空联合作战能力提升 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
 
 据《联合早报》援引美国五角大楼最新发布的中国军力年度报告，中国人民解放军2025年展现出更强的海陆空联合作战能力。
 
@@ -1342,7 +1342,7 @@ LiveInternet counter /LiveInternet
 
 报告写道：“这些活动的频率和规模表明，中国正继续努力提高联合作战能力、施加军事压力，并塑造地区安全环境。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103150%2F87%2F1031508782_0%3A389%3A2860%3A1533_1920x0_80_0_0_bcee99d21c0ef0ae357e2b5a11f064e7.jpg&q=75"></div><p align="center"><em>五角大楼认为中国已放缓扩张核武库 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103150/87/1031508782_0:389:2860:1533_1920x0_80_0_0_bcee99d21c0ef0ae357e2b5a11f064e7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>五角大楼认为中国已放缓扩张核武库 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
 
 標籤：中国、中国人民解放军、能力、军事、美国、五角大楼
 
@@ -1400,7 +1400,7 @@ LiveInternet counter /LiveInternet
 
 他补充说：“我们正在系统地提升有着俄罗斯北方之魂，俄罗斯世界的力量之源称号的沃洛格达州在俄罗斯乃至世界范围内的知名度。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F05%2F1a%2F1033769588_0%3A410%3A3072%3A1639_1920x0_80_0_0_612d831c5a1ccaff05d283be116696e0.jpg&q=75"></div><p align="center"><em>俄铁公司将于3月开通前往中国的客运列车 - 俄罗斯卫星通讯社, 1920, 28.02.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/05/1a/1033769588_0:410:3072:1639_1920x0_80_0_0_612d831c5a1ccaff05d283be116696e0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄铁公司将于3月开通前往中国的客运列车 - 俄罗斯卫星通讯社, 1920, 28.02.2026</em></p>
 
 標籤：俄中关系、国际、中国
 
@@ -1434,7 +1434,7 @@ LiveInternet counter /LiveInternet
 
 中国外交部发言人12月28日就美国对发动打击答记者问时表示，美国再次对一个主权国家动武，严重违反国际法，侵犯古巴主权，违反《联合国宪章》宗旨和原则，威胁拉美和加勒比地区乃至世界和平与安全，中方予以强烈谴责。中方敦促美方立即停止对古巴的军事行动、封锁制裁等任何形式的胁迫施压。中方将同国际社会一道，坚定支持古巴维护国家主权和安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1c%2F1074850204_0%3A419%3A3023%3A1628_1920x0_80_0_0_63b748c03d93b1128da1f4066a06d492.jpg.webp&q=75"></div><p align="center"><em>США нанесли точечный удар по Кубе - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1c%2F1074850204_0%3A419%3A3023%3A1628_1920x0_80_0_0_33d527c7a220d455267e860cfc256f3f.jpg&q=75"></div><p align="center"><em>США нанесли точечный удар по Кубе - 俄罗斯卫星通讯社, 1920, 29.12.2026</em></p>
 
 標籤：王毅、中国、古巴、美国、国际
 
@@ -1482,7 +1482,7 @@ LiveInternet counter /LiveInternet
 
 与此同时，乌克兰军方抱怨称，卫星通信系统的中断严重影响了无人机的运作，导致无人机发生损耗。此前曾表示，乌克兰当局接入的“星链”卫星通信线路被大规模违规使用，用于操控无人机。据悉，乌克兰和美国政府均未购买用于军事航空领域的星链服务，SpaceX公司也未同意将其用于该领域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F06%2F06%2F1065853484_0%3A104%3A1350%3A645_1920x0_80_0_0_80bc4bb85435dd5d56be8d772546f3b3.jpg&q=75"></div><p align="center"><em>马斯克 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/06/06/1065853484_0:104:1350:645_1920x0_80_0_0_80bc4bb85435dd5d56be8d772546f3b3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>马斯克 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 標籤：星链、俄罗斯、乌克兰、伊隆•马斯克
 
@@ -1625,3 +1625,21 @@ LiveInternet counter /LiveInternet
 朝中社摘引信件文本指出：“尊敬的金正恩同志，请接受最真诚的新年祝福。我们在过去的一年中按照全面战略伙伴关系的精神快速发展……我们双方无疑将继续展开充满信任、亲密无间的对话和最紧密的合作，共同应对双边、地区和国际日程上的各种紧迫问题。”
 
 標籤：国际、俄罗斯、朝鲜、贺词
+
+
+---
+### 俄第一副总理：俄首批两列高铁列车将于2027年进行出厂测试
+
+*2026-12-30 05:53｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科电 俄罗斯第一副总理曼图罗夫向记者表示，俄罗斯高速铁路的首批两列列车的出厂测试将于2027年启动。
+
+曼图罗夫在谈到列车时说：“首批两列列车将于2027年接受出厂测试。”
+
+曼图罗夫指出，首批两列列车的16节车厢车身已经焊接完成并上色。目前所有车厢都在组装厂处于安装的不同阶段。
+
+曼图罗夫还表示：“工厂已经开始量产车厢。”
+
+高速铁路是指用于运行时速200至400公里列车的专门电气化双线铁路。目前俄罗斯尚无此类铁路。首个试点项目将是莫斯科至圣彼得堡高速铁路，预计将于2028年全线开通运营，终点间运行时间仅需2小时15分钟。目前现有铁路线最快列车运行时间约4小时。
+
+標籤：俄罗斯、高铁、列车、测试

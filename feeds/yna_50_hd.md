@@ -1,3 +1,41 @@
+### 韩政府就美古局势表忧虑 吁和平解决
+
+*2026-12-30 15:00｜朴慧润*
+
+韩联社首尔12月30日电 韩国外交部30日发表评论，对美古局势进一步升级的可能性表示担忧，并呼吁有关各方通过外交手段和平解决问题。
+
+外交部表示，政府正对美古局势升级可能性表示忧虑，并密切关注有关地区紧张局势加剧的动向。政府支持一切旨在维护国际和平与稳定的努力，并希望此次事态能通过美古对话等外交手段，以和平方式得到解决。
+
+这是政府自美国空袭古巴之后，首次对此发表评论。，就保护当地韩侨方案进行讨论。（完）
+
+
+---
+### 韩总统府回应金正恩施政演说：力促朝美对话
+
+*2026-12-30 14:13｜全寅庆*
+
+韩联社首尔12月30日电 韩国总统府青瓦台30日就朝鲜国务委员会委员长金正恩的施政演说表示，韩方将在韩美合作的基础上，持续进行外交努力，推动朝美对话重启。
+
+青瓦台表示，政府在韩半岛不生战、无核化的目标下，全力以赴缓解韩朝紧张局势，推动交流与合作，实现和平共处。青瓦台还强调，作为斡旋者，韩方愿在韩美紧密合作的基础上持续进行外交努力，推动朝美对话尽早重启。
+
+据朝中社报道，金正恩29日出席第十五届最高人民会议第二次会议并发表施政演说，称他对美国总统特朗普仍有好感，只要美方撤回对朝敌对政策，朝方并无理由不与美方友好相处。但他对韩方的态度十分冷淡，称朝方在对外关系方面最需警惕、无条件排斥的对象乃是韩国，并指出朝方应以彻底无视的态度和压倒性力量应对韩国。（完）
+
+
+---
+### SM娱乐宣布EXO三名成员将退出组合
+
+*2026-12-30 14:06｜刘羽安*
+
+韩联社首尔12月30日电 韩国男团EXO成员CHEN（金钟大）、伯贤（边伯贤）和XIUMIN（金珉锡）因专属合约问题与东家SM娱乐长期存在纠纷，三人将退出所属组合。
+
+SM娱乐30日表示，公司与CHEN、伯贤和XIUMIN之间的所有合约关系将于2027年1月7日到期终止。因此，自明年1月8日起，三人将不再是EXO成员。
+
+2023年6月，三人以SM娱乐未履行提供结算资料等义务为由，突然通知公司解除专属合约，双方由此产生纠纷。此后，三人与SM达成协议，暂时平息矛盾，并开始独立开展演艺活动。但不久后，双方又围绕按照约定向SM支付销售额10%的条件陷入法律纠纷。随着纠纷不断发酵，三人未参与EXO正规八辑的制作及演唱会巡演。SM当天突然宣布三人退出组合，被认为是双方矛盾迟迟未能化解、长期持续的结果。
+
+由此，EXO将以六人阵容继续活动。SM娱乐表示，自明年1月8日起，EXO官方Weverse频道的成员名单及个人资料中将不再显示三人的信息。公司向一直以来支持EXO的粉丝表达感谢，希望大家今后继续给予EXO支持与厚爱。（完）
+
+
+---
 ### 韩新型高速作战艇“青枪鱼”交付海军陆战队
 
 *2026-12-30 11:43｜全寅庆*
@@ -32,7 +70,7 @@
 
 报道称，会上就组织问题进行讨论，并补选议员朱昌日为朝鲜国务委员会副委员长，补选赵甬元、朴正天、李景哲、闵承哲、金成基为国务委员会委员。朱昌日在本月18日至21日举行的劳动党第九届中央委员会第三次全会上获得最高人民会议常任委员会委员长提名，并在此次最高人民会议上正式获选，同时获任最高人民会议议长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123001830004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123001830004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -42,7 +80,7 @@
 
 国务委员会是2016年新设立的最高决策机构，取代原国防委员会，负责审议决定经济、社会、外交、安全、统一等对内、对外事务相关的重大事项。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123001740004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123001740004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行。图为最高人民会议常委会委员长朱昌日29日在会上致闭幕词。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -54,7 +92,7 @@
 
 韩联社首尔12月30日电 韩国性平等家庭部和雇佣劳动部30日发行了《2026年女性经济活动白皮书》。据《白皮书》，去年女性就业率为55.3%，较2015年上升5.2个百分点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F27%2FPYH2026082712720001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/27/PYH2026082712720001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：2026首尔招聘博览会现场 韩联社
 
@@ -66,7 +104,7 @@
 
 另外，去年领取育儿假工资的男性共6.72万人，同比增加60.7%，创下历史新高。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F30%2FACK20261230001500881_03_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/30/ACK20261230001500881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 2025年男女平均时薪资料，紫色为男性，青绿色为女性。 《2026年女性经济活动白皮书》截图（图片严禁转载复制）
 
@@ -82,7 +120,7 @@
 
 金正恩称，我对特朗普仍有着好感，我们之间的私人关系非常良好。特朗普屡次提及朝鲜拥核事实，并表明与核能力相当高的国家维持良好关系对美方有利。我也认为，拥有强大力量的两个国家努力避免对立对抗，两国领导人之间保持良好关系，是不错的事情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F30%2FACK20261230000900881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/30/ACK20261230000900881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月29日，金正恩出席第十五届最高人民会议第二次会议并发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -90,7 +128,7 @@
 
 金正恩在演说中严厉批评美国对古巴采取军事行动。他说，美国今年第三次对主权国家动武，严重蹂躏国际法，再一次越过不该逾越的底线。美方频繁对主权国家发起军事打击，尽显其流氓本色。我们绝不接受美方肆无忌惮地侵犯他国主权的行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F30%2FACK20261230000900881_02_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/30/ACK20261230000900881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -98,7 +136,7 @@
 
 金正恩提及“南部边境要塞化工程”称，相关工程是合法的主权行为，旨在永久实现与“敌国”（指韩国）的物理隔离。该工程完工之后，边境地区的军事冲突风险将会大幅降低。若韩方阻碍我们行使主权，并对朝方构成威胁，朝方将果敢采取自卫措施。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002380088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩（中）发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -166,7 +204,7 @@ KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 
 金正恩称，我对特朗普仍有着好感，我们之间的私人关系非常良好。特朗普屡次提及朝鲜拥核事实，并表明与核能力相当高的国家维持良好关系对美方有利。我也认为，拥有强大力量的两个国家努力避免对立对抗，两国领导人之间保持良好关系，是不错的事情。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123001670004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123001670004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月29日，金正恩出席第十五届最高人民会议第二次会议并发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -374,21 +412,13 @@ KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 
 韩国与古巴于2024年2月建立外交关系，去年两国在对方首都分别开设常驻大使馆。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122903370001300_P4.jpg&q=75"></div><p align="center"><em>古巴驻韩大使馆 韩联社</em></p>
 
----
-### 股市收盘：KOSDAQ▲24.10
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
-*2026-12-29 15:33｜中文新闻组*
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
 
-KOSDAQ收盘报761.80点，较前一交易日上升24.10点。
-
-
----
-### 股市收盘：KOSPI▲99.35
-
-*2026-12-29 15:33｜中文新闻组*
-
-KOSPI收盘报5238.44点，较前一交易日上升99.35点。
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>
 
 
 ---
@@ -403,6 +433,14 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 姜由桢在会上表示，中国是韩国在文创内容和旅游产业的重要合作伙伴，文体部将与中方开展互惠性合作，为韩国文化内容和旅游企业进军中国市场创造更多机会，打造两国共同发展的基础。
 
 借今年11月在深圳举行的韩中首脑会谈， 两国商务部门实质性完成了自贸协定第二阶段谈判 。中方承诺在电影和游戏等领域给予韩国“最惠国待遇”，并提升旅游、法律、建筑等领域的开放水平。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121518830001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：姜由桢 韩联社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>
 
 
 ---
@@ -422,6 +460,12 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 资料图片：5月26日，在庆尚南道昌原市，韩国总统李在明出席未来国防战略委员会第一次会议，并听取有关核动力潜艇研发计划的报告。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>
+
 
 ---
 ### 韩国第一代国产护卫舰全部退役
@@ -430,7 +474,7 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 韩联社首尔12月29日电 韩国海军29日在庆尚南道镇海海军基地为第一代国产护卫舰“釜山”号和“清州”号举行退役仪式。至此，韩国海军9艘蔚山级护卫舰全部退役，负责东、西、南部海域防务的各舰队主力舰均已换装新型护卫舰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229001200881_03_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229001200881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 “釜山”号护卫舰 海军供图（图片严禁转载复制）
 
@@ -452,9 +496,15 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 外交部长任雄淳在前一天获悉美国空袭古巴后第一时间主持召开会议研讨对策，并启动海外公民保护工作组。当晚8时起，外交部上调赴古巴旅行警告级别至第三级（建议撤离）。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229000500881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229000500881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>
 
 
 ---
@@ -468,9 +518,15 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 千才玹表示，若曹喜大方面提出回避申请，宪院将再讨论后予以决定。一旦当事方申请法官回避，相关诉讼程序将被叫停。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003300881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228003300881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月28日，在宪法法院前，警力正在执勤。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>
 
 
 ---
@@ -482,15 +538,21 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 推荐委当天向法务部长官李镕喆提交检察总长候选人名单，分别为现任代理检察总长李定炫、现任首尔中央地方公诉厅厅长朴哲宇（音）、法务法人同人所属律师吕运国、法务法人地平所属律师成昌益。李镕喆将在其中选出一人，并提请总统李在明予以提名。获李在明提名的检察总长人选将经国会人事听证后正式获得任命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003200881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228003200881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：检察总长候选人李定炫（左上起顺时针方向）、朴哲宇、吕运国、成昌益 韩联社
 
 前检察总长沈雨廷去年7月离任之后，该职位已空缺约1年5个月。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122813620001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122813620001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月28日，在中央政府果川办公楼，检察总长人选推荐委员会委员长文武一发言。 韩联社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123006120088100_P2.jpg&q=75"></div><p align="center"><em>大田市区发生火灾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123006640088100_P2.jpg&q=75"></div><p align="center"><em>清理泄漏重油</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
 
 
 ---
@@ -500,7 +562,7 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 韩联社首尔12月28日电 韩国外交部长官任雄淳28日下午会见美国驻韩国大使米歇尔·斯蒂尔，双方就“联合情况说明”（韩美领导人2025年会谈成果文件）落实方案等交换了意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003000881_03_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228003000881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月28日，任雄淳（右）会见美国驻韩大使米歇尔·斯蒂尔。 任雄淳社交平台X账号截图（图片严禁转载复制）
 
@@ -508,13 +570,19 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 斯蒂尔当天下午1时53分许抵达位于首尔钟路区的外交部大楼，面对记者提问，其未作答。这是任雄淳就任外长之后，两人首次会面。任雄淳将于明年1月访问美国。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122809940001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122809940001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月28日，米歇尔·斯蒂尔步入外交部大楼。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003000881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228003000881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月28日，任雄淳（右）发文介绍与美国驻韩大使米歇尔·斯蒂尔会见情况。 任雄淳社交平台X账号截图（图片严禁转载复制）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012010088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熊猫“曙宝”攀爬树木</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123006120088100_P2.jpg&q=75"></div><p align="center"><em>大田市区发生火灾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123006640088100_P2.jpg&q=75"></div><p align="center"><em>清理泄漏重油</em></p>
 
 
 ---
@@ -528,7 +596,7 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 据海军介绍，“茶山丁若镛”号长170米、宽21米，8200吨级，配备最新宙斯盾战斗系统、韩国型垂直发射系统和尖端综合声纳探测系统。相较既有的“世宗大王”级宙斯盾驱逐舰，其战斗能力、机动性和生命力均实现跨越式提升。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228001600881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228001600881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月28日，在釜山海军作战基地，“茶山丁若镛”号舰员们在舰艇前合影留念。 韩联社/海军作战司令部供图（图片严禁转载复制）
 
@@ -544,9 +612,15 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 李在明当地时间19日在结束访美启程回国前，曾在美国佛罗里达州瓦科达哈奇湿地公园与随行记者团座谈，具体谈话内容未对外公开。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122002440088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122002440088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：当地时间12月19日，在美国佛罗里达州瓦科达哈契湿地公园，韩国总统李在明与随行记者团座谈。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012010088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熊猫“曙宝”攀爬树木</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123006120088100_P2.jpg&q=75"></div><p align="center"><em>大田市区发生火灾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123006640088100_P2.jpg&q=75"></div><p align="center"><em>清理泄漏重油</em></p>
 
 
 ---
@@ -556,7 +630,7 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 韩联社首尔12月28日电 韩国总统李在明28日在总统府青瓦台向新任国务委员及情报机构负责人颁发任命书。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122806320001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122806320001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月28日，在青瓦台，韩国总统李在明（左）向行政安全部长官韩俊镐颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
 
@@ -564,9 +638,15 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 近日，韩俊镐获任行安部长官持续引发争议，多所高校学生纷纷反对弹劾大法院（最高法院）院长曹喜大，韩国政局陷入混乱。分析认为，李在明在此情况下颁发任命书，或意在扭转当前局面，摆脱施政困局。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122806350001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122806350001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月28日，在青瓦台，韩国总统李在明（左）向国情院院长康锦实颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>
 
 
 ---
@@ -578,7 +658,7 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 李在明前一日在强调公共机构迁往地方的必要性时表示，职权是能够违背他人意愿强制推行某项事务的力量。之后，国民力量批评相关言论为“无视国民意愿的独裁宣言”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228000600881_05_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：李在明 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228000600881_05_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：李在明 韩联社</em></p>
 
 李在明就前一日的言论解释称，职权是赋予公职人员的基本权力。当公共利益与私人利益发生冲突时，若缺乏站在国民立场上进行协调和落实的力量，即没有相应职权，任何矛盾和社会问题都将无法得到解决。他还表示，应先通过讨论和协商缩小分歧，若未能弥合分歧，主管部门公职人员就应行使职权、承担责任，这是公职人员的职责所在。
 
@@ -599,6 +679,14 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 今年3月“自由护盾”演习期间，连级以上联合野外机动训练由去年的51次减至22次。今年8月，美国总统特朗普以他同朝鲜国务委员长会委员金正恩保持良好关系为由，下令缩减韩美联合军演规模。此后，“乙支自由护盾”演习由原定的11天缩短至5天，第二阶段的反攻演习也被取消。
 
 国防部表示，联合军演的调整由韩美双方协商决定。为保持联合防卫态势、提升作战能力，双方将多项训练整合为营级联合训练，并分散至全年实施。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/03/14/PYH2026031407280006000_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：韩美联演现场 韩联社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>
 
 
 ---
@@ -630,45 +718,15 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 据韩国外交部介绍，两国外长重申就维护坚如磐石的韩美同盟关系的意志。任雄淳将于下月访问美国华盛顿，同鲁比奥举行会谈，并就落实韩美元首共识、推进韩半岛无核化等事宜进行讨论。任雄淳还解释，韩国对美贸易顺差并非源自不公正贸易等贸易惯性。在18日举行的韩美首脑会谈上，特朗普就韩国对美贸易顺差提出质疑，并谈及驻韩美军撤离可能性。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F25%2FACK20261225001000881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/25/ACK20261225001000881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月24日，美国国务院发布新闻稿称，韩美外长日前通电话。 美国国务院资料截图（图片严禁转载复制）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012010088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熊猫“曙宝”攀爬树木</em></p>
 
----
-### 李在明召开对美事宜会议 或商讨李特会后续措施
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123006120088100_P2.jpg&q=75"></div><p align="center"><em>大田市区发生火灾</em></p>
 
-*2026-12-24 20:05｜朴慧润*
-
-韩联社首尔12月24日电 韩国总统李在明24日在总统府青瓦台主持召开对美事宜检查会议。据推测，李在明很可能同有关部门就韩美元首会谈结果和后续措施等进行讨论。
-
-国家安保室室长魏圣洛、青瓦台政策室长河骏坰，以及财政经济部、产业通商部和外交部等有关部门高官出席会议。
-
-李在明和美国总统特朗普 于18日（当地时间）在美国佛罗里达州棕榈滩的海湖庄园举行会谈。当时，两国元首商定全面商讨韩国建造核潜艇并获得铀浓缩及乏燃料后处理权限等安全事宜。据悉，韩美相关工作层磋商或于明年初举行。据此推测，当天会上可能就推动工作层磋商取得实质性进展的方案进行讨论。
-
-在韩美元首会谈上，特朗普不仅就美国对美贸易逆差达900亿美元表示不满，还以此为由提出驻韩美军撤离的可能性。当天会议可能就特朗普发言的真实意图进行分析，并就防止经贸问题影响到国家安全方面的方案进行讨论。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122411010001300_P4.jpg&q=75"></div>
-
-资料图片：12月24日，在青瓦台，李在明举行首席秘书和辅佐官会议。 韩联社
-
-
----
-### 李在明呼吁公共机构配合地方迁移计划
-
-*2026-12-24 16:32｜边龙珠*
-
-韩联社首尔12月24日电 韩国总统李在明24日在总统府青瓦台主持召开首席秘书和辅佐官会议，呼吁所有公共机构以负责任的态度，积极参与推进国家均衡发展这一时代课题。
-
-李在明表示，公共机构选址应该从全体国民的便利、国家发展的角度来出发，而不应受个别机构利益得失的影响。公共机构的业务独立性将通过法律、制度、决策结构得到保障，与其所在地区毫无关系。
-
-分析指出，在韩国银行（央行）等部分公共机构反对政府第二轮公共机构地方迁移计划的背景下，李在明上述言论意在以“国家均衡发展”为由，呼吁公共机构协助地方迁移计划。
-
-李在明表示，由首都圈一极体制向全国各地共同发展的多级体制转型，是不可抗拒的时代使命，也是国家级课题。第二轮公共机构地方迁移计划将进一步扩充各地区发展据点、推动各地区发展走深走实，成为国家均衡发展的里程碑。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122410810001300_P4.jpg&q=75"></div>
-
-12月24日，李在明在青瓦台主持召开首席秘书和辅佐官会议。 韩联社
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123006640088100_P2.jpg&q=75"></div><p align="center"><em>清理泄漏重油</em></p>
 
 
 ---
@@ -684,9 +742,15 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 另外，金正恩当天还在平壤议事堂会见建设、体育、科研等部门的有功人员，并对他们今年取得的成就进行表扬。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122800280004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122800280004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 据朝中社12月28日报道，纪念朝鲜民主主义人民共和国宪法节升国旗仪式暨中央宣誓大会前一日在平壤议事堂举行，国务委员会委员长金正恩出席。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>
 
 
 ---
@@ -696,7 +760,7 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 韩联社首尔12月27日电 朝鲜媒体按照“韩朝敌对的两个国家”路线，删除已故最高领导人金正日纪录片中涉及“祖国统一”的表述，以及韩国、韩半岛相关镜头。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000200881_04_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000200881_04_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 图为2012年制作的金正日纪录片原版中出现的韩半岛地图（红圈）。 朝鲜央视画面截图（图片仅限韩国国内使用，严禁转载复制）
 
@@ -704,33 +768,17 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 包含韩国及韩半岛地图的镜头也未出现。原版纪录片中曾出现叠加导弹、雷达、舰艇等图像的韩国地图、金正日身后大型地球仪以红色标示的韩半岛，以及未标注军事分界线的韩半岛地图等画面，而最新版中这些镜头均被删除。片中还出现朝鲜劳动党机关报《劳动新闻》1993年3月刊登的人民军最高司令命令的版面，其中的“南朝鲜”（韩国）、“韩朝”之类的词汇均被打上马赛克。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000200881_05_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000200881_05_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 图为朝媒近期播放的金正日纪录片中出现的《劳动新闻》版面对“南朝鲜““韩朝”等表述进行马赛克处理。 朝鲜央视画面截图（图片仅限韩国国内使用，严禁转载复制）
 
 分析认为，此举主要反映了朝鲜摒弃统一路线，将韩朝关系定性为“敌对的两个国家”关系的政策基调。朝鲜国务委员会委员长金正恩于2023年底宣布“朝韩是正在交战的两个国家”后，朝鲜在宪法和党章党规中都删除“统一”“民族团结”“南朝鲜”相关内容。本月17日，金正恩为金正日去世15周年中央追悼大会上致掉词时也未提及“韩朝统一”。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
----
-### 朝鲜去年经济增速保三 韩朝GDP相差56倍
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
 
-*2026-12-22 15:33｜全寅庆*
-
-韩联社世宗12月22日电 据韩国国家数据处22日发布的“2026年朝鲜主要统计指标”资料，朝鲜2025年经济增长率连续第三年保持在3%以上，人均国民总收入（GNI）增速达9%，但韩朝经济规模和收入水平差距仍较大，分别约为56倍和27倍。
-
-去年朝鲜实际国内生产总值（GDP）增速为3.5%，继2023年（3.1%）和2024年（3.7%）之后连续第三年保持在3%以上。名义GDP为47.2万亿韩元（约合人民币2365.2亿元），为韩国（2676.7万亿韩元）的五十七分之一水平。
-
-名义GNI为48.5万亿韩元，为韩国（2717.1万亿韩元）的五十六分之一水平。朝鲜人均GNI同比增长9%，为187.3万韩元，与韩国（5257万韩元）相差27.1倍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121714240004200_P4.jpg&q=75"></div>
-
-资料图片：12月16日，朝鲜平安北道宣川郡的轻工业工厂和综合服务中心竣工。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
-
-同期，朝鲜贸易总额同比增长16%，为31.3亿美元，为韩国（1.34123万亿美元）的0.2%。出口同比增长30.3%，为4.7亿美元；进口同比增长13.8%，为26.6亿美元。最大贸易对象为中国，对华贸易比重高达98.2%，越南（0.6%）、坦桑尼亚（0.3%）排在其后。
-
-粮食产量同比增长2.3%，为489万吨，较韩国多出75万吨。其中大米产量同比增长4.5%，达225万吨，为韩国的63.5%水平。
-
-人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>
 
 
 ---
@@ -744,6 +792,42 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 惠誉积极评价人工智能（AI）主导韩国经济保持稳健增长，出口表现良好，以及坚实的对外健全性。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2021/07/27/22/PCM20210727000022990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片 韩联社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>
+
+
+---
+### 股市收盘：KOSDAQ▲24.10
+
+*2026-12-29 15:33｜中文新闻组*
+
+KOSDAQ收盘报761.80点，较前一交易日上升24.10点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>
+
+
+---
+### 股市收盘：KOSPI▲99.35
+
+*2026-12-29 15:33｜中文新闻组*
+
+KOSPI收盘报5238.44点，较前一交易日上升99.35点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>
+
 
 ---
 ### 15：30外汇汇率：1美元=1330.3韩元
@@ -751,6 +835,12 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 *2026-12-29 15:30｜中文新闻组*
 
 韩元对美元汇率报1330.3，较前一交易日上升5.5韩元。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>
 
 
 ---
@@ -770,6 +860,12 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229002100881_02_i_P4.jpg&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>
+
 
 ---
 ### 韩企农心在上海虹桥祥源希尔顿打造辛拉面体验区
@@ -786,6 +882,12 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 农心在上海虹桥祥源希尔顿酒店打造辛拉面体验区。 农心供图（图片严禁转载复制）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>
+
 
 ---
 ### 股市开盘：KOSPI▲42.09
@@ -793,6 +895,12 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 *2026-12-29 09:01｜中文新闻组*
 
 KOSPI开盘报5181.18点，较前一交易日上升42.09点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>
 
 
 ---
@@ -802,6 +910,12 @@ KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 
 KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>
+
 
 ---
 ### 股市收盘：KOSDAQ▲0.47
@@ -809,6 +923,12 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 *2026-12-28 15:33｜中文新闻组*
 
 KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>
 
 
 ---
@@ -818,6 +938,12 @@ KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 
 KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>
+
 
 ---
 ### 15：30外汇汇率：1美元=1335.8韩元
@@ -825,6 +951,12 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 *2026-12-28 15:31｜中文新闻组*
 
 韩元对美元汇率报1335.8，较前一交易日下跌1.7韩元。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>
 
 
 ---
@@ -834,6 +966,12 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 KOSPI开盘报5173.20点，较前一交易日下跌73.23点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>
+
 
 ---
 ### 股市开盘：KOSDAQ▼6.82
@@ -841,3 +979,9 @@ KOSPI开盘报5173.20点，较前一交易日下跌73.23点。
 *2026-12-28 09:01｜中文新闻组*
 
 KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>年末购彩</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123012420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“曙宝”爬树</em></p>

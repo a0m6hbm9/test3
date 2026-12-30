@@ -1586,7 +1586,7 @@ CSIS前副局長瓊斯（Alan Jones）表示，加拿大處理國家安全問題
 
 本周聽證焦點：如何公開討論涉及國家安全的機密信息，及如何在聽證過程中傳達這些信息？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcanada-chine-drapeau.jpg&q=75"></div><p align="center"><em>加拿大和中國的國旗。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/canada-chine-drapeau.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大和中國的國旗。</em></p>
 
 2022 年僑務辦另一名前雇員已曾因類似理由被加拿大視為不可入境。 照片：pool/afp via getty images / JASON LEE
 
@@ -1992,7 +1992,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 加拿大媒體《環球郵報》獲得的一份談話錄音顯示，加拿大華人聯合總會（CCSA）和加拿大華人社團聯席會（CACA）的會長人選必須通過中國駐溫哥華總領事館的政治審查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftrudeau-20230404.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/trudeau-20230404.png?w=800&ssl=1&quality=75"></div>
 
 特魯多政府被催促允許兩個調查外國選舉干預指的機構查閱內閣文件。 照片：La Presse canadienne / Chris Young
 

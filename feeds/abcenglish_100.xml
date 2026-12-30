@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-30T04:40:33+00:00</updated>
+  <updated>2026-12-30T05:46:36+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,124 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/cadibarra-wins-line-honours-in-revised-melbourne-to-hobart/107545906</id>
+    <title>Cadibarra wins line honours in revised Melbourne to Hobart yacht race</title>
+    <updated>2026-12-30T05:46:36+00:00</updated>
+    <content type="html"><![CDATA[<p>Cadibarra, skippered by Paul Roberts, has secured line honours at the Melbourne to Hobart Yacht Race.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/cadibarra-wins-line-honours-in-revised-melbourne-to-hobart/107545906"/>
+    <summary>Cadibarra, skippered by Paul Roberts, has secured line honours at the Melbourne to Hobart Yacht Race.</summary>
+    <category term="Sailing"/>
+    <category term="Sport"/>
+    <published>2026-12-30T05:46:36+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/footage-from-adelaide-death-in-custody-reviewed/107545232</id>
+    <title>SA Police review death in custody footage after 'delay'</title>
+    <updated>2026-12-30T05:44:33+00:00</updated>
+    <author>
+      <name>Will Hunter</name>
+    </author>
+    <content type="html"><![CDATA[<p>South Australia's acting police commissioner says she has now viewed body-worn camera footage from the scene of a death in custody, after waiting for CCTV footage which also captured the Boxing Day incident.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/footage-from-adelaide-death-in-custody-reviewed/107545232"/>
+    <summary>South Australia's acting police commissioner says she has now viewed body-worn camera footage from the scene of a death in custody, after waiting for CCTV footage which also captured the Boxing Day incident.</summary>
+    <category term="Police"/>
+    <category term="Indigenous Australians"/>
+    <category term="Black Deaths In Custody"/>
+    <published>2026-12-30T05:44:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/port-stephens-residents-call-for-flood-protection/107544792</id>
+    <title>Residents demand flood protection after Christmas Day deluge</title>
+    <updated>2026-12-30T05:41:37+00:00</updated>
+    <author>
+      <name>Piper Duffy and Ben Clifford</name>
+    </author>
+    <content type="html"><![CDATA[<p>Residents in coastal areas of the Hunter will spend the New Year break cleaning up after a Christmas downpour that exposed drainage issues.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/port-stephens-residents-call-for-flood-protection/107544792"/>
+    <summary>Residents in coastal areas of the Hunter will spend the New Year break cleaning up after a Christmas downpour that exposed drainage issues.</summary>
+    <category term="Disaster and Emergency Response"/>
+    <category term="Floods"/>
+    <category term="Regional Communities"/>
+    <published>2026-12-30T05:41:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/melbourne-man-allegedly-lit-fire-refused-bail/107545548</id>
+    <title>Man who allegedly lit fire on total fire ban day likely to face jail time</title>
+    <updated>2026-12-30T05:20:44+00:00</updated>
+    <author>
+      <name>Ethan White</name>
+    </author>
+    <content type="html"><![CDATA[<p>A Melbourne man, who a court heard deliberately lit a fire knowing it was a a total fire ban day on Victoria's Mornington Peninsula, has been refused bail.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/melbourne-man-allegedly-lit-fire-refused-bail/107545548"/>
+    <summary>A Melbourne man, who a court heard deliberately lit a fire knowing it was a a total fire ban day on Victoria's Mornington Peninsula, has been refused bail.</summary>
+    <category term="Courts"/>
+    <category term="Fires"/>
+    <published>2026-12-30T05:20:44+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/200-kilogram-colombian-cocaine-haul-in-melbourne/107545720</id>
+    <title>Christmas Eve cocaine haul worth $60 million, police say</title>
+    <updated>2026-12-30T05:17:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Authorities say they found 200kg of drugs inside five duffel bags sent to Melbourne from a Colombian crime syndicate.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/200-kilogram-colombian-cocaine-haul-in-melbourne/107545720"/>
+    <summary>Authorities say they found 200kg of drugs inside five duffel bags sent to Melbourne from a Colombian crime syndicate.</summary>
+    <category term="Drug Offences"/>
+    <published>2026-12-30T05:17:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/ipswich-ai-data-centre-approved/107545030</id>
+    <title>Ipswich AI data centre approved without public consultation</title>
+    <updated>2026-12-30T05:14:32+00:00</updated>
+    <author>
+      <name>Liz Gwynn</name>
+    </author>
+    <content type="html"><![CDATA[<p>The seven-storey data centre was quietly approved three days before Christmas despite locals' concerns.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/ipswich-ai-data-centre-approved/107545030"/>
+    <summary>The seven-storey data centre was quietly approved three days before Christmas despite locals' concerns.</summary>
+    <category term="AI"/>
+    <category term="Environment"/>
+    <category term="Community Organisations"/>
+    <category term="Local Government"/>
+    <published>2026-12-30T05:14:32+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/jarman-impey-indigenous-leader/107545496</id>
+    <title>How 'driving force' Jarman Impey led for First Nations players</title>
+    <updated>2026-12-30T04:56:50+00:00</updated>
+    <author>
+      <name>Sophie Holder</name>
+    </author>
+    <content type="html"><![CDATA[<p>Three weeks before he died, the Hawthorn defender spoke to dozens of First Nations players about connection. The AFL says he was a mentor to many young Indigenous players.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/jarman-impey-indigenous-leader/107545496"/>
+    <summary>Three weeks before he died, the Hawthorn defender spoke to dozens of First Nations players about connection. The AFL says he was a mentor to many young Indigenous players.</summary>
+    <category term="AFL"/>
+    <category term="Accidents and Emergency Incidents"/>
+    <category term="Sport"/>
+    <category term="Australian Rules Football"/>
+    <published>2026-12-30T04:56:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/south-west-wilderness-bushfire-dry-lightning/107545330</id>
+    <title>Dry lightning starts bushfires in Tasmania's south-west wilderness</title>
+    <updated>2026-12-30T04:50:17+00:00</updated>
+    <author>
+      <name>Loretta Lohberger</name>
+    </author>
+    <content type="html"><![CDATA[<p>Dry lightning has started at least five fires in Tasmania's remote south-west, prompting the closure of the South Coast Track. Meanwhile, the Three Capes Track in the state's south-east will reopen after a bushfire there was extinguished.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/south-west-wilderness-bushfire-dry-lightning/107545330"/>
+    <summary>Dry lightning has started at least five fires in Tasmania's remote south-west, prompting the closure of the South Coast Track. Meanwhile, the Three Capes Track in the state's south-east will reopen after a bushfire there was extinguished.</summary>
+    <category term="Bushfires"/>
+    <published>2026-12-30T04:50:17+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/honey-biscuit-history-german-migrants-south-australia-christmas/107542582</id>
     <title>The honey biscuit's journey from medieval Europe to modern South Australia</title>
@@ -139,12 +257,12 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/hawks-players-gather-at-club-after-jarman-impey-death/107544702</id>
-    <title>Hawks players gather at club HQ following death of Jarman Impey</title>
+    <title>'This will never feel real': Hawks players lead tributes for Jarman Impey</title>
     <updated>2026-12-29T23:47:16+00:00</updated>
-    <content type="html"><![CDATA[<p>Tributes are continuing to flow for Hawthorn AFL player Jarman Impey, with Tom Mitchell describing his ex-teammate as the "most caring and encouraging person".
+    <content type="html"><![CDATA[<p>Tributes from heartbroken teammates of Jarman Impey have been posted to social media in the wake of the AFL star's tragic death.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-30/hawks-players-gather-at-club-after-jarman-impey-death/107544702"/>
-    <summary>Tributes are continuing to flow for Hawthorn AFL player Jarman Impey, with Tom Mitchell describing his ex-teammate as the "most caring and encouraging person".</summary>
+    <summary>Tributes from heartbroken teammates of Jarman Impey have been posted to social media in the wake of the AFL star's tragic death.</summary>
     <category term="Sport"/>
     <category term="AFL"/>
     <category term="Australian Rules Football"/>
@@ -164,6 +282,7 @@
     <category term="Indigenous Culture"/>
     <category term="AI"/>
     <category term="Archaeology"/>
+    <category term="Art"/>
     <published>2026-12-29T23:35:46+00:00</published>
   </entry>
   <entry>
@@ -184,15 +303,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/australia-vs-new-zealand-boxing-day-test-live-updates-day-five/107543468</id>
-    <title>Live: Brilliant runout keeps Aussie hopes alive as Kiwis chase 201 for victory</title>
+    <title>Breaking: Boxing Day Test ends in a draw as rain washes out thrilling finale</title>
     <updated>2026-12-29T22:31:36+00:00</updated>
     <author>
       <name>Andrew McGarry and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>Australia has set New Zealand a target of 201 runs on the final afternoon of a gripping Boxing Day Test, after being bowled out in their second innings for 346. Follow live.
+    <content type="html"><![CDATA[<p>Rain has ruined what should have been a thrilling finale to the Boxing Day Test, with play suspended after just two balls in the evening session of day five. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-30/australia-vs-new-zealand-boxing-day-test-live-updates-day-five/107543468"/>
-    <summary>Australia has set New Zealand a target of 201 runs on the final afternoon of a gripping Boxing Day Test, after being bowled out in their second innings for 346. Follow live.</summary>
+    <summary>Rain has ruined what should have been a thrilling finale to the Boxing Day Test, with play suspended after just two balls in the evening session of day five. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-29T22:31:36+00:00</published>
@@ -209,14 +328,18 @@
     <published>2026-12-29T21:49:36+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/sydney-hobart-yacht-race-overall-handicap/107544492</id>
-    <title>Sydney Hobart overall winner expected today</title>
+    <id>https://www.abc.net.au/news/2026-12-30/sydney-hobart-yacht-race-overall-bci-origami/107544492</id>
+    <title>'We broke a lot of stuff': Ordeal ends with Sydney Hobart triumph</title>
     <updated>2026-12-29T21:32:04+00:00</updated>
-    <content type="html"><![CDATA[<p>The top contenders for handicap winner of the 2026 Sydney Hobart Yacht race are due in Hobart today.
+    <author>
+      <name>James Dunlevie</name>
+    </author>
+    <content type="html"><![CDATA[<p>A team of "friends" is set to win the 2026 Sydney Hobart Yacht Race Overall Handicap prize — after an ordeal during which they almost ran out of food.
 </p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/sydney-hobart-yacht-race-overall-handicap/107544492"/>
-    <summary>The top contenders for handicap winner of the 2026 Sydney Hobart Yacht race are due in Hobart today.</summary>
+    <link href="https://www.abc.net.au/news/2026-12-30/sydney-hobart-yacht-race-overall-bci-origami/107544492"/>
+    <summary>A team of "friends" is set to win the 2026 Sydney Hobart Yacht Race Overall Handicap prize — after an ordeal during which they almost ran out of food.</summary>
     <category term="Sailing"/>
+    <category term="Sport"/>
     <published>2026-12-29T21:32:04+00:00</published>
   </entry>
   <entry>
@@ -245,128 +368,5 @@
     <category term="Nature"/>
     <category term="Marine Biology"/>
     <published>2026-12-29T21:01:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/ultrasound-waits-alice-springs-nt-sonographer-shortage/107540084</id>
-    <title>Alice Springs patient referred for urgent ultrasound left waiting for months</title>
-    <updated>2026-12-29T20:53:39+00:00</updated>
-    <author>
-      <name>Elsie Lange</name>
-    </author>
-    <content type="html"><![CDATA[<p>People across the Northern Territory are waiting long periods for ultrasounds even with urgent referrals, with health professionals accusing the NT government of being "asleep at the wheel".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/ultrasound-waits-alice-springs-nt-sonographer-shortage/107540084"/>
-    <summary>People across the Northern Territory are waiting long periods for ultrasounds even with urgent referrals, with health professionals accusing the NT government of being "asleep at the wheel".</summary>
-    <category term="Public Health"/>
-    <category term="Radiology"/>
-    <category term="Doctors and Medical Professionals"/>
-    <category term="Pregnancy and Childbirth"/>
-    <published>2026-12-29T20:53:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/swan-reach-and-wirrina-cove-fires-contained/107544456</id>
-    <title>'At least' eight properties saved from Swan Reach fire, CFS says</title>
-    <updated>2026-12-29T20:52:03+00:00</updated>
-    <author>
-      <name>Matthew Ward Agius and Daniel Keane</name>
-    </author>
-    <content type="html"><![CDATA[<p>At least eight properties were saved from a fire which ripped through more than 1,150 hectares of grass and scrub near Swan Reach on the River Murray during Tuesday's catastrophic conditions, the CFS says.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/swan-reach-and-wirrina-cove-fires-contained/107544456"/>
-    <summary>At least eight properties were saved from a fire which ripped through more than 1,150 hectares of grass and scrub near Swan Reach on the River Murray during Tuesday's catastrophic conditions, the CFS says.</summary>
-    <category term="Bushfires"/>
-    <category term="Regional Communities"/>
-    <category term="Emergency Services"/>
-    <published>2026-12-29T20:52:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416</id>
-    <title>Google says Gemini AI code stolen by hackers in potential world first</title>
-    <updated>2026-12-29T20:47:01+00:00</updated>
-    <content type="html"><![CDATA[<p>Experts say the hack marks the first publicly known occurrence of code theft from a leading AI company.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"/>
-    <summary>Experts say the hack marks the first publicly known occurrence of code theft from a leading AI company.</summary>
-    <category term="Cyber Security"/>
-    <category term="Cyber Crime"/>
-    <category term="Computer Science"/>
-    <category term="Information Technology Industry"/>
-    <category term="AI"/>
-    <published>2026-12-29T20:47:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330</id>
-    <title>US allies criticise Cuba strike as America points finger at Iran</title>
-    <updated>2026-12-29T20:31:36+00:00</updated>
-    <author>
-      <name>Brad Ryan</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Trump administration is under pressure to produce evidence of the "direct threat" it claims Cuba posed to the US, as condemnation of Monday's bombing in Havana mounts within America and abroad.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330"/>
-    <summary>The Trump administration is under pressure to produce evidence of the "direct threat" it claims Cuba posed to the US, as condemnation of Monday's bombing in Havana mounts within America and abroad.</summary>
-    <category term="World Politics"/>
-    <category term="War"/>
-    <category term="International Law"/>
-    <published>2026-12-29T20:31:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/severe-weather-warning-for-large-parts-of-queensland-wednesday/107543864</id>
-    <title>Queenslanders end 2026 sweltering through severe heatwave</title>
-    <updated>2026-12-29T20:19:57+00:00</updated>
-    <author>
-      <name>Aisling Brennan, Dan McCray, and Bella Munro</name>
-    </author>
-    <content type="html"><![CDATA[<p>Temperatures are forecast to reach the mid- to high-30s across affected areas, with some inland towns expected to exceed 40 degrees Celsius.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/severe-weather-warning-for-large-parts-of-queensland-wednesday/107543864"/>
-    <summary>Temperatures are forecast to reach the mid- to high-30s across affected areas, with some inland towns expected to exceed 40 degrees Celsius.</summary>
-    <category term="Heatwaves"/>
-    <category term="Weather"/>
-    <category term="Public Emergencies"/>
-    <published>2026-12-29T20:19:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/eden-ponders-future-without-native-forest-logging/107505194</id>
-    <title>Timber town ponders future as logging ban looms</title>
-    <updated>2026-12-29T20:01:12+00:00</updated>
-    <author>
-      <name>Isla Evans and Joshua Becker</name>
-    </author>
-    <content type="html"><![CDATA[<p>Eden was once best known for its woodchip mill and tuna fishing industry, but with the fishing industry reduced and a ban on native forest logging looming, the community is facing an uncertain future.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/eden-ponders-future-without-native-forest-logging/107505194"/>
-    <summary>Eden was once best known for its woodchip mill and tuna fishing industry, but with the fishing industry reduced and a ban on native forest logging looming, the community is facing an uncertain future.</summary>
-    <category term="Forestry, Logging and Timber Industry"/>
-    <category term="Environmentally Sustainable Business"/>
-    <category term="Environmental Policy"/>
-    <category term="Regional Communities"/>
-    <published>2026-12-29T20:01:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/cricket-australia-new-zealand-boxing-day-test-cameron-green/107544404</id>
-    <title>Green hints at reason for failure to convert Test starts</title>
-    <updated>2026-12-29T19:51:28+00:00</updated>
-    <content type="html"><![CDATA[<p>After wasting another promising start with the bat, Cameron Green suggests why he has missed out on posting a big score in the Test series against New Zealand.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/cricket-australia-new-zealand-boxing-day-test-cameron-green/107544404"/>
-    <summary>After wasting another promising start with the bat, Cameron Green suggests why he has missed out on posting a big score in the Test series against New Zealand.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-29T19:51:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/wildlife-hospital-wacol-demand-rise-injured-animals/107474822</id>
-    <title>Wildlife hospital treating up to 300 animals a day as demand surges</title>
-    <updated>2026-12-29T19:47:50+00:00</updated>
-    <author>
-      <name>Liz Gwynn</name>
-    </author>
-    <content type="html"><![CDATA[<p>A frog with a fractured femur is among the unique cases treated at this wildlife hospital, where the influx of animals needing care is putting pressure on frontline workers.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/wildlife-hospital-wacol-demand-rise-injured-animals/107474822"/>
-    <summary>A frog with a fractured femur is among the unique cases treated at this wildlife hospital, where the influx of animals needing care is putting pressure on frontline workers.</summary>
-    <category term="Animals"/>
-    <published>2026-12-29T19:47:50+00:00</published>
   </entry>
 </feed>

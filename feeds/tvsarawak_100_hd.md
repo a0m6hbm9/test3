@@ -1,8 +1,32 @@
+### 印尼捣破跨境黄金走私网 疑经砂入马涉款逾6亿令吉
+
+*2026-12-30 05:34｜Jeeridyne*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-9.06.58-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+（雅加达30日讯）印尼警方侦破西加里曼丹孟加影一宗非法采金案，揭发一个涉嫌通过砂边境，将黄金从印尼走私至马来西亚的跨境犯罪网络，过去6年走私的黄金总值估计高达2.7兆印尼盾，折合近6亿1000万令吉。
+
+根据砂电视台驻印尼记者大卫安德烈亚斯报道，印尼警察刑事侦查局特别犯罪调查主任比斯莫特古普拉科索指出，警方在接获民众举报，指西加里曼丹孟加影存在非法采金活动后，随即展开调查，并成功揭发这个运作多年的黄金走私集团。
+
+警方目前锁定5名嫌犯，其中4人已落网，另一人仍在逃，警方正全力追缉。
+
+比斯莫昨天在记者会上披露，调查发现，一名姓名缩写为LS的嫌犯，相信是该走私集团幕后主谋，主要负责为矿工提供资金及重型机械，并集中收购非法开采的黄金，再走私至马来西亚出售。
+
+他透露，该集团相信自2020年底开始运作，多年来频繁将黄金运出印尼，涉及交易金额相当庞大。
+
+“LS从2020年开始涉及黄金走私活动，每个月可运送2至4次，每次运送的黄金重量可达5公斤。根据估算，过去6年经西加里曼丹边境关卡走私出境的黄金，总值约达2.7兆印尼盾。”
+
+据了解，这起案件是印尼警方近期在全国展开打击非法采矿行动中取得的重大成果之一。
+
+警方也在相关执法行动中查扣16.97公斤黄金，以及三种不同货币的现金。
+
+
+---
 ### 【叶耀星杯】Tay Motors-X力压群雄 勇夺男子组冠军
 
 *2026-12-30 04:30｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.50.54-AM-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-11.50.54-AM-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋30日讯）由七哩篮球协会举办的第五届叶耀星杯篮球赛昨晚圆满落幕，Tay Motors-X在男子公开组赛事中脱颖而出，成功夺得冠军。
 
@@ -26,7 +50,7 @@
 
 *2026-12-30 04:00｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.44.16-AM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-11.44.16-AM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋30日讯）七哩篮球俱乐部主席本固鲁赖文麒指出，本届赛事共有43支球队报名参赛，历时约一个半月，吸引诗巫及其他地区球队远道而来，展现本地篮球运动的热度。
 
@@ -48,7 +72,7 @@
 
 *2026-12-30 03:56｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-15-3.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-15-3.png?w=1200&ssl=1&quality=75"></div>
 
 （古晋30日讯）配合古晋河滨公园举行的2027年跨年倒数庆典，古晋市区10处道路将于12月31日起分阶段实施封路及改道措施，以确保交通顺畅。
 
@@ -88,35 +112,7 @@
 
 他也勉励球员，无论比赛成绩如何，都应从每一场比赛中学习，不断进步，并将体育精神延续下去。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.44.15-AM.jpeg&q=75"></div><p align="center"><em>哥打圣淘沙区议员叶耀星鼓励更多年轻人积极参与体育活动，培养健康生活习惯。（拍摄：张智为）</em></p>
-
-
----
-### 安华矢言新年弥补不足 继续履行人民重托
-
-*2026-12-30 03:27｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-4.59.58-PM.jpeg&q=75"></div>
-
-（吉隆坡30日讯）首相拿督斯里安华矢言，将以崭新的决心与精神迈入新的一年，继续致力于弥补不足，不负人民所托。
-
-他在脸书发文指出，尽管2026年取得多项成就，也面对诸多挑战，但仍有许多方面有待改善，以确保国家持续向前迈进。
-
-“我们仍有许多不足需要改善，也有许多使命尚待履行。承蒙真主庇佑，我们将以崭新的决心与精神迈入新的一年。”
-
-安华回顾过去一年的历程时指出，2026年留下了许多故事，有喜悦，也有失落，有日益深厚的友谊，也有共同庆祝的成就。
-
-他说，政府持续致力于巩固经济、促进投资及扩大就业机会，同时加大对人民的援助力度，并维持补贴政策。
-
-“在追求国家远大目标的同时，我们始终脚踏实地。政府持续巩固经济、促进投资、扩大就业机会、增加人民援助及维持补贴，同时不断改善教育、医疗及基础设施。”
-
-安华指出，政府也持续推进体制与教育改革，完善治理机制，同时打击贪污及杜绝资源流失的工作从未松懈。
-
-在国际层面，他表示，大马持续搭建友谊桥梁、深化合作，并倡导正义、和平与人道主义原则。
-
-他也对过去一年所获得的一切恩赐表达感恩，从每一次失去中有所感悟并坦然接受，同时感谢所有为这一年增添色彩的人。
-
-“为了我们深爱的马来西亚，也为了始终铭记于心的你们。”
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-11.44.15-AM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>哥打圣淘沙区议员叶耀星鼓励更多年轻人积极参与体育活动，培养健康生活习惯。（拍摄：张智为）</em></p>
 
 
 ---
@@ -206,35 +202,11 @@ JPJ Sarawak turut menasihatkan orang ramai supaya tidak membuat spekulasi atau m
 
 
 ---
-### 336 kenderaan diperiksa di Kuching, Samarahan
-
-*2026-12-29 05:32｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-29T132944.608.png&q=75"></div>
-
-KUCHING, 29 Dis: Sebanyak 336 kenderaan pelbagai jenis diperiksa Jabatan Pengangkutan Jalan (JPJ) Sarawak menerusi Ops Krismas 2026 yang dijalankan di sekitar Kuching dan Samarahan, semalam.
-
-Operasi yang dilaksanakan Unit Operasi JPJ Kuching itu melibatkan rondaan dan pemantauan bagi memastikan pengguna jalan raya mematuhi peraturan serta undang-undang yang ditetapkan.
-
-Menurut kenyataan JPJ Sarawak, hasil pemeriksaan mendapati beberapa kesalahan dikesan, antaranya tidak memiliki lesen memandu, lesen memandu tamat tempoh, Lesen Kenderaan Motor (LKM) tamat tempoh serta tiada perlindungan insurans kenderaan.
-
-“Pemeriksaan turut mengesan kesalahan lain yang melibatkan aspek teknikal kenderaan.
-
-“Semua kesalahan yang dikenal pasti telah diambil tindakan sewajarnya mengikut peruntukan undang-undang dan peraturan yang sedang berkuat kuasa,” menurut kenyataan itu.
-
-Dalam pada itu, JPJ Sarawak menasihatkan orang ramai supaya memastikan lesen memandu, LKM dan perlindungan insurans kenderaan masing-masing sentiasa sah.
-
-Pengguna jalan raya juga diingatkan supaya memastikan kenderaan berada dalam keadaan baik dan selamat digunakan bagi mengurangkan risiko kemalangan.
-
-JPJ Sarawak menegaskan bahawa pematuhan terhadap peraturan jalan raya merupakan tanggungjawab setiap pengguna demi menjamin keselamatan diri sendiri serta pengguna jalan raya lain.-TVS
-
-
----
 ### Polis Indonesia bongkar sindiket seludup emas RM610 juta ke Malaysia
 
 *2026-12-29 13:55｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-9.06.58-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-9.06.58-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 JAKARTA, 29 Dis: Polis Indonesia membongkar sindiket perlombongan emas haram di Bengkayang, Kalimantan Barat, yang dipercayai menyeludup emas bernilai 2.7 trilion rupiah (hampir RM610 juta) ke Malaysia sejak akhir 2020.
 
@@ -258,11 +230,59 @@ Bismo berkata, polis turut menyita 16.97 kilogram emas serta wang tunai dalam ti
 
 
 ---
+### 柔警捣破31贩毒集团 起获逾1.57亿令吉毒品
+
+*2026-12-29 10:54｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F980986674_2268907473666520_3626360004640084110_n.jpg&q=75"></div>
+
+（新山29日讯）今年1月1日至11月30日，柔佛警方成功捣破31个贩毒集团，并逮捕102名集团成员。
+
+柔州副总警长何泉发指出，警方在一连串行动中，共起获总值1亿5775万令吉毒品，并充公贩毒集团总值496万令吉各类资产。
+
+他表示，在上述期间，柔佛毒品罪案调查组共针对各项毒品罪行逮捕2万2589人，并起获3296公斤及1万4130公升毒品。
+
+何泉发今日代表柔州总警长拿督拉哈曼主持柔州警方常月集会时，这么表示。
+
+另一方面，他指出，柔州警方今年首11个月在商业罪案方面，共开档调查1万2306宗案件，相较去年同期的1万零948宗有所增加。
+
+至于提控方面，今年共有2932宗商业罪案成功在法庭提控，相比2025年的736宗，增加2196宗，增幅达298.4%。
+
+
+---
+### 安华矢言新年弥补不足 继续履行人民重托
+
+*2026-12-30 03:27｜Siaw Yan*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-4.59.58-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡30日讯）首相拿督斯里安华矢言，将以崭新的决心与精神迈入新的一年，继续致力于弥补不足，不负人民所托。
+
+他在脸书发文指出，尽管2026年取得多项成就，也面对诸多挑战，但仍有许多方面有待改善，以确保国家持续向前迈进。
+
+“我们仍有许多不足需要改善，也有许多使命尚待履行。承蒙真主庇佑，我们将以崭新的决心与精神迈入新的一年。”
+
+安华回顾过去一年的历程时指出，2026年留下了许多故事，有喜悦，也有失落，有日益深厚的友谊，也有共同庆祝的成就。
+
+他说，政府持续致力于巩固经济、促进投资及扩大就业机会，同时加大对人民的援助力度，并维持补贴政策。
+
+“在追求国家远大目标的同时，我们始终脚踏实地。政府持续巩固经济、促进投资、扩大就业机会、增加人民援助及维持补贴，同时不断改善教育、医疗及基础设施。”
+
+安华指出，政府也持续推进体制与教育改革，完善治理机制，同时打击贪污及杜绝资源流失的工作从未松懈。
+
+在国际层面，他表示，大马持续搭建友谊桥梁、深化合作，并倡导正义、和平与人道主义原则。
+
+他也对过去一年所获得的一切恩赐表达感恩，从每一次失去中有所感悟并坦然接受，同时感谢所有为这一年增添色彩的人。
+
+“为了我们深爱的马来西亚，也为了始终铭记于心的你们。”
+
+
+---
 ### 网上投资不见回酬 退休男损失逾13万令吉
 
 *2026-12-30 03:22｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F02%2Fpixx-20230412-envato-scammer-1-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/02/pixx-20230412-envato-scammer-1-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 （石隆门30日讯）一名70岁退休男子疑坠入冒用国民信托基金（ASNB）名义的网络投资骗局，蒙受约13万7000令吉的损失。
 
@@ -286,7 +306,7 @@ Bismo berkata, polis turut menyita 16.97 kilogram emas serta wang tunai dalam ti
 
 （布城30日讯）拿督斯里赞比里祝愿获委以重任、出掌高等教育部的拿督鲁卡尼斯曼履职顺利，并期盼后者继续推进及强化国家高等教育发展议程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F06%2FPIXX2026-RK-28-2.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/06/PIXX2026-RK-28-2.png?w=1200&ssl=1&quality=75"></div>
 
 （布城30日讯）拿督斯里赞比里祝愿获委以重任、出掌高等教育部长的拿督鲁卡尼斯曼履职顺利，并期盼后者继续推进及强化国家高等教育发展议程。
 
@@ -303,26 +323,6 @@ Bismo berkata, polis turut menyita 16.97 kilogram emas serta wang tunai dalam ti
 他形容，这段任职经历是一份重大托付，而他始终秉持高度的责任感，以认真及诚恳的态度履行职责，致力于维护国家与人民的利益。
 
 赞比里最后强调，职务虽有变动，但个人对国家与人民所肩负的责任并不会因此终止。
-
-
----
-### 柔警捣破31贩毒集团 起获逾1.57亿令吉毒品
-
-*2026-12-29 10:54｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F980986674_2268907473666520_3626360004640084110_n.jpg&q=75"></div>
-
-（新山29日讯）今年1月1日至11月30日，柔佛警方成功捣破31个贩毒集团，并逮捕102名集团成员。
-
-柔州副总警长何泉发指出，警方在一连串行动中，共起获总值1亿5775万令吉毒品，并充公贩毒集团总值496万令吉各类资产。
-
-他表示，在上述期间，柔佛毒品罪案调查组共针对各项毒品罪行逮捕2万2589人，并起获3296公斤及1万4130公升毒品。
-
-何泉发今日代表柔州总警长拿督拉哈曼主持柔州警方常月集会时，这么表示。
-
-另一方面，他指出，柔州警方今年首11个月在商业罪案方面，共开档调查1万2306宗案件，相较去年同期的1万零948宗有所增加。
-
-至于提控方面，今年共有2932宗商业罪案成功在法庭提控，相比2025年的736宗，增加2196宗，增幅达298.4%。
 
 
 ---
@@ -449,31 +449,3 @@ Bismo berkata, polis turut menyita 16.97 kilogram emas serta wang tunai dalam ti
 此次访问也为古晋南市与镇江市深化现有友好城市关系创造契机，推动双方合作进一步拓展至科技创新及智慧城市建设领域，实现优势互补与共同发展。
 
 随同参与此次考察者还包括古晋南市市议员郑神彬，以及市政局高级助理秘书刘丽莲。
-
-
----
-### 鲁卡尼斯曼任高教部长 砂盟内阁代表增至6人
-
-*2026-12-29 08:41｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F10%2Fluk.jpg&q=75"></div>
-
-（怡保29日讯）来自砂拉越的原任外交部副部长拿督鲁卡尼斯曼获擢升为高等教育部长，接替在此次联邦内阁改组中遭撤换的拿督斯里赞比里。
-
-首相拿督斯里安华指出，这项人事安排主要是考量到砂盟在支持及巩固团结政府方面所展现的坚定立场。
-
-“为此，我也作出了一些让步，并于昨日向国家元首提出建议，陛下也表示同意。考虑到砂参与，以及砂在巩固政府方面所展现的坚定立场，因此增加一名来自砂部长。”
-
-安华今日在怡保召开记者会，宣布联邦内阁小幅改组时，如是表示。
-
-随着鲁卡尼斯曼获擢升为高等教育部长，砂盟在团结政府内阁中的部长人数也增至6人，进一步扩大砂在联邦政府行政体系中的代表性。
-
-值得一提的是，砂总理兼砂盟主席拿督巴丁宜丹斯里阿邦佐哈里早前已明确表态，砂盟将继续支持由安华领导的团结政府，直至国会解散。
-
-罗思辉任外交部副部长 苏海里任首相署副部长
-
-另一方面，安华也宣布，鲁卡尼斯曼升任部长后所留下的外交部副部长空缺，将由沙巴斗湖区国会议员拿督罗思辉接任。
-
-同时，纳闽区国会议员拿督苏海里则获委为首相署（联邦直辖区事务）副部长，填补罗思辉调任后留下的空缺。
-
-新获委任的正副部长预计将于2027年初宣誓就职，正式履新。

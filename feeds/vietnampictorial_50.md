@@ -4,17 +4,17 @@
 
 胡志明市正将数字化转型、绿色转型与创新作为战略支柱，全力推动增长模式调整，提升城市竞争力并改善居民生活质量。这些方向正助力塑造一座现代、智慧、环境友好且可持续发展的都市。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2F%2FMediaUpload%2FOrg%2F2026%2F12%2F11%2Fle-minh-111-16-3-50.jpg&q=1"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/11/le-minh-111-16-3-50.jpg?w=800&ssl=1&quality=75"></div>
 
 作为越南最大的经济中心，胡志明市明确将数字化转型、绿色转型和创新确立为发展进程中的三大战略支柱。其中，数字化转型为技术应用和提升治理效能注入动能；绿色转型则为革新增长模式、高效利用资源和保护环境开辟新机遇。
 
 该市将2026-2030年数字化转型战略与绿色增长行动计划有机结合，推动上述方向落到实处。到2030年，胡志明市力争基本建成在GRDP中占较大比重的数字经济，同时削减温室气体排放，构建智慧、循环的城市生态系统。
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Org/2026/12/11/le-minh-711-16-6-40.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/11/le-minh-711-16-6-40.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2F%2FMediaUpload%2FOrg%2F2026%2F12%2F11%2Fle-minh-811-16-6-44.jpg&q=1"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/11/le-minh-811-16-6-44.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Org/2026/12/11/le-minh-211-16-5-1.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/11/le-minh-211-16-5-1.jpg?w=800&ssl=1&quality=70"></div>
 
 胡志明市人民委员会副主席裴明盛表示，绿色转型已成为必然要求，同时也为革新增长模式、提高生产效率、降低成本和吸引投资带来契机。该市力争在未来几年实现两位数经济增长，将经济发展与环境保护及提升市民生活质量紧密结合。
 
@@ -776,7 +776,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 对于出境前检测结果未呈阴性的人员：从入境口岸到居住地的过程中，尽可能减少沿途停车；避免与周围的人密切接触。
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/29/129-21-44-22.jpg"></div><p align="center"><em>山罗省完成边境乡学校建设项目</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/29/129-21-44-22.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>山罗省完成边境乡学校建设项目</em></p>
 
 12月29日下午，山罗省人民委员会召开会议，总结落实越共中央政治局2025年7月18日发布的在山罗省边境乡投资建设学校的第81-TB/TW号结论通知的情况。
 
@@ -1234,7 +1234,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 越南美术博物馆馆长阮英明博士在致开幕辞时表示，画家陈文谨是印度支那美术大专培养的首批杰出画家之一。他不仅是一位才华横溢的艺术家、尽职尽责的教育家，更为越南革命美术的建设与发展作出了重要贡献。
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Org/2026/12/30/330-7-59-53.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/30/330-7-59-53.jpg?w=800&ssl=1&quality=75"></div>
 
 在创作生涯中，陈文谨留下了众多具有极高价值的经典作品，成为越南美术史上的重要里程碑。他的作品生动刻画了越南农民的劳动场景与蓬勃生命力，深刻反映了不同历史时期国家的社会生活、人民风貌与时代变迁。
 
@@ -1632,7 +1632,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F24%2F624-7-53-37.png&q=55"></div>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/29/129-21-44-22.jpg"></div><p align="center"><em>山罗省完成边境乡学校建设项目</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/29/129-21-44-22.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>山罗省完成边境乡学校建设项目</em></p>
 
 12月29日下午，山罗省人民委员会召开会议，总结落实越共中央政治局2025年7月18日发布的在山罗省边境乡投资建设学校的第81-TB/TW号结论通知的情况。
 

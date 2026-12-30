@@ -776,7 +776,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 对于出境前检测结果未呈阴性的人员：从入境口岸到居住地的过程中，尽可能减少沿途停车；避免与周围的人密切接触。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2F%2FMediaUpload%2FThumb%2F2026%2F12%2F29%2F129-21-44-22.jpg&q=75"></div><p align="center"><em>山罗省完成边境乡学校建设项目</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/29/129-21-44-22.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>山罗省完成边境乡学校建设项目</em></p>
 
 12月29日下午，山罗省人民委员会召开会议，总结落实越共中央政治局2025年7月18日发布的在山罗省边境乡投资建设学校的第81-TB/TW号结论通知的情况。
 
@@ -1632,7 +1632,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F24%2F624-7-53-37.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2F%2FMediaUpload%2FThumb%2F2026%2F12%2F29%2F129-21-44-22.jpg&q=75"></div><p align="center"><em>山罗省完成边境乡学校建设项目</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/29/129-21-44-22.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>山罗省完成边境乡学校建设项目</em></p>
 
 12月29日下午，山罗省人民委员会召开会议，总结落实越共中央政治局2025年7月18日发布的在山罗省边境乡投资建设学校的第81-TB/TW号结论通知的情况。
 

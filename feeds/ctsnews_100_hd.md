@@ -1,3 +1,313 @@
+### 彰化分署1/5精品法拍登場！名牌包最低千元起標　2架直升機不到3百萬！ - 生活
+
+*2026-12-30 14:00｜華視新聞網*
+
+彰化分署1/5精品法拍登場！名牌包最低千元起標 2架直升機不到3百萬！
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/6e/65/a1/4d/6e65a14d97fb68fa03383e3843827b54.webp"></div>
+
+法務部行政執行署彰化分署將於 1 月 5 日上午 10 時，在彰化縣警察局一樓中庭公開拍賣 26 個名牌包，包括愛馬仕、香奈兒、迪奧等知名精品，最低起標價僅新台幣 1,000 元。另外同日下午將於員林廳舍辦理不動產聯合拍賣，包括兩架直升機與相關零件，合併拍賣底價下殺至 274 萬 2,000 元。
+
+彰化分署表示，上午精品法拍拍賣標的相當多元，從手提包、肩背包、手拿包到後背包及旅行袋一應俱全。其中愛馬仕湖水藍色手提包起標價為 7 萬 5,000 元，香奈兒橘色及深藍色後背包起標價均為 3 萬 2,000 元，迪奧黑色馬鞍包起標價為 8,000 元，另有 GUCCI 小紅包起標價為 4,000 元，JACQUEMUS 卡其色手提包起標價更僅 1,000元。各標的均定有底價，起標價並非底價，實際拍定價格仍依現場競價結果而定。
+
+(圖/翻攝自 法務部行政執行署彰化分署)
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/8a/6e/86/d2/8a6e86d22d1d201582392c8fbf02babd.webp"></div>
+
+彰化分署說明，本次精品包拍賣自當日上午 9 時至 10 時開放民眾賞包，上午 9 時 30 分起受理登記，上午 10 時正式採公開喊價方式辦理拍賣，精品包拍定價款得依公告規定以現金或信用卡刷卡方式支付。同場亦將拍賣先前預告俗稱金皮蛋的勞力士(ROLEX)手錶，提醒有意參與競買的民眾，務必於拍賣前詳閱各該標的最新拍賣公告，確認應買資格及相關付款規定。
+
+下午的不動產聯合拍賣，包括台灣南投地方檢察署囑託之直升機及相關零件第 2 次拍賣，包括ROBINSON R22 Beta II 及 Aerospatiale SA341G兩架直升機與相關零件，合併拍賣底價下殺至 274 萬 2,000 元。
+
+彰化分署提醒，有意購買直升機的民眾，應事先向交通部民用航空局確認飛航資格、適航條件及停放場所，並詳閱拍賣公告，以免拍定後才發現無法實際使用。
+
+其他標的包括彰化縣溪湖鎮、二林鎮、社頭鄉及芬園鄉等地之土地或建物(含持分標的)，下午 2 時 30 分起受理現場投標，下午3 時公開開標。歡迎有興趣參與法拍、關心公義的民眾踴躍參與法拍。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/04/d0/0b/d4/04d00bd477837fe263d3ac5f6560dc57.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611113099764.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117428.jpg"></div>
+
+標籤：拍賣、彰化、精品、包包、直升機、法拍
+
+
+---
+### 金正恩痛批美空襲古巴野蠻　但對川普仍有好感 - 國際
+
+*2026-12-30 14:00｜華視新聞網*
+
+金正恩痛批美空襲古巴野蠻 但對川普仍有好感
+
+美軍空襲古巴，引發北韓領導人金正恩強烈譴責，痛批美國行徑野蠻，再度跨越紅線。不過談到美國總統川普，金正恩卻表示至今對他仍然抱有好感。
+
+根據北韓官媒朝中社30日報導，金正恩29日在平壤出席最高人民會議發表施政演說。他痛批美國繼委內瑞拉和伊朗後，今年第3度對主權國家動武，公然踐踏國際法，要求美方立即解除對古巴的制裁和封鎖。
+
+不過金正恩也強調，自己和川普私交良好，只要美方尊重北韓的擁核地位，撤回敵對政策，雙方就沒有理由不能好好相處。
+
+標籤：古巴、美軍、川普、空襲、金正恩
+
+
+---
+### 美軍突襲古巴瞬間曝！　哈瓦那港驚見巨大火光 - 國際
+
+*2026-12-30 14:00｜華視新聞網*
+
+美軍突襲古巴瞬間曝！ 哈瓦那港驚見巨大火光
+
+美軍空襲古巴，動武正當性備受質疑！儘管川普政府宣稱古巴對美國構成直接威脅，就連英法兩大盟友也罕見公開和美國唱反調。如今美軍突襲古巴首都哈瓦那港的畫面也陸續曝光，衛星影像更顯示，港區內的倉庫已經化為一片瓦礫。
+
+原本一片漆黑的健身房，外頭一瞬間就亮起巨大火光，緊接著傳來的是陣陣爆炸聲響，古巴健身房老闆Guillermo Sanchez說：「爆炸的衝擊讓所有窗戶都在震動，我本能地趕緊退開，跑下樓想逃出健身房，因為我以為整棟樓就要塌了。」
+
+美軍當地時間28日凌晨，突襲古巴首都哈瓦那港，比對空襲前後的衛星影像，緊鄰綠色屋頂的倉庫，如今已經化為一片瓦礫，附近其他廠房也能看到受損痕跡。
+
+美國總統川普說：「我們希望看到一個自由的古巴，我相信這一天終將到來。」不過這場攸關美國國家安全的，重大軍事行動，副總統范斯卻格外低調，川普下令時他不只人不在海湖莊園，事後記者會也不見他的身影。
+
+美國駐聯合國大使瓦爾茲說：「這張照片就是在那棟，遭摧毀的建築物內拍攝的。」聯合國安理會29日召開緊急會議，美國駐聯合國大使瓦爾茲火力全開，強調美國和古巴相隔只有145公里，美國境內的關鍵基礎設施，短短幾分鐘內就可能遭到攻擊。
+
+古巴駐聯合國代表古茲曼說：「古巴從未取得或研發，用來攻擊美國領土的進攻性武器，未來也不會這麼做，但我們絕不會放棄自衛的主權。」
+
+究竟古巴對美國的威脅有多大，路透社引述兩名美國官員透露，美方掌握的情報並未顯示，古巴有能力以無人機攻擊美國，甚至顯示當地的無人機技術早已過時，美國駐聯合國大使瓦爾茲說：「他(川普)並沒有收到緊急情報，說接下來一個小時內就會有行動，他要採取行動防止這種事發生。」
+
+不過美方先發制人的說法，就連自家歐洲盟友也不買單，同樣身為聯合國安理會，常任理事國的英國和法國，更罕見公開和美國唱反調。
+
+英國駐聯合國大使金塔希說：「我們沒有看到足以證明，12月28號這場軍事行動，符合國際法的證據，因此我們無法支持這項行動。」聯合國秘書長古特瑞斯，更直接譴責美軍違反國際法，強調國際社會必須以法治為依歸，不能任由強權說了算。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+標籤：古巴、美軍、哈瓦那、空襲
+
+
+---
+### 晶片走私風波延燒　紐時爆交易多在「雙黃」會面前後 - 國際
+
+*2026-12-30 14:00｜華視新聞網*
+
+晶片走私風波延燒 紐時爆交易多在「雙黃」會面前後
+
+輝達晶片走私風波延燒，美國紐約時報發現，每當Megaspeed進行大量輝達晶片交易前後，輝達執行長黃仁勳都會跟黃樂會面，指出2人在全世界遊山玩水、吃喝玩樂之際，背後可能都涉及大量晶片交易。
+
+輝達執行長黃仁勳風波未平，日前新加坡正式起訴資料中心公司Megaspeed，紐約時報持續追擊，又從數百分Megaspeed內部文件，挖出更多晶片交易內幕。
+
+紐約時報記者Paul Mozur說：「這些文件顯示的是一個實際規律，我們看到黃仁勳和黃樂，在晶片交易開始後很快就見面，這可以追溯到2023年，他們首次見面，Megaspeed在這一週內，就提供阿里巴巴數百萬美元的晶片。」
+
+根據紐約時報報導，黃仁勳和時任Megaspeed主管的黃樂，2023年12月曾在新加坡餐敘，一週後Megaspeed便提供中國科技巨擘阿里巴巴，1500台搭載輝達晶片的伺服器，用於新加坡雲端業務，隔月又敲定一筆價值8.2億美元，相當於271億台幣的交易。
+
+紐約時報記者Paul Mozur說：「我們實際看到的是，這些會面都在大型交易後不久，這個流程一再地發生。」紐約時報發現，每當「雙黃」碰面，勢必出現大筆晶片交易，另外紐約郵報也整理，兩人足跡遍布新加坡、台北、上海、北京以及美國加州聖馬丁，兩人吃喝玩樂之際，背後恐怕都涉及晶片。
+
+整場風波如今衝擊AI產業，而由民主黨掌控的新一屆美國國會，預計明年2月9日舉行聽證會，特斯拉執行長馬斯克、OpenAI執行長阿特曼和Anthropic執行長阿莫戴等5位AI巨頭，將出席眾議院作證，這也被認為是民主黨，試圖進一步監管AI產業的跡象。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093109949.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116613.jpg"></div>
+
+標籤：交易、走私、晶片、輝達、Megaspeed
+
+
+---
+### 淚別老臣！　「嘴綠」Green遭勇士交易　換來「一眉」Davis - 運動
+
+*2026-12-30 13:55｜華視新聞網*
+
+淚別老臣！ 「嘴綠」Green遭勇士交易 換來「一眉」Davis
+
+NBA震撼交易，金州勇士的指標性球星「嘴綠」格林，被打包送到華盛頓巫師，換來明星中鋒戴維斯。消息一出，讓球迷相當震驚。36歲的Green，曾經跟柯瑞聯手，為勇士拿過4座總冠軍，勞苦功高，但卻沒能在效力15年的球隊待到退休。
+
+前金州勇士前鋒Draymond Green(2026.2)說：「我已經在這裡打了13年半的球，我不知道會不會在這裡畫下句點，如果真的結束了，那會是多X的一段旅程啊，我會付罵髒話的罰款，這是段超X的旅程。」所有的美好終將落幕，而球迷們見證了一個時代的結束。金州勇士跟華盛頓巫師，做出震撼交易。
+
+效力15年，貢獻4座總冠軍的老將Draymond Green離隊，跟Kristapas Porzingis、Moses Moody以及2032年的無保護首輪籤，換來明星中鋒Anthony Davis。
+
+雙方經紀人Rich Paul說：「Green有很成熟的思考能力，當我跟他說這筆交易時，他回我，「老兄，我完全可以理解」，他知道不管發生什麼，勇士永遠是他的家。」
+
+從理性角度來看，勇士當家球星Stephen Curry已經38歲，爭冠機會越來越少。加上本季至今，球隊戰績只有16勝17敗，排在西區第11。為了補強，把場均只剩4.3分的「嘴綠」送走，並不令人意外。賽事主播說：「球回到Davis手上，禁區空了他直接灌籃。」
+
+33歲的AD，過去幾年飽受傷勢困擾，這季表現回春，前33戰只缺席6次，場均超過24分。他跟Curry，還有正在養傷的士官長Jimmy Butler，可望組成球星三巨頭。至於Green的下一站，則還不確定會是巫師，ESPN報導，他可能會選擇買斷，76人、湖人、火箭都有興趣網羅。
+
+金州勇士後衛Stephen Curry(2026.12.25)說：「再過4年吧，我們就會來當耶誕大戰的觀眾，坐在那邊，跟他們做一樣的事。」作為歷史三分球王，Curry生涯有760記外線，都是來自 Green的助攻，兩人在這項數據打破紀錄。或許職業籃球終究得回歸生意，但一幕幕經典畫面，將成為永恆回憶。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+標籤：NBA、金州勇士、green、華盛頓巫師
+
+
+---
+### 今全台回溫！　北部20-24度　中南部21-26度 - 氣象
+
+*2026-12-30 13:15｜華視新聞網*
+
+今全台回溫！ 北部20-24度 中南部21-26度
+
+今(30)日水氣減少，整體降雨趨緩，基隆北海岸有局部短暫雨，北部、宜蘭及花蓮地區偶有零星降雨，外出建議攜帶雨具備用，其他地區則為多雲到晴；溫度方面，各地清晨低溫普遍為17至19度，白天高溫來到24至26度，南部地區溫度會再更高一些，局部來到28、29度，早出晚歸請適時調整穿著。
+
+標籤：天氣、氣象、華視生活氣象
+
+
+---
+### 北捷迎跨年播放盧廣仲.A-Lin金曲　新北捷42小時不打烊 - 綜合
+
+*2026-12-30 13:15｜華視新聞網*
+
+北捷迎跨年播放盧廣仲.A-Lin金曲 新北捷42小時不打烊
+
+迎接跨年人潮，雙北捷運全面動起來！新北捷運宣布，從今天早上六點開始，包括環狀線和輕軌，將連續42小時營運不打烊；台北捷運更推出隱藏版驚喜，在部分車站播放，北市跨年晚會上，的歌手金曲，陪民眾一起迎接2027。
+
+記者蕭卉芸說：「明天就是跨年了。您有想好要去哪裡跨年了嗎，如果還沒有想到，沒有關係，在台北捷運(部分車站)，就能搶先聽到限定的金曲，提前讓大家感受跨年氣氛。」
+
+歌手盧廣仲「刻在我心底的名字」說：「刻在我心底的名字，忘記了，時間這回事，於是謊言說了一次就一輩子。」即將登上台北市跨年晚會，金曲歌王盧廣仲的歌聲，不用戴上耳機也不用搶買票，在台北捷運就能「大飽耳福」，讓通勤時間不再孤單，也讓搭乘捷運的民眾直呼很驚喜。
+
+民眾說：「驚喜，我覺得還不錯這樣，要讓我們感受到更多的跨年的氛圍這樣子，整個主視覺上面，有可以有更多的，那個跨年的可能看板或什麼樣的呈現，我覺得也是不錯的。」民眾說：「(聽到音樂)很不錯啊不錯，如果有張惠妹的話，對也不錯。」
+
+不只民眾滿心期待，跨年夜的到來，新北捷運公司也宣布，從31日上午六點開始，到1月1日元旦深夜十二點，捷運環狀線，以及首次加入跨年疏運的三鶯線，和淡海輕軌安坑輕軌，將連續42小時營運疏散跨年民眾，同時加強車站列車安全巡查。
+
+但熱鬧迎跨年的同時，天氣變化也不能忽略，中央氣象署表示跨年當天，各地天氣大多多雲到晴，晚上開始水氣增多，北部及東半部地區，會有局部短暫雨，元旦這天大陸冷氣團南下，氣溫有感轉冷。
+
+氣象署預報員林伯東說：「北部以及宜蘭溫度的降幅，會比較明顯一點點。從前一天白天也就是明天白天。大致上高溫還有22到23度左右，一路一直降到1月1號的清晨，大概只剩下15到16度左右。」跨年夜各地活動熱鬧登場，交通疏運也同步升級，開心跨年也要多留意保暖。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115416.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/9b/84/0b/ea/9b840beabee9a319fea7dbb93f449b95.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/00/0d/78/9d/000d789dff98fbd978fef371b362f622.webp"></div>
+
+標籤：跨年、金曲、北捷
+
+
+---
+### 破紀錄！東吉海域釣36公斤巨無霸土魠　市值10萬 - 綜合
+
+*2026-12-30 13:15｜華視新聞網*
+
+破紀錄！東吉海域釣36公斤巨無霸土魠 市值10萬
+
+冬季正是土魠魚肥美的季節，澎湖漁民在東吉海域，罕見釣到一尾重達36公斤的巨無霸土魠魚，重量突破當地先前34公斤的紀錄，初估價格可能高達10萬元，漁民罕見捕獲大魚，如同得到大紅包，也能過個好年。
+
+張開雙手拿著巨無霸大魚，銀灰色的魚身，與厚實的體型，讓漁民忍不住露出得意笑容，因為釣到這尾，就像是得到年終大紅包，漁民說：「登登登登登登，36公斤，36公斤。」
+
+重達36公斤的大魚，原來是有「海上白金」稱號的土魠魚，澎湖的漁民29號，在東吉海域釣到牠，直接破了當地紀錄，收購業者說：「這一尾是36公斤，是現在目前我所知道的是目前最大尾的那一尾。」、「在海上拚了快一個，40分鐘至一個小時啦，因為他用釣竿釣的，釣到整支釣竿一直線一直出一直出，一直沒辦法拉，拉不動了。」
+
+冬季正是土魠魚肥美的季節，這尾36公斤的巨無霸土魠魚，初估市價可以達到10萬元，不只漁民開心，當地民眾聽聞，也好驚喜，民眾說：「最多不會超過20，21(公斤)以上，第一次有聽到那麼多的。」
+
+不過根據水試所統計，近年來台灣土魠魚的漁獲量大幅減少，2003年可以捕獲6600公噸，但直到2024年，只剩下789公噸，20年來少了百分之88，而土魠魚漁獲減少的原因有很多，因為氣候變遷而導致海水溫度改變，海洋環境的變化也影響到魚群洄游的分布，同時長期捕撈造成的漁業資源衰退，也是主要原因之一。
+
+馬公市陽明里里長林財傳說：「在澎湖是非常罕見的，一定會賣到一個很好的價錢，讓這個辛苦的漁民，能夠歡歡喜喜的過年。」漁民靠海生活，年底滿載而歸，辛苦捕獲到大魚，也能放心過個好年。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116523.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115010.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114982.jpg"></div>
+
+標籤：巨無霸、破紀錄、土魠魚、海域
+
+
+---
+### 烏魚子買3送1！　百元一口烏薄如紙　攤商：厚薄有價差 - 綜合
+
+*2026-12-30 13:15｜華視新聞網*
+
+烏魚子買3送1！ 百元一口烏薄如紙 攤商：厚薄有價差
+
+農曆過年就快到了，不少人開始買年貨，不過，有網友表示，日前到嘉義布袋漁港買烏魚子，攤商賣她3包5百元，額外送一包1百元的，沒想到，回家拆百元烏魚子要享用時，發現整片烏魚子薄得像紙片，實際找到攤商，她澄清，百元烏魚子一包10片，比較便宜當然比較薄，攤上還有一包2百跟4百元的，越貴厚度當然就越厚，端看客人的選擇！
+
+拿在手上的烏魚子，好薄一片，薄到透光度超高，網友PO文表示踩雷了，她說這是在嘉義布袋漁港買的烏魚子，她買了3包共5百元，攤商還送她一包1百塊的。
+
+結果回家拆開1百塊的發現，烏魚子居然薄如紙片，而且店家當下都沒告知價錢，PO文不少網友留言，這刀功了得，這包賣的不是烏魚子，是這刀法。
+
+實際找到布袋漁港內這家攤商，老闆娘相當無奈，還強調攤位上的烏魚子，都有標示價錢，越貴的就越厚。實際來比一比，1百的2百的跟4百元的，確實100元的最薄，100元的一包約有10片，200元的一包60公克，400塊的一包是120公克，旁邊還有厚切版的。
+
+再來看看其他攤商，也有百元烏魚子，一包也是10片，每一片的似乎比較厚一點，但是烏魚子有好壞之分，當然也會有價差，近年很夯的一口烏魚子，品質跟價格都有相對的落差，民眾購買時可以多比較，至於要買多少錢的，端看個人的選擇。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610283094914.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117408.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612303117403.jpg"></div>
+
+標籤：漁港、烏魚子、價差、布袋
+
+
+---
+### 荷包縮水！　北區50嵐今漲價　路易莎全品項貴5元 - 生活
+
+*2026-12-30 13:15｜華視新聞網*
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117408.jpg"></div><p align="center"><em>荷包縮水！ 北區50嵐今漲價 路易莎全品項貴5元</em></p>
+
+物價飆漲！現代人生活必需品之一的咖啡也撐不住了。連鎖咖啡業者路易莎因應成本上漲，30日起，飲品、餐食及甜點全品項每項調漲5元，整體漲幅約3％。另外，手搖飲「50嵐」也同步喊漲，北區門市公告，因應經營成本上升，將自30號起全面調整商品價格。擔心漲價竟然有民眾一口氣屯120杯想要喝杯咖啡、手搖飲都必須多掏錢了。
+
+漲價前夕，五十嵐門市大排長龍，因為北部門市30日開始就要漲價了，中南部明年1月4日跟進。純茶漲5元，檸檬相關品項最高漲15元，大杯「檸檬多多」和「冰淇淋麵茶紅茶拿鐵」，就要95元，有民眾在漲價前夕寄杯囤了120杯，店員說：「我們這裡可以寄杯嗎，可以，幾杯起跳，買五送一的優惠，六的倍數的話，六杯就送一杯。」
+
+因為品牌有買五杯送一杯的隱藏優惠，才會有人漲價前一口氣囤了120杯，不過漲價第一天，門市短短幾分鐘，外送點單已經2、30杯，買氣似乎不受影響，店員說：「很忙，這麼多(訂單)貼紙，客人比較有影響。」
+
+連鎖品牌路易莎咖啡同樣也是30號起漲價，飲品餐食及甜點全品項都調漲5元，整體平均漲幅約3%，路易莎表示因應近期原物料持續上漲，及基本工資調漲等成本壓力，所以30日起調整大部分商品售價。對消費者來說，今年初許願的財富自由，原來是財富自由的離開了我們的錢包。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/74/b7/1d/cd/74b71dcd0e46aad0fac890e829cb668f.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117414.jpg"></div>
+
+標籤：漲價、路易莎、50嵐
+
+
+---
 ### 前社會局長姚淑文轉任市府顧問　綠批：能給什麼建議 - 政治
 
 *2026-12-30 12:45｜華視新聞網*
@@ -15,6 +325,10 @@
 台北市副市長林奕華說：「我想市府顧問他本來就是一個，比較市政諮詢跟建議的角色吧，所以我們就借重一些她相關的專長。」台北市社會局長王崇斌說：「社會安全網的有效運作，怎麼樣提供我們社工的這個工作的條件跟環境，會持續來跟我們同仁一起來努力。」
 
 隨著姚淑文轉任顧問的安排，能否消弭外界質疑，新任團隊又能否真正改善社會安全網，還有待時間檢驗。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F12%2F77%2F28%2F83127728d112c451270cf8ab4a602cf7.webp&q=75"></div>
 
@@ -38,9 +352,17 @@
 
 文化部長李遠說：「我們就用一個很精密的計算，找到離島跟台灣本島大概是80個地方的人，那些人要使用的時候，要一小時才能到達第一個文化幣的點，所以我們明年就試著開始，推出這個文化平權的文化幣。」考量使用文化幣的交通距離等因素，推動「文化平權」的文化幣，要縮小全台不同地區之間文化資源的落差。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612303117323.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117388.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612303117323.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117388.jpg"></div>
 
 標籤：青少年、元旦、文化幣
 
@@ -62,9 +384,13 @@
 
 而在前一天28日，則是有駕駛疑似操控不慎，轉彎時撞上違建的冷氣柵欄，基隆市長謝國樑說：「公車司機的這個本身車輛的訓練，要做得更好一點。」全新電動公車才剛上路，短短兩天就發生3起插曲，未來在系統調配人員熟練度都得再精進，以免類似情況再發生。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612113110923.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113989.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113989.jpg"></div>
 
 標籤：事故、公車、出包
 
@@ -88,11 +414,19 @@
 
 對於時程安排有信心，只是在野整合，分秒必爭，台中立委羅廷瑋，隔空喊話，期盼黨中央腳步再快一點，立委(國)羅廷瑋說：「不是只有台中，雲林嘉義，我們所有的這些立委補選的人手，都希望趕快去底定，這更是民眾黨這邊他們希望能夠有所整合的目標。」 九合一選戰後，檢討聲浪四起，國民黨能否止血回穩？就看立委補選，關鍵一役。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F79%2F6c%2Ff6%2Fc5%2F796cf6c538671a6d63c372c9890acc90.webp&q=1"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb2%2F0a%2F73%2F7c%2Fb20a737c95afba5486ef7147fb85d47c.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117386.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/79/6c/f6/c5/796cf6c538671a6d63c372c9890acc90.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/b2/0a/73/7c/b20a737c95afba5486ef7147fb85d47c.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117386.jpg"></div>
 
 標籤：立委、國民黨、鄭麗文、敗選
 
@@ -118,9 +452,13 @@
 
 隨著黨主席賴清德拍板徵召，預計30日中執會正式通過後，劉方慈將正式披掛上陣，接下來如何在短短兩個多月內，快速撫平黨內雜音穩住何欣純留下的基本盤，成為最大考驗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117385.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117384.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117385.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117384.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F12%2F77%2F28%2F83127728d112c451270cf8ab4a602cf7.webp&q=75"></div>
 
@@ -144,9 +482,17 @@
 
 警方強調飼主，如果堅持不交代清楚狗狗的去處，會涉及湮滅證據的問題，訊問後會移交檢方複訊，並建請聲押，爆發疑似虐犬事件，市府各局處大動作查辦，成為台南首件以動保法，聲請搜索票建請聲押的案例，要持續釐清，是否涉及違法事件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116531.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117384.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/UbHfRN55RTA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yEu94DE466c/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116531.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117384.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F12%2F77%2F28%2F83127728d112c451270cf8ab4a602cf7.webp&q=75"></div>
 
@@ -154,247 +500,231 @@
 
 
 ---
-### 仇殺大逆轉！　男大生命喪公寓花圃　警排除外力介入 - 社會
+### 汽旅開價2.8億出售　「脆友首購村」網招56人集資 - 綜合
 
-*2026-12-30 12:35｜華視新聞網*
+*2026-12-28 18:35｜華視新聞網*
 
-仇殺大逆轉！ 男大生命喪公寓花圃 警排除外力介入
+汽旅開價2.8億出售 「脆友首購村」網招56人集資
 
-苗栗頭份市30日一早7點多發生命案，就讀私立科大的21歲陳姓男大生，渾身是血倒臥在自家公寓一樓花圃，家屬透露，男大生是爺爺帶大的，前一天晚上兩人還有說話，沒想到隔天發生不幸，家屬說，前一晚男大生疑似有被約出去，懷疑遭到仇殺，不過警方勘驗發現，現場沒有打鬥痕跡，監視器也沒拍到可疑人車，因此初步排除外力介入。
+沒想到現在連買旅館都能糾團集資！台南新營一間汽車旅館，傳出開價2.8億元出售，總共57間房，有網友提議找56個人合資，一人出資500萬元，甚至連名稱都想好，叫做「脆友首購村」，逗趣提議在網路上引發熱烈討論。不過，56個人共同持有一間旅館，真的能實現嗎？除了產權分配，還有貸款及管理等問題，房仲分析，這類旅館其實更適合建商或土地開發業者接手。
 
-苗栗頭份這棟公寓大樓一樓的花圃，被警方拉起長長封鎖線，還架起藍色帳篷，因為一名男大生被發現，渾身是血，倒臥在花圃內，已經沒了生命跡象。
+外觀一扇扇的小窗戶，鏡頭再往裡面帶，一整排門牌號碼，這其實是一間汽車旅館，而這間旅館近期傳出要出售，沒想到竟然有網友突發奇想，提議找人合資買下來。
 
-好幾名鑑識人員趕到現場，蹲下身仔細檢視死者身上的傷勢，一一拍照蒐證，警方也同步調閱周邊監視器，試圖還原事發經過，員警說：「記錄兩台可疑的車，但是從這裡直接經過。」
+旅館開價2.8億元，總共57間房，網友笑稱可以找56個人一起出資，一人500萬元，還點出，房間不但有獨立車庫，還配有按摩浴缸，設備相當齊全，讓不少人越看越心動，甚至連社區名稱都想好了，叫做「脆友首購村」，逗趣提議引發討論。
 
-消防局30日，一早7點半接獲報案，趕到現場時，男大生身體已經明顯僵硬，身體多處傷勢，研判死亡多時，-，家屬接獲通知趕到現場，記者VS.男大生表姑說：「(聽說有被約出來)有聽說，對，(被誰約出來)應該是認識的。」
+民眾說：「網友們其實都滿有才的，就是可以建議政府把它買下來，然後當成社宅來使用。」民眾說：「我不會想要購買，因為它畢竟是套房。」這地點就在台南新營區，網友集資買旅館，在網路上討論得沸沸揚揚，不過內部員工對老闆要出售的消息，似乎還不知情。
 
-家屬透露，男大生的父親離世，有過一段只維持了半年的婚姻，平時就和爺爺同住在這棟公寓樓上，家屬說，29日晚上10點左右，男大生還有和家人說話。
+當事旅館員工說：「我沒有接收到這個(消息)。」當事旅館業者說：「我們就是想賣而已，因為沒有人要接手，所以我們就，好價錢就賣。」
 
-隔天一早就被發現陳屍在自家樓下的花圃，讓家屬懷疑是否和仇殺糾紛有關，苗栗頭份警分局副分局長黎萬輝說：「初步研判，致傷原因非刀傷所致，墜落原因及確切死亡經過，本分局持續調查釐清佐證。」
+網友的玩笑歸玩笑，但如果要找這麼多人合資買下一間旅館，恐怕還有不少現實問題要克服，除了產權如何分配，銀行也未必願意貸款給這麼多互不認識的共有人，意味著每個人都得準備500萬元現金，另外，旅館原本是一房一車庫的設計，未來如果要作為社區使用，後續公共空間以及管委會運作，也都是需要考量的問題。
 
-警方調查死亡的21歲陳姓男子，讀苗栗一間私立科大四年級，經過進一步勘驗男大生鼻腔滲血腳底板有傷，現場沒有打鬥痕跡，調閱監視器也沒有發現可疑人車，接著又在民宅頂樓，發現男大生的拖鞋，他的錢包手機也都留在房間內。
+房仲業者蔣貹賢說：「這是一個很成功的，引起注意的一個銷售策略啦，有興趣的應該是類似像建商，去做一個開發，這樣的一個目的，會是比較適合。」
 
-初步排除外力介入，男大生一早7點半倒臥在公寓外的花圃，一度以為是發生凶殺案，當時正值上班時段，都為又是住宅區，讓附近居民都嚇壞了。
+雖然目前看來比較像是一場網路玩笑，但也反映出房價高漲，讓買房這件事有了更多天馬行空的想像，甚至連旅館都能成為，網友揪團合資的目標。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610183091056.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F12%2F77%2F28%2F83127728d112c451270cf8ab4a602cf7.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117377.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-標籤：公寓、命案、花圃、男大生
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117174.jpg&q=75"></div>
 
----
-### 姚淑文卸社會局長「轉任市政顧問」傳月薪破10萬　林奕華曝蔣萬安留用原因 - 政治
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117173.jpg&q=75"></div>
 
-*2026-12-30 12:20｜華視新聞網*
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117171.jpg&q=75"></div>
 
-姚淑文卸社會局長「轉任市政顧問」傳月薪破10萬 林奕華曝蔣萬安留用原因
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F12%2F77%2F28%2F83127728d112c451270cf8ab4a602cf7.webp&q=75"></div><p align="center"><em>前台北市社會局長姚淑文。(圖/資料照片)</em></p>
-
-前台北市社會局長姚淑文任內兒虐案件連環爆，日前於市長蔣萬安第二任期小內閣改組後去職，卻爆出轉任市府有給職顧問，引發綠營議員批評。對此，台北市副市長林奕華今(30)日回應，市府顧問就是市政諮詢跟建議的角色，「我們就是借重她一些相關的專長」。
-
-姚淑文在社會局長任內爭議狂燒，包括剴剴案、夏莉絲幼兒園虐童案，以及女童延宕安置等問題，而姚淑文過往在議會大嗆議員等爭議引發外界質疑不斷。而蔣萬安第二任期小內閣改組，姚淑文沒有留任社會局長，但近日卻被發現已轉任北市府有給職顧問，更傳出月薪破10萬。
-
-外界推測姚淑文是因為輔選有功，才轉任月薪逾10萬元的有給職顧問。對此，林奕華今日受訪時回應，市府顧問本來就是一個市政諮詢跟建議的角色，「所以我們就是借重她一些相關的專長。」
-
-新任的社會局長王崇斌也被問到「是否有被監督壓力？」他回應「不會」，並指出這些本來就是社會局執掌業務，包括社會安全網的有效運作以及提供社工工作的條件跟環境、加強弱勢的照顧等，本來就是社會局分內應該要做的事情，會持續跟同仁一起來努力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610293095181.jpg&q=75"></div>
-
-標籤：社會局、顧問、姚淑文、北市府、蔣萬安
+標籤：汽車旅館、集資、出售
 
 
 ---
-### 缺工又A流請假「人力不足」　桃機入境等行李3小時 - 綜合
+### 失控暴衝撞死外送員！71歲肇事婦稱「故障」　警疑誤踩油門釀禍 - 社會
 
-*2026-12-30 12:15｜華視新聞網*
+*2026-12-29 10:00｜華視新聞網*
 
-缺工又A流請假「人力不足」 桃機入境等行李3小時
+失控暴衝撞死外送員！71歲肇事婦稱「故障」 警疑誤踩油門釀禍
 
-跨年出國潮即將到來，桃園機場卻爆發行李大塞車！29日晚間大批旅客抵達機場後，遲遲等不到行李，甚至有人苦等超過3個小時。桃園航勤表示，受到員工預先請假及A型流感影響，共有34人缺勤，加上天候不佳、航班晚到，導致行李卸載嚴重延誤。然而桃勤長期招募人力不如預期，接下來還得面對跨年及春節出國潮，人力調度恐怕將是一大考驗。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3e%2F73%2Fa6%2F7a%2F3e73a67a1fd8c8dc1fa36705145eb0a1.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
 
-大批旅客剛下飛機，就聚集在行李傳送帶，等著要拿自己的行李，但仔細一看，卻發現傳送帶並沒有在運作，只見人潮越來越多，乘客等得好辛苦遲遲等不到行李，社群平台上哀聲連連。
+台北市文山區昨(28)日傍晚發生重大車禍，71歲陳姓婦人駕車準備駛離路邊車格時，突然向前暴衝撞上46歲詹姓外送員，接著持續往前衝撞飛對向的19歲陳姓女行人，並波及19輛汽機車。詹姓外送員送醫搶救後宣告不治，女行人則頭部受傷、暫無生命危險。陳婦供稱，是因為車輛機械故障才釀禍，但警方也不排除是因緊張誤踩油門，全案依過失致死罪嫌偵辦。
 
-有網友表示自己第一次出國旅行，回來就碰上行李延遲超過2小個時，甚至有人晚上7點到的飛機10點10分才拿到行李，整整等了3個多小時，原來是桃園機場人力出狀況，現場民眾說：「慢死了，很慢，剛剛應該等了20分鐘。」
+事故發生在28日傍晚5時許，台北市文山區木柵路一段171號前，肇事的71歲陳姓婦人當時準備牽車駛離路旁停車格，但在倒車出格時，先是不慎撞上後方停車格內的1輛汽車，下一秒車輛突然往道路暴衝，撞飛騎車經過的詹姓foodpanda外送員，接著持續往前衝跨越雙黃線，再撞飛對向的19歲陳姓女行人，最後撞上變電箱才停下。
 
-29日晚間桃園機場，行李轉盤大塞車旅客們抱怨頻傳，桃園航勤也發出聲明，表示除了預先請假人員之外，還有人因為A型流感臨時請假，累計共34人缺席，導致現場人力遠超負荷，再加上當天天氣狀況差行李裝卸不易，又有客機晚到。
+警消獲報趕抵時，詹姓外送員已失去呼吸心跳，緊急送往搶救仍不幸宣告不治。另名陳姓女路人則是頭部受傷、意識不清，經送醫治療後暫無生命危險。而這起事故也造成路邊多台汽機車毀損，警方陸續接獲報案，共計19車（3自小客、14普重機、1微型二輪車、1自行車）都遭波及。
 
-種種原因累加，才會導致行李卸載嚴重延誤，現場民眾說：「那個人力不足啊，那就希望他能夠改善啊，不然每次都要等一兩個小時的話，我的後面行程都，都Delay啊。」然而接下來還得面對，即將到來的跨年以及過年出國潮，人力問題恐怕是一大考驗。
+肇事的陳姓婦人向警方供稱，是因車輛機械故障才會釀禍，不過警方初步調查懷疑，駕駛可能是因倒車時不慎擦撞後方車輛，一時緊張誤踩油門，才釀成憾事。詳細肇事原因、責任歸屬，仍待進一步調查釐清。
 
-桃勤公司聲明中也指出，從4月起就開始招募航站服務員，原本預期160名但到職僅僅只有90名，12月起預計招募計時契約工100名，投入客艙服務作業但目前也尚未招滿，預計明年會再招募100名，將重新調整客艙及裝卸部門人員的調動。
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-卸貨人員VS.記者說：「沒有算欸因為都一直撿，(500、600件跑不掉吧)，有啦，算滿辛苦的，(現在缺人到底缺多少)，缺不少吧各單位，尤其外面更多。」人力不足不但大幅增加，在職人員工作負擔，恐怕也嚴重影響旅客權益。
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117300.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116953.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110043.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116889.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115616.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116955.jpg&q=75"></div>
 
-標籤：行李、人力不足、桃機、缺工
-
-
----
-### 曾獲「愛因斯坦計畫」　北科大教授涉詐領經費交保 - 綜合
-
-*2026-12-30 12:10｜華視新聞網*
-
-曾獲「愛因斯坦計畫」 北科大教授涉詐領經費交保
-
-台北科技大學化工系一名林姓教授，曾獲得科技部愛因斯坦計畫得主，還曾連續5年被列為全球前2%科學家，沒想到捲入「詐領研究經費」，28日晚間遭台北地檢署約談。檢調查出，她和台北醫學大學奈米所的郭姓所長合謀，2人各自向有合作的實驗機構要求開立「假發票」，私下互換後再分別向北科大和北醫2所學校申請經費補助或核銷，經過檢方複訊，2人分別以25萬和15萬交保。
-
-緊跟在廉政官身邊，戴上帽子頭低低擋住臉，快步走進地檢署，她是台北科技大學化工系的林姓教授，因涉嫌詐領研究經費，28日晚間遭北檢約談，訊後25萬元交保，.和她合夥的，是這名身穿灰衣身材壯碩的男子，他是台北醫學大學，奈米醫學工程所的郭姓所長，訊後以15萬交保。
-
-曾擔任中研院後研究員，去年還曾獲史丹佛大學前2%頂尖科學家，林姓教授有著甜美形象，專業能力獲得國內外各單位肯定，更是學生們的榜樣。
-
-檢調追查2022到2023年間，林姓教授，涉嫌要求合作實驗機構，開立假發票，再轉交給北醫的郭姓教授，讓他向學校申請研究經費，詐領約83萬元，而郭姓教授也用同樣手法，提供假發票給林姓教授，向北科大申請核銷，詐領27萬，兩人聯手合詐超過百萬。
-
-講著一口流利英文，在台上講課，展現深厚的專業實力，北科大的林姓教授，曾在2018年，獲選科技部愛因斯坦計畫得主，還曾是全球前十萬名最具學術影響力學者，甚至連續5年被列為世界前2%科學家。
-
-課堂下她和學生互動親切，亮麗外型也獲得一票學生愛戴，私下卻涉嫌詐領經費，北科大發聲明表示，決議林姓教授在115學年度，一學年內不得擔任導師主管，及到校外兼課，兩位國內頂尖化工人才聯手詐欺，優秀學者形象全幻滅。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117373.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5d%2F26%2F3c%2F26%2F5d263c265b0af9e1986ab5154660c2d9.webp&q=75"></div>
-
-標籤：教授、經費、詐領、北科大
+標籤：車禍、暴衝、木柵、外送員
 
 
 ---
-### 立院人工生殖法修法爆衝突　黃捷.陳昭姿拍桌互嗆 - 政治
+### 台中育兒租金補貼1/1開放申請！　0-12歲子女補助4000元、人數無上限 - 生活
 
-*2026-12-30 12:05｜華視新聞網*
+*2026-12-29 12:35｜華視新聞網*
 
-立院人工生殖法修法爆衝突 黃捷.陳昭姿拍桌互嗆
+台中育兒租金補貼1/1開放申請！ 0-12歲子女補助4000元、人數無上限
 
-立法院今天火藥味十足，民進黨立委黃捷、民眾黨立委陳昭姿，在委員會內為了發言時間，吵到雙雙拍桌，但這場衝突，恐怕不只是程序問題。因為陳昭姿安排司法法制委員會專題報告後，民進黨召委則在衛環委員會排人工生殖法，正好是陳昭姿高度關注議題，也讓陳昭姿一到司委會就喊休息，往衛環委員會衝過去。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F22%2F56%2F56%2F9f%2F2256569fc31dc1252645c9022ee3ce26.webp&q=75"></div><p align="center"><em>(圖/台中市政府 提供)</em></p>
 
-立委(眾)陳昭姿VS.立委(民)黃捷說：「(我跟大家說明一下)，你講了幾分鐘，那你講了幾分鐘嘛。」氣到兩個人都拍桌，民進黨立委黃捷，跟民眾黨立委陳昭姿吵得不可開交，因為陳昭姿不滿黃捷程序發言時間超時，但其實更令他不高興的，可能還是上午衛環委員會的排案。
+為減輕租屋家庭育兒負擔，台中市政府運用囤房稅稅收辦理「台中市育兒租金補貼」，自明（116）年1月1日起至12月31日受理申請。台中市政府住宅發展工程處表示，凡在台中租屋且符合財稅規定的市民，每名0至12歲子女可獲4,000元補助，補助子女數不設上限，承租社會住宅的家庭也可申請，預計補貼約1萬6,930戶，若經費提前用罄，將提前停止受理。
 
-立法院司委會召委陳昭姿說：「民進黨突襲了，偷襲了，掩蓋我今天要在司法院(應為司委會)，已經排定的一個案件審查。」立法院衛環委員會召委王正旭說：「所以不管是食安法或者人工生殖法，本來就是中央要推進的法案，所以跟那個排不排，實在是沒什麼特別的關係啦。」
+住宅處說明，為簡政便民、減少市民申辦負擔，已申請116年度內政部國土管理署租金補貼的民眾，無須再次提供申請資料，市府確認符合規定後，將主動寄發意願確認函，民眾收到後只須透過線上或紙本回復申請意願，即可完成申請，經審查核定後，補貼款項將一次性撥入核定戶指定帳戶。
 
-衛環委員會上午排審人工生殖法，而這正是陳昭姿非常關切的議題，原本她擔任司法法制委員會的召委，而為了來衛環委員會她一上司委會主席台，立法院司委會召委陳昭姿說：「我現在先宣布司法法制委員會休息15分鐘。」
+住宅處指出，未申請中央租金補貼的民眾也可提出申請，可至台中市育兒租金補貼網站（https://cahas.taichung.gov.tw/）線上申辦，或至住宅處網站（https://thd.taichung.gov.tw/）下載申請書，也可臨櫃索取，讓市民依自身需求選擇便利的申請方式。
 
-9點06分宣布休息15分鐘陳昭姿47分才回來委員會，足足多延後約25分鐘，對她來說這場會議也很重要，因為內容是民眾黨主席黃國昌，特別要求她排的，立法院司委會召委陳昭姿說：「法務部長公然說謊的這個事情，這個是由司法院祕書長所提出來的，那我們這個也要就這件事情，請這個雙方提出這個報告。」
+住宅處提醒，採紙本申請的民眾，請於受理期間填妥申請書及備妥相關文件，於上班時間親送至住宅處住宅服務科（台中市西屯區文心路二段588號行政1館），或以郵寄方式提出申請，申請日期以寄出時郵戳為憑。相關補貼資訊及申辦疑問，可洽諮詢服務專線04-2293-6001。
 
-司委會邀請法務部長鄭銘謙，司法院秘書長高金枝，針對「法務部長在國會說謊的法律責任」進行專題報告，就是因為先前兩人都在備詢卻吵了起來，鄭銘謙要高金枝不要插嘴，高金枝直接說因為擬都說謊話。
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-法務部長鄭銘謙VS.司法院祕書長高金枝VS.立委(眾)陳昭姿說：「我們那時候是在答喙鼓，報告的時候那個說我不們不明確，沒有我們沒有不明確啦，你看你手又來了，(你看又來了)，因為我們認識已經超過40年，大概太熟了啦。」
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-立委(民)莊瑞雄說：「事實認知不同跟法律見解不同，這個是不是在國會裡面叫做說謊，這是不是叫做故意做一個虛偽的一個陳述，這個都不能畫上等號。」從個案開始引發的檢院互槓，委員會內的爭執，還是回到委員會解。
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115630.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-標籤：立法院、衝突、陳昭姿、黃捷、生殖法
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612293116981.jpg"></div>
 
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117413.jpg"></div>
 
----
-### 搶攻轉機客入境商機！　觀光署推機捷特製一日卡、半日遊一天3班天天出發 - 生活
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117414.jpg"></div>
 
-*2026-12-30 11:51｜華視新聞網*
-
-搶攻轉機客入境商機！ 觀光署推機捷特製一日卡、半日遊一天3班天天出發
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5d%2F26%2F3c%2F26%2F5d263c265b0af9e1986ab5154660c2d9.webp&q=75"></div><p align="center"><em>圖 / 觀光署</em></p>
-
-交通部觀光署為爭取轉機旅客入境台灣觀光，針對在台停留24小時以內且持有效簽證或免簽證的轉機客推出「過境優惠措施」，並自116年1月1日起全面優化遊程內容與相關配套。另為讓旅客依需求更直覺地挑選合適行程，將原活動網站進行改版，並於115年12月30日正式上線。
-
-觀光署表示，「過境優惠措施」依轉機旅客停留時間長短，提供3種多元的遊程服務方案。針對轉機時間僅2至4小時之旅客，提供觀飛機、賞藝文、吃美食的機場內小旅行建議路線，讓停留時間有限之轉機旅客，可於桃園國際機場內來趟台灣快閃之旅。
-
-觀光署指出，偏好自主安排行程且轉機時間達5至24小時之旅客，則首次推出觀光署特製的「桃園捷運一日票卡」，旅客可自主安排行程或走訪由觀光署、台北市政府、新北市政府、桃園市政府推薦的文化古蹟或美食購物之旅。
-
-觀光署表示，該卡於一日內可無限次上下車，並兼具紀念性質與優惠識別功能，轉機旅客於桃園捷運站點兌換特製卡時，可同時兌換由桃園市政府提供之橫山書法藝術館及桃園市兒童美術館免費入場券，且享有多達70家以上雙北合作商家之專屬折扣優惠，鼓勵自由行旅客暢遊北台灣及捷運沿線周邊景點。
-
-觀光署提到，另轉機時間達8至24小時旅客，除了原有的上午、下午固定班次團體導覽遊程外，過去夜間遊程採專團申請，116年起則試行為天天出發，以爭取並提供轉機旅客更多元的服務。
-
-觀光署表示，受到轉機客喜愛，觀光署與桃園機場管制區內、外商家合作的600元機場消費券自114年11月推出以來，截至115年11月統計，使用率高達9成以上，帶動轉機入境旅客人數較114年全年成長一倍，成效顯著。為因應旅客熱烈回響及配合桃園機場第三航廈預計於116年底完工啟用，持續吸引轉機客入境台灣，觀光署已公告延長該優惠措施至117年12月31日止。為讓轉機客更清楚辨識使用店家，該署也於明年起推出「消費券專屬識別貼紙」，轉機客可於張貼該貼紙的合作商家進行消費，體驗台灣美食與選購伴手禮，促進國內消費。
-
-欲使用過境優惠措施之旅客可於抵台前5至90日至 活動網站 申請，入境當日於桃園國際機場各航廈入境大廳的觀光署旅客服務中心櫃檯報到；若未於期限內提出申請，可於當日現場洽詢觀光署旅客服務中心，團體導覽遊程則視當日空位狀況受理。配合新措施的推出，活動網站也預計在12月30日改版上線，並持續透過觀光署的駐外辦事處、華航、長榮、星宇、虎航等航空公司的官方管道進行宣傳曝光。
-
-觀光署表示，轉機旅客主要來自北美、東南亞、歐洲及紐澳等地區，隨著國際航線持續拓展、航班銜接更趨綿密，觀光署將持續加深與桃園國際機場、國內外航空公司合作推廣過境優惠措施，期盼轉機旅客不再只是「過門而不入」，而是能在有限時間內感受台灣的美食、文化與城市魅力，讓今日的轉機客成為明日的重遊客。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612303117369.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117352.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2F60%2F5a%2Fe1%2Fed605ae12b32a7a9fa09367d1f5d6b21.webp&q=75"></div>
-
-標籤：商機、入境、觀光署
+標籤：台中、補助、租金、育兒
 
 
 ---
-### 普丁聲援古巴卻續攻烏　澤倫斯基批虛偽雙標 - 國際
+### 高雄小吃店「湯不單賣」引議　店家：製作程序繁複 - 綜合
 
-*2026-12-30 11:45｜華視新聞網*
+*2026-12-28 18:55｜華視新聞網*
 
-普丁聲援古巴卻續攻烏 澤倫斯基批虛偽雙標
+高雄小吃店「湯不單賣」引議 店家：製作程序繁複
 
-美軍空襲古巴後，俄羅斯總統普丁29日親自致電古巴總統表達堅定支持；俄方更在聯合國安理會上痛批美國發動無端攻擊。不過這番舉動卻引來烏克蘭總統澤倫斯基痛批是雙重標準。
+高雄三民區一間小吃店，因為不單獨販售湯品，引發網友熱議。有人認為，想喝碗湯卻得搭配其他餐點，實在不方便；但也有人認為，店家有自己的經營考量。小吃店老闆表示，湯品從備料到製作過程相當繁瑣，加上年紀大了，實在無法負荷，這家店主要是賣米粉和炒麵，湯品只是搭配餐點，如果只單買湯，對店家來說，負擔也會增加。
 
-澤倫斯基另外警告，在新年停火協議生效前，烏克蘭恐怕還得面臨嚴峻考驗。俄軍29日持續出動無人機攻擊烏克蘭電力設施，首都基輔更面臨長時間停電。烏克蘭外交部長則證實，已和多國達成協議，將取得新一批防空攔截飛彈。
+老闆站在熱鍋前，快手翻炒米粉，熱騰騰的米粉起鍋後，接著搭配豆芽菜，淋上香氣四溢的肉燥，最後再來上一碗豬血湯，是不少饕客心中的經典組合。
 
-烏克蘭總統澤倫斯基說：「這實在太虛偽了，簡直愚蠢至極，俄羅斯現在一方面，高喊著要聲援古巴政權，另一方面卻又在準備，對烏克蘭發動新一波大規模攻擊，這個世界確實需要少一點雙重標準，少一點虛偽。如果你們反對戰爭，就像烏克蘭這五年來，一直努力阻止俄羅斯的侵略，阻止俄羅斯發動的戰爭，那就請你們誠實一點，立場前後一致，無論戰爭發生在哪裡都要反對，而不是只在對你們比較容易的時候才出聲反對。」
+這地點就在高雄三民區，不過近期，有民眾無奈發文表示，想買豬血湯但沒有單賣，點開評論，也有好多民眾遇到同樣困擾，店家門口也直接貼出公告，寫著「不單賣湯」，意外引發討論。
 
-標籤：古巴、普丁、澤倫斯基、雙標
+民眾說：「這樣我沒有辦法接受，因為有時候就真的說，我們有一個便當，當然我們的需求就只是要湯而已，如果要的話，就一個東西(主食)，一個湯，有主食有湯，吃起來也比較合口味。」
 
+有些民眾無法接受，但也有人認為，店家有自己的經營考量，仔細看看價目表，店內總共販售6種湯品，最貴的綜合湯要價70元，單價也不便宜，但為什麼不願意單獨販售，老闆也親自說明。
 
----
-### 跨年夜「北東水氣增」　元旦曙光中南部機會大 - 氣象
+米粉店業者說：「年紀大了，做不出來，做工複雜，整理比較複雜，所以做不出來。」店家湯品之所以這麼受歡迎，關鍵就在食材處理很講究，像是豬大腸得經過多次清洗，烹煮才能分裝備用。
 
-*2026-12-30 11:40｜華視新聞網*
+民眾說：「它的湯是一些內臟下去熬，湯喝起來會比較濃郁，而且他們把那些處理得很乾淨。」而這家店主要是販售米粉和炒麵，湯品只是搭配餐點，如果只單買湯，對店家來說也會增加負擔，民眾有自身消費需求，店家也有經營上的考量，一碗湯能不能單獨販售，意外成為網友討論焦點。
 
-跨年夜「北東水氣增」 元旦曙光中南部機會大
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff5%2F26%2Fa8%2F95%2Ff526a89511150bae3b6744e3e0d96ce3.webp&q=1"></div><p align="center"><em>(圖/氣象署)</em></p>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-明(31)日跨年夜隨著東北風增強造成水氣稍增多，迎風面北部及東半部地區降雨機率增加，中央氣象署表示，北部、東半部地區曙光容易受到雲層影響，在中南部山區比較有機會看到曙光。而元旦假期大陸冷氣團南下，中部以北、宜蘭及花蓮天氣轉冷，低溫約12-13度。
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/UbHfRN55RTA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/3c/9b/44/89/3c9b44899b59f4ba8abcb27ddf863aa2.webp"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yEu94DE466c/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-氣象署氣象預報中心科長林伯東表示，台灣東南方有低壓，未來會逐漸往東北方向、朝日本方向移動，北方冷空氣也將逐漸影響台灣，並且持續影響到週日。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117187.jpg&q=75"></div>
 
-今(30)日北部、宜蘭及花蓮地區仍有零星短暫雨，下半天起雨勢趨緩，但到了明日晚間起冷空氣南下，迎風面的降雨會再度增加，因此跨年夜一直到元旦清晨，北部地區、東半部地區、恆春半島降雨可能會增加，雲層也會比較低。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117186.jpg&q=75"></div>
 
-林伯東指出，若是想迎接元旦第一道曙光，北部、東半部比較容易受到雲層的影響，中南部山區則較有機會。另外，週五白天中層水氣移入，山區也會有降雨情形，週六週日3000公尺以上高山有結冰或零星降雪機率。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117175.jpg&q=75"></div>
 
-受大陸冷氣團南下影響，跨年深夜到元旦氣溫有明顯下降情形，元旦中部以北、宜蘭及花蓮天氣晚間轉冷，北部及宜蘭低溫約12-13度；中南部及花東14-15度；澎湖16度，金門10度，馬祖9度，務必留意氣溫變化。
-
-這波冷氣團預計影響到下週一清晨，1月2日至4日低溫預測台南以北及宜蘭11至14度，高屏及花東15至17度，局部近山區或空曠地區溫度會再低一些，澎湖16度，金門10度，馬祖8至9度。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F51%2F12%2F58%2F03%2F51125803803a3e0ec36775f8ff00fd26.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc8%2Fb0%2Ff2%2Fc5%2Fc8b0f2c5ded6fda7672542be71dcf179.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F01%2F18%2F80%2F9b%2F0118809b851f6f9f44f1352f779e75b6.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2F60%2F5a%2Fe1%2Fed605ae12b32a7a9fa09367d1f5d6b21.webp&q=75"></div>
-
-標籤：跨年、天氣、冷氣團、下雨、氣象
+標籤：小吃店、高雄、湯品
 
 
 ---
-### 57刀狠殺夜店公關前女友！　劉柏葳二審維持無期徒刑 - 社會
+### 上任後第一個元旦升旗！　鄭朝方送「竹縣氣味洗沐露」限量2027份 - 生活
 
-*2026-12-30 11:40｜華視新聞網*
+*2026-12-29 14:20｜華視新聞網*
 
-57刀狠殺夜店公關前女友！ 劉柏葳二審維持無期徒刑
+上任後第一個元旦升旗！ 鄭朝方送「竹縣氣味洗沐露」限量2027份
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2F60%2F5a%2Fe1%2Fed605ae12b32a7a9fa09367d1f5d6b21.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd0%2F00%2F0e%2Fb0%2Fd0000eb03a78f952048310d30f290ca7.webp&q=75"></div><p align="center"><em>(圖/新竹縣政府 提供)</em></p>
 
-去年7月台北市信義區發生恐怖情殺案，27歲谷姓夜店女公關在停車場遭22歲前男友劉柏葳持彈簧刀狂刺57刀致死。檢方依殺人罪嫌起訴，一審國民法官庭依殺人罪判劉柏葳無期徒刑，褫奪公權終身。案經上訴，高等法院今(30)日駁回上訴，維持無期徒刑，全案可再上訴。
+新竹縣長鄭朝方上任後的第一個元旦，將於116年1月1日在縣府前廣場與鄉親一同迎接2027年。新竹縣政府今年以「美好新竹・星耀未來」為主題舉辦元旦升旗典禮，並特別準備2,027份紀念品，包含廣受鄉親喜愛的「竹縣氣味旅行用洗沐露」、星耀加油棒及質感娃包，希望在新年的第一天，將屬於新竹縣的香氣送給大家，洗去過去一年的疲憊，帶著好心情迎接新的一年。
 
-判決指出，兩人在2025年因工作結識後成為情侶並同居，同年5月，劉柏葳懷疑谷女對他不忠，對谷女施暴並毀損其私人物品，谷女聲請家暴暫時保護令獲准，劉柏葳萌生對此不滿並殺人念頭。
+新竹縣政府今年以「美好新竹・星耀未來」為主題舉辦元旦升旗典禮，從音樂、氣味及在地文化著手，為升旗典禮增添美學巧思，邀請十三鄉鎮市的鄉親齊聚縣府廣場，共迎新年第一道曙光。
 
-2025年7月28日，北院核發暫時保護令，29日送達保護令裁定給劉柏葳，並在同月30日由警方電話告知保護令內容。劉柏葳當晚租車前往谷女工作處地下停車場等候，待谷女現身後持彈簧刀朝谷女頸、腹、背部等處刺殺，致谷女受有57處銳器傷，劉柏葳將失去意識的谷女拖往停車場樓梯間棄置後駕車離去。
+鄭朝方表示，氣味是生活中美好的一部分，也是認識一座城市的方式。今年元旦特別準備2,027份紀念品，包含廣受鄉親喜愛的「竹縣氣味旅行用洗沐露」、星耀加油棒及質感娃包。元旦當日上午6時20分起，將依現場排隊動線發放物資號碼牌，每人限領1張，發完為止，並於上午6時40分至8時30分開放兌換。
 
-一審認為劉柏葳行凶手段殘忍、下手力道猛烈，使谷女遭受極大痛苦，且是在法院核發保護令後殺人，顯見遵法意識薄弱，應屬死刑以外最嚴重處罰的案件，最終判處無期徒刑、褫奪公權終身。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F49%2F2d%2F4a%2Fed%2F492d4aed941cca90ff5e44e3e306fbb1.webp&q=75"></div>
 
-案經上訴，高院開庭期間，劉柏葳坦承犯行但否認預謀殺人，稱是臨時起意，更請求法官判處有期徒刑15年。谷女家屬則求處死刑。高等法院今駁回兩造上訴，維持一審判決，仍判劉無期徒刑，可上訴。
+另外，今年特別邀請榮獲「2026新竹縣客家新曲獎」第一名的新生代創作歌手陳俊名（MINN）帶來音樂演出，國歌及國旗歌則由泰雅之聲合唱團與兒童共同領唱，讓不同族群、不同世代的歌聲，伴隨國旗冉冉升起。現場也安排國軍娃娃與大小朋友同樂，舞台左側草地設有特色打卡背板，讓鄉親留下新年的第一張合影。
 
-標籤：夜店、情殺、殺人、無期徒刑
+鄭朝方表示，2027年是新竹縣政嶄新的一年，縣府團隊將以務實的腳步、精準的施政思維，做好每一項建設，讓美學融入日常，讓鄉親的生活一天比一天更好。誠摯邀請十三鄉鎮市的好朋友，元旦清晨相聚縣府前廣場，在新年的第一道晨光中，共同迎接新竹縣的美好未來。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/UbHfRN55RTA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yEu94DE466c/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610103088202.jpg&q=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117414.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117413.jpg"></div>
+
+標籤：紀念品、元旦、鄭朝方、洗沐露
+
+
+---
+### 屏東市清晨起大霧　晨跑.行車白茫茫一片 - 綜合
+
+*2026-12-30 13:20｜華視新聞網*
+
+今(30) 日 清晨，高雄地標85大樓被濃霧遮到大半；屏東市區罕見起了大霧，氣象專家就指出，這是因為夜間雲量少，輻射冷卻效應產生，降至霧點，地表水氣凝成了薄霧，而通常輻射霧散去後，白天天氣也會比較好。
+
+高雄地標85大樓，清晨被濃霧遮到幾乎隱沒，只剩下若隱若現的建築物形體。鏡頭轉到屏東，天色還沒有完全亮，濃霧籠罩馬路，有民眾開車騎車，遠遠只能看見模糊的路燈光影，以及車尾燈，駕駛人全都放慢車速小心慢行，就怕會釀成追撞，民眾說：「霧有影響能見度，其實滿危險的。」
+
+民眾早起到校園晨跑，整座學校被濃霧吞噬，像是穿越到異世界，直到天色逐漸亮了起來，民眾睡醒開窗一看，這波大霧持續沒有消散，眼前白茫茫一片，民眾說：「一片霧茫茫，剛好對面是國小校園，我是認為這樣有一點危險，大家起來早起運動的人要小心一點啦，不然視線不好，又涼涼的，要保暖。」
+
+30日清晨，屏東市區起大霧，中央氣象署發布濃霧特報，西半部地區容易有局部霧，影響能見度，包括台中.高雄及屏東等地，出現能見度不足200公尺的現象，而其實會產生這景象，氣象站就指出，是因為夜間雲量少水氣少，輻射冷卻溫度降至露點，接近地表的水氣，才會凝結成薄霧。
+
+恆春氣象站主任薛全義說：「輻射霧的話，當日出後霧散去，接下來的白天的天氣應該都會比較好，大概是屬於多雲到晴天的這種天氣。」隨著太陽升起濃霧慢慢消散，不過清晨一場大霧，讓城市景色變得朦朧，也讓清晨的用路人，交通安全多了幾分考驗。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117413.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117408.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117409.jpg"></div>
+
+標籤：濃霧、輻射、清晨、冷卻
+
+
+---
+### 日本創作歌手樋口愛迎出道10週年　宣布明年4月25日台北開唱 - 娛樂
+
+*2026-12-30 11:22｜華視新聞網*
+
+日本創作歌手樋口愛迎出道10週年 宣布明年4月25日台北開唱
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/7e/2a/30/6b/7e2a306b442ff7eee0783d438833c2d8.webp"></div><p align="center"><em>圖／Welcome Music 提供</em></p>
+
+唱紅動畫《進擊的巨人》片尾曲〈惡魔之子〉的日本創作歌手樋口愛，迎接主流出道10週年，將於明年2月24日推出第二張精選輯《樋口愛Ⅱ》。重新聆聽以前寫的歌曲，竟讓她有些不甘心，直言：「我的對手不是別人，而是當年的自己。」她也宣布將於明年4月25日帶著樂團再度來台，在Legacy TERA開唱！
+
+相隔約6年半再度推出精選輯，樋口愛這次集結移籍PONY CANYON後的代表作品，兩首《進擊的巨人》片尾曲〈惡魔之子〉、〈いってらっしゃい〉（一路平安）將首度收錄於同一張專輯，今年為動畫《SNOWBALL EARTH》、《青之蘆葦》第二季演唱的片尾曲也將首度以CD形式發行，另收錄一首新歌。
+
+「原來我寫了這麼多歌啊！」樋口愛笑言，如果有人問起她是做什麼樣的音樂，這張精選輯就很適合拿給對方聽，而過去的創作至今仍是她想超越的目標。她明年1月31日將從東京展開日本全國自彈自唱巡演，目前已有多場完售，這次追加的樂團巡演則包括東京、名古屋、大阪以及台北、香港5場公演。
+
+「HIGUCHIAI BEST TOUR 2027 in Taipei 樋口愛Ⅱ -BAND-」將於4月25日晚間7點在Legacy TERA舉行，票價為3680、2680及2280元，全場採對號入座，明年1月4日晚間6點於KKTIX售票系統開賣。持VIP票券的歌迷只要加購1元，即可享有紀念VIP PASS、周邊商品優先購買、樋口愛親手送上的親筆簽名明信片，以及10人一組合影等福利，更多詳情請鎖定主辦單位官方社群專頁。
+
+標籤：日本、歌手、樋口愛
 
 
 ---
@@ -438,175 +768,21 @@
 
 資料涵蓋：社團、論壇與 Threads 等網友自然討論，統一超商 CITY PRIMA 精品咖啡共 4,438 筆、全家 Let’s café 單品咖啡共 1,613 筆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7e%2F2a%2F30%2F6b%2F7e2a306b442ff7eee0783d438833c2d8.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/7e/2a/30/6b/7e2a306b442ff7eee0783d438833c2d8.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F28%2F95%2Fd4%2F96%2F2895d496bc283e6d2749bd4d69e882b7.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612303117337.jpg&q=75"></div>
 
 標籤：精品咖啡
-
-
----
-### 汽旅開價2.8億出售　「脆友首購村」網招56人集資 - 綜合
-
-*2026-12-28 18:35｜華視新聞網*
-
-汽旅開價2.8億出售 「脆友首購村」網招56人集資
-
-沒想到現在連買旅館都能糾團集資！台南新營一間汽車旅館，傳出開價2.8億元出售，總共57間房，有網友提議找56個人合資，一人出資500萬元，甚至連名稱都想好，叫做「脆友首購村」，逗趣提議在網路上引發熱烈討論。不過，56個人共同持有一間旅館，真的能實現嗎？除了產權分配，還有貸款及管理等問題，房仲分析，這類旅館其實更適合建商或土地開發業者接手。
-
-外觀一扇扇的小窗戶，鏡頭再往裡面帶，一整排門牌號碼，這其實是一間汽車旅館，而這間旅館近期傳出要出售，沒想到竟然有網友突發奇想，提議找人合資買下來。
-
-旅館開價2.8億元，總共57間房，網友笑稱可以找56個人一起出資，一人500萬元，還點出，房間不但有獨立車庫，還配有按摩浴缸，設備相當齊全，讓不少人越看越心動，甚至連社區名稱都想好了，叫做「脆友首購村」，逗趣提議引發討論。
-
-民眾說：「網友們其實都滿有才的，就是可以建議政府把它買下來，然後當成社宅來使用。」民眾說：「我不會想要購買，因為它畢竟是套房。」這地點就在台南新營區，網友集資買旅館，在網路上討論得沸沸揚揚，不過內部員工對老闆要出售的消息，似乎還不知情。
-
-當事旅館員工說：「我沒有接收到這個(消息)。」當事旅館業者說：「我們就是想賣而已，因為沒有人要接手，所以我們就，好價錢就賣。」
-
-網友的玩笑歸玩笑，但如果要找這麼多人合資買下一間旅館，恐怕還有不少現實問題要克服，除了產權如何分配，銀行也未必願意貸款給這麼多互不認識的共有人，意味著每個人都得準備500萬元現金，另外，旅館原本是一房一車庫的設計，未來如果要作為社區使用，後續公共空間以及管委會運作，也都是需要考量的問題。
-
-房仲業者蔣貹賢說：「這是一個很成功的，引起注意的一個銷售策略啦，有興趣的應該是類似像建商，去做一個開發，這樣的一個目的，會是比較適合。」
-
-雖然目前看來比較像是一場網路玩笑，但也反映出房價高漲，讓買房這件事有了更多天馬行空的想像，甚至連旅館都能成為，網友揪團合資的目標。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117174.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117173.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117171.jpg&q=75"></div>
-
-標籤：汽車旅館、集資、出售
-
-
----
-### 失控暴衝撞死外送員！71歲肇事婦稱「故障」　警疑誤踩油門釀禍 - 社會
-
-*2026-12-29 10:00｜華視新聞網*
-
-失控暴衝撞死外送員！71歲肇事婦稱「故障」 警疑誤踩油門釀禍
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3e%2F73%2Fa6%2F7a%2F3e73a67a1fd8c8dc1fa36705145eb0a1.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
-
-台北市文山區昨(28)日傍晚發生重大車禍，71歲陳姓婦人駕車準備駛離路邊車格時，突然向前暴衝撞上46歲詹姓外送員，接著持續往前衝撞飛對向的19歲陳姓女行人，並波及19輛汽機車。詹姓外送員送醫搶救後宣告不治，女行人則頭部受傷、暫無生命危險。陳婦供稱，是因為車輛機械故障才釀禍，但警方也不排除是因緊張誤踩油門，全案依過失致死罪嫌偵辦。
-
-事故發生在28日傍晚5時許，台北市文山區木柵路一段171號前，肇事的71歲陳姓婦人當時準備牽車駛離路旁停車格，但在倒車出格時，先是不慎撞上後方停車格內的1輛汽車，下一秒車輛突然往道路暴衝，撞飛騎車經過的詹姓foodpanda外送員，接著持續往前衝跨越雙黃線，再撞飛對向的19歲陳姓女行人，最後撞上變電箱才停下。
-
-警消獲報趕抵時，詹姓外送員已失去呼吸心跳，緊急送往搶救仍不幸宣告不治。另名陳姓女路人則是頭部受傷、意識不清，經送醫治療後暫無生命危險。而這起事故也造成路邊多台汽機車毀損，警方陸續接獲報案，共計19車（3自小客、14普重機、1微型二輪車、1自行車）都遭波及。
-
-肇事的陳姓婦人向警方供稱，是因車輛機械故障才會釀禍，不過警方初步調查懷疑，駕駛可能是因倒車時不慎擦撞後方車輛，一時緊張誤踩油門，才釀成憾事。詳細肇事原因、責任歸屬，仍待進一步調查釐清。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116953.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116889.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116955.jpg&q=75"></div>
-
-標籤：車禍、暴衝、木柵、外送員
-
-
----
-### 台中育兒租金補貼1/1開放申請！　0-12歲子女補助4000元、人數無上限 - 生活
-
-*2026-12-29 12:35｜華視新聞網*
-
-台中育兒租金補貼1/1開放申請！ 0-12歲子女補助4000元、人數無上限
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F22%2F56%2F56%2F9f%2F2256569fc31dc1252645c9022ee3ce26.webp&q=75"></div><p align="center"><em>(圖/台中市政府 提供)</em></p>
-
-為減輕租屋家庭育兒負擔，台中市政府運用囤房稅稅收辦理「台中市育兒租金補貼」，自明（116）年1月1日起至12月31日受理申請。台中市政府住宅發展工程處表示，凡在台中租屋且符合財稅規定的市民，每名0至12歲子女可獲4,000元補助，補助子女數不設上限，承租社會住宅的家庭也可申請，預計補貼約1萬6,930戶，若經費提前用罄，將提前停止受理。
-
-住宅處說明，為簡政便民、減少市民申辦負擔，已申請116年度內政部國土管理署租金補貼的民眾，無須再次提供申請資料，市府確認符合規定後，將主動寄發意願確認函，民眾收到後只須透過線上或紙本回復申請意願，即可完成申請，經審查核定後，補貼款項將一次性撥入核定戶指定帳戶。
-
-住宅處指出，未申請中央租金補貼的民眾也可提出申請，可至台中市育兒租金補貼網站（https://cahas.taichung.gov.tw/）線上申辦，或至住宅處網站（https://thd.taichung.gov.tw/）下載申請書，也可臨櫃索取，讓市民依自身需求選擇便利的申請方式。
-
-住宅處提醒，採紙本申請的民眾，請於受理期間填妥申請書及備妥相關文件，於上班時間親送至住宅處住宅服務科（台中市西屯區文心路二段588號行政1館），或以郵寄方式提出申請，申請日期以寄出時郵戳為憑。相關補貼資訊及申辦疑問，可洽諮詢服務專線04-2293-6001。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116957.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116956.jpg&q=75"></div>
-
-標籤：台中、補助、租金、育兒
-
-
----
-### 高雄小吃店「湯不單賣」引議　店家：製作程序繁複 - 綜合
-
-*2026-12-28 18:55｜華視新聞網*
-
-高雄小吃店「湯不單賣」引議 店家：製作程序繁複
-
-高雄三民區一間小吃店，因為不單獨販售湯品，引發網友熱議。有人認為，想喝碗湯卻得搭配其他餐點，實在不方便；但也有人認為，店家有自己的經營考量。小吃店老闆表示，湯品從備料到製作過程相當繁瑣，加上年紀大了，實在無法負荷，這家店主要是賣米粉和炒麵，湯品只是搭配餐點，如果只單買湯，對店家來說，負擔也會增加。
-
-老闆站在熱鍋前，快手翻炒米粉，熱騰騰的米粉起鍋後，接著搭配豆芽菜，淋上香氣四溢的肉燥，最後再來上一碗豬血湯，是不少饕客心中的經典組合。
-
-這地點就在高雄三民區，不過近期，有民眾無奈發文表示，想買豬血湯但沒有單賣，點開評論，也有好多民眾遇到同樣困擾，店家門口也直接貼出公告，寫著「不單賣湯」，意外引發討論。
-
-民眾說：「這樣我沒有辦法接受，因為有時候就真的說，我們有一個便當，當然我們的需求就只是要湯而已，如果要的話，就一個東西(主食)，一個湯，有主食有湯，吃起來也比較合口味。」
-
-有些民眾無法接受，但也有人認為，店家有自己的經營考量，仔細看看價目表，店內總共販售6種湯品，最貴的綜合湯要價70元，單價也不便宜，但為什麼不願意單獨販售，老闆也親自說明。
-
-米粉店業者說：「年紀大了，做不出來，做工複雜，整理比較複雜，所以做不出來。」店家湯品之所以這麼受歡迎，關鍵就在食材處理很講究，像是豬大腸得經過多次清洗，烹煮才能分裝備用。
-
-民眾說：「它的湯是一些內臟下去熬，湯喝起來會比較濃郁，而且他們把那些處理得很乾淨。」而這家店主要是販售米粉和炒麵，湯品只是搭配餐點，如果只單買湯，對店家來說也會增加負擔，民眾有自身消費需求，店家也有經營上的考量，一碗湯能不能單獨販售，意外成為網友討論焦點。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117187.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117186.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117175.jpg&q=75"></div>
-
-標籤：小吃店、高雄、湯品
-
-
----
-### 上任後第一個元旦升旗！　鄭朝方送「竹縣氣味洗沐露」限量2027份 - 生活
-
-*2026-12-29 14:20｜華視新聞網*
-
-上任後第一個元旦升旗！ 鄭朝方送「竹縣氣味洗沐露」限量2027份
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd0%2F00%2F0e%2Fb0%2Fd0000eb03a78f952048310d30f290ca7.webp&q=75"></div><p align="center"><em>(圖/新竹縣政府 提供)</em></p>
-
-新竹縣長鄭朝方上任後的第一個元旦，將於116年1月1日在縣府前廣場與鄉親一同迎接2027年。新竹縣政府今年以「美好新竹・星耀未來」為主題舉辦元旦升旗典禮，並特別準備2,027份紀念品，包含廣受鄉親喜愛的「竹縣氣味旅行用洗沐露」、星耀加油棒及質感娃包，希望在新年的第一天，將屬於新竹縣的香氣送給大家，洗去過去一年的疲憊，帶著好心情迎接新的一年。
-
-新竹縣政府今年以「美好新竹・星耀未來」為主題舉辦元旦升旗典禮，從音樂、氣味及在地文化著手，為升旗典禮增添美學巧思，邀請十三鄉鎮市的鄉親齊聚縣府廣場，共迎新年第一道曙光。
-
-鄭朝方表示，氣味是生活中美好的一部分，也是認識一座城市的方式。今年元旦特別準備2,027份紀念品，包含廣受鄉親喜愛的「竹縣氣味旅行用洗沐露」、星耀加油棒及質感娃包。元旦當日上午6時20分起，將依現場排隊動線發放物資號碼牌，每人限領1張，發完為止，並於上午6時40分至8時30分開放兌換。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F49%2F2d%2F4a%2Fed%2F492d4aed941cca90ff5e44e3e306fbb1.webp&q=75"></div>
-
-另外，今年特別邀請榮獲「2026新竹縣客家新曲獎」第一名的新生代創作歌手陳俊名（MINN）帶來音樂演出，國歌及國旗歌則由泰雅之聲合唱團與兒童共同領唱，讓不同族群、不同世代的歌聲，伴隨國旗冉冉升起。現場也安排國軍娃娃與大小朋友同樂，舞台左側草地設有特色打卡背板，讓鄉親留下新年的第一張合影。
-
-鄭朝方表示，2027年是新竹縣政嶄新的一年，縣府團隊將以務實的腳步、精準的施政思維，做好每一項建設，讓美學融入日常，讓鄉親的生活一天比一天更好。誠摯邀請十三鄉鎮市的好朋友，元旦清晨相聚縣府前廣場，在新年的第一道晨光中，共同迎接新竹縣的美好未來。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610103088202.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116997.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293117014.jpg&q=75"></div>
-
-標籤：紀念品、元旦、鄭朝方、洗沐露
-
-
----
-### 日本創作歌手樋口愛迎出道10週年　宣布明年4月25日台北開唱 - 娛樂
-
-*2026-12-30 11:22｜華視新聞網*
-
-日本創作歌手樋口愛迎出道10週年 宣布明年4月25日台北開唱
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7e%2F2a%2F30%2F6b%2F7e2a306b442ff7eee0783d438833c2d8.webp&q=75"></div><p align="center"><em>圖／Welcome Music 提供</em></p>
-
-唱紅動畫《進擊的巨人》片尾曲〈惡魔之子〉的日本創作歌手樋口愛，迎接主流出道10週年，將於明年2月24日推出第二張精選輯《樋口愛Ⅱ》。重新聆聽以前寫的歌曲，竟讓她有些不甘心，直言：「我的對手不是別人，而是當年的自己。」她也宣布將於明年4月25日帶著樂團再度來台，在Legacy TERA開唱！
-
-相隔約6年半再度推出精選輯，樋口愛這次集結移籍PONY CANYON後的代表作品，兩首《進擊的巨人》片尾曲〈惡魔之子〉、〈いってらっしゃい〉（一路平安）將首度收錄於同一張專輯，今年為動畫《SNOWBALL EARTH》、《青之蘆葦》第二季演唱的片尾曲也將首度以CD形式發行，另收錄一首新歌。
-
-「原來我寫了這麼多歌啊！」樋口愛笑言，如果有人問起她是做什麼樣的音樂，這張精選輯就很適合拿給對方聽，而過去的創作至今仍是她想超越的目標。她明年1月31日將從東京展開日本全國自彈自唱巡演，目前已有多場完售，這次追加的樂團巡演則包括東京、名古屋、大阪以及台北、香港5場公演。
-
-「HIGUCHIAI BEST TOUR 2027 in Taipei 樋口愛Ⅱ -BAND-」將於4月25日晚間7點在Legacy TERA舉行，票價為3680、2680及2280元，全場採對號入座，明年1月4日晚間6點於KKTIX售票系統開賣。持VIP票券的歌迷只要加購1元，即可享有紀念VIP PASS、周邊商品優先購買、樋口愛親手送上的親筆簽名明信片，以及10人一組合影等福利，更多詳情請鎖定主辦單位官方社群專頁。
-
-標籤：日本、歌手、樋口愛
 
 
 ---
@@ -628,9 +804,17 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 葡萄牙足球員C羅說：「如果我現在有他(姆巴佩)的速度，我再踢10年都沒問題，我一定能進2000球。」已經41歲的C羅，也提到自己和梅西，離退休愈來愈近，期待姆巴佩這一代，接下世界足壇的棒子。而追求生涯第1000球的過程，難免感到焦慮，但他相信只要保持耐心，千球總有一天會到來。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/UbHfRN55RTA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yEu94DE466c/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115358.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112957.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112957.jpg&q=75"></div>
 
 標籤：阿拉伯聯合大公國、足球、杜拜、C羅、姆巴佩
 
@@ -652,11 +836,19 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116886.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117213.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/UbHfRN55RTA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yEu94DE466c/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116886.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/de/93/93/5b/de93935bb76e08d0a3a77e4232cd5e39.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117213.jpg"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -666,23 +858,31 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117171.jpg&q=75"></div>
 
@@ -758,13 +958,57 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612293117264.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117245.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612293117264.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117245.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
+
+
+---
+### 旅遊遇暖男　幫點早餐還買單　日音樂人PO文：感動 - 綜合
+
+*2026-12-30 13:20｜華視新聞網*
+
+旅遊遇暖男 幫點早餐還買單 日音樂人PO文：感動
+
+暖心的故事！日本音樂人西田彩26號到台南旅遊，卻因為看不懂菜單上的中文遇上困難，當時一名台灣男子主動協助，還替她付清餐費，留下一張寫著「日台友好」的紙條，讓她好感動，發文尋人。
+
+早餐下方壓著白色紙條，用日文寫下一行字，還特別寫上「日台友好」，這是寫給來台灣玩的日本遊客，日本遊客看了相當感動，特地在網路上發文尋人，想向留下紙條的男子說聲謝謝，日文學習業者說：「說已經幫你付完錢了，下面寫得是，台日友好。」
+
+原來紙條背後藏著暖心故事，就發生在台南這間早餐店，26日上午8點多，日本音樂人西田彩來買早餐，卻因為看不懂中文菜單，只能拿出手機翻譯，一名台灣男子主動上前搭話，用日文介紹餐點還幫忙點餐。
+
+早餐店業者說：「他們點一點就先去晃了一圈，我想說那個帶她們來的先生，不知道是不是導遊還是什麼，結果不是，後來過一會兒，那先生又回頭，他就幫忙把錢付一付，然後寫一張紙條。」
+
+原來雙方不認識，男子不只熱心幫忙點餐，還趁著日本遊客等待餐點的空檔離開時，悄悄把早餐錢給付了，留下一張手寫紙條，就轉身離開，讓西田彩在社群平台發文，直呼大家的溫暖與善意深深感動了他。
+
+民眾說：「兩邊秉持善意一直這樣子往來，其實我想是不錯的事情，人跟人交往也是這樣子啊。」或許對男子來說，只是舉手之勞，卻讓遠道而來的日本遊客，留下難忘的台灣回憶。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oWELBUQGq5k/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hze2OIE1Cgo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o5uul-iw3iI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/sTXEmwElKak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117414.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117408.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117409.jpg"></div>
+
+標籤：旅遊、音樂人、買單、暖男
 
 
 ---
@@ -796,10 +1040,18 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tq5HXPK8Alw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/j1LcB95v15Q/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/UbHfRN55RTA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yEu94DE466c/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116997.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117428.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116995.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612303117429.jpg"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T03:43:45+00:00</updated>
+  <updated>2026-12-30T06:05:25+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -12,13 +12,13 @@
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo</id>
-    <title>US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting</title>
-    <updated>2026-12-30T01:21:28+00:00</updated>
-    <content type="html"><![CDATA[<p>UN Secretary General António Guterres accused the US of breaching international law with the strike.
+    <title>Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN</title>
+    <updated>2026-12-30T05:08:30+00:00</updated>
+    <content type="html"><![CDATA[<p>The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"/>
-    <summary>UN Secretary General António Guterres accused the US of breaching international law with the strike.</summary>
-    <published>2026-12-30T01:21:28+00:00</published>
+    <summary>The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.</summary>
+    <published>2026-12-30T05:08:30+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo</id>
@@ -51,14 +51,14 @@
     <published>2026-12-30T03:43:45+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo</id>
-    <title>Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion</title>
-    <updated>2026-12-29T23:45:50+00:00</updated>
-    <content type="html"><![CDATA[<p>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.
+    <id>https://www.bbc.co.uk/news/articles/cme33450xl04o</id>
+    <title>Philomena Lee, whose 50-year search for son inspired Oscar-nominated film, dies aged 93</title>
+    <updated>2026-12-30T05:07:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo"/>
-    <summary>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.</summary>
-    <published>2026-12-29T23:45:50+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cme33450xl04o"/>
+    <summary>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.</summary>
+    <published>2026-12-30T05:07:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw300l7240gdo</id>
@@ -69,6 +69,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cw300l7240gdo"/>
     <summary>2026 saw apocalyptic predictions about the end of the world. What are the real threats?</summary>
     <published>2026-12-30T01:03:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo</id>
+    <title>Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion</title>
+    <updated>2026-12-29T23:45:50+00:00</updated>
+    <content type="html"><![CDATA[<p>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo"/>
+    <summary>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.</summary>
+    <published>2026-12-29T23:45:50+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1dd4z990keo</id>
@@ -101,6 +111,16 @@
     <published>2026-12-29T16:09:29+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo</id>
+    <title>Singapore charges man with assaulting elderly stall owner who patted his daughter's head</title>
+    <updated>2026-12-30T05:02:01+00:00</updated>
+    <content type="html"><![CDATA[<p>A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo"/>
+    <summary>A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.</summary>
+    <published>2026-12-30T05:02:01+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o</id>
     <title>Finland's president tells BBC how Putin apologised for downed Russian missile</title>
     <updated>2026-12-29T16:44:33+00:00</updated>
@@ -109,26 +129,6 @@
     <link href="https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o"/>
     <summary>Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.</summary>
     <published>2026-12-29T16:44:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo</id>
-    <title>Harry Potter series reaches 46.8m global viewers, HBO owners say</title>
-    <updated>2026-12-29T11:27:13+00:00</updated>
-    <content type="html"><![CDATA[<p>The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo"/>
-    <summary>The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.</summary>
-    <published>2026-12-29T11:27:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/crd6653ew5eno</id>
-    <title>Tribute to dad stabbed outside home on Christmas Day</title>
-    <updated>2026-12-29T16:06:35+00:00</updated>
-    <content type="html"><![CDATA[<p>David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crd6653ew5eno"/>
-    <summary>David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.</summary>
-    <published>2026-12-29T16:06:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckg55yr1yv29o</id>
@@ -191,6 +191,16 @@
     <published>2026-12-30T02:56:15+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo</id>
+    <title>'The space mission that's kept me awake at night'</title>
+    <updated>2026-12-30T06:05:25+00:00</updated>
+    <content type="html"><![CDATA[<p>Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo"/>
+    <summary>Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.</summary>
+    <published>2026-12-30T06:05:25+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o</id>
     <title>'She's world class' - Beau Greaves' historic run is just the start for darts world's new star</title>
     <updated>2026-12-29T22:21:16+00:00</updated>
@@ -221,34 +231,24 @@
     <published>2026-12-30T00:28:54+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o</id>
-    <title>The amateur goalkeepers with millions of online fans</title>
-    <updated>2026-12-29T07:32:00+00:00</updated>
-    <content type="html"><![CDATA[<p>In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.
+    <id>https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo</id>
+    <title>Harry Potter series reaches 46.8m global viewers, HBO owners say</title>
+    <updated>2026-12-29T11:27:13+00:00</updated>
+    <content type="html"><![CDATA[<p>The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o"/>
-    <summary>In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.</summary>
-    <published>2026-12-29T07:32:00+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo"/>
+    <summary>The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.</summary>
+    <published>2026-12-29T11:27:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3vg2d0d59pwo</id>
-    <title>They left the UK for a better life abroad – how did it work out?</title>
-    <updated>2026-12-29T06:43:38+00:00</updated>
-    <content type="html"><![CDATA[<p>Last year, we spoke to three young people who were starting a new life abroad. We caught up with them to see how the year has been, and ask if they'll they ever move home?
+    <id>https://www.bbc.co.uk/news/articles/crd6653ew5eno</id>
+    <title>Tribute to dad stabbed outside home on Christmas Day</title>
+    <updated>2026-12-29T16:06:35+00:00</updated>
+    <content type="html"><![CDATA[<p>David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3vg2d0d59pwo"/>
-    <summary>Last year, we spoke to three young people who were starting a new life abroad. We caught up with them to see how the year has been, and ask if they'll they ever move home?</summary>
-    <published>2026-12-29T06:43:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmx27q23v55eo</id>
-    <title>How my childhood inspired me to become a magistrate</title>
-    <updated>2026-12-29T06:18:36+00:00</updated>
-    <content type="html"><![CDATA[<p>Volunteers sitting in judgement are drawing on their experience growing up, from divorce to war.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmx27q23v55eo"/>
-    <summary>Volunteers sitting in judgement are drawing on their experience growing up, from divorce to war.</summary>
-    <published>2026-12-29T06:18:36+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/crd6653ew5eno"/>
+    <summary>David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.</summary>
+    <published>2026-12-29T16:06:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o</id>
@@ -289,26 +289,6 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo"/>
     <summary>Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.</summary>
     <published>2026-12-29T13:57:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq999y8ezkxxo</id>
-    <title>Discount retailer Poundstretcher on brink of administration</title>
-    <updated>2026-12-29T16:18:28+00:00</updated>
-    <content type="html"><![CDATA[<p>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq999y8ezkxxo"/>
-    <summary>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.</summary>
-    <published>2026-12-29T16:18:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cv8ee76r02g9o</id>
-    <title>Mum killed at Christmas was kind friend, say family</title>
-    <updated>2026-12-29T16:19:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Claire Harvey's family say they are "heartbroken" following her death on Christmas Day.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cv8ee76r02g9o"/>
-    <summary>Claire Harvey's family say they are "heartbroken" following her death on Christmas Day.</summary>
-    <published>2026-12-29T16:19:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm8e00xw37lno</id>

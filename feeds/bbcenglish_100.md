@@ -1,8 +1,8 @@
-### US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting
+### Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN
 
-*2026-12-30 01:21*
+*2026-12-30 05:08*
 
-UN Secretary General António Guterres accused the US of breaching international law with the strike.
+The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.
 
 
 ---
@@ -30,11 +30,11 @@ The breach adds to a wave of cyber-attacks that have been linked to the rise of 
 
 
 ---
-### Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion
+### Philomena Lee, whose 50-year search for son inspired Oscar-nominated film, dies aged 93
 
-*2026-12-29 23:45*
+*2026-12-30 05:07*
 
-Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.
+Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
 
 
 ---
@@ -43,6 +43,14 @@ Rob Cross produces stunning display to end Beau Greaves' World Darts Championshi
 *2026-12-30 01:03*
 
 2026 saw apocalyptic predictions about the end of the world. What are the real threats?
+
+
+---
+### Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion
+
+*2026-12-29 23:45*
+
+Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.
 
 
 ---
@@ -70,27 +78,19 @@ Cold weather returns to the UK with a risk of ice and snow over the next few day
 
 
 ---
+### Singapore charges man with assaulting elderly stall owner who patted his daughter's head
+
+*2026-12-30 05:02*
+
+A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.
+
+
+---
 ### Finland's president tells BBC how Putin apologised for downed Russian missile
 
 *2026-12-29 16:44*
 
 Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.
-
-
----
-### Harry Potter series reaches 46.8m global viewers, HBO owners say
-
-*2026-12-29 11:27*
-
-The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.
-
-
----
-### Tribute to dad stabbed outside home on Christmas Day
-
-*2026-12-29 16:06*
-
-David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.
 
 
 ---
@@ -142,6 +142,14 @@ Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among o
 
 
 ---
+### 'The space mission that's kept me awake at night'
+
+*2026-12-30 06:05*
+
+Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.
+
+
+---
 ### 'She's world class' - Beau Greaves' historic run is just the start for darts world's new star
 
 *2026-12-29 22:21*
@@ -166,27 +174,19 @@ The global condemnation following the US military strikes on Cuba is a focus of 
 
 
 ---
-### The amateur goalkeepers with millions of online fans
+### Harry Potter series reaches 46.8m global viewers, HBO owners say
 
-*2026-12-29 07:32*
+*2026-12-29 11:27*
 
-In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.
-
-
----
-### They left the UK for a better life abroad – how did it work out?
-
-*2026-12-29 06:43*
-
-Last year, we spoke to three young people who were starting a new life abroad. We caught up with them to see how the year has been, and ask if they'll they ever move home?
+The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.
 
 
 ---
-### How my childhood inspired me to become a magistrate
+### Tribute to dad stabbed outside home on Christmas Day
 
-*2026-12-29 06:18*
+*2026-12-29 16:06*
 
-Volunteers sitting in judgement are drawing on their experience growing up, from divorce to war.
+David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.
 
 
 ---
@@ -219,22 +219,6 @@ The plans for Chris Rokos' estate are said to be required for staff who "need to
 *2026-12-29 13:57*
 
 Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.
-
-
----
-### Discount retailer Poundstretcher on brink of administration
-
-*2026-12-29 16:18*
-
-The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
-
-
----
-### Mum killed at Christmas was kind friend, say family
-
-*2026-12-29 16:19*
-
-Claire Harvey's family say they are "heartbroken" following her death on Christmas Day.
 
 
 ---
