@@ -1,3 +1,29 @@
+### 韩新型高速作战艇“青枪鱼”交付海军陆战队
+
+*2026-12-30 11:43｜全寅庆*
+
+韩联社首尔12月30日电 据韩国军工部门防卫事业厅30日消息，防卫厅当天将新型高速作战艇“青枪鱼”交付海军陆战队。
+
+高速作战艇（High speed Combat Boat）主要用于快速转移兵力，在浅水区域也可高速航行。防卫厅交付的是“青枪鱼”项目的首艘作战艇，该艇去年12月下水，并进行了约一年的试验测评。
+
+防卫厅当天还将向海军交付新型3600吨级“全南”号护卫舰。这是蔚山级“Batch-Ⅲ”的第三艘舰艇，将经约6个月的实战化训练后列装部队。（完）
+
+
+---
+### 韩政府：四年前经济达到高峰后进入衰退阶段
+
+*2026-12-30 11:33｜边龙珠*
+
+韩联社世宗12月30日电 韩国国家数据处30日初步研判，2022年9月为韩国经济第12循环周期的高峰期。
+
+国家数据处表示，第12循环周期以2020年5月低谷阶段为起点。2022年上半年，受俄乌战争、中国上海实施封控的影响，国际油价上涨，供应链不稳定加剧。但是2022年4月政府全面解除保持社交距离措施后，内需以线下服务业为中心逐步回暖。凭借经济提振政策、经济活动恢复正常、出口向好，经济扩张阶段持续28个月，于2022年9月达到顶点。
+
+经济周期达到高峰期后，国内外环境发生不少变化，如全球通货紧缩，主要国家经济下行，信息技术行业低迷等，导致韩国经济进入衰退阶段。
+
+另外，国家数据处曾初步研判第11循环周期的高峰期为2017年9月，此次对此加以修订，确定同年11月为高峰期。同时，确定第12循环周期的低谷阶段为2020年5月，与此前公布的内容一样。 （完）
+
+
+---
 ### 朝鲜最高人民会议调整国家领导班子
 
 *2026-12-30 10:47｜全寅庆*
@@ -366,14 +392,6 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 
 ---
-### 15：30外汇汇率：1美元=1330.3韩元
-
-*2026-12-29 15:30｜中文新闻组*
-
-韩元对美元汇率报1330.3，较前一交易日上升5.5韩元。
-
-
----
 ### 韩国成立专门工作组推动韩中文化合作发展
 
 *2026-12-29 15:30｜朴慧润*
@@ -403,8 +421,6 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F05%2F26%2FPYH2026052614110001300_P4.jpg&q=75"></div>
 
 资料图片：5月26日，在庆尚南道昌原市，韩国总统李在明出席未来国防战略委员会第一次会议，并听取有关核动力潜艇研发计划的报告。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
 
 
 ---
@@ -440,8 +456,6 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
-
 
 ---
 ### 韩宪院现有审判庭将审理最高院长弹劾案 无法官回避
@@ -457,8 +471,6 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003300881_01_i_P4.jpg&q=75"></div>
 
 12月28日，在宪法法院前，警力正在执勤。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
 
 
 ---
@@ -479,12 +491,6 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122813620001300_P4.jpg&q=75"></div>
 
 12月28日，在中央政府果川办公楼，检察总长人选推荐委员会委员长文武一发言。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002380088100_P2.jpg&q=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
 
 
 ---
@@ -509,8 +515,6 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003000881_01_i_P4.jpg&q=75"></div>
 
 12月28日，任雄淳（右）发文介绍与美国驻韩大使米歇尔·斯蒂尔会见情况。 任雄淳社交平台X账号截图（图片严禁转载复制）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
 
 
 ---
@@ -544,8 +548,6 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 资料图片：当地时间12月19日，在美国佛罗里达州瓦科达哈契湿地公园，韩国总统李在明与随行记者团座谈。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
-
 
 ---
 ### 李在明向外长等新任部长颁发任命书
@@ -566,8 +568,6 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 12月28日，在青瓦台，韩国总统李在明（左）向国情院院长康锦实颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
-
 
 ---
 ### 李在明发文驳斥在野党所谓“独裁宣言”指责
@@ -583,10 +583,6 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 李在明就前一日的言论解释称，职权是赋予公职人员的基本权力。当公共利益与私人利益发生冲突时，若缺乏站在国民立场上进行协调和落实的力量，即没有相应职权，任何矛盾和社会问题都将无法得到解决。他还表示，应先通过讨论和协商缩小分歧，若未能弥合分歧，主管部门公职人员就应行使职权、承担责任，这是公职人员的职责所在。
 
 对于公共机构迁往地方的问题，李在明表示，充分理解相关机构员工反对迁址，但配合落实国家均衡发展政策，也是公职人员应尽的责任。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228000600881_03_i_P4.jpg&q=75"></div><p align="center"><em>李在明贴文 李在明X账号截图</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
 
 
 ---
@@ -638,8 +634,6 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 当地时间12月24日，美国国务院发布新闻稿称，韩美外长日前通电话。 美国国务院资料截图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
-
 
 ---
 ### 李在明召开对美事宜会议 或商讨李特会后续措施
@@ -657,8 +651,6 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122411010001300_P4.jpg&q=75"></div>
 
 资料图片：12月24日，在青瓦台，李在明举行首席秘书和辅佐官会议。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
 
 
 ---
@@ -678,20 +670,6 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 12月24日，李在明在青瓦台主持召开首席秘书和辅佐官会议。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
-
-
----
-### 韩国海军近日实施今年第二次独岛防御演习
-
-*2026-12-24 15:05｜朴慧润*
-
-韩联社首尔12月24日电 韩国海军24日表示，军方22日在独岛附近的东部海域实施今年第二次“东海领土守护演习”（又称独岛防御演习）。
-
-海军表示，军方每年例行实施东海领土守护演习，此次训练旨在应对国家领土完整、国民和财产安全面临的威胁，训练方式和规模等与以往基本相同。虽然海军方面以保密为由未公开具体的参演武器，但据悉，海军和海警麾下5艘舰艇和直升机等参加演习。
-
-日本政府于18日通过包含独岛主权不当主张的新版“安保三文件”，仅4天后海军便实施上述演习。海军从2003年起每年两次例行实施东海领土守护训练。每逢海军举行该项训练，日本政府都会提出抗议。（完）
-
 
 ---
 ### 金正恩连续两年出席朝鲜宪法节纪念活动
@@ -709,8 +687,6 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122800280004200_P4.jpg&q=75"></div>
 
 据朝中社12月28日报道，纪念朝鲜民主主义人民共和国宪法节升国旗仪式暨中央宣誓大会前一日在平壤议事堂举行，国务委员会委员长金正恩出席。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
 
 
 ---
@@ -734,8 +710,6 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 分析认为，此举主要反映了朝鲜摒弃统一路线，将韩朝关系定性为“敌对的两个国家”关系的政策基调。朝鲜国务委员会委员长金正恩于2023年底宣布“朝韩是正在交战的两个国家”后，朝鲜在宪法和党章党规中都删除“统一”“民族团结”“南朝鲜”相关内容。本月17日，金正恩为金正日去世15周年中央追悼大会上致掉词时也未提及“韩朝统一”。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
-
 
 ---
 ### 朝鲜去年经济增速保三 韩朝GDP相差56倍
@@ -758,8 +732,6 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
-
 
 ---
 ### 惠誉维持韩国主权信用评级AA-不变
@@ -771,6 +743,14 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 惠誉预测，韩国国内生产总值（GDP）增速今明两年将分别为3.8%和3.7%。受半导体需求放缓影响，2028年将降至2.5%。惠誉还认为，韩国银行（央行）明年上半年将分两次上调基准利率至3.75%，并到2028年冻结基准利率。
 
 惠誉积极评价人工智能（AI）主导韩国经济保持稳健增长，出口表现良好，以及坚实的对外健全性。（完）
+
+
+---
+### 15：30外汇汇率：1美元=1330.3韩元
+
+*2026-12-29 15:30｜中文新闻组*
+
+韩元对美元汇率报1330.3，较前一交易日上升5.5韩元。
 
 
 ---
@@ -789,8 +769,6 @@ PARATA航空邀请中国旅游业人士来韩开展旅游考察交流活动。 P
 PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初期，中国出发航班的预订率已达90%，乘客中中国籍旅客占比较高。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229002100881_02_i_P4.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
 
 
 ---
@@ -816,12 +794,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002380088100_P2.jpg&q=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
-
 
 ---
 ### 股市开盘：KOSDAQ▲3.83
@@ -830,8 +802,6 @@ KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 
 KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
-
 
 ---
 ### 股市收盘：KOSDAQ▲0.47
@@ -839,8 +809,6 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 *2026-12-28 15:33｜中文新闻组*
 
 KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
 
 
 ---
@@ -868,12 +836,6 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 KOSPI开盘报5173.20点，较前一交易日下跌73.23点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002720088100_P2.jpg&q=75"></div><p align="center"><em>红羊耀夜</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123002380088100_P2.jpg&q=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916160088100_P2.jpg&q=75"></div><p align="center"><em>最高院长弹劾审判庭前会议</em></p>
-
 
 ---
 ### 股市开盘：KOSDAQ▼6.82
@@ -881,17 +843,3 @@ KOSPI开盘报5173.20点，较前一交易日下跌73.23点。
 *2026-12-28 09:01｜中文新闻组*
 
 KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123007820088100_P2.jpg&q=75"></div><p align="center"><em>金正恩与议员合影</em></p>
-
-
----
-### SK海力士启动第七代高带宽内存HBM4E量产
-
-*2026-12-27 09:58｜张黎莉*
-
-韩联社首尔12月27日电 韩国半导体巨头SK海力士27日表示，公司已完成第七代高带宽内存（HBM）产品“HBM4E”的研发工作，并正式启动量产。
-
-此次量产的HBM4E产品为8层堆叠，在芯片业界尚属首例。该产品与上一代产品HBM4（第六代）相比，性能和电能效率均有所提升，单引脚数据传输速率超过16吉比特每秒（Gbps），处于业界最高水平，电能效率提高20%以上。
-
-SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（音）表示，公司将通过此次提前量产，向全球客户大批量提供用于验证的量产产品，并全面启动针对每个客户系统的升级工作。同时，公司将与客户密切合作，争取配合各客户的产品上市时间实现大规模供货。（完）

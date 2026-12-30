@@ -38,11 +38,11 @@ Let's learn how to share and describe food that is special to your family and cu
 
 
 ---
-### 識加數又懂概率？長頸鹿的數學天份或超乎想像
+### 識加數又懂概率？長頸鹿數學天份或超乎想像
 
 *2026-12-30 09:33*
 
-識加數又懂概率？長頸鹿的數學能力究竟有多強？ #sbsaudiopodcast #sbscantonese #cantonese
+識加數又懂概率？長頸鹿的數學能力有多強？ #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---

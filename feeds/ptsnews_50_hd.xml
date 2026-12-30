@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.pts.org.tw/</id>
   <title>公視新聞網 PTS News</title>
-  <updated>2026-12-30T08:24:54+08:00</updated>
+  <updated>2026-12-30T09:36:35+08:00</updated>
   <author>
     <name>公視新聞網 PTS News</name>
   </author>
@@ -11,9 +11,34 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.pts.org.tw.ico</icon>
   <subtitle>公視新聞網 PTS News 自動轉載 ─ 授權：版權屬公共電視文化事業基金會（公視）及公眾</subtitle>
   <entry>
+    <id>https://news.pts.org.tw/article/842267</id>
+    <title>我駐美F-16戰機地面相撞 空軍司令部：人員均安</title>
+    <updated>2026-12-30T09:36:36+08:00</updated>
+    <author>
+      <name>洪詩宸</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306377%2Fconversions%2FYqWcexNJ8Yg1N1lX5QL8IBV3w4fuSy7wTx9hMVs3-cover_lg.webp&q=75"/>
+</p>
+<p align="center"><em>2架我國駐美的F-16戰機，於當地時間29日下午近1時相撞。（圖／美聯社）</em>
+</p>
+<p>美國亞利桑那州土桑國際機場29日下午發生軍機於地面相撞事故，我國空軍司令部證實，2架戰機均為我國派駐莫里斯基地的F-16 BLK 20型戰機，於例行訓練地面滑行時發生碰撞，雖然導致機體受損，但所幸人員均安，相關肇因現由美方專案調查中。
+</p>
+<p>美國亞利桑那州土桑國際機場當地時間29日中午12時55分發生軍機相撞事故，美國聯邦航空總署（FAA）發言人說明，事故發生時航管人員指示一架正在滑行的戰機停下，等候前方另一架飛機通過，後方另一架戰機隨即追撞上前方停等的戰機機尾。
+</p>
+<p>航空新聞媒體FL360aero指出，本起事件發生在莫里斯基地附近，。
+</p>
+<p>我國空軍司令部上午發布新聞稿，證實發生事故的2架戰機均為我國派駐莫里斯基地的F-16 BLK 20型戰機（單、雙座各1架），2架戰機於例行訓練地面滑行時發生碰撞，導致機體受損，但人員均安，相關肇因現由美方專案調查中。
+</p>
+<p>土桑機場管理局表示，事發後隨即派遣緊急應變人員到場滅火、協助後續處理事宜，並。
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/842267"/>
+    <summary>美國亞利桑那州土桑國際機場29日下午發生軍機於地面相撞事故，我國空軍司令部證實，2架戰機均為我國派駐莫里斯基地的F-16 BLK 20型戰機，於例行訓練地面滑行時發生碰撞，雖然導致機體受損，但所幸人員均安，相關肇因現由美方專案調查中。</summary>
+    <published>2026-12-30T09:36:35+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.pts.org.tw/article/842266</id>
     <title>聯合國秘書長批評動武違反憲章 多國質疑美空襲古巴正當性</title>
-    <updated>2026-12-30T09:27:31+08:00</updated>
+    <updated>2026-12-30T01:27:31+00:00</updated>
     <author>
       <name>靳元慶</name>
     </author>
@@ -40,7 +65,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/842265</id>
     <title>古巴空運停擺航班延誤 遭美燃料封鎖經濟受創</title>
-    <updated>2026-12-30T09:26:57+08:00</updated>
+    <updated>2026-12-30T01:26:57+00:00</updated>
     <author>
       <name>彭耀祖</name>
     </author>
@@ -179,13 +204,11 @@
   <entry>
     <id>https://news.pts.org.tw/article/842231</id>
     <title>北韓雪場開幕金正恩攜妻女剪綵 金主愛未戴護具上場試滑</title>
-    <updated>2026-12-30T02:19:34.424899+00:00</updated>
+    <updated>2026-12-30T03:02:08.883847+00:00</updated>
     <author>
       <name>游沛駿</name>
     </author>
-    <content type="html"><![CDATA[<p>我駐美F-16戰機地面相撞 空軍司令部：人員均安
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306366%2Fconversions%2FZj6c78AfiCVphnlUHJ5TaD6yPab9vW0WphGfWoCE-cover_lg.webp&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306366%2Fconversions%2FZj6c78AfiCVphnlUHJ5TaD6yPab9vW0WphGfWoCE-cover_lg.webp&q=75"/>
 </p>
 <p>北韓今（2026）年啟用多座娛樂設施，領導人金正恩上週出席一家滑雪場的開幕儀北韓今（2026）年啟用多座娛樂設施，領導人金正恩上週出席一家滑雪場的開幕儀式，同行的女兒金主愛親自上場試滑展現身手。
 </p>
@@ -922,12 +945,11 @@ As our investigation progresses, we will gain a clearer picture of what happened
   <entry>
     <id>https://news.pts.org.tw/article/842103</id>
     <title>涉收賄為國防廠商召開協調會 藍委鄭正鈐交保強調無不法</title>
-    <updated>2026-12-30T02:19:34.424899+00:00</updated>
+    <updated>2026-12-30T03:02:08.883847+00:00</updated>
     <author>
       <name>彭耀祖</name>
     </author>
-    <content type="html"><![CDATA[<p>我駐美F-16戰機地面相撞 空軍司令部：人員均安
-</p>
+    <content type="html"><![CDATA[
 <p>國民黨立委鄭正鈐遭檢調查出，涉嫌利用幫國防廠商召開協調會的機會，收受賄賂及不正利益。檢調昨（28）日搜索立院辦公室等相關處所，經漏夜複訊，今（29）日上午檢方原先諭知100萬元交保，最後降為28萬元。鄭正鈐交保後發出聲明，強調一向依法行使職權，謹守民代應有的分際，絕無任何不法情事，尊重司法，希望儘速釐清事實，捍衛清白。
 </p>
 <p>國民黨立委鄭正鈐面對媒體詢問案情時回應，「謝謝大家關心。」被問及是否有收國防廠商的錢，鄭正鈐表示，「完全沒有這樣的事情，謝謝，謝謝你們。」
@@ -1163,12 +1185,11 @@ As our investigation progresses, we will gain a clearer picture of what happened
   <entry>
     <id>https://news.pts.org.tw/article/842093</id>
     <title>廚餘養豬元旦全面禁止 環境部獎勵廚餘再利用機構</title>
-    <updated>2026-12-30T02:19:34.424899+00:00</updated>
+    <updated>2026-12-30T03:02:08.883847+00:00</updated>
     <author>
       <name>陳泓屹</name>
     </author>
-    <content type="html"><![CDATA[<p>我駐美F-16戰機地面相撞 空軍司令部：人員均安
-</p>
+    <content type="html"><![CDATA[
 <p>廚餘養豬於明（2027）年元旦起全面禁止，距離上路倒數2日。非洲豬瘟應變中心今（29）日上午開會，檢討相關配套，也強調為了防堵養豬場違規使用廚餘養豬，農業部也會和地方合作，全面專案稽查。
 </p>
 <p>非洲豬瘟應變中心指揮官陳駿季表示，「廚餘養豬的政策是在明年1月1日，一定是徹底的一個落實，並沒有模糊的空間。今（2026）年開始不能用廚餘養豬，但是他還是偷偷的使用廚餘，總共有27場。罰則調高到100萬以後，還是有一場，就是甘冒這樣的一個風險使用廚餘。」
@@ -1452,34 +1473,5 @@ As our investigation progresses, we will gain a clearer picture of what happened
     <link href="https://news.pts.org.tw/article/842065"/>
     <summary>德國西部城市的一棟公寓大樓，28日凌晨疑似爆炸後倒塌，已造成至少2人死亡、3人送醫、1人自行脫困，還有大約10人下落不明。當地出動約300名救援人員持續搜救，爆炸原因仍待調查。</summary>
     <published>2026-12-29T08:47:05+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/842045</id>
-    <title>富士山沉寂300年 日本全天候監控防火山噴發</title>
-    <updated>2026-12-28T13:16:16+00:00</updated>
-    <author>
-      <name>游沛駿</name>
-    </author>
-    <content type="html"><![CDATA[<p>看起來莊嚴平靜的富士山，其實是一座活火山，雖然上一次噴發是在300多年前，但當時有大量火山灰飄落到百公里外的東京，如果發生在現代，恐怕將引發更大的災害。因此，日本當局一直24小時在監控富士山的活動。
-</p>
-<p>踩在黑色的砂礫上，往上爬升。日本最知名的地標之一「富士山」，看似安靜優雅，其實是一座活火山，也不乏噴發的紀錄。
-</p>
-<p>富士山科學研究所研究員吉本充宏表示，「在1707年爆發時，造成東京累積了2公分，橫濱10公分的火山灰，就是這樣的噴發。」
-</p>
-<p>過去噴發時，火山灰就曾經覆蓋農地、汙染水源，造成糧食歉收。而富士山距離首都東京只有100公里，如果再次噴發，從民生到行政，恐怕都將受到重大衝擊。有專家警告，火山終究會再爆發，但何時發生難以預測。
-</p>
-<p>山梨縣居民說，「大家常說我們已經到了火山隨時會噴發的時候，所以我確實會思考這件事，這就是日常生活。」
-</p>
-<p>長期以來，日本政府使用相機、衛星與各種儀器，24小時監看火山活動。一旦噴發，官方就會立刻發布警報，通知附近民眾前往避難。
-</p>
-<p>氣象廳火山監測員大石雅之表示，「富士山常有火山地震，一個月幾次到十幾次，如果頻率明顯升高，或是震源變淺，我們就會認為火山可能準備噴發，要密切關注。」
-</p>
-<p>所幸從現行警報制度上路以來，富士山都維持在最低警戒等級，至今尚未出現噴發跡象。
-</p>
-<p>除此以外，日本政府也在今（2026）年通過了《副首都法》，讓東京發生災害時，政府可以暫時搬到其他城市辦公，目前已經有4個府道縣爭取。雖然大規模噴發的機率並不高，但對於日本人來說，不怕一萬、只怕萬一，做足準備，才是上上之策。
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/842045"/>
-    <summary>看起來莊嚴平靜的富士山，其實是一座活火山，雖然上一次噴發是在300多年前，但當時有大量火山灰飄落到百公里外的東京，如果發生在現代，恐怕將引發更大的災害。因此，日本當局一直24小時在監控富士山的活動。</summary>
-    <published>2026-12-28T21:11:06+08:00</published>
   </entry>
 </feed>

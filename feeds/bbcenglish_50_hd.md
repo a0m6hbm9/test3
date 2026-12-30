@@ -6,6 +6,14 @@ UN Secretary General António Guterres accused the US of breaching international
 
 
 ---
+### Cuba backlash at UN meeting puts distance between US and European allies
+
+*2026-12-30 01:33*
+
+The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.
+
+
+---
 ### UK 'can't support' US strikes on Cuba, says Burnham
 
 *2026-12-29 15:51*
@@ -16,7 +24,7 @@ The prime minister says the UK government has not seen evidence that would justi
 ---
 ### Google says cutting-edge AI code stolen in Christmas hack
 
-*2026-12-30 02:07*
+*2026-12-30 02:58*
 
 The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
 
@@ -30,19 +38,19 @@ Cold weather returns to the UK with a risk of ice and snow over the next few day
 
 
 ---
-### Finland's president tells BBC how Putin apologised for downed Russian missile
-
-*2026-12-29 16:44*
-
-Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.
-
-
----
 ### Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion
 
 *2026-12-29 23:45*
 
 Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.
+
+
+---
+### 'Giant of Northern Soul' DJ Russ Winstanley dies
+
+*2026-12-29 22:12*
+
+Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.
 
 
 ---
@@ -54,11 +62,11 @@ BBC News NI takes a look at some of the information in newly released government
 
 
 ---
-### 'Giant of Northern Soul' DJ Russ Winstanley dies
+### Finland's president tells BBC how Putin apologised for downed Russian missile
 
-*2026-12-29 22:12*
+*2026-12-29 16:44*
 
-Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.
+Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.
 
 
 ---
@@ -75,14 +83,6 @@ The TV show has broken HBO's previous record, held by Game of Thrones spin-off H
 *2026-12-29 16:06*
 
 David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.
-
-
----
-### Four dead after storms in US northeast as West Coast braces for more severe weather
-
-*2026-12-29 23:46*
-
-After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.
 
 
 ---
@@ -126,11 +126,19 @@ Some experts have questioned whether Cuba's military has the technical capabilit
 
 
 ---
-### Small boat arrivals fell in 2026 - what might be behind the drop?
+### New video games and industry trends to watch in 2027
 
-*2026-12-29 05:48*
+*2026-12-30 02:56*
 
-The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".
+Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.
+
+
+---
+### Will shops open on New Year's Day and are trains running? Your festive guide
+
+*2026-12-30 02:22*
+
+From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.
 
 
 ---
@@ -142,27 +150,19 @@ In years gone by, most amateur players would play to a crowd of three men and a 
 
 
 ---
-### They left the UK for a better life abroad – how did it work out?
-
-*2026-12-29 06:43*
-
-Last year, we spoke to three young people who were starting a new life abroad. We caught up with them to see how the year has been, and ask if they'll they ever move home?
-
-
----
-### Samantha Morton says being in The Odyssey 'has changed my life'
-
-*2026-12-29 04:56*
-
-"I feel like the cat who's got the cream," says the actress, who's been nominated for a Golden Globe for her role.
-
-
----
 ### The Papers: 'Isolated tyrant' and 'over-65s to outnumber under-18s in UK'
 
 *2026-12-30 00:28*
 
 The global condemnation following the US military strikes on Cuba is a focus of Wednesday's papers.
+
+
+---
+### They left the UK for a better life abroad – how did it work out?
+
+*2026-12-29 06:43*
+
+Last year, we spoke to three young people who were starting a new life abroad. We caught up with them to see how the year has been, and ask if they'll they ever move home?
 
 
 ---
@@ -174,11 +174,19 @@ Volunteers sitting in judgement are drawing on their experience growing up, from
 
 
 ---
-### VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027
+### Small boat arrivals fell in 2026 - what might be behind the drop?
 
-*2026-12-29 01:44*
+*2026-12-29 05:48*
 
-Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.
+The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".
+
+
+---
+### Four dead after storms in US northeast as West Coast braces for severe weather
+
+*2026-12-30 02:28*
+
+After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.
 
 
 ---
@@ -230,11 +238,11 @@ Police want to trace four women after incidents on 1 December, while a man has b
 
 
 ---
-### Pope welcomes Chow Chow puppy Max to Vatican
+### VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027
 
-*2026-12-29 11:19*
+*2026-12-29 01:44*
 
-The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.
+Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.
 
 
 ---

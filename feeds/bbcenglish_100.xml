@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T02:07:18+00:00</updated>
+  <updated>2026-12-30T02:58:57+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,6 +21,16 @@
     <published>2026-12-30T01:21:28+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo</id>
+    <title>Cuba backlash at UN meeting puts distance between US and European allies</title>
+    <updated>2026-12-30T01:33:11+00:00</updated>
+    <content type="html"><![CDATA[<p>The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo"/>
+    <summary>The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.</summary>
+    <published>2026-12-30T01:33:11+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o</id>
     <title>UK 'can't support' US strikes on Cuba, says Burnham</title>
     <updated>2026-12-29T15:51:58+00:00</updated>
@@ -33,12 +43,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw3dd82971jgo</id>
     <title>Google says cutting-edge AI code stolen in Christmas hack</title>
-    <updated>2026-12-30T02:07:18+00:00</updated>
+    <updated>2026-12-30T02:58:57+00:00</updated>
     <content type="html"><![CDATA[<p>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo"/>
     <summary>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.</summary>
-    <published>2026-12-30T02:07:18+00:00</published>
+    <published>2026-12-30T02:58:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o</id>
@@ -51,16 +61,6 @@
     <published>2026-12-29T16:09:29+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o</id>
-    <title>Finland's president tells BBC how Putin apologised for downed Russian missile</title>
-    <updated>2026-12-29T16:44:33+00:00</updated>
-    <content type="html"><![CDATA[<p>Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o"/>
-    <summary>Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.</summary>
-    <published>2026-12-29T16:44:33+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo</id>
     <title>Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion</title>
     <updated>2026-12-29T23:45:50+00:00</updated>
@@ -69,6 +69,16 @@
     <link href="https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo"/>
     <summary>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.</summary>
     <published>2026-12-29T23:45:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm1dd4z990keo</id>
+    <title>'Giant of Northern Soul' DJ Russ Winstanley dies</title>
+    <updated>2026-12-29T22:12:18+00:00</updated>
+    <content type="html"><![CDATA[<p>Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm1dd4z990keo"/>
+    <summary>Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.</summary>
+    <published>2026-12-29T22:12:18+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cry88nx8y7nqo</id>
@@ -81,14 +91,14 @@
     <published>2026-12-30T01:20:21+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm1dd4z990keo</id>
-    <title>'Giant of Northern Soul' DJ Russ Winstanley dies</title>
-    <updated>2026-12-29T22:12:18+00:00</updated>
-    <content type="html"><![CDATA[<p>Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.
+    <id>https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o</id>
+    <title>Finland's president tells BBC how Putin apologised for downed Russian missile</title>
+    <updated>2026-12-29T16:44:33+00:00</updated>
+    <content type="html"><![CDATA[<p>Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm1dd4z990keo"/>
-    <summary>Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.</summary>
-    <published>2026-12-29T22:12:18+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o"/>
+    <summary>Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.</summary>
+    <published>2026-12-29T16:44:33+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo</id>
@@ -109,16 +119,6 @@
     <link href="https://www.bbc.co.uk/news/articles/crd6653ew5eno"/>
     <summary>David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.</summary>
     <published>2026-12-29T16:06:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o</id>
-    <title>Four dead after storms in US northeast as West Coast braces for more severe weather</title>
-    <updated>2026-12-29T23:46:29+00:00</updated>
-    <content type="html"><![CDATA[<p>After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"/>
-    <summary>After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.</summary>
-    <published>2026-12-29T23:46:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckg55yr1yv29o</id>
@@ -171,14 +171,24 @@
     <published>2026-12-29T02:49:28+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c64gg5nzdd15o</id>
-    <title>Small boat arrivals fell in 2026 - what might be behind the drop?</title>
-    <updated>2026-12-29T05:48:49+00:00</updated>
-    <content type="html"><![CDATA[<p>The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".
+    <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>
+    <title>New video games and industry trends to watch in 2027</title>
+    <updated>2026-12-30T02:56:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c64gg5nzdd15o"/>
-    <summary>The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".</summary>
-    <published>2026-12-29T05:48:49+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c920x27re746o"/>
+    <summary>Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.</summary>
+    <published>2026-12-30T02:56:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
+    <title>Will shops open on New Year's Day and are trains running? Your festive guide</title>
+    <updated>2026-12-30T02:22:06+00:00</updated>
+    <content type="html"><![CDATA[<p>From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
+    <summary>From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.</summary>
+    <published>2026-12-30T02:22:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o</id>
@@ -191,26 +201,6 @@
     <published>2026-12-29T07:32:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3vg2d0d59pwo</id>
-    <title>They left the UK for a better life abroad – how did it work out?</title>
-    <updated>2026-12-29T06:43:38+00:00</updated>
-    <content type="html"><![CDATA[<p>Last year, we spoke to three young people who were starting a new life abroad. We caught up with them to see how the year has been, and ask if they'll they ever move home?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3vg2d0d59pwo"/>
-    <summary>Last year, we spoke to three young people who were starting a new life abroad. We caught up with them to see how the year has been, and ask if they'll they ever move home?</summary>
-    <published>2026-12-29T06:43:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo</id>
-    <title>Samantha Morton says being in The Odyssey 'has changed my life'</title>
-    <updated>2026-12-29T04:56:34+00:00</updated>
-    <content type="html"><![CDATA[<p>"I feel like the cat who's got the cream," says the actress, who's been nominated for a Golden Globe for her role.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo"/>
-    <summary>"I feel like the cat who's got the cream," says the actress, who's been nominated for a Golden Globe for her role.</summary>
-    <published>2026-12-29T04:56:34+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqdjjymzr2mvo</id>
     <title>The Papers: 'Isolated tyrant' and 'over-65s to outnumber under-18s in UK'</title>
     <updated>2026-12-30T00:28:54+00:00</updated>
@@ -219,6 +209,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cqdjjymzr2mvo"/>
     <summary>The global condemnation following the US military strikes on Cuba is a focus of Wednesday's papers.</summary>
     <published>2026-12-30T00:28:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c3vg2d0d59pwo</id>
+    <title>They left the UK for a better life abroad – how did it work out?</title>
+    <updated>2026-12-29T06:43:38+00:00</updated>
+    <content type="html"><![CDATA[<p>Last year, we spoke to three young people who were starting a new life abroad. We caught up with them to see how the year has been, and ask if they'll they ever move home?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c3vg2d0d59pwo"/>
+    <summary>Last year, we spoke to three young people who were starting a new life abroad. We caught up with them to see how the year has been, and ask if they'll they ever move home?</summary>
+    <published>2026-12-29T06:43:38+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmx27q23v55eo</id>
@@ -231,14 +231,24 @@
     <published>2026-12-29T06:18:36+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm8e00xw37lno</id>
-    <title>VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027</title>
-    <updated>2026-12-29T01:44:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.
+    <id>https://www.bbc.co.uk/news/articles/c64gg5nzdd15o</id>
+    <title>Small boat arrivals fell in 2026 - what might be behind the drop?</title>
+    <updated>2026-12-29T05:48:49+00:00</updated>
+    <content type="html"><![CDATA[<p>The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm8e00xw37lno"/>
-    <summary>Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.</summary>
-    <published>2026-12-29T01:44:59+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c64gg5nzdd15o"/>
+    <summary>The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".</summary>
+    <published>2026-12-29T05:48:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o</id>
+    <title>Four dead after storms in US northeast as West Coast braces for severe weather</title>
+    <updated>2026-12-30T02:28:36+00:00</updated>
+    <content type="html"><![CDATA[<p>After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"/>
+    <summary>After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.</summary>
+    <published>2026-12-30T02:28:36+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o</id>
@@ -301,14 +311,14 @@
     <published>2026-12-29T12:49:24+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq7778nxlre4o</id>
-    <title>Pope welcomes Chow Chow puppy Max to Vatican</title>
-    <updated>2026-12-29T11:19:52+00:00</updated>
-    <content type="html"><![CDATA[<p>The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.
+    <id>https://www.bbc.co.uk/news/articles/cm8e00xw37lno</id>
+    <title>VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027</title>
+    <updated>2026-12-29T01:44:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq7778nxlre4o"/>
-    <summary>The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.</summary>
-    <published>2026-12-29T11:19:52+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm8e00xw37lno"/>
+    <summary>Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.</summary>
+    <published>2026-12-29T01:44:59+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>

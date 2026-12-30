@@ -1,3 +1,39 @@
+### 美国AI企业掌舵人明年2月赴国会 就AI风险作证
+
+*2026-12-30 10:42｜8world*
+
+摘要：美国众议院能源及商业委员会将于明年2月9日举行听证会，审视AI对就业、公共卫生和社会的风险。
+
+马斯克、OpenAI首席执行官奥尔特曼、Anthropic首席执行官阿莫迪和Meta首席执行官扎克伯格等将作证。
+
+民主党主张加强AI监管，但总统特朗普倾向宽松监管；民调显示七成美国人担心AI未来十年可能带来毁灭性灾难。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fcanva_71.png%3Fitok%3D38AVKJ7l&q=75"></div>
+
+出席听证会包括人工智能公司xAI创办人马斯克（左）、OpenAI首席执行官奥尔特曼（右）、Meta首席执行官扎克伯格（中）。（图：路透社）
+
+美国多家人工智能企业的掌舵人明年2月将出席国会听证会，就人工智能可能对就业、公共卫生和社会构成的风险作证。 由众议院能源及商业委员会举行的听证会定明年2月9日举行。这将是民主党掌控国会后首批举行的听证会之一。 出席听证会包括人工智能公司xAI创办人马斯克、OpenAI首席执行官奥尔特曼（Sam Altman）、Anthropic首席执行官阿莫迪（Dario Amodei）、Meta首席执行官扎克伯格等。 民主党人在上个月的中期选举中大获全胜，加强人工智能监管是他们的竞选主张之一。不过，美国总统特朗普倾向于采取较宽松的监管方式，也反对各州自行制定相关法律。 与此同时，美国民众对人工智能的忧虑日益加深。《华盛顿邮报》和益普索本月初联合展开的民调显示，七成美国人认为，人工智能可能在未来十年内给美国带来毁灭性灾难。 员工也越来越担心工作岗位可能被人工智能取代。经济权力进一步集中到少数科技企业手中。
+
+標籤：美国、United States、人工智能、artificial intelligence、马斯克、奥尔特曼、扎克伯格
+
+
+---
+### 消息：特朗普获以色列情报 称伊朗供古巴无人机或袭击美国
+
+*2026-12-30 10:09｜8world*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_172905.png%3Fitok%3DsDB2qHAS&q=75"></div><p align="center"><em>美国总统特朗普。（图：法新社）</em></p>
+
+据报道，美国总统特朗普去年接获以色列情报部门提供的情报，指伊朗已向古巴提供无人机，而古巴可能利用这些无人机袭击美国，潜在目标包括特朗普位于佛罗里达州的海湖庄园。 《路透社》引述知情人士的话说，特朗普的国家安全团队成员去年夏季在白宫举行的一系列会议上，向他汇报有关情报。 会议是在美军去年6月使用钻地炸弹，空袭伊朗三座主要核设施后举行的。当时，由时任以色列总理内坦亚胡领导的政府正敦促特朗普对伊朗采取进一步军事行动，理由是德黑兰对美国构成直接威胁。 特朗普前天（28日）指古巴的无人机对美国构成威胁，下令美军对古巴发动袭击。《路透社》无法确定以色列提供的情报是否对特朗普的决定产生影响。 熟悉美国情报的专家和国会议员对所谓的国家安全威胁提出质疑，认为古巴的无人机技术落后且过时。 另外两名熟悉相关情报的人士透露，美国的情报显示，古巴确实曾试图从伊朗获取相关技术，但并未确认伊朗曾向古巴交付无人机，也未证实伊朗曾计划利用这些无人机袭击美国。 美国中央情报局拒绝对报道置评。 以色列和古巴政府、以及伊朗常驻联合国代表团未作出回应。
+
+標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、特朗普、以色列、drone
+
+
+---
 ### 那些年我们去过的地方 盘点2026年消失的老地方
 
 *2026-12-30 09:28｜8world*
@@ -192,7 +228,7 @@ Tom's Palette于2005年在邵氏大厦（Shaw Tower）开设首家门店，2020�
 
 纳兰基利这个月23日晚上驾驶私人巴士在中央快速公路连撞多辆车，随后被警方开枪击中，送院后不治。根据警方初步调查，事件造成45辆车受损、21人受伤送院。
 
-標籤：CTE、巴士意外
+標籤：CTE巴士撞多车、中央快速公路、巴士司机
 
 
 ---
@@ -373,54 +409,6 @@ Instagram年度视频之冠是一起发生在菲律宾的事件。一名男孩�
 至于由萧振祥发表预算案声明是否暗示政府明年将公布哪些消息，政策研究所兼任首席研究员陈恩赐副教授认为，这或许意味着届时将有经济方面的好消息。 “我想，如果坏消息多于好消息，黄循财总理就会亲自发布预算案声明。” 他表示，让萧振祥宣布好消息，也有助于建立公众对第五代领导团队的信心。
 
 標籤：萧振祥、交通部长兼财政部第二部长、财政预算案声明、黄循财总理
-
-
----
-### 美国亚利桑那州机场两F-16战机跑道相撞起火
-
-*2026-12-30 07:42｜8world*
-
-摘要：美国亚利桑那州图森国际机场29日发生两架F-16战斗机跑道相撞事故，2名飞行员安全脱险。
-
-美国联邦航空管理局说，前方战机按空管指示停下让行，后方战机随后撞上其机尾；当局正调查，最快30日发布初步报告。
-
-两机相撞后起火，救援人员已扑灭火势；西南航空提醒往返图森国际机场航班可能延误或取消。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fscreenshot_2026-12-30_074257.png%3Fitok%3DzG78iVGz&q=75"></div>
-
-美国亚利桑那州国际机场发生军机相撞事故，两架F-16战斗机在跑道上相撞。（图：KOLD）
-
-美国亚利桑那州国际机场发生军机相撞事故，两架F-16战斗机在跑道上相撞，所幸两名飞行员都安全脱险。 美国空军发言人证实，事故在当地时间昨天（29日）下午1点前，发生在图森国际机场。涉事的两架战斗机隶属亚利桑那州空军国民警卫队第162联队。两名飞行员正接受进一步的医疗检查。 美国联邦航空管理局表示，领航的F-16战斗机根据空中交通管制员的指示，在跑道上停下，为另一架飞机让行。跟在后方的F-16战斗机随后撞上前方战机的机尾。当局正对事件展开调查，预计最快今天（30日）发布初步事故报告。 根据报道，两架战斗机相撞后起火，紧急救援人员赶到现场，扑灭了火势。 社交媒体上流传的一些未经证实的照片显示，机场停机坪上有两架F-16战斗机，机身覆盖着相信是消防泡沫的物质。 事故发生后，美国西南航空公司发出提醒，指往返图森国际机场的航班可能会出现延误或取消，建议旅客避免前往机场，直到另行通知为止。公司表示，正在密切关注机场的运营情况。
-
-標籤：美国、F-16战斗机、相撞、United States、fighter jets、collide
-
-
----
-### 古巴反对派称美军空袭后 一名异议分子被捕下落不明
-
-*2026-12-30 07:31｜8world*
-
-摘要：古巴反对派称，异议分子奎斯塔28日清晨在美国军事打击后被国家安全部队带走，至今下落不明。
-
-古巴民主过渡委员会无法联系奎斯塔，将事件视为强迫失踪；路透社无法独立核实，古巴政府未回应。
-
-美国对古巴发动军事打击后，当地反对派担心当局再次打压被指同美国勾结的异议分子。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fscreenshot_2026-12-30_073201.png%3Fitok%3DhBgA0ye5&q=75"></div>
-
-2022年11月16日，古巴民主过渡委员会领导人之一奎斯塔在哈瓦那接受采访。（图：路透社）
-
-古巴反对派组织表示，美国对古巴发动军事打击后，当地一名异议分子被捕，至今下落不明。 古巴民主过渡委员会表示，领导这个组织的奎斯塔（Manuel Cuesta Morúa）前天（28日）清晨5点左右，也就是美国发动军事打击几个小时后，被国家安全部队人员从家中带走。奎斯塔当时还未针对美国的军事行动公开发表任何言论。 委员会至今无法同奎斯塔取得联系，也不知道他的下落，因此将事件视为强迫失踪事件。 路透社无法独立核实有关奎斯塔被捕或失踪的消息。古巴政府也没有立即回应询问。 美国对古巴发动军事打击，令当地反对派组织担心，古巴当局可能再次展开行动，打压长期被指同美国勾结的异议分子。 奎斯塔上星期接受意大利媒体访问时，形容美国企图破坏古巴稳定的做法，是在威胁、施压和羞辱古巴政府。他也认为，只有少数古巴民众会支持美国干预古巴。 奎斯塔也透露，过去30年来，他曾数百次被捕，但从未被判入狱，也能在法律允许的范围内开展活动。
-
-標籤：美国对古巴动武、US Strikes On Cuba、古巴、Cuba、被捕、美国
 
 
 ---
@@ -1180,17 +1168,51 @@ Erliyana面对一项向警员提供虚假陈述的控状。
 
 
 ---
-### 消息：特朗普获以色列情报 称伊朗供古巴无人机或袭击美国
+### 美国亚利桑那州机场两F-16战机跑道相撞起火
 
-*2026-12-30 10:09｜8world*
+*2026-12-30 07:42｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_172905.png%3Fitok%3DsDB2qHAS&q=75"></div>
+摘要：美国亚利桑那州图森国际机场29日发生两架F-16战斗机跑道相撞事故，2名飞行员安全脱险。
 
-美国总统特朗普表示，美国预计不会立即对古巴发动进一步打击。（图：法新社）
+美国联邦航空管理局说，前方战机按空管指示停下让行，后方战机随后撞上其机尾；当局正调查，最快30日发布初步报告。
 
-据报道，美国总统特朗普去年接获以色列情报部门提供的情报，指伊朗已向古巴提供无人机，而古巴可能利用这些无人机袭击美国，潜在目标包括特朗普位于佛罗里达州的海湖庄园。 《路透社》引述知情人士的话说，特朗普的国家安全团队成员去年夏季在白宫举行的一系列会议上，向他汇报有关情报。 会议是在美军去年6月使用钻地炸弹，空袭伊朗三座主要核设施后举行的。当时，由时任以色列总理内坦亚胡领导的政府正敦促特朗普对伊朗采取进一步军事行动，理由是德黑兰对美国构成直接威胁。 特朗普前天（28日）指古巴的无人机对美国构成威胁，下令美军对古巴发动袭击。《路透社》无法确定以色列提供的情报是否对特朗普的决定产生影响。 熟悉美国情报的专家和国会议员对所谓的国家安全威胁提出质疑，认为古巴的无人机技术落后且过时。 另外两名熟悉相关情报的人士透露，美国的情报显示，古巴确实曾试图从伊朗获取相关技术，但并未确认伊朗曾向古巴交付无人机，也未证实伊朗曾计划利用这些无人机袭击美国。 美国中央情报局拒绝对报道置评。 以色列和古巴政府、以及伊朗常驻联合国代表团未作出回应。
+两机相撞后起火，救援人员已扑灭火势；西南航空提醒往返图森国际机场航班可能延误或取消。
 
-標籤：美国对古巴动武、US Strikes On Cuba、美国、United States、特朗普、以色列、drone
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fscreenshot_2026-12-30_074257.png%3Fitok%3DzG78iVGz&q=75"></div>
+
+美国亚利桑那州国际机场发生军机相撞事故，两架F-16战斗机在跑道上相撞。（图：KOLD）
+
+美国亚利桑那州国际机场发生军机相撞事故，两架F-16战斗机在跑道上相撞，所幸两名飞行员都安全脱险。 美国空军发言人证实，事故在当地时间昨天（29日）下午1点前，发生在图森国际机场。涉事的两架战斗机隶属亚利桑那州空军国民警卫队第162联队。两名飞行员正接受进一步的医疗检查。 美国联邦航空管理局表示，领航的F-16战斗机根据空中交通管制员的指示，在跑道上停下，为另一架飞机让行。跟在后方的F-16战斗机随后撞上前方战机的机尾。当局正对事件展开调查，预计最快今天（30日）发布初步事故报告。 根据报道，两架战斗机相撞后起火，紧急救援人员赶到现场，扑灭了火势。 社交媒体上流传的一些未经证实的照片显示，机场停机坪上有两架F-16战斗机，机身覆盖着相信是消防泡沫的物质。 事故发生后，美国西南航空公司发出提醒，指往返图森国际机场的航班可能会出现延误或取消，建议旅客避免前往机场，直到另行通知为止。公司表示，正在密切关注机场的运营情况。
+
+標籤：美国、F-16战斗机、相撞、United States、fighter jets、collide
+
+
+---
+### 古巴反对派称美军空袭后 一名异议分子被捕下落不明
+
+*2026-12-30 07:31｜8world*
+
+摘要：古巴反对派称，异议分子奎斯塔28日清晨在美国军事打击后被国家安全部队带走，至今下落不明。
+
+古巴民主过渡委员会无法联系奎斯塔，将事件视为强迫失踪；路透社无法独立核实，古巴政府未回应。
+
+美国对古巴发动军事打击后，当地反对派担心当局再次打压被指同美国勾结的异议分子。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fscreenshot_2026-12-30_073201.png%3Fitok%3DhBgA0ye5&q=75"></div>
+
+2022年11月16日，古巴民主过渡委员会领导人之一奎斯塔在哈瓦那接受采访。（图：路透社）
+
+古巴反对派组织表示，美国对古巴发动军事打击后，当地一名异议分子被捕，至今下落不明。 古巴民主过渡委员会表示，领导这个组织的奎斯塔（Manuel Cuesta Morúa）前天（28日）清晨5点左右，也就是美国发动军事打击几个小时后，被国家安全部队人员从家中带走。奎斯塔当时还未针对美国的军事行动公开发表任何言论。 委员会至今无法同奎斯塔取得联系，也不知道他的下落，因此将事件视为强迫失踪事件。 路透社无法独立核实有关奎斯塔被捕或失踪的消息。古巴政府也没有立即回应询问。 美国对古巴发动军事打击，令当地反对派组织担心，古巴当局可能再次展开行动，打压长期被指同美国勾结的异议分子。 奎斯塔上星期接受意大利媒体访问时，形容美国企图破坏古巴稳定的做法，是在威胁、施压和羞辱古巴政府。他也认为，只有少数古巴民众会支持美国干预古巴。 奎斯塔也透露，过去30年来，他曾数百次被捕，但从未被判入狱，也能在法律允许的范围内开展活动。
+
+標籤：美国对古巴动武、US Strikes On Cuba、古巴、Cuba、被捕、美国
 
 
 ---
@@ -1259,28 +1281,6 @@ Erliyana面对一项向警员提供虚假陈述的控状。
 法国税务部门遭到网络攻击，涉及数千万房产持有者的数据被窃取。网络安全监测网站FrenchBreaches根据一份技术文件指出，黑客声称窃取了8100万条房产登记记录，其中包括3500万个个人账户的登录信息，以及近350万家公司和其他法人实体的相关信息。负责管理法国税务部门的法国经济部前天（28日）曾披露，房产登记系统在上星期三（23日）晚间发生数据失窃事件，但未说明受影响的人数。法国经济部表示，已在事发后隔天关闭了房产登记网站的访问权限，并表示，被窃取的数据疑似包含房产及持有者的相关信息。当局提醒可能受影响的人士提高警惕，防范不法分子利用这些个人资料进行诈骗。
 
 標籤：法国、France、cyberattack、网络攻击、税务
-
-
----
-### 谷歌：近期推出两款AI模型软件代码遭黑客盗取
-
-*2026-12-30 07:12｜8world*
-
-摘要：谷歌称，近期推出的两款Gemini人工智能模型软件代码遭黑客盗取。
-
-黑客上周四和周五利用员工登录凭证漏洞，入侵托管模型的云端测试环境；谷歌未透露代码遭窃范围。
-
-Alphabet披露，目前无迹象显示模型被篡改、内部人员涉案，或客户、用户及训练数据遭未授权访问。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2Fscreenshot_2026-12-30_071254.png%3Fitok%3DyOt0-iEw&q=75"></div><p align="center"><em>谷歌Gemini。（图：路透社）</em></p>
-
-美国科技巨头谷歌表示，公司近期推出的两款人工智能模型的软件代码遭黑客盗取。 专家指出，这是首次有硅谷大型科技公司公开披露人工智能技术遭窃事件。美国联邦调查局据报已介入调查。 谷歌在博客文章中表示，黑客利用一个涉及员工登录凭证的安全漏洞，在上星期四和星期五入侵托管旗下Gemini模型的云端测试环境，并盗取Gemini 4 Hydrogen和Gemini 4 Carbon的软件代码。 公司没有透露代码遭窃的具体范围，也没有就事件回应媒体询问。 谷歌在文章中指出，这起事件发生之际，已有人多次试图访问、复制或破解谷歌及其他人工智能公司所使用的人工智能模型代码。 谷歌母公司Alphabet已就这起事件向美国证券交易委员会提交披露文件，并表示，目前没有迹象显示，模型遭到篡改、内部人员参与事件，或有人未经授权访问客户、用户及训练数据。 在这同时，英国《金融时报》报道，谷歌已向美国联邦调查局通报这起入侵事件，并正配合联邦调查人员展开调查。
-
-標籤：谷歌、Gemini、人工智能模型、盗取、软件代码、Google、data breach
 
 
 ---
@@ -2400,8 +2400,6 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
-
 （综合讯） 香港艺人周柏豪向来以爱妻顾家的形象为人熟知。不过，昨天（29日），多张疑似他与一名女网民的聊天截图在社媒流传，相关话题随即登上热搜。
 
 据港媒报道，一名女网民发表长文，并附上聊天截图、语音记录、转账凭证及照片，声称曾与周柏豪有过亲密关系。
@@ -2437,8 +2435,6 @@ Emilie本月诞下第3胎女儿，面对“以新生儿取代Trigg”的质疑�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
 
 美国网红Emilie Kiser 2025年痛失3岁儿子Trigg，近日罕见剖白丧子之痛及婚姻危机，坦言事发后一度对丈夫Brady Kiser愤怒至极，甚至不知道自己能否原谅对方。
 
@@ -2486,63 +2482,49 @@ Emilie本月迎来第3胎，诞下一名女儿，却有网民指责她试图以�
 
 
 ---
-### 郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！
+### 昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家
 
-*2026-12-29 18:22｜林家豪*
+*2026-12-30 09:16｜vibes by 8world*
 
-摘要：新加坡华族文化中心与新传媒推出“闪耀四方：新加坡电视剧特展”，开放至2027年1月26日，带观众回顾本地电视剧黄金年代。
+摘要：台媒称，萧亚轩近年因投资失利、开销庞大，加上淡出演艺圈后收入减少，传出几乎花光母亲留下的3亿多台币遗产，财务一度吃紧。
 
-郑惠玉盼《三面夏娃》重拍，也看好《双天至尊》，并希望《志在四方》第3季成真；若参演，她想在《双天至尊》客串赌艺高手。
+报道指，弟弟萧圣谚多年在经济上支持萧亚轩，萧亚轩去年夏天搬回木栅，入住的也是萧圣谚名下房子。
 
-向云最想翻拍《戏班》；陈丽贞期待《双天至尊》翻拍或续集，点名想演“赌后”；黄炯耀则首选《雾锁南洋》，想挑战阿水一角。
+此前姐弟“事业分家”传闻，实为之初股份有限公司董监事调整，改由萧亚轩掌管，主要是为方便处理演艺合约与工作事务。
+
+萧亚轩自2022年宣布复出后仍未正式回归歌坛；对于财务状况及遗产传闻，萧亚轩目前未回应。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div><p align="center"><em>昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家</em></p>
+（综合讯） 台湾歌手萧亚轩近年饱受病痛困扰，复出计划一再延宕，日前更传出与弟弟萧圣谚事业分家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+台媒爆料，萧亚轩因投资失利、开销庞大，加上对历任男友出手大方，几乎花光母亲留下的3亿多台币（从1180万新元起）遗产，经济状况一度陷入危机，所幸有弟弟及时伸出援手。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3DB9wr63MJ&q=75"></div><p align="center"><em>（摄影：林家豪）</em></p>
+报道指出，萧亚轩的母亲于2010年病逝，据传留下10亿台币（约3930万新元）现金遗产，分别由萧亚轩、弟弟萧圣谚及母亲生前创办的元超国际股份有限公司继承。
 
-新加坡华族文化中心与新传媒携手打造的“闪耀四方：新加坡电视剧特展”开放至2027年1月26日，让观众重温新加坡电视剧的黄金年代。若能选一部本地经典剧翻拍，阿姐郑惠玉、向云、陈丽贞及黄炯耀各自的首选是哪部剧？
+萧亚轩虽然分得3亿多台币遗产，但随着她逐渐淡出演艺圈，收入锐减，日常开销却依旧庞大。除了花费大笔金钱购买珠宝、服饰及名牌包，她对男友也相当大方，加上投资失利，据传多年下来已入不敷出。
 
-郑惠玉告诉vibes，若能让经典剧以全新面貌与观众见面，她心中已有首选。“我觉得我可能有私心，我想看到《三面夏娃》重拍。剧中3个女生从小的遭遇不一样，她们的奋斗史和一路走来的经历，是蛮有启发性的一个故事。我觉得重拍的话，应该是蛮好看的。”
+报道也引述知情人士透露，萧亚轩位于台北市信义区的新家，疑因资金不足而迟迟未能装修，至今仍是毛坯屋，即使已购入高档家具，也只能暂时收起来。
 
-除了《三》，郑惠玉也看好《双天至尊》翻拍，相信观众会喜欢，同时不忘许愿：“我也希望可以拍《志在四方》第3季。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao_2.jpg%3Fitok%3DPLZGWrqW&q=75"></div>
 
-若有机会参与经典剧翻拍，郑惠玉认为《三》围绕3名女孩各自的发展，似乎没有适合自己的角色。相较之下，她倒是有兴趣在《双天至尊》中客串，饰演挑战主角赌艺的高手。
+据报道，萧亚轩的母亲生前经营电子零组件及半导体相关业务，累积了不少财富。由于深知女儿不擅长理财，也希望她能专心发展演艺事业，因此将一手创办的公司交由儿子萧圣谚经营，希望姐弟俩互相扶持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_02.jpeg%3Fitok%3DyaACI-ya&q=75"></div>
+多年来，萧圣谚据悉一直在姐姐有经济需要时提供援助，成为她感情及事业陷入低潮时的重要经济支柱。萧亚轩去年夏天搬回木栅，入住的也是弟弟名下的房子。
 
-向云则希望1987年播出的《戏班》能再度搬上荧幕。当年一人分饰母女两角的她，至今仍对这部作品念念不忘。
+至于日前传出的姐弟事业分家消息，据报道，起因是之初股份有限公司的董监事人事变动。
 
-“这部戏真实记录了新加坡地方戏曲走入末期、面临生死存亡的故事，戏里戏外都让我有很多感触。”
+该公司原由萧圣谚担任负责人兼董事长，妻子詹筑絮担任监察人。今年10月，萧亚轩接任负责人兼董事长，监察人则改由她旗下的轩亚娱乐国际有限公司担任。
 
-若有机会参与翻拍，向云笑言自己已不再年轻，如今只能饰演年长的角色，但她对角色并不设限。
+据悉，人事变动主要是为了方便萧亚轩处理演艺工作。过去，她签订演艺合约所需的公司印章由弟弟及弟媳保管，若两人无法及时处理，恐耽误工作进度。随着夫妻俩为了孩子的教育移居澳大利亚，更无暇兼顾相关事务，因此决定将公司交由萧亚轩掌管。
 
-“我一定要演戏班里的一员，不管演什么角色都可以。因为这部剧讲述一个戏班的兴衰，还有花旦、小生之间的感情和爱恨纠葛。其实这真的是一部很好很好的电视剧。”
+萧亚轩自2022年宣布复出以来，至今仍未正式重返歌坛。近年她不仅饱受病痛折磨，演艺工作一度停摆，感情路也屡遇挫折。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_03.jpeg%3Fitok%3DciJQhuqu&q=75"></div>
+有关财务状况及遗产相关传闻，萧亚轩目前未回应。萧亚轩的经纪人则回应：“这个爆料非常无聊且可笑，Elva财务完全没有问题。”
 
-陈丽贞同样对《双》情有独钟，当年未能参与演出，至今仍留有遗憾。
-
-“那时候他们在开拍的时候，我就在想，哎呀，为什么制作组没有找我演？因为我很喜欢演这种有动作、又好玩的戏。所以如果有翻拍或者续集的话，我希望是《双天至尊》。”
-
-至于心仪的角色，陈丽贞毫不犹豫地说：“我就是要演赌后！”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_04.jpeg%3Fitok%3Dgjt84DrJ&q=75"></div>
-
-黄炯耀不假思索地表示，自己最想翻拍的经典剧是《雾锁南洋》。
-
-“我觉得这是一部很有代表性的新加坡本地制作，又能够带出我们本土的风土民情，绝对是首选。”
-
-若有机会参与翻拍，黄炯耀也早已锁定心仪的角色，笑言：“我当然想演阿水啊，可是不晓得公司愿不愿意让我演。”
-
-日期：至2027年1月26日 时间：10am-6pm 地点：新加坡华族文化中心创意室, 6楼 费用：入场免费 详情： singaporeccc.org.sg/zh-hans/
-
-標籤：闪耀四方：新加坡电视剧特展、Singapore TV: From Local to Global、郑惠玉、Zoe Tay、向云、Xiang Yun、陈丽贞、Aileen Tan、黄炯耀、Brandon Wong
+標籤：萧亚轩、Elva Hsiao
 
 
 ---
@@ -2561,8 +2543,6 @@ Sticky Fingers从咖啡馆延伸至甜点酒吧，推出创意圣代与甜点鸡
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div><p align="center"><em>昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
@@ -2672,8 +2652,6 @@ NoMad Singapore 地址：230 Orchard Road, Singapore 238854 电话：6991 0000 �
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div><p align="center"><em>昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_food_ergutangshui_chinatown.jpg%3Fitok%3Da5Hm_Ybj&q=75"></div>
 
 （图：Bill Chen/Google）
@@ -2711,8 +2689,6 @@ Eric现阶段一人打理摊位，从早忙到深夜，初期开档投入约3万
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div><p align="center"><em>昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75"></div>
 
@@ -2778,6 +2754,46 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 
 
 ---
+### 许振荣公开住了20年的排屋，砸数万元装太阳能板免缴电费
+
+*2026-12-30 10:21｜vibes by 8world*
+
+摘要：午言媒体（NoonTalk Media）创办人许振荣公开住了20年的排屋，屋内走极简风，客厅几乎没有沙发和家具，因平时较少使用。
+
+许振荣表示，朋友来访多半围坐餐桌聊天，卧室则分为工作与休息区，方便他每晚在家直播。
+
+许振荣约3年前花费2万至3万新元安装40多块太阳能板，现已无需缴付电费，预计再过几年可回本。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_dasmondkoh.jpg%3Fitok%3DxOnaMSh7&q=75"></div><p align="center"><em>（图：视频画面）</em></p>
+
+本地娱乐影视制作公司午言媒体（NoonTalk Media）创办人许振荣近日公开住了20年的排屋，宽敞的客厅竟然没有沙发，极简的居家布置令人意外。他也透露，自己约3年前花费2万至3万新元安装太阳能板，如今已无需缴付电费。
+
+54岁“超级红星”许振荣形容，自己的房子其实不算特别大，只是因为摆设少而显得空旷。他笑言，客人到访时最常问的问题就是：“为什么没有沙发？”
+
+从视频画面中可见，宽敞的客厅仅摆放一张单人扶手椅、一盆植物及两个天使摆饰，其余空间几乎空无一物。
+
+许振荣透露，朋友到家中作客时，通常都会围坐在餐桌旁聊天，因此客厅鲜少使用，也就没有添置太多家具。
+
+餐厅对面则设有一个露天采光空间，铺有草坪，让自然光透进屋内。
+
+许振荣也公开卧室，划分为工作及休息两个区域，中间以装有磨砂玻璃滑动门板的隔间分隔。
+
+他解释，每晚都会在家里进行直播，所以把工作休息空间分开。
+
+除了分享居家布置，许振荣也透露，自己自从安装太阳能板后，便无需再缴付电费。
+
+自认环保意识较强的他，约3年前在了解太阳能发电的好处后，决定为住家安装太阳能板。起初，他以为这是一项庞大的工程，因此有所顾虑，没想到实际安装过程比想象中简单。
+
+许振荣透露，过去每月电费约为500至600新元，如今花费2万至3万新元安装了40多块太阳能板，为住家日夜供电，不仅省下每月的电费，预计再过几年就能回本。
+
+標籤：许振荣、Dasmond Koh
+
+
+---
 ### 76岁邵音音罹患血癌，交代子女自己离世后无需祭拜
 
 *2026-12-30 09:45｜vibes by 8world*
@@ -2791,8 +2807,6 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_siuyamyam.jpg%3Fitok%3DarecCSxa&q=75"></div>
 
@@ -2818,56 +2832,6 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 
 
 ---
-### 昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家
-
-*2026-12-30 09:16｜vibes by 8world*
-
-摘要：台媒称，萧亚轩近年因投资失利、开销庞大，加上淡出演艺圈后收入减少，传出几乎花光母亲留下的3亿多台币遗产，财务一度吃紧。
-
-报道指，弟弟萧圣谚多年在经济上支持萧亚轩，萧亚轩去年夏天搬回木栅，入住的也是萧圣谚名下房子。
-
-此前姐弟“事业分家”传闻，实为之初股份有限公司董监事调整，改由萧亚轩掌管，主要是为方便处理演艺合约与工作事务。
-
-萧亚轩自2022年宣布复出后仍未正式回归歌坛；对于财务状况及遗产传闻，萧亚轩目前未回应。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DgYnibR6g&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
-
-（综合讯） 台湾歌手萧亚轩近年饱受病痛困扰，复出计划一再延宕，日前更传出与弟弟萧圣谚事业分家。
-
-台媒爆料，萧亚轩因投资失利、开销庞大，加上对历任男友出手大方，几乎花光母亲留下的3亿多台币（从1180万新元起）遗产，经济状况一度陷入危机，所幸有弟弟及时伸出援手。
-
-报道指出，萧亚轩的母亲于2010年病逝，据传留下10亿台币（约3930万新元）现金遗产，分别由萧亚轩、弟弟萧圣谚及母亲生前创办的元超国际股份有限公司继承。
-
-萧亚轩虽然分得3亿多台币遗产，但随着她逐渐淡出演艺圈，收入锐减，日常开销却依旧庞大。除了花费大笔金钱购买珠宝、服饰及名牌包，她对男友也相当大方，加上投资失利，据传多年下来已入不敷出。
-
-报道也引述知情人士透露，萧亚轩位于台北市信义区的新家，疑因资金不足而迟迟未能装修，至今仍是毛坯屋，即使已购入高档家具，也只能暂时收起来。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao_2.jpg%3Fitok%3DPLZGWrqW&q=75"></div>
-
-据报道，萧亚轩的母亲生前经营电子零组件及半导体相关业务，累积了不少财富。由于深知女儿不擅长理财，也希望她能专心发展演艺事业，因此将一手创办的公司交由儿子萧圣谚经营，希望姐弟俩互相扶持。
-
-多年来，萧圣谚据悉一直在姐姐有经济需要时提供援助，成为她感情及事业陷入低潮时的重要经济支柱。萧亚轩去年夏天搬回木栅，入住的也是弟弟名下的房子。
-
-至于日前传出的姐弟事业分家消息，据报道，起因是之初股份有限公司的董监事人事变动。
-
-该公司原由萧圣谚担任负责人兼董事长，妻子詹筑絮担任监察人。今年10月，萧亚轩接任负责人兼董事长，监察人则改由她旗下的轩亚娱乐国际有限公司担任。
-
-据悉，人事变动主要是为了方便萧亚轩处理演艺工作。过去，她签订演艺合约所需的公司印章由弟弟及弟媳保管，若两人无法及时处理，恐耽误工作进度。随着夫妻俩为了孩子的教育移居澳大利亚，更无暇兼顾相关事务，因此决定将公司交由萧亚轩掌管。
-
-萧亚轩自2022年宣布复出以来，至今仍未正式重返歌坛。近年她不仅饱受病痛折磨，演艺工作一度停摆，感情路也屡遇挫折。
-
-有关财务状况及遗产相关传闻，萧亚轩目前未回应。
-
-標籤：萧亚轩、Elva Hsiao
-
-
----
 ### 新加坡华乐团音乐厅年底闭馆翻新 乐团将移师全岛多地演出
 
 *2026-12-29 23:04｜vibes by 8world*
@@ -2881,8 +2845,6 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div><p align="center"><em>昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_sco.jpg%3Fitok%3DbnOF6Cv1&q=75"></div>
 
@@ -2921,8 +2883,6 @@ Eric透露，传统槟城虾面一般以浓郁鲜香、带有辣劲的汤头为�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -2994,9 +2954,7 @@ Nenek Recipe的印尼炸鸡（Ayam Penyet）非常受欢迎。外酥内嫩的炸
 
 丈夫疏于看顾致3岁儿子溺毙，网红揭婚姻现况
 
-郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div>
+昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_jk-zone_two-japanese-celebrity-couples-welcome-new-babies_0.jpeg%3Fitok%3DCZKDCyRz&q=75"></div>
 
@@ -3030,8 +2988,6 @@ Nenek Recipe的印尼炸鸡（Ayam Penyet）非常受欢迎。外酥内嫩的炸
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261227_ent_e-news_veteran-actor-turns-delivery-man.png%3Fitok%3DnGUXzJYx&q=75"></div>
 
 这名外送员，你相信他原是一名资深演员吗？（图：互联网）
@@ -3048,44 +3004,6 @@ Nenek Recipe的印尼炸鸡（Ayam Penyet）非常受欢迎。外酥内嫩的炸
 
 
 ---
-### 为阻止爱犬打架，李孝利手指神经断裂，至今指甲长不回来
-
-*2026-12-29 20:21｜vibes by 8world*
-
-摘要：李孝利曾因阻止家中狗狗打架，弄伤左手中指，造成神经断裂，一度住院接受手术。
-
-这次旧伤留下长期影响，李孝利左手中指至今仍有伤痕，指甲也无法再生长。
-
-李孝利近日担任美妆竞赛节目模特儿，参赛者为她量身打造专属美甲，细致融入受伤部位设计。
-
-这份贴心作品让李孝利深受感动，当场落泪，也让她的受伤经历再次受到关注。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-女网民自曝与周柏豪有亲密关系，称曾在新加坡见面，经纪公司发声明否认
-
-丈夫疏于看顾致3岁儿子溺毙，网红揭婚姻现况
-
-郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_jk-zoner_lee-hyori-severed-a-finger-nerve-breaking-up-a-fight-between-her-dogs.png%3Fitok%3DIyccbRcq&q=75"></div>
-
-（综合讯）韩国女星李孝利曾为了阻止家中狗狗打架，不慎弄伤左手中指，导致神经断裂，甚至住院接受手术。伤势至今仍留下痕迹，手指指甲也无法再生长。
-
-李孝利近日担任一档美妆竞赛节目的模特儿，参赛者特别为她设计一副专属美甲。不仅考虑到她的手部状况，还巧妙融入受伤部位的细节，让李孝利十分感动，看到作品后忍不住落泪。
-
-李孝利曾在纪录片中回忆，当时为了阻止家中爱犬打架，意外导致手指受伤，伤势严重到手指一度晃动，让她以为手指是不是快被切断。虽然之后接受住院治疗及手术，但左手中指至今仍无法长出指甲。
-
-这次参赛者细心为她量身打造美甲，也让这段受伤经历再次受到关注。
-
-標籤：李孝利、Lee Hyori
-
-
----
 ### 本地原创新年歌曲《回家过年》 零AI温情旋律唱出游子归心
 
 *2026-12-28 23:00｜高明*
@@ -3099,8 +3017,6 @@ Nenek Recipe的印尼炸鸡（Ayam Penyet）非常受欢迎。外酥内嫩的炸
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3164,8 +3080,6 @@ Tory Burch 2027羊年系列融入羊剪绒、红色服饰与包款，并推出�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_sandra-ng.jpg%3Fitok%3D59ysoF82&q=75"></div><p align="center"><em>（图：Tory Burch）</em></p>
@@ -3214,8 +3128,6 @@ Tory Burch 2027羊年系列融入羊剪绒、红色服饰与包款，并推出�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261228_ls_onitsuka-tiger-cover.jpg%3Fitok%3DsH-EArYG&q=75"></div><p align="center"><em>（图：Onitsuka Tiger）</em></p>
@@ -3252,6 +3164,64 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 
 
 ---
+### 郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！
+
+*2026-12-29 18:22｜林家豪*
+
+摘要：新加坡华族文化中心与新传媒推出“闪耀四方：新加坡电视剧特展”，开放至2027年1月26日，带观众回顾本地电视剧黄金年代。
+
+郑惠玉盼《三面夏娃》重拍，也看好《双天至尊》，并希望《志在四方》第3季成真；若参演，她想在《双天至尊》客串赌艺高手。
+
+向云最想翻拍《戏班》；陈丽贞期待《双天至尊》翻拍或续集，点名想演“赌后”；黄炯耀则首选《雾锁南洋》，想挑战阿水一角。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3DB9wr63MJ&q=75"></div><p align="center"><em>（摄影：林家豪）</em></p>
+
+新加坡华族文化中心与新传媒携手打造的“闪耀四方：新加坡电视剧特展”开放至2027年1月26日，让观众重温新加坡电视剧的黄金年代。若能选一部本地经典剧翻拍，阿姐郑惠玉、向云、陈丽贞及黄炯耀各自的首选是哪部剧？
+
+郑惠玉告诉vibes，若能让经典剧以全新面貌与观众见面，她心中已有首选。“我觉得我可能有私心，我想看到《三面夏娃》重拍。剧中3个女生从小的遭遇不一样，她们的奋斗史和一路走来的经历，是蛮有启发性的一个故事。我觉得重拍的话，应该是蛮好看的。”
+
+除了《三》，郑惠玉也看好《双天至尊》翻拍，相信观众会喜欢，同时不忘许愿：“我也希望可以拍《志在四方》第3季。”
+
+若有机会参与经典剧翻拍，郑惠玉认为《三》围绕3名女孩各自的发展，似乎没有适合自己的角色。相较之下，她倒是有兴趣在《双天至尊》中客串，饰演挑战主角赌艺的高手。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_02.jpeg%3Fitok%3DyaACI-ya&q=75"></div>
+
+向云则希望1987年播出的《戏班》能再度搬上荧幕。当年一人分饰母女两角的她，至今仍对这部作品念念不忘。
+
+“这部戏真实记录了新加坡地方戏曲走入末期、面临生死存亡的故事，戏里戏外都让我有很多感触。”
+
+若有机会参与翻拍，向云笑言自己已不再年轻，如今只能饰演年长的角色，但她对角色并不设限。
+
+“我一定要演戏班里的一员，不管演什么角色都可以。因为这部剧讲述一个戏班的兴衰，还有花旦、小生之间的感情和爱恨纠葛。其实这真的是一部很好很好的电视剧。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_03.jpeg%3Fitok%3DciJQhuqu&q=75"></div>
+
+陈丽贞同样对《双》情有独钟，当年未能参与演出，至今仍留有遗憾。
+
+“那时候他们在开拍的时候，我就在想，哎呀，为什么制作组没有找我演？因为我很喜欢演这种有动作、又好玩的戏。所以如果有翻拍或者续集的话，我希望是《双天至尊》。”
+
+至于心仪的角色，陈丽贞毫不犹豫地说：“我就是要演赌后！”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_04.jpeg%3Fitok%3Dgjt84DrJ&q=75"></div>
+
+黄炯耀不假思索地表示，自己最想翻拍的经典剧是《雾锁南洋》。
+
+“我觉得这是一部很有代表性的新加坡本地制作，又能够带出我们本土的风土民情，绝对是首选。”
+
+若有机会参与翻拍，黄炯耀也早已锁定心仪的角色，笑言：“我当然想演阿水啊，可是不晓得公司愿不愿意让我演。”
+
+日期：至2027年1月26日 时间：10am-6pm 地点：新加坡华族文化中心创意室, 6楼 费用：入场免费 详情： singaporeccc.org.sg/zh-hans/
+
+標籤：闪耀四方：新加坡电视剧特展、Singapore TV: From Local to Global、郑惠玉、Zoe Tay、向云、Xiang Yun、陈丽贞、Aileen Tan、黄炯耀、Brandon Wong
+
+
+---
 ### AI短剧冲击太大！横店沦为“空店”，中国八成演员恐失业
 
 *2026-12-29 17:02｜vibes by 8world*
@@ -3265,8 +3235,6 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_e-news_ai-dramas-empty-hengdian-as-80-percent-of-actors-face-job-loss.jpeg%3Fitok%3D1T-sYJEz&q=75"></div><p align="center"><em>横店昔日的热闹已不复存。（图：互联网）</em></p>
 
@@ -3300,8 +3268,6 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_zoetay.jpeg%3Fitok%3D5fxMnUIB&q=75"></div><p align="center"><em>（摄影：林家豪）</em></p>
@@ -3328,48 +3294,6 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 
 
 ---
-### 本地原创故事结合AI技术，打造韩语浪漫奇幻短剧《我的男友是黑猫》
-
-*2026-12-28 12:25｜vibes by 8world*
-
-摘要：新加坡制作公司堂堂映画推出首部AI短剧《我的男友是黑猫》（My Boyfriend Is a Black Cat），全40集，将于2027年1月在短剧平台NetShort全球首播。
-
-该剧在ATF的AIGCXCHANGE专区首发，由堂堂映画、Yoywow Space、MO2 Media、Visify及NetShort联合打造，以韩语呈现新加坡原创故事。
-
-故事以首尔为背景，讲述漫画家“姜英欣”与由黑猫变回人形的影帝“沈墨”同住后，展开浪漫奇幻又喜感十足的相处，并逐渐理解真爱。
-
-团队借助AI完成视觉开发、视频生成和韩语配音，但创作主导权仍在编导与剪辑手中，目标是拓展本地内容的国际市场与新商业机会。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ent_myboyfriendisablackcat.jpg%3Fitok%3DbtsSAzzD&q=75"></div><p align="center"><em>（图：堂堂映画）</em></p>
-
-新加坡原创故事以韩语走向国际！本地制作公司堂堂映画推出首部AI短剧《我的男友是黑猫》（My Boyfriend Is a Black Cat），全剧共40集，将于2027年1月在短剧平台NetShort全球首播。
-
-这部韩语生成式AI竖屏短剧于12月2日在新加坡滨海湾金沙举行的亚洲电视论坛及内容交易市场（ATF）AIGCXCHANGE专区首发亮相，由堂堂映画、Yoywow Space、MO2 Media、Visify及NetShort五方携手打造。
-
-《我》是一部以首尔为背景的浪漫奇幻喜剧。剧情讲述落魄网漫画家“姜英欣”遭遇第99次退稿，为求转运而亲吻一只流浪黑猫，没想到黑猫竟变成3个月前离奇失踪的韩国年轻影帝“沈墨”。
-
-“沈墨”因不相信真爱而遭神秘老婆婆下诅咒，化身黑猫。每当“英欣”的生理期来临，他便会意外恢复人形。为了隐藏身份，他以每天100万韩元的代价请“英欣”收留自己。冷傲巨星与倔强漫画家在同一屋檐下展开鸡飞狗跳的生活，也逐渐发现真爱的存在。
-
-该剧由黄丽潓和王咏俽构思，源自一年前堂堂映画内部由电影人Gavin Lim主持的敏捷创作与AI故事孵化工作坊，也是公司首次探索AI微短剧与生成式AI内容领域。
-
-制作团队借助MO2 Media的AI制作平台进行视觉开发、角色与场景设计、视频生成及韩语配音，但所有创作决策仍由编剧、导演和剪辑师主导。
-
-堂堂映画创办人兼该剧监制、制作人周伟堂表示，拥抱新兴技术并非为了取代创作技艺，而是探索本土原创故事如何跨越国界。
-
-“虽然技术和竖屏形式是新的，但故事的灵魂依然属于我们。我由衷期待踏入这片讲故事的新天地。”
-
-联合制片人黄文福则指出，借助AI技术，精干的制作团队得以在短短几个月内将新加坡原创故事制作成韩语作品，并推向全球平台，为行业开拓新市场、新的盈利方式，也为创作人才带来新角色。
-
-標籤：我的男友是黑猫、堂堂映画
-
-
----
 ### 本地音乐才女林思彤跨刀护航 定居台湾10年，兆群圆梦转型当歌手
 
 *2026-12-29 18:03｜高明*
@@ -3385,8 +3309,6 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div><p align="center"><em>昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3464,8 +3386,6 @@ Onitsuka Tiger MEXICO 66 2027羊年限定款已面市，售价$260，可在品�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_music_mariah-carey-christmas_song-wins-copyright-lawsuit.jpeg%3Fitok%3DwafvEhQU&q=75"></div>
 
 （综合讯）每逢圣诞节，Mariah Carey的经典歌曲“All I Want For Christmas Is You”几乎无处不在。这首发行超过30年的圣诞神曲，不仅让她稳坐“圣诞女王”宝座，近日更传来胜诉消息。
@@ -3493,8 +3413,6 @@ Tamago-En于2019年本地创立，首店设在NEX，高峰期曾开到13家分�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div><p align="center"><em>昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_tamago-en-cover.jpg%3Fitok%3DUDnHp3Qo&q=75"></div><p align="center"><em>（图：Tamago-En）</em></p>
 
@@ -3525,8 +3443,6 @@ Tamago-En此次结业与商场即将展开的翻新工程有关，但发言人�
 *2026-12-29 11:10｜vibes by 8world*
 
 材料：糯米/300g清水/200ml麻油/1汤匙食用油/3汤匙红葱头（切片）/70g蒜末/35g虾米（泡软）/40g香菇（泡软切丁）/3朵腊肠（切丁）/1条鸡肉（切小丁）/300g白糖/1茶匙胡椒粉/1茶匙五香粉/半茶匙生抽/2茶匙*盐/半茶匙甜酱油/半茶匙芹菜适量（切碎）/适量腐竹皮/适量炸粉浆：糯米粉/40g粘米粉/25g泡打粉/半茶匙清水/100ml将糯米粉、粘米粉和泡打粉放入碗中，慢慢加入清水，搅拌至没有粉粒，形成均匀、略带流动性的粉浆。做法：1. 糯米洗净，用清水浸泡约3小时，沥干水分。2. 加入清水和麻油，放入电饭锅煮熟。煮好后轻轻翻松，让糯米饭稍微散热备用。3. 锅中加入食用油，先放入红葱片和蒜末，以小火炒至香气释放。加入虾米、香菇丁和腊肠丁，继续翻炒，让虾米的鲜香、香菇的菌香和腊肠的油脂香充分融合。最后加入鸡肉丁，炒至表面变色、基本熟透。4. 加入白糖、胡椒粉、五香粉、生抽、盐和甜酱油，充分翻炒，让所有调味料均匀包裹食材。加入芹菜碎，快速拌匀即可。5. 将炒好的馅料倒入糯米饭中，用饭勺轻轻翻拌，让糯米均匀吸收香菇、虾米、腊肠和鸡肉的香味。拌匀后放凉备用。6. 腐竹皮剪成适合的大小，放在干净的工作台上。如果使用干腐竹皮，可稍微喷湿或用湿布轻轻覆盖，使它变得柔软，方便包裹。7. 取适量糯米馅放在腐竹皮上，整理成长条形，将两侧向内折，再慢慢卷起，收口处压紧。8. 锅中倒入适量食用油，加热至170°C。将糯米卷均匀裹上一层薄薄粉浆，轻轻放入油锅。保持中小火，炸至外皮呈现金黄色、表面酥脆即可捞起。放在沥油架上沥干多余油分，即成。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div><p align="center"><em>昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_food_crispy-glutinous-rice-rolls-recipe.jpeg%3Fitok%3DqiTZkoNs&q=75"></div>
 
@@ -3560,8 +3476,6 @@ Tamago-En此次结业与商场即将展开的翻新工程有关，但发言人�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_thesoundsfromculturalrelics_01.jpeg%3Fitok%3DNMlTI74O&q=75"></div><p align="center"><em>（图：香港天籁敦煌乐团）</em></p>
 
 千年文物也能“发声”！香港天籁敦煌乐团将于2027年1月9日登陆新加坡滨海艺术中心的新电信水滨剧院，呈献博物馆系列《来自文物的声音》音乐会，通过音乐与影像，带领观众探索中华文化瑰宝，感受跨越千年的艺术魅力。
@@ -3591,8 +3505,6 @@ Tamago-En此次结业与商场即将展开的翻新工程有关，但发言人�
 ### 新年要旺！慧戒师傅分析2027羊年运程
 
 *2026-12-14 15:23｜vibes by 8world*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div><p align="center"><em>昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F01%2F06%2Flogo_huimaster_2_0.png%3Fitok%3DhiD6NrqL&q=75"></div>
 
@@ -3810,8 +3722,6 @@ Tamago-En此次结业与商场即将展开的翻新工程有关，但发言人�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div><p align="center"><em>昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming1a.jpg%3Fitok%3Dt9M7ZWFM&q=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming2.jpg%3Fitok%3DdN-v8j02&q=75"></div><p align="center"><em>杨明目前在演艺工作与餐饮事业之间两边奔波。（图：李宛纹）</em></p>
@@ -3873,8 +3783,6 @@ Sunway Puteri Hills主打户外体验，可看海边灯饰、扭蛋屋，集齐3
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3D3kCblBI_&q=75"></div><p align="center"><em>郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox03.jpg%3Fitok%3DNeGeNRwS&q=75"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
 
@@ -3960,8 +3868,6 @@ RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可
 
 昔日陷财务危机靠弟弟金援，萧亚轩姐弟传事业分家
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_elvahsiao.jpg%3Fitok%3DysT3du17&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_rts-link-1.jpg%3Fitok%3DOfYbd12f&q=75"></div>
@@ -3973,3 +3879,61 @@ RTS Operations今天（22日）发文告说，票价按出发国家的货币收�
 RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5分钟，不需要提前订票或划位。你可以选择在自动闸门直接付费，或通过RTS Link应用程式和网站购票，也可以在车站的售票机买票。
 
 標籤：新柔地铁、RTS Link
+
+
+---
+### 歌手艾薇想当打女，霸气喊话：钱少没关系，我一定接！
+
+*2026-12-18 10:46｜林家豪*
+
+摘要：艾薇在音乐上已尝试多种风格，现阶段想跨界拍戏，尤其想挑战卧底、杀手或警察等动作角色，直言即使片酬不高也愿意接演。
+
+艾薇希望有机会与王识贤合作，饰演对方女儿，连台语剧也愿意尝试，继续朝武打女星梦迈进。
+
+艾薇与小3岁的吳霏感情稳定，并组成“iF”一起发展音乐；两人经历磨合后合作更顺，也暂时不急着结婚。
+
+谈到老板邱锋泽，艾薇形容对方私下比荧幕上更放得开，像哥哥般没有距离感，也很愿意支持和倾听旗下艺人。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_01.jpg%3Fitok%3D1pqCqEQu&q=75"></div><p align="center"><em>（图：艾薇IG）</em></p>
+
+在台湾发展演艺事业的马来西亚女歌手艾薇，不只拥有爆发力十足的唱功，还有一个武打女星梦！她自认身手不凡，渴望跨界挑战动作戏。
+
+艾薇接受vibes专访时透露，从R&B、抒情歌曲到摇滚及唱跳，她已尝试过多种音乐风格，现阶段更希望在音乐之外寻求突破，尤其钟情动作戏，想挑战卧底、杀手或警察等角色。
+
+艾薇对自己的身手相当有信心，更迫不及待想一圆武打女星梦，直言只要有机会出演动作戏，即使片酬不高也愿意接演。她更主动向影视圈喊话：“钱少没关系，我一定接！有人要找我拍戏吗？我很厉害打的哦！”
+
+艾薇还有一个演戏心愿，就是与台湾演员王识贤合作，饰演对方的女儿，甚至不介意挑战台语剧。王识贤早前担任她的演唱会嘉宾，两人曾在台上演出一小段戏，让她过足戏瘾。
+
+“这样就圆了我自己的梦，也圆了我爸爸的梦。但我相信吸引力法则，我一直想、一直想，我觉得有一天一定会成功的。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_02.jpg%3Fitok%3DZQAEkbyW&q=75"></div>
+
+艾薇与小3岁的男友吳霏交往多年，感情始终甜蜜，两人更从情侣变成音乐搭档，组成双人组合“iF”，携手在音乐路上探索更多可能性。
+
+艾薇透露，他和吳霏都是射手座，性格直接又有主见，早在组成组合之前，平时就难免发生争执。
+
+两人没有固定由谁先让步，而是视情况而定。“看那个事情谁错，如果我错的话，我就说对不起；他错的话，他就说对不起。但我比较少错，哈哈！”
+
+虽然交往多年，但艾薇笑称两人还没有“老夫老妻”的感觉，成为工作伙伴后，反而发现彼此还有不少需要磨合的地方。
+
+艾薇坦言，两人在组合成立初期经历了一个月的磨合期，尤其在工作节奏和沟通方式上有所不同。
+
+她自认个性较急，想到什么就会立即提出，希望对方尽快执行，吳霏则需要一些时间消化和思考。为了让合作更加顺利，两人都愿意为对方作出调整，而这段磨合过程也让彼此的感情进一步升温。
+
+尽管感情稳定，两人现阶段并不急于步入人生的下一阶段。艾薇透露，成家可能还需要等上几年，笑言：“因为吳霏小我3岁啦，他还很年轻，是千禧年出生的。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_03.jpg%3Fitok%3D7JLpgcQK&q=75"></div>
+
+艾薇与身为老板的本地歌手邱锋泽私交甚笃。她形容，尽管对方是乐坛大前辈，却从未让她感到有距离感。“其实我们跟锋泽哥的相处不像跟老板的相处，比较像是一个哥哥。”
+
+她更爆料：“他私底下比在荧幕上疯很多，是一个很疯狂的人，但可能一般人看不出来。他要跟你非常熟悉、关系很亲近，才会展现自己幼稚的一面。”
+
+艾薇也大赞邱锋泽是个十分支持旗下艺人的老板，不仅给予艺人支持，也愿意认真聆听大家的想法和需求。
+
+標籤：艾薇、Ivy Lee

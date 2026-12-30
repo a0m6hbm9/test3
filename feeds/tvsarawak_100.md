@@ -144,34 +144,6 @@ JPJ Sarawak turut menasihatkan orang ramai supaya tidak membuat spekulasi atau m
 
 
 ---
-### Ahmad Zahid bukan lagi TPM, ditawar Menteri di Jabatan Perdana Menteri- Anwar
-
-*2026-12-29 03:07｜更新：2026-12-29 04:46｜Azib Zikry Abdul Halim*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-29T110711.545.png&q=75"></div>
-
-IPOH, 29 Dis: Perdana Menteri, Datuk Seri Anwar Ibrahim mengesahkan, Presiden UMNO, Datuk Seri Dr Ahmad Zahid Hamidi tidak lagi memegang jawatan Timbalan Perdana Menteri.
-
-Bagaimanapun, Anwar berkata Ahmad Zahid ditawarkan jawatan Menteri di Jabatan Perdana Menteri (JPM) dengan tugas-tugas khas yang akan ditentukan oleh beliau, sekiranya Presiden UMNO itu bersetuju menerima tawaran berkenaan.
-
-“Bagi memastikan keadaan kekal tenang dan persefahaman dalam kerajaan terus diperkukuh, kita berpandangan pendekatan lebih sederhana wajar diambil, termasuk dengan menawarkan jawatan lain,” katanya pada sidang media behubung rombakan Kabinet di Jabatan Pendidikan Perak di sini, hari ini.
-
-Beliau berkata, tawaran jawatan baharu kepada Ahmad Zahid itu dibuat selepas mendapat perkenan Yang di-Pertuan Agong, Sultan Ibrahim semalam.
-
-Menurut Anwar, Ahmad Zahid perlu mengangkat sumpah bagi jawatan baharu itu sekiranya bersetuju menerima tawaran berkenaan kerana peletakan jawatannya daripada Kabinet sebelum ini telah pun diterima.
-
-Sementara itu, mengulas peletakan jawatan beberapa Menteri daripada UMNO, beliau berkata kebanyakan mereka mengemukakan surat dengan nada sopan dan sederhana dengan memberi penjelasan peletakan jawatan masing-masing.
-
-“Hampir semua menteri mengemukakan surat dengan nada yang baik, mengekalkan semangat persahabatan serta menjelaskan sebab mereka memilih untuk berundur.
-
-“Namun, keadaan itu berbeza dengan kenyataan Ahmad Zahid. Biasanya, jika terdapat ketidaksetujuan terhadap dasar tertentu atau perbezaan pendirian politik, perkara itu lebih mudah diterima,” katanya.
-
-Pada 21 Disember lalu, Ahmad Zahid mengumumkan peletakan jawatan sebagai Timbalan Perdana Menteri, selain memaklumkan keputusan BN menarik balik sokongan terhadap Kerajaan Perpaduan atas alasan hilang kepercayaan terhadap kepimpinan Anwar.
-
-Susulan keputusan itu, Ahmad Zahid turut mengumumkan bahawa semua Menteri dan Timbalan Menteri UMNO serta BN bersetuju meletakkan jawatan masing-masing dalam Kabinet. – TVS
-
-
----
 ### 东岳观两期工程告竣 第三期工程稳步推进
 
 *2026-12-29 08:34｜Jeeridyne*
@@ -201,6 +173,34 @@ Susulan keputusan itu, Ahmad Zahid turut mengumumkan bahawa semua Menteri dan Ti
 同时，他强调，道观也将积极开展慈善公益活动，履行回馈社会、济世利人使命，将善信支持与护持转化为实际社区关怀及公益行动，不负各界信任与期望。
 
 名誉顾问：郭德瑞、郑天明、方林燕珠、陈亚兴、郑顺安、方文义、甲必丹刘天金
+
+
+---
+### Ahmad Zahid bukan lagi TPM, ditawar Menteri di Jabatan Perdana Menteri- Anwar
+
+*2026-12-29 03:07｜更新：2026-12-29 04:46｜Azib Zikry Abdul Halim*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-29T110711.545.png&q=75"></div>
+
+IPOH, 29 Dis: Perdana Menteri, Datuk Seri Anwar Ibrahim mengesahkan, Presiden UMNO, Datuk Seri Dr Ahmad Zahid Hamidi tidak lagi memegang jawatan Timbalan Perdana Menteri.
+
+Bagaimanapun, Anwar berkata Ahmad Zahid ditawarkan jawatan Menteri di Jabatan Perdana Menteri (JPM) dengan tugas-tugas khas yang akan ditentukan oleh beliau, sekiranya Presiden UMNO itu bersetuju menerima tawaran berkenaan.
+
+“Bagi memastikan keadaan kekal tenang dan persefahaman dalam kerajaan terus diperkukuh, kita berpandangan pendekatan lebih sederhana wajar diambil, termasuk dengan menawarkan jawatan lain,” katanya pada sidang media behubung rombakan Kabinet di Jabatan Pendidikan Perak di sini, hari ini.
+
+Beliau berkata, tawaran jawatan baharu kepada Ahmad Zahid itu dibuat selepas mendapat perkenan Yang di-Pertuan Agong, Sultan Ibrahim semalam.
+
+Menurut Anwar, Ahmad Zahid perlu mengangkat sumpah bagi jawatan baharu itu sekiranya bersetuju menerima tawaran berkenaan kerana peletakan jawatannya daripada Kabinet sebelum ini telah pun diterima.
+
+Sementara itu, mengulas peletakan jawatan beberapa Menteri daripada UMNO, beliau berkata kebanyakan mereka mengemukakan surat dengan nada sopan dan sederhana dengan memberi penjelasan peletakan jawatan masing-masing.
+
+“Hampir semua menteri mengemukakan surat dengan nada yang baik, mengekalkan semangat persahabatan serta menjelaskan sebab mereka memilih untuk berundur.
+
+“Namun, keadaan itu berbeza dengan kenyataan Ahmad Zahid. Biasanya, jika terdapat ketidaksetujuan terhadap dasar tertentu atau perbezaan pendirian politik, perkara itu lebih mudah diterima,” katanya.
+
+Pada 21 Disember lalu, Ahmad Zahid mengumumkan peletakan jawatan sebagai Timbalan Perdana Menteri, selain memaklumkan keputusan BN menarik balik sokongan terhadap Kerajaan Perpaduan atas alasan hilang kepercayaan terhadap kepimpinan Anwar.
+
+Susulan keputusan itu, Ahmad Zahid turut mengumumkan bahawa semua Menteri dan Timbalan Menteri UMNO serta BN bersetuju meletakkan jawatan masing-masing dalam Kabinet. – TVS
 
 
 ---

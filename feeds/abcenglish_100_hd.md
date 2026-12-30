@@ -1,8 +1,28 @@
-### Family rescued after kayaks capsize in rough waters
+### WNBL insists it is not affected by recent refereeing controversies
 
-*2026-12-30 01:59*
+*2026-12-30 02:37*
 
-A family of four has been rescued by police after drifting kilometres out to sea on Tuesday, with a local boatie describing how rough conditions hampered efforts to help.
+A WNBL bigwig believes the league's branding has not been affected by renewed uproar over officiating, urging club personnel to approach him on how they can improve the game.
+
+標籤：Basketball、Sport
+
+
+---
+### EV company urges customers to ground trucks after charging station fire
+
+*2026-12-30 02:27｜Alex Turner-Cohen*
+
+Janus Electric customers are being asked to stop operating or charging their trucks after a fire, thought to be caused by a faulty battery pack, broke out at a charging station.
+
+標籤：Electric Vehicles、Industrial Fires
+
+
+---
+### Family rescued after kayaks capsize off Yorke Peninsula
+
+*2026-12-30 01:59｜Matthew Ward Agius*
+
+A family of four has been rescued by police after drifting kilometres out to sea yesterday, with a local boatie describing how rough conditions hampered efforts to help.
 
 標籤：Marine Incidents、Police、Safety
 
@@ -58,11 +78,11 @@ By simply visiting fashion magazine website Grazia, iPhone users with old softwa
 
 
 ---
-### Live: Australia clings on until lunch as New Zealand presses for series win
+### Live: Rain stops play with New Zealand pushing for series win
 
 *2026-12-29 22:31｜Andrew McGarry and Henry Hanson*
 
-The Black Caps claim big wickets of Steve Smith and Alex Carey but the hosts hang on till lunch as NZ eyes a first series win in Australia since 1986. Follow live.
+Just a single over is bowled in the second session before rain pauses play, with Australia hanging on despite losing the big wickets of Steve Smith and Alex Carey. Follow live.
 
 標籤：Cricket、Sport
 
@@ -223,23 +243,3 @@ Victoria Police says a man was moving a ute towing a caravan at a home when the 
 Three months after a long-serving dredging ship was sunk off the Adelaide coastline to create an artificial reef, recreational divers say the wreck is teeming with new life.
 
 標籤：Algal Blooms、Diving、Environmental Management、Oceans
-
-
----
-### Mine worker says safety warnings ignored before deadly explosion
-
-*2026-12-29 18:55｜Rachel Clayton*
-
-A mine operator repeatedly ignored warnings about hazardous conditions before a deadly explosion, workers say.
-
-標籤：Mining Accidents and Incidents、Disasters and Hazards
-
-
----
-### Minutes after Trump gave the order, US planes descended on Cuba
-
-*2026-12-29 18:51｜Lachlan Bennett and Lucia Stein*
-
-The US's military action against Cuba, its most significant in decades, began in January, with an attack on an entirely different country.
-
-標籤：Unrest, Conflict and War、World Politics

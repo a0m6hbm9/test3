@@ -1,75 +1,3 @@
-### 美「邊疆航空」班機收炸彈威脅　搜索未發現爆炸物 - 國際
-
-*2026-12-30 10:30｜華視新聞網*
-
-美「邊疆航空」班機收炸彈威脅 搜索未發現爆炸物
-
-美國「邊疆航空」公司，29日從底特律飛往紐約的編號2652班機，機組人員在飛行途中收到炸彈威脅，所幸只是虛驚一場。
-
-綜合美媒報導，官員收到通報後認為炸彈威脅可信度不高，但執法單位仍預先部署。之後飛機降落在拉瓜地亞機場，停靠在遠離航廈的區域，機上乘客隨後下機被送往航廈，執法人員則登機進行全面安全檢查，最終並未發現任何爆炸物。
-
-乘客受訪時表示，他們在降落後20分鐘內被引導下機，而且很快就透過新聞知道這是不可信的炸彈威脅，因此並沒有感到過度驚慌。
-
-標籤：搜索、班機、威脅、炸彈
-
-
----
-### 權喜原確定告別小龍女　味全龍官方證實離隊 - 娛樂
-
-*2026-12-30 10:30｜華視新聞網*
-
-權喜原確定告別小龍女 味全龍官方證實離隊
-
-權喜原以怪物新人之姿加入小龍女，可愛的外型加上討喜的個性，迅速累積人氣，不過味全龍正式宣布，權喜原將於合約期滿後離開團隊。
-
-她在去年5月加盟味全龍，與李多慧、金娜妍並列「韓籍三本柱」，憑藉亮眼外型與活潑風格受到球迷喜愛,今年才陪伴味全龍奪下總冠軍。韓媒曾以「啦啦隊界張員瑛」形容她，跨國發展累積不少粉絲。就在官方宣布她離隊的同一天，韓國媒體公布，她在12月第4週StarTrend啦啦隊類的人氣投票中拿下第一，耶誕節當天的單日投票也奪冠，人氣持續攀升，
-
-標籤：啦啦隊、味全龍、離隊、權喜原
-
-
----
-### 泰山逆子酒後施暴！　痛毆84歲老父「頭部凹陷」今晨不治 - 社會
-
-*2026-12-30 10:00｜華視新聞網*
-
-泰山逆子酒後施暴！ 痛毆84歲老父「頭部凹陷」今晨不治
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdc%2F25%2Fd8%2F88%2Fdc25d8883999f0ca2713553b3e468d71.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
-
-新北市泰山區昨(29)日發生家暴命案，47歲吳姓男子疑似酒後與84歲父親發生爭執，情緒失控徒手毆打吳父頭部、面部及胸部，吳父重傷一度失去呼吸心跳，送醫後雖救回但仍因傷重於今(30)日凌晨不治。據了解，吳男被捕時仍帶著渾身酒意，並否認犯行。警方依依涉嫌殺害、傷害直系血親尊親屬等罪嫌，偵詢後移送新北地檢署偵辦，建請檢方預防性羈押、監護處分。
-
-事發在29日上午11時許，泰山區民生路一處公寓4樓，47歲吳男疑似飲酒後與84歲父親發生爭執，情緒失控徒手毆打吳父頭部、面部及胸部，造成吳父頭部凹陷血腫、臉部及胸部多處挫傷；81歲吳母勸架時也被兒子推倒在地，致右手骨折。
-
-救護人員獲報到場，緊急將2人送往輔大醫院救治，吳男則已逃離現場。吳父送醫一度OHCA（失去呼吸心跳），急救後雖恢復生命跡象，轉入加護病房急救未脫險，不幸於今日凌晨0時25分宣告不治。
-
-而案發後警方在吳男住家處埋伏，吳男在下午2時23分許返家，隨即遭警方壓制逮捕歸案，吳男落網時仍帶著醉意，並否認犯行。據了解，吳男有多次家暴、刑案前科，家防中心早在2020年及2022年就曾接獲老夫妻遭同住兒子不當對待的通報。
-
-警方表示，經偵詢後將依規定報請檢察依殺害直系血親尊親屬、傷害直系血親尊親屬罪嫌，移請新北地檢署偵辦，並將建請檢察官依刑事訴訟法第101條之1精神障礙之預防性羈押，並建議實施監護處分。警方也將依職權聲請保護令，另執行犯罪被害關懷協助案件通報。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fda%2F43%2F06%2F2a%2Fda43062a4b9df5e2a25bd2cee1667967.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115652.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117307.jpg&q=75"></div>
-
-標籤：毆打、家暴、父子、新北
-
-
----
-### 鼎泰豐「豆苗蝦仁」680元　網友結帳自嘲財富自由 - 綜合
-
-*2026-12-30 09:50｜華視新聞網*
-
-鼎泰豐「豆苗蝦仁」680元 網友結帳自嘲財富自由
-
-鼎泰豐菜價又成討論焦點，有女網友分享點了1盤「冬季限定」的豆苗蝦仁，結帳金額竟高達680元。
-
-女網友忍不住自嘲「活了快40年以來吃過最貴的一盤菜」，直呼當天彷彿財富自由，明天開始要啃饅頭度日。貼文短短1天便吸引超過46萬次瀏覽與超過6250次按讚，引發大批網友高度關注與熱烈討論，也有網友發現豆苗蝦仁過去1盤是620元，跟去年相比漲價了60元。
-
-標籤：菜價、鼎泰豐、豆苗
-
-
----
 ### 印度喜馬拉雅區嚴重積雪　數百人受困.當局急撤離 - 國際
 
 *2026-12-29 21:50｜華視新聞網*
@@ -126,7 +54,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116331.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff4%2F60%2F36%2F9b%2Ff460369b826fe2ab4a5c2edd9cfbd00c.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff4%2F60%2F36%2F9b%2Ff460369b826fe2ab4a5c2edd9cfbd00c.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111929.jpg&q=75"></div>
 
@@ -160,7 +88,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610273094360.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116070.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116070.jpg&q=75"></div>
 
 標籤：台北市、國民黨、蔣萬安、市政、詹為元
 
@@ -186,7 +114,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115358.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112957.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112957.jpg&q=75"></div>
 
 標籤：阿拉伯聯合大公國、足球、杜拜、C羅、姆巴佩
 
@@ -250,7 +178,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117173.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117171.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117171.jpg&q=75"></div>
 
 標籤：汽車旅館、集資、出售
 
@@ -272,7 +200,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 肇事的陳姓婦人向警方供稱，是因車輛機械故障才會釀禍，不過警方初步調查懷疑，駕駛可能是因倒車時不慎擦撞後方車輛，一時緊張誤踩油門，才釀成憾事。詳細肇事原因、責任歸屬，仍待進一步調查釐清。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116953.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116953.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293116889.jpg&q=75"></div>
 
@@ -330,7 +258,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117186.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117175.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117175.jpg&q=1"></div>
 
 標籤：小吃店、高雄、湯品
 
@@ -354,7 +282,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 非當事燒肉餐廳業者程小姐說：「人工的話其實就更，更麻煩一些，因為現在很多餐飲，包含我們，有時候也都是長期都會缺人，那這個的話，就要自己去手刷然後泡東西，這個時間上面，其實是很浪費時間的。」餐飲業人力荒未解，原物料成本節節攀升，業者想方設法在保持營運，與兼顧實惠中取得平衡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117175.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117175.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117174.jpg&q=75"></div>
 
@@ -364,67 +292,75 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 
 ---
-### 跨年倒數！賞台北101煙火新視角　蔣萬安推薦觀賞點曝光 - 生活
+### 美「邊疆航空」班機收炸彈威脅　搜索未發現爆炸物 - 國際
 
-*2026-12-30 09:35｜華視新聞網*
+*2026-12-30 10:30｜華視新聞網*
 
-跨年倒數！賞台北101煙火新視角 蔣萬安推薦觀賞點曝光
+美「邊疆航空」班機收炸彈威脅 搜索未發現爆炸物
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7a%2F6d%2F0f%2Fc2%2F7a6d0fc2380af21c1b45ad9d690516ba.webp&q=75"></div><p align="center"><em>(圖/翻攝自 蔣萬安臉書)</em></p>
+美國「邊疆航空」公司，29日從底特律飛往紐約的編號2652班機，機組人員在飛行途中收到炸彈威脅，所幸只是虛驚一場。
 
-再過兩天就要進入2027年，台北101跨年煙火每年都吸引滿滿人潮，而台北市長蔣萬安也分享私藏地點，除了到「臺北最High新年城」跨年晚會現場一起倒數，也可以從河濱水岸、山林步道到公園，從不同角度欣賞煙火，迎接新的一年！
+綜合美媒報導，官員收到通報後認為炸彈威脅可信度不高，但執法單位仍預先部署。之後飛機降落在拉瓜地亞機場，停靠在遠離航廈的區域，機上乘客隨後下機被送往航廈，執法人員則登機進行全面安全檢查，最終並未發現任何爆炸物。
 
-在河濱水岸部分，蔣萬安推薦民權大橋「天際之眼」景觀橋，串聯觀山河濱公園與彩虹河濱公園，除了遠眺城市天際線，也能欣賞基隆河水岸及橋梁夜景。
+乘客受訪時表示，他們在降落後20分鐘內被引導下機，而且很快就透過新聞知道這是不可信的炸彈威脅，因此並沒有感到過度驚慌。
 
-山林步道則有多個選擇，包括知名的「象山攝手平台」，今年改建為無邊際平台，視野更加開闊，將於12月31日中午起開放，是近距離欣賞煙火的熱門景點。還有「九五峰平台」，位於南港山系最高點旁，海拔約375公尺，可俯瞰大臺北盆地。
-
-「豹山峰平台」則是四獸山中相對容易抵達的觀景點，適合欣賞夕陽、城市夜景及跨年煙火。「虎山峰平台」正對信義區，除了臺北101，還能遠眺內湖山巒。「老地方觀機平台」位於劍潭山親山步道，除了城市夜景，還能觀賞松山機場飛機起降。
-
-另外還有「森林方舟觀景平台」船形觀景平台擁有270度開闊視野，圓山大飯店及基隆河夜景盡收眼底。「碧山露營場空中廊道」則可以沿著S型空中廊道，從內湖山林間遠眺城市夜景。
-
-若不想跑太遠，台北市也有許多城市公園是跨年賞煙火絕佳地點，包括福州山公園、惠安公園、景勤一號公園、永春崗公園、象山公園、永春陂濕地公園。
-
-蔣萬安也提醒，煙火觀賞視野可能受到天候影響，出發前請留意最新天氣資訊，跨年夜也請多利用大眾運輸工具。若前往山區，務必做好保暖、備妥照明設備，留意腳下安全，也別忘了隨手帶走垃圾，共同維護環境！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd8%2Ffc%2Fc6%2F19%2Fd8fcc6198bfea86d2f504e2c95d6483d.webp&q=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/cd/58/a2/f7/cd58a2f78ccde03218505ad47da4e464.webp"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117303.jpg&q=75"></div>
-
-標籤：煙火、跨年、台北101、蔣萬安、觀賞點
+標籤：搜索、班機、威脅、炸彈
 
 
 ---
-### 陳學聖稱「2028願意禮讓」　盧秀燕：不代表我意見 - 政治
+### 權喜原確定告別小龍女　味全龍官方證實離隊 - 娛樂
 
-*2026-12-30 09:20｜華視新聞網*
+*2026-12-30 10:30｜華視新聞網*
 
-陳學聖稱「2028願意禮讓」 盧秀燕：不代表我意見
+權喜原確定告別小龍女 味全龍官方證實離隊
 
-台中市前市長盧秀燕，卸任之後啟動「聽台灣之旅」，被視為角逐2028年總統大選的起手式。不過國民黨前立委、台中市工商發展投資策進會總幹事「陳學聖」，昨(28)日表示，若立法院長韓國瑜或新北市前市長侯友宜更具競爭力，盧秀燕也有「禮讓的心」。但這番話，隨即遭盧秀燕切割，直言「他的意見，不代表我的意見」！
+權喜原以怪物新人之姿加入小龍女，可愛的外型加上討喜的個性，迅速累積人氣，不過味全龍正式宣布，權喜原將於合約期滿後離開團隊。
 
-國民黨立委賴士葆分析，盧秀燕的回應、有別於過去的圓融作風，就是在告訴國人「我要選總統」，從近期的動作上來看，也已經在選了。而盧秀燕最近還拋出議題，喊出國民黨在2028年總統大選時，應該再次提出「反廢死」公投，隨後民眾黨立法院黨團也表態支持。民進黨團則認為，這是過度的政治語言，台灣沒有廢死，藍白要用公投去否決一件「不存在」的事情很奇怪。
+她在去年5月加盟味全龍，與李多慧、金娜妍並列「韓籍三本柱」，憑藉亮眼外型與活潑風格受到球迷喜愛,今年才陪伴味全龍奪下總冠軍。韓媒曾以「啦啦隊界張員瑛」形容她，跨國發展累積不少粉絲。就在官方宣布她離隊的同一天，韓國媒體公布，她在12月第4週StarTrend啦啦隊類的人氣投票中拿下第一，耶誕節當天的單日投票也奪冠，人氣持續攀升，
 
-回到執政八年的台中，發放光榮台灣明信片，台中市前市長盧秀燕，卸任後動作頻頻，外界也好奇，盧秀燕是否在積極備戰2028總統大選，但國民黨前立委陳學聖的這一席話，陳學聖說：「若國民黨有比盧秀燕更強的人選，她願意讓賢。」
+標籤：啦啦隊、味全龍、離隊、權喜原
 
-盧秀燕說：「兩人是朋友，但他的意見不代表我的意見。」陳學聖今年一月，就任台中市工策會總幹事，當時還說，是應市長盧秀燕邀請，現在這個「讓賢說」一出，被盧秀燕火速切割。
 
-國民黨立委賴士葆分析，這似乎透露盧秀燕動向，國民黨立委賴士葆說：「盧的這次回應有別於過往圓融作風，是在告訴國人「我要選總統」，從近期動作來看，她已經在選了。」
+---
+### 泰山逆子酒後施暴！　痛毆84歲老父「頭部凹陷」今晨不治 - 社會
 
-不過盧秀燕這場活動，身旁的立委們也引起話題，國民黨台中區域立委跟緊緊，不過唯獨缺了立法院副院長江啟臣，這讓外界解讀是不是力挺立法院長韓國瑜。
+*2026-12-30 10:00｜華視新聞網*
 
-進一步來看國民黨，目前檯面上被討論的總統人選，除了盧秀燕韓國瑜外，還有新北市前市長侯友宜，前立法院長王金平先前還說，侯友宜輔選李四川有功近期聲量大漲，稱讚侯友宜是國民黨的大太陽，黨內如果呈現多個太陽，是否又為後續整合增添困難？
+泰山逆子酒後施暴！ 痛毆84歲老父「頭部凹陷」今晨不治
 
-目前國民黨的共主是誰，還沒定案，但盧秀燕近期確實動作頻頻，還喊話國民黨2028年總統大選時應再推出「反廢死」公投。而這也獲得民眾黨團支持！
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdc%2F25%2Fd8%2F88%2Fdc25d8883999f0ca2713553b3e468d71.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
 
-從展開「聽台灣之旅」，到喊話藍營2028年推反廢死公投，盧秀燕卸任後展現企圖心，但藍營內部如何凝聚共識，以及藍白將如何協商，都還有得談。
+新北市泰山區昨(29)日發生家暴命案，47歲吳姓男子疑似酒後與84歲父親發生爭執，情緒失控徒手毆打吳父頭部、面部及胸部，吳父重傷一度失去呼吸心跳，送醫後雖救回但仍因傷重於今(30)日凌晨不治。據了解，吳男被捕時仍帶著渾身酒意，並否認犯行。警方依依涉嫌殺害、傷害直系血親尊親屬等罪嫌，偵詢後移送新北地檢署偵辦，建請檢方預防性羈押、監護處分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117207.jpg&q=75"></div>
+事發在29日上午11時許，泰山區民生路一處公寓4樓，47歲吳男疑似飲酒後與84歲父親發生爭執，情緒失控徒手毆打吳父頭部、面部及胸部，造成吳父頭部凹陷血腫、臉部及胸部多處挫傷；81歲吳母勸架時也被兒子推倒在地，致右手骨折。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116808.jpg&q=75"></div>
+救護人員獲報到場，緊急將2人送往輔大醫院救治，吳男則已逃離現場。吳父送醫一度OHCA（失去呼吸心跳），急救後雖恢復生命跡象，轉入加護病房急救未脫險，不幸於今日凌晨0時25分宣告不治。
 
-標籤：國民黨、盧秀燕、陳學聖、切割
+而案發後警方在吳男住家處埋伏，吳男在下午2時23分許返家，隨即遭警方壓制逮捕歸案，吳男落網時仍帶著醉意，並否認犯行。據了解，吳男有多次家暴、刑案前科，家防中心早在2020年及2022年就曾接獲老夫妻遭同住兒子不當對待的通報。
+
+警方表示，經偵詢後將依規定報請檢察依殺害直系血親尊親屬、傷害直系血親尊親屬罪嫌，移請新北地檢署偵辦，並將建請檢察官依刑事訴訟法第101條之1精神障礙之預防性羈押，並建議實施監護處分。警方也將依職權聲請保護令，另執行犯罪被害關懷協助案件通報。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fda%2F43%2F06%2F2a%2Fda43062a4b9df5e2a25bd2cee1667967.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115652.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117307.jpg&q=75"></div>
+
+標籤：毆打、家暴、父子、新北
+
+
+---
+### 鼎泰豐「豆苗蝦仁」680元　網友結帳自嘲財富自由 - 綜合
+
+*2026-12-30 09:50｜華視新聞網*
+
+鼎泰豐「豆苗蝦仁」680元 網友結帳自嘲財富自由
+
+鼎泰豐菜價又成討論焦點，有女網友分享點了1盤「冬季限定」的豆苗蝦仁，結帳金額竟高達680元。
+
+女網友忍不住自嘲「活了快40年以來吃過最貴的一盤菜」，直呼當天彷彿財富自由，明天開始要啃饅頭度日。貼文短短1天便吸引超過46萬次瀏覽與超過6250次按讚，引發大批網友高度關注與熱烈討論，也有網友發現豆苗蝦仁過去1盤是620元，跟去年相比漲價了60元。
+
+標籤：菜價、鼎泰豐、豆苗
 
 
 ---
@@ -464,9 +400,41 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117287.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117288.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117288.jpg&q=75"></div>
 
 標籤：玻尿酸、醫美
+
+
+---
+### 跨年倒數！賞台北101煙火新視角　蔣萬安推薦觀賞點曝光 - 生活
+
+*2026-12-30 09:35｜華視新聞網*
+
+跨年倒數！賞台北101煙火新視角 蔣萬安推薦觀賞點曝光
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/7a/6d/0f/c2/7a6d0fc2380af21c1b45ad9d690516ba.webp"></div><p align="center"><em>(圖/翻攝自 蔣萬安臉書)</em></p>
+
+再過兩天就要進入2027年，台北101跨年煙火每年都吸引滿滿人潮，而台北市長蔣萬安也分享私藏地點，除了到「臺北最High新年城」跨年晚會現場一起倒數，也可以從河濱水岸、山林步道到公園，從不同角度欣賞煙火，迎接新的一年！
+
+在河濱水岸部分，蔣萬安推薦民權大橋「天際之眼」景觀橋，串聯觀山河濱公園與彩虹河濱公園，除了遠眺城市天際線，也能欣賞基隆河水岸及橋梁夜景。
+
+山林步道則有多個選擇，包括知名的「象山攝手平台」，今年改建為無邊際平台，視野更加開闊，將於12月31日中午起開放，是近距離欣賞煙火的熱門景點。還有「九五峰平台」，位於南港山系最高點旁，海拔約375公尺，可俯瞰大臺北盆地。
+
+「豹山峰平台」則是四獸山中相對容易抵達的觀景點，適合欣賞夕陽、城市夜景及跨年煙火。「虎山峰平台」正對信義區，除了臺北101，還能遠眺內湖山巒。「老地方觀機平台」位於劍潭山親山步道，除了城市夜景，還能觀賞松山機場飛機起降。
+
+另外還有「森林方舟觀景平台」船形觀景平台擁有270度開闊視野，圓山大飯店及基隆河夜景盡收眼底。「碧山露營場空中廊道」則可以沿著S型空中廊道，從內湖山林間遠眺城市夜景。
+
+若不想跑太遠，台北市也有許多城市公園是跨年賞煙火絕佳地點，包括福州山公園、惠安公園、景勤一號公園、永春崗公園、象山公園、永春陂濕地公園。
+
+蔣萬安也提醒，煙火觀賞視野可能受到天候影響，出發前請留意最新天氣資訊，跨年夜也請多利用大眾運輸工具。若前往山區，務必做好保暖、備妥照明設備，留意腳下安全，也別忘了隨手帶走垃圾，共同維護環境！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd8%2Ffc%2Fc6%2F19%2Fd8fcc6198bfea86d2f504e2c95d6483d.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fcd%2F58%2Fa2%2Ff7%2Fcd58a2f78ccde03218505ad47da4e464.webp&q=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612293117303.jpg"></div>
+
+標籤：煙火、跨年、台北101、蔣萬安、觀賞點
 
 
 ---
@@ -530,7 +498,7 @@ C羅表示，千球里程碑比他第一次拿下歐冠冠軍、金球獎還重�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117171.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612293117171.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 

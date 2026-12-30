@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-30T01:59:46+00:00</updated>
+  <updated>2026-12-30T02:37:31+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,13 +11,43 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/wnbl-not-affected-by-recent-refereeing-controversies/107545324</id>
+    <title>WNBL insists it is not affected by recent refereeing controversies</title>
+    <updated>2026-12-30T02:37:31+00:00</updated>
+    <content type="html"><![CDATA[<p>A WNBL bigwig believes the league's branding has not been affected by renewed uproar over officiating, urging club personnel to approach him on how they can improve the game.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/wnbl-not-affected-by-recent-refereeing-controversies/107545324"/>
+    <summary>A WNBL bigwig believes the league's branding has not been affected by renewed uproar over officiating, urging club personnel to approach him on how they can improve the game.</summary>
+    <category term="Basketball"/>
+    <category term="Sport"/>
+    <published>2026-12-30T02:37:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/janus-electric-grounds-trucks-after-charging-station-fire/107544694</id>
+    <title>EV company urges customers to ground trucks after charging station fire</title>
+    <updated>2026-12-30T02:27:31+00:00</updated>
+    <author>
+      <name>Alex Turner-Cohen</name>
+    </author>
+    <content type="html"><![CDATA[<p>Janus Electric customers are being asked to stop operating or charging their trucks after a fire, thought to be caused by a faulty battery pack,  broke out at a charging station.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/janus-electric-grounds-trucks-after-charging-station-fire/107544694"/>
+    <summary>Janus Electric customers are being asked to stop operating or charging their trucks after a fire, thought to be caused by a faulty battery pack,  broke out at a charging station.</summary>
+    <category term="Electric Vehicles"/>
+    <category term="Industrial Fires"/>
+    <published>2026-12-30T02:27:31+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-30/family-rescued-after-kayaks-capsize-on-rough-waters/107544840</id>
-    <title>Family rescued after kayaks capsize in rough waters</title>
+    <title>Family rescued after kayaks capsize off Yorke Peninsula</title>
     <updated>2026-12-30T01:59:46+00:00</updated>
-    <content type="html"><![CDATA[<p>A family of four has been rescued by police after drifting kilometres out to sea on Tuesday, with a local boatie describing how rough conditions hampered efforts to help.
+    <author>
+      <name>Matthew Ward Agius</name>
+    </author>
+    <content type="html"><![CDATA[<p>A family of four has been rescued by police after drifting kilometres out to sea yesterday, with a local boatie describing how rough conditions hampered efforts to help.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-30/family-rescued-after-kayaks-capsize-on-rough-waters/107544840"/>
-    <summary>A family of four has been rescued by police after drifting kilometres out to sea on Tuesday, with a local boatie describing how rough conditions hampered efforts to help.</summary>
+    <summary>A family of four has been rescued by police after drifting kilometres out to sea yesterday, with a local boatie describing how rough conditions hampered efforts to help.</summary>
     <category term="Marine Incidents"/>
     <category term="Police"/>
     <category term="Safety"/>
@@ -99,15 +129,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/australia-vs-new-zealand-boxing-day-test-live-updates-day-five/107543468</id>
-    <title>Live: Australia clings on until lunch as New Zealand presses for series win</title>
+    <title>Live: Rain stops play with New Zealand pushing for series win</title>
     <updated>2026-12-29T22:31:36+00:00</updated>
     <author>
       <name>Andrew McGarry and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>The Black Caps claim big wickets of Steve Smith and Alex Carey but the hosts hang on till lunch as NZ eyes a first series win in Australia since 1986. Follow live.
+    <content type="html"><![CDATA[<p>Just a single over is bowled in the second session before rain pauses play, with Australia hanging on despite losing the big wickets of Steve Smith and Alex Carey. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-30/australia-vs-new-zealand-boxing-day-test-live-updates-day-five/107543468"/>
-    <summary>The Black Caps claim big wickets of Steve Smith and Alex Carey but the hosts hang on till lunch as NZ eyes a first series win in Australia since 1986. Follow live.</summary>
+    <summary>Just a single over is bowled in the second session before rain pauses play, with Australia hanging on despite losing the big wickets of Steve Smith and Alex Carey. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-29T22:31:36+00:00</published>
@@ -337,35 +367,5 @@
     <category term="Environmental Management"/>
     <category term="Oceans"/>
     <published>2026-12-29T19:11:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/west-bengal-coal-mine-disaster-operator-ignored-warnings-india/104104838</id>
-    <title>Mine worker says safety warnings ignored before deadly explosion</title>
-    <updated>2026-12-29T18:55:54+00:00</updated>
-    <author>
-      <name>Rachel Clayton</name>
-    </author>
-    <content type="html"><![CDATA[<p>A mine operator repeatedly ignored warnings about hazardous conditions before a deadly explosion, workers say.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/west-bengal-coal-mine-disaster-operator-ignored-warnings-india/104104838"/>
-    <summary>A mine operator repeatedly ignored warnings about hazardous conditions before a deadly explosion, workers say.</summary>
-    <category term="Mining Accidents and Incidents"/>
-    <category term="Disasters and Hazards"/>
-    <published>2026-12-29T18:55:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/how-a-campaign-was-built-for-us-action-in-cuba/107542806</id>
-    <title>Minutes after Trump gave the order, US planes descended on Cuba</title>
-    <updated>2026-12-29T18:51:54+00:00</updated>
-    <author>
-      <name>Lachlan Bennett and Lucia Stein</name>
-    </author>
-    <content type="html"><![CDATA[<p>The US's military action against Cuba, its most significant in decades, began in January, with an attack on an entirely different country.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/how-a-campaign-was-built-for-us-action-in-cuba/107542806"/>
-    <summary>The US's military action against Cuba, its most significant in decades, began in January, with an attack on an entirely different country.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <category term="World Politics"/>
-    <published>2026-12-29T18:51:54+00:00</published>
   </entry>
 </feed>

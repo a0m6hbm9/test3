@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://world.kbs.co.kr/chinese/index.htm</id>
   <title>KBS World 韓國廣播公司中文新聞</title>
-  <updated>2026-12-30T10:24:05+00:00</updated>
+  <updated>2026-12-30T10:55:44+00:00</updated>
   <author>
     <name>KBS World 韓國廣播公司中文新聞</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fworld.kbs.co.kr.ico</icon>
   <subtitle>KBS World 韓國廣播公司中文新聞 自動轉載 ─ 授權：版權屬韓國廣播公司（KBS）及公眾</subtitle>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91701]]></id>
+    <title>韩国30多岁女性就业率近10年上升逾15个百分点</title>
+    <updated>2026-12-30T10:55:44+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：过去10年间，韩国30多岁女性的就业率上升超过15个百分点，女性在生育和育儿阶段就业率大幅下降的“M型曲线”现象有所缓解。此外，韩国男女工资差距也在逐步缩小，但女性时薪仍仅相当于男性的72%。根据韩国性平等家族部和雇佣劳动部30日联合发布的《2026 ...
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91701"/>
+    <summary>韩国国际广播电台报道：过去10年间，韩国30多岁女性的就业率上升超过15个百分点，女性在生育和育儿阶段就业率大幅下降的“M型曲线”现象有所缓解。此外，韩国男女工资差距也在逐步缩小，但女性时薪仍仅相当于男性的72%。根据韩国性平等家族部和雇佣劳动部30日联合发布的《2026 ...</summary>
+    <published>2026-12-30T10:55:44+00:00</published>
+  </entry>
   <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91700]]></id>
     <title>韩国65所高校通过谴责弹劾大法院院长决议 全国高校总学生会31日商讨后续应对措施</title>
@@ -99,16 +109,6 @@
     <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91692"/>
     <summary>韩国国际广播电台报道：在12·29务安机场济州航空空难发生两周年之际，12·29务安机场济州航空客机空难遗属协议会和市民对策委员会于上午9时3分（空难发生的时间）在务安机场客运航站楼二楼举行了悼念仪式。 遗属协议会表示，空难发生两年后，事故真相仍未查明，也没有任何责任人受到处罚。 ...</summary>
     <published>2026-12-29T13:50:20+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91691]]></id>
-    <title>韩国国会举行今年最后一次全体会议 审议“日落法案”和《派遣延长动议案》</title>
-    <updated>2026-12-29T13:29:22+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国国会29日召开今年最后一次全体会议，将审议8项“日落法案”（期限届满后失效的法律）和青海部队、阿克部队等《派遣延长动议案》。 最大在野党国民力量党已决定不对《派遣延长动议案》进行冗长辩论（通过无限制延长辩论妨碍合法议事进行），但表示将对日落法案展开冗长辩 ...
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91691"/>
-    <summary>韩国国际广播电台报道：韩国国会29日召开今年最后一次全体会议，将审议8项“日落法案”（期限届满后失效的法律）和青海部队、阿克部队等《派遣延长动议案》。 最大在野党国民力量党已决定不对《派遣延长动议案》进行冗长辩论（通过无限制延长辩论妨碍合法议事进行），但表示将对日落法案展开冗长辩 ...</summary>
-    <published>2026-12-29T13:29:22+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91652]]></id>
