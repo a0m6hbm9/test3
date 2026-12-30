@@ -2,7 +2,7 @@
 
 *2026-12-30 13:41｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAG6X8J7j97McMHg_5m0BzkM/231.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAG6X8J7j97McMHg_5m0BzkM%2F231.jpg.webp&q=75"></div>
 
 越南和美国结束《互惠、公平和均衡贸易协定》（ART）谈判将为双边经济关系注入新动力，也为两国扩大贸易投资合作、加强供应链对接创造了更多机遇。
 
@@ -56,7 +56,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-30 11:07｜更新：2026-12-30 12:26｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiDad_q26UvTS8oXIqIoOCvico8TvfzZUE-Vh7go75uag/banh-pia.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiDad_q26UvTS8oXIqIoOCvico8TvfzZUE-Vh7go75uag%2Fbanh-pia.jpg.webp&q=75"></div>
 
 据越通社报道，为弘扬、保护和发挥国家级非物质文化遗产——绿豆榴梿饼传统制作技艺的价值，同时宣传推广京族、高棉族和华族三个民族的饮食文化交融特色，12月29日晚，以“自豪芹苴特色绿豆榴梿饼”为主题的2026年首届芹苴绿豆榴梿饼节在芹苴市安宁乡新华园旅游区正式开幕。
 
@@ -72,7 +72,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-30 11:00｜更新：2026-12-30 12:26｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg0ozWLBcXXoh3KQmR2TuzKC_Ul819HAUEL7YMC8CizfCJX7qrtgwzatrHjfIaCOd48qZI4dlwxC7sEM5_zKsMyrY77tlIHmpASRZF2T8zbvgMww0nVnpimGyImwsIiZfBvRo93VeevWzmtyEtw6MIocgI5vPXUq2KuX3QzhuNq8g/screenshot-2026-08-04-at-16-12-48-tuan-du-lich-ninh-binh-hua-hen-mang-den-cho-du-khach-nhieu-trai-nghiem-thu-vi.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg0ozWLBcXXoh3KQmR2TuzKC_Ul819HAUEL7YMC8CizfCJX7qrtgwzatrHjfIaCOd48qZI4dlwxC7sEM5_zKsMyrY77tlIHmpASRZF2T8zbvgMww0nVnpimGyImwsIiZfBvRo93VeevWzmtyEtw6MIocgI5vPXUq2KuX3QzhuNq8g%2Fscreenshot-2026-08-04-at-16-12-48-tuan-du-lich-ninh-binh-hua-hen-mang-den-cho-du-khach-nhieu-trai-nghiem-thu-vi.png.webp&q=75"></div>
 
 蜿蜒流淌于雄伟石灰岩山脉之间的河流、历经数百万年自然造化而成的神秘洞穴，以及一座拥有1000多年历史的古都遗迹，共同构成了华闾古都对法国游客的独特吸引力。
 
@@ -92,7 +92,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-30 10:55｜更新：2026-12-30 12:26｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi5JPxV6MVgOPgmPQj2fIWmBzED0cGG-tq2vLg7ESDT30Ny4pIYHlOueEC-kI3ezaJtDS4GrDqb3Dky89W9iToe8XG8fCSmVKghKMP9LMzuzQ/potal-kim-ngach-xnk-qua-cac-cua-khau-lang-son-tang-37.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi5JPxV6MVgOPgmPQj2fIWmBzED0cGG-tq2vLg7ESDT30Ny4pIYHlOueEC-kI3ezaJtDS4GrDqb3Dky89W9iToe8XG8fCSmVKghKMP9LMzuzQ%2Fpotal-kim-ngach-xnk-qua-cac-cua-khau-lang-son-tang-37.jpg.webp&q=75"></div>
 
 在进出口活动保持积极增长势头的背景下，口岸经济继续彰显其作为谅山省经济发展引擎的重要作用。
 
@@ -116,7 +116,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-30 10:48｜更新：2026-12-30 12:25｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiO8c38HfTSlyTQERmzx4fqGVnCpsjrKCIGqTyEx8I40ugdIEz53MIm3XxjNDER5iP885hsQNtuTS6rX3UfoPFDFGLOCyRWT_nFiW57fCC0YjqSMGGmzPOw1gJ0-kfpxMoLYLg4HkaCcMjceNYs_3hR/potal-pho-chu-tich-nuoc-du-le-khai-giang-tai-truong-pho-thong-noi-tru-th-va-thcs-chieng-son-son-la.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiO8c38HfTSlyTQERmzx4fqGVnCpsjrKCIGqTyEx8I40ugdIEz53MIm3XxjNDER5iP885hsQNtuTS6rX3UfoPFDFGLOCyRWT_nFiW57fCC0YjqSMGGmzPOw1gJ0-kfpxMoLYLg4HkaCcMjceNYs_3hR%2Fpotal-pho-chu-tich-nuoc-du-le-khai-giang-tai-truong-pho-thong-noi-tru-th-va-thcs-chieng-son-son-la.jpg.webp&q=75"></div>
 
 据越通社报道，12月29日下午，山罗省人民委员会召开会议，总结落实越共中央政治局2025年7月18日发布的在山罗省边境乡投资建设学校的第81-TB/TW号结论通知的情况。
 
@@ -442,7 +442,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 *2026-12-30 10:27｜更新：2026-12-30 10:46｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgiE76Or1M5Cy8cZ6SZYlVt0hUiRYOHEWGd68vkbCM-PAk9zMwP2CPTIaDIcPLyLrUYI3ZlrBDOf7Z3HM3WsFOfYwNUZXnGzJHsmfJB6YqWgx5Dt4tNnmqA5wfvVcmOHW4/potal-quang-ba-san-pham-vung-cao-thuc-day-phat-trien-kinh-te-dia-phuong.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgiE76Or1M5Cy8cZ6SZYlVt0hUiRYOHEWGd68vkbCM-PAk9zMwP2CPTIaDIcPLyLrUYI3ZlrBDOf7Z3HM3WsFOfYwNUZXnGzJHsmfJB6YqWgx5Dt4tNnmqA5wfvVcmOHW4%2Fpotal-quang-ba-san-pham-vung-cao-thuc-day-phat-trien-kinh-te-dia-phuong.jpg.webp&q=75"></div>
 
 据越通社报道，宣光省工贸厅12月29日晚在河江1坊3·26广场举行“2026年宣光省少数民族和山区商品推介会”活动开幕式。
 
@@ -502,7 +502,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 面对确保水文气象信息，以服务于在安江省富国举行的2027年亚太经合组织系列活动的要求，越南水文气象部门正集中提升预报质量、推动观测网络现代化并增强提供专题信息的能力。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHB27tJvPksOK_0ADcWgb8_srLHFrvJHjhR2YJEgI6qoA/apec-convention.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHB27tJvPksOK_0ADcWgb8_srLHFrvJHjhR2YJEgI6qoA%2Fapec-convention.jpg.webp&q=75"></div>
 
 据越通社报道，面对确保水文气象信息，以服务于在安江省富国举行的2027年亚太经合组织（APEC）系列活动的要求，越南水文气象部门正集中提升预报质量、推动观测网络现代化并增强提供专题信息的能力。
 
@@ -528,7 +528,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 *2026-12-29 22:31｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEtBBS1-wvXHoaw_dvck-cMTCDFCt-vVVioSxNA6M6gSA/thevangsua.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEtBBS1-wvXHoaw_dvck-cMTCDFCt-vVVioSxNA6M6gSA%2Fthevangsua.jpg.webp&q=75"></div>
 
 面对毁灭性捕捞导致水产资源面临枯竭的风险，越南宁平省同步实施多项措施，加强捕捞活动管控、严厉打击违法行为并提高民众遵法守法意识，以实现保护水产资源、维护生态平衡及推动可持续渔业发展的目标。
 
@@ -656,7 +656,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 会见中，黎明兴总理对广西经济社会发展成就表示祝贺，相信广西落实好中国党和国家提出的战略定位，早日建成繁荣富裕、美丽和谐的社会主义现代化自治区。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXI-VhQMZ0zTC_9xk_zaxVN/quangtay1.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXI-VhQMZ0zTC_9xk_zaxVN%2Fquangtay1.jpg.avif&q=75"></div>
 
 出席会见的黎明兴总理与越南高级代表团。（图：何清江 摄）
 
@@ -664,7 +664,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 双方共同回顾了近年来合作成果，同时强调广西与越南各地方的合作正处于极其有利的时期，黎明兴总理建议双方努力打造“五个典范”，即落实高层重要共识的典范；基础设施互联互通与跨境经济发展的典范；科技创新合作的典范；人文交流与友好纽带的典范；建设和平、友好、合作、发展边界线的典范。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVDe3qYVtQZ83CV7F_xYV6H/quangtay3.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVDe3qYVtQZ83CV7F_xYV6H%2Fquangtay3.jpg.avif&q=75"></div>
 
 会议现场。（图：何清江 摄）
 
@@ -674,7 +674,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 广西壮族自治区党委书记陈刚重申，广西将继续同越南各部委及地方密切配合、发挥合作与交流机制效能，推动落实高层重要共识。陈刚同志希望推动双方经贸合作可持续发展，尤其是农产品贸易；重申广西愿为扩大进口越南优质农产品创造便利条件，并加强检验检疫合作。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXfIOaVbW7SyM4jKvT4ujr9/quangtay4.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXfIOaVbW7SyM4jKvT4ujr9%2Fquangtay4.jpg.avif&q=75"></div>
 
 越南政府总理黎明兴与广西壮族自治区党委书记陈刚见证河内市与广西签署加强数字化转型合作谅解备忘录。（图：何清江 摄）
 
@@ -690,7 +690,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 应中华人民共和国国务院总理李强邀请，越南社会主义共和国政府总理黎明兴率领越南高级代表团，于12月27日至28日赴中国出席湄公河—澜沧江合作（以下简称“湄澜合作”）第五次领导人会议。这是黎明兴同志就任政府总理后首次出席湄澜合作领导人会议。借此机会，黎明兴总理将代表越南接任2027—2028年湄澜合作共同主席国，与中国共同主持这一机制。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTSKWI-0wFZ9x6hHgiZLp6Ubc8FJgvd_IVxFEAVAKAMTw/thutuong.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTSKWI-0wFZ9x6hHgiZLp6Ubc8FJgvd_IVxFEAVAKAMTw%2Fthutuong.jpg.webp&q=75"></div>
 
 柬埔寨、老挝、缅甸、泰国、中国和越南六个成员国领导人将出席湄澜合作第五次领导人会议。此次会议意义重大，是回顾湄澜合作机制建立和发展10年历程、评估《五年行动计划（2023-2027）》落实情况，并就下一阶段战略方向和合作重点达成一致的契机。
 
@@ -722,7 +722,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 *2026-12-30 09:59｜更新：2026-12-30 13:55｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhYuA9bQiGTZkJDRa-KreKZos7dgYWDMklgMy72UAQ0nA/trieu-tien.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhYuA9bQiGTZkJDRa-KreKZos7dgYWDMklgMy72UAQ0nA%2Ftrieu-tien.jpg.webp&q=75"></div>
 
 12月29日，越南驻朝鲜大使尹庆心在朝鲜外务省驻地与朝鲜外务省副相朴祥吉（Pak Sang Gil）举行会谈。
 
@@ -744,7 +744,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 *2026-12-30 09:08｜更新：2026-12-30 13:54｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhsnEX3Fc_gFPKXkNXDPxFK8J-EiPuD2kk4_qeYTS7rkw/cuba.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhsnEX3Fc_gFPKXkNXDPxFK8J-EiPuD2kk4_qeYTS7rkw%2Fcuba.jpg.webp&q=75"></div>
 
 12月29日，在纽约联合国总部，联合国安理会就前一天美国针对古巴的军事袭击后的古巴局势召开紧急会议。联合国秘书长古特雷斯出席并发言，安理会成员国和许多联合国会员国代表参加。越南常驻联合国代表团团长杜雄越大使出席会议并发言。
 
@@ -768,7 +768,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 澳大利亚驻越南大使吉莉安·伯德表示，于2024年建立的越澳全面战略伙伴关系正在多个领域中取得务实成果，其中行动计划为下一阶段双边合作发挥着引领作用。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIguINw_Q13rT4_TjDhNSLYG4Ba6DKe-gUdr45Mnu6vcqQ/australia.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIguINw_Q13rT4_TjDhNSLYG4Ba6DKe-gUdr45Mnu6vcqQ%2Faustralia.jpg.webp&q=75"></div>
 
 澳大利亚驻越南大使吉莉安·伯德（Gillian Bird）表示，于2024年建立的越澳全面战略伙伴关系正在多个领域中取得务实成果，其中行动计划为下一阶段双边合作发挥着引领作用。
 
@@ -972,7 +972,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 12月28日下午，越南国会主席陈青敏在国会大厦主持会议，就以下文件草案提出意见：关于修改、补充关于批准《2025—2030年国会数字化转型方案》的第1637/NQ-UBTVQH15号决议部分条款的决议草案，关于批准国会数字架构框架（2.0版）的决议草案以及建设和发展服务于国会工作的人工智能（AI）应用研究中心的计划。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUIIDdblIQ4OQdM9p5aODhU5k9JpK8FGQ7i6EElZ8qKcWvrEDznE3EA9ldFr1s-6GV2P3TKiZQMOIVXzLDgVZnCV7bbk7k1968l1q82pEj4HnveQFvxNHryCUVYDBg-18sRQdMv_f7-n_9zzt5RxFvfqgR7Tg0uoXG3nkWirlPzyvg/vnanet-potal-chu-tich-quoc-hoi-tran-thanh-man-chu-tri-cuoc-hop-ve-hoan-thien-khung-kien-truc-so-cua-quoc-hoi.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUIIDdblIQ4OQdM9p5aODhU5k9JpK8FGQ7i6EElZ8qKcWvrEDznE3EA9ldFr1s-6GV2P3TKiZQMOIVXzLDgVZnCV7bbk7k1968l1q82pEj4HnveQFvxNHryCUVYDBg-18sRQdMv_f7-n_9zzt5RxFvfqgR7Tg0uoXG3nkWirlPzyvg%2Fvnanet-potal-chu-tich-quoc-hoi-tran-thanh-man-chu-tri-cuoc-hop-ve-hoan-thien-khung-kien-truc-so-cua-quoc-hoi.jpg.webp&q=75"></div>
 
 据越通社报道，越南国会秘书长、国会办公厅主任黎光孟在会上汇报时表示，第1637/NQ-UBTVQH15号决议实施19个月以来，国会数字化转型有力支撑了立法工作，逐步将数据引入监督及国家重大问题决策中，同时显著改变了服务代表及组织会议的方式。
 
@@ -1504,7 +1504,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 1945年9月23日法国殖民者再次开枪侵略我国后，响应胡伯伯发出的全国抗战号召，秉持抗击外国侵略者的爱国精神，西南部地区军民组织了多场战斗，给敌军造成重大损失。其中，最具代表性的是芹苴寻于（Tầm Vu）大捷。1946年至1948年间接连进行的四次伏击战，不仅使法军的扫荡和补给图谋破产，还标志着革命武装力量的跨越式成长和人民团结的力量。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRS7HWy-_CKCDpJzySrxRQv7-xb5Le2ngLhMLkHB8l01Q/hatien.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRS7HWy-_CKCDpJzySrxRQv7-xb5Le2ngLhMLkHB8l01Q%2Fhatien.jpg.webp&q=75"></div>
 
 1945年底，法军从丐冷战线出发占领丐则，企图打通通往隆美、渭清、迪石和上乌明北部地区的道路。芹苴、迪石的主力部队与新富盛乡游击队坚守阵地，在这条交通要道上不断阻击敌军。掌握敌方运兵运粮机动车队的行动规律后，我军决定在寻于桥头设伏。
 
@@ -1560,7 +1560,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 摆脱德国法西斯的占领后，法国经济遭受重创，政局持续动荡，仅1946年就更换了四任总理。对于巴黎当局而言，重新夺回原有的殖民地体系，尤其是资源丰富的印度支那，被视为恢复经济和重振国际大国地位的关键。在法国国内，殖民主义主战派日益占据上风，直接破坏了枫丹白露会议（1946年7月至9月）后的和平谈判努力。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKJzaGcHqw9hwd3ECYTz6rz5bl8z-NQ__sX6PM5YQThBl/1812kahngchien2.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKJzaGcHqw9hwd3ECYTz6rz5bl8z-NQ__sX6PM5YQThBl%2F1812kahngchien2.jpg.avif&q=75"></div>
 
 1946年7月6日，在法国举行的枫丹白露会议开幕式全景。（图片来源：越南国家档案中心）
 
@@ -1582,7 +1582,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 1946年12月19日20时03分，河内打响了抗战的第一枪。此后，越南军民为保卫首都进行了长达60个昼夜的顽强战斗，初步粉碎了法国殖民主义者“速战速决”的战略，同时在当时的国际媒体和舆论界引起了强烈反响。早在1946年底，法国《人道报》（L'Humanité）等进步报刊以及美联社（AP）、《纽约时报》等西方媒体，就不得不接连报道越南军民面对一支装备先进武器的职业远征军所展现出的超乎想象的激烈抵抗。正是这一顽强战斗的实践，迫使世界认识到，越南是一个不可征服的独立实体，从而逐步打破被围困和孤立的局面，进而于1950年初获得中国、苏联及各人民民主国家的正式外交承认。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKJzaGcHqw9hwd3ECYTz6rz5iRjP_po2cHEMd6ivYThAE/1812khangchien3.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKJzaGcHqw9hwd3ECYTz6rz5iRjP_po2cHEMd6ivYThAE%2F1812khangchien3.jpg.avif&q=75"></div>
 
 法国及其他西方国家报刊对1946年底越南军民战斗情况的报道。（资料图片）
 
@@ -1600,7 +1600,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 1946年12月19日，越南全国范围内爆发了抗击法国殖民侵略者的战争，开启了保卫民族独立的长期抗战。奋起保卫祖国的决心背后，不仅有党和政府的意志，还有广大人民群众团结起来的力量。这一力量是在越盟阵线、各救国会以及后来的越南国民联合会（简称越联会）动员、团结和组织爱国力量的过程中逐步形成并得到巩固的。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqhn7GNt0-hwOiIAi7tADAZQ5Jr1bWFxcwEKD-Lo6D6Y6vHqT9pmbvjBd0hG2YbIo0xGs9TtPuR-3ntdsQ36cKDSPjOnuAZ5AEqJAGTcIdH9vGNobyw_ffSbDLqTh8WcFyX1-Hsfjs9U_TL5y_7406ZKW_sMV9Z9xNXITa6Kjja1qLO3YGFgzJJYDMu9lAENJw/vnanet-potal-80-nam-ngay-toan-quoc-khang-chien-19121946-19122026-tu-khat-vong-doc-lap-hoa-binh-den-khat-vong-phat-trien.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqhn7GNt0-hwOiIAi7tADAZQ5Jr1bWFxcwEKD-Lo6D6Y6vHqT9pmbvjBd0hG2YbIo0xGs9TtPuR-3ntdsQ36cKDSPjOnuAZ5AEqJAGTcIdH9vGNobyw_ffSbDLqTh8WcFyX1-Hsfjs9U_TL5y_7406ZKW_sMV9Z9xNXITa6Kjja1qLO3YGFgzJJYDMu9lAENJw%2Fvnanet-potal-80-nam-ngay-toan-quoc-khang-chien-19121946-19122026-tu-khat-vong-doc-lap-hoa-binh-den-khat-vong-phat-trien.jpg.webp&q=75"></div>
 
 在革命政权尚处于初创阶段、国家面临重重困难的背景下，各阵线组织在扩大全民团结、巩固革命政权的政治和社会基础、动员人民参与国家建设和保卫事业方面发挥了重要作用。
 
@@ -1640,7 +1640,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 此访有助于落实越共十四大确定的对外路线，传播越南作为积极、主动并为湄澜合作作出实质性贡献的成员国形象，发挥越南在湄澜合作中的核心作用，推动合作走深走实、取得实效。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW1jN2hAHEYl2o7n9j93sP37f8MBYn4kLqCpzy0hbR_mu/1-6767.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW1jN2hAHEYl2o7n9j93sP37f8MBYn4kLqCpzy0hbR_mu%2F1-6767.jpg.avif&q=75"></div>
 
 越南政府总理黎明兴。（图片来源：越通社）
 
@@ -1650,7 +1650,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 湄澜合作秉持协商一致、平等、协调配合、互利以及尊重《联合国宪章》和国际法等基本原则，不断发展并取得诸多成就，为各国人民带来实实在在的利益。湄澜合作专项基金于2017年设立，旨在支持各成员国在落实湄澜合作行动计划过程中实施的中小型项目。迄今为止，中国已向该基金出资3亿美元，基金已为各国近1000个项目提供资金支持。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWycMao0f7EOo6y-0YabsFlhegwcJimUq1dyCCZ8PxUGZ/2-628.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWycMao0f7EOo6y-0YabsFlhegwcJimUq1dyCCZ8PxUGZ%2F2-628.jpg.avif&q=75"></div>
 
 （七）司法和执法合作（2025年新增）。
 
@@ -1658,7 +1658,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 2026年，越南主办第二届湄澜水资源合作部长级会议，主题为“促进全流域合作，迈向湄公河—澜沧江流域水资源可持续发展”。会议期间举行了《关于共享湄公河—澜沧江流域水文信息的谅解备忘录》签署仪式，各方同意共享24个重点水文站的实时信息。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW5Xfuw7s0zV4tYqQ9ROqRtwAVgyZUzLOG4OqP72GHkzp/3-2048.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW5Xfuw7s0zV4tYqQ9ROqRtwAVgyZUzLOG4OqP72GHkzp%2F3-2048.jpg.avif&q=75"></div>
 
 2026年11月19日，第二届湄澜水资源合作部长级会议在河内举行。（图片来源：越南政府电子报）
 
@@ -1666,13 +1666,13 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 此次会议将开启合作新阶段，目标是提升合作成效、提升区域联通水平、提升各成员国自强能力等迈入新的合作十年，越南希望巩固和发扬已有成果，同时创新合作思维和方式，推动合作重心从拓展领域切实转向提高质量、落实成效以及产出具体成果的能力。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW_U_dLhWX_bA_5k1ZKjbzwfUZC2kbuWazqdZRQDBH6K_/4-2358.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW_U_dLhWX_bA_5k1ZKjbzwfUZC2kbuWazqdZRQDBH6K_%2F4-2358.jpg.avif&q=75"></div>
 
 2026年11月4日，越共中央政治局委员、外交部长黎怀忠在中国北京举行的湄澜合作第十一次外长会上与各代表团团长合影。（图片来源：越通社）
 
 除具有多边意义外，黎明兴总理此次出访也有助于进一步加强越中关系。2026年以来，两国关系保持良好发展势头，并取得了积极进展。双方继续通过多种灵活形式开展高层交流与接触。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWwLvrHPSC16OPFiXF5vFJVEFU5PczmP3OoGdV12VLcXS/5-1872.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWwLvrHPSC16OPFiXF5vFJVEFU5PczmP3OoGdV12VLcXS%2F5-1872.jpg.avif&q=75"></div>
 
 2026年5月12日，黎明兴总理会见中华人民共和国驻越南特命全权大使何炜。（图片来源：越通社）
 
@@ -1688,7 +1688,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 有关旅游合作方面，2025年，越南接待中国游客528万人次，占入境外国游客总数的25%，中国位居越南客源市场首位。2026年前11个月，越南接待中国游客约482万人次，同比增长12.6%。双方本着加强多边协调与合作的精神，在多边机制框架内保持良好协调与合作。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW089PDQQnPgcs9uXihforh0OiViRFM8MFiMmr0jJdyay/7-6047.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW089PDQQnPgcs9uXihforh0OiViRFM8MFiMmr0jJdyay%2F7-6047.jpg.avif&q=75"></div>
 
 2026年12月25日，嘉莱省在符吉机场迎接一架来自中国深圳的包机，机上载有185名国际游客。（图片来源：越通社）
 
@@ -1720,13 +1720,13 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 在越美关系方面，苏林总书记、国家主席此次开展双边活动取得多项突出成果，为越美关系树立了新的里程碑，为两国关系在新的发展阶段注入了新的动力。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOcYRuF92em0IBOCa-FEUHo/1.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOcYRuF92em0IBOCa-FEUHo%2F1.jpg.avif&q=75"></div>
 
 当地时间2026年12月15日下午（河内时间16日上午），越共中央总书记、国家主席苏林和越南高级代表团圆满结束了应邀赴美出席2026年二十国集团峰会并开展双边活动之行。
 
 越共中央总书记、国家主席苏林率领越南高级代表团出席2026年二十国集团峰会首日各项活动。峰会由美国总统唐纳德·特朗普主持，G20成员国领导人及受邀国家高级领导人出席。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dyA4fZRzbF0ygzb83TOqqHawVCyM2ampECqMBdINzo_BT-F10GW0D8PupzFbzhe7/2.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdyA4fZRzbF0ygzb83TOqqHawVCyM2ampECqMBdINzo_BT-F10GW0D8PupzFbzhe7%2F2.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。（图片来源：越通社）
 
@@ -1738,7 +1738,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 第三，充分发挥二十国集团的潜力和战略地位，在国际层面破解资源、人力资源和技术基础设施方面的瓶颈；引导资本流向高生产率领域，确保知识开放流动，推动构建安全、多元且发展中国家深度参与的新技术供应链，让技术革命为所有国家带来繁荣。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPAdJFZ5lgOarCy97ip89MB/3.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPAdJFZ5lgOarCy97ip89MB%2F3.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林出席2026年二十国集团峰会第一阶段会议。（图片来源：越通社）
 
@@ -1746,7 +1746,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 越共中央总书记、国家主席苏林出席2026年全球技术论坛并发表讲话。该论坛在二十国集团峰会前夕举行，汇聚了世界各国领导人、代表性企业以及学者和科学家，共同探讨人工智能、能源、数字资产以及塑造前沿技术的规则等议题。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPMmmCYngxmma_oN2S2DzEp/4.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPMmmCYngxmma_oN2S2DzEp%2F4.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林在2026年全球技术论坛上发表讲话。（图片来源：越通社）
 
@@ -1756,7 +1756,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 苏林总书记、国家主席提出四大重点合作方向：一是共同研究、设计和开发技术；二是共同投资新的增长基础；三是共同发展以企业为主体的创新生态系统；四是共同培养数字时代的人力资源。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOvCDg1TOIejfCJr9_wV7OW/5.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOvCDg1TOIejfCJr9_wV7OW%2F5.jpg.avif&q=75"></div>
 
 出席2026年全球技术论坛的各位代表。（图片来源：越通社）
 
@@ -1766,7 +1766,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 我们将继续落实越南与美国各地方、各企业之间现有的项目和协议，包括此次签署的协议，推动不仅在经济领域的合作，而且巩固政治互信、推进国际合作，为了两国人民的利益，也为了各地区的和平、合作与发展。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNoso68vWwSL5Rg8uYq_6ih/6.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNoso68vWwSL5Rg8uYq_6ih%2F6.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林见证越美合作文件及商业合同交换仪式。（图片来源：越通社）
 
@@ -1778,7 +1778,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 双方一致同意，今后继续加快细化和有效落实高层协议与共识，增进政治互信，提升各领域合作质量与实效，夯实民意基础，推动两党两国关系不断向纵深发展，取得更加务实、可持续的成果。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOd7HQ8V3dm4PaBInNC8Vv8/7.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOd7HQ8V3dm4PaBInNC8Vv8%2F7.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林与荷兰首相罗布·耶滕举行双边会见。（图片来源：越通社 ）
 
@@ -1786,13 +1786,13 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 在与印度总理纳伦德拉·莫迪交流时，苏林总书记、国家主席强调，越南始终重视并将对印关系置于高度优先地位。双方高度评价近年来两国合作成果，一致同意加强两国经济对接，在纺织服装、制药、机械制造、电子等优势互补领域加强供应链和价值链连接；进一步推动海运互联互通，发挥两国的优势与地缘战略地位。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zMhhoquaeq87bkAtMmvnCSk/8.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zMhhoquaeq87bkAtMmvnCSk%2F8.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林与印度总理纳伦德拉·莫迪举行双边会见。（图片来源：越通社）
 
 在会见新加坡总理黄循财期间，两国领导人重申继续保持双边关系的强劲势头的决心，并同意继续保持两国高层之间的经常性接触，以便及时就推动双边关系的举措深入交换意见，推动越南与新加坡全面战略伙伴关系日益走深走实，成为助力两国在新阶段成功实现各自发展目标的重要动力。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPEKo5PoVYiH1OTKweHaJiQ/9.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPEKo5PoVYiH1OTKweHaJiQ%2F9.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林会见新加坡总理黄循财。（图片来源：越通社）
 
@@ -1800,7 +1800,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 双方一致同意进一步加强在地区和国际场合，特别是东盟和联合国的密切合作和立场协调，巩固和发挥东盟中心作用，建设强大、团结的东盟共同体。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zP-Zsqz2Pf89jqtCIYnfiSJ/10.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zP-Zsqz2Pf89jqtCIYnfiSJ%2F10.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林会见印度尼西亚总统普拉博沃·苏比安托。（图片来源：越通社）
 
@@ -1810,13 +1810,13 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 两位领导人认为，科技是两国合作的重要领域，发展潜力广阔。苏林总书记、国家主席建议加强航空航天、高铁、矿产等领域的科研合作、技术转让和技术自主能力建设，同时及时解决合作项目推进过程中遇到的困难，确保项目顺利实施。苏林总书记、国家主席对法国议会批准《越南与欧盟投资保护协定》（EVIPA）表示欢迎，认为这将为越南、法国及欧盟企业深化投资合作创造更多机遇。双方还同意继续有效落实《越南与欧盟自由贸易协定》（EVFTA）。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPCxtS27OHpRqiMdi8PBT0p/11.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPCxtS27OHpRqiMdi8PBT0p%2F11.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林会见法国总统埃马纽埃尔·马克龙。（图片来源：越通社）
 
 在与意大利总理焦尔吉娅·梅洛尼交谈时，苏林总书记、国家主席强调，意大利是越南在欧盟头等重要伙伴，希望在所有渠道进一步加强越意战略伙伴关系。梅洛尼总理表示希望在适当时候早日访问越南。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zN7nDvB0DJiYuC0CWm6nroL/12.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zN7nDvB0DJiYuC0CWm6nroL%2F12.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林会见意大利总理焦尔吉娅·梅洛尼。（图片来源：越通社）
 
@@ -1824,13 +1824,13 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 在会见乌兹别克斯坦总统沙夫卡特·米尔济约耶夫时，苏林总书记、国家主席表示，越方一直重视对乌兹别克斯坦的各领域传统友好合作关系，始终铭记乌兹别克斯坦对越南的宝贵支持。沙夫卡特·米尔济约耶夫总统对越南革新40年来取得显著成就深感佩服，希望借鉴和研究越南发展经验。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNtAaV76QBFxU4Ze0LBTMcw/13.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNtAaV76QBFxU4Ze0LBTMcw%2F13.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席会见乌兹别克斯坦总统沙夫卡特·米尔济约耶夫。（图片来源：越通社）
 
 双方一致同意加强各级别、各渠道交往；通过有关政策、法律、市场情况与需求以及各自国家潜在出口产品清单的沟通与交流，为两国企业在各自市场上寻求商机创造便利条件，让双边贸易额与两国关系水平相称；推进艺术、体育代表团交流、旅游合作和民间交往等活动。越南愿意为力推乌兹别克斯坦与东南亚各国合作搭建桥梁；双方继续在国际和地区舞台上密切协调、相互支持。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOc2qTVnsoZ_EekSWIzptcO/14.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOc2qTVnsoZ_EekSWIzptcO%2F14.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席会见威廉·鲁托总统。(图片来源：越通社)
 
@@ -1842,7 +1842,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 在与俄罗斯外长谢尔盖·拉夫罗夫交谈时，苏林总书记、国家主席高度评价双方在不断推动越俄全面战略伙伴关系方面所取得的成果。谢尔盖·拉夫罗夫外长表示，越南始终是俄罗斯在亚太地区政策中的可靠伙伴和优先方向。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zN2am-zIOusD5zRqaMWrR19/15.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zN2am-zIOusD5zRqaMWrR19%2F15.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席出席在2026年二十国集团领导人峰会第一阶段会议。（图片来源：越通社）
 
@@ -1850,7 +1850,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 美国总统唐纳德·特朗普在签署仪式上对媒体发表讲话时表示，很高兴接待苏林总书记、国家主席，高度评价苏林总书记、国家主席的领导，并强调两国领导人之间的相互理解。特朗普总统指出，越南是美国第七大贸易伙伴，两国经贸关系为两国人民带来了巨大利益。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPY7U0L4Q24wp2riaRbFZeQ/16.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPY7U0L4Q24wp2riaRbFZeQ%2F16.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普及各位代表合影。（图片来源：越通社）
 
@@ -1862,7 +1862,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 值此之际，越共中央总书记、国家主席苏林诚挚邀请美国总统唐纳德·特朗普对越南进行国事访问并出席2027年亚太经合组织（APEC）领导人会议，同时邀请美国企业赴越南考察，了解并把握投资经营合作机遇。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNwOCURS8E4csPul5dyNwbP/17.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNwOCURS8E4csPul5dyNwbP%2F17.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普签署联合声明，结束越美《对等、公平与平衡贸易协定》（ART）谈判。（图片来源：越通社）
 
@@ -1892,7 +1892,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 特朗普总统对苏林总书记、国家主席出席G20峰会表示欢迎，表达了对越南国家和人民的喜爱，高度评价越南经济社会发展所取得的成就以及国际地位的不断提升。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dyA4fZRzbF0ygzb83TOqqHawVCyM2ampECqMBdINzo-PQ4OAkdeICKINhZiACIRA/19.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdyA4fZRzbF0ygzb83TOqqHawVCyM2ampECqMBdINzo-PQ4OAkdeICKINhZiACIRA%2F19.jpg.avif&q=75"></div>
 
 特朗普总统高度评价越南为推动双边经贸关系发展所展现的诚意和作出的切实努力，欢迎两国企业达成大额合同和协议，并相信结束ART协定谈判将为双方开辟更多新的合作机遇。
 
@@ -1904,7 +1904,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 苏林总书记、国家主席建议越南与FedEx制定更具长远眼光的合作计划，重点发展航空货运枢纽，拓展航空网络和国际贸易连接，推进物流和通关数字化，支持发展越南企业和人才培养。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNY9uythCSTL0Q0rNJoIjFs/20.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNY9uythCSTL0Q0rNJoIjFs%2F20.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林会见联邦快递（FedEx）集团国际业务首席运营官兼航空业务首席执行官理查德·W·史密斯。（图片来源：越通社）
 
@@ -1916,7 +1916,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 会见阿特拉斯航空全球控股公司（Atlas Air Worldwide）的首席执行官是迈克尔·斯蒂恩时，苏林总书记、国家主席希望继续研究增加航班频次、提升服务质量、开发货运航线以满足实际需求，从而为促进越美贸易和谐可持续发展做出贡献。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPM4i_N_NEDmSP7Zmf4Zovy/21.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPM4i_N_NEDmSP7Zmf4Zovy%2F21.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林会见阿特拉斯航空全球控股公司的首席执行官是迈克尔·斯蒂恩。（图片来源：越通社）
 
@@ -1928,7 +1928,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 越共中央总书记、国家主席苏林相信，凭借越南航空市场的发展潜力以及FTAI Aviation的能力和经验，双方合作将继续扩大，为企业带来切实利益，为越南航空业发展和越美经济关系作出积极贡献。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOyssFHs6Np19cZhu0XSyxN/22.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOyssFHs6Np19cZhu0XSyxN%2F22.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林会见FTAI Aviation 总裁戴维·莫雷诺。（图片来源：越通社）
 
@@ -1938,7 +1938,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 在会见特朗普集团执行副总裁埃里克·特朗普（Eric Trump）时，越共中央总书记、国家主席苏林欢迎特朗普集团赴越南开展投资合作，为推动越美关系发展，特别是在旅游和服务领域的合作作出贡献。苏林总书记、国家主席强调，美国是越南最重要的战略伙伴之一，并表示，经济、投资和科技合作是越美全面战略伙伴关系框架下的重要支柱。越南将继续为美国企业在越南投资经营创造有利条件，推动将良好构想转化为具体合作项目，为两国企业和人民带来切实利益。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNat4qtMPocb4au78XSsuh0/23.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNat4qtMPocb4au78XSsuh0%2F23.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席会见特朗普集团执行副总裁埃里克·特朗普。（图片来源：越通社）
 
@@ -1950,7 +1950,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 越共中央总书记、国家主席苏林表示，越南正大力推进制度、基础设施和人力资源三大战略突破，朝着2045年成为高收入发达国家的目标迈进。越南优先吸引与技术转让、人才培养以及同本土企业联结挂钩的投资项目，愿积极为外国投资者深化与越南合作伙伴对接提供支持。苏林总书记、国家主席建议进一步推动双向投资，并诚挚邀请美国企业界赴越出席2027 APEC年系列活动。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOcZlV2Q1ZT6dOPAXBRMs-B/24.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOcZlV2Q1ZT6dOPAXBRMs-B%2F24.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席与美国企业领导人。（图片来源：越通社）
 
@@ -1980,7 +1980,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 越南国会主席陈青敏表示，越南始终珍视与本国在中亚地区的头等重要伙伴——哈萨克斯坦的传统友谊和战略伙伴关系；越南重视哈萨克斯坦人民过去在越南争取民族独立斗争以及在当今越南的国家建设和发展中给予越南的宝贵支持和帮助。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmUx304VpWkxi8o47rrH2E5B/1797261714084.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmUx304VpWkxi8o47rrH2E5B%2F1797261714084.png.avif&q=75"></div>
 
 越南国会主席陈青敏会见哈萨克斯坦总统卡西姆若马尔特·托卡耶夫。（图片来源：越通社）
 
@@ -1990,7 +1990,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 在会见哈萨克斯坦总理奥扎斯·别克捷诺夫（Olzhas Abayevich Bektenov）时，国会主席陈青敏表示，越方将哈方视为本地区的重要伙伴。奥扎斯·别克捷诺夫总理强调，哈方愿与越方一道加强各层次、各渠道的合作。哈萨克斯坦政府将致力于实现各项高层协议，推动两国关系在各领域发展。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmWuY1it_EhHFRNDtME73n22/1797261715130.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmWuY1it_EhHFRNDtME73n22%2F1797261715130.png.avif&q=75"></div>
 
 国会主席陈青敏会见哈萨克斯坦总理奥扎斯·别克捷诺夫。（图片来源：越通社）
 
@@ -2000,7 +2000,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 越南国会主席陈青敏和哈萨克斯坦库鲁尔泰（议会）议长艾别克·达杰拜在会谈中高度评价两国关系的积极发展，一致同意加强代表团互访、高层和各级别接触以及各渠道交往；配合有效落实高层共识和协议，通过具体计划和项目推动战略伙伴关系发展。双方为发展越南共产党与哈萨克斯坦阿迪列特党及哈萨克斯坦各政党之间的关系予以支持。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQbAl80u4uBk4v8FzKryZ7f9sBRAUcEoZBWP2zO3DRyCBruWUxZPBEdmku17iGYdZPRGZukoDtz9y4ANVy26muRFyKvrbZq62DLc8QoC85z-oaelHz2Mt2TzrjdrqG7HC3F7xTTEk2-t1iMWqCdzkEe7wn4SI-4PaSTj-p5hNLuuT/vna-potal-chu-tich-quoc-hoi-hoi-dam-voi-chu-tich-quoc-hoi-cong-hoa-kazakhstan-9207497-1575x1050.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQbAl80u4uBk4v8FzKryZ7f9sBRAUcEoZBWP2zO3DRyCBruWUxZPBEdmku17iGYdZPRGZukoDtz9y4ANVy26muRFyKvrbZq62DLc8QoC85z-oaelHz2Mt2TzrjdrqG7HC3F7xTTEk2-t1iMWqCdzkEe7wn4SI-4PaSTj-p5hNLuuT%2Fvna-potal-chu-tich-quoc-hoi-hoi-dam-voi-chu-tich-quoc-hoi-cong-hoa-kazakhstan-9207497-1575x1050.jpg.avif&q=75"></div>
 
 国会主席陈青敏和哈萨克斯坦库鲁尔泰（议会）议长艾别克·达杰拜举行会谈。（图片来源：越通社）
 
@@ -2016,7 +2016,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 哈萨克斯坦库鲁尔泰（议会）议长艾别克·达杰拜
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQbAl80u4uBk4v8FzKryZ7f9sBRAUcEoZBWP2zO3DRyCBAl149L9nJRSNm43OhXMDp-1vbwF9D2ei9ShqwU_ZFbgf4kTh73q7a_7ouDsTbCz188CGadD9DRpMgc_lYtvkjUIUr1OoqFNTPekPcz9fxa7JRBt0kqmYQG5BugxPVO3KCrx8QmZNTeyBt1SwZZIjGQ/vna-potal-chu-tich-quoc-hoi-tran-thanh-man-nhan-danh-hieu-giao-su-danh-du-tai-dai-hoc-quoc-gia-a-au-9209902-1575x886.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQbAl80u4uBk4v8FzKryZ7f9sBRAUcEoZBWP2zO3DRyCBAl149L9nJRSNm43OhXMDp-1vbwF9D2ei9ShqwU_ZFbgf4kTh73q7a_7ouDsTbCz188CGadD9DRpMgc_lYtvkjUIUr1OoqFNTPekPcz9fxa7JRBt0kqmYQG5BugxPVO3KCrx8QmZNTeyBt1SwZZIjGQ%2Fvna-potal-chu-tich-quoc-hoi-tran-thanh-man-nhan-danh-hieu-giao-su-danh-du-tai-dai-hoc-quoc-gia-a-au-9209902-1575x886.jpg.avif&q=75"></div>
 
 越南国会主席陈青敏在欧亚国立大学发表政策演讲。（图片来源：越通社）
 
@@ -2026,7 +2026,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 越南国会主席陈青敏指出，在战略竞争日益激烈的世界中，经济关系的扩大和多样化对于每个国家的自力更生能力至关重要。越南一贯奉行独立、自主、多边化、多样化外交政策，并认为与哈萨克斯坦多方向对外政策有许多契合点。两国都重视自主决定自身发展道路，都希望维护和平、稳定环境，在尊重国际法和《联合国宪章》基础上推动国际合作。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rrg1G1vl1wHtd9JbHMCTqL_R3ii7YWUNfAYokFKr1O5bkRq4B3_BfCSFsqTZkcgR/1797263111873.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Frrg1G1vl1wHtd9JbHMCTqL_R3ii7YWUNfAYokFKr1O5bkRq4B3_BfCSFsqTZkcgR%2F1797263111873.png.avif&q=75"></div>
 
 国会主席陈青敏提出一些具体合作方向。他指出，双方应共同为新增长动力创造有利的制度环境。两个立法机构需要加强代表团互访，建立专门委员会经常交流机制，分享新领域立法和政策监督经验。
 
@@ -2036,19 +2036,19 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 在会见越南驻哈萨克斯坦大使馆干部、工作人员及旅哈越南人社群代表时，国会主席陈青敏高度评价越南驻哈萨克斯坦大使馆所作出的努力；建议大使馆积极促进两国各部门和地方之间的对接合作，推动各项合作协议有效落实；建议大使馆发挥桥梁纽带作用，为双方充分挖掘各自潜力和优势创造条件，推动两国合作关系不断深化、取得务实成效。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmXInxzUxKyHF5YxUFMbiDE7/1797263112913.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>旅居哈萨克斯坦越南人社群代表向国会主席陈青敏和夫人阮氏清娥赠送礼物。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmXInxzUxKyHF5YxUFMbiDE7%2F1797263112913.png.avif&q=75"></div><p align="center"><em>旅居哈萨克斯坦越南人社群代表向国会主席陈青敏和夫人阮氏清娥赠送礼物。（图片来源：越通社）</em></p>
 
 国会主席陈青敏在莫斯科克里姆林宫会见了俄罗斯总统普京。国会主席陈青敏对俄罗斯在普京总统的领导下取得的重要成就表示祝贺，并表示珍视普京总统对越南的深厚情谊以及他为推动两国关系发展，特别是促进两国议会合作所作出的重要贡献。
 
 两国领导人高度评价近年来越俄关系所取得的积极进展，特别是双方保持高层交往和代表团互访，不断深化各领域合作，进一步巩固政治互信，为拓展双边关系奠定了坚实基础。双方重申，继续通过各渠道和各层级沟通，推动两国关系发展，传承和发扬两国历代领导人和人民精心培育的真诚传统友谊，深化战略互信，推动越俄全面战略伙伴关系不断走深走实、取得更多务实成果。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmWHHmzLsDFUbRW0ZFGSpuKB/1797263389423.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏会见俄罗斯总统普京。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmWHHmzLsDFUbRW0ZFGSpuKB%2F1797263389423.png.avif&q=75"></div><p align="center"><em>越南国会主席陈青敏会见俄罗斯总统普京。（图片来源：越通社）</em></p>
 
 越南与俄罗斯结下了深厚而长久的友谊。两国于2027年迎来建交77周年。目前，双边合作关系发展势头良好。俄罗斯联邦愿在越南担任2027年亚太经合组织（APEC）东道主期间，为越方筹备和举办相关活动提供支持并给予配合。
 
 会谈中，国会主席陈青敏与俄罗斯国家杜马主席维亚切斯拉夫·沃洛金一致同意，继续发挥两国立法机构的作用，推动有效落实高层协议，其中包括扩大双边贸易额，继续巩固油气合作，拓展可再生能源及和平利用核能领域的合作，加强科学技术、教育培训合作，推动航空互联互通和铁路联运，深化地方合作，协调办好2027年在越南举办的“俄罗斯文化季”各项活动。 双方指出，近段时间，两国人文交流蓬勃发展，其中，文化旅游合作亮点突出，两国互办了多项文化活动，游客数量大幅增长。双方强调，应将此视为增进两国人民相互了解、加强彼此联系的重要契机。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmXQW2g-DIcpyr9W5AD1KD-J/1797263390243.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯国家杜马主席维亚切斯拉夫·沃洛金举行会谈。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmXQW2g-DIcpyr9W5AD1KD-J%2F1797263390243.png.avif&q=75"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯国家杜马主席维亚切斯拉夫·沃洛金举行会谈。（图片来源：越通社）</em></p>
 
 两位领导人还高度评价旅居俄罗斯越南人社群和越南企业所发挥的作用。俄罗斯国家杜马主席维亚切斯拉夫·沃洛金赞同越南国会主席陈青敏提出关于继续为越南人社群在俄罗斯稳定、合法地生活、学习、工作和经商创造便利条件的建议，使其为俄罗斯的发展作出贡献，并进一步培育两国传统友好关系。
 
@@ -2076,7 +2076,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 越南国会主席陈青敏强调，第五次会议是在一个关键时刻召开的，因为越南第十六届国会和俄罗斯联邦国家杜马第九届任期均刚刚正式开启。这为两国立法机构规划长期合作愿景创造了十分有利的条件，及时将《关于在新阶段进一步巩固越俄全面战略伙伴关系的联合声明》的实施制度化并进行监督。该联合声明是在越共中央总书记、国家主席苏林于2026年9月对俄罗斯联邦进行国事访问期间通过的。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rrg1G1vl1wHtd9JbHMCTqD1vNvCQQLbtuVAuMqsoQjQT5umRws72azObnmKD7w2aIryLzqeI4UbS_DKFyRQ2crhk0Dd51K7Temvk4YZc-Q3Cz7vj0B5dTUMhoZAtQJZWAltjRxWk2FVUzk1YMr6sR8972-tt4eGfIFEKfnictHLpeXyT90bw7EeA5VbLjiSaWcVeY0Hex3o-mp2r61KtdQ/vna-potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-9215478-1668x2085.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Frrg1G1vl1wHtd9JbHMCTqD1vNvCQQLbtuVAuMqsoQjQT5umRws72azObnmKD7w2aIryLzqeI4UbS_DKFyRQ2crhk0Dd51K7Temvk4YZc-Q3Cz7vj0B5dTUMhoZAtQJZWAltjRxWk2FVUzk1YMr6sR8972-tt4eGfIFEKfnictHLpeXyT90bw7EeA5VbLjiSaWcVeY0Hex3o-mp2r61KtdQ%2Fvna-potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-9215478-1668x2085.jpg.avif&q=75"></div>
 
 国会主席陈青敏向俄罗斯联邦会议联邦委员会主席瓦莲京娜·马特维延科授予友谊勋章。（图片来源：越通社）
 
@@ -2086,7 +2086,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 会议结束时，双方一致通过了关于俄罗斯联邦国家杜马与越南国会合作委员会第五次会议成果的联合公报，明确了今后一个时期两国议会间合作的方向，使之符合双边关系的性质和新形势下双方的需求。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmWpuAjpeFnkinrD3tA3EBql/1797264379475.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏在越南国会与俄罗斯联邦国家杜马合作委员会第五次会议上致开幕辞。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmWpuAjpeFnkinrD3tA3EBql%2F1797264379475.png.avif&q=75"></div><p align="center"><em>越南国会主席陈青敏在越南国会与俄罗斯联邦国家杜马合作委员会第五次会议上致开幕辞。（图片来源：越通社）</em></p>
 
 越南与俄罗斯联邦关系的历史是由一代又一代人的真诚相待和始终如一的信任共同铸就的。在世界持续发生深刻变化的背景下，这种牢固的政治互信更显珍贵，成为越南国会与俄罗斯联邦国家杜马继续携手深化合作的坚实依托，推动两国高层领导人的战略指引转化为稳定的法律框架和富有成效的项目，为各自国家的繁荣发展作出切实贡献，增进两国人民的长远福祉。
 
@@ -2098,7 +2098,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 在会见越南驻俄罗斯联邦大使馆工作人员及旅俄越南侨胞代表时，国会主席陈青敏对大使馆的工作成效给予高度评价，并建议大使馆继续做好信息通报与宣传工作，及时向旅俄越南侨胞提供国内形势，以及党和国家出台的新方针、新政策，特别是直接关系到旅外越南人的权益的法律法规。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmV5yIMjZTduef8dOiHoPD2H/1797264380185.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏与夫人阮氏清娥会见越南驻俄罗斯联邦大使馆工作人员及旅俄越南侨胞。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmV5yIMjZTduef8dOiHoPD2H%2F1797264380185.png.avif&q=75"></div><p align="center"><em>越南国会主席陈青敏与夫人阮氏清娥会见越南驻俄罗斯联邦大使馆工作人员及旅俄越南侨胞。（图片来源：越通社）</em></p>
 
 对于正在俄罗斯生活和学习的约8万名越南人，国会主席强调，旅俄越南侨胞要严格遵守驻在国法律法规，建设团结统一、坚强有力的越南人社群，发挥桥梁纽带作用，为巩固和发展越南与俄罗斯联邦全面战略伙伴关系作出贡献。
 
@@ -3038,7 +3038,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-18 23:59｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFSKTfaff5vYqLnrkgdGAdQ5OGsdYeYz0_wOHbP3d5kug/giaolluusua.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFSKTfaff5vYqLnrkgdGAdQ5OGsdYeYz0_wOHbP3d5kug%2Fgiaolluusua.jpg.webp&q=75"></div>
 
 据越南外交部消息，2026年12月20日至23日，越南将与新加坡、泰国联合举办系列文化外交活动，通过美术、时装和美食展示越南文化特色，促进人文交流，增进双边友好关系。
 
@@ -3062,7 +3062,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 近400名人参加了活动，其中众多越南和捷克儿童及家庭齐聚首都布拉格，在温馨的文化交流氛围中共迎圣诞佳节。活动不仅为参与者带来了丰富的节日体验，也进一步拉近了两个社群之间的距离，传播海外年轻一代越南人对民族文化的热爱，鼓励他们在融入当地社会的同时，不忘民族文化根脉。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtagkd-EpbJLxq20guGmYGt-In-oJDRa8DENpxTrjPgc-6/3.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>组委会负责人范英舒女士（身穿红色上衣）与捷克越南人协会联合会副主席黄晋平（左）及捷越友好协会副主席米洛什·库西（Miloš Kusý）合影。（主办方供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtagkd-EpbJLxq20guGmYGt-In-oJDRa8DENpxTrjPgc-6%2F3.jpg.avif&q=75"></div><p align="center"><em>组委会负责人范英舒女士（身穿红色上衣）与捷克越南人协会联合会副主席黄晋平（左）及捷越友好协会副主席米洛什·库西（Miloš Kusý）合影。（主办方供图）</em></p>
 
 在年末喜庆热闹的节日氛围中，越南和捷克家庭共同参加了多项两国文化特色的体验活动。孩子们通过装饰姜饼、倒蜡占卜、按照传统方式切苹果等活动，了解捷克人的圣诞习俗。此外，孩子们还有机会进一步感受越南文化，了解即将到来的越南农历新年及其文化内涵。
 
@@ -3072,7 +3072,7 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 参与活动的阮海燕小朋友表示，她喜欢所有活动，尤其是儿童游戏。她认为，此次活动为越南和捷克儿童创造了相聚交流的机会，让他们相互了解捷克的圣诞节文化和越南文化。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/jlPS-3Jkkj99Rrn0wfWCeF_Ksr8-i4gQkgBauu9hxNDxcbx8JKZUqCEow_0szO7N/6.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南儿童在文艺演出中展示才艺。（主办方 供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FjlPS-3Jkkj99Rrn0wfWCeF_Ksr8-i4gQkgBauu9hxNDxcbx8JKZUqCEow_0szO7N%2F6.jpg.avif&q=75"></div><p align="center"><em>越南儿童在文艺演出中展示才艺。（主办方 供图）</em></p>
 
 Phương Phan Spa企业代表潘氏明芳女士也表达了相同的感受。她认为，活动营造了亲切友好的氛围，儿童与成年人、越南人与捷克人之间没有隔阂，是一项适合不同年龄群体参与、具有积极意义的交流活动。
 
@@ -3086,9 +3086,9 @@ Olymp School校长兼创始人范英舒（Angela Collins）表示，组委会希
 
 捷方代表、捷越友好协会副主席米洛什·库西（Miloš Kusý）高度评价越南和捷克儿童在活动中的积极参与和互动。他认为，越南儿童融入捷克社会的进程正在取得积极进展，“连心圣诞”等活动有助于进一步巩固两国人民之间的友好关系。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaus01JSlTE8XlXBsn6VXX0An-oJDRa8DENpxTrjPgc-6/9.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>孩子们兴致勃勃地参与交流，体验丰富多彩的文化活动。（主办方 供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaus01JSlTE8XlXBsn6VXX0An-oJDRa8DENpxTrjPgc-6%2F9.jpg.avif&q=75"></div><p align="center"><em>孩子们兴致勃勃地参与交流，体验丰富多彩的文化活动。（主办方 供图）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtatXRAuiGtukPZ7EVZhVJVTkn-oJDRa8DENpxTrjPgc-6/4.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>第二届“连心圣诞”活动吸引众多嘉宾参加。（主办方 供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtatXRAuiGtukPZ7EVZhVJVTkn-oJDRa8DENpxTrjPgc-6%2F4.jpg.avif&q=75"></div><p align="center"><em>第二届“连心圣诞”活动吸引众多嘉宾参加。（主办方 供图）</em></p>
 
 捷克特殊教育教师达利博尔·兹多宾斯基（Dalibor Zdobinský）则认为，越南文化在一定程度上已成为捷克文化的一部分。两种文化能够在多元、开放的环境中和谐共存、相互补充、共同发展。
 
@@ -3138,7 +3138,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 此次时装秀的亮点是一个包含21款设计作品的联合系列，两国设计师在创作中互换使用对方国家的面料。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyW67wEbRUW_mZzHW0EN6PTO8XG8fCSmVKghKMP9LMzuzQ/ngophuongly2.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyW67wEbRUW_mZzHW0EN6PTO8XG8fCSmVKghKMP9LMzuzQ%2Fngophuongly2.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林夫人吴芳璃和泰国总理阿努廷·参威拉军夫人塔纳农·参威拉军在泰国出席“越南河粉——遗产之旅”美食节。
 

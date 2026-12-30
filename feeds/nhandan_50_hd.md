@@ -2,7 +2,7 @@
 
 *2026-12-30 13:41｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAG6X8J7j97McMHg_5m0BzkM/231.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAG6X8J7j97McMHg_5m0BzkM%2F231.jpg.webp&q=75"></div>
 
 越南和美国结束《互惠、公平和均衡贸易协定》（ART）谈判将为双边经济关系注入新动力，也为两国扩大贸易投资合作、加强供应链对接创造了更多机遇。
 
@@ -56,7 +56,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-30 11:07｜更新：2026-12-30 12:26｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiDad_q26UvTS8oXIqIoOCvico8TvfzZUE-Vh7go75uag/banh-pia.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiDad_q26UvTS8oXIqIoOCvico8TvfzZUE-Vh7go75uag%2Fbanh-pia.jpg.webp&q=75"></div>
 
 据越通社报道，为弘扬、保护和发挥国家级非物质文化遗产——绿豆榴梿饼传统制作技艺的价值，同时宣传推广京族、高棉族和华族三个民族的饮食文化交融特色，12月29日晚，以“自豪芹苴特色绿豆榴梿饼”为主题的2026年首届芹苴绿豆榴梿饼节在芹苴市安宁乡新华园旅游区正式开幕。
 
@@ -72,7 +72,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-30 11:00｜更新：2026-12-30 12:26｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg0ozWLBcXXoh3KQmR2TuzKC_Ul819HAUEL7YMC8CizfCJX7qrtgwzatrHjfIaCOd48qZI4dlwxC7sEM5_zKsMyrY77tlIHmpASRZF2T8zbvgMww0nVnpimGyImwsIiZfBvRo93VeevWzmtyEtw6MIocgI5vPXUq2KuX3QzhuNq8g/screenshot-2026-08-04-at-16-12-48-tuan-du-lich-ninh-binh-hua-hen-mang-den-cho-du-khach-nhieu-trai-nghiem-thu-vi.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg0ozWLBcXXoh3KQmR2TuzKC_Ul819HAUEL7YMC8CizfCJX7qrtgwzatrHjfIaCOd48qZI4dlwxC7sEM5_zKsMyrY77tlIHmpASRZF2T8zbvgMww0nVnpimGyImwsIiZfBvRo93VeevWzmtyEtw6MIocgI5vPXUq2KuX3QzhuNq8g%2Fscreenshot-2026-08-04-at-16-12-48-tuan-du-lich-ninh-binh-hua-hen-mang-den-cho-du-khach-nhieu-trai-nghiem-thu-vi.png.webp&q=75"></div>
 
 蜿蜒流淌于雄伟石灰岩山脉之间的河流、历经数百万年自然造化而成的神秘洞穴，以及一座拥有1000多年历史的古都遗迹，共同构成了华闾古都对法国游客的独特吸引力。
 
@@ -92,7 +92,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-30 10:55｜更新：2026-12-30 12:26｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi5JPxV6MVgOPgmPQj2fIWmBzED0cGG-tq2vLg7ESDT30Ny4pIYHlOueEC-kI3ezaJtDS4GrDqb3Dky89W9iToe8XG8fCSmVKghKMP9LMzuzQ/potal-kim-ngach-xnk-qua-cac-cua-khau-lang-son-tang-37.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi5JPxV6MVgOPgmPQj2fIWmBzED0cGG-tq2vLg7ESDT30Ny4pIYHlOueEC-kI3ezaJtDS4GrDqb3Dky89W9iToe8XG8fCSmVKghKMP9LMzuzQ%2Fpotal-kim-ngach-xnk-qua-cac-cua-khau-lang-son-tang-37.jpg.webp&q=75"></div>
 
 在进出口活动保持积极增长势头的背景下，口岸经济继续彰显其作为谅山省经济发展引擎的重要作用。
 
@@ -116,7 +116,7 @@ ART协定谈判于2025年4月启动，期间举行了7轮正式面对面谈判�
 
 *2026-12-30 10:48｜更新：2026-12-30 12:25｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiO8c38HfTSlyTQERmzx4fqGVnCpsjrKCIGqTyEx8I40ugdIEz53MIm3XxjNDER5iP885hsQNtuTS6rX3UfoPFDFGLOCyRWT_nFiW57fCC0YjqSMGGmzPOw1gJ0-kfpxMoLYLg4HkaCcMjceNYs_3hR/potal-pho-chu-tich-nuoc-du-le-khai-giang-tai-truong-pho-thong-noi-tru-th-va-thcs-chieng-son-son-la.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiO8c38HfTSlyTQERmzx4fqGVnCpsjrKCIGqTyEx8I40ugdIEz53MIm3XxjNDER5iP885hsQNtuTS6rX3UfoPFDFGLOCyRWT_nFiW57fCC0YjqSMGGmzPOw1gJ0-kfpxMoLYLg4HkaCcMjceNYs_3hR%2Fpotal-pho-chu-tich-nuoc-du-le-khai-giang-tai-truong-pho-thong-noi-tru-th-va-thcs-chieng-son-son-la.jpg.webp&q=75"></div>
 
 据越通社报道，12月29日下午，山罗省人民委员会召开会议，总结落实越共中央政治局2025年7月18日发布的在山罗省边境乡投资建设学校的第81-TB/TW号结论通知的情况。
 
@@ -442,7 +442,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 *2026-12-30 10:27｜更新：2026-12-30 10:46｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgiE76Or1M5Cy8cZ6SZYlVt0hUiRYOHEWGd68vkbCM-PAk9zMwP2CPTIaDIcPLyLrUYI3ZlrBDOf7Z3HM3WsFOfYwNUZXnGzJHsmfJB6YqWgx5Dt4tNnmqA5wfvVcmOHW4/potal-quang-ba-san-pham-vung-cao-thuc-day-phat-trien-kinh-te-dia-phuong.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgiE76Or1M5Cy8cZ6SZYlVt0hUiRYOHEWGd68vkbCM-PAk9zMwP2CPTIaDIcPLyLrUYI3ZlrBDOf7Z3HM3WsFOfYwNUZXnGzJHsmfJB6YqWgx5Dt4tNnmqA5wfvVcmOHW4%2Fpotal-quang-ba-san-pham-vung-cao-thuc-day-phat-trien-kinh-te-dia-phuong.jpg.webp&q=75"></div>
 
 据越通社报道，宣光省工贸厅12月29日晚在河江1坊3·26广场举行“2026年宣光省少数民族和山区商品推介会”活动开幕式。
 
@@ -502,7 +502,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 面对确保水文气象信息，以服务于在安江省富国举行的2027年亚太经合组织系列活动的要求，越南水文气象部门正集中提升预报质量、推动观测网络现代化并增强提供专题信息的能力。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHB27tJvPksOK_0ADcWgb8_srLHFrvJHjhR2YJEgI6qoA/apec-convention.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHB27tJvPksOK_0ADcWgb8_srLHFrvJHjhR2YJEgI6qoA%2Fapec-convention.jpg.webp&q=75"></div>
 
 据越通社报道，面对确保水文气象信息，以服务于在安江省富国举行的2027年亚太经合组织（APEC）系列活动的要求，越南水文气象部门正集中提升预报质量、推动观测网络现代化并增强提供专题信息的能力。
 
@@ -528,7 +528,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 *2026-12-29 22:31｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEtBBS1-wvXHoaw_dvck-cMTCDFCt-vVVioSxNA6M6gSA/thevangsua.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEtBBS1-wvXHoaw_dvck-cMTCDFCt-vVVioSxNA6M6gSA%2Fthevangsua.jpg.webp&q=75"></div>
 
 面对毁灭性捕捞导致水产资源面临枯竭的风险，越南宁平省同步实施多项措施，加强捕捞活动管控、严厉打击违法行为并提高民众遵法守法意识，以实现保护水产资源、维护生态平衡及推动可持续渔业发展的目标。
 
@@ -656,7 +656,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 会见中，黎明兴总理对广西经济社会发展成就表示祝贺，相信广西落实好中国党和国家提出的战略定位，早日建成繁荣富裕、美丽和谐的社会主义现代化自治区。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXI-VhQMZ0zTC_9xk_zaxVN/quangtay1.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXI-VhQMZ0zTC_9xk_zaxVN%2Fquangtay1.jpg.avif&q=75"></div>
 
 出席会见的黎明兴总理与越南高级代表团。（图：何清江 摄）
 
@@ -664,7 +664,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 双方共同回顾了近年来合作成果，同时强调广西与越南各地方的合作正处于极其有利的时期，黎明兴总理建议双方努力打造“五个典范”，即落实高层重要共识的典范；基础设施互联互通与跨境经济发展的典范；科技创新合作的典范；人文交流与友好纽带的典范；建设和平、友好、合作、发展边界线的典范。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVDe3qYVtQZ83CV7F_xYV6H/quangtay3.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVDe3qYVtQZ83CV7F_xYV6H%2Fquangtay3.jpg.avif&q=75"></div>
 
 会议现场。（图：何清江 摄）
 
@@ -674,7 +674,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 广西壮族自治区党委书记陈刚重申，广西将继续同越南各部委及地方密切配合、发挥合作与交流机制效能，推动落实高层重要共识。陈刚同志希望推动双方经贸合作可持续发展，尤其是农产品贸易；重申广西愿为扩大进口越南优质农产品创造便利条件，并加强检验检疫合作。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXfIOaVbW7SyM4jKvT4ujr9/quangtay4.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXfIOaVbW7SyM4jKvT4ujr9%2Fquangtay4.jpg.avif&q=75"></div>
 
 越南政府总理黎明兴与广西壮族自治区党委书记陈刚见证河内市与广西签署加强数字化转型合作谅解备忘录。（图：何清江 摄）
 
@@ -690,7 +690,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 应中华人民共和国国务院总理李强邀请，越南社会主义共和国政府总理黎明兴率领越南高级代表团，于12月27日至28日赴中国出席湄公河—澜沧江合作（以下简称“湄澜合作”）第五次领导人会议。这是黎明兴同志就任政府总理后首次出席湄澜合作领导人会议。借此机会，黎明兴总理将代表越南接任2027—2028年湄澜合作共同主席国，与中国共同主持这一机制。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTSKWI-0wFZ9x6hHgiZLp6Ubc8FJgvd_IVxFEAVAKAMTw/thutuong.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTSKWI-0wFZ9x6hHgiZLp6Ubc8FJgvd_IVxFEAVAKAMTw%2Fthutuong.jpg.webp&q=75"></div>
 
 柬埔寨、老挝、缅甸、泰国、中国和越南六个成员国领导人将出席湄澜合作第五次领导人会议。此次会议意义重大，是回顾湄澜合作机制建立和发展10年历程、评估《五年行动计划（2023-2027）》落实情况，并就下一阶段战略方向和合作重点达成一致的契机。
 
@@ -722,7 +722,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 *2026-12-30 09:59｜更新：2026-12-30 13:55｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhYuA9bQiGTZkJDRa-KreKZos7dgYWDMklgMy72UAQ0nA/trieu-tien.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhYuA9bQiGTZkJDRa-KreKZos7dgYWDMklgMy72UAQ0nA%2Ftrieu-tien.jpg.webp&q=75"></div>
 
 12月29日，越南驻朝鲜大使尹庆心在朝鲜外务省驻地与朝鲜外务省副相朴祥吉（Pak Sang Gil）举行会谈。
 
@@ -744,7 +744,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 *2026-12-30 09:08｜更新：2026-12-30 13:54｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhsnEX3Fc_gFPKXkNXDPxFK8J-EiPuD2kk4_qeYTS7rkw/cuba.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhsnEX3Fc_gFPKXkNXDPxFK8J-EiPuD2kk4_qeYTS7rkw%2Fcuba.jpg.webp&q=75"></div>
 
 12月29日，在纽约联合国总部，联合国安理会就前一天美国针对古巴的军事袭击后的古巴局势召开紧急会议。联合国秘书长古特雷斯出席并发言，安理会成员国和许多联合国会员国代表参加。越南常驻联合国代表团团长杜雄越大使出席会议并发言。
 
@@ -768,7 +768,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 澳大利亚驻越南大使吉莉安·伯德表示，于2024年建立的越澳全面战略伙伴关系正在多个领域中取得务实成果，其中行动计划为下一阶段双边合作发挥着引领作用。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIguINw_Q13rT4_TjDhNSLYG4Ba6DKe-gUdr45Mnu6vcqQ/australia.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIguINw_Q13rT4_TjDhNSLYG4Ba6DKe-gUdr45Mnu6vcqQ%2Faustralia.jpg.webp&q=75"></div>
 
 澳大利亚驻越南大使吉莉安·伯德（Gillian Bird）表示，于2024年建立的越澳全面战略伙伴关系正在多个领域中取得务实成果，其中行动计划为下一阶段双边合作发挥着引领作用。
 
@@ -972,7 +972,7 @@ VinUni大学政策研究主任阮秀英博士也认为，2026年取得的成果�
 
 12月28日下午，越南国会主席陈青敏在国会大厦主持会议，就以下文件草案提出意见：关于修改、补充关于批准《2025—2030年国会数字化转型方案》的第1637/NQ-UBTVQH15号决议部分条款的决议草案，关于批准国会数字架构框架（2.0版）的决议草案以及建设和发展服务于国会工作的人工智能（AI）应用研究中心的计划。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUIIDdblIQ4OQdM9p5aODhU5k9JpK8FGQ7i6EElZ8qKcWvrEDznE3EA9ldFr1s-6GV2P3TKiZQMOIVXzLDgVZnCV7bbk7k1968l1q82pEj4HnveQFvxNHryCUVYDBg-18sRQdMv_f7-n_9zzt5RxFvfqgR7Tg0uoXG3nkWirlPzyvg/vnanet-potal-chu-tich-quoc-hoi-tran-thanh-man-chu-tri-cuoc-hop-ve-hoan-thien-khung-kien-truc-so-cua-quoc-hoi.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUIIDdblIQ4OQdM9p5aODhU5k9JpK8FGQ7i6EElZ8qKcWvrEDznE3EA9ldFr1s-6GV2P3TKiZQMOIVXzLDgVZnCV7bbk7k1968l1q82pEj4HnveQFvxNHryCUVYDBg-18sRQdMv_f7-n_9zzt5RxFvfqgR7Tg0uoXG3nkWirlPzyvg%2Fvnanet-potal-chu-tich-quoc-hoi-tran-thanh-man-chu-tri-cuoc-hop-ve-hoan-thien-khung-kien-truc-so-cua-quoc-hoi.jpg.webp&q=75"></div>
 
 据越通社报道，越南国会秘书长、国会办公厅主任黎光孟在会上汇报时表示，第1637/NQ-UBTVQH15号决议实施19个月以来，国会数字化转型有力支撑了立法工作，逐步将数据引入监督及国家重大问题决策中，同时显著改变了服务代表及组织会议的方式。
 

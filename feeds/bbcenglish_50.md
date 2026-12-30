@@ -46,6 +46,14 @@ Her search for the son she was forced to give up for adoption inspired the Oscar
 
 
 ---
+### New UK-funded French task force to target small boat crossings from remote spots
+
+*2026-12-30 08:27*
+
+The unit has been created to stop boats in remote areas amid fears that gangs will move operations.
+
+
+---
 ### Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion
 
 *2026-12-29 23:45*
@@ -70,14 +78,6 @@ BBC News NI takes a look at some of the information in newly released government
 
 
 ---
-### Snow and ice warnings for parts of UK as colder weather set to arrive
-
-*2026-12-29 16:09*
-
-Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
-
-
----
 ### Singapore charges man with assaulting elderly stall owner who patted his daughter's head
 
 *2026-12-30 05:02*
@@ -86,11 +86,11 @@ A video of the alleged assault in August went viral, sparking sympathy for the e
 
 
 ---
-### AI allegations against award-winning Australian writer prompt magazine to remove stories
+### Snow and ice warnings for parts of UK as colder weather set to arrive
 
-*2026-12-30 07:09*
+*2026-12-29 16:09*
 
-The journal says it pulled stories by Kailum Graves due to "troubling" claims they were AI-generated.
+Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
 
 
 ---
@@ -174,11 +174,27 @@ The TV show has broken HBO's previous record, held by Game of Thrones spin-off H
 
 
 ---
+### AI allegations against award-winning Australian writer prompt magazine to remove stories
+
+*2026-12-30 07:09*
+
+The journal says it pulled stories by Kailum Graves due to "troubling" claims they were AI-generated.
+
+
+---
 ### Tribute to dad stabbed outside home on Christmas Day
 
 *2026-12-29 16:06*
 
 David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.
+
+
+---
+### Eleven-year-old becomes Mongolia's top Buddhist leader
+
+*2026-12-30 02:07*
+
+The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.
 
 
 ---
@@ -190,11 +206,11 @@ After already being hit by severe storms last week, parts of the eastern US are 
 
 
 ---
-### Eleven-year-old becomes Mongolia's top Buddhist leader
+### South Korea set to end year with no foreign adoptions, for first time in 70 years
 
-*2026-12-30 02:07*
+*2026-12-30 08:25*
 
-The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.
+Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.
 
 
 ---
@@ -230,19 +246,19 @@ Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop
 
 
 ---
+### Santos' Diogenes missing after fatal boat accident
+
+*2026-12-30 08:23*
+
+Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.
+
+
+---
 ### Leeds fans dreaming of Europe after hammering Hull to reach top four
 
 *2026-12-29 23:12*
 
 Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.
-
-
----
-### Spurs on the up but De Zerbi must fix obvious striker flaw
-
-*2026-12-29 23:23*
-
-Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.
 
 
 ---

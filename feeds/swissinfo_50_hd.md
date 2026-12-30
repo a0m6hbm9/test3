@@ -1,3 +1,97 @@
+### 美空袭古巴　牵动共和党2028接班布局
+
+*2026-12-30 07:35｜更新：2026-12-30 08:06｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92613324.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿29日电） 美国总统川普下令空袭古巴，国务卿卢比欧公开力挺，副总统范斯则未现身，这不仅反映两人在外交立场上的明显差异，也让共和党2028年总统大选接班之争提前升温。
+
+美军战机昨天空袭古巴首都哈瓦那一处军事设施和海军造船厂，川普在佛州海湖俱乐部（Mar-a-Lago）为这场军事行动辩护时，卢比欧（Marco Rubio）站在他身边，而范斯（JD Vance）人在俄亥俄州。在共和党内酝酿接班之争的背景下，这个画面格外耐人寻味。
+
+卢比欧和范斯目前都未宣布角逐2028年总统大选，卢比欧过去曾表示，不会与范斯竞争。
+
+然而，空袭哈瓦那一事让两人的政治分歧更加鲜明，也凸显他们各自面临的挑战，既要稳住支持者，又要争取川普背书。
+
+古巴移民之子卢比欧一直呼吁终结哈瓦那的共产主义统治，这次军事行动让他有机会展现自己对美国外交政策的影响力。
+
+范斯则是「美国优先」的支持者，对美国卷入海外军事冲突抱持怀疑态度，这次行动让他陷入两难：如何在不公开违逆川普的情况下，继续争取反战选民的支持。
+
+知情人士告诉美国媒体，范斯支持有限度打击，在古巴政策上也尊重卢比欧，他的缺席未必代表反对。
+
+然而，当川普被问及副手是否支持空袭时，他的一番话让外界更加好奇。川普说，「我现在不想谈这个，但总有一天会谈」，随后才坚称范斯并未反对这次军事行动。
+
+范斯曾将共和党今年11月期中选举惨败，归咎于旷日持久的伊朗战争。
+
+他当时在社群平台X发文说：「我们落败的原因就是这场战争。」这番话呼应保守派选民日益升高的厌战情绪，这些选民原本支持川普避免让美国陷入代价高昂海外冲突的承诺。
+
+相较之下，卢比欧一直支持对古巴采取强硬立场，并在川普暗示未来仍可能采取进一步军事行动时，在总统身旁公开力挺。
+
+曾参与多场共和党竞选活动的公关专家强生（David E. Johnson）说，若要让这次行动在政治上取得成功，卢比欧需要的不只是单一次空袭。
+
+强生告诉记者：「这是他和川普总统共同主导的政策。如果经历了这一切，局势仍维持原状，古巴政府继续掌权，那卢比欧就输了。选民会问：这一切到底是为了什么？」
+
+强生认为，倘若古巴共产政府垮台，卢比欧可能因此获得共和党选民肯定，被视为促成这项结果的功臣；相较之下，范斯支持态度较为低调，可能因此面临质疑。 ●2028年接班角力浮上台面
+
+艾默生学院（Emerson College）11月公布的民调显示，卢比欧以36%的支持率领先范斯的20%；科技数据公司「梯队透视」（Echelon Insights）12月中旬的民调则显示，范斯以34%的支持率领先卢比欧的31%；民调公司JL Partners最近民调也显示，范斯以38%比26%居于领先地位。
+
+此外，川普的关键背书也是共和党接班之争的决定性因素。
+
+「华尔街日报」报导，川普有意扮演共和党「造王者」角色，并倾向拖到最后一刻才宣布支持的人选，使卢比欧和范斯必须积极争取他的青睐。
+
+古巴裔民调分析师维提亚（Kevin Veitia）认为，卢比欧对古巴议题的立场，可能有助于他争取共和党初选选民支持，但到了大选阶段，却可能成为他的包袱，而范斯无论怎么做都很尴尬，因为他过去正是以对这类海外军事介入抱持警惕的立场建立政治形象。
+
+
+---
+### 美空袭古巴引国际反弹　盟友英法也不挺
+
+*2026-12-30 07:35｜更新：2026-12-30 08:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92613310.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社纽约联合国总部29日电） 美国空袭古巴首都哈瓦那，引发国际社会关切与谴责，英国和法国在联合国安全理事会召开的紧急会议上拒绝支持美军行动，凸显跨大西洋盟邦关系面临新的紧张局势。
+
+国际强权今天警告美国，不应再对古巴发动进一步攻击，但美国总统川普政府坚称，美军空袭这个由共产党执政的岛国具有正当理由。
+
+美国政府声称，古巴对美国构成军事威胁，但古巴否认这项说法。
+
+联合国安理会在纽约召开紧急会议，中国、俄罗斯率先谴责美军空袭古巴，呼吁停止军事活动并展开对话，两国也藉此批评华府对古巴实施经济封锁，将古巴人道危机日益恶化归咎于美国。
+
+川普为这次攻击辩护时声称，遭空袭地点被用来储存无人机等「极其先进」的武器，但未提出多少证据。
+
+联合国秘书长古特瑞斯（Antonio Guterres）呼吁各方保持克制、展开对话并尊重联合国宪章。他再次谴责美国空袭，并敦促安理会采取更多作为，维护国际法。
+
+古特瑞斯说：「所有相关各方必须停止进一步军事行动，保持最大限度的克制，并以最审慎的态度行事，以避免误判。」
+
+他说：「法律的力量必须凌驾于强权的法则之上。」
+
+然而，古巴驻联合国大使古兹曼（Ernesto Soberon Guzman）指控华府以所谓的「懦弱侵略行径」危及区域及全球安全，并呼吁各成员国协助阻止美国采取进一步行动。
+
+俄罗斯驻联合国大使涅班济亚（Vasily Nebenzya）指控美国对主权国家强加「新殖民主义」规则；中国常驻联合国代表傅聪则呼吁华府「立即停止针对古巴的军事行动」。
+
+在联合国会议上，同为联合国安全理事会常任理事国的英国及法国罕见与北约（NATO）盟友美国立场分歧，拒绝支持华府的军事行动。
+
+美国驻联合国大使瓦尔兹（Mike Waltz）为这起空袭行动辩护时说，川普下令采取行动，是为了「保护美国本土免受日益升高的军事攻势威胁，而这项威胁距离我的家乡佛罗里达州仅约90英里（约145公里）」。
+
+瓦尔兹拿着一张地图，展示古巴与佛罗里达州的地理位置，并表示川普轰炸这个「摇摇欲坠、破坏局势稳定的失败国家」，是「尽了他的职责」。
+
+
+---
+### 英国海事机构：沙国炼油厂油轮遭飞射物击中
+
+*2026-12-30 07:20｜更新：2026-12-30 07:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92613180.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社开罗30日电） 英国海事机构今天表示，一艘停靠沙乌地阿拉伯吉赞炼油厂的油轮遭不明飞射物击中，船员均安。沙国民防当局稍早曾对吉赞发布警报。
+
+「英国海事贸易行动办公室」（UKMTO）表示，这项通报来自经查证的消息来源，目前未发现对环境造成影响。
+
+这座炼油厂属于沙乌地阿美石油公司（Saudi Aramco），位于红海（Red Sea）沿岸的吉赞（Jazan），每天可处理40万桶原油。
+
+叶门亲伊朗的青年运动（Houthis）宣称对沙国发动4起攻击，目标包括3处能源设施，以及艾卜哈国际机场（Abha International Airport）。
+
+
+---
 ### 跨年48小时停火前夕　俄罗斯飞弹再袭乌克兰首都基辅
 
 *2026-12-30 06:20｜更新：2026-12-30 06:35｜SWI swissinfo.ch*
@@ -122,7 +216,7 @@
 
 *2026-12-30 01:35｜更新：2026-12-30 02:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92612685.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92612685.jpg%3Fver%3D0707dbbc&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔30日电） 根据北韩中央通信社（KCNA）今天报导，北韩领导人金正恩虽严词批评美国攻击古巴，称此举严重侵犯主权，但他同时也强调，自己与美国总统川普（Donald Trump）的私人关系依然「极佳」。
 
@@ -142,7 +236,7 @@
 
 *2026-12-29 18:05｜更新：2026-12-29 18:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92611984.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92611984.jpg%3Fver%3D6cbcfbbd&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约联合国总部29日电） 美国对古巴发动打击后，联合国秘书长古特瑞斯（Antonio Guterres）今天在安全理事会紧急会议上发言，呼吁停止对古巴的任何进一步军事冲突。
 
@@ -168,7 +262,7 @@
 
 *2026-12-29 17:35｜更新：2026-12-29 18:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92611884.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92611884.jpg%3Fver%3D2acb86f5&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅29日电） 美国28日空袭古巴首都哈瓦那军事设施后，乌克兰外交部长西比哈（Andriy Sybiga）担心此举可能转移外界对俄罗斯入侵乌克兰的注意力，甚至缩减国际社会支持乌克兰的力道。
 
@@ -410,7 +504,7 @@
 
 不过，护身符等被认为具有保护或治愈功效的物品是个例外：没有宗教归属的女性使用这类物品的比例(25%)，与有宗教信仰的女性相当。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div>
 
 
 ---
@@ -1057,43 +1151,3 @@
 （法新社哈瓦那28日电） 根据福斯新闻频道（Fox News）首席外派记者，美国总统川普告诉该媒体，美军战机在攻击古巴首都哈瓦那的行动中，投下32枚精准导引炸弹。
 
 川普指出，美军战机飞越古巴上空时，古巴军方并未开火。他还说，古巴原本拥有威力强大的武器，包括大量鱼雷，但这些武器如今都已遭到摧毁。所有炸弹均命中目标。
-
-
----
-### 美袭哈瓦那　古巴外交部副部长称必将克服
-
-*2026-12-28 10:05｜更新：2026-12-28 10:41｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92604671.jpg%3Fver%3Db6be16dc&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社哈瓦那28日电） 美国今天打击古巴首都哈瓦那后，古巴外交部副部长德柯西奥（Carlos Fernandez de Cossio）在社群媒体平台发文表示：「我们必将克服！」
-
-他在X发文写道：「誓死捍卫祖国，我们必将克服！」
-
-
----
-### 川普：美国预计不再攻击古巴
-
-*2026-12-28 09:35｜更新：2026-12-28 10:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92604387.jpg%3Fver%3Dce71e9f4&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社哈瓦那28日电） 美国总统川普今天表示，美国攻击古巴哈瓦那的无人机及飞弹设施后，预计不会再对古巴发动其他攻击。
-
-川普今天清晨在佛州海湖俱乐部（Mar-a-Lago）接受「华尔街日报」（The Wall Street Journal）访问时，被问及美国是否即将再次发动攻击，他回应说：「我们目前没有这个打算。」
-
-他也警告，若古巴试图采取报复行动，美国的立场可能有所改变。他还说：「我们已做好万全应对准备。我们拥有强大的火力。」
-
-
----
-### 美国攻击古巴首都哈瓦那　目击者：我们陷入恐慌
-
-*2026-12-28 09:20｜更新：2026-12-28 09:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92604191.jpg%3Fver%3D94bc81e2&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社哈瓦那28日电） 一名目击者今天向法新社形容，美国发动攻击后，古巴首都哈瓦那传出「炸弹爆裂声」及「爆炸声响」，令人感到恐慌。
-
-47岁古巴街友派贝雷斯（Leonardo Israel Paiberes）告诉法新社：「我们陷入恐慌，听见炸弹爆裂声及爆炸声响，还看到大量浓烟。」
-
-派贝雷斯还指出，许多露宿街头的朋友也都逃走了。

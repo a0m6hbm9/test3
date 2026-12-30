@@ -1,3 +1,13 @@
+### How has 20 years in the EU changed Bulgaria and Romania?
+
+*2026-12-30 08:28*
+
+January 1 marks 20 years since Bulgaria and Romania joined the European Union, only 17 years after abandoning communism. How have the neighbors fared over the past two decades, and what has EU membership brought?
+
+標籤：World
+
+
+---
 ### India, Bangladesh spar over Hasina's bid to return
 
 *2026-12-30 07:42*
@@ -173,16 +183,6 @@ Major cracks in energy, trade, inflation, AI and government debt were exposed in
 *2026-12-29 09:30*
 
 More than 130 kilograms of explosives were found in a Berlin flat as Germany is getting ready for New Year's Eve. The majority of Germans would support banning private use of pyrotechnics, a new poll found.
-
-標籤：News
-
-
----
-### India news: Seven Naga men shot dead in Manipur
-
-*2026-12-29 06:44*
-
-The Tangkhul Naga community in Manipur has alleged that the Naga men's vehicles were shot at by Kuki militants.
 
 標籤：News
 

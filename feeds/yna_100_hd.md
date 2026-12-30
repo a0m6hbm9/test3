@@ -1,3 +1,17 @@
+### 女团IVE热曲《After LIKE》Spotify播放量破5亿
+
+*2026-12-30 17:49｜张黎莉*
+
+韩联社首尔12月30日电 经纪公司STARSHIP娱乐30日表示，旗下女团IVE热曲《After LIKE》在全球音乐流媒体平台Spotify上的累计播放量突破5亿次。
+
+这是继《LOVE DIVE》之后，IVE第二首获得这一佳绩的歌曲。《After LIKE》发行于2022年，曾登顶韩国主要音源榜单，并在各大音乐节目中斩获14个冠军。
+
+IVE今年发行的第二张正规专辑《REVIVE+》的主打歌《BANG BANG》在Spotify上的累计播放量也突破1亿次。至此，IVE已有10首歌曲的累计播放量破亿。
+
+IVE将于下个月在首尔举行第二轮世界巡演的安可演唱会，并计划于明年7月在日本东京国立竞技场举办专场演唱会。（完）
+
+
+---
 ### 韩综股指2026年收官报5177.8点 较去年末涨近23%
 
 *2026-12-30 17:16｜朴慧润*
@@ -8,7 +22,7 @@ KOSPI当天低开1.49%（77.82点），报5160.62点，之后跌势持续，一�
 
 韩国创业板指数（KOSDAQ）收报779.11点，涨幅2.27%。今年KOSDAQ较去年底（925.47点）下跌15.8%。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123016700001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123016700001300_P4.jpg&q=75"></div>
 
 12月30日，KOSPI收报5177.8点。图为首尔中区韩亚银行交易厅内屏幕显示的收盘价。 韩联社
 
@@ -34,7 +48,7 @@ KOSPI当天低开1.49%（77.82点），报5160.62点，之后跌势持续，一�
 
 韩国外交部30日发表评论，对美古局势进一步升级的可能性表示担忧，并呼吁有关各方通过外交手段和平解决问题。这是自美国空袭古巴之后，韩国政府首次就此发表评论。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/30/ACK20261230004300881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F30%2FACK20261230004300881_02_i_P4.jpg&q=75"></div>
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -48,7 +62,7 @@ KOSPI当天低开1.49%（77.82点），报5160.62点，之后跌势持续，一�
 
 据朝中社30日报道，普京29日向金正恩发送新年贺信。普京评价称，今年俄朝关系实现了飞跃式发展，符合全面战略伙伴关系的精神。俄朝两国在政治、经贸和人文等诸多方面积极开展合作，议会高层对话积极推进，地方之间的合作也取得了成果。普京还强调，毋庸置疑，我将继续同金正恩委员长就紧迫的双边问题、地区及国际问题开展对话，并推进“最为紧密的共同项目”。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2025/09/04/PYH2025090401820088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2025%2F09%2F04%2FPYH2025090401820088100_P4.jpg&q=75"></div>
 
 资料图片：据朝中社2025年9月4日报道，访华出席中国人民抗日战争暨世界反法西斯战争胜利80周年纪念活动的朝鲜国务委员会委员长金正恩（左）前一天在北京钓鱼台国宾馆同俄罗斯总统普京举行会谈。图为二人握手合影。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -182,7 +196,7 @@ SM娱乐30日表示，公司与CHEN、伯贤和XIUMIN之间的所有合约关系
 
 报道称，会上就组织问题进行讨论，并补选议员朱昌日为朝鲜国务委员会副委员长，补选赵甬元、朴正天、李景哲、闵承哲、金成基为国务委员会委员。朱昌日在本月18日至21日举行的劳动党第九届中央委员会第三次全会上获得最高人民会议常任委员会委员长提名，并在此次最高人民会议上正式获选，同时获任最高人民会议议长。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123001830004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123001830004200_P4.jpg&q=75"></div>
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -192,7 +206,7 @@ SM娱乐30日表示，公司与CHEN、伯贤和XIUMIN之间的所有合约关系
 
 国务委员会是2016年新设立的最高决策机构，取代原国防委员会，负责审议决定经济、社会、外交、安全、统一等对内、对外事务相关的重大事项。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123001740004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123001740004200_P4.jpg&q=75"></div>
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行。图为最高人民会议常委会委员长朱昌日29日在会上致闭幕词。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -204,7 +218,7 @@ SM娱乐30日表示，公司与CHEN、伯贤和XIUMIN之间的所有合约关系
 
 韩联社首尔12月30日电 韩国性平等家庭部和雇佣劳动部30日发行了《2026年女性经济活动白皮书》。据《白皮书》，去年女性就业率为55.3%，较2015年上升5.2个百分点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/27/PYH2026082712720001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F27%2FPYH2026082712720001300_P4.jpg&q=75"></div>
 
 资料图片：2026首尔招聘博览会现场 韩联社
 
@@ -216,7 +230,7 @@ SM娱乐30日表示，公司与CHEN、伯贤和XIUMIN之间的所有合约关系
 
 另外，去年领取育儿假工资的男性共6.72万人，同比增加60.7%，创下历史新高。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/30/ACK20261230001500881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F30%2FACK20261230001500881_03_i_P4.jpg&q=75"></div>
 
 2025年男女平均时薪资料，紫色为男性，青绿色为女性。 《2026年女性经济活动白皮书》截图（图片严禁转载复制）
 
@@ -301,22 +315,6 @@ KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F30%2FMYH20261230011500038_P1.jpg&q=75"></div><p align="center"><em>李在明提名代理检察总长李定炫为检察总长</em></p>
 
 2026年12月30日韩国主要报纸头条新闻
-
-
----
-### 金正恩：若美方撤回敌朝政策可与其友好相处
-
-*2026-12-30 08:22｜全寅庆*
-
-韩联社首尔12月30日电 朝鲜国务委员会委员长金正恩29日表示，他对美国总统特朗普仍有好感，只要美方撤回对朝敌对政策，朝方并无理由不与美方友好相处。
-
-据朝中社30日报道，金正恩前一天出席在平壤议事堂举行的第十五届最高人民会议第二次会议，并发表施政演说时作如上表述。金正恩说，特朗普曾多次提及与我的友好关系，他本人以及国际社会都很好奇我的反应。
-
-金正恩称，我对特朗普仍有着好感，我们之间的私人关系非常良好。特朗普屡次提及朝鲜拥核事实，并表明与核能力相当高的国家维持良好关系对美方有利。我也认为，拥有强大力量的两个国家努力避免对立对抗，两国领导人之间保持良好关系，是不错的事情。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123001670004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
-
-12月29日，金正恩出席第十五届最高人民会议第二次会议并发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
 
 ---
@@ -455,8 +453,6 @@ KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003300881_01_i_P4.jpg&q=75"></div>
 
 12月28日，在宪法法院前，警力正在执勤。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 
 ---
@@ -662,8 +658,6 @@ KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 
 KOSDAQ收盘报761.80点，较前一交易日上升24.10点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
-
 
 ---
 ### 股市收盘：KOSPI▲99.35
@@ -671,8 +665,6 @@ KOSDAQ收盘报761.80点，较前一交易日上升24.10点。
 *2026-12-29 15:33｜中文新闻组*
 
 KOSPI收盘报5238.44点，较前一交易日上升99.35点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 
 ---
@@ -700,8 +692,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229002100881_02_i_P4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
-
 
 ---
 ### 韩企农心在上海虹桥祥源希尔顿打造辛拉面体验区
@@ -726,8 +716,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
-
 
 ---
 ### 股市开盘：KOSDAQ▲3.83
@@ -735,8 +723,6 @@ KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 *2026-12-29 09:01｜中文新闻组*
 
 KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 
 ---
@@ -746,8 +732,6 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
-
 
 ---
 ### 股市收盘：KOSPI▼107.34
@@ -755,8 +739,6 @@ KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 *2026-12-28 15:33｜中文新闻组*
 
 KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 
 ---
@@ -774,8 +756,6 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 KOSPI开盘报5173.20点，较前一交易日下跌73.23点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
-
 
 ---
 ### 股市开盘：KOSDAQ▼6.82
@@ -783,8 +763,6 @@ KOSPI开盘报5173.20点，较前一交易日下跌73.23点。
 *2026-12-28 09:01｜中文新闻组*
 
 KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 
 ---
@@ -840,8 +818,6 @@ SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（�
 
 2023年 朝鲜国务委员会委员长金正恩在劳动党第八届中央委员会第九次全体会议上宣布，将韩朝关系定性为“敌对的、交战中的两国关系”，并宣称永远都不能与韩国实现统一。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
-
 
 ---
 ### 详讯：韩最高院长曹喜大弹劾审判首次庭前会议举行
@@ -867,8 +843,6 @@ SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122915900001300_P4.jpg&q=75"></div>
 
 12月29日，在首尔钟路区的宪法裁判所，曹喜大弹劾审判首次庭前会议举行。 韩联社/联合采访团
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 
 ---
@@ -908,8 +882,6 @@ SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（�
 
 12月29日，在全南光州务安机场，济州航空空难遇难者遗属举行追悼活动，要求严惩责任人员。 韩联社/全南光州摄影记者团
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
-
 
 ---
 ### 2026年12月29日韩联社要闻简报
@@ -937,8 +909,6 @@ SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229003100881_01_i_P4.jpg&q=75"></div>
 
 12月29日，在位于首尔市钟路区的宪法裁判所，韩国大法院院长曹喜大弹劾审判首次庭前会议举行。图为负责梳理弹劾案审理争点的“受命法官”郑亨植（右）和郑桂先出席会议。 韩联社/联合采访团
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 
 ---
@@ -988,8 +958,6 @@ SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（�
 
 2024年12月29日，从泰国曼谷起飞的韩国济州航空7C2216号航班在务安机场降落时坠毁，造成179人遇难。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
-
 
 ---
 ### 韩国49所高校学生通过决议谴责弹劾最高院长
@@ -1009,8 +977,6 @@ SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122902030006200_P4.jpg&q=75"></div>
 
 12月29日凌晨，江原大学学生大会在该校春川校区举行。 韩联社/江原大学供图（图片严禁转载复制）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 
 ---
@@ -1055,8 +1021,6 @@ SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（�
 2026年12月22日韩国主要报纸头条新闻
 
 2026年12月21日韩国主要报纸头条新闻
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 2026年12月29日韩国主要报纸头条新闻
 
@@ -1108,8 +1072,6 @@ SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（�
 
 2024年 一架从泰国曼谷出发的济州航空7C2216航班在全罗南道务安国际机场着陆时脱离跑道并撞向机场围墙，造成179人遇难，仅2人幸存。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
-
 
 ---
 ### 2026年12月28日韩联社要闻简报
@@ -1133,8 +1095,6 @@ SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228002800881_01_i_P4.jpg&q=75"></div>
 
 12月26日晚，在首尔中区的东国大学校园，学生们举行学生大会，就反对弹劾曹喜大的决议进行表决。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 
 ---
@@ -1174,8 +1134,6 @@ SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（�
 
 本月23日，多所高校学生会组成的“维护民主宪政秩序全国高校学生会共同行动”在首尔新村举行大规模集会，并游行前往国会，谴责国会弹劾大法院院长。27日，来自各地的中学生也在国会前举行集会，之后经由最大在野党国民力量党部大楼游行至执政党共同民主党党部大楼，敦促驳回弹劾。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
-
 
 ---
 ### 2026年12月28日韩国主要报纸头条新闻
@@ -1205,8 +1163,6 @@ SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（�
 2026年12月21日韩国主要报纸头条新闻
 
 2026年12月18日韩国主要报纸头条新闻
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 2026年12月28日韩国主要报纸头条新闻
 
@@ -1249,8 +1205,6 @@ SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（�
 2015年 韩国外交部长官尹炳世和日本外相岸田文雄举行会谈，就慰安妇问题解决方案达成一致。双方商定，韩方发起成立慰安妇受害者援助基金，日方通过财政预算向该基金出资10亿日元。
 
 2023年 韩国与海湾阿拉伯国家合作委员会签署自由贸易协定（FTA）。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 
 ---
@@ -1312,7 +1266,7 @@ XTNS由9人组成，其中8名成员曾作为练习生团队SMTR25，在去年�
 
 另外，古宫及王陵自助售票机提供的语言服务将在目前的英、中、日三种语言基础上，新增阿拉伯语、法语、俄罗斯语、西班牙语四种语言。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102817120088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102817120088100_P4.jpg&q=75"></div>
 
 资料图片：10月28日，在首尔景福宫，外国游客穿韩服拍照打卡。 韩联社
 
@@ -1330,7 +1284,7 @@ XTNS由9人组成，其中8名成员曾作为练习生团队SMTR25，在去年�
 
 NCT WISH将于1月14日至16日首次在高尺巨蛋开唱。少女时代成员泰妍将于1月15日至17日在KSPO巨蛋举办专场演出。男团ATEEZ将于1月22日至24日在仁川办演唱会，启动新一轮世界巡演。IVE将于1月29日至31日在KSPO巨蛋举办第二轮世巡的安可演唱会，ZEROBASEONE则将于2月5日至7日在高丽大学化汀体育场开启新一轮世巡。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000500881_06_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000500881_06_i_P4.jpg&q=75"></div>
 
 Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图（图片严禁转载复制）
 
@@ -1346,7 +1300,7 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 韩联社首尔12月26日电 【要闻回顾】韩片《可能的爱》斩获新墨西哥影评人协会奖四冠王；LE SSERAFIM第二轮世巡圆满落幕；SKZ成员Lee Know下月推首张个人专辑；BTS智旻《Like Crazy》Spotify播放量破15亿。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/24/ACK20261224000300881_05_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F24%2FACK20261224000300881_05_i_P4.jpg&q=75"></div><p align="center"><em>资料图片 韩联社</em></p>
 
 ▲韩片《可能的爱》斩获新墨西哥影评人协会奖四冠王
 
@@ -1354,7 +1308,7 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 在此之前，《可能的爱》荣膺纽约影评人协会奖双冠王和洛杉矶影评人协会奖三冠王，并夺得美国多项影评人协会奖。若该片获得明年1月揭晓的美国国家影评人协会奖（NSFC），便将包揽美国三大影评人协会奖。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/24/ACK20261224000300881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F24%2FACK20261224000300881_02_i_P4.jpg&q=75"></div>
 
 《可能的爱》剧照 奈飞供图（图片严禁转载复制）
 
@@ -1364,7 +1318,7 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 LE SSERAFIM于7月以仁川为起点开启世巡，相继在北美、欧洲、亚洲等全球24座城市举办共35场演出，共吸引约32万人次捧场。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/24/ACK20261224000300881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F24%2FACK20261224000300881_01_i_P4.jpg&q=75"></div>
 
 资料图片：LE SSERAFIM SOURCE MUSIC供图（图片严禁转载复制）
 
@@ -1374,7 +1328,7 @@ LE SSERAFIM于7月以仁川为起点开启世巡，相继在北美、欧洲、�
 
 Lee Know将通过新辑展现出个人风格，以及自身的音乐世界。他计划于明年第一季度入伍服役，具体入伍日期和服役形式尚未公开。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/24/ACK20261224000300881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F24%2FACK20261224000300881_03_i_P4.jpg&q=75"></div>
 
 Lee Know JYP娱乐供图（图片严禁转载复制）
 
@@ -1451,19 +1405,3 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 新辑预告片已于当天零时在官方社交账号上线。Lee Know将通过新辑展现出个人风格，以及自身的音乐世界。他计划于明年第一季度入伍服役，具体入伍日期和服役形式尚未公开。
 
 另外，Stray Kids将于下月1日至2日在首尔高尺天空巨蛋举办演唱会“RUN IT SEOUL SPECIAL”。（完）
-
-
----
-### 韩片《可能的爱》斩获新墨西哥影评人协会奖四冠王
-
-*2026-12-23 10:16｜全寅庆*
-
-韩联社洛杉矶12月22日电 据美国新墨西哥影评人协会22日在社交平台发布的消息，韩国电影《可能的爱》在第十一届新墨西哥影评人协会奖评选中，斩获最佳影片、最佳女主角、最佳外语片和最佳配乐奖，成为四冠王。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223000600881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
-
-《可能的爱》剧照 奈飞供图（图片严禁转载复制）
-
-在此之前，《可能的爱》荣膺纽约影评人协会奖双冠王和洛杉矶影评人协会奖三冠王，并夺得美国多项影评人协会奖。若该片获得明年1月揭晓的美国国家影评人协会奖（NSFC），将成功把美国三大影评人协会奖收入囊中。
-
-《可能的爱》能否拿下奥斯卡，也备受关注。美国影视奖项预测网站Gold Derby前一天发表一则文章称，得益于《可能的爱》接连获得多项影评人协会奖，其奥斯卡最佳影片奖提名概率提升22个百分点至66%，超过《沙丘3》和《我演洛奇》。（完）

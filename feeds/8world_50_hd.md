@@ -554,7 +554,7 @@ Facebook专页SGRV ADMIN星期二（29日）发布的视频显示，事发时，
 
 *2026-12-30 10:57｜8world*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/09/30/vlcsnap-2022-09-30-09h29m16s624.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F09%2F30%2Fvlcsnap-2022-09-30-09h29m16s624.jpg%3Fitok%3DW6eVA_FK&q=75"></div>
 
 针对有媒体报道指明年将有近1万9000个组屋单位达到最低居住年限（MOP），建屋发展局澄清说，明年达到这一年限并符合转售条件的组屋单位约有1万5000个。
 

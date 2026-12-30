@@ -554,7 +554,7 @@ Facebook专页SGRV ADMIN星期二（29日）发布的视频显示，事发时，
 
 *2026-12-30 10:57｜8world*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/09/30/vlcsnap-2022-09-30-09h29m16s624.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F09%2F30%2Fvlcsnap-2022-09-30-09h29m16s624.jpg%3Fitok%3DW6eVA_FK&q=75"></div>
 
 针对有媒体报道指明年将有近1万9000个组屋单位达到最低居住年限（MOP），建屋发展局澄清说，明年达到这一年限并符合转售条件的组屋单位约有1万5000个。
 
@@ -2444,7 +2444,7 @@ Emilie本月迎来第3胎，诞下一名女儿，却有网民指责她试图以�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_food_soonli_yongtaufoo_2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_food_soonli_yongtaufoo_2.jpg%3Fitok%3D0Y1yBcqV&q=75"></div>
 
 （图：Ivan Tan/Google、Hawkers United - Dabao 2020 FB）
 
@@ -2556,21 +2556,213 @@ Emilie本月迎来第3胎，诞下一名女儿，却有网民指责她试图以�
 
 
 ---
-### 李炳宪女儿机上哭不停，李珉廷忙向乘客道歉！
+### 网络酸民哪里来的底气？损人不利己，他们图的是什么?
 
-*2026-12-30 16:11｜vibes by 8world*
+*2026-12-30 16:44｜高明*
 
-摘要：李珉廷通过 YouTube 频道“李珉廷 MJ”分享一家四口首次单独出国的视频，记录与李炳宪及一对子女前往东京迪士尼乐园。
+摘要：网络酸民常借匿名环境卸下责任感，把猜测当事实、把恶意包装成直率，进而肆意攻击他人。
 
-飞机滑行时，3岁女儿李瑞伊因害怕起飞哭闹，直喊“不是要出发了吗？我好害怕”，机上气氛一度紧张。
+酸民行为多源于嫉妒、幸灾乐祸、跟风围攻和刷存在感，也有人打着“正义”旗号发泄攻击欲。
 
-李珉廷当场安抚女儿，也主动代她向周围乘客道歉；抵达东京后，李珉廷坦言女儿当时哭闹不止，让她十分紧张。
+恶毒评论会带来真实心理伤害；言论自由不等于免责，批评应建立在事实与理据上。
+
+面对酸言酸语，无须过度纠缠，但应适时澄清事实、保留证据，理性维护自身权益。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_lifetips_internet-trolls_01.jpg%3Fitok%3DLywFPPGF&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
+
+在这个人人都能发言的网路时代，表达变得前所未有的容易，但也滋生了一个令人忧虑的族群——网络酸民（Internet Trolls）。
+
+有些人躲在屏幕后面，仿佛戴上了匿名面具，便自以为拥有了批评天下、羞辱他人的权力。
+
+他们不问事实、不求证据，把猜测当真相，把恶意包装成“直言不讳”；一旦被要求负责，反而理直气壮地指责别人“没有雅量、开不起玩笑”。
+
+冷静下来想想，酸民费尽心思敲键盘去伤害一个素昧平生的人，其实既不能让自己多赚一分钱，也无法改善自己的生活。
+
+这种典型的“损人不利己”，究竟图的是什么？他们哪来的底气？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_lifetips_internet-trolls_02.jpg%3Fitok%3Devm-9bbr&q=75"></div>
+
+在现实生活中，恶言相向需要顾忌形象、承担人际或社会评价的代价。但到了网络世界，一个头像、一串昵称就成了“安全掩体”。在责任感极度松动的匿名环境里，平时受到约束的情绪、偏见与攻击性少了阻力，便一股脑儿地释放出来。然而，匿名不代表无责，隐藏身份也不意味着可以任意践踏他人。
+
+这类酸民最喜欢看别人跌倒——你成功，他说你是运气好；你风光，他便急着落井下石。这正是心理学所说的“幸灾乐祸”（Schadenfreude）。他们不需要努力让自己变强，只要看到优秀的人遭遇挫折，就能在心里获得“你看，你也不过如此”的隐秘快感。这种优越感极其廉价，却能暂时缓解他们内心的自卑与不平衡。
+
+每当有人被推上风口浪尖，评论区常出现一面倒的围攻。许多酸民连来龙去脉都没搞清，就跟着起哄谩骂。当大家都在骂时，跟着站队既安全又省去独立思考的麻烦。更现实的是，几句尖酸刻薄的话若换来点赞、转发或争吵，便能给发言者带来短暂的“被关注感”。可惜，人多不代表真相，声大也不代表正义。
+
+不少酸民并不觉得自己在害人，反而自以为在“替天行道”。把自己架上道德制高点，仿佛就能肆无忌惮地使用难听的字眼，把对方批得体无完肤。但指出问题需要理据，发泄情绪才会辱骂人格。真正有原则的人懂得保留尊重；急着审判别人的人，往往只是借着正义之名，满足自己的攻击欲。
+
+面对面说话时，对方的表情与语气能提醒我们言辞的分寸。但在屏幕前，活生生的人被简化成了一个头像和一段文字，共情能力随之断崖式下降。随手敲下的一句恶毒评论，可能毁掉别人一整天，甚至造成长期的心理创伤。当人不再把对方当成真实的人，残忍便变得轻率。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_lifetips_internet-trolls_03.jpg%3Fitok%3DKvX4-oGt&q=75"></div>
+
+社会当然需要批评，不同的声音也不应一概被贴上“酸民”的标签。但批评必须建立在事实与理据之上。言论自由保障的是表达的空间，而不是免除责任的护身符；若只顾着散播不实言论、恶意诋毁，却拒绝核实与道歉，自由便沦为了伤人的工具。
+
+我们需要的不是人人都说好话，而是每个人都懂得：说话有分寸，批评有根据，做人有底线。
+
+面对酸言酸语，我们不必每句都认真纠缠，以免陷入无休止的内耗；但沉默不代表纵容，必要时依然要澄清事实、保留证据，维护自身权益。
+
+標籤：网络酸民、酸民、键盘侠、网络霸凌、网络暴力、r人性、心理
+
+
+---
+### 郑嘉颖被指脾气差，黄智贤为好友平反
+
+*2026-12-30 16:25｜vibes by 8world*
+
+摘要：郑嘉颖近日再缺席“铁马家族”圣诞聚会兼黄嘉乐生日派对，再度引发成员不和揣测。
+
+黄智贤出席活动时为相识30多年的郑嘉颖平反，直言外界因不熟悉而误解他，强调对方其实人很好。
+
+黄智贤表示，郑嘉颖近年常缺席活动，主要因忙着照顾3名儿子；郑嘉颖过往也曾表明会减少应酬，以家庭为先。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_kevincheng_benwong.jpg%3Fitok%3D0R5jT5Vq&q=75"></div>
+
+（综合讯） 香港艺人郑嘉颖近日再度缺席“铁马家族”的圣诞聚会兼黄嘉乐48岁生日派对，引发外界对成员不和的揣测，其性格及脾气也再次成为讨论焦点。
+
+黄智贤与郑嘉颖相识超过30年，更是对方3名儿子的干爹。
+
+据港媒《 香港01》报道，黄智贤昨天（29日）出席新剧活动被问及好友近年屡次缺席聚会，而且性格急躁、难相处时，立即为好友平反，笑言：“我比他更急躁！他经常叫我冷静一点！”
+
+他认为，外界对郑嘉颖有所误解，是因为与对方不够熟悉。“你们跟他不熟而已，他人很好的！你们跟他熟一点，他真的是个很好的人！”
+
+被问及近日是否有私下关心好友的近况，黄智贤坦言，没有特地过问，认为真正的好朋友之间无需多作解释。
+
+“大家是好朋友，懂的就懂。每个人都有自己的想法，况且他现在忙着照顾孩子，很多时候都会缺席一些活动，不需要多解释。”
+
+至于郑嘉颖照顾3名儿子是否压力很大，有没有私下向他吐苦水，黄智贤笑言，应该直接询问当事人，并强调好友现在确实忙于照顾孩子。
+
+当被追问两人是否有交流育儿心得时，黄智贤更幽默回应：“我照顾的是狗狗！照顾的方式不一样！”
+
+“铁马家族”5名成员上一次公开晒出全员合照已是2021年。郑嘉颖近年接连缺席黄嘉乐及马国明的婚礼，这次也未现身圣诞兼庆生聚会，令不和传闻再度甚嚣尘上。
+
+郑嘉颖过去曾解释，一天只有24小时，不同人生阶段需要有所取舍，因此会减少“浪费时间”的应酬，以家庭为先。
+
+標籤：郑嘉颖、Kevin Cheng、Ben Wong、黄智贤
+
+
+---
+### 李炳宪女儿机上哭不停，李珉廷忙向乘客道歉！
+
+*2026-12-30 16:11*
+
+Edition:
+
+vibes
+
+- [x] 简体 繁体
+
+- [x]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white_0.png%3Fitok%3DD2kAX3BU&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716953766.png%3Fitok%3D35TUEQBR&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716958030.png%3Fitok%3D1mlV5okI&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716955593.png%3Fitok%3DVtwqlL29&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
+
+* 25-34ºC * PSI 31-41 * PM2.5 5-13 Cloudy
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+分钟
+
+此音频由AI生成
+
+词典
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
+
+字号
+
+* 极小 * 小 * 中 * 大 * 特大
+
+收藏 分享
+
+UH-OH! 难免有故障。请稍后再试。
+
+* E-News
+
+30/12/2026 08:07
+
+30/12/2026 10:31
+
+30/12/2026 08:56
+
+* JK-zone
+
+* 发布: 30 Dec 2026 16:17 * 更新: 16分钟前
+
+点选设定，提升 Google搜索功能。知道了
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_lee_byung-hun_lee_min-jung_01.jpeg%3Fitok%3D-YbNxLiK&q=75"></div>
+
+（图：互联网）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+点击文内词语，看词语解释、发音及翻译
+
+收藏 收藏
+
+分享
+
+In Brief 摘要
+
+Lee Byung-hun's daughter keeps crying on plane, Lee Min-jung apologises to passengers
+
+* Lee Min-jung shared a video on her YouTube channel, “Lee Min-jung MJ”, of her family of four travelling overseas alone for the first time, documenting a trip to Tokyo Disneyland with Lee Byung-hun and their two children. * As the plane was taxiing, their 3-year-old daughter cried and fussed because she was afraid of take-off, repeatedly saying, “Weren’t we about to leave? I’m so scared.” The atmosphere on board became tense for a time. * Lee Min-jung comforted her daughter on the spot and also took the initiative to apologise to nearby passengers on her behalf. After arriving in Tokyo, Lee Min-jung admitted she had been very nervous as her daughter would not stop crying at the time.
+
+* 李珉廷通过 YouTube 频道“李珉廷 MJ”分享一家四口首次单独出国的视频，记录与李炳宪及一对子女前往东京迪士尼乐园。 * 飞机滑行时，3岁女儿李瑞伊因害怕起飞哭闹，直喊“不是要出发了吗？我好害怕”，机上气氛一度紧张。 * 李珉廷当场安抚女儿，也主动代她向周围乘客道歉；抵达东京后，李珉廷坦言女儿当时哭闹不止，让她十分紧张。
 
 （综合讯）韩国夫妻档李炳宪和李珉廷日前搭乘飞往日本东京的班机时，女儿李瑞伊突然放声大哭，让李珉廷忍不住向其他乘客道歉。
 
@@ -2586,91 +2778,251 @@ Emilie本月迎来第3胎，诞下一名女儿，却有网民指责她试图以�
 
 抵达东京后，李珉廷再次打开摄像机，并解释当时的情况：“现在女儿在笑，但她在飞机上害怕得哭闹不止，真的很难熬。当时特别紧张。”
 
-標籤：李炳宪、Lee Byung Hun、李珉廷、Lee Min Jung
+23/12/2026 18:37
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_bh-ent.jpg%3Fitok%3DRBjytjFo&q=75"></div>
 
----
-### 5种茶绝对不要喝
+28/08/2026 07:10
 
-*2026-12-30 15:19｜vibes by 8world*
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2F20260828_ent_lee-dahee-1.jpg%3Fitok%3DW-Qvbjno&q=75"></div>
 
-摘要：喝茶也有讲究，若冲泡、保存或选择不当，原本养生的茶饮可能变成健康负担。
+24/11/2025 15:23
 
-65°C以上的滚烫茶会反复刺激食道，增加风险；冰茶虽无毒，但肠胃敏感者或空腹饮用，容易腹痛、腹胀。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F24%2F20251124entleebyunghunbambam.jpg%3Fitok%3DhgE3kISf&q=75"></div>
 
-含糖茶除了茶味，也摄入大量游离糖，可能造成血糖波动、肥胖和蛀牙；“瘦身茶”多靠泻药或利尿成分，长期喝恐致脱水和电解质失衡。
+13/09/2025 12:00
 
-隔夜茶并非一定“致癌”，关键在保存是否妥当；浓茶则因咖啡因和茶多酚较高，可能引发胃部不适、心悸失眠，并影响铁与钙吸收。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F13%2F20250913_ent_lee-byung-hun-1.jpg%3Fitok%3DtXQ5GnXY&q=75"></div>
 
-本摘要由AI辅助生成，仅供参考
+11/08/2025 12:18
 
----
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F11%2F20250811_ent_lee-min-jung.jpg%3Fitok%3D-9C3Qcnh&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_bodysos_avoid-drinking-5-types-of-tea_01.jpg%3Fitok%3DCJNopnfE&q=75"></div>
+24/03/2025 15:42
 
-忙碌之余泡上一杯清茶，是许多人生活中惬意又养生的习惯。然而，茶虽好喝，却并非随时随地、来者不拒。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F24%2F20250324_ent_leebyunghun.jpeg%3Fitok%3DwWMzP3oe&q=75"></div>
 
-如果冲泡方式不对、存放不当，或是挑错了种类，一杯原本用来滋养身心的茶，反而可能悄悄变成健康的负担。
+每周接收最夯娱乐生活内容
 
-从现代营养学和食品安全的角度来看，以下这5种茶各有不同的隐患，日常饮用时一定要多留个心眼。
+一机在手，掌握天下事
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_bodysos_avoid-drinking-5-types-of-tea_02.jpg%3Fitok%3DpdwgPqV-&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
+天天送上精选好内容！
 
-“滚烫”的定义以高于65°C为准。世界卫生组织旗下的国际癌症研究机构已将65°C以上的热饮列为2A类致癌物。滚烫的茶水会反复烫伤食道黏膜，日积月累，便增加了食道癌的风险。
+1m 26s
 
-冰茶本身并无“毒性”，只是低温容易刺激胃肠道黏膜。对于肠胃本就敏感的人，或是在空腹状态下，喝下去很容易招致腹痛、腹胀等不适。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F1798512626-image.jpg%3Fitok%3DFvpFBGsQ&q=75"></div>
 
-无论是街头的手摇茶还是超市的瓶装甜茶，喝下去的往往不只是茶香，还有大量的游离糖。它不仅容易引起血糖波动，也会悄悄带来肥胖、蛀牙和代谢负担。
+1m 26s
 
-许多标榜排毒瘦身的茶饮，其实暗含番泻叶、决明子等泻药或利尿剂成分。它们减掉的只是水分，并非脂肪；长期饮用，反而会换来肠道功能紊乱、脱水与电解质失衡。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F1798540548-image.jpg%3Fitok%3Dp4eEzTxI&q=75"></div>
 
-隔夜茶常背负“致癌”的骂名，但只要保存得当（如密封冷藏），它的亚硝酸盐含量其实远低于安全标准；真正让人拉肚子的，是久置后滋生的细菌。
+1m 17s
 
-浓茶则是咖啡因与茶多酚的“重灾区”，空腹饮用容易刺激胃酸、引发心悸或失眠，还会妨碍身体吸收铁与钙。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F1798080922-image.jpg%3Fitok%3DVMrLRqbA&q=75"></div>
 
-標籤：茶、喝茶、品茗、养生、健康生活、饮食禁忌
+1m 10s
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F1798080619-image.jpg%3Fitok%3DXak-Rp8U&q=75"></div>
 
----
-### 食谱：新马风味排骨王
+更多内容
 
-*2026-12-30 14:35｜vibes by 8world*
+20岁中国男星荣梓杉被控性侵案 警方证实已逮捕，律师示警最重死刑
 
-材料：排骨(小排或腩排）/500g生抽/1汤匙蚝油/1汤匙绍兴酒/1汤匙盐/少许白糖/1茶匙白胡椒粉/少许鸡蛋（打成液）/半个 玉米粉/1.5茶匙食用油/适量番茄酱/2汤匙白醋/1汤匙* 白糖/1.5汤匙生抽/1茶匙蚝油/1茶匙清水/3汤匙黑醋/1茶匙（可选）辣椒酱/1茶匙（可选）蒜末/1汤匙姜末/1茶匙青椒/适量（可选）红椒/适量（可选）做法：1. 排骨切成适合入口的大小，用清水洗净后沥干，再用厨房纸巾擦干表面水分。2. 放入大碗中，加入生抽、蚝油、料酒、盐、白糖和白胡椒粉，充分抓拌均匀，让调味料渗入排骨。3. 加入鸡蛋液和玉米粉，再次抓拌，让每块排骨均匀裹上腌料。盖好，放入冰箱冷藏腌制至少30分钟。4. 锅中倒入适量食用油，加热至170°C。放入排骨，以中火炸至金黄色并确保内部熟透。捞起沥油备用。想要外皮更加酥脆，可提高油温后复炸20秒，迅速捞起。5. 准备一个小碗，加入番茄酱、白醋、白糖、生抽、蚝油和清水，搅拌均匀成酸甜酱汁，备用。喜欢味道更有层次，可以加入1茶匙黑醋和1茶匙辣椒酱。6. 锅中留少许食用油，加入蒜末和姜末，以小火炒香，直到闻到浓郁的蒜姜香气。7. 倒入预先调好的酸甜酱汁，用小火慢慢煮至微微沸腾，期间轻轻搅拌，让糖完全融化。煮至酱汁稍微浓稠、呈现油亮光泽。8. 加入炸好的排骨，快速翻炒，让每块排骨均匀裹上浓郁酱汁。如果喜欢，可以加入青椒和红椒，快速翻炒至酱汁牢牢附着在排骨表面，立即关火盛盘。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjlmZWMxODMxOTA2Yzg2OWMxYTQ5YWVkZjU4NmQxZTYyZTIxZGVjYTIzYzEwNzIzOGMyZDljYzYzNzVjMDFiNDEiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_food_king-of-pork-ribs-recipe.jpeg%3Fitok%3DVslfRzH9&q=75"></div>
+本地歌手李俊纬宣布离婚，坦言遗憾却也感恩这段经历让自己成长
 
-（食谱、图：Mr. Peter Cooking Show FB）
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjZkMjU2ZWU2NzlhYmRmOTI2NmM0MTJiMjhjY2RhODhkY2IwMTgxMmM1ODEyMzExNmQxMTVhNzFlYmYzZGU3NzgiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75"></div>
 
-排骨(小排或腩排）/500g 生抽/1汤匙 蚝油/1汤匙 绍兴酒/1汤匙 盐/少许 白糖/1茶匙 白胡椒粉/少许 鸡蛋（打成液）/半个 玉米粉/1.5茶匙 食用油/适量 番茄酱/2汤匙 白醋/1汤匙 * 白糖/1.5汤匙 生抽/1茶匙 蚝油/1茶匙 清水/3汤匙 黑醋/1茶匙（可选） 辣椒酱/1茶匙（可选） 蒜末/1汤匙 姜末/1茶匙 青椒/适量（可选） 红椒/适量（可选）
+半年前才温馨同框，台湾歌仔戏大师叶青宣布与狄莺划清界线！师徒闹翻原因曝光
 
-1. 排骨切成适合入口的大小，用清水洗净后沥干，再用厨房纸巾擦干表面水分。 2. 放入大碗中，加入生抽、蚝油、料酒、盐、白糖和白胡椒粉，充分抓拌均匀，让调味料渗入排骨。 3. 加入鸡蛋液和玉米粉，再次抓拌，让每块排骨均匀裹上腌料。盖好，放入冰箱冷藏腌制至少30分钟。 4. 锅中倒入适量食用油，加热至170°C。放入排骨，以中火炸至金黄色并确保内部熟透。捞起沥油备用。想要外皮更加酥脆，可提高油温后复炸20秒，迅速捞起。 5. 准备一个小碗，加入番茄酱、白醋、白糖、生抽、蚝油和清水，搅拌均匀成酸甜酱汁，备用。喜欢味道更有层次，可以加入1茶匙黑醋和1茶匙辣椒酱。 6. 锅中留少许食用油，加入蒜末和姜末，以小火炒香，直到闻到浓郁的蒜姜香气。 7. 倒入预先调好的酸甜酱汁，用小火慢慢煮至微微沸腾，期间轻轻搅拌，让糖完全融化。煮至酱汁稍微浓稠、呈现油亮光泽。 8. 加入炸好的排骨，快速翻炒，让每块排骨均匀裹上浓郁酱汁。如果喜欢，可以加入青椒和红椒，快速翻炒至酱汁牢牢附着在排骨表面，立即关火盛盘。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjI5ZmMzNmI0OTM5MzI5ODgzZTdiOTM0YmQwNGQ2ZjM3YmRkZWE0YzUyNGNkZmQ5NDgyYmM1NzYzOWVlODc1OTQiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75"></div>
 
-標籤：食谱大全、食谱、猪肉、排骨
+误以为好友手机有问题还摔下楼梯，童爱玲患上眼疾动手术！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjkwOTRkZjA1MjYyN2VlODRjN2Y1OGJiOGM0YjU2MzdjMjQ2Mjk2OWQ5NTk0YjRlMDQ4MjlhZmY3ZDk5NmM3MmQiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75"></div>
+
+28/12/2026 23:12
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261229_ent_music_local-chinese-new-year-song-celebrates-the-spirit-of-homecoming_01.png%3Fitok%3DaOdw05Ki&q=75"></div>
+
+28/12/2026 19:04
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_sandra-ng.jpg%3Fitok%3D59ysoF82&q=75"></div>
+
+28/12/2026 07:23
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261228_ls_onitsuka-tiger-cover.jpg%3Fitok%3DsH-EArYG&q=75"></div>
+
+* 星闻
+
+25/12/2026 20:31
+
+5
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_jennifertse_deborahlee.jpg%3Fitok%3D-Z1F5VsH&q=75"></div>
+
+25/12/2026 21:23
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_vivianhsu.jpg%3Fitok%3DhN1iIOQC&q=75"></div>
+
+* 生活够IN
+
+27/12/2026 19:00
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261228_huimaster2027_thumbnail.png%3Fitok%3D03OFZd5w&q=75"></div>
+
+22/12/2026 05:37
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_zheng-ge-ping-calvert-tay-1.jpg%3Fitok%3D9Fnsd7E2&q=75"></div>
+
+25/12/2026 00:53
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_yasminne_cheng_001.jpg%3Fitok%3DUVPIY6BX&q=75"></div>
+
+25/12/2026 18:30
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_cheungtatming.jpg%3Fitok%3DjwM1JJJR&q=75"></div>
+
+精选内容速递，时时刻刻掌握最新动态。
+
+- [x] 8world
+
+- [x] vibes by 8world
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fvibes_app.png%3Fitok%3DrxgVNRiG&q=75"></div>
+
+Mediacorp News Group © 2026
+
+✓
 
 
 ---
 ### 台湾女主播刘方慈染手足口病，手脚脱皮、指甲全掉光
 
-*2026-12-30 14:24｜vibes by 8world*
+*2026-12-30 14:24*
 
-（综合讯）手足口病并非儿童专属疾病，成人感染后也可能出现严重症状！台湾民视新闻主播刘方慈（艺人刘香慈的妹妹）约一年前感染肠病毒，患上手足口病，不仅全身长满红疹及水泡、手脚大面积脱皮，还出现脱发症状，就连20片手指甲及脚趾甲也相继脱落。历经一年的恢复期，刘方慈近日在社媒发文，分享这段难忘的患病经历。刘方慈透露，曾有好几名医生对她说：“你是我看过成人感染肠病毒中最严重的活人案例！”她忆述，自己从发烧开始，整整两个星期饱受折磨，手脚脱皮后，接着出现脱发症状，更令她惊恐的是，指甲也陆续脱落。当时，她全身长满红疹及水泡，又痒又痛，却因为担心留下疤痕而不敢抓痒，甚至半夜痒得无法入睡。她透露，当时服用了大量类固醇及抗组胺药物，整个人“肿得像猪头”。手脚大面积脱皮也严重影响她的日常生活，即使只是触碰卫生纸，也犹如被针刺般疼痛，双脚踩在地上更像走在布满碎石的路上。这段患病经历让她深刻体会到人类的渺小与脆弱。如今距离患病已满一年，刘方慈的20片指甲终于全部重新长出，让她感慨：“终于拼上复原的最后一块拼图。”她也晒出当时患病的照片，透露其中一张露脸照已是症状明显消退后的模样，原本脸上布满疹子，并强调这些照片还只是病情的“冰山一角”。近日得知朋友家中的孩子被同学传染肠病毒，刘方慈决定以自身惨痛的经历提醒大家，千万不要小看手足口病，也不要因为贪图方便而心存侥幸，忽略戴口罩、勤洗手及适当隔离等防护措施。她最后也祝愿大家：“愿大家这辈子都不要得到！”
+Edition:
 
-摘要：台湾主播刘方慈约一年前感染肠病毒，患上严重手足口病，近日发文公开这段漫长又艰难的患病经历。
+vibes
 
-刘方慈当时全身布满红疹和水泡，手脚大面积脱皮、脱发，20片手指甲及脚趾甲也陆续脱落，医生直言属罕见严重成人案例。
+- [x] 简体 繁体
 
-历经一年恢复，刘方慈的指甲终于全部长回。她也借此提醒大众别轻视手足口病，应做好戴口罩、勤洗手及适当隔离。
+- [x]
 
-本摘要由AI辅助生成，仅供参考
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
 
----
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_crystalliu.jpg%3Fitok%3DNbCmR3eA&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white_0.png%3Fitok%3DD2kAX3BU&q=75"></div>
 
-（综合讯） 手足口病并非儿童专属疾病，成人感染后也可能出现严重症状！
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716953766.png%3Fitok%3D35TUEQBR&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716958030.png%3Fitok%3D1mlV5okI&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716955593.png%3Fitok%3DVtwqlL29&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
+
+* 25-34ºC * PSI 31-41 * PM2.5 5-13 Cloudy
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+分钟
+
+此音频由AI生成
+
+词典
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
+
+字号
+
+* 极小 * 小 * 中 * 大 * 特大
+
+收藏 分享
+
+UH-OH! 难免有故障。请稍后再试。
+
+* E-News
+
+30/12/2026 08:07
+
+30/12/2026 10:31
+
+30/12/2026 08:56
+
+* 发布: 30 Dec 2026 14:31 * 更新: 1小时前
+
+点选设定，提升 Google搜索功能。知道了
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_crystalliu.jpg%3Fitok%3DNbCmR3eA&q=75"></div>
+
+（图：艺人社交媒体）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+点击文内词语，看词语解释、发音及翻译
+
+收藏 收藏
+
+分享
+
+In Brief 摘要
+
+Taiwan anchor Crystal Liu contracts hand, foot and mouth disease, with peeling skin on hands and feet and all her nails falling out
+
+* Taiwan anchor Crystal Liu contracted an enterovirus about a year ago and developed a severe case of hand, foot and mouth disease. She recently shared a post publicly recounting the long and difficult ordeal. * At the time, Liu was covered in red rashes and blisters. Large areas of skin peeled from her hands and feet, she lost hair, and all 20 fingernails and toenails gradually fell off. Doctors said it was a rare and severe adult case. * After a year of recovery, all of Liu's nails have finally grown back. She also used the experience to remind the public not to underestimate hand, foot and mouth disease, and to wear masks, wash their hands frequently and undergo appropriate quarantine.
+
+* 台湾主播刘方慈约一年前感染肠病毒，患上严重手足口病，近日发文公开这段漫长又艰难的患病经历。 * 刘方慈当时全身布满红疹和水泡，手脚大面积脱皮、脱发，20片手指甲及脚趾甲也陆续脱落，医生直言属罕见严重成人案例。 * 历经一年恢复，刘方慈的指甲终于全部长回。她也借此提醒大众别轻视手足口病，应做好戴口罩、勤洗手及适当隔离。
+
+（综合讯）手足口病并非儿童专属疾病，成人感染后也可能出现严重症状！
 
 台湾民视新闻主播刘方慈（艺人刘香慈的妹妹）约一年前感染肠病毒，患上手足口病，不仅全身长满红疹及水泡、手脚大面积脱皮，还出现脱发症状，就连20片手指甲及脚趾甲也相继脱落。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-vibes-grey.svg&q=75"></div>
 
 历经一年的恢复期，刘方慈近日在社媒发文，分享这段难忘的患病经历。
 
@@ -2690,171 +3042,109 @@ Emilie本月迎来第3胎，诞下一名女儿，却有网民指责她试图以�
 
 近日得知朋友家中的孩子被同学传染肠病毒，刘方慈决定以自身惨痛的经历提醒大家，千万不要小看手足口病，也不要因为贪图方便而心存侥幸，忽略戴口罩、勤洗手及适当隔离等防护措施。
 
-標籤：刘方慈、Crystal Liu
+她最后也祝愿大家：“愿大家这辈子都不要得到！”
 
+每周接收最夯娱乐生活内容
 
----
-### 周杰伦、阿密特年末送惊喜！同日推出新歌
+一机在手，掌握天下事
 
-*2026-12-30 13:54｜vibes by 8world*
+天天送上精选好内容！
 
-（综合讯）2026年即将结束，华语乐坛迎来两大惊喜！周杰伦今天（30日）推出全新单曲《摇滚圣徒》，将演唱会上的即兴改编化为正式作品；张惠妹则以“阿密特”（AMIT）的身份惊喜回归，时隔11年推出全新作品，更从1pm起，每隔一小时发布一首新歌，一连推出10首歌曲，让歌迷大饱耳福。周杰伦回应歌迷敲碗
+1m 26s
 
-摘要：周杰伦在2026年尾推出新单曲《摇滚圣徒》，把“嘉年华II世界巡回演唱会”上的即兴摇滚改编正式录制成歌，回应歌迷期待。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F1798512626-image.jpg%3Fitok%3DFvpFBGsQ&q=75"></div>
 
-《摇滚圣徒》结合摇滚与嘻哈元素，柯有伦、杨瑞代和Hosea参与制作与改编，延续演唱会的热烈气氛。
+1m 26s
 
-张惠妹在出道30周年之际，以阿密特（AMIT）身份回归，时隔11年带来全新作品，环球音乐也在歌曲录完后才知情。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F1798540548-image.jpg%3Fitok%3Dp4eEzTxI&q=75"></div>
 
-阿密特从1pm至10pm每小时发布一首新歌，共推出10首，并邀新世代音乐人合作，率先公开的是《谈日夜》。
+1m 17s
 
-本摘要由AI辅助生成，仅供参考
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F1798080922-image.jpg%3Fitok%3DVMrLRqbA&q=75"></div>
 
----
+1m 10s
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_jaychou_amit_amei.jpg%3Fitok%3D3WadVqKm&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F1798080619-image.jpg%3Fitok%3DXak-Rp8U&q=75"></div>
 
-（综合讯）2026年即将结束，华语乐坛迎来两大惊喜！
+更多内容
 
-周杰伦 今天（30日）推出全新单曲《摇滚圣徒》，将演唱会上的即兴改编化为正式作品；张惠妹则以“阿密特”（AMIT）的身份惊喜回归，时隔11年推出全新作品，更从1pm起，每隔一小时发布一首新歌，一连推出10首歌曲，让歌迷大饱耳福。
+古巴空袭凸显万斯卢比奥分歧 共和党接班之争浮上台面
 
-周杰伦 今年展开“嘉年华II世界巡回演唱会”，期间突发奇想，将原本专辑中的《圣徒》即兴改编成摇滚版本，融合摇滚与嘻哈元素，搭配充满力量感的舞蹈，掀起现场高潮。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjQyYTM1M2Y2ZDg2NDA4NTg0YWZiOGYwZDA3MTQyZDYxMDE5Yjg2OTBlYTRiYjE1NGY1MTY5ODk0ZmFlY2Q5YTUiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75"></div>
 
-没想到歌迷反应热烈，纷纷敲碗希望推出正式单曲，周杰伦也火速进入录音室，赶在年底前完成录制，将演唱会上的热血氛围保留下来，作为送给歌迷的新年惊喜。
+七旬云吞面摊主摸女童头遭甩倒案 男子今早出庭面控
 
-这次推出的《摇滚圣徒》更找来演唱会老班底柯有伦、杨瑞代助阵，两人拿起吉他，与周杰伦热血互飙，为歌曲增添摇滚气息。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjU3MTEzNmY4NDU0NmEwN2FkOGJiMzIyZmFhNWYzNWQxZjNmZDc1MmI1NTFhYWE1Yzg5YzBjOGZjYzVkNzhiNTEiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75"></div>
 
-曾与派伟俊（Patrick Brasca）合作的饶舌歌手Hosea也参与改编部分歌词，巧妙串联周杰伦多首经典歌曲，向天王致敬。
+20岁中国男星荣梓杉被控性侵案 警方证实已逮捕，律师示警最重死刑
 
-周杰伦也在FB分享新歌，表示希望透过摇滚与嘻哈融合的强劲曲风，让歌迷感受狂野的听觉能量，重现演唱会上的热血气氛。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjlmZWMxODMxOTA2Yzg2OWMxYTQ5YWVkZjU4NmQxZTYyZTIxZGVjYTIzYzEwNzIzOGMyZDljYzYzNzVjMDFiNDEiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75"></div>
 
-即将在2027年1月8日、9日和10日，一连三晚在新加坡国家体育场登场的周杰伦，到时候会不会演唱新曲呢？
+本地歌手李俊纬宣布离婚，坦言遗憾却也感恩这段经历让自己成长
 
-今年适逢张惠妹出道30周年，外界一直期待她推出全新专辑，没想到率先带来惊喜的，竟是她的音乐分身阿密特！
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjZkMjU2ZWU2NzlhYmRmOTI2NmM0MTJiMjhjY2RhODhkY2IwMTgxMmM1ODEyMzExNmQxMTVhNzFlYmYzZGU3NzgiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75"></div>
 
-距离2015年发行上一张专辑《AMIT 2》已过去11年，阿密特今天无预警推出全新作品，就连所属唱片公司环球音乐也是在歌曲全数录制完成后，才得知消息。
+28/12/2026 23:12
 
-对于这次突袭发歌，阿密特霸气表示：“歌录好了，没多想什么，就是想让大家听歌。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261229_ent_music_local-chinese-new-year-song-celebrates-the-spirit-of-homecoming_01.png%3Fitok%3DaOdw05Ki&q=75"></div>
 
-环球音乐昨天才在社媒神秘抛出一句“MAKE TIME FOR IT”，提醒歌迷为12月30日留点时间。如今谜底揭晓，原来“AMIT”4个英文字母早已藏在其中。
+28/12/2026 19:04
 
-为了让每首作品都能被好好聆听，阿密特决定从今天1pm至10pm，每逢整点推出一首新歌，让歌迷细细品味每首作品，享受“一整天的阿密特”。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_sandra-ng.jpg%3Fitok%3D59ysoF82&q=75"></div>
 
-每首单曲也拥有专属的全新数码封面，封面上的“AMIT”标志随着歌曲陆续发布而不断变化，彼此呼应。
+28/12/2026 07:23
 
-出道30年的张惠妹依旧对新鲜的音乐元素充满好奇，这次更大胆起用多位乐坛新人，与新世代创作人碰撞出不同的音乐火花。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261228_ls_onitsuka-tiger-cover.jpg%3Fitok%3DsH-EArYG&q=75"></div>
 
-1pm率先登场的新歌《谈日夜》，由曾担任乐团“乌鸦地板”及“草东没有派对”贝斯手、入围 第37届金曲奖 年度歌曲的创作人杨世暄（Sam Yang）包办词曲。
+* 星闻
 
-阿密特从轻声低吟到极具穿透力的高音，展现熟悉却又多了几分岁月沉淀的嗓音，为这场年末音乐盛宴揭开序幕。
+25/12/2026 20:31
 
-標籤：周杰伦、Jay Chou、amit、阿密特、张惠妹
+5
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_jennifertse_deborahlee.jpg%3Fitok%3D-Z1F5VsH&q=75"></div>
 
----
-### 潘玲玲、黄世南庆祝结婚30周年 街头甜蜜喂吃冰淇淋
+25/12/2026 21:23
 
-*2026-12-30 12:50｜vibes by 8world*
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_vivianhsu.jpg%3Fitok%3DhN1iIOQC&q=75"></div>
 
-摘要：潘玲玲与黄世南今天（12月30日）迎来结婚30周年，夫妻俩没有大肆庆祝，而是以街头吃冰淇淋的方式，简单度过纪念日。
+* 生活够IN
 
-潘玲玲在社媒晒出甜蜜合照，并写下“30年，我们把柴米油盐过成了冰淇淋味”，表达与黄世南继续并肩同行的心意。
+27/12/2026 19:00
 
-潘玲玲透露，庆祝地点是挚友儿子经营的甜品店；她也借此祝福对方事业发展，为这个周年纪念增添温暖意义。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261228_huimaster2027_thumbnail.png%3Fitok%3D03OFZd5w&q=75"></div>
 
-本摘要由AI辅助生成，仅供参考
+22/12/2026 05:37
 
----
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_zheng-ge-ping-calvert-tay-1.jpg%3Fitok%3D9Fnsd7E2&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_panlingling_huangshinan.jpg%3Fitok%3De4_wURmh&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+25/12/2026 00:53
 
-本地艺人潘玲玲与黄世南今天（12月30日）迎来结婚30周年，两人没有选择吃大餐庆祝，反而别出心裁地在街头吃冰淇淋，以简单又甜蜜的方式度过这个特别的日子。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_yasminne_cheng_001.jpg%3Fitok%3DUVPIY6BX&q=75"></div>
 
-潘玲玲在社媒晒出夫妻俩的甜蜜合照，感慨不知不觉已嫁给老公30年，原本想走成熟稳重路线，没想到拍着拍着又变回“小学生春游”。
+25/12/2026 18:30
 
-照片中，夫妻俩妆扮简约，在橙色花墙前合影。黄世南手拿冰淇淋甜筒，潘玲玲则从身后亲昵地喂老公吃冰淇淋，脸上挂着灿烂笑容，尽显夫妻间的甜蜜与默契。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_cheungtatming.jpg%3Fitok%3DjwM1JJJR&q=75"></div>
 
-潘玲玲也不忘向老公浪漫喊话：“30年，我们把柴米油盐过成了冰淇淋味。续约成功，下个30年继续并肩同行！”
+精选内容速递，时时刻刻掌握最新动态。
 
-至于为何特地选择这家甜品店庆祝结婚周年，潘玲玲透露，原来店家是挚友的儿子所经营。她一路见证对方从在厨房里展现烹饪天赋的小男孩，到如今开创属于自己的甜品事业，也为他能够发挥所长感到开心，祝福他在新的一年继续发光。
+- [x] 8world
 
-在2026年即将结束之际，潘玲玲也以“甜蜜的岁末，崭新的开始”为这次结婚周年庆祝留下美好注脚。
+- [x] vibes by 8world
 
-標籤：潘玲玲、Pan Ling Ling、Huang Shi Nan、黄世南
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75"></div>
 
----
-### 遭路人街头戏弄，欧阳震华弃用英文名“Bobby”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75"></div>
 
-*2026-12-30 11:56｜vibes by 8world*
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75"></div>
 
-摘要：欧阳震华最近受访透露，升读英文中学时被老师取英文名“Bobby”，并非自己选择。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fvibes_app.png%3Fitok%3DrxgVNRiG&q=75"></div>
 
-随着年纪增长，欧阳震华因屡次被人以“Bobby仔”等方式呼喊而感到不舒服，决定停用这个英文名，也不再另取新名。
+Mediacorp News Group © 2026
 
-欧阳震华表示，今后大家直接叫他“震华”即可；他的现名是在1985年拍《黄金十年》期间改的，师傅因五行理由建议由原名“欧阳耀泉”改为“欧阳震华”。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_bobbyauyeung.jpg%3Fitok%3DBIhC95EA&q=75"></div><p align="center"><em>（图：节目画面）</em></p>
-
-66岁香港艺人欧阳震华近日接受资深媒体人徐蓉蓉主持的《蓉蓉细语》节目访问，分享中英文名字背后的故事。
-
-欧阳震华透露，自己小学时并没有英文名，直到升读英文中学，老师嫌他的中文名字笔画太多，便直接为他取名“Bobby”，他笑言：“根本没有选择的余地！”
-
-他认为，小时候被这么称呼还挺可爱，但随着年纪渐长，这个名字似乎已不太适合自己。
-
-他忆述，过去曾在街上被中一、中二的学生喊“Bobby仔”，也曾遇过有人三五成群，一边发出“嘘嘘嘘”的声音，一边喊着“Bobby！Bobby！”，仿佛在叫狗一样，让他很不好受。
-
-为了避免有朝一日忍不住发火，欧阳震华索性决定不再使用这个英文名，也无意另取新的英文名，希望大家今后直接称呼他“震华”即可。
-
-至于中文名，欧阳震华原名欧阳耀泉，是按照家族辈分所取的名字。1985年拍摄电视剧《黄金十年》期间，吴镇宇带他找师傅改名，当时花费约1000至2000港元（约165至330新元），在那个年代并不是一笔小数目。
-
-他也澄清，名字中的“华”字并非为了效仿黄日华或刘德华。
-
-欧阳震华转述，师傅认为原名中的“耀”属火、“泉”属水，两字五行相冲，加上他五行缺水，因此建议选用带有雨字头的字，最终取名为“欧阳震华”。
-
-標籤：欧阳震华、Bobby Au Yeung
-
-
----
-### Janet父亲突发中风，友人一动作察觉异状急送医
-
-*2026-12-30 11:22｜vibes by 8world*
-
-摘要：Janet谢怡芬透露，父亲日前在高雄拜访朋友时突发中风，幸好友人及时察觉异状并立即叫救护车送院。
-
-谢怡芬父亲被送往高雄大同医院后，医生迅速检查与处置，目前脑出血已受控，伤害也降至最低。
-
-谢怡芬感谢友人、医护和协助家人安排住宿的好友，也感慨父母渐老，更珍惜家人陪伴。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_janethsieh.jpg%3Fitok%3Dt2pWEcEF&q=75"></div><p align="center"><em>（图：视频画面）</em></p>
-
-（综合讯） 台湾艺人Janet谢怡芬今天（30日）在社媒发文，透露自己经历了“疯狂的一周”，原来是父亲日前在高雄拜访朋友时突然中风，所幸友人及时察觉异状，立即叫救护车将他送院急救。
-
-谢怡芬透露，父亲事发时身边没有其他家人陪伴，幸好父亲的朋友林阿姨发现他举止有些异常，机警地请他摸摸自己的鼻子，发现他无法完成这个动作后，毫不犹豫地叫了救护车。
-
-谢怡芬在文中向友人表示感谢和赞赏：“谢谢阿姨这么机警、反应这么快！”
-
-谢怡芬的父亲第一时间被送往高雄大同医院，急诊室医生立即安排电脑断层扫描并进行紧急处置。据她透露，父亲的脑出血情况已获得控制，伤害也降至最低，让她直呼：“台湾的医疗真的最棒！”
-
-她也特别感谢加护病房的医生及护士，在她从海外赶回台湾期间日夜照顾父亲。“千言万语都不足以表达我的感激。一百万次的谢谢！”
-
-谢怡芬也感谢好友第一时间伸出援手，协助家人在高雄安排住宿，让他们少了一件烦心事。她同时心疼母亲承受巨大的压力及疲惫，却始终表现得十分坚强，母女俩也难得在这段期间拥有一些独处时光。
-
-经历父亲突发中风一事，谢怡芬有感而发：“长大最难的一件事，就是看着自己的父母——我们心中的英雄、整个家的支柱——慢慢变老、需要帮忙。”
-
-她表示，自己很幸运，父母平时都十分健康快乐，甚至还能帮忙照顾她的两个儿子，“这一切我都绝不视为理所当然”。
-
-她最后也感谢所有传讯息表达关心及送上祝福的朋友，感恩自己有这么多家人及好友陪伴在身边。
-
-標籤：谢怡芬、Janet Hsieh
+✓
 
 
 ---
@@ -3366,48 +3656,6 @@ Tamago-En此次结业与商场即将展开的翻新工程有关，但发言人�
 
 
 ---
-### 当文物遇上当代音乐，香港天籁敦煌乐团来新奏响千年古韵！
-
-*2026-12-28 16:28｜vibes by 8world*
-
-摘要：香港天籁敦煌乐团将于2027年1月9日在滨海艺术中心新电信水滨剧院呈献博物馆系列《来自文物的声音》音乐会，以音乐和影像带观众走近中华文化瑰宝。
-
-演出将上演9首原创作品，灵感来自敦煌壁画、故宫博物院藏品等文物；其中也包括取材自“唐代沉船”八棱金杯的全新曲目。
-
-作品《神》将特别改编为钢琴协奏曲，由李嘉龄与乐团同台演出；现场同步投映文物动态影像，强化沉浸式视听效果。
-
-2018年5月创立的香港天籁敦煌乐团，长期以当代音乐重现敦煌艺术，也曾与多家文博机构合作，并赴多个国家巡演。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_ls_thesoundsfromculturalrelics_01.jpeg%3Fitok%3DNMlTI74O&q=75"></div><p align="center"><em>（图：香港天籁敦煌乐团）</em></p>
-
-千年文物也能“发声”！香港天籁敦煌乐团将于2027年1月9日登陆新加坡滨海艺术中心的新电信水滨剧院，呈献博物馆系列《来自文物的声音》音乐会，通过音乐与影像，带领观众探索中华文化瑰宝，感受跨越千年的艺术魅力。
-
-音乐会将呈献9首原创曲目，创作灵感源自敦煌壁画、故宫博物院珍藏及其他具代表性的中华艺术珍品，将千年文化遗产化为动人乐章。
-
-本场演出的一大亮点，是乐团携手新加坡亚洲文明博物馆创作的全新曲目，灵感取自“唐代沉船”打捞出水的八棱金杯。
-
-乐团也将献演以河南博物院镇馆之宝、西汉墓室壁画《四神云气图》为创作灵感的《神》。这首作品此次特别改编为钢琴协奏曲，由香港著名钢琴家李嘉龄与乐团联袂演绎。
-
-演出全程将辅以文物原件的动态投影，让音乐、艺术与历史相互呼应，为观众打造沉浸式视听体验。
-
-香港天籁敦煌乐团由香港商界及资深广告人纪文凤于2018年5月创办，秉持“传承、保护、创新”及“古韵新诠、古谱入音”的宗旨，致力以当代音乐重现敦煌壁画及古谱神韵。
-
-乐团参考敦煌壁画中的乐舞图编制，由2名驻团作曲家及8名香港青年中乐演奏家组成，并通过复制壁画中的曲项琵琶、箜篌等仿古乐器，结合多媒体动画，将失传的壁画乐舞场景转化为当代视听艺术。
-
-乐团曾与敦煌研究院、故宫博物院、香港大学饶宗颐学术馆等文博及学术机构合作，也曾与香港芭蕾舞团、香港小交响乐团等艺团携手演出。
-
-除了曾赴日本、英国、法国、加拿大及泰国等地巡演，乐团也是首支获邀在敦煌莫高窟标志性建筑“九层楼”前演出的香港乐团。
-
-日期：2027年1月9日（星期六） 时间：7.30pm 地点：滨海艺术中心新电信水滨剧院 演出时长：110分钟（含中场休息） 票价：$20、$30（未含行政费） 购票： www.sistic.com.sg/events/cultural0127
-
-標籤：香港天籁敦煌乐团
-
-
----
 ### 快闪新山Sutera巡店 杨明2026年收获满满
 
 *2026-12-24 11:05｜李宛纹*
@@ -3579,3 +3827,61 @@ RTS Operations今天（22日）发文告说，票价按出发国家的货币收�
 RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5分钟，不需要提前订票或划位。你可以选择在自动闸门直接付费，或通过RTS Link应用程式和网站购票，也可以在车站的售票机买票。
 
 標籤：新柔地铁、RTS Link
+
+
+---
+### 歌手艾薇想当打女，霸气喊话：钱少没关系，我一定接！
+
+*2026-12-18 10:46｜林家豪*
+
+摘要：艾薇在音乐上已尝试多种风格，现阶段想跨界拍戏，尤其想挑战卧底、杀手或警察等动作角色，直言即使片酬不高也愿意接演。
+
+艾薇希望有机会与王识贤合作，饰演对方女儿，连台语剧也愿意尝试，继续朝武打女星梦迈进。
+
+艾薇与小3岁的吳霏感情稳定，并组成“iF”一起发展音乐；两人经历磨合后合作更顺，也暂时不急着结婚。
+
+谈到老板邱锋泽，艾薇形容对方私下比荧幕上更放得开，像哥哥般没有距离感，也很愿意支持和倾听旗下艺人。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_01.jpg%3Fitok%3D1pqCqEQu&q=75"></div><p align="center"><em>（图：艾薇IG）</em></p>
+
+在台湾发展演艺事业的马来西亚女歌手艾薇，不只拥有爆发力十足的唱功，还有一个武打女星梦！她自认身手不凡，渴望跨界挑战动作戏。
+
+艾薇接受vibes专访时透露，从R&B、抒情歌曲到摇滚及唱跳，她已尝试过多种音乐风格，现阶段更希望在音乐之外寻求突破，尤其钟情动作戏，想挑战卧底、杀手或警察等角色。
+
+艾薇对自己的身手相当有信心，更迫不及待想一圆武打女星梦，直言只要有机会出演动作戏，即使片酬不高也愿意接演。她更主动向影视圈喊话：“钱少没关系，我一定接！有人要找我拍戏吗？我很厉害打的哦！”
+
+艾薇还有一个演戏心愿，就是与台湾演员王识贤合作，饰演对方的女儿，甚至不介意挑战台语剧。王识贤早前担任她的演唱会嘉宾，两人曾在台上演出一小段戏，让她过足戏瘾。
+
+“这样就圆了我自己的梦，也圆了我爸爸的梦。但我相信吸引力法则，我一直想、一直想，我觉得有一天一定会成功的。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_02.jpg%3Fitok%3DZQAEkbyW&q=75"></div>
+
+艾薇与小3岁的男友吳霏交往多年，感情始终甜蜜，两人更从情侣变成音乐搭档，组成双人组合“iF”，携手在音乐路上探索更多可能性。
+
+艾薇透露，他和吳霏都是射手座，性格直接又有主见，早在组成组合之前，平时就难免发生争执。
+
+两人没有固定由谁先让步，而是视情况而定。“看那个事情谁错，如果我错的话，我就说对不起；他错的话，他就说对不起。但我比较少错，哈哈！”
+
+虽然交往多年，但艾薇笑称两人还没有“老夫老妻”的感觉，成为工作伙伴后，反而发现彼此还有不少需要磨合的地方。
+
+艾薇坦言，两人在组合成立初期经历了一个月的磨合期，尤其在工作节奏和沟通方式上有所不同。
+
+她自认个性较急，想到什么就会立即提出，希望对方尽快执行，吳霏则需要一些时间消化和思考。为了让合作更加顺利，两人都愿意为对方作出调整，而这段磨合过程也让彼此的感情进一步升温。
+
+尽管感情稳定，两人现阶段并不急于步入人生的下一阶段。艾薇透露，成家可能还需要等上几年，笑言：“因为吳霏小我3岁啦，他还很年轻，是千禧年出生的。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_03.jpg%3Fitok%3D7JLpgcQK&q=75"></div>
+
+艾薇与身为老板的本地歌手邱锋泽私交甚笃。她形容，尽管对方是乐坛大前辈，却从未让她感到有距离感。“其实我们跟锋泽哥的相处不像跟老板的相处，比较像是一个哥哥。”
+
+她更爆料：“他私底下比在荧幕上疯很多，是一个很疯狂的人，但可能一般人看不出来。他要跟你非常熟悉、关系很亲近，才会展现自己幼稚的一面。”
+
+艾薇也大赞邱锋泽是个十分支持旗下艺人的老板，不仅给予艺人支持，也愿意认真聆听大家的想法和需求。
+
+標籤：艾薇、Ivy Lee

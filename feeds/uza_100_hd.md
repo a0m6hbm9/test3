@@ -50,6 +50,16 @@
 
 
 ---
+### 2027年将成为乌兹别克斯坦体育新腾飞时期
+
+*2026-12-30 13:05｜Sherzod Isayev*
+
+即将结束的2026年以我国体育生活中难忘的事件、新胜利和纪录指标丰富而突出，而即将到来的2027年因成为新乌兹别克斯坦体育新成功阶段的起点而具有重要意义。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F07%2F23%2F04%2FFhKdqlV7yEWQA8JePdbKlGBcAcrXkO4g_low.jpg&q=75"></div><p align="center"><em>塔什干体育馆将揭晓新的亚洲举重冠军</em></p>
+
+
+---
 ### 莫斯科宣布与古巴团结一致
 
 *2026-12-30 11:56｜Sherzod Isayev*
@@ -72,7 +82,7 @@
 
 “Euronews”写道，对哈瓦那的袭击引起国际社会强烈不满，并导致巴黎、柏林、马德里等欧洲大城市爆发抗议示威。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/29/10/23/oVngJJb6tqLO7speEpzxXMHDIv6b5Ch8_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国支持美国解除对古巴的制裁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F29%2F10%2F23%2FoVngJJb6tqLO7speEpzxXMHDIv6b5Ch8_low.jpg&q=75"></div><p align="center"><em>联合国支持美国解除对古巴的制裁</em></p>
 
 
 ---
@@ -82,7 +92,7 @@
 
 北约秘书长负责创新、混合威胁和网络安全的助理副手詹姆斯·阿帕图拉伊表示，他与大型公司负责人定期联系，敦促他们为冲突做好准备。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/06/27/04/31/3o7wgBpI6ZFyttSW0MFoQbulshykE2e5_low.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>北约秘书长将会见土耳其、瑞典和芬兰官员</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F06%2F27%2F04%2F31%2F3o7wgBpI6ZFyttSW0MFoQbulshykE2e5_low.png&q=75"></div><p align="center"><em>北约秘书长将会见土耳其、瑞典和芬兰官员</em></p>
 
 
 ---
@@ -178,14 +188,6 @@
 
 
 ---
-### 诺迪尔别克·阿卜杜萨托罗夫在快棋世界锦标赛中获得第四名
-
-*2026-12-29 08:45｜Sherzod Isayev*
-
-在土耳其伊斯坦布尔举行的国际象棋快棋世界锦标赛已结束。印度选手普拉纳瓦·文卡特什成为比赛冠军。
-
-
----
 ### G20峰会上的倡议是迈向经济发展的又一重要步骤
 
 *2026-12-17 09:48｜Sherzod Isayev*
@@ -199,14 +201,6 @@
 *2026-12-15 10:04｜Sherzod Isayev*
 
 在乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫出席G20峰会期间，我国第一夫人齐罗阿特·米尔济约耶娃出席了以美国第一夫人梅拉尼娅·特朗普名义为与会代表团团长夫人举办的正式午宴。
-
-
----
-### 乌兹别克斯坦特级大师贾沃希尔·辛达罗夫的历史性胜利——美国主流媒体如是看
-
-*2026-12-12 10:44｜Sherzod Isayev*
-
-乌兹别克斯坦国际特级大师贾沃希尔·辛达罗夫夺得古典国际象棋世界王冠，在国际媒体空间引起巨大关注。特别是美国CNN、NBC News和《华尔街日报》等主流媒体，纷纷发表了关于我国同胞这一历史性壮举的分析文章。
 
 
 ---
@@ -290,7 +284,7 @@
 
 *2026-09-06*
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/25/54780cbd3aa19b009a35ff7c1faa30e0_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F25%2F54780cbd3aa19b009a35ff7c1faa30e0_low.jpg&q=75"></div>
 
 
 ---
@@ -300,7 +294,7 @@
 
 沙夫卡特·米尔济约耶夫向首任总统塑像敬献了花圈。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/02/03/08/55/2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>每周摘要</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F02%2F03%2F08%2F55%2F2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg&q=75"></div><p align="center"><em>每周摘要</em></p>
 
 
 ---
@@ -310,7 +304,7 @@
 
 独立为乌兹别克斯坦科学家融入世界科学、与外国科研中心建立联系、参与国际科研项目开辟了广阔的机遇。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/25/15/53/oZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F25%2F15%2F53%2FoZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg&q=75"></div>
 
 在日内瓦联合国总部，中亚的科学和精神遗产得到了展示。
 
@@ -322,7 +316,7 @@
 
 《国际新闻》节目详细介绍了世界信息领域的最新新闻。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/18/13/41/3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F18%2F13%2F41%2F3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png&q=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
 
 
 ---
@@ -472,7 +466,7 @@
 
 在近期开展的监督检查中，全国各地的建筑、住房和饮用水设施发现了违反生态规定的行为。数百项工程被叫停，并下达了整改要求。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2021/04/08/14/34/B72Mw9aOZs9nN1n3SpNn0Bc4WP0y4d40_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在乌兹别克斯坦，绿地减少了不到 8%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F04%2F08%2F14%2F34%2FB72Mw9aOZs9nN1n3SpNn0Bc4WP0y4d40_low.jpg&q=75"></div><p align="center"><em>在乌兹别克斯坦，绿地减少了不到 8%</em></p>
 
 
 ---
@@ -498,7 +492,7 @@
 
 在首都举行了由“正义”国家法律信息中心制作的英文版“宪法之旅”互动书籍及其配套法律动画片的推介会。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/03/30/16/18/jdVxFBHN7lYraT28XTBo4g2jtCXqKvq9_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>宪法加强了对保护家庭、儿童权利的保障</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F03%2F30%2F16%2F18%2FjdVxFBHN7lYraT28XTBo4g2jtCXqKvq9_low.jpg&q=75"></div><p align="center"><em>宪法加强了对保护家庭、儿童权利的保障</em></p>
 
 
 ---
@@ -843,3 +837,11 @@
 由纳曼干州州长沙夫卡特·阿卜杜拉扎科夫率领的工作小组访问了纳曼干第一专业中学，并了解了新图书馆、“人工智能心理学家”平台以及旨在发展教育的多个现代化项目。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F05%2F23%2F14%2F27%2FXegkLQWrIh37M1QDPuBSiGWeG9jC6Sjo_low.jpg&q=75"></div><p align="center"><em>教育外交服务于该地区的发展</em></p>
+
+
+---
+### 突厥语系国家正在为初创企业创造新的机遇
+
+*2026-09-24 16:05｜Sherzod Isayev*
+
+对于一家在一个国家崛起的初创企业来说，下一步就是进军新市场。但从构思到在另一个国家推出产品并非易事。突厥语系国家正开始加强彼此间的技术生态系统联系，以促进这一进程。

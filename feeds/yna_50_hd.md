@@ -1,3 +1,17 @@
+### 女团IVE热曲《After LIKE》Spotify播放量破5亿
+
+*2026-12-30 17:49｜张黎莉*
+
+韩联社首尔12月30日电 经纪公司STARSHIP娱乐30日表示，旗下女团IVE热曲《After LIKE》在全球音乐流媒体平台Spotify上的累计播放量突破5亿次。
+
+这是继《LOVE DIVE》之后，IVE第二首获得这一佳绩的歌曲。《After LIKE》发行于2022年，曾登顶韩国主要音源榜单，并在各大音乐节目中斩获14个冠军。
+
+IVE今年发行的第二张正规专辑《REVIVE+》的主打歌《BANG BANG》在Spotify上的累计播放量也突破1亿次。至此，IVE已有10首歌曲的累计播放量破亿。
+
+IVE将于下个月在首尔举行第二轮世界巡演的安可演唱会，并计划于明年7月在日本东京国立竞技场举办专场演唱会。（完）
+
+
+---
 ### 韩综股指2026年收官报5177.8点 较去年末涨近23%
 
 *2026-12-30 17:16｜朴慧润*
@@ -8,7 +22,7 @@ KOSPI当天低开1.49%（77.82点），报5160.62点，之后跌势持续，一�
 
 韩国创业板指数（KOSDAQ）收报779.11点，涨幅2.27%。今年KOSDAQ较去年底（925.47点）下跌15.8%。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123016700001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123016700001300_P4.jpg&q=75"></div>
 
 12月30日，KOSPI收报5177.8点。图为首尔中区韩亚银行交易厅内屏幕显示的收盘价。 韩联社
 
@@ -34,7 +48,7 @@ KOSPI当天低开1.49%（77.82点），报5160.62点，之后跌势持续，一�
 
 韩国外交部30日发表评论，对美古局势进一步升级的可能性表示担忧，并呼吁有关各方通过外交手段和平解决问题。这是自美国空袭古巴之后，韩国政府首次就此发表评论。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/30/ACK20261230004300881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F30%2FACK20261230004300881_02_i_P4.jpg&q=75"></div>
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -48,7 +62,7 @@ KOSPI当天低开1.49%（77.82点），报5160.62点，之后跌势持续，一�
 
 据朝中社30日报道，普京29日向金正恩发送新年贺信。普京评价称，今年俄朝关系实现了飞跃式发展，符合全面战略伙伴关系的精神。俄朝两国在政治、经贸和人文等诸多方面积极开展合作，议会高层对话积极推进，地方之间的合作也取得了成果。普京还强调，毋庸置疑，我将继续同金正恩委员长就紧迫的双边问题、地区及国际问题开展对话，并推进“最为紧密的共同项目”。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2025/09/04/PYH2025090401820088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2025%2F09%2F04%2FPYH2025090401820088100_P4.jpg&q=75"></div>
 
 资料图片：据朝中社2025年9月4日报道，访华出席中国人民抗日战争暨世界反法西斯战争胜利80周年纪念活动的朝鲜国务委员会委员长金正恩（左）前一天在北京钓鱼台国宾馆同俄罗斯总统普京举行会谈。图为二人握手合影。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -182,7 +196,7 @@ SM娱乐30日表示，公司与CHEN、伯贤和XIUMIN之间的所有合约关系
 
 报道称，会上就组织问题进行讨论，并补选议员朱昌日为朝鲜国务委员会副委员长，补选赵甬元、朴正天、李景哲、闵承哲、金成基为国务委员会委员。朱昌日在本月18日至21日举行的劳动党第九届中央委员会第三次全会上获得最高人民会议常任委员会委员长提名，并在此次最高人民会议上正式获选，同时获任最高人民会议议长。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123001830004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123001830004200_P4.jpg&q=75"></div>
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -192,7 +206,7 @@ SM娱乐30日表示，公司与CHEN、伯贤和XIUMIN之间的所有合约关系
 
 国务委员会是2016年新设立的最高决策机构，取代原国防委员会，负责审议决定经济、社会、外交、安全、统一等对内、对外事务相关的重大事项。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123001740004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123001740004200_P4.jpg&q=75"></div>
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行。图为最高人民会议常委会委员长朱昌日29日在会上致闭幕词。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -204,7 +218,7 @@ SM娱乐30日表示，公司与CHEN、伯贤和XIUMIN之间的所有合约关系
 
 韩联社首尔12月30日电 韩国性平等家庭部和雇佣劳动部30日发行了《2026年女性经济活动白皮书》。据《白皮书》，去年女性就业率为55.3%，较2015年上升5.2个百分点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/27/PYH2026082712720001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F27%2FPYH2026082712720001300_P4.jpg&q=75"></div>
 
 资料图片：2026首尔招聘博览会现场 韩联社
 
@@ -216,7 +230,7 @@ SM娱乐30日表示，公司与CHEN、伯贤和XIUMIN之间的所有合约关系
 
 另外，去年领取育儿假工资的男性共6.72万人，同比增加60.7%，创下历史新高。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/30/ACK20261230001500881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F30%2FACK20261230001500881_03_i_P4.jpg&q=75"></div>
 
 2025年男女平均时薪资料，紫色为男性，青绿色为女性。 《2026年女性经济活动白皮书》截图（图片严禁转载复制）
 
@@ -301,22 +315,6 @@ KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F30%2FMYH20261230011500038_P1.jpg&q=75"></div><p align="center"><em>李在明提名代理检察总长李定炫为检察总长</em></p>
 
 2026年12月30日韩国主要报纸头条新闻
-
-
----
-### 金正恩：若美方撤回敌朝政策可与其友好相处
-
-*2026-12-30 08:22｜全寅庆*
-
-韩联社首尔12月30日电 朝鲜国务委员会委员长金正恩29日表示，他对美国总统特朗普仍有好感，只要美方撤回对朝敌对政策，朝方并无理由不与美方友好相处。
-
-据朝中社30日报道，金正恩前一天出席在平壤议事堂举行的第十五届最高人民会议第二次会议，并发表施政演说时作如上表述。金正恩说，特朗普曾多次提及与我的友好关系，他本人以及国际社会都很好奇我的反应。
-
-金正恩称，我对特朗普仍有着好感，我们之间的私人关系非常良好。特朗普屡次提及朝鲜拥核事实，并表明与核能力相当高的国家维持良好关系对美方有利。我也认为，拥有强大力量的两个国家努力避免对立对抗，两国领导人之间保持良好关系，是不错的事情。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123001670004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
-
-12月29日，金正恩出席第十五届最高人民会议第二次会议并发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
 
 ---
@@ -455,8 +453,6 @@ KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003300881_01_i_P4.jpg&q=75"></div>
 
 12月28日，在宪法法院前，警力正在执勤。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 
 ---
@@ -662,8 +658,6 @@ KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
 
 KOSDAQ收盘报761.80点，较前一交易日上升24.10点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
-
 
 ---
 ### 股市收盘：KOSPI▲99.35
@@ -671,8 +665,6 @@ KOSDAQ收盘报761.80点，较前一交易日上升24.10点。
 *2026-12-29 15:33｜中文新闻组*
 
 KOSPI收盘报5238.44点，较前一交易日上升99.35点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 
 ---
@@ -700,8 +692,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229002100881_02_i_P4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
-
 
 ---
 ### 韩企农心在上海虹桥祥源希尔顿打造辛拉面体验区
@@ -726,8 +716,6 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
-
 
 ---
 ### 股市开盘：KOSDAQ▲3.83
@@ -735,8 +723,6 @@ KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 *2026-12-29 09:01｜中文新闻组*
 
 KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 
 ---
@@ -746,8 +732,6 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
-
 
 ---
 ### 股市收盘：KOSPI▼107.34
@@ -755,8 +739,6 @@ KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 *2026-12-28 15:33｜中文新闻组*
 
 KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>
 
 
 ---
@@ -773,5 +755,3 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 *2026-12-28 09:01｜中文新闻组*
 
 KOSPI开盘报5173.20点，较前一交易日下跌73.23点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123013760088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>喂羊迎新岁</em></p>

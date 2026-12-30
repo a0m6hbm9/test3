@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-30T08:10:18+00:00</updated>
+  <updated>2026-12-30T08:50:33+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,35 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/iran-linked-flights-grounded-in-phuket-us-says/107545732</id>
+    <title>US says it grounded flight of holidaying Iranian soldiers in Thailand</title>
+    <updated>2026-12-30T08:50:33+00:00</updated>
+    <author>
+      <name>Jeremy Cook</name>
+    </author>
+    <content type="html"><![CDATA[<p>The US says it has helped Thailand prevent members of Iran's Islamic Revolutionary Guard Corp return home from a holiday in Phuket by grounding their flight.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/iran-linked-flights-grounded-in-phuket-us-says/107545732"/>
+    <summary>The US says it has helped Thailand prevent members of Iran's Islamic Revolutionary Guard Corp return home from a holiday in Phuket by grounding their flight.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <category term="World Politics"/>
+    <published>2026-12-30T08:50:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-30/dramatic-rescue-esperance-tourists-beach-safety/107545224</id>
+    <title>Dramatic rescue after near-drowning at Esperance's 'most dangerous beach'</title>
+    <updated>2026-12-30T08:33:37+00:00</updated>
+    <author>
+      <name>Amy Towers and Jemillah Dawson</name>
+    </author>
+    <content type="html"><![CDATA[<p>When Addam Edwards went into the ocean to help a man in trouble, he was scared they would both get stuck in the "solid swell".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-30/dramatic-rescue-esperance-tourists-beach-safety/107545224"/>
+    <summary>When Addam Edwards went into the ocean to help a man in trouble, he was scared they would both get stuck in the "solid swell".</summary>
+    <category term="Travel and Tourism"/>
+    <published>2026-12-30T08:33:37+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/mazzy-star-founding-member-suki-ewers-dies-aged-66/107546166</id>
     <title>Mazzy Star founding member Suki Ewers dies aged 66</title>
@@ -44,7 +73,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-30/vic-port-phillip-jet-ski-restrictions-altona-pier-deaths/107544706</id>
-    <title>Victoria will review its jet ski rules after two deaths. So what are they?</title>
+    <title>Premier Jess Wilson wants to crack down on jet skis. But what are the rules?</title>
     <updated>2026-12-30T07:39:04+00:00</updated>
     <author>
       <name>Kate Ashton, Rachel Carbonell, and Costa Haritos</name>
@@ -342,34 +371,5 @@
     <category term="Police"/>
     <category term="Safety"/>
     <published>2026-12-30T01:59:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/elizabeth-holmes-appeal-court/107545100</id>
-    <title>Prosecutor casts doubt on Elizabeth Holmes's fraud appeal</title>
-    <updated>2026-12-30T01:51:16+00:00</updated>
-    <content type="html"><![CDATA[<p>Holmes was convicted in 2022 of defrauding investors with false claims of what her blood-testing startup could achieve and is serving a 10-year sentence in Texas.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/elizabeth-holmes-appeal-court/107545100"/>
-    <summary>Holmes was convicted in 2022 of defrauding investors with false claims of what her blood-testing startup could achieve and is serving a 10-year sentence in Texas.</summary>
-    <category term="Courts"/>
-    <category term="Consumer Protection"/>
-    <category term="Company News"/>
-    <published>2026-12-30T01:51:16+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-30/bronc-rider-goes-to-us-showdown/107535230</id>
-    <title>Australian champion heading to US bronc bucking bonanza</title>
-    <updated>2026-12-30T01:02:41+00:00</updated>
-    <author>
-      <name>Jessica D'Souza</name>
-    </author>
-    <content type="html"><![CDATA[<p>Central Queensland rider Amelia Baker will be leading Team Australia in the largest international women's bronc riding event on New Year's Eve.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-30/bronc-rider-goes-to-us-showdown/107535230"/>
-    <summary>Central Queensland rider Amelia Baker will be leading Team Australia in the largest international women's bronc riding event on New Year's Eve.</summary>
-    <category term="Regional Communities"/>
-    <category term="Rural and Remote Communities"/>
-    <category term="Livestock Farming"/>
-    <published>2026-12-30T01:02:41+00:00</published>
   </entry>
 </feed>

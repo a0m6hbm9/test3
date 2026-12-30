@@ -3816,7 +3816,7 @@ Today they destroyed the building of the main department of the State Emergency 
 
 *2022-02-22 06:00｜更新：2022-05-31 20:57｜Chaikhana.media*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F09%2FScreen-Shot-2021-09-20-at-8.37.00-AM.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2021/09/Screen-Shot-2021-09-20-at-8.37.00-AM.png?w=1200&ssl=1&quality=75"></div>
 
 （攝影：Artem Mikryukov；經 Chaikhana Media 授權使用）
 

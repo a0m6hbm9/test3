@@ -4,13 +4,13 @@
 
 一間電動貨車公司正在調查雪梨一宗充電站起火事件，建議客戶暫時不要使用旗下車輛。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/45/2e/f60c388e4983971b3e486b6915bb/ev-truck.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ev truck</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F45%2F2e%2Ff60c388e4983971b3e486b6915bb%2Fev-truck.png&q=75"></div><p align="center"><em>ev truck</em></p>
 
 Janus Electric 旗下的油改電貨車。 Credit: Janus Electric
 
 Published 30 December 2026 6:49 pm
 
-Updated 31 min ago, 6:56 pm
+Updated 1 hr ago, 6:56 pm
 
 專門將柴油貨車改裝成電動貨車的公司 Janus Electric，向澳洲證券交易所 (ASX) 發聲明，證實周日 (12 月 27 日) 雪梨西南區 Moorebank 一個充電站，旗下車輛在充電期間，懷疑過熱引發火災。
 
@@ -46,7 +46,7 @@ Updated 31 min ago, 6:56 pm
 
 將黃色內褲反轉穿、午夜 12 時吃下 12 顆葡萄，或拖著行李箱到屋外走一圈...... 不同文化有各自有趣又獨特的迎新年習俗，希望藉此為新一年帶來好運、財富和美好。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/d8/ea/c7a4edd34885903823ec2855284d/gfx-241226-new-years-traditions-header.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Fireworks on Sydney Harbour for New Year's.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd8%2Fea%2Fc7a4edd34885903823ec2855284d%2Fgfx-241226-new-years-traditions-header.png&q=75"></div><p align="center"><em>Fireworks on Sydney Harbour for New Year's.</em></p>
 
 在一些文化中，吃長麵條或穿黃色內褲，是常見的「迎新年」習俗。 Source: Getty / Anadolu
 
@@ -66,7 +66,7 @@ SBS 西班牙語節目製作人 Esther Lozano 表示：「通常在除夕夜穿�
 
 「有些人會先將內褲反轉穿，再翻回正面，相信這象徵新舊一年的延續。」
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/b0/aa/39ed3b604dc2af048584acc2a79e/gettyimages-2252931670.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman stands at a table outside and holds up red and yellow underwear on hangers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fb0%2Faa%2F39ed3b604dc2af048584acc2a79e%2Fgettyimages-2252931670.jpg&q=75"></div><p align="center"><em>A woman stands at a table outside and holds up red and yellow underwear on hangers</em></p>
 
 Mexico City 小販售賣紅色及黃色內褲。 Source: NurPhoto / NurPhoto/NurPhoto via Getty Images
 
@@ -78,7 +78,7 @@ SBS 菲律賓語節目製作人 Shiela Cubero 表示：「波點形狀猶如錢�
 
 SBS 葡萄牙語節目製作人 Fernando Vives 表示：「如果你在除夕夜身處澳洲海灘，看見有人身穿白色服飾，在午夜跳過海浪，並向大海獻上鮮花，十之八九是巴西人。」
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/28/51/e9f906e64d1fb5f9baea676ad1d2/gettyimages-2253643243.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>People dressed in white in the surf at night as fireworks go off in the background</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F28%2F51%2Fe9f906e64d1fb5f9baea676ad1d2%2Fgettyimages-2253643243.jpg&q=75"></div><p align="center"><em>People dressed in white in the surf at night as fireworks go off in the background</em></p>
 
 巴西人穿上白衣，在海中跳過海浪，迎接新一年來臨。 Source: Anadolu / via Getty Images
 
@@ -100,7 +100,7 @@ SBS 日語節目製作人 Haruka Shinno 表示：「細長的麵條象徵長壽�
 
 Esther Lozano 憶述：「我記得媽媽以前會預先去掉葡萄籽，因為當時還沒有無籽的葡萄。」
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/27/20/fae367934ed0aa71a2a15c637564/people-gather-at-puerta-del-sol-to-celebrate-and-eat-the-traditional-12-grapes-getty.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>People in a crowd. Some are eating grapes</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F27%2F20%2Ffae367934ed0aa71a2a15c637564%2Fpeople-gather-at-puerta-del-sol-to-celebrate-and-eat-the-traditional-12-grapes-getty.jpg&q=75"></div><p align="center"><em>People in a crowd. Some are eating grapes</em></p>
 
 民眾聚集在西班牙首都馬德里，一同吃葡萄慶祝新年。 Source: LightRocket / Marcos del Mazo/ via Getty Images
 
@@ -128,7 +128,7 @@ Anastasia Rallis 表示：「洋蔥即使採摘後，仍能繼續生長，象徵
 
 在日本，佛教寺院會透過一項名為「除夜之鐘」(Joya no Kanep) 的傳統儀式，敲響 108 下鐘聲，迎接新年。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/15/f1/bf172aeb4581b9b7d0df21f3ab9a/gettyimages-1245902584.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Two monks stand below a huge bell they are ringing</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F15%2Ff1%2Fbf172aeb4581b9b7d0df21f3ab9a%2Fgettyimages-1245902584.jpg&q=75"></div><p align="center"><em>Two monks stand below a huge bell they are ringing</em></p>
 
 在日本透過名為「除夜之鐘」的傳統儀式，敲響 108 下鐘聲迎新年。 Source: Anadolu / via Getty Images
 
@@ -140,7 +140,7 @@ SBS 日語節目製作人 Haruka Shinno 表示：「這項儀式旨在讓人放�
 
 SBS 中文節目製作人 Rena Li 表示：「我很喜歡一項新年習俗是『登高』。透過攀登山峰或到訪高處迎接新年，象徵好運、新開始及更上一層樓。」
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/21/90/c52314964268aa7509e476c4f1b8/gettyimages-2191998233.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Lots of people on a mountain area at sunrise</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F21%2F90%2Fc52314964268aa7509e476c4f1b8%2Fgettyimages-2191998233.jpg&q=75"></div><p align="center"><em>Lots of people on a mountain area at sunrise</em></p>
 
 在中國登高迎接新年是受歡迎的活動之一。 Credit: VCG via Getty Images
 
@@ -170,13 +170,13 @@ SBS 西班牙語節目製作人 Esther Lozano 表示：「有些人會在行李�
 
 聯邦政府已對部份中國進口焊接鋼網，徵收反傾銷稅，調查認定的傾銷幅度介乎 28.5% 至 45.4%，以保護澳洲本地製造業，免受不公平價格競爭影響。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/92/09/3cd3fd5a483aba312411c39e122c/steel-mesh20210505001539835706-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>ABS BUILDING APPROVAL FIGURES</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F92%2F09%2F3cd3fd5a483aba312411c39e122c%2Fsteel-mesh20210505001539835706-original.jpg&q=75"></div><p align="center"><em>ABS BUILDING APPROVAL FIGURES</em></p>
 
 今次反傾銷措施涉及的焊接鋼網，廣泛用於住宅與建築工程，包括混凝土加固等。 Credit: AAPIMAGE
 
 Published 30 December 2026 1:30 pm
 
-Updated 5 hrs ago, 2:14 pm
+Updated 6 hrs ago, 2:14 pm
 
 根據澳洲貿易救濟委員會 (Australian Trade Remedies Commission, ATRC) 公布調查結果，相關中國鋼網以低於正常價格出口澳洲，對本地生產同類產品企業造成實質損害，包括令本地產品價格受壓、市場佔有率下降及企業利潤減少。
 
@@ -210,7 +210,7 @@ Updated 5 hrs ago, 2:14 pm
 
 維州墨爾本西區 Altona 海灘發生致命水上電單車意外，造成兩名泳客死亡。事件引起外界要求加強規管。維州州長威爾遜 (Jess Wilson) 拒絕全面禁止水上電單車，但會研究收緊使用限制，並加強執法。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/7b/ac/5efef46e435aa12c417fd1d4079a/20250109143850811860-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A police officer in a high vis shirt rides a jet ski in the ocean.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F7b%2Fac%2F5efef46e435aa12c417fd1d4079a%2F20250109143850811860-original.jpg&q=75"></div><p align="center"><em>A police officer in a high vis shirt rides a jet ski in the ocean.</em></p>
 
 墨爾本海灘日前發生致命水上電單車意外，引起外界要求州政府加強監管。 Source: AAP / Joel Carrett
 
@@ -328,7 +328,7 @@ Higginson 副教授警告，嚴刑峻法可能產生反效果。她表示：「�
 
 因應聯邦政府有意收回達爾文港 (Darwin Port) 租約，中方已就此訴諸美國的調解中心，指控澳洲違反國際規則。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/86/d2/b4cbd59e425db9754c7e8a3b3f8a/20240512163699053090-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A sign is seen at the entry to Darwin Port in Darwin with both English and Chinese characters.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F86%2Fd2%2Fb4cbd59e425db9754c7e8a3b3f8a%2F20240512163699053090-original.jpg&q=75"></div><p align="center"><em>A sign is seen at the entry to Darwin Port in Darwin with both English and Chinese characters.</em></p>
 
 北領地政府將達爾文港租給中企 99 年，一直被質疑不利於國家利益。 Source: AAP / Darren England
 
@@ -358,7 +358,7 @@ ABC 取得文件顯示，國際投資爭端解決中心已正式受理案件，�
 
 芬蘭總統表示，烏克蘭戰事已波及鄰近地區，並引發魯莽及危險的情況。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/8d/b8/0a19b2dc4f69a72e22864d5eb209/20261224160546431544-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A bright orange glow and a thick plume of white smoke rise from a small fire among snow-covered evergreen trees on a steep mountainside.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F8d%2Fb8%2F0a19b2dc4f69a72e22864d5eb209%2F20261224160546431544-original.jpg&q=75"></div><p align="center"><em>A bright orange glow and a thick plume of white smoke rise from a small fire among snow-covered evergreen trees on a steep mountainside.</em></p>
 
 芬蘭國防部長表示，空軍軍機從邊境開始追蹤一個飛行物，其後在芬蘭中部 Pihtipudas 東北約 20 公里 Havukkamäki 地區將其擊落。 Source: AAP / Finland Air Force / EPA
 

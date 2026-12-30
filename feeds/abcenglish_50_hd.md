@@ -1,3 +1,23 @@
+### US says it grounded flight of holidaying Iranian soldiers in Thailand
+
+*2026-12-30 08:50｜Jeremy Cook*
+
+The US says it has helped Thailand prevent members of Iran's Islamic Revolutionary Guard Corp return home from a holiday in Phuket by grounding their flight.
+
+標籤：Unrest, Conflict and War、World Politics
+
+
+---
+### Dramatic rescue after near-drowning at Esperance's 'most dangerous beach'
+
+*2026-12-30 08:33｜Amy Towers and Jemillah Dawson*
+
+When Addam Edwards went into the ocean to help a man in trouble, he was scared they would both get stuck in the "solid swell".
+
+標籤：Travel and Tourism
+
+
+---
 ### Mazzy Star founding member Suki Ewers dies aged 66
 
 *2026-12-30 08:10｜Tessa Flemming*
@@ -18,7 +38,7 @@ Steve Smith is celebrated and Josh Inglis sets up a thrilling finale before rain
 
 
 ---
-### Victoria will review its jet ski rules after two deaths. So what are they?
+### Premier Jess Wilson wants to crack down on jet skis. But what are the rules?
 
 *2026-12-30 07:39｜Kate Ashton, Rachel Carbonell, and Costa Haritos*
 
@@ -225,23 +245,3 @@ Janus Electric customers are being asked to stop operating or charging their tru
 A family of four has been rescued by police after drifting kilometres out to sea yesterday, with a local boatie describing how rough conditions hampered efforts to help.
 
 標籤：Marine Incidents、Police、Safety
-
-
----
-### Prosecutor casts doubt on Elizabeth Holmes's fraud appeal
-
-*2026-12-30 01:51*
-
-Holmes was convicted in 2022 of defrauding investors with false claims of what her blood-testing startup could achieve and is serving a 10-year sentence in Texas.
-
-標籤：Courts、Consumer Protection、Company News
-
-
----
-### Australian champion heading to US bronc bucking bonanza
-
-*2026-12-30 01:02｜Jessica D'Souza*
-
-Central Queensland rider Amelia Baker will be leading Team Australia in the largest international women's bronc riding event on New Year's Eve.
-
-標籤：Regional Communities、Rural and Remote Communities、Livestock Farming
