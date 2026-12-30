@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-30T00:23:49.962000+00:00</updated>
+  <updated>2026-12-30T01:09:39.505000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,52 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/8jp-xKIBEY7yIwhp4j5c</id>
+    <title>台灣網路視窗</title>
+    <updated>2026-12-30T01:09:39.505000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>5小時.
+</p>
+<p>數發部除了做點麵線系統到底還會幹嘛?委外開發的
+</p>
+<p>身分驗證程式7月上線,駭客11月上線,數發部12月
+</p>
+<p>才發現自己沒在線。
+</p>
+<p>點麵線的系統做得出來,守個資的系統做不出來。數
+</p>
+<p>發部最擅長的是外送嗎,以前送麵線,現在送個資。
+</p>
+<p>f 台灣網路視窗(
+</p>
+<p>數位發展部
+</p>
+<p>Ministry of Digital Affairs
+</p>
+<p>資通安全
+</p>
+<p>戶籍謄本驚傳外流
+</p>
+<p>數發部認了:45.8萬戶外流
+</p>
+<p>遭突破的系統委外開發
+</p>
+<p>7月才正式啟用
+</p>
+<p>駭客自11月初起竊取
+</p>
+<p>12月中旬才被察覺
+</p>
+<p>148
+</p>]]></content>
+    <link href="https://cofacts.tw/article/8jp-xKIBEY7yIwhp4j5c"/>
+    <summary>台灣網路視窗</summary>
+    <published>2026-12-30T01:09:39.505000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/21yeocz9mao5h</id>
     <title>周映君曝2027丁未羊年12生肖運勢</title>
@@ -2046,37 +2092,5 @@
     <link href="https://cofacts.tw/article/1eqcrx1fugnwm"/>
     <summary><![CDATA[https://www.chinatimes.com/realtimenews/20261228001870-260405?from=CTfans&utm_source=facebook&utm_medium=social&utm_campaign=picrss]]></summary>
     <published>2026-12-28T15:53:09.720000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1pw1y4arh0e7c</id>
-    <title>跟大家分享一個不錯的好消息！😊</title>
-    <updated>2026-12-28T14:43:22.315000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>如果妳身邊有離開職場180天以上，最近想學點新東西、重新找工作的女性朋友，可以參考看看喔！
-</p>
-<p>🌸 勞動部「婦女再就業計畫」
-</p>
-<p>✅ 符合資格，完成訓練可申請2萬元
-</p>
-<p>✅ 結訓180天內找到工作，再申請1萬元
-</p>
-<p>✅ 結訓還有安排面試的機會
-</p>
-<p>⚠️ 這項自主訓練獎勵明年就停辦了！
-</p>
-<p>⏰ 這梯次12/29報名截止 https://pse.is/a2knys
-</p>
-<p>有興趣的朋友，回我一個「OK」，我再把詳細資訊傳給妳
-</p>
-<p>好機會分享給好朋友，也許剛好能幫上需要的人！❤️
-</p>
-<p>📌 轉傳提醒：12/29是課程報名截止日；政府正式受理申請至2026/12/31。獎勵金須符合資格並經審核，不是報名就能領取ㄛ！
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1pw1y4arh0e7c"/>
-    <summary>跟大家分享一個不錯的好消息！😊</summary>
-    <published>2026-12-28T14:43:22.315000+00:00</published>
   </entry>
 </feed>

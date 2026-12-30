@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T00:28:54+00:00</updated>
+  <updated>2026-12-30T01:21:28+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo</id>
     <title>US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting</title>
-    <updated>2026-12-29T20:40:58+00:00</updated>
+    <updated>2026-12-30T01:21:28+00:00</updated>
     <content type="html"><![CDATA[<p>UN Secretary General António Guterres accused the US of breaching international law with the strike.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"/>
     <summary>UN Secretary General António Guterres accused the US of breaching international law with the strike.</summary>
-    <published>2026-12-29T20:40:58+00:00</published>
+    <published>2026-12-30T01:21:28+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o</id>
@@ -29,6 +29,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o"/>
     <summary>The prime minister says the UK government has not seen evidence that would justify the US's military action.</summary>
     <published>2026-12-29T15:51:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw3dd82971jgo</id>
+    <title>Google says cutting-edge AI code stolen in Christmas hack</title>
+    <updated>2026-12-30T01:21:01+00:00</updated>
+    <content type="html"><![CDATA[<p>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo"/>
+    <summary>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.</summary>
+    <published>2026-12-30T01:21:01+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o</id>
@@ -99,16 +109,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"/>
     <summary>After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.</summary>
     <published>2026-12-29T23:46:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq999y8ezkxxo</id>
-    <title>Discount retailer Poundstretcher on brink of administration</title>
-    <updated>2026-12-29T16:18:28+00:00</updated>
-    <content type="html"><![CDATA[<p>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq999y8ezkxxo"/>
-    <summary>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.</summary>
-    <published>2026-12-29T16:18:28+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o</id>
@@ -261,6 +261,16 @@
     <published>2026-12-29T13:57:24+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq999y8ezkxxo</id>
+    <title>Discount retailer Poundstretcher on brink of administration</title>
+    <updated>2026-12-29T16:18:28+00:00</updated>
+    <content type="html"><![CDATA[<p>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq999y8ezkxxo"/>
+    <summary>The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.</summary>
+    <published>2026-12-29T16:18:28+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cv8ee76r02g9o</id>
     <title>Mum killed at Christmas was kind friend, say family</title>
     <updated>2026-12-29T16:19:05+00:00</updated>
@@ -299,16 +309,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cjx2rvxr6969o"/>
     <summary>Rosie Mulligan and Alistair Abbott played the traditional Scottish sport as children - now they're helping to grow the game down south.</summary>
     <published>2026-12-29T22:49:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckvgg58j8rxqo</id>
-    <title>Chinese trail runner stripped of 100km title over missing cable</title>
-    <updated>2026-12-29T06:36:14+00:00</updated>
-    <content type="html"><![CDATA[<p>Chen Lin is disputing the disqualification, arguing that she had passed all mid-race gear checks.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckvgg58j8rxqo"/>
-    <summary>Chen Lin is disputing the disqualification, arguing that she had passed all mid-race gear checks.</summary>
-    <published>2026-12-29T06:36:14+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>

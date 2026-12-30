@@ -8,11 +8,11 @@ Central Queensland rider Amelia Baker will be leading Team Australia in the larg
 
 
 ---
-### Impey remembered as 'true leader and one-of-a-kind person'
+### Hawks players gather at club HQ following death of Jarman Impey
 
 *2026-12-29 23:47*
 
-Tributes continue to flow for Hawthorn AFL player Jarman Impey, with Tom Mitchell describing his ex-teammate as the "most caring and encouraging person".
+Tributes are continuing to flow for Hawthorn AFL player Jarman Impey, with Tom Mitchell describing his ex-teammate as the "most caring and encouraging person".
 
 標籤：Sport、AFL、Australian Rules Football
 
@@ -38,11 +38,11 @@ By simply visiting fashion magazine website Grazia, iPhone users with old softwa
 
 
 ---
-### Live: Smith departs as enormous wicket puts NZ closer to series win
+### Live: Australia clings on until lunch as New Zealand presses for series win
 
 *2026-12-29 22:31｜Andrew McGarry and Henry Hanson*
 
-The Black Caps claim the enormous wicket of Steve Smith and move a step closer to a first series win in Australia since 1986. Follow live.
+The Black Caps claim big wickets of Steve Smith and Alex Carey but the hosts hang on till lunch as NZ eyes a first series win in Australia since 1986. Follow live.
 
 標籤：Cricket、Sport
 
@@ -84,7 +84,7 @@ South Africa opener Aiden Markram is sanctioned after throwing a bat that hit a 
 
 Scientists find evidence that offshore energy infrastructure could be providing important habitat for breeding and safety for marine life.
 
-標籤：Oil and Gas、Nature、Marine Biology
+標籤：Nature、Marine Biology
 
 
 ---
@@ -232,11 +232,11 @@ The US's military action against Cuba, its most significant in decades, began in
 
 Annual insurance premiums have skyrocketed 55 per cent since the onset of COVID, making them one of the fastest-rising household expenses.
 
-標籤：Cost of Living、Personal Finance、New Year
+標籤：Cost of Living、Personal Finance
 
 
 ---
-### Was 2026 the year the energy transition went mainstream?
+### Failed climate goals overshadow transformation in the backstreets of the world
 
 *2026-12-29 18:47*
 

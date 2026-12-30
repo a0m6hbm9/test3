@@ -1,3 +1,19 @@
+### Summer English: Festive moments | Sharing family culture through food (Med) - 夏日英語《節日歡聚篇》 | 以美食分享文化
+
+*2026-12-30 12:17*
+
+Let's learn how to share and describe food that is special to your family and culture. - 一起學習如何用英語介紹對自己家庭和文化別具意義的特色美食。 Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE . #sbsaudiopodcast #sbslearnenglish - 練習今集學到的實用英語，透過我們的 測驗 ，測試你的學習成果。 #sbsaudiopodcast #sbslearnenglish
+
+
+---
+### 【毛孩天地】大家旅行前要為寵物作甚麼準備？
+
+*2026-12-30 11:59*
+
+如果大家規劃出外度假，亦千萬不可忘了為你的寵物作好準備。 #sbsaudiopodcast
+
+
+---
 ### SBS廣東話新聞 (2026 年 12 月 30 日)
 
 *2026-12-30 11:03*
@@ -779,19 +795,3 @@ Woolworths 上周遭網絡攻擊後，網購及送貨服務預計延至 2027 年
 *2026-12-17 09:32*
 
 2026 年 12 月 17 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【儲銀29年首次沽金】多國央行增持黃金 澳洲為何減持近半套現？
-
-*2026-12-16 22:12*
-
-近年不少央行增持黃金，RBA 卻在 29 年來首次沽金，賣出近半，套現約 72 億元。為何選擇此時減持？金價近來回落，這筆交易是否沽得其時？沽金所得又如何運用？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS晚間新聞 (2026 年 12 月 16 日)
-
-*2026-12-16 18:30*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese

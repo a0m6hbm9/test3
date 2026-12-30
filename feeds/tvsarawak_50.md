@@ -230,26 +230,6 @@ Mengulas lanjut, Anwar berkata, walaupun kerajaan mempunyai sokongan mencukupi d
 
 
 ---
-### JPJ periksa 64 kenderaan menerusi Ops Krismas di Sarikei
-
-*2026-12-29 04:09｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-11.40.54-AM.jpeg&q=75"></div>
-
-SARIKEI, 29 Dis: Sebanyak 64 kenderaan pelbagai jenis diperiksa Jabatan Pengangkutan Jalan (JPJ) Sarawak menerusi Ops Krismas 2026 yang dijalankan di sekitar Bandar Sarikei dan Lebuhraya Pan Borneo Sarikei-Sibu, semalam.
-
-Operasi yang dilaksanakan Unit Operasi JPJ Sarikei itu melibatkan rondaan dan pemantauan bagi memastikan pengguna jalan raya mematuhi peraturan lalu lintas sepanjang musim perayaan Krismas.
-
-Menurut kenyataan JPJ Sarawak, hasil pemeriksaan mendapati beberapa kesalahan dikesan, antaranya memandu tanpa lesen yang sah, Lesen Kenderaan Motor (LKM) tamat tempoh serta tidak mempunyai perlindungan insurans kenderaan.
-
-“Pemeriksaan turut mengenal pasti kesalahan lain berkaitan aspek teknikal kenderaan.
-
-“Semua kesalahan yang dikesan telah diambil tindakan sewajarnya mengikut peruntukan undang-undang dan peraturan yang sedang berkuat kuasa,” menurut kenyataan itu.
-
-JPJ Sarawak akan meneruskan rondaan, pemantauan dan aktiviti penguatkuasaan sepanjang Ops Krismas 2026 bagi memastikan pengguna jalan raya sentiasa mematuhi peraturan serta mengutamakan keselamatan ketika memandu.-TVS
-
-
----
 ### 紫辉阁新春布施送暖 500份礼盒惠及弱势
 
 *2026-12-29 10:24｜Jeeridyne*

@@ -1,6 +1,6 @@
 ### US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting
 
-*2026-12-29 20:40*
+*2026-12-30 01:21*
 
 UN Secretary General António Guterres accused the US of breaching international law with the strike.
 
@@ -11,6 +11,14 @@ UN Secretary General António Guterres accused the US of breaching international
 *2026-12-29 15:51*
 
 The prime minister says the UK government has not seen evidence that would justify the US's military action.
+
+
+---
+### Google says cutting-edge AI code stolen in Christmas hack
+
+*2026-12-30 01:21*
+
+The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
 
 
 ---
@@ -67,14 +75,6 @@ David Edwards, known as Eddie, was trying to intervene in a disturbance outside 
 *2026-12-29 23:46*
 
 After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.
-
-
----
-### Discount retailer Poundstretcher on brink of administration
-
-*2026-12-29 16:18*
-
-The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
 
 
 ---
@@ -198,6 +198,14 @@ Police investigating a well-known figure in English cricket over allegations of 
 
 
 ---
+### Discount retailer Poundstretcher on brink of administration
+
+*2026-12-29 16:18*
+
+The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
+
+
+---
 ### Mum killed at Christmas was kind friend, say family
 
 *2026-12-29 16:19*
@@ -227,14 +235,6 @@ The six-month-old puppy has been spotted travelling with Pope Leo after being gi
 *2026-12-29 22:49*
 
 Rosie Mulligan and Alistair Abbott played the traditional Scottish sport as children - now they're helping to grow the game down south.
-
-
----
-### Chinese trail runner stripped of 100km title over missing cable
-
-*2026-12-29 06:36*
-
-Chen Lin is disputing the disqualification, arguing that she had passed all mid-race gear checks.
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-30T00:23:49.962000+00:00</updated>
+  <updated>2026-12-30T01:09:39.505000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,52 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/8jp-xKIBEY7yIwhp4j5c</id>
+    <title>台灣網路視窗</title>
+    <updated>2026-12-30T01:09:39.505000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>5小時.
+</p>
+<p>數發部除了做點麵線系統到底還會幹嘛?委外開發的
+</p>
+<p>身分驗證程式7月上線,駭客11月上線,數發部12月
+</p>
+<p>才發現自己沒在線。
+</p>
+<p>點麵線的系統做得出來,守個資的系統做不出來。數
+</p>
+<p>發部最擅長的是外送嗎,以前送麵線,現在送個資。
+</p>
+<p>f 台灣網路視窗(
+</p>
+<p>數位發展部
+</p>
+<p>Ministry of Digital Affairs
+</p>
+<p>資通安全
+</p>
+<p>戶籍謄本驚傳外流
+</p>
+<p>數發部認了:45.8萬戶外流
+</p>
+<p>遭突破的系統委外開發
+</p>
+<p>7月才正式啟用
+</p>
+<p>駭客自11月初起竊取
+</p>
+<p>12月中旬才被察覺
+</p>
+<p>148
+</p>]]></content>
+    <link href="https://cofacts.tw/article/8jp-xKIBEY7yIwhp4j5c"/>
+    <summary>台灣網路視窗</summary>
+    <published>2026-12-30T01:09:39.505000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/21yeocz9mao5h</id>
     <title>周映君曝2027丁未羊年12生肖運勢</title>
@@ -2220,103 +2266,5 @@
     <link href="https://cofacts.tw/article/1Dr6vKIBEY7yIwhpKTGP"/>
     <summary>上午11:34</summary>
     <published>2026-12-28T14:07:20.968000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/0zr6vKIBEY7yIwhpKTF_</id>
-    <title>釣魚信警示</title>
-    <updated>2026-12-28T14:07:20.951000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>收到「稅務審查通告」
-</p>
-<p>壓縮檔,先別打開
-</p>
-<p>點了不會出現任何通告,電腦卻會被人從遠端控制
-</p>
-<p>中了會怎樣
-</p>
-<p>·對方能看到你的螢幕、操作你的滑鼠鍵盤
-</p>
-<p>記錄你打的每個字,包含帳號密碼
-</p>
-<p>讀取你複製貼上的內容
-</p>
-<p>關掉防毒的偵測,讓你不容易發現
-</p>
-<p>它會連去這個中繼站
-</p>
-<p>pakihjaknmcbag[.]cn:8443
-</p>
-<p>公司 IT 可以直接在防火牆封鎖這個網域
-</p>
-<p>兩步驟自我檢查
-</p>
-<p>開啟檔案總管,在上方網址列貼上這串再按 Enter:
-</p>
-<p>C:\ProgramData\Microsoft OneDrive\setup
-</p>
-<p>打得開、裡面有檔案 = 可能中了;顯示找不到= 正常
-</p>
-<p>2 開始功能表搜尋「工作排程器」,點左邊的排程器程式庫,
-</p>
-<p>看清單裡有沒有 Google Chrome App Help Viewer
-</p>
-<p>有這一項 = 可能中了
-</p>
-<p>如果中了:先拔網路線或關 Wi-Fi → 通知公司IT或用防毒全機掃描 → 用別台裝置更改
-</p>
-<p>重要帳號密碼。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/0zr6vKIBEY7yIwhpKTF_"/>
-    <summary>釣魚信警示</summary>
-    <published>2026-12-28T14:07:20.951000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/jjrivKIBEY7yIwhpKzGy</id>
-    <title>19屆 稼芝</title>
-    <updated>2026-12-28T13:41:08.653000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>|mt9_tw >詐騙死全家
-</p>
-<p>「能幫到一個是一個,有人傳這個給
-</p>
-<p>「你,千萬別點開
-</p>
-<p>|分享出去,告訴大家
-</p>
-<p>2027年最新稅務審查通
-</p>
-<p>告,請電腦查閱.zip
-</p>
-<p>下載期限:2027年1月4日
-</p>
-<p>檔案大小:647 kB
-</p>
-<p>O 476Q7S 158 日 1.5K
-</p>
-<p>Threads 上的拎北零玖
-</p>
-<p>(@mt09_tw)
-</p>
-<p>threads
-</p>
-<p>EACE
-</p>
-<p>Ecology/ Aesthetics/ Creativity/ Ethi
-</p>
-<p>國文化大學 景觀學系
-</p>
-<p>Dept. of Landscape Architecture PCCU
-</p>
-<p>如果有人傳這個檔案給你,千萬不要點 19:57
-</p>]]></content>
-    <link href="https://cofacts.tw/article/jjrivKIBEY7yIwhpKzGy"/>
-    <summary>19屆 稼芝</summary>
-    <published>2026-12-28T13:41:08.653000+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,19 @@
+### Summer English: Festive moments | Sharing family culture through food (Med) - 夏日英語《節日歡聚篇》 | 以美食分享文化
+
+*2026-12-30 12:17*
+
+Let's learn how to share and describe food that is special to your family and culture. - 一起學習如何用英語介紹對自己家庭和文化別具意義的特色美食。 Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE . #sbsaudiopodcast #sbslearnenglish - 練習今集學到的實用英語，透過我們的 測驗 ，測試你的學習成果。 #sbsaudiopodcast #sbslearnenglish
+
+
+---
+### 【毛孩天地】大家旅行前要為寵物作甚麼準備？
+
+*2026-12-30 11:59*
+
+如果大家規劃出外度假，亦千萬不可忘了為你的寵物作好準備。 #sbsaudiopodcast
+
+
+---
 ### SBS廣東話新聞 (2026 年 12 月 30 日)
 
 *2026-12-30 11:03*
@@ -379,19 +395,3 @@ Pantone 公布 2027 年代表色「水漾藍 (Aqua Splash)」，象徵科技、�
 *2026-12-23 11:11*
 
 2026 年 12 月 23 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 情報官員揭露近期連串網絡攻擊幕後黑手是誰？
-
-*2026-12-23 10:13*
-
-澳洲訊號局表示，澳洲近期受到一連串網絡攻擊，並非受到由其他敵對國家操控的網絡戰所威脅。情報當局是否知道誰是幕後黑手？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 12 月 23 日)
-
-*2026-12-23 09:44*
-
-2026 年 12 月 23 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
