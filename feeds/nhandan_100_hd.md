@@ -2132,10 +2132,6 @@ Rambo Circus负责人还透露明年夏季雄心勃勃计划，即邀请整个�
 
 *2026-12-30 15:35｜更新：2026-12-30 18:49｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTq3iDqYuqFOxxFQkB--wynY-S2fDR0-LY-Oc1m0XgzUxKQpNUTXwnc3_YHeYBVO3ek%2Fchung-khoan-4200.png.webp&q=75"></div>
-
-2026年12月30日星期三 15:35
-
 12月30日，胡志明市证券交易所的越南指数（VN-Index）收报1574.46点。
 
 標籤：越南证券市场、'越南证券市场'

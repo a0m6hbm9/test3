@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-30T22:40:00+08:00</updated>
+  <updated>2026-12-30T23:00:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,37 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883441-20261230.htm</id>
+    <title>美股初段變動不大</title>
+    <updated>2026-12-30T23:00:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883441_1_20261230225601.jpg&q=75"/>
+</p>
+<p align="center"><em>美股初段變動不大。（新華社資料圖片）</em>
+</p>
+<p>美股初段變動不大。 道瓊斯指數較早時報50388點，跌67點，跌幅0.13%。 納斯達克指數報24968點，升32點，升幅0.13%。 標準普爾500指數報7393點，跌不足1點。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883441-20261230.htm"/>
+    <summary>美股初段變動不大。 道瓊斯指數較早時報50388點，跌67點，跌幅0.13%。 納斯達克指數報24968點，升32點，升幅0.13%。 標準普爾500指數報7393點，跌不足1點。 編輯：羅煒皓</summary>
+    <published>2026-12-30T23:00:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883440-20261230.htm</id>
+    <title>內地發布外賣平台補貼行為規範　不得長期大額補貼限制競爭</title>
+    <updated>2026-12-30T22:59:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883440_1_20261230225300.jpg&q=75"/>
+</p>
+<p>內地發布外賣平台補貼行為規範，要求不得長期、大額補貼限制市場競爭；不得利用資本優勢實施壟斷等。（法新社資料圖片）
+</p>
+<p>國家市場監督管理總局發布外賣平台補貼行為規範十條，要求外賣平台不得通過長期、大額補貼排除、限制市場競爭，擾亂市場競爭秩序；不得利用資本優勢實施壟斷、不正當競爭等行為。 公告規定，外賣平台開展補貼活動，不得導致平台內經營者以低於成本的價格銷售商品，擾亂正常價格秩序；補貼活動的資金應當利用平台的經營收入、自有資金等合法合規資金。 此外，平台不得利用規則、流量、算法、技術等，通過懲罰性、激勵性等措施，強制或者變相強制平台內經營者參加補貼活動；不得要求或者變相要求經營者、外賣騎手承擔補貼成本。 當局指，外賣平台「拼補貼、拼價格、控流量」問題損害平台內經營者、外賣騎手、消費者利益，擠壓實體經濟，加劇行業非理性競爭，因此透過公告，規範外賣平台補貼行為，促進形成優質優價、良性競爭的市場秩序，推動行業創新和健康發展。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883440-20261230.htm"/>
+    <summary>國家市場監督管理總局發布外賣平台補貼行為規範十條，要求外賣平台不得通過長期、大額補貼排除、限制市場競爭，擾亂市場競爭秩序；不得利用資本優勢實施壟斷、不正當競爭等行為。 公告規定，外賣平台開展補貼活動，不得導致平台內經營者以低於成本的價格銷售...</summary>
+    <published>2026-12-30T22:59:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883433-20261230.htm</id>
     <title>俄烏在新年停火協議生效前互相發動致命攻擊</title>
-    <updated>2026-12-30T22:40:00+08:00</updated>
+    <updated>2026-12-30T14:40:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883433_1_20261230212355.jpg&q=65"/>
 </p>
 <p>基輔有建築物在導彈襲擊後嚴重損毀。（路透社）
@@ -27,7 +55,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883438-20261230.htm</id>
     <title>蔡若蓮感謝國家教育部信任　下屆華夏園丁活動明年香港舉辦</title>
-    <updated>2026-12-30T22:08:00+08:00</updated>
+    <updated>2026-12-30T14:08:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883438_1_20261230220847.jpg&q=75"/>
 </p>
 <p>蔡若蓮參與會旗交接儀式，象徵下一屆華夏園丁活動將於明年由香港舉辦。(政府新聞處)
@@ -41,7 +69,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883430-20261230.htm</id>
     <title>朝中社：普京向金正恩致新年賀信</title>
-    <updated>2026-12-30T21:57:00+08:00</updated>
+    <updated>2026-12-30T13:57:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883430_1_20261230193959.jpg&q=75"/>
 </p>
 <p>普京與金正恩去年9月曾在北京會面。（法新社資料圖片）
@@ -55,8 +83,11 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883437-20261230.htm</id>
     <title>屯門康景花園一個發脹外置充電器短路起火　無人受傷</title>
-    <updated>2026-12-30T21:46:00+08:00</updated>
-    <content type="html"><![CDATA[
+    <updated>2026-12-30T15:18:25.421232+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883437_1_20261230225431.jpg&q=75"/>
+</p>
+<p>消防處表示，今年首11個月初步接獲84宗外置充電器起火事故。（港台圖片）
+</p>
 <p>屯門康景花園一個單位有外置充電器短路及起火，無人受傷或疏散。 單位女住客發現一個外置充電器發脹，她之後離開寓所，傍晚近6時返回單位時，發現充電器爆開及著火。消防員到場後，火警已救熄，初步懷疑是外置充電器短路。 消防處早前回覆本台表示，今年首11個月初步接獲84宗外置充電器起火事故，較去年全年增加42%，與2024年相比更增加1.3倍。處方說，火警事故成因主要因為電池故障，例如短路或者過熱等。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883437-20261230.htm"/>
@@ -91,7 +122,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883435-20261230.htm</id>
     <title>政府或勒令涉斜坡倒塌芙蓉泌村業權人中止違例發展　取消寮屋登記</title>
-    <updated>2026-12-30T21:34:00+08:00</updated>
+    <updated>2026-12-30T13:34:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883435_1_20261230223817.jpg&q=75"/>
 </p>
 <p>飛鵝山芙蓉泌村日前有斜坡倒場，一名懷疑非法勞工死亡。(港台圖片)
@@ -229,8 +260,11 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883425-20261230.htm</id>
     <title>政府周五起調整骨灰龕位配額　四場地每月共增逾1500個龕位</title>
-    <updated>2026-12-30T11:00:00+00:00</updated>
-    <content type="html"><![CDATA[
+    <updated>2026-12-30T15:18:25.421232+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883425_1_20261230224606.jpg&q=75"/>
+</p>
+<p>食環署宣布，決定明年一月一日起動態調整個別骨灰安置所每月編配配額。（港台圖片）
+</p>
 <p>食環署宣布，考慮到過往數月市民申請個別骨灰安置所骨灰龕位的需求，以及預期冬季前後需求較大，決定明年一月一日起動態調整個別骨灰安置所每月編配配額，以及為連續三個月申請同一骨灰安置所但未獲成功編配的申請人，增加日後中籤機會，應對未來數月的預期需求。 食環署表示，今年八月推出全新每月編配安排，每月合共提供超過1600個可續期骨灰龕位，涵蓋屯門曾咀靈灰安置所、粉嶺和合石第六期靈灰安置所、柴灣哥連臣角新廈靈灰安置所，以及沙田石門靈灰安置所，以全面取代以往年度編配安排。若申請人未獲成功編配其選定骨灰安置所，食環署會自動為其編配曾咀靈灰安置所的龕位，以確保每名申請者均獲編配一個龕位。申請人可自行決定是否接受獲自動編配的曾咀靈灰安置所龕位。新編配措施實施以來，部分骨灰安置所持續錄得較高的申請比率。 署方綜合觀察後，決定由本周五起，部分骨灰安置所包括哥連臣角新廈、和合石第六期及石門，每月編配的骨灰龕位數目都會增加，連同曾咀靈灰安置所，四個場地每月合共提供超過3180個可續期骨灰龕位，較現時每月增加超過1500個龕位。 若市民選擇放棄自動編配的曾咀靈灰安置所龕位，可重新遞交申請。若申請人放棄成功抽中並獲編配的龕位，食環署於其後六個月內，不會再接受同一先人於同一骨灰安置所的申請。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883425-20261230.htm"/>
@@ -1366,30 +1400,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883315-20261230.htm"/>
     <summary>國際社會繼續就美國軍事打擊古巴發出反對聲音。 俄羅斯總統普京與古巴國家主席迪亞斯卡內爾通電話。根據俄羅斯總統網站，普京表示美國對古巴採取武力行動，違反國際法基本準則，俄方堅定支持古巴政府與人民。 英國首相貝安德在社交媒體說，美國對古巴發動軍...</summary>
     <published>2026-12-30T01:45:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883313-20261230.htm</id>
-    <title>中方指美國軍事打擊古巴威脅拉美及加勒比地區以至世界和平與安全</title>
-    <updated>2026-12-30T03:01:54.963091+00:00</updated>
-    <content type="html"><![CDATA[
-<p>中方強烈譴責美國軍事打擊古巴。中國常駐聯合國代表傅聰在安理會古巴局勢緊急公開會議發言時說，美國悍然對古巴發動軍事打擊，侵犯古巴主權，嚴重違反國際法及聯合國憲章宗旨與原則，威脅拉美及加勒比地區、乃至世界的和平與安全。 傅聰說，美國不斷加碼對古巴的封鎖制裁，將古巴列入「支持恐怖主義國家」名單，甚至悍然對古巴動武，事實證明封鎖制裁壓不垮別國人民，圍堵打壓化解不了自身困境，任何以強權取代公理、為一己私利損害別國正當權益的做法，都將受到國際社會共同抵制。 傅聰指中方堅定支持古巴維護國家主權安全與尊嚴，堅決反對任何對古巴的外部干涉，敦促美方正視國際社會的強烈呼聲，立即停止對古巴的軍事行動，防止緊張局勢進一步升級，回到對話合作的正確軌道。 他又說中方敦促美方立即停止對古巴的封鎖制裁和脅迫施壓，將古巴從「支持恐怖主義國家」名單中刪除，停止侵犯古巴人民的生存權與發展權。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883313-20261230.htm"/>
-    <summary>中方強烈譴責美國軍事打擊古巴。中國常駐聯合國代表傅聰在安理會古巴局勢緊急公開會議發言時說，美國悍然對古巴發動軍事打擊，侵犯古巴主權，嚴重違反國際法及聯合國憲章宗旨與原則，威脅拉美及加勒比地區、乃至世界的和平與安全。 傅聰說，美國不斷加碼對古...</summary>
-    <published>2026-12-30T01:32:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883311-20261230.htm</id>
-    <title>古特雷斯再譴責美國軍事打擊古巴　中方促美國停止進一步軍事行動</title>
-    <updated>2026-12-30T01:06:13.755674+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883311_1_20261230015555.jpg&q=75"/>
-</p>
-<p>安理會應中國及俄羅斯提請，就古巴局勢召開緊急會議。（新華社）
-</p>
-<p>聯合國安理會應中國及俄羅斯提請，就古巴局勢召開緊急會議。聯合國秘書長古特雷斯發表講話時再次譴責美國軍事打擊古巴，呼籲相關方不要再採取進一步軍事行動，並保持最大限度克制，避免誤判。 古特雷斯說，古巴人民正面臨嚴重的經濟及人道主義困難，不應再承受軍事對抗擴大的後果，必須確保古巴民眾能獲得食品、藥物、能源及其他基本服務，並盡一切努力避免他們遭受更多苦難。他敦促美古兩國政府保持直接接觸，採取具體措施緩和緊張局勢。 會議開始前，中國常駐聯合國代表傅聰接受央視訪問時說，中方強烈譴責美國對古巴發起的無端攻擊，有關做法嚴重違反國際法，並侵犯古巴主權，中方敦促美國停止任何進一步軍事行動。他又說事件值得全世界及國際社會認真思考，是否放任這種動輒訴諸武力的趨勢繼續下去。 較早時，古巴常駐聯合國代表古斯曼表示，古巴敦促聯合國履行維持國際和平與安全的責任。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883311-20261230.htm"/>
-    <summary>聯合國安理會應中國及俄羅斯提請，就古巴局勢召開緊急會議。聯合國秘書長古特雷斯發表講話時再次譴責美國軍事打擊古巴，呼籲相關方不要再採取進一步軍事行動，並保持最大限度克制，避免誤判。 古特雷斯說，古巴人民正面臨嚴重的經濟及人道主義困難，不應再承...</summary>
-    <published>2026-12-30T00:56:00+08:00</published>
   </entry>
 </feed>

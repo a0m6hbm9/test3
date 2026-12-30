@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T14:43:28+00:00</updated>
+  <updated>2026-12-30T15:10:12+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -51,16 +51,6 @@
     <published>2026-12-30T08:27:38+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cme33450xl04o</id>
-    <title>Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee</title>
-    <updated>2026-12-30T13:03:45+00:00</updated>
-    <content type="html"><![CDATA[<p>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cme33450xl04o"/>
-    <summary>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.</summary>
-    <published>2026-12-30T13:03:45+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c9vg2z41vn68o</id>
     <title>Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'</title>
     <updated>2026-12-30T13:37:22+00:00</updated>
@@ -82,13 +72,23 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c68jj04n48meo</id>
-    <title>Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'</title>
-    <updated>2026-12-30T14:43:28+00:00</updated>
+    <title>Boss of Gucci owner apologises after saying they 'milk' big spenders like cows</title>
+    <updated>2026-12-30T15:10:12+00:00</updated>
     <content type="html"><![CDATA[<p>Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c68jj04n48meo"/>
     <summary>Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".</summary>
-    <published>2026-12-30T14:43:28+00:00</published>
+    <published>2026-12-30T15:10:12+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cme33450xl04o</id>
+    <title>Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee</title>
+    <updated>2026-12-30T13:03:45+00:00</updated>
+    <content type="html"><![CDATA[<p>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cme33450xl04o"/>
+    <summary>Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.</summary>
+    <published>2026-12-30T13:03:45+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego</id>
@@ -331,26 +331,6 @@
     <published>2026-12-30T13:36:29+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o</id>
-    <title>'Be careful what you wish for' - Moyes warns Everton fans</title>
-    <updated>2026-12-29T23:54:57+00:00</updated>
-    <content type="html"><![CDATA[<p>Everton boss David Moyes warns fans to be "careful what you wish for" after they voiced their frustration at the club's recent poor run of form.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o"/>
-    <summary>Everton boss David Moyes warns fans to be "careful what you wish for" after they voiced their frustration at the club's recent poor run of form.</summary>
-    <published>2026-12-29T23:54:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o</id>
-    <title>Rain denies New Zealand chance of victory against Australia</title>
-    <updated>2026-12-30T09:34:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Rain in Melbourne denies New Zealand the chance to seal a series victory against Australia on the fifth day of the third Test.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o"/>
-    <summary>Rain in Melbourne denies New Zealand the chance to seal a series victory against Australia on the fifth day of the third Test.</summary>
-    <published>2026-12-30T09:34:15+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/golf/articles/c63ee1k998ezo</id>
     <title>McIlroy eyes Masters history in 2027 before home Ryder Cup</title>
     <updated>2026-12-30T10:32:05+00:00</updated>
@@ -359,5 +339,25 @@
     <link href="https://www.bbc.co.uk/sport/golf/articles/c63ee1k998ezo"/>
     <summary>BBC Sport NI looks at a big year for Irish men's golf in 2027 as Rory McIlroy eyes Masters history before Adare Manor stages the Ryder Cup.</summary>
     <published>2026-12-30T10:32:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno</id>
+    <title>The 'next Van Dijk' thriving after Barca and Chelsea setbacks</title>
+    <updated>2026-12-30T07:43:30+00:00</updated>
+    <content type="html"><![CDATA[<p>Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno"/>
+    <summary>Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.</summary>
+    <published>2026-12-30T07:43:30+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o</id>
+    <title>'Be careful what you wish for' - Moyes warns Everton fans</title>
+    <updated>2026-12-29T23:54:57+00:00</updated>
+    <content type="html"><![CDATA[<p>Everton boss David Moyes warns fans to be "careful what you wish for" after they voiced their frustration at the club's recent poor run of form.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o"/>
+    <summary>Everton boss David Moyes warns fans to be "careful what you wish for" after they voiced their frustration at the club's recent poor run of form.</summary>
+    <published>2026-12-29T23:54:57+00:00</published>
   </entry>
 </feed>

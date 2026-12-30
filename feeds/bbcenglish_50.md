@@ -30,14 +30,6 @@ The unit has been created to stop boats in remote areas amid fears that gangs wi
 
 
 ---
-### Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee
-
-*2026-12-30 13:03*
-
-Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
-
-
----
 ### Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'
 
 *2026-12-30 13:37*
@@ -54,11 +46,19 @@ Cold weather returns to the UK with a risk of ice and snow over the next few day
 
 
 ---
-### Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'
+### Boss of Gucci owner apologises after saying they 'milk' big spenders like cows
 
-*2026-12-30 14:43*
+*2026-12-30 15:10*
 
 Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".
+
+
+---
+### Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee
+
+*2026-12-30 13:03*
+
+Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
 
 
 ---
@@ -254,24 +254,24 @@ Twenty-two-year-old Beau Greaves is inspiring young girls and boys after making 
 
 
 ---
-### 'Be careful what you wish for' - Moyes warns Everton fans
-
-*2026-12-29 23:54*
-
-Everton boss David Moyes warns fans to be "careful what you wish for" after they voiced their frustration at the club's recent poor run of form.
-
-
----
-### Rain denies New Zealand chance of victory against Australia
-
-*2026-12-30 09:34*
-
-Rain in Melbourne denies New Zealand the chance to seal a series victory against Australia on the fifth day of the third Test.
-
-
----
 ### McIlroy eyes Masters history in 2027 before home Ryder Cup
 
 *2026-12-30 10:32*
 
 BBC Sport NI looks at a big year for Irish men's golf in 2027 as Rory McIlroy eyes Masters history before Adare Manor stages the Ryder Cup.
+
+
+---
+### The 'next Van Dijk' thriving after Barca and Chelsea setbacks
+
+*2026-12-30 07:43*
+
+Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.
+
+
+---
+### 'Be careful what you wish for' - Moyes warns Everton fans
+
+*2026-12-29 23:54*
+
+Everton boss David Moyes warns fans to be "careful what you wish for" after they voiced their frustration at the club's recent poor run of form.

@@ -1,3 +1,73 @@
+### 准军事组织从衣索比亚攻入苏丹　英国表达关切
+
+*2026-12-30 13:20｜更新：2026-12-30 13:41｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615286.jpg%3Fver%3D55da49eb&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社伦敦30日电） 英国外交大臣米勒班今天发布声明，表示对苏丹准军事组织「快速支援部队」（Rapid Support Forces, RSF）发动的攻击深感关切，并支持苏丹军方所称这波攻势是从衣索比亚境内发起的说法。
+
+米勒班（Ed Miliband）在社群平台X发文指出：「我对RSF目前从衣索比亚境内攻入苏丹加达里夫州（Gedaref）的攻势深感担忧。」
+
+他补充：「尽管（衣索比亚）总理阿迈德（Abiy Ahmed）曾承诺，不会让任何针对苏丹的攻击从衣索比亚境内发起，这样的攻击仍然发生。」
+
+根据联合国资料，苏丹已有数以千计民众逃离战火，其中包括逃往距离边境约150公里的加达里夫市。这引发外界担忧，苏丹内战可能因此开辟新战线。
+
+苏丹军方一再指控衣索比亚支持RSF，包括允许RSF从衣索比亚境内发射无人机。
+
+联合国秘书长古特瑞斯（Antonio Guterres）本月28日呼吁，立即停止对苏丹发动的跨境攻击。
+
+
+---
+### 泽伦斯基：新年停火生效前　俄军发射逾50枚飞弹攻乌
+
+*2026-12-30 12:35｜更新：2026-12-30 13:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615050.jpg%3Fver%3Df237edf4&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社基辅30日电） 乌克兰总统泽伦斯基（Volodymyr Zelenskyy）今天表示，新年停火生效前数小时，俄军向乌克兰发射逾50枚飞弹及出动约350架无人机，猛烈攻击乌克兰关键基础设施。
+
+泽伦斯基在社群媒体发文表示：「俄军动用15枚弹道飞弹，其中包括一枚匕首（Kinzhal）空射弹道飞弹，以及多达40枚巡弋飞弹，并出动约350架攻击无人机，这些无人机大多由喷射引擎提供动力。」
+
+泽伦斯基指出，「俄军这波攻击的主要目标是能源、供暖与供水基础设施」。
+
+
+---
+### 俄军袭击乌克兰能源系统　克利福洛停电数百矿工受困
+
+*2026-12-30 12:35｜更新：2026-12-30 13:06｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92615064.jpg%3Fver%3Dcc111b02&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社基辅30日电） 乌克兰地方当局今天表示，俄罗斯袭击乌克兰能源系统，导致中部城市克利福洛（Kryvyi Rig）全面停电，数百名矿工受困地底，当局已展开救援行动。
+
+克利福洛是泽伦斯基的家乡，位于乌克兰中部第聂伯罗彼得罗夫斯克州（Dnipropetrovsk），距离前线约60公里，经常成为俄军无人机与飞弹的攻击目标。
+
+克利福洛军事行政首长维库尔（Oleksandr Vilkul）在通讯软体Telegram表示：「敌军袭击乌克兰能源系统，导致全市陷入全面停电。所有系统正尽可能切换至备用电源。」
+
+维库尔表示，停电发生时有223名矿工受困地底。
+
+他在Telegram上说：「矿工疏散作业正在进行中。停电初期有223名矿工受困，目前仍有146人等待救援。救援工作持续进行。」
+
+
+---
+### 土耳其将俄制防空系统撤出境内
+
+*2026-12-30 12:05｜更新：2026-12-30 12:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92614911.jpg%3Fver%3D5464f8f4&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社伊斯坦堡30日电） 土耳其今天证实，已将俄制S-400飞弹防御系统撤出境内；土耳其与华府因土方采购这套武器而长期存在争端，此举是化解这项争议的一大进展，并为土耳其重新加入美国F-35战机计画扫除一大障碍。
+
+土耳其当局长期以来一直寻求脱手这套俄制飞弹防御系统。安卡拉当局2017年采购该系统激怒华府，美方随即将土耳其逐出F-35计画，并祭出严厉制裁作为报复。
+
+土耳其国防部透过声明指出：「S-400长程防空与飞弹防御系统已撤出我国，国防部长也已就此事致函美国防长。」
+
+华府当时强烈反弹，是因为担心若将S-400整合进土耳其防空系统，可能导致F-35机密资料外泄给俄罗斯。
+
+美国总统川普（Donald Trump）先前已多次释出讯号，表示只要安卡拉设法脱手S-400系统，他便愿意让土耳其重返F-35战机计画。
+
+
+---
 ### 美国攻击古巴国际谴责　教宗吁双方展开建设性对话
 
 *2026-12-30 11:20｜更新：2026-12-30 11:35｜SWI swissinfo.ch*
@@ -1125,53 +1195,3 @@
 川普也警告，若古巴报复美军对哈瓦那发动的空袭，将面临「瘫痪性、毁灭性」的攻击。
 
 他提及：「他们最愚蠢的做法就是试图报复。他们将面临瘫痪性、毁灭性且压倒性的攻击，规模之大甚至是他们从未想像过的。」
-
-
----
-### 古巴号召民众至美国驻哈瓦那大使馆抗议
-
-*2026-12-28 15:20｜更新：2026-12-28 15:41｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606850.jpg%3Fver%3Db13c41ac&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社哈瓦那28日电） 美国今天凌晨对古巴首都哈瓦那发动军事打击后，古巴政府号召民众到美国驻哈瓦那大使馆外抗议。大使馆则对在古巴的美国人发出警告，呼吁避免暴露在外界视线范围内。
-
-美国袭击哈瓦那港口的1处军事设施后，古巴政府透过国营电视台号召民众示威。
-
-美国驻哈瓦那大使馆则透过社群媒体发布声明表示：「鉴于古巴紧张情势升高，所有在古巴的美国公民应就地躲避室内，继续待在外界视线范围外。」
-
-
----
-### 川普下令攻击哈瓦那军事设施　古巴宣布与美断交
-
-*2026-12-28 14:50｜更新：2026-12-28 15:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606609.jpg%3Fver%3D272e1382&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社哈瓦那28日电） 在美国攻击古巴首都哈瓦那一处军事设施后，古巴今天宣布与美国断交。
-
-古巴外交部长罗德里格斯（Bruno Rodriguez）在哈瓦那举行的记者会上表示：「我谨代表古巴共和国政府，宣布与美国断绝外交关系。」
-
-
----
-### 美国攻击古巴　哥伦比亚总统力挺：不能坐视共产独裁政权
-
-*2026-12-28 14:20｜更新：2026-12-28 14:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606412.jpg%3Fver%3Db8e68bd3&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社波哥大28日电） 哥伦比亚右派总统艾思普雷雅（Abelardo de la Espriella）今天表示，哥伦比亚政府「坚定支持」美国攻击古巴军事设施的决定。
-
-法新社报导，艾思普雷雅是美国总统川普的亲密盟友。他在社群平台X发文写道：「我赞扬美国对古巴政权采取的军事行动。自由世界不能再容忍这个杀人如麻的共产主义独裁政权。」
-
-
----
-### 美参院民主党领袖：打击古巴未徵询国会意见
-
-*2026-12-28 14:05｜更新：2026-12-28 14:36｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92606427.jpg%3Fver%3D0d228680&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社华盛顿28日电） 美国联邦参议院民主党领袖舒默今天谴责川普政府对古巴发动军事打击。他表示，政府事前并未徵询他本人或美国国会的意见，并批评当局缺乏足以正当化这场攻击行动的证据。
-
-舒默（Chuck Schumer）在社群平台X发文指出：「川普（Donald Trump）鲁莽的军事冒险主义，如今竟让我们在未事先提出任何证据、证明攻击行动有其正当性的情况下，就对邻国动武。政府事前并未徵询我本人或国会的意见。」
