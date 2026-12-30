@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-29T23:12:26+00:00</updated>
+  <updated>2026-12-29T23:46:29+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -53,12 +53,12 @@
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo</id>
     <title>Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion</title>
-    <updated>2026-12-29T22:29:51+00:00</updated>
-    <content type="html"><![CDATA[<p>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Michael van Gerwen suffers a shock early exit.
+    <updated>2026-12-29T23:45:50+00:00</updated>
+    <content type="html"><![CDATA[<p>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo"/>
-    <summary>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Michael van Gerwen suffers a shock early exit.</summary>
-    <published>2026-12-29T22:29:51+00:00</published>
+    <summary>Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.</summary>
+    <published>2026-12-29T23:45:50+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo</id>
@@ -93,12 +93,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o</id>
     <title>Four dead after storms in US northeast as West Coast braces for more severe weather</title>
-    <updated>2026-12-29T22:06:58+00:00</updated>
+    <updated>2026-12-29T23:46:29+00:00</updated>
     <content type="html"><![CDATA[<p>After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"/>
     <summary>After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.</summary>
-    <published>2026-12-29T22:06:58+00:00</published>
+    <published>2026-12-29T23:46:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq999y8ezkxxo</id>
@@ -331,14 +331,34 @@
     <published>2026-12-23T00:52:55+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cw2334r01velo</id>
+    <title>Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal</title>
+    <updated>2026-12-29T20:00:14+00:00</updated>
+    <content type="html"><![CDATA[<p>Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cw2334r01velo"/>
+    <summary>Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.</summary>
+    <published>2026-12-29T20:00:14+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo</id>
-    <title>Leeds in dreamland as Farke 'inspired' by 'massive club'</title>
+    <title>'Passports out for Farke' - why Leeds fans are dreaming of Europe</title>
     <updated>2026-12-29T23:12:26+00:00</updated>
     <content type="html"><![CDATA[<p>Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo"/>
     <summary>Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.</summary>
     <published>2026-12-29T23:12:26+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o</id>
+    <title>Spurs on the up but De Zerbi must fix obvious striker flaw</title>
+    <updated>2026-12-29T23:23:18+00:00</updated>
+    <content type="html"><![CDATA[<p>Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o"/>
+    <summary>Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.</summary>
+    <published>2026-12-29T23:23:18+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo</id>

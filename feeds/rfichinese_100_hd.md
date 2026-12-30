@@ -3576,6 +3576,10 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 哥伦比亚一天两起攻击事件 至少13死2伤
 
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
 （法新社波哥大22日电） 有关当局今天表示，哥伦比亚不同地区发生两起屠杀事件，至少13人丧生。
 
 两场屠杀分别发生在西北部的安迪奥奎亚（Antioquia）和西南部的考卡（Cauca）。

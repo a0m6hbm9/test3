@@ -250,7 +250,7 @@
 
 <div align="center"><img src="https://cloud.vdootech.com/cn/February/12/1.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/12/2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cloud.vdootech.com/cn/February/12/2.jpg"></div>
 
 <div align="center"><img src="https://cloud.vdootech.com/cn/February/12/3.jpg"></div>
 
@@ -272,15 +272,15 @@
 
 *2026-04-01｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/2026/Aprial/1/M_21.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_21.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_22.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_22.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/2026/Aprial/1/M_23.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_23.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/2026/Aprial/1/M_24.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_24.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_25.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_25.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_26.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -302,7 +302,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_3.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_4.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_5.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -356,17 +356,17 @@
 
 *2026-03-02｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/2026/March/2/M_10.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_10.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_11.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/2026/March/2/M_12.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_12.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_13.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_13.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/2026/March/2/M_14.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_14.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/2026/March/2/M_15.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_15.jpg?w=1200&ssl=1&quality=75"></div>
 
 今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
@@ -388,11 +388,11 @@
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_5.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_6.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_6.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_7.jpg?w=1200&ssl=1&quality=75"></div>
 
 2月19日上午（美国时间），柬埔寨首相洪玛奈在美国华盛顿出席美国和平研究所（USIP）举行的“和平委员会”（Board of Peace）会议。该委员会由美国总统特朗普倡议设立。
 
@@ -404,21 +404,21 @@
 
 *2026-02-18｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/18/v2.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/18/v4.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/18/v6.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v6.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v7.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v8.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v8.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/18/v9.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v9.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v10.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v10.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v3.jpg?w=1200&ssl=1&quality=75"></div>
 
 2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
 

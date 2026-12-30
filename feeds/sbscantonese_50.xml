@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-30T10:07:00+11:00</updated>
+  <updated>2026-12-30T11:03:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-30122026/ig2mexknh</id>
+    <title>SBS廣東話新聞 (2026 年 12 月 30 日)</title>
+    <updated>2026-12-30T11:03:00+11:00</updated>
+    <content type="html"><![CDATA[<p>2026 年 12 月 30 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-30122026/ig2mexknh"/>
+    <summary><![CDATA[2026 年 12 月 30 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-30T11:03:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/how-does-the-cyber-attack-of-woolworths-affect-these-people-and-their-plan-to-use-facial-recognition-technology/7lcbs5p07</id>
     <title>Woolworths 受網絡攻擊導致人面識別系統試行計劃受阻</title>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-23122026/jni39op4d"/>
     <summary><![CDATA[2026 年 12 月 23 日 SBS 廣東話節目九點半新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-23T09:44:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-23122026/snp8vb4tw</id>
-    <title>【澳元低位橫行幾耐？】五度加息仍難撐匯價 樓市轉弱再添壓力？</title>
-    <updated>2026-12-23T09:00:00+11:00</updated>
-    <content type="html"><![CDATA[<p>近日澳元兌美元一度跌穿 64 美仙。澳美息差、本地樓市，以及中國經濟和鐵礦石需求，如何影響澳元？未來半年，匯價可能在哪個區間上落？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-23122026/snp8vb4tw"/>
-    <summary><![CDATA[近日澳元兌美元一度跌穿 64 美仙。澳美息差、本地樓市，以及中國經濟和鐵礦石需求，如何影響澳元？未來半年，匯價可能在哪個區間上落？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-23T09:00:00+11:00</published>
   </entry>
 </feed>

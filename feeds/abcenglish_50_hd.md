@@ -1,3 +1,23 @@
+### Impey remembered as 'true leader and one-of-a-kind person'
+
+*2026-12-29 23:47*
+
+Tributes continue to flow for Hawthorn AFL player Jarman Impey, with Tom Mitchell describing his ex-teammate as the "most caring and encouraging person".
+
+標籤：Sport、AFL、Australian Rules Football
+
+
+---
+### Ancient rock art rediscovered with help of AI-equipped drones
+
+*2026-12-29 23:35｜Beth Mackiewicz*
+
+Traditional owners are using the technology to survey and protect rock art dating back 50,000 years that is inaccessible by foot.
+
+標籤：Indigenous Culture、AI、Archaeology
+
+
+---
 ### Sophisticated hacking tool found on Grazia website
 
 *2026-12-29 22:33｜Lin Lin*
@@ -8,11 +28,11 @@ By simply visiting fashion magazine website Grazia, iPhone users with old softwa
 
 
 ---
-### Live: Horror start for Aussies as Black Caps strike immediately with new ball
+### Live: Smith departs as enormous wicket puts NZ closer to series win
 
 *2026-12-29 22:31｜Andrew McGarry and Henry Hanson*
 
-Josh Inglis is out LBW in the third over of the day as the Black Caps look to set up a chase on day five at the MCG. Follow live.
+It was a horror start for Australia with Josh Inglis dismissed LBW three overs into the final day of the Boxing Day Test, but Steve Smith and Alex Carey have looked fluid since, taking the hosts' lead past 100. Follow live.
 
 標籤：Cricket、Sport
 
@@ -223,23 +243,3 @@ Glaciers collapsed, fuel prices surged and the world was set to overshoot 1.5 de
 A new year means a host of new laws, regulations and guidelines. Here are some of the changes coming into effect on New Year's Day.
 
 標籤：Federal Government、Government and Politics、Federal Parliament
-
-
----
-### Donna thought she'd met her dream man. Then the violence began
-
-*2026-12-29 18:42｜Erin Parke*
-
-National data shows domestic violence spikes on the public holidays of Christmas and New Year, with survivors saying the festive season can be the scariest time of year.
-
-標籤：Domestic Violence、Police、Crime、Christmas
-
-
----
-### 'Like the Jetsons': Inside the farms using AI to count berries and slash power bills
-
-*2026-12-29 18:31｜Toby McGee*
-
-These Tasmanian farmers are using AI as a virtual consultant to tackle paperwork, reduce costs and boost productivity.
-
-標籤：Agricultural and Farming Practice、AI

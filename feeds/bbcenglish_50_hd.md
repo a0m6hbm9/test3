@@ -32,9 +32,9 @@ Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apol
 ---
 ### Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion
 
-*2026-12-29 22:29*
+*2026-12-29 23:45*
 
-Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Michael van Gerwen suffers a shock early exit.
+Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.
 
 
 ---
@@ -64,7 +64,7 @@ David Edwards, known as Eddie, was trying to intervene in a disturbance outside 
 ---
 ### Four dead after storms in US northeast as West Coast braces for more severe weather
 
-*2026-12-29 22:06*
+*2026-12-29 23:46*
 
 After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.
 
@@ -254,11 +254,27 @@ RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collec
 
 
 ---
-### Leeds in dreamland as Farke 'inspired' by 'massive club'
+### Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal
+
+*2026-12-29 20:00*
+
+Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.
+
+
+---
+### 'Passports out for Farke' - why Leeds fans are dreaming of Europe
 
 *2026-12-29 23:12*
 
 Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.
+
+
+---
+### Spurs on the up but De Zerbi must fix obvious striker flaw
+
+*2026-12-29 23:23*
+
+Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.
 
 
 ---

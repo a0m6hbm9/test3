@@ -1,10 +1,78 @@
+### 水上電單車撞斃兩泳客 維州擬收緊規管加強執法
+
+*2026-12-30 10:40｜Jack Revell*
+
+維州墨爾本西區Altona 海灘發生致命水上電單車意外，造成兩名泳客死亡。事件引起外界要求加強規管。維州州長威爾遜 (Jess Wilson) 排除全面禁用水上電單車，但表示會研究收緊使用限制，並加強執法。
+
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/7b/ac/5efef46e435aa12c417fd1d4079a/20250109143850811860-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A police officer in a high vis shirt rides a jet ski in the ocean.</em></p>
+
+墨爾本海灘發生致命水上電單車意外後，引起外界要求州政府加強監管。 Source: AAP / Joel Carrett
+
+Published 30 December 2026 10:40 am
+
+事發星期一 (12 月 28 日) 下午大約五點半，一架水上電單車於 Altona 碼頭附近撞向泳客，導致一名 66 歲男子及一名 16 歲少女死亡。
+
+另外一名 63 歲女子被救起時失去知覺，經搶救後送院。另一名少女就因為受驚接受治療。
+
+有目擊者向澳聯社 AAP 表示，事發前有人駕駛水上電單車，危險地駛近泳客，其後一架無人駕駛的水上電單車，以高速衝入泳客人群。
+
+警方星期二拘捕兩名分別 22 歲及 23 歲的男子，經問話後未有提出起訴，兩人已經獲釋，調查仍然繼續。
+
+事件引起泳客及多個市議會關注，要求擴大水上電單車禁駛範圍，甚至全面禁止水上電單車於菲利普港灣 (Port Phillip Bay) 行駛。
+
+維州州長威爾遜形容事件令人極度痛心，承認維州存在水上電單車危險駕駛的問題。
+
+她表示，民眾應該可以安心到海灘消遣，無需擔心家人受到水上電單車駕駛者威脅。
+
+不過，威爾遜排除全面禁用水上電單車，認為不應該因為部份人危險駕駛，就禁止所有守規矩的駕駛者使用水道。
+
+她表示，政府將於今個夏季採取行動，研究收緊熱門泳灘附近的水上電單車使用限制，並加強執法。
+
+政府亦會考慮修例，參考新州做法，賦予警方更大權力，扣押涉及危險駕駛的水上電單車。
+
+根據新州《海上安全法》(Marine Safety Act)，當局可以扣押，甚至沒收涉及以危險或威嚇方式駕駛的水上電單車。
+
+維州綠黨議員霍金 (Ben Hocking) 就表示，修改法例之前應該先進行調查，同時確保現有法例能夠有效執行。
+
+事實上，維州警方在今次致命意外發生前幾日，已經警告水上電單車駕駛者，危險駕駛可能造成嚴重後果。
+
+水警警長金凱德 (Jim Kincade) 於平安夜警告，指水上電單車馬力強大，一旦操作不當，後果可以非常嚴重。
+
+他指出，今夏開始以來，水上電單車危險駕駛情況令人憂慮。
+
+警方幾乎每日都發現有人超速、過度接近岸邊泳客，以及進行高速轉圈等危險動作。
+
+警方早前公布片段，顯示有人於 12 月 12 日在 St Kilda 碼頭附近，駕駛水上電單車高速轉圈及跳躍，危及附近旁觀人士。
+
+警方表示，會利用無人機追查違規駕駛者，並已經在近期全州巡邏行動中，向部份駕駛者發出罰款通知。
+
+另外，於 12 月 20 日，Altona 船隻下水坡道附近亦發生水上電單車意外。一名父親駕駛期間撞向石牆，導致他重傷，同行的12 歲兒子亦受傷。警方懷疑事件涉及危險駕駛。
+
+根據維州安全運輸局 (Safe Transport Victoria) 規定，水上電單車駕駛者必須持船舶駕駛執照，並附有水上電單車駕駛資格，同時必須穿着認可救生衣。
+
+水上電單車在距離其他人士、船隻、碼頭及船隻下水坡道 50 米範圍內，時速不得超過 5 海里。
+
+有關限速規定亦適用於內陸水域距離岸邊 50 米，以及沿海及封閉水域距離岸邊 200 米範圍內。摩寧頓半島(Mornington Peninsula) 部份地區的限制範圍，更擴大至 500 米。
+
+當局亦建議駕駛者佩戴引擎緊急熄火安全繩，確保駕駛者一旦跌落水，水上電單車引擎會自動停止運作。不過，現時並無強制規定。
+
+今次 Altona 海灘意外，令維州今夏的水上安全問題更令人關注。
+
+此前，在摩寧頓半島，Gunnamatta 海灘已經發生溺斃與泳客失蹤事件，尚克角 (Cape Schanck) 對開海域亦有一名浮潛人士死亡。
+
+根據維州救生會 (Life Saving Victoria) 最新年度報告，2025 至 26 年度，維州共有 52 人溺斃，比過去 10 年平均數高 7%，當中 37% 的死亡個案發生在夏季。
+
+警方呼籲有Altona 海灘意外相關片段或資料的人士，聯絡滅罪熱線(Crime Stoppers)。
+
+
+---
 ### 青少年犯罪問題惡化？ 數據顯示整體犯罪率見十年低位
 
 *2026-12-29 16:08｜Mikele Syron*
 
 最新數據顯示，澳洲青少年犯罪率過去十年下跌 31%。但相關案件為何仍不時成為新聞頭條，甚至成為政壇關注焦點？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F11%2F48%2F49cd3fb8498280ef762f3062dcb5%2Fgettyimages-454343924.jpg&q=75"></div><p align="center"><em>A close-up rear view of a person wearing denim shorts and a striped shirt with their hands cuffed behind their back.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/11/48/49cd3fb8498280ef762f3062dcb5/gettyimages-454343924.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A close-up rear view of a person wearing denim shorts and a striped shirt with their hands cuffed behind their back.</em></p>
 
 有社會服務機構指出，全國青少年司法數據顯示，澳洲青少年犯罪率下跌，與外界所稱的「青少年犯罪危機」說法不太相符。 Source: Getty / Robert Nickelsberg
 
@@ -58,7 +126,7 @@ Higginson 副教授警告，嚴刑峻法可能產生反效果。她表示：「�
 
 新州選舉委員會 (NSW Electoral Commission) 對前自由黨候選人容思程 (Scott Yung) 提出起訴，指控他於 2019 年州選舉期間，涉嫌非法收受間接競選捐獻，並隱瞞相關資料，導致政治捐獻及選舉開支申報出現虛假陳述。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F3f%2Fa4%2Fa5a95ada4e3da8234bf4fb00be23%2Fscott-20250226176019186993-original.jpg&q=75"></div><p align="center"><em>ELECTION25 SEAT OF BENNELONG</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/3f/a4/a5a95ada4e3da8234bf4fb00be23/scott-20250226176019186993-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>ELECTION25 SEAT OF BENNELONG</em></p>
 
 前自由黨候選人容思程 (Scott Yung)，涉嫌於 2019 年新州選舉期間收取非法間接競選捐獻等，遭新州選舉委員會 (NSW Electoral Commission) 起訴。 Source: AAP / DAN HIMBRECHTS/AAPIMAGE
 
@@ -99,64 +167,6 @@ Published 29 December 2026 11:33 pm
 《雪梨晨鋒報》(Sydney Morning Herald) 今年 3 月曾報道，容思程因 2025 年聯邦大選競選開支累積巨額債務，欠自由黨超過 400,000 元。
 
 案件排期 2027 年 2 月 4 日於 Sutherland 地方法院聆訊。
-
-
----
-### 澳洲新廉航擬明年投入服務 國內機票有望減價
-
-*2026-12-28 11:42｜Niv Sadrolodabaee*
-
-澳洲國內航空市場可能有新廉航加入，有望增加市場競爭，令國內機票價格下降。不過，過往多間新航空公司先後倒閉，外界關注新公司能否長遠經營。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F65%2F7a%2F2b678b5440edb8764fdad9ce5411%2F20261224147816155944-original-2.jpg&q=75"></div><p align="center"><em>People in high-vis vests wave Australian flags on an airport tarmac as a red, yellow and white passenger jet sits nearby.</em></p>
-
-越捷澳洲航空 (Vietjet Australia) 計劃於 2027 年中，開辦澳洲國內航線。 Source: AAP / Darren England
-
-Published 28 December 2026 11:42 am
-
-By Niv Sadrolodabaee , Tom Kennedy
-
-一架採用金紅色塗裝的波音 737-8 客機，上星期飛抵布里斯本機場，標誌著越捷澳洲航空 (Vietjet Australia) 朝正式營運邁進一步。
-
-越捷澳洲航空由越南母公司越捷航空 (VietJet Air) 支持，透過澳洲子公司 Cherrie 航空公司營運。
-
-公司發言人韋斯特韋 (Simon Westaway) 表示，首架飛機已抵達澳洲，令籌備多時的計劃正式踏入實質階段。航空公司正等待聯邦政府最後批准，目標是 2027 年中開辦澳洲國內航線，並計劃於多個機場設立飛機基地。
-
-總部設於墨爾本的 Cherrie 航空公司，今年較早前已向澳洲民航安全局 (Civil Aviation Safety Authority, CASA) 註冊，目前聘用約 100 名員工，正等待取得航空營運許可證。
-
-公司計劃採用波音 737-8 客機，每架 189 個座位，以價格相宜作為市場定位。
-
-航空顧問公司 Aviation Projects 董事總經理湯金 (Keith Tonkin) 接受 SBS 新聞訪問時表示，每當有新航空公司加入市場，相關航線的機票價格通常會下降。相反，當航空公司停止營運，機票價格往往再次上升。他指出，新公司加入將加劇市場競爭，最終有望令乘客受惠。
-
-根據澳洲競爭及消費者公署 (ACCC) 最新數據，澳洲航空集團 (Qantas Group)，包括旗下廉航捷星 (Jetstar)，連同維珍澳洲航空 (Virgin Australia)，合共佔澳洲國內商業航班 98.5%。
-
-換言之，澳洲國內航空市場目前幾乎由兩大航空集團主導。
-
-越捷澳洲航空並非第一間新航空公司，嘗試打破澳洲國內航空市場雙頭壟斷。
-
-過去多年，包括指南針航空 (Compass)、安捷航空 (Ansett)、OzJet、Air Australia 及虎航 (Tigerair) 等航空公司，先後結束營運。最近一間倒閉的航空公司是 Bonza。公司營運約 15 個月後，於 2024 年 4 月陷入財困。
-
-湯金形容，這是航空業一直未能解答的「老問題」。他指過往新航空公司倒閉，主要涉及資金不足，包括無法持續支付機隊營運成本，或乘客需求未達預期。
-
-他說無論涉及甚麽原因，最終是因為航空公司耗盡資金，無法繼續經營。
-
-除越捷澳洲航空，總部設於墨爾本的樹熊航空 (Koala Airlines)，亦計劃在取得監管批准後，於 2027 年投入澳洲國內航空市場。
-
-Cherrie 航空公司行政總裁梅伊 (David May) 今年 10 月表示，公司預計首兩年營運需要約 1.5 億元，長遠擴展業務可能需要額外數億元。
-
-據報 Bonza 營運短短 15 個月，累計虧損 1.33 億元。
-
-湯金表示，新航空公司初期可能面對相當龐大的虧損，因此必須確保有足夠資金支持營運，直至業務逐步站穩陣腳。
-
-他認為 1.5 億元可能屬於合理的資金需求估算，但實際所需金額仍未確定。加上目前融資成本高企，新公司能否成功籌集足夠資金，將是一大挑戰。
-
-澳洲機場航班時段分配制度的改變，可能為新航空公司帶來機會。
-
-2025 年 4 月，英國公司機場協調公司 (Airport Coordination Limited) 接手管理雪梨機場升降時段，取代原本由澳航與維珍澳洲航空控制的合資企業。
-
-湯金指出，新制度有望令新航空公司更容易取得升降時段，據悉部份 2027 年時段，已預留予新加入市場的航空公司。
-
-不過新公司能否站穩市場，仍取決於資金是否足夠，以及能否成功開辦並持續營運航線。
 
 
 ---
@@ -486,37 +496,61 @@ Published 20 August 2026 3:04 pm
 
 
 ---
-### 【NDIS詐騙】今年9宗定罪案件判監 刑期合共逾36年
+### 澳洲新廉航擬明年投入服務 國內機票有望減價
 
-*2026-12-28 11:36*
+*2026-12-28 11:42｜Niv Sadrolodabaee*
 
-聯邦政府加強打擊國家殘障保險計劃 (NDIS) 詐騙，表示相關監管措施帶來約 25 億元的節省及資源效益。
+澳洲國內航空市場可能有新廉航加入，有望增加市場競爭，令國內機票價格下降。不過，過往多間新航空公司先後倒閉，外界關注新公司能否長遠經營。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fe2%2F0d%2F310f79194192b3c84387d4ba77df%2F20260803194712076577-original.jpg&q=75"></div><p align="center"><em>NDIS STOCK</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F65%2F7a%2F2b678b5440edb8764fdad9ce5411%2F20261224147816155944-original-2.jpg&q=75"></div><p align="center"><em>People in high-vis vests wave Australian flags on an airport tarmac as a red, yellow and white passenger jet sits nearby.</em></p>
 
-雪梨一名 57 歲女子因詐騙 NDIS 資金，被判囚七年半，創下同類案件最高刑期紀錄。 Source: AAP / JAMES ROSS/AAPIMAGE
+越捷澳洲航空 (Vietjet Australia) 計劃於 2027 年中，開辦澳洲國內航線。 Source: AAP / Darren England
 
-Published 28 December 2026 11:36 am
+Published 28 December 2026 11:42 am
 
-Updated 2 days ago, 11:39 am
+By Niv Sadrolodabaee , Tom Kennedy
 
-聯邦政府加強打擊國家殘障保險計劃詐騙。政府公布數據顯示，2026 年 10 宗 NDIS 欺詐定罪案件中，有 9 宗判處監禁，刑期合共超過 36 年，另有七名被告已認罪，預計 2027 年判刑。
+一架採用金紅色塗裝的波音 737-8 客機，上星期飛抵布里斯本機場，標誌著越捷澳洲航空 (Vietjet Australia) 朝正式營運邁進一步。
 
-其中，雪梨一名 57 歲女子今年 9 月，因騙取 NDIS 資金被判囚七年半，創下同類案件最高刑期紀錄。12 月墨爾本亦有一名男子因 NDIS 詐騙被判囚三年，成為全年第 9 宗判監個案。
+越捷澳洲航空由越南母公司越捷航空 (VietJet Air) 支持，透過澳洲子公司 Cherrie 航空公司營運。
 
-政府成立專責小組 Fraud Fusion Taskforce 進入第四年運作，由國家殘障保險署 (National Disability Insurance Agency, NDIA) 及澳洲民政部 (Services Australia) 共同領導，集合 25 個政府機構，集中調查涉及國家殘障保險計劃的嚴重有組織罪案。
+公司發言人韋斯特韋 (Simon Westaway) 表示，首架飛機已抵達澳洲，令籌備多時的計劃正式踏入實質階段。航空公司正等待聯邦政府最後批准，目標是 2027 年中開辦澳洲國內航線，並計劃於多個機場設立飛機基地。
 
-今年執法部門在 13 宗國家殘障保險計劃詐騙調查中，執行超過 40 次搜查令，拘捕及起訴八人，涉及詐騙及洗黑錢罪行，並扣押總值 540 萬元現金、黃金、白銀及其他貴重物品。法院向被定罪人士頒發總值 290 萬元賠償令。
+總部設於墨爾本的 Cherrie 航空公司，今年較早前已向澳洲民航安全局 (Civil Aviation Safety Authority, CASA) 註冊，目前聘用約 100 名員工，正等待取得航空營運許可證。
 
-此外，國家殘障保險計劃品質及保障委員會，於今年 1 月至 11 月期間，共發出 277 項禁制令，禁止個別人士或服務提供者繼續參與相關服務。國家殘障保險署同期亦評估約 19,000 宗涉及 NDIS 詐騙的舉報，超過八成已進一步跟進。
+公司計劃採用波音 737-8 客機，每架 189 個座位，以價格相宜作為市場定位。
 
-政府表示，自 2022 年 11 月至今年 9 月底，國家殘障保險計劃的資金監管及審查措施，估計已節省約 25 億元的資源效益。
+航空顧問公司 Aviation Projects 董事總經理湯金 (Keith Tonkin) 接受 SBS 新聞訪問時表示，每當有新航空公司加入市場，相關航線的機票價格通常會下降。相反，當航空公司停止營運，機票價格往往再次上升。他指出，新公司加入將加劇市場競爭，最終有望令乘客受惠。
 
-當中約 14 億元來自阻止不符合規定的付款，另外 11 億元原本可能流向不法人士參加者的資金，重新引導至合規的支援服務。
+根據澳洲競爭及消費者公署 (ACCC) 最新數據，澳洲航空集團 (Qantas Group)，包括旗下廉航捷星 (Jetstar)，連同維珍澳洲航空 (Virgin Australia)，合共佔澳洲國內商業航班 98.5%。
 
-目前國家殘疾保險署已對每宗付款申請，進行風險評估，每日審查超過 70 萬宗申索，以識別及阻止涉嫌詐騙或不符合規定的申請。
+換言之，澳洲國內航空市場目前幾乎由兩大航空集團主導。
 
-政府表示，加強監管及打擊詐騙目的，是防止不法人士利用國家殘障保險計劃牟利，確保計劃資金能夠用於真正有需要的殘疾人士，保障他們獲得日常生活及必要支援的權利。
+越捷澳洲航空並非第一間新航空公司，嘗試打破澳洲國內航空市場雙頭壟斷。
+
+過去多年，包括指南針航空 (Compass)、安捷航空 (Ansett)、OzJet、Air Australia 及虎航 (Tigerair) 等航空公司，先後結束營運。最近一間倒閉的航空公司是 Bonza。公司營運約 15 個月後，於 2024 年 4 月陷入財困。
+
+湯金形容，這是航空業一直未能解答的「老問題」。他指過往新航空公司倒閉，主要涉及資金不足，包括無法持續支付機隊營運成本，或乘客需求未達預期。
+
+他說無論涉及甚麽原因，最終是因為航空公司耗盡資金，無法繼續經營。
+
+除越捷澳洲航空，總部設於墨爾本的樹熊航空 (Koala Airlines)，亦計劃在取得監管批准後，於 2027 年投入澳洲國內航空市場。
+
+Cherrie 航空公司行政總裁梅伊 (David May) 今年 10 月表示，公司預計首兩年營運需要約 1.5 億元，長遠擴展業務可能需要額外數億元。
+
+據報 Bonza 營運短短 15 個月，累計虧損 1.33 億元。
+
+湯金表示，新航空公司初期可能面對相當龐大的虧損，因此必須確保有足夠資金支持營運，直至業務逐步站穩陣腳。
+
+他認為 1.5 億元可能屬於合理的資金需求估算，但實際所需金額仍未確定。加上目前融資成本高企，新公司能否成功籌集足夠資金，將是一大挑戰。
+
+澳洲機場航班時段分配制度的改變，可能為新航空公司帶來機會。
+
+2025 年 4 月，英國公司機場協調公司 (Airport Coordination Limited) 接手管理雪梨機場升降時段，取代原本由澳航與維珍澳洲航空控制的合資企業。
+
+湯金指出，新制度有望令新航空公司更容易取得升降時段，據悉部份 2027 年時段，已預留予新加入市場的航空公司。
+
+不過新公司能否站穩市場，仍取決於資金是否足夠，以及能否成功開辦並持續營運航線。
 
 
 ---
@@ -1090,6 +1124,40 @@ By Niv Sadrolodabaee
 
 
 ---
+### 【NDIS詐騙】今年9宗定罪案件判監 刑期合共逾36年
+
+*2026-12-28 11:36*
+
+聯邦政府加強打擊國家殘障保險計劃 (NDIS) 詐騙，表示相關監管措施帶來約 25 億元的節省及資源效益。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fe2%2F0d%2F310f79194192b3c84387d4ba77df%2F20260803194712076577-original.jpg&q=75"></div><p align="center"><em>NDIS STOCK</em></p>
+
+雪梨一名 57 歲女子因詐騙 NDIS 資金，被判囚七年半，創下同類案件最高刑期紀錄。 Source: AAP / JAMES ROSS/AAPIMAGE
+
+Published 28 December 2026 11:36 am
+
+Updated 2 days ago, 11:39 am
+
+聯邦政府加強打擊國家殘障保險計劃詐騙。政府公布數據顯示，2026 年 10 宗 NDIS 欺詐定罪案件中，有 9 宗判處監禁，刑期合共超過 36 年，另有七名被告已認罪，預計 2027 年判刑。
+
+其中，雪梨一名 57 歲女子今年 9 月，因騙取 NDIS 資金被判囚七年半，創下同類案件最高刑期紀錄。12 月墨爾本亦有一名男子因 NDIS 詐騙被判囚三年，成為全年第 9 宗判監個案。
+
+政府成立專責小組 Fraud Fusion Taskforce 進入第四年運作，由國家殘障保險署 (National Disability Insurance Agency, NDIA) 及澳洲民政部 (Services Australia) 共同領導，集合 25 個政府機構，集中調查涉及國家殘障保險計劃的嚴重有組織罪案。
+
+今年執法部門在 13 宗國家殘障保險計劃詐騙調查中，執行超過 40 次搜查令，拘捕及起訴八人，涉及詐騙及洗黑錢罪行，並扣押總值 540 萬元現金、黃金、白銀及其他貴重物品。法院向被定罪人士頒發總值 290 萬元賠償令。
+
+此外，國家殘障保險計劃品質及保障委員會，於今年 1 月至 11 月期間，共發出 277 項禁制令，禁止個別人士或服務提供者繼續參與相關服務。國家殘障保險署同期亦評估約 19,000 宗涉及 NDIS 詐騙的舉報，超過八成已進一步跟進。
+
+政府表示，自 2022 年 11 月至今年 9 月底，國家殘障保險計劃的資金監管及審查措施，估計已節省約 25 億元的資源效益。
+
+當中約 14 億元來自阻止不符合規定的付款，另外 11 億元原本可能流向不法人士參加者的資金，重新引導至合規的支援服務。
+
+目前國家殘疾保險署已對每宗付款申請，進行風險評估，每日審查超過 70 萬宗申索，以識別及阻止涉嫌詐騙或不符合規定的申請。
+
+政府表示，加強監管及打擊詐騙目的，是防止不法人士利用國家殘障保險計劃牟利，確保計劃資金能夠用於真正有需要的殘疾人士，保障他們獲得日常生活及必要支援的權利。
+
+
+---
 ### 澳洲今季首個熱帶氣旋將形成 昆州北部料迎狂風暴雨
 
 *2026-12-27 13:10*
@@ -1207,54 +1275,6 @@ Published 27 December 2026 9:20 am
 他說：「對於被迫離開家園的居民，你們的遭遇深感難過，我們的心與你們同在。」
 
 坎特伯雷區消防及緊急服務指揮官斯塔克豪斯 (Dave Stackhouse) 表示，情況已有所改善，防火控制線已有「七成穩固」，但警告風向一旦改變，附近房屋仍可能受到威脅。
-
-
----
-### 家電及服裝品牌中招 假冒付款頁面疑盜取信用卡及個人資料
-
-*2026-12-26 13:54*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F63%2Fbf%2F411b881f4fdaa6006e093b6c05b5%2F20190118001380803592-original.jpg&q=75"></div><p align="center"><em>(FILE) GERMANY CRIME IT SECURITY DATA LEAK</em></p>
-
-家電製造商伊萊克斯 (Electrolux) 及旗下四個品牌的澳洲網站，遭受網絡攻擊。 Credit: SASCHA STEINBACH/EPA
-
-Published 26 December 2026 1:54 pm
-
-Updated 26 December 2026 5:31 pm
-
-伊萊克斯集團 (Electrolux Group) 昨日 (12 月 25 日) 發表聲明，證實接獲「可疑活動」通報後，已暫停旗下所有網上平台付款功能。受影響網站，包括 Electrolux、Westinghouse、AEG Australia、Beefeater BBQ 及 Unilux。
-
-據報，網絡保安研究人員在上述網站的結帳系統中，發現隱藏惡意軟件。伊萊克斯表示，正就事件展開調查，已採取預防措施，暫停網上付款系統運作。
-
-據報，有關惡意軟件在結帳過程中，顯示高度仿真的假冒付款頁面。當顧客輸入信用卡資料後，假頁面便會消失，由真正公司付款頁面取代，令整個付款過程看似正常。但顧客輸入的資料可能已直接傳送至黑客手上。
-
-目前，伊萊克斯尚未確認有關惡意程式在旗下網站運作多久，亦未證實是否有顧客資料外洩，或有多少消費者可能受影響。
-
-公司發言人表示：「伊萊克斯集團非常重視這些通報，並嚴肅看待消費者資料的安全問題。」
-
-女裝零售品牌 Supré 亦於星期四 (12 月 24 日) 在網站發現「未經授權活動」，其後就事件發表道歉聲明。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F83%2Fbe%2F213486654bada32888022e774852%2F20261225113976370922-original.jpg&q=75"></div><p align="center"><em>SUPRE CYBER ATTACK</em></p>
-
-女裝零售商 Supré 星期四 (12 月 24 日) 在網站發現「未經授權活動」。 Source: AAP / JAMES ROSS/AAPIMAGE
-
-Supré 表示，發生的資料外洩事件，可能波及 32,462 名客戶；受影響客戶已於星期四接獲通知。
-
-公司發現一個外部分析服務網站遭黑客利用，導致自 11 月 10 日起落單的顧客支付卡及個人資料被竊取。
-
-Supré 發言人在聲明中表示：「保護顧客及個人資料，對我們非常重要。」
-
-聲明又指：「我們理解這項消息令人擔憂，對此造成的任何不安或不便，深表歉意。」
-
-公司指，偵測到有黑客入侵後，隨即停用涉事的分析網站服務。今天「拆禮物日」減價，Supré 亦向客戶保證網站已可以安全運作。
-
-發言人表示：「經內部保安團隊及獨立網絡安全專家確認，網站目前運作安全。」
-
-Supré 已將這次黑客入侵事件通報澳洲資訊專員辦公室 (Office of the Australian Information Commissioner) 及澳洲網絡安全中心 (Australian Cyber Security Centre)。
-
-Supré 於 1984 年在雪梨創立，澳洲全國各地設有數十間門市。品牌於 2013 年被 Cotton On 集團收購。
-
-兩宗事件是自 12 月以來，澳洲多個知名品牌接連遭受網絡攻擊的其中兩宗，反映近期針對企業的網絡攻擊事件持續增加。
 
 
 ---

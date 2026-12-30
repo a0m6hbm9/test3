@@ -1,3 +1,55 @@
+### 股市开盘:KOSPI▼77.82
+
+*2026-12-30 09:01｜中文新闻组*
+
+KOSPI开盘报5160.62点，较前一交易日下跌77.82点。
+
+
+---
+### 股市开盘:KOSDAQ▼2.96
+
+*2026-12-30 09:01｜中文新闻组*
+
+KOSDAQ开盘报758.84点，较前一交易日下跌2.96点。
+
+
+---
+### 2026年12月30日韩国主要报纸头条新闻
+
+*2026-12-30 08:42｜刘羽安*
+
+《朝鲜日报》李在明不求民意支持转而向铁杆支持者求援《中央日报》产业银行工会曾组织政治捐款 拉拢政界反对总部迁址《东亚日报》韩下调工薪阶层所得税 年薪8500万韩元者可少缴55万《韩...
+
+《朝鲜日报》李在明不求民意支持转而向铁杆支持者求援
+
+《中央日报》产业银行工会曾组织政治捐款 拉拢政界反对总部迁址
+
+《东亚日报》韩下调工薪阶层所得税 年薪8500万韩元者可少缴55万
+
+《韩民族日报》特朗普豪赌空袭古巴 试图扭转政治困局
+
+《京乡新闻》“唐罗主义”武力扩张冲击国际秩序
+
+《每日经济》韩拟小幅下调所得税 中产减税诉求未获满足
+
+2026年12月29日韩国主要报纸头条新闻
+
+2026年12月28日韩国主要报纸头条新闻
+
+2026年12月24日韩国主要报纸头条新闻
+
+2026年12月23日韩国主要报纸头条新闻
+
+2026年12月22日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/30/MYH20261230004300038_P1.jpg?w=1200&ssl=1&quality=75"></div>
+
+金正恩：若美方撤回敌朝政策可与其友好相处
+
+2026年12月30日韩国主要报纸头条新闻
+
+
+---
 ### 金正恩：若美方撤回敌朝政策可与其友好相处
 
 *2026-12-30 08:22｜全寅庆*
@@ -8,7 +60,7 @@
 
 金正恩称，我对特朗普仍有着好感，我们之间的私人关系非常良好。特朗普屡次提及朝鲜拥核事实，并表明与核能力相当高的国家维持良好关系对美方有利。我也认为，拥有强大力量的两个国家努力避免对立对抗，两国领导人之间保持良好关系，是不错的事情。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123001670004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123001670004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月29日，金正恩出席第十五届最高人民会议第二次会议并发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -308,58 +360,6 @@ KOSPI收盘报5238.44点，较前一交易日上升99.35点。
 
 
 ---
-### 韩航司PARATA邀请中国旅行社代表来韩考察交流
-
-*2026-12-29 13:30｜刘羽安*
-
-韩联社襄阳12月29日电 韩国航司PARATA航空（前身为江原航空）29日表示，公司本月26日至28日邀请十余名中国旅行社代表来韩开展旅游考察交流活动，向其介绍江原道的旅游资源。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229002100881_01_i_P4.jpg&q=75"></div>
-
-PARATA航空邀请中国旅游业人士来韩开展旅游考察交流活动。 PARATA航空供图（图片严禁转载复制）
-
-此次活动旨在向中国旅游业界推介江原道旅游资源，推动当地旅行社开发相关旅游产品。来自上海万国国际旅行社等中国旅行社的12名代表参加活动。中方人士从襄阳机场入境后，先后走访襄阳洛山、平昌、江陵等江原道主要旅游目的地，并参观当地代表性景点、体验特色旅游项目，考察面向中国游客开发旅游产品的可行性。
-
-PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初期，中国出发航班的预订率已达90%，乘客中中国籍旅客占比较高。（完）
-
-
----
-### 韩企农心在上海虹桥祥源希尔顿打造辛拉面体验区
-
-*2026-12-29 11:33｜全寅庆*
-
-韩联社首尔12月29日电 据韩国食品企业农心29日消息，公司与中国上海虹桥祥源希尔顿酒店合作，在酒店打造农心招牌方便面辛拉面体验区。
-
-体验区将运营至明年年底，为期约一年。在酒店内打造的辛拉面主题区将提供厨师烹饪的辛拉面；在酒店外打造的体验区则向公众开放，访客可品尝辛拉面，还可参加多种主题活动。
-
-农心正在国内外开展丰富多彩的活动，庆祝辛拉面上市40周年。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229001500881_01_i_P4.jpg&q=75"></div>
-
-农心在上海虹桥祥源希尔顿酒店打造辛拉面体验区。 农心供图（图片严禁转载复制）
-
-
----
-### 韩国49所高校学生通过决议谴责弹劾最高院长
-
-*2026-12-29 11:16｜李政芸*
-
-韩联社首尔12月29日电 综合韩国高校方面29日消息，截至当天上午9时，全国已有49所高校学生大会表决通过决议，谴责国会弹劾大法院（最高法院）院长曹喜大，较前一天增加23所。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324620088100_P4.jpg&q=75"></div>
-
-资料图片：12月23日，韩国32所高校学生发起联合游行，就国会通过大法院院长曹喜大弹劾案表示抗议。图为游行队伍向首尔汝矣岛的国会（蓝色圆顶）方向行进。 韩联社
-
-韩国科学技术院（KAIST）时隔近16年召开建校以来第二次紧急学生大会，以94.2%的赞成率通过决议。庆北大学时隔12年召开学生大会，5700余人到场，接近应到人数的3倍。参与投票的4856人中，4844人投赞成票，赞成率高达99.8%。全国还有27所（个）和20余所（个）高校及校区分别计划于29日和30日召开学生大会。
-
-据介绍，全国高校学生会联合组织“共同行动”将于31日召开代表会议，商讨后续应对方案。该组织曾于23日在首尔新村举行集会，后行进至汝矣岛国会前。据主办方估算，约8500人参加国会前的集会。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122902030006200_P4.jpg&q=75"></div>
-
-12月29日凌晨，江原大学学生大会在该校春川校区举行。 韩联社/江原大学供图（图片严禁转载复制）
-
-
----
 ### 韩国第一代国产护卫舰全部退役
 
 *2026-12-29 10:18｜李政芸*
@@ -392,6 +392,10 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 12月29日，外交部领事安全局局长柳秉锡（左一）主持召开外交部与驻古巴大使馆的联合情况检查会。 韩联社/外交部供图（图片严禁转载复制）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
+
 
 ---
 ### 韩宪院现有审判庭将审理最高院长弹劾案 无法官回避
@@ -407,6 +411,10 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003300881_01_i_P4.jpg&q=75"></div>
 
 12月28日，在宪法法院前，警力正在执勤。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
 
 
 ---
@@ -427,6 +435,10 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122813620001300_P4.jpg&q=75"></div>
 
 12月28日，在中央政府果川办公楼，检察总长人选推荐委员会委员长文武一发言。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
 
 
 ---
@@ -451,6 +463,10 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003000881_01_i_P4.jpg&q=75"></div>
 
 12月28日，任雄淳（右）发文介绍与美国驻韩大使米歇尔·斯蒂尔会见情况。 任雄淳社交平台X账号截图（图片严禁转载复制）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
 
 
 ---
@@ -484,6 +500,10 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 资料图片：当地时间12月19日，在美国佛罗里达州瓦科达哈契湿地公园，韩国总统李在明与随行记者团座谈。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
+
 
 ---
 ### 李在明向外长等新任部长颁发任命书
@@ -503,6 +523,10 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122806350001300_P4.jpg&q=75"></div>
 
 12月28日，在青瓦台，韩国总统李在明（左）向国情院院长康锦实颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
 
 
 ---
@@ -570,6 +594,10 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 当地时间12月24日，美国国务院发布新闻稿称，韩美外长日前通电话。 美国国务院资料截图（图片严禁转载复制）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
+
 
 ---
 ### 李在明召开对美事宜会议 或商讨李特会后续措施
@@ -588,6 +616,10 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 资料图片：12月24日，在青瓦台，李在明举行首席秘书和辅佐官会议。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
+
 
 ---
 ### 李在明呼吁公共机构配合地方迁移计划
@@ -605,6 +637,10 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122410810001300_P4.jpg&q=75"></div>
 
 12月24日，李在明在青瓦台主持召开首席秘书和辅佐官会议。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
 
 
 ---
@@ -636,6 +672,10 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 据朝中社12月28日报道，纪念朝鲜民主主义人民共和国宪法节升国旗仪式暨中央宣誓大会前一日在平壤议事堂举行，国务委员会委员长金正恩出席。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
+
 
 ---
 ### 朝媒在金正日纪录片中删除“统一”表述
@@ -657,6 +697,10 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 图为朝媒近期播放的金正日纪录片中出现的《劳动新闻》版面对“南朝鲜““韩朝”等表述进行马赛克处理。 朝鲜央视画面截图（图片仅限韩国国内使用，严禁转载复制）
 
 分析认为，此举主要反映了朝鲜摒弃统一路线，将韩朝关系定性为“敌对的两个国家”关系的政策基调。朝鲜国务委员会委员长金正恩于2023年底宣布“朝韩是正在交战的两个国家”后，朝鲜在宪法和党章党规中都删除“统一”“民族团结”“南朝鲜”相关内容。本月17日，金正恩为金正日去世15周年中央追悼大会上致掉词时也未提及“韩朝统一”。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
 
 
 ---
@@ -680,6 +724,10 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
+
 
 ---
 ### 惠誉维持韩国主权信用评级AA-不变
@@ -694,11 +742,53 @@ PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初
 
 
 ---
+### 韩航司PARATA邀请中国旅行社代表来韩考察交流
+
+*2026-12-29 13:30｜刘羽安*
+
+韩联社襄阳12月29日电 韩国航司PARATA航空（前身为江原航空）29日表示，公司本月26日至28日邀请十余名中国旅行社代表来韩开展旅游考察交流活动，向其介绍江原道的旅游资源。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229002100881_01_i_P4.jpg&q=75"></div>
+
+PARATA航空邀请中国旅游业人士来韩开展旅游考察交流活动。 PARATA航空供图（图片严禁转载复制）
+
+此次活动旨在向中国旅游业界推介江原道旅游资源，推动当地旅行社开发相关旅游产品。来自上海万国国际旅行社等中国旅行社的12名代表参加活动。中方人士从襄阳机场入境后，先后走访襄阳洛山、平昌、江陵等江原道主要旅游目的地，并参观当地代表性景点、体验特色旅游项目，考察面向中国游客开发旅游产品的可行性。
+
+PARATA航空于本月21日开通襄阳至上海浦东航线。新航线开通初期，中国出发航班的预订率已达90%，乘客中中国籍旅客占比较高。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229002100881_02_i_P4.jpg&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
+
+
+---
+### 韩企农心在上海虹桥祥源希尔顿打造辛拉面体验区
+
+*2026-12-29 11:33｜全寅庆*
+
+韩联社首尔12月29日电 据韩国食品企业农心29日消息，公司与中国上海虹桥祥源希尔顿酒店合作，在酒店打造农心招牌方便面辛拉面体验区。
+
+体验区将运营至明年年底，为期约一年。在酒店内打造的辛拉面主题区将提供厨师烹饪的辛拉面；在酒店外打造的体验区则向公众开放，访客可品尝辛拉面，还可参加多种主题活动。
+
+农心正在国内外开展丰富多彩的活动，庆祝辛拉面上市40周年。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229001500881_01_i_P4.jpg&q=75"></div>
+
+农心在上海虹桥祥源希尔顿酒店打造辛拉面体验区。 农心供图（图片严禁转载复制）
+
+
+---
 ### 股市开盘：KOSPI▲42.09
 
 *2026-12-29 09:01｜中文新闻组*
 
 KOSPI开盘报5181.18点，较前一交易日上升42.09点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
 
 
 ---
@@ -708,6 +798,10 @@ KOSPI开盘报5181.18点，较前一交易日上升42.09点。
 
 KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
+
 
 ---
 ### 股市收盘：KOSDAQ▲0.47
@@ -716,6 +810,10 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
+
 
 ---
 ### 股市收盘：KOSPI▼107.34
@@ -723,6 +821,10 @@ KOSDAQ收盘报737.70点，较前一交易日上升0.47点。
 *2026-12-28 15:33｜中文新闻组*
 
 KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122916330088100_P2.jpg&q=75"></div><p align="center"><em>大天鹅越冬</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122914570088100_P2.jpg&q=75"></div><p align="center"><em>第一代国产护卫舰退役</em></p>
 
 
 ---
@@ -740,6 +842,10 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 KOSPI开盘报5173.20点，较前一交易日下跌73.23点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
+
 
 ---
 ### 股市开盘：KOSDAQ▼6.82
@@ -747,6 +853,10 @@ KOSPI开盘报5173.20点，较前一交易日下跌73.23点。
 *2026-12-28 09:01｜中文新闻组*
 
 KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>红羊耀夜</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123002380088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩出席最高人民会议</em></p>
 
 
 ---
@@ -767,25 +877,3 @@ SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（�
 *2026-12-25 15:52｜中文新闻组*
 
 韩元对美元汇率报1334.1，与前一交易日持平。
-
-
----
-### LG Display前员工向中企泄露核心技术二审获刑8年
-
-*2026-12-24 20:36｜李政芸*
-
-韩联社首尔12月24日电 韩国首尔高等法院24日就本土面板巨头LG Display（乐金显示）前员工向中国竞争对手泄露大尺寸有机发光二极管（OLED）面板量产技术一案作出二审判决，将主犯尹某的刑期由一审的5年加重至8年，罚金由4000万韩元增至7亿韩元（约合人民币350万元）。
-
-法院以违反《产业技术保护法》为由，分别判处尹某和韩某有期徒刑8年和5年，并处罚金7亿韩元和5亿韩元。另一名被告朴某因向境外泄露商业秘密获刑2年，并处罚金1亿韩元，当庭被捕。三人刑期均较一审有所增加。
-
-法院指出，被告人向韩国最大竞争对手中国泄露核心技术，实质上属于间谍行为。企业机密外泄造成的损失可能殃及国家经济根基，若从轻处罚，此类犯罪恐将屡禁不止。
-
-据调查，2020年10月，尹某和韩某趁中秋假期其他员工休假之际，用手机偷拍并外泄LG Display广州工厂设计图纸等涉及国家核心技术的资料。两人于次年跳槽至中国企业。此后，尹某还通过韩某和朴某获取了LG Display的面板良率数据。（完）
-
-
----
-### 股市收盘:KOSDAQ▼3.30
-
-*2026-12-24 15:33｜中文新闻组*
-
-KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。

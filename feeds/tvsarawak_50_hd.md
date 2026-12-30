@@ -358,11 +358,35 @@ JPJ Sarawak akan meneruskan rondaan, pemantauan dan aktiviti penguatkuasaan sepa
 
 
 ---
+### 336 kenderaan diperiksa di Kuching, Samarahan
+
+*2026-12-29 05:32｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-29T132944.608.png?w=1200&ssl=1&quality=75"></div>
+
+KUCHING, 29 Dis: Sebanyak 336 kenderaan pelbagai jenis diperiksa Jabatan Pengangkutan Jalan (JPJ) Sarawak menerusi Ops Krismas 2026 yang dijalankan di sekitar Kuching dan Samarahan, semalam.
+
+Operasi yang dilaksanakan Unit Operasi JPJ Kuching itu melibatkan rondaan dan pemantauan bagi memastikan pengguna jalan raya mematuhi peraturan serta undang-undang yang ditetapkan.
+
+Menurut kenyataan JPJ Sarawak, hasil pemeriksaan mendapati beberapa kesalahan dikesan, antaranya tidak memiliki lesen memandu, lesen memandu tamat tempoh, Lesen Kenderaan Motor (LKM) tamat tempoh serta tiada perlindungan insurans kenderaan.
+
+“Pemeriksaan turut mengesan kesalahan lain yang melibatkan aspek teknikal kenderaan.
+
+“Semua kesalahan yang dikenal pasti telah diambil tindakan sewajarnya mengikut peruntukan undang-undang dan peraturan yang sedang berkuat kuasa,” menurut kenyataan itu.
+
+Dalam pada itu, JPJ Sarawak menasihatkan orang ramai supaya memastikan lesen memandu, LKM dan perlindungan insurans kenderaan masing-masing sentiasa sah.
+
+Pengguna jalan raya juga diingatkan supaya memastikan kenderaan berada dalam keadaan baik dan selamat digunakan bagi mengurangkan risiko kemalangan.
+
+JPJ Sarawak menegaskan bahawa pematuhan terhadap peraturan jalan raya merupakan tanggungjawab setiap pengguna demi menjamin keselamatan diri sendiri serta pengguna jalan raya lain.-TVS
+
+
+---
 ### 厄尔尼诺逼近峰值 全球天灾风险加剧
 
 *2026-12-29 08:10｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F03%2Fpixx-202403-elnino-envato.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/03/pixx-202403-elnino-envato.jpg?w=1200&ssl=1&quality=75"></div>
 
 （法新社29日讯）厄尔尼诺现象正逐步逼近强度峰值，对全球气候的影响也日益显著。从严重洪灾、土崩到极端高温及干旱，多个国家正面临日益严峻的自然灾害威胁。
 
@@ -400,7 +424,7 @@ JPJ Sarawak akan meneruskan rondaan, pemantauan dan aktiviti penguatkuasaan sepa
 
 *2026-12-29 08:06｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-65-4.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-65-4.png?w=1200&ssl=1&quality=75"></div>
 
 （布城29日讯）全国共有10万8195名中六学生将从2027年1月25日起，陆续获得总额2500令吉的生活津贴，涉及拨款达1亿2000万令吉。
 
@@ -440,7 +464,7 @@ JPJ Sarawak akan meneruskan rondaan, pemantauan dan aktiviti penguatkuasaan sepa
 
 *2026-12-29 07:37｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FWATERMARK-TVS-DO-NOT-DELETE-2026-11-15T152210.118.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/WATERMARK-TVS-DO-NOT-DELETE-2026-11-15T152210.118.jpg?w=1200&ssl=1&quality=75"></div>
 
 （怡保29日讯）首相拿督斯里安华今日宣布联邦内阁小幅改组，原任副首相拿督阿玛法迪拉尤索夫继续留任，成为我国目前唯一副首相。
 
@@ -460,7 +484,7 @@ JPJ Sarawak akan meneruskan rondaan, pemantauan dan aktiviti penguatkuasaan sepa
 
 *2026-12-29 07:33｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-29T114033.975.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-29T114033.975.png?w=1200&ssl=1&quality=75"></div>
 
 （怡保29日讯）首相拿督斯里安华宣布，目前仍在任的6名国阵部长暂时维持原职，但必须在12月31日之前明确表态是否继续留任，否则将被视为自动放弃部长职位。
 
@@ -478,7 +502,7 @@ JPJ Sarawak akan meneruskan rondaan, pemantauan dan aktiviti penguatkuasaan sepa
 
 *2026-12-29 07:28｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T210334.953.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T210334.953.png?w=1200&ssl=1&quality=75"></div>
 
 （怡保29日讯）首相拿督斯里安华感谢沙巴和砂拉越盟党，在有人企图动摇政局时，依然选择与团结政府并肩同行。
 
