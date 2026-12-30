@@ -1,3 +1,19 @@
+### 【2026全球經濟回顧】通脹反撲、加息重臨 市場估錯了甚麼？
+
+*2026-12-31 09:00*
+
+減息憧憬落空、AI 基建投資急增、全球債務問題升溫。回顧 2026 年，哪些經濟變化出乎市場預期？澳洲如何在抗通脹與維持經濟增長之間取得平衡？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【長壽麵迎接新一年】蒜油紫菜鮮蝦蕎麥麵
+
+*2026-12-31 09:00*
+
+今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「蒜油紫菜鮮蝦蕎麥麵」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS 晚間新聞 (2026 年 12 月 30 日)
 
 *2026-12-30 18:30*
@@ -779,19 +795,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-17 14:06*
 
 統計局公布最新就業數據，失業率較上月微跌 0.1%。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 2026年維州VCE學校排名 私校及女校稱霸
-
-*2026-12-17 13:16*
-
-維州 VCE 考試成績已放榜，今年哪些學校取得優異成績呢？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞 (2026 年 12 月 17 日)
-
-*2026-12-17 11:11*
-
-2026 年 12 月 17 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

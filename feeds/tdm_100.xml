@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-30T23:45:00+00:00</updated>
+  <updated>2026-12-31T06:24:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -227,6 +227,22 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277448"/>
     <published>2026-12-28T15:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1278402</id>
+    <title>司警截26宗假客服詐騙挽損65萬元</title>
+    <updated>2026-12-31T06:24:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3346c33ef0254c5db9534eb724fbf80e.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 司警表示，本月 (12月) 18至 30日接獲市民舉報 85宗騙案，及時阻截 2人墮入“公檢法”及 26人墮入“假冒客服”電話詐騙，避免共 65萬元的潛在損失。
+</p>
+<p>司警稱，涉事 26名居民先後接到冒充“抖音客服人員”的來電，訛稱所訂閱的服務即將到期，將會自動續費，隨後假借協助取消服務為名，企圖騙取事主金錢。經局方人員及時介入勸阻，成功挽回潛在損失。 (鄭家賜  何嘉敏)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1278402"/>
+    <published>2026-12-31T06:24:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1278399</id>
@@ -2043,21 +2059,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277994"/>
     <published>2026-12-29T23:15:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1278009</id>
-    <title>也門胡塞武裝稱沙特空襲紅海港口城市致30死</title>
-    <updated>2026-12-29T23:10:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb412c0f809eb1d49b48098e0d102a3ce.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 也門胡塞武裝控制的電視台報道，沙特阿拉伯對也門塔伊茲省的紅海港口城市穆哈發動空襲，造成至少 30人死亡，當中包括多名兒童。
-</p>
-<p>穆哈靠近具有重要戰略意義的曼德海峽。報道稱，空襲的目標是沿海地區的工人和救援人員，並引述當地居民稱沿海地區發生數次劇烈爆炸。(李美琪  黃彩嬋)<br/>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1278009"/>
-    <published>2026-12-29T23:10:00+00:00</published>
   </entry>
 </feed>

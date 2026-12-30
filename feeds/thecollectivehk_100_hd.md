@@ -4,7 +4,7 @@
 
 社工註冊局修訂《社工守則》及《 實務指引》，28 日諮詢期周二（29 日）屆滿。社工註冊局表示，公眾諮詢期收到 717 份有效意見書，432 份（60.3%）支持、188 份(26.2%) 提出關注或修訂、97 份(13.5%) 表示反對。註冊局指，主流意見支持修訂方向。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261230165741im_/https:/thecollectivehk.com/wp-content/uploads/2025/10/DSC06604.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261230165741im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F10%2FDSC06604.jpeg&q=75"></div>
 
 舊守則的「社工價值觀」，包括「社工有責任維護人權及促進社會公義」，以及「社工相信任何社會都應為其公民謀取最大的福祉」，在新守則被刪去，引起社福界擔憂及不滿。
 
@@ -82,7 +82,7 @@
 ---
 ### 飛鵝山奪命工傷｜死者家屬認屍　50 歲福建工人被山泥活埋
 
-*2026-12-30 12:24*
+*2026-12-30 12:24｜更新：2026-12-30 12:32｜集誌社記者*
 
 飛鵝山芙蓉泌村周一（28日）發生奪命工傷，一名 50 歲來自福建的懷疑黑工溫雙進，在一個違例工程中，被約八米高倒塌的斜坡活埋命喪。死者的兒子及親友，今（30日）早來到沙田富山殮房認屍。
 
@@ -90,19 +90,11 @@
 
 事發時有六名工人維修擋土牆維修，施工時發生山泥傾瀉，活埋一名男工，其他工人報案，現場的工人救出死者，救護員在現場證實他已死亡。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261230-YIK_3630-1024x742.jpeg"></div>
-
 警方其後拘捕 17 人，涉嫌誤殺、僱用黑工、違反逗留條件被捕，包括 15 男、2 女，其中三名為本地人，七人持雙程證，來自福建，周一凌晨時份入境，首日開工發生意外。另有七名為非華裔人士，來自菲律賓和印尼，入境身份為外籍家庭傭工。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261230-YIK_3617-1024x701.jpeg"></div>
 
 涉事的芙蓉泌村集團公司三名董事，其中一人王丁本以誤殺罪被捕，其餘兩人正被通緝。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DJI_20261229155224_0123_D-1024x683.jpeg"></div>
-
 涉案土地由芙蓉泌村集團持有，公司登記地址，跟由立法會議員任主席的高諾國際控股相同。高諾國際發聲明回應指，對於芙蓉泌集團註冊同一地址不知情，在跟進了解原因，會搬離辦公室。吳傑莊回應事件指，近年沒參與高諾國際的營運。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_5482-1024x683.jpeg"></div>
 
 
 ---
@@ -206,7 +198,7 @@
 
 調查亦有就諮詢期時間收集意見，達 96.6% 人認為諮詢期不足夠，當中認為「十分不足夠」有達 76.1%。當中九成六受訪者認為，當局需要舉行公開諮詢會，讓同工和公眾當面追問，註冊局亦有機會公開回應質疑。由於目前諮詢只限實名遞交意見，92.5% 人則認為網上應設不記名選項。諮詢過程要公開，參與者亦應有權選擇不具名回應。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261229195503im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/0N5A1449.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261229195503im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0N5A1449.jpeg&q=75"></div>
 
 「無咗 social 就無得 work」
 

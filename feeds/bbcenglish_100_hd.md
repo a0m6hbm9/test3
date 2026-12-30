@@ -1,3 +1,19 @@
+### Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list
+
+*2026-12-30 22:30*
+
+Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.
+
+
+---
+### Mums who pushed for online safety changes get New Year Honours
+
+*2026-12-30 22:32*
+
+Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.
+
+
+---
 ### Second 48-hour ceasefire between Ukraine and Russia takes effect
 
 *2026-12-30 21:03*
@@ -19,14 +35,6 @@ Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes i
 *2026-12-30 16:12*
 
 The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.
-
-
----
-### Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack
-
-*2026-12-30 18:49*
-
-The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.
 
 
 ---
@@ -86,6 +94,38 @@ Three commandos were on an afternoon hike in Eryri National Park, also known as 
 
 
 ---
+### MBEs for Weston, Stoecker and Norris in New Year Honours
+
+*2026-12-30 22:31*
+
+Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.
+
+
+---
+### Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'
+
+*2026-12-30 22:30*
+
+The Commonwealth athlete made headlines in August when he made an emotional TV appeal for more investment into brain cancer research.
+
+
+---
+### How does the UK honours system work?
+
+*2026-12-30 22:33*
+
+How the New Year, King's Birthday, and other UK honours are decided and awarded.
+
+
+---
+### Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack
+
+*2026-12-30 18:49*
+
+The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.
+
+
+---
 ### Will shops open on New Year's Day and are trains running? Your festive guide
 
 *2026-12-30 02:22*
@@ -126,14 +166,6 @@ Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a 
 
 
 ---
-### What reasons are US leaders giving for Cuba strikes?
-
-*2026-12-30 11:43*
-
-Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
-
-
----
 ### New video games and industry trends to watch in 2027
 
 *2026-12-30 02:56*
@@ -158,11 +190,11 @@ Tributes are paid after the death of Melanie Carew, 69, who was chair of the loc
 
 
 ---
-### Snapchat owner agrees to pay up to $500m in US child safety settlement
+### Reform says it would sell Channel 4 to help fund stripped back
 
-*2026-12-30 18:02*
+*2026-12-30 22:00*
 
-The firm said it would introduce features such as daily screen-time limits to teens in some US states.
+Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.
 
 
 ---
@@ -227,11 +259,3 @@ They're bad and bold, but clever? Not quite! A girl and a mouse show them what's
 *2026-12-29 22:51*
 
 Life takes a sudden turn. Two strangers find love and joy while living with Parkinson’s
-
-
----
-### Loughnane breaks McCoy's record for most winners in a year
-
-*2026-12-30 19:30*
-
-Jockey Billy Loughnane sets a new record for the number of winners in a calendar year in Great Britian by reaching 307 to beat AP McCoy's record of 306.

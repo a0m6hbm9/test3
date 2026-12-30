@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-30T21:18:36+00:00</updated>
+  <updated>2026-12-30T22:12:35+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,33 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766</id>
+    <title>Consumers urged to check credit scores after Equifax breach</title>
+    <updated>2026-12-30T22:12:35+00:00</updated>
+    <author>
+      <name>Alison Xiao</name>
+    </author>
+    <content type="html"><![CDATA[<p>Consumers are advised to be vigilant to fraud attempts after Equifax confirmed an unauthorised third party had accessed some credit files.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766"/>
+    <summary>Consumers are advised to be vigilant to fraud attempts after Equifax confirmed an unauthorised third party had accessed some credit files.</summary>
+    <category term="Cyber Security"/>
+    <published>2026-12-30T22:12:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-31/perth-lynx-beats-geelong-venom-wnbl/107546860</id>
+    <title>Fast-finishing Lynx ends WNBL losing run against Venom</title>
+    <updated>2026-12-30T22:02:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Chinese star Han Xu's return to Western Australia ends in heartache after the Perth Lynx digs deep to beat Geelong Venom in a back-and-forth encounter.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-31/perth-lynx-beats-geelong-venom-wnbl/107546860"/>
+    <summary>Chinese star Han Xu's return to Western Australia ends in heartache after the Perth Lynx digs deep to beat Geelong Venom in a back-and-forth encounter.</summary>
+    <category term="WNBL"/>
+    <category term="Basketball"/>
+    <category term="Sport"/>
+    <published>2026-12-30T22:02:28+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/cricket-black-caps-new-zealand-australia-test-series/107546752</id>
     <title>Black Caps claim they have 'a lot of gas' as they chase rare series win</title>
@@ -24,7 +51,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/2026-pictures-stories-perth-western-australia-abc-news/107464290</id>
-    <title>The striking images that tell the stories of Western Australia in 2026</title>
+    <title>Stunning pictures reveal a year of triumph and tragedy in Western Australia</title>
     <updated>2026-12-30T21:15:06+00:00</updated>
     <author>
       <name>Gian De Poloni and Jemillah Dawson</name>
@@ -339,7 +366,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-31/jarman-impeys-close-friend-boating-community-react-to-death/107546218</id>
-    <title>Jarman Impey lived life in the fast lane but always behaved, friend says</title>
+    <title>Jarman Impey lived life in the fast lane but was not reckless, friend says</title>
     <updated>2026-12-30T18:16:23+00:00</updated>
     <author>
       <name>Tyrone Dalton</name>
@@ -351,42 +378,5 @@
     <category term="AFL"/>
     <category term="Accidents and Emergency Incidents"/>
     <published>2026-12-30T18:16:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-31/2026-was-the-year-we-realised-how-fragile-the-economy-is/107533494</id>
-    <title>2026 was the year we realised how fragile the economy is</title>
-    <updated>2026-12-30T18:00:00+00:00</updated>
-    <author>
-      <name>Daniel Ziffer</name>
-    </author>
-    <content type="html"><![CDATA[<p>From rate hikes to data hack attacks, 2026 was an exhausting economic year for many people. But it wasn't all doom and gloom.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-31/2026-was-the-year-we-realised-how-fragile-the-economy-is/107533494"/>
-    <summary>From rate hikes to data hack attacks, 2026 was an exhausting economic year for many people. But it wasn't all doom and gloom.</summary>
-    <category term="Economy"/>
-    <category term="Interest Rates"/>
-    <category term="AI"/>
-    <category term="Housing Policy"/>
-    <published>2026-12-30T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/health/2026-12-31/aging-retirement-memory-brain-better-than-previous-generations/107501056</id>
-    <title>Older people sharper than their parents with 'ageing postponed by a decade'</title>
-    <updated>2026-12-30T18:00:00+00:00</updated>
-    <author>
-      <name>Lauren Roberts</name>
-    </author>
-    <content type="html"><![CDATA[<p>A recent study suggests people entering old age now have better memory than their parents. We asked experts about how to prepare your mind and body for retirement.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/health/2026-12-31/aging-retirement-memory-brain-better-than-previous-generations/107501056"/>
-    <summary>A recent study suggests people entering old age now have better memory than their parents. We asked experts about how to prepare your mind and body for retirement.</summary>
-    <category term="Aging"/>
-    <category term="Older People"/>
-    <category term="Alzheimer's and Dementia"/>
-    <category term="Retirement Planning"/>
-    <category term="Health"/>
-    <category term="Wellbeing"/>
-    <category term="Mental Wellbeing"/>
-    <published>2026-12-30T18:00:00+00:00</published>
   </entry>
 </feed>

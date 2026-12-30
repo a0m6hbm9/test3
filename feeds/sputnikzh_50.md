@@ -4,7 +4,7 @@
 
 俄罗斯卫星通讯社莫斯科12月30日电 俄罗斯总统助理乌沙科夫在俄美领导人通话会谈结束后对媒体表示，计划于明年1月在阿布扎比举行新一轮乌克兰调解谈判，美方谈判代表威特科夫和库什纳将出席。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/images/sharing/article/chn/1074898756.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2Fsharing%2Farticle%2Fchn%2F1074898756.jpg%3F10645779001798663190&q=75"></div>
 
 乌沙科夫说：“美方谈判代表威特科夫和库什纳正朝这一方向开展工作，其中包括计划最早于1月在阿布扎比举行新一轮谈判。”
 

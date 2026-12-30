@@ -608,7 +608,23 @@
 
 在中国广西壮族自治区桂林市出席湄公河—澜沧江合作第五次领导人会议期间，越南政府总理黎明兴12月28日下午会见了正在越南投资的若干中国企业领导人。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUL-XpiaGZAOYjxDrSYQlRjJz9jAdmNauuIwT_H6lrVbKsWp5D4fTK-VWhNOaNPmLb7Whj8sB1IF79gbj-lV0yE3GWnl--EIN3RRnSiT2X5GdA%2Fvna-potal-thu-tuong-le-minh-hung-tiep-doanh-nghiep-quang-tay-421.jpg.webp&q=75"></div>
+
+2026年12月30日星期三 22:46
+
+12月30日，越南社会主义共和国驻菲律宾共和国特命全权大使赖太平在结束驻菲任期（2023—2026年）之际前往菲律宾总统府辞行拜会菲律宾总统费迪南德·罗慕尔德兹·马科斯。
+
 標籤：越中、黎明兴、广西、湄公河、澜沧江、'越中、澜沧江'
+
+
+---
+### 富国岛：2027年APEC领导人会议周举办地【图表新闻】
+
+*2026-12-28 08:12｜更新：2026-12-28 09:56｜Nhan Dan Online*
+
+越南选择富国岛作为2027年APEC领导人会议周举办地。富国岛自然风光壮丽，是一个正在崛起的旅游中心，力争发展成为创新、旅游和服务中心。越南希望向国际友人展示充满活力、富有吸引力的富国岛形象，将其打造成为集旅游、体验和创新于一体的目的地，展现国家在新时代的蓬勃发展。
+
+標籤：富国岛、2027年APEC、旅游中心、'富国岛、旅游中心'
 
 
 ---
@@ -643,22 +659,6 @@
 12月28日下午，越南政府总理黎明兴离开中国广西壮族自治区桂林市，结束出席湄公河—澜沧江合作第五次领导人会议之行。
 
 標籤：政府总理、黎明兴、湄公河—澜沧江合作第五次领导人会议、中国广西、'政府总理、中国广西'
-
-
----
-### 越南呼吁立即停止针对古巴的军事行动
-
-*2026-12-28 22:32｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0Q45S1r3UUuFtD1YJk5vaeHkO3i02eaoDnB-9VyY4dbg%2F01-1060.jpg.webp&q=75"></div>
-
-针对美国对古巴哈瓦那港军事设施和海军造船厂发动袭击，12月28日，越南外交部发言人范秋姮明确表示：
-
-越南的一贯立场是反对一切侵犯各国独立、主权和领土完整的武力行为。越南坚定支持古巴共和国的独立、主权和领土完整。我们呼吁立即停止针对古巴的军事活动，避免紧张和冲突升级，在国际法和《联合国宪章》基础上以和平方式解决分歧。
-
-据越南驻古巴大使馆信息，目前尚未记录到越南公民受到影响。大使馆将密切跟踪形势，与当地越南人社群保持联系。（完）
-
-標籤：古巴、军事行动、领土完整、武力行为、美国、'古巴、美国'
 
 
 ---

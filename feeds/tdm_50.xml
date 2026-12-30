@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-30T23:45:00+00:00</updated>
+  <updated>2026-12-31T06:24:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -227,6 +227,22 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277448"/>
     <published>2026-12-28T15:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1278402</id>
+    <title>司警截26宗假客服詐騙挽損65萬元</title>
+    <updated>2026-12-31T06:24:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3346c33ef0254c5db9534eb724fbf80e.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 司警表示，本月 (12月) 18至 30日接獲市民舉報 85宗騙案，及時阻截 2人墮入“公檢法”及 26人墮入“假冒客服”電話詐騙，避免共 65萬元的潛在損失。
+</p>
+<p>司警稱，涉事 26名居民先後接到冒充“抖音客服人員”的來電，訛稱所訂閱的服務即將到期，將會自動續費，隨後假借協助取消服務為名，企圖騙取事主金錢。經局方人員及時介入勸阻，成功挽回潛在損失。 (鄭家賜  何嘉敏)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1278402"/>
+    <published>2026-12-31T06:24:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1278399</id>
@@ -1065,23 +1081,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1278219"/>
     <published>2026-12-30T16:20:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1278207</id>
-    <title>11月飲食零售業電子支付交易額按年上升</title>
-    <updated>2026-12-30T16:14:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff9d650c9695d198d5101f4f4bb2f384a.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 統計暨普查局公布，11月份飲食業電子支付交易額 11.9億元，按年升 4.2%，其中日韓餐廳、快廳店交易額均錄得逾 1成的升幅，中式酒樓飯店則持平。
-</p>
-<p>零售業方面，11月電子支付交易額 47.2億元，按年升 1.7 %，其中化妝品及衛生用品、鐘錶及珠寶交易額升幅較顯著，皮具及百貨則有所減少。
-</p>
-<p>1至 11月飲食業電子支付交易額 128.2億元，按年升 2.6%；零售業則升 12.1%至 530.9億元。 (李芬艷  雷翠雲)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1278207"/>
-    <published>2026-12-30T16:14:00+00:00</published>
   </entry>
 </feed>

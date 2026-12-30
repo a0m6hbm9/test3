@@ -1,3 +1,23 @@
+### Consumers urged to check credit scores after Equifax breach
+
+*2026-12-30 22:12｜Alison Xiao*
+
+Consumers are advised to be vigilant to fraud attempts after Equifax confirmed an unauthorised third party had accessed some credit files.
+
+標籤：Cyber Security
+
+
+---
+### Fast-finishing Lynx ends WNBL losing run against Venom
+
+*2026-12-30 22:02*
+
+Chinese star Han Xu's return to Western Australia ends in heartache after the Perth Lynx digs deep to beat Geelong Venom in a back-and-forth encounter.
+
+標籤：WNBL、Basketball、Sport
+
+
+---
 ### Black Caps claim they have 'a lot of gas' as they chase rare series win
 
 *2026-12-30 21:18*
@@ -8,7 +28,7 @@ New Zealand captain Tom Latham says he is confident his side can secure a Test s
 
 
 ---
-### The striking images that tell the stories of Western Australia in 2026
+### Stunning pictures reveal a year of triumph and tragedy in Western Australia
 
 *2026-12-30 21:15｜Gian De Poloni and Jemillah Dawson*
 
@@ -218,30 +238,10 @@ Cuban President Miguel Díaz-Canel delivers a defiant message following US strik
 
 
 ---
-### Jarman Impey lived life in the fast lane but always behaved, friend says
+### Jarman Impey lived life in the fast lane but was not reckless, friend says
 
 *2026-12-30 18:16｜Tyrone Dalton*
 
 A close friend who spent Christmas Day with the beloved Hawthorn footballer says Jarman Impey loved the thrill of fast cars and boats but was not reckless.
 
 標籤：AFL、Accidents and Emergency Incidents
-
-
----
-### 2026 was the year we realised how fragile the economy is
-
-*2026-12-30 18:00｜Daniel Ziffer*
-
-From rate hikes to data hack attacks, 2026 was an exhausting economic year for many people. But it wasn't all doom and gloom.
-
-標籤：Economy、Interest Rates、AI、Housing Policy
-
-
----
-### Older people sharper than their parents with 'ageing postponed by a decade'
-
-*2026-12-30 18:00｜Lauren Roberts*
-
-A recent study suggests people entering old age now have better memory than their parents. We asked experts about how to prepare your mind and body for retirement.
-
-標籤：Aging、Older People、Alzheimer's and Dementia、Retirement Planning、Health、Wellbeing、Mental Wellbeing
