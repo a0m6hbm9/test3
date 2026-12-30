@@ -2,17 +2,15 @@
 
 *2026-12-30 16:09*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fdons-sang-terre-neuve.jpeg&q=75"></div><p align="center"><em>獻血。</em></p>
 
 加拿大血液服務局（Canadian Blood Services）的網站被網絡攻擊導致網上預約獻血方式關閉。該機構呼吁大眾前往捐血。 照片：CBC/ Mike Simms
 
 加拿大血液服務局（Canadian Blood Services）的網站被網絡攻擊導致網上預約獻血方式關閉。該機構呼吁大眾前往捐血。
 
-加拿大血液服務局（Canadian Blood Services）的網站早前被網絡攻擊，導致網上預約獻血方式關閉，該機構呼吁大眾毋須預約，直接前往捐血。
-
 血液服務局周一晚向符合條件的獻血者發出緊急呼吁。該機構在12月21日發現了網絡 可疑活動 ，遂迅速切斷系統的外部訪問。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/societe-canadienne-du-sang.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>加拿大血液服務局（Canadian Blood Services）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsociete-canadienne-du-sang.jpg&q=75"></div><p align="center"><em>加拿大血液服務局（Canadian Blood Services）。</em></p>
 
 加拿大血液服務局（Canadian Blood Services）收集到的血液，會被視為國家資源并進行公平分配，血液制品會被送往最需要的地方。 照片：La Presse canadienne / Jeff McIntosh
 
@@ -32,7 +30,7 @@
 
 韋齊納指出，捐獻的血液會被視為國家資源并進行公平分配，血液制品會被送往最需要的地方。他希望呼吁能帶來獻血人數的激增： 我們已經聽說加拿大各地的一些獻血點出現了排隊等候的情況，這是個好消息。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/dons-sang-terre-neuve-48859.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣約翰斯（St. John's）的注冊護士鮑爾（Lisa Power）獻血。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdons-sang-terre-neuve-48859.jpeg&q=75"></div><p align="center"><em>圣約翰斯（St. John's）的注冊護士鮑爾（Lisa Power）獻血。</em></p>
 
 圣約翰斯（St. John's）的注冊護士鮑爾（Lisa Power）周二得知加拿大血液服務局（Canadian Blood Services）的網站被網絡攻擊后便前來獻血。 照片：CBC/ Mike Simms
 
@@ -60,7 +58,7 @@
 
 *2026-12-29 20:32*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/international-relations-79490.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Finternational-relations-79490.JPG&q=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 在美國于前一天空襲古巴軍事設施后，聯合國安理會成員國召開會議，討論古巴局勢。 照片：Reuters / Eduardo Munoz
 
@@ -76,7 +74,7 @@
 
 聯合國助理秘書長希亞里（Khaled Khiari）提及古巴當前的局勢，指由于長期結構性經濟挑戰以及基本資源的持續短缺，古巴民眾正面臨尤為艱難的時期，目前醫療保健、供水、食品分配和其他基本服務已受到影響，進一步軍事行動可能會造成 嚴重后果 。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/ernesto-soberon-guzman-onu-conseil-securite-cuba-frappes-etats-unis.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴常駐聯合國代表古斯曼（Ernesto Soberón Guzmán）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fernesto-soberon-guzman-onu-conseil-securite-cuba-frappes-etats-unis.jpg&q=75"></div><p align="center"><em>古巴常駐聯合國代表古斯曼（Ernesto Soberón Guzmán）</em></p>
 
 古巴常駐聯合國代表古斯曼（Ernesto Soberón Guzmán）呼吁安理會堅定果斷地采取行動，追究美方的責任。。 照片：afp via getty images / LEONARDO MUNOZ
 
@@ -92,7 +90,7 @@
 
 中國代表傅聰也譴責此次襲擊，稱其侵犯了古巴的主權，不僅對加勒比和拉美地區，也對全世界的和平與安全構成了嚴重威脅。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/fu-cong-antonio-guterres-onu-conseil-securite.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國常駐聯合國代表傅聰向聯合國秘書長古特雷斯（António Guterres）致意。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ffu-cong-antonio-guterres-onu-conseil-securite.JPG&q=75"></div><p align="center"><em>中國常駐聯合國代表傅聰向聯合國秘書長古特雷斯（António Guterres）致意。</em></p>
 
 中國常駐聯合國代表傅聰在會議前向聯合國秘書長古特雷斯（António Guterres）致意。 照片：Reuters / Eduardo Munoz
 
@@ -108,7 +106,7 @@
 
 他表示，古巴政權的無人機威脅日增，且已曾 多次 收到要求其停止研發的警告。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mike-waltz-ambadassadeur-etats-unis-onu-conseil-securite-cuba-47588.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國常駐聯合國代表沃爾茨（Mike Waltz）舉起一張他所稱的古巴海軍水面無人艇照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmike-waltz-ambadassadeur-etats-unis-onu-conseil-securite-cuba-47588.jpg&q=75"></div><p align="center"><em>美國常駐聯合國代表沃爾茨（Mike Waltz）舉起一張他所稱的古巴海軍水面無人艇照片。</em></p>
 
 美國常駐聯合國代表沃爾茨（Mike Waltz）在聯合國安理會緊急會議上發言時，舉起一張他所稱的古巴海軍水面無人艇照片。 照片：afp via getty images / LEONARDO MUNOZ
 
@@ -150,7 +148,7 @@
 
 *2026-12-29 22:25*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/canadian-cuban-owned-mining.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴東部城市莫阿（Moa）的礦區。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcanadian-cuban-owned-mining.png&q=75"></div><p align="center"><em>古巴東部城市莫阿（Moa）的礦區。</em></p>
 
 古巴東部城市莫阿（Moa），重型卡車出現在加拿大與古巴合資的佩德羅·索托·阿爾巴（Pedro Soto Alba）礦區。 照片：(Alexandre Meneghini/Reuters)
 
@@ -164,7 +162,7 @@
 
 雖然股價暴漲，事實上謝里特正陷困境。在燃料短缺下，謝里特今年二月放緩了在古巴的運營，并在五月因美國擴大制裁而退出企業的日常管理。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/assets/16x9/sherritt-cuba.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>謝里特國際（Sherritt International）公司標志。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fassets%2F16x9%2Fsherritt-cuba.JPG&q=75"></div><p align="center"><em>謝里特國際（Sherritt International）公司標志。</em></p>
 
 今年五月，美國對一個由古巴軍方控制的龐大商業集團以及謝里特國際（Sherritt International）實施金融制裁。 照片：The Canadian Press / HO
 
@@ -202,7 +200,7 @@
 
 *2026-12-29 19:12*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mahjong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的玩家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>打麻將的玩家。</em></p>
 
 每周三，安省黃江夏云山公所都座無虛席，數十名麻將玩家都在此渡過輕松桌游時光。 照片：Radio-Canada / Hugo Levesque
 
@@ -214,7 +212,7 @@
 
 麻將牌清脆的碰撞聲，與歡笑和熱烈交談聲交織在一起。新手與老手們圍坐一桌，摸牌、做牌，偶然一聲 碰 或 食糊 ，各出奇謀努力湊出糊牌組合。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mahjong-toronto-quartier-chinois-77972.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>麻將活動。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois-77972.jpg&q=75"></div><p align="center"><em>麻將活動。</em></p>
 
 All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，但也有不少家庭成員和長輩阿姨。 照片：Radio-Canada / Jessica Chen
 
@@ -226,7 +224,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 我想找辦法和不太愛說話的爸爸拉近距離 ，賈斯汀笑著說， 我們是華裔菲律賓人；這也是我們進一步了解自己身份中‘華裔’那一面的方式。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mahjong-toronto-quartier-chinois-48640.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois-48640.png&q=75"></div>
 
 賈斯汀·阿比蓋爾·余（Justine Abigail Yu）和父親丹尼（Danny）。 照片：Radio-Canada / Hugo Levesque
 
@@ -234,7 +232,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 伯西（Adam Bursey）則是平生第一次打麻將： 我以前最接近摸到麻將牌的經歷，是小時候在網頁游戲 Webkinz 上玩的電子版。這游戲非常有趣，很有策略性，不過我還在努力跟上節奏。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mahjong-toronto-quartier-chinois-48645.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>打麻將的伯西（Adam Bursey）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois-48645.jpg&q=75"></div><p align="center"><em>打麻將的伯西（Adam Bursey）。</em></p>
 
 第一次來打麻將的伯西（Adam Bursey）。 照片：Radio-Canada / Hugo Levesque
 
@@ -250,7 +248,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 2019年，她發起一個讓東亞和東南亞酷兒群體及DIY愛好者連接文化根源的藝術空間。當時她把打麻將加入成為活動，主要只是為了吸引自己的父母到場。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/all-flowers-mahjong-club-toronto.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fall-flowers-mahjong-club-toronto.jpg&q=75"></div>
 
 韓妮亞·鄭（Hannia Cheng）聯合創辦了 All Flowers Mahjong 俱樂部，每周在多倫多唐人街聚集數十名麻將愛好者。 照片：Radio-Canada / Hugo Levesque
 
@@ -264,7 +262,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 約克大學社會學系副教授顧伊達·文（Guida Man）指出，新冠疫情期間，因為無法外出的封控措施，令麻將在許多家庭中的地位得到提升。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mahjong-toronto-quartier-chinois-320.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois-320.jpg&q=75"></div>
 
 顧伊達·文（Guida Man）是約克大學亞洲研究中心副研究員。 照片：Radio-Canada / Hugo Levesque
 
@@ -276,7 +274,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 這種跨代際的拉近，每周三晚上都在安省黃江夏云山公所里上演。成立過百年的公所，理事黃亨利（Henry Wong）坦言，宗親會最初主要是幫助新移民立足，提供翻譯、醫療照護或經濟援助。但幾十年過去，宗親會已失去了很大一部分原本存在的意義。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/association-wong-toronto-quartier-chinois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安省黃江夏云山公所董事會成員黃亨利（Henry Wong）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fassociation-wong-toronto-quartier-chinois.jpg&q=75"></div><p align="center"><em>安省黃江夏云山公所董事會成員黃亨利（Henry Wong）。</em></p>
 
 黃亨利（Henry Wong）是安省黃江夏云山公所董事會成員，該協會擁有約600名同姓成員。 照片：Radio-Canada / Hugo Levesque
 
@@ -290,7 +288,7 @@ All Flowers Mahjong舉辦的麻將活動，以30多歲的在職青年為主，�
 
 目前，All Flowers Mahjong 俱樂部正值冬季休息，他們將在明年三月回歸。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mahjong-toronto-quartier-chinois-22832.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmahjong-toronto-quartier-chinois-22832.jpg&q=75"></div>
 
 All Flowers Mahjong 將于3月重啟麻將活動。 照片：Radio-Canada / Hugo Levesque
 
@@ -522,10 +520,6 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 
 歷史性原住民峰會、《印第安人法》修訂討論、抵制大型經濟項目的浪潮，以及省級政治轉向——第一民族（First Nations）在各個戰線上捍衛自身權利，并爭取更大自治權。以下是2026年五個重大事件的回顧。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
-
-加拿大血液服務局（Canadian Blood Services）的網站早前被網絡攻擊，導致網上預約獻血方式關閉，該機構呼吁大眾毋須預約，直接前往捐血。
-
 
 ---
 ### 歡迎來到加拿大！
@@ -667,8 +661,6 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 加拿大首都渥太華的議會山莊。 照片：FB/Rechie Valdez
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
 
 
 ---
@@ -981,8 +973,6 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 伊朗發生因通貨膨脹經濟惡化而引發的民眾抗議，已造成6人死亡。
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Finternational-relations-79490.JPG&q=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -2352,8 +2342,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
-
 
 ---
 ### 俄羅斯入侵烏克蘭
@@ -2774,8 +2762,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
-
 
 ---
 ### 【分析】加拿大安全專家建議：如何應對可能的網絡攻擊？
@@ -2865,8 +2851,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 公共安全部長阿南達桑加里（Gary Anandasangaree）
 
 照片：La Presse canadienne / Adrian Wyld
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
 
 
 ---
@@ -2984,8 +2968,6 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
-
 
 ---
 ### 【評論】夏明：聲援梁杰財，爭取普世價值，避免“族裔中心”思維
@@ -3086,8 +3068,6 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Finternational-relations-79490.JPG&q=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
-
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
@@ -3173,10 +3153,6 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 集會人群中的Nancy告訴加廣記者，自己感到非常悲哀，所以，今天是為Jacky而來。
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
-
-加拿大血液服務局（Canadian Blood Services）的網站早前被網絡攻擊，導致網上預約獻血方式關閉，該機構呼吁大眾毋須預約，直接前往捐血。
 
 
 ---
@@ -3265,8 +3241,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 社交媒體上發布的加拿大城市悼念信息，請以組織者宣布為準。
 
 照片：Radio-Canada / WeChat
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Finternational-relations-79490.JPG&q=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -3373,8 +3347,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 面對批評，卡尼本月表示，視中國為戰略伙伴而非停止對話， 可令加拿大對中國擁有一定”談判籌碼” 。
 
 Radio Canada International.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Finternational-relations-79490.JPG&q=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -3674,8 +3646,6 @@ Radio Canada International.
 
 有人歡喜有人愁，在送走CAQ后，魁人黨（（Parti Québécois, PQ）的圣皮埃爾·普拉蒙東在2026年成為魁北克政壇的最大贏家。在生活成本、醫療、法語文化保護及魁北克主權等議題上，他 率領魁人黨異軍突起 ，在省選中贏得多數席位，成為自1998年以來，主權派政黨首次在魁北克國民議會掌握多數席位。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
-
 
 ---
 ### 梁杰財今天舉殯
@@ -3753,10 +3723,6 @@ Radio Canada International.
 康涅狄格州總檢察長湯偉麟（William Tong）亦到場發表講話。作為一名父母在唐人街餐館打工的華裔移民之子，童年就在中國餐館長大的他指，自己的父親如同梁杰財，而他就如同梁杰財的兒子。
 
 我們失去了一位無所畏懼的人。他不遠萬里來到地球的另一端，來到這里追尋機會——這是我們每個人每天都在爭取的機會，去實現一個我們中有許多人有幸活在其中的夢想。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
-
-加拿大血液服務局（Canadian Blood Services）的網站早前被網絡攻擊，導致網上預約獻血方式關閉，該機構呼吁大眾毋須預約，直接前往捐血。
 
 
 ---
@@ -4754,7 +4720,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 卡尼譴責俄羅斯發射了一枚"極可能"是巡航導彈的物體闖入芬蘭領空。他在聲明中贊揚芬蘭軍隊擊落導彈，并稱此次入侵事件是俄羅斯的最新挑釁，警示加拿大及其盟友在俄羅斯入侵烏克蘭數年后仍面臨持續威脅。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/russia-ukraine-war-32231.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>戰斗機攔截一個疑似巡航導彈的物體。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Frussia-ukraine-war-32231.png&q=75"></div><p align="center"><em>戰斗機攔截一個疑似巡航導彈的物體。</em></p>
 
 由戰斗機飛行員拍攝的照片顯示，12月23日，芬蘭空軍在芬蘭中部哈武卡邁基（Havukkamäki）地區攔截一個疑似巡航導彈的物體。 照片： (llmavoimat/The Associated Press)
 
@@ -4774,7 +4740,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 斯圖布表示，事件仍在調查中， 至少到目前為止，沒有理由相信 事件是 針對芬蘭的蓄意直接行為 。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alexander-stubb-mark-carney.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>芬蘭總統斯圖布（Alexander Stubb）與總理卡尼會面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falexander-stubb-mark-carney.jpg&q=75"></div><p align="center"><em>芬蘭總統斯圖布（Alexander Stubb）與總理卡尼會面。</em></p>
 
 今年四月，芬蘭總統斯圖布（Alexander Stubb）到訪渥太華，與總理卡尼會面。 照片：La Presse canadienne / Sean Kilpatrick
 
@@ -4808,7 +4774,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 卡尼沒有提及一年來加拿大應對的國際局面，只強調加拿大人在有需要時會互助的韌性。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mark-carney-noel-canada-voeux.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmark-carney-noel-canada-voeux.jpg&q=75"></div><p align="center"><em>總理卡尼。</em></p>
 
 總理卡尼圣誕致辭。 照片：Radio-Canada
 
@@ -4838,7 +4804,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 *2026-12-24 16:05*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jimmy-lai-magnat-presse-hong-kong.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《蘋果日報》創辦人黎智英。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjimmy-lai-magnat-presse-hong-kong.jpg&q=75"></div><p align="center"><em>《蘋果日報》創辦人黎智英。</em></p>
 
 因國安法罪名在香港被判刑20年的《蘋果日報》創辦人黎智英，目前正留院治療。 照片：Getty Images / Anthony Kwan
 
@@ -5035,8 +5001,6 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 而龍燧洋淡然地說，作為藝術家個人，其實沒有什么其他辦法，很多藝術家也兼做其他職業謀生，包括他自己。
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Finternational-relations-79490.JPG&q=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -5242,10 +5206,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
-
-加拿大血液服務局（Canadian Blood Services）的網站早前被網絡攻擊，導致網上預約獻血方式關閉，該機構呼吁大眾毋須預約，直接前往捐血。
-
 
 ---
 ### 【評論】最高法就世俗法案裁決 律師：但書條款解讀引發侵蝕少數族裔權利擔憂
@@ -5358,8 +5318,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
-
 
 ---
 ### 【報道】魁北克PEQ移民項目第二輪申請遙遙無期：倡議組織下周抗議
@@ -5439,8 +5397,6 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada International / Samir Bendjafer
 
 照片：Radio Canada International / Samir Bendjafer
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
 
 
 ---
@@ -5532,8 +5488,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>獻血。</em></p>
-
 
 ---
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
@@ -5621,8 +5575,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 夏明教授認為，希望華裔在社交媒體上留意一下，是否有人刻意帶風向，動用水軍把一個國家安全，全球AI競爭的嚴肅問題，變成一個私人道德，甚至歸咎于種族的討論。
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Finternational-relations-79490.JPG&q=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -5736,8 +5688,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Finternational-relations-79490.JPG&q=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
-
 
 ---
 ### 【評論】加拿大正試圖在美中之間尋找平衡，成效如何？
@@ -5831,8 +5781,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 加拿大第三季度對華出口，2026年（紅色）與2025年（灰色）對比，從上至下：菜籽粕、油菜籽、干豌豆、牛肉、以及龍蝦。
 
 照片：Radio-Canada / Statistics Canada/CBC
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Finternational-relations-79490.JPG&q=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>
 
 
 ---
@@ -6069,5 +6017,3 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 照片：The Canadian Press / Tom Hanson
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Finternational-relations-79490.JPG&q=75"></div><p align="center"><em>聯合國安理會成員國召開會議。</em></p>

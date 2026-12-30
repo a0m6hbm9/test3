@@ -1,3 +1,53 @@
+### 網傳「梁傑財案疑犯家屬發表聲明」影片實為無關事件片段
+
+*2026-12-30 15:51｜更新：2026-12-30 16:45｜kayue*
+
+網上流傳一段被指為「梁傑財案疑犯家屬發表聲明」的影片，實際上挪用另一宗無關案件的死者家屬發言片段。
+
+2026年11月25日，紐約華裔廚師梁傑財（Jacky Liang）遭到三名青少年襲擊後死亡，案件引起多地悼念活動及示威。其中兩名涉嫌施襲者為17歲和13歲的少年，兩人均被控謀殺罪，另一名15歲女孩面臨較輕罪名的指控後獲准保釋。 [1-3]
+
+2026年12月9日，Facebook用戶「李德明」發佈一名女子在台前哭泣並發言的影片。片段下方中文字幕顯示該女子表示其15歲兒子「本應得到保護、引導、康復，以及一個公平的人生機會」，又稱其兒子的錯誤「並不意味著他就不再配得到保護、關愛或未來」。「李德明」宣稱「黑人法官寬慰梁傑財案嫌犯被要求撤職」及「這三個黑人殺人犯的家屬都露面了，不愧是人類之渣! 」。 [4]
+
+Facebook用戶「劉留流」亦於同日發佈相似影片，宣稱片段為「三個殺人犯的母親公開視頻」。 [5] 以上帖文合共獲得646次讚好、554個留言及81次分享。
+
+Threads用戶「Real Moonlight Show🌙」於12月7日發佈相似影片，宣稱幾位襲擊梁傑財的犯人家屬公開發表聲明，但「沒人對死者道歉」。 [6] 帖文獲得347次讚好、59個留言、192次分享及逾4萬次瀏覽。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F1-1.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F2-1.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F3-1.png&q=75"></div>
+
+圖1-3：Facebook用戶「李德明」、「劉留流」和Threads用戶「Real Moonlight Show🌙」帖文截圖。
+
+Facebook用戶「李德明」發佈的影片右上角顯示「@邢说」的微博浮水印，在微博搜尋「邢说」可見同名用戶，惟該用戶在2026年11月25日至12月9日發佈的內容中並無網傳影片。 [7] Facebook用戶「劉留流」發佈的影片最後顯示Instagram標誌及帳號「@lisaroznertv」，在Instagram搜尋該帳號可見用戶「Lisa Rozner」，該用戶於2026年12月3日發佈同一女子發言的片段，該片段畫面更為清晰而且並未配上中文字幕。 [8]
+
+帖文指15歲少年奧馬里·哈雷爾（Omari Harrell）早前因涉及持械搶劫案被捕，隨後在11月28日於紐約一間青少年勞教中心羈留期間死亡，哈雷爾的母親卡米卡·波普（Kameeka Pope）計劃對市政府提起2500萬美元的訴訟。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F4-1.png&q=75"></div><p align="center"><em>圖4：Instagram用戶「Lisa Rozner」帖文截圖。</em></p>
+
+在Google搜尋「Omari Harrell Kameeka Pope」，可找到《美國廣播公司》（ABC）紐約電視台第7頻道於12月3日的相關報導。 [9,10] 「Lisa Rozner」的Instagram檔案簡介顯示為紐約《CBS新聞》的從業員，將搜尋結果限制在《CBS新聞》網站，可見同名記者於2026年12月2日撰寫的報導。 [11,12]
+
+以上兩篇報導顯示，2026年11月28日，15歲少年哈雷爾在布魯克林的一間青少年勞教中心死亡，其母親波普表示計劃控告紐約市政府索償。事發前一星期，哈雷爾遭刺傷在醫院接受治療，隨後因涉嫌持械搶劫案被警方拘捕。2026年12月2日，波普在記者會上表示，兒子的生命很重要，其錯誤不會令他較不值得受到保護、獲得同情或擁有將來，並強調他只是個孩子。 [13]
+
+《CBS紐約》的YouTube頻道發佈於12月3日的影片，第17秒起波普在記者會上的發言內容、場景及周邊人物與網傳片段一致。 [14]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FYouTube-CBS-New-York-1.png&q=75"></div><p align="center"><em>圖5：YouTube頻道「CBS New York」影片截圖。</em></p>
+
+《法新社》（AFP）發佈事實查核報告，判定網傳的母親哭泣片段與梁傑財案件無關，實際顯示另一案件中死者哈雷爾的母親。 [15]
+
+2026年11月25日，華裔廚師梁傑財（Jacky Liang）在美國紐約遭到三名青少年襲擊後死亡，案件引起多地悼念活動及示威。
+
+其後網上流傳一名女子在台前哭泣並發言的影片，字幕顯示發言內容為替兒子求情、要求對案件展開徹底調查。有帖文宣稱影片為梁傑財案疑犯家屬公開發表聲明。
+
+經查證，網傳影片內容為另一事件，片中發言女子的兒子在青少年勞教中心羈留期間死亡。
+
+網傳帖文挪用無關事件片段，錯誤描述影片。
+
+標籤：事實查核報告
+
+
+---
 ### 網傳「特朗普餵習近平吃蛋糕」影片經AI修改
 
 *2026-12-30 16:00｜kayue*
@@ -59,56 +109,6 @@ Threads用戶「超绝京城小少爷蒿蒿亲（微服私访澳洲版）」（@
 翻查該影片及拍攝於同一時間、場景的其他角度影片可見，特朗普沒有餵習近平吃蛋糕。
 
 網傳影片中存在不合理之處，例如習近平手中的盤子是憑空出現，以及盤子被抬高時習近平的手並不在上面。
-
-標籤：事實查核報告
-
-
----
-### 網傳「梁傑財案疑犯家屬發表聲明」影片挪用無關事件片段
-
-*2026-12-30 15:51｜kayue*
-
-網上流傳一段被指為「梁傑財案疑犯家屬發表聲明」的影片，實際上挪用另一宗無關案件的死者家屬發言片段。
-
-2026年11月25日，紐約華裔廚師梁傑財（Jacky Liang）遭到三名青少年襲擊後死亡，案件引起多地悼念活動及示威。其中兩名涉嫌施襲者為17歲和13歲的少年，兩人均被控謀殺罪，另一名15歲女孩面臨較輕罪名的指控後獲准保釋。 [1-3]
-
-2026年12月9日，Facebook用戶「李德明」發佈一名女子在台前哭泣並發言的影片。片段下方中文字幕顯示該女子表示其15歲兒子「本應得到保護、引導、康復，以及一個公平的人生機會」，又稱其兒子的錯誤「並不意味著他就不再配得到保護、關愛或未來」。「李德明」宣稱「黑人法官寬慰梁傑財案嫌犯被要求撤職」及「這三個黑人殺人犯的家屬都露面了，不愧是人類之渣! 」。 [4]
-
-Facebook用戶「劉留流」亦於同日發佈相似影片，宣稱片段為「三個殺人犯的母親公開視頻」。 [5] 以上帖文合共獲得646次讚好、554個留言及81次分享。
-
-Threads用戶「Real Moonlight Show🌙」於12月7日發佈相似影片，宣稱幾位襲擊梁傑財的犯人家屬公開發表聲明，但「沒人對死者道歉」。 [6] 帖文獲得347次讚好、59個留言、192次分享及逾4萬次瀏覽。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F1-1.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F2-1.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F3-1.png&q=75"></div>
-
-圖1-3：Facebook用戶「李德明」、「劉留流」和Threads用戶「Real Moonlight Show🌙」帖文截圖。
-
-Facebook用戶「李德明」發佈的影片右上角顯示「@邢说」的微博浮水印，在微博搜尋「邢说」可見同名用戶，惟該用戶在2026年11月25日至12月9日發佈的內容中並無網傳影片。 [7] Facebook用戶「劉留流」發佈的影片最後顯示Instagram標誌及帳號「@lisaroznertv」，在Instagram搜尋該帳號可見用戶「Lisa Rozner」，該用戶於2026年12月3日發佈同一女子發言的片段，該片段畫面更為清晰而且並未配上中文字幕。 [8]
-
-帖文指15歲少年奧馬里·哈雷爾（Omari Harrell）早前因涉及持械搶劫案被捕，隨後在11月28日於紐約一間青少年勞教中心羈留期間死亡，哈雷爾的母親卡米卡·波普（Kameeka Pope）計劃對市政府提起2500萬美元的訴訟。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F4-1.png&q=75"></div><p align="center"><em>圖4：Instagram用戶「Lisa Rozner」帖文截圖。</em></p>
-
-在Google搜尋「Omari Harrell Kameeka Pope」，可找到《美國廣播公司》（ABC）紐約電視台第7頻道於12月3日的相關報導。 [9,10] 「Lisa Rozner」的Instagram檔案簡介顯示為紐約《CBS新聞》的從業員，將搜尋結果限制在《CBS新聞》網站，可見同名記者於2026年12月2日撰寫的報導。 [11,12]
-
-以上兩篇報導顯示，2026年11月28日，15歲少年哈雷爾在布魯克林的一間青少年勞教中心死亡，其母親波普表示計劃控告紐約市政府索償。事發前一星期，哈雷爾遭刺傷在醫院接受治療，隨後因涉嫌持械搶劫案被警方拘捕。2026年12月2日，波普在記者會上表示，兒子的生命很重要，其錯誤不會令他較不值得受到保護、獲得同情或擁有將來，並強調他只是個孩子。 [13]
-
-《CBS紐約》的YouTube頻道發佈於12月3日的影片，第17秒起波普在記者會上的發言內容、場景及周邊人物與網傳片段一致。 [14]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FYouTube-CBS-New-York-1.png&q=75"></div><p align="center"><em>圖5：YouTube頻道「CBS New York」影片截圖。</em></p>
-
-《法新社》（AFP）發佈事實查核報告，判定網傳的母親哭泣片段與梁傑財案件無關，實際顯示另一案件中死者哈雷爾的母親。 [15]
-
-2026年11月25日，華裔廚師梁傑財（Jacky Liang）在美國紐約遭到三名青少年襲擊後死亡，案件引起多地悼念活動及示威。
-
-其後網上流傳一名女子在台前哭泣並發言的影片，字幕顯示發言內容為替兒子求情、要求對案件展開徹底調查。有帖文宣稱影片為梁傑財案疑犯家屬公開發表聲明。
-
-經查證，網傳影片內容為另一事件，片中發言女子的兒子在青少年勞教中心羈留期間死亡。
-
-網傳帖文挪用無關事件片段，錯誤描述影片。
 
 標籤：事實查核報告
 
@@ -1522,7 +1522,7 @@ Threads用戶「YiFeng Su」於9月26日發佈相似片段並作類似聲稱。 
 
 相似說法亦於X（前稱Twitter）和YouTube傳播。X用戶「找尋歷史腳步-柏」發佈於9月26日的片段獲得310個讚好、138個回應及逾58.5萬次查看。 [4] YouTube頻道「升旗易日報」發佈的影片獲得逾2.3萬次觀看。 [5]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.PNG&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F2-1.png&q=75"></div>
 

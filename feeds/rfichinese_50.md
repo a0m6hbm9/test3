@@ -6,7 +6,7 @@
 
 发表时间： 30/12/2026 - 17:18 更改时间： 30/12/2026 - 17:20
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/afb398b8-046c-11f2-9b99-c96e65c7c051/w:1024/p:16x9/2026-12-30T155837Z-1563977284-RC2EIPAZ6HPF-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月30日，乌克兰某未公开地点，几名乌克兰战俘在交换后露出笑容。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fafb398b8-046c-11f2-9b99-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-30T155837Z-1563977284-RC2EIPAZ6HPF-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg&q=75"></div><p align="center"><em>2026年12月30日，乌克兰某未公开地点，几名乌克兰战俘在交换后露出笑容。</em></p>
 
 2026年12月30日，乌克兰某未公开地点，几名乌克兰战俘在交换后露出笑容。 REUTERS - Valentyn Ogirenko
 
@@ -38,7 +38,7 @@
 
 12月28号，美国总统特朗普援引强化版西半球主导政策“唐罗主义”（Donroe Doctrine），下令美军对古巴哈瓦那港军事设施与海军造船厂发动空袭，随后美方称国务卿鲁比奥正与古巴代表谈判。在全球一篇谴责声中，联合国安理会周二就此召开紧急会议时，北约盟国英国和法国罕见地与美国决裂，在会议上拒绝支持此次军事行动。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/21c5f10e-0458-11f2-a76c-dda51d11c6f2/w:1024/p:16x9/AP26364062565780.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普 , 2026年12月29号，佛罗里达州</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F21c5f10e-0458-11f2-a76c-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26364062565780.jpg&q=75"></div><p align="center"><em>美国总统特朗普 , 2026年12月29号，佛罗里达州</em></p>
 
 美国总统特朗普 , 2026年12月29号，佛罗里达州 © Alex Brandon / AP
 
@@ -84,7 +84,7 @@
 
 发表时间： 30/12/2026 - 16:37 更改时间： 30/12/2026 - 16:52
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ec0bc0ac-0466-11f2-88f7-c96e65c7c051/w:1024/p:16x9/2026-12-11T060048Z-47752914-RC2XPNAJMJ85-RTRMADP-3-SECURITY-CHINA-RESEARCH-SPYING.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年9月24日，在美国华盛顿特区，围绕中国国家主席习近平对美国进行国事访问而举行的示威活动中，亲中共的支持者们站在一面巨大的中国国旗后，身形在旗帜前投下剪影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fec0bc0ac-0466-11f2-88f7-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-11T060048Z-47752914-RC2XPNAJMJ85-RTRMADP-3-SECURITY-CHINA-RESEARCH-SPYING.jpg&q=75"></div><p align="center"><em>2026年9月24日，在美国华盛顿特区，围绕中国国家主席习近平对美国进行国事访问而举行的示威活动中，亲中共的支持者们站在一面巨大的中国国旗后，身形在旗帜前投下剪影。</em></p>
 
 2026年9月24日，在美国华盛顿特区，围绕中国国家主席习近平对美国进行国事访问而举行的示威活动中，亲中共的支持者们站在一面巨大的中国国旗后，身形在旗帜前投下剪影。 © Nathan Howard, Reuters
 
@@ -120,7 +120,7 @@
 
 发表时间： 30/12/2026 - 16:04 更改时间： 30/12/2026 - 16:04
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3e035690-0462-11f2-8114-c96e65c7c051/w:1024/p:16x9/AP21352371054218.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2021年12月17日星期五，在吉尔吉斯斯坦比什凯克的阿拉图广场，一名男子带着孩子们走在为圣诞节和新年庆祝活动装饰一新的圣诞树旁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3e035690-0462-11f2-8114-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP21352371054218.jpg&q=75"></div><p align="center"><em>2021年12月17日星期五，在吉尔吉斯斯坦比什凯克的阿拉图广场，一名男子带着孩子们走在为圣诞节和新年庆祝活动装饰一新的圣诞树旁。</em></p>
 
 2021年12月17日星期五，在吉尔吉斯斯坦比什凯克的阿拉图广场，一名男子带着孩子们走在为圣诞节和新年庆祝活动装饰一新的圣诞树旁。 © Vladimir Voronin, AP
 
@@ -266,6 +266,38 @@ FrenchBreaches表示，法国近期接连遭遇多起网络攻击，包括国民
 
 
 ---
+### 川普：相信普丁希望结束乌克兰战争
+
+*2026-12-30 16:32｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社佛州西棕榈滩30日电） 美国总统川普今天表示，他相信俄罗斯总统普丁希望结束乌克兰战争。值此之际，乌克兰首都基辅一栋办公大楼发生爆炸，俄乌双方也互控对方发动新一波致命攻击。
+
+发表时间： 30/12/2026 - 17:32
+
+川普（Donald Trump）在自家社群平台「真实社群」（Truth Social）发文表示：「我有强烈的感觉，普丁（Vladimir Putin）总统希望结束战争，看见和平！」
+
+自俄罗斯2022年2月全面入侵乌克兰以来，两国持续交战，这是欧洲自第2次世界大战以来最血腥的冲突。
+
+川普也在贴文中宣扬俄乌双方交换战俘的成果。
+
+俄罗斯国防部表示，俄乌今天各自换回350名战俘。而根据美方说法，这是总计交换3404名作战人员计画的一部分。
+
+自冲突爆发以来，乌克兰与俄罗斯已交换数以千计的战俘，也交还阵亡人员遗体，这是双方少数仍有合作的领域之一。
+
+乌克兰谈判代表阿拉哈米亚（David Arakhamia）表示，乌俄今天同意将于明年1月7日前后再进行一轮换俘，双方各将换回500人，届时各自获释的总人数将达2200人。
+
+不过，在预定于格林威治标准时间30日21时1分生效、为期48小时的停火开始前，乌克兰总统泽伦斯基（Volodymyr Zelenskyy）表示，俄罗斯夜间朝乌克兰关键基础设施发射逾50枚飞弹，并出动约350架无人机进行攻击。
+
+这次停火是美国居间斡旋的耶诞节与新年停火安排之一。
+
+基辅市长克里契科（Vitali Klitschko）在通讯软体Telegram上表示：「斯威亚托希斯基区（Sviatoshynsky）一栋办公大楼发生爆炸及火灾。根据初步资讯，有人受困瓦砾堆下。」
+
+俄罗斯库斯克州（Kursk）的州长今天则表示，乌克兰对当地发动攻击，造成10人死亡、27人受伤。
+
+
+---
 ### 莫斯科：俄乌美国斡旋下再各换350名战俘
 
 *2026-12-30 15:02｜RFI - 法国国际广播电台*
@@ -348,28 +380,6 @@ FrenchBreaches表示，法国近期接连遭遇多起网络攻击，包括国民
 
 
 ---
-### 土耳其将俄制防空系统撤出境内
-
-*2026-12-30 12:32｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社伊斯坦堡30日电） 土耳其今天证实，已将俄制S-400飞弹防御系统撤出境内；土耳其与华府因土方采购这套武器而长期存在争端，此举是化解这项争议的一大进展，并为土耳其重新加入美国F-35战机计画扫除一大障碍。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-土耳其当局长期以来一直寻求脱手这套俄制飞弹防御系统。安卡拉当局2017年采购该系统激怒华府，美方随即将土耳其逐出F-35计画，并祭出严厉制裁作为报复。
-
-土耳其国防部透过声明指出：「S-400长程防空与飞弹防御系统已撤出我国，国防部长也已就此事致函美国防长。」
-
-华府当时强烈反弹，是因为担心若将S-400整合进土耳其防空系统，可能导致F-35机密资料外泄给俄罗斯。
-
-美国总统川普（Donald Trump）先前已多次释出讯号，表示只要安卡拉设法脱手S-400系统，他便愿意让土耳其重返F-35战机计画。
-
-
----
 ### 路透独家：特朗普据报曾看到古巴或构成威胁的以色列情报
 
 *2026-12-30 12:38｜艾米*
@@ -378,7 +388,7 @@ FrenchBreaches表示，法国近期接连遭遇多起网络攻击，包括国民
 
 发表时间： 30/12/2026 - 13:38
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/10fda404-0410-11f2-98fa-59ec80bf33d0/w:1024/p:16x9/2026-12-30T024037Z-2099517158-RC21IPAB7REQ-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月29日，美国总统唐纳德·特朗普和美国国务卿马可·卢比奥出席在佛罗里达州棕榈滩海湖庄园举行的“美洲之盾”领导人晚宴。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F10fda404-0410-11f2-98fa-59ec80bf33d0%2Fw%3A1024%2Fp%3A16x9%2F2026-12-30T024037Z-2099517158-RC21IPAB7REQ-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg&q=75"></div><p align="center"><em>2026年12月29日，美国总统唐纳德·特朗普和美国国务卿马可·卢比奥出席在佛罗里达州棕榈滩海湖庄园举行的“美洲之盾”领导人晚宴。</em></p>
 
 2026年12月29日，美国总统唐纳德·特朗普和美国国务卿马可·卢比奥出席在佛罗里达州棕榈滩海湖庄园举行的“美洲之盾”领导人晚宴。 © Eric Lee / Reuters
 
@@ -432,7 +442,7 @@ FrenchBreaches表示，法国近期接连遭遇多起网络攻击，包括国民
 
 发表时间： 30/12/2026 - 12:27
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e5e5cf2e-0443-11f2-9196-c96e65c7c051/w:1024/p:16x9/2026-12-14T182233Z-1924724438-RC2JHMAV9E1C-RTRMADP-3-GOOGLE-AI.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在这张摄于2026年7月20日的插图中，可以看到微型人偶和Gemini的标志。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe5e5cf2e-0443-11f2-9196-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T182233Z-1924724438-RC2JHMAV9E1C-RTRMADP-3-GOOGLE-AI.jpg&q=75"></div><p align="center"><em>在这张摄于2026年7月20日的插图中，可以看到微型人偶和Gemini的标志。</em></p>
 
 在这张摄于2026年7月20日的插图中，可以看到微型人偶和Gemini的标志。 REUTERS - Dado Ruvic
 
@@ -476,7 +486,7 @@ FrenchBreaches表示，法国近期接连遭遇多起网络攻击，包括国民
 
 《十字架报》这篇文章表示，在台湾，特朗普的言论再次引发紧张局势。在27日的帖文中，他批评了美国国会近期通过的一项法案，该法案旨在限制对华先进半导体出口。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9d24a4cc-0434-11f2-b36e-b345180e84f4/w:1024/20261229192724.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>特朗普发文称大部分芯片都在中国制造，并在中国一词括弧台湾。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9d24a4cc-0434-11f2-b36e-b345180e84f4%2Fw%3A1024%2F20261229192724.jpg&q=75"></div><p align="center"><em>特朗普发文称大部分芯片都在中国制造，并在中国一词括弧台湾。</em></p>
 
 特朗普发文称大部分芯片都在中国制造，并在中国一词括弧台湾。 © 翻摄特朗普Truth Social
 
@@ -514,7 +524,7 @@ FrenchBreaches表示，法国近期接连遭遇多起网络攻击，包括国民
 
 2026这一年，中国虽未公布举行大型围台军演，但持续透过灰色地带行动对台施压。至于美国对台态度，特朗普在2026年对台湾态度以「元首交易导向、言词明显向北京靠拢」，尤其在2026年特朗普与习近平一共会晤四次。目前，美国对台军售案也呈现「新案卡关、旧案交运并行」。台湾11月九合一大选后重洗地方版图，虽然外界普遍认为对台海局势直接影响有限，但仍会间接牵动北京的政策工具与美中台三方博弈。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c6411544-f219-11f0-9142-005056a90284/w:1024/p:16x9/t%C3%A9l%C3%A9chargement-122.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美中台三角关系示意图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc6411544-f219-11f0-9142-005056a90284%2Fw%3A1024%2Fp%3A16x9%2Ft%25C3%25A9l%25C3%25A9chargement-122.jpg&q=75"></div><p align="center"><em>美中台三角关系示意图</em></p>
 
 美中台三角关系示意图 © 台媒网络图片
 
@@ -902,9 +912,9 @@ A Cuban medical team arrives in Martinique on 26 June 2020 to support local heal
 
 *2026-12-29 23:08*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/84a2951c-7471-11ea-b63e-005056bff430/w:1024/p:16x9/1e%20tranche.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F84a2951c-7471-11ea-b63e-005056bff430%2Fw%3A1024%2Fp%3A16x9%2F1e%2520tranche.JPG&q=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
 
 第一次播音 北京时间 06:00-07:00 © RFI
 
@@ -966,7 +976,7 @@ A Cuban medical team arrives in Martinique on 26 June 2020 to support local heal
 
 发表时间： 29/12/2026 - 22:43
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b5b73328-9d92-11ec-8341-005056bfb2b6/w:1024/p:16x9/image-63.png?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯音乐家图甘·索希耶夫（Tugan Sokhiev）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb5b73328-9d92-11ec-8341-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2Fimage-63.png&q=75"></div><p align="center"><em>俄罗斯音乐家图甘·索希耶夫（Tugan Sokhiev）</em></p>
 
 俄罗斯音乐家图甘·索希耶夫（Tugan Sokhiev） © leparisien
 
@@ -1122,13 +1132,13 @@ Ukraine's President Zelenskiy speaks during an interview with Reuters in Kyiv RE
 
 *2026-12-30 09:11｜罗拉*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7fb91bac-6b4f-11ed-866d-005056bf30b7/w:480/p:1x1/carre-3000-mondial-sport.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7fb91bac-6b4f-11ed-866d-005056bf30b7%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-mondial-sport.jpg&q=75"></div>
 
 发表时间： 30/12/2026 - 10:11
 
 足球巨星马拉多纳六年前因心脏骤停离世。阿根廷布宜诺斯艾利斯的圣伊西德罗法院于2026年12月22日就迭戈·马拉多纳去世案作出一审判决，认定其医疗团队的6名成员对其死亡负有刑事责任，其中神经外科医生、私人医生莱奥波尔多·卢克获刑10年重刑。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5bc48f80-fe1f-11f1-927f-c96e65c7c051/w:1024/p:16x9/2026-12-22T154057Z-78687951-UP1EMCM17K7MJ-RTRMADP-3-ARGENTINA-MARADONA-COURT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>足球巨星马拉多纳死亡案 医疗团队六名成员被定罪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5bc48f80-fe1f-11f1-927f-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-22T154057Z-78687951-UP1EMCM17K7MJ-RTRMADP-3-ARGENTINA-MARADONA-COURT.jpg&q=75"></div><p align="center"><em>足球巨星马拉多纳死亡案 医疗团队六名成员被定罪</em></p>
 
 足球巨星马拉多纳死亡案 医疗团队六名成员被定罪 REUTERS - Pedro Lazaro Fernandez
 
@@ -1170,13 +1180,13 @@ Ukraine's President Zelenskiy speaks during an interview with Reuters in Kyiv RE
 
 *2026-12-29 10:14｜加拿大特约记者 温晓平*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/99d32f62-6fe8-11ed-9481-005056bfb2b6/w:480/p:1x1/carre-3000-%E5%8C%97%E7%BE%8E%E6%9D%A5%E9%B8%BF-ameriquedunordord.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F99d32f62-6fe8-11ed-9481-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E5%258C%2597%25E7%25BE%258E%25E6%259D%25A5%25E9%25B8%25BF-ameriquedunordord.jpg&q=75"></div>
 
 发表时间： 29/12/2026 - 11:14
 
 动荡不安的 2026 年快要结束，加拿大民众亦对他们的领袖总结施政成就。在西方民主国家领袖普遍陷入“不满高于满意”的政治寒冬之际，加拿大总理卡尼（Mark Carney）在执政 21 个月后，个人支持度仍维持在五成半至六成区间。当美加贸易摩擦加剧、国内经济面临转型压力，究竟是什么让加拿大选民持续支持他？而这份罕见的民意资本，又将如何转化为下一步与特朗普政府周旋的筹码？
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1659a6bc-0359-11f2-8bb1-c96e65c7c051/w:1024/p:16x9/AP26350685492834.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>执政近两年仍稳守六成民望 卡尼如何改写加拿大政治宿命？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1659a6bc-0359-11f2-8bb1-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26350685492834.jpg&q=75"></div><p align="center"><em>执政近两年仍稳守六成民望 卡尼如何改写加拿大政治宿命？</em></p>
 
 执政近两年仍稳守六成民望 卡尼如何改写加拿大政治宿命？ © Adrian Wyld/The Canadian Press via AP
 
@@ -1224,13 +1234,13 @@ Elbows Up 策略切合加拿大人运动精神
 
 *2026-12-29 08:12｜东京特约记者 楚良一*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2c48bb24-6fe8-11ed-8e84-005056bfb2b6/w:480/p:1x1/carre-3000-%E4%B8%9C%E4%BA%AC%E4%B8%93%E6%A0%8F-relationssinojaponaises.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2c48bb24-6fe8-11ed-8e84-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25B8%259C%25E4%25BA%25AC%25E4%25B8%2593%25E6%25A0%258F-relationssinojaponaises.jpg&q=75"></div>
 
 发表时间： 29/12/2026 - 09:12
 
 2026年的日中关系，可以说是1972年日中关系正常化以来最糟糕的一年。去年11月7日，在日本众议院预算委员会上，高市早苗就“存立危机事态”所作的答辩，引发日中关系的持续恶化。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/4a018e38-0ec6-11ea-8ff4-005056a9aa4d/w:1024/p:16x9/dong_jing_zhuan_lan_wb15402-rfi-cn-20100304_cartouche.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>东京专栏</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4a018e38-0ec6-11ea-8ff4-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Fdong_jing_zhuan_lan_wb15402-rfi-cn-20100304_cartouche.jpg&q=75"></div><p align="center"><em>东京专栏</em></p>
 
 东京专栏 RFI
 
@@ -1710,7 +1720,7 @@ A flag of Chinese Communist Party (CCP) flies next to a mobile missile launcher 
 
 发表时间： 21/12/2026 - 22:15
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9f3d711a-fd83-11f1-b023-216aed18483f/w:1024/p:16x9/afp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9f3d711a-fd83-11f1-b023-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fafp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg&q=75"></div><p align="center"><em>Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS.</em></p>
 
 Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS. © Kateryna KON/KKO/Science Photo Library/AFP
 
@@ -1738,7 +1748,7 @@ MERS冠状病毒于2012年在沙特阿拉伯出现，毒性更强但传染性更
 
 发表时间： 18/12/2026 - 16:56
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6698af76-173c-11ea-8e4a-005056bf7c53/w:1024/p:16x9/mers.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中东呼吸综合征（MERS）病毒 资料配图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6698af76-173c-11ea-8e4a-005056bf7c53%2Fw%3A1024%2Fp%3A16x9%2Fmers.jpg&q=75"></div><p align="center"><em>中东呼吸综合征（MERS）病毒 资料配图</em></p>
 
 中东呼吸综合征（MERS）病毒 资料配图 © DR
 
@@ -1766,7 +1776,7 @@ MERS冠状病毒于2012年在沙特阿拉伯出现，毒性更强但传染性更
 
 发表时间： 29/12/2026 - 15:21
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f33581bc-14d9-11ea-80b2-005056a99247/w:1024/p:16x9/901c4ac198d228fe0bb7007fcd8c7ab7d3204589_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片 2013年4月8日，中国外交部发言人洪磊在北京举行的记者会上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff33581bc-14d9-11ea-80b2-005056a99247%2Fw%3A1024%2Fp%3A16x9%2F901c4ac198d228fe0bb7007fcd8c7ab7d3204589_0.jpg&q=75"></div><p align="center"><em>资料图片 2013年4月8日，中国外交部发言人洪磊在北京举行的记者会上。</em></p>
 
 资料图片 2013年4月8日，中国外交部发言人洪磊在北京举行的记者会上。 AFP/Archivos
 

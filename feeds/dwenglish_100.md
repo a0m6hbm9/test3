@@ -28,7 +28,7 @@ Even with months of regional tensions and the economic fallout of the wider Iran
 
 
 ---
-### Can AI replace India's traditional astrologers?
+### India's astrologers losing customers to AI apps
 
 *2026-12-30 15:14*
 

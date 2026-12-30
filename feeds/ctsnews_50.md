@@ -134,7 +134,7 @@ SpaceX已向美國美國聯邦傳播委員會(FCC)，申請部署605顆的衛星
 
 清潔員推測應該是有住戶，趁著年前大掃除誤丟現金，呼籲失主趕快去警局認領，回收撿到上萬元確實罕見，而拾金不昧也是美談一件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115886.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115886.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612303117377.jpg&q=75"></div>
 

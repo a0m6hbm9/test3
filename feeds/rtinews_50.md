@@ -4,7 +4,7 @@
 
 [Rti央廣新聞] 中國公布將於2027年2月1日起實施「反間諜法實施條例」，細化涉及間諜行為及間諜行為以外的危害國家安全...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/fdbfbcf0-84f4-4611-ae0c-badd101126b3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國國務院總理李強日前簽署國務院令，公布「反間諜法實施條例」，自2027年2月1日起施行，共有6章46條。資料照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ffdbfbcf0-84f4-4611-ae0c-badd101126b3.jpg&q=75"></div><p align="center"><em>中國國務院總理李強日前簽署國務院令，公布「反間諜法實施條例」，自2027年2月1日起施行，共有6章46條。資料照。</em></p>
 
 中國公布將於2027年2月1日起實施「反間諜法實施條例」，細化涉及間諜行為及間諜行為以外的危害國家安全行為，當中包括利用網路、數據、人工智慧(AI)或無人駕駛航空器(無人機)等危害國家安全；以及對海外中國機構、組織、公民的安全和正當權益實施侵害的行為。
 

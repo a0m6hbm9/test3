@@ -182,28 +182,6 @@ Jumlah kerugian dan punca kejadian masih dalam siasatan.-TVS
 
 
 ---
-### Mayat individu ditemukan hanyut di sungai berhampiran The Spring Bintulu
-
-*2026-12-30 03:40｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.00.53-AM.jpeg&q=75"></div>
-
-BINTULU, 30 Dis: Mayat seorang individu ditemukan hanyut di sungai berhampiran kawasan Waterfront, di belakang pusat beli-belah The Spring Bintulu, pagi tadi.
-
-Menurut kenyataan Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 7.50 pagi.
-
-Susulan itu, seramai lapan anggota dari Balai Bomba dan Penyelamat (BBP) Bintulu bersama sebuah jentera digerakkan ke lokasi dan tiba empat minit kemudian.
-
-“Berdasarkan maklumat awal yang diterima daripada pengadu, terdapat satu mayat ditemukan hanyut di sungai berkenaan,” menurut kenyataan itu.
-
-Pasukan bomba kemudian membantu membawa mayat mangsa ke darat sebelum menyerahkannya kepada pihak polis untuk tindakan lanjut.
-
-Operasi bantuan berjaya dikawal pada jam 8.11 pagi sebelum ditamatkan sepenuhnya pada jam 8.55 pagi selepas keadaan di lokasi disahkan selamat.
-
-Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan kini tertakluk kepada siasatan pihak polis.-TVS
-
-
----
 ### 【叶耀星杯】Tay Motors-X力压群雄 勇夺男子组冠军
 
 *2026-12-30 04:30｜Bong Yi Sien*
@@ -228,33 +206,49 @@ Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan
 
 
 ---
-### Trump tidak maklumkan Putin rancangan serang Cuba
+### Mayat individu ditemukan hanyut di sungai berhampiran The Spring Bintulu
 
-*2026-12-29 23:08｜更新：2026-12-29 23:08｜Bernama*
+*2026-12-30 03:40｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F03%2FAFP__20250212__36XK8UQ__v3__HighRes__ComboUsRussiaUkrainePutinTrump.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-30-at-11.00.53-AM.jpeg&q=75"></div>
 
-MOSCOW, 30 Dis: Presiden Amerika Syarikat (AS) Donald Trump tidak memaklumkan kepada Presiden Rusia Vladimir Putin mengenai rancangan Washington untuk menyerang Cuba, kata Kremlin pada Selasa, lapor Anadolu Ajansi (AA).
+BINTULU, 30 Dis: Mayat seorang individu ditemukan hanyut di sungai berhampiran kawasan Waterfront, di belakang pusat beli-belah The Spring Bintulu, pagi tadi.
 
-Bercakap pada sidang media di Moscow, Jurucakap Kremlin Dmitry Peskov berkata tiada perbualan telefon antara kedua-dua pemimpin itu dijadualkan susulan laporan serangan AS berkenaan.
+Menurut kenyataan Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 7.50 pagi.
 
-“Trump tidak memaklumkan Putin mengenai serangan ke atas Cuba,” katanya.
+Susulan itu, seramai lapan anggota dari Balai Bomba dan Penyelamat (BBP) Bintulu bersama sebuah jentera digerakkan ke lokasi dan tiba empat minit kemudian.
 
-Bagaimanapun, Peskov berkata Moscow berhasrat meneruskan dialog dengan Washington, sambil menyifatkan perbincangan sebagai cara terbaik untuk menyelesaikan perselisihan yang paling sukar sekalipun.
+“Berdasarkan maklumat awal yang diterima daripada pengadu, terdapat satu mayat ditemukan hanyut di sungai berkenaan,” menurut kenyataan itu.
 
-“Kami percaya isu paling sukar tetap perlu dibincangkan dan masalah harus diselesaikan melalui dialog. Oleh itu, sudah tentu kami akan terus berkomunikasi dengan rakan sejawat kami di AS,” katanya.
+Pasukan bomba kemudian membantu membawa mayat mangsa ke darat sebelum menyerahkannya kepada pihak polis untuk tindakan lanjut.
 
-Terdahulu, Rusia mengecam serangan udara AS ke atas Cuba dan menyifatkannya sebagai “penggunaan kekerasan yang menyalahi undang-undang terhadap negara berdaulat.”
+Operasi bantuan berjaya dikawal pada jam 8.11 pagi sebelum ditamatkan sepenuhnya pada jam 8.55 pagi selepas keadaan di lokasi disahkan selamat.
 
-Pada Isnin, tentera AS menyerang beberapa kemudahan di Pelabuhan Havana yang didakwa mengeluarkan dron. Susulan serangan itu, Havana memutuskan hubungan diplomatik dengan Washington.
+Bagaimanapun, identiti mangsa serta punca kejadian masih belum dikenal pasti dan kini tertakluk kepada siasatan pihak polis.-TVS
 
-Washington meningkatkan tekanan ke atas Havana sejak setahun lepas, termasuk melalui sekatan bahan api dan perintah eksekutif bertarikh 29 Jan yang mengancam untuk mengenakan tarif terhadap negara yang membekalkan minyak kepada Cuba.
 
-Kekurangan bahan api yang diburukkan lagi oleh sekatan penghantaran minyak oleh AS serta infrastruktur yang semakin uzur telah mencetuskan gangguan bekalan elektrik berulang di seluruh negara dan terputusnya bekalan elektrik harian di Havana tahun ini, sekali gus menjejaskan operasi hospital serta bekalan air.
+---
+### 印尼捣破跨境黄金走私网 疑经砂入马涉款逾6亿令吉
 
-Peskov turut memaklumkan bahawa bekalan gas Rusia ke Slovakia dibincangkan dalam pertemuan antara Putin dan Perdana Menteri Slovakia Robert Fico pada Isnin.
+*2026-12-30 05:34｜Jeeridyne*
 
-Beliau menyifatkan dialog antara kedua-dua pemimpin itu sebagai “penting” sambil memuji Fico sebagai “antara segelintir pemimpin Eropah yang percaya masalah dan perselisihan paling sukar perlu diselesaikan melalui dialog.”-TVS
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-9.06.58-PM.jpeg&q=75"></div>
+
+（雅加达30日讯）印尼警方侦破西加里曼丹孟加影一宗非法采金案，揭发一个涉嫌通过砂边境，将黄金从印尼走私至马来西亚的跨境犯罪网络，过去6年走私的黄金总值估计高达2.7兆印尼盾，折合近6亿1000万令吉。
+
+根据砂电视台驻印尼记者大卫安德烈亚斯报道，印尼警察刑事侦查局特别犯罪调查主任比斯莫特古普拉科索指出，警方在接获民众举报，指西加里曼丹孟加影存在非法采金活动后，随即展开调查，并成功揭发这个运作多年的黄金走私集团。
+
+警方目前锁定5名嫌犯，其中4人已落网，另一人仍在逃，警方正全力追缉。
+
+比斯莫昨天在记者会上披露，调查发现，一名姓名缩写为LS的嫌犯，相信是该走私集团幕后主谋，主要负责为矿工提供资金及重型机械，并集中收购非法开采的黄金，再走私至马来西亚出售。
+
+他透露，该集团相信自2020年底开始运作，多年来频繁将黄金运出印尼，涉及交易金额相当庞大。
+
+“LS从2020年开始涉及黄金走私活动，每个月可运送2至4次，每次运送的黄金重量可达5公斤。根据估算，过去6年经西加里曼丹边境关卡走私出境的黄金，总值约达2.7兆印尼盾。”
+
+据了解，这起案件是印尼警方近期在全国展开打击非法采矿行动中取得的重大成果之一。
+
+警方也在相关执法行动中查扣16.97公斤黄金，以及三种不同货币的现金。
 
 
 ---
@@ -388,6 +382,36 @@ Beliau menyifatkan dialog antara kedua-dua pemimpin itu sebagai “penting” sa
 
 
 ---
+### Trump tidak maklumkan Putin rancangan serang Cuba
+
+*2026-12-29 23:08｜更新：2026-12-29 23:08｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F03%2FAFP__20250212__36XK8UQ__v3__HighRes__ComboUsRussiaUkrainePutinTrump.jpg&q=75"></div>
+
+MOSCOW, 30 Dis: Presiden Amerika Syarikat (AS) Donald Trump tidak memaklumkan kepada Presiden Rusia Vladimir Putin mengenai rancangan Washington untuk menyerang Cuba, kata Kremlin pada Selasa, lapor Anadolu Ajansi (AA).
+
+Bercakap pada sidang media di Moscow, Jurucakap Kremlin Dmitry Peskov berkata tiada perbualan telefon antara kedua-dua pemimpin itu dijadualkan susulan laporan serangan AS berkenaan.
+
+“Trump tidak memaklumkan Putin mengenai serangan ke atas Cuba,” katanya.
+
+Bagaimanapun, Peskov berkata Moscow berhasrat meneruskan dialog dengan Washington, sambil menyifatkan perbincangan sebagai cara terbaik untuk menyelesaikan perselisihan yang paling sukar sekalipun.
+
+“Kami percaya isu paling sukar tetap perlu dibincangkan dan masalah harus diselesaikan melalui dialog. Oleh itu, sudah tentu kami akan terus berkomunikasi dengan rakan sejawat kami di AS,” katanya.
+
+Terdahulu, Rusia mengecam serangan udara AS ke atas Cuba dan menyifatkannya sebagai “penggunaan kekerasan yang menyalahi undang-undang terhadap negara berdaulat.”
+
+Pada Isnin, tentera AS menyerang beberapa kemudahan di Pelabuhan Havana yang didakwa mengeluarkan dron. Susulan serangan itu, Havana memutuskan hubungan diplomatik dengan Washington.
+
+Washington meningkatkan tekanan ke atas Havana sejak setahun lepas, termasuk melalui sekatan bahan api dan perintah eksekutif bertarikh 29 Jan yang mengancam untuk mengenakan tarif terhadap negara yang membekalkan minyak kepada Cuba.
+
+Kekurangan bahan api yang diburukkan lagi oleh sekatan penghantaran minyak oleh AS serta infrastruktur yang semakin uzur telah mencetuskan gangguan bekalan elektrik berulang di seluruh negara dan terputusnya bekalan elektrik harian di Havana tahun ini, sekali gus menjejaskan operasi hospital serta bekalan air.
+
+Peskov turut memaklumkan bahawa bekalan gas Rusia ke Slovakia dibincangkan dalam pertemuan antara Putin dan Perdana Menteri Slovakia Robert Fico pada Isnin.
+
+Beliau menyifatkan dialog antara kedua-dua pemimpin itu sebagai “penting” sambil memuji Fico sebagai “antara segelintir pemimpin Eropah yang percaya masalah dan perselisihan paling sukar perlu diselesaikan melalui dialog.”-TVS
+
+
+---
 ### 古晋四小迎接小一新生 家校携手护航幼苗成长
 
 *2026-12-30 08:26｜Jeeridyne*
@@ -477,27 +501,3 @@ Beliau menyifatkan dialog antara kedua-dua pemimpin itu sebagai “penting” sa
 从2025年的美食文化交流，到如今有望促成实际商业合作，镇江锅盖面若能成功落户古晋，将为两地餐饮业发展带来新的机遇。
 
 自2012年签署谅解备忘录以来，古晋南市与镇江一直维持友好关系。此次潜在的餐饮合作，也有望成为两地友好关系发展的另一项积极成果，进一步深化双方在美食、文化及经贸领域的交流与合作。
-
-
----
-### 印尼捣破跨境黄金走私网 疑经砂入马涉款逾6亿令吉
-
-*2026-12-30 05:34｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-29-at-9.06.58-PM.jpeg&q=75"></div>
-
-（雅加达30日讯）印尼警方侦破西加里曼丹孟加影一宗非法采金案，揭发一个涉嫌通过砂边境，将黄金从印尼走私至马来西亚的跨境犯罪网络，过去6年走私的黄金总值估计高达2.7兆印尼盾，折合近6亿1000万令吉。
-
-根据砂电视台驻印尼记者大卫安德烈亚斯报道，印尼警察刑事侦查局特别犯罪调查主任比斯莫特古普拉科索指出，警方在接获民众举报，指西加里曼丹孟加影存在非法采金活动后，随即展开调查，并成功揭发这个运作多年的黄金走私集团。
-
-警方目前锁定5名嫌犯，其中4人已落网，另一人仍在逃，警方正全力追缉。
-
-比斯莫昨天在记者会上披露，调查发现，一名姓名缩写为LS的嫌犯，相信是该走私集团幕后主谋，主要负责为矿工提供资金及重型机械，并集中收购非法开采的黄金，再走私至马来西亚出售。
-
-他透露，该集团相信自2020年底开始运作，多年来频繁将黄金运出印尼，涉及交易金额相当庞大。
-
-“LS从2020年开始涉及黄金走私活动，每个月可运送2至4次，每次运送的黄金重量可达5公斤。根据估算，过去6年经西加里曼丹边境关卡走私出境的黄金，总值约达2.7兆印尼盾。”
-
-据了解，这起案件是印尼警方近期在全国展开打击非法采矿行动中取得的重大成果之一。
-
-警方也在相关执法行动中查扣16.97公斤黄金，以及三种不同货币的现金。

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-31T00:04:00+08:00</updated>
+  <updated>2026-12-31T00:22:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -58,9 +58,50 @@
     <published>2026-12-30T22:59:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612310003.aspx</id>
+    <title>川普稱普丁希望結束戰爭　俄烏互控發動新一波攻擊</title>
+    <updated>2026-12-31T00:22:00+08:00</updated>
+    <author>
+      <name>楊昭彥</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社佛州西棕櫚灘30日綜合外電報導）美國總統川普今天表示，他相信俄羅斯總統普丁希望結束烏克蘭戰爭。值此之際，烏克蘭首都基輔一棟辦公大樓發生爆炸，俄烏雙方也互控對方發動新一波致命攻擊。
+</p>
+<p>法新社報導，川普（Donald Trump）在自家社群平台「真實社群」（Truth Social）發文表示：「我有強烈的感覺，普丁（Vladimir Putin）總統希望結束戰爭，看見和平！」
+</p>
+<p>自俄羅斯2022年2月全面入侵烏克蘭以來，兩國持續交戰，這是歐洲自第2次世界大戰以來最血腥的衝突。
+</p>
+<p>川普也在貼文中宣揚俄烏雙方交換戰俘的成果。
+</p>
+<p>俄羅斯國防部表示，俄烏今天各自換回350名戰俘。而根據美方說法，這是總計交換3404名作戰人員計畫的一部分。
+</p>
+<p>自衝突爆發以來，烏克蘭與俄羅斯已交換數以千計的戰俘，也交還陣亡人員遺體，這是雙方少數仍有合作的領域之一。
+</p>
+<p>烏克蘭談判代表阿拉哈米亞（David Arakhamia）表示，烏俄今天同意將於明年1月7日前後再進行一輪換俘，雙方各將換回500人，屆時各自獲釋的總人數將達2200人。
+</p>
+<p>不過，在預定於格林威治標準時間30日21時1分生效、為期48小時的停火開始前，烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）表示，俄羅斯夜間朝烏克蘭關鍵基礎設施發射逾50枚飛彈，並出動約350架無人機進行攻擊。
+</p>
+<p>這次停火是美國居間斡旋的耶誕節與新年停火安排之一。
+</p>
+<p>基輔市長克里契科（Vitali Klitschko）在通訊軟體Telegram上表示：「斯威亞托希斯基區（Sviatoshynsky）一棟辦公大樓發生爆炸及火災。根據初步資訊，有人受困瓦礫堆下。」
+</p>
+<p>俄羅斯庫斯克州（Kursk）的州長今天則表示，烏克蘭對當地發動攻擊，造成10人死亡、27人受傷。（編譯： 楊昭彥 ）1151231
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612310003.aspx"/>
+    <summary>美國總統川普今天表示，他相信俄羅斯總統普丁希望結束烏克蘭戰爭。值此之際，烏克蘭首都基輔一棟辦公大樓發生爆炸，俄烏雙方也互控對方發動新一波致命攻擊。</summary>
+    <category term="普丁"/>
+    <category term="庫斯克"/>
+    <category term="澤倫斯基"/>
+    <category term="基輔"/>
+    <category term="烏克蘭戰爭"/>
+    <category term="俄羅斯"/>
+    <category term="川普"/>
+    <published>2026-12-31T00:22:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/asoc/202612310002.aspx</id>
     <title>林姿妙羈押禁見確定　2子及楊吉雄交保撤銷發回</title>
-    <updated>2026-12-31T00:04:00+08:00</updated>
+    <updated>2026-12-30T16:04:00+00:00</updated>
     <author>
       <name>劉世怡</name>
     </author>
@@ -103,7 +144,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612300325.aspx</id>
     <title>台南男子涉虐狗遭檢方聲押　地院裁定3萬元交保</title>
-    <updated>2026-12-30T23:45:00+08:00</updated>
+    <updated>2026-12-30T15:45:00+00:00</updated>
     <author>
       <name>張榮祥</name>
     </author>
@@ -322,39 +363,6 @@
     <category term="聯準會"/>
     <category term="道瓊工業指數"/>
     <published>2026-12-30T22:44:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612300319.aspx</id>
-    <title>古巴總統駁川普空襲理由　稱無人機不構成美國威脅</title>
-    <updated>2026-12-30T14:42:00+00:00</updated>
-    <author>
-      <name>洪培英</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261230%2F960x640_wmkn_981526768857_0.jpg&q=75"/>
-</p>
-<p align="center"><em>古巴總統狄亞士－卡奈（圖）30日表示，華府為合理化空襲哈瓦那所展示的照片中出現的無人機，從未對美國構成威脅。（路透社）</em>
-</p>
-<p>（中央社哈瓦那30日綜合外電報導）古巴總統狄亞士－卡奈今天表示，華府為合理化空襲哈瓦那所展示的照片中出現的無人機，從未對美國構成威脅。
-</p>
-<p>法新社報導，狄亞士－卡奈（Miguel Diaz-Canel）接受廣播專訪時指出：「那些無人機中有許多是商用機型…就重量、特性、尺寸與航程而言，從未構成威脅。」
-</p>
-<p>狄亞士－卡奈稱本月28日黎明前發生的襲擊「根本荒謬」，並表示部分遇襲設施其實是生產廚房家電與其他家庭用品的組裝廠。
-</p>
-<p>川普28日強調，美軍戰機空襲哈瓦那港一處海軍造船廠與軍事設施，以摧毀「可能直接威脅美國」的空中與兩棲無人機艇。
-</p>
-<p>狄亞士－卡奈向反抗之聲電台（Radio Rebelde）表示：「這再次證明，這個政府不斷訴諸謊言、誹謗與操弄。」
-</p>
-<p>他接著說：「為什麼這座小島必須成為這個政府關注的焦點？我認為，這首先是地緣政治支配的展現，也是美國政府追求霸權的表現。」
-</p>
-<p>他還強調：「我們不會任由自己被冠上懦夫之名，更不會向帝國屈服、卑躬屈膝。」（編譯： 洪培英 ）1151230
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612300319.aspx"/>
-    <summary>古巴總統狄亞士－卡奈今天表示，華府為合理化空襲哈瓦那所展示的照片中出現的無人機，從未對美國構成威脅。</summary>
-    <category term="哈瓦那"/>
-    <category term="無人機"/>
-    <category term="古巴"/>
-    <category term="川普"/>
-    <published>2026-12-30T22:29:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612300315.aspx</id>
@@ -681,6 +689,39 @@
     <published>2026-12-30T18:31:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612300319.aspx</id>
+    <title>古巴總統駁川普空襲理由　稱無人機不構成美國威脅</title>
+    <updated>2026-12-30T14:42:00+00:00</updated>
+    <author>
+      <name>洪培英</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261230%2F960x640_wmkn_981526768857_0.jpg&q=75"/>
+</p>
+<p align="center"><em>古巴總統狄亞士－卡奈（圖）30日表示，華府為合理化空襲哈瓦那所展示的照片中出現的無人機，從未對美國構成威脅。（路透社）</em>
+</p>
+<p>（中央社哈瓦那30日綜合外電報導）古巴總統狄亞士－卡奈今天表示，華府為合理化空襲哈瓦那所展示的照片中出現的無人機，從未對美國構成威脅。
+</p>
+<p>法新社報導，狄亞士－卡奈（Miguel Diaz-Canel）接受廣播專訪時指出：「那些無人機中有許多是商用機型…就重量、特性、尺寸與航程而言，從未構成威脅。」
+</p>
+<p>狄亞士－卡奈稱本月28日黎明前發生的襲擊「根本荒謬」，並表示部分遇襲設施其實是生產廚房家電與其他家庭用品的組裝廠。
+</p>
+<p>川普28日強調，美軍戰機空襲哈瓦那港一處海軍造船廠與軍事設施，以摧毀「可能直接威脅美國」的空中與兩棲無人機艇。
+</p>
+<p>狄亞士－卡奈向反抗之聲電台（Radio Rebelde）表示：「這再次證明，這個政府不斷訴諸謊言、誹謗與操弄。」
+</p>
+<p>他接著說：「為什麼這座小島必須成為這個政府關注的焦點？我認為，這首先是地緣政治支配的展現，也是美國政府追求霸權的表現。」
+</p>
+<p>他還強調：「我們不會任由自己被冠上懦夫之名，更不會向帝國屈服、卑躬屈膝。」（編譯： 洪培英 ）1151230
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612300319.aspx"/>
+    <summary>古巴總統狄亞士－卡奈今天表示，華府為合理化空襲哈瓦那所展示的照片中出現的無人機，從未對美國構成威脅。</summary>
+    <category term="哈瓦那"/>
+    <category term="無人機"/>
+    <category term="古巴"/>
+    <category term="川普"/>
+    <published>2026-12-30T22:29:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aopl/202612300316.aspx</id>
     <title>馬航2027年行動電源新規定　每人限帶2個禁機上使用</title>
     <updated>2026-12-30T14:22:00+00:00</updated>
@@ -828,35 +869,6 @@
     <category term="烏克蘭"/>
     <category term="俄軍"/>
     <published>2026-12-30T20:32:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612300298.aspx</id>
-    <title>土耳其撤出俄製防空系統　重返美F-35戰機計畫露曙光</title>
-    <updated>2026-12-30T13:56:25.428880+00:00</updated>
-    <author>
-      <name>洪培英</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261230%2F1024x681_wmkn_09414708700_0.jpg&q=75"/>
-</p>
-<p align="center"><em>一架載運S-400防禦系統零件的俄羅斯運輸機2019年降落在土耳其一處軍用機場。（Turkish Defence Ministry via 美聯社）</em>
-</p>
-<p>（中央社伊斯坦堡30日綜合外電報導）土耳其今天證實，已將俄製S-400飛彈防禦系統撤出境內；土耳其與華府因土方採購這套武器而長期存在爭端，此舉是化解這項爭議的一大進展，並為土耳其重新加入美國F-35戰機計畫掃除一大障礙。
-</p>
-<p>法新社報導，土耳其當局長期以來一直尋求脫手這套俄製飛彈防禦系統。安卡拉當局2017年採購該系統激怒華府，美方隨即將土耳其逐出F-35計畫，並祭出嚴厲制裁作為報復。
-</p>
-<p>土耳其國防部透過聲明指出：「S-400長程防空與飛彈防禦系統已撤出我國，國防部長也已就此事致函美國防長。」
-</p>
-<p>華府當時強烈反彈，是因為擔心若將S-400整合進土耳其防空系統，可能導致F-35機密資料外洩給俄羅斯。
-</p>
-<p>美國總統川普（Donald Trump）先前已多次釋出訊號，表示只要安卡拉設法脫手S-400系統，他便願意讓土耳其重返F-35戰機計畫。（編譯： 洪培英 ）1151230
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612300298.aspx"/>
-    <summary>土耳其今天證實，已將俄製S-400飛彈防禦系統撤出境內；土耳其與華府因土方採購這套武器而長期存在爭端，此舉是化解這項爭議的一大進展，並為土耳其重新加入美國F-35戰機計畫掃除一大障礙。</summary>
-    <category term="美國"/>
-    <category term="俄羅斯"/>
-    <category term="川普"/>
-    <category term="土耳其"/>
-    <published>2026-12-30T20:07:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612300302.aspx</id>

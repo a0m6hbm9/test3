@@ -32,7 +32,7 @@ The unit has been created to stop boats in remote areas amid fears that gangs wi
 ---
 ### Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'
 
-*2026-12-30 13:37*
+*2026-12-30 16:55*
 
 David Parkes, together with his wife and son, are indefinitely banned from keeping animals.
 
@@ -158,7 +158,7 @@ The co-pilot is accused of planning to crash the plane, which was flying to Isra
 
 
 ---
-### Deportation review hearing for mother of Henry Nowak killer
+### Deportation review hearing for mum of Nowak killer
 
 *2026-12-30 12:45*
 
@@ -254,19 +254,19 @@ Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at
 
 
 ---
-### McIlroy eyes Masters history in 2027 before home Ryder Cup
-
-*2026-12-30 10:32*
-
-BBC Sport NI looks at a big year for Irish men's golf in 2027 as Rory McIlroy eyes Masters history before Adare Manor stages the Ryder Cup.
-
-
----
 ### England to discuss moving Root and Brook up order
 
 *2026-12-30 12:00*
 
 England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.
+
+
+---
+### How a South African teenager ended up playing with England's 1966 winners
+
+*2026-12-30 11:16*
+
+Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.
 
 
 ---

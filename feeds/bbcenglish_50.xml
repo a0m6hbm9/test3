@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-30T16:27:31+00:00</updated>
+  <updated>2026-12-30T16:55:03+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -53,12 +53,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9vg2z41vn68o</id>
     <title>Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'</title>
-    <updated>2026-12-30T13:37:22+00:00</updated>
+    <updated>2026-12-30T16:55:03+00:00</updated>
     <content type="html"><![CDATA[<p>David Parkes, together with his wife and son, are indefinitely banned from keeping animals.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c9vg2z41vn68o"/>
     <summary>David Parkes, together with his wife and son, are indefinitely banned from keeping animals.</summary>
-    <published>2026-12-30T13:37:22+00:00</published>
+    <published>2026-12-30T16:55:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/c5744kppl7l8o</id>
@@ -212,7 +212,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko</id>
-    <title>Deportation review hearing for mother of Henry Nowak killer</title>
+    <title>Deportation review hearing for mum of Nowak killer</title>
     <updated>2026-12-30T12:45:14+00:00</updated>
     <content type="html"><![CDATA[<p>The review hearing for the mother of Henry Nowak's killer is due next week.
 </p>]]></content>
@@ -331,16 +331,6 @@
     <published>2026-12-30T07:43:30+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/golf/articles/c63ee1k998ezo</id>
-    <title>McIlroy eyes Masters history in 2027 before home Ryder Cup</title>
-    <updated>2026-12-30T10:32:05+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Sport NI looks at a big year for Irish men's golf in 2027 as Rory McIlroy eyes Masters history before Adare Manor stages the Ryder Cup.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/golf/articles/c63ee1k998ezo"/>
-    <summary>BBC Sport NI looks at a big year for Irish men's golf in 2027 as Rory McIlroy eyes Masters history before Adare Manor stages the Ryder Cup.</summary>
-    <published>2026-12-30T10:32:05+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po</id>
     <title>England to discuss moving Root and Brook up order</title>
     <updated>2026-12-30T12:00:07+00:00</updated>
@@ -349,6 +339,16 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po"/>
     <summary>England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.</summary>
     <published>2026-12-30T12:00:07+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o</id>
+    <title>How a South African teenager ended up playing with England's 1966 winners</title>
+    <updated>2026-12-30T11:16:57+00:00</updated>
+    <content type="html"><![CDATA[<p>Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o"/>
+    <summary>Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.</summary>
+    <published>2026-12-30T11:16:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo</id>

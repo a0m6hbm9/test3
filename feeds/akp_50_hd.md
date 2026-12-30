@@ -328,7 +328,35 @@ Share to ៖​
 
 
 ---
-### 洪森亲王会见法语国家国际组织秘书长
+### 驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为
+
+*2026-03-27｜Agence Kampuchea Presse - AKP*
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906143632im_/https:/cloud.vdootech.com/cn/February/27/f_5_1.jpg?w=1200&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906143632im_/https:/cloud.vdootech.com/cn/February/27/f_5_2.jpg?w=1200&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906143632im_/https:/cloud.vdootech.com/cn/February/27/f_5_3.jpg?w=1200&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906143632im_/https:/cloud.vdootech.com/cn/February/27/f_5_4.jpg?w=1200&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906143632im_/https:/cloud.vdootech.com/cn/February/27/f_5_5.jpg?w=1200&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906143632im_/https:/cloud.vdootech.com/cn/February/27/f_5_6.jpg?w=1200&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906143632im_/https:/cloud.vdootech.com/cn/February/27/f_5_7.jpg?w=1200&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906143632im_/https:/cloud.vdootech.com/cn/February/27/f_5_8.jpg?w=1200&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906143632im_/https:/cloud.vdootech.com/cn/February/27/f_5_9.jpg?w=1200&quality=75"></div>
+
+驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 洪玛奈首相会见新任联合国驻柬协调员
 
 *2026-03-02*
 
@@ -338,21 +366,21 @@ Share to ៖​
 
 柬新社金边，2026年3月2日——
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_10.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_11.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_12.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_13.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_14.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_15.jpg&q=75"></div>
 
-今日上午，柬埔寨代国家元首洪森亲王在金边团结大楼会见法语国家国际组织（OIF）秘书长路易丝·穆希基瓦博（Louise Mushikiwabo）女士，双方进行了礼节性拜会并就相关工作交换意见。
+今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
-图片：Hun Yuthkun & Kok Ky
+图片：Kul Renny
 
 最新消息
 

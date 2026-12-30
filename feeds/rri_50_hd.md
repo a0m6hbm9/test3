@@ -36,6 +36,8 @@ Serban Toader (谢芦宾) , 30.05.2023, 17:29
 
 罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
 
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/img-6529.jpg"></div><p align="center"><em>春节快乐！</em></p>
+
 
 ---
 ### 罗马尼亚国际广播电台中文部采访王冏女士
@@ -157,6 +159,8 @@ Milescu在离开了中国以后写了3本书：《西伯利亚路线》、《国
 *2019-11-09 09:22｜Su Yan (苏燕)*
 
 各位听众朋友，今年是罗中 两国关系上不同寻常的一年，恰逢中国国庆70周年、罗中建交70周年和建立全面友好合作伙伴关系15周年。
+
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/su.jpg"></div><p align="center"><em>《汉字之美》来到罗马尼亚</em></p>
 
 Su Yan (苏燕) , 09.11.2019, 11:22
 
